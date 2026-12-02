@@ -33,5 +33,11 @@ et « L'Islam authentique », pouvoir mettre sur le site une vidéo enregistrée
   Les 4 se lisent dans l'aperçu lecteur, aucune erreur dans la console. Sans la migration 022, message
   clair qui renvoie au guide. Corrigé en route : le curseur revient dans le texte après une vidéo (taper ne
   la remplace plus) ; l'en-tête du mode créateur ne déborde plus sur téléphone (les boutons passent sous le
-  logo). Lint, typage, build, tests : bons. Reste pour Sofian : lancer 022_videos.sql dans Supabase.
+  logo). Lint, typage, build, tests : bons.
+- 2 déc. 11 h 30 — Sofian, sur son téléphone : « L'espace de stockage n'accepte pas encore les vidéos ».
+  Correction : plus rien à lancer. À la première vidéo, le serveur lit les réglages de l'espace
+  « fichiers » (API Storage, clé secrète) et y ajoute MP4, MOV et WebM, sans rien retirer, en le gardant
+  privé et en gardant sa limite. Si l'espace refuse quand même (réglage perdu), le serveur le refait et la
+  vidéo est renvoyée une fois, toute seule. Essai local avec un espace qui refuse les vidéos au départ : les
+  4 vidéos passent et se lisent ; réglage perdu en route : la vidéo passe quand même.
 

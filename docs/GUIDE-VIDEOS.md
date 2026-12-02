@@ -4,17 +4,14 @@ Dans le mode créateur, les articles des deux modules (« Les preuves de la vér
 « L'Islam authentique ») peuvent contenir une vidéo de la galerie de ton téléphone : une vidéo TikTok
 téléchargée, un film de l'appareil photo, un extrait enregistré.
 
-## À faire une seule fois
+## Rien à installer
 
-L'espace de stockage doit apprendre à accepter les vidéos :
+À la première vidéo envoyée, le site règle lui-même l'espace de stockage pour qu'il accepte les vidéos
+MP4, MOV et WebM. Rien n'est effacé, l'espace reste privé et sa limite de poids ne change pas. Si l'espace
+oublie ce réglage, le site le refait et renvoie la vidéo, sans rien te demander.
 
-1. Ouvre ton projet sur <https://supabase.com/dashboard>.
-2. Menu de gauche : **SQL Editor**, puis **New query**.
-3. Colle tout le contenu du fichier `supabase/migrations/022_videos.sql`, puis clique sur **Run**.
-4. La ligne affichée en bas doit contenir `video/mp4`, `video/quicktime` et `video/webm`.
-
-Rien n'est effacé : la liste des fichiers acceptés est seulement complétée. Tant que ce n'est pas fait,
-l'envoi d'une vidéo s'arrête avec un message qui te renvoie ici.
+Le fichier `supabase/migrations/022_videos.sql` fait exactement la même chose, si un jour tu préfères le
+lancer à la main (Supabase > SQL Editor > New query > coller > Run).
 
 ## Trois façons d'ajouter une vidéo
 
@@ -25,7 +22,8 @@ l'envoi d'une vidéo s'arrête avec un message qui te renvoie ici.
 - **Dans « Documents »** (article ou catégorie) : la vidéo rejoint les documents joints.
 
 Pendant l'envoi, une fenêtre montre la progression ; tu peux y écrire la légende. Garde la page ouverte
-jusqu'à la fin. Le bouton « Arrêter » annule tout, sans rien laisser dans l'article.
+jusqu'à la fin. Le bouton « Arrêter » annule tout, sans rien laisser dans l'article. Si un envoi échoue
+(réseau coupé), « Réessayer » le reprend.
 
 ## Ce que le site fait tout seul, sur ton téléphone
 

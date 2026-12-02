@@ -5,10 +5,10 @@ import { revalidatePath } from "next/cache";
 import { journaliser } from "@/lib/audit";
 import { lireArticleAdmin, lireCategorieAdmin } from "@/lib/contenu-admin";
 import { COULEURS } from "@/lib/document-schema";
-import { signatureValide, TYPES_FICHIERS, typeDepuisNom } from "@/lib/fichiers";
+import { signatureValide, TYPES_FICHIERS, TYPES_VIDEO, typeDepuisNom } from "@/lib/fichiers";
 import { lireReglages } from "@/lib/reglages-donnees";
 import { sessionCreateur } from "@/lib/session";
-import { creerLienEnvoi, lireDebut, supprimerObjets } from "@/lib/stockage";
+import { assurerTypesAcceptes, creerLienEnvoi, lireDebut, revoirTypesAcceptes, supprimerObjets } from "@/lib/stockage";
 import { dbAdmin } from "@/lib/supabase";
 import { estUuid, ligne } from "@/lib/validation";
 
@@ -56,6 +56,13 @@ export async function preparerEnvoi(donnees: {
 
   const existe = cible.type === "article" ? await lireArticleAdmin(cible.id) : await lireCategorieAdmin(cible.id);
   if (!existe || existe.supprime_le) return { ok: false, message: "Emplacement introuvable ou dans la corbeille." };
+
+  // Une vidéo : l'espace de stockage doit accepter les vidéos ; s'il ne les connaît pas encore, il les apprend ici.
+  if (typeMime.startsWith("video/")) {
+    const videos = await assurerTypesAcceptes(TYPES_VIDEO);
+    if (!videos.ok) return { ok: false, message: "L'espace de stockage refuse encore les vidéos et n'a pas pu être réglé tout seul. Réessaie dans un instant." };
+    if (videos.ajoutes) await journaliser("stockage_videos_acceptees", { types: TYPES_VIDEO.join(", ") });
+  }
 
   // Détection des doublons : le même contenu exact a-t-il déjà été envoyé ?
   const empreinte = typeof donnees.empreinte === "string" && /^[0-9a-f]{64}$/.test(donnees.empreinte) ? donnees.empreinte : null;
@@ -116,6 +123,15 @@ export async function confirmerEnvoi(donnees: { id: string }): Promise<Resultat<
   await journaliser("fichier_envoye", { nom: fichier.nom });
   rafraichir();
   return { ok: true, nom: fichier.nom, typeMime: fichier.type_mime };
+}
+
+/** L'espace a refusé une vidéo alors qu'on le croyait réglé : on revérifie et on règle de nouveau. */
+export async function reglerVideos(): Promise<boolean> {
+  if (!(await sessionCreateur())) return false;
+  revoirTypesAcceptes();
+  const r = await assurerTypesAcceptes(TYPES_VIDEO);
+  if (r.ajoutes) await journaliser("stockage_videos_acceptees", { types: TYPES_VIDEO.join(", ") });
+  return r.ok;
 }
 
 /** Annule un envoi qui a échoué en route (le fichier partiellement envoyé est effacé). */

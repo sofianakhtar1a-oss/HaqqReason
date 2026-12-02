@@ -20,6 +20,9 @@ export const TYPES_FICHIERS: Record<string, { extension: string; libelle: string
   "video/webm": { extension: "webm", libelle: "Vidéo WebM", famille: "video" },
 };
 
+/** Les types vidéo que l'espace de stockage doit accepter. */
+export const TYPES_VIDEO = Object.keys(TYPES_FICHIERS).filter((t) => t.startsWith("video/"));
+
 /** Types vidéo acceptés, pour le choix de fichier (« accept ») : la galerie du téléphone s'ouvre directement. */
 export const ACCEPT_VIDEO = "video/*,.mp4,.m4v,.mov,.webm";
 

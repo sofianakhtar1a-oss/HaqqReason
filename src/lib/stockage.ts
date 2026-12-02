@@ -15,6 +15,38 @@ export async function creerLienEnvoi(chemin: string): Promise<{ url: string } | 
   return { url: data.signedUrl };
 }
 
+let typesVerifies = false;
+
+/**
+ * Vérifie que l'espace « fichiers » accepte ces types (les vidéos), et sinon les ajoute lui-même :
+ * même effet que la migration 022_videos.sql, sans que le créateur ait à la lancer. Rien n'est
+ * retiré, l'espace reste privé et sa limite de poids ne change pas. Vrai si les types sont acceptés.
+ */
+export async function assurerTypesAcceptes(types: readonly string[]): Promise<{ ok: boolean; ajoutes: boolean }> {
+  if (typesVerifies) return { ok: true, ajoutes: false };
+  const { data, error } = await dbAdmin().storage.getBucket(ESPACE);
+  if (error || !data) return { ok: false, ajoutes: false };
+  const actuels = data.allowed_mime_types ?? null;
+  // Aucune liste : l'espace accepte déjà tout.
+  if (!actuels || actuels.length === 0 || types.every((t) => actuels.includes(t))) {
+    typesVerifies = true;
+    return { ok: true, ajoutes: false };
+  }
+  const { error: refus } = await dbAdmin().storage.updateBucket(ESPACE, {
+    public: false,
+    allowedMimeTypes: [...new Set([...actuels, ...types])],
+    ...(typeof data.file_size_limit === "number" && data.file_size_limit > 0 ? { fileSizeLimit: data.file_size_limit } : {}),
+  });
+  if (refus) return { ok: false, ajoutes: false };
+  typesVerifies = true;
+  return { ok: true, ajoutes: true };
+}
+
+/** Oublie la vérification (l'espace a refusé un type qu'on croyait accepté). */
+export function revoirTypesAcceptes(): void {
+  typesVerifies = false;
+}
+
 /** Lien de lecture temporaire (10 minutes par défaut ; plus long pour une vidéo qu'on regarde en entier). */
 export async function lienLecture(chemin: string, telechargerSous?: string, dureeSecondes = 600): Promise<string | null> {
   const { data, error } = await dbAdmin()

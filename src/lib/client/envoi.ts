@@ -9,6 +9,7 @@ import {
   enregistrerTextePages,
   pagesSansTexte,
   preparerEnvoi,
+  reglerVideos,
   terminerExtraction,
   type Cible,
 } from "@/app/createur/fichiers-actions";
@@ -47,7 +48,7 @@ function televerser(url: string, fichier: File, typeMime: string, suivi?: Suivi,
   });
 }
 
-export async function envoyerFichier(fichier: File, cible: Cible, options: { dansListe?: boolean; suivi?: Suivi; signal?: AbortSignal } = {}): Promise<EnvoiReussi | EnvoiRate> {
+export async function envoyerFichier(fichier: File, cible: Cible, options: { dansListe?: boolean; suivi?: Suivi; signal?: AbortSignal; reprise?: boolean } = {}): Promise<EnvoiReussi | EnvoiRate> {
   const { suivi } = options;
   suivi?.(`Préparation de « ${fichier.name} »`, 0);
   let empreinte: string | undefined;
@@ -71,8 +72,11 @@ export async function envoyerFichier(fichier: File, cible: Cible, options: { dan
   if (!envoye.ok) {
     await annulerEnvoi({ id: preparation.id });
     if (envoye.annule) return { ok: false, message: `L'envoi de « ${fichier.name} » a été arrêté.` };
-    if (envoye.refusType && preparation.typeMime.startsWith("video/"))
-      return { ok: false, message: "L'espace de stockage n'accepte pas encore les vidéos : lance une seule fois le fichier 022_videos.sql dans Supabase (voir docs/GUIDE-VIDEOS.md), puis recommence." };
+    if (envoye.refusType && preparation.typeMime.startsWith("video/")) {
+      // L'espace de stockage ne connaissait pas encore les vidéos : le serveur le règle, puis on renvoie (une fois).
+      if (!options.reprise && (await reglerVideos())) return envoyerFichier(fichier, cible, { ...options, reprise: true });
+      return { ok: false, message: "L'espace de stockage refuse encore les vidéos. Réessaie dans un instant ; si cela continue, lance une fois 022_videos.sql dans Supabase (voir docs/GUIDE-VIDEOS.md)." };
+    }
     return { ok: false, message: `L'envoi de « ${fichier.name} » a échoué. Vérifie ta connexion et réessaie.` };
   }
   suivi?.(`Vérification de « ${fichier.name} »`, 100);
