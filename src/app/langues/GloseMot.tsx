@@ -28,15 +28,22 @@ type Props = {
   onMot: (i: number, el: HTMLElement) => void;
   /** Vidéo : reprendre la lecture à partir du mot. */
   onEcouter?: (t: number) => void;
-  /** Langue du texte touché : l'anglais (traduit en français) ou le français (traduit en anglais). */
-  langue?: "en" | "fr";
+  /** Langue du texte touché : l'anglais (traduit en français), le français (traduit en anglais) ou l'arabe (traduit en français). */
+  langue?: "en" | "fr" | "ar";
   /** Le sens de la forme de base, quand il est déjà connu (histoires préparées) : pas besoin de le demander. */
   sensBase?: string;
 };
 
 /** Ce que l'on range dans le dictionnaire pour le mot touché. */
-export function motDeLaGlose(phrase: Phrase, i: number, analyse: Analyse | undefined, traduction: string | undefined, origine: OrigineMot, langue: "en" | "fr" = "en") {
+export function motDeLaGlose(phrase: Phrase, i: number, analyse: Analyse | undefined, traduction: string | undefined, origine: OrigineMot, langue: "en" | "fr" | "ar" = "en") {
   const g = analyse?.mots.find((x) => x.i === i);
+  if (langue === "ar") {
+    // Un mot arabe garde ses harakat (la dernière voyelle comprise) : on n'ôte que la ponctuation autour.
+    const nu = (s: string) => s.normalize("NFC").replace(/^[^\p{L}\p{M}\p{N}]+|[^\p{L}\p{M}\p{N}]+$/gu, "");
+    const forme = nu(phrase.mots[i]?.t ?? "");
+    const lemme = g?.lemme ? nu(g.lemme) : "";
+    return nouveauMot({ en: lemme || forme, fr: g?.sens ?? "", nature: g?.nature, lemme: lemme || undefined, phrase: texteDe(phrase), phraseFr: traduction, forme }, origine);
+  }
   if (langue === "fr") {
     // Texte français : le mot anglais est la traduction donnée, le français est le mot touché.
     const francais = (g?.lemme || phrase.mots[i]?.t || "").replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
@@ -108,7 +115,7 @@ export function GloseMot(p: Props) {
     cible: p.cible,
     phrase: p.phrase,
     langue,
-    rtl: false,
+    rtl: langue === "ar",
     analyse: p.analyse,
     traduction: p.traduction,
     erreur: p.erreur,

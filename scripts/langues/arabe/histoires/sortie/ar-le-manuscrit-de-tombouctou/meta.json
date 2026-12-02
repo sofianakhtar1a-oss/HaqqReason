@@ -1,0 +1,91 @@
+{
+ "id": "ar-le-manuscrit-de-tombouctou",
+ "titre": "مَخْطُوطَةُ تُنْبُكْتُو",
+ "titreFr": "Le manuscrit de Tombouctou",
+ "auteur": "HaqqReason",
+ "niveau": "B2",
+ "genre": "Mystère",
+ "resume": "Amina, étudiante, catalogue un traité d'astronomie vieux de cinq cents ans dans la bibliothèque de manuscrits de Tombouctou, quand elle s'aperçoit qu'une page a disparu. Sa seule piste : les notes minuscules d'un copiste du XVIᵉ siècle, glissées dans les marges. Réussira-t-elle à les déchiffrer avant l'arrivée d'une savante venue de Paris ?",
+ "questions": [
+  {
+   "q": "أَيْنَ تَعْمَلُ أَمِينَةُ؟",
+   "o": [
+    "فِي مَكْتَبَةِ مَخْطُوطَاتٍ قَدِيمَةٍ",
+    "فِي مَدْرَسَةٍ كَبِيرَةٍ",
+    "فِي مَتْجَرٍ لِبَيْعِ الْكُتُبِ"
+   ],
+   "i": "Relis le début de la première page.",
+   "e": "Amina travaille chaque matin dans une vieille bibliothèque de manuscrits, à Tombouctou."
+  },
+  {
+   "q": "مَاذَا لَاحَظَتْ أَمِينَةُ عِنْدَ الْوَرَقَةِ الْحَادِيَةَ عَشْرَةَ؟",
+   "o": [
+    "أَنَّ الْكَلِمَةَ فِي أَسْفَلِ الصَّفْحَةِ لَا تَتَّصِلُ بِالصَّفْحَةِ التَّالِيَةِ",
+    "أَنَّ الْحِبْرَ أَصْبَحَ أَحْمَرَ",
+    "أَنَّ الْمَخْطُوطَ مَكْتُوبٌ بِلُغَةٍ أُخْرَى"
+   ],
+   "i": "Pense au petit mot écrit en bas de page, la réclame.",
+   "e": "Le mot en bas de la page (la réclame) ne correspondait pas au premier mot de la page suivante : une page manquait."
+  },
+  {
+   "q": "مَنِ الدُّكْتُورَةُ كِلِيرُ؟",
+   "o": [
+    "عَالِمَةٌ مِنْ بَارِيسَ سَتَزُورُ الْمَكْتَبَةَ",
+    "مُدِيرَةُ الْمَكْتَبَةِ",
+    "صَدِيقَةُ أَمِينَةَ فِي الْجَامِعَةِ"
+   ],
+   "i": "Relis la lettre que lit le directeur.",
+   "e": "Claire est une spécialiste d'astronomie ancienne, qui arrive de Paris dans une semaine pour étudier le traité."
+  },
+  {
+   "q": "مَاذَا وَجَدَتْ أَمِينَةُ فِي هَوَامِشِ الْمَخْطُوطِ؟",
+   "o": [
+    "حَوَاشِيَ كَتَبَهَا النَّاسِخُ بِخَطِّهِ",
+    "رَسَائِلَ مِنَ الدُّكْتُورَةِ كِلِيرَ",
+    "أَرْقَامًا سِرِّيَّةً لِلْمَخْزَنِ"
+   ],
+   "i": "Souviens-toi de la loupe et de l'encre brune.",
+   "e": "Dans les marges, Amina a trouvé de petites notes écrites de la main du copiste Mahmoud ibn Omar, dont une à l'encre rouge qui la met sur la piste."
+  },
+  {
+   "q": "مَا الَّذِي سَاعَدَ أَمِينَةَ عَلَى فَتْحِ الْخِزَانَةِ الْقَدِيمَةِ؟",
+   "o": [
+    "مِفْتَاحٌ أَصْلَحَهُ الْعَمُّ بَكْرٌ",
+    "كَلِمَةُ سِرٍّ",
+    "مُسَاعَدَةُ الْمُرَمِّمِ يَاسِينَ"
+   ],
+   "i": "Que faisait oncle Bakr sous le palmier ?",
+   "e": "La petite clé que l'oncle Bakr avait réparée a ouvert l'armoire que personne n'arrivait à ouvrir."
+  },
+  {
+   "q": "أَيْنَ كَانَتِ الْوَرَقَةُ الْمَفْقُودَةُ مُخْتَبِئَةً؟",
+   "o": [
+    "تَحْتَ بِطَانَةِ غِلَافِ كِتَابِ الْمِيقَاتِ",
+    "بَيْنَ صَفْحَتَيْنِ مِنَ الْمَخْطُوطِ نَفْسِهِ",
+    "فِي صُنْدُوقٍ خَشَبِيٍّ عِنْدَ الْمُدِيرِ"
+   ],
+   "i": "Amina avait remarqué que la couverture était épaisse et lourde.",
+   "e": "La feuille était collée sous la doublure de la reliure du Livre des heures, qu'on a décollée à la vapeur."
+  },
+  {
+   "q": "مَاذَا كَانَ مَرْسُومًا فِي الْوَرَقَةِ الْمَفْقُودَةِ؟",
+   "o": [
+    "قَمَرٌ يَدْخُلُ ظِلَّ الْأَرْضِ",
+    "شَمْسٌ تَغِيبُ وَرَاءَ الْجِبَالِ",
+    "خَرِيطَةٌ لِمَدِينَةِ تُنْبُكْتُو"
+   ],
+   "i": "Relis la page 8, quand Yassine déplie la feuille.",
+   "e": "Au centre de la feuille, le copiste avait dessiné une lune entrant dans l'ombre de la Terre, c'est-à-dire une éclipse de lune."
+  },
+  {
+   "q": "لِمَاذَا خَبَّأَ النَّاسِخُ الْوَرَقَةَ؟",
+   "o": [
+    "لِأَنَّ الْمَاءَ أَتْلَفَ حَافَّتَهَا وَخَافَ أَنْ تَضِيعَ",
+    "لِأَنَّهُ لَمْ يُحِبَّ مَا كَتَبَهُ",
+    "لِأَنَّ حَاكِمَ الْمَدِينَةِ طَلَبَ ذَلِكَ"
+   ],
+   "i": "Lis la note du copiste sous le dessin, à la page 9.",
+   "e": "Une infiltration d'eau avait abîmé le bord de la feuille ; le copiste a craint de la perdre et l'a cachée dans une reliure, pour que la trouve quelqu'un qui aime le savoir."
+  }
+ ]
+}

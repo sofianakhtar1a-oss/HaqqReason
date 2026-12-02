@@ -1,0 +1,1584 @@
+{
+ "debut": 1,
+ "lexique": {},
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الْأَوَّلُ: صَبَاحُ الْجُمُعَةِ",
+   "titreFr": "Chapitre 1 : Le matin du vendredi",
+   "p": [
+    [
+     {
+      "ar": "اِسْتَيْقَظَ كَرِيمٌ مُبَكِّرًا يَوْمَ الْجُمُعَةِ.",
+      "fr": "Karim se réveilla tôt le vendredi.",
+      "g": {
+       "استيقظ": [
+        "se réveilla",
+        "اِسْتَيْقَظَ",
+        "v",
+        "se réveiller"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "مبكرا": [
+        "tôt",
+        "مُبَكِّرٌ",
+        "d",
+        "matinal"
+       ],
+       "يوم": [
+        "le jour de",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "الجمعة": [
+        "le vendredi",
+        "جُمُعَةٌ",
+        "n",
+        "vendredi"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ الْجَوُّ بَارِدًا، وَالسَّمَاءُ صَافِيَةً.",
+      "fr": "Il faisait frais et le ciel était dégagé.",
+      "g": {
+       "الجو": [
+        "le temps",
+        "جَوٌّ",
+        "n",
+        "temps, atmosphère"
+       ],
+       "باردا": [
+        "frais",
+        "بَارِدٌ",
+        "a",
+        "froid"
+       ],
+       "والسماء": [
+        "et le ciel",
+        "سَمَاءٌ",
+        "n",
+        "ciel"
+       ],
+       "صافية": [
+        "dégagé",
+        "صَافٍ",
+        "a",
+        "clair"
+       ]
+      }
+     },
+     {
+      "ar": "لَبِسَ مِعْطَفَهُ الصُّوفِيَّ وَنَزَلَ إِلَى الْمَطْبَخِ.",
+      "fr": "Il mit son manteau de laine et descendit à la cuisine.",
+      "g": {
+       "لبس": [
+        "mit (un vêtement)",
+        "لَبِسَ",
+        "v",
+        "porter, mettre"
+       ],
+       "معطفه": [
+        "son manteau",
+        "مِعْطَفٌ",
+        "n",
+        "manteau"
+       ],
+       "الصوفي": [
+        "de laine",
+        "صُوفِيٌّ",
+        "a",
+        "de laine"
+       ],
+       "ونزل": [
+        "et descendit",
+        "نَزَلَ",
+        "v",
+        "descendre"
+       ],
+       "المطبخ": [
+        "la cuisine",
+        "مَطْبَخٌ",
+        "n",
+        "cuisine"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَتْ أُمُّهُ تُحَضِّرُ الشَّايَ وَالْخُبْزَ.",
+      "fr": "Sa mère préparait le thé et le pain.",
+      "g": {
+       "أمه": [
+        "sa mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "تحضر": [
+        "préparait",
+        "حَضَّرَ",
+        "v",
+        "préparer"
+       ],
+       "الشاي": [
+        "le thé",
+        "شَايٌ",
+        "n",
+        "thé"
+       ],
+       "والخبز": [
+        "et le pain",
+        "خُبْزٌ",
+        "n",
+        "pain"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ أَبُوهُ: «هَيَّا يَا كَرِيمُ، سَنَبِيعُ الْخُضَارَ فِي السُّوقِ الْيَوْمَ.»",
+      "fr": "Son père dit : « Allons, Karim, nous vendrons les légumes au marché aujourd'hui. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "أبوه": [
+        "son père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "هيا": [
+        "allons !",
+        "هَيَّا",
+        "x"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "سنبيع": [
+        "nous vendrons",
+        "بَاعَ",
+        "v",
+        "vendre"
+       ],
+       "الخضار": [
+        "les légumes",
+        "خُضَارٌ",
+        "n",
+        "légumes"
+       ],
+       "السوق": [
+        "le marché",
+        "سُوقٌ",
+        "n",
+        "marché"
+       ],
+       "اليوم": [
+        "aujourd'hui",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ]
+      }
+     },
+     {
+      "ar": "ضَحِكَ كَرِيمٌ وَقَالَ: «أَنَا جَاهِزٌ يَا أَبِي!»",
+      "fr": "Karim rit et dit : « Je suis prêt, papa ! »",
+      "g": {
+       "ضحك": [
+        "rit",
+        "ضَحِكَ",
+        "v",
+        "rire"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "جاهز": [
+        "prêt",
+        "جَاهِزٌ",
+        "a",
+        "prêt"
+       ],
+       "أبي": [
+        "mon père, papa",
+        "أَبٌ",
+        "n",
+        "père"
+       ]
+      }
+     },
+     {
+      "ar": "شَرِبَا كَأْسَ شَايٍ سَاخِنٍ وَأَكَلَا قِطْعَةَ خُبْزٍ.",
+      "fr": "Ils burent un verre de thé chaud et mangèrent un morceau de pain.",
+      "g": {
+       "شربا": [
+        "ils burent",
+        "شَرِبَ",
+        "v",
+        "boire"
+       ],
+       "كأس": [
+        "un verre de",
+        "كَأْسٌ",
+        "n",
+        "verre"
+       ],
+       "شاي": [
+        "thé",
+        "شَايٌ",
+        "n",
+        "thé"
+       ],
+       "ساخن": [
+        "chaud",
+        "سَاخِنٌ",
+        "a",
+        "chaud"
+       ],
+       "وأكلا": [
+        "et ils mangèrent",
+        "أَكَلَ",
+        "v",
+        "manger"
+       ],
+       "قطعة": [
+        "un morceau de",
+        "قِطْعَةٌ",
+        "n",
+        "morceau"
+       ],
+       "خبز": [
+        "de pain",
+        "خُبْزٌ",
+        "n",
+        "pain"
+       ]
+      }
+     },
+     {
+      "ar": "وَضَعَا فِي الْعَرَبَةِ صَنَادِيقَ مِنَ الطَّمَاطِمِ وَالْبَصَلِ وَالْجَزَرِ.",
+      "fr": "Ils posèrent dans la charrette des caisses de tomates, d'oignons et de carottes.",
+      "g": {
+       "وضعا": [
+        "ils posèrent",
+        "وَضَعَ",
+        "v",
+        "poser, mettre"
+       ],
+       "العربة": [
+        "la charrette",
+        "عَرَبَةٌ",
+        "n",
+        "charrette"
+       ],
+       "صناديق": [
+        "des caisses de",
+        "صُنْدُوقٌ",
+        "n",
+        "caisse, boîte"
+       ],
+       "الطماطم": [
+        "les tomates",
+        "طَمَاطِمُ",
+        "n",
+        "tomates"
+       ],
+       "والبصل": [
+        "et les oignons",
+        "بَصَلٌ",
+        "n",
+        "oignon"
+       ],
+       "والجزر": [
+        "et les carottes",
+        "جَزَرٌ",
+        "n",
+        "carotte"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ كَرِيمٌ: «الطَّمَاطِمُ حَمْرَاءُ جِدًّا هَذَا الصَّبَاحَ!»",
+      "fr": "Karim dit : « Les tomates sont très rouges ce matin ! »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "الطماطم": [
+        "les tomates",
+        "طَمَاطِمُ",
+        "n",
+        "tomates"
+       ],
+       "حمراء": [
+        "rouges",
+        "أَحْمَرُ",
+        "a",
+        "rouge"
+       ],
+       "الصباح": [
+        "le matin",
+        "صَبَاحٌ",
+        "n",
+        "matin"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ خَرَجَا مِنَ الْبَيْتِ وَالشَّمْسُ تَطْلُعُ.",
+      "fr": "Puis ils sortirent de la maison pendant que le soleil se levait.",
+      "g": {
+       "خرجا": [
+        "ils sortirent",
+        "خَرَجَ",
+        "v",
+        "sortir"
+       ],
+       "البيت": [
+        "la maison",
+        "بَيْتٌ",
+        "n",
+        "maison"
+       ],
+       "والشمس": [
+        "pendant que le soleil",
+        "شَمْسٌ",
+        "n",
+        "soleil"
+       ],
+       "تطلع": [
+        "se levait",
+        "طَلَعَ",
+        "v",
+        "se lever (astre)"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ الطَّرِيقُ إِلَى السُّوقِ طَوِيلًا.",
+      "fr": "La route vers le marché était longue.",
+      "g": {
+       "الطريق": [
+        "la route",
+        "طَرِيقٌ",
+        "n",
+        "route"
+       ],
+       "السوق": [
+        "le marché",
+        "سُوقٌ",
+        "n",
+        "marché"
+       ],
+       "طويلا": [
+        "longue",
+        "طَوِيلٌ",
+        "a",
+        "long"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّانِي: فِي السُّوقِ",
+   "titreFr": "Chapitre 2 : Au marché",
+   "p": [
+    [
+     {
+      "ar": "وَصَلَا إِلَى السُّوقِ قَبْلَ الثَّامِنَةِ.",
+      "fr": "Ils arrivèrent au marché avant huit heures.",
+      "g": {
+       "وصلا": [
+        "ils arrivèrent",
+        "وَصَلَ",
+        "v",
+        "arriver"
+       ],
+       "السوق": [
+        "le marché",
+        "سُوقٌ",
+        "n",
+        "marché"
+       ],
+       "الثامنة": [
+        "huit heures (la huitième heure)",
+        "ثَامِنٌ",
+        "a",
+        "huitième"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ السُّوقُ كَبِيرًا وَمَلِيئًا بِالنَّاسِ.",
+      "fr": "Le marché était grand et plein de monde.",
+      "g": {
+       "السوق": [
+        "le marché",
+        "سُوقٌ",
+        "n",
+        "marché"
+       ],
+       "كبيرا": [
+        "grand",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ],
+       "ومليئا": [
+        "et plein",
+        "مَلِيءٌ",
+        "a",
+        "plein"
+       ],
+       "بالناس": [
+        "de monde",
+        "نَاسٌ",
+        "n",
+        "gens"
+       ]
+      }
+     },
+     {
+      "ar": "رَتَّبَ الْأَبُ الْخُضَارَ عَلَى الطَّاوِلَةِ الْخَشَبِيَّةِ.",
+      "fr": "Le père rangea les légumes sur la table en bois.",
+      "g": {
+       "رتب": [
+        "rangea",
+        "رَتَّبَ",
+        "v",
+        "ranger"
+       ],
+       "الأب": [
+        "le père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "الخضار": [
+        "les légumes",
+        "خُضَارٌ",
+        "n",
+        "légumes"
+       ],
+       "الطاولة": [
+        "la table",
+        "طَاوِلَةٌ",
+        "n",
+        "table"
+       ],
+       "الخشبية": [
+        "en bois",
+        "خَشَبِيٌّ",
+        "a",
+        "en bois"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ وَضَعَ فِي الْوَسَطِ صُنْدُوقَ الْمَالِ الْأَخْضَرَ.",
+      "fr": "Puis il posa au milieu la boîte verte de l'argent.",
+      "g": {
+       "وضع": [
+        "posa",
+        "وَضَعَ",
+        "v",
+        "poser, mettre"
+       ],
+       "الوسط": [
+        "le milieu",
+        "وَسَطٌ",
+        "n",
+        "milieu"
+       ],
+       "صندوق": [
+        "la boîte de",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ],
+       "المال": [
+        "l'argent",
+        "مَالٌ",
+        "n",
+        "argent"
+       ],
+       "الأخضر": [
+        "vert",
+        "أَخْضَرُ",
+        "a",
+        "vert"
+       ]
+      }
+     },
+     {
+      "ar": "وَعَلَّقَ الْأَبُ مِيزَانًا قَدِيمًا فَوْقَ الطَّاوِلَةِ.",
+      "fr": "Il suspendit une vieille balance au-dessus de la table.",
+      "g": {
+       "وعلق": [
+        "et suspendit",
+        "عَلَّقَ",
+        "v",
+        "suspendre"
+       ],
+       "الأب": [
+        "le père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "ميزانا": [
+        "une balance",
+        "مِيزَانٌ",
+        "n",
+        "balance"
+       ],
+       "قديما": [
+        "vieille",
+        "قَدِيمٌ",
+        "a",
+        "ancien, vieux"
+       ],
+       "الطاولة": [
+        "la table",
+        "طَاوِلَةٌ",
+        "n",
+        "table"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ لِكَرِيمٍ: «اِنْتَبِهْ لِهَذَا الصُّنْدُوقِ، فَفِيهِ مَالُنَا.»",
+      "fr": "Il dit à Karim : « Fais attention à cette boîte, car notre argent est dedans. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "لكريم": [
+        "à Karim",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "انتبه": [
+        "fais attention",
+        "اِنْتَبَهَ",
+        "v",
+        "faire attention"
+       ],
+       "لهذا": [
+        "à ce",
+        "هَذَا",
+        "t",
+        "ce"
+       ],
+       "الصندوق": [
+        "la boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ],
+       "ففيه": [
+        "car dedans",
+        "فِي",
+        "r",
+        "dans"
+       ],
+       "مالنا": [
+        "notre argent",
+        "مَالٌ",
+        "n",
+        "argent"
+       ]
+      }
+     },
+     {
+      "ar": "بَدَأَ النَّاسُ يَشْتَرُونَ، وَكَرِيمٌ يُنَادِي بِصَوْتٍ عَالٍ.",
+      "fr": "Les gens commencèrent à acheter, et Karim criait à haute voix.",
+      "g": {
+       "بدأ": [
+        "commença",
+        "بَدَأَ",
+        "v",
+        "commencer"
+       ],
+       "الناس": [
+        "les gens",
+        "نَاسٌ",
+        "n",
+        "gens"
+       ],
+       "يشترون": [
+        "achetaient",
+        "اِشْتَرَى",
+        "v",
+        "acheter"
+       ],
+       "وكريم": [
+        "et Karim",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "ينادي": [
+        "appelait",
+        "نَادَى",
+        "v",
+        "appeler"
+       ],
+       "بصوت": [
+        "d'une voix",
+        "صَوْتٌ",
+        "n",
+        "voix"
+       ],
+       "عال": [
+        "haute",
+        "عَالٍ",
+        "a",
+        "haut"
+       ]
+      }
+     },
+     {
+      "ar": "«طَمَاطِمُ طَازَجَةٌ! جَزَرٌ حُلْوٌ! بَصَلٌ رَخِيصٌ!»",
+      "fr": "« Des tomates fraîches ! Des carottes sucrées ! Des oignons bon marché ! »",
+      "g": {
+       "طماطم": [
+        "des tomates",
+        "طَمَاطِمُ",
+        "n",
+        "tomates"
+       ],
+       "طازجة": [
+        "fraîches",
+        "طَازَجٌ",
+        "a",
+        "frais"
+       ],
+       "جزر": [
+        "des carottes",
+        "جَزَرٌ",
+        "n",
+        "carotte"
+       ],
+       "حلو": [
+        "sucrées",
+        "حُلْوٌ",
+        "a",
+        "sucré, doux"
+       ],
+       "بصل": [
+        "des oignons",
+        "بَصَلٌ",
+        "n",
+        "oignon"
+       ],
+       "رخيص": [
+        "bon marché",
+        "رَخِيصٌ",
+        "a",
+        "bon marché"
+       ]
+      }
+     },
+     {
+      "ar": "جَاءَتْ عَجُوزٌ طَيِّبَةٌ وَاشْتَرَتْ كِيلُوَيْنِ مِنَ الطَّمَاطِمِ.",
+      "fr": "Une gentille vieille dame vint et acheta deux kilos de tomates.",
+      "g": {
+       "جاءت": [
+        "vint",
+        "جَاءَ",
+        "v",
+        "venir"
+       ],
+       "عجوز": [
+        "une vieille dame",
+        "عَجُوزٌ",
+        "n",
+        "vieille dame"
+       ],
+       "طيبة": [
+        "gentille",
+        "طَيِّبٌ",
+        "a",
+        "bon, gentil"
+       ],
+       "واشترت": [
+        "et acheta",
+        "اِشْتَرَى",
+        "v",
+        "acheter"
+       ],
+       "كيلوين": [
+        "deux kilos de",
+        "كِيلُو",
+        "n",
+        "kilo"
+       ],
+       "الطماطم": [
+        "les tomates",
+        "طَمَاطِمُ",
+        "n",
+        "tomates"
+       ]
+      }
+     },
+     {
+      "ar": "أَعْطَتْهُ نُقُودًا فَوَضَعَهَا كَرِيمٌ فِي الصُّنْدُوقِ.",
+      "fr": "Elle lui donna de l'argent et Karim le mit dans la boîte.",
+      "g": {
+       "أعطته": [
+        "lui donna",
+        "أَعْطَى",
+        "v",
+        "donner"
+       ],
+       "نقودا": [
+        "de l'argent",
+        "نُقُودٌ",
+        "n",
+        "argent, pièces"
+       ],
+       "فوضعها": [
+        "et le mit",
+        "وَضَعَ",
+        "v",
+        "poser, mettre"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "الصندوق": [
+        "la boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ الْأَبُ: «أَحْسَنْتَ يَا كَرِيمُ، أَنْتَ بَائِعٌ مَاهِرٌ!»",
+      "fr": "Le père dit : « Bravo, Karim, tu es un vendeur habile ! »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "الأب": [
+        "le père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "أحسنت": [
+        "bravo (tu as bien fait)",
+        "أَحْسَنَ",
+        "v",
+        "bien faire"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "بائع": [
+        "un vendeur",
+        "بَائِعٌ",
+        "n",
+        "vendeur"
+       ],
+       "ماهر": [
+        "habile",
+        "مَاهِرٌ",
+        "a",
+        "habile"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّالِثُ: الصُّنْدُوقُ الضَّائِعُ",
+   "titreFr": "Chapitre 3 : La boîte disparue",
+   "p": [
+    [
+     {
+      "ar": "مَرَّتْ ثَلَاثُ سَاعَاتٍ وَبَاعَا كَثِيرًا مِنَ الْخُضَارِ.",
+      "fr": "Trois heures passèrent et ils vendirent beaucoup de légumes.",
+      "g": {
+       "مرت": [
+        "passèrent",
+        "مَرَّ",
+        "v",
+        "passer"
+       ],
+       "ثلاث": [
+        "trois",
+        "ثَلَاثٌ",
+        "n",
+        "trois"
+       ],
+       "ساعات": [
+        "heures",
+        "سَاعَةٌ",
+        "n",
+        "heure"
+       ],
+       "وباعا": [
+        "et ils vendirent",
+        "بَاعَ",
+        "v",
+        "vendre"
+       ],
+       "كثيرا": [
+        "beaucoup",
+        "كَثِيرٌ",
+        "a",
+        "beaucoup"
+       ],
+       "الخضار": [
+        "les légumes",
+        "خُضَارٌ",
+        "n",
+        "légumes"
+       ]
+      }
+     },
+     {
+      "ar": "أَصْبَحَتِ الشَّمْسُ دَافِئَةً وَالنَّاسُ يَتَجَوَّلُونَ فِي كُلِّ مَكَانٍ.",
+      "fr": "Le soleil devint doux et les gens se promenaient partout.",
+      "g": {
+       "أصبحت": [
+        "devint",
+        "أَصْبَحَ",
+        "v",
+        "devenir"
+       ],
+       "الشمس": [
+        "le soleil",
+        "شَمْسٌ",
+        "n",
+        "soleil"
+       ],
+       "دافئة": [
+        "douce",
+        "دَافِئٌ",
+        "a",
+        "tiède, doux"
+       ],
+       "والناس": [
+        "et les gens",
+        "نَاسٌ",
+        "n",
+        "gens"
+       ],
+       "يتجولون": [
+        "se promenaient",
+        "تَجَوَّلَ",
+        "v",
+        "se promener"
+       ],
+       "مكان": [
+        "endroit",
+        "مَكَانٌ",
+        "n",
+        "endroit"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ كَرِيمٌ سَعِيدًا، فَالزَّبَائِنُ كَثِيرُونَ.",
+      "fr": "Karim était heureux, car les clients étaient nombreux.",
+      "g": {
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "سعيدا": [
+        "heureux",
+        "سَعِيدٌ",
+        "a",
+        "heureux"
+       ],
+       "فالزبائن": [
+        "car les clients",
+        "زَبُونٌ",
+        "n",
+        "client"
+       ],
+       "كثيرون": [
+        "nombreux",
+        "كَثِيرٌ",
+        "a",
+        "nombreux"
+       ]
+      }
+     },
+     {
+      "ar": "عِنْدَ الظُّهْرِ أَرَادَ الْأَبُ أَنْ يَشْتَرِيَ خُبْزًا وَجُبْنًا لِلْغَدَاءِ.",
+      "fr": "Vers midi, le père voulut acheter du pain et du fromage pour le déjeuner.",
+      "g": {
+       "الظهر": [
+        "midi",
+        "ظُهْرٌ",
+        "n",
+        "midi"
+       ],
+       "أراد": [
+        "voulut",
+        "أَرَادَ",
+        "v",
+        "vouloir"
+       ],
+       "الأب": [
+        "le père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "يشتري": [
+        "acheter",
+        "اِشْتَرَى",
+        "v",
+        "acheter"
+       ],
+       "خبزا": [
+        "du pain",
+        "خُبْزٌ",
+        "n",
+        "pain"
+       ],
+       "وجبنا": [
+        "et du fromage",
+        "جُبْنٌ",
+        "n",
+        "fromage"
+       ],
+       "للغداء": [
+        "pour le déjeuner",
+        "غَدَاءٌ",
+        "n",
+        "déjeuner"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ: «يَا كَرِيمُ، أَعْطِنِي الصُّنْدُوقَ مِنْ فَضْلِكَ.»",
+      "fr": "Il dit : « Karim, donne-moi la boîte, s'il te plaît. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "أعطني": [
+        "donne-moi",
+        "أَعْطَى",
+        "v",
+        "donner"
+       ],
+       "الصندوق": [
+        "la boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ],
+       "فضلك": [
+        "ta faveur",
+        "فَضْلٌ",
+        "n",
+        "faveur"
+       ]
+      }
+     },
+     {
+      "ar": "نَظَرَ كَرِيمٌ إِلَى الطَّاوِلَةِ فَلَمْ يَجِدِ الصُّنْدُوقَ!",
+      "fr": "Karim regarda la table et ne trouva pas la boîte !",
+      "g": {
+       "نظر": [
+        "regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "الطاولة": [
+        "la table",
+        "طَاوِلَةٌ",
+        "n",
+        "table"
+       ],
+       "فلم": [
+        "et ne… pas",
+        "لَمْ",
+        "x",
+        "ne… pas"
+       ],
+       "يجد": [
+        "trouva",
+        "وَجَدَ",
+        "v",
+        "trouver"
+       ],
+       "الصندوق": [
+        "la boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ]
+      }
+     },
+     {
+      "ar": "بَحَثَ تَحْتَ الطَّاوِلَةِ وَبَيْنَ الصَّنَادِيقِ وَخَلْفَ الْعَرَبَةِ.",
+      "fr": "Il chercha sous la table, entre les caisses et derrière la charrette.",
+      "g": {
+       "بحث": [
+        "chercha",
+        "بَحَثَ",
+        "v",
+        "chercher"
+       ],
+       "الطاولة": [
+        "la table",
+        "طَاوِلَةٌ",
+        "n",
+        "table"
+       ],
+       "وبين": [
+        "et entre",
+        "بَيْنَ",
+        "r",
+        "entre"
+       ],
+       "الصناديق": [
+        "les caisses",
+        "صُنْدُوقٌ",
+        "n",
+        "caisse, boîte"
+       ],
+       "وخلف": [
+        "et derrière",
+        "خَلْفَ",
+        "r",
+        "derrière"
+       ],
+       "العربة": [
+        "la charrette",
+        "عَرَبَةٌ",
+        "n",
+        "charrette"
+       ]
+      }
+     },
+     {
+      "ar": "لَكِنَّ الصُّنْدُوقَ الْأَخْضَرَ لَمْ يَكُنْ هُنَاكَ.",
+      "fr": "Mais la boîte verte n'était pas là.",
+      "g": {
+       "الصندوق": [
+        "la boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ],
+       "الأخضر": [
+        "vert",
+        "أَخْضَرُ",
+        "a",
+        "vert"
+       ],
+       "يكن": [
+        "était",
+        "كَانَ",
+        "v",
+        "être"
+       ]
+      }
+     },
+     {
+      "ar": "حَزِنَ الْأَبُ وَقَالَ بِصَوْتٍ خَافِتٍ: «أَيْنَ ذَهَبَ الصُّنْدُوقُ؟»",
+      "fr": "Le père devint triste et dit d'une voix basse : « Où est passée la boîte ? »",
+      "g": {
+       "حزن": [
+        "devint triste",
+        "حَزِنَ",
+        "v",
+        "être triste"
+       ],
+       "الأب": [
+        "le père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "بصوت": [
+        "d'une voix",
+        "صَوْتٌ",
+        "n",
+        "voix"
+       ],
+       "خافت": [
+        "basse",
+        "خَافِتٌ",
+        "a",
+        "faible, bas"
+       ],
+       "ذهب": [
+        "est allé",
+        "ذَهَبَ",
+        "v",
+        "aller"
+       ],
+       "الصندوق": [
+        "la boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ فِيهِ مَالُ الْأُسْبُوعِ كُلِّهِ!",
+      "fr": "Elle contenait l'argent de toute la semaine !",
+      "g": {
+       "فيه": [
+        "il y avait en elle",
+        "فِي",
+        "r"
+       ],
+       "مال": [
+        "l'argent de",
+        "مَالٌ",
+        "n",
+        "argent"
+       ],
+       "الأسبوع": [
+        "la semaine",
+        "أُسْبُوعٌ",
+        "n",
+        "semaine"
+       ],
+       "كله": [
+        "tout entier",
+        "كُلٌّ",
+        "n",
+        "tout"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الرَّابِعُ: كَرِيمٌ يَبْحَثُ",
+   "titreFr": "Chapitre 4 : Karim cherche",
+   "p": [
+    [
+     {
+      "ar": "قَالَ كَرِيمٌ: «لَا تَحْزَنْ يَا أَبِي، سَأَجِدُهُ!»",
+      "fr": "Karim dit : « Ne sois pas triste, papa, je la trouverai ! »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "تحزن": [
+        "sois triste",
+        "حَزِنَ",
+        "v",
+        "être triste"
+       ],
+       "أبي": [
+        "mon père, papa",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "سأجده": [
+        "je le trouverai",
+        "وَجَدَ",
+        "v",
+        "trouver"
+       ]
+      }
+     },
+     {
+      "ar": "تَذَكَّرَ أَنَّ الصُّنْدُوقَ كَانَ عَلَى الطَّاوِلَةِ قَبْلَ نِصْفِ سَاعَةٍ.",
+      "fr": "Il se rappela que la boîte était sur la table une demi-heure plus tôt.",
+      "g": {
+       "تذكر": [
+        "se rappela",
+        "تَذَكَّرَ",
+        "v",
+        "se rappeler"
+       ],
+       "الصندوق": [
+        "la boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ],
+       "الطاولة": [
+        "la table",
+        "طَاوِلَةٌ",
+        "n",
+        "table"
+       ],
+       "نصف": [
+        "une demi-",
+        "نِصْفٌ",
+        "n",
+        "moitié"
+       ],
+       "ساعة": [
+        "heure",
+        "سَاعَةٌ",
+        "n",
+        "heure"
+       ]
+      }
+     },
+     {
+      "ar": "نَظَرَ حَوْلَهُ فَرَأَى تُجَّارًا كَثِيرِينَ.",
+      "fr": "Il regarda autour de lui et vit de nombreux commerçants.",
+      "g": {
+       "نظر": [
+        "regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "حوله": [
+        "autour de lui",
+        "حَوْلَ",
+        "r",
+        "autour de"
+       ],
+       "فرأى": [
+        "et vit",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "تجارا": [
+        "des commerçants",
+        "تَاجِرٌ",
+        "n",
+        "commerçant"
+       ],
+       "كثيرين": [
+        "nombreux",
+        "كَثِيرٌ",
+        "a",
+        "nombreux"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ الْجَمِيعُ مَشْغُولِينَ بِالْبَيْعِ.",
+      "fr": "Tous étaient occupés à vendre.",
+      "g": {
+       "الجميع": [
+        "tous",
+        "جَمِيعٌ",
+        "n",
+        "tous"
+       ],
+       "مشغولين": [
+        "occupés",
+        "مَشْغُولٌ",
+        "a",
+        "occupé"
+       ],
+       "بالبيع": [
+        "à vendre",
+        "بَيْعٌ",
+        "n",
+        "vente"
+       ]
+      }
+     },
+     {
+      "ar": "فَقَرَّرَ أَنْ يَسْأَلَ التُّجَّارَ الَّذِينَ حَوْلَهُ.",
+      "fr": "Alors il décida de demander aux commerçants qui étaient autour de lui.",
+      "g": {
+       "فقرر": [
+        "alors il décida",
+        "قَرَّرَ",
+        "v",
+        "décider"
+       ],
+       "يسأل": [
+        "demander",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "التجار": [
+        "les commerçants",
+        "تَاجِرٌ",
+        "n",
+        "commerçant"
+       ],
+       "حوله": [
+        "autour de lui",
+        "حَوْلَ",
+        "r",
+        "autour de"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ يُوسُفُ يَبِيعُ التُّفَّاحَ وَالْبُرْتُقَالَ بِجَانِبِهِمَا.",
+      "fr": "Youssef vendait des pommes et des oranges à côté d'eux.",
+      "g": {
+       "يوسف": [
+        "Youssef (prénom)",
+        "يُوسُفُ",
+        "np"
+       ],
+       "يبيع": [
+        "vendait",
+        "بَاعَ",
+        "v",
+        "vendre"
+       ],
+       "التفاح": [
+        "les pommes",
+        "تُفَّاحٌ",
+        "n",
+        "pommes"
+       ],
+       "والبرتقال": [
+        "et les oranges",
+        "بُرْتُقَالٌ",
+        "n",
+        "orange"
+       ],
+       "بجانبهما": [
+        "à côté d'eux",
+        "جَانِبٌ",
+        "n",
+        "côté"
+       ]
+      }
+     },
+     {
+      "ar": "سَأَلَهُ كَرِيمٌ: «يَا عَمِّي يُوسُفُ، هَلْ رَأَيْتَ صُنْدُوقًا أَخْضَرَ؟»",
+      "fr": "Karim lui demanda : « Oncle Youssef, as-tu vu une boîte verte ? »",
+      "g": {
+       "سأله": [
+        "lui demanda",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "عمي": [
+        "mon oncle",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "يوسف": [
+        "Youssef (prénom)",
+        "يُوسُفُ",
+        "np"
+       ],
+       "رأيت": [
+        "j'ai vu",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "صندوقا": [
+        "une boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ],
+       "أخضر": [
+        "verte",
+        "أَخْضَرُ",
+        "a",
+        "vert"
+       ]
+      }
+     },
+     {
+      "ar": "فَكَّرَ يُوسُفُ قَلِيلًا ثُمَّ قَالَ: «لَا، لَمْ أَرَ شَيْئًا.»",
+      "fr": "Youssef réfléchit un peu puis dit : « Non, je n'ai rien vu. »",
+      "g": {
+       "فكر": [
+        "réfléchit",
+        "فَكَّرَ",
+        "v",
+        "réfléchir"
+       ],
+       "يوسف": [
+        "Youssef (prénom)",
+        "يُوسُفُ",
+        "np"
+       ],
+       "قليلا": [
+        "un peu",
+        "قَلِيلٌ",
+        "a",
+        "peu"
+       ],
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "أر": [
+        "ai vu",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "شيئا": [
+        "rien",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ]
+      }
+     },
+     {
+      "ar": "حَزِنَ كَرِيمٌ وَنَظَرَ إِلَى الْأَرْضِ.",
+      "fr": "Karim s'attrista et regarda par terre.",
+      "g": {
+       "حزن": [
+        "devint triste",
+        "حَزِنَ",
+        "v",
+        "être triste"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "ونظر": [
+        "et regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "الأرض": [
+        "le sol",
+        "أَرْضٌ",
+        "n",
+        "terre, sol"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ ضَرَبَ يُوسُفُ جَبْهَتَهُ بِيَدِهِ وَقَالَ: «اِنْتَظِرْ!»",
+      "fr": "Puis Youssef se frappa le front de la main et dit : « Attends ! »",
+      "g": {
+       "ضرب": [
+        "frappa",
+        "ضَرَبَ",
+        "v",
+        "frapper"
+       ],
+       "يوسف": [
+        "Youssef (prénom)",
+        "يُوسُفُ",
+        "np"
+       ],
+       "جبهته": [
+        "son front",
+        "جَبْهَةٌ",
+        "n",
+        "front"
+       ],
+       "بيده": [
+        "de sa main",
+        "يَدٌ",
+        "n",
+        "main"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "انتظر": [
+        "attends",
+        "اِنْتَظَرَ",
+        "v",
+        "attendre"
+       ]
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}

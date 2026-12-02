@@ -1,0 +1,886 @@
+{
+ "ar-nombres": [
+  {
+   "d": 1,
+   "q": "« Trois hommes » se dit : ___ رِجَالٍ.",
+   "o": [
+    "ثَلَاثَةُ",
+    "ثَلَاثُ",
+    "ثَلَاثُونَ"
+   ],
+   "i": "رَجُلٌ est masculin : le nombre fait le contraire.",
+   "e": "Compté masculin : nombre avec ـَةُ."
+  },
+  {
+   "d": 1,
+   "q": "« Trois filles » se dit : ___ بَنَاتٍ.",
+   "o": [
+    "ثَلَاثُ",
+    "ثَلَاثَةُ",
+    "ثَلَاثُونَ"
+   ],
+   "i": "بِنْتٌ est féminin : le nombre fait le contraire.",
+   "e": "Compté féminin : nombre sans ـَة."
+  },
+  {
+   "d": 1,
+   "q": "Après مِائَةٌ, le compté est…",
+   "o": [
+    "un singulier au génitif",
+    "un pluriel au génitif",
+    "un singulier à l'accusatif"
+   ],
+   "i": "Après 100 et 1000, il revient au génitif.",
+   "e": "مِائَةُ كِتَابٍ : singulier génitif."
+  },
+  {
+   "d": 2,
+   "q": "« Sept stylos » se dit : ___ أَقْلَامٍ.",
+   "o": [
+    "سَبْعَةُ",
+    "سَبْعُ",
+    "سَبْعُونَ"
+   ],
+   "i": "قَلَمٌ est masculin.",
+   "e": "Compté masculin : nombre avec ـَةُ."
+  },
+  {
+   "d": 2,
+   "q": "« Dix femmes » se dit : ___ نِسَاءٍ.",
+   "o": [
+    "عَشْرُ",
+    "عَشَرَةُ",
+    "عِشْرُونَ"
+   ],
+   "i": "نِسَاءٌ est féminin.",
+   "e": "Compté féminin : nombre sans ـَة, عَشْرُ."
+  },
+  {
+   "d": 3,
+   "q": "« Quinze livres » : خَمْسَةَ عَشَرَ ___.",
+   "o": [
+    "كِتَابًا",
+    "كُتُبٍ",
+    "كِتَابٍ"
+   ],
+   "i": "De 11 à 99, le compté est…",
+   "e": "Singulier accusatif."
+  },
+  {
+   "d": 3,
+   "q": "« Quarante élèves » : أَرْبَعُونَ ___.",
+   "o": [
+    "طَالِبًا",
+    "طُلَّابٍ",
+    "الطُّلَّابُ"
+   ],
+   "i": "Le compté de 40 est un singulier accusatif.",
+   "e": "أَرْبَعُونَ طَالِبًا."
+  },
+  {
+   "d": 3,
+   "q": "« Mille mosquées » : أَلْفُ ___.",
+   "o": [
+    "مَسْجِدٍ",
+    "مَسَاجِدَ",
+    "مَسْجِدًا"
+   ],
+   "i": "Après أَلْفٌ : singulier au génitif.",
+   "e": "أَلْفُ مَسْجِدٍ."
+  },
+  {
+   "d": 2,
+   "q": "Écris « cinq » devant des stylos (أَقْلَامٌ, masculin).",
+   "r": [
+    "خَمْسَةُ",
+    "خمسة"
+   ],
+   "i": "Compté masculin : nombre avec ـَةُ.",
+   "e": "خَمْسَةُ أَقْلَامٍ."
+  },
+  {
+   "d": 3,
+   "q": "Écris « trois » devant des voitures (سَيَّارَاتٌ, féminin).",
+   "r": [
+    "ثَلَاثُ",
+    "ثلاث"
+   ],
+   "i": "Compté féminin : le nombre perd sa terminaison en ـَة.",
+   "e": "ثَلَاثُ سَيَّارَاتٍ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le nombre.",
+   "p": "جَاءَ *ثَلَاثَةُ رِجَالٍ.",
+   "i": "C'est le mot qui dit combien.",
+   "e": "ثَلَاثَةُ est le nombre."
+  },
+  {
+   "d": 2,
+   "q": "Touche le compté.",
+   "p": "عِنْدِي عِشْرُونَ *كِتَابًا.",
+   "i": "C'est le nom qui suit le nombre.",
+   "e": "كِتَابًا : singulier accusatif."
+  },
+  {
+   "d": 1,
+   "q": "Remets la phrase dans l'ordre : j'ai trois livres.",
+   "m": [
+    "عِنْدِي",
+    "ثَلَاثَةُ",
+    "كُتُبٍ"
+   ],
+   "fin": ".",
+   "i": "Nombre, puis pluriel au génitif.",
+   "e": "عِنْدِي ثَلَاثَةُ كُتُبٍ."
+  },
+  {
+   "d": 2,
+   "q": "Remets la phrase dans l'ordre : dans la classe, il y a vingt élèves.",
+   "m": [
+    "فِي",
+    "الْفَصْلِ",
+    "عِشْرُونَ",
+    "طَالِبًا"
+   ],
+   "fin": ".",
+   "i": "Lieu, puis nombre et compté.",
+   "e": "فِي الْفَصْلِ عِشْرُونَ طَالِبًا."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "جَاءَ ثَلَاثُ رِجَالٍ.",
+   "r": [
+    "جَاءَ ثَلَاثَةُ رِجَالٍ.",
+    "جَاءَ ثَلَاثَةُ رِجَالٍ",
+    "جاء ثلاثة رجال.",
+    "جاء ثلاثة رجال"
+   ],
+   "i": "Les hommes sont masculins : que fait le nombre ?",
+   "e": "Compté masculin : nombre avec ـَةُ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "عِنْدِي عِشْرُونَ كُتُبٍ.",
+   "r": [
+    "عِنْدِي عِشْرُونَ كِتَابًا.",
+    "عِنْدِي عِشْرُونَ كِتَابًا",
+    "عندي عشرون كتابا.",
+    "عندي عشرون كتابا"
+   ],
+   "i": "Après 20 : le compté est singulier accusatif.",
+   "e": "كِتَابًا."
+  }
+ ],
+ "ar-hal": [
+  {
+   "d": 1,
+   "q": "Complète : « جَاءَ الْوَلَدُ ___ » (en courant).",
+   "o": [
+    "رَاكِضًا",
+    "رَاكِضٌ",
+    "رَاكِضٍ"
+   ],
+   "i": "Le حَالٌ est à l'accusatif.",
+   "e": "Tanwîn fatha."
+  },
+  {
+   "d": 1,
+   "q": "Le حَالٌ est au…",
+   "o": [
+    "accusatif",
+    "nominatif",
+    "génitif"
+   ],
+   "i": "Tanwîn fatha.",
+   "e": "Le حَالٌ est un mot à l'accusatif."
+  },
+  {
+   "d": 1,
+   "q": "Complète : « جَاءَتِ الْبِنْتُ ___ » (souriante).",
+   "o": [
+    "مُبْتَسِمَةً",
+    "مُبْتَسِمًا",
+    "مُبْتَسِمَةٌ"
+   ],
+   "i": "La fille : féminin.",
+   "e": "Le حَالٌ s'accorde."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « رَجَعَ الطُّلَّابُ ___ » (heureux).",
+   "o": [
+    "فَرِحِينَ",
+    "فَرِحُونَ",
+    "فَرِحَيْنِ"
+   ],
+   "i": "Pluriel masculin sain à l'accusatif.",
+   "e": "ـِينَ."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « رَأَيْتُ الْمُعَلِّمَةَ ___ » (debout).",
+   "o": [
+    "وَاقِفَةً",
+    "وَاقِفَةٌ",
+    "وَاقِفًا"
+   ],
+   "i": "L'enseignante : féminin.",
+   "e": "Féminin accusatif."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « دَخَلَ الطَّالِبَانِ ___ » (riant).",
+   "o": [
+    "ضَاحِكَيْنِ",
+    "ضَاحِكَانِ",
+    "ضَاحِكًا"
+   ],
+   "i": "Duel à l'accusatif.",
+   "e": "ـَيْنِ."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase contient un حَالٌ ?",
+   "o": [
+    "جَاءَ الرَّجُلُ مُسْرِعًا",
+    "جَاءَ رَجُلٌ مُسْرِعٌ",
+    "جَاءَ الرَّجُلُ الْمُسْرِعُ"
+   ],
+   "i": "Cherche un mot indéfini à l'accusatif.",
+   "e": "مُسْرِعًا : accusatif indéfini."
+  },
+  {
+   "d": 3,
+   "q": "Dans « جَاءَ الرَّجُلُ رَاكِبًا », qui est décrit par رَاكِبًا ?",
+   "o": [
+    "الرَّجُلُ",
+    "جَاءَ",
+    "رَاكِبًا"
+   ],
+   "i": "Qui est monté ?",
+   "e": "L'homme."
+  },
+  {
+   "d": 2,
+   "q": "Écris le حَالٌ « riant », masculin singulier (participe actif de ضَحِكَ, modèle فَاعِلٌ).",
+   "r": [
+    "ضَاحِكًا",
+    "ضاحكا"
+   ],
+   "i": "Modèle فَاعِلٌ, avec le tanwîn fatha.",
+   "e": "ضَاحِكًا."
+  },
+  {
+   "d": 3,
+   "q": "Écris le حَالٌ « contentes » (de مَسْرُورٌ), féminin pluriel sain à l'accusatif.",
+   "r": [
+    "مَسْرُورَاتٍ",
+    "مسرورات"
+   ],
+   "i": "Pluriel féminin : ـَاتٍ.",
+   "e": "مَسْرُورَاتٍ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le حَالٌ.",
+   "p": "جَاءَ الْوَلَدُ *بَاكِيًا.",
+   "i": "Il répond à « comment ? ».",
+   "e": "بَاكِيًا."
+  },
+  {
+   "d": 2,
+   "q": "Touche le حَالٌ.",
+   "p": "رَأَيْتُ الطَّالِبَ *جَالِسًا فِي الْحَدِيقَةِ.",
+   "i": "Il est indéfini.",
+   "e": "جَالِسًا."
+  },
+  {
+   "d": 1,
+   "q": "Remets la phrase dans l'ordre : le garçon est venu en riant.",
+   "m": [
+    "جَاءَ",
+    "الْوَلَدُ",
+    "ضَاحِكًا"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, حَالٌ.",
+   "e": "جَاءَ الْوَلَدُ ضَاحِكًا."
+  },
+  {
+   "d": 2,
+   "q": "Remets la phrase dans l'ordre : les élèves sont rentrés contents à la maison.",
+   "m": [
+    "رَجَعَ",
+    "الطُّلَّابُ",
+    "مَسْرُورِينَ",
+    "إِلَى",
+    "الْبَيْتِ"
+   ],
+   "fin": ".",
+   "alt": [
+    [
+     "رَجَعَ",
+     "الطُّلَّابُ",
+     "إِلَى",
+     "الْبَيْتِ",
+     "مَسْرُورِينَ"
+    ]
+   ],
+   "i": "Verbe, sujet, état, puis lieu.",
+   "e": "Le حَالٌ peut aussi suivre le lieu."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "جَاءَتِ الْبِنْتُ ضَاحِكًا.",
+   "r": [
+    "جَاءَتِ الْبِنْتُ ضَاحِكَةً.",
+    "جَاءَتِ الْبِنْتُ ضَاحِكَةً",
+    "جاءت البنت ضاحكة.",
+    "جاءت البنت ضاحكة"
+   ],
+   "i": "Le حَالٌ s'accorde avec elle.",
+   "e": "Féminin : ضَاحِكَةً."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "رَجَعَ الطُّلَّابُ مَسْرُورُونَ.",
+   "r": [
+    "رَجَعَ الطُّلَّابُ مَسْرُورِينَ.",
+    "رَجَعَ الطُّلَّابُ مَسْرُورِينَ",
+    "رجع الطلاب مسرورين.",
+    "رجع الطلاب مسرورين"
+   ],
+   "i": "Le حَالٌ est à l'accusatif.",
+   "e": "Accusatif : ـِينَ."
+  }
+ ],
+ "ar-tamyiz": [
+  {
+   "d": 1,
+   "q": "Complète : « عِنْدِي أَرْبَعُونَ ___ ».",
+   "o": [
+    "كِتَابًا",
+    "كُتُبٍ",
+    "كِتَابٍ"
+   ],
+   "i": "Le compté de 40 est…",
+   "e": "Singulier accusatif."
+  },
+  {
+   "d": 1,
+   "q": "Complète : « اِمْتَلَأَ الْكُوبُ ___ ».",
+   "o": [
+    "مَاءً",
+    "الْمَاءُ",
+    "مَاءٍ"
+   ],
+   "i": "Un nom indéfini à l'accusatif.",
+   "e": "مَاءً."
+  },
+  {
+   "d": 1,
+   "q": "Le تَمْيِيزٌ répond à la question…",
+   "o": [
+    "De quoi ?",
+    "Quand ?",
+    "Qui ?"
+   ],
+   "i": "Il précise.",
+   "e": "Il lève un doute sur une quantité ou une matière."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « كَمْ ___ زُرْتَ ؟ » (pays).",
+   "o": [
+    "بَلَدًا",
+    "بِلَادٍ",
+    "الْبَلَدَ"
+   ],
+   "i": "Après كَمْ : singulier accusatif.",
+   "e": "كَمْ بَلَدًا."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « اِشْتَرَيْتُ كِيلُو ___ » (pommes).",
+   "o": [
+    "تُفَّاحًا",
+    "التُّفَّاحَ",
+    "تُفَّاحٌ"
+   ],
+   "i": "Indéfini, accusatif.",
+   "e": "تُفَّاحًا."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « تَصَبَّبَ الْعَامِلُ ___ » (de sueur).",
+   "o": [
+    "عَرَقًا",
+    "الْعَرَقِ",
+    "عَرَقٌ"
+   ],
+   "i": "Un تَمْيِيزٌ est indéfini et à l'accusatif.",
+   "e": "عَرَقًا."
+  },
+  {
+   "d": 3,
+   "q": "Quelle est la différence entre حَالٌ et تَمْيِيزٌ ?",
+   "o": [
+    "Le حَالٌ décrit un état ; le تَمْيِيزٌ précise une quantité ou une matière",
+    "Aucune",
+    "Le تَمْيِيزٌ est toujours défini"
+   ],
+   "i": "L'un est un adjectif, l'autre un nom.",
+   "e": "Le تَمْيِيزٌ est un nom indéfini."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « هُوَ أَكْثَرُ مِنِّي ___ » (en savoir).",
+   "o": [
+    "عِلْمًا",
+    "الْعِلْمُ",
+    "عِلْمٍ"
+   ],
+   "i": "Précision de la comparaison.",
+   "e": "عِلْمًا."
+  },
+  {
+   "d": 2,
+   "q": "Écris le تَمْيِيزٌ « livre » à l'accusatif, pour عِشْرُونَ ___ .",
+   "r": [
+    "كِتَابًا",
+    "كتابا"
+   ],
+   "i": "Singulier + tanwîn fatha avec alif.",
+   "e": "عِشْرُونَ كِتَابًا."
+  },
+  {
+   "d": 3,
+   "q": "Écris « sueur » (عَرَقٌ) à l'accusatif indéfini.",
+   "r": [
+    "عَرَقًا",
+    "عرقا"
+   ],
+   "i": "Tanwîn fatha avec alif.",
+   "e": "عَرَقًا."
+  },
+  {
+   "d": 1,
+   "q": "Touche le تَمْيِيزٌ.",
+   "p": "عِنْدِي خَمْسُونَ *قَلَمًا.",
+   "i": "Il suit le nombre.",
+   "e": "قَلَمًا."
+  },
+  {
+   "d": 2,
+   "q": "Touche le nombre qui appelle un تَمْيِيزٌ.",
+   "p": "اِشْتَرَيْتُ *ثَلَاثِينَ كِتَابًا.",
+   "i": "Il est entre 11 et 99.",
+   "e": "ثَلَاثِينَ."
+  },
+  {
+   "d": 1,
+   "q": "Remets la phrase dans l'ordre : j'ai vingt livres.",
+   "m": [
+    "عِنْدِي",
+    "عِشْرُونَ",
+    "كِتَابًا"
+   ],
+   "fin": ".",
+   "i": "Nombre, puis تَمْيِيزٌ.",
+   "e": "عِنْدِي عِشْرُونَ كِتَابًا."
+  },
+  {
+   "d": 2,
+   "q": "Remets la phrase dans l'ordre : combien de livres as-tu lus ?",
+   "m": [
+    "كَمْ",
+    "كِتَابًا",
+    "قَرَأْتَ"
+   ],
+   "fin": "?",
+   "i": "كَمْ appelle son تَمْيِيزٌ.",
+   "e": "كَمْ كِتَابًا قَرَأْتَ ؟"
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "عِنْدِي عِشْرُونَ كُتُبًا.",
+   "r": [
+    "عِنْدِي عِشْرُونَ كِتَابًا.",
+    "عِنْدِي عِشْرُونَ كِتَابًا",
+    "عندي عشرون كتابا.",
+    "عندي عشرون كتابا"
+   ],
+   "i": "Le تَمْيِيزٌ est au singulier.",
+   "e": "كِتَابًا."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "اِشْتَرَيْتُ ثَلَاثِينَ الْقَلَمَ.",
+   "r": [
+    "اِشْتَرَيْتُ ثَلَاثِينَ قَلَمًا.",
+    "اِشْتَرَيْتُ ثَلَاثِينَ قَلَمًا",
+    "اشتريت ثلاثين قلما.",
+    "اشتريت ثلاثين قلما"
+   ],
+   "i": "Le تَمْيِيزٌ est indéfini.",
+   "e": "Pas d'article : قَلَمًا."
+  }
+ ],
+ "ar-comparatif": [
+  {
+   "d": 1,
+   "q": "Complète : « الْجَبَلُ ___ مِنَ التَّلِّ » (plus haut).",
+   "o": [
+    "أَعْلَى",
+    "عُلْيَا",
+    "الْأَعْلَى"
+   ],
+   "i": "Avec مِنْ : forme أَفْعَلُ.",
+   "e": "أَعْلَى."
+  },
+  {
+   "d": 1,
+   "q": "Quel est le modèle du comparatif ?",
+   "o": [
+    "أَفْعَلُ",
+    "فَاعِلٌ",
+    "مَفْعُولٌ"
+   ],
+   "i": "Il commence par un alif avec fatha.",
+   "e": "أَفْعَلُ."
+  },
+  {
+   "d": 1,
+   "q": "Avec مِنْ, le comparatif est…",
+   "o": [
+    "invariable",
+    "accordé en genre",
+    "accordé en nombre"
+   ],
+   "i": "Il ne bouge pas.",
+   "e": "Il reste en أَفْعَلُ."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « هُمْ ___ مِنَّا » (plus nombreux).",
+   "o": [
+    "أَكْثَرُ",
+    "كَثِيرُونَ",
+    "الْأَكْثَرُونَ"
+   ],
+   "i": "Avec مِنْ : forme invariable.",
+   "e": "أَكْثَرُ مِنَّا."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « الطَّالِبَةُ ___ » (la plus jeune).",
+   "o": [
+    "الصُّغْرَى",
+    "الْأَصْغَرُ",
+    "أَصْغَرُ"
+   ],
+   "i": "Avec l'article : s'accorde au féminin.",
+   "e": "الصُّغْرَى."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « هِيَ أَجْمَلُ ___ » (des filles).",
+   "o": [
+    "الْبَنَاتِ",
+    "الْبِنْتِ",
+    "الْبَنَاتُ"
+   ],
+   "i": "Superlatif : nom défini pluriel au génitif.",
+   "e": "أَجْمَلُ الْبَنَاتِ."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « هُوَ أَقْوَى ___ فِي الْفَرِيقِ » (joueur).",
+   "o": [
+    "لَاعِبٍ",
+    "اللَّاعِبِ",
+    "لَاعِبُونَ"
+   ],
+   "i": "Superlatif : nom indéfini singulier au génitif.",
+   "e": "أَقْوَى لَاعِبٍ."
+  },
+  {
+   "d": 3,
+   "q": "Quel mot est un comparatif ?",
+   "o": [
+    "أَسْرَعُ",
+    "سَرِيعٌ",
+    "مُسْرِعٌ"
+   ],
+   "i": "Cherche le modèle أَفْعَلُ.",
+   "e": "أَسْرَعُ."
+  },
+  {
+   "d": 2,
+   "q": "Écris le comparatif de كَبِيرٌ (modèle أَفْعَلُ).",
+   "r": [
+    "أَكْبَرُ",
+    "أكبر"
+   ],
+   "i": "Alif, puis les lettres de la racine.",
+   "e": "أَكْبَرُ."
+  },
+  {
+   "d": 3,
+   "q": "Écris le féminin de الْأَكْبَرُ.",
+   "r": [
+    "الْكُبْرَى",
+    "الكبرى"
+   ],
+   "i": "Modèle الْفُعْلَى.",
+   "e": "الْكُبْرَى."
+  },
+  {
+   "d": 1,
+   "q": "Touche le comparatif.",
+   "p": "هُوَ *أَطْوَلُ مِنْ أَخِيهِ.",
+   "i": "Il précède مِنْ.",
+   "e": "أَطْوَلُ."
+  },
+  {
+   "d": 2,
+   "q": "Touche le mot du superlatif.",
+   "p": "الْأَسَدُ *أَقْوَى الْحَيَوَانَاتِ.",
+   "i": "Il est suivi d'un pluriel défini.",
+   "e": "أَقْوَى."
+  },
+  {
+   "d": 1,
+   "q": "Remets la phrase dans l'ordre : l'éléphant est plus grand que le cheval.",
+   "m": [
+    "الْفِيلُ",
+    "أَكْبَرُ",
+    "مِنَ",
+    "الْحِصَانِ"
+   ],
+   "fin": ".",
+   "i": "Sujet, comparatif, مِنْ, terme.",
+   "e": "الْفِيلُ أَكْبَرُ مِنَ الْحِصَانِ."
+  },
+  {
+   "d": 2,
+   "q": "Remets la phrase dans l'ordre : elle est plus jeune que moi.",
+   "m": [
+    "هِيَ",
+    "أَصْغَرُ",
+    "مِنِّي"
+   ],
+   "fin": ".",
+   "i": "Sujet, comparatif, مِنْ + moi.",
+   "e": "هِيَ أَصْغَرُ مِنِّي."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "هِيَ كُبْرَى مِنِّي.",
+   "r": [
+    "هِيَ أَكْبَرُ مِنِّي.",
+    "هِيَ أَكْبَرُ مِنِّي",
+    "هي أكبر مني.",
+    "هي أكبر مني"
+   ],
+   "i": "Avec مِنْ : quelle forme ?",
+   "e": "أَكْبَرُ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "الْبِنْتُ الْأَكْبَرُ جَاءَتْ.",
+   "r": [
+    "الْبِنْتُ الْكُبْرَى جَاءَتْ.",
+    "الْبِنْتُ الْكُبْرَى جَاءَتْ",
+    "البنت الكبرى جاءت.",
+    "البنت الكبرى جاءت"
+   ],
+   "i": "Féminin avec l'article.",
+   "e": "الْكُبْرَى."
+  }
+ ],
+ "ar-diptotes": [
+  {
+   "d": 1,
+   "q": "Un diptote refuse…",
+   "o": [
+    "le tanwîn",
+    "la fatha",
+    "la damma"
+   ],
+   "i": "Pense à son nom.",
+   "e": "Il est interdit de tanwîn."
+  },
+  {
+   "d": 1,
+   "q": "Quel mot est un diptote ?",
+   "o": [
+    "مَسَاجِدُ",
+    "مَسْجِدٌ",
+    "مُعَلِّمٌ"
+   ],
+   "i": "Cherche le mot sans tanwîn.",
+   "e": "مَسَاجِدُ."
+  },
+  {
+   "d": 1,
+   "q": "Complète : « جَاءَتْ ___ ».",
+   "o": [
+    "فَاطِمَةُ",
+    "فَاطِمَةٌ",
+    "فَاطِمَةً"
+   ],
+   "i": "Un nom propre féminin.",
+   "e": "Sans tanwîn."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « سَلَّمْتُ عَلَى ___ ».",
+   "o": [
+    "مَرْيَمَ",
+    "مَرْيَمٍ",
+    "مَرْيَمِ"
+   ],
+   "i": "Un diptote au génitif.",
+   "e": "Fatha."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « رَأَيْتُ سَيَّارَةً ___ » (rouge).",
+   "o": [
+    "حَمْرَاءَ",
+    "حَمْرَاءً",
+    "حَمْرَاءُ"
+   ],
+   "i": "Accusatif d'un diptote.",
+   "e": "Fatha seule."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « نَظَرْتُ إِلَى ___ الْكَبِيرَةِ » (les écoles).",
+   "o": [
+    "الْمَدَارِسِ",
+    "الْمَدَارِسَ",
+    "مَدَارِسَ"
+   ],
+   "i": "Avec l'article, la kasra revient.",
+   "e": "الْمَدَارِسِ."
+  },
+  {
+   "d": 3,
+   "q": "Lequel de ces noms propres est un diptote ?",
+   "o": [
+    "إِبْرَاهِيمُ",
+    "مُحَمَّدٌ",
+    "عَلِيٌّ"
+   ],
+   "i": "Cherche le nom sans tanwîn.",
+   "e": "Les noms étrangers sont diptotes."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « مَرَرْتُ بِ___ الْمَدِينَةِ » (écoles).",
+   "o": [
+    "مَدَارِسِ",
+    "مَدَارِسَ",
+    "مَدَارِسٍ"
+   ],
+   "i": "Annexion.",
+   "e": "Kasra, sans tanwîn."
+  },
+  {
+   "d": 2,
+   "q": "Écris le féminin de أَحْمَرُ (rouge).",
+   "r": [
+    "حَمْرَاءُ",
+    "حمراء"
+   ],
+   "i": "Modèle فَعْلَاءُ.",
+   "e": "حَمْرَاءُ."
+  },
+  {
+   "d": 3,
+   "q": "Écris le pluriel brisé de مَسْجِدٌ.",
+   "r": [
+    "مَسَاجِدُ",
+    "مساجد"
+   ],
+   "i": "Modèle مَفَاعِلُ.",
+   "e": "مَسَاجِدُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le diptote.",
+   "p": "رَأَيْتُ *فَاطِمَةَ فِي الْبَيْتِ.",
+   "i": "Pas de tanwîn.",
+   "e": "فَاطِمَةَ."
+  },
+  {
+   "d": 2,
+   "q": "Touche le diptote.",
+   "p": "نَظَرْتُ إِلَى *مَدَارِسَ كَثِيرَةٍ.",
+   "i": "Fatha au génitif.",
+   "e": "مَدَارِسَ."
+  },
+  {
+   "d": 1,
+   "q": "Remets la phrase dans l'ordre : j'ai salué Fatima.",
+   "m": [
+    "سَلَّمْتُ",
+    "عَلَى",
+    "فَاطِمَةَ"
+   ],
+   "fin": ".",
+   "i": "Verbe, préposition, nom.",
+   "e": "سَلَّمْتُ عَلَى فَاطِمَةَ."
+  },
+  {
+   "d": 2,
+   "q": "Remets la phrase dans l'ordre : j'ai prié dans beaucoup de mosquées.",
+   "m": [
+    "صَلَّيْتُ",
+    "فِي",
+    "مَسَاجِدَ",
+    "كَثِيرَةٍ"
+   ],
+   "fin": ".",
+   "i": "Verbe, préposition, nom, adjectif.",
+   "e": "صَلَّيْتُ فِي مَسَاجِدَ كَثِيرَةٍ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "رَأَيْتُ مَسَاجِدًا كَثِيرَةً.",
+   "r": [
+    "رَأَيْتُ مَسَاجِدَ كَثِيرَةً.",
+    "رَأَيْتُ مَسَاجِدَ كَثِيرَةً",
+    "رأيت مساجد كثيرة.",
+    "رأيت مساجد كثيرة"
+   ],
+   "i": "Un diptote ne reçoit pas de tanwîn.",
+   "e": "Fatha seule, sans alif."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "هِيَ سَيَّارَةٌ أَحْمَرُ.",
+   "r": [
+    "هِيَ سَيَّارَةٌ حَمْرَاءُ.",
+    "هِيَ سَيَّارَةٌ حَمْرَاءُ",
+    "هي سيارة حمراء.",
+    "هي سيارة حمراء"
+   ],
+   "i": "L'adjectif s'accorde au féminin.",
+   "e": "حَمْرَاءُ."
+  }
+ ]
+}

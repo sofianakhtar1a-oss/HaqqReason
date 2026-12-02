@@ -1,0 +1,1200 @@
+{
+ "debut": 1,
+ "lexique": {
+  "تعيش": [
+   "vit",
+   "عَاشَ",
+   "v",
+   "vivre"
+  ],
+  "هند": [
+   "Hind (prénom)",
+   "هِنْدٌ",
+   "np"
+  ],
+  "عائلتها": [
+   "sa famille",
+   "عَائِلَةٌ",
+   "n",
+   "famille"
+  ],
+  "واحة": [
+   "une oasis",
+   "وَاحَةٌ",
+   "n",
+   "oasis"
+  ],
+  "صغيرة": [
+   "petite",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "جنوب": [
+   "le sud",
+   "جَنُوبٌ",
+   "n",
+   "sud"
+  ],
+  "البلاد": [
+   "le pays",
+   "بِلَادٌ",
+   "n",
+   "pays"
+  ],
+  "الواحة": [
+   "l'oasis",
+   "وَاحَةٌ",
+   "n",
+   "oasis"
+  ],
+  "جبال": [
+   "des montagnes",
+   "جَبَلٌ",
+   "n",
+   "montagne"
+  ],
+  "عالية": [
+   "hautes",
+   "عَالٍ",
+   "a",
+   "haut"
+  ],
+  "وفي": [
+   "et dans",
+   "فِي",
+   "r",
+   "dans"
+  ],
+  "وسطها": [
+   "son centre",
+   "وَسَطٌ",
+   "n",
+   "milieu"
+  ],
+  "نخيل": [
+   "des palmiers",
+   "نَخِيلٌ",
+   "n",
+   "palmiers"
+  ],
+  "كثير": [
+   "nombreux",
+   "كَثِيرٌ",
+   "a",
+   "nombreux"
+  ],
+  "يمنح": [
+   "offre",
+   "مَنَحَ",
+   "v",
+   "offrir"
+  ],
+  "الناس": [
+   "les gens",
+   "نَاسٌ",
+   "n",
+   "gens"
+  ],
+  "ظلا": [
+   "une ombre",
+   "ظِلٌّ",
+   "n",
+   "ombre"
+  ],
+  "باردا": [
+   "fraîche",
+   "بَارِدٌ",
+   "a",
+   "frais"
+  ],
+  "لعائلة": [
+   "à la famille",
+   "عَائِلَةٌ",
+   "n",
+   "famille"
+  ],
+  "بستان": [
+   "une palmeraie",
+   "بُسْتَانٌ",
+   "n",
+   "jardin, verger"
+  ],
+  "ورثه": [
+   "l'avait hérité",
+   "وَرِثَ",
+   "v",
+   "hériter"
+  ],
+  "الجد": [
+   "le grand-père",
+   "جَدٌّ",
+   "n",
+   "grand-père"
+  ],
+  "أبيه": [
+   "son père",
+   "أَبٌ",
+   "n",
+   "père"
+  ],
+  "وكانت": [
+   "et elle",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "تحب": [
+   "aimait",
+   "أَحَبَّ",
+   "v",
+   "aimer"
+  ],
+  "تجلس": [
+   "s'asseoir",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "نخلتها": [
+   "son palmier",
+   "نَخْلَةٌ",
+   "n",
+   "palmier"
+  ],
+  "المفضلة": [
+   "préférée",
+   "مُفَضَّلٌ",
+   "a",
+   "préféré"
+  ],
+  "المدرسة": [
+   "l'école",
+   "مَدْرَسَةٌ",
+   "n",
+   "école"
+  ],
+  "وتقرأ": [
+   "et lire",
+   "قَرَأَ",
+   "v",
+   "lire"
+  ],
+  "كتابا": [
+   "un livre",
+   "كِتَابٌ",
+   "n",
+   "livre"
+  ],
+  "وكان": [
+   "et il était",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "الجميع": [
+   "tout le monde",
+   "جَمِيعٌ",
+   "n",
+   "tous"
+  ],
+  "القرية": [
+   "le village",
+   "قَرْيَةٌ",
+   "n",
+   "village"
+  ],
+  "يقولون": [
+   "disaient",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "البستان": [
+   "la palmeraie",
+   "بُسْتَانٌ",
+   "n",
+   "jardin, verger"
+  ],
+  "أجمل": [
+   "le plus beau",
+   "أَجْمَلُ",
+   "a",
+   "plus beau"
+  ],
+  "لكنها": [
+   "mais elle",
+   "لَكِنَّ",
+   "c",
+   "mais"
+  ],
+  "الصيف": [
+   "l'été",
+   "صَيْفٌ",
+   "n",
+   "été"
+  ],
+  "لاحظت": [
+   "remarqua",
+   "لَاحَظَ",
+   "v",
+   "remarquer"
+  ],
+  "شيئا": [
+   "quelque chose",
+   "شَيْءٌ",
+   "n",
+   "chose"
+  ],
+  "غريبا": [
+   "d'étrange",
+   "غَرِيبٌ",
+   "a",
+   "étrange"
+  ],
+  "أوراق": [
+   "les feuilles de",
+   "وَرَقَةٌ",
+   "n",
+   "feuille"
+  ],
+  "النخيل": [
+   "les palmiers",
+   "نَخِيلٌ",
+   "n",
+   "palmiers"
+  ],
+  "تعد": [
+   "être encore",
+   "عَادَ",
+   "v",
+   "revenir"
+  ],
+  "خضراء": [
+   "verte",
+   "أَخْضَرُ",
+   "a",
+   "vert"
+  ],
+  "كما": [
+   "comme",
+   "كَمَا",
+   "c",
+   "comme"
+  ],
+  "صارت": [
+   "devint",
+   "صَارَ",
+   "v",
+   "devenir"
+  ],
+  "صفراء": [
+   "jaune",
+   "أَصْفَرُ",
+   "a",
+   "jaune"
+  ],
+  "ويابسة": [
+   "et sèche",
+   "يَابِسٌ",
+   "a",
+   "sec"
+  ],
+  "وسقطت": [
+   "et tombèrent",
+   "سَقَطَ",
+   "v",
+   "tomber"
+  ],
+  "التمرات": [
+   "les dattes",
+   "تَمْرَةٌ",
+   "n",
+   "datte"
+  ],
+  "الصغيرة": [
+   "petites",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "الأرض": [
+   "le sol",
+   "أَرْضٌ",
+   "n",
+   "terre"
+  ],
+  "تنضج": [
+   "mûrir",
+   "نَضِجَ",
+   "v",
+   "mûrir"
+  ],
+  "قالت": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "نفسها": [
+   "elle-même",
+   "نَفْسٌ",
+   "n",
+   "soi, âme"
+  ],
+  "يحدث": [
+   "arrive",
+   "حَدَثَ",
+   "v",
+   "arriver"
+  ],
+  "لنخيلنا": [
+   "à nos palmiers",
+   "نَخِيلٌ",
+   "n",
+   "palmiers"
+  ],
+  "المساء": [
+   "le soir",
+   "مَسَاءٌ",
+   "n",
+   "soir"
+  ],
+  "جلست": [
+   "s'assit",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "العائلة": [
+   "la famille",
+   "عَائِلَةٌ",
+   "n",
+   "famille"
+  ],
+  "العشاء": [
+   "le dîner",
+   "عَشَاءٌ",
+   "n",
+   "dîner"
+  ],
+  "الأب": [
+   "le père",
+   "أَبٌ",
+   "n",
+   "père"
+  ],
+  "حزينا": [
+   "triste",
+   "حَزِينٌ",
+   "a",
+   "triste"
+  ],
+  "قال": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "المضخة": [
+   "la pompe",
+   "مِضَخَّةٌ",
+   "n",
+   "pompe"
+  ],
+  "تعطينا": [
+   "nous donne",
+   "أَعْطَى",
+   "v",
+   "donner"
+  ],
+  "قليلا": [
+   "un peu",
+   "قَلِيلٌ",
+   "a",
+   "peu"
+  ],
+  "الماء": [
+   "l'eau",
+   "مَاءٌ",
+   "n",
+   "eau"
+  ],
+  "وماء": [
+   "et l'eau de",
+   "مَاءٌ",
+   "n",
+   "eau"
+  ],
+  "البئر": [
+   "le puits",
+   "بِئْرٌ",
+   "n",
+   "puits"
+  ],
+  "ينزل": [
+   "descend",
+   "نَزَلَ",
+   "v",
+   "descendre"
+  ],
+  "سنة": [
+   "année",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "أكثر": [
+   "plus",
+   "أَكْثَرُ",
+   "d",
+   "plus"
+  ],
+  "فأكثر": [
+   "de plus en plus",
+   "أَكْثَرُ",
+   "d",
+   "plus"
+  ],
+  "سألت": [
+   "demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "وهل": [
+   "et est-ce que",
+   "هَلْ",
+   "x"
+  ],
+  "ستموت": [
+   "mourront",
+   "مَاتَ",
+   "v",
+   "mourir"
+  ],
+  "نخلاتنا": [
+   "nos palmiers",
+   "نَخْلَةٌ",
+   "n",
+   "palmier"
+  ],
+  "أبي": [
+   "papa",
+   "أَبٌ",
+   "n",
+   "père"
+  ],
+  "سكت": [
+   "se tut",
+   "سَكَتَ",
+   "v",
+   "se taire"
+  ],
+  "لحظة": [
+   "un instant",
+   "لَحْظَةٌ",
+   "n",
+   "instant"
+  ],
+  "أعرف": [
+   "je sais",
+   "عَرَفَ",
+   "v",
+   "savoir, connaître"
+  ],
+  "بنتي": [
+   "ma fille",
+   "بِنْتٌ",
+   "n",
+   "fille"
+  ],
+  "لكننا": [
+   "mais nous",
+   "لَكِنَّ",
+   "c",
+   "mais"
+  ],
+  "سنحفر": [
+   "nous creuserons",
+   "حَفَرَ",
+   "v",
+   "creuser"
+  ],
+  "بئرا": [
+   "un puits",
+   "بِئْرٌ",
+   "n",
+   "puits"
+  ],
+  "أعمق": [
+   "plus profond",
+   "أَعْمَقُ",
+   "a",
+   "plus profond"
+  ],
+  "استطعنا": [
+   "nous le pouvons",
+   "اسْتَطَاعَ",
+   "v",
+   "pouvoir"
+  ],
+  "الأم": [
+   "la mère",
+   "أُمٌّ",
+   "n",
+   "mère"
+  ],
+  "حفر": [
+   "creuser",
+   "حَفْرٌ",
+   "n",
+   "creusement"
+  ],
+  "بئر": [
+   "un puits",
+   "بِئْرٌ",
+   "n",
+   "puits"
+  ],
+  "جديدة": [
+   "nouveau",
+   "جَدِيدٌ",
+   "a",
+   "nouveau"
+  ],
+  "يكلف": [
+   "coûte",
+   "كَلَّفَ",
+   "v",
+   "coûter"
+  ],
+  "مالا": [
+   "de l'argent",
+   "مَالٌ",
+   "n",
+   "argent"
+  ],
+  "كثيرا": [
+   "beaucoup",
+   "كَثِيرٌ",
+   "a",
+   "beaucoup"
+  ],
+  "ونحن": [
+   "et nous",
+   "نَحْنُ",
+   "p",
+   "nous"
+  ],
+  "نملك": [
+   "possédons",
+   "مَلَكَ",
+   "v",
+   "posséder"
+  ],
+  "المال": [
+   "l'argent",
+   "مَالٌ",
+   "n",
+   "argent"
+  ],
+  "نظرت": [
+   "regarda",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "النافذة": [
+   "la fenêtre",
+   "نَافِذَةٌ",
+   "n",
+   "fenêtre"
+  ],
+  "ورأت": [
+   "et vit",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "يتحرك": [
+   "bouger",
+   "تَحَرَّكَ",
+   "v",
+   "bouger"
+  ],
+  "الظلام": [
+   "l'obscurité",
+   "ظَلَامٌ",
+   "n",
+   "obscurité"
+  ],
+  "كأنه": [
+   "comme s'il",
+   "كَأَنَّ",
+   "c",
+   "comme si"
+  ],
+  "يطلب": [
+   "demandait",
+   "طَلَبَ",
+   "v",
+   "demander"
+  ],
+  "المساعدة": [
+   "de l'aide",
+   "مُسَاعَدَةٌ",
+   "n",
+   "aide"
+  ],
+  "الليلة": [
+   "la nuit",
+   "لَيْلَةٌ",
+   "n",
+   "nuit"
+  ],
+  "تنم": [
+   "dormit",
+   "نَامَ",
+   "v",
+   "dormir"
+  ],
+  "جيدا": [
+   "bien",
+   "جَيِّدٌ",
+   "a",
+   "bon, bien"
+  ],
+  "لأنها": [
+   "parce qu'elle",
+   "لِأَنَّ",
+   "c",
+   "parce que"
+  ],
+  "تفكر": [
+   "pensait",
+   "فَكَّرَ",
+   "v",
+   "penser"
+  ],
+  "حل": [
+   "une solution",
+   "حَلٌّ",
+   "n",
+   "solution"
+  ],
+  "لنفسها": [
+   "à elle-même",
+   "نَفْسٌ",
+   "n",
+   "soi"
+  ],
+  "بد": [
+   "moyen d'éviter",
+   "بُدٌّ",
+   "n",
+   "échappatoire"
+  ],
+  "طريق": [
+   "un moyen",
+   "طَرِيقٌ",
+   "n",
+   "chemin, moyen"
+  ],
+  "آخر": [
+   "autre",
+   "آخَرُ",
+   "a",
+   "autre"
+  ],
+  "لجلب": [
+   "pour amener",
+   "جَلْبٌ",
+   "n",
+   "apport"
+  ],
+  "الصباح": [
+   "le matin",
+   "صَبَاحٌ",
+   "n",
+   "matin"
+  ],
+  "ذهبت": [
+   "alla",
+   "ذَهَبَ",
+   "v",
+   "aller"
+  ],
+  "فوجدت": [
+   "et trouva",
+   "وَجَدَ",
+   "v",
+   "trouver"
+  ],
+  "رجلا": [
+   "un homme",
+   "رَجُلٌ",
+   "n",
+   "homme"
+  ],
+  "عجوزا": [
+   "âgé",
+   "عَجُوزٌ",
+   "a",
+   "vieux"
+  ],
+  "يجلس": [
+   "assis",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "نخلة": [
+   "un palmier",
+   "نَخْلَةٌ",
+   "n",
+   "palmier"
+  ],
+  "عم": [
+   "oncle",
+   "عَمٌّ",
+   "n",
+   "oncle"
+  ],
+  "خميس": [
+   "Khamis (prénom)",
+   "خَمِيسٌ",
+   "np"
+  ],
+  "أقدم": [
+   "le plus ancien",
+   "أَقْدَمُ",
+   "a",
+   "plus ancien"
+  ],
+  "بستاني": [
+   "jardinier",
+   "بُسْتَانِيٌّ",
+   "n",
+   "jardinier"
+  ],
+  "وقد": [
+   "et il avait",
+   "قَدْ",
+   "x"
+  ],
+  "عمل": [
+   "travaillé",
+   "عَمِلَ",
+   "v",
+   "travailler"
+  ],
+  "جد": [
+   "le grand-père de",
+   "جَدٌّ",
+   "n",
+   "grand-père"
+  ],
+  "سنوات": [
+   "des années",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "طويلة": [
+   "longues",
+   "طَوِيلٌ",
+   "a",
+   "long"
+  ],
+  "يلمس": [
+   "touchait",
+   "لَمَسَ",
+   "v",
+   "toucher"
+  ],
+  "التراب": [
+   "la terre",
+   "تُرَابٌ",
+   "n",
+   "terre"
+  ],
+  "بيده": [
+   "de sa main",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "وينظر": [
+   "et regardait",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "الأوراق": [
+   "les feuilles",
+   "وَرَقَةٌ",
+   "n",
+   "feuille"
+  ],
+  "الصفراء": [
+   "jaunes",
+   "أَصْفَرُ",
+   "a",
+   "jaune"
+  ],
+  "بحزن": [
+   "avec tristesse",
+   "حُزْنٌ",
+   "n",
+   "tristesse"
+  ],
+  "صباح": [
+   "matin",
+   "صَبَاحٌ",
+   "n",
+   "matin"
+  ],
+  "الخير": [
+   "du bien",
+   "خَيْرٌ",
+   "n",
+   "bien"
+  ],
+  "عمي": [
+   "mon oncle",
+   "عَمٌّ",
+   "n",
+   "oncle"
+  ],
+  "تصفر": [
+   "jaunissent",
+   "اصْفَرَّ",
+   "v",
+   "jaunir"
+  ],
+  "نخيلنا": [
+   "nos palmiers",
+   "نَخِيلٌ",
+   "n",
+   "palmiers"
+  ],
+  "ابتسم": [
+   "sourit",
+   "ابْتَسَمَ",
+   "v",
+   "sourire"
+  ],
+  "الرجل": [
+   "l'homme",
+   "رَجُلٌ",
+   "n",
+   "homme"
+  ],
+  "وقال": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "النخلة": [
+   "le palmier",
+   "نَخْلَةٌ",
+   "n",
+   "palmier"
+  ],
+  "تمرض": [
+   "tombe malade",
+   "مَرِضَ",
+   "v",
+   "tomber malade"
+  ],
+  "إنها": [
+   "elle est",
+   "إِنَّ",
+   "x"
+  ],
+  "عطشى": [
+   "assoiffée",
+   "عَطْشَى",
+   "a",
+   "assoiffé"
+  ],
+  "تعمل": [
+   "fonctionne",
+   "عَمِلَ",
+   "v",
+   "travailler, fonctionner"
+  ],
+  "يوم": [
+   "jour",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "فأجاب": [
+   "il répondit",
+   "أَجَابَ",
+   "v",
+   "répondre"
+  ],
+  "تسحب": [
+   "tire",
+   "سَحَبَ",
+   "v",
+   "tirer"
+  ],
+  "بسرعة": [
+   "rapidement",
+   "سُرْعَةٌ",
+   "n",
+   "vitesse"
+  ],
+  "أما": [
+   "quant à",
+   "أَمَّا",
+   "c",
+   "quant à"
+  ],
+  "أجدادنا": [
+   "nos ancêtres",
+   "جَدٌّ",
+   "n",
+   "ancêtre"
+  ],
+  "فكانوا": [
+   "ils",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "يستعملون": [
+   "employaient",
+   "اسْتَعْمَلَ",
+   "v",
+   "employer"
+  ],
+  "طريقة": [
+   "une méthode",
+   "طَرِيقَةٌ",
+   "n",
+   "méthode"
+  ],
+  "أخرى": [
+   "autre",
+   "آخَرُ",
+   "a",
+   "autre"
+  ],
+  "سألته": [
+   "lui demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "بفضول": [
+   "avec curiosité",
+   "فُضُولٌ",
+   "n",
+   "curiosité"
+  ],
+  "وما": [
+   "et quelle",
+   "مَا",
+   "p",
+   "quel ?"
+  ],
+  "الطريقة": [
+   "la méthode",
+   "طَرِيقَةٌ",
+   "n",
+   "méthode"
+  ],
+  "نظر": [
+   "regarda",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "الجبال": [
+   "les montagnes",
+   "جَبَلٌ",
+   "n",
+   "montagne"
+  ],
+  "البعيدة": [
+   "lointaines",
+   "بَعِيدٌ",
+   "a",
+   "lointain"
+  ],
+  "سأحكي": [
+   "je vais raconter",
+   "حَكَى",
+   "v",
+   "raconter"
+  ],
+  "قصة": [
+   "une histoire",
+   "قِصَّةٌ",
+   "n",
+   "histoire"
+  ],
+  "قديمة": [
+   "ancienne",
+   "قَدِيمٌ",
+   "a",
+   "ancien"
+  ],
+  "عندك": [
+   "tu as",
+   "عِنْدَ",
+   "r",
+   "chez"
+  ],
+  "وقت": [
+   "du temps",
+   "وَقْتٌ",
+   "n",
+   "temps"
+  ]
+ },
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الْأَوَّلُ: النَّخِيلُ الْأَصْفَرُ",
+   "titreFr": "Chapitre 1 : Les palmiers jaunis",
+   "p": [
+    [
+     {
+      "ar": "تَعِيشُ هِنْدٌ مَعَ عَائِلَتِهَا فِي وَاحَةٍ صَغِيرَةٍ فِي جَنُوبِ الْبِلَادِ.",
+      "fr": "Hind vit avec sa famille dans une petite oasis, dans le sud du pays."
+     },
+     {
+      "ar": "حَوْلَ الْوَاحَةِ جِبَالٌ عَالِيَةٌ، وَفِي وَسَطِهَا نَخِيلٌ كَثِيرٌ يَمْنَحُ النَّاسَ ظِلًّا بَارِدًا.",
+      "fr": "Autour de l'oasis se dressent de hautes montagnes, et en son centre poussent beaucoup de palmiers qui offrent aux gens une ombre fraîche."
+     }
+    ],
+    [
+     {
+      "ar": "كَانَ لِعَائِلَةِ هِنْدٍ بُسْتَانُ نَخِيلٍ وَرِثَهُ الْجَدُّ عَنْ أَبِيهِ.",
+      "fr": "La famille de Hind possédait une palmeraie que son grand-père avait héritée de son propre père."
+     },
+     {
+      "ar": "وَكَانَتْ هِنْدٌ تُحِبُّ أَنْ تَجْلِسَ تَحْتَ نَخْلَتِهَا الْمُفَضَّلَةِ بَعْدَ الْمَدْرَسَةِ، وَتَقْرَأَ كِتَابًا.",
+      "fr": "Hind aimait s'asseoir après l'école sous son palmier préféré et lire un livre."
+     },
+     {
+      "ar": "وَكَانَ الْجَمِيعُ فِي الْقَرْيَةِ يَقُولُونَ إِنَّ هَذَا الْبُسْتَانَ هُوَ أَجْمَلُ بُسْتَانٍ فِي الْوَاحَةِ.",
+      "fr": "Tout le monde au village disait que cette palmeraie était la plus belle de l'oasis."
+     }
+    ],
+    [
+     {
+      "ar": "لَكِنَّهَا فِي هَذَا الصَّيْفِ لَاحَظَتْ شَيْئًا غَرِيبًا.",
+      "fr": "Mais cet été-là, elle remarqua quelque chose d'étrange."
+     },
+     {
+      "ar": "أَوْرَاقُ النَّخِيلِ لَمْ تَعُدْ خَضْرَاءَ كَمَا كَانَتْ، بَلْ صَارَتْ صَفْرَاءَ وَيَابِسَةً.",
+      "fr": "Les feuilles des palmiers n'étaient plus vertes comme avant : elles étaient devenues jaunes et sèches."
+     },
+     {
+      "ar": "وَسَقَطَتْ بَعْضُ التَّمْرَاتِ الصَّغِيرَةِ عَلَى الْأَرْضِ قَبْلَ أَنْ تَنْضَجَ.",
+      "fr": "Et quelques petites dattes tombèrent à terre avant d'avoir mûri."
+     },
+     {
+      "ar": "قَالَتْ هِنْدٌ فِي نَفْسِهَا: «مَاذَا يَحْدُثُ لِنَخِيلِنَا؟»",
+      "fr": "Hind se dit : « Que arrive-t-il à nos palmiers ? »"
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّانِي: الْمَاءُ يَقِلُّ",
+   "titreFr": "Chapitre 2 : L'eau diminue",
+   "p": [
+    [
+     {
+      "ar": "فِي الْمَسَاءِ، جَلَسَتِ الْعَائِلَةُ حَوْلَ الْعَشَاءِ، وَكَانَ الْأَبُ حَزِينًا.",
+      "fr": "Le soir, la famille s'assit autour du dîner, et le père était triste."
+     },
+     {
+      "ar": "قَالَ: «الْمِضَخَّةُ لَا تُعْطِينَا إِلَّا قَلِيلًا مِنَ الْمَاءِ، وَمَاءُ الْبِئْرِ يَنْزِلُ كُلَّ سَنَةٍ أَكْثَرَ فَأَكْثَرَ.»",
+      "fr": "Il dit : « La pompe ne nous donne qu'un peu d'eau, et le niveau du puits descend un peu plus chaque année. »"
+     },
+     {
+      "ar": "سَأَلَتْ هِنْدٌ: «وَهَلْ سَتَمُوتُ نَخَلَاتُنَا يَا أَبِي؟»",
+      "fr": "Hind demanda : « Et nos palmiers vont-ils mourir, papa ? »"
+     },
+     {
+      "ar": "سَكَتَ الْأَبُ لَحْظَةً ثُمَّ قَالَ: «لَا أَعْرِفُ يَا بِنْتِي، لَكِنَّنَا سَنَحْفِرُ بِئْرًا أَعْمَقَ إِذَا اسْتَطَعْنَا.»",
+      "fr": "Le père se tut un instant, puis dit : « Je ne sais pas, ma fille, mais nous creuserons un puits plus profond si nous le pouvons. »"
+     }
+    ],
+    [
+     {
+      "ar": "قَالَتِ الْأُمُّ: «حَفْرُ بِئْرٍ جَدِيدَةٍ يُكَلِّفُ مَالًا كَثِيرًا، وَنَحْنُ لَا نَمْلِكُ هَذَا الْمَالَ.»",
+      "fr": "La mère dit : « Creuser un nouveau puits coûte beaucoup d'argent, et nous ne possédons pas cette somme. »"
+     },
+     {
+      "ar": "نَظَرَتْ هِنْدٌ إِلَى النَّافِذَةِ، وَرَأَتِ النَّخِيلَ يَتَحَرَّكُ فِي الظَّلَامِ كَأَنَّهُ يَطْلُبُ الْمُسَاعَدَةَ.",
+      "fr": "Hind regarda par la fenêtre et vit les palmiers bouger dans l'obscurité, comme s'ils demandaient de l'aide."
+     },
+     {
+      "ar": "وَفِي تِلْكَ اللَّيْلَةِ لَمْ تَنَمْ جَيِّدًا، لِأَنَّهَا كَانَتْ تُفَكِّرُ فِي حَلٍّ.",
+      "fr": "Cette nuit-là, elle ne dormit pas bien, car elle cherchait une solution dans sa tête."
+     },
+     {
+      "ar": "قَالَتْ لِنَفْسِهَا: «لَا بُدَّ أَنْ يَكُونَ هُنَاكَ طَرِيقٌ آخَرُ لِجَلْبِ الْمَاءِ.»",
+      "fr": "Elle se dit : « Il doit bien exister un autre moyen d'amener l'eau. »"
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّالِثُ: عَمُّ خَمِيسٍ",
+   "titreFr": "Chapitre 3 : Oncle Khamis",
+   "p": [
+    [
+     {
+      "ar": "فِي الصَّبَاحِ ذَهَبَتْ هِنْدٌ إِلَى الْبُسْتَانِ، فَوَجَدَتْ رَجُلًا عَجُوزًا يَجْلِسُ تَحْتَ نَخْلَةٍ.",
+      "fr": "Le matin, Hind alla à la palmeraie et trouva un vieil homme assis sous un palmier."
+     },
+     {
+      "ar": "كَانَ عَمُّ خَمِيسٍ أَقْدَمَ بُسْتَانِيٍّ فِي الْقَرْيَةِ، وَقَدْ عَمِلَ مَعَ جَدِّ هِنْدٍ سَنَوَاتٍ طَوِيلَةً.",
+      "fr": "Oncle Khamis était le plus ancien jardinier du village, et il avait travaillé de longues années avec le grand-père de Hind."
+     },
+     {
+      "ar": "كَانَ يَلْمِسُ التُّرَابَ بِيَدِهِ، وَيَنْظُرُ إِلَى الْأَوْرَاقِ الصَّفْرَاءِ بِحُزْنٍ.",
+      "fr": "Il touchait la terre de la main et regardait les feuilles jaunes avec tristesse."
+     }
+    ],
+    [
+     {
+      "ar": "قَالَتْ هِنْدٌ: «صَبَاحَ الْخَيْرِ يَا عَمِّي. لِمَاذَا تَصْفَرُّ أَوْرَاقُ نَخِيلِنَا؟»",
+      "fr": "Hind dit : « Bonjour, mon oncle. Pourquoi les feuilles de nos palmiers jaunissent-elles ? »"
+     },
+     {
+      "ar": "ابْتَسَمَ الرَّجُلُ وَقَالَ: «النَّخْلَةُ لَا تَمْرَضُ يَا هِنْدُ، إِنَّهَا عَطْشَى فَقَطْ.»",
+      "fr": "Le vieil homme sourit et dit : « Le palmier ne tombe pas malade, Hind ; il a seulement soif. »"
+     },
+     {
+      "ar": "قَالَتْ: «لَكِنَّ الْمِضَخَّةَ تَعْمَلُ كُلَّ يَوْمٍ!»",
+      "fr": "Elle dit : « Mais la pompe fonctionne tous les jours ! »"
+     },
+     {
+      "ar": "فَأَجَابَ: «الْمِضَخَّةُ تَسْحَبُ الْمَاءَ بِسُرْعَةٍ، أَمَّا أَجْدَادُنَا فَكَانُوا يَسْتَعْمِلُونَ طَرِيقَةً أُخْرَى.»",
+      "fr": "Il répondit : « La pompe tire l'eau très vite, alors que nos ancêtres employaient une autre méthode. »"
+     },
+     {
+      "ar": "سَأَلَتْهُ هِنْدٌ بِفُضُولٍ: «وَمَا هِيَ هَذِهِ الطَّرِيقَةُ؟»",
+      "fr": "Hind lui demanda avec curiosité : « Et quelle est cette méthode ? »"
+     },
+     {
+      "ar": "نَظَرَ عَمُّ خَمِيسٍ إِلَى الْجِبَالِ الْبَعِيدَةِ وَقَالَ: «سَأَحْكِي لَكِ قِصَّةً قَدِيمَةً. هَلْ عِنْدَكِ وَقْتٌ؟»",
+      "fr": "Oncle Khamis regarda les montagnes lointaines et dit : « Je vais te raconter une vieille histoire. As-tu le temps ? »"
+     }
+    ]
+   ]
+  }
+ ]
+}

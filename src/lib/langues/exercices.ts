@@ -35,14 +35,21 @@ export function leurres(el: Element, reserve: Element[], champ: "en" | "fr", ale
   const bonne = el[champ].toLowerCase();
   const vus = new Set([bonne]);
   // Les leurres crédibles viennent du même thème (« famille: »), puis de la même nature.
-  const theme = el.id.includes(":") ? el.id.slice(0, el.id.indexOf(":") + 1) : "";
+  // (Les mots de l'arabe ont un préfixe de langue : « ar:famille:… » ; leur thème est le deuxième morceau.)
+  const sansLangue = el.id.startsWith("ar:") ? el.id.slice(3) : el.id;
+  const theme = sansLangue.includes(":") ? el.id.slice(0, el.id.length - sansLangue.length + sansLangue.indexOf(":") + 1) : "";
   const score = (x: Element) => (theme && x.id.startsWith(theme) ? 2 : 0) + (x.nature === el.nature ? 1 : 0);
   const candidats = melanger(
     reserve.filter((x) => x.id !== el.id),
     alea,
   ).sort((a, b) => score(b) - score(a));
+  // Un leurre qui partage un mot avec la bonne traduction (« famille (foyer) » / « proches, famille ») serait
+  // une seconde bonne réponse : il passe après les autres.
+  const motsDe = (x: string) => new Set(x.toLowerCase().split(/[^\p{L}]+/u).filter((m) => m.length >= 4));
+  const motsBons = champ === "fr" ? motsDe(el.fr) : new Set<string>();
+  const proche = (v: string) => [...motsDe(v)].some((m) => motsBons.has(m));
   const sortie: string[] = [];
-  for (const c of candidats) {
+  for (const c of [...candidats.filter((x) => !proche(x[champ])), ...candidats.filter((x) => proche(x[champ]))]) {
     const v = c[champ];
     if (vus.has(v.toLowerCase())) continue;
     vus.add(v.toLowerCase());
@@ -58,6 +65,8 @@ const echapper = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 export function trouDans(el: Element): { avant: string; mot: string; apres: string } | null {
   const phrase = el.exEn;
   if (!phrase) return null;
+  // En arabe, le mot change de visage dans sa phrase (article, désinence, particules collées) : pas de phrase à trou.
+  if (/[\u0621-\u064A]/.test(el.en)) return null;
   const essais = [el.forme, el.en.replace(/^to\s+/, "")].filter((x): x is string => Boolean(x));
   for (const essai of essais) {
     const racine = echapper(essai.trim());

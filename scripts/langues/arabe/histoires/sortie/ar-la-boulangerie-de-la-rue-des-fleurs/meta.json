@@ -1,0 +1,19 @@
+{
+  "id": "ar-la-boulangerie-de-la-rue-des-fleurs",
+  "titre": "مَخْبَزُ شَارِعِ الزُّهُورِ",
+  "titreFr": "La boulangerie de la rue des Fleurs",
+  "auteur": "HaqqReason",
+  "niveau": "B1",
+  "genre": "Vie quotidienne",
+  "resume": "À Marseille, la vieille boulangerie de la famille de Youssef va fermer. Pendant les nuits du Ramadan, une recette oubliée de sa grand-mère, un vieux levain et l'aide inattendue des voisins pourraient tout changer. Un concours de quartier approche : la boulangerie de la rue des Fleurs sera-t-elle sauvée ?",
+  "questions": [
+    { "q": "Pourquoi la boulangerie de la famille de Youssef risque-t-elle de fermer ?", "o": ["Elle ne vend pas assez pour payer le loyer", "Le père veut prendre sa retraite", "Un incendie l'a détruite"], "i": "Relis la lettre que reçoit le père au chapitre 1.", "e": "Un grand magasin a ouvert au début de la rue, les clients sont partis et la boulangerie ne vend plus assez pour payer le loyer." },
+    { "q": "Que propose la grand-mère pendant l'iftar ?", "o": ["Refaire une vieille recette qu'elle n'a pas préparée depuis des années", "Vendre la boulangerie à un voisin", "Partir vivre en Algérie"], "i": "Elle parle d'une recette de son village.", "e": "La grand-mère parle d'une vieille recette que les gens de son village attendaient chaque nuit du Ramadan." },
+    { "q": "Qu'y a-t-il d'important dans la recette du petit cahier ?", "o": ["Un vieux levain transmis de mère en fille", "Une épice rare achetée à l'étranger", "Un four spécial"], "i": "Youssef demande « quel vieux levain ? ».", "e": "La recette demande le vieux levain que la grand-mère a reçu de sa mère, qui l'avait reçu de la sienne." },
+    { "q": "Qui frappe à la vitre pendant que Youssef et son père font cuire le pain, la nuit ?", "o": ["Madame Lefèvre, la vieille voisine", "Un client pressé", "Le propriétaire de l'immeuble"], "i": "Elle est en robe de chambre.", "e": "Madame Lefèvre, la vieille voisine, vient frapper car elle ne peut pas dormir avec une telle odeur." },
+    { "q": "Que fait Monsieur Marco, le patron du café, après avoir goûté le pain ?", "o": ["Il achète tous les pains pour les servir à ses clients", "Il critique la recette", "Il ouvre une boulangerie concurrente"], "i": "Il vient à vélo, la nuit suivante.", "e": "Monsieur Marco achète tous les pains de l'étagère pour les servir à ses clients au café après l'iftar." },
+    { "q": "Que dit l'annonce affichée sur le mur de l'école ?", "o": ["Un concours du meilleur pain du quartier aura lieu la dernière semaine du Ramadan", "La boulangerie est à vendre", "Le marché de la ville ferme ses portes"], "i": "Youssef la lit trois fois.", "e": "L'annonce propose un concours du meilleur pain du quartier, avec une somme d'argent et une place dans le grand marché de la ville." },
+    { "q": "Que se passe-t-il la veille du concours ?", "o": ["Le four tombe en panne", "Le levain disparaît", "La grand-mère tombe malade"], "i": "Tout le monde entend un bruit étrange.", "e": "Le four s'arrête soudain de fonctionner : il tombe en panne la veille du concours." },
+    { "q": "Comment les voisins aident-ils la famille de Youssef ?", "o": ["Monsieur Marco répare le four et les autres aident à façonner la pâte", "Ils prêtent de l'argent à la famille", "Ils écrivent à la mairie"], "i": "Monsieur Marco était électricien.", "e": "Monsieur Marco, ancien électricien, remet le four en marche, tandis que Madame Lefèvre, ses amies et les enfants du quartier aident à façonner les pains." }
+  ]
+}

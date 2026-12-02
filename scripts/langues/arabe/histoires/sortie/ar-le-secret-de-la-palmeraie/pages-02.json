@@ -1,0 +1,1240 @@
+{
+ "debut": 4,
+ "lexique": {
+  "جلست": [
+   "s'assit",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "هند": [
+   "Hind (prénom)",
+   "هِنْدٌ",
+   "np"
+  ],
+  "بجانب": [
+   "à côté de",
+   "جَانِبٌ",
+   "n",
+   "côté"
+  ],
+  "الرجل": [
+   "l'homme",
+   "رَجُلٌ",
+   "n",
+   "homme"
+  ],
+  "وبدأ": [
+   "et il commença",
+   "بَدَأَ",
+   "v",
+   "commencer"
+  ],
+  "يحكي": [
+   "à raconter",
+   "حَكَى",
+   "v",
+   "raconter"
+  ],
+  "بصوت": [
+   "d'une voix",
+   "صَوْتٌ",
+   "n",
+   "voix"
+  ],
+  "هادئ": [
+   "calme",
+   "هَادِئٌ",
+   "a",
+   "calme"
+  ],
+  "قال": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "مئات": [
+   "des centaines de",
+   "مِئَةٌ",
+   "n",
+   "cent"
+  ],
+  "السنين": [
+   "années",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "تكن": [
+   "avait",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "مضخات": [
+   "des pompes",
+   "مِضَخَّةٌ",
+   "n",
+   "pompe"
+  ],
+  "ولا": [
+   "ni",
+   "لَا",
+   "x"
+  ],
+  "كهرباء": [
+   "d'électricité",
+   "كَهْرَبَاءُ",
+   "n",
+   "électricité"
+  ],
+  "الناس": [
+   "les gens",
+   "نَاسٌ",
+   "n",
+   "gens"
+  ],
+  "يأخذون": [
+   "prenaient",
+   "أَخَذَ",
+   "v",
+   "prendre"
+  ],
+  "الماء": [
+   "l'eau",
+   "مَاءٌ",
+   "n",
+   "eau"
+  ],
+  "الفلج": [
+   "le falaj",
+   "فَلَجٌ",
+   "n",
+   "falaj (canal souterrain)"
+  ],
+  "سألت": [
+   "demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "قناة": [
+   "un canal",
+   "قَنَاةٌ",
+   "n",
+   "canal"
+  ],
+  "طويلة": [
+   "longues",
+   "طَوِيلٌ",
+   "a",
+   "long"
+  ],
+  "تجري": [
+   "court",
+   "جَرَى",
+   "v",
+   "courir, couler"
+  ],
+  "الأرض": [
+   "le sol",
+   "أَرْضٌ",
+   "n",
+   "terre"
+  ],
+  "تبدأ": [
+   "commence",
+   "بَدَأَ",
+   "v",
+   "commencer"
+  ],
+  "الجبل": [
+   "la montagne",
+   "جَبَلٌ",
+   "n",
+   "montagne"
+  ],
+  "وتصل": [
+   "et arrive",
+   "وَصَلَ",
+   "v",
+   "arriver"
+  ],
+  "القرية": [
+   "le village",
+   "قَرْيَةٌ",
+   "n",
+   "village"
+  ],
+  "يسيل": [
+   "coule",
+   "سَالَ",
+   "v",
+   "couler"
+  ],
+  "بلا": [
+   "sans",
+   "بِلَا",
+   "r",
+   "sans"
+  ],
+  "مضخة": [
+   "pompe",
+   "مِضَخَّةٌ",
+   "n",
+   "pompe"
+  ],
+  "محرك": [
+   "moteur",
+   "مُحَرِّكٌ",
+   "n",
+   "moteur"
+  ],
+  "تنزل": [
+   "descend",
+   "نَزَلَ",
+   "v",
+   "descendre"
+  ],
+  "قليلا": [
+   "un peu",
+   "قَلِيلٌ",
+   "a",
+   "peu"
+  ],
+  "الواحة": [
+   "l'oasis",
+   "وَاحَةٌ",
+   "n",
+   "oasis"
+  ],
+  "أجدادنا": [
+   "nos ancêtres",
+   "جَدٌّ",
+   "n",
+   "ancêtre"
+  ],
+  "القنوات": [
+   "les canaux",
+   "قَنَاةٌ",
+   "n",
+   "canal"
+  ],
+  "بأيديهم": [
+   "de leurs mains",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "بيت": [
+   "maison",
+   "بَيْتٌ",
+   "n",
+   "maison"
+  ],
+  "يأخذ": [
+   "prenait",
+   "أَخَذَ",
+   "v",
+   "prendre"
+  ],
+  "وقت": [
+   "du temps",
+   "وَقْتٌ",
+   "n",
+   "temps"
+  ],
+  "محدد": [
+   "précis",
+   "مُحَدَّدٌ",
+   "a",
+   "précis"
+  ],
+  "تعجبت": [
+   "s'étonna",
+   "تَعَجَّبَ",
+   "v",
+   "s'étonner"
+  ],
+  "وقالت": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "لكنني": [
+   "mais je",
+   "لَكِنَّ",
+   "c",
+   "mais"
+  ],
+  "أر": [
+   "ai vu",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "فلجا": [
+   "un falaj",
+   "فَلَجٌ",
+   "n",
+   "falaj"
+  ],
+  "حياتي": [
+   "ma vie",
+   "حَيَاةٌ",
+   "n",
+   "vie"
+  ],
+  "تنهد": [
+   "soupira",
+   "تَنَهَّدَ",
+   "v",
+   "soupirer"
+  ],
+  "وقال": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "نسوه": [
+   "l'ont oublié",
+   "نَسِيَ",
+   "v",
+   "oublier"
+  ],
+  "جاءت": [
+   "sont arrivées",
+   "جَاءَ",
+   "v",
+   "venir"
+  ],
+  "المضخات": [
+   "les pompes",
+   "مِضَخَّةٌ",
+   "n",
+   "pompe"
+  ],
+  "والفلج": [
+   "et un falaj",
+   "فَلَجٌ",
+   "n",
+   "falaj"
+  ],
+  "يعتني": [
+   "prend soin",
+   "اعْتَنَى",
+   "v",
+   "prendre soin"
+  ],
+  "أحد": [
+   "personne",
+   "أَحَدٌ",
+   "n",
+   "quelqu'un"
+  ],
+  "يمتلئ": [
+   "se remplit",
+   "امْتَلَأَ",
+   "v",
+   "se remplir"
+  ],
+  "بالرمل": [
+   "de sable",
+   "رَمْلٌ",
+   "n",
+   "sable"
+  ],
+  "ويجف": [
+   "et se dessèche",
+   "جَفَّ",
+   "v",
+   "sécher"
+  ],
+  "رجعت": [
+   "rentra",
+   "رَجَعَ",
+   "v",
+   "rentrer"
+  ],
+  "البيت": [
+   "la maison",
+   "بَيْتٌ",
+   "n",
+   "maison"
+  ],
+  "وهي": [
+   "alors qu'elle",
+   "هِيَ",
+   "p",
+   "elle"
+  ],
+  "تفكر": [
+   "pensait",
+   "فَكَّرَ",
+   "v",
+   "penser"
+  ],
+  "كلام": [
+   "les paroles de",
+   "كَلَامٌ",
+   "n",
+   "paroles"
+  ],
+  "عم": [
+   "oncle",
+   "عَمٌّ",
+   "n",
+   "oncle"
+  ],
+  "خميس": [
+   "Khamis (prénom)",
+   "خَمِيسٌ",
+   "np"
+  ],
+  "قالت": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "نفسها": [
+   "elle-même",
+   "نَفْسٌ",
+   "n",
+   "soi, âme"
+  ],
+  "فلج": [
+   "un falaj",
+   "فَلَجٌ",
+   "n",
+   "falaj"
+  ],
+  "قديم": [
+   "vieux",
+   "قَدِيمٌ",
+   "a",
+   "ancien"
+  ],
+  "فلعل": [
+   "peut-être que",
+   "لَعَلَّ",
+   "x"
+  ],
+  "جدي": [
+   "mon grand-père",
+   "جَدٌّ",
+   "n",
+   "grand-père"
+  ],
+  "ترك": [
+   "a laissé",
+   "تَرَكَ",
+   "v",
+   "laisser"
+  ],
+  "شيئا": [
+   "quelque chose",
+   "شَيْءٌ",
+   "n",
+   "chose"
+  ],
+  "صعدت": [
+   "monta",
+   "صَعِدَ",
+   "v",
+   "monter"
+  ],
+  "غرفة": [
+   "la chambre de",
+   "غُرْفَةٌ",
+   "n",
+   "chambre"
+  ],
+  "جدها": [
+   "son grand-père",
+   "جَدٌّ",
+   "n",
+   "grand-père"
+  ],
+  "يدخلها": [
+   "y était entré",
+   "دَخَلَ",
+   "v",
+   "entrer"
+  ],
+  "وفاته": [
+   "sa mort",
+   "وَفَاةٌ",
+   "n",
+   "décès"
+  ],
+  "الغرفة": [
+   "la chambre",
+   "غُرْفَةٌ",
+   "n",
+   "chambre"
+  ],
+  "ساكنة": [
+   "silencieuse",
+   "سَاكِنٌ",
+   "a",
+   "calme"
+  ],
+  "وفيها": [
+   "et on y sentait",
+   "فِي",
+   "r",
+   "dans"
+  ],
+  "رائحة": [
+   "l'odeur de",
+   "رَائِحَةٌ",
+   "n",
+   "odeur"
+  ],
+  "الخشب": [
+   "le bois",
+   "خَشَبٌ",
+   "n",
+   "bois"
+  ],
+  "القديم": [
+   "ancien",
+   "قَدِيمٌ",
+   "a",
+   "ancien"
+  ],
+  "والقهوة": [
+   "et le café",
+   "قَهْوَةٌ",
+   "n",
+   "café"
+  ],
+  "فتحت": [
+   "ouvrit",
+   "فَتَحَ",
+   "v",
+   "ouvrir"
+  ],
+  "صندوقا": [
+   "un coffre",
+   "صُنْدُوقٌ",
+   "n",
+   "coffre"
+  ],
+  "خشبيا": [
+   "en bois",
+   "خَشَبِيٌّ",
+   "a",
+   "en bois"
+  ],
+  "السرير": [
+   "le lit",
+   "سَرِيرٌ",
+   "n",
+   "lit"
+  ],
+  "فوجدت": [
+   "et trouva",
+   "وَجَدَ",
+   "v",
+   "trouver"
+  ],
+  "دفترا": [
+   "un cahier",
+   "دَفْتَرٌ",
+   "n",
+   "cahier"
+  ],
+  "قديما": [
+   "vieux",
+   "قَدِيمٌ",
+   "a",
+   "ancien"
+  ],
+  "غلافه": [
+   "sa couverture",
+   "غِلَافٌ",
+   "n",
+   "couverture"
+  ],
+  "بني": [
+   "brune",
+   "بُنِّيٌّ",
+   "a",
+   "brun"
+  ],
+  "الصفحة": [
+   "la page",
+   "صَفْحَةٌ",
+   "n",
+   "page"
+  ],
+  "الأولى": [
+   "première",
+   "أَوَّلُ",
+   "a",
+   "premier"
+  ],
+  "كتب": [
+   "avait écrit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "بخط": [
+   "d'une écriture",
+   "خَطٌّ",
+   "n",
+   "écriture, ligne"
+  ],
+  "جميل": [
+   "belle",
+   "جَمِيلٌ",
+   "a",
+   "beau"
+  ],
+  "دفتر": [
+   "le cahier de",
+   "دَفْتَرٌ",
+   "n",
+   "cahier"
+  ],
+  "الدفتر": [
+   "le cahier",
+   "دَفْتَرٌ",
+   "n",
+   "cahier"
+  ],
+  "رسم": [
+   "un dessin",
+   "رَسْمٌ",
+   "n",
+   "dessin"
+  ],
+  "للجبل": [
+   "de la montagne",
+   "جَبَلٌ",
+   "n",
+   "montagne"
+  ],
+  "والقرية": [
+   "et du village",
+   "قَرْيَةٌ",
+   "n",
+   "village"
+  ],
+  "وخط": [
+   "et une ligne",
+   "خَطٌّ",
+   "n",
+   "ligne"
+  ],
+  "طويل": [
+   "long",
+   "طَوِيلٌ",
+   "a",
+   "long"
+  ],
+  "يمر": [
+   "passait",
+   "مَرَّ",
+   "v",
+   "passer"
+  ],
+  "بينهما": [
+   "entre les deux",
+   "بَيْنَ",
+   "r",
+   "entre"
+  ],
+  "وعلى": [
+   "et sur",
+   "عَلَى",
+   "r",
+   "sur"
+  ],
+  "الخط": [
+   "la ligne",
+   "خَطٌّ",
+   "n",
+   "ligne"
+  ],
+  "سبع": [
+   "sept",
+   "سَبْعٌ",
+   "n",
+   "sept"
+  ],
+  "دوائر": [
+   "cercles",
+   "دَائِرَةٌ",
+   "n",
+   "cercle"
+  ],
+  "صغيرة": [
+   "petite",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "وتحت": [
+   "et sous",
+   "تَحْتَ",
+   "r",
+   "sous"
+  ],
+  "الدائرة": [
+   "le cercle",
+   "دَائِرَةٌ",
+   "n",
+   "cercle"
+  ],
+  "لمعت": [
+   "brillèrent",
+   "لَمَعَ",
+   "v",
+   "briller"
+  ],
+  "عينا": [
+   "les yeux de",
+   "عَيْنٌ",
+   "n",
+   "œil"
+  ],
+  "خريطة": [
+   "la carte de",
+   "خَرِيطَةٌ",
+   "n",
+   "carte"
+  ],
+  "صباح": [
+   "matin",
+   "صَبَاحٌ",
+   "n",
+   "matin"
+  ],
+  "اليوم": [
+   "jour",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "التالي": [
+   "suivant",
+   "تَالٍ",
+   "a",
+   "suivant"
+  ],
+  "أخذت": [
+   "apporta",
+   "أَخَذَ",
+   "v",
+   "prendre, apporter"
+  ],
+  "قرأ": [
+   "lut",
+   "قَرَأَ",
+   "v",
+   "lire"
+  ],
+  "العجوز": [
+   "le vieil homme",
+   "عَجُوزٌ",
+   "n",
+   "vieillard"
+  ],
+  "بصمت": [
+   "en silence",
+   "صَمْتٌ",
+   "n",
+   "silence"
+  ],
+  "وضع": [
+   "posa",
+   "وَضَعَ",
+   "v",
+   "poser"
+  ],
+  "يده": [
+   "sa main",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "قلبه": [
+   "son cœur",
+   "قَلْبٌ",
+   "n",
+   "cœur"
+  ],
+  "خط": [
+   "l'écriture de",
+   "خَطٌّ",
+   "n",
+   "écriture"
+  ],
+  "جدك": [
+   "ton grand-père",
+   "جَدٌّ",
+   "n",
+   "grand-père"
+  ],
+  "أعرفه": [
+   "je la reconnais",
+   "عَرَفَ",
+   "v",
+   "connaître, reconnaître"
+  ],
+  "الخريطة": [
+   "la carte",
+   "خَرِيطَةٌ",
+   "n",
+   "carte"
+  ],
+  "كنت": [
+   "j'étais",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "أبحث": [
+   "cherchais",
+   "بَحَثَ",
+   "v",
+   "chercher"
+  ],
+  "سنوات": [
+   "des années",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "البئر": [
+   "le puits",
+   "بِئْرٌ",
+   "n",
+   "puits"
+  ],
+  "أسفل": [
+   "le pied de",
+   "أَسْفَلُ",
+   "n",
+   "bas"
+  ],
+  "حيث": [
+   "là où",
+   "حَيْثُ",
+   "c",
+   "où"
+  ],
+  "يدخل": [
+   "entre",
+   "دَخَلَ",
+   "v",
+   "entrer"
+  ],
+  "القناة": [
+   "le canal",
+   "قَنَاةٌ",
+   "n",
+   "canal"
+  ],
+  "الظهر": [
+   "midi",
+   "ظُهْرٌ",
+   "n",
+   "midi"
+  ],
+  "مشيا": [
+   "marchèrent",
+   "مَشَى",
+   "v",
+   "marcher"
+  ],
+  "معا": [
+   "ensemble",
+   "مَعًا",
+   "d",
+   "ensemble"
+  ],
+  "وهند": [
+   "et Hind",
+   "هِنْدٌ",
+   "np"
+  ],
+  "تحمل": [
+   "portant",
+   "حَمَلَ",
+   "v",
+   "porter"
+  ],
+  "وقارورة": [
+   "et une bouteille de",
+   "قَارُورَةٌ",
+   "n",
+   "bouteille"
+  ],
+  "ماء": [
+   "eau",
+   "مَاءٌ",
+   "n",
+   "eau"
+  ],
+  "الشمس": [
+   "le soleil",
+   "شَمْسٌ",
+   "n",
+   "soleil"
+  ],
+  "حارة": [
+   "brûlant",
+   "حَارٌّ",
+   "a",
+   "chaud"
+  ],
+  "وكان": [
+   "et il était",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "الطريق": [
+   "le chemin",
+   "طَرِيقٌ",
+   "n",
+   "chemin"
+  ],
+  "مليئا": [
+   "plein",
+   "مَلِيءٌ",
+   "a",
+   "plein"
+  ],
+  "بالحجارة": [
+   "de pierres",
+   "حَجَرٌ",
+   "n",
+   "pierre"
+  ],
+  "هندا": [
+   "Hind",
+   "هِنْدٌ",
+   "np"
+  ],
+  "تتوقف": [
+   "s'arrêta",
+   "تَوَقَّفَ",
+   "v",
+   "s'arrêter"
+  ],
+  "وأخيرا": [
+   "et enfin",
+   "أَخِيرًا",
+   "d",
+   "enfin"
+  ],
+  "وصلا": [
+   "arrivèrent",
+   "وَصَلَ",
+   "v",
+   "arriver"
+  ],
+  "مكان": [
+   "un endroit",
+   "مَكَانٌ",
+   "n",
+   "endroit"
+  ],
+  "حفرة": [
+   "un trou",
+   "حُفْرَةٌ",
+   "n",
+   "trou"
+  ],
+  "مغطاة": [
+   "recouvert",
+   "مُغَطًّى",
+   "a",
+   "couvert"
+  ],
+  "والرمل": [
+   "et de sable",
+   "رَمْلٌ",
+   "n",
+   "sable"
+  ],
+  "بفرح": [
+   "avec joie",
+   "فَرَحٌ",
+   "n",
+   "joie"
+  ],
+  "رفعا": [
+   "soulevèrent",
+   "رَفَعَ",
+   "v",
+   "soulever"
+  ],
+  "الحجارة": [
+   "les pierres",
+   "حَجَرٌ",
+   "n",
+   "pierre"
+  ],
+  "واحدة": [
+   "une",
+   "وَاحِدٌ",
+   "n",
+   "un"
+  ],
+  "وسمعت": [
+   "et entendit",
+   "سَمِعَ",
+   "v",
+   "entendre"
+  ],
+  "صوتا": [
+   "un bruit",
+   "صَوْتٌ",
+   "n",
+   "bruit, voix"
+  ],
+  "خفيفا": [
+   "léger",
+   "خَفِيفٌ",
+   "a",
+   "léger"
+  ],
+  "يأتي": [
+   "venait",
+   "أَتَى",
+   "v",
+   "venir"
+  ],
+  "الحفرة": [
+   "le trou",
+   "حُفْرَةٌ",
+   "n",
+   "trou"
+  ],
+  "صوت": [
+   "le bruit de",
+   "صَوْتٌ",
+   "n",
+   "bruit"
+  ],
+  "يجري": [
+   "qui coule",
+   "جَرَى",
+   "v",
+   "couler"
+  ]
+ },
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الرَّابِعُ: قِصَّةُ الْفَلَجِ",
+   "titreFr": "Chapitre 4 : L'histoire du falaj",
+   "p": [
+    [
+     {
+      "ar": "جَلَسَتْ هِنْدٌ بِجَانِبِ الرَّجُلِ، وَبَدَأَ يَحْكِي بِصَوْتٍ هَادِئٍ.",
+      "fr": "Hind s'assit à côté de l'homme, et il commença à raconter d'une voix calme."
+     },
+     {
+      "ar": "قَالَ: «قَبْلَ مِئَاتِ السِّنِينَ لَمْ تَكُنْ هُنَاكَ مَضَخَّاتٌ وَلَا كَهْرَبَاءُ.»",
+      "fr": "Il dit : « Il y a des centaines d'années, il n'y avait ni pompes ni électricité. »"
+     },
+     {
+      "ar": "«كَانَ النَّاسُ يَأْخُذُونَ الْمَاءَ مِنَ الْفَلَجِ.»",
+      "fr": "« Les gens prenaient leur eau dans le falaj. »"
+     },
+     {
+      "ar": "«وَمَا هُوَ الْفَلَجُ؟» سَأَلَتْ هِنْدٌ.",
+      "fr": "« Et qu'est-ce que le falaj ? » demanda Hind.",
+      "g": {
+       "وما": [
+        "et qu'est-ce que",
+        "مَا",
+        "p",
+        "que ?"
+       ]
+      }
+     },
+     {
+      "ar": "«هُوَ قَنَاةٌ طَوِيلَةٌ تَجْرِي تَحْتَ الْأَرْضِ، تَبْدَأُ عِنْدَ الْجَبَلِ وَتَصِلُ إِلَى الْقَرْيَةِ.»",
+      "fr": "« C'est un long canal qui court sous la terre ; il commence près de la montagne et arrive jusqu'au village. »"
+     },
+     {
+      "ar": "«الْمَاءُ يَسِيلُ فِيهَا بِلَا مِضَخَّةٍ وَلَا مُحَرِّكٍ، لِأَنَّ الْأَرْضَ تَنْزِلُ قَلِيلًا قَلِيلًا مِنَ الْجَبَلِ إِلَى الْوَاحَةِ.»",
+      "fr": "« L'eau y coule sans pompe ni moteur, parce que le terrain descend peu à peu de la montagne vers l'oasis. »"
+     }
+    ],
+    [
+     {
+      "ar": "«وَقَدْ حَفَرَ أَجْدَادُنَا هَذِهِ الْقَنَوَاتِ بِأَيْدِيهِمْ، وَكَانَ كُلُّ بَيْتٍ يَأْخُذُ الْمَاءَ فِي وَقْتٍ مُحَدَّدٍ.»",
+      "fr": "« Nos ancêtres ont creusé ces canaux de leurs mains, et chaque maison prenait l'eau à un moment précis. »",
+      "g": {
+       "وقد": [
+        "et ont",
+        "قَدْ",
+        "x"
+       ],
+       "حفر": [
+        "ont creusé",
+        "حَفَرَ",
+        "v",
+        "creuser"
+       ],
+       "وكان": [
+        "et (passé)",
+        "كَانَ",
+        "v",
+        "être"
+       ]
+      }
+     },
+     {
+      "ar": "تَعَجَّبَتْ هِنْدٌ وَقَالَتْ: «لَكِنَّنِي لَمْ أَرَ فَلَجًا فِي حَيَاتِي!»",
+      "fr": "Hind s'étonna : « Mais je n'ai jamais vu de falaj de ma vie ! »"
+     },
+     {
+      "ar": "تَنَهَّدَ الرَّجُلُ وَقَالَ: «لِأَنَّ النَّاسَ نَسُوهُ عِنْدَمَا جَاءَتِ الْمَضَخَّاتُ.»",
+      "fr": "L'homme soupira : « Parce que les gens l'ont oublié quand les pompes sont arrivées. »"
+     },
+     {
+      "ar": "«وَالْفَلَجُ الَّذِي لَا يَعْتَنِي بِهِ أَحَدٌ يَمْتَلِئُ بِالرَّمْلِ وَيَجِفُّ.»",
+      "fr": "« Et un falaj dont personne ne prend soin se remplit de sable et se dessèche. »"
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الْخَامِسُ: دَفْتَرُ الْجَدِّ",
+   "titreFr": "Chapitre 5 : Le cahier du grand-père",
+   "p": [
+    [
+     {
+      "ar": "رَجَعَتْ هِنْدٌ إِلَى الْبَيْتِ وَهِيَ تُفَكِّرُ فِي كَلَامِ عَمِّ خَمِيسٍ.",
+      "fr": "Hind rentra à la maison en repensant aux paroles d'oncle Khamis."
+     },
+     {
+      "ar": "قَالَتْ فِي نَفْسِهَا: «إِذَا كَانَ هُنَاكَ فَلَجٌ قَدِيمٌ، فَلَعَلَّ جَدِّي تَرَكَ لَنَا شَيْئًا عَنْهُ.»",
+      "fr": "Elle se dit : « S'il existe un vieux falaj, peut-être que mon grand-père nous a laissé quelque chose à son sujet. »"
+     },
+     {
+      "ar": "صَعِدَتْ إِلَى غُرْفَةِ جَدِّهَا الَّتِي لَمْ يَدْخُلْهَا أَحَدٌ مُنْذُ وَفَاتِهِ.",
+      "fr": "Elle monta à la chambre de son grand-père, où personne n'était entré depuis sa mort."
+     },
+     {
+      "ar": "كَانَتِ الْغُرْفَةُ سَاكِنَةً، وَفِيهَا رَائِحَةُ الْخَشَبِ الْقَدِيمِ وَالْقَهْوَةِ.",
+      "fr": "La chambre était silencieuse, et l'on y sentait le vieux bois et le café."
+     },
+     {
+      "ar": "فَتَحَتْ هِنْدٌ صُنْدُوقًا خَشَبِيًّا تَحْتَ السَّرِيرِ، فَوَجَدَتْ فِيهِ دَفْتَرًا قَدِيمًا غِلَافُهُ بُنِّيٌّ.",
+      "fr": "Hind ouvrit un coffre en bois sous le lit et y trouva un vieux cahier à la couverture brune."
+     }
+    ],
+    [
+     {
+      "ar": "فِي الصَّفْحَةِ الْأُولَى كَتَبَ جَدُّهَا بِخَطٍّ جَمِيلٍ: «هَذَا دَفْتَرُ الْمَاءِ.»",
+      "fr": "Sur la première page, son grand-père avait écrit d'une belle écriture : « Ceci est le cahier de l'eau. »"
+     },
+     {
+      "ar": "وَكَانَ فِي الدَّفْتَرِ رَسْمٌ لِلْجَبَلِ وَالْقَرْيَةِ، وَخَطٌّ طَوِيلٌ يَمُرُّ بَيْنَهُمَا.",
+      "fr": "Dans le cahier, il y avait un dessin de la montagne et du village, avec une longue ligne qui passait entre les deux.",
+      "g": {
+       "وكان": [
+        "et il y avait",
+        "كَانَ",
+        "v",
+        "être"
+       ]
+      }
+     },
+     {
+      "ar": "وَعَلَى الْخَطِّ سَبْعُ دَوَائِرَ صَغِيرَةٍ، وَتَحْتَ الدَّائِرَةِ الْأُولَى كَتَبَ: «الْأُمُّ».",
+      "fr": "Sur la ligne figuraient sept petits cercles, et sous le premier il avait écrit : « La mère ».",
+      "g": {
+       "الأم": [
+        "la mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ]
+      }
+     },
+     {
+      "ar": "لَمَعَتْ عَيْنَا هِنْدٍ: كَانَتْ هَذِهِ خَرِيطَةَ الْفَلَجِ الْقَدِيمِ!",
+      "fr": "Les yeux de Hind brillèrent : c'était la carte du vieux falaj !"
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ السَّادِسُ: الْبِئْرُ الْأُمُّ",
+   "titreFr": "Chapitre 6 : Le puits-mère",
+   "p": [
+    [
+     {
+      "ar": "فِي صَبَاحِ الْيَوْمِ التَّالِي، أَخَذَتْ هِنْدٌ الدَّفْتَرَ إِلَى عَمِّ خَمِيسٍ.",
+      "fr": "Le lendemain matin, Hind apporta le cahier à oncle Khamis."
+     },
+     {
+      "ar": "قَرَأَ الْعَجُوزُ الصَّفْحَةَ بِصَمْتٍ، ثُمَّ وَضَعَ يَدَهُ عَلَى قَلْبِهِ وَقَالَ: «هَذَا خَطُّ جَدِّكِ. أَنَا أَعْرِفُهُ.»",
+      "fr": "Le vieil homme lut la page en silence, puis posa la main sur son cœur et dit : « C'est l'écriture de ton grand-père. Je la reconnais. »"
+     },
+     {
+      "ar": "«هَذِهِ هِيَ الْخَرِيطَةُ الَّتِي كُنْتُ أَبْحَثُ عَنْهَا مُنْذُ سَنَوَاتٍ.»",
+      "fr": "« Voilà la carte que je cherchais depuis des années. »"
+     },
+     {
+      "ar": "«الدَّائِرَةُ الْأُولَى هِيَ الْبِئْرُ الْأُمُّ، وَهِيَ عِنْدَ أَسْفَلِ الْجَبَلِ، حَيْثُ يَدْخُلُ الْمَاءُ إِلَى الْقَنَاةِ.»",
+      "fr": "« Le premier cercle, c'est le puits-mère, au pied de la montagne, là où l'eau entre dans le canal. »",
+      "g": {
+       "الأم": [
+        "mère (puits-mère)",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "بَعْدَ الظُّهْرِ مَشَيَا مَعًا نَحْوَ الْجَبَلِ، وَهِنْدٌ تَحْمِلُ الدَّفْتَرَ وَقَارُورَةَ مَاءٍ.",
+      "fr": "Dans l'après-midi, ils marchèrent ensemble vers la montagne, Hind portant le cahier et une bouteille d'eau."
+     },
+     {
+      "ar": "كَانَتِ الشَّمْسُ حَارَّةً، وَكَانَ الطَّرِيقُ مَلِيئًا بِالْحِجَارَةِ، لَكِنَّ هِنْدًا لَمْ تَتَوَقَّفْ.",
+      "fr": "Le soleil était brûlant et le chemin plein de pierres, mais Hind ne s'arrêta pas."
+     },
+     {
+      "ar": "وَأَخِيرًا وَصَلَا إِلَى مَكَانٍ فِيهِ حَفْرَةٌ مُغَطَّاةٌ بِالْحِجَارَةِ وَالرَّمْلِ.",
+      "fr": "Enfin ils arrivèrent à un endroit où se trouvait un trou recouvert de pierres et de sable."
+     },
+     {
+      "ar": "قَالَ الْعَجُوزُ بِفَرَحٍ: «هُنَا! هَذِهِ هِيَ الْبِئْرُ الْأُمُّ!»",
+      "fr": "Le vieil homme dit avec joie : « Ici ! C'est le puits-mère ! »",
+      "g": {
+       "الأم": [
+        "mère (puits-mère)",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ]
+      }
+     },
+     {
+      "ar": "رَفَعَا الْحِجَارَةَ وَاحِدَةً وَاحِدَةً، وَسَمِعَتْ هِنْدٌ صَوْتًا خَفِيفًا يَأْتِي مِنْ أَسْفَلِ الْحُفْرَةِ: صَوْتَ مَاءٍ يَجْرِي.",
+      "fr": "Ils soulevèrent les pierres une à une, et Hind entendit un bruit léger monter du fond du trou : le bruit d'une eau qui coule."
+     }
+    ]
+   ]
+  }
+ ]
+}

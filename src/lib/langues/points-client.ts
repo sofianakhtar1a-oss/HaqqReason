@@ -144,7 +144,7 @@ async function vider() {
 export function envoyerReponse(reponse: ReponseEnvoyee, resultat: Resultat) {
   serieVers(resultat === "faux" ? 0 : resultat === "juste" ? etat.serie + 1 : etat.serie, resultat);
   // Les mots du dictionnaire personnel ne sont pas jugeables par le serveur : inutile de les envoyer.
-  if (etat.connecte === false || reponse.mot.startsWith("perso:")) return;
+  if (etat.connecte === false || reponse.mot.startsWith("perso:") || reponse.mot.startsWith("ar:perso:")) return;
   file.push(reponse);
   if (file.length > 60) file = file.slice(-60);
   planifier();

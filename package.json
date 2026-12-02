@@ -26,7 +26,8 @@
     "captures:monde": "node scripts/monde/captures.mjs",
     "test:histoires": "tsx tests/test-histoires.mts",
     "test:premium": "tsx tests/test-premium.mts",
-    "test:videos": "tsx tests/test-videos.mts"
+    "test:videos": "tsx tests/test-videos.mts",
+    "test:arabe": "tsx tests/test-arabe.mts"
   },
   "dependencies": {
     "@cantoo/pdf-lib": "^2.11.1",
@@ -36,6 +37,7 @@
     "@fontsource-variable/bricolage-grotesque": "^5.3.0",
     "@fontsource-variable/instrument-sans": "^5.3.0",
     "@fontsource-variable/literata": "^5.3.0",
+    "@fontsource-variable/noto-naskh-arabic": "^5.3.0",
     "@fontsource-variable/noto-sans-arabic": "^5.3.0",
     "@fontsource/amiri": "^5.3.0",
     "@fontsource/crimson-pro": "^5.3.0",

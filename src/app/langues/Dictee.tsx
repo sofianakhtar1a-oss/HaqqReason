@@ -3,13 +3,16 @@
 import { ArrowLeft, ArrowRight, Check, Ear, Lightbulb, List, LoaderCircle, Play, RotateCcw, Shuffle, Turtle, Volume2 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { MarquePremium } from "@/components/premium/MarquePremium";
-import { chargerDictee, chargerDictees, chargerSurprise, DICTEES_PAR_NIVEAU, type DicteeNumerotee, DicteeReservee, serieDicteeNumero, type TitreDictee } from "@/lib/langues/dictees";
+import { chargerDictee, chargerDictees, chargerSurprise, DICTEES_PAR_NIVEAU, type DicteeNumerotee, DicteeReservee, type LangueDictee, serieDicteeNumero, type TitreDictee } from "@/lib/langues/dictees";
 import { NOMBRE_PHRASES as PHRASES_SURPRISE } from "@/lib/langues/dictees/surprise";
 import { motsDe } from "@/lib/langues/histoires/texte";
 import { NIVEAUX, type Niveau } from "@/lib/langues/types";
 import { parler, taire, voixDisponible } from "@/lib/langues/voix";
 import { enregistrerSerie, useSuivi } from "@/lib/regles/suivi";
 import { differences } from "@/lib/regles/verifier";
+import { ClavierArabe, useClavierOuvert } from "./arabe/Clavier";
+import { SansVoixArabe, useVoixArabe } from "./arabe/outils";
+import { useCible, useLangue } from "./contexte";
 import "./dictee.css";
 
 /*
@@ -20,14 +23,20 @@ import "./dictee.css";
  */
 
 export const NOMBRE_PHRASES = PHRASES_SURPRISE;
-export const serieDictee = (niveau: Niveau) => `d:${niveau}`;
+export const serieDictee = (niveau: Niveau, langue: LangueDictee = "en") => (langue === "ar" ? `d:ar:${niveau}` : `d:${niveau}`);
+
+/** La langue des dictées : celle de la maison (l'arabe a ses dictées, l'anglais les siennes). */
+function useLangueDictee(): LangueDictee {
+  return useLangue().code === "ar" ? "ar" : "en";
+}
 
 type PhraseDictee = { en: string; fr: string };
 
 type Resultat = { ecrit: string; justes: number; total: number };
 
-/** Le niveau choisi en dernier dans la liste des dictées (gardé sur l'appareil). */
+/** Le niveau choisi en dernier dans la liste des dictées (gardé sur l'appareil, pour chaque langue). */
 const CLE_NIVEAU = "truchement:dictees:niveau";
+const cleNiveau = (langue: LangueDictee) => (langue === "ar" ? `${CLE_NIVEAU}:ar` : CLE_NIVEAU);
 
 export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: Niveau; numero?: number; onFermer: () => void; onOuvrirNumero?: (n: number) => void }) {
   const [phrases, setPhrases] = useState<PhraseDictee[] | null>(null);
@@ -41,7 +50,11 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
   const [tour, setTour] = useState(0);
   const [termine, setTermine] = useState(false);
   const champ = useRef<HTMLTextAreaElement>(null);
-  const voix = voixDisponible();
+  const langue = useLangueDictee();
+  const arabe = langue === "ar";
+  const voixArabe = useVoixArabe();
+  const [clavier] = useClavierOuvert();
+  const voix = arabe ? voixDisponible() && voixArabe : voixDisponible();
   // La fermeture, gardée à part : la changer ne doit pas relancer le chargement (ni recompter une dictée).
   const fermer = useRef(onFermer);
   useEffect(() => {
@@ -58,7 +71,7 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
     };
     if (numero) {
       // Une dictée numérotée : toujours le même texte, choisi dans la liste du niveau.
-      chargerDictee(niveau, numero).then(
+      chargerDictee(niveau, numero, langue).then(
         (d) => {
           if (!vivant) return;
           setFiche(d);
@@ -67,7 +80,7 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
         (e) => refus(e, "La dictée n'a pas pu se charger. Vérifie ta connexion."),
       );
     } else
-      chargerSurprise(niveau).then(
+      chargerSurprise(niveau, langue).then(
         (p) => vivant && (p.length ? setPhrases(p) : setErreur("Aucune phrase n'est disponible pour ce niveau.")),
         (e) => refus(e, "Les phrases n'ont pas pu se charger. Vérifie ta connexion."),
       );
@@ -75,7 +88,7 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
       vivant = false;
       taire();
     };
-  }, [niveau, numero, tour]);
+  }, [niveau, numero, tour, langue]);
 
   const phrase = phrases?.[n];
   const ecouter = (lent = false) => phrase && void parler(phrase.en, lent ? 0.62 : 0.88);
@@ -90,7 +103,7 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
     setCorrige(true);
     if (n === (phrases?.length ?? 0) - 1) {
       const tous = [...resultats, { ecrit: valeur, justes, total }];
-      enregistrerSerie(numero ? serieDicteeNumero(niveau, numero) : serieDictee(niveau), { juste: tous.reduce((s, x) => s + x.justes, 0), total: tous.reduce((s, x) => s + x.total, 0) });
+      enregistrerSerie(numero ? serieDicteeNumero(niveau, numero, langue) : serieDictee(niveau, langue), { juste: tous.reduce((s, x) => s + x.justes, 0), total: tous.reduce((s, x) => s + x.total, 0) });
     }
   };
 
@@ -133,7 +146,7 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
         </div>
       )}
 
-      {!voix && <p className="lg-erreur">Ton navigateur ne sait pas lire à voix haute : essaie avec Chrome, Edge ou Safari.</p>}
+      {!voix && (arabe && voixDisponible() ? <SansVoixArabe /> : <p className="lg-erreur">Ton navigateur ne sait pas lire à voix haute : essaie avec Chrome, Edge ou Safari.</p>)}
       {erreur ? (
         <p className="lg-erreur" role="alert">
           {erreur}
@@ -182,13 +195,13 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
             }}
           >
             <label htmlFor="dc-champ" className="dc-consigne">
-              Écris ce que tu entends, avec la ponctuation si tu veux (elle ne compte pas).
+              {arabe ? "Écris ce que tu entends, en lettres arabes. Les harakat sont facultatives et la ponctuation ne compte pas : seules les lettres sont corrigées." : "Écris ce que tu entends, avec la ponctuation si tu veux (elle ne compte pas)."}
             </label>
             <textarea
               id="dc-champ"
               ref={champ}
               rows={2}
-              lang="en"
+              {...(arabe ? { lang: "ar", dir: "rtl" as const, inputMode: clavier ? ("none" as const) : undefined } : { lang: "en" })}
               value={valeur}
               onChange={(e) => setValeur(e.target.value)}
               disabled={corrige}
@@ -196,7 +209,7 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
               autoCorrect="off"
               autoComplete="off"
               spellCheck={false}
-              placeholder="Your sentence…"
+              placeholder={arabe ? "جُمْلَتُكَ…" : "Your sentence…"}
               onKeyDown={(e) => {
                 if (e.key === "Enter" && !e.shiftKey) {
                   e.preventDefault();
@@ -205,6 +218,7 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
                 }
               }}
             />
+            {arabe && !corrige && <ClavierArabe champ={champ} valeur={valeur} onValeur={setValeur} />}
             {corrige && <Correction ecrit={valeur} phrase={phrase} resultat={resultats[resultats.length - 1]} onEcouter={() => ecouter()} />}
             <div className="rg-actions">
               {corrige ? (
@@ -233,6 +247,7 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
 }
 
 function Correction({ ecrit, phrase, resultat, onEcouter }: { ecrit: string; phrase: PhraseDictee; resultat?: Resultat; onEcouter: () => void }) {
+  const cible = useCible();
   const d = differences(ecrit, phrase.en);
   const parfait = resultat && resultat.justes === resultat.total && !d.some((m) => m.etat === "trop");
   return (
@@ -241,7 +256,7 @@ function Correction({ ecrit, phrase, resultat, onEcouter }: { ecrit: string; phr
         {parfait ? "Parfait, pas une faute !" : `${resultat?.justes ?? 0} mot${(resultat?.justes ?? 0) > 1 ? "s" : ""} juste${(resultat?.justes ?? 0) > 1 ? "s" : ""} sur ${resultat?.total ?? 0}`}
       </p>
       {!parfait && (
-        <p className="dc-diff" lang="en" aria-label="Ta phrase corrigée mot à mot">
+        <p className="dc-diff" {...cible(phrase.en)} aria-label="Ta phrase corrigée mot à mot">
           {d.map((m, k) => (
             <span key={k} data-etat={m.etat}>
               {m.mot}
@@ -249,7 +264,7 @@ function Correction({ ecrit, phrase, resultat, onEcouter }: { ecrit: string; phr
           ))}
         </p>
       )}
-      <p className="dc-juste" lang="en">
+      <p className="dc-juste" {...cible(phrase.en)}>
         {phrase.en}
         <button type="button" className="dc-reecouter" aria-label="Réécouter la phrase" onClick={onEcouter}>
           <Play className="size-3.5" fill="currentColor" aria-hidden="true" />
@@ -266,6 +281,8 @@ function Correction({ ecrit, phrase, resultat, onEcouter }: { ecrit: string; phr
 }
 
 function Bilan({ phrases, resultats, numero, piege, onSuivante, onRecommencer, onFermer }: { phrases: PhraseDictee[]; resultats: Resultat[]; numero?: number; piege?: string; onSuivante?: () => void; onRecommencer: () => void; onFermer: () => void }) {
+  const cible = useCible();
+  const arabe = useLangueDictee() === "ar";
   const justes = resultats.reduce((s, r) => s + r.justes, 0);
   const total = resultats.reduce((s, r) => s + r.total, 0);
   const pct = Math.round((justes / Math.max(1, total)) * 100);
@@ -275,7 +292,15 @@ function Bilan({ phrases, resultats, numero, piege, onSuivante, onRecommencer, o
         <strong>{pct} %</strong> des mots justes
       </p>
       <p className="dc-bilan-texte">
-        {pct >= 95 ? "Une oreille d'or : l'anglais parlé n'a plus de secret pour toi à ce niveau." : pct >= 75 ? "Très bien : relis les mots oubliés, ce sont souvent les petits mots qu'on n'entend pas." : "Chaque dictée affine ton oreille. Réécoute les phrases ci-dessous en lisant le texte."}
+        {pct >= 95
+          ? arabe
+            ? "Une oreille d'or : à ce niveau, l'arabe s'écrit sous ta main comme il se dit."
+            : "Une oreille d'or : l'anglais parlé n'a plus de secret pour toi à ce niveau."
+          : pct >= 75
+            ? arabe
+              ? "Très bien : relis les mots mal écrits, ce sont souvent une hamza, une tâ marbûta ou une lettre solaire."
+              : "Très bien : relis les mots oubliés, ce sont souvent les petits mots qu'on n'entend pas."
+            : "Chaque dictée affine ton oreille. Réécoute les phrases ci-dessous en lisant le texte."}
       </p>
       {piege && (
         <p className="dc-piege-texte dc-piege-bilan">
@@ -286,7 +311,7 @@ function Bilan({ phrases, resultats, numero, piege, onSuivante, onRecommencer, o
       <ol className="dc-bilan-liste">
         {phrases.map((p, k) => (
           <li key={k} data-parfait={resultats[k]?.justes === resultats[k]?.total || undefined}>
-            <span lang="en">{p.en}</span>
+            <span {...cible(p.en)}>{p.en}</span>
             <small>
               {resultats[k]?.justes ?? 0}/{resultats[k]?.total ?? 0} · {p.fr}
             </small>
@@ -328,9 +353,9 @@ function Bilan({ phrases, resultats, numero, piege, onSuivante, onRecommencer, o
 }
 
 /** Le niveau proposé en premier : le dernier choisi, sinon celui du test, sinon A1. */
-function niveauDeDepart(niveauTest?: string): Niveau {
+function niveauDeDepart(niveauTest?: string, langue: LangueDictee = "en"): Niveau {
   try {
-    const garde = localStorage.getItem(CLE_NIVEAU);
+    const garde = localStorage.getItem(cleNiveau(langue));
     if (garde && (NIVEAUX as string[]).includes(garde)) return garde as Niveau;
   } catch {
     // stockage indisponible : on continue sans
@@ -346,13 +371,14 @@ const pourcent = (r?: { meilleur: number; total: number }) => (r ? Math.round((r
  */
 export function ChoixDictee({ onOuvrir, niveauTest }: { onOuvrir: (niveau: Niveau, numero?: number) => void; niveauTest?: string }) {
   const { series } = useSuivi();
-  const [niveau, setNiveau] = useState<Niveau>(() => niveauDeDepart(niveauTest));
+  const langue = useLangueDictee();
+  const [niveau, setNiveau] = useState<Niveau>(() => niveauDeDepart(niveauTest, langue));
   const [liste, setListe] = useState<TitreDictee[] | null>(null);
   const [vue, setVue] = useState<Niveau | null>(null);
 
   useEffect(() => {
     let vivant = true;
-    chargerDictees(niveau).then(
+    chargerDictees(niveau, langue).then(
       (l) => {
         if (!vivant) return;
         setListe(l);
@@ -367,18 +393,18 @@ export function ChoixDictee({ onOuvrir, niveauTest }: { onOuvrir: (niveau: Nivea
     return () => {
       vivant = false;
     };
-  }, [niveau]);
+  }, [niveau, langue]);
 
   const choisirNiveau = (niv: Niveau) => {
     setNiveau(niv);
     try {
-      localStorage.setItem(CLE_NIVEAU, niv);
+      localStorage.setItem(cleNiveau(langue), niv);
     } catch {
       // stockage indisponible : le choix vaut pour cette visite
     }
   };
-  const faites = (niv: Niveau) => Array.from({ length: DICTEES_PAR_NIVEAU }, (_, k) => series[serieDicteeNumero(niv, k + 1)]).filter(Boolean).length;
-  const surprise = pourcent(series[serieDictee(niveau)]);
+  const faites = (niv: Niveau) => Array.from({ length: DICTEES_PAR_NIVEAU }, (_, k) => series[serieDicteeNumero(niv, k + 1, langue)]).filter(Boolean).length;
+  const surprise = pourcent(series[serieDictee(niveau, langue)]);
   const pret = liste && vue === niveau;
 
   return (

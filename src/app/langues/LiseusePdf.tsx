@@ -45,7 +45,7 @@ export function LiseusePdf({ document: d, onFermer }: { document: DocumentLangue
   const dernier = useRef(d);
   const { mots: dictionnaire } = useDonnees();
   // Le PDF est en anglais ou en français ; le texte affiché est le sien ou sa traduction.
-  const langue: "en" | "fr" = d.langue ?? "en";
+  const langue: "en" | "fr" = d.langue === "fr" ? "fr" : "en";
   const autre: "en" | "fr" = langue === "fr" ? "en" : "fr";
   const [affiche, setAffiche] = useState<"original" | "traduction">(d.affiche ?? "original");
   const lu: "en" | "fr" = affiche === "original" ? langue : autre;

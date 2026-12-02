@@ -23,26 +23,30 @@ export class DicteeReservee extends Error {
   }
 }
 
-const chargees = new Map<Niveau, Promise<TitreDictee[]>>();
+const chargees = new Map<string, Promise<TitreDictee[]>>();
+/** Les dictées de l'arabe se demandent avec ?langue=ar (même adresse, autre dossier). */
+export type LangueDictee = "en" | "ar";
+const suffixe = (langue: LangueDictee) => (langue === "ar" ? "?langue=ar" : "");
 
 /** Les dictées d'un niveau (numéros et titres) ; une seule demande par visite. */
-export function chargerDictees(niveau: Niveau): Promise<TitreDictee[]> {
-  let p = chargees.get(niveau);
+export function chargerDictees(niveau: Niveau, langue: LangueDictee = "en"): Promise<TitreDictee[]> {
+  const cle = `${langue}:${niveau}`;
+  let p = chargees.get(cle);
   if (!p) {
-    p = fetch(`/api/langues/dictees/${niveau}`, { credentials: "same-origin" }).then(async (r) => {
+    p = fetch(`/api/langues/dictees/${niveau}${suffixe(langue)}`, { credentials: "same-origin" }).then(async (r) => {
       if (!r.ok) throw new Error("Les dictées n'ont pas pu se charger.");
       const l = (await r.json()) as unknown;
       return Array.isArray(l) ? (l as TitreDictee[]) : [];
     });
-    p.catch(() => chargees.delete(niveau));
-    chargees.set(niveau, p);
+    p.catch(() => chargees.delete(cle));
+    chargees.set(cle, p);
   }
   return p;
 }
 
 /** Le texte d'une dictée numérotée (le serveur compte l'ouverture si la partie est limitée). */
-export async function chargerDictee(niveau: Niveau, n: number): Promise<DicteeNumerotee> {
-  const r = await fetch(`/api/langues/dictees/${niveau}/${n}`, { credentials: "same-origin", cache: "no-store" });
+export async function chargerDictee(niveau: Niveau, n: number, langue: LangueDictee = "en"): Promise<DicteeNumerotee> {
+  const r = await fetch(`/api/langues/dictees/${niveau}/${n}${suffixe(langue)}`, { credentials: "same-origin", cache: "no-store" });
   if (await refusPremium(r, "truchement.dictees")) throw new DicteeReservee();
   if (r.status === 404) throw new Error(`La dictée n° ${n} du niveau ${niveau} n'existe pas.`);
   if (!r.ok) throw new Error("La dictée n'a pas pu se charger. Vérifie ta connexion.");
@@ -50,8 +54,8 @@ export async function chargerDictee(niveau: Niveau, n: number): Promise<DicteeNu
 }
 
 /** Les six phrases d'une dictée surprise, tirées par le serveur. */
-export async function chargerSurprise(niveau: Niveau): Promise<{ en: string; fr: string }[]> {
-  const r = await fetch(`/api/langues/dictees/${niveau}/surprise`, { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: "{}" });
+export async function chargerSurprise(niveau: Niveau, langue: LangueDictee = "en"): Promise<{ en: string; fr: string }[]> {
+  const r = await fetch(`/api/langues/dictees/${niveau}/surprise${suffixe(langue)}`, { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: "{}" });
   if (await refusPremium(r, "truchement.dictee-surprise")) throw new DicteeReservee();
   if (!r.ok) throw new Error("Les phrases n'ont pas pu se charger. Vérifie ta connexion.");
   const v = (await r.json()) as { phrases?: { en: string; fr: string }[] };
@@ -59,4 +63,4 @@ export async function chargerSurprise(niveau: Niveau): Promise<{ en: string; fr:
 }
 
 /** Le record d'une dictée numérotée (le suivi garde le meilleur score de chaque série). */
-export const serieDicteeNumero = (niveau: Niveau, n: number) => `d:${niveau}:${n}`;
+export const serieDicteeNumero = (niveau: Niveau, n: number, langue: LangueDictee = "en") => (langue === "ar" ? `d:ar:${niveau}:${n}` : `d:${niveau}:${n}`);

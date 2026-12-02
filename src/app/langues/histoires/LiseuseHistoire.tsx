@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowRight, BookmarkCheck, BookmarkPlus, CircleHelp, Crown, 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { Analyse, Phrase } from "@/lib/alambic/transcription/types";
 import { idMot, nouveauMot } from "@/lib/langues/dictionnaire";
-import { chargerHistoire, ficheHistoire, HISTOIRES, type Histoire, HistoireReservee, type PhraseHistoire } from "@/lib/langues/histoires/catalogue";
+import { chargerHistoire, ficheHistoire, type Histoire, HistoireReservee, histoiresDe, type PhraseHistoire } from "@/lib/langues/histoires/catalogue";
 import { noterFin, noterPage, noterQuiz, useLectures, valeurLocale } from "@/lib/langues/histoires/progression";
 import { motsDe, NATURES_GLOSE } from "@/lib/langues/histoires/texte";
 import type { OrigineMot } from "@/lib/langues/types";
@@ -16,6 +16,7 @@ import { BilanSerie, type Item, type Reponse, SerieVue } from "../regles/Exercic
 import { Couverture } from "./Bibliotheque";
 import "../regles/regles.css";
 import "./histoires.css";
+import { useCible } from "../contexte";
 
 /*
  * La liseuse d'histoires : le texte anglais page par page, chaque mot traduit d'un toucher (tout est préparé
@@ -40,6 +41,10 @@ type Vue = "lecture" | "questions" | "bilan";
 
 export function LiseuseHistoire({ id, onFermer, onOuvrir }: { id: string; onFermer: () => void; onOuvrir: (id: string) => void }) {
   const fiche = ficheHistoire(id);
+  // Une histoire arabe (« ar-… ») : le texte se lit de droite à gauche, et la page se tourne vers la droite.
+  const arabe = id.startsWith("ar-");
+  const attrs = useCible();
+  const HISTOIRES = histoiresDe(arabe ? "ar" : "en");
   const [h, setH] = useState<Histoire | null>(null);
   const [erreur, setErreur] = useState<string | null>(null);
   const [reservee, setReservee] = useState(false);
@@ -317,7 +322,7 @@ export function LiseuseHistoire({ id, onFermer, onOuvrir }: { id: string; onFerm
             <header className="hs-ouverture">
               <Couverture h={fiche} />
               <div>
-                <h2 className="hs-ouverture-titre" lang="en">
+                <h2 className="hs-ouverture-titre" {...(arabe ? { lang: "ar", dir: "rtl" as const } : { lang: "en" })}>
                   {fiche.titre}
                 </h2>
                 <p className="hs-ouverture-fr">{fiche.titreFr}</p>
@@ -333,7 +338,7 @@ export function LiseuseHistoire({ id, onFermer, onOuvrir }: { id: string; onFerm
           )}
           <article
             className="hs-page"
-            lang="en"
+            {...(arabe ? { lang: "ar", dir: "rtl" as const } : { lang: "en" })}
             onPointerDown={(e) => setTactile(e.pointerType !== "mouse")}
             onClick={(e) => {
               const el = (e.target as HTMLElement).closest<HTMLElement>(".hs-mot");
@@ -350,14 +355,15 @@ export function LiseuseHistoire({ id, onFermer, onOuvrir }: { id: string; onFerm
               if (!d) return;
               const dx = e.changedTouches[0].clientX - d.x;
               const dy = e.changedTouches[0].clientY - d.y;
-              if (Math.abs(dx) > 80 && Math.abs(dy) < 50) allerPage(page + (dx < 0 ? 1 : -1));
+              // Un livre arabe se feuillette vers la droite : glisser vers la droite tourne la page.
+              if (Math.abs(dx) > 80 && Math.abs(dy) < 50) allerPage(page + (dx < 0 ? 1 : -1) * (arabe ? -1 : 1));
             }}
           >
             {pageCourante.t && (
               <h3 className="hs-chapitre">
                 <span>{pageCourante.t}</span>
                 {pageCourante.tf && (
-                  <span className="hs-chapitre-fr" lang="fr">
+                  <span className="hs-chapitre-fr" lang="fr" dir="ltr">
                     {pageCourante.tf}
                   </span>
                 )}
@@ -387,7 +393,7 @@ export function LiseuseHistoire({ id, onFermer, onOuvrir }: { id: string; onFerm
                   })}
                 </p>
                 {reglages.bilingue && (
-                  <p className="hs-traduction" lang="fr">
+                  <p className="hs-traduction" lang="fr" dir="ltr">
                     {para.map((ph) => ph[1]).join(" ")}
                   </p>
                 )}
@@ -411,7 +417,7 @@ export function LiseuseHistoire({ id, onFermer, onOuvrir }: { id: string; onFerm
                   const garde = dejaGarde(g[1]);
                   return (
                     <li key={k}>
-                      <span lang="en" className="hs-mot-cle">
+                      <span {...attrs(g[1])} className="hs-mot-cle">
                         {g[1]}
                       </span>
                       <span className="hs-mot-sens">{g[3] ?? g[0]}</span>
@@ -461,6 +467,7 @@ export function LiseuseHistoire({ id, onFermer, onOuvrir }: { id: string; onFerm
 
       {glose && phraseGlose && h && (
         <GlosePhrase
+          arabe={arabe}
           cible={glose}
           ph={phraseGlose}
           gloseDe={gloseDe}
@@ -475,6 +482,7 @@ export function LiseuseHistoire({ id, onFermer, onOuvrir }: { id: string; onFerm
 }
 
 function EnTete({ fiche, onFermer, texte, children }: { fiche: { titre: string; niveau: string }; onFermer: () => void; texte: string; children?: React.ReactNode }) {
+  const attrs = useCible();
   return (
     <header className="hs-entete">
       <button type="button" className="hs-retour" onClick={onFermer} aria-label="Bibliothèque">
@@ -483,7 +491,7 @@ function EnTete({ fiche, onFermer, texte, children }: { fiche: { titre: string; 
       </button>
       <p className="hs-entete-titre">
         <span className="hs-entete-niveau">{fiche.niveau}</span>
-        <span lang="en" className="truncate">
+        <span {...attrs(fiche.titre)} className="truncate">
           {fiche.titre}
         </span>
         <span className="hs-entete-page">{texte}</span>
@@ -495,6 +503,7 @@ function EnTete({ fiche, onFermer, texte, children }: { fiche: { titre: string; 
 
 /** La glose d'un mot touché : tout est déjà là, rien n'est demandé au serveur. */
 function GlosePhrase({
+  arabe,
   cible,
   ph,
   gloseDe,
@@ -503,6 +512,7 @@ function GlosePhrase({
   onFermer,
   onMot,
 }: {
+  arabe: boolean;
   cible: Cible;
   ph: PhraseHistoire;
   gloseDe: (ph: PhraseHistoire, i: number) => { g: [string, string, string, string?]; outil: boolean } | null;
@@ -523,5 +533,5 @@ function GlosePhrase({
     }),
   };
   const courante = gloseDe(ph, cible.mot);
-  return <GloseMot cible={cible} phrase={phrase} analyse={analyse} traduction={ph[1]} erreur={null} origine={origine} tactile={tactile} onFermer={onFermer} onMot={onMot} sensBase={courante?.g[3]} />;
+  return <GloseMot cible={cible} phrase={phrase} analyse={analyse} traduction={ph[1]} erreur={null} origine={origine} tactile={tactile} onFermer={onFermer} onMot={onMot} sensBase={courante?.g[3]} langue={arabe ? "ar" : undefined} />;
 }

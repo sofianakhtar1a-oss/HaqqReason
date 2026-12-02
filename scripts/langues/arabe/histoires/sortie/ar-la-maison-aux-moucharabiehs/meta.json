@@ -1,0 +1,19 @@
+{
+  "id": "ar-la-maison-aux-moucharabiehs",
+  "titre": "بَيْتُ الْمَشْرَبِيَّاتِ",
+  "titreFr": "La maison aux moucharabiehs",
+  "auteur": "HaqqReason",
+  "niveau": "C2",
+  "genre": "Nouvelle",
+  "resume": "Au Caire, Najwā revient pour la dernière fois dans la maison de son enfance, avant sa vente. De la cour au citronnier jusqu'à la chambre aux vitraux de couleur, chaque pièce réveille un souvenir, une voix, une odeur. Une page oubliée dans le bureau de son père l'attend peut-être plus que tout le reste.",
+  "questions": [
+    { "q": "مَاذَا شَعَرَتْ نَجْوَى حِينَ وَقَفَتْ عَلَى الْعَتَبَةِ؟", "o": ["أَنَّ الْبَيْتَ يَتَنَفَّسُ وَيَنْتَظِرُ خُطَاهَا", "أَنَّ الْبَيْتَ صَغِيرٌ جِدًّا", "أَنَّ أَحَدًا يَتْبَعُهَا"], "i": "Relis la dernière phrase avant l'entrée dans la maison.", "e": "Sur le seuil, elle a l'impression que la maison respire et qu'elle attend ses pas depuis vingt hivers." },
+    { "q": "مَاذَا كَانَتْ نَجْوَى تَفْعَلُ بِالدَّقَّاقَةِ كُلَّ ظُهْرٍ وَهِيَ طِفْلَةٌ؟", "o": ["كَانَتْ تَرْفَعُهَا لِتُعْلِنَ لِجَدَّتِهَا أَنَّهَا عَادَتْ مِنَ الْمَدْرَسَةِ", "كَانَتْ تُعَلِّقُ عَلَيْهَا مِفْتَاحَ الْبَيْتِ", "كَانَتْ تَدُقُّ بِهَا عَلَى أَبْوَابِ الْجِيرَانِ"], "i": "Relis le chapitre 2, près du miroir.", "e": "Chaque midi, elle soulevait le heurtoir pour annoncer à sa grand-mère son retour de l'école." },
+    { "q": "مَنْ غَرَسَ شَجَرَةَ اللَّيْمُونِ فِي الصَّحْنِ؟", "o": ["جَدُّ نَجْوَى", "أَبُوهَا", "أَخُوهَا كَرِيمٌ"], "i": "Relis le début du chapitre 3.", "e": "Le grand-père de Najwā a planté le citronnier le jour de la naissance de sa mère." },
+    { "q": "مَا الَّذِي اسْتَحْضَرَتْهُ نَجْوَى بِعَيْنَيْنِ مُغْمَضَتَيْنِ فِي الْمَطْبَخِ؟", "o": ["صَوْتَ جَدَّتِهَا وَالْمَلُوخِيَّةَ عَلَى النَّارِ", "ضَجِيجَ الْمَدْرَسَةِ وَأَجْرَاسَهَا", "أَصْوَاتَ الْبَاعَةِ فِي السُّوقِ"], "i": "Relis le chapitre 4, sur le banc de pierre.", "e": "Les yeux fermés, elle entend la voix de sa grand-mère et la cuillère qui frappe la marmite de mouloukhiya." },
+    { "q": "مَاذَا وَجَدَتْ نَجْوَى فِي هَامِشِ كِتَابِ أَبِيهَا؟", "o": ["رِسَالَةً بِحِبْرٍ أَخْضَرَ تَطْلُبُ مِنْهَا أَلَّا تَحْزَنَ عَلَى الْجُدْرَانِ", "عُنْوَانَ بَيْتٍ جَدِيدٍ", "وَصْفَةَ طَبْخَةٍ قَدِيمَةٍ"], "i": "Relis le chapitre 5.", "e": "Son père lui a laissé, à l'encre verte, quelques mots : la maison n'a jamais été de la pierre." },
+    { "q": "مَا سِحْرُ الْمَشْرَبِيَّةِ كَمَا فَهِمَتْهُ نَجْوَى؟", "o": ["أَنْ تَرَى دُونَ أَنْ تُرَى", "أَنْ تُغْلِقَ الْعَالَمَ نِهَائِيًّا", "أَنْ تُنَادِيَ الْجِيرَانَ"], "i": "Relis le chapitre 7, troisième et quatrième phrases.", "e": "Le moucharabieh permet de voir sans être vu, d'être proche du monde tout en s'en abritant." },
+    { "q": "مَا الَّذِي جَعَلَ نَجْوَى تَطْمَئِنُّ إِلَى مَرْيَمَ؟", "o": ["وَضَعَتْ كَفَّهَا عَلَى الْجِدَارِ وَهَمَسَتْ بِأَنَّ الْبَيْتَ يَتَنَفَّسُ", "عَرَضَتْ عَلَيْهَا ثَمَنًا مُرْتَفِعًا", "وَعَدَتْهَا بِهَدْمِ الْجُدْرَانِ الْقَدِيمَةِ"], "i": "Relis le chapitre 9.", "e": "Maryam pose la paume sur le mur et murmure que la maison respire, comme Najwā l'avait ressenti elle-même." },
+    { "q": "مَاذَا وَعَدَتْ مَرْيَمُ أَنْ تَفْعَلَ بِمَكْتَبِ الْأَبِ؟", "o": ["أَنْ تَجْعَلَهُ مَكْتَبَةً لِلْأَطْفَالِ", "أَنْ تُحَوِّلَهُ إِلَى مَطْبَخٍ", "أَنْ تَبِيعَ كُتُبَهُ"], "i": "Relis les promesses de Maryam dans la cour, au dernier chapitre.", "e": "Elle promet de garder les moucharabiehs et le citronnier, et de transformer le bureau en bibliothèque pour enfants." }
+  ]
+}

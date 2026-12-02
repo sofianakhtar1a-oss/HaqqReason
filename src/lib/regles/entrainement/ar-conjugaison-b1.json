@@ -1,0 +1,831 @@
+{
+ "ar-forme-2-3": [
+  {
+   "d": 1,
+   "q": "Quel verbe est de la forme II (فَعَّلَ) ?",
+   "o": [
+    "دَرَّسَ",
+    "سَاعَدَ",
+    "اِسْتَخْرَجَ"
+   ],
+   "i": "Cherche la chadda sur la 2e radicale.",
+   "e": "دَرَّسَ : فَعَّلَ. سَاعَدَ est de la forme III."
+  },
+  {
+   "d": 1,
+   "q": "Quel verbe est de la forme III (فَاعَلَ) ?",
+   "o": [
+    "قَاتَلَ",
+    "عَلَّمَ",
+    "أَخْرَجَ"
+   ],
+   "i": "Cherche l'alif long après la 1re radicale.",
+   "e": "قَاتَلَ : فَاعَلَ. عَلَّمَ est la forme II, أَخْرَجَ la forme IV."
+  },
+  {
+   "d": 1,
+   "q": "Écris l'inaccompli (il) de عَلَّمَ.",
+   "r": [
+    "يُعَلِّمُ",
+    "يعلم"
+   ],
+   "i": "Préfixe يُ, puis la radicale doublée avec une kasra.",
+   "e": "عَلَّمَ → يُعَلِّمُ (يُفَعِّلُ)."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe de la forme II.",
+   "p": "*عَلَّمَ الْأَبُ ابْنَهُ وَذَهَبَ إِلَى السُّوقِ.",
+   "i": "Cherche la chadda sur la 2e lettre de la racine.",
+   "e": "عَلَّمَ : فَعَّلَ. ذَهَبَ est de la forme I."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "دَرَّسَ",
+    "الْمُعَلِّمُ",
+    "الطُّلَّابَ"
+   ],
+   "fin": ".",
+   "i": "Le verbe d'abord, puis le sujet, puis le complément.",
+   "e": "دَرَّسَ الْمُعَلِّمُ الطُّلَّابَ : le professeur a enseigné aux élèves.",
+   "alt": [
+    [
+     "الْمُعَلِّمُ",
+     "دَرَّسَ",
+     "الطُّلَّابَ"
+    ]
+   ]
+  },
+  {
+   "d": 2,
+   "q": "Que veut dire عَلَّمَ ?",
+   "o": [
+    "Il a enseigné",
+    "Il a su",
+    "Il a appris"
+   ],
+   "i": "La chadda dit « faire faire ».",
+   "e": "عَلَّمَ : il a enseigné. Apprendre se dit تَعَلَّمَ (forme V)."
+  },
+  {
+   "d": 2,
+   "q": "Quel est le maṣdar de كَبَّرَ (agrandir) ?",
+   "o": [
+    "تَكْبِيرٌ",
+    "كِبَارٌ",
+    "مُكَابَرَةٌ"
+   ],
+   "i": "Le maṣdar de la forme II suit le moule تَفْعِيلٌ.",
+   "e": "كَبَّرَ → تَكْبِيرٌ."
+  },
+  {
+   "d": 2,
+   "q": "Écris le maṣdar de دَرَّسَ (l'enseignement).",
+   "r": [
+    "تَدْرِيسٌ",
+    "تدريس"
+   ],
+   "i": "Moule تَفْعِيلٌ.",
+   "e": "دَرَّسَ → تَدْرِيسٌ."
+  },
+  {
+   "d": 2,
+   "q": "Touche le verbe de la forme III.",
+   "p": "نَظَّفَ الْوَلَدُ الْغُرْفَةَ وَ*سَاعَدَ أَخَاهُ.",
+   "i": "Cherche l'alif long après la 1re radicale.",
+   "e": "سَاعَدَ : فَاعَلَ. نَظَّفَ est de la forme II."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : il manque une lettre.",
+   "f": "سَعَدَ الْوَلَدُ أَبَاهُ.",
+   "r": [
+    "سَاعَدَ الْوَلَدُ أَبَاهُ."
+   ],
+   "i": "Quelle lettre allonge la 1re syllabe de la forme III ?",
+   "e": "سَاعَدَ : l'alif long est la marque de la forme III."
+  },
+  {
+   "d": 3,
+   "q": "Quel est l'inaccompli (il) de شَارَكَ (participer) ?",
+   "o": [
+    "يُشَارِكُ",
+    "يَشْرَكُ",
+    "يُشَرِّكُ"
+   ],
+   "i": "Forme III : يُ, alif long, kasra.",
+   "e": "شَارَكَ → يُشَارِكُ (يُفَاعِلُ)."
+  },
+  {
+   "d": 3,
+   "q": "Écris l'accompli (il) de la forme III de la racine ك ت ب.",
+   "r": [
+    "كَاتَبَ",
+    "كاتب"
+   ],
+   "i": "Place un alif long après la 1re radicale.",
+   "e": "كَاتَبَ : فَاعَلَ."
+  },
+  {
+   "d": 3,
+   "q": "Touche le maṣdar de la forme II.",
+   "p": "قَرَأْتُ عَنِ *التَّعْلِيمِ وَالْمُسَاعَدَةِ.",
+   "i": "Moule تَفْعِيلٌ.",
+   "e": "التَّعْلِيمُ est le maṣdar de عَلَّمَ (II) ; الْمُسَاعَدَةُ celui de سَاعَدَ (III)."
+  },
+  {
+   "d": 3,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "يُسَاعِدُ",
+    "الْوَلَدُ",
+    "أَبَاهُ",
+    "كُلَّ",
+    "يَوْمٍ"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, complément, puis l'expression de temps.",
+   "e": "يُسَاعِدُ الْوَلَدُ أَبَاهُ كُلَّ يَوْمٍ : l'enfant aide son père chaque jour.",
+   "alt": [
+    [
+     "الْوَلَدُ",
+     "يُسَاعِدُ",
+     "أَبَاهُ",
+     "كُلَّ",
+     "يَوْمٍ"
+    ]
+   ]
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : le verbe est mal formé.",
+   "f": "يُسَعِدُ الْوَلَدُ أَبَاهُ كُلَّ يَوْمٍ.",
+   "r": [
+    "يُسَاعِدُ الْوَلَدُ أَبَاهُ كُلَّ يَوْمٍ."
+   ],
+   "i": "Il manque la marque de la forme III.",
+   "e": "يُسَاعِدُ : يُفَاعِلُ, avec l'alif long."
+  }
+ ],
+ "ar-forme-4": [
+  {
+   "d": 1,
+   "q": "Quel verbe est de la forme IV (أَفْعَلَ) ?",
+   "o": [
+    "أَرْسَلَ",
+    "دَرَّسَ",
+    "اِنْكَسَرَ"
+   ],
+   "i": "Cherche un hamza initial avec fatha et trois lettres radicales.",
+   "e": "أَرْسَلَ : أَفْعَلَ. دَرَّسَ est de la forme II."
+  },
+  {
+   "d": 1,
+   "q": "Quel est le maṣdar de أَخْرَجَ ?",
+   "o": [
+    "إِخْرَاجٌ",
+    "تَخْرِيجٌ",
+    "خُرُوجٌ"
+   ],
+   "i": "Le moule de la forme IV est إِفْعَالٌ.",
+   "e": "أَخْرَجَ → إِخْرَاجٌ. خُرُوجٌ est le maṣdar de خَرَجَ (forme I)."
+  },
+  {
+   "d": 1,
+   "q": "Écris l'inaccompli (il) de أَرْسَلَ.",
+   "r": [
+    "يُرْسِلُ",
+    "يرسل"
+   ],
+   "i": "Préfixe يُ, soukoun, kasra.",
+   "e": "أَرْسَلَ → يُرْسِلُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe de la forme IV.",
+   "p": "*أَكْرَمَ الْوَلَدُ ضَيْفَهُ وَدَخَلَ الْبَيْتَ.",
+   "i": "Un hamza initial suivi de trois lettres radicales.",
+   "e": "أَكْرَمَ : أَفْعَلَ. دَخَلَ est de la forme I."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "أَخْرَجَ",
+    "الْمُعَلِّمُ",
+    "الْكِتَابَ"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, complément.",
+   "e": "أَخْرَجَ الْمُعَلِّمُ الْكِتَابَ : le professeur a sorti le livre.",
+   "alt": [
+    [
+     "الْمُعَلِّمُ",
+     "أَخْرَجَ",
+     "الْكِتَابَ"
+    ]
+   ]
+  },
+  {
+   "d": 2,
+   "q": "Que veut dire أَخْرَجَ ?",
+   "o": [
+    "Il a fait sortir",
+    "Il est sorti",
+    "Il a demandé de sortir"
+   ],
+   "i": "La forme IV rend souvent le verbe causatif.",
+   "e": "أَخْرَجَ : faire sortir. خَرَجَ : sortir."
+  },
+  {
+   "d": 2,
+   "q": "« Moi, je fais sortir le livre » : أَنَا ___ الْكِتَابَ.",
+   "o": [
+    "أُخْرِجُ",
+    "أَخْرُجُ",
+    "أَخْرَجَ"
+   ],
+   "i": "« Je » de la forme IV : hamza à damma.",
+   "e": "أُخْرِجُ. أَخْرُجُ veut dire « je sors » (forme I)."
+  },
+  {
+   "d": 2,
+   "q": "Écris le maṣdar de أَسْلَمَ.",
+   "r": [
+    "إِسْلَامٌ",
+    "اسلام",
+    "إسلام"
+   ],
+   "i": "Moule إِفْعَالٌ.",
+   "e": "أَسْلَمَ → إِسْلَامٌ."
+  },
+  {
+   "d": 2,
+   "q": "Touche le « je » de la forme I (pas celui de la forme IV).",
+   "p": "أَنَا *أَكْتُبُ الدَّرْسَ وَأَنَا أُرْسِلُ رِسَالَةً.",
+   "i": "Il se termine par une damma, avec un hamza à fatha.",
+   "e": "أَكْتُبُ : أَفْعُلُ (I). أُرْسِلُ : أُفْعِلُ (IV)."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : il manque une lettre.",
+   "f": "إِرْسَلُ الرِّسَالَةِ سَرِيعٌ.",
+   "r": [
+    "إِرْسَالُ الرِّسَالَةِ سَرِيعٌ."
+   ],
+   "i": "Le maṣdar de la forme IV contient un alif long avant la dernière radicale.",
+   "e": "إِرْسَالٌ : إِفْعَالٌ."
+  },
+  {
+   "d": 3,
+   "q": "Quel mot est un accompli de la forme IV ?",
+   "o": [
+    "أَذْهَبَ",
+    "أَذْهَبُ",
+    "أُذْهِبُ"
+   ],
+   "i": "Cherche la fatha finale.",
+   "e": "أَذْهَبَ : accompli IV. أَذْهَبُ est « je vais » (I) et أُذْهِبُ « je fais partir » (IV)."
+  },
+  {
+   "d": 3,
+   "q": "Écris l'accompli (il) de la forme IV de la racine ح س ن.",
+   "r": [
+    "أَحْسَنَ",
+    "احسن"
+   ],
+   "i": "أَفْعَلَ avec la racine ح س ن.",
+   "e": "أَحْسَنَ : il a bien fait."
+  },
+  {
+   "d": 3,
+   "q": "Touche le maṣdar de la forme IV.",
+   "p": "كَانَ *إِكْرَامُ الضَّيْفِ وَاجِبًا.",
+   "i": "Moule إِفْعَالٌ.",
+   "e": "إِكْرَامُ : maṣdar de أَكْرَمَ."
+  },
+  {
+   "d": 3,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "أُرْسِلُ",
+    "رِسَالَةً",
+    "إِلَى",
+    "أَبِي"
+   ],
+   "fin": ".",
+   "i": "Verbe, objet, puis la destination.",
+   "e": "أُرْسِلُ رِسَالَةً إِلَى أَبِي : j'envoie une lettre à mon père."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : il manque une lettre.",
+   "f": "إِخْرَجٌ الْكِتَابِ سَهْلٌ.",
+   "r": [
+    "إِخْرَاجُ الْكِتَابِ سَهْلٌ."
+   ],
+   "i": "Quelle lettre allonge le maṣdar de la forme IV ?",
+   "e": "إِخْرَاجٌ : إِفْعَالٌ."
+  }
+ ],
+ "ar-forme-5-6": [
+  {
+   "d": 1,
+   "q": "Quel verbe est de la forme V (تَفَعَّلَ) ?",
+   "o": [
+    "تَعَلَّمَ",
+    "تَعَاوَنَ",
+    "اِنْكَسَرَ"
+   ],
+   "i": "Un tâ devant, une chadda sur la 2e radicale.",
+   "e": "تَعَلَّمَ : تَفَعَّلَ. تَعَاوَنَ est de la forme VI."
+  },
+  {
+   "d": 1,
+   "q": "Quel verbe est de la forme VI (تَفَاعَلَ) ?",
+   "o": [
+    "تَكَاتَبَ",
+    "تَكَلَّمَ",
+    "كَاتَبَ"
+   ],
+   "i": "Un tâ devant, un alif long après la 1re radicale.",
+   "e": "تَكَاتَبَ : تَفَاعَلَ. كَاتَبَ est de la forme III."
+  },
+  {
+   "d": 1,
+   "q": "Écris l'inaccompli (il) de تَعَلَّمَ.",
+   "r": [
+    "يَتَعَلَّمُ",
+    "يتعلم"
+   ],
+   "i": "يَ + تَ + la racine doublée.",
+   "e": "تَعَلَّمَ → يَتَعَلَّمُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe de la forme V.",
+   "p": "*تَكَلَّمَ الْمُدِيرُ وَدَخَلَ الضُّيُوفُ.",
+   "i": "Un tâ devant et une chadda sur la 2e radicale.",
+   "e": "تَكَلَّمَ : تَفَعَّلَ. دَخَلَ est de la forme I."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "يَتَعَلَّمُ",
+    "الطَّالِبُ",
+    "الْعَرَبِيَّةَ"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, complément.",
+   "e": "يَتَعَلَّمُ الطَّالِبُ الْعَرَبِيَّةَ : l'élève apprend l'arabe.",
+   "alt": [
+    [
+     "الطَّالِبُ",
+     "يَتَعَلَّمُ",
+     "الْعَرَبِيَّةَ"
+    ]
+   ]
+  },
+  {
+   "d": 2,
+   "q": "Que veut dire تَعَاوَنَ ?",
+   "o": [
+    "Il a coopéré avec d'autres",
+    "Il a fait coopérer quelqu'un",
+    "Il a demandé de l'aide"
+   ],
+   "i": "La forme VI dit l'action partagée.",
+   "e": "تَعَاوَنَ : coopérer, s'entraider."
+  },
+  {
+   "d": 2,
+   "q": "Quel est le maṣdar de تَكَلَّمَ ?",
+   "o": [
+    "تَكَلُّمٌ",
+    "تَكْلِيمٌ",
+    "تَكَالُمٌ"
+   ],
+   "i": "Moule تَفَعُّلٌ pour la forme V.",
+   "e": "تَكَلَّمَ → تَكَلُّمٌ. تَكْلِيمٌ est le maṣdar de la forme II."
+  },
+  {
+   "d": 2,
+   "q": "Écris le maṣdar de تَقَدَّمَ (avancer).",
+   "r": [
+    "تَقَدُّمٌ",
+    "تقدم"
+   ],
+   "i": "Moule تَفَعُّلٌ.",
+   "e": "تَقَدَّمَ → تَقَدُّمٌ."
+  },
+  {
+   "d": 2,
+   "q": "Touche le verbe de la forme VI.",
+   "p": "*تَبَادَلَ الصَّدِيقَانِ الْهَدَايَا.",
+   "i": "Un tâ devant et un alif long après la 1re radicale.",
+   "e": "تَبَادَلَ : تَفَاعَلَ (échanger)."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : il manque une lettre.",
+   "f": "تَعَوَنَ الْإِخْوَةُ فِي الْعَمَلِ.",
+   "r": [
+    "تَعَاوَنَ الْإِخْوَةُ فِي الْعَمَلِ."
+   ],
+   "i": "La forme VI a un alif long après la 1re radicale.",
+   "e": "تَعَاوَنَ : تَفَاعَلَ."
+  },
+  {
+   "d": 3,
+   "q": "Quel est l'inaccompli (il) de تَبَادَلَ ?",
+   "o": [
+    "يَتَبَادَلُ",
+    "يُتَبَادِلُ",
+    "يَتَبَدَّلُ"
+   ],
+   "i": "يَ + تَ, puis l'alif long, puis une fatha.",
+   "e": "تَبَادَلَ → يَتَبَادَلُ. يَتَبَدَّلُ est celui de تَبَدَّلَ (forme V)."
+  },
+  {
+   "d": 3,
+   "q": "Écris « ils parlent » (تَكَلَّمَ à l'inaccompli, 3e personne du masculin pluriel).",
+   "r": [
+    "يَتَكَلَّمُونَ",
+    "يتكلمون"
+   ],
+   "i": "يَتَكَلَّمُ + la terminaison ـُونَ.",
+   "e": "يَتَكَلَّمُونَ."
+  },
+  {
+   "d": 3,
+   "q": "Touche le maṣdar de la forme VI.",
+   "p": "أُحِبُّ *التَّعَاوُنَ وَالتَّعَلُّمَ.",
+   "i": "Moule تَفَاعُلٌ : alif long.",
+   "e": "التَّعَاوُنُ : forme VI. التَّعَلُّمُ : forme V."
+  },
+  {
+   "d": 3,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "تَعَاوَنَ",
+    "الطُّلَّابُ",
+    "فِي",
+    "الْمَدْرَسَةِ"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, puis le complément avec فِي.",
+   "e": "تَعَاوَنَ الطُّلَّابُ فِي الْمَدْرَسَةِ : les élèves se sont entraidés à l'école."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : il manque une lettre.",
+   "f": "الطُّلَّابُ يَتَعَوَنُونَ فِي الْعَمَلِ.",
+   "r": [
+    "الطُّلَّابُ يَتَعَاوَنُونَ فِي الْعَمَلِ."
+   ],
+   "i": "Il manque l'alif long de la forme VI.",
+   "e": "يَتَعَاوَنُونَ : يَتَفَاعَلُونَ."
+  }
+ ],
+ "ar-forme-7-8": [
+  {
+   "d": 1,
+   "q": "Quel verbe est de la forme VII (اِنْفَعَلَ) ?",
+   "o": [
+    "اِنْكَسَرَ",
+    "اِجْتَمَعَ",
+    "اِسْتَعْمَلَ"
+   ],
+   "i": "Un nûn suit l'alif de liaison.",
+   "e": "اِنْكَسَرَ : اِنْفَعَلَ. اِجْتَمَعَ est de la forme VIII."
+  },
+  {
+   "d": 1,
+   "q": "Quel verbe est de la forme VIII (اِفْتَعَلَ) ?",
+   "o": [
+    "اِجْتَمَعَ",
+    "اِنْقَطَعَ",
+    "تَعَلَّمَ"
+   ],
+   "i": "Un tâ s'insère après la 1re radicale.",
+   "e": "اِجْتَمَعَ : اِفْتَعَلَ."
+  },
+  {
+   "d": 1,
+   "q": "Écris le maṣdar de اِجْتَمَعَ.",
+   "r": [
+    "اِجْتِمَاعٌ",
+    "اجتماع"
+   ],
+   "i": "Moule اِفْتِعَالٌ.",
+   "e": "اِجْتَمَعَ → اِجْتِمَاعٌ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe de la forme VII.",
+   "p": "*اِنْقَطَعَ الْحَبْلُ فَسَقَطَ الْوَلَدُ.",
+   "i": "Un nûn après l'alif de liaison.",
+   "e": "اِنْقَطَعَ : اِنْفَعَلَ (la corde s'est rompue). سَقَطَ est de la forme I."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "اِنْكَسَرَ",
+    "الْكُوبُ",
+    "أَمْسِ"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, puis le temps.",
+   "e": "اِنْكَسَرَ الْكُوبُ أَمْسِ : la tasse s'est cassée hier.",
+   "alt": [
+    [
+     "الْكُوبُ",
+     "اِنْكَسَرَ",
+     "أَمْسِ"
+    ]
+   ]
+  },
+  {
+   "d": 2,
+   "q": "Que veut dire اِنْفَتَحَ الْبَابُ ?",
+   "o": [
+    "La porte s'est ouverte",
+    "Il a ouvert la porte",
+    "Il a demandé d'ouvrir la porte"
+   ],
+   "i": "La forme VII n'a pas d'agent exprimé.",
+   "e": "اِنْفَتَحَ : s'ouvrir. فَتَحَ : ouvrir."
+  },
+  {
+   "d": 2,
+   "q": "Quel est l'inaccompli (il) de اِنْكَسَرَ ?",
+   "o": [
+    "يَنْكَسِرُ",
+    "يَكْسِرُ",
+    "يَنْكَسَرُ"
+   ],
+   "i": "يَ + نْ + radicales avec une kasra avant la dernière.",
+   "e": "اِنْكَسَرَ → يَنْكَسِرُ. يَكْسِرُ est la forme I."
+  },
+  {
+   "d": 2,
+   "q": "Écris l'inaccompli (il) de اِجْتَمَعَ.",
+   "r": [
+    "يَجْتَمِعُ",
+    "يجتمع"
+   ],
+   "i": "يَ + جْ + تَ + radicales.",
+   "e": "اِجْتَمَعَ → يَجْتَمِعُ."
+  },
+  {
+   "d": 2,
+   "q": "Touche le verbe dont le tâ est devenu dāl.",
+   "p": "اِنْقَطَعَتِ الْكَهْرَبَاءُ وَ*اِزْدَحَمَ الشَّارِعُ.",
+   "i": "La racine est ز ح م.",
+   "e": "اِزْدَحَمَ : اِزْتَحَمَ → اِزْدَحَمَ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : le tâ du moule est mal adapté.",
+   "f": "اِصْتَبَرَ الْمَرِيضُ.",
+   "r": [
+    "اِصْطَبَرَ الْمَرِيضُ."
+   ],
+   "i": "Après ص, quel emphatique prend la place du tâ ?",
+   "e": "اِصْطَبَرَ : le tâ devient ṭā' après le ṣād."
+  },
+  {
+   "d": 3,
+   "q": "Que devient le wâw de وَصَلَ à la forme VIII ?",
+   "o": [
+    "Un tâ, fondu dans le tâ du moule",
+    "Un alif",
+    "Il reste, avec une chadda"
+   ],
+   "i": "Pense à اِتَّصَلَ.",
+   "e": "وَصَلَ → اِتَّصَلَ : le wâw s'assimile au tâ."
+  },
+  {
+   "d": 3,
+   "q": "Écris « il a contacté » (forme VIII de وَصَلَ).",
+   "r": [
+    "اِتَّصَلَ",
+    "اتصل"
+   ],
+   "i": "Un tâ avec chadda après l'alif de liaison.",
+   "e": "اِتَّصَلَ."
+  },
+  {
+   "d": 3,
+   "q": "Touche le maṣdar de la forme VIII.",
+   "p": "كَانَ *الِاجْتِمَاعُ طَوِيلًا.",
+   "i": "Moule اِفْتِعَالٌ.",
+   "e": "الِاجْتِمَاعُ : maṣdar de اِجْتَمَعَ."
+  },
+  {
+   "d": 3,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "اِتَّصَلَ",
+    "الْأَبُ",
+    "بِالْمُعَلِّمِ",
+    "أَمْسِ"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, puis le complément avec ب.",
+   "e": "اِتَّصَلَ الْأَبُ بِالْمُعَلِّمِ أَمْسِ : le père a contacté le professeur hier.",
+   "alt": [
+    [
+     "الْأَبُ",
+     "اِتَّصَلَ",
+     "بِالْمُعَلِّمِ",
+     "أَمْسِ"
+    ]
+   ]
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : le tâ du moule est mal adapté.",
+   "f": "اِزْتَحَمَ الشَّارِعُ بِالسَّيَّارَاتِ.",
+   "r": [
+    "اِزْدَحَمَ الشَّارِعُ بِالسَّيَّارَاتِ."
+   ],
+   "i": "Après ز, le tâ devient une autre lettre.",
+   "e": "اِزْدَحَمَ : après ز, tâ → dāl."
+  }
+ ],
+ "ar-forme-10": [
+  {
+   "d": 1,
+   "q": "Quel verbe est de la forme X (اِسْتَفْعَلَ) ?",
+   "o": [
+    "اِسْتَعْمَلَ",
+    "اِجْتَمَعَ",
+    "اِنْكَسَرَ"
+   ],
+   "i": "Cherche le trio سْتَ après l'alif de liaison.",
+   "e": "اِسْتَعْمَلَ : اِسْتَفْعَلَ."
+  },
+  {
+   "d": 1,
+   "q": "Que veut dire اِسْتَعْمَلَ ?",
+   "o": [
+    "Il a utilisé",
+    "Il a travaillé",
+    "Il a fait travailler"
+   ],
+   "i": "La forme X : se servir de.",
+   "e": "اِسْتَعْمَلَ : utiliser. عَمِلَ : travailler."
+  },
+  {
+   "d": 1,
+   "q": "Écris l'inaccompli (il) de اِسْتَعْمَلَ.",
+   "r": [
+    "يَسْتَعْمِلُ",
+    "يستعمل"
+   ],
+   "i": "يَ + سْتَ + radicales avec une kasra.",
+   "e": "اِسْتَعْمَلَ → يَسْتَعْمِلُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe de la forme X.",
+   "p": "*اِسْتَقْبَلَ الْمُدِيرُ الضُّيُوفَ وَجَلَسَ.",
+   "i": "Le trio سْتَ devant la racine.",
+   "e": "اِسْتَقْبَلَ : اِسْتَفْعَلَ. جَلَسَ est de la forme I."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "اِسْتَقْبَلَ",
+    "الْمُدِيرُ",
+    "الضُّيُوفَ"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, complément.",
+   "e": "اِسْتَقْبَلَ الْمُدِيرُ الضُّيُوفَ : le directeur a accueilli les invités.",
+   "alt": [
+    [
+     "الْمُدِيرُ",
+     "اِسْتَقْبَلَ",
+     "الضُّيُوفَ"
+    ]
+   ]
+  },
+  {
+   "d": 2,
+   "q": "Quel est le maṣdar de اِسْتَقْبَلَ ?",
+   "o": [
+    "اِسْتِقْبَالٌ",
+    "اِسْتِقْبَلٌ",
+    "قَبُولٌ"
+   ],
+   "i": "Moule اِسْتِفْعَالٌ.",
+   "e": "اِسْتَقْبَلَ → اِسْتِقْبَالٌ."
+  },
+  {
+   "d": 2,
+   "q": "Que veut dire اِحْمَرَّ ?",
+   "o": [
+    "Il est devenu rouge",
+    "Il a demandé du rouge",
+    "Il a rendu quelque chose rouge"
+   ],
+   "i": "La forme IX exprime un état qu'on prend.",
+   "e": "اِحْمَرَّ : devenir rouge."
+  },
+  {
+   "d": 2,
+   "q": "Écris « il est devenu jaune » (forme IX de ص ف ر).",
+   "r": [
+    "اِصْفَرَّ",
+    "اصفر"
+   ],
+   "i": "اِ + ص ف ر avec la dernière radicale doublée.",
+   "e": "اِصْفَرَّ : اِفْعَلَّ."
+  },
+  {
+   "d": 2,
+   "q": "Touche le verbe de la forme IX.",
+   "p": "*اِخْضَرَّ الْعُشْبُ بَعْدَ الْمَطَرِ.",
+   "i": "Une chadda sur la dernière radicale, sans alif long.",
+   "e": "اِخْضَرَّ : l'herbe est devenue verte."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : il manque une lettre.",
+   "f": "اِسْتَمَلَ الْعَامِلُ الْآلَةَ.",
+   "r": [
+    "اِسْتَعْمَلَ الْعَامِلُ الْآلَةَ."
+   ],
+   "i": "Il manque une radicale de عَمِلَ.",
+   "e": "اِسْتَعْمَلَ : اِسْتَ + ع م ل."
+  },
+  {
+   "d": 3,
+   "q": "Quel est l'inaccompli (il, actif) de اِسْتَخْرَجَ (extraire) ?",
+   "o": [
+    "يَسْتَخْرِجُ",
+    "يَخْرُجُ",
+    "يُسْتَخْرَجُ"
+   ],
+   "i": "يَ + سْتَ, puis une kasra.",
+   "e": "يَسْتَخْرِجُ : يَسْتَفْعِلُ. يُسْتَخْرَجُ est un passif."
+  },
+  {
+   "d": 3,
+   "q": "Écris l'inaccompli (il) de اِحْمَرَّ.",
+   "r": [
+    "يَحْمَرُّ",
+    "يحمر"
+   ],
+   "i": "Préfixe يَ, fatha sur le mīm, dernière radicale doublée.",
+   "e": "يَحْمَرُّ : يَفْعَلُّ."
+  },
+  {
+   "d": 3,
+   "q": "Touche le maṣdar de la forme X.",
+   "p": "تَعَلَّمْتُ *اِسْتِعْمَالَ الْحَاسُوبِ.",
+   "i": "Moule اِسْتِفْعَالٌ.",
+   "e": "اِسْتِعْمَالَ : maṣdar de اِسْتَعْمَلَ."
+  },
+  {
+   "d": 3,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "يَسْتَعْمِلُ",
+    "الْعَامِلُ",
+    "الْآلَةَ",
+    "كُلَّ",
+    "يَوْمٍ"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, complément, temps.",
+   "e": "يَسْتَعْمِلُ الْعَامِلُ الْآلَةَ كُلَّ يَوْمٍ : l'ouvrier utilise la machine chaque jour.",
+   "alt": [
+    [
+     "الْعَامِلُ",
+     "يَسْتَعْمِلُ",
+     "الْآلَةَ",
+     "كُلَّ",
+     "يَوْمٍ"
+    ]
+   ]
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : il manque une lettre.",
+   "f": "اِسْتِقْبَلُ الضُّيُوفِ سَهْلٌ.",
+   "r": [
+    "اِسْتِقْبَالُ الضُّيُوفِ سَهْلٌ."
+   ],
+   "i": "Le maṣdar de la forme X a un alif long avant la dernière radicale.",
+   "e": "اِسْتِقْبَالٌ : اِسْتِفْعَالٌ."
+  }
+ ]
+}

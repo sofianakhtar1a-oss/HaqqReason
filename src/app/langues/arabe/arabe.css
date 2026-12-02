@@ -1,0 +1,1421 @@
+/* =====================================================================
+   Le Truchement — la maison de l'arabe
+   La même maison que l'anglais, sous une autre lumière : l'émeraude remplace l'azur.
+   L'arabe s'écrit en Noto Naskh Arabic (le texte, harakat nettes) et en Amiri (les grandes
+   lettres, le naskh des livres) ; le français garde les polices du site.
+   Tout est rangé sous .lg[data-langue="ar"] : la maison de l'anglais n'en voit rien.
+   ===================================================================== */
+
+.lg[data-langue="ar"] {
+  --azur: var(--emeraude);
+  --sur-azur: #022519;
+  /* L'arabe d'abord pour les lettres arabes ; le latin (translittération, chiffres) reste en Literata. */
+  --ar-texte: var(--police-arabe, "Amiri"), "Amiri", "Literata Variable", serif;
+  --ar-titre: var(--police-arabe-titre, "Amiri"), "Amiri", var(--police-arabe, "Amiri"), serif;
+  --lg-police: "Literata Variable", var(--police-arabe, "Amiri"), "Amiri", Georgia, serif;
+  --l-police: var(--lg-police);
+  --ar-papier: #fffaf3;
+  --ar-marque: var(--or);
+}
+[data-theme="light"] .lg[data-langue="ar"] {
+  --sur-azur: #ffffff;
+}
+
+/* L'arabe, partout dans la maison : jamais d'italique ni d'espacement entre les lettres
+   (il casserait les liaisons), une ligne assez haute pour les harakat. */
+.lg[data-langue="ar"] [lang="ar"] {
+  font-family: var(--ar-texte);
+  font-style: normal;
+  font-synthesis: none;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.lg[data-langue="ar"] p[lang="ar"],
+.lg[data-langue="ar"] blockquote[lang="ar"] {
+  line-height: 1.95;
+}
+/* Les blocs qui peuvent recevoir de l'arabe prennent le sens de leur contenu. */
+.lg[data-langue="ar"] :is(.lg-mdj-exemple blockquote, .lg-element-titre, .lg-mot-en, .lg-carte-en) {
+  unicode-bidi: plaintext;
+}
+
+/* La barre du bas compte sept onglets : un peu plus serrée. */
+.lg[data-langue="ar"] .lg-barre-bas {
+  padding-inline: 0.15rem;
+}
+.lg[data-langue="ar"] .lg-barre-bas button {
+  min-width: 0;
+  padding-inline: 0;
+  font-size: 0.62rem;
+}
+.lg[data-langue="ar"] .lg-barre-bas button span {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---------- Aujourd'hui ---------- */
+
+.ar-mdj-mot {
+  margin-top: 0.5rem;
+  font-family: var(--ar-titre);
+  font-size: clamp(3rem, 10vw, 5.5rem);
+  line-height: 1.6;
+  text-align: right;
+  color: var(--encre);
+}
+.lg[data-langue="ar"] .ar-mdj .lg-mdj-api span:first-child {
+  font-family: "Literata Variable", Georgia, serif;
+}
+.ar-mdj-formes {
+  margin-top: 0.35rem;
+  font-size: 0.92rem;
+  color: var(--encre-douce);
+}
+.ar-mdj-formes [lang="ar"] {
+  font-size: 1.15rem;
+}
+.lg[data-langue="ar"] .ar-mdj .lg-mdj-exemple blockquote {
+  font-size: 1.35rem;
+  text-align: right;
+}
+
+.ar-alphabet-jour {
+  display: grid;
+  gap: 0.9rem;
+}
+.ar-alphabet-jour .lg-sous-titre {
+  margin-bottom: 0;
+}
+.ar-frise {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.35rem;
+  padding: 1rem 1.1rem;
+  border-radius: 1.25rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  font-family: var(--ar-titre);
+  font-size: 1.7rem;
+  line-height: 1.5;
+}
+.ar-frise span {
+  min-width: 1.35em;
+  text-align: center;
+  color: color-mix(in srgb, var(--encre-douce) 55%, transparent);
+  transition: color 0.2s ease;
+}
+.ar-frise span[data-etat="en-cours"] {
+  color: var(--encre);
+}
+.ar-frise span[data-etat="appris"],
+.ar-frise span[data-etat="maitrise"] {
+  color: var(--azur);
+}
+.ar-frise-etape {
+  font-family: var(--ar-titre);
+  font-size: 1.15rem;
+  opacity: 0.85;
+}
+.ar-alphabet-jour .bouton {
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+/* ---------- L'alphabet : l'accueil ---------- */
+
+.ar-compteur {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+.ar-compteur-nombre {
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--azur);
+}
+.ar-compteur-sur {
+  color: var(--encre-douce);
+  font-weight: 600;
+}
+.ar-aide {
+  margin: -0.4rem 0 0.9rem;
+  font-size: 0.92rem;
+  color: var(--encre-douce);
+}
+.ar-raccourcis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+.ar-raccourci {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1rem 1.1rem;
+  border-radius: 1.25rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  text-align: left;
+  color: var(--azur);
+  transition:
+    border-color 0.15s ease,
+    transform 0.15s ease;
+}
+.ar-raccourci > span {
+  display: grid;
+  gap: 0.1rem;
+  min-width: 0;
+  color: var(--encre);
+}
+.ar-raccourci > span > span {
+  font-size: 0.88rem;
+  color: var(--encre-douce);
+}
+.ar-raccourci:hover {
+  border-color: color-mix(in srgb, var(--azur) 55%, var(--trait));
+}
+.ar-raccourci-principal {
+  border-color: color-mix(in srgb, var(--azur) 45%, var(--trait));
+  background: color-mix(in srgb, var(--azur) 10%, var(--surface));
+}
+
+.ar-etapes-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 0.75rem;
+}
+.ar-etape {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas:
+    "num lettres"
+    "num titre"
+    "num avance";
+  align-items: center;
+  gap: 0.1rem 0.9rem;
+  width: 100%;
+  height: 100%;
+  padding: 0.9rem 1rem;
+  border-radius: 1.15rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  text-align: left;
+  transition: border-color 0.15s ease;
+}
+.ar-etape:hover {
+  border-color: color-mix(in srgb, var(--azur) 50%, var(--trait));
+}
+.ar-etape[data-finie] {
+  border-color: color-mix(in srgb, var(--azur) 40%, var(--trait));
+}
+.ar-etape-num {
+  grid-area: num;
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 999px;
+  background: var(--azur-doux);
+  color: var(--azur);
+  font-family: var(--font-display);
+  font-weight: 800;
+}
+.ar-etape[data-finie] .ar-etape-num {
+  background: var(--azur);
+  color: var(--sur-azur);
+}
+.ar-etape-lettres {
+  grid-area: lettres;
+  font-family: var(--ar-titre);
+  font-size: 1.6rem;
+  line-height: 1.45;
+  text-align: right;
+}
+.ar-etape-titre {
+  grid-area: titre;
+  font-weight: 700;
+}
+.ar-etape-avance {
+  grid-area: avance;
+  font-size: 0.85rem;
+  color: var(--encre-douce);
+}
+
+.ar-lettres,
+.ar-signes,
+.ar-confusions {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(4.6rem, 1fr));
+  gap: 0.55rem;
+}
+.ar-signes {
+  grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+}
+.ar-tuile {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 0.1rem;
+  width: 100%;
+  padding: 0.55rem 0.3rem 0.6rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease,
+    transform 0.15s ease;
+}
+.ar-tuile:hover {
+  border-color: color-mix(in srgb, var(--azur) 55%, var(--trait));
+  transform: translateY(-1px);
+}
+.ar-tuile-glyphe {
+  font-family: var(--ar-titre);
+  font-size: 2.2rem;
+  line-height: 1.5;
+}
+.ar-tuile-nom {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--encre-douce);
+}
+.ar-tuile-son {
+  font-size: 0.72rem;
+  color: var(--encre-douce);
+  text-align: center;
+}
+.ar-tuile[data-etat="en-cours"] {
+  border-color: color-mix(in srgb, var(--azur) 35%, var(--trait));
+}
+.ar-tuile[data-etat="appris"] {
+  background: color-mix(in srgb, var(--azur) 9%, var(--surface));
+  border-color: color-mix(in srgb, var(--azur) 45%, var(--trait));
+}
+.ar-tuile[data-etat="maitrise"] {
+  background: color-mix(in srgb, var(--azur) 18%, var(--surface));
+  border-color: var(--azur);
+}
+.ar-tuile[data-etat="appris"] .ar-tuile-glyphe,
+.ar-tuile[data-etat="maitrise"] .ar-tuile-glyphe {
+  color: var(--azur);
+}
+.ar-tuile-petite .ar-tuile-glyphe {
+  font-size: 1.7rem;
+}
+
+/* ---------- La fiche d'une lettre ---------- */
+
+.ar-fiche {
+  max-width: 54rem;
+}
+.ar-fiche-tete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.75rem;
+}
+.ar-fiche-glyphe {
+  min-width: 8rem;
+  font-family: var(--ar-titre);
+  font-size: clamp(6rem, 22vw, 9rem);
+  line-height: 1.35;
+  text-align: center;
+  color: var(--azur);
+}
+.ar-fiche-tete > div {
+  flex: 1 1 18rem;
+  min-width: 0;
+}
+.ar-fiche-nom {
+  font-family: var(--ar-titre);
+  font-weight: 400;
+  color: var(--encre-douce);
+}
+.ar-fiche-son {
+  margin-top: 0.4rem;
+}
+.ar-api {
+  font-family: "Literata Variable", Georgia, serif;
+  color: var(--encre-douce);
+}
+.ar-fiche-comme {
+  margin-top: 0.35rem;
+  color: var(--encre-douce);
+}
+.ar-ecoutes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+}
+.ar-ecouter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.6rem;
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--azur) 40%, var(--trait));
+  background: var(--azur-doux);
+  color: var(--azur);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+.ar-ecouter:hover {
+  background: color-mix(in srgb, var(--azur) 22%, transparent);
+}
+.ar-ecouter[data-petit] {
+  min-height: 2.2rem;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.85rem;
+}
+.ar-ecouter[data-joue] svg {
+  animation: ar-pulse 0.9s ease-in-out infinite;
+}
+@keyframes ar-pulse {
+  50% {
+    transform: scale(1.18);
+  }
+}
+
+.ar-formes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+.ar-formes li {
+  display: grid;
+  justify-items: center;
+  padding: 0.5rem 0.25rem 0.7rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+}
+.ar-forme {
+  font-family: var(--ar-titre);
+  font-size: clamp(2.2rem, 8vw, 3rem);
+  line-height: 1.6;
+}
+.ar-forme-nom {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--encre-douce);
+}
+.ar-formes-mini {
+  font-family: var(--ar-titre);
+  font-size: 1.5rem;
+  line-height: 1.6;
+  word-spacing: 0.4em;
+}
+.ar-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+.ar-badges li {
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--trait);
+  font-size: 0.88rem;
+}
+.ar-conseil {
+  margin-top: 1rem;
+  padding: 1rem 1.15rem;
+  border-radius: 1.15rem;
+  border-left: 3px solid var(--or);
+  background: color-mix(in srgb, var(--or) 8%, var(--surface));
+}
+.ar-conseil p + p {
+  margin-top: 0.25rem;
+}
+
+.ar-exemples {
+  display: grid;
+  gap: 0.6rem;
+}
+.ar-exemple {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas:
+    "place mot ecoute"
+    "sens sens sens";
+  align-items: center;
+  gap: 0.15rem 0.8rem;
+  padding: 0.7rem 1rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+}
+.ar-exemple-place {
+  grid-area: place;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--encre-douce);
+}
+.ar-exemple .ar-mot {
+  grid-area: mot;
+}
+.ar-exemple .ar-ecouter {
+  grid-area: ecoute;
+}
+.ar-exemple-sens {
+  grid-area: sens;
+  font-size: 0.92rem;
+  color: var(--encre-douce);
+}
+.ar-mot {
+  font-family: var(--ar-texte);
+  font-size: 1.85rem;
+  line-height: 1.75;
+  text-align: right;
+}
+/* La lettre étudiée, colorée dans le mot : la couleur seule (rien qui coupe les liaisons). */
+.ar-marque {
+  color: var(--ar-marque);
+}
+
+.ar-paire {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  padding: 0.9rem 1rem;
+  border-radius: 1.15rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+}
+.ar-paire-lettres {
+  font-family: var(--ar-titre);
+  font-size: 1.6rem;
+  color: var(--azur);
+}
+.ar-paire-mot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.75rem;
+}
+.ar-paire-astuce {
+  font-size: 0.9rem;
+  color: var(--encre-douce);
+}
+.ar-glyphe-moyen {
+  font-family: var(--ar-texte);
+  font-size: 1.6rem;
+  line-height: 1.7;
+}
+.ar-glyphe-petit {
+  font-family: var(--ar-titre);
+  font-size: 1.35rem;
+  line-height: 1.5;
+}
+
+.ar-fiche-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--trait);
+}
+.ar-voisine {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--trait);
+  font-weight: 600;
+}
+.ar-voisine [lang="ar"] {
+  font-family: var(--ar-titre);
+  font-size: 1.3rem;
+}
+.ar-voisine:hover {
+  border-color: var(--azur);
+}
+.ar-texte {
+  max-width: 62ch;
+  margin-top: 1rem;
+  line-height: 1.65;
+}
+.ar-lien {
+  color: var(--azur);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--azur) 40%, transparent);
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+.ar-case {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 1rem 0;
+  font-weight: 600;
+}
+.ar-case input {
+  width: 1.15rem;
+  height: 1.15rem;
+  accent-color: var(--azur);
+}
+.ar-gros-bouton {
+  width: 100%;
+  margin-top: 1.5rem;
+}
+
+/* ---------- Une étape du parcours ---------- */
+
+.ar-cartes-lettres {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+.ar-carte-lettre {
+  display: grid;
+  gap: 0.35rem;
+  padding: 1rem 1.1rem 1.1rem;
+  border-radius: 1.25rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+}
+.ar-carte-glyphe {
+  font-family: var(--ar-titre);
+  font-size: 4.2rem;
+  line-height: 1.35;
+  text-align: center;
+  color: var(--azur);
+}
+.ar-carte-nom {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+.ar-carte-nom [lang="ar"] {
+  font-family: var(--ar-titre);
+  font-weight: 400;
+  color: var(--encre-douce);
+}
+.ar-carte-son {
+  font-size: 0.92rem;
+  color: var(--encre-douce);
+}
+.ar-carte-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.9rem;
+  margin-top: 0.35rem;
+}
+
+/* ---------- La bouche en coupe ---------- */
+
+.ar-prononciation {
+  display: grid;
+  gap: 1rem;
+}
+/* La planche anatomique : toujours sur papier clair, comme une planche de livre. */
+.ar-planche {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
+  padding: 0.5rem;
+  border-radius: 1.5rem;
+  border: 1px solid var(--trait);
+  background: var(--ar-papier);
+  color: #2b2118;
+}
+.ar-planche .bo-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(62vh, 34rem);
+}
+.ar-dessus {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0.75rem 0.75rem;
+  font-size: 0.88rem;
+  color: #4a3b2d;
+}
+.ar-dessus .bo-dessus {
+  width: 5.5rem;
+  flex-shrink: 0;
+}
+@media (min-width: 48rem) {
+  .ar-planche:has(.ar-dessus) {
+    grid-template-columns: minmax(0, 1fr) 11rem;
+    align-items: center;
+  }
+  .ar-dessus {
+    flex-direction: column;
+    text-align: center;
+  }
+  .ar-dessus .bo-dessus {
+    width: 8rem;
+  }
+}
+.ar-commandes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+.ar-bascule {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  font-weight: 600;
+  cursor: pointer;
+}
+.ar-bascule[aria-pressed="true"] {
+  border-color: var(--azur);
+  background: var(--azur-doux);
+  color: var(--azur);
+}
+.ar-voyelles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.ar-voyelle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.3rem 0.95rem 0.3rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  font-weight: 600;
+}
+.ar-voyelle[aria-checked="true"] {
+  border-color: var(--azur);
+  background: var(--azur-doux);
+  color: var(--azur);
+}
+.ar-etapes {
+  display: grid;
+  gap: 0.5rem;
+  counter-reset: ar-etape;
+}
+.ar-etapes li {
+  position: relative;
+  padding-left: 2.4rem;
+  line-height: 1.55;
+  counter-increment: ar-etape;
+}
+.ar-etapes li::before {
+  content: counter(ar-etape);
+  position: absolute;
+  left: 0;
+  top: 0.05rem;
+  display: grid;
+  place-items: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  border-radius: 999px;
+  background: var(--azur-doux);
+  color: var(--azur);
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+.ar-makhraj {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  border-radius: 1.15rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--azur);
+}
+.ar-makhraj > div {
+  color: var(--encre);
+}
+.ar-sifat-titre {
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+.ar-sifat ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.ar-sifa {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.ar-sifa [lang="ar"] {
+  font-size: 1rem;
+  color: var(--encre-douce);
+}
+.ar-sifa[aria-pressed="true"] {
+  border-color: var(--azur);
+  background: var(--azur-doux);
+}
+.ar-sifa-sens {
+  margin-top: 0.6rem;
+  padding: 0.75rem 1rem;
+  border-radius: 1rem;
+  background: var(--azur-doux);
+  line-height: 1.55;
+}
+
+.ar-explorateur-grille {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+@media (min-width: 64rem) {
+  .ar-explorateur-grille {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    align-items: start;
+  }
+  .ar-explorateur-grille > div:first-child {
+    position: sticky;
+    top: 5.5rem;
+  }
+}
+.ar-explorateur-legende {
+  margin-top: 0.75rem;
+  line-height: 1.6;
+}
+.ar-regions {
+  display: grid;
+  gap: 0.9rem;
+}
+.ar-region {
+  padding: 0.85rem 1rem;
+  border-radius: 1.15rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+}
+.ar-region-titre {
+  margin-bottom: 0.4rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+.ar-region-titre [lang="ar"] {
+  margin-left: 0.35rem;
+  font-weight: 400;
+  color: var(--encre-douce);
+}
+.ar-makhraj-ligne {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem 0.75rem;
+  padding: 0.35rem 0;
+  border-top: 1px solid color-mix(in srgb, var(--trait) 60%, transparent);
+}
+.ar-makhraj-nom {
+  flex: 1 1 12rem;
+  font-size: 0.9rem;
+  color: var(--encre-douce);
+}
+.ar-makhraj-lettres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  direction: rtl;
+}
+.ar-lettre-bouton {
+  display: grid;
+  place-items: center;
+  width: 2.9rem;
+  height: 2.9rem;
+  border-radius: 0.85rem;
+  border: 1px solid var(--trait);
+  background: var(--fond-haut);
+  font-family: var(--ar-titre);
+  font-size: 1.55rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.ar-lettre-bouton[aria-pressed="true"] {
+  border-color: var(--azur);
+  background: var(--azur);
+  color: var(--sur-azur);
+}
+
+/* ---------- Le quiz des lettres ---------- */
+
+.ar-quiz {
+  display: grid;
+  gap: 1rem;
+  max-width: 40rem;
+  margin-top: 1.25rem;
+  padding: 1.25rem;
+  border-radius: 1.5rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+}
+.ar-quiz-avance {
+  height: 0.35rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--trait) 70%, transparent);
+  overflow: hidden;
+}
+.ar-quiz-avance > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--azur);
+  transition: width 0.3s ease;
+}
+.ar-quiz-compteur {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--encre-douce);
+}
+.ar-quiz-consigne {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+.ar-quiz-glyphe {
+  font-family: var(--ar-titre);
+  font-size: clamp(4.5rem, 18vw, 6.5rem);
+  line-height: 1.45;
+  text-align: center;
+  color: var(--azur);
+}
+.ar-quiz-mot {
+  font-family: var(--ar-texte);
+  font-size: 2.4rem;
+  line-height: 1.8;
+  text-align: center;
+}
+.ar-quiz-ecoute {
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  width: 5.5rem;
+  height: 5.5rem;
+  border-radius: 999px;
+  background: var(--azur);
+  color: var(--sur-azur);
+  box-shadow: 0 0.75rem 2rem -1rem var(--azur);
+  cursor: pointer;
+}
+.ar-quiz-choix {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+.ar-quiz-choix[data-glyphes] {
+  grid-template-columns: repeat(auto-fit, minmax(4.5rem, 1fr));
+  direction: rtl;
+}
+.ar-choix {
+  display: grid;
+  place-items: center;
+  min-height: 3.4rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--fond-haut);
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease;
+}
+.ar-choix:hover:not(:disabled) {
+  border-color: var(--azur);
+}
+.ar-choix:disabled {
+  cursor: default;
+}
+.ar-choix-lettre {
+  font-family: var(--ar-titre);
+  font-size: 2.1rem;
+  line-height: 1.4;
+}
+.ar-choix[data-etat="juste"] {
+  border-color: var(--succes);
+  background: color-mix(in srgb, var(--succes) 16%, var(--fond-haut));
+}
+.ar-choix[data-etat="faux"] {
+  border-color: var(--danger);
+  background: color-mix(in srgb, var(--danger) 14%, var(--fond-haut));
+}
+.ar-quiz-retour {
+  display: grid;
+  gap: 0.6rem;
+  padding: 0.9rem 1rem;
+  border-radius: 1.1rem;
+  background: color-mix(in srgb, var(--danger) 10%, transparent);
+  color: var(--encre);
+}
+.ar-quiz-retour[data-juste] {
+  background: color-mix(in srgb, var(--succes) 12%, transparent);
+}
+.ar-quiz-retour .bouton {
+  justify-self: start;
+}
+.ar-quiz-fin {
+  display: grid;
+  justify-items: center;
+  gap: 1rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+.ar-quiz-score {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+/* ---------- Sans voix arabe ---------- */
+
+.ar-sans-voix {
+  margin-top: 1rem;
+  padding: 0.85rem 1rem;
+  border-radius: 1.1rem;
+  border: 1px dashed color-mix(in srgb, var(--or) 55%, var(--trait));
+  background: color-mix(in srgb, var(--or) 7%, transparent);
+  font-size: 0.92rem;
+}
+.ar-sans-voix summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+.ar-sans-voix ul {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0.75rem 0 0.5rem;
+  padding-left: 1.1rem;
+  list-style: disc;
+}
+
+
+/* ---------- Les autres onglets, en arabe ---------- */
+
+/* Les grands mots arabes respirent : les harakat ont besoin de place au-dessus et au-dessous. */
+.lg[data-langue="ar"] :is(.lg-mot-en, .hs-ouverture-titre, .lg-ecoute-revele)[lang="ar"] {
+  line-height: 1.65;
+}
+.lg[data-langue="ar"] :is(.lg-ligne-en, .lg-ligne-ex, .hs-mot-cle, .rg-option, .lg-choix-bouton, .lg-paire)[lang="ar"] {
+  line-height: 1.8;
+}
+.lg[data-langue="ar"] .lg-ligne-en[lang="ar"] {
+  font-size: 1.3rem;
+}
+/* La translittération (en lettres latines) : en Literata, à l'endroit, au milieu d'un texte arabe. */
+.lg[data-langue="ar"] :is(.lg-ligne-api, .lg-translit, [lang="ar-Latn"]) {
+  font-family: "Literata Variable", Georgia, serif;
+  font-style: italic;
+  font-size: 0.95rem;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.lg[data-langue="ar"] .lg-ligne-en[lang="ar"] .lg-ligne-api {
+  margin-inline-start: 0.6rem;
+}
+/* Les champs où l'on écrit l'arabe. */
+.lg[data-langue="ar"] :is(input, textarea)[lang="ar"] {
+  font-family: var(--ar-texte);
+  font-size: 1.25rem;
+  line-height: 1.8;
+}
+
+/* Règles : les couleurs des deux mondes de l'arabe. */
+.lg[data-langue="ar"] [data-section="ar-conjugaison"],
+.lg[data-langue="ar"] .rg-examens-section[data-section="ar-conjugaison"] {
+  --rg-accent: var(--amethyste);
+}
+.lg[data-langue="ar"] [data-section="ar-grammaire"],
+.lg[data-langue="ar"] .rg-examens-section[data-section="ar-grammaire"] {
+  --rg-accent: var(--or);
+}
+/* Un mot coupé en morceaux colorés ([r:كَتَبْ][t:تُ]) doit rester lié : même graisse partout, aucune marge
+   à la jointure (de droite à gauche, le morceau précédent est à droite), pas de bloc en ligne. */
+.lg[data-langue="ar"] .rg-mot {
+  font-weight: inherit;
+}
+.lg[data-langue="ar"] .rg-mot[data-colle-g]:dir(rtl) {
+  padding-left: 0.14em;
+  padding-right: 0;
+  border-radius: 0.32em 0 0 0.32em;
+}
+.lg[data-langue="ar"] .rg-mot[data-colle-d]:dir(rtl) {
+  padding-left: 0;
+  padding-right: 0.14em;
+  border-radius: 0 0.32em 0.32em 0;
+}
+.lg[data-langue="ar"] .rg-mot[data-colle-g][data-colle-d] {
+  padding-inline: 0;
+  border-radius: 0;
+}
+.lg[data-langue="ar"] .rg-phrase[data-anime] .rg-mot {
+  display: inline;
+  animation-name: ar-apparition;
+}
+@keyframes ar-apparition {
+  from {
+    opacity: 0;
+  }
+}
+.lg[data-langue="ar"] :is(.rg-demo-phrase, .rg-toucher-phrase, .rg-ordre-ligne)[lang="ar"] {
+  line-height: 2.1;
+}
+.lg[data-langue="ar"] .rg-ruban-forme[lang="ar"],
+.lg[data-langue="ar"] .rg-cite[lang="ar"] .rg-immeuble span {
+  font-family: var(--ar-texte);
+}
+
+/* ---------- Le conjugueur ---------- */
+
+.ar-conj-grille {
+  display: grid;
+  /* Une colonne qui ne s'élargit jamais au-delà de l'écran (les listes de verbes défilent de côté). */
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+}
+.ar-conj-verbes {
+  min-width: 0;
+}
+@media (min-width: 64rem) {
+  .ar-conj-grille {
+    grid-template-columns: minmax(0, 20rem) minmax(0, 1fr);
+    align-items: start;
+  }
+  .ar-conj-verbes {
+    position: sticky;
+    top: 5.5rem;
+    max-height: calc(100vh - 7rem);
+    overflow-y: auto;
+    padding-right: 0.25rem;
+  }
+}
+/* Sur le téléphone, la liste des verbes défile de côté pour laisser la place au tableau. */
+@media (max-width: 63.99rem) {
+  .ar-conj-famille {
+    min-width: 0;
+  }
+  .ar-conj-puces {
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    padding-bottom: 0.35rem;
+    scrollbar-width: thin;
+  }
+  .ar-conj-famille-idee {
+    display: none;
+  }
+}
+.ar-conj-recherche {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre-douce);
+}
+.ar-conj-recherche input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  color: var(--encre);
+  outline: none;
+}
+.ar-conj-famille {
+  margin-top: 1rem;
+}
+.ar-conj-famille-nom {
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+.ar-conj-famille-idee {
+  margin: 0.15rem 0 0.5rem;
+  font-size: 0.82rem;
+  color: var(--encre-douce);
+}
+.ar-conj-puces {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.4rem;
+}
+.ar-conj-puce {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  flex-shrink: 0;
+  padding: 0.2rem 0.75rem 0.3rem;
+  border-radius: 999px;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.ar-conj-puce [lang="ar"] {
+  font-size: 1.2rem;
+  line-height: 1.7;
+}
+.ar-conj-puce-sens {
+  font-size: 0.78rem;
+  color: var(--encre-douce);
+}
+.ar-conj-puce[aria-pressed="true"] {
+  border-color: var(--rg-accent, var(--azur));
+  background: color-mix(in srgb, var(--rg-accent, var(--azur)) 16%, var(--surface));
+}
+.ar-conj-table {
+  min-width: 0;
+  padding: 1.25rem;
+  border-radius: 1.5rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+}
+.ar-conj-citation {
+  font-family: var(--ar-titre);
+  font-size: clamp(2.4rem, 9vw, 3.4rem);
+  line-height: 1.5;
+  text-align: right;
+}
+.ar-conj-citation span {
+  color: var(--encre-douce);
+}
+.ar-conj-sens {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--rg-accent, var(--azur));
+}
+.ar-conj-infos,
+.ar-conj-idee {
+  margin-top: 0.2rem;
+  font-size: 0.9rem;
+  color: var(--encre-douce);
+}
+.ar-conj-infos [lang="ar"] {
+  font-size: 1.1rem;
+}
+.ar-conj-temps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 1.1rem;
+}
+.ar-conj-onglet {
+  display: grid;
+  justify-items: center;
+  padding: 0.35rem 0.8rem 0.4rem;
+  border-radius: 0.9rem;
+  border: 1px solid var(--trait);
+  background: var(--fond-haut);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ar-conj-onglet [lang="ar"] {
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--encre-douce);
+}
+.ar-conj-onglet[aria-selected="true"] {
+  border-color: var(--rg-accent, var(--azur));
+  background: color-mix(in srgb, var(--rg-accent, var(--azur)) 18%, var(--fond-haut));
+}
+.ar-conj-aide {
+  margin-top: 0.75rem;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--encre-douce);
+}
+.ar-conj-lignes {
+  display: grid;
+  margin-top: 0.9rem;
+}
+.ar-conj-ligne {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  grid-template-areas:
+    "fr forme pronom"
+    "fr ecoute pronom";
+  align-items: center;
+  gap: 0 0.9rem;
+  padding: 0.35rem 0;
+  border-top: 1px solid color-mix(in srgb, var(--trait) 70%, transparent);
+}
+.ar-conj-ligne[data-duel] {
+  opacity: 0.88;
+}
+.ar-conj-ligne:nth-child(11) {
+  margin-top: 0.6rem;
+  border-top-style: dashed;
+}
+.ar-conj-pronom {
+  grid-area: pronom;
+  min-width: 3.6rem;
+  font-size: 1.15rem;
+  color: var(--encre-douce);
+  text-align: right;
+}
+.ar-conj-forme {
+  grid-area: forme;
+  font-family: var(--ar-texte);
+  font-size: clamp(1.5rem, 5vw, 1.85rem);
+  line-height: 1.8;
+  text-align: right;
+  white-space: nowrap;
+}
+.ar-conj-forme [data-code] {
+  color: var(--c);
+}
+.ar-conj-particule {
+  color: var(--encre-douce);
+}
+.ar-conj-fr {
+  grid-area: fr;
+  font-size: 0.85rem;
+  color: var(--encre-douce);
+}
+.ar-conj-ligne .ar-ecouter {
+  grid-area: ecoute;
+  justify-self: end;
+}
+@media (min-width: 40rem) {
+  .ar-conj-ligne {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    grid-template-areas: "ecoute fr forme pronom";
+  }
+}
+.ar-conj-note {
+  margin-top: 0.9rem;
+  font-size: 0.9rem;
+  color: var(--encre-douce);
+}
+
+/* ---------- Le clavier arabe à l'écran ---------- */
+
+.ar-clavier {
+  width: 100%;
+  margin-top: 0.6rem;
+}
+.ar-clavier-bascule {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--trait);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--encre-douce);
+  cursor: pointer;
+}
+.ar-clavier[data-ouvert] .ar-clavier-bascule {
+  color: var(--azur);
+}
+.ar-clavier-touches {
+  display: grid;
+  gap: 0.3rem;
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 1.1rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+.ar-clavier-rangee {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 0.3rem;
+}
+.ar-clavier-rangee button {
+  display: grid;
+  place-items: center;
+  min-height: 2.7rem;
+  border-radius: 0.65rem;
+  border: 1px solid var(--trait);
+  background: var(--fond-haut);
+  color: var(--encre);
+  font-family: var(--ar-titre);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.ar-clavier-rangee button:active:not(:disabled) {
+  background: var(--azur-doux);
+  border-color: var(--azur);
+}
+.ar-clavier-rangee button:disabled {
+  opacity: 0.45;
+}
+.ar-clavier-signes button {
+  font-family: var(--ar-texte);
+  font-size: 1.7rem;
+  line-height: 1.2;
+  color: var(--azur);
+}
+.ar-clavier-bas {
+  grid-auto-flow: row;
+  grid-template-columns: 1fr 4fr 1fr 1.4fr;
+}
+.ar-clavier-bas button {
+  font-family: var(--ar-texte);
+}
+@media (min-width: 48rem) {
+  .ar-clavier-touches {
+    max-width: 34rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lg[data-langue="ar"] .rg-phrase[data-anime] .rg-mot {
+    animation: none;
+  }
+  .ar-tuile,
+  .ar-frise span,
+  .ar-quiz-avance > span {
+    transition: none;
+  }
+  .ar-tuile:hover {
+    transform: none;
+  }
+  .ar-ecouter[data-joue] svg {
+    animation: none;
+  }
+}
+
+/* Écouter : la langue de la vidéo est l'arabe (pas de choix à faire). */
+.lg-choix-arabe {
+  padding: 0.7rem 0.95rem;
+  border-radius: 0.9rem;
+  border: 1px dashed color-mix(in srgb, var(--azur) 45%, var(--trait));
+  background: var(--azur-doux);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}

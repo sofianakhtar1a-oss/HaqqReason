@@ -1,0 +1,91 @@
+{
+ "id": "ar-l-observatoire-de-samarcande",
+ "titre": "مَرْصَدُ سَمَرْقَنْدَ",
+ "titreFr": "L'observatoire de Samarcande",
+ "auteur": "HaqqReason",
+ "niveau": "B2",
+ "genre": "Science",
+ "resume": "Jamal, jeune apprenti, arrive dans un observatoire vieux de six cents ans, où sa maîtresse Gulnar, astronome passionnée, prépare l'observation d'une éclipse de soleil. Entre doutes, nuits de calcul et erreur cachée dans un cahier, il apprend que le ciel récompense la patience. Le jour J, les nuages laisseront-ils passer la lumière ?",
+ "questions": [
+  {
+   "q": "مَاذَا سَيَحْدُثُ بَعْدَ ثَلَاثَةِ أَيَّامٍ مِنْ وُصُولِ جَمَالٍ؟",
+   "o": [
+    "كُسُوفٌ جُزْئِيٌّ لِلشَّمْسِ",
+    "خُسُوفٌ كَامِلٌ لِلْقَمَرِ",
+    "مَطَرٌ غَزِيرٌ عَلَى الْمَرْصَدِ"
+   ],
+   "i": "Relis les paroles de Gulnar à la fin de la première page.",
+   "e": "Gulnar annonce à Jamal qu'une éclipse partielle de soleil aura lieu trois jours plus tard et qu'ils l'observeront ensemble."
+  },
+  {
+   "q": "لِمَاذَا اخْتَارَتْ غُلْنَارُ جَمَالًا؟",
+   "o": [
+    "لِأَنَّهُ طَرَحَ سُؤَالًا فِي الْمُقَابَلَةِ لَمْ يَطْرَحْهُ غَيْرُهُ",
+    "لِأَنَّهُ أَفْضَلُ طَالِبٍ فِي الْحِسَابِ",
+    "لِأَنَّهُ قَرِيبُهَا"
+   ],
+   "i": "Jamal pense qu'il n'est pas bon en calcul : que répond Gulnar ?",
+   "e": "Gulnar l'a choisi pour sa curiosité : à l'entretien, il lui avait posé une question que personne ne lui avait posée, et la curiosité ne s'achète pas."
+  },
+  {
+   "q": "مَاذَا وَجَدَ جَمَالٌ وَغُلْنَارُ عِنْدَمَا قَارَنَا رَقْمَيْهِمَا؟",
+   "o": [
+    "فَرْقًا بِعِدَّةِ دَقَائِقَ",
+    "الرَّقْمَ نَفْسَهُ",
+    "أَنَّ كِلَيْهِمَا أَخْطَأَ"
+   ],
+   "i": "Pense à la fin du chapitre 3 et au début du chapitre 4.",
+   "e": "Les deux nombres différaient de plusieurs minutes : l'un des deux calculs était donc faux, sans qu'on sache encore lequel."
+  },
+  {
+   "q": "مَتَى وَجَدَ جَمَالٌ خَطَأَهُ؟",
+   "o": [
+    "فِي الصَّبَاحِ بَعْدَ أَنِ اسْتَيْقَظَ",
+    "أَثْنَاءَ الْكُسُوفِ",
+    "فِي مُنْتَصَفِ اللَّيْلِ"
+   ],
+   "i": "Il s'était endormi sur son cahier.",
+   "e": "Jamal s'est endormi sur ses calculs ; c'est au lever du jour, en les refaisant lentement, qu'il a trouvé son erreur."
+  },
+  {
+   "q": "مَا هُوَ خَطَأُ جَمَالٍ؟",
+   "o": [
+    "حَوَّلَ كُلَّ دَرَجَةٍ إِلَى دَقِيقَةٍ وَاحِدَةٍ بَدَلَ أَرْبَعِ دَقَائِقَ",
+    "نَسِيَ أَنْ يَكْتُبَ التَّارِيخَ",
+    "أَخْطَأَ فِي جَمْعِ رَقْمَيْنِ فِي الصَّفْحَةِ الْأُولَى"
+   ],
+   "i": "Souviens-toi de la rotation de la Terre : un degré toutes les quatre minutes.",
+   "e": "Il avait compté une minute par degré de longitude au lieu de quatre, ce qui décalait son résultat de plusieurs minutes."
+  },
+  {
+   "q": "كَيْفَ تَصَرَّفَتْ غُلْنَارُ عِنْدَمَا عَلِمَتْ بِالْخَطَأِ؟",
+   "o": [
+    "ضَحِكَتْ وَحَكَتْ لَهُ عَنْ خَطَأٍ مُشَابِهٍ ارْتَكَبَتْهُ فِي شَبَابِهَا",
+    "غَضِبَتْ وَطَرَدَتْهُ مِنَ الْمَرْصَدِ",
+    "لَمْ تَهْتَمَّ بِالْأَمْرِ"
+   ],
+   "i": "Elle avait elle-même connu la même mésaventure.",
+   "e": "Gulnar a éclaté de rire et lui a raconté qu'elle avait commis la même erreur dans sa jeunesse, et qu'elle en avait manqué une éclipse."
+  },
+  {
+   "q": "لِمَاذَا صَنَعُوا غُرْفَةً مُظْلِمَةً مِنَ الْكَرْتُونِ؟",
+   "o": [
+    "لِيُشَاهِدُوا صُورَةَ الشَّمْسِ دُونَ أَذًى لِلْعَيْنَيْنِ",
+    "لِيَحْمُوا الْمَرْصَدَ مِنَ الْمَطَرِ",
+    "لِيَلْعَبَ بِهَا الْأَطْفَالُ"
+   ],
+   "i": "Gulnar insiste sur la sécurité des yeux.",
+   "e": "On ne doit jamais regarder le soleil directement : la chambre noire projette son image sur une feuille blanche sans danger pour les yeux."
+  },
+  {
+   "q": "مَاذَا حَدَثَ عِنْدَ ذِرْوَةِ الْكُسُوفِ؟",
+   "o": [
+    "جَاءَتِ الذِّرْوَةُ فِي الدَّقِيقَةِ الَّتِي حَسَبَهَا جَمَالٌ",
+    "جَاءَتْ بَعْدَ سَاعَةٍ مِنَ الْوَقْتِ الْمُتَوَقَّعِ",
+    "لَمْ يَرَهَا أَحَدٌ بِسَبَبِ الْغُيُومِ"
+   ],
+   "i": "Relis l'avant-dernière page : les nuages se sont déchirés au bon moment.",
+   "e": "Les nuages se sont ouverts et le maximum de l'éclipse est arrivé à la minute exacte que Jamal avait écrite à l'encre rouge."
+  }
+ ]
+}

@@ -1,0 +1,513 @@
+{
+ "debut": 10,
+ "lexique": {
+  "وقف": [
+   "resta",
+   "وَقَفَ",
+   "v",
+   "se tenir debout"
+  ],
+  "الجميع": [
+   "tout le monde",
+   "جَمِيعٌ",
+   "n",
+   "tous"
+  ],
+  "الساحة": [
+   "la place",
+   "سَاحَةٌ",
+   "n",
+   "place"
+  ],
+  "النتيجة": [
+   "le résultat",
+   "نَتِيجَةٌ",
+   "n",
+   "résultat"
+  ],
+  "وكان": [
+   "et",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "قلب": [
+   "le cœur de",
+   "قَلْبٌ",
+   "n",
+   "cœur"
+  ],
+  "يوسف": [
+   "Youssef (prénom)",
+   "يُوسُفُ",
+   "np"
+  ],
+  "يدق": [
+   "battait",
+   "دَقَّ",
+   "v",
+   "battre"
+  ],
+  "كالطبل": [
+   "comme un tambour",
+   "طَبْلٌ",
+   "n",
+   "tambour"
+  ],
+  "فتحت": [
+   "ouvrit",
+   "فَتَحَ",
+   "v",
+   "ouvrir"
+  ],
+  "رئيسة": [
+   "la présidente de",
+   "رَئِيسَةٌ",
+   "n",
+   "présidente"
+  ],
+  "اللجنة": [
+   "jury",
+   "لَجْنَةٌ",
+   "n",
+   "comité, jury"
+  ],
+  "ظرفا": [
+   "une enveloppe",
+   "ظَرْفٌ",
+   "n",
+   "enveloppe"
+  ],
+  "أبيض": [
+   "blanche",
+   "أَبْيَضُ",
+   "a",
+   "blanc"
+  ],
+  "وقالت": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "الفائز": [
+   "le gagnant",
+   "فَائِزٌ",
+   "n",
+   "gagnant"
+  ],
+  "السنة": [
+   "année",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "شارع": [
+   "une rue",
+   "شَارِعٌ",
+   "n",
+   "rue"
+  ],
+  "الزهور": [
+   "des fleurs",
+   "زَهْرَةٌ",
+   "n",
+   "fleur"
+  ],
+  "ارتفع": [
+   "fusèrent",
+   "ارْتَفَعَ",
+   "v",
+   "s'élever"
+  ],
+  "التصفيق": [
+   "les applaudissements",
+   "تَصْفِيقٌ",
+   "n",
+   "applaudissements"
+  ],
+  "وحمل": [
+   "et portèrent",
+   "حَمَلَ",
+   "v",
+   "porter"
+  ],
+  "الجيران": [
+   "les voisins",
+   "جَارٌ",
+   "n",
+   "voisin"
+  ],
+  "أكتافهم": [
+   "leurs épaules",
+   "كَتِفٌ",
+   "n",
+   "épaule"
+  ],
+  "وبكت": [
+   "et pleura",
+   "بَكَى",
+   "v",
+   "pleurer"
+  ],
+  "الجدة": [
+   "la grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "الفرح": [
+   "joie",
+   "فَرَحٌ",
+   "n",
+   "joie"
+  ],
+  "وفي": [
+   "et dans",
+   "فِي",
+   "r",
+   "dans"
+  ],
+  "الأسبوع": [
+   "la semaine",
+   "أُسْبُوعٌ",
+   "n",
+   "semaine"
+  ],
+  "التالي": [
+   "suivant",
+   "تَالٍ",
+   "a",
+   "suivant"
+  ],
+  "جاء": [
+   "arriva",
+   "جَاءَ",
+   "v",
+   "venir"
+  ],
+  "صاحب": [
+   "le propriétaire de",
+   "صَاحِبٌ",
+   "n",
+   "propriétaire, ami"
+  ],
+  "البناية": [
+   "l'immeuble",
+   "بِنَايَةٌ",
+   "n",
+   "immeuble"
+  ],
+  "نفسه": [
+   "lui-même",
+   "نَفْسٌ",
+   "n",
+   "soi-même"
+  ],
+  "المخبز": [
+   "la boulangerie",
+   "مَخْبَزٌ",
+   "n",
+   "boulangerie"
+  ],
+  "بالخبر": [
+   "la nouvelle",
+   "خَبَرٌ",
+   "n",
+   "nouvelle"
+  ],
+  "قال": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "يغلق": [
+   "ne sera pas fermée",
+   "أَغْلَقَ",
+   "v",
+   "fermer"
+  ],
+  "الحي": [
+   "le quartier",
+   "حَيٌّ",
+   "n",
+   "quartier"
+  ],
+  "يحبه": [
+   "l'aime",
+   "أَحَبَّ",
+   "v",
+   "aimer"
+  ],
+  "وسأخفض": [
+   "et je baisserai",
+   "خَفَّضَ",
+   "v",
+   "baisser"
+  ],
+  "الإيجار": [
+   "le loyer",
+   "إِيجَارٌ",
+   "n",
+   "loyer"
+  ],
+  "صباح": [
+   "matin",
+   "صَبَاحٌ",
+   "n",
+   "matin"
+  ],
+  "العيد": [
+   "l'Aïd",
+   "عِيدٌ",
+   "n",
+   "fête, Aïd"
+  ],
+  "الصلاة": [
+   "la prière",
+   "صَلَاةٌ",
+   "n",
+   "prière"
+  ],
+  "كله": [
+   "tout entier",
+   "كُلٌّ",
+   "n",
+   "tout"
+  ],
+  "وفوق": [
+   "et au-dessus de",
+   "فَوْقَ",
+   "r",
+   "au-dessus de"
+  ],
+  "الباب": [
+   "la porte",
+   "بَابٌ",
+   "n",
+   "porte"
+  ],
+  "لافتة": [
+   "une enseigne",
+   "لَافِتَةٌ",
+   "n",
+   "enseigne"
+  ],
+  "جديدة": [
+   "nouvelle",
+   "جَدِيدٌ",
+   "a",
+   "nouveau"
+  ],
+  "كتب": [
+   "était écrit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "بخط": [
+   "d'une écriture",
+   "خَطٌّ",
+   "n",
+   "écriture"
+  ],
+  "جميل": [
+   "belle",
+   "جَمِيلٌ",
+   "a",
+   "beau"
+  ],
+  "يمينة": [
+   "Yamina (prénom)",
+   "يَمِينَةُ",
+   "np"
+  ],
+  "خبز": [
+   "du pain",
+   "خُبْزٌ",
+   "n",
+   "pain"
+  ],
+  "وأخذ": [
+   "et prit",
+   "أَخَذَ",
+   "v",
+   "prendre"
+  ],
+  "أول": [
+   "le premier",
+   "أَوَّلُ",
+   "a",
+   "premier"
+  ],
+  "رغيف": [
+   "pain",
+   "رَغِيفٌ",
+   "n",
+   "pain (miche)"
+  ],
+  "الفرن": [
+   "le four",
+   "فُرْنٌ",
+   "n",
+   "four"
+  ],
+  "وقدمه": [
+   "et l'offrit",
+   "قَدَّمَ",
+   "v",
+   "offrir"
+  ],
+  "لجدته": [
+   "à sa grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "وقال": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "عيد": [
+   "fête",
+   "عِيدٌ",
+   "n",
+   "fête"
+  ],
+  "مبارك": [
+   "bénie",
+   "مُبَارَكٌ",
+   "a",
+   "béni"
+  ],
+  "جدتي": [
+   "mamie",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "وشكرا": [
+   "et merci",
+   "شُكْرًا",
+   "d",
+   "merci"
+  ],
+  "السر": [
+   "le secret",
+   "سِرٌّ",
+   "n",
+   "secret"
+  ]
+ },
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الْعَاشِرُ: الْعِيدُ",
+   "titreFr": "Chapitre 10 : L'Aïd",
+   "p": [
+    [
+     {
+      "ar": "وَقَفَ الْجَمِيعُ فِي السَّاحَةِ يَنْتَظِرُونَ النَّتِيجَةَ، وَكَانَ قَلْبُ يُوسُفَ يَدُقُّ كَالطَّبْلِ.",
+      "fr": "Tout le monde attendait le résultat sur la place, et le cœur de Youssef battait comme un tambour.",
+      "g": {
+       "ينتظرون": [
+        "attendant",
+        "انْتَظَرَ",
+        "v",
+        "attendre"
+       ]
+      }
+     },
+     {
+      "ar": "فَتَحَتْ رَئِيسَةُ اللَّجْنَةِ ظَرْفًا أَبْيَضَ وَقَالَتْ بِصَوْتٍ عَالٍ: «الْفَائِزُ هَذِهِ السَّنَةَ هُوَ مَخْبَزُ شَارِعِ الزُّهُورِ!»",
+      "fr": "La présidente du jury ouvrit une enveloppe blanche et dit à voix haute : « Le gagnant de cette année est la boulangerie de la rue des Fleurs ! »",
+      "g": {
+       "مخبز": [
+        "la boulangerie de",
+        "مَخْبَزٌ",
+        "n",
+        "boulangerie"
+       ],
+       "بصوت": [
+        "d'une voix",
+        "صَوْتٌ",
+        "n",
+        "voix"
+       ],
+       "عال": [
+        "forte",
+        "عَالٍ",
+        "a",
+        "haut"
+       ]
+      }
+     },
+     {
+      "ar": "ارْتَفَعَ التَّصْفِيقُ، وَحَمَلَ الْجِيرَانُ يُوسُفَ عَلَى أَكْتَافِهِمْ، وَبَكَتِ الْجَدَّةُ مِنَ الْفَرَحِ.",
+      "fr": "Les applaudissements fusèrent, les voisins portèrent Youssef sur leurs épaules, et la grand-mère pleura de joie."
+     }
+    ],
+    [
+     {
+      "ar": "وَفِي الْأُسْبُوعِ التَّالِي جَاءَ صَاحِبُ الْبِنَايَةِ نَفْسُهُ إِلَى الْمَخْبَزِ، وَكَانَ قَدْ سَمِعَ بِالْخَبَرِ.",
+      "fr": "La semaine suivante, le propriétaire de l'immeuble vint lui-même à la boulangerie, car il avait entendu la nouvelle.",
+      "g": {
+       "سمع": [
+        "avait entendu",
+        "سَمِعَ",
+        "v",
+        "entendre"
+       ],
+       "وكان": [
+        "et il avait",
+        "كَانَ",
+        "v",
+        "être"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ: «لَنْ يُغْلَقَ هَذَا الْمَخْبَزُ مَا دَامَ الْحَيُّ يُحِبُّهُ، وَسَأُخَفِّضُ الْإِيجَارَ هَذِهِ السَّنَةَ.»",
+      "fr": "Il dit : « Cette boulangerie ne fermera pas tant que le quartier l'aimera, et je baisserai le loyer cette année. »",
+      "g": {
+       "ما": [
+        "tant que",
+        "مَا",
+        "x",
+        "ne… pas"
+       ],
+       "دام": [
+        "dure",
+        "دَامَ",
+        "v",
+        "durer"
+       ]
+      }
+     },
+     {
+      "ar": "وَفِي صَبَاحِ الْعِيدِ، بَعْدَ الصَّلَاةِ، وَقَفَ الْحَيُّ كُلُّهُ أَمَامَ الْمَخْبَزِ، وَفَوْقَ الْبَابِ لَافِتَةٌ جَدِيدَةٌ.",
+      "fr": "Le matin de l'Aïd, après la prière, tout le quartier se tenait devant la boulangerie, et au-dessus de la porte brillait une nouvelle enseigne."
+     },
+     {
+      "ar": "كُتِبَ عَلَيْهَا بِخَطٍّ جَمِيلٍ: «مَخْبَزُ الْجَدَّةِ يَمِينَةَ، خُبْزُ الْحَيِّ كُلِّهِ.»",
+      "fr": "Il y était écrit d'une belle écriture : « Boulangerie de Mamie Yamina, le pain de tout le quartier. »",
+      "g": {
+       "مخبز": [
+        "la boulangerie de",
+        "مَخْبَزٌ",
+        "n",
+        "boulangerie"
+       ]
+      }
+     },
+     {
+      "ar": "وَأَخَذَ يُوسُفُ أَوَّلَ رَغِيفٍ مِنَ الْفُرْنِ وَقَدَّمَهُ لِجَدَّتِهِ وَقَالَ: «عِيدٌ مُبَارَكٌ يَا جَدَّتِي، وَشُكْرًا عَلَى السِّرِّ.»",
+      "fr": "Youssef prit le premier pain du four, l'offrit à sa grand-mère et dit : « Bonne fête, mamie, et merci pour le secret. »"
+     }
+    ]
+   ]
+  }
+ ]
+}

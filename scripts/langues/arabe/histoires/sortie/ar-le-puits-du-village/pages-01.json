@@ -1,0 +1,822 @@
+{
+  "debut": 1,
+  "lexique": {
+    "يسكن": [
+      "habite",
+      "سَكَنَ",
+      "v",
+      "habiter"
+    ],
+    "سليم": [
+      "Salim",
+      "سَلِيمٌ",
+      "np"
+    ],
+    "قرية": [
+      "un village",
+      "قَرْيَةٌ",
+      "n",
+      "village"
+    ],
+    "صغيرة": [
+      "petit",
+      "صَغِيرٌ",
+      "a",
+      "petit"
+    ],
+    "القرية": [
+      "le village",
+      "قَرْيَةٌ",
+      "n",
+      "village"
+    ],
+    "جبل": [
+      "une montagne",
+      "جَبَلٌ",
+      "n",
+      "montagne"
+    ],
+    "كبير": [
+      "grande",
+      "كَبِيرٌ",
+      "a",
+      "grand"
+    ],
+    "الهواء": [
+      "l'air",
+      "هَوَاءٌ",
+      "n",
+      "air"
+    ],
+    "بارد": [
+      "frais",
+      "بَارِدٌ",
+      "a",
+      "froid"
+    ],
+    "ونظيف": [
+      "et pur",
+      "نَظِيفٌ",
+      "a",
+      "propre"
+    ],
+    "ولد": [
+      "un garçon",
+      "وَلَدٌ",
+      "n",
+      "garçon"
+    ],
+    "عمره": [
+      "son âge",
+      "عُمْرٌ",
+      "n",
+      "âge"
+    ],
+    "تسع": [
+      "neuf",
+      "تِسْعٌ",
+      "n",
+      "neuf"
+    ],
+    "سنوات": [
+      "ans",
+      "سَنَةٌ",
+      "n",
+      "année"
+    ],
+    "يعيش": [
+      "vit",
+      "عَاشَ",
+      "v",
+      "vivre"
+    ],
+    "جدته": [
+      "sa grand-mère",
+      "جَدَّةٌ",
+      "n",
+      "grand-mère"
+    ],
+    "بيت": [
+      "une maison",
+      "بَيْتٌ",
+      "n",
+      "maison"
+    ],
+    "قديم": [
+      "vieille",
+      "قَدِيمٌ",
+      "a",
+      "vieux"
+    ],
+    "يحب": [
+      "aime",
+      "أَحَبَّ",
+      "v",
+      "aimer"
+    ],
+    "كثيرا": [
+      "beaucoup",
+      "كَثِيرٌ",
+      "a",
+      "nombreux"
+    ],
+    "البيت": [
+      "la maison",
+      "بَيْتٌ",
+      "n",
+      "maison"
+    ],
+    "شجرة": [
+      "un arbre",
+      "شَجَرَةٌ",
+      "n",
+      "arbre"
+    ],
+    "زيتون": [
+      "d'olivier",
+      "زَيْتُونٌ",
+      "n",
+      "olivier"
+    ],
+    "وفي": [
+      "et dans",
+      "فِي",
+      "r",
+      "dans"
+    ],
+    "وسط": [
+      "au milieu de",
+      "وَسَطٌ",
+      "n",
+      "milieu"
+    ],
+    "بئر": [
+      "un puits",
+      "بِئْرٌ",
+      "n",
+      "puits"
+    ],
+    "قديمة": [
+      "vieux",
+      "قَدِيمٌ",
+      "a",
+      "vieux"
+    ],
+    "الناس": [
+      "les gens",
+      "نَاسٌ",
+      "n",
+      "gens"
+    ],
+    "يأخذون": [
+      "prennent",
+      "أَخَذَ",
+      "v",
+      "prendre"
+    ],
+    "الماء": [
+      "l'eau",
+      "مَاءٌ",
+      "n",
+      "eau"
+    ],
+    "البئر": [
+      "le puits",
+      "بِئْرٌ",
+      "n",
+      "puits"
+    ],
+    "مهمة": [
+      "importante",
+      "مُهِمٌّ",
+      "a",
+      "important"
+    ],
+    "للقرية": [
+      "pour le village",
+      "قَرْيَةٌ",
+      "n",
+      "village"
+    ],
+    "الصباح": [
+      "le matin",
+      "صَبَاحٌ",
+      "n",
+      "matin"
+    ],
+    "يأخذ": [
+      "prend",
+      "أَخَذَ",
+      "v",
+      "prendre"
+    ],
+    "دلوا": [
+      "un seau",
+      "دَلْوٌ",
+      "n",
+      "seau"
+    ],
+    "يذهب": [
+      "va",
+      "ذَهَبَ",
+      "v",
+      "aller"
+    ],
+    "تقول": [
+      "dit",
+      "قَالَ",
+      "v",
+      "dire"
+    ],
+    "الجدة": [
+      "la grand-mère",
+      "جَدَّةٌ",
+      "n",
+      "grand-mère"
+    ],
+    "هيا": [
+      "allez",
+      "هَيَّا",
+      "x"
+    ],
+    "ينظر": [
+      "regarde",
+      "نَظَرَ",
+      "v",
+      "regarder"
+    ],
+    "يرى": [
+      "voit",
+      "رَأَى",
+      "v",
+      "voir"
+    ],
+    "ماء": [
+      "de l'eau",
+      "مَاءٌ",
+      "n",
+      "eau"
+    ],
+    "فارغة": [
+      "vide",
+      "فَارِغٌ",
+      "a",
+      "vide"
+    ],
+    "يقول": [
+      "dit",
+      "قَالَ",
+      "v",
+      "dire"
+    ],
+    "جدتي": [
+      "ma grand-mère",
+      "جَدَّةٌ",
+      "n",
+      "grand-mère"
+    ],
+    "أعرف": [
+      "je sais",
+      "عَرَفَ",
+      "v",
+      "savoir"
+    ],
+    "تنظر": [
+      "regarde",
+      "نَظَرَ",
+      "v",
+      "regarder"
+    ],
+    "بحزن": [
+      "avec tristesse",
+      "حُزْنٌ",
+      "n",
+      "tristesse"
+    ],
+    "مليئة": [
+      "pleine",
+      "مَلِيءٌ",
+      "a",
+      "plein"
+    ],
+    "بالماء": [
+      "d'eau",
+      "مَاءٌ",
+      "n",
+      "eau"
+    ],
+    "قطرة": [
+      "une goutte",
+      "قَطْرَةٌ",
+      "n",
+      "goutte"
+    ],
+    "حزينون": [
+      "tristes",
+      "حَزِينٌ",
+      "a",
+      "triste"
+    ],
+    "ساحة": [
+      "la place",
+      "سَاحَةٌ",
+      "n",
+      "place"
+    ],
+    "أصدقاؤه": [
+      "ses amis",
+      "صَدِيقٌ",
+      "n",
+      "ami"
+    ],
+    "مريم": [
+      "Maryam",
+      "مَرْيَمُ",
+      "np"
+    ],
+    "ويوسف": [
+      "et Youssef",
+      "يُوسُفُ",
+      "np",
+      "Youssef"
+    ],
+    "ونور": [
+      "et Nour",
+      "نُورٌ",
+      "np",
+      "Nour"
+    ],
+    "أطفال": [
+      "enfants",
+      "طِفْلٌ",
+      "n",
+      "enfant"
+    ],
+    "طيبون": [
+      "gentils",
+      "طَيِّبٌ",
+      "a",
+      "gentil"
+    ],
+    "وشجعان": [
+      "et courageux",
+      "شُجَاعٌ",
+      "a",
+      "courageux"
+    ],
+    "يوسف": [
+      "Youssef",
+      "يُوسُفُ",
+      "np"
+    ],
+    "عندنا": [
+      "chez nous",
+      "عِنْدَ",
+      "r",
+      "chez"
+    ],
+    "أمي": [
+      "ma mère",
+      "أُمٌّ",
+      "n",
+      "mère"
+    ],
+    "حزينة": [
+      "triste",
+      "حَزِينٌ",
+      "a",
+      "triste"
+    ],
+    "نبحث": [
+      "nous cherchons",
+      "بَحَثَ",
+      "v",
+      "chercher"
+    ],
+    "السبب": [
+      "la cause",
+      "سَبَبٌ",
+      "n",
+      "cause"
+    ],
+    "نور": [
+      "Nour",
+      "نُورٌ",
+      "np"
+    ],
+    "أريد": [
+      "je veux",
+      "أَرَادَ",
+      "v",
+      "vouloir"
+    ],
+    "أساعد": [
+      "aider",
+      "سَاعَدَ",
+      "v",
+      "aider"
+    ],
+    "الأطفال": [
+      "les enfants",
+      "طِفْلٌ",
+      "n",
+      "enfant"
+    ],
+    "يقولون": [
+      "disent",
+      "قَالَ",
+      "v",
+      "dire"
+    ],
+    "معا": [
+      "ensemble",
+      "مَعًا",
+      "d"
+    ],
+    "يبدأ": [
+      "commence",
+      "بَدَأَ",
+      "v",
+      "commencer"
+    ],
+    "البحث": [
+      "la recherche",
+      "بَحْثٌ",
+      "n",
+      "recherche"
+    ],
+    "يأتي": [
+      "vient",
+      "أَتَى",
+      "v",
+      "venir"
+    ],
+    "الجبل": [
+      "la montagne",
+      "جَبَلٌ",
+      "n",
+      "montagne"
+    ],
+    "عين": [
+      "une source",
+      "عَيْنٌ",
+      "n",
+      "source"
+    ],
+    "العين": [
+      "la source",
+      "عَيْنٌ",
+      "n",
+      "source"
+    ],
+    "تنزل": [
+      "descend",
+      "نَزَلَ",
+      "v",
+      "descendre"
+    ],
+    "قناة": [
+      "un canal",
+      "قَنَاةٌ",
+      "n",
+      "canal"
+    ],
+    "نتبع": [
+      "nous suivons",
+      "تَبِعَ",
+      "v",
+      "suivre"
+    ],
+    "القناة": [
+      "le canal",
+      "قَنَاةٌ",
+      "n",
+      "canal"
+    ],
+    "يمشي": [
+      "marche",
+      "مَشَى",
+      "v",
+      "marcher"
+    ],
+    "طريق": [
+      "un chemin",
+      "طَرِيقٌ",
+      "n",
+      "chemin"
+    ],
+    "ضيق": [
+      "étroit",
+      "ضَيِّقٌ",
+      "a",
+      "étroit"
+    ],
+    "الشمس": [
+      "le soleil",
+      "شَمْسٌ",
+      "n",
+      "soleil"
+    ],
+    "حارة": [
+      "chaud",
+      "حَارٌّ",
+      "a",
+      "chaud"
+    ],
+    "والطريق": [
+      "et le chemin",
+      "طَرِيقٌ",
+      "n",
+      "chemin"
+    ],
+    "طويل": [
+      "long",
+      "طَوِيلٌ",
+      "a",
+      "long"
+    ],
+    "يصعدون": [
+      "montent",
+      "صَعِدَ",
+      "v",
+      "monter"
+    ],
+    "الأعلى": [
+      "le haut",
+      "أَعْلَى",
+      "n",
+      "haut"
+    ],
+    "ببطء": [
+      "lentement",
+      "بُطْءٌ",
+      "n",
+      "lenteur"
+    ],
+    "تحمل": [
+      "porte",
+      "حَمَلَ",
+      "v",
+      "porter"
+    ],
+    "سلة": [
+      "un panier",
+      "سَلَّةٌ",
+      "n",
+      "panier"
+    ],
+    "خبز": [
+      "de pain",
+      "خُبْزٌ",
+      "n",
+      "pain"
+    ],
+    "يقف": [
+      "s'arrête",
+      "وَقَفَ",
+      "v",
+      "s'arrêter"
+    ],
+    "ويقول": [
+      "et dit",
+      "قَالَ",
+      "v",
+      "dire"
+    ],
+    "تعبان": [
+      "fatigué",
+      "تَعْبَانُ",
+      "a"
+    ],
+    "اصبر": [
+      "sois patient",
+      "صَبَرَ",
+      "v",
+      "être patient"
+    ],
+    "يأكلون": [
+      "mangent",
+      "أَكَلَ",
+      "v",
+      "manger"
+    ],
+    "الخبز": [
+      "le pain",
+      "خُبْزٌ",
+      "n",
+      "pain"
+    ],
+    "ويمشون": [
+      "et marchent",
+      "مَشَى",
+      "v",
+      "marcher"
+    ]
+  },
+  "pages": [
+    {
+      "titre": "الْفَصْلُ الْأَوَّلُ: الْقَرْيَةُ",
+      "titreFr": "Chapitre 1 : Le village",
+      "p": [
+        [
+          {
+            "ar": "يَسْكُنُ سَلِيمٌ فِي قَرْيَةٍ صَغِيرَةٍ.",
+            "fr": "Salim habite dans un petit village."
+          },
+          {
+            "ar": "الْقَرْيَةُ فَوْقَ جَبَلٍ كَبِيرٍ.",
+            "fr": "Le village est sur une grande montagne."
+          },
+          {
+            "ar": "الْهَوَاءُ فِي الْقَرْيَةِ بَارِدٌ وَنَظِيفٌ.",
+            "fr": "L'air du village est frais et pur."
+          },
+          {
+            "ar": "سَلِيمٌ وَلَدٌ عُمْرُهُ تِسْعُ سَنَوَاتٍ.",
+            "fr": "Salim est un garçon de neuf ans."
+          },
+          {
+            "ar": "يَعِيشُ مَعَ جَدَّتِهِ فِي بَيْتٍ قَدِيمٍ.",
+            "fr": "Il vit avec sa grand-mère dans une vieille maison."
+          },
+          {
+            "ar": "يُحِبُّ سَلِيمٌ جَدَّتَهُ كَثِيرًا.",
+            "fr": "Salim aime beaucoup sa grand-mère."
+          },
+          {
+            "ar": "أَمَامَ الْبَيْتِ شَجَرَةُ زَيْتُونٍ.",
+            "fr": "Devant la maison, il y a un olivier."
+          },
+          {
+            "ar": "وَفِي وَسَطِ الْقَرْيَةِ بِئْرٌ قَدِيمَةٌ.",
+            "fr": "Et au milieu du village, il y a un vieux puits."
+          },
+          {
+            "ar": "كُلُّ النَّاسِ يَأْخُذُونَ الْمَاءَ مِنَ الْبِئْرِ.",
+            "fr": "Tout le monde prend l'eau du puits."
+          },
+          {
+            "ar": "الْبِئْرُ مُهِمَّةٌ جِدًّا لِلْقَرْيَةِ.",
+            "fr": "Le puits est très important pour le village."
+          }
+        ]
+      ]
+    },
+    {
+      "titre": "الْفَصْلُ الثَّانِي: الْبِئْرُ الْفَارِغَةُ",
+      "titreFr": "Chapitre 2 : Le puits vide",
+      "p": [
+        [
+          {
+            "ar": "فِي الصَّبَاحِ يَأْخُذُ سَلِيمٌ دَلْوًا.",
+            "fr": "Le matin, Salim prend un seau."
+          },
+          {
+            "ar": "يَذْهَبُ إِلَى الْبِئْرِ مَعَ جَدَّتِهِ.",
+            "fr": "Il va au puits avec sa grand-mère."
+          },
+          {
+            "ar": "تَقُولُ الْجَدَّةُ: «هَيَّا يَا سَلِيمُ!»",
+            "fr": "La grand-mère dit : « Allez, Salim ! »"
+          },
+          {
+            "ar": "يَنْظُرُ سَلِيمٌ فِي الْبِئْرِ.",
+            "fr": "Salim regarde dans le puits."
+          },
+          {
+            "ar": "لَا يَرَى مَاءً!",
+            "fr": "Il ne voit pas d'eau !"
+          },
+          {
+            "ar": "الْبِئْرُ فَارِغَةٌ.",
+            "fr": "Le puits est vide."
+          },
+          {
+            "ar": "يَقُولُ سَلِيمٌ: «أَيْنَ الْمَاءُ يَا جَدَّتِي؟»",
+            "fr": "Salim dit : « Où est l'eau, grand-mère ? »"
+          },
+          {
+            "ar": "تَقُولُ الْجَدَّةُ: «لَا أَعْرِفُ يَا سَلِيمُ.»",
+            "fr": "La grand-mère dit : « Je ne sais pas, Salim. »"
+          },
+          {
+            "ar": "تَنْظُرُ الْجَدَّةُ إِلَى الْبِئْرِ بِحُزْنٍ.",
+            "fr": "La grand-mère regarde le puits avec tristesse."
+          },
+          {
+            "ar": "كَانَتِ الْبِئْرُ مَلِيئَةً بِالْمَاءِ.",
+            "fr": "Le puits était plein d'eau."
+          },
+          {
+            "ar": "الْآنَ لَيْسَ فِيهَا قَطْرَةُ مَاءٍ.",
+            "fr": "Maintenant, il n'y a pas une goutte d'eau dedans."
+          }
+        ]
+      ]
+    },
+    {
+      "titre": "الْفَصْلُ الثَّالِثُ: الْأَصْدِقَاءُ",
+      "titreFr": "Chapitre 3 : Les amis",
+      "p": [
+        [
+          {
+            "ar": "فِي الْقَرْيَةِ لَا مَاءَ!",
+            "fr": "Dans le village, il n'y a pas d'eau !"
+          },
+          {
+            "ar": "النَّاسُ حَزِينُونَ.",
+            "fr": "Les gens sont tristes."
+          },
+          {
+            "ar": "يَذْهَبُ سَلِيمٌ إِلَى سَاحَةِ الْقَرْيَةِ.",
+            "fr": "Salim va sur la place du village."
+          },
+          {
+            "ar": "هُنَاكَ أَصْدِقَاؤُهُ: مَرْيَمُ وَيُوسُفُ وَنُورٌ.",
+            "fr": "Là, il y a ses amis : Maryam, Youssef et Nour."
+          },
+          {
+            "ar": "هُمْ أَطْفَالٌ طَيِّبُونَ وَشُجْعَانٌ.",
+            "fr": "Ce sont des enfants gentils et courageux."
+          },
+          {
+            "ar": "يَقُولُ يُوسُفُ: «لَيْسَ عِنْدَنَا مَاءٌ فِي الْبَيْتِ.»",
+            "fr": "Youssef dit : « Nous n'avons pas d'eau à la maison. »"
+          },
+          {
+            "ar": "تَقُولُ مَرْيَمُ: «أُمِّي حَزِينَةٌ.»",
+            "fr": "Maryam dit : « Ma mère est triste. »"
+          },
+          {
+            "ar": "يَقُولُ سَلِيمٌ: «نَحْنُ نَبْحَثُ عَنِ السَّبَبِ!»",
+            "fr": "Salim dit : « Nous, nous cherchons la cause ! »"
+          },
+          {
+            "ar": "تَقُولُ نُورٌ: «أَنَا أُرِيدُ أَنْ أُسَاعِدَ.»",
+            "fr": "Nour dit : « Moi, je veux aider. »"
+          },
+          {
+            "ar": "الْأَطْفَالُ يَقُولُونَ: «نَعَمْ، نَحْنُ مَعًا!»",
+            "fr": "Les enfants disent : « Oui, nous sommes ensemble ! »"
+          },
+          {
+            "ar": "يَبْدَأُ الْأَطْفَالُ الْبَحْثَ.",
+            "fr": "Les enfants commencent la recherche."
+          }
+        ]
+      ]
+    },
+    {
+      "titre": "الْفَصْلُ الرَّابِعُ: الْقَنَاةُ",
+      "titreFr": "Chapitre 4 : Le canal",
+      "p": [
+        [
+          {
+            "ar": "تَقُولُ الْجَدَّةُ: «الْمَاءُ يَأْتِي مِنَ الْجَبَلِ.»",
+            "fr": "La grand-mère dit : « L'eau vient de la montagne. »"
+          },
+          {
+            "ar": "«هُنَاكَ عَيْنٌ صَغِيرَةٌ فَوْقَ الْقَرْيَةِ.»",
+            "fr": "« Là-haut, au-dessus du village, il y a une petite source. »"
+          },
+          {
+            "ar": "«مِنَ الْعَيْنِ تَنْزِلُ قَنَاةٌ إِلَى الْبِئْرِ.»",
+            "fr": "« De la source descend un canal jusqu'au puits. »"
+          },
+          {
+            "ar": "يَقُولُ سَلِيمٌ: «نَتْبَعُ الْقَنَاةَ!»",
+            "fr": "Salim dit : « Suivons le canal ! »"
+          },
+          {
+            "ar": "يَمْشِي الْأَطْفَالُ فِي طَرِيقٍ ضَيِّقٍ.",
+            "fr": "Les enfants marchent sur un chemin étroit."
+          },
+          {
+            "ar": "الشَّمْسُ حَارَّةٌ وَالطَّرِيقُ طَوِيلٌ.",
+            "fr": "Le soleil est chaud et le chemin est long."
+          },
+          {
+            "ar": "يَصْعَدُونَ إِلَى الْأَعْلَى بِبُطْءٍ.",
+            "fr": "Ils montent vers le haut lentement."
+          },
+          {
+            "ar": "تَحْمِلُ نُورٌ سَلَّةَ خُبْزٍ.",
+            "fr": "Nour porte un panier de pain."
+          },
+          {
+            "ar": "يَقِفُ يُوسُفُ وَيَقُولُ: «أَنَا تَعْبَانُ!»",
+            "fr": "Youssef s'arrête et dit : « Moi, je suis fatigué ! »"
+          },
+          {
+            "ar": "تَقُولُ مَرْيَمُ: «اِصْبِرْ يَا يُوسُفُ.»",
+            "fr": "Maryam dit : « Sois patient, Youssef. »"
+          },
+          {
+            "ar": "يَأْكُلُونَ الْخُبْزَ وَيَمْشُونَ.",
+            "fr": "Ils mangent le pain et ils marchent."
+          }
+        ]
+      ]
+    }
+  ]
+}

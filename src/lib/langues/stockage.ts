@@ -33,8 +33,8 @@ export type DocumentLangue = {
   /** Traduction de chaque phrase, par « page:phrase ». */
   traductions: Record<string, string>;
   analyses: Record<string, Analyse>;
-  /** Langue du PDF : l'anglais (par défaut) ou le français. */
-  langue?: "en" | "fr";
+  /** Langue du PDF : l'anglais (par défaut), le français, ou l'arabe (dans la maison de l'arabe). */
+  langue?: "en" | "fr" | "ar";
   /** Texte affiché : celui du PDF, ou sa traduction (dont chaque mot se traduit à son tour). */
   affiche?: "original" | "traduction";
 };

@@ -6,6 +6,7 @@ import { parler, voixDisponible } from "@/lib/langues/voix";
 import { chargerCours } from "@/lib/regles/cours";
 import type { Cours, Lecon, Section } from "@/lib/regles/types";
 import { Phrase } from "./Phrase";
+import { useCible } from "../contexte";
 
 /*
  * L'explication : entre la démonstration et le défi, la règle racontée en français, posément.
@@ -50,12 +51,13 @@ const fr = (t: string) => t.replace(/ ([?!:;»])/g, "\u00a0$1").replace(/« /g, 
 
 /** Du texte français où les mots anglais, écrits {ainsi}, sont marqués comme de l'anglais. */
 function Texte({ t }: { t: string }) {
+  const cible = useCible();
   return (
     <>
       {t.split(/\{([^}]*)\}/).map((m, i) =>
         i % 2 ? (
           // Un mot seul ({-ing}, {twenty-first}) ne se coupe jamais à son trait d'union.
-          <span key={i} className="rg-en" lang="en" data-mot={!/\s/.test(m) || undefined}>
+          <span key={i} className="rg-en" {...cible()} data-mot={!/\s/.test(m) || undefined}>
             {m}
           </span>
         ) : (
@@ -90,6 +92,7 @@ function Ecoute({ p }: { p: string }) {
 }
 
 export function Explication({ etat, onDefi }: { etat: CoursCharge; onDefi: () => void }) {
+  const cible = useCible();
   if (etat.charge) {
     return (
       <section className="rg-cours" aria-label="L'explication" aria-busy="true">
@@ -151,7 +154,7 @@ export function Explication({ etat, onDefi }: { etat: CoursCharge; onDefi: () =>
                   <Texte t={f.modele} />
                 </dd>
                 <dd className="rg-fabrique-exemple">
-                  <span lang="en">
+                  <span {...cible()}>
                     <Phrase p={f.exemple} />
                   </span>
                   <Ecoute p={f.exemple} />
@@ -174,7 +177,7 @@ export function Explication({ etat, onDefi }: { etat: CoursCharge; onDefi: () =>
                 <Texte t={u.quand} />
               </p>
               <p className="rg-usage-en">
-                <span lang="en">
+                <span {...cible()}>
                   <Phrase p={u.en} />
                 </span>
                 <Ecoute p={u.en} />
@@ -206,14 +209,14 @@ export function Explication({ etat, onDefi }: { etat: CoursCharge; onDefi: () =>
               <p className="rg-piege-faux">
                 <X className="size-4 shrink-0" aria-hidden="true" />
                 <span className="sr-only">À éviter : </span>
-                <span lang="en">
+                <span {...cible()}>
                   <Phrase p={p.faux} />
                 </span>
               </p>
               <p className="rg-piege-juste">
                 <Check className="size-4 shrink-0" aria-hidden="true" />
                 <span className="sr-only">Correct : </span>
-                <span lang="en">
+                <span {...cible()}>
                   <Phrase p={p.juste} />
                 </span>
                 <Ecoute p={p.juste} />

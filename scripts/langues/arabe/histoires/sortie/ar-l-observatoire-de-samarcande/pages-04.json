@@ -1,0 +1,663 @@
+{
+ "debut": 10,
+ "lexique": {
+  "آخر": [
+   "autre",
+   "آخَرُ",
+   "a",
+   "autre"
+  ],
+  "آن": [
+   "un instant",
+   "آنٌ",
+   "n",
+   "instant"
+  ],
+  "أحدهم": [
+   "l'un d'eux",
+   "أَحَدٌ",
+   "n"
+  ],
+  "أسماء": [
+   "les noms de",
+   "اسْمٌ",
+   "n"
+  ],
+  "أمسكته": [
+   "le prit",
+   "أَمْسَكَ",
+   "v"
+  ],
+  "أول": [
+   "le premier",
+   "أَوَّلُ",
+   "a",
+   "premier"
+  ],
+  "إعادة": [
+   "la réouverture (le fait de refaire)",
+   "إِعَادَةٌ",
+   "n",
+   "remise, reprise"
+  ],
+  "إنه": [
+   "qu'il",
+   "إِنَّ",
+   "x"
+  ],
+  "ابتعد": [
+   "s'éloigna",
+   "ابْتَعَدَ",
+   "v"
+  ],
+  "اسمك": [
+   "ton nom",
+   "اسْمٌ",
+   "n"
+  ],
+  "اقترب": [
+   "s'approcha",
+   "اقْتَرَبَ",
+   "v"
+  ],
+  "اكتب": [
+   "écris",
+   "كَتَبَ",
+   "v"
+  ],
+  "الأطفال": [
+   "les enfants",
+   "طِفْلٌ",
+   "n"
+  ],
+  "البيضاء": [
+   "blanche",
+   "أَبْيَضُ",
+   "a",
+   "blanc"
+  ],
+  "التل": [
+   "la colline",
+   "تَلٌّ",
+   "n"
+  ],
+  "الجديد": [
+   "neuf",
+   "جَدِيدٌ",
+   "a",
+   "nouveau"
+  ],
+  "الجملة": [
+   "la phrase",
+   "جُمْلَةٌ",
+   "n"
+  ],
+  "الحساب": [
+   "le calcul",
+   "حِسَابٌ",
+   "n",
+   "calcul"
+  ],
+  "الخطأ": [
+   "l'erreur",
+   "خَطَأٌ",
+   "n",
+   "erreur"
+  ],
+  "الدقيقة": [
+   "la minute",
+   "دَقِيقَةٌ",
+   "n",
+   "minute"
+  ],
+  "الراصد": [
+   "l'observateur",
+   "رَاصِدٌ",
+   "n",
+   "observateur"
+  ],
+  "الرصد": [
+   "l'observation",
+   "رَصْدٌ",
+   "n",
+   "observation"
+  ],
+  "السطح": [
+   "le toit",
+   "سَطْحٌ",
+   "n"
+  ],
+  "السماء": [
+   "le ciel",
+   "سَمَاءٌ",
+   "n"
+  ],
+  "الضوء": [
+   "la lumière",
+   "ضَوْءٌ",
+   "n",
+   "lumière"
+  ],
+  "الغرب": [
+   "l'ouest",
+   "غَرْبٌ",
+   "n",
+   "ouest"
+  ],
+  "القلم": [
+   "le stylo",
+   "قَلَمٌ",
+   "n",
+   "stylo"
+  ],
+  "القمر": [
+   "la lune",
+   "قَمَرٌ",
+   "n",
+   "lune"
+  ],
+  "الكامل": [
+   "pleine",
+   "كَامِلٌ",
+   "a"
+  ],
+  "الكبير": [
+   "grand",
+   "كَبِيرٌ",
+   "a"
+  ],
+  "الكسوف": [
+   "l'éclipse",
+   "كُسُوفٌ",
+   "n",
+   "éclipse de soleil"
+  ],
+  "المرصد": [
+   "l'observatoire",
+   "مَرْصَدٌ",
+   "n",
+   "observatoire"
+  ],
+  "المساء": [
+   "le soir",
+   "مَسَاءٌ",
+   "n",
+   "soir"
+  ],
+  "المنظم": [
+   "soignée",
+   "مُنَظَّمٌ",
+   "a",
+   "ordonné, soigné"
+  ],
+  "الورقة": [
+   "la feuille",
+   "وَرَقَةٌ",
+   "n",
+   "feuille"
+  ],
+  "اليوم": [
+   "le jour",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "بحروف": [
+   "en lettres",
+   "حَرْفٌ",
+   "n",
+   "lettre"
+  ],
+  "بخطها": [
+   "de son écriture",
+   "خَطٌّ",
+   "n"
+  ],
+  "بصبر": [
+   "avec patience",
+   "صَبْرٌ",
+   "n",
+   "patience"
+  ],
+  "بهذا": [
+   "(avec, de) ce",
+   "هَذَا",
+   "t",
+   "ce"
+  ],
+  "تحب": [
+   "aime",
+   "أَحَبَّ",
+   "v",
+   "aimer"
+  ],
+  "تردد": [
+   "hésita",
+   "تَرَدَّدَ",
+   "v",
+   "hésiter"
+  ],
+  "تركت": [
+   "laissa",
+   "تَرَكَ",
+   "v"
+  ],
+  "تعد": [
+   "tu n'es plus",
+   "عَادَ",
+   "v",
+   "redevenir, revenir"
+  ],
+  "تنبأنا": [
+   "nous avons prévu",
+   "تَنَبَّأَ",
+   "v",
+   "prédire"
+  ],
+  "جمال": [
+   "Jamal (prénom)",
+   "جَمَالٌ",
+   "np"
+  ],
+  "جمالا": [
+   "à Jamal",
+   "جَمَالٌ",
+   "np"
+  ],
+  "خانة": [
+   "la case de",
+   "خَانَةٌ",
+   "n",
+   "case"
+  ],
+  "دفتر": [
+   "un cahier",
+   "دَفْتَرٌ",
+   "n",
+   "cahier"
+  ],
+  "دفتره": [
+   "son cahier",
+   "دَفْتَرٌ",
+   "n"
+  ],
+  "رسمه": [
+   "avait dessiné",
+   "رَسَمَ",
+   "v"
+  ],
+  "رصدوا": [
+   "ont observé",
+   "رَصَدَ",
+   "v"
+  ],
+  "رفيعا": [
+   "fin",
+   "رَفِيعٌ",
+   "a"
+  ],
+  "زميلي": [
+   "mon collègue",
+   "زَمِيلٌ",
+   "n",
+   "collègue"
+  ],
+  "سأحسب": [
+   "je calculerai",
+   "حَسَبَ",
+   "v"
+  ],
+  "سترصد": [
+   "observeras-tu",
+   "رَصَدَ",
+   "v"
+  ],
+  "سطرا": [
+   "une ligne",
+   "سَطْرٌ",
+   "n",
+   "ligne"
+  ],
+  "سمرقند": [
+   "Samarcande",
+   "سَمَرْقَنْدُ",
+   "np"
+  ],
+  "شاء": [
+   "plaît",
+   "شَاءَ",
+   "v",
+   "vouloir"
+  ],
+  "صعد": [
+   "monta",
+   "صَعِدَ",
+   "v"
+  ],
+  "صفحة": [
+   "une page",
+   "صَفْحَةٌ",
+   "n",
+   "page"
+  ],
+  "غلنار": [
+   "Gulnar (prénom)",
+   "غُلْنَارُ",
+   "np"
+  ],
+  "فأجاب": [
+   "et répondit",
+   "أَجَابَ",
+   "v"
+  ],
+  "فارغا": [
+   "vide",
+   "فَارِغٌ",
+   "a"
+  ],
+  "فتح": [
+   "l'ouverture",
+   "فَتْحٌ",
+   "n",
+   "ouverture"
+  ],
+  "فتحت": [
+   "ouvrit",
+   "فَتَحَ",
+   "v",
+   "ouvrir"
+  ],
+  "فرأى": [
+   "et vit",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "قرأت": [
+   "lut",
+   "قَرَأَ",
+   "v",
+   "lire"
+  ],
+  "كالذي": [
+   "comme celui que",
+   "الَّذِي",
+   "p",
+   "qui, que"
+  ],
+  "كبيرة": [
+   "grandes",
+   "كَبِيرٌ",
+   "a"
+  ],
+  "كتب": [
+   "écrivit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "كتبت": [
+   "écrivit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "كتفيه": [
+   "ses épaules",
+   "كَتِفٌ",
+   "n",
+   "épaule"
+  ],
+  "كسوفا": [
+   "une éclipse",
+   "كُسُوفٌ",
+   "n"
+  ],
+  "لحظة": [
+   "un instant",
+   "لَحْظَةٌ",
+   "n"
+  ],
+  "لفتى": [
+   "revient à un garçon",
+   "فَتًى",
+   "n"
+  ],
+  "متدرب": [
+   "apprenti",
+   "مُتَدَرِّبٌ",
+   "n"
+  ],
+  "متدربا": [
+   "comme apprenti",
+   "مُتَدَرِّبٌ",
+   "n",
+   "apprenti, stagiaire"
+  ],
+  "مرصد": [
+   "l'observatoire de",
+   "مَرْصَدٌ",
+   "n"
+  ],
+  "معلم": [
+   "un maître",
+   "مُعَلِّمٌ",
+   "n",
+   "maître, enseignant"
+  ],
+  "ناولت": [
+   "tendit",
+   "نَاوَلَ",
+   "v"
+  ],
+  "هلالا": [
+   "un croissant",
+   "هِلَالٌ",
+   "n"
+  ],
+  "وابتسمت": [
+   "et sourit",
+   "ابْتَسَمَ",
+   "v",
+   "sourire"
+  ],
+  "واحد": [
+   "un (l'un)",
+   "وَاحِدٌ",
+   "n",
+   "un"
+  ],
+  "والآن": [
+   "et maintenant",
+   "الْآنَ",
+   "d",
+   "maintenant"
+  ],
+  "والساعة": [
+   "l'heure",
+   "سَاعَةٌ",
+   "n"
+  ],
+  "والسماء": [
+   "et le ciel",
+   "سَمَاءٌ",
+   "n"
+  ],
+  "والفضل": [
+   "et le mérite",
+   "فَضْلٌ",
+   "n",
+   "mérite"
+  ],
+  "وحالة": [
+   "et l'état de",
+   "حَالَةٌ",
+   "n"
+  ],
+  "وحده": [
+   "seul",
+   "وَحْدَ",
+   "d",
+   "seul"
+  ],
+  "وسأله": [
+   "et lui demanda",
+   "سَأَلَ",
+   "v"
+  ],
+  "وعاد": [
+   "et revint",
+   "عَادَ",
+   "v"
+  ],
+  "وفتح": [
+   "et ouvrit",
+   "فَتَحَ",
+   "v",
+   "ouvrir"
+  ],
+  "وقالت": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "وكتب": [
+   "et écrivit",
+   "كَتَبَ",
+   "v"
+  ],
+  "ويبكي": [
+   "et pleurait",
+   "بَكَى",
+   "v"
+  ],
+  "يحسن": [
+   "savait",
+   "أَحْسَنَ",
+   "v",
+   "savoir faire"
+  ],
+  "يحفظ": [
+   "garde",
+   "حَفِظَ",
+   "v"
+  ],
+  "يضحك": [
+   "riait",
+   "ضَحِكَ",
+   "v"
+  ],
+  "يقول": [
+   "disait",
+   "قَالَ",
+   "v"
+  ],
+  "ينتظرها": [
+   "l'attend",
+   "انْتَظَرَ",
+   "v"
+  ]
+ },
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الْعَاشِرُ: دَفْتَرُ الرَّصْدِ",
+   "titreFr": "Chapitre 10 : Le registre d'observation",
+   "p": [
+    [
+     {
+      "ar": "حِينَ ابْتَعَدَ الْقَمَرُ وَعَادَ الضَّوْءُ الْكَامِلُ إِلَى التَّلِّ، كَانَ جَمَالٌ يَضْحَكُ وَيَبْكِي فِي آنٍ وَاحِدٍ.",
+      "fr": "Quand la lune s'éloigna et que la pleine lumière revint sur la colline, Jamal riait et pleurait à la fois.",
+      "g": {
+       "واحد": [
+        "même",
+        "وَاحِدٌ",
+        "a",
+        "un"
+       ]
+      }
+     },
+     {
+      "ar": "أَمْسَكَتْهُ غُلْنَارُ مِنْ كَتِفَيْهِ وَقَالَتْ: «لَقَدْ تَنَبَّأْنَا بِهَذَا الْكُسُوفِ إِلَى الدَّقِيقَةِ، وَالْفَضْلُ لِفَتًى كَانَ يَقُولُ إِنَّهُ لَا يُحْسِنُ الْحِسَابَ!»",
+      "fr": "Gulnar le prit par les épaules et dit : « Nous avons prévu cette éclipse à la minute près, et le mérite en revient à un garçon qui disait ne pas savoir calculer ! »"
+     },
+     {
+      "ar": "اقْتَرَبَ الْأَطْفَالُ وَسَأَلَهُ أَحَدُهُمْ: «هَلْ سَتَرْصُدُ كُسُوفًا آخَرَ؟» فَأَجَابَ: «سَأَحْسُبُ كُلَّ وَاحِدٍ مِنْهَا إِنْ شَاءَ اللَّهُ.»",
+      "fr": "Les enfants s'approchèrent et l'un d'eux lui demanda : « Observeras-tu une autre éclipse ? » Il répondit : « J'en calculerai chacune, s'il plaît à Dieu. »",
+      "g": {
+       "إن": [
+        "si",
+        "إِنْ",
+        "c"
+       ],
+       "واحد": [
+        "un",
+        "وَاحِدٌ",
+        "n",
+        "un"
+       ]
+      }
+     },
+     {
+      "ar": "فَتَحَتْ غُلْنَارُ دَفْتَرَ الرَّصْدِ الْكَبِيرَ الَّذِي يَحْفَظُ أَسْمَاءَ كُلِّ مَنْ رَصَدُوا هُنَا مُنْذُ إِعَادَةِ فَتْحِ الْمَرْصَدِ.",
+      "fr": "Gulnar ouvrit le grand registre d'observation, qui garde les noms de tous ceux qui ont observé ici depuis la réouverture de l'observatoire.",
+      "g": {
+       "دفتر": [
+        "le registre de",
+        "دَفْتَرٌ",
+        "n",
+        "cahier, registre"
+       ],
+       "من": [
+        "celui qui",
+        "مَنْ",
+        "p"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "كَتَبَتْ بِخَطِّهَا الْمُنَظَّمِ: الْيَوْمُ وَالسَّاعَةُ وَحَالَةُ السَّمَاءِ، ثُمَّ تَرَكَتْ سَطْرًا فَارِغًا.",
+      "fr": "Elle écrivit de son écriture soignée : le jour, l'heure et l'état du ciel, puis laissa une ligne vide."
+     },
+     {
+      "ar": "ثُمَّ نَاوَلَتْ جَمَالًا الْقَلَمَ وَقَالَتْ: «وَالْآنَ اُكْتُبِ اسْمَكَ فِي خَانَةِ الرَّاصِدِ.»",
+      "fr": "Puis elle tendit le stylo à Jamal et dit : « Maintenant, écris ton nom dans la case de l'observateur. »"
+     },
+     {
+      "ar": "تَرَدَّدَ لَحْظَةً، ثُمَّ كَتَبَ بِحُرُوفٍ كَبِيرَةٍ: «الرَّاصِدُ: جَمَالٌ، مُتَدَرِّبٌ فِي مَرْصَدِ سَمَرْقَنْدَ.»",
+      "fr": "Il hésita un instant, puis écrivit en grandes lettres : « L'observateur : Jamal, apprenti à l'observatoire de Samarcande. »"
+     },
+     {
+      "ar": "قَرَأَتْ غُلْنَارُ الْجُمْلَةَ وَابْتَسَمَتْ: «لَمْ تَعُدْ مُتَدَرِّبًا بَعْدَ الْيَوْمِ يَا جَمَالُ، أَنْتَ زَمِيلِي.»",
+      "fr": "Gulnar lut la phrase et sourit : « Tu n'es plus apprenti à partir d'aujourd'hui, Jamal : tu es mon collègue. »",
+      "g": {
+       "اليوم": [
+        "aujourd'hui",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ]
+      }
+     },
+     {
+      "ar": "فِي الْمَسَاءِ صَعِدَ جَمَالٌ وَحْدَهُ إِلَى السَّطْحِ، فَرَأَى فِي الْغَرْبِ هِلَالًا رَفِيعًا كَالَّذِي رَسَمَهُ الْقَمَرُ عَلَى الْوَرَقَةِ الْبَيْضَاءِ.",
+      "fr": "Le soir, Jamal monta seul sur le toit et vit à l'ouest un fin croissant, pareil à celui que la lune avait dessiné sur la feuille blanche."
+     },
+     {
+      "ar": "وَفَتَحَ دَفْتَرَهُ الْجَدِيدَ، وَكَتَبَ فِي أَوَّلِ صَفْحَةٍ: «الْخَطَأُ مُعَلِّمٌ، وَالسَّمَاءُ تُحِبُّ مَنْ يَنْتَظِرُهَا بِصَبْرٍ.»",
+      "fr": "Il ouvrit son cahier neuf et écrivit sur la première page : « L'erreur est un maître, et le ciel aime celui qui l'attend avec patience. »",
+      "g": {
+       "من": [
+        "celui qui",
+        "مَنْ",
+        "p"
+       ]
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,426 @@
+{
+ "debut": 9,
+ "lexique": {},
+ "pages": [
+  {
+   "titre": "الْفَصْلُ التَّاسِعُ: لَيْلَةٌ فِي الْفِنَاءِ",
+   "titreFr": "Chapitre 9 : Une nuit dans la cour",
+   "p": [
+    [
+     {
+      "ar": "اِحْتَضَنَتِ الْأُمُّ أَبَاهَا وَإِخْوَتَهَا وَقَالَتْ: «لَمْ أَتَوَقَّعْ هَذَا أَبَدًا!»",
+      "fr": "La mère serra dans ses bras son père et ses frères et dit : « Je ne m'y attendais pas du tout ! »",
+      "g": {
+       "احتضنت": [
+        "serra dans ses bras",
+        "اِحْتَضَنَ",
+        "v",
+        "serrer dans ses bras"
+       ],
+       "الأم": [
+        "la mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "أباها": [
+        "son père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "وإخوتها": [
+        "et ses frères",
+        "أَخٌ",
+        "n",
+        "frère"
+       ],
+       "وقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "أتوقع": [
+        "m'attendais (à)",
+        "تَوَقَّعَ",
+        "v",
+        "s'attendre à"
+       ],
+       "أبدا": [
+        "jamais, pas du tout",
+        "أَبَدًا",
+        "d"
+       ]
+      }
+     },
+     {
+      "ar": "ضَحِكَ الْجَدُّ وَقَالَ: «وَقَدْ حَفِظَتْ نَادِيَةُ السِّرَّ كَالْبَطَلَةِ!»",
+      "fr": "Grand-père rit et dit : « Et Nadia a gardé le secret comme une héroïne ! »",
+      "g": {
+       "ضحك": [
+        "rit",
+        "ضَحِكَ",
+        "v",
+        "rire"
+       ],
+       "الجد": [
+        "grand-père",
+        "جَدٌّ",
+        "n",
+        "grand-père"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "وقد": [
+        "et déjà",
+        "قَدْ",
+        "x",
+        "déjà"
+       ],
+       "حفظت": [
+        "a gardé",
+        "حَفِظَ",
+        "v",
+        "garder"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "السر": [
+        "le secret",
+        "سِرٌّ",
+        "n",
+        "secret"
+       ],
+       "كالبطلة": [
+        "comme une héroïne",
+        "بَطَلَةٌ",
+        "n",
+        "héroïne"
+       ]
+      }
+     },
+     {
+      "ar": "نَظَرَتِ الْأُمُّ إِلَى نَادِيَةَ وَقَالَتْ: «أَنْتِ مَاكِرَةٌ يَا صَغِيرَتِي!»",
+      "fr": "La mère regarda Nadia et dit : « Tu es rusée, ma petite ! »",
+      "g": {
+       "نظرت": [
+        "regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "الأم": [
+        "la mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "وقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "أنت": [
+        "toi",
+        "أَنْتِ",
+        "p",
+        "toi"
+       ],
+       "ماكرة": [
+        "rusée",
+        "مَاكِرٌ",
+        "a",
+        "rusé"
+       ],
+       "صغيرتي": [
+        "ma petite",
+        "صَغِيرَةٌ",
+        "n",
+        "petite"
+       ]
+      }
+     },
+     {
+      "ar": "أَكَلَ الْجَمِيعُ الْكُسْكُسَ وَالْحَلْوَى وَشَرِبُوا الشَّايَ.",
+      "fr": "Tout le monde mangea du couscous et des douceurs et but du thé.",
+      "g": {
+       "أكل": [
+        "mangea",
+        "أَكَلَ",
+        "v",
+        "manger"
+       ],
+       "الجميع": [
+        "tous",
+        "جَمِيعٌ",
+        "n",
+        "tous"
+       ],
+       "الكسكس": [
+        "le couscous",
+        "كُسْكُسٌ",
+        "n",
+        "couscous"
+       ],
+       "والحلوى": [
+        "et les douceurs",
+        "حَلْوَى",
+        "n",
+        "douceur, pâtisserie"
+       ],
+       "وشربوا": [
+        "et burent",
+        "شَرِبَ",
+        "v",
+        "boire"
+       ],
+       "الشاي": [
+        "le thé",
+        "شَايٌ",
+        "n",
+        "thé"
+       ]
+      }
+     },
+     {
+      "ar": "غَنَّى الْأَعْمَامُ وَصَفَّقَ الْأَطْفَالُ، وَرَقَصَتْ نَادِيَةُ مَعَ يَاسِينٍ.",
+      "fr": "Les oncles chantèrent, les enfants applaudirent, et Nadia dansa avec Yassine.",
+      "g": {
+       "غنى": [
+        "chantèrent",
+        "غَنَّى",
+        "v",
+        "chanter"
+       ],
+       "الأعمام": [
+        "les oncles",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "وصفق": [
+        "et applaudirent",
+        "صَفَّقَ",
+        "v",
+        "applaudir"
+       ],
+       "الأطفال": [
+        "les enfants",
+        "طِفْلٌ",
+        "n",
+        "enfant"
+       ],
+       "ورقصت": [
+        "et dansa",
+        "رَقَصَ",
+        "v",
+        "danser"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "ياسين": [
+        "Yassine (prénom)",
+        "يَاسِينُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "فِي آخِرِ اللَّيْلِ جَلَسَتْ نَادِيَةُ تَحْتَ شَجَرَةِ اللَّيْمُونِ.",
+      "fr": "Tard dans la nuit, Nadia s'assit sous le citronnier.",
+      "g": {
+       "آخر": [
+        "la fin de",
+        "آخِرٌ",
+        "n",
+        "fin"
+       ],
+       "الليل": [
+        "la nuit",
+        "لَيْلٌ",
+        "n",
+        "nuit"
+       ],
+       "جلست": [
+        "s'assit",
+        "جَلَسَ",
+        "v",
+        "s'asseoir"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "تحت": [
+        "sous",
+        "تَحْتَ",
+        "r",
+        "sous"
+       ],
+       "شجرة": [
+        "l'arbre de",
+        "شَجَرَةٌ",
+        "n",
+        "arbre"
+       ],
+       "الليمون": [
+        "le citron",
+        "لَيْمُونٌ",
+        "n",
+        "citron"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ لَهَا جَدُّهَا: «غَرَسْتُ هَذِهِ الشَّجَرَةَ يَوْمَ وُلِدْتِ.»",
+      "fr": "Son grand-père lui dit : « J'ai planté cet arbre le jour de ta naissance. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "جدها": [
+        "son grand-père",
+        "جَدٌّ",
+        "n",
+        "grand-père"
+       ],
+       "غرست": [
+        "j'ai planté",
+        "غَرَسَ",
+        "v",
+        "planter"
+       ],
+       "الشجرة": [
+        "l'arbre",
+        "شَجَرَةٌ",
+        "n",
+        "arbre"
+       ],
+       "يوم": [
+        "le jour de",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "ولدت": [
+        "tu es née",
+        "وُلِدَ",
+        "v",
+        "naître"
+       ]
+      }
+     },
+     {
+      "ar": "اِبْتَسَمَتْ نَادِيَةُ وَأَخَذَتْ وَرَقَةً لِتَكْتُبَ لِصَدِيقَتِهَا فِي لِيُونَ.",
+      "fr": "Nadia sourit et prit une feuille pour écrire à son amie à Lyon.",
+      "g": {
+       "ابتسمت": [
+        "sourit",
+        "اِبْتَسَمَ",
+        "v",
+        "sourire"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "وأخذت": [
+        "et prit",
+        "أَخَذَ",
+        "v",
+        "prendre"
+       ],
+       "ورقة": [
+        "une feuille",
+        "وَرَقَةٌ",
+        "n",
+        "feuille"
+       ],
+       "لتكتب": [
+        "pour écrire",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ],
+       "لصديقتها": [
+        "à son amie",
+        "صَدِيقَةٌ",
+        "n",
+        "amie"
+       ],
+       "ليون": [
+        "Lyon",
+        "لِيُونُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "كَتَبَتْ: «أَجْمَلُ صَيْفٍ فِي حَيَاتِي بَدَأَ بِرِسَالَةٍ!»",
+      "fr": "Elle écrivit : « Le plus bel été de ma vie a commencé par une lettre ! »",
+      "g": {
+       "كتبت": [
+        "as écrit",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ],
+       "أجمل": [
+        "le plus beau",
+        "جَمِيلٌ",
+        "a",
+        "beau"
+       ],
+       "صيف": [
+        "été",
+        "صَيْفٌ",
+        "n",
+        "été"
+       ],
+       "حياتي": [
+        "ma vie",
+        "حَيَاةٌ",
+        "n",
+        "vie"
+       ],
+       "بدأ": [
+        "a commencé",
+        "بَدَأَ",
+        "v",
+        "commencer"
+       ],
+       "برسالة": [
+        "par une lettre",
+        "رِسَالَةٌ",
+        "n",
+        "lettre"
+       ]
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}

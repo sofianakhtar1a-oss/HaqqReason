@@ -140,7 +140,7 @@ export function rangerValeur(c: string, v: unknown): boolean {
   }
   if (c.startsWith("x:")) {
     const ref = c.slice(2);
-    if (!/^[a-z]+\/[a-z0-9-]+\/[de]\d+$/.test(ref)) return false;
+    if (!/^[a-z-]+\/[a-z0-9-]+\/[de]\d+$/.test(ref)) return false;
     const venu: Erreur = { ref, ajoute: nombre(o.ajoute), vue: nombre(o.vue), reussites: nombre(o.reussites), ratees: nombre(o.ratees) };
     const ici = e.erreurs[ref];
     // La plus récente l'emporte : c'est le dernier état connu de cette erreur.
@@ -188,9 +188,11 @@ export function useSuivi() {
 export const serieLecon = (section: string, lecon: string) => `e:${section}/${lecon}`;
 export const serieExamen = (section: string, niveau: string) => `n:${section}/${niveau}`;
 export const SERIE_POSITIONNEMENT = "p:positionnement";
+/** Le test de niveau d'une langue (l'anglais garde sa clé d'origine). */
+export const seriePositionnement = (langue: string) => (langue === "en" ? SERIE_POSITIONNEMENT : `p:positionnement-${langue}`);
 /** La référence d'un exercice : leçon, et « d » (défi) ou « e » (entraînement) suivi de son rang. */
 export const refExercice = (section: string, lecon: string, source: "d" | "e", rang: number) => `${section}/${lecon}/${source}${rang}`;
 export function lireRef(ref: string): { section: string; lecon: string; source: "d" | "e"; rang: number } | null {
-  const m = /^([a-z]+)\/([a-z0-9-]+)\/([de])(\d+)$/.exec(ref);
+  const m = /^([a-z-]+)\/([a-z0-9-]+)\/([de])(\d+)$/.exec(ref);
   return m ? { section: m[1], lecon: m[2], source: m[3] as "d" | "e", rang: Number(m[4]) } : null;
 }

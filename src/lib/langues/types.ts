@@ -14,6 +14,8 @@ export type Entree = {
   api: string;
   exEn: string;
   exFr: string;
+  /** Arabe : pluriel d'un nom, présent et nom d'action d'un verbe, féminin et pluriel d'un adjectif. */
+  formes?: string;
 };
 
 export type Theme = { id: string; nom: string; description: string; icone: string; entrees: Entree[] };

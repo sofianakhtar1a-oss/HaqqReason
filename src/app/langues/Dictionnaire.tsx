@@ -13,6 +13,9 @@ import { ajouterMot, charger, modifierMot, supprimerMot, useDonnees } from "./do
 import type { Lancement } from "./Seance";
 import { useTextes } from "@/lib/modules/textes-client";
 import { Pastille } from "./Vocabulaire";
+import { formeArabe } from "@/lib/langues/arabe/ecriture";
+import { contientArabe } from "@/lib/langues/langue";
+import { useCible, useLangue } from "./contexte";
 
 /*
  * Le dictionnaire personnel : les mots rangés depuis les vidéos, les PDF et les thèmes,
@@ -38,10 +41,16 @@ const MAITRISES: { id: FiltreMaitrise; nom: string }[] = [
   { id: "appris", nom: "Appris" },
   { id: "maitrise", nom: "Maîtrisés" },
 ];
+/** La clé d'une recherche : l'arabe sans harakat (on le cherche avec ou sans voyelles), le reste comme avant. */
+const cleRecherche = (s: string) => (contientArabe(s) ? formeArabe(s) : normaliser(s));
+
 const NATURES = ["", "nom", "verbe", "adjectif", "adverbe", "expression", "préposition", "pronom", "conjonction", "déterminant"];
 
 export function Dictionnaire({ lancer }: { lancer: (l: Lancement) => void }) {
   const { mots, cartes, pret } = useDonnees();
+  const langue = useLangue();
+  // (« cible » nomme déjà, plus bas, les mots à réviser : les attributs de langue s'appellent « attrs ».)
+  const attrs = useCible();
   const [recherche, setRecherche] = useState("");
   const [origine, setOrigine] = useState<FiltreOrigine>("tous");
   const [etat, setEtat] = useState<FiltreMaitrise>("tous");
@@ -54,13 +63,13 @@ export function Dictionnaire({ lancer }: { lancer: (l: Lancement) => void }) {
   const [maintenant] = useState(() => Date.now());
 
   const filtres = useMemo(() => {
-    const q = normaliser(recherche);
+    const q = cleRecherche(recherche);
     return mots.filter((m) => {
       if (origine !== "tous" && m.origine.type !== origine) return false;
       const c = cartes.get(m.id);
       if (etat === "dus" && !estDue(c, maintenant)) return false;
       if (etat !== "tous" && etat !== "dus" && maitrise(c) !== etat) return false;
-      return !q || normaliser(m.en).includes(q) || normaliser(m.fr).includes(q) || normaliser(m.phrase ?? "").includes(q);
+      return !q || cleRecherche(m.en).includes(q) || cleRecherche(m.fr).includes(q) || cleRecherche(m.phrase ?? "").includes(q);
     });
   }, [mots, recherche, origine, etat, cartes, maintenant]);
 
@@ -122,7 +131,7 @@ export function Dictionnaire({ lancer }: { lancer: (l: Lancement) => void }) {
                 </button>
                 <button type="button" role="menuitem" disabled={!mots.length} onClick={() => (telecharger(`dictionnaire-anki-${date}.txt`, versAnki(cible)), setMenu(false))}>
                   <strong>Anki</strong>
-                  <small>Recto anglais, verso français</small>
+                  <small>Recto {langue.nom.toLowerCase()}, verso français</small>
                 </button>
                 <hr />
                 <button type="button" role="menuitem" onClick={() => void exporterTout().then((s) => (telecharger(`truchement-sauvegarde-${date}.json`, JSON.stringify(s), "application/json"), setMenu(false)))}>
@@ -158,7 +167,7 @@ export function Dictionnaire({ lancer }: { lancer: (l: Lancement) => void }) {
           <div className="lg-dico-barre">
             <label className="lg-recherche">
               <Search className="size-4" aria-hidden="true" />
-              <input type="search" value={recherche} onChange={(e) => setRecherche(e.target.value)} placeholder="Chercher en anglais ou en français" aria-label="Chercher un mot" />
+              <input type="search" value={recherche} onChange={(e) => setRecherche(e.target.value)} placeholder={`Chercher en ${langue.nom.toLowerCase()} ou en français`} aria-label="Chercher un mot" />
             </label>
             <select className="lg-select" value={origine} onChange={(e) => setOrigine(e.target.value as FiltreOrigine)} aria-label="Origine">
               {ORIGINES.map((o) => (
@@ -221,13 +230,13 @@ export function Dictionnaire({ lancer }: { lancer: (l: Lancement) => void }) {
               <input type="checkbox" className="lg-case" checked={choisis.has(m.id)} onChange={() => basculer(m.id)} aria-label={`Choisir « ${m.en} »`} />
               <Pastille m={maitrise(cartes.get(m.id))} />
               <div className="min-w-0 flex-1">
-                <p className="lg-ligne-en" lang="en" data-passage={m.passage || undefined}>
+                <p className="lg-ligne-en" {...attrs(m.en)} data-passage={m.passage || undefined}>
                   {m.en}
                   {m.nature && <span className="lg-ligne-api">{m.nature}</span>}
                 </p>
                 <p className="lg-ligne-fr">{m.fr || <span className="text-encre-douce">sans traduction</span>}</p>
                 {m.phrase && !m.passage && (
-                  <p className="lg-ligne-ex" lang="en">
+                  <p className="lg-ligne-ex" {...attrs(m.phrase)}>
                     {m.phrase}
                   </p>
                 )}
@@ -251,6 +260,9 @@ export function Dictionnaire({ lancer }: { lancer: (l: Lancement) => void }) {
 }
 
 function Formulaire({ mot, onFermer }: { mot: MotPerso | null; onFermer: () => void }) {
+  const langue = useLangue();
+  const arabe = langue.code === "ar";
+  const ecrit = arabe ? { lang: "ar", dir: "auto" as const } : { lang: "en" };
   const [v, setV] = useState({ en: mot?.en ?? "", fr: mot?.fr ?? "", nature: mot?.nature ?? "", phrase: mot?.phrase ?? "", phraseFr: mot?.phraseFr ?? "" });
   const champ = (k: keyof typeof v) => ({ value: v[k], onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => setV((x) => ({ ...x, [k]: e.target.value })) });
   return (
@@ -267,8 +279,8 @@ function Formulaire({ mot, onFermer }: { mot: MotPerso | null; onFermer: () => v
       <p className="font-display text-lg font-bold">{mot ? "Modifier le mot" : "Ajouter un mot"}</p>
       <div className="lg-formulaire-grille">
         <label>
-          <span>Anglais</span>
-          <input lang="en" required autoFocus {...champ("en")} autoCapitalize="off" />
+          <span>{langue.nom}</span>
+          <input {...ecrit} required autoFocus {...champ("en")} autoCapitalize="off" />
         </label>
         <label>
           <span>Français</span>
@@ -285,8 +297,8 @@ function Formulaire({ mot, onFermer }: { mot: MotPerso | null; onFermer: () => v
           </select>
         </label>
         <label className="lg-formulaire-large">
-          <span>Phrase d&apos;exemple (anglais)</span>
-          <input lang="en" {...champ("phrase")} />
+          <span>Phrase d&apos;exemple ({langue.nom.toLowerCase()})</span>
+          <input {...ecrit} {...champ("phrase")} />
         </label>
         <label className="lg-formulaire-large">
           <span>Sa traduction</span>

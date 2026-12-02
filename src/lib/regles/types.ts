@@ -107,7 +107,8 @@ export type Cours = {
 export type Ajout = { apres: string; lecon: Lecon };
 
 export type Section = {
-  id: "conjugaison" | "grammaire";
+  /** Les sections de l'anglais, puis celles de l'arabe (préfixe « ar- »). */
+  id: "conjugaison" | "grammaire" | "ar-conjugaison" | "ar-grammaire";
   nom: string;
   univers: string;
   accroche: string;

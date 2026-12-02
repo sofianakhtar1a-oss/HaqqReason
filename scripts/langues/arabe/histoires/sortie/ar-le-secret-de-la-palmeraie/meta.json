@@ -1,0 +1,19 @@
+{
+  "id": "ar-le-secret-de-la-palmeraie",
+  "titre": "سِرُّ بُسْتَانِ النَّخِيلِ",
+  "titreFr": "Le secret de la palmeraie",
+  "auteur": "HaqqReason",
+  "niveau": "B1",
+  "genre": "Aventure",
+  "resume": "Dans une oasis du sud, les palmiers de la famille de Hind jaunissent un à un, car l'eau se fait rare. Avec un vieux jardinier et un cahier oublié par son grand-père, la jeune fille part à la recherche d'un secret enfoui sous la terre. Saura-t-elle convaincre tout le village de l'aider à sauver la palmeraie ?",
+  "questions": [
+    { "q": "Que remarque Hind sur les palmiers de sa famille cet été-là ?", "o": ["Leurs feuilles jaunissent et de petites dattes tombent", "Ils sont couverts de dattes dorées", "Ils ont été coupés pendant la nuit"], "i": "Relis le premier chapitre.", "e": "Les feuilles des palmiers deviennent jaunes et sèches, et quelques petites dattes tombent avant d'avoir mûri." },
+    { "q": "Pourquoi la famille ne peut-elle pas simplement creuser un nouveau puits ?", "o": ["Cela coûte beaucoup trop cher", "Le grand-père l'a interdit", "Il n'y a plus de terrain disponible"], "i": "Écoute ce que dit la mère de Hind.", "e": "La mère explique que creuser un nouveau puits coûte beaucoup d'argent et que la famille n'a pas cette somme." },
+    { "q": "Qui est oncle Khamis ?", "o": ["Le plus ancien jardinier du village", "Le cheikh du village", "Un voisin venu de la ville"], "i": "Relis le début du chapitre 3.", "e": "Oncle Khamis est le plus ancien jardinier du village et il a longtemps travaillé avec le grand-père de Hind." },
+    { "q": "Qu'est-ce que le falaj, selon oncle Khamis ?", "o": ["Un long canal qui court sous la terre et amène l'eau de la montagne", "Une grande pompe électrique", "Un puits très profond au centre de l'oasis"], "i": "Il l'explique au chapitre 4.", "e": "Le falaj est un long canal souterrain où l'eau coule seule, sans pompe, de la montagne jusqu'au village." },
+    { "q": "Que trouve Hind dans la chambre de son grand-père ?", "o": ["Un cahier qui contient la carte de l'ancien falaj", "Une clé qui ouvre un coffre", "Une pompe cassée"], "i": "Pense au coffre en bois sous le lit.", "e": "Hind trouve un vieux cahier dans lequel son grand-père a dessiné la montagne, le village et la ligne du falaj." },
+    { "q": "Qu'est-ce que le « puits-mère » ?", "o": ["Le premier point du falaj, au pied de la montagne, là où l'eau entre dans le canal", "Le puits de la maison de Hind", "Le nom du village"], "i": "Oncle Khamis lit le premier cercle de la carte.", "e": "Le puits-mère est le premier cercle de la carte : il se trouve au pied de la montagne, là où l'eau entre dans le canal." },
+    { "q": "Que font les habitants quand Hind leur parle de la carte ?", "o": ["Ils décident de travailler ensemble dès le vendredi", "Ils refusent de l'aider", "Ils attendent l'avis d'un ingénieur"], "i": "Souviens-toi de la réunion sur la place de la mosquée.", "e": "Les habitants se réunissent et décident de commencer les travaux le vendredi matin, avec des volontaires et des repas pour tous." },
+    { "q": "Comment les villageois surmontent-ils le mur de roche qui bouche le canal ?", "o": ["Grâce à une note du grand-père qui conseille de creuser vers la droite", "En faisant exploser la roche", "En abandonnant le travail et en rentrant"], "i": "Hind relit le cahier avec attention.", "e": "Dans un coin du cahier, le grand-père avait écrit de creuser vers la droite, où se trouve une branche latérale du falaj." }
+  ]
+}

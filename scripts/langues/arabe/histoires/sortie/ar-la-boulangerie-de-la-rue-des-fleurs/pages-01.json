@@ -1,0 +1,1253 @@
+{
+ "debut": 1,
+ "lexique": {
+  "مدينة": [
+   "la ville de",
+   "مَدِينَةٌ",
+   "n",
+   "ville"
+  ],
+  "مارسيليا": [
+   "Marseille",
+   "مَارْسِيلِيَا",
+   "np"
+  ],
+  "شارع": [
+   "une rue",
+   "شَارِعٌ",
+   "n",
+   "rue"
+  ],
+  "صغير": [
+   "petite",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "اسمه": [
+   "son nom est",
+   "اسْمٌ",
+   "n",
+   "nom"
+  ],
+  "الزهور": [
+   "des fleurs",
+   "زَهْرَةٌ",
+   "n",
+   "fleur"
+  ],
+  "وفي": [
+   "et dans",
+   "فِي",
+   "r",
+   "dans"
+  ],
+  "الشارع": [
+   "la rue",
+   "شَارِعٌ",
+   "n",
+   "rue"
+  ],
+  "مخبز": [
+   "une boulangerie",
+   "مَخْبَزٌ",
+   "n",
+   "boulangerie"
+  ],
+  "قديم": [
+   "ancienne",
+   "قَدِيمٌ",
+   "a",
+   "ancien"
+  ],
+  "تملكه": [
+   "possède",
+   "مَلَكَ",
+   "v",
+   "posséder"
+  ],
+  "عائلة": [
+   "la famille de",
+   "عَائِلَةٌ",
+   "n",
+   "famille"
+  ],
+  "يوسف": [
+   "Youssef (prénom)",
+   "يُوسُفُ",
+   "np"
+  ],
+  "أربعين": [
+   "quarante",
+   "أَرْبَعُونَ",
+   "n",
+   "quarante"
+  ],
+  "سنة": [
+   "ans",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "وهو": [
+   "alors qu'il était",
+   "هُوَ",
+   "p",
+   "il"
+  ],
+  "الرابعة": [
+   "quatrième (quatorze)",
+   "رَابِعٌ",
+   "a",
+   "quatrième"
+  ],
+  "عشرة": [
+   "dix (quatorze)",
+   "عَشَرَةٌ",
+   "n",
+   "dix"
+  ],
+  "عمره": [
+   "son âge",
+   "عُمْرٌ",
+   "n",
+   "âge, vie"
+  ],
+  "يحب": [
+   "aimait",
+   "أَحَبَّ",
+   "v",
+   "aimer"
+  ],
+  "رائحة": [
+   "l'odeur du",
+   "رَائِحَةٌ",
+   "n",
+   "odeur"
+  ],
+  "الخبز": [
+   "pain",
+   "خُبْزٌ",
+   "n",
+   "pain"
+  ],
+  "الساخن": [
+   "chaud",
+   "سَاخِنٌ",
+   "a",
+   "chaud"
+  ],
+  "تملأ": [
+   "remplissait",
+   "مَلَأَ",
+   "v",
+   "remplir"
+  ],
+  "صباح": [
+   "matin",
+   "صَبَاحٌ",
+   "n",
+   "matin"
+  ],
+  "المخبز": [
+   "la boulangerie",
+   "مَخْبَزٌ",
+   "n",
+   "boulangerie"
+  ],
+  "يعد": [
+   "être encore",
+   "عَادَ",
+   "v",
+   "revenir"
+  ],
+  "مزدحما": [
+   "bondé",
+   "مُزْدَحِمٌ",
+   "a",
+   "bondé"
+  ],
+  "كما": [
+   "comme",
+   "كَمَا",
+   "c",
+   "comme"
+  ],
+  "فقد": [
+   "car",
+   "قَدْ",
+   "x"
+  ],
+  "فتح": [
+   "avait été ouvert",
+   "فَتَحَ",
+   "v",
+   "ouvrir"
+  ],
+  "متجر": [
+   "un magasin",
+   "مَتْجَرٌ",
+   "n",
+   "magasin"
+  ],
+  "كبير": [
+   "grand",
+   "كَبِيرٌ",
+   "a",
+   "grand"
+  ],
+  "بداية": [
+   "le début de",
+   "بِدَايَةٌ",
+   "n",
+   "début"
+  ],
+  "وصار": [
+   "et se mirent à",
+   "صَارَ",
+   "v",
+   "devenir"
+  ],
+  "كثير": [
+   "beaucoup",
+   "كَثِيرٌ",
+   "n",
+   "beaucoup"
+  ],
+  "الناس": [
+   "les gens",
+   "نَاسٌ",
+   "n",
+   "gens"
+  ],
+  "يشترون": [
+   "achetaient",
+   "اشْتَرَى",
+   "v",
+   "acheter"
+  ],
+  "يوم": [
+   "d'un jour",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "جلس": [
+   "resta assis",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "والد": [
+   "le père de",
+   "وَالِدٌ",
+   "n",
+   "père"
+  ],
+  "رسالة": [
+   "une lettre",
+   "رِسَالَةٌ",
+   "n",
+   "lettre"
+  ],
+  "صاحب": [
+   "le propriétaire de",
+   "صَاحِبٌ",
+   "n",
+   "propriétaire, ami"
+  ],
+  "البناية": [
+   "l'immeuble",
+   "بِنَايَةٌ",
+   "n",
+   "immeuble"
+  ],
+  "يضع": [
+   "posant",
+   "وَضَعَ",
+   "v",
+   "poser"
+  ],
+  "رأسه": [
+   "sa tête",
+   "رَأْسٌ",
+   "n",
+   "tête"
+  ],
+  "يديه": [
+   "ses mains",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "قال": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "بصوت": [
+   "d'une voix",
+   "صَوْتٌ",
+   "n",
+   "voix"
+  ],
+  "منخفض": [
+   "basse",
+   "مُنْخَفِضٌ",
+   "a",
+   "bas"
+  ],
+  "نبيع": [
+   "vendons",
+   "بَاعَ",
+   "v",
+   "vendre"
+  ],
+  "يكفي": [
+   "suffisamment",
+   "كَفَى",
+   "v",
+   "suffire"
+  ],
+  "لدفع": [
+   "pour payer",
+   "دَفْعٌ",
+   "n",
+   "paiement"
+  ],
+  "الإيجار": [
+   "le loyer",
+   "إِيجَارٌ",
+   "n",
+   "loyer"
+  ],
+  "سنغلق": [
+   "nous fermerons",
+   "أَغْلَقَ",
+   "v",
+   "fermer"
+  ],
+  "شهر": [
+   "un mois",
+   "شَهْرٌ",
+   "n",
+   "mois"
+  ],
+  "وسكت": [
+   "et se tut",
+   "سَكَتَ",
+   "v",
+   "se taire"
+  ],
+  "الجميع": [
+   "tout le monde",
+   "جَمِيعٌ",
+   "n",
+   "tous"
+  ],
+  "ولم": [
+   "et ne… pas",
+   "لَمْ",
+   "x"
+  ],
+  "يسمع": [
+   "entendit",
+   "سَمِعَ",
+   "v",
+   "entendre"
+  ],
+  "صوت": [
+   "le bruit de",
+   "صَوْتٌ",
+   "n",
+   "bruit"
+  ],
+  "الساعة": [
+   "l'horloge",
+   "سَاعَةٌ",
+   "n",
+   "horloge, heure"
+  ],
+  "الجدار": [
+   "le mur",
+   "جِدَارٌ",
+   "n",
+   "mur"
+  ],
+  "أسبوع": [
+   "une semaine",
+   "أُسْبُوعٌ",
+   "n",
+   "semaine"
+  ],
+  "بدأ": [
+   "commença",
+   "بَدَأَ",
+   "v",
+   "commencer"
+  ],
+  "رمضان": [
+   "Ramadan",
+   "رَمَضَانُ",
+   "np"
+  ],
+  "وجلست": [
+   "et s'assit",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "العائلة": [
+   "la famille",
+   "عَائِلَةٌ",
+   "n",
+   "famille"
+  ],
+  "مائدة": [
+   "la table de",
+   "مَائِدَةٌ",
+   "n",
+   "table"
+  ],
+  "الإفطار": [
+   "l'iftar",
+   "إِفْطَارٌ",
+   "n",
+   "rupture du jeûne"
+  ],
+  "أكلوا": [
+   "mangèrent",
+   "أَكَلَ",
+   "v",
+   "manger"
+  ],
+  "التمر": [
+   "des dattes",
+   "تَمْرٌ",
+   "n",
+   "dattes"
+  ],
+  "وشربوا": [
+   "et burent",
+   "شَرِبَ",
+   "v",
+   "boire"
+  ],
+  "الحليب": [
+   "du lait",
+   "حَلِيبٌ",
+   "n",
+   "lait"
+  ],
+  "المائدة": [
+   "la table",
+   "مَائِدَةٌ",
+   "n",
+   "table"
+  ],
+  "هادئة": [
+   "silencieuse",
+   "هَادِئٌ",
+   "a",
+   "calme"
+  ],
+  "أكثر": [
+   "plus",
+   "أَكْثَرُ",
+   "d",
+   "plus"
+  ],
+  "العادة": [
+   "d'habitude",
+   "عَادَةٌ",
+   "n",
+   "habitude"
+  ],
+  "قالت": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "يمينة": [
+   "Yamina (prénom)",
+   "يَمِينَةُ",
+   "np"
+  ],
+  "الصمت": [
+   "le silence",
+   "صَمْتٌ",
+   "n",
+   "silence"
+  ],
+  "البركة": [
+   "la bénédiction",
+   "بَرَكَةٌ",
+   "n",
+   "bénédiction"
+  ],
+  "أجاب": [
+   "répondit",
+   "أَجَابَ",
+   "v",
+   "répondre"
+  ],
+  "الأب": [
+   "le père",
+   "أَبٌ",
+   "n",
+   "père"
+  ],
+  "سيغلق": [
+   "va être fermée",
+   "أَغْلَقَ",
+   "v",
+   "fermer"
+  ],
+  "أمي": [
+   "maman",
+   "أُمٌّ",
+   "n",
+   "mère"
+  ],
+  "ولا": [
+   "et ne… pas",
+   "لَا",
+   "x"
+  ],
+  "أعرف": [
+   "je sais",
+   "عَرَفَ",
+   "v",
+   "savoir"
+  ],
+  "نفعل": [
+   "nous ferons",
+   "فَعَلَ",
+   "v",
+   "faire"
+  ],
+  "وضعت": [
+   "posa",
+   "وَضَعَ",
+   "v",
+   "poser"
+  ],
+  "الجدة": [
+   "la grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "كوبها": [
+   "son verre",
+   "كُوبٌ",
+   "n",
+   "verre"
+  ],
+  "ونظرت": [
+   "et regarda",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "حفيدها": [
+   "son petit-fils",
+   "حَفِيدٌ",
+   "n",
+   "petit-fils"
+  ],
+  "فتحنا": [
+   "nous avons ouvert",
+   "فَتَحَ",
+   "v",
+   "ouvrir"
+  ],
+  "نكن": [
+   "étions",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "نملك": [
+   "possédions",
+   "مَلَكَ",
+   "v",
+   "posséder"
+  ],
+  "خبزا": [
+   "du pain",
+   "خُبْزٌ",
+   "n",
+   "pain"
+  ],
+  "جيدا": [
+   "bon",
+   "جَيِّدٌ",
+   "a",
+   "bon"
+  ],
+  "وقلبا": [
+   "et un cœur",
+   "قَلْبٌ",
+   "n",
+   "cœur"
+  ],
+  "صبورا": [
+   "patient",
+   "صَبُورٌ",
+   "a",
+   "patient"
+  ],
+  "وعندي": [
+   "et j'ai",
+   "عِنْدَ",
+   "r",
+   "chez"
+  ],
+  "وصفة": [
+   "une recette",
+   "وَصْفَةٌ",
+   "n",
+   "recette"
+  ],
+  "قديمة": [
+   "vieux",
+   "قَدِيمٌ",
+   "a",
+   "ancien"
+  ],
+  "أخبزها": [
+   "je l'ai faite",
+   "خَبَزَ",
+   "v",
+   "cuire, faire du pain"
+  ],
+  "سنوات": [
+   "années",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "طويلة": [
+   "longues",
+   "طَوِيلٌ",
+   "a",
+   "long"
+  ],
+  "أهل": [
+   "les gens de",
+   "أَهْلٌ",
+   "n",
+   "gens, famille"
+  ],
+  "قريتي": [
+   "mon village",
+   "قَرْيَةٌ",
+   "n",
+   "village"
+  ],
+  "الجزائر": [
+   "l'Algérie",
+   "الْجَزَائِرُ",
+   "np"
+  ],
+  "ينتظرون": [
+   "attendaient",
+   "انْتَظَرَ",
+   "v",
+   "attendre"
+  ],
+  "ليلة": [
+   "nuit",
+   "لَيْلَةٌ",
+   "n",
+   "nuit"
+  ],
+  "ليالي": [
+   "nuits de",
+   "لَيْلَةٌ",
+   "n",
+   "nuit"
+  ],
+  "ضحك": [
+   "rit",
+   "ضَحِكَ",
+   "v",
+   "rire"
+  ],
+  "بحزن": [
+   "tristement",
+   "حُزْنٌ",
+   "n",
+   "tristesse"
+  ],
+  "وقال": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "الزمن": [
+   "le temps",
+   "زَمَنٌ",
+   "n",
+   "temps, époque"
+  ],
+  "تغير": [
+   "a changé",
+   "تَغَيَّرَ",
+   "v",
+   "changer"
+  ],
+  "والناس": [
+   "et les gens",
+   "نَاسٌ",
+   "n",
+   "gens"
+  ],
+  "يريدون": [
+   "veulent",
+   "أَرَادَ",
+   "v",
+   "vouloir"
+  ],
+  "الرخيص": [
+   "bon marché",
+   "رَخِيصٌ",
+   "a",
+   "bon marché"
+  ],
+  "يفكر": [
+   "pensait",
+   "فَكَّرَ",
+   "v",
+   "penser"
+  ],
+  "كلام": [
+   "les paroles de",
+   "كَلَامٌ",
+   "n",
+   "paroles"
+  ],
+  "جدته": [
+   "sa grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "طوال": [
+   "durant",
+   "طَوَالَ",
+   "r",
+   "tout au long de"
+  ],
+  "الليل": [
+   "la nuit",
+   "لَيْلٌ",
+   "n",
+   "nuit"
+  ],
+  "اليوم": [
+   "jour",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "التالي": [
+   "suivant",
+   "تَالٍ",
+   "a",
+   "suivant"
+  ],
+  "ذهب": [
+   "alla",
+   "ذَهَبَ",
+   "v",
+   "aller"
+  ],
+  "جدتي": [
+   "mamie",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "أريد": [
+   "je veux",
+   "أَرَادَ",
+   "v",
+   "vouloir"
+  ],
+  "أرى": [
+   "voir",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "وصفتك": [
+   "ta recette",
+   "وَصْفَةٌ",
+   "n",
+   "recette"
+  ],
+  "القديمة": [
+   "ancienne",
+   "قَدِيمٌ",
+   "a",
+   "ancien"
+  ],
+  "ابتسمت": [
+   "sourit",
+   "ابْتَسَمَ",
+   "v",
+   "sourire"
+  ],
+  "وفتحت": [
+   "et ouvrit",
+   "فَتَحَ",
+   "v",
+   "ouvrir"
+  ],
+  "خزانتها": [
+   "son armoire",
+   "خِزَانَةٌ",
+   "n",
+   "armoire"
+  ],
+  "الخشبية": [
+   "en bois",
+   "خَشَبِيٌّ",
+   "a",
+   "en bois"
+  ],
+  "وأخرجت": [
+   "et sortit",
+   "أَخْرَجَ",
+   "v",
+   "sortir"
+  ],
+  "دفترا": [
+   "un cahier",
+   "دَفْتَرٌ",
+   "n",
+   "cahier"
+  ],
+  "صغيرا": [
+   "petit",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "مليئا": [
+   "plein",
+   "مَلِيءٌ",
+   "a",
+   "plein"
+  ],
+  "بالبقع": [
+   "de taches",
+   "بُقْعَةٌ",
+   "n",
+   "tache"
+  ],
+  "الدفتر": [
+   "le cahier",
+   "دَفْتَرٌ",
+   "n",
+   "cahier"
+  ],
+  "مكتوبا": [
+   "écrit",
+   "مَكْتُوبٌ",
+   "a",
+   "écrit"
+  ],
+  "بالعربية": [
+   "en arabe",
+   "عَرَبِيَّةٌ",
+   "n",
+   "arabe"
+  ],
+  "وبالفرنسية": [
+   "et en français",
+   "فَرَنْسِيَّةٌ",
+   "n",
+   "français"
+  ],
+  "معا": [
+   "à la fois",
+   "مَعًا",
+   "d",
+   "ensemble"
+  ],
+  "صفحة": [
+   "page",
+   "صَفْحَةٌ",
+   "n",
+   "page"
+  ],
+  "رسم": [
+   "un dessin",
+   "رَسْمٌ",
+   "n",
+   "dessin"
+  ],
+  "لرغيف": [
+   "d'un pain",
+   "رَغِيفٌ",
+   "n",
+   "pain (miche)"
+  ],
+  "قرأ": [
+   "lut",
+   "قَرَأَ",
+   "v",
+   "lire"
+  ],
+  "سميد": [
+   "de la semoule",
+   "سَمِيدٌ",
+   "n",
+   "semoule"
+  ],
+  "ناعم": [
+   "fine",
+   "نَاعِمٌ",
+   "a",
+   "fin"
+  ],
+  "وماء": [
+   "et eau de",
+   "مَاءٌ",
+   "n",
+   "eau"
+  ],
+  "الزهر": [
+   "fleur d'oranger",
+   "زَهْرٌ",
+   "n",
+   "fleur"
+  ],
+  "وقليل": [
+   "et un peu",
+   "قَلِيلٌ",
+   "n",
+   "peu"
+  ],
+  "اليانسون": [
+   "d'anis",
+   "يَانْسُونٌ",
+   "n",
+   "anis"
+  ],
+  "والخميرة": [
+   "et le levain",
+   "خَمِيرَةٌ",
+   "n",
+   "levain"
+  ],
+  "سأل": [
+   "demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "بدهشة": [
+   "avec surprise",
+   "دَهْشَةٌ",
+   "n",
+   "surprise"
+  ],
+  "خميرة": [
+   "levain",
+   "خَمِيرَةٌ",
+   "n",
+   "levain"
+  ],
+  "أجابت": [
+   "répondit",
+   "أَجَابَ",
+   "v",
+   "répondre"
+  ],
+  "أخذتها": [
+   "je l'ai reçue",
+   "أَخَذَ",
+   "v",
+   "prendre, recevoir"
+  ],
+  "وأخذتها": [
+   "et l'avait reçue",
+   "أَخَذَ",
+   "v",
+   "prendre, recevoir"
+  ],
+  "أمها": [
+   "sa mère",
+   "أُمٌّ",
+   "n",
+   "mère"
+  ],
+  "تزال": [
+   "cesse",
+   "زَالَ",
+   "v",
+   "cesser"
+  ],
+  "حية": [
+   "vivante",
+   "حَيٌّ",
+   "a",
+   "vivant"
+  ],
+  "الإناء": [
+   "le pot",
+   "إِنَاءٌ",
+   "n",
+   "récipient, pot"
+  ],
+  "الأزرق": [
+   "bleu",
+   "أَزْرَقُ",
+   "a",
+   "bleu"
+  ],
+  "الثلاجة": [
+   "le réfrigérateur",
+   "ثَلَّاجَةٌ",
+   "n",
+   "réfrigérateur"
+  ],
+  "وقالت": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "وهي": [
+   "alors qu'elle",
+   "هِيَ",
+   "p",
+   "elle"
+  ],
+  "تضع": [
+   "posant",
+   "وَضَعَ",
+   "v",
+   "poser"
+  ],
+  "يدها": [
+   "sa main",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "كتفه": [
+   "son épaule",
+   "كَتِفٌ",
+   "n",
+   "épaule"
+  ],
+  "السر": [
+   "le secret",
+   "سِرٌّ",
+   "n",
+   "secret"
+  ],
+  "الصبر": [
+   "la patience",
+   "صَبْرٌ",
+   "n",
+   "patience"
+  ],
+  "الأيدي": [
+   "les mains",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "تعمل": [
+   "travaillent",
+   "عَمِلَ",
+   "v",
+   "travailler"
+  ]
+ },
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الْأَوَّلُ: شَارِعُ الزُّهُورِ",
+   "titreFr": "Chapitre 1 : La rue des Fleurs",
+   "p": [
+    [
+     {
+      "ar": "فِي مَدِينَةِ مَارْسِيلِيَا شَارِعٌ صَغِيرٌ اسْمُهُ «شَارِعُ الزُّهُورِ».",
+      "fr": "À Marseille, il y a une petite rue qui s'appelle « la rue des Fleurs »."
+     },
+     {
+      "ar": "وَفِي هَذَا الشَّارِعِ مَخْبَزٌ قَدِيمٌ تَمْلِكُهُ عَائِلَةُ يُوسُفَ مُنْذُ أَرْبَعِينَ سَنَةً.",
+      "fr": "Dans cette rue se trouve une vieille boulangerie que la famille de Youssef possède depuis quarante ans."
+     },
+     {
+      "ar": "كَانَ يُوسُفُ، وَهُوَ فِي الرَّابِعَةَ عَشْرَةَ مِنْ عُمْرِهِ، يُحِبُّ رَائِحَةَ الْخُبْزِ السَّاخِنِ الَّتِي تَمْلَأُ الشَّارِعَ كُلَّ صَبَاحٍ.",
+      "fr": "Youssef, qui avait quatorze ans, aimait l'odeur du pain chaud qui remplissait la rue chaque matin."
+     }
+    ],
+    [
+     {
+      "ar": "لَكِنَّ الْمَخْبَزَ لَمْ يَعُدْ مُزْدَحِمًا كَمَا كَانَ.",
+      "fr": "Mais la boulangerie n'était plus aussi pleine qu'avant."
+     },
+     {
+      "ar": "فَقَدْ فُتِحَ مَتْجَرٌ كَبِيرٌ فِي بِدَايَةِ الشَّارِعِ، وَصَارَ كَثِيرٌ مِنَ النَّاسِ يَشْتَرُونَ الْخُبْزَ مِنْهُ.",
+      "fr": "En effet, un grand magasin avait ouvert au début de la rue, et beaucoup de gens y achetaient désormais leur pain."
+     },
+     {
+      "ar": "وَفِي صَبَاحِ يَوْمٍ، جَلَسَ وَالِدُ يُوسُفَ أَمَامَ رِسَالَةٍ مِنْ صَاحِبِ الْبِنَايَةِ وَهُوَ يَضَعُ رَأْسَهُ بَيْنَ يَدَيْهِ.",
+      "fr": "Un matin, le père de Youssef resta assis devant une lettre du propriétaire de l'immeuble, la tête entre les mains."
+     },
+     {
+      "ar": "قَالَ بِصَوْتٍ مُنْخَفِضٍ: «لَا نَبِيعُ مَا يَكْفِي لِدَفْعِ الْإِيجَارِ.»",
+      "fr": "Il dit à voix basse : « Nous ne vendons pas assez pour payer le loyer. »"
+     },
+     {
+      "ar": "«سَنُغْلِقُ الْمَخْبَزَ بَعْدَ شَهْرٍ.»",
+      "fr": "« Nous fermerons la boulangerie dans un mois. »"
+     },
+     {
+      "ar": "وَسَكَتَ الْجَمِيعُ، وَلَمْ يَسْمَعْ يُوسُفُ إِلَّا صَوْتَ السَّاعَةِ عَلَى الْجِدَارِ.",
+      "fr": "Tout le monde se tut, et Youssef n'entendit plus que le bruit de l'horloge sur le mur."
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّانِي: لَيَالِي رَمَضَانَ",
+   "titreFr": "Chapitre 2 : Les nuits du Ramadan",
+   "p": [
+    [
+     {
+      "ar": "بَعْدَ أُسْبُوعٍ بَدَأَ شَهْرُ رَمَضَانَ، وَجَلَسَتِ الْعَائِلَةُ حَوْلَ مَائِدَةِ الْإِفْطَارِ.",
+      "fr": "Une semaine plus tard, le mois de Ramadan commença, et la famille s'assit autour de la table de l'iftar.",
+      "g": {
+       "شهر": [
+        "le mois de",
+        "شَهْرٌ",
+        "n",
+        "mois"
+       ]
+      }
+     },
+     {
+      "ar": "أَكَلُوا التَّمْرَ وَشَرِبُوا الْحَلِيبَ، لَكِنَّ الْمَائِدَةَ كَانَتْ هَادِئَةً أَكْثَرَ مِنَ الْعَادَةِ.",
+      "fr": "Ils mangèrent des dattes et burent du lait, mais la table était plus silencieuse que d'habitude."
+     },
+     {
+      "ar": "قَالَتِ الْجَدَّةُ يَمِينَةُ: «لِمَاذَا هَذَا الصَّمْتُ؟ نَحْنُ فِي شَهْرِ الْبَرَكَةِ.»",
+      "fr": "Mamie Yamina dit : « Pourquoi ce silence ? Nous sommes dans le mois de la bénédiction. »",
+      "g": {
+       "شهر": [
+        "le mois de",
+        "شَهْرٌ",
+        "n",
+        "mois"
+       ],
+       "الجدة": [
+        "Mamie",
+        "جَدَّةٌ",
+        "n",
+        "grand-mère"
+       ]
+      }
+     },
+     {
+      "ar": "أَجَابَ الْأَبُ: «الْمَخْبَزُ سَيُغْلَقُ يَا أُمِّي، وَلَا أَعْرِفُ مَاذَا نَفْعَلُ.»",
+      "fr": "Le père répondit : « La boulangerie va fermer, maman, et je ne sais pas ce que nous allons faire. »"
+     }
+    ],
+    [
+     {
+      "ar": "وَضَعَتِ الْجَدَّةُ كُوبَهَا عَلَى الْمَائِدَةِ وَنَظَرَتْ إِلَى حَفِيدِهَا يُوسُفَ.",
+      "fr": "La grand-mère posa son verre sur la table et regarda son petit-fils Youssef."
+     },
+     {
+      "ar": "قَالَتْ: «عِنْدَمَا فَتَحْنَا هَذَا الْمَخْبَزَ لَمْ نَكُنْ نَمْلِكُ إِلَّا خُبْزًا جَيِّدًا وَقَلْبًا صَبُورًا.»",
+      "fr": "Elle dit : « Quand nous avons ouvert cette boulangerie, nous ne possédions qu'un bon pain et un cœur patient. »"
+     },
+     {
+      "ar": "«وَعِنْدِي وَصْفَةٌ قَدِيمَةٌ لَمْ أَخْبِزْهَا مُنْذُ سَنَوَاتٍ طَوِيلَةٍ.»",
+      "fr": "« J'ai une vieille recette que je n'ai pas préparée depuis de longues années. »"
+     },
+     {
+      "ar": "«كَانَ أَهْلُ قَرْيَتِي فِي الْجَزَائِرِ يَنْتَظِرُونَ هَذَا الْخُبْزَ كُلَّ لَيْلَةٍ مِنْ لَيَالِي رَمَضَانَ.»",
+      "fr": "« Dans mon village, en Algérie, on attendait ce pain chaque nuit du Ramadan. »"
+     },
+     {
+      "ar": "ضَحِكَ الْأَبُ بِحُزْنٍ وَقَالَ: «يَا أُمِّي، الزَّمَنُ تَغَيَّرَ، وَالنَّاسُ لَا يُرِيدُونَ إِلَّا الْخُبْزَ الرَّخِيصَ.»",
+      "fr": "Le père rit tristement et dit : « Maman, les temps ont changé, et les gens ne veulent que du pain bon marché. »"
+     },
+     {
+      "ar": "لَكِنَّ يُوسُفَ كَانَ يُفَكِّرُ فِي كَلَامِ جَدَّتِهِ طَوَالَ اللَّيْلِ.",
+      "fr": "Mais Youssef pensa aux paroles de sa grand-mère toute la nuit."
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّالِثُ: دَفْتَرُ الْوَصْفَاتِ",
+   "titreFr": "Chapitre 3 : Le cahier de recettes",
+   "p": [
+    [
+     {
+      "ar": "فِي الْيَوْمِ التَّالِي ذَهَبَ يُوسُفُ إِلَى جَدَّتِهِ وَقَالَ: «جَدَّتِي، أُرِيدُ أَنْ أَرَى وَصْفَتَكِ الْقَدِيمَةَ.»",
+      "fr": "Le lendemain, Youssef alla voir sa grand-mère et lui dit : « Mamie, je veux voir ta vieille recette. »"
+     },
+     {
+      "ar": "ابْتَسَمَتِ الْجَدَّةُ وَفَتَحَتْ خِزَانَتَهَا الْخَشَبِيَّةَ، وَأَخْرَجَتْ مِنْهَا دَفْتَرًا صَغِيرًا مَلِيئًا بِالْبُقَعِ.",
+      "fr": "La grand-mère sourit, ouvrit son armoire en bois et en sortit un petit cahier plein de taches."
+     },
+     {
+      "ar": "كَانَ الدَّفْتَرُ مَكْتُوبًا بِالْعَرَبِيَّةِ وَبِالْفَرَنْسِيَّةِ مَعًا، وَفِي كُلِّ صَفْحَةٍ رَسْمٌ صَغِيرٌ لِرَغِيفٍ.",
+      "fr": "Le cahier était écrit à la fois en arabe et en français, et sur chaque page il y avait un petit dessin de pain."
+     }
+    ],
+    [
+     {
+      "ar": "قَرَأَ يُوسُفُ: «سَمِيدٌ نَاعِمٌ، وَمَاءُ الزَّهْرِ، وَقَلِيلٌ مِنَ الْيَانْسُونِ، وَالْخَمِيرَةُ الْقَدِيمَةُ.»",
+      "fr": "Youssef lut : « Semoule fine, eau de fleur d'oranger, un peu d'anis et le vieux levain. »"
+     },
+     {
+      "ar": "سَأَلَ بِدَهْشَةٍ: «أَيُّ خَمِيرَةٍ قَدِيمَةٍ يَا جَدَّتِي؟»",
+      "fr": "Il demanda, surpris : « Quel vieux levain, mamie ? »"
+     },
+     {
+      "ar": "أَجَابَتِ الْجَدَّةُ: «هِيَ خَمِيرَةٌ أَخَذْتُهَا مِنْ أُمِّي، وَأَخَذَتْهَا أُمِّي مِنْ أُمِّهَا.»",
+      "fr": "La grand-mère répondit : « C'est un levain que j'ai reçu de ma mère, et ma mère l'avait reçu de la sienne. »",
+      "g": {
+       "أمي": [
+        "ma mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "هي": [
+        "c'est",
+        "هِيَ",
+        "p",
+        "elle"
+       ]
+      }
+     },
+     {
+      "ar": "«وَلَا تَزَالُ حَيَّةً فِي الْإِنَاءِ الْأَزْرَقِ الَّذِي فِي الثَّلَّاجَةِ.»",
+      "fr": "« Elle est encore vivante, dans le pot bleu qui se trouve dans le réfrigérateur. »"
+     },
+     {
+      "ar": "وَقَالَتْ وَهِيَ تَضَعُ يَدَهَا عَلَى كَتِفِهِ: «لَكِنَّ السِّرَّ لَيْسَ فِي الدَّفْتَرِ، بَلْ فِي الصَّبْرِ وَفِي الْأَيْدِي الَّتِي تَعْمَلُ مَعًا.»",
+      "fr": "Elle ajouta en posant la main sur son épaule : « Mais le secret n'est pas dans le cahier ; il est dans la patience et dans les mains qui travaillent ensemble. »"
+     }
+    ]
+   ]
+  }
+ ]
+}

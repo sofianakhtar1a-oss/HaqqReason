@@ -5,8 +5,10 @@ import { useState } from "react";
 import { utiliser } from "@/lib/client/premium";
 import { HISTOIRES } from "@/lib/langues/histoires/catalogue";
 import { exercicesDuNiveau, type ExerciceRange, melangerAvec } from "@/lib/regles/banque";
-import { NOMS_NIVEAUX, SECTIONS } from "@/lib/regles/index";
-import { enregistrerSerie, SERIE_POSITIONNEMENT, useSuivi } from "@/lib/regles/suivi";
+import { NOMS_NIVEAUX, sectionsDe } from "@/lib/regles/index";
+import { enregistrerSerie, seriePositionnement, useSuivi } from "@/lib/regles/suivi";
+import type { Section } from "@/lib/regles/types";
+import { useLangue } from "../contexte";
 import { NIVEAUX, type Niveau, typeExercice } from "@/lib/regles/types";
 import { BilanSerie, type Item, type Reponse, SerieVue } from "./Exercices";
 
@@ -22,8 +24,8 @@ const DEPART: Niveau = "A2";
 
 type Bloc = { niveau: Niveau; ranges: ExerciceRange[]; reponses?: Reponse[] };
 
-async function composerBloc(niveau: Niveau, dejaVues: Set<string>): Promise<ExerciceRange[]> {
-  const parSection = await Promise.all(SECTIONS.map((s) => exercicesDuNiveau(s.id, niveau)));
+async function composerBloc(niveau: Niveau, dejaVues: Set<string>, sections: Section[]): Promise<ExerciceRange[]> {
+  const parSection = await Promise.all(sections.map((s) => exercicesDuNiveau(s.id, niveau)));
   return parSection.flatMap((tous) => {
     const choix = tous.filter((x) => typeExercice(x.exercice) === "choix" && !dejaVues.has(x.ref));
     const preferes = choix.filter((x) => (x.exercice.d ?? 2) >= 2);
@@ -57,6 +59,9 @@ export function niveauSuivant(blocs: { niveau: Niveau; justes: number }[]): Nive
 
 export function Positionnement({ onRetour, onOuvrir, onHistoires }: { onRetour: () => void; onOuvrir: (chemin: string) => void; onHistoires: () => void }) {
   const { series } = useSuivi();
+  const { code } = useLangue();
+  const SECTIONS = sectionsDe(code);
+  const SERIE_POSITIONNEMENT = seriePositionnement(code);
   const precedent = series[SERIE_POSITIONNEMENT];
   const [blocs, setBlocs] = useState<Bloc[]>([]);
   const [charge, setCharge] = useState(false);
@@ -65,7 +70,7 @@ export function Positionnement({ onRetour, onOuvrir, onHistoires }: { onRetour: 
   const ajouterBloc = async (niveau: Niveau, avant: Bloc[]) => {
     setCharge(true);
     const vues = new Set(avant.flatMap((b) => b.ranges.map((x) => x.ref)));
-    const ranges = await composerBloc(niveau, vues).catch(() => []);
+    const ranges = await composerBloc(niveau, vues, SECTIONS).catch(() => []);
     setCharge(false);
     setBlocs([...avant, { niveau, ranges }]);
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -85,7 +90,7 @@ export function Positionnement({ onRetour, onOuvrir, onHistoires }: { onRetour: 
         <div className="rg-position-accueil">
           <Compass className="size-10" aria-hidden="true" />
           <h2 id="titre-positionnement" className="lg-titre">
-            Quel est ton niveau d&apos;anglais ?
+            {code === "ar" ? "Quel est ton niveau d'arabe ?" : "Quel est ton niveau d'anglais ?"}
           </h2>
           <p className="lg-chapo">
             Quelques minutes, quatre questions par niveau, de la conjugaison et de la grammaire. Le test commence au niveau A2 et monte tant que tu réussis : à la fin, tu sais par quelles leçons commencer et quelles histoires lire.

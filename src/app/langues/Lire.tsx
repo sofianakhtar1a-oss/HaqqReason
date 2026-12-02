@@ -10,6 +10,7 @@ import { useTextes } from "@/lib/modules/textes-client";
 import { Bibliotheque } from "./histoires/Bibliotheque";
 import { LiseuseHistoire } from "./histoires/LiseuseHistoire";
 import { LiseusePdf } from "./LiseusePdf";
+import { useLangue } from "./contexte";
 
 /*
  * Lire : d'abord la bibliothèque d'histoires en anglais (A1 à C2), chaque mot traduit d'avance ;
@@ -32,6 +33,7 @@ export function Lire({ ouvert, onOuvrir }: { ouvert: string | null; onOuvrir: (i
   const [survol, setSurvol] = useState(false);
   const [langue, setLangue] = useState<"en" | "fr">("en");
   const t = useTextes("langues");
+  const arabe = useLangue().code === "ar";
 
   const recharger = useCallback(() => void listerDocuments().then(setDocuments).catch(() => setDocuments([])), []);
   useEffect(recharger, [recharger]);
@@ -107,92 +109,97 @@ export function Lire({ ouvert, onOuvrir }: { ouvert: string | null; onOuvrir: (i
 
       <Bibliotheque onOuvrir={(id) => onOuvrir(`${HISTOIRE}${id}`)} />
 
-      <h3 className="lg-sous-titre hs-pdf-titre">{t("lire.pdf")}</h3>
-      <p className="lg-chapo hs-pdf-chapo">{t("lire.chapo")}</p>
+      {/* Les PDF se lisent en anglais ou en français : la maison de l'arabe propose ses histoires. */}
+      {!arabe && (
+        <>
+          <h3 className="lg-sous-titre hs-pdf-titre">{t("lire.pdf")}</h3>
+          <p className="lg-chapo hs-pdf-chapo">{t("lire.chapo")}</p>
 
-      {lecture ? (
-        <div className="lg-travail" role="status">
-          <div className="flex items-center gap-3">
-            <LoaderCircle className="size-5 animate-spin text-accent" aria-hidden="true" />
-            <p className="min-w-0 flex-1 truncate font-semibold">{lecture.nom}</p>
-          </div>
-          <p className="mt-1 text-sm text-encre-douce">Lecture des pages · {Math.round(lecture.progression * 100)} %</p>
-          <span className="lg-travail-barre">
-            <span style={{ transform: `scaleX(${Math.max(0.03, lecture.progression)})` }} />
-          </span>
-        </div>
-      ) : (
-        <div className="lg-import lg-import-pdf">
-        <ChoixLangue valeur={langue} onChange={setLangue} quoi="Le PDF est en" />
-        <label
-          className="lg-import-fichier lg-import-grand"
-          data-survol={survol || undefined}
-          onDragOver={(e) => {
-            e.preventDefault();
-            setSurvol(true);
-          }}
-          onDragLeave={() => setSurvol(false)}
-          onDrop={(e) => {
-            e.preventDefault();
-            setSurvol(false);
-            const f = e.dataTransfer.files[0];
-            if (f) void importer(f);
-          }}
-        >
-          <Upload className="size-6 text-accent" aria-hidden="true" />
-          <span>
-            <strong>{t("lire.depot")}</strong>
-            <small>Le texte est lu sur ton appareil, et la mise en page d&apos;origine est conservée. Les PDF scannés (images seules) ne sont pas lisibles.</small>
-          </span>
-          <input type="file" accept="application/pdf,.pdf" className="sr-only" onChange={(e) => e.target.files?.[0] && void importer(e.target.files[0])} />
-        </label>
-        </div>
-      )}
-      {erreur && (
-        <p className="lg-erreur" role="alert">
-          {erreur}
-        </p>
-      )}
+          {lecture ? (
+            <div className="lg-travail" role="status">
+              <div className="flex items-center gap-3">
+                <LoaderCircle className="size-5 animate-spin text-accent" aria-hidden="true" />
+                <p className="min-w-0 flex-1 truncate font-semibold">{lecture.nom}</p>
+              </div>
+              <p className="mt-1 text-sm text-encre-douce">Lecture des pages · {Math.round(lecture.progression * 100)} %</p>
+              <span className="lg-travail-barre">
+                <span style={{ transform: `scaleX(${Math.max(0.03, lecture.progression)})` }} />
+              </span>
+            </div>
+          ) : (
+            <div className="lg-import lg-import-pdf">
+            <ChoixLangue valeur={langue} onChange={setLangue} quoi="Le PDF est en" />
+            <label
+              className="lg-import-fichier lg-import-grand"
+              data-survol={survol || undefined}
+              onDragOver={(e) => {
+                e.preventDefault();
+                setSurvol(true);
+              }}
+              onDragLeave={() => setSurvol(false)}
+              onDrop={(e) => {
+                e.preventDefault();
+                setSurvol(false);
+                const f = e.dataTransfer.files[0];
+                if (f) void importer(f);
+              }}
+            >
+              <Upload className="size-6 text-accent" aria-hidden="true" />
+              <span>
+                <strong>{t("lire.depot")}</strong>
+                <small>Le texte est lu sur ton appareil, et la mise en page d&apos;origine est conservée. Les PDF scannés (images seules) ne sont pas lisibles.</small>
+              </span>
+              <input type="file" accept="application/pdf,.pdf" className="sr-only" onChange={(e) => e.target.files?.[0] && void importer(e.target.files[0])} />
+            </label>
+            </div>
+          )}
+          {erreur && (
+            <p className="lg-erreur" role="alert">
+              {erreur}
+            </p>
+          )}
 
-      <h3 className="lg-sous-titre">Mes lectures</h3>
-      {documents === null ? (
-        <p className="text-encre-douce">Chargement…</p>
-      ) : documents.length === 0 ? (
-        <div className="lg-vide">
-          <BookOpenText className="size-8" strokeWidth={1.3} aria-hidden="true" />
-          <p>{t("lire.vide")}</p>
-        </div>
-      ) : (
-        <ul className="lg-bibliotheque">
-          {documents.map((x) => (
-            <li key={x.id} className="lg-element">
-              <button type="button" className="lg-element-ouvrir" onClick={() => onOuvrir(x.id)}>
-                <span className="lg-vignette lg-vignette-pdf" aria-hidden="true">
-                  <FileText className="size-6" strokeWidth={1.4} />
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="lg-element-titre" dir="auto">
-                    {x.titre}
-                  </span>
-                  <span className="lg-element-infos">
-                    {x.langue === "fr" ? "Français" : "Anglais"} · {x.pages.length} pages · page {x.page}
-                  </span>
-                  <span className="lg-element-avancee">
-                    <span style={{ transform: `scaleX(${x.page / Math.max(1, x.pages.length)})` }} />
-                  </span>
-                </span>
-              </button>
-              <BoutonSupprimer
-                nom={x.titre}
-                onSupprimer={() =>
-                  void effacer("documents", x.id)
-                    .then(() => effacer("blobs", cleOriginal(x.id)).catch(() => undefined))
-                    .then(recharger)
-                }
-              />
-            </li>
-          ))}
-        </ul>
+          <h3 className="lg-sous-titre">Mes lectures</h3>
+          {documents === null ? (
+            <p className="text-encre-douce">Chargement…</p>
+          ) : documents.length === 0 ? (
+            <div className="lg-vide">
+              <BookOpenText className="size-8" strokeWidth={1.3} aria-hidden="true" />
+              <p>{t("lire.vide")}</p>
+            </div>
+          ) : (
+            <ul className="lg-bibliotheque">
+              {documents.map((x) => (
+                <li key={x.id} className="lg-element">
+                  <button type="button" className="lg-element-ouvrir" onClick={() => onOuvrir(x.id)}>
+                    <span className="lg-vignette lg-vignette-pdf" aria-hidden="true">
+                      <FileText className="size-6" strokeWidth={1.4} />
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="lg-element-titre" dir="auto">
+                        {x.titre}
+                      </span>
+                      <span className="lg-element-infos">
+                        {x.langue === "fr" ? "Français" : "Anglais"} · {x.pages.length} pages · page {x.page}
+                      </span>
+                      <span className="lg-element-avancee">
+                        <span style={{ transform: `scaleX(${x.page / Math.max(1, x.pages.length)})` }} />
+                      </span>
+                    </span>
+                  </button>
+                  <BoutonSupprimer
+                    nom={x.titre}
+                    onSupprimer={() =>
+                      void effacer("documents", x.id)
+                        .then(() => effacer("blobs", cleOriginal(x.id)).catch(() => undefined))
+                        .then(recharger)
+                    }
+                  />
+                </li>
+              ))}
+            </ul>
+          )}
+        </>
       )}
     </section>
   );

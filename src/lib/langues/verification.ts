@@ -2,9 +2,14 @@
  * Vérifier une réponse écrite avec bienveillance : majuscules, accents, ponctuation et articles
  * ne comptent pas ; une petite faute de frappe est acceptée (« presque ») et signalée.
  * Plusieurs réponses sont admises quand l'attendu les sépare par « / », « , » ou « ; ».
+ * Un attendu en arabe se compare lettre à lettre, sans les harakat (voir arabe/ecriture).
  */
 
+import { verifierArabe } from "./arabe/ecriture";
+
 export type Resultat = "juste" | "presque" | "faux";
+
+const ARABE = /[\u0621-\u064A]/;
 
 const ARTICLES = /^(the|a|an|to|le|la|les|l'|un|une|des|du|de|se|s')\s+/;
 
@@ -41,6 +46,8 @@ export function distance(a: string, b: string): number {
 export const variantes = (attendu: string) => attendu.split(/\s*[/;,]\s*/).map(normaliser).filter(Boolean);
 
 export function verifier(reponse: string, attendu: string): Resultat {
+  // Un mot arabe : les lettres comptent, pas les harakat ; hamza, tâ marbûta, alif maqsûra donnent « presque ».
+  if (ARABE.test(attendu)) return verifierArabe(attendu, reponse);
   const r = normaliser(reponse);
   if (!r) return "faux";
   let meilleur: Resultat = "faux";

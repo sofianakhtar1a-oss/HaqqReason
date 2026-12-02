@@ -1439,6 +1439,8 @@
 /* ---------- Écouter ---------- */
 .lg-import {
   display: grid;
+  /* Une seule colonne qui ne déborde jamais de l'écran du téléphone (le champ du lien a une largeur propre). */
+  grid-template-columns: minmax(0, 1fr);
   gap: 0.75rem;
 }
 @media (min-width: 56rem) {

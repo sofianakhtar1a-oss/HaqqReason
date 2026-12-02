@@ -5,6 +5,8 @@
  * Chargé une fois depuis l'appareil, tenu en mémoire, et réécrit à chaque changement.
  */
 import { useSyncExternalStore } from "react";
+import { type CodeLangue, LANGUES, langueDeId } from "@/lib/langues/langue";
+import { useLangue } from "./contexte";
 import { EVENEMENT_RECU } from "@/lib/client/synchro/journal";
 import { cleJour, nouvelleCarte, reviser, serie } from "@/lib/langues/srs";
 import { effacer, ecrire, type Jour, tout } from "@/lib/langues/stockage";
@@ -67,10 +69,38 @@ function abonner(cb: () => void) {
   };
 }
 
+/*
+ * Chaque langue voit son propre progrès : les cartes, les mots et les jours de l'arabe portent le
+ * préfixe « ar: » ; tout le reste appartient à l'anglais (comme avant l'arrivée de l'arabe).
+ * Le journal de l'arabe est rangé sous « ar:AAAA-MM-JJ » et rendu ici sous sa date seule.
+ */
+const vues = new Map<CodeLangue, { source: Etat; vue: Etat }>();
+function vueDe(code: CodeLangue): Etat {
+  const memo = vues.get(code);
+  if (memo && memo.source === etat) return memo.vue;
+  const prefixe = LANGUES[code].prefixe;
+  const journal = new Map<string, Jour>();
+  for (const j of etat.journal.values()) {
+    const aLui = prefixe ? j.jour.startsWith(prefixe) : !j.jour.includes(":");
+    if (!aLui) continue;
+    const jour = prefixe ? j.jour.slice(prefixe.length) : j.jour;
+    journal.set(jour, { ...j, jour });
+  }
+  const vue: Etat = {
+    ...etat,
+    cartes: new Map([...etat.cartes].filter(([id]) => langueDeId(id) === code)),
+    mots: etat.mots.filter((m) => langueDeId(m.id) === code),
+    journal,
+  };
+  vues.set(code, { source: etat, vue });
+  return vue;
+}
+
 export function useDonnees(): Etat {
+  const { code } = useLangue();
   return useSyncExternalStore(
     abonner,
-    () => etat,
+    () => vueDe(code),
     () => SERVEUR,
   );
 }
@@ -83,7 +113,8 @@ export function noter(id: string, note: Note, maintenant = Date.now()) {
   const carte = reviser(avant ?? nouvelleCarte(id, maintenant), note, maintenant);
   const cartes = new Map(etat.cartes);
   cartes.set(id, carte);
-  const jour = cleJour(maintenant);
+  // Le jour est compté dans le journal de la langue du mot (« ar:AAAA-MM-JJ » pour l'arabe).
+  const jour = LANGUES[langueDeId(id)].prefixe + cleJour(maintenant);
   const j = etat.journal.get(jour) ?? { jour, revues: 0, justes: 0, nouveaux: 0 };
   const nj = { ...j, revues: j.revues + 1, justes: j.justes + (note >= 3 ? 1 : 0), nouveaux: j.nouveaux + (!avant || avant.etat === "nouveau" ? 1 : 0) };
   const journal = new Map(etat.journal);

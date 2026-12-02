@@ -1,0 +1,912 @@
+{
+ "ar-cinq-noms": [
+  {
+   "d": 1,
+   "q": "Quel mot fait partie des cinq noms ?",
+   "o": [
+    "أَخٌ",
+    "أُمٌّ",
+    "بِنْتٌ"
+   ],
+   "i": "Les cinq noms : père, frère, beau-parent, bouche, possesseur de.",
+   "e": "أَخٌ (frère) en fait partie ; أُمٌّ et بِنْتٌ se déclinent normalement."
+  },
+  {
+   "d": 1,
+   "q": "Complète (le père de Khalid, sujet) : جَاءَ ___ خَالِدٍ.",
+   "o": [
+    "أَبُو",
+    "أَبَا",
+    "أَبٌ"
+   ],
+   "i": "Sujet : nominatif, et le nom est annexé.",
+   "e": "Nominatif annexé : ـُو. Un tanwîn est impossible devant un nom annexé."
+  },
+  {
+   "d": 1,
+   "q": "Complète (le frère de Khalid, complément d'objet) : رَأَيْتُ ___ خَالِدٍ.",
+   "o": [
+    "أَخَا",
+    "أَخُو",
+    "أَخٌ"
+   ],
+   "i": "Complément d'objet : accusatif.",
+   "e": "Accusatif : ـَا."
+  },
+  {
+   "d": 1,
+   "q": "Complète : سَلَّمْتُ عَلَى ___ سَعِيدٍ. (le père de Saïd)",
+   "o": [
+    "أَبِي",
+    "أَبُو",
+    "أَبَا"
+   ],
+   "i": "Après la préposition عَلَى, génitif.",
+   "e": "Génitif : ـِي. Ici, le complément سَعِيدٍ montre qu'il s'agit bien d'une annexion."
+  },
+  {
+   "d": 2,
+   "q": "Complète : مَرَرْتُ بِرَجُلٍ ___ مَالٍ. (possesseur d'argent)",
+   "o": [
+    "ذِي",
+    "ذُو",
+    "ذَا"
+   ],
+   "i": "رَجُلٍ est au génitif : ذُو suit son cas.",
+   "e": "ذُو qualifie un génitif, donc ذِي."
+  },
+  {
+   "d": 2,
+   "q": "Complète : جَاءَ رَجُلٌ ___ عِلْمٍ.",
+   "o": [
+    "ذُو",
+    "ذَا",
+    "ذِي"
+   ],
+   "i": "رَجُلٌ est au nominatif.",
+   "e": "ذُو prend le cas du nom qu'il qualifie."
+  },
+  {
+   "d": 2,
+   "q": "Complète : فَتَحَ الطِّفْلُ ___ (sa bouche).",
+   "o": [
+    "فَاهُ",
+    "فُوهُ",
+    "فِيهِ"
+   ],
+   "i": "La bouche est complément d'objet.",
+   "e": "Accusatif : فَا + هُ."
+  },
+  {
+   "d": 3,
+   "q": "Dans جَاءَ أَبِي (mon père est venu), pourquoi écrit-on أَبِي et non أَبُو ?",
+   "o": [
+    "Avec « mon » (ـِي), le mot ne varie plus",
+    "Parce qu'il est au génitif",
+    "Parce que le verbe est au passé"
+   ],
+   "i": "Regarde le pronom « mon » qui est attaché.",
+   "e": "Devant « mon », la règle ne s'applique plus : la kasra est toujours là."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase est juste ? (J'ai vu son frère)",
+   "o": [
+    "رَأَيْتُ أَخَاهُ",
+    "رَأَيْتُ أَخُوهُ",
+    "رَأَيْتُ أَخِيهِ"
+   ],
+   "i": "Complément d'objet : accusatif.",
+   "e": "Accusatif : أَخَاهُ."
+  },
+  {
+   "d": 2,
+   "q": "Écris « son père », sujet du verbe : جَاءَ ___",
+   "r": [
+    "أَبُوهُ",
+    "أبوه"
+   ],
+   "i": "Nominatif : ـُو, puis le pronom attaché.",
+   "e": "جَاءَ أَبُوهُ."
+  },
+  {
+   "d": 3,
+   "q": "Écris « le frère de Zayd », sujet du verbe (deux mots) : جَاءَ ___",
+   "r": [
+    "أَخُو زَيْدٍ",
+    "أخو زيد"
+   ],
+   "i": "Nominatif annexé, puis le nom au génitif.",
+   "e": "جَاءَ أَخُو زَيْدٍ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le mot qui est un des cinq noms.",
+   "p": "جَاءَ *أَبُو خَالِدٍ إِلَى الْبَيْتِ.",
+   "i": "Cherche le nom qui se termine par ـُو.",
+   "e": "أَبُو : père, annexé à خَالِدٍ."
+  },
+  {
+   "d": 2,
+   "q": "Touche le nom à l'accusatif (ـَا).",
+   "p": "شَاهَدْتُ *أَخَا مُحَمَّدٍ فِي السُّوقِ.",
+   "i": "Il est complément d'objet.",
+   "e": "أَخَا : accusatif."
+  },
+  {
+   "d": 1,
+   "q": "Remets dans l'ordre : le père de Khalid est venu.",
+   "m": [
+    "جَاءَ",
+    "أَبُو",
+    "خَالِدٍ"
+   ],
+   "fin": ".",
+   "i": "Le verbe d'abord, puis le sujet annexé.",
+   "e": "جَاءَ أَبُو خَالِدٍ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : j'ai vu le frère de Saïd au marché.",
+   "m": [
+    "رَأَيْتُ",
+    "أَخَا",
+    "سَعِيدٍ",
+    "فِي",
+    "السُّوقِ"
+   ],
+   "fin": ".",
+   "i": "Verbe, complément d'objet annexé, puis le lieu.",
+   "e": "رَأَيْتُ أَخَا سَعِيدٍ فِي السُّوقِ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige : le père de Khalid est venu.",
+   "f": "جَاءَ أَبَا خَالِدٍ.",
+   "r": [
+    "جَاءَ أَبُو خَالِدٍ.",
+    "جاء أبو خالد."
+   ],
+   "i": "Le père est le sujet.",
+   "e": "Sujet, donc ـُو : أَبُو."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : j'ai vu un homme de science.",
+   "f": "رَأَيْتُ رَجُلًا ذِي عِلْمٍ.",
+   "r": [
+    "رَأَيْتُ رَجُلًا ذَا عِلْمٍ.",
+    "رأيت رجلا ذا علم."
+   ],
+   "i": "رَجُلًا est à l'accusatif.",
+   "e": "ذُو suit le cas de رَجُلًا : ذَا."
+  }
+ ],
+ "ar-complements": [
+  {
+   "d": 1,
+   "q": "Quel est le complément absolu dans كَتَبَ الطَّالِبُ كِتَابَةً جَمِيلَةً ?",
+   "o": [
+    "كِتَابَةً",
+    "الطَّالِبُ",
+    "جَمِيلَةً"
+   ],
+   "i": "Cherche le nom de la même racine que le verbe.",
+   "e": "كِتَابَةً vient de كَتَبَ."
+  },
+  {
+   "d": 1,
+   "q": "Complète (par respect) : وَقَفَ الطُّلَّابُ ___ لِلْمُعَلِّمِ.",
+   "o": [
+    "اِحْتِرَامًا",
+    "اِحْتِرَامٌ",
+    "اِحْتِرَامِ"
+   ],
+   "i": "Le motif est à l'accusatif.",
+   "e": "Complément de but : accusatif."
+  },
+  {
+   "d": 1,
+   "q": "Complète (à la recherche de) : سَافَرَ أَحْمَدُ ___ لِلْعِلْمِ.",
+   "o": [
+    "طَلَبًا",
+    "طَلَبٌ",
+    "طَلَبٍ"
+   ],
+   "i": "Le motif est à l'accusatif.",
+   "e": "طَلَبًا : complément de but."
+  },
+  {
+   "d": 2,
+   "q": "Complète (devant) : جَلَسْتُ ___ الْبَابِ.",
+   "o": [
+    "أَمَامَ",
+    "أَمَامُ",
+    "أَمَامٍ"
+   ],
+   "i": "Un mot de lieu est à l'accusatif.",
+   "e": "أَمَامَ : accusatif."
+  },
+  {
+   "d": 2,
+   "q": "Complément de concomitance : اِسْتَيْقَظْتُ وَ___ الشَّمْسِ (au lever du soleil).",
+   "o": [
+    "طُلُوعَ",
+    "طُلُوعُ",
+    "طُلُوعِ"
+   ],
+   "i": "Le soleil ne se réveille pas : c'est un « avec ».",
+   "e": "Accusatif après le وَ de concomitance."
+  },
+  {
+   "d": 2,
+   "q": "Quel complément répond à la question « pourquoi ? »",
+   "o": [
+    "الْمَفْعُولُ لِأَجْلِهِ",
+    "الْمَفْعُولُ الْمُطْلَقُ",
+    "الْمَفْعُولُ مَعَهُ"
+   ],
+   "i": "Il dit le motif.",
+   "e": "Le complément de but dit pourquoi."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase contient un complément absolu ?",
+   "o": [
+    "اِنْتَظَرْتُ اِنْتِظَارًا طَوِيلًا",
+    "اِنْتَظَرْتُ يَوْمًا طَوِيلًا",
+    "اِنْتَظَرْتُ أَمَامَ الْبَابِ"
+   ],
+   "i": "Le nom doit venir de la même racine que le verbe.",
+   "e": "اِنْتِظَارًا vient de اِنْتَظَرَ."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase contient un complément de concomitance ?",
+   "o": [
+    "سِرْتُ وَالنِّيلَ",
+    "سِرْتُ أَنَا وَسَعِيدٌ",
+    "سِرْتُ إِلَى النِّيلِ"
+   ],
+   "i": "Cherche le « avec » après وَ, à l'accusatif.",
+   "e": "وَالنِّيلَ : « le long du Nil »."
+  },
+  {
+   "d": 2,
+   "q": "Complète avec un nom d'action de فَرِحَ : فَرِحَ الطِّفْلُ ___ كَبِيرًا.",
+   "r": [
+    "فَرَحًا",
+    "فرحا"
+   ],
+   "i": "Le nom d'action de la même racine.",
+   "e": "فَرَحًا : complément absolu."
+  },
+  {
+   "d": 3,
+   "q": "Écris « derrière », mot de lieu : جَلَسَ خَالِدٌ ___ الْبَابِ.",
+   "r": [
+    "خَلْفَ",
+    "وَرَاءَ",
+    "خلف",
+    "وراء"
+   ],
+   "i": "Un mot de lieu qui veut dire « derrière ».",
+   "e": "Accusatif de lieu."
+  },
+  {
+   "d": 1,
+   "q": "Touche le complément de but.",
+   "p": "سَافَرَ أَحْمَدُ *طَلَبًا لِلْعِلْمِ.",
+   "i": "Il répond à « pourquoi ? ».",
+   "e": "طَلَبًا dit le motif."
+  },
+  {
+   "d": 2,
+   "q": "Touche le complément de temps.",
+   "p": "ذَهَبْتُ إِلَى السُّوقِ *صَبَاحًا.",
+   "i": "Il répond à « quand ? ».",
+   "e": "صَبَاحًا : complément de temps."
+  },
+  {
+   "d": 1,
+   "q": "Remets dans l'ordre : les élèves se sont levés par respect pour le professeur.",
+   "m": [
+    "وَقَفَ",
+    "الطُّلَّابُ",
+    "اِحْتِرَامًا",
+    "لِلْمُعَلِّمِ"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, motif.",
+   "e": "وَقَفَ الطُّلَّابُ اِحْتِرَامًا لِلْمُعَلِّمِ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : Ali s'est réjoui d'une grande joie.",
+   "m": [
+    "فَرِحَ",
+    "عَلِيٌّ",
+    "فَرَحًا",
+    "كَبِيرًا"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, complément absolu, adjectif.",
+   "e": "فَرِحَ عَلِيٌّ فَرَحًا كَبِيرًا."
+  },
+  {
+   "d": 2,
+   "q": "Corrige : je me suis assis devant la porte.",
+   "f": "جَلَسْتُ فِي أَمَامَ الْبَابِ.",
+   "r": [
+    "جَلَسْتُ أَمَامَ الْبَابِ.",
+    "جلست أمام الباب."
+   ],
+   "i": "Un mot de lieu n'a pas besoin de préposition.",
+   "e": "أَمَامَ se suffit à lui-même."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : les élèves se sont levés par respect pour le professeur.",
+   "f": "وَقَفَ الطُّلَّابُ اِحْتِرَامًا مِنَ الْمُعَلِّمِ.",
+   "r": [
+    "وَقَفَ الطُّلَّابُ اِحْتِرَامًا لِلْمُعَلِّمِ.",
+    "وقف الطلاب احتراما للمعلم."
+   ],
+   "i": "On dit « par respect pour ».",
+   "e": "اِحْتِرَامٌ لِـ : respect pour."
+  }
+ ],
+ "ar-exception": [
+  {
+   "d": 1,
+   "q": "Complète : جَاءَ الطُّلَّابُ إِلَّا ___",
+   "o": [
+    "خَالِدًا",
+    "خَالِدٌ",
+    "خَالِدٍ"
+   ],
+   "i": "Phrase positive et complète.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 1,
+   "q": "Complète : حَضَرَ الضُّيُوفُ إِلَّا ___",
+   "o": [
+    "سَعِيدًا",
+    "سَعِيدٌ",
+    "سَعِيدٍ"
+   ],
+   "i": "Phrase positive et complète.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 2,
+   "q": "Complète (seul Khalid est venu) : مَا جَاءَ إِلَّا ___",
+   "o": [
+    "خَالِدٌ",
+    "خَالِدًا",
+    "خَالِدٍ"
+   ],
+   "i": "Négative incomplète : le mot est le sujet.",
+   "e": "Nominatif."
+  },
+  {
+   "d": 2,
+   "q": "Complète : مَا رَأَيْتُ إِلَّا ___",
+   "o": [
+    "خَالِدًا",
+    "خَالِدٌ",
+    "خَالِدٍ"
+   ],
+   "i": "L'excepté est complément d'objet.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 2,
+   "q": "Complète : مَا مَرَرْتُ إِلَّا بِ___",
+   "o": [
+    "خَالِدٍ",
+    "خَالِدًا",
+    "خَالِدٌ"
+   ],
+   "i": "La préposition règle le cas.",
+   "e": "Génitif."
+  },
+  {
+   "d": 2,
+   "q": "Complète : جَاءَ الطُّلَّابُ غَيْرَ ___",
+   "o": [
+    "خَالِدٍ",
+    "خَالِدًا",
+    "خَالِدٌ"
+   ],
+   "i": "Le mot suit غَيْر.",
+   "e": "Génitif."
+  },
+  {
+   "d": 3,
+   "q": "Complète (aucun autre que Khalid) : مَا جَاءَ ___ خَالِدٍ.",
+   "o": [
+    "غَيْرُ",
+    "غَيْرَ",
+    "غَيْرِ"
+   ],
+   "i": "Négative incomplète : غَيْرُ est le sujet.",
+   "e": "Nominatif."
+  },
+  {
+   "d": 3,
+   "q": "Quel mot ne sert PAS à exprimer l'exception ?",
+   "o": [
+    "بَعْدَ",
+    "سِوَى",
+    "غَيْرَ"
+   ],
+   "i": "L'un veut dire « après ».",
+   "e": "بَعْدَ : après."
+  },
+  {
+   "d": 3,
+   "q": "Dans جَاءَ الطُّلَّابُ إِلَّا خَالِدًا, pourquoi خَالِدًا est-il à l'accusatif ?",
+   "o": [
+    "La phrase est positive et complète",
+    "Il est complément d'objet",
+    "Il suit غَيْر"
+   ],
+   "i": "On a dit de qui on excepte et la phrase n'est pas négative.",
+   "e": "Positive et complète : accusatif."
+  },
+  {
+   "d": 2,
+   "q": "Écris un mot qui veut dire « autre que », avec un génitif derrière : جَاءَ الطُّلَّابُ ___ خَالِدٍ.",
+   "r": [
+    "غَيْرَ",
+    "سِوَى",
+    "غير",
+    "سوى"
+   ],
+   "i": "Un mot différent de إِلَّا.",
+   "e": "غَيْرَ ou سِوَى."
+  },
+  {
+   "d": 3,
+   "q": "Écris « ton frère », excepté, à l'accusatif : جَاءَ الطُّلَّابُ إِلَّا ___",
+   "r": [
+    "أَخَاكَ",
+    "أخاك"
+   ],
+   "i": "Un des cinq noms, à l'accusatif.",
+   "e": "أَخَاكَ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le mot excepté.",
+   "p": "حَضَرَ الضُّيُوفُ إِلَّا *سَعِيدًا.",
+   "i": "Il suit إِلَّا.",
+   "e": "سَعِيدًا."
+  },
+  {
+   "d": 2,
+   "q": "Touche le mot d'exception.",
+   "p": "جَاءَ الطُّلَّابُ *غَيْرَ خَالِدٍ.",
+   "i": "Il veut dire « autre que ».",
+   "e": "غَيْرَ."
+  },
+  {
+   "d": 1,
+   "q": "Remets dans l'ordre : les élèves sont venus sauf Khalid.",
+   "m": [
+    "جَاءَ",
+    "الطُّلَّابُ",
+    "إِلَّا",
+    "خَالِدًا"
+   ],
+   "fin": ".",
+   "i": "Phrase complète, puis إِلَّا.",
+   "e": "جَاءَ الطُّلَّابُ إِلَّا خَالِدًا."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : je n'ai vu que Khalid.",
+   "m": [
+    "مَا",
+    "رَأَيْتُ",
+    "إِلَّا",
+    "خَالِدًا"
+   ],
+   "fin": ".",
+   "i": "Négation, verbe, إِلَّا, objet.",
+   "e": "مَا رَأَيْتُ إِلَّا خَالِدًا."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : les élèves sont venus autres que Khalid.",
+   "f": "جَاءَ الطُّلَّابُ غَيْرَ خَالِدًا.",
+   "r": [
+    "جَاءَ الطُّلَّابُ غَيْرَ خَالِدٍ.",
+    "جاء الطلاب غير خالد."
+   ],
+   "i": "Après غَيْر, le génitif.",
+   "e": "غَيْرَ + génitif."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : seul Khalid est venu.",
+   "f": "مَا جَاءَ إِلَّا خَالِدًا.",
+   "r": [
+    "مَا جَاءَ إِلَّا خَالِدٌ.",
+    "ما جاء إلا خالد."
+   ],
+   "i": "Phrase négative incomplète.",
+   "e": "Sujet : nominatif."
+  }
+ ],
+ "ar-vocatif": [
+  {
+   "d": 1,
+   "q": "Complète : يَا ___، تَعَالَ. (Khalid)",
+   "o": [
+    "خَالِدُ",
+    "خَالِدٌ",
+    "خَالِدًا"
+   ],
+   "i": "Appelé seul : damma sans tanwîn.",
+   "e": "يَا خَالِدُ."
+  },
+  {
+   "d": 1,
+   "q": "Complète : يَا ___ اللَّهِ. (serviteur de Dieu)",
+   "o": [
+    "عَبْدَ",
+    "عَبْدُ",
+    "عَبْدِ"
+   ],
+   "i": "Appelé annexé.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 1,
+   "q": "Quelle particule sert à appeler ?",
+   "o": [
+    "يَا",
+    "هَلْ",
+    "لَا"
+   ],
+   "i": "C'est le « ô ».",
+   "e": "يَا."
+  },
+  {
+   "d": 2,
+   "q": "Complète : يَا أَيُّهَا ___ (l'élève)",
+   "o": [
+    "الطَّالِبُ",
+    "طَالِبٌ",
+    "الطَّالِبِ"
+   ],
+   "i": "Le nom a الْـ et reste au nominatif.",
+   "e": "Nominatif."
+  },
+  {
+   "d": 2,
+   "q": "Pour appeler une femme : يَا ___ الْمَرْأَةُ.",
+   "o": [
+    "أَيَّتُهَا",
+    "أَيُّهَا",
+    "أَيُّ"
+   ],
+   "i": "Le mot-pont s'accorde.",
+   "e": "أَيَّتُهَا."
+  },
+  {
+   "d": 2,
+   "q": "Complète : يَا ___ الْأَطْفَالِ. (professeur des enfants)",
+   "o": [
+    "مُعَلِّمَ",
+    "مُعَلِّمُ",
+    "مُعَلِّمِ"
+   ],
+   "i": "Annexé.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 3,
+   "q": "Complète : يَا ___ (ô notre professeur)",
+   "o": [
+    "مُعَلِّمَنَا",
+    "مُعَلِّمُنَا",
+    "مُعَلِّمِنَا"
+   ],
+   "i": "Annexé à un pronom.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 3,
+   "q": "Pourquoi dit-on يَا أَبَا بَكْرٍ ?",
+   "o": [
+    "Il est annexé : accusatif",
+    "Il est bâti sur la damma",
+    "Il est au génitif"
+   ],
+   "i": "Regarde le mot qui suit.",
+   "e": "Annexé : accusatif."
+  },
+  {
+   "d": 3,
+   "q": "Laquelle de ces phrases est incorrecte ?",
+   "o": [
+    "يَا أَيُّهَا طَالِبٌ",
+    "يَا أَيُّهَا الطَّالِبُ",
+    "يَا طَالِبُ"
+   ],
+   "i": "Après أَيُّهَا, il faut الْـ.",
+   "e": "يَا أَيُّهَا + nom sans article est faux."
+  },
+  {
+   "d": 1,
+   "q": "Complète avec le mot-pont : يَا ___ الْمُسَافِرُ.",
+   "r": [
+    "أَيُّهَا",
+    "أيها"
+   ],
+   "i": "Masculin.",
+   "e": "أَيُّهَا."
+  },
+  {
+   "d": 3,
+   "q": "Écris « ô frère de Khalid » (trois mots).",
+   "r": [
+    "يَا أَخَا خَالِدٍ",
+    "يا أخا خالد"
+   ],
+   "i": "Appelé annexé, accusatif.",
+   "e": "يَا أَخَا خَالِدٍ."
+  },
+  {
+   "d": 2,
+   "q": "Touche l'appelé à l'accusatif.",
+   "p": "يَا *أَخَا مُحَمَّدٍ اِجْلِسْ هُنَا.",
+   "i": "Il se termine par ـَا.",
+   "e": "أَخَا."
+  },
+  {
+   "d": 1,
+   "q": "Touche le mot-pont.",
+   "p": "يَا *أَيُّهَا الْمُسَافِرُ اِنْتَبِهْ.",
+   "i": "Il précède un nom avec الْـ.",
+   "e": "أَيُّهَا."
+  },
+  {
+   "d": 1,
+   "q": "Remets dans l'ordre : ô élève, applique-toi !",
+   "m": [
+    "يَا",
+    "أَيُّهَا",
+    "الطَّالِبُ",
+    "اِجْتَهِدْ"
+   ],
+   "fin": "!",
+   "i": "Appel, puis ordre.",
+   "e": "يَا أَيُّهَا الطَّالِبُ اِجْتَهِدْ"
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : ô serviteur de Dieu, viens !",
+   "m": [
+    "يَا",
+    "عَبْدَ",
+    "اللَّهِ",
+    "تَعَالَ"
+   ],
+   "fin": "!",
+   "i": "Appel, annexé, ordre.",
+   "e": "يَا عَبْدَ اللَّهِ تَعَالَ"
+  },
+  {
+   "d": 2,
+   "q": "Corrige : ô élève, applique-toi !",
+   "f": "يَا أَيُّهَا طَالِبٌ اِجْتَهِدْ",
+   "r": [
+    "يَا أَيُّهَا الطَّالِبُ اِجْتَهِدْ",
+    "يَا طَالِبُ اِجْتَهِدْ",
+    "يا أيها الطالب اجتهد",
+    "يا طالب اجتهد"
+   ],
+   "i": "Après أَيُّهَا, il faut الْـ.",
+   "e": "يَا أَيُّهَا الطَّالِبُ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : ô élève (fille), applique-toi !",
+   "f": "يَا أَيُّهَا الطَّالِبَةُ اِجْتَهِدِي",
+   "r": [
+    "يَا أَيَّتُهَا الطَّالِبَةُ اِجْتَهِدِي",
+    "يا أيتها الطالبة اجتهدي"
+   ],
+   "i": "Le mot-pont s'accorde.",
+   "e": "أَيَّتُهَا."
+  }
+ ],
+ "ar-tawabi": [
+  {
+   "d": 1,
+   "q": "Complète (apposition) : رَأَيْتُ أَخَاكَ ___",
+   "o": [
+    "خَالِدًا",
+    "خَالِدٌ",
+    "خَالِدٍ"
+   ],
+   "i": "Le suivant copie le cas.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 1,
+   "q": "Complète (le directeur lui-même) : جَاءَ الْمُدِيرُ ___",
+   "o": [
+    "نَفْسُهُ",
+    "نَفْسَهُ",
+    "نَفْسِهِ"
+   ],
+   "i": "Nominatif.",
+   "e": "نَفْسُهُ."
+  },
+  {
+   "d": 1,
+   "q": "Quel mot veut dire « tout, tous » ?",
+   "o": [
+    "كُلٌّ",
+    "نَفْسٌ",
+    "عَيْنٌ"
+   ],
+   "i": "Les deux autres veulent dire « soi-même ».",
+   "e": "كُلٌّ."
+  },
+  {
+   "d": 2,
+   "q": "Complète : مَرَرْتُ بِالْمُدِيرِ ___",
+   "o": [
+    "نَفْسِهِ",
+    "نَفْسُهُ",
+    "نَفْسَهُ"
+   ],
+   "i": "Génitif.",
+   "e": "نَفْسِهِ."
+  },
+  {
+   "d": 2,
+   "q": "Complète : جَاءَ الطُّلَّابُ ___",
+   "o": [
+    "كُلُّهُمْ",
+    "كُلَّهُمْ",
+    "كُلِّهِمْ"
+   ],
+   "i": "Nominatif.",
+   "e": "كُلُّهُمْ."
+  },
+  {
+   "d": 2,
+   "q": "Complète : قَرَأْتُ الْكِتَابَ ___ (en entier)",
+   "o": [
+    "كُلَّهُ",
+    "كُلُّهُ",
+    "كُلِّهِ"
+   ],
+   "i": "Accusatif.",
+   "e": "كُلَّهُ."
+  },
+  {
+   "d": 3,
+   "q": "Complète : سَلَّمْتُ عَلَى الْمُعَلِّمِ وَ___ (Ali)",
+   "o": [
+    "عَلِيٍّ",
+    "عَلِيٌّ",
+    "عَلِيًّا"
+   ],
+   "i": "Génitif.",
+   "e": "Coordonné au génitif."
+  },
+  {
+   "d": 3,
+   "q": "Le suivant prend le cas…",
+   "o": [
+    "du mot qu'il suit",
+    "de sa propre fonction",
+    "toujours de l'accusatif"
+   ],
+   "i": "C'est la définition même.",
+   "e": "Il copie son chef."
+  },
+  {
+   "d": 3,
+   "q": "Dans جَاءَ الْمُدِيرُ نَفْسُهُ, à quoi sert نَفْسُهُ ?",
+   "o": [
+    "À renforcer : le directeur en personne",
+    "À ajouter un deuxième directeur",
+    "À dire qu'il est venu seul"
+   ],
+   "i": "Il insiste.",
+   "e": "Renforcement."
+  },
+  {
+   "d": 2,
+   "q": "Écris « tous » avec « eux », renforçant الطُّلَّابُ (sujet).",
+   "r": [
+    "كُلُّهُمْ",
+    "كلهم"
+   ],
+   "i": "Nominatif.",
+   "e": "كُلُّهُمْ."
+  },
+  {
+   "d": 3,
+   "q": "Renforce الْمُدِيرَ (accusatif) : رَأَيْتُ الْمُدِيرَ ___ (lui-même)",
+   "r": [
+    "نَفْسَهُ",
+    "عَيْنَهُ",
+    "نفسه",
+    "عينه"
+   ],
+   "i": "Accusatif.",
+   "e": "نَفْسَهُ ou عَيْنَهُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le mot qui renforce.",
+   "p": "قَابَلْتُ الْمُدِيرَ *نَفْسَهُ.",
+   "i": "Il reprend le chef.",
+   "e": "نَفْسَهُ."
+  },
+  {
+   "d": 2,
+   "q": "Touche le mot coordonné.",
+   "p": "جَاءَ خَالِدٌ ثُمَّ *سَعِيدٌ.",
+   "i": "Après ثُمَّ.",
+   "e": "سَعِيدٌ."
+  },
+  {
+   "d": 1,
+   "q": "Remets dans l'ordre : le directeur en personne est venu.",
+   "m": [
+    "جَاءَ",
+    "الْمُدِيرُ",
+    "نَفْسُهُ"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, renforcement.",
+   "e": "جَاءَ الْمُدِيرُ نَفْسُهُ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : j'ai lu tout le livre.",
+   "m": [
+    "قَرَأْتُ",
+    "الْكِتَابَ",
+    "كُلَّهُ"
+   ],
+   "fin": ".",
+   "i": "Verbe, objet, renforcement.",
+   "e": "قَرَأْتُ الْكِتَابَ كُلَّهُ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige : les élèves sont tous venus.",
+   "f": "جَاءَ الطُّلَّابُ كُلُّهُ.",
+   "r": [
+    "جَاءَ الطُّلَّابُ كُلُّهُمْ.",
+    "جاء الطلاب كلهم."
+   ],
+   "i": "Le pronom doit s'accorder.",
+   "e": "كُلُّهُمْ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : je suis passé chez le directeur lui-même.",
+   "f": "مَرَرْتُ بِالْمُدِيرِ نَفْسِهَا.",
+   "r": [
+    "مَرَرْتُ بِالْمُدِيرِ نَفْسِهِ.",
+    "مررت بالمدير نفسه."
+   ],
+   "i": "Le pronom est masculin.",
+   "e": "نَفْسِهِ."
+  }
+ ]
+}

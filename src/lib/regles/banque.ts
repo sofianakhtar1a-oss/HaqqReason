@@ -1,5 +1,5 @@
 import { chargerNiveau } from "./entrainement/index";
-import { SECTIONS } from "./index";
+import { sectionDe } from "./index";
 import { lireRef, refExercice } from "./suivi";
 import { type Exercice, type Lecon, type Niveau, type Section, typeExercice } from "./types";
 
@@ -16,7 +16,7 @@ export async function exercicesDe(refs: string[]): Promise<ExerciceRange[]> {
   const lues = refs.map((ref) => ({ ref, r: lireRef(ref) })).filter((x) => x.r);
   const aCharger = new Map<string, Promise<Record<string, Exercice[]>>>();
   for (const { r } of lues) {
-    const section = SECTIONS.find((s) => s.id === r!.section);
+    const section = sectionDe(r!.section);
     const lecon = section?.lecons.find((l) => l.id === r!.lecon);
     if (section && lecon && r!.source === "e") {
       const cle = `${section.id}/${lecon.niveau}`;
@@ -27,7 +27,7 @@ export async function exercicesDe(refs: string[]): Promise<ExerciceRange[]> {
   await Promise.all([...aCharger].map(async ([cle, p]) => fichiers.set(cle, await p.catch(() => ({})))));
   const sortie: ExerciceRange[] = [];
   for (const { ref, r } of lues) {
-    const section = SECTIONS.find((s) => s.id === r!.section);
+    const section = sectionDe(r!.section);
     const lecon = section?.lecons.find((l) => l.id === r!.lecon);
     if (!section || !lecon) continue;
     const exercice = r!.source === "d" ? lecon.defi[r!.rang] : fichiers.get(`${section.id}/${lecon.niveau}`)?.[lecon.id]?.[r!.rang];
@@ -38,7 +38,7 @@ export async function exercicesDe(refs: string[]): Promise<ExerciceRange[]> {
 
 /** Tous les exercices d'un niveau d'une section (défi et entraînement), avec leurs références. */
 export async function exercicesDuNiveau(sectionId: Section["id"], niveau: Niveau): Promise<ExerciceRange[]> {
-  const section = SECTIONS.find((s) => s.id === sectionId)!;
+  const section = sectionDe(sectionId)!;
   const lot = await chargerNiveau(sectionId, niveau);
   const sortie: ExerciceRange[] = [];
   for (const lecon of section.lecons.filter((l) => l.niveau === niveau)) {

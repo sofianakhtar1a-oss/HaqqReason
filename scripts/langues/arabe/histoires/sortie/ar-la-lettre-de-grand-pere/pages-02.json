@@ -1,0 +1,1645 @@
+{
+ "debut": 5,
+ "lexique": {},
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الْخَامِسُ: بَيْتُ الْجَدِّ",
+   "titreFr": "Chapitre 5 : La maison de grand-père",
+   "p": [
+    [
+     {
+      "ar": "رَكِبُوا سَيَّارَةَ أُجْرَةٍ حَتَّى بَابِ الْمَدِينَةِ الْقَدِيمَةِ.",
+      "fr": "Ils prirent un taxi jusqu'à la porte de la vieille ville.",
+      "g": {
+       "ركبوا": [
+        "prirent",
+        "رَكِبَ",
+        "v",
+        "monter, prendre"
+       ],
+       "سيارة": [
+        "une voiture de",
+        "سَيَّارَةٌ",
+        "n",
+        "voiture"
+       ],
+       "أجرة": [
+        "location (taxi)",
+        "أُجْرَةٌ",
+        "n",
+        "prix, loyer"
+       ],
+       "باب": [
+        "une porte",
+        "بَابٌ",
+        "n",
+        "porte"
+       ],
+       "المدينة": [
+        "la ville",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ],
+       "القديمة": [
+        "vieille",
+        "قَدِيمٌ",
+        "a",
+        "ancien, vieux"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ مَشَوْا فِي أَزِقَّةٍ ضَيِّقَةٍ لَا تَدْخُلُهَا السَّيَّارَاتُ.",
+      "fr": "Puis ils marchèrent dans des ruelles étroites où les voitures n'entrent pas.",
+      "g": {
+       "مشوا": [
+        "marchèrent",
+        "مَشَى",
+        "v",
+        "marcher"
+       ],
+       "أزقة": [
+        "des ruelles",
+        "زُقَاقٌ",
+        "n",
+        "ruelle"
+       ],
+       "ضيقة": [
+        "étroites",
+        "ضَيِّقٌ",
+        "a",
+        "étroit"
+       ],
+       "تدخلها": [
+        "y entrent",
+        "دَخَلَ",
+        "v",
+        "entrer"
+       ],
+       "السيارات": [
+        "les voitures",
+        "سَيَّارَةٌ",
+        "n",
+        "voiture"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَتِ الْجُدْرَانُ عَالِيَةً، وَالْأَبْوَابُ مِنَ الْخَشَبِ الْأَزْرَقِ.",
+      "fr": "Les murs étaient hauts et les portes étaient en bois bleu.",
+      "g": {
+       "الجدران": [
+        "les murs",
+        "جِدَارٌ",
+        "n",
+        "mur"
+       ],
+       "عالية": [
+        "hauts",
+        "عَالٍ",
+        "a",
+        "haut"
+       ],
+       "والأبواب": [
+        "et les portes",
+        "بَابٌ",
+        "n",
+        "porte"
+       ],
+       "الخشب": [
+        "le bois",
+        "خَشَبٌ",
+        "n",
+        "bois"
+       ],
+       "الأزرق": [
+        "bleu",
+        "أَزْرَقُ",
+        "a",
+        "bleu"
+       ]
+      }
+     },
+     {
+      "ar": "وَقَفَ الْجَدُّ أَمَامَ بَابٍ كَبِيرٍ وَقَالَ: «هَذَا بَيْتُنَا يَا نَادِيَةُ.»",
+      "fr": "Grand-père s'arrêta devant une grande porte et dit : « Voici notre maison, Nadia. »",
+      "g": {
+       "وقف": [
+        "se tenait",
+        "وَقَفَ",
+        "v",
+        "se tenir debout"
+       ],
+       "الجد": [
+        "grand-père",
+        "جَدٌّ",
+        "n",
+        "grand-père"
+       ],
+       "أمام": [
+        "devant",
+        "أَمَامَ",
+        "r",
+        "devant"
+       ],
+       "باب": [
+        "une porte",
+        "بَابٌ",
+        "n",
+        "porte"
+       ],
+       "كبير": [
+        "grande",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "هذا": [
+        "voici",
+        "هَذَا",
+        "t"
+       ],
+       "بيتنا": [
+        "notre maison",
+        "بَيْتٌ",
+        "n",
+        "maison"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "دَخَلَتْ نَادِيَةُ فَرَأَتْ فِنَاءً وَاسِعًا فِي وَسَطِهِ نَافُورَةٌ.",
+      "fr": "Nadia entra et vit une cour spacieuse avec une fontaine au milieu.",
+      "g": {
+       "دخلت": [
+        "entra",
+        "دَخَلَ",
+        "v",
+        "entrer"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "فرأت": [
+        "et vit",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "فناء": [
+        "une cour",
+        "فِنَاءٌ",
+        "n",
+        "cour"
+       ],
+       "واسعا": [
+        "spacieuse",
+        "وَاسِعٌ",
+        "a",
+        "spacieux"
+       ],
+       "وسطه": [
+        "son milieu",
+        "وَسَطٌ",
+        "n",
+        "milieu"
+       ],
+       "نافورة": [
+        "une fontaine",
+        "نَافُورَةٌ",
+        "n",
+        "fontaine"
+       ]
+      }
+     },
+     {
+      "ar": "وَكَانَتْ هُنَاكَ شَجَرَةُ لَيْمُونٍ تَحْمِلُ ثِمَارًا صَفْرَاءَ.",
+      "fr": "Il y avait aussi un citronnier chargé de fruits jaunes.",
+      "g": {
+       "وكانت": [
+        "et il y avait",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "شجرة": [
+        "l'arbre de",
+        "شَجَرَةٌ",
+        "n",
+        "arbre"
+       ],
+       "ليمون": [
+        "citron(s)",
+        "لَيْمُونٌ",
+        "n",
+        "citron"
+       ],
+       "تحمل": [
+        "chargé de",
+        "حَمَلَ",
+        "v",
+        "porter"
+       ],
+       "ثمارا": [
+        "de fruits",
+        "ثَمَرَةٌ",
+        "n",
+        "fruit"
+       ],
+       "صفراء": [
+        "jaunes",
+        "أَصْفَرُ",
+        "a",
+        "jaune"
+       ]
+      }
+     },
+     {
+      "ar": "وَقَفَتِ الْجَدَّةُ خَدِيجَةُ عِنْدَ بَابِ الْمَطْبَخِ وَاسْتَقْبَلَتْهُمَا بِابْتِسَامَةٍ.",
+      "fr": "La grand-mère Khadija se tenait à la porte de la cuisine et les accueillit avec un sourire.",
+      "g": {
+       "وقفت": [
+        "se tenait",
+        "وَقَفَ",
+        "v",
+        "se tenir debout"
+       ],
+       "الجدة": [
+        "la grand-mère",
+        "جَدَّةٌ",
+        "n",
+        "grand-mère"
+       ],
+       "خديجة": [
+        "Khadija (prénom)",
+        "خَدِيجَةُ",
+        "np"
+       ],
+       "عند": [
+        "près de",
+        "عِنْدَ",
+        "r",
+        "chez, près de"
+       ],
+       "باب": [
+        "une porte",
+        "بَابٌ",
+        "n",
+        "porte"
+       ],
+       "المطبخ": [
+        "la cuisine",
+        "مَطْبَخٌ",
+        "n",
+        "cuisine"
+       ],
+       "واستقبلتهما": [
+        "et les accueillit",
+        "اِسْتَقْبَلَ",
+        "v",
+        "accueillir"
+       ],
+       "بابتسامة": [
+        "avec un sourire",
+        "اِبْتِسَامَةٌ",
+        "n",
+        "sourire"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتْ: «أَهْلًا بِكُمَا! الشَّايُ بِالنَّعْنَاعِ جَاهِزٌ.»",
+      "fr": "Elle dit : « Bienvenue à vous deux ! Le thé à la menthe est prêt. »",
+      "g": {
+       "قالت": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "أهلا": [
+        "bienvenue",
+        "أَهْلًا",
+        "x"
+       ],
+       "بكما": [
+        "à vous deux",
+        "بِ",
+        "r",
+        "avec, à"
+       ],
+       "الشاي": [
+        "le thé",
+        "شَايٌ",
+        "n",
+        "thé"
+       ],
+       "بالنعناع": [
+        "à la menthe",
+        "نَعْنَاعٌ",
+        "n",
+        "menthe"
+       ],
+       "جاهز": [
+        "prêt",
+        "جَاهِزٌ",
+        "a",
+        "prêt"
+       ]
+      }
+     },
+     {
+      "ar": "شَرِبَتْ نَادِيَةُ الشَّايَ الْحُلْوَ وَأَكَلَتْ حَلْوَى بِاللَّوْزِ.",
+      "fr": "Nadia but le thé sucré et mangea une pâtisserie aux amandes.",
+      "g": {
+       "شربت": [
+        "but",
+        "شَرِبَ",
+        "v",
+        "boire"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "الشاي": [
+        "le thé",
+        "شَايٌ",
+        "n",
+        "thé"
+       ],
+       "الحلو": [
+        "sucré",
+        "حُلْوٌ",
+        "a",
+        "sucré"
+       ],
+       "وأكلت": [
+        "et mangea",
+        "أَكَلَ",
+        "v",
+        "manger"
+       ],
+       "حلوى": [
+        "une pâtisserie",
+        "حَلْوَى",
+        "n",
+        "pâtisserie"
+       ],
+       "باللوز": [
+        "aux amandes",
+        "لَوْزٌ",
+        "n",
+        "amande"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ السَّادِسُ: الْمَدِينَةُ الْقَدِيمَةُ",
+   "titreFr": "Chapitre 6 : La vieille ville",
+   "p": [
+    [
+     {
+      "ar": "فِي الصَّبَاحِ جَاءَ ابْنُ خَالَتِهَا يَاسِينُ، وَعُمْرُهُ ثَلَاثَةَ عَشَرَ عَامًا.",
+      "fr": "Le matin vint son cousin Yassine, âgé de treize ans.",
+      "g": {
+       "الصباح": [
+        "le matin",
+        "صَبَاحٌ",
+        "n",
+        "matin"
+       ],
+       "جاء": [
+        "vint",
+        "جَاءَ",
+        "v",
+        "venir"
+       ],
+       "ابن": [
+        "le fils de",
+        "اِبْنٌ",
+        "n",
+        "fils"
+       ],
+       "خالتها": [
+        "sa tante (maternelle)",
+        "خَالَةٌ",
+        "n",
+        "tante maternelle"
+       ],
+       "ياسين": [
+        "Yassine (prénom)",
+        "يَاسِينُ",
+        "np"
+       ],
+       "وعمره": [
+        "et son âge",
+        "عُمْرٌ",
+        "n",
+        "âge"
+       ],
+       "ثلاثة": [
+        "treize (trois)",
+        "ثَلَاثَةٌ",
+        "n",
+        "trois"
+       ],
+       "عشر": [
+        "dix",
+        "عَشْرٌ",
+        "n",
+        "dix"
+       ],
+       "عاما": [
+        "ans",
+        "عَامٌ",
+        "n",
+        "an"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ يَاسِينُ: «سَآخُذُكِ إِلَى أَجْمَلِ مَكَانٍ فِي الْمَدِينَةِ!»",
+      "fr": "Yassine dit : « Je t'emmènerai au plus bel endroit de la ville ! »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "ياسين": [
+        "Yassine (prénom)",
+        "يَاسِينُ",
+        "np"
+       ],
+       "سآخذك": [
+        "je t'emmènerai",
+        "أَخَذَ",
+        "v",
+        "prendre, emmener"
+       ],
+       "أجمل": [
+        "le plus beau",
+        "جَمِيلٌ",
+        "a",
+        "beau"
+       ],
+       "مكان": [
+        "endroit",
+        "مَكَانٌ",
+        "n",
+        "endroit"
+       ],
+       "المدينة": [
+        "la ville",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ]
+      }
+     },
+     {
+      "ar": "مَشَيَا بَيْنَ الدَّكَاكِينِ الصَّغِيرَةِ وَالنَّاسِ الْكَثِيرِينَ.",
+      "fr": "Ils marchèrent entre les petites boutiques et la foule des gens.",
+      "g": {
+       "مشيا": [
+        "ils marchèrent",
+        "مَشَى",
+        "v",
+        "marcher"
+       ],
+       "الدكاكين": [
+        "les boutiques",
+        "دُكَّانٌ",
+        "n",
+        "boutique"
+       ],
+       "الصغيرة": [
+        "petites",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "والناس": [
+        "et les gens",
+        "نَاسٌ",
+        "n",
+        "gens"
+       ],
+       "الكثيرين": [
+        "nombreux",
+        "كَثِيرٌ",
+        "a",
+        "nombreux"
+       ]
+      }
+     },
+     {
+      "ar": "رَأَتْ نَادِيَةُ نُحَاسًا لَامِعًا وَسَجَّادًا مُلَوَّنًا وَجُلُودًا كَثِيرَةً.",
+      "fr": "Nadia vit du cuivre brillant, des tapis colorés et beaucoup de cuirs.",
+      "g": {
+       "رأت": [
+        "vit",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "نحاسا": [
+        "du cuivre",
+        "نُحَاسٌ",
+        "n",
+        "cuivre"
+       ],
+       "لامعا": [
+        "brillant",
+        "لَامِعٌ",
+        "a",
+        "brillant"
+       ],
+       "وسجادا": [
+        "et des tapis",
+        "سَجَّادٌ",
+        "n",
+        "tapis"
+       ],
+       "ملونا": [
+        "colorés",
+        "مُلَوَّنٌ",
+        "a",
+        "coloré"
+       ],
+       "وجلودا": [
+        "et des cuirs",
+        "جِلْدٌ",
+        "n",
+        "cuir"
+       ],
+       "كثيرة": [
+        "beaucoup de",
+        "كَثِيرٌ",
+        "a",
+        "beaucoup"
+       ]
+      }
+     },
+     {
+      "ar": "اِشْتَرَى يَاسِينُ خُبْزًا سَاخِنًا مِنَ الْفُرْنِ الْكَبِيرِ.",
+      "fr": "Yassine acheta du pain chaud au grand four.",
+      "g": {
+       "اشترى": [
+        "acheta",
+        "اِشْتَرَى",
+        "v",
+        "acheter"
+       ],
+       "ياسين": [
+        "Yassine (prénom)",
+        "يَاسِينُ",
+        "np"
+       ],
+       "خبزا": [
+        "du pain",
+        "خُبْزٌ",
+        "n",
+        "pain"
+       ],
+       "ساخنا": [
+        "chaud",
+        "سَاخِنٌ",
+        "a",
+        "chaud"
+       ],
+       "الفرن": [
+        "le four",
+        "فُرْنٌ",
+        "n",
+        "four"
+       ],
+       "الكبير": [
+        "grand",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ]
+      }
+     },
+     {
+      "ar": "أَكَلَا الْخُبْزَ وَهُمَا جَالِسَانِ قُرْبَ نَافُورَةٍ قَدِيمَةٍ.",
+      "fr": "Ils mangèrent le pain, assis près d'une vieille fontaine.",
+      "g": {
+       "أكلا": [
+        "ils mangèrent",
+        "أَكَلَ",
+        "v",
+        "manger"
+       ],
+       "الخبز": [
+        "le pain",
+        "خُبْزٌ",
+        "n",
+        "pain"
+       ],
+       "وهما": [
+        "et eux deux",
+        "هُمَا",
+        "p",
+        "eux deux"
+       ],
+       "جالسان": [
+        "assis",
+        "جَالِسٌ",
+        "a",
+        "assis"
+       ],
+       "قرب": [
+        "près de",
+        "قُرْبَ",
+        "r",
+        "près de"
+       ],
+       "نافورة": [
+        "une fontaine",
+        "نَافُورَةٌ",
+        "n",
+        "fontaine"
+       ],
+       "قديمة": [
+        "vieille",
+        "قَدِيمٌ",
+        "a",
+        "ancien, vieux"
+       ]
+      }
+     },
+     {
+      "ar": "سَأَلَتْ نَادِيَةُ: «لِمَاذَا الْأَزِقَّةُ هُنَا أَضْيَقُ مِنْ شَوَارِعِ لِيُونَ؟»",
+      "fr": "Nadia demanda : « Pourquoi les ruelles d'ici sont-elles plus étroites que les rues de Lyon ? »",
+      "g": {
+       "سألت": [
+        "demanda",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "لماذا": [
+        "pourquoi ?",
+        "لِمَاذَا",
+        "d"
+       ],
+       "الأزقة": [
+        "les ruelles",
+        "زُقَاقٌ",
+        "n",
+        "ruelle"
+       ],
+       "أضيق": [
+        "plus étroites",
+        "ضَيِّقٌ",
+        "a",
+        "étroit"
+       ],
+       "شوارع": [
+        "les rues de",
+        "شَارِعٌ",
+        "n",
+        "rue"
+       ],
+       "ليون": [
+        "Lyon",
+        "لِيُونُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "ضَحِكَ يَاسِينُ وَقَالَ: «لِأَنَّ الظِّلَّ أَجْمَلُ مِنَ الشَّمْسِ فِي الصَّيْفِ!»",
+      "fr": "Yassine rit et dit : « Parce que l'ombre est plus agréable que le soleil en été ! »",
+      "g": {
+       "ضحك": [
+        "rit",
+        "ضَحِكَ",
+        "v",
+        "rire"
+       ],
+       "ياسين": [
+        "Yassine (prénom)",
+        "يَاسِينُ",
+        "np"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "لأن": [
+        "parce que",
+        "لِأَنَّ",
+        "c",
+        "parce que"
+       ],
+       "الظل": [
+        "l'ombre",
+        "ظِلٌّ",
+        "n",
+        "ombre"
+       ],
+       "أجمل": [
+        "le plus beau",
+        "جَمِيلٌ",
+        "a",
+        "beau"
+       ],
+       "الشمس": [
+        "le soleil",
+        "شَمْسٌ",
+        "n",
+        "soleil"
+       ],
+       "الصيف": [
+        "l'été",
+        "صَيْفٌ",
+        "n",
+        "été"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ السَّابِعُ: السِّرُّ",
+   "titreFr": "Chapitre 7 : Le secret",
+   "p": [
+    [
+     {
+      "ar": "فِي الْيَوْمِ الثَّالِثِ نَادَى الْجَدُّ نَادِيَةَ إِلَى غُرْفَتِهِ.",
+      "fr": "Le troisième jour, grand-père appela Nadia dans sa chambre.",
+      "g": {
+       "اليوم": [
+        "le jour",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "الثالث": [
+        "troisième",
+        "ثَالِثٌ",
+        "a",
+        "troisième"
+       ],
+       "نادى": [
+        "appela",
+        "نَادَى",
+        "v",
+        "appeler"
+       ],
+       "الجد": [
+        "grand-père",
+        "جَدٌّ",
+        "n",
+        "grand-père"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "غرفته": [
+        "sa chambre",
+        "غُرْفَةٌ",
+        "n",
+        "chambre"
+       ]
+      }
+     },
+     {
+      "ar": "جَلَسَ عَلَى كُرْسِيِّهِ وَقَالَ بِصَوْتٍ هَادِئٍ: «سَأَقُولُ لَكِ السِّرَّ الْآنَ.»",
+      "fr": "Il s'assit sur sa chaise et dit d'une voix calme : « Je vais te dire le secret maintenant. »",
+      "g": {
+       "جلس": [
+        "s'assit",
+        "جَلَسَ",
+        "v",
+        "s'asseoir"
+       ],
+       "كرسيه": [
+        "sa chaise",
+        "كُرْسِيٌّ",
+        "n",
+        "chaise"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "بصوت": [
+        "à voix",
+        "صَوْتٌ",
+        "n",
+        "voix"
+       ],
+       "هادئ": [
+        "calme",
+        "هَادِئٌ",
+        "a",
+        "calme"
+       ],
+       "سأقول": [
+        "je dirai",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "السر": [
+        "le secret",
+        "سِرٌّ",
+        "n",
+        "secret"
+       ],
+       "الآن": [
+        "maintenant",
+        "الْآنَ",
+        "d"
+       ]
+      }
+     },
+     {
+      "ar": "«غَدًا يَوْمُ مِيلَادِ أُمِّكِ، وَسَيَصِيرُ عُمْرُهَا أَرْبَعِينَ سَنَةً.»",
+      "fr": "« Demain, c'est l'anniversaire de ta mère, et elle aura quarante ans. »",
+      "g": {
+       "غدا": [
+        "demain",
+        "غَدًا",
+        "d"
+       ],
+       "يوم": [
+        "le jour de",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "ميلاد": [
+        "naissance",
+        "مِيلَادٌ",
+        "n",
+        "naissance"
+       ],
+       "أمك": [
+        "ta mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "وسيصير": [
+        "et deviendra",
+        "صَارَ",
+        "v",
+        "devenir"
+       ],
+       "عمرها": [
+        "son âge (elle a)",
+        "عُمْرٌ",
+        "n",
+        "âge"
+       ],
+       "أربعين": [
+        "quarante",
+        "أَرْبَعُونَ",
+        "n",
+        "quarante"
+       ],
+       "سنة": [
+        "ans",
+        "سَنَةٌ",
+        "n",
+        "an, année"
+       ]
+      }
+     },
+     {
+      "ar": "«وَلَمْ تَحْتَفِلْ بِعِيدِ مِيلَادِهَا مَعَنَا مُنْذُ عَشْرِ سَنَوَاتٍ.»",
+      "fr": "« Et elle n'a pas fêté son anniversaire avec nous depuis dix ans. »",
+      "g": {
+       "ولم": [
+        "et ne… pas",
+        "لَمْ",
+        "x",
+        "ne… pas"
+       ],
+       "تحتفل": [
+        "a fêté",
+        "اِحْتَفَلَ",
+        "v",
+        "fêter"
+       ],
+       "بعيد": [
+        "la fête de",
+        "عِيدٌ",
+        "n",
+        "fête"
+       ],
+       "ميلادها": [
+        "son anniversaire",
+        "مِيلَادٌ",
+        "n",
+        "naissance, anniversaire"
+       ],
+       "معنا": [
+        "avec nous",
+        "مَعَ",
+        "r",
+        "avec"
+       ],
+       "عشر": [
+        "dix",
+        "عَشْرٌ",
+        "n",
+        "dix"
+       ],
+       "سنوات": [
+        "ans",
+        "سَنَةٌ",
+        "n",
+        "an"
+       ]
+      }
+     },
+     {
+      "ar": "«لِذَلِكَ دَعَوْتُ الْعَائِلَةَ كُلَّهَا إِلَى حَفْلَةٍ مُفَاجِئَةٍ فِي الْفِنَاءِ.»",
+      "fr": "« C'est pourquoi j'ai invité toute la famille à une fête surprise dans la cour. »",
+      "g": {
+       "لذلك": [
+        "c'est pourquoi",
+        "ذَلِكَ",
+        "t",
+        "cela"
+       ],
+       "دعوت": [
+        "j'ai invité",
+        "دَعَا",
+        "v",
+        "inviter"
+       ],
+       "العائلة": [
+        "la famille",
+        "عَائِلَةٌ",
+        "n",
+        "famille"
+       ],
+       "كلها": [
+        "tout entière",
+        "كُلٌّ",
+        "n",
+        "tout"
+       ],
+       "حفلة": [
+        "une fête",
+        "حَفْلَةٌ",
+        "n",
+        "fête"
+       ],
+       "مفاجئة": [
+        "surprise",
+        "مُفَاجِئٌ",
+        "a",
+        "surprenant"
+       ],
+       "الفناء": [
+        "la cour",
+        "فِنَاءٌ",
+        "n",
+        "cour"
+       ]
+      }
+     },
+     {
+      "ar": "فَرِحَتْ نَادِيَةُ وَقَالَتْ: «فَهِمْتُ الْآنَ لِمَاذَا كَتَبْتَ لِي الرِّسَالَةَ!»",
+      "fr": "Nadia se réjouit et dit : « Maintenant j'ai compris pourquoi tu m'as écrit la lettre ! »",
+      "g": {
+       "فرحت": [
+        "se réjouit",
+        "فَرِحَ",
+        "v",
+        "se réjouir"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "وقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "فهمت": [
+        "j'ai compris",
+        "فَهِمَ",
+        "v",
+        "comprendre"
+       ],
+       "الآن": [
+        "maintenant",
+        "الْآنَ",
+        "d"
+       ],
+       "لماذا": [
+        "pourquoi ?",
+        "لِمَاذَا",
+        "d"
+       ],
+       "كتبت": [
+        "as écrit",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ],
+       "الرسالة": [
+        "la lettre",
+        "رِسَالَةٌ",
+        "n",
+        "lettre"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ الْجَدُّ: «لَكِنْ لَا تَقُولِي شَيْئًا.»",
+      "fr": "Grand-père dit : « Mais ne dis rien. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "الجد": [
+        "grand-père",
+        "جَدٌّ",
+        "n",
+        "grand-père"
+       ],
+       "لكن": [
+        "mais",
+        "لَكِنْ",
+        "x",
+        "mais"
+       ],
+       "تقولي": [
+        "dis",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "شيئا": [
+        "rien",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ]
+      }
+     },
+     {
+      "ar": "«غَدًا صَبَاحًا سَتَأْخُذُ جَدَّتُكِ أُمَّكِ إِلَى السُّوقِ، وَأَنْتِ سَتُسَاعِدِينَنِي.»",
+      "fr": "« Demain matin, ta grand-mère emmènera ta mère au marché, et toi, tu m'aideras. »",
+      "g": {
+       "غدا": [
+        "demain",
+        "غَدًا",
+        "d"
+       ],
+       "صباحا": [
+        "au matin",
+        "صَبَاحٌ",
+        "n",
+        "matin"
+       ],
+       "ستأخذ": [
+        "emmènera",
+        "أَخَذَ",
+        "v",
+        "prendre, emmener"
+       ],
+       "جدتك": [
+        "ta grand-mère",
+        "جَدَّةٌ",
+        "n",
+        "grand-mère"
+       ],
+       "أمك": [
+        "ta mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "السوق": [
+        "le marché",
+        "سُوقٌ",
+        "n",
+        "marché"
+       ],
+       "وأنت": [
+        "et toi",
+        "أَنْتِ",
+        "p",
+        "toi"
+       ],
+       "ستساعدينني": [
+        "tu m'aideras",
+        "سَاعَدَ",
+        "v",
+        "aider"
+       ]
+      }
+     },
+     {
+      "ar": "أَجَابَتْ: «أَعِدُكَ يَا جَدِّي، سَيَكُونُ سِرًّا كَبِيرًا بَيْنَنَا!»",
+      "fr": "Elle répondit : « Je te le promets, papi, ce sera un grand secret entre nous ! »",
+      "g": {
+       "أجابت": [
+        "répondit",
+        "أَجَابَ",
+        "v",
+        "répondre"
+       ],
+       "أعدك": [
+        "je te le promets",
+        "وَعَدَ",
+        "v",
+        "promettre"
+       ],
+       "جدي": [
+        "mon grand-père, papi",
+        "جَدٌّ",
+        "n",
+        "grand-père"
+       ],
+       "سيكون": [
+        "sera",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "سرا": [
+        "un secret",
+        "سِرٌّ",
+        "n",
+        "secret"
+       ],
+       "كبيرا": [
+        "grand",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ],
+       "بيننا": [
+        "entre nous",
+        "بَيْنَ",
+        "r",
+        "entre"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّامِنُ: الْمُفَاجَأَةُ",
+   "titreFr": "Chapitre 8 : La surprise",
+   "p": [
+    [
+     {
+      "ar": "فِي الصَّبَاحِ ذَهَبَتِ الْأُمُّ مَعَ الْجَدَّةِ إِلَى السُّوقِ.",
+      "fr": "Le matin, la mère partit au marché avec la grand-mère.",
+      "g": {
+       "الصباح": [
+        "le matin",
+        "صَبَاحٌ",
+        "n",
+        "matin"
+       ],
+       "ذهبت": [
+        "partit",
+        "ذَهَبَ",
+        "v",
+        "aller"
+       ],
+       "الأم": [
+        "la mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "الجدة": [
+        "la grand-mère",
+        "جَدَّةٌ",
+        "n",
+        "grand-mère"
+       ],
+       "السوق": [
+        "le marché",
+        "سُوقٌ",
+        "n",
+        "marché"
+       ]
+      }
+     },
+     {
+      "ar": "وَبَدَأَ الْعَمَلُ فِي الْبَيْتِ!",
+      "fr": "Et le travail commença à la maison !",
+      "g": {
+       "وبدأ": [
+        "et commença",
+        "بَدَأَ",
+        "v",
+        "commencer"
+       ],
+       "العمل": [
+        "le travail",
+        "عَمَلٌ",
+        "n",
+        "travail"
+       ],
+       "البيت": [
+        "la maison",
+        "بَيْتٌ",
+        "n",
+        "maison"
+       ]
+      }
+     },
+     {
+      "ar": "عَلَّقَ يَاسِينُ مَصَابِيحَ مُلَوَّنَةً، وَنَشَرَتْ نَادِيَةُ الْوُرُودَ حَوْلَ النَّافُورَةِ.",
+      "fr": "Yassine suspendit des lampes colorées, et Nadia répandit des fleurs autour de la fontaine.",
+      "g": {
+       "علق": [
+        "suspendit",
+        "عَلَّقَ",
+        "v",
+        "suspendre"
+       ],
+       "ياسين": [
+        "Yassine (prénom)",
+        "يَاسِينُ",
+        "np"
+       ],
+       "مصابيح": [
+        "des lampes",
+        "مِصْبَاحٌ",
+        "n",
+        "lampe"
+       ],
+       "ملونة": [
+        "colorées",
+        "مُلَوَّنٌ",
+        "a",
+        "coloré"
+       ],
+       "ونشرت": [
+        "et répandit",
+        "نَشَرَ",
+        "v",
+        "répandre"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "الورود": [
+        "les fleurs (roses)",
+        "وَرْدٌ",
+        "n",
+        "fleurs, roses"
+       ],
+       "النافورة": [
+        "la fontaine",
+        "نَافُورَةٌ",
+        "n",
+        "fontaine"
+       ]
+      }
+     },
+     {
+      "ar": "وَصَلَ الْأَعْمَامُ وَالْعَمَّاتُ وَالْأَخْوَالُ وَأَوْلَادُهُمْ مِنْ مُدُنٍ كَثِيرَةٍ.",
+      "fr": "Les oncles, les tantes et leurs enfants arrivèrent, venus de nombreuses villes.",
+      "g": {
+       "وصل": [
+        "arrivèrent",
+        "وَصَلَ",
+        "v",
+        "arriver"
+       ],
+       "الأعمام": [
+        "les oncles",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "والعمات": [
+        "et les tantes (paternelles)",
+        "عَمَّةٌ",
+        "n",
+        "tante paternelle"
+       ],
+       "والأخوال": [
+        "et les oncles maternels",
+        "خَالٌ",
+        "n",
+        "oncle maternel"
+       ],
+       "وأولادهم": [
+        "et leurs enfants",
+        "وَلَدٌ",
+        "n",
+        "enfant"
+       ],
+       "مدن": [
+        "villes",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ],
+       "كثيرة": [
+        "beaucoup de",
+        "كَثِيرٌ",
+        "a",
+        "beaucoup"
+       ]
+      }
+     },
+     {
+      "ar": "وَضَعَتِ الْخَالَةُ سَلْمَى كَعْكَةً كَبِيرَةً عَلَى الطَّاوِلَةِ.",
+      "fr": "La tante Salma posa un grand gâteau sur la table.",
+      "g": {
+       "وضعت": [
+        "posa",
+        "وَضَعَ",
+        "v",
+        "poser"
+       ],
+       "الخالة": [
+        "la tante (maternelle)",
+        "خَالَةٌ",
+        "n",
+        "tante maternelle"
+       ],
+       "سلمى": [
+        "Salma (prénom)",
+        "سَلْمَى",
+        "np"
+       ],
+       "كعكة": [
+        "un gâteau",
+        "كَعْكَةٌ",
+        "n",
+        "gâteau"
+       ],
+       "كبيرة": [
+        "grande",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ],
+       "الطاولة": [
+        "la table",
+        "طَاوِلَةٌ",
+        "n",
+        "table"
+       ]
+      }
+     },
+     {
+      "ar": "وَعَلَيْهَا أَرْبَعُونَ شَمْعَةً صَغِيرَةً.",
+      "fr": "Et dessus, il y avait quarante petites bougies.",
+      "g": {
+       "وعليها": [
+        "et dessus",
+        "عَلَى",
+        "r",
+        "sur"
+       ],
+       "أربعون": [
+        "quarante",
+        "أَرْبَعُونَ",
+        "n",
+        "quarante"
+       ],
+       "شمعة": [
+        "bougies",
+        "شَمْعَةٌ",
+        "n",
+        "bougie"
+       ],
+       "صغيرة": [
+        "petites",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ]
+      }
+     },
+     {
+      "ar": "فَجْأَةً سَمِعُوا صَوْتَ الْبَابِ، فَاخْتَبَأَ الْجَمِيعُ خَلْفَ الْأَعْمِدَةِ.",
+      "fr": "Soudain ils entendirent la porte, et tous se cachèrent derrière les colonnes.",
+      "g": {
+       "فجأة": [
+        "soudain",
+        "فَجْأَةً",
+        "d"
+       ],
+       "سمعوا": [
+        "entendirent",
+        "سَمِعَ",
+        "v",
+        "entendre"
+       ],
+       "صوت": [
+        "le bruit de",
+        "صَوْتٌ",
+        "n",
+        "voix, bruit"
+       ],
+       "الباب": [
+        "la porte",
+        "بَابٌ",
+        "n",
+        "porte"
+       ],
+       "فاختبأ": [
+        "et se cacha",
+        "اِخْتَبَأَ",
+        "v",
+        "se cacher"
+       ],
+       "الجميع": [
+        "tous",
+        "جَمِيعٌ",
+        "n",
+        "tous"
+       ],
+       "الأعمدة": [
+        "les colonnes",
+        "عَمُودٌ",
+        "n",
+        "colonne"
+       ]
+      }
+     },
+     {
+      "ar": "دَخَلَتِ الْأُمُّ الْفِنَاءَ وَهِيَ تَحْمِلُ كِيسًا مِنَ الْفَوَاكِهِ.",
+      "fr": "La mère entra dans la cour, un sac de fruits à la main.",
+      "g": {
+       "دخلت": [
+        "entra",
+        "دَخَلَ",
+        "v",
+        "entrer"
+       ],
+       "الأم": [
+        "la mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "الفناء": [
+        "la cour",
+        "فِنَاءٌ",
+        "n",
+        "cour"
+       ],
+       "وهي": [
+        "et elle",
+        "هِيَ",
+        "p",
+        "elle"
+       ],
+       "تحمل": [
+        "portant",
+        "حَمَلَ",
+        "v",
+        "porter"
+       ],
+       "كيسا": [
+        "un sac",
+        "كِيسٌ",
+        "n",
+        "sac"
+       ],
+       "الفواكه": [
+        "fruits",
+        "فَاكِهَةٌ",
+        "n",
+        "fruit"
+       ]
+      }
+     },
+     {
+      "ar": "صَاحَ الْجَمِيعُ: «عِيدُ مِيلَادٍ سَعِيدٌ!»",
+      "fr": "Tous crièrent : « Joyeux anniversaire ! »",
+      "g": {
+       "صاح": [
+        "cria",
+        "صَاحَ",
+        "v",
+        "crier"
+       ],
+       "الجميع": [
+        "tous",
+        "جَمِيعٌ",
+        "n",
+        "tous"
+       ],
+       "عيد": [
+        "la fête de",
+        "عِيدٌ",
+        "n",
+        "fête"
+       ],
+       "ميلاد": [
+        "naissance",
+        "مِيلَادٌ",
+        "n",
+        "naissance"
+       ],
+       "سعيد": [
+        "heureuse",
+        "سَعِيدٌ",
+        "a",
+        "heureux"
+       ]
+      }
+     },
+     {
+      "ar": "سَقَطَ الْكِيسُ مِنْ يَدِهَا وَبَكَتْ مِنَ الْفَرَحِ.",
+      "fr": "Le sac tomba de sa main et elle pleura de joie.",
+      "g": {
+       "سقط": [
+        "tomba",
+        "سَقَطَ",
+        "v",
+        "tomber"
+       ],
+       "الكيس": [
+        "le sac",
+        "كِيسٌ",
+        "n",
+        "sac"
+       ],
+       "يدها": [
+        "sa main",
+        "يَدٌ",
+        "n",
+        "main"
+       ],
+       "وبكت": [
+        "et pleura",
+        "بَكَى",
+        "v",
+        "pleurer"
+       ],
+       "الفرح": [
+        "la joie",
+        "فَرَحٌ",
+        "n",
+        "joie"
+       ]
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}

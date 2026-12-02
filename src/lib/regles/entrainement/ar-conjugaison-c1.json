@@ -1,0 +1,804 @@
+{
+ "ar-passif": [
+  {
+   "d": 1,
+   "q": "Quel verbe est au passif ?",
+   "o": [
+    "فُتِحَ",
+    "فَتَحَ",
+    "يَفْتَحُ"
+   ],
+   "i": "Cherche la damma sur la première lettre.",
+   "e": "فُتِحَ : damma sur la première lettre, kasra avant la dernière."
+  },
+  {
+   "d": 1,
+   "q": "« La porte a été fermée » se dit : ___ الْبَابُ.",
+   "o": [
+    "أُغْلِقَ",
+    "أَغْلَقَ",
+    "يُغْلِقُ"
+   ],
+   "i": "Il faut un verbe à l'accompli passif.",
+   "e": "أُغْلِقَ : le passif de أَغْلَقَ."
+  },
+  {
+   "d": 1,
+   "q": "Le passif de كَتَبَ est…",
+   "o": [
+    "كُتِبَ",
+    "كَتَبُ",
+    "كِتَبَ"
+   ],
+   "i": "Damma devant, kasra avant la dernière lettre.",
+   "e": "كُتِبَ suit le moule فُعِلَ."
+  },
+  {
+   "d": 1,
+   "q": "Écris le passif de يَقُولُ : « on dit ».",
+   "r": [
+    "يُقَالُ",
+    "يقال"
+   ],
+   "i": "Un alif apparaît à la place du wāw.",
+   "e": "يُقَالُ : le passif de يَقُولُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe au passif.",
+   "p": "قَرَأَ الطَّالِبُ الدَّرْسَ ثُمَّ *كُتِبَ الْوَاجِبُ.",
+   "i": "Cherche la damma sur la première lettre.",
+   "e": "كُتِبَ est au passif ; قَرَأَ est à l'actif."
+  },
+  {
+   "d": 2,
+   "q": "« Le lait est vendu au magasin » se dit…",
+   "o": [
+    "يُبَاعُ الْحَلِيبُ فِي الْمَتْجَرِ",
+    "يُبَاعُ الْحَلِيبَ فِي الْمَتْجَرِ",
+    "يَبِيعُ الْحَلِيبُ فِي الْمَتْجَرِ"
+   ],
+   "i": "Verbe au passif ; ce qui subit est au nominatif.",
+   "e": "يُبَاعُ الْحَلِيبُ : passif + sujet au nominatif."
+  },
+  {
+   "d": 2,
+   "q": "« La fille a été invitée » se dit…",
+   "o": [
+    "دُعِيَتِ الْبِنْتُ",
+    "دُعِيَ الْبِنْتُ",
+    "دَعَتِ الْبِنْتُ"
+   ],
+   "i": "Le verbe s'accorde avec le sujet féminin, et il est au passif.",
+   "e": "دُعِيَتِ : passif féminin de دَعَا."
+  },
+  {
+   "d": 2,
+   "q": "Écris le passif de بَاعَ : « il a été vendu ».",
+   "r": [
+    "بِيعَ",
+    "بيع"
+   ],
+   "i": "Le verbe est creux : un yā' remplace l'alif.",
+   "e": "بِيعَ : kasra sur le bā', puis yā'."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « La porte a été ouverte hier. »",
+   "m": [
+    "فُتِحَ",
+    "الْبَابُ",
+    "أَمْسِ"
+   ],
+   "fin": ".",
+   "alt": [
+    [
+     "أَمْسِ",
+     "فُتِحَ",
+     "الْبَابُ"
+    ]
+   ],
+   "i": "Le verbe d'abord, puis ce qui subit, puis le moment.",
+   "e": "فُتِحَ الْبَابُ أَمْسِ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "يُبَيَّعُ الْخُبْزُ فِي السُّوقِ.",
+   "r": [
+    "يُبَاعُ الْخُبْزُ فِي السُّوقِ",
+    "يباع الخبز في السوق"
+   ],
+   "i": "Le passif de يَبِيعُ n'a pas de chadda.",
+   "e": "يُبَاعُ : un alif long remplace le yā'."
+  },
+  {
+   "d": 3,
+   "q": "Dans أُعْطِيَ الطَّالِبُ جَائِزَةً, pourquoi جَائِزَةً est-il à l'accusatif ?",
+   "o": [
+    "Le verbe a deux objets : l'un devient sujet, l'autre reste objet",
+    "Parce qu'il est féminin",
+    "C'est une erreur de l'auteur"
+   ],
+   "i": "Le verbe أَعْطَى demande deux compléments.",
+   "e": "Un seul objet devient sujet du passif ; l'autre garde son accusatif."
+  },
+  {
+   "d": 3,
+   "q": "Touche le verbe à l'inaccompli passif.",
+   "p": "فَتَحَ التَّاجِرُ الْمَتْجَرَ، وَالْخُبْزُ *يُبَاعُ فِيهِ.",
+   "i": "Cherche la damma sur le préfixe يُـ.",
+   "e": "يُبَاعُ est le passif de يَبِيعُ ; فَتَحَ est à l'actif."
+  },
+  {
+   "d": 3,
+   "q": "Touche le verbe au passif.",
+   "p": "فُتِحَ الْمَتْجَرُ، وَالْخُبْزُ *يُبَاعُ فِيهِ.",
+   "i": "Cherche la damma sur le préfixe يُـ.",
+   "e": "يُبَاعُ est au passif ; فُتِحَ l'est aussi, mais il est à l'accompli : ici on cherche l'inaccompli."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « On dit que le chemin est long. »",
+   "m": [
+    "يُقَالُ",
+    "إِنَّ",
+    "الطَّرِيقَ",
+    "طَوِيلٌ"
+   ],
+   "fin": ".",
+   "i": "Le passif, puis إِنَّ et son nom à l'accusatif.",
+   "e": "يُقَالُ إِنَّ الطَّرِيقَ طَوِيلٌ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "يُقَوَّلُ إِنَّ الْجَوَّ جَمِيلٌ.",
+   "r": [
+    "يُقَالُ إِنَّ الْجَوَّ جَمِيلٌ",
+    "يقال إن الجو جميل"
+   ],
+   "i": "Le verbe est creux.",
+   "e": "يُقَالُ : la forme à connaître."
+  }
+ ],
+ "ar-participes": [
+  {
+   "d": 1,
+   "q": "Le participe actif de كَتَبَ est…",
+   "o": [
+    "كَاتِبٌ",
+    "مَكْتُوبٌ",
+    "كِتَابٌ"
+   ],
+   "i": "Celui qui écrit.",
+   "e": "كَاتِبٌ : le moule فَاعِلٌ."
+  },
+  {
+   "d": 1,
+   "q": "Le participe passif de فَتَحَ est…",
+   "o": [
+    "مَفْتُوحٌ",
+    "فَاتِحٌ",
+    "فَتْحٌ"
+   ],
+   "i": "Ce qui est ouvert.",
+   "e": "مَفْتُوحٌ : le moule مَفْعُولٌ."
+  },
+  {
+   "d": 1,
+   "q": "Lequel désigne celui qui enseigne ?",
+   "o": [
+    "مُعَلِّمٌ",
+    "مُعَلَّمٌ",
+    "تَعْلِيمٌ"
+   ],
+   "i": "Kasra avant la dernière lettre.",
+   "e": "مُعَلِّمٌ : participe actif de la forme II."
+  },
+  {
+   "d": 1,
+   "q": "Écris le participe actif de دَرَسَ (étudier) : « celui qui étudie ».",
+   "r": [
+    "دَارِسٌ",
+    "دارس"
+   ],
+   "i": "Moule فَاعِلٌ.",
+   "e": "دَارِسٌ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le participe actif.",
+   "p": "الْبَابُ مَفْتُوحٌ. *الْمُعَلِّمُ يَشْرَحُ الدَّرْسَ.",
+   "i": "C'est celui qui agit.",
+   "e": "الْمُعَلِّمُ désigne celui qui enseigne ; مَفْتُوحٌ est un participe passif."
+  },
+  {
+   "d": 2,
+   "q": "Le participe passif de la forme IV أَرْسَلَ est…",
+   "o": [
+    "مُرْسَلٌ",
+    "مُرْسِلٌ",
+    "إِرْسَالٌ"
+   ],
+   "i": "Fatha avant la dernière lettre.",
+   "e": "مُرْسَلٌ : ce qui est envoyé."
+  },
+  {
+   "d": 2,
+   "q": "Que désigne مُسْتَخْدِمٌ ?",
+   "o": [
+    "Celui qui utilise",
+    "Ce qui est utilisé",
+    "L'action d'utiliser"
+   ],
+   "i": "Regarde la voyelle avant la dernière lettre.",
+   "e": "مُسْتَخْدِمٌ : participe actif ; مُسْتَخْدَمٌ : passif ; اِسْتِخْدَامٌ : maṣdar."
+  },
+  {
+   "d": 2,
+   "q": "Écris le participe actif de سَاعَدَ (forme III) : « celui qui aide ».",
+   "r": [
+    "مُسَاعِدٌ",
+    "مساعد"
+   ],
+   "i": "مُ + les lettres du verbe, kasra avant la fin.",
+   "e": "مُسَاعِدٌ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « La lettre est écrite en arabe. »",
+   "m": [
+    "الرِّسَالَةُ",
+    "مَكْتُوبَةٌ",
+    "بِالْعَرَبِيَّةِ"
+   ],
+   "fin": ".",
+   "i": "Le sujet, le participe accordé, le complément.",
+   "e": "الرِّسَالَةُ مَكْتُوبَةٌ بِالْعَرَبِيَّةِ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "الْبَابُ فَاتِحٌ.",
+   "r": [
+    "الْبَابُ مَفْتُوحٌ",
+    "الباب مفتوح"
+   ],
+   "i": "La porte subit l'action.",
+   "e": "مَفْتُوحٌ : participe passif."
+  },
+  {
+   "d": 3,
+   "q": "Lequel signifie « attendu » (ce qu'on attend) ?",
+   "o": [
+    "مُنْتَظَرٌ",
+    "مُنْتَظِرٌ",
+    "اِنْتِظَارٌ"
+   ],
+   "i": "Fatha avant la dernière lettre.",
+   "e": "مُنْتَظَرٌ ; مُنْتَظِرٌ est celui qui attend."
+  },
+  {
+   "d": 3,
+   "q": "Écris le participe passif de قَالَ : « ce qui est dit ».",
+   "r": [
+    "مَقُولٌ",
+    "مقول"
+   ],
+   "i": "Verbe creux : مَفْعُولٌ.",
+   "e": "مَقُولٌ : le wāw reste."
+  },
+  {
+   "d": 3,
+   "q": "Touche les deux participes passifs.",
+   "p": "هَذَا *مَكْتُوبٌ وَذَاكَ *مَفْتُوحٌ.",
+   "i": "Ils commencent tous deux par مَ.",
+   "e": "مَكْتُوبٌ et مَفْتُوحٌ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « L'utilisateur appuie sur le bouton. »",
+   "m": [
+    "الْمُسْتَخْدِمُ",
+    "يَضْغَطُ",
+    "الزِّرَّ"
+   ],
+   "fin": ".",
+   "i": "Le sujet, le verbe, puis l'objet à l'accusatif.",
+   "e": "الْمُسْتَخْدِمُ يَضْغَطُ الزِّرَّ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "الدَّرْسُ كَاتِبٌ عَلَى السَّبُّورَةِ.",
+   "r": [
+    "الدَّرْسُ مَكْتُوبٌ عَلَى السَّبُّورَةِ",
+    "الدرس مكتوب على السبورة"
+   ],
+   "i": "La leçon n'écrit pas : elle est écrite.",
+   "e": "مَكْتُوبٌ."
+  }
+ ],
+ "ar-masdar": [
+  {
+   "d": 1,
+   "q": "Le maṣdar de كَتَبَ est…",
+   "o": [
+    "كِتَابَةٌ",
+    "كَاتِبٌ",
+    "مَكْتُوبٌ"
+   ],
+   "i": "Le nom d'action.",
+   "e": "كِتَابَةٌ : « l'écriture »."
+  },
+  {
+   "d": 1,
+   "q": "Le maṣdar de خَرَجَ (sortir) est…",
+   "o": [
+    "خُرُوجٌ",
+    "خُرِيجٌ",
+    "خِرْجٌ"
+   ],
+   "i": "Moule فُعُولٌ.",
+   "e": "خُرُوجٌ : à apprendre avec le verbe."
+  },
+  {
+   "d": 1,
+   "q": "Quel moule est celui de la forme IV ?",
+   "o": [
+    "إِفْعَالٌ",
+    "تَفْعِيلٌ",
+    "اِسْتِفْعَالٌ"
+   ],
+   "i": "Le hamza initial revient.",
+   "e": "إِفْعَالٌ : إِرْسَالٌ."
+  },
+  {
+   "d": 1,
+   "q": "Écris le maṣdar de قَرَأَ : « la lecture ».",
+   "r": [
+    "قِرَاءَةٌ",
+    "قراءة"
+   ],
+   "i": "Moule فِعَالَةٌ.",
+   "e": "قِرَاءَةٌ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le maṣdar.",
+   "p": "*الدُّخُولُ مِنَ الْبَابِ الْأَيْمَنِ سَهْلٌ.",
+   "i": "C'est le nom de l'action d'entrer.",
+   "e": "الدُّخُولُ : maṣdar de دَخَلَ."
+  },
+  {
+   "d": 2,
+   "q": "Le maṣdar de la forme V تَعَلَّمَ est…",
+   "o": [
+    "تَعَلُّمٌ",
+    "تَعْلِيمٌ",
+    "تَعَالُمٌ"
+   ],
+   "i": "Moule تَفَعُّلٌ.",
+   "e": "تَعَلُّمٌ : « l'apprentissage »."
+  },
+  {
+   "d": 2,
+   "q": "Le maṣdar de la forme VIII اِنْتَظَرَ est…",
+   "o": [
+    "اِنْتِظَارٌ",
+    "اِنْتَظَارٌ",
+    "تَنْظِيرٌ"
+   ],
+   "i": "Moule اِفْتِعَالٌ.",
+   "e": "اِنْتِظَارٌ : kasra après اِنْـ."
+  },
+  {
+   "d": 2,
+   "q": "Écris le maṣdar de عَلَّمَ (forme II) : « l'enseignement ».",
+   "r": [
+    "تَعْلِيمٌ",
+    "تعليم"
+   ],
+   "i": "Moule تَفْعِيلٌ.",
+   "e": "تَعْلِيمٌ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « Le travail dans le jardin est agréable. »",
+   "m": [
+    "الْعَمَلُ",
+    "فِي",
+    "الْحَدِيقَةِ",
+    "مُمْتِعٌ"
+   ],
+   "fin": ".",
+   "i": "Le maṣdar est le sujet.",
+   "e": "الْعَمَلُ فِي الْحَدِيقَةِ مُمْتِعٌ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "الذَّهْبُ إِلَى الْمَدْرَسَةِ مُفِيدٌ.",
+   "r": [
+    "الذَّهَابُ إِلَى الْمَدْرَسَةِ مُفِيدٌ",
+    "الذهاب إلى المدرسة مفيد"
+   ],
+   "i": "ذَهْبٌ désigne l'or.",
+   "e": "الذَّهَابُ : maṣdar de ذَهَبَ."
+  },
+  {
+   "d": 3,
+   "q": "Quel est le maṣdar mīmī de خَرَجَ ?",
+   "o": [
+    "مَخْرَجٌ",
+    "خُرُوجٌ",
+    "مُخْرِجٌ"
+   ],
+   "i": "Le moule est مَفْعَلٌ.",
+   "e": "مَخْرَجٌ : la sortie."
+  },
+  {
+   "d": 3,
+   "q": "Écris le maṣdar de اِسْتَقْبَلَ : « l'accueil ».",
+   "r": [
+    "اِسْتِقْبَالٌ",
+    "استقبال"
+   ],
+   "i": "Forme X : اِسْتِفْعَالٌ.",
+   "e": "اِسْتِقْبَالٌ."
+  },
+  {
+   "d": 3,
+   "q": "Touche le maṣdar de forme IV.",
+   "p": "*إِكْرَامُ الضَّيْفِ وَاجِبٌ عَلَى كُلِّ مُسْلِمٍ.",
+   "i": "Le moule est إِفْعَالٌ.",
+   "e": "إِكْرَامٌ : maṣdar de أَكْرَمَ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « L'accueil des invités est un devoir. »",
+   "m": [
+    "اِسْتِقْبَالُ",
+    "الضُّيُوفِ",
+    "وَاجِبٌ"
+   ],
+   "fin": ".",
+   "i": "Le maṣdar en annexion, puis l'attribut.",
+   "e": "اِسْتِقْبَالُ الضُّيُوفِ وَاجِبٌ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "الْقِرَاءَةُ فِي الصَّبَاحِ مُفِيدٌ.",
+   "r": [
+    "الْقِرَاءَةُ فِي الصَّبَاحِ مُفِيدَةٌ",
+    "القراءة في الصباح مفيدة"
+   ],
+   "i": "قِرَاءَةٌ est féminin.",
+   "e": "مُفِيدَةٌ : accord au féminin."
+  }
+ ],
+ "ar-cinq-verbes": [
+  {
+   "d": 1,
+   "q": "Lequel est l'un des cinq verbes ?",
+   "o": [
+    "يَكْتُبُونَ",
+    "يَكْتُبُ",
+    "يَكْتُبْنَ"
+   ],
+   "i": "Il se termine par wāw + nûn.",
+   "e": "يَكْتُبُونَ : « ils écrivent »."
+  },
+  {
+   "d": 1,
+   "q": "Après لَنْ, « ils iront » devient…",
+   "o": [
+    "لَنْ يَذْهَبُوا",
+    "لَنْ يَذْهَبُونَ",
+    "لَنْ يَذْهَبْ"
+   ],
+   "i": "Le nûn tombe.",
+   "e": "لَنْ يَذْهَبُوا."
+  },
+  {
+   "d": 1,
+   "q": "Dans يَكْتُبَانِ, le nûn porte…",
+   "o": [
+    "une kasra",
+    "une fatha",
+    "un soukoun"
+   ],
+   "i": "Le duel a un nûn particulier.",
+   "e": "Le nûn du duel est avec kasra."
+  },
+  {
+   "d": 1,
+   "q": "Écris « ils n'ont pas écrit » (لَمْ + كَتَبَ).",
+   "r": [
+    "لَمْ يَكْتُبُوا",
+    "لم يكتبوا"
+   ],
+   "i": "Apocopé des cinq verbes.",
+   "e": "لَمْ يَكْتُبُوا."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe qui garde son nûn (indicatif).",
+   "p": "الطُّلَّابُ *يَدْرُسُونَ فِي الْمَكْتَبَةِ لَكِنَّهُمْ لَنْ يَنَامُوا هُنَاكَ.",
+   "i": "Cherche le verbe qui n'est pas précédé de لَنْ.",
+   "e": "يَدْرُسُونَ : indicatif."
+  },
+  {
+   "d": 2,
+   "q": "« Tu (féminin) n'as pas écrit la lettre » se dit…",
+   "o": [
+    "لَمْ تَكْتُبِي الرِّسَالَةَ",
+    "لَمْ تَكْتُبِينَ الرِّسَالَةَ",
+    "لَمْ تَكْتُبُوا الرِّسَالَةَ"
+   ],
+   "i": "Après لَمْ, le nûn tombe ; le féminin garde son yā'.",
+   "e": "لَمْ تَكْتُبِي."
+  },
+  {
+   "d": 2,
+   "q": "Après أَنْ, « vous (masculin pluriel) étudiez » devient…",
+   "o": [
+    "أَنْ تَدْرُسُوا",
+    "أَنْ تَدْرُسُونَ",
+    "أَنْ تَدْرُسْنَ"
+   ],
+   "i": "Subjonctif : plus de nûn.",
+   "e": "أَنْ تَدْرُسُوا."
+  },
+  {
+   "d": 2,
+   "q": "Écris « tu (féminin) n'iras pas » (لَنْ + ذَهَبَ).",
+   "r": [
+    "لَنْ تَذْهَبِي",
+    "لن تذهبي"
+   ],
+   "i": "Le yā' reste, le nûn tombe.",
+   "e": "لَنْ تَذْهَبِي."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « Les garçons ne mangeront pas maintenant. »",
+   "m": [
+    "الْأَوْلَادُ",
+    "لَنْ",
+    "يَأْكُلُوا",
+    "الْآنَ"
+   ],
+   "fin": ".",
+   "i": "Sujet, لَنْ, verbe, moment.",
+   "e": "الْأَوْلَادُ لَنْ يَأْكُلُوا الْآنَ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "الطُّلَّابُ لَنْ يَكْتُبُونَ الدَّرْسَ.",
+   "r": [
+    "الطُّلَّابُ لَنْ يَكْتُبُوا الدَّرْسَ",
+    "الطلاب لن يكتبوا الدرس"
+   ],
+   "i": "Après لَنْ, il manque quelque chose à la fin du verbe.",
+   "e": "يَكْتُبُوا : le nûn tombe."
+  },
+  {
+   "d": 3,
+   "q": "Dans لَنْ يَكْتُبْنَ (les filles n'écriront pas), le nûn est…",
+   "o": [
+    "le pronom féminin pluriel : il ne tombe pas",
+    "une marque d'indicatif : il devrait tomber",
+    "un nûn d'insistance"
+   ],
+   "i": "Compare avec يَكْتُبُونَ.",
+   "e": "Dans يَكْتُبْنَ, le nûn est le pronom « elles »."
+  },
+  {
+   "d": 3,
+   "q": "Écris « tu (féminin) ne dis pas » avec لَا d'interdiction : لَا ___ (قَالَ).",
+   "r": [
+    "تَقُولِي",
+    "تقولي"
+   ],
+   "i": "Apocopé de تَقُولِينَ.",
+   "e": "لَا تَقُولِي."
+  },
+  {
+   "d": 3,
+   "q": "Touche le verbe qui a perdu son nûn.",
+   "p": "لَمْ *يَذْهَبَا إِلَى الْمَسْجِدِ لَكِنَّهُمَا يُصَلِّيَانِ فِي الْبَيْتِ.",
+   "i": "Il suit لَمْ.",
+   "e": "يَذْهَبَا : apocopé du duel."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « Les deux filles n'iront pas à l'école. »",
+   "m": [
+    "الْبِنْتَانِ",
+    "لَنْ",
+    "تَذْهَبَا",
+    "إِلَى",
+    "الْمَدْرَسَةِ"
+   ],
+   "fin": ".",
+   "i": "Le duel féminin : تَـ.",
+   "e": "الْبِنْتَانِ لَنْ تَذْهَبَا إِلَى الْمَدْرَسَةِ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "أُرِيدُ أَنْ تَكْتُبِينَ الرِّسَالَةَ.",
+   "r": [
+    "أُرِيدُ أَنْ تَكْتُبِي الرِّسَالَةَ",
+    "أريد أن تكتبي الرسالة"
+   ],
+   "i": "Après أَنْ, le nûn tombe.",
+   "e": "أَنْ تَكْتُبِي."
+  }
+ ],
+ "ar-doublement-faibles": [
+  {
+   "d": 1,
+   "q": "« Il voit la lune » se dit…",
+   "o": [
+    "يَرَى الْقَمَرَ",
+    "يَرْأَى الْقَمَرَ",
+    "يَرِي الْقَمَرَ"
+   ],
+   "i": "Le hamza disparaît à l'inaccompli.",
+   "e": "يَرَى."
+  },
+  {
+   "d": 1,
+   "q": "Lequel est l'impératif de أَتَى (يَأْتِي) ?",
+   "o": [
+    "اِئْتِ",
+    "أَتِ",
+    "إِيتِ"
+   ],
+   "i": "Alif de liaison, hamza, tā'.",
+   "e": "اِئْتِ."
+  },
+  {
+   "d": 1,
+   "q": "« Tu es venu » (جَاءَ, masculin) se dit…",
+   "o": [
+    "جِئْتَ",
+    "جَاءْتَ",
+    "جُئْتَ"
+   ],
+   "i": "La jīm prend une kasra.",
+   "e": "جِئْتَ."
+  },
+  {
+   "d": 1,
+   "q": "Écris « j'ai vu » (رَأَى).",
+   "r": [
+    "رَأَيْتُ",
+    "رأيت"
+   ],
+   "i": "Le yā' réapparaît.",
+   "e": "رَأَيْتُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche l'impératif de وَقَى.",
+   "p": "*قِ نَفْسَكَ مِنَ الْحَرِّ.",
+   "i": "Il ne reste qu'une lettre.",
+   "e": "قِ."
+  },
+  {
+   "d": 2,
+   "q": "Que signifie لَمْ يَجِئْ ?",
+   "o": [
+    "Il n'est pas venu",
+    "Il ne viendra pas",
+    "Il ne vient pas"
+   ],
+   "i": "لَمْ nie le passé.",
+   "e": "لَمْ يَجِئْ : il n'est pas venu."
+  },
+  {
+   "d": 2,
+   "q": "Pourquoi dit-on لَمْ يَرَ et non لَمْ يَرَى ?",
+   "o": [
+    "L'apocopé supprime la lettre faible finale",
+    "C'est une faute d'orthographe",
+    "Le verbe est au passif"
+   ],
+   "i": "Pense au soukoun de l'apocopé.",
+   "e": "L'alif maqṣūra tombe."
+  },
+  {
+   "d": 2,
+   "q": "Écris « il n'est pas venu » : لَمْ ___ (جَاءَ).",
+   "r": [
+    "يَجِئْ",
+    "يجئ",
+    "يجيء"
+   ],
+   "i": "Apocopé de يَجِيءُ.",
+   "e": "لَمْ يَجِئْ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « J'ai vu la lune hier soir. »",
+   "m": [
+    "رَأَيْتُ",
+    "الْقَمَرَ",
+    "الْبَارِحَةَ"
+   ],
+   "fin": ".",
+   "i": "Verbe, objet, moment.",
+   "e": "رَأَيْتُ الْقَمَرَ الْبَارِحَةَ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "لَمْ يَرَى الْوَلَدُ الْقَمَرَ.",
+   "r": [
+    "لَمْ يَرَ الْوَلَدُ الْقَمَرَ",
+    "لم ير الولد القمر"
+   ],
+   "i": "Après لَمْ, une lettre tombe.",
+   "e": "لَمْ يَرَ."
+  },
+  {
+   "d": 3,
+   "q": "Après لَنْ, « il verra » devient…",
+   "o": [
+    "لَنْ يَرَى",
+    "لَنْ يَرَ",
+    "لَنْ يَرِي"
+   ],
+   "i": "Au subjonctif, la lettre faible reste.",
+   "e": "لَنْ يَرَى."
+  },
+  {
+   "d": 3,
+   "q": "Écris l'impératif de جَاءَ : « viens ! ».",
+   "r": [
+    "جِئْ",
+    "جئ",
+    "جيء"
+   ],
+   "i": "Il suit l'apocopé de يَجِيءُ.",
+   "e": "جِئْ."
+  },
+  {
+   "d": 3,
+   "q": "Touche l'impératif de وَقَى (et non celui de حَمَى).",
+   "p": "اِحْمِ أَهْلَكَ. *قِ نَفْسَكَ مِنَ الْبَرْدِ.",
+   "i": "Il n'a qu'une lettre.",
+   "e": "قِ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « Le professeur n'est pas venu aujourd'hui. »",
+   "m": [
+    "لَمْ",
+    "يَجِئِ",
+    "الْأُسْتَاذُ",
+    "الْيَوْمَ"
+   ],
+   "fin": ".",
+   "i": "Négation, verbe, sujet, moment.",
+   "e": "لَمْ يَجِئِ الْأُسْتَاذُ الْيَوْمَ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "جَاءْتُ مِنَ الْمَدْرَسَةِ.",
+   "r": [
+    "جِئْتُ مِنَ الْمَدْرَسَةِ",
+    "جئت من المدرسة"
+   ],
+   "i": "L'alif tombe devant la terminaison.",
+   "e": "جِئْتُ."
+  }
+ ]
+}

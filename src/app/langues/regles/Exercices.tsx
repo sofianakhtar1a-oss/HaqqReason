@@ -4,6 +4,8 @@ import { Check, CircleCheck, CircleX, Eraser, Eye, Lightbulb, ListChecks, Rotate
 import { useEffect, useMemo, useRef, useState } from "react";
 import { type Choix, type Corriger, type Ecrire, type Exercice, type Ordre, type Toucher, typeExercice } from "@/lib/regles/types";
 import { bonneReponse, differences, motsAToucher, normaliser, ordreJuste, phraseOrdre, verdictEcrit } from "@/lib/regles/verifier";
+import { ClavierArabe, useClavierOuvert } from "../arabe/Clavier";
+import { useCible, useLangue } from "../contexte";
 
 /*
  * Les exercices de l'entraînement, du carnet d'erreurs et des examens : les cinq types (choix, écrire,
@@ -67,6 +69,7 @@ type PropsExercice = {
 
 /** Un exercice, quel que soit son type. */
 export function ExerciceVue({ item, mode, derniere, libelleFin, onSuite }: PropsExercice) {
+  const cible = useCible();
   const x = item.exercice;
   const type = typeExercice(x);
   const [statut, setStatut] = useState<Statut>("attente");
@@ -151,7 +154,7 @@ export function ExerciceVue({ item, mode, derniere, libelleFin, onSuite }: Props
             <div>
               <p>
                 <strong>La bonne réponse :</strong>{" "}
-                <span lang="en" className="rg-reponse-juste">
+                <span {...cible(bonneReponse(x))} className="rg-reponse-juste">
                   {bonneReponse(x)}
                 </span>
               </p>
@@ -187,6 +190,7 @@ export function ExerciceVue({ item, mode, derniere, libelleFin, onSuite }: Props
 }
 
 function VueChoix({ x, fini, mode, onReussi, onRate }: { x: Choix; fini: boolean; mode: Mode; onReussi: () => void; onRate: (o: string) => void }) {
+  const cible = useCible();
   const [options] = useState(() => melanger(x.o));
   const [pistes, setPistes] = useState<string[]>([]);
   const [choisi, setChoisi] = useState<string | null>(null);
@@ -198,7 +202,7 @@ function VueChoix({ x, fini, mode, onReussi, onRate }: { x: Choix; fini: boolean
           key={o}
           type="button"
           className="rg-option"
-          lang="en"
+          {...cible(o)}
           data-etat={fini && mode === "guide" && o === bonne ? "bonne" : fini && mode === "examen" && o === choisi ? "choisi" : pistes.includes(o) ? "piste" : undefined}
           disabled={fini || pistes.includes(o)}
           onClick={() => {
@@ -218,6 +222,10 @@ function VueChoix({ x, fini, mode, onReussi, onRate }: { x: Choix; fini: boolean
 }
 
 function VueEcrire({ x, fini, revele, onReussi, onRate }: { x: Ecrire; fini: boolean; revele: boolean; onReussi: (v: string) => void; onRate: (indice: string, v?: string, compte?: boolean) => void }) {
+  const champ = useRef<HTMLInputElement>(null);
+  const arabe = useLangue().code === "ar";
+  const [clavier] = useClavierOuvert();
+  const cible = useCible();
   const [valeur, setValeur] = useState("");
   const [presque, setPresque] = useState(false);
   const verifier = () => {
@@ -225,7 +233,7 @@ function VueEcrire({ x, fini, revele, onReussi, onRate }: { x: Ecrire; fini: boo
     if (verdict === "juste") return onReussi(valeur);
     if (verdict === "presque" && !presque) {
       setPresque(true);
-      return onRate("Tu y es presque : une seule lettre est à corriger. Regarde bien l'orthographe (une lettre doublée, un e, un y ?).", valeur, false);
+      return onRate(arabe ? "Tu y es presque : regarde la hamza (أ إ ؤ ئ ء), la tâ marbûta (ة) ou l'alif maqsûra (ى)." : "Tu y es presque : une seule lettre est à corriger. Regarde bien l'orthographe (une lettre doublée, un e, un y ?).", valeur, false);
     }
     onRate(x.i, valeur);
   };
@@ -238,11 +246,13 @@ function VueEcrire({ x, fini, revele, onReussi, onRate }: { x: Ecrire; fini: boo
       }}
     >
       <input
+        ref={champ}
         type="text"
         value={valeur}
         onChange={(e) => setValeur(e.target.value)}
         disabled={fini}
-        lang="en"
+        {...cible()}
+        inputMode={arabe && clavier ? "none" : undefined}
         aria-label="Ta réponse"
         placeholder="Écris ta réponse"
         autoCapitalize="off"
@@ -256,11 +266,13 @@ function VueEcrire({ x, fini, revele, onReussi, onRate }: { x: Ecrire; fini: boo
           Vérifier
         </button>
       )}
+      {arabe && !fini && <ClavierArabe champ={champ} valeur={valeur} onValeur={setValeur} />}
     </form>
   );
 }
 
 function VueToucher({ x, fini, onReussi, onRate }: { x: Toucher; fini: boolean; onReussi: () => void; onRate: (v: string) => void }) {
+  const cible = useCible();
   const mots = useMemo(() => motsAToucher(x.p), [x]);
   const [choisis, setChoisis] = useState<number[]>([]);
   const [pistes, setPistes] = useState<number[]>([]);
@@ -274,7 +286,7 @@ function VueToucher({ x, fini, onReussi, onRate }: { x: Toucher; fini: boolean; 
   };
   return (
     <div className="rg-toucher">
-      <p className="rg-toucher-phrase" lang="en">
+      <p className="rg-toucher-phrase" {...cible()}>
         {mots.map((m, i) => (
           <span key={i}>
             <button
@@ -313,6 +325,7 @@ function melangerMorceaux(m: string[]) {
 }
 
 function VueOrdre({ x, fini, revele, onReussi, onRate }: { x: Ordre; fini: boolean; revele: boolean; onReussi: (v: string) => void; onRate: (v: string) => void }) {
+  const cible = useCible();
   const [banque] = useState(() => melangerMorceaux(x.m));
   const [choisis, setChoisis] = useState<number[]>([]);
   const [faux, setFaux] = useState(false);
@@ -327,7 +340,7 @@ function VueOrdre({ x, fini, revele, onReussi, onRate }: { x: Ordre; fini: boole
   const affichee = revele ? x.m : morceaux;
   return (
     <div className="rg-ordre">
-      <p className="rg-ordre-ligne" lang="en" data-etat={fini && !revele ? "bonne" : revele ? "revele" : faux ? "piste" : undefined} aria-label="Ta phrase">
+      <p className="rg-ordre-ligne" {...cible()} data-etat={fini && !revele ? "bonne" : revele ? "revele" : faux ? "piste" : undefined} aria-label="Ta phrase">
         {affichee.length === 0 && <span className="rg-ordre-vide">Touche les morceaux dans l&apos;ordre…</span>}
         {affichee.map((t, k) => {
           const texte = k === 0 ? t.charAt(0).toUpperCase() + t.slice(1) : t;
@@ -355,7 +368,7 @@ function VueOrdre({ x, fini, revele, onReussi, onRate }: { x: Ordre; fini: boole
       </p>
       {!fini && (
         <>
-          <div className="rg-ordre-banque" role="group" aria-label="Les morceaux à placer" lang="en">
+          <div className="rg-ordre-banque" role="group" aria-label="Les morceaux à placer" {...cible()}>
             {banque.map((b, k) =>
               choisis.includes(k) ? (
                 <span key={k} className="rg-morceau" data-vide aria-hidden="true">
@@ -385,9 +398,10 @@ function VueOrdre({ x, fini, revele, onReussi, onRate }: { x: Ordre; fini: boole
 
 /** La phrase corrigée, avec ce qui a changé par rapport à la phrase fautive. */
 export function PhraseCorrigee({ fautive, juste }: { fautive: string; juste: string }) {
+  const cible = useCible();
   const d = differences(fautive, juste).filter((m) => m.etat !== "trop");
   return (
-    <span lang="en">
+    <span {...cible()}>
       {d.map((m, k) => (
         <span key={k}>
           {k > 0 && " "}
@@ -399,6 +413,10 @@ export function PhraseCorrigee({ fautive, juste }: { fautive: string; juste: str
 }
 
 function VueCorriger({ x, fini, revele, onReussi, onRate }: { x: Corriger; fini: boolean; revele: boolean; onReussi: (v: string) => void; onRate: (indice: string, v?: string, compte?: boolean) => void }) {
+  const champ = useRef<HTMLInputElement>(null);
+  const arabe = useLangue().code === "ar";
+  const [clavier] = useClavierOuvert();
+  const cible = useCible();
   const [valeur, setValeur] = useState(x.f);
   const [presque, setPresque] = useState(false);
   const verifier = () => {
@@ -407,7 +425,7 @@ function VueCorriger({ x, fini, revele, onReussi, onRate }: { x: Corriger; fini:
     if (verdict === "juste") return onReussi(valeur);
     if (verdict === "presque" && !presque) {
       setPresque(true);
-      return onRate("Tu y es presque : une seule lettre est encore à corriger.", valeur, false);
+      return onRate(arabe ? "Tu y es presque : regarde la hamza (أ إ ؤ ئ ء), la tâ marbûta (ة) ou l'alif maqsûra (ى)." : "Tu y es presque : une seule lettre est encore à corriger.", valeur, false);
     }
     onRate(x.i, valeur);
   };
@@ -415,7 +433,7 @@ function VueCorriger({ x, fini, revele, onReussi, onRate }: { x: Corriger; fini:
     <div className="rg-corriger">
       <p className="rg-corriger-fautive">
         <span className="rg-corriger-etiquette">La phrase à corriger</span>
-        <span lang="en">{x.f}</span>
+        <span {...cible(x.f)}>{x.f}</span>
       </p>
       {revele && (
         <p className="rg-corriger-juste">
@@ -431,11 +449,13 @@ function VueCorriger({ x, fini, revele, onReussi, onRate }: { x: Corriger; fini:
         }}
       >
         <input
+          ref={champ}
           type="text"
           value={valeur}
           onChange={(e) => setValeur(e.target.value)}
           disabled={fini}
-          lang="en"
+          {...cible()}
+          inputMode={arabe && clavier ? "none" : undefined}
           aria-label="La phrase corrigée"
           autoCapitalize="off"
           autoCorrect="off"
@@ -453,6 +473,7 @@ function VueCorriger({ x, fini, revele, onReussi, onRate }: { x: Corriger; fini:
             </button>
           </>
         )}
+        {arabe && !fini && <ClavierArabe champ={champ} valeur={valeur} onValeur={setValeur} />}
       </form>
     </div>
   );
@@ -531,6 +552,7 @@ type PropsBilan = {
 };
 
 export function BilanSerie({ items, reponses, mode, titre, phrase, onRefaireErreurs, onRecommencer, autres, complement }: PropsBilan) {
+  const cible = useCible();
   const [filtre, setFiltre] = useState<"tout" | "erreurs">("tout");
   const parRef = new Map(reponses.map((r) => [r.ref, r]));
   const justes = reponses.filter((r) => r.juste).length;
@@ -630,11 +652,11 @@ export function BilanSerie({ items, reponses, mode, titre, phrase, onRefaireErre
                   </p>
                   {type === "corriger" && (
                     <p className="rg-correction-ligne">
-                      <span>Phrase de départ :</span> <span lang="en">{(x as Corriger).f}</span>
+                      <span>Phrase de départ :</span> <span {...cible()}>{(x as Corriger).f}</span>
                     </p>
                   )}
                   {type === "toucher" && (
-                    <p className="rg-correction-ligne" lang="en">
+                    <p className="rg-correction-ligne" {...cible()}>
                       {motsAToucher((x as Toucher).p).map((m, k) => (
                         <span key={k}>
                           {k > 0 && " "}
@@ -645,18 +667,18 @@ export function BilanSerie({ items, reponses, mode, titre, phrase, onRefaireErre
                   )}
                   {r?.donnee && !ok && (
                     <p className="rg-correction-ligne rg-correction-donnee">
-                      <span>Ta réponse :</span> <s lang="en">{r.donnee}</s>
+                      <span>Ta réponse :</span> <s {...cible()}>{r.donnee}</s>
                     </p>
                   )}
                   {type !== "toucher" && (
                     <p className="rg-correction-ligne rg-correction-bonne">
                       <span>Bonne réponse :</span>{" "}
-                      {type === "corriger" ? <PhraseCorrigee fautive={(x as Corriger).f} juste={(x as Corriger).r[0]} /> : <strong lang="en">{bonneReponse(x)}</strong>}
+                      {type === "corriger" ? <PhraseCorrigee fautive={(x as Corriger).f} juste={(x as Corriger).r[0]} /> : <strong {...cible()}>{bonneReponse(x)}</strong>}
                     </p>
                   )}
                   {(type === "ecrire" || type === "corriger") && (x as Ecrire).r.length > 1 && (
                     <p className="rg-correction-ligne rg-correction-aussi">
-                      <span>Aussi accepté :</span> <span lang="en">{(x as Ecrire).r.slice(1, 4).join(" · ")}</span>
+                      <span>Aussi accepté :</span> <span {...cible()}>{(x as Ecrire).r.slice(1, 4).join(" · ")}</span>
                     </p>
                   )}
                   <p className="rg-correction-pourquoi">{x.e}</p>

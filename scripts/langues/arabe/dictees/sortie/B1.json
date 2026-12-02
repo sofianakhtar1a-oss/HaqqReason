@@ -1,0 +1,785 @@
+{
+  "niveau": "B1",
+  "dictees": [
+    {
+      "n": 1,
+      "titre": "Ma famille réunie",
+      "piege": "« أُسْرَتِي » commence par une hamza sur alif (أُ) ; sa tāʾ marbūṭa devient une tāʾ ouverte (ـتِـ) devant le suffixe « ـي ».",
+      "phrases": [
+        {
+          "ar": "فِي صَبَاحِ الْجُمُعَةِ اجْتَمَعَتْ أُسْرَتِي كُلُّهَا فِي بَيْتِ جَدِّي.",
+          "fr": "Le vendredi matin, toute ma famille s'est réunie chez mon grand-père."
+        },
+        {
+          "ar": "كَانَ جَدِّي يَنْتَظِرُنَا أَمَامَ الْبَابِ لِأَنَّهُ يُحِبُّ أَنْ يَسْتَقْبِلَ ضُيُوفَهُ.",
+          "fr": "Mon grand-père nous attendait devant la porte parce qu'il aime accueillir ses invités."
+        },
+        {
+          "ar": "عِنْدَمَا دَخَلْنَا الْبَيْتَ، سَلَّمَتْ عَلَيْنَا جَدَّتِي وَقَبَّلَتْ أَطْفَالَ أَخِي.",
+          "fr": "Quand nous sommes entrés dans la maison, ma grand-mère nous a salués et a embrassé les enfants de mon frère."
+        },
+        {
+          "ar": "كَانَتْ عَمَّتِي تُحَضِّرُ الطَّعَامَ الَّذِي يُفَضِّلُهُ الْجَمِيعُ.",
+          "fr": "Ma tante préparait le repas que tout le monde préfère."
+        },
+        {
+          "ar": "جَلَسْنَا حَوْلَ الْمَائِدَةِ، وَسَأَلَ أَبِي أَوْلَادَهُ عَنْ دُرُوسِهِمْ.",
+          "fr": "Nous nous sommes assis autour de la table, et mon père a interrogé ses enfants sur leurs cours."
+        },
+        {
+          "ar": "إِنَّ أَجْمَلَ لَحْظَةٍ هِيَ الَّتِي نَضْحَكُ فِيهَا مَعًا.",
+          "fr": "Le plus beau moment est celui où nous rions ensemble."
+        },
+        {
+          "ar": "بَعْدَ الْغَدَاءِ، شَرِبْنَا الشَّايَ وَتَحَدَّثْنَا عَنْ ذِكْرَيَاتِنَا الْقَدِيمَةِ.",
+          "fr": "Après le déjeuner, nous avons bu le thé et parlé de nos vieux souvenirs."
+        },
+        {
+          "ar": "وَقَبْلَ الرُّجُوعِ وَعَدْنَا جَدِّي بِأَنْ نَزُورَهُ كُلَّ أُسْبُوعٍ.",
+          "fr": "Avant de rentrer, nous avons promis à mon grand-père de lui rendre visite chaque semaine."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "titre": "À l'école",
+      "piege": "Devant une lettre solaire, on écrit le lām de l'article sans l'entendre : « الشَّارِعُ » se prononce « ash-shāriʿ » mais s'écrit avec ال.",
+      "phrases": [
+        {
+          "ar": "فِي الصَّبَاحِ الْبَاكِرِ ذَهَبْتُ إِلَى الْمَدْرَسَةِ مَعَ صَدِيقِي.",
+          "fr": "Tôt le matin, je suis allé à l'école avec mon ami."
+        },
+        {
+          "ar": "كَانَ الشَّارِعُ هَادِئًا لِأَنَّ الْأَطْفَالَ لَمْ يَصِلُوا بَعْدُ.",
+          "fr": "La rue était calme parce que les enfants n'étaient pas encore arrivés."
+        },
+        {
+          "ar": "دَخَلَ الْمُعَلِّمُ الْفَصْلَ وَطَلَبَ مِنَّا أَنْ نَفْتَحَ الْكُتُبَ.",
+          "fr": "Le professeur est entré dans la classe et nous a demandé d'ouvrir les livres."
+        },
+        {
+          "ar": "شَرَحَ لَنَا الدَّرْسَ الَّذِي كَتَبَهُ عَلَى السَّبُّورَةِ.",
+          "fr": "Il nous a expliqué la leçon qu'il avait écrite au tableau."
+        },
+        {
+          "ar": "سَأَلَتْ زَمِيلَتِي سُؤَالًا صَعْبًا فَأَجَابَ الْمُعَلِّمُ بِهُدُوءٍ.",
+          "fr": "Ma camarade a posé une question difficile, et le professeur a répondu calmement."
+        },
+        {
+          "ar": "فِي وَقْتِ الْفُسْحَةِ لَعِبْنَا كُرَةَ الْقَدَمِ فِي السَّاحَةِ.",
+          "fr": "À la récréation, nous avons joué au football dans la cour."
+        },
+        {
+          "ar": "وَعِنْدَمَا رَنَّ الْجَرَسُ رَجَعْنَا إِلَى الْفَصْلِ مُسْرِعِينَ.",
+          "fr": "Quand la cloche a sonné, nous sommes retournés en classe en nous dépêchant."
+        },
+        {
+          "ar": "إِنَّ الْعِلْمَ نُورٌ، وَيَجِبُ أَنْ نَتَعَلَّمَ كُلَّ يَوْمٍ شَيْئًا جَدِيدًا.",
+          "fr": "Le savoir est une lumière, et nous devons apprendre chaque jour quelque chose de nouveau."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "titre": "Au marché",
+      "piege": "« طَازَجَةً » : le tanwīn fatḥ sur une tāʾ marbūṭa ne prend pas d'alif ; attention à ne pas confondre ط et ت.",
+      "phrases": [
+        {
+          "ar": "ذَهَبَتْ أُمِّي إِلَى السُّوقِ لِأَنَّ الثَّلَّاجَةَ كَانَتْ فَارِغَةً.",
+          "fr": "Ma mère est allée au marché parce que le réfrigérateur était vide."
+        },
+        {
+          "ar": "اشْتَرَتْ تُفَّاحًا وَبُرْتُقَالًا وَخَضْرَوَاتٍ طَازَجَةً مِنْ بَائِعٍ مَعْرُوفٍ.",
+          "fr": "Elle a acheté des pommes, des oranges et des légumes frais chez un marchand connu."
+        },
+        {
+          "ar": "قَالَ لَهَا الْبَائِعُ إِنَّ الْأَسْعَارَ ارْتَفَعَتْ هَذَا الْأُسْبُوعَ.",
+          "fr": "Le marchand lui a dit que les prix avaient augmenté cette semaine."
+        },
+        {
+          "ar": "فَتَفَاوَضَتْ مَعَهُ طَوِيلًا حَتَّى قَبِلَ أَنْ يُخَفِّضَ الثَّمَنَ.",
+          "fr": "Elle a longuement marchandé avec lui jusqu'à ce qu'il accepte de baisser le prix."
+        },
+        {
+          "ar": "حَمَلْتُ مَعَهَا الْأَكْيَاسَ الثَّقِيلَةَ، وَمَشَيْنَا بَيْنَ الْبَاعَةِ.",
+          "fr": "J'ai porté avec elle les sacs lourds, et nous avons marché parmi les vendeurs."
+        },
+        {
+          "ar": "كَانَتِ الرَّائِحَةُ الطَّيِّبَةُ تَخْرُجُ مِنْ مَخْبَزٍ قَرِيبٍ.",
+          "fr": "Une bonne odeur sortait d'une boulangerie proche."
+        },
+        {
+          "ar": "اشْتَرَيْنَا خُبْزًا سَاخِنًا وَأَكَلْنَا مِنْهُ قَبْلَ أَنْ نَصِلَ.",
+          "fr": "Nous avons acheté du pain chaud et en avons mangé avant d'arriver."
+        },
+        {
+          "ar": "رَجَعْنَا إِلَى الْبَيْتِ مَسْرُورَيْنِ فَقَدْ كَانَ يَوْمًا جَمِيلًا.",
+          "fr": "Nous sommes rentrés à la maison contents, car la journée avait été belle."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "titre": "Un voyage en train",
+      "piege": "« أَشْيَاءَ » finit par une hamza après un alif : on n'ajoute ni tanwīn ni alif ; « اشْتَرَى » finit par un alif maqṣūra (ى).",
+      "phrases": [
+        {
+          "ar": "فِي الصَّيْفِ الْمَاضِي سَافَرْنَا بِالْقِطَارِ إِلَى مَدِينَةٍ سَاحِلِيَّةٍ.",
+          "fr": "L'été dernier, nous avons voyagé en train vers une ville côtière."
+        },
+        {
+          "ar": "وَصَلْنَا إِلَى الْمَحَطَّةِ قَبْلَ الْمَوْعِدِ لِأَنَّ أَبِي يَكْرَهُ التَّأَخُّرَ.",
+          "fr": "Nous sommes arrivés à la gare avant l'heure, car mon père déteste être en retard."
+        },
+        {
+          "ar": "اشْتَرَى أَخِي التَّذَاكِرَ وَوَضَعْنَا الْحَقَائِبَ فِي مَكَانٍ آمِنٍ.",
+          "fr": "Mon frère a acheté les billets, et nous avons mis les bagages dans un endroit sûr."
+        },
+        {
+          "ar": "جَلَسْتُ بِجَانِبِ النَّافِذَةِ أُشَاهِدُ الْحُقُولَ الَّتِي تَمُرُّ أَمَامِي.",
+          "fr": "Je me suis assis près de la fenêtre en regardant les champs défiler devant moi."
+        },
+        {
+          "ar": "كَانَ الْقِطَارُ سَرِيعًا وَلَمْ نَشْعُرْ بِالتَّعَبِ.",
+          "fr": "Le train était rapide, et nous n'avons pas ressenti la fatigue."
+        },
+        {
+          "ar": "عِنْدَمَا نَزَلْنَا اسْتَقْبَلَنَا نَسِيمٌ بَارِدٌ يَحْمِلُ رَائِحَةَ الْبَحْرِ.",
+          "fr": "Quand nous sommes descendus, une brise fraîche nous a accueillis, portant l'odeur de la mer."
+        },
+        {
+          "ar": "أَقَمْنَا فِي فُنْدُقٍ صَغِيرٍ يُطِلُّ عَلَى الشَّاطِئِ.",
+          "fr": "Nous avons séjourné dans un petit hôtel qui donne sur la plage."
+        },
+        {
+          "ar": "إِنَّ السَّفَرَ يُعَلِّمُنَا أَشْيَاءَ كَثِيرَةً لَا نَجِدُهَا فِي الْكُتُبِ.",
+          "fr": "Le voyage nous apprend beaucoup de choses que nous ne trouvons pas dans les livres."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "titre": "Un jour de pluie",
+      "piege": "« كَأْسًا » : après un soukoun, la hamza à la fatḥa s'écrit sur un alif ; l'alif du tanwīn s'ajoute ensuite.",
+      "phrases": [
+        {
+          "ar": "أَصْبَحَتِ السَّمَاءُ رَمَادِيَّةً وَبَدَأَ الْمَطَرُ يَنْزِلُ بِغَزَارَةٍ.",
+          "fr": "Le ciel est devenu gris et la pluie a commencé à tomber abondamment."
+        },
+        {
+          "ar": "كَانَتِ الرِّيحُ قَوِيَّةً فَأَغْلَقْتُ النَّوَافِذَ كُلَّهَا.",
+          "fr": "Le vent était fort, alors j'ai fermé toutes les fenêtres."
+        },
+        {
+          "ar": "لَمْ أَخْرُجْ مِنَ الْبَيْتِ لِأَنَّ الطُّرُقَ امْتَلَأَتْ بِالْمَاءِ.",
+          "fr": "Je ne suis pas sorti de la maison parce que les routes s'étaient remplies d'eau."
+        },
+        {
+          "ar": "جَلَسْتُ قُرْبَ الْمِدْفَأَةِ وَشَرِبْتُ كَأْسًا مِنَ الْحَلِيبِ السَّاخِنِ.",
+          "fr": "Je me suis assis près du poêle et j'ai bu un verre de lait chaud."
+        },
+        {
+          "ar": "قَرَأْتُ كِتَابًا قَدِيمًا عَنْ حَيَاةِ الْبَحَّارَةِ.",
+          "fr": "J'ai lu un vieux livre sur la vie des marins."
+        },
+        {
+          "ar": "وَبَعْدَ سَاعَتَيْنِ تَوَقَّفَ الْمَطَرُ وَظَهَرَتِ الشَّمْسُ مِنْ بَيْنِ الْغُيُومِ.",
+          "fr": "Deux heures plus tard, la pluie s'est arrêtée et le soleil est apparu entre les nuages."
+        },
+        {
+          "ar": "رَأَيْتُ قَوْسَ قُزَحَ جَمِيلًا يَمْتَدُّ فَوْقَ الْمَدِينَةِ.",
+          "fr": "J'ai vu un bel arc-en-ciel s'étendre au-dessus de la ville."
+        },
+        {
+          "ar": "خَرَجْتُ إِلَى الْحَدِيقَةِ لِأَتَنَفَّسَ الْهَوَاءَ النَّقِيَّ بَعْدَ الْعَاصِفَةِ.",
+          "fr": "Je suis sorti au jardin pour respirer l'air pur après la tempête."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "titre": "Notre nouvelle maison",
+      "piege": "« هَذَا » s'écrit sans alif après le hāʾ, bien qu'on entende un « â » long : on écrit هذا et non « هاذا ».",
+      "phrases": [
+        {
+          "ar": "انْتَقَلْنَا الشَّهْرَ الْمَاضِيَ إِلَى بَيْتٍ جَدِيدٍ قَرِيبٍ مِنَ الْجَامِعَةِ.",
+          "fr": "Nous avons déménagé le mois dernier dans une nouvelle maison proche de l'université."
+        },
+        {
+          "ar": "فِي الْبَيْتِ غُرْفَةُ جُلُوسٍ وَاسِعَةٌ وَمَطْبَخٌ صَغِيرٌ وَثَلَاثُ غُرَفٍ.",
+          "fr": "Dans la maison, il y a un salon spacieux, une petite cuisine et trois chambres."
+        },
+        {
+          "ar": "أَمَّا غُرْفَتِي فَهِيَ فِي الطَّابِقِ الْأَعْلَى وَتُطِلُّ عَلَى الْحَدِيقَةِ.",
+          "fr": "Quant à ma chambre, elle est à l'étage supérieur et donne sur le jardin."
+        },
+        {
+          "ar": "وَضَعْتُ فِيهَا مَكْتَبًا وَمِصْبَاحًا لِأَنَّنِي أُحِبُّ أَنْ أَقْرَأَ لَيْلًا.",
+          "fr": "J'y ai mis un bureau et une lampe parce que j'aime lire la nuit."
+        },
+        {
+          "ar": "كَانَتْ أُمِّي تُرِيدُ أَنْ تَزْرَعَ الْوُرُودَ أَمَامَ النَّافِذَةِ.",
+          "fr": "Ma mère voulait planter des roses devant la fenêtre."
+        },
+        {
+          "ar": "سَاعَدْتُهَا فِي الْعَمَلِ وَحَفَرْنَا الْأَرْضَ بِالْمِجْرَفَةِ.",
+          "fr": "Je l'ai aidée dans ce travail, et nous avons creusé la terre avec la pelle."
+        },
+        {
+          "ar": "بَعْدَ أَسَابِيعَ سَتُزْهِرُ الْوُرُودُ الَّتِي زَرَعْنَاهَا.",
+          "fr": "Dans quelques semaines, les roses que nous avons plantées fleuriront."
+        },
+        {
+          "ar": "أَشْعُرُ أَنَّ هَذَا الْبَيْتَ سَيَكُونُ مَكَانًا سَعِيدًا لِأُسْرَتِنَا.",
+          "fr": "J'ai le sentiment que cette maison sera un endroit heureux pour notre famille."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "titre": "Le mois de Ramadan",
+      "piege": "« الْإِمَامُ » : après l'article, la hamza qui porte une kasra s'écrit sous l'alif (إِ) ; ne l'écris pas « الأمام ».",
+      "phrases": [
+        {
+          "ar": "يَبْدَأُ شَهْرُ رَمَضَانَ عِنْدَمَا يَرَى النَّاسُ الْهِلَالَ فِي السَّمَاءِ.",
+          "fr": "Le mois de Ramadan commence quand les gens voient le croissant dans le ciel."
+        },
+        {
+          "ar": "يَصُومُ الْمُسْلِمُونَ مِنَ الْفَجْرِ إِلَى الْمَغْرِبِ وَيَدْعُونَ رَبَّهُمْ كَثِيرًا.",
+          "fr": "Les musulmans jeûnent de l'aube au coucher du soleil et invoquent beaucoup leur Seigneur."
+        },
+        {
+          "ar": "تَسْتَيْقِظُ أُسْرَتُنَا قَبْلَ الْفَجْرِ لِتَتَنَاوَلَ السُّحُورَ مَعًا.",
+          "fr": "Notre famille se réveille avant l'aube pour prendre ensemble le repas d'avant le jeûne."
+        },
+        {
+          "ar": "وَعِنْدَ الْغُرُوبِ نَجْتَمِعُ حَوْلَ الْمَائِدَةِ وَنُفْطِرُ عَلَى التَّمْرِ وَالْمَاءِ.",
+          "fr": "Au coucher du soleil, nous nous réunissons autour de la table et rompons le jeûne avec des dattes et de l'eau."
+        },
+        {
+          "ar": "ثُمَّ نَذْهَبُ إِلَى الْمَسْجِدِ لِنُصَلِّيَ صَلَاةَ الْعِشَاءِ وَالتَّرَاوِيحِ.",
+          "fr": "Puis nous allons à la mosquée pour accomplir la prière du soir et les tarawih."
+        },
+        {
+          "ar": "يَقْرَأُ الْإِمَامُ آيَاتٍ جَمِيلَةً وَيَسْتَمِعُ الْمُصَلُّونَ فِي خُشُوعٍ.",
+          "fr": "L'imam récite de beaux versets, et les fidèles écoutent avec recueillement."
+        },
+        {
+          "ar": "إِنَّ هَذَا الشَّهْرَ يُعَلِّمُنَا الصَّبْرَ وَيُذَكِّرُنَا بِالْفُقَرَاءِ.",
+          "fr": "Ce mois nous enseigne la patience et nous rappelle les pauvres."
+        },
+        {
+          "ar": "وَفِي آخِرِهِ نَفْرَحُ بِعِيدِ الْفِطْرِ وَنَزُورُ أَقَارِبَنَا.",
+          "fr": "Et à la fin, nous nous réjouissons de l'Aïd al-Fitr et rendons visite à nos proches."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "titre": "Chez le médecin",
+      "piege": "« دَوَاءً » : le tanwīn fatḥ sur une hamza précédée d'un alif ne prend pas d'alif supplémentaire ; « الْمُسْتَشْفَى » finit par un alif maqṣūra.",
+      "phrases": [
+        {
+          "ar": "أَصَابَنِي صُدَاعٌ شَدِيدٌ وَحَرَارَةٌ مُرْتَفِعَةٌ مُنْذُ يَوْمَيْنِ.",
+          "fr": "Depuis deux jours, j'ai un violent mal de tête et une forte fièvre."
+        },
+        {
+          "ar": "فَقَرَّرْتُ أَنْ أَذْهَبَ إِلَى الطَّبِيبِ فِي الْمُسْتَشْفَى.",
+          "fr": "J'ai donc décidé d'aller voir le médecin à l'hôpital."
+        },
+        {
+          "ar": "انْتَظَرْتُ فِي قَاعَةِ الِانْتِظَارِ حَتَّى نَادَتْنِي الْمُمَرِّضَةُ.",
+          "fr": "J'ai attendu dans la salle d'attente jusqu'à ce que l'infirmière m'appelle."
+        },
+        {
+          "ar": "فَحَصَنِي الطَّبِيبُ بِعِنَايَةٍ وَسَأَلَنِي عَمَّا أَكَلْتُهُ أَمْسِ.",
+          "fr": "Le médecin m'a examiné avec soin et m'a demandé ce que j'avais mangé hier."
+        },
+        {
+          "ar": "قَالَ إِنَّنِي مُصَابٌ بِالزُّكَامِ وَإِنَّ الْمَرَضَ لَيْسَ خَطِيرًا.",
+          "fr": "Il a dit que j'avais un rhume et que la maladie n'était pas grave."
+        },
+        {
+          "ar": "كَتَبَ لِي دَوَاءً يَجِبُ أَنْ أَتَنَاوَلَهُ ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ.",
+          "fr": "Il m'a prescrit un médicament que je dois prendre trois fois par jour."
+        },
+        {
+          "ar": "وَنَصَحَنِي بِأَنْ أَرْتَاحَ فِي الْبَيْتِ وَأَشْرَبَ كَثِيرًا مِنَ السَّوَائِلِ.",
+          "fr": "Il m'a conseillé de me reposer à la maison et de boire beaucoup de liquides."
+        },
+        {
+          "ar": "شَكَرْتُهُ ثُمَّ مَضَيْتُ إِلَى الصَّيْدَلِيَّةِ لِأَشْتَرِيَ الدَّوَاءَ.",
+          "fr": "Je l'ai remercié, puis je suis allé à la pharmacie acheter le médicament."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "titre": "Le métier de mon père",
+      "piege": "« نَجَّارٌ » : la chadda marque le jīm doublé, qu'on n'écrit qu'une fois ; « كُرْسِيٍّ » a aussi un yāʾ doublé.",
+      "phrases": [
+        {
+          "ar": "أَبِي نَجَّارٌ مَاهِرٌ وَقَدْ تَعَلَّمَ هَذِهِ الْمِهْنَةَ مِنْ وَالِدِهِ.",
+          "fr": "Mon père est un menuisier habile, et il a appris ce métier de son propre père."
+        },
+        {
+          "ar": "يَسْتَيْقِظُ كُلَّ صَبَاحٍ فِي السَّاعَةِ السَّادِسَةِ وَيَذْهَبُ إِلَى وَرْشَتِهِ.",
+          "fr": "Il se lève chaque matin à six heures et va à son atelier."
+        },
+        {
+          "ar": "فِي الْوَرْشَةِ رَائِحَةُ الْخَشَبِ الَّتِي أُحِبُّهَا مُنْذُ صِغَرِي.",
+          "fr": "Dans l'atelier, il y a l'odeur du bois, que j'aime depuis mon enfance."
+        },
+        {
+          "ar": "يَصْنَعُ أَبِي طَاوِلَاتٍ وَكَرَاسِيَ وَخَزَائِنَ يَشْتَرِيهَا النَّاسُ مِنْ كُلِّ مَكَانٍ.",
+          "fr": "Mon père fabrique des tables, des chaises et des armoires que les gens achètent de partout."
+        },
+        {
+          "ar": "يَقُولُ لِي دَائِمًا إِنَّ الْعَمَلَ الْجَيِّدَ يَحْتَاجُ إِلَى الصَّبْرِ.",
+          "fr": "Il me dit toujours que le bon travail demande de la patience."
+        },
+        {
+          "ar": "وَأَمْسِ طَلَبَ مِنِّي أَنْ أُسَاعِدَهُ فِي صُنْعِ كُرْسِيٍّ صَغِيرٍ.",
+          "fr": "Hier, il m'a demandé de l'aider à fabriquer une petite chaise."
+        },
+        {
+          "ar": "قَطَعْتُ الْخَشَبَ بِالْمِنْشَارِ ثُمَّ صَقَلْتُهُ بِوَرَقٍ خَشِنٍ.",
+          "fr": "J'ai coupé le bois avec la scie, puis je l'ai poncé avec du papier rugueux."
+        },
+        {
+          "ar": "كَانَ أَبِي فَخُورًا بِي وَقَالَ إِنِّي سَأَصِيرُ نَجَّارًا مِثْلَهُ.",
+          "fr": "Mon père était fier de moi et a dit que je deviendrais menuisier comme lui."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "titre": "À la bibliothèque",
+      "piege": "« مَمْلُوءَةً » : la hamza placée après un wāw de prolongation s'écrit seule sur la ligne, et le tanwīn sur la tāʾ marbūṭa n'a pas d'alif.",
+      "phrases": [
+        {
+          "ar": "تَقَعُ الْمَكْتَبَةُ الْعَامَّةُ فِي وَسَطِ الْمَدِينَةِ وَأَزُورُهَا كُلَّ سَبْتٍ.",
+          "fr": "La bibliothèque municipale est située au centre-ville, et je la visite chaque samedi."
+        },
+        {
+          "ar": "دَخَلْتُ الْقَاعَةَ الْكَبِيرَةَ فَوَجَدْتُ الْمَقَاعِدَ مَمْلُوءَةً بِالطُّلَّابِ.",
+          "fr": "Je suis entré dans la grande salle et j'ai trouvé les sièges remplis d'étudiants."
+        },
+        {
+          "ar": "سَأَلْتُ أَمِينَ الْمَكْتَبَةِ عَنْ كِتَابٍ فِي تَارِيخِ الْأَنْدَلُسِ.",
+          "fr": "J'ai interrogé le bibliothécaire au sujet d'un livre sur l'histoire d'al-Andalus."
+        },
+        {
+          "ar": "ابْتَسَمَ وَقَالَ إِنَّ هَذَا الْكِتَابَ مُعَارٌ لِطَالِبٍ آخَرَ.",
+          "fr": "Il a souri et dit que ce livre était prêté à un autre étudiant."
+        },
+        {
+          "ar": "فَاقْتَرَحَ عَلَيَّ كِتَابًا آخَرَ كُتِبَ بِأُسْلُوبٍ سَهْلٍ.",
+          "fr": "Alors il m'a proposé un autre livre, écrit dans un style facile."
+        },
+        {
+          "ar": "جَلَسْتُ عِنْدَ النَّافِذَةِ وَبَدَأْتُ أَقْرَأُ بِهُدُوءٍ وَتَرْكِيزٍ.",
+          "fr": "Je me suis assis près de la fenêtre et j'ai commencé à lire dans le calme et la concentration."
+        },
+        {
+          "ar": "لَمْ أَنْتَبِهْ إِلَى الْوَقْتِ حَتَّى أُغْلِقَتِ الْأَبْوَابُ فِي الْمَسَاءِ.",
+          "fr": "Je n'ai pas vu le temps passer jusqu'à ce que les portes soient fermées, le soir."
+        },
+        {
+          "ar": "اسْتَعَرْتُ الْكِتَابَ وَوَعَدْتُ بِأَنْ أُعِيدَهُ بَعْدَ أُسْبُوعَيْنِ.",
+          "fr": "J'ai emprunté le livre et promis de le rendre dans deux semaines."
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "titre": "Un match de football",
+      "piege": "« فَاتَّفَقْنَا » : l'alif de liaison de اتَّفَقَ s'écrit après فَ sans s'entendre, et le tāʾ doublé (chadda) ne s'écrit qu'une fois.",
+      "phrases": [
+        {
+          "ar": "كَانَ يَوْمُ الْأَحَدِ مُشْمِسًا فَاتَّفَقْنَا عَلَى أَنْ نَلْعَبَ مُبَارَاةً.",
+          "fr": "Le dimanche était ensoleillé, alors nous avons convenu de jouer un match."
+        },
+        {
+          "ar": "اجْتَمَعَ الْفَرِيقَانِ فِي مَلْعَبِ الْحَيِّ قَبْلَ الظُّهْرِ.",
+          "fr": "Les deux équipes se sont retrouvées sur le terrain du quartier avant midi."
+        },
+        {
+          "ar": "كُنْتُ حَارِسَ الْمَرْمَى لِأَنَّ طُولِي يُسَاعِدُنِي عَلَى صَدِّ الْكُرَةِ.",
+          "fr": "J'étais le gardien de but parce que ma taille m'aide à arrêter le ballon."
+        },
+        {
+          "ar": "سَجَّلَ فَرِيقُنَا هَدَفًا فِي الدَّقِيقَةِ الْعَاشِرَةِ فَفَرِحَ الْجُمْهُورُ.",
+          "fr": "Notre équipe a marqué un but à la dixième minute, et le public s'est réjoui."
+        },
+        {
+          "ar": "لَكِنَّ الْفَرِيقَ الْآخَرَ عَادَلَ النَّتِيجَةَ بَعْدَ قَلِيلٍ.",
+          "fr": "Mais l'autre équipe a égalisé peu après."
+        },
+        {
+          "ar": "تَعِبْنَا كَثِيرًا وَمَعَ ذَلِكَ لَمْ يَتَوَقَّفْ أَحَدٌ عَنِ الرَّكْضِ.",
+          "fr": "Nous étions très fatigués, et pourtant personne n'a cessé de courir."
+        },
+        {
+          "ar": "فِي النِّهَايَةِ انْتَهَتِ الْمُبَارَاةُ بِالتَّعَادُلِ وَصَافَحْنَا الْخُصُومَ.",
+          "fr": "À la fin, le match s'est terminé sur un match nul, et nous avons serré la main des adversaires."
+        },
+        {
+          "ar": "إِنَّ الرِّيَاضَةَ لَا تُقَوِّي الْجِسْمَ فَقَطْ بَلْ تُعَلِّمُنَا الْأَخْلَاقَ أَيْضًا.",
+          "fr": "Le sport ne fortifie pas seulement le corps, il nous enseigne aussi les bonnes manières."
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "titre": "Une chatte trouvée",
+      "piege": "« رُكْبَتَيَّ » : le duel suivi du suffixe « ـي » donne ـَيَّ (yāʾ doublé, une seule lettre écrite) ; « مَسَاءً » ne prend pas d'alif de plus.",
+      "phrases": [
+        {
+          "ar": "وَجَدْتُ قِطَّةً صَغِيرَةً أَمَامَ بَابِ الْعِمَارَةِ فِي لَيْلَةٍ بَارِدَةٍ.",
+          "fr": "J'ai trouvé une petite chatte devant la porte de l'immeuble par une nuit froide."
+        },
+        {
+          "ar": "كَانَتْ تَرْتَجِفُ مِنَ الْبَرْدِ وَتَنْظُرُ إِلَيَّ بِعَيْنَيْنِ حَزِينَتَيْنِ.",
+          "fr": "Elle tremblait de froid et me regardait avec deux yeux tristes."
+        },
+        {
+          "ar": "حَمَلْتُهَا بِرِفْقٍ إِلَى الشِّقَّةِ وَوَضَعْتُهَا فِي صُنْدُوقٍ دَافِئٍ.",
+          "fr": "Je l'ai portée doucement jusqu'à l'appartement et l'ai posée dans une caisse chaude."
+        },
+        {
+          "ar": "أَعْطَيْتُهَا الْحَلِيبَ فَشَرِبَتْهُ بِسُرْعَةٍ لِأَنَّهَا كَانَتْ جَائِعَةً.",
+          "fr": "Je lui ai donné du lait, et elle l'a bu vite parce qu'elle avait faim."
+        },
+        {
+          "ar": "فِي الصَّبَاحِ أَخَذْتُهَا إِلَى الْبَيْطَرِيِّ لِيَفْحَصَهَا.",
+          "fr": "Le matin, je l'ai emmenée chez le vétérinaire pour qu'il l'examine."
+        },
+        {
+          "ar": "قَالَ إِنَّهَا بِصِحَّةٍ جَيِّدَةٍ وَلَكِنَّهَا تَحْتَاجُ إِلَى الْغِذَاءِ وَالرِّعَايَةِ.",
+          "fr": "Il a dit qu'elle était en bonne santé mais qu'elle avait besoin de nourriture et de soins."
+        },
+        {
+          "ar": "أَصْبَحَتِ الْقِطَّةُ تَلْعَبُ فِي الْبَيْتِ وَتَنَامُ عَلَى رُكْبَتَيَّ مَسَاءً.",
+          "fr": "La chatte s'est mise à jouer dans la maison et à dormir sur mes genoux le soir."
+        },
+        {
+          "ar": "لَمْ أَكُنْ أَعْرِفُ أَنَّ حَيَوَانًا صَغِيرًا يُفَرِّحُ الْقَلْبَ هَكَذَا.",
+          "fr": "Je ne savais pas qu'un petit animal pouvait ainsi réjouir le cœur."
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "titre": "Mon téléphone",
+      "piege": "« وَأَصْدِقَائِي » : la hamza intermédiaire à la kasra s'écrit sur un yāʾ sans points (ئ), puis vient le yāʾ du possessif.",
+      "phrases": [
+        {
+          "ar": "اشْتَرَيْتُ هَاتِفًا ذَكِيًّا جَدِيدًا لِأَنَّ الْقَدِيمَ لَمْ يَعُدْ يَعْمَلُ.",
+          "fr": "J'ai acheté un nouveau téléphone intelligent parce que l'ancien ne fonctionnait plus."
+        },
+        {
+          "ar": "أَسْتَعْمِلُهُ كُلَّ يَوْمٍ لِأَتَوَاصَلَ مَعَ أَهْلِي وَأَصْدِقَائِي.",
+          "fr": "Je l'utilise chaque jour pour rester en contact avec ma famille et mes amis."
+        },
+        {
+          "ar": "يُمْكِنُنِي أَنْ أَرَى صُوَرَهُمْ وَأَسْمَعَ أَصْوَاتَهُمْ وَلَوْ كَانُوا بَعِيدِينَ.",
+          "fr": "Je peux voir leurs photos et entendre leurs voix, même s'ils sont loin."
+        },
+        {
+          "ar": "وَتُسَاعِدُنِي الْخَرِيطَةُ الَّتِي فِيهِ عَلَى إِيجَادِ الطَّرِيقِ فِي أَيِّ مَدِينَةٍ.",
+          "fr": "Et la carte qui s'y trouve m'aide à trouver mon chemin dans n'importe quelle ville."
+        },
+        {
+          "ar": "غَيْرَ أَنَّ كَثْرَةَ اسْتِعْمَالِهِ تَسْرِقُ مِنَّا الْوَقْتَ وَتُتْعِبُ الْعَيْنَيْنِ.",
+          "fr": "Cependant, l'usage excessif nous vole du temps et fatigue les yeux."
+        },
+        {
+          "ar": "لِذَلِكَ قَرَّرْتُ أَنْ أُطْفِئَهُ سَاعَتَيْنِ قَبْلَ النَّوْمِ.",
+          "fr": "C'est pourquoi j'ai décidé de l'éteindre deux heures avant de dormir."
+        },
+        {
+          "ar": "وَصِرْتُ أَقْرَأُ كِتَابًا بَدَلًا مِنْ مُشَاهَدَةِ مَقَاطِعَ قَصِيرَةٍ.",
+          "fr": "Et je me suis mis à lire un livre au lieu de regarder de courtes vidéos."
+        },
+        {
+          "ar": "فَالتِّقْنِيَّةُ نِعْمَةٌ مَا دُمْنَا نَسْتَعْمِلُهَا بِاعْتِدَالٍ.",
+          "fr": "La technologie est un bienfait tant que nous l'utilisons avec modération."
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "titre": "Une recette de famille",
+      "piege": "« يُنْسَى » : un verbe au passif qui finit par le son « â » s'écrit avec un alif maqṣūra (ى), sans points, et non avec un alif.",
+      "phrases": [
+        {
+          "ar": "تُحِبُّ جَدَّتِي أَنْ تُعَلِّمَنِي كَيْفَ أَطْبُخُ الْكُسْكُسَ.",
+          "fr": "Ma grand-mère aime m'apprendre comment préparer le couscous."
+        },
+        {
+          "ar": "أَوَّلًا نَغْسِلُ الْخُضَرَ الَّتِي اشْتَرَيْنَاهَا ثُمَّ نُقَطِّعُهَا قِطَعًا صَغِيرَةً.",
+          "fr": "D'abord nous lavons les légumes que nous avons achetés, puis nous les coupons en petits morceaux."
+        },
+        {
+          "ar": "بَعْدَ ذَلِكَ نَضَعُ اللَّحْمَ فِي الْقِدْرِ مَعَ الْبَصَلِ وَالتَّوَابِلِ.",
+          "fr": "Ensuite nous mettons la viande dans la marmite avec l'oignon et les épices."
+        },
+        {
+          "ar": "نَتْرُكُهُ عَلَى نَارٍ هَادِئَةٍ حَتَّى تَفُوحَ رَائِحَتُهُ فِي الْبَيْتِ كُلِّهِ.",
+          "fr": "Nous le laissons sur un feu doux jusqu'à ce que son odeur se répande dans toute la maison."
+        },
+        {
+          "ar": "أَمَّا السَّمِيدُ فَنَرُشُّ عَلَيْهِ الْمَاءَ وَنُفَرِّكُهُ بِأَصَابِعِنَا.",
+          "fr": "Quant à la semoule, nous l'arrosons d'eau et la frottons entre nos doigts."
+        },
+        {
+          "ar": "نَطْبُخُهُ عَلَى بُخَارِ الْمَرَقِ مَرَّتَيْنِ لِيَصِيرَ نَاعِمًا وَخَفِيفًا.",
+          "fr": "Nous le cuisons deux fois à la vapeur du bouillon pour qu'il devienne fin et léger."
+        },
+        {
+          "ar": "ثُمَّ نَضَعُ الْكُسْكُسَ فِي صَحْنٍ كَبِيرٍ وَنَسْكُبُ الْمَرَقَ فَوْقَهُ.",
+          "fr": "Puis nous mettons le couscous dans un grand plat et versons le bouillon dessus."
+        },
+        {
+          "ar": "يَأْكُلُ الْجَمِيعُ مَعًا وَيَقُولُونَ إِنَّ طَعْمَهُ لَا يُنْسَى.",
+          "fr": "Tout le monde mange ensemble, et on dit que son goût est inoubliable."
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "titre": "Promenade en forêt",
+      "piege": "« صَافٍ » : un nom défectueux perd son yāʾ final à l'indéfini ; on écrit صَافٍ (et non « صافي ») avec le tanwīn kasra sur le fāʾ.",
+      "phrases": [
+        {
+          "ar": "فِي عُطْلَةِ الرَّبِيعِ ذَهَبْنَا فِي نُزْهَةٍ إِلَى الْغَابَةِ الْقَرِيبَةِ.",
+          "fr": "Pendant les vacances de printemps, nous sommes allés en promenade dans la forêt proche."
+        },
+        {
+          "ar": "كَانَتِ الْأَشْجَارُ خَضْرَاءَ وَالزُّهُورُ مُلَوَّنَةً وَالطُّيُورُ تُغَرِّدُ فَوْقَنَا.",
+          "fr": "Les arbres étaient verts, les fleurs colorées et les oiseaux chantaient au-dessus de nous."
+        },
+        {
+          "ar": "مَشَيْنَا فِي طَرِيقٍ ضَيِّقٍ حَتَّى وَصَلْنَا إِلَى نَهْرٍ صَافٍ.",
+          "fr": "Nous avons marché sur un chemin étroit jusqu'à arriver à une rivière limpide."
+        },
+        {
+          "ar": "جَلَسْنَا عَلَى الْعُشْبِ وَأَكَلْنَا مَا أَحْضَرَتْهُ أُمِّي مِنَ الطَّعَامِ.",
+          "fr": "Nous nous sommes assis sur l'herbe et avons mangé ce que ma mère avait apporté à manger."
+        },
+        {
+          "ar": "رَأَيْنَا سِنْجَابًا يَقْفِزُ بَيْنَ الْأَغْصَانِ وَيَحْمِلُ حَبَّةَ جَوْزٍ.",
+          "fr": "Nous avons vu un écureuil sauter entre les branches en portant une noix."
+        },
+        {
+          "ar": "طَلَبَ أَخِي أَنْ نَبْقَى هُنَاكَ حَتَّى الْمَغِيبِ لَكِنَّ أَبِي رَفَضَ.",
+          "fr": "Mon frère a demandé que nous restions là jusqu'au coucher du soleil, mais mon père a refusé."
+        },
+        {
+          "ar": "قَالَ إِنَّ الْغَابَةَ تَصِيرُ مُظْلِمَةً وَخَطِيرَةً عِنْدَمَا يَأْتِي اللَّيْلُ.",
+          "fr": "Il a dit que la forêt devient sombre et dangereuse quand la nuit arrive."
+        },
+        {
+          "ar": "رَجَعْنَا مُتْعَبِينَ وَلَكِنَّنَا كُنَّا سُعَدَاءَ بِهَذِهِ الرِّحْلَةِ.",
+          "fr": "Nous sommes rentrés fatigués, mais heureux de cette sortie."
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "titre": "Un invité à dîner",
+      "piege": "« جَاءَ » : après l'alif long, la hamza finale s'écrit seule sur la ligne (ء) ; ce n'est ni un yāʾ ni une alif maqṣūra.",
+      "phrases": [
+        {
+          "ar": "دَعَوْنَا جَارَنَا الْجَدِيدَ إِلَى الْعَشَاءِ لِيَتَعَرَّفَ عَلَيْنَا.",
+          "fr": "Nous avons invité notre nouveau voisin à dîner pour qu'il fasse notre connaissance."
+        },
+        {
+          "ar": "جَاءَ فِي السَّاعَةِ السَّابِعَةِ وَمَعَهُ بَاقَةٌ مِنَ الزُّهُورِ.",
+          "fr": "Il est venu à sept heures, avec un bouquet de fleurs."
+        },
+        {
+          "ar": "رَحَّبَتْ بِهِ أُمِّي وَقَالَتْ إِنَّ الْبَيْتَ بَيْتُهُ.",
+          "fr": "Ma mère l'a accueilli et a dit que la maison était la sienne."
+        },
+        {
+          "ar": "جَلَسَ مَعَنَا فِي غُرْفَةِ الضُّيُوفِ وَشَرِبْنَا الْقَهْوَةَ الَّتِي أَعَدَّهَا أَبِي.",
+          "fr": "Il s'est assis avec nous dans le salon des invités, et nous avons bu le café que mon père avait préparé."
+        },
+        {
+          "ar": "حَكَى لَنَا أَنَّهُ كَانَ يَعِيشُ فِي مَدِينَةٍ بَعِيدَةٍ قَبْلَ سَنَوَاتٍ.",
+          "fr": "Il nous a raconté qu'il vivait dans une ville lointaine il y a des années."
+        },
+        {
+          "ar": "وَأَخْبَرَنَا بِأَنَّهُ يَشْتَغِلُ مُهَنْدِسًا فِي شَرِكَةٍ لِلْبِنَاءِ.",
+          "fr": "Il nous a informés qu'il travaille comme ingénieur dans une entreprise de construction."
+        },
+        {
+          "ar": "أَكَلَ بِشَهِيَّةٍ وَأَثْنَى عَلَى الطَّعَامِ فَفَرِحَتْ أُمِّي كَثِيرًا.",
+          "fr": "Il a mangé de bon appétit et a fait l'éloge du repas, ce qui a beaucoup réjoui ma mère."
+        },
+        {
+          "ar": "وَعِنْدَمَا وَدَّعْنَاهُ شَكَرَنَا وَدَعَانَا إِلَى زِيَارَتِهِ قَرِيبًا.",
+          "fr": "Et quand nous lui avons dit au revoir, il nous a remerciés et invités à lui rendre visite bientôt."
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "titre": "Une visite au musée",
+      "piege": "« كَانُوا » : le wāw du pluriel d'un verbe à l'accompli est suivi d'un alif muet (alif fāriqa) : on écrit كانوا et non « كانو ».",
+      "phrases": [
+        {
+          "ar": "نَظَّمَتْ مَدْرَسَتُنَا زِيَارَةً إِلَى الْمَتْحَفِ الْوَطَنِيِّ فِي الْعَاصِمَةِ.",
+          "fr": "Notre école a organisé une visite au musée national de la capitale."
+        },
+        {
+          "ar": "رَكِبْنَا حَافِلَةً كَبِيرَةً وَوَصَلْنَا قَبْلَ أَنْ يُفْتَحَ الْبَابُ.",
+          "fr": "Nous avons pris un grand autocar et sommes arrivés avant que la porte soit ouverte."
+        },
+        {
+          "ar": "شَرَحَ لَنَا الْمُرْشِدُ أَنَّ الْمَتْحَفَ يَضُمُّ آثَارًا عُمْرُهَا أَلْفُ سَنَةٍ.",
+          "fr": "Le guide nous a expliqué que le musée abrite des vestiges vieux de mille ans."
+        },
+        {
+          "ar": "رَأَيْنَا سُيُوفًا قَدِيمَةً وَخَرَائِطَ رُسِمَتْ قَبْلَ قُرُونٍ طَوِيلَةٍ.",
+          "fr": "Nous avons vu d'anciennes épées et des cartes dessinées il y a de longs siècles."
+        },
+        {
+          "ar": "وَقَفْتُ طَوِيلًا أَمَامَ مَخْطُوطٍ كُتِبَ بِخَطٍّ جَمِيلٍ.",
+          "fr": "Je suis resté longtemps devant un manuscrit écrit d'une belle calligraphie."
+        },
+        {
+          "ar": "سَأَلْتُ الْمُرْشِدَ عَنِ الْحِبْرِ الَّذِي اسْتَعْمَلَهُ الْكُتَّابُ.",
+          "fr": "J'ai interrogé le guide sur l'encre qu'utilisaient les copistes."
+        },
+        {
+          "ar": "فَأَجَابَنِي بِأَنَّهُمْ كَانُوا يَصْنَعُونَهُ مِنْ مَوَادَّ طَبِيعِيَّةٍ.",
+          "fr": "Il m'a répondu qu'ils le fabriquaient à partir de matières naturelles."
+        },
+        {
+          "ar": "خَرَجْنَا مِنَ الْمَتْحَفِ وَنَحْنُ نَشْعُرُ أَنَّ الْمَاضِيَ حَيٌّ بَيْنَنَا.",
+          "fr": "Nous sommes sortis du musée avec le sentiment que le passé est vivant parmi nous."
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "titre": "Une journée à la plage",
+      "piege": "« الْمِظَلَّةَ » : ظ (ẓāʾ) ne se confond ni avec ض ni avec ز ; le lām porte une chadda.",
+      "phrases": [
+        {
+          "ar": "فِي الْعُطْلَةِ الصَّيْفِيَّةِ قَرَّرَتِ الْعَائِلَةُ أَنْ تَقْضِيَ يَوْمًا عَلَى الشَّاطِئِ.",
+          "fr": "Pendant les vacances d'été, la famille a décidé de passer une journée à la plage."
+        },
+        {
+          "ar": "حَمَلْنَا الْمِظَلَّةَ وَالْمَنَاشِفَ وَقَارُورَةً كَبِيرَةً مِنَ الْمَاءِ الْبَارِدِ.",
+          "fr": "Nous avons pris le parasol, les serviettes et une grande bouteille d'eau fraîche."
+        },
+        {
+          "ar": "كَانَتِ الرِّمَالُ سَاخِنَةً جِدًّا فَمَشَيْنَا بِسُرْعَةٍ نَحْوَ الْمَاءِ.",
+          "fr": "Le sable était très chaud, alors nous avons marché vite vers l'eau."
+        },
+        {
+          "ar": "سَبَحَ أَخِي الصَّغِيرُ مَعَ أَبِي وَبَنَيْتُ أَنَا قَصْرًا مِنَ الرَّمْلِ.",
+          "fr": "Mon petit frère a nagé avec mon père, et j'ai construit un château de sable."
+        },
+        {
+          "ar": "وَعِنْدَمَا ارْتَفَعَتِ الْأَمْوَاجُ هَدَمَتْ قَصْرِي فِي لَحْظَةٍ.",
+          "fr": "Et quand les vagues se sont levées, elles ont détruit mon château en un instant."
+        },
+        {
+          "ar": "ضَحِكْنَا جَمِيعًا ثُمَّ بَدَأْنَا نَبْنِي قَصْرًا آخَرَ بَعِيدًا عَنِ الْبَحْرِ.",
+          "fr": "Nous avons tous ri, puis nous avons commencé à en bâtir un autre loin de la mer."
+        },
+        {
+          "ar": "بَعْدَ الظُّهْرِ جَلَسْنَا تَحْتَ الْمِظَلَّةِ نَسْتَمِعُ إِلَى صَوْتِ الْأَمْوَاجِ.",
+          "fr": "Après midi, nous nous sommes assis sous le parasol à écouter le bruit des vagues."
+        },
+        {
+          "ar": "غَابَتِ الشَّمْسُ فَرَجَعْنَا إِلَى الْبَيْتِ وَقَدِ احْمَرَّتْ وُجُوهُنَا.",
+          "fr": "Le soleil s'est couché, et nous sommes rentrés, le visage tout rouge."
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "titre": "Le cycle de l'eau",
+      "piege": "« جُزْءًا » : la hamza placée après un soukoun, devant le tanwīn fatḥ, s'écrit seule sur la ligne ; l'alif du tanwīn vient ensuite.",
+      "phrases": [
+        {
+          "ar": "يُعَلِّمُنَا الْأُسْتَاذُ فِي دَرْسِ الْعُلُومِ أَنَّ الْمَاءَ لَا يَخْتَفِي أَبَدًا.",
+          "fr": "Le professeur nous apprend en cours de sciences que l'eau ne disparaît jamais."
+        },
+        {
+          "ar": "عِنْدَمَا تُسَخِّنُ الشَّمْسُ الْبِحَارَ يَتَحَوَّلُ الْمَاءُ إِلَى بُخَارٍ خَفِيفٍ.",
+          "fr": "Quand le soleil chauffe les mers, l'eau se transforme en vapeur légère."
+        },
+        {
+          "ar": "يَصْعَدُ هَذَا الْبُخَارُ إِلَى الْأَعْلَى وَيَبْرُدُ شَيْئًا فَشَيْئًا.",
+          "fr": "Cette vapeur monte vers le haut et se refroidit peu à peu."
+        },
+        {
+          "ar": "ثُمَّ يَتَجَمَّعُ فِي السَّمَاءِ عَلَى شَكْلِ غُيُومٍ بَيْضَاءَ ثَقِيلَةٍ.",
+          "fr": "Puis elle s'amasse dans le ciel sous forme de lourds nuages blancs."
+        },
+        {
+          "ar": "وَعِنْدَمَا تَصِيرُ الْغُيُومُ ثَقِيلَةً جِدًّا يَسْقُطُ الْمَاءُ مَطَرًا.",
+          "fr": "Et quand les nuages deviennent très lourds, l'eau tombe en pluie."
+        },
+        {
+          "ar": "تَشْرَبُ الْأَرْضُ جُزْءًا مِنْهُ وَيَجْرِي الْبَاقِي فِي الْأَنْهَارِ نَحْوَ الْبَحْرِ.",
+          "fr": "La terre en boit une partie et le reste coule dans les rivières vers la mer."
+        },
+        {
+          "ar": "هَكَذَا تَبْدَأُ الدَّوْرَةُ مِنْ جَدِيدٍ دُونَ أَنْ تَتَوَقَّفَ.",
+          "fr": "Ainsi le cycle recommence sans jamais s'arrêter."
+        },
+        {
+          "ar": "إِنَّ فَهْمَ هَذِهِ الدَّوْرَةِ يَدْفَعُنَا إِلَى حِمَايَةِ الْمَاءِ وَعَدَمِ تَبْذِيرِهِ.",
+          "fr": "Comprendre ce cycle nous pousse à protéger l'eau et à ne pas la gaspiller."
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "titre": "Mes projets d'avenir",
+      "piege": "« التَّخَرُّجِ » : le lām de l'article ne se prononce pas devant le tāʾ (lettre solaire) mais s'écrit ; le rāʾ porte une chadda.",
+      "phrases": [
+        {
+          "ar": "عِنْدَمَا كُنْتُ صَغِيرًا كُنْتُ أَحْلُمُ بِأَنْ أَصِيرَ طَبِيبًا.",
+          "fr": "Quand j'étais petit, je rêvais de devenir médecin."
+        },
+        {
+          "ar": "أَمَّا الْآنَ فَأَرَى أَنَّ التَّعْلِيمَ مِهْنَةٌ عَظِيمَةٌ تَبْنِي الْعُقُولَ.",
+          "fr": "Mais maintenant, je pense que l'enseignement est un grand métier qui forme les esprits."
+        },
+        {
+          "ar": "لِذَلِكَ أَدْرُسُ الْأَدَبَ الْعَرَبِيَّ فِي الْجَامِعَةِ مُنْذُ سَنَتَيْنِ.",
+          "fr": "C'est pourquoi j'étudie la littérature arabe à l'université depuis deux ans."
+        },
+        {
+          "ar": "كَانَ أَصْدِقَائِي يَسْأَلُونَنِي لِمَاذَا لَا أَخْتَارُ تَخَصُّصًا أَسْهَلَ.",
+          "fr": "Mes amis me demandaient pourquoi je ne choisissais pas une spécialité plus facile."
+        },
+        {
+          "ar": "فَكُنْتُ أُجِيبُهُمْ بِأَنَّ مَا نُحِبُّهُ لَا نَشْعُرُ بِتَعَبِهِ.",
+          "fr": "Je leur répondais que ce que l'on aime, on n'en sent pas la fatigue."
+        },
+        {
+          "ar": "بَعْدَ التَّخَرُّجِ أَرْجُو أَنْ أُدَرِّسَ فِي مَدْرَسَةٍ قَرِيبَةٍ مِنْ قَرْيَتِي.",
+          "fr": "Après l'obtention de mon diplôme, j'espère enseigner dans une école proche de mon village."
+        },
+        {
+          "ar": "وَسَأَجْتَهِدُ حَتَّى يُحِبَّ تَلَامِيذِي الْقِرَاءَةَ وَالْكِتَابَةَ.",
+          "fr": "Et je m'appliquerai pour que mes élèves aiment la lecture et l'écriture."
+        },
+        {
+          "ar": "فَإِنْ نَجَحْتُ فِي ذَلِكَ فَسَيَكُونُ هَذَا أَجْمَلَ إِنْجَازٍ فِي حَيَاتِي.",
+          "fr": "Si j'y réussis, ce sera la plus belle réalisation de ma vie."
+        }
+      ]
+    }
+  ]
+}

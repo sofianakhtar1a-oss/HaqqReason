@@ -34,24 +34,30 @@ export function fonctionHistoire(niveau: Niveau): string {
   return niveau.startsWith("A") ? "truchement.histoires-a" : niveau.startsWith("B") ? "truchement.histoires-b" : "truchement.histoires-c";
 }
 
-/** Une histoire du catalogue (jamais un autre fichier : l'identifiant doit y figurer). */
+/** Une histoire du catalogue, anglais ou arabe (jamais un autre fichier : l'identifiant doit y figurer). */
 export async function lireHistoire(id: string): Promise<{ histoire: Histoire; niveau: Niveau } | null> {
   if (!ID.test(id)) return null;
   const fiche = ficheHistoire(id);
   if (!fiche) return null;
   try {
-    return { histoire: await lire<Histoire>(path.join(DOSSIER, "histoires", `${fiche.id}.json`)), niveau: fiche.niveau };
+    // Les histoires de l'arabe (« ar-… ») ont leur dossier.
+    const dossier = fiche.id.startsWith("ar-") ? path.join(DOSSIER, "arabe", "histoires") : path.join(DOSSIER, "histoires");
+    return { histoire: await lire<Histoire>(path.join(dossier, `${fiche.id}.json`)), niveau: fiche.niveau };
   } catch {
     return null;
   }
 }
 
-export async function lireDictees(niveau: Niveau): Promise<DicteeNumerotee[]> {
+/** Les dictées numérotées d'un niveau, dans une langue (l'anglais par défaut ; l'arabe a son dossier). */
+export async function lireDictees(niveau: Niveau, langue: "en" | "ar" = "en"): Promise<DicteeNumerotee[]> {
   if (!estNiveau(niveau)) return [];
   try {
-    const l = await lire<unknown>(path.join(DOSSIER, "dictees", `${niveau}.json`));
+    const l = await lire<unknown>(langue === "ar" ? path.join(DOSSIER, "arabe", "dictees", `${niveau}.json`) : path.join(DOSSIER, "dictees", `${niveau}.json`));
     return Array.isArray(l) ? (l as DicteeNumerotee[]) : [];
   } catch {
     return [];
   }
 }
+
+/** La langue demandée par une adresse (?langue=ar), l'anglais sinon. */
+export const langueDemandee = (url: string): "en" | "ar" => (new URL(url).searchParams.get("langue") === "ar" ? "ar" : "en");

@@ -1,0 +1,493 @@
+{
+ "debut": 10,
+ "lexique": {
+  "مرت": [
+   "passèrent",
+   "مَرَّ",
+   "v",
+   "passer"
+  ],
+  "الأشهر": [
+   "les mois",
+   "شَهْرٌ",
+   "n",
+   "mois"
+  ],
+  "وعادت": [
+   "et redevinrent",
+   "عَادَ",
+   "v",
+   "revenir, redevenir"
+  ],
+  "أوراق": [
+   "les feuilles de",
+   "وَرَقَةٌ",
+   "n",
+   "feuille"
+  ],
+  "النخيل": [
+   "les palmiers",
+   "نَخِيلٌ",
+   "n",
+   "palmiers"
+  ],
+  "خضراء": [
+   "verte",
+   "أَخْضَرُ",
+   "a",
+   "vert"
+  ],
+  "لامعة": [
+   "éclatant",
+   "لَامِعٌ",
+   "a",
+   "brillant"
+  ],
+  "ولم": [
+   "et ne… pas",
+   "لَمْ",
+   "x"
+  ],
+  "يكن": [
+   "était",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "بستان": [
+   "une palmeraie",
+   "بُسْتَانٌ",
+   "n",
+   "jardin, verger"
+  ],
+  "هند": [
+   "Hind (prénom)",
+   "هِنْدٌ",
+   "np"
+  ],
+  "وحده": [
+   "seulement",
+   "وَحْدَ",
+   "d",
+   "seul"
+  ],
+  "سعيدا": [
+   "heureux",
+   "سَعِيدٌ",
+   "a",
+   "heureux"
+  ],
+  "فكل": [
+   "car tous",
+   "كُلٌّ",
+   "n",
+   "tout"
+  ],
+  "البساتين": [
+   "les jardins",
+   "بُسْتَانٌ",
+   "n",
+   "jardin"
+  ],
+  "القرية": [
+   "le village",
+   "قَرْيَةٌ",
+   "n",
+   "village"
+  ],
+  "صارت": [
+   "devint",
+   "صَارَ",
+   "v",
+   "devenir"
+  ],
+  "تأخذ": [
+   "prendre",
+   "أَخَذَ",
+   "v",
+   "prendre"
+  ],
+  "نصيبها": [
+   "sa part",
+   "نَصِيبٌ",
+   "n",
+   "part"
+  ],
+  "الماء": [
+   "l'eau",
+   "مَاءٌ",
+   "n",
+   "eau"
+  ],
+  "بالدور": [
+   "à tour de rôle",
+   "دَوْرٌ",
+   "n",
+   "tour"
+  ],
+  "واختار": [
+   "et choisit",
+   "اخْتَارَ",
+   "v",
+   "choisir"
+  ],
+  "شيخ": [
+   "le cheikh de",
+   "شَيْخٌ",
+   "n",
+   "cheikh, ancien"
+  ],
+  "هندا": [
+   "Hind",
+   "هِنْدٌ",
+   "np"
+  ],
+  "وعم": [
+   "et oncle",
+   "عَمٌّ",
+   "n",
+   "oncle"
+  ],
+  "خميس": [
+   "Khamis (prénom)",
+   "خَمِيسٌ",
+   "np"
+  ],
+  "ليعتنيا": [
+   "pour prendre soin",
+   "اعْتَنَى",
+   "v",
+   "prendre soin"
+  ],
+  "بالفلج": [
+   "du falaj",
+   "فَلَجٌ",
+   "n",
+   "falaj"
+  ],
+  "سنة": [
+   "année",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "وفي": [
+   "et dans",
+   "فِي",
+   "r",
+   "dans"
+  ],
+  "الخريف": [
+   "l'automne",
+   "خَرِيفٌ",
+   "n",
+   "automne"
+  ],
+  "حملت": [
+   "porta",
+   "حَمَلَ",
+   "v",
+   "porter"
+  ],
+  "نخلة": [
+   "un palmier",
+   "نَخْلَةٌ",
+   "n",
+   "palmier"
+  ],
+  "المفضلة": [
+   "préférée",
+   "مُفَضَّلٌ",
+   "a",
+   "préféré"
+  ],
+  "عناقيد": [
+   "des régimes",
+   "عُنْقُودٌ",
+   "n",
+   "régime, grappe"
+  ],
+  "ثقيلة": [
+   "lourds",
+   "ثَقِيلٌ",
+   "a",
+   "lourd"
+  ],
+  "التمر": [
+   "de dattes",
+   "تَمْرٌ",
+   "n",
+   "dattes"
+  ],
+  "الذهبي": [
+   "dorées",
+   "ذَهَبِيٌّ",
+   "a",
+   "doré"
+  ],
+  "وجلست": [
+   "et s'assit",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "تحتها": [
+   "dessous",
+   "تَحْتَ",
+   "r",
+   "sous"
+  ],
+  "كما": [
+   "comme",
+   "كَمَا",
+   "c",
+   "comme"
+  ],
+  "تفعل": [
+   "faisait",
+   "فَعَلَ",
+   "v",
+   "faire"
+  ],
+  "ومعها": [
+   "et avec elle",
+   "مَعَ",
+   "r",
+   "avec"
+  ],
+  "كتاب": [
+   "un livre",
+   "كِتَابٌ",
+   "n",
+   "livre"
+  ],
+  "وكأس": [
+   "et un verre de",
+   "كَأْسٌ",
+   "n",
+   "verre"
+  ],
+  "شاي": [
+   "thé",
+   "شَايٌ",
+   "n",
+   "thé"
+  ],
+  "وكان": [
+   "et il était",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "الهواء": [
+   "l'air",
+   "هَوَاءٌ",
+   "n",
+   "air"
+  ],
+  "حولها": [
+   "autour d'elle",
+   "حَوْلَ",
+   "r",
+   "autour de"
+  ],
+  "يحمل": [
+   "portait",
+   "حَمَلَ",
+   "v",
+   "porter"
+  ],
+  "رائحة": [
+   "l'odeur de",
+   "رَائِحَةٌ",
+   "n",
+   "odeur"
+  ],
+  "جاء": [
+   "vint",
+   "جَاءَ",
+   "v",
+   "venir"
+  ],
+  "عم": [
+   "oncle",
+   "عَمٌّ",
+   "n",
+   "oncle"
+  ],
+  "وجلس": [
+   "et s'assit",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "بجانبها": [
+   "à côté d'elle",
+   "جَانِبٌ",
+   "n",
+   "côté"
+  ],
+  "وقال": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "جدك": [
+   "ton grand-père",
+   "جَدٌّ",
+   "n",
+   "grand-père"
+  ],
+  "يبتسم": [
+   "sourit",
+   "ابْتَسَمَ",
+   "v",
+   "sourire"
+  ],
+  "متأكد": [
+   "sûr",
+   "مُتَأَكِّدٌ",
+   "a",
+   "sûr"
+  ],
+  "ابتسمت": [
+   "sourit",
+   "ابْتَسَمَ",
+   "v",
+   "sourire"
+  ],
+  "وأغلقت": [
+   "et referma",
+   "أَغْلَقَ",
+   "v",
+   "fermer"
+  ],
+  "الدفتر": [
+   "le cahier",
+   "دَفْتَرٌ",
+   "n",
+   "cahier"
+  ],
+  "صفحة": [
+   "page",
+   "صَفْحَةٌ",
+   "n",
+   "page"
+  ],
+  "للأطفال": [
+   "pour les enfants",
+   "طِفْلٌ",
+   "n",
+   "enfant"
+  ],
+  "سيأتون": [
+   "viendraient",
+   "أَتَى",
+   "v",
+   "venir"
+  ],
+  "بعدها": [
+   "après elle",
+   "بَعْدَ",
+   "r",
+   "après"
+  ],
+  "اعتنوا": [
+   "prenez soin",
+   "اعْتَنَى",
+   "v",
+   "prendre soin"
+  ],
+  "فالماء": [
+   "car l'eau",
+   "مَاءٌ",
+   "n",
+   "eau"
+  ],
+  "الحياة": [
+   "la vie",
+   "حَيَاةٌ",
+   "n",
+   "vie"
+  ]
+ },
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الْعَاشِرُ: الْبُسْتَانُ الْأَخْضَرُ",
+   "titreFr": "Chapitre 10 : La palmeraie reverdie",
+   "p": [
+    [
+     {
+      "ar": "مَرَّتِ الْأَشْهُرُ، وَعَادَتْ أَوْرَاقُ النَّخِيلِ خَضْرَاءَ لَامِعَةً.",
+      "fr": "Les mois passèrent, et les feuilles des palmiers redevinrent d'un vert éclatant."
+     },
+     {
+      "ar": "وَلَمْ يَكُنْ بُسْتَانُ هِنْدٍ وَحْدَهُ سَعِيدًا، فَكُلُّ الْبَسَاتِينِ فِي الْقَرْيَةِ صَارَتْ تَأْخُذُ نَصِيبَهَا مِنَ الْمَاءِ بِالدَّوْرِ.",
+      "fr": "La palmeraie de Hind n'était pas la seule à être heureuse : tous les jardins du village prenaient désormais leur part d'eau chacun à son tour."
+     },
+     {
+      "ar": "وَاخْتَارَ شَيْخُ الْقَرْيَةِ هِنْدًا وَعَمَّ خَمِيسٍ لِيَعْتَنِيَا بِالْفَلَجِ كُلَّ سَنَةٍ.",
+      "fr": "Le cheikh du village choisit Hind et oncle Khamis pour prendre soin du falaj chaque année."
+     }
+    ],
+    [
+     {
+      "ar": "وَفِي الْخَرِيفِ، حَمَلَتْ نَخْلَةُ هِنْدٍ الْمُفَضَّلَةُ عَنَاقِيدَ ثَقِيلَةً مِنَ التَّمْرِ الذَّهَبِيِّ.",
+      "fr": "À l'automne, le palmier préféré de Hind porta de lourds régimes de dattes dorées."
+     },
+     {
+      "ar": "وَجَلَسَتْ هِنْدٌ تَحْتَهَا، كَمَا كَانَتْ تَفْعَلُ دَائِمًا، وَمَعَهَا كِتَابٌ وَكَأْسُ شَايٍ.",
+      "fr": "Hind s'assit dessous, comme elle l'avait toujours fait, avec un livre et un verre de thé."
+     },
+     {
+      "ar": "وَكَانَ الْهَوَاءُ مِنْ حَوْلِهَا يَحْمِلُ رَائِحَةَ التَّمْرِ وَالْمَاءِ.",
+      "fr": "L'air autour d'elle portait l'odeur des dattes et de l'eau.",
+      "g": {
+       "التمر": [
+        "des dattes",
+        "تَمْرٌ",
+        "n",
+        "dattes"
+       ],
+       "والماء": [
+        "et de l'eau",
+        "مَاءٌ",
+        "n",
+        "eau"
+       ]
+      }
+     },
+     {
+      "ar": "جَاءَ عَمُّ خَمِيسٍ وَجَلَسَ بِجَانِبِهَا، وَقَالَ: «جَدُّكِ يَبْتَسِمُ الْآنَ، أَنَا مُتَأَكِّدٌ.»",
+      "fr": "Oncle Khamis vint s'asseoir à côté d'elle et dit : « Ton grand-père sourit maintenant, j'en suis sûr. »"
+     },
+     {
+      "ar": "ابْتَسَمَتْ هِنْدٌ وَأَغْلَقَتِ الدَّفْتَرَ، ثُمَّ كَتَبَتْ فِي آخِرِ صَفْحَةٍ لِلْأَطْفَالِ الَّذِينَ سَيَأْتُونَ بَعْدَهَا: «اِعْتَنُوا بِالْمَاءِ، فَالْمَاءُ هُوَ الْحَيَاةُ.»",
+      "fr": "Hind sourit et referma le cahier, puis écrivit sur la dernière page, pour les enfants qui viendraient après elle : « Prenez soin de l'eau, car l'eau, c'est la vie. »",
+      "g": {
+       "كتبت": [
+        "écrivit",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ],
+       "آخر": [
+        "dernière",
+        "آخِرٌ",
+        "a",
+        "dernier"
+       ],
+       "بالماء": [
+        "de l'eau",
+        "مَاءٌ",
+        "n",
+        "eau"
+       ]
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}

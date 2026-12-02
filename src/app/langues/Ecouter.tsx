@@ -11,7 +11,8 @@ import { ecrire, ecrireBlob, listerMedias, lireUn, type MediaLangue, supprimerMe
 import { BoutonSupprimer, ChoixLangue } from "./communs";
 import { useTextes } from "@/lib/modules/textes-client";
 import { NIVEAUX, type Niveau } from "@/lib/langues/types";
-import { SERIE_POSITIONNEMENT, useSuivi } from "@/lib/regles/suivi";
+import { seriePositionnement, useSuivi } from "@/lib/regles/suivi";
+import { useLangue } from "./contexte";
 import { ChoixDictee, Dictee } from "./Dictee";
 import "./histoires/histoires.css";
 import "./regles/regles.css";
@@ -39,14 +40,25 @@ export function Ecouter({ ouvert, onOuvrir }: { ouvert: string | null; onOuvrir:
   const [travail, setTravail] = useState<Travail | null>(null);
   const [erreur, setErreur] = useState<string | null>(null);
   const [survol, setSurvol] = useState(false);
-  // La langue parlée dans la vidéo : l'anglais (traduit en français) ou le français (traduit en anglais).
-  const [langue, setLangue] = useState<"en" | "fr">("en");
+  // La langue parlée dans la vidéo : l'anglais (traduit en français) ou le français (traduit en anglais) ;
+  // dans la maison de l'arabe, l'arabe (traduit en français).
+  const maison = useLangue().code;
+  const arabe = maison === "ar";
+  const [choix, setLangue] = useState<"en" | "fr">("en");
+  const langue: "en" | "fr" | "ar" = arabe ? "ar" : choix;
   const annulation = useRef<AbortController | null>(null);
   const t = useTextes("langues");
   // Le niveau trouvé par le test de positionnement : les dictées s'ouvrent d'abord à ce niveau.
-  const niveauTest = useSuivi().series[SERIE_POSITIONNEMENT]?.niveau;
+  const niveauTest = useSuivi().series[seriePositionnement(maison)]?.niveau;
 
-  const recharger = useCallback(() => void listerMedias().then(setMedias).catch(() => setMedias([])), []);
+  // Chaque maison voit ses vidéos et ses sons : l'arabe d'un côté, l'anglais et le français de l'autre.
+  const recharger = useCallback(
+    () =>
+      void listerMedias()
+        .then((l) => setMedias(l.filter((m) => (m.langue === "ar") === arabe)))
+        .catch(() => setMedias([])),
+    [arabe],
+  );
   useEffect(recharger, [recharger]);
   useArrivees(MAGASINS_MEDIAS, recharger);
   useEffect(() => () => annulation.current?.abort(), []);
@@ -125,7 +137,7 @@ export function Ecouter({ ouvert, onOuvrir }: { ouvert: string | null; onOuvrir:
           <h2 id="titre-ecouter" className="lg-titre">
             {t("ecouter.titre")}
           </h2>
-          <p className="lg-chapo">{t("ecouter.chapo")}</p>
+          <p className="lg-chapo">{arabe ? "Une vidéo ou un son en arabe devient une leçon : sous-titres synchronisés, de droite à gauche, chaque mot traduit en français d'un toucher, et les mots utiles rangés dans ton dictionnaire. Et des dictées, de A1 à C2." : t("ecouter.chapo")}</p>
         </div>
       </div>
 
@@ -147,14 +159,18 @@ export function Ecouter({ ouvert, onOuvrir }: { ouvert: string | null; onOuvrir:
             <span style={{ transform: `scaleX(${Math.max(0.03, travail.progression)})` }} />
           </span>
           {travail.apercu.length > 0 && (
-            <p className="lg-travail-apercu" lang="en">
+            <p className="lg-travail-apercu" lang={langue} dir={arabe ? "rtl" : undefined}>
               {travail.apercu.slice(0, 40).join(" ")}…
             </p>
           )}
         </div>
       ) : (
         <div className="lg-import">
-          <ChoixLangue valeur={langue} onChange={setLangue} quoi="La vidéo ou le son est en" />
+          {arabe ? (
+            <p className="lg-choix-langue lg-choix-arabe">La vidéo ou le son doit être en arabe : le texte arabe s&apos;affiche, et chaque mot se traduit en français au toucher.</p>
+          ) : (
+            <ChoixLangue valeur={choix} onChange={setLangue} quoi="La vidéo ou le son est en" />
+          )}
           <form
             className="lg-import-lien"
             onSubmit={(e) => {
@@ -224,7 +240,7 @@ export function Ecouter({ ouvert, onOuvrir }: { ouvert: string | null; onOuvrir:
                     {m.titre}
                   </span>
                   <span className="lg-element-infos">
-                    {m.langue === "fr" ? "Français" : "Anglais"} · {m.source.type === "youtube" ? "YouTube" : <><FileAudio className="inline size-3.5" aria-hidden="true" /> Fichier</>} · {dureeLisible(m.duree)} · {m.phrases.length} phrases
+                    {m.langue === "fr" ? "Français" : m.langue === "ar" ? "Arabe" : "Anglais"} · {m.source.type === "youtube" ? "YouTube" : <><FileAudio className="inline size-3.5" aria-hidden="true" /> Fichier</>} · {dureeLisible(m.duree)} · {m.phrases.length} phrases
                     {m.position ? ` · repris à ${dureeLisible(m.position)}` : ""}
                   </span>
                   {m.duree > 0 && (

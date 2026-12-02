@@ -1,10 +1,15 @@
+import { formeArabe, formeIndulgente } from "../langues/arabe/ecriture";
 import { type Exercice, typeExercice } from "./types";
 
 /*
  * La vérification des réponses écrites, commune au défi, à l'entraînement, au carnet d'erreurs
  * et aux examens : on pardonne la casse, la ponctuation finale, les apostrophes typographiques
  * et les contractions (« don't » vaut « do not »), jamais la grammaire.
+ * En arabe : les harakat ne sont pas vérifiées (l'élève peut ne pas les taper), seulement les lettres ;
+ * une hamza mal posée, une tâ marbûta pour un hâ ou un alif maqsûra pour un yâ donnent « presque ».
  */
+
+const ARABE = /[\u0621-\u064A]/;
 
 /** Les contractions courantes, pour accepter « don't » comme « do not ». */
 const CONTRACTIONS: [RegExp, string][] = [
@@ -20,6 +25,7 @@ const CONTRACTIONS: [RegExp, string][] = [
 ];
 
 export const normaliser = (s: string) => {
+  if (ARABE.test(s)) return formeArabe(s).toLowerCase();
   let t = s
     .trim()
     .replace(/[’‘`]/g, "'")
@@ -48,6 +54,7 @@ export function verdictEcrit(valeur: string, acceptees: string[]): Verdict {
   const v = normaliser(valeur);
   if (!v) return "faux";
   if (acceptees.some((r) => normaliser(r) === v)) return "juste";
+  if (ARABE.test(valeur)) return acceptees.some((r) => formeIndulgente(r) === formeIndulgente(valeur)) ? "presque" : "faux";
   if (v.length > 3 && acceptees.some((r) => ecart(normaliser(r), v) === 1)) return "presque";
   return "faux";
 }

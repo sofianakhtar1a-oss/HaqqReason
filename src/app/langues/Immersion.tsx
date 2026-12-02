@@ -48,7 +48,8 @@ function reglagesInitiaux(): Reglages {
   }
 }
 
-const NOM_LANGUE = { en: "Anglais", fr: "Français" } as const;
+const NOM_LANGUE = { en: "Anglais", fr: "Français", ar: "Arabe" } as const;
+const ADJECTIF = { en: "anglais", fr: "français", ar: "arabes" } as const;
 
 type Media = { type: "fichier"; url: string; video: boolean } | { type: "youtube"; id: string } | null;
 
@@ -89,8 +90,10 @@ export function Immersion({ media: m, onFermer }: { media: MediaLangue; onFermer
     void ecrire("medias", dernier.current).catch(() => undefined);
   }, []);
   // Une vidéo française se traduit en anglais ; une vidéo anglaise, en français.
-  const langue: "en" | "fr" = t.langue === "fr" ? "fr" : "en";
+  // L'arabe (dans la maison de l'arabe) se traduit en français, comme l'anglais ; le français, en anglais.
+  const langue: "en" | "fr" | "ar" = t.langue === "fr" ? "fr" : t.langue === "ar" ? "ar" : "en";
   const autre: "en" | "fr" = langue === "fr" ? "en" : "fr";
+  const sens = langue === "ar" ? ("rtl" as const) : undefined;
   const { traductions, analyses, erreur, traduire, analyser } = useTraductions(t, enregistrer, autre);
 
   // Le son ou la vidéo d'un fichier : gardé sur l'appareil.
@@ -214,6 +217,8 @@ export function Immersion({ media: m, onFermer }: { media: MediaLangue; onFermer
   const analyserTraduction = useCallback(
     (id: number) => {
       const p = phraseTraduite(id);
+      // La traduction d'une vidéo arabe ne s'explique pas mot à mot (le service n'analyse pas vers l'arabe).
+      if (langue === "ar") return;
       if (!p || analysesTr[id] || analysesTrEnCours.current.has(id)) return;
       analysesTrEnCours.current.add(id);
       const contexte = id > 0 ? (traductions[id - 1] ?? "") : "";
@@ -320,6 +325,7 @@ export function Immersion({ media: m, onFermer }: { media: MediaLangue; onFermer
   }, [glose, tactile]);
 
   const toucherMot = (phrase: number, mot: number, el: HTMLElement, viaDoigt: boolean, dansTraduction = false) => {
+    if (dansTraduction && langue === "ar") return;
     setTactile(viaDoigt);
     setGloseTr(dansTraduction);
     if (reglages.pauseAuMot) controleRef.current.pause();
@@ -398,7 +404,7 @@ export function Immersion({ media: m, onFermer }: { media: MediaLangue; onFermer
             style={{ "--st-echelle": reglages.tailleSt / 100 } as React.CSSProperties}
           >
             {precedente && (
-              <p className="lg-st-voisine" lang={reglages.affichage === "traduction" && traductions[precedente.id] ? autre : langue}>
+              <p className="lg-st-voisine" lang={reglages.affichage === "traduction" && traductions[precedente.id] ? autre : langue} dir={reglages.affichage === "traduction" && traductions[precedente.id] ? undefined : sens}>
                 <button type="button" onClick={() => aller(precedente.debut)}>
                   {reglages.affichage === "traduction" ? (traductions[precedente.id] ?? texteDe(precedente)) : texteDe(precedente)}
                 </button>
@@ -453,7 +459,7 @@ export function Immersion({ media: m, onFermer }: { media: MediaLangue; onFermer
                 </p>
               ))}
             {suivante && (
-              <p className="lg-st-voisine" lang={reglages.affichage === "traduction" && traductions[suivante.id] ? autre : langue}>
+              <p className="lg-st-voisine" lang={reglages.affichage === "traduction" && traductions[suivante.id] ? autre : langue} dir={reglages.affichage === "traduction" && traductions[suivante.id] ? undefined : sens}>
                 <button type="button" onClick={() => aller(suivante.debut)}>
                   {reglages.affichage === "traduction" ? (traductions[suivante.id] ?? texteDe(suivante)) : texteDe(suivante)}
                 </button>
@@ -549,7 +555,7 @@ export function Immersion({ media: m, onFermer }: { media: MediaLangue; onFermer
               </span>
               {(
                 [
-                  ["source", NOM_LANGUE[langue], `Les mots ${langue === "en" ? "anglais" : "français"} s'allument quand ils sont dits`],
+                  ["source", NOM_LANGUE[langue], `Les mots ${ADJECTIF[langue]} s'allument quand ils sont dits`],
                   ["traduction", NOM_LANGUE[autre], `Les mots de la traduction s'allument en même temps que la voix`],
                   ["deux", "Les deux", "Les deux lignes s'allument ensemble"],
                   ["aucun", "Aucun", "Sous-titres fixes"],
@@ -613,7 +619,9 @@ export function Immersion({ media: m, onFermer }: { media: MediaLangue; onFermer
                 <li key={p.id} data-id={p.id} data-actif={p.id === actif.phrase || undefined}>
                   <button type="button" onClick={() => aller(p.debut)}>
                     <span className="lg-transcript-t">{dureeLisible(p.debut)}</span>
-                    <span lang={langue}>{texteDe(p)}</span>
+                    <span lang={langue} dir={sens}>
+                      {texteDe(p)}
+                    </span>
                   </button>
                 </li>
               ))}
@@ -662,7 +670,7 @@ function PhraseCliquable({
   className = "lg-st-courante",
 }: {
   phrase: Phrase;
-  langue: "en" | "fr";
+  langue: "en" | "fr" | "ar";
   actif: number;
   glose: number;
   karaoke?: boolean;
@@ -678,6 +686,7 @@ function PhraseCliquable({
       ref={ligne}
       className={className}
       lang={langue}
+      dir={langue === "ar" ? "rtl" : undefined}
       data-karaoke={karaoke || undefined}
       onPointerDown={(e) => {
         pointeur.current = e.pointerType;

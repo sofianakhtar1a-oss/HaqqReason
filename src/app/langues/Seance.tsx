@@ -10,7 +10,11 @@ import { envoyerReponse, surEvenement, useJoueur } from "@/lib/langues/points-cl
 import { apercuDelai, cleJour, estDue, nouvelleCarte } from "@/lib/langues/srs";
 import type { Element, Note } from "@/lib/langues/types";
 import { type Resultat, verifier } from "@/lib/langues/verification";
-import { parler, taire, voixDisponible } from "@/lib/langues/voix";
+import { contientArabe } from "@/lib/langues/langue";
+import { parler, taire, voixDisponible, voixPour } from "@/lib/langues/voix";
+import { sansHarakat } from "@/lib/langues/arabe/ecriture";
+import { ClavierArabe, useClavierOuvert } from "./arabe/Clavier";
+import { useCible, useLangue } from "./contexte";
 import { noter, useDonnees } from "./donnees";
 import { Atmosphere, CompteurSerie } from "./Serie";
 
@@ -29,8 +33,9 @@ function composer(l: Lancement, cartes: ReturnType<typeof useDonnees>["cartes"],
   const maintenant = Date.now();
   if (l.mode === "guidee") {
     let ex = composerSeance({ elements: l.elements, cartes, maintenant, reserve: l.reserve, libre, taille: libre ? 15 : 12 });
-    // Sans voix sur l'appareil, l'exercice d'écoute devient un choix écrit.
-    if (!voixDisponible()) ex = ex.map((e) => (e.type === "ecoute" ? { type: "qcm", cle: e.cle, el: e.el, sens: "en-fr", choix: e.choix, bonne: e.bonne } : e));
+    // Sans voix sur l'appareil (ou sans voix arabe pour un mot arabe), l'exercice d'écoute devient un choix écrit.
+    const muet = (e: Exercice) => !voixDisponible() || ("el" in e && contientArabe(e.el.en) && !voixPour("ar"));
+    ex = ex.map((e) => (e.type === "ecoute" && muet(e) ? { type: "qcm", cle: e.cle, el: e.el, sens: "en-fr", choix: e.choix, bonne: e.bonne } : e));
     return ex;
   }
   const dus = l.elements.filter((e) => estDue(cartes.get(e.id), maintenant));
@@ -60,6 +65,7 @@ function envoiDe(ex: Exercice | undefined, donne?: string, indices?: number): En
 
 export function Seance({ lancement, onFermer }: { lancement: Lancement; onFermer: () => void }) {
   const { cartes } = useDonnees();
+  const langue = useLangue();
   const [libre, setLibre] = useState(Boolean(lancement.libre));
   const [file, setFile] = useState<Exercice[]>(() => composer(lancement, cartes, Boolean(lancement.libre)));
   const [i, setI] = useState(0);
@@ -167,7 +173,7 @@ export function Seance({ lancement, onFermer }: { lancement: Lancement; onFermer
   const avancement = total ? Math.min(1, (i + (retour ? 1 : 0)) / total) : 0;
 
   return createPortal(
-    <div ref={racine} className="lg lg-seance" role="dialog" aria-modal="true" aria-label={`Séance : ${lancement.titre}`} tabIndex={-1} data-accent="azur">
+    <div ref={racine} className={`lg lg-seance ${langue.classes ?? ""}`} role="dialog" aria-modal="true" aria-label={`Séance : ${lancement.titre}`} tabIndex={-1} data-accent="azur" data-langue={langue.code} dir="ltr">
       <Atmosphere />
       <header className="lg-seance-tete">
         <button type="button" className="bouton-icone" aria-label="Quitter la séance" onClick={() => (fini || i === 0 ? onFermer() : setConfirmer(true))}>
@@ -263,13 +269,16 @@ function Ecouter({ texte, grand, auto }: { texte: string; grand?: boolean; auto?
 }
 
 function Mot({ el, taille = "grand" }: { el: Element; taille?: "grand" | "moyen" }) {
+  const cible = useCible();
+  const arabe = contientArabe(el.en);
   return (
     <div className="lg-mot" data-taille={taille}>
-      <p className="lg-mot-en" lang="en">
+      <p className="lg-mot-en" {...cible(el.en)}>
         {el.en}
       </p>
       <p className="lg-mot-infos">
-        {el.api && <span lang="en">{el.api}</span>}
+        {/* En arabe, « api » porte la translittération (en lettres latines). */}
+        {el.api && <span {...(arabe ? { lang: "ar-Latn", className: "lg-translit" } : cible(el.api))}>{el.api}</span>}
         {el.nature && <span>{el.nature}</span>}
         <Ecouter texte={el.en} />
       </p>
@@ -278,10 +287,11 @@ function Mot({ el, taille = "grand" }: { el: Element; taille?: "grand" | "moyen"
 }
 
 function Exemple({ el }: { el: Element }) {
+  const cible = useCible();
   if (!el.exEn) return null;
   return (
     <figure className="lg-exemple">
-      <blockquote lang="en">
+      <blockquote {...cible(el.exEn)}>
         {el.exEn}
         <Ecouter texte={el.exEn} />
       </blockquote>
@@ -337,6 +347,7 @@ function CarteMemoire({ el, onNote }: { el: Element; onNote: (n: Note) => void }
     return () => window.removeEventListener("keydown", t);
   }, [onNote, retournee]);
   useEffect(() => void parler(el.en), [el.en]);
+  const cible = useCible();
   return (
     <>
       <p className="lg-consigne">{retournee ? "Tu le savais ?" : "Que veut dire ce mot ?"}</p>
@@ -349,13 +360,13 @@ function CarteMemoire({ el, onNote }: { el: Element; onNote: (n: Note) => void }
           </span>
         </span>
         <span className="lg-carte3d-face lg-carte3d-dos">
-          <span className="lg-mot-en lg-mot-petit" lang="en">
+          <span className="lg-mot-en lg-mot-petit" {...cible(el.en)}>
             {el.en}
           </span>
           <span className="lg-fiche-fr">{el.fr}</span>
           {el.exEn && (
             <span className="lg-exemple lg-exemple-dos">
-              <span lang="en">{el.exEn}</span>
+              <span {...cible(el.exEn)}>{el.exEn}</span>
               {el.exFr && <small>{el.exFr}</small>}
             </span>
           )}
@@ -403,6 +414,8 @@ function Choix({ ex, retour, onRepondre }: { ex: ExChoix; retour: { resultat: Re
   }, [choisir, ex.choix]);
 
   const versLAnglais = ex.type === "trou" || (ex.type === "qcm" && ex.sens === "fr-en");
+  const cible = useCible();
+  const langue = useLangue();
   return (
     <>
       {ex.type === "qcm" && ex.sens === "en-fr" && (
@@ -413,7 +426,7 @@ function Choix({ ex, retour, onRepondre }: { ex: ExChoix; retour: { resultat: Re
       )}
       {ex.type === "qcm" && ex.sens === "fr-en" && (
         <>
-          <p className="lg-consigne">Comment dit-on, en anglais…</p>
+          <p className="lg-consigne">Comment dit-on, en {langue.nom.toLowerCase()}…</p>
           <p className="lg-question-fr">{ex.el.fr}</p>
         </>
       )}
@@ -421,7 +434,7 @@ function Choix({ ex, retour, onRepondre }: { ex: ExChoix; retour: { resultat: Re
         <>
           <p className="lg-consigne">Écoute, puis choisis le sens</p>
           <Ecouter texte={ex.el.en} grand auto />
-          <p className="lg-ecoute-revele" lang="en" data-visible={retour ? "" : undefined}>
+          <p className="lg-ecoute-revele" {...cible(ex.el.en)} data-visible={retour ? "" : undefined}>
             {retour ? ex.el.en : " "}
           </p>
         </>
@@ -429,7 +442,7 @@ function Choix({ ex, retour, onRepondre }: { ex: ExChoix; retour: { resultat: Re
       {ex.type === "trou" && (
         <>
           <p className="lg-consigne">Complète la phrase</p>
-          <p className="lg-trou" lang="en">
+          <p className="lg-trou" {...cible(ex.el.exEn)}>
             {ex.avant}
             <span className="lg-trou-vide" data-rempli={choisi !== null || undefined}>
               {choisi !== null ? ex.bonne : " "}
@@ -445,7 +458,7 @@ function Choix({ ex, retour, onRepondre }: { ex: ExChoix; retour: { resultat: Re
             key={c}
             type="button"
             className="lg-choix-bouton"
-            lang={versLAnglais ? "en" : "fr"}
+            {...(versLAnglais ? cible(c) : { lang: "fr" })}
             disabled={choisi !== null}
             data-etat={choisi === null ? undefined : c === ex.bonne ? "bonne" : c === choisi ? "fausse" : "autre"}
             onClick={() => choisir(c)}
@@ -463,8 +476,15 @@ function Ecriture({ el, retour, onRepondre }: { el: Element; retour: { resultat:
   const [valeur, setValeur] = useState("");
   const [indice, setIndice] = useState(0);
   const champ = useRef<HTMLInputElement>(null);
-  useEffect(() => champ.current?.focus(), []);
-  const sans = el.en.replace(/^to /, "");
+  const langue = useLangue();
+  const arabe = contientArabe(el.en);
+  const [clavier] = useClavierOuvert();
+  // Avec le clavier arabe à l'écran, le champ ne prend pas le focus (le clavier du téléphone ne s'ouvre pas).
+  useEffect(() => {
+    if (!(arabe && clavier)) champ.current?.focus();
+  }, [arabe, clavier]);
+  // L'indice montre les premières lettres (en arabe, sans les harakat).
+  const sans = arabe ? sansHarakat(el.en) : el.en.replace(/^to /, "");
   const valider = () => {
     if (retour || !valeur.trim()) return;
     const r = verifier(valeur, el.en);
@@ -472,7 +492,7 @@ function Ecriture({ el, retour, onRepondre }: { el: Element; retour: { resultat:
   };
   return (
     <>
-      <p className="lg-consigne">Écris en anglais</p>
+      <p className="lg-consigne">Écris en {langue.nom.toLowerCase()}</p>
       <p className="lg-question-fr">{el.fr}</p>
       {el.nature && <p className="lg-question-nature">{el.nature}</p>}
       <form
@@ -485,7 +505,7 @@ function Ecriture({ el, retour, onRepondre }: { el: Element; retour: { resultat:
         <input
           ref={champ}
           className="lg-ecriture-champ"
-          lang="en"
+          {...(arabe ? { lang: "ar", dir: "rtl" as const, inputMode: clavier ? ("none" as const) : undefined } : { lang: "en" })}
           value={valeur}
           onChange={(e) => setValeur(e.target.value)}
           readOnly={Boolean(retour)}
@@ -495,7 +515,7 @@ function Ecriture({ el, retour, onRepondre }: { el: Element; retour: { resultat:
           autoCorrect="off"
           spellCheck={false}
           placeholder={indice ? `${sans.slice(0, indice)}${"·".repeat(Math.max(0, sans.length - indice))}` : "Ta réponse"}
-          aria-label="Ta réponse en anglais"
+          aria-label={`Ta réponse en ${langue.nom.toLowerCase()}`}
           enterKeyHint="done"
         />
         {!retour && (
@@ -508,12 +528,14 @@ function Ecriture({ el, retour, onRepondre }: { el: Element; retour: { resultat:
             </button>
           </div>
         )}
+        {arabe && !retour && <ClavierArabe champ={champ} valeur={valeur} onValeur={setValeur} />}
       </form>
     </>
   );
 }
 
 function Paires({ els, onFini }: { els: Element[]; onFini: (erreurs: Set<string>) => void }) {
+  const cible = useCible();
   const droite = useMemo(() => melanger(els), [els]);
   const [gauche, setGauche] = useState<string | null>(null);
   const [trouves, setTrouves] = useState<Set<string>>(new Set());
@@ -543,7 +565,7 @@ function Paires({ els, onFini }: { els: Element[]; onFini: (erreurs: Set<string>
             <button
               key={el.id}
               type="button"
-              lang="en"
+              {...cible(el.en)}
               className="lg-paire"
               aria-pressed={gauche === el.id}
               disabled={trouves.has(el.id)}
@@ -581,6 +603,7 @@ function Paires({ els, onFini }: { els: Element[]; onFini: (erreurs: Set<string>
 const TITRES: Record<Resultat, string> = { juste: "Exact !", presque: "Presque !", faux: "Pas tout à fait" };
 
 function Retour({ retour, el, onSuivant }: { retour: { resultat: Resultat; attendu: string; donne?: string }; el: Element | null; onSuivant: () => void }) {
+  const cible = useCible();
   const bouton = useRef<HTMLButtonElement>(null);
   useEffect(() => bouton.current?.focus({ preventScroll: true }), []);
   return (
@@ -594,15 +617,15 @@ function Retour({ retour, el, onSuivant }: { retour: { resultat: Resultat; atten
           {el && retour.resultat !== "juste" && (
             <p className="lg-retour-texte">
               {retour.resultat === "presque" ? "Orthographe exacte : " : "La réponse : "}
-              <strong lang={retour.attendu === el.fr ? "fr" : "en"}>{retour.attendu}</strong>
-              <span className="text-encre-douce" lang={retour.attendu === el.fr ? "en" : "fr"}>
+              <strong {...(retour.attendu === el.fr ? { lang: "fr" } : cible(retour.attendu))}>{retour.attendu}</strong>
+              <span className="text-encre-douce" {...(retour.attendu === el.fr ? cible(el.en) : { lang: "fr" })}>
                 {" "}
                 · {retour.attendu === el.fr ? el.en : el.fr}
               </span>
             </p>
           )}
           {el?.exEn && retour.resultat !== "juste" && (
-            <p className="lg-retour-exemple" lang="en">
+            <p className="lg-retour-exemple" {...cible(el.exEn)}>
               {el.exEn}
             </p>
           )}

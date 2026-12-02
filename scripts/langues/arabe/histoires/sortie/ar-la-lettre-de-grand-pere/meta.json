@@ -1,0 +1,19 @@
+{
+  "id": "ar-la-lettre-de-grand-pere",
+  "titre": "رِسَالَةُ الْجَدِّ",
+  "titreFr": "La lettre de grand-père",
+  "auteur": "HaqqReason",
+  "niveau": "A2",
+  "genre": "Voyage",
+  "resume": "À Lyon, Nadia reçoit une lettre qui vient de Fès : son grand-père l'invite chez lui pour l'été et lui confie un secret. Entre la vieille ville, le thé à la menthe et une famille à découvrir, Nadia va vivre le plus bel été de sa vie.",
+  "questions": [
+    { "q": "Où habite Nadia ?", "o": ["À Lyon, en France", "À Fès, au Maroc", "À Paris, en France"], "i": "Relis la première phrase de l'histoire.", "e": "Nadia habite à Lyon, en France, avec sa mère et son père." },
+    { "q": "Qui envoie la lettre à Nadia ?", "o": ["Son grand-père Idriss", "Sa tante Salma", "Son cousin Yassine"], "i": "Nadia lit un nom sur l'enveloppe.", "e": "La lettre vient de son grand-père Idriss, qui habite à Fès." },
+    { "q": "Que propose le grand-père dans sa lettre ?", "o": ["Venir à Fès avec sa mère pendant l'été", "Venir à Lyon pour Noël", "Envoyer un cadeau par la poste"], "i": "Il parle de l'été et de la vieille maison.", "e": "Il invite Nadia à venir avec sa mère dans la vieille maison de Fès en été." },
+    { "q": "Que demande-t-il à Nadia à propos du secret ?", "o": ["Ne rien dire à sa mère", "Le raconter à son père", "L'écrire dans un carnet"], "i": "Relis la fin de la lettre.", "e": "Il lui demande de ne rien dire à sa mère : Nadia le lui promet." },
+    { "q": "Que remarque Nadia en arrivant dans la maison de son grand-père ?", "o": ["Une cour avec une fontaine et un citronnier", "Un grand jardin plein de chats", "Un escalier très haut"], "i": "Pense à la cour de la maison.", "e": "Au milieu de la cour, il y a une fontaine, et un citronnier chargé de fruits jaunes." },
+    { "q": "Qui fait découvrir la vieille ville à Nadia ?", "o": ["Son cousin Yassine", "Sa grand-mère Khadija", "Le facteur"], "i": "C'est le fils de sa tante, âgé de treize ans.", "e": "Yassine, le fils de sa tante, emmène Nadia dans les ruelles et les boutiques de la vieille ville." },
+    { "q": "Quel est le secret de grand-père ?", "o": ["Une fête surprise pour les quarante ans de la mère de Nadia", "Un voyage en avion pour toute la famille", "Un trésor caché sous le citronnier"], "i": "Il s'agit d'un anniversaire.", "e": "Grand-père a invité toute la famille à une fête surprise pour les quarante ans de la mère de Nadia." },
+    { "q": "Que raconte le grand-père à Nadia à la fin de la soirée ?", "o": ["Il a planté le citronnier le jour de sa naissance", "Il a construit la maison lui-même", "Il va venir vivre à Lyon"], "i": "La scène se passe sous l'arbre.", "e": "Il lui dit qu'il a planté le citronnier le jour de sa naissance. Nadia écrit ensuite à son amie de Lyon." }
+  ]
+}

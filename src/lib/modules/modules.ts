@@ -289,7 +289,8 @@ const LANGUES: DefModule = {
   id: "langues",
   nom: "Le Truchement",
   description: "L'espace pour apprendre l'anglais : ses textes, ses onglets, l'objectif du jour, et tout le vocabulaire (thèmes et mots).",
-  adresse: "/langues",
+  // L'anglais vit à /langues/anglais (/langues est le choix de la langue) : c'est là que s'affiche l'aperçu.
+  adresse: "/langues/anglais",
   accent: "azur",
   vocabulaire: true,
   sections: [

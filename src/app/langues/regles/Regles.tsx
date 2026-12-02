@@ -1,10 +1,12 @@
 "use client";
 
 import { ArrowLeft, Award, Clock, Compass, NotebookPen, Play, Sparkles, Star, Trophy } from "lucide-react";
-import { sectionDe, NOMS_NIVEAUX, SECTIONS } from "@/lib/regles";
+import { sectionDe, NOMS_NIVEAUX, sectionsDe } from "@/lib/regles";
 import { type Resultat, useProgression } from "@/lib/regles/progression";
-import { SERIE_POSITIONNEMENT, serieExamen, useSuivi } from "@/lib/regles/suivi";
+import { lireRef, seriePositionnement, serieExamen, useSuivi } from "@/lib/regles/suivi";
+import { useLangue } from "../contexte";
 import { Carnet } from "./Carnet";
+import { PageConjugueur } from "./Conjugueur";
 import { diplome, Examens } from "./Examens";
 import { NIVEAUX, type Section } from "@/lib/regles/types";
 import { LeconVue } from "./Lecon";
@@ -17,7 +19,7 @@ import "./regles.css";
  * Les Règles de l'anglais : deux mondes, la Conjugaison (la Machine à voyager dans le temps)
  * et la Grammaire (la Cité des mots), du niveau A1 au niveau C2. Les explications sont en français,
  * tout ce qu'on apprend est en anglais.
- * Adresses : #regles, #regles/conjugaison, #regles/conjugaison/<leçon>, #regles/machine,
+ * Adresses : #regles, #regles/conjugaison, #regles/conjugaison/<leçon>, #regles/machine, #regles/conjugueur (l'arabe),
  * #regles/carnet (le carnet d'erreurs), #regles/examens, #regles/positionnement (le test de niveau).
  */
 
@@ -26,6 +28,7 @@ type Props = { detail: string | null; onOuvrir: (chemin: string | null) => void;
 export function Regles({ detail, onOuvrir, onRemplacer }: Props) {
   const [sId, lId] = (detail ?? "").split("/");
   if (sId === "machine") return <PageMachine onRetour={() => onOuvrir(null)} />;
+  if (sId === "conjugueur") return <PageConjugueur onRetour={() => onOuvrir(null)} />;
   if (sId === "carnet") return <Carnet onRetour={() => onOuvrir(null)} onLecon={(chemin) => onRemplacer(chemin)} />;
   if (sId === "examens") return <Examens onRetour={() => onOuvrir(null)} onLecon={(chemin) => onRemplacer(chemin)} />;
   if (sId === "positionnement")
@@ -68,15 +71,23 @@ function bilanDe(section: Section, lecons: Record<string, Resultat>) {
 
 function Portes({ onOuvrir }: { onOuvrir: (chemin: string) => void }) {
   const { lecons } = useProgression();
-  const xpTotal = Object.values(lecons).reduce((s, r) => s + r.xp, 0);
+  const langue = useLangue();
+  const arabe = langue.code === "ar";
+  const SECTIONS = sectionsDe(langue.code);
+  // Les points de la langue du moment (les leçons de l'arabe commencent par « ar- »).
+  const xpTotal = Object.entries(lecons).reduce((s, [id, r]) => s + (id.startsWith("ar-") === arabe ? r.xp : 0), 0);
   return (
     <section aria-labelledby="titre-regles" className="rg">
       <div className="lg-section-tete">
         <div>
           <h2 id="titre-regles" className="lg-titre">
-            Les règles de l&apos;anglais
+            {arabe ? "Les règles de l'arabe" : "Les règles de l'anglais"}
           </h2>
-          <p className="lg-chapo">Deux mondes pour maîtriser l&apos;anglais, du tout premier pas (A1) jusqu&apos;à l&apos;excellence (C2). Les explications sont en français, tout le reste est en anglais. Ici, les mots sont des personnages, les règles des aventures, et chaque erreur un indice qui te fait avancer.</p>
+          {arabe ? (
+            <p className="lg-chapo">Deux mondes pour maîtriser l&apos;arabe littéraire, du tout premier pas (A1) jusqu&apos;à l&apos;excellence (C2) : le verbe et ses racines, la phrase et ses voyelles finales. Les explications sont en français, chaque exemple est entièrement vocalisé, et chaque erreur est un indice qui te fait avancer.</p>
+          ) : (
+            <p className="lg-chapo">Deux mondes pour maîtriser l&apos;anglais, du tout premier pas (A1) jusqu&apos;à l&apos;excellence (C2). Les explications sont en français, tout le reste est en anglais. Ici, les mots sont des personnages, les règles des aventures, et chaque erreur un indice qui te fait avancer.</p>
+          )}
         </div>
         {xpTotal > 0 && (
           <p className="rg-total" aria-label={`${xpTotal} points d'expérience au total`}>
@@ -92,7 +103,7 @@ function Portes({ onOuvrir }: { onOuvrir: (chemin: string) => void }) {
           return (
             <article key={s.id} className="rg-porte" data-section={s.id}>
               <div className="rg-porte-visuel" aria-hidden="true">
-                {s.id === "conjugaison" ? <RubanTemps /> : <SilhouetteCite />}
+                {s.id === "conjugaison" ? <RubanTemps /> : s.id === "grammaire" ? <SilhouetteCite /> : s.id === "ar-conjugaison" ? <RubanRacine /> : <RuelleMedina />}
               </div>
               <p className="rg-porte-section">{s.nom}</p>
               <h3 className="rg-porte-univers">{s.univers}</h3>
@@ -129,13 +140,23 @@ function Portes({ onOuvrir }: { onOuvrir: (chemin: string) => void }) {
 
       <Outils onOuvrir={onOuvrir} />
 
-      <button type="button" className="rg-bandeau-machine" onClick={() => onOuvrir("machine")}>
-        <Clock className="size-6 shrink-0" aria-hidden="true" />
-        <span>
-          <strong>La Machine à voyager dans le temps</strong>
-          <span>Embarque un verbe anglais parmi plus de 570 et regarde-le traverser les 12 temps, le conditionnel et le passif, à l&apos;affirmative, à la négative et en question.</span>
-        </span>
-      </button>
+      {arabe ? (
+        <button type="button" className="rg-bandeau-machine" onClick={() => onOuvrir("conjugueur")}>
+          <Clock className="size-6 shrink-0" aria-hidden="true" />
+          <span>
+            <strong>Le conjugueur</strong>
+            <span>Choisis un verbe arabe et vois-le à toutes les personnes : l&apos;accompli, l&apos;inaccompli, le subjonctif, l&apos;apocopé et l&apos;impératif, entièrement vocalisés, la racine en couleur.</span>
+          </span>
+        </button>
+      ) : (
+        <button type="button" className="rg-bandeau-machine" onClick={() => onOuvrir("machine")}>
+          <Clock className="size-6 shrink-0" aria-hidden="true" />
+          <span>
+            <strong>La Machine à voyager dans le temps</strong>
+            <span>Embarque un verbe anglais parmi plus de 570 et regarde-le traverser les 12 temps, le conditionnel et le passif, à l&apos;affirmative, à la négative et en question.</span>
+          </span>
+        </button>
+      )}
     </section>
   );
 }
@@ -144,9 +165,13 @@ function Portes({ onOuvrir }: { onOuvrir: (chemin: string) => void }) {
 
 function Outils({ onOuvrir }: { onOuvrir: (chemin: string) => void }) {
   const { erreurs, series } = useSuivi();
-  const nbErreurs = Object.keys(erreurs).length;
+  const { code } = useLangue();
+  const SECTIONS = sectionsDe(code);
+  const ids = new Set<string>(SECTIONS.map((s) => s.id));
+  // Les erreurs de la langue du moment seulement.
+  const nbErreurs = Object.keys(erreurs).filter((ref) => ids.has(lireRef(ref)?.section ?? "")).length;
   const diplomes = SECTIONS.reduce((n, s) => n + (["A1", "A2", "B1", "B2", "C1", "C2"] as const).filter((niv) => diplome(series[serieExamen(s.id, niv)])).length, 0);
-  const position = series[SERIE_POSITIONNEMENT];
+  const position = series[seriePositionnement(code)];
   return (
     <div className="rg-outils">
       <button type="button" className="rg-outil" data-outil="positionnement" onClick={() => onOuvrir("positionnement")}>
@@ -218,6 +243,49 @@ function SilhouetteCite() {
   );
 }
 
+/** Conjugaison arabe : une racine qui passe d'hier à demain (كَتَبَ، يَكْتُبُ، سَيَكْتُبُ). */
+function RubanRacine() {
+  return (
+    <div className="rg-ruban" dir="rtl">
+      <span className="rg-ruban-ligne" />
+      <span className="rg-ruban-curseur" />
+      <span className="rg-ruban-forme" lang="ar" style={{ "--i": 0 } as React.CSSProperties}>
+        <small>hier</small>
+        <Phrase p="[r:كَتَبْ][t:تُ]" />
+      </span>
+      <span className="rg-ruban-forme" lang="ar" data-ici style={{ "--i": 1 } as React.CSSProperties}>
+        <small>maintenant</small>
+        <Phrase p="[a:أَ][r:كْتُبُ]" />
+      </span>
+      <span className="rg-ruban-forme" lang="ar" style={{ "--i": 2 } as React.CSSProperties}>
+        <small>demain</small>
+        <Phrase p="[a:سَأَ][r:كْتُبُ]" />
+      </span>
+    </div>
+  );
+}
+
+/** Grammaire arabe : une ruelle où chaque mot est une maison de sa couleur, de droite à gauche. */
+function RuelleMedina() {
+  const mots: [string, string, number][] = [
+    ["v", "يَقْرَأُ", 70],
+    ["s", "الْوَلَدُ", 88],
+    ["j", "الصَّغِيرُ", 56],
+    ["n", "كِتَابًا", 64],
+    ["k", "فِي", 32],
+    ["n", "الْبَيْتِ", 48],
+  ];
+  return (
+    <div className="rg-cite" lang="ar" dir="rtl">
+      {mots.map(([c, m, h], i) => (
+        <span key={i} className="rg-immeuble" data-code={c} style={{ "--h": `${h}%`, "--i": i } as React.CSSProperties}>
+          <span>{m}</span>
+        </span>
+      ))}
+    </div>
+  );
+}
+
 /* ---------- La carte des niveaux ---------- */
 
 function Carte({ section, onRetour, onLecon }: { section: Section; onRetour: () => void; onLecon: (id: string) => void }) {
@@ -259,6 +327,12 @@ function Carte({ section, onRetour, onLecon }: { section: Section; onRetour: () 
         <a className="rg-lien-machine" href="#regles/machine">
           <Clock className="size-4" aria-hidden="true" />
           Ouvrir la Machine à voyager dans le temps
+        </a>
+      )}
+      {section.id === "ar-conjugaison" && (
+        <a className="rg-lien-machine" href="#regles/conjugueur">
+          <Clock className="size-4" aria-hidden="true" />
+          Ouvrir le conjugueur
         </a>
       )}
 

@@ -7,7 +7,7 @@ import { elementDe, elementDEntree } from "@/lib/langues/dictionnaire";
 import { cleJour, estDue } from "@/lib/langues/srs";
 import { type DocumentLangue, listerDocuments, listerMedias, type MediaLangue } from "@/lib/langues/stockage";
 import { chargerDictees, DICTEES_PAR_NIVEAU, serieDicteeNumero } from "@/lib/langues/dictees";
-import { type Entree, NIVEAUX, type Niveau } from "@/lib/langues/types";
+import { type Element, type Entree, NIVEAUX, type Niveau } from "@/lib/langues/types";
 import { useTextes } from "@/lib/modules/textes-client";
 import { HISTOIRES } from "@/lib/langues/histoires/catalogue";
 import { useLectures } from "@/lib/langues/histoires/progression";
@@ -30,7 +30,7 @@ function motDuJour(maintenant: number, entrees: Entree[]) {
 }
 
 export function Accueil({ lancer, aller }: Props) {
-  const { cartes, mots, journal } = useDonnees();
+  const { cartes, mots } = useDonnees();
   const [maintenant] = useState(() => Date.now());
   const [recents, setRecents] = useState<{ media?: MediaLangue; document?: DocumentLangue }>({});
 
@@ -40,14 +40,10 @@ export function Accueil({ lancer, aller }: Props) {
 
   const themes = useThemes();
   const t = useTextes("langues");
-  const OBJECTIF_JOUR = Math.max(1, Number(t("objectif")) || 20);
   const toutes = useMemo(() => themes.flatMap((x) => x.entrees), [themes]);
   const mot = motDuJour(maintenant, toutes);
-  const r = resumeJournal(journal, maintenant);
   const elements = useMemo(() => [...toutes.map(elementDEntree), ...mots.filter((m) => !m.passage).map(elementDe)], [mots, toutes]);
   const dus = elements.filter((e) => estDue(cartes.get(e.id), maintenant)).length;
-  const fait = Math.min(1, r.aujourdhui / OBJECTIF_JOUR);
-  const maxSemaine = Math.max(OBJECTIF_JOUR, ...r.semaine.map((j) => j.revues));
   const enCours = themes.map((x) => ({ t: x, p: progresDe(x.entrees.map((e) => e.id), cartes, maintenant) }))
     .sort((a, b) => b.p.dus - a.p.dus || b.p.total - b.p.nouveau - (a.p.total - a.p.nouveau))
     .slice(0, 4);
@@ -79,44 +75,7 @@ export function Accueil({ lancer, aller }: Props) {
       </section>
       )}
 
-      <section className="lg-journee" aria-labelledby="titre-journee">
-        <h2 id="titre-journee" className="lg-etiquette">
-          {t("accueil.journee")}
-        </h2>
-        <div className="lg-journee-haut">
-          <div className="lg-anneau" style={{ ["--fait" as string]: fait }} role="img" aria-label={`${r.aujourdhui} révisions sur ${OBJECTIF_JOUR} aujourd'hui`}>
-            <svg viewBox="0 0 40 40" aria-hidden="true">
-              <circle cx="20" cy="20" r="17" />
-              <circle cx="20" cy="20" r="17" pathLength="1" />
-            </svg>
-            <span>
-              {r.aujourdhui}
-              <small>/{OBJECTIF_JOUR}</small>
-            </span>
-          </div>
-          <div>
-            <p className="lg-serie" data-active={r.serie > 0 || undefined}>
-              <Flame className="size-5" aria-hidden="true" />
-              {r.serie ? `${r.serie} jour${r.serie > 1 ? "s" : ""} d'affilée` : "Commence ta série"}
-            </p>
-            <p className="text-sm text-encre-douce">{dus ? `${dus} mot${dus > 1 ? "s" : ""} t'attend${dus > 1 ? "ent" : ""}.` : r.aujourdhui ? "Tout est révisé, bravo." : "De nouveaux mots t'attendent."}</p>
-          </div>
-        </div>
-        <ol className="lg-semaine" aria-label="Les sept derniers jours">
-          {r.semaine.map((j) => (
-            <li key={j.cle} title={`${j.revues} révision${j.revues > 1 ? "s" : ""}`}>
-              <span className="lg-semaine-barre">
-                <span style={{ height: `${Math.max(j.revues ? 8 : 0, (j.revues / maxSemaine) * 100)}%` }} data-objectif={j.revues >= OBJECTIF_JOUR || undefined} />
-              </span>
-              <span className="lg-semaine-jour">{j.jour.toLocaleDateString("fr-FR", { weekday: "narrow" })}</span>
-            </li>
-          ))}
-        </ol>
-        <button type="button" className="bouton bouton-principal w-full" onClick={() => lancer({ titre: "Séance du jour", elements, mode: "guidee" })}>
-          <Play className="size-4" fill="currentColor" aria-hidden="true" />
-          {dus ? `Réviser ${dus} mot${dus > 1 ? "s" : ""}` : "Apprendre de nouveaux mots"}
-        </button>
-      </section>
+      <Journee lancer={lancer} elements={elements} dus={dus} maintenant={maintenant} />
 
       <Progresser aller={aller} />
 
@@ -193,6 +152,59 @@ export function Accueil({ lancer, aller }: Props) {
         </button>
       </section>
     </div>
+  );
+}
+
+/**
+ * La journée : l'anneau de l'objectif du jour, la série, les sept derniers jours et la séance du jour.
+ * Commune aux langues : le journal et les mots sont ceux de la langue du moment.
+ */
+export function Journee({ lancer, elements, dus, maintenant }: { lancer: (l: Lancement) => void; elements: Element[]; dus: number; maintenant: number }) {
+  const { journal } = useDonnees();
+  const t = useTextes("langues");
+  const OBJECTIF_JOUR = Math.max(1, Number(t("objectif")) || 20);
+  const r = resumeJournal(journal, maintenant);
+  const fait = Math.min(1, r.aujourdhui / OBJECTIF_JOUR);
+  const maxSemaine = Math.max(OBJECTIF_JOUR, ...r.semaine.map((j) => j.revues));
+  return (
+    <section className="lg-journee" aria-labelledby="titre-journee">
+      <h2 id="titre-journee" className="lg-etiquette">
+        {t("accueil.journee")}
+      </h2>
+      <div className="lg-journee-haut">
+        <div className="lg-anneau" style={{ ["--fait" as string]: fait }} role="img" aria-label={`${r.aujourdhui} révisions sur ${OBJECTIF_JOUR} aujourd'hui`}>
+          <svg viewBox="0 0 40 40" aria-hidden="true">
+            <circle cx="20" cy="20" r="17" />
+            <circle cx="20" cy="20" r="17" pathLength="1" />
+          </svg>
+          <span>
+            {r.aujourdhui}
+            <small>/{OBJECTIF_JOUR}</small>
+          </span>
+        </div>
+        <div>
+          <p className="lg-serie" data-active={r.serie > 0 || undefined}>
+            <Flame className="size-5" aria-hidden="true" />
+            {r.serie ? `${r.serie} jour${r.serie > 1 ? "s" : ""} d'affilée` : "Commence ta série"}
+          </p>
+          <p className="text-sm text-encre-douce">{dus ? `${dus} mot${dus > 1 ? "s" : ""} t'attend${dus > 1 ? "ent" : ""}.` : r.aujourdhui ? "Tout est révisé, bravo." : "De nouveaux mots t'attendent."}</p>
+        </div>
+      </div>
+      <ol className="lg-semaine" aria-label="Les sept derniers jours">
+        {r.semaine.map((j) => (
+          <li key={j.cle} title={`${j.revues} révision${j.revues > 1 ? "s" : ""}`}>
+            <span className="lg-semaine-barre">
+              <span style={{ height: `${Math.max(j.revues ? 8 : 0, (j.revues / maxSemaine) * 100)}%` }} data-objectif={j.revues >= OBJECTIF_JOUR || undefined} />
+            </span>
+            <span className="lg-semaine-jour">{j.jour.toLocaleDateString("fr-FR", { weekday: "narrow" })}</span>
+          </li>
+        ))}
+      </ol>
+      <button type="button" className="bouton bouton-principal w-full" onClick={() => lancer({ titre: "Séance du jour", elements, mode: "guidee" })}>
+        <Play className="size-4" fill="currentColor" aria-hidden="true" />
+        {dus ? `Réviser ${dus} mot${dus > 1 ? "s" : ""}` : "Apprendre de nouveaux mots"}
+      </button>
+    </section>
   );
 }
 

@@ -1,0 +1,366 @@
+{
+ "debut": 9,
+ "lexique": {},
+ "pages": [
+  {
+   "titre": "الْفَصْلُ التَّاسِعُ: دَرْسُ الْجُمُعَةِ",
+   "titreFr": "Chapitre 9 : La leçon du vendredi",
+   "p": [
+    [
+     {
+      "ar": "أَعْطَى الْأَبُ حَمْزَةَ كِيسًا كَبِيرًا مِنَ الْخُضَارِ لِأُمِّهِ.",
+      "fr": "Le père donna à Hamza un grand sac de légumes pour sa mère.",
+      "g": {
+       "أعطى": [
+        "donna",
+        "أَعْطَى",
+        "v",
+        "donner"
+       ],
+       "الأب": [
+        "le père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "حمزة": [
+        "Hamza (prénom)",
+        "حَمْزَةُ",
+        "np"
+       ],
+       "كيسا": [
+        "un sac",
+        "كِيسٌ",
+        "n",
+        "sac"
+       ],
+       "كبيرا": [
+        "grand",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ],
+       "الخضار": [
+        "les légumes",
+        "خُضَارٌ",
+        "n",
+        "légumes"
+       ],
+       "لأمه": [
+        "pour sa mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ قَالَ لِكَرِيمٍ: «لَا تَظُنَّ السُّوءَ بِأَحَدٍ قَبْلَ أَنْ تَعْرِفَ الْحَقِيقَةَ.»",
+      "fr": "Puis il dit à Karim : « Ne pense pas de mal de quelqu'un avant de connaître la vérité. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "لكريم": [
+        "à Karim",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "تظن": [
+        "penses",
+        "ظَنَّ",
+        "v",
+        "croire, penser"
+       ],
+       "السوء": [
+        "du mal",
+        "سُوءٌ",
+        "n",
+        "mal"
+       ],
+       "بأحد": [
+        "de quelqu'un",
+        "أَحَدٌ",
+        "n",
+        "quelqu'un, personne"
+       ],
+       "تعرف": [
+        "connaisses",
+        "عَرَفَ",
+        "v",
+        "connaître"
+       ],
+       "الحقيقة": [
+        "la vérité",
+        "حَقِيقَةٌ",
+        "n",
+        "vérité"
+       ]
+      }
+     },
+     {
+      "ar": "أَجَابَ كَرِيمٌ: «نَعَمْ يَا أَبِي، وَتَعَلَّمْتُ أَنَّ الْأَمَانَةَ أَغْلَى مِنَ الْمَالِ.»",
+      "fr": "Karim répondit : « Oui papa, et j'ai appris que l'honnêteté vaut plus que l'argent. »",
+      "g": {
+       "أجاب": [
+        "répondit",
+        "أَجَابَ",
+        "v",
+        "répondre"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "أبي": [
+        "mon père, papa",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "وتعلمت": [
+        "et j'ai appris",
+        "تَعَلَّمَ",
+        "v",
+        "apprendre"
+       ],
+       "الأمانة": [
+        "l'honnêteté",
+        "أَمَانَةٌ",
+        "n",
+        "honnêteté"
+       ],
+       "أغلى": [
+        "vaut plus (plus précieuse)",
+        "غَالٍ",
+        "a",
+        "précieux"
+       ],
+       "المال": [
+        "l'argent",
+        "مَالٌ",
+        "n",
+        "argent"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ سَأَلَ حَمْزَةَ: «هَلْ تَأْتِي مَعَنَا كُلَّ جُمُعَةٍ؟»",
+      "fr": "Puis il demanda à Hamza : « Viendras-tu avec nous chaque vendredi ? »",
+      "g": {
+       "سأل": [
+        "demanda",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "حمزة": [
+        "Hamza (prénom)",
+        "حَمْزَةُ",
+        "np"
+       ],
+       "تأتي": [
+        "viendras",
+        "أَتَى",
+        "v",
+        "venir"
+       ],
+       "معنا": [
+        "avec nous",
+        "مَعَ",
+        "r",
+        "avec"
+       ],
+       "جمعة": [
+        "vendredi",
+        "جُمُعَةٌ",
+        "n",
+        "vendredi"
+       ]
+      }
+     },
+     {
+      "ar": "فَرِحَ حَمْزَةُ وَقَالَ: «سَأَكُونُ سَعِيدًا بِذَلِكَ!»",
+      "fr": "Hamza se réjouit et dit : « J'en serai heureux ! »",
+      "g": {
+       "فرح": [
+        "se réjouit",
+        "فَرِحَ",
+        "v",
+        "se réjouir"
+       ],
+       "حمزة": [
+        "Hamza (prénom)",
+        "حَمْزَةُ",
+        "np"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "سأكون": [
+        "je serai",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "سعيدا": [
+        "heureux",
+        "سَعِيدٌ",
+        "a",
+        "heureux"
+       ],
+       "بذلك": [
+        "de cela",
+        "ذَلِكَ",
+        "t",
+        "cela"
+       ]
+      }
+     },
+     {
+      "ar": "فِي الْمَسَاءِ، جَلَسَ الثَّلَاثَةُ يَأْكُلُونَ الْخُبْزَ السَّاخِنَ وَالْجُبْنَ.",
+      "fr": "Le soir, les trois s'assirent pour manger du pain chaud et du fromage.",
+      "g": {
+       "المساء": [
+        "le soir",
+        "مَسَاءٌ",
+        "n",
+        "soir"
+       ],
+       "جلس": [
+        "s'assit",
+        "جَلَسَ",
+        "v",
+        "s'asseoir"
+       ],
+       "الثلاثة": [
+        "les trois",
+        "ثَلَاثَةٌ",
+        "n",
+        "trois"
+       ],
+       "يأكلون": [
+        "mangeant",
+        "أَكَلَ",
+        "v",
+        "manger"
+       ],
+       "الخبز": [
+        "du pain",
+        "خُبْزٌ",
+        "n",
+        "pain"
+       ],
+       "الساخن": [
+        "chaud",
+        "سَاخِنٌ",
+        "a",
+        "chaud"
+       ],
+       "والجبن": [
+        "et le fromage",
+        "جُبْنٌ",
+        "n",
+        "fromage"
+       ]
+      }
+     },
+     {
+      "ar": "وَنَامَتِ الْقِطَّةُ السَّوْدَاءُ تَحْتَ الطَّاوِلَةِ، وَكَأَنَّهَا لَمْ تَفْعَلْ شَيْئًا!",
+      "fr": "Et la chatte noire dormit sous la table, comme si elle n'avait rien fait !",
+      "g": {
+       "ونامت": [
+        "et dormit",
+        "نَامَ",
+        "v",
+        "dormir"
+       ],
+       "القطة": [
+        "la chatte",
+        "قِطَّةٌ",
+        "n",
+        "chatte"
+       ],
+       "السوداء": [
+        "noire",
+        "أَسْوَدُ",
+        "a",
+        "noir"
+       ],
+       "الطاولة": [
+        "la table",
+        "طَاوِلَةٌ",
+        "n",
+        "table"
+       ],
+       "وكأنها": [
+        "comme si elle",
+        "كَأَنَّ",
+        "c",
+        "comme si"
+       ],
+       "تفعل": [
+        "avait fait",
+        "فَعَلَ",
+        "v",
+        "faire"
+       ],
+       "شيئا": [
+        "rien",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ]
+      }
+     },
+     {
+      "ar": "وَمُنْذُ ذَلِكَ الْيَوْمِ، صَارَ حَمْزَةُ صَدِيقَ كَرِيمٍ.",
+      "fr": "Et depuis ce jour, Hamza devint l'ami de Karim.",
+      "g": {
+       "ومنذ": [
+        "et depuis",
+        "مُنْذُ",
+        "r",
+        "depuis"
+       ],
+       "اليوم": [
+        "le jour",
+        "يَوْمٌ",
+        "n"
+       ],
+       "صار": [
+        "devint",
+        "صَارَ",
+        "v",
+        "devenir"
+       ],
+       "حمزة": [
+        "Hamza (prénom)",
+        "حَمْزَةُ",
+        "np"
+       ],
+       "صديق": [
+        "l'ami de",
+        "صَدِيقٌ",
+        "n",
+        "ami"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ]
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}

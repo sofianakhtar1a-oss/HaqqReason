@@ -6,6 +6,12 @@ import { GRAMMAIRE_A } from "./grammaire-a";
 import { GRAMMAIRE_B } from "./grammaire-b";
 import { GRAMMAIRE_C } from "./grammaire-c";
 import { GRAMMAIRE_PLUS } from "./grammaire-plus";
+import { AR_CONJUGAISON_A } from "./arabe/conjugaison-a";
+import { AR_CONJUGAISON_B } from "./arabe/conjugaison-b";
+import { AR_CONJUGAISON_C } from "./arabe/conjugaison-c";
+import { AR_GRAMMAIRE_A } from "./arabe/grammaire-a";
+import { AR_GRAMMAIRE_B } from "./arabe/grammaire-b";
+import { AR_GRAMMAIRE_C } from "./arabe/grammaire-c";
 import type { Ajout, Lecon, Niveau, Section } from "./types";
 
 /**
@@ -45,6 +51,34 @@ export const SECTIONS: Section[] = [
   },
 ];
 
+/**
+ * Les règles de l'arabe : le verbe (الصَّرْف) et la phrase (النَّحْو), du niveau A1 au niveau C2.
+ * Explications en français, exemples entièrement vocalisés.
+ */
+export const SECTIONS_AR: Section[] = [
+  {
+    id: "ar-conjugaison",
+    nom: "Conjugaison",
+    univers: "L'Atelier des racines",
+    accroche: "En arabe, trois lettres portent un sens (ك ت ب : écrire) et le verbe les habille : une terminaison pour le passé, un préfixe pour le présent, un moule pour chaque nuance. Entre dans l'atelier et fabrique les verbes de tes propres mains.",
+    heros: "🌴",
+    grades: { A1: "Apprenti", A2: "Compagnon", B1: "Artisan", B2: "Maître artisan", C1: "Orfèvre des racines", C2: "Gardien de l'atelier" },
+    lecons: [...AR_CONJUGAISON_A, ...AR_CONJUGAISON_B, ...AR_CONJUGAISON_C],
+  },
+  {
+    id: "ar-grammaire",
+    nom: "Grammaire",
+    univers: "La Médina des mots",
+    accroche: "Dans la médina, chaque mot porte un habit qui dit son rôle : la damma du sujet, la fatha du complément, la kasra après une préposition. Parcours ses ruelles : chaque règle est une porte, chaque voyelle finale un indice.",
+    heros: "🕌",
+    grades: { A1: "Visiteur", A2: "Voyageur", B1: "Habitant", B2: "Lettré", C1: "Savant", C2: "Gardien de la médina" },
+    lecons: [...AR_GRAMMAIRE_A, ...AR_GRAMMAIRE_B, ...AR_GRAMMAIRE_C],
+  },
+];
+
+/** Les sections d'une langue. */
+export const sectionsDe = (langue: string): Section[] => (langue === "ar" ? SECTIONS_AR : SECTIONS);
+
 export const NOMS_NIVEAUX: Record<Niveau, string> = {
   A1: "Premiers pas",
   A2: "Les bases solides",
@@ -54,4 +88,4 @@ export const NOMS_NIVEAUX: Record<Niveau, string> = {
   C2: "L'excellence",
 };
 
-export const sectionDe = (id: string) => SECTIONS.find((s) => s.id === id);
+export const sectionDe = (id: string) => SECTIONS.find((s) => s.id === id) ?? SECTIONS_AR.find((s) => s.id === id);

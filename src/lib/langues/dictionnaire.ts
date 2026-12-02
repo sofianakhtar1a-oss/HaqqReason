@@ -1,11 +1,15 @@
 /* Le dictionnaire personnel : identifiants, passage vers les exercices, exports. */
 import { TOUTES_LES_ENTREES } from "./themes/index";
 import type { Element, Entree, MotPerso, OrigineMot } from "./types";
+import { formeArabe } from "./arabe/ecriture";
 
 const sansAccents = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "");
 
 /** Un mot n'entre qu'une fois dans le dictionnaire, quelle que soit sa casse ou sa ponctuation. */
 export function idMot(en: string): string {
+  // Un mot arabe : la clé est faite de ses lettres (sans harakat), et l'identifiant porte la langue (« ar: »),
+  // pour que le mot se range dans le dictionnaire de l'arabe.
+  if (/[\u0621-\u064A]/.test(en)) return `ar:perso:${formeArabe(en).replace(/\s+/g, "-").slice(0, 120) || "mot"}`;
   const cle = sansAccents(en.toLowerCase())
     .replace(/[’']/g, "'")
     .replace(/[^a-z0-9' -]+/g, " ")

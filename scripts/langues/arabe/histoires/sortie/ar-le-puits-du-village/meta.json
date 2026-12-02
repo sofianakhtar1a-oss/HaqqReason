@@ -1,0 +1,91 @@
+{
+  "id": "ar-le-puits-du-village",
+  "titre": "بِئْرُ الْقَرْيَةِ",
+  "titreFr": "Le puits du village",
+  "auteur": "HaqqReason",
+  "niveau": "A1",
+  "genre": "Aventure",
+  "resume": "Un matin, le puits du village de montagne est vide. Salim, neuf ans, et sa grand-mère cherchent d'où vient le problème. Avec leurs amis, les enfants montent vers la source : réussiront-ils à redonner de l'eau à tout le monde ?",
+  "questions": [
+    {
+      "q": "Où habite Salim ?",
+      "o": [
+        "Dans un petit village de montagne",
+        "Dans une grande ville",
+        "Au bord de la mer"
+      ],
+      "i": "Relis la première page.",
+      "e": "Salim habite dans un petit village, sur une grande montagne."
+    },
+    {
+      "q": "Avec qui Salim vit-il ?",
+      "o": [
+        "Avec sa grand-mère",
+        "Avec son oncle",
+        "Avec ses parents"
+      ],
+      "i": "Relis la première page.",
+      "e": "Salim vit avec sa grand-mère dans une vieille maison."
+    },
+    {
+      "q": "Que voit Salim dans le puits ?",
+      "o": [
+        "Il n'y a pas d'eau",
+        "Il y a un poisson",
+        "Il y a beaucoup d'eau"
+      ],
+      "i": "Relis la deuxième page.",
+      "e": "Le puits est vide : Salim ne voit pas d'eau."
+    },
+    {
+      "q": "Qui sont les amis de Salim ?",
+      "o": [
+        "Maryam, Youssef et Nour",
+        "Ali, Omar et Sara",
+        "Layla, Karim et Amine"
+      ],
+      "i": "Relis la troisième page.",
+      "e": "Les amis de Salim sont Maryam, Youssef et Nour."
+    },
+    {
+      "q": "D'où vient l'eau du puits ?",
+      "o": [
+        "D'une source dans la montagne",
+        "D'une rivière",
+        "De la pluie"
+      ],
+      "i": "Relis la quatrième page.",
+      "e": "L'eau vient d'une petite source au-dessus du village, par un canal."
+    },
+    {
+      "q": "Quelle est la cause du problème ?",
+      "o": [
+        "Une grosse pierre dans le canal",
+        "Un animal dans le puits",
+        "Un seau cassé"
+      ],
+      "i": "Relis la cinquième page.",
+      "e": "Une grosse pierre bloque le canal et empêche l'eau de descendre."
+    },
+    {
+      "q": "Comment déplace-t-on la pierre ?",
+      "o": [
+        "Tout le monde pousse ensemble",
+        "Salim la pousse tout seul",
+        "On utilise un camion"
+      ],
+      "i": "Relis la sixième page.",
+      "e": "Les gens du village viennent et poussent la pierre tous ensemble."
+    },
+    {
+      "q": "Que décident les villageois à la fin ?",
+      "o": [
+        "Nettoyer le canal ensemble chaque mois",
+        "Fermer le puits",
+        "Quitter le village"
+      ],
+      "i": "Relis la dernière page.",
+      "e": "La grand-mère propose de nettoyer le canal tous ensemble chaque mois, et tout le monde est d'accord."
+    }
+  ]
+}

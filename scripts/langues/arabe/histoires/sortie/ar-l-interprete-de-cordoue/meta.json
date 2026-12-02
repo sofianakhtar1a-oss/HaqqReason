@@ -1,0 +1,19 @@
+{
+  "id": "ar-l-interprete-de-cordoue",
+  "titre": "تُرْجُمَانُ قُرْطُبَةَ",
+  "titreFr": "L'interprète de Cordoue",
+  "auteur": "HaqqReason",
+  "niveau": "C1",
+  "genre": "Histoire",
+  "resume": "Cordoue, au Xᵉ siècle. Yaḥyā, jeune traducteur de la bibliothèque du calife, doit rendre en arabe un traité grec de médecine, mais un seul mot refuse de se laisser traduire. Entre un rival pressé, une nuit d'angoisse sur le pont et la rencontre d'un vieux savant, il va découvrir que la patience est aussi un métier.",
+  "questions": [
+    { "q": "أَيْنَ كَانَ يَحْيَى يَعْمَلُ مُتَرْجِمًا؟", "o": ["فِي مَكْتَبَةِ الْخَلِيفَةِ بِقُرْطُبَةَ", "فِي سُوقِ الْعَطَّارِينَ", "فِي مَدْرَسَةٍ قُرْبَ الْبَحْرِ"], "i": "Relis la première page.", "e": "Yaḥyā travaillait comme traducteur à la bibliothèque du calife, à Cordoue." },
+    { "q": "مَاذَا طَلَبَ الْأَمِينُ مِنَ الشَّابَّيْنِ؟", "o": ["أَنْ يُتَرْجِمَا كِتَابًا يُونَانِيًّا فِي الْأَدْوِيَةِ", "أَنْ يَنْسَخَا كِتَابًا عَرَبِيًّا فِي النَّحْوِ", "أَنْ يُرَتِّبَا رُفُوفَ الْمَكْتَبَةِ"], "i": "Relis le deuxième chapitre.", "e": "Le bibliothécaire leur confie un livre grec sur les remèdes et les herbes, à traduire avant la fin de l'hiver." },
+    { "q": "كَيْفَ تَصَرَّفَ خَلَفٌ حِينَ لَمْ يَجِدْ لِلْكَلِمَةِ مُقَابِلًا؟", "o": ["اخْتَارَ أَقْرَبَ كَلِمَةٍ وَمَضَى", "تَوَقَّفَ عَنِ الْعَمَلِ أُسْبُوعًا", "سَأَلَ الْعَشَّابِينَ فِي الْجِبَالِ"], "i": "Relis le chapitre 4, la conversation dans la chambre.", "e": "Khalaf choisit le mot le plus proche et poursuit : « Les lecteurs ne lisent pas le dictionnaire »." },
+    { "q": "لِمَاذَا تَوَقَّفَ قَلَمُ يَحْيَى عِنْدَ الْفَصْلِ السَّابِعِ؟", "o": ["لِأَنَّهُ وَجَدَ كَلِمَةً يُونَانِيَّةً لَا مُقَابِلَ لَهَا", "لِأَنَّهُ تَعِبَ مِنَ السَّهَرِ", "لِأَنَّ الْخَلِيفَةَ سَافَرَ"], "i": "Relis le chapitre 3.", "e": "Au septième chapitre, il tombe sur le mot grec « ikhyūn », absent de tous les dictionnaires." },
+    { "q": "مَنِ الَّذِي الْتَقَى بِهِ يَحْيَى عَلَى الْقَنْطَرَةِ؟", "o": ["شَيْخٌ كَانَ مُتَرْجِمًا", "طَبِيبُ الْخَلِيفَةِ", "عَشَّابَةٌ مِنَ الْجَبَلِ"], "i": "Relis le chapitre 5.", "e": "Sur le pont, Yaḥyā rencontre le cheikh Bashīr, un très vieux traducteur." },
+    { "q": "مَاذَا عَلَّمَ الشَّيْخُ بَشِيرٌ يَحْيَى؟", "o": ["أَنْ يَبْحَثَ عَنِ الشَّيْءِ نَفْسِهِ لَا عَنِ اسْمِهِ فَقَطْ", "أَنْ يَكْتُبَ بِسُرْعَةٍ", "أَنْ يَنْسَى الْكَلِمَاتِ الصَّعْبَةَ"], "i": "Relis les chapitres 6 et 7.", "e": "Le vieux savant lui apprend que le traducteur transporte des choses, non de simples noms : il faut chercher la plante elle-même." },
+    { "q": "كَيْفَ يُسَمِّي أَهْلُ الْجَبَلِ تِلْكَ النَّبْتَةَ؟", "o": ["عُشْبَةَ الْأَفْعَى", "لِسَانَ الثَّوْرِ", "الشِّيحَ"], "i": "Relis le chapitre 9.", "e": "Les gens de la montagne l'appellent « herbe à vipère » ; ceux de la plaine, « langue de bœuf »." },
+    { "q": "مَاذَا فَعَلَ يَحْيَى بِالْكَلِمَةِ الْيُونَانِيَّةِ فِي تَرْجَمَتِهِ؟", "o": ["تَرَكَهَا بِحُرُوفٍ عَرَبِيَّةٍ وَوَصَفَ النَّبْتَةَ فِي الْهَامِشِ", "اسْتَبْدَلَهَا بِكَلِمَةِ الشِّيحِ", "حَذَفَهَا مِنَ الْكِتَابِ"], "i": "Relis la fin du chapitre 9.", "e": "Il garde le mot grec en lettres arabes et note en marge la description de la plante et ses différents noms." }
+  ]
+}

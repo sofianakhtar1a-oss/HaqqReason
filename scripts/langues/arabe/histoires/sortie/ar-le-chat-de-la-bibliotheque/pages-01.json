@@ -1,0 +1,925 @@
+{
+  "debut": 1,
+  "lexique": {
+    "مدينة": [
+      "la ville",
+      "مَدِينَةٌ",
+      "n",
+      "ville"
+    ],
+    "تونس": [
+      "Tunis",
+      "تُونُسُ",
+      "np"
+    ],
+    "مكتبة": [
+      "une bibliothèque",
+      "مَكْتَبَةٌ",
+      "n",
+      "bibliothèque"
+    ],
+    "صغيرة": [
+      "petite",
+      "صَغِيرٌ",
+      "a",
+      "petit"
+    ],
+    "بابها": [
+      "sa porte",
+      "بَابٌ",
+      "n",
+      "porte"
+    ],
+    "أزرق": [
+      "bleue",
+      "أَزْرَقُ",
+      "a",
+      "bleu"
+    ],
+    "وقديم": [
+      "et ancienne",
+      "قَدِيمٌ",
+      "a",
+      "ancien"
+    ],
+    "داخل": [
+      "à l'intérieur de",
+      "دَاخِلَ",
+      "r",
+      "intérieur"
+    ],
+    "المكتبة": [
+      "la bibliothèque",
+      "مَكْتَبَةٌ",
+      "n",
+      "bibliothèque"
+    ],
+    "رفوف": [
+      "des rayons",
+      "رَفٌّ",
+      "n",
+      "rayon"
+    ],
+    "كثيرة": [
+      "nombreux",
+      "كَثِيرٌ",
+      "a",
+      "nombreux"
+    ],
+    "الرفوف": [
+      "les rayons",
+      "رَفٌّ",
+      "n",
+      "rayon"
+    ],
+    "كتب": [
+      "des livres",
+      "كِتَابٌ",
+      "n",
+      "livre"
+    ],
+    "كبيرة": [
+      "grands",
+      "كَبِيرٌ",
+      "a",
+      "grand"
+    ],
+    "وكتب": [
+      "et des livres",
+      "كِتَابٌ",
+      "n",
+      "livre"
+    ],
+    "صاحب": [
+      "le propriétaire de",
+      "صَاحِبٌ",
+      "n",
+      "propriétaire"
+    ],
+    "رجل": [
+      "un homme",
+      "رَجُلٌ",
+      "n",
+      "homme"
+    ],
+    "طيب": [
+      "gentil",
+      "طَيِّبٌ",
+      "a",
+      "gentil"
+    ],
+    "اسمه": [
+      "son nom",
+      "اِسْمٌ",
+      "n",
+      "nom"
+    ],
+    "السيد": [
+      "monsieur",
+      "سَيِّدٌ",
+      "n",
+      "monsieur"
+    ],
+    "حسن": [
+      "Hassan",
+      "حَسَنٌ",
+      "np"
+    ],
+    "وفي": [
+      "et dans",
+      "فِي",
+      "r",
+      "dans"
+    ],
+    "قط": [
+      "chat",
+      "قِطٌّ",
+      "n",
+      "chat"
+    ],
+    "أبيض": [
+      "blanc",
+      "أَبْيَضُ",
+      "a",
+      "blanc"
+    ],
+    "اسم": [
+      "le nom de",
+      "اِسْمٌ",
+      "n",
+      "nom"
+    ],
+    "القط": [
+      "le chat",
+      "قِطٌّ",
+      "n",
+      "chat"
+    ],
+    "ميمو": [
+      "Mimo",
+      "مِيمُو",
+      "np"
+    ],
+    "ينام": [
+      "dort",
+      "نَامَ",
+      "v",
+      "dormir"
+    ],
+    "الصباح": [
+      "le matin",
+      "صَبَاحٌ",
+      "n",
+      "matin"
+    ],
+    "كتاب": [
+      "un livre",
+      "كِتَابٌ",
+      "n",
+      "livre"
+    ],
+    "كبير": [
+      "grand",
+      "كَبِيرٌ",
+      "a",
+      "grand"
+    ],
+    "الناس": [
+      "les gens",
+      "نَاسٌ",
+      "n",
+      "gens"
+    ],
+    "يحبون": [
+      "aiment",
+      "أَحَبَّ",
+      "v",
+      "aimer"
+    ],
+    "يدخلون": [
+      "entrent dans",
+      "دَخَلَ",
+      "v",
+      "entrer"
+    ],
+    "ويقولون": [
+      "et disent",
+      "قَالَ",
+      "v",
+      "dire"
+    ],
+    "مرحبا": [
+      "bonjour",
+      "مَرْحَبًا",
+      "x"
+    ],
+    "ياسمينة": [
+      "Yasmina",
+      "يَاسْمِينَةُ",
+      "np"
+    ],
+    "بنت": [
+      "une fille",
+      "بِنْتٌ",
+      "n",
+      "fille"
+    ],
+    "عمرها": [
+      "son âge",
+      "عُمْرٌ",
+      "n",
+      "âge"
+    ],
+    "ثماني": [
+      "huit",
+      "ثَمَانِيَةٌ",
+      "n",
+      "huit"
+    ],
+    "سنوات": [
+      "ans",
+      "سَنَةٌ",
+      "n",
+      "année"
+    ],
+    "حفيدة": [
+      "la petite-fille de",
+      "حَفِيدَةٌ",
+      "n",
+      "petite-fille"
+    ],
+    "المدرسة": [
+      "l'école",
+      "مَدْرَسَةٌ",
+      "n",
+      "école"
+    ],
+    "تذهب": [
+      "va",
+      "ذَهَبَ",
+      "v",
+      "aller"
+    ],
+    "لكنها": [
+      "mais elle",
+      "لَكِنَّ",
+      "x",
+      "mais"
+    ],
+    "تحب": [
+      "aime",
+      "أَحَبَّ",
+      "v",
+      "aimer"
+    ],
+    "القراءة": [
+      "lire",
+      "قِرَاءَةٌ",
+      "n",
+      "lecture"
+    ],
+    "تقول": [
+      "dit",
+      "قَالَ",
+      "v",
+      "dire"
+    ],
+    "الكتب": [
+      "les livres",
+      "كِتَابٌ",
+      "n",
+      "livre"
+    ],
+    "مملة": [
+      "ennuyeux",
+      "مُمِلٌّ",
+      "a",
+      "ennuyeux"
+    ],
+    "جدي": [
+      "grand-père",
+      "جَدٌّ",
+      "n",
+      "grand-père"
+    ],
+    "يبتسم": [
+      "sourit",
+      "اِبْتَسَمَ",
+      "v",
+      "sourire"
+    ],
+    "الجد": [
+      "le grand-père",
+      "جَدٌّ",
+      "n",
+      "grand-père"
+    ],
+    "ويقول": [
+      "et dit",
+      "قَالَ",
+      "v",
+      "dire"
+    ],
+    "بأس": [
+      "de mal",
+      "بَأْسٌ",
+      "n",
+      "mal"
+    ],
+    "تجلس": [
+      "s'assoit",
+      "جَلَسَ",
+      "v",
+      "s'asseoir"
+    ],
+    "كرسي": [
+      "une chaise",
+      "كُرْسِيٌّ",
+      "n",
+      "chaise"
+    ],
+    "الرسم": [
+      "le dessin",
+      "رَسْمٌ",
+      "n",
+      "dessin"
+    ],
+    "واللعب": [
+      "et le jeu",
+      "لَعِبٌ",
+      "n",
+      "jeu"
+    ],
+    "ترسم": [
+      "dessine",
+      "رَسَمَ",
+      "v",
+      "dessiner"
+    ],
+    "شمسا": [
+      "un soleil",
+      "شَمْسٌ",
+      "n",
+      "soleil"
+    ],
+    "وبيتا": [
+      "et une maison",
+      "بَيْتٌ",
+      "n",
+      "maison"
+    ],
+    "وشجرة": [
+      "et un arbre",
+      "شَجَرَةٌ",
+      "n",
+      "arbre"
+    ],
+    "صعبة": [
+      "difficile",
+      "صَعْبٌ",
+      "a",
+      "difficile"
+    ],
+    "وطويلة": [
+      "et longue",
+      "طَوِيلٌ",
+      "a",
+      "long"
+    ],
+    "ينظر": [
+      "regarde",
+      "نَظَرَ",
+      "v",
+      "regarder"
+    ],
+    "بعيد": [
+      "loin",
+      "بَعِيدٌ",
+      "a",
+      "loin"
+    ],
+    "يوم": [
+      "un jour",
+      "يَوْمٌ",
+      "n",
+      "jour"
+    ],
+    "الأيام": [
+      "les jours",
+      "يَوْمٌ",
+      "n",
+      "jour"
+    ],
+    "يقوم": [
+      "se lève",
+      "قَامَ",
+      "v",
+      "se lever"
+    ],
+    "يمشي": [
+      "marche",
+      "مَشَى",
+      "v",
+      "marcher"
+    ],
+    "ببطء": [
+      "lentement",
+      "بُطْءٌ",
+      "n",
+      "lenteur"
+    ],
+    "ذيله": [
+      "sa queue",
+      "ذَيْلٌ",
+      "n",
+      "queue"
+    ],
+    "طويل": [
+      "longue",
+      "طَوِيلٌ",
+      "a",
+      "long"
+    ],
+    "وناعم": [
+      "et douce",
+      "نَاعِمٌ",
+      "a",
+      "doux"
+    ],
+    "تنظر": [
+      "regarde",
+      "نَظَرَ",
+      "v",
+      "regarder"
+    ],
+    "يقف": [
+      "s'arrête",
+      "وَقَفَ",
+      "v",
+      "s'arrêter"
+    ],
+    "تمشي": [
+      "marche",
+      "مَشَى",
+      "v",
+      "marcher"
+    ],
+    "خلفه": [
+      "derrière lui",
+      "خَلْفَ",
+      "r",
+      "derrière"
+    ],
+    "المكان": [
+      "l'endroit",
+      "مَكَانٌ",
+      "n",
+      "endroit"
+    ],
+    "هادئ": [
+      "calme",
+      "هَادِئٌ",
+      "a",
+      "calme"
+    ],
+    "والضوء": [
+      "et la lumière",
+      "ضَوْءٌ",
+      "n",
+      "lumière"
+    ],
+    "ضعيف": [
+      "faible",
+      "ضَعِيفٌ",
+      "a",
+      "faible"
+    ],
+    "ترى": [
+      "voit",
+      "رَأَى",
+      "v",
+      "voir"
+    ],
+    "كتبا": [
+      "des livres",
+      "كِتَابٌ",
+      "n",
+      "livre"
+    ],
+    "حمراء": [
+      "rouges",
+      "أَحْمَرُ",
+      "a",
+      "rouge"
+    ],
+    "وكتبا": [
+      "et des livres",
+      "كِتَابٌ",
+      "n",
+      "livre"
+    ],
+    "زرقاء": [
+      "bleus",
+      "أَزْرَقُ",
+      "a",
+      "bleu"
+    ],
+    "رف": [
+      "un rayon",
+      "رَفٌّ",
+      "n",
+      "rayon"
+    ],
+    "عال": [
+      "élevé",
+      "عَالٍ",
+      "a",
+      "élevé"
+    ],
+    "الرف": [
+      "le rayon",
+      "رَفٌّ",
+      "n",
+      "rayon"
+    ],
+    "يقفز": [
+      "saute",
+      "قَفَزَ",
+      "v",
+      "sauter"
+    ],
+    "صغير": [
+      "petit",
+      "صَغِيرٌ",
+      "a",
+      "petit"
+    ],
+    "يجلس": [
+      "s'assoit",
+      "جَلَسَ",
+      "v",
+      "s'asseoir"
+    ],
+    "بجانب": [
+      "à côté de",
+      "جَانِبٌ",
+      "n",
+      "côté"
+    ],
+    "أحمر": [
+      "rouge",
+      "أَحْمَرُ",
+      "a",
+      "rouge"
+    ],
+    "تريد": [
+      "tu veux",
+      "أَرَادَ",
+      "v",
+      "vouloir"
+    ],
+    "الكتاب": [
+      "le livre",
+      "كِتَابٌ",
+      "n",
+      "livre"
+    ],
+    "تأخذ": [
+      "prend",
+      "أَخَذَ",
+      "v",
+      "prendre"
+    ],
+    "بيدها": [
+      "dans sa main",
+      "يَدٌ",
+      "n",
+      "main"
+    ],
+    "وتفتحه": [
+      "et l'ouvre",
+      "فَتَحَ",
+      "v",
+      "ouvrir"
+    ],
+    "صور": [
+      "des images",
+      "صُورَةٌ",
+      "n",
+      "image"
+    ],
+    "جميلة": [
+      "belles",
+      "جَمِيلٌ",
+      "a",
+      "beau"
+    ],
+    "الألوان": [
+      "les couleurs",
+      "لَوْنٌ",
+      "n",
+      "couleur"
+    ],
+    "قطة": [
+      "une chatte",
+      "قِطَّةٌ",
+      "n",
+      "chatte"
+    ],
+    "وكلبا": [
+      "et un chien",
+      "كَلْبٌ",
+      "n",
+      "chien"
+    ],
+    "وعصفورا": [
+      "et un oiseau",
+      "عُصْفُورٌ",
+      "n",
+      "oiseau"
+    ],
+    "تضحك": [
+      "rit",
+      "ضَحِكَ",
+      "v",
+      "rire"
+    ],
+    "وتقول": [
+      "et dit",
+      "قَالَ",
+      "v",
+      "dire"
+    ],
+    "الصور": [
+      "les images",
+      "صُورَةٌ",
+      "n",
+      "image"
+    ],
+    "مضحكة": [
+      "drôles",
+      "مُضْحِكٌ",
+      "a",
+      "drôle"
+    ],
+    "تقرأ": [
+      "lit",
+      "قَرَأَ",
+      "v",
+      "lire"
+    ],
+    "كلمة": [
+      "un mot",
+      "كَلِمَةٌ",
+      "n",
+      "mot"
+    ],
+    "واحدة": [
+      "seul",
+      "وَاحِدٌ",
+      "a",
+      "un seul"
+    ],
+    "سعيد": [
+      "content",
+      "سَعِيدٌ",
+      "a",
+      "heureux"
+    ],
+    "مياو": [
+      "miaou",
+      "مِيَاو",
+      "x"
+    ],
+    "تبتسم": [
+      "sourit",
+      "اِبْتَسَمَ",
+      "v",
+      "sourire"
+    ],
+    "وتنظر": [
+      "et regarde",
+      "نَظَرَ",
+      "v",
+      "regarder"
+    ]
+  },
+  "pages": [
+    {
+      "titre": "الْفَصْلُ الْأَوَّلُ: الْمَكْتَبَةُ الصَّغِيرَةُ",
+      "titreFr": "Chapitre 1 : La petite bibliothèque",
+      "p": [
+        [
+          {
+            "ar": "فِي مَدِينَةِ تُونُسَ مَكْتَبَةٌ صَغِيرَةٌ.",
+            "fr": "Dans la ville de Tunis, il y a une petite bibliothèque."
+          },
+          {
+            "ar": "بَابُهَا أَزْرَقُ وَقَدِيمٌ.",
+            "fr": "Sa porte est bleue et ancienne."
+          },
+          {
+            "ar": "دَاخِلَ الْمَكْتَبَةِ رُفُوفٌ كَثِيرَةٌ.",
+            "fr": "À l'intérieur de la bibliothèque, il y a beaucoup de rayons."
+          },
+          {
+            "ar": "عَلَى الرُّفُوفِ كُتُبٌ كَبِيرَةٌ وَكُتُبٌ صَغِيرَةٌ.",
+            "fr": "Sur les rayons, il y a de grands livres et de petits livres.",
+            "g": {
+              "صغيرة": [
+                "petits",
+                "صَغِيرٌ",
+                "a",
+                "petit"
+              ]
+            }
+          },
+          {
+            "ar": "صَاحِبُ الْمَكْتَبَةِ رَجُلٌ طَيِّبٌ.",
+            "fr": "Le propriétaire de la bibliothèque est un homme gentil."
+          },
+          {
+            "ar": "اِسْمُهُ السَّيِّدُ حَسَنٌ.",
+            "fr": "Il s'appelle monsieur Hassan."
+          },
+          {
+            "ar": "وَفِي الْمَكْتَبَةِ قِطٌّ أَبْيَضُ.",
+            "fr": "Et dans la bibliothèque, il y a un chat blanc."
+          },
+          {
+            "ar": "اِسْمُ الْقِطِّ مِيمُو.",
+            "fr": "Le chat s'appelle Mimo."
+          },
+          {
+            "ar": "يَنَامُ فِي الصَّبَاحِ عَلَى كِتَابٍ كَبِيرٍ.",
+            "fr": "Le matin, il dort sur un grand livre."
+          },
+          {
+            "ar": "النَّاسُ يُحِبُّونَ مِيمُو.",
+            "fr": "Les gens aiment Mimo."
+          },
+          {
+            "ar": "يَدْخُلُونَ الْمَكْتَبَةَ وَيَقُولُونَ: «مَرْحَبًا يَا مِيمُو!»",
+            "fr": "Ils entrent dans la bibliothèque et disent : « Bonjour, Mimo ! »"
+          }
+        ]
+      ]
+    },
+    {
+      "titre": "الْفَصْلُ الثَّانِي: يَاسْمِينَةُ",
+      "titreFr": "Chapitre 2 : Yasmina",
+      "p": [
+        [
+          {
+            "ar": "يَاسْمِينَةُ بِنْتٌ عُمْرُهَا ثَمَانِي سَنَوَاتٍ.",
+            "fr": "Yasmina est une fille de huit ans."
+          },
+          {
+            "ar": "هِيَ حَفِيدَةُ السَّيِّدِ حَسَنٍ.",
+            "fr": "Elle est la petite-fille de monsieur Hassan."
+          },
+          {
+            "ar": "بَعْدَ الْمَدْرَسَةِ تَذْهَبُ إِلَى الْمَكْتَبَةِ.",
+            "fr": "Après l'école, elle va à la bibliothèque."
+          },
+          {
+            "ar": "لَكِنَّهَا لَا تُحِبُّ الْقِرَاءَةَ.",
+            "fr": "Mais elle n'aime pas lire."
+          },
+          {
+            "ar": "تَقُولُ يَاسْمِينَةُ: «الْكُتُبُ مُمِلَّةٌ يَا جَدِّي!»",
+            "fr": "Yasmina dit : « Les livres sont ennuyeux, grand-père ! »"
+          },
+          {
+            "ar": "يَبْتَسِمُ الْجَدُّ وَيَقُولُ: «لَا بَأْسَ.»",
+            "fr": "Le grand-père sourit et dit : « Ce n'est pas grave. »"
+          },
+          {
+            "ar": "تَجْلِسُ يَاسْمِينَةُ عَلَى كُرْسِيٍّ.",
+            "fr": "Yasmina s'assoit sur une chaise."
+          },
+          {
+            "ar": "هِيَ تُحِبُّ الرَّسْمَ وَاللَّعِبَ.",
+            "fr": "Elle aime le dessin et le jeu."
+          },
+          {
+            "ar": "تَرْسُمُ شَمْسًا وَبَيْتًا وَشَجَرَةً.",
+            "fr": "Elle dessine un soleil, une maison et un arbre."
+          },
+          {
+            "ar": "تَقُولُ: «الْقِرَاءَةُ صَعْبَةٌ وَطَوِيلَةٌ.»",
+            "fr": "Elle dit : « Lire est difficile et long. »"
+          },
+          {
+            "ar": "الْقِطُّ يَنْظُرُ إِلَيْهَا مِنْ بَعِيدٍ.",
+            "fr": "Le chat la regarde de loin."
+          }
+        ]
+      ]
+    },
+    {
+      "titre": "الْفَصْلُ الثَّالِثُ: الْقِطُّ يَمْشِي",
+      "titreFr": "Chapitre 3 : Le chat se met en marche",
+      "p": [
+        [
+          {
+            "ar": "فِي يَوْمٍ مِنَ الْأَيَّامِ يَقُومُ مِيمُو.",
+            "fr": "Un beau jour, Mimo se lève."
+          },
+          {
+            "ar": "يَمْشِي بِبُطْءٍ بَيْنَ الرُّفُوفِ.",
+            "fr": "Il marche lentement entre les rayons."
+          },
+          {
+            "ar": "ذَيْلُهُ طَوِيلٌ وَنَاعِمٌ.",
+            "fr": "Sa queue est longue et douce."
+          },
+          {
+            "ar": "تَنْظُرُ إِلَيْهِ يَاسْمِينَةُ.",
+            "fr": "Yasmina le regarde."
+          },
+          {
+            "ar": "تَقُولُ: «إِلَى أَيْنَ تَذْهَبُ يَا مِيمُو؟»",
+            "fr": "Elle dit : « Où vas-tu, Mimo ? »"
+          },
+          {
+            "ar": "الْقِطُّ لَا يَقِفُ.",
+            "fr": "Le chat ne s'arrête pas."
+          },
+          {
+            "ar": "تَمْشِي يَاسْمِينَةُ خَلْفَهُ.",
+            "fr": "Yasmina marche derrière lui."
+          },
+          {
+            "ar": "الْمَكَانُ هَادِئٌ وَالضَّوْءُ ضَعِيفٌ.",
+            "fr": "L'endroit est calme et la lumière est faible."
+          },
+          {
+            "ar": "تَرَى كُتُبًا حَمْرَاءَ وَكُتُبًا زَرْقَاءَ.",
+            "fr": "Elle voit des livres rouges et des livres bleus."
+          },
+          {
+            "ar": "يَقِفُ مِيمُو أَمَامَ رَفٍّ عَالٍ.",
+            "fr": "Mimo s'arrête devant un rayon élevé."
+          },
+          {
+            "ar": "يَنْظُرُ إِلَى يَاسْمِينَةَ ثُمَّ يَنْظُرُ إِلَى الرَّفِّ.",
+            "fr": "Il regarde Yasmina, puis il regarde le rayon."
+          }
+        ]
+      ]
+    },
+    {
+      "titre": "الْفَصْلُ الرَّابِعُ: الْكِتَابُ الْأَحْمَرُ",
+      "titreFr": "Chapitre 4 : Le livre rouge",
+      "p": [
+        [
+          {
+            "ar": "يَقْفِزُ مِيمُو عَلَى رَفٍّ صَغِيرٍ.",
+            "fr": "Mimo saute sur un petit rayon."
+          },
+          {
+            "ar": "يَجْلِسُ بِجَانِبِ كِتَابٍ أَحْمَرَ.",
+            "fr": "Il s'assoit à côté d'un livre rouge."
+          },
+          {
+            "ar": "تَقُولُ يَاسْمِينَةُ: «هَلْ تُرِيدُ هَذَا الْكِتَابَ؟»",
+            "fr": "Yasmina dit : « Tu veux ce livre ? »"
+          },
+          {
+            "ar": "تَأْخُذُ الْكِتَابَ بِيَدِهَا وَتَفْتَحُهُ.",
+            "fr": "Elle prend le livre dans sa main et l'ouvre."
+          },
+          {
+            "ar": "فِي الْكِتَابِ صُوَرٌ جَمِيلَةٌ.",
+            "fr": "Dans le livre, il y a de belles images."
+          },
+          {
+            "ar": "الْأَلْوَانُ جَمِيلَةٌ جِدًّا.",
+            "fr": "Les couleurs sont très belles."
+          },
+          {
+            "ar": "تَرَى قِطَّةً وَكَلْبًا وَعُصْفُورًا.",
+            "fr": "Elle voit une chatte, un chien et un oiseau."
+          },
+          {
+            "ar": "تَضْحَكُ يَاسْمِينَةُ وَتَقُولُ: «الصُّوَرُ مُضْحِكَةٌ!»",
+            "fr": "Yasmina rit et dit : « Les images sont drôles ! »"
+          },
+          {
+            "ar": "تَقْرَأُ كَلِمَةً وَاحِدَةً: «قِطٌّ».",
+            "fr": "Elle lit un seul mot : « chat »."
+          },
+          {
+            "ar": "الْقِطُّ سَعِيدٌ وَيَقُولُ: «مِيَاو!»",
+            "fr": "Le chat est content et dit : « Miaou ! »"
+          },
+          {
+            "ar": "تَبْتَسِمُ يَاسْمِينَةُ وَتَنْظُرُ إِلَى الْكِتَابِ.",
+            "fr": "Yasmina sourit et regarde le livre."
+          }
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1547 @@
+{
+ "debut": 1,
+ "lexique": {},
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الْأَوَّلُ: رِسَالَةٌ مِنْ فَاسَ",
+   "titreFr": "Chapitre 1 : Une lettre de Fès",
+   "p": [
+    [
+     {
+      "ar": "تَسْكُنُ نَادِيَةُ مَعَ أُمِّهَا وَأَبِيهَا فِي مَدِينَةِ لِيُونَ فِي فَرَنْسَا.",
+      "fr": "Nadia habite avec sa mère et son père dans la ville de Lyon, en France.",
+      "g": {
+       "تسكن": [
+        "habite",
+        "سَكَنَ",
+        "v",
+        "habiter"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "أمها": [
+        "sa mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "وأبيها": [
+        "et son père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "مدينة": [
+        "la ville de",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ],
+       "ليون": [
+        "Lyon",
+        "لِيُونُ",
+        "np"
+       ],
+       "فرنسا": [
+        "la France",
+        "فَرَنْسَا",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "عُمْرُهَا إِحْدَى عَشْرَةَ سَنَةً، وَهِيَ تُحِبُّ الْقِرَاءَةَ وَالرَّسْمَ.",
+      "fr": "Elle a onze ans, et elle aime lire et dessiner.",
+      "g": {
+       "عمرها": [
+        "son âge (elle a)",
+        "عُمْرٌ",
+        "n",
+        "âge"
+       ],
+       "إحدى": [
+        "onze (une… dix)",
+        "إِحْدَى",
+        "n",
+        "une"
+       ],
+       "عشرة": [
+        "onze (dix)",
+        "عَشْرَةٌ",
+        "n",
+        "dix"
+       ],
+       "سنة": [
+        "ans",
+        "سَنَةٌ",
+        "n",
+        "an, année"
+       ],
+       "وهي": [
+        "et elle",
+        "هِيَ",
+        "p",
+        "elle"
+       ],
+       "تحب": [
+        "aime",
+        "أَحَبَّ",
+        "v",
+        "aimer"
+       ],
+       "القراءة": [
+        "lire (la lecture)",
+        "قِرَاءَةٌ",
+        "n",
+        "lecture"
+       ],
+       "والرسم": [
+        "et dessiner (le dessin)",
+        "رَسْمٌ",
+        "n",
+        "dessin"
+       ]
+      }
+     },
+     {
+      "ar": "فِي صَبَاحِ يَوْمٍ مِنْ أَيَّامِ الرَّبِيعِ، دَقَّ الْجَرَسُ.",
+      "fr": "Un matin de printemps, la sonnette retentit.",
+      "g": {
+       "صباح": [
+        "un matin de",
+        "صَبَاحٌ",
+        "n",
+        "matin"
+       ],
+       "يوم": [
+        "le jour de",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "أيام": [
+        "jours de",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "الربيع": [
+        "le printemps",
+        "رَبِيعٌ",
+        "n",
+        "printemps"
+       ],
+       "دق": [
+        "retentit",
+        "دَقَّ",
+        "v",
+        "frapper, sonner"
+       ],
+       "الجرس": [
+        "la sonnette",
+        "جَرَسٌ",
+        "n",
+        "sonnette, cloche"
+       ]
+      }
+     },
+     {
+      "ar": "فَتَحَتْ نَادِيَةُ الْبَابَ فَرَأَتْ سَاعِيَ الْبَرِيدِ وَاقِفًا أَمَامَهَا.",
+      "fr": "Nadia ouvrit la porte et vit le facteur debout devant elle.",
+      "g": {
+       "فتحت": [
+        "ouvrit",
+        "فَتَحَ",
+        "v",
+        "ouvrir"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "الباب": [
+        "la porte",
+        "بَابٌ",
+        "n",
+        "porte"
+       ],
+       "فرأت": [
+        "et vit",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "ساعي": [
+        "le facteur (messager de)",
+        "سَاعٍ",
+        "n",
+        "messager"
+       ],
+       "البريد": [
+        "du courrier",
+        "بَرِيدٌ",
+        "n",
+        "courrier, poste"
+       ],
+       "واقفا": [
+        "debout",
+        "وَاقِفٌ",
+        "a",
+        "debout"
+       ],
+       "أمامها": [
+        "devant elle",
+        "أَمَامَ",
+        "r",
+        "devant"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ لَهَا: «عِنْدِي رِسَالَةٌ لَكِ يَا آنِسَةُ.»",
+      "fr": "Il lui dit : « J'ai une lettre pour toi, mademoiselle. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "رسالة": [
+        "une lettre",
+        "رِسَالَةٌ",
+        "n",
+        "lettre"
+       ],
+       "آنسة": [
+        "mademoiselle",
+        "آنِسَةٌ",
+        "n",
+        "mademoiselle"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَتِ الرِّسَالَةُ فِي ظَرْفٍ أَبْيَضَ وَعَلَيْهِ طَابَعٌ مَغْرِبِيٌّ مُلَوَّنٌ.",
+      "fr": "La lettre était dans une enveloppe blanche avec un timbre marocain coloré.",
+      "g": {
+       "الرسالة": [
+        "la lettre",
+        "رِسَالَةٌ",
+        "n",
+        "lettre"
+       ],
+       "ظرف": [
+        "une enveloppe",
+        "ظَرْفٌ",
+        "n",
+        "enveloppe"
+       ],
+       "أبيض": [
+        "blancs",
+        "أَبْيَضُ",
+        "a",
+        "blanc"
+       ],
+       "وعليه": [
+        "et dessus",
+        "عَلَى",
+        "r",
+        "sur"
+       ],
+       "طابع": [
+        "un timbre",
+        "طَابَعٌ",
+        "n",
+        "timbre"
+       ],
+       "مغربي": [
+        "marocain",
+        "مَغْرِبِيٌّ",
+        "a",
+        "marocain"
+       ],
+       "ملون": [
+        "coloré",
+        "مُلَوَّنٌ",
+        "a",
+        "coloré"
+       ]
+      }
+     },
+     {
+      "ar": "قَرَأَتْ عَلَى الظَّرْفِ اسْمَ جَدِّهَا إِدْرِيسَ.",
+      "fr": "Elle lut sur l'enveloppe le nom de son grand-père Idriss.",
+      "g": {
+       "قرأت": [
+        "lut",
+        "قَرَأَ",
+        "v",
+        "lire"
+       ],
+       "الظرف": [
+        "l'enveloppe",
+        "ظَرْفٌ",
+        "n",
+        "enveloppe"
+       ],
+       "اسم": [
+        "le nom de",
+        "اِسْمٌ",
+        "n",
+        "nom"
+       ],
+       "جدها": [
+        "son grand-père",
+        "جَدٌّ",
+        "n",
+        "grand-père"
+       ],
+       "إدريس": [
+        "Idriss (prénom)",
+        "إِدْرِيسُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "صَرَخَتْ: «جَدِّي! رِسَالَةٌ مِنْ جَدِّي فِي فَاسَ!»",
+      "fr": "Elle s'écria : « Papi ! Une lettre de mon grand-père à Fès ! »",
+      "g": {
+       "صرخت": [
+        "s'écria",
+        "صَرَخَ",
+        "v",
+        "crier"
+       ],
+       "جدي": [
+        "mon grand-père, papi",
+        "جَدٌّ",
+        "n",
+        "grand-père"
+       ],
+       "رسالة": [
+        "une lettre",
+        "رِسَالَةٌ",
+        "n",
+        "lettre"
+       ],
+       "فاس": [
+        "Fès",
+        "فَاسُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "رَكَضَتْ إِلَى أُمِّهَا وَهِيَ تَضْحَكُ مِنَ الْفَرَحِ.",
+      "fr": "Elle courut vers sa mère en riant de joie.",
+      "g": {
+       "ركضت": [
+        "courut",
+        "رَكَضَ",
+        "v",
+        "courir"
+       ],
+       "أمها": [
+        "sa mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "وهي": [
+        "et elle",
+        "هِيَ",
+        "p",
+        "elle"
+       ],
+       "تضحك": [
+        "riant",
+        "ضَحِكَ",
+        "v",
+        "rire"
+       ],
+       "الفرح": [
+        "la joie",
+        "فَرَحٌ",
+        "n",
+        "joie"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّانِي: الرِّسَالَةُ",
+   "titreFr": "Chapitre 2 : La lettre",
+   "p": [
+    [
+     {
+      "ar": "جَلَسَتْ نَادِيَةُ عَلَى الْأَرِيكَةِ وَفَتَحَتِ الظَّرْفَ بِحَذَرٍ.",
+      "fr": "Nadia s'assit sur le canapé et ouvrit l'enveloppe avec précaution.",
+      "g": {
+       "جلست": [
+        "s'assit",
+        "جَلَسَ",
+        "v",
+        "s'asseoir"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "الأريكة": [
+        "le canapé",
+        "أَرِيكَةٌ",
+        "n",
+        "canapé"
+       ],
+       "وفتحت": [
+        "et ouvrit",
+        "فَتَحَ",
+        "v",
+        "ouvrir"
+       ],
+       "الظرف": [
+        "l'enveloppe",
+        "ظَرْفٌ",
+        "n",
+        "enveloppe"
+       ],
+       "بحذر": [
+        "avec précaution",
+        "حَذَرٌ",
+        "n",
+        "précaution"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَتِ الْكِتَابَةُ كَبِيرَةً وَجَمِيلَةً، وَالْحِبْرُ أَزْرَقُ.",
+      "fr": "L'écriture était grande et belle, et l'encre était bleue.",
+      "g": {
+       "الكتابة": [
+        "l'écriture",
+        "كِتَابَةٌ",
+        "n",
+        "écriture"
+       ],
+       "كبيرة": [
+        "grande",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ],
+       "وجميلة": [
+        "et belle",
+        "جَمِيلٌ",
+        "a",
+        "beau"
+       ],
+       "والحبر": [
+        "et l'encre",
+        "حِبْرٌ",
+        "n",
+        "encre"
+       ],
+       "أزرق": [
+        "bleue",
+        "أَزْرَقُ",
+        "a",
+        "bleu"
+       ]
+      }
+     },
+     {
+      "ar": "قَرَأَتْ بِصَوْتٍ عَالٍ: «حَبِيبَتِي نَادِيَةُ، السَّلَامُ عَلَيْكِ.»",
+      "fr": "Elle lut à voix haute : « Ma chérie Nadia, que la paix soit sur toi. »",
+      "g": {
+       "قرأت": [
+        "lut",
+        "قَرَأَ",
+        "v",
+        "lire"
+       ],
+       "بصوت": [
+        "à voix",
+        "صَوْتٌ",
+        "n",
+        "voix"
+       ],
+       "عال": [
+        "haute",
+        "عَالٍ",
+        "a",
+        "haut"
+       ],
+       "حبيبتي": [
+        "ma chérie",
+        "حَبِيبَةٌ",
+        "n",
+        "chérie"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "السلام": [
+        "la paix",
+        "سَلَامٌ",
+        "n",
+        "paix"
+       ],
+       "عليك": [
+        "sur toi",
+        "عَلَى",
+        "r",
+        "sur"
+       ]
+      }
+     },
+     {
+      "ar": "«اِشْتَقْتُ إِلَيْكِ كَثِيرًا، فَلَمْ نَرَكِ مُنْذُ ثَلَاثِ سَنَوَاتٍ.»",
+      "fr": "« Tu me manques beaucoup, car nous ne t'avons pas vue depuis trois ans. »",
+      "g": {
+       "اشتقت": [
+        "j'ai la nostalgie",
+        "اِشْتَاقَ",
+        "v",
+        "avoir la nostalgie"
+       ],
+       "إليك": [
+        "de toi",
+        "إِلَى",
+        "r",
+        "vers"
+       ],
+       "كثيرا": [
+        "beaucoup",
+        "كَثِيرٌ",
+        "a",
+        "beaucoup"
+       ],
+       "فلم": [
+        "car… ne… pas",
+        "لَمْ",
+        "x",
+        "ne… pas"
+       ],
+       "نرك": [
+        "(nous) t'avons vue",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "ثلاث": [
+        "trois",
+        "ثَلَاثٌ",
+        "n",
+        "trois"
+       ],
+       "سنوات": [
+        "ans",
+        "سَنَةٌ",
+        "n",
+        "an"
+       ]
+      }
+     },
+     {
+      "ar": "«فِي الصَّيْفِ سَتَأْتِينَ مَعَ أُمِّكِ إِلَى بَيْتِنَا الْقَدِيمِ فِي فَاسَ.»",
+      "fr": "« En été, tu viendras avec ta mère dans notre vieille maison à Fès. »",
+      "g": {
+       "الصيف": [
+        "l'été",
+        "صَيْفٌ",
+        "n",
+        "été"
+       ],
+       "ستأتين": [
+        "tu viendras",
+        "أَتَى",
+        "v",
+        "venir"
+       ],
+       "أمك": [
+        "ta mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "بيتنا": [
+        "notre maison",
+        "بَيْتٌ",
+        "n",
+        "maison"
+       ],
+       "القديم": [
+        "vieille",
+        "قَدِيمٌ",
+        "a",
+        "ancien, vieux"
+       ],
+       "فاس": [
+        "Fès",
+        "فَاسُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "«سَنَشْرَبُ الشَّايَ بِالنَّعْنَاعِ فِي الْفِنَاءِ وَنَزُورُ السُّوقَ.»",
+      "fr": "« Nous boirons du thé à la menthe dans la cour et nous visiterons le marché. »",
+      "g": {
+       "سنشرب": [
+        "nous boirons",
+        "شَرِبَ",
+        "v",
+        "boire"
+       ],
+       "الشاي": [
+        "le thé",
+        "شَايٌ",
+        "n",
+        "thé"
+       ],
+       "بالنعناع": [
+        "à la menthe",
+        "نَعْنَاعٌ",
+        "n",
+        "menthe"
+       ],
+       "الفناء": [
+        "la cour",
+        "فِنَاءٌ",
+        "n",
+        "cour"
+       ],
+       "ونزور": [
+        "et nous visiterons",
+        "زَارَ",
+        "v",
+        "visiter"
+       ],
+       "السوق": [
+        "le marché",
+        "سُوقٌ",
+        "n",
+        "marché"
+       ]
+      }
+     },
+     {
+      "ar": "«وَعِنْدِي سِرٌّ جَمِيلٌ سَأُخْبِرُكِ بِهِ هُنَاكَ.»",
+      "fr": "« J'ai un beau secret que je te dirai là-bas. »",
+      "g": {
+       "وعندي": [
+        "et j'ai",
+        "عِنْدَ",
+        "r",
+        "chez, avoir"
+       ],
+       "سر": [
+        "un secret",
+        "سِرٌّ",
+        "n",
+        "secret"
+       ],
+       "جميل": [
+        "beau",
+        "جَمِيلٌ",
+        "a",
+        "beau"
+       ],
+       "سأخبرك": [
+        "je te dirai",
+        "أَخْبَرَ",
+        "v",
+        "informer, dire"
+       ]
+      }
+     },
+     {
+      "ar": "«لَكِنْ لَا تَقُولِي شَيْئًا لِأُمِّكِ. جَدُّكِ الَّذِي يُحِبُّكِ، إِدْرِيسُ.»",
+      "fr": "« Mais ne dis rien à ta mère. Ton grand-père qui t'aime, Idriss. »",
+      "g": {
+       "لكن": [
+        "mais",
+        "لَكِنْ",
+        "x",
+        "mais"
+       ],
+       "تقولي": [
+        "dis",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "شيئا": [
+        "rien",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ],
+       "لأمك": [
+        "à ta mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "جدك": [
+        "ton grand-père",
+        "جَدٌّ",
+        "n",
+        "grand-père"
+       ],
+       "يحبك": [
+        "t'aime",
+        "أَحَبَّ",
+        "v",
+        "aimer"
+       ],
+       "إدريس": [
+        "Idriss (prénom)",
+        "إِدْرِيسُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "وَضَعَتْ نَادِيَةُ الرِّسَالَةَ عَلَى قَلْبِهَا وَابْتَسَمَتْ.",
+      "fr": "Nadia posa la lettre sur son cœur et sourit.",
+      "g": {
+       "وضعت": [
+        "posa",
+        "وَضَعَ",
+        "v",
+        "poser"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "الرسالة": [
+        "la lettre",
+        "رِسَالَةٌ",
+        "n",
+        "lettre"
+       ],
+       "قلبها": [
+        "son cœur",
+        "قَلْبٌ",
+        "n",
+        "cœur"
+       ],
+       "وابتسمت": [
+        "et sourit",
+        "اِبْتَسَمَ",
+        "v",
+        "sourire"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّالِثُ: الْحَقِيبَةُ",
+   "titreFr": "Chapitre 3 : La valise",
+   "p": [
+    [
+     {
+      "ar": "أَخَذَتْ نَادِيَةُ الرِّسَالَةَ إِلَى الْمَطْبَخِ حَيْثُ كَانَتْ أُمُّهَا.",
+      "fr": "Nadia apporta la lettre à la cuisine, où se trouvait sa mère.",
+      "g": {
+       "أخذت": [
+        "apporta",
+        "أَخَذَ",
+        "v",
+        "prendre"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "الرسالة": [
+        "la lettre",
+        "رِسَالَةٌ",
+        "n",
+        "lettre"
+       ],
+       "المطبخ": [
+        "la cuisine",
+        "مَطْبَخٌ",
+        "n",
+        "cuisine"
+       ],
+       "حيث": [
+        "où",
+        "حَيْثُ",
+        "c",
+        "où"
+       ],
+       "أمها": [
+        "sa mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتْ: «يَا أُمِّي، جَدِّي يَدْعُونَا إِلَى فَاسَ فِي الصَّيْفِ!»",
+      "fr": "Elle dit : « Maman, papi nous invite à Fès cet été ! »",
+      "g": {
+       "قالت": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "أمي": [
+        "maman",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "جدي": [
+        "mon grand-père, papi",
+        "جَدٌّ",
+        "n",
+        "grand-père"
+       ],
+       "يدعونا": [
+        "nous invite",
+        "دَعَا",
+        "v",
+        "inviter"
+       ],
+       "فاس": [
+        "Fès",
+        "فَاسُ",
+        "np"
+       ],
+       "الصيف": [
+        "l'été",
+        "صَيْفٌ",
+        "n",
+        "été"
+       ]
+      }
+     },
+     {
+      "ar": "لَمْ تَقُلْ شَيْئًا عَنِ السِّرِّ، فَقَدْ وَعَدَتْ جَدَّهَا.",
+      "fr": "Elle ne dit rien du secret, car elle avait promis à son grand-père.",
+      "g": {
+       "تقل": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "شيئا": [
+        "rien",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ],
+       "السر": [
+        "le secret",
+        "سِرٌّ",
+        "n",
+        "secret"
+       ],
+       "فقد": [
+        "car…",
+        "قَدْ",
+        "x",
+        "déjà"
+       ],
+       "وعدت": [
+        "avait promis",
+        "وَعَدَ",
+        "v",
+        "promettre"
+       ],
+       "جدها": [
+        "son grand-père",
+        "جَدٌّ",
+        "n",
+        "grand-père"
+       ]
+      }
+     },
+     {
+      "ar": "قَرَأَتِ الْأُمُّ الرِّسَالَةَ وَدَمَعَتْ عَيْنَاهَا.",
+      "fr": "La mère lut la lettre et ses yeux se remplirent de larmes.",
+      "g": {
+       "قرأت": [
+        "lut",
+        "قَرَأَ",
+        "v",
+        "lire"
+       ],
+       "الأم": [
+        "la mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "الرسالة": [
+        "la lettre",
+        "رِسَالَةٌ",
+        "n",
+        "lettre"
+       ],
+       "ودمعت": [
+        "et se remplirent de larmes",
+        "دَمَعَ",
+        "v",
+        "pleurer"
+       ],
+       "عيناها": [
+        "ses yeux",
+        "عَيْنٌ",
+        "n",
+        "œil"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتْ: «أَبِي رَجُلٌ طَيِّبٌ، وَأَنَا أَيْضًا اشْتَقْتُ إِلَيْهِ.»",
+      "fr": "Elle dit : « Mon père est un homme bon, et moi aussi, il me manque. »",
+      "g": {
+       "قالت": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "أبي": [
+        "mon père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "رجل": [
+        "un homme",
+        "رَجُلٌ",
+        "n",
+        "homme"
+       ],
+       "طيب": [
+        "bon",
+        "طَيِّبٌ",
+        "a",
+        "bon"
+       ],
+       "وأنا": [
+        "et moi",
+        "أَنَا",
+        "p",
+        "moi"
+       ],
+       "أيضا": [
+        "aussi",
+        "أَيْضًا",
+        "d"
+       ],
+       "اشتقت": [
+        "j'ai la nostalgie",
+        "اِشْتَاقَ",
+        "v",
+        "avoir la nostalgie"
+       ],
+       "إليه": [
+        "de lui",
+        "إِلَى",
+        "r",
+        "vers"
+       ]
+      }
+     },
+     {
+      "ar": "«سَنَحْجِزُ تَذْكِرَتَيْنِ فِي الطَّائِرَةِ هَذَا الْأُسْبُوعَ.»",
+      "fr": "« Nous réserverons deux billets d'avion cette semaine. »",
+      "g": {
+       "سنحجز": [
+        "nous réserverons",
+        "حَجَزَ",
+        "v",
+        "réserver"
+       ],
+       "تذكرتين": [
+        "deux billets",
+        "تَذْكِرَةٌ",
+        "n",
+        "billet"
+       ],
+       "الطائرة": [
+        "l'avion",
+        "طَائِرَةٌ",
+        "n",
+        "avion"
+       ],
+       "الأسبوع": [
+        "la semaine",
+        "أُسْبُوعٌ",
+        "n",
+        "semaine"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ الْأَبُ يَعْمَلُ كَثِيرًا، فَلَنْ يُسَافِرَ مَعَهُمَا.",
+      "fr": "Le père travaillait beaucoup, il ne voyagerait donc pas avec elles.",
+      "g": {
+       "الأب": [
+        "le père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "يعمل": [
+        "travaillait",
+        "عَمِلَ",
+        "v",
+        "travailler"
+       ],
+       "كثيرا": [
+        "beaucoup",
+        "كَثِيرٌ",
+        "a",
+        "beaucoup"
+       ],
+       "فلن": [
+        "alors… ne… pas (futur)",
+        "لَنْ",
+        "x",
+        "ne… pas (futur)"
+       ],
+       "يسافر": [
+        "voyagerait",
+        "سَافَرَ",
+        "v",
+        "voyager"
+       ],
+       "معهما": [
+        "avec elles",
+        "مَعَ",
+        "r",
+        "avec"
+       ]
+      }
+     },
+     {
+      "ar": "فِي اللَّيْلِ، وَضَعَتْ نَادِيَةُ فِي حَقِيبَتِهَا ثَلَاثَةَ فَسَاتِينَ وَدَفْتَرَ الرَّسْمِ.",
+      "fr": "La nuit, Nadia mit dans sa valise trois robes et son carnet de dessin.",
+      "g": {
+       "الليل": [
+        "la nuit",
+        "لَيْلٌ",
+        "n",
+        "nuit"
+       ],
+       "وضعت": [
+        "posa",
+        "وَضَعَ",
+        "v",
+        "poser"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "حقيبتها": [
+        "sa valise",
+        "حَقِيبَةٌ",
+        "n",
+        "valise"
+       ],
+       "ثلاثة": [
+        "trois",
+        "ثَلَاثَةٌ",
+        "n",
+        "trois"
+       ],
+       "فساتين": [
+        "robes",
+        "فُسْتَانٌ",
+        "n",
+        "robe"
+       ],
+       "ودفتر": [
+        "et le carnet de",
+        "دَفْتَرٌ",
+        "n",
+        "carnet"
+       ],
+       "الرسم": [
+        "dessin",
+        "رَسْمٌ",
+        "n",
+        "dessin"
+       ]
+      }
+     },
+     {
+      "ar": "كَتَبَتْ عَلَى وَرَقَةٍ: «لَنْ أَنْسَى السِّرَّ!»",
+      "fr": "Elle écrivit sur une feuille : « Je n'oublierai pas le secret ! »",
+      "g": {
+       "كتبت": [
+        "as écrit",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ],
+       "ورقة": [
+        "une feuille",
+        "وَرَقَةٌ",
+        "n",
+        "feuille"
+       ],
+       "أنسى": [
+        "j'oublierai",
+        "نَسِيَ",
+        "v",
+        "oublier"
+       ],
+       "السر": [
+        "le secret",
+        "سِرٌّ",
+        "n",
+        "secret"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ نَامَتْ وَهِيَ تَحْلُمُ بِالْمَدِينَةِ الْقَدِيمَةِ.",
+      "fr": "Puis elle s'endormit en rêvant de la vieille ville.",
+      "g": {
+       "نامت": [
+        "s'endormit",
+        "نَامَ",
+        "v",
+        "dormir"
+       ],
+       "وهي": [
+        "et elle",
+        "هِيَ",
+        "p",
+        "elle"
+       ],
+       "تحلم": [
+        "en rêvant",
+        "حَلَمَ",
+        "v",
+        "rêver"
+       ],
+       "بالمدينة": [
+        "de la ville",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ],
+       "القديمة": [
+        "vieille",
+        "قَدِيمٌ",
+        "a",
+        "ancien, vieux"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الرَّابِعُ: الرِّحْلَةُ",
+   "titreFr": "Chapitre 4 : Le voyage",
+   "p": [
+    [
+     {
+      "ar": "فِي شَهْرِ يُولِيُو، رَكِبَتْ نَادِيَةُ وَأُمُّهَا الطَّائِرَةَ.",
+      "fr": "En juillet, Nadia et sa mère montèrent dans l'avion.",
+      "g": {
+       "شهر": [
+        "le mois de",
+        "شَهْرٌ",
+        "n",
+        "mois"
+       ],
+       "يوليو": [
+        "juillet",
+        "يُولِيُو",
+        "n",
+        "juillet"
+       ],
+       "ركبت": [
+        "monta dans",
+        "رَكِبَ",
+        "v",
+        "monter, prendre"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "وأمها": [
+        "et sa mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "الطائرة": [
+        "l'avion",
+        "طَائِرَةٌ",
+        "n",
+        "avion"
+       ]
+      }
+     },
+     {
+      "ar": "جَلَسَتْ نَادِيَةُ بِجَانِبِ النَّافِذَةِ وَنَظَرَتْ إِلَى السُّحُبِ الْبَيْضَاءِ.",
+      "fr": "Nadia s'assit près de la fenêtre et regarda les nuages blancs.",
+      "g": {
+       "جلست": [
+        "s'assit",
+        "جَلَسَ",
+        "v",
+        "s'asseoir"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "بجانب": [
+        "près de",
+        "جَانِبٌ",
+        "n",
+        "côté"
+       ],
+       "النافذة": [
+        "la fenêtre",
+        "نَافِذَةٌ",
+        "n",
+        "fenêtre"
+       ],
+       "ونظرت": [
+        "et regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "السحب": [
+        "les nuages",
+        "سَحَابٌ",
+        "n",
+        "nuage"
+       ],
+       "البيضاء": [
+        "blancs",
+        "أَبْيَضُ",
+        "a",
+        "blanc"
+       ]
+      }
+     },
+     {
+      "ar": "سَأَلَتْهَا أُمُّهَا: «هَلْ أَنْتِ خَائِفَةٌ؟»",
+      "fr": "Sa mère lui demanda : « As-tu peur ? »",
+      "g": {
+       "سألتها": [
+        "lui demanda",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "أمها": [
+        "sa mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "أنت": [
+        "toi",
+        "أَنْتِ",
+        "p",
+        "toi"
+       ],
+       "خائفة": [
+        "effrayée",
+        "خَائِفٌ",
+        "a",
+        "apeuré"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتْ نَادِيَةُ: «لَا، أَنَا فَرِحَةٌ جِدًّا!»",
+      "fr": "Nadia dit : « Non, je suis très contente ! »",
+      "g": {
+       "قالت": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "فرحة": [
+        "contente",
+        "فَرِحٌ",
+        "a",
+        "content"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَتْ تَسْأَلُ نَفْسَهَا: «مَا هُوَ هَذَا السِّرُّ؟»",
+      "fr": "Elle se demandait : « Quel est donc ce secret ? »",
+      "g": {
+       "تسأل": [
+        "demandait",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "نفسها": [
+        "à elle-même",
+        "نَفْسٌ",
+        "n",
+        "soi"
+       ],
+       "ما": [
+        "quel ?",
+        "مَا",
+        "p"
+       ],
+       "السر": [
+        "le secret",
+        "سِرٌّ",
+        "n",
+        "secret"
+       ]
+      }
+     },
+     {
+      "ar": "بَعْدَ ثَلَاثِ سَاعَاتٍ هَبَطَتِ الطَّائِرَةُ فِي مَطَارِ فَاسَ.",
+      "fr": "Après trois heures, l'avion atterrit à l'aéroport de Fès.",
+      "g": {
+       "ثلاث": [
+        "trois",
+        "ثَلَاثٌ",
+        "n",
+        "trois"
+       ],
+       "ساعات": [
+        "heures",
+        "سَاعَةٌ",
+        "n",
+        "heure"
+       ],
+       "هبطت": [
+        "atterrit",
+        "هَبَطَ",
+        "v",
+        "descendre, atterrir"
+       ],
+       "الطائرة": [
+        "l'avion",
+        "طَائِرَةٌ",
+        "n",
+        "avion"
+       ],
+       "مطار": [
+        "l'aéroport de",
+        "مَطَارٌ",
+        "n",
+        "aéroport"
+       ],
+       "فاس": [
+        "Fès",
+        "فَاسُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "خَرَجَتَا مِنَ الْمَطَارِ وَشَعَرَتَا بِالْحَرِّ الشَّدِيدِ.",
+      "fr": "Elles sortirent de l'aéroport et sentirent la forte chaleur.",
+      "g": {
+       "خرجتا": [
+        "elles sortirent",
+        "خَرَجَ",
+        "v",
+        "sortir"
+       ],
+       "المطار": [
+        "l'aéroport",
+        "مَطَارٌ",
+        "n",
+        "aéroport"
+       ],
+       "وشعرتا": [
+        "et sentirent",
+        "شَعَرَ",
+        "v",
+        "sentir"
+       ],
+       "بالحر": [
+        "la chaleur",
+        "حَرٌّ",
+        "n",
+        "chaleur"
+       ],
+       "الشديد": [
+        "forte",
+        "شَدِيدٌ",
+        "a",
+        "fort"
+       ]
+      }
+     },
+     {
+      "ar": "وَقَفَ هُنَاكَ رَجُلٌ طَوِيلٌ بِشَعْرٍ أَبْيَضَ وَهُوَ يُلَوِّحُ بِيَدِهِ.",
+      "fr": "Là se tenait un homme grand aux cheveux blancs, qui agitait la main.",
+      "g": {
+       "وقف": [
+        "se tenait",
+        "وَقَفَ",
+        "v",
+        "se tenir debout"
+       ],
+       "رجل": [
+        "un homme",
+        "رَجُلٌ",
+        "n",
+        "homme"
+       ],
+       "طويل": [
+        "grand",
+        "طَوِيلٌ",
+        "a",
+        "grand"
+       ],
+       "بشعر": [
+        "aux cheveux",
+        "شَعْرٌ",
+        "n",
+        "cheveux"
+       ],
+       "أبيض": [
+        "blancs",
+        "أَبْيَضُ",
+        "a",
+        "blanc"
+       ],
+       "وهو": [
+        "et il",
+        "هُوَ",
+        "p",
+        "il"
+       ],
+       "يلوح": [
+        "agitait",
+        "لَوَّحَ",
+        "v",
+        "agiter"
+       ],
+       "بيده": [
+        "la main",
+        "يَدٌ",
+        "n",
+        "main"
+       ]
+      }
+     },
+     {
+      "ar": "صَاحَتْ نَادِيَةُ: «جَدِّي!» وَرَكَضَتْ إِلَيْهِ.",
+      "fr": "Nadia cria : « Papi ! » et courut vers lui.",
+      "g": {
+       "صاحت": [
+        "cria",
+        "صَاحَ",
+        "v",
+        "crier"
+       ],
+       "نادية": [
+        "Nadia (prénom)",
+        "نَادِيَةُ",
+        "np"
+       ],
+       "جدي": [
+        "mon grand-père, papi",
+        "جَدٌّ",
+        "n",
+        "grand-père"
+       ],
+       "وركضت": [
+        "et courut",
+        "رَكَضَ",
+        "v",
+        "courir"
+       ],
+       "إليه": [
+        "vers lui",
+        "إِلَى",
+        "r",
+        "vers"
+       ]
+      }
+     },
+     {
+      "ar": "اِحْتَضَنَهَا الْجَدُّ بِقُوَّةٍ وَقَبَّلَ جَبِينَهَا.",
+      "fr": "Son grand-père la serra fort dans ses bras et embrassa son front.",
+      "g": {
+       "احتضنها": [
+        "la serra dans ses bras",
+        "اِحْتَضَنَ",
+        "v",
+        "serrer dans ses bras"
+       ],
+       "الجد": [
+        "grand-père",
+        "جَدٌّ",
+        "n",
+        "grand-père"
+       ],
+       "بقوة": [
+        "fort",
+        "قُوَّةٌ",
+        "n",
+        "force"
+       ],
+       "وقبل": [
+        "et embrassa",
+        "قَبَّلَ",
+        "v",
+        "embrasser"
+       ],
+       "جبينها": [
+        "son front",
+        "جَبِينٌ",
+        "n",
+        "front"
+       ]
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}

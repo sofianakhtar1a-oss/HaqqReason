@@ -9,6 +9,9 @@ import { EntrainementVue, useEntrainement } from "./Entrainement";
 import { Explication, useCours } from "./Explication";
 import { Machine } from "./Machine";
 import { codesDe, Legende, Phrase } from "./Phrase";
+import { ClavierArabe, useClavierOuvert } from "../arabe/Clavier";
+import { useCible, useLangue } from "../contexte";
+import { normaliser, verdictEcrit } from "@/lib/regles/verifier";
 
 /*
  * Une leçon, en six étapes : le déclic, la démonstration, l'explication (la règle racontée
@@ -177,6 +180,7 @@ function Declic({ lecon, onSuite }: { lecon: Lecon; onSuite: () => void }) {
 /* ---------- 2. La démonstration ---------- */
 
 function Demo({ lecon, onSuite, onCours }: { lecon: Lecon; onSuite: () => void; onCours?: () => void }) {
+  const cible = useCible();
   const [vues, setVues] = useState(1);
   const etapes = lecon.demo.etapes;
   const toutes = vues >= etapes.length;
@@ -187,7 +191,7 @@ function Demo({ lecon, onSuite, onCours }: { lecon: Lecon; onSuite: () => void; 
       <ol className="rg-demo-etapes">
         {etapes.slice(0, vues).map((e, i) => (
           <li key={i} className="rg-demo-etape" data-derniere={i === vues - 1 || undefined}>
-            <p className="rg-demo-phrase" lang="en">
+            <p className="rg-demo-phrase" {...cible()}>
               <Phrase p={e.p} anime={i === vues - 1} />
             </p>
             <p className="rg-demo-note">{e.n}</p>
@@ -283,37 +287,7 @@ function Defi({ questions, onFini }: { questions: Question[]; onFini: (b: { erre
 
 type Statut = "attente" | "piste" | "reussi" | "revele";
 
-/** Les contractions courantes, pour accepter « don't » comme « do not ». */
-const CONTRACTIONS: [RegExp, string][] = [
-  [/\bwon't\b/g, "will not"],
-  [/\bcan't\b/g, "cannot"],
-  [/\bshan't\b/g, "shall not"],
-  [/\blet's\b/g, "let us"],
-  [/n't\b/g, " not"],
-  [/'m\b/g, " am"],
-  [/'re\b/g, " are"],
-  [/'ve\b/g, " have"],
-  [/'ll\b/g, " will"],
-];
-const normaliser = (s: string) => {
-  let t = s
-    .trim()
-    .replace(/[’‘`]/g, "'")
-    .replace(/[.!?…]+$/g, "")
-    .replace(/[,;:]/g, " ")
-    .replace(/\s+/g, " ")
-    .toLowerCase();
-  for (const [re, par] of CONTRACTIONS) t = t.replace(re, par);
-  return t.replace(/\bcan not\b/g, "cannot").replace(/\s+/g, " ").trim();
-};
-/** Le nombre de lettres à changer pour passer d'un mot à l'autre. */
-function ecart(a: string, b: string) {
-  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array<number>(b.length).fill(0)]);
-  for (let j = 1; j <= b.length; j++) d[0][j] = j;
-  for (let i = 1; i <= a.length; i++)
-    for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
-  return d[a.length][b.length];
-}
+/* La comparaison des réponses écrites est celle de toutes les Règles (anglais et arabe) : lib/regles/verifier. */
 
 function QuestionVue({ question, derniere, onResultat, onSuite }: { question: Question; derniere: boolean; onResultat: (r: { erreurs: number; xp: number }) => void; onSuite: () => void }) {
   const [statut, setStatut] = useState<Statut>("attente");
@@ -419,6 +393,7 @@ function Enonce({ texte }: { texte: string }) {
 }
 
 function VueChoix({ question, statut, onReussi, onRate }: { question: Choix; statut: Statut; onReussi: () => void; onRate: (opt: string) => void }) {
+  const cible = useCible();
   // Mélangées une fois pour toutes (la bonne réponse est la première dans les données).
   const [options] = useState(() => melanger(question.o));
   const [pistes, setPistes] = useState<string[]>([]);
@@ -431,7 +406,7 @@ function VueChoix({ question, statut, onReussi, onRate }: { question: Choix; sta
           key={o}
           type="button"
           className="rg-option"
-          lang="en"
+          {...cible()}
           data-etat={fini && o === bonne ? "bonne" : pistes.includes(o) ? "piste" : undefined}
           disabled={fini || pistes.includes(o)}
           onClick={() => {
@@ -450,16 +425,20 @@ function VueChoix({ question, statut, onReussi, onRate }: { question: Choix; sta
 }
 
 function VueEcrire({ question, statut, onReussi, onRate }: { question: Ecrire; statut: Statut; onReussi: () => void; onRate: (indice: string, compte?: boolean) => void }) {
+  const champ = useRef<HTMLInputElement>(null);
+  const arabe = useLangue().code === "ar";
+  const [clavier] = useClavierOuvert();
+  const cible = useCible();
   const [valeur, setValeur] = useState("");
   const [presque, setPresque] = useState(false);
   const fini = statut === "reussi" || statut === "revele";
   const verifier = () => {
-    const v = normaliser(valeur);
-    if (!v) return;
-    if (question.r.some((r) => normaliser(r) === v)) return onReussi();
-    if (!presque && v.length > 3 && question.r.some((r) => ecart(normaliser(r), v) === 1)) {
+    if (!normaliser(valeur)) return;
+    const verdict = verdictEcrit(valeur, question.r);
+    if (verdict === "juste") return onReussi();
+    if (!presque && verdict === "presque") {
       setPresque(true);
-      return onRate("Tu y es presque : une seule lettre est à corriger. Regarde bien l'orthographe (une lettre doublée, un e, un y ?).", false);
+      return onRate(arabe ? "Tu y es presque : regarde la hamza (أ إ ؤ ئ ء), la tâ marbûta (ة) ou l'alif maqsûra (ى)." : "Tu y es presque : une seule lettre est à corriger. Regarde bien l'orthographe (une lettre doublée, un e, un y ?).", false);
     }
     onRate(question.i);
   };
@@ -472,11 +451,13 @@ function VueEcrire({ question, statut, onReussi, onRate }: { question: Ecrire; s
       }}
     >
       <input
+        ref={champ}
         type="text"
         value={fini && statut === "revele" ? question.r[0] : valeur}
         onChange={(e) => setValeur(e.target.value)}
         disabled={fini}
-        lang="en"
+        {...cible()}
+        inputMode={arabe && clavier ? "none" : undefined}
         aria-label="Ta réponse"
         placeholder="Écris ta réponse"
         autoCapitalize="off"
@@ -490,11 +471,13 @@ function VueEcrire({ question, statut, onReussi, onRate }: { question: Ecrire; s
           Vérifier
         </button>
       )}
+      {arabe && !fini && <ClavierArabe champ={champ} valeur={valeur} onValeur={setValeur} />}
     </form>
   );
 }
 
 function VueToucher({ question, statut, onReussi, onRate }: { question: Toucher; statut: Statut; onReussi: () => void; onRate: () => void }) {
+  const cible = useCible();
   const mots = useMemo(() => question.p.split(/\s+/).map((m) => ({ cible: m.startsWith("*"), texte: m.replace(/^\*/, "") })), [question]);
   const [choisis, setChoisis] = useState<number[]>([]);
   const [pistes, setPistes] = useState<number[]>([]);
@@ -509,7 +492,7 @@ function VueToucher({ question, statut, onReussi, onRate }: { question: Toucher;
   };
   return (
     <div className="rg-toucher">
-      <p className="rg-toucher-phrase" lang="en">
+      <p className="rg-toucher-phrase" {...cible()}>
         {mots.map((m, i) => (
           <span key={i}>
             <button

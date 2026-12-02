@@ -1,0 +1,890 @@
+{
+ "ar-trois-cas": [
+  {
+   "d": 1,
+   "q": "Dans « قَرَأَ الطِّفْلُ الْقِصَّةَ », le mot الْقِصَّةَ est au…",
+   "o": [
+    "accusatif (نَصْبٌ)",
+    "nominatif (رَفْعٌ)",
+    "génitif (جَرٌّ)"
+   ],
+   "i": "Il subit l'action de lire : regarde sa voyelle finale.",
+   "e": "Complément d'objet : accusatif, signe fatha."
+  },
+  {
+   "d": 1,
+   "q": "Dans « جَلَسَ الرَّجُلُ فِي الْمَسْجِدِ », le mot الْمَسْجِدِ est au…",
+   "o": [
+    "génitif (جَرٌّ)",
+    "nominatif (رَفْعٌ)",
+    "accusatif (نَصْبٌ)"
+   ],
+   "i": "Quel mot le précède ? Une préposition.",
+   "e": "Après فِي, le nom est au génitif : kasra."
+  },
+  {
+   "d": 1,
+   "q": "Quelle voyelle finale marque le nominatif d'un nom singulier défini ?",
+   "o": [
+    "la damma",
+    "la fatha",
+    "la kasra"
+   ],
+   "i": "C'est le cas du sujet.",
+   "e": "Le nominatif (رَفْعٌ) se marque par la damma."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « ذَهَبَ الْأَوْلَادُ إِلَى ___ ».",
+   "o": [
+    "الْمَسْجِدِ",
+    "الْمَسْجِدَ",
+    "الْمَسْجِدُ"
+   ],
+   "i": "Après إِلَى, quel cas ?",
+   "e": "Une préposition met le nom au génitif : kasra."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « أَكَلَ ___ التُّفَّاحَةَ » (le garçon).",
+   "o": [
+    "الْوَلَدُ",
+    "الْوَلَدَ",
+    "الْوَلَدِ"
+   ],
+   "i": "Qui mange ? C'est le sujet.",
+   "e": "Le sujet est au nominatif : damma."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « رَأَيْتُ ___ فِي السُّوقِ » (les enseignants).",
+   "o": [
+    "الْمُعَلِّمِينَ",
+    "الْمُعَلِّمُونَ",
+    "الْمُعَلِّمَانِ"
+   ],
+   "i": "Ils subissent l'action de « voir » : accusatif.",
+   "e": "Le pluriel masculin sain prend ـِينَ à l'accusatif."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « نَظَرْتُ إِلَى ___ » (les deux garçons).",
+   "o": [
+    "الْوَلَدَيْنِ",
+    "الْوَلَدَانِ",
+    "الْوَلَدُونَ"
+   ],
+   "i": "Après إِلَى : génitif ; le duel au génitif change de lettre.",
+   "e": "Le duel au génitif et à l'accusatif : ـَيْنِ."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « رَأَيْتُ ___ » (les enseignantes).",
+   "o": [
+    "الْمُعَلِّمَاتِ",
+    "الْمُعَلِّمَاتُ",
+    "الْمُعَلِّمَاتَ"
+   ],
+   "i": "Le pluriel féminin sain a un seul signe, la kasra, pour l'accusatif et le génitif.",
+   "e": "À l'accusatif, le pluriel féminin sain prend la kasra (ـَاتِ), et non la fatha."
+  },
+  {
+   "d": 2,
+   "q": "Écris le duel nominatif de كِتَابٌ (un livre), sans article.",
+   "r": [
+    "كِتَابَانِ",
+    "كتابان"
+   ],
+   "i": "Le duel nominatif se termine par ـَانِ.",
+   "e": "كِتَابَانِ : ـَانِ au nominatif (ـَيْنِ aux autres cas)."
+  },
+  {
+   "d": 3,
+   "q": "Écris « les enseignants » à l'accusatif (pluriel masculin sain de مُعَلِّمٌ), sans article.",
+   "r": [
+    "مُعَلِّمِينَ",
+    "معلمين"
+   ],
+   "i": "Cherche la terminaison commune à l'accusatif et au génitif.",
+   "e": "مُعَلِّمِينَ : ـِينَ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le mot au nominatif (le sujet).",
+   "p": "قَرَأَ *الطَّالِبُ الدَّرْسَ.",
+   "i": "Qui lit ? Cherche la damma.",
+   "e": "الطَّالِبُ est le sujet : damma."
+  },
+  {
+   "d": 2,
+   "q": "Touche le mot au génitif.",
+   "p": "نَظَرَ الْوَلَدُ إِلَى *السَّمَاءِ.",
+   "i": "Cherche le mot après la préposition.",
+   "e": "السَّمَاءِ suit إِلَى : génitif, kasra."
+  },
+  {
+   "d": 1,
+   "q": "Remets la phrase dans l'ordre : le garçon est allé à l'école.",
+   "m": [
+    "ذَهَبَ",
+    "الْوَلَدُ",
+    "إِلَى",
+    "الْمَدْرَسَةِ"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, puis préposition + nom.",
+   "e": "ذَهَبَ الْوَلَدُ إِلَى الْمَدْرَسَةِ : sujet à la damma, nom après إِلَى à la kasra."
+  },
+  {
+   "d": 2,
+   "q": "Remets la phrase dans l'ordre : j'ai vu les enseignants à l'école.",
+   "m": [
+    "رَأَيْتُ",
+    "الْمُعَلِّمِينَ",
+    "فِي",
+    "الْمَدْرَسَةِ"
+   ],
+   "fin": ".",
+   "i": "Verbe, objet, puis préposition + nom.",
+   "e": "الْمُعَلِّمِينَ : accusatif ; الْمَدْرَسَةِ : génitif après فِي."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "رَأَيْتُ الْمُعَلِّمُونَ فِي الْبَيْتِ.",
+   "r": [
+    "رَأَيْتُ الْمُعَلِّمِينَ فِي الْبَيْتِ.",
+    "رَأَيْتُ الْمُعَلِّمِينَ فِي الْبَيْتِ",
+    "رأيت المعلمين في البيت.",
+    "رأيت المعلمين في البيت"
+   ],
+   "i": "Le pluriel masculin a deux terminaisons : laquelle va avec l'objet ?",
+   "e": "Complément d'objet : ـِينَ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "نَظَرْتُ إِلَى الطَّالِبَانِ.",
+   "r": [
+    "نَظَرْتُ إِلَى الطَّالِبَيْنِ.",
+    "نَظَرْتُ إِلَى الطَّالِبَيْنِ",
+    "نظرت إلى الطالبين.",
+    "نظرت إلى الطالبين"
+   ],
+   "i": "Après إِلَى, le duel change de terminaison.",
+   "e": "Au génitif, le duel prend ـَيْنِ."
+  }
+ ],
+ "ar-phrase-verbale": [
+  {
+   "d": 1,
+   "q": "Dans une phrase verbale, quel mot vient en premier ?",
+   "o": [
+    "le verbe",
+    "le sujet",
+    "le complément d'objet"
+   ],
+   "i": "Le verbe ouvre la marche.",
+   "e": "Ordre normal : verbe, sujet, objet."
+  },
+  {
+   "d": 1,
+   "q": "Complète : « قَرَأَ ___ الْقِصَّةَ » (l'étudiant).",
+   "o": [
+    "الطَّالِبُ",
+    "الطَّالِبَ",
+    "الطَّالِبِ"
+   ],
+   "i": "Qui lit ? Le sujet.",
+   "e": "Le sujet est au nominatif : الطَّالِبُ."
+  },
+  {
+   "d": 1,
+   "q": "Complète : « شَرِبَ الْوَلَدُ ___ » (le lait).",
+   "o": [
+    "الْحَلِيبَ",
+    "الْحَلِيبُ",
+    "الْحَلِيبِ"
+   ],
+   "i": "Le lait est l'objet.",
+   "e": "L'objet direct est à l'accusatif : fatha."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « ___ الْبَنَاتُ إِلَى الْمَدْرَسَةِ ».",
+   "o": [
+    "ذَهَبَتِ",
+    "ذَهَبُوا",
+    "ذَهَبَا"
+   ],
+   "i": "Le verbe est devant un sujet féminin pluriel.",
+   "e": "Le verbe reste au singulier, mais prend le féminin : ذَهَبَتِ."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « ___ الطُّلَّابُ الدَّرْسَ ».",
+   "o": [
+    "كَتَبَ",
+    "كَتَبُوا",
+    "كَتَبْنَ"
+   ],
+   "i": "Le verbe précède son sujet pluriel.",
+   "e": "Devant le sujet : singulier, masculin ici."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « الطُّلَّابُ ___ الدَّرْسَ ».",
+   "o": [
+    "كَتَبُوا",
+    "كَتَبَ",
+    "كَتَبَتْ"
+   ],
+   "i": "Le sujet est maintenant devant le verbe.",
+   "e": "Le sujet précède : le verbe s'accorde pleinement, ـُوا."
+  },
+  {
+   "d": 3,
+   "q": "Les deux élèves ont lu le livre :",
+   "o": [
+    "قَرَأَ الطَّالِبَانِ الْكِتَابَ",
+    "قَرَآ الطَّالِبَانِ الْكِتَابَ",
+    "قَرَأَتِ الطَّالِبَانِ الْكِتَابَ"
+   ],
+   "i": "Le verbe devant un sujet duel reste au singulier.",
+   "e": "Le verbe devant son sujet reste au singulier, même devant un duel."
+  },
+  {
+   "d": 3,
+   "q": "Dans « كَتَبَتِ الْمُعَلِّمَةُ الدَّرْسَ », quel mot est au nominatif ?",
+   "o": [
+    "الْمُعَلِّمَةُ",
+    "الدَّرْسَ",
+    "كَتَبَتِ"
+   ],
+   "i": "Qui a écrit ? Cherche la damma.",
+   "e": "الْمُعَلِّمَةُ est le sujet : damma."
+  },
+  {
+   "d": 2,
+   "q": "Écris « elle a ouvert » (de فَتَحَ).",
+   "r": [
+    "فَتَحَتْ",
+    "فتحت"
+   ],
+   "i": "Ajoute la terminaison du féminin à la forme du masculin.",
+   "e": "فَتَحَتْ : ـَتْ marque le féminin."
+  },
+  {
+   "d": 3,
+   "q": "Écris « ils ont écrit » (de كَتَبَ), pour un sujet placé devant le verbe.",
+   "r": [
+    "كَتَبُوا",
+    "كتبوا"
+   ],
+   "i": "Le pluriel masculin de l'accompli se termine par ـُوا.",
+   "e": "كَتَبُوا : ـُوا, l'alif final est muet."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe.",
+   "p": "*فَتَحَ الْمُعَلِّمُ الْبَابَ.",
+   "i": "Il ouvre la phrase.",
+   "e": "فَتَحَ est le verbe."
+  },
+  {
+   "d": 2,
+   "q": "Touche le sujet.",
+   "p": "أَكَلَ *الْوَلَدُ التُّفَّاحَةَ.",
+   "i": "Qui mange ? Cherche la damma.",
+   "e": "الْوَلَدُ fait l'action."
+  },
+  {
+   "d": 1,
+   "q": "Remets la phrase dans l'ordre : l'homme a ouvert la porte.",
+   "m": [
+    "فَتَحَ",
+    "الرَّجُلُ",
+    "الْبَابَ"
+   ],
+   "fin": ".",
+   "alt": [
+    [
+     "الرَّجُلُ",
+     "فَتَحَ",
+     "الْبَابَ"
+    ]
+   ],
+   "i": "Verbe, sujet, objet.",
+   "e": "فَتَحَ الرَّجُلُ الْبَابَ."
+  },
+  {
+   "d": 2,
+   "q": "Remets la phrase dans l'ordre : les élèves ont lu le livre.",
+   "m": [
+    "قَرَأَ",
+    "الطُّلَّابُ",
+    "الْكِتَابَ"
+   ],
+   "fin": ".",
+   "i": "Le verbe est en tête.",
+   "e": "قَرَأَ الطُّلَّابُ الْكِتَابَ : verbe singulier, sujet pluriel."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "كَتَبُوا الطُّلَّابُ الدَّرْسَ.",
+   "r": [
+    "كَتَبَ الطُّلَّابُ الدَّرْسَ.",
+    "كَتَبَ الطُّلَّابُ الدَّرْسَ",
+    "كتب الطلاب الدرس.",
+    "كتب الطلاب الدرس",
+    "الطُّلَّابُ كَتَبُوا الدَّرْسَ.",
+    "الطُّلَّابُ كَتَبُوا الدَّرْسَ",
+    "الطلاب كتبوا الدرس.",
+    "الطلاب كتبوا الدرس"
+   ],
+   "i": "Le verbe est devant un sujet pluriel : que devient-il ?",
+   "e": "Devant le sujet, le verbe reste au singulier."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "كَتَبَ الْبِنْتُ الرِّسَالَةَ.",
+   "r": [
+    "كَتَبَتِ الْبِنْتُ الرِّسَالَةَ.",
+    "كَتَبَتِ الْبِنْتُ الرِّسَالَةَ",
+    "كتبت البنت الرسالة.",
+    "كتبت البنت الرسالة"
+   ],
+   "i": "Le sujet est féminin.",
+   "e": "Le verbe prend ـَتْ (avec kasra devant الْ) pour s'accorder au féminin."
+  }
+ ],
+ "ar-relatifs": [
+  {
+   "d": 1,
+   "q": "Complète : « الرَّجُلُ ___ سَافَرَ ».",
+   "o": [
+    "الَّذِي",
+    "الَّتِي",
+    "الَّذِينَ"
+   ],
+   "i": "Un homme : masculin singulier.",
+   "e": "Le relatif s'accorde avec le nom."
+  },
+  {
+   "d": 1,
+   "q": "Complète : « الْمُعَلِّمَةُ ___ ذَهَبَتْ ».",
+   "o": [
+    "الَّتِي",
+    "الَّذِي",
+    "اللَّذَانِ"
+   ],
+   "i": "Une enseignante : féminin singulier.",
+   "e": "الَّتِي : féminin singulier."
+  },
+  {
+   "d": 1,
+   "q": "Complète : « الْكِتَابُ ___ قَرَأْتُهُ ».",
+   "o": [
+    "الَّذِي",
+    "الَّتِي",
+    "الَّذِينَ"
+   ],
+   "i": "Le livre est masculin singulier.",
+   "e": "الَّذِي : masculin singulier."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « الطَّالِبَتَانِ ___ نَجَحَتَا ».",
+   "o": [
+    "اللَّتَانِ",
+    "اللَّذَانِ",
+    "اللَّاتِي"
+   ],
+   "i": "Deux filles : duel féminin.",
+   "e": "اللَّتَانِ : duel féminin au nominatif."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « الْمُعَلِّمُونَ ___ دَرَّسُوا ».",
+   "o": [
+    "الَّذِينَ",
+    "اللَّذَانِ",
+    "الَّذِي"
+   ],
+   "i": "Des enseignants : pluriel masculin.",
+   "e": "الَّذِينَ : pluriel masculin de personnes."
+  },
+  {
+   "d": 3,
+   "q": "Complète le pronom de rappel : « الْخُبْزُ الَّذِي أَكَلْتُ… ».",
+   "o": [
+    "هُ",
+    "هَا",
+    "هُمْ"
+   ],
+   "i": "Le pain est masculin singulier.",
+   "e": "Le rappel reprend le nom : ـهُ pour le masculin singulier."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « الْمَدْرَسَةُ الَّتِي دَرَسْتُ ___ ».",
+   "o": [
+    "فِيهَا",
+    "فِيهِ",
+    "فِيهِمْ"
+   ],
+   "i": "Le rappel reprend « l'école », féminin singulier.",
+   "e": "On étudie dans l'école : فِيهَا reprend l'école."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « النِّسَاءُ ___ سَافَرْنَ ».",
+   "o": [
+    "اللَّاتِي",
+    "الَّذِينَ",
+    "اللَّذَانِ"
+   ],
+   "i": "Des femmes, au pluriel.",
+   "e": "اللَّاتِي : relatif du pluriel féminin de personnes."
+  },
+  {
+   "d": 2,
+   "q": "Écris le pronom relatif du féminin singulier.",
+   "r": [
+    "الَّتِي",
+    "التي"
+   ],
+   "i": "Il se termine par un tâ et un yâ.",
+   "e": "الَّتِي est le féminin de الَّذِي."
+  },
+  {
+   "d": 3,
+   "q": "Écris « je l'ai écrite » à propos de la lettre (كَتَبْتُ + le pronom de rappel féminin).",
+   "r": [
+    "كَتَبْتُهَا",
+    "كتبتها"
+   ],
+   "i": "Le pronom attaché pour « elle, la » est ـهَا.",
+   "e": "كَتَبْتُهَا : le ـهَا reprend la lettre (féminin)."
+  },
+  {
+   "d": 1,
+   "q": "Touche le pronom relatif.",
+   "p": "جَاءَ الرَّجُلُ *الَّذِي سَاعَدَنِي.",
+   "i": "Il relie l'homme à ce qu'on dit de lui.",
+   "e": "الَّذِي est le relatif."
+  },
+  {
+   "d": 2,
+   "q": "Touche le mot qui contient le pronom de rappel.",
+   "p": "الْبَيْتُ الَّذِي *بَنَيْتُهُ جَمِيلٌ.",
+   "i": "Cherche le pronom collé au verbe.",
+   "e": "بَنَيْتُهُ : le ـهُ reprend la maison."
+  },
+  {
+   "d": 1,
+   "q": "Remets la phrase dans l'ordre : l'homme qui a voyagé est venu.",
+   "m": [
+    "جَاءَ",
+    "الرَّجُلُ",
+    "الَّذِي",
+    "سَافَرَ"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, relatif, petite phrase.",
+   "e": "Le relatif suit directement le nom."
+  },
+  {
+   "d": 2,
+   "q": "Remets la phrase dans l'ordre : j'ai lu le livre que j'ai acheté.",
+   "m": [
+    "قَرَأْتُ",
+    "الْكِتَابَ",
+    "الَّذِي",
+    "اِشْتَرَيْتُهُ"
+   ],
+   "fin": ".",
+   "i": "Le rappel est attaché au dernier verbe.",
+   "e": "اِشْتَرَيْتُهُ : le ـهُ reprend le livre."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "رَأَيْتُ الْبِنْتَ الَّذِي سَاعَدَتْنِي.",
+   "r": [
+    "رَأَيْتُ الْبِنْتَ الَّتِي سَاعَدَتْنِي.",
+    "رَأَيْتُ الْبِنْتَ الَّتِي سَاعَدَتْنِي",
+    "رأيت البنت التي ساعدتني.",
+    "رأيت البنت التي ساعدتني"
+   ],
+   "i": "Le relatif doit s'accorder avec le nom.",
+   "e": "La fille est féminine : الَّتِي."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "الْكِتَابُ الَّذِي قَرَأْتُ مُفِيدٌ.",
+   "r": [
+    "الْكِتَابُ الَّذِي قَرَأْتُهُ مُفِيدٌ.",
+    "الْكِتَابُ الَّذِي قَرَأْتُهُ مُفِيدٌ",
+    "الكتاب الذي قرأته مفيد.",
+    "الكتاب الذي قرأته مفيد"
+   ],
+   "i": "Le livre est l'objet de « lire » : que manque-t-il ?",
+   "e": "Il faut un pronom de rappel ـهُ."
+  }
+ ],
+ "ar-kana-soeurs": [
+  {
+   "d": 1,
+   "q": "Complète : « كَانَ الطَّقْسُ ___ ».",
+   "o": [
+    "بَارِدًا",
+    "بَارِدٌ",
+    "بَارِدٍ"
+   ],
+   "i": "L'attribut de كَانَ est…",
+   "e": "Accusatif : tanwîn fatha."
+  },
+  {
+   "d": 1,
+   "q": "Quel verbe veut dire « rester » ?",
+   "o": [
+    "ظَلَّ",
+    "صَارَ",
+    "لَيْسَ"
+   ],
+   "i": "Les deux autres veulent dire « devenir » et « ne pas être ».",
+   "e": "ظَلَّ = rester."
+  },
+  {
+   "d": 1,
+   "q": "Complète : « صَارَ الْمَاءُ ___ ».",
+   "o": [
+    "سَاخِنًا",
+    "سَاخِنٌ",
+    "سَاخِنٍ"
+   ],
+   "i": "Après صَارَ, l'attribut…",
+   "e": "Accusatif : tanwîn fatha."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « ظَلَّ ___ نَائِمًا » (l'enfant).",
+   "o": [
+    "الطِّفْلُ",
+    "الطِّفْلَ",
+    "الطِّفْلِ"
+   ],
+   "i": "Le sujet de ظَلَّ garde son cas.",
+   "e": "Le sujet reste au nominatif : damma."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « لَيْسَتِ الْغُرْفَةُ ___ ».",
+   "o": [
+    "نَظِيفَةً",
+    "نَظِيفَةٌ",
+    "نَظِيفَةٍ"
+   ],
+   "i": "L'attribut de لَيْسَ.",
+   "e": "Accusatif : tanwîn fatha, même au féminin."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « كَانَ الطُّلَّابُ ___ » (appliqués).",
+   "o": [
+    "مُجْتَهِدِينَ",
+    "مُجْتَهِدُونَ",
+    "مُجْتَهِدَانِ"
+   ],
+   "i": "Pluriel masculin sain, à l'accusatif.",
+   "e": "Le pluriel masculin sain à l'accusatif : ـِينَ."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « كَانَ الْوَلَدَانِ ___ » (malades).",
+   "o": [
+    "مَرِيضَيْنِ",
+    "مَرِيضَانِ",
+    "مَرِيضًا"
+   ],
+   "i": "Duel à l'accusatif.",
+   "e": "Le duel à l'accusatif : ـَيْنِ. Le verbe, devant son sujet, reste au singulier."
+  },
+  {
+   "d": 3,
+   "q": "« مَا زَالَ الْجَوُّ حَارًّا » veut dire…",
+   "o": [
+    "Il fait encore chaud.",
+    "Il ne fait plus chaud.",
+    "Il est devenu chaud."
+   ],
+   "i": "مَا زَالَ garde l'état en cours.",
+   "e": "مَا زَالَ = être encore."
+  },
+  {
+   "d": 2,
+   "q": "Écris « elle est devenue » (de صَارَ).",
+   "r": [
+    "صَارَتْ",
+    "صارت"
+   ],
+   "i": "Ajoute ـَتْ.",
+   "e": "صَارَتْ : accompli féminin."
+  },
+  {
+   "d": 3,
+   "q": "Écris « ils sont restés » (de ظَلَّ, accompli, pluriel masculin).",
+   "r": [
+    "ظَلُّوا",
+    "ظلوا"
+   ],
+   "i": "Le pluriel masculin se termine par ـُوا ; la lettre doublée garde sa chadda.",
+   "e": "ظَلُّوا : chadda, damma, puis ـوا."
+  },
+  {
+   "d": 1,
+   "q": "Touche la sœur de كَانَ.",
+   "p": "*أَصْبَحَ الْجَوُّ بَارِدًا.",
+   "i": "C'est le premier mot.",
+   "e": "أَصْبَحَ est une sœur de كَانَ."
+  },
+  {
+   "d": 2,
+   "q": "Touche le sujet (اِسْمُ كَانَ).",
+   "p": "كَانَ *الْبَابُ مَفْتُوحًا.",
+   "i": "Il garde la damma.",
+   "e": "الْبَابُ reste au nominatif."
+  },
+  {
+   "d": 1,
+   "q": "Remets la phrase dans l'ordre : il faisait beau.",
+   "m": [
+    "كَانَ",
+    "الْجَوُّ",
+    "جَمِيلًا"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, attribut.",
+   "e": "كَانَ الْجَوُّ جَمِيلًا."
+  },
+  {
+   "d": 2,
+   "q": "Remets la phrase dans l'ordre : la porte n'est pas ouverte.",
+   "m": [
+    "لَيْسَ",
+    "الْبَابُ",
+    "مَفْتُوحًا"
+   ],
+   "fin": ".",
+   "i": "Le verbe d'abord, puis le sujet, puis l'attribut.",
+   "e": "لَيْسَ الْبَابُ مَفْتُوحًا."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "كَانَ الْجَوُّ جَمِيلٌ.",
+   "r": [
+    "كَانَ الْجَوُّ جَمِيلًا.",
+    "كَانَ الْجَوُّ جَمِيلًا",
+    "كان الجو جميلا.",
+    "كان الجو جميلا"
+   ],
+   "i": "Quel est le cas de l'attribut ?",
+   "e": "L'attribut est à l'accusatif : جَمِيلًا."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "كَانَتِ الْمَدِينَةُ هَادِئًا.",
+   "r": [
+    "كَانَتِ الْمَدِينَةُ هَادِئَةً.",
+    "كَانَتِ الْمَدِينَةُ هَادِئَةً",
+    "كانت المدينة هادئة.",
+    "كانت المدينة هادئة"
+   ],
+   "i": "L'attribut doit s'accorder avec le sujet.",
+   "e": "Sujet féminin : attribut féminin accusatif, هَادِئَةً."
+  }
+ ],
+ "ar-inna-soeurs": [
+  {
+   "d": 1,
+   "q": "Complète : « إِنَّ ___ مُفِيدٌ » (le livre).",
+   "o": [
+    "الْكِتَابَ",
+    "الْكِتَابُ",
+    "الْكِتَابِ"
+   ],
+   "i": "Le sujet suit إِنَّ.",
+   "e": "Sujet de إِنَّ : accusatif."
+  },
+  {
+   "d": 1,
+   "q": "Quelle particule veut dire « comme si » ?",
+   "o": [
+    "كَأَنَّ",
+    "لٰكِنَّ",
+    "لَعَلَّ"
+   ],
+   "i": "Elle commence par un kâf.",
+   "e": "كَأَنَّ = comme si."
+  },
+  {
+   "d": 1,
+   "q": "Complète : « إِنَّ الْكِتَابَ ___ ».",
+   "o": [
+    "مُفِيدٌ",
+    "مُفِيدًا",
+    "مُفِيدٍ"
+   ],
+   "i": "L'attribut de إِنَّ ne change pas.",
+   "e": "Attribut : nominatif."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « لَيْتَ ___ قَرِيبٌ » (la maison).",
+   "o": [
+    "الْبَيْتَ",
+    "الْبَيْتُ",
+    "الْبَيْتِ"
+   ],
+   "i": "Le sujet de لَيْتَ…",
+   "e": "Accusatif : fatha."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « لَعَلَّ ___ سَهْلٌ » (l'affaire).",
+   "o": [
+    "الْأَمْرَ",
+    "الْأَمْرُ",
+    "الْأَمْرِ"
+   ],
+   "i": "Le sujet est attiré par لَعَلَّ.",
+   "e": "Accusatif : fatha."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « عَلِمْتُ أَنَّ ___ مَرِيضَانِ » (les deux garçons).",
+   "o": [
+    "الْوَلَدَيْنِ",
+    "الْوَلَدَانِ",
+    "الْوَلَدُونَ"
+   ],
+   "i": "Le sujet est un duel à l'accusatif.",
+   "e": "Le duel à l'accusatif : ـَيْنِ."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « إِنَّ ___ مُجْتَهِدُونَ » (les enseignants).",
+   "o": [
+    "الْمُعَلِّمِينَ",
+    "الْمُعَلِّمُونَ",
+    "الْمُعَلِّمَيْنِ"
+   ],
+   "i": "Pluriel masculin sain, accusatif.",
+   "e": "Sujet de إِنَّ : ـِينَ."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase est correcte ?",
+   "o": [
+    "إِنَّ الطَّالِبَةَ مُجْتَهِدَةٌ",
+    "إِنَّ الطَّالِبَةُ مُجْتَهِدَةٌ",
+    "إِنَّ الطَّالِبَةَ مُجْتَهِدَةً"
+   ],
+   "i": "Sujet à l'accusatif, attribut au nominatif.",
+   "e": "Sujet : fatha ; attribut : tanwîn damma."
+  },
+  {
+   "d": 2,
+   "q": "Écris « en vérité, nous » (إِنَّ + le pronom « nous »).",
+   "r": [
+    "إِنَّنَا",
+    "إننا",
+    "إِنَّا",
+    "إنا"
+   ],
+   "i": "Le pronom « nous » collé est ـنَا.",
+   "e": "إِنَّنَا ou إِنَّا : le pronom se colle."
+  },
+  {
+   "d": 3,
+   "q": "Écris « peut-être qu'il » (لَعَلَّ + le pronom « il »).",
+   "r": [
+    "لَعَلَّهُ",
+    "لعله"
+   ],
+   "i": "Le pronom « il » collé est ـهُ.",
+   "e": "لَعَلَّهُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche la particule.",
+   "p": "*إِنَّ الْعِلْمَ نُورٌ.",
+   "i": "Elle ouvre la phrase.",
+   "e": "إِنَّ renforce l'affirmation."
+  },
+  {
+   "d": 2,
+   "q": "Touche le sujet à l'accusatif.",
+   "p": "لَيْتَ *الْعُطْلَةَ طَوِيلَةٌ.",
+   "i": "Il suit directement لَيْتَ.",
+   "e": "الْعُطْلَةَ : fatha."
+  },
+  {
+   "d": 1,
+   "q": "Remets la phrase dans l'ordre : en vérité, la science est utile.",
+   "m": [
+    "إِنَّ",
+    "الْعِلْمَ",
+    "نَافِعٌ"
+   ],
+   "fin": ".",
+   "i": "Particule, sujet, attribut.",
+   "e": "إِنَّ الْعِلْمَ نَافِعٌ."
+  },
+  {
+   "d": 2,
+   "q": "Remets la phrase dans l'ordre : la maison est loin, mais le chemin est beau.",
+   "m": [
+    "الْبَيْتُ بَعِيدٌ،",
+    "لٰكِنَّ",
+    "الطَّرِيقَ",
+    "جَمِيلٌ"
+   ],
+   "fin": ".",
+   "i": "Première phrase, puis لٰكِنَّ, sujet, attribut.",
+   "e": "لٰكِنَّ attire الطَّرِيقَ à l'accusatif."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "إِنَّ الْوَلَدَانِ مُجْتَهِدَانِ.",
+   "r": [
+    "إِنَّ الْوَلَدَيْنِ مُجْتَهِدَانِ.",
+    "إِنَّ الْوَلَدَيْنِ مُجْتَهِدَانِ",
+    "إن الولدين مجتهدان.",
+    "إن الولدين مجتهدان"
+   ],
+   "i": "Le duel sujet de إِنَّ change de terminaison.",
+   "e": "Sujet de إِنَّ : duel à l'accusatif ـَيْنِ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "عَلِمْتُ أَنَّ أَخُوكَ نَاجِحٌ.",
+   "r": [
+    "عَلِمْتُ أَنَّ أَخَاكَ نَاجِحٌ.",
+    "عَلِمْتُ أَنَّ أَخَاكَ نَاجِحٌ",
+    "علمت أن أخاك ناجح.",
+    "علمت أن أخاك ناجح"
+   ],
+   "i": "Le nom « frère » prend un alif à l'accusatif.",
+   "e": "Après أَنَّ : أَخَاكَ (accusatif)."
+  }
+ ]
+}

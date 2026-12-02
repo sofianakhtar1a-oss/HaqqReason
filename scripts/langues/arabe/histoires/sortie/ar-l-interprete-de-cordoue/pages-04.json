@@ -1,0 +1,916 @@
+{
+ "debut": 10,
+ "lexique": {
+  "المجلس": [
+   "l'assemblée",
+   "مَجْلِسٌ",
+   "n",
+   "assemblée, séance"
+  ],
+  "الكبير": [
+   "grand",
+   "كَبِيرٌ",
+   "a",
+   "grand"
+  ],
+  "جلس": [
+   "s'assit",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "الخليفة": [
+   "le calife",
+   "خَلِيفَةٌ",
+   "n",
+   "calife"
+  ],
+  "العلماء": [
+   "les savants",
+   "عَالِمٌ",
+   "n",
+   "savant"
+  ],
+  "والأطباء": [
+   "et les médecins",
+   "طَبِيبٌ",
+   "n",
+   "médecin"
+  ],
+  "ووقف": [
+   "et se tint",
+   "وَقَفَ",
+   "v",
+   "se tenir debout"
+  ],
+  "الشابان": [
+   "jeunes gens (les deux jeunes)",
+   "شَابٌّ",
+   "n",
+   "jeune homme"
+  ],
+  "أمامه": [
+   "devant lui",
+   "أَمَامَ",
+   "r",
+   "devant"
+  ],
+  "منهما": [
+   "d'eux deux",
+   "مِنْ",
+   "r",
+   "de"
+  ],
+  "يحمل": [
+   "portant",
+   "حَمَلَ",
+   "v",
+   "porter"
+  ],
+  "حزمة": [
+   "la liasse de",
+   "حُزْمَةٌ",
+   "n",
+   "liasse, botte"
+  ],
+  "أوراقه": [
+   "ses feuillets",
+   "وَرَقَةٌ",
+   "n",
+   "feuille"
+  ],
+  "قرأ": [
+   "lut",
+   "قَرَأَ",
+   "v",
+   "lire"
+  ],
+  "خلف": [
+   "Khalaf",
+   "خَلَفٌ",
+   "np"
+  ],
+  "أولا": [
+   "en premier",
+   "أَوَّلًا",
+   "d"
+  ],
+  "فأطربت": [
+   "et enchanta",
+   "أَطْرَبَ",
+   "v",
+   "enchanter, ravir"
+  ],
+  "العبارة": [
+   "tournure",
+   "عِبَارَةٌ",
+   "n",
+   "tournure, expression"
+  ],
+  "الأنيقة": [
+   "élégants",
+   "أَنِيقٌ",
+   "a",
+   "élégant"
+  ],
+  "الحاضرين": [
+   "les présents",
+   "حَاضِرٌ",
+   "n",
+   "présent"
+  ],
+  "وهز": [
+   "et secouèrent",
+   "هَزَّ",
+   "v",
+   "secouer, hocher"
+  ],
+  "بعضهم": [
+   "certains d'entre eux",
+   "بَعْضٌ",
+   "n",
+   "certains"
+  ],
+  "رؤوسهم": [
+   "leurs têtes",
+   "رَأْسٌ",
+   "n",
+   "tête"
+  ],
+  "إعجابا": [
+   "d'admiration",
+   "إِعْجَابٌ",
+   "n",
+   "admiration"
+  ],
+  "ولكن": [
+   "mais",
+   "لَكِنَّ",
+   "c",
+   "mais"
+  ],
+  "طبيبا": [
+   "un médecin",
+   "طَبِيبٌ",
+   "n",
+   "médecin"
+  ],
+  "مسنا": [
+   "âgé",
+   "مُسِنٌّ",
+   "a",
+   "âgé"
+  ],
+  "جلساء": [
+   "des familiers de",
+   "جَلِيسٌ",
+   "n",
+   "compagnon de séance, familier"
+  ],
+  "رفع": [
+   "leva",
+   "رَفَعَ",
+   "v",
+   "lever"
+  ],
+  "إصبعه": [
+   "son doigt",
+   "إِصْبَعٌ",
+   "n",
+   "doigt"
+  ],
+  "وسأل": [
+   "et demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "بأدب": [
+   "poliment",
+   "أَدَبٌ",
+   "n",
+   "politesse"
+  ],
+  "عفوا": [
+   "pardon",
+   "عَفْوٌ",
+   "n",
+   "pardon"
+  ],
+  "فتى": [
+   "jeune homme",
+   "فَتًى",
+   "n",
+   "jeune homme"
+  ],
+  "تقول": [
+   "tu dis",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "الدواء": [
+   "le remède",
+   "دَوَاءٌ",
+   "n",
+   "remède"
+  ],
+  "مصنوع": [
+   "fabriqué",
+   "مَصْنُوعٌ",
+   "a",
+   "fabriqué"
+  ],
+  "الشيح": [
+   "l'armoise",
+   "شِيحٌ",
+   "n",
+   "armoise"
+  ],
+  "وأنا": [
+   "et moi",
+   "وَأَنَا",
+   "p",
+   "et moi"
+  ],
+  "أر": [
+   "vu",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "ينفع": [
+   "soigner, être utile contre",
+   "نَفَعَ",
+   "v",
+   "être utile"
+  ],
+  "لدغة": [
+   "la morsure de",
+   "لَدْغَةٌ",
+   "n",
+   "morsure, piqûre"
+  ],
+  "الأفعى": [
+   "la vipère",
+   "أَفْعًى",
+   "n",
+   "vipère"
+  ],
+  "قط": [
+   "jamais",
+   "قَطُّ",
+   "d"
+  ],
+  "تلعثم": [
+   "balbutia",
+   "تَلَعْثَمَ",
+   "v",
+   "balbutier"
+  ],
+  "واحمرت": [
+   "et rougirent",
+   "احْمَرَّ",
+   "v",
+   "rougir"
+  ],
+  "أذناه": [
+   "ses oreilles",
+   "أُذُنٌ",
+   "n",
+   "oreille"
+  ],
+  "قال": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "أقرب": [
+   "le plus proche",
+   "أَقْرَبُ",
+   "a",
+   "plus proche"
+  ],
+  "كلمة": [
+   "un mot",
+   "كَلِمَةٌ",
+   "n",
+   "mot"
+  ],
+  "وجدتها": [
+   "que j'ai trouvé",
+   "وَجَدَ",
+   "v",
+   "trouver"
+  ],
+  "مولاي": [
+   "monseigneur",
+   "مَوْلًى",
+   "n",
+   "seigneur"
+  ],
+  "يحيى": [
+   "Yaḥyā (prénom)",
+   "يَحْيَى",
+   "np"
+  ],
+  "فصله": [
+   "son chapitre",
+   "فَصْلٌ",
+   "n",
+   "chapitre"
+  ],
+  "بصوت": [
+   "d'une voix",
+   "صَوْتٌ",
+   "n",
+   "voix"
+  ],
+  "هادئ": [
+   "calme",
+   "هَادِئٌ",
+   "a",
+   "calme, paisible"
+  ],
+  "وعند": [
+   "et à",
+   "عِنْدَ",
+   "r",
+   "chez, au moment de"
+  ],
+  "إخيون": [
+   "ikhyūn (mot grec)",
+   "إِخْيُونُ",
+   "n"
+  ],
+  "توقف": [
+   "s'arrêta",
+   "تَوَقَّفَ",
+   "v",
+   "s'arrêter"
+  ],
+  "وشرح": [
+   "et expliqua",
+   "شَرَحَ",
+   "v",
+   "expliquer"
+  ],
+  "للخليفة": [
+   "au calife",
+   "خَلِيفَةٌ",
+   "n",
+   "calife"
+  ],
+  "تتبع": [
+   "avait suivi",
+   "تَتَبَّعَ",
+   "v",
+   "suivre à la trace"
+  ],
+  "أثر": [
+   "la trace de",
+   "أَثَرٌ",
+   "n",
+   "trace"
+  ],
+  "النبتة": [
+   "la plante",
+   "نَبْتَةٌ",
+   "n",
+   "plante"
+  ],
+  "جبل": [
+   "une montagne",
+   "جَبَلٌ",
+   "n",
+   "montagne"
+  ],
+  "بعيد": [
+   "lointaine",
+   "بَعِيدٌ",
+   "a",
+   "lointain"
+  ],
+  "وقال": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "وشهدت": [
+   "et j'ai été témoin de, j'ai vu",
+   "شَهِدَ",
+   "v",
+   "être témoin"
+  ],
+  "عرفتها": [
+   "l'a reconnue",
+   "عَرَفَ",
+   "v",
+   "connaître, reconnaître"
+  ],
+  "عجوز": [
+   "vieux",
+   "عَجُوزٌ",
+   "a",
+   "vieux, âgé"
+  ],
+  "بأصابعها": [
+   "avec ses doigts",
+   "إِصْبَعٌ",
+   "n",
+   "doigt"
+  ],
+  "أراها": [
+   "je la vois",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "بعيني": [
+   "de mes yeux",
+   "عَيْنٌ",
+   "n",
+   "œil"
+  ],
+  "فاقتنعت": [
+   "alors je me suis convaincu",
+   "اقْتَنَعَ",
+   "v",
+   "se convaincre"
+  ],
+  "بأن": [
+   "que",
+   "بِأَنَّ",
+   "c",
+   "que"
+  ],
+  "الأمانة": [
+   "la probité",
+   "أَمَانَةٌ",
+   "n",
+   "probité, fidélité"
+  ],
+  "أترك": [
+   "je laisse",
+   "تَرَكَ",
+   "v",
+   "laisser"
+  ],
+  "الكلمة": [
+   "le mot",
+   "كَلِمَةٌ",
+   "n",
+   "mot"
+  ],
+  "كما": [
+   "comme",
+   "كَمَا",
+   "c",
+   "comme"
+  ],
+  "وأصفها": [
+   "et la décrive",
+   "وَصَفَ",
+   "v",
+   "décrire"
+  ],
+  "للقارئ": [
+   "au lecteur",
+   "قَارِئٌ",
+   "n",
+   "lecteur"
+  ],
+  "يعرفها": [
+   "la reconnaisse",
+   "عَرَفَ",
+   "v",
+   "connaître, reconnaître"
+  ],
+  "بنفسه": [
+   "de lui-même",
+   "نَفْسٌ",
+   "n",
+   "soi, âme"
+  ],
+  "سكت": [
+   "se tut",
+   "سَكَتَ",
+   "v",
+   "se taire"
+  ],
+  "حسن": [
+   "bon",
+   "حَسَنٌ",
+   "a",
+   "bon"
+  ],
+  "أسرع": [
+   "est prompt",
+   "أَسْرَعَ",
+   "v",
+   "se hâter"
+  ],
+  "الكلام": [
+   "la parole",
+   "كَلَامٌ",
+   "n",
+   "parole"
+  ],
+  "وأحسن": [
+   "et meilleur",
+   "أَحْسَنُ",
+   "a",
+   "meilleur"
+  ],
+  "أبطأ": [
+   "est lent",
+   "أَبْطَأَ",
+   "v",
+   "tarder, être lent"
+  ],
+  "البحث": [
+   "la recherche",
+   "بَحْثٌ",
+   "n",
+   "recherche"
+  ],
+  "فالأول": [
+   "quant au premier",
+   "أَوَّلُ",
+   "a",
+   "premier"
+  ],
+  "ندعوه": [
+   "nous l'inviterons",
+   "دَعَا",
+   "v",
+   "inviter, appeler"
+  ],
+  "مجالس": [
+   "les séances de",
+   "مَجْلِسٌ",
+   "n",
+   "séance, assemblée"
+  ],
+  "الشعر": [
+   "la poésie",
+   "شِعْرٌ",
+   "n",
+   "poésie"
+  ],
+  "والثاني": [
+   "et le second",
+   "ثَانٍ",
+   "a",
+   "second"
+  ],
+  "نسلمه": [
+   "nous lui confierons",
+   "سَلَّمَ",
+   "v",
+   "remettre, confier"
+  ],
+  "كتاب": [
+   "un livre",
+   "كِتَابٌ",
+   "n",
+   "livre"
+  ],
+  "الطب": [
+   "la médecine",
+   "طِبٌّ",
+   "n",
+   "médecine"
+  ],
+  "كله": [
+   "tout entière",
+   "كُلٌّ",
+   "n",
+   "tout"
+  ],
+  "وابتسم": [
+   "et sourit",
+   "ابْتَسَمَ",
+   "v",
+   "sourire"
+  ],
+  "المرة": [
+   "la fois",
+   "مَرَّةٌ",
+   "n",
+   "fois"
+  ],
+  "ابتسامة": [
+   "un sourire",
+   "ابْتِسَامَةٌ",
+   "n",
+   "sourire"
+  ],
+  "صادقة": [
+   "sincère",
+   "صَادِقٌ",
+   "a",
+   "sincère"
+  ],
+  "واقترب": [
+   "et s'approcha",
+   "اقْتَرَبَ",
+   "v",
+   "s'approcher"
+  ],
+  "وهمس": [
+   "et murmura",
+   "هَمَسَ",
+   "v",
+   "murmurer"
+  ],
+  "علمني": [
+   "apprends-moi",
+   "عَلَّمَ",
+   "v",
+   "enseigner"
+  ],
+  "أنتظر": [
+   "j'attende",
+   "انْتَظَرَ",
+   "v",
+   "attendre"
+  ],
+  "وسأعلمك": [
+   "et je t'apprendrai",
+   "عَلَّمَ",
+   "v",
+   "enseigner"
+  ],
+  "تكتب": [
+   "tu écrives",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "بسرعة": [
+   "vite",
+   "سُرْعَةٌ",
+   "n",
+   "vitesse"
+  ],
+  "وفي": [
+   "et dans",
+   "وَفِي",
+   "r",
+   "dans"
+  ],
+  "المساء": [
+   "le soir",
+   "مَسَاءٌ",
+   "n",
+   "soir"
+  ],
+  "زار": [
+   "rendit visite à",
+   "زَارَ",
+   "v",
+   "visiter"
+  ],
+  "الشيخ": [
+   "le vieillard",
+   "شَيْخٌ",
+   "n",
+   "vieillard, cheikh"
+  ],
+  "بشيرا": [
+   "Bashīr",
+   "بَشِيرٌ",
+   "np"
+  ],
+  "ووضع": [
+   "et déposa",
+   "وَضَعَ",
+   "v",
+   "poser"
+  ],
+  "يديه": [
+   "ses deux mains",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "نسخة": [
+   "une copie",
+   "نُسْخَةٌ",
+   "n",
+   "copie"
+  ],
+  "الفصل": [
+   "le chapitre",
+   "فَصْلٌ",
+   "n",
+   "chapitre"
+  ],
+  "السابع": [
+   "septième",
+   "سَابِعٌ",
+   "a",
+   "septième"
+  ],
+  "فقرأها": [
+   "et la lut",
+   "قَرَأَ",
+   "v",
+   "lire"
+  ],
+  "العجوز": [
+   "vieux",
+   "عَجُوزٌ",
+   "a",
+   "vieux"
+  ],
+  "كالثمرة": [
+   "comme le fruit",
+   "ثَمَرَةٌ",
+   "n",
+   "fruit"
+  ],
+  "بني": [
+   "mon fils",
+   "ابْنٌ",
+   "n",
+   "fils"
+  ],
+  "موسم": [
+   "une saison",
+   "مَوْسِمٌ",
+   "n",
+   "saison"
+  ],
+  "ومن": [
+   "et celui qui",
+   "مَنْ",
+   "p",
+   "qui"
+  ],
+  "قطفها": [
+   "la cueille",
+   "قَطَفَ",
+   "v",
+   "cueillir"
+  ],
+  "نضجها": [
+   "sa maturité",
+   "نُضْجٌ",
+   "n",
+   "maturité"
+  ],
+  "ذاق": [
+   "goûte",
+   "ذَاقَ",
+   "v",
+   "goûter"
+  ],
+  "المرارة": [
+   "l'amertume",
+   "مَرَارَةٌ",
+   "n",
+   "amertume"
+  ],
+  "نسيها": [
+   "l'oublie",
+   "نَسِيَ",
+   "v",
+   "oublier"
+  ],
+  "غصنها": [
+   "sa branche",
+   "غُصْنٌ",
+   "n",
+   "branche"
+  ],
+  "حرم": [
+   "prive",
+   "حَرَمَ",
+   "v",
+   "priver"
+  ],
+  "نفسه": [
+   "lui-même",
+   "نَفْسٌ",
+   "n",
+   "soi, âme"
+  ],
+  "حلاوتها": [
+   "sa douceur",
+   "حَلَاوَةٌ",
+   "n",
+   "douceur"
+  ],
+  "وخرج": [
+   "et sortirent",
+   "خَرَجَ",
+   "v",
+   "sortir"
+  ],
+  "الشارع": [
+   "la rue",
+   "شَارِعٌ",
+   "n",
+   "rue"
+  ],
+  "والقمر": [
+   "et la lune",
+   "قَمَرٌ",
+   "n",
+   "lune"
+  ],
+  "قرطبة": [
+   "Cordoue",
+   "قُرْطُبَةُ",
+   "np"
+  ],
+  "بيضاء": [
+   "blanc",
+   "أَبْيَضُ",
+   "a",
+   "blanc"
+  ],
+  "تحتاج": [
+   "a besoin",
+   "احْتَاجَ",
+   "v",
+   "avoir besoin"
+  ],
+  "ترجمة": [
+   "traduction",
+   "تَرْجَمَةٌ",
+   "n",
+   "traduction"
+  ]
+ },
+ "pages": [
+  {
+   "p": [
+    [
+     {
+      "ar": "فِي الْمَجْلِسِ الْكَبِيرِ جَلَسَ الْخَلِيفَةُ بَيْنَ الْعُلَمَاءِ وَالْأَطِبَّاءِ، وَوَقَفَ الشَّابَّانِ أَمَامَهُ، كُلٌّ مِنْهُمَا يَحْمِلُ حُزْمَةَ أَوْرَاقِهِ.",
+      "fr": "Dans la grande assemblée, le calife siégeait parmi les savants et les médecins, et les deux jeunes gens se tenaient devant lui, chacun portant sa liasse de feuillets."
+     },
+     {
+      "ar": "قَرَأَ خَلَفٌ أَوَّلًا، فَأَطْرَبَتِ الْعِبَارَةُ الْأَنِيقَةُ الْحَاضِرِينَ، وَهَزَّ بَعْضُهُمْ رُؤُوسَهُمْ إِعْجَابًا.",
+      "fr": "Khalaf lut le premier, et la tournure élégante enchanta l'assistance ; certains hochaient la tête d'admiration."
+     },
+     {
+      "ar": "وَلَكِنَّ طَبِيبًا مُسِنًّا مِنْ جُلَسَاءِ الْخَلِيفَةِ رَفَعَ إِصْبَعَهُ وَسَأَلَ بِأَدَبٍ: «عَفْوًا يَا فَتَى، تَقُولُ إِنَّ هَذَا الدَّوَاءَ مَصْنُوعٌ مِنَ الشِّيحِ؛ وَأَنَا لَمْ أَرَ الشِّيحَ يَنْفَعُ مِنْ لَدْغَةِ الْأَفْعَى قَطُّ».",
+      "fr": "Mais un médecin âgé, parmi les familiers du calife, leva le doigt et demanda poliment : « Pardon, jeune homme, tu dis que ce remède est fait d'armoise ; or je n'ai jamais vu l'armoise soigner une morsure de vipère. »",
+      "g": {
+       "الشيح#2": [
+        "l'armoise",
+        "شِيحٌ",
+        "n",
+        "armoise"
+       ]
+      }
+     },
+     {
+      "ar": "تَلَعْثَمَ خَلَفٌ وَاحْمَرَّتْ أُذُنَاهُ، ثُمَّ قَالَ: «إِنَّهَا أَقْرَبُ كَلِمَةٍ وَجَدْتُهَا يَا مَوْلَايَ».",
+      "fr": "Khalaf balbutia, ses oreilles rougirent, puis il dit : « C'était le mot le plus proche que j'aie trouvé, monseigneur. »",
+      "g": {
+       "إنها": [
+        "c'est (elle)",
+        "إِنَّ",
+        "x",
+        "certes"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ قَرَأَ يَحْيَى فَصْلَهُ بِصَوْتٍ هَادِئٍ، وَعِنْدَ كَلِمَةِ «إِخْيُونُ» تَوَقَّفَ وَشَرَحَ لِلْخَلِيفَةِ كَيْفَ تَتَبَّعَ أَثَرَ النَّبْتَةِ إِلَى جَبَلٍ بَعِيدٍ.",
+      "fr": "Puis Yaḥyā lut son chapitre d'une voix tranquille ; au mot « ikhyūn », il s'arrêta et expliqua au calife comment il avait suivi la trace de la plante jusqu'à une montagne lointaine."
+     },
+     {
+      "ar": "وَقَالَ: «وَشَهِدْتُ كَيْفَ عَرَفَتْهَا عَجُوزٌ بِأَصَابِعِهَا قَبْلَ أَنْ أَرَاهَا أَنَا بِعَيْنَيَّ، فَاقْتَنَعْتُ بِأَنَّ الْأَمَانَةَ أَنْ أَتْرُكَ الْكَلِمَةَ كَمَا هِيَ، وَأَصِفَهَا لِلْقَارِئِ حَتَّى يَعْرِفَهَا بِنَفْسِهِ».",
+      "fr": "Il dit : « J'ai vu comment une vieille femme l'a reconnue avec ses doigts avant que je ne la voie de mes yeux ; je me suis donc convaincu que la probité consistait à laisser le mot tel quel et à le décrire au lecteur, pour qu'il le reconnaisse de lui-même. »"
+     },
+     {
+      "ar": "سَكَتَ الْمَجْلِسُ، ثُمَّ قَالَ الْخَلِيفَةُ: «حَسَنٌ مَنْ أَسْرَعَ فِي الْكَلَامِ، وَأَحْسَنُ مِنْهُ مَنْ أَبْطَأَ فِي الْبَحْثِ. فَالْأَوَّلُ نَدْعُوهُ إِلَى مَجَالِسِ الشِّعْرِ، وَالثَّانِي نُسَلِّمُهُ كِتَابَ الطِّبِّ كُلَّهُ».",
+      "fr": "L'assemblée fit silence, puis le calife dit : « Bon est celui qui est prompt à parler, meilleur celui qui est lent à chercher. Le premier, nous l'inviterons aux soirées de poésie ; le second, nous lui confierons tout le livre de médecine. »"
+     },
+     {
+      "ar": "وَابْتَسَمَ خَلَفٌ هَذِهِ الْمَرَّةَ ابْتِسَامَةً صَادِقَةً، وَاقْتَرَبَ مِنْ يَحْيَى وَهَمَسَ: «عَلِّمْنِي كَيْفَ أَنْتَظِرُ، وَسَأُعَلِّمُكَ كَيْفَ تَكْتُبُ بِسُرْعَةٍ».",
+      "fr": "Cette fois Khalaf sourit d'un sourire sincère, s'approcha de Yaḥyā et murmura : « Apprends-moi à attendre, et je t'apprendrai à écrire vite. »"
+     },
+     {
+      "ar": "وَفِي الْمَسَاءِ زَارَ يَحْيَى الشَّيْخَ بَشِيرًا وَوَضَعَ بَيْنَ يَدَيْهِ نُسْخَةً مِنَ الْفَصْلِ السَّابِعِ؛ فَقَرَأَهَا الْعَجُوزُ وَقَالَ: «الْكَلِمَةُ كَالثَّمَرَةِ يَا بُنَيَّ: لَهَا مَوْسِمٌ، وَمَنْ قَطَفَهَا قَبْلَ نُضْجِهَا ذَاقَ الْمَرَارَةَ، وَمَنْ نَسِيَهَا عَلَى غُصْنِهَا حَرَمَ نَفْسَهُ حَلَاوَتَهَا».",
+      "fr": "Le soir, Yaḥyā rendit visite au cheikh Bashīr et déposa devant lui une copie du septième chapitre ; le vieil homme la lut et dit : « Le mot est comme le fruit, mon fils : il a sa saison ; qui le cueille avant sa maturité goûte l'amertume, et qui l'oublie sur sa branche se prive de sa douceur. »"
+     },
+     {
+      "ar": "وَخَرَجَ يَحْيَى إِلَى الشَّارِعِ، وَالْقَمَرُ فَوْقَ قُرْطُبَةَ كَلِمَةٌ بَيْضَاءُ لَا تَحْتَاجُ إِلَى تَرْجَمَةٍ.",
+      "fr": "Yaḥyā sortit dans la rue ; au-dessus de Cordoue, la lune était un mot blanc qui n'a besoin d'aucune traduction."
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الْعَاشِرُ: مَجْلِسُ الْخَلِيفَةِ",
+   "titreFr": "Chapitre 10 : L'audience du calife"
+  }
+ ]
+}

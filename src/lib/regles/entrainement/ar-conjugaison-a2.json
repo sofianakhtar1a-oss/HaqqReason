@@ -1,0 +1,805 @@
+{
+ "ar-futur": [
+  {
+   "d": 1,
+   "q": "« J'écrirai » se dit…",
+   "o": [
+    "سَأَكْتُبُ",
+    "سَيَكْتُبُ",
+    "سَنَكْتُبُ"
+   ],
+   "i": "Le préfixe de « je » est أَ.",
+   "e": "سَـ + أَكْتُبُ."
+  },
+  {
+   "d": 1,
+   "q": "« Nous étudierons » se dit…",
+   "o": [
+    "سَنَدْرُسُ",
+    "سَأَدْرُسُ",
+    "سَتَدْرُسُ"
+   ],
+   "i": "Le préfixe de « nous » est un nûn.",
+   "e": "سَـ + نَدْرُسُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe au futur.",
+   "p": "الْوَلَدُ *سَيَذْهَبُ إِلَى الْمَسْجِدِ غَدًا.",
+   "i": "Il commence par un petit mot collé.",
+   "e": "سَيَذْهَبُ : سَـ + يَذْهَبُ."
+  },
+  {
+   "d": 1,
+   "q": "Écris « il ira » (les harakat sont facultatives).",
+   "r": [
+    "سَيَذْهَبُ",
+    "سيذهب"
+   ],
+   "i": "سَـ + le présent de « il ».",
+   "e": "سَيَذْهَبُ."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "سَأَفْتَحُ",
+    "الْبَابَ",
+    "غَدًا"
+   ],
+   "fin": ".",
+   "i": "Le verbe est en tête.",
+   "e": "سَأَفْتَحُ الْبَابَ غَدًا : « j'ouvrirai la porte demain »."
+  },
+  {
+   "d": 2,
+   "q": "« Elle ouvrira » se dit…",
+   "o": [
+    "سَتَفْتَحُ",
+    "سَيَفْتَحُ",
+    "سَأَفْتَحُ"
+   ],
+   "i": "Le préfixe de « elle » est un tâ.",
+   "e": "سَـ + تَفْتَحُ."
+  },
+  {
+   "d": 2,
+   "q": "Quelle forme est correcte ?",
+   "o": [
+    "سَوْفَ أَذْهَبُ",
+    "سَوْفَ أَذْهَبَ",
+    "سَوْفَ ذَهَبْتُ"
+   ],
+   "i": "Après سَوْفَ, le verbe garde sa damma finale.",
+   "e": "سَوْفَ + inaccompli à la damma."
+  },
+  {
+   "d": 2,
+   "q": "Écris « nous boirons » (les harakat sont facultatives).",
+   "r": [
+    "سَنَشْرَبُ",
+    "سنشرب"
+   ],
+   "i": "سَـ + le présent de « nous ».",
+   "e": "سَنَشْرَبُ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : le verbe ne s'accorde pas avec « je ».",
+   "f": "أَنَا سَيَكْتُبُ الدَّرْسَ غَدًا",
+   "r": [
+    "أَنَا سَأَكْتُبُ الدَّرْسَ غَدًا",
+    "سَأَكْتُبُ الدَّرْسَ غَدًا",
+    "أنا سأكتب الدرس غدا",
+    "سأكتب الدرس غدا"
+   ],
+   "i": "Le préfixe doit aller avec « je ».",
+   "e": "سَأَكْتُبُ : أَ = je."
+  },
+  {
+   "d": 2,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "سَوْفَ",
+    "تَدْرُسُ",
+    "فَاطِمَةُ",
+    "غَدًا"
+   ],
+   "fin": ".",
+   "i": "سَوْفَ s'écrit à part, avant le verbe.",
+   "e": "سَوْفَ تَدْرُسُ فَاطِمَةُ غَدًا : « Fatima étudiera demain »."
+  },
+  {
+   "d": 3,
+   "q": "Que veut dire سَوْفَ نَزُورُ جَدِّي ?",
+   "o": [
+    "Nous rendrons visite à mon grand-père.",
+    "Nous avons rendu visite à mon grand-père.",
+    "Je rendrai visite à mon grand-père."
+   ],
+   "i": "Cherche le futur et le pronom « nous ».",
+   "e": "سَوْفَ + نَزُورُ = nous rendrons visite."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase est au futur ?",
+   "o": [
+    "سَأَذْهَبُ",
+    "ذَهَبْتُ",
+    "لَا أَذْهَبُ"
+   ],
+   "i": "Le futur commence par سَـ.",
+   "e": "سَأَذْهَبُ."
+  },
+  {
+   "d": 3,
+   "q": "Écris « tu étudieras » (à un garçon) (les harakat sont facultatives).",
+   "r": [
+    "سَتَدْرُسُ",
+    "ستدرس"
+   ],
+   "i": "سَـ + le présent de « tu ».",
+   "e": "سَتَدْرُسُ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : on veut dire « nous irons au marché ».",
+   "f": "سَوْفَ ذَهَبْنَا إِلَى السُّوقِ",
+   "r": [
+    "سَوْفَ نَذْهَبُ إِلَى السُّوقِ",
+    "سَنَذْهَبُ إِلَى السُّوقِ",
+    "سوف نذهب إلى السوق",
+    "سنذهب إلى السوق"
+   ],
+   "i": "Après سَوْفَ, on met l'inaccompli.",
+   "e": "سَوْفَ نَذْهَبُ."
+  },
+  {
+   "d": 3,
+   "q": "Touche les deux façons d'annoncer le futur.",
+   "p": "الطَّالِبُ *سَيَدْرُسُ غَدًا وَالْمُعَلِّمُ *سَوْفَ يَشْرَحُ الدَّرْسَ.",
+   "i": "L'une est collée au verbe, l'autre est un mot à part.",
+   "e": "سَيَدْرُسُ (سَـ collé) et سَوْفَ يَشْرَحُ (سَوْفَ séparé)."
+  }
+ ],
+ "ar-lam-apocope": [
+  {
+   "d": 1,
+   "q": "« Il n'a pas ouvert » se dit…",
+   "o": [
+    "لَمْ يَفْتَحْ",
+    "لَمْ فَتَحَ",
+    "لَمْ يَفْتَحُ"
+   ],
+   "i": "Après لَمْ, le verbe est à l'inaccompli, sans sa damma.",
+   "e": "لَمْ + يَفْتَحْ."
+  },
+  {
+   "d": 1,
+   "q": "« Tu n'as pas bu » (à un garçon) se dit…",
+   "o": [
+    "لَمْ تَشْرَبْ",
+    "لَمْ شَرِبْتَ",
+    "لَنْ تَشْرَبَ"
+   ],
+   "i": "Prends le présent et mets un soukoun à la fin.",
+   "e": "لَمْ تَشْرَبْ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe à l'apocopé.",
+   "p": "لَمْ *تَدْرُسْ فَاطِمَةُ أَمْسِ.",
+   "i": "Le verbe est juste après لَمْ.",
+   "e": "تَدْرُسْ : soukoun final."
+  },
+  {
+   "d": 1,
+   "q": "Écris « je n'ai pas écrit » (les harakat sont facultatives).",
+   "r": [
+    "لَمْ أَكْتُبْ",
+    "لم أكتب"
+   ],
+   "i": "لَمْ + le présent de « je ».",
+   "e": "لَمْ أَكْتُبْ."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "لَمْ",
+    "أَذْهَبْ",
+    "إِلَى",
+    "السُّوقِ"
+   ],
+   "fin": ".",
+   "i": "La particule précède le verbe.",
+   "e": "لَمْ أَذْهَبْ إِلَى السُّوقِ : « je ne suis pas allé au marché »."
+  },
+  {
+   "d": 2,
+   "q": "« Elle n'a pas ouvert la porte » se dit…",
+   "o": [
+    "لَمْ تَفْتَحِ الْبَابَ",
+    "لَمْ تَفْتَحُ الْبَابَ",
+    "لَمْ فَتَحَتِ الْبَابَ"
+   ],
+   "i": "Devant الْـ, le soukoun devient une kasra.",
+   "e": "لَمْ تَفْتَحِ الْبَابَ."
+  },
+  {
+   "d": 2,
+   "q": "« Nous n'avons pas mangé » se dit…",
+   "o": [
+    "لَمْ نَأْكُلْ",
+    "لَمْ نَأْكُلُ",
+    "لَمْ أَكَلْنَا"
+   ],
+   "i": "Prends le présent de « nous » et enlève la damma.",
+   "e": "لَمْ نَأْكُلْ."
+  },
+  {
+   "d": 2,
+   "q": "Écris « il n'a pas bu » (les harakat sont facultatives).",
+   "r": [
+    "لَمْ يَشْرَبْ",
+    "لم يشرب"
+   ],
+   "i": "لَمْ + يَشْرَبْ.",
+   "e": "لَمْ يَشْرَبْ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : après لَمْ, le verbe ne doit pas être à l'accompli.",
+   "f": "لَمْ كَتَبَ الْوَلَدُ الدَّرْسَ",
+   "r": [
+    "لَمْ يَكْتُبِ الْوَلَدُ الدَّرْسَ",
+    "لم يكتب الولد الدرس"
+   ],
+   "i": "Remets le verbe à l'inaccompli.",
+   "e": "لَمْ يَكْتُبِ : apocopé avec kasra devant الْـ."
+  },
+  {
+   "d": 2,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "لَمْ",
+    "يَذْهَبِ",
+    "الطَّالِبُ",
+    "إِلَى",
+    "الْمَدْرَسَةِ"
+   ],
+   "fin": ".",
+   "i": "Particule, verbe, sujet, complément.",
+   "e": "لَمْ يَذْهَبِ الطَّالِبُ إِلَى الْمَدْرَسَةِ : « l'élève n'est pas allé à l'école »."
+  },
+  {
+   "d": 3,
+   "q": "Dans لَمْ يَكْتُبِ الْوَلَدُ, pourquoi la kasra sous le bâ ?",
+   "o": [
+    "Pour éviter deux soukouns de suite devant الْـ.",
+    "Parce que le sujet est féminin.",
+    "Parce que le verbe est à l'accompli."
+   ],
+   "i": "Regarde le mot qui suit.",
+   "e": "Le soukoun de l'apocopé devient une kasra devant الْـ."
+  },
+  {
+   "d": 3,
+   "q": "« Je n'ai pas ouvert la porte » se dit…",
+   "o": [
+    "لَمْ أَفْتَحِ الْبَابَ",
+    "لَمْ أَفْتَحُ الْبَابَ",
+    "لَمْ فَتَحْتُ الْبَابَ"
+   ],
+   "i": "L'apocopé devant الْـ prend une kasra.",
+   "e": "لَمْ أَفْتَحِ الْبَابَ."
+  },
+  {
+   "d": 3,
+   "q": "Écris « nous n'avons pas écrit » (les harakat sont facultatives).",
+   "r": [
+    "لَمْ نَكْتُبْ",
+    "لم نكتب"
+   ],
+   "i": "لَمْ + le présent de « nous » sans damma.",
+   "e": "لَمْ نَكْتُبْ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : on veut dire « Fatima ne s'est pas assise ici ».",
+   "f": "لَمْ جَلَسَتْ فَاطِمَةُ هُنَا",
+   "r": [
+    "لَمْ تَجْلِسْ فَاطِمَةُ هُنَا",
+    "لم تجلس فاطمة هنا"
+   ],
+   "i": "Après لَمْ, il faut l'inaccompli.",
+   "e": "لَمْ تَجْلِسْ."
+  },
+  {
+   "d": 3,
+   "q": "Touche les deux verbes à l'apocopé.",
+   "p": "لَمْ *يَدْرُسْ أَحْمَدُ، لَمْ *يَكْتُبْ شَيْئًا.",
+   "i": "Chacun suit un لَمْ.",
+   "e": "يَدْرُسْ et يَكْتُبْ."
+  }
+ ],
+ "ar-lan-subjonctif": [
+  {
+   "d": 1,
+   "q": "« Il n'ira pas » se dit…",
+   "o": [
+    "لَنْ يَذْهَبَ",
+    "لَنْ يَذْهَبْ",
+    "لَنْ يَذْهَبُ"
+   ],
+   "i": "Après لَنْ, la fin du verbe est une fatha.",
+   "e": "لَنْ + يَذْهَبَ."
+  },
+  {
+   "d": 1,
+   "q": "« Je n'écrirai pas » se dit…",
+   "o": [
+    "لَنْ أَكْتُبَ",
+    "لَمْ أَكْتُبْ",
+    "لَنْ أَكْتُبُ"
+   ],
+   "i": "Il s'agit de l'avenir.",
+   "e": "لَنْ + أَكْتُبَ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe au subjonctif.",
+   "p": "لَنْ *تَجْلِسَ فَاطِمَةُ هُنَا.",
+   "i": "Il se termine par une fatha.",
+   "e": "تَجْلِسَ."
+  },
+  {
+   "d": 1,
+   "q": "Écris « il n'ouvrira pas » (les harakat sont facultatives).",
+   "r": [
+    "لَنْ يَفْتَحَ",
+    "لن يفتح"
+   ],
+   "i": "لَنْ + le présent de « il ».",
+   "e": "لَنْ يَفْتَحَ."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "لَنْ",
+    "أَشْرَبَ",
+    "الْقَهْوَةَ"
+   ],
+   "fin": ".",
+   "i": "La particule précède le verbe.",
+   "e": "لَنْ أَشْرَبَ الْقَهْوَةَ : « je ne boirai pas de café »."
+  },
+  {
+   "d": 2,
+   "q": "« Nous n'étudierons pas » se dit…",
+   "o": [
+    "لَنْ نَدْرُسَ",
+    "لَمْ نَدْرُسْ",
+    "لَنْ نَدْرُسُ"
+   ],
+   "i": "Le futur nié se termine par une fatha.",
+   "e": "لَنْ نَدْرُسَ."
+  },
+  {
+   "d": 2,
+   "q": "« Elle ne mangera pas » se dit…",
+   "o": [
+    "لَنْ تَأْكُلَ",
+    "لَنْ تَأْكُلْ",
+    "لَنْ تَأْكُلُ"
+   ],
+   "i": "Après لَنْ, fatha.",
+   "e": "لَنْ تَأْكُلَ."
+  },
+  {
+   "d": 2,
+   "q": "Écris « tu n'iras pas » (à un garçon) (les harakat sont facultatives).",
+   "r": [
+    "لَنْ تَذْهَبَ",
+    "لن تذهب"
+   ],
+   "i": "لَنْ + le présent de « tu ».",
+   "e": "لَنْ تَذْهَبَ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : on veut dire « je n'irai pas au marché ».",
+   "f": "لَنْ ذَهَبْتُ إِلَى السُّوقِ",
+   "r": [
+    "لَنْ أَذْهَبَ إِلَى السُّوقِ",
+    "لن أذهب إلى السوق"
+   ],
+   "i": "Après لَنْ, il faut l'inaccompli.",
+   "e": "لَنْ أَذْهَبَ."
+  },
+  {
+   "d": 2,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "لَنْ",
+    "يَفْتَحَ",
+    "الْمُعَلِّمُ",
+    "الْبَابَ"
+   ],
+   "fin": ".",
+   "i": "Particule, verbe, sujet, complément.",
+   "e": "لَنْ يَفْتَحَ الْمُعَلِّمُ الْبَابَ : « le maître n'ouvrira pas la porte »."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase dit « il n'écrira pas » ?",
+   "o": [
+    "لَنْ يَكْتُبَ",
+    "لَمْ يَكْتُبْ",
+    "مَا كَتَبَ"
+   ],
+   "i": "Il s'agit du futur.",
+   "e": "لَنْ : futur nié."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase est correcte ?",
+   "o": [
+    "لَنْ يَأْكُلَ الْوَلَدُ الطَّعَامَ",
+    "لَنْ يَأْكُلُ الْوَلَدُ الطَّعَامَ",
+    "لَنْ أَكَلَ الْوَلَدُ الطَّعَامَ"
+   ],
+   "i": "Après لَنْ, le verbe est à l'inaccompli avec fatha.",
+   "e": "لَنْ يَأْكُلَ."
+  },
+  {
+   "d": 3,
+   "q": "Écris « je ne m'assiérai pas » (les harakat sont facultatives).",
+   "r": [
+    "لَنْ أَجْلِسَ",
+    "لن أجلس"
+   ],
+   "i": "لَنْ + le présent de « je », avec fatha.",
+   "e": "لَنْ أَجْلِسَ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : on veut dire « Fatima n'écrira pas la lettre ».",
+   "f": "لَنْ كَتَبَتْ فَاطِمَةُ الرِّسَالَةَ",
+   "r": [
+    "لَنْ تَكْتُبَ فَاطِمَةُ الرِّسَالَةَ",
+    "لن تكتب فاطمة الرسالة"
+   ],
+   "i": "Après لَنْ, il faut l'inaccompli.",
+   "e": "لَنْ تَكْتُبَ."
+  },
+  {
+   "d": 3,
+   "q": "Touche les deux verbes au subjonctif.",
+   "p": "لَنْ *نَدْخُلَ، لَنْ *نَجْلِسَ هُنَا.",
+   "i": "Chaque verbe suit un لَنْ.",
+   "e": "نَدْخُلَ et نَجْلِسَ."
+  }
+ ],
+ "ar-kana-passe": [
+  {
+   "d": 1,
+   "q": "« Elle lisait » se dit…",
+   "o": [
+    "كَانَتْ تَقْرَأُ",
+    "كَانَ يَقْرَأُ",
+    "قَرَأَتْ"
+   ],
+   "i": "Cherche كَانَ au féminin, puis le présent.",
+   "e": "كَانَتْ + تَقْرَأُ."
+  },
+  {
+   "d": 1,
+   "q": "« J'étais » se dit…",
+   "o": [
+    "كُنْتُ",
+    "كُنَّا",
+    "كَانَ"
+   ],
+   "i": "Terminaison ـتُ.",
+   "e": "كُنْتُ = j'étais ; كُنَّا = nous étions."
+  },
+  {
+   "d": 1,
+   "q": "Touche le mot qui place la phrase dans le passé.",
+   "p": "*كَانَ الْوَلَدُ يَلْعَبُ فِي الْحَدِيقَةِ.",
+   "i": "C'est le verbe qui n'est pas l'action.",
+   "e": "كَانَ + يَلْعَبُ : « il jouait »."
+  },
+  {
+   "d": 1,
+   "q": "Écris « nous étions » (les harakat sont facultatives).",
+   "r": [
+    "كُنَّا",
+    "كنا"
+   ],
+   "i": "كَانَ à « nous ».",
+   "e": "كُنَّا."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "كَانَ",
+    "الْوَلَدُ",
+    "يَدْرُسُ",
+    "كَثِيرًا"
+   ],
+   "fin": ".",
+   "i": "كَانَ vient d'abord.",
+   "e": "كَانَ الْوَلَدُ يَدْرُسُ كَثِيرًا : « le garçon étudiait beaucoup »."
+  },
+  {
+   "d": 2,
+   "q": "« Nous allions » se dit…",
+   "o": [
+    "كُنَّا نَذْهَبُ",
+    "كُنْتُ أَذْهَبُ",
+    "كُنَّا ذَهَبْنَا"
+   ],
+   "i": "Les deux verbes sont à « nous ».",
+   "e": "كُنَّا + نَذْهَبُ."
+  },
+  {
+   "d": 2,
+   "q": "« Il avait mangé » se dit…",
+   "o": [
+    "كَانَ قَدْ أَكَلَ",
+    "كَانَ يَأْكُلُ",
+    "قَدْ أَكَلَ"
+   ],
+   "i": "Plus-que-parfait : كَانَ + قَدْ + accompli.",
+   "e": "كَانَ قَدْ أَكَلَ."
+  },
+  {
+   "d": 2,
+   "q": "Écris « j'étudiais » (les harakat sont facultatives).",
+   "r": [
+    "كُنْتُ أَدْرُسُ",
+    "كنت أدرس"
+   ],
+   "i": "كَانَ à « je », puis le présent de « je ».",
+   "e": "كُنْتُ أَدْرُسُ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : on veut dire « le garçon avait écrit la leçon ».",
+   "f": "كَانَ الْوَلَدُ كَتَبَ الدَّرْسَ",
+   "r": [
+    "كَانَ الْوَلَدُ قَدْ كَتَبَ الدَّرْسَ",
+    "كان الولد قد كتب الدرس"
+   ],
+   "i": "Il manque un petit mot entre كَانَ et l'accompli.",
+   "e": "كَانَ ... قَدْ كَتَبَ."
+  },
+  {
+   "d": 2,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "كَانَتْ",
+    "فَاطِمَةُ",
+    "تَقْرَأُ",
+    "الْكِتَابَ"
+   ],
+   "fin": ".",
+   "i": "كَانَتْ en tête.",
+   "e": "كَانَتْ فَاطِمَةُ تَقْرَأُ الْكِتَابَ : « Fatima lisait le livre »."
+  },
+  {
+   "d": 3,
+   "q": "Que veut dire كُنْتُ قَدْ أَكَلْتُ ?",
+   "o": [
+    "J'avais déjà mangé.",
+    "Je mangeais.",
+    "Je mangerai."
+   ],
+   "i": "Il y a قَدْ et un accompli.",
+   "e": "كُنْتُ قَدْ + accompli = plus-que-parfait."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase dit « Fatima étudiait » ?",
+   "o": [
+    "كَانَتْ فَاطِمَةُ تَدْرُسُ",
+    "كَانَتْ فَاطِمَةُ دَرَسَتْ",
+    "كُنْتُ فَاطِمَةُ تَدْرُسُ"
+   ],
+   "i": "كَانَ doit s'accorder avec Fatima, suivi du présent.",
+   "e": "كَانَتْ + تَدْرُسُ."
+  },
+  {
+   "d": 3,
+   "q": "Écris « j'avais écrit » (les harakat sont facultatives).",
+   "r": [
+    "كُنْتُ قَدْ كَتَبْتُ",
+    "كنت قد كتبت"
+   ],
+   "i": "كُنْتُ + قَدْ + l'accompli de « je ».",
+   "e": "كُنْتُ قَدْ كَتَبْتُ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : on veut dire « nous étions déjà partis ».",
+   "f": "كُنَّا قَدْ يَذْهَبُ",
+   "r": [
+    "كُنَّا قَدْ ذَهَبْنَا",
+    "كنا قد ذهبنا"
+   ],
+   "i": "Après قَدْ, il faut l'accompli.",
+   "e": "كُنَّا قَدْ ذَهَبْنَا."
+  },
+  {
+   "d": 3,
+   "q": "Touche les deux petits mots qui forment le plus-que-parfait.",
+   "p": "*كَانَ الْوَلَدُ *قَدْ خَرَجَ قَبْلَ الْفَجْرِ.",
+   "i": "L'un est un verbe, l'autre une particule.",
+   "e": "كَانَ et قَدْ + خَرَجَ."
+  }
+ ],
+ "ar-duel-pluriel-verbe": [
+  {
+   "d": 1,
+   "q": "« Elles deux (filles) étudient » se dit…",
+   "o": [
+    "تَدْرُسَانِ",
+    "يَدْرُسَانِ",
+    "تَدْرُسْنَ"
+   ],
+   "i": "Le préfixe de « elles deux » est un tâ.",
+   "e": "تَـ + ـَانِ."
+  },
+  {
+   "d": 1,
+   "q": "« Ils vont » (plusieurs garçons) se dit…",
+   "o": [
+    "يَذْهَبُونَ",
+    "يَذْهَبْنَ",
+    "يَذْهَبَانِ"
+   ],
+   "i": "Plusieurs garçons : ـُونَ.",
+   "e": "يَذْهَبُونَ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe au duel.",
+   "p": "الْوَلَدَانِ *يَجْلِسَانِ فِي الصَّفِّ.",
+   "i": "Il se termine par ـَانِ.",
+   "e": "يَجْلِسَانِ."
+  },
+  {
+   "d": 1,
+   "q": "Écris « ils jouent » (plusieurs garçons) (les harakat sont facultatives).",
+   "r": [
+    "يَلْعَبُونَ",
+    "يلعبون"
+   ],
+   "i": "يَـ + la racine ل ع ب + ـُونَ.",
+   "e": "يَلْعَبُونَ."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "الْأَوْلَادُ",
+    "يَشْرَبُونَ",
+    "الْمَاءَ"
+   ],
+   "fin": ".",
+   "i": "Le sujet est ici placé en premier.",
+   "e": "الْأَوْلَادُ يَشْرَبُونَ الْمَاءَ."
+  },
+  {
+   "d": 2,
+   "q": "« Elles (plusieurs filles) boivent » se dit…",
+   "o": [
+    "يَشْرَبْنَ",
+    "يَشْرَبُونَ",
+    "تَشْرَبَانِ"
+   ],
+   "i": "Pour les filles au pluriel : ـْنَ.",
+   "e": "يَشْرَبْنَ."
+  },
+  {
+   "d": 2,
+   "q": "« Vous (plusieurs garçons) ouvrez » se dit…",
+   "o": [
+    "تَفْتَحُونَ",
+    "تَفْتَحْنَ",
+    "تَفْتَحِينَ"
+   ],
+   "i": "Plusieurs garçons : ـُونَ.",
+   "e": "تَفْتَحُونَ."
+  },
+  {
+   "d": 2,
+   "q": "Écris « elles ne sont pas allées » (les harakat sont facultatives).",
+   "r": [
+    "لَمْ يَذْهَبْنَ",
+    "لم يذهبن"
+   ],
+   "i": "Le nûn du féminin pluriel ne tombe pas.",
+   "e": "لَمْ يَذْهَبْنَ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : le verbe garde un nûn qui devrait tomber.",
+   "f": "الْأَوْلَادُ لَمْ يَكْتُبُونَ الدَّرْسَ",
+   "r": [
+    "الْأَوْلَادُ لَمْ يَكْتُبُوا الدَّرْسَ",
+    "الأولاد لم يكتبوا الدرس"
+   ],
+   "i": "Après لَمْ, enlève le nûn de ـُونَ.",
+   "e": "لَمْ يَكْتُبُوا."
+  },
+  {
+   "d": 2,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "الْوَلَدَانِ",
+    "لَنْ",
+    "يَذْهَبَا",
+    "إِلَى",
+    "السُّوقِ"
+   ],
+   "fin": ".",
+   "i": "Sujet, particule, verbe, complément.",
+   "e": "الْوَلَدَانِ لَنْ يَذْهَبَا إِلَى السُّوقِ."
+  },
+  {
+   "d": 3,
+   "q": "« Toi, fille, tu n'as pas ouvert » se dit…",
+   "o": [
+    "لَمْ تَفْتَحِي",
+    "لَمْ تَفْتَحِينَ",
+    "لَمْ تَفْتَحْ"
+   ],
+   "i": "Le nûn de ـِينَ tombe après لَمْ.",
+   "e": "لَمْ تَفْتَحِي."
+  },
+  {
+   "d": 3,
+   "q": "« Vous deux n'écrirez pas » se dit…",
+   "o": [
+    "لَنْ تَكْتُبَا",
+    "لَنْ تَكْتُبَانِ",
+    "لَنْ تَكْتُبُوا"
+   ],
+   "i": "Le duel perd son nûn après لَنْ.",
+   "e": "لَنْ تَكْتُبَا."
+  },
+  {
+   "d": 3,
+   "q": "Écris « ils n'écriront pas » (plusieurs garçons) (les harakat sont facultatives).",
+   "r": [
+    "لَنْ يَكْتُبُوا",
+    "لن يكتبوا"
+   ],
+   "i": "Après لَنْ, le nûn de ـُونَ tombe.",
+   "e": "لَنْ يَكْتُبُوا."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : le sujet est féminin pluriel.",
+   "f": "الْبَنَاتُ لَمْ يَكْتُبُوا الدَّرْسَ",
+   "r": [
+    "الْبَنَاتُ لَمْ يَكْتُبْنَ الدَّرْسَ",
+    "البنات لم يكتبن الدرس"
+   ],
+   "i": "Pour les filles, la terminaison est ـْنَ.",
+   "e": "لَمْ يَكْتُبْنَ."
+  },
+  {
+   "d": 3,
+   "q": "Touche les deux verbes qui ont perdu leur nûn.",
+   "p": "الْأَوْلَادُ لَمْ *يَذْهَبُوا وَالْبِنْتَانِ لَنْ *تَذْهَبَا.",
+   "i": "Ils suivent لَمْ et لَنْ.",
+   "e": "يَذْهَبُوا et تَذْهَبَا."
+  }
+ ]
+}

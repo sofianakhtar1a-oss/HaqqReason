@@ -5,10 +5,11 @@ import { useState } from "react";
 import { MarquePremium } from "@/components/premium/MarquePremium";
 import { utiliser } from "@/lib/client/premium";
 import { composerExamen, exercicesDuNiveau, type ExerciceRange } from "@/lib/regles/banque";
-import { NOMS_NIVEAUX, SECTIONS } from "@/lib/regles/index";
+import { NOMS_NIVEAUX, sectionsDe } from "@/lib/regles/index";
 import { enregistrerSerie, noterReponses, type ResultatSerie, serieExamen, useSuivi } from "@/lib/regles/suivi";
 import { NIVEAUX, type Niveau, type Section } from "@/lib/regles/types";
 import { BilanSerie, type Item, type Reponse, SerieVue } from "./Exercices";
+import { useCible, useLangue } from "../contexte";
 
 /*
  * Les examens de niveau : trente questions tirées de toutes les leçons d'un niveau (défi et entraînement),
@@ -24,6 +25,7 @@ type Examen = { section: Section; niveau: Niveau; items: Item[]; ranges: Exercic
 
 export function Examens({ onRetour, onLecon }: { onRetour: () => void; onLecon: (chemin: string) => void }) {
   const { series } = useSuivi();
+  const langue = useLangue();
   const [examen, setExamen] = useState<Examen | null>(null);
   const [fin, setFin] = useState<Reponse[] | null>(null);
   const [charge, setCharge] = useState<string | null>(null);
@@ -146,7 +148,7 @@ export function Examens({ onRetour, onLecon }: { onRetour: () => void; onLecon: 
           </p>
         </div>
       </div>
-      {SECTIONS.map((s) => (
+      {sectionsDe(langue.code).map((s) => (
         <div key={s.id} className="rg-examens-section" data-section={s.id}>
           <h3 className="rg-examens-titre">
             {s.nom} <span>{s.univers}</span>
@@ -183,6 +185,7 @@ export function Examens({ onRetour, onLecon }: { onRetour: () => void; onLecon: 
 
 /** Le diplôme d'un niveau, comme une carte qu'on garde. */
 function Diplome({ section, niveau, juste, total }: { section: Section; niveau: Niveau; juste: number; total: number }) {
+  const cible = useCible();
   return (
     <div className="rg-diplome" role="img" aria-label={`Diplôme ${section.nom} ${niveau}`}>
       <Award className="rg-diplome-sceau" aria-hidden="true" />
@@ -190,7 +193,7 @@ function Diplome({ section, niveau, juste, total }: { section: Section; niveau: 
       <p className="rg-diplome-niveau">
         {section.nom} {niveau}
       </p>
-      <p className="rg-diplome-grade" lang="en">
+      <p className="rg-diplome-grade" {...cible()}>
         {section.grades[niveau]}
       </p>
       <p className="rg-diplome-detail">

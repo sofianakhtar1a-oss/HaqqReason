@@ -2,6 +2,7 @@ import { refusPremium } from "@/lib/client/premium";
 import type { Exercice } from "@/lib/regles/types";
 import type { Niveau } from "../types";
 import donnees from "./catalogue.json";
+import donneesArabe from "../arabe/histoires/catalogue.json";
 import type { Glose } from "./texte";
 
 /*
@@ -43,7 +44,11 @@ export type Histoire = Omit<FicheHistoire, "pages" | "minutes" | "chapitres" | "
 };
 
 export const HISTOIRES = donnees as FicheHistoire[];
-export const ficheHistoire = (id: string) => HISTOIRES.find((h) => h.id === id);
+/** La bibliothèque de l'arabe (identifiants « ar-… »), fabriquée par scripts/langues/arabe/histoires/. */
+export const HISTOIRES_AR = donneesArabe as FicheHistoire[];
+/** Les histoires d'une langue. */
+export const histoiresDe = (langue: string): FicheHistoire[] => (langue === "ar" ? HISTOIRES_AR : HISTOIRES);
+export const ficheHistoire = (id: string) => (id.startsWith("ar-") ? HISTOIRES_AR : HISTOIRES).find((h) => h.id === id);
 
 const chargees = new Map<string, Promise<Histoire>>();
 

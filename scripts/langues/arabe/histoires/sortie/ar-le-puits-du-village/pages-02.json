@@ -1,0 +1,805 @@
+{
+  "debut": 5,
+  "lexique": {
+    "يصل": [
+      "arrive",
+      "وَصَلَ",
+      "v",
+      "arriver"
+    ],
+    "الأطفال": [
+      "les enfants",
+      "طِفْلٌ",
+      "n",
+      "enfant"
+    ],
+    "العين": [
+      "la source",
+      "عَيْنٌ",
+      "n",
+      "source"
+    ],
+    "ماء": [
+      "de l'eau",
+      "مَاءٌ",
+      "n",
+      "eau"
+    ],
+    "كثير": [
+      "beaucoup d'",
+      "كَثِيرٌ",
+      "a",
+      "nombreux"
+    ],
+    "الماء": [
+      "l'eau",
+      "مَاءٌ",
+      "n",
+      "eau"
+    ],
+    "ينزل": [
+      "descend",
+      "نَزَلَ",
+      "v",
+      "descendre"
+    ],
+    "ينظر": [
+      "regarde",
+      "نَظَرَ",
+      "v",
+      "regarder"
+    ],
+    "سليم": [
+      "Salim",
+      "سَلِيمٌ",
+      "np"
+    ],
+    "ويرى": [
+      "et voit",
+      "رَأَى",
+      "v",
+      "voir"
+    ],
+    "حجرا": [
+      "une pierre",
+      "حَجَرٌ",
+      "n",
+      "pierre"
+    ],
+    "كبيرا": [
+      "grosse",
+      "كَبِيرٌ",
+      "a",
+      "grand"
+    ],
+    "الحجر": [
+      "la pierre",
+      "حَجَرٌ",
+      "n",
+      "pierre"
+    ],
+    "القناة": [
+      "le canal",
+      "قَنَاةٌ",
+      "n",
+      "canal"
+    ],
+    "يقف": [
+      "s'arrête",
+      "وَقَفَ",
+      "v",
+      "s'arrêter"
+    ],
+    "يقول": [
+      "dit",
+      "قَالَ",
+      "v",
+      "dire"
+    ],
+    "السبب": [
+      "la cause",
+      "سَبَبٌ",
+      "n",
+      "cause"
+    ],
+    "يوسف": [
+      "Youssef",
+      "يُوسُفُ",
+      "np"
+    ],
+    "ثقيل": [
+      "lourde",
+      "ثَقِيلٌ",
+      "a",
+      "lourd"
+    ],
+    "يدفع": [
+      "pousse",
+      "دَفَعَ",
+      "v",
+      "pousser"
+    ],
+    "ولكنه": [
+      "mais elle",
+      "لَكِنَّ",
+      "x",
+      "mais"
+    ],
+    "يتحرك": [
+      "bouge",
+      "تَحَرَّكَ",
+      "v",
+      "bouger"
+    ],
+    "قليلون": [
+      "peu nombreux",
+      "قَلِيلٌ",
+      "a",
+      "peu nombreux"
+    ],
+    "تقول": [
+      "dit",
+      "قَالَ",
+      "v",
+      "dire"
+    ],
+    "مريم": [
+      "Maryam",
+      "مَرْيَمُ",
+      "np"
+    ],
+    "نحتاج": [
+      "nous avons besoin",
+      "اِحْتَاجَ",
+      "v",
+      "avoir besoin"
+    ],
+    "مساعدة": [
+      "d'aide",
+      "مُسَاعَدَةٌ",
+      "n",
+      "aide"
+    ],
+    "يجري": [
+      "court",
+      "جَرَى",
+      "v",
+      "courir"
+    ],
+    "القرية": [
+      "le village",
+      "قَرْيَةٌ",
+      "n",
+      "village"
+    ],
+    "ينادي": [
+      "appelle",
+      "نَادَى",
+      "v",
+      "appeler"
+    ],
+    "الناس": [
+      "les gens",
+      "نَاسٌ",
+      "n",
+      "gens"
+    ],
+    "تعالوا": [
+      "venez",
+      "تَعَالَ",
+      "v",
+      "venir"
+    ],
+    "الجبل": [
+      "la montagne",
+      "جَبَلٌ",
+      "n",
+      "montagne"
+    ],
+    "يأتي": [
+      "vient",
+      "أَتَى",
+      "v",
+      "venir"
+    ],
+    "الرجال": [
+      "les hommes",
+      "رَجُلٌ",
+      "n",
+      "homme"
+    ],
+    "والنساء": [
+      "et les femmes",
+      "اِمْرَأَةٌ",
+      "n",
+      "femme"
+    ],
+    "والأطفال": [
+      "et les enfants",
+      "طِفْلٌ",
+      "n",
+      "enfant"
+    ],
+    "يمشي": [
+      "marche",
+      "مَشَى",
+      "v",
+      "marcher"
+    ],
+    "الجميع": [
+      "tout le monde",
+      "جَمِيعٌ",
+      "n",
+      "tous"
+    ],
+    "يرى": [
+      "voit",
+      "رَأَى",
+      "v",
+      "voir"
+    ],
+    "الكبير": [
+      "grosse",
+      "كَبِيرٌ",
+      "a",
+      "grand"
+    ],
+    "رجل": [
+      "un homme",
+      "رَجُلٌ",
+      "n",
+      "homme"
+    ],
+    "قوي": [
+      "fort",
+      "قَوِيٌّ",
+      "a",
+      "fort"
+    ],
+    "هيا": [
+      "allez",
+      "هَيَّا",
+      "x"
+    ],
+    "ندفع": [
+      "poussons",
+      "دَفَعَ",
+      "v",
+      "pousser"
+    ],
+    "كلنا": [
+      "nous tous",
+      "كُلٌّ",
+      "t",
+      "tout"
+    ],
+    "معا": [
+      "ensemble",
+      "مَعًا",
+      "d"
+    ],
+    "الجدة": [
+      "la grand-mère",
+      "جَدَّةٌ",
+      "n",
+      "grand-mère"
+    ],
+    "واحد": [
+      "un",
+      "وَاحِدٌ",
+      "n",
+      "un"
+    ],
+    "اثنان": [
+      "deux",
+      "اِثْنَانِ",
+      "n",
+      "deux"
+    ],
+    "ثلاثة": [
+      "trois",
+      "ثَلَاثَةٌ",
+      "n",
+      "trois"
+    ],
+    "شيئا": [
+      "peu",
+      "شَيْءٌ",
+      "n",
+      "chose"
+    ],
+    "فشيئا": [
+      "à peu",
+      "شَيْءٌ",
+      "n",
+      "chose"
+    ],
+    "فجأة": [
+      "soudain",
+      "فَجْأَةً",
+      "d"
+    ],
+    "يسقط": [
+      "tombe",
+      "سَقَطَ",
+      "v",
+      "tomber"
+    ],
+    "يصرخ": [
+      "crie",
+      "صَرَخَ",
+      "v",
+      "crier"
+    ],
+    "الفرح": [
+      "la joie",
+      "فَرَحٌ",
+      "n",
+      "joie"
+    ],
+    "يضحك": [
+      "rit",
+      "ضَحِكَ",
+      "v",
+      "rire"
+    ],
+    "وتبتسم": [
+      "et sourit",
+      "اِبْتَسَمَ",
+      "v",
+      "sourire"
+    ],
+    "يرجع": [
+      "retourne",
+      "رَجَعَ",
+      "v",
+      "retourner"
+    ],
+    "يمشون": [
+      "marchent",
+      "مَشَى",
+      "v",
+      "marcher"
+    ],
+    "بسرعة": [
+      "vite",
+      "سُرْعَةٌ",
+      "n",
+      "vitesse"
+    ],
+    "وهم": [
+      "alors qu'ils sont",
+      "هُمْ",
+      "p",
+      "ils"
+    ],
+    "فرحون": [
+      "heureux",
+      "فَرِحٌ",
+      "a",
+      "heureux"
+    ],
+    "البئر": [
+      "le puits",
+      "بِئْرٌ",
+      "n",
+      "puits"
+    ],
+    "تنتظر": [
+      "attend",
+      "اِنْتَظَرَ",
+      "v",
+      "attendre"
+    ],
+    "يقفون": [
+      "se tiennent",
+      "وَقَفَ",
+      "v",
+      "se tenir"
+    ],
+    "يسمع": [
+      "entend",
+      "سَمِعَ",
+      "v",
+      "entendre"
+    ],
+    "صوت": [
+      "le bruit",
+      "صَوْتٌ",
+      "n",
+      "bruit"
+    ],
+    "مليئة": [
+      "pleine",
+      "مَلِيءٌ",
+      "a",
+      "plein"
+    ],
+    "جديد": [
+      "nouveau",
+      "جَدِيدٌ",
+      "a",
+      "nouveau"
+    ],
+    "الحمد": [
+      "la louange",
+      "حَمْدٌ",
+      "n",
+      "louange"
+    ],
+    "لله": [
+      "à Dieu",
+      "لِلَّهِ",
+      "r",
+      "à Dieu"
+    ],
+    "المساء": [
+      "le soir",
+      "مَسَاءٌ",
+      "n",
+      "soir"
+    ],
+    "تحضر": [
+      "prépare",
+      "حَضَّرَ",
+      "v",
+      "préparer"
+    ],
+    "الشاي": [
+      "le thé",
+      "شَايٌ",
+      "n",
+      "thé"
+    ],
+    "للجميع": [
+      "pour tout le monde",
+      "جَمِيعٌ",
+      "n",
+      "tous"
+    ],
+    "الرجل": [
+      "l'homme",
+      "رَجُلٌ",
+      "n",
+      "homme"
+    ],
+    "القوي": [
+      "fort",
+      "قَوِيٌّ",
+      "a",
+      "fort"
+    ],
+    "شكرا": [
+      "merci",
+      "شُكْرًا",
+      "d",
+      "merci"
+    ],
+    "لكم": [
+      "à vous",
+      "لَكُمْ",
+      "r",
+      "pour vous"
+    ],
+    "أطفال": [
+      "enfants",
+      "طِفْلٌ",
+      "n",
+      "enfant"
+    ],
+    "صغار": [
+      "petits",
+      "صَغِيرٌ",
+      "a",
+      "petit"
+    ],
+    "ولكنكم": [
+      "mais vous",
+      "لَكِنَّ",
+      "x",
+      "mais"
+    ],
+    "شجعان": [
+      "courageux",
+      "شُجَاعٌ",
+      "a",
+      "courageux"
+    ],
+    "ننجح": [
+      "nous réussissons",
+      "نَجَحَ",
+      "v",
+      "réussir"
+    ],
+    "لأننا": [
+      "parce que nous",
+      "لِأَنَّ",
+      "c",
+      "parce que"
+    ],
+    "شهر": [
+      "mois",
+      "شَهْرٌ",
+      "n",
+      "mois"
+    ],
+    "ننظف": [
+      "nous nettoierons",
+      "نَظَّفَ",
+      "v",
+      "nettoyer"
+    ],
+    "يشرب": [
+      "boit",
+      "شَرِبَ",
+      "v",
+      "boire"
+    ],
+    "باردا": [
+      "fraîche",
+      "بَارِدٌ",
+      "a",
+      "froid"
+    ],
+    "ويبتسم": [
+      "et sourit",
+      "اِبْتَسَمَ",
+      "v",
+      "sourire"
+    ],
+    "سعيدة": [
+      "heureux",
+      "سَعِيدٌ",
+      "a",
+      "heureux"
+    ],
+    "والبئر": [
+      "et le puits",
+      "بِئْرٌ",
+      "n",
+      "puits"
+    ]
+  },
+  "pages": [
+    {
+      "titre": "الْفَصْلُ الْخَامِسُ: الْحَجَرُ",
+      "titreFr": "Chapitre 5 : La pierre",
+      "p": [
+        [
+          {
+            "ar": "يَصِلُ الْأَطْفَالُ إِلَى الْعَيْنِ.",
+            "fr": "Les enfants arrivent à la source."
+          },
+          {
+            "ar": "هُنَاكَ مَاءٌ كَثِيرٌ!",
+            "fr": "Là, il y a beaucoup d'eau !"
+          },
+          {
+            "ar": "لَكِنَّ الْمَاءَ لَا يَنْزِلُ.",
+            "fr": "Mais l'eau ne descend pas."
+          },
+          {
+            "ar": "يَنْظُرُ سَلِيمٌ وَيَرَى حَجَرًا كَبِيرًا.",
+            "fr": "Salim regarde et voit une grosse pierre."
+          },
+          {
+            "ar": "الْحَجَرُ فِي الْقَنَاةِ.",
+            "fr": "La pierre est dans le canal."
+          },
+          {
+            "ar": "الْمَاءُ يَقِفُ خَلْفَ الْحَجَرِ.",
+            "fr": "L'eau reste coincée derrière la pierre.",
+            "g": {
+              "يقف": [
+                "reste",
+                "وَقَفَ",
+                "v",
+                "rester"
+              ]
+            }
+          },
+          {
+            "ar": "يَقُولُ سَلِيمٌ: «هَذَا هُوَ السَّبَبُ!»",
+            "fr": "Salim dit : « Voilà la cause ! »"
+          },
+          {
+            "ar": "يَقُولُ يُوسُفُ: «الْحَجَرُ ثَقِيلٌ جِدًّا.»",
+            "fr": "Youssef dit : « La pierre est très lourde. »"
+          },
+          {
+            "ar": "يَدْفَعُ سَلِيمٌ الْحَجَرَ، وَلَكِنَّهُ لَا يَتَحَرَّكُ.",
+            "fr": "Salim pousse la pierre, mais elle ne bouge pas."
+          },
+          {
+            "ar": "يَدْفَعُ يُوسُفُ مَعَهُ.",
+            "fr": "Youssef pousse avec lui."
+          },
+          {
+            "ar": "الْحَجَرُ لَا يَتَحَرَّكُ!",
+            "fr": "La pierre ne bouge pas !"
+          },
+          {
+            "ar": "يَقُولُ سَلِيمٌ: «نَحْنُ قَلِيلُونَ.»",
+            "fr": "Salim dit : « Nous ne sommes pas assez nombreux. »"
+          }
+        ]
+      ]
+    },
+    {
+      "titre": "الْفَصْلُ السَّادِسُ: الْمُسَاعَدَةُ",
+      "titreFr": "Chapitre 6 : L'aide",
+      "p": [
+        [
+          {
+            "ar": "تَقُولُ مَرْيَمُ: «نَحْتَاجُ إِلَى مُسَاعَدَةٍ!»",
+            "fr": "Maryam dit : « Nous avons besoin d'aide ! »"
+          },
+          {
+            "ar": "يَجْرِي يُوسُفُ إِلَى الْقَرْيَةِ.",
+            "fr": "Youssef court vers le village."
+          },
+          {
+            "ar": "يُنَادِي النَّاسَ: «تَعَالَوْا إِلَى الْجَبَلِ!»",
+            "fr": "Il appelle les gens : « Venez à la montagne ! »"
+          },
+          {
+            "ar": "يَأْتِي الرِّجَالُ وَالنِّسَاءُ وَالْأَطْفَالُ.",
+            "fr": "Les hommes, les femmes et les enfants viennent."
+          },
+          {
+            "ar": "يَمْشِي الْجَمِيعُ نَحْوَ الْعَيْنِ.",
+            "fr": "Tout le monde marche vers la source."
+          },
+          {
+            "ar": "يَرَى الرِّجَالُ الْحَجَرَ الْكَبِيرَ.",
+            "fr": "Les hommes voient la grosse pierre."
+          },
+          {
+            "ar": "يَقِفُ الرِّجَالُ حَوْلَ الْحَجَرِ.",
+            "fr": "Les hommes se tiennent autour de la pierre.",
+            "g": {
+              "يقف": [
+                "se tiennent",
+                "وَقَفَ",
+                "v",
+                "se tenir"
+              ]
+            }
+          },
+          {
+            "ar": "يَقُولُ رَجُلٌ قَوِيٌّ: «هَيَّا، نَدْفَعُ كُلُّنَا مَعًا!»",
+            "fr": "Un homme fort dit : « Allez, poussons tous ensemble ! »"
+          },
+          {
+            "ar": "يَدْفَعُ الْجَمِيعُ الْحَجَرَ.",
+            "fr": "Tout le monde pousse la pierre."
+          },
+          {
+            "ar": "تَقُولُ الْجَدَّةُ: «وَاحِدٌ، اِثْنَانِ، ثَلَاثَةٌ!»",
+            "fr": "La grand-mère dit : « Un, deux, trois ! »"
+          },
+          {
+            "ar": "يَتَحَرَّكُ الْحَجَرُ شَيْئًا فَشَيْئًا.",
+            "fr": "La pierre bouge peu à peu."
+          }
+        ]
+      ]
+    },
+    {
+      "titre": "الْفَصْلُ السَّابِعُ: الْمَاءُ",
+      "titreFr": "Chapitre 7 : L'eau",
+      "p": [
+        [
+          {
+            "ar": "فَجْأَةً يَسْقُطُ الْحَجَرُ!",
+            "fr": "Soudain, la pierre tombe !"
+          },
+          {
+            "ar": "يَنْزِلُ الْمَاءُ فِي الْقَنَاةِ.",
+            "fr": "L'eau descend dans le canal."
+          },
+          {
+            "ar": "يَجْرِي الْمَاءُ نَحْوَ الْقَرْيَةِ.",
+            "fr": "L'eau court vers le village.",
+            "g": {
+              "يجري": [
+                "coule",
+                "جَرَى",
+                "v",
+                "couler"
+              ]
+            }
+          },
+          {
+            "ar": "يَصْرُخُ الْأَطْفَالُ مِنَ الْفَرَحِ.",
+            "fr": "Les enfants crient de joie."
+          },
+          {
+            "ar": "يَضْحَكُ سَلِيمٌ وَتَبْتَسِمُ الْجَدَّةُ.",
+            "fr": "Salim rit et la grand-mère sourit."
+          },
+          {
+            "ar": "يَرْجِعُ الْجَمِيعُ إِلَى الْقَرْيَةِ.",
+            "fr": "Tout le monde retourne au village."
+          },
+          {
+            "ar": "يَمْشُونَ بِسُرْعَةٍ وَهُمْ فَرِحُونَ.",
+            "fr": "Ils marchent vite, tout joyeux."
+          },
+          {
+            "ar": "الْبِئْرُ تَنْتَظِرُ الْمَاءَ.",
+            "fr": "Le puits attend l'eau."
+          },
+          {
+            "ar": "يَقِفُونَ حَوْلَ الْبِئْرِ.",
+            "fr": "Ils se tiennent autour du puits."
+          },
+          {
+            "ar": "يَنْظُرُ سَلِيمٌ فِي الْبِئْرِ.",
+            "fr": "Salim regarde dans le puits."
+          },
+          {
+            "ar": "يَسْمَعُ صَوْتَ الْمَاءِ!",
+            "fr": "Il entend le bruit de l'eau !"
+          },
+          {
+            "ar": "الْبِئْرُ مَلِيئَةٌ مِنْ جَدِيدٍ!",
+            "fr": "Le puits est de nouveau plein !"
+          },
+          {
+            "ar": "يَقُولُ الْأَطْفَالُ: «الْحَمْدُ لِلَّهِ!»",
+            "fr": "Les enfants disent : « Louange à Dieu ! »"
+          }
+        ]
+      ]
+    },
+    {
+      "titre": "الْفَصْلُ الثَّامِنُ: الْحَفْلَةُ",
+      "titreFr": "Chapitre 8 : La fête",
+      "p": [
+        [
+          {
+            "ar": "فِي الْمَسَاءِ تُحَضِّرُ الْجَدَّةُ الشَّايَ لِلْجَمِيعِ.",
+            "fr": "Le soir, la grand-mère prépare du thé pour tout le monde."
+          },
+          {
+            "ar": "النَّاسُ فَرِحُونَ.",
+            "fr": "Les gens sont heureux."
+          },
+          {
+            "ar": "يَقُولُ الرَّجُلُ الْقَوِيُّ: «شُكْرًا لَكُمْ يَا أَطْفَالُ!»",
+            "fr": "L'homme fort dit : « Merci à vous, les enfants ! »"
+          },
+          {
+            "ar": "«أَنْتُمْ صِغَارٌ، وَلَكِنَّكُمْ شُجْعَانٌ.»",
+            "fr": "« Vous êtes petits, mais vous êtes courageux. »"
+          },
+          {
+            "ar": "يَقُولُ سَلِيمٌ: «نَحْنُ نَنْجَحُ لِأَنَّنَا مَعًا.»",
+            "fr": "Salim dit : « Nous réussissons parce que nous sommes ensemble. »"
+          },
+          {
+            "ar": "تَقُولُ الْجَدَّةُ: «كُلَّ شَهْرٍ نُنَظِّفُ الْقَنَاةَ مَعًا.»",
+            "fr": "La grand-mère dit : « Chaque mois, nous nettoierons le canal ensemble. »"
+          },
+          {
+            "ar": "يَقُولُ الْجَمِيعُ: «نَعَمْ!»",
+            "fr": "Tout le monde dit : « Oui ! »"
+          },
+          {
+            "ar": "يَشْرَبُ الْأَطْفَالُ مَاءً بَارِدًا.",
+            "fr": "Les enfants boivent de l'eau fraîche."
+          },
+          {
+            "ar": "يَنْظُرُ سَلِيمٌ إِلَى الْجَبَلِ وَيَبْتَسِمُ.",
+            "fr": "Salim regarde la montagne et sourit."
+          },
+          {
+            "ar": "الْقَرْيَةُ سَعِيدَةٌ، وَالْبِئْرُ مَلِيئَةٌ.",
+            "fr": "Le village est heureux, et le puits est plein."
+          }
+        ]
+      ]
+    }
+  ]
+}

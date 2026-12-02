@@ -1,0 +1,785 @@
+{
+  "niveau": "B2",
+  "dictees": [
+    {
+      "n": 1,
+      "titre": "Les transports en ville",
+      "piege": "« اشْتَكَوْا » : verbe en ى (اشْتَكَى) au pluriel : l'alif maqṣūra disparaît, on écrit le wāw puis l'alif muet (alif fāriqa).",
+      "phrases": [
+        {
+          "ar": "تَشْهَدُ مَدِينَتُنَا تَطَوُّرًا سَرِيعًا فِي مَجَالِ النَّقْلِ الْعَامِّ.",
+          "fr": "Notre ville connaît un développement rapide dans le domaine des transports en commun."
+        },
+        {
+          "ar": "فَقَدِ افْتُتِحَ خَطٌّ جَدِيدٌ لِلْمِتْرُو يَرْبِطُ الْأَحْيَاءَ الْبَعِيدَةَ بِالْمَرْكَزِ.",
+          "fr": "Une nouvelle ligne de métro a en effet été ouverte, qui relie les quartiers éloignés au centre."
+        },
+        {
+          "ar": "وَأَصْبَحَ الْمُوَظَّفُونَ يَصِلُونَ إِلَى أَعْمَالِهِمْ فِي وَقْتٍ أَقْصَرَ مِمَّا مَضَى.",
+          "fr": "Les employés arrivent désormais à leur travail en moins de temps qu'auparavant."
+        },
+        {
+          "ar": "إِذَا اسْتَعْمَلَ النَّاسُ الْمِتْرُو قَلَّ ازْدِحَامُ السَّيَّارَاتِ فِي الشَّوَارِعِ.",
+          "fr": "Si les gens utilisent le métro, l'encombrement des voitures dans les rues diminue."
+        },
+        {
+          "ar": "وَتَتَحَسَّنُ جَوْدَةُ الْهَوَاءِ لِأَنَّ الدُّخَانَ الصَّادِرَ عَنِ السَّيَّارَاتِ يَنْقُصُ.",
+          "fr": "Et la qualité de l'air s'améliore parce que la fumée émise par les voitures diminue."
+        },
+        {
+          "ar": "غَيْرَ أَنَّ بَعْضَ السُّكَّانِ اشْتَكَوْا مِنِ ارْتِفَاعِ سِعْرِ التَّذْكِرَةِ.",
+          "fr": "Cependant, certains habitants se sont plaints de la hausse du prix du billet."
+        },
+        {
+          "ar": "فَاسْتَجَابَتِ الْبَلَدِيَّةُ لِمَطَالِبِهِمْ وَخَفَّضَتِ الْأَسْعَارَ لِلطَّلَبَةِ وَالْمُتَقَاعِدِينَ.",
+          "fr": "La mairie a donc répondu à leurs demandes et réduit les tarifs pour les étudiants et les retraités."
+        },
+        {
+          "ar": "وَلَوْ تَوَاصَلَ هَذَا الْجُهْدُ لَأَصْبَحَتْ مَدِينَتُنَا نَمُوذَجًا يُحْتَذَى بِهِ.",
+          "fr": "Et si cet effort se poursuivait, notre ville deviendrait un modèle à suivre."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "titre": "Le bénévolat",
+      "piege": "« الْمُتَطَوِّعُونَ » : participe actif de la forme V (تَطَوَّعَ) : la chadda est sur le wāw, qu'on n'écrit qu'une fois.",
+      "phrases": [
+        {
+          "ar": "يَتَطَوَّعُ كَثِيرٌ مِنَ الشَّبَابِ فِي جَمْعِيَّاتٍ تَهْتَمُّ بِمُسَاعَدَةِ الْمُحْتَاجِينَ.",
+          "fr": "Beaucoup de jeunes se portent volontaires dans des associations qui s'occupent d'aider les nécessiteux."
+        },
+        {
+          "ar": "وَقَدِ انْضَمَمْتُ إِلَى إِحْدَاهَا مُنْذُ عَامٍ كَامِلٍ بَعْدَ أَنْ سَمِعْتُ عَنْهَا.",
+          "fr": "Je me suis joint à l'une d'elles il y a une année entière, après en avoir entendu parler."
+        },
+        {
+          "ar": "نَجْتَمِعُ كُلَّ سَبْتٍ لِنُوَزِّعَ الطَّعَامَ وَالثِّيَابَ عَلَى الْأُسَرِ الْفَقِيرَةِ.",
+          "fr": "Nous nous réunissons chaque samedi pour distribuer de la nourriture et des vêtements aux familles pauvres."
+        },
+        {
+          "ar": "وَيَتَوَلَّى بَعْضُنَا تَنْظِيمَ الْمَخَازِنِ وَتَسْجِيلَ أَسْمَاءِ الْمُسْتَفِيدِينَ.",
+          "fr": "Certains d'entre nous se chargent d'organiser les entrepôts et d'enregistrer les noms des bénéficiaires."
+        },
+        {
+          "ar": "لَقَدْ تَعَلَّمْتُ مِنْ هَذَا الْعَمَلِ أَنَّ الْعَطَاءَ يُقَرِّبُ الْقُلُوبَ.",
+          "fr": "J'ai appris de ce travail que donner rapproche les cœurs."
+        },
+        {
+          "ar": "وَإِذَا اجْتَمَعَتِ الْجُهُودُ تَحَقَّقَتْ أَهْدَافٌ كَانَتْ تَبْدُو مُسْتَحِيلَةً.",
+          "fr": "Quand les efforts s'unissent, on atteint des objectifs qui paraissaient impossibles."
+        },
+        {
+          "ar": "وَلَا يَنْتَظِرُ الْمُتَطَوِّعُونَ مُقَابِلًا مَادِّيًّا وَإِنَّمَا يَطْلُبُونَ رِضَا اللَّهِ.",
+          "fr": "Les volontaires n'attendent aucune contrepartie matérielle : ils recherchent seulement l'agrément de Dieu."
+        },
+        {
+          "ar": "وَأَدْعُو كُلَّ شَابٍّ إِلَى أَنْ يُجَرِّبَ هَذِهِ التَّجْرِبَةَ الْمُفِيدَةَ.",
+          "fr": "J'invite chaque jeune à tenter cette expérience utile."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "titre": "Trier et recycler",
+      "piege": "« الْمَوَادِّ » : le dāl est doublé (chadda) et ne s'écrit qu'une fois, comme dans مَادَّةٌ ; l'alif long se prononce avant lui.",
+      "phrases": [
+        {
+          "ar": "تُنْتِجُ الْأُسْرَةُ الْوَاحِدَةُ كُلَّ يَوْمٍ كَمِّيَّةً كَبِيرَةً مِنَ النُّفَايَاتِ.",
+          "fr": "Une seule famille produit chaque jour une grande quantité de déchets."
+        },
+        {
+          "ar": "وَإِذَا لَمْ تُعَالَجْ هَذِهِ النُّفَايَاتُ تَلَوَّثَتِ الْأَرْضُ وَالْمِيَاهُ.",
+          "fr": "Et si ces déchets ne sont pas traités, la terre et les eaux se polluent."
+        },
+        {
+          "ar": "لِذَلِكَ بَدَأَتِ الْبَلَدِيَّةُ تُوَزِّعُ حَاوِيَاتٍ مُلَوَّنَةً لِفَرْزِ الْوَرَقِ وَالزُّجَاجِ وَالْبَلَاسْتِيكِ.",
+          "fr": "C'est pourquoi la mairie a commencé à distribuer des conteneurs de couleur pour trier le papier, le verre et le plastique."
+        },
+        {
+          "ar": "يَتِمُّ جَمْعُ هَذِهِ الْمَوَادِّ ثُمَّ تُنْقَلُ إِلَى مَصْنَعٍ يُعِيدُ تَصْنِيعَهَا.",
+          "fr": "Ces matières sont collectées puis transportées vers une usine qui les retransforme."
+        },
+        {
+          "ar": "وَهَكَذَا تَتَحَوَّلُ زُجَاجَةٌ قَدِيمَةٌ إِلَى زُجَاجَةٍ جَدِيدَةٍ بِلَا حَاجَةٍ إِلَى مَوَادَّ أَوَّلِيَّةٍ.",
+          "fr": "Ainsi une vieille bouteille devient une bouteille neuve sans qu'il soit besoin de matières premières."
+        },
+        {
+          "ar": "وَقَدْ لَاحَظْنَا أَنَّ الْأَطْفَالَ أَكْثَرُ حَمَاسًا لِهَذِهِ الْعَادَةِ مِنَ الْكِبَارِ.",
+          "fr": "Nous avons remarqué que les enfants sont plus enthousiastes pour cette habitude que les adultes."
+        },
+        {
+          "ar": "فَيُذَكِّرُونَ آبَاءَهُمْ بِضَرُورَةِ فَصْلِ الْأَشْيَاءِ قَبْلَ رَمْيِهَا.",
+          "fr": "Ils rappellent donc à leurs parents la nécessité de séparer les objets avant de les jeter."
+        },
+        {
+          "ar": "لَوْ حَافَظْنَا عَلَى الْبِيئَةِ جَمِيعًا لَتَرَكْنَا لِأَحْفَادِنَا كَوْكَبًا أَجْمَلَ.",
+          "fr": "Si nous préservions tous l'environnement, nous laisserions à nos petits-enfants une planète plus belle."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "titre": "Un entretien d'embauche",
+      "piege": "« الِالْتِحَاقِ » : l'article devant un alif de liaison : on écrit ال puis ا (deux alif), le lām prenant une kasra ; le qāf est une lettre voisine du kāf.",
+      "phrases": [
+        {
+          "ar": "تَلَقَّيْتُ أَمْسِ رِسَالَةً تَدْعُونِي إِلَى مُقَابَلَةٍ فِي شَرِكَةٍ كَبِيرَةٍ.",
+          "fr": "J'ai reçu hier un message qui m'invite à un entretien dans une grande entreprise."
+        },
+        {
+          "ar": "اسْتَعْدَدْتُ لَهَا جَيِّدًا فَرَاجَعْتُ سِيرَتِي الذَّاتِيَّةَ وَتَدَرَّبْتُ عَلَى الْأَسْئِلَةِ الْمُتَوَقَّعَةِ.",
+          "fr": "Je m'y suis bien préparé : j'ai révisé mon CV et m'entraîné sur les questions attendues."
+        },
+        {
+          "ar": "وَصَلْتُ إِلَى الْمَكْتَبِ قَبْلَ الْمَوْعِدِ بِدَقَائِقَ وَانْتَظَرْتُ فِي هُدُوءٍ.",
+          "fr": "Je suis arrivé au bureau quelques minutes avant l'heure et j'ai attendu calmement."
+        },
+        {
+          "ar": "رَحَّبَتْ بِي الْمُدِيرَةُ ثُمَّ طَلَبَتْ مِنِّي أَنْ أَتَحَدَّثَ عَنْ خِبْرَاتِي السَّابِقَةِ.",
+          "fr": "La directrice m'a accueilli puis m'a demandé de parler de mes expériences précédentes."
+        },
+        {
+          "ar": "أَجَبْتُهَا بِثِقَةٍ وَأَوْضَحْتُ لَهَا أَنَّنِي أَسْتَطِيعُ الْعَمَلَ ضِمْنَ فَرِيقٍ.",
+          "fr": "Je lui ai répondu avec assurance et lui ai expliqué que je sais travailler en équipe."
+        },
+        {
+          "ar": "ثُمَّ سَأَلَتْنِي عَمَّا يَدْفَعُنِي إِلَى الِالْتِحَاقِ بِهَذِهِ الشَّرِكَةِ بِالذَّاتِ.",
+          "fr": "Puis elle m'a demandé ce qui me poussait à rejoindre précisément cette entreprise."
+        },
+        {
+          "ar": "قُلْتُ لَهَا إِنَّ سُمْعَتَهَا الطَّيِّبَةَ وَاحْتِرَامَهَا لِمُوَظَّفِيهَا أَعْجَبَانِي.",
+          "fr": "Je lui ai dit que sa bonne réputation et son respect envers ses employés m'avaient plu."
+        },
+        {
+          "ar": "وَعِنْدَ الْخُرُوجِ شَكَرَتْنِي وَوَعَدَتْنِي بِالرَّدِّ خِلَالَ أُسْبُوعٍ.",
+          "fr": "À la sortie, elle m'a remercié et m'a promis une réponse sous une semaine."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "titre": "Étudier à l'étranger",
+      "piege": "« زُمَلَائِهِ » : la hamza médiane s'écrit sur un yāʾ sans points (ئ) ; le hāʾ final est un pronom, pas une tāʾ marbūṭa.",
+      "phrases": [
+        {
+          "ar": "حَصَلَ ابْنُ عَمِّي عَلَى مِنْحَةٍ دِرَاسِيَّةٍ لِيُتَابِعَ تَعْلِيمَهُ فِي الْخَارِجِ.",
+          "fr": "Mon cousin a obtenu une bourse d'études pour poursuivre ses études à l'étranger."
+        },
+        {
+          "ar": "سَافَرَ إِلَى بَلَدٍ بَارِدٍ لَمْ يَكُنْ يَعْرِفُ لُغَتَهُ وَلَا عَادَاتِهِ.",
+          "fr": "Il est parti dans un pays froid dont il ne connaissait ni la langue ni les coutumes."
+        },
+        {
+          "ar": "فِي الْبِدَايَةِ وَاجَهَ صُعُوبَاتٍ كَثِيرَةً فِي التَّأَقْلُمِ مَعَ الْحَيَاةِ الْجَدِيدَةِ.",
+          "fr": "Au début, il a rencontré beaucoup de difficultés à s'adapter à sa nouvelle vie."
+        },
+        {
+          "ar": "لَكِنَّهُ تَعَاوَنَ مَعَ زُمَلَائِهِ وَاسْتَفَادَ مِنْ نَصَائِحِهِمْ.",
+          "fr": "Mais il a coopéré avec ses camarades et profité de leurs conseils."
+        },
+        {
+          "ar": "وَبِفَضْلِ اجْتِهَادِهِ تَمَكَّنَ مِنْ إِتْقَانِ اللُّغَةِ خِلَالَ ثَلَاثَةِ أَشْهُرٍ.",
+          "fr": "Grâce à son application, il a pu maîtriser la langue en trois mois."
+        },
+        {
+          "ar": "إِنَّ الدِّرَاسَةَ فِي الْخَارِجِ تُوَسِّعُ آفَاقَ الطَّالِبِ وَتُنَمِّي شَخْصِيَّتَهُ.",
+          "fr": "Étudier à l'étranger élargit les horizons de l'étudiant et développe sa personnalité."
+        },
+        {
+          "ar": "وَلَكِنَّهَا تَتَطَلَّبُ صَبْرًا كَبِيرًا وَقُدْرَةً عَلَى مُوَاجَهَةِ الْغُرْبَةِ.",
+          "fr": "Mais elle exige beaucoup de patience et la capacité d'affronter l'éloignement du pays."
+        },
+        {
+          "ar": "وَسَيَعُودُ إِلَى وَطَنِهِ بَعْدَ التَّخَرُّجِ لِيَنْقُلَ مَا تَعَلَّمَهُ إِلَى أَبْنَاءِ بَلَدِهِ.",
+          "fr": "Il retournera dans son pays après l'obtention de son diplôme pour transmettre ce qu'il a appris aux enfants de son pays."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "titre": "La vieille ville",
+      "piege": "« مَسْؤُولِيَّةٌ » : la hamza à la damma après un soukoun s'écrit sur un wāw (ؤ), puis vient le wāw long : مَسْؤُولِيَّةٌ.",
+      "phrases": [
+        {
+          "ar": "تَقَعُ الْمَدِينَةُ الْقَدِيمَةُ فِي قَلْبِ عَاصِمَتِنَا وَتَضُمُّ أَزِقَّةً ضَيِّقَةً وَمَبَانِيَ عَرِيقَةً.",
+          "fr": "La vieille ville se trouve au cœur de notre capitale et comprend des ruelles étroites et des bâtiments anciens."
+        },
+        {
+          "ar": "اعْتَبَرَتْهَا مُنَظَّمَةٌ دُوَلِيَّةٌ جُزْءًا مِنَ التُّرَاثِ الْعَالَمِيِّ.",
+          "fr": "Une organisation internationale l'a considérée comme faisant partie du patrimoine mondial."
+        },
+        {
+          "ar": "يَقْصِدُهَا السُّيَّاحُ كُلَّ عَامٍ لِيَتَأَمَّلُوا زَخَارِفَهَا وَيَتَذَوَّقُوا أَطْعِمَتَهَا.",
+          "fr": "Les touristes s'y rendent chaque année pour contempler ses ornements et goûter sa cuisine."
+        },
+        {
+          "ar": "غَيْرَ أَنَّ الْإِهْمَالَ وَمُرُورَ الزَّمَنِ أَضَرَّا بِكَثِيرٍ مِنْ جُدْرَانِهَا.",
+          "fr": "Mais la négligence et le passage du temps ont endommagé beaucoup de ses murs."
+        },
+        {
+          "ar": "لِهَذَا شُكِّلَتْ لَجْنَةٌ مِنَ الْمُهَنْدِسِينَ وَالْمُؤَرِّخِينَ لِتَرْمِيمِ مَا تَهَدَّمَ.",
+          "fr": "C'est pourquoi une commission d'ingénieurs et d'historiens a été constituée pour restaurer ce qui s'est effondré."
+        },
+        {
+          "ar": "وَيُطْلَبُ مِنَ الْعُمَّالِ أَنْ يَسْتَخْدِمُوا الْمَوَادَّ الْقَدِيمَةَ نَفْسَهَا حَتَّى يَبْقَى الشَّكْلُ أَصِيلًا.",
+          "fr": "Il est demandé aux ouvriers d'employer les mêmes matériaux anciens afin que l'aspect reste authentique."
+        },
+        {
+          "ar": "وَإِذَا نَجَحَ الْمَشْرُوعُ عَادَتِ الْمَدِينَةُ إِلَى سَابِقِ عَهْدِهَا.",
+          "fr": "Et si le projet réussit, la ville retrouvera sa splendeur d'antan."
+        },
+        {
+          "ar": "فَحِمَايَةُ التُّرَاثِ مَسْؤُولِيَّةٌ يَتَقَاسَمُهَا الْجَمِيعُ لِأَنَّهُ ذَاكِرَةُ الْأُمَّةِ.",
+          "fr": "Car la protection du patrimoine est une responsabilité que tous partagent, puisqu'il est la mémoire de la nation."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "titre": "Bien dormir",
+      "piege": "« الْأَطِبَّاءُ » : pluriel brisé terminé par une hamza sur la ligne après l'alif long ; la chadda porte sur le bāʾ.",
+      "phrases": [
+        {
+          "ar": "يَحْتَاجُ الْإِنْسَانُ الْبَالِغُ إِلَى النَّوْمِ سَبْعَ سَاعَاتٍ عَلَى الْأَقَلِّ كُلَّ لَيْلَةٍ.",
+          "fr": "L'adulte a besoin de dormir au moins sept heures chaque nuit."
+        },
+        {
+          "ar": "فَالنَّوْمُ الْكَافِي يُقَوِّي الذَّاكِرَةَ وَيُحَسِّنُ الْمِزَاجَ وَيَزِيدُ التَّرْكِيزَ.",
+          "fr": "Un sommeil suffisant renforce la mémoire, améliore l'humeur et augmente la concentration."
+        },
+        {
+          "ar": "أَمَّا مَنْ يَسْهَرُ طَوِيلًا فَيُصْبِحُ مُتْعَبًا وَسَرِيعَ الْغَضَبِ فِي الصَّبَاحِ.",
+          "fr": "Quant à celui qui veille longtemps, il se retrouve fatigué et irritable le matin."
+        },
+        {
+          "ar": "وَيَنْصَحُ الْأَطِبَّاءُ بِإِطْفَاءِ الشَّاشَاتِ قَبْلَ النَّوْمِ بِسَاعَةٍ عَلَى الْأَقَلِّ.",
+          "fr": "Les médecins conseillent d'éteindre les écrans au moins une heure avant de dormir."
+        },
+        {
+          "ar": "كَمَا يُسْتَحْسَنُ أَنْ تَكُونَ الْغُرْفَةُ مُظْلِمَةً وَهَادِئَةً وَمُعْتَدِلَةَ الْحَرَارَةِ.",
+          "fr": "Il est aussi préférable que la chambre soit sombre, calme et de température modérée."
+        },
+        {
+          "ar": "وَمَنْ تَعَوَّدَ النَّوْمَ وَالِاسْتِيقَاظَ فِي مَوَاعِيدَ ثَابِتَةٍ ارْتَاحَ جِسْمُهُ بِسُهُولَةٍ.",
+          "fr": "Celui qui s'habitue à dormir et à se réveiller à heures fixes voit son corps se reposer facilement."
+        },
+        {
+          "ar": "وَلَوْ أَهْمَلْنَا هَذِهِ الْقَوَاعِدَ الْبَسِيطَةَ لَتَضَرَّرَتْ صِحَّتُنَا مَعَ الْأَيَّامِ.",
+          "fr": "Et si nous négligions ces règles simples, notre santé en souffrirait avec le temps."
+        },
+        {
+          "ar": "فَلْنَجْعَلِ النَّوْمَ الْهَادِئَ جُزْءًا ثَابِتًا مِنْ حَيَاتِنَا الْيَوْمِيَّةِ.",
+          "fr": "Faisons donc du sommeil paisible une part constante de notre vie quotidienne."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "titre": "L'invention de l'imprimerie",
+      "piege": "« وَازْدَادَ » : forme VIII de زَادَ : le tāʾ de la forme devient dāl après le zāy ; on écrit ازْدَادَ et non « ازتاد ».",
+      "phrases": [
+        {
+          "ar": "قَبْلَ اخْتِرَاعِ الطِّبَاعَةِ كَانَ النُّسَّاخُ يَنْسَخُونَ الْكُتُبَ بِالْيَدِ.",
+          "fr": "Avant l'invention de l'imprimerie, les copistes recopiaient les livres à la main."
+        },
+        {
+          "ar": "وَكَانَ نَسْخُ كِتَابٍ وَاحِدٍ يَسْتَغْرِقُ أَشْهُرًا طَوِيلَةً مِنَ الْعَمَلِ الشَّاقِّ.",
+          "fr": "Copier un seul livre prenait de longs mois d'un travail pénible."
+        },
+        {
+          "ar": "لِذَلِكَ كَانَتِ الْكُتُبُ غَالِيَةَ الثَّمَنِ وَلَمْ يَمْلِكْهَا إِلَّا الْأَغْنِيَاءُ وَالْعُلَمَاءُ.",
+          "fr": "C'est pourquoi les livres coûtaient cher, et seuls les riches et les savants en possédaient."
+        },
+        {
+          "ar": "ثُمَّ ظَهَرَتْ آلَةٌ تَطْبَعُ الصَّفْحَةَ بِحُرُوفٍ مَصْنُوعَةٍ مِنَ الْمَعْدِنِ.",
+          "fr": "Puis est apparue une machine qui imprime la page avec des caractères faits de métal."
+        },
+        {
+          "ar": "فَأَمْكَنَ إِنْتَاجُ مِئَاتِ النُّسَخِ فِي زَمَنٍ قَصِيرٍ وَبِتَكْلِفَةٍ أَقَلَّ.",
+          "fr": "Il devint alors possible de produire des centaines d'exemplaires en peu de temps et à moindre coût."
+        },
+        {
+          "ar": "وَانْتَشَرَتِ الْمَعْرِفَةُ بَيْنَ النَّاسِ وَازْدَادَ عَدَدُ الْقُرَّاءِ ازْدِيَادًا كَبِيرًا.",
+          "fr": "Le savoir s'est répandu parmi les gens et le nombre de lecteurs a fortement augmenté."
+        },
+        {
+          "ar": "وَلَوْلَا هَذَا الِاخْتِرَاعُ لَمَا تَقَدَّمَتِ الْعُلُومُ بِهَذِهِ السُّرْعَةِ.",
+          "fr": "Sans cette invention, les sciences n'auraient pas progressé aussi vite."
+        },
+        {
+          "ar": "وَالْيَوْمَ نَقْرَأُ الْكُتُبَ عَلَى الشَّاشَاتِ وَلَكِنَّ الْوَرَقَ لَا يَزَالُ عَزِيزًا عَلَيْنَا.",
+          "fr": "Aujourd'hui, nous lisons des livres sur des écrans, mais le papier nous reste cher."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "titre": "La vie d'un agriculteur",
+      "piege": "« الْفَلَّاحُ » : le lām porte une chadda (lettre doublée, écrite une fois) et il est suivi d'un alif long.",
+      "phrases": [
+        {
+          "ar": "يَسْتَيْقِظُ الْفَلَّاحُ قَبْلَ طُلُوعِ الشَّمْسِ لِيَتَفَقَّدَ حَقْلَهُ وَمَاشِيَتَهُ.",
+          "fr": "L'agriculteur se lève avant le lever du soleil pour inspecter son champ et son bétail."
+        },
+        {
+          "ar": "فَالزِّرَاعَةُ مِهْنَةٌ تَتَطَلَّبُ جُهْدًا مُسْتَمِرًّا وَمَعْرِفَةً دَقِيقَةً بِالْفُصُولِ.",
+          "fr": "L'agriculture est un métier qui exige un effort continu et une connaissance précise des saisons."
+        },
+        {
+          "ar": "فِي الْخَرِيفِ يَحْرُثُ الْأَرْضَ وَيَبْذُرُ الْقَمْحَ ثُمَّ يَنْتَظِرُ نُزُولَ الْأَمْطَارِ.",
+          "fr": "En automne, il laboure la terre et sème le blé, puis attend la tombée des pluies."
+        },
+        {
+          "ar": "وَإِذَا تَأَخَّرَ الْمَطَرُ اضْطُرَّ إِلَى رَيِّ الْمَزْرُوعَاتِ بِمِيَاهِ الْآبَارِ.",
+          "fr": "Et si la pluie tarde, il est obligé d'irriguer les cultures avec l'eau des puits."
+        },
+        {
+          "ar": "وَفِي الرَّبِيعِ تَنْمُو السَّنَابِلُ وَتَمْتَلِئُ الْحُقُولُ بِاللَّوْنِ الْأَخْضَرِ.",
+          "fr": "Au printemps, les épis poussent et les champs se couvrent de vert."
+        },
+        {
+          "ar": "أَمَّا مَوْسِمُ الْحَصَادِ فَيَجْمَعُ الْعَائِلَةَ وَالْجِيرَانَ فِي عَمَلٍ مُشْتَرَكٍ.",
+          "fr": "Quant à la saison de la moisson, elle réunit la famille et les voisins dans un travail commun."
+        },
+        {
+          "ar": "وَيَشْعُرُ الْفَلَّاحُ بِالرِّضَا حِينَ يَرَى ثَمَرَةَ تَعَبِهِ فِي أَكْيَاسٍ مُمْتَلِئَةٍ.",
+          "fr": "L'agriculteur éprouve de la satisfaction quand il voit le fruit de sa peine dans des sacs pleins."
+        },
+        {
+          "ar": "لَوْلَا جُهْدُ الْفَلَّاحِينَ لَمَا وَجَدْنَا الْخُبْزَ عَلَى مَوَائِدِنَا كُلَّ يَوْمٍ.",
+          "fr": "Sans l'effort des agriculteurs, nous ne trouverions pas le pain sur nos tables chaque jour."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "titre": "Les nouvelles du jour",
+      "piege": "« أَلَّا » : contraction de أَنْ + لَا : le nūn disparaît, le lām est doublé (chadda) et le tout s'écrit en un seul mot.",
+      "phrases": [
+        {
+          "ar": "يَتَابِعُ جَدِّي نَشْرَةَ الْأَخْبَارِ عَلَى الْمِذْيَاعِ كُلَّ صَبَاحٍ مُنْذُ أَرْبَعِينَ سَنَةً.",
+          "fr": "Mon grand-père suit le bulletin d'information à la radio chaque matin depuis quarante ans."
+        },
+        {
+          "ar": "وَيَقُولُ إِنَّ الصَّوْتَ الْهَادِئَ لِلْمُذِيعِ يُعْطِيهِ إِحْسَاسًا بِالْأَمَانِ.",
+          "fr": "Et il dit que la voix calme du présentateur lui donne un sentiment de sécurité."
+        },
+        {
+          "ar": "أَمَّا أَنَا فَأُفَضِّلُ قِرَاءَةَ الصُّحُفِ عَلَى هَاتِفِي لِأَنَّهَا تَنْقُلُ الْخَبَرَ فَوْرًا.",
+          "fr": "Quant à moi, je préfère lire les journaux sur mon téléphone parce qu'ils transmettent l'information aussitôt."
+        },
+        {
+          "ar": "وَمَعَ ذَلِكَ أُدْرِكُ أَنَّ سُرْعَةَ الْخَبَرِ لَا تَعْنِي دَائِمًا صِحَّتَهُ.",
+          "fr": "Pourtant je sais que la rapidité d'une information ne signifie pas toujours son exactitude."
+        },
+        {
+          "ar": "فَالصَّحَفِيُّ الْمُحْتَرِمُ يَتَحَقَّقُ مِنْ مَصَادِرِهِ قَبْلَ أَنْ يَنْشُرَ أَيَّ مَعْلُومَةٍ.",
+          "fr": "Le journaliste respectable vérifie ses sources avant de publier la moindre information."
+        },
+        {
+          "ar": "وَإِذَا انْتَشَرَتْ إِشَاعَةٌ كَاذِبَةٌ وَجَبَ عَلَيْنَا أَلَّا نُصَدِّقَهَا وَلَا نُرَدِّدَهَا.",
+          "fr": "Et si une rumeur mensongère se répand, nous devons ne pas y croire et ne pas la répéter."
+        },
+        {
+          "ar": "إِنَّ الْقَارِئَ الْوَاعِيَ يُقَارِنُ بَيْنَ عِدَّةِ مَصَادِرَ قَبْلَ أَنْ يُكَوِّنَ رَأْيَهُ.",
+          "fr": "Le lecteur avisé compare plusieurs sources avant de se faire une opinion."
+        },
+        {
+          "ar": "وَهَذَا مَا يُحَاوِلُ جَدِّي أَنْ يُعَلِّمَنِي إِيَّاهُ كُلَّمَا جَلَسْنَا مَعًا.",
+          "fr": "C'est ce que mon grand-père essaie de m'enseigner chaque fois que nous nous asseyons ensemble."
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "titre": "Acheter en ligne",
+      "piege": "« اتِّخَاذِ » : forme VIII de أَخَذَ : le tāʾ d'iftiʿāl absorbe la hamza, d'où la chadda sur le tāʾ ; l'alif de liaison s'écrit sans s'entendre.",
+      "phrases": [
+        {
+          "ar": "أَصْبَحَ التَّسَوُّقُ عَبْرَ الْإِنْتَرْنِتِ عَادَةً يَوْمِيَّةً عِنْدَ كَثِيرٍ مِنَ النَّاسِ.",
+          "fr": "Faire ses achats sur Internet est devenu une habitude quotidienne pour beaucoup de gens."
+        },
+        {
+          "ar": "يَخْتَارُ الزَّبُونُ السِّلْعَةَ الَّتِي تُنَاسِبُهُ ثُمَّ يَدْفَعُ ثَمَنَهَا بِبِطَاقَةٍ مَصْرِفِيَّةٍ.",
+          "fr": "Le client choisit l'article qui lui convient puis en paie le prix par carte bancaire."
+        },
+        {
+          "ar": "وَتَصِلُهُ الطُّرُودُ إِلَى الْبَابِ دُونَ أَنْ يَضْطَرَّ إِلَى مُغَادَرَةِ بَيْتِهِ.",
+          "fr": "Et les colis lui arrivent à la porte sans qu'il ait à quitter sa maison."
+        },
+        {
+          "ar": "وَهَذَا يُوَفِّرُ الْوَقْتَ وَالْجُهْدَ وَلَا سِيَّمَا لِكِبَارِ السِّنِّ.",
+          "fr": "Cela fait gagner du temps et de l'effort, surtout aux personnes âgées."
+        },
+        {
+          "ar": "غَيْرَ أَنَّ بَعْضَ الْمُشْتَرِينَ يَنْدَمُونَ حِينَ يَكْتَشِفُونَ أَنَّ الْمُنْتَجَ لَا يُشْبِهُ الصُّورَةَ.",
+          "fr": "Cependant certains acheteurs regrettent quand ils découvrent que le produit ne ressemble pas à la photo."
+        },
+        {
+          "ar": "وَلِذَلِكَ يَنْبَغِي قِرَاءَةُ آرَاءِ الزَّبَائِنِ السَّابِقِينَ قَبْلَ اتِّخَاذِ أَيِّ قَرَارٍ.",
+          "fr": "Il convient donc de lire l'avis des clients précédents avant de prendre toute décision."
+        },
+        {
+          "ar": "وَإِذَا كَانَ الْبَائِعُ غَيْرَ مَعْرُوفٍ فَمِنَ الْأَفْضَلِ أَنْ نَتَرَدَّدَ قَلِيلًا.",
+          "fr": "Et si le vendeur est inconnu, il vaut mieux hésiter un peu."
+        },
+        {
+          "ar": "فَالشِّرَاءُ الْمُتَأَنِّي يَحْمِينَا مِنَ الْخَسَارَةِ وَمِنَ الْإِنْفَاقِ الزَّائِدِ.",
+          "fr": "Un achat réfléchi nous protège de la perte et des dépenses superflues."
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "titre": "Apprendre l'arabe",
+      "piege": "« الْقُرْآنِ » : la madda sur l'alif (آ) note une hamza suivie d'un alif long ; ne l'écris pas sans cette madda.",
+      "phrases": [
+        {
+          "ar": "يُقْبِلُ كَثِيرٌ مِنَ الْفَرَنْسِيِّينَ عَلَى تَعَلُّمِ اللُّغَةِ الْعَرَبِيَّةِ لِأَسْبَابٍ مُخْتَلِفَةٍ.",
+          "fr": "Beaucoup de Français s'attachent à apprendre la langue arabe pour des raisons diverses."
+        },
+        {
+          "ar": "فَبَعْضُهُمْ يُرِيدُ فَهْمَ الْقُرْآنِ الْكَرِيمِ وَبَعْضُهُمْ يَسْعَى إِلَى السَّفَرِ وَالتِّجَارَةِ.",
+          "fr": "Certains veulent comprendre le Coran, d'autres cherchent à voyager et à commercer."
+        },
+        {
+          "ar": "وَيَجِدُ الْمُبْتَدِئُ صُعُوبَةً فِي الْبِدَايَةِ بِسَبَبِ الْحُرُوفِ الْغَرِيبَةِ وَاتِّجَاهِ الْكِتَابَةِ.",
+          "fr": "Le débutant éprouve de la difficulté au début à cause des lettres étranges et du sens de l'écriture."
+        },
+        {
+          "ar": "لَكِنَّ الْمُثَابَرَةَ تُحَوِّلُ هَذِهِ الْعَقَبَاتِ إِلَى مُتْعَةٍ حَقِيقِيَّةٍ.",
+          "fr": "Mais la persévérance transforme ces obstacles en un véritable plaisir."
+        },
+        {
+          "ar": "فَمَنْ يُدَاوِمْ عَلَى الْقِرَاءَةِ كُلَّ يَوْمٍ يَكْتَسِبْ مُفْرَدَاتٍ جَدِيدَةً بِسُرْعَةٍ.",
+          "fr": "Celui qui persévère à lire chaque jour acquiert vite du vocabulaire nouveau."
+        },
+        {
+          "ar": "وَإِذَا اسْتَمَعَ إِلَى الْمُحَادَثَاتِ الْحَقِيقِيَّةِ تَحَسَّنَ نُطْقُهُ وَفَهْمُهُ مَعًا.",
+          "fr": "Et s'il écoute des conversations réelles, sa prononciation et sa compréhension s'améliorent ensemble."
+        },
+        {
+          "ar": "وَلَا شَكَّ فِي أَنَّ التَّعَرُّفَ عَلَى أُنَاسٍ يَتَكَلَّمُونَ الْعَرَبِيَّةَ يُسَرِّعُ التَّقَدُّمَ.",
+          "fr": "Nul doute que faire la connaissance de personnes qui parlent arabe accélère les progrès."
+        },
+        {
+          "ar": "هَكَذَا تُصْبِحُ الْعَرَبِيَّةُ جِسْرًا يَصِلُ بَيْنَ الثَّقَافَاتِ وَالشُّعُوبِ.",
+          "fr": "Ainsi l'arabe devient un pont entre les cultures et les peuples."
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "titre": "L'énergie solaire",
+      "piege": "« ثَلَاثِمِائَةِ » : les centaines s'écrivent en un seul mot, avec un alif muet dans « مِائَةٍ » et la hamza sur un yāʾ.",
+      "phrases": [
+        {
+          "ar": "تُشْرِقُ الشَّمْسُ فِي بِلَادِنَا أَكْثَرَ مِنْ ثَلَاثِمِائَةِ يَوْمٍ فِي السَّنَةِ.",
+          "fr": "Le soleil brille dans notre pays plus de trois cents jours par an."
+        },
+        {
+          "ar": "لِذَلِكَ تُفَكِّرُ الدَّوْلَةُ فِي الِاعْتِمَادِ عَلَى الطَّاقَةِ الشَّمْسِيَّةِ بَدَلًا مِنَ الْفَحْمِ.",
+          "fr": "C'est pourquoi l'État envisage de s'appuyer sur l'énergie solaire au lieu du charbon."
+        },
+        {
+          "ar": "وَقَدْ رُكِّبَتْ أَلْوَاحٌ ضَخْمَةٌ فَوْقَ أَسْطُحِ الْمَدَارِسِ وَالْمُسْتَشْفَيَاتِ.",
+          "fr": "De grands panneaux ont été installés sur les toits des écoles et des hôpitaux."
+        },
+        {
+          "ar": "تَمْتَصُّ هَذِهِ الْأَلْوَاحُ أَشِعَّةَ الشَّمْسِ وَتُحَوِّلُهَا إِلَى كَهْرَبَاءَ نَظِيفَةٍ.",
+          "fr": "Ces panneaux absorbent les rayons du soleil et les transforment en électricité propre."
+        },
+        {
+          "ar": "وَبِذَلِكَ انْخَفَضَتْ فَاتُورَةُ الْكَهْرَبَاءِ وَقَلَّ تَلَوُّثُ الْهَوَاءِ فِي الْمَدِينَةِ.",
+          "fr": "Ainsi la facture d'électricité a baissé et la pollution de l'air a diminué dans la ville."
+        },
+        {
+          "ar": "وَلَوْ عَمَّمْنَا هَذِهِ التَّجْرِبَةَ عَلَى الْبُيُوتِ لَوَفَّرْنَا مَبَالِغَ كَبِيرَةً.",
+          "fr": "Si nous généralisions cette expérience aux maisons, nous économiserions de grosses sommes."
+        },
+        {
+          "ar": "إِلَّا أَنَّ تَكَالِيفَ التَّرْكِيبِ مَا زَالَتْ مُرْتَفِعَةً بِالنِّسْبَةِ لِلْأُسَرِ الْفَقِيرَةِ.",
+          "fr": "Toutefois les coûts d'installation restent élevés pour les familles pauvres."
+        },
+        {
+          "ar": "وَلِهَذَا تَدْرُسُ الْحُكُومَةُ مَنْحَ قُرُوضٍ مُيَسَّرَةٍ تُشَجِّعُ الْأُسَرَ عَلَى الْمُشَارَكَةِ.",
+          "fr": "C'est pourquoi le gouvernement étudie l'octroi de prêts facilités qui encouragent les familles à y participer."
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "titre": "Un grand voyageur",
+      "piege": "« يَقْرَؤُونَ » : la hamza à la damma suivie du wāw du pluriel s'écrit sur un wāw (ؤ) ; à l'inaccompli, ce wāw n'est pas suivi d'un alif muet.",
+      "phrases": [
+        {
+          "ar": "غَادَرَ رَحَّالَةٌ مَغْرِبِيٌّ مَدِينَتَهُ وَهُوَ فِي الْعِشْرِينَ مِنْ عُمْرِهِ لِيُؤَدِّيَ فَرِيضَةَ الْحَجِّ.",
+          "fr": "Un grand voyageur originaire du Maghreb quitta sa ville à vingt ans pour accomplir le pèlerinage."
+        },
+        {
+          "ar": "لَكِنَّ الرِّحْلَةَ طَالَتْ فَقَدْ أَعْجَبَتْهُ الْبُلْدَانُ الَّتِي زَارَهَا فَوَاصَلَ سَيْرَهُ.",
+          "fr": "Mais le voyage se prolongea, car les pays qu'il avait visités lui avaient plu, et il poursuivit sa route."
+        },
+        {
+          "ar": "عَبَرَ الصَّحَارِيَ وَرَكِبَ الْبِحَارَ وَنَزَلَ ضَيْفًا فِي قُصُورِ الْمُلُوكِ وَبُيُوتِ الْفُقَرَاءِ.",
+          "fr": "Il traversa les déserts, navigua sur les mers, et fut l'hôte des palais des rois comme des maisons des pauvres."
+        },
+        {
+          "ar": "وَقَدْ تَعَلَّمَ مِنْ كُلِّ شَعْبٍ عَادَاتِهِ وَلُغَتَهُ وَطَرِيقَةَ عَيْشِهِ.",
+          "fr": "Il apprit de chaque peuple ses coutumes, sa langue et sa manière de vivre."
+        },
+        {
+          "ar": "وَبَعْدَ سَنَوَاتٍ طَوِيلَةٍ عَادَ إِلَى وَطَنِهِ وَقَدْ شَابَ شَعْرُهُ.",
+          "fr": "Après de longues années, il retourna dans son pays, les cheveux désormais blancs."
+        },
+        {
+          "ar": "طَلَبَ مِنْهُ الْحَاكِمُ أَنْ يَكْتُبَ مَا رَآهُ حَتَّى لَا تَضِيعَ ذِكْرَيَاتُهُ.",
+          "fr": "Le souverain lui demanda d'écrire ce qu'il avait vu afin que ses souvenirs ne se perdent pas."
+        },
+        {
+          "ar": "فَأَمْلَى عَلَى كَاتِبٍ مَاهِرٍ كِتَابًا كَبِيرًا يُعَدُّ مِنْ أَهَمِّ كُتُبِ الرِّحْلَاتِ.",
+          "fr": "Il dicta alors à un habile scribe un grand livre, considéré comme l'un des plus importants récits de voyage."
+        },
+        {
+          "ar": "وَمَا زَالَ النَّاسُ يَقْرَؤُونَ هَذَا الْكِتَابَ لِيَتَعَرَّفُوا عَلَى عَالَمِ الْمَاضِي.",
+          "fr": "Les gens lisent encore ce livre pour découvrir le monde d'autrefois."
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "titre": "La prière du vendredi",
+      "piege": "« مُتَرَاصَّةً » : participe de la forme VI (تَرَاصَّ) : le ṣād est doublé (chadda), et le tanwīn fatḥ sur la tāʾ marbūṭa n'a pas d'alif.",
+      "phrases": [
+        {
+          "ar": "يَتَوَجَّهُ الْمُصَلُّونَ يَوْمَ الْجُمُعَةِ إِلَى الْمَسْجِدِ الْكَبِيرِ فِي حَيِّنَا.",
+          "fr": "Le vendredi, les fidèles se dirigent vers la grande mosquée de notre quartier."
+        },
+        {
+          "ar": "يَغْتَسِلُونَ وَيَلْبَسُونَ أَنْظَفَ ثِيَابِهِمْ وَيَتَطَيَّبُونَ احْتِرَامًا لِهَذَا الْيَوْمِ.",
+          "fr": "Ils font leurs ablutions, portent leurs vêtements les plus propres et se parfument par respect pour ce jour."
+        },
+        {
+          "ar": "وَقَبْلَ الصَّلَاةِ يَصْعَدُ الْخَطِيبُ الْمِنْبَرَ وَيُوجِّهُ إِلَى النَّاسِ كَلِمَةً نَافِعَةً.",
+          "fr": "Avant la prière, le prédicateur monte en chaire et adresse aux gens un propos utile."
+        },
+        {
+          "ar": "يُوصِي الْخَطِيبُ بِالرَّحْمَةِ وَالصِّدْقِ وَحُسْنِ الْجِوَارِ وَبِرِّ الْوَالِدَيْنِ.",
+          "fr": "Le prédicateur recommande la miséricorde, la sincérité, le bon voisinage et la piété envers les parents."
+        },
+        {
+          "ar": "ثُمَّ يَقِفُ الْجَمِيعُ صُفُوفًا مُتَرَاصَّةً وَيُصَلُّونَ خَلْفَ الْإِمَامِ فِي سُكُونٍ.",
+          "fr": "Puis tous se tiennent en rangs serrés et prient derrière l'imam dans le calme."
+        },
+        {
+          "ar": "وَبَعْدَ انْتِهَاءِ الصَّلَاةِ يَتَصَافَحُ الْإِخْوَةُ وَيَتَبَادَلُونَ التَّحِيَّةَ وَالدُّعَاءَ.",
+          "fr": "Après la fin de la prière, les frères se serrent la main et échangent salutations et invocations."
+        },
+        {
+          "ar": "وَإِذَا لَقِيَ أَحَدُهُمْ جَارًا مَرِيضًا سَأَلَ عَنْ حَالِهِ وَوَعَدَ بِزِيَارَتِهِ.",
+          "fr": "Et si l'un d'eux croise un voisin malade, il prend de ses nouvelles et promet de lui rendre visite."
+        },
+        {
+          "ar": "فَالْمَسْجِدُ لَيْسَ مَكَانَ عِبَادَةٍ فَحَسْبُ بَلْ هُوَ أَيْضًا مَجْلِسُ أُلْفَةٍ وَتَعَاوُنٍ.",
+          "fr": "Car la mosquée n'est pas seulement un lieu d'adoration, c'est aussi un lieu de convivialité et d'entraide."
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "titre": "Les préparatifs de l'Aïd",
+      "piege": "« الْأُمَّهَاتُ » : hamza à la damma sur un alif (أُ), mīm doublé (chadda) ; le hāʾ est écrit dans ce pluriel, alors que « mère » (أُمٌّ) n'en a pas.",
+      "phrases": [
+        {
+          "ar": "قَبْلَ الْعِيدِ بِأُسْبُوعٍ تَبْدَأُ الْأُسَرُ فِي تَنْظِيفِ الْبُيُوتِ وَتَزْيِينِهَا.",
+          "fr": "Une semaine avant l'Aïd, les familles commencent à nettoyer et décorer les maisons."
+        },
+        {
+          "ar": "وَتَشْتَرِي الْأُمَّهَاتُ مَلَابِسَ جَدِيدَةً لِلْأَطْفَالِ وَتَصْنَعُ الْحَلْوَيَاتِ التَّقْلِيدِيَّةَ.",
+          "fr": "Les mères achètent de nouveaux vêtements pour les enfants et préparent les douceurs traditionnelles."
+        },
+        {
+          "ar": "وَيَتَسَابَقُ الصِّغَارُ إِلَى مُسَاعَدَتِهِنَّ فِي خَلْطِ الْعَجِينِ وَتَشْكِيلِ الْقِطَعِ.",
+          "fr": "Les petits rivalisent pour les aider à mélanger la pâte et à façonner les pièces."
+        },
+        {
+          "ar": "وَفِي لَيْلَةِ الْعِيدِ لَا يَنَامُ كَثِيرٌ مِنْهُمْ مِنْ شِدَّةِ الْفَرَحِ.",
+          "fr": "La veille de l'Aïd, beaucoup d'entre eux ne dorment pas tant ils sont joyeux."
+        },
+        {
+          "ar": "وَفِي الصَّبَاحِ يَتَوَجَّهُ النَّاسُ إِلَى الْمُصَلَّى لِأَدَاءِ صَلَاةِ الْعِيدِ.",
+          "fr": "Au matin, les gens se rendent au lieu de prière pour accomplir la prière de l'Aïd."
+        },
+        {
+          "ar": "ثُمَّ يُهَنِّئُ بَعْضُهُمْ بَعْضًا وَيَتَمَنَّوْنَ لِبَعْضِهِمْ عَامًا مَلِيئًا بِالْخَيْرِ.",
+          "fr": "Puis ils se félicitent les uns les autres et se souhaitent une année pleine de bien."
+        },
+        {
+          "ar": "وَتَمْتَلِئُ الْمَوَائِدُ بِأَطْيَبِ الْأَطْعِمَةِ وَيَجْتَمِعُ الْأَقَارِبُ عَلَى الْمَحَبَّةِ.",
+          "fr": "Les tables se remplissent des meilleurs mets, et les proches se réunissent dans l'affection."
+        },
+        {
+          "ar": "وَيَحْصُلُ الصِّغَارُ عَلَى هَدَايَا صَغِيرَةٍ تُدْخِلُ السُّرُورَ عَلَى قُلُوبِهِمْ.",
+          "fr": "Et les petits reçoivent de modestes cadeaux qui font entrer la joie dans leurs cœurs."
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "titre": "Observer les étoiles",
+      "piege": "« وَسُؤَالٍ » : la hamza à la damma s'écrit sur un wāw (ؤ), suivi de l'alif long ; le tanwīn kasra se place sur le lām.",
+      "phrases": [
+        {
+          "ar": "يَهْوَى أَخِي الْأَكْبَرُ مُرَاقَبَةَ النُّجُومِ مُنْذُ أَنْ كَانَ فِي الْعَاشِرَةِ مِنْ عُمْرِهِ.",
+          "fr": "Mon grand frère adore observer les étoiles depuis l'âge de dix ans."
+        },
+        {
+          "ar": "اشْتَرَى لَهُ أَبِي مِنْظَارًا فَلَكِيًّا فَصَارَ يَصْعَدُ بِهِ إِلَى السَّطْحِ.",
+          "fr": "Mon père lui a acheté un télescope, et il s'est mis à monter avec sur le toit."
+        },
+        {
+          "ar": "يَقُولُ إِنَّ السَّمَاءَ الصَّافِيَةَ بَعِيدًا عَنْ أَضْوَاءِ الْمَدِينَةِ كِتَابٌ مَفْتُوحٌ.",
+          "fr": "Il dit que le ciel limpide, loin des lumières de la ville, est un livre ouvert."
+        },
+        {
+          "ar": "لَقَدْ تَعَلَّمَ كَيْفَ يُمَيِّزُ الْكَوَاكِبَ مِنَ النُّجُومِ وَكَيْفَ يَتَتَبَّعُ حَرَكَةَ الْقَمَرِ.",
+          "fr": "Il a appris à distinguer les planètes des étoiles et à suivre le mouvement de la lune."
+        },
+        {
+          "ar": "وَفِي إِحْدَى اللَّيَالِي رَأَيْنَا مَعًا حَلَقَاتِ كَوْكَبٍ بَعِيدٍ تَلْمَعُ كَالْفِضَّةِ.",
+          "fr": "Une nuit, nous avons vu ensemble les anneaux d'une planète lointaine briller comme de l'argent."
+        },
+        {
+          "ar": "حِينَهَا أَدْرَكْتُ أَنَّ الْكَوْنَ أَوْسَعُ بِكَثِيرٍ مِمَّا يَتَصَوَّرُهُ الْإِنْسَانُ.",
+          "fr": "Alors j'ai compris que l'univers est bien plus vaste que ce que l'homme imagine."
+        },
+        {
+          "ar": "وَلَوْ لَمْ يَكُنْ لَدَيْنَا هَذَا الْمِنْظَارُ لَظَلَّتْ تِلْكَ النُّجُومُ مُجَرَّدَ نِقَاطٍ صَغِيرَةٍ.",
+          "fr": "Si nous n'avions pas ce télescope, ces étoiles seraient restées de simples petits points."
+        },
+        {
+          "ar": "فَالْفُضُولُ الْعِلْمِيُّ يَبْدَأُ بِنَظْرَةٍ إِلَى السَّمَاءِ وَسُؤَالٍ بَسِيطٍ.",
+          "fr": "Car la curiosité scientifique commence par un regard vers le ciel et une question simple."
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "titre": "Les abeilles",
+      "piege": "« تَدَّخِرُهُ » : forme VIII de ذَخَرَ : le tāʾ de la forme devient dāl et se fond dans le dāl de la racine, d'où une chadda (ادَّخَرَ).",
+      "phrases": [
+        {
+          "ar": "تُعَدُّ النَّحْلَةُ مِنْ أَنْفَعِ الْحَشَرَاتِ لِلْإِنْسَانِ وَلِلنَّبَاتَاتِ.",
+          "fr": "L'abeille compte parmi les insectes les plus utiles à l'homme et aux plantes."
+        },
+        {
+          "ar": "فَهِيَ تَنْتَقِلُ مِنْ زَهْرَةٍ إِلَى أُخْرَى لِتَجْمَعَ الرَّحِيقَ وَتَنْقُلَ حُبُوبَ اللِّقَاحِ.",
+          "fr": "Elle passe d'une fleur à l'autre pour récolter le nectar et transporter le pollen."
+        },
+        {
+          "ar": "وَيَعِيشُ فِي الْخَلِيَّةِ الْوَاحِدَةِ آلَافُ النَّحْلِ وَلِكُلٍّ مِنْهَا عَمَلٌ مُحَدَّدٌ.",
+          "fr": "Dans une même ruche vivent des milliers d'abeilles, et chacune a une tâche précise."
+        },
+        {
+          "ar": "بَعْضُهَا يَحْرُسُ الْمَدْخَلَ وَبَعْضُهَا يُنَظِّفُ الْخَلِيَّةَ وَبَعْضُهَا يُرَبِّي الصِّغَارَ.",
+          "fr": "Les unes gardent l'entrée, d'autres nettoient la ruche, d'autres encore élèvent les petites."
+        },
+        {
+          "ar": "وَتَصْنَعُ الْعَامِلَاتُ مِنَ الرَّحِيقِ عَسَلًا لَذِيذًا تَدَّخِرُهُ لِفَصْلِ الشِّتَاءِ.",
+          "fr": "Les ouvrières fabriquent à partir du nectar un miel délicieux qu'elles mettent en réserve pour l'hiver."
+        },
+        {
+          "ar": "أَمَّا مُرَبِّي النَّحْلِ فَيَأْخُذُ جُزْءًا مِنْهُ وَيَتْرُكُ الْبَاقِيَ لِلْخَلِيَّةِ.",
+          "fr": "Quant à l'apiculteur, il en prend une partie et laisse le reste à la ruche."
+        },
+        {
+          "ar": "وَإِذَا اخْتَفَتِ النَّحْلُ مِنْ حُقُولِنَا انْخَفَضَ إِنْتَاجُ الْفَوَاكِهِ وَالْخُضَرِ كَثِيرًا.",
+          "fr": "Et si les abeilles disparaissent de nos champs, la production de fruits et de légumes chute beaucoup."
+        },
+        {
+          "ar": "لِذَلِكَ يَجِبُ أَنْ نَحْمِيَهَا مِنَ السُّمُومِ وَنَزْرَعَ لَهَا الْأَزْهَارَ.",
+          "fr": "C'est pourquoi nous devons les protéger des poisons et planter des fleurs pour elles."
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "titre": "La campagne de vaccination",
+      "piege": "« التَّطْعِيمَ » : le lām de l'article s'écrit devant le tāʾ ; ne confonds pas ط (ṭāʾ) et ت, ni ع (ʿayn) et la hamza.",
+      "phrases": [
+        {
+          "ar": "أَطْلَقَتْ وِزَارَةُ الصِّحَّةِ حَمْلَةً وَطَنِيَّةً لِتَطْعِيمِ الْأَطْفَالِ ضِدَّ الْأَمْرَاضِ الْمُعْدِيَةِ.",
+          "fr": "Le ministère de la Santé a lancé une campagne nationale pour vacciner les enfants contre les maladies contagieuses."
+        },
+        {
+          "ar": "وَقَدْ أُقِيمَتْ مَرَاكِزُ مُؤَقَّتَةٌ فِي الْمَدَارِسِ وَالْأَسْوَاقِ لِيَسْهُلَ الْوُصُولُ إِلَيْهَا.",
+          "fr": "Des centres provisoires ont été installés dans les écoles et les marchés pour en faciliter l'accès."
+        },
+        {
+          "ar": "وَيَشْرَحُ الْأَطِبَّاءُ لِلْآبَاءِ أَنَّ اللِّقَاحَ يُقَوِّي مَنَاعَةَ الْجِسْمِ وَلَا يُسَبِّبُ ضَرَرًا.",
+          "fr": "Les médecins expliquent aux parents que le vaccin renforce l'immunité du corps et ne cause pas de tort."
+        },
+        {
+          "ar": "وَيَطْمَئِنُّ الْأَهْلُ حِينَ يَرَوْنَ الْمُمَرِّضِينَ يَعْمَلُونَ بِلُطْفٍ وَصَبْرٍ.",
+          "fr": "Les parents se rassurent quand ils voient les infirmiers travailler avec douceur et patience."
+        },
+        {
+          "ar": "وَكَانَ بَعْضُ الصِّغَارِ يَبْكُونَ خَوْفًا ثُمَّ يَضْحَكُونَ عِنْدَمَا يَنْتَهِي كُلُّ شَيْءٍ.",
+          "fr": "Certains petits pleuraient de peur puis riaient quand tout était fini."
+        },
+        {
+          "ar": "وَيَحْصُلُ كُلُّ طِفْلٍ عَلَى بِطَاقَةٍ تُسَجَّلُ فِيهَا الْجُرْعَاتُ الَّتِي تَلَقَّاهَا.",
+          "fr": "Chaque enfant reçoit une carte où sont inscrites les doses qu'il a reçues."
+        },
+        {
+          "ar": "وَلَوْ أَهْمَلَ النَّاسُ التَّطْعِيمَ لَعَادَتْ أَمْرَاضٌ كَانَتْ قَدْ زَالَتْ مُنْذُ عُقُودٍ.",
+          "fr": "Si les gens négligeaient la vaccination, des maladies disparues depuis des décennies reviendraient."
+        },
+        {
+          "ar": "فَالْوِقَايَةُ خَيْرٌ مِنَ الْعِلَاجِ وَصِحَّةُ الْفَرْدِ مَسْؤُولِيَّةُ الْمُجْتَمَعِ كُلِّهِ.",
+          "fr": "Mieux vaut prévenir que guérir, et la santé de l'individu est la responsabilité de toute la société."
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "titre": "Grandir avec nos aînés",
+      "piege": "« وَذَاكِرَتُنَا » : ذ (dhāl) ne se confond ni avec ز ni avec ظ ; la tāʾ marbūṭa devient une tāʾ ouverte devant le suffixe « نَا ».",
+      "phrases": [
+        {
+          "ar": "يَعِيشُ جَدِّي وَجَدَّتِي مَعَنَا فِي الْبَيْتِ نَفْسِهِ مُنْذُ أَنْ وُلِدْتُ.",
+          "fr": "Mon grand-père et ma grand-mère vivent avec nous dans la même maison depuis ma naissance."
+        },
+        {
+          "ar": "وَقَدْ تَعَلَّمْنَا مِنْهُمَا أُمُورًا كَثِيرَةً لَا تُوجَدُ فِي الْمَدَارِسِ وَلَا فِي الْكُتُبِ.",
+          "fr": "Nous avons appris d'eux beaucoup de choses qui ne se trouvent ni à l'école ni dans les livres."
+        },
+        {
+          "ar": "فَهُمَا يَحْكِيَانِ لَنَا قِصَصًا عَنْ زَمَنٍ كَانَتِ الْحَيَاةُ فِيهِ أَبْسَطَ وَأَصْعَبَ مَعًا.",
+          "fr": "Ils nous racontent des histoires d'un temps où la vie était à la fois plus simple et plus dure."
+        },
+        {
+          "ar": "وَنَحْنُ بِدَوْرِنَا نُسَاعِدُهُمَا عَلَى اسْتِعْمَالِ الْهَاتِفِ وَمُتَابَعَةِ مَوَاعِيدِ الْأَدْوِيَةِ.",
+          "fr": "Et nous, à notre tour, les aidons à utiliser le téléphone et à suivre les horaires des médicaments."
+        },
+        {
+          "ar": "وَهَكَذَا يَتَبَادَلُ الْجِيلَانِ الْعَطَاءَ وَيَشْعُرُ كُلٌّ مِنْهُمَا بِأَنَّهُ مُفِيدٌ لِلْآخَرِ.",
+          "fr": "Ainsi les deux générations échangent leurs dons et chacune sent qu'elle est utile à l'autre."
+        },
+        {
+          "ar": "وَإِذَا غَابَ أَحَدُهُمَا عَنِ الْمَائِدَةِ شَعَرَ الْبَيْتُ كُلُّهُ بِفَرَاغٍ كَبِيرٍ.",
+          "fr": "Et si l'un d'eux est absent de la table, toute la maison ressent un grand vide."
+        },
+        {
+          "ar": "وَلَوْ عَاشَ كُلُّ جِيلٍ فِي مَعْزِلٍ لَضَاعَتْ حِكْمَةٌ لَا تُقَدَّرُ بِثَمَنٍ.",
+          "fr": "Si chaque génération vivait à l'écart, se perdrait une sagesse qui n'a pas de prix."
+        },
+        {
+          "ar": "فَلْنُكْرِمْ كِبَارَنَا وَنَسْتَمِعْ إِلَيْهِمْ فَإِنَّهُمْ جُذُورُنَا وَذَاكِرَتُنَا.",
+          "fr": "Honorons donc nos aînés et écoutons-les, car ils sont nos racines et notre mémoire."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "ar-le-chat-de-la-bibliotheque",
+  "titre": "قِطُّ الْمَكْتَبَةِ",
+  "titreFr": "Le chat de la bibliothèque",
+  "auteur": "HaqqReason",
+  "niveau": "A1",
+  "genre": "Tranche de vie",
+  "resume": "Dans une petite bibliothèque de Tunis vit un chat blanc nommé Mimo. Yasmina, qui n'aime pas lire, le suit chaque jour entre les rayons. Où le chat va-t-il l'emmener ?",
+  "questions": [
+    {
+      "q": "Où se trouve la petite bibliothèque ?",
+      "o": [
+        "À Tunis",
+        "À Paris",
+        "Au Caire"
+      ],
+      "i": "Relis la première page.",
+      "e": "La petite bibliothèque se trouve dans la ville de Tunis."
+    },
+    {
+      "q": "De quelle couleur est le chat ?",
+      "o": [
+        "Blanc",
+        "Noir",
+        "Roux"
+      ],
+      "i": "Relis la première page.",
+      "e": "Le chat de la bibliothèque est blanc et il s'appelle Mimo."
+    },
+    {
+      "q": "Que pense Yasmina des livres au début ?",
+      "o": [
+        "Elle les trouve ennuyeux",
+        "Elle les adore",
+        "Elle a peur d'eux"
+      ],
+      "i": "Relis la deuxième page.",
+      "e": "Yasmina dit que les livres sont ennuyeux : elle préfère dessiner et jouer."
+    },
+    {
+      "q": "Que fait Mimo quand il se lève ?",
+      "o": [
+        "Il marche entre les rayons",
+        "Il sort de la bibliothèque",
+        "Il mange dans la cuisine"
+      ],
+      "i": "Relis la troisième page.",
+      "e": "Mimo marche lentement entre les rayons et Yasmina le suit."
+    },
+    {
+      "q": "Que voit Yasmina dans le livre rouge ?",
+      "o": [
+        "De belles images d'animaux",
+        "Une carte de Tunis",
+        "Une recette de cuisine"
+      ],
+      "i": "Relis la quatrième page.",
+      "e": "Dans le livre rouge, il y a de belles images : un chat, un chien et un oiseau."
+    },
+    {
+      "q": "Que lit Yasmina dans le livre bleu ?",
+      "o": [
+        "Une phrase sur la mer",
+        "Une histoire de roi",
+        "Une phrase sur le désert"
+      ],
+      "i": "Relis la cinquième page.",
+      "e": "Dans le livre bleu, elle voit une image de la mer et elle lit : la mer est grande et bleue."
+    },
+    {
+      "q": "Que dit Yasmina à propos des livres après plusieurs jours ?",
+      "o": [
+        "Les livres ne sont pas ennuyeux",
+        "Les livres sont trop lourds",
+        "Elle ne veut plus venir"
+      ],
+      "i": "Relis la sixième page.",
+      "e": "Yasmina dit que les livres ne sont pas ennuyeux et qu'elle aime les histoires."
+    },
+    {
+      "q": "Où Yasmina retrouve-t-elle Mimo ?",
+      "o": [
+        "Dans une boîte, sur un rayon haut",
+        "Dans la rue",
+        "Sous le bureau"
+      ],
+      "i": "Relis la septième page.",
+      "e": "Mimo dort dans une boîte sur le rayon haut."
+    }
+  ]
+}

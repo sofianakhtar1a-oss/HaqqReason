@@ -21,6 +21,16 @@ const FICHIERS: Record<Section["id"], Record<Palier, () => Promise<Fichier>>> = 
     b: () => import("./grammaire-b"),
     c: () => import("./grammaire-c"),
   },
+  "ar-conjugaison": {
+    a: () => import("./ar-conjugaison-a"),
+    b: () => import("./ar-conjugaison-b"),
+    c: () => import("./ar-conjugaison-c"),
+  },
+  "ar-grammaire": {
+    a: () => import("./ar-grammaire-a"),
+    b: () => import("./ar-grammaire-b"),
+    c: () => import("./ar-grammaire-c"),
+  },
 };
 
 /** L'explication d'une leçon (null si elle n'en a pas encore). */

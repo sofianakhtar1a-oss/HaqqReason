@@ -5,6 +5,7 @@ import { resoudre } from "@/lib/modules/modules";
 import { dbAdmin } from "@/lib/supabase";
 import { elementDEntree } from "./dictionnaire";
 import { avatarSur, evaluer, nomPublic, type ReponseEnvoyee } from "./points";
+import { TOUTES_LES_ENTREES_AR } from "./arabe/themes/index";
 import { TOUTES_LES_ENTREES } from "./themes/index";
 import type { Element } from "./types";
 
@@ -13,7 +14,7 @@ import type { Element } from "./types";
  * tout passe par ici, après vérification de la session du compte.
  */
 
-/* ---------- Les mots que le serveur sait juger : les thèmes publiés, et ceux d'origine ---------- */
+/* ---------- Les mots que le serveur sait juger : les thèmes publiés, ceux d'origine et ceux de l'arabe ---------- */
 
 let connus: { carte: Map<string, Element>; expire: number } | null = null;
 
@@ -21,6 +22,8 @@ async function motsConnus(): Promise<Map<string, Element>> {
   if (connus && connus.expire > Date.now()) return connus.carte;
   const carte = new Map<string, Element>();
   for (const e of TOUTES_LES_ENTREES) carte.set(e.id, elementDEntree(e));
+  // Les mots de l'arabe (« ar:… ») se jugent de la même façon (la vérification connaît l'arabe).
+  for (const e of TOUTES_LES_ENTREES_AR) carte.set(e.id, elementDEntree(e));
   // Les mots que le créateur a ajoutés ou corrigés dans ses thèmes publiés l'emportent.
   const publies = resoudre("langues", await contenuPublie("langues")).themes ?? [];
   for (const t of publies) for (const e of t.entrees) carte.set(e.id, elementDEntree(e));

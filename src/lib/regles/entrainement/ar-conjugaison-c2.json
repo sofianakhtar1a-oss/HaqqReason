@@ -1,0 +1,801 @@
+{
+ "ar-conditionnel": [
+  {
+   "d": 1,
+   "q": "« Si tu étudies, tu réussis » avec deux accomplis :",
+   "o": [
+    "إِنْ دَرَسْتَ نَجَحْتَ",
+    "إِنْ تَدْرُسَ نَجَحْتَ",
+    "إِنْ دَرَسْتَ تَنْجَحَ"
+   ],
+   "i": "Deux accomplis après إِنْ.",
+   "e": "إِنْ دَرَسْتَ نَجَحْتَ."
+  },
+  {
+   "d": 1,
+   "q": "إِذَا s'emploie pour…",
+   "o": [
+    "un fait certain ou habituel",
+    "une impossibilité",
+    "un regret"
+   ],
+   "i": "Pense à « quand ».",
+   "e": "إِذَا : certain ou habituel."
+  },
+  {
+   "d": 1,
+   "q": "Quel outil introduit une condition irréelle ?",
+   "o": [
+    "لَوْ",
+    "إِنْ",
+    "إِذَا"
+   ],
+   "i": "Un seul outil prend لَـ dans la réponse.",
+   "e": "لَوْ."
+  },
+  {
+   "d": 1,
+   "q": "Écris : « Si tu avais étudié, tu aurais réussi. »",
+   "r": [
+    "لَوْ دَرَسْتَ لَنَجَحْتَ",
+    "لو درست لنجحت"
+   ],
+   "i": "لَوْ + accompli + لَـ + accompli.",
+   "e": "لَوْ دَرَسْتَ لَنَجَحْتَ."
+  },
+  {
+   "d": 1,
+   "q": "Touche l'outil de condition.",
+   "p": "*إِنْ تَجْتَهِدْ تَنْجَحْ.",
+   "i": "C'est le premier mot.",
+   "e": "إِنْ."
+  },
+  {
+   "d": 2,
+   "q": "« Si tu n'étudies pas, tu échoueras » :",
+   "o": [
+    "إِنْ لَمْ تَدْرُسْ فَسَوْفَ تَرْسُبُ",
+    "إِنْ لَمْ تَدْرُسْ سَوْفَ تَرْسُبُ",
+    "إِنْ لَمْ تَدْرُسْ لَسَوْفَ تَرْسُبُ"
+   ],
+   "i": "La réponse en سَوْفَ a besoin d'une charnière.",
+   "e": "فَسَوْفَ."
+  },
+  {
+   "d": 2,
+   "q": "Dans إِنْ تَزُرْنِي أُكْرِمْكَ, les deux verbes sont…",
+   "o": [
+    "à l'apocopé",
+    "au subjonctif",
+    "à l'accompli"
+   ],
+   "i": "Cherche le soukoun.",
+   "e": "إِنْ + deux apocopés."
+  },
+  {
+   "d": 2,
+   "q": "Écris « si vous (masculin) étudiez, vous réussirez » : إِنْ ___ تَنْجَحُوا (verbe دَرَسَ).",
+   "r": [
+    "تَدْرُسُوا",
+    "تدرسوا"
+   ],
+   "i": "Le nûn tombe aussi.",
+   "e": "إِنْ تَدْرُسُوا تَنْجَحُوا."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « Quand vient le printemps, les fleurs poussent. »",
+   "m": [
+    "إِذَا",
+    "جَاءَ",
+    "الرَّبِيعُ",
+    "نَبَتَتِ",
+    "الزُّهُورُ"
+   ],
+   "fin": ".",
+   "i": "إِذَا + accompli, puis la réponse.",
+   "e": "إِذَا جَاءَ الرَّبِيعُ نَبَتَتِ الزُّهُورُ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "لَوْ دَرَسْتَ فَنَجَحْتَ.",
+   "r": [
+    "لَوْ دَرَسْتَ لَنَجَحْتَ",
+    "لو درست لنجحت"
+   ],
+   "i": "La réponse de لَوْ s'ouvre autrement.",
+   "e": "لَنَجَحْتَ."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase est correcte ?",
+   "o": [
+    "إِنْ لَمْ تَصْبِرْ فَلَنْ تَنْجَحَ",
+    "إِنْ لَمْ تَصْبِرْ لَنْ تَنْجَحَ",
+    "إِنْ لَمْ تَصْبِرُ فَلَنْ تَنْجَحَ"
+   ],
+   "i": "La réponse en لَنْ a besoin d'une charnière, et la condition d'un apocopé.",
+   "e": "فَلَنْ + تَصْبِرْ."
+  },
+  {
+   "d": 3,
+   "q": "Écris la charnière : إِنْ كُنْتَ جَائِعًا ___ كُلْ.",
+   "r": [
+    "فَ",
+    "ف"
+   ],
+   "i": "La réponse est un impératif.",
+   "e": "فَكُلْ."
+  },
+  {
+   "d": 3,
+   "q": "Touche la réponse de la condition.",
+   "p": "إِنْ تَزُرْنَا *نُكْرِمْكَ.",
+   "i": "Elle vient après le premier verbe.",
+   "e": "نُكْرِمْكَ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « Si tu es fatigué, repose-toi. »",
+   "m": [
+    "إِنْ",
+    "كُنْتَ",
+    "مُتْعَبًا",
+    "فَاسْتَرِحْ"
+   ],
+   "fin": ".",
+   "i": "L'impératif prend فَـ.",
+   "e": "إِنْ كُنْتَ مُتْعَبًا فَاسْتَرِحْ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "إِنْ لَمْ تَدْرُسْ لَنْ تَنْجَحَ.",
+   "r": [
+    "إِنْ لَمْ تَدْرُسْ فَلَنْ تَنْجَحَ",
+    "إن لم تدرس فلن تنجح"
+   ],
+   "i": "Il manque la charnière.",
+   "e": "فَلَنْ."
+  }
+ ],
+ "ar-nun-insistance": [
+  {
+   "d": 1,
+   "q": "Quel verbe porte le nûn d'insistance ?",
+   "o": [
+    "لَأَكْتُبَنَّ",
+    "أَكْتُبُ",
+    "كَتَبْتُ"
+   ],
+   "i": "Cherche la chadda sur le nûn final.",
+   "e": "لَأَكْتُبَنَّ."
+  },
+  {
+   "d": 1,
+   "q": "À quoi sert le nûn d'insistance ?",
+   "o": [
+    "À insister sur l'action",
+    "À nier l'action",
+    "À mettre au passif"
+   ],
+   "i": "Pense à « sans faute ».",
+   "e": "Il renforce le verbe."
+  },
+  {
+   "d": 1,
+   "q": "Lequel est le nûn léger ?",
+   "o": [
+    "لَا تَكْذِبَنْ",
+    "لَا تَكْذِبَنَّ",
+    "لَا تَكْذِبَانِّ"
+   ],
+   "i": "Il a un soukoun.",
+   "e": "نْ."
+  },
+  {
+   "d": 1,
+   "q": "Écris « je partirai sans faute » : لَ + أَذْهَبَ + نَّ.",
+   "r": [
+    "لَأَذْهَبَنَّ",
+    "لأذهبن",
+    "لَأَذْهَبَنْ"
+   ],
+   "i": "Fatha avant le nûn.",
+   "e": "لَأَذْهَبَنَّ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe d'insistance.",
+   "p": "وَاللَّهِ *لَنَذْهَبَنَّ غَدًا إِلَى الْمَسْجِدِ.",
+   "i": "Il finit par نَّ.",
+   "e": "لَنَذْهَبَنَّ."
+  },
+  {
+   "d": 2,
+   "q": "Au féminin singulier, « ne mens jamais » :",
+   "o": [
+    "لَا تَكْذِبِنَّ",
+    "لَا تَكْذِبَنَّ",
+    "لَا تَكْذِبْنَنَّ"
+   ],
+   "i": "Le yā' tombe, la kasra reste.",
+   "e": "لَا تَكْذِبِنَّ."
+  },
+  {
+   "d": 2,
+   "q": "Dans وَاللَّهِ لَأَصْبِرَنَّ, le lām de لَأَصْبِرَنَّ est…",
+   "o": [
+    "le lām du serment",
+    "l'article",
+    "une préposition"
+   ],
+   "i": "Il suit un serment.",
+   "e": "C'est le lām de la réponse au serment."
+  },
+  {
+   "d": 2,
+   "q": "Écris le pluriel masculin : « Ne partez jamais » : لَا ___ (ذَهَبَ).",
+   "r": [
+    "تَذْهَبُنَّ",
+    "تذهبن"
+   ],
+   "i": "Le wāw tombe.",
+   "e": "لَا تَذْهَبُنَّ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « Par Dieu, j'assisterai demain. »",
+   "m": [
+    "وَاللَّهِ",
+    "لَأَحْضُرَنَّ",
+    "غَدًا"
+   ],
+   "fin": ".",
+   "i": "Serment, verbe, moment.",
+   "e": "وَاللَّهِ لَأَحْضُرَنَّ غَدًا."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "لَا تَكْذِبُونَنَّ يَا أَصْدِقَائِي.",
+   "r": [
+    "لَا تَكْذِبُنَّ يَا أَصْدِقَائِي",
+    "لا تكذبن يا أصدقائي"
+   ],
+   "i": "Le wāw du pluriel doit disparaître.",
+   "e": "لَا تَكْذِبُنَّ."
+  },
+  {
+   "d": 3,
+   "q": "Dans لَا تَكْذِبَانِّ, le nûn lourd porte…",
+   "o": [
+    "une kasra",
+    "une fatha",
+    "une damma"
+   ],
+   "i": "C'est le duel.",
+   "e": "Le duel : نِّ."
+  },
+  {
+   "d": 3,
+   "q": "Écris « ne délaisse jamais » (verbe تَرَكَ) : لَا ___.",
+   "r": [
+    "تَتْرُكَنَّ",
+    "تتركن",
+    "تَتْرُكَنْ"
+   ],
+   "i": "Fatha avant le nûn.",
+   "e": "لَا تَتْرُكَنَّ."
+  },
+  {
+   "d": 3,
+   "q": "Touche les deux verbes à nûn d'insistance.",
+   "p": "*لَأَكْتُبَنَّ الرِّسَالَةَ، *لَأُرْسِلَنَّهَا غَدًا.",
+   "i": "Ils commencent par لَـ et finissent par نَّ.",
+   "e": "لَأَكْتُبَنَّ et لَأُرْسِلَنَّهَا."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « Ne mens jamais, ô Sarah. »",
+   "m": [
+    "لَا",
+    "تَكْذِبِنَّ",
+    "يَا",
+    "سَارَةُ"
+   ],
+   "fin": ".",
+   "i": "Féminin singulier.",
+   "e": "لَا تَكْذِبِنَّ يَا سَارَةُ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "لَا تَكْذِبِينَنَّ يَا سَارَةُ.",
+   "r": [
+    "لَا تَكْذِبِنَّ يَا سَارَةُ",
+    "لا تكذبن يا سارة"
+   ],
+   "i": "Le yā' du féminin tombe devant le nûn.",
+   "e": "لَا تَكْذِبِنَّ."
+  }
+ ],
+ "ar-verbes-figes": [
+  {
+   "d": 1,
+   "q": "Lequel sert à blâmer ?",
+   "o": [
+    "بِئْسَ",
+    "نِعْمَ",
+    "عَسَى"
+   ],
+   "i": "Le contraire de « excellent ».",
+   "e": "بِئْسَ."
+  },
+  {
+   "d": 1,
+   "q": "« Je ne suis pas en retard » se dit…",
+   "o": [
+    "لَسْتُ مُتَأَخِّرًا",
+    "لَيْسَ مُتَأَخِّرًا",
+    "لَسْتُ مُتَأَخِّرٌ"
+   ],
+   "i": "Il faut la terminaison de « je », puis l'accusatif.",
+   "e": "لَسْتُ مُتَأَخِّرًا."
+  },
+  {
+   "d": 1,
+   "q": "عَسَى exprime…",
+   "o": [
+    "l'espoir",
+    "la négation",
+    "la louange"
+   ],
+   "i": "Pense à « peut-être ».",
+   "e": "عَسَى : l'espoir."
+  },
+  {
+   "d": 1,
+   "q": "Écris « ils ne sont pas » (لَيْسَ, masculin pluriel).",
+   "r": [
+    "لَيْسُوا",
+    "ليسوا"
+   ],
+   "i": "Le wāw du pluriel et son alif muet.",
+   "e": "لَيْسُوا."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe qui loue.",
+   "p": "*نِعْمَ الرَّجُلُ يُوسُفُ.",
+   "i": "C'est le premier mot.",
+   "e": "نِعْمَ."
+  },
+  {
+   "d": 2,
+   "q": "Quelle phrase est correcte ?",
+   "o": [
+    "بِئْسَ الْخُلُقُ الْكِبْرُ",
+    "بِئْسَ الْخُلُقَ الْكِبْرُ",
+    "بِئْسَتِ الْخُلُقُ الْكِبْرُ"
+   ],
+   "i": "Le sujet est au nominatif et défini.",
+   "e": "بِئْسَ الْخُلُقُ الْكِبْرُ."
+  },
+  {
+   "d": 2,
+   "q": "« Le temps n'est pas froid » : الْجَوُّ لَيْسَ ___.",
+   "o": [
+    "بَارِدًا",
+    "بَارِدٌ",
+    "بَارِدٍ"
+   ],
+   "i": "L'attribut de لَيْسَ est à l'accusatif.",
+   "e": "بَارِدًا."
+  },
+  {
+   "d": 2,
+   "q": "Écris « elle n'est pas » (لَيْسَ, féminin) : ___ الْمَدْرَسَةُ.",
+   "r": [
+    "لَيْسَتِ",
+    "ليست"
+   ],
+   "i": "Accord au féminin.",
+   "e": "لَيْسَتِ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « Peut-être que Dieu guérira le malade. »",
+   "m": [
+    "عَسَى",
+    "اللَّهُ",
+    "أَنْ",
+    "يَشْفِيَ",
+    "الْمَرِيضَ"
+   ],
+   "fin": ".",
+   "i": "عَسَى + sujet + أَنْ + subjonctif.",
+   "e": "عَسَى اللَّهُ أَنْ يَشْفِيَ الْمَرِيضَ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "عَسَى يَنْجَحُ أَخِي.",
+   "r": [
+    "عَسَى أَنْ يَنْجَحَ أَخِي",
+    "عسى أن ينجح أخي"
+   ],
+   "i": "Il manque une particule.",
+   "e": "عَسَى أَنْ."
+  },
+  {
+   "d": 3,
+   "q": "Que dit نِعْمَ مَا فَعَلْتَ ?",
+   "o": [
+    "Quel excellent geste que tu as fait !",
+    "Tu n'as rien fait",
+    "Peut-être as-tu agi"
+   ],
+   "i": "نِعْمَ loue.",
+   "e": "Quelle belle action !"
+  },
+  {
+   "d": 3,
+   "q": "Écris « vous (masculin pluriel) n'êtes pas » (لَيْسَ).",
+   "r": [
+    "لَسْتُمْ",
+    "لستم"
+   ],
+   "i": "La terminaison de « vous ».",
+   "e": "لَسْتُمْ."
+  },
+  {
+   "d": 3,
+   "q": "Touche l'attribut à l'accusatif.",
+   "p": "لَسْنَا *مُتَأَخِّرِينَ عَنِ الدَّرْسِ.",
+   "i": "Il suit لَسْنَا.",
+   "e": "مُتَأَخِّرِينَ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « Nous ne sommes pas fatigués aujourd'hui. »",
+   "m": [
+    "لَسْنَا",
+    "مُتْعَبِينَ",
+    "الْيَوْمَ"
+   ],
+   "fin": ".",
+   "i": "لَيْسَ avec « nous ».",
+   "e": "لَسْنَا مُتْعَبِينَ الْيَوْمَ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "الْمَدْرَسَةُ لَيْسَ بَعِيدَةً.",
+   "r": [
+    "الْمَدْرَسَةُ لَيْسَتْ بَعِيدَةً",
+    "المدرسة ليست بعيدة"
+   ],
+   "i": "Le sujet est féminin.",
+   "e": "لَيْسَتْ."
+  }
+ ],
+ "ar-etonnement": [
+  {
+   "d": 1,
+   "q": "Dans مَا أَسْرَعَ الْوَقْتَ !, quel mot est le verbe d'étonnement ?",
+   "o": [
+    "أَسْرَعَ",
+    "مَا",
+    "الْوَقْتَ"
+   ],
+   "i": "Il est à la fatha, juste après مَا.",
+   "e": "أَسْرَعَ."
+  },
+  {
+   "d": 1,
+   "q": "« Que la mer est grande ! » se dit…",
+   "o": [
+    "مَا أَكْبَرَ الْبَحْرَ!",
+    "مَا أَكْبَرُ الْبَحْرُ!",
+    "مَا كَبِيرٌ الْبَحْرُ!"
+   ],
+   "i": "Verbe à la fatha, objet à l'accusatif.",
+   "e": "مَا أَكْبَرَ الْبَحْرَ."
+  },
+  {
+   "d": 1,
+   "q": "Le mot admiré après مَا أَفْعَلَ est…",
+   "o": [
+    "à l'accusatif",
+    "au nominatif",
+    "au génitif"
+   ],
+   "i": "Il est l'objet du verbe.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 1,
+   "q": "Écris « Que c'est grand ! » (à propos de lui) : مَا أَكْبَرَ + pronom.",
+   "r": [
+    "مَا أَكْبَرَهُ",
+    "ما أكبره"
+   ],
+   "i": "Le pronom s'attache au verbe.",
+   "e": "مَا أَكْبَرَهُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le mot admiré.",
+   "p": "مَا أَجْمَلَ *الشَّمْسَ!",
+   "i": "Il suit le verbe d'étonnement.",
+   "e": "الشَّمْسَ."
+  },
+  {
+   "d": 2,
+   "q": "Après أَفْعِلْ بِـ, le mot admiré est…",
+   "o": [
+    "au génitif",
+    "à l'accusatif",
+    "au nominatif"
+   ],
+   "i": "Il suit une préposition.",
+   "e": "Génitif."
+  },
+  {
+   "d": 2,
+   "q": "« Qu'il est généreux ! » dans le second moule :",
+   "o": [
+    "أَكْرِمْ بِهِ!",
+    "مَا أَكْرِمْهُ!",
+    "أَكْرَمَ بِهِ!"
+   ],
+   "i": "Impératif + بِـ.",
+   "e": "أَكْرِمْ بِهِ."
+  },
+  {
+   "d": 2,
+   "q": "Écris le verbe d'étonnement formé sur جَمِيلٌ : مَا ___ الْحَدِيقَةَ !",
+   "r": [
+    "أَجْمَلَ",
+    "أجمل"
+   ],
+   "i": "Le moule est أَفْعَلَ.",
+   "e": "مَا أَجْمَلَ الْحَدِيقَةَ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « Que la nuit est longue ! »",
+   "m": [
+    "مَا",
+    "أَطْوَلَ",
+    "اللَّيْلَ"
+   ],
+   "fin": "!",
+   "i": "مَا + verbe + objet.",
+   "e": "مَا أَطْوَلَ اللَّيْلَ!"
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "مَا أَجْمَلَ بِالْحَدِيقَةِ!",
+   "r": [
+    "مَا أَجْمَلَ الْحَدِيقَةَ",
+    "ما أجمل الحديقة"
+   ],
+   "i": "On ne mélange pas les deux moules.",
+   "e": "مَا أَجْمَلَ الْحَدِيقَةَ."
+  },
+  {
+   "d": 3,
+   "q": "Pourquoi dit-on مَا أَشَدَّ بَيَاضَ الثَّلْجِ ?",
+   "o": [
+    "On ne forme pas le verbe d'étonnement sur les couleurs",
+    "Parce que الثَّلْجِ est féminin",
+    "Parce que مَا est interrogatif"
+   ],
+   "i": "Pense à la formation du verbe.",
+   "e": "On emprunte أَشَدَّ + maṣdar."
+  },
+  {
+   "d": 3,
+   "q": "Écris le maṣdar après أَشَدَّ : « Que la nuit est noire ! » : مَا أَشَدَّ ___ اللَّيْلِ.",
+   "r": [
+    "سَوَادَ",
+    "سواد"
+   ],
+   "i": "Le nom de la couleur noire.",
+   "e": "مَا أَشَدَّ سَوَادَ اللَّيْلِ."
+  },
+  {
+   "d": 3,
+   "q": "Touche le maṣdar emprunté.",
+   "p": "مَا أَشَدَّ *حُمْرَةَ الْوَرْدَةِ!",
+   "i": "Il est à l'accusatif, juste après أَشَدَّ.",
+   "e": "حُمْرَةَ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « Que cette femme est généreuse ! »",
+   "m": [
+    "مَا",
+    "أَكْرَمَ",
+    "هَذِهِ",
+    "الْمَرْأَةَ"
+   ],
+   "fin": "!",
+   "i": "Le démonstratif précède son nom.",
+   "e": "مَا أَكْرَمَ هَذِهِ الْمَرْأَةَ!"
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "أَجْمِلْ السَّمَاءِ!",
+   "r": [
+    "أَجْمِلْ بِالسَّمَاءِ",
+    "أجمل بالسماء"
+   ],
+   "i": "Il manque une préposition.",
+   "e": "أَجْمِلْ بِالسَّمَاءِ."
+  }
+ ],
+ "ar-verbes-approche": [
+  {
+   "d": 1,
+   "q": "Quel verbe signifie « faillir » ?",
+   "o": [
+    "كَادَ",
+    "بَدَأَ",
+    "جَعَلَ"
+   ],
+   "i": "Il indique que l'action n'a pas eu lieu.",
+   "e": "كَادَ."
+  },
+  {
+   "d": 1,
+   "q": "« Le garçon s'est mis à courir » :",
+   "o": [
+    "بَدَأَ الْوَلَدُ يَجْرِي",
+    "بَدَأَ الْوَلَدُ جَرَى",
+    "بَدَأَ الْوَلَدُ أَنْ يَجْرِيَ"
+   ],
+   "i": "Un inaccompli sans أَنْ.",
+   "e": "بَدَأَ يَجْرِي."
+  },
+  {
+   "d": 1,
+   "q": "« J'ai failli pleurer » :",
+   "o": [
+    "كِدْتُ أَبْكِي",
+    "كَدْتُ أَبْكِي",
+    "كِدْتُ بَكَيْتُ"
+   ],
+   "i": "Le verbe est creux : kasra.",
+   "e": "كِدْتُ أَبْكِي."
+  },
+  {
+   "d": 1,
+   "q": "Écris « il a failli tomber » : ___ يَسْقُطُ.",
+   "r": [
+    "كَادَ",
+    "كاد"
+   ],
+   "i": "Le verbe d'approche.",
+   "e": "كَادَ يَسْقُطُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe d'action.",
+   "p": "كَادَ الْوَلَدُ *يَسْقُطُ.",
+   "i": "Il suit le sujet.",
+   "e": "يَسْقُطُ."
+  },
+  {
+   "d": 2,
+   "q": "Après أَخَذَ, le verbe d'action est…",
+   "o": [
+    "à l'inaccompli, sans أَنْ",
+    "à l'accompli",
+    "au subjonctif avec أَنْ"
+   ],
+   "i": "Même règle que بَدَأَ.",
+   "e": "Inaccompli sans أَنْ."
+  },
+  {
+   "d": 2,
+   "q": "« Le temps est sur le point de finir » :",
+   "o": [
+    "أَوْشَكَ الْوَقْتُ أَنْ يَنْتَهِيَ",
+    "أَوْشَكَ الْوَقْتُ يَنْتَهِيَ",
+    "أَوْشَكَ الْوَقْتُ أَنْ يَنْتَهِي"
+   ],
+   "i": "أَنْ + subjonctif.",
+   "e": "أَنْ يَنْتَهِيَ."
+  },
+  {
+   "d": 2,
+   "q": "Écris « j'ai failli tomber » : ___ أَسْقُطُ.",
+   "r": [
+    "كِدْتُ",
+    "كدت"
+   ],
+   "i": "Verbe creux + ـتُ.",
+   "e": "كِدْتُ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « Le soleil s'est mis à se coucher. »",
+   "m": [
+    "بَدَأَتِ",
+    "الشَّمْسُ",
+    "تَغْرُبُ"
+   ],
+   "fin": ".",
+   "i": "Verbe féminin, sujet, inaccompli.",
+   "e": "بَدَأَتِ الشَّمْسُ تَغْرُبُ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "بَدَأَ الْوَلَدُ أَنْ يَكْتُبَ.",
+   "r": [
+    "بَدَأَ الْوَلَدُ يَكْتُبُ",
+    "بدأ الولد يكتب"
+   ],
+   "i": "Pas de particule.",
+   "e": "بَدَأَ يَكْتُبُ."
+  },
+  {
+   "d": 3,
+   "q": "Que signifie مَا كَادَ يَصِلُ حَتَّى… ?",
+   "o": [
+    "À peine était-il arrivé que…",
+    "Il n'est jamais arrivé",
+    "Il est arrivé tôt"
+   ],
+   "i": "La négation de كَادَ change le sens.",
+   "e": "À peine."
+  },
+  {
+   "d": 3,
+   "q": "Écris « ils ont failli » (كَادَ, masculin pluriel).",
+   "r": [
+    "كَادُوا",
+    "كادوا"
+   ],
+   "i": "Wāw + alif muet.",
+   "e": "كَادُوا."
+  },
+  {
+   "d": 3,
+   "q": "Touche les deux verbes de commencement.",
+   "p": "*بَدَأَ الْمَطَرُ يَنْزِلُ ثُمَّ *أَخَذَ الْجَوُّ يَبْرُدُ.",
+   "i": "Ils sont suivis d'un inaccompli.",
+   "e": "بَدَأَ et أَخَذَ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « Je suis sur le point de voyager. »",
+   "m": [
+    "أَوْشَكْتُ",
+    "أَنْ",
+    "أُسَافِرَ"
+   ],
+   "fin": ".",
+   "i": "أَوْشَكَ prend أَنْ.",
+   "e": "أَوْشَكْتُ أَنْ أُسَافِرَ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "كَادَتِ الشَّمْسُ يَغْرُبُ.",
+   "r": [
+    "كَادَتِ الشَّمْسُ تَغْرُبُ",
+    "كادت الشمس تغرب"
+   ],
+   "i": "Le verbe d'action s'accorde au féminin.",
+   "e": "تَغْرُبُ."
+  }
+ ]
+}

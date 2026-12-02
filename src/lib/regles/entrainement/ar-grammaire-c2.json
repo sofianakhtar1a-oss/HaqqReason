@@ -1,0 +1,878 @@
+{
+ "ar-la-absolue": [
+  {
+   "d": 1,
+   "q": "Pour nier tout le genre : لَا ___ فِي الْبَيْتِ. (aucun garçon)",
+   "o": [
+    "وَلَدَ",
+    "وَلَدًا",
+    "وَلَدِ"
+   ],
+   "i": "Fatha sans tanwîn.",
+   "e": "لَا وَلَدَ."
+  },
+  {
+   "d": 1,
+   "q": "Complète : لَا ___ فِي ذَلِكَ. (aucun doute)",
+   "o": [
+    "شَكَّ",
+    "شَكًّا",
+    "شَكِّ"
+   ],
+   "i": "Fatha sans tanwîn.",
+   "e": "لَا شَكَّ."
+  },
+  {
+   "d": 1,
+   "q": "Quelle phrase dit « Il n'y a aucun élève dans la classe » ?",
+   "o": [
+    "لَا طَالِبَ فِي الْفَصْلِ",
+    "لَا الطَّالِبَ فِي الْفَصْلِ",
+    "لَا طَالِبًا فِي الْفَصْلِ"
+   ],
+   "i": "Indéfini, sans tanwîn.",
+   "e": "لَا طَالِبَ."
+  },
+  {
+   "d": 2,
+   "q": "Complète : لَا ___ مَتْجَرٍ هُنَا. (aucun propriétaire)",
+   "o": [
+    "صَاحِبَ",
+    "صَاحِبِ",
+    "صَاحِبٌ"
+   ],
+   "i": "Annexé : fatha.",
+   "e": "لَا صَاحِبَ مَتْجَرٍ."
+  },
+  {
+   "d": 2,
+   "q": "Quel nom accepte لَا de la négation absolue ?",
+   "o": [
+    "Un nom indéfini : لَا رَجُلَ",
+    "Un nom défini : لَا الرَّجُلَ",
+    "Un pronom : لَا هُوَ"
+   ],
+   "i": "On nie tout un genre.",
+   "e": "Indéfini."
+  },
+  {
+   "d": 2,
+   "q": "Dans لَا شَكَّ فِي ذَلِكَ, شَكَّ est…",
+   "o": [
+    "le nom de لَا, sur la fatha sans tanwîn",
+    "un complément d'objet",
+    "un sujet au nominatif"
+   ],
+   "i": "Pas de tanwîn.",
+   "e": "Nom de لَا."
+  },
+  {
+   "d": 3,
+   "q": "Complète : لَا ___ فِي الْغُرْفَةِ. (aucun élève, pluriel irrégulier)",
+   "o": [
+    "طُلَّابَ",
+    "طُلَّابًا",
+    "طُلَّابِ"
+   ],
+   "i": "Fatha sans tanwîn.",
+   "e": "لَا طُلَّابَ."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase contient la négation absolue, pas l'interdiction ?",
+   "o": [
+    "لَا شَكَّ فِي الْأَمْرِ",
+    "لَا تَكْتُبْ هُنَا",
+    "لَا تَذْهَبْ"
+   ],
+   "i": "Le verbe à l'apocopé marque l'interdiction.",
+   "e": "لَا شَكَّ."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « il faut absolument » : لَا ___ مِنَ الصَّبْرِ.",
+   "r": [
+    "بُدَّ",
+    "بد"
+   ],
+   "i": "Un mot qui veut dire « échappatoire ».",
+   "e": "لَا بُدَّ."
+  },
+  {
+   "d": 3,
+   "q": "Complète (aucun des deux garçons) : لَا ___ فِي الْغُرْفَةِ.",
+   "r": [
+    "وَلَدَيْنِ",
+    "ولدين"
+   ],
+   "i": "Le duel.",
+   "e": "Duel sur ـَيْنِ."
+  },
+  {
+   "d": 1,
+   "q": "Touche la particule de négation absolue.",
+   "p": "*لَا نَجَاحَ بِدُونِ صَبْرٍ.",
+   "i": "C'est le premier mot.",
+   "e": "لَا."
+  },
+  {
+   "d": 2,
+   "q": "Touche le nom nié.",
+   "p": "لَا *غُرْفَةَ فَارِغَةٌ فِي الْفُنْدُقِ.",
+   "i": "Fatha sans tanwîn.",
+   "e": "غُرْفَةَ."
+  },
+  {
+   "d": 1,
+   "q": "Remets dans l'ordre : il n'y a aucun doute à ce sujet.",
+   "m": [
+    "لَا",
+    "شَكَّ",
+    "فِي",
+    "ذَلِكَ"
+   ],
+   "fin": ".",
+   "i": "La négation d'abord.",
+   "e": "لَا شَكَّ فِي ذَلِكَ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : il n'y a aucun élève dans la classe.",
+   "m": [
+    "لَا",
+    "طُلَّابَ",
+    "فِي",
+    "الْفَصْلِ"
+   ],
+   "fin": ".",
+   "i": "La négation d'abord.",
+   "e": "لَا طُلَّابَ فِي الْفَصْلِ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige : il n'y a aucun doute à ce sujet.",
+   "f": "لَا شَكًّا فِي ذَلِكَ.",
+   "r": [
+    "لَا شَكَّ فِي ذَلِكَ.",
+    "لا شك في ذلك."
+   ],
+   "i": "Pas de tanwîn.",
+   "e": "لَا شَكَّ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : il n'y a aucun homme dans la maison.",
+   "f": "لَا الرَّجُلَ فِي الْبَيْتِ.",
+   "r": [
+    "لَا رَجُلَ فِي الْبَيْتِ.",
+    "لا رجل في البيت."
+   ],
+   "i": "Le nom est indéfini.",
+   "e": "لَا رَجُلَ."
+  }
+ ],
+ "ar-verbes-coeur": [
+  {
+   "d": 1,
+   "q": "Complète : ظَنَنْتُ الْأَمْرَ ___ (facile)",
+   "o": [
+    "سَهْلًا",
+    "سَهْلٌ",
+    "سَهْلٍ"
+   ],
+   "i": "Second complément.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 1,
+   "q": "Complète : وَجَدْتُ الْكِتَابَ ___ (utile)",
+   "o": [
+    "مُفِيدًا",
+    "مُفِيدٌ",
+    "مُفِيدِ"
+   ],
+   "i": "Second complément.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 1,
+   "q": "Combien de compléments a ظَنَّ ?",
+   "o": [
+    "Deux, tous deux à l'accusatif",
+    "Un seul, à l'accusatif",
+    "Deux, le second au nominatif"
+   ],
+   "i": "Pense à la phrase nominale.",
+   "e": "Deux accusatifs."
+  },
+  {
+   "d": 2,
+   "q": "Quelle phrase est juste ? (J'ai trouvé la leçon difficile)",
+   "o": [
+    "وَجَدْتُ الدَّرْسَ صَعْبًا",
+    "وَجَدْتُ الدَّرْسُ صَعْبٌ",
+    "وَجَدْتُ الدَّرْسَ صَعْبٌ"
+   ],
+   "i": "Deux accusatifs.",
+   "e": "الدَّرْسَ صَعْبًا."
+  },
+  {
+   "d": 2,
+   "q": "Quel verbe n'est PAS de la famille de ظَنَّ ?",
+   "o": [
+    "كَتَبَ",
+    "حَسِبَ",
+    "عَلِمَ"
+   ],
+   "i": "Un verbe qui n'exprime pas la pensée.",
+   "e": "كَتَبَ."
+  },
+  {
+   "d": 2,
+   "q": "Complète : عَلِمْتُ الْعِلْمَ ___ (lumière)",
+   "o": [
+    "نُورًا",
+    "نُورٌ",
+    "نُورٍ"
+   ],
+   "i": "Second complément.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 3,
+   "q": "Dans رَأَيْتُ الْقَمَرَ, combien de compléments ?",
+   "o": [
+    "Un seul : رَأَى veut dire « voir »",
+    "Deux, comme ظَنَّ",
+    "Aucun"
+   ],
+   "i": "Ici, on voit avec les yeux.",
+   "e": "Un seul."
+  },
+  {
+   "d": 3,
+   "q": "Dans عَلِمْتُ الْخَبَرَ (j'ai appris la nouvelle), عَلِمَ prend…",
+   "o": [
+    "un seul complément",
+    "deux compléments",
+    "aucun complément"
+   ],
+   "i": "Le sens est « apprendre ».",
+   "e": "Un seul."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase contient un verbe du cœur avec deux compléments ?",
+   "o": [
+    "حَسِبْتُ الْمَسَافَةَ قَرِيبَةً",
+    "سَافَرْتُ إِلَى مَدِينَةٍ قَرِيبَةٍ",
+    "وَجَدْتُ الْكِتَابَ"
+   ],
+   "i": "Cherche deux accusatifs.",
+   "e": "حَسِبْتُ."
+  },
+  {
+   "d": 2,
+   "q": "Complète : ظَنَنْتُ الْجَوَّ ___ (beau)",
+   "r": [
+    "جَمِيلًا",
+    "جميلا"
+   ],
+   "i": "Accusatif.",
+   "e": "جَمِيلًا."
+  },
+  {
+   "d": 3,
+   "q": "Complète : رَأَيْتُ الْعَامِلَ ___ (sincère)",
+   "r": [
+    "صَادِقًا",
+    "صادقا"
+   ],
+   "i": "Accusatif.",
+   "e": "صَادِقًا."
+  },
+  {
+   "d": 1,
+   "q": "Touche le premier complément.",
+   "p": "حَسِبْتُ *الْمَسَافَةَ قَرِيبَةً.",
+   "i": "L'ancien sujet.",
+   "e": "الْمَسَافَةَ."
+  },
+  {
+   "d": 2,
+   "q": "Touche le second complément.",
+   "p": "جَعَلَ الْمُعَلِّمُ الدَّرْسَ *سَهْلًا.",
+   "i": "L'ancien prédicat.",
+   "e": "سَهْلًا."
+  },
+  {
+   "d": 1,
+   "q": "Remets dans l'ordre : j'ai pensé que l'affaire était facile.",
+   "m": [
+    "ظَنَنْتُ",
+    "الْأَمْرَ",
+    "سَهْلًا"
+   ],
+   "fin": ".",
+   "i": "Verbe, premier, second.",
+   "e": "ظَنَنْتُ الْأَمْرَ سَهْلًا."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : j'ai trouvé le livre utile.",
+   "m": [
+    "وَجَدْتُ",
+    "الْكِتَابَ",
+    "مُفِيدًا"
+   ],
+   "fin": ".",
+   "i": "Verbe, premier, second.",
+   "e": "وَجَدْتُ الْكِتَابَ مُفِيدًا."
+  },
+  {
+   "d": 2,
+   "q": "Corrige : j'ai pensé que l'affaire était facile.",
+   "f": "ظَنَنْتُ الْأَمْرَ سَهْلٌ.",
+   "r": [
+    "ظَنَنْتُ الْأَمْرَ سَهْلًا.",
+    "ظننت الأمر سهلا."
+   ],
+   "i": "Second complément.",
+   "e": "سَهْلًا."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : j'ai cru la distance proche.",
+   "f": "حَسِبْتُ الْمَسَافَةَ قَرِيبٌ.",
+   "r": [
+    "حَسِبْتُ الْمَسَافَةَ قَرِيبَةً.",
+    "حسبت المسافة قريبة."
+   ],
+   "i": "Accord et accusatif.",
+   "e": "قَرِيبَةً."
+  }
+ ],
+ "ar-ordre-phrase": [
+  {
+   "d": 1,
+   "q": "Il y a un livre sur la table :",
+   "o": [
+    "عَلَى الطَّاوِلَةِ كِتَابٌ",
+    "عَلَى الطَّاوِلَةِ كِتَابٍ",
+    "عَلَى الطَّاوِلَةِ كِتَابًا"
+   ],
+   "i": "Le sujet reste au nominatif.",
+   "e": "كِتَابٌ."
+  },
+  {
+   "d": 1,
+   "q": "Complète : فِي الْغُرْفَةِ ___ (un étudiant)",
+   "o": [
+    "طَالِبٌ",
+    "طَالِبًا",
+    "طَالِبٍ"
+   ],
+   "i": "Sujet.",
+   "e": "Nominatif."
+  },
+  {
+   "d": 1,
+   "q": "Quelle phrase insiste sur « dans la mosquée » ?",
+   "o": [
+    "فِي الْمَسْجِدِ صَلَّيْتُ",
+    "صَلَّيْتُ فِي الْمَسْجِدِ",
+    "فِي الْمَسْجِدِ صَلَّيْنَا"
+   ],
+   "i": "Le complément en tête.",
+   "e": "Projecteur."
+  },
+  {
+   "d": 2,
+   "q": "Dans فِي الْبَيْتِ رَجُلٌ, la fonction de رَجُلٌ est…",
+   "o": [
+    "le sujet placé après le prédicat, au nominatif",
+    "un complément à l'accusatif",
+    "un nom au génitif à cause de فِي"
+   ],
+   "i": "Le cas suit la fonction.",
+   "e": "Sujet."
+  },
+  {
+   "d": 2,
+   "q": "Complète : بِالصَّبْرِ يَنْجَحُ ___",
+   "o": [
+    "الْإِنْسَانُ",
+    "الْإِنْسَانَ",
+    "الْإِنْسَانِ"
+   ],
+   "i": "Sujet.",
+   "e": "Nominatif."
+  },
+  {
+   "d": 2,
+   "q": "Quand le complément passe en tête, que fait le sens ?",
+   "o": [
+    "Il met l'accent sur ce complément",
+    "Il change le temps du verbe",
+    "Il rend la phrase négative"
+   ],
+   "i": "Projecteur.",
+   "e": "Souligner."
+  },
+  {
+   "d": 3,
+   "q": "Pourquoi dit-on فِي الْبَيْتِ رَجُلٌ selon la règle classique ?",
+   "o": [
+    "Le sujet est indéfini : le prédicat passe devant",
+    "Parce qu'il est au génitif",
+    "Parce que le verbe manque"
+   ],
+   "i": "Un sujet indéfini s'appuie sur un prédicat.",
+   "e": "Règle."
+  },
+  {
+   "d": 3,
+   "q": "Dans كَتَبَ الدَّرْسَ الطَّالِبُ, الطَّالِبُ est…",
+   "o": [
+    "le sujet, au nominatif malgré sa place",
+    "l'objet, à l'accusatif",
+    "un complément au génitif"
+   ],
+   "i": "Qui écrit ?",
+   "e": "Sujet."
+  },
+  {
+   "d": 3,
+   "q": "Dans الْعِلْمَ أَطْلُبُ, الْعِلْمَ est…",
+   "o": [
+    "le complément mis en avant, à l'accusatif",
+    "le sujet, au nominatif",
+    "le prédicat au génitif"
+   ],
+   "i": "Qui cherche ?",
+   "e": "Complément."
+  },
+  {
+   "d": 2,
+   "q": "Complète : « J'ai une question » : عِنْدِي ___",
+   "r": [
+    "سُؤَالٌ",
+    "سؤال"
+   ],
+   "i": "Sujet.",
+   "e": "سُؤَالٌ."
+  },
+  {
+   "d": 3,
+   "q": "Complète : « Sous l'arbre, il y a de l'ombre » : تَحْتَ الشَّجَرَةِ ___",
+   "r": [
+    "ظِلٌّ",
+    "ظل"
+   ],
+   "i": "Ombre.",
+   "e": "ظِلٌّ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le sujet.",
+   "p": "فِي الْحَدِيقَةِ *شَجَرَةٌ.",
+   "i": "Indéfini.",
+   "e": "شَجَرَةٌ."
+  },
+  {
+   "d": 2,
+   "q": "Touche le complément mis en avant.",
+   "p": "*بِالصَّبْرِ يَنْجَحُ الْإِنْسَانُ.",
+   "i": "Le premier mot.",
+   "e": "بِالصَّبْرِ."
+  },
+  {
+   "d": 1,
+   "q": "Remets dans l'ordre : il y a un étudiant dans la salle.",
+   "m": [
+    "فِي الْغُرْفَةِ",
+    "طَالِبٌ"
+   ],
+   "fin": ".",
+   "i": "Prédicat d'abord.",
+   "e": "فِي الْغُرْفَةِ طَالِبٌ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : c'est par la patience que l'homme réussit.",
+   "m": [
+    "بِالصَّبْرِ",
+    "يَنْجَحُ",
+    "الْإِنْسَانُ"
+   ],
+   "fin": ".",
+   "i": "Complément en tête.",
+   "e": "بِالصَّبْرِ يَنْجَحُ الْإِنْسَانُ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige : il y a un étudiant dans la salle.",
+   "f": "فِي الْغُرْفَةِ طَالِبًا.",
+   "r": [
+    "فِي الْغُرْفَةِ طَالِبٌ.",
+    "في الغرفة طالب."
+   ],
+   "i": "Sujet.",
+   "e": "Nominatif."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : il y a deux hommes au marché.",
+   "f": "فِي السُّوقِ رَجُلَيْنِ.",
+   "r": [
+    "فِي السُّوقِ رَجُلَانِ.",
+    "في السوق رجلان."
+   ],
+   "i": "Sujet au duel.",
+   "e": "رَجُلَانِ."
+  }
+ ],
+ "ar-propositions": [
+  {
+   "d": 1,
+   "q": "Dans جَاءَ الْوَلَدُ يَبْكِي, يَبْكِي est…",
+   "o": [
+    "un état, car الْوَلَدُ est défini",
+    "une épithète",
+    "un sujet"
+   ],
+   "i": "Défini.",
+   "e": "État."
+  },
+  {
+   "d": 1,
+   "q": "Dans رَأَيْتُ رَجُلًا يَحْمِلُ حَقِيبَةً, la proposition est…",
+   "o": [
+    "une épithète de رَجُلًا, car il est indéfini",
+    "un état",
+    "un complément d'objet"
+   ],
+   "i": "Indéfini.",
+   "e": "Épithète."
+  },
+  {
+   "d": 1,
+   "q": "Dans الطَّالِبُ يَقْرَأُ الْكِتَابَ, la proposition est…",
+   "o": [
+    "le prédicat, en position de nominatif",
+    "un état, à l'accusatif",
+    "un sujet"
+   ],
+   "i": "Que dit-on de الطَّالِبُ ?",
+   "e": "Prédicat."
+  },
+  {
+   "d": 2,
+   "q": "Dans كَانَ الطَّالِبُ يَقْرَأُ, يَقْرَأُ est en position de…",
+   "o": [
+    "l'accusatif",
+    "nominatif",
+    "génitif"
+   ],
+   "i": "Prédicat de كَانَ.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 2,
+   "q": "Quelle phrase contient un état ?",
+   "o": [
+    "رَأَيْتُ الطَّالِبَ يَكْتُبُ",
+    "رَأَيْتُ طَالِبًا يَكْتُبُ",
+    "الطَّالِبُ يَكْتُبُ"
+   ],
+   "i": "Après un défini.",
+   "e": "État."
+  },
+  {
+   "d": 2,
+   "q": "Dans رَأَيْتُ الرَّجُلَ يَحْمِلُ حَقِيبَةً, la proposition est…",
+   "o": [
+    "un état, car الرَّجُلَ est défini",
+    "une épithète",
+    "le prédicat"
+   ],
+   "i": "Défini.",
+   "e": "État."
+  },
+  {
+   "d": 3,
+   "q": "Dans قَالَ الْمُعَلِّمُ: الْعِلْمُ نُورٌ, la proposition الْعِلْمُ نُورٌ est…",
+   "o": [
+    "le complément de قَالَ, en position d'accusatif",
+    "un état",
+    "une épithète"
+   ],
+   "i": "Qu'a-t-il dit ?",
+   "e": "Complément."
+  },
+  {
+   "d": 3,
+   "q": "Dans جَاءَ الْوَلَدُ وَهُوَ يَبْكِي, la proposition وَهُوَ يَبْكِي est…",
+   "o": [
+    "un état, en position d'accusatif",
+    "une épithète",
+    "un prédicat, au nominatif"
+   ],
+   "i": "Décrit la circonstance.",
+   "e": "État."
+  },
+  {
+   "d": 2,
+   "q": "Écris la lettre qui ouvre l'état avec pronom : جَاءَ الْوَلَدُ ___ هُوَ يَبْكِي",
+   "r": [
+    "وَ",
+    "و"
+   ],
+   "i": "Une lettre.",
+   "e": "وَ."
+  },
+  {
+   "d": 3,
+   "q": "Complète pour que la proposition soit une épithète : رَأَيْتُ ___ يَحْمِلُ حَقِيبَةً. (un homme)",
+   "r": [
+    "رَجُلًا",
+    "رجلا"
+   ],
+   "i": "Indéfini, accusatif.",
+   "e": "رَجُلًا."
+  },
+  {
+   "d": 1,
+   "q": "Touche la proposition-épithète.",
+   "p": "رَأَيْتُ رَجُلًا *يَحْمِلُ *حَقِيبَةً.",
+   "i": "Elle suit un indéfini.",
+   "e": "Épithète."
+  },
+  {
+   "d": 2,
+   "q": "Touche la proposition d'état.",
+   "p": "عَادَ الْأَبُ *وَهُوَ *يَضْحَكُ.",
+   "i": "وَ + pronom.",
+   "e": "État."
+  },
+  {
+   "d": 1,
+   "q": "Remets dans l'ordre : le garçon est venu en pleurant.",
+   "m": [
+    "جَاءَ",
+    "الْوَلَدُ",
+    "يَبْكِي"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, état.",
+   "e": "جَاءَ الْوَلَدُ يَبْكِي."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : j'ai vu un homme portant une valise.",
+   "m": [
+    "رَأَيْتُ",
+    "رَجُلًا",
+    "يَحْمِلُ",
+    "حَقِيبَةً"
+   ],
+   "fin": ".",
+   "i": "Verbe, nom, proposition.",
+   "e": "رَأَيْتُ رَجُلًا يَحْمِلُ حَقِيبَةً."
+  },
+  {
+   "d": 2,
+   "q": "Corrige : le garçon est venu alors qu'il pleurait.",
+   "f": "جَاءَ الْوَلَدُ هُوَ يَبْكِي.",
+   "r": [
+    "جَاءَ الْوَلَدُ وَهُوَ يَبْكِي.",
+    "جَاءَ الْوَلَدُ يَبْكِي.",
+    "جاء الولد وهو يبكي.",
+    "جاء الولد يبكي."
+   ],
+   "i": "L'état avec pronom prend وَ.",
+   "e": "وَهُوَ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : j'ai vu un homme portant une valise.",
+   "f": "رَأَيْتُ رَجُلًا وَيَحْمِلُ حَقِيبَةً.",
+   "r": [
+    "رَأَيْتُ رَجُلًا يَحْمِلُ حَقِيبَةً.",
+    "رأيت رجلا يحمل حقيبة."
+   ],
+   "i": "Une épithète n'a pas de وَ.",
+   "e": "Sans وَ."
+  }
+ ],
+ "ar-serment": [
+  {
+   "d": 1,
+   "q": "Quelle particule ne s'emploie qu'avec اللَّهِ ?",
+   "o": [
+    "تَ",
+    "وَ",
+    "بِ"
+   ],
+   "i": "Seule.",
+   "e": "تَ."
+  },
+  {
+   "d": 1,
+   "q": "Après وَاللَّهِ, اللَّهِ est…",
+   "o": [
+    "au génitif",
+    "au nominatif",
+    "à l'accusatif"
+   ],
+   "i": "Particule.",
+   "e": "Génitif."
+  },
+  {
+   "d": 1,
+   "q": "Que veut dire وَاللَّهِ لَقَدْ نَجَحْتُ ?",
+   "o": [
+    "Par Dieu, j'ai bel et bien réussi",
+    "Par Dieu, je n'ai pas réussi",
+    "Par Dieu, je réussirai"
+   ],
+   "i": "لَقَدْ : passé positif.",
+   "e": "Passé positif."
+  },
+  {
+   "d": 2,
+   "q": "« Par Dieu, je réussirai » :",
+   "o": [
+    "وَاللَّهِ لَأَنْجَحَنَّ",
+    "وَاللَّهِ أَنْجَحُ",
+    "وَاللَّهِ مَا أَنْجَحَنَّ"
+   ],
+   "i": "Lām + nûn.",
+   "e": "Futur positif."
+  },
+  {
+   "d": 2,
+   "q": "« Par Dieu, je n'ai pas menti » :",
+   "o": [
+    "وَاللَّهِ مَا كَذَبْتُ",
+    "وَاللَّهِ لَقَدْ كَذَبْتُ",
+    "وَاللَّهِ لَأَكْذِبَنَّ"
+   ],
+   "i": "Négation du passé.",
+   "e": "مَا."
+  },
+  {
+   "d": 2,
+   "q": "Quelle réponse veut dire « Par Dieu, j'étudierai » ?",
+   "o": [
+    "تَاللَّهِ لَأَدْرُسَنَّ",
+    "تَاللَّهِ مَا دَرَسْتُ",
+    "تَاللَّهِ لَقَدْ دَرَسْتُ"
+   ],
+   "i": "Futur positif.",
+   "e": "لَأَدْرُسَنَّ."
+  },
+  {
+   "d": 3,
+   "q": "Dans لَأَجْتَهِدَنَّ, que marquent لَـ et ـَنَّ ?",
+   "o": [
+    "L'insistance du serment",
+    "Le futur négatif",
+    "Le passé"
+   ],
+   "i": "Les deux ensemble.",
+   "e": "Insistance."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase est un serment complet et correct ?",
+   "o": [
+    "وَاللَّهِ لَأَصْبِرَنَّ",
+    "وَاللَّهِ أَصْبِرُ",
+    "وَاللَّهِ صَبَرْتُ"
+   ],
+   "i": "La réponse porte une marque.",
+   "e": "لَأَصْبِرَنَّ."
+  },
+  {
+   "d": 2,
+   "q": "Complète (négation du passé) : وَاللَّهِ ___ كَذَبْتُ.",
+   "r": [
+    "مَا",
+    "ما"
+   ],
+   "i": "Un mot.",
+   "e": "مَا."
+  },
+  {
+   "d": 3,
+   "q": "Écris la particule du serment réservée à اللَّهِ, collée à اللَّهِ.",
+   "r": [
+    "تَاللَّهِ",
+    "تالله"
+   ],
+   "i": "تَ + اللَّهِ.",
+   "e": "تَاللَّهِ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le mot qui contient le serment.",
+   "p": "*وَاللَّهِ لَأَصْبِرَنَّ.",
+   "i": "Le premier mot.",
+   "e": "وَاللَّهِ."
+  },
+  {
+   "d": 2,
+   "q": "Touche le verbe de la réponse.",
+   "p": "وَاللَّهِ *لَأَجْتَهِدَنَّ فِي الدَّرْسِ.",
+   "i": "Lām + nûn.",
+   "e": "لَأَجْتَهِدَنَّ."
+  },
+  {
+   "d": 1,
+   "q": "Remets dans l'ordre : par Dieu, je n'ai pas menti.",
+   "m": [
+    "وَاللَّهِ",
+    "مَا",
+    "كَذَبْتُ"
+   ],
+   "fin": ".",
+   "i": "Serment, négation, verbe.",
+   "e": "وَاللَّهِ مَا كَذَبْتُ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : par Dieu, j'ai bel et bien réussi.",
+   "m": [
+    "وَاللَّهِ",
+    "لَقَدْ",
+    "نَجَحْتُ"
+   ],
+   "fin": ".",
+   "i": "Serment, لَقَدْ, verbe.",
+   "e": "وَاللَّهِ لَقَدْ نَجَحْتُ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige : par Dieu, je n'ai pas menti.",
+   "f": "وَاللَّهِ لَا كَذَبْتُ.",
+   "r": [
+    "وَاللَّهِ مَا كَذَبْتُ.",
+    "والله ما كذبت."
+   ],
+   "i": "Passé négatif.",
+   "e": "مَا."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : par Dieu, je serai patient.",
+   "f": "وَاللَّهِ لَأَصْبِرُ.",
+   "r": [
+    "وَاللَّهِ لَأَصْبِرَنَّ.",
+    "والله لأصبرن."
+   ],
+   "i": "Nûn d'insistance.",
+   "e": "ـَنَّ."
+  }
+ ]
+}

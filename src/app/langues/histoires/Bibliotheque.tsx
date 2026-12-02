@@ -3,10 +3,11 @@
 import { BookOpen, Check, Clock3, Play, Sparkles } from "lucide-react";
 import { useMemo, useState } from "react";
 import { MarquePremium } from "@/components/premium/MarquePremium";
-import { HISTOIRES, type FicheHistoire } from "@/lib/langues/histoires/catalogue";
+import { type FicheHistoire, histoiresDe } from "@/lib/langues/histoires/catalogue";
+import { useCible, useLangue } from "../contexte";
 import { type Lecture, useLectures } from "@/lib/langues/histoires/progression";
 import { NIVEAUX, type Niveau } from "@/lib/langues/types";
-import { SERIE_POSITIONNEMENT, useSuivi } from "@/lib/regles/suivi";
+import { seriePositionnement, useSuivi } from "@/lib/regles/suivi";
 import { useTextes } from "@/lib/modules/textes-client";
 import "./histoires.css";
 
@@ -26,10 +27,11 @@ export const NOMS_NIVEAUX_LECTURE: Record<Niveau, string> = {
 
 /** La couverture : le titre anglais composé comme un livre, aux couleurs du niveau. */
 export function Couverture({ h, petite }: { h: FicheHistoire; petite?: boolean }) {
+  const cible = useCible();
   return (
     <span className="hs-couverture" data-niveau={h.niveau} data-petite={petite || undefined} data-long={h.titre.length > 22 || undefined} aria-hidden="true">
       <span className="hs-couverture-niveau">{h.niveau}</span>
-      <span className="hs-couverture-titre" lang="en">
+      <span className="hs-couverture-titre" {...cible(h.titre)}>
         {h.titre}
       </span>
       <span className="hs-couverture-auteur">{h.auteur === "HaqqReason" ? "Le Truchement" : h.auteur}</span>
@@ -46,6 +48,11 @@ function etat(l: Lecture | undefined, h: FicheHistoire) {
 export function Bibliotheque({ onOuvrir }: { onOuvrir: (id: string) => void }) {
   const lectures = useLectures();
   const t = useTextes("langues");
+  const { code } = useLangue();
+  const cible = useCible();
+  // La bibliothèque de la langue du moment (l'arabe a ses histoires vocalisées).
+  const HISTOIRES = histoiresDe(code);
+  const SERIE_POSITIONNEMENT = seriePositionnement(code);
   // Après le test de niveau, la bibliothèque s'ouvre sur les histoires du niveau estimé.
   const estime = useSuivi().series[SERIE_POSITIONNEMENT]?.niveau as Niveau | undefined;
   const [filtre, setFiltre] = useState<Niveau | "tous">(() => (estime && NIVEAUX.includes(estime) && HISTOIRES.some((h) => h.niveau === estime) ? estime : "tous"));
@@ -54,7 +61,7 @@ export function Bibliotheque({ onOuvrir }: { onOuvrir: (id: string) => void }) {
       HISTOIRES.filter((h) => lectures[h.id] && !lectures[h.id].fini)
         .sort((a, b) => lectures[b.id].vu - lectures[a.id].vu)
         .slice(0, 1)[0],
-    [lectures],
+    [lectures, HISTOIRES],
   );
   const montrees = filtre === "tous" ? HISTOIRES : HISTOIRES.filter((h) => h.niveau === filtre);
   const lues = HISTOIRES.filter((h) => lectures[h.id]?.fini).length;
@@ -69,7 +76,9 @@ export function Bibliotheque({ onOuvrir }: { onOuvrir: (id: string) => void }) {
             {t("histoires.titre")}
           </h3>
           <p className="hs-chapo">
-            {t("histoires.chapo", { histoires: HISTOIRES.length, pages })}
+            {code === "ar"
+              ? `${HISTOIRES.length} histoires en arabe, entièrement vocalisées, du tout premier niveau (A1) à la prose littéraire (C2), soit ${pages} pages. Touche un mot : sa traduction s'affiche aussitôt, avec celle de toute la phrase ; chaque phrase se lit à voix haute.`
+              : t("histoires.chapo", { histoires: HISTOIRES.length, pages })}
           </p>
         </div>
         {lues > 0 && (
@@ -85,7 +94,7 @@ export function Bibliotheque({ onOuvrir }: { onOuvrir: (id: string) => void }) {
           <Couverture h={enCours} petite />
           <span className="hs-reprendre-texte">
             <span className="hs-reprendre-etiquette">Reprendre ta lecture</span>
-            <span className="hs-reprendre-titre" lang="en">
+            <span className="hs-reprendre-titre" {...cible(enCours.titre)}>
               {enCours.titre}
             </span>
             <span className="hs-reprendre-infos">

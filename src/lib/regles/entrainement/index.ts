@@ -26,6 +26,22 @@ const FICHIERS: Record<Section["id"], Record<Niveau, () => Promise<Lot>>> = {
     C1: () => import("./grammaire-c1.json").then(lot),
     C2: () => import("./grammaire-c2.json").then(lot),
   },
+  "ar-conjugaison": {
+    A1: () => import("./ar-conjugaison-a1.json").then(lot),
+    A2: () => import("./ar-conjugaison-a2.json").then(lot),
+    B1: () => import("./ar-conjugaison-b1.json").then(lot),
+    B2: () => import("./ar-conjugaison-b2.json").then(lot),
+    C1: () => import("./ar-conjugaison-c1.json").then(lot),
+    C2: () => import("./ar-conjugaison-c2.json").then(lot),
+  },
+  "ar-grammaire": {
+    A1: () => import("./ar-grammaire-a1.json").then(lot),
+    A2: () => import("./ar-grammaire-a2.json").then(lot),
+    B1: () => import("./ar-grammaire-b1.json").then(lot),
+    B2: () => import("./ar-grammaire-b2.json").then(lot),
+    C1: () => import("./ar-grammaire-c1.json").then(lot),
+    C2: () => import("./ar-grammaire-c2.json").then(lot),
+  },
 };
 
 /** Les exercices d'entraînement d'une leçon (liste vide si elle n'en a pas encore). */

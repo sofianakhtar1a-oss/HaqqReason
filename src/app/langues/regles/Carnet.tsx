@@ -3,7 +3,9 @@
 import { ArrowLeft, Check, LoaderCircle, NotebookPen, Play, X } from "lucide-react";
 import { useMemo, useState } from "react";
 import { exercicesDe } from "@/lib/regles/banque";
-import { SECTIONS } from "@/lib/regles/index";
+import { sectionsDe } from "@/lib/regles/index";
+import type { Section } from "@/lib/regles/types";
+import { useLangue } from "../contexte";
 import { lireRef, noterReponses, REUSSITES_POUR_SORTIR, retirerErreur, useSuivi } from "@/lib/regles/suivi";
 import { BilanSerie, Enonce, type Item, type Reponse, SerieVue } from "./Exercices";
 
@@ -20,11 +22,19 @@ export function Carnet({ onRetour, onLecon }: { onRetour: () => void; onLecon: (
   const [fin, setFin] = useState<{ items: Item[]; reponses: Reponse[] } | null>(null);
   const [charge, setCharge] = useState(false);
   const [apercus, setApercus] = useState<Record<string, string>>({});
-  const liste = useMemo(() => Object.values(erreurs).sort((a, b) => a.vue - b.vue), [erreurs]);
+  const { code } = useLangue();
+  const SECTIONS = sectionsDe(code);
+  // Les erreurs de la langue du moment (ses sections), des plus anciennes aux plus récentes.
+  const liste = useMemo(() => {
+    const ids = new Set<string>(sectionsDe(code).map((s) => s.id));
+    return Object.values(erreurs)
+      .filter((x) => ids.has(lireRef(x.ref)?.section ?? ""))
+      .sort((a, b) => a.vue - b.vue);
+  }, [erreurs, code]);
 
   // Les erreurs rangées par leçon, dans l'ordre du parcours.
   const parLecon = useMemo(() => {
-    const groupes: { cle: string; section: (typeof SECTIONS)[number]; titre: string; niveau: string; refs: string[] }[] = [];
+    const groupes: { cle: string; section: Section; titre: string; niveau: string; refs: string[] }[] = [];
     for (const s of SECTIONS)
       for (const l of s.lecons) {
         const refs = liste.filter((x) => {
@@ -34,7 +44,7 @@ export function Carnet({ onRetour, onLecon }: { onRetour: () => void; onLecon: (
         if (refs.length) groupes.push({ cle: `${s.id}/${l.id}`, section: s, titre: l.titre, niveau: l.niveau, refs: refs.map((x) => x.ref) });
       }
     return groupes;
-  }, [liste]);
+  }, [liste, SECTIONS]);
 
   const lancer = async (refs: string[]) => {
     setCharge(true);

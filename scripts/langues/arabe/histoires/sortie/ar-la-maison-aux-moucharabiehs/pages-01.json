@@ -1,0 +1,2070 @@
+{
+ "debut": 1,
+ "lexique": {
+  "توقفت": [
+   "s'arrêta",
+   "تَوَقَّفَ",
+   "v",
+   "s'arrêter"
+  ],
+  "السيارة": [
+   "la voiture",
+   "سَيَّارَةٌ",
+   "n",
+   "voiture"
+  ],
+  "مدخل": [
+   "l'entrée de",
+   "مَدْخَلٌ",
+   "n",
+   "entrée"
+  ],
+  "الحارة": [
+   "le quartier",
+   "حَارَةٌ",
+   "n",
+   "quartier, ruelle de quartier"
+  ],
+  "الزقاق": [
+   "la ruelle",
+   "زُقَاقٌ",
+   "n",
+   "ruelle"
+  ],
+  "أضيق": [
+   "plus étroite",
+   "أَضْيَقُ",
+   "a",
+   "plus étroit"
+  ],
+  "يحتمل": [
+   "supporte, porte",
+   "احْتَمَلَ",
+   "v",
+   "supporter"
+  ],
+  "عجلاتها": [
+   "ses roues",
+   "عَجَلَةٌ",
+   "n",
+   "roue"
+  ],
+  "فترجلت": [
+   "et mit pied à terre",
+   "تَرَجَّلَ",
+   "v",
+   "descendre (de voiture, de cheval)"
+  ],
+  "نجوى": [
+   "Najwā (prénom)",
+   "نَجْوَى",
+   "np"
+  ],
+  "وفي": [
+   "et dans",
+   "وَفِي",
+   "r",
+   "dans"
+  ],
+  "يدها": [
+   "sa main",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "حقيبة": [
+   "une valise",
+   "حَقِيبَةٌ",
+   "n",
+   "valise, sac"
+  ],
+  "صغيرة": [
+   "petite",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "صدرها": [
+   "sa poitrine",
+   "صَدْرٌ",
+   "n",
+   "poitrine"
+  ],
+  "قلب": [
+   "un cœur",
+   "قَلْبٌ",
+   "n",
+   "cœur"
+  ],
+  "يخفق": [
+   "battait",
+   "خَفَقَ",
+   "v",
+   "battre, palpiter"
+  ],
+  "خفقة": [
+   "les battements de",
+   "خَفْقَةٌ",
+   "n",
+   "battement, palpitation"
+  ],
+  "طفلة": [
+   "une petite fille",
+   "طِفْلَةٌ",
+   "n",
+   "petite fille"
+  ],
+  "مضت": [
+   "s'étaient écoulés",
+   "مَضَى",
+   "v",
+   "s'écouler"
+  ],
+  "عشرون": [
+   "vingt",
+   "عِشْرُونَ",
+   "n",
+   "vingt"
+  ],
+  "عاما": [
+   "ans",
+   "عَامٌ",
+   "n",
+   "année"
+  ],
+  "غادرت": [
+   "elle avait quitté",
+   "غَادَرَ",
+   "v",
+   "quitter"
+  ],
+  "ولم": [
+   "et ne… pas",
+   "وَلَمْ",
+   "x",
+   "ne… pas"
+  ],
+  "يتغير": [
+   "changé",
+   "تَغَيَّرَ",
+   "v",
+   "changer"
+  ],
+  "شيء": [
+   "quelque chose",
+   "شَيْءٌ",
+   "n",
+   "chose"
+  ],
+  "سوى": [
+   "hormis",
+   "سِوَى",
+   "r",
+   "excepté"
+  ],
+  "الأصوات": [
+   "les voix",
+   "صَوْتٌ",
+   "n",
+   "voix, son"
+  ],
+  "فالحيطان": [
+   "car les murs",
+   "حَائِطٌ",
+   "n",
+   "mur"
+  ],
+  "الحيطان": [
+   "les murs",
+   "حَائِطٌ",
+   "n",
+   "mur"
+  ],
+  "أما": [
+   "quant à",
+   "أَمَّا",
+   "c",
+   "quant à"
+  ],
+  "الوجوه": [
+   "les visages",
+   "وَجْهٌ",
+   "n",
+   "visage"
+  ],
+  "فقد": [
+   "mais",
+   "فَقَدْ",
+   "x",
+   "certes"
+  ],
+  "شاخت": [
+   "ont vieilli",
+   "شَاخَ",
+   "v",
+   "vieillir"
+  ],
+  "الهواء": [
+   "l'air",
+   "هَوَاءٌ",
+   "n",
+   "air"
+  ],
+  "مشبعا": [
+   "saturé",
+   "مُشْبَعٌ",
+   "a",
+   "saturé, imprégné"
+  ],
+  "برائحة": [
+   "d'odeur de",
+   "رَائِحَةٌ",
+   "n",
+   "odeur"
+  ],
+  "الخبز": [
+   "le pain",
+   "خُبْزٌ",
+   "n",
+   "pain"
+  ],
+  "الطازج": [
+   "frais",
+   "طَازَجٌ",
+   "a",
+   "frais"
+  ],
+  "ودخان": [
+   "et de fumée de",
+   "دُخَانٌ",
+   "n",
+   "fumée"
+  ],
+  "الأفران": [
+   "fours",
+   "فُرْنٌ",
+   "n",
+   "four"
+  ],
+  "ورطوبة": [
+   "et d'humidité de",
+   "رُطُوبَةٌ",
+   "n",
+   "humidité"
+  ],
+  "الجدران": [
+   "les murs",
+   "جِدَارٌ",
+   "n",
+   "mur"
+  ],
+  "العتيقة": [
+   "vieux",
+   "عَتِيقٌ",
+   "a",
+   "ancien, vieux"
+  ],
+  "وهي": [
+   "et c'était",
+   "وَهِيَ",
+   "c",
+   "et elle"
+  ],
+  "رائحة": [
+   "une odeur",
+   "رَائِحَةٌ",
+   "n",
+   "odeur"
+  ],
+  "تجد": [
+   "trouvé",
+   "وَجَدَ",
+   "v",
+   "trouver"
+  ],
+  "نظيرا": [
+   "d'équivalent",
+   "نَظِيرٌ",
+   "n",
+   "équivalent, pareil"
+  ],
+  "عاصمة": [
+   "capitale",
+   "عَاصِمَةٌ",
+   "n",
+   "capitale"
+  ],
+  "عواصم": [
+   "capitales de",
+   "عَاصِمَةٌ",
+   "n",
+   "capitale"
+  ],
+  "الدنيا": [
+   "le monde",
+   "دُنْيَا",
+   "n",
+   "monde"
+  ],
+  "وعند": [
+   "et à",
+   "عِنْدَ",
+   "r",
+   "à, chez"
+  ],
+  "آخر": [
+   "dernier",
+   "آخِرٌ",
+   "a",
+   "dernier"
+  ],
+  "منعطف": [
+   "tournant",
+   "مُنْعَطَفٌ",
+   "n",
+   "tournant"
+  ],
+  "ظهر": [
+   "apparut",
+   "ظَهَرَ",
+   "v",
+   "apparaître"
+  ],
+  "البيت": [
+   "la maison",
+   "بَيْتٌ",
+   "n",
+   "maison"
+  ],
+  "واجهة": [
+   "une façade",
+   "وَاجِهَةٌ",
+   "n",
+   "façade"
+  ],
+  "الحجر": [
+   "la pierre",
+   "حَجَرٌ",
+   "n",
+   "pierre"
+  ],
+  "المصفر": [
+   "jaunie",
+   "مُصْفَرٌّ",
+   "a",
+   "jauni"
+  ],
+  "تتدلى": [
+   "pendaient",
+   "تَدَلَّى",
+   "v",
+   "pendre"
+  ],
+  "طابقها": [
+   "son étage",
+   "طَابِقٌ",
+   "n",
+   "étage"
+  ],
+  "الأعلى": [
+   "supérieur",
+   "أَعْلَى",
+   "a",
+   "supérieur, le plus haut"
+  ],
+  "مشربيات": [
+   "des moucharabiehs",
+   "مَشْرَبِيَّةٌ",
+   "n",
+   "moucharabieh"
+  ],
+  "الخشب": [
+   "le bois",
+   "خَشَبٌ",
+   "n",
+   "bois"
+  ],
+  "المخرط": [
+   "tourné",
+   "مُخَرَّطٌ",
+   "a",
+   "tourné (au tour)"
+  ],
+  "كأنها": [
+   "comme si elles",
+   "كَأَنَّ",
+   "c",
+   "comme si"
+  ],
+  "أهداب": [
+   "des cils",
+   "هُدْبٌ",
+   "n",
+   "cil"
+  ],
+  "طويلة": [
+   "longs",
+   "طَوِيلٌ",
+   "a",
+   "long"
+  ],
+  "تظلل": [
+   "ombrageant",
+   "ظَلَّلَ",
+   "v",
+   "ombrager"
+  ],
+  "عينين": [
+   "deux yeux",
+   "عَيْنٌ",
+   "n",
+   "œil"
+  ],
+  "تريدان": [
+   "veulent (elles deux)",
+   "أَرَادَ",
+   "v",
+   "vouloir"
+  ],
+  "تبوحا": [
+   "confier",
+   "بَاحَ",
+   "v",
+   "dévoiler, confier"
+  ],
+  "بما": [
+   "ce que",
+   "مَا",
+   "p",
+   "ce que"
+  ],
+  "رأتا": [
+   "elles avaient vu",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "أخرجت": [
+   "sortit",
+   "أَخْرَجَ",
+   "v",
+   "sortir"
+  ],
+  "جيبها": [
+   "sa poche",
+   "جَيْبٌ",
+   "n",
+   "poche"
+  ],
+  "مفتاحا": [
+   "une clé",
+   "مِفْتَاحٌ",
+   "n",
+   "clé"
+  ],
+  "ثقيلا": [
+   "lourde",
+   "ثَقِيلٌ",
+   "a",
+   "lourd"
+  ],
+  "النحاس": [
+   "le cuivre",
+   "نُحَاسٌ",
+   "n",
+   "cuivre"
+  ],
+  "أكل": [
+   "avait rongé",
+   "أَكَلَ",
+   "v",
+   "manger"
+  ],
+  "الصدأ": [
+   "la rouille",
+   "صَدَأٌ",
+   "n",
+   "rouille"
+  ],
+  "أسنانه": [
+   "ses dents",
+   "سِنٌّ",
+   "n",
+   "dent"
+  ],
+  "وأدارته": [
+   "et le fit tourner",
+   "أَدَارَ",
+   "v",
+   "faire tourner"
+  ],
+  "القفل": [
+   "la serrure",
+   "قُفْلٌ",
+   "n",
+   "serrure, cadenas"
+  ],
+  "بيد": [
+   "d'une main",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "ترتجف": [
+   "tremblait",
+   "ارْتَجَفَ",
+   "v",
+   "trembler"
+  ],
+  "وبعد": [
+   "et après",
+   "بَعْدَ",
+   "r",
+   "après"
+  ],
+  "أنين": [
+   "un gémissement",
+   "أَنِينٌ",
+   "n",
+   "gémissement"
+  ],
+  "طويل": [
+   "long",
+   "طَوِيلٌ",
+   "a",
+   "long"
+  ],
+  "المفاصل": [
+   "des gonds",
+   "مَفْصِلٌ",
+   "n",
+   "articulation, gond"
+  ],
+  "الصدئة": [
+   "rouillés",
+   "صَدِئٌ",
+   "a",
+   "rouillé"
+  ],
+  "انفرج": [
+   "s'entrouvrit",
+   "انْفَرَجَ",
+   "v",
+   "s'entrouvrir"
+  ],
+  "المصراع": [
+   "le battant",
+   "مِصْرَاعٌ",
+   "n",
+   "battant (de porte)"
+  ],
+  "وتسلل": [
+   "et se glissa",
+   "تَسَلَّلَ",
+   "v",
+   "se glisser"
+  ],
+  "أنفها": [
+   "son nez",
+   "أَنْفٌ",
+   "n",
+   "nez"
+  ],
+  "عبق": [
+   "l'effluve de",
+   "عَبَقٌ",
+   "n",
+   "effluve, fragrance"
+  ],
+  "والغبار": [
+   "et la poussière",
+   "غُبَارٌ",
+   "n",
+   "poussière"
+  ],
+  "والعمر": [
+   "et la vie",
+   "عُمْرٌ",
+   "n",
+   "vie, âge"
+  ],
+  "المطوي": [
+   "repliée",
+   "مَطْوِيٌّ",
+   "a",
+   "plié, replié"
+  ],
+  "وقفت": [
+   "s'arrêta",
+   "وَقَفَ",
+   "v",
+   "s'arrêter"
+  ],
+  "العتبة": [
+   "le seuil",
+   "عَتَبَةٌ",
+   "n",
+   "seuil"
+  ],
+  "لحظة": [
+   "un instant",
+   "لَحْظَةٌ",
+   "n",
+   "instant"
+  ],
+  "خيل": [
+   "il sembla",
+   "خُيِّلَ",
+   "v",
+   "sembler"
+  ],
+  "يتنفس": [
+   "respirait",
+   "تَنَفَّسَ",
+   "v",
+   "respirer"
+  ],
+  "وأنه": [
+   "et qu'elle",
+   "أَنَّ",
+   "c",
+   "que"
+  ],
+  "ينتظر": [
+   "attendait",
+   "انْتَظَرَ",
+   "v",
+   "attendre"
+  ],
+  "خطاها": [
+   "ses pas",
+   "خُطْوَةٌ",
+   "n",
+   "pas"
+  ],
+  "عشرين": [
+   "vingt",
+   "عِشْرُونَ",
+   "n",
+   "vingt"
+  ],
+  "شتاء": [
+   "hivers",
+   "شِتَاءٌ",
+   "n",
+   "hiver"
+  ],
+  "خطت": [
+   "fit un pas",
+   "خَطَا",
+   "v",
+   "faire un pas"
+  ],
+  "الداخل": [
+   "l'intérieur",
+   "دَاخِلٌ",
+   "n",
+   "intérieur"
+  ],
+  "وأغلقت": [
+   "et referma",
+   "أَغْلَقَ",
+   "v",
+   "fermer"
+  ],
+  "وراءها": [
+   "derrière elle",
+   "وَرَاءَ",
+   "r",
+   "derrière"
+  ],
+  "ضجيج": [
+   "le vacarme de",
+   "ضَجِيجٌ",
+   "n",
+   "vacarme"
+  ],
+  "المدينة": [
+   "la ville",
+   "مَدِينَةٌ",
+   "n",
+   "ville"
+  ],
+  "الردهة": [
+   "le vestibule",
+   "رَدْهَةٌ",
+   "n",
+   "vestibule, hall"
+  ],
+  "مظلمة": [
+   "sombre",
+   "مُظْلِمٌ",
+   "a",
+   "sombre"
+  ],
+  "خيط": [
+   "fil",
+   "خَيْطٌ",
+   "n",
+   "fil"
+  ],
+  "رفيع": [
+   "mince",
+   "رَفِيعٌ",
+   "a",
+   "mince, fin"
+  ],
+  "الضوء": [
+   "la lumière",
+   "ضَوْءٌ",
+   "n",
+   "lumière"
+  ],
+  "تسرب": [
+   "s'était faufilé",
+   "تَسَرَّبَ",
+   "v",
+   "s'infiltrer"
+  ],
+  "ثقب": [
+   "un trou",
+   "ثَقْبٌ",
+   "n",
+   "trou"
+  ],
+  "فرسم": [
+   "et traça",
+   "رَسَمَ",
+   "v",
+   "dessiner, tracer"
+  ],
+  "أرضها": [
+   "son sol",
+   "أَرْضٌ",
+   "n",
+   "sol, terre"
+  ],
+  "الرخامية": [
+   "de marbre",
+   "رُخَامِيٌّ",
+   "a",
+   "de marbre"
+  ],
+  "خطا": [
+   "une ligne",
+   "خَطٌّ",
+   "n",
+   "ligne, trait"
+  ],
+  "ذهب": [
+   "or",
+   "ذَهَبٌ",
+   "n",
+   "or"
+  ],
+  "الجدار": [
+   "le mur",
+   "جِدَارٌ",
+   "n",
+   "mur"
+  ],
+  "المقابل": [
+   "d'en face",
+   "مُقَابِلٌ",
+   "a",
+   "en face"
+  ],
+  "ظلت": [
+   "resta",
+   "ظَلَّ",
+   "v",
+   "rester"
+  ],
+  "المرآة": [
+   "le miroir",
+   "مِرْآةٌ",
+   "n",
+   "miroir"
+  ],
+  "ذات": [
+   "dotée de, au",
+   "ذَاتُ",
+   "n",
+   "possesseur de (fém.)"
+  ],
+  "الإطار": [
+   "le cadre",
+   "إِطَارٌ",
+   "n",
+   "cadre"
+  ],
+  "المذهب": [
+   "doré",
+   "مُذَهَّبٌ",
+   "a",
+   "doré"
+  ],
+  "معلقة": [
+   "accroché",
+   "مُعَلَّقٌ",
+   "a",
+   "accroché, suspendu"
+  ],
+  "كما": [
+   "comme",
+   "كَمَا",
+   "c",
+   "comme"
+  ],
+  "تركتها": [
+   "elle l'avait laissé",
+   "تَرَكَ",
+   "v",
+   "laisser"
+  ],
+  "وقد": [
+   "et certes",
+   "وَقَدْ",
+   "x",
+   "et déjà"
+  ],
+  "تقشر": [
+   "s'était écaillé",
+   "تَقَشَّرَ",
+   "v",
+   "s'écailler"
+  ],
+  "زئبقها": [
+   "son tain",
+   "زِئْبَقٌ",
+   "n",
+   "mercure (tain du miroir)"
+  ],
+  "فصار": [
+   "et devint",
+   "صَارَ",
+   "v",
+   "devenir"
+  ],
+  "وجه": [
+   "le visage de",
+   "وَجْهٌ",
+   "n",
+   "visage"
+  ],
+  "مرسوما": [
+   "dessiné",
+   "مَرْسُومٌ",
+   "a",
+   "dessiné"
+  ],
+  "ببقع": [
+   "de taches",
+   "بُقْعَةٌ",
+   "n",
+   "tache"
+  ],
+  "الغيم": [
+   "nuage",
+   "غَيْمٌ",
+   "n",
+   "nuage"
+  ],
+  "تأملت": [
+   "contempla",
+   "تَأَمَّلَ",
+   "v",
+   "contempler"
+  ],
+  "نفسها": [
+   "elle-même",
+   "نَفْسٌ",
+   "n",
+   "soi"
+  ],
+  "طويلا": [
+   "longuement",
+   "طَوِيلًا",
+   "d",
+   "longuement"
+  ],
+  "امرأة": [
+   "une femme",
+   "امْرَأَةٌ",
+   "n",
+   "femme"
+  ],
+  "الثامنة": [
+   "huitième",
+   "ثَامِنٌ",
+   "a",
+   "huitième"
+  ],
+  "والثلاثين": [
+   "et trente",
+   "ثَلَاثُونَ",
+   "n",
+   "trente"
+  ],
+  "عينيها": [
+   "ses yeux",
+   "عَيْنٌ",
+   "n",
+   "œil"
+  ],
+  "تعب": [
+   "la fatigue de",
+   "تَعَبٌ",
+   "n",
+   "fatigue"
+  ],
+  "المطارات": [
+   "les aéroports",
+   "مَطَارٌ",
+   "n",
+   "aéroport"
+  ],
+  "شعرها": [
+   "ses cheveux",
+   "شَعْرٌ",
+   "n",
+   "cheveux"
+  ],
+  "خصلة": [
+   "une mèche",
+   "خُصْلَةٌ",
+   "n",
+   "mèche"
+  ],
+  "بيضاء": [
+   "blanche",
+   "أَبْيَضُ",
+   "a",
+   "blanc"
+  ],
+  "تكن": [
+   "être",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "وإلى": [
+   "et à",
+   "إِلَى",
+   "r",
+   "à, vers"
+  ],
+  "جانب": [
+   "côté de",
+   "جَانِبٌ",
+   "n",
+   "côté"
+  ],
+  "تدلت": [
+   "pendait",
+   "تَدَلَّى",
+   "v",
+   "pendre"
+  ],
+  "الدقاقة": [
+   "le heurtoir",
+   "دَقَّاقَةٌ",
+   "n",
+   "heurtoir"
+  ],
+  "النحاسية": [
+   "de cuivre",
+   "نُحَاسِيٌّ",
+   "a",
+   "de cuivre"
+  ],
+  "شكل": [
+   "forme de",
+   "شَكْلٌ",
+   "n",
+   "forme"
+  ],
+  "كف": [
+   "une main",
+   "كَفٌّ",
+   "n",
+   "paume, main"
+  ],
+  "تقبض": [
+   "serrant",
+   "قَبَضَ",
+   "v",
+   "saisir, serrer"
+  ],
+  "كرة": [
+   "une boule",
+   "كُرَةٌ",
+   "n",
+   "boule, balle"
+  ],
+  "فرفعتها": [
+   "et la souleva",
+   "رَفَعَ",
+   "v",
+   "soulever"
+  ],
+  "تسقط": [
+   "retomber",
+   "سَقَطَ",
+   "v",
+   "tomber"
+  ],
+  "فدوى": [
+   "et retentit",
+   "دَوَّى",
+   "v",
+   "retentir"
+  ],
+  "رنين": [
+   "une résonance",
+   "رَنِينٌ",
+   "n",
+   "résonance, tintement"
+  ],
+  "خافت": [
+   "sourde",
+   "خَافِتٌ",
+   "a",
+   "sourd, étouffé"
+  ],
+  "جاب": [
+   "parcourut",
+   "جَابَ",
+   "v",
+   "parcourir"
+  ],
+  "أدناه": [
+   "son extrémité la plus proche",
+   "أَدْنَى",
+   "a",
+   "le plus proche"
+  ],
+  "أقصاه": [
+   "son extrémité la plus lointaine",
+   "أَقْصَى",
+   "a",
+   "le plus lointain"
+  ],
+  "يجب": [
+   "répondit",
+   "أَجَابَ",
+   "v",
+   "répondre"
+  ],
+  "أحد": [
+   "personne",
+   "أَحَدٌ",
+   "n",
+   "quelqu'un, personne"
+  ],
+  "ولكنها": [
+   "mais elle",
+   "لَكِنَّ",
+   "c",
+   "mais"
+  ],
+  "ابتسمت": [
+   "sourit",
+   "ابْتَسَمَ",
+   "v",
+   "sourire"
+  ],
+  "ترفع": [
+   "soulevait",
+   "رَفَعَ",
+   "v",
+   "soulever"
+  ],
+  "لتعلن": [
+   "pour annoncer",
+   "أَعْلَنَ",
+   "v",
+   "annoncer"
+  ],
+  "لجدتها": [
+   "à sa grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "أنها": [
+   "qu'elle",
+   "أَنَّ",
+   "c",
+   "que"
+  ],
+  "عادت": [
+   "était rentrée",
+   "عَادَ",
+   "v",
+   "rentrer, revenir"
+  ],
+  "المدرسة": [
+   "l'école",
+   "مَدْرَسَةٌ",
+   "n",
+   "école"
+  ],
+  "فيأتيها": [
+   "et lui parvenait",
+   "أَتَى",
+   "v",
+   "venir"
+  ],
+  "الصوت": [
+   "la voix",
+   "صَوْتٌ",
+   "n",
+   "voix"
+  ],
+  "بعيد": [
+   "loin",
+   "بَعِيدٌ",
+   "a",
+   "lointain"
+  ],
+  "ادخلي": [
+   "entre",
+   "دَخَلَ",
+   "v",
+   "entrer"
+  ],
+  "بنتي": [
+   "ma fille",
+   "بِنْتٌ",
+   "n",
+   "fille"
+  ],
+  "فالغداء": [
+   "car le déjeuner",
+   "غَدَاءٌ",
+   "n",
+   "déjeuner"
+  ],
+  "يبرد": [
+   "refroidit",
+   "بَرَدَ",
+   "v",
+   "refroidir"
+  ],
+  "نزعت": [
+   "ôta",
+   "نَزَعَ",
+   "v",
+   "ôter"
+  ],
+  "حذاءها": [
+   "ses chaussures",
+   "حِذَاءٌ",
+   "n",
+   "chaussure"
+  ],
+  "عادة": [
+   "l'usage de",
+   "عَادَةٌ",
+   "n",
+   "habitude, usage"
+  ],
+  "فمست": [
+   "et touchèrent",
+   "مَسَّ",
+   "v",
+   "toucher"
+  ],
+  "قدماها": [
+   "ses deux pieds",
+   "قَدَمٌ",
+   "n",
+   "pied"
+  ],
+  "بلاطا": [
+   "un carrelage",
+   "بَلَاطٌ",
+   "n",
+   "carrelage, dallage"
+  ],
+  "باردا": [
+   "froid",
+   "بَارِدٌ",
+   "a",
+   "froid"
+  ],
+  "كجلد": [
+   "comme la peau d'",
+   "جِلْدٌ",
+   "n",
+   "peau"
+  ],
+  "نهر": [
+   "un fleuve",
+   "نَهْرٌ",
+   "n",
+   "fleuve"
+  ],
+  "نائم": [
+   "endormi",
+   "نَائِمٌ",
+   "a",
+   "endormi"
+  ],
+  "وأحست": [
+   "et sentit",
+   "أَحَسَّ",
+   "v",
+   "sentir"
+  ],
+  "سنة": [
+   "ans",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "تنزلق": [
+   "glissaient",
+   "انْزَلَقَ",
+   "v",
+   "glisser"
+  ],
+  "كاهلها": [
+   "ses épaules",
+   "كَاهِلٌ",
+   "n",
+   "épaules, garrot"
+  ],
+  "ينزلق": [
+   "glisse",
+   "انْزَلَقَ",
+   "v",
+   "glisser"
+  ],
+  "معطف": [
+   "un manteau",
+   "مِعْطَفٌ",
+   "n",
+   "manteau"
+  ],
+  "ثقيل": [
+   "lourd",
+   "ثَقِيلٌ",
+   "a",
+   "lourd"
+  ],
+  "الصحن": [
+   "la cour",
+   "صَحْنٌ",
+   "n",
+   "cour (intérieure)"
+  ],
+  "أول": [
+   "le premier",
+   "أَوَّلُ",
+   "a",
+   "premier"
+  ],
+  "ما": [
+   "ne… pas",
+   "مَا",
+   "x",
+   "ne… pas"
+  ],
+  "استقبلها": [
+   "l'accueillit",
+   "اسْتَقْبَلَ",
+   "v",
+   "accueillir"
+  ],
+  "مربع": [
+   "un carré",
+   "مُرَبَّعٌ",
+   "n",
+   "carré"
+  ],
+  "السماء": [
+   "le ciel",
+   "سَمَاءٌ",
+   "n",
+   "ciel"
+  ],
+  "والضوء": [
+   "et de lumière",
+   "ضَوْءٌ",
+   "n",
+   "lumière"
+  ],
+  "تحيط": [
+   "entourent",
+   "أَحَاطَ",
+   "v",
+   "entourer"
+  ],
+  "الأروقة": [
+   "les galeries",
+   "رِوَاقٌ",
+   "n",
+   "galerie, portique"
+  ],
+  "وسطه": [
+   "son milieu",
+   "وَسَطٌ",
+   "n",
+   "milieu"
+  ],
+  "فسقية": [
+   "une vasque",
+   "فَسْقِيَّةٌ",
+   "n",
+   "vasque, bassin de fontaine"
+  ],
+  "الرخام": [
+   "le marbre",
+   "رُخَامٌ",
+   "n",
+   "marbre"
+  ],
+  "جفت": [
+   "s'était asséchée",
+   "جَفَّ",
+   "v",
+   "sécher"
+  ],
+  "زمن": [
+   "longtemps",
+   "زَمَنٌ",
+   "n",
+   "temps"
+  ],
+  "الركن": [
+   "le coin",
+   "رُكْنٌ",
+   "n",
+   "coin"
+  ],
+  "قامت": [
+   "se dressait",
+   "قَامَ",
+   "v",
+   "se dresser, se lever"
+  ],
+  "شجرة": [
+   "l'arbre de",
+   "شَجَرَةٌ",
+   "n",
+   "arbre"
+  ],
+  "الليمون": [
+   "citron",
+   "لَيْمُونٌ",
+   "n",
+   "citron"
+  ],
+  "غرسها": [
+   "l'avait planté",
+   "غَرَسَ",
+   "v",
+   "planter"
+  ],
+  "جدها": [
+   "son grand-père",
+   "جَدٌّ",
+   "n",
+   "grand-père"
+  ],
+  "يوم": [
+   "le jour où",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "ولدت": [
+   "naquit",
+   "وُلِدَ",
+   "v",
+   "naître"
+  ],
+  "أمها": [
+   "sa mère",
+   "أُمٌّ",
+   "n",
+   "mère"
+  ],
+  "تزال": [
+   "ne cesse de",
+   "زَالَ",
+   "v",
+   "cesser"
+  ],
+  "باسقة": [
+   "altier",
+   "بَاسِقٌ",
+   "a",
+   "altier, élevé"
+  ],
+  "مثقلة": [
+   "chargé",
+   "مُثْقَلٌ",
+   "a",
+   "chargé, alourdi"
+  ],
+  "بثمار": [
+   "de fruits",
+   "ثَمَرَةٌ",
+   "n",
+   "fruit"
+  ],
+  "صفراء": [
+   "jaunes",
+   "أَصْفَرُ",
+   "a",
+   "jaune"
+  ],
+  "يقطفها": [
+   "les a cueillis",
+   "قَطَفَ",
+   "v",
+   "cueillir"
+  ],
+  "اقتربت": [
+   "s'approcha",
+   "اقْتَرَبَ",
+   "v",
+   "s'approcher"
+  ],
+  "ولمست": [
+   "et toucha",
+   "لَمَسَ",
+   "v",
+   "toucher"
+  ],
+  "جذعها": [
+   "son tronc",
+   "جِذْعٌ",
+   "n",
+   "tronc"
+  ],
+  "المتشقق": [
+   "crevassé",
+   "مُتَشَقِّقٌ",
+   "a",
+   "crevassé, fissuré"
+  ],
+  "يلمس": [
+   "on touche",
+   "لُمِسَ",
+   "v",
+   "être touché"
+  ],
+  "كتف": [
+   "l'épaule d'",
+   "كَتِفٌ",
+   "n",
+   "épaule"
+  ],
+  "شيخ": [
+   "un vieillard",
+   "شَيْخٌ",
+   "n",
+   "vieillard"
+  ],
+  "حبيب": [
+   "aimé",
+   "حَبِيبٌ",
+   "a",
+   "aimé, cher"
+  ],
+  "فسقطت": [
+   "et tomba",
+   "سَقَطَ",
+   "v",
+   "tomber"
+  ],
+  "راحتها": [
+   "sa paume",
+   "رَاحَةٌ",
+   "n",
+   "paume"
+  ],
+  "قشرة": [
+   "une écorce",
+   "قِشْرَةٌ",
+   "n",
+   "écorce"
+  ],
+  "يابسة": [
+   "sèche",
+   "يَابِسٌ",
+   "a",
+   "sec"
+  ],
+  "كورق": [
+   "comme le papier de",
+   "وَرَقٌ",
+   "n",
+   "papier, feuilles"
+  ],
+  "المخطوطات": [
+   "les manuscrits",
+   "مَخْطُوطَةٌ",
+   "n",
+   "manuscrit"
+  ],
+  "الأغصان": [
+   "les branches",
+   "غُصْنٌ",
+   "n",
+   "branche"
+  ],
+  "الجدة": [
+   "la grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "نفيسة": [
+   "Nafīsa (prénom)",
+   "نَفِيسَةُ",
+   "np"
+  ],
+  "تفرش": [
+   "étendait",
+   "فَرَشَ",
+   "v",
+   "étendre"
+  ],
+  "الحصير": [
+   "la natte",
+   "حَصِيرٌ",
+   "n",
+   "natte"
+  ],
+  "عصر": [
+   "après-midi",
+   "عَصْرٌ",
+   "n",
+   "après-midi"
+  ],
+  "وتجلس": [
+   "et s'asseyait",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "لتنقي": [
+   "pour trier",
+   "نَقَّى",
+   "v",
+   "trier, nettoyer"
+  ],
+  "الأرز": [
+   "le riz",
+   "أَرُزٌّ",
+   "n",
+   "riz"
+  ],
+  "والعدس": [
+   "et les lentilles",
+   "عَدَسٌ",
+   "n",
+   "lentilles"
+  ],
+  "ولتحكي": [
+   "et pour raconter",
+   "حَكَى",
+   "v",
+   "raconter"
+  ],
+  "لحفيدتها": [
+   "à sa petite-fille",
+   "حَفِيدَةٌ",
+   "n",
+   "petite-fille"
+  ],
+  "حكايات": [
+   "les histoires de",
+   "حِكَايَةٌ",
+   "n",
+   "histoire, conte"
+  ],
+  "الأميرات": [
+   "princesses",
+   "أَمِيرَةٌ",
+   "n",
+   "princesse"
+  ],
+  "والسلاطين": [
+   "et de sultans",
+   "سُلْطَانٌ",
+   "n",
+   "sultan"
+  ],
+  "والفتى": [
+   "et du garçon",
+   "فَتًى",
+   "n",
+   "jeune homme, garçon"
+  ],
+  "باع": [
+   "avait vendu",
+   "بَاعَ",
+   "v",
+   "vendre"
+  ],
+  "ظله": [
+   "son ombre",
+   "ظِلٌّ",
+   "n",
+   "ombre"
+  ],
+  "صوتها": [
+   "sa voix",
+   "صَوْتٌ",
+   "n",
+   "voix"
+  ],
+  "يرتفع": [
+   "montait",
+   "ارْتَفَعَ",
+   "v",
+   "monter"
+  ],
+  "وينخفض": [
+   "et descendait",
+   "انْخَفَضَ",
+   "v",
+   "baisser, descendre"
+  ],
+  "كموج": [
+   "comme une houle",
+   "مَوْجٌ",
+   "n",
+   "vague, houle"
+  ],
+  "هادئ": [
+   "paisible",
+   "هَادِئٌ",
+   "a",
+   "paisible"
+  ],
+  "وكانت": [
+   "et elle",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "تقف": [
+   "s'arrêtait",
+   "وَقَفَ",
+   "v",
+   "s'arrêter"
+  ],
+  "أشد": [
+   "le plus",
+   "أَشَدُّ",
+   "a",
+   "plus intense"
+  ],
+  "اللحظات": [
+   "les instants",
+   "لَحْظَةٌ",
+   "n",
+   "instant"
+  ],
+  "إثارة": [
+   "palpitant",
+   "إِثَارَةٌ",
+   "n",
+   "excitation, suspense"
+  ],
+  "لتقول": [
+   "pour dire",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "والباقي": [
+   "et le reste",
+   "بَاقٍ",
+   "n",
+   "reste"
+  ],
+  "غدا": [
+   "demain",
+   "غَدًا",
+   "d"
+  ],
+  "أحيانا": [
+   "nous fasse vivre",
+   "أَحْيَا",
+   "v",
+   "faire vivre"
+  ],
+  "رفعت": [
+   "leva",
+   "رَفَعَ",
+   "v",
+   "lever"
+  ],
+  "رأسها": [
+   "sa tête",
+   "رَأْسٌ",
+   "n",
+   "tête"
+  ],
+  "فإذا": [
+   "et voici que",
+   "إِذَا",
+   "c",
+   "voici que (surprise)"
+  ],
+  "فوق": [
+   "au-dessus de",
+   "فَوْقَ",
+   "r",
+   "au-dessus de"
+  ],
+  "مستطيل": [
+   "un rectangle",
+   "مُسْتَطِيلٌ",
+   "n",
+   "rectangle"
+  ],
+  "أزرق": [
+   "bleu",
+   "أَزْرَقُ",
+   "a",
+   "bleu"
+  ],
+  "تعبره": [
+   "le traversaient",
+   "عَبَرَ",
+   "v",
+   "traverser"
+  ],
+  "أسراب": [
+   "des volées de",
+   "سِرْبٌ",
+   "n",
+   "volée, essaim"
+  ],
+  "اليمام": [
+   "pigeons",
+   "يَمَامٌ",
+   "n",
+   "pigeons, colombes"
+  ],
+  "وإذا": [
+   "et voici que",
+   "إِذَا",
+   "c",
+   "voici que (surprise)"
+  ],
+  "الصمت": [
+   "le silence",
+   "صَمْتٌ",
+   "n",
+   "silence"
+  ],
+  "كثيف": [
+   "dense",
+   "كَثِيفٌ",
+   "a",
+   "dense"
+  ],
+  "يسمع": [
+   "on entendait",
+   "سُمِعَ",
+   "v",
+   "être entendu"
+  ],
+  "سقوط": [
+   "la chute de",
+   "سُقُوطٌ",
+   "n",
+   "chute"
+  ],
+  "ليمونة": [
+   "un citron",
+   "لَيْمُونَةٌ",
+   "n",
+   "citron"
+  ],
+  "الأرض": [
+   "la terre",
+   "أَرْضٌ",
+   "n",
+   "terre, sol"
+  ],
+  "كسقوط": [
+   "comme la chute d'",
+   "سُقُوطٌ",
+   "n",
+   "chute"
+  ],
+  "حجر": [
+   "une pierre",
+   "حَجَرٌ",
+   "n",
+   "pierre"
+  ],
+  "بئر": [
+   "un puits",
+   "بِئْرٌ",
+   "n",
+   "puits"
+  ],
+  "التقطت": [
+   "ramassa",
+   "الْتَقَطَ",
+   "v",
+   "ramasser"
+  ],
+  "الليمونة": [
+   "le citron",
+   "لَيْمُونَةٌ",
+   "n",
+   "citron"
+  ],
+  "وشمتها": [
+   "et le huma",
+   "شَمَّ",
+   "v",
+   "flairer, humer"
+  ],
+  "فانبعث": [
+   "et jaillit",
+   "انْبَعَثَ",
+   "v",
+   "jaillir, surgir"
+  ],
+  "قشرتها": [
+   "son écorce",
+   "قِشْرَةٌ",
+   "n",
+   "écorce, peau"
+  ],
+  "صيف": [
+   "un été",
+   "صَيْفٌ",
+   "n",
+   "été"
+  ],
+  "كامل": [
+   "entier",
+   "كَامِلٌ",
+   "a",
+   "entier, complet"
+  ],
+  "بضحكاته": [
+   "avec ses rires",
+   "ضَحْكَةٌ",
+   "n",
+   "rire"
+  ],
+  "وعرقه": [
+   "et sa sueur",
+   "عَرَقٌ",
+   "n",
+   "sueur"
+  ],
+  "وبرودة": [
+   "et la fraîcheur de",
+   "بُرُودَةٌ",
+   "n",
+   "fraîcheur"
+  ],
+  "الماء": [
+   "l'eau",
+   "مَاءٌ",
+   "n",
+   "eau"
+  ],
+  "الأباريق": [
+   "les cruches",
+   "إِبْرِيقٌ",
+   "n",
+   "cruche, aiguière"
+  ]
+ },
+ "pages": [
+  {
+   "p": [
+    [
+     {
+      "ar": "تَوَقَّفَتِ السَّيَّارَةُ عِنْدَ مَدْخَلِ الْحَارَةِ لِأَنَّ الزُّقَاقَ أَضْيَقُ مِنْ أَنْ يَحْتَمِلَ عَجَلَاتِهَا، فَتَرَجَّلَتْ نَجْوَى وَفِي يَدِهَا حَقِيبَةٌ صَغِيرَةٌ، وَفِي صَدْرِهَا قَلْبٌ يَخْفِقُ خَفْقَةَ طِفْلَةٍ.",
+      "fr": "La voiture s'arrêta à l'entrée du quartier, car la ruelle était trop étroite pour porter ses roues ; Najwā mit pied à terre, une petite valise à la main, et dans la poitrine un cœur qui battait comme celui d'une enfant."
+     },
+     {
+      "ar": "مَضَتْ عِشْرُونَ عَامًا مُنْذُ غَادَرَتْ هَذَا الزُّقَاقَ، وَلَمْ يَتَغَيَّرْ فِيهِ شَيْءٌ سِوَى الْأَصْوَاتِ؛ فَالْحِيطَانُ هِيَ الْحِيطَانُ، أَمَّا الْوُجُوهُ فَقَدْ شَاخَتْ.",
+      "fr": "Vingt ans s'étaient écoulés depuis qu'elle avait quitté cette ruelle, et rien n'y avait changé, hormis les voix ; les murs étaient les mêmes, mais les visages, eux, avaient vieilli.",
+      "g": {
+       "هي": [
+        "(sont)",
+        "هِيَ",
+        "p",
+        "elle"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ الْهَوَاءُ مُشْبَعًا بِرَائِحَةِ الْخُبْزِ الطَّازَجِ وَدُخَانِ الْأَفْرَانِ وَرُطُوبَةِ الْجُدْرَانِ الْعَتِيقَةِ، وَهِيَ رَائِحَةٌ لَمْ تَجِدْ لَهَا نَظِيرًا فِي أَيِّ عَاصِمَةٍ مِنْ عَوَاصِمِ الدُّنْيَا.",
+      "fr": "L'air était saturé d'odeur de pain frais, de fumée de fours et d'humidité de vieux murs, une odeur dont elle n'avait trouvé l'équivalent dans aucune capitale du monde.",
+      "g": {
+       "أي": [
+        "aucune",
+        "أَيٌّ",
+        "p",
+        "quel, n'importe quel"
+       ]
+      }
+     },
+     {
+      "ar": "وَعِنْدَ آخِرِ مُنْعَطَفٍ ظَهَرَ الْبَيْتُ: وَاجِهَةٌ مِنَ الْحَجَرِ الْمُصْفَرِّ، تَتَدَلَّى مِنْ طَابِقِهَا الْأَعْلَى مَشْرَبِيَّاتٌ مِنَ الْخَشَبِ الْمُخَرَّطِ كَأَنَّهَا أَهْدَابٌ طَوِيلَةٌ تُظَلِّلُ عَيْنَيْنِ لَا تُرِيدَانِ أَنْ تَبُوحَا بِمَا رَأَتَا.",
+      "fr": "Au dernier tournant, la maison apparut : une façade de pierre jaunie, dont l'étage supérieur laissait pendre des moucharabiehs de bois tourné, pareils à de longs cils qui ombragent deux yeux ne voulant pas confier ce qu'ils ont vu."
+     },
+     {
+      "ar": "أَخْرَجَتْ مِنْ جَيْبِهَا مِفْتَاحًا ثَقِيلًا مِنَ النُّحَاسِ قَدْ أَكَلَ الصَّدَأُ أَسْنَانَهُ، وَأَدَارَتْهُ فِي الْقُفْلِ بِيَدٍ تَرْتَجِفُ.",
+      "fr": "Elle sortit de sa poche une lourde clé de cuivre dont la rouille avait rongé les dents, et la fit tourner dans la serrure d'une main qui tremblait."
+     },
+     {
+      "ar": "وَبَعْدَ أَنِينٍ طَوِيلٍ مِنَ الْمَفَاصِلِ الصَّدِئَةِ انْفَرَجَ الْمِصْرَاعُ، وَتَسَلَّلَ إِلَى أَنْفِهَا عَبَقُ الْخَشَبِ وَالْغُبَارِ وَالْعُمْرِ الْمَطْوِيِّ.",
+      "fr": "Après un long gémissement des gonds rouillés, le battant s'entrouvrit, et dans ses narines se glissa l'effluve du bois, de la poussière et de la vie repliée."
+     },
+     {
+      "ar": "وَقَفَتْ عَلَى الْعَتَبَةِ لَحْظَةً، فَقَدْ خُيِّلَ إِلَيْهَا أَنَّ الْبَيْتَ يَتَنَفَّسُ، وَأَنَّهُ يَنْتَظِرُ خُطَاهَا مُنْذُ عِشْرِينَ شِتَاءً.",
+      "fr": "Elle resta un instant sur le seuil, car il lui sembla que la maison respirait et qu'elle attendait ses pas depuis vingt hivers.",
+      "g": {
+       "البيت": [
+        "la maison",
+        "بَيْتٌ",
+        "n",
+        "maison"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ خَطَتْ إِلَى الدَّاخِلِ، وَأَغْلَقَتْ وَرَاءَهَا ضَجِيجَ الْمَدِينَةِ.",
+      "fr": "Puis elle fit un pas à l'intérieur et referma derrière elle le vacarme de la ville."
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الْأَوَّلُ: الْعَتَبَةُ",
+   "titreFr": "Chapitre 1 : Le seuil"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "كَانَتِ الرَّدْهَةُ مُظْلِمَةً إِلَّا مِنْ خَيْطٍ رَفِيعٍ مِنَ الضَّوْءِ تَسَرَّبَ مِنْ ثَقْبٍ فِي الْخَشَبِ، فَرَسَمَ عَلَى أَرْضِهَا الرُّخَامِيَّةِ خَطًّا مِنْ ذَهَبٍ.",
+      "fr": "Le vestibule était sombre, sauf un fil mince de lumière qui s'était faufilé par un trou du bois et avait tracé sur son sol de marbre une ligne d'or."
+     },
+     {
+      "ar": "عَلَى الْجِدَارِ الْمُقَابِلِ ظَلَّتِ الْمِرْآةُ ذَاتُ الْإِطَارِ الْمُذَهَّبِ مُعَلَّقَةً كَمَا تَرَكَتْهَا، وَقَدْ تَقَشَّرَ زِئْبَقُهَا فَصَارَ وَجْهُ نَجْوَى فِيهَا مَرْسُومًا بِبُقَعٍ مِنَ الْغَيْمِ.",
+      "fr": "Sur le mur d'en face, le miroir au cadre doré était resté accroché comme elle l'avait laissé, et son tain écaillé faisait du visage de Najwā un dessin fait de taches de nuages."
+     },
+     {
+      "ar": "تَأَمَّلَتْ نَفْسَهَا طَوِيلًا: امْرَأَةٌ فِي الثَّامِنَةِ وَالثَّلَاثِينَ، فِي عَيْنَيْهَا تَعَبُ الْمَطَارَاتِ، وَفِي شَعْرِهَا خُصْلَةٌ بَيْضَاءُ لَمْ تَكُنْ هُنَا حِينَ غَادَرَتْ.",
+      "fr": "Elle se contempla longuement : une femme de trente-huit ans, avec dans les yeux la fatigue des aéroports et dans les cheveux une mèche blanche qui n'y était pas quand elle était partie."
+     },
+     {
+      "ar": "وَإِلَى جَانِبِ الْمِرْآةِ تَدَلَّتِ الدَّقَّاقَةُ النُّحَاسِيَّةُ عَلَى شَكْلِ كَفٍّ صَغِيرَةٍ تَقْبِضُ عَلَى كُرَةٍ، فَرَفَعَتْهَا نَجْوَى ثُمَّ تَرَكَتْهَا تَسْقُطُ، فَدَوَّى رَنِينٌ خَافِتٌ جَابَ الْبَيْتَ مِنْ أَدْنَاهُ إِلَى أَقْصَاهُ.",
+      "fr": "À côté du miroir pendait le heurtoir de cuivre en forme de petite main serrant une boule ; Najwā le souleva puis le laissa retomber, et une résonance sourde parcourut la maison d'un bout à l'autre.",
+      "g": {
+       "المرآة": [
+        "le miroir",
+        "مِرْآةٌ",
+        "n",
+        "miroir"
+       ],
+       "البيت": [
+        "la maison",
+        "بَيْتٌ",
+        "n",
+        "maison"
+       ]
+      }
+     },
+     {
+      "ar": "لَمْ يُجِبْ أَحَدٌ، وَلَكِنَّهَا ابْتَسَمَتْ؛ فَقَدْ كَانَتْ تَرْفَعُ الدَّقَّاقَةَ كُلَّ ظُهْرٍ لِتُعْلِنَ لِجَدَّتِهَا أَنَّهَا عَادَتْ مِنَ الْمَدْرَسَةِ، فَيَأْتِيهَا الصَّوْتُ مِنْ بَعِيدٍ: «ادْخُلِي يَا بِنْتِي، فَالْغَدَاءُ يَبْرُدُ».",
+      "fr": "Personne ne répondit, mais elle sourit ; car elle soulevait le heurtoir chaque midi pour annoncer à sa grand-mère qu'elle était rentrée de l'école, et la voix lui parvenait de loin : « Entre, ma fille, le déjeuner refroidit. »",
+      "g": {
+       "الدقاقة": [
+        "le heurtoir",
+        "دَقَّاقَةٌ",
+        "n",
+        "heurtoir"
+       ],
+       "ظهر": [
+        "midi",
+        "ظُهْرٌ",
+        "n",
+        "midi"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ نَزَعَتْ حِذَاءَهَا عَلَى عَادَةِ الْبَيْتِ، فَمَسَّتْ قَدَمَاهَا بَلَاطًا بَارِدًا كَجِلْدِ نَهْرٍ نَائِمٍ، وَأَحَسَّتْ أَنَّ عِشْرِينَ سَنَةً تَنْزَلِقُ عَنْ كَاهِلِهَا كَمَا يَنْزَلِقُ مِعْطَفٌ ثَقِيلٌ.",
+      "fr": "Puis elle ôta ses chaussures selon l'usage de la maison, et ses pieds touchèrent un carrelage froid comme la peau d'un fleuve endormi ; elle sentit vingt ans glisser de ses épaules comme un lourd manteau.",
+      "g": {
+       "البيت": [
+        "la maison",
+        "بَيْتٌ",
+        "n",
+        "maison"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الثَّانِي: الرَّدْهَةُ",
+   "titreFr": "Chapitre 2 : Le vestibule"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "كَانَ الصَّحْنُ أَوَّلَ مَا اسْتَقْبَلَهَا مِنَ الْبَيْتِ: مُرَبَّعٌ مِنَ السَّمَاءِ وَالضَّوْءِ تُحِيطُ بِهِ الْأَرْوِقَةُ، وَفِي وَسَطِهِ فَسْقِيَّةٌ مِنَ الرُّخَامِ جَفَّتْ مُنْذُ زَمَنٍ.",
+      "fr": "La cour fut le premier espace de la maison à l'accueillir : un carré de ciel et de lumière entouré de galeries, avec en son milieu une vasque de marbre asséchée depuis longtemps.",
+      "g": {
+       "البيت": [
+        "la maison",
+        "بَيْتٌ",
+        "n",
+        "maison"
+       ]
+      }
+     },
+     {
+      "ar": "وَفِي الرُّكْنِ قَامَتْ شَجَرَةُ اللَّيْمُونِ الَّتِي غَرَسَهَا جَدُّهَا يَوْمَ وُلِدَتْ أُمُّهَا، لَا تَزَالُ بَاسِقَةً، مُثْقَلَةً بِثِمَارٍ صَفْرَاءَ لَمْ يَقْطِفْهَا أَحَدٌ.",
+      "fr": "Dans un coin se dressait le citronnier que son grand-père avait planté le jour de la naissance de sa mère, toujours altier, chargé de fruits jaunes que nul n'avait cueillis."
+     },
+     {
+      "ar": "اقْتَرَبَتْ مِنْهَا وَلَمَسَتْ جِذْعَهَا الْمُتَشَقِّقَ كَمَا يُلْمَسُ كَتِفُ شَيْخٍ حَبِيبٍ، فَسَقَطَتْ فِي رَاحَتِهَا قِشْرَةٌ يَابِسَةٌ كَوَرَقِ الْمَخْطُوطَاتِ.",
+      "fr": "Elle s'en approcha et toucha son tronc crevassé comme on touche l'épaule d'un vieillard aimé ; une écorce sèche tomba dans sa paume, pareille au papier des manuscrits."
+     },
+     {
+      "ar": "هُنَا، تَحْتَ هَذِهِ الْأَغْصَانِ، كَانَتِ الْجَدَّةُ نَفِيسَةُ تَفْرِشُ الْحَصِيرَ كُلَّ عَصْرٍ، وَتَجْلِسُ لِتُنَقِّيَ الْأَرُزَّ وَالْعَدَسَ، وَلِتَحْكِيَ لِحَفِيدَتِهَا حِكَايَاتِ الْأَمِيرَاتِ وَالسَّلَاطِينِ وَالْفَتَى الَّذِي بَاعَ ظِلَّهُ.",
+      "fr": "Ici, sous ces branches, la grand-mère Nafīsa étendait la natte chaque après-midi et s'asseyait pour trier le riz et les lentilles et raconter à sa petite-fille les histoires de princesses, de sultans et du garçon qui avait vendu son ombre."
+     },
+     {
+      "ar": "كَانَ صَوْتُهَا يَرْتَفِعُ وَيَنْخَفِضُ كَمَوْجٍ هَادِئٍ، وَكَانَتْ تَقِفُ عِنْدَ أَشَدِّ اللَّحَظَاتِ إِثَارَةً لِتَقُولَ: «وَالْبَاقِي غَدًا، إِنْ أَحْيَانَا اللَّهُ».",
+      "fr": "Sa voix montait et descendait comme une houle paisible, et elle s'arrêtait au moment le plus palpitant pour dire : « Le reste, demain, si Dieu nous prête vie. »"
+     },
+     {
+      "ar": "رَفَعَتْ نَجْوَى رَأْسَهَا فَإِذَا السَّمَاءُ فَوْقَ الصَّحْنِ مُسْتَطِيلٌ أَزْرَقُ تَعْبُرُهُ أَسْرَابُ الْيَمَامِ، وَإِذَا الصَّمْتُ كَثِيفٌ يُسْمَعُ فِيهِ سُقُوطُ لَيْمُونَةٍ عَلَى الْأَرْضِ كَسُقُوطِ حَجَرٍ فِي بِئْرٍ.",
+      "fr": "Najwā leva la tête : le ciel au-dessus de la cour était un rectangle bleu que traversaient des volées de pigeons, et le silence était si dense qu'on y entendait un citron tomber à terre comme une pierre dans un puits."
+     },
+     {
+      "ar": "الْتَقَطَتِ اللَّيْمُونَةَ وَشَمَّتْهَا، فَانْبَعَثَ مِنْ قِشْرَتِهَا صَيْفٌ كَامِلٌ بِضَحِكَاتِهِ وَعَرَقِهِ وَبُرُودَةِ الْمَاءِ فِي الْأَبَارِيقِ.",
+      "fr": "Elle ramassa le citron et le huma, et de son écorce jaillit un été entier avec ses rires, sa sueur et la fraîcheur de l'eau dans les cruches."
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الثَّالِثُ: الصَّحْنُ",
+   "titreFr": "Chapitre 3 : La cour"
+  }
+ ]
+}

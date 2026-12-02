@@ -1,6 +1,6 @@
 "use client";
 
-import { Activity, ArrowLeft, Blocks, BookmarkCheck, BookmarkPlus, BookOpen, Brain, Briefcase, Building2, Car, Clapperboard, Clock, CloudSun, Coffee, Cpu, Dumbbell, Factory, Feather, Gauge, Gem, Globe, GraduationCap, Hammer, Heart, HeartPulse, House, Landmark, Laptop, Layers, Leaf, Lightbulb, Link2, type LucideIcon, MapPin, Moon, Music, Newspaper, Palette, PawPrint, PersonStanding, Plane, Play, Plug, Puzzle, Quote, Scale, Shapes, ShieldCheck, Shirt, ShoppingBag, Shuffle, Smile, Sparkles, Sprout, Star, Sun, Tent, Trees, TrendingUp, Trophy, UserRound, Users, UtensilsCrossed, Volume2, Vote, Wallet, Zap } from "lucide-react";
+import { Activity, ArrowLeft, Blocks, BookmarkCheck, BookmarkPlus, BookOpen, Brain, Briefcase, Building2, Car, Clapperboard, Clock, CloudSun, Coffee, Cpu, Dumbbell, Factory, Feather, Gauge, Gem, Globe, GraduationCap, Hammer, Hash, Heart, HeartPulse, House, Landmark, Laptop, Layers, Leaf, Lightbulb, Link2, type LucideIcon, MapPin, Moon, Music, Newspaper, Palette, PawPrint, PersonStanding, Plane, Play, Plug, Puzzle, Quote, Scale, Shapes, ShieldCheck, Shirt, ShoppingBag, Shuffle, Smile, Sparkles, Sprout, Star, Sun, Tent, Trees, TrendingUp, Trophy, UserRound, Users, UtensilsCrossed, Volume2, Vote, Wallet, Zap } from "lucide-react";
 import { useMemo, useState } from "react";
 import { elementDEntree, nouveauMot } from "@/lib/langues/dictionnaire";
 import { estDue, type Maitrise, maitrise } from "@/lib/langues/srs";
@@ -9,6 +9,7 @@ import { useResolu, useTextes } from "@/lib/modules/textes-client";
 import { type Carte, type Entree, NIVEAUX, type Nature, type Niveau, type Theme } from "@/lib/langues/types";
 import { parler, voixDisponible } from "@/lib/langues/voix";
 import { Classement } from "./Classement";
+import { useCible, useLangue } from "./contexte";
 import { ajouterMot, useDonnees } from "./donnees";
 import type { Lancement } from "./Seance";
 import { FAUX_AMIS } from "@/lib/langues/faux-amis";
@@ -20,12 +21,15 @@ export const ICONES_THEMES: Record<string, LucideIcon> = {
   BookOpen, Moon, Star, Globe, Music, Car, ShoppingBag, Dumbbell, Landmark, Laptop, Leaf, Heart,
   Clapperboard, Coffee, Cpu, Factory, Hammer, Lightbulb, MapPin, Newspaper, Plug, ShieldCheck, Sparkles, Sprout, Tent, Trophy, UserRound, Vote, Wallet, Zap,
   PersonStanding, Shirt, PawPrint, Scale, TrendingUp, Brain, Clock, Puzzle, Quote, Link2, Activity, Palette, Feather,
-  Blocks, Shapes, Gauge, Gem,
+  Blocks, Shapes, Gauge, Gem, Hash,
 };
 
 /** Les thèmes publiés par le créateur (ou ceux d'origine). */
 export function useThemes(): Theme[] {
   const r = useResolu("langues");
+  const langue = useLangue();
+  // Une autre langue que l'anglais apporte ses propres thèmes (l'arabe) ; sinon, ceux du créateur ou d'origine.
+  if (langue.themes) return langue.themes;
   return r?.themes ?? THEMES;
 }
 
@@ -82,6 +86,7 @@ export function Vocabulaire({ themeId, onOuvrir, lancer }: Props) {
 
 function Themes({ onOuvrir, lancer }: Pick<Props, "onOuvrir" | "lancer">) {
   const { cartes } = useDonnees();
+  const langue = useLangue();
   const themes = useThemes();
   const t = useTextes("langues");
   const [choisis, setChoisis] = useState<Set<string>>(() => new Set());
@@ -126,6 +131,7 @@ function Themes({ onOuvrir, lancer }: Pick<Props, "onOuvrir" | "lancer">) {
         </div>
       </div>
 
+      {langue.code === "en" && (
       <button type="button" className="fa-bandeau" onClick={() => onOuvrir("faux-amis")}>
         <span className="fa-bandeau-paire" aria-hidden="true">
           <span lang="en">actually</span>≠<span>actuellement</span>
@@ -135,6 +141,7 @@ function Themes({ onOuvrir, lancer }: Pick<Props, "onOuvrir" | "lancer">) {
           <small>Les {FAUX_AMIS.length} pièges des francophones, leur vrai sens et un quiz pour ne plus jamais s&apos;y tromper.</small>
         </span>
       </button>
+      )}
 
       <div className="lg-composer" role="region" aria-labelledby="titre-composer">
         <div className="lg-composer-tete">
@@ -290,6 +297,8 @@ function basculer(s: Set<Niveau>, n: Niveau): Set<Niveau> {
 }
 
 function DetailTheme({ theme, onRetour, lancer }: { theme: Theme; onRetour: () => void; lancer: (l: Lancement) => void }) {
+  const langue = useLangue();
+  const cible = useCible();
   const { cartes, mots } = useDonnees();
   const [niveaux, setNiveaux] = useState<Set<Niveau>>(() => new Set());
   const [affichage, setAffichage] = useState<Affichage>("tous");
@@ -358,7 +367,7 @@ function DetailTheme({ theme, onRetour, lancer }: { theme: Theme; onRetour: () =
           <Layers className="size-5" aria-hidden="true" />
           <span>
             <strong>Cartes mémoire</strong>
-            <small>Recto anglais, verso français, à toi de juger</small>
+            <small>Recto {langue.nom.toLowerCase()}, verso français, à toi de juger</small>
           </span>
         </button>
         <button type="button" className="lg-lancement" disabled={vide} onClick={() => lancer({ titre, elements, reserve, mode: "guidee", libre: true })}>
@@ -418,12 +427,12 @@ function DetailTheme({ theme, onRetour, lancer }: { theme: Theme; onRetour: () =
             <li key={e.id} className="lg-ligne-mot">
               <Pastille m={m} />
               <div className="min-w-0 flex-1">
-                <p className="lg-ligne-en" lang="en">
+                <p className="lg-ligne-en" {...cible(e.en)}>
                   {e.en}
                   <span className="lg-ligne-api">{e.api}</span>
                 </p>
                 <p className="lg-ligne-fr">{e.fr}</p>
-                <p className="lg-ligne-ex" lang="en">
+                <p className="lg-ligne-ex" {...cible(e.exEn)}>
                   {e.exEn}
                 </p>
               </div>

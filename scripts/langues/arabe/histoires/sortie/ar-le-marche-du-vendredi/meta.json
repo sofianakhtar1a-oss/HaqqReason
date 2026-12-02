@@ -1,0 +1,19 @@
+{
+  "id": "ar-le-marche-du-vendredi",
+  "titre": "سُوقُ الْجُمُعَةِ",
+  "titreFr": "Le marché du vendredi",
+  "auteur": "HaqqReason",
+  "niveau": "A2",
+  "genre": "Enquête",
+  "resume": "Chaque vendredi, Karim aide son père à vendre des légumes au marché de la petite ville. Mais ce matin-là, la boîte qui contient tout l'argent de la semaine disparaît. Karim se lance dans une enquête à travers le marché… et découvre que les apparences peuvent tromper.",
+  "questions": [
+    { "q": "Que vendent Karim et son père au marché ?", "o": ["Des légumes", "Des vêtements", "Des poissons"], "i": "Relis la première page : ce qu'ils mettent dans la charrette.", "e": "Karim et son père vendent des légumes : des tomates, des oignons et des carottes." },
+    { "q": "Que recommande le père à Karim avant de commencer à vendre ?", "o": ["Faire attention à la boîte de l'argent", "Crier moins fort", "Ne parler à personne"], "i": "Regarde ce que le père pose au milieu de la table.", "e": "Le père demande à Karim de faire attention à la boîte verte, car elle contient l'argent de la famille." },
+    { "q": "Quand Karim s'aperçoit-il que la boîte a disparu ?", "o": ["Vers midi, quand son père la lui demande", "Dès son arrivée au marché", "Le soir, en rentrant"], "i": "Le père voulait acheter du pain et du fromage pour le déjeuner.", "e": "Vers midi, le père demande la boîte pour acheter le déjeuner, et Karim ne la trouve plus sur la table." },
+    { "q": "Qui Karim interroge-t-il en premier ?", "o": ["Youssef, le vendeur de fruits", "Le boulanger Ali", "Une vieille dame"], "i": "Il s'agit d'un commerçant installé juste à côté d'eux.", "e": "Karim demande d'abord à Youssef, qui vend des pommes et des oranges à côté de leur table." },
+    { "q": "Qu'a vu Youssef près de la table ?", "o": ["Un petit garçon avec un chapeau bleu et une boîte", "Un homme qui courait", "Un chat qui jouait avec la boîte"], "i": "Youssef décrit le chapeau du garçon.", "e": "Youssef a vu un petit garçon portant un chapeau bleu et tenant une petite boîte." },
+    { "q": "Où Karim retrouve-t-il la boîte verte ?", "o": ["À la boulangerie, sur le comptoir", "Sous la charrette", "Chez Youssef"], "i": "Youssef lui a indiqué le fond du marché.", "e": "Karim retrouve la boîte sur le comptoir de la vieille boulangerie de l'oncle Ali." },
+    { "q": "Que s'est-il vraiment passé selon Hamza ?", "o": ["Une chatte a fait tomber la boîte et il l'a confiée à l'oncle Ali", "Il a pris la boîte pour acheter du pain", "Il l'a trouvée dans la rue, loin du marché"], "i": "Relis l'histoire de Hamza, page 7.", "e": "Une chatte noire a sauté sur la table et la boîte est tombée. Hamza l'a ramassée et l'a portée à l'oncle Ali pour retrouver son propriétaire." },
+    { "q": "Quelle leçon le père donne-t-il à Karim ?", "o": ["Ne pas penser du mal de quelqu'un avant de connaître la vérité", "Toujours fermer la boîte à clé", "Ne jamais laisser un enfant s'approcher du marché"], "i": "Relis la dernière page : les paroles du père.", "e": "Le père lui dit de ne pas penser du mal de quelqu'un avant de connaître la vérité, et Karim retient que l'honnêteté vaut plus que l'argent." }
+  ]
+}

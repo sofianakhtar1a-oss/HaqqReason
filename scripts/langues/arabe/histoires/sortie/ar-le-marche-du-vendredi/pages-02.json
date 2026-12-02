@@ -1,0 +1,1596 @@
+{
+ "debut": 5,
+ "lexique": {},
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الْخَامِسُ: وَلَدٌ بِقُبَّعَةٍ زَرْقَاءَ",
+   "titreFr": "Chapitre 5 : Un garçon au chapeau bleu",
+   "p": [
+    [
+     {
+      "ar": "قَالَ يُوسُفُ: «رَأَيْتُ وَلَدًا صَغِيرًا قَرِيبًا مِنْ طَاوِلَتِكُمَا.»",
+      "fr": "Youssef dit : « J'ai vu un petit garçon près de votre table. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "يوسف": [
+        "Youssef (prénom)",
+        "يُوسُفُ",
+        "np"
+       ],
+       "رأيت": [
+        "j'ai vu",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "ولدا": [
+        "un garçon",
+        "وَلَدٌ",
+        "n",
+        "garçon"
+       ],
+       "صغيرا": [
+        "petit",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "قريبا": [
+        "près",
+        "قَرِيبٌ",
+        "a",
+        "proche"
+       ],
+       "طاولتكما": [
+        "de votre table",
+        "طَاوِلَةٌ",
+        "n",
+        "table"
+       ]
+      }
+     },
+     {
+      "ar": "سَأَلَ كَرِيمٌ بِسُرْعَةٍ: «كَيْفَ كَانَ شَكْلُهُ؟»",
+      "fr": "Karim demanda vite : « À quoi ressemblait-il ? »",
+      "g": {
+       "سأل": [
+        "demanda",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "بسرعة": [
+        "vite",
+        "سُرْعَةٌ",
+        "n",
+        "vitesse"
+       ],
+       "كيف": [
+        "comment",
+        "كَيْفَ",
+        "d"
+       ],
+       "شكله": [
+        "son apparence",
+        "شَكْلٌ",
+        "n",
+        "forme, apparence"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ يُوسُفُ: «كَانَ يَلْبَسُ قُبَّعَةً زَرْقَاءَ وَيَحْمِلُ صُنْدُوقًا صَغِيرًا.»",
+      "fr": "Youssef dit : « Il portait un chapeau bleu et tenait une petite boîte. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "يوسف": [
+        "Youssef (prénom)",
+        "يُوسُفُ",
+        "np"
+       ],
+       "يلبس": [
+        "portait",
+        "لَبِسَ",
+        "v",
+        "porter, mettre"
+       ],
+       "قبعة": [
+        "un chapeau",
+        "قُبَّعَةٌ",
+        "n",
+        "chapeau"
+       ],
+       "زرقاء": [
+        "bleu",
+        "أَزْرَقُ",
+        "a",
+        "bleu"
+       ],
+       "ويحمل": [
+        "et tenait",
+        "حَمَلَ",
+        "v",
+        "porter"
+       ],
+       "صندوقا": [
+        "une boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ],
+       "صغيرا": [
+        "petit",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ: «رَأَيْتُهُ يَمْشِي بِسُرْعَةٍ بَيْنَ النَّاسِ.»",
+      "fr": "Il dit : « Je l'ai vu marcher vite entre les gens. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "رأيته": [
+        "je l'ai vu",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "يمشي": [
+        "marcher",
+        "مَشَى",
+        "v",
+        "marcher"
+       ],
+       "بسرعة": [
+        "vite",
+        "سُرْعَةٌ",
+        "n",
+        "vitesse"
+       ],
+       "الناس": [
+        "les gens",
+        "نَاسٌ",
+        "n",
+        "gens"
+       ]
+      }
+     },
+     {
+      "ar": "شَعَرَ كَرِيمٌ أَنَّ قَلْبَهُ يَدُقُّ بِقُوَّةٍ.",
+      "fr": "Karim sentit son cœur battre fort.",
+      "g": {
+       "شعر": [
+        "sentit",
+        "شَعَرَ",
+        "v",
+        "sentir"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "قلبه": [
+        "son cœur",
+        "قَلْبٌ",
+        "n",
+        "cœur"
+       ],
+       "يدق": [
+        "battre",
+        "دَقَّ",
+        "v",
+        "frapper, battre"
+       ],
+       "بقوة": [
+        "fort",
+        "قُوَّةٌ",
+        "n",
+        "force"
+       ]
+      }
+     },
+     {
+      "ar": "سَأَلَ: «إِلَى أَيْنَ ذَهَبَ؟»",
+      "fr": "Il demanda : « Où est-il allé ? »",
+      "g": {
+       "سأل": [
+        "demanda",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "ذهب": [
+        "est allé",
+        "ذَهَبَ",
+        "v",
+        "aller"
+       ]
+      }
+     },
+     {
+      "ar": "أَشَارَ يُوسُفُ بِيَدِهِ نَحْوَ آخِرِ السُّوقِ.",
+      "fr": "Youssef montra de la main le fond du marché.",
+      "g": {
+       "أشار": [
+        "montra",
+        "أَشَارَ",
+        "v",
+        "montrer, indiquer"
+       ],
+       "يوسف": [
+        "Youssef (prénom)",
+        "يُوسُفُ",
+        "np"
+       ],
+       "بيده": [
+        "de sa main",
+        "يَدٌ",
+        "n",
+        "main"
+       ],
+       "آخر": [
+        "le fond de",
+        "آخِرٌ",
+        "n",
+        "fin, bout"
+       ],
+       "السوق": [
+        "le marché",
+        "سُوقٌ",
+        "n",
+        "marché"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ: «ذَهَبَ إِلَى الْمَخْبَزِ الْقَدِيمِ، عِنْدَ الْعَمِّ عَلِيٍّ.»",
+      "fr": "Il dit : « Il est allé à la vieille boulangerie, chez l'oncle Ali. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "ذهب": [
+        "est allé",
+        "ذَهَبَ",
+        "v",
+        "aller"
+       ],
+       "المخبز": [
+        "la boulangerie",
+        "مَخْبَزٌ",
+        "n",
+        "boulangerie"
+       ],
+       "القديم": [
+        "vieille",
+        "قَدِيمٌ",
+        "a",
+        "ancien, vieux"
+       ],
+       "العم": [
+        "l'oncle",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "علي": [
+        "Ali (prénom)",
+        "عَلِيٌّ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "شَكَرَهُ كَرِيمٌ وَرَكَضَ بَيْنَ النَّاسِ مِثْلَ الرِّيحِ.",
+      "fr": "Karim le remercia et courut entre les gens comme le vent.",
+      "g": {
+       "شكره": [
+        "le remercia",
+        "شَكَرَ",
+        "v",
+        "remercier"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "وركض": [
+        "et courut",
+        "رَكَضَ",
+        "v",
+        "courir"
+       ],
+       "الناس": [
+        "les gens",
+        "نَاسٌ",
+        "n",
+        "gens"
+       ],
+       "الريح": [
+        "le vent",
+        "رِيحٌ",
+        "n",
+        "vent"
+       ]
+      }
+     },
+     {
+      "ar": "وَهُوَ يَقُولُ فِي نَفْسِهِ: «سَأُمْسِكُ بِهَذَا اللِّصِّ!»",
+      "fr": "Il se disait : « J'attraperai ce voleur ! »",
+      "g": {
+       "وهو": [
+        "et il",
+        "هُوَ",
+        "p",
+        "il"
+       ],
+       "يقول": [
+        "disait",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "نفسه": [
+        "lui-même",
+        "نَفْسٌ",
+        "n",
+        "soi, âme"
+       ],
+       "سأمسك": [
+        "j'attraperai",
+        "أَمْسَكَ",
+        "v",
+        "attraper"
+       ],
+       "بهذا": [
+        "ce",
+        "هَذَا",
+        "t",
+        "ce"
+       ],
+       "اللص": [
+        "voleur",
+        "لِصٌّ",
+        "n",
+        "voleur"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ السَّادِسُ: فِي الْمَخْبَزِ",
+   "titreFr": "Chapitre 6 : À la boulangerie",
+   "p": [
+    [
+     {
+      "ar": "وَصَلَ كَرِيمٌ إِلَى بَابِ الْمَخْبَزِ وَهُوَ يَلْهَثُ.",
+      "fr": "Karim arriva à la porte de la boulangerie, essoufflé.",
+      "g": {
+       "وصل": [
+        "arriva",
+        "وَصَلَ",
+        "v",
+        "arriver"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "باب": [
+        "la porte de",
+        "بَابٌ",
+        "n",
+        "porte"
+       ],
+       "المخبز": [
+        "la boulangerie",
+        "مَخْبَزٌ",
+        "n",
+        "boulangerie"
+       ],
+       "وهو": [
+        "et il",
+        "هُوَ",
+        "p",
+        "il"
+       ],
+       "يلهث": [
+        "essoufflé",
+        "لَهَثَ",
+        "v",
+        "haleter"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَتْ رَائِحَةُ الْخُبْزِ السَّاخِنِ تَمْلَأُ الْمَكَانَ.",
+      "fr": "L'odeur du pain chaud remplissait l'endroit.",
+      "g": {
+       "رائحة": [
+        "l'odeur de",
+        "رَائِحَةٌ",
+        "n",
+        "odeur"
+       ],
+       "الخبز": [
+        "du pain",
+        "خُبْزٌ",
+        "n",
+        "pain"
+       ],
+       "الساخن": [
+        "chaud",
+        "سَاخِنٌ",
+        "a",
+        "chaud"
+       ],
+       "تملأ": [
+        "remplissait",
+        "مَلَأَ",
+        "v",
+        "remplir"
+       ],
+       "المكان": [
+        "l'endroit",
+        "مَكَانٌ",
+        "n",
+        "endroit"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ الْمَخْبَزُ صَغِيرًا وَدَافِئًا، وَفِيهِ زَبَائِنُ قَلِيلُونَ.",
+      "fr": "La boulangerie était petite et chaude, avec peu de clients.",
+      "g": {
+       "المخبز": [
+        "la boulangerie",
+        "مَخْبَزٌ",
+        "n",
+        "boulangerie"
+       ],
+       "صغيرا": [
+        "petit",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "ودافئا": [
+        "et chaude",
+        "دَافِئٌ",
+        "a",
+        "chaud, tiède"
+       ],
+       "وفيه": [
+        "et dedans",
+        "فِي",
+        "r",
+        "dans"
+       ],
+       "زبائن": [
+        "des clients",
+        "زَبُونٌ",
+        "n",
+        "client"
+       ],
+       "قليلون": [
+        "peu nombreux",
+        "قَلِيلٌ",
+        "a",
+        "peu"
+       ]
+      }
+     },
+     {
+      "ar": "أَرَادَ كَرِيمٌ أَنْ يَدْخُلَ بِسُرْعَةٍ.",
+      "fr": "Karim voulut entrer vite.",
+      "g": {
+       "أراد": [
+        "voulut",
+        "أَرَادَ",
+        "v",
+        "vouloir"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "يدخل": [
+        "entrer",
+        "دَخَلَ",
+        "v",
+        "entrer"
+       ],
+       "بسرعة": [
+        "vite",
+        "سُرْعَةٌ",
+        "n",
+        "vitesse"
+       ]
+      }
+     },
+     {
+      "ar": "رَأَى الْعَمَّ عَلِيًّا خَلْفَ الْمَنْضَدَةِ.",
+      "fr": "Il vit l'oncle Ali derrière le comptoir.",
+      "g": {
+       "رأى": [
+        "vit",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "العم": [
+        "l'oncle",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "عليا": [
+        "Ali (prénom)",
+        "عَلِيٌّ",
+        "np"
+       ],
+       "المنضدة": [
+        "le comptoir",
+        "مَنْضَدَةٌ",
+        "n",
+        "comptoir"
+       ]
+      }
+     },
+     {
+      "ar": "وَبِجَانِبِهِ وَقَفَ وَلَدٌ صَغِيرٌ يَلْبَسُ قُبَّعَةً زَرْقَاءَ.",
+      "fr": "À côté de lui se tenait un petit garçon qui portait un chapeau bleu.",
+      "g": {
+       "وبجانبه": [
+        "et à côté de lui",
+        "جَانِبٌ",
+        "n",
+        "côté"
+       ],
+       "وقف": [
+        "se tenait debout",
+        "وَقَفَ",
+        "v",
+        "se tenir debout"
+       ],
+       "ولد": [
+        "un garçon",
+        "وَلَدٌ",
+        "n",
+        "garçon"
+       ],
+       "صغير": [
+        "petit",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "يلبس": [
+        "portait",
+        "لَبِسَ",
+        "v",
+        "porter, mettre"
+       ],
+       "قبعة": [
+        "un chapeau",
+        "قُبَّعَةٌ",
+        "n",
+        "chapeau"
+       ],
+       "زرقاء": [
+        "bleu",
+        "أَزْرَقُ",
+        "a",
+        "bleu"
+       ]
+      }
+     },
+     {
+      "ar": "وَعَلَى الْمَنْضَدَةِ كَانَ الصُّنْدُوقُ الْأَخْضَرُ!",
+      "fr": "Et sur le comptoir se trouvait la boîte verte !",
+      "g": {
+       "وعلى": [
+        "et sur",
+        "عَلَى",
+        "r",
+        "sur"
+       ],
+       "المنضدة": [
+        "le comptoir",
+        "مَنْضَدَةٌ",
+        "n",
+        "comptoir"
+       ],
+       "الصندوق": [
+        "la boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ],
+       "الأخضر": [
+        "vert",
+        "أَخْضَرُ",
+        "a",
+        "vert"
+       ]
+      }
+     },
+     {
+      "ar": "صَرَخَ كَرِيمٌ بِغَضَبٍ: «أَنْتَ! أَعْطِنِي صُنْدُوقَنَا حَالًا!»",
+      "fr": "Karim cria de colère : « Toi ! Rends-moi notre boîte tout de suite ! »",
+      "g": {
+       "صرخ": [
+        "cria",
+        "صَرَخَ",
+        "v",
+        "crier"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "بغضب": [
+        "de colère",
+        "غَضَبٌ",
+        "n",
+        "colère"
+       ],
+       "أعطني": [
+        "donne-moi",
+        "أَعْطَى",
+        "v",
+        "donner"
+       ],
+       "صندوقنا": [
+        "notre boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ],
+       "حالا": [
+        "tout de suite",
+        "حَالًا",
+        "d"
+       ]
+      }
+     },
+     {
+      "ar": "اِرْتَجَفَ الْوَلَدُ وَنَظَرَ إِلَيْهِ بِعَيْنَيْنِ خَائِفَتَيْنِ.",
+      "fr": "Le garçon trembla et le regarda avec des yeux apeurés.",
+      "g": {
+       "ارتجف": [
+        "trembla",
+        "اِرْتَجَفَ",
+        "v",
+        "trembler"
+       ],
+       "الولد": [
+        "le garçon",
+        "وَلَدٌ",
+        "n",
+        "garçon"
+       ],
+       "ونظر": [
+        "et regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "بعينين": [
+        "avec des yeux",
+        "عَيْنٌ",
+        "n",
+        "œil"
+       ],
+       "خائفتين": [
+        "apeurés",
+        "خَائِفٌ",
+        "a",
+        "apeuré"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ الْعَمُّ عَلِيٌّ: «اِهْدَأْ يَا كَرِيمُ، وَاسْمَعْ أَوَّلًا!»",
+      "fr": "L'oncle Ali dit : « Calme-toi, Karim, et écoute d'abord ! »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "العم": [
+        "l'oncle",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "علي": [
+        "Ali (prénom)",
+        "عَلِيٌّ",
+        "np"
+       ],
+       "اهدأ": [
+        "calme-toi",
+        "هَدَأَ",
+        "v",
+        "se calmer"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "واسمع": [
+        "et écoute",
+        "سَمِعَ",
+        "v",
+        "entendre, écouter"
+       ],
+       "أولا": [
+        "d'abord",
+        "أَوَّلًا",
+        "d"
+       ]
+      }
+     },
+     {
+      "ar": "لَمْ يَفْهَمْ كَرِيمٌ شَيْئًا.",
+      "fr": "Karim ne comprenait rien.",
+      "g": {
+       "يفهم": [
+        "comprit",
+        "فَهِمَ",
+        "v",
+        "comprendre"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "شيئا": [
+        "rien",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ السَّابِعُ: حِكَايَةُ حَمْزَةَ",
+   "titreFr": "Chapitre 7 : L'histoire de Hamza",
+   "p": [
+    [
+     {
+      "ar": "قَالَ الْوَلَدُ بِصَوْتٍ حَزِينٍ: «اِسْمِي حَمْزَةُ، وَلَمْ أَسْرِقْ شَيْئًا.»",
+      "fr": "Le garçon dit d'une voix triste : « Je m'appelle Hamza et je n'ai rien volé. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "الولد": [
+        "le garçon",
+        "وَلَدٌ",
+        "n",
+        "garçon"
+       ],
+       "بصوت": [
+        "d'une voix",
+        "صَوْتٌ",
+        "n",
+        "voix"
+       ],
+       "حزين": [
+        "triste",
+        "حَزِينٌ",
+        "a",
+        "triste"
+       ],
+       "اسمي": [
+        "mon nom",
+        "اِسْمٌ",
+        "n",
+        "nom"
+       ],
+       "حمزة": [
+        "Hamza (prénom)",
+        "حَمْزَةُ",
+        "np"
+       ],
+       "ولم": [
+        "et ne… pas",
+        "لَمْ",
+        "x",
+        "ne… pas"
+       ],
+       "أسرق": [
+        "ai volé",
+        "سَرَقَ",
+        "v",
+        "voler"
+       ],
+       "شيئا": [
+        "rien",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ]
+      }
+     },
+     {
+      "ar": "«كُنْتُ أَمْشِي فِي السُّوقِ فَرَأَيْتُ قِطَّةً سَوْدَاءَ.»",
+      "fr": "« Je marchais dans le marché et j'ai vu une chatte noire. »",
+      "g": {
+       "كنت": [
+        "j'étais",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "أمشي": [
+        "marchais",
+        "مَشَى",
+        "v",
+        "marcher"
+       ],
+       "السوق": [
+        "le marché",
+        "سُوقٌ",
+        "n",
+        "marché"
+       ],
+       "فرأيت": [
+        "et j'ai vu",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "قطة": [
+        "une chatte",
+        "قِطَّةٌ",
+        "n",
+        "chatte"
+       ],
+       "سوداء": [
+        "noire",
+        "أَسْوَدُ",
+        "a",
+        "noir"
+       ]
+      }
+     },
+     {
+      "ar": "«قَفَزَتِ الْقِطَّةُ عَلَى طَاوِلَتِكُمَا فَسَقَطَ الصُّنْدُوقُ عَلَى الْأَرْضِ.»",
+      "fr": "« La chatte a sauté sur votre table et la boîte est tombée par terre. »",
+      "g": {
+       "قفزت": [
+        "sauta",
+        "قَفَزَ",
+        "v",
+        "sauter"
+       ],
+       "القطة": [
+        "la chatte",
+        "قِطَّةٌ",
+        "n",
+        "chatte"
+       ],
+       "طاولتكما": [
+        "de votre table",
+        "طَاوِلَةٌ",
+        "n",
+        "table"
+       ],
+       "فسقط": [
+        "et tomba",
+        "سَقَطَ",
+        "v",
+        "tomber"
+       ],
+       "الصندوق": [
+        "la boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ],
+       "الأرض": [
+        "le sol",
+        "أَرْضٌ",
+        "n",
+        "terre, sol"
+       ]
+      }
+     },
+     {
+      "ar": "«فَتَحْتُهُ لِأَعْرِفَ مَنْ صَاحِبُهُ، فَرَأَيْتُ فِيهِ نُقُودًا كَثِيرَةً.»",
+      "fr": "« Je l'ai ouverte pour savoir à qui elle était et j'y ai vu beaucoup d'argent. »",
+      "g": {
+       "فتحته": [
+        "je l'ai ouverte",
+        "فَتَحَ",
+        "v",
+        "ouvrir"
+       ],
+       "لأعرف": [
+        "pour savoir",
+        "عَرَفَ",
+        "v",
+        "savoir, connaître"
+       ],
+       "من": [
+        "qui ?",
+        "مَنْ",
+        "p"
+       ],
+       "صاحبه": [
+        "son propriétaire",
+        "صَاحِبٌ",
+        "n",
+        "propriétaire, ami"
+       ],
+       "فرأيت": [
+        "et j'ai vu",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "نقودا": [
+        "de l'argent",
+        "نُقُودٌ",
+        "n",
+        "argent, pièces"
+       ],
+       "كثيرة": [
+        "beaucoup de",
+        "كَثِيرٌ",
+        "a",
+        "beaucoup"
+       ]
+      }
+     },
+     {
+      "ar": "«نَادَيْتُ بِصَوْتٍ عَالٍ، لَكِنَّ أَحَدًا لَمْ يَسْمَعْنِي.»",
+      "fr": "« J'ai appelé à haute voix, mais personne ne m'a entendu. »",
+      "g": {
+       "ناديت": [
+        "j'ai appelé",
+        "نَادَى",
+        "v",
+        "appeler"
+       ],
+       "بصوت": [
+        "d'une voix",
+        "صَوْتٌ",
+        "n",
+        "voix"
+       ],
+       "عال": [
+        "haute",
+        "عَالٍ",
+        "a",
+        "haut"
+       ],
+       "أحدا": [
+        "personne",
+        "أَحَدٌ",
+        "n",
+        "quelqu'un, personne"
+       ],
+       "يسمعني": [
+        "m'a entendu",
+        "سَمِعَ",
+        "v",
+        "entendre"
+       ]
+      }
+     },
+     {
+      "ar": "«كَانَ السُّوقُ مُزْدَحِمًا، وَخِفْتُ أَنْ يَأْخُذَهُ أَحَدٌ.»",
+      "fr": "« Le marché était bondé et j'ai eu peur que quelqu'un la prenne. »",
+      "g": {
+       "السوق": [
+        "le marché",
+        "سُوقٌ",
+        "n",
+        "marché"
+       ],
+       "مزدحما": [
+        "bondé",
+        "مُزْدَحِمٌ",
+        "a",
+        "bondé"
+       ],
+       "وخفت": [
+        "et j'ai eu peur",
+        "خَافَ",
+        "v",
+        "avoir peur"
+       ],
+       "يأخذه": [
+        "la prenne",
+        "أَخَذَ",
+        "v",
+        "prendre"
+       ],
+       "أحد": [
+        "quelqu'un",
+        "أَحَدٌ",
+        "n",
+        "quelqu'un, personne"
+       ]
+      }
+     },
+     {
+      "ar": "«فَحَمَلْتُهُ إِلَى الْعَمِّ عَلِيٍّ، لِأَنَّهُ يَعْرِفُ كُلَّ تُجَّارِ السُّوقِ.»",
+      "fr": "« Alors je l'ai portée à l'oncle Ali, car il connaît tous les commerçants du marché. »",
+      "g": {
+       "فحملته": [
+        "alors je l'ai portée",
+        "حَمَلَ",
+        "v",
+        "porter"
+       ],
+       "العم": [
+        "l'oncle",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "علي": [
+        "Ali (prénom)",
+        "عَلِيٌّ",
+        "np"
+       ],
+       "لأنه": [
+        "car il",
+        "لِأَنَّ",
+        "c",
+        "parce que"
+       ],
+       "يعرف": [
+        "connaît",
+        "عَرَفَ",
+        "v",
+        "connaître"
+       ],
+       "تجار": [
+        "des commerçants de",
+        "تَاجِرٌ",
+        "n",
+        "commerçant"
+       ],
+       "السوق": [
+        "le marché",
+        "سُوقٌ",
+        "n",
+        "marché"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ الْعَمُّ عَلِيٌّ: «صَدَقَ حَمْزَةُ، وَكُنْتُ أَنْتَظِرُ صَاحِبَ الصُّنْدُوقِ.»",
+      "fr": "L'oncle Ali dit : « Hamza dit vrai, et j'attendais le propriétaire de la boîte. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "العم": [
+        "l'oncle",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "علي": [
+        "Ali (prénom)",
+        "عَلِيٌّ",
+        "np"
+       ],
+       "صدق": [
+        "dit vrai",
+        "صَدَقَ",
+        "v",
+        "dire vrai"
+       ],
+       "حمزة": [
+        "Hamza (prénom)",
+        "حَمْزَةُ",
+        "np"
+       ],
+       "وكنت": [
+        "et j'étais",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "أنتظر": [
+        "j'attendais",
+        "اِنْتَظَرَ",
+        "v",
+        "attendre"
+       ],
+       "صاحب": [
+        "le propriétaire de",
+        "صَاحِبٌ",
+        "n",
+        "propriétaire, ami"
+       ],
+       "الصندوق": [
+        "la boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ]
+      }
+     },
+     {
+      "ar": "نَظَرَ كَرِيمٌ إِلَى حَمْزَةَ وَلَمْ يَقُلْ شَيْئًا.",
+      "fr": "Karim regarda Hamza et ne dit rien.",
+      "g": {
+       "نظر": [
+        "regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "حمزة": [
+        "Hamza (prénom)",
+        "حَمْزَةُ",
+        "np"
+       ],
+       "ولم": [
+        "et ne… pas",
+        "لَمْ",
+        "x",
+        "ne… pas"
+       ],
+       "يقل": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "شيئا": [
+        "rien",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّامِنُ: الِاعْتِذَارُ",
+   "titreFr": "Chapitre 8 : Les excuses",
+   "p": [
+    [
+     {
+      "ar": "اِحْمَرَّ وَجْهُ كَرِيمٍ مِنَ الْخَجَلِ.",
+      "fr": "Le visage de Karim devint rouge de honte.",
+      "g": {
+       "احمر": [
+        "devint rouge",
+        "اِحْمَرَّ",
+        "v",
+        "rougir"
+       ],
+       "وجه": [
+        "le visage de",
+        "وَجْهٌ",
+        "n",
+        "visage"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "الخجل": [
+        "la honte",
+        "خَجَلٌ",
+        "n",
+        "honte"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ حَمْزَةُ يَنْظُرُ إِلَيْهِ بِهُدُوءٍ.",
+      "fr": "Hamza le regardait avec calme.",
+      "g": {
+       "حمزة": [
+        "Hamza (prénom)",
+        "حَمْزَةُ",
+        "np"
+       ],
+       "ينظر": [
+        "regardait",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "بهدوء": [
+        "avec calme",
+        "هُدُوءٌ",
+        "n",
+        "calme"
+       ]
+      }
+     },
+     {
+      "ar": "فَتَحَ الصُّنْدُوقَ وَعَدَّ النُّقُودَ، فَلَمْ يَنْقُصْ مِنْهَا شَيْءٌ.",
+      "fr": "Il ouvrit la boîte et compta l'argent : il n'en manquait rien.",
+      "g": {
+       "فتح": [
+        "ouvrit",
+        "فَتَحَ",
+        "v",
+        "ouvrir"
+       ],
+       "الصندوق": [
+        "la boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ],
+       "وعد": [
+        "et compta",
+        "عَدَّ",
+        "v",
+        "compter"
+       ],
+       "النقود": [
+        "l'argent",
+        "نُقُودٌ",
+        "n",
+        "argent, pièces"
+       ],
+       "فلم": [
+        "et ne… pas",
+        "لَمْ",
+        "x",
+        "ne… pas"
+       ],
+       "ينقص": [
+        "manqua",
+        "نَقَصَ",
+        "v",
+        "manquer"
+       ],
+       "شيء": [
+        "rien",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ لِحَمْزَةَ: «أَنَا آسِفٌ جِدًّا، ظَنَنْتُ أَنَّكَ لِصٌّ.»",
+      "fr": "Il dit à Hamza : « Je suis vraiment désolé, j'ai cru que tu étais un voleur. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "لحمزة": [
+        "à Hamza",
+        "حَمْزَةُ",
+        "np"
+       ],
+       "آسف": [
+        "désolé",
+        "آسِفٌ",
+        "a",
+        "désolé"
+       ],
+       "ظننت": [
+        "j'ai cru",
+        "ظَنَّ",
+        "v",
+        "croire, penser"
+       ],
+       "أنك": [
+        "que tu",
+        "أَنَّ",
+        "c",
+        "que"
+       ],
+       "لص": [
+        "un voleur",
+        "لِصٌّ",
+        "n",
+        "voleur"
+       ]
+      }
+     },
+     {
+      "ar": "«لَمْ أَكُنْ عَادِلًا مَعَكَ، وَأَنْتَ أَشْجَعُ مِنِّي وَأَصْدَقُ.»",
+      "fr": "« Je n'ai pas été juste avec toi, et tu es plus courageux et plus sincère que moi. »",
+      "g": {
+       "أكن": [
+        "ai été",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "عادلا": [
+        "juste",
+        "عَادِلٌ",
+        "a",
+        "juste"
+       ],
+       "معك": [
+        "avec toi",
+        "مَعَ",
+        "r",
+        "avec"
+       ],
+       "وأنت": [
+        "et toi",
+        "أَنْتَ",
+        "p",
+        "toi"
+       ],
+       "أشجع": [
+        "plus courageux",
+        "شُجَاعٌ",
+        "a",
+        "courageux"
+       ],
+       "مني": [
+        "que moi",
+        "مِنْ",
+        "r",
+        "de, que"
+       ],
+       "وأصدق": [
+        "et plus sincère",
+        "صَادِقٌ",
+        "a",
+        "sincère"
+       ]
+      }
+     },
+     {
+      "ar": "اِبْتَسَمَ حَمْزَةُ وَقَالَ: «لَا بَأْسَ، كُلُّنَا نُخْطِئُ.»",
+      "fr": "Hamza sourit et dit : « Ce n'est pas grave, nous nous trompons tous. »",
+      "g": {
+       "ابتسم": [
+        "sourit",
+        "اِبْتَسَمَ",
+        "v",
+        "sourire"
+       ],
+       "حمزة": [
+        "Hamza (prénom)",
+        "حَمْزَةُ",
+        "np"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "بأس": [
+        "mal (grave)",
+        "بَأْسٌ",
+        "n",
+        "mal, mal grave"
+       ],
+       "كلنا": [
+        "nous tous",
+        "كُلٌّ",
+        "n",
+        "tout"
+       ],
+       "نخطئ": [
+        "nous nous trompons",
+        "أَخْطَأَ",
+        "v",
+        "se tromper"
+       ]
+      }
+     },
+     {
+      "ar": "جَاءَ الْأَبُ يَرْكُضُ وَسَأَلَ: «هَلْ وَجَدْتَ الصُّنْدُوقَ يَا كَرِيمُ؟»",
+      "fr": "Le père arriva en courant et demanda : « As-tu trouvé la boîte, Karim ? »",
+      "g": {
+       "جاء": [
+        "vint",
+        "جَاءَ",
+        "v",
+        "venir"
+       ],
+       "الأب": [
+        "le père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "يركض": [
+        "en courant",
+        "رَكَضَ",
+        "v",
+        "courir"
+       ],
+       "وسأل": [
+        "et demanda",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "وجدت": [
+        "as-tu trouvé",
+        "وَجَدَ",
+        "v",
+        "trouver"
+       ],
+       "الصندوق": [
+        "la boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "حَكَى كَرِيمٌ لِأَبِيهِ كُلَّ شَيْءٍ، وَالْعَمُّ عَلِيٌّ يَسْمَعُ وَيَبْتَسِمُ.",
+      "fr": "Karim raconta tout à son père, et l'oncle Ali écoutait en souriant.",
+      "g": {
+       "حكى": [
+        "raconta",
+        "حَكَى",
+        "v",
+        "raconter"
+       ],
+       "كريم": [
+        "Karim (prénom)",
+        "كَرِيمٌ",
+        "np"
+       ],
+       "لأبيه": [
+        "à son père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "شيء": [
+        "tout (toute chose)",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ],
+       "والعم": [
+        "et l'oncle",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "علي": [
+        "Ali (prénom)",
+        "عَلِيٌّ",
+        "np"
+       ],
+       "يسمع": [
+        "écoutait",
+        "سَمِعَ",
+        "v",
+        "entendre, écouter"
+       ],
+       "ويبتسم": [
+        "et souriait",
+        "اِبْتَسَمَ",
+        "v",
+        "sourire"
+       ]
+      }
+     },
+     {
+      "ar": "نَظَرَ الْأَبُ إِلَى حَمْزَةَ بِحُبٍّ وَقَالَ: «شُكْرًا لَكَ يَا بُنَيَّ.»",
+      "fr": "Le père regarda Hamza avec affection et dit : « Merci à toi, mon petit. »",
+      "g": {
+       "نظر": [
+        "regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "الأب": [
+        "le père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "حمزة": [
+        "Hamza (prénom)",
+        "حَمْزَةُ",
+        "np"
+       ],
+       "بحب": [
+        "avec affection",
+        "حُبٌّ",
+        "n",
+        "amour"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "شكرا": [
+        "merci",
+        "شُكْرٌ",
+        "n",
+        "remerciement"
+       ],
+       "بني": [
+        "mon petit",
+        "اِبْنٌ",
+        "n",
+        "fils"
+       ]
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}

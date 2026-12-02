@@ -1,0 +1,200 @@
+/*
+ * La maison de l'arabe : contenus (vocabulaire vocalisé, leçons, dictées, histoires, alphabet),
+ * vérification des réponses, conjugueur, rangement des progrès à part de l'anglais.
+ *   npx tsx tests/test-arabe.mts
+ */
+import assert from "node:assert/strict";
+import { existsSync, readFileSync } from "node:fs";
+import { carteLettre, formes, LETTRES, PAIRES, PARCOURS_ALPHABET, SIGNES } from "../src/lib/langues/arabe/alphabet";
+import { GESTES } from "../src/lib/langues/arabe/articulation";
+import { conjuguer, ecrite, idVerbe, PERSONNES, tempsDe, VERBES } from "../src/lib/langues/arabe/conjugaison";
+import { formeArabe, motsMalVocalises, soukounsQuiSeSuivent, verifierArabe } from "../src/lib/langues/arabe/ecriture";
+import { THEMES_AR, TOUTES_LES_ENTREES_AR } from "../src/lib/langues/arabe/themes/index";
+import { idMot } from "../src/lib/langues/dictionnaire";
+import { HISTOIRES_AR, histoiresDe, ficheHistoire, HISTOIRES } from "../src/lib/langues/histoires/catalogue";
+import { langueDeId } from "../src/lib/langues/langue";
+import { verifier } from "../src/lib/langues/verification";
+import { chargerCours } from "../src/lib/regles/cours/index";
+import { chargerEntrainement } from "../src/lib/regles/entrainement/index";
+import { sectionDe, sectionsDe, SECTIONS_AR } from "../src/lib/regles/index";
+import { lireRef, refExercice, seriePositionnement } from "../src/lib/regles/suivi";
+import { normaliser, verdictEcrit } from "../src/lib/regles/verifier";
+
+const ok = (nom: string) => console.log(`OK ${nom}`);
+
+/* ---------- Vocabulaire ---------- */
+{
+  assert.equal(THEMES_AR.length, 36);
+  assert.ok(TOUTES_LES_ENTREES_AR.length >= 1600, `${TOUTES_LES_ENTREES_AR.length} mots`);
+  const ids = new Set<string>();
+  for (const e of TOUTES_LES_ENTREES_AR) {
+    assert.ok(e.id.startsWith("ar:"), e.id);
+    assert.ok(!ids.has(e.id), `identifiant en double : ${e.id}`);
+    ids.add(e.id);
+    assert.equal(langueDeId(e.id), "ar");
+    assert.deepEqual(motsMalVocalises(e.en.replace(/[.؟!،:«»]/g, " ")), [], `harakat : ${e.en}`);
+    if (e.exEn) assert.deepEqual(soukounsQuiSeSuivent(e.exEn), [], `soukouns : ${e.exEn}`);
+  }
+  ok(`vocabulaire : ${TOUTES_LES_ENTREES_AR.length} mots vocalisés en ${THEMES_AR.length} thèmes, rangés à part (« ar: »)`);
+}
+
+/* ---------- Vérification des réponses ---------- */
+{
+  assert.equal(verifierArabe("كَتَبْتُ", "كتبت"), "juste");
+  assert.equal(verifierArabe("مَدْرَسَةٌ", "مدرسه"), "presque");
+  assert.equal(verifierArabe("سَأَلَ", "سال"), "presque");
+  assert.equal(verifierArabe("كَتَبْتُ", "كتبنا"), "faux");
+  assert.equal(verifierArabe("عَلَى", "علي"), "presque");
+  // Un clavier persan tape ی et ک : ils valent ي et ك.
+  assert.equal(verifierArabe("كَبِيرٌ", "کبیر"), "juste");
+  assert.equal(verifier("كتبت", "كَتَبْتُ"), "juste");
+  assert.equal(verdictEcrit("كتبنا", ["كَتَبْنَا", "كتبنا"]), "juste");
+  assert.equal(verdictEcrit("هولاء", ["هٰؤُلَاءِ"]), "presque");
+  assert.equal(verdictEcrit("هم", ["هُنَّ"]), "faux");
+  assert.equal(normaliser("الْبَابُ كَبِيرٌ."), "الباب كبير");
+  // L'anglais ne change pas.
+  assert.equal(verdictEcrit("don't", ["do not"]), "juste");
+  ok("vérification : les lettres comptent, pas les harakat ; hamza, ة et ى donnent « presque »");
+}
+
+/* ---------- Leçons ---------- */
+{
+  assert.deepEqual(
+    sectionsDe("ar").map((s) => s.id),
+    ["ar-conjugaison", "ar-grammaire"],
+  );
+  assert.deepEqual(
+    sectionsDe("en").map((s) => s.id),
+    ["conjugaison", "grammaire"],
+  );
+  const vus = new Set<string>();
+  for (const s of SECTIONS_AR) {
+    assert.equal(sectionDe(s.id), s);
+    assert.equal(s.lecons.length, 30, `${s.id} : ${s.lecons.length} leçons`);
+    for (const l of s.lecons) {
+      assert.ok(l.id.startsWith("ar-"), l.id);
+      assert.ok(!vus.has(l.id), `leçon en double : ${l.id}`);
+      vus.add(l.id);
+      assert.ok(l.defi.length >= 6, `${l.id} : défi`);
+      const cours = await chargerCours(s.id, l);
+      assert.ok(cours, `${l.id} : pas de cours`);
+      const ex = await chargerEntrainement(s.id, l);
+      assert.ok(ex.length >= 15, `${l.id} : ${ex.length} exercices`);
+    }
+  }
+  const ref = refExercice("ar-conjugaison", "ar-accompli", "d", 0);
+  assert.deepEqual(lireRef(ref), { section: "ar-conjugaison", lecon: "ar-accompli", source: "d", rang: 0 });
+  assert.notEqual(seriePositionnement("ar"), seriePositionnement("en"));
+  ok(`leçons : ${vus.size} leçons arabes, chacune avec son cours et son entraînement ; progrès à part`);
+}
+
+/* ---------- Conjugueur ---------- */
+{
+  const v = (id: string) => VERBES.find((x) => idVerbe(x) === id)!;
+  const f = (id: string, t: Parameters<typeof conjuguer>[1], p: Parameters<typeof conjuguer>[2]) => ecrite(conjuguer(v(id), t, p));
+  const attendus: [string, Parameters<typeof conjuguer>[1], Parameters<typeof conjuguer>[2], string][] = [
+    ["كتب-1", "accompli", "1s", "كَتَبْتُ"],
+    ["كتب-1", "accompli", "3mp", "كَتَبُوا"],
+    ["كتب-1", "inaccompli", "3mp", "يَكْتُبُونَ"],
+    ["كتب-1", "inaccompli", "2fs", "تَكْتُبِينَ"],
+    ["كتب-1", "subjonctif", "3mp", "يَكْتُبُوا"],
+    ["كتب-1", "apocope", "3ms", "يَكْتُبْ"],
+    ["كتب-1", "imperatif", "2ms", "اُكْتُبْ"],
+    ["كتب-1", "passif-accompli", "3ms", "كُتِبَ"],
+    ["كتب-1", "passif-inaccompli", "3ms", "يُكْتَبُ"],
+    ["جلس-1", "imperatif", "2fs", "اِجْلِسِي"],
+    ["قول-1", "accompli", "1s", "قُلْتُ"],
+    ["قول-1", "inaccompli", "3fp", "يَقُلْنَ"],
+    ["قول-1", "apocope", "3ms", "يَقُلْ"],
+    ["قول-1", "imperatif", "2ms", "قُلْ"],
+    ["بيع-1", "accompli", "1s", "بِعْتُ"],
+    ["نوم-1", "accompli", "1s", "نِمْتُ"],
+    ["نوم-1", "inaccompli", "3ms", "يَنَامُ"],
+    ["دعو-1", "accompli", "3mp", "دَعَوْا"],
+    ["دعو-1", "inaccompli", "2fs", "تَدْعِينَ"],
+    ["دعو-1", "apocope", "3ms", "يَدْعُ"],
+    ["رمي-1", "accompli", "3ms", "رَمَى"],
+    ["رمي-1", "inaccompli", "3mp", "يَرْمُونَ"],
+    ["رمي-1", "imperatif", "2ms", "اِرْمِ"],
+    ["نسي-1", "accompli", "3mp", "نَسُوا"],
+    ["نسي-1", "inaccompli", "3mp", "يَنْسَوْنَ"],
+    ["نسي-1", "inaccompli", "2fs", "تَنْسَيْنَ"],
+    ["مدد-1", "accompli", "1s", "مَدَدْتُ"],
+    ["مدد-1", "inaccompli", "3fp", "يَمْدُدْنَ"],
+    ["مدد-1", "imperatif", "2ms", "مُدَّ"],
+    ["وصل-1", "inaccompli", "3ms", "يَصِلُ"],
+    ["وصل-1", "imperatif", "2ms", "صِلْ"],
+    ["علم-2", "inaccompli", "1s", "أُعَلِّمُ"],
+    ["رسل-4", "imperatif", "2ms", "أَرْسِلْ"],
+    ["علم-5", "inaccompli", "3ms", "يَتَعَلَّمُ"],
+    ["سعد-3", "inaccompli", "3ms", "يُسَاعِدُ"],
+    ["جمع-8", "accompli", "3ms", "اِجْتَمَعَ"],
+    ["خدم-10", "inaccompli", "3ms", "يَسْتَخْدِمُ"],
+  ];
+  for (const [id, t, p, attendu] of attendus) assert.equal(f(id, t, p), attendu.normalize("NFC"), `${id} ${t} ${p}`);
+  // Chaque forme de chaque verbe est entièrement vocalisée.
+  let n = 0;
+  for (const x of VERBES)
+    for (const t of tempsDe(x))
+      for (const p of PERSONNES) {
+        if (t === "imperatif" && !["2ms", "2fs", "2mp", "2fp", "2d"].includes(p.id)) continue;
+        const m = conjuguer(x, t, p.id);
+        assert.deepEqual(motsMalVocalises(ecrite(m)), [], `${idVerbe(x)} ${t} ${p.id} : ${ecrite(m)}`);
+        n++;
+      }
+  ok(`conjugueur : ${VERBES.length} verbes, ${n} formes vocalisées, les formes faibles justes`);
+}
+
+/* ---------- Dictées et histoires ---------- */
+{
+  for (const niveau of ["A1", "A2", "B1", "B2", "C1", "C2"]) {
+    const l = JSON.parse(readFileSync(`donnees/langues/arabe/dictees/${niveau}.json`, "utf8")) as { phrases: [string, string][] }[];
+    assert.equal(l.length, 20, niveau);
+    for (const d of l) for (const [ar] of d.phrases) assert.deepEqual(motsMalVocalises(ar.replace(/[.؟!،]/g, " ")), [], ar);
+  }
+  ok("dictées : 120 dictées arabes vocalisées, 20 par niveau");
+  assert.equal(HISTOIRES_AR.length, 10);
+  assert.equal(histoiresDe("ar"), HISTOIRES_AR);
+  assert.equal(histoiresDe("en"), HISTOIRES);
+  for (const h of HISTOIRES_AR) {
+    assert.ok(h.id.startsWith("ar-"));
+    assert.equal(ficheHistoire(h.id), h);
+    const chemin = `donnees/langues/arabe/histoires/${h.id}.json`;
+    assert.ok(existsSync(chemin), chemin);
+    const texte = JSON.parse(readFileSync(chemin, "utf8")) as { gloses: unknown[]; pages: { p: [string, string, (number | null)[]][][] }[] };
+    for (const page of texte.pages)
+      for (const para of page.p)
+        for (const [ar, , g] of para) {
+          assert.equal(g.length, ar.split(/\s+/).filter(Boolean).length, `gloses : ${ar}`);
+          for (const k of g) assert.ok(k === null || (k >= 0 && k < texte.gloses.length));
+        }
+  }
+  ok(`histoires : ${HISTOIRES_AR.length} histoires arabes, chaque mot glosé`);
+}
+
+/* ---------- Alphabet ---------- */
+{
+  assert.equal(LETTRES.length, 29);
+  for (const l of LETTRES) {
+    assert.ok(GESTES[l.id], `geste : ${l.id}`);
+    assert.equal(l.exemples.length, 3);
+    const f = formes(l);
+    assert.ok(f.isolee && f.debut && f.milieu && f.fin);
+    assert.ok(carteLettre(l.id).startsWith("ar:"));
+  }
+  const dansParcours = new Set(PARCOURS_ALPHABET.flatMap((e) => e.lettres));
+  assert.equal(dansParcours.size, 29, "le parcours couvre toutes les lettres");
+  assert.ok(SIGNES.length >= 12 && PAIRES.length >= 10);
+  ok("alphabet : 29 lettres, chacune avec son geste, ses formes et ses mots ; le parcours les couvre toutes");
+}
+
+/* ---------- Dictionnaire personnel ---------- */
+{
+  assert.ok(idMot("الْكِتَابُ").startsWith("ar:perso:"));
+  assert.equal(idMot("الْكِتَابُ"), idMot("الكتاب"));
+  assert.equal(idMot("Book"), "perso:book");
+  assert.equal(formeArabe("«الْبَيْتِ»،"), "البيت");
+  ok("dictionnaire : les mots arabes se rangent dans le dictionnaire de l'arabe");
+}
+
+console.log("\nTout est bon.");
