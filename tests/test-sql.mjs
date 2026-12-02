@@ -1006,6 +1006,21 @@ ok("013 : la conversation disparaît avec la contribution", Number((await db.que
   ok("021 : supprimer le compte efface son abonnement et ses compteurs", Number((await db.query(`select (select count(*) from abonnements_premium where compte = $1) + (select count(*) from usages_premium where compte = $1) n`, [u])).rows[0].n) === 0);
 }
 
+// 022 : l'espace « fichiers » accepte les vidéos, sans rien perdre de ce qu'il acceptait déjà
+{
+  const avant = (await db.query(`select allowed_mime_types t, file_size_limit l, public from storage.buckets where id = 'fichiers'`)).rows[0];
+  const videos = readFileSync(new URL("../supabase/migrations/022_videos.sql", import.meta.url), "utf8");
+  await db.exec(videos);
+  await db.exec(videos);
+  ok("022 : le script se relance sans erreur", true);
+  const apres = (await db.query(`select allowed_mime_types t, file_size_limit l, public from storage.buckets where id = 'fichiers'`)).rows[0];
+  ok("022 : MP4, MOV et WebM acceptés", ["video/mp4", "video/quicktime", "video/webm"].every((t) => apres.t.includes(t)));
+  ok("022 : les types déjà acceptés restent", avant.t.every((t) => apres.t.includes(t)));
+  ok("022 : aucun type en double", new Set(apres.t).size === apres.t.length);
+  ok("022 : la limite et le caractère privé ne changent pas", apres.l === avant.l && apres.public === false);
+  ok("022 : les autres espaces ne changent pas", (await db.query(`select allowed_mime_types t from storage.buckets where id = 'sauvegardes'`)).rows[0].t.join() === "application/json");
+}
+
 {
   const ancienne = new PGlite({ extensions: { unaccent, pg_trgm } });
   await ancienne.exec(`create role anon nologin; create role authenticated nologin; create role service_role nologin bypassrls;

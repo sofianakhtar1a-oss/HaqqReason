@@ -19,7 +19,7 @@ type Noeud = { type?: string; attrs?: Record<string, unknown>; content?: Noeud[]
 
 /** Un modèle ne transporte ni image ni pièce jointe : elles vivent sur l'appareil de celui qui les a ajoutées. */
 function sansFichiers(n: Noeud): Noeud | null {
-  if (n.type === "image" || n.type === "documentPdf") return null;
+  if (n.type === "image" || n.type === "documentPdf" || n.type === "video") return null;
   const attrs = n.attrs ? { ...n.attrs } : undefined;
   if (attrs && "fichier" in attrs) attrs.fichier = null;
   return { ...n, ...(attrs ? { attrs } : {}), ...(n.content ? { content: n.content.map(sansFichiers).filter((x): x is Noeud => x !== null) } : {}) };

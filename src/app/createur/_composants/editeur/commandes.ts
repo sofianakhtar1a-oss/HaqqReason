@@ -117,7 +117,23 @@ export const COMMANDES: Commande[] = [
  * Insertions qui demandent d'abord de choisir un fichier (image, PDF).
  * L'éditeur y branche ses fonctions ; la commande ne fait que les déclencher.
  */
-export const actionsSpeciales: { image?: () => void; document?: () => void; lien?: (youtube: boolean) => void; reference?: () => void; citation?: () => void } = {};
+export const actionsSpeciales: { image?: () => void; document?: () => void; video?: () => void; lien?: (youtube: boolean) => void; reference?: () => void; citation?: () => void } = {};
+
+/**
+ * « Vidéo de mon téléphone » : propre à l'éditeur d'articles du mode créateur (pas à l'atelier d'écriture),
+ * d'où sa place hors de COMMANDES. Ouvre la galerie, puis l'envoi avec sa progression.
+ */
+export const COMMANDE_VIDEO: Commande = {
+  cle: "video-galerie",
+  libelle: "Vidéo de mon téléphone",
+  description: "Une vidéo de ta galerie (TikTok téléchargé, film…), lue dans l'article",
+  groupe: "Apologétique",
+  motsCles: "video galerie telephone portable tiktok reels mp4 mov film enregistrement smartphone iphone android",
+  appliquer: (c) => {
+    setTimeout(() => actionsSpeciales.video?.(), 0);
+    return c;
+  },
+};
 
 function insererAtelier(json: NoeudJSON) {
   return (chaine: ChainedCommands) => {

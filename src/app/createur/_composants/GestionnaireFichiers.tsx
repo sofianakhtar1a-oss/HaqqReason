@@ -7,7 +7,9 @@ import { Check, Pencil, ScanText, Upload } from "lucide-react";
 import { BoutonConfirmation } from "@/components/BoutonConfirmation";
 import { IconeFichier } from "@/components/IconeFichier";
 import { envoyerFichier, extraireTextePdf, reconnaitreTexte } from "@/lib/client/envoi";
-import { formatTaille, TYPES_FICHIERS } from "@/lib/fichiers";
+import { preparerVideo } from "@/lib/client/video";
+import { limiteVideo } from "./editeur/EnvoiVideo";
+import { formatTaille, TYPES_FICHIERS, typeDepuisNom } from "@/lib/fichiers";
 import type { FichierResume } from "@/lib/fichiers-donnees";
 import { renommerFichier, supprimerFichier, type Cible } from "../fichiers-actions";
 
@@ -41,7 +43,17 @@ export function GestionnaireFichiers({ cible, fichiers, tailleMaxMo = 50 }: { ci
     for (let i = 0; i < fichiersAEnvoyer.length; i++) {
       const cle = nouvelles[i].cle;
       const suivi = (message: string, pourcentage = 0) => majTache(cle, { message, pourcentage });
-      const r = await envoyerFichier(fichiersAEnvoyer[i], cible, { suivi });
+      let aEnvoyer = fichiersAEnvoyer[i];
+      // Une vidéo est d'abord préparée sur l'appareil : MP4 lisible partout, allégée si elle est trop lourde.
+      if (typeDepuisNom(aEnvoyer.name, aEnvoyer.type)?.startsWith("video/") || aEnvoyer.type.startsWith("video/")) {
+        try {
+          aEnvoyer = (await preparerVideo(aEnvoyer, limiteVideo(tailleMaxMo), suivi)).fichier;
+        } catch (e) {
+          majTache(cle, { message: e instanceof Error ? e.message : `« ${aEnvoyer.name} » n'a pas pu être préparée.`, erreur: true, fini: true });
+          continue;
+        }
+      }
+      const r = await envoyerFichier(aEnvoyer, cible, { suivi });
       if (!r.ok) {
         majTache(cle, { message: r.message, erreur: true, fini: true });
         continue;
@@ -97,14 +109,14 @@ export function GestionnaireFichiers({ cible, fichiers, tailleMaxMo = 50 }: { ci
       >
         <Upload className="size-7 text-accent" strokeWidth={1.5} aria-hidden="true" />
         <span className="font-semibold text-encre">Dépose tes fichiers ici, ou clique pour les choisir</span>
-        <span className="text-sm">PDF, images, Word, Excel, PowerPoint, OpenDocument, EPUB, texte. {tailleMaxMo} Mo au plus par fichier.</span>
+        <span className="text-sm">PDF, images, Word, Excel, PowerPoint, OpenDocument, EPUB, texte, vidéos (MP4, MOV, WebM). {tailleMaxMo} Mo au plus par fichier ; une vidéo plus lourde est allégée avant l&apos;envoi.</span>
         <input
           ref={entree}
           type="file"
           multiple
           className="sr-only"
           disabled={enCours}
-          accept={Object.keys(TYPES_FICHIERS).join(",") + ",.pdf,.docx,.xlsx,.pptx,.odt,.epub,.txt"}
+          accept={Object.keys(TYPES_FICHIERS).join(",") + ",.pdf,.docx,.xlsx,.pptx,.odt,.epub,.txt,.mp4,.m4v,.mov,.webm"}
           onChange={(e) => {
             if (e.target.files) void traiter(e.target.files);
             e.target.value = "";

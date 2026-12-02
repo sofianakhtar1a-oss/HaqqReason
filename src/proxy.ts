@@ -43,7 +43,8 @@ export async function proxy(request: NextRequest) {
     // Lecteur YouTube officiel (domaine sans cookie), pour lire une vidéo comme un livre.
     "frame-src https://www.youtube-nocookie.com https://www.youtube.com",
     // L'Alambic : aperçu des sons et vidéos de l'appareil (adresses blob: locales, rien ne sort).
-    "media-src 'self' blob:",
+    // Espace de stockage : vidéos des articles (lien temporaire vers lequel /fichiers/… redirige).
+    `media-src 'self' blob:${stockage}`,
     "font-src 'self' data:",
     // data: : les encodeurs MP3 et FLAC de L'Alambic lisent leur moteur WebAssembly, intégré au code
     // lui-même. Une adresse data: ne sort jamais de la page : elle n'ouvre aucune connexion.

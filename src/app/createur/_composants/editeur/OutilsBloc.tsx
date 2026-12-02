@@ -29,6 +29,7 @@ const BLOCS: { selecteur: string; type: string }[] = [
   { selecteur: ".frise", type: "frise" },
   { selecteur: ".image-bloc", type: "image" },
   { selecteur: ".document-bloc", type: "documentPdf" },
+  { selecteur: ".video-bloc", type: "video" },
   { selecteur: ".carte-lien", type: "lienCarte" },
   { selecteur: ".schema-bloc-editeur", type: "schema" },
   { selecteur: ".logique-bloc-editeur", type: "logique" },

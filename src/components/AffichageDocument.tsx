@@ -1,6 +1,7 @@
 import { Download } from "lucide-react";
 import type { Annotation } from "@/app/createur/fichiers-actions";
 import { formatTaille, TYPES_FICHIERS } from "@/lib/fichiers";
+import { LecteurVideo } from "./LecteurVideo";
 import type { FichierDetail } from "@/lib/fichiers-donnees";
 import { IconeFichier } from "./IconeFichier";
 import { LecteurPdf } from "./LecteurPdf";
@@ -22,6 +23,18 @@ export function AffichageDocument({
   const famille = TYPES_FICHIERS[fichier.type_mime]?.famille ?? "document";
   if (famille === "pdf") {
     return <LecteurPdf fichierId={fichier.id} nom={fichier.nom} pageInitiale={page} termes={termes} annotations={annotations} createur={createur} />;
+  }
+  if (famille === "video") {
+    return (
+      <figure className="video-bloc" data-taille="large">
+        <LecteurVideo fichier={fichier.id} titre={fichier.nom} precharger="metadata" />
+        <figcaption>
+          <a href={`/fichiers/${fichier.id}?telecharger`} className="lien-document">
+            Télécharger la vidéo ({formatTaille(fichier.taille)})
+          </a>
+        </figcaption>
+      </figure>
+    );
   }
   if (famille === "image") {
     return (

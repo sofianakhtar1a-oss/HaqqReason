@@ -15,11 +15,11 @@ export async function creerLienEnvoi(chemin: string): Promise<{ url: string } | 
   return { url: data.signedUrl };
 }
 
-/** Lien de lecture temporaire (10 minutes). */
-export async function lienLecture(chemin: string, telechargerSous?: string): Promise<string | null> {
+/** Lien de lecture temporaire (10 minutes par défaut ; plus long pour une vidéo qu'on regarde en entier). */
+export async function lienLecture(chemin: string, telechargerSous?: string, dureeSecondes = 600): Promise<string | null> {
   const { data, error } = await dbAdmin()
     .storage.from(ESPACE)
-    .createSignedUrl(chemin, 600, telechargerSous ? { download: telechargerSous } : undefined);
+    .createSignedUrl(chemin, dureeSecondes, telechargerSous ? { download: telechargerSous } : undefined);
   if (error || !data) return null;
   return data.signedUrl;
 }

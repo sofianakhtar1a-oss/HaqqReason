@@ -19,7 +19,9 @@ export type Suivi = (message: string, pourcentage?: number) => void;
 export type EnvoiReussi = { ok: true; id: string; nom: string; typeMime: string };
 export type EnvoiRate = { ok: false; message: string };
 
-function televerser(url: string, fichier: File, typeMime: string, suivi?: Suivi): Promise<boolean> {
+type Televersement = { ok: true } | { ok: false; refusType: boolean; annule: boolean };
+
+function televerser(url: string, fichier: File, typeMime: string, suivi?: Suivi, signal?: AbortSignal): Promise<Televersement> {
   return new Promise((resolve) => {
     const xhr = new XMLHttpRequest();
     xhr.open("PUT", url);
@@ -29,13 +31,23 @@ function televerser(url: string, fichier: File, typeMime: string, suivi?: Suivi)
     xhr.upload.onprogress = (e) => {
       if (e.lengthComputable) suivi?.(`Envoi de « ${fichier.name} »`, Math.round((e.loaded / e.total) * 100));
     };
-    xhr.onload = () => resolve(xhr.status >= 200 && xhr.status < 300);
-    xhr.onerror = () => resolve(false);
+    xhr.onload = () => {
+      if (xhr.status >= 200 && xhr.status < 300) return resolve({ ok: true });
+      // L'espace de stockage refuse un type qu'il ne connaît pas encore (vidéos : migration 022 pas lancée).
+      const refusType = /mime|content.?type|not supported/i.test(String(xhr.responseText ?? ""));
+      resolve({ ok: false, refusType, annule: false });
+    };
+    xhr.onerror = () => resolve({ ok: false, refusType: false, annule: false });
+    xhr.onabort = () => resolve({ ok: false, refusType: false, annule: true });
+    if (signal) {
+      if (signal.aborted) return resolve({ ok: false, refusType: false, annule: true });
+      signal.addEventListener("abort", () => xhr.abort(), { once: true });
+    }
     xhr.send(fichier);
   });
 }
 
-export async function envoyerFichier(fichier: File, cible: Cible, options: { dansListe?: boolean; suivi?: Suivi } = {}): Promise<EnvoiReussi | EnvoiRate> {
+export async function envoyerFichier(fichier: File, cible: Cible, options: { dansListe?: boolean; suivi?: Suivi; signal?: AbortSignal } = {}): Promise<EnvoiReussi | EnvoiRate> {
   const { suivi } = options;
   suivi?.(`Préparation de « ${fichier.name} »`, 0);
   let empreinte: string | undefined;
@@ -55,9 +67,12 @@ export async function envoyerFichier(fichier: File, cible: Cible, options: { dan
   }
   if (!preparation.ok) return { ok: false, message: preparation.message };
 
-  const envoye = await televerser(preparation.url, fichier, preparation.typeMime, suivi);
-  if (!envoye) {
+  const envoye = await televerser(preparation.url, fichier, preparation.typeMime, suivi, options.signal);
+  if (!envoye.ok) {
     await annulerEnvoi({ id: preparation.id });
+    if (envoye.annule) return { ok: false, message: `L'envoi de « ${fichier.name} » a été arrêté.` };
+    if (envoye.refusType && preparation.typeMime.startsWith("video/"))
+      return { ok: false, message: "L'espace de stockage n'accepte pas encore les vidéos : lance une seule fois le fichier 022_videos.sql dans Supabase (voir docs/GUIDE-VIDEOS.md), puis recommence." };
     return { ok: false, message: `L'envoi de « ${fichier.name} » a échoué. Vérifie ta connexion et réessaie.` };
   }
   suivi?.(`Vérification de « ${fichier.name} »`, 100);

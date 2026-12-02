@@ -30,7 +30,7 @@ export async function GestionBloc({ bloc }: { bloc: BlocAdmin }) {
           </Link>
         </div>
         <p className="mt-3 max-w-[60ch] text-lg text-encre-douce">{bloc.description}</p>
-        {islam && <p className="mt-2 max-w-[60ch] text-encre-douce">Crée tes catégories, puis tes articles vidéo dedans : tape « / » puis « Vidéo YouTube » dans un article.</p>}
+        {islam && <p className="mt-2 max-w-[60ch] text-encre-douce">Crée tes catégories, puis tes articles vidéo dedans : tape « / » puis « Vidéo YouTube » dans un article, ou appuie sur « Vidéo » dans sa barre d&apos;outils pour mettre une vidéo de ton téléphone.</p>}
 
         <section className="mt-10" aria-labelledby="titre-categories">
           <h2 id="titre-categories" className="text-2xl font-bold">

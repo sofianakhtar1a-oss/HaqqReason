@@ -197,6 +197,17 @@ export default async function GererCategorie({ params, searchParams }: PageProps
                   <SelecteurModele integres={MODELES_INTEGRES.map(({ cle, nom }) => ({ cle, nom }))} perso={modelesPerso ?? []} />
                 </FormulaireCreation>
               </div>
+              <div className="verre panneau mt-4 max-w-2xl">
+                <FormulaireCreation
+                  action={creerArticle}
+                  champsCaches={{ categorieId: categorie.id, video: "1" }}
+                  libelle="Nouvel article à partir d'une vidéo de ton téléphone"
+                  bouton="Créer et choisir la vidéo"
+                  exemple="Par exemple : Les conditions de la prière"
+                >
+                  <p className="aide text-sm">Donne-lui un titre ; à l&apos;étape suivante, tu choisis la vidéo dans ta galerie (une vidéo TikTok téléchargée, par exemple).</p>
+                </FormulaireCreation>
+              </div>
               {articles.length > 0 ? (
                 <ListeArticles articles={articles} />
               ) : (

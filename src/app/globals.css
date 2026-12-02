@@ -1271,6 +1271,119 @@ a.dossier:focus-visible {
     transform: translateX(-50%);
   }
 }
+/* ---------- Bloc Vidéo (vidéo de la galerie du téléphone) ---------- */
+.video-bloc {
+  margin-left: 0;
+  margin-right: 0;
+}
+.lecteur-video {
+  position: relative;
+  width: min(100%, 40rem);
+  aspect-ratio: var(--ratio, 1.7778);
+  margin: 0 auto;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid var(--trait);
+  /* Bandes noires autour de l'image, comme dans tout lecteur vidéo. */
+  background: #000;
+}
+/* Vidéo verticale (TikTok, Reels) : la hauteur tient dans l'écran, la largeur suit. */
+.lecteur-video[data-verticale] {
+  width: min(100%, calc(78svh * var(--ratio)), 26rem);
+}
+.video-bloc[data-taille="large"] .lecteur-video:not([data-verticale]),
+.video-bloc[data-taille="pleine"] .lecteur-video:not([data-verticale]) {
+  width: 100%;
+}
+.lecteur-video video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #000;
+}
+.lecteur-video-echec {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  text-align: center;
+  background: color-mix(in srgb, var(--fond) 90%, transparent);
+  color: var(--encre);
+}
+.video-bloc figcaption {
+  margin-top: 0.5em;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--encre-douce);
+}
+@media (min-width: 1024px) {
+  .document .video-bloc[data-taille="pleine"] {
+    width: min(100vw - 4rem, 72rem);
+    margin-left: 50%;
+    transform: translateX(-50%);
+  }
+}
+@media print {
+  .lecteur-video {
+    aspect-ratio: auto;
+    width: auto;
+    border-style: dashed;
+    background: none;
+    padding: 0.75em 1em;
+  }
+  .lecteur-video video,
+  .lecteur-video-echec {
+    display: none;
+  }
+  .lecteur-video::after {
+    content: "Vidéo : à regarder dans l'article en ligne.";
+    color: var(--encre-douce);
+  }
+}
+/* Dans l'éditeur : le bloc choisi est entouré, comme les images. */
+.ProseMirror .video-bloc[data-selectionne] .lecteur-video,
+.ProseMirror .video-bloc.ProseMirror-selectednode .lecteur-video {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.appel-video {
+  padding: 1rem 1.15rem;
+  border-radius: 1rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--trait));
+  background: color-mix(in srgb, var(--accent) 9%, var(--surface));
+}
+.envoi-video-barre {
+  display: block;
+  width: 100%;
+  height: 0.6rem;
+  border-radius: 999px;
+  overflow: hidden;
+  appearance: none;
+  border: none;
+  background: color-mix(in srgb, var(--accent) 15%, var(--surface));
+  accent-color: var(--accent);
+}
+.envoi-video-barre::-webkit-progress-bar {
+  background: color-mix(in srgb, var(--accent) 15%, var(--surface));
+}
+.envoi-video-barre::-webkit-progress-value {
+  background: var(--accent);
+  border-radius: 999px;
+  transition: width 0.2s ease;
+}
+.envoi-video-barre::-moz-progress-bar {
+  background: var(--accent);
+  border-radius: 999px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .envoi-video-barre::-webkit-progress-value {
+    transition: none;
+  }
+}
+
 .document-bloc {
   display: flex;
   flex-wrap: wrap;

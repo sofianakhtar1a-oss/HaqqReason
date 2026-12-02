@@ -47,7 +47,7 @@ export async function preparerEnvoi(donnees: {
 
   const nom = ligne(String(donnees.nom ?? "")).slice(0, 200) || "Fichier";
   const typeMime = typeDepuisNom(nom, String(donnees.typeDeclare ?? ""));
-  if (!typeMime) return { ok: false, message: `« ${nom} » : type de fichier non accepté. Formats possibles : PDF, images, Word, Excel, PowerPoint, OpenDocument, EPUB, texte.` };
+  if (!typeMime) return { ok: false, message: `« ${nom} » : type de fichier non accepté. Formats possibles : PDF, images, Word, Excel, PowerPoint, OpenDocument, EPUB, texte, vidéos MP4, MOV et WebM.` };
   const taille = Number(donnees.taille);
   if (!Number.isFinite(taille) || taille <= 0) return { ok: false, message: `« ${nom} » est vide.` };
   const tailleMax = (await lireReglages()).taille_max_mo * 1024 * 1024;

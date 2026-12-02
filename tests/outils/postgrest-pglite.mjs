@@ -56,6 +56,60 @@ function colonnes(params) {
   return s.split(",").map((c) => ident(c.trim())).join(", ");
 }
 
+/** Découpe « a, b(c, d), e » au premier niveau de parenthèses. */
+function morceaux(s) {
+  const r = [];
+  let prof = 0;
+  let cour = "";
+  for (const ch of s) {
+    if (ch === "(") prof++;
+    if (ch === ")") prof--;
+    if (ch === "," && prof === 0) {
+      r.push(cour.trim());
+      cour = "";
+    } else cour += ch;
+  }
+  if (cour.trim()) r.push(cour.trim());
+  return r;
+}
+
+let numeroAlias = 0;
+/**
+ * « select » avec ressources liées, comme PostgREST : « nom, articles(titre) » (clé étrangère vers articles)
+ * ou « etiquettes(nom) » depuis une table de liaison. Un objet (plusieurs-vers-un) ou une liste (un-vers-plusieurs).
+ */
+async function colonnesLiees(db, select, table, alias) {
+  if (!select || select === "*") return `${alias}.*`;
+  if (!select.includes("(")) return select.split(",").map((c) => `${alias}.${ident(c.trim())}`).join(", ");
+  const parts = [];
+  for (const m of morceaux(select)) {
+    const lie = /^(?:([a-z_][a-z0-9_]*):)?([a-z_][a-z0-9_]*)(?:![a-z_]+)?\((.*)\)$/i.exec(m);
+    if (!lie) {
+      parts.push(m === "*" ? `${alias}.*` : `${alias}.${ident(m)}`);
+      continue;
+    }
+    const [, nomAlias, rel, interieur] = lie;
+    const a2 = `l${++numeroAlias}`;
+    const cles = await db.query(
+      `select c.conrelid::regclass::text as de, a1.attname as col, c.confrelid::regclass::text as vers, a2.attname as ref
+         from pg_constraint c
+         join pg_attribute a1 on a1.attrelid = c.conrelid and a1.attnum = c.conkey[1]
+         join pg_attribute a2 on a2.attrelid = c.confrelid and a2.attnum = c.confkey[1]
+        where c.contype = 'f' and ((c.conrelid = $1::regclass and c.confrelid = $2::regclass) or (c.conrelid = $2::regclass and c.confrelid = $1::regclass))`,
+      [`public.${table}`, `public.${rel}`],
+    );
+    const k = cles.rows[0];
+    if (!k) throw Object.assign(new Error(`aucun lien entre ${table} et ${rel}`), { statut: 400 });
+    const dedans = await colonnesLiees(db, interieur, rel, a2);
+    const versLui = k.de.replace(/^public\./, "") === table;
+    const sql = versLui
+      ? `(select to_jsonb(x) from (select ${dedans} from public.${ident(rel)} ${a2} where ${a2}.${ident(k.ref)} = ${alias}.${ident(k.col)}) x)`
+      : `coalesce((select jsonb_agg(x) from (select ${dedans} from public.${ident(rel)} ${a2} where ${a2}.${ident(k.col)} = ${alias}.${ident(k.ref)}) x), '[]'::jsonb)`;
+    parts.push(`${sql} as ${ident(nomAlias ?? rel)}`);
+  }
+  return parts.join(", ");
+}
+
 function ordre(params) {
   const o = params.get("order");
   if (!o) return "";
@@ -98,9 +152,20 @@ export function servirPostgrest(db, port) {
         const nom = reste.slice(4);
         ident(nom);
         const args = corps ? JSON.parse(corps) : {};
+        // Paramètres de type tableau (uuid[], text[]…) : PostgreSQL attend un littéral « {a,b} », pas du JSON.
+        const tableaux = new Set(
+          (
+            await db.query(
+              `select a.nom from pg_proc p, unnest(p.proargnames, coalesce(p.proallargtypes, p.proargtypes::oid[])) as a(nom, type) join pg_type t on t.oid = a.type where p.proname = $1 and p.pronamespace = 'public'::regnamespace and t.typcategory = 'A'`,
+              [nom],
+            )
+          ).rows.map((r) => r.nom),
+        );
+        const litteral = (x) => `{${x.map((e) => (e === null ? "NULL" : `"${String(e).replace(/(["\\])/g, "\\$1")}"`)).join(",")}}`;
         const valeurs = [];
         const liste = Object.entries(args).map(([k, v]) => {
-          valeurs.push(v !== null && typeof v === "object" ? JSON.stringify(v) : v);
+          if (Array.isArray(v) && tableaux.has(k) && v.every((e) => e === null || typeof e !== "object")) valeurs.push(litteral(v));
+          else valeurs.push(v !== null && typeof v === "object" ? JSON.stringify(v) : v);
           return `${ident(k)} => $${valeurs.length}`;
         });
         const info = await db.query(`select p.proretset, t.typtype from pg_proc p join pg_type t on t.oid = p.prorettype where p.proname = $1 and p.pronamespace = 'public'::regnamespace limit 1`, [nom]);
@@ -129,7 +194,8 @@ export function servirPostgrest(db, port) {
         }
         const limite = params.get("limit") ? ` limit ${Number(params.get("limit"))}` : "";
         const decalage = params.get("offset") ? ` offset ${Number(params.get("offset"))}` : "";
-        const r = await db.query(`select ${colonnes(params)} from public.${table}${where}${ordre(params)}${limite}${decalage}`, valeurs);
+        const choisies = (params.get("select") ?? "").includes("(") ? await colonnesLiees(db, params.get("select"), reste, "t") : colonnes(params);
+        const r = await db.query(`select ${choisies} from public.${table} t${where}${ordre(params)}${limite}${decalage}`, valeurs);
         if (objet) {
           if (r.rows.length !== 1) return repondre(res, 406, { code: "PGRST116", message: "JSON object requested, multiple (or no) rows returned" });
           return repondre(res, 200, r.rows[0]);

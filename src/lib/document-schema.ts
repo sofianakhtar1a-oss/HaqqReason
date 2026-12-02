@@ -175,6 +175,16 @@ export const NOEUDS: Record<string, Record<string, Validateur>> = {
   note: { texte: texte(2000) },
   image: { fichier: idFichier, legende: texte(300), alt: texte(300), largeur: enumere(LARGEURS_IMAGE.map((l) => l.cle), "normale") },
   documentPdf: { fichier: idFichier, nom: texte(200), page: entier(1, 100000, 1) },
+  /** Vidéo envoyée depuis la galerie du téléphone (affiche : image montrée avant la lecture). */
+  video: {
+    fichier: idFichier,
+    affiche: idFichier,
+    legende: texte(300),
+    largeur: entier(0, 20000, 0),
+    hauteur: entier(0, 20000, 0),
+    duree: entier(0, 86400, 0),
+    taille: enumere(LARGEURS_IMAGE.map((l) => l.cle), "normale"),
+  },
   // Phase 7
   lienCarte: {
     url: (v) => {
@@ -357,7 +367,7 @@ export function texteDuDocument(document: unknown, aere = false): string {
       vider();
       return;
     }
-    if (n.type === "image" || n.type === "documentPdf") {
+    if (n.type === "image" || n.type === "documentPdf" || n.type === "video") {
       vider();
       courante = String(n.attrs?.legende ?? n.attrs?.nom ?? "");
       vider();

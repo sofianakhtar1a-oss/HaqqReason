@@ -28,6 +28,7 @@ const NOMS: Record<string, string> = {
   note: "Note de bas de page",
   image: "Image",
   documentPdf: "Document PDF",
+  video: "Vidéo",
   lienCarte: "Carte de lien",
   schema: "Schéma",
   logique: "Atelier de logique",
@@ -55,7 +56,7 @@ type Bloc = { type: string; pos: number; attrs: Record<string, unknown> } | null
 
 function blocCourant(editor: Editor): Bloc {
   const { selection } = editor.state;
-  if (selection instanceof NodeSelection && ["source", "note", "image", "documentPdf", "lienCarte", "schema", "logique", "sophisme", "reference", "citationOuvrage", "sommaire"].includes(selection.node.type.name)) {
+  if (selection instanceof NodeSelection && ["source", "note", "image", "documentPdf", "video", "lienCarte", "schema", "logique", "sophisme", "reference", "citationOuvrage", "sommaire"].includes(selection.node.type.name)) {
     return { type: selection.node.type.name, pos: selection.from, attrs: { ...selection.node.attrs } };
   }
   const { $from } = selection;
@@ -260,6 +261,35 @@ export function PanneauBloc({ editor }: { editor: Editor }) {
               ))}
             </select>
           </div>
+        </>
+      )}
+
+      {bloc.type === "video" && (
+        <>
+          <Champ id="video-legende" libelle="Légende" valeur={a("legende")} onChange={(v) => modifier({ legende: v.slice(0, 300) })} aide="Affichée sous la vidéo ; lue aussi par la recherche du site." />
+          <div>
+            <label htmlFor="video-taille" className="etiquette text-sm">
+              Largeur
+            </label>
+            <select id="video-taille" className="champ !min-h-10 !py-2" value={a("taille") || "normale"} onChange={(e) => modifier({ taille: e.target.value })}>
+              {LARGEURS_IMAGE.map((l) => (
+                <option key={l.cle} value={l.cle}>
+                  {l.libelle}
+                </option>
+              ))}
+            </select>
+            <p className="aide mt-1 text-sm">Une vidéo verticale (TikTok) garde toujours la hauteur de l&apos;écran.</p>
+          </div>
+          {(Number(a("duree")) > 0 || Number(a("largeur")) > 0) && (
+            <p className="aide text-sm">
+              {[
+                Number(a("duree")) > 0 ? `${Math.floor(Number(a("duree")) / 60)} min ${String(Number(a("duree")) % 60).padStart(2, "0")} s` : "",
+                Number(a("largeur")) > 0 && Number(a("hauteur")) > 0 ? `${a("largeur")} × ${a("hauteur")}` : "",
+              ]
+                .filter(Boolean)
+                .join(", ")}
+            </p>
+          )}
         </>
       )}
 

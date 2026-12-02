@@ -22,10 +22,12 @@ import { etapesBloc } from "@/lib/espaces";
 
 export const metadata: Metadata = { title: "Écrire un article", robots: { index: false } };
 
-export default async function EcrireArticle({ params }: PageProps<"/createur/article/[id]">) {
+export default async function EcrireArticle({ params, searchParams }: PageProps<"/createur/article/[id]">) {
   await exigerCreateur();
   const reglages = await lireReglages();
   const { id } = await params;
+  // « ?video=1 » : l'article vient d'être créé pour une vidéo de la galerie (raccourci de la catégorie).
+  const ouvrirVideo = (await searchParams).video === "1";
   if (!estUuid(id)) notFound();
   const article = await lireArticleAdmin(id);
   if (!article) notFound();
@@ -88,6 +90,8 @@ export default async function EcrireArticle({ params }: PageProps<"/createur/art
               }}
               visibilite={visibilite}
               enLigne={visible ? `/explorer/article/${article.id}` : null}
+              tailleMaxMo={reglages.taille_max_mo}
+              ouvrirVideo={ouvrirVideo}
               actions={
                 <>
                   <details className="tiroir verre rounded-3xl">

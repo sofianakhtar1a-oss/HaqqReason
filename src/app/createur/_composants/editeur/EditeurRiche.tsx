@@ -5,7 +5,7 @@ import type { Node as ProseMirrorNode } from "@tiptap/pm/model";
 import { EditorContent, ReactNodeViewRenderer, useEditor, type NodeViewProps } from "@tiptap/react";
 import { Node as NoeudTiptap, type AnyExtension } from "@tiptap/core";
 import { Placeholder } from "@tiptap/extensions";
-import { AlertTriangle, CheckCircle2, CloudOff, History, LoaderCircle, ScanEye } from "lucide-react";
+import { AlertTriangle, CheckCircle2, CloudOff, Film, History, LoaderCircle, ScanEye } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -16,13 +16,15 @@ import { LIMITES } from "@/lib/validation";
 import { changerStatutArticle, enregistrerCommeModele, sauvegarderArticle, type ResultatSauvegarde } from "../../contenu-actions";
 import { envoyerFichier, extraireTextePdf } from "@/lib/client/envoi";
 import { BarreOutils } from "./BarreOutils";
-import { actionsSpeciales } from "./commandes";
+import { actionsSpeciales, COMMANDE_VIDEO } from "./commandes";
+import { EnvoiVideo, type VideoEnvoyee } from "./EnvoiVideo";
+import { ACCEPT_VIDEO } from "@/lib/fichiers";
 import { ListeSlash, MenuSlash } from "./MenuSlash";
 import { MenuBulle } from "./MenuBulle";
 import { OutilsBloc } from "./OutilsBloc";
 import { AtelierImage, type ResultatAtelier } from "../ateliers/AtelierImage";
 import { PanneauBloc } from "./PanneauBloc";
-import { VueCitationOuvrage, VueLienCarte, VueLogique, VueReference, VueSchema, VueSommaire, VueSophisme } from "./VuesBlocs";
+import { VueCitationOuvrage, VueLienCarte, VueLogique, VueReference, VueSchema, VueSommaire, VueSophisme, VueVideo } from "./VuesBlocs";
 import { creerApercu } from "../../apercu-actions";
 import { ChoixSource } from "../ateliers/ChoixSource";
 import { Modale } from "../ateliers/Modale";
@@ -36,7 +38,11 @@ const VUES: Record<string, (p: NodeViewProps) => React.ReactNode> = {
   reference: VueReference,
   citationOuvrage: VueCitationOuvrage,
   sommaire: VueSommaire,
+  video: VueVideo,
 };
+
+/** Commandes propres à l'éditeur d'articles (menu « / » et bouton « Insérer »). */
+const COMMANDES_ARTICLE = [COMMANDE_VIDEO];
 function avecVues(extensions: AnyExtension[]): AnyExtension[] {
   return extensions.map((e) => {
     const Vue = VUES[e.name];
@@ -57,6 +63,10 @@ type Props = {
   };
   visibilite: string;
   enLigne: string | null;
+  /** Limite des fichiers réglée dans « Paramètres », en Mo (les vidéos sont plafonnées à 50 Mo). */
+  tailleMaxMo?: number;
+  /** Ouvre la galerie dès l'arrivée (raccourci « Nouvel article à partir d'une vidéo »). */
+  ouvrirVideo?: boolean;
   /** Actions préparées par le serveur (déplacer, dupliquer, corbeille). */
   actions: React.ReactNode;
 };
@@ -82,7 +92,7 @@ const AIDES: Record<string, string> = {
   accordeonTitre: "Titre de la section repliable",
 };
 
-export function EditeurRiche({ article, visibilite, enLigne, actions }: Props) {
+export function EditeurRiche({ article, visibilite, enLigne, actions, tailleMaxMo, ouvrirVideo }: Props) {
   const router = useRouter();
   const [titre, setTitre] = useState(article.titre);
   const [resume, setResume] = useState(article.resume);
@@ -98,6 +108,10 @@ export function EditeurRiche({ article, visibilite, enLigne, actions }: Props) {
   const zoneEcriture = useRef<HTMLDivElement>(null);
   const choixImage = useRef<HTMLInputElement>(null);
   const choixPdf = useRef<HTMLInputElement>(null);
+  const choixVideo = useRef<HTMLInputElement>(null);
+  // Vidéo choisie dans la galerie, en cours de préparation et d'envoi (position : où l'insérer).
+  const [videoChoisie, setVideoChoisie] = useState<{ fichier: File; position: number } | null>(null);
+  const [videoAjoutee, setVideoAjoutee] = useState(false);
   const collerRef = useRef<(e: ClipboardEvent) => boolean>(() => false);
   const [demandeLien, setDemandeLien] = useState<{ youtube: boolean; position: number } | null>(null);
   const [adresse, setAdresse] = useState("");
@@ -147,7 +161,7 @@ export function EditeurRiche({ article, visibilite, enLigne, actions }: Props) {
           return "";
         },
       }),
-      MenuSlash,
+      MenuSlash.configure({ supplementaires: COMMANDES_ARTICLE }),
     ],
     content: article.contenu as object,
     editorProps: {
@@ -233,11 +247,30 @@ export function EditeurRiche({ article, visibilite, enLigne, actions }: Props) {
   useEffect(() => {
     actionsSpeciales.image = () => choixImage.current?.click();
     actionsSpeciales.document = () => choixPdf.current?.click();
+    actionsSpeciales.video = () => choixVideo.current?.click();
     return () => {
       actionsSpeciales.image = undefined;
       actionsSpeciales.document = undefined;
+      actionsSpeciales.video = undefined;
     };
   }, []);
+
+  /** Vidéo prête et vérifiée : le bloc est inséré là où se trouvait le curseur au moment du choix. */
+  function insererVideo(v: VideoEnvoyee, position: number) {
+    setVideoChoisie(null);
+    setVideoAjoutee(true);
+    if (!editor) return;
+    editor
+      .chain()
+      .focus()
+      .insertContentAt(Math.min(position, editor.state.doc.content.size), { type: "video", attrs: v })
+      .run();
+    // Le curseur repart dans le texte, juste après la vidéo : taper ne doit pas la remplacer.
+    const apres = editor.state.selection.to;
+    if (editor.state.doc.resolve(apres).nodeAfter?.isTextblock) editor.commands.setTextSelection(apres + 1);
+    else editor.chain().insertContentAt(apres, { type: "paragraph" }).setTextSelection(apres + 1).run();
+    router.refresh();
+  }
 
   async function insererFichier(fichier: File | undefined, nature: "image" | "pdf") {
     if (!fichier || !editor) return;
@@ -420,6 +453,16 @@ export function EditeurRiche({ article, visibilite, enLigne, actions }: Props) {
       {/* Hors du panneau en verre : un effet de flou fausserait la position du menu « / ». */}
       <ListeSlash />
       <div className="verre panneau min-w-0">
+        {ouvrirVideo && !videoAjoutee && (
+          <div className="appel-video mb-6">
+            <p className="font-semibold">Choisis maintenant la vidéo dans ta galerie.</p>
+            <p className="mt-1 text-sm text-encre-douce">Elle sera préparée sur ton téléphone, envoyée, puis placée dans l&apos;article. Tu pourras écrire autour ensuite.</p>
+            <button type="button" className="bouton bouton-principal mt-3 w-full sm:w-auto" onClick={() => choixVideo.current?.click()}>
+              <Film className="size-5" aria-hidden="true" />
+              Choisir la vidéo
+            </button>
+          </div>
+        )}
         <label htmlFor="art-titre" className="sr-only">
           Titre de l&apos;article
         </label>
@@ -452,7 +495,25 @@ export function EditeurRiche({ article, visibilite, enLigne, actions }: Props) {
         {/* La barre et le texte partagent le même parent : la barre peut ainsi rester
             collée en haut pendant toute la descente de l'article. */}
         <div className="zone-ecriture mt-6" ref={zoneEcriture}>
-          {editor && <BarreOutils editor={editor} />}
+          {editor && (
+            <BarreOutils
+              editor={editor}
+              commandesSupplementaires={COMMANDES_ARTICLE}
+              finDeBarre={
+                <button
+                  type="button"
+                  className="outil"
+                  aria-label="Vidéo de mon téléphone"
+                  title="Vidéo de mon téléphone"
+                  onMouseDown={(e) => e.preventDefault()}
+                  onClick={() => choixVideo.current?.click()}
+                >
+                  <Film className="size-4" aria-hidden="true" />
+                  <span>Vidéo</span>
+                </button>
+              }
+            />
+          )}
           <div className="mt-4">
             <EditorContent editor={editor} />
           </div>
@@ -461,6 +522,26 @@ export function EditeurRiche({ article, visibilite, enLigne, actions }: Props) {
         {editor && <MenuBulle editor={editor} />}
         <input ref={choixImage} type="file" accept="image/jpeg,image/png,image/webp,image/gif" className="hidden" onChange={(e) => { void insererFichier(e.target.files?.[0], "image"); e.target.value = ""; }} />
         <input ref={choixPdf} type="file" accept="application/pdf,.pdf" className="hidden" onChange={(e) => { void insererFichier(e.target.files?.[0], "pdf"); e.target.value = ""; }} />
+        <input
+          ref={choixVideo}
+          type="file"
+          accept={ACCEPT_VIDEO}
+          className="hidden"
+          onChange={(e) => {
+            const f = e.target.files?.[0];
+            e.target.value = "";
+            if (f && editor) setVideoChoisie({ fichier: f, position: editor.state.selection.to });
+          }}
+        />
+        {videoChoisie && (
+          <EnvoiVideo
+            fichier={videoChoisie.fichier}
+            articleId={article.id}
+            tailleMaxMo={tailleMaxMo}
+            onInserer={(v) => insererVideo(v, videoChoisie.position)}
+            onFermer={() => setVideoChoisie(null)}
+          />
+        )}
         {demandeLien && (
           <Modale titre={demandeLien.youtube ? "Insérer une vidéo YouTube" : "Insérer un lien"} onFermer={() => setDemandeLien(null)} large={false}>
             <form

@@ -330,6 +330,40 @@ const DocumentPdf = Node.create({
   },
 });
 
+/** Vidéo de la galerie du téléphone, rangée dans l'espace de stockage privé et lue par /fichiers/… */
+const Video = Node.create({
+  name: "video",
+  group: "block",
+  atom: true,
+  selectable: true,
+  draggable: true,
+  addAttributes() {
+    return {
+      fichier: attributData("fichier"),
+      affiche: attributData("affiche"),
+      legende: attributData("legende"),
+      largeur: attributData("largeur", "0"),
+      hauteur: attributData("hauteur", "0"),
+      duree: attributData("duree", "0"),
+      taille: attributData("taille", "normale"),
+    };
+  },
+  parseHTML() {
+    return [{ tag: "figure.video-bloc" }];
+  },
+  renderHTML({ HTMLAttributes, node }) {
+    const a = node.attrs as Record<string, string>;
+    const src = UUID.test(a.fichier) ? `/fichiers/${a.fichier}` : "";
+    const affiche = UUID.test(a.affiche) ? `/fichiers/${a.affiche}` : "";
+    return [
+      "figure",
+      mergeAttributes(HTMLAttributes, { class: "video-bloc", "data-taille": a.taille || "normale" }),
+      ["video", { src, ...(affiche ? { poster: affiche } : {}), controls: "", playsinline: "", preload: "none" }],
+      ["figcaption", {}, a.legende || "Vidéo"],
+    ];
+  },
+});
+
 // ----------------------------------------------------------------------
 // Phase 7 : cartes de liens, schémas, logique, sophismes, références
 // ----------------------------------------------------------------------
@@ -495,6 +529,7 @@ export function extensionsDocument(): AnyExtension[] {
     Note,
     Image,
     DocumentPdf,
+    Video,
     SautPage,
     LienCarte,
     Schema,

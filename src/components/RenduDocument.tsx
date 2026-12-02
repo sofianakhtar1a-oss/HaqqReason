@@ -7,6 +7,7 @@ import { sommaireDuDocument, type EntreeSommaire } from "@/lib/sommaire";
 import { sophismeParCle } from "@/lib/sophismes";
 import { localisation, partiesReference, SOURCES_VIDES, statutSource, type DonneesSources, type OuvrageAffiche } from "@/lib/sources";
 import { CarteLien } from "./CarteLien";
+import { LecteurVideo } from "./LecteurVideo";
 import { RenduLogique } from "./logique/RenduLogique";
 import { SchemaInteractif } from "./schemas/SchemaInteractif";
 
@@ -328,6 +329,23 @@ function rendre(n: NoeudJSON, ctx: Contexte, profondeur: number, cle: string): R
           {/* Fichier privé délivré par l'application : l'optimiseur d'images n'y a pas accès. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={`/fichiers/${fichier}`} alt={chaine(NOEUDS.image.alt(a.alt))} loading="lazy" decoding="async" />
+          {legende && <figcaption>{legende}</figcaption>}
+        </figure>
+      );
+    }
+    case "video": {
+      const fichier = chaine(NOEUDS.video.fichier(a.fichier));
+      if (!fichier) return null;
+      const legende = chaine(NOEUDS.video.legende(a.legende));
+      return (
+        <figure key={cle} className="video-bloc" data-taille={chaine(NOEUDS.video.taille(a.taille))}>
+          <LecteurVideo
+            fichier={fichier}
+            affiche={chaine(NOEUDS.video.affiche(a.affiche)) || undefined}
+            largeur={NOEUDS.video.largeur(a.largeur) as number}
+            hauteur={NOEUDS.video.hauteur(a.hauteur) as number}
+            titre={legende || undefined}
+          />
           {legende && <figcaption>{legende}</figcaption>}
         </figure>
       );

@@ -1,6 +1,6 @@
 /** Types de fichiers acceptés et petits outils. Module partagé entre le serveur et le navigateur. */
 
-export type Famille = "pdf" | "image" | "document";
+export type Famille = "pdf" | "image" | "document" | "video";
 
 export const TYPES_FICHIERS: Record<string, { extension: string; libelle: string; famille: Famille }> = {
   "application/pdf": { extension: "pdf", libelle: "PDF", famille: "pdf" },
@@ -14,7 +14,14 @@ export const TYPES_FICHIERS: Record<string, { extension: string; libelle: string
   "application/vnd.oasis.opendocument.text": { extension: "odt", libelle: "Document OpenDocument", famille: "document" },
   "application/epub+zip": { extension: "epub", libelle: "Livre numérique EPUB", famille: "document" },
   "text/plain": { extension: "txt", libelle: "Texte", famille: "document" },
+  // Vidéos de la galerie du téléphone (TikTok téléchargé, film de l'appareil photo…).
+  "video/mp4": { extension: "mp4", libelle: "Vidéo MP4", famille: "video" },
+  "video/quicktime": { extension: "mov", libelle: "Vidéo MOV", famille: "video" },
+  "video/webm": { extension: "webm", libelle: "Vidéo WebM", famille: "video" },
 };
+
+/** Types vidéo acceptés, pour le choix de fichier (« accept ») : la galerie du téléphone s'ouvre directement. */
+export const ACCEPT_VIDEO = "video/*,.mp4,.m4v,.mov,.webm";
 
 /**
  * Limite de repli, utilisée avant que les réglages ne soient lus (page « Paramètres »).
@@ -26,7 +33,7 @@ export const TAILLE_MAX = 50 * 1024 * 1024;
 export function typeDepuisNom(nom: string, typeDeclare: string): string | null {
   if (TYPES_FICHIERS[typeDeclare]) return typeDeclare;
   const extension = nom.split(".").pop()?.toLowerCase();
-  const alias: Record<string, string> = { jpeg: "jpg" };
+  const alias: Record<string, string> = { jpeg: "jpg", m4v: "mp4", qt: "mov" };
   const cherchee = alias[extension ?? ""] ?? extension;
   return Object.entries(TYPES_FICHIERS).find(([, t]) => t.extension === cherchee)?.[0] ?? null;
 }
@@ -58,6 +65,14 @@ export function signatureValide(octets: Uint8Array, typeMime: string): boolean {
     case "text/plain":
       // Du texte ne contient pas d'octet nul.
       return octets.length > 0 && !octets.includes(0);
+    case "video/mp4":
+    case "video/quicktime":
+      // MP4 et MOV : une suite de « boîtes » ; la première est presque toujours « ftyp »
+      // (les très anciens MOV commencent par « moov », « mdat », « wide », « free » ou « skip »).
+      return ["ftyp", "moov", "mdat", "wide", "free", "skip", "pnot"].some((b) => texte(4, b));
+    case "video/webm":
+      // WebM (Matroska) : en-tête EBML.
+      return debut(0x1a, 0x45, 0xdf, 0xa3);
     default:
       // Word, Excel, PowerPoint, OpenDocument et EPUB sont des archives ZIP.
       return debut(0x50, 0x4b, 0x03, 0x04);

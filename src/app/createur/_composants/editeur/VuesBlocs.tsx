@@ -5,6 +5,7 @@ import { NodeViewWrapper, type NodeViewProps } from "@tiptap/react";
 import { Brain, PenLine } from "lucide-react";
 import { useEffect, useId, useState } from "react";
 import { CarteLien } from "@/components/CarteLien";
+import { LecteurVideo } from "@/components/LecteurVideo";
 import { RenduLogique } from "@/components/logique/RenduLogique";
 import { SvgSchema } from "@/components/schemas/SvgSchema";
 import { nettoyerLogique, type DonneesLogique } from "@/lib/logique/bloc";
@@ -213,3 +214,23 @@ export function VueSommaire({ node, editor, selected }: NodeViewProps) {
     </NodeViewWrapper>
   );
 }
+
+const UUID_FICHIER = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
+/** Vidéo de la galerie : le vrai lecteur, pour la regarder pendant qu'on écrit. Réglages dans « Réglages du bloc ». */
+export function VueVideo({ node, selected }: NodeViewProps) {
+  const a = node.attrs as Record<string, string>;
+  return (
+    <NodeViewWrapper as="figure" className="video-bloc" data-taille={a.taille || "normale"} data-selectionne={selected || undefined} data-drag-handle="">
+      <div contentEditable={false}>
+        {UUID_FICHIER.test(a.fichier) ? (
+          <LecteurVideo fichier={a.fichier} affiche={a.affiche} largeur={Number(a.largeur)} hauteur={Number(a.hauteur)} titre={a.legende} precharger="metadata" />
+        ) : (
+          <p className="message message-erreur text-sm">Vidéo introuvable : supprime ce bloc et ajoute-la de nouveau.</p>
+        )}
+      </div>
+      <figcaption contentEditable={false}>{a.legende || "Sans légende : sélectionne la vidéo pour en ajouter une."}</figcaption>
+    </NodeViewWrapper>
+  );
+}
+

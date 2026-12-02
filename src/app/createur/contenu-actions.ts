@@ -302,7 +302,8 @@ export async function creerArticle(_: EtatFormulaire, formData: FormData): Promi
 
   await journaliser("article_cree", { titre });
   rafraichir();
-  redirect(`/createur/article/${data.id}`);
+  // Raccourci « à partir d'une vidéo de mon téléphone » : l'éditeur propose aussitôt de la choisir.
+  redirect(`/createur/article/${data.id}${champ(formData, "video") === "1" ? "?video=1" : ""}`);
 }
 
 async function enregistrerEtiquettes(articleId: string, noms: string[]): Promise<void> {
