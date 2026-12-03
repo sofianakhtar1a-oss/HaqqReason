@@ -364,4 +364,69 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
   ok("dictionnaire : les mots arabes se rangent dans le dictionnaire de l'arabe");
 }
 
+/* ---------- Apprendre à lire ---------- */
+{
+  const { ETAPES_LECTURE, estEtapeSeul, etapeSeul, expliquerMot, motsParLongueur, NIVEAUX_SEUL, nombreDeLettres, syllabesPhrase, translitterer } = await import("../src/lib/langues/arabe/lecture");
+  const { evaluerArabe } = await import("../src/lib/langues/arabe/juger");
+  const ids = ETAPES_LECTURE.map((e) => e.id);
+  assert.equal(new Set(ids).size, ids.length, "des étapes uniques");
+  assert.ok(ETAPES_LECTURE.length >= 29);
+  for (const id of ["lettres-soeurs", "courte-longue", "article-regles", "fins-de-mots", "mots-longs"]) assert.ok(ids.includes(id), `étape ${id}`);
+  // L'article collé à une particule : l'alif se tait, le lām s'efface devant une solaire.
+  const lectures: [string, string][] = [
+    ["وَالشَّمْسُ", "wash-shamsu"],
+    ["وَالْقَمَرُ", "wal-qamaru"],
+    ["بِالْقَلَمِ", "bil-qalami"],
+    ["لِلْبَيْتِ", "lil-bayti"],
+    ["لِلنَّاسِ", "lin-nāsi"],
+    ["وَبِالْقَلَمِ", "wabil-qalami"],
+    ["الشَّمْسُ", "ash-shamsu"],
+    ["فِي الْبَيْتِ", "fī l-bayti"],
+    ["وَالِدٌ", "wālidun"],
+    ["كَالْسِيُومٌ", "kālsiyūmun"],
+  ];
+  for (const [ar, lu] of lectures) assert.equal(translitterer(ar), lu, ar);
+  // Chaque étape a des éléments à lire, que le serveur sait juger, et que les syllabes reconstituent.
+  const LISIBLE = /^[\u0621-\u063A\u0641-\u0652\u0670\u0671 .،؟!]{1,120}$/;
+  let graine = 5;
+  const h = () => ((graine = (graine * 48271) % 2147483647) / 2147483647);
+  for (const e of ETAPES_LECTURE) {
+    const items = e.items(TOUTES_LES_ENTREES_AR, h);
+    assert.ok(items.length >= 8, `${e.id} : des éléments à lire`);
+    for (const x of items) {
+      assert.ok(LISIBLE.test(x.normalize("NFC")), `${e.id} : ${x} lisible par le serveur`);
+      const recolle = syllabesPhrase(x).map((m) => m.syllabes.map((s) => s.ar).join("")).join(" ").normalize("NFC");
+      assert.equal(recolle, x.normalize("NFC").replace(/[.،؟!]/g, "").replace(/\s+/g, " ").trim(), `${e.id} : syllabes de ${x}`);
+    }
+    for (const b of e.blocs) for (const x of b.exemples ?? []) assert.ok(translitterer(x).length > 0, `${e.id} : ${x}`);
+  }
+  // « Lis tout seul » : dix vrais mots du bon nombre de lettres, chacun expliqué.
+  for (const n of NIVEAUX_SEUL) {
+    const mots = motsParLongueur(TOUTES_LES_ENTREES_AR, n, h, 10);
+    assert.equal(mots.length, 10, `niveau ${n}`);
+    for (const m of mots) {
+      const l = nombreDeLettres(m.en);
+      assert.ok(n >= 5 ? l >= 5 : l === n, `${m.en} : ${l} lettres (niveau ${n})`);
+      assert.ok(expliquerMot(m.en).length >= 1);
+      const jugee = evaluerArabe({ mot: `ar:lecture:${etapeSeul(n)}:${m.en.normalize("NFC")}`, exercice: "lecture", resultat: "juste" });
+      assert.equal(jugee?.resultat, "juste", `${m.en} jugé par le serveur`);
+    }
+  }
+  assert.ok(estEtapeSeul("seul-2") && estEtapeSeul("seul-5") && !estEtapeSeul("seul-9") && !estEtapeSeul("seul"));
+  assert.equal(evaluerArabe({ mot: "ar:lecture:seul-9:قَلَمٌ", exercice: "lecture", resultat: "juste" }), null);
+  assert.equal(evaluerArabe({ mot: "ar:lecture:article-regles:وَالشَّمْسُ", exercice: "lecture", reponse: "wash-shamsu" })?.resultat, "juste");
+  assert.equal(evaluerArabe({ mot: "ar:lecture:article-regles:وَالشَّمْسُ", exercice: "lecture", reponse: "wal-shamsu" })?.resultat, "faux");
+  const { autresFins } = await import("../src/lib/langues/arabe/lecture");
+  assert.deepEqual(autresFins("كِتَابٌ"), ["كِتَابٍ", "كِتَابًا"].map((x) => x.normalize("NFC")));
+  assert.deepEqual(autresFins("الْكِتَابُ"), ["الْكِتَابِ", "الْكِتَابَ"].map((x) => x.normalize("NFC")));
+  assert.deepEqual(autresFins("مَدْرَسَةٌ"), ["مَدْرَسَةٍ", "مَدْرَسَةً"].map((x) => x.normalize("NFC")));
+  assert.deepEqual(autresFins("كِتَابًا"), ["كِتَابٌ", "كِتَابٍ"].map((x) => x.normalize("NFC")));
+  assert.deepEqual(autresFins("حُبٌّ"), ["حُبٍّ", "حُبًّا"].map((x) => x.normalize("NFC")));
+  assert.deepEqual(autresFins("عَلَى"), []);
+  const soleil = expliquerMot("الشَّمْسُ");
+  assert.ok(soleil.some((x) => x.includes("solaire")) && !soleil.some((x) => x.includes("chadda")), "l'article solaire explique sa chadda");
+  assert.ok(expliquerMot("بَيْتٌ").every((x) => !x.includes("soukoun")), "la diphtongue explique son soukoun");
+  ok(`lecture : ${ETAPES_LECTURE.length} étapes, l'article après une particule, « Lis tout seul » de 2 à 5 lettres et plus`);
+}
+
 console.log("\nTout est bon.");

@@ -54,12 +54,34 @@ function voyelleDe(signes: string): "a" | "i" | "u" | "an" | "in" | "un" | "ā" 
   return "";
 }
 
+/**
+ * L'article collé à une particule : وَالْ, فَالْ (et, alors), بِالْ (avec), كَالْ (comme), وَبِالْ…, et لِلْ
+ * (pour), qui perd même son alif à l'écrit. Renvoie l'indice du lām de l'article, sinon -1. L'alif se
+ * tait (on enchaîne avec la voyelle de la particule) et le lām s'efface devant une lettre solaire.
+ */
+function lamInterne(g: Grappe[]): number {
+  const breve = (i: number, lettres: string, v: string) => !!g[i] && lettres.includes(g[i].lettre) && voyelleDe(g[i].signes) === v && !g[i].signes.includes(CHADDA);
+  const lam = (i: number) => {
+    const l = g[i];
+    const suite = g[i + 1];
+    if (!l || l.lettre !== "ل" || !suite || voyelleDe(l.signes) || l.signes.includes(CHADDA)) return false;
+    // Un vrai article : lām au soukoun devant une lunaire, ou lām nu devant une solaire doublée (pas كَالْسِيُومٌ « kālsiyūm »).
+    return l.signes.includes(SOUKOUN) ? !SOLAIRES.has(suite.lettre) : SOLAIRES.has(suite.lettre) && suite.signes.includes(CHADDA);
+  };
+  const alif = (i: number) => g[i]?.lettre === "ا" && !voyelleDe(g[i].signes);
+  const k = breve(0, "وف", "a") ? 1 : 0;
+  if (breve(k, "ب", "i") || breve(k, "ك", "a")) return alif(k + 1) && lam(k + 2) ? k + 2 : -1;
+  if (breve(k, "ل", "i")) return lam(k + 1) ? k + 1 : -1;
+  return k === 1 && alif(1) && lam(2) ? 2 : -1;
+}
+
 /** Le rôle de chaque grappe d'un mot : une consonne qui se prononce, une voyelle longue, une lettre muette. */
 type Role = { sorte: "consonne" | "longue" | "muette"; latin: string; voyelle: string; double: boolean };
 
 function roles(g: Grappe[], debutDePhrase: boolean): Role[] {
   const r: Role[] = [];
   const article = g.length > 2 && g[0].lettre === "ا" && g[1].lettre === "ل" && !voyelleDe(g[0].signes);
+  const interne = article ? -1 : lamInterne(g);
   for (let i = 0; i < g.length; i++) {
     const { lettre, signes } = g[i];
     const v = voyelleDe(signes);
@@ -73,6 +95,16 @@ function roles(g: Grappe[], debutDePhrase: boolean): Role[] {
     }
     if (article && i === 1) {
       const solaire = g[2] && SOLAIRES.has(g[2].lettre) && g[2].signes.includes(CHADDA);
+      r.push({ sorte: solaire ? "muette" : "consonne", latin: solaire ? "" : "l", voyelle: "", double: false });
+      continue;
+    }
+    // L'article après une particule : l'alif se tait, le lām s'efface devant une solaire (وَالشَّمْسُ « wash-shamsu »).
+    if (interne > 0 && i === interne - 1 && lettre === "ا") {
+      r.push({ sorte: "muette", latin: "", voyelle: "", double: false });
+      continue;
+    }
+    if (interne > 0 && i === interne) {
+      const solaire = SOLAIRES.has(g[i + 1].lettre) && g[i + 1].signes.includes(CHADDA);
       r.push({ sorte: solaire ? "muette" : "consonne", latin: solaire ? "" : "l", voyelle: "", double: false });
       continue;
     }
@@ -120,9 +152,18 @@ export function translitMot(mot: string, options: { debutDePhrase?: boolean; pau
   const g = grappes(mot.replace(/[^\u0621-\u064A\u064B-\u065F\u0670\u0671\u0622\u0623\u0625]/g, ""));
   const r = roles(g, options.debutDePhrase ?? true);
   const article = g.length > 2 && g[0].lettre === "ا" && g[1].lettre === "ل" && !voyelleDe(g[0].signes);
+  const interne = article ? -1 : lamInterne(g);
   let s = "";
   r.forEach((x, i) => {
     if (x.sorte === "muette") return;
+    if (interne > 0 && i === interne + 1) {
+      // « wal-qamaru », « bil-qalami », « lil-bayti » ; devant une solaire : « wash-shamsu », « lin-nāsi ».
+      if (r[interne].sorte === "muette") {
+        s += `${x.latin}-${x.latin}${x.voyelle}`;
+        return;
+      }
+      s += "-";
+    }
     if (x.sorte === "longue") {
       s = allonger(s, x.latin);
       return;
@@ -348,6 +389,20 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     items: (_m, h) => melanger(CONSONNES.flatMap((c) => v(c, FATHA, KASRA, DAMMA)), h).slice(0, 18).concat(inventes(CONSONNES, "CVCV", 8, h)),
   },
   {
+    id: "lettres-soeurs",
+    titre: "Les lettres sœurs : un point fait la différence",
+    notion: "الْحُرُوفُ الْمُتَشَابِهَةُ",
+    icone: "🔍",
+    couleur: "azur",
+    idee: "ب, ت, ث, ن et ي ont le même corps : ce sont les points qui disent quelle lettre lire. Regarde toujours les points d'abord.",
+    blocs: [
+      { titre: "Le même corps, des points différents", texte: "Au début ou au milieu d'un mot, ب (un point dessous), ت (deux points dessus), ث (trois dessus), ن (un dessus) et ي (deux dessous) ont exactement le même dessin. Seuls les points changent.", exemples: ["بَ", "تَ", "ثَ", "نَ", "يَ"] },
+      { titre: "Les autres familles", texte: "ج, ح, خ (un point dessous, aucun, un dessus) ; د, ذ ; ر, ز ; س, ش ; ص, ض ; ط, ظ ; ع, غ ; ف, ق (un point dessus ou deux ; en fin de mot, le qāf descend plus bas). Les lettres d'une même famille ont le même corps.", exemples: ["جَ", "حَ", "خَ", "سَ", "شَ", "صَ", "ضَ", "عَ", "غَ"] },
+      { titre: "Un point change le mot", texte: "جَمَلٌ (un chameau) et حَمَلٌ (un agneau) ; حُبٌّ (l'amour) et جُبٌّ (un puits) ; خَالٌ (un oncle maternel) et حَالٌ (un état). Seul un point change : lis lettre par lettre, en regardant les points.", exemples: ["جَمَلٌ", "حَمَلٌ", "حُبٌّ", "جُبٌّ", "خَالٌ", "حَالٌ"] },
+    ],
+    items: (_m, h) => [...v("ب", FATHA), ...v("ت", FATHA), ...v("ث", FATHA), ...v("ن", FATHA), ...v("ي", FATHA), ...v("ج", KASRA), ...v("ح", KASRA), ...v("خ", KASRA), ...v("س", DAMMA), ...v("ش", DAMMA), ...v("ص", FATHA), ...v("ض", FATHA), ...v("ع", FATHA), ...v("غ", FATHA), ...inventes([..."بتثنيجحخسشصضعغفق"], "CVCV", 8, h)],
+  },
+  {
     id: "deux-syllabes",
     titre: "Les lettres qui se tiennent la main",
     notion: "الْحُرُوفُ الْمُتَّصِلَةُ",
@@ -398,6 +453,19 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
       { titre: "Court ou long : le sens change", texte: "كَتَبَ « il a écrit », كَاتَبَ « il a correspondu » ; قَلَمٌ « un stylo », كِتَابٌ « un livre ». Écoute bien la longueur.", exemples: ["كِتَابٌ", "نُورٌ", "كَبِيرٌ", "بَابٌ", "قَالَ"] },
     ],
     items: (m, h) => [...v("ب", "َا", "ُو", "ِي"), ...vraisMots(m, ["tanwin"], ["longue"], h, 12, 6), ...inventes(PREMIERES, "CَاCِي", 3, h), ...inventes(PREMIERES, "CُوCَا", 3, h)],
+  },
+  {
+    id: "courte-longue",
+    titre: "Courte ou longue ?",
+    notion: "الْقَصِيرُ وَالطَّوِيلُ",
+    icone: "⏱️",
+    couleur: "corail",
+    idee: "بَ « ba » dure un temps, بَا « bā » en dure deux. Confondre les deux peut changer le mot.",
+    blocs: [
+      { texte: "Une voyelle brève (fatha, kasra, damma) se dit vite ; une voyelle longue (ا, ي, و) se tient deux fois plus longtemps. Écoute la différence.", exemples: ["بَ", "بَا", "بِ", "بِي", "بُ", "بُو"] },
+      { titre: "Un mot change", texte: "كَتَبَ « kataba » (il a écrit) et كَاتَبَ « kātaba » (il a écrit à quelqu'un) ; جَمَلٌ « jamalun » (un chameau) et جَمَالٌ « jamālun » (la beauté) ; عَلِمَ « ʿalima » (il a su) et عَالِمٌ « ʿālimun » (un savant).", exemples: ["كَتَبَ", "كَاتَبَ", "جَمَلٌ", "جَمَالٌ", "عَلِمَ", "عَالِمٌ"] },
+    ],
+    items: (m, h) => ["بَا", "بِي", "بُو", "كَتَبَ", "كَاتَبَ", "جَمَلٌ", "جَمَالٌ", "عَلِمَ", "عَالِمٌ", "سَمِعَ", "سَامِعٌ", "حَمَلَ", "حَامِلٌ", ...vraisMots(m, ["tanwin"], ["longue"], h, 8, 5)],
   },
   {
     id: "soukoun",
@@ -473,6 +541,28 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
         .map(avecArticle)
         .filter((x): x is string => !!x && !x.startsWith("الْ"));
       return ["الشَّمْسُ", "النُّورُ", "الدَّرْسُ", ...noms.slice(0, 12)];
+    },
+  },
+  {
+    id: "article-regles",
+    titre: "Lunaires et solaires : toutes les règles",
+    notion: "أَحْكَامُ لَامِ التَّعْرِيفِ",
+    icone: "🌗",
+    couleur: "amethyste",
+    idee: "Deux familles de quatorze lettres, et quelques cas à connaître : l'article après une voyelle, après بِ et لِ, devant ل, et dans le nom d'Allah.",
+    blocs: [
+      { titre: "Retenir les deux familles", texte: "Les quatorze lunaires (le lām se prononce) tiennent dans la phrase اِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ : ا, ب, غ, ح, ج, ك, و, خ, ف, ع, ق, ي, م, ه. Les quatorze solaires (le lām se tait, la lettre se double) sont les premières lettres des mots de طِبْ ثُمَّ صِلْ رُحْمًا تَفُزْ ضِفْ ذَا نِعَمْ دَعْ سُوءَ ظَنٍّ زُرْ شَرِيفًا لِلْكَرَمْ : ط, ث, ص, ر, ت, ض, ذ, ن, د, س, ظ, ز, ش, ل.", exemples: ["الْقَمَرُ", "الشَّمْسُ"] },
+      { titre: "Pourquoi le lām s'efface", texte: "Les lettres solaires se prononcent avec l'avant de la langue, tout près de l'endroit où se dit le lām : il se fond en elles. Les lunaires sortent d'ailleurs (la gorge, les lèvres, le milieu ou le fond de la langue) : le lām reste net." },
+      { titre: "Après une voyelle, l'alif se tait", texte: "Au milieu d'une phrase, l'alif de l'article ne se prononce pas : on enchaîne avec la voyelle d'avant. فِي الْبَيْتِ s'écrit « fī l-bayti » et se dit « fi l-bayti » (le « ī » se raccourcit devant le lām) ; وَالشَّمْسُ se lit « wash-shamsu ».", exemples: ["فِي الْبَيْتِ", "وَالشَّمْسُ", "وَالْقَمَرُ"] },
+      { titre: "Avec بِ et لِ", texte: "La particule بِ (avec) suivie de l'article s'écrit بِالْ : بِالْقَلَمِ « bil-qalami », avec le stylo. La particule لِ (pour) suivie de l'article perd l'alif, même à l'écrit : لِلْبَيْتِ « lil-bayti », pour la maison ; لِلنَّاسِ « lin-nāsi », pour les gens.", exemples: ["بِالْقَلَمِ", "لِلْبَيْتِ", "لِلنَّاسِ"] },
+      { titre: "Devant un ل", texte: "Le lām est lui-même solaire : اللَّيْلُ « al-laylu » s'écrit avec deux lām, la chadda sur le second.", exemples: ["اللَّيْلُ", "اللُّغَةُ"] },
+      { titre: "Le nom d'Allah", texte: "اللّٰهُ s'écrit avec deux lām, la chadda et un petit alif : « Allāh ». Son lām est lourd après « a » ou « u » (قَالَ اللّٰهُ), léger après « i » (بِسْمِ اللّٰهِ).", exemples: ["اللّٰهُ", "بِسْمِ اللّٰهِ"] },
+    ],
+    items: (m, h) => {
+      const noms = vraisMots(m, ["tanwin", "longue", "soukoun", "diphtongue", "chadda", "marbouta"], ["tanwin"], h, 60, 6)
+        .map(avecArticle)
+        .filter((x): x is string => !!x);
+      return ["فِي الْبَيْتِ", "وَالشَّمْسُ", "بِالْقَلَمِ", "لِلْبَيْتِ", "لِلنَّاسِ", "اللَّيْلُ", ...noms.slice(0, 10)];
     },
   },
   {
@@ -591,6 +681,45 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     items: (m, h) => ["كِتَابٌ", "كِتَابًا", "مَدْرَسَةٌ", "شُكْرًا", ...vraisMots(m, ["longue", "soukoun", "diphtongue", "chadda", "marbouta", "hamza"], ["tanwin"], h, 12, 6)],
   },
   {
+    id: "fins-de-mots",
+    titre: "La dernière voyelle bouge",
+    notion: "الْإِعْرَابُ",
+    icone: "🔄",
+    couleur: "rose",
+    idee: "La voyelle de la dernière lettre change selon le rôle du mot : الْكِتَابُ, الْكِتَابَ, الْكِتَابِ. Pour lire juste, lis la voyelle écrite.",
+    blocs: [
+      { texte: "En arabe littéraire, la fin du mot porte une voyelle qui dépend de sa place dans la phrase : « u » pour le sujet (الْكِتَابُ), « a » pour l'objet (الْكِتَابَ), « i » après une préposition (فِي الْكِتَابِ).", exemples: ["الْكِتَابُ", "الْكِتَابَ", "الْكِتَابِ"] },
+      { titre: "Avec le tanwīn", texte: "Sans l'article, c'est le tanwīn qui change : كِتَابٌ « kitābun », كِتَابًا « kitāban », كِتَابٍ « kitābin ».", exemples: ["كِتَابٌ", "كِتَابًا", "كِتَابٍ"] },
+      { titre: "Dans une phrase", texte: "قَرَأَ الْوَلَدُ الْكِتَابَ « qaraʾa l-waladu l-kitāba » : le garçon (sujet, « u ») a lu le livre (objet, « a »).", exemples: ["قَرَأَ الْوَلَدُ الْكِتَابَ", "جَلَسَ الْوَلَدُ فِي الْبَيْتِ"] },
+    ],
+    items: (m, h) => {
+      const noms = vraisMots(m, ["longue", "soukoun", "diphtongue", "chadda", "marbouta"], ["tanwin"], h, 6, 5).filter((x) => x.endsWith("ٌ"));
+      const fins = noms.flatMap((x) => [x, x.replace(/ٌ$/, "ٍ")]);
+      return ["الْكِتَابُ", "الْكِتَابَ", "الْكِتَابِ", "كِتَابٌ", "كِتَابًا", "كِتَابٍ", "الْبَيْتُ", "الْبَيْتِ", ...fins];
+    },
+  },
+  {
+    id: "mots-longs",
+    titre: "Les mots longs, syllabe par syllabe",
+    notion: "الْكَلِمَاتُ الطَّوِيلَةُ",
+    icone: "🐛",
+    couleur: "emeraude",
+    idee: "Un long mot n'est qu'une suite de syllabes : coupe-le à chaque voyelle, lis chaque morceau, puis tout d'un trait.",
+    blocs: [
+      { texte: "يَتَعَلَّمُونَ « ya-ta-ʿal-la-mū-na » (ils apprennent) : chaque consonne avec sa voyelle ouvre une syllabe ; une lettre sans voyelle ou une voyelle longue la ferme ; la chadda ferme une syllabe et ouvre la suivante.", exemples: ["يَتَعَلَّمُونَ", "مُسْتَشْفًى", "اِسْتَقْبَلَ"] },
+      { titre: "Ce qui s'ajoute devant et derrière", texte: "Beaucoup de longs mots sont un mot court avec des ajouts : وَ (et), فَ (alors), بِ (avec), لِ (pour), سَـ (bientôt), الْ (le) devant ; ـهُ (son), ـهَا (sa), ـهُمْ (leur), ـنَا (notre), ـكُمْ (votre) derrière. Repère d'abord le cœur du mot.", exemples: ["وَبِالْقَلَمِ", "كِتَابُهُمْ", "وَسَيَكْتُبُونَهَا"] },
+    ],
+    items: (m, h) => {
+      const longs = melanger(
+        m
+          .filter((e) => (e.niveau === "A2" || e.niveau === "B1") && e.nature !== "expression" && !/\s/.test(e.en) && sansHarakat(e.en).length >= 7)
+          .map((e) => e.en.normalize("NFC")),
+        h,
+      ).slice(0, 12);
+      return ["يَتَعَلَّمُونَ", "مُسْتَشْفًى", "اِسْتَقْبَلَ", "كِتَابُهُمْ", ...longs];
+    },
+  },
+  {
     id: "phrases",
     titre: "Lire des phrases entières",
     notion: "قِرَاءَةُ الْجُمَلِ",
@@ -626,6 +755,87 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
 export const etapeLecture = (id: string) => ETAPES_LECTURE.find((e) => e.id === id);
 /** La série où se garde le meilleur score d'une étape (synchronisée avec les autres progrès). */
 export const serieLecture = (id: string) => `l:ar:${id}`;
+
+/**
+ * Les autres fins d'un mot (l'iʿrāb) : الْكِتَابُ → الْكِتَابَ, الْكِتَابِ ; كِتَابٌ → كِتَابٍ, كِتَابًا.
+ * L'accusatif indéfini prend un alif d'appui (كِتَابًا), sauf après ة et ء (مَدْرَسَةً, سَمَاءً).
+ */
+export function autresFins(mot: string): string[] {
+  const fin = mot.normalize("NFC").match(/^(.*?)([\u064B-\u0652]+)(ا?)$/u);
+  if (!fin) return [];
+  const [, corps, signes] = fin;
+  const TANWINS = [TANWIN_U, TANWIN_I, TANWIN_A];
+  const BREVES_FIN = [DAMMA, KASRA, FATHA];
+  const famille = [TANWINS, BREVES_FIN].find((f) => f.some((x) => signes.includes(x)));
+  if (!famille || !corps) return [];
+  const actuelle = famille.find((x) => signes.includes(x))!;
+  const derniere = sansHarakat(corps).slice(-1);
+  return famille
+    .filter((x) => x !== actuelle)
+    .map((x) => {
+      const appui = x === TANWIN_A && !"ةءى".includes(derniere) ? "ا" : "";
+      return (corps + signes.replace(actuelle, x) + appui).normalize("NFC");
+    });
+}
+
+/* ---------- « Lis tout seul » : des mots de 2, 3, 4, 5 lettres et plus ---------- */
+
+/** Le nombre de lettres d'un mot (sans les signes). */
+export const nombreDeLettres = (mot: string) => sansHarakat(mot.normalize("NFC")).replace(/[^\u0621-\u064A\u0671]/g, "").length;
+
+/** Les niveaux de « Lis tout seul » : le nombre de lettres (5 : cinq et plus). */
+export const NIVEAUX_SEUL = [2, 3, 4, 5] as const;
+
+/** Un mot seul, fait de lettres et de signes ordinaires (sans tiret ni chiffre). */
+const MOT_SIMPLE = /^[\u0621-\u063A\u0641-\u0652\u0670\u0671]+$/;
+
+/** L'« étape » d'un niveau de « Lis tout seul » (« seul-2 » … « seul-5 »), pour les points et le suivi. */
+export const etapeSeul = (n: number) => `seul-${n}`;
+export const estEtapeSeul = (id: string) => /^seul-[2-5]$/.test(id);
+
+/** Des vrais mots du vocabulaire, de n lettres (n = 5 : cinq et plus), du plus courant au moins courant. */
+export function motsParLongueur(mots: Entree[], n: number, h: () => number, combien = 10): Entree[] {
+  const bons = mots.filter((e) => {
+    if (/\s/.test(e.en) || e.nature === "expression" || !["A1", "A2", "B1"].includes(e.niveau) || !MOT_SIMPLE.test(e.en.normalize("NFC"))) return false;
+    const l = nombreDeLettres(e.en);
+    return n >= 5 ? l >= 5 && l <= 9 : l === n;
+  });
+  const vus = new Set<string>();
+  const uniques = melanger(bons, h).filter((e) => !vus.has(e.en) && !!vus.add(e.en));
+  // Les mots les plus simples d'abord : A1, puis A2, puis B1.
+  return ["A1", "A2", "B1"].flatMap((niv) => uniques.filter((e) => e.niveau === niv)).slice(0, combien);
+}
+
+/** Ce qu'il faut voir dans un mot pour bien le lire : un conseil par signe présent. */
+export function expliquerMot(mot: string): string[] {
+  const m = mot.normalize("NFC");
+  const notes: string[] = [];
+  const g = grappes(m);
+  const art = traits.article(m) ? 1 : -1;
+  const uniques = (l: string[]) => [...new Set(l)].map((x) => `« ${x} »`).join(", ");
+  if (art === 1) {
+    const apres = g[2]?.lettre ?? "";
+    notes.push(SOLAIRES.has(apres) ? `L'article الْـ devant « ${apres} », lettre solaire : le lām ne se dit pas, la lettre se double.` : `L'article الْـ devant « ${apres} », lettre lunaire : on dit « al- ».`);
+  }
+  const doubles = g.filter((x, i) => x.signes.includes(CHADDA) && !(art === 1 && i === 2)).map((x) => x.lettre);
+  if (doubles.length) notes.push(`La chadda sur ${uniques(doubles)} : la lettre se dit deux fois, la première sans voyelle.`);
+  const diphtongue = (i: number) => "وي".includes(g[i].lettre) && i > 0 && g[i - 1].signes.includes(FATHA);
+  const sakines = g.filter((x, i) => x.signes.includes(SOUKOUN) && i !== art && !diphtongue(i)).map((x) => x.lettre);
+  if (sakines.length) notes.push(`Le soukoun sur ${uniques(sakines)} : la lettre se dit sans voyelle et ferme la syllabe.`);
+  if (traits.longue(m)) notes.push("Une voyelle longue (ا après « a », ي après « i », و après « u ») : on tient le son deux temps.");
+  if (traits.diphtongue(m)) notes.push("و ou ي sans voyelle après une fatha : « aw » ou « ay », d'une seule émission.");
+  if (traits.tanwin(m)) notes.push("Le tanwīn (le signe doublé) à la fin : on ajoute un « n » à la voyelle : « -un », « -in », « -an ».");
+  if (traits.marbouta(m)) notes.push("La tāʾ marbūṭa ة : « t » avec sa voyelle, « a » quand on s'arrête.");
+  if (traits.maqsoura(m)) notes.push("Le ى final, sans points : il se lit « ā ».");
+  if (traits.madda(m)) notes.push("La madda آ : une hamza suivie d'un « ā » long.");
+  if (traits.suscrit(m)) notes.push("Le petit alif ـٰ : un « ā » long, écrit en petit au-dessus de la lettre.");
+  if (traits.hamza(m)) notes.push("La hamza ء : un arrêt net dans la gorge, comme entre les deux « o » de « oh oh ! ».");
+  if (traits.lamAlif(m)) notes.push("Le lām-alif لا : un lām suivi d'un alif, enlacés.");
+  if (/^ا[ِ]?[^لا]/.test(m) && !traits.article(m) && !/^[أإآ]/.test(m)) notes.push("L'alif de liaison au début : il se dit seulement quand on commence par ce mot.");
+  if (!notes.length) notes.push("Chaque lettre porte sa voyelle : lis-les une par une, puis d'un trait.");
+  // Des espaces insécables dans les guillemets : « ش » ne se coupe pas en fin de ligne.
+  return notes.map((x) => x.replace(/« /g, "«\u00a0").replace(/ »/g, "\u00a0»"));
+}
 
 /* ---------- L'entraînement ---------- */
 

@@ -23,7 +23,7 @@ import { useDonnees } from "../donnees";
 import { Bouche, useSonEtGeste } from "./Bouche";
 import { Ecouter, MotColore, SansVoixArabe } from "./outils";
 import { ETAPES_LECTURE, etapeLecture } from "@/lib/langues/arabe/lecture";
-import { EtapeLectureVue, ParcoursLecture } from "./Lecture";
+import { EtapeLectureVue, LisToutSeul, ParcoursLecture } from "./Lecture";
 import { description, Prononciation, syllabe } from "./Prononciation";
 import { QuizAlphabet } from "./QuizAlphabet";
 import { LeconTajwidVue, ParcoursTajwid } from "./Tajwid";
@@ -35,7 +35,7 @@ import "./arabe.css";
  * formes, son, bouche en coupe, caractéristiques, mots), les signes (harakat), la bouche en coupe
  * pour tous les sons, les paires qui trompent l'oreille et le quiz.
  * Adresses : #alphabet, #alphabet/lettre/<id>, #alphabet/signe/<id>, #alphabet/etape/<n>,
- * #alphabet/quiz, #alphabet/paires, #alphabet/bouche, #alphabet/lire[/<étape>], #alphabet/tajwid[/<leçon>].
+ * #alphabet/quiz, #alphabet/paires, #alphabet/bouche, #alphabet/lire[/<étape>|/seul], #alphabet/tajwid[/<leçon>].
  */
 
 type Ouvrir = (id: string | null) => void;
@@ -67,6 +67,8 @@ export function Alphabet({ detail, onOuvrir }: { detail: string | null; onOuvrir
   if (genre === "tajwid" && id && leconTajwid(id)) return <LeconTajwidVue key={id} id={id} onOuvrir={onOuvrir} />;
   if (genre === "tajwid") return <ParcoursTajwid onOuvrir={onOuvrir} />;
   // Apprendre à lire : le parcours (« lire ») et chacune de ses étapes (« lire/fatha »).
+  // « Lis tout seul » : de vrais mots de 2, 3, 4, 5 lettres et plus, lus sans aide (« lire/seul »).
+  if (genre === "lire" && id === "seul") return <LisToutSeul onOuvrir={onOuvrir} />;
   if (genre === "lire" && id && etapeLecture(id)) return <EtapeLectureVue key={id} id={id} onOuvrir={onOuvrir} />;
   if (genre === "lire") return <ParcoursLecture onOuvrir={onOuvrir} />;
   return <AccueilAlphabet onOuvrir={onOuvrir} />;

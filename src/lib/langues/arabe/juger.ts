@@ -5,12 +5,13 @@
  *   « ar:tajwid:q:<leçon>:<n° de la question> » : une question écrite d'une leçon ;
  *   « ar:tajwid:lis:<n° de l'exemple> », « ar:tajwid:v:<sourate>:<verset> » : lu puis vérifié par l'élève ;
  *   « ar:lecture:<étape>:<mot arabe> » : la lecture choisie (ou le mot entendu, ou le mot construit),
- *   ou, pour « lis à voix haute », le résultat noté par l'élève.
+ *   ou, pour « lis à voix haute », le résultat noté par l'élève ;
+ *   « ar:lecture:seul-<2…5>:<mot arabe> » : « Lis tout seul », le résultat noté par l'élève.
  * Ce que l'élève note lui-même rapporte peu (la base d'une carte mémoire).
  */
 import { BASES, type ReponseEnvoyee } from "../points";
 import type { Resultat } from "../verification";
-import { ETAPES_LECTURE, translitterer } from "./lecture";
+import { ETAPES_LECTURE, estEtapeSeul, translitterer } from "./lecture";
 import banque from "./tajwid/banque.json";
 import { bonneReponse, type BanqueTajwid } from "./tajwid/exercices";
 import { leconTajwid } from "./tajwid/lecons";
@@ -42,12 +43,12 @@ function tajwid(r: ReponseEnvoyee): Jugee | null {
 }
 
 /** Un mot ou une courte phrase arabe vocalisée (les éléments à lire des étapes). */
-const LISIBLE = /^[ء-غف-ْٰٱ .،؟!]{1,60}$/;
+const LISIBLE = /^[ء-غف-ْٰٱ .،؟!]{1,120}$/;
 
 function lecture(r: ReponseEnvoyee): Jugee | null {
   const [ar, quoi, etape, ...reste] = r.mot.split(":");
   const texte = reste.join(":").normalize("NFC");
-  if (ar !== "ar" || quoi !== "lecture" || !ETAPES_LECTURE.some((e) => e.id === etape) || !LISIBLE.test(texte)) return null;
+  if (ar !== "ar" || quoi !== "lecture" || !(ETAPES_LECTURE.some((e) => e.id === etape) || estEtapeSeul(etape ?? "")) || !LISIBLE.test(texte)) return null;
   if (r.reponse === undefined) return auto(r);
   const justes = [translitterer(texte), translitterer(texte, true), texte];
   return { mot: r.mot, resultat: justes.some((x) => meme(r.reponse, x)) ? "juste" : "faux", base: BASES.lecture };

@@ -1,21 +1,26 @@
 "use client";
 
-import { ArrowLeft, ArrowRight, BookOpenCheck, Check, Eye, Lightbulb, Play, RotateCcw, Star, Volume2, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookOpenCheck, Check, Eye, Lightbulb, Mic, Play, RotateCcw, Scissors, Star, Volume2, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { sansHarakat } from "@/lib/langues/arabe/ecriture";
-import { ETAPES_LECTURE, type EtapeLecture, etapeLecture, serieLecture, syllabesPhrase, translitterer, variantes } from "@/lib/langues/arabe/lecture";
+import { autresFins, ETAPES_LECTURE, type EtapeLecture, etapeLecture, etapeSeul, expliquerMot, motsParLongueur, NIVEAUX_SEUL, serieLecture, syllabesPhrase, translitterer, variantes } from "@/lib/langues/arabe/lecture";
 import { eclat, pluieDeLettres } from "@/lib/langues/feux";
+import { envoyerReponse } from "@/lib/langues/points-client";
 import { parler, taire, voixDisponible } from "@/lib/langues/voix";
 import { enregistrerSerie, useSuivi } from "@/lib/regles/suivi";
+import { Classement } from "../Classement";
 import { useToutesLesEntrees } from "../Vocabulaire";
 import { SansVoixArabe, useVoixArabe } from "./outils";
+import { TexteMixte } from "./Tajwid";
 
 /*
- * « Apprendre à lire » : vingt-quatre étapes, de la première syllabe (بَ « ba ») à la lecture sans
+ * « Apprendre à lire » : vingt-neuf étapes, de la première syllabe (بَ « ba ») à la lecture sans
  * voyelles. Chaque étape : une notion expliquée avec des exemples qu'on écoute (les syllabes
  * s'allument au rythme de la voix, chacune de la couleur de sa voyelle), puis un entraînement de dix
  * questions (lire et choisir la prononciation, écouter et retrouver le mot, construire le mot syllabe
  * par syllabe, lire à voix haute). Le meilleur score de chaque étape suit l'élève sur ses appareils.
+ * « Lis tout seul » : de vrais mots de 2, 3, 4, 5 lettres et plus ; l'élève les lit seul, puis touche
+ * un bouton pour entendre et voir comment ils se lisent. Chaque réponse rapporte des points (compte Google).
  */
 
 type Ouvrir = (id: string | null) => void;
@@ -26,6 +31,9 @@ const etoiles = (r?: { meilleur: number; total: number }) => {
   const p = r.meilleur / r.total;
   return p >= 0.9 ? 3 : p >= 0.7 ? 2 : p >= 0.5 ? 1 : 0;
 };
+
+/** La typographie française : une espace insécable avant « : ; ? ! » et dans les guillemets (rien ne se coupe en fin de ligne). */
+const insecables = (t: string) => t.replace(/ ([:;?!»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
 
 /** Un petit générateur de hasard, rejouable (le même tirage pour une même séance). */
 function hasardDe(graine: number) {
@@ -152,7 +160,17 @@ export function ParcoursLecture({ onOuvrir }: { onOuvrir: Ouvrir }) {
           <strong>
             {faites ? "Continuer" : "Commencer"} : étape {ici + 1}
           </strong>
-          <span>{suivante.titre}</span>
+          <span>{insecables(suivante.titre)}</span>
+        </span>
+        <ArrowRight className="size-5" aria-hidden="true" />
+      </button>
+      <button type="button" className="ar-lec-continuer ar-seul-entree" data-couleur="rose" onClick={() => onOuvrir("lire/seul")}>
+        <span className="ar-lec-continuer-icone" aria-hidden="true">
+          🗣️
+        </span>
+        <span>
+          <strong>Lis tout seul</strong>
+          <span>De vrais mots de 2, 3, 4, 5 lettres et plus : lis-les seul, puis touche un bouton pour entendre comment ils se lisent.</span>
         </span>
         <ArrowRight className="size-5" aria-hidden="true" />
       </button>
@@ -165,7 +183,7 @@ export function ParcoursLecture({ onOuvrir }: { onOuvrir: Ouvrir }) {
                 <span className="ar-lec-pas-n">{i + 1}</span>
               </span>
               <span className="ar-lec-pas-texte">
-                <strong>{e.titre}</strong>
+                <strong>{insecables(e.titre)}</strong>
                 <span lang="ar" dir="rtl" className="ar-lec-pas-notion">
                   {e.notion}
                 </span>
@@ -179,6 +197,8 @@ export function ParcoursLecture({ onOuvrir }: { onOuvrir: Ouvrir }) {
           </li>
         ))}
       </ol>
+      <p className="ar-texte ar-lec-points">Chaque bonne réponse de l&apos;entraînement rapporte des points au classement, si tu es connecté avec ton compte Google.</p>
+      <Classement />
     </section>
   );
 }
@@ -213,7 +233,7 @@ export function EtapeLectureVue({ id, onOuvrir }: { id: string; onOuvrir: Ouvrir
             Étape {n + 1} sur {ETAPES_LECTURE.length}
           </p>
           <h2 id="titre-etape-lecture" className="lg-titre">
-            {etape.titre}
+            {insecables(etape.titre)}
           </h2>
           <p className="ar-lec-notion" lang="ar" dir="rtl">
             {etape.notion}
@@ -222,7 +242,9 @@ export function EtapeLectureVue({ id, onOuvrir }: { id: string; onOuvrir: Ouvrir
       </header>
       <p className="ar-lec-idee">
         <Lightbulb className="size-5 shrink-0" aria-hidden="true" />
-        {etape.idee}
+        <span>
+          <TexteMixte texte={insecables(etape.idee)} />
+        </span>
       </p>
       <div className="ar-lec-outils">
         <button type="button" className="ar-bascule" aria-pressed={lent} onClick={() => setLent((x) => !x)}>
@@ -232,7 +254,9 @@ export function EtapeLectureVue({ id, onOuvrir }: { id: string; onOuvrir: Ouvrir
       {etape.blocs.map((b, i) => (
         <section key={i} className="ar-lec-bloc">
           {b.titre && <h3 className="lg-sous-titre">{b.titre}</h3>}
-          <p className="ar-texte">{b.texte}</p>
+          <p className="ar-texte">
+            <TexteMixte texte={insecables(b.texte)} />
+          </p>
           {b.exemples && (
             <div className="ar-lec-exemples">
               {b.exemples.map((x) => (
@@ -293,7 +317,8 @@ function questions(etape: EtapeLecture, items: string[], voix: boolean, h: () =>
   const sortes: Question["sorte"][] = voix ? ["lis-choisis", "ecoute-choisis", "construis", "lis-choisis", "ecoute-choisis", "lis-haut", "construis", "lis-choisis", "ecoute-choisis", "lis-haut"] : ["lis-choisis", "construis", "lis-choisis", "lis-haut", "lis-choisis", "construis", "lis-choisis", "lis-haut", "lis-choisis", "construis"];
   sortes.forEach((sorte, k) => {
     const ar = ordre[k % ordre.length] ?? pris(k);
-    const leurres = variantes(ar, h, 3);
+    // « La dernière voyelle bouge » : les leurres sont d'abord les autres fins du même mot (kitābun, kitābin, kitāban).
+    const leurres = etape.id === "fins-de-mots" ? [...new Set([...autresFins(ar), ...variantes(ar, h, 3)])].slice(0, 3) : variantes(ar, h, 3);
     if (sorte === "lis-choisis" || (sorte === "ecoute-choisis" && leurres.length < 2)) {
       const bonne = lu(ar);
       const options = [...new Set([bonne, ...leurres.map(lu)])].slice(0, 4);
@@ -338,9 +363,12 @@ function SeanceLecture({ etape, graine, onFin, onRejouer, onSuivante }: { etape:
     if (fini && justes / qs.length >= 0.7) pluieDeLettres(bilan.current, "ambre", etape.notion);
   }, [fini, justes, qs.length, etape.notion]);
 
-  const repondre = (juste: boolean) => {
+  const repondre = (juste: boolean, donnee?: string) => {
     if (reponse) return;
     setReponse(juste ? "juste" : "faux");
+    // Les points : le serveur rejuge la réponse (ou, pour « lis à voix haute », compte ce que l'élève a noté).
+    const mot = `ar:lecture:${etape.id}:${q.ar.normalize("NFC")}`;
+    envoyerReponse(donnee !== undefined ? { mot, exercice: "lecture", reponse: donnee } : { mot, exercice: "lecture", resultat: juste ? "juste" : "faux" }, juste ? "juste" : "faux");
     if (juste) {
       setJustes((x) => x + 1);
       const r = carte.current?.getBoundingClientRect();
@@ -433,7 +461,7 @@ function SeanceLecture({ etape, graine, onFin, onRejouer, onSuivante }: { etape:
   );
 }
 
-type PropsQ<T> = { q: T; reponse: "juste" | "faux" | null; onRepondre: (juste: boolean) => void };
+type PropsQ<T> = { q: T; reponse: "juste" | "faux" | null; onRepondre: (juste: boolean, donnee?: string) => void };
 
 function LisChoisis({ q, reponse, onRepondre }: PropsQ<Extract<Question, { sorte: "lis-choisis" }>>) {
   const [choix, setChoix] = useState<string | null>(null);
@@ -453,7 +481,7 @@ function LisChoisis({ q, reponse, onRepondre }: PropsQ<Extract<Question, { sorte
             data-etat={reponse ? (o === q.bonne ? "juste" : o === choix ? "faux" : undefined) : undefined}
             onClick={() => {
               setChoix(o);
-              onRepondre(o === q.bonne);
+              onRepondre(o === q.bonne, o);
             }}
           >
             {o}
@@ -487,7 +515,7 @@ function EcouteChoisis({ q, reponse, onRepondre }: PropsQ<Extract<Question, { so
             data-etat={reponse ? (o === q.ar ? "juste" : o === choix ? "faux" : undefined) : undefined}
             onClick={() => {
               setChoix(o);
-              onRepondre(o === q.ar);
+              onRepondre(o === q.ar, o);
             }}
           >
             {o}
@@ -505,8 +533,12 @@ function Construis({ q, reponse, onRepondre }: PropsQ<Extract<Question, { sorte:
   const prendre = (i: number) => {
     const suite = [...pris, i];
     setPris(suite);
-    // La dernière syllabe posée : on corrige.
-    if (suite.length === q.morceaux.length) onRepondre(suite.map((x) => q.tuiles[x]).join("").normalize("NFC") === q.morceaux.join("").normalize("NFC"));
+    // La dernière syllabe posée : on corrige (le serveur reçoit le mot construit, ou le mot lui-même s'il est juste).
+    if (suite.length === q.morceaux.length) {
+      const construit = suite.map((x) => q.tuiles[x]).join("").normalize("NFC");
+      const juste = construit === q.morceaux.join("").normalize("NFC");
+      onRepondre(juste, juste ? q.ar : construit);
+    }
   };
   return (
     <div className="ar-lec-q">
@@ -572,5 +604,296 @@ function LisHaut({ q, reponse, onRepondre }: PropsQ<Extract<Question, { sorte: "
         )
       )}
     </div>
+  );
+}
+
+/* ---------- Lis tout seul ---------- */
+
+/** Les quatre niveaux : le nombre de lettres des mots (5 : cinq et plus). */
+const NIVEAUX: Record<number, { titre: string; icone: string; couleur: EtapeLecture["couleur"]; idee: string }> = {
+  2: { titre: "Deux lettres", icone: "🌱", couleur: "emeraude", idee: "Des mots tout courts pour se lancer." },
+  3: { titre: "Trois lettres", icone: "🌿", couleur: "azur", idee: "La forme la plus fréquente des mots arabes." },
+  4: { titre: "Quatre lettres", icone: "🌳", couleur: "or", idee: "Voyelles longues, soukoun et chadda arrivent." },
+  5: { titre: "Cinq lettres et plus", icone: "🏔️", couleur: "amethyste", idee: "Coupe le mot en syllabes, puis lis-le d'un trait." },
+};
+const MOTS_PAR_SEANCE = 10;
+/** Une graine au hasard pour chaque séance (appelée au toucher, jamais pendant l'affichage). */
+const nouvelleGraine = () => 1 + Math.floor(Math.random() * 2_000_000_000);
+
+/**
+ * « Lis tout seul » : de vrais mots du vocabulaire, du plus court au plus long. L'élève lit le mot à
+ * voix haute, seul ; s'il bloque, il peut le couper en syllabes ; puis il touche « Voir comment il se
+ * lit » : la voix le lit, les syllabes s'allument, la lecture en lettres latines et le sens s'affichent,
+ * avec ce qu'il fallait remarquer (chadda, soukoun, article…). Il se note lui-même : chaque mot bien lu
+ * rapporte des points.
+ */
+export function LisToutSeul({ onOuvrir }: { onOuvrir: Ouvrir }) {
+  const [seance, setSeance] = useState<{ n: number; graine: number } | null>(null);
+  const { series } = useSuivi();
+  const lancer = (n: number) => setSeance({ n, graine: nouvelleGraine() });
+
+  if (seance)
+    return (
+      <SeanceSeul
+        key={seance.graine}
+        n={seance.n}
+        graine={seance.graine}
+        onFin={() => setSeance(null)}
+        onRejouer={() => lancer(seance.n)}
+        onSuivant={seance.n < 5 ? () => lancer(seance.n + 1) : undefined}
+      />
+    );
+
+  return (
+    <section className="ar-lec ar-seul" data-couleur="rose" aria-labelledby="titre-seul">
+      <button type="button" className="hs-retour" onClick={() => onOuvrir("lire")}>
+        <ArrowLeft className="size-4" aria-hidden="true" />
+        <span>Apprendre à lire</span>
+      </button>
+      <header className="ar-lec-etape-tete">
+        <span className="ar-lec-etape-icone" aria-hidden="true">
+          🗣️
+        </span>
+        <div>
+          <h2 id="titre-seul" className="lg-titre">
+            Lis tout seul
+          </h2>
+          <p className="ar-lec-notion" lang="ar" dir="rtl">
+            اِقْرَأْ بِنَفْسِكَ
+          </p>
+        </div>
+      </header>
+      <p className="ar-lec-idee">
+        <Lightbulb className="size-5 shrink-0" aria-hidden="true" />
+        <span>De vrais mots, du plus court au plus long. Lis chaque mot à voix haute, sans aide, puis vérifie : c&apos;est comme ça qu&apos;on devient lecteur.</span>
+      </p>
+      <ol className="ar-seul-comment">
+        <li>
+          <Mic className="size-5" aria-hidden="true" />
+          <span>Lis le mot à voix haute, syllabe par syllabe.</span>
+        </li>
+        <li>
+          <Scissors className="size-5" aria-hidden="true" />
+          <span>Tu bloques ? Coupe-le en syllabes, sans l&apos;entendre.</span>
+        </li>
+        <li>
+          <Eye className="size-5" aria-hidden="true" />
+          <span>Touche « Voir comment il se lit » : écoute, compare, et note-toi honnêtement.</span>
+        </li>
+      </ol>
+      <SansVoixArabe />
+      <div className="ar-seul-niveaux">
+        {NIVEAUX_SEUL.map((n) => {
+          const e = etoiles(series[serieLecture(etapeSeul(n))]);
+          const niv = NIVEAUX[n];
+          return (
+            <button key={n} type="button" className="ar-seul-niveau" data-couleur={niv.couleur} onClick={() => lancer(n)}>
+              <span className="ar-seul-niveau-icone" aria-hidden="true">
+                {niv.icone}
+              </span>
+              <strong>{niv.titre}</strong>
+              <span className="ar-seul-niveau-idee">{niv.idee}</span>
+              <span className="ar-lec-etoiles" role="img" aria-label={`${e} étoile${e > 1 ? "s" : ""} sur 3`}>
+                {[0, 1, 2].map((k) => (
+                  <Star key={k} className="size-3.5" data-pleine={k < e || undefined} aria-hidden="true" />
+                ))}
+              </span>
+            </button>
+          );
+        })}
+      </div>
+      <p className="ar-texte ar-lec-points">Chaque mot bien lu rapporte des points au classement, si tu es connecté avec ton compte Google. Un même mot ne compte qu&apos;une fois par jour.</p>
+    </section>
+  );
+}
+
+function SeanceSeul({ n, graine, onFin, onRejouer, onSuivant }: { n: number; graine: number; onFin: () => void; onRejouer: () => void; onSuivant?: () => void }) {
+  const tous = useToutesLesEntrees();
+  // Dix mots tirés une fois pour toutes pour cette séance.
+  const mots = useMemo(() => motsParLongueur(tous, n, hasardDe(graine), MOTS_PAR_SEANCE), [tous, n, graine]);
+  const niv = NIVEAUX[n];
+  const [k, setK] = useState(0);
+  const [coupe, setCoupe] = useState(false);
+  const [vu, setVu] = useState(false);
+  const [lent, setLent] = useState(false);
+  const [justes, setJustes] = useState(0);
+  const [rates, setRates] = useState<typeof mots>([]);
+  const [fini, setFini] = useState(false);
+  const carte = useRef<HTMLDivElement>(null);
+  const bilan = useRef<HTMLElement>(null);
+  const mot = mots[k];
+  const ar = mot?.en.normalize("NFC") ?? "";
+  const morceaux = useMemo(() => syllabesPhrase(ar).flatMap((m) => m.syllabes), [ar]);
+  const notes = useMemo(() => (ar ? expliquerMot(ar) : []), [ar]);
+
+  useEffect(() => () => taire(), []);
+  useEffect(() => {
+    if (fini && justes / Math.max(1, mots.length) >= 0.7) pluieDeLettres(bilan.current, "ambre", "اِقْرَأْ");
+  }, [fini, justes, mots.length]);
+
+  const noter = (juste: boolean) => {
+    const resultat = juste ? "juste" : "faux";
+    envoyerReponse({ mot: `ar:lecture:${etapeSeul(n)}:${ar}`, exercice: "lecture", resultat }, resultat);
+    const total = justes + (juste ? 1 : 0);
+    if (juste) {
+      setJustes(total);
+      const r = carte.current?.getBoundingClientRect();
+      if (r) eclat(r.left + r.width / 2, r.top + r.height / 3, "emeraude", 0.6);
+    } else setRates((l) => [...l, mot]);
+    taire();
+    if (k + 1 >= mots.length) {
+      enregistrerSerie(serieLecture(etapeSeul(n)), { juste: total, total: mots.length });
+      setFini(true);
+      return;
+    }
+    setK((x) => x + 1);
+    setCoupe(false);
+    setVu(false);
+  };
+
+  if (!mots.length)
+    return (
+      <section className="ar-lec ar-seul" data-couleur={niv.couleur}>
+        <p className="ar-texte">Les mots se chargent…</p>
+      </section>
+    );
+
+  if (fini) {
+    const e = etoiles({ meilleur: justes, total: mots.length });
+    return (
+      <section className="ar-lec ar-lec-bilan" data-couleur={niv.couleur} ref={bilan} aria-labelledby="titre-bilan-seul">
+        <p className="ar-lec-bilan-icone" aria-hidden="true">
+          {niv.icone}
+        </p>
+        <h2 id="titre-bilan-seul" className="lg-titre">
+          {e === 3 ? "Tu lis tout seul !" : e === 2 ? "Très bien !" : e === 1 ? "C'est un bon début" : "Encore un essai"}
+        </h2>
+        <p className="ar-lec-bilan-score">
+          <strong>{justes}</strong> / {mots.length} mots bien lus
+        </p>
+        <span className="ar-lec-etoiles ar-lec-etoiles-grandes" role="img" aria-label={`${e} étoile${e > 1 ? "s" : ""} sur 3`}>
+          {[0, 1, 2].map((x) => (
+            <Star key={x} className="size-8" data-pleine={x < e || undefined} aria-hidden="true" />
+          ))}
+        </span>
+        {rates.length > 0 && (
+          <div className="ar-seul-revoir">
+            <h3 className="lg-sous-titre">À relire</h3>
+            <p className="ar-texte">Touche chaque mot pour l&apos;entendre encore, syllabe après syllabe.</p>
+            <div className="ar-lec-exemples">
+              {rates.map((m) => (
+                <div key={m.id} className="ar-seul-revoir-mot">
+                  <MotSyllabes texte={m.en.normalize("NFC")} taille="moyen" />
+                  <span>{m.fr}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+        <div className="rg-actions">
+          {onSuivant && e >= 2 && (
+            <button type="button" className="bouton bouton-principal" onClick={onSuivant}>
+              Des mots plus longs
+              <ArrowRight className="size-4" aria-hidden="true" />
+            </button>
+          )}
+          <button type="button" className={onSuivant && e >= 2 ? "bouton" : "bouton bouton-principal"} onClick={onRejouer}>
+            <RotateCcw className="size-4" aria-hidden="true" />
+            Dix autres mots
+          </button>
+          <button type="button" className="bouton" onClick={onFin}>
+            <BookOpenCheck className="size-4" aria-hidden="true" />
+            Les niveaux
+          </button>
+        </div>
+      </section>
+    );
+  }
+
+  return (
+    <section className="ar-lec ar-lec-seance ar-seul" data-couleur={niv.couleur} aria-labelledby="titre-seance-seul">
+      <div className="ar-lec-seance-tete">
+        <button type="button" className="hs-retour" onClick={onFin} aria-label="Quitter">
+          <X className="size-4" aria-hidden="true" />
+        </button>
+        <h2 id="titre-seance-seul" className="ar-lec-seance-titre">
+          {niv.icone} {niv.titre}
+        </h2>
+        <span className="ar-lec-seance-n">
+          {k + 1} / {mots.length}
+        </span>
+      </div>
+      <div className="ar-lec-barre" aria-hidden="true">
+        <i style={{ width: `${(k / mots.length) * 100}%` }} />
+      </div>
+      <div className="ar-lec-carte" ref={carte} key={k}>
+        <div className="ar-lec-q">
+          <p className="ar-lec-consigne">{vu ? "Voici comment il se lit. Touche le mot pour le réentendre." : "Lis ce mot à voix haute, tout seul."}</p>
+          {!vu ? (
+            <>
+              <p className="ar-lec-a-lire ar-seul-mot" lang="ar" dir="rtl">
+                {ar}
+              </p>
+              {coupe && (
+                <p className="ar-seul-coupe" lang="ar" dir="rtl" aria-label={`Le mot en ${morceaux.length} syllabes`}>
+                  {morceaux.map((s, i) => (
+                    <span key={i} className="ar-lec-syl" data-v={s.voyelle || undefined}>
+                      {s.ar}
+                    </span>
+                  ))}
+                </p>
+              )}
+              <div className="ar-seul-boutons">
+                <button
+                  type="button"
+                  className="bouton bouton-principal"
+                  onClick={() => {
+                    setVu(true);
+                    void lire(ar, lent);
+                  }}
+                >
+                  <Eye className="size-4" aria-hidden="true" />
+                  Voir comment il se lit
+                </button>
+                {!coupe && morceaux.length > 1 && (
+                  <button type="button" className="bouton" onClick={() => setCoupe(true)}>
+                    <Scissors className="size-4" aria-hidden="true" />
+                    Couper en syllabes
+                  </button>
+                )}
+              </div>
+            </>
+          ) : (
+            <>
+              <MotSyllabes texte={ar} lent={lent} />
+              <p className="ar-seul-sens">« {mot.fr} »</p>
+              <ul className="ar-seul-notes" aria-label="À remarquer">
+                {notes.map((x) => (
+                  <li key={x}>
+                    <TexteMixte texte={x} />
+                  </li>
+                ))}
+              </ul>
+              <div className="ar-seul-noter">
+                <p className="ar-lec-consigne">L&apos;avais-tu bien lu ?</p>
+                <div className="rg-actions">
+                  <button type="button" className="bouton bouton-principal" onClick={() => noter(true)}>
+                    <Check className="size-4" aria-hidden="true" />
+                    Je l&apos;ai bien lu
+                  </button>
+                  <button type="button" className="bouton" onClick={() => noter(false)}>
+                    <X className="size-4" aria-hidden="true" />
+                    Je me suis trompé
+                  </button>
+                </div>
+              </div>
+            </>
+          )}
+          <button type="button" className="ar-bascule" aria-pressed={lent} onClick={() => setLent((x) => !x)}>
+            Lentement
+          </button>
+        </div>
+      </div>
+    </section>
   );
 }
