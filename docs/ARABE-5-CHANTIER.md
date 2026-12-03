@@ -34,7 +34,16 @@ l'arabe et que l'arabe traduit bien le français ; corriger chaque erreur. Pour 
   des racines et les 1 807 mots analysés des 30 textes de « Comprendre » ; dans les 22 histoires, les
   30 707 mots glosés comparés à leur forme de dictionnaire et aux homographes (une glose rangée par
   squelette pouvait passer à un mot qui s'écrit pareil : ظَهَرَ « il apparut » glosé « le dos »).
-- [ ] Vérifications et mise en ligne (10).
+- [x] Vérifications et mise en ligne (10) : tests (arabe, tajwīd, règles, langues, histoires), typage,
+  lint, contrôles des corrections, des textes et des histoires, construction du site ; les 64 182 textes
+  arabes repassés dans la voix ; chaque étape publiée et vérifiée en ligne.
+
+## Ce qui n'a pas été fait
+
+- Les phrases des leçons et exercices de grammaire et de conjugaison ont été contrôlées automatiquement
+  (harakat, alif de liaison), pas retraduites une à une.
+- La voix reste celle du téléphone : des enregistrements (voix de synthèse de qualité ou récitant)
+  donneraient la même prononciation partout ; cela a un coût et demande l'accord de Sofian.
 
 ## Journal
 
@@ -54,3 +63,4 @@ l'arabe et que l'arabe traduit bien le français ; corriger chaque erreur. Pour 
 - 4 déc. 00 h 48 — Histoires : 36 gloses corrigées (homographes : ظَهَرَ, صَنَعْتُ, عَمَلٍ, إِذْنٍ, ذَهَبٌ,
   نَفَسٌ…) et 3 mots mal vocalisés (مِقْدَارٍ, مُلَاحَظَاتِهَا, حُفْرَةٌ). « Comprendre » : 8 corrections
   (racines, sens, notes, une traduction). 92 %.
+- 4 déc. 00 h 50 — Tout est en ligne et vérifié (98efbdc). 100 %.
