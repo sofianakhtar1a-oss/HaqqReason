@@ -3436,3 +3436,236 @@
 .ar-ecrire-score[data-etoiles="1"] {
   background: color-mix(in srgb, var(--or) 12%, var(--surface));
 }
+
+/* =====================================================================
+   « Jeux de lettres » : ordre, grille, mots liés, écrire lié, dictée.
+   ===================================================================== */
+.ar-jeux-titre {
+  margin: 0.8rem 0 0.2rem;
+  font-size: 1.25rem;
+  font-weight: 750;
+  color: var(--encre);
+}
+.ar-jeux-titre:focus,
+.ar-jeux-carte:focus,
+.ar-jeux-bilan:focus {
+  outline: none;
+}
+.ar-jeux-idee {
+  margin-bottom: 0.8rem;
+  color: var(--encre-douce);
+}
+.ar-jeux-carte {
+  display: grid;
+  justify-items: center;
+  gap: 0.9rem;
+  text-align: center;
+}
+.ar-jeux-carte > * {
+  max-width: 100%;
+}
+.ar-jeux-compte {
+  font-size: 0.85rem;
+  font-weight: 650;
+  color: var(--encre-douce);
+}
+.ar-jeux-carte .ar-lec-barre {
+  width: 100%;
+  margin: 0;
+}
+.ar-jeux-rang {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0;
+  list-style: none;
+}
+.ar-jeux-place {
+  display: grid;
+  place-items: center;
+  width: 2.7rem;
+  height: 3.2rem;
+  border-radius: 0.8rem;
+  border: 2px dashed var(--trait);
+}
+.ar-jeux-place[data-plein] {
+  border-style: solid;
+  border-color: var(--succes);
+  background: color-mix(in srgb, var(--succes) 14%, var(--surface));
+}
+.ar-jeux-place span {
+  font-family: var(--ar-titre);
+  font-size: 1.7rem;
+  line-height: 1.4;
+  color: var(--encre);
+}
+.ar-jeux-tuiles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3.6rem;
+}
+.ar-jeux-tuile {
+  min-width: 3.2rem;
+  min-height: 3.4rem;
+  padding: 0.2rem 0.7rem;
+  border-radius: 0.95rem;
+  border: 2px solid color-mix(in srgb, var(--c) 50%, var(--trait));
+  background: color-mix(in srgb, var(--c) 10%, var(--surface));
+  font-family: var(--ar-titre);
+  font-size: 2rem;
+  line-height: 1.5;
+  color: var(--encre);
+  cursor: pointer;
+}
+.ar-jeux-tuile:hover {
+  border-color: var(--c);
+}
+.ar-jeux-tuile[data-etat="faux"] {
+  border-color: var(--danger);
+  background: color-mix(in srgb, var(--danger) 14%, var(--surface));
+}
+.ar-jeux-grille {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.4rem;
+  width: 100%;
+  max-width: 20rem;
+  padding: 0;
+  list-style: none;
+}
+.ar-jeux-case {
+  display: grid;
+  place-items: center;
+  min-height: 3.2rem;
+  border-radius: 0.85rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+}
+.ar-jeux-case span {
+  font-family: var(--ar-titre);
+  font-size: 1.8rem;
+  line-height: 1.4;
+  color: var(--encre);
+}
+.ar-jeux-case[data-vide] {
+  border: 2px dashed var(--trait);
+  background: transparent;
+}
+.ar-jeux-case[data-actif] {
+  border-color: var(--c);
+  background: color-mix(in srgb, var(--c) 14%, var(--surface));
+}
+.ar-jeux-case[data-etat="juste"] {
+  border-color: var(--succes);
+  background: color-mix(in srgb, var(--succes) 18%, var(--surface));
+}
+.ar-jeux-case[data-etat="faux"] {
+  border-color: var(--danger);
+  background: color-mix(in srgb, var(--danger) 14%, var(--surface));
+}
+.ar-jeux-vide {
+  width: 100%;
+  min-height: 3rem;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--encre-douce);
+  cursor: pointer;
+}
+.ar-jeux-options {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.ar-jeux-options .ar-lec-option {
+  padding-inline: 0.2rem;
+}
+.ar-jeux-options-mots {
+  grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
+}
+.ar-jeux-options-mots .ar-lec-option-arabe {
+  font-size: 1.7rem;
+}
+.ar-jeux-detachees {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.9rem;
+}
+.ar-jeux-detachees span {
+  font-family: var(--ar-titre);
+  font-size: 2.8rem;
+  line-height: 1.5;
+  color: var(--encre);
+}
+.ar-jeux-mot {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 5.2rem;
+  border-bottom: 2px dashed var(--trait);
+  font-family: var(--ar-titre);
+  font-size: 3.2rem;
+  line-height: 1.7;
+  color: var(--encre);
+}
+.ar-jeux-mot[data-fini] {
+  border-bottom: 2px solid var(--succes);
+  color: var(--succes);
+}
+.ar-jeux-mot-vide {
+  color: var(--encre-douce);
+  opacity: 0.6;
+}
+.ar-jeux-reecouter {
+  min-height: 3rem;
+}
+.ar-jeux-etat {
+  min-height: 1.5rem;
+  max-width: 28rem;
+  font-weight: 600;
+  color: var(--encre);
+}
+.ar-jeux-etat[data-etat="juste"] {
+  color: var(--succes);
+}
+.ar-jeux-etat[data-etat="faux"] {
+  color: var(--danger);
+}
+.ar-jeux-bilan {
+  display: grid;
+  justify-items: center;
+  gap: 0.6rem;
+}
+.ar-jeux-bilan-mot {
+  font-weight: 700;
+  color: var(--encre);
+}
+@media (max-width: 380px) {
+  .ar-jeux-place {
+    width: 2.2rem;
+    height: 2.8rem;
+  }
+  .ar-jeux-place span {
+    font-size: 1.4rem;
+  }
+  .ar-jeux-detachees {
+    gap: 0.6rem;
+  }
+  .ar-jeux-mot {
+    font-size: 2.6rem;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ar-jeux-tuile {
+    transition:
+      border-color 0.15s ease,
+      transform 0.1s ease;
+  }
+  .ar-jeux-tuile:active {
+    transform: scale(0.96);
+  }
+  .ar-jeux-tuile[data-etat="faux"] {
+    animation: ar-lec-non 0.35s ease;
+  }
+}
