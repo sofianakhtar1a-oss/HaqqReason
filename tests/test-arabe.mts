@@ -371,6 +371,20 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
     if (p.poids !== "variable") assert.equal(p.poids, lourde ? "lourde" : "legere", `poids : ${l.id}`);
   }
   ok("prononcer juste : 29 lettres, leur son seul, leurs voyelles, les erreurs à éviter et une astuce");
+  // Toutes les syllabes : 28 lignes (la hamza d'abord), lues juste, et jugées par le serveur.
+  const { grille, TOUTES_LES_SYLLABES } = await import("../src/lib/langues/arabe/syllabes");
+  const { evaluerArabe: juge } = await import("../src/lib/langues/arabe/juger");
+  const { translitterer: lu } = await import("../src/lib/langues/arabe/lecture");
+  assert.equal(grille("breves").length, 28);
+  assert.deepEqual(grille("breves").find((l) => l.id === "qaf")!.cellules.map((c) => c.tr), ["qa", "qi", "qu"]);
+  assert.deepEqual(grille("longues").find((l) => l.id === "ya")!.cellules.map((c) => c.tr), ["yā", "yī", "yū"]);
+  assert.deepEqual(grille("tanwin").find((l) => l.id === "ra")!.cellules.map((c) => c.tr), ["ran", "rin", "run"]);
+  assert.deepEqual(grille("seul").find((l) => l.id === "ra")!.cellules.map((c) => c.ar), ["أَرْ".normalize("NFC")]);
+  for (const x of TOUTES_LES_SYLLABES) assert.ok(lu(x).length > 0, x);
+  assert.equal(juge({ mot: "ar:lecture:syllabes:قَ".normalize("NFC"), exercice: "lecture", reponse: "قَ".normalize("NFC") })?.resultat, "juste");
+  assert.equal(juge({ mot: "ar:lecture:syllabes:قَ".normalize("NFC"), exercice: "lecture", reponse: "كَ".normalize("NFC") })?.resultat, "faux");
+  assert.equal(juge({ mot: "ar:lecture:syllabes:كِتَابٌ".normalize("NFC"), exercice: "lecture", reponse: "x" }), null);
+  ok(`syllabes : ${TOUTES_LES_SYLLABES.size} syllabes en quatre grilles, jugées par le serveur`);
 }
 
 /* ---------- Dictionnaire personnel ---------- */

@@ -3233,3 +3233,123 @@
   margin-top: 0.15rem;
   color: var(--c);
 }
+
+/* =====================================================================
+   « Toutes les syllabes » : la grille lettre × voyelle (brèves, longues, tanwīn, son seul).
+   ===================================================================== */
+.ar-syl-sortes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.4rem 0 0.6rem;
+}
+.ar-syl-sorte {
+  min-height: 2.6rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  font-weight: 650;
+  color: var(--encre-douce);
+}
+.ar-syl-sorte[aria-selected="true"] {
+  border-color: var(--c);
+  background: color-mix(in srgb, var(--c) 16%, var(--surface));
+  color: var(--encre);
+}
+.ar-syl-idee {
+  color: var(--encre-douce);
+}
+.ar-syl-outils {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0.8rem 0 1rem;
+}
+.ar-syl-grille {
+  display: grid;
+  gap: 0.4rem;
+  max-width: 34rem;
+  margin: 0 auto;
+}
+.ar-syl-ligne {
+  display: grid;
+  grid-template-columns: 4.4rem repeat(3, minmax(0, 1fr));
+  gap: 0.4rem;
+  align-items: stretch;
+}
+.ar-syl-grille[data-sorte="seul"] .ar-syl-ligne {
+  grid-template-columns: 4.4rem minmax(0, 1fr);
+}
+.ar-syl-entete span {
+  padding: 0.2rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--encre-douce);
+}
+.ar-syl-entete span[data-v="a"] {
+  color: var(--lec-a);
+}
+.ar-syl-entete span[data-v="i"] {
+  color: var(--lec-i);
+}
+.ar-syl-entete span[data-v="u"] {
+  color: var(--lec-u);
+}
+.ar-syl-lettre,
+.ar-syl-case {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 0.05rem;
+  min-height: 3.6rem;
+  padding: 0.25rem;
+  border-radius: 0.9rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+}
+.ar-syl-lettre {
+  background: color-mix(in srgb, var(--c) 10%, var(--surface));
+}
+.ar-syl-lettre span,
+.ar-syl-case span {
+  font-family: var(--ar-titre);
+  font-size: 1.7rem;
+  line-height: 1.35;
+  color: var(--encre);
+}
+.ar-syl-lettre small,
+.ar-syl-case small {
+  font-size: 0.75rem;
+  font-weight: 650;
+  color: var(--encre-douce);
+}
+.ar-syl-case[data-v="a"] span,
+.ar-syl-case[data-v="a"] small {
+  color: var(--lec-a);
+}
+.ar-syl-case[data-v="i"] span,
+.ar-syl-case[data-v="i"] small {
+  color: var(--lec-i);
+}
+.ar-syl-case[data-v="u"] span,
+.ar-syl-case[data-v="u"] small {
+  color: var(--lec-u);
+}
+.ar-syl-grille[data-sorte="seul"] .ar-syl-case span,
+.ar-syl-grille[data-sorte="seul"] .ar-syl-case small {
+  color: var(--encre);
+}
+.ar-syl-case:active,
+.ar-syl-lettre:active {
+  transform: scale(0.97);
+}
+@media (prefers-reduced-motion: reduce) {
+  .ar-syl-case:active,
+  .ar-syl-lettre:active {
+    transform: none;
+  }
+}
