@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Pays et géographie » (264 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Pays et géographie » (266 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_GEOGRAPHIE = themeArUnifie(
@@ -17,6 +17,7 @@ ar:geographie:al-wilayat-al-muttahida | الْوِلَايَاتُ الْمُت�
 ar:geographie:isbaniya | إِسْبَانِيَا | Espagne | n | A1 | isbāniyā | - | تَقَعُ إِسْبَانِيَا فِي جَنُوبِ أُورُبَّا. | L'Espagne se trouve dans le sud de l'Europe.
 ar:geographie:almaniya | أَلْمَانِيَا | Allemagne | n | A1 | almāniyā | - | اللُّغَةُ الرَّسْمِيَّةُ فِي أَلْمَانِيَا هِيَ الْأَلْمَانِيَّةُ. | La langue officielle en Allemagne est l'allemand.
 ar:geographie:italiya | إِيطَالِيَا | Italie | n | A1 | īṭāliyā | - | زَارَتِ الْعَائِلَةُ رُومَا فِي إِيطَالِيَا. | La famille a visité Rome en Italie.
+ar:geographie:al-madina-al-munawwara | الْمَدِينَةُ الْمُنَوَّرَةُ | Médine (la Lumineuse) | n | A1 | al-Madīna al-munawwara | - | الْمَسْجِدُ النَّبَوِيُّ فِي الْمَدِينَةِ الْمُنَوَّرَةِ. | La mosquée du Prophète est à Médine.
 ar:geographie:sharq | شَرْقٌ | est, orient | n | A2 | sharq | - | تُشْرِقُ الشَّمْسُ مِنَ الشَّرْقِ. | Le soleil se lève à l'est.
 ar:geographie:gharb | غَرْبٌ | ouest, occident | n | A2 | gharb | - | تَغْرُبُ الشَّمْسُ فِي الْغَرْبِ. | Le soleil se couche à l'ouest.
 ar:geographie:shamal | شَمَالٌ | nord | n | A2 | shamāl | - | تَهُبُّ الرِّيَاحُ الْبَارِدَةُ مِنَ الشَّمَالِ. | Les vents froids soufflent du nord.
@@ -87,6 +88,7 @@ ar:geographie:al-filibbin | الْفِلِبِّينُ | Philippines | n | A2 | 
 ar:geographie:albaniya | أَلْبَانِيَا | Albanie | n | A2 | albāniyā | - | أَلْبَانِيَا بَلَدٌ صَغِيرٌ فِي أُورُبَّا. | L'Albanie est un petit pays d'Europe.
 ar:geographie:kathib-ramli | كَثِيبٌ رَمْلِيٌّ | dune de sable | n | A2 | kathīb ramlī | كُثْبَانٌ رَمْلِيَّةٌ | صَعِدَ السُّيَّاحُ كَثِيبًا رَمْلِيًّا عَالِيًا. | Les touristes ont escaladé une haute dune de sable.
 ar:geographie:al-quds | الْقُدْسُ | Jérusalem | n | A2 | al-quds | - | الْقُدْسُ مَدِينَةٌ مُقَدَّسَةٌ عِنْدَ الْمُسْلِمِينَ. | Jérusalem est une ville sainte pour les musulmans.
+ar:geographie:ghana | غَانَا | Ghana | n | A2 | ghānā | - | هُوَ مِنْ غَانَا. | Il est du Ghana.
 ar:geographie:mintaqa | مِنْطَقَةٌ | région, zone | n | B1 | minṭaqa | مَنَاطِقُ | هٰذِهِ الْمِنْطَقَةُ جَبَلِيَّةٌ. | Cette région est montagneuse.
 ar:geographie:waqaa | وَقَعَ | se trouver, être situé ; tomber, avoir lieu | v | B1 | waqaʿa | يَقَعُ · وُقُوعٌ | تَقَعُ الْمَدِينَةُ عَلَى الْبَحْرِ. | La ville est située au bord de la mer.
 ar:geographie:sukkan | سُكَّانٌ | habitants, population | n | B1 | sukkān | - | يَزِيدُ عَدَدُ السُّكَّانِ كُلَّ سَنَةٍ. | Le nombre d'habitants augmente chaque année.

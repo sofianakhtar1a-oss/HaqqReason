@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Le travail » (349 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Le travail » (350 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_TRAVAIL = themeArUnifie(
@@ -265,6 +265,7 @@ ar:travail:qabla-al-mawid | قَبْلَ الْمَوْعِدِ | en avance sur 
 ar:travail:ali-al-kafaa | عَالِي الْكَفَاءَةِ | hautement qualifié, très compétent | adj | B2 | ʿālī al-kafāʾa | - | وَظَّفَتِ الشَّرِكَةُ مُهَنْدِسًا عَالِيَ الْكَفَاءَةِ. | L'entreprise a embauché un ingénieur hautement qualifié.
 ar:travail:tasadda-li-mushkila | تَصَدَّى لِمُشْكِلَةٍ | s'attaquer à un problème | expr | B2 | taṣaddā li mushkila | - | تَصَدَّى الْفَرِيقُ لِمُشْكِلَةِ التَّأْخِيرِ. | L'équipe s'est attaquée au problème des retards.
 ar:travail:jadwal-al-munawabat | جَدْوَلُ الْمُنَاوَبَاتِ | tableau de service, planning | n | B2 | jadwal al-munāwabāt | - | عَلَّقَ الْمُدِيرُ جَدْوَلَ الْمُنَاوَبَاتِ عَلَى الْبَابِ. | Le directeur a affiché le planning des services sur la porte.
+ar:travail:aqaba | عَقَبَةٌ | obstacle, difficulté | n | B2 | ʿaqaba | عَقَبَاتٌ | وَاجَهَ الْفَرِيقُ عَقَبَةً كَبِيرَةً. | L'équipe a affronté un gros obstacle.
 ar:travail:awlawiyya | أَوْلَوِيَّةٌ | priorité | n | C1 | awlawiyya | أَوْلَوِيَّاتٌ | لِلدِّرَاسَةِ الْأَوْلَوِيَّةُ عِنْدِي. | Les études sont ma priorité.
 ar:travail:tasrih | تَسْرِيحٌ | licenciement | n | C1 | tasrīḥ | - | أَعْلَنَتِ الشَّرِكَةُ تَسْرِيحَ مِئَةِ عَامِلٍ. | L'entreprise a annoncé le licenciement de cent ouvriers.
 ar:travail:yad-amila | يَدٌ عَامِلَةٌ | main-d'œuvre | n | C1 | yad ʿāmila | أَيْدٍ عَامِلَةٌ | تَحْتَاجُ الْمَصَانِعُ إِلَى أَيْدٍ عَامِلَةٍ مَاهِرَةٍ. | Les usines ont besoin d'une main-d'œuvre qualifiée.

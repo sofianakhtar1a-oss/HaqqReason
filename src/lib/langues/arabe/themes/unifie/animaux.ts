@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Les animaux » (320 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Les animaux » (321 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_ANIMAUX = themeArUnifie(
@@ -22,6 +22,7 @@ ar:animaux:arnab | أَرْنَبٌ | lapin | n | A1 | arnab | أَرَانِب�
 ar:animaux:fil | فِيلٌ | éléphant | n | A1 | fīl | أَفْيَالٌ · فِيَلَةٌ | الْفِيلُ حَيَوَانٌ كَبِيرٌ جِدًّا. | L'éléphant est un très grand animal.
 ar:animaux:hayawan-alif | حَيَوَانٌ أَلِيفٌ | animal de compagnie | n | A1 | ḥayawān alīf | حَيَوَانَاتٌ أَلِيفَةٌ | عِنْدِي حَيَوَانٌ أَلِيفٌ فِي الْبَيْتِ. | J'ai un animal de compagnie à la maison.
 ar:animaux:hadiqa-al-hayawan | حَدِيقَةُ الْحَيَوَانِ | zoo | n | A1 | ḥadīqa al-ḥayawān | حَدَائِقُ الْحَيَوَانِ | زُرْنَا حَدِيقَةَ الْحَيَوَانِ يَوْمَ الْأَحَدِ. | Nous avons visité le zoo dimanche.
+ar:animaux:qitt | قِطٌّ | chat (mâle) | n | A1 | qiṭṭ | قِطَطٌ · قِطَاطٌ | الْقِطُّ يَنَامُ عَلَى الْكُرْسِيِّ. | Le chat dort sur la chaise.
 ar:frequence:hayawan | حَيَوَانٌ | animal | n | A2 | ḥayawān | حَيَوَانَاتٌ | الْأَسَدُ حَيَوَانٌ قَوِيٌّ. | Le lion est un animal fort.
 ar:animaux:dhib | ذِئْبٌ | loup | n | A2 | dhiʾb | ذِئَابٌ | الذِّئْبُ يَعِيشُ فِي الْغَابَةِ. | Le loup vit dans la forêt.
 ar:animaux:far | فَأْرٌ | souris, rat | n | A2 | faʾr | فِئْرَانٌ | يَخَافُ الْفَأْرُ مِنَ الْقِطَّةِ. | La souris a peur du chat.

@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Les verbes de tous les jours » (544 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Les verbes de tous les jours » (554 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_VERBES = themeArUnifie(
@@ -138,6 +138,8 @@ ar:verbes:tamanna-umniyya | تَمَنَّى أُمْنِيَةً | formuler un 
 ar:verbes:halla-mushkila | حَلَّ مُشْكِلَةً | résoudre un problème | expr | A2 | ḥalla mushkila | - | حَلَّ الْمُهَنْدِسُ الْمُشْكِلَةَ بِسُرْعَةٍ. | L'ingénieur a résolu le problème rapidement.
 ar:verbes:badhala-juhdan | بَذَلَ جُهْدًا | faire un effort | expr | A2 | badhala juhdan | - | بَذَلَ الطَّالِبُ جُهْدًا كَبِيرًا قَبْلَ الِامْتِحَانِ. | L'élève a fait un grand effort avant l'examen.
 ar:verbes:asda-nasiha | أَسْدَى نَصِيحَةً | donner des conseils, prodiguer un conseil | expr | A2 | asdā naṣīḥa | - | أَسْدَى إِلَيَّ جَدِّي نَصِيحَةً غَالِيَةً. | Mon grand-père m'a prodigué un précieux conseil.
+ar:verbes:qaada | قَعَدَ | s'asseoir ; rester (assis, sans agir) | v | A2 | qaʿada | يَقْعُدُ · قُعُودٌ | وَقَعَدَ الَّذِينَ كَذَبُوا اللّٰهَ وَرَسُولَهُ. | Et ceux qui ont menti à Allah et à Son messager sont restés (chez eux) (Coran 9:90).
+ar:verbes:rahima | رَحِمَ | faire miséricorde, avoir pitié | v | A2 | raḥima | يَرْحَمُ · رَحْمَةٌ | وَقُلْ رَبِّ ارْحَمْهُمَا. | Et dis : « Seigneur, fais-leur miséricorde » (Coran 17:24).
 ar:verbes:zanna | ظَنَّ | penser, supposer ; prendre pour, tenir pour | v | B1 | ẓanna | يَظُنُّ · ظَنٌّ | ظَنَنْتُ أَنَّ الْبَابَ مَفْتُوحٌ. | J'ai cru que la porte était ouverte.
 ar:verbes:radda | رَدَّ | répondre, rendre | v | B1 | radda | يَرُدُّ · رَدٌّ | رَدَّ الطَّالِبُ عَلَى السُّؤَالِ. | L'élève a répondu à la question.
 ar:frequence:daa | ضَاعَ | se perdre | v | B1 | ḍāʿa | يَضِيعُ · ضَيَاعٌ | ضَاعَ مِفْتَاحِي فِي الْمَدْرَسَةِ. | Ma clé s'est perdue à l'école.
@@ -283,6 +285,8 @@ ar:verbes:marra-ka-al-barq | مَرَّ كَالْبَرْقِ | passer très vi
 ar:verbes:samia-an | سَمِعَ عَنْ | entendre parler de | v | B1 | samiʿa ʿan | يَسْمَعُ · سَمَاعٌ | سَمِعْتُ عَنْ هٰذَا الْكِتَابِ مِنْ صَدِيقِي. | J'ai entendu parler de ce livre par mon ami.
 ar:verbes:baqiya-kharijan | بَقِيَ خَارِجًا | rester dehors | expr | B1 | baqiya khārijan | - | بَقِيَ الْوَلَدُ خَارِجًا لِأَنَّ الْبَابَ كَانَ مُغْلَقًا. | Le garçon est resté dehors parce que la porte était fermée.
 ar:verbes:sarakha-fi-wajh | صَرَخَ فِي وَجْهِ | crier sur, crier au visage de | v | B1 | ṣarakha fī wajh | - | صَرَخَ الْمُعَلِّمُ فِي وَجْهِ الطَّالِبِ. | Le professeur a crié sur l'élève.
+ar:verbes:aqala | عَقَلَ | comprendre, raisonner | v | B1 | ʿaqala | يَعْقِلُ · عَقْلٌ | لَعَلَّكُمْ تَعْقِلُونَ. | afin que vous raisonniez (Coran 12:2).
+ar:verbes:sadaqa | صَدَقَ | dire la vérité, tenir parole | v | B1 | ṣadaqa | يَصْدُقُ · صِدْقٌ | الَّذِي صَدَقَنَا وَعْدَهُ. | Celui qui a tenu Sa promesse envers nous (Coran 39:74).
 ar:frequence:sahula | سَهُلَ | être facile | v | B2 | sahula | يَسْهُلُ · سُهُولَةٌ | سَهُلَ الدَّرْسُ عَلَى الطُّلَّابِ. | La leçon a été facile pour les étudiants.
 ar:frequence:sauba | صَعُبَ | être difficile | v | B2 | ṣaʿuba | يَصْعُبُ · صُعُوبَةٌ | صَعُبَتِ الْمَسْأَلَةُ عَلَى الطُّلَّابِ. | Le problème a été difficile pour les étudiants.
 ar:frequence:nama | نَمَا | croître | v | B2 | namā | يَنْمُو · نُمُوٌّ | نَمَتِ الْأَشْجَارُ بِسُرْعَةٍ. | Les arbres ont poussé vite.
@@ -448,6 +452,10 @@ ar:verbes:amara-wa-naha | أَمَرَ وَنَهَى | mener à la baguette, fa
 ar:verbes:rafaqa-bi | رَفَقَ بِ | y aller doucement avec, ménager | v | B2 | rafaqa bi | يَرْفُقُ · رِفْقٌ | رَفَقَ الرَّاعِي بِالْغَنَمِ. | Le berger a ménagé les moutons.
 ar:verbes:kharaja-li-lahza | خَرَجَ لِلَحْظَةٍ | sortir un instant | expr | B2 | kharaja li laḥẓa | - | خَرَجَ أَبِي لِلَحْظَةٍ ثُمَّ عَادَ. | Mon père est sorti un instant puis il est revenu.
 ar:verbes:thaqaba | ثَقَبَ | faire un trou, percer | v | B2 | thaqaba | يَثْقُبُ · ثَقْبٌ | ثَقَبَ الْعَامِلُ الْحَائِطَ بِالْمِثْقَابِ. | L'ouvrier a percé le mur avec la perceuse.
+ar:verbes:hasiba | حَسِبَ | penser, croire, supposer | v | B2 | ḥasiba | يَحْسَبُ · حُسْبَانٌ | يَحْسَبُ أَنَّ مَالَهُ أَخْلَدَهُ. | Il croit que sa richesse l'a rendu immortel (Coran 104:3).
+ar:verbes:hayiya | حَيِيَ | vivre | v | B2 | ḥayiya | يَحْيَا · حَيَاةٌ | ثُمَّ لَا يَمُوتُ فِيهَا وَلَا يَحْيَى. | Puis il n'y mourra pas et n'y vivra pas (Coran 87:13).
+ar:verbes:amina | أَمِنَ | être en sécurité, être à l'abri | v | B2 | amina | يَأْمَنُ · أَمْنٌ | أَفَأَمِنَ أَهْلُ الْقُرَى؟ | Les gens des cités se croient-ils donc à l'abri (Coran 7:97) ?
+ar:verbes:qahara | قَهَرَ | vaincre, dominer, accabler | v | B2 | qahara | يَقْهَرُ · قَهْرٌ | قَهَرَ الْجَيْشُ الْعَدُوَّ. | L'armée a vaincu l'ennemi.
 ar:frequence:raqa | رَاقَ | plaire, être limpide | v | C1 | rāqa | يَرُوقُ | رَاقَنِي مَنْظَرُ الْبَحْرِ. | La vue de la mer m'a plu.
 ar:frequence:raja-esperer | رَجَا | espérer, prier | v | C1 | rajā | يَرْجُو · رَجَاءٌ | نَرْجُو مِنَ اللّٰهِ الشِّفَاءَ. | Nous espérons de Dieu la guérison.
 ar:frequence:zalla-glisser | زَلَّ | glisser, faire un faux pas | v | C1 | zalla | يَزِلُّ · زَلَلٌ | زَلَّتْ قَدَمُ الرَّجُلِ عَلَى الْجَلِيدِ. | Le pied de l'homme a glissé sur la glace.
@@ -518,13 +526,15 @@ ar:verbes:lajaa-ila | لَجَأَ إِلَى | se rabattre sur, recourir à | v
 ar:verbes:mada-quduma | مَضَى قُدُمًا | aller de l'avant | expr | C1 | maḍā qudumā | - | مَضَى الْفَرِيقُ قُدُمًا فِي تَنْفِيذِ الْخُطَّةِ. | L'équipe est allée de l'avant dans l'exécution du plan.
 ar:verbes:saa-ila | سَعَى إِلَى | chercher à obtenir, s'efforcer d'obtenir | v | C1 | saʿā ilā | يَسْعَى · سَعْيٌ | سَعَى الشَّابُّ إِلَى مَنْصِبٍ مُهِمٍّ. | Le jeune homme a cherché à obtenir un poste important.
 ar:verbes:laka | لَاكَ | rabâcher, ressasser (lit. mâchonner) | v | C1 | lāka | يَلُوكُ · لَوْكٌ | لَاكَ الْخَطِيبُ الْفِكْرَةَ نَفْسَهَا مِرَارًا. | L'orateur a rabâché la même idée à maintes reprises.
-ar:verbes:hashara | حَشَرَ | coincer, entasser | v | C1 | ḥashara | يَحْشُرُ · حَشْرٌ | حَشَرَ الْوَلَدُ الْكُتُبَ فِي الْحَقِيبَةِ. | Le garçon a coincé les livres dans le cartable.
+ar:verbes:hashara | حَشَرَ | coincer, entasser ; rassembler (pour le Jugement) | v | C1 | ḥashara | يَحْشُرُ · حَشْرٌ | حَشَرَ الْوَلَدُ الْكُتُبَ فِي الْحَقِيبَةِ. | Le garçon a coincé les livres dans le cartable.
 ar:verbes:kana-bi-amass-al-haja-ila | كَانَ بِأَمَسِّ الْحَاجَةِ إِلَى | avoir grand besoin de | expr | C1 | kāna bi amass al-ḥāja ilā | - | كَانَ الْمَرِيضُ بِأَمَسِّ الْحَاجَةِ إِلَى الرَّاحَةِ. | Le malade avait grand besoin de repos.
 ar:verbes:ada-adrajah | عَادَ أَدْرَاجَهُ | rebrousser chemin | expr | C1 | ʿāda adrājah | - | عَادَ الْمُسَافِرُ أَدْرَاجَهُ لِأَنَّ الطَّرِيقَ مَقْطُوعٌ. | Le voyageur a rebroussé chemin parce que la route était coupée.
 ar:verbes:nafada-al-ghubar-an | نَفَضَ الْغُبَارَ عَنْ | dépoussiérer, ressortir de l'oubli | expr | C1 | nafaḍa al-ghubār ʿan | - | نَفَضَ الْبَاحِثُ الْغُبَارَ عَنْ مَخْطُوطٍ قَدِيمٍ. | Le chercheur a dépoussiéré un vieux manuscrit.
 ar:verbes:wajada-bada-bahth | وَجَدَ بَعْدَ بَحْثٍ | dénicher, trouver après des recherches | expr | C1 | wajada baʿda baḥth | - | وَجَدْتُ بَعْدَ بَحْثٍ كِتَابًا نَادِرًا فِي السُّوقِ. | J'ai fini par dénicher un livre rare au marché.
 ar:verbes:asha-hayat-at-taraf | عَاشَ حَيَاةَ التَّرَفِ | mener la grande vie | expr | C1 | ʿāsha ḥayāt at-taraf | - | عَاشَ الْأَمِيرُ حَيَاةَ التَّرَفِ فِي قَصْرِهِ. | L'émir a mené la grande vie dans son palais.
 ar:verbes:arada-ala | عَرَضَ عَلَى | soumettre (une idée) à, proposer à | v | C1 | ʿaraḍa ʿalā | يَعْرِضُ · عَرْضٌ | عَرَضَ الْمُوَظَّفُ الْفِكْرَةَ عَلَى الْمُدِيرِ. | L'employé a soumis l'idée au directeur.
+ar:verbes:khalada | خَلَدَ | demeurer éternellement | v | C1 | khalada | يَخْلُدُ · خُلُودٌ | يَخْلُدُ الْمُؤْمِنُونَ فِي الْجَنَّةِ. | Les croyants demeurent éternellement au Paradis.
+ar:verbes:baria | بَرِئَ | être innocent, être quitte de | v | C1 | bariʾa | يَبْرَأُ · بَرَاءَةٌ | بَرِئَ الْمُتَّهَمُ مِنَ التُّهْمَةِ. | L'accusé a été innocenté de l'accusation.
 ar:frequence:jamula | جَمُلَ | être beau | v | C2 | jamula | يَجْمُلُ · جَمَالٌ | جَمُلَتِ الْحَدِيقَةُ فِي الرَّبِيعِ. | Le jardin est devenu beau au printemps.
 ar:frequence:sanaha | سَنَحَ | se présenter (occasion) | v | C2 | sanaḥa | يَسْنَحُ · سُنُوحٌ | كُلَّمَا سَنَحَتِ الْفُرْصَةُ زُرْتُ جَدَّتِي. | Chaque fois que l'occasion s'est présentée, j'ai rendu visite à ma grand-mère.
 ar:frequence:shataba | شَطَبَ | rayer, biffer ; radier | v | C2 | shaṭaba | يَشْطُبُ · شَطْبٌ | شَطَبَ الْمُعَلِّمُ الْكَلِمَةَ الْخَاطِئَةَ. | Le professeur a rayé le mot erroné.

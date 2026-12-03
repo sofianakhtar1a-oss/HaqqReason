@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Le corps » (328 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Le corps » (329 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_CORPS = themeArUnifie(
@@ -209,6 +209,7 @@ ar:corps:ahmar-ash-shar | أَحْمَرُ الشَّعْرِ | roux | adj | B2 
 ar:corps:qallaba-aynayhi | قَلَّبَ عَيْنَيْهِ | lever les yeux au ciel | expr | B2 | qallaba ʿaynayhi | - | قَلَّبَتِ الْبِنْتُ عَيْنَيْهَا ضَجَرًا. | La fille a levé les yeux au ciel d'agacement.
 ar:corps:aqada-dhiraayhi | عَقَدَ ذِرَاعَيْهِ | croiser les bras | expr | B2 | ʿaqada dhirāʿayhi | - | عَقَدَ الْحَارِسُ ذِرَاعَيْهِ عَلَى صَدْرِهِ. | Le gardien a croisé les bras sur sa poitrine.
 ar:corps:hamhama | هَمْهَمَةٌ | murmure, marmonnement | n | B2 | hamhama | هَمْهَمَاتٌ | سَمِعْنَا هَمْهَمَةً خَافِتَةً فِي الْغُرْفَةِ. | Nous avons entendu un murmure faible dans la pièce.
+ar:corps:tathaub | تَثَاؤُبٌ | bâillement | n | B2 | tathāʾub | تَثَاؤُبَاتٌ | غَلَبَنِي التَّثَاؤُبُ فِي الدَّرْسِ. | Le bâillement m'a gagné pendant le cours.
 ar:frequence:irtajafa | اِرْتَجَفَ | trembler | v | C1 | irtajafa | يَرْتَجِفُ · اِرْتِجَافٌ | اِرْتَجَفَ الطِّفْلُ مِنَ الْبَرْدِ. | L'enfant a tremblé de froid.
 ar:frequence:hams | هَمْسٌ | chuchotement | n | C1 | hams | - | سَمِعْتُ هَمْسًا خَلْفَ الْبَابِ. | J'ai entendu un chuchotement derrière la porte.
 ar:frequence:asmar | أَسْمَرُ | brun, basané | adj | C1 | asmar | سَمْرَاءُ · سُمْرٌ | الْوَلَدُ أَسْمَرُ وَشَعْرُهُ أَسْوَدُ. | Le garçon est brun et ses cheveux sont noirs.

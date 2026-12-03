@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Les mots du Coran » (64 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Les mots du Coran » (99 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_CORAN = themeArUnifie(
@@ -38,6 +38,10 @@ ar:coran:rasul | رَسُولٌ | messager | n | A2 | rasūl | رُسُلٌ | و
 ar:coran:janna | جَنَّةٌ | paradis, jardin | n | A2 | janna | جَنَّاتٌ | الْمُؤْمِنُ يَرْجُو الْجَنَّةَ. | Le croyant espère le paradis.
 ar:coran:shakara | شَكَرَ | remercier | v | A2 | shakara | يَشْكُرُ · شُكْرٌ | شَكَرَ الْوَلَدُ أُمَّهُ. | Le garçon a remercié sa mère.
 ar:coran:sabara | صَبَرَ | être patient, endurer | v | A2 | ṣabara | يَصْبِرُ · صَبْرٌ | صَبَرَ الْمَرِيضُ عَلَى الْأَلَمِ. | Le malade a enduré la douleur avec patience.
+ar:coran:ar-rahman | الرَّحْمٰنُ | Le Tout Miséricordieux (l'un des noms d'Allah) | n | A2 | ar-raḥmān | - | الرَّحْمٰنُ عَلَى الْعَرْشِ اسْتَوَى. | Le Tout Miséricordieux s'est établi sur le Trône (Coran 20:5).
+ar:coran:alam | أَعْلَمُ | plus savant, qui sait mieux | adj | A2 | aʿlam | - | اللّٰهُ أَعْلَمُ بِمَا تَعْمَلُونَ. | Allah sait mieux ce que vous faites (Coran 22:68).
+ar:coran:aqrab | أَقْرَبُ | plus proche | adj | A2 | aqrab | - | وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنْكُمْ. | Et Nous sommes plus proches de lui que vous (Coran 56:85).
+ar:coran:dar | دَارٌ | demeure, maison ; séjour | n | A2 | dār | دُورٌ · دِيَارٌ | لَهُمْ دَارُ السَّلَامِ عِنْدَ رَبِّهِمْ. | Ils auront la demeure de la paix auprès de leur Seigneur (Coran 6:127).
 ar:coran:nafs | نَفْسٌ | âme, soi-même | n | B1 | nafs | نُفُوسٌ · أَنْفُسٌ | عَرَفَ الرَّجُلُ نَفْسَهُ. | L'homme s'est connu lui-même.
 ar:coran:dhakara | ذَكَرَ | mentionner, rappeler | v | B1 | dhakara | يَذْكُرُ · ذِكْرٌ | ذَكَرَ الْمُعَلِّمُ دَرْسَ الْأَمْسِ. | Le maître a rappelé la leçon d'hier.
 ar:coran:adl | عَدْلٌ | justice, équité | n | B1 | ʿadl | - | الْعَدْلُ أَسَاسُ الْحُكْمِ. | La justice est le fondement du pouvoir.
@@ -52,6 +56,15 @@ ar:coran:batil | بَاطِلٌ | faux, vain ; fausseté, vanité ; non valide, 
 ar:coran:ajr | أَجْرٌ | récompense, salaire | n | B1 | ajr | أُجُورٌ | يَأْخُذُ الْعَامِلُ أَجْرَهُ فِي نِهَايَةِ الشَّهْرِ. | L'ouvrier reçoit son salaire à la fin du mois.
 ar:coran:rahma | رَحْمَةٌ | miséricorde | n | B1 | raḥma | - | فِي قَلْبِ الْأُمِّ رَحْمَةٌ. | Il y a de la miséricorde dans le cœur de la mère.
 ar:coran:arsala | أَرْسَلَ | envoyer | v | B1 | arsala | يُرْسِلُ · إِرْسَالٌ | أَرْسَلَ الْأَبُ رِسَالَةً إِلَى ابْنِهِ. | Le père a envoyé une lettre à son fils.
+ar:coran:sami | سَمِيعٌ | qui entend tout, audient | adj | B1 | samīʿ | - | فَإِنَّ اللّٰهَ سَمِيعٌ عَلِيمٌ. | Allah est Audient et Omniscient (Coran 2:227).
+ar:coran:qadir | قَدِيرٌ | omnipotent, capable de tout | adj | B1 | qadīr | - | وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. | Et Il est capable de toute chose (Coran 67:1).
+ar:coran:aliyy | عَلِيٌّ | élevé, très haut | adj | B1 | ʿalī | عَلِيَّةٌ | وَهُوَ الْعَلِيُّ الْعَظِيمُ. | Et Il est le Très Haut, l'Immense (Coran 2:255).
+ar:coran:ashadd | أَشَدُّ | plus fort, plus dur, plus intense | adj | B1 | ashadd | - | فَأَهْلَكْنَا أَشَدَّ مِنْهُمْ بَطْشًا. | Nous avons anéanti des gens plus redoutables qu'eux par leur force (Coran 43:8).
+ar:coran:sawa | سَوَاءٌ | pareil, égal, indifférent | adj | B1 | sawāʾ | - | الْأَمْرَانِ عِنْدِي سَوَاءٌ. | Les deux choses sont égales pour moi.
+ar:coran:wayl | وَيْلٌ | malheur, perdition | n | B1 | wayl | - | وَيْلٌ لِلْمُطَفِّفِينَ. | Malheur à ceux qui trichent sur la mesure (Coran 83:1) !
+ar:coran:yawmaidhin | يَوْمَئِذٍ | ce jour-là | adv | B1 | yawmaʾidhin | - | وُجُوهٌ يَوْمَئِذٍ نَاضِرَةٌ. | Ce jour-là, des visages seront radieux (Coran 75:22).
+ar:coran:mubin | مُبِينٌ | clair, évident | adj | B1 | mubīn | - | بِلِسَانٍ عَرَبِيٍّ مُبِينٍ. | en une langue arabe claire (Coran 26:195).
+ar:coran:ithm | إِثْمٌ | péché, faute grave | n | B1 | ithm | آثَامٌ | أَخَذَتْهُ الْعِزَّةُ بِالْإِثْمِ. | l'orgueil le pousse au péché (Coran 2:206).
 ar:coran:taqwa | تَقْوَى | piété, crainte révérencielle de Dieu | n | B2 | taqwā | - | يَجْمَعُ الرَّجُلُ الصَّالِحُ بَيْنَ التَّقْوَى وَالْعِلْمِ. | L'homme vertueux allie la piété et le savoir.
 ar:coran:sirat | صِرَاطٌ | chemin droit, voie | n | B2 | ṣirāṭ | - | سَارَ الرَّجُلُ عَلَى صِرَاطٍ مُسْتَقِيمٍ. | L'homme a marché sur un chemin droit.
 ar:coran:ittaqa | اِتَّقَى | craindre Dieu, se prémunir | v | B2 | ittaqā | يَتَّقِي · اِتِّقَاءٌ | اِتَّقَى التَّاجِرُ اللّٰهَ فِي بَيْعِهِ. | Le commerçant a craint Dieu dans ses ventes.
@@ -65,11 +78,33 @@ ar:frequence:lawh | لَوْحٌ | tablette, planche | n | B2 | lawḥ | أَل�
 ar:frequence:mata-biens | مَتَاعٌ | biens, jouissance, marchandise | n | B2 | matāʿ | أَمْتِعَةٌ | حَمَلَ الْمُسَافِرُ مَتَاعَهُ إِلَى الْقِطَارِ. | Le voyageur a porté ses bagages jusqu'au train.
 ar:frequence:bashara-bonne | بَشَارَةٌ | bonne nouvelle | n | B2 | bashāra | بَشَائِرُ | سَمِعْنَا بَشَارَةَ النَّجَاحِ. | Nous avons entendu la bonne nouvelle de la réussite.
 ar:frequence:uswa | أُسْوَةٌ | exemple, modèle | n | B2 | uswa | - | لَكُمْ فِي رَسُولِ اللّٰهِ أُسْوَةٌ حَسَنَةٌ. | Vous avez dans le Messager de Dieu un bel exemple.
+ar:coran:shakur | شَكُورٌ | très reconnaissant (Allah : qui récompense généreusement) | adj | B2 | shakūr | - | وَاللّٰهُ شَكُورٌ حَلِيمٌ. | Allah est Très Reconnaissant et Longanime (Coran 64:17).
+ar:coran:tawwab | تَوَّابٌ | qui accueille sans cesse le repentir (Allah) ; très repentant (homme) | adj | B2 | tawwāb | تَوَّابُونَ | وَأَنَّ اللّٰهَ تَوَّابٌ حَكِيمٌ. | et qu'Allah est très prompt à accueillir le repentir, et sage (Coran 24:10).
+ar:coran:hafiz | حَفِيظٌ | gardien, qui veille et préserve | adj | B2 | ḥafīẓ | - | إِنِّي حَفِيظٌ عَلِيمٌ. | Je suis un gardien avisé (Coran 12:55).
+ar:coran:ahaqq | أَحَقُّ | plus en droit, plus digne | adj | B2 | aḥaqq | - | وَاللّٰهُ وَرَسُولُهُ أَحَقُّ أَنْ يُرْضُوهُ. | Allah et Son messager sont plus dignes d'être satisfaits (Coran 9:62).
+ar:coran:azlam | أَظْلَمُ | plus injuste | adj | B2 | aẓlam | - | إِنَّهُمْ كَانُوا هُمْ أَظْلَمَ وَأَطْغَى. | Eux étaient plus injustes et plus rebelles (Coran 53:52).
+ar:coran:ahda | أَهْدَى | mieux guidé, plus droit | adj | B2 | ahdā | - | أَعْلَمُ بِمَنْ هُوَ أَهْدَى سَبِيلًا. | sait mieux qui est le mieux guidé dans sa voie (Coran 17:84).
+ar:coran:awla | أَوْلَى | plus proche, plus digne (de), prioritaire | adj | B2 | awlā | - | النَّبِيُّ أَوْلَى بِالْمُؤْمِنِينَ مِنْ أَنْفُسِهِمْ. | Le Prophète a plus de droit sur les croyants qu'ils n'en ont sur eux-mêmes (Coran 33:6).
+ar:coran:naam | نَعَمٌ | bétail (chameaux, bovins, ovins) | n | B2 | naʿam | أَنْعَامٌ | وَالْأَنْعَامَ خَلَقَهَا لَكُمْ. | Et le bétail, Il l'a créé pour vous (Coran 16:5).
+ar:coran:siraj | سِرَاجٌ | lampe, flambeau | n | B2 | sirāj | سُرُجٌ | وَجَعَلَ الشَّمْسَ سِرَاجًا. | et Il a fait du soleil une lampe (Coran 71:16).
+ar:coran:ajmaun | أَجْمَعُونَ | tous ensemble, tous sans exception | adj | B2 | ajmaʿūn | أَجْمَعِينَ | وَجُنُودُ إِبْلِيسَ أَجْمَعُونَ. | et toutes les armées d'Iblis (Coran 26:95).
+ar:coran:musamma | مُسَمًّى | fixé, déterminé (un terme fixé) | adj | B2 | musammā | - | إِلَى أَجَلٍ مُسَمًّى. | jusqu'à un terme fixé (Coran 22:33).
+ar:coran:jahim | جَحِيمٌ | enfer, brasier | n | B2 | jaḥīm | - | لَتَرَوُنَّ الْجَحِيمَ. | Vous verrez certes la Fournaise (Coran 102:6) !
+ar:coran:junah | جُنَاحٌ | faute, blâme (« il n'y a pas de mal à… ») | n | B2 | junāḥ | - | لَيْسَ عَلَيْكُمْ جُنَاحٌ. | Il n'y a pas de blâme sur vous (Coran 24:29).
+ar:coran:makara | مَكَرَ | comploter, user de ruse | v | B2 | makara | يَمْكُرُ · مَكْرٌ | وَقَدْ مَكَرَ الَّذِينَ مِنْ قَبْلِهِمْ. | Ceux d'avant eux ont déjà comploté (Coran 13:42).
+ar:coran:gharra | غَرَّ | tromper, leurrer | v | B2 | gharra | يَغُرُّ · غُرُورٌ | فَلَا تَغُرَّنَّكُمُ الْحَيَاةُ الدُّنْيَا. | Que la vie d'ici-bas ne vous trompe donc pas (Coran 35:5) !
+ar:coran:bagha | بَغَى | vouloir, rechercher ; se rebeller | v | B2 | baghā | يَبْغِي · بَغْيٌ | لَا يَبْغُونَ عَنْهَا حِوَلًا. | Ils ne voudront pas en être déplacés (Coran 18:108).
 ar:frequence:furqan | فُرْقَانٌ | critère de discernement | n | C1 | furqān | - | الْفُرْقَانُ اِسْمٌ مِنْ أَسْمَاءِ الْقُرْآنِ. | Al-Furqān est l'un des noms du Coran.
 ar:frequence:kayd | كَيْدٌ | ruse, machination | n | C1 | kayd | كُيُودٌ | كَيْدُ الشَّيْطَانِ ضَعِيفٌ. | La ruse de Satan est faible.
 ar:frequence:malakut | مَلَكُوتٌ | royaume (céleste) | n | C1 | malakūt | - | تَأَمَّلَ فِي مَلَكُوتِ السَّمَاوَاتِ وَالْأَرْضِ. | Il a médité sur le royaume des cieux et de la terre.
 ar:frequence:nadhir | نَذِيرٌ | avertisseur | n | C1 | nadhīr | نُذُرٌ | كَانَ النَّبِيُّ بَشِيرًا وَنَذِيرًا. | Le Prophète était un annonciateur de bonne nouvelle et un avertisseur.
 ar:frequence:nasir | نَصِيرٌ | allié, défenseur | n | C1 | naṣīr | أَنْصَارٌ | اللّٰهُ نِعْمَ الْمَوْلَى وَنِعْمَ النَّصِيرُ. | Dieu est le meilleur protecteur et le meilleur défenseur.
 ar:frequence:waid | وَعِيدٌ | menace | n | C1 | waʿīd | - | لَمْ يَخَفْ مِنْ وَعِيدِ الْعَدُوِّ. | Il n'a pas craint la menace de l'ennemi.
+ar:coran:ala | آلَاءٌ | bienfaits, faveurs (pluriel) | n | C1 | ālāʾ | - | فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ؟ | Lequel donc des bienfaits de votre Seigneur niez-vous, vous deux (Coran 55:13) ?
+ar:coran:mala | مَلَأٌ | notables, élite (d'un peuple) | n | C1 | malaʾ | - | قَالَ الْمَلَأُ مِنْ قَوْمِهِ. | Les notables de son peuple dirent (Coran 7:60).
+ar:coran:fasaqa | فَسَقَ | transgresser, s'écarter de l'obéissance | v | C1 | fasaqa | يَفْسُقُ · فِسْقٌ | فَفَسَقَ عَنْ أَمْرِ رَبِّهِ. | Il s'écarta alors de l'ordre de son Seigneur (Coran 18:50).
+ar:coran:basura | بَصُرَ | voir, discerner | v | C1 | baṣura | يَبْصُرُ · بَصَرٌ | قَالَ بَصُرْتُ بِمَا لَمْ يَبْصُرُوا بِهِ. | Il dit : « J'ai vu ce qu'ils n'ont pas vu » (Coran 20:96).
+ar:coran:wazara | وَزَرَ | porter (un fardeau), être chargé | v | C1 | wazara | يَزِرُ · وِزْرٌ | أَلَّا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَى. | Nul ne portera le fardeau d'autrui (Coran 53:38).
+ar:coran:hamim | حَمِيمٌ | eau bouillante (de l'Enfer) | n | C1 | ḥamīm | - | يُصَبُّ مِنْ فَوْقِ رُءُوسِهِمُ الْحَمِيمُ. | L'eau bouillante sera déversée sur leurs têtes (Coran 22:19).
 `,
 );

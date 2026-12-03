@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Les verbes, plus loin » (974 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Les verbes, plus loin » (1000 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_VERBES_PLUS = themeArUnifie(
@@ -221,6 +221,7 @@ ar:verbes-plus:abtaa | أَبْطَأَ | ralentir, aller lentement | v | A2 | a
 ar:verbes-plus:arjaa | أَرْجَعَ | remettre, renvoyer | v | A2 | arjaʿa | يُرْجِعُ · إِرْجَاعٌ | أَرْجَعْتُ الْكِتَابَ إِلَى الرَّفِّ. | J'ai remis le livre sur l'étagère.
 ar:verbes-plus:itana-bi | اِعْتَنَى بِ | s'occuper de, prendre soin de | v | A2 | iʿtanā bi | يَعْتَنِي · اِعْتِنَاءٌ | تَعْتَنِي الْأُمُّ بِأَطْفَالِهَا. | La mère s'occupe de ses enfants.
 ar:verbes-plus:ittakhadha-khiyaran | اِتَّخَذَ خِيَارًا | faire un choix | expr | A2 | ittakhadha khiyāran | - | اِتَّخَذَتِ الْبِنْتُ خِيَارًا صَائِبًا. | La fille a fait un bon choix.
+ar:verbes-plus:anzala | أَنْزَلَ | faire descendre, révéler | v | A2 | anzala | يُنْزِلُ · إِنْزَالٌ | مَا أَنْزَلْنَا عَلَيْكَ الْقُرْآنَ لِتَشْقَى. | Nous ne t'avons pas révélé le Coran pour que tu sois malheureux (Coran 20:2).
 ar:verbes-plus:qaddama | قَدَّمَ | présenter, offrir | v | B1 | qaddama | يُقَدِّمُ · تَقْدِيمٌ | قَدَّمَ الْمُضِيفُ الشَّايَ إِلَى الضُّيُوفِ. | L'hôte a servi le thé aux invités.
 ar:verbes-plus:istataa | اِسْتَطَاعَ | pouvoir, être capable | v | B1 | istaṭāʿa | يَسْتَطِيعُ · اِسْتِطَاعَةٌ | لَا أَسْتَطِيعُ أَنْ أَحْمِلَ الْحَقِيبَةَ. | Je ne peux pas porter le sac.
 ar:verbes-plus:shahada | شَاهَدَ | regarder, observer | v | B1 | shāhada | يُشَاهِدُ · مُشَاهَدَةٌ | شَاهَدَ الْأَطْفَالُ الْبَحْرَ. | Les enfants ont regardé la mer.
@@ -436,6 +437,13 @@ ar:verbes-plus:taawwada | تَعَوَّدَ | s'habituer à | v | B1 | taʿawwa
 ar:verbes-plus:intaha-bi | اِنْتَهَى بِ | finir par, se terminer par | v | B1 | intahā bi | يَنْتَهِي · اِنْتِهَاءٌ | اِنْتَهَى النِّقَاشُ بِاتِّفَاقٍ بَيْنَ الطَّرَفَيْنِ. | La discussion s'est terminée par un accord entre les deux parties.
 ar:verbes-plus:intazara-qalilan | اِنْتَظَرَ قَلِيلًا | attendre un instant | expr | B1 | intaẓara qalīlan | - | اِنْتَظَرْتُ قَلِيلًا ثُمَّ دَخَلْتُ. | J'ai attendu un instant puis je suis entré.
 ar:verbes-plus:abada-an | أَبْعَدَ عَنْ | tenir à l'écart de, éloigner de | v | B1 | abʿada ʿan | يُبْعِدُ · إِبْعَادٌ | أَبْعَدَتِ الْأُمُّ أَطْفَالَهَا عَنِ النَّارِ. | La mère a tenu ses enfants à l'écart du feu.
+ar:verbes-plus:aflaha | أَفْلَحَ | réussir, être heureux | v | B1 | aflaḥa | يُفْلِحُ · إِفْلَاحٌ | قَدْ أَفْلَحَ الْمُؤْمِنُونَ. | Bienheureux sont les croyants (Coran 23:1) !
+ar:verbes-plus:ahalla | أَحَلَّ | rendre licite, permettre | v | B1 | aḥalla | يُحِلُّ · إِحْلَالٌ | لَا تُحَرِّمُوا طَيِّبَاتِ مَا أَحَلَّ اللّٰهُ لَكُمْ. | N'interdisez pas les bonnes choses qu'Allah vous a rendues licites (Coran 5:87).
+ar:verbes-plus:adalla | أَضَلَّ | égarer, faire dévier | v | B1 | aḍalla | يُضِلُّ · إِضْلَالٌ | وَأَضَلَّ فِرْعَوْنُ قَوْمَهُ وَمَا هَدَى. | Pharaon égara son peuple et ne le guida pas (Coran 20:79).
+ar:verbes-plus:tafakkara | تَفَكَّرَ | réfléchir | v | B1 | tafakkara | يَتَفَكَّرُ · تَفَكُّرٌ | إِنَّ فِي ذٰلِكَ لَآيَةً لِقَوْمٍ يَتَفَكَّرُونَ. | Il y a en cela un signe pour des gens qui réfléchissent (Coran 16:11).
+ar:verbes-plus:sabbaha | سَبَّحَ | glorifier (Allah) | v | B1 | sabbaḥa | يُسَبِّحُ · تَسْبِيحٌ | سَبَّحَ لِلّٰهِ مَا فِي السَّمٰوَاتِ وَالْأَرْضِ. | Ce qui est dans les cieux et sur la terre glorifie Allah (Coran 57:1).
+ar:verbes-plus:nazzala | نَزَّلَ | faire descendre (progressivement), révéler | v | B1 | nazzala | يُنَزِّلُ · تَنْزِيلٌ | نَزَّلَ عَلَيْكَ الْكِتَابَ بِالْحَقِّ. | Il a fait descendre sur toi le Livre avec la vérité (Coran 3:3).
+ar:verbes-plus:ata-2 | آتَى | donner, accorder | v | B1 | ātā | يُؤْتِي · إِيتَاءٌ | وَآتَى الْمَالَ عَلَى حُبِّهِ. | et donne le bien malgré son attachement à lui (Coran 2:177).
 ar:verbes-plus:naqasha | نَاقَشَ | discuter (d'un sujet) | v | B2 | nāqasha | يُنَاقِشُ · مُنَاقَشَةٌ | نَاقَشَ الطُّلَّابُ الْمَوْضُوعَ. | Les élèves ont débattu du sujet.
 ar:travail:waqqaa | وَقَّعَ | signer | v | B2 | waqqaʿa | يُوَقِّعُ · تَوْقِيعٌ | وَقَّعَ الْمُدِيرُ الْعَقْدَ. | Le directeur a signé le contrat.
 ar:verbes-plus:istafada | اِسْتَفَادَ | profiter, tirer profit | v | B2 | istafāda | يَسْتَفِيدُ · اِسْتِفَادَةٌ | اِسْتَفَادَ الطُّلَّابُ مِنَ الدَّرْسِ. | Les élèves ont profité de la leçon.
@@ -702,6 +710,20 @@ ar:verbes-plus:ikhtara-al-ishtirak | اِخْتَارَ الِاشْتِرَاك
 ar:verbes-plus:tatawala-ala | تَطَاوَلَ عَلَى | répondre avec insolence à, manquer de respect à | v | B2 | taṭāwala ʿalā | يَتَطَاوَلُ · تَطَاوُلٌ | تَطَاوَلَ الْوَلَدُ عَلَى مُعَلِّمِهِ بِكَلَامٍ جَارِحٍ. | Le garçon a répondu avec insolence à son professeur par des paroles blessantes.
 ar:verbes-plus:inkharata-fi | اِنْخَرَطَ فِي | entrer dans (un jeu, un groupe), s'engager dans | v | B2 | inkharaṭa fī | يَنْخَرِطُ · اِنْخِرَاطٌ | اِنْخَرَطَ الْوَلَدُ فِي اللَّعِبِ مَعَ أَصْدِقَائِهِ. | Le garçon est entré dans le jeu avec ses amis.
 ar:verbes-plus:hadhdhara-min | حَذَّرَ مِنْ | avertir de, mettre en garde contre | v | B2 | ḥadhdhara min | يُحَذِّرُ · تَحْذِيرٌ | حَذَّرَ الطَّبِيبُ الْمَرِيضَ مِنَ التَّدْخِينِ. | Le médecin a mis le malade en garde contre le tabac.
+ar:verbes-plus:nabbaa | نَبَّأَ | informer, annoncer | v | B2 | nabbaʾa | يُنَبِّئُ · تَنْبِئَةٌ | ثُمَّ يُنَبِّئُكُمْ بِمَا كُنْتُمْ تَعْمَلُونَ. | Puis Il vous informera de ce que vous faisiez (Coran 6:60).
+ar:verbes-plus:absara | أَبْصَرَ | voir, observer | v | B2 | abṣara | يُبْصِرُ · إِبْصَارٌ | وَأَبْصِرْهُمْ فَسَوْفَ يُبْصِرُونَ. | Observe-les : ils verront bientôt (Coran 37:175).
+ar:verbes-plus:atamma | أَتَمَّ | achever, accomplir | v | B2 | atamma | يُتِمُّ · إِتْمَامٌ | فَإِنْ أَتْمَمْتَ عَشْرًا فَمِنْ عِنْدِكَ. | Si tu en accomplis dix, cela viendra de toi (Coran 28:27).
+ar:verbes-plus:adhaqa | أَذَاقَ | faire goûter | v | B2 | adhāqa | يُذِيقُ · إِذَاقَةٌ | وَإِذَا أَذَقْنَا النَّاسَ رَحْمَةً فَرِحُوا بِهَا. | Quand Nous faisons goûter une miséricorde aux gens, ils s'en réjouissent (Coran 30:36).
+ar:verbes-plus:ara | أَرَى | faire voir, montrer | v | B2 | arā | يُرِي · إِرَاءَةٌ | رَبِّ أَرِنِي كَيْفَ تُحْيِي الْمَوْتَى. | Seigneur, montre-moi comment Tu rends la vie aux morts (Coran 2:260).
+ar:verbes-plus:anja | أَنْجَى | sauver, délivrer | v | B2 | anjā | يُنْجِي · إِنْجَاءٌ | وَأَنْجَيْنَا مُوسَى وَمَنْ مَعَهُ أَجْمَعِينَ. | Nous avons sauvé Moïse et tous ceux qui étaient avec lui (Coran 26:65).
+ar:verbes-plus:adha | آذَى | faire du mal, importuner, offenser | v | B2 | ādhā | يُؤْذِي · إِيذَاءٌ | إِنَّ الَّذِينَ يُؤْذُونَ اللّٰهَ وَرَسُولَهُ. | Ceux qui offensent Allah et Son messager (Coran 33:57).
+ar:verbes-plus:tarabbasa | تَرَبَّصَ | attendre, guetter | v | B2 | tarabbaṣa | يَتَرَبَّصُ · تَرَبُّصٌ | قُلْ تَرَبَّصُوا فَإِنِّي مَعَكُمْ مِنَ الْمُتَرَبِّصِينَ. | Dis : « Attendez ; je suis avec vous parmi ceux qui attendent » (Coran 52:31).
+ar:verbes-plus:tabaraka | تَبَارَكَ | être béni, être exalté (se dit uniquement d'Allah) | v | B2 | tabāraka | - | تَبَارَكَ الَّذِي نَزَّلَ الْفُرْقَانَ عَلَى عَبْدِهِ. | Béni soit Celui qui a fait descendre le Discernement sur Son serviteur (Coran 25:1).
+ar:verbes-plus:ibtagha | اِبْتَغَى | rechercher, désirer | v | B2 | ibtaghā | يَبْتَغِي · اِبْتِغَاءٌ | فَمَنِ ابْتَغَى وَرَاءَ ذٰلِكَ فَأُولٰئِكَ هُمُ الْعَادُونَ. | Quiconque cherche au-delà de cela, ceux-là sont les transgresseurs (Coran 23:7).
+ar:verbes-plus:istajala | اِسْتَعْجَلَ | se hâter ; chercher à hâter | v | B2 | istaʿjala | يَسْتَعْجِلُ · اِسْتِعْجَالٌ | أَفَبِعَذَابِنَا يَسْتَعْجِلُونَ؟ | Est-ce donc Notre châtiment qu'ils veulent hâter (Coran 26:204) ?
+ar:verbes-plus:istakbara | اِسْتَكْبَرَ | s'enorgueillir, se montrer arrogant | v | B2 | istakbara | يَسْتَكْبِرُ · اِسْتِكْبَارٌ | إِلَّا إِبْلِيسَ اسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِينَ. | sauf Iblis : il s'enorgueillit et fut parmi les mécréants (Coran 38:74).
+ar:verbes-plus:istahzaa | اِسْتَهْزَأَ | se moquer | v | B2 | istahzaʾa | يَسْتَهْزِئُ · اِسْتِهْزَاءٌ | إِلَّا كَانُوا بِهِ يَسْتَهْزِئُونَ. | sans qu'ils se moquent de lui (Coran 15:11).
+ar:verbes-plus:sakhkhara | سَخَّرَ | soumettre, mettre à disposition | v | B2 | sakhkhara | يُسَخِّرُ · تَسْخِيرٌ | وَسَخَّرَ لَكُمُ اللَّيْلَ وَالنَّهَارَ. | Il a mis à votre service la nuit et le jour (Coran 16:12).
 ar:frequence:khabbaa | خَبَّأَ | cacher | v | C1 | khabbaʾa | يُخَبِّئُ · تَخْبِئَةٌ | خَبَّأَتِ الْأُمُّ الْحَلْوَى فِي الْخِزَانَةِ. | La mère a caché les bonbons dans l'armoire.
 ar:frequence:khasama | خَاصَمَ | se disputer avec | v | C1 | khāṣama | يُخَاصِمُ · خِصَامٌ | خَاصَمَ الرَّجُلُ جَارَهُ بِسَبَبِ الْحَائِطِ. | L'homme s'est disputé avec son voisin à cause du mur.
 ar:frequence:anasha | أَنْعَشَ | ranimer, relancer | v | C1 | anʿasha | يُنْعِشُ · إِنْعَاشٌ | أَنْعَشَتِ السِّيَاحَةُ الِاقْتِصَادَ فِي الْبِلَادِ. | Le tourisme a relancé l'économie du pays.
@@ -719,7 +741,7 @@ ar:frequence:afsaha | أَفْصَحَ | s'exprimer clairement | v | C1 | afṣa
 ar:frequence:ansata | أَنْصَتَ | écouter attentivement | v | C1 | anṣata | يُنْصِتُ · إِنْصَاتٌ | أَنْصَتَ الْحَاضِرُونَ لِلْخَطِيبِ بِاهْتِمَامٍ. | Les présents ont écouté l'orateur avec attention.
 ar:frequence:ahdara | أَهْدَرَ | gaspiller, rendre vain | v | C1 | ahdara | يُهْدِرُ · إِهْدَارٌ | أَهْدَرَ الْمُوَظَّفُ وَقْتَ الْعَمَلِ. | L'employé a gaspillé le temps de travail.
 ar:frequence:awhama | أَوْهَمَ | faire croire | v | C1 | awhama | يُوهِمُ · إِيهَامٌ | أَوْهَمَ الْبَائِعُ الزَّبُونَ بِأَنَّ السِّلْعَةَ نَادِرَةٌ. | Le vendeur a fait croire au client que la marchandise était rare.
-ar:frequence:ittakaa | اِتَّكَأَ | s'appuyer | v | C1 | ittakaʾa | يَتَّكِئُ · اِتِّكَاءٌ | اِتَّكَأَ الشَّيْخُ عَلَى عَصَاهُ. | Le vieillard s'est appuyé sur sa canne.
+ar:frequence:ittakaa | اِتَّكَأَ | s'appuyer ; s'accouder | v | C1 | ittakaʾa | يَتَّكِئُ · اِتِّكَاءٌ | اِتَّكَأَ الشَّيْخُ عَلَى عَصَاهُ. | Le vieillard s'est appuyé sur sa canne.
 ar:frequence:ijtadhaba | اِجْتَذَبَ | attirer | v | C1 | ijtadhaba | يَجْتَذِبُ · اِجْتِذَابٌ | اِجْتَذَبَ الْمَعْرِضُ آلَافَ الزَّوَّارِ. | L'exposition a attiré des milliers de visiteurs.
 ar:frequence:ihtarasa | اِحْتَرَسَ | se méfier, se garder ; prendre garde | v | C1 | iḥtarasa | يَحْتَرِسُ · اِحْتِرَاسٌ | اِحْتَرَسَ الْمُسَافِرُ مِنَ اللُّصُوصِ. | Le voyageur s'est méfié des voleurs.
 ar:frequence:ihtama | اِحْتَمَى | se protéger, s'abriter | v | C1 | iḥtamā | يَحْتَمِي · اِحْتِمَاءٌ | اِحْتَمَى الْمُسَافِرُونَ مِنَ الْمَطَرِ تَحْتَ شَجَرَةٍ. | Les voyageurs se sont abrités de la pluie sous un arbre.
@@ -896,6 +918,10 @@ ar:verbes-plus:istadafa | اِسْتَضْعَفَ | considérer comme faible, a
 ar:verbes-plus:asraa-bi | أَسْرَعَ بِ | emmener en toute hâte | v | C1 | asraʿa bi | يُسْرِعُ · إِسْرَاعٌ | أَسْرَعَ الْأَبُ بِابْنِهِ إِلَى الْمُسْتَشْفَى. | Le père a emmené son fils en toute hâte à l'hôpital.
 ar:verbes-plus:istafaqa | اِسْتَفَاقَ | ouvrir les yeux, se rendre compte, se réveiller | v | C1 | istafāqa | يَسْتَفِيقُ · اِسْتِفَاقَةٌ | اِسْتَفَاقَ الرَّجُلُ عَلَى حَقِيقَةِ الْأَمْرِ مُتَأَخِّرًا. | L'homme a ouvert les yeux sur la réalité trop tard.
 ar:verbes-plus:intazaa | اِنْتَزَعَ | soutirer, arracher | v | C1 | intazaʿa | يَنْتَزِعُ · اِنْتِزَاعٌ | اِنْتَزَعَ الشُّرْطِيُّ اعْتِرَافًا مِنَ الْمُتَّهَمِ. | Le policier a soutiré un aveu à l'accusé.
+ar:verbes-plus:iswadda | اِسْوَدَّ | devenir noir (forme IX) | v | C1 | iswadda | يَسْوَدُّ · اِسْوِدَادٌ | فَأَمَّا الَّذِينَ اسْوَدَّتْ وُجُوهُهُمْ. | Quant à ceux dont les visages auront noirci (Coran 3:106).
+ar:verbes-plus:ibyadda | اِبْيَضَّ | devenir blanc (forme IX) | v | C1 | ibyaḍḍa | يَبْيَضُّ · اِبْيِضَاضٌ | وَأَمَّا الَّذِينَ ابْيَضَّتْ وُجُوهُهُمْ. | Et quant à ceux dont les visages auront blanchi (Coran 3:107).
+ar:verbes-plus:asarra | أَسَرَّ | dire en secret, cacher | v | C1 | asarra | يُسِرُّ · إِسْرَارٌ | فَأَسَرَّهَا يُوسُفُ فِي نَفْسِهِ. | Joseph la garda secrète en lui-même (Coran 12:77).
+ar:verbes-plus:adhalla | أَذَلَّ | humilier, avilir | v | C1 | adhalla | يُذِلُّ · إِذْلَالٌ | لَا يَجُوزُ أَنْ تُذِلَّ أَحَدًا. | Il n'est permis d'humilier personne.
 ar:frequence:irtaada | اِرْتَعَدَ | frissonner | v | C2 | irtaʿada | يَرْتَعِدُ · اِرْتِعَادٌ | اِرْتَعَدَتِ الْفَتَاةُ مِنَ الْخَوْفِ. | La jeune fille a frissonné de peur.
 ar:frequence:iftara | اِفْتَرَى | calomnier, inventer un mensonge | v | C2 | iftarā | يَفْتَرِي · اِفْتِرَاءٌ | اِفْتَرَى الْكَاذِبُ عَلَى جَارِهِ. | Le menteur a calomnié son voisin.
 ar:frequence:insaa | اِنْصَاعَ | obéir, se soumettre | v | C2 | inṣāʿa | يَنْصَاعُ · اِنْصِيَاعٌ | اِنْصَاعَ الْوَلَدُ لِأَمْرِ أَبِيهِ. | Le garçon a obéi à l'ordre de son père.

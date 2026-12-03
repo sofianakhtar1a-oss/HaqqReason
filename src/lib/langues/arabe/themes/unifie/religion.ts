@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « La foi et l'adoration » (425 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « La foi et l'adoration » (444 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_RELIGION = themeArUnifie(
@@ -18,6 +18,7 @@ ar:frequence:shahid | شَهِيدٌ | martyr, témoin | n | A1 | shahīd | شُ
 ar:frequence:fadl | فَضْلٌ | faveur, mérite | n | A1 | faḍl | - | لِلْمُعَلِّمِ فَضْلٌ كَبِيرٌ عَلَى تَلَامِيذِهِ. | L'enseignant a un grand mérite envers ses élèves.
 ar:religion:salla | صَلَّى | prier | v | A1 | ṣallā | يُصَلِّي · صَلَاةٌ | صَلَّى أَبِي الْفَجْرَ فِي الْمَسْجِدِ. | Mon père a accompli la prière de l'aube à la mosquée.
 ar:religion:adh-dhahab-ila-al-masjid | الذَّهَابُ إِلَى الْمَسْجِدِ | aller à la mosquée | expr | A1 | adh-dhahāb ilā al-masjid | - | يُحِبُّ جَدِّي الذَّهَابَ إِلَى الْمَسْجِدِ قَبْلَ الْأَذَانِ. | Mon grand-père aime aller à la mosquée avant l'appel à la prière.
+ar:religion:muhammad | مُحَمَّدٌ | Muhammad (le Prophète ﷺ) | n | A1 | muḥammad | - | مُحَمَّدٌ رَسُولُ اللّٰهِ. | Muhammad est le messager de Dieu.
 ar:religion:nabi | نَبِيٌّ | prophète | n | A2 | nabī | أَنْبِيَاءُ | كُلُّ نَبِيٍّ دَعَا قَوْمَهُ إِلَى عِبَادَةِ اللّٰهِ. | Chaque prophète a appelé son peuple à adorer Dieu.
 ar:religion:rasul | رَسُولٌ | messager | n | A2 | rasūl | رُسُلٌ | مُحَمَّدٌ رَسُولُ اللّٰهِ. | Muhammad est le messager de Dieu.
 ar:frequence:shaykh | شَيْخٌ | cheikh, vieillard | n | A2 | shaykh | شُيُوخٌ · مَشَايِخُ | جَلَسَ الشَّيْخُ فِي الْمَسْجِدِ بَعْدَ الصَّلَاةِ. | Le cheikh s'est assis dans la mosquée après la prière.
@@ -78,6 +79,15 @@ ar:religion:isa | عِيسَى | Jésus (ʿĪsā, prophète de l'islam) | n | A2
 ar:religion:musa | مُوسَى | Moïse | n | A2 | mūsā | - | ذَهَبَ مُوسَى إِلَى فِرْعَوْنَ. | Moïse est allé voir Pharaon.
 ar:religion:nuh | نُوحٌ | Noé | n | A2 | nūḥ | - | بَنَى نُوحٌ السَّفِينَةَ بِأَمْرِ اللّٰهِ. | Noé a construit l'arche sur l'ordre de Dieu.
 ar:religion:hawwa | حَوَّاءُ | Ève | n | A2 | ḥawwāʾ | - | خَلَقَ اللّٰهُ آدَمَ وَحَوَّاءَ. | Dieu a créé Adam et Ève.
+ar:religion:adam | آدَمُ | Adam | n | A2 | ādam | - | فَتَلَقَّى آدَمُ مِنْ رَبِّهِ كَلِمَاتٍ. | Adam reçut de son Seigneur des paroles (Coran 2:37).
+ar:religion:ibrahim | إِبْرَاهِيمُ | Abraham | n | A2 | ibrāhīm | - | سَلَامٌ عَلَى إِبْرَاهِيمَ. | Paix sur Abraham (Coran 37:109) !
+ar:religion:lut | لُوطٌ | Lot | n | A2 | lūṭ | - | كَذَّبَتْ قَوْمُ لُوطٍ الْمُرْسَلِينَ. | Le peuple de Lot a traité les messagers de menteurs (Coran 26:160).
+ar:religion:ishaq | إِسْحَاقُ | Isaac | n | A2 | isḥāq | - | وَبَشَّرْنَاهُ بِإِسْحَاقَ نَبِيًّا. | Nous lui avons annoncé Isaac comme prophète (Coran 37:112).
+ar:religion:yaqub | يَعْقُوبُ | Jacob | n | A2 | yaʿqūb | - | وَوَهَبْنَا لَهُ إِسْحَاقَ وَيَعْقُوبَ نَافِلَةً. | Nous lui avons donné Isaac et Jacob en surcroît (Coran 21:72).
+ar:religion:yusuf | يُوسُفُ | Joseph | n | A2 | yūsuf | - | يُوسُفُ أَعْرِضْ عَنْ هٰذَا. | Joseph, détourne-toi de cela (Coran 12:29) !
+ar:religion:maryam | مَرْيَمُ | Marie | n | A2 | maryam | - | وَلَمَّا ضُرِبَ ابْنُ مَرْيَمَ مَثَلًا. | Et quand on a cité le fils de Marie en exemple (Coran 43:57).
+ar:religion:taba | تَابَ | se repentir | v | A2 | tāba | يَتُوبُ · تَوْبَةٌ | وَإِنِّي لَغَفَّارٌ لِمَنْ تَابَ وَآمَنَ وَعَمِلَ صَالِحًا ثُمَّ اهْتَدَى. | Je pardonne largement à celui qui se repent, croit, accomplit le bien, puis suit la bonne voie (Coran 20:82).
+ar:religion:miskin | مِسْكِينٌ | pauvre, indigent | n | A2 | miskīn | مَسَاكِينُ | أَعْطَى الرَّجُلُ الْمِسْكِينَ طَعَامًا. | L'homme a donné de la nourriture au pauvre.
 ar:religion:dhikr | ذِكْرٌ | évocation de Dieu, rappel | n | B1 | dhikr | أَذْكَارٌ | يُحِبُّ الْمُسْلِمُ ذِكْرَ اللّٰهِ صَبَاحًا وَمَسَاءً. | Le musulman aime évoquer Dieu matin et soir.
 ar:religion:ad-dunya | الدُّنْيَا | ici-bas, la vie présente | n | B1 | ad-dunyā | - | الدُّنْيَا دَارُ اِمْتِحَانٍ. | La vie d'ici-bas est une demeure d'épreuve.
 ar:religion:al-akhira | الْآخِرَةُ | l'au-delà | n | B1 | al-ākhira | - | الدُّنْيَا فَانِيَةٌ وَالْآخِرَةُ بَاقِيَةٌ. | La vie d'ici-bas est éphémère et l'au-delà est durable.
@@ -185,6 +195,12 @@ ar:religion:makka | مَكَّةُ | La Mecque | n | B1 | makka | - | يَحُج
 ar:religion:salat-al-layl | صَلَاةُ اللَّيْلِ | prière de la nuit | n | B1 | ṣalāt al-layl | - | يُحِبُّ جَدِّي صَلَاةَ اللَّيْلِ. | Mon grand-père aime la prière de la nuit.
 ar:religion:burutistanti | بُرُوتِسْتَانْتِيٌّ | protestant | adj | B1 | burūtistāntī | بُرُوتِسْتَانْتِيَّةٌ · بُرُوتِسْتَانْتِيُّونَ | زَارَنَا صَدِيقٌ بُرُوتِسْتَانْتِيٌّ. | Un ami protestant nous a rendu visite.
 ar:religion:salat-yawmiyya | صَلَاةٌ يَوْمِيَّةٌ | prière quotidienne | n | B1 | ṣalāt yawmiyya | صَلَوَاتٌ يَوْمِيَّةٌ | الصَّلَاةُ الْيَوْمِيَّةُ تُقَرِّبُ الْعَبْدَ مِنْ رَبِّهِ. | La prière quotidienne rapproche le serviteur de son Seigneur.
+ar:religion:israil | إِسْرَائِيلُ | Israël (surnom du prophète Jacob) ; les fils d'Israël : banū isrāʾīl | n | B1 | isrāʾīl | - | يَا بَنِي إِسْرَائِيلَ اذْكُرُوا نِعْمَتِيَ. | Ô fils d'Israël, rappelez-vous Mon bienfait (Coran 2:40).
+ar:religion:hud | هُودٌ | Houd (prophète du peuple de ʿĀd) | n | B1 | hūd | - | إِذْ قَالَ لَهُمْ أَخُوهُمْ هُودٌ أَلَا تَتَّقُونَ؟ | Quand leur frère Houd leur dit : « Ne craindrez-vous pas (Allah) ? » (Coran 26:124).
+ar:religion:shuayb | شُعَيْبٌ | Chou'ayb (prophète de Madyan) | n | B1 | shuʿayb | - | إِذْ قَالَ لَهُمْ شُعَيْبٌ أَلَا تَتَّقُونَ؟ | Quand Chou'ayb leur dit : « Ne craindrez-vous pas (Allah) ? » (Coran 26:177).
+ar:religion:ad | عَادٌ | ʿĀd (peuple de Houd) | n | B1 | ʿād | - | كَذَّبَتْ عَادٌ الْمُرْسَلِينَ. | Les ʿĀd ont traité les messagers de menteurs (Coran 26:123).
+ar:religion:thamud | ثَمُودُ | Thamoud (peuple de Sāliḥ) | n | B1 | thamūd | - | كَذَّبَتْ ثَمُودُ الْمُرْسَلِينَ. | Les Thamoud ont traité les messagers de menteurs (Coran 26:141).
+ar:religion:ayyub | أَيُّوبُ | Job (Ayyūb) | n | B1 | ayyūb | - | صَبَرَ أَيُّوبُ عَلَى الْمَرَضِ. | Job a patienté dans la maladie.
 ar:religion:qadar | قَدَرٌ | décret divin, destinée ; prédestination | n | B2 | qadar | أَقْدَارٌ | نُؤْمِنُ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ. | Nous croyons au décret divin, qu'il soit bon ou mauvais.
 ar:religion:tawhid | تَوْحِيدٌ | unicité de Dieu ; unification ; monothéisme | n | B2 | tawḥīd | - | التَّوْحِيدُ أَصْلُ الْإِسْلَامِ. | L'unicité de Dieu est le fondement de l'islam.
 ar:religion:minbar | مِنْبَرٌ | minbar (chaire de la mosquée) | n | B2 | minbar | مَنَابِرُ | يَصْعَدُ الْخَطِيبُ إِلَى الْمِنْبَرِ. | Le prédicateur monte sur le minbar.
@@ -276,6 +292,8 @@ ar:religion:ma-muqaddas | مَاءٌ مُقَدَّسٌ | eau bénite | n | B2 |
 ar:religion:ruh-al-qudus | رُوحُ الْقُدُسِ | l'Esprit saint (en islam : l'ange Gabriel ; chez les chrétiens : le Saint-Esprit) | n | B2 | rūḥ al-qudus | - | أَيَّدَ اللّٰهُ عِيسَى بِرُوحِ الْقُدُسِ. | Dieu a soutenu Jésus par l'Esprit saint (l'ange Gabriel).
 ar:religion:jannat-adn | جَنَّةُ عَدْنٍ | jardin d'Éden, jardin de séjour éternel | n | B2 | jannat ʿadn | - | وَعَدَ اللّٰهُ الْمُؤْمِنِينَ بِجَنَّاتِ عَدْنٍ. | Dieu a promis aux croyants les jardins d'Éden (de séjour éternel).
 ar:religion:qadir-ala-kulli-shay | قَادِرٌ عَلَى كُلِّ شَيْءٍ | tout-puissant, capable de toute chose | adj | B2 | qādir ʿalā kulli shayʾ | قَادِرَةٌ عَلَى كُلِّ شَيْءٍ | نُؤْمِنُ بِأَنَّ اللّٰهَ قَادِرٌ عَلَى كُلِّ شَيْءٍ. | Nous croyons que Dieu est capable de toute chose.
+ar:religion:naim | نَعِيمٌ | félicité, délices | n | B2 | naʿīm | - | يَرْجُو الْمُؤْمِنُ نَعِيمَ الْجَنَّةِ. | Le croyant espère la félicité du Paradis.
+ar:religion:makhluq | مَخْلُوقٌ | créature | n | B2 | makhlūq | مَخْلُوقَاتٌ | اللّٰهُ خَالِقُ كُلِّ مَخْلُوقٍ. | Dieu est le créateur de toute créature.
 ar:frequence:junub | جُنُبٌ | en état d'impureté majeure | adj | C1 | junub | - | يَغْتَسِلُ الْجُنُبُ قَبْلَ الصَّلَاةِ. | Celui qui est en état d'impureté majeure fait ses grandes ablutions avant la prière.
 ar:frequence:nifas | نِفَاسٌ | lochies | n | C1 | nifās | - | تَنْتَهِي فَتْرَةُ النِّفَاسِ بَعْدَ أَسَابِيعَ. | La période des lochies prend fin après quelques semaines.
 ar:frequence:ashraka | أَشْرَكَ | associer (à Dieu), être polythéiste | v | C1 | ashraka | يُشْرِكُ · إِشْرَاكٌ | لَا يُشْرِكُ الْمُسْلِمُ بِاللّٰهِ شَيْئًا. | Le musulman n'associe rien à Dieu.
@@ -358,6 +376,7 @@ ar:religion:sikhiyya | سِيخِيَّةٌ | sikhisme | n | C1 | sīkhiyya | - 
 ar:religion:bayna-al-adyan | بَيْنَ الْأَدْيَانِ | interreligieux, entre les religions | expr | C1 | bayna al-adyān | - | عُقِدَ مُؤْتَمَرٌ لِلْحِوَارِ بَيْنَ الْأَدْيَانِ. | Une conférence de dialogue interreligieux a été tenue.
 ar:religion:mamudiyya | مَعْمُودِيَّةٌ | baptême | n | C1 | maʿmūdiyya | - | حَضَرَتِ الْعَائِلَةُ مَعْمُودِيَّةَ الطِّفْلِ فِي الْكَنِيسَةِ. | La famille a assisté au baptême de l'enfant à l'église.
 ar:religion:qiddis | قِدِّيسٌ | saint (dans le christianisme) | n | C1 | qiddīs | قِدِّيسُونَ | تَحْمِلُ هٰذِهِ الْكَنِيسَةُ اِسْمَ قِدِّيسٍ قَدِيمٍ. | Cette église porte le nom d'un ancien saint.
+ar:religion:taabbada | تَعَبَّدَ | s'adonner à l'adoration | v | C1 | taʿabbada | يَتَعَبَّدُ · تَعَبُّدٌ | يَتَعَبَّدُ الرَّجُلُ فِي اللَّيْلِ. | L'homme s'adonne à l'adoration pendant la nuit.
 ar:frequence:ibtahala | اِبْتَهَلَ | supplier | v | C2 | ibtahala | يَبْتَهِلُ · اِبْتِهَالٌ | اِبْتَهَلَ الْعَبْدُ إِلَى رَبِّهِ. | Le serviteur a supplié son Seigneur.
 ar:frequence:ihtasaba | اِحْتَسَبَ | escompter la récompense divine | v | C2 | iḥtasaba | يَحْتَسِبُ · اِحْتِسَابٌ | اِحْتَسَبَ الصَّابِرُ أَجْرَهُ عِنْدَ اللّٰهِ. | Le patient a espéré sa récompense auprès de Dieu.
 ar:frequence:inaba | إِنَابَةٌ | retour repentant vers Dieu | n | C2 | ināba | - | تَابَ الرَّجُلُ إِلَى رَبِّهِ فِي إِنَابَةٍ صَادِقَةٍ. | L'homme s'est repenti auprès de son Seigneur dans un retour sincère.

@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Les essentiels » (53 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Les essentiels » (55 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_ESSENTIELS = themeArUnifie(
@@ -52,6 +52,8 @@ ar:essentiels:maa-as-salama | مَعَ السَّلَامَةِ | au revoir | ex
 ar:essentiels:law-samahta | لَوْ سَمَحْتَ | s'il vous plaît, excusez-moi | expr | A1 | law samaḥta | - | لَوْ سَمَحْتَ، أَيْنَ الْمَسْجِدُ؟ | Excusez-moi, où est la mosquée ?
 ar:essentiels:kam-mina-l-waqt | كَمْ مِنَ الْوَقْتِ | combien de temps | expr | A1 | kam mina l-waqt | - | كَمْ مِنَ الْوَقْتِ يَلْزَمُكَ لِلْوُصُولِ؟ | Combien de temps te faut-il pour arriver ?
 ar:essentiels:laysa-sayyi | لَيْسَ سَيِّئًا | pas mal | expr | A1 | laysa sayyiʾ | - | هٰذَا الْمَطْعَمُ لَيْسَ سَيِّئًا. | Ce restaurant n'est pas mal.
+ar:essentiels:bi-khayr | بِخَيْرٍ | bien (en bonne santé) | adv | A1 | bi-khayr | - | أَنَا بِخَيْرٍ وَالْحَمْدُ لِلّٰهِ. | Je vais bien, Dieu merci.
+ar:essentiels:wa-alaykumu-s-salamu-wa-rahmatu-llahi-wa-barakatuh | وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ | et sur vous la paix, la miséricorde de Dieu et ses bénédictions | expr | A1 | wa-ʿalaykumu s-salāmu wa-raḥmatu llāhi wa-barakātuh | - | وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ، كَيْفَ حَالُكَ؟ | Et sur vous la paix, la miséricorde de Dieu et ses bénédictions, comment vas-tu ?
 ar:essentiels:kull | كُلٌّ | chaque, tout | det | A2 | kull | - | أَذْهَبُ إِلَى الْمَسْجِدِ كُلَّ يَوْمٍ. | Je vais à la mosquée chaque jour.
 ar:essentiels:laysa | لَيْسَ | ne pas être | v | A2 | laysa | - | لَيْسَ الْبَابُ مَفْتُوحًا. | La porte n'est pas ouverte.
 ar:essentiels:lianna | لِأَنَّ | parce que | conj | A2 | liʾanna | - | أَنَامُ لِأَنَّنِي مُتْعَبٌ. | Je dors parce que je suis fatigué.

@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Les petits mots qui relient » (721 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Les petits mots qui relient » (747 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_LIAISON = themeArUnifie(
@@ -236,6 +236,11 @@ ar:liaison:anfusuna | أَنْفُسُنَا | nous-mêmes | pron | A2 | anfusun
 ar:liaison:anfusukum | أَنْفُسُكُمْ | vous-mêmes | pron | A2 | anfusukum | - | أَنْتُمْ أَنْفُسُكُمْ شَاهَدْتُمُ الْحَادِثَ. | Vous avez vous-mêmes vu l'accident.
 ar:liaison:anfusuhum | أَنْفُسُهُمْ | eux-mêmes, elles-mêmes | pron | A2 | anfusuhum | - | هُمْ أَنْفُسُهُمْ أَصْلَحُوا السَّيَّارَةَ. | Ce sont eux-mêmes qui ont réparé la voiture.
 ar:liaison:qubala | قُبَالَةَ | en face de | prep | A2 | qubāla | - | تَقَعُ الْمَدْرَسَةُ قُبَالَةَ الْمَسْجِدِ. | L'école se trouve en face de la mosquée.
+ar:liaison:antuma | أَنْتُمَا | vous deux | pron | A2 | antumā | - | أَنْتُمَا صَدِيقَانِ جَيِّدَانِ. | Vous deux êtes de bons amis.
+ar:liaison:shimal | شِمَالٌ | gauche (côté gauche) | n | A2 | shimāl | شَمَائِلُ | عَنِ الْيَمِينِ وَعَنِ الشِّمَالِ. | à droite et à gauche (Coran 70:37).
+ar:liaison:sawfa | سَوْفَ | (particule du futur, souvent plus éloigné que sa-) | det | A2 | sawfa | - | كَلَّا سَوْفَ تَعْلَمُونَ. | Non ! Vous saurez bientôt (Coran 102:3).
+ar:liaison:sa | سَ | (préfixe du futur proche, collé au verbe) | det | A2 | sa | - | كَلَّا سَيَعْلَمُونَ. | Non ! Ils sauront bientôt (Coran 78:4).
+ar:liaison:ya-ayyuha | يَا أَيُّهَا | ô ! (appel devant un nom avec l'article) | expr | A2 | yā ayyuhā | يَا أَيَّتُهَا | يَا أَيُّهَا النَّاسُ اعْبُدُوا رَبَّكُمُ. | Ô gens, adorez votre Seigneur (Coran 2:21) !
 ar:liaison:bal | بَلْ | mais plutôt, au contraire | conj | B1 | bal | - | لَمْ يَذْهَبْ أَخِي بَلْ بَقِيَ فِي الْبَيْتِ. | Mon frère n'est pas parti, il est plutôt resté à la maison.
 ar:liaison:illa | إِلَّا | sauf, excepté | conj | B1 | illā | - | حَضَرَ الطُّلَّابُ إِلَّا وَاحِدًا. | Les élèves sont venus, sauf un.
 ar:liaison:hina | حِينَ | quand, lorsque | conj | B1 | ḥīna | - | حِينَ وَصَلْتُ كَانَ الدَّرْسُ قَدْ بَدَأَ. | Quand je suis arrivé, le cours avait déjà commencé.
@@ -348,6 +353,12 @@ ar:liaison:bi-wajh-amm | بِوَجْهٍ عَامٍّ | d'une manière généra
 ar:liaison:as-sabab-alladhi-min-ajlih | السَّبَبُ الَّذِي مِنْ أَجْلِهِ | la raison pour laquelle | expr | B1 | as-sabab alladhī min ajlih | - | هٰذَا هُوَ السَّبَبُ الَّذِي مِنْ أَجْلِهِ سَافَرْتُ. | Voilà la raison pour laquelle j'ai voyagé.
 ar:liaison:bi-sawt-al | بِصَوْتٍ عَالٍ | à voix haute | adv | B1 | bi-ṣawt ʿāl | - | قَرَأَ الطَّالِبُ الدَّرْسَ بِصَوْتٍ عَالٍ. | L'élève a lu la leçon à voix haute.
 ar:liaison:adad-kabir-min | عَدَدٌ كَبِيرٌ مِنْ | un grand nombre de | det | B1 | ʿadad kabīr min | - | حَضَرَ عَدَدٌ كَبِيرٌ مِنَ النَّاسِ الْحَفْلَ. | Un grand nombre de personnes ont assisté à la fête.
+ar:liaison:hadhan | هٰذَانِ | ces deux (ceci, au duel masculin) | pron | B1 | hādhān | هَاتَانِ | هٰذَانِ خَصْمَانِ. | Voici deux adversaires (Coran 22:19).
+ar:liaison:iyya | إِيَّا | (support du pronom complément placé en tête : iyyāka « toi », iyyāhu « lui ») | pron | B1 | iyyā | - | إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ. | C'est Toi que nous adorons et c'est Toi dont nous implorons l'aide (Coran 1:5).
+ar:liaison:bima | بِمَا | par ce que, avec ce que (bi + mā) | expr | B1 | bimā | - | جَزَاءً بِمَا كَانُوا يَعْمَلُونَ. | en récompense de ce qu'ils faisaient (Coran 56:24).
+ar:liaison:mimma | مِمَّا | de ce que, parmi ce que (min + mā) | expr | B1 | mimmā | - | وَفَوَاكِهَ مِمَّا يَشْتَهُونَ. | et des fruits parmi ce qu'ils désirent (Coran 77:42).
+ar:liaison:am | أَمْ | ou (dans une alternative), ou bien | conj | B1 | am | - | أَمْ لِلْإِنْسَانِ مَا تَمَنَّى؟ | Ou bien l'homme aura-t-il ce qu'il désire (Coran 53:24) ?
+ar:liaison:lakinna | لٰكِنَّ | mais (avec nom à l'accusatif) | conj | B1 | lākinna | - | وَلٰكِنَّ أَكْثَرَ النَّاسِ لَا يَشْكُرُونَ. | mais la plupart des gens ne sont pas reconnaissants (Coran 40:61).
 ar:frequence:hasha | حَاشَا | excepté ; à Dieu ne plaise (حَاشَا لِلّٰهِ) | prep | B2 | ḥāshā | - | كُلُّ النَّاسِ يُخْطِئُونَ حَاشَا الْأَنْبِيَاءَ. | Tous les hommes se trompent, à l'exception des prophètes.
 ar:frequence:anna-comment | أَنَّى | comment, d'où | adv | B2 | annā | - | أَنَّى لِلْفَقِيرِ أَنْ يَشْتَرِيَ هٰذَا الْبَيْتَ؟ | Comment le pauvre pourrait-il acheter cette maison ?
 ar:liaison:yadan-bi-yad | يَدًا بِيَدٍ | main dans la main | adv | B2 | yadan bi-yad | - | مَشَى الصَّدِيقَانِ يَدًا بِيَدٍ. | Les deux amis ont marché main dans la main.
@@ -517,6 +528,18 @@ ar:liaison:hifna-min | حِفْنَةٌ مِنْ | une poignée de | det | B2 | 
 ar:liaison:adad-min | عَدَدٌ مِنْ | un certain nombre de | det | B2 | ʿadad min | - | اِنْضَمَّ عَدَدٌ مِنَ الْمُتَطَوِّعِينَ إِلَى الْفَرِيقِ. | Un certain nombre de volontaires ont rejoint l'équipe.
 ar:liaison:binaan-ala | بِنَاءً عَلَى | sur la base de | prep | B2 | bināʾan ʿalā | - | رُفِضَ الطَّلَبُ بِنَاءً عَلَى الْقَانُونِ. | La demande a été rejetée sur la base de la loi.
 ar:liaison:bihudur | بِحُضُورِ | en présence de | prep | B2 | biḥuḍūr | - | وَقَّعَ الْعَقْدَ بِحُضُورِ الشُّهُودِ. | Il a signé le contrat en présence des témoins.
+ar:liaison:ulu | أُولُو | possesseurs de, doués de (ulī au génitif et à l'accusatif) | n | B2 | ulū | أُولَاتُ | أُولُو الْقُرْبَى. | les proches (litt. les possesseurs de la parenté) (Coran 4:8).
+ar:liaison:al | آلٌ | famille (de), gens (de) | n | B2 | āl | - | وَلَقَدْ جَاءَ آلَ فِرْعَوْنَ النُّذُرُ. | Les avertissements sont venus aux gens de Pharaon (Coran 54:41).
+ar:liaison:amma | عَمَّا | de ce que, au sujet de ce que (ʿan + mā) | expr | B2 | ʿammā | - | سُبْحَانَ اللّٰهِ عَمَّا يَصِفُونَ. | Gloire à Allah, bien au-dessus de ce qu'ils décrivent (Coran 37:159) !
+ar:liaison:fima | فِيمَا | dans ce que (fī + mā) | expr | B2 | fīmā | - | فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ. | dans ce sur quoi ils divergeaient (Coran 32:25).
+ar:liaison:lima | لِمَا | pour ce que, à ce que (li + mā) | expr | B2 | limā | - | هَيْهَاتَ هَيْهَاتَ لِمَا تُوعَدُونَ. | Que c'est loin, que c'est loin, ce qui vous est promis (Coran 23:36) !
+ar:liaison:mimman | مِمَّنْ | de ceux qui, parmi ceux qui (min + man) | expr | B2 | mimman | - | وَمِمَّنْ خَلَقْنَا أُمَّةٌ يَهْدُونَ بِالْحَقِّ. | Et parmi ceux que Nous avons créés, il y a une communauté qui guide par la vérité (Coran 7:181).
+ar:liaison:in-huwa-illa | إِنْ هُوَ إِلَّا | il n'est rien d'autre que… (restriction) | expr | B2 | in huwa illā | - | إِنْ هُوَ إِلَّا رَجُلٌ بِهِ جِنَّةٌ. | Ce n'est qu'un homme atteint de folie (Coran 23:25).
+ar:liaison:ma-hadha-illa | مَا هٰذَا إِلَّا | ce n'est qu'un… (restriction) | expr | B2 | mā hādhā illā | - | مَا هٰذَا إِلَّا بَشَرٌ مِثْلُكُمْ. | Ce n'est qu'un être humain comme vous (Coran 23:24).
+ar:liaison:bisama | بِئْسَمَا | quelle mauvaise chose que… (biʾsa + mā) | expr | B2 | biʾsamā | - | بِئْسَمَا اشْتَرَوْا بِهِ أَنْفُسَهُمْ. | Quel mauvais prix ils ont obtenu en échange d'eux-mêmes (Coran 2:90) !
+ar:liaison:tallah | تَاللّٰهِ | par Allah ! (serment avec ta-) | expr | B2 | tāllāh | - | قَالُوا تَاللّٰهِ لَقَدْ عَلِمْتُمْ. | Ils dirent : « Par Allah ! Vous savez bien… » (Coran 12:73).
+ar:liaison:la-2 | لَ | certes, en vérité (lām d'insistance devant le sujet ou le verbe) | det | B2 | la | - | لَيُوسُفُ وَأَخُوهُ أَحَبُّ إِلَى أَبِينَا. | Joseph et son frère sont certes plus aimés de notre père (Coran 12:8).
+ar:liaison:bayna-yaday | بَيْنَ يَدَيْ | devant, en présence de, avant (litt. entre les mains de) | expr | B2 | bayna yaday | - | نَذِيرٌ لَكُمْ بَيْنَ يَدَيْ عَذَابٍ شَدِيدٍ. | un avertisseur pour vous avant un châtiment terrible (Coran 34:46).
 ar:liaison:hasra | حَصْرًا | exclusivement, uniquement | adv | C1 | ḥaṣrā | - | هٰذَا الْمَوْقِفُ مُخَصَّصٌ لِلزَّبَائِنِ حَصْرًا. | Ce parking est réservé exclusivement aux clients.
 ar:liaison:ila-hadd-kabir | إِلَى حَدٍّ كَبِيرٍ | dans une large mesure, en grande partie | adv | C1 | ilā ḥadd kabīr | - | نَجَحَ الْمَشْرُوعُ إِلَى حَدٍّ كَبِيرٍ. | Le projet a réussi en grande partie.
 ar:liaison:wa-illa | وَإِلَّا | sinon, autrement | conj | C1 | wa-illā | - | اِدْرُسْ وَإِلَّا رَسَبْتَ. | Étudie, sinon tu échoueras.
@@ -659,6 +682,9 @@ ar:liaison:fi-ghiyab | فِي غِيَابِ | en l'absence de | prep | C1 | fī
 ar:liaison:bi-mathaba | بِمَثَابَةِ | en guise de, tenant lieu de | prep | C1 | bi mathāba | - | قَدَّمَ لَهَا وَرْدَةً بِمَثَابَةِ هَدِيَّةٍ. | Il lui a offert une rose en guise de cadeau.
 ar:liaison:ila-ayyi-madan | إِلَى أَيِّ مَدًى | dans quelle mesure, jusqu'à quel point | expr | C1 | ilā ayyi madan | - | لَا أَعْرِفُ إِلَى أَيِّ مَدًى يَصِحُّ هٰذَا الْكَلَامُ. | Je ne sais pas dans quelle mesure ces propos sont justes.
 ar:liaison:bi-shiqq-al-anfus | بِشِقِّ الْأَنْفُسِ | à grand-peine, tant bien que mal | adv | C1 | bi shiqq al-anfus | - | وَصَلْنَا إِلَى الْقَرْيَةِ بِشِقِّ الْأَنْفُسِ. | Nous avons atteint le village à grand-peine.
+ar:liaison:ayyana | أَيَّانَ | quand ? (pour une échéance à venir) | adv | C1 | ayyāna | - | أَيَّانَ يَوْمُ الدِّينِ؟ | Quand viendra le jour de la rétribution (Coran 51:12) ?
+ar:liaison:alla | أَلَّا | que … ne … pas (an + lā) | conj | C1 | allā | - | أَلَّا تَعْبُدُوا إِلَّا اللّٰهَ. | de n'adorer qu'Allah (Coran 11:2).
+ar:liaison:annama | أَنَّمَا | que (en vérité), que seulement | conj | C1 | annamā | - | أَنَّمَا إِلٰهُكُمْ إِلٰهٌ وَاحِدٌ. | que votre divinité est une divinité unique (Coran 18:110).
 ar:liaison:khashya-an | خَشْيَةَ أَنْ | de peur que | conj | C2 | khashya an | - | سَكَتَ خَشْيَةَ أَنْ يَغْضَبَ أَبُوهُ. | Il s'est tu de peur que son père ne se fâche.
 ar:liaison:kull-man | كُلُّ مَنْ | quiconque, tous ceux qui | pron | C2 | kull man | - | كُلُّ مَنْ يَجْتَهِدُ يَنْجَحُ. | Quiconque s'applique réussit.
 ar:liaison:hasaba-l-usul | حَسَبَ الْأُصُولِ | dans les règles, dûment | adv | C2 | ḥasaba l-uṣūl | - | سُجِّلَ الْعَقْدُ حَسَبَ الْأُصُولِ. | Le contrat a été enregistré dans les règles.

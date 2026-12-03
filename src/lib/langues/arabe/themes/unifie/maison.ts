@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « La maison et le quotidien » (574 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « La maison et le quotidien » (576 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_MAISON = themeArUnifie(
@@ -327,6 +327,8 @@ ar:maison:rutin-sabahiyy | رُوتِينٌ صَبَاحِيٌّ | routine du ma
 ar:maison:rutin-masaiyy | رُوتِينٌ مَسَائِيٌّ | routine du soir | n | B1 | rūtīn masāʾī | - | رُوتِينُنَا الْمَسَائِيُّ هَادِئٌ وَجَمِيلٌ. | Notre routine du soir est calme et agréable.
 ar:maison:jazza-ushb-al-hadiqa | جَزَّ عُشْبَ الْحَدِيقَةِ | tondre la pelouse | expr | B1 | jazza ʿushb al-ḥadīqa | - | جَزَّ أَبِي عُشْبَ الْحَدِيقَةِ صَبَاحَ الْأَحَدِ. | Mon père a tondu la pelouse dimanche matin.
 ar:maison:malaa-hawd-al-istihmam | مَلَأَ حَوْضَ الِاسْتِحْمَامِ | faire couler un bain, remplir la baignoire | expr | B1 | malaʾa ḥawḍ al-istiḥmām | - | مَلَأَتْ أُمِّي حَوْضَ الِاسْتِحْمَامِ بِمَاءٍ دَافِئٍ. | Ma mère a rempli la baignoire d'eau tiède.
+ar:maison:hujra | حُجْرَةٌ | pièce, chambre | n | B1 | ḥujra | حُجُرَاتٌ · حُجَرٌ | نَامَ الطِّفْلُ فِي حُجْرَةٍ صَغِيرَةٍ. | L'enfant a dormi dans une petite chambre.
+ar:maison:dawda | ضَوْضَاءُ | bruit, tapage | n | B1 | ḍawḍāʾ | - | لَا أَنَامُ بِسَبَبِ الضَّوْضَاءِ فِي الشَّارِعِ. | Je ne dors pas à cause du bruit dans la rue.
 ar:frequence:wasikh | وَسِخٌ | sale | adj | B2 | wasikh | وَسِخَةٌ · وَسِخُونَ | الْغُرْفَةُ وَسِخَةٌ وَالْهَوَاءُ ثَقِيلٌ. | La chambre est sale et l'air est lourd.
 ar:frequence:mirhad | مِرْحَاضٌ | toilettes | n | B2 | mirḥāḍ | مَرَاحِيضُ | أَيْنَ الْمِرْحَاضُ مِنْ فَضْلِكَ؟ | Où sont les toilettes, s'il vous plaît ?
 ar:frequence:shurfa | شُرْفَةٌ | balcon | n | B2 | shurfa | شُرُفَاتٌ | تَشْرَبُ جَدَّتِي الشَّايَ فِي الشُّرْفَةِ. | Ma grand-mère boit le thé sur le balcon.

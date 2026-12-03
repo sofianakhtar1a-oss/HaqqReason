@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Manger, boire et cuisiner » (750 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Manger, boire et cuisiner » (752 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_MANGER_BOIRE = themeArUnifie(
@@ -62,6 +62,7 @@ ar:manger-boire:tawila-li-shakhsayn | طَاوِلَةٌ لِشَخْصَيْن�
 ar:manger-boire:tahliya | تَحْلِيَةٌ | dessert | n | A1 | taḥliya | تَحْلِيَاتٌ | قَدَّمَتْ أُمِّي تَحْلِيَةً لَذِيذَةً بَعْدَ الْعَشَاءِ. | Ma mère a servi un délicieux dessert après le dîner.
 ar:manger-boire:tanawala-al-futur | تَنَاوَلَ الْفُطُورَ | prendre le petit déjeuner | expr | A1 | tanāwala al-fuṭūr | - | تَنَاوَلْنَا الْفُطُورَ مَعًا فِي الْحَدِيقَةِ. | Nous avons pris le petit déjeuner ensemble dans le jardin.
 ar:manger-boire:haddara-al-asha | حَضَّرَ الْعَشَاءَ | préparer le dîner | expr | A1 | ḥaḍḍara al-ʿashāʾ | - | حَضَّرَتْ أُمِّي الْعَشَاءَ لِلْعَائِلَةِ. | Ma mère a préparé le dîner pour la famille.
+ar:manger-boire:khiyar | خِيَارٌ | concombre | n | A1 | khiyār | - | أُحِبُّ الْخِيَارَ فِي السَّلَطَةِ. | J'aime le concombre dans la salade.
 ar:manger-boire:harr | حَارٌّ | piquant, chaud | adj | A2 | ḥārr | حَارَّةٌ · حَارُّونَ | الطَّعَامُ حَارٌّ. | La nourriture est épicée.
 ar:frequence:ghidha | غِذَاءٌ | nourriture, aliment | n | A2 | ghidhāʾ | أَغْذِيَةٌ | يَحْتَاجُ الطِّفْلُ إِلَى غِذَاءٍ صِحِّيٍّ. | L'enfant a besoin d'une alimentation saine.
 ar:manger-boire:wajba | وَجْبَةٌ | repas | n | A2 | wajba | وَجَبَاتٌ | الْعَشَاءُ وَجْبَةٌ خَفِيفَةٌ. | Le dîner est un repas léger.
@@ -279,6 +280,7 @@ ar:manger-boire:sukkariyyat | سُكَّرِيَّاتٌ | sucreries, bonbons | 
 ar:manger-boire:samak-wa-batata-maqliyya | سَمَكٌ وَبَطَاطَا مَقْلِيَّةٌ | poisson-frites | n | A2 | samak wa-baṭāṭā maqliyya | - | يُقَدِّمُ الْمَطْعَمُ سَمَكًا وَبَطَاطَا مَقْلِيَّةً. | Le restaurant sert du poisson-frites.
 ar:manger-boire:hamburghar-bil-jubn | هَمْبُرْغَرٌ بِالْجُبْنِ | cheeseburger | n | A2 | hamburghar bil-jubn | - | طَلَبَ الشَّابُّ هَمْبُرْغَرًا بِالْجُبْنِ. | Le jeune homme a commandé un cheeseburger.
 ar:manger-boire:akala-fi-al-matam | أَكَلَ فِي الْمَطْعَمِ | manger au restaurant | expr | A2 | akala fī al-maṭʿam | - | أَكَلْنَا فِي الْمَطْعَمِ يَوْمَ الْجُمُعَةِ. | Nous avons mangé au restaurant vendredi.
+ar:manger-boire:bunn | بُنٌّ | café (grains, fruit du caféier) | n | A2 | bunn | - | رَائِحَةُ الْبُنِّ جَمِيلَةٌ. | L'odeur du café est agréable.
 ar:frequence:kas | كَأْسٌ | verre, coupe ; coupe, trophée | n | B1 | kaʾs | كُؤُوسٌ | شَرِبْتُ كَأْسًا مِنَ الْمَاءِ. | J'ai bu un verre d'eau.
 ar:frequence:thamara | ثَمَرَةٌ | fruit | n | B1 | thamara | ثِمَارٌ · ثَمَرَاتٌ | أَكَلْتُ ثَمَرَةً حُلْوَةً. | J'ai mangé un fruit sucré.
 ar:frequence:hubub | حُبُوبٌ | graines, céréales, pilules | n | B1 | ḥubūb | - | يَزْرَعُ الْفَلَّاحُ الْحُبُوبَ فِي الْحَقْلِ. | L'agriculteur sème les céréales dans le champ.

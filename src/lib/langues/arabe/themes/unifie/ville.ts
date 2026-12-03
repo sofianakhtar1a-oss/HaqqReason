@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « La ville » (239 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « La ville » (240 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_VILLE = themeArUnifie(
@@ -155,6 +155,7 @@ ar:ville:mirhad-ar-rijal | مِرْحَاضُ الرِّجَالِ | toilettes p
 ar:ville:mirhad-li-dhawi-al-iaqa | مِرْحَاضٌ لِذَوِي الْإِعَاقَةِ | toilettes pour personnes handicapées | n | B1 | mirḥāḍ li dhawī al-iʿāqa | مَرَاحِيضُ لِذَوِي الْإِعَاقَةِ | فِي الْمَحَطَّةِ مِرْحَاضٌ لِذَوِي الْإِعَاقَةِ. | Il y a dans la gare des toilettes pour personnes handicapées.
 ar:ville:mawqif-mukhassas-li-dhawi-al-iaqa | مَوْقِفٌ مُخَصَّصٌ لِذَوِي الْإِعَاقَةِ | stationnement réservé aux personnes handicapées | n | B1 | mawqif mukhaṣṣaṣ li dhawī al-iʿāqa | - | أَوْقَفَ السَّائِقُ سَيَّارَتَهُ فِي مَوْقِفٍ مُخَصَّصٍ لِذَوِي الْإِعَاقَةِ. | Le conducteur a garé sa voiture sur une place réservée aux personnes handicapées.
 ar:ville:mawqif-mughatta | مَوْقِفٌ مُغَطًّى | parking couvert | n | B1 | mawqif mughaṭṭā | مَوَاقِفُ مُغَطَّاةٌ | تَرَكْتُ السَّيَّارَةَ فِي مَوْقِفٍ مُغَطًّى. | J'ai laissé la voiture dans un parking couvert.
+ar:ville:majzar | مَجْزَرٌ | abattoir (lieu d'abattage ; dans certains pays, boucherie) | n | B1 | majzar | مَجَازِرُ | يَشْتَرِي الْجَزَّارُ اللَّحْمَ مِنَ الْمَجْزَرِ. | Le boucher achète la viande à l'abattoir.
 ar:frequence:maqbara | مَقْبَرَةٌ | cimetière | n | B2 | maqbara | مَقَابِرُ | تَقَعُ الْمَقْبَرَةُ خَارِجَ الْقَرْيَةِ. | Le cimetière se trouve hors du village.
 ar:frequence:muzdahim | مُزْدَحِمٌ | bondé, encombré | adj | B2 | muzdaḥim | مُزْدَحِمَةٌ · مُزْدَحِمُونَ | الشَّارِعُ مُزْدَحِمٌ الْيَوْمَ. | La rue est bondée aujourd'hui.
 ar:frequence:marab | مَرْآبٌ | garage | n | B2 | marʾab | مَرَائِبُ | أَوْقَفَ الْأَبُ السَّيَّارَةَ فِي الْمَرْآبِ. | Le père a garé la voiture dans le garage.

@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Décrire le monde » (926 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Décrire le monde » (929 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_ADJECTIFS = themeArUnifie(
@@ -163,6 +163,8 @@ ar:adjectifs:khashabi | خَشَبِيٌّ | en bois | adj | A2 | khashabī | خ
 ar:adjectifs:muntah | مُنْتَهٍ | fini, terminé | adj | A2 | muntah | مُنْتَهِيَةٌ | الدَّرْسُ مُنْتَهٍ. | Le cours est terminé.
 ar:adjectifs:daif-fi | ضَعِيفٌ فِي | mauvais en, nul en | expr | A2 | ḍaʿīf fī | - | أَنَا ضَعِيفٌ فِي الرِّيَاضِيَّاتِ. | Je suis mauvais en mathématiques.
 ar:adjectifs:muwaffaq | مُوَفَّقٌ | qui réussit, heureux (dans ses entreprises) | adj | A2 | muwaffaq | مُوَفَّقَةٌ · مُوَفَّقُونَ | كَانَ اخْتِيَارُكَ مُوَفَّقًا. | Ton choix a été judicieux.
+ar:adjectifs:jalis | جَالِسٌ | assis | adj | A2 | jālis | جَالِسَةٌ · جَالِسُونَ | الْوَلَدُ جَالِسٌ فِي الْغُرْفَةِ. | Le garçon est assis dans la chambre.
+ar:adjectifs:malan | مَلْآنُ | plein, rempli | adj | A2 | malʾān | مَلْأَى | الْكُوبُ مَلْآنُ بِالْمَاءِ. | Le verre est plein d'eau.
 ar:travail:najih | نَاجِحٌ | réussi, prospère | adj | B1 | nājiḥ | نَاجِحَةٌ · نَاجِحُونَ | هُوَ تَاجِرٌ نَاجِحٌ. | C'est un commerçant prospère.
 ar:adjectifs:ghabiyy | غَبِيٌّ | bête, peu intelligent | adj | B1 | ghabī | غَبِيَّةٌ · أَغْبِيَاءُ | لَيْسَ الْوَلَدُ غَبِيًّا. | Le garçon n'est pas bête.
 ar:frequence:mutawassit | مُتَوَسِّطٌ | moyen, intermédiaire | adj | B1 | mutawassiṭ | مُتَوَسِّطَةٌ · مُتَوَسِّطُونَ | هُوَ طَالِبٌ ذُو مُسْتَوًى مُتَوَسِّطٍ. | C'est un étudiant de niveau moyen.
@@ -518,6 +520,7 @@ ar:adjectifs:binai | بِنَائِيٌّ | constructif | adj | B2 | bināʾī |
 ar:adjectifs:ala-diraya | عَلَى دِرَايَةٍ | qui connaît bien, au courant | expr | B2 | ʿalā dirāya | - | الْمُدِيرُ عَلَى دِرَايَةٍ بِالْمَشْكَلَةِ. | Le directeur est au courant du problème.
 ar:adjectifs:wasiti | وَسِيطِيٌّ | médiéval | adj | B2 | wasīṭī | وَسِيطِيَّةٌ | زُرْنَا قَلْعَةً وَسِيطِيَّةً قَدِيمَةً. | Nous avons visité un vieux château médiéval.
 ar:adjectifs:yaqzan | يَقْظَانُ | bien réveillé, éveillé | adj | B2 | yaqẓān | يَقْظَى · أَيْقَاظٌ | كُنْتُ يَقْظَانَ طَوَالَ اللَّيْلِ. | J'étais éveillé toute la nuit.
+ar:adjectifs:mawud | مَوْعُودٌ | promis | adj | B2 | mawʿūd | مَوْعُودَةٌ · مَوْعُودُونَ | الْيَوْمُ الْمَوْعُودُ قَرِيبٌ. | Le jour promis est proche.
 ar:frequence:bahir | بَاهِرٌ | éblouissant | adj | C1 | bāhir | بَاهِرَةٌ · بَاهِرُونَ | حَقَّقَ الْفَرِيقُ نَصْرًا بَاهِرًا. | L'équipe a remporté une victoire éblouissante.
 ar:frequence:bashi | بَشِعٌ | hideux, atroce | adj | C1 | bashiʿ | بَشِعَةٌ · بَشِعُونَ | وَقَعَتْ جَرِيمَةٌ بَشِعَةٌ فِي الْمَدِينَةِ. | Un crime atroce a eu lieu dans la ville.
 ar:frequence:tafih | تَافِهٌ | futile, insignifiant | adj | C1 | tāfih | تَافِهَةٌ · تَافِهُونَ | لَا تُضَيِّعْ وَقْتَكَ فِي أُمُورٍ تَافِهَةٍ. | Ne perds pas ton temps dans des affaires futiles.

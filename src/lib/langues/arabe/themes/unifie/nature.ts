@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Nature, campagne et météo » (551 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Nature, campagne et météo » (554 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_NATURE = themeArUnifie(
@@ -75,6 +75,7 @@ ar:nature:matar-khafif | مَطَرٌ خَفِيفٌ | pluie fine, pluie légèr
 ar:nature:rih-qawiyya | رِيحٌ قَوِيَّةٌ | vent fort | n | A2 | rīḥ qawiyya | رِيَاحٌ قَوِيَّةٌ | هَبَّتْ رِيحٌ قَوِيَّةٌ فِي اللَّيْلِ. | Un vent fort a soufflé pendant la nuit.
 ar:nature:shuruq-ash-shams | شُرُوقُ الشَّمْسِ | lever du soleil | n | A2 | shurūq ash-shams | - | نَسْتَيْقِظُ قَبْلَ شُرُوقِ الشَّمْسِ لِنُصَلِّيَ الْفَجْرَ. | Nous nous réveillons avant le lever du soleil pour prier l'aube.
 ar:nature:kharaja-fi-nuzha | خَرَجَ فِي نُزْهَةٍ | aller se promener | expr | A2 | kharaja fī nuzha | - | خَرَجَتِ الْأُسْرَةُ فِي نُزْهَةٍ بَعْدَ الْعَصْرِ. | La famille est allée se promener dans l'après-midi.
+ar:nature:tayr | طَيْرٌ | oiseaux (collectif), oiseau | n | A2 | ṭayr | طُيُورٌ | الطَّيْرُ يَطِيرُ فِي السَّمَاءِ. | L'oiseau vole dans le ciel.
 ar:nature:ashraqa | أَشْرَقَ | se lever (soleil), rayonner | v | B1 | ashraqa | يُشْرِقُ · إِشْرَاقٌ | أَشْرَقَتِ الشَّمْسُ فِي السَّادِسَةِ. | Le soleil s'est levé à six heures.
 ar:nature:qimma | قِمَّةٌ | sommet | n | B1 | qimma | قِمَمٌ | وَصَلْنَا إِلَى قِمَّةِ الْجَبَلِ. | Nous sommes arrivés au sommet de la montagne.
 ar:nature:harara | حَرَارَةٌ | chaleur, température | n | B1 | ḥarāra | - | دَرَجَةُ الْحَرَارَةِ مُرْتَفِعَةٌ. | La température est élevée.
@@ -215,6 +216,7 @@ ar:nature:masar-tabii | مَسَارٌ طَبِيعِيٌّ | sentier de découv
 ar:nature:kathir-at-tilal | كَثِيرُ التِّلَالِ | vallonné | adj | B1 | kathīr at-tilāl | - | الْمِنْطَقَةُ كَثِيرَةُ التِّلَالِ وَالْأَوْدِيَةِ. | La région est vallonnée, pleine de collines et de vallées.
 ar:nature:nisf-al-qamar | نِصْفُ الْقَمَرِ | demi-lune | n | B1 | niṣf al-qamar | - | ظَهَرَ نِصْفُ الْقَمَرِ فَوْقَ الْأُفُقِ. | La demi-lune est apparue au-dessus de l'horizon.
 ar:nature:mushawshib | مُعْشَوْشِبٌ | herbeux, couvert d'herbe | adj | B1 | muʿshawshib | مُعْشَوْشِبَةٌ | رَعَتِ الْغَنَمُ فِي الْأَرْضِ الْمُعْشَوْشِبَةِ. | Les moutons ont brouté dans le terrain herbeux.
+ar:nature:tawr | طَوْرٌ | stade, phase | n | B1 | ṭawr | أَطْوَارٌ | الْقَمَرُ لَهُ أَطْوَارٌ. | La lune a des phases.
 ar:frequence:saqa-abreuver | سَقَى | abreuver, arroser | v | B2 | saqā | يَسْقِي · سَقْيٌ | سَقَى الْفَلَّاحُ الْأَشْجَارَ. | L'agriculteur a arrosé les arbres.
 ar:frequence:nabata | نَبَتَ | pousser (plante) ; germer | v | B2 | nabata | يَنْبُتُ · نَبَاتٌ | نَبَتَ الْعُشْبُ بَعْدَ الْمَطَرِ. | L'herbe a poussé après la pluie.
 ar:frequence:nabaa | نَبَعَ | jaillir | v | B2 | nabaʿa | يَنْبُعُ · نَبْعٌ | نَبَعَ الْمَاءُ مِنْ بَيْنِ الصُّخُورِ. | L'eau a jailli d'entre les rochers.
@@ -498,6 +500,7 @@ ar:nature:manghruf | مَانْغْرُوفٌ | mangrove | n | C1 | mānghrūf |
 ar:nature:ghayr-mamsus | غَيْرُ مَمْسُوسٍ | intact, vierge | adj | C1 | ghayr mamsūs | - | بَقِيَتِ الْغَابَةُ غَيْرَ مَمْسُوسَةٍ لِقُرُونٍ. | La forêt est restée intacte pendant des siècles.
 ar:nature:inhiyar-jalidiyy | اِنْهِيَارٌ جَلِيدِيٌّ | avalanche | n | C1 | inhiyār jalīdī | اِنْهِيَارَاتٌ جَلِيدِيَّةٌ | دَفَنَ اِنْهِيَارٌ جَلِيدِيٌّ الْقَرْيَةَ الصَّغِيرَةَ. | Une avalanche a enseveli le petit village.
 ar:nature:birkat-as-sukhur | بِرْكَةُ الصُّخُورِ | flaque de marée | n | C1 | birkat aṣ-ṣukhūr | - | وَجَدَ الطِّفْلُ سَمَكَةً صَغِيرَةً فِي بِرْكَةِ الصُّخُورِ. | L'enfant a trouvé un petit poisson dans la flaque de marée.
+ar:nature:matla | مَطْلَعٌ | lever (d'un astre) | n | C1 | maṭlaʿ | مَطَالِعُ | مَطْلَعُ الشَّمْسِ فِي الشَّرْقِ. | Le lever du soleil est à l'est.
 ar:frequence:rayhan | رَيْحَانٌ | basilic, plante odorante | n | C2 | rayḥān | رَيَاحِينُ | تَفُوحُ مِنَ الْحَدِيقَةِ رَائِحَةُ الرَّيْحَانِ. | Une odeur de basilic se dégage du jardin.
 ar:frequence:inhamara | اِنْهَمَرَ | tomber à verse ; pleuvoir à verse | v | C2 | inhamara | يَنْهَمِرُ · اِنْهِمَارٌ | اِنْهَمَرَ الْمَطَرُ طَوَالَ اللَّيْلِ. | La pluie est tombée à verse toute la nuit.
 ar:frequence:qaht | قَحْطٌ | disette, famine | n | C2 | qaḥṭ | - | أَصَابَ الْقَحْطُ الْبِلَادَ سَنَوَاتٍ طَوِيلَةً. | La disette a frappé le pays pendant de longues années.

@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Émotions et sentiments » (387 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Émotions et sentiments » (391 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_EMOTIONS = themeArUnifie(
@@ -41,6 +41,7 @@ ar:emotions:mataib | مَتَاعِبُ | ennuis, soucis | n | A2 | matāʿib | 
 ar:emotions:radin-an | رَاضٍ عَنْ | content de, satisfait de | adj | A2 | rāḍin ʿan | رَاضِيَةٌ عَنْ · رَاضُونَ عَنْ | الْمُدِيرُ رَاضٍ عَنْ عَمَلِكَ. | Le directeur est satisfait de ton travail.
 ar:emotions:mutashawwiq-ila | مُتَشَوِّقٌ إِلَى | impatient de, tout excité à l'idée de | adj | A2 | mutashawwiq ilā | مُتَشَوِّقَةٌ إِلَى · مُتَشَوِّقُونَ إِلَى | أَنَا مُتَشَوِّقٌ إِلَى السَّفَرِ. | J'ai hâte de voyager.
 ar:emotions:ibtasama-fi-wajh | اِبْتَسَمَ فِي وَجْهِ | sourire à (quelqu'un) | expr | A2 | ibtasama fī wajh | - | اِبْتَسَمَتِ الْمُعَلِّمَةُ فِي وَجْهِ التِّلْمِيذِ. | La maîtresse a souri à l'élève.
+ar:emotions:dahik | ضَاحِكٌ | rieur, riant | adj | A2 | ḍāḥik | ضَاحِكَةٌ · ضَاحِكُونَ | الطِّفْلُ ضَاحِكٌ فِي الْحَدِيقَةِ. | L'enfant rit dans le jardin.
 ar:emotions:amal | أَمَلٌ | espoir | n | B1 | amal | آمَالٌ | عِنْدِي أَمَلٌ كَبِيرٌ فِي النَّجَاحِ. | J'ai un grand espoir de réussir.
 ar:emotions:rahma | رَحْمَةٌ | miséricorde, compassion | n | B1 | raḥma | - | فِي قَلْبِهِ رَحْمَةٌ بِالنَّاسِ. | Il y a dans son cœur de la compassion pour les gens.
 ar:frequence:raghiba | رَغِبَ | désirer, souhaiter | v | B1 | raghiba | يَرْغَبُ · رَغْبَةٌ | رَغِبَ الْوَلَدُ فِي زِيَارَةِ جَدِّهِ. | Le garçon a désiré rendre visite à son grand-père.
@@ -122,6 +123,8 @@ ar:emotions:athna-ala | أَثْنَى عَلَى | faire l'éloge de, louer | v
 ar:emotions:faqada-al-ihtimam | فَقَدَ الِاهْتِمَامَ | perdre tout intérêt, se désintéresser | expr | B1 | faqada al-ihtimām | - | فَقَدَ الطِّفْلُ الِاهْتِمَامَ بِاللُّعْبَةِ بَعْدَ أُسْبُوعٍ. | L'enfant a perdu tout intérêt pour le jouet au bout d'une semaine.
 ar:emotions:zafar | ظَفَرٌ | triomphe | n | B1 | ẓafar | - | عَادَ الْجَيْشُ مِنَ الْمَعْرَكَةِ بِظَفَرٍ عَظِيمٍ. | L'armée est revenue du combat avec un grand triomphe.
 ar:emotions:raa-kabus | رَأَى كَابُوسًا | faire un cauchemar | expr | B1 | raʾā kābūs | - | رَأَى الطِّفْلُ كَابُوسًا فَبَكَى. | L'enfant a fait un cauchemar et il a pleuré.
+ar:emotions:hazina | حَزِنَ | s'affliger, être triste | v | B1 | ḥazina | يَحْزَنُ · حُزْنٌ | وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ. | Ils n'auront rien à craindre et ils ne seront pas affligés (Coran 2:262).
+ar:emotions:ghadban | غَضْبَانُ | furieux, en colère | adj | B1 | ghaḍbān | غَضْبَى · غِضَابٌ | كَانَ الْأَبُ غَضْبَانَ مِنْ تَأَخُّرِ ابْنِهِ. | Le père était en colère à cause du retard de son fils.
 ar:emotions:hasada | حَسَدَ | envier, jalouser | v | B2 | ḥasada | يَحْسُدُ · حَسَدٌ | لَا تَحْسُدْ أَخَاكَ. | Ne jalouse pas ton frère.
 ar:emotions:atifa | عَاطِفَةٌ | sentiment, élan du cœur | n | B2 | ʿāṭifa | عَوَاطِفُ | لِلْأُمِّ عَاطِفَةٌ قَوِيَّةٌ نَحْوَ أَوْلَادِهَا. | Une mère a un sentiment fort envers ses enfants.
 ar:frequence:yaisa | يَئِسَ | désespérer | v | B2 | yaʾisa | يَيْأَسُ · يَأْسٌ | لَا تَيْأَسْ مِنْ رَحْمَةِ اللّٰهِ. | Ne désespère pas de la miséricorde de Dieu.
@@ -345,6 +348,7 @@ ar:emotions:kazama | كَظَمَ | ravaler (ses larmes, sa colère), réprimer 
 ar:emotions:istalqa-min-ad-dahik | اِسْتَلْقَى مِنَ الضَّحِكِ | se tordre de rire | expr | C1 | istalqā min aḍ-ḍaḥik | - | اِسْتَلْقَى الْأَوْلَادُ مِنَ الضَّحِكِ عِنْدَ سَمَاعِ النُّكْتَةِ. | Les enfants se sont tordus de rire en entendant la blague.
 ar:emotions:thara-thairuh | ثَارَ ثَائِرُهُ | se mettre dans une colère noire, s'emporter | expr | C1 | thāra thāʾiruh | - | ثَارَ ثَائِرُ الْأَبِ عِنْدَمَا رَأَى الْفَوْضَى. | Le père s'est mis dans une colère noire en voyant le désordre.
 ar:emotions:taqa-ila | تَاقَ إِلَى | désirer ardemment, aspirer à | v | C1 | tāqa ilā | يَتُوقُ · تَوْقٌ | تَاقَ الْغَرِيبُ إِلَى بَلَدِهِ. | L'étranger aspirait ardemment à son pays.
+ar:emotions:mustabshir | مُسْتَبْشِرٌ | rayonnant de joie | adj | C1 | mustabshir | مُسْتَبْشِرَةٌ · مُسْتَبْشِرُونَ | رَجَعَ الْفَائِزُ مُسْتَبْشِرًا. | Le vainqueur est rentré rayonnant de joie.
 ar:frequence:bahij | بَهِيجٌ | joyeux, splendide | adj | C2 | bahīj | بَهِيجَةٌ | لَبِسَ الْأَطْفَالُ ثِيَابًا بَهِيجَةً فِي الْعِيدِ. | Les enfants ont porté des habits éclatants pour la fête.
 ar:frequence:najwa | نَجْوَى | confidence, aparté | n | C2 | najwā | - | كَانَتْ بَيْنَهُمَا نَجْوَى طَوِيلَةٌ. | Il y eut entre eux une longue confidence.
 ar:frequence:dahisha | دَهِشَ | être étonné, stupéfait | v | C2 | dahisha | يَدْهَشُ · دَهْشَةٌ | دَهِشَ الرَّجُلُ لِمَا رَأَى. | L'homme a été stupéfait de ce qu'il a vu.

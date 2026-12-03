@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Expressions et formules » (754 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Expressions et formules » (755 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_EXPRESSIONS = themeArUnifie(
@@ -32,6 +32,7 @@ ar:expressions:lima-la | لِمَ لَا | pourquoi pas | expr | A1 | lima lā |
 ar:expressions:fikra-jayyida | فِكْرَةٌ جَيِّدَةٌ | c'est une bonne idée | expr | A1 | fikra jayyida | - | نَذْهَبُ إِلَى الْبَحْرِ غَدًا؟ فِكْرَةٌ جَيِّدَةٌ! | On va à la mer demain ? Bonne idée !
 ar:expressions:hayya-bina | هَيَّا بِنَا | allons-y, on y va | expr | A1 | hayyā binā | - | هَيَّا بِنَا نَذْهَبْ إِلَى الْمَدْرَسَةِ. | Allons-y, partons à l'école.
 ar:expressions:kana-yumkin | كَانَ يُمْكِنُ | pouvait, aurait pu | expr | A1 | kāna yumkin | - | كَانَ يُمْكِنُ أَنْ يَنْجَحَ لَوْ دَرَسَ أَكْثَرَ. | Il aurait pu réussir s'il avait plus étudié.
+ar:expressions:la-ilaha-illa-llah | لَا إِلٰهَ إِلَّا اللّٰهُ | il n'y a de divinité qu'Allah (attestation d'unicité) | expr | A1 | lā ilāha illā llāh | - | فَاعْلَمْ أَنَّهُ لَا إِلٰهَ إِلَّا اللّٰهُ. | Sache donc qu'il n'y a de divinité qu'Allah (Coran 47:19).
 ar:expressions:la-bas | لَا بَأْسَ | ce n'est pas grave | expr | A2 | lā baʾs | - | لَا بَأْسَ، سَنَبْدَأُ غَدًا. | Ce n'est pas grave, nous commencerons demain.
 ar:expressions:ana-asif | أَنَا آسِفٌ | je suis désolé (pour s'excuser) | expr | A2 | anā āsif | - | أَنَا آسِفٌ لِتَأَخُّرِي. | Je suis désolé de mon retard.
 ar:expressions:la-mushkila | لَا مُشْكِلَةَ | pas de problème | expr | A2 | lā mushkila | - | لَا مُشْكِلَةَ، سَنَجِدُ حَلًّا. | Pas de problème, nous trouverons une solution.

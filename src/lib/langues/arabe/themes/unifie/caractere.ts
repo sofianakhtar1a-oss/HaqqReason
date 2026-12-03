@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Caractère et personnalité » (520 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Caractère et personnalité » (522 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_CARACTERE = themeArUnifie(
@@ -102,6 +102,7 @@ ar:caractere:muhaffaz | مُحَفَّزٌ | motivé, stimulé | adj | B1 | mu�
 ar:caractere:fazz-maa | فَظٌّ مَعَ | grossier avec, impoli envers | adj | B1 | faẓẓ maʿa | - | كَانَ الْبَائِعُ فَظًّا مَعَ الزَّبَائِنِ. | Le vendeur était grossier avec les clients.
 ar:caractere:anid-ka-l-baghl | عَنِيدٌ كَالْبَغْلِ | têtu comme une mule | expr | B1 | ʿanīd ka-l-baghl | - | أَخِي عَنِيدٌ كَالْبَغْلِ لَا يُغَيِّرُ رَأْيَهُ. | Mon frère est têtu comme une mule, il ne change pas d'avis.
 ar:caractere:mahasin-wa-masawi | مَحَاسِنُ وَمَسَاوِئُ | qualités et défauts | expr | B1 | maḥāsin wa-masāwiʾ | - | لِكُلِّ إِنْسَانٍ مَحَاسِنُ وَمَسَاوِئُ. | Chaque personne a des qualités et des défauts.
+ar:caractere:kadhdhab | كَذَّابٌ | grand menteur | n | B1 | kadhdhāb | كَذَّابُونَ | لَا نُصَدِّقُ الْكَذَّابَ. | Nous ne croyons pas le grand menteur.
 ar:pensee:sidq | صِدْقٌ | sincérité, véracité | n | B2 | ṣidq | - | الصِّدْقُ أَسَاسُ الثِّقَةِ. | La sincérité est le fondement de la confiance.
 ar:emotions:damir | ضَمِيرٌ | conscience (morale) | n | B2 | ḍamīr | ضَمَائِرُ | عِنْدَ الصَّادِقِ ضَمِيرٌ حَيٌّ. | L'homme sincère a une conscience vivante.
 ar:emotions:tab | طَبْعٌ | tempérament, nature | n | B2 | ṭabʿ | طِبَاعٌ | طَبْعُهُ هَادِئٌ. | Son tempérament est calme.
@@ -237,6 +238,7 @@ ar:caractere:asaa-at-tasarruf | أَسَاءَ التَّصَرُّفَ | se con
 ar:caractere:mufrit-fi-al-himaya | مُفْرِطٌ فِي الْحِمَايَةِ | surprotecteur | adj | B2 | mufriṭ fī al-ḥimāya | مُفْرِطَةٌ فِي الْحِمَايَةِ | أُمِّي مُفْرِطَةٌ فِي الْحِمَايَةِ لِأَنَّهَا تَخَافُ عَلَيَّ. | Ma mère est surprotectrice parce qu'elle a peur pour moi.
 ar:caractere:tamattaa-bi-hiss-ad-duaba | تَمَتَّعَ بِحِسِّ الدُّعَابَةِ | avoir le sens de l'humour | expr | B2 | tamattaʿa bi-ḥiss ad-duʿāba | - | يَتَمَتَّعُ جَدِّي بِحِسِّ الدُّعَابَةِ حَتَّى فِي كِبَرِهِ. | Mon grand-père a le sens de l'humour même dans sa vieillesse.
 ar:caractere:tahamaqa | تَحَامَقَ | faire l'idiot, faire l'imbécile | v | B2 | taḥāmaqa | يَتَحَامَقُ · تَحَامُقٌ | تَحَامَقَ الْوَلَدُ أَمَامَ زُمَلَائِهِ. | Le garçon a fait l'idiot devant ses camarades.
+ar:caractere:kafur | كَفُورٌ | ingrat | adj | B2 | kafūr | - | الْإِنْسَانُ الْكَفُورُ لَا يَشْكُرُ أَحَدًا. | L'homme ingrat ne remercie personne.
 ar:frequence:rashid | رَشِيدٌ | sensé, bien guidé | adj | C1 | rashīd | رَشِيدَةٌ · رُشَدَاءُ | هُوَ رَجُلٌ رَشِيدٌ يَتَصَرَّفُ بِحِكْمَةٍ. | C'est un homme sensé qui agit avec sagesse.
 ar:frequence:hayba | هَيْبَةٌ | prestige, crainte révérencielle | n | C1 | hayba | - | لِلْقَاضِي هَيْبَةٌ فِي قُلُوبِ النَّاسِ. | Le juge a du prestige dans le cœur des gens.
 ar:frequence:yaqaza | يَقَظَةٌ | éveil, vigilance | n | C1 | yaqaẓa | - | يَحْتَاجُ الْحَارِسُ إِلَى يَقَظَةٍ دَائِمَةٍ. | Le gardien a besoin d'une vigilance constante.

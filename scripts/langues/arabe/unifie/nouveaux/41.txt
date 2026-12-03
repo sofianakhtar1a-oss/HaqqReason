@@ -1,0 +1,145 @@
+90001 | liaison | هٰذَانِ | ces deux (ceci, au duel masculin) | pron | B1 | hādhān | هَاتَانِ | هٰذَانِ خَصْمَانِ. | Voici deux adversaires (Coran 22:19).
+90002 | liaison | أَنْتُمَا | vous deux | pron | A2 | antumā | - | أَنْتُمَا صَدِيقَانِ جَيِّدَانِ. | Vous deux êtes de bons amis.
+90003 | liaison | إِيَّا | (support du pronom complément placé en tête : iyyāka « toi », iyyāhu « lui ») | pron | B1 | iyyā | - | إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ. | C'est Toi que nous adorons et c'est Toi dont nous implorons l'aide (Coran 1:5).
+90004 | liaison | شِمَالٌ | gauche (côté gauche) | n | A2 | shimāl | شَمَائِلُ | عَنِ الْيَمِينِ وَعَنِ الشِّمَالِ. | à droite et à gauche (Coran 70:37).
+90005 | liaison | أُولُو | possesseurs de, doués de (ulī au génitif et à l'accusatif) | n | B2 | ulū | أُولَاتُ | أُولُو الْقُرْبَى. | les proches (litt. les possesseurs de la parenté) (Coran 4:8).
+90006 | liaison | آلٌ | famille (de), gens (de) | n | B2 | āl | - | وَلَقَدْ جَاءَ آلَ فِرْعَوْنَ النُّذُرُ. | Les avertissements sont venus aux gens de Pharaon (Coran 54:41).
+90007 | liaison | أَيَّانَ | quand ? (pour une échéance à venir) | adv | C1 | ayyāna | - | أَيَّانَ يَوْمُ الدِّينِ؟ | Quand viendra le jour de la rétribution (Coran 51:12) ?
+90008 | liaison | أَلَّا | que … ne … pas (an + lā) | conj | C1 | allā | - | أَلَّا تَعْبُدُوا إِلَّا اللّٰهَ. | de n'adorer qu'Allah (Coran 11:2).
+90009 | liaison | أَنَّمَا | que (en vérité), que seulement | conj | C1 | annamā | - | أَنَّمَا إِلٰهُكُمْ إِلٰهٌ وَاحِدٌ. | que votre divinité est une divinité unique (Coran 18:110).
+90010 | liaison | بِمَا | par ce que, avec ce que (bi + mā) | expr | B1 | bimā | - | جَزَاءً بِمَا كَانُوا يَعْمَلُونَ. | en récompense de ce qu'ils faisaient (Coran 56:24).
+90011 | liaison | عَمَّا | de ce que, au sujet de ce que (ʿan + mā) | expr | B2 | ʿammā | - | سُبْحَانَ اللّٰهِ عَمَّا يَصِفُونَ. | Gloire à Allah, bien au-dessus de ce qu'ils décrivent (Coran 37:159) !
+90012 | liaison | فِيمَا | dans ce que (fī + mā) | expr | B2 | fīmā | - | فِيمَا كَانُوا فِيهِ يَخْتَلِفُونَ. | dans ce sur quoi ils divergeaient (Coran 32:25).
+90013 | liaison | لِمَا | pour ce que, à ce que (li + mā) | expr | B2 | limā | - | هَيْهَاتَ هَيْهَاتَ لِمَا تُوعَدُونَ. | Que c'est loin, que c'est loin, ce qui vous est promis (Coran 23:36) !
+90014 | liaison | مِمَّا | de ce que, parmi ce que (min + mā) | expr | B1 | mimmā | - | وَفَوَاكِهَ مِمَّا يَشْتَهُونَ. | et des fruits parmi ce qu'ils désirent (Coran 77:42).
+90015 | liaison | مِمَّنْ | de ceux qui, parmi ceux qui (min + man) | expr | B2 | mimman | - | وَمِمَّنْ خَلَقْنَا أُمَّةٌ يَهْدُونَ بِالْحَقِّ. | Et parmi ceux que Nous avons créés, il y a une communauté qui guide par la vérité (Coran 7:181).
+90016 | liaison | سَوْفَ | (particule du futur, souvent plus éloigné que sa-) | det | A2 | sawfa | - | كَلَّا سَوْفَ تَعْلَمُونَ. | Non ! Vous saurez bientôt (Coran 102:3).
+90017 | liaison | سَ | (préfixe du futur proche, collé au verbe) | det | A2 | sa | - | كَلَّا سَيَعْلَمُونَ. | Non ! Ils sauront bientôt (Coran 78:4).
+90018 | liaison | أَمْ | ou (dans une alternative), ou bien | conj | B1 | am | - | أَمْ لِلْإِنْسَانِ مَا تَمَنَّى؟ | Ou bien l'homme aura-t-il ce qu'il désire (Coran 53:24) ?
+90019 | liaison | يَا أَيُّهَا | ô ! (appel devant un nom avec l'article) | expr | A2 | yā ayyuhā | يَا أَيَّتُهَا | يَا أَيُّهَا النَّاسُ اعْبُدُوا رَبَّكُمُ. | Ô gens, adorez votre Seigneur (Coran 2:21) !
+90020 | expressions | لَا إِلٰهَ إِلَّا اللّٰهُ | il n'y a de divinité qu'Allah (attestation d'unicité) | expr | A1 | lā ilāha illā llāh | - | فَاعْلَمْ أَنَّهُ لَا إِلٰهَ إِلَّا اللّٰهُ. | Sache donc qu'il n'y a de divinité qu'Allah (Coran 47:19).
+90021 | liaison | إِنْ هُوَ إِلَّا | il n'est rien d'autre que… (restriction) | expr | B2 | in huwa illā | - | إِنْ هُوَ إِلَّا رَجُلٌ بِهِ جِنَّةٌ. | Ce n'est qu'un homme atteint de folie (Coran 23:25).
+90022 | liaison | مَا هٰذَا إِلَّا | ce n'est qu'un… (restriction) | expr | B2 | mā hādhā illā | - | مَا هٰذَا إِلَّا بَشَرٌ مِثْلُكُمْ. | Ce n'est qu'un être humain comme vous (Coran 23:24).
+90023 | liaison | بِئْسَمَا | quelle mauvaise chose que… (biʾsa + mā) | expr | B2 | biʾsamā | - | بِئْسَمَا اشْتَرَوْا بِهِ أَنْفُسَهُمْ. | Quel mauvais prix ils ont obtenu en échange d'eux-mêmes (Coran 2:90) !
+90024 | famille | اِبْنَةٌ | fille (« fille de… » dans une filiation) | n | B1 | ibna | بَنَاتٌ | وَمَرْيَمَ ابْنَتَ عِمْرَانَ. | et Marie, fille de ʿImrān (Coran 66:12).
+90025 | liaison | تَاللّٰهِ | par Allah ! (serment avec ta-) | expr | B2 | tāllāh | - | قَالُوا تَاللّٰهِ لَقَدْ عَلِمْتُمْ. | Ils dirent : « Par Allah ! Vous savez bien… » (Coran 12:73).
+90026 | liaison | لَ | certes, en vérité (lām d'insistance devant le sujet ou le verbe) | det | B2 | la | - | لَيُوسُفُ وَأَخُوهُ أَحَبُّ إِلَى أَبِينَا. | Joseph et son frère sont certes plus aimés de notre père (Coran 12:8).
+90027 | liaison | لٰكِنَّ | mais (avec nom à l'accusatif) | conj | B1 | lākinna | - | وَلٰكِنَّ أَكْثَرَ النَّاسِ لَا يَشْكُرُونَ. | mais la plupart des gens ne sont pas reconnaissants (Coran 40:61).
+90028 | liaison | بَيْنَ يَدَيْ | devant, en présence de, avant (litt. entre les mains de) | expr | B2 | bayna yaday | - | نَذِيرٌ لَكُمْ بَيْنَ يَدَيْ عَذَابٍ شَدِيدٍ. | un avertisseur pour vous avant un châtiment terrible (Coran 34:46).
+90029 | coran | الرَّحْمٰنُ | Le Tout Miséricordieux (l'un des noms d'Allah) | n | A2 | ar-raḥmān | - | الرَّحْمٰنُ عَلَى الْعَرْشِ اسْتَوَى. | Le Tout Miséricordieux s'est établi sur le Trône (Coran 20:5).
+90030 | coran | سَمِيعٌ | qui entend tout, audient | adj | B1 | samīʿ | - | فَإِنَّ اللّٰهَ سَمِيعٌ عَلِيمٌ. | Allah est Audient et Omniscient (Coran 2:227).
+90031 | coran | شَكُورٌ | très reconnaissant (Allah : qui récompense généreusement) | adj | B2 | shakūr | - | وَاللّٰهُ شَكُورٌ حَلِيمٌ. | Allah est Très Reconnaissant et Longanime (Coran 64:17).
+90032 | coran | قَدِيرٌ | omnipotent, capable de tout | adj | B1 | qadīr | - | وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ. | Et Il est capable de toute chose (Coran 67:1).
+90033 | coran | تَوَّابٌ | qui accueille sans cesse le repentir (Allah) ; très repentant (homme) | adj | B2 | tawwāb | تَوَّابُونَ | وَأَنَّ اللّٰهَ تَوَّابٌ حَكِيمٌ. | et qu'Allah est très prompt à accueillir le repentir, et sage (Coran 24:10).
+90034 | coran | حَفِيظٌ | gardien, qui veille et préserve | adj | B2 | ḥafīẓ | - | إِنِّي حَفِيظٌ عَلِيمٌ. | Je suis un gardien avisé (Coran 12:55).
+90035 | coran | عَلِيٌّ | élevé, très haut | adj | B1 | ʿaliyy | عَلِيَّةٌ | وَهُوَ الْعَلِيُّ الْعَظِيمُ. | Et Il est le Très Haut, l'Immense (Coran 2:255).
+90036 | coran | أَشَدُّ | plus fort, plus dur, plus intense | adj | B1 | ashadd | - | فَأَهْلَكْنَا أَشَدَّ مِنْهُمْ بَطْشًا. | Nous avons anéanti des gens plus redoutables qu'eux par leur force (Coran 43:8).
+90037 | coran | أَعْلَمُ | plus savant, qui sait mieux | adj | A2 | aʿlam | - | اللّٰهُ أَعْلَمُ بِمَا تَعْمَلُونَ. | Allah sait mieux ce que vous faites (Coran 22:68).
+90038 | coran | أَقْرَبُ | plus proche | adj | A2 | aqrab | - | وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنْكُمْ. | Et Nous sommes plus proches de lui que vous (Coran 56:85).
+90039 | coran | أَحَقُّ | plus en droit, plus digne | adj | B2 | aḥaqq | - | وَاللّٰهُ وَرَسُولُهُ أَحَقُّ أَنْ يُرْضُوهُ. | Allah et Son messager sont plus dignes d'être satisfaits (Coran 9:62).
+90040 | coran | أَظْلَمُ | plus injuste | adj | B2 | aẓlam | - | إِنَّهُمْ كَانُوا هُمْ أَظْلَمَ وَأَطْغَى. | Eux étaient plus injustes et plus rebelles (Coran 53:52).
+90041 | coran | أَهْدَى | mieux guidé, plus droit | adj | B2 | ahdā | - | أَعْلَمُ بِمَنْ هُوَ أَهْدَى سَبِيلًا. | sait mieux qui est le mieux guidé dans sa voie (Coran 17:84).
+90042 | coran | أَوْلَى | plus proche, plus digne (de), prioritaire | adj | B2 | awlā | - | النَّبِيُّ أَوْلَى بِالْمُؤْمِنِينَ مِنْ أَنْفُسِهِمْ. | Le Prophète a plus de droit sur les croyants qu'ils n'en ont sur eux-mêmes (Coran 33:6).
+90043 | coran | نَعَمٌ | bétail (chameaux, bovins, ovins) | n | B2 | naʿam | أَنْعَامٌ | وَالْأَنْعَامَ خَلَقَهَا لَكُمْ. | Et le bétail, Il l'a créé pour vous (Coran 16:5).
+90044 | coran | سِرَاجٌ | lampe, flambeau | n | B2 | sirāj | سُرُجٌ | وَجَعَلَ الشَّمْسَ سِرَاجًا. | et Il a fait du soleil une lampe (Coran 71:16).
+90045 | coran | آلَاءٌ | bienfaits, faveurs (pluriel) | n | C1 | ālāʾ | - | فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ؟ | Lequel donc des bienfaits de votre Seigneur niez-vous, vous deux (Coran 55:13) ?
+90046 | coran | أَجْمَعُونَ | tous ensemble, tous sans exception | adj | B2 | ajmaʿūn | أَجْمَعِينَ | وَجُنُودُ إِبْلِيسَ أَجْمَعُونَ. | et toutes les armées d'Iblis (Coran 26:95).
+90047 | coran | سَوَاءٌ | pareil, égal, indifférent | adj | B1 | sawāʾ | - | الْأَمْرَانِ عِنْدِي سَوَاءٌ. | Les deux choses sont égales pour moi.
+90048 | coran | دَارٌ | demeure, maison ; séjour | n | A2 | dār | دُورٌ · دِيَارٌ | لَهُمْ دَارُ السَّلَامِ عِنْدَ رَبِّهِمْ. | Ils auront la demeure de la paix auprès de leur Seigneur (Coran 6:127).
+90049 | coran | مُسَمًّى | fixé, déterminé (un terme fixé) | adj | B2 | musammā | - | إِلَى أَجَلٍ مُسَمًّى. | jusqu'à un terme fixé (Coran 22:33).
+90050 | coran | وَيْلٌ | malheur, perdition | n | B1 | wayl | - | وَيْلٌ لِلْمُطَفِّفِينَ. | Malheur à ceux qui trichent sur la mesure (Coran 83:1) !
+90051 | coran | يَوْمَئِذٍ | ce jour-là | adv | B1 | yawmaʾidhin | - | وُجُوهٌ يَوْمَئِذٍ نَاضِرَةٌ. | Ce jour-là, des visages seront radieux (Coran 75:22).
+90052 | coran | جَحِيمٌ | enfer, brasier | n | B2 | jaḥīm | - | لَتَرَوُنَّ الْجَحِيمَ. | Vous verrez certes la Fournaise (Coran 102:6) !
+90053 | coran | مُبِينٌ | clair, évident | adj | B1 | mubīn | - | بِلِسَانٍ عَرَبِيٍّ مُبِينٍ. | en une langue arabe claire (Coran 26:195).
+90055 | coran | إِثْمٌ | péché, faute grave | n | B1 | ithm | آثَامٌ | أَخَذَتْهُ الْعِزَّةُ بِالْإِثْمِ. | l'orgueil le pousse au péché (Coran 2:206).
+90056 | coran | جُنَاحٌ | faute, blâme (« il n'y a pas de mal à… ») | n | B2 | junāḥ | - | لَيْسَ عَلَيْكُمْ جُنَاحٌ. | Il n'y a pas de blâme sur vous (Coran 24:29).
+90057 | religion | آدَمُ | Adam | n | A2 | ādam | - | فَتَلَقَّى آدَمُ مِنْ رَبِّهِ كَلِمَاتٍ. | Adam reçut de son Seigneur des paroles (Coran 2:37).
+90059 | religion | إِبْرَاهِيمُ | Abraham | n | A2 | ibrāhīm | - | سَلَامٌ عَلَى إِبْرَاهِيمَ. | Paix sur Abraham (Coran 37:109) !
+90060 | religion | لُوطٌ | Lot | n | A2 | lūṭ | - | كَذَّبَتْ قَوْمُ لُوطٍ الْمُرْسَلِينَ. | Le peuple de Lot a traité les messagers de menteurs (Coran 26:160).
+90062 | religion | إِسْحَاقُ | Isaac | n | A2 | isḥāq | - | وَبَشَّرْنَاهُ بِإِسْحَاقَ نَبِيًّا. | Nous lui avons annoncé Isaac comme prophète (Coran 37:112).
+90063 | religion | يَعْقُوبُ | Jacob | n | A2 | yaʿqūb | - | وَوَهَبْنَا لَهُ إِسْحَاقَ وَيَعْقُوبَ نَافِلَةً. | Nous lui avons donné Isaac et Jacob en surcroît (Coran 21:72).
+90064 | religion | إِسْرَائِيلُ | Israël (surnom du prophète Jacob) ; les fils d'Israël : banū isrāʾīl | n | B1 | isrāʾīl | - | يَا بَنِي إِسْرَائِيلَ اذْكُرُوا نِعْمَتِيَ. | Ô fils d'Israël, rappelez-vous Mon bienfait (Coran 2:40).
+90065 | religion | يُوسُفُ | Joseph | n | A2 | yūsuf | - | يُوسُفُ أَعْرِضْ عَنْ هٰذَا. | Joseph, détourne-toi de cela (Coran 12:29) !
+90066 | religion | هُودٌ | Houd (prophète du peuple de ʿĀd) | n | B1 | hūd | - | إِذْ قَالَ لَهُمْ أَخُوهُمْ هُودٌ أَلَا تَتَّقُونَ؟ | Quand leur frère Houd leur dit : « Ne craindrez-vous pas (Allah) ? » (Coran 26:124).
+90067 | religion | شُعَيْبٌ | Chou'ayb (prophète de Madyan) | n | B1 | shuʿayb | - | إِذْ قَالَ لَهُمْ شُعَيْبٌ أَلَا تَتَّقُونَ؟ | Quand Chou'ayb leur dit : « Ne craindrez-vous pas (Allah) ? » (Coran 26:177).
+90070 | religion | مَرْيَمُ | Marie | n | A2 | maryam | - | وَلَمَّا ضُرِبَ ابْنُ مَرْيَمَ مَثَلًا. | Et quand on a cité le fils de Marie en exemple (Coran 43:57).
+90071 | religion | عَادٌ | ʿĀd (peuple de Houd) | n | B1 | ʿād | - | كَذَّبَتْ عَادٌ الْمُرْسَلِينَ. | Les ʿĀd ont traité les messagers de menteurs (Coran 26:123).
+90072 | religion | ثَمُودُ | Thamoud (peuple de Sāliḥ) | n | B1 | thamūd | - | كَذَّبَتْ ثَمُودُ الْمُرْسَلِينَ. | Les Thamoud ont traité les messagers de menteurs (Coran 26:141).
+90073 | famille | أَبَوَانِ | les deux parents (père et mère) | n | B1 | abawān | أَبَوَيْنِ | آوَى إِلَيْهِ أَبَوَيْهِ. | il accueillit auprès de lui ses parents (Coran 12:99).
+90074 | famille | أُنْثَى | femelle, femme | n | B1 | unthā | إِنَاثٌ | الذَّكَرَ وَالْأُنْثَى. | le mâle et la femelle (Coran 53:45).
+90075 | coran | مَلَأٌ | notables, élite (d'un peuple) | n | C1 | malaʾ | - | قَالَ الْمَلَأُ مِنْ قَوْمِهِ. | Les notables de son peuple dirent (Coran 7:60).
+90077 | coran | فَسَقَ | transgresser, s'écarter de l'obéissance | v | C1 | fasaqa | يَفْسُقُ · فِسْقٌ | فَفَسَقَ عَنْ أَمْرِ رَبِّهِ. | Il s'écarta alors de l'ordre de son Seigneur (Coran 18:50).
+90078 | verbes | قَعَدَ | s'asseoir ; rester (assis, sans agir) | v | A2 | qaʿada | يَقْعُدُ · قُعُودٌ | وَقَعَدَ الَّذِينَ كَذَبُوا اللّٰهَ وَرَسُولَهُ. | Et ceux qui ont menti à Allah et à Son messager sont restés (chez eux) (Coran 9:90).
+90079 | coran | مَكَرَ | comploter, user de ruse | v | B2 | makara | يَمْكُرُ · مَكْرٌ | وَقَدْ مَكَرَ الَّذِينَ مِنْ قَبْلِهِمْ. | Ceux d'avant eux ont déjà comploté (Coran 13:42).
+90080 | verbes | عَقَلَ | comprendre, raisonner | v | B1 | ʿaqala | يَعْقِلُ · عَقْلٌ | لَعَلَّكُمْ تَعْقِلُونَ. | afin que vous raisonniez (Coran 12:2).
+90081 | emotions | حَزِنَ | s'affliger, être triste | v | B1 | ḥazina | يَحْزَنُ · حُزْنٌ | وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ. | Ils n'auront rien à craindre et ils ne seront pas affligés (Coran 2:262).
+90082 | verbes | حَسِبَ | penser, croire, supposer | v | B2 | ḥasiba | يَحْسَبُ · حُسْبَانٌ | يَحْسَبُ أَنَّ مَالَهُ أَخْلَدَهُ. | Il croit que sa richesse l'a rendu immortel (Coran 104:3).
+90083 | verbes | رَحِمَ | faire miséricorde, avoir pitié | v | A2 | raḥima | يَرْحَمُ · رَحْمَةٌ | وَقُلْ رَبِّ ارْحَمْهُمَا. | Et dis : « Seigneur, fais-leur miséricorde » (Coran 17:24).
+90084 | coran | بَصُرَ | voir, discerner | v | C1 | baṣura | يَبْصُرُ · بَصَرٌ | قَالَ بَصُرْتُ بِمَا لَمْ يَبْصُرُوا بِهِ. | Il dit : « J'ai vu ce qu'ils n'ont pas vu » (Coran 20:96).
+90085 | verbes | حَيِيَ | vivre | v | B2 | ḥayiya | يَحْيَا · حَيَاةٌ | ثُمَّ لَا يَمُوتُ فِيهَا وَلَا يَحْيَى. | Puis il n'y mourra pas et n'y vivra pas (Coran 87:13).
+90086 | coran | غَرَّ | tromper, leurrer | v | B2 | gharra | يَغُرُّ · غُرُورٌ | فَلَا تَغُرَّنَّكُمُ الْحَيَاةُ الدُّنْيَا. | Que la vie d'ici-bas ne vous trompe donc pas (Coran 35:5) !
+90088 | coran | وَزَرَ | porter (un fardeau), être chargé | v | C1 | wazara | يَزِرُ · وِزْرٌ | أَلَّا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَى. | Nul ne portera le fardeau d'autrui (Coran 53:38).
+90089 | religion | تَابَ | se repentir | v | A2 | tāba | يَتُوبُ · تَوْبَةٌ | وَإِنِّي لَغَفَّارٌ لِمَنْ تَابَ وَآمَنَ وَعَمِلَ صَالِحًا ثُمَّ اهْتَدَى. | Je pardonne largement à celui qui se repent, croit, accomplit le bien, puis suit la bonne voie (Coran 20:82).
+90090 | coran | بَغَى | vouloir, rechercher ; se rebeller | v | B2 | baghā | يَبْغِي · بَغْيٌ | لَا يَبْغُونَ عَنْهَا حِوَلًا. | Ils ne voudront pas en être déplacés (Coran 18:108).
+90091 | verbes-plus | نَبَّأَ | informer, annoncer | v | B2 | nabbaʾa | يُنَبِّئُ · تَنْبِئَةٌ | ثُمَّ يُنَبِّئُكُمْ بِمَا كُنْتُمْ تَعْمَلُونَ. | Puis Il vous informera de ce que vous faisiez (Coran 6:60).
+90092 | verbes-plus | أَبْصَرَ | voir, observer | v | B2 | abṣara | يُبْصِرُ · إِبْصَارٌ | وَأَبْصِرْهُمْ فَسَوْفَ يُبْصِرُونَ. | Observe-les : ils verront bientôt (Coran 37:175).
+90093 | verbes-plus | أَفْلَحَ | réussir, être heureux | v | B1 | aflaḥa | يُفْلِحُ · إِفْلَاحٌ | قَدْ أَفْلَحَ الْمُؤْمِنُونَ. | Bienheureux sont les croyants (Coran 23:1) !
+90094 | verbes-plus | أَنْزَلَ | faire descendre, révéler | v | A2 | anzala | يُنْزِلُ · إِنْزَالٌ | مَا أَنْزَلْنَا عَلَيْكَ الْقُرْآنَ لِتَشْقَى. | Nous ne t'avons pas révélé le Coran pour que tu sois malheureux (Coran 20:2).
+90095 | verbes-plus | أَتَمَّ | achever, accomplir | v | B2 | atamma | يُتِمُّ · إِتْمَامٌ | فَإِنْ أَتْمَمْتَ عَشْرًا فَمِنْ عِنْدِكَ. | Si tu en accomplis dix, cela viendra de toi (Coran 28:27).
+90096 | verbes-plus | أَحَلَّ | rendre licite, permettre | v | B1 | aḥalla | يُحِلُّ · إِحْلَالٌ | لَا تُحَرِّمُوا طَيِّبَاتِ مَا أَحَلَّ اللّٰهُ لَكُمْ. | N'interdisez pas les bonnes choses qu'Allah vous a rendues licites (Coran 5:87).
+90097 | verbes-plus | أَضَلَّ | égarer, faire dévier | v | B1 | aḍalla | يُضِلُّ · إِضْلَالٌ | وَأَضَلَّ فِرْعَوْنُ قَوْمَهُ وَمَا هَدَى. | Pharaon égara son peuple et ne le guida pas (Coran 20:79).
+90098 | verbes-plus | أَذَاقَ | faire goûter | v | B2 | adhāqa | يُذِيقُ · إِذَاقَةٌ | وَإِذَا أَذَقْنَا النَّاسَ رَحْمَةً فَرِحُوا بِهَا. | Quand Nous faisons goûter une miséricorde aux gens, ils s'en réjouissent (Coran 30:36).
+90099 | verbes-plus | أَرَى | faire voir, montrer | v | B2 | arā | يُرِي · إِرَاءَةٌ | رَبِّ أَرِنِي كَيْفَ تُحْيِي الْمَوْتَى. | Seigneur, montre-moi comment Tu rends la vie aux morts (Coran 2:260).
+90100 | verbes-plus | أَنْجَى | sauver, délivrer | v | B2 | anjā | يُنْجِي · إِنْجَاءٌ | وَأَنْجَيْنَا مُوسَى وَمَنْ مَعَهُ أَجْمَعِينَ. | Nous avons sauvé Moïse et tous ceux qui étaient avec lui (Coran 26:65).
+90101 | verbes-plus | آذَى | faire du mal, importuner, offenser | v | B2 | ādhā | يُؤْذِي · إِيذَاءٌ | إِنَّ الَّذِينَ يُؤْذُونَ اللّٰهَ وَرَسُولَهُ. | Ceux qui offensent Allah et Son messager (Coran 33:57).
+90102 | verbes-plus | تَفَكَّرَ | réfléchir | v | B1 | tafakkara | يَتَفَكَّرُ · تَفَكُّرٌ | إِنَّ فِي ذٰلِكَ لَآيَةً لِقَوْمٍ يَتَفَكَّرُونَ. | Il y a en cela un signe pour des gens qui réfléchissent (Coran 16:11).
+90103 | verbes-plus | تَرَبَّصَ | attendre, guetter | v | B2 | tarabbaṣa | يَتَرَبَّصُ · تَرَبُّصٌ | قُلْ تَرَبَّصُوا فَإِنِّي مَعَكُمْ مِنَ الْمُتَرَبِّصِينَ. | Dis : « Attendez ; je suis avec vous parmi ceux qui attendent » (Coran 52:31).
+90104 | verbes-plus | تَبَارَكَ | être béni, être exalté (se dit uniquement d'Allah) | v | B2 | tabāraka | - | تَبَارَكَ الَّذِي نَزَّلَ الْفُرْقَانَ عَلَى عَبْدِهِ. | Béni soit Celui qui a fait descendre le Discernement sur Son serviteur (Coran 25:1).
+90105 | verbes-plus | اِبْتَغَى | rechercher, désirer | v | B2 | ibtaghā | يَبْتَغِي · اِبْتِغَاءٌ | فَمَنِ ابْتَغَى وَرَاءَ ذٰلِكَ فَأُولٰئِكَ هُمُ الْعَادُونَ. | Quiconque cherche au-delà de cela, ceux-là sont les transgresseurs (Coran 23:7).
+90106 | verbes-plus | اِسْوَدَّ | devenir noir (forme IX) | v | C1 | iswadda | يَسْوَدُّ · اِسْوِدَادٌ | فَأَمَّا الَّذِينَ اسْوَدَّتْ وُجُوهُهُمْ. | Quant à ceux dont les visages auront noirci (Coran 3:106).
+90107 | verbes-plus | اِبْيَضَّ | devenir blanc (forme IX) | v | C1 | ibyaḍḍa | يَبْيَضُّ · اِبْيِضَاضٌ | وَأَمَّا الَّذِينَ ابْيَضَّتْ وُجُوهُهُمْ. | Et quant à ceux dont les visages auront blanchi (Coran 3:107).
+90108 | verbes-plus | اِسْتَعْجَلَ | se hâter ; chercher à hâter | v | B2 | istaʿjala | يَسْتَعْجِلُ · اِسْتِعْجَالٌ | أَفَبِعَذَابِنَا يَسْتَعْجِلُونَ؟ | Est-ce donc Notre châtiment qu'ils veulent hâter (Coran 26:204) ?
+90109 | verbes-plus | اِسْتَكْبَرَ | s'enorgueillir, se montrer arrogant | v | B2 | istakbara | يَسْتَكْبِرُ · اِسْتِكْبَارٌ | إِلَّا إِبْلِيسَ اسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِينَ. | sauf Iblis : il s'enorgueillit et fut parmi les mécréants (Coran 38:74).
+90110 | verbes-plus | اِسْتَهْزَأَ | se moquer | v | B2 | istahzaʾa | يَسْتَهْزِئُ · اِسْتِهْزَاءٌ | إِلَّا كَانُوا بِهِ يَسْتَهْزِئُونَ. | sans qu'ils se moquent de lui (Coran 15:11).
+90111 | verbes | خَلَدَ | demeurer éternellement | v | C1 | khalada | يَخْلُدُ · خُلُودٌ | يَخْلُدُ الْمُؤْمِنُونَ فِي الْجَنَّةِ. | Les croyants demeurent éternellement au Paradis.
+90112 | verbes | صَدَقَ | dire la vérité, tenir parole | v | B1 | ṣadaqa | يَصْدُقُ · صِدْقٌ | الَّذِي صَدَقَنَا وَعْدَهُ. | Celui qui a tenu Sa promesse envers nous (Coran 39:74).
+90113 | verbes | أَمِنَ | être en sécurité, être à l'abri | v | B2 | amina | يَأْمَنُ · أَمْنٌ | أَفَأَمِنَ أَهْلُ الْقُرَى؟ | Les gens des cités se croient-ils donc à l'abri (Coran 7:97) ?
+90114 | verbes-plus | سَبَّحَ | glorifier (Allah) | v | B1 | sabbaḥa | يُسَبِّحُ · تَسْبِيحٌ | سَبَّحَ لِلّٰهِ مَا فِي السَّمٰوَاتِ وَالْأَرْضِ. | Ce qui est dans les cieux et sur la terre glorifie Allah (Coran 57:1).
+90115 | verbes-plus | سَخَّرَ | soumettre, mettre à disposition | v | B2 | sakhkhara | يُسَخِّرُ · تَسْخِيرٌ | وَسَخَّرَ لَكُمُ اللَّيْلَ وَالنَّهَارَ. | Il a mis à votre service la nuit et le jour (Coran 16:12).
+90116 | verbes-plus | نَزَّلَ | faire descendre (progressivement), révéler | v | B1 | nazzala | يُنَزِّلُ · تَنْزِيلٌ | نَزَّلَ عَلَيْكَ الْكِتَابَ بِالْحَقِّ. | Il a fait descendre sur toi le Livre avec la vérité (Coran 3:3).
+90117 | verbes-plus | أَسَرَّ | dire en secret, cacher | v | C1 | asarra | يُسِرُّ · إِسْرَارٌ | فَأَسَرَّهَا يُوسُفُ فِي نَفْسِهِ. | Joseph la garda secrète en lui-même (Coran 12:77).
+90118 | verbes-plus | آتَى | donner, accorder | v | B1 | ātā | يُؤْتِي · إِيتَاءٌ | وَآتَى الْمَالَ عَلَى حُبِّهِ. | et donne le bien malgré son attachement à lui (Coran 2:177).
+90120 | religion | نَعِيمٌ | félicité, délices | n | B2 | naʿīm | - | يَرْجُو الْمُؤْمِنُ نَعِيمَ الْجَنَّةِ. | Le croyant espère la félicité du Paradis.
+90122 | religion | مِسْكِينٌ | pauvre, indigent | n | A2 | miskīn | مَسَاكِينُ | أَعْطَى الرَّجُلُ الْمِسْكِينَ طَعَامًا. | L'homme a donné de la nourriture au pauvre.
+90123 | religion | مَخْلُوقٌ | créature | n | B2 | makhlūq | مَخْلُوقَاتٌ | اللّٰهُ خَالِقُ كُلِّ مَخْلُوقٍ. | Dieu est le créateur de toute créature.
+90124 | religion | تَعَبَّدَ | s'adonner à l'adoration | v | C1 | taʿabbada | يَتَعَبَّدُ · تَعَبُّدٌ | يَتَعَبَّدُ الرَّجُلُ فِي اللَّيْلِ. | L'homme s'adonne à l'adoration pendant la nuit.
+90126 | adjectifs | جَالِسٌ | assis | adj | A2 | jālis | جَالِسَةٌ · جَالِسُونَ | الْوَلَدُ جَالِسٌ فِي الْغُرْفَةِ. | Le garçon est assis dans la chambre.
+90127 | adjectifs | مَلْآنُ | plein, rempli | adj | A2 | malʾān | مَلْأَى | الْكُوبُ مَلْآنُ بِالْمَاءِ. | Le verre est plein d'eau.
+90128 | adjectifs | مَوْعُودٌ | promis | adj | B2 | mawʿūd | مَوْعُودَةٌ · مَوْعُودُونَ | الْيَوْمُ الْمَوْعُودُ قَرِيبٌ. | Le jour promis est proche.
+90129 | emotions | غَضْبَانُ | furieux, en colère | adj | B1 | ghaḍbān | غَضْبَى · غِضَابٌ | كَانَ الْأَبُ غَضْبَانَ مِنْ تَأَخُّرِ ابْنِهِ. | Le père était en colère à cause du retard de son fils.
+90130 | emotions | ضَاحِكٌ | rieur, riant | adj | A2 | ḍāḥik | ضَاحِكَةٌ · ضَاحِكُونَ | الطِّفْلُ ضَاحِكٌ فِي الْحَدِيقَةِ. | L'enfant rit dans le jardin.
+90131 | emotions | مُسْتَبْشِرٌ | rayonnant de joie | adj | C1 | mustabshir | مُسْتَبْشِرَةٌ · مُسْتَبْشِرُونَ | رَجَعَ الْفَائِزُ مُسْتَبْشِرًا. | Le vainqueur est rentré rayonnant de joie.
+90134 | caractere | كَفُورٌ | ingrat | adj | B2 | kafūr | - | الْإِنْسَانُ الْكَفُورُ لَا يَشْكُرُ أَحَدًا. | L'homme ingrat ne remercie personne.
+90135 | caractere | كَذَّابٌ | grand menteur | n | B1 | kadhdhāb | كَذَّابُونَ | لَا نُصَدِّقُ الْكَذَّابَ. | Nous ne croyons pas le grand menteur.
+90136 | maison | حُجْرَةٌ | pièce, chambre | n | B1 | ḥujra | حُجُرَاتٌ · حُجَرٌ | نَامَ الطِّفْلُ فِي حُجْرَةٍ صَغِيرَةٍ. | L'enfant a dormi dans une petite chambre.
+90137 | maison | ضَوْضَاءُ | bruit, tapage | n | B1 | ḍawḍāʾ | - | لَا أَنَامُ بِسَبَبِ الضَّوْضَاءِ فِي الشَّارِعِ. | Je ne dors pas à cause du bruit dans la rue.
+90138 | corps | تَثَاؤُبٌ | bâillement | n | B2 | tathāʾub | تَثَاؤُبَاتٌ | غَلَبَنِي التَّثَاؤُبُ فِي الدَّرْسِ. | Le bâillement m'a gagné pendant le cours.
+90139 | nature | مَطْلَعٌ | lever (d'un astre) | n | C1 | maṭlaʿ | مَطَالِعُ | مَطْلَعُ الشَّمْسِ فِي الشَّرْقِ. | Le lever du soleil est à l'est.
+90140 | temps | عَشِيَّةٌ | soirée, veille | n | B2 | ʿashiyya | عَشَايَا | وَصَلْنَا عَشِيَّةَ الْعِيدِ. | Nous sommes arrivés la veille de la fête.
+90142 | travail | عَقَبَةٌ | obstacle, difficulté | n | B2 | ʿaqaba | عَقَبَاتٌ | وَاجَهَ الْفَرِيقُ عَقَبَةً كَبِيرَةً. | L'équipe a affronté un gros obstacle.
+90143 | verbes | قَهَرَ | vaincre, dominer, accabler | v | B2 | qahara | يَقْهَرُ · قَهْرٌ | قَهَرَ الْجَيْشُ الْعَدُوَّ. | L'armée a vaincu l'ennemi.
+90144 | verbes | بَرِئَ | être innocent, être quitte de | v | C1 | bariʾa | يَبْرَأُ · بَرَاءَةٌ | بَرِئَ الْمُتَّهَمُ مِنَ التُّهْمَةِ. | L'accusé a été innocenté de l'accusation.
+90146 | verbes-plus | أَذَلَّ | humilier, avilir | v | C1 | adhalla | يُذِلُّ · إِذْلَالٌ | لَا يَجُوزُ أَنْ تُذِلَّ أَحَدًا. | Il n'est permis d'humilier personne.
+90148 | religion | مُحَمَّدٌ | Muhammad (le Prophète ﷺ) | n | A1 | muḥammad | - | مُحَمَّدٌ رَسُولُ اللّٰهِ. | Muhammad est le messager de Dieu.
+90152 | religion | أَيُّوبُ | Job (Ayyūb) | n | B1 | ayyūb | - | صَبَرَ أَيُّوبُ عَلَى الْمَرَضِ. | Job a patienté dans la maladie.
+90158 | manger-boire | خِيَارٌ | concombre | n | A1 | khiyār | - | أُحِبُّ الْخِيَارَ فِي السَّلَطَةِ. | J'aime le concombre dans la salade.
+90160 | animaux | قِطٌّ | chat (mâle) | n | A1 | qiṭṭ | قِطَطٌ · قِطَاطٌ | الْقِطُّ يَنَامُ عَلَى الْكُرْسِيِّ. | Le chat dort sur la chaise.
+90162 | essentiels | بِخَيْرٍ | bien (en bonne santé) | adv | A1 | bi-khayr | - | أَنَا بِخَيْرٍ وَالْحَمْدُ لِلّٰهِ. | Je vais bien, Dieu merci.
+90163 | essentiels | وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ | et sur vous la paix, la miséricorde de Dieu et ses bénédictions | expr | A1 | wa-ʿalaykumu s-salāmu wa-raḥmatu llāhi wa-barakātuh | - | وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُهُ، كَيْفَ حَالُكَ؟ | Et sur vous la paix, la miséricorde de Dieu et ses bénédictions, comment vas-tu ?
+90165 | geographie | غَانَا | Ghana | n | A2 | ghānā | - | هُوَ مِنْ غَانَا. | Il est du Ghana.
+90167 | geographie | الْمَدِينَةُ الْمُنَوَّرَةُ | Médine (la Lumineuse) | n | A1 | al-Madīna al-munawwara | - | الْمَسْجِدُ النَّبَوِيُّ فِي الْمَدِينَةِ الْمُنَوَّرَةِ. | La mosquée du Prophète est à Médine.
+90168 | ville | مَجْزَرٌ | abattoir (lieu d'abattage ; dans certains pays, boucherie) | n | B1 | majzar | مَجَازِرُ | يَشْتَرِي الْجَزَّارُ اللَّحْمَ مِنَ الْمَجْزَرِ. | Le boucher achète la viande à l'abattoir.
+90169 | nature | طَيْرٌ | oiseaux (collectif), oiseau | n | A2 | ṭayr | طُيُورٌ | الطَّيْرُ يَطِيرُ فِي السَّمَاءِ. | L'oiseau vole dans le ciel.
+90170 | manger-boire | بُنٌّ | café (grains, fruit du caféier) | n | A2 | bunn | - | رَائِحَةُ الْبُنِّ جَمِيلَةٌ. | L'odeur du café est agréable.
+90171 | nature | طَوْرٌ | stade, phase | n | B1 | ṭawr | أَطْوَارٌ | الْقَمَرُ لَهُ أَطْوَارٌ. | La lune a des phases.
+90200 | coran | حَمِيمٌ | eau bouillante (de l'Enfer) | n | C1 | ḥamīm | - | يُصَبُّ مِنْ فَوْقِ رُءُوسِهِمُ الْحَمِيمُ. | L'eau bouillante sera déversée sur leurs têtes (Coran 22:19).

@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Famille et relations » (284 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Famille et relations » (287 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_FAMILLE = themeArUnifie(
@@ -166,6 +166,9 @@ ar:famille:dudat-kutub | دُودَةُ كُتُبٍ | rat de bibliothèque, gra
 ar:famille:mamnu-min-al-khuruj | مَمْنُوعٌ مِنَ الْخُرُوجِ | privé de sortie | adj | B1 | mamnūʿ min al-khurūj | مَمْنُوعَةٌ مِنَ الْخُرُوجِ | بَقِيَ الْوَلَدُ فِي الْبَيْتِ مَمْنُوعًا مِنَ الْخُرُوجِ عِقَابًا لَهُ. | Le garçon est resté à la maison, privé de sortie pour le punir.
 ar:famille:sadiq-mada-al-hayah | صَدِيقٌ مَدَى الْحَيَاةِ | ami pour la vie | n | B1 | ṣadīq madā al-ḥayāh | أَصْدِقَاءُ مَدَى الْحَيَاةِ | هُوَ صَدِيقِي مَدَى الْحَيَاةِ مُنْذُ الطُّفُولَةِ. | C'est mon ami pour la vie depuis l'enfance.
 ar:famille:mazha | مَزْحَةٌ | farce, blague | n | B1 | mazḥa | مَزَحَاتٌ | أَطْلَقَ الْوَلَدُ مَزْحَةً عَلَى أُخْتِهِ. | Le garçon a fait une blague à sa sœur.
+ar:famille:ibna | اِبْنَةٌ | fille (« fille de… » dans une filiation) | n | B1 | ibna | بَنَاتٌ | وَمَرْيَمَ ابْنَتَ عِمْرَانَ. | et Marie, fille de ʿImrān (Coran 66:12).
+ar:famille:abawan | أَبَوَانِ | les deux parents (père et mère) | n | B1 | abawān | أَبَوَيْنِ | آوَى إِلَيْهِ أَبَوَيْهِ. | il accueillit auprès de lui ses parents (Coran 12:99).
+ar:famille:untha | أُنْثَى | femelle, femme | n | B1 | unthā | إِنَاثٌ | الذَّكَرَ وَالْأُنْثَى. | le mâle et la femelle (Coran 53:45).
 ar:famille:radi | رَضِيعٌ | nourrisson ; bébé | n | B2 | raḍīʿ | رُضَّعٌ | الرَّضِيعُ يَنَامُ فِي حِضْنِ أُمِّهِ. | Le nourrisson dort dans les bras de sa mère.
 ar:frequence:ajuz | عَجُوزٌ | vieille femme, vieillard | n | B2 | ʿajūz | عَجَائِزُ | جَلَسَتِ الْعَجُوزُ تَحْتَ الشَّجَرَةِ. | La vieille femme s'est assise sous l'arbre.
 ar:frequence:tallaqa | طَلَّقَ | répudier, divorcer | v | B2 | ṭallaqa | يُطَلِّقُ · طَلَاقٌ | طَلَّقَ الرَّجُلُ زَوْجَتَهُ. | L'homme a divorcé de sa femme.

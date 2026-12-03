@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Le temps et le calendrier » (169 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Le temps et le calendrier » (170 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_TEMPS = themeArUnifie(
@@ -166,6 +166,7 @@ ar:temps:tawqit-sayfiyy | تَوْقِيتٌ صَيْفِيٌّ | heure d'été 
 ar:temps:muntasaf-al-usbu | مُنْتَصَفُ الْأُسْبُوعِ | milieu de semaine | n | B2 | muntaṣaf al-usbūʿ | - | يَكُونُ الِاجْتِمَاعُ فِي مُنْتَصَفِ الْأُسْبُوعِ. | La réunion a lieu en milieu de semaine.
 ar:temps:tiwala-l-am | طِوَالَ الْعَامِ | toute l'année | expr | B2 | ṭiwāla l-ʿām | - | تُزْهِرُ هٰذِهِ الشَّجَرَةُ طِوَالَ الْعَامِ. | Cet arbre fleurit toute l'année.
 ar:temps:usbuan | أُسْبُوعَانِ | quinze jours, deux semaines | n | B2 | usbūʿān | - | سَأُسَافِرُ لِمُدَّةِ أُسْبُوعَيْنِ. | Je voyagerai pendant quinze jours.
+ar:temps:ashiyya | عَشِيَّةٌ | soirée, veille | n | B2 | ʿashiyya | عَشَايَا | وَصَلْنَا عَشِيَّةَ الْعِيدِ. | Nous sommes arrivés la veille de la fête.
 ar:frequence:zahira-plein | ظَهِيرَةٌ | plein midi | n | C1 | ẓahīra | - | اِشْتَدَّ الْحَرُّ فِي الظَّهِيرَةِ. | La chaleur est devenue intense en plein midi.
 ar:frequence:ajil-futur | آجِلٌ | futur, différé | adj | C1 | ājil | آجِلَةٌ | هٰذَا دَيْنٌ آجِلٌ يُدْفَعُ بَعْدَ شَهْرٍ. | C'est une dette à terme qui se paie dans un mois.
 ar:temps:alfiyya | أَلْفِيَّةٌ | millénaire | n | C1 | alfiyya | أَلْفِيَّاتٌ | بَدَأَتِ الْأَلْفِيَّةُ الثَّالِثَةُ فِي سَنَةِ أَلْفَيْنِ. | Le troisième millénaire a commencé en l'an deux mille.
