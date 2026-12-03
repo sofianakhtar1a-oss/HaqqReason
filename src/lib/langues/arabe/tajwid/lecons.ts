@@ -293,7 +293,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "avec une fatha ou une damma", ar: "رَبِّ · رُسُلٌ · رِزْقًا", texte: "رَ et رُ (et leurs tanwīns) sont lourds ; le rāʾ de رِزْقًا, avec une kasra, est léger." },
           { titre: "sākin après une fatha ou une damma", ar: "يَرْجِعُونَ · ٱلْقُرْءَانُ", texte: "La voyelle d'avant décide : fatha ou damma, il est lourd." },
           { titre: "sākin après une kasra qui n'est pas d'origine", ar: "ٱرْجِعُوٓا۟", texte: "La kasra de l'alif de liaison ne compte pas : il est lourd." },
-          { titre: "sākin après une kasra, suivi d'une lettre lourde", ar: "قِرْطَاسٍ · فِرْقَةٍ · مِرْصَادًا", texte: "La lettre lourde qui suit dans le même mot le garde lourd (dans فِرْقٍ, les deux lectures sont permises)." },
+          { titre: "sākin après une kasra, suivi d'une lettre lourde", ar: "قِرْطَاسٍ · فِرْقَةٍ · مِرْصَادًا", texte: "La lettre lourde qui suit dans le même mot, sans kasra, le garde lourd. Dans فِرْقٍ (ash-Shuʿarāʾ, 63), la lettre lourde porte une kasra : les deux lectures, lourde et légère, sont permises." },
         ],
       },
       {
@@ -517,7 +517,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
         sorte: "cartes",
         cartes: [
           { titre: "Petite (ṣughrā)", ar: "يَقْطَعُونَ · أَبْصَٰرُ", texte: "La lettre sākina au milieu du mot ou du verset : un léger rebond.", regle: "qalqala-sughra" },
-          { titre: "Grande (kubrā)", ar: "ٱلْفَلَقِ · أَحَدٌ", texte: "On s'arrête sur la lettre à la fin du verset : le rebond est plus net.", regle: "qalqala-kubra" },
+          { titre: "Grande (kubrā)", ar: "ٱلْفَلَقِ · أَحَدٌ", texte: "On s'arrête sur la lettre, à la fin d'un mot (le plus souvent en fin de verset) : le rebond est plus net.", regle: "qalqala-kubra" },
           { titre: "La plus grande", ar: "وَتَبَّ · ٱلْحَقُّ", texte: "On s'arrête sur une lettre de qalqala doublée : rebond le plus fort." },
         ],
       },
@@ -603,7 +603,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
     blocs: [
       { sorte: "lettres", titre: "Le madd lāzim : 6 temps, toujours", lettres: "ٱلضَّآلِّينَ · ٱلْحَآقَّةُ · دَآبَّةٍ", texte: "La voyelle longue est suivie d'une lettre doublée (muthaqqal) ou d'un soukoun d'origine (mukhaffaf : ءَآلْـَٰٔنَ, Yūnus 51 et 91) dans le même mot : 6 temps.", regle: "madd-lazim-muthaqqal" },
       { sorte: "exemples", regle: "madd-lazim-muthaqqal", nombre: 4 },
-      { sorte: "texte", titre: "Le madd al-farq", texte: "ءَآلذَّكَرَيْنِ (al-Anʿām 143 et 144), ءَآللَّهُ (Yūnus 59, an-Naml 59), ءَآلْـَٰٔنَ : la hamza de question devant l'article ; la hamza de l'article devient un alif long de 6 temps, qui distingue la question de l'affirmation." },
+      { sorte: "texte", titre: "Le madd al-farq", texte: "ءَآلذَّكَرَيْنِ (al-Anʿām 143 et 144), ءَآللَّهُ (Yūnus 59, an-Naml 59), ءَآلْـَٰٔنَ : la hamza de question devant l'article ; la hamza de l'article devient un alif long de 6 temps, qui distingue la question de l'affirmation (c'est un madd lāzim : avec chadda dans ءَآلذَّكَرَيْنِ et ءَآللَّهُ, avec soukoun dans ءَآلْـَٰٔنَ). La Shāṭibiyya permet aussi d'adoucir cette seconde hamza, entre hamza et alif (tas-hīl), sans l'allonger." },
       { sorte: "lettres", titre: "Le madd ʿāriḍ : 2, 4 ou 6 temps", lettres: "ٱلْعَٰلَمِينَ · نَسْتَعِينُ · ٱلرَّحِيمِ", texte: "On s'arrête sur la lettre qui suit la voyelle longue : elle devient sākina, et l'on choisit 2, 4 ou 6 temps. En enchaînant, ce n'est qu'un madd naturel de 2 temps.", regle: "madd-arid" },
       { sorte: "exemples", regle: "madd-arid", nombre: 4 },
       { sorte: "lettres", titre: "Le madd līn : 2, 4 ou 6 temps", lettres: "قُرَيْشٍ · خَوْفٍ · ٱلْبَيْتِ", texte: "Un wāw ou un yāʾ sākin après une fatha, juste avant la lettre où l'on s'arrête : 2, 4 ou 6 temps. En enchaînant, il ne s'allonge pas.", regle: "madd-lin" },
@@ -814,10 +814,10 @@ export const LECONS_TAJWID: LeconTajwid[] = [
         sorte: "cartes",
         cartes: [
           { titre: "L'imāla", ar: "مَجْر۪ىٰهَا", texte: "Hūd, 41 : « majrēhā », le « ā » penche vers le « ī ». Seule imāla chez Ḥafṣ." },
-          { titre: "L'ishmām", ar: "تَأْمَ۫نَّا", texte: "Yūsuf, 11 : deux nūn fondus ; on arrondit les lèvres comme pour une damma pendant la fusion (ou l'on prononce une partie de la damma)." },
+          { titre: "L'ishmām", ar: "تَأْمَ۫نَّا", texte: "Yūsuf, 11 : deux nūn fondus en un nūn doublé ; pendant ce nūn, on arrondit les lèvres comme pour une damma, sans la faire entendre (l'ishmām, la façon la plus répandue). La Shāṭibiyya permet aussi le rawm : on fait entendre une partie de la damma, et les deux nūn ne fusionnent pas." },
           { titre: "Le tas-hīl", ar: "ءَا۬عْجَمِىٌّ", texte: "Fuṣṣilat, 44 : la seconde hamza s'adoucit, entre hamza et alif." },
           { titre: "Le ṣād lu sīn", ar: "يَبْصُۜطُ · بَصْۜطَةً", texte: "Al-Baqara 245 et al-Aʿrāf 69 : on lit un sīn (petit sīn au-dessus). Dans ٱلْمُصَۣيْطِرُونَ (aṭ-Ṭūr, 37), le ṣād est préféré, le sīn permis ; dans بِمُصَيْطِرٍ (al-Ghāshiya, 22), seulement le ṣād." },
-          { titre: "ضَعْف", ar: "ضَعْفٍ", texte: "Ar-Rūm, 54 (trois fois) : « ḍaʿf » avec fatha, ou « ḍuʿf » avec damma ; la fatha est préférée." },
+          { titre: "ضَعْف", ar: "ضَعْفٍ", texte: "Ar-Rūm, 54 (trois fois) : « ḍaʿf » avec fatha, ou « ḍuʿf » avec damma ; les deux lectures sont transmises de Ḥafṣ, et le muṣḥaf de Médine écrit la fatha." },
           { titre: "Le nūn caché", ar: "نُۨجِى ٱلْمُؤْمِنِينَ", texte: "Al-Anbiyāʾ, 88 : « nunjī », le second nūn s'écrit petit et se cache devant le jīm." },
           { titre: "L'alif qui ne se dit qu'à l'arrêt", ar: "أَنَا۠ · لَّٰكِنَّا۠ · ٱلظُّنُونَا۠ · ٱلرَّسُولَا۠ · ٱلسَّبِيلَا۠", texte: "Petit zéro rectangulaire : muet en enchaînant, « ā » à l'arrêt. Pour سَلَٰسِلَا۠ (al-Insān, 4), à l'arrêt : avec ou sans alif." },
           { titre: "Les lettres jamais prononcées", ar: "أُو۟لَٰٓئِكَ · مِا۟ئَةَ · قَالُوا۟", texte: "Petit zéro rond : la lettre s'écrit, mais ne se dit jamais.", regle: "lettre-muette" },

@@ -597,7 +597,7 @@ export const REGLES: Record<IdRegle, InfoRegle> = {
   iqlab: { nom: "Iqlāb", ar: "إِقْلَابٌ", temps: "2", couleur: "ghunna" },
   ikhfa: { nom: "Ikhfāʾ", ar: "إِخْفَاءٌ", temps: "2", couleur: "ghunna" },
   "izhar-mutlaq": { nom: "Iẓhār muṭlaq", ar: "إِظْهَارٌ مُطْلَقٌ", couleur: "izhar" },
-  "tanwin-liaison": { nom: "Tanwīn devant l'alif de liaison", ar: "نُونُ الْوِقَايَةِ", couleur: "izhar" },
+  "tanwin-liaison": { nom: "Tanwīn devant l'alif de liaison", ar: "كَسْرُ التَّنْوِينِ", couleur: "izhar" },
   "ikhfa-shafawi": { nom: "Ikhfāʾ shafawī", ar: "إِخْفَاءٌ شَفَوِيٌّ", temps: "2", couleur: "ghunna" },
   "idgham-shafawi": { nom: "Idghām shafawī", ar: "إِدْغَامٌ شَفَوِيٌّ", temps: "2", couleur: "ghunna" },
   "izhar-shafawi": { nom: "Iẓhār shafawī", ar: "إِظْهَارٌ شَفَوِيٌّ", couleur: "izhar" },
