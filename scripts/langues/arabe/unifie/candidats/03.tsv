@@ -1,0 +1,611 @@
+n	français	nature	niveau	thème anglais	anglais
+1908	électrolyte	n	C2	sante	electrolyte
+1916	cortisol	n	C2	sante	cortisol
+1928	morbidité	n	C2	sante	morbidity
+1936	ophtalmologie	n	C2	sante	ophthalmology
+1952	opiacé	n	C2	sante	opiate
+1959	homéopathie	n	C2	sante	homeopathy
+1966	neurochirurgie	n	C2	sante	neurosurgery
+1973	acouphène	n	C2	sante	tinnitus
+1979	comateux	adj	C2	sante	comatose
+1986	dysenterie	n	C2	sante	dysentery
+1993	athérosclérose	n	C2	sante	atherosclerosis
+1998	hypersensibilité	n	C2	sante	hypersensitivity
+2006	typhus	n	C2	sante	typhus
+2034	lancette	n	C2	sante	lancet
+2041	vérole, variole	n	C2	sante	pox
+2052	ingestion	n	C2	sante	ingestion
+2118	prendre une douche	expr	A1	quotidien	to have a shower
+2119	se brosser les dents	expr	A1	quotidien	to brush your teeth
+2122	faire les courses	expr	A1	quotidien	to go shopping
+2127	aller se coucher	expr	A1	quotidien	to go to bed
+2131	d'habitude	adv	A1	quotidien	usually
+2136	week-end	n	A1	quotidien	weekend
+2137	faire son lit	expr	A1	quotidien	make the bed
+2138	prendre le petit déjeuner	expr	A1	quotidien	have breakfast
+2139	prendre un bain	expr	A1	quotidien	have a bath
+2142	rentrer à la maison	expr	A1	quotidien	come home
+2145	aller à l'école à pied	expr	A1	quotidien	walk to school
+2152	nourrir le chat	expr	A1	quotidien	feed the cat
+2163	arriver chez soi	expr	A1	quotidien	get home
+2165	préparer le dîner	expr	A1	quotidien	cook dinner
+2168	se brosser les cheveux	expr	A1	quotidien	brush your hair
+2176	clés	n	A1	quotidien	keys
+2180	aller à la mosquée	expr	A1	quotidien	go to the mosque
+2181	rendre visite à des amis	expr	A1	quotidien	visit friends
+2182	rester à la maison	expr	A1	quotidien	stay at home
+2186	aller au travail	expr	A1	quotidien	to go to work
+2187	aller à l'école	expr	A1	quotidien	to go to school
+2193	regarder la télé	expr	A1	quotidien	to watch TV
+2120	faire la vaisselle	expr	A2	quotidien	to do the dishes
+2121	faire la lessive	expr	A2	quotidien	to do the laundry
+2123	épicerie, supermarché	n	A2	quotidien	grocery store
+2125	à l'heure	expr	A2	quotidien	on time
+2126	faire une sieste	expr	A2	quotidien	to take a nap
+2128	s'endormir	v	A2	quotidien	to fall asleep
+2129	réveil	n	A2	quotidien	alarm clock
+2132	envoyer un SMS	v	A2	quotidien	to text
+2140	se peigner	expr	A2	quotidien	comb your hair
+2141	partir de chez soi	expr	A2	quotidien	leave home
+2143	prendre le bus	expr	A2	quotidien	catch the bus
+2144	aller au travail en voiture	expr	A2	quotidien	drive to work
+2146	faire une pause	expr	A2	quotidien	take a break
+2147	pause déjeuner	n	A2	quotidien	lunch break
+2148	passer un coup de fil	expr	A2	quotidien	make a phone call
+2149	consulter ses e-mails	expr	A2	quotidien	check emails
+2150	charger son téléphone	expr	A2	quotidien	charge your phone
+2151	arroser les plantes	expr	A2	quotidien	water the plants
+2153	mettre le réveil	expr	A2	quotidien	set the alarm
+2155	vie quotidienne	n	A2	quotidien	daily life
+2156	tâches ménagères	n	A2	quotidien	housework
+2158	somnolent	adj	A2	quotidien	sleepy
+2160	sieste	n	A2	quotidien	nap
+2161	heure du coucher	n	A2	quotidien	bedtime
+2164	aller chercher les enfants	expr	A2	quotidien	pick up the kids
+2167	passer l'aspirateur	expr	A2	quotidien	vacuum the floor
+2169	se maquiller	expr	A2	quotidien	put on make-up
+2170	regarder les infos	expr	A2	quotidien	watch the news
+2171	lire le journal	expr	A2	quotidien	read the newspaper
+2172	aller courir	expr	A2	quotidien	go for a run
+2177	poster une lettre	expr	A2	quotidien	post a letter
+2178	payer les factures	expr	A2	quotidien	pay the bills
+2179	se faire couper les cheveux	expr	A2	quotidien	get a haircut
+2184	se déshabiller	v	A2	quotidien	to get undressed
+2185	se coiffer	expr	A2	quotidien	to do your hair
+2188	rater le bus	expr	A2	quotidien	to miss the bus
+2189	routine quotidienne	n	A2	quotidien	daily routine
+2190	faire le repassage	expr	A2	quotidien	to do the ironing
+2191	sortir la poubelle	expr	A2	quotidien	to take out the bin
+2192	courses (alimentaires)	n	A2	quotidien	groceries
+2194	consulter ses mails	expr	A2	quotidien	to check your emails
+2195	pause-café	n	A2	quotidien	coffee break
+2198	veiller tard	expr	A2	quotidien	to stay up late
+2200	déverrouiller	v	A2	quotidien	to unlock
+2201	sortir de chez soi	expr	A2	quotidien	to leave the house
+2203	timbre	n	A2	quotidien	stamp
+2204	ruban adhésif ; cassette	n	A2	quotidien	tape
+2205	pièce d'identité	n	A2	quotidien	ID
+2219	faire le ménage	expr	A2	quotidien	to do the cleaning
+2220	faire la cuisine	expr	A2	quotidien	to do the cooking
+2221	mettre la table	expr	A2	quotidien	to lay the table
+2222	vider le lave-vaisselle	expr	A2	quotidien	to empty the dishwasher
+2226	faire un rêve	expr	A2	quotidien	to have a dream
+2232	mauvaise habitude	n	A2	quotidien	bad habit
+2124	faire le trajet domicile-travail	v	B1	quotidien	to commute
+2130	routine	n	B1	quotidien	routine
+2133	corvée, tâche ménagère	n	B1	quotidien	chore
+2134	sortir les poubelles	expr	B1	quotidien	to take out the rubbish
+2135	traîner, passer du temps (ensemble)	v	B1	quotidien	to hang out
+2154	ne pas se réveiller à temps	v	B1	quotidien	oversleep
+2157	liste de choses à faire	n	B1	quotidien	to-do list
+2162	faire la grasse matinée	v	B1	quotidien	lie in
+2166	remplir le lave-vaisselle	expr	B1	quotidien	load the dishwasher
+2173	prière quotidienne	n	B1	quotidien	daily prayer
+2174	routine du matin	n	B1	quotidien	morning routine
+2175	routine du soir	n	B1	quotidien	evening routine
+2183	bouton de répétition (réveil)	n	B1	quotidien	snooze button
+2196	jour ouvrable, journée de travail	n	B1	quotidien	working day
+2197	personne du matin	n	B1	quotidien	morning person
+2202	recharger (un compte, un forfait)	v	B1	quotidien	to top up
+2206	briquet	n	B1	quotidien	lighter
+2207	haut-parleur	n	B1	quotidien	loudspeaker
+2208	colis, paquet	n	B1	quotidien	package
+2223	tondre la pelouse	expr	B1	quotidien	to mow the lawn
+2224	faire couler un bain	expr	B1	quotidien	to run a bath
+2225	sauter le petit-déjeuner	expr	B1	quotidien	to skip breakfast
+2227	faire un cauchemar	expr	B1	quotidien	to have a nightmare
+2231	sommeil profond	n	B1	quotidien	deep sleep
+2159	somnoler ; rappel d'alarme	v	B2	quotidien	snooze
+2199	s'assoupir	v	B2	quotidien	to doze off
+2209	bloc-notes ; tampon	n	B2	quotidien	pad
+2210	postal	adj	B2	quotidien	postal
+2211	pâte ; colle	n	B2	quotidien	paste
+2212	colle	n	B2	quotidien	glue
+2216	fournitures de bureau, papeterie	n	B2	quotidien	stationery
+2218	trajet pour emmener les enfants à l'école	n	B2	quotidien	school run
+2228	profondément endormi	adj	B2	quotidien	fast asleep
+2229	bien réveillé	adj	B2	quotidien	wide awake
+2230	dormir à poings fermés	expr	B2	quotidien	to sleep soundly
+2233	personne au sommeil lourd	n	B2	quotidien	heavy sleeper
+2234	personne au sommeil léger	n	B2	quotidien	light sleeper
+2213	cartouche	n	C1	quotidien	cartridge
+2214	adhésif	adj	C2	quotidien	adhesive
+2235	foyer, chez soi	n	A1	maison	home
+2241	salle à manger	n	A1	maison	dining room
+2287	baignoire, bain	n	A1	maison	bath
+2301	porte d'entrée	n	A1	maison	front door
+2630	à la maison, chez soi	adv	A1	maison	at home
+2631	au lit	adv	A1	maison	in bed
+2236	tiroir	n	A2	maison	drawer
+2237	évier, lavabo	n	A2	maison	sink
+2245	rez-de-chaussée	n	A2	maison	ground floor
+2246	premier étage	n	A2	maison	first floor
+2248	fauteuil	n	A2	maison	armchair
+2249	drap	n	A2	maison	sheet
+2251	rideaux	n	A2	maison	curtains
+2254	lampe de bureau	n	A2	maison	desk lamp
+2255	micro-ondes	n	A2	maison	microwave
+2256	congélateur	n	A2	maison	freezer
+2257	grille-pain	n	A2	maison	toaster
+2259	marmite, casserole	n	A2	maison	pot
+2260	mug, grande tasse	n	A2	maison	mug
+2268	boîte aux lettres	n	A2	maison	letterbox
+2276	porte-clés	n	A2	maison	key ring
+2298	jardin de derrière	n	A2	maison	backyard
+2302	porte de derrière	n	A2	maison	back door
+2304	lit double	n	A2	maison	double bed
+2306	vase	n	A2	maison	vase
+2309	poubelle	n	A2	maison	rubbish bin
+2311	colocataire, camarade de chambre	n	A2	maison	roommate
+2312	à vendre	expr	A2	maison	for sale
+2313	code postal	n	A2	maison	postcode
+2349	salle de jeux	n	A2	maison	playroom
+2362	cabane dans un arbre	n	A2	maison	tree house
+2363	igloo	n	A2	maison	igloo
+2369	étagère à livres	n	A2	maison	bookshelf
+2370	casserole, poêle	n	A2	maison	pan
+2371	vaisselle	n	A2	maison	washing-up
+2441	cuillère en bois	n	A2	maison	wooden spoon
+2442	ouvre-boîte	n	A2	maison	tin opener
+2443	décapsuleur	n	A2	maison	bottle opener
+2444	essuie-tout	n	A2	maison	kitchen roll
+2446	papier d'aluminium	n	A2	maison	tin foil
+2447	coquetier	n	A2	maison	egg cup
+2449	sucrier	n	A2	maison	sugar bowl
+2450	pot à lait	n	A2	maison	milk jug
+2454	boîte à pain	n	A2	maison	bread bin
+2464	cafetière (électrique)	n	A2	maison	coffee maker
+2476	balance de cuisine	n	A2	maison	kitchen scales
+2477	glaçon	n	A2	maison	ice cube
+2484	gant de cuisine, manique	n	A2	maison	oven mitt
+2487	évier	n	A2	maison	kitchen sink
+2490	corbeille à papier	n	A2	maison	waste-paper basket
+2495	rideau de douche	n	A2	maison	shower curtain
+2496	tapis de bain	n	A2	maison	bath mat
+2498	pèse-personne	n	A2	maison	bathroom scales
+2543	pot de fleurs	n	A2	maison	flowerpot
+2591	maison au bord de la plage	n	A2	maison	beach house
+2609	portillon du jardin	n	A2	maison	garden gate
+2610	mur du jardin	n	A2	maison	garden wall
+2612	allée du jardin	n	A2	maison	garden path
+2627	jardiner, s'occuper du jardin	expr	A2	maison	to do the gardening
+2628	prendre l'escalier	expr	A2	maison	to take the stairs
+2238	robinet	n	B1	maison	tap
+2239	partager un appartement, être en colocation	expr	B1	maison	to share a flat
+2240	sonnette	n	B1	maison	doorbell
+2242	grenier	n	B1	maison	attic
+2243	cave	n	B1	maison	cellar
+2244	sous-sol	n	B1	maison	basement
+2247	pelouse	n	B1	maison	lawn
+2250	couette	n	B1	maison	duvet
+2252	commode	n	B1	maison	chest of drawers
+2253	table de chevet	n	B1	maison	bedside table
+2258	poêle	n	B1	maison	frying pan
+2261	interrupteur	n	B1	maison	switch
+2262	climatisation	n	B1	maison	air conditioning
+2263	carreau, tuile	n	B1	maison	tile
+2264	brique	n	B1	maison	brick
+2267	paillasson	n	B1	maison	doormat
+2269	maison individuelle	n	B1	maison	detached house
+2272	studio	n	B1	maison	studio flat
+2273	papier peint	n	B1	maison	wallpaper
+2277	poignée	n	B1	maison	handle
+2278	volets	n	B1	maison	shutters
+2280	stores	n	B1	maison	blinds
+2281	lits superposés	n	B1	maison	bunk bed
+2283	table basse	n	B1	maison	coffee table
+2284	patère	n	B1	maison	coat hook
+2285	range-chaussures	n	B1	maison	shoe rack
+2286	tapis de prière	n	B1	maison	prayer mat
+2288	lavabo	n	B1	maison	washbasin
+2289	abattant des toilettes	n	B1	maison	toilet seat
+2290	armoire de toilette	n	B1	maison	bathroom cabinet
+2293	chambre d'amis	n	B1	maison	spare room
+2295	maison de plain-pied	n	B1	maison	bungalow
+2297	grenier, combles	n	B1	maison	loft
+2299	jardin de devant (US)	n	B1	maison	front yard
+2300	allée (devant la maison)	n	B1	maison	driveway
+2305	taie d'oreiller	n	B1	maison	pillowcase
+2308	plaque de cuisson	n	B1	maison	hob
+2310	camion de déménagement	n	B1	maison	removal van
+2315	réparations, travaux	n	B1	maison	repairs
+2317	meublé	adj	B1	maison	furnished
+2318	non meublé	adj	B1	maison	unfurnished
+2326	poignée de porte (ronde)	n	B1	maison	doorknob
+2329	alarme antivol	n	B1	maison	burglar alarm
+2330	interphone	n	B1	maison	intercom
+2331	rangement	n	B1	maison	storage
+2336	tondeuse	n	B1	maison	lawnmower
+2337	parterre de fleurs	n	B1	maison	flower bed
+2338	corde à linge	n	B1	maison	clothesline
+2340	portemanteau	n	B1	maison	coat rack
+2342	canapé-lit	n	B1	maison	sofa bed
+2344	pouf (poire)	n	B1	maison	beanbag
+2345	tabouret	n	B1	maison	stool
+2347	fauteuil à bascule	n	B1	maison	rocking chair
+2348	table à langer	n	B1	maison	changing table
+2350	bureau à domicile	n	B1	maison	home office
+2360	mobil-home	n	B1	maison	mobile home
+2364	hutte, cabane	n	B1	maison	hut
+2366	chalet	n	B1	maison	chalet
+2372	vis	n	B1	maison	screw
+2373	chevet	n	B1	maison	bedside
+2374	saladier, jatte	n	B1	maison	mixing bowl
+2445	film alimentaire, film étirable	n	B1	maison	cling film
+2448	minuteur, sablier de cuisine	n	B1	maison	egg timer
+2451	moule à gâteau, boîte à gâteaux	n	B1	maison	cake tin
+2452	verre doseur	n	B1	maison	measuring jug
+2455	serviette de table (en papier)	n	B1	maison	serviette
+2456	dessous de verre	n	B1	maison	coaster
+2457	salière	n	B1	maison	salt cellar
+2458	moulin à poivre	n	B1	maison	pepper mill
+2459	beurrier	n	B1	maison	butter dish
+2461	presse-purée	n	B1	maison	potato masher
+2462	presse-ail	n	B1	maison	garlic press
+2463	presse-agrumes, centrifugeuse	n	B1	maison	juicer
+2465	mijoteuse	n	B1	maison	slow cooker
+2466	autocuiseur, cocotte-minute	n	B1	maison	pressure cooker
+2467	cuiseur à riz	n	B1	maison	rice cooker
+2468	cuit-vapeur	n	B1	maison	steamer
+2469	plat à rôtir	n	B1	maison	roasting tin
+2470	moule (à pâtisserie)	n	B1	maison	baking tin
+2471	moule à muffins	n	B1	maison	muffin tin
+2474	emporte-pièce	n	B1	maison	cookie cutter
+2478	bac à glaçons	n	B1	maison	ice cube tray
+2479	sac de congélation	n	B1	maison	freezer bag
+2480	sachet (à sandwich)	n	B1	maison	sandwich bag
+2481	bouteille isotherme, thermos	n	B1	maison	vacuum flask
+2482	brochette, pique	n	B1	maison	skewer
+2483	pince (de cuisine)	n	B1	maison	tongs
+2485	égouttoir	n	B1	maison	draining board
+2486	égouttoir à vaisselle	n	B1	maison	dish rack
+2488	allumette	n	B1	maison	matchstick
+2489	poivrière	n	B1	maison	pepper pot
+2491	service à thé	n	B1	maison	tea set
+2492	service de table	n	B1	maison	dinner set
+2493	tiroir à couverts	n	B1	maison	cutlery drawer
+2497	porte-serviettes	n	B1	maison	towel rail
+2499	bouillotte	n	B1	maison	hot-water bottle
+2500	butoir de porte, cale-porte	n	B1	maison	doorstop
+2501	encadrement de porte, chambranle	n	B1	maison	door frame
+2502	châssis de fenêtre	n	B1	maison	window frame
+2503	ventilateur de plafond	n	B1	maison	ceiling fan
+2505	compteur électrique	n	B1	maison	electricity meter
+2514	escabeau	n	B1	maison	stepladder
+2518	canif	n	B1	maison	penknife
+2523	ruban adhésif toilé, chatterton	n	B1	maison	duct tape
+2524	colle forte, super glu	n	B1	maison	superglue
+2528	pot de peinture	n	B1	maison	paint tin
+2536	abri de jardin, cabane	n	B1	maison	garden shed
+2542	jardinière (de fenêtre)	n	B1	maison	window box
+2548	nain de jardin	n	B1	maison	garden gnome
+2573	rallonge (électrique)	n	B1	maison	extension cable
+2580	veilleuse	n	B1	maison	nightlight
+2582	cuisine ouverte	n	B1	maison	open-plan kitchen
+2583	cuisine équipée	n	B1	maison	fitted kitchen
+2587	dressing ; loge (d'artiste)	n	B1	maison	dressing room
+2593	(maison) individuelle	adj	B1	maison	detached
+2600	tuile	n	B1	maison	roof tile
+2602	toit plat, toit-terrasse	n	B1	maison	flat roof
+2608	lumière de l'entrée	n	B1	maison	porch light
+2617	réservoir d'eau, cuve	n	B1	maison	water tank
+2620	porte coulissante	n	B1	maison	sliding door
+2621	abri à vélos	n	B1	maison	bike shed
+2623	gagner de la place	expr	B1	maison	to save space
+2626	tirer les rideaux	expr	B1	maison	to draw the curtains
+2629	à louer	adj	B1	maison	for rent
+2635	potager	n	B1	maison	vegetable patch
+2636	climatisé	adj	B1	maison	air-conditioned
+2265	palier	n	B2	maison	landing
+2266	porche	n	B2	maison	porch
+2270	maison jumelée	n	B2	maison	semi-detached house
+2271	maison mitoyenne (en rangée)	n	B2	maison	terraced house
+2274	rénover	v	B2	maison	renovate
+2275	appareil électroménager	n	B2	maison	household appliance
+2279	rebord de fenêtre	n	B2	maison	windowsill
+2282	coiffeuse	n	B2	maison	dressing table
+2291	plan de travail	n	B2	maison	worktop
+2294	buanderie	n	B2	maison	utility room
+2296	demeure, manoir	n	B2	maison	mansion
+2303	lattes du plancher	n	B2	maison	floorboards
+2307	bibelot	n	B2	maison	ornament
+2314	rénovation	n	B2	maison	renovation
+2316	homme à tout faire, bricoleur	n	B2	maison	handyman
+2319	accueillant, douillet	adj	B2	maison	homely
+2320	pendaison de crémaillère	n	B2	maison	housewarming
+2321	tenue de la maison, ménage	n	B2	maison	housekeeping
+2322	pas de la porte	n	B2	maison	doorstep
+2324	rampe d'escalier	n	B2	maison	banister
+2325	main courante	n	B2	maison	handrail
+2327	gond, charnière	n	B2	maison	hinge
+2328	loquet	n	B2	maison	latch
+2332	débarras	n	B2	maison	box room
+2333	garde-manger, cellier	n	B2	maison	pantry
+2335	véranda	n	B2	maison	conservatory
+2341	tête de lit	n	B2	maison	headboard
+2343	fauteuil inclinable	n	B2	maison	recliner
+2346	repose-pieds	n	B2	maison	footstool
+2351	dressing	n	B2	maison	walk-in wardrobe
+2354	duplex	n	B2	maison	duplex
+2359	foyer pour sans-abri	n	B2	maison	homeless shelter
+2361	péniche aménagée	n	B2	maison	houseboat
+2365	baraque, cabane	n	B2	maison	shack
+2367	pavillon, refuge	n	B2	maison	lodge
+2368	manoir	n	B2	maison	manor
+2375	confort douillet	n	B2	maison	cosiness
+2376	éclairage	n	B2	maison	lighting
+2378	argenterie, couverts	n	B2	maison	silverware
+2379	baignoire ; pot	n	B2	maison	tub
+2381	tuyau d'arrosage	n	B2	maison	hose
+2384	entonnoir	n	B2	maison	funnel
+2394	couette, édredon	n	B2	maison	quilt
+2397	abat-jour	n	B2	maison	lampshade
+2404	vitre, carreau	n	B2	maison	windowpane
+2409	distributeur	n	B2	maison	dispenser
+2423	casse-noix	n	B2	maison	nutcracker
+2429	trou de serrure	n	B2	maison	keyhole
+2431	cure-dent	n	B2	maison	toothpick
+2453	porte-toasts	n	B2	maison	toast rack
+2460	spatule (pour retourner)	n	B2	maison	fish slice
+2472	grille de refroidissement	n	B2	maison	cooling rack
+2473	pinceau de cuisine	n	B2	maison	pastry brush
+2475	poche à douille	n	B2	maison	piping bag
+2494	couvert (mis à table)	n	B2	maison	place setting
+2504	variateur de lumière	n	B2	maison	dimmer switch
+2507	isolation des combles	n	B2	maison	loft insulation
+2508	tuyau éclaté	n	B2	maison	burst pipe
+2509	petits travaux, bricoles	n	B2	maison	odd jobs
+2510	travaux d'aménagement	n	B2	maison	home improvements
+2512	meubles en kit	n	B2	maison	flat-pack furniture
+2513	clé Allen, clé six pans	n	B2	maison	Allen key
+2515	maillet	n	B2	maison	mallet
+2516	pied-de-biche	n	B2	maison	crowbar
+2517	scie à métaux	n	B2	maison	hacksaw
+2519	cutter	n	B2	maison	craft knife
+2520	pince coupante	n	B2	maison	wire cutters
+2521	écrous et boulons ; (fig.) détails pratiques	n	B2	maison	nuts and bolts
+2522	ruban de masquage	n	B2	maison	masking tape
+2525	enduit de rebouchage	n	B2	maison	filler
+2530	peinture brillante, laque	n	B2	maison	gloss paint
+2531	bâche de protection	n	B2	maison	dust sheet
+2532	colle à papier peint	n	B2	maison	wallpaper paste
+2533	parquet stratifié	n	B2	maison	laminate flooring
+2534	linoléum, lino	n	B2	maison	lino
+2535	judas	n	B2	maison	peephole
+2537	souffleur de feuilles	n	B2	maison	leaf blower
+2541	suspension fleurie	n	B2	maison	hanging basket
+2545	terreau	n	B2	maison	potting compost
+2546	désherbant	n	B2	maison	weedkiller
+2549	chauffage d'extérieur, parasol chauffant	n	B2	maison	patio heater
+2550	terrasse en bois	n	B2	maison	decking
+2553	pavillon de jardin	n	B2	maison	summer house
+2554	agence de location	n	B2	maison	letting agent
+2555	recherche de logement	n	B2	maison	house-hunting
+2556	primo-accédant	n	B2	maison	first-time buyer
+2557	logement social, HLM	n	B2	maison	council house
+2558	disjoncteur	n	B2	maison	circuit breaker
+2570	lumière des bougies	n	B2	maison	candlelight
+2572	box de stockage, garde-meubles	n	B2	maison	storage unit
+2574	friteuse	n	B2	maison	deep-fat fryer
+2581	espace de vie	n	B2	maison	living space
+2584	îlot central	n	B2	maison	kitchen island
+2585	comptoir (de cuisine), bar	n	B2	maison	breakfast bar
+2586	salle de bains attenante	n	B2	maison	en-suite bathroom
+2588	toit-terrasse	n	B2	maison	roof terrace
+2589	jardin sur le toit	n	B2	maison	roof garden
+2590	appartement en sous-sol	n	B2	maison	basement flat
+2594	appartement dans une tour	n	B2	maison	high-rise flat
+2596	terrain à bâtir	n	B2	maison	building plot
+2598	cloison	n	B2	maison	partition wall
+2601	toit en ardoise	n	B2	maison	slate roof
+2604	fenêtre en saillie, bow-window	n	B2	maison	bay window
+2606	porte-fenêtre	n	B2	maison	French windows
+2607	baie vitrée coulissante	n	B2	maison	patio doors
+2611	palissade (en bois peint)	n	B2	maison	picket fence
+2613	dalle, pavé	n	B2	maison	paving stone
+2616	tuyau de descente, gouttière verticale	n	B2	maison	drainpipe
+2622	jardin commun	n	B2	maison	communal garden
+2624	toile d'araignée (poussiéreuse)	n	B2	maison	cobweb
+2625	appartement en copropriété (US)	n	B2	maison	condo
+2632	à la lueur des bougies	adv	B2	maison	by candlelight
+2633	transplantoir ; truelle	n	B2	maison	trowel
+2634	sécateur	n	B2	maison	secateurs
+2292	hotte, aérateur	n	C1	maison	extractor fan
+2339	placard-séchoir	n	C1	maison	airing cupboard
+2355	appartement-terrasse (dernier étage)	n	C1	maison	penthouse
+2358	squatteur	n	C1	maison	squatter
+2383	porcelaine	n	C1	maison	porcelain
+2387	plomberie	n	C1	maison	plumbing
+2390	ventilation, aération	n	C1	maison	ventilation
+2395	lustre	n	C1	maison	chandelier
+2402	bec (de verseuse)	n	C1	maison	spout
+2412	ficelle	n	C1	maison	twine
+2417	cage d'escalier	n	C1	maison	stairwell
+2424	gobelet, verre droit	n	C1	maison	tumbler
+2437	buffet	n	C1	maison	sideboard
+2511	aménagement des combles	n	C1	maison	loft conversion
+2529	sous-couche	n	C1	maison	undercoat
+2540	rocaille	n	C1	maison	rockery
+2551	pergola	n	C1	maison	pergola
+2560	curseur ; mini-burger	n	C1	maison	slider
+2566	bouchon	n	C1	maison	stopper
+2571	osier	n	C1	maison	wicker
+2578	ponceuse	n	C1	maison	sander
+2597	mur porteur	n	C1	maison	load-bearing wall
+2614	dalle (de pierre)	n	C1	maison	flagstone
+2619	cage d'ascenseur	n	C1	maison	lift shaft
+2382	conduit, gaine	n	C2	maison	duct
+2403	âtre, foyer	n	C2	maison	hearth
+2413	pleine propriété	n	C2	maison	freehold
+2425	en terre (cuite)	adj	C2	maison	earthen
+2434	délabrement	n	C2	maison	disrepair
+2561	cliquet, clé à cliquet	n	C2	maison	ratchet
+2579	registre (de cheminée) ; étouffoir	n	C2	maison	damper
+2712	serviette	n	A1	proprete	towel
+2638	éponge	n	A2	proprete	sponge
+2639	chiffon	n	A2	proprete	cloth
+2641	aspirateur	n	A2	proprete	vacuum cleaner
+2649	brosser	v	A2	proprete	to brush
+2674	lave-vaisselle	n	A2	proprete	dishwasher
+2677	mouchoir en papier	n	A2	proprete	tissue
+2678	papier toilette	n	A2	proprete	toilet paper
+2683	sac poubelle	n	A2	proprete	bin bag
+2687	baignoire	n	A2	proprete	bathtub
+2703	linge sale	n	A2	proprete	dirty laundry
+2709	dentifrice	n	A2	proprete	toothpaste
+2710	brosse à dents	n	A2	proprete	toothbrush
+2711	shampooing	n	A2	proprete	shampoo
+2717	laver les vitres	expr	A2	proprete	clean the windows
+2718	mettre le désordre	expr	A2	proprete	make a mess
+2737	rouleau de papier toilette	n	A2	proprete	toilet roll
+2740	gel douche	n	A2	proprete	shower gel
+2755	crème pour les mains	n	A2	proprete	hand cream
+2640	serpillière	n	B1	proprete	mop
+2644	détritus, ordures	n	B1	proprete	litter
+2645	recyclage	n	B1	proprete	recycling
+2648	récurer	v	B1	proprete	to scrub
+2650	astiquer, faire briller	v	B1	proprete	to polish
+2651	rincer	v	B1	proprete	to rinse
+2654	nettoyer à fond	expr	B1	proprete	to clean out
+2661	graisseux	adj	B1	proprete	greasy
+2662	moisi	adj	B1	proprete	mouldy
+2663	en désordre	adj	B1	proprete	untidy
+2668	torchon, éponge	n	B1	proprete	dishcloth
+2671	réutilisable	adj	B1	proprete	reusable
+2675	déchets	n	B1	proprete	rubbish
+2679	linge	n	B1	proprete	laundry
+2685	faire tremper	v	B1	proprete	to soak
+2686	spray, vaporisateur	n	B1	proprete	spray
+2688	tirer la chasse	v	B1	proprete	to flush
+2692	étendre le linge	expr	B1	proprete	to hang out the washing
+2693	liquide vaisselle	n	B1	proprete	washing-up liquid
+2694	torchon	n	B1	proprete	tea towel
+2695	gants en caoutchouc	n	B1	proprete	rubber gloves
+2696	chiffon à poussière	n	B1	proprete	duster
+2698	lessive en poudre	n	B1	proprete	washing powder
+2700	pince à linge	n	B1	proprete	clothes peg
+2701	sèche-linge	n	B1	proprete	tumble dryer
+2702	planche à repasser	n	B1	proprete	ironing board
+2705	poussiéreux	adj	B1	proprete	dusty
+2706	malodorant	adj	B1	proprete	smelly
+2707	gel hydroalcoolique	n	B1	proprete	hand sanitiser
+2708	lingette	n	B1	proprete	wet wipe
+2716	soigné, net	adj	B1	proprete	neat
+2719	se baigner ; baigner	v	B1	proprete	to bathe
+2720	repassage	n	B1	proprete	ironing
+2729	déodorant	n	B1	proprete	deodorant
+2736	tampon à récurer	n	B1	proprete	scourer
+2738	bain de bouche	n	B1	proprete	mouthwash
+2739	mousse à raser	n	B1	proprete	shaving foam
+2741	après-rasage	n	B1	proprete	aftershave
+2742	crème hydratante	n	B1	proprete	moisturiser
+2743	baume à lèvres	n	B1	proprete	lip balm
+2744	coupe-ongles	n	B1	proprete	nail clippers
+2745	lime à ongles	n	B1	proprete	nail file
+2746	coton hydrophile	n	B1	proprete	cotton wool
+2747	coton-tige	n	B1	proprete	cotton bud
+2748	étendoir à linge	n	B1	proprete	clothes horse
+2749	assouplissant	n	B1	proprete	fabric conditioner
+2750	détachant	n	B1	proprete	stain remover
+2752	plumeau	n	B1	proprete	feather duster
+2756	se sécher les cheveux au sèche-cheveux	expr	B1	proprete	to blow-dry your hair
+2637	eau de Javel	n	B2	proprete	bleach
+2642	pelle à poussière	n	B2	proprete	dustpan
+2643	brosse à récurer	n	B2	proprete	scrubbing brush
+2646	composteur	n	B2	proprete	compost bin
+2652	désinfecter	v	B2	proprete	to disinfect
+2655	détartrer	v	B2	proprete	to descale
+2656	nettoyer en essuyant	expr	B2	proprete	to wipe down
+2657	impeccable	adj	B2	proprete	spotless
+2660	dégoûtant, crasseux	adj	B2	proprete	filthy
+2667	peluches	n	B2	proprete	lint
+2669	brosse à toilettes, balayette WC	n	B2	proprete	toilet brush
+2672	biodégradable	adj	B2	proprete	biodegradable
+2673	hygiénique	adj	B2	proprete	hygienic
+2676	bactéries	n	B2	proprete	bacteria
+2680	désinfectant	n	B2	proprete	disinfectant
+2681	désencombrer	v	B2	proprete	to declutter
+2682	fouillis	n	B2	proprete	clutter
+2684	arroser au jet	expr	B2	proprete	to hose down
+2689	stériliser	v	B2	proprete	to sterilise
+2690	nettoyant	n	B2	proprete	cleanser
+2697	désodorisant	n	B2	proprete	air freshener
+2699	adoucissant	n	B2	proprete	fabric softener
+2704	étincelant de propreté	adj	B2	proprete	sparkling clean
+2715	grand ménage de printemps	n	B2	proprete	spring clean
+2721	pince à linge ; patère	n	B2	proprete	peg
+2722	gel	n	B2	proprete	gel
+2723	sèche-linge ; sèche-cheveux	n	B2	proprete	dryer
+2724	lotion	n	B2	proprete	lotion
+2725	après-shampoing ; adoucissant	n	B2	proprete	conditioner
+2728	soins de la peau	n	B2	proprete	skincare
+2732	rasoir électrique	n	B2	proprete	shaver
+2734	pince à épiler	n	B2	proprete	tweezers
+2735	savonneux	adj	B2	proprete	soapy
+2751	encaustique, produit pour les meubles	n	B2	proprete	furniture polish
+2754	poubelle à pédale	n	B2	proprete	pedal bin
+2647	eaux usées	n	C1	proprete	sewage
+2659	crasseux	adj	C1	proprete	grimy
+2666	crasse	n	C1	proprete	grime
+2713	ablutions	n	C1	proprete	ablution
+2727	lave-linge ; rondelle	n	C1	proprete	washer
+2731	excréments	n	C2	proprete	excrement
+2757	tee-shirt	n	A1	vetements	T-shirt
+2758	jean	n	A1	vetements	jeans
+2759	pull	n	A1	vetements	jumper
+2760	pull-over	n	A1	vetements	sweater
+2762	short	n	A1	vetements	shorts
+2763	botte	n	A1	vetements	boot
+2765	casquette	n	A1	vetements	cap
+2761	sweat à capuche	n	A2	vetements	hoodie
+2764	chausson, pantoufle	n	A2	vetements	slipper
+2766	cravate	n	A2	vetements	tie
+2767	pyjama	n	A2	vetements	pyjamas
+2768	sous-vêtements	n	A2	vetements	underwear
+2769	uniforme	n	A2	vetements	uniform
+2770	imperméable	n	A2	vetements	raincoat
+2771	chemisier	n	A2	vetements	blouse
+2783	bijoux	n	A2	vetements	jewellery
+2784	bracelet	n	A2	vetements	bracelet
+2785	boucle d'oreille	n	A2	vetements	earring
+2786	lunettes de soleil	n	A2	vetements	sunglasses
+2787	sac à main	n	A2	vetements	handbag
+2815	coupe de cheveux	n	A2	vetements	haircut
+2818	rouge à lèvres	n	A2	vetements	lipstick
+2819	brosse à cheveux	n	A2	vetements	hairbrush
+2821	sèche-cheveux	n	A2	vetements	hairdryer
+2848	tongs	n	A2	vetements	flip-flops
+2877	sac à dos	n	A2	vetements	rucksack
+2884	sweat-shirt	n	A2	vetements	sweatshirt
+2890	pantalon de jogging	n	A2	vetements	joggers
+2891	minijupe	n	A2	vetements	miniskirt
+2895	peignoir	n	A2	vetements	bathrobe
+2897	caleçon	n	A2	vetements	boxer shorts
+2898	soutien-gorge	n	A2	vetements	bra
+2901	lacet	n	A2	vetements	shoelace
+2908	bandeau, serre-tête	n	A2	vetements	hairband
+2909	barrette	n	A2	vetements	hair clip
+2910	à manches courtes	adj	A2	vetements	short-sleeved
+2923	fleuri	adj	A2	vetements	flowery
+2927	très grand (XL)	adj	A2	vetements	extra large
+2935	ruban	n	A2	vetements	ribbon

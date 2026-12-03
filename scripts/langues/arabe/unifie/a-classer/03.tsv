@@ -1,0 +1,1158 @@
+id	arabe	français	nature	niveau	thème actuel
+ar:frequence:niqash	نِقَاشٌ	discussion	n	B1	-
+ar:frequence:nahda	نَهْضَةٌ	renaissance, essor	n	B1	-
+ar:frequence:hudu	هُدُوءٌ	calme	n	B1	-
+ar:frequence:warsha	وَرْشَةٌ	atelier	n	B1	-
+ar:frequence:saqa-abreuver	سَقَى	abreuver, arroser	v	B2	-
+ar:frequence:sahula	سَهُلَ	être facile	v	B2	-
+ar:frequence:sauba	صَعُبَ	être difficile	v	B2	-
+ar:frequence:ahada	عَاهَدَ	s'engager envers	v	B2	-
+ar:frequence:fattasha	فَتَّشَ	fouiller, inspecter	v	B2	-
+ar:frequence:nama	نَمَا	croître	v	B2	-
+ar:frequence:wasia	وَسِعَ	contenir, englober	v	B2	-
+ar:frequence:zayyana	زَيَّنَ	orner, embellir	v	B2	-
+ar:frequence:fassala	فَصَّلَ	détailler, séparer	v	B2	-
+ar:frequence:lakhkhasa	لَخَّصَ	résumer	v	B2	-
+ar:frequence:mahhada	مَهَّدَ	préparer le terrain, aplanir	v	B2	-
+ar:frequence:jadala	جَادَلَ	débattre, discuter	v	B2	-
+ar:frequence:sabaqa-rivaliser	سَابَقَ	rivaliser, concourir	v	B2	-
+ar:frequence:safaha	صَافَحَ	serrer la main	v	B2	-
+ar:frequence:kafaha	كَافَحَ	lutter	v	B2	-
+ar:frequence:nadala	نَاضَلَ	militer, lutter	v	B2	-
+ar:frequence:taahhada	تَعَهَّدَ	s'engager	v	B2	-
+ar:frequence:tanaffasa	تَنَفَّسَ	respirer	v	B2	-
+ar:frequence:istahlaka	اِسْتَهْلَكَ	consommer	v	B2	-
+ar:frequence:istada	اِسْتَدْعَى	convoquer, requérir	v	B2	-
+ar:frequence:istashara	اِسْتَشَارَ	consulter	v	B2	-
+ar:frequence:istaqalla	اِسْتَقَلَّ	devenir indépendant	v	B2	-
+ar:frequence:istadhana	اِسْتَأْذَنَ	demander la permission	v	B2	-
+ar:frequence:istaghfara	اِسْتَغْفَرَ	demander pardon à Dieu	v	B2	-
+ar:frequence:qala	قَلْعَةٌ	forteresse, citadelle	n	B2	-
+ar:frequence:maqbara	مَقْبَرَةٌ	cimetière	n	B2	-
+ar:frequence:hashara	حَشَرَةٌ	insecte	n	B2	-
+ar:frequence:atash	عَطَشٌ	soif	n	B2	-
+ar:frequence:wasikh	وَسِخٌ	sale	adj	B2	-
+ar:frequence:muzdahim	مُزْدَحِمٌ	bondé, encombré	adj	B2	-
+ar:frequence:kasul	كَسُولٌ	paresseux	adj	B2	-
+ar:frequence:naim-endormi	نَائِمٌ	endormi	adj	B2	-
+ar:frequence:mustayqiz	مُسْتَيْقِظٌ	éveillé	adj	B2	-
+ar:frequence:tafahama	تَفَاهَمَ	s'entendre, se comprendre	v	B2	-
+ar:frequence:jaa	جَاعَ	avoir faim	v	B2	-
+ar:frequence:dafana	دَفَنَ	enterrer	v	B2	-
+ar:frequence:raqasa	رَقَصَ	danser	v	B2	-
+ar:frequence:sakata	سَكَتَ	se taire	v	B2	-
+ar:frequence:sahira	سَهِرَ	veiller (la nuit)	v	B2	-
+ar:frequence:saha-crier	صَاحَ	crier	v	B2	-
+ar:frequence:sarakha	صَرَخَ	hurler	v	B2	-
+ar:frequence:salaha	صَلَحَ	être convenable, être bon	v	B2	-
+ar:frequence:tarada	طَرَدَ	chasser, renvoyer	v	B2	-
+ar:frequence:aqaba	عَاقَبَ	punir	v	B2	-
+ar:frequence:ajaza-etre	عَجَزَ	être incapable de	v	B2	-
+ar:frequence:azama	عَزَمَ	décider, résoudre	v	B2	-
+ar:frequence:ghalaba	غَلَبَ	vaincre, dominer	v	B2	-
+ar:frequence:qabada	قَبَضَ	saisir, arrêter, toucher (de l'argent)	v	B2	-
+ar:frequence:lahiqa	لَحِقَ	rattraper, suivre	v	B2	-
+ar:frequence:laqiya	لَقِيَ	rencontrer, trouver	v	B2	-
+ar:frequence:naqasa	نَقَصَ	diminuer, manquer	v	B2	-
+ar:frequence:hadama	هَدَمَ	démolir	v	B2	-
+ar:frequence:wassaa	وَسَّعَ	élargir, agrandir	v	B2	-
+ar:frequence:batin	بَاطِنٌ	intérieur, caché	adj	B2	-
+ar:frequence:basir	بَصِيرٌ	clairvoyant	adj	B2	-
+ar:frequence:ajuz	عَجُوزٌ	vieille femme, vieillard	adj	B2	-
+ar:frequence:abadiyy	أَبَدِيٌّ	éternel	adj	B2	-
+ar:frequence:muhadhdhab	مُهَذَّبٌ	poli	adj	B2	-
+ar:frequence:muaddab	مُؤَدَّبٌ	bien élevé, poli	adj	B2	-
+ar:frequence:mashkur	مَشْكُورٌ	remercié	adj	B2	-
+ar:frequence:maghfur	مَغْفُورٌ	pardonné	adj	B2	-
+ar:frequence:musalaha	مُصَالَحَةٌ	réconciliation	n	B2	-
+ar:frequence:arshada	أَرْشَدَ	guider, orienter	v	B2	-
+ar:frequence:andhara	أَنْذَرَ	avertir, mettre en garde	v	B2	-
+ar:frequence:awa	آوَى	abriter, héberger	v	B2	-
+ar:frequence:ikhtasara	اِخْتَصَرَ	abréger, résumer	v	B2	-
+ar:frequence:irtadda	اِرْتَدَّ	revenir, rebondir, apostasier	v	B2	-
+ar:frequence:itana	اِعْتَنَى	prendre soin de	v	B2	-
+ar:frequence:inhana	اِنْحَنَى	se pencher, s'incliner	v	B2	-
+ar:frequence:inzaaja	اِنْزَعَجَ	être gêné, s'agacer	v	B2	-
+ar:frequence:infasala	اِنْفَصَلَ	se séparer	v	B2	-
+ar:frequence:taraddada	تَرَدَّدَ	hésiter, fréquenter	v	B2	-
+ar:frequence:tashawara	تَشَاوَرَ	se consulter	v	B2	-
+ar:frequence:tafarraqa	تَفَرَّقَ	se disperser, se séparer	v	B2	-
+ar:frequence:tafawwaqa	تَفَوَّقَ	exceller, surpasser	v	B2	-
+ar:frequence:taqabala	تَقَابَلَ	se rencontrer, se faire face	v	B2	-
+ar:frequence:tanaqada	تَنَاقَضَ	se contredire	v	B2	-
+ar:frequence:tawakkala	تَوَكَّلَ	s'en remettre à Dieu	v	B2	-
+ar:frequence:jahila	جَهِلَ	ignorer	v	B2	-
+ar:frequence:halama	حَلَمَ	rêver	v	B2	-
+ar:frequence:hamida	حَمِدَ	louer, remercier	v	B2	-
+ar:frequence:khatama	خَتَمَ	sceller, clore, achever	v	B2	-
+ar:frequence:khataba-prononcer	خَطَبَ	prononcer un sermon, demander en mariage	v	B2	-
+ar:frequence:khalata	خَلَطَ	mélanger	v	B2	-
+ar:frequence:dhabaha	ذَبَحَ	égorger, sacrifier	v	B2	-
+ar:frequence:razaqa	رَزَقَ	pourvoir, accorder des biens	v	B2	-
+ar:frequence:sakhira	سَخِرَ	se moquer	v	B2	-
+ar:frequence:salima	سَلِمَ	être sain et sauf	v	B2	-
+ar:frequence:sadama	صَدَمَ	heurter, choquer	v	B2	-
+ar:frequence:dayyaqa	ضَيَّقَ	rétrécir, resserrer	v	B2	-
+ar:frequence:tallaqa	طَلَّقَ	répudier, divorcer	v	B2	-
+ar:frequence:ada-etre	عَادَى	être hostile à	v	B2	-
+ar:frequence:ghalita	غَلِطَ	se tromper	v	B2	-
+ar:frequence:fada	فَاضَ	déborder	v	B2	-
+ar:frequence:fajara	فَجَرَ	faire jaillir, vivre dans le vice	v	B2	-
+ar:frequence:farra	فَرَّ	fuir	v	B2	-
+ar:frequence:faqiha	فَقِهَ	comprendre, saisir	v	B2	-
+ar:frequence:fakka	فَكَّ	défaire, libérer	v	B2	-
+ar:frequence:qabbala	قَبَّلَ	embrasser	v	B2	-
+ar:frequence:qasafa	قَصَفَ	bombarder	v	B2	-
+ar:frequence:qafaza	قَفَزَ	sauter	v	B2	-
+ar:frequence:katama	كَتَمَ	taire, cacher	v	B2	-
+ar:frequence:kafala-garantir	كَفَلَ	garantir, prendre en charge	v	B2	-
+ar:frequence:kammala	كَمَّلَ	compléter	v	B2	-
+ar:frequence:laana	لَعَنَ	maudire	v	B2	-
+ar:frequence:lamaa	لَمَعَ	briller	v	B2	-
+ar:frequence:mazaja	مَزَجَ	mélanger	v	B2	-
+ar:frequence:malla	مَلَّ	s'ennuyer de, se lasser de	v	B2	-
+ar:frequence:nabata	نَبَتَ	pousser (plante)	v	B2	-
+ar:frequence:nabaa	نَبَعَ	jaillir	v	B2	-
+ar:frequence:nazafa	نَزَفَ	saigner	v	B2	-
+ar:frequence:habba	هَبَّ	se lever, souffler (vent)	v	B2	-
+ar:frequence:hadaa	هَدَأَ	se calmer	v	B2	-
+ar:frequence:hazza	هَزَّ	secouer	v	B2	-
+ar:frequence:waaza	وَعَظَ	exhorter, prêcher	v	B2	-
+ar:frequence:yassara	يَسَّرَ	faciliter	v	B2	-
+ar:frequence:yaisa	يَئِسَ	désespérer	v	B2	-
+ar:frequence:muwatana	مُوَاطَنَةٌ	citoyenneté	n	B2	-
+ar:frequence:ashira	عَشِيرَةٌ	clan	n	B2	-
+ar:frequence:shaykhukha	شَيْخُوخَةٌ	vieillesse	n	B2	-
+ar:frequence:mahr	مَهْرٌ	dot	n	B2	-
+ar:frequence:nasab	نَسَبٌ	filiation, lignée	n	B2	-
+ar:frequence:nasl	نَسْلٌ	descendance	n	B2	-
+ar:frequence:armala	أَرْمَلَةٌ	veuve	n	B2	-
+ar:frequence:qunsuliyya	قُنْصُلِيَّةٌ	consulat	n	B2	-
+ar:frequence:jumruk	جُمْرُكٌ	douane	n	B2	-
+ar:frequence:fisq	فِسْقٌ	perversité, transgression	n	B2	-
+ar:frequence:midhana	مِئْذَنَةٌ	minaret	n	B2	-
+ar:frequence:waswasa	وَسْوَسَةٌ	tentation, suggestion (du démon)	n	B2	-
+ar:frequence:mutawakkil	مُتَوَكِّلٌ	qui s'en remet à Dieu	adj	B2	-
+ar:frequence:taib	تَائِبٌ	repentant	adj	B2	-
+ar:frequence:abid	عَابِدٌ	adorateur, dévot	n	B2	-
+ar:frequence:zahid	زَاهِدٌ	ascète	n	B2	-
+ar:frequence:ghanima	غَنِيمَةٌ	butin	n	B2	-
+ar:frequence:jizya	جِزْيَةٌ	capitation (impôt)	n	B2	-
+ar:frequence:ihram	إِحْرَامٌ	état de sacralisation	n	B2	-
+ar:frequence:makruh	مَكْرُوهٌ	détestable, répréhensible	adj	B2	-
+ar:frequence:mustahabb	مُسْتَحَبٌّ	recommandé	adj	B2	-
+ar:frequence:mubah	مُبَاحٌ	permis	adj	B2	-
+ar:frequence:najasa	نَجَاسَةٌ	impureté	n	B2	-
+ar:frequence:najis	نَجِسٌ	impur	adj	B2	-
+ar:frequence:hayd	حَيْضٌ	menstrues	n	B2	-
+ar:frequence:mustajir	مُسْتَأْجِرٌ	locataire	n	B2	-
+ar:frequence:jurthuma	جُرْثُومَةٌ	microbe	n	B2	-
+ar:frequence:nabd	نَبْضٌ	pouls	n	B2	-
+ar:frequence:mifsal	مِفْصَلٌ	articulation	n	B2	-
+ar:frequence:is-hal	إِسْهَالٌ	diarrhée	n	B2	-
+ar:frequence:himya	حِمْيَةٌ	régime (alimentaire)	n	B2	-
+ar:frequence:mimhah	مِمْحَاةٌ	gomme	n	B2	-
+ar:frequence:kurrasa	كُرَّاسَةٌ	cahier	n	B2	-
+ar:frequence:fihris	فِهْرِسٌ	index, table des matières	n	B2	-
+ar:frequence:abjadiyya	أَبْجَدِيَّةٌ	alphabet	n	B2	-
+ar:frequence:mumill	مُمِلٌّ	ennuyeux	adj	B2	-
+ar:frequence:munhani	مُنْحَنٍ	courbé, incurvé	adj	B2	-
+ar:frequence:mustadir	مُسْتَدِيرٌ	rond	adj	B2	-
+ar:frequence:ibriq	إِبْرِيقٌ	théière, carafe, pichet	n	B2	-
+ar:frequence:mirhad	مِرْحَاضٌ	toilettes	n	B2	-
+ar:frequence:shurfa	شُرْفَةٌ	balcon	n	B2	-
+ar:frequence:marab	مَرْآبٌ	garage	n	B2	-
+ar:frequence:mara	مَرْعًى	pâturage	n	B2	-
+ar:frequence:furshah	فُرْشَاةٌ	brosse	n	B2	-
+ar:frequence:musht	مُشْطٌ	peigne	n	B2	-
+ar:frequence:jubba	جُبَّةٌ	robe longue	n	B2	-
+ar:frequence:thaqqafa	ثَقَّفَ	cultiver, instruire	v	B2	-
+ar:frequence:jannada	جَنَّدَ	enrôler, recruter	v	B2	-
+ar:frequence:dhaa	ذَاعَ	se répandre (nouvelle)	v	B2	-
+ar:frequence:rasala	رَاسَلَ	correspondre avec	v	B2	-
+ar:frequence:raqada	رَقَدَ	être couché, dormir	v	B2	-
+ar:frequence:rahana	رَهَنَ	mettre en gage	v	B2	-
+ar:frequence:saha-voyager	سَاحَ	voyager, parcourir	v	B2	-
+ar:frequence:sakhkhana	سَخَّنَ	chauffer	v	B2	-
+ar:frequence:sataa	سَطَعَ	rayonner	v	B2	-
+ar:frequence:shaa-se	شَاعَ	se répandre, devenir courant	v	B2	-
+ar:frequence:shabia	شَبِعَ	être rassasié	v	B2	-
+ar:frequence:sadda-repousser	صَدَّ	repousser, détourner	v	B2	-
+ar:frequence:samata	صَمَتَ	se taire	v	B2	-
+ar:frequence:tamia	طَمِعَ	convoiter	v	B2	-
+ar:frequence:aba	عَابَ	critiquer, blâmer	v	B2	-
+ar:frequence:ataba	عَاتَبَ	reprocher	v	B2	-
+ar:frequence:ashara	عَاشَرَ	fréquenter	v	B2	-
+ar:frequence:athara-trebucher	عَثَرَ	trébucher, trouver	v	B2	-
+ar:frequence:araja	عَرَجَ	monter, s'élever, boiter	v	B2	-
+ar:frequence:gharasa	غَرَسَ	planter	v	B2	-
+ar:frequence:ghashsha	غَشَّ	tromper, frauder	v	B2	-
+ar:frequence:ghadda	غَضَّ	baisser (le regard)	v	B2	-
+ar:frequence:ghala	غَلَا	être cher, augmenter	v	B2	-
+ar:frequence:ghala-bouillir	غَلَى	bouillir	v	B2	-
+ar:frequence:fatana	فَتَنَ	séduire, mettre à l'épreuve	v	B2	-
+ar:frequence:farasha	فَرَشَ	étendre, meubler	v	B2	-
+ar:frequence:fadala	فَضَلَ	rester en surplus, surpasser	v	B2	-
+ar:frequence:qabbaha	قَبَّحَ	enlaidir	v	B2	-
+ar:frequence:qarasa	قَرَصَ	pincer	v	B2	-
+ar:frequence:kataba	كَاتَبَ	correspondre avec	v	B2	-
+ar:frequence:lawwana	لَوَّنَ	colorer	v	B2	-
+ar:frequence:majjada	مَجَّدَ	glorifier	v	B2	-
+ar:frequence:makatha	مَكَثَ	rester, séjourner	v	B2	-
+ar:frequence:nadhara	نَذَرَ	vouer	v	B2	-
+ar:frequence:naqasha	نَقَشَ	graver, sculpter	v	B2	-
+ar:frequence:hatafa-telephoner	هَاتَفَ	téléphoner	v	B2	-
+ar:frequence:hadhdhaba	هَذَّبَ	polir, éduquer	v	B2	-
+ar:frequence:hawa	هَوَى	tomber, s'abattre	v	B2	-
+ar:frequence:waada	وَاعَدَ	donner rendez-vous, promettre	v	B2	-
+ar:frequence:warrata	وَرَّطَ	impliquer, embarquer	v	B2	-
+ar:frequence:assasa	أَسَّسَ	fonder	v	B2	-
+ar:frequence:awjaba	أَوْجَبَ	rendre obligatoire	v	B2	-
+ar:frequence:awfa	أَوْفَى	tenir sa promesse	v	B2	-
+ar:frequence:mutashaim	مُتَشَائِمٌ	pessimiste	adj	B2	-
+ar:frequence:munghaliq	مُنْغَلِقٌ	fermé, replié	adj	B2	-
+ar:frequence:muradif	مُرَادِفٌ	synonyme	n	B2	-
+ar:frequence:hirafi	حِرَفِيٌّ	artisan	n	B2	-
+ar:frequence:habbadha	حَبَّذَا	quel bonheur que	det	B2	-
+ar:frequence:hasha	حَاشَا	excepté, à l'exception de	prep	B2	-
+ar:frequence:anna-comment	أَنَّى	comment, d'où	adv	B2	-
+ar:frequence:mughayir	مُغَايِرٌ	différent, opposé	adj	B2	-
+ar:frequence:hafiz-stimulant	حَافِزٌ	stimulant, incitation	n	B2	-
+ar:frequence:hamil	حَامِلٌ	porteur, enceinte	n	B2	-
+ar:frequence:habl	حَبْلٌ	corde	n	B2	-
+ar:frequence:hibr	حِبْرٌ	encre	n	B2	-
+ar:frequence:hisn	حِصْنٌ	forteresse, rempart	n	B2	-
+ar:frequence:hayra	حَيْرَةٌ	perplexité	n	B2	-
+ar:frequence:khatir	خَاطِرٌ	pensée, esprit	n	B2	-
+ar:frequence:kharab	خَرَابٌ	ruine, destruction	n	B2	-
+ar:frequence:khashya	خَشْيَةٌ	crainte	n	B2	-
+ar:frequence:khatia	خَطِيئَةٌ	faute, péché	n	B2	-
+ar:frequence:khamr	خَمْرٌ	vin, boisson enivrante	n	B2	-
+ar:frequence:khiyana	خِيَانَةٌ	trahison	n	B2	-
+ar:frequence:darb	دَرْبٌ	chemin, voie	n	B2	-
+ar:frequence:dawriyya	دَوْرِيَّةٌ	patrouille, périodique	n	B2	-
+ar:frequence:dhirwa	ذِرْوَةٌ	sommet, apogée	n	B2	-
+ar:frequence:ruqiyy	رُقِيٌّ	élévation, progrès	n	B2	-
+ar:frequence:ruya-reve	رُؤْيَا	rêve, vision	n	B2	-
+ar:frequence:ruhaniyy	رُوحَانِيٌّ	spirituel	adj	B2	-
+ar:frequence:rif	رِيفٌ	campagne	n	B2	-
+ar:frequence:riyada	رِيَادَةٌ	leadership, esprit pionnier	n	B2	-
+ar:frequence:zakhm	زَخْمٌ	élan, dynamique	n	B2	-
+ar:frequence:zar	زَرْعٌ	culture, semis	n	B2	-
+ar:frequence:zifaf	زِفَافٌ	noces, mariage	n	B2	-
+ar:frequence:zamila	زَمِيلَةٌ	collègue (féminin)	n	B2	-
+ar:frequence:zahr	زَهْرٌ	fleurs	n	B2	-
+ar:frequence:arhaqa	أَرْهَقَ	épuiser, fatiguer	v	B2	-
+ar:frequence:asgha	أَصْغَى	prêter l'oreille	v	B2	-
+ar:frequence:arada-se	أَعْرَضَ	se détourner	v	B2	-
+ar:frequence:aghraqa	أَغْرَقَ	noyer, submerger, inonder	v	B2	-
+ar:frequence:amata	أَمَاتَ	faire mourir	v	B2	-
+ar:frequence:balagha-exagerer	بَالَغَ	exagérer	v	B2	-
+ar:frequence:basata	بَسَطَ	étendre, étaler	v	B2	-
+ar:frequence:tajassasa	تَجَسَّسَ	espionner	v	B2	-
+ar:frequence:tajalla	تَجَلَّى	se manifester, apparaître	v	B2	-
+ar:frequence:taraqqaba	تَرَقَّبَ	guetter, attendre	v	B2	-
+ar:frequence:tasallala	تَسَلَّلَ	s'infiltrer, se faufiler	v	B2	-
+ar:frequence:taattala	تَعَطَّلَ	tomber en panne, chômer	v	B2	-
+ar:frequence:taghadhdha	تَغَذَّى	se nourrir	v	B2	-
+ar:frequence:taqasama	تَقَاسَمَ	partager	v	B2	-
+ar:frequence:talasha	تَلَاشَى	disparaître, s'évanouir	v	B2	-
+ar:frequence:tamarrada	تَمَرَّدَ	se rebeller	v	B2	-
+ar:frequence:taharraba	تَهَرَّبَ	se dérober, esquiver	v	B2	-
+ar:frequence:thaqula	ثَقُلَ	devenir lourd	v	B2	-
+ar:frequence:jabaha	جَابَهَ	affronter	v	B2	-
+ar:frequence:jaza-recompenser	جَزَى	récompenser, rétribuer	v	B2	-
+ar:frequence:jassada	جَسَّدَ	incarner, matérialiser	v	B2	-
+ar:frequence:hajaba	حَجَبَ	cacher, voiler	v	B2	-
+ar:frequence:hashada	حَشَدَ	rassembler, mobiliser	v	B2	-
+ar:frequence:hassala	حَصَّلَ	obtenir, acquérir	v	B2	-
+ar:frequence:hazara	حَظَرَ	interdire	v	B2	-
+ar:frequence:hafara	حَفَرَ	creuser	v	B2	-
+ar:frequence:halafa	حَلَفَ	jurer	v	B2	-
+ar:frequence:hawa-contenir	حَوَى	contenir	v	B2	-
+ar:frequence:khatara	خَاطَرَ	risquer	v	B2	-
+ar:frequence:khabara	خَبَرَ	connaître par expérience, éprouver	v	B2	-
+ar:frequence:kharraba	خَرَّبَ	détruire, saccager	v	B2	-
+ar:frequence:khaffa	خَفَّ	s'alléger, devenir léger	v	B2	-
+ar:frequence:aba-refuser	أَبَى	refuser catégoriquement	v	B2	-
+ar:frequence:athmara	أَثْمَرَ	porter des fruits, aboutir	v	B2	-
+ar:frequence:ahbata	أَحْبَطَ	faire échouer, décourager	v	B2	-
+ar:frequence:ahsa	أَحْصَى	dénombrer, recenser	v	B2	-
+ar:frequence:ashaa	أَشَاعَ	répandre (une nouvelle)	v	B2	-
+ar:frequence:adha	أَضْحَى	devenir	v	B2	-
+ar:frequence:adaa-perdre	أَضَاعَ	perdre, gaspiller	v	B2	-
+ar:frequence:atala	أَطَالَ	prolonger, allonger	v	B2	-
+ar:frequence:atama	أَطْعَمَ	nourrir, donner à manger	v	B2	-
+ar:frequence:aqaba-faire	أَعْقَبَ	faire suite à, succéder à	v	B2	-
+ar:frequence:aghra	أَغْرَى	séduire, inciter	v	B2	-
+ar:frequence:afta	أَفْتَى	rendre une fatwa	v	B2	-
+ar:frequence:alamma	أَلَمَّ	survenir, frapper ; maîtriser	v	B2	-
+ar:frequence:anjaha	أَنْجَحَ	faire réussir	v	B2	-
+ar:frequence:ahlaka	أَهْلَكَ	détruire, faire périr	v	B2	-
+ar:frequence:ibtalaa	اِبْتَلَعَ	avaler	v	B2	-
+ar:frequence:ittakala	اِتَّكَلَ	compter sur	v	B2	-
+ar:frequence:ijtanaba	اِجْتَنَبَ	éviter	v	B2	-
+ar:frequence:ihtajaza	اِحْتَجَزَ	retenir, détenir	v	B2	-
+ar:frequence:ihtadana	اِحْتَضَنَ	serrer dans ses bras, accueillir	v	B2	-
+ar:frequence:ikhtalata	اِخْتَلَطَ	se mélanger	v	B2	-
+ar:frequence:irtaqa	اِرْتَقَى	monter, s'élever	v	B2	-
+ar:frequence:izdahama	اِزْدَحَمَ	être bondé	v	B2	-
+ar:frequence:istajwaba	اِسْتَجْوَبَ	interroger	v	B2	-
+ar:frequence:istadalla	اِسْتَدَلَّ	déduire, argumenter	v	B2	-
+ar:frequence:istarjaa	اِسْتَرْجَعَ	récupérer	v	B2	-
+ar:frequence:istamara	اِسْتَعْمَرَ	coloniser	v	B2	-
+ar:frequence:istafsara	اِسْتَفْسَرَ	se renseigner	v	B2	-
+ar:frequence:istaqtaba	اِسْتَقْطَبَ	attirer, polariser	v	B2	-
+ar:frequence:istawla	اِسْتَوْلَى	s'emparer de	v	B2	-
+ar:frequence:istawaba	اِسْتَوْعَبَ	assimiler, contenir	v	B2	-
+ar:frequence:ishtarata	اِشْتَرَطَ	exiger comme condition	v	B2	-
+ar:frequence:ishtaala	اِشْتَعَلَ	s'enflammer	v	B2	-
+ar:frequence:ishtaka	اِشْتَكَى	se plaindre	v	B2	-
+ar:frequence:istadama	اِصْطَدَمَ	se heurter	v	B2	-
+ar:frequence:istada-chasser	اِصْطَادَ	chasser, pêcher	v	B2	-
+ar:frequence:idtaraba	اِضْطَرَبَ	s'agiter, être troublé	v	B2	-
+ar:frequence:itmaanna	اِطْمَأَنَّ	se rassurer, être apaisé	v	B2	-
+ar:frequence:itada-agresser	اِعْتَدَى	agresser	v	B2	-
+ar:frequence:itadala	اِعْتَدَلَ	être modéré, se redresser, devenir tempéré	v	B2	-
+ar:frequence:itazza	اِعْتَزَّ	être fier	v	B2	-
+ar:frequence:ightasala	اِغْتَسَلَ	se laver	v	B2	-
+ar:frequence:iftakhara	اِفْتَخَرَ	se glorifier, être fier	v	B2	-
+ar:frequence:iftaqada	اِفْتَقَدَ	regretter l'absence de	v	B2	-
+ar:frequence:iftaqara	اِفْتَقَرَ	manquer de	v	B2	-
+ar:frequence:iqtahama	اِقْتَحَمَ	prendre d'assaut	v	B2	-
+ar:frequence:iqtarana	اِقْتَرَنَ	s'associer, se marier	v	B2	-
+ar:frequence:iltaqata	اِلْتَقَطَ	ramasser, capter	v	B2	-
+ar:frequence:imtahana	اِمْتَحَنَ	examiner, mettre à l'épreuve	v	B2	-
+ar:frequence:imtaza	اِمْتَازَ	se distinguer	v	B2	-
+ar:frequence:intahara	اِنْتَحَرَ	se suicider	v	B2	-
+ar:frequence:intasaba	اِنْتَسَبَ	appartenir, s'affilier	v	B2	-
+ar:frequence:intazama	اِنْتَظَمَ	être en ordre, s'organiser, se mettre en rang	v	B2	-
+ar:frequence:intafada	اِنْتَفَضَ	se soulever, tressaillir	v	B2	-
+ar:frequence:intafaa	اِنْتَفَعَ	profiter	v	B2	-
+ar:frequence:intahaja	اِنْتَهَجَ	adopter (une méthode)	v	B2	-
+ar:frequence:intahaka	اِنْتَهَكَ	violer (un droit)	v	B2	-
+ar:frequence:inhaza	اِنْحَازَ	prendre parti	v	B2	-
+ar:frequence:inhadara	اِنْحَدَرَ	descendre, dériver	v	B2	-
+ar:frequence:indamaja	اِنْدَمَجَ	s'intégrer	v	B2	-
+ar:frequence:inshaghala	اِنْشَغَلَ	être occupé	v	B2	-
+ar:frequence:inshaqqa	اِنْشَقَّ	se fendre, faire sécession	v	B2	-
+ar:frequence:intafaa-seteindre	اِنْطَفَأَ	s'éteindre	v	B2	-
+ar:frequence:inazala	اِنْعَزَلَ	s'isoler	v	B2	-
+ar:frequence:infarada	اِنْفَرَدَ	être seul, se singulariser	v	B2	-
+ar:frequence:inqada	اِنْقَضَى	s'écouler, expirer	v	B2	-
+ar:frequence:inkashafa	اِنْكَشَفَ	être dévoilé	v	B2	-
+ar:frequence:inhazama	اِنْهَزَمَ	être vaincu	v	B2	-
+ar:frequence:diwan	دِيوَانٌ	recueil de poèmes, administration	n	B2	-
+ar:frequence:wasiyya	وَصِيَّةٌ	testament, recommandation	n	B2	-
+ar:frequence:istinaf	اِسْتِئْنَافٌ	appel (juridique), reprise	n	B2	-
+ar:frequence:istintaj	اِسْتِنْتَاجٌ	déduction, conclusion	n	B2	-
+ar:frequence:qiyas	قِيَاسٌ	mesure, analogie, syllogisme	n	B2	-
+ar:frequence:jawhar	جَوْهَرٌ	substance, joyau	n	B2	-
+ar:frequence:tamim	تَعْمِيمٌ	généralisation	n	B2	-
+ar:frequence:takhsis	تَخْصِيصٌ	spécialisation, affectation	n	B2	-
+ar:frequence:muadala	مُعَادَلَةٌ	équation	n	B2	-
+ar:frequence:marasim	مَرَاسِمُ	cérémonial, protocole	n	B2	-
+ar:frequence:irq	عِرْقٌ	race, veine	n	B2	-
+ar:frequence:anisa	آنِسَةٌ	mademoiselle	n	B2	-
+ar:frequence:khadim	خَادِمٌ	serviteur	n	B2	-
+ar:frequence:khadima	خَادِمَةٌ	servante	n	B2	-
+ar:frequence:banzin	بَنْزِينٌ	essence	n	B2	-
+ar:frequence:battariyya	بَطَّارِيَّةٌ	batterie, pile	n	B2	-
+ar:frequence:burkan	بُرْكَانٌ	volcan	n	B2	-
+ar:frequence:fayadan	فَيَضَانٌ	inondation	n	B2	-
+ar:frequence:jafaf	جَفَافٌ	sécheresse	n	B2	-
+ar:frequence:isar	إِعْصَارٌ	cyclone, ouragan	n	B2	-
+ar:frequence:shua	شُعَاعٌ	rayon	n	B2	-
+ar:frequence:zulma	ظُلْمَةٌ	ténèbres	n	B2	-
+ar:frequence:ghurub	غُرُوبٌ	coucher (du soleil)	n	B2	-
+ar:frequence:shuruq	شُرُوقٌ	lever (du soleil)	n	B2	-
+ar:frequence:madar	مَدَارٌ	orbite, axe	n	B2	-
+ar:frequence:haykal	هَيْكَلٌ	structure, squelette	n	B2	-
+ar:frequence:hujumi	هُجُومِيٌّ	offensif	adj	B2	-
+ar:frequence:hadm	هَدْمٌ	démolition	n	B2	-
+ar:frequence:harab	هَرَبٌ	fuite	n	B2	-
+ar:frequence:hawa-passion	هَوًى	passion, penchant	n	B2	-
+ar:frequence:wasit	وَسِيطٌ	médiateur	n	B2	-
+ar:frequence:wafa-fidelite	وَفَاءٌ	fidélité, loyauté	n	B2	-
+ar:frequence:wala	وَلَاءٌ	allégeance, loyauté	n	B2	-
+ar:frequence:wahm	وَهْمٌ	illusion	n	B2	-
+ar:frequence:yas	يَأْسٌ	désespoir	n	B2	-
+ar:frequence:alim-douloureux	أَلِيمٌ	douloureux, pénible	adj	B2	-
+ar:frequence:aniq	أَنِيقٌ	élégant	adj	B2	-
+ar:frequence:ama	أَعْمَى	aveugle	adj	B2	-
+ar:frequence:ummi	أُمِّيٌّ	analphabète	adj	B2	-
+ar:frequence:bari-habile	بَارِعٌ	habile, brillant	adj	B2	-
+ar:frequence:badi	بَدِيعٌ	admirable, merveilleux	adj	B2	-
+ar:frequence:thariyy	ثَرِيٌّ	riche, fortuné	adj	B2	-
+ar:frequence:thamin	ثَمِينٌ	précieux	adj	B2	-
+ar:frequence:jamid	جَامِدٌ	rigide, figé	adj	B2	-
+ar:frequence:jadhdhab	جَذَّابٌ	attrayant, séduisant	adj	B2	-
+ar:frequence:jari	جَرِيءٌ	audacieux	adj	B2	-
+ar:frequence:jalil	جَلِيلٌ	auguste, éminent	adj	B2	-
+ar:frequence:harij	حَرِجٌ	délicat, gênant	adj	B2	-
+ar:frequence:khafiyy	خَفِيٌّ	caché, discret	adj	B2	-
+ar:frequence:khallaq	خَلَّاقٌ	créatif, créateur	adj	B2	-
+ar:frequence:khalid	خَالِدٌ	éternel, immortel	adj	B2	-
+ar:frequence:khalis	خَالِصٌ	pur, sincère	adj	B2	-
+ar:frequence:rasikh	رَاسِخٌ	solide, enraciné	adj	B2	-
+ar:frequence:radin	رَاضٍ	satisfait	adj	B2	-
+ar:frequence:raqin	رَاقٍ	élevé, raffiné	adj	B2	-
+ar:frequence:rahib	رَهِيبٌ	terrible, redoutable	adj	B2	-
+ar:frequence:samin	سَامٍ	élevé, sublime	adj	B2	-
+ar:frequence:sawiyy	سَوِيٌّ	droit, équilibré, normal	adj	B2	-
+ar:frequence:shaqq	شَاقٌّ	pénible	adj	B2	-
+ar:frequence:sharir	شَرِيرٌ	méchant, mauvais	adj	B2	-
+ar:frequence:sharif	شَرِيفٌ	honorable, noble	adj	B2	-
+ar:frequence:shaffaf	شَفَّافٌ	transparent	adj	B2	-
+ar:frequence:sarim	صَارِمٌ	strict, rigoureux	adj	B2	-
+ar:frequence:samit	صَامِتٌ	silencieux	adj	B2	-
+ar:frequence:sabur	صَبُورٌ	patient	adj	B2	-
+ar:frequence:dail	ضَئِيلٌ	minime, frêle	adj	B2	-
+ar:frequence:tamuh	طَمُوحٌ	ambitieux	adj	B2	-
+ar:frequence:tawi	طَوْعِيٌّ	volontaire	adj	B2	-
+ar:frequence:zahiri	ظَاهِرِيٌّ	apparent, extérieur	adj	B2	-
+ar:frequence:abir	عَابِرٌ	passager, transitoire	adj	B2	-
+ar:frequence:arid	عَارِضٌ	passager, accidentel	adj	B2	-
+ar:frequence:ariq	عَرِيقٌ	de vieille souche, ancien	adj	B2	-
+ar:frequence:alani	عَلَنِيٌّ	public, ouvert	adj	B2	-
+ar:frequence:anid	عَنِيدٌ	têtu	adj	B2	-
+ar:frequence:ghazir	غَزِيرٌ	abondant	adj	B2	-
+ar:frequence:ghafur	غَفُورٌ	très indulgent (qui pardonne)	adj	B2	-
+ar:frequence:saltana	سَلْطَنَةٌ	sultanat	n	B2	-
+ar:frequence:ishtirakiyya	اِشْتِرَاكِيَّةٌ	socialisme	n	B2	-
+ar:frequence:rasumaliyya	رَأْسُمَالِيَّةٌ	capitalisme	n	B2	-
+ar:frequence:istibdad	اِسْتِبْدَادٌ	despotisme	n	B2	-
+ar:frequence:tughyan	طُغْيَانٌ	tyrannie, démesure	n	B2	-
+ar:frequence:tarhib-intimidation	تَرْهِيبٌ	intimidation, terrorisation	n	B2	-
+ar:frequence:takhwif	تَخْوِيفٌ	intimidation	n	B2	-
+ar:frequence:majaa	مَجَاعَةٌ	famine	n	B2	-
+ar:frequence:ibada	إِبَادَةٌ	extermination	n	B2	-
+ar:frequence:thair	ثَائِرٌ	révolté, insurgé	n	B2	-
+ar:frequence:munadil	مُنَاضِلٌ	militant	n	B2	-
+ar:frequence:jasus	جَاسُوسٌ	espion	n	B2	-
+ar:frequence:khain	خَائِنٌ	traître	n	B2	-
+ar:frequence:liss	لِصٌّ	voleur	n	B2	-
+ar:frequence:sariq	سَارِقٌ	voleur	n	B2	-
+ar:frequence:hasad	حَصَادٌ	moisson, récolte	n	B2	-
+ar:frequence:rayy	رَيٌّ	irrigation	n	B2	-
+ar:frequence:mashiya	مَاشِيَةٌ	bétail	n	B2	-
+ar:frequence:anam	أَنْعَامٌ	bétail, troupeaux	n	B2	-
+ar:frequence:shiryan	شِرْيَانٌ	artère	n	B2	-
+ar:frequence:manaa-immunite	مَنَاعَةٌ	immunité	n	B2	-
+ar:frequence:janin	جَنِينٌ	fœtus	n	B2	-
+ar:frequence:murahaqa	مُرَاهَقَةٌ	adolescence	n	B2	-
+ar:frequence:iaqa	إِعَاقَةٌ	handicap	n	B2	-
+ar:frequence:junun	جُنُونٌ	folie	n	B2	-
+ar:frequence:iktiab	اِكْتِئَابٌ	dépression	n	B2	-
+ar:frequence:nazif	نَزِيفٌ	hémorragie	n	B2	-
+ar:frequence:tatim	تَطْعِيمٌ	vaccination, greffe	n	B2	-
+ar:frequence:qatra	قَطْرَةٌ	goutte	n	B2	-
+ar:frequence:athath	أَثَاثٌ	mobilier	n	B2	-
+ar:frequence:sullam	سُلَّمٌ	échelle, escalier	n	B2	-
+ar:frequence:darraja-nariyya	دَرَّاجَةٌ نَارِيَّةٌ	moto	n	B2	-
+ar:frequence:qarib	قَارِبٌ	barque	n	B2	-
+ar:frequence:sayyad	صَيَّادٌ	chasseur, pêcheur	n	B2	-
+ar:frequence:ghawwasa	غَوَّاصَةٌ	sous-marin	n	B2	-
+ar:frequence:mughamir	مُغَامِرٌ	aventurier	n	B2	-
+ar:frequence:mustakshif	مُسْتَكْشِفٌ	explorateur	n	B2	-
+ar:frequence:qafila	قَافِلَةٌ	caravane	n	B2	-
+ar:frequence:manzila	مَنْزِلَةٌ	rang, statut, étape	n	B2	-
+ar:frequence:mukayyif	مُكَيِّفٌ	climatiseur	n	B2	-
+ar:frequence:hirasa	حِرَاسَةٌ	garde, surveillance	n	B2	-
+ar:frequence:mufattish	مُفَتِّشٌ	inspecteur	n	B2	-
+ar:frequence:muktashif	مُكْتَشِفٌ	découvreur	n	B2	-
+ar:frequence:mukhtari	مُخْتَرِعٌ	inventeur	n	B2	-
+ar:frequence:adib	أَدِيبٌ	homme de lettres, écrivain	n	B2	-
+ar:frequence:azif	عَازِفٌ	musicien	n	B2	-
+ar:frequence:mutrib	مُطْرِبٌ	chanteur, artiste	n	B2	-
+ar:frequence:sahir	سَاحِرٌ	sorcier, magicien	n	B2	-
+ar:frequence:tafaala-etre	تَفَاءَلَ	être optimiste	v	B2	-
+ar:frequence:awana	عَاوَنَ	aider, coopérer avec	v	B2	-
+ar:frequence:amsa	أَمْسَى	devenir, se trouver le soir	v	B2	-
+ar:frequence:mabad	مَعْبَدٌ	temple	n	B2	-
+ar:frequence:niqaba	نِقَابَةٌ	syndicat	n	B2	-
+ar:frequence:rafiq	رَفِيقٌ	compagnon, camarade	n	B2	-
+ar:frequence:jinn	جِنٌّ	djinns	n	B2	-
+ar:frequence:munafiq	مُنَافِقٌ	hypocrite	n	B2	-
+ar:frequence:taa	طَاعَةٌ	obéissance	n	B2	-
+ar:frequence:masiya	مَعْصِيَةٌ	désobéissance, péché	n	B2	-
+ar:frequence:hasana	حَسَنَةٌ	bonne action, bienfait	n	B2	-
+ar:frequence:sayyia	سَيِّئَةٌ	mauvaise action	n	B2	-
+ar:frequence:antunna	أَنْتُنَّ	vous (pluriel féminin)	pron	B2	-
+ar:frequence:muqayyad	مُقَيَّدٌ	enchaîné, limité	adj	B2	-
+ar:frequence:aqiba-consequence	عَاقِبَةٌ	conséquence, issue	n	B2	-
+ar:frequence:mukhti	مُخْطِئٌ	qui se trompe	adj	B2	-
+ar:frequence:muhiqq	مُحِقٌّ	qui a raison	adj	B2	-
+ar:frequence:hamid	حَامِضٌ	acide, aigre	adj	B2	-
+ar:frequence:ratb	رَطْبٌ	humide	adj	B2	-
+ar:frequence:lami	لَامِعٌ	brillant	adj	B2	-
+ar:frequence:marih	مَرِحٌ	gai, enjoué	adj	B2	-
+ar:frequence:mubtadi	مُبْتَدِئٌ	débutant	n	B2	-
+ar:frequence:mutaassib	مُتَعَصِّبٌ	fanatique	adj	B2	-
+ar:frequence:musalim	مُسَالِمٌ	pacifique	adj	B2	-
+ar:frequence:udwaniyy	عُدْوَانِيٌّ	agressif	adj	B2	-
+ar:frequence:masrur	مَسْرُورٌ	ravi	adj	B2	-
+ar:frequence:samin-gras	سَمِينٌ	gras, gros	adj	B2	-
+ar:frequence:nahif	نَحِيفٌ	mince, maigre	adj	B2	-
+ar:frequence:wafir	وَافِرٌ	abondant	adj	B2	-
+ar:frequence:mustaqbaliyy	مُسْتَقْبَلِيٌّ	futur, futuriste	adj	B2	-
+ar:frequence:muajjal	مُؤَجَّلٌ	reporté	adj	B2	-
+ar:frequence:munqati	مُنْقَطِعٌ	interrompu	adj	B2	-
+ar:frequence:amad	أَمَدٌ	durée, limite	n	B2	-
+ar:frequence:bas	بَأْسٌ	force, violence, mal	n	B2	-
+ar:frequence:bushra	بُشْرَى	bonne nouvelle	n	B2	-
+ar:frequence:bala-epreuve	بَلَاءٌ	épreuve, calamité	n	B2	-
+ar:frequence:thawab	ثَوَابٌ	récompense (divine)	n	B2	-
+ar:frequence:rushd	رُشْدٌ	droiture, discernement	n	B2	-
+ar:frequence:shafaa	شَفَاعَةٌ	intercession	n	B2	-
+ar:frequence:arsh	عَرْشٌ	trône	n	B2	-
+ar:frequence:ghayb	غَيْبٌ	invisible, mystère	n	B2	-
+ar:frequence:lawh	لَوْحٌ	tablette, planche	n	B2	-
+ar:frequence:mata-biens	مَتَاعٌ	biens, jouissance, marchandise	n	B2	-
+ar:frequence:mashia	مَشِيئَةٌ	volonté (divine)	n	B2	-
+ar:frequence:bashara-bonne	بَشَارَةٌ	bonne nouvelle	n	B2	-
+ar:frequence:khushu	خُشُوعٌ	recueillement	n	B2	-
+ar:frequence:tawakkul	تَوَكُّلٌ	confiance en Dieu	n	B2	-
+ar:frequence:zuhd	زُهْدٌ	renoncement	n	B2	-
+ar:frequence:takbir	تَكْبِيرٌ	formule « Allahou akbar »	n	B2	-
+ar:frequence:manasik	مَنَاسِكُ	rites (du pèlerinage)	n	B2	-
+ar:frequence:kaffara	كَفَّارَةٌ	expiation	n	B2	-
+ar:frequence:nadhr	نَذْرٌ	vœu	n	B2	-
+ar:frequence:hilf	حِلْفٌ	alliance, pacte, serment	n	B2	-
+ar:frequence:umniya	أُمْنِيَّةٌ	souhait	n	B2	-
+ar:frequence:imaniyy	إِيمَانِيٌّ	de foi	adj	B2	-
+ar:frequence:taqiyy	تَقِيٌّ	pieux	adj	B2	-
+ar:frequence:mushrik	مُشْرِكٌ	associateur, polythéiste	n	B2	-
+ar:frequence:uswa	أُسْوَةٌ	exemple, modèle	n	B2	-
+ar:frequence:qudwa	قُدْوَةٌ	modèle à suivre	n	B2	-
+ar:frequence:imama	إِمَامَةٌ	imamat, direction de la prière	n	B2	-
+ar:frequence:baya	بَيْعَةٌ	serment d'allégeance	n	B2	-
+ar:frequence:maqasid	مَقَاصِدُ	finalités, objectifs	n	B2	-
+ar:frequence:furu	فُرُوعٌ	branches, ramifications	n	B2	-
+ar:frequence:sanad	سَنَدٌ	chaîne de transmission, appui	n	B2	-
+ar:frequence:akhdaa	أَخْضَعَ	soumettre	v	B2	-
+ar:frequence:barhana	بَرْهَنَ	démontrer	v	B2	-
+ar:frequence:tajawwala	تَجَوَّلَ	se promener, circuler	v	B2	-
+ar:frequence:takhatta	تَخَطَّى	dépasser, franchir	v	B2	-
+ar:frequence:tadaffaqa	تَدَفَّقَ	affluer, couler abondamment	v	B2	-
+ar:frequence:tasabaqa	تَسَابَقَ	faire la course	v	B2	-
+ar:frequence:tasarraa	تَسَرَّعَ	se précipiter	v	B2	-
+ar:frequence:tasadafa	تَصَادَفَ	coïncider, se trouver par hasard	v	B2	-
+ar:frequence:tasalaha	تَصَالَحَ	se réconcilier	v	B2	-
+ar:frequence:taatafa	تَعَاطَفَ	compatir	v	B2	-
+ar:frequence:taajjaba	تَعَجَّبَ	s'étonner	v	B2	-
+ar:frequence:taammaqa	تَعَمَّقَ	approfondir	v	B2	-
+ar:frequence:tafahhasa	تَفَحَّصَ	examiner minutieusement	v	B2	-
+ar:frequence:tafarragha	تَفَرَّغَ	se libérer, se consacrer à	v	B2	-
+ar:frequence:takathara	تَكَاثَرَ	se multiplier	v	B2	-
+ar:frequence:tanaqqala	تَنَقَّلَ	se déplacer	v	B2	-
+ar:frequence:hawara	حَاوَرَ	dialoguer avec	v	B2	-
+ar:frequence:khashiya	خَشِيَ	craindre	v	B2	-
+ar:frequence:dawama	دَاوَمَ	persévérer, être assidu	v	B2	-
+ar:frequence:daqqaqa	دَقَّقَ	vérifier avec soin	v	B2	-
+ar:frequence:damaja	دَمَجَ	fusionner, intégrer	v	B2	-
+ar:frequence:dana	دَنَا	s'approcher	v	B2	-
+ar:frequence:dhaba	ذَابَ	fondre	v	B2	-
+ar:frequence:rashshaha	رَشَّحَ	présenter comme candidat	v	B2	-
+ar:frequence:rawwaja	رَوَّجَ	promouvoir, faire circuler	v	B2	-
+ar:frequence:saddada	سَدَّدَ	régler (une dette), viser	v	B2	-
+ar:frequence:sallaha	سَلَّحَ	armer	v	B2	-
+ar:frequence:shawwaha	شَوَّهَ	défigurer, déformer	v	B2	-
+ar:frequence:tarada-poursuivre	طَارَدَ	poursuivre	v	B2	-
+ar:frequence:taana	طَعَنَ	poignarder, contester	v	B2	-
+ar:frequence:arraba	عَرَّبَ	arabiser, traduire en arabe	v	B2	-
+ar:frequence:arqala	عَرْقَلَ	entraver	v	B2	-
+ar:frequence:azala-destituer	عَزَلَ	destituer, isoler	v	B2	-
+ar:frequence:ammama	عَمَّمَ	généraliser	v	B2	-
+ar:frequence:ghadhdha	غَذَّى	nourrir, alimenter	v	B2	-
+ar:frequence:faraqa	فَارَقَ	quitter, se séparer de	v	B2	-
+ar:frequence:kaththafa	كَثَّفَ	intensifier	v	B2	-
+ar:frequence:lahaza-remarquer	لَحَظَ	remarquer	v	B2	-
+ar:frequence:maddada	مَدَّدَ	prolonger	v	B2	-
+ar:frequence:mazzaqa	مَزَّقَ	déchirer	v	B2	-
+ar:frequence:asr	أَسْرٌ	captivité	n	B2	-
+ar:frequence:ustul	أُسْطُولٌ	flotte	n	B2	-
+ar:frequence:bukhar	بُخَارٌ	vapeur	n	B2	-
+ar:frequence:basma	بَصْمَةٌ	empreinte	n	B2	-
+ar:frequence:buqa	بُقْعَةٌ	tache, endroit	n	B2	-
+ar:frequence:bunduqiyya	بُنْدُقِيَّةٌ	fusil	n	B2	-
+ar:frequence:taj	تَاجٌ	couronne	n	B2	-
+ar:frequence:tajsid	تَجْسِيدٌ	incarnation	n	B2	-
+ar:frequence:taharrush	تَحَرُّشٌ	harcèlement	n	B2	-
+ar:frequence:tahrif	تَحْرِيفٌ	altération, falsification	n	B2	-
+ar:frequence:tahsil	تَحْصِيلٌ	acquisition, études	n	B2	-
+ar:frequence:tadkhin	تَدْخِينٌ	tabagisme	n	B2	-
+ar:frequence:tarqiya	تَرْقِيَةٌ	promotion	n	B2	-
+ar:frequence:tasaru	تَسَارُعٌ	accélération	n	B2	-
+ar:frequence:tasarrub	تَسَرُّبٌ	fuite, infiltration	n	B2	-
+ar:frequence:tatallu	تَطَلُّعٌ	aspiration	n	B2	-
+ar:frequence:tatil	تَعْطِيلٌ	blocage, suspension	n	B2	-
+ar:frequence:tafaul-optimisme	تَفَاؤُلٌ	optimisme	n	B2	-
+ar:frequence:talaub	تَلَاعُبٌ	manipulation	n	B2	-
+ar:frequence:timthal	تِمْثَالٌ	statue	n	B2	-
+ar:frequence:tamdid	تَمْدِيدٌ	prolongation	n	B2	-
+ar:frequence:thabat	ثَبَاتٌ	stabilité, fermeté	n	B2	-
+ar:frequence:thana	ثَنَاءٌ	éloge	n	B2	-
+ar:frequence:jura	جُرْأَةٌ	audace	n	B2	-
+ar:frequence:hufra	حُفْرَةٌ	fosse, trou	n	B2	-
+ar:frequence:hawala	حَوَالَةٌ	virement, mandat	n	B2	-
+ar:frequence:hawd	حَوْضٌ	bassin	n	B2	-
+ar:frequence:hayawiyya	حَيَوِيَّةٌ	vitalité	n	B2	-
+ar:frequence:khurafa	خُرَافَةٌ	superstition, fable	n	B2	-
+ar:frequence:khazina	خَزِينَةٌ	trésor, caisse	n	B2	-
+ar:frequence:khalas	خَلَاصٌ	salut, délivrance	n	B2	-
+ar:frequence:khayt	خَيْطٌ	fil	n	B2	-
+ar:frequence:da	دَاءٌ	maladie, mal	n	B2	-
+ar:frequence:dir	دِرْعٌ	cuirasse, bouclier	n	B2	-
+ar:frequence:dif	دِفْءٌ	chaleur douce	n	B2	-
+ar:frequence:dufa	دُفْعَةٌ	versement, lot	n	B2	-
+ar:frequence:dama-larme	دَمْعَةٌ	larme	n	B2	-
+ar:frequence:rutba	رُتْبَةٌ	grade, rang	n	B2	-
+ar:frequence:rishwa	رِشْوَةٌ	pot-de-vin	n	B2	-
+ar:frequence:rutuba	رُطُوبَةٌ	humidité	n	B2	-
+ar:frequence:rukub	رُكُوبٌ	action de monter	n	B2	-
+ar:frequence:ramad	رَمَادٌ	cendre	n	B2	-
+ar:frequence:rawda	رَوْضَةٌ	jardin, maternelle	n	B2	-
+ar:frequence:zaama-leadership	زَعَامَةٌ	leadership	n	B2	-
+ar:frequence:zawal	زَوَالٌ	disparition, midi	n	B2	-
+ar:frequence:sajin	سَجِينٌ	prisonnier	n	B2	-
+ar:frequence:sukhriyya	سُخْرِيَةٌ	moquerie	n	B2	-
+ar:frequence:sukut	سُكُوتٌ	silence	n	B2	-
+ar:frequence:salbiyya	سَلْبِيَّةٌ	négativité, passivité	n	B2	-
+ar:frequence:samah	سَمَاحٌ	permission, tolérance	n	B2	-
+ar:frequence:suma	سُمْعَةٌ	réputation	n	B2	-
+ar:frequence:sayl	سَيْلٌ	torrent	n	B2	-
+ar:frequence:shubbak	شُبَّاكٌ	fenêtre, guichet	n	B2	-
+ar:frequence:shariha	شَرِيحَةٌ	tranche, couche (sociale)	n	B2	-
+ar:frequence:shaghab	شَغَبٌ	émeute, tumulte	n	B2	-
+ar:frequence:shahwa	شَهْوَةٌ	désir, convoitise	n	B2	-
+ar:frequence:shawq	شَوْقٌ	désir ardent	n	B2	-
+ar:frequence:sakhr	صَخْرٌ	roche	n	B2	-
+ar:frequence:sadaqa	صَدَاقَةٌ	amitié	n	B2	-
+ar:frequence:sada-echo	صَدًى	écho	n	B2	-
+ar:frequence:saraha	صَرَاحَةٌ	franchise	n	B2	-
+ar:frequence:sarkha	صَرْخَةٌ	cri	n	B2	-
+ar:frequence:siyana	صِيَانَةٌ	entretien	n	B2	-
+ar:frequence:tufan	طُوفَانٌ	déluge	n	B2	-
+ar:frequence:tayyar-pilote	طَيَّارٌ	pilote	n	B2	-
+ar:frequence:tayf	طَيْفٌ	spectre, apparition	n	B2	-
+ar:frequence:tin	طِينٌ	argile, boue	n	B2	-
+ar:frequence:ib	عِبْءٌ	fardeau	n	B2	-
+ar:frequence:adawa	عَدَاوَةٌ	hostilité	n	B2	-
+ar:frequence:uzla	عُزْلَةٌ	isolement	n	B2	-
+ar:frequence:asa-baton	عَصًا	bâton	n	B2	-
+ar:frequence:ata-don	عَطَاءٌ	don, offrande	n	B2	-
+ar:frequence:azama-grandeur	عَظَمَةٌ	grandeur	n	B2	-
+ar:frequence:uluww	عُلُوٌّ	hauteur, élévation	n	B2	-
+ar:frequence:amud	عَمُودٌ	pilier, colonne	n	B2	-
+ar:frequence:awn	عَوْنٌ	aide, assistance	n	B2	-
+ar:frequence:ayb	عَيْبٌ	défaut, honte	n	B2	-
+ar:frequence:ghurur	غُرُورٌ	orgueil, illusion	n	B2	-
+ar:frequence:ghasil	غَسِيلٌ	lessive	n	B2	-
+ar:frequence:ghusn	غُصْنٌ	branche	n	B2	-
+ar:frequence:ghita	غِطَاءٌ	couvercle, couverture	n	B2	-
+ar:frequence:ghilaf	غِلَافٌ	enveloppe, couverture	n	B2	-
+ar:frequence:ghina	غِنَاءٌ	chant	n	B2	-
+ar:frequence:ghayra	غَيْرَةٌ	jalousie, zèle	n	B2	-
+ar:frequence:firar	فِرَارٌ	fuite	n	B2	-
+ar:frequence:farha	فَرْحَةٌ	joie	n	B2	-
+ar:frequence:faras	فَرَسٌ	jument, cheval	n	B2	-
+ar:frequence:fudul	فُضُولٌ	curiosité	n	B2	-
+ar:frequence:qaswa	قَسْوَةٌ	dureté, cruauté	n	B2	-
+ar:frequence:qamh	قَمْحٌ	blé	n	B2	-
+ar:frequence:qina	قِنَاعٌ	masque	n	B2	-
+ar:frequence:kabus	كَابُوسٌ	cauchemar	n	B2	-
+ar:frequence:kathafa	كَثَافَةٌ	densité	n	B2	-
+ar:frequence:kamal	كَمَالٌ	perfection	n	B2	-
+ar:frequence:kanz	كَنْزٌ	trésor	n	B2	-
+ar:frequence:laban	لَبَنٌ	lait, lait caillé	n	B2	-
+ar:frequence:ladhdha	لَذَّةٌ	plaisir	n	B2	-
+ar:frequence:muta	مُتْعَةٌ	plaisir, jouissance	n	B2	-
+ar:frequence:midfa	مِدْفَعٌ	canon	n	B2	-
+ar:frequence:mudhakkira	مُذَكِّرَةٌ	note, mémoire	n	B2	-
+ar:frequence:muzari	مُزَارِعٌ	agriculteur, fermier	n	B2	-
+ar:frequence:mazij	مَزِيجٌ	mélange	n	B2	-
+ar:frequence:maash	مَعَاشٌ	pension, subsistance	n	B2	-
+ar:frequence:manshur	مَنْشُورٌ	publication, tract	n	B2	-
+ar:frequence:mawj	مَوْجٌ	vagues	n	B2	-
+ar:frequence:nasij	نَسِيجٌ	tissu, étoffe	n	B2	-
+ar:frequence:nashid	نَشِيدٌ	hymne, chant	n	B2	-
+ar:frequence:nukta	نُكْتَةٌ	plaisanterie, point subtil	n	B2	-
+ar:frequence:himma	هِمَّةٌ	ardeur, détermination	n	B2	-
+ar:frequence:wahsh	وَحْشٌ	bête sauvage, monstre	n	B2	-
+ar:frequence:wiratha	وِرَاثَةٌ	hérédité, succession	n	B2	-
+ar:frequence:yabisa	يَبِسَ	sécher	v	C1	-
+ar:frequence:jana	جَنَى	cueillir, récolter	v	C1	-
+ar:frequence:halaqa-raser	حَلَقَ	raser	v	C1	-
+ar:frequence:khabbaa	خَبَّأَ	cacher	v	C1	-
+ar:frequence:khasama	خَاصَمَ	se disputer avec	v	C1	-
+ar:frequence:raqa	رَاقَ	plaire, être limpide	v	C1	-
+ar:frequence:raja-esperer	رَجَا	espérer, prier	v	C1	-
+ar:frequence:zalla-glisser	زَلَّ	glisser, faire un faux pas	v	C1	-
+ar:frequence:shakha	شَاخَ	vieillir	v	C1	-
+ar:frequence:shawa	شَوَى	griller	v	C1	-
+ar:frequence:qatafa	قَطَفَ	cueillir	v	C1	-
+ar:frequence:kawa	كَوَى	repasser, cautériser	v	C1	-
+ar:frequence:watia	وَطِئَ	fouler, piétiner	v	C1	-
+ar:frequence:tarika	تَرِكَةٌ	succession	n	C1	-
+ar:frequence:junub	جُنُبٌ	en état d'impureté majeure	adj	C1	-
+ar:frequence:nifas	نِفَاسٌ	lochies	n	C1	-
+ar:frequence:hawiya	حَاوِيَةٌ	conteneur	n	C1	-
+ar:frequence:hadana	حَضَانَةٌ	garde (d'enfant), crèche	n	C1	-
+ar:frequence:khalil	خَلِيلٌ	ami intime	n	C1	-
+ar:frequence:dain	دَاعٍ	cause, motif, appelant	n	C1	-
+ar:frequence:rashid	رَشِيدٌ	sensé, bien guidé	adj	C1	-
+ar:frequence:rawaj	رَوَاجٌ	succès, circulation	n	C1	-
+ar:frequence:rawnaq	رَوْنَقٌ	éclat, beauté	n	C1	-
+ar:frequence:zalla-faux	زَلَّةٌ	faux pas, faute	n	C1	-
+ar:frequence:asrafa	أَسْرَفَ	gaspiller, excéder	v	C1	-
+ar:frequence:ashraka	أَشْرَكَ	associer (à Dieu), être polythéiste	v	C1	-
+ar:frequence:aflasa	أَفْلَسَ	faire faillite	v	C1	-
+ar:frequence:ansafa	أَنْصَفَ	rendre justice à	v	C1	-
+ar:frequence:anasha	أَنْعَشَ	ranimer, relancer	v	C1	-
+ar:frequence:awdaa	أَوْدَعَ	déposer, confier	v	C1	-
+ar:frequence:batasha	بَطَشَ	sévir, frapper avec violence	v	C1	-
+ar:frequence:ballala	بَلَّلَ	mouiller	v	C1	-
+ar:frequence:bayyada	بَيَّضَ	blanchir	v	C1	-
+ar:frequence:tabaha	تَبَاهَى	se vanter	v	C1	-
+ar:frequence:tashajara	تَشَاجَرَ	se disputer	v	C1	-
+ar:frequence:takatafa	تَكَاتَفَ	s'unir, se serrer les coudes	v	C1	-
+ar:frequence:tanawaba	تَنَاوَبَ	alterner, se relayer	v	C1	-
+ar:frequence:tanakkara	تَنَكَّرَ	se déguiser, renier	v	C1	-
+ar:frequence:thana-plier	ثَنَى	plier	v	C1	-
+ar:frequence:jadda	جَدَّ	s'appliquer, être sérieux	v	C1	-
+ar:frequence:jalada	جَلَدَ	fouetter	v	C1	-
+ar:frequence:janaha	جَنَحَ	pencher, incliner (vers)	v	C1	-
+ar:frequence:haka-imiter	حَاكَى	imiter	v	C1	-
+ar:frequence:haqada	حَقَدَ	garder rancune	v	C1	-
+ar:frequence:hanna	حَنَّ	languir, aspirer à	v	C1	-
+ar:frequence:khaba	خَابَ	être déçu, échouer	v	C1	-
+ar:frequence:khaddara	خَدَّرَ	anesthésier	v	C1	-
+ar:frequence:khallada	خَلَّدَ	immortaliser	v	C1	-
+ar:frequence:khamada	خَمَدَ	s'éteindre	v	C1	-
+ar:frequence:abana	أَبَانَ	manifester, rendre clair	v	C1	-
+ar:frequence:arrakha	أَرَّخَ	dater, écrire l'histoire	v	C1	-
+ar:frequence:arjaa	أَرْجَأَ	ajourner	v	C1	-
+ar:frequence:aara	أَعَارَ	prêter	v	C1	-
+ar:frequence:afrata	أَفْرَطَ	exagérer, abuser	v	C1	-
+ar:frequence:afsha	أَفْشَى	divulguer	v	C1	-
+ar:frequence:afsaha	أَفْصَحَ	s'exprimer clairement	v	C1	-
+ar:frequence:aqfala	أَقْفَلَ	fermer à clé	v	C1	-
+ar:frequence:albasa	أَلْبَسَ	habiller, revêtir	v	C1	-
+ar:frequence:anara	أَنَارَ	éclairer	v	C1	-
+ar:frequence:ansata	أَنْصَتَ	écouter attentivement	v	C1	-
+ar:frequence:ahdara	أَهْدَرَ	gaspiller, rendre vain	v	C1	-
+ar:frequence:awratha	أَوْرَثَ	transmettre en héritage	v	C1	-
+ar:frequence:awhama	أَوْهَمَ	faire croire	v	C1	-
+ar:frequence:ayqana	أَيْقَنَ	être certain	v	C1	-
+ar:frequence:ibtahaja	اِبْتَهَجَ	se réjouir	v	C1	-
+ar:frequence:ittakaa	اِتَّكَأَ	s'appuyer	v	C1	-
+ar:frequence:ijtadhaba	اِجْتَذَبَ	attirer	v	C1	-
+ar:frequence:ihtarasa	اِحْتَرَسَ	se méfier, se garder	v	C1	-
+ar:frequence:ihtakara	اِحْتَكَرَ	monopoliser	v	C1	-
+ar:frequence:ihtama	اِحْتَمَى	se protéger, s'abriter	v	C1	-
+ar:frequence:ikhtalaqa	اِخْتَلَقَ	inventer, fabriquer	v	C1	-
+ar:frequence:ikhtanaqa	اِخْتَنَقَ	s'étouffer, étouffer	v	C1	-
+ar:frequence:irtabaka	اِرْتَبَكَ	être troublé	v	C1	-
+ar:frequence:irtajafa	اِرْتَجَفَ	trembler	v	C1	-
+ar:frequence:irtahala	اِرْتَحَلَ	partir en voyage, émigrer	v	C1	-
+ar:frequence:istabaqa	اِسْتَبَقَ	devancer	v	C1	-
+ar:frequence:istahsana	اِسْتَحْسَنَ	approuver, trouver bon	v	C1	-
+ar:frequence:istadara	اِسْتَدَارَ	faire demi-tour, tourner	v	C1	-
+ar:frequence:istatlaa	اِسْتَطْلَعَ	explorer, sonder, s'enquérir de	v	C1	-
+ar:frequence:istaghraba	اِسْتَغْرَبَ	s'étonner	v	C1	-
+ar:frequence:istaqama	اِسْتَقَامَ	être droit, se redresser, s'arranger	v	C1	-
+ar:frequence:istahana	اِسْتَهَانَ	mépriser, sous-estimer	v	C1	-
+ar:frequence:istawa	اِسْتَوَى	être égal, être droit, s'établir	v	C1	-
+ar:frequence:ishtabaha	اِشْتَبَهَ	soupçonner, ressembler	v	C1	-
+ar:frequence:istalaha	اِصْطَلَحَ	convenir, se réconcilier	v	C1	-
+ar:frequence:itasama	اِعْتَصَمَ	se réfugier (auprès de Dieu), s'attacher à, faire un sit-in	v	C1	-
+ar:frequence:itakafa	اِعْتَكَفَ	faire une retraite spirituelle	v	C1	-
+ar:frequence:itamara	اِعْتَمَرَ	faire la ʿumra	v	C1	-
+ar:frequence:ightanama	اِغْتَنَمَ	saisir (une occasion)	v	C1	-
+ar:frequence:iftaraqa	اِفْتَرَقَ	se séparer	v	C1	-
+ar:frequence:iqtabasa	اِقْتَبَسَ	citer, emprunter	v	C1	-
+ar:frequence:iqtana	اِقْتَنَى	acquérir	v	C1	-
+ar:frequence:iqtasama	اِقْتَسَمَ	se partager	v	C1	-
+ar:frequence:iltabasa	اِلْتَبَسَ	être confus, ambigu	v	C1	-
+ar:frequence:iltamasa	اِلْتَمَسَ	solliciter, chercher, demander	v	C1	-
+ar:frequence:imtathala	اِمْتَثَلَ	obtempérer	v	C1	-
+ar:frequence:intaasha	اِنْتَعَشَ	se ranimer	v	C1	-
+ar:frequence:injadhaba	اِنْجَذَبَ	être attiré	v	C1	-
+ar:frequence:inhasara	اِنْحَسَرَ	se retirer, reculer	v	C1	-
+ar:frequence:inzalaqa	اِنْزَلَقَ	glisser	v	C1	-
+ar:frequence:intawa	اِنْطَوَى	se replier, impliquer	v	C1	-
+ar:frequence:inghamasa	اِنْغَمَسَ	s'immerger	v	C1	-
+ar:frequence:infaala	اِنْفَعَلَ	s'émouvoir, s'énerver	v	C1	-
+ar:frequence:inqadda	اِنْقَضَّ	fondre sur	v	C1	-
+ar:frequence:inkamasha	اِنْكَمَشَ	se contracter, rétrécir	v	C1	-
+ar:frequence:istiara	اِسْتِعَارَةٌ	métaphore	n	C1	-
+ar:frequence:majaz	مَجَازٌ	sens figuré	n	C1	-
+ar:frequence:qafiya	قَافِيَةٌ	rime	n	C1	-
+ar:frequence:madih	مَدِيحٌ	éloge	n	C1	-
+ar:frequence:ghazal	غَزَلٌ	poésie amoureuse	n	C1	-
+ar:frequence:hamasa-enthousiasme	حَمَاسَةٌ	enthousiasme, héroïsme	n	C1	-
+ar:frequence:bayyina	بَيِّنَةٌ	preuve évidente	n	C1	-
+ar:frequence:kafil	كَفِيلٌ	garant	n	C1	-
+ar:frequence:rahn	رَهْنٌ	gage	n	C1	-
+ar:frequence:butlan	بُطْلَانٌ	nullité	n	C1	-
+ar:frequence:istidlal	اِسْتِدْلَالٌ	raisonnement, argumentation	n	C1	-
+ar:frequence:mahiyya	مَاهِيَّةٌ	essence	n	C1	-
+ar:frequence:illa	عِلَّةٌ	cause, maladie	n	C1	-
+ar:frequence:tajrid	تَجْرِيدٌ	abstraction	n	C1	-
+ar:frequence:shaira	شَعِيرَةٌ	rite	n	C1	-
+ar:frequence:mawkib	مَوْكِبٌ	cortège	n	C1	-
+ar:frequence:milla	مِلَّةٌ	confession, communauté religieuse	n	C1	-
+ar:frequence:sulala	سُلَالَةٌ	lignée, dynastie	n	C1	-
+ar:frequence:ayan	أَعْيَانٌ	notables	n	C1	-
+ar:frequence:raiyya	رَعِيَّةٌ	sujets, administrés	n	C1	-
+ar:frequence:rai-berger	رَاعٍ	berger, gardien	n	C1	-
+ar:frequence:qadhara	قَذَارَةٌ	saleté	n	C1	-
+ar:frequence:nasim	نَسِيمٌ	brise	n	C1	-
+ar:frequence:diya	ضِيَاءٌ	clarté	n	C1	-
+ar:frequence:zahira-plein	ظَهِيرَةٌ	plein midi	n	C1	-
+ar:frequence:hajr	هَجْرٌ	abandon, séparation	n	C1	-
+ar:frequence:hams	هَمْسٌ	chuchotement	n	C1	-
+ar:frequence:hayba	هَيْبَةٌ	prestige, crainte révérencielle	n	C1	-
+ar:frequence:wafid	وَافِدٌ	arrivant, délégué	n	C1	-
+ar:frequence:wijdan	وِجْدَانٌ	conscience, sentiment profond	n	C1	-
+ar:frequence:wadia	وَدِيعَةٌ	dépôt	n	C1	-
+ar:frequence:wasiyy	وَصِيٌّ	tuteur, exécuteur testamentaire	n	C1	-
+ar:frequence:wata	وَطْأَةٌ	poids, pression	n	C1	-
+ar:frequence:yaqaza	يَقَظَةٌ	éveil, vigilance	n	C1	-
+ar:frequence:yusr	يُسْرٌ	facilité	n	C1	-
+ar:frequence:usr	عُسْرٌ	difficulté	n	C1	-
+ar:frequence:asmar	أَسْمَرُ	brun, basané	adj	C1	-
+ar:frequence:ashqar	أَشْقَرُ	blond	adj	C1	-
+ar:frequence:asamm	أَصَمُّ	sourd	adj	C1	-
+ar:frequence:ahmaq	أَحْمَقُ	sot, imbécile	adj	C1	-
+ar:frequence:bahir	بَاهِرٌ	éblouissant	adj	C1	-
+ar:frequence:bashi	بَشِعٌ	hideux, atroce	adj	C1	-
+ar:frequence:baligh	بَلِيغٌ	éloquent	adj	C1	-
+ar:frequence:tafih	تَافِهٌ	futile, insignifiant	adj	C1	-
+ar:frequence:jasim	جَسِيمٌ	considérable, grave	adj	C1	-
+ar:frequence:jaliyy	جَلِيٌّ	clair, manifeste	adj	C1	-
+ar:frequence:haqid	حَاقِدٌ	rancunier	adj	C1	-
+ar:frequence:hasin	حَصِينٌ	fortifié, imprenable	adj	C1	-
+ar:frequence:haqir	حَقِيرٌ	méprisable, minime	adj	C1	-
+ar:frequence:halim	حَلِيمٌ	clément, patient	adj	C1	-
+ar:frequence:hamid-digne	حَمِيدٌ	digne de louange	adj	C1	-
+ar:frequence:hamim	حَمِيمٌ	intime, chaleureux	adj	C1	-
+ar:frequence:hanun	حَنُونٌ	tendre, affectueux	adj	C1	-
+ar:frequence:khabith	خَبِيثٌ	malfaisant, vil	adj	C1	-
+ar:frequence:khajul	خَجُولٌ	timide	adj	C1	-
+ar:frequence:khashin	خَشِنٌ	rugueux, rude	adj	C1	-
+ar:frequence:khashi	خَاشِعٌ	recueilli, humble devant Dieu	adj	C1	-
+ar:frequence:dhalil	ذَلِيلٌ	humilié	adj	C1	-
+ar:frequence:rasin	رَصِينٌ	posé, solide	adj	C1	-
+ar:frequence:rashiq	رَشِيقٌ	svelte, gracieux	adj	C1	-
+ar:frequence:zahir-florissant	زَاهِرٌ	florissant	adj	C1	-
+ar:frequence:zaif	زَائِفٌ	faux, falsifié	adj	C1	-
+ar:frequence:sadhaj	سَاذَجٌ	naïf	adj	C1	-
+ar:frequence:sakhit	سَاخِطٌ	mécontent	adj	C1	-
+ar:frequence:sakhiyy	سَخِيٌّ	généreux	adj	C1	-
+ar:frequence:salis	سَلِسٌ	fluide, facile	adj	C1	-
+ar:frequence:samh	سَمْحٌ	tolérant, généreux	adj	C1	-
+ar:frequence:shasi	شَاسِعٌ	vaste, lointain	adj	C1	-
+ar:frequence:shamikh	شَامِخٌ	altier, élevé	adj	C1	-
+ar:frequence:shadhdh	شَاذٌّ	anormal, irrégulier	adj	C1	-
+ar:frequence:sharis	شَرِسٌ	féroce, agressif	adj	C1	-
+ar:frequence:shaqiyy	شَقِيٌّ	malheureux, infortuné	adj	C1	-
+ar:frequence:shahiyy	شَهِيٌّ	appétissant	adj	C1	-
+ar:frequence:dall	ضَالٌّ	égaré	adj	C1	-
+ar:frequence:tami	طَامِعٌ	cupide, ambitieux	adj	C1	-
+ar:frequence:tarif-amusant	طَرِيفٌ	amusant, original	adj	C1	-
+ar:frequence:tariyy	طَرِيٌّ	frais, tendre	adj	C1	-
+ar:frequence:tafif	طَفِيفٌ	léger, minime	adj	C1	-
+ar:frequence:taliq	طَلِيقٌ	libre, délié	adj	C1	-
+ar:frequence:zarif	ظَرِيفٌ	spirituel, amusant	adj	C1	-
+ar:frequence:arin	عَارٍ	nu	adj	C1	-
+ar:frequence:amir-prospere	عَامِرٌ	prospère, peuplé	adj	C1	-
+ar:frequence:atiq	عَتِيقٌ	ancien, antique	adj	C1	-
+ar:frequence:adim	عَدِيمٌ	dépourvu de	adj	C1	-
+ar:frequence:adhb	عَذْبٌ	doux, agréable (eau, voix)	adj	C1	-
+ar:frequence:atuf	عَطُوفٌ	affectueux, compatissant	adj	C1	-
+ar:frequence:afif	عَفِيفٌ	chaste, intègre	adj	C1	-
+ar:frequence:gharizi	غَرِيزِيٌّ	instinctif	adj	C1	-
+ar:frequence:ghaliz	غَلِيظٌ	épais, grossier	adj	C1	-
+ar:frequence:ghayur	غَيُورٌ	jaloux, zélé	adj	C1	-
+ar:frequence:qabaliyya	قَبَلِيَّةٌ	tribalisme	n	C1	-
+ar:frequence:taghiya	طَاغِيَةٌ	tyran	n	C1	-
+ar:frequence:muharrib	مُهَرِّبٌ	contrebandier	n	C1	-
+ar:frequence:khaskhasa	خَصْخَصَةٌ	privatisation	n	C1	-
+ar:frequence:tamim-nationalisation	تَأْمِيمٌ	nationalisation	n	C1	-
+ar:frequence:kasad	كَسَادٌ	marasme, mévente	n	C1	-
+ar:frequence:badhr	بَذْرٌ	semence, semis	n	C1	-
+ar:frequence:samad	سَمَادٌ	engrais	n	C1	-
+ar:frequence:warid	وَرِيدٌ	veine	n	C1	-
+ar:frequence:jumjuma	جُمْجُمَةٌ	crâne	n	C1	-
+ar:frequence:dil	ضِلْعٌ	côte, côté (d'une figure)	n	C1	-
+ar:frequence:misam	مِعْصَمٌ	poignet	n	C1	-
+ar:frequence:zufr	ظُفْرٌ	ongle	n	C1	-
+ar:frequence:hanjara	حَنْجَرَةٌ	larynx, gorge	n	C1	-
+ar:frequence:ghudda	غُدَّةٌ	glande	n	C1	-
+ar:frequence:aqim	عَقِيمٌ	stérile	adj	C1	-
+ar:frequence:radaa	رَضَاعَةٌ	allaitement	n	C1	-
+ar:frequence:bulugh	بُلُوغٌ	puberté, majorité	n	C1	-
+ar:frequence:shalal	شَلَلٌ	paralysie	n	C1	-
+ar:frequence:samam	صَمَمٌ	surdité	n	C1	-
+ar:frequence:dhur	ذُعْرٌ	panique	n	C1	-
+ar:frequence:araq	أَرَقٌ	insomnie	n	C1	-
+ar:frequence:ghaybuba	غَيْبُوبَةٌ	coma	n	C1	-
+ar:frequence:ighma	إِغْمَاءٌ	évanouissement	n	C1	-
+ar:frequence:takhdir	تَخْدِيرٌ	anesthésie	n	C1	-
+ar:frequence:musakkin	مُسَكِّنٌ	calmant	n	C1	-
+ar:frequence:marham	مَرْهَمٌ	pommade	n	C1	-
+ar:frequence:qufl	قُفْلٌ	serrure, cadenas	n	C1	-
+ar:frequence:mitraqa	مِطْرَقَةٌ	marteau	n	C1	-
+ar:frequence:mismar	مِسْمَارٌ	clou	n	C1	-
+ar:frequence:mirsah	مِرْسَاةٌ	ancre	n	C1	-
+ar:frequence:mallah	مَلَّاحٌ	marin	n	C1	-
+ar:frequence:rubban	رُبَّانٌ	capitaine (de navire)	n	C1	-
+ar:frequence:ghawwas	غَوَّاصٌ	plongeur	n	C1	-
+ar:frequence:minzar	مِنْظَارٌ	jumelles, télescope	n	C1	-
+ar:frequence:busala	بُوصَلَةٌ	boussole	n	C1	-
+ar:frequence:rahhal	رَحَّالٌ	voyageur	n	C1	-
+ar:frequence:midfaa	مِدْفَأَةٌ	cheminée, chauffage	n	C1	-
+ar:frequence:bawwab	بَوَّابٌ	portier	n	C1	-
+ar:frequence:raqib	رَقِيبٌ	surveillant, sergent	n	C1	-
+ar:frequence:nasikh	نَاسِخٌ	copiste	n	C1	-
+ar:frequence:khattat	خَطَّاطٌ	calligraphe	n	C1	-
+ar:frequence:nahhat	نَحَّاتٌ	sculpteur	n	C1	-
+ar:frequence:raqis	رَاقِصٌ	danseur	n	C1	-
+ar:frequence:muharrij	مُهَرِّجٌ	clown	n	C1	-
+ar:frequence:kahin	كَاهِنٌ	prêtre, devin	n	C1	-
+ar:frequence:rahib-moine	رَاهِبٌ	moine	n	C1	-
+ar:frequence:qissis	قِسِّيسٌ	prêtre (chrétien)	n	C1	-
+ar:frequence:shaqa	شَقَاءٌ	malheur, misère	n	C1	-
+ar:frequence:muballal	مُبَلَّلٌ	mouillé	adj	C1	-
+ar:frequence:amlas	أَمْلَسُ	lisse	adj	C1	-
+ar:frequence:bahit	بَاهِتٌ	terne, pâle	adj	C1	-
+ar:frequence:dahl	ضَحْلٌ	peu profond	adj	C1	-
+ar:frequence:ajul	عَجُولٌ	impatient, précipité	adj	C1	-
+ar:frequence:fazz	فَظٌّ	rude, brutal	adj	C1	-
+ar:frequence:karih	كَارِهٌ	qui déteste	adj	C1	-
+ar:frequence:mutadayiq	مُتَضَايِقٌ	contrarié, gêné	adj	C1	-
+ar:frequence:hazil	هَزِيلٌ	maigre, chétif	adj	C1	-
+ar:frequence:shahih	شَحِيحٌ	rare, avare	adj	C1	-
+ar:frequence:khuld	خُلْدٌ	éternité	n	C1	-
+ar:frequence:durr	ضُرٌّ	mal, dommage	n	C1	-
+ar:frequence:ghafla	غَفْلَةٌ	inattention, insouciance	n	C1	-
+ar:frequence:furqan	فُرْقَانٌ	critère de discernement	n	C1	-
+ar:frequence:kayd	كَيْدٌ	ruse, machination	n	C1	-
+ar:frequence:malakut	مَلَكُوتٌ	royaume (céleste)	n	C1	-
+ar:frequence:nadhir	نَذِيرٌ	avertisseur	n	C1	-
+ar:frequence:nasir	نَصِيرٌ	allié, défenseur	n	C1	-
+ar:frequence:waid	وَعِيدٌ	menace	n	C1	-
+ar:frequence:ajil-futur	آجِلٌ	futur, différé	adj	C1	-
+ar:frequence:rububiyya	رُبُوبِيَّةٌ	seigneurie (de Dieu)	n	C1	-
+ar:frequence:uluhiyya	أُلُوهِيَّةٌ	divinité	n	C1	-
+ar:frequence:rahba	رَهْبَةٌ	crainte, effroi	n	C1	-
+ar:frequence:wara-scrupule	وَرَعٌ	scrupule, piété	n	C1	-
+ar:frequence:witr	وِتْرٌ	prière impaire (witr), nombre impair	n	C1	-
+ar:frequence:nafila	نَافِلَةٌ	prière surérogatoire	n	C1	-
+ar:frequence:sahw	سَهْوٌ	inadvertance, oubli	n	C1	-
+ar:frequence:fidya	فِدْيَةٌ	rançon, compensation	n	C1	-
+ar:frequence:khitan	خِتَانٌ	circoncision	n	C1	-
+ar:frequence:kafan	كَفَنٌ	linceul	n	C1	-
+ar:frequence:wari	وَرِعٌ	scrupuleux, pieux	adj	C1	-
+ar:frequence:mustadaf	مُسْتَضْعَفٌ	opprimé, faible	n	C1	-
+ar:frequence:iqtida	اِقْتِدَاءٌ	imitation d'un modèle	n	C1	-
+ar:frequence:muhkam	مُحْكَمٌ	explicite, clair (verset)	adj	C1	-
+ar:frequence:matn	مَتْنٌ	texte (d'un hadith)	n	C1	-
+ar:frequence:rawi	رَاوٍ	transmetteur	n	C1	-
+ar:frequence:mutawatir	مُتَوَاتِرٌ	transmis par de nombreuses chaînes	adj	C1	-
+ar:frequence:anbata	أَنْبَتَ	faire pousser	v	C1	-
+ar:frequence:athqala	أَثْقَلَ	alourdir, surcharger	v	C1	-
+ar:frequence:akhlafa	أَخْلَفَ	manquer à sa promesse	v	C1	-
+ar:frequence:akhla	أَخْلَى	évacuer, vider	v	C1	-
+ar:frequence:bakhila	بَخِلَ	être avare	v	C1	-
+ar:frequence:baraa	بَرَعَ	exceller	v	C1	-
+ar:frequence:bahara	بَهَرَ	éblouir	v	C1	-
+ar:frequence:tajarraa	تَجَرَّأَ	oser	v	C1	-
+ar:frequence:tarahhama	تَرَحَّمَ	implorer la miséricorde pour	v	C1	-
+ar:frequence:tashabbatha	تَشَبَّثَ	s'accrocher, tenir à	v	C1	-
+ar:frequence:tafakhara	تَفَاخَرَ	se vanter	v	C1	-
+ar:frequence:takabbara	تَكَبَّرَ	s'enorgueillir	v	C1	-
+ar:frequence:tamada	تَمَادَى	persister, aller trop loin	v	C1	-
+ar:frequence:kharaqa	خَرَقَ	percer, enfreindre	v	C1	-
+ar:frequence:khazana	خَزَنَ	stocker	v	C1	-
+ar:frequence:khammana	خَمَّنَ	deviner, estimer	v	C1	-
+ar:frequence:khayyama	خَيَّمَ	camper, planer sur	v	C1	-
+ar:frequence:dallala	دَلَّلَ	démontrer, gâter	v	C1	-
+ar:frequence:dhahila	ذَهِلَ	être stupéfait, oublier	v	C1	-
+ar:frequence:dhawwaba	ذَوَّبَ	dissoudre, faire fondre	v	C1	-
+ar:frequence:rasakha	رَسَخَ	s'enraciner	v	C1	-
+ar:frequence:zakhrafa	زَخْرَفَ	décorer, orner	v	C1	-
+ar:frequence:zazaa	زَعْزَعَ	ébranler	v	C1	-
+ar:frequence:zawwara	زَوَّرَ	falsifier, contrefaire	v	C1	-
+ar:frequence:sarraa	سَرَّعَ	accélérer	v	C1	-
+ar:frequence:sayyasa	سَيَّسَ	politiser	v	C1	-
+ar:frequence:shattata	شَتَّتَ	disperser	v	C1	-
+ar:frequence:sharada	شَرَدَ	s'égarer, s'enfuir	v	C1	-
+ar:frequence:saraa	صَارَعَ	lutter	v	C1	-
+ar:frequence:sabagha	صَبَغَ	teindre	v	C1	-
+ar:frequence:saffa	صَفَّى	purifier, filtrer, liquider	v	C1	-
+ar:frequence:saqala	صَقَلَ	polir	v	C1	-
+ar:frequence:sawwaba	صَوَّبَ	corriger, pointer	v	C1	-
+ar:frequence:dayaqa	ضَايَقَ	importuner	v	C1	-
+ar:frequence:dallala-egarer	ضَلَّلَ	égarer, tromper	v	C1	-
+ar:frequence:tamasa	طَمَسَ	effacer, oblitérer	v	C1	-
+ar:frequence:tawwaqa	طَوَّقَ	encercler	v	C1	-
+ar:frequence:ajjala-hater	عَجَّلَ	hâter	v	C1	-
+ar:frequence:ashiqa	عَشِقَ	aimer passionnément	v	C1	-
+ar:frequence:asafa	عَصَفَ	souffler violemment	v	C1	-
+ar:frequence:atafa	عَطَفَ	avoir de la compassion (عَلَى), incliner	v	C1	-
+ar:frequence:aqa	عَاقَ	empêcher, entraver	v	C1	-
+ar:frequence:ghamara-saventurer	غَامَرَ	s'aventurer, risquer	v	C1	-
+ar:frequence:ghasa	غَاصَ	plonger	v	C1	-
+ar:frequence:ghala-exagerer	غَالَى	exagérer	v	C1	-
+ar:frequence:ghallafa	غَلَّفَ	emballer, envelopper	v	C1	-
+ar:frequence:fakhara	فَخَرَ	se glorifier	v	C1	-
+ar:frequence:fada-racheter	فَدَى	racheter, sacrifier pour	v	C1	-
+ar:frequence:fazia	فَزِعَ	s'effrayer	v	C1	-
+ar:frequence:qania	قَنِعَ	se contenter	v	C1	-
+ar:frequence:kafaa	كَافَأَ	récompenser	v	C1	-
+ar:frequence:kabaha	كَبَحَ	freiner, réprimer	v	C1	-
+ar:frequence:kasa	كَسَا	vêtir	v	C1	-
+ar:frequence:lama	لَامَ	blâmer	v	C1	-
+ar:frequence:lamaha	لَمَحَ	apercevoir	v	C1	-
+ar:frequence:manaa-sopposer	مَانَعَ	s'opposer	v	C1	-
+ar:frequence:maha	مَحَا	effacer	v	C1	-
+ar:frequence:mathala	مَاثَلَ	ressembler à	v	C1	-
+ar:frequence:bus	بُؤْسٌ	misère	n	C1	-
+ar:frequence:bakhira	بَاخِرَةٌ	navire à vapeur	n	C1	-
+ar:frequence:bariq	بَرِيقٌ	éclat	n	C1	-
+ar:frequence:balat	بَلَاطٌ	carrelage, cour royale	n	C1	-
+ar:frequence:bahja	بَهْجَةٌ	joie, éclat	n	C1	-
+ar:frequence:tabia-consequence	تَبِعَةٌ	conséquence, responsabilité	n	C1	-
+ar:frequence:tuhfa	تُحْفَةٌ	objet précieux, chef-d'œuvre	n	C1	-
+ar:frequence:thaqb	ثَقْبٌ	trou	n	C1	-
+ar:frequence:juththa	جُثَّةٌ	cadavre	n	C1	-
+ar:frequence:jura-dose	جُرْعَةٌ	dose, gorgée	n	C1	-
+ar:frequence:jinaya	جِنَايَةٌ	crime, délit grave	n	C1	-
+ar:frequence:hirman	حِرْمَانٌ	privation	n	C1	-
+ar:frequence:hidn	حِضْنٌ	giron, étreinte	n	C1	-
+ar:frequence:hutam	حُطَامٌ	débris	n	C1	-
+ar:frequence:halawa	حَلَاوَةٌ	douceur	n	C1	-
+ar:frequence:hanin	حَنِينٌ	nostalgie	n	C1	-
+ar:frequence:khusuba	خُصُوبَةٌ	fertilité	n	C1	-
+ar:frequence:khiffa	خِفَّةٌ	légèreté	n	C1	-
+ar:frequence:khandaq	خَنْدَقٌ	tranchée, fossé	n	C1	-
+ar:frequence:dik	دِيكٌ	coq	n	C1	-
+ar:frequence:rafa	رَأْفَةٌ	compassion	n	C1	-
+ar:frequence:rujula	رُجُولَةٌ	virilité, courage	n	C1	-
+ar:frequence:rida-manteau	رِدَاءٌ	manteau, vêtement du haut	n	C1	-
+ar:frequence:ridda	رِدَّةٌ	apostasie	n	C1	-
+ar:frequence:raghif	رَغِيفٌ	pain (miche)	n	C1	-
+ar:frequence:zimam	زِمَامٌ	bride, rênes	n	C1	-
+ar:frequence:sitar	سِتَارٌ	rideau, voile	n	C1	-
+ar:frequence:shabah	شَبَحٌ	fantôme	n	C1	-
+ar:frequence:shaghaf	شَغَفٌ	passion, vif intérêt	n	C1	-
+ar:frequence:sham	شَمْعٌ	cire, bougie	n	C1	-
+ar:frequence:shawk	شَوْكٌ	épines	n	C1	-
+ar:frequence:dajja	ضَجَّةٌ	tapage	n	C1	-
+ar:frequence:dajij	ضَجِيجٌ	bruit, vacarme	n	C1	-
+ar:frequence:tahin	طَحِينٌ	farine	n	C1	-
+ar:frequence:itab	عِتَابٌ	reproche	n	C1	-
+ar:frequence:ataba-seuil	عَتَبَةٌ	seuil	n	C1	-
+ar:frequence:adas	عَدَسٌ	lentilles	n	C1	-
+ar:frequence:atiyya	عَطِيَّةٌ	don	n	C1	-
+ar:frequence:gharam	غَرَامٌ	passion amoureuse	n	C1	-
+ar:frequence:ghufran	غُفْرَانٌ	pardon	n	C1	-
+ar:frequence:ghayma	غَيْمَةٌ	nuage	n	C1	-
+ar:frequence:fusha	فُسْحَةٌ	espace, pause	n	C1	-
+ar:frequence:fawj	فَوْجٌ	groupe, détachement	n	C1	-
+ar:frequence:qaws	قَوْسٌ	arc, parenthèse	n	C1	-
+ar:frequence:kibriya	كِبْرِيَاءُ	orgueil	n	C1	-
+ar:frequence:lulu	لُؤْلُؤٌ	perle	n	C1	-
+ar:frequence:lahn	لَحْنٌ	mélodie, faute de langue	n	C1	-
+ar:frequence:lughz	لُغْزٌ	énigme	n	C1	-
+ar:frequence:luqma	لُقْمَةٌ	bouchée	n	C1	-
+ar:frequence:laymun	لَيْمُونٌ	citron	n	C1	-
+ar:frequence:malal	مَلَلٌ	ennui, lassitude	n	C1	-
+ar:frequence:naghma	نَغْمَةٌ	note, mélodie	n	C1	-
+ar:frequence:nawba	نَوْبَةٌ	tour, crise	n	C1	-
+ar:frequence:haram-pyramide	هَرَمٌ	pyramide, vieillesse	n	C1	-
+ar:frequence:daffa	دَفَّةٌ	gouvernail	n	C2	-
+ar:frequence:rayhan	رَيْحَانٌ	basilic, plante odorante	n	C2	-
+ar:frequence:tathaaba	تَثَاءَبَ	bâiller	v	C2	-
+ar:frequence:jamula	جَمُلَ	être beau	v	C2	-
+ar:frequence:ibtaa	اِبْتَاعَ	acheter	v	C2	-
+ar:frequence:ibtahala	اِبْتَهَلَ	supplier	v	C2	-
+ar:frequence:ihtasaba	اِحْتَسَبَ	compter, espérer la récompense de Dieu	v	C2	-
+ar:frequence:irtaada	اِرْتَعَدَ	frissonner	v	C2	-
+ar:frequence:irtawa	اِرْتَوَى	s'abreuver	v	C2	-
+ar:frequence:iftara	اِفْتَرَى	calomnier, inventer un mensonge	v	C2	-
+ar:frequence:insaa	اِنْصَاعَ	obéir, se soumettre	v	C2	-
+ar:frequence:inqada-se	اِنْقَادَ	se laisser conduire	v	C2	-
+ar:frequence:inhamara	اِنْهَمَرَ	tomber à verse	v	C2	-
+ar:frequence:kinaya	كِنَايَةٌ	métonymie, allusion	n	C2	-
+ar:frequence:saj	سَجْعٌ	prose rimée	n	C2	-
+ar:frequence:hija	هِجَاءٌ	satire	n	C2	-
+ar:frequence:faskh	فَسْخٌ	résiliation, annulation	n	C2	-
+ar:frequence:istiqra	اِسْتِقْرَاءٌ	induction	n	C2	-
+ar:frequence:qaht	قَحْطٌ	disette, famine	n	C2	-
+ar:frequence:kusuf	كُسُوفٌ	éclipse solaire	n	C2	-
+ar:frequence:khusuf	خُسُوفٌ	éclipse lunaire	n	C2	-
+ar:frequence:shafaq	شَفَقٌ	crépuscule	n	C2	-
+ar:frequence:hadir-grondement	هَدِيرٌ	grondement	n	C2	-
+ar:frequence:alif	أَلِيفٌ	familier, domestique	adj	C2	-
+ar:frequence:araj	أَعْرَجُ	boiteux	adj	C2	-
+ar:frequence:akhras	أَخْرَسُ	muet	adj	C2	-
+ar:frequence:basil	بَاسِلٌ	vaillant	adj	C2	-
+ar:frequence:balid	بَلِيدٌ	lourdaud, stupide	adj	C2	-
+ar:frequence:bahij	بَهِيجٌ	joyeux, splendide	adj	C2	-
+ar:frequence:hayiyy	حَيِيٌّ	pudique, réservé	adj	C2	-
+ar:frequence:khawin	خَاوٍ	vide	adj	C2	-
+ar:frequence:dani	دَنِيءٌ	vil, bas	adj	C2	-
+ar:frequence:damith	دَمِثٌ	affable	adj	C2	-
+ar:frequence:rakik	رَكِيكٌ	faible, maladroit	adj	C2	-
+ar:frequence:saqim	سَقِيمٌ	malade, défectueux	adj	C2	-
+ar:frequence:darir	ضَرِيرٌ	aveugle	adj	C2	-
+ar:frequence:danin	ضَنِينٌ	avare, réticent	adj	C2	-
+ar:frequence:zalum	ظَلُومٌ	très injuste	adj	C2	-
+ar:frequence:zanni	ظَنِّيٌّ	conjectural	adj	C2	-
+ar:frequence:awis	عَوِيصٌ	ardu, abstrus	adj	C2	-
+ar:frequence:ayiyy	عَيِيٌّ	maladroit à parler	adj	C2	-
+ar:frequence:ghadd	غَضٌّ	frais, tendre	adj	C2	-
+ar:frequence:jabira	جَبِيرَةٌ	attelle, plâtre	n	C2	-
+ar:frequence:minshar	مِنْشَارٌ	scie	n	C2	-
+ar:frequence:fas	فَأْسٌ	hache	n	C2	-
+ar:frequence:miwal	مِعْوَلٌ	pioche	n	C2	-
+ar:frequence:mijrafa	مِجْرَفَةٌ	pelle	n	C2	-
+ar:frequence:marsa	مَرْسًى	mouillage, ancrage	n	C2	-
+ar:frequence:shira-voile	شِرَاعٌ	voile (de bateau)	n	C2	-
+ar:frequence:mijdaf	مِجْدَافٌ	rame	n	C2	-
+ar:frequence:sinnara	سِنَّارَةٌ	canne à pêche	n	C2	-
+ar:frequence:awwama	عَوَّامَةٌ	bouée	n	C2	-
+ar:frequence:najwa	نَجْوَى	confidence, aparté	n	C2	-
+ar:frequence:inaba	إِنَابَةٌ	retour repentant vers Dieu	n	C2	-
+ar:frequence:qunut	قُنُوتٌ	dévotion, invocation dans la prière	n	C2	-
+ar:frequence:tahmid	تَحْمِيدٌ	louange (alhamdulillah)	n	C2	-
+ar:frequence:tahlil-formule	تَهْلِيلٌ	formule « lâ ilâha illâ Allah »	n	C2	-
+ar:frequence:talbiya	تَلْبِيَةٌ	réponse (labbayk), appel du pèlerin	n	C2	-
+ar:frequence:lahd	لَحْدٌ	niche funéraire	n	C2	-
+ar:frequence:qanit	قَانِتٌ	dévot, obéissant	adj	C2	-
+ar:frequence:nasikh-abrogeant	نَاسِخٌ	abrogeant	adj	C2	-
+ar:frequence:mansukh	مَنْسُوخٌ	abrogé	adj	C2	-
+ar:frequence:akhmada	أَخْمَدَ	éteindre, étouffer	v	C2	-
+ar:frequence:dahisha	دَهِشَ	être stupéfait	v	C2	-
+ar:frequence:rawwaa	رَوَّعَ	terrifier	v	C2	-
+ar:frequence:sanaha	سَنَحَ	se présenter (occasion)	v	C2	-
+ar:frequence:shataba	شَطَبَ	rayer, biffer	v	C2	-
+ar:frequence:zallala	ظَلَّلَ	ombrager	v	C2	-
+ar:frequence:gharrada	غَرَّدَ	gazouiller	v	C2	-
+ar:frequence:ghashiya	غَشِيَ	couvrir, envelopper	v	C2	-
+ar:frequence:kasila	كَسِلَ	être paresseux	v	C2	-
+ar:frequence:labitha	لَبِثَ	demeurer	v	C2	-
+ar:frequence:lasaa	لَسَعَ	piquer	v	C2	-
+ar:frequence:laqqana	لَقَّنَ	inculquer, souffler	v	C2	-
+ar:frequence:lahatha	لَهَثَ	haleter	v	C2	-
+ar:frequence:matala	مَاطَلَ	faire traîner	v	C2	-
+ar:frequence:madagha	مَضَغَ	mâcher	v	C2	-
+ar:frequence:bitana	بِطَانَةٌ	doublure, entourage	n	C2	-
+ar:frequence:dawiyy	دَوِيٌّ	grondement, vacarme	n	C2	-
+ar:frequence:zuqaq	زُقَاقٌ	ruelle	n	C2	-
+ar:frequence:shamata	شَمَاتَةٌ	joie malsaine devant le malheur d'autrui	n	C2	-
+ar:frequence:ama-cecite	عَمًى	cécité	n	C2	-

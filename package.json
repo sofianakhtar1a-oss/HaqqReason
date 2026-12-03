@@ -27,7 +27,8 @@
     "test:histoires": "tsx tests/test-histoires.mts",
     "test:premium": "tsx tests/test-premium.mts",
     "test:videos": "tsx tests/test-videos.mts",
-    "test:arabe": "tsx tests/test-arabe.mts"
+    "test:arabe": "tsx tests/test-arabe.mts",
+    "test:tajwid": "tsx tests/test-tajwid.mts"
   },
   "dependencies": {
     "@cantoo/pdf-lib": "^2.11.1",

@@ -1,0 +1,68 @@
+supprimé | مُبَرْمِجٌ | doublon exact (nouveaux/07.txt)
+supprimé | دَهَّانٌ | doublon exact (nouveaux/07.txt)
+supprimé | مِثْقَابٌ | doublon exact (nouveaux/07.txt)
+supprimé | مِفَكٌّ | doublon exact (nouveaux/07.txt)
+supprimé | مُجَلِّدٌ | doublon exact (nouveaux/07.txt)
+supprimé | مُقَاوِلٌ | doublon exact (nouveaux/07.txt)
+supprimé | سِمْسَارٌ | doublon exact (nouveaux/07.txt)
+supprimé | طَبِيبٌ بَيْطَرِيٌّ | doublon exact (nouveaux/07.txt)
+supprimé | رِحْلَةٌ جَبَلِيَّةٌ | doublon exact (nouveaux/07.txt)
+supprimé | رُوحُ الْفَرِيقِ | doublon exact (nouveaux/06.txt)
+supprimé | تِذْكَارٌ | doublon exact (nouveaux/06.txt)
+supprimé | بَائِعَةٌ | doublon de sens : féminin de بَائِعٌ déjà dans existants.tsv
+supprimé | خَيَّاطَةٌ | doublon de sens : féminin de خَيَّاطٌ déjà dans existants.tsv
+supprimé | مُمَرِّضَةٌ | doublon de sens : féminin de مُمَرِّضٌ déjà dans existants.tsv
+supprimé | يُوغَا | pratique à dimension spirituelle hindoue, contestée par des musulmans pratiquants
+supprimé | حَصِيرَةُ يُوغَا | idem (yoga)
+supprimé | غُولٌ | créature superstitieuse (croyance niée par le hadith), peu utile
+supprimé | تَجْدِيفٌ | doublon : maṣdar de جَدَّفَ déjà donné dans les formes ; homographe de « blasphème »
+supprimé | هَرْوَلَةٌ | doublon : maṣdar de هَرْوَلَ déjà donné dans les formes
+supprimé | مُرَاوَغَةٌ | doublon : maṣdar de رَاوَغَ déjà donné dans les formes
+supprimé | حَوْضُ سِبَاحَةٍ | doublon de sens avec مَسْبَحٌ / سِبَاحَةٌ
+corrigé | حَلْوَانِيٌّ | gardé ; français « confiseur, pâtissier » (et exemple français)
+corrigé | لَحَّامٌ | gardé ; français « soudeur (boucher dans certains pays) » pour lever l'ambiguïté
+corrigé | مُوَصِّلُ طَلَبَاتٍ | remplacé par عَامِلُ تَوْصِيلٍ (terme courant), formes et exemple refaits
+corrigé | سَاعٍ | gardé ; français « messager, coursier » ; translittération sāʿ (pause)
+corrigé | رَئِيسُ الْخَدَمِ | remplacé par كَبِيرُ الْخَدَمِ (terme usuel pour « majordome »), formes, translittération et exemple
+corrigé | مُسَاعِدُ طَاهٍ | gardé ; français « aide-cuisinier, commis de cuisine » (et exemple), et non « second de cuisine »
+corrigé | مُصَمِّمُ أَزْيَاءٍ | français « créateur de mode, styliste » (pas « costumier »)
+corrigé | مَرْكَزُ فَرْزِ الْبَرِيدِ | pluriel complété : مَرَاكِزُ فَرْزِ الْبَرِيدِ
+corrigé | كِيسُ بَرِيدٍ | exemple : السَّاعِي remplacé par سَاعِي الْبَرِيدِ (facteur)
+corrigé | مِفْتَاحُ رَبْطٍ | français « clé (à écrous), clé plate » ; exemple avec الْبُرْغِيَّ au lieu de الصَّمُولَةَ
+corrigé | دَلَّالٌ | français « crieur aux enchères, courtier » (pas commissaire-priseur) et exemple
+corrigé | مُرَاقَبَةُ طُيُورٍ | remplacé par رَصْدُ طُيُورٍ (terme juste pour l'observation des oiseaux)
+corrigé | مُسَمًّى وَظِيفِيٌّ | thème metiers → travail
+corrigé | رِضًا وَظِيفِيٌّ | thème metiers → travail
+corrigé | خِدْمَةُ زَبَائِنَ | thème metiers → travail ; translittération khidma zabāʾin
+corrigé | تَغْيِيرُ مَسَارٍ مِهْنِيٍّ | thème → travail ; translittération mihnī (et non mihanī)
+corrigé | كَسَبَ رِزْقَهُ | thème metiers → travail
+corrigé | تَلَقَّى طَلَبَاتٍ | thème metiers → travail
+corrigé | عَمِلَ بِنِظَامِ النَّوْبَاتِ | thème metiers → travail
+corrigé | تَشَنُّجٌ | thème sport → sante
+corrigé | شَدٌّ عَضَلِيٌّ | thème sport → sante
+corrigé | تَدْلِيلٌ | thème loisirs → famille ; français « fait de dorloter, de gâter (un enfant) »
+corrigé | لُعْبَةُ طَاوِلَةٍ | remplacé par لُعْبَةٌ لَوْحِيَّةٌ : طَاوِلَةٌ désigne le trictrac (backgammon) en arabe
+corrigé | أَمِينُ مَكْتَبَةٍ | exemple français plus fidèle (سَأَلَ عَنْ)
+corrigé | اِسْتَمْتَعَ | français « prendre plaisir, profiter (de) » (et exemple)
+corrigé | لَوْحُ تَزَلُّجٍ | français « skateboard, planche à roulettes »
+corrigé | رِحْلَةُ يَوْمٍ | exemple : رِحْلَةُ الْيَوْمِ (« l'excursion du jour ») remplacé par رِحْلَةِ يَوْمٍ ; translittération riḥla yawm
+corrigé | صَلْصَالٌ | exemple sans figures d'animaux
+corrigé | جَدَّفَ | exemple français « avec l'aviron »
+corrigé | مُسَلٍّ | pluriel masculin au nominatif : مُسَلُّونَ
+corrigé | قَفْزٌ بِالْمِظَلَّاتِ | exemple avec الْقَفْزُ (sujet défini)
+corrigé | تَمْرِينُ ضَغْطٍ | exemple : يُؤَدِّي au lieu de يَعْمَلُ
+corrigé | وَثْبٌ عَالٍ | translittération wathb ʿāl
+corrigé | رَكْلَةٌ رُكْنِيَّةٌ | translittération rukniyya
+corrigé | رَمْيَةُ تَمَاسٍّ | translittération ramya tamāss (chadda)
+corrigé | رَكَلَاتُ تَرْجِيحٍ | translittération rakalāt tarjīḥ
+corrigé | تَعَادَلَ | exemple : بِهَدَفٍ لِكُلٍّ مِنْهُمَا
+corrigé | صَفَّرَ | français « siffler » ; exemple refait avec l'arbitre (sens sûr)
+corrigé | رَايَةٌ | exemple (arbitre + fanion jaune incorrect) refait
+corrigé | عَصَا تَحَكُّمٍ | français « manette de jeu, joystick »
+corrigé | صِنَّارَةٌ | français « canne à pêche, hameçon »
+corrigé | زِيٌّ تَنَكُّرِيٌّ | translittération ziyy (et non zayy)
+corrigé | عُلْبَةُ هَدِيَّةٍ | français « boîte cadeau » ; translittération ʿulba
+corrigé | يَوْمُ اِسْتِجْمَامٍ | français « journée de détente (spa) » ; kasra de l'alif dans l'exemple
+corrigé | جَمْعُ عُمْلَاتٍ | translittération ʿumlāt (et non ʿumalāt)
+corrigé | أَدَبٌ خَيَالِيٌّ | français « littérature d'imagination (fantasy) »
+corrigé | مُضِيفَةُ طَيَرَانٍ, كُرَةُ سَلَّةٍ, كُرَةُ يَدٍ, كُرَةُ طَاوِلَةٍ, لَاعِبُ كُرَةِ قَدَمٍ, نَادِي كُرَةِ قَدَمٍ, حِذَاءُ كُرَةِ قَدَمٍ, خُوذَةُ دَرَّاجَةٍ, رَكْلَةُ جَزَاءٍ, نَظَّارَةُ سِبَاحَةٍ, سَاعَةُ إِيقَافٍ, رِمَايَةُ سِهَامٍ, كُرَةُ مَاءٍ, رَكْلَةُ بِدَايَةٍ, سِبَاحَةُ صَدْرٍ, سِبَاحَةُ ظَهْرٍ, شَبَكَةُ صَيْدٍ, آلَةُ خِيَاطَةٍ, بِطَاقَةُ مُعَايَدَةٍ, أُنْشُودَةُ أَطْفَالٍ, إِبْرَةُ حِيَاكَةٍ, وِسَادَةُ دَبَابِيسَ, عِصَابَةُ عَيْنَيْنِ, قُبَّعَةُ حَفْلَةٍ, بِطَاقَةُ شُكْرٍ, حَفْلَةُ حَدِيقَةٍ, لُعْبَةُ تَمْثِيلٍ صَامِتٍ, مَدِينَةُ أَلْعَابٍ | translittération en forme de pause (tāʾ marbūṭa → a : kura, rakla, khūdha, etc.)

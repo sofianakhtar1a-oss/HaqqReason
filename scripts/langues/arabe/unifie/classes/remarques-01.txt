@@ -1,0 +1,7 @@
+ar:pensee:damir | doublon de ar:emotions:damir (même mot ضَمِيرٌ, « conscience » / « conscience (morale) ») | garder une seule entrée
+ar:frequence:ala-nest-ce | sens français inexact : أَلَا est surtout une particule d'attention (« attention, voyons ») ou d'offre, pas « n'est-ce pas » | « attention ! (particule d'éveil), n'est-ce pas que… ? (interrogatif)» ; vérifier aussi l'identifiant
+ar:frequence:tawaffa | glose lourde et mêlée (actif/passif) pour تَوَفَّى | « mourir (au passif : تُوُفِّيَ, décéder) ; rappeler à Lui » avec une seule glose claire
+ar:frequence:hadir | nature « n » pour حَاضِرٌ « présent » | nature adj (ou n selon le sens « le présent »)
+ar:nature:warda | glose « rose, fleur (rose) » redondante | « rose (fleur) »
+ar:frequence:hadith-recent | même écriture que حَدِيثٌ « hadith, discours » : homographe, sens « récent » à signaler (pluriel/féminin différents) | vérifier la traduction « récent, moderne »
+ar:frequence:tahaqqaqa | même mot que ar:pensee:tahaqqaqa (تَحَقَّقَ) avec deux sens (« vérifier » / « se réaliser ») | fusionner ou distinguer clairement

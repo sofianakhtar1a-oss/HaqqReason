@@ -1,0 +1,611 @@
+n	français	nature	niveau	thème anglais	anglais
+9399	cinéaste	n	B2	arts	filmmaker
+9402	tango	n	B2	arts	tango
+9404	divulgâcheur, révélation de l'intrigue	n	B2	arts	spoiler
+9406	licorne	n	B2	arts	unicorn
+9408	suspense	n	B2	arts	suspense
+9409	pays des merveilles	n	B2	arts	wonderland
+9411	autographe	n	B2	arts	autograph
+9413	pianiste	n	B2	arts	pianist
+9415	sirène	n	B2	arts	mermaid
+9467	loup-garou	n	B2	arts	werewolf
+9468	potion	n	B2	arts	potion
+9469	lutin, gobelin	n	B2	arts	goblin
+9516	harmonica	n	B2	arts	harmonica
+9520	flamenco	n	B2	arts	flamenco
+9532	tuba	n	B2	arts	tuba
+9542	livre d'histoires	n	B2	arts	storybook
+9552	architectural	adj	B2	arts	architectural
+9556	saxo	n	B2	arts	sax
+9563	ballerine	n	B2	arts	ballerina
+9571	spectacle de Noël ; mime	n	B2	arts	pantomime
+9572	scène ouverte	n	B2	arts	open mic night
+9587	métronome	n	B2	arts	metronome
+9591	cymbale	n	B2	arts	cymbal
+9593	contrebasse	n	B2	arts	double bass
+9594	cor (d'harmonie)	n	B2	arts	French horn
+9595	hautbois	n	B2	arts	oboe
+9597	flûte de Pan	n	B2	arts	panpipes
+9600	choriste	n	B2	arts	backing singer
+9602	groupe hommage	n	B2	arts	tribute band
+9603	premier album	n	B2	arts	debut album
+9605	maison de disques	n	B2	arts	record label
+9607	répétition générale	n	B2	arts	dress rehearsal
+9613	remake, nouvelle version	n	B2	arts	remake
+9618	livre captivant	n	B2	arts	page-turner
+9621	auteur de romans policiers	n	B2	arts	crime writer
+9623	rubis	n	B2	arts	ruby
+9625	chœurs	n	B2	arts	backing vocals
+9627	flûtiste	n	B2	arts	flautist
+9630	harpiste	n	B2	arts	harpist
+9631	clé de sol	n	B2	arts	treble clef
+9632	clé de fa	n	B2	arts	bass clef
+9186	mythologie	n	C1	arts	mythology
+9211	coup de pinceau	n	C1	arts	brushstroke
+9216	éclectique	adj	C1	arts	eclectic
+9225	chorégraphie	n	C1	arts	choreography
+9232	bas-relief	n	C1	arts	relief
+9249	arabesque	n	C1	arts	arabesque
+9277	gravure	n	C1	arts	engraving
+9283	réalisme	n	C1	arts	realism
+9286	surréalisme	n	C1	arts	surrealism
+9291	installation (artistique)	n	C1	arts	installation
+9294	symétrie	n	C1	arts	symmetry
+9298	strophe	n	C1	arts	stanza
+9304	antagoniste	n	C1	arts	antagonist
+9308	prologue	n	C1	arts	prologue
+9314	luth	n	C1	arts	lute
+9333	cliché	n	C1	arts	cliché
+9337	symbolisme	n	C1	arts	symbolism
+9358	cornet (instrument)	n	C1	arts	cornet
+9362	maestro	n	C1	arts	maestro
+9366	répertoire	n	C1	arts	repertoire
+9377	finale, final (spectacle)	n	C1	arts	finale
+9387	cascade ; coup (publicitaire)	n	C1	arts	stunt
+9392	rythme, groove ; rainure	n	C1	arts	groove
+9400	cinématographique	adj	C1	arts	cinematic
+9407	alto (instrument)	n	C1	arts	viola
+9418	mythique, légendaire	adj	C1	arts	mythical
+9422	biographique	adj	C1	arts	biographical
+9426	satirique	adj	C1	arts	satirical
+9429	décevant (après une attente)	adj	C1	arts	anticlimactic
+9432	imitateur	n	C1	arts	impersonator
+9437	silhouette	n	C1	arts	silhouette
+9441	débuts	n	C1	arts	debut
+9461	collage	n	C1	arts	collage
+9479	acolyte, faire-valoir	n	C1	arts	sidekick
+9484	bassiste	n	C1	arts	bassist
+9491	préquelle	n	C1	arts	prequel
+9498	improvisation	n	C1	arts	improvisation
+9502	biographe	n	C1	arts	biographer
+9513	magenta	adj	C1	arts	magenta
+9530	pochoir	n	C1	arts	stencil
+9538	écriture de scénario	n	C1	arts	screenwriting
+9548	comique tarte à la crème, burlesque	n	C1	arts	slapstick
+9564	haïku	n	C1	arts	haiku
+9567	typographie	n	C1	arts	typography
+9583	médiator	n	C1	arts	plectrum
+9598	fosse d'orchestre	n	C1	arts	orchestra pit
+9215	avant-garde	adj	C2	arts	avant-garde
+9397	croisement, mélange des genres	n	C2	arts	crossover
+9421	ténor ; teneur	n	C2	arts	tenor
+9444	clinquant, paillettes	n	C2	arts	glitz
+9449	lyrique	adj	C2	arts	lyrical
+9454	directeur de la photographie	n	C2	arts	cinematographer
+9459	allégorique	adj	C2	arts	allegorical
+9466	aigus ; triple	n	C2	arts	treble
+9474	récital	n	C2	arts	recital
+9482	moderniste	adj	C2	arts	modernist
+9493	samba	n	C2	arts	samba
+9503	tonal	adj	C2	arts	tonal
+9508	requiem	n	C2	arts	requiem
+9517	posthume	adj	C2	arts	posthumous
+9524	sculptural	adj	C2	arts	sculptural
+9531	symphonique	adj	C2	arts	symphonic
+9540	frise	n	C2	arts	frieze
+9549	ornementation	n	C2	arts	ornamentation
+9557	recueil ; (TV) rediffusion intégrale	n	C2	arts	omnibus
+9569	coloration	n	C2	arts	coloration
+9669	téléphone portable	n	A1	medias	mobile phone
+9732	télé	n	A1	medias	TV
+9784	vidéo	n	A1	medias	video
+9972	au téléphone	adv	A1	medias	on the phone
+9973	à la télé	adv	A1	medias	on TV
+9974	à la radio	adv	A1	medias	on the radio
+9978	CD, disque compact	n	A1	medias	CD
+9652	microphone	n	A2	medias	microphone
+9685	émission de télé	n	A2	medias	TV programme
+9699	selfie	n	A2	medias	selfie
+9709	chaîne de télé	n	A2	medias	TV channel
+9710	télécommande	n	A2	medias	remote control
+9744	youtubeur	n	A2	medias	YouTuber
+9753	page d'accueil	n	A2	medias	homepage
+9759	webcam	n	A2	medias	webcam
+9766	station de radio	n	A2	medias	radio station
+9767	DJ, animateur radio	n	A2	medias	DJ
+9785	SMS, texto	n	A2	medias	text message
+9786	page web	n	A2	medias	web page
+9787	appareil photo numérique	n	A2	medias	digital camera
+9840	coque de téléphone	n	A2	medias	phone case
+9842	chargeur de téléphone	n	A2	medias	phone charger
+9844	carte SIM	n	A2	medias	SIM card
+9845	carte mémoire	n	A2	medias	memory card
+9849	message vocal	n	A2	medias	voice message
+9850	liste de contacts	n	A2	medias	contact list
+9863	barre de recherche	n	A2	medias	search bar
+9873	nom de fichier	n	A2	medias	file name
+9877	ordinateur de bureau	n	A2	medias	desktop computer
+9881	cartouche d'encre	n	A2	medias	ink cartridge
+9896	réseau social	n	A2	medias	social network
+9897	demande d'ami	n	A2	medias	friend request
+9906	mode avion	n	A2	medias	flight mode
+9907	mode silencieux	n	A2	medias	silent mode
+9910	écran fissuré	n	A2	medias	cracked screen
+9911	appel manqué	n	A2	medias	missed call
+9913	tapis de souris	n	A2	medias	mouse mat
+9916	réglages, paramètres	n	A2	medias	settings
+9919	montre connectée	n	A2	medias	smartwatch
+9923	fax, télécopie	n	A2	medias	fax
+9925	cassette	n	A2	medias	cassette
+9946	livre numérique	n	A2	medias	e-book
+9947	livre audio	n	A2	medias	audiobook
+9952	laisser un message	expr	A2	medias	to leave a message
+9953	surfer sur internet	expr	A2	medias	to surf the internet
+9954	changer de chaîne	expr	A2	medias	to change the channel
+9955	monter le son	expr	A2	medias	to turn up the volume
+9956	baisser le son	expr	A2	medias	to turn down the volume
+9958	enregistrer un fichier	expr	A2	medias	to save a file
+9960	publier une photo	expr	A2	medias	to post a photo
+9966	faux numéro	n	A2	medias	wrong number
+9977	par la poste	adv	A2	medias	by post
+9635	gros titre	n	B1	medias	headline
+9636	lettre d'information	n	B1	medias	newsletter
+9637	balado, podcast	n	B1	medias	podcast
+9654	antenne parabolique	n	B1	medias	satellite dish
+9655	sous-titre	n	B1	medias	subtitle
+9661	faire de la publicité	v	B1	medias	to advertise
+9664	faire défiler	v	B1	medias	to scroll
+9665	mot-dièse	n	B1	medias	hashtag
+9666	notification	n	B1	medias	notification
+9668	abonné, abonnée	n	B1	medias	follower
+9670	en direct	adj	B1	medias	live
+9676	une	n	B1	medias	front page
+9679	édition	n	B1	medias	edition
+9681	filmer	v	B1	medias	to film
+9687	dernière minute	n	B1	medias	breaking news
+9689	talk-show	n	B1	medias	talk show
+9690	téléréalité	n	B1	medias	reality TV
+9691	présentateur	n	B1	medias	presenter
+9698	profil	n	B1	medias	profile
+9702	chaîne vidéo	n	B1	medias	video channel
+9711	gros titres	n	B1	medias	headlines
+9712	couper le son	v	B1	medias	mute
+9713	devenir viral	expr	B1	medias	go viral
+9723	horoscope	n	B1	medias	horoscope
+9725	publicité (TV, radio)	n	B1	medias	commercial
+9726	coupure publicitaire	n	B1	medias	ad break
+9728	auditeur	n	B1	medias	listener
+9733	jeu télévisé	n	B1	medias	game show
+9734	jeu-questionnaire télévisé	n	B1	medias	quiz show
+9739	télévision par câble	n	B1	medias	cable TV
+9740	plateforme de streaming	n	B1	medias	streaming service
+9742	vlog, blog vidéo	n	B1	medias	vlog
+9743	vlogueur	n	B1	medias	vlogger
+9751	édition en ligne	n	B1	medias	online edition
+9758	passer en direct	expr	B1	medias	to go live
+9760	cadreur, caméraman	n	B1	medias	cameraman
+9761	script, scénario	n	B1	medias	script
+9789	extrait, clip	n	B1	medias	clip
+9790	forum (en ligne)	n	B1	medias	message board
+9791	réseaux sociaux	n	B1	medias	social networking
+9793	clip vidéo	n	B1	medias	video clip
+9841	protection d'écran	n	B1	medias	screen protector
+9843	câble de charge	n	B1	medias	charging cable
+9846	téléphone fixe, ligne fixe	n	B1	medias	landline
+9847	indicatif (régional)	n	B1	medias	area code
+9848	répondeur	n	B1	medias	answerphone
+9851	écran d'accueil	n	B1	medias	home screen
+9852	écran de verrouillage	n	B1	medias	lock screen
+9853	code d'accès	n	B1	medias	passcode
+9855	boutique d'applications	n	B1	medias	app store
+9856	mise à jour logicielle	n	B1	medias	software update
+9858	compte utilisateur	n	B1	medias	user account
+9859	courrier indésirable, prospectus	n	B1	medias	junk mail
+9860	dossier des indésirables	n	B1	medias	spam folder
+9861	répondre à tous	n	B1	medias	reply all
+9864	résultats de recherche	n	B1	medias	search results
+9865	navigateur internet	n	B1	medias	web browser
+9867	menu déroulant	n	B1	medias	drop-down menu
+9868	barre d'outils	n	B1	medias	toolbar
+9870	case à cocher	n	B1	medias	tick box
+9872	message d'erreur	n	B1	medias	error message
+9876	économiseur d'écran	n	B1	medias	screen saver
+9879	disque dur externe	n	B1	medias	external hard drive
+9880	clé USB	n	B1	medias	flash drive
+9882	écouteurs intra-auriculaires	n	B1	medias	earbuds
+9884	sono, chaîne hi-fi	n	B1	medias	sound system
+9885	enceinte connectée	n	B1	medias	smart speaker
+9886	télévision connectée	n	B1	medias	smart TV
+9889	émission de téléréalité	n	B1	medias	reality show
+9890	concours de talents	n	B1	medias	talent show
+9891	émission de cuisine	n	B1	medias	cookery programme
+9895	tapis rouge	n	B1	medias	red carpet
+9898	vidéo virale	n	B1	medias	viral video
+9900	réinitialisation du mot de passe	n	B1	medias	password reset
+9903	données mobiles	n	B1	medias	mobile data
+9905	prépayé, sans abonnement	adj	B1	medias	pay-as-you-go
+9908	autonomie (de la batterie)	n	B1	medias	battery life
+9912	salon de discussion	n	B1	medias	chat room
+9914	adaptateur	n	B1	medias	adaptor
+9915	pourriel, spam	n	B1	medias	spam
+9917	se désabonner	v	B1	medias	to unsubscribe
+9918	onglet	n	B1	medias	tab
+9920	imprimante 3D	n	B1	medias	3D printer
+9924	télégramme	n	B1	medias	telegram
+9926	modem	n	B1	medias	modem
+9930	cassette vidéo	n	B1	medias	videotape
+9948	critique littéraire	n	B1	medias	book review
+9949	mains libres	adj	B1	medias	hands-free
+9951	recharger son forfait, son crédit	expr	B1	medias	to top up your phone
+9957	faire une annonce	expr	B1	medias	to make an announcement
+9961	c'est moi (au téléphone)	expr	B1	medias	speaking
+9962	c'est de la part de qui ?	expr	B1	medias	who's calling
+9963	je peux prendre un message ?	expr	B1	medias	can I take a message
+9965	la ligne est occupée	expr	B1	medias	the line is busy
+9968	renommer	v	B1	medias	to rename
+9970	ne quittez pas	expr	B1	medias	hold the line
+9971	prendre contact	expr	B1	medias	to get in touch
+9638	blogueur, blogueuse	n	B2	medias	blogger
+9639	influenceur, influenceuse	n	B2	medias	influencer
+9643	biais	n	B2	medias	bias
+9644	impartial	adj	B2	medias	impartial
+9646	fausses informations	n	B2	medias	fake news
+9649	communiqué de presse	n	B2	medias	press release
+9650	conférence de presse	n	B2	medias	press conference
+9651	parrain, sponsor	n	B2	medias	sponsor
+9657	sondage	n	B2	medias	opinion poll
+9659	jargon	n	B2	medias	jargon
+9660	porte-parole	n	B2	medias	spokesperson
+9663	se mettre à l'écoute	expr	B2	medias	to tune in
+9667	viral	adj	B2	medias	viral
+9672	fil d'actualité	n	B2	medias	feed
+9673	éditorial	n	B2	medias	editorial
+9674	couverture médiatique	n	B2	medias	coverage
+9677	audience	n	B2	medias	ratings
+9680	rectificatif	n	B2	medias	correction
+9686	bulletin d'informations	n	B2	medias	news bulletin
+9688	actualité	n	B2	medias	current affairs
+9692	médias de masse	n	B2	medias	mass media
+9693	liberté de la presse	n	B2	medias	freedom of the press
+9696	piège à clics	n	B2	medias	clickbait
+9697	espace commentaires	n	B2	medias	comment section
+9700	diffusion en direct	n	B2	medias	livestream
+9701	créateur de contenu	n	B2	medias	content creator
+9703	photographe de presse	n	B2	medias	press photographer
+9704	paparazzi	n	B2	medias	paparazzi
+9706	anonyme	adj	B2	medias	anonymous
+9714	troll	n	B2	medias	troll
+9715	cyberharcèlement	n	B2	medias	cyberbullying
+9716	dépendance aux écrans	n	B2	medias	screen addiction
+9721	présentateur du journal	n	B2	medias	newsreader
+9724	petites annonces	n	B2	medias	classified ads
+9729	abonné	n	B2	medias	subscriber
+9735	à l'antenne	expr	B2	medias	on air
+9736	hors antenne	expr	B2	medias	off air
+9737	heure de grande écoute	n	B2	medias	prime time
+9738	rediffusion	n	B2	medias	rerun
+9741	podcasteur	n	B2	medias	podcaster
+9750	mise en page	n	B2	medias	layout
+9756	trollage, provocation en ligne	n	B2	medias	trolling
+9757	modérateur	n	B2	medias	moderator
+9764	fréquence	n	B2	medias	frequency
+9770	jingle, ritournelle	n	B2	medias	jingle
+9771	créneau	n	B2	medias	slot
+9788	destinataire	n	B2	medias	addressee
+9792	télécommunications	n	B2	medias	telecommunications
+9794	livret, brochure	n	B2	medias	booklet
+9797	prospectus, dépliant	n	B2	medias	leaflet
+9800	citation ; devis	n	B2	medias	quotation
+9801	feuilleton ; en série	n	B2	medias	serial
+9802	images, séquences (filmées)	n	B2	medias	footage
+9803	banderole, bannière	n	B2	medias	banner
+9804	combiné ; destinataire	n	B2	medias	receiver
+9805	annuaire ; répertoire	n	B2	medias	directory
+9806	antenne	n	B2	medias	antenna
+9807	magnétophone ; flûte à bec	n	B2	medias	recorder
+9808	livre de poche	n	B2	medias	paperback
+9809	présentateur, speaker	n	B2	medias	announcer
+9810	multimédia	adj	B2	medias	multimedia
+9811	casque (avec micro)	n	B2	medias	headset
+9818	messagerie vocale	n	B2	medias	voicemail
+9820	rembobiner, revenir en arrière	v	B2	medias	to rewind
+9822	expéditeur	n	B2	medias	sender
+9831	diaporama	n	B2	medias	slideshow
+9854	reconnaissance faciale	n	B2	medias	face recognition
+9857	système d'exploitation	n	B2	medias	operating system
+9862	liste de diffusion	n	B2	medias	mailing list
+9866	historique de navigation	n	B2	medias	browser history
+9869	barre de défilement	n	B2	medias	scroll bar
+9871	boîte de dialogue	n	B2	medias	dialog box
+9874	format de fichier	n	B2	medias	file format
+9875	logiciel de traitement de texte	n	B2	medias	word processor
+9878	station d'accueil	n	B2	medias	docking station
+9883	casque à réduction de bruit	n	B2	medias	noise-cancelling headphones
+9887	redevance audiovisuelle	n	B2	medias	TV licence
+9888	dernier épisode de la saison	n	B2	medias	season finale
+9892	flash d'information	n	B2	medias	newsflash
+9899	sujet tendance	n	B2	medias	trending topic
+9902	fibre optique	adj	B2	medias	fibre optic
+9904	frais d'itinérance	n	B2	medias	roaming charges
+9909	réinitialisation d'usine	n	B2	medias	factory reset
+9921	réalité augmentée	n	B2	medias	augmented reality
+9922	télégraphe	n	B2	medias	telegraph
+9928	octet	n	B2	medias	byte
+9929	mini-série	n	B2	medias	miniseries
+9938	politique de confidentialité	n	B2	medias	privacy policy
+9944	imprimable	adj	B2	medias	printable
+9959	accéder à, obtenir l'accès	expr	B2	medias	to gain access
+9964	je vous le passe, je vous mets en relation	expr	B2	medias	I'll put you through
+9969	numéro vert, appel gratuit	adj	B2	medias	freephone
+9975	en attente	adj	B2	medias	on hold
+9976	sous les projecteurs	adj	B2	medias	in the spotlight
+9640	lectorat	n	C1	medias	readership
+9645	sensationnel	adj	C1	medias	sensational
+9653	émetteur	n	C1	medias	transmitter
+9662	censurer	v	C1	medias	to censor
+9678	agence de presse	n	C1	medias	press agency
+9684	radiodiffusion	n	C1	medias	broadcasting
+9705	salle de rédaction	n	C1	medias	newsroom
+9717	journal grand format, journal sérieux	n	C1	medias	broadsheet
+9720	photojournaliste	n	C1	medias	photojournalist
+9730	trimestriel	adj	C1	medias	quarterly
+9746	officieusement	expr	C1	medias	off the record
+9752	accès payant (paywall)	n	C1	medias	paywall
+9762	prompteur	n	C1	medias	teleprompter
+9768	émission à ligne ouverte	n	C1	medias	phone-in
+9773	presse à scandale	n	C1	medias	tabloid press
+9780	conseiller en communication	n	C1	medias	spin doctor
+9783	éducation aux médias	n	C1	medias	media literacy
+9798	digne d'intérêt (médiatique)	adj	C1	medias	newsworthy
+9813	récapitulatif	n	C1	medias	round-up
+9821	à succès	adj	C1	medias	best-selling
+9829	widget, gadget	n	C1	medias	widget
+9834	fin à suspense	n	C1	medias	cliffhanger
+9893	journaliste du courrier du cœur	n	C1	medias	agony aunt
+9927	informatif, d'information	adj	C1	medias	informational
+9934	stylet	n	C1	medias	stylus
+9941	déformation (des faits), présentation trompeuse	n	C1	medias	misrepresentation
+9950	très médiatisé, en vue	adj	C1	medias	high-profile
+9749	sensationnalisme	n	C2	medias	sensationalism
+9814	texte de présentation, quatrième de couverture	n	C2	medias	blurb
+9826	attaché de presse	n	C2	medias	publicist
+9838	nouvelles	n	C2	medias	tidings
+9943	émulateur	n	C2	medias	emulator
+5504	site web	n	A2	sciences	website
+5517	smartphone	n	A2	sciences	smartphone
+5518	ordinateur portable	n	A2	sciences	laptop
+5519	clavier	n	A2	sciences	keyboard
+5520	wifi	n	A2	sciences	Wi-Fi
+5524	cliquer	v	A2	sciences	click
+5525	taper (au clavier)	v	A2	sciences	type
+5527	nom d'utilisateur	n	A2	sciences	username
+5528	robot	n	A2	sciences	robot
+5591	système solaire	n	A2	sciences	solar system
+6032	faire une expérience	expr	A2	sciences	to do an experiment
+5480	logiciel	n	B1	sciences	software
+5484	téléchargement	n	B1	sciences	download
+5485	bogue	n	B1	sciences	bug
+5496	sans fil	adj	B1	sciences	wireless
+5498	navigateur	n	B1	sciences	browser
+5506	mettre à jour	v	B1	sciences	to update
+5508	oxygène	n	B1	sciences	oxygen
+5511	produit chimique	n	B1	sciences	chemical
+5521	hors ligne	adv	B1	sciences	offline
+5522	moteur de recherche	n	B1	sciences	search engine
+5532	satellite	n	B1	sciences	satellite
+5543	salon des sciences	n	B1	sciences	science fair
+5544	blouse de laboratoire	n	B1	sciences	lab coat
+5545	éprouvette	n	B1	sciences	test tube
+5546	loupe	n	B1	sciences	magnifying glass
+5585	laser	n	B1	sciences	laser
+5599	station spatiale	n	B1	sciences	space station
+5602	IA (intelligence artificielle)	n	B1	sciences	AI
+5608	graphique	n	B1	sciences	graph
+5609	schéma	n	B1	sciences	diagram
+5612	prix Nobel	n	B1	sciences	Nobel Prize
+5622	atomique	adj	B1	sciences	atomic
+5624	disque	n	B1	sciences	disk
+5625	graphisme, images (informatique)	n	B1	sciences	graphics
+5626	labo	n	B1	sciences	lab
+5628	acier	n	B1	sciences	steel
+5629	technologique	adj	B1	sciences	technological
+5816	Bluetooth	n	B1	sciences	Bluetooth
+6012	Voie lactée	n	B1	sciences	Milky Way
+6013	navette spatiale	n	B1	sciences	space shuttle
+5475	molécule	n	B2	sciences	molecule
+5479	algorithme	n	B2	sciences	algorithm
+5481	matériel informatique	n	B2	sciences	hardware
+5482	processeur	n	B2	sciences	processor
+5483	base de données	n	B2	sciences	database
+5486	bug, défaillance	n	B2	sciences	glitch
+5487	calculer	v	B2	sciences	to compute
+5491	prototype	n	B2	sciences	prototype
+5492	virtuel	adj	B2	sciences	virtual
+5493	intelligence artificielle	n	B2	sciences	artificial intelligence
+5494	capteur	n	B2	sciences	sensor
+5495	circuit	n	B2	sciences	circuit
+5497	haut débit	n	B2	sciences	broadband
+5499	interface	n	B2	sciences	interface
+5501	pirate informatique	n	B2	sciences	hacker
+5505	coder	v	B2	sciences	to code
+5509	ADN	n	B2	sciences	dna
+5510	fossile	n	B2	sciences	fossil
+5513	centre de recherche	n	B2	sciences	research centre
+5514	analyse de données	n	B2	sciences	data analysis
+5523	stockage en ligne	n	B2	sciences	cloud storage
+5526	redémarrer	v	B2	sciences	reboot
+5531	agent conversationnel	n	B2	sciences	chatbot
+5533	vaisseau spatial	n	B2	sciences	spacecraft
+5534	astronomie	n	B2	sciences	astronomy
+5535	physicien	n	B2	sciences	physicist
+5536	chimiste	n	B2	sciences	chemist
+5537	biologiste	n	B2	sciences	biologist
+5538	mathématicien	n	B2	sciences	mathematician
+5539	algèbre	n	B2	sciences	algebra
+5540	statistiques	n	B2	sciences	statistics
+5547	point d'ébullition	n	B2	sciences	boiling point
+5550	big bang	n	B2	sciences	big bang
+5551	bécher	n	B2	sciences	beaker
+5552	fiole, flacon	n	B2	sciences	flask
+5553	bec Bunsen	n	B2	sciences	Bunsen burner
+5554	pipette	n	B2	sciences	pipette
+5556	méthode scientifique	n	B2	sciences	scientific method
+5558	astronome	n	B2	sciences	astronomer
+5559	géologie	n	B2	sciences	geology
+5560	géologue	n	B2	sciences	geologist
+5574	adaptation	n	B2	sciences	adaptation
+5576	tableau périodique	n	B2	sciences	periodic table
+5577	hélium	n	B2	sciences	helium
+5578	réaction chimique	n	B2	sciences	chemical reaction
+5581	évaporation	n	B2	sciences	evaporation
+5582	condensation	n	B2	sciences	condensation
+5583	point de fusion	n	B2	sciences	melting point
+5586	prisme	n	B2	sciences	prism
+5592	astéroïde	n	B2	sciences	asteroid
+5593	météore, étoile filante	n	B2	sciences	meteor
+5594	météorite	n	B2	sciences	meteorite
+5595	trou noir	n	B2	sciences	black hole
+5598	année-lumière	n	B2	sciences	light year
+5600	sonde	n	B2	sciences	probe
+5601	astromobile, rover	n	B2	sciences	rover
+5611	simulation	n	B2	sciences	simulation
+5614	méthode par tâtonnements	expr	B2	sciences	trial and error
+5617	sciences naturelles	n	B2	sciences	natural sciences
+5618	sciences sociales	n	B2	sciences	social sciences
+5621	cloner	v	B2	sciences	to clone
+5623	biochimie	n	B2	sciences	biochemistry
+5627	reproduire, se reproduire	v	B2	sciences	to reproduce
+5630	aluminium	n	B2	sciences	aluminium
+5631	ammoniaque	n	B2	sciences	ammonia
+5632	sauvegarde ; renfort	n	B2	sciences	backup
+5633	marque-page, favori	n	B2	sciences	bookmark
+5635	classification	n	B2	sciences	classification
+5637	curseur	n	B2	sciences	cursor
+5638	cyberespace	n	B2	sciences	cyberspace
+5640	électronique	n	B2	sciences	electronics
+5643	disque dur	n	B2	sciences	hard drive
+5644	de pointe, high-tech	adj	B2	sciences	high-tech
+5645	hybride	adj	B2	sciences	hybrid
+5647	interactif	adj	B2	sciences	interactive
+5649	mathématique	adj	B2	sciences	mathematical
+5651	microscopique	adj	B2	sciences	microscopic
+5654	radar	n	B2	sciences	radar
+5657	transistor	n	B2	sciences	transistor
+5658	vibration	n	B2	sciences	vibration
+5659	zoomer ; filer à toute allure	v	B2	sciences	to zoom
+5662	configuration, installation	n	B2	sciences	setup
+5682	capture d'écran	n	B2	sciences	screenshot
+5686	pixel	n	B2	sciences	pixel
+5688	avatar	n	B2	sciences	avatar
+5708	routeur, box	n	B2	sciences	router
+5711	identifiant ; connexion	n	B2	sciences	login
+5786	mot-clé	n	B2	sciences	keyword
+5815	écran tactile	n	B2	sciences	touchscreen
+5884	puce électronique	n	B2	sciences	microchip
+5920	membrane cellulaire	n	B2	sciences	cell membrane
+5923	appareil reproducteur	n	B2	sciences	reproductive system
+5926	invertébré	n	B2	sciences	invertebrate
+5932	papier de tournesol	n	B2	sciences	litmus paper
+5939	non-métal	n	B2	sciences	non-metal
+5943	isolant	n	B2	sciences	insulator
+5945	onde sonore	n	B2	sciences	sound wave
+5949	expérimental	adj	B2	sciences	experimental
+5950	fiabilité	n	B2	sciences	reliability
+5951	cosse ; capsule	n	B2	sciences	pod
+5974	dynamo	n	B2	sciences	dynamo
+5976	supersonique	adj	B2	sciences	supersonic
+5988	hologramme	n	B2	sciences	hologram
+6014	éclipse de lune	n	B2	sciences	lunar eclipse
+6015	éclipse de soleil	n	B2	sciences	solar eclipse
+6030	de pointe	adj	B2	sciences	cutting-edge
+5476	électron	n	C1	sciences	electron
+5488	déboguer	v	C1	sciences	to debug
+5500	cybersécurité	n	C1	sciences	cybersecurity
+5507	frottement	n	C1	sciences	friction
+5516	percée, avancée	n	C1	sciences	breakthrough
+5541	taille de l'échantillon	n	C1	sciences	sample size
+5557	groupe témoin	n	C1	sciences	control group
+5563	botaniste	n	C1	sciences	botanist
+5566	magnétisme	n	C1	sciences	magnetism
+5569	neutron	n	C1	sciences	neutron
+5572	chromosome	n	C1	sciences	chromosome
+5579	catalyseur	n	C1	sciences	catalyst
+5587	réfraction	n	C1	sciences	refraction
+5590	relativité	n	C1	sciences	relativity
+5603	nanotechnologie	n	C1	sciences	nanotechnology
+5606	clonage	n	C1	sciences	cloning
+5613	lauréat	n	C1	sciences	laureate
+5619	sciences de la vie	n	C1	sciences	life sciences
+5636	compression	n	C1	sciences	compression
+5642	gravitation	n	C1	sciences	gravitation
+5650	micro-organisme	n	C1	sciences	microorganism
+5655	radium	n	C1	sciences	radium
+5661	moléculaire	adj	C1	sciences	molecular
+5665	silicium	n	C1	sciences	silicon
+5668	binaire	adj	C1	sciences	binary
+5671	cellulaire	adj	C1	sciences	cellular
+5674	calcium	n	C1	sciences	calcium
+5677	nickel	n	C1	sciences	nickel
+5681	neuronal	adj	C1	sciences	neural
+5685	hydraulique	adj	C1	sciences	hydraulic
+5690	oxyde	n	C1	sciences	oxide
+5695	traceur, outil de suivi	n	C1	sciences	tracker
+5701	potassium	n	C1	sciences	potassium
+5704	planétaire	adj	C1	sciences	planetary
+5712	magnésium	n	C1	sciences	magnesium
+5719	connecteur	n	C1	sciences	connector
+5724	chlore	n	C1	sciences	chlorine
+5740	spécimen, échantillon	n	C1	sciences	specimen
+5744	magnétique	adj	C1	sciences	magnetic
+5747	numériser	v	C1	sciences	to digitise
+5780	ultraviolet	adj	C1	sciences	ultraviolet
+5818	équivalence	n	C1	sciences	equivalence
+5823	naturaliste	n	C1	sciences	naturalist
+5831	extraterrestre	adj	C1	sciences	extraterrestrial
+5841	lubrifiant	n	C1	sciences	lubricant
+5846	métamorphose	n	C1	sciences	metamorphosis
+5854	hexagonal	adj	C1	sciences	hexagonal
+5864	semé	adj	C1	sciences	sown
+5877	octogone	n	C1	sciences	octagon
+5917	superordinateur	n	C1	sciences	supercomputer
+5924	étamine	n	C1	sciences	stamen
+5929	symbiose	n	C1	sciences	symbiosis
+5934	ion	n	C1	sciences	ion
+5938	liaison ionique	n	C1	sciences	ionic bond
+5942	ampère	n	C1	sciences	ampere
+5947	fusion nucléaire	n	C1	sciences	nuclear fusion
+5954	biomédical	adj	C1	sciences	biomedical
+5959	directionnel	adj	C1	sciences	directional
+5975	cyclique	adj	C1	sciences	cyclic
+5991	conique	adj	C1	sciences	conical
+6017	équation du second degré	n	C1	sciences	quadratic equation
+6026	bionique	adj	C1	sciences	bionic
+5542	évaluation par les pairs	n	C2	sciences	peer review
+5697	informatique, computationnel	adj	C2	sciences	computational
+5710	galactique	adj	C2	sciences	galactic
+5721	piston	n	C2	sciences	piston
+5730	silicone	n	C2	sciences	silicone
+5735	compilateur	n	C2	sciences	compiler
+5743	récessif	adj	C2	sciences	recessive
+5753	anthropologique	adj	C2	sciences	anthropological
+5758	corrélation	n	C2	sciences	correlation
+5763	cinétique	adj	C2	sciences	kinetic
+5768	cognitif	adj	C2	sciences	cognitive
+5773	graphite	n	C2	sciences	graphite
+5779	microbien	adj	C2	sciences	microbial
+5785	sonar	n	C2	sciences	sonar
+5791	entropie	n	C2	sciences	entropy
+5796	microbiologie	n	C2	sciences	microbiology
+5803	embryonnaire	adj	C2	sciences	embryonic
+5808	biochimique	adj	C2	sciences	biochemical
+5813	iode	n	C2	sciences	iodine

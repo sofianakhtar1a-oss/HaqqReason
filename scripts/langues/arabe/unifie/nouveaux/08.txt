@@ -1,0 +1,362 @@
+4632 | metiers | مُتَمَرِّنٌ | apprenti | n | B1 | mutamarrin | مُتَمَرِّنُونَ | يَعْمَلُ الْمُتَمَرِّنُ مَعَ النَّجَّارِ كُلَّ يَوْمٍ. | L'apprenti travaille avec le menuisier chaque jour.
+4633 | metiers | رَائِدُ فَضَاءٍ | astronaute | n | B1 | rāʾid faḍāʾ | رُوَّادُ فَضَاءٍ | حَلَمَ الطِّفْلُ بِأَنْ يَصِيرَ رَائِدَ فَضَاءٍ. | L'enfant a rêvé de devenir astronaute.
+4635 | metiers | مُرَبِّيَةٌ | nounou, gouvernante d'enfants | n | B1 | murabbiya | مُرَبِّيَاتٌ | تَعْتَنِي الْمُرَبِّيَةُ بِالطِّفْلِ الصَّغِيرِ. | La nounou s'occupe du petit enfant.
+4652 | metiers | مُتَدَرِّبٌ | stagiaire | n | B1 | mutadarrib | مُتَدَرِّبُونَ | يَتَعَلَّمُ الْمُتَدَرِّبُ فِي الشَّرِكَةِ. | Le stagiaire apprend dans l'entreprise.
+4672 | metiers | سِكْرِتِيرٌ | secrétaire | n | B1 | sikritīr | سِكْرِتِيرُونَ | يُنَظِّمُ السِّكْرِتِيرُ مَوَاعِيدَ الْمُدِيرِ. | Le secrétaire organise les rendez-vous du directeur.
+4673 | metiers | عَامِلُ بِنَاءٍ | ouvrier du bâtiment | n | B1 | ʿāmil bināʾ | عُمَّالُ بِنَاءٍ | يَعْمَلُ عَامِلُ الْبِنَاءِ فِي الْحَرِّ طَوِيلًا. | L'ouvrier du bâtiment travaille longtemps dans la chaleur.
+4683 | metiers | مُطَوِّرُ مَوَاقِعَ | développeur de sites web | n | B1 | muṭawwir mawāqiʿ | مُطَوِّرُو مَوَاقِعَ | يَعْمَلُ مُطَوِّرُ الْمَوَاقِعِ عَلَى صَفْحَةٍ جَدِيدَةٍ. | Le développeur de sites web travaille sur une nouvelle page.
+4723 | metiers | مُصَمِّمُ مَوَاقِعَ | concepteur de sites web | n | B1 | muṣammim mawāqiʿ | مُصَمِّمُو مَوَاقِعَ | اِخْتَارَ مُصَمِّمُ الْمَوَاقِعِ أَلْوَانًا هَادِئَةً. | Le concepteur de sites web a choisi des couleurs calmes.
+4724 | metiers | مُطَوِّرُ بَرَامِجَ | développeur informatique | n | B1 | muṭawwir barāmij | مُطَوِّرُو بَرَامِجَ | كَتَبَ مُطَوِّرُ الْبَرَامِجِ تَطْبِيقًا جَدِيدًا. | Le développeur a écrit une nouvelle application.
+4693 | metiers | حَلْوَانِيٌّ | confiseur, pâtissier | n | B1 | ḥalwānī | حَلْوَانِيُّونَ | يَصْنَعُ الْحَلْوَانِيُّ حَلَوِيَّاتٍ لَذِيذَةً. | Le confiseur fabrique de délicieuses sucreries.
+4694 | metiers | رَجُلُ أَمْنٍ | agent de sécurité | n | B1 | rajul amn | رِجَالُ أَمْنٍ | يَقِفُ رَجُلُ الْأَمْنِ عِنْدَ بَابِ الْمَصْرِفِ. | L'agent de sécurité se tient à la porte de la banque.
+4696 | metiers | مُضِيفَةُ طَيَرَانٍ | hôtesse de l'air | n | B1 | muḍīfa ṭayarān | مُضِيفَاتُ طَيَرَانٍ | رَحَّبَتْ مُضِيفَةُ الطَّيَرَانِ بِالرُّكَّابِ. | L'hôtesse de l'air a accueilli les passagers.
+4697 | metiers | مُضِيفُ طَيَرَانٍ | steward | n | B1 | muḍīf ṭayarān | مُضِيفُو طَيَرَانٍ | يُقَدِّمُ مُضِيفُ الطَّيَرَانِ الْعَصِيرَ لِلرُّكَّابِ. | Le steward sert du jus aux passagers.
+4708 | metiers | فَنِّيٌّ | technicien | n | B1 | fannī | فَنِّيُّونَ | جَاءَ الْفَنِّيُّ لِإِصْلَاحِ الْجِهَازِ. | Le technicien est venu réparer l'appareil.
+4734 | metiers | مُسَاعِدُ تَمْرِيضٍ | aide-soignant | n | B1 | musāʿid tamrīḍ | مُسَاعِدُو تَمْرِيضٍ | يُسَاعِدُ مُسَاعِدُ التَّمْرِيضِ الْمَرْضَى فِي الْمُسْتَشْفَى. | L'aide-soignant aide les malades à l'hôpital.
+4736 | metiers | مُدَرِّبُ لِيَاقَةٍ | moniteur de fitness | n | B1 | mudarrib liyāqa | مُدَرِّبُو لِيَاقَةٍ | يُعَلِّمُنَا مُدَرِّبُ اللِّيَاقَةِ تَمَارِينَ جَدِيدَةً. | Le moniteur de fitness nous apprend de nouveaux exercices.
+4742 | metiers | أَمِينُ مَخْزَنٍ | magasinier | n | B1 | amīn makhzan | أُمَنَاءُ مَخَازِنَ | يُسَجِّلُ أَمِينُ الْمَخْزَنِ الْبَضَائِعَ الْجَدِيدَةَ. | Le magasinier enregistre les nouvelles marchandises.
+4675 | metiers | إِسْكَافِيٌّ | cordonnier | n | B2 | iskāfī | إِسْكَافِيُّونَ | يُصْلِحُ الْإِسْكَافِيُّ الْحِذَاءَ الْقَدِيمَ. | Le cordonnier répare la vieille chaussure.
+4637 | metiers | مُهَنْدِسٌ مِعْمَارِيٌّ | architecte | n | B2 | muhandis miʿmārī | مُهَنْدِسُونَ مِعْمَارِيُّونَ | صَمَّمَ الْمُهَنْدِسُ الْمِعْمَارِيُّ بَيْتًا جَمِيلًا. | L'architecte a conçu une belle maison.
+4638 | metiers | لَحَّامٌ | soudeur (boucher dans certains pays) | n | B2 | laḥḥām | لَحَّامُونَ | يَعْمَلُ اللَّحَّامُ فِي الْمَصْنَعِ عَلَى الْحَدِيدِ. | Le soudeur travaille le fer à l'usine.
+4641 | metiers | أَمِينُ مَكْتَبَةٍ | bibliothécaire | n | B2 | amīn maktaba | أُمَنَاءُ مَكْتَبَاتٍ | تَسْأَلُ الطَّالِبَةُ أَمِينَ الْمَكْتَبَةِ عَنْ كِتَابٍ. | L'étudiante interroge le bibliothécaire au sujet d'un livre.
+4642 | metiers | جَرَّاحٌ | chirurgien | n | B2 | jarrāḥ | جَرَّاحُونَ | أَجْرَى الْجَرَّاحُ عَمَلِيَّةً نَاجِحَةً. | Le chirurgien a pratiqué une opération réussie.
+4643 | metiers | عَالِمُ نَفْسٍ | psychologue | n | B2 | ʿālim nafs | عُلَمَاءُ نَفْسٍ | يُسَاعِدُ عَالِمُ النَّفْسِ مَرْضَاهُ عَلَى الْكَلَامِ. | Le psychologue aide ses patients à parler.
+4644 | metiers | أَخِصَّائِيُّ عِلَاجٍ طَبِيعِيٍّ | kinésithérapeute | n | B2 | akhiṣṣāʾī ʿilāj ṭabīʿī | أَخِصَّائِيُّو عِلَاجٍ طَبِيعِيٍّ | عَالَجَنِي أَخِصَّائِيُّ الْعِلَاجِ الطَّبِيعِيِّ مِنْ أَلَمِ الظَّهْرِ. | Le kinésithérapeute m'a soigné d'un mal de dos.
+4646 | metiers | خَبِيرٌ اِقْتِصَادِيٌّ | économiste | n | B2 | khabīr iqtiṣādī | خُبَرَاءُ اِقْتِصَادِيُّونَ | يَتَوَقَّعُ الْخَبِيرُ الِاقْتِصَادِيُّ ارْتِفَاعَ الْأَسْعَارِ. | L'économiste prévoit une hausse des prix.
+4648 | metiers | حَارِسٌ شَخْصِيٌّ | garde du corps | n | B2 | ḥāris shakhṣī | حُرَّاسٌ شَخْصِيُّونَ | يَمْشِي الْحَارِسُ الشَّخْصِيُّ بِجَانِبِ الْوَزِيرِ. | Le garde du corps marche à côté du ministre.
+4669 | metiers | مُشْرِفٌ | superviseur | n | B2 | mushrif | مُشْرِفُونَ | يُرَاجِعُ الْمُشْرِفُ عَمَلَ الْمُوَظَّفِينَ. | Le superviseur contrôle le travail des employés.
+4671 | metiers | حَارِسُ غَابَةٍ | garde forestier | n | B2 | ḥāris ghāba | حُرَّاسُ غَابَاتٍ | يَحْمِي حَارِسُ الْغَابَةِ الْأَشْجَارَ مِنَ الْحَرِيقِ. | Le garde forestier protège les arbres de l'incendie.
+4677 | metiers | فَخَّارِيٌّ | potier | n | B2 | fakhkhārī | فَخَّارِيُّونَ | صَنَعَ الْفَخَّارِيُّ جَرَّةً مِنَ الطِّينِ. | Le potier a fabriqué une jarre en argile.
+4688 | metiers | وَسِيطُ عَقَارَاتٍ | agent immobilier | n | B2 | wasīṭ ʿaqārāt | وُسَطَاءُ عَقَارَاتٍ | اِشْتَرَيْنَا الشَّقَّةَ عَنْ طَرِيقِ وَسِيطِ عَقَارَاتٍ. | Nous avons acheté l'appartement par un agent immobilier.
+4689 | metiers | وَكِيلُ تَأْمِينٍ | agent d'assurances | n | B2 | wakīl taʾmīn | وُكَلَاءُ تَأْمِينٍ | شَرَحَ لَنَا وَكِيلُ التَّأْمِينِ شُرُوطَ الْعَقْدِ. | L'agent d'assurances nous a expliqué les conditions du contrat.
+4695 | metiers | مُوَظَّفُ جَمَارِكَ | douanier | n | B2 | muwaẓẓaf jamārik | مُوَظَّفُو جَمَارِكَ | فَتَّشَ مُوَظَّفُ الْجَمَارِكِ الْحَقَائِبَ. | Le douanier a fouillé les bagages.
+4710 | travail | مُسَمًّى وَظِيفِيٌّ | intitulé de poste | n | B2 | musammā waẓīfī | مُسَمَّيَاتٌ وَظِيفِيَّةٌ | مَا الْمُسَمَّى الْوَظِيفِيُّ لِعَمَلِكَ؟ | Quel est l'intitulé de ton poste ?
+4715 | travail | رِضًا وَظِيفِيٌّ | satisfaction au travail | n | B2 | riḍā waẓīfī | - | يَزِيدُ الرَّاتِبُ الْجَيِّدُ مِنَ الرِّضَا الْوَظِيفِيِّ. | Un bon salaire accroît la satisfaction au travail.
+4719 | metiers | مُنَسِّقُ حَدَائِقَ | paysagiste | n | B2 | munassiq ḥadāʾiq | مُنَسِّقُو حَدَائِقَ | رَسَمَ مُنَسِّقُ الْحَدَائِقِ خُطَّةً لِلْبُسْتَانِ. | Le paysagiste a dessiné un plan pour le verger.
+4721 | metiers | مُهَنْدِسٌ مَدَنِيٌّ | ingénieur en génie civil | n | B2 | muhandis madanī | مُهَنْدِسُونَ مَدَنِيُّونَ | يُشْرِفُ الْمُهَنْدِسُ الْمَدَنِيُّ عَلَى بِنَاءِ الْجِسْرِ. | L'ingénieur civil supervise la construction du pont.
+4726 | metiers | مُحَلِّلُ بَيَانَاتٍ | analyste de données | n | B2 | muḥallil bayānāt | مُحَلِّلُو بَيَانَاتٍ | يَدْرُسُ مُحَلِّلُ الْبَيَانَاتِ أَرْقَامَ الْمَبِيعَاتِ. | L'analyste de données étudie les chiffres des ventes.
+4728 | metiers | مُسْتَشَارٌ مَالِيٌّ | conseiller financier | n | B2 | mustashār mālī | مُسْتَشَارُونَ مَالِيُّونَ | نَصَحَنِي الْمُسْتَشَارُ الْمَالِيُّ بِأَنْ أَدَّخِرَ. | Le conseiller financier m'a conseillé d'épargner.
+4730 | metiers | مُرَاقِبٌ جَوِّيٌّ | contrôleur aérien | n | B2 | murāqib jawwī | مُرَاقِبُونَ جَوِّيُّونَ | يُوَجِّهُ الْمُرَاقِبُ الْجَوِّيُّ الطَّائِرَاتِ مِنَ الْبُرْجِ. | Le contrôleur aérien guide les avions depuis la tour.
+4741 | metiers | مُدِيرُ مَوَارِدَ بَشَرِيَّةٍ | responsable des ressources humaines | n | B2 | mudīr mawārid bashariyya | مُدِيرُو مَوَارِدَ بَشَرِيَّةٍ | قَابَلْتُ مُدِيرَ الْمَوَارِدِ الْبَشَرِيَّةِ أَمْسِ. | J'ai rencontré hier le responsable des ressources humaines.
+4745 | metiers | نَسَّاجٌ | tisserand | n | B2 | nassāj | نَسَّاجُونَ | يَنْسِجُ النَّسَّاجُ الصُّوفَ عَلَى النَّوْلِ. | Le tisserand tisse la laine sur le métier.
+4751 | metiers | أَخِصَّائِيُّ تَغْذِيَةٍ | diététicien, nutritionniste | n | B2 | akhiṣṣāʾī taghdhiya | أَخِصَّائِيُّو تَغْذِيَةٍ | وَضَعَ لِي أَخِصَّائِيُّ التَّغْذِيَةِ نِظَامًا غِذَائِيًّا. | Le diététicien m'a établi un régime alimentaire.
+4753 | metiers | أَخِصَّائِيُّ نُطْقٍ | orthophoniste | n | B2 | akhiṣṣāʾī nuṭq | أَخِصَّائِيُّو نُطْقٍ | يُعَلِّمُ أَخِصَّائِيُّ النُّطْقِ الطِّفْلَ حَرْفَ الرَّاءِ. | L'orthophoniste apprend à l'enfant à prononcer la lettre « r ».
+4764 | metiers | فَنِّيُّ مُخْتَبَرٍ | technicien de laboratoire | n | B2 | fannī mukhtabar | فَنِّيُّو مُخْتَبَرٍ | يَفْحَصُ فَنِّيُّ الْمُخْتَبَرِ عَيِّنَةَ الدَّمِ. | Le technicien de laboratoire analyse l'échantillon de sang.
+4765 | metiers | مُهَنْدِسُ صَوْتٍ | ingénieur du son | n | B2 | muhandis ṣawt | مُهَنْدِسُو صَوْتٍ | يُسَجِّلُ مُهَنْدِسُ الصَّوْتِ الْأُغْنِيَةَ فِي الِاسْتُودْيُو. | L'ingénieur du son enregistre la chanson au studio.
+4781 | metiers | مُدِيرُ مَشْرُوعٍ | chef de projet | n | B2 | mudīr mashrūʿ | مُدِيرُو مَشَارِيعَ | يَجْتَمِعُ مُدِيرُ الْمَشْرُوعِ بِالْفَرِيقِ كُلَّ أُسْبُوعٍ. | Le chef de projet réunit l'équipe chaque semaine.
+4785 | metiers | رَئِيسُ عُمَّالٍ | contremaître | n | B2 | raʾīs ʿummāl | رُؤَسَاءُ عُمَّالٍ | يُوَزِّعُ رَئِيسُ الْعُمَّالِ الْمَهَامَّ عَلَى الْجَمِيعِ. | Le contremaître répartit les tâches entre tous.
+4786 | metiers | مُدَلِّكٌ | masseur | n | B2 | mudallik | مُدَلِّكُونَ | ذَهَبَ اللَّاعِبُ إِلَى الْمُدَلِّكِ بَعْدَ الْمُبَارَاةِ. | Le joueur est allé chez le masseur après le match.
+4789 | metiers | مُصَفِّفُ شَعْرٍ | coiffeur, styliste capillaire | n | B2 | muṣaffif shaʿr | مُصَفِّفُو شَعْرٍ | صَفَّفَ مُصَفِّفُ الشَّعْرِ شَعْرَ الْعَرُوسِ. | Le coiffeur a coiffé la mariée.
+4790 | metiers | إِسْمَنْتٌ | ciment | n | B2 | ismant | - | يَخْلِطُ الْعَامِلُ الْإِسْمَنْتَ بِالرَّمْلِ وَالْمَاءِ. | L'ouvrier mélange le ciment avec le sable et l'eau.
+4808 | metiers | صُنْدُوقُ أَدَوَاتٍ | boîte à outils | n | B2 | ṣundūq adawāt | صَنَادِيقُ أَدَوَاتٍ | وَضَعَ الْعَامِلُ الْمِطْرَقَةَ فِي صُنْدُوقِ الْأَدَوَاتِ. | L'ouvrier a mis le marteau dans la boîte à outils.
+4814 | metiers | بَائِعُ كُتُبٍ | libraire | n | B2 | bāʾiʿ kutub | بَائِعُو كُتُبٍ | يَعْرِفُ بَائِعُ الْكُتُبِ كُلَّ كِتَابٍ فِي مَكْتَبَتِهِ. | Le libraire connaît chaque livre de sa librairie.
+4823 | metiers | مُلَازِمٌ | lieutenant | n | B2 | mulāzim | مُلَازِمُونَ | رَفَعَ الْمُلَازِمُ يَدَهُ لِلتَّحِيَّةِ. | Le lieutenant a levé la main pour le salut.
+4825 | metiers | عَقِيدٌ | colonel | n | B2 | ʿaqīd | عُقَدَاءُ | أَصْدَرَ الْعَقِيدُ أَمْرًا إِلَى الْجُنُودِ. | Le colonel a donné un ordre aux soldats.
+4847 | metiers | عَامِلُ مَنْجَمٍ | mineur | n | B2 | ʿāmil manjam | عُمَّالُ مَنَاجِمَ | يَنْزِلُ عَامِلُ الْمَنْجَمِ إِلَى أَعْمَاقِ الْأَرْضِ. | Le mineur descend dans les profondeurs de la terre.
+4653 | metiers | عَالِمُ آثَارٍ | archéologue | n | C1 | ʿālim āthār | عُلَمَاءُ آثَارٍ | اِكْتَشَفَ عَالِمُ الْآثَارِ مَدِينَةً قَدِيمَةً. | L'archéologue a découvert une ancienne cité.
+4687 | metiers | رَئِيسُ تَحْرِيرٍ | rédacteur en chef | n | C1 | raʾīs taḥrīr | رُؤَسَاءُ تَحْرِيرٍ | قَرَأَ رَئِيسُ التَّحْرِيرِ الْمَقَالَ قَبْلَ نَشْرِهِ. | Le rédacteur en chef a lu l'article avant sa publication.
+4757 | metiers | طَبِيبُ عُيُونٍ | ophtalmologiste | n | C1 | ṭabīb ʿuyūn | أَطِبَّاءُ عُيُونٍ | فَحَصَ طَبِيبُ الْعُيُونِ بَصَرِي. | L'ophtalmologiste a examiné ma vue.
+4792 | metiers | إِسْفَلْتٌ | asphalte, bitume | n | C1 | isfalt | - | يُغَطِّي الْعُمَّالُ الشَّارِعَ بِالْإِسْفَلْتِ. | Les ouvriers recouvrent la rue d'asphalte.
+4818 | metiers | جَرَّاحُ أَعْصَابٍ | neurochirurgien | n | C2 | jarrāḥ aʿṣāb | جَرَّاحُو أَعْصَابٍ | يَعْمَلُ جَرَّاحُ الْأَعْصَابِ سَاعَاتٍ طَوِيلَةً فِي الْعَمَلِيَّةِ. | Le neurochirurgien opère de longues heures.
+8634 | loisirs | اِلْتَقَطَ صُورَةً | prendre une photo | expr | A1 | iltaqaṭa ṣūra | - | اِلْتَقَطَتْ أُمِّي صُورَةً لِلْبَحْرِ. | Ma mère a pris une photo de la mer.
+8649 | loisirs | اِسْتَمْتَعَ | prendre plaisir, profiter (de) | v | A1 | istamtaʿa | يَسْتَمْتِعُ · اِسْتِمْتَاعٌ | اِسْتَمْتَعَ الْأَطْفَالُ بِاللَّعِبِ فِي الْحَدِيقَةِ. | Les enfants ont pris plaisir à jouer dans le jardin.
+8671 | loisirs | رَقْصٌ | danse | n | A1 | raqṣ | - | تُحِبُّ الْفَتَاةُ الرَّقْصَ الشَّعْبِيَّ. | La fille aime la danse folklorique.
+8852 | loisirs | قَضَى وَقْتًا مُمْتِعًا | passer un bon moment | expr | A1 | qaḍā waqtan mumtiʿan | - | قَضَيْنَا وَقْتًا مُمْتِعًا فِي الرِّحْلَةِ. | Nous avons passé un bon moment pendant l'excursion.
+8558 | loisirs | اِسْتَرْخَى | se détendre, se relâcher | v | A2 | istarkhā | يَسْتَرْخِي · اِسْتِرْخَاءٌ | اِسْتَرْخَى الْأَبُ عَلَى الْأَرِيكَةِ بَعْدَ الْعَمَلِ. | Le père s'est détendu sur le canapé après le travail.
+8561 | sport | رِيَاضِيٌّ | athlète, sportif | n | A2 | riyāḍī | رِيَاضِيُّونَ | الرِّيَاضِيُّ يَتَدَرَّبُ كُلَّ صَبَاحٍ. | Le sportif s'entraîne chaque matin.
+8565 | sport | هَرْوَلَ | trottiner, faire du jogging | v | A2 | harwala | يُهَرْوِلُ · هَرْوَلَةٌ | يُهَرْوِلُ جَدِّي فِي الْحَدِيقَةِ كُلَّ صَبَاحٍ. | Mon grand-père fait son jogging dans le jardin chaque matin.
+8566 | sport | رَكِبَ دَرَّاجَةً | faire du vélo | expr | A2 | rakiba darrāja | - | رَكِبَ الْوَلَدُ دَرَّاجَتَهُ حَوْلَ الْحَيِّ. | Le garçon a fait du vélo autour du quartier.
+8568 | sport | تَسَلَّقَ | grimper, escalader | v | A2 | tasallaqa | يَتَسَلَّقُ · تَسَلُّقٌ | تَسَلَّقَ الْوَلَدُ الشَّجَرَةَ بِسُرْعَةٍ. | Le garçon a grimpé à l'arbre rapidement.
+8617 | loisirs | قُرْصٌ طَائِرٌ | frisbee | n | A2 | qurṣ ṭāʾir | أَقْرَاصٌ طَائِرَةٌ | رَمَى الْوَلَدُ الْقُرْصَ الطَّائِرَ إِلَى صَدِيقِهِ. | Le garçon a lancé le frisbee à son ami.
+8619 | sport | لَوْحُ تَزَلُّجٍ | skateboard, planche à roulettes | n | A2 | lawḥ tazalluj | أَلْوَاحُ تَزَلُّجٍ | يَقِفُ الْوَلَدُ عَلَى لَوْحِ التَّزَلُّجِ. | Le garçon se tient sur le skateboard.
+8622 | loisirs | تَلْوِينٌ | coloriage | n | A2 | talwīn | - | يُحِبُّ الطِّفْلُ التَّلْوِينَ بِالْأَقْلَامِ الْمُلَوَّنَةِ. | L'enfant aime colorier avec des crayons de couleur.
+8820 | loisirs | كِتَابُ تَلْوِينٍ | livre de coloriage | n | A2 | kitāb talwīn | كُتُبُ تَلْوِينٍ | اِشْتَرَى لِي أَبِي كِتَابَ تَلْوِينٍ. | Mon père m'a acheté un livre de coloriage.
+8625 | loisirs | حِيَاكَةٌ | tricot, tissage | n | A2 | ḥiyāka | - | تَتَعَلَّمُ الْفَتَاةُ الْحِيَاكَةَ مِنْ جَدَّتِهَا. | La fille apprend le tricot auprès de sa grand-mère.
+8626 | loisirs | مَدِينَةُ أَلْعَابٍ | parc d'attractions | n | A2 | madīna alʿāb | مُدُنُ أَلْعَابٍ | ذَهَبْنَا إِلَى مَدِينَةِ الْأَلْعَابِ يَوْمَ الْعُطْلَةِ. | Nous sommes allés au parc d'attractions le jour de congé.
+8631 | loisirs | بُسْتَنَةٌ | jardinage | n | A2 | bustana | - | تُحِبُّ جَدَّتِي الْبُسْتَنَةَ فِي الْفِنَاءِ. | Ma grand-mère aime jardiner dans la cour.
+8633 | loisirs | دَرْسُ طَبْخٍ | cours de cuisine | n | A2 | dars ṭabkh | دُرُوسُ طَبْخٍ | حَضَرَتْ أُمِّي دَرْسَ الطَّبْخِ أَمْسِ. | Ma mère a assisté hier au cours de cuisine.
+8645 | loisirs | رِحْلَةُ يَوْمٍ | excursion d'une journée | n | A2 | riḥla yawm | رِحْلَاتُ يَوْمٍ | قُمْنَا بِرِحْلَةِ يَوْمٍ إِلَى الْجَبَلِ. | Nous avons fait une excursion d'une journée à la montagne.
+8659 | loisirs | طَائِرَةٌ وَرَقِيَّةٌ | cerf-volant | n | A2 | ṭāʾira waraqiyya | طَائِرَاتٌ وَرَقِيَّةٌ | أَطْلَقَ الطِّفْلُ طَائِرَتَهُ الْوَرَقِيَّةَ فِي الرِّيحِ. | L'enfant a lancé son cerf-volant dans le vent.
+8673 | loisirs | نَادِي قِرَاءَةٍ | club de lecture | n | A2 | nādī qirāʾa | نَوَادِي قِرَاءَةٍ | اِنْضَمَّتْ أُخْتِي إِلَى نَادِي الْقِرَاءَةِ فِي الْمَدْرَسَةِ. | Ma sœur a rejoint le club de lecture de l'école.
+8688 | loisirs | دَوَّارَةٌ | manège | n | A2 | dawwāra | دَوَّارَاتٌ | يَرْكَبُ الْأَطْفَالُ الدَّوَّارَةَ فِي مَدِينَةِ الْأَلْعَابِ. | Les enfants montent sur le manège au parc d'attractions.
+8711 | loisirs | قِصَّةٌ مُصَوَّرَةٌ | bande dessinée | n | A2 | qiṣṣa muṣawwara | قِصَصٌ مُصَوَّرَةٌ | يَقْرَأُ أَخِي قِصَّةً مُصَوَّرَةً قَبْلَ النَّوْمِ. | Mon frère lit une bande dessinée avant de dormir.
+8714 | loisirs | رُسُومٌ مُتَحَرِّكَةٌ | dessin animé | n | A2 | rusūm mutaḥarrika | - | يُشَاهِدُ الْأَطْفَالُ الرُّسُومَ الْمُتَحَرِّكَةَ بَعْدَ الظُّهْرِ. | Les enfants regardent les dessins animés l'après-midi.
+8819 | loisirs | صَفٌّ أَمَامِيٌّ | premier rang | n | A2 | ṣaff amāmī | صُفُوفٌ أَمَامِيَّةٌ | جَلَسْنَا فِي الصَّفِّ الْأَمَامِيِّ. | Nous nous sommes assis au premier rang.
+8821 | loisirs | شَبَكَةُ صَيْدٍ | filet de pêche | n | A2 | shabaka ṣayd | شِبَاكُ صَيْدٍ | نَشَرَ الصَّيَّادُ شَبَكَةَ الصَّيْدِ فِي الْبَحْرِ. | Le pêcheur a étendu son filet de pêche dans la mer.
+8829 | loisirs | لُعْبَةٌ مَحْشُوَّةٌ | peluche | n | A2 | luʿba maḥshuwwa | لُعَبٌ مَحْشُوَّةٌ | تَنَامُ الْبِنْتُ وَمَعَهَا لُعْبَةٌ مَحْشُوَّةٌ. | La fillette dort avec une peluche.
+8831 | loisirs | صُنْدُوقُ أَلْعَابٍ | coffre à jouets | n | A2 | ṣundūq alʿāb | صَنَادِيقُ أَلْعَابٍ | وَضَعَ الطِّفْلُ الدُّمْيَةَ فِي صُنْدُوقِ الْأَلْعَابِ. | L'enfant a mis la poupée dans le coffre à jouets.
+8832 | loisirs | بَيْتُ دُمًى | maison de poupée | n | A2 | bayt dumā | بُيُوتُ دُمًى | تَلْعَبُ الْبِنْتُ بِبَيْتِ الدُّمَى. | La fillette joue avec la maison de poupée.
+8835 | loisirs | صَلْصَالٌ | pâte à modeler, argile | n | A2 | ṣalṣāl | - | يُشَكِّلُ الطِّفْلُ أَشْكَالًا مُخْتَلِفَةً مِنَ الصَّلْصَالِ. | L'enfant modèle différentes formes avec de la pâte à modeler.
+8838 | loisirs | كِتَابٌ مُصَوَّرٌ | album illustré | n | A2 | kitāb muṣawwar | كُتُبٌ مُصَوَّرَةٌ | تُحِبُّ الطِّفْلَةُ الْكِتَابَ الْمُصَوَّرَ. | La petite fille aime l'album illustré.
+8853 | loisirs | رَوَى نُكْتَةً | raconter une blague | expr | A2 | rawā nukta | - | رَوَى الْأُسْتَاذُ نُكْتَةً مُضْحِكَةً. | Le professeur a raconté une blague drôle.
+8857 | loisirs | قَصَّ قِصَّةً | raconter une histoire | expr | A2 | qaṣṣa qiṣṣa | - | تَقُصُّ الْجَدَّةُ قِصَّةً لِلْأَحْفَادِ كُلَّ لَيْلَةٍ. | La grand-mère raconte une histoire à ses petits-enfants chaque soir.
+8866 | loisirs | آلَةُ خِيَاطَةٍ | machine à coudre | n | A2 | āla khiyāṭa | آلَاتُ خِيَاطَةٍ | تَخِيطُ أُمِّي الْقُمَاشَ بِآلَةِ الْخِيَاطَةِ. | Ma mère coud le tissu avec la machine à coudre.
+8564 | sport | مَارَاثُونٌ | marathon | n | B1 | mārāthūn | - | يَسْتَعِدُّ أَخِي لِسِبَاقِ الْمَارَاثُونِ. | Mon frère se prépare à la course du marathon.
+8954 | sport | رُكُوبُ الْأَمْوَاجِ | surf | n | A2 | rukūb al-amwāj | - | يُحِبُّ سَالِمٌ رُكُوبَ الْأَمْوَاجِ فِي الصَّيْفِ. | Sālim aime le surf en été.
+8576 | loisirs | لُعْبَةٌ لَوْحِيَّةٌ | jeu de société (de plateau) | n | B1 | luʿba lawḥiyya | أَلْعَابٌ لَوْحِيَّةٌ | نَلْعَبُ لُعْبَةً لَوْحِيَّةً مَعَ الْعَائِلَةِ. | Nous jouons à un jeu de société en famille.
+8577 | loisirs | أُحْجِيَّةٌ | devinette, casse-tête | n | B1 | uḥjiyya | أَحَاجِيُّ | حَلَّ الطِّفْلُ الْأُحْجِيَّةَ بِسُرْعَةٍ. | L'enfant a résolu la devinette rapidement.
+8601 | sport | جَدَّفَ | ramer | v | B1 | jaddafa | يُجَدِّفُ · تَجْدِيفٌ | يُجَدِّفُ الصَّيَّادُ بِالْمِجْدَافِ فِي النَّهْرِ. | Le pêcheur rame avec l'aviron sur le fleuve.
+8607 | loisirs | تَرْفِيهٌ | divertissement | n | B1 | tarfīh | - | فِي هٰذِهِ الْمَدِينَةِ أَمَاكِنُ لِلتَّرْفِيهِ. | Dans cette ville il y a des lieux de divertissement.
+8654 | loisirs | مُسَلٍّ | divertissant, amusant | adj | B1 | musall | مُسَلِّيَةٌ · مُسَلُّونَ | هٰذَا الْكِتَابُ مُسَلٍّ لِلْأَطْفَالِ. | Ce livre est divertissant pour les enfants.
+8614 | loisirs | كَلِمَاتٌ مُتَقَاطِعَةٌ | mots croisés | n | B1 | kalimāt mutaqāṭiʿa | - | يَحُلُّ أَبِي الْكَلِمَاتِ الْمُتَقَاطِعَةَ كُلَّ صَبَاحٍ. | Mon père fait les mots croisés chaque matin.
+8618 | sport | رُكُوبُ الدَّرَّاجَاتِ | cyclisme | n | B1 | rukūb ad-darrājāt | - | رُكُوبُ الدَّرَّاجَاتِ رِيَاضَةٌ مُفِيدَةٌ لِلْقَلْبِ. | Le cyclisme est un sport bon pour le cœur.
+8632 | loisirs | أَشْغَالٌ يَدَوِيَّةٌ | bricolage, travaux manuels | n | B1 | ashghāl yadawiyya | - | يُحِبُّ جَدِّي الْأَشْغَالَ الْيَدَوِيَّةَ فِي وَقْتِ الْفَرَاغِ. | Mon grand-père aime les travaux manuels pendant son temps libre.
+8651 | loisirs | قَتَلَ الْوَقْتَ | tuer le temps | expr | B1 | qatala al-waqt | - | قَتَلَ الْمُسَافِرُ الْوَقْتَ بِقِرَاءَةِ كِتَابٍ. | Le voyageur a tué le temps en lisant un livre.
+8932 | sport | هَاوٍ | amateur | n | B1 | hāw | هُوَاةٌ | هُوَ لَاعِبٌ هَاوٍ يَلْعَبُ فِي نَادِي الْحَيِّ. | C'est un joueur amateur qui joue dans le club du quartier.
+8718 | loisirs | طَائِرَةٌ مُسَيَّرَةٌ | drone | n | B1 | ṭāʾira musayyara | طَائِرَاتٌ مُسَيَّرَةٌ | صَوَّرَ الْمُصَوِّرُ الْمَدِينَةَ بِطَائِرَةٍ مُسَيَّرَةٍ. | Le photographe a filmé la ville avec un drone.
+8802 | vetements | زِيٌّ تَنَكُّرِيٌّ | déguisement | n | B1 | ziyy tanakkurī | أَزْيَاءٌ تَنَكُّرِيَّةٌ | لَبِسَ الطِّفْلُ زِيًّا تَنَكُّرِيًّا فِي الْحَفْلَةِ. | L'enfant a porté un déguisement à la fête.
+8805 | loisirs | بِطَاقَةُ مُعَايَدَةٍ | carte de vœux | n | B1 | biṭāqa muʿāyada | بِطَاقَاتُ مُعَايَدَةٍ | أَرْسَلْتُ بِطَاقَةَ مُعَايَدَةٍ إِلَى جَدِّي بِمُنَاسَبَةِ الْعِيدِ. | J'ai envoyé une carte de vœux à mon grand-père pour la fête.
+8814 | loisirs | سُوقُ حِرَفٍ | marché artisanal | n | B1 | sūq ḥiraf | أَسْوَاقُ حِرَفٍ | اِشْتَرَيْنَا سَجَّادَةً مِنْ سُوقِ الْحِرَفِ. | Nous avons acheté un tapis au marché artisanal.
+8815 | loisirs | حَفْلٌ خَيْرِيٌّ | gala de bienfaisance | n | B1 | ḥafl khayrī | حَفَلَاتٌ خَيْرِيَّةٌ | جَمَعْنَا التَّبَرُّعَاتِ فِي حَفْلٍ خَيْرِيٍّ. | Nous avons collecté des dons lors d'un gala de bienfaisance.
+8839 | loisirs | أُنْشُودَةُ أَطْفَالٍ | comptine | n | B1 | unshūda aṭfāl | أَنَاشِيدُ أَطْفَالٍ | غَنَّتِ الْأُمُّ أُنْشُودَةَ أَطْفَالٍ لِابْنِهَا. | La mère a chanté une comptine à son fils.
+8851 | loisirs | أَقَامَ حَفْلَةً | organiser une fête | expr | B1 | aqāma ḥafla | - | أَقَامَ الطُّلَّابُ حَفْلَةً فِي نِهَايَةِ السَّنَةِ. | Les élèves ont organisé une fête en fin d'année.
+8864 | loisirs | فِي الْهَوَاءِ الطَّلْقِ | en plein air | adv | B1 | fī al-hawāʾ aṭ-ṭalq | - | نَأْكُلُ فِي الصَّيْفِ فِي الْهَوَاءِ الطَّلْقِ. | En été nous mangeons en plein air.
+8664 | metiers | نِجَارَةٌ | menuiserie, charpenterie | n | B2 | nijāra | - | تَعَلَّمَ نِجَارَةَ الْخَشَبِ مِنْ أَبِيهِ. | Il a appris la menuiserie du bois auprès de son père.
+8586 | loisirs | مَرْكَزٌ تَرْفِيهِيٌّ | centre de loisirs | n | B2 | markaz tarfīhī | مَرَاكِزُ تَرْفِيهِيَّةٌ | يَلْعَبُ الْأَطْفَالُ فِي الْمَرْكَزِ التَّرْفِيهِيِّ. | Les enfants jouent au centre de loisirs.
+8639 | loisirs | رَصْدُ النُّجُومِ | observation des étoiles | n | B2 | raṣd an-nujūm | - | يُحِبُّ جَدِّي رَصْدَ النُّجُومِ فِي اللَّيَالِي الصَّافِيَةِ. | Mon grand-père aime observer les étoiles par les nuits claires.
+8670 | loisirs | وَاقِعٌ اِفْتِرَاضِيٌّ | réalité virtuelle | n | B2 | wāqiʿ iftirāḍī | - | يُجَرِّبُ الطُّلَّابُ الْوَاقِعَ الِافْتِرَاضِيَّ فِي الْمُخْتَبَرِ. | Les étudiants essaient la réalité virtuelle au laboratoire.
+8672 | loisirs | عُضْوِيَّةٌ | adhésion, statut de membre | n | B2 | ʿuḍwiyya | عُضْوِيَّاتٌ | جَدَّدَ أَخِي عُضْوِيَّتَهُ فِي النَّادِي. | Mon frère a renouvelé son adhésion au club.
+8742 | loisirs | مَتَاهَةٌ | labyrinthe | n | B2 | matāha | مَتَاهَاتٌ | ضَاعَ الطِّفْلُ فِي مَتَاهَةِ الْحَدِيقَةِ. | L'enfant s'est perdu dans le labyrinthe du jardin.
+8752 | sport | فُرُوسِيَّةٌ | équitation | n | B2 | furūsiyya | - | تَعَلَّمَ الْفَتَى الْفُرُوسِيَّةَ فِي صِغَرِهِ. | Le garçon a appris l'équitation dans son enfance.
+8798 | loisirs | مِقْلَاعٌ | fronde, lance-pierre | n | B2 | miqlāʿ | مَقَالِيعُ | رَمَى الرَّاعِي الْحَجَرَ بِالْمِقْلَاعِ. | Le berger a lancé la pierre avec la fronde.
+8869 | loisirs | خِيَاطَةٌ | couture | n | B2 | khiyāṭa | - | تَتَعَلَّمُ الْفَتَاةُ الْخِيَاطَةَ فِي الْمَدْرَسَةِ. | La fille apprend la couture à l'école.
+8588 | sport | تَحَمُّلٌ | endurance | n | C1 | taḥammul | - | يَحْتَاجُ الْمَارَاثُونُ إِلَى تَحَمُّلٍ كَبِيرٍ. | Le marathon demande beaucoup d'endurance.
+8761 | loisirs | حَامِلٌ ثُلَاثِيٌّ | trépied | n | C1 | ḥāmil thulāthī | حَوَامِلُ ثُلَاثِيَّةٌ | وَضَعَ الْمُصَوِّرُ الْكَامِيرَا عَلَى حَامِلٍ ثُلَاثِيٍّ. | Le photographe a posé la caméra sur un trépied.
+9117 | sport | قَفْزٌ بِالْمِظَلَّاتِ | parachutisme | n | B1 | qafz bi-l-miẓallāt | - | الْقَفْزُ بِالْمِظَلَّاتِ رِيَاضَةٌ خَطِيرَةٌ. | Le parachutisme est un sport dangereux.
+8872 | sport | كُرَةُ سَلَّةٍ | basket-ball | n | A1 | kura salla | - | يَلْعَبُ أَخِي كُرَةَ السَّلَّةِ فِي النَّادِي. | Mon frère joue au basket-ball au club.
+8876 | sport | رَكْضٌ | course à pied | n | A1 | rakḍ | - | أُحِبُّ الرَّكْضَ فِي الصَّبَاحِ. | J'aime la course à pied le matin.
+8873 | sport | كُرَةٌ طَائِرَةٌ | volley-ball | n | A2 | kura ṭāʾira | - | تَلْعَبُ الْبَنَاتُ الْكُرَةَ الطَّائِرَةَ فِي الْفِنَاءِ. | Les filles jouent au volley-ball dans la cour.
+8874 | sport | رَجْبِي | rugby | n | A2 | rajbī | - | يَلْعَبُ الشَّبَابُ الرَّجْبِي فِي نِهَايَةِ الْأُسْبُوعِ. | Les jeunes jouent au rugby le week-end.
+8875 | sport | كُرَةُ يَدٍ | handball | n | A2 | kura yad | - | تَلْعَبُ أُخْتِي كُرَةَ الْيَدِ. | Ma sœur joue au handball.
+8877 | sport | مُلَاكَمَةٌ | boxe | n | A2 | mulākama | - | تَعَلَّمَ الْوَلَدُ الْمُلَاكَمَةَ فِي النَّادِي. | Le garçon a appris la boxe au club.
+8878 | sport | جُودُو | judo | n | A2 | jūdū | - | يَتَدَرَّبُ أَخِي عَلَى الْجُودُو. | Mon frère s'entraîne au judo.
+8881 | sport | جِمْبَازٌ | gymnastique | n | A2 | jimbāz | - | تَتَدَرَّبُ الْبِنْتُ عَلَى الْجِمْبَازِ مَرَّتَيْنِ فِي الْأُسْبُوعِ. | La fillette s'entraîne à la gymnastique deux fois par semaine.
+8885 | sport | كُرَةُ طَاوِلَةٍ | tennis de table | n | A2 | kura ṭāwila | - | يَلْعَبُ عَمِّي كُرَةَ الطَّاوِلَةِ بِمَهَارَةٍ. | Mon oncle joue au tennis de table avec habileté.
+8886 | sport | رِيشَةٌ طَائِرَةٌ | badminton | n | A2 | rīsha ṭāʾira | - | نَلْعَبُ الرِّيشَةَ الطَّائِرَةَ فِي الْحَدِيقَةِ. | Nous jouons au badminton dans le jardin.
+8888 | sport | مِضْرَبٌ | raquette | n | A2 | miḍrab | مَضَارِبُ | أَمْسَكَ اللَّاعِبُ الْمِضْرَبَ بِيَدِهِ الْيُمْنَى. | Le joueur a tenu la raquette de la main droite.
+8891 | sport | رَكَلَ | donner un coup de pied, shooter | v | A2 | rakala | يَرْكُلُ · رَكْلٌ | رَكَلَ اللَّاعِبُ الْكُرَةَ نَحْوَ الْمَرْمَى. | Le joueur a shooté dans le ballon vers le but.
+8892 | sport | حَارِسُ مَرْمًى | gardien de but | n | A2 | ḥāris marmā | حُرَّاسُ مَرْمًى | أَمْسَكَ حَارِسُ الْمَرْمَى الْكُرَةَ. | Le gardien de but a attrapé le ballon.
+8897 | sport | مِيدَالِيَّةٌ | médaille | n | A2 | mīdāliyya | مِيدَالِيَّاتٌ | حَصَلَ أَخِي عَلَى مِيدَالِيَّةٍ فِي السِّبَاقِ. | Mon frère a obtenu une médaille à la course.
+8972 | sport | مِيدَالِيَّةٌ ذَهَبِيَّةٌ | médaille d'or | n | A2 | mīdāliyya dhahabiyya | مِيدَالِيَّاتٌ ذَهَبِيَّةٌ | فَازَ الْبَطَلُ بِالْمِيدَالِيَّةِ الذَّهَبِيَّةِ. | Le champion a remporté la médaille d'or.
+8973 | sport | مِيدَالِيَّةٌ فِضِّيَّةٌ | médaille d'argent | n | A2 | mīdāliyya fiḍḍiyya | مِيدَالِيَّاتٌ فِضِّيَّةٌ | نَالَتِ الْفَتَاةُ الْمِيدَالِيَّةَ الْفِضِّيَّةَ. | La jeune fille a obtenu la médaille d'argent.
+8974 | sport | مِيدَالِيَّةٌ بُرُونْزِيَّةٌ | médaille de bronze | n | A2 | mīdāliyya burūnziyya | مِيدَالِيَّاتٌ بُرُونْزِيَّةٌ | أَهْدَى الْفَرِيقُ الْمِيدَالِيَّةَ الْبُرُونْزِيَّةَ لِمُدَرِّبِهِ. | L'équipe a offert la médaille de bronze à son entraîneur.
+8906 | sport | مُبَارَاةٌ نِهَائِيَّةٌ | finale | n | A2 | mubārā nihāʾiyya | مُبَارَيَاتٌ نِهَائِيَّةٌ | يَحْضُرُ أَبِي الْمُبَارَاةَ النِّهَائِيَّةَ فِي الْمَلْعَبِ. | Mon père assiste à la finale au stade.
+8941 | sport | أَلْعَابٌ أُولِمْبِيَّةٌ | Jeux olympiques | n | A2 | alʿāb ūlimbiyya | - | تُقَامُ الْأَلْعَابُ الْأُولِمْبِيَّةُ كُلَّ أَرْبَعِ سَنَوَاتٍ. | Les Jeux olympiques ont lieu tous les quatre ans.
+8942 | sport | كَأْسُ الْعَالَمِ | Coupe du monde | n | A2 | kaʾs al-ʿālam | - | فَازَ الْمُنْتَخَبُ بِكَأْسِ الْعَالَمِ. | L'équipe nationale a remporté la Coupe du monde.
+8977 | sport | هُوكِي | hockey | n | A2 | hūkī | - | يَلْعَبُ الْفَرِيقُ هُوكِي عَلَى الْعُشْبِ. | L'équipe joue au hockey sur gazon.
+8987 | sport | تَزَلُّجٌ | patinage, ski | n | A2 | tazalluj | - | التَّزَلُّجُ عَلَى الْجَلِيدِ مُمْتِعٌ لِلْأَطْفَالِ. | Le patinage sur glace est amusant pour les enfants.
+9016 | sport | رَقْمُ قَمِيصٍ | numéro de maillot | n | A2 | raqm qamīṣ | أَرْقَامُ قُمْصَانٍ | رَقْمُ قَمِيصِ اللَّاعِبِ عَشَرَةٌ. | Le numéro de maillot du joueur est dix.
+9033 | sport | لَاعِبُ كُرَةِ قَدَمٍ | footballeur | n | A2 | lāʿib kura qadam | لَاعِبُو كُرَةِ قَدَمٍ | يَحْلُمُ أَخِي بِأَنْ يَكُونَ لَاعِبَ كُرَةِ قَدَمٍ. | Mon frère rêve de devenir footballeur.
+9119 | sport | دَرْسُ سِبَاحَةٍ | cours de natation | n | A2 | dars sibāḥa | دُرُوسُ سِبَاحَةٍ | لَدَيَّ دَرْسُ سِبَاحَةٍ يَوْمَ الْأَرْبِعَاءِ. | J'ai un cours de natation le mercredi.
+9125 | sport | نَادِي كُرَةِ قَدَمٍ | club de football | n | A2 | nādī kura qadam | نَوَادِي كُرَةِ قَدَمٍ | اِنْضَمَّ أَخِي إِلَى نَادِي كُرَةِ قَدَمٍ جَدِيدٍ. | Mon frère a rejoint un nouveau club de football.
+9159 | sport | خُوذَةُ دَرَّاجَةٍ | casque de vélo | n | A2 | khūdha darrāja | خُوذَاتُ دَرَّاجَةٍ | يَلْبَسُ الْوَلَدُ خُوذَةَ الدَّرَّاجَةِ دَائِمًا. | Le garçon porte toujours son casque de vélo.
+8880 | sport | فُنُونٌ قِتَالِيَّةٌ | arts martiaux | n | B1 | funūn qitāliyya | - | يَتَعَلَّمُ الشَّابُّ الْفُنُونَ الْقِتَالِيَّةَ لِيُدَافِعَ عَنْ نَفْسِهِ. | Le jeune homme apprend les arts martiaux pour se défendre.
+8882 | sport | أَلْعَابُ الْقُوَى | athlétisme | n | B1 | alʿāb al-quwā | - | يُشَارِكُ أَخِي فِي بُطُولَةِ أَلْعَابِ الْقُوَى. | Mon frère participe au championnat d'athlétisme.
+8889 | sport | صَفَّارَةٌ | sifflet | n | B1 | ṣaffāra | صَفَّارَاتٌ | نَفَخَ الْحَكَمُ فِي الصَّفَّارَةِ. | L'arbitre a soufflé dans le sifflet.
+8893 | sport | مُهَاجِمٌ | attaquant | n | B1 | muhājim | مُهَاجِمُونَ | سَجَّلَ الْمُهَاجِمُ هَدَفَيْنِ. | L'attaquant a marqué deux buts.
+8899 | sport | رَقْمٌ قِيَاسِيٌّ | record | n | B1 | raqm qiyāsī | أَرْقَامٌ قِيَاسِيَّةٌ | حَقَّقَ السَّبَّاحُ رَقْمًا قِيَاسِيًّا جَدِيدًا. | Le nageur a établi un nouveau record.
+8900 | sport | شَوْطٌ | mi-temps, période | n | B1 | shawṭ | أَشْوَاطٌ | سَجَّلَ الْفَرِيقُ هَدَفًا فِي الشَّوْطِ الثَّانِي. | L'équipe a marqué un but en deuxième mi-temps.
+8902 | sport | رَكْلَةُ جَزَاءٍ | penalty | n | B1 | rakla jazāʾ | رَكَلَاتُ جَزَاءٍ | سَجَّلَ اللَّاعِبُ رَكْلَةَ جَزَاءٍ فِي آخِرِ الْمُبَارَاةِ. | Le joueur a marqué un penalty à la fin du match.
+8904 | sport | بِطَاقَةٌ صَفْرَاءُ | carton jaune | n | B1 | biṭāqa ṣafrāʾ | بِطَاقَاتٌ صَفْرَاءُ | أَخْرَجَ الْحَكَمُ بِطَاقَةً صَفْرَاءَ. | L'arbitre a sorti un carton jaune.
+8905 | sport | بِطَاقَةٌ حَمْرَاءُ | carton rouge | n | B1 | biṭāqa ḥamrāʾ | بِطَاقَاتٌ حَمْرَاءُ | طَرَدَ الْحَكَمُ اللَّاعِبَ بِبِطَاقَةٍ حَمْرَاءَ. | L'arbitre a expulsé le joueur avec un carton rouge.
+8907 | sport | نِصْفُ نِهَائِيٍّ | demi-finale | n | B1 | niṣf nihāʾī | أَنْصَافُ نِهَائِيٍّ | وَصَلَ فَرِيقُنَا إِلَى نِصْفِ النِّهَائِيِّ. | Notre équipe est arrivée en demi-finale.
+8971 | sport | رُبْعُ نِهَائِيٍّ | quart de finale | n | B1 | rubʿ nihāʾī | أَرْبَاعُ نِهَائِيٍّ | خَسِرَ الْفَرِيقُ فِي رُبْعِ النِّهَائِيِّ. | L'équipe a perdu en quart de finale.
+8908 | sport | لِيَاقَةٌ بَدَنِيَّةٌ | forme physique | n | B1 | liyāqa badaniyya | - | اللِّيَاقَةُ الْبَدَنِيَّةُ مُهِمَّةٌ لِكُلِّ رِيَاضِيٍّ. | La forme physique est importante pour tout sportif.
+8911 | sport | تَمْرِينُ ضَغْطٍ | pompe (exercice) | n | B1 | tamrīn ḍaghṭ | تَمَارِينُ ضَغْطٍ | يُؤَدِّي الْجُنْدِيُّ عِشْرِينَ تَمْرِينَ ضَغْطٍ. | Le soldat fait vingt pompes.
+8918 | sport | لَاعِبٌ بَدِيلٌ | remplaçant | n | B1 | lāʿib badīl | لَاعِبُونَ بُدَلَاءُ | دَخَلَ اللَّاعِبُ الْبَدِيلُ فِي الشَّوْطِ الثَّانِي. | Le remplaçant est entré en deuxième mi-temps.
+8919 | sport | خَطُّ نِهَايَةٍ | ligne d'arrivée | n | B1 | khaṭṭ nihāya | خُطُوطُ نِهَايَةٍ | وَصَلَ الرِّيَاضِيُّ إِلَى خَطِّ النِّهَايَةِ أَوَّلًا. | Le sportif est arrivé le premier à la ligne d'arrivée.
+8920 | sport | خَطُّ بِدَايَةٍ | ligne de départ | n | B1 | khaṭṭ bidāya | خُطُوطُ بِدَايَةٍ | وَقَفَ الْمُتَسَابِقُونَ عِنْدَ خَطِّ الْبِدَايَةِ. | Les coureurs se sont placés à la ligne de départ.
+8922 | sport | وَثْبٌ عَالٍ | saut en hauteur | n | B1 | wathb ʿāl | - | يَتَدَرَّبُ الْفَتَى عَلَى الْوَثْبِ الْعَالِي. | Le garçon s'entraîne au saut en hauteur.
+8923 | sport | وَثْبٌ طَوِيلٌ | saut en longueur | n | B1 | wathb ṭawīl | - | فَازَتِ الْفَتَاةُ فِي الْوَثْبِ الطَّوِيلِ. | La jeune fille a gagné le saut en longueur.
+8925 | sport | غَطْسٌ | plongeon | n | B1 | ghaṭs | - | يَتَدَرَّبُ الْوَلَدُ عَلَى الْغَطْسِ فِي الْمَسْبَحِ. | Le garçon s'entraîne au plongeon à la piscine.
+8946 | sport | غَوْصٌ | plongée sous-marine | n | B1 | ghawṣ | - | يُحِبُّ سَامِي الْغَوْصَ بَيْنَ الشِّعَابِ الْمَرْجَانِيَّةِ. | Sāmī aime plonger parmi les récifs de corail.
+8928 | sport | نَظَّارَةُ سِبَاحَةٍ | lunettes de natation | n | B1 | naẓẓāra sibāḥa | نَظَّارَاتُ سِبَاحَةٍ | أَلْبَسُ نَظَّارَةَ السِّبَاحَةِ فِي الْمَسْبَحِ. | Je mets les lunettes de natation à la piscine.
+8943 | sport | دَرَّاجَةٌ جَبَلِيَّةٌ | VTT | n | B1 | darrāja jabaliyya | دَرَّاجَاتٌ جَبَلِيَّةٌ | يَصْعَدُ الشَّابُّ التَّلَّ بِدَرَّاجَةٍ جَبَلِيَّةٍ. | Le jeune homme monte la colline en VTT.
+8959 | sport | سَاعَةُ إِيقَافٍ | chronomètre | n | B1 | sāʿa īqāf | سَاعَاتُ إِيقَافٍ | ضَغَطَ الْمُدَرِّبُ عَلَى سَاعَةِ الْإِيقَافِ. | L'entraîneur a appuyé sur le chronomètre.
+8964 | sport | مُدَرِّبٌ شَخْصِيٌّ | coach personnel | n | B1 | mudarrib shakhṣī | مُدَرِّبُونَ شَخْصِيُّونَ | يُسَاعِدُنِي الْمُدَرِّبُ الشَّخْصِيُّ عَلَى إِنْقَاصِ وَزْنِي. | Mon coach personnel m'aide à perdre du poids.
+8966 | sport | دَرَّاجَةٌ ثَابِتَةٌ | vélo d'appartement | n | B1 | darrāja thābita | دَرَّاجَاتٌ ثَابِتَةٌ | أَرْكَبُ الدَّرَّاجَةَ الثَّابِتَةَ فِي الْبَيْتِ. | Je fais du vélo d'appartement à la maison.
+8979 | sport | رِمَايَةٌ | tir (sportif) | n | B1 | rimāya | - | تَدَرَّبَ عَلَى الرِّمَايَةِ فِي النَّادِي. | Il s'est entraîné au tir au club.
+8883 | sport | رِمَايَةُ سِهَامٍ | tir à l'arc | n | B2 | rimāya sihām | - | تَحْتَاجُ رِمَايَةُ السِّهَامِ إِلَى تَرْكِيزٍ. | Le tir à l'arc demande de la concentration.
+8980 | sport | كُرَةُ مَاءٍ | water-polo | n | B1 | kura māʾ | - | يَلْعَبُ السَّبَّاحُونَ كُرَةَ الْمَاءِ. | Les nageurs jouent au water-polo.
+8990 | sport | سِبَاقُ سَيَّارَاتٍ | course automobile | n | B1 | sibāq sayyārāt | سِبَاقَاتُ سَيَّارَاتٍ | يُتَابِعُ أَبِي سِبَاقَ السَّيَّارَاتِ عَلَى التِّلْفَازِ. | Mon père suit la course automobile à la télévision.
+8996 | sport | كَمَالُ أَجْسَامٍ | musculation, culturisme | n | B1 | kamāl ajsām | - | يُمَارِسُ أَخِي كَمَالَ الْأَجْسَامِ مُنْذُ سَنَتَيْنِ. | Mon frère pratique la musculation depuis deux ans.
+9026 | sport | هَدَفٌ عَكْسِيٌّ | but contre son camp | n | B1 | hadaf ʿaksī | أَهْدَافٌ عَكْسِيَّةٌ | سَجَّلَ الْمُدَافِعُ هَدَفًا عَكْسِيًّا فِي مَرْمَى فَرِيقِهِ. | Le défenseur a marqué contre son camp.
+9034 | sport | مُتَسَلِّقٌ | grimpeur, alpiniste | n | B1 | mutasalliq | مُتَسَلِّقُونَ | وَصَلَ الْمُتَسَلِّقُ إِلَى قِمَّةِ الْجَبَلِ. | L'alpiniste est arrivé au sommet de la montagne.
+9037 | sport | سَبَّاحٌ | nageur | n | B1 | sabbāḥ | سَبَّاحُونَ | السَّبَّاحُ يَعْبُرُ النَّهْرَ بِسُرْعَةٍ. | Le nageur traverse le fleuve rapidement.
+9126 | sport | قَائِمُ مَرْمًى | poteau de but | n | B1 | qāʾim marmā | قَوَائِمُ مَرْمًى | اِرْتَطَمَتِ الْكُرَةُ بِقَائِمِ الْمَرْمَى. | Le ballon a heurté le poteau de but.
+9148 | sport | حَلْبَةٌ | ring, arène | n | B1 | ḥalba | حَلَبَاتٌ | دَخَلَ الْمُلَاكِمُ الْحَلْبَةَ وَسَطَ التَّصْفِيقِ. | Le boxeur est entré sur le ring sous les applaudissements.
+9157 | sport | هَدَّافٌ | meilleur buteur | n | B1 | haddāf | هَدَّافُونَ | أَحْرَزَ الْهَدَّافُ ثَلَاثَةَ أَهْدَافٍ. | Le buteur a marqué trois buts.
+9175 | sport | حِزَامٌ أَسْوَدُ | ceinture noire | n | B1 | ḥizām aswad | أَحْزِمَةٌ سَوْدَاءُ | نَالَ الْمُدَرِّبُ الْحِزَامَ الْأَسْوَدَ. | L'entraîneur a obtenu la ceinture noire.
+8884 | sport | مُبَارَزَةٌ | escrime, duel | n | B2 | mubāraza | مُبَارَزَاتٌ | تُعَلِّمُنَا الْمُبَارَزَةُ السُّرْعَةَ وَالدِّقَّةَ. | L'escrime nous apprend la rapidité et la précision.
+8901 | sport | وَقْتٌ إِضَافِيٌّ | prolongations | n | B2 | waqt iḍāfī | - | اِنْتَهَتِ الْمُبَارَاةُ بَعْدَ وَقْتٍ إِضَافِيٍّ. | Le match s'est terminé après les prolongations.
+8903 | sport | تَسَلُّلٌ | hors-jeu | n | B2 | tasallul | - | أَلْغَى الْحَكَمُ الْهَدَفَ بِسَبَبِ التَّسَلُّلِ. | L'arbitre a annulé le but pour hors-jeu.
+8915 | sport | رَكْلَةُ بِدَايَةٍ | coup d'envoi | n | B2 | rakla bidāya | رَكَلَاتُ بِدَايَةٍ | يُعْلِنُ الْحَكَمُ رَكْلَةَ الْبِدَايَةِ بِصَفَّارَتِهِ. | L'arbitre donne le coup d'envoi avec son sifflet.
+8916 | sport | رَكْلَةٌ رُكْنِيَّةٌ | corner | n | B2 | rakla rukniyya | رَكَلَاتٌ رُكْنِيَّةٌ | نَفَّذَ اللَّاعِبُ الرَّكْلَةَ الرُّكْنِيَّةَ بِإِتْقَانٍ. | Le joueur a tiré le corner avec précision.
+8917 | sport | رَكْلَةٌ حُرَّةٌ | coup franc | n | B2 | rakla ḥurra | رَكَلَاتٌ حُرَّةٌ | سَدَّدَ لَاعِبُنَا رَكْلَةً حُرَّةً نَحْوَ الْمَرْمَى. | Notre joueur a tiré un coup franc vers le but.
+8921 | sport | سِبَاقُ تَتَابُعٍ | course de relais | n | B2 | sibāq tatābuʿ | سِبَاقَاتُ تَتَابُعٍ | فَازَ فَرِيقُنَا فِي سِبَاقِ التَّتَابُعِ. | Notre équipe a gagné la course de relais.
+8924 | sport | رُمْحٌ | javelot, lance | n | B2 | rumḥ | رِمَاحٌ | رَمَى الرِّيَاضِيُّ الرُّمْحَ إِلَى مَسَافَةٍ بَعِيدَةٍ. | Le sportif a lancé le javelot très loin.
+8926 | sport | سِبَاحَةُ صَدْرٍ | brasse | n | B2 | sibāḥa ṣadr | - | تَعَلَّمْتُ سِبَاحَةَ الصَّدْرِ فِي الصَّيْفِ. | J'ai appris la brasse en été.
+8927 | sport | سِبَاحَةٌ حُرَّةٌ | crawl, nage libre | n | B2 | sibāḥa ḥurra | - | يُفَضِّلُ السَّبَّاحُ السِّبَاحَةَ الْحُرَّةَ. | Le nageur préfère le crawl.
+8936 | sante | تَشَنُّجٌ | crampe, spasme | n | B2 | tashannuj | تَشَنُّجَاتٌ | أُصِيبَ الرِّيَاضِيُّ بِتَشَنُّجٍ فِي سَاقِهِ. | Le sportif a eu une crampe à la jambe.
+8950 | caractere | تَنَافُسِيٌّ | compétitif, qui a l'esprit de compétition | adj | B2 | tanāfusī | تَنَافُسِيَّةٌ · تَنَافُسِيُّونَ | هُوَ شَخْصٌ تَنَافُسِيٌّ يُحِبُّ الْفَوْزَ. | C'est une personne compétitive qui aime gagner.
+8910 | sport | رَفْعُ الْأَثْقَالِ | haltérophilie | n | B2 | rafʿ al-athqāl | - | يَتَدَرَّبُ الْبَطَلُ عَلَى رَفْعِ الْأَثْقَالِ. | Le champion s'entraîne à l'haltérophilie.
+8985 | sport | دَفْعُ الْجُلَّةِ | lancer du poids | n | B2 | dafʿ al-julla | - | يَتَدَرَّبُ عَلَى دَفْعِ الْجُلَّةِ كُلَّ يَوْمٍ. | Il s'entraîne chaque jour au lancer du poids.
+9000 | sport | مُرُونَةٌ | souplesse, flexibilité | n | B2 | muruna | - | تَزِيدُ التَّمَارِينُ مِنْ مُرُونَةِ الْجِسْمِ. | Les exercices augmentent la souplesse du corps.
+9002 | sport | فَحْصُ مُنَشِّطَاتٍ | contrôle antidopage | n | B2 | faḥṣ munashshiṭāt | - | خَضَعَ اللَّاعِبُ لِفَحْصِ الْمُنَشِّطَاتِ. | Le joueur a subi le contrôle antidopage.
+9008 | sport | لَاعِبُ وَسَطٍ | milieu de terrain | n | B2 | lāʿib wasaṭ | لَاعِبُو وَسَطٍ | يُمَرِّرُ لَاعِبُ الْوَسَطِ الْكُرَةَ إِلَى الْمُهَاجِمِ. | Le milieu de terrain passe le ballon à l'attaquant.
+4634 | metiers | سَاعٍ | messager, coursier | n | B1 | sāʿ | سُعَاةٌ | حَمَلَ السَّاعِي الرِّسَالَةَ إِلَى الْمَدِينَةِ. | Le coursier a porté la lettre jusqu'à la ville.
+4636 | metiers | أَخِصَّائِيُّ بَصَرِيَّاتٍ | opticien | n | B1 | akhiṣṣāʾī baṣariyyāt | أَخِصَّائِيُّو بَصَرِيَّاتٍ | صَنَعَ لِي أَخِصَّائِيُّ الْبَصَرِيَّاتِ نَظَّارَةً جَدِيدَةً. | L'opticien m'a fabriqué de nouvelles lunettes.
+4662 | travail | خِدْمَةُ زَبَائِنَ | service client | n | B1 | khidma zabāʾin | - | تَعْمَلُ سَلْمَى فِي قِسْمِ خِدْمَةِ الزَّبَائِنِ. | Salma travaille au service client.
+4668 | metiers | سَائِقُ شَاحِنَةٍ | chauffeur de camion | n | B1 | sāʾiq shāḥina | سَائِقُو شَاحِنَاتٍ | يَقُودُ سَائِقُ الشَّاحِنَةِ مَسَافَاتٍ طَوِيلَةً. | Le chauffeur de camion parcourt de longues distances.
+4692 | metiers | عَامِلُ تَوْصِيلٍ | livreur | n | B1 | ʿāmil tawṣīl | عُمَّالُ تَوْصِيلٍ | جَاءَ عَامِلُ التَّوْصِيلِ بِالْعَشَاءِ. | Le livreur est venu avec le dîner.
+4740 | metiers | مَنْدُوبُ مَبِيعَاتٍ | représentant commercial | n | B2 | mandūb mabīʿāt | مَنَادِيبُ مَبِيعَاتٍ | زَارَنَا مَنْدُوبُ الْمَبِيعَاتِ وَعَرَضَ مُنْتَجَاتِهِ. | Le représentant commercial nous a rendu visite et a présenté ses produits.
+4768 | metiers | مُصَمِّمُ أَزْيَاءٍ | créateur de mode, styliste | n | B2 | muṣammim azyāʾ | مُصَمِّمُو أَزْيَاءٍ | رَسَمَ مُصَمِّمُ الْأَزْيَاءِ فُسْتَانًا أَنِيقًا. | Le styliste a dessiné une robe élégante.
+4681 | metiers | أَخِصَّائِيُّ أَمْرَاضٍ جِلْدِيَّةٍ | dermatologue | n | C1 | akhiṣṣāʾī amrāḍ jildiyya | أَخِصَّائِيُّو أَمْرَاضٍ جِلْدِيَّةٍ | فَحَصَ أَخِصَّائِيُّ الْأَمْرَاضِ الْجِلْدِيَّةِ بَشَرَتِي. | Le dermatologue a examiné ma peau.
+4828 | metiers | دَلَّالٌ | crieur aux enchères, courtier | n | C1 | dallāl | دَلَّالُونَ | يُنَادِي الدَّلَّالُ عَلَى السِّعْرِ فِي الْمَزَادِ. | Le crieur annonce le prix à la vente aux enchères.
+8666 | loisirs | جَمْعُ طَوَابِعَ | philatélie, collection de timbres | n | B1 | jamʿ ṭawābiʿ | - | يُحِبُّ جَدِّي جَمْعَ الطَّوَابِعِ الْقَدِيمَةِ. | Mon grand-père aime collectionner les vieux timbres.
+8635 | arts | فَنُّ الْخَطِّ | calligraphie | n | B2 | fann al-khaṭṭ | - | يَتَعَلَّمُ الطَّالِبُ فَنَّ الْخَطِّ الْعَرَبِيِّ. | L'étudiant apprend l'art de la calligraphie arabe.
+8638 | loisirs | رَصْدُ طُيُورٍ | observation des oiseaux | n | B2 | raṣd ṭuyūr | - | تُحِبُّ الْفَتَاةُ رَصْدَ الطُّيُورِ فِي الصَّبَاحِ. | La jeune fille aime observer les oiseaux le matin.
+8712 | loisirs | رِوَايَةٌ مُصَوَّرَةٌ | roman graphique | n | B2 | riwāya muṣawwara | رِوَايَاتٌ مُصَوَّرَةٌ | اِشْتَرَيْتُ رِوَايَةً مُصَوَّرَةً عَنِ التَّارِيخِ. | J'ai acheté un roman graphique sur l'histoire.
+8734 | loisirs | اِسْتِعْرَاضٌ | défilé, parade | n | B2 | istiʿrāḍ | اِسْتِعْرَاضَاتٌ | شَاهَدْنَا اِسْتِعْرَاضًا عَسْكَرِيًّا فِي الْعِيدِ الْوَطَنِيِّ. | Nous avons vu un défilé militaire à la fête nationale.
+8879 | sport | كَارَاتِيهْ | karaté | n | A2 | kārātīh | - | يَتَعَلَّمُ ابْنُ عَمِّي الْكَارَاتِيهْ. | Mon cousin apprend le karaté.
+8909 | sport | جِهَازُ مَشْيٍ | tapis de course | n | B2 | jihāz mashy | أَجْهِزَةُ مَشْيٍ | أَرْكُضُ عَلَى جِهَازِ الْمَشْيِ فِي الصَّالَةِ. | Je cours sur le tapis de course dans la salle.
+8968 | sante | شَدٌّ عَضَلِيٌّ | élongation | n | B2 | shadd ʿaḍalī | - | أُصِيبَ اللَّاعِبُ بِشَدٍّ عَضَلِيٍّ. | Le joueur a eu une élongation.
+8970 | sport | حَكَمٌ مُسَاعِدٌ | juge de touche | n | B2 | ḥakam musāʿid | حُكَّامٌ مُسَاعِدُونَ | رَفَعَ الْحَكَمُ الْمُسَاعِدُ رَايَتَهُ. | Le juge de touche a levé son drapeau.
+9006 | sport | رَكَلَاتُ تَرْجِيحٍ | tirs au but | n | B2 | rakalāt tarjīḥ | - | فَازَ الْفَرِيقُ بِرَكَلَاتِ التَّرْجِيحِ. | L'équipe a gagné aux tirs au but.
+8982 | sport | سِبَاقُ حَوَاجِزَ | course de haies | n | B1 | sibāq ḥawājiz | سِبَاقَاتُ حَوَاجِزَ | قَفَزَ الرِّيَاضِيُّ فَوْقَ الْحَوَاجِزِ فِي السِّبَاقِ. | Le sportif a sauté par-dessus les haies pendant la course.
+8984 | sport | قَفْزٌ بِالزَّانَةِ | saut à la perche | n | B1 | qafz bi-z-zāna | - | يَتَدَرَّبُ عَلَى الْقَفْزِ بِالزَّانَةِ. | Il s'entraîne au saut à la perche.
+8988 | sport | تَزَلُّجٌ فَنِّيٌّ | patinage artistique | n | B1 | tazalluj fannī | - | تَفُوزُ الْفَتَاةُ فِي التَّزَلُّجِ الْفَنِّيِّ. | La jeune fille gagne en patinage artistique.
+9007 | sport | تَسْدِيدَةٌ | tir, frappe | n | B1 | tasdīda | تَسْدِيدَاتٌ | كَانَتْ تَسْدِيدَتُهُ قَوِيَّةً نَحْوَ الْمَرْمَى. | Sa frappe vers le but était puissante.
+9013 | sport | وَاقِي سَاقٍ | protège-tibias | n | B1 | wāqī sāq | - | يَضَعُ اللَّاعِبُ وَاقِيَ السَّاقِ تَحْتَ الْجَوْرَبِ. | Le joueur met le protège-tibias sous la chaussette.
+9138 | sport | لَوْحُ غَطْسٍ | plongeoir | n | B1 | lawḥ ghaṭs | أَلْوَاحُ غَطْسٍ | قَفَزَ الْوَلَدُ مِنْ لَوْحِ الْغَطْسِ. | Le garçon a sauté du plongeoir.
+9147 | sport | قُفَّازَاتُ مُلَاكَمَةٍ | gants de boxe | n | B1 | quffāzāt mulākama | - | لَبِسَ الْمُلَاكِمُ قُفَّازَاتِهِ الْحَمْرَاءَ. | Le boxeur a enfilé ses gants rouges.
+9155 | sport | فَرِيقٌ مُضِيفٌ | équipe qui reçoit | n | B1 | farīq muḍīf | فِرَقٌ مُضِيفَةٌ | اِسْتَقْبَلَ الْفَرِيقُ الْمُضِيفُ الْفَرِيقَ الزَّائِرَ. | L'équipe qui reçoit a accueilli l'équipe visiteuse.
+9156 | sport | فَرِيقٌ زَائِرٌ | équipe visiteuse | n | B1 | farīq zāʾir | فِرَقٌ زَائِرَةٌ | خَسِرَ الْفَرِيقُ الزَّائِرُ بِهَدَفٍ وَاحِدٍ. | L'équipe visiteuse a perdu d'un seul but.
+9161 | sport | جِدَارُ تَسَلُّقٍ | mur d'escalade | n | B1 | jidār tasalluq | جُدْرَانُ تَسَلُّقٍ | يَتَدَرَّبُ الْأَطْفَالُ عَلَى جِدَارِ التَّسَلُّقِ. | Les enfants s'entraînent sur le mur d'escalade.
+9168 | sport | رَمْيَةُ تَمَاسٍّ | rentrée de touche | n | B1 | ramya tamāss | رَمْيَاتُ تَمَاسٍّ | نَفَّذَ اللَّاعِبُ رَمْيَةَ التَّمَاسِّ. | Le joueur a effectué la rentrée de touche.
+9173 | sport | سِبَاحَةُ ظَهْرٍ | dos crawlé | n | B1 | sibāḥa ẓahr | - | أَسْبَحُ سِبَاحَةَ الظَّهْرِ بِسُهُولَةٍ. | Je nage le dos crawlé facilement.
+9134 | sport | مُنْحَدَرُ تَزَلُّجٍ | piste de ski | n | A2 | munḥadar tazalluj | مُنْحَدَرَاتُ تَزَلُّجٍ | نَزَلَ الْفَتَى مُنْحَدَرَ التَّزَلُّجِ بِسُرْعَةٍ. | Le garçon a descendu la piste de ski rapidement.
+9123 | sport | حِذَاءُ كُرَةِ قَدَمٍ | chaussures de foot | n | A2 | ḥidhāʾ kura qadam | أَحْذِيَةُ كُرَةِ قَدَمٍ | اِشْتَرَى لِي أَبِي حِذَاءَ كُرَةِ قَدَمٍ. | Mon père m'a acheté des chaussures de foot.
+9163 | sport | اِحْتَلَّ الْمَرْكَزَ الْأَوَّلَ | arriver premier | expr | A2 | iḥtalla al-markaz al-awwal | - | اِحْتَلَّ فَرِيقُنَا الْمَرْكَزَ الْأَوَّلَ فِي الْبُطُولَةِ. | Notre équipe est arrivée première du championnat.
+8999 | sport | تَمَارِينُ إِطَالَةٍ | étirements | n | A2 | tamārīn iṭāla | - | نَبْدَأُ الْحِصَّةَ بِتَمَارِينِ الْإِطَالَةِ. | Nous commençons la séance par des étirements.
+8997 | sport | رِيَاضَةٌ هَوَائِيَّةٌ | aérobic | n | A2 | riyāḍa hawāʾiyya | - | تُمَارِسُ أُمِّي الرِّيَاضَةَ الْهَوَائِيَّةَ فِي الصَّبَاحِ. | Ma mère fait de l'aérobic le matin.
+8944 | sport | هُوكِي الْجَلِيدِ | hockey sur glace | n | B1 | hūkī al-jalīd | - | يَتَدَرَّبُ الْفَتَى عَلَى هُوكِي الْجَلِيدِ فِي كَنَدَا. | Le garçon s'entraîne au hockey sur glace au Canada.
++ | sport | مُلَاكِمٌ | boxeur | n | A2 | mulākim | مُلَاكِمُونَ | فَازَ الْمُلَاكِمُ بِالنِّزَالِ. | Le boxeur a remporté le combat.
++ | sport | مُصَارِعٌ | lutteur | n | A2 | muṣāriʿ | مُصَارِعُونَ | الْمُصَارِعُ قَوِيُّ الْجِسْمِ. | Le lutteur a un corps puissant.
++ | sport | مُصَارَعَةٌ | lutte | n | A2 | muṣāraʿa | - | تُعَلِّمُ الْمُصَارَعَةُ الصَّبْرَ وَالْقُوَّةَ. | La lutte enseigne la patience et la force.
++ | sport | عَدَّاءٌ | coureur | n | A2 | ʿaddāʾ | عَدَّاؤُونَ | اِنْطَلَقَ الْعَدَّاءُ مِنْ خَطِّ الْبِدَايَةِ. | Le coureur est parti de la ligne de départ.
++ | sport | مُتَسَابِقٌ | concurrent, coureur | n | A2 | mutasābiq | مُتَسَابِقُونَ | فَازَ الْمُتَسَابِقُ الْأَوَّلُ بِالْجَائِزَةِ. | Le premier concurrent a remporté le prix.
++ | sport | مُدَافِعٌ | défenseur | n | A2 | mudāfiʿ | مُدَافِعُونَ | وَقَفَ الْمُدَافِعُ أَمَامَ الْمُهَاجِمِ. | Le défenseur s'est placé devant l'attaquant.
+8613 | loisirs | فَنُّ طَيِّ الْوَرَقِ | origami | n | B1 | fann ṭayy al-waraq | - | يُعَلِّمُنَا الْمُعَلِّمُ فَنَّ طَيِّ الْوَرَقِ. | Le professeur nous apprend l'art du pliage de papier.
+8660 | loisirs | صُنْدُوقُ رَمْلٍ | bac à sable | n | B1 | ṣundūq raml | صَنَادِيقُ رَمْلٍ | يَبْنِي الطِّفْلُ قَصْرًا فِي صُنْدُوقِ الرَّمْلِ. | L'enfant construit un château dans le bac à sable.
+8661 | loisirs | مَسْبَحُ أَطْفَالٍ | pataugeoire | n | B1 | masbaḥ aṭfāl | مَسَابِحُ أَطْفَالٍ | يَلْعَبُ الصِّغَارُ فِي مَسْبَحِ الْأَطْفَالِ. | Les petits jouent dans la pataugeoire.
+8669 | loisirs | عَصَا تَحَكُّمٍ | manette de jeu, joystick | n | B1 | ʿaṣā taḥakkum | عِصِيُّ تَحَكُّمٍ | أُمْسِكُ عَصَا التَّحَكُّمِ بِكِلْتَا يَدَيَّ. | Je tiens la manette à deux mains.
+8719 | loisirs | قِطَارٌ مُصَغَّرٌ | train miniature | n | B1 | qiṭār muṣaghghar | قِطَارَاتٌ مُصَغَّرَةٌ | يَجْمَعُ جَدِّي قِطَارَاتٍ مُصَغَّرَةً. | Mon grand-père collectionne les trains miniatures.
+8830 | loisirs | مُكَعَّبَاتُ بِنَاءٍ | cubes de construction | n | A2 | mukaʿʿabāt bināʾ | - | يَبْنِي الطِّفْلُ بُرْجًا مِنَ الْمُكَعَّبَاتِ. | L'enfant construit une tour avec les cubes.
+8848 | loisirs | نُزْهَةٌ بِالسَّيَّارَةِ | tour en voiture | n | A2 | nuzha bi-s-sayyāra | - | قُمْنَا بِنُزْهَةٍ بِالسَّيَّارَةِ حَوْلَ الْمَدِينَةِ. | Nous avons fait un tour en voiture autour de la ville.
+8652 | loisirs | اِتَّخَذَ هِوَايَةً | se mettre à un passe-temps | expr | B1 | ittakhadha hiwāya | - | اِتَّخَذَ جَدِّي الْبُسْتَنَةَ هِوَايَةً. | Mon grand-père s'est mis au jardinage comme passe-temps.
+8687 | loisirs | عَجَلَةٌ دَوَّارَةٌ | grande roue | n | A2 | ʿajala dawwāra | عَجَلَاتٌ دَوَّارَةٌ | رَكِبْنَا الْعَجَلَةَ الدَّوَّارَةَ فِي مَدِينَةِ الْأَلْعَابِ. | Nous sommes montés dans la grande roue du parc d'attractions.
+8627 | loisirs | قِطَارٌ أَفْعَوَانِيٌّ | montagnes russes | n | B1 | qiṭār afʿawānī | قِطَارَاتٌ أَفْعَوَانِيَّةٌ | صَرَخَ الْأَطْفَالُ فِي الْقِطَارِ الْأَفْعَوَانِيِّ. | Les enfants ont crié dans les montagnes russes.
+8896 | sport | دَوْرَةٌ رِيَاضِيَّةٌ | tournoi | n | B1 | dawra riyāḍiyya | دَوْرَاتٌ رِيَاضِيَّةٌ | نُظِّمَتْ دَوْرَةٌ رِيَاضِيَّةٌ فِي الْمَدْرَسَةِ. | Un tournoi sportif a été organisé à l'école.
+8962 | sport | حَطَّمَ رَقْمًا قِيَاسِيًّا | battre un record | expr | B1 | ḥaṭṭama raqman qiyāsiyyan | - | حَطَّمَ السَّبَّاحُ الرَّقْمَ الْقِيَاسِيَّ. | Le nageur a battu le record.
+8975 | sport | رَقْمٌ قِيَاسِيٌّ عَالَمِيٌّ | record du monde | n | B1 | raqm qiyāsī ʿālamī | - | سَجَّلَ الْعَدَّاءُ رَقْمًا قِيَاسِيًّا عَالَمِيًّا. | Le coureur a établi un record du monde.
+8913 | sport | أَفْضَلُ رَقْمٍ شَخْصِيٍّ | record personnel | n | B2 | afḍal raqm shakhṣī | - | حَقَّقَ الْعَدَّاءُ أَفْضَلَ رَقْمٍ شَخْصِيٍّ. | Le coureur a réalisé son record personnel.
+9103 | sport | تَزَلُّجٌ عَلَى الْمَاءِ | ski nautique | n | B1 | tazalluj ʿalā al-māʾ | - | يُحِبُّ سَالِمٌ التَّزَلُّجَ عَلَى الْمَاءِ فِي الصَّيْفِ. | Sālim aime le ski nautique en été.
+9137 | sport | حِذَاءُ تَزَلُّجٍ | patins à glace | n | A2 | ḥidhāʾ tazalluj | أَحْذِيَةُ تَزَلُّجٍ | يَلْبَسُ الْوَلَدُ حِذَاءَ التَّزَلُّجِ عَلَى الْجَلِيدِ. | Le garçon met ses patins pour aller sur la glace.
+8890 | sport | تَعَادَلَ | faire match nul | v | B1 | taʿādala | يَتَعَادَلُ · تَعَادُلٌ | تَعَادَلَ الْفَرِيقَانِ بِهَدَفٍ لِكُلٍّ مِنْهُمَا. | Les deux équipes ont fait match nul, un but partout.
+4712 | travail | تَغْيِيرُ مَسَارٍ مِهْنِيٍّ | reconversion professionnelle | n | B2 | taghyīr masār mihnī | - | قَرَّرَ أَخِي تَغْيِيرَ مَسَارِهِ الْمِهْنِيِّ. | Mon frère a décidé de changer de parcours professionnel.
+4733 | metiers | مُقَدِّمُ رِعَايَةٍ | aidant, auxiliaire de vie | n | B2 | muqaddim riʿāya | مُقَدِّمُو رِعَايَةٍ | يَعْتَنِي مُقَدِّمُ الرِّعَايَةِ بِالْمَرِيضِ فِي بَيْتِهِ. | L'auxiliaire de vie s'occupe du malade chez lui.
+4711 | travail | كَسَبَ رِزْقَهُ | gagner sa vie | expr | B1 | kasaba rizqahu | - | يَكْسِبُ أَبِي رِزْقَهُ مِنَ التِّجَارَةِ. | Mon père gagne sa vie grâce au commerce.
+4661 | travail | تَلَقَّى طَلَبَاتٍ | prendre des commandes | expr | B2 | talaqqā ṭalabāt | - | يَتَلَقَّى النَّادِلُ الطَّلَبَاتِ مِنَ الزَّبَائِنِ. | Le serveur prend les commandes des clients.
+4663 | travail | عَمِلَ بِنِظَامِ النَّوْبَاتِ | travailler par roulement | expr | B2 | ʿamila bi-niẓām an-nawbāt | - | يَعْمَلُ أَخِي بِنِظَامِ النَّوْبَاتِ فِي الْمُسْتَشْفَى. | Mon frère travaille par roulement à l'hôpital.
+4754 | metiers | أَخِصَّائِيُّ عِلَاجٍ وَظِيفِيٍّ | ergothérapeute | n | C1 | akhiṣṣāʾī ʿilāj waẓīfī | أَخِصَّائِيُّو عِلَاجٍ وَظِيفِيٍّ | يُدَرِّبُ أَخِصَّائِيُّ الْعِلَاجِ الْوَظِيفِيِّ الْمَرِيضَ عَلَى أَعْمَالِهِ الْيَوْمِيَّةِ. | L'ergothérapeute entraîne le patient à ses gestes quotidiens.
+4771 | metiers | كَاتِبُ إِعْلَانَاتٍ | rédacteur publicitaire | n | C1 | kātib iʿlānāt | كُتَّابُ إِعْلَانَاتٍ | كَتَبَ كَاتِبُ الْإِعْلَانَاتِ شِعَارًا جَذَّابًا. | Le rédacteur publicitaire a écrit un slogan attrayant.
+4782 | metiers | مُدِيرُ مُنْتَجٍ | chef de produit | n | C1 | mudīr muntaj | مُدِيرُو مُنْتَجَاتٍ | يَجْتَمِعُ مُدِيرُ الْمُنْتَجِ بِالْمُصَمِّمِينَ كُلَّ صَبَاحٍ. | Le chef de produit rencontre les concepteurs chaque matin.
+4809 | metiers | مِيزَانُ مَاءٍ | niveau à bulle | n | C1 | mīzān māʾ | مَوَازِينُ مَاءٍ | وَضَعَ الْعَامِلُ مِيزَانَ الْمَاءِ عَلَى الْجِدَارِ. | L'ouvrier a posé le niveau à bulle sur le mur.
+4657 | metiers | نَحَّاتُ حَجَرٍ | tailleur de pierre | n | C2 | naḥḥāt ḥajar | نَحَّاتُو حَجَرٍ | يُشَكِّلُ نَحَّاتُ الْحَجَرِ الصَّخْرَةَ بِإِزْمِيلٍ. | Le tailleur de pierre façonne le rocher avec un ciseau.
+4749 | metiers | خَبِيرٌ اِكْتُوَارِيٌّ | actuaire | n | C2 | khabīr iktuwārī | خُبَرَاءُ اِكْتُوَارِيُّونَ | يَحْسُبُ الْخَبِيرُ الِاكْتُوَارِيُّ مَخَاطِرَ التَّأْمِينِ. | L'actuaire calcule les risques de l'assurance.
+4676 | metiers | نَافِخُ زُجَاجٍ | souffleur de verre | n | C1 | nāfikh zujāj | نَافِخُو زُجَاجٍ | صَنَعَ نَافِخُ الزُّجَاجِ مِزْهَرِيَّةً جَمِيلَةً. | Le souffleur de verre a fabriqué un beau vase.
+4837 | metiers | مَرْكَزُ فَرْزِ الْبَرِيدِ | centre de tri postal | n | C1 | markaz farz al-barīd | مَرَاكِزُ فَرْزِ الْبَرِيدِ | تَصِلُ الرَّسَائِلُ أَوَّلًا إِلَى مَرْكَزِ فَرْزِ الْبَرِيدِ. | Les lettres arrivent d'abord au centre de tri postal.
+4838 | metiers | كِيسُ بَرِيدٍ | sac postal | n | B2 | kīs barīd | أَكْيَاسُ بَرِيدٍ | حَمَلَ سَاعِي الْبَرِيدِ كِيسَ الْبَرِيدِ عَلَى كَتِفِهِ. | Le facteur a porté le sac postal sur son épaule.
+4835 | metiers | نَسْخُ مَفَاتِيحَ | reproduction de clés | n | B2 | naskh mafātīḥ | - | يُقَدِّمُ الْمَحَلُّ خِدْمَةَ نَسْخِ الْمَفَاتِيحِ. | Le magasin propose le service de reproduction de clés.
+4826 | metiers | عَامِلُ نَقْلِ أَثَاثٍ | déménageur | n | B2 | ʿāmil naql athāth | عُمَّالُ نَقْلِ أَثَاثٍ | حَمَلَ عَامِلُ نَقْلِ الْأَثَاثِ الْخِزَانَةَ إِلَى الطَّابِقِ الثَّانِي. | Le déménageur a porté l'armoire au deuxième étage.
+4843 | metiers | كَنَّاسُ مَدَاخِنَ | ramoneur | n | B2 | kannās madākhin | كَنَّاسُو مَدَاخِنَ | يَتَسَلَّقُ كَنَّاسُ الْمَدَاخِنِ السَّطْحَ. | Le ramoneur grimpe sur le toit.
+4845 | metiers | مُسَاعِدُ طَاهٍ | aide-cuisinier, commis de cuisine | n | B2 | musāʿid ṭāh | مُسَاعِدُو طَاهٍ | يُقَطِّعُ مُسَاعِدُ الطَّاهِي الْخُضَارَ بِسُرْعَةٍ. | Le commis de cuisine coupe les légumes rapidement.
+4844 | metiers | رَئِيسُ النُّدُلِ | maître d'hôtel | n | B1 | raʾīs an-nudul | رُؤَسَاءُ النُّدُلِ | اِسْتَقْبَلَنَا رَئِيسُ النُّدُلِ عِنْدَ بَابِ الْمَطْعَمِ. | Le maître d'hôtel nous a accueillis à la porte du restaurant.
+4846 | metiers | نَاقِدُ طَعَامٍ | critique gastronomique | n | B1 | nāqid ṭaʿām | نُقَّادُ طَعَامٍ | كَتَبَ نَاقِدُ الطَّعَامِ عَنِ الْمَطْعَمِ الْجَدِيدِ. | Le critique gastronomique a écrit sur le nouveau restaurant.
+4775 | metiers | رَسَّامُ رُسُومٍ مُتَحَرِّكَةٍ | animateur (dessin animé) | n | B2 | rassām rusūm mutaḥarrika | رَسَّامُو رُسُومٍ مُتَحَرِّكَةٍ | يَرْسُمُ رَسَّامُ الرُّسُومِ الْمُتَحَرِّكَةِ شَخْصِيَّاتٍ مُضْحِكَةً. | L'animateur dessine des personnages amusants.
+4743 | metiers | سَائِقُ رَافِعَةٍ شَوْكِيَّةٍ | cariste | n | B2 | sāʾiq rāfiʿa shawkiyya | سَائِقُو رَافِعَةٍ شَوْكِيَّةٍ | يَنْقُلُ سَائِقُ الرَّافِعَةِ الشَّوْكِيَّةِ الصَّنَادِيقَ فِي الْمَخْزَنِ. | Le cariste déplace les caisses dans l'entrepôt.
+4744 | metiers | كَبِيرُ الْخَدَمِ | majordome | n | B2 | kabīr al-khadam | كُبَرَاءُ الْخَدَمِ | يُشْرِفُ كَبِيرُ الْخَدَمِ عَلَى الْقَصْرِ. | Le majordome supervise le château.
+4639 | metiers | صَانِعُ أَقْفَالٍ | serrurier | n | B2 | ṣāniʿ aqfāl | صَانِعُو أَقْفَالٍ | فَتَحَ صَانِعُ الْأَقْفَالِ الْبَابَ الْمُغْلَقَ. | Le serrurier a ouvert la porte fermée.
+4806 | metiers | مِفْتَاحُ رَبْطٍ | clé (à écrous), clé plate | n | B2 | miftāḥ rabṭ | مَفَاتِيحُ رَبْطٍ | شَدَّ الْعَامِلُ الْبُرْغِيَّ بِمِفْتَاحِ الرَّبْطِ. | L'ouvrier a serré le boulon avec la clé.
+8590 | sport | رَاوَغَ | dribbler, feinter | v | B2 | rāwagha | يُرَاوِغُ · مُرَاوَغَةٌ | رَاوَغَ اللَّاعِبُ الْمُدَافِعَ وَسَجَّلَ هَدَفًا. | Le joueur a dribblé le défenseur et marqué un but.
+8579 | loisirs | صَيْدٌ بِالصِّنَّارَةِ | pêche à la ligne | n | B2 | ṣayd bi-ṣ-ṣinnāra | - | يُحِبُّ جَدِّي الصَّيْدَ بِالصِّنَّارَةِ. | Mon grand-père aime la pêche à la ligne.
+8581 | loisirs | أَحْلَامُ الْيَقَظَةِ | rêverie, rêvasserie | n | B2 | aḥlām al-yaqaẓa | - | يَقْضِي الطِّفْلُ وَقْتًا فِي أَحْلَامِ الْيَقَظَةِ. | L'enfant passe du temps à rêvasser.
+8699 | loisirs | مَعْلُومَاتٌ عَامَّةٌ | culture générale (questions) | n | B2 | maʿlūmāt ʿāmma | - | يُحِبُّ أَخِي مُسَابَقَاتِ الْمَعْلُومَاتِ الْعَامَّةِ. | Mon frère aime les jeux de culture générale.
+8729 | famille | تَدْلِيلٌ | fait de dorloter, de gâter (un enfant) | n | B2 | tadlīl | - | تُحِبُّ الْجَدَّةُ تَدْلِيلَ أَحْفَادِهَا. | La grand-mère aime chouchouter ses petits-enfants.
+8790 | loisirs | أَشْغَالُ الْخَشَبِ | travail du bois | n | B2 | ashghāl al-khashab | - | يُحِبُّ أَبِي أَشْغَالَ الْخَشَبِ فِي الْعُطْلَةِ. | Mon père aime travailler le bois pendant les vacances.
+8863 | loisirs | غَطْسَةٌ | plongeon, baignade rapide | n | B2 | ghaṭsa | غَطْسَاتٌ | أَخَذَ الْوَلَدُ غَطْسَةً سَرِيعَةً فِي الْبَحْرِ. | Le garçon a piqué une tête rapide dans la mer.
+8865 | loisirs | إِبْرَةُ حِيَاكَةٍ | aiguille à tricoter | n | B2 | ibra ḥiyāka | إِبَرُ حِيَاكَةٍ | تُمْسِكُ جَدَّتِي إِبْرَةَ الْحِيَاكَةِ بِيَدَيْهَا. | Ma grand-mère tient l'aiguille à tricoter dans ses mains.
+8870 | loisirs | وِسَادَةُ دَبَابِيسَ | pelote à épingles | n | C1 | wisāda dabābīs | - | غَرَزَتِ الْخَيَّاطَةُ الْإِبْرَةَ فِي وِسَادَةِ الدَّبَابِيسِ. | La couturière a piqué l'aiguille dans la pelote à épingles.
+8768 | loisirs | عِصَابَةُ عَيْنَيْنِ | bandeau sur les yeux | n | C1 | ʿiṣāba ʿaynayn | - | وَضَعَتِ الْأُمُّ عِصَابَةَ عَيْنَيْنِ عَلَى الطِّفْلِ لِلُّعْبَةِ. | La mère a mis un bandeau sur les yeux de l'enfant pour le jeu.
+9109 | sport | عَلَى ظَهْرِ حِصَانٍ | à cheval | expr | B1 | ʿalā ẓahr ḥiṣān | - | عَبَرَ الْفَارِسُ النَّهْرَ عَلَى ظَهْرِ حِصَانٍ. | Le cavalier a traversé la rivière à cheval.
+9104 | sport | تَزَلُّجٌ بِالْعَجَلَاتِ | roller | n | B1 | tazalluj bi-l-ʿajalāt | - | يَتَدَرَّبُ الْأَوْلَادُ عَلَى التَّزَلُّجِ بِالْعَجَلَاتِ. | Les garçons s'entraînent au roller.
+9102 | sport | نِصْفُ مَارَاثُونٍ | semi-marathon | n | B1 | niṣf mārāthūn | - | جَرَيْتُ نِصْفَ مَارَاثُونٍ أَمْسِ. | J'ai couru un semi-marathon hier.
+9139 | sport | طَرَفٌ عَمِيقٌ | grand bain | n | B1 | ṭaraf ʿamīq | - | لَا يَسْبَحُ الصِّغَارُ فِي الطَّرَفِ الْعَمِيقِ. | Les petits ne nagent pas dans le grand bain.
+9140 | sport | طَرَفٌ ضَحْلٌ | petit bain | n | B1 | ṭaraf ḍaḥl | - | يَلْعَبُ الْأَطْفَالُ فِي الطَّرَفِ الضَّحْلِ مِنَ الْمَسْبَحِ. | Les enfants jouent dans le petit bain de la piscine.
+9172 | sport | جَامِعُ كُرَاتٍ | ramasseur de balles | n | B1 | jāmiʿ kurāt | جَامِعُو كُرَاتٍ | رَمَى جَامِعُ الْكُرَاتِ الْكُرَةَ إِلَى اللَّاعِبِ. | Le ramasseur de balles a lancé la balle au joueur.
+9018 | sport | أَلْعَابٌ بَارَالِمْبِيَّةٌ | Jeux paralympiques | n | B1 | alʿāb bārālimbiyya | - | شَارَكَ أَخِي فِي الْأَلْعَابِ الْبَارَالِمْبِيَّةِ. | Mon frère a participé aux Jeux paralympiques.
+8948 | sport | قَفْزٌ بِحَبْلٍ مَطَّاطِيٍّ | saut à l'élastique | n | B2 | qafz bi-ḥabl maṭṭāṭī | - | جَرَّبَ أَخِي الْقَفْزَ بِالْحَبْلِ الْمَطَّاطِيِّ. | Mon frère a essayé le saut à l'élastique.
+8939 | sport | مُبَارَيَاتٌ إِقْصَائِيَّةٌ | élimination directe | n | B2 | mubārayāt iqṣāʾiyya | - | تَبْدَأُ الْمُبَارَيَاتُ الْإِقْصَائِيَّةُ غَدًا. | Les matchs à élimination directe commencent demain.
+8930 | sport | صَفَّرَ | siffler | v | B2 | ṣaffara | يُصَفِّرُ · تَصْفِيرٌ | صَفَّرَ الْحَكَمُ مُعْلِنًا نِهَايَةَ الْمُبَارَاةِ. | L'arbitre a sifflé pour annoncer la fin du match.
+8986 | sport | عَشَارِيٌّ | décathlon | n | B2 | ʿashārī | - | فَازَ الرِّيَاضِيُّ بِمُسَابَقَةِ الْعَشَارِيِّ. | Le sportif a gagné l'épreuve du décathlon.
+8983 | sport | وَثْبٌ ثُلَاثِيٌّ | triple saut | n | B1 | wathb thulāthī | - | تَدَرَّبَ الْفَتَى عَلَى الْوَثْبِ الثُّلَاثِيِّ. | Le garçon s'est entraîné au triple saut.
+9036 | sport | تَزَلُّجٌ عَلَى الْجَلِيدِ | patinage sur glace | n | B1 | tazalluj ʿalā al-jalīd | - | يُحِبُّ الْأَطْفَالُ التَّزَلُّجَ عَلَى الْجَلِيدِ. | Les enfants aiment le patinage sur glace.
++ | loisirs | صِنَّارَةٌ | canne à pêche, hameçon | n | B1 | ṣinnāra | صَنَانِيرُ | رَمَى الصَّيَّادُ الصِّنَّارَةَ فِي الْمَاءِ. | Le pêcheur a lancé la canne dans l'eau.
++ | sport | فَارِسٌ | cavalier | n | B1 | fāris | فُرْسَانٌ | رَكِبَ الْفَارِسُ حِصَانَهُ وَانْطَلَقَ. | Le cavalier a monté son cheval et s'est élancé.
++ | sport | هُتَافٌ | acclamation, cri de soutien | n | B1 | hutāf | هُتَافَاتٌ | عَلَا هُتَافُ الْجُمْهُورِ فِي الْمَلْعَبِ. | Les cris du public ont retenti dans le stade.
++ | sport | نِزَالٌ | combat, duel | n | B2 | nizāl | نِزَالَاتٌ | اِنْتَصَرَ الْمُلَاكِمُ فِي النِّزَالِ الْأَخِيرِ. | Le boxeur a gagné le dernier combat.
++ | metiers | حَطَّابٌ | bûcheron | n | B1 | ḥaṭṭāb | حَطَّابُونَ | قَطَعَ الْحَطَّابُ الشَّجَرَةَ بِفَأْسِهِ. | Le bûcheron a coupé l'arbre avec sa hache.
++ | metiers | كَوَّاءٌ | repasseur | n | B2 | kawwāʾ | كَوَّاؤُونَ | يَكْوِي الْكَوَّاءُ الْقُمْصَانَ بِعِنَايَةٍ. | Le repasseur repasse les chemises avec soin.
+8737 | loisirs | مُتَنَزِّهٌ | promeneur, randonneur | n | B2 | mutanazzih | مُتَنَزِّهُونَ | اِمْتَلَأَ الطَّرِيقُ بِالْمُتَنَزِّهِينَ. | Le chemin s'est rempli de promeneurs.
+8690 | loisirs | سَيَّارَاتٌ تَصَادُمِيَّةٌ | autos tamponneuses | n | A2 | sayyārāt taṣādumiyya | - | يَرْكَبُ الْأَوْلَادُ السَّيَّارَاتِ التَّصَادُمِيَّةَ. | Les garçons montent dans les autos tamponneuses.
+8691 | loisirs | قِطَارُ الرُّعْبِ | train fantôme | n | A2 | qiṭār ar-ruʿb | - | خَافَتِ الْبِنْتُ مِنْ قِطَارِ الرُّعْبِ. | La fillette a eu peur du train fantôme.
+8692 | loisirs | غَزْلُ الْبَنَاتِ | barbe à papa | n | A2 | ghazl al-banāt | - | يُحِبُّ الْأَطْفَالُ غَزْلَ الْبَنَاتِ. | Les enfants aiment la barbe à papa.
+8702 | loisirs | طَيَّرَ طَائِرَةً وَرَقِيَّةً | faire voler un cerf-volant | expr | A2 | ṭayyara ṭāʾira waraqiyya | - | طَيَّرَ الْوَلَدُ طَائِرَةً وَرَقِيَّةً عَلَى الشَّاطِئِ. | Le garçon a fait voler un cerf-volant sur la plage.
+8809 | loisirs | قُبَّعَةُ حَفْلَةٍ | chapeau de fête | n | A2 | qubbaʿa ḥafla | قُبَّعَاتُ حَفْلَةٍ | لَبِسَ الطِّفْلُ قُبَّعَةَ الْحَفْلَةِ. | L'enfant a mis le chapeau de fête.
+8806 | loisirs | بِطَاقَةُ شُكْرٍ | carte de remerciement | n | A2 | biṭāqa shukr | بِطَاقَاتُ شُكْرٍ | كَتَبْتُ بِطَاقَةَ شُكْرٍ لِجَارَتِنَا. | J'ai écrit une carte de remerciement à notre voisine.
+8807 | loisirs | عُلْبَةُ هَدِيَّةٍ | boîte cadeau | n | A2 | ʿulba hadiyya | عُلَبُ هَدَايَا | فَتَحَتِ الْبِنْتُ عُلْبَةَ الْهَدِيَّةِ. | La fillette a ouvert la boîte cadeau.
+8811 | loisirs | حَفْلُ حَيٍّ | fête de quartier | n | B1 | ḥafl ḥayy | حَفَلَاتُ أَحْيَاءٍ | أَقَمْنَا حَفْلَ الْحَيِّ فِي الشَّارِعِ. | Nous avons organisé la fête de quartier dans la rue.
+8808 | loisirs | كِيسُ هَدَايَا | sachet de fête | n | B1 | kīs hadāyā | أَكْيَاسُ هَدَايَا | أَعْطَتِ الْأُمُّ كُلَّ طِفْلٍ كِيسَ هَدَايَا. | La mère a donné un sachet de cadeaux à chaque enfant.
+8803 | loisirs | حَفْلَةُ حَدِيقَةٍ | garden-party | n | B1 | ḥafla ḥadīqa | حَفَلَاتُ حَدِيقَةٍ | أُقِيمَتْ حَفْلَةُ حَدِيقَةٍ بِمُنَاسَبَةِ الْعِيدِ. | Une garden-party a été organisée pour la fête.
+8822 | loisirs | مَلْعَبُ مُغَامَرَاتٍ | aire de jeux d'aventure | n | B1 | malʿab mughāmarāt | مَلَاعِبُ مُغَامَرَاتٍ | يَتَسَلَّقُ الْأَطْفَالُ فِي مَلْعَبِ الْمُغَامَرَاتِ. | Les enfants grimpent dans l'aire de jeux d'aventure.
+8833 | loisirs | حِصَانٌ هَزَّازٌ | cheval à bascule | n | B1 | ḥiṣān hazzāz | أَحْصِنَةٌ هَزَّازَةٌ | تَرْكَبُ الطِّفْلَةُ الْحِصَانَ الْهَزَّازَ. | La petite fille monte sur le cheval à bascule.
+8834 | loisirs | قِطَارٌ كَهْرَبَائِيٌّ | train électrique (jouet) | n | B1 | qiṭār kahrabāʾī | قِطَارَاتٌ كَهْرَبَائِيَّةٌ | أَهْدَانِي أَبِي قِطَارًا كَهْرَبَائِيًّا. | Mon père m'a offert un train électrique.
+8836 | loisirs | رَسْمٌ بِالْأَصَابِعِ | peinture au doigt | n | B1 | rasm bi-l-aṣābiʿ | - | نُحِبُّ الرَّسْمَ بِالْأَصَابِعِ فِي الرَّوْضَةِ. | Nous aimons la peinture au doigt à la maternelle.
+8771 | loisirs | هَيْكَلُ تَسَلُّقٍ | cage à grimper | n | B1 | haykal tasalluq | هَيَاكِلُ تَسَلُّقٍ | يَصْعَدُ الْأَطْفَالُ هَيْكَلَ التَّسَلُّقِ فِي الْحَدِيقَةِ. | Les enfants grimpent sur la cage à grimper dans le jardin.
+8728 | loisirs | يَوْمُ اِسْتِجْمَامٍ | journée de détente (spa) | n | B1 | yawm istijmām | - | قَضَتْ أُمِّي يَوْمَ اِسْتِجْمَامٍ فِي الْمَنْتَجَعِ. | Ma mère a passé une journée de détente au centre de bien-être.
+8667 | loisirs | جَمْعُ عُمْلَاتٍ | collection de pièces de monnaie | n | B2 | jamʿ ʿumlāt | - | يُحِبُّ جَدِّي جَمْعَ الْعُمْلَاتِ الْقَدِيمَةِ. | Mon grand-père aime collectionner les anciennes pièces de monnaie.
+8894 | sport | زَمِيلُ فَرِيقٍ | coéquipier | n | B1 | zamīl farīq | زُمَلَاءُ فَرِيقٍ | مَرَّرَ اللَّاعِبُ الْكُرَةَ إِلَى زَمِيلِهِ فِي الْفَرِيقِ. | Le joueur a passé le ballon à son coéquipier.
+4762 | metiers | مُسَاعِدُ طَبِيبٍ بَيْطَرِيٍّ | auxiliaire vétérinaire | n | B2 | musāʿid ṭabīb bayṭarī | مُسَاعِدُو طَبِيبٍ بَيْطَرِيٍّ | يُسَاعِدُ مُسَاعِدُ الطَّبِيبِ الْبَيْطَرِيِّ فِي الْعِلَاجِ. | L'auxiliaire vétérinaire aide pour les soins.
+4769 | metiers | مُصَمِّمُ مَنَاظِرَ مَسْرَحِيَّةٍ | décorateur de théâtre | n | B2 | muṣammim manāẓir masraḥiyya | مُصَمِّمُو مَنَاظِرَ مَسْرَحِيَّةٍ | بَنَى مُصَمِّمُ الْمَنَاظِرِ الْمَسْرَحِيَّةِ بَيْتًا خَشَبِيًّا. | Le décorateur de théâtre a construit une maison en bois.
+4778 | metiers | مُدِيرُ مُجْتَمَعٍ رَقْمِيٍّ | animateur de communauté en ligne | n | B2 | mudīr mujtamaʿ raqmī | مُدِيرُو مُجْتَمَعٍ رَقْمِيٍّ | يَرُدُّ مُدِيرُ الْمُجْتَمَعِ الرَّقْمِيِّ عَلَى الْمُتَابِعِينَ. | L'animateur de communauté répond aux abonnés.
+4656 | metiers | مُتَعَهِّدُ جَنَائِزَ | entrepreneur de pompes funèbres | n | C1 | mutaʿahhid janāʾiz | مُتَعَهِّدُو جَنَائِزَ | اِتَّصَلَتِ الْعَائِلَةُ بِمُتَعَهِّدِ الْجَنَائِزِ. | La famille a contacté l'entrepreneur de pompes funèbres.
+4706 | metiers | مُبَلِّطٌ | carreleur | n | C1 | muballiṭ | مُبَلِّطُونَ | يُرَكِّبُ الْمُبَلِّطُ الْبَلَاطَ فِي الْحَمَّامِ. | Le carreleur pose le carrelage dans la salle de bains.
+4760 | metiers | أَخِصَّائِيُّ قَدَمٍ | podologue | n | C1 | akhiṣṣāʾī qadam | أَخِصَّائِيُّو قَدَمٍ | عَالَجَ أَخِصَّائِيُّ الْقَدَمِ أَلَمَ كَعْبِي. | Le podologue a soigné la douleur de mon talon.
+8656 | arts | عَزَفَ | jouer d'un instrument | v | A2 | ʿazafa | يَعْزِفُ · عَزْفٌ | عَزَفَ الْوَلَدُ عَلَى الْعُودِ فِي الْحَفْلَةِ. | Le garçon a joué du oud à la fête.
+8587 | loisirs | تَسْلِيَةٌ | distraction, passe-temps | n | B2 | tasliya | تَسْلِيَاتٌ | الْقِرَاءَةُ تَسْلِيَةٌ مُفِيدَةٌ. | La lecture est une distraction utile.
++ | loisirs | سِيرْكٌ | cirque | n | A2 | sirk | - | ضَحِكَ الْأَطْفَالُ كَثِيرًا فِي السِّيرْكِ. | Les enfants ont beaucoup ri au cirque.
++ | loisirs | بَهْلَوَانٌ | acrobate | n | B1 | bahlawān | بَهْلَوَانَاتٌ | قَفَزَ الْبَهْلَوَانُ عَلَى الْحَبْلِ. | L'acrobate a sauté sur la corde.
++ | metiers | خَرَّاطٌ | tourneur (sur bois ou métal) | n | B2 | kharrāṭ | خَرَّاطُونَ | يُشَكِّلُ الْخَرَّاطُ الْخَشَبَ عَلَى الْمِخْرَطَةِ. | Le tourneur façonne le bois sur le tour.
++ | sport | دَرَّاجٌ | cycliste | n | A2 | darrāj | دَرَّاجُونَ | سَبَقَ الدَّرَّاجُ جَمِيعَ الْمُتَسَابِقِينَ. | Le cycliste a devancé tous les concurrents.
++ | sport | رَامٍ | tireur, archer | n | B1 | rām | رُمَاةٌ | أَصَابَ الرَّامِي الْهَدَفَ مِنْ بَعِيدٍ. | L'archer a touché la cible de loin.
++ | sport | مُبَارِزٌ | escrimeur, duelliste | n | B2 | mubāriz | مُبَارِزُونَ | رَفَعَ الْمُبَارِزُ سَيْفَهُ قَبْلَ الْمُنَازَلَةِ. | L'escrimeur a levé son épée avant le duel.
++ | sport | مُتَزَلِّجٌ | skieur, patineur | n | B1 | mutazallij | مُتَزَلِّجُونَ | نَزَلَ الْمُتَزَلِّجُ الْجَبَلَ بِسُرْعَةٍ كَبِيرَةٍ. | Le skieur a descendu la montagne à grande vitesse.
++ | sport | تَمْرِيرَةٌ | passe | n | B1 | tamrīra | تَمْرِيرَاتٌ | كَانَتِ التَّمْرِيرَةُ دَقِيقَةً. | La passe était précise.
++ | sport | رَايَةٌ | drapeau, fanion | n | A2 | rāya | رَايَاتٌ | رَفَعَ الْأَطْفَالُ الرَّايَةَ فِي الْمَلْعَبِ. | Les enfants ont levé le drapeau dans le stade.
++ | loisirs | أَلْبُومٌ | album | n | A2 | albūm | أَلْبُومَاتٌ | نَنْظُرُ إِلَى أَلْبُومِ الصُّوَرِ الْقَدِيمِ. | Nous regardons le vieil album de photos.
++ | medias | كَامِيرَا | appareil photo, caméra | n | A2 | kāmīrā | كَامِيرَاتٌ | تَحْمِلُ أُخْتِي كَامِيرَا صَغِيرَةً. | Ma sœur porte un petit appareil photo.
+8583 | loisirs | أُرْجُوحَةٌ شَبَكِيَّةٌ | hamac | n | B1 | urjūḥa shabakiyya | أَرَاجِيحُ شَبَكِيَّةٌ | نَامَ الرَّجُلُ فِي الْأُرْجُوحَةِ الشَّبَكِيَّةِ بَيْنَ شَجَرَتَيْنِ. | L'homme a dormi dans le hamac entre deux arbres.
+8620 | sport | تَزَلُّجٌ عَلَى لَوْحٍ | snowboard | n | B1 | tazalluj ʿalā lawḥ | - | يُحِبُّ أَخِي التَّزَلُّجَ عَلَى لَوْحٍ فِي الْجِبَالِ الْبَيْضَاءِ. | Mon frère aime le snowboard dans les montagnes blanches.
+8708 | loisirs | لُعْبَةُ تَمْثِيلٍ صَامِتٍ | charades mimées | n | B1 | luʿba tamthīl ṣāmit | - | نَلْعَبُ لُعْبَةَ التَّمْثِيلِ الصَّامِتِ فِي الْحَفْلَةِ. | Nous jouons aux charades mimées à la fête.
+8709 | loisirs | أَدَبٌ خَيَالِيٌّ | littérature d'imagination (fantasy) | n | B1 | adab khayālī | - | تُحِبُّ سَارَةُ الْأَدَبَ الْخَيَالِيَّ. | Sāra aime la littérature fantastique.

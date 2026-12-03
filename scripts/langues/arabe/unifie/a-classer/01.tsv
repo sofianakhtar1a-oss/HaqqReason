@@ -1,0 +1,1159 @@
+id	arabe	français	nature	niveau	thème actuel
+ar:travail:amal	عَمَلٌ	travail, emploi	n	A1	travail
+ar:travail:amila	عَمِلَ	travailler, faire	v	A1	travail
+ar:travail:maktab	مَكْتَبٌ	bureau	n	A1	travail
+ar:travail:tabib	طَبِيبٌ	médecin	n	A1	travail
+ar:travail:baa	بَاعَ	vendre	v	A1	travail
+ar:travail:ishtara	اِشْتَرَى	acheter	v	A1	travail
+ar:travail:wazifa	وَظِيفَةٌ	emploi, poste	n	A2	travail
+ar:travail:mihna	مِهْنَةٌ	profession, métier	n	A2	travail
+ar:travail:sharika	شَرِكَةٌ	entreprise, société	n	A2	travail
+ar:travail:masna	مَصْنَعٌ	usine	n	A2	travail
+ar:travail:muwazzaf	مُوَظَّفٌ	employé, fonctionnaire	n	A2	travail
+ar:travail:mudir	مُدِيرٌ	directeur, responsable	n	A2	travail
+ar:travail:ijtima	اِجْتِمَاعٌ	réunion	n	A2	travail
+ar:travail:ratib	رَاتِبٌ	salaire	n	A2	travail
+ar:travail:amil	عَامِلٌ	ouvrier, travailleur	n	A2	travail
+ar:travail:muhandis	مُهَنْدِسٌ	ingénieur	n	A2	travail
+ar:travail:tajir	تَاجِرٌ	commerçant, négociant	n	A2	travail
+ar:travail:fallah	فَلَّاحٌ	agriculteur, paysan	n	A2	travail
+ar:travail:shurti	شُرْطِيٌّ	policier	n	A2	travail
+ar:travail:hasub	حَاسُوبٌ	ordinateur	n	A2	travail
+ar:travail:hatif	هَاتِفٌ	téléphone	n	A2	travail
+ar:travail:risala	رِسَالَةٌ	message, lettre	n	A2	travail
+ar:travail:ijaza	إِجَازَةٌ	congé, vacances	n	A2	travail
+ar:travail:zamil	زَمِيلٌ	collègue	n	A2	travail
+ar:travail:saada	سَاعَدَ	aider	v	A2	travail
+ar:travail:taiba	تَعِبَ	se fatiguer	v	A2	travail
+ar:travail:muhimm	مُهِمٌّ	important	adj	A2	travail
+ar:travail:mashghul	مَشْغُولٌ	occupé	adj	A2	travail
+ar:travail:mumarrid	مُمَرِّضٌ	infirmier	n	B1	travail
+ar:travail:najjar	نَجَّارٌ	menuisier, charpentier	n	B1	travail
+ar:travail:khabbaz	خَبَّازٌ	boulanger	n	B1	travail
+ar:travail:muhasib	مُحَاسِبٌ	comptable	n	B1	travail
+ar:travail:khayyat	خَيَّاطٌ	tailleur, couturier	n	B1	travail
+ar:travail:saydali	صَيْدَلِيٌّ	pharmacien	n	B1	travail
+ar:travail:banna	بَنَّاءٌ	maçon	n	B1	travail
+ar:travail:khibra	خِبْرَةٌ	expérience	n	B1	travail
+ar:travail:muqabala	مُقَابَلَةٌ	entretien, rencontre	n	B1	travail
+ar:travail:aqd	عَقْدٌ	contrat	n	B1	travail
+ar:travail:zabun	زَبُونٌ	client	n	B1	travail
+ar:travail:mashru	مَشْرُوعٌ	projet	n	B1	travail
+ar:travail:dawam	دَوَامٌ	horaires de travail, présence	n	B1	travail
+ar:travail:talaba	طَلَبَ	demander, solliciter	v	B1	travail
+ar:travail:anjaza	أَنْجَزَ	accomplir, achever	v	B1	travail
+ar:travail:najih	نَاجِحٌ	réussi, prospère	adj	B1	travail
+ar:travail:waqqaa	وَقَّعَ	signer	v	B2	travail
+ar:travail:istaqala	اِسْتَقَالَ	démissionner	v	B2	travail
+ar:travail:taqaada	تَقَاعَدَ	prendre sa retraite	v	B2	travail
+ar:loisirs:riyada	رِيَاضَةٌ	sport	n	A1	loisirs
+ar:loisirs:laiba	لَعِبَ	jouer	v	A1	loisirs
+ar:loisirs:luba	لُعْبَةٌ	jeu, jouet	n	A1	loisirs
+ar:loisirs:kura	كُرَةٌ	balle, ballon	n	A1	loisirs
+ar:loisirs:kurat-al-qadam	كُرَةُ الْقَدَمِ	football	expr	A1	loisirs
+ar:loisirs:jara	جَرَى	courir	v	A1	loisirs
+ar:loisirs:masha	مَشَى	marcher	v	A1	loisirs
+ar:loisirs:qiraa	قِرَاءَةٌ	lecture	n	A1	loisirs
+ar:loisirs:qissa	قِصَّةٌ	histoire, récit	n	A1	loisirs
+ar:loisirs:qawi	قَوِيٌّ	fort	adj	A1	loisirs
+ar:loisirs:sari	سَرِيعٌ	rapide	adj	A1	loisirs
+ar:loisirs:fariq	فَرِيقٌ	équipe	n	A2	loisirs
+ar:loisirs:laib	لَاعِبٌ	joueur	n	A2	loisirs
+ar:loisirs:faza	فَازَ	gagner, l'emporter	v	A2	loisirs
+ar:loisirs:khasira	خَسِرَ	perdre	v	A2	loisirs
+ar:loisirs:hadaf	هَدَفٌ	but, objectif	n	A2	loisirs
+ar:loisirs:sabaha	سَبَحَ	nager	v	A2	loisirs
+ar:loisirs:sibaha	سِبَاحَةٌ	natation	n	A2	loisirs
+ar:loisirs:nuzha	نُزْهَةٌ	promenade, sortie	n	A2	loisirs
+ar:loisirs:hiwaya	هِوَايَةٌ	passe-temps, loisir	n	A2	loisirs
+ar:loisirs:rasama	رَسَمَ	dessiner	v	A2	loisirs
+ar:loisirs:malab	مَلْعَبٌ	terrain, stade	n	A2	loisirs
+ar:loisirs:utla	عُطْلَةٌ	vacances, jour de congé	n	A2	loisirs
+ar:loisirs:fariha	فَرِحَ	se réjouir	v	A2	loisirs
+ar:loisirs:tabakha	طَبَخَ	cuisiner	v	A2	loisirs
+ar:loisirs:zaraa	زَرَعَ	planter, cultiver	v	A2	loisirs
+ar:loisirs:bati	بَطِيءٌ	lent	adj	A2	loisirs
+ar:loisirs:musabaqa	مُسَابَقَةٌ	compétition, concours	n	B1	loisirs
+ar:loisirs:sibaq	سِبَاقٌ	course	n	B1	loisirs
+ar:loisirs:sajjala	سَجَّلَ	marquer, enregistrer	v	B1	loisirs
+ar:loisirs:tasalluq	تَسَلُّقٌ	escalade, ascension	n	B1	loisirs
+ar:loisirs:sayd	صَيْدٌ	pêche, chasse	n	B1	loisirs
+ar:loisirs:shitranj	شِطْرَنْجٌ	échecs	n	B1	loisirs
+ar:loisirs:mushajji	مُشَجِّعٌ	supporter	n	B1	loisirs
+ar:loisirs:shajjaa	شَجَّعَ	encourager, soutenir	v	B1	loisirs
+ar:loisirs:mudarrib	مُدَرِّبٌ	entraîneur	n	B1	loisirs
+ar:loisirs:tadrib	تَدْرِيبٌ	entraînement	n	B1	loisirs
+ar:loisirs:tamarrana	تَمَرَّنَ	s'entraîner	v	B1	loisirs
+ar:loisirs:hakam	حَكَمٌ	arbitre	n	B1	loisirs
+ar:loisirs:fawz	فَوْزٌ	victoire	n	B1	loisirs
+ar:loisirs:khasara	خَسَارَةٌ	défaite, perte	n	B1	loisirs
+ar:loisirs:faiz	فَائِزٌ	gagnant, vainqueur	n	B1	loisirs
+ar:loisirs:jaiza	جَائِزَةٌ	prix, récompense	n	B1	loisirs
+ar:loisirs:faragh	فَرَاغٌ	temps libre, vide	n	B1	loisirs
+ar:loisirs:butula	بُطُولَةٌ	championnat, exploit	n	B2	loisirs
+ar:loisirs:taadul	تَعَادُلٌ	égalité, match nul	n	B2	loisirs
+ar:loisirs:mughamara	مُغَامَرَةٌ	aventure	n	B2	loisirs
+ar:nature:bahr	بَحْرٌ	mer	n	A1	nature
+ar:nature:jabal	جَبَلٌ	montagne	n	A1	nature
+ar:nature:shajara	شَجَرَةٌ	arbre	n	A1	nature
+ar:nature:zahra	زَهْرَةٌ	fleur	n	A1	nature
+ar:nature:sama	سَمَاءٌ	ciel	n	A1	nature
+ar:nature:shams	شَمْسٌ	soleil	n	A1	nature
+ar:nature:qamar	قَمَرٌ	lune	n	A1	nature
+ar:nature:matar	مَطَرٌ	pluie	n	A1	nature
+ar:nature:rih	رِيحٌ	vent	n	A1	nature
+ar:nature:nahr	نَهْرٌ	rivière, fleuve	n	A1	nature
+ar:nature:shita	شِتَاءٌ	hiver	n	A1	nature
+ar:nature:sayf	صَيْفٌ	été	n	A1	nature
+ar:nature:harr	حَارٌّ	chaud	adj	A1	nature
+ar:nature:barid	بَارِدٌ	froid	adj	A1	nature
+ar:nature:tabia	طَبِيعَةٌ	nature	n	A2	nature
+ar:nature:sahra	صَحْرَاءُ	désert	n	A2	nature
+ar:nature:warda	وَرْدَةٌ	rose, fleur (rose)	n	A2	nature
+ar:nature:najm	نَجْمٌ	étoile	n	A2	nature
+ar:nature:sahaba	سَحَابَةٌ	nuage	n	A2	nature
+ar:nature:hawa	هَوَاءٌ	air	n	A2	nature
+ar:nature:thalj	ثَلْجٌ	neige	n	A2	nature
+ar:nature:jaww	جَوٌّ	temps, atmosphère	n	A2	nature
+ar:nature:taqs	طَقْسٌ	météo, temps	n	A2	nature
+ar:nature:rabi	رَبِيعٌ	printemps	n	A2	nature
+ar:nature:kharif	خَرِيفٌ	automne	n	A2	nature
+ar:nature:ghaba	غَابَةٌ	forêt	n	A2	nature
+ar:nature:raml	رَمْلٌ	sable	n	A2	nature
+ar:nature:turab	تُرَابٌ	terre, poussière	n	A2	nature
+ar:nature:ushb	عُشْبٌ	herbe	n	A2	nature
+ar:nature:waraqa	وَرَقَةٌ	feuille	n	A2	nature
+ar:nature:dafi	دَافِئٌ	doux, tiède	adj	A2	nature
+ar:nature:amtara	أَمْطَرَ	pleuvoir	v	A2	nature
+ar:nature:harara	حَرَارَةٌ	chaleur, température	n	B1	nature
+ar:nature:mawja	مَوْجَةٌ	vague	n	B1	nature
+ar:nature:jazira	جَزِيرَةٌ	île	n	B1	nature
+ar:nature:sakhra	صَخْرَةٌ	rocher	n	B1	nature
+ar:nature:qimma	قِمَّةٌ	sommet	n	B1	nature
+ar:nature:barq	بَرْقٌ	éclair	n	B1	nature
+ar:nature:rad	رَعْدٌ	tonnerre	n	B1	nature
+ar:nature:asifa	عَاصِفَةٌ	tempête	n	B1	nature
+ar:nature:mushmis	مُشْمِسٌ	ensoleillé	adj	B1	nature
+ar:nature:mumtir	مُمْطِرٌ	pluvieux	adj	B1	nature
+ar:nature:ghaim	غَائِمٌ	nuageux	adj	B1	nature
+ar:nature:ashraqa	أَشْرَقَ	se lever (soleil), rayonner	v	B1	nature
+ar:nature:gharaba	غَرَبَ	se coucher (soleil)	v	B1	nature
+ar:nature:waha	وَاحَةٌ	oasis	n	B2	nature
+ar:nature:dabab	ضَبَابٌ	brouillard	n	B2	nature
+ar:emotions:qalb	قَلْبٌ	cœur	n	A1	emotions
+ar:emotions:ahabba	أَحَبَّ	aimer	v	A1	emotions
+ar:emotions:kariha	كَرِهَ	détester	v	A2	emotions
+ar:emotions:shaara	شَعَرَ	ressentir, sentir	v	A2	emotions
+ar:emotions:farih	فَرِحٌ	content, joyeux	adj	A1	emotions
+ar:emotions:hazin	حَزِينٌ	triste	adj	A1	emotions
+ar:emotions:ghadib	غَاضِبٌ	en colère	adj	A2	emotions
+ar:emotions:khaif	خَائِفٌ	effrayé, qui a peur	adj	A2	emotions
+ar:emotions:qaliq	قَلِقٌ	inquiet	adj	B1	emotions
+ar:emotions:hadi	هَادِئٌ	calme	adj	A2	emotions
+ar:emotions:huzn	حُزْنٌ	tristesse, chagrin	n	A2	emotions
+ar:emotions:khawf	خَوْفٌ	peur, crainte	n	A2	emotions
+ar:emotions:ghadab	غَضَبٌ	colère	n	A2	emotions
+ar:emotions:saada	سَعَادَةٌ	bonheur	n	A2	emotions
+ar:emotions:amal	أَمَلٌ	espoir	n	B1	emotions
+ar:emotions:ishtaqa	اِشْتَاقَ	avoir la nostalgie de, languir après	v	B1	emotions
+ar:emotions:nadima	نَدِمَ	regretter	v	B1	emotions
+ar:emotions:khajila	خَجِلَ	avoir honte, être timide	v	B1	emotions
+ar:emotions:shakara	شَكَرَ	remercier	v	A2	emotions
+ar:emotions:sabara	صَبَرَ	patienter, être patient	v	B1	emotions
+ar:emotions:afa	عَفَا	pardonner	v	B1	emotions
+ar:emotions:wathiqa	وَثِقَ	faire confiance	v	B1	emotions
+ar:emotions:hasada	حَسَدَ	envier, jalouser	v	B2	emotions
+ar:emotions:karim	كَرِيمٌ	généreux	adj	A2	emotions
+ar:emotions:bakhil	بَخِيلٌ	avare	adj	A2	emotions
+ar:emotions:shuja	شُجَاعٌ	courageux	adj	A2	emotions
+ar:emotions:jaban	جَبَانٌ	lâche	adj	B1	emotions
+ar:emotions:sadiq	صَادِقٌ	sincère, véridique	adj	A2	emotions
+ar:emotions:kadhib	كَاذِبٌ	menteur	adj	A2	emotions
+ar:emotions:latif	لَطِيفٌ	gentil, aimable	adj	A2	emotions
+ar:emotions:qasin	قَاسٍ	dur, cruel	adj	B1	emotions
+ar:emotions:rahim	رَحِيمٌ	miséricordieux	adj	B1	emotions
+ar:emotions:mutawadi	مُتَوَاضِعٌ	humble	adj	B1	emotions
+ar:emotions:mutakabbir	مُتَكَبِّرٌ	orgueilleux, arrogant	adj	B1	emotions
+ar:emotions:wafiyy	وَفِيٌّ	fidèle, loyal	adj	B1	emotions
+ar:emotions:rahma	رَحْمَةٌ	miséricorde, compassion	n	B1	emotions
+ar:emotions:hanan	حَنَانٌ	tendresse	n	B1	emotions
+ar:emotions:raha	رَاحَةٌ	repos, apaisement	n	A2	emotions
+ar:emotions:amana	أَمَانَةٌ	honnêteté, loyauté, dépôt confié	n	B1	emotions
+ar:emotions:haya	حَيَاءٌ	pudeur, réserve	n	B1	emotions
+ar:emotions:khuluq	خُلُقٌ	caractère, moralité	n	B1	emotions
+ar:emotions:damir	ضَمِيرٌ	conscience	n	B2	emotions
+ar:emotions:tab	طَبْعٌ	tempérament, nature	n	B2	emotions
+ar:emotions:atifa	عَاطِفَةٌ	sentiment, élan du cœur	n	B2	emotions
+ar:emotions:hiqd	حِقْدٌ	rancune	n	B2	emotions
+ar:pensee:aql	عَقْلٌ	raison, intelligence	n	B2	pensee
+ar:pensee:dalil	دَلِيلٌ	preuve, indice	n	B2	pensee
+ar:pensee:hujja	حُجَّةٌ	argument	n	B2	pensee
+ar:pensee:haqiqa	حَقِيقَةٌ	vérité, réalité	n	B2	pensee
+ar:pensee:shakk	شَكٌّ	doute	n	B2	pensee
+ar:pensee:yaqin	يَقِينٌ	certitude	n	B2	pensee
+ar:pensee:mana	مَعْنًى	sens, signification	n	B2	pensee
+ar:pensee:akhlaq	أَخْلَاقٌ	morale, éthique, mœurs	n	B2	pensee
+ar:pensee:hukm	حُكْمٌ	jugement, verdict	n	B2	pensee
+ar:pensee:ray	رَأْيٌ	opinion, avis	n	B2	pensee
+ar:pensee:hikma	حِكْمَةٌ	sagesse	n	B2	pensee
+ar:pensee:hakim	حَكِيمٌ	sage	adj	B2	pensee
+ar:pensee:fikr	فِكْرٌ	pensée, réflexion	n	B2	pensee
+ar:pensee:fakkara	فَكَّرَ	penser, réfléchir	v	B2	pensee
+ar:pensee:masala	مَسْأَلَةٌ	question, problème	n	B2	pensee
+ar:pensee:khata	خَطَأٌ	erreur, faute	n	B2	pensee
+ar:pensee:hiwar	حِوَارٌ	dialogue, discussion	n	B2	pensee
+ar:pensee:itaqada	اِعْتَقَدَ	croire, être convaincu	v	B2	pensee
+ar:pensee:iqtanaa	اِقْتَنَعَ	être convaincu	v	B2	pensee
+ar:pensee:athbata	أَثْبَتَ	prouver, établir	v	B2	pensee
+ar:pensee:tahaqqaqa	تَحَقَّقَ	vérifier, s'assurer	v	B2	pensee
+ar:pensee:falsafa	فَلْسَفَةٌ	philosophie	n	B2	pensee
+ar:pensee:faylasuf	فَيْلَسُوفٌ	philosophe	n	B2	pensee
+ar:pensee:mantiq	مَنْطِقٌ	logique	n	B2	pensee
+ar:pensee:mantiqi	مَنْطِقِيٌّ	logique, raisonnable	adj	B2	pensee
+ar:pensee:damir	ضَمِيرٌ	conscience (morale)	n	B2	pensee
+ar:pensee:adl	عَدْلٌ	équité, justice	n	B2	pensee
+ar:pensee:sidq	صِدْقٌ	sincérité, véracité	n	B2	pensee
+ar:pensee:mabda	مَبْدَأٌ	principe	n	B2	pensee
+ar:pensee:qaida	قَاعِدَةٌ	règle	n	B2	pensee
+ar:pensee:irada	إِرَادَةٌ	volonté	n	B2	pensee
+ar:pensee:masuliyya	مَسْؤُولِيَّةٌ	responsabilité	n	B2	pensee
+ar:pensee:mawqif	مَوْقِفٌ	position, attitude	n	B2	pensee
+ar:pensee:jidal	جِدَالٌ	controverse, dispute	n	C1	pensee
+ar:pensee:burhan	بُرْهَانٌ	démonstration, preuve décisive	n	C1	pensee
+ar:pensee:istantaja	اِسْتَنْتَجَ	déduire, conclure	v	C1	pensee
+ar:pensee:taammala	تَأَمَّلَ	méditer, contempler	v	C1	pensee
+ar:pensee:mawdui	مَوْضُوعِيٌّ	objectif	adj	C1	pensee
+ar:pensee:fadila	فَضِيلَةٌ	vertu	n	C1	pensee
+ar:pensee:munazara	مُنَاظَرَةٌ	débat, joute oratoire	n	C1	pensee
+ar:pensee:tanaqud	تَنَاقُضٌ	contradiction	n	C1	pensee
+ar:pensee:muqaddima	مُقَدِّمَةٌ	prémisse, introduction	n	C2	pensee
+ar:pensee:mughalata	مُغَالَطَةٌ	sophisme, fausse logique	n	C2	pensee
+ar:pensee:badihi	بَدِيهِيٌّ	évident, axiomatique	adj	C2	pensee
+ar:pensee:musallama	مُسَلَّمَةٌ	postulat, axiome	n	C2	pensee
+ar:pensee:hads	حَدْسٌ	intuition	n	C2	pensee
+ar:frequence:anna	أَنَّ	que	conj	A1	-
+ar:frequence:an	أَنْ	que, de (devant un verbe au subjonctif)	conj	A1	-
+ar:frequence:alladhi	الَّذِي	qui, que (relatif masculin)	pron	A1	-
+ar:frequence:qad	قَدْ	déjà, peut-être	det	A1	-
+ar:frequence:kama	كَمَا	comme, de même que	conj	A1	-
+ar:frequence:an-nas	النَّاسُ	les gens, les hommes	n	A1	-
+ar:frequence:akhar	آخَرُ	autre	adj	A1	-
+ar:frequence:ka	كَ	comme	prep	A1	-
+ar:frequence:inna	إِنَّ	certes, en vérité	det	A1	-
+ar:frequence:in	إِنْ	si (condition)	conj	A1	-
+ar:frequence:ghayr	غَيْرٌ	autre que, non-, sans	n	A1	-
+ar:frequence:bad	بَعْضٌ	quelques-uns, une partie de	n	A1	-
+ar:frequence:akthar	أَكْثَرُ	plus, la plupart	adj	A1	-
+ar:frequence:laqad	لَقَدْ	certes, déjà	det	A1	-
+ar:frequence:haythu	حَيْثُ	où, là où	adv	A1	-
+ar:frequence:khilal	خِلَالَ	pendant, au cours de	prep	A1	-
+ar:frequence:haula	هٰؤُلَاءِ	ces, ceux-ci	pron	A1	-
+ar:frequence:allati	الَّتِي	qui, que (relatif féminin)	pron	A1	-
+ar:frequence:alladhin	الَّذِينَ	qui, ceux qui (pluriel masculin)	pron	A1	-
+ar:frequence:ayy	أَيُّ	quel, lequel	pron	A1	-
+ar:frequence:lidhalik	لِذٰلِكَ	c'est pourquoi, donc	conj	A1	-
+ar:frequence:dakhil	دَاخِلَ	à l'intérieur de	prep	A1	-
+ar:frequence:kharij	خَارِجَ	à l'extérieur de	prep	A1	-
+ar:frequence:hawl	حَوْلَ	autour de, au sujet de	prep	A1	-
+ar:frequence:didd	ضِدَّ	contre	prep	A1	-
+ar:frequence:nahw	نَحْوَ	vers, environ	prep	A1	-
+ar:frequence:lada	لَدَى	auprès de, chez	prep	A1	-
+ar:frequence:siwa	سِوَى	sauf, hormis, autre que	prep	A1	-
+ar:frequence:abr	عَبْرَ	à travers, par	prep	A1	-
+ar:frequence:mithl	مِثْلٌ	semblable, pareil, comme	n	A1	-
+ar:frequence:ahad	أَحَدٌ	quelqu'un, un, aucun	n	A1	-
+ar:frequence:shay	شَيْءٌ	chose, quelque chose	n	A1	-
+ar:frequence:amr	أَمْرٌ	affaire, ordre, chose	n	A1	-
+ar:frequence:asbaha	أَصْبَحَ	devenir, se retrouver au matin	v	A1	-
+ar:frequence:sara	صَارَ	devenir	v	A1	-
+ar:frequence:zalla	ظَلَّ	rester, continuer à être	v	A1	-
+ar:frequence:jaala	جَعَلَ	faire, rendre, mettre	v	A1	-
+ar:frequence:hadatha	حَدَثَ	se produire, arriver	v	A1	-
+ar:frequence:rajul	رَجُلٌ	homme	n	A1	-
+ar:frequence:hal	حَالٌ	état, situation	n	A1	-
+ar:frequence:amm	عَامٌّ	général, public	adj	A1	-
+ar:frequence:idh	إِذْ	quand, alors que, puisque	conj	A1	-
+ar:frequence:amma	أَمَّا	quant à	conj	A1	-
+ar:frequence:kadhalik	كَذٰلِكَ	de même, ainsi	adv	A1	-
+ar:frequence:lamma	لَمَّا	quand, lorsque	conj	A1	-
+ar:frequence:athna	أَثْنَاءَ	pendant, au cours de	prep	A1	-
+ar:frequence:bisabab	بِسَبَبِ	à cause de	prep	A1	-
+ar:frequence:min-ajl	مِنْ أَجْلِ	pour, à cause de	expr	A1	-
+ar:frequence:bin-nisba-ila	بِالنِّسْبَةِ إِلَى	par rapport à, quant à	expr	A1	-
+ar:frequence:bil-idafa-ila	بِالْإِضَافَةِ إِلَى	en plus de, outre	expr	A1	-
+ar:frequence:hasala	حَصَلَ	obtenir, se produire	v	A1	-
+ar:frequence:tamma	تَمَّ	s'achever, être accompli	v	A1	-
+ar:frequence:alana	أَعْلَنَ	annoncer, déclarer	v	A1	-
+ar:frequence:akkada	أَكَّدَ	confirmer, affirmer	v	A1	-
+ar:frequence:adafa	أَضَافَ	ajouter	v	A1	-
+ar:frequence:jami	جَمِيعٌ	tous, l'ensemble	n	A1	-
+ar:frequence:idda	عِدَّةٌ	plusieurs, nombre	n	A1	-
+ar:frequence:hasaba	حَسَبَ	selon, d'après	prep	A1	-
+ar:frequence:min-khilal	مِنْ خِلَالِ	par le biais de, à travers	expr	A1	-
+ar:frequence:ay	أَيْ	c'est-à-dire	det	A1	-
+ar:frequence:innama	إِنَّمَا	seulement, c'est que	conj	A1	-
+ar:frequence:ya	يَا	ô (vocatif)	det	A1	-
+ar:frequence:baynama	بَيْنَمَا	tandis que, pendant que	conj	A1	-
+ar:frequence:ulaik	أُولٰئِكَ	ceux-là	pron	A1	-
+ar:frequence:hunna	هُنَّ	elles	pron	A1	-
+ar:frequence:mata	مَاتَ	mourir	v	A1	-
+ar:frequence:imraa	اِمْرَأَةٌ	femme	n	A1	-
+ar:frequence:janib	جَانِبٌ	côté	n	A1	-
+ar:frequence:naw	نَوْعٌ	sorte, genre	n	A1	-
+ar:frequence:sabab	سَبَبٌ	cause, raison	n	A1	-
+ar:frequence:alam	عَالَمٌ	monde	n	A1	-
+ar:frequence:din	دِينٌ	religion	n	A1	-
+ar:frequence:quran	قُرْآنٌ	Coran	n	A1	-
+ar:frequence:akhir	آخِرٌ	dernier	adj	A1	-
+ar:frequence:kamil	كَامِلٌ	complet, entier	adj	A1	-
+ar:frequence:khass	خَاصٌّ	particulier, privé	adj	A1	-
+ar:frequence:insan	إِنْسَانٌ	être humain, homme	n	A1	-
+ar:frequence:wadaa	وَضَعَ	poser, mettre	v	A1	-
+ar:frequence:taraka	تَرَكَ	laisser, quitter	v	A1	-
+ar:frequence:saqata	سَقَطَ	tomber	v	A1	-
+ar:frequence:marra	مَرَّ	passer	v	A1	-
+ar:frequence:qatala	قَتَلَ	tuer	v	A1	-
+ar:frequence:daraba	ضَرَبَ	frapper	v	A1	-
+ar:frequence:khafa	خَافَ	avoir peur, craindre	v	A1	-
+ar:frequence:samma	سَمَّى	nommer, appeler	v	A1	-
+ar:frequence:sadiq	صَدِيقٌ	ami	n	A1	-
+ar:frequence:shabb	شَابٌّ	jeune homme	n	A1	-
+ar:frequence:sawt	صَوْتٌ	voix, son	n	A1	-
+ar:frequence:shadid	شَدِيدٌ	intense, violent, fort	adj	A1	-
+ar:frequence:mawjud	مَوْجُودٌ	présent, existant	adj	A1	-
+ar:frequence:mumkin	مُمْكِنٌ	possible	adj	A1	-
+ar:frequence:daruri	ضَرُورِيٌّ	nécessaire	adj	A1	-
+ar:frequence:mukhtalif	مُخْتَلِفٌ	différent	adj	A1	-
+ar:frequence:kathiran	كَثِيرًا	beaucoup, souvent	adv	A1	-
+ar:frequence:bada-dhalik	بَعْدَ ذٰلِكَ	ensuite, après cela	adv	A1	-
+ar:frequence:taqriban	تَقْرِيبًا	environ, presque	adv	A1	-
+ar:frequence:mushkila	مُشْكِلَةٌ	problème	n	A1	-
+ar:frequence:fikra	فِكْرَةٌ	idée	n	A1	-
+ar:frequence:mawdu	مَوْضُوعٌ	sujet	n	A1	-
+ar:frequence:bidaya	بِدَايَةٌ	début	n	A1	-
+ar:frequence:nihaya	نِهَايَةٌ	fin	n	A1	-
+ar:frequence:wasat	وَسَطٌ	milieu, centre	n	A1	-
+ar:frequence:juz	جُزْءٌ	partie	n	A1	-
+ar:frequence:farq	فَرْقٌ	différence	n	A1	-
+ar:frequence:mithal	مِثَالٌ	exemple, modèle	n	A1	-
+ar:frequence:tariqa	طَرِيقَةٌ	méthode, manière	n	A1	-
+ar:frequence:haraka	حَرَكَةٌ	mouvement	n	A1	-
+ar:frequence:huquq	حُقُوقٌ	droits	n	A1	-
+ar:frequence:hadith	حَدِيثٌ	hadith, discours, propos	n	A1	-
+ar:frequence:kay	كَيْ	afin de, pour que	conj	A1	-
+ar:frequence:laalla	لَعَلَّ	peut-être, il se peut que	det	A1	-
+ar:frequence:rubbama	رُبَّمَا	peut-être	adv	A1	-
+ar:frequence:kaanna	كَأَنَّ	comme si	conj	A1	-
+ar:frequence:idhan	إِذًا	donc, alors	adv	A1	-
+ar:frequence:hakadha	هٰكَذَا	ainsi, de cette manière	adv	A1	-
+ar:frequence:kullama	كُلَّمَا	chaque fois que, plus... plus	conj	A1	-
+ar:frequence:badama	بَعْدَمَا	après que	conj	A1	-
+ar:frequence:raghm	رَغْمَ	malgré	prep	A1	-
+ar:frequence:wara	وَرَاءَ	derrière, au-delà de	prep	A1	-
+ar:frequence:tiwal	طِوَالَ	tout au long de, durant	prep	A1	-
+ar:frequence:biwasita	بِوَاسِطَةِ	au moyen de, par l'intermédiaire de	prep	A1	-
+ar:frequence:ala-ar-raghm-min	عَلَى الرَّغْمِ مِنْ	malgré	expr	A1	-
+ar:frequence:intaha	اِنْتَهَى	finir, se terminer	v	A1	-
+ar:frequence:istamarra	اِسْتَمَرَّ	continuer, durer	v	A1	-
+ar:frequence:tahaddatha	تَحَدَّثَ	parler, s'entretenir	v	A1	-
+ar:frequence:qarrara	قَرَّرَ	décider	v	A1	-
+ar:frequence:itabara	اِعْتَبَرَ	considérer	v	A1	-
+ar:frequence:bayyana	بَيَّنَ	montrer, expliquer	v	A1	-
+ar:frequence:arada	عَرَضَ	présenter, exposer	v	A1	-
+ar:frequence:intaqala	اِنْتَقَلَ	se déplacer, déménager, passer à	v	A1	-
+ar:frequence:ajra	أَجْرَى	effectuer, mener (une opération)	v	A1	-
+ar:frequence:azhara	أَظْهَرَ	montrer, faire apparaître	v	A1	-
+ar:frequence:aada	أَعَادَ	rendre, refaire, répéter	v	A1	-
+ar:frequence:bana	بَنَى	construire	v	A1	-
+ar:frequence:tabaa	تَابَعَ	suivre, continuer	v	A1	-
+ar:frequence:hafaza	حَافَظَ	préserver, garder	v	A1	-
+ar:frequence:hakama	حَكَمَ	gouverner, juger	v	A1	-
+ar:frequence:halla	حَلَّ	résoudre, descendre, arriver	v	A1	-
+ar:frequence:hawwala	حَوَّلَ	transformer, convertir	v	A1	-
+ar:frequence:daama	دَعَمَ	soutenir, appuyer	v	A1	-
+ar:frequence:rafada	رَفَضَ	refuser	v	A1	-
+ar:frequence:rafaa	رَفَعَ	lever, élever	v	A1	-
+ar:frequence:zada	زَادَ	augmenter, ajouter	v	A1	-
+ar:frequence:zahara	ظَهَرَ	apparaître	v	A1	-
+ar:frequence:qadiyya	قَضِيَّةٌ	cause, affaire, question	n	A1	-
+ar:frequence:marhala	مَرْحَلَةٌ	étape, phase	n	A1	-
+ar:frequence:mustawa	مُسْتَوًى	niveau	n	A1	-
+ar:frequence:majal	مَجَالٌ	domaine, champ	n	A1	-
+ar:frequence:majmua	مَجْمُوعَةٌ	groupe, ensemble	n	A1	-
+ar:frequence:mutamar	مُؤْتَمَرٌ	conférence, congrès	n	A1	-
+ar:frequence:munazzama	مُنَظَّمَةٌ	organisation	n	A1	-
+ar:frequence:muassasa	مُؤَسَّسَةٌ	institution, établissement	n	A1	-
+ar:frequence:idara	إِدَارَةٌ	administration, direction	n	A1	-
+ar:frequence:wizara	وِزَارَةٌ	ministère	n	A1	-
+ar:frequence:intikhabat	اِنْتِخَابَاتٌ	élections	n	A1	-
+ar:frequence:dawr	دَوْرٌ	rôle, tour	n	A1	-
+ar:frequence:tathir	تَأْثِيرٌ	influence, effet	n	A1	-
+ar:frequence:alaqa	عَلَاقَةٌ	relation, lien	n	A1	-
+ar:frequence:talim	تَعْلِيمٌ	enseignement, éducation	n	A1	-
+ar:frequence:dirasa	دِرَاسَةٌ	étude	n	A1	-
+ar:frequence:shakhs	شَخْصٌ	personne, individu	n	A1	-
+ar:frequence:islami	إِسْلَامِيٌّ	islamique	adj	A1	-
+ar:frequence:duwali	دُوَلِيٌّ	international	adj	A1	-
+ar:frequence:alami	عَالَمِيٌّ	mondial	adj	A1	-
+ar:frequence:watani	وَطَنِيٌّ	national, patriotique	adj	A1	-
+ar:frequence:siyasi	سِيَاسِيٌّ	politique	adj	A1	-
+ar:frequence:iqtisadi	اِقْتِصَادِيٌّ	économique	adj	A1	-
+ar:frequence:ijtimai	اِجْتِمَاعِيٌّ	social	adj	A1	-
+ar:frequence:askari	عَسْكَرِيٌّ	militaire	adj	A1	-
+ar:frequence:ittakhadha	اِتَّخَذَ	prendre (une décision), adopter	v	A1	-
+ar:frequence:muzam	مُعْظَمٌ	la plupart, la majeure partie	n	A1	-
+ar:frequence:dhat	ذَاتٌ	essence, soi, même	n	A1	-
+ar:frequence:afdal	أَفْضَلُ	meilleur, préférable	adj	A1	-
+ar:frequence:ahamm	أَهَمُّ	plus important	adj	A1	-
+ar:frequence:khassatan	خَاصَّةً	surtout, particulièrement	adv	A1	-
+ar:frequence:haliyyan	حَالِيًّا	actuellement	adv	A1	-
+ar:frequence:sabiqan	سَابِقًا	auparavant, précédemment	adv	A1	-
+ar:frequence:ghaliban	غَالِبًا	souvent, la plupart du temps	adv	A1	-
+ar:frequence:adatan	عَادَةً	habituellement	adv	A1	-
+ar:frequence:tamaman	تَمَامًا	tout à fait, complètement	adv	A1	-
+ar:frequence:mubasharatan	مُبَاشَرَةً	directement	adv	A1	-
+ar:frequence:muakhkharan	مُؤَخَّرًا	récemment	adv	A1	-
+ar:frequence:akhiran	أَخِيرًا	enfin, finalement	adv	A1	-
+ar:frequence:awwalan	أَوَّلًا	d'abord, premièrement	adv	A1	-
+ar:frequence:fi-l-haqiqa	فِي الْحَقِيقَةِ	en réalité	expr	A1	-
+ar:frequence:ala-l-aqall	عَلَى الْأَقَلِّ	au moins	expr	A1	-
+ar:frequence:bi-dun	بِدُونِ	sans	prep	A1	-
+ar:frequence:fi-itar	فِي إِطَارِ	dans le cadre de	expr	A1	-
+ar:frequence:fi-hin	فِي حِينِ	tandis que	conj	A1	-
+ar:frequence:li-kay	لِكَيْ	afin que	conj	A1	-
+ar:frequence:bi-ma-anna	بِمَا أَنَّ	puisque	conj	A1	-
+ar:frequence:fi-n-nihaya	فِي النِّهَايَةِ	à la fin, finalement	expr	A1	-
+ar:frequence:khidma	خِدْمَةٌ	service	n	A1	-
+ar:frequence:naft	نَفْطٌ	pétrole	n	A1	-
+ar:frequence:taqrir	تَقْرِيرٌ	rapport	n	A1	-
+ar:frequence:bayan	بَيَانٌ	communiqué, déclaration	n	A1	-
+ar:frequence:tasrih	تَصْرِيحٌ	déclaration	n	A1	-
+ar:frequence:haja	حَاجَةٌ	besoin	n	A1	-
+ar:frequence:istikhdam	اِسْتِخْدَامٌ	utilisation	n	A1	-
+ar:frequence:adda	أَدَّى	accomplir, entraîner, remplir (un devoir)	v	A1	-
+ar:frequence:amkana	أَمْكَنَ	être possible	v	A1	-
+ar:frequence:haddada	حَدَّدَ	déterminer, fixer	v	A1	-
+ar:frequence:markaz	مَرْكَزٌ	centre	n	A1	-
+ar:frequence:masdar	مَصْدَرٌ	source, origine	n	A1	-
+ar:frequence:hadith-recent	حَدِيثٌ	récent, moderne	adj	A1	-
+ar:frequence:sabiq	سَابِقٌ	précédent, ancien	adj	A1	-
+ar:frequence:haliyy	حَالِيٌّ	actuel	adj	A1	-
+ar:frequence:nisa	نِسَاءٌ	femmes	n	A1	-
+ar:frequence:alaqat	عَلَاقَاتٌ	relations	n	A1	-
+ar:frequence:miyah	مِيَاهٌ	eaux	n	A1	-
+ar:frequence:ziraiyy	زِرَاعِيٌّ	agricole	adj	A1	-
+ar:frequence:sinaiyy	صِنَاعِيٌّ	industriel	adj	A1	-
+ar:frequence:tijariyy	تِجَارِيٌّ	commercial	adj	A1	-
+ar:frequence:maliyy	مَالِيٌّ	financier	adj	A1	-
+ar:frequence:qanuniyy	قَانُونِيٌّ	juridique, légal	adj	A1	-
+ar:frequence:shabiyy	شَعْبِيٌّ	populaire	adj	A1	-
+ar:frequence:muwafaqa	مُوَافَقَةٌ	accord, approbation	n	A1	-
+ar:frequence:rafd	رَفْضٌ	refus	n	A1	-
+ar:frequence:shahid	شَهِيدٌ	martyr, témoin	n	A1	-
+ar:frequence:fadl	فَضْلٌ	faveur, mérite	n	A1	-
+ar:frequence:intaj	إِنْتَاجٌ	production	n	A1	-
+ar:frequence:naql	نَقْلٌ	transport, transfert	n	A1	-
+ar:frequence:ittisal	اِتِّصَالٌ	communication, appel	n	A1	-
+ar:frequence:amaliyya	عَمَلِيَّةٌ	opération, processus	n	A1	-
+ar:frequence:tahlil	تَحْلِيلٌ	analyse	n	A1	-
+ar:frequence:jamiiyy	جَامِعِيٌّ	universitaire	adj	A1	-
+ar:frequence:daraja	دَرَجَةٌ	degré, note, échelon	n	A1	-
+ar:frequence:nass	نَصٌّ	texte	n	A1	-
+ar:frequence:irtifa	اِرْتِفَاعٌ	hauteur, hausse	n	A1	-
+ar:frequence:nisba	نِسْبَةٌ	proportion, pourcentage	n	A1	-
+ar:frequence:ziyada	زِيَادَةٌ	augmentation	n	A1	-
+ar:frequence:ala	أَعْلَى	supérieur, plus haut	adj	A1	-
+ar:frequence:balagha	بَلَغَ	atteindre, parvenir à	v	A1	-
+ar:frequence:taakkada	تَأَكَّدَ	s'assurer, être certain	v	A1	-
+ar:frequence:tahammala	تَحَمَّلَ	supporter, endurer	v	A1	-
+ar:frequence:tadakhkhala	تَدَخَّلَ	intervenir	v	A1	-
+ar:frequence:tawassala	تَوَصَّلَ	parvenir à, aboutir à	v	A1	-
+ar:frequence:taraha	طَرَحَ	proposer, soumettre, jeter	v	A1	-
+ar:frequence:nataja	نَتَجَ	résulter, naître	v	A1	-
+ar:frequence:wajjaha	وَجَّهَ	diriger, adresser	v	A1	-
+ar:frequence:ataha	أَتَاحَ	permettre, offrir la possibilité	v	A1	-
+ar:frequence:ata	أَتَى	venir	v	A1	-
+ar:frequence:arhaba	أَرْهَبَ	terrifier	v	A1	-
+ar:frequence:tahawwul	تَحَوُّلٌ	transformation, changement	n	A1	-
+ar:frequence:taghayyur	تَغَيُّرٌ	changement	n	A1	-
+ar:frequence:tanzim	تَنْظِيمٌ	organisation	n	A1	-
+ar:frequence:tanfidh	تَنْفِيذٌ	exécution, mise en œuvre	n	A1	-
+ar:frequence:tawasul	تَوَاصُلٌ	communication, continuité	n	A1	-
+ar:frequence:ijra	إِجْرَاءٌ	procédure, mesure	n	A1	-
+ar:frequence:itar	إِطَارٌ	cadre	n	A1	-
+ar:frequence:idad	إِعْدَادٌ	préparation	n	A1	-
+ar:frequence:iada	إِعَادَةٌ	répétition, restitution	n	A1	-
+ar:frequence:ijabi	إِيجَابِيٌّ	positif	adj	A1	-
+ar:frequence:nazari	نَظَرِيٌّ	théorique	adj	A1	-
+ar:frequence:mubashir	مُبَاشِرٌ	direct	adj	A1	-
+ar:frequence:mushtarak	مُشْتَرَكٌ	commun, partagé	adj	A1	-
+ar:frequence:mathal	مَثَلٌ	proverbe, exemple, parabole	n	A1	-
+ar:frequence:ibara	عِبَارَةٌ	expression, phrase	n	A1	-
+ar:frequence:wasf	وَصْفٌ	description	n	A1	-
+ar:frequence:mashhad	مَشْهَدٌ	scène, spectacle	n	A1	-
+ar:frequence:qaid	قَائِدٌ	chef, commandant	n	A1	-
+ar:frequence:musallah	مُسَلَّحٌ	armé	adj	A1	-
+ar:frequence:sarukh	صَارُوخٌ	missile, fusée	n	A1	-
+ar:frequence:tahqiq	تَحْقِيقٌ	enquête, réalisation	n	A1	-
+ar:frequence:riasa	رِئَاسَةٌ	présidence	n	A1	-
+ar:frequence:riasi	رِئَاسِيٌّ	présidentiel	adj	A1	-
+ar:frequence:jumhuriyya	جُمْهُورِيَّةٌ	république	n	A1	-
+ar:frequence:wilaya	وِلَايَةٌ	province, mandat, tutelle	n	A1	-
+ar:frequence:qita	قِطَاعٌ	secteur	n	A1	-
+ar:frequence:anadhak	آنَذَاكَ	à cette époque	adv	A1	-
+ar:frequence:hinaidh	حِينَئِذٍ	alors, à ce moment-là	adv	A1	-
+ar:frequence:lahiq	لَاحِقًا	plus tard, ultérieurement	adv	A1	-
+ar:frequence:sari	سَرِيعًا	rapidement	adv	A1	-
+ar:frequence:kaannama	كَأَنَّمَا	comme si	conj	A1	-
+ar:frequence:layta	لَيْتَ	si seulement	det	A1	-
+ar:frequence:ala-nest-ce	أَلَا	n'est-ce pas, attention	det	A1	-
+ar:frequence:bala	بَلَى	si (réponse affirmative à une négation)	det	A1	-
+ar:frequence:ghayra-anna	غَيْرَ أَنَّ	cependant	conj	A1	-
+ar:frequence:maa-anna	مَعَ أَنَّ	bien que	conj	A1	-
+ar:frequence:dhu	ذُو	possesseur de, doté de	n	A1	-
+ar:frequence:umum	عُمُومًا	en général	adv	A1	-
+ar:frequence:rasmiyy	رَسْمِيًّا	officiellement	adv	A1	-
+ar:frequence:maa-dhalik	مَعَ ذٰلِكَ	malgré cela, pourtant	expr	A1	-
+ar:frequence:fi-al-waqi	فِي الْوَاقِعِ	en fait	expr	A1	-
+ar:frequence:ala-sabil-al-mithal	عَلَى سَبِيلِ الْمِثَالِ	par exemple	expr	A1	-
+ar:frequence:bi-shakl-amm	بِشَكْلٍ عَامٍّ	en général	expr	A1	-
+ar:frequence:fi-al-waqt-nafsihi	فِي الْوَقْتِ نَفْسِهِ	en même temps	expr	A1	-
+ar:frequence:bi-fadl	بِفَضْلِ	grâce à	prep	A1	-
+ar:frequence:bi-ma-fi-dhalik	بِمَا فِي ذٰلِكَ	y compris	expr	A1	-
+ar:frequence:bi-stithna	بِاسْتِثْنَاءِ	à l'exception de	prep	A1	-
+ar:frequence:badal-min	بَدَلًا مِنْ	au lieu de	expr	A1	-
+ar:frequence:ihtiram	اِحْتِرَامٌ	respect	n	A1	-
+ar:frequence:ikhtilaf	اِخْتِلَافٌ	différence, divergence	n	A1	-
+ar:frequence:itimad	اِعْتِمَادٌ	dépendance, confiance, accréditation	n	A1	-
+ar:frequence:ittifaqiyya	اِتِّفَاقِيَّةٌ	convention, accord	n	A1	-
+ar:frequence:ittihad	اِتِّحَادٌ	union, fédération	n	A1	-
+ar:frequence:takid	تَأْكِيدٌ	confirmation	n	A1	-
+ar:frequence:taziz	تَعْزِيزٌ	renforcement	n	A1	-
+ar:frequence:tahdid	تَهْدِيدٌ	menace	n	A1	-
+ar:frequence:muttahid	مُتَّحِدٌ	uni	adj	A1	-
+ar:frequence:murtabit	مُرْتَبِطٌ	lié	adj	A1	-
+ar:frequence:murtafi	مُرْتَفِعٌ	élevé, haut	adj	A1	-
+ar:frequence:mutatawwir	مُتَطَوِّرٌ	développé, avancé	adj	A1	-
+ar:frequence:mutaalliq	مُتَعَلِّقٌ	relatif à, lié à	adj	A1	-
+ar:frequence:muhaddad	مُحَدَّدٌ	déterminé, précis	adj	A1	-
+ar:frequence:mustahil	مُسْتَحِيلٌ	impossible	adj	A1	-
+ar:frequence:mumayyaz	مُمَيَّزٌ	distingué, remarquable	adj	A1	-
+ar:frequence:mustakhdim	مُسْتَخْدِمٌ	utilisateur, employeur	n	A1	-
+ar:frequence:muwajaha	مُوَاجَهَةٌ	confrontation	n	A1	-
+ar:frequence:mada	مَدًى	portée, étendue	n	A1	-
+ar:frequence:malaff	مَلَفٌّ	dossier	n	A1	-
+ar:frequence:nahiya	نَاحِيَةٌ	côté, région, aspect	n	A1	-
+ar:frequence:nashat	نَشَاطٌ	activité, énergie	n	A1	-
+ar:frequence:nasr	نَصْرٌ	victoire, secours	n	A1	-
+ar:frequence:nazar	نَظَرٌ	vue, regard, réflexion	n	A1	-
+ar:frequence:namudhaj	نَمُوذَجٌ	modèle, exemple	n	A1	-
+ar:frequence:hala	حَالَةٌ	cas, état	n	A1	-
+ar:frequence:hadath	حَدَثٌ	événement	n	A1	-
+ar:frequence:hin	حِينٌ	moment, temps	n	A1	-
+ar:frequence:kharij-exterieur	خَارِجٌ	extérieur, dehors	n	A1	-
+ar:frequence:dam	دَعْمٌ	soutien	n	A1	-
+ar:frequence:sayyid	سَيِّدٌ	monsieur, maître, seigneur	n	A1	-
+ar:frequence:wad	وَضْعٌ	situation, position	n	A1	-
+ar:frequence:dara	دَارَ	tourner, se dérouler	v	A1	-
+ar:frequence:takawwana	تَكَوَّنَ	se former, être composé	v	A1	-
+ar:frequence:wujud	وُجُودٌ	existence, présence	n	A1	-
+ar:frequence:kalam	كَلَامٌ	parole, discours	n	A1	-
+ar:frequence:qawl	قَوْلٌ	parole, propos	n	A1	-
+ar:frequence:wifqa	وِفْقَ	conformément à	prep	A1	-
+ar:frequence:bi-shani	بِشَأْنِ	au sujet de, concernant	prep	A1	-
+ar:frequence:tujaha	تُجَاهَ	envers, en direction de	prep	A1	-
+ar:frequence:muqabila	مُقَابِلَ	en échange de, face à	prep	A1	-
+ar:frequence:aqall	أَقَلُّ	moins, moindre	adj	A1	-
+ar:frequence:huma	هُمَا	eux deux, elles deux	pron	A1	-
+ar:frequence:ma-zala	مَا زَالَ	ne pas cesser d'être, être encore	expr	A1	-
+ar:frequence:tatwir	تَطْوِيرٌ	développement, amélioration	n	A1	-
+ar:frequence:liqa	لِقَاءٌ	rencontre	n	A1	-
+ar:frequence:jiha	جِهَةٌ	côté, direction, organisme	n	A1	-
+ar:frequence:wajaba	وَجَبَ	être obligatoire, devoir	v	A2	-
+ar:frequence:shaykh	شَيْخٌ	cheikh, vieillard	n	A2	-
+ar:frequence:hayawan	حَيَوَانٌ	animal	n	A2	-
+ar:frequence:hurr	حُرٌّ	libre	adj	A2	-
+ar:frequence:qalilan	قَلِيلًا	un peu, peu	adv	A2	-
+ar:frequence:thamma	ثَمَّةَ	il y a, il existe	adv	A2	-
+ar:frequence:hadir	حَاضِرٌ	présent	n	A2	-
+ar:frequence:thaqafa	ثَقَافَةٌ	culture	n	A2	-
+ar:frequence:fann	فَنٌّ	art	n	A2	-
+ar:frequence:musiqa	مُوسِيقَى	musique	n	A2	-
+ar:frequence:hubb	حُبٌّ	amour	n	A2	-
+ar:frequence:hulm	حُلْمٌ	rêve	n	A2	-
+ar:frequence:sirr	سِرٌّ	secret	n	A2	-
+ar:frequence:mumin	مُؤْمِنٌ	croyant	n	A2	-
+ar:frequence:kafir	كَافِرٌ	mécréant, infidèle	n	A2	-
+ar:frequence:shaytan	شَيْطَانٌ	Satan, démon	n	A2	-
+ar:frequence:dhanb	ذَنْبٌ	péché, faute	n	A2	-
+ar:frequence:sura	سُورَةٌ	sourate	n	A2	-
+ar:frequence:siyam	صِيَامٌ	jeûne	n	A2	-
+ar:frequence:sharia	شَرِيعَةٌ	loi religieuse, charia	n	A2	-
+ar:frequence:mahma	مَهْمَا	quoi que, quel que soit	det	A2	-
+ar:frequence:asaba	أَصَابَ	atteindre, frapper, avoir raison	v	A2	-
+ar:frequence:asraa	أَسْرَعَ	se dépêcher, accélérer	v	A2	-
+ar:frequence:aslaha	أَصْلَحَ	réparer, réformer	v	A2	-
+ar:frequence:akmala	أَكْمَلَ	achever, compléter	v	A2	-
+ar:frequence:amsaka	أَمْسَكَ	tenir, attraper	v	A2	-
+ar:frequence:anha	أَنْهَى	terminer, achever	v	A2	-
+ar:frequence:awqafa	أَوْقَفَ	arrêter, stopper	v	A2	-
+ar:frequence:tarjama	تَرْجَمَ	traduire	v	A2	-
+ar:frequence:tamanna	تَمَنَّى	souhaiter, désirer	v	A2	-
+ar:frequence:khadama	خَدَمَ	servir	v	A2	-
+ar:frequence:rabiha	رَبِحَ	gagner (un profit)	v	A2	-
+ar:frequence:rattaba	رَتَّبَ	ranger, organiser	v	A2	-
+ar:frequence:sahama	سَاهَمَ	contribuer	v	A2	-
+ar:frequence:sabaqa	سَبَقَ	devancer, précéder	v	A2	-
+ar:frequence:sanaa	صَنَعَ	fabriquer, faire	v	A2	-
+ar:frequence:abbara	عَبَّرَ	exprimer	v	A2	-
+ar:frequence:aqada	عَقَدَ	conclure, tenir (une réunion), nouer	v	A2	-
+ar:frequence:faddala	فَضَّلَ	préférer	v	A2	-
+ar:frequence:qabila	قَبِلَ	accepter	v	A2	-
+ar:frequence:qataa	قَطَعَ	couper, parcourir	v	A2	-
+ar:frequence:kabura	كَبُرَ	grandir, devenir grand	v	A2	-
+ar:frequence:malaka	مَلَكَ	posséder	v	A2	-
+ar:frequence:manaa	مَنَعَ	empêcher, interdire	v	A2	-
+ar:frequence:nazzama	نَظَّمَ	organiser	v	A2	-
+ar:frequence:naqala	نَقَلَ	transporter, transmettre	v	A2	-
+ar:frequence:hajama	هَاجَمَ	attaquer	v	A2	-
+ar:frequence:wafaqa	وَافَقَ	être d'accord, approuver	v	A2	-
+ar:frequence:katib	كَاتِبٌ	écrivain, scribe	n	A2	-
+ar:frequence:shair	شَاعِرٌ	poète	n	A2	-
+ar:frequence:muham	مُحَامٍ	avocat	n	A2	-
+ar:frequence:qad-juge	قَاضٍ	juge	n	A2	-
+ar:frequence:jundi	جُنْدِيٌّ	soldat	n	A2	-
+ar:frequence:amir	أَمِيرٌ	prince, émir	n	A2	-
+ar:frequence:aduww	عَدُوٌّ	ennemi	n	A2	-
+ar:frequence:maslaha	مَصْلَحَةٌ	intérêt, service	n	A2	-
+ar:frequence:khutta	خُطَّةٌ	plan	n	A2	-
+ar:frequence:lajna	لَجْنَةٌ	commission, comité	n	A2	-
+ar:frequence:mansib	مَنْصِبٌ	poste, fonction	n	A2	-
+ar:frequence:hujum	هُجُومٌ	attaque	n	A2	-
+ar:frequence:difa	دِفَاعٌ	défense	n	A2	-
+ar:frequence:silah	سِلَاحٌ	arme	n	A2	-
+ar:frequence:khatar	خَطَرٌ	danger	n	A2	-
+ar:frequence:hall	حَلٌّ	solution	n	A2	-
+ar:frequence:taawun	تَعَاوُنٌ	coopération	n	A2	-
+ar:frequence:tarbiya	تَرْبِيَةٌ	éducation, pédagogie	n	A2	-
+ar:frequence:maluma	مَعْلُومَةٌ	information	n	A2	-
+ar:frequence:fahm	فَهْمٌ	compréhension	n	A2	-
+ar:frequence:shakhsiyya	شَخْصِيَّةٌ	personnalité, personnage	n	A2	-
+ar:frequence:fatra	فَتْرَةٌ	période	n	A2	-
+ar:frequence:lahza	لَحْظَةٌ	instant	n	A2	-
+ar:frequence:layla	لَيْلَةٌ	nuit, soirée	n	A2	-
+ar:frequence:thaqafi	ثَقَافِيٌّ	culturel	adj	A2	-
+ar:frequence:tarikhi	تَارِيخِيٌّ	historique	adj	A2	-
+ar:frequence:dini	دِينِيٌّ	religieux	adj	A2	-
+ar:frequence:rasmi	رَسْمِيٌّ	officiel	adj	A2	-
+ar:frequence:shakhsi	شَخْصِيٌّ	personnel	adj	A2	-
+ar:frequence:amni	أَمْنِيٌّ	sécuritaire	adj	A2	-
+ar:frequence:mahalli	مَحَلِّيٌّ	local	adj	A2	-
+ar:frequence:khariji	خَارِجِيٌّ	extérieur, externe	adj	A2	-
+ar:frequence:dakhili	دَاخِلِيٌّ	intérieur, interne	adj	A2	-
+ar:frequence:tabii	طَبِيعِيٌّ	naturel, normal	adj	A2	-
+ar:frequence:haqiqi	حَقِيقِيٌّ	réel, véritable	adj	A2	-
+ar:frequence:asasi	أَسَاسِيٌّ	fondamental, essentiel	adj	A2	-
+ar:frequence:raisi	رَئِيسِيٌّ	principal	adj	A2	-
+ar:frequence:muayyan	مُعَيَّنٌ	déterminé, précis, nommé	adj	A2	-
+ar:frequence:mutaaddid	مُتَعَدِّدٌ	multiple, nombreux	adj	A2	-
+ar:frequence:mustaqill	مُسْتَقِلٌّ	indépendant	adj	A2	-
+ar:frequence:munasib	مُنَاسِبٌ	convenable, approprié	adj	A2	-
+ar:frequence:mashhur	مَشْهُورٌ	célèbre	adj	A2	-
+ar:frequence:maruf	مَعْرُوفٌ	connu	adj	A2	-
+ar:frequence:matlub	مَطْلُوبٌ	demandé, requis	adj	A2	-
+ar:frequence:ittafaqa	اِتَّفَقَ	s'entendre, convenir	v	A2	-
+ar:frequence:ihtarama	اِحْتَرَمَ	respecter	v	A2	-
+ar:frequence:ihtafala	اِحْتَفَلَ	célébrer, fêter	v	A2	-
+ar:frequence:ikhtalafa	اِخْتَلَفَ	différer, être en désaccord	v	A2	-
+ar:frequence:iddaa	اِدَّعَى	prétendre, affirmer	v	A2	-
+ar:frequence:istaqarra	اِسْتَقَرَّ	s'installer, se stabiliser	v	A2	-
+ar:frequence:itamada	اِعْتَمَدَ	se baser sur, dépendre de	v	A2	-
+ar:frequence:iqtaraba	اِقْتَرَبَ	s'approcher	v	A2	-
+ar:frequence:iktashafa	اِكْتَشَفَ	découvrir	v	A2	-
+ar:frequence:intasara	اِنْتَصَرَ	vaincre, triompher	v	A2	-
+ar:frequence:intakhaba	اِنْتَخَبَ	élire	v	A2	-
+ar:frequence:intalaqa	اِنْطَلَقَ	partir, démarrer	v	A2	-
+ar:frequence:taharraka	تَحَرَّكَ	bouger, se mettre en mouvement	v	A2	-
+ar:frequence:tahaqqaqa	تَحَقَّقَ	se réaliser, s'accomplir	v	A2	-
+ar:frequence:tatawwara	تَطَوَّرَ	se développer, évoluer	v	A2	-
+ar:frequence:taallaqa	تَعَلَّقَ	dépendre de, être lié à	v	A2	-
+ar:frequence:tanawala	تَنَاوَلَ	prendre (un repas), traiter de	v	A2	-
+ar:frequence:tawaqqafa	تَوَقَّفَ	s'arrêter	v	A2	-
+ar:frequence:hadhdhara	حَذَّرَ	mettre en garde	v	A2	-
+ar:frequence:harasa	حَرَصَ	tenir à, veiller à	v	A2	-
+ar:frequence:rajaa	رَاجَعَ	réviser, consulter	v	A2	-
+ar:frequence:rabata	رَبَطَ	lier, attacher	v	A2	-
+ar:frequence:rawa	رَوَى	raconter, rapporter	v	A2	-
+ar:frequence:sabbaba	سَبَّبَ	causer	v	A2	-
+ar:frequence:samaha	سَمَحَ	permettre, autoriser	v	A2	-
+ar:frequence:shaa	شَاءَ	vouloir	v	A2	-
+ar:frequence:sadara	صَدَرَ	paraître, être publié, émaner	v	A2	-
+ar:frequence:damma	ضَمَّ	joindre, inclure	v	A2	-
+ar:frequence:ana	عَانَى	souffrir de	v	A2	-
+ar:frequence:farada	فَرَضَ	imposer, rendre obligatoire	v	A2	-
+ar:frequence:qatala-combattre	قَاتَلَ	combattre	v	A2	-
+ar:frequence:qasada	قَصَدَ	viser, avoir l'intention de	v	A2	-
+ar:frequence:qada	قَضَى	passer (du temps), juger, décréter	v	A2	-
+ar:frequence:kashafa	كَشَفَ	révéler, découvrir	v	A2	-
+ar:frequence:lahaza	لَاحَظَ	remarquer	v	A2	-
+ar:frequence:maththala	مَثَّلَ	représenter, jouer (un rôle)	v	A2	-
+ar:frequence:nafa	نَفَى	nier, exiler	v	A2	-
+ar:frequence:wajaha	وَاجَهَ	affronter	v	A2	-
+ar:frequence:warada	وَرَدَ	arriver, être mentionné	v	A2	-
+ar:frequence:wasafa	وَصَفَ	décrire	v	A2	-
+ar:frequence:sahib	صَاحِبٌ	compagnon, propriétaire	n	A2	-
+ar:frequence:ahsan	أَحْسَنُ	meilleur, plus beau	adj	A2	-
+ar:frequence:aswa	أَسْوَأُ	pire	adj	A2	-
+ar:frequence:filan	فِعْلًا	vraiment, effectivement	adv	A2	-
+ar:frequence:taban	طَبْعًا	bien sûr, naturellement	adv	A2	-
+ar:frequence:jamian	جَمِيعًا	tous ensemble, tous	adv	A2	-
+ar:frequence:qariban	قَرِيبًا	bientôt, près	adv	A2	-
+ar:frequence:haqqan	حَقًّا	vraiment	adv	A2	-
+ar:frequence:thaniyan	ثَانِيًا	deuxièmement	adv	A2	-
+ar:frequence:khususan	خُصُوصًا	surtout, notamment	adv	A2	-
+ar:frequence:aslan	أَصْلًا	à l'origine, du tout	adv	A2	-
+ar:frequence:nadiran	نَادِرًا	rarement	adv	A2	-
+ar:frequence:bi-t-takid	بِالتَّأْكِيدِ	certainement, assurément	adv	A2	-
+ar:frequence:ala-l-fawr	عَلَى الْفَوْرِ	tout de suite	expr	A2	-
+ar:frequence:min-jadid	مِنْ جَدِيدٍ	de nouveau	expr	A2	-
+ar:frequence:bi-l-qurb-min	بِالْقُرْبِ مِنْ	près de	expr	A2	-
+ar:frequence:ma-dama	مَا دَامَ	tant que, puisque	conj	A2	-
+ar:frequence:lil-asaf	لِلْأَسَفِ	malheureusement	expr	A2	-
+ar:frequence:fi-l-bidaya	فِي الْبِدَايَةِ	au début	expr	A2	-
+ar:frequence:fi-l-mustaqbal	فِي الْمُسْتَقْبَلِ	à l'avenir	expr	A2	-
+ar:frequence:fi-l-madi	فِي الْمَاضِي	autrefois	expr	A2	-
+ar:frequence:min-thamma	مِنْ ثَمَّ	par conséquent	expr	A2	-
+ar:frequence:muntaj	مُنْتَجٌ	produit	n	A2	-
+ar:frequence:khitab	خِطَابٌ	discours, lettre	n	A2	-
+ar:frequence:hafl	حَفْلٌ	cérémonie, fête	n	A2	-
+ar:frequence:mubarah	مُبَارَاةٌ	match	n	A2	-
+ar:frequence:ghaya	غَايَةٌ	but, fin	n	A2	-
+ar:frequence:istithmar	اِسْتِثْمَارٌ	investissement	n	A2	-
+ar:frequence:taklifa	تَكْلِفَةٌ	coût	n	A2	-
+ar:frequence:musharaka	مُشَارَكَةٌ	participation	n	A2	-
+ar:frequence:musaada	مُسَاعَدَةٌ	aide	n	A2	-
+ar:frequence:muhawala	مُحَاوَلَةٌ	tentative	n	A2	-
+ar:frequence:munasaba	مُنَاسَبَةٌ	occasion	n	A2	-
+ar:frequence:muhafaza	مُحَافَظَةٌ	gouvernorat, préservation	n	A2	-
+ar:frequence:dahiyya	ضَحِيَّةٌ	victime	n	A2	-
+ar:frequence:jarima	جَرِيمَةٌ	crime	n	A2	-
+ar:frequence:sijn	سِجْنٌ	prison	n	A2	-
+ar:frequence:ittiham	اِتِّهَامٌ	accusation	n	A2	-
+ar:frequence:shahid-temoin	شَاهِدٌ	témoin	n	A2	-
+ar:frequence:taghyir	تَغْيِيرٌ	changement	n	A2	-
+ar:frequence:taqaddum	تَقَدُّمٌ	progrès	n	A2	-
+ar:frequence:najah	نَجَاحٌ	réussite	n	A2	-
+ar:frequence:fashal	فَشَلٌ	échec	n	A2	-
+ar:frequence:tahaddi	تَحَدٍّ	défi	n	A2	-
+ar:frequence:fursa	فُرْصَةٌ	occasion, chance	n	A2	-
+ar:frequence:ahammiyya	أَهَمِّيَّةٌ	importance	n	A2	-
+ar:frequence:darura	ضَرُورَةٌ	nécessité	n	A2	-
+ar:frequence:imkaniyya	إِمْكَانِيَّةٌ	possibilité	n	A2	-
+ar:frequence:ihtimal	اِحْتِمَالٌ	probabilité	n	A2	-
+ar:frequence:waqi	وَاقِعٌ	réalité	n	A2	-
+ar:frequence:shuur	شُعُورٌ	sentiment	n	A2	-
+ar:frequence:raghba	رَغْبَةٌ	désir, envie	n	A2	-
+ar:frequence:qudra	قُدْرَةٌ	capacité, pouvoir	n	A2	-
+ar:frequence:adara	أَدَارَ	diriger, gérer, faire tourner	v	A2	-
+ar:frequence:akhraja	أَخْرَجَ	faire sortir, extraire	v	A2	-
+ar:frequence:aththara	أَثَّرَ	influencer, avoir un effet	v	A2	-
+ar:frequence:asqata	أَسْقَطَ	faire tomber, renverser	v	A2	-
+ar:frequence:atlaqa	أَطْلَقَ	lancer, libérer, tirer	v	A2	-
+ar:frequence:ajaba	أَعْجَبَ	plaire	v	A2	-
+ar:frequence:aadda	أَعَدَّ	préparer	v	A2	-
+ar:frequence:afada	أَفَادَ	informer, être utile	v	A2	-
+ar:frequence:alqa	أَلْقَى	jeter, prononcer (un discours)	v	A2	-
+ar:frequence:algha	أَلْغَى	annuler, abolir	v	A2	-
+ar:frequence:anshaa	أَنْشَأَ	fonder, créer	v	A2	-
+ar:frequence:anqadha	أَنْقَذَ	sauver	v	A2	-
+ar:frequence:awdaha	أَوْضَحَ	clarifier, expliquer	v	A2	-
+ar:frequence:ayyada	أَيَّدَ	soutenir, appuyer	v	A2	-
+ar:frequence:haqqaqa	حَقَّقَ	réaliser, accomplir, enquêter	v	A2	-
+ar:frequence:dammara	دَمَّرَ	détruire	v	A2	-
+ar:frequence:rakkaza	رَكَّزَ	concentrer	v	A2	-
+ar:frequence:shakkala	شَكَّلَ	former, constituer	v	A2	-
+ar:frequence:tawwara	طَوَّرَ	développer, perfectionner	v	A2	-
+ar:frequence:arrafa	عَرَّفَ	faire connaître, définir	v	A2	-
+ar:frequence:azzaza	عَزَّزَ	renforcer	v	A2	-
+ar:frequence:naffadha	نَفَّذَ	exécuter, mettre en œuvre	v	A2	-
+ar:frequence:waddaha	وَضَّحَ	clarifier, expliquer	v	A2	-
+ar:frequence:haraba	حَارَبَ	combattre, faire la guerre à	v	A2	-
+ar:frequence:talaba	طَالَبَ	réclamer, exiger	v	A2	-
+ar:frequence:ghadara	غَادَرَ	quitter, partir de	v	A2	-
+ar:frequence:wasala	وَاصَلَ	poursuivre, continuer	v	A2	-
+ar:frequence:taaththara	تَأَثَّرَ	être influencé, être touché	v	A2	-
+ar:frequence:tadammana	تَضَمَّنَ	contenir, comprendre	v	A2	-
+ar:frequence:taarrada	تَعَرَّضَ	être exposé à, subir	v	A2	-
+ar:frequence:tamakkana	تَمَكَّنَ	parvenir à, être capable de	v	A2	-
+ar:frequence:tawasala	تَوَاصَلَ	rester en contact, se poursuivre	v	A2	-
+ar:frequence:tawalla	تَوَلَّى	assumer (une fonction), prendre en charge	v	A2	-
+ar:frequence:tawaqqaa	تَوَقَّعَ	s'attendre à, prévoir	v	A2	-
+ar:frequence:tawajjaha	تَوَجَّهَ	se diriger vers	v	A2	-
+ar:frequence:tawaffara	تَوَفَّرَ	être disponible	v	A2	-
+ar:frequence:tawaffa	تَوَفَّى	rappeler à Lui (Dieu), faire mourir ; au passif, décéder	v	A2	-
+ar:frequence:insahaba	اِنْسَحَبَ	se retirer	v	A2	-
+ar:frequence:indamma	اِنْضَمَّ	rejoindre, adhérer	v	A2	-
+ar:frequence:ittahama	اِتَّهَمَ	accuser	v	A2	-
+ar:frequence:ihtalla	اِحْتَلَّ	occuper	v	A2	-
+ar:frequence:izdada	اِزْدَادَ	augmenter, s'accroître	v	A2	-
+ar:frequence:itarafa	اِعْتَرَفَ	avouer, reconnaître	v	A2	-
+ar:frequence:iqtaraha	اِقْتَرَحَ	proposer	v	A2	-
+ar:frequence:iltazama	اِلْتَزَمَ	s'engager, respecter	v	A2	-
+ar:frequence:imtalaka	اِمْتَلَكَ	posséder	v	A2	-
+ar:frequence:mabna	مَبْنًى	bâtiment	n	A2	-
+ar:frequence:adah	أَدَاةٌ	outil, instrument	n	A2	-
+ar:frequence:jihaz	جِهَازٌ	appareil, dispositif	n	A2	-
+ar:frequence:suluk	سُلُوكٌ	comportement	n	A2	-
+ar:frequence:adab	أَدَبٌ	politesse, littérature	n	A2	-
+ar:frequence:sabr	صَبْرٌ	patience	n	A2	-
+ar:frequence:thiqa	ثِقَةٌ	confiance	n	A2	-
+ar:frequence:qalaq	قَلَقٌ	inquiétude	n	A2	-
+ar:frequence:nawm	نَوْمٌ	sommeil	n	A2	-
+ar:frequence:hadith-evenement	حَادِثٌ	événement, accident	n	A2	-
+ar:frequence:haditha	حَادِثَةٌ	incident, accident	n	A2	-
+ar:frequence:gharib	غَرِيبٌ	étrange, étranger	adj	A2	-
+ar:frequence:hayy	حَيٌّ	vivant	adj	A2	-
+ar:frequence:adraka	أَدْرَكَ	comprendre, atteindre, rattraper	v	A2	-
+ar:frequence:tajawaza	تَجَاوَزَ	dépasser, franchir	v	A2	-
+ar:frequence:taamala	تَعَامَلَ	traiter avec, se comporter	v	A2	-
+ar:frequence:dama	دَامَ	durer, continuer d'être	v	A2	-
+ar:frequence:kada	كَادَ	faillir, être sur le point de	v	A2	-
+ar:frequence:mada-secouler	مَضَى	s'écouler, partir	v	A2	-
+ar:frequence:nashaa	نَشَأَ	grandir, naître, apparaître	v	A2	-
+ar:frequence:mudda	مُدَّةٌ	durée, période	n	A2	-
+ar:frequence:ruh	رُوحٌ	esprit, âme	n	A2	-
+ar:frequence:uslub	أُسْلُوبٌ	style, manière	n	A2	-
+ar:frequence:asas	أَسَاسٌ	base, fondement	n	A2	-
+ar:frequence:hadd	حَدٌّ	limite	n	A2	-
+ar:frequence:nitaq	نِطَاقٌ	étendue, cadre	n	A2	-
+ar:frequence:masafa	مَسَافَةٌ	distance	n	A2	-
+ar:frequence:ittijah	اِتِّجَاهٌ	direction, tendance	n	A2	-
+ar:frequence:kafin	كَافٍ	suffisant	adj	A2	-
+ar:frequence:lazim	لَازِمٌ	nécessaire	adj	A2	-
+ar:frequence:wadih	وَاضِحٌ	clair, évident	adj	A2	-
+ar:frequence:idafiyy	إِضَافِيٌّ	supplémentaire	adj	A2	-
+ar:frequence:adiyy	عَادِيٌّ	ordinaire, normal	adj	A2	-
+ar:frequence:yawmiyy	يَوْمِيٌّ	quotidien	adj	A2	-
+ar:frequence:salih	صَالِحٌ	bon, vertueux, valable	adj	A2	-
+ar:frequence:zahir	ظَاهِرٌ	apparent, évident	adj	A2	-
+ar:frequence:azim	عَظِيمٌ	grand, immense	adj	A2	-
+ar:frequence:qadir	قَادِرٌ	capable, puissant	adj	A2	-
+ar:frequence:wahid	وَحِيدٌ	seul, unique	adj	A2	-
+ar:frequence:muasir	مُعَاصِرٌ	contemporain	adj	A2	-
+ar:frequence:mutaqaddim	مُتَقَدِّمٌ	avancé	adj	A2	-
+ar:frequence:muqbil	مُقْبِلٌ	prochain, qui vient	adj	A2	-
+ar:frequence:mustamirr	مُسْتَمِرٌّ	continu, persistant	adj	A2	-
+ar:frequence:daim	دَائِمٌ	permanent, durable	adj	A2	-
+ar:frequence:maktub	مَكْتُوبٌ	écrit	adj	A2	-
+ar:frequence:munaqasha	مُنَاقَشَةٌ	discussion, débat	n	A2	-
+ar:frequence:ihtilal	اِحْتِلَالٌ	occupation	n	A2	-
+ar:frequence:saytara	سَيْطَرَةٌ	domination, contrôle	n	A2	-
+ar:frequence:unf	عُنْفٌ	violence	n	A2	-
+ar:frequence:irhab	إِرْهَابٌ	terrorisme	n	A2	-
+ar:frequence:wahda	وَحْدَةٌ	unité, solitude	n	A2	-
+ar:frequence:khilaf	خِلَافٌ	désaccord, divergence	n	A2	-
+ar:frequence:sira	صِرَاعٌ	conflit, lutte	n	A2	-
+ar:frequence:ana-signifier	عَنَى	signifier, vouloir dire	v	A2	-
+ar:frequence:lazima	لَزِمَ	être nécessaire, rester attaché à	v	A2	-
+ar:frequence:fia	فِئَةٌ	catégorie, groupe	n	A2	-
+ar:frequence:shabab	شَبَابٌ	jeunesse, jeunes	n	A2	-
+ar:frequence:hafla	حَفْلَةٌ	fête, soirée	n	A2	-
+ar:frequence:shukr	شُكْرٌ	remerciement	n	A2	-
+ar:frequence:ahd	عَهْدٌ	pacte, engagement, époque	n	A2	-
+ar:frequence:safara	سَفَارَةٌ	ambassade	n	A2	-
+ar:frequence:mina	مِينَاءٌ	port	n	A2	-
+ar:frequence:bahriyy	بَحْرِيٌّ	maritime	adj	A2	-
+ar:frequence:jawwiyy	جَوِّيٌّ	aérien	adj	A2	-
+ar:frequence:maddiyy	مَادِّيٌّ	matériel	adj	A2	-
+ar:frequence:manawiyy	مَعْنَوِيٌّ	moral, immatériel	adj	A2	-
+ar:frequence:ruhiyy	رُوحِيٌّ	spirituel	adj	A2	-
+ar:frequence:nafsiyy	نَفْسِيٌّ	psychologique	adj	A2	-
+ar:frequence:fikriyy	فِكْرِيٌّ	intellectuel	adj	A2	-
+ar:frequence:adabiyy	أَدَبِيٌّ	littéraire	adj	A2	-
+ar:frequence:lughawiyy	لُغَوِيٌّ	linguistique	adj	A2	-
+ar:frequence:talimiyy	تَعْلِيمِيٌّ	éducatif	adj	A2	-
+ar:frequence:tarbawiyy	تَرْبَوِيٌّ	pédagogique	adj	A2	-
+ar:frequence:tibbiyy	طِبِّيٌّ	médical	adj	A2	-
+ar:frequence:dusturiyy	دُسْتُورِيٌّ	constitutionnel	adj	A2	-
+ar:frequence:qadaiyy	قَضَائِيٌّ	judiciaire	adj	A2	-
+ar:frequence:idariyy	إِدَارِيٌّ	administratif	adj	A2	-
+ar:frequence:hukumiyy	حُكُومِيٌّ	gouvernemental	adj	A2	-
+ar:frequence:madaniyy	مَدَنِيٌّ	civil	adj	A2	-
+ar:frequence:barlaman	بَرْلَمَانٌ	parlement	n	A2	-
+ar:frequence:taswit	تَصْوِيتٌ	vote	n	A2	-
+ar:frequence:hamla	حَمْلَةٌ	campagne, offensive	n	A2	-
+ar:frequence:siyada	سِيَادَةٌ	souveraineté	n	A2	-
+ar:frequence:shariyya	شَرْعِيَّةٌ	légitimité	n	A2	-
+ar:frequence:qabul	قَبُولٌ	acceptation	n	A2	-
+ar:frequence:man	مَنْعٌ	interdiction	n	A2	-
+ar:frequence:niyya	نِيَّةٌ	intention	n	A2	-
+ar:frequence:kufr	كُفْرٌ	mécréance	n	A2	-
+ar:frequence:halal	حَلَالٌ	licite	adj	A2	-
+ar:frequence:haram	حَرَامٌ	illicite, interdit	adj	A2	-
+ar:frequence:sunna	سُنَّةٌ	tradition (prophétique), usage	n	A2	-
+ar:frequence:fiqh	فِقْهٌ	jurisprudence islamique	n	A2	-
+ar:frequence:sira-biographie	سِيرَةٌ	biographie, conduite	n	A2	-
+ar:frequence:jihad	جِهَادٌ	effort, lutte, jihad	n	A2	-
+ar:frequence:tafsir	تَفْسِيرٌ	exégèse, explication	n	A2	-
+ar:frequence:fitna	فِتْنَةٌ	épreuve, discorde, tentation	n	A2	-
+ar:frequence:musiba	مُصِيبَةٌ	malheur, calamité	n	A2	-
+ar:frequence:rizq	رِزْقٌ	subsistance, bienfait	n	A2	-
+ar:frequence:baraka	بَرَكَةٌ	bénédiction	n	A2	-
+ar:frequence:nima	نِعْمَةٌ	bienfait, grâce	n	A2	-
+ar:frequence:sharaf	شَرَفٌ	honneur, noblesse	n	A2	-
+ar:frequence:jahl	جَهْلٌ	ignorance	n	A2	-
+ar:frequence:nasiha	نَصِيحَةٌ	conseil	n	A2	-
+ar:frequence:waqf	وَقْفٌ	fondation pieuse, arrêt	n	A2	-
+ar:frequence:mirath	مِيرَاثٌ	héritage	n	A2	-
+ar:frequence:mizaniyya	مِيزَانِيَّةٌ	budget	n	A2	-
+ar:frequence:faida	فَائِدَةٌ	utilité, intérêt, bénéfice	n	A2	-
+ar:frequence:mawarid	مَوَارِدُ	ressources	n	A2	-
+ar:frequence:istihlak	اِسْتِهْلَاكٌ	consommation	n	A2	-
+ar:frequence:mustathmir	مُسْتَثْمِرٌ	investisseur	n	A2	-
+ar:frequence:milkiyya	مِلْكِيَّةٌ	propriété	n	A2	-
+ar:frequence:malik	مَالِكٌ	propriétaire	n	A2	-
+ar:frequence:mushtari	مُشْتَرٍ	acheteur	n	A2	-
+ar:frequence:handasa	هَنْدَسَةٌ	ingénierie, géométrie	n	A2	-
+ar:frequence:ghaz	غَازٌ	gaz	n	A2	-
+ar:frequence:sail	سَائِلٌ	liquide	n	A2	-
+ar:frequence:daght	ضَغْطٌ	pression, tension	n	A2	-
+ar:frequence:saratan	سَرَطَانٌ	cancer	n	A2	-
+ar:frequence:qalbiyy	قَلْبِيٌّ	cardiaque	adj	A2	-
+ar:frequence:ghidha	غِذَاءٌ	nourriture, aliment	n	A2	-
+ar:frequence:madrasiyy	مَدْرَسِيٌّ	scolaire	adj	A2	-
+ar:frequence:dirasiyy	دِرَاسِيٌّ	d'étude, scolaire	adj	A2	-
+ar:frequence:mudarris	مُدَرِّسٌ	enseignant	n	A2	-
+ar:frequence:alama	عَلَامَةٌ	signe, note	n	A2	-
+ar:frequence:mahad	مَعْهَدٌ	institut	n	A2	-
+ar:frequence:kulliyya	كُلِّيَّةٌ	faculté	n	A2	-
+ar:frequence:akadimiyya	أَكَادِيمِيَّةٌ	académie	n	A2	-
+ar:frequence:muallif	مُؤَلِّفٌ	auteur	n	A2	-
+ar:frequence:talif	تَأْلِيفٌ	composition, rédaction	n	A2	-
+ar:frequence:nashr	نَشْرٌ	publication, diffusion	n	A2	-
+ar:frequence:marji	مَرْجِعٌ	référence	n	A2	-
+ar:frequence:maqala	مَقَالَةٌ	article	n	A2	-
+ar:frequence:qasida	قَصِيدَةٌ	poème	n	A2	-
+ar:frequence:riwaya	رِوَايَةٌ	roman, récit, version	n	A2	-
+ar:frequence:film	فِيلْمٌ	film	n	A2	-
+ar:frequence:ughniya	أُغْنِيَةٌ	chanson	n	A2	-
+ar:frequence:mumaththil	مُمَثِّلٌ	acteur, représentant	n	A2	-
+ar:frequence:jumhur	جُمْهُورٌ	public, foule	n	A2	-
+ar:frequence:shir	شِعْرٌ	poésie	n	A2	-
+ar:frequence:madmun	مَضْمُونٌ	contenu	n	A2	-
+ar:frequence:mustalah	مُصْطَلَحٌ	terme, expression technique	n	A2	-
+ar:frequence:tabir	تَعْبِيرٌ	expression	n	A2	-
+ar:frequence:amin	آمِنٌ	sûr, en sécurité	adj	A2	-
+ar:frequence:mufid	مُفِيدٌ	utile	adj	A2	-
+ar:frequence:mumtaz	مُمْتَازٌ	excellent	adj	A2	-
+ar:frequence:rai	رَائِعٌ	magnifique, merveilleux	adj	A2	-
+ar:frequence:mulim	مُؤْلِمٌ	douloureux	adj	A2	-
+ar:frequence:wai	وَاعٍ	conscient	adj	A2	-
+ar:frequence:mutakhassis	مُتَخَصِّصٌ	spécialisé, spécialiste	adj	A2	-
+ar:frequence:maqtul	مَقْتُولٌ	tué	adj	A2	-
+ar:frequence:jarih	جَرِيحٌ	blessé	adj	A2	-
+ar:frequence:muttaham	مُتَّهَمٌ	accusé	adj	A2	-
+ar:frequence:mujrim	مُجْرِمٌ	criminel	adj	A2	-
+ar:frequence:zair	زَائِرٌ	visiteur	n	A2	-
+ar:frequence:hajm	حَجْمٌ	volume, taille	n	A2	-
+ar:frequence:tul	طُولٌ	longueur	n	A2	-
+ar:frequence:sura-vitesse	سُرْعَةٌ	vitesse	n	A2	-
+ar:frequence:kammiyya	كَمِّيَّةٌ	quantité	n	A2	-
+ar:frequence:muaddal	مُعَدَّلٌ	taux, moyenne	n	A2	-
+ar:frequence:inkhifad	اِنْخِفَاضٌ	baisse	n	A2	-
+ar:frequence:naqs	نَقْصٌ	manque, diminution	n	A2	-
+ar:frequence:kathra	كَثْرَةٌ	abondance, grand nombre	n	A2	-
+ar:frequence:qilla	قِلَّةٌ	rareté, petit nombre	n	A2	-
+ar:frequence:awsat	أَوْسَطُ	moyen, du milieu	adj	A2	-
+ar:frequence:adna	أَدْنَى	inférieur, minimum	adj	A2	-
+ar:frequence:aqsa	أَقْصَى	extrême, maximum	adj	A2	-
+ar:frequence:madkhal	مَدْخَلٌ	entrée	n	A2	-
+ar:frequence:makhraj	مَخْرَجٌ	sortie	n	A2	-
+ar:frequence:sala	صَالَةٌ	salle, salon	n	A2	-
+ar:frequence:haql	حَقْلٌ	champ	n	A2	-
+ar:frequence:bir	بِئْرٌ	puits	n	A2	-
+ar:frequence:raiha	رَائِحَةٌ	odeur	n	A2	-
+ar:frequence:tam	طَعْمٌ	goût	n	A2	-
+ar:frequence:ajaza	أَجَازَ	autoriser, permettre	v	A2	-
+ar:frequence:ajbara	أَجْبَرَ	contraindre, forcer	v	A2	-
+ar:frequence:akhtaa	أَخْطَأَ	se tromper, commettre une faute	v	A2	-
+ar:frequence:ashada	أَشَادَ	louer, faire l'éloge de	v	A2	-
+ar:frequence:allafa	أَلَّفَ	composer, rédiger	v	A2	-
+ar:frequence:awjada	أَوْجَدَ	créer, faire exister	v	A2	-
+ar:frequence:awqaa	أَوْقَعَ	faire tomber, provoquer	v	A2	-
+ar:frequence:baraza	بَرَزَ	se distinguer, apparaître	v	A2	-
+ar:frequence:baatha	بَعَثَ	envoyer, ressusciter	v	A2	-
+ar:frequence:tajammaa	تَجَمَّعَ	se rassembler	v	A2	-
+ar:frequence:taharrara	تَحَرَّرَ	se libérer	v	A2	-
+ar:frequence:takhallasa	تَخَلَّصَ	se débarrasser de	v	A2	-
+ar:frequence:tasaala	تَسَاءَلَ	se demander	v	A2	-
+ar:frequence:tasadda	تَصَدَّى	s'opposer à, faire face à	v	A2	-
+ar:frequence:tazahara	تَظَاهَرَ	manifester, faire semblant	v	A2	-
+ar:frequence:taghallaba	تَغَلَّبَ	triompher de	v	A2	-
+ar:frequence:tafaala	تَفَاعَلَ	interagir, réagir	v	A2	-
+ar:frequence:taqabbala	تَقَبَّلَ	accepter	v	A2	-
+ar:frequence:tamattaa	تَمَتَّعَ	jouir de, profiter de	v	A2	-
+ar:frequence:haraqa	حَرَقَ	brûler	v	A2	-
+ar:frequence:hasama	حَسَمَ	trancher, régler	v	A2	-
+ar:frequence:haka	حَكَى	raconter	v	A2	-
+ar:frequence:khada	خَاضَ	s'engager dans, plonger dans	v	A2	-
+ar:frequence:dabbara	دَبَّرَ	organiser, manigancer	v	A2	-
+ar:frequence:raa	رَاعَى	tenir compte de, veiller sur	v	A2	-
+ar:frequence:zawwada	زَوَّدَ	fournir, approvisionner	v	A2	-
+ar:frequence:saa	سَاءَ	être mauvais, déplaire	v	A2	-
+ar:frequence:samaha-pardonner	سَامَحَ	pardonner	v	A2	-
+ar:frequence:sahaba	سَحَبَ	tirer, retirer	v	A2	-
+ar:frequence:salaba	سَلَبَ	dépouiller, voler	v	A2	-
+ar:frequence:sahhala	سَهَّلَ	faciliter	v	A2	-
+ar:frequence:sawwa	سَوَّى	égaliser, arranger	v	A2	-
+ar:frequence:shatama	شَتَمَ	injurier	v	A2	-
+ar:frequence:shadda	شَدَّ	tirer, serrer	v	A2	-
+ar:frequence:shaghghala	شَغَّلَ	faire fonctionner, employer	v	A2	-
+ar:frequence:sagha	صَاغَ	formuler, forger	v	A2	-
+ar:frequence:sawwara	صَوَّرَ	photographier, représenter	v	A2	-
+ar:frequence:daqa	ضَاقَ	devenir étroit, être à l'étroit	v	A2	-
+ar:frequence:taba	طَابَ	être bon, être agréable	v	A2	-
+ar:frequence:tabaa-imprimer	طَبَعَ	imprimer, sceller	v	A2	-
+ar:frequence:abbaa	عَبَّأَ	remplir, mobiliser	v	A2	-
+ar:frequence:asa	عَسَى	peut-être, il se peut que	v	A2	-
+ar:frequence:aqqada	عَقَّدَ	compliquer	v	A2	-
+ar:frequence:faqa	فَاقَ	surpasser	v	A2	-
+ar:frequence:fawada	فَاوَضَ	négocier	v	A2	-
+ar:frequence:qawama	قَاوَمَ	résister	v	A2	-
+ar:frequence:qasara	قَصَرَ	raccourcir, limiter	v	A2	-
+ar:frequence:qaliqa	قَلِقَ	s'inquiéter	v	A2	-
+ar:frequence:labba	لَبَّى	répondre (à un appel), satisfaire	v	A2	-
+ar:frequence:manna	مَنَّ	accorder une faveur	v	A2	-
+ar:frequence:nada	نَادَى	appeler, héler	v	A2	-
+ar:frequence:nasaba	نَسَبَ	attribuer	v	A2	-
+ar:frequence:naqada	نَقَدَ	critiquer, payer comptant	v	A2	-
+ar:frequence:haddada-menacer	هَدَّدَ	menacer	v	A2	-
+ar:frequence:hayyaa	هَيَّأَ	préparer, disposer	v	A2	-
+ar:frequence:waththaqa	وَثَّقَ	documenter, consolider	v	A2	-
+ar:frequence:wassa	وَصَّى	recommander, léguer	v	A2	-
+ar:frequence:wakkala	وَكَّلَ	mandater	v	A2	-
+ar:frequence:athara	آثَرَ	préférer	v	A2	-
+ar:frequence:ablagha	أَبْلَغَ	informer, faire parvenir	v	A2	-
+ar:frequence:abrama	أَبْرَمَ	conclure (un accord)	v	A2	-
+ar:frequence:ajjala	أَجَّلَ	reporter	v	A2	-
+ar:frequence:ahraja	أَحْرَجَ	embarrasser	v	A2	-
+ar:frequence:ashfaqa	أَشْفَقَ	avoir pitié, craindre	v	A2	-
+ar:frequence:adaa	أَضَاءَ	éclairer	v	A2	-
+ar:frequence:aghna	أَغْنَى	enrichir, suffire	v	A2	-
+ar:frequence:aqsama	أَقْسَمَ	jurer	v	A2	-
+ar:frequence:akrama	أَكْرَمَ	honorer, traiter avec générosité	v	A2	-
+ar:frequence:amadda	أَمَدَّ	fournir, étendre	v	A2	-
+ar:frequence:anama	أَنْعَمَ	combler de bienfaits	v	A2	-
+ar:frequence:awrada	أَوْرَدَ	citer, mentionner	v	A2	-
+ar:frequence:taharruk	تَحَرُّكٌ	mouvement, déplacement	n	A2	-
+ar:frequence:tahwil	تَحْوِيلٌ	transfert, conversion	n	A2	-
+ar:frequence:tasarruf	تَصَرُّفٌ	comportement, acte	n	A2	-
+ar:frequence:tasmim	تَصْمِيمٌ	conception, design, détermination	n	A2	-
+ar:frequence:tasnif	تَصْنِيفٌ	classement	n	A2	-
+ar:frequence:tarif	تَعْرِيفٌ	définition, présentation	n	A2	-
+ar:frequence:tafkir	تَفْكِيرٌ	réflexion, pensée	n	A2	-
+ar:frequence:taqdir	تَقْدِيرٌ	estimation, appréciation, respect	n	A2	-
+ar:frequence:taqsim	تَقْسِيمٌ	division, répartition	n	A2	-
+ar:frequence:taqlid	تَقْلِيدٌ	tradition, imitation	n	A2	-
+ar:frequence:takwin	تَكْوِينٌ	formation, constitution	n	A2	-
+ar:frequence:tamthil	تَمْثِيلٌ	représentation, jeu d'acteur	n	A2	-
+ar:frequence:tamwil	تَمْوِيلٌ	financement	n	A2	-
+ar:frequence:tawjih	تَوْجِيهٌ	orientation, direction	n	A2	-
+ar:frequence:tawzi	تَوْزِيعٌ	distribution	n	A2	-
+ar:frequence:tawazun	تَوَازُنٌ	équilibre	n	A2	-
+ar:frequence:tawqi	تَوْقِيعٌ	signature	n	A2	-
+ar:frequence:tawaqqu	تَوَقُّعٌ	prévision, attente	n	A2	-
+ar:frequence:tawfir	تَوْفِيرٌ	économie, fourniture	n	A2	-
+ar:frequence:tawdih	تَوْضِيحٌ	éclaircissement	n	A2	-
+ar:frequence:tawattur	تَوَتُّرٌ	tension	n	A2	-
+ar:frequence:ihsa	إِحْصَاءٌ	statistique, recensement	n	A2	-
+ar:frequence:injaz	إِنْجَازٌ	réalisation	n	A2	-
+ar:frequence:insaniyya	إِنْسَانِيَّةٌ	humanité	n	A2	-
+ar:frequence:insha	إِنْشَاءٌ	création, construction, rédaction	n	A2	-
+ar:frequence:inqadh	إِنْقَاذٌ	sauvetage	n	A2	-
+ar:frequence:inha	إِنْهَاءٌ	achèvement	n	A2	-
+ar:frequence:salbi	سَلْبِيٌّ	négatif	adj	A2	-
+ar:frequence:majjani	مَجَّانِيٌّ	gratuit	adj	A2	-
+ar:frequence:majjanan	مَجَّانًا	gratuitement	adv	A2	-
+ar:frequence:ali	آلِيٌّ	automatique, mécanique	adj	A2	-
+ar:frequence:kahrabai	كَهْرَبَائِيٌّ	électrique	adj	A2	-
+ar:frequence:nawawi	نَوَوِيٌّ	nucléaire	adj	A2	-
+ar:frequence:bii	بِيئِيٌّ	environnemental	adj	A2	-
+ar:frequence:taqni	تَقْنِيٌّ	technique	adj	A2	-
+ar:frequence:amali	عَمَلِيٌّ	pratique	adj	A2	-
+ar:frequence:falsafi	فَلْسَفِيٌّ	philosophique	adj	A2	-
+ar:frequence:waqii	وَاقِعِيٌّ	réaliste	adj	A2	-
+ar:frequence:mutawaqqa	مُتَوَقَّعٌ	attendu, prévu	adj	A2	-
+ar:frequence:mutabadal	مُتَبَادَلٌ	réciproque	adj	A2	-
+ar:frequence:mutanawwi	مُتَنَوِّعٌ	varié	adj	A2	-
+ar:frequence:mutazayid	مُتَزَايِدٌ	croissant	adj	A2	-
+ar:frequence:mutatarrif	مُتَطَرِّفٌ	extrémiste	adj	A2	-
+ar:frequence:mutadil	مُعْتَدِلٌ	modéré	adj	A2	-
+ar:frequence:ramz	رَمْزٌ	symbole, code	n	A2	-
+ar:frequence:hikaya	حِكَايَةٌ	conte, récit	n	A2	-
+ar:frequence:didd-contraire	ضِدٌّ	contraire	n	A2	-
+ar:frequence:batal	بَطَلٌ	héros, champion	n	A2	-
+ar:frequence:dabit	ضَابِطٌ	officier	n	A2	-
+ar:frequence:muqatil	مُقَاتِلٌ	combattant	n	A2	-
+ar:frequence:qasf	قَصْفٌ	bombardement	n	A2	-
+ar:frequence:qunbula	قُنْبُلَةٌ	bombe	n	A2	-
+ar:frequence:dabbaba	دَبَّابَةٌ	char	n	A2	-
+ar:frequence:hisar	حِصَارٌ	siège, blocus	n	A2	-
+ar:frequence:insihab	اِنْسِحَابٌ	retrait	n	A2	-
+ar:frequence:asir	أَسِيرٌ	prisonnier, captif	n	A2	-
+ar:frequence:rahina	رَهِينَةٌ	otage	n	A2	-
+ar:frequence:khatf	خَطْفٌ	enlèvement	n	A2	-
+ar:frequence:tafjir	تَفْجِيرٌ	explosion, attentat	n	A2	-
+ar:frequence:infijar	اِنْفِجَارٌ	explosion	n	A2	-
+ar:frequence:qatil	قَتِيلٌ	tué, victime	n	A2	-
+ar:frequence:dawa	دَعْوَى	procès, plainte, prétention	n	A2	-
+ar:frequence:shakwa	شَكْوَى	plainte	n	A2	-
+ar:frequence:balagh	بَلَاغٌ	communiqué, signalement	n	A2	-
+ar:frequence:itiqal	اِعْتِقَالٌ	arrestation	n	A2	-
+ar:frequence:afw	عَفْوٌ	pardon, amnistie	n	A2	-
+ar:frequence:idam	إِعْدَامٌ	exécution (peine capitale)	n	A2	-
+ar:frequence:malaki	مَلَكِيٌّ	royal	adj	A2	-
+ar:frequence:mamlaka	مَمْلَكَةٌ	royaume	n	A2	-
+ar:frequence:imara	إِمَارَةٌ	émirat, principauté	n	A2	-
+ar:frequence:inqilab	اِنْقِلَابٌ	coup d'État, renversement	n	A2	-
+ar:frequence:intifada	اِنْتِفَاضَةٌ	soulèvement	n	A2	-
+ar:frequence:istifta	اِسْتِفْتَاءٌ	référendum	n	A2	-
+ar:frequence:marsum	مَرْسُومٌ	décret	n	A2	-
+ar:frequence:laiha	لَائِحَةٌ	règlement, liste	n	A2	-
+ar:frequence:ajz	عَجْزٌ	déficit, incapacité	n	A2	-
+ar:frequence:izdihar	اِزْدِهَارٌ	prospérité	n	A2	-
+ar:frequence:mahsul	مَحْصُولٌ	récolte	n	A2	-
+ar:frequence:masa	مَسَاءً	le soir	adv	A2	-
+ar:frequence:sabah	صَبَاحًا	le matin	adv	A2	-
+ar:frequence:layl	لَيْلًا	de nuit	adv	A2	-
+ar:frequence:indaidh	عِنْدَئِذٍ	alors, à ce moment-là	adv	A2	-
+ar:frequence:anif	آنِفًا	tout à l'heure, précédemment	adv	A2	-
+ar:frequence:bi-but	بِبُطْءٍ	lentement	adv	A2	-
+ar:frequence:mutaakhkhir	مُتَأَخِّرًا	tard, en retard	adv	A2	-
+ar:frequence:ajal	أَجَلْ	oui, en effet	det	A2	-
+ar:frequence:kalla	كَلَّا	non, certes pas	det	A2	-
+ar:frequence:la-siyyama	لَا سِيَّمَا	surtout, notamment	conj	A2	-
+ar:frequence:ada	عَدَا	excepté	prep	A2	-
+ar:frequence:mudh	مُذْ	depuis	prep	A2	-
+ar:frequence:aynama	أَيْنَمَا	où que	conj	A2	-
+ar:frequence:kila	كِلَا	les deux (masculin)	det	A2	-
+ar:frequence:kilta	كِلْتَا	les deux (féminin)	det	A2	-
+ar:frequence:kaffa	كَافَّةً	tous, dans leur ensemble	adv	A2	-
+ar:frequence:tahdid-precisement	تَحْدِيدًا	précisément	adv	A2	-
+ar:frequence:asas-essentiellement	أَسَاسًا	essentiellement	adv	A2	-
+ar:frequence:nisbiyy	نِسْبِيًّا	relativement	adv	A2	-
+ar:frequence:kulliyy	كُلِّيًّا	totalement	adv	A2	-
+ar:frequence:juziyy	جُزْئِيًّا	partiellement	adv	A2	-
+ar:frequence:yawmiyy-quotidiennement	يَوْمِيًّا	quotidiennement	adv	A2	-
+ar:frequence:sanawiyy	سَنَوِيًّا	annuellement	adv	A2	-
+ar:frequence:shahriyy	شَهْرِيًّا	mensuellement	adv	A2	-
+ar:frequence:amaliyy	عَمَلِيًّا	en pratique	adv	A2	-
+ar:frequence:nazariyy	نَظَرِيًّا	théoriquement	adv	A2	-
+ar:frequence:tadrijiyy	تَدْرِيجِيًّا	progressivement	adv	A2	-
+ar:frequence:fawr	فَوْرًا	immédiatement	adv	A2	-
+ar:frequence:khata	خَطَأً	par erreur	adv	A2	-
+ar:frequence:sirr-en	سِرًّا	en secret	adv	A2	-
+ar:frequence:ala-kulli-hal	عَلَى كُلِّ حَالٍ	en tout cas	expr	A2	-
+ar:frequence:bi-ibara-ukhra	بِعِبَارَةٍ أُخْرَى	autrement dit	expr	A2	-
+ar:frequence:ala-al-aks	عَلَى الْعَكْسِ	au contraire	expr	A2	-
+ar:frequence:min-jiha	مِنْ جِهَةٍ	d'une part	expr	A2	-
+ar:frequence:min-nahiya-ukhra	مِنْ نَاحِيَةٍ أُخْرَى	d'autre part	expr	A2	-

@@ -1,0 +1,611 @@
+n	français	nature	niveau	thème anglais	anglais
+804	communicatif	adj	B2	caractere	communicative
+805	malhonnêteté	n	B2	caractere	dishonesty
+806	élégance	n	B2	caractere	elegance
+812	originalité	n	B2	caractere	originality
+814	persévérance	n	B2	caractere	perseverance
+815	persévérance, ténacité	n	B2	caractere	persistence
+816	ponctualité	n	B2	caractere	punctuality
+819	sévère, austère	adj	B2	caractere	stern
+820	irréfléchi, inconsidéré	adj	B2	caractere	thoughtless
+826	stupidité, bêtise	n	B2	caractere	stupidity
+896	rêveur	n	B2	caractere	dreamer
+903	tricheur	n	B2	caractere	cheater
+965	superstitieux	adj	B2	caractere	superstitious
+989	impolitesse, grossièreté	n	B2	caractere	rudeness
+1031	intello, geek	adj	B2	caractere	nerdy
+1034	insistant, arriviste	adj	B2	caractere	pushy
+1035	qui s'est fait tout seul	adj	B2	caractere	self-made
+1036	qui a beaucoup voyagé	adj	B2	caractere	well-travelled
+1042	accepter la plaisanterie	expr	B2	caractere	to take a joke
+1045	sérieux dans, déterminé à	adj	B2	caractere	serious about
+1050	donner l'exemple	expr	B2	caractere	to set an example
+1051	gagner le respect	expr	B2	caractere	to earn respect
+1059	prétentieux, snob	adj	B2	caractere	stuck-up
+687	large d'esprit	adj	C1	caractere	broad-minded
+692	d'un bon naturel	adj	C1	caractere	good-natured
+703	empathie	n	C1	caractere	empathy
+708	sans cœur	adj	C1	caractere	cold-hearted
+713	gaieté	n	C1	caractere	cheerfulness
+721	fiable	adj	C1	caractere	dependable
+727	décidé, résolu	adj	C1	caractere	decisive
+730	trompeur, fourbe	adj	C1	caractere	deceitful
+734	cancanier, qui aime les commérages	adj	C1	caractere	gossipy
+750	déloyal	adj	C1	caractere	disloyal
+754	curieux, inquisiteur	adj	C1	caractere	inquisitive
+757	soupe au lait, colérique	adj	C1	caractere	quick-tempered
+766	qui a des principes	adj	C1	caractere	principled
+769	retors, sournois	adj	C1	caractere	devious
+772	malveillant	adj	C1	caractere	malicious
+777	pompeux, prétentieux	adj	C1	caractere	pompous
+782	persévérant	adj	C1	caractere	persevering
+786	instable, lunatique	adj	C1	caractere	volatile
+790	indiscret	adj	C1	caractere	indiscreet
+796	cultivé	adj	C1	caractere	cultured
+807	inné	adj	C1	caractere	inborn
+810	méfiant	adj	C1	caractere	mistrustful
+817	querelleur	adj	C1	caractere	quarrelsome
+822	estime	n	C1	caractere	esteem
+825	viril	adj	C1	caractere	manly
+829	modération	n	C1	caractere	moderation
+832	escroc	n	C1	caractere	crook
+835	odieux, insupportable	adj	C1	caractere	obnoxious
+839	méfiant, prudent	adj	C1	caractere	wary
+842	extravagance, prodigalité	n	C1	caractere	extravagance
+845	négligent	adj	C1	caractere	neglectful
+848	verve, brio	n	C1	caractere	verve
+851	naïveté	n	C1	caractere	naivety
+854	résilience, capacité de résistance	n	C1	caractere	resilience
+858	ingéniosité	n	C1	caractere	ingenuity
+897	inventif	adj	C1	caractere	inventive
+902	énergique, vigoureux	adj	C1	caractere	forceful
+907	culotté, impertinent	adj	C1	caractere	sassy
+967	antisocial ; peu sociable	adj	C1	caractere	antisocial
+970	névrosé	adj	C1	caractere	neurotic
+973	dextérité	n	C1	caractere	dexterity
+976	sottise, bêtise	n	C1	caractere	foolishness
+980	insistant	adj	C1	caractere	insistent
+984	sympathique	adj	C1	caractere	likeable
+988	idiotie	n	C1	caractere	idiocy
+996	dogmatique, qui a des avis tranchés	adj	C1	caractere	opinionated
+1008	sarcastique, narquois	adj	C1	caractere	snarky
+1017	immaturité	n	C1	caractere	immaturity
+1027	louche, sournois	adj	C1	caractere	shifty
+1039	résolu, obstiné	adj	C1	caractere	single-minded
+1048	les gens discrets cachent souvent une grande profondeur	expr	C1	caractere	still waters run deep
+1054	sans pitié, de sang-froid ; à sang froid	adj	C1	caractere	cold-blooded
+1057	à la voix douce	adj	C1	caractere	soft-spoken
+706	altruiste	adj	C2	caractere	altruistic
+778	moralisateur, pharisien	adj	C2	caractere	self-righteous
+794	cordial, jovial	adj	C2	caractere	genial
+860	excentricité	n	C2	caractere	eccentricity
+865	indulgence ; petit plaisir	n	C2	caractere	indulgence
+870	rebelle, capricieux	adj	C2	caractere	wayward
+875	particularité, manie	n	C2	caractere	idiosyncrasy
+880	snobisme	n	C2	caractere	snobbery
+885	lubrique, malsain	adj	C2	caractere	prurient
+891	dégénéré	adj	C2	caractere	degenerate
+901	prodige	n	C2	caractere	prodigy
+911	avarice, cupidité	n	C2	caractere	avarice
+916	exubérant, débordant d'enthousiasme	adj	C2	caractere	ebullient
+921	impérieux, autoritaire	adj	C2	caractere	imperious
+926	laconique	adj	C2	caractere	laconic
+931	trop zélé, importun	adj	C2	caractere	officious
+936	prodigue	adj	C2	caractere	prodigal
+941	récalcitrant	adj	C2	caractere	recalcitrant
+946	attentionné, prévenant	adj	C2	caractere	solicitous
+951	sobre, frugal	adj	C2	caractere	abstemious
+956	inexpérimenté, blanc-bec	adj	C2	caractere	callow
+961	duplicité	n	C2	caractere	duplicity
+986	effronté, tapageur	adj	C2	caractere	brash
+997	bravoure ; galanterie	n	C2	caractere	gallantry
+1004	caprice	n	C2	caractere	caprice
+1012	infantile, puéril	adj	C2	caractere	infantile
+1018	toqué, loufoque	adj	C2	caractere	batty
+1025	indomptable	adj	C2	caractere	indomitable
+1032	faussement timide ; évasif	adj	C2	caractere	coy
+12060	avoir besoin de	v	A1	verbes	to need
+12467	passer du temps	expr	A1	verbes	to spend time
+12479	faire du bruit	expr	A1	verbes	to make a noise
+12069	ne pas être d'accord	v	A2	verbes	to disagree
+12070	discuter de	v	A2	verbes	to discuss
+12072	laisser tomber	v	A2	verbes	to drop
+12091	faire une erreur	expr	A2	verbes	to make a mistake
+12095	dire la vérité	expr	A2	verbes	to tell the truth
+12119	grimper	v	A2	verbes	to climb up
+12128	se tenir chaud	expr	A2	verbes	to keep warm
+12139	plaisanter	v	A2	verbes	to joke
+12463	faire un effort	expr	A2	verbes	to make an effort
+12464	faire un choix	expr	A2	verbes	to make a choice
+12465	faire des progrès	expr	A2	verbes	to make progress
+12468	donner des conseils	expr	A2	verbes	to give advice
+12470	garder un secret	expr	A2	verbes	to keep a secret
+12475	faire une suggestion	expr	A2	verbes	to make a suggestion
+12477	faire une promesse	expr	A2	verbes	to make a promise
+12478	faire un vœu	expr	A2	verbes	to make a wish
+12495	faire un pas	expr	A2	verbes	to take a step
+12515	résoudre un problème	expr	A2	verbes	to solve a problem
+12061	suggérer	v	B1	verbes	to suggest
+12062	admirer	v	B1	verbes	to admire
+12063	parier	v	B1	verbes	to bet
+12065	combiner	v	B1	verbes	to combine
+12067	embrouiller, confondre	v	B1	verbes	to confuse
+12068	endommager	v	B1	verbes	to damage
+12073	flotter	v	B1	verbes	to float
+12074	identifier	v	B1	verbes	to identify
+12076	impressionner	v	B1	verbes	to impress
+12078	énumérer, lister	v	B1	verbes	to list
+12079	voir un inconvénient	v	B1	verbes	to mind
+12080	persuader	v	B1	verbes	to persuade
+12081	placer	v	B1	verbes	to place
+12082	se rendre compte	v	B1	verbes	to realise
+12084	ruiner, gâcher	v	B1	verbes	to ruin
+12085	sélectionner	v	B1	verbes	to select
+12086	coller	v	B1	verbes	to stick
+12087	survivre	v	B1	verbes	to survive
+12089	gagner du temps	expr	B1	verbes	to save time
+12090	perdre du temps	expr	B1	verbes	to waste time
+12092	prendre une décision	expr	B1	verbes	to make a decision
+12093	tenir une promesse	expr	B1	verbes	to keep a promise
+12094	rompre une promesse	expr	B1	verbes	to break a promise
+12100	dépendre	v	B1	verbes	to depend
+12102	décevoir	v	B1	verbes	to disappoint
+12116	agacer	v	B1	verbes	to annoy
+12118	prendre feu	expr	B1	verbes	to catch fire
+12120	communiquer	v	B1	verbes	to communicate
+12122	faire le compte à rebours	v	B1	verbes	to count down
+12126	s'habituer à	v	B1	verbes	to get used to
+12127	mal tourner	expr	B1	verbes	to go wrong
+12129	lâcher prise	expr	B1	verbes	to let go
+12130	avoir hâte	v	B1	verbes	to look forward
+12135	faire visiter	v	B1	verbes	to show around
+12136	rester immobile	expr	B1	verbes	to stand still
+12141	frotter	v	B1	verbes	to rub
+12148	éclabousser	v	B1	verbes	to splash
+12149	ennuyer	v	B1	verbes	to bore
+12150	éclater	v	B1	verbes	to burst
+12155	fasciner	v	B1	verbes	to fascinate
+12156	sautiller, sauter à cloche-pied	v	B1	verbes	to hop
+12158	irriter, agacer	v	B1	verbes	to irritate
+12162	réarranger, réorganiser	v	B1	verbes	to rearrange
+12163	reconstruire	v	B1	verbes	to rebuild
+12164	faire remarquer	v	B1	verbes	to remark
+12165	simplifier	v	B1	verbes	to simplify
+12466	faire la différence, changer les choses	expr	B1	verbes	to make a difference
+12469	faire un discours	expr	B1	verbes	to give a speech
+12471	demander un service	expr	B1	verbes	to ask a favour
+12472	rendre service à quelqu'un	expr	B1	verbes	to do someone a favour
+12474	faire le bien	expr	B1	verbes	to do good
+12476	trouver une excuse	expr	B1	verbes	to make an excuse
+12480	faire de la place	expr	B1	verbes	to make room
+12482	faire une exception	expr	B1	verbes	to make an exception
+12485	prendre des risques	expr	B1	verbes	to take risks
+12486	tenter sa chance	expr	B1	verbes	to take a chance
+12488	prendre le contrôle	expr	B1	verbes	to take control
+12494	faire une demande	expr	B1	verbes	to make a request
+12496	rester immobile, ne pas bouger	expr	B1	verbes	to keep still
+12499	perdre le contrôle	expr	B1	verbes	to lose control
+12503	jouer un rôle	expr	B1	verbes	to play a role
+12504	rater une occasion	expr	B1	verbes	to miss an opportunity
+12508	essayer de deviner	expr	B1	verbes	to take a guess
+12512	petite question	n	B1	verbes	quick question
+12514	décision difficile	n	B1	verbes	tough decision
+12064	capturer	v	B2	verbes	to capture
+12066	complimenter	v	B2	verbes	to compliment
+12071	distraire	v	B2	verbes	to distract
+12083	faire référence à	v	B2	verbes	to refer to
+12088	avoir tendance à	v	B2	verbes	to tend to
+12098	s'engager à	v	B2	verbes	to commit to
+12099	rivaliser avec	v	B2	verbes	to compete with
+12101	détecter	v	B2	verbes	to detect
+12103	exclure	v	B2	verbes	to exclude
+12104	souligner, surligner	v	B2	verbes	to highlight
+12105	localiser	v	B2	verbes	to locate
+12106	motiver	v	B2	verbes	to motivate
+12107	surmonter	v	B2	verbes	to overcome
+12112	varier	v	B2	verbes	to vary
+12113	abandonner	v	B2	verbes	to abandon
+12114	absorber	v	B2	verbes	to absorb
+12115	stupéfier	v	B2	verbes	to amaze
+12123	s'assécher	v	B2	verbes	to dry up
+12124	s'estomper	v	B2	verbes	to fade away
+12125	se défendre, riposter	v	B2	verbes	to fight back
+12132	avoir de bonnes intentions	expr	B2	verbes	to mean well
+12133	prendre de la vitesse	expr	B2	verbes	to pick up speed
+12134	sortir en trombe	v	B2	verbes	to rush out
+12137	se dégourdir les jambes	expr	B2	verbes	to stretch one's legs
+12138	moudre, broyer	v	B2	verbes	to grind
+12142	gifler, donner une claque	v	B2	verbes	to slap
+12143	cracher	v	B2	verbes	to spit
+12144	piéger	v	B2	verbes	to trap
+12151	caractériser	v	B2	verbes	to characterise
+12152	contrer, riposter	v	B2	verbes	to counter
+12153	dévaster	v	B2	verbes	to devastate
+12154	désactiver ; handicaper	v	B2	verbes	to disable
+12157	horrifier	v	B2	verbes	to horrify
+12159	exposer dans les grandes lignes	v	B2	verbes	to outline
+12161	proclamer	v	B2	verbes	to proclaim
+12166	stupéfier, assommer	v	B2	verbes	to stun
+12167	dégringoler	v	B2	verbes	to tumble
+12168	amplifier	v	B2	verbes	to amplify
+12169	animer	v	B2	verbes	to animate
+12172	brouiller, rendre flou	v	B2	verbes	to blur
+12174	stimuler, booster	v	B2	verbes	to boost
+12175	certifier	v	B2	verbes	to certify
+12178	détacher	v	B2	verbes	to detach
+12179	désapprouver	v	B2	verbes	to disapprove
+12180	débrancher, déconnecter	v	B2	verbes	to disconnect
+12182	perturber	v	B2	verbes	to disrupt
+12184	s'exclamer	v	B2	verbes	to exclaim
+12185	se familiariser	v	B2	verbes	to familiarise
+12186	battre (des ailes), claquer	v	B2	verbes	to flap
+12187	paniquer, flipper	v	B2	verbes	to freak out
+12188	planer, flotter	v	B2	verbes	to hover
+12190	se mêler, interférer	v	B2	verbes	to interfere
+12192	maltraiter	v	B2	verbes	to mistreat
+12193	mal comprendre	v	B2	verbes	to misunderstand
+12194	moderniser	v	B2	verbes	to modernise
+12195	marmonner	v	B2	verbes	to mumble
+12196	marmonner, grommeler	v	B2	verbes	to mutter
+12198	naviguer ; s'orienter	v	B2	verbes	to navigate
+12203	surestimer	v	B2	verbes	to overestimate
+12204	entendre par hasard	v	B2	verbes	to overhear
+12210	reconsidérer	v	B2	verbes	to reconsider
+12211	réguler, réglementer	v	B2	verbes	to regulate
+12212	réorganiser	v	B2	verbes	to reorganise
+12215	claquer	v	B2	verbes	to slam
+12216	casser net ; claquer	v	B2	verbes	to snap
+12218	sucer, aspirer	v	B2	verbes	to suck
+12219	dénouer, détacher	v	B2	verbes	to untie
+12220	vibrer	v	B2	verbes	to vibrate
+12221	affaiblir	v	B2	verbes	to weaken
+12222	empirer, s'aggraver	v	B2	verbes	to worsen
+12223	ramper ; avancer furtivement	v	B2	verbes	to creep
+12224	coordonner	v	B2	verbes	to coordinate
+12225	activer	v	B2	verbes	to activate
+12227	se méfier de, prendre garde	v	B2	verbes	to beware
+12231	goutter, dégouliner	v	B2	verbes	to drip
+12239	rouvrir	v	B2	verbes	to reopen
+12242	desserrer	v	B2	verbes	to loosen
+12244	adoucir, ramollir	v	B2	verbes	to soften
+12376	se détériorer	v	B2	verbes	to deteriorate
+12379	aiguiser, tailler	v	B2	verbes	to sharpen
+12450	remorquer	v	B2	verbes	to tow
+12451	donner une tape, gifler	v	B2	verbes	to smack
+12454	tamponner, appliquer par petites touches	v	B2	verbes	to dab
+12458	tirer d'un coup sec	v	B2	verbes	to yank
+12473	causer des dégâts	expr	B2	verbes	to do damage
+12481	céder la place à	expr	B2	verbes	to make way for
+12483	souligner, faire une remarque	expr	B2	verbes	to make a point
+12484	prendre des dispositions	expr	B2	verbes	to make arrangements
+12487	assumer la responsabilité	expr	B2	verbes	to take responsibility
+12489	prendre les choses en main	expr	B2	verbes	to take charge
+12490	prendre des mesures	expr	B2	verbes	to take steps
+12492	endosser la responsabilité	expr	B2	verbes	to take the blame
+12493	s'attribuer le mérite	expr	B2	verbes	to take the credit
+12497	rompre le silence	expr	B2	verbes	to break the silence
+12498	en payer le prix	expr	B2	verbes	to pay the price
+12500	soulever une question	expr	B2	verbes	to raise a question
+12501	tirer une conclusion	expr	B2	verbes	to draw a conclusion
+12502	attirer l'attention sur	expr	B2	verbes	to draw attention to
+12505	saisir l'occasion	expr	B2	verbes	to seize the opportunity
+12506	prendre forme	expr	B2	verbes	to take shape
+12507	prendre en compte	expr	B2	verbes	to take into account
+12509	insérer	v	B2	verbes	to insert
+12510	croire fermement	expr	B2	verbes	to firmly believe
+12511	se souvenir vaguement	expr	B2	verbes	to vaguely remember
+12513	idée approximative	n	B2	verbes	rough idea
+12075	sous-entendre	v	C1	verbes	to imply
+12097	évaluer	v	C1	verbes	to assess
+12110	stimuler	v	C1	verbes	to stimulate
+12121	correspondre	v	C1	verbes	to correspond
+12145	soulager	v	C1	verbes	to relieve
+12160	l'emporter sur	v	C1	verbes	to outweigh
+12173	laisser échapper	v	C1	verbes	to blurt out
+12181	discréditer	v	C1	verbes	to discredit
+12191	compromettre	v	C1	verbes	to jeopardise
+12200	devenir trop grand pour	v	C1	verbes	to outgrow
+12205	éclipser, assombrir	v	C1	verbes	to overshadow
+12208	préoccuper	v	C1	verbes	to preoccupy
+12214	se démener ; escalader à quatre pattes	v	C1	verbes	to scramble
+12228	fulminer, déblatérer	v	C1	verbes	to rant
+12232	intercepter	v	C1	verbes	to intercept
+12238	repenser, reconsidérer	v	C1	verbes	to rethink
+12243	tâtonner, fouiller maladroitement	v	C1	verbes	to fumble
+12247	faire un lavage de cerveau	v	C1	verbes	to brainwash
+12250	rôder	v	C1	verbes	to prowl
+12253	résonner, trouver un écho	v	C1	verbes	to resonate
+12256	s'effriter, s'écrouler	v	C1	verbes	to crumble
+12259	diverger	v	C1	verbes	to diverge
+12262	rester bouche bée	v	C1	verbes	to gape
+12265	démêler	v	C1	verbes	to untangle
+12268	envisager	v	C1	verbes	to envisage
+12273	bruisser, froisser	v	C1	verbes	to rustle
+12276	bondir, sauter sur	v	C1	verbes	to pounce
+12324	localiser précisément, cerner	v	C1	verbes	to pinpoint
+12327	geindre, pleurnicher	v	C1	verbes	to whine
+12333	marcher d'un pas lourd	v	C1	verbes	to stomp
+12337	gicler, faire gicler	v	C1	verbes	to squirt
+12373	propulser	v	C1	verbes	to propel
+12380	rouer de coups ; battre à plates coutures	v	C1	verbes	to thrash
+12383	se colleter avec, s'attaquer à	v	C1	verbes	to grapple with
+12388	maximiser	v	C1	verbes	to maximise
+12392	coexister	v	C1	verbes	to coexist
+12395	configurer	v	C1	verbes	to configure
+12398	tourbillonner, tournoyer	v	C1	verbes	to whirl
+12403	pendre, balancer	v	C1	verbes	to dangle
+12411	snober	v	C1	verbes	to snub
+12418	(s')assombrir	v	C1	verbes	to darken
+12422	divaguer ; se balader	v	C1	verbes	to ramble
+12428	réagir de manière excessive	v	C1	verbes	to overreact
+12432	suinter	v	C1	verbes	to ooze
+12436	suinter, s'infiltrer	v	C1	verbes	to seep
+12441	dorloter, choyer	v	C1	verbes	to pamper
+12455	(s')effiler, diminuer progressivement	v	C1	verbes	to taper
+12460	(se) nicher, se blottir	v	C1	verbes	to nestle
+12491	prendre position	expr	C1	verbes	to take a stand
+12233	regretter amèrement	v	C2	verbes	to rue
+12279	saliver	v	C2	verbes	to salivate
+12284	brandir	v	C2	verbes	to brandish
+12289	faire pression sur	v	C2	verbes	to pressurise
+12294	dissimuler	v	C2	verbes	to dissemble
+12299	combiner, réussir à	v	C2	verbes	to contrive
+12304	humidifier ; refroidir (l'enthousiasme)	v	C2	verbes	to dampen
+12309	abhorrer, avoir horreur de	v	C2	verbes	to abhor
+12314	parsemer, entrecouper	v	C2	verbes	to intersperse
+12319	subsister	v	C2	verbes	to subsist
+12328	se tracasser	v	C2	verbes	to fret
+12340	contrebalancer, neutraliser	v	C2	verbes	to counteract
+12345	s'épanouir, croître rapidement	v	C2	verbes	to burgeon
+12350	faire une digression	v	C2	verbes	to digress
+12355	atténuer	v	C2	verbes	to attenuate
+12360	implorer	v	C2	verbes	to beseech
+12365	se recroqueviller (de peur)	v	C2	verbes	to cower
+12370	se dissiper ; dilapider	v	C2	verbes	to dissipate
+12387	souiller, ternir	v	C2	verbes	to sully
+12406	s'ensuivre	v	C2	verbes	to ensue
+12414	jouer pour la galerie	v	C2	verbes	to grandstand
+12425	asservir, réduire en esclavage	v	C2	verbes	to enslave
+12440	duper	v	C2	verbes	to dupe
+12446	s'envenimer, suppurer	v	C2	verbes	to fester
+14046	allez !	v	A2	verbes-particule	come on
+14051	remettre en place	v	A2	verbes-particule	put back
+14067	se connecter	v	A2	verbes-particule	log in
+14068	se déconnecter	v	A2	verbes-particule	log out
+14072	ralentir	v	A2	verbes-particule	slow down
+14075	noter	v	A2	verbes-particule	write down
+14078	manger au restaurant	v	A2	verbes-particule	eat out
+14149	penser à, réfléchir à	v	A2	verbes-particule	think about
+14150	s'inquiéter de	v	A2	verbes-particule	worry about
+14151	être d'accord avec	v	A2	verbes-particule	agree with
+14152	rire de, se moquer de	v	A2	verbes-particule	laugh at
+14279	colorier	v	A2	verbes-particule	colour in
+14421	penser de ; penser à, avoir l'idée de	v	A2	verbes-particule	think of
+14425	arriver à (un lieu précis)	v	A2	verbes-particule	arrive at
+14426	arriver à, en (une ville, un pays)	v	A2	verbes-particule	arrive in
+14429	expliquer à	v	A2	verbes-particule	explain to
+14045	vas-y, aller de l'avant	v	B1	verbes-particule	go ahead
+14050	remettre à plus tard	v	B1	verbes-particule	put off
+14053	se transformer en	v	B1	verbes-particule	turn into
+14056	finir par	v	B1	verbes-particule	end up
+14057	continuer à	v	B1	verbes-particule	keep on
+14058	raccrocher	v	B1	verbes-particule	hang up
+14059	attendre un instant	v	B1	verbes-particule	hang on
+14060	frimer	v	B1	verbes-particule	show off
+14061	couper (courant, communication)	v	B1	verbes-particule	cut off
+14069	confondre	v	B1	verbes-particule	mix up
+14080	emménager	v	B1	verbes-particule	move in
+14081	travailler sur	v	B1	verbes-particule	work on
+14084	croire en	v	B1	verbes-particule	believe in
+14093	opter pour	v	B1	verbes-particule	go for
+14095	tenir à l'écart	v	B1	verbes-particule	keep away
+14096	ne pas marcher sur	v	B1	verbes-particule	keep off
+14098	laisser entrer	v	B1	verbes-particule	let in
+14099	illuminer	v	B1	verbes-particule	light up
+14100	faire la queue, s'aligner	v	B1	verbes-particule	line up
+14113	zoomer	v	B1	verbes-particule	zoom in
+14123	surgir, être abordé	v	B1	verbes-particule	to come up
+14134	empêcher d'entrer	v	B1	verbes-particule	to keep out
+14141	parler plus fort ; s'exprimer	v	B1	verbes-particule	to speak up
+14153	rêver de	v	B1	verbes-particule	dream of
+14154	réussir à	v	B1	verbes-particule	succeed in
+14155	s'excuser de	v	B1	verbes-particule	apologise for
+14156	courir après	v	B1	verbes-particule	run after
+14210	se renseigner autour de soi	v	B1	verbes-particule	ask around
+14211	tabasser, passer à tabac	v	B1	verbes-particule	beat up
+14212	(faire) brûler entièrement	v	B1	verbes-particule	burn down
+14216	abattre (un arbre)	v	B1	verbes-particule	chop down
+14221	déterrer ; dénicher	v	B1	verbes-particule	dig up
+14222	finir son verre	v	B1	verbes-particule	drink up
+14225	passer très vite	v	B1	verbes-particule	fly by
+14228	échapper à, se dérober à	v	B1	verbes-particule	get out of
+14232	avoir des nouvelles de	v	B1	verbes-particule	hear from
+14233	entendre parler de	v	B1	verbes-particule	hear of
+14239	lire à voix haute	v	B1	verbes-particule	read out
+14241	signer le registre (à l'arrivée) ; se connecter	v	B1	verbes-particule	sign in
+14245	recommencer à zéro	v	B1	verbes-particule	start over
+14246	rester dehors	v	B1	verbes-particule	stay out
+14248	faire une halte	v	B1	verbes-particule	stop off
+14360	téléphoner à	v	B1	verbes-particule	ring up
+14416	recontacter, revenir vers	v	B1	verbes-particule	to get back to
+14422	se plaindre de	v	B1	verbes-particule	complain about
+14424	emprunter à	v	B1	verbes-particule	borrow from
+14427	crier sur	v	B1	verbes-particule	shout at
+14428	féliciter pour	v	B1	verbes-particule	congratulate on
+14430	traduire en	v	B1	verbes-particule	translate into
+14431	diviser en, répartir en	v	B1	verbes-particule	divide into
+14432	percuter, rentrer dans	v	B1	verbes-particule	crash into
+14437	échanger contre	v	B1	verbes-particule	exchange for
+14439	mourir de	v	B1	verbes-particule	die of
+14440	avoir un goût de	v	B1	verbes-particule	taste of
+14047	tomber sur	v	B2	verbes-particule	come across
+14049	se débrouiller	v	B2	verbes-particule	get by
+14052	prendre le contrôle, reprendre	v	B2	verbes-particule	take over
+14054	s'avérer	v	B2	verbes-particule	turn out
+14055	rencontrer par hasard	v	B2	verbes-particule	run into
+14062	tomber en morceaux	v	B2	verbes-particule	fall apart
+14063	prendre du retard	v	B2	verbes-particule	fall behind
+14064	se brouiller	v	B2	verbes-particule	fall out
+14065	tomber amoureux de ; se faire avoir	v	B2	verbes-particule	fall for
+14066	remettre	v	B2	verbes-particule	hand over
+14070	rembourser (en entier) ; porter ses fruits	v	B2	verbes-particule	pay off
+14071	se garer sur le côté	v	B2	verbes-particule	pull over
+14073	s'en tenir à	v	B2	verbes-particule	stick to
+14074	réfléchir à	v	B2	verbes-particule	think over
+14076	fermer définitivement	v	B2	verbes-particule	close down
+14077	se passer de	v	B2	verbes-particule	do without
+14079	rater, gâcher	v	B2	verbes-particule	mess up
+14082	mettre de côté	v	B2	verbes-particule	put aside
+14085	entrer par effraction	v	B2	verbes-particule	break into
+14087	disparaître (espèce, coutume)	v	B2	verbes-particule	die out
+14094	retarder ; braquer	v	B2	verbes-particule	hold up
+14097	assommer	v	B2	verbes-particule	knock out
+14101	vivre de	v	B2	verbes-particule	live on
+14102	se remémorer	v	B2	verbes-particule	look back
+14103	passer à autre chose	v	B2	verbes-particule	move on
+14108	se démarquer de	v	B2	verbes-particule	stand out from
+14109	démonter	v	B2	verbes-particule	take apart
+14110	noter ; démonter	v	B2	verbes-particule	take down
+14112	partir au lavage	v	B2	verbes-particule	wash off
+14116	bien s'entendre d'emblée	v	B2	verbes-particule	hit it off
+14117	griffonner, noter	v	B2	verbes-particule	jot down
+14120	patienter avec	v	B2	verbes-particule	to bear with
+14122	rafraîchir (ses connaissances)	v	B2	verbes-particule	to brush up
+14124	s'éterniser	v	B2	verbes-particule	to drag on
+14126	donner suite, assurer le suivi	v	B2	verbes-particule	to follow up
+14127	faire l'idiot	v	B2	verbes-particule	to fool around
+14128	déprimer, abattre	v	B2	verbes-particule	to get down
+14130	aller à l'encontre de	v	B2	verbes-particule	to go against
+14133	riposter	v	B2	verbes-particule	to hit back
+14135	mettre à la porte	v	B2	verbes-particule	to kick out
+14136	enfermer, verrouiller	v	B2	verbes-particule	to lock in
+14139	se précipiter dans	v	B2	verbes-particule	to rush into
+14140	se détendre, rester passif	v	B2	verbes-particule	to sit back
+14142	prendre la défense de	v	B2	verbes-particule	to stick up for
+14143	persuader de	v	B2	verbes-particule	to talk into
+14144	dissuader de	v	B2	verbes-particule	to talk out of
+14147	se détendre ; ralentir	v	B2	verbes-particule	to wind down
+14157	renoncer à, ne plus croire en	v	B2	verbes-particule	give up on
+14159	se tourner vers	v	B2	verbes-particule	turn to
+14172	s'y prendre	v	B2	verbes-particule	go about
+14176	sauter sur (une occasion)	v	B2	verbes-particule	jump at
+14189	se contenter de	v	B2	verbes-particule	settle for
+14191	faire une gaffe	v	B2	verbes-particule	slip up
+14193	expliquer clairement	v	B2	verbes-particule	spell out
+14207	faire des siennes, faire le pitre	v	B2	verbes-particule	act up
+14208	s'élever à, revenir à	v	B2	verbes-particule	add up to
+14209	demander des nouvelles de	v	B2	verbes-particule	ask after
+14214	rafler, acheter en masse	v	B2	verbes-particule	buy up
+14215	prendre en défaut, piéger	v	B2	verbes-particule	catch out
+14217	filer, déguerpir	v	B2	verbes-particule	clear off
+14218	compter (quelqu'un) parmi les participants	v	B2	verbes-particule	count in
+14219	ne pas compter sur, exclure	v	B2	verbes-particule	count out
+14220	éclater de rire ; craquer	v	B2	verbes-particule	crack up
+14224	se sentir capable de	v	B2	verbes-particule	feel up to
+14226	se liguer contre	v	B2	verbes-particule	gang up on
+14227	se venger de	v	B2	verbes-particule	get back at
+14229	entrer dans ; examiner en détail	v	B2	verbes-particule	go into
+14230	aller jusqu'au bout de	v	B2	verbes-particule	go through with
+14231	s'éloigner l'un de l'autre	v	B2	verbes-particule	grow apart
+14234	prendre en riant, tourner en dérision	v	B2	verbes-particule	laugh off
+14235	animer, égayer	v	B2	verbes-particule	liven up
+14236	regarder vers l'avenir	v	B2	verbes-particule	look ahead
+14237	faire l'idiot ; traîner	v	B2	verbes-particule	mess about
+14240	se documenter sur	v	B2	verbes-particule	read up on
+14242	laisser passer la nuit sur (une décision)	v	B2	verbes-particule	sleep on
+14243	tenir tête à ; résister à	v	B2	verbes-particule	stand up to
+14244	débuter, commencer sa carrière	v	B2	verbes-particule	start out
+14247	persévérer dans	v	B2	verbes-particule	stick at
+14249	bien réfléchir à	v	B2	verbes-particule	think through
+14251	se retourner contre	v	B2	verbes-particule	turn against
+14252	éliminer (en faisant de l'exercice)	v	B2	verbes-particule	work off
+14258	faire baisser le prix	v	B2	verbes-particule	bargain down
+14262	bloquer, barrer	v	B2	verbes-particule	block off
+14263	bloquer, occulter	v	B2	verbes-particule	block out
+14264	donner des ordres à, mener à la baguette	v	B2	verbes-particule	boss around
+14271	(s')emmitoufler	v	B2	verbes-particule	bundle up
+14272	fondre en, éclater en ; faire irruption	v	B2	verbes-particule	burst into
+14273	s'exclamer ; éclater (de rire)	v	B2	verbes-particule	burst out
+14275	se dégonfler	v	B2	verbes-particule	chicken out
+14285	se pelotonner	v	B2	verbes-particule	curl up
+14293	se laisser distancer	v	B2	verbes-particule	drop back
+14296	ralentir, se relâcher	v	B2	verbes-particule	ease up
+14298	se lancer dans, entreprendre	v	B2	verbes-particule	embark on
+14300	tomber dans ; se classer en	v	B2	verbes-particule	fall into
+14303	(vas-y,) pose tes questions	v	B2	verbes-particule	fire away
+14305	faire signe de s'arrêter	v	B2	verbes-particule	flag down
+14307	feuilleter	v	B2	verbes-particule	flick through
+14309	se rafraîchir, faire un brin de toilette	v	B2	verbes-particule	freshen up
+14311	y aller doucement avec, ménager	v	B2	verbes-particule	go easy on
+14314	chahuter	v	B2	verbes-particule	horse around
+14316	traquer	v	B2	verbes-particule	hunt down
+14322	entrer en action, faire effet	v	B2	verbes-particule	kick in
+14324	paresser	v	B2	verbes-particule	laze around
+14325	s'ébruiter	v	B2	verbes-particule	leak out
+14326	faire pression sur ; s'appuyer sur	v	B2	verbes-particule	lean on
+14327	traîner (objets) ; paresser	v	B2	verbes-particule	lie about
+14331	charger	v	B2	verbes-particule	load up
+14332	enfermer dehors	v	B2	verbes-particule	lock out
+14333	regarder autour de soi	v	B2	verbes-particule	look about
+14334	se détendre, s'assouplir	v	B2	verbes-particule	loosen up
+14336	baisser le prix de ; noter	v	B2	verbes-particule	mark down
+14338	être à la hauteur	v	B2	verbes-particule	measure up
+14342	sortir un instant	v	B2	verbes-particule	nip out
+14344	choisir de participer	v	B2	verbes-particule	opt in
+14350	picorer, chipoter	v	B2	verbes-particule	pick at
+14351	se goinfrer	v	B2	verbes-particule	pig out
+14353	fouiner	v	B2	verbes-particule	poke around
+14358	gonfler ; motiver	v	B2	verbes-particule	pump up
+14365	régner sur	v	B2	verbes-particule	rule over
+14369	faire fuir	v	B2	verbes-particule	scare off
+14371	rater, foirer ; froisser	v	B2	verbes-particule	screw up
+14377	couper (eau, électricité)	v	B2	verbes-particule	shut off
+14378	exclure ; empêcher d'entrer	v	B2	verbes-particule	shut out
+14380	se relâcher	v	B2	verbes-particule	slack off
+14385	absorber, s'imprégner de	v	B2	verbes-particule	soak up
+14388	caser, trouver le temps pour	v	B2	verbes-particule	squeeze in
+14395	répondre avec insolence	v	B2	verbes-particule	talk back
+14397	faire équipe	v	B2	verbes-particule	team up
+14399	cocher ; réprimander	v	B2	verbes-particule	tick off
+14400	retoucher	v	B2	verbes-particule	touch up
+14404	s'écrouler	v	B2	verbes-particule	tumble down
+14411	(s')user, (s')éroder	v	B2	verbes-particule	wear away
+14417	garder (en retenue, à l'intérieur)	v	B2	verbes-particule	to keep in
+14418	entrer dans le jeu	v	B2	verbes-particule	to play along
+14419	prendre la tête, se détacher	v	B2	verbes-particule	to pull ahead
+14420	donner des ordres à, malmener	v	B2	verbes-particule	to push around
+14423	empêcher de	v	B2	verbes-particule	prevent from
+14433	fournir (quelque chose) à	v	B2	verbes-particule	provide with
+14434	avertir de, mettre en garde contre	v	B2	verbes-particule	warn about
+14436	prendre pour, confondre avec	v	B2	verbes-particule	mistake for
+12516	violet	adj	A1	adjectifs	purple
+12525	vrai	adj	A1	adjectifs	true
+12528	intéressant	adj	A1	adjectifs	interesting
+12778	super, génial	adj	A1	adjectifs	super
+12517	bleu foncé	adj	A2	adjectifs	dark blue
+12518	bleu clair	adj	A2	adjectifs	light blue
+12522	coloré	adj	A2	adjectifs	colourful
+12523	affreux	adj	A2	adjectifs	awful
+12524	incroyable	adj	A2	adjectifs	amazing
+12527	simple	adj	A2	adjectifs	simple
+12529	spécial	adj	A2	adjectifs	special
+12533	charmant, adorable	adj	A2	adjectifs	lovely
+12534	horrible	adj	A2	adjectifs	horrible
+12535	fantastique	adj	A2	adjectifs	fantastic
+12566	chanceux	adj	A2	adjectifs	lucky
+12578	peu de	pron	A2	adjectifs	few
+12622	fini, terminé	adj	A2	adjectifs	finished
+12637	soigneusement, prudemment	adv	A2	adjectifs	carefully
+12638	facilement	adv	A2	adjectifs	easily
+12639	doucement, en silence	adv	A2	adjectifs	quietly
+12642	joyeusement	adv	A2	adjectifs	happily
+12644	poliment	adv	A2	adjectifs	politely
+12652	exactement	adv	A2	adjectifs	exactly
+12668	absolument	adv	A2	adjectifs	absolutely
+12682	normalement	adv	A2	adjectifs	normally
+12777	qui réussit, couronné de succès	adj	A2	adjectifs	successful
+12779	audio	adj	A2	adjectifs	audio
+12780	habillé	adj	A2	adjectifs	dressed
+12781	fascinant	adj	A2	adjectifs	fascinating
+12782	à moitié prix	adj	A2	adjectifs	half-price
+12783	perdu	adj	A2	adjectifs	lost

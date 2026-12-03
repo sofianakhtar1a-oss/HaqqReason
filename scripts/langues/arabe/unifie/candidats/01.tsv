@@ -1,0 +1,611 @@
+n	français	nature	niveau	thème anglais	anglais
+11566	mon, ma, mes	det	A1	mots-outils	my
+11567	notre, nos	det	A1	mots-outils	our
+11568	leur, leurs	det	A1	mots-outils	their
+11569	le mien, la mienne	pron	A1	mots-outils	mine
+11570	le tien, le vôtre	pron	A1	mots-outils	yours
+11582	le, la, les	det	A1	mots-outils	the
+11583	du, de la, des ; quelques	det	A1	mots-outils	some
+11584	du, des (question, négation) ; n'importe quel	det	A1	mots-outils	any
+11586	combien de temps	expr	A1	mots-outils	how long
+11589	quel âge	expr	A1	mots-outils	how old
+11591	en haut de, vers le haut	prep	A1	mots-outils	up
+11593	pourrait ; pouvait	v	A1	mots-outils	could
+11595	devrait (conseil)	v	A1	mots-outils	should
+11598	rien	pron	A1	mots-outils	nothing
+11599	l'un l'autre, se (réciproque)	pron	A1	mots-outils	each other
+11604	oh, ah	expr	A1	mots-outils	oh
+11608	tellement, tant	expr	A1	mots-outils	so much
+11571	le sien, la sienne (à elle)	pron	A2	mots-outils	hers
+11572	le nôtre, la nôtre	pron	A2	mots-outils	ours
+11573	le leur, la leur	pron	A2	mots-outils	theirs
+11574	moi-même	pron	A2	mots-outils	myself
+11575	toi-même, vous-même	pron	A2	mots-outils	yourself
+11576	lui-même	pron	A2	mots-outils	himself
+11577	elle-même	pron	A2	mots-outils	herself
+11579	nous-mêmes	pron	A2	mots-outils	ourselves
+11580	vous-mêmes	pron	A2	mots-outils	yourselves
+11581	eux-mêmes, elles-mêmes	pron	A2	mots-outils	themselves
+11585	à qui ; dont	pron	A2	mots-outils	whose
+11587	à quelle fréquence, tous les combien	expr	A2	mots-outils	how often
+11588	à quelle distance	expr	A2	mots-outils	how far
+11590	hors de, sorti de	prep	A2	mots-outils	out of
+11592	le long de	prep	A2	mots-outils	along
+11594	pourrait (éventualité)	v	A2	mots-outils	might
+11602	soit... soit, ou... ou	conj	A2	mots-outils	either ... or
+11605	waouh, ouah	expr	A2	mots-outils	wow
+11606	oups	expr	A2	mots-outils	oops
+11607	aïe	expr	A2	mots-outils	ouch
+11625	plein de, des tas de (familier)	det	A2	mots-outils	loads of
+11578	lui-même, elle-même (chose)	pron	B1	mots-outils	itself
+11596	devrait, il faudrait	v	B1	mots-outils	ought to
+11597	ferait mieux de	expr	B1	mots-outils	had better
+11600	les uns les autres	pron	B1	mots-outils	one another
+11601	ni	conj	B1	mots-outils	nor
+11603	ni... ni	conj	B1	mots-outils	neither ... nor
+11609	depuis que, depuis lors	conj	B1	mots-outils	ever since
+11610	à voix haute	adv	B1	mots-outils	aloud
+11612	pourvu que, à condition que	conj	B1	mots-outils	provided
+11622	un grand nombre de	det	B1	mots-outils	a large number of
+11611	de quelque façon que	expr	B2	mots-outils	whichever way
+11619	idem	adv	B2	mots-outils	ditto
+11621	beaucoup de, une grande quantité de	det	B2	mots-outils	a great deal of
+11623	un nombre croissant de	det	B2	mots-outils	a growing number of
+11624	une poignée de	det	B2	mots-outils	a handful of
+11626	un certain nombre de	det	B2	mots-outils	a number of
+11620	et tout le reste, et cetera	n	C1	mots-outils	whatnot
+11613	de peur que (soutenu)	conj	C2	mots-outils	lest
+11618	quiconque	pron	C2	mots-outils	whosoever
+522	je m'appelle	expr	A1	presentation	my name is
+523	venir de	v	A1	presentation	to come from
+524	habiter à	v	A1	presentation	to live in
+526	sympathique, amical	adj	A1	presentation	friendly
+585	me présenter	expr	A1	presentation	introduce myself
+586	ravi de vous rencontrer	expr	A1	presentation	pleased to meet you
+588	numéro de téléphone	n	A1	presentation	phone number
+589	adresse e-mail	n	A1	presentation	email address
+603	nom complet	n	A1	presentation	full name
+605	numéro de portable	n	A1	presentation	mobile number
+606	carte d'identité	n	A1	presentation	ID card
+607	à plus tard	expr	A1	presentation	see you later
+609	Mme (Madame, mariée)	n	A1	presentation	Mrs
+612	cheveux châtains	n	A1	presentation	brown hair
+613	cheveux bruns	n	A1	presentation	dark hair
+614	cheveux roux	n	A1	presentation	red hair
+615	cheveux longs	n	A1	presentation	long hair
+616	cheveux courts	n	A1	presentation	short hair
+617	yeux bleus	n	A1	presentation	blue eyes
+618	yeux marron	n	A1	presentation	brown eyes
+619	yeux verts	n	A1	presentation	green eyes
+628	case	n	A1	presentation	box
+631	comment ça s'écrit	expr	A1	presentation	how do you spell
+644	bonne journée	expr	A1	presentation	have a nice day
+647	qu'est-ce que vous faites dans la vie ?	expr	A1	presentation	what do you do
+648	d'où venez-vous ?	expr	A1	presentation	where are you from
+649	quel âge as-tu ?	expr	A1	presentation	how old are you
+650	comment tu t'appelles ?	expr	A1	presentation	what's your name
+652	voici, tenez	expr	A1	presentation	here you are
+654	joyeux anniversaire	expr	A1	presentation	happy birthday
+655	joyeux Noël	expr	A1	presentation	Merry Christmas
+656	bonne année	expr	A1	presentation	Happy New Year
+661	pas mal	expr	A1	presentation	not bad
+525	centre d'intérêt	n	A2	presentation	interest
+527	honnête	adj	A2	presentation	honest
+528	curieux	adj	A2	presentation	curious
+529	prudent, soigneux	adj	A2	presentation	careful
+530	passer du temps avec	expr	A2	presentation	to spend time with
+531	être doué pour	expr	A2	presentation	to be good at
+532	épeler	v	A2	presentation	to spell
+533	surnom	n	A2	presentation	nickname
+577	tableau blanc	n	A2	presentation	whiteboard
+580	bouclé	adj	A2	presentation	curly
+590	date de naissance	n	A2	presentation	date of birth
+604	initiales	n	A2	presentation	initials
+610	Mme (Madame, neutre)	n	A2	presentation	Ms
+611	taille moyenne	n	A2	presentation	medium height
+622	mignon	adj	A2	presentation	cute
+627	formulaire	n	A2	presentation	form
+629	cocher	v	A2	presentation	to tick
+630	majuscules	n	A2	presentation	capital letters
+638	bonnes manières	n	A2	presentation	manners
+643	mesdames et messieurs	expr	A2	presentation	ladies and gentlemen
+645	à tes souhaits, à vos souhaits	expr	A2	presentation	bless you
+646	il n'y a pas de quoi	expr	A2	presentation	don't mention it
+651	après vous	expr	A2	presentation	after you
+657	fais de beaux rêves	expr	A2	presentation	sweet dreams
+658	bon retour, content de te revoir	expr	A2	presentation	welcome back
+659	quoi de neuf ? ; qu'est-ce qui ne va pas ?	expr	A2	presentation	what's up
+660	comment ça va ?	expr	A2	presentation	how's it going
+662	couci-couça	expr	A2	presentation	so-so
+663	pareillement, à toi aussi	expr	A2	presentation	same to you
+665	meilleurs vœux, amitiés	expr	A2	presentation	best wishes
+669	faire au revoir de la main	expr	A2	presentation	to wave goodbye
+534	ne pas aimer	v	B1	presentation	to dislike
+535	égoïste	adj	B1	presentation	selfish
+536	facile à vivre, décontracté	adj	B1	presentation	easygoing
+537	fiable, sur qui l'on peut compter	adj	B1	presentation	reliable
+538	ville natale	n	B1	presentation	hometown
+539	apprendre à connaître	v	B1	presentation	to get to know
+540	appartenir à	v	B1	presentation	to belong to
+541	parler couramment	expr	B1	presentation	to speak fluently
+542	bilingue	adj	B1	presentation	bilingual
+543	locuteur natif	n	B1	presentation	native speaker
+544	apprendre au fil du temps	v	B1	presentation	to pick up
+545	deuxième prénom	n	B1	presentation	middle name
+546	passionné	adj	B1	presentation	passionate
+555	modeste	adj	B1	presentation	modest
+572	puce	n	B1	presentation	bullet point
+574	vidéoprojecteur	n	B1	presentation	projector
+583	contact visuel	n	B1	presentation	eye contact
+592	qualités et défauts	n	B1	presentation	strengths and weaknesses
+593	but dans la vie	n	B1	presentation	goal in life
+594	ambition	n	B1	presentation	ambition
+596	expérimenté	adj	B1	presentation	experienced
+597	qui parle couramment	expr	B1	presentation	fluent in
+598	langue maternelle	n	B1	presentation	mother tongue
+608	je vous demande pardon	expr	B1	presentation	I beg your pardon
+620	taches de rousseur	n	B1	presentation	freckles
+623	bien habillé	adj	B1	presentation	well-dressed
+624	dans la vingtaine	expr	B1	presentation	in his twenties
+625	dans la trentaine	expr	B1	presentation	in her thirties
+626	d'âge mûr	adj	B1	presentation	middle-aged
+632	poignée de main	n	B1	presentation	handshake
+633	faire la bise	expr	B1	presentation	to kiss on the cheek
+636	première impression	n	B1	presentation	first impression
+637	faire bonne impression	expr	B1	presentation	to make a good impression
+653	et voilà	expr	B1	presentation	there you go
+664	bonne continuation, tous mes vœux	expr	B1	presentation	all the best
+666	à votre service	expr	B1	presentation	at your service
+668	fort accent	n	B1	presentation	strong accent
+547	se démarquer	v	B2	presentation	to stand out
+548	sociable	adj	B2	presentation	sociable
+549	plein d'humour	adj	B2	presentation	humorous
+550	bavard	adj	B2	presentation	talkative
+551	au grand cœur	adj	B2	presentation	kind-hearted
+552	immigré	n	B2	presentation	immigrant
+553	avoir le sens de l'humour	expr	B2	presentation	to have a sense of humour
+554	sûr de soi	adj	B2	presentation	self-confident
+573	document distribué	n	B2	presentation	handout
+576	tableau à feuilles	n	B2	presentation	flip chart
+578	faire un remue-méninges	v	B2	presentation	to brainstorm
+579	remue-méninges	n	B2	presentation	brainstorming
+581	imaginatif	adj	B2	presentation	imaginative
+582	potelé	adj	B2	presentation	chubby
+584	posture	n	B2	presentation	posture
+587	tranche d'âge	n	B2	presentation	age group
+591	situation de famille	n	B2	presentation	marital status
+595	doué	adj	B2	presentation	gifted
+599	en venir au fait	expr	B2	presentation	come to the point
+600	prise de parole en public	n	B2	presentation	public speaking
+601	trac	n	B2	presentation	stage fright
+602	répondre aux questions	expr	B2	presentation	take questions
+621	fossettes	n	B2	presentation	dimples
+634	banalités, papotage	n	B2	presentation	small talk
+635	brise-glace (activité)	n	B2	presentation	icebreaker
+641	tutoiement, appeler par le prénom	n	B2	presentation	first-name terms
+667	à votre disposition	expr	B2	presentation	at your disposal
+556	autodidacte	adj	C1	presentation	self-taught
+559	s'identifier à	v	C1	presentation	to identify with
+562	placer un mot	expr	C1	presentation	to get a word in
+565	plein d'esprit	adj	C1	presentation	witty
+568	polyvalent	adj	C1	presentation	versatile
+639	étiquette, savoir-vivre	n	C1	presentation	etiquette
+570	excentrique	adj	C2	presentation	eccentric
+1	enfants	n	A1	famille	children
+2	bébé	n	A1	famille	baby
+4	oncle	n	A1	famille	uncle
+5	tante	n	A1	famille	aunt
+6	cousin, cousine	n	A1	famille	cousin
+23	mamie	n	A1	famille	grandma
+24	papi	n	A1	famille	grandpa
+25	maman	n	A1	famille	mum
+26	papa	n	A1	famille	dad
+41	plus âgé	adj	A1	famille	older
+42	plus jeune	adj	A1	famille	younger
+45	né	adj	A1	famille	born
+46	anniversaire	n	A1	famille	birthday
+119	grand-parent	n	A1	famille	grandparent
+3	petits-enfants	n	A2	famille	grandchildren
+7	neveu	n	A2	famille	nephew
+8	nièce	n	A2	famille	niece
+9	enfant unique	expr	A2	famille	only child
+10	membres de la famille	n	A2	famille	relatives
+13	s'occuper de	v	A2	famille	to look after
+19	adolescent	n	A2	famille	teenager
+22	petite-fille	n	A2	famille	granddaughter
+40	cadet, le plus jeune	adj	A2	famille	youngest
+65	rendre visite à la famille	expr	A2	famille	visit relatives
+66	vie de famille	n	A2	famille	family life
+67	repas de famille	n	A2	famille	family meal
+74	marraine	n	A2	famille	godmother
+89	chaise haute	n	A2	famille	high chair
+164	biberon	n	A2	famille	baby bottle
+165	petits pots, alimentation pour bébé	n	A2	famille	baby food
+166	lingettes pour bébé	n	A2	famille	baby wipes
+183	avoir un bébé	expr	A2	famille	to have a baby
+184	marié à, marié avec	adj	A2	famille	married to
+11	belle-famille	n	B1	famille	in-laws
+12	belle-mère (épouse du père)	n	B1	famille	stepmother
+14	bien s'entendre avec	expr	B1	famille	to get along with
+15	arbre généalogique	n	B1	famille	family tree
+20	frère ou sœur	n	B1	famille	sibling
+21	réunion de famille	n	B1	famille	family gathering
+27	belle-fille	n	B1	famille	daughter-in-law
+28	gendre	n	B1	famille	son-in-law
+29	beau-père	n	B1	famille	father-in-law
+30	beau-frère	n	B1	famille	brother-in-law
+31	belle-sœur	n	B1	famille	sister-in-law
+32	demi-frère (par alliance)	n	B1	famille	stepbrother
+33	demi-sœur (par alliance)	n	B1	famille	stepsister
+35	parrain	n	B1	famille	godfather
+36	adopté	adj	B1	famille	adopted
+38	parent isolé	n	B1	famille	single parent
+39	aîné	adj	B1	famille	eldest
+44	accoucher	v	B1	famille	give birth
+51	histoire du soir	n	B1	famille	bedtime story
+57	femme au foyer	n	B1	famille	housewife
+70	famille nombreuse	n	B1	famille	large family
+72	arrière-grand-père	n	B1	famille	great-grandfather
+73	arrière-grand-mère	n	B1	famille	great-grandmother
+75	filleul	n	B1	famille	godson
+76	filleule	n	B1	famille	goddaughter
+77	ex-mari	n	B1	famille	ex-husband
+78	ex-femme	n	B1	famille	ex-wife
+84	mère célibataire	n	B1	famille	single mother
+86	enfant du milieu	n	B1	famille	middle child
+87	poussette	n	B1	famille	pushchair
+88	lit de bébé (US)	n	B1	famille	crib
+90	tétine	n	B1	famille	dummy
+93	jeune fille au pair	n	B1	famille	au pair
+96	donner le nom de	v	B1	famille	to name after
+97	séparé	adj	B1	famille	separated
+102	mère au foyer	n	B1	famille	stay-at-home mum
+103	entreprise familiale	n	B1	famille	family business
+105	tel père, tel fils	expr	B1	famille	like father, like son
+120	cercueil	n	B1	famille	coffin
+121	adieu	n	B1	famille	farewell
+122	festif, de fête	adj	B1	famille	festive
+156	babyphone, écoute-bébé	n	B1	famille	baby monitor
+168	couche jetable	n	B1	famille	disposable nappy
+170	matelas à langer	n	B1	famille	changing mat
+172	porte-bébé	n	B1	famille	baby carrier
+173	barrière d'escalier	n	B1	famille	stair gate
+176	pot (de bébé)	n	B1	famille	potty
+181	parent éloigné	n	B1	famille	distant relative
+185	arrière-petit-fils	n	B1	famille	great-grandson
+186	arrière-petite-fille	n	B1	famille	great-granddaughter
+187	grand-tante	n	B1	famille	great-aunt
+188	grand-oncle	n	B1	famille	great-uncle
+16	ancêtre	n	B2	famille	ancestor
+17	foyer, ménage	n	B2	famille	household
+18	très uni	adj	B2	famille	close-knit
+34	beau-fils	n	B2	famille	stepson
+37	famille d'accueil	n	B2	famille	foster family
+43	triplés	n	B2	famille	triplets
+47	allaiter	v	B2	famille	breastfeed
+48	berceau	n	B2	famille	cradle
+49	landau	n	B2	famille	pram
+50	berceuse	n	B2	famille	lullaby
+58	père au foyer	n	B2	famille	stay-at-home dad
+59	nom de jeune fille	n	B2	famille	maiden name
+63	éducation des enfants	n	B2	famille	parenting
+64	discipline	n	B2	famille	discipline
+68	famille élargie	n	B2	famille	extended family
+71	liens familiaux	n	B2	famille	family ties
+79	adoption	n	B2	famille	adoption
+80	parent d'accueil, assistant familial	n	B2	famille	foster parent
+81	enfant placé	n	B2	famille	foster child
+92	garde d'enfants	n	B2	famille	childcare
+94	air de famille	n	B2	famille	family resemblance
+99	famille recomposée	n	B2	famille	blended family
+100	père de famille dévoué	n	B2	famille	family man
+101	homme au foyer	n	B2	famille	househusband
+108	mouton noir	expr	B2	famille	black sheep
+109	être de famille	expr	B2	famille	to run in the family
+123	parental	adj	B2	famille	parental
+125	adulte, grande personne	n	B2	famille	grown-up
+135	tata, tantine	n	B2	famille	auntie
+157	halte-garderie	n	B2	famille	playgroup
+159	fête prénatale	n	B2	famille	baby shower
+160	baptême	n	B2	famille	christening
+161	cérémonie commémorative	n	B2	famille	memorial service
+162	carte de condoléances	n	B2	famille	sympathy card
+167	grenouillère	n	B2	famille	sleepsuit
+169	érythème fessier	n	B2	famille	nappy rash
+171	couffin	n	B2	famille	Moses basket
+174	trotteur	n	B2	famille	baby walker
+175	anneau de dentition	n	B2	famille	teething ring
+177	apprentissage de la propreté	n	B2	famille	potty training
+179	parents adoptifs	n	B2	famille	adoptive parents
+180	mère biologique	n	B2	famille	birth mother
+182	chef de famille	n	B2	famille	head of the family
+189	cousin issu de germain	n	B2	famille	second cousin
+52	parenté	n	C1	famille	kinship
+55	personne à charge	n	C1	famille	dependant
+61	maternité	n	C1	famille	motherhood
+82	plus proche parent	n	C1	famille	next of kin
+91	condition de parent	n	C1	famille	parenthood
+104	objet de famille	n	C1	famille	heirloom
+110	rivalité fraternelle	n	C1	famille	sibling rivalry
+113	parent dont les enfants sont partis	n	C1	famille	empty nester
+131	paternel	adj	C1	famille	paternal
+139	pierre tombale	n	C1	famille	tombstone
+142	crémation	n	C1	famille	cremation
+148	future maman	n	C1	famille	expectant mother
+163	lit de mort	n	C1	famille	deathbed
+114	enfant boomerang	n	C2	famille	boomerang child
+124	filial	adj	C2	famille	filial
+136	cercueil ; coffret	n	C2	famille	casket
+145	descendant, rejeton	n	C2	famille	scion
+154	chaperon	n	C2	famille	chaperone
+191	partenaire	n	A2	couple	partner
+192	petit ami	n	A2	couple	boyfriend
+193	petite amie	n	A2	couple	girlfriend
+196	anniversaire de mariage	n	A2	couple	anniversary
+198	sortir avec	v	A2	couple	to date
+199	câliner	v	A2	couple	to cuddle
+216	tomber amoureux	expr	A2	couple	to fall in love
+218	bien s'entendre	expr	A2	couple	to get along
+222	se tenir la main	expr	A2	couple	to hold hands
+249	mari et femme	n	A2	couple	husband and wife
+253	robe de mariée	n	A2	couple	wedding dress
+255	amoureux	expr	A2	couple	in love
+256	lettre d'amour	n	A2	couple	love letter
+275	couple	n	A2	couple	couple
+308	Saint-Valentin	n	A2	couple	Valentine's Day
+319	gâteau de mariage	n	A2	couple	wedding cake
+320	invité au mariage	n	A2	couple	wedding guest
+321	faire-part de mariage	n	A2	couple	wedding invitation
+327	confettis	n	A2	couple	confetti
+328	première danse	n	A2	couple	first dance
+195	lune de miel	n	B1	couple	honeymoon
+197	faire sa demande en mariage	v	B1	couple	to propose
+200	taquiner	v	B1	couple	to tease
+203	romance, histoire d'amour	n	B1	couple	romance
+209	flirter	v	B1	couple	to flirt
+215	inviter à sortir	expr	B1	couple	to ask out
+221	se blottir	v	B1	couple	to snuggle
+223	demande en mariage	n	B1	couple	proposal
+238	attentionné	adj	B1	couple	caring
+240	réconforter	v	B1	couple	to comfort
+246	rencontres (amoureuses), fréquentations	n	B1	couple	dating
+247	rupture	n	B1	couple	breakup
+251	bague de fiançailles	n	B1	couple	engagement ring
+252	fiancée	n	B1	couple	fiancée
+254	liste des invités	n	B1	couple	guest list
+257	chéri	n	B1	couple	darling
+259	faire la paix	expr	B1	couple	make peace
+267	roman d'amour	n	B1	couple	romance novel
+268	grand amour	n	B1	couple	true love
+269	premier amour	n	B1	couple	first love
+276	coup de foudre	expr	B1	couple	love at first sight
+277	inviter quelqu'un à sortir	expr	B1	couple	to ask someone out
+286	application de rencontre	n	B1	couple	dating app
+287	rencontres en ligne	n	B1	couple	online dating
+289	ex (petit ami)	n	B1	couple	ex-boyfriend
+297	emménager ensemble	expr	B1	couple	to move in together
+301	heureux en ménage	adj	B1	couple	happily married
+307	admirateur secret	n	B1	couple	secret admirer
+309	bouquet	n	B1	couple	bouquet
+310	dîner aux chandelles	n	B1	couple	candlelit dinner
+311	cadeau d'anniversaire de mariage	n	B1	couple	anniversary present
+317	organisateur de mariage	n	B1	couple	wedding planner
+318	salle de mariage	n	B1	couple	wedding venue
+322	réservez la date	expr	B1	couple	save the date
+323	répondez s'il vous plaît	expr	B1	couple	RSVP
+324	soirée du henné	n	B1	couple	henna night
+346	fête de fiançailles	n	B1	couple	engagement party
+347	réception de mariage	n	B1	couple	wedding reception
+353	cœur brisé	n	B1	couple	broken heart
+194	ex-partenaire	n	B2	couple	ex-partner
+201	faire des compromis	v	B2	couple	to compromise
+202	dévoué	adj	B2	couple	devoted
+204	intimité	n	B2	couple	intimacy
+208	bouder	v	B2	couple	to sulk
+211	créer des liens	v	B2	couple	to bond
+213	étincelle	n	B2	couple	spark
+217	briser le cœur	expr	B2	couple	to break one's heart
+219	alchimie, affinité	n	B2	couple	chemistry
+220	compatible	adj	B2	couple	compatible
+227	tolérer	v	B2	couple	to tolerate
+229	harceler de remarques	v	B2	couple	to nag
+230	s'adapter	v	B2	couple	to adjust
+235	liaison	n	B2	couple	affair
+236	tromperie	n	B2	couple	cheating
+237	amant, amante	n	B2	couple	lover
+239	possessif	adj	B2	couple	possessive
+243	mutuel	adj	B2	couple	mutual
+244	dévouement	n	B2	couple	devotion
+250	contrat de mariage	n	B2	couple	marriage contract
+258	mon cœur, chéri	n	B2	couple	sweetheart
+260	compréhensif	adj	B2	couple	understanding
+261	d'un grand soutien	adj	B2	couple	supportive
+262	relation à distance	n	B2	couple	long-distance relationship
+263	rendez-vous à l'aveugle, rendez-vous arrangé	n	B2	couple	blind date
+264	mariage arrangé	n	B2	couple	arranged marriage
+266	se remarier	v	B2	couple	remarry
+271	respect mutuel	n	B2	couple	mutual respect
+273	futur mari	n	B2	couple	husband-to-be
+274	future mariée	n	B2	couple	bride-to-be
+278	tendre moitié	expr	B2	couple	better half
+279	attirance	n	B2	couple	attraction
+280	demoiselle d'honneur principale	n	B2	couple	maid of honour
+281	jeunes mariés	n	B2	couple	newlyweds
+288	speed dating, rencontres express	n	B2	couple	speed dating
+290	se passer la bague au doigt	expr	B2	couple	to tie the knot
+291	faire sa demande	expr	B2	couple	to pop the question
+292	avoir un faible pour	expr	B2	couple	to have a soft spot for
+295	faire en sorte que ça marche	expr	B2	couple	to make it work
+300	tout juste fiancés	adj	B2	couple	newly engaged
+302	tourtereaux	n	B2	couple	lovebirds
+303	amour d'enfance	n	B2	couple	childhood sweetheart
+306	admirateur	n	B2	couple	admirer
+325	enterrement de vie de garçon	n	B2	couple	stag night
+326	enterrement de vie de jeune fille	n	B2	couple	hen night
+340	maîtresse ; maîtresse de maison	n	B2	couple	mistress
+344	noces d'or	n	B2	couple	golden wedding
+345	noces d'argent	n	B2	couple	silver wedding
+348	garçon d'honneur	n	B2	couple	page boy
+350	avoir le dernier mot	expr	B2	couple	to win an argument
+351	bras dessus bras dessous	adv	B2	couple	arm in arm
+352	l'éloignement renforce l'affection	expr	B2	couple	absence makes the heart grow fonder
+356	envoyer un baiser	expr	B2	couple	to blow a kiss
+205	compagnie, camaraderie	n	C1	couple	companionship
+210	chérir	v	C1	couple	to cherish
+224	demoiselle d'honneur	n	C1	couple	bridesmaid
+231	donner la priorité à	v	C1	couple	to prioritise
+241	consoler	v	C1	couple	to console
+248	se fiancer (to get engaged)	v	C1	couple	to engage
+272	conjugal	adj	C1	couple	marital
+284	mariage d'amour	n	C1	couple	love match
+294	en crise (couple)	expr	C1	couple	on the rocks
+299	union civile, PACS	n	C1	couple	civil partnership
+312	conseil conjugal	n	C1	couple	marriage counselling
+315	monogamie	n	C1	couple	monogamy
+332	confident	n	C1	couple	confidant
+349	à l'amiable, cordial	adj	C1	couple	amicable
+225	s'enfuir pour se marier	v	C2	couple	to elope
+334	célibat	n	C2	couple	celibacy
+339	aguicheur, charmeur	adj	C2	couple	flirtatious
+413	poupée	n	A1	jeunesse	doll
+414	ours en peluche	n	A1	jeunesse	teddy bear
+372	cour de récréation, aire de jeux	n	A2	jeunesse	playground
+382	école primaire	n	A2	jeunesse	primary school
+385	camarade de classe	n	A2	jeunesse	classmate
+386	vilain, espiègle	adj	A2	jeunesse	naughty
+389	récréation	n	A2	jeunesse	playtime
+392	bien se comporter	v	A2	jeunesse	to behave
+397	ramper	v	A2	jeunesse	to crawl
+409	cache-cache	n	A2	jeunesse	hide and seek
+411	balançoire	n	A2	jeunesse	swing
+412	toboggan	n	A2	jeunesse	slide
+415	jeu vidéo	n	A2	jeunesse	video game
+424	adulte	n	A2	jeunesse	adult
+431	colonie de vacances	n	A2	jeunesse	summer camp
+435	leçon de conduite	n	A2	jeunesse	driving lesson
+439	premier rendez-vous	n	A2	jeunesse	first date
+441	baby-sitting	n	A2	jeunesse	babysitting
+443	génial	adj	A2	jeunesse	awesome
+444	émoji	n	A2	jeunesse	emoji
+446	baskets (US)	n	A2	jeunesse	sneakers
+448	skatepark	n	A2	jeunesse	skatepark
+449	jeux vidéo	n	A2	jeunesse	gaming
+450	casque audio	n	A2	jeunesse	headphones
+451	écouteurs	n	A2	jeunesse	earphones
+452	liste de lecture	n	A2	jeunesse	playlist
+457	boutons (peau)	n	A2	jeunesse	spots
+478	dix-huitième anniversaire	n	A2	jeunesse	eighteenth birthday
+481	envoi de SMS	n	A2	jeunesse	texting
+482	conversation de groupe	n	A2	jeunesse	group chat
+484	affiche, poster	n	A2	jeunesse	poster
+500	pote	n	A2	jeunesse	buddy
+357	bambin	n	B1	jeunesse	toddler
+361	harceler	v	B1	jeunesse	to bully
+371	farce, blague	n	B1	jeunesse	prank
+376	copain	n	B1	jeunesse	pal
+377	béguin	n	B1	jeunesse	crush
+378	appareil dentaire	n	B1	jeunesse	braces
+381	garder des enfants	v	B1	jeunesse	to babysit
+390	rester unis	expr	B1	jeunesse	to stick together
+391	gronder	v	B1	jeunesse	to scold
+393	glousser	v	B1	jeunesse	to giggle
+395	grommeler	v	B1	jeunesse	to grumble
+398	marcher sur la pointe des pieds	v	B1	jeunesse	to tiptoe
+399	chatouiller	v	B1	jeunesse	to tickle
+403	ado	n	B1	jeunesse	teen
+404	vie étudiante	n	B1	jeunesse	student life
+405	premier emploi	n	B1	jeunesse	first job
+406	job d'été	n	B1	jeunesse	summer job
+407	emploi à temps partiel, petit boulot	n	B1	jeunesse	part-time job
+408	soirée pyjama	n	B1	jeunesse	sleepover
+410	corde à sauter	n	B1	jeunesse	skipping rope
+416	console de jeux	n	B1	jeunesse	games console
+417	temps d'écran	n	B1	jeunesse	screen time
+427	colocataire	n	B1	jeunesse	flatmate
+432	scout	n	B1	jeunesse	scout
+433	remise des diplômes	n	B1	jeunesse	graduation
+438	meilleur(e) ami(e) pour la vie	n	B1	jeunesse	BFF
+445	streetwear, mode urbaine	n	B1	jeunesse	streetwear
+447	piercing	n	B1	jeunesse	piercing
+453	streaming, diffusion en continu	n	B1	jeunesse	streaming
+454	concert	n	B1	jeunesse	gig
+463	intello	n	B1	jeunesse	nerd
+464	geek, passionné	n	B1	jeunesse	geek
+469	équivalent du brevet (GB)	n	B1	jeunesse	GCSE
+470	équivalent du bac (GB)	n	B1	jeunesse	A level
+474	orientation professionnelle	n	B1	jeunesse	career advice
+475	fac	n	B1	jeunesse	uni
+479	album de fin d'année	n	B1	jeunesse	yearbook
+480	argot	n	B1	jeunesse	slang
+483	message privé	n	B1	jeunesse	DM
+485	privé de sortie	adj	B1	jeunesse	grounded
+491	boys band	n	B1	jeunesse	boy band
+492	film pour ados	n	B1	jeunesse	teen movie
+501	meilleur(e) pote	n	B1	jeunesse	bestie
+512	autocollant	n	B1	jeunesse	sticker
+519	tricycle	n	B1	jeunesse	tricycle
+521	mal élevé, indiscipliné	adj	B1	jeunesse	badly behaved
+359	couvre-feu	n	B2	jeunesse	curfew
+360	argent de poche	n	B2	jeunesse	allowance
+364	immature	adj	B2	jeunesse	immature
+366	insouciant	adj	B2	jeunesse	carefree
+369	espiègle	adj	B2	jeunesse	mischievous
+370	effronté	adj	B2	jeunesse	cheeky
+373	club de jeunes	n	B2	jeunesse	youth club
+374	année sabbatique	n	B2	jeunesse	gap year
+379	faire du stop	v	B2	jeunesse	to hitch
+380	d'humeur changeante	adj	B2	jeunesse	moody
+384	rebelle	adj	B2	jeunesse	rebellious
+387	se conduire mal	v	B2	jeunesse	to misbehave
+394	sangloter	v	B2	jeunesse	to sob
+396	babiller	v	B2	jeunesse	to babble
+400	se tortiller	v	B2	jeunesse	to wriggle
+401	faire faire son rot	v	B2	jeunesse	to burp
+418	pression des pairs	n	B2	jeunesse	peer pressure
+420	acné	n	B2	jeunesse	acne
+423	âge adulte	n	B2	jeunesse	adulthood
+426	prêt étudiant	n	B2	jeunesse	student loan
+429	jeu de rôle	n	B2	jeunesse	role-play
+430	animateur jeunesse	n	B2	jeunesse	youth worker
+434	bal de fin d'année	n	B2	jeunesse	prom
+436	génération Z	n	B2	jeunesse	generation Z
+440	chagrin d'amour	n	B2	jeunesse	heartbreak
+442	lieu de rendez-vous	n	B2	jeunesse	hangout
+455	sautes d'humeur	n	B2	jeunesse	mood swings
+456	hormones	n	B2	jeunesse	hormones
+458	estime de soi	n	B2	jeunesse	self-esteem
+461	marginal, étranger au groupe	n	B2	jeunesse	outsider
+462	solitaire	n	B2	jeunesse	loner
+466	gothique	n	B2	jeunesse	goth
+467	hipster, bobo branché	n	B2	jeunesse	hipster
+468	apprenti conducteur	n	B2	jeunesse	learner driver
+473	décrocheur	n	B2	jeunesse	dropout
+476	étudiants de première année	n	B2	jeunesse	freshers
+486	surprotecteur	adj	B2	jeunesse	overprotective
+488	communauté de fans	n	B2	jeunesse	fandom
+490	idole des jeunes	n	B2	jeunesse	teen idol
+494	âge légal	n	B2	jeunesse	legal age
+497	vandale	n	B2	jeunesse	vandal
+498	voyou, hooligan	n	B2	jeunesse	hooligan
+502	peur de rater quelque chose	n	B2	jeunesse	FOMO
+503	on ne vit qu'une fois	expr	B2	jeunesse	YOLO
+504	ghosting (disparaître sans prévenir)	n	B2	jeunesse	ghosting
+505	ignorer du jour au lendemain	v	B2	jeunesse	to ghost
+506	louche	adj	B2	jeunesse	sus
+507	millennial, enfant du millénaire	n	B2	jeunesse	millennial
+508	baby-boomer	n	B2	jeunesse	boomer
+509	faire le mur	v	B2	jeunesse	to sneak out
+510	de poche	adj	B2	jeunesse	pocket-sized
+511	fugueur	n	B2	jeunesse	runaway
+513	camarade de jeu	n	B2	jeunesse	playmate
+514	écolière, collégienne	n	B2	jeunesse	schoolgirl
+520	désobéir à	v	B2	jeunesse	to disobey
+358	passage à l'âge adulte	expr	C1	jeunesse	coming of age
+365	imprudent, téméraire	adj	C1	jeunesse	reckless
+375	étudiant de première année	n	C1	jeunesse	freshman
+402	faire ses dents	v	C1	jeunesse	to teethe
+422	atteindre la majorité	expr	C1	jeunesse	come of age
+437	récit d'apprentissage	n	C1	jeunesse	coming-of-age story
+465	sportif (cliché)	n	C1	jeunesse	jock
+477	rite de passage	n	C1	jeunesse	rite of passage
+493	film initiatique, récit d'apprentissage	n	C1	jeunesse	coming-of-age film

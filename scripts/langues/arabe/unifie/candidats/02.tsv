@@ -1,0 +1,611 @@
+n	français	nature	niveau	thème anglais	anglais
+499	loubard	n	C1	jeunesse	yob
+517	coquin, garnement	n	C1	jeunesse	rascal
+4132	février	n	A1	temps-mesures	February
+4133	mars	n	A1	temps-mesures	March
+4134	mai	n	A1	temps-mesures	May
+4135	juin	n	A1	temps-mesures	June
+4136	juillet	n	A1	temps-mesures	July
+4137	août	n	A1	temps-mesures	August
+4138	septembre	n	A1	temps-mesures	September
+4139	octobre	n	A1	temps-mesures	October
+4140	novembre	n	A1	temps-mesures	November
+4142	horloge	n	A1	temps-mesures	clock
+4143	heure(s) pile	adv	A1	temps-mesures	o'clock
+4157	mètre	n	A1	temps-mesures	metre
+4158	centimètre	n	A1	temps-mesures	centimetre
+4159	kilomètre	n	A1	temps-mesures	kilometre
+4161	kilo	n	A1	temps-mesures	kilo
+4170	beaucoup de	pron	A1	temps-mesures	a lot of
+4174	morceau	n	A1	temps-mesures	piece
+4183	une demi-heure	expr	A1	temps-mesures	half an hour
+4185	après-demain	expr	A1	temps-mesures	the day after tomorrow
+4186	avant-hier	expr	A1	temps-mesures	the day before yesterday
+4187	ce soir	adv	A1	temps-mesures	tonight
+4188	hier soir, la nuit dernière	expr	A1	temps-mesures	last night
+4189	ce matin	expr	A1	temps-mesures	this morning
+4190	la semaine prochaine	expr	A1	temps-mesures	next week
+4191	la semaine dernière	expr	A1	temps-mesures	last week
+4192	l'année dernière	expr	A1	temps-mesures	last year
+4193	l'année prochaine	expr	A1	temps-mesures	next year
+4196	et demie	expr	A1	temps-mesures	half past
+4197	et quart	expr	A1	temps-mesures	quarter past
+4198	moins le quart	expr	A1	temps-mesures	quarter to
+4229	plus de	expr	A1	temps-mesures	more than
+4230	moins de	expr	A1	temps-mesures	less than
+4231	quatorze	n	A1	temps-mesures	fourteen
+4232	seize	n	A1	temps-mesures	sixteen
+4233	dix-sept	n	A1	temps-mesures	seventeen
+4234	dix-huit	n	A1	temps-mesures	eighteen
+4235	dix-neuf	n	A1	temps-mesures	nineteen
+4287	en retard à, en retard pour	adj	A1	temps-mesures	late for
+4298	une fois par semaine	adv	A1	temps-mesures	once a week
+4299	quelle heure est-il ?	expr	A1	temps-mesures	what time is it
+4131	minuit	n	A2	temps-mesures	midnight
+4141	agenda ; journal intime	n	A2	temps-mesures	diary
+4149	douzaine	n	A2	temps-mesures	dozen
+4150	deux fois	adv	A2	temps-mesures	twice
+4151	paire	n	A2	temps-mesures	pair
+4154	pour cent	n	A2	temps-mesures	per cent
+4160	mile	n	A2	temps-mesures	mile
+4162	gramme	n	A2	temps-mesures	gram
+4163	litre	n	A2	temps-mesures	litre
+4169	quelques	pron	A2	temps-mesures	a few
+4172	assez	adv	A2	temps-mesures	enough
+4173	trop	adv	A2	temps-mesures	too much
+4175	minuscule	adj	A2	temps-mesures	tiny
+4182	jour de semaine	n	A2	temps-mesures	weekday
+4184	un quart d'heure	expr	A2	temps-mesures	quarter of an hour
+4194	Aïd	n	A2	temps-mesures	Eid
+4199	de nos jours, ces temps-ci	expr	A2	temps-mesures	these days
+4200	en ce moment	expr	A2	temps-mesures	at the moment
+4204	dans une minute	expr	A2	temps-mesures	in a minute
+4205	dans un instant	expr	A2	temps-mesures	in a moment
+4207	toute la journée	expr	A2	temps-mesures	all day long
+4208	jour et nuit	expr	A2	temps-mesures	day and night
+4211	l'autre jour	expr	A2	temps-mesures	the other day
+4217	millimètre	n	A2	temps-mesures	millimetre
+4218	kilogramme	n	A2	temps-mesures	kilogram
+4220	millilitre	n	A2	temps-mesures	millilitre
+4225	kilomètres-heure	n	A2	temps-mesures	kilometres per hour
+4227	quelques, deux ou trois	expr	A2	temps-mesures	a couple
+4236	onzième	adj	A2	temps-mesures	eleventh
+4237	douzième	adj	A2	temps-mesures	twelfth
+4238	vingtième	adj	A2	temps-mesures	twentieth
+4239	trentième	adj	A2	temps-mesures	thirtieth
+4285	lire l'heure	expr	A2	temps-mesures	to tell the time
+4289	à maintes reprises, encore et encore	adv	A2	temps-mesures	again and again
+4290	à l'instant	adv	A2	temps-mesures	just now
+4294	il y a un moment	adv	A2	temps-mesures	a while ago
+4295	il y a longtemps	adv	A2	temps-mesures	long ago
+4297	en semaine	adv	A2	temps-mesures	on weekdays
+4302	n'importe quand	adv	A2	temps-mesures	anytime
+4144	de nos jours	adv	B1	temps-mesures	nowadays
+4145	pendant ce temps	adv	B1	temps-mesures	meanwhile
+4152	divisé par	expr	B1	temps-mesures	divided by
+4153	soustraire	v	B1	temps-mesures	subtract
+4156	largeur	n	B1	temps-mesures	width
+4164	tonne	n	B1	temps-mesures	ton
+4165	mètre carré	n	B1	temps-mesures	square metre
+4168	centième	adj	B1	temps-mesures	hundredth
+4171	plein de	pron	B1	temps-mesures	plenty of
+4176	à temps	expr	B1	temps-mesures	in time
+4177	pour toujours	adv	B1	temps-mesures	forever
+4178	minuteur	n	B1	temps-mesures	timer
+4180	horaires de prière	n	B1	temps-mesures	prayer times
+4195	sablier	n	B1	temps-mesures	hourglass
+4202	un jour sur deux	expr	B1	temps-mesures	every other day
+4203	de temps en temps	expr	B1	temps-mesures	once in a while
+4210	24 heures sur 24, 7 jours sur 7	expr	B1	temps-mesures	24/7
+4213	au plus tard	expr	B1	temps-mesures	at the latest
+4214	au plus tôt	expr	B1	temps-mesures	at the earliest
+4221	pinte	n	B1	temps-mesures	pint
+4226	miles à l'heure	n	B1	temps-mesures	miles per hour
+4228	au maximum, tout au plus	expr	B1	temps-mesures	at most
+4240	millième	adj	B1	temps-mesures	thousandth
+4249	dix-neuvième	adj	B1	temps-mesures	nineteenth
+4253	dix-huitième	adj	B1	temps-mesures	eighteenth
+4254	seizième	adj	B1	temps-mesures	sixteenth
+4256	treizième	adj	B1	temps-mesures	thirteenth
+4257	quatorzième	adj	B1	temps-mesures	fourteenth
+4258	quinzième	adj	B1	temps-mesures	fifteenth
+4259	dix-septième	adj	B1	temps-mesures	seventeenth
+4282	qui dure toute la journée	adj	B1	temps-mesures	all-day
+4288	jour après jour	adv	B1	temps-mesures	day by day
+4291	désormais, dorénavant	adv	B1	temps-mesures	from now on
+4292	à l'avance	adv	B1	temps-mesures	in advance
+4293	d'une minute à l'autre	adv	B1	temps-mesures	any minute now
+4296	dans un avenir proche	adv	B1	temps-mesures	in the near future
+4300	prendre un temps fou	expr	B1	temps-mesures	to take ages
+4301	en moyenne	adv	B1	temps-mesures	on average
+4146	quinze jours	n	B2	temps-mesures	fortnight
+4148	année bissextile	n	B2	temps-mesures	leap year
+4155	décimal	adj	B2	temps-mesures	decimal
+4166	mètre ruban	n	B2	temps-mesures	tape measure
+4181	calendrier lunaire	n	B2	temps-mesures	lunar calendar
+4201	toutes les heures	adv	B2	temps-mesures	hourly
+4206	en un rien de temps	expr	B2	temps-mesures	in no time
+4209	24 heures sur 24	expr	B2	temps-mesures	round the clock
+4212	à court terme	expr	B2	temps-mesures	in the short term
+4215	heure d'été	n	B2	temps-mesures	daylight saving time
+4216	intervalle, entracte	n	B2	temps-mesures	interval
+4219	once	n	B2	temps-mesures	ounce
+4222	gallon	n	B2	temps-mesures	gallon
+4223	hectare	n	B2	temps-mesures	hectare
+4224	acre	n	B2	temps-mesures	acre
+4242	centigrade, Celsius	n	B2	temps-mesures	centigrade
+4243	cône	n	B2	temps-mesures	cone
+4244	métrique	adj	B2	temps-mesures	metric
+4245	pentagone	n	B2	temps-mesures	pentagon
+4246	épaisseur	n	B2	temps-mesures	thickness
+4247	cylindre	n	B2	temps-mesures	cylinder
+4248	billion (mille milliards)	n	B2	temps-mesures	trillion
+4250	cube (mesure), cubique	adj	B2	temps-mesures	cubic
+4251	compte à rebours	n	B2	temps-mesures	countdown
+4265	multiplication	n	B2	temps-mesures	multiplication
+4274	milieu de semaine	n	B2	temps-mesures	midweek
+4281	mois lunaire	n	B2	temps-mesures	lunar month
+4283	toute l'année	adj	B2	temps-mesures	year-round
+4286	perdre le compte	expr	B2	temps-mesures	to lose count
+4147	millénaire	n	C1	temps-mesures	millennium
+4241	brassée	n	C1	temps-mesures	armful
+4260	cylindrique	adj	C1	temps-mesures	cylindrical
+4272	point du jour	n	C1	temps-mesures	daybreak
+4279	plein été, solstice d'été	n	C1	temps-mesures	midsummer
+4261	perpendiculaire	adj	C2	temps-mesures	perpendicular
+4268	millénaires	n	C2	temps-mesures	millennia
+4278	boisseau	n	C2	temps-mesures	bushel
+1338	pieds	n	A1	corps	feet
+1357	être debout	v	A1	corps	stand
+1436	main gauche	n	A1	corps	left hand
+1437	main droite	n	A1	corps	right hand
+1336	pouce	n	A2	corps	thumb
+1339	orteil	n	A2	corps	toe
+1340	cheville	n	A2	corps	ankle
+1343	menton	n	A2	corps	chin
+1347	moustache	n	A2	corps	moustache
+1427	cheveux gris	n	A2	corps	grey hair
+1428	cheveux raides	n	A2	corps	straight hair
+1442	majeur	n	A2	corps	middle finger
+1443	annulaire	n	A2	corps	ring finger
+1444	auriculaire, petit doigt	n	A2	corps	little finger
+1448	gros orteil	n	A2	corps	big toe
+1456	secouer la tête	expr	A2	corps	to shake your head
+1484	dent de lait	n	A2	corps	baby tooth
+1495	boucles	n	A2	corps	curls
+1584	peau sèche	n	A2	corps	dry skin
+1597	taper dans ses mains	expr	A2	corps	to clap your hands
+1337	hanche	n	B1	corps	hip
+1341	talon	n	B1	corps	heel
+1344	mâchoire	n	B1	corps	jaw
+1345	cil	n	B1	corps	eyelash
+1348	poing	n	B1	corps	fist
+1349	cuisse	n	B1	corps	thigh
+1351	sueur ; transpirer	n	B1	corps	sweat
+1352	battement de cœur	n	B1	corps	heartbeat
+1353	cligner des yeux	v	B1	corps	blink
+1354	faire un clin d'œil	v	B1	corps	wink
+1358	se gratter	v	B1	corps	scratch
+1360	gaucher	adj	B1	corps	left-handed
+1361	droitier	adj	B1	corps	right-handed
+1362	chauve	adj	B1	corps	bald
+1365	cicatrice	n	B1	corps	scar
+1367	en surpoids	adj	B1	corps	overweight
+1398	ronfler	v	B1	corps	snore
+1407	tatouage	n	B1	corps	tattoo
+1412	en sueur	adj	B1	corps	sweaty
+1424	brûlé par le soleil	adj	B1	corps	sunburnt
+1425	bronzé	adj	B1	corps	tanned
+1426	poilu	adj	B1	corps	hairy
+1429	ondulé	adj	B1	corps	wavy
+1441	haut du bras	n	B1	corps	upper arm
+1445	bas du dos	n	B1	corps	lower back
+1449	ongle de pied	n	B1	corps	toenail
+1477	biceps	n	B1	corps	biceps
+1479	abdos	n	B1	corps	abs
+1493	tresse (US)	n	B1	corps	braid
+1494	chignon	n	B1	corps	bun
+1585	peau sensible	n	B1	corps	sensitive skin
+1589	retenir son souffle	expr	B1	corps	to hold your breath
+1590	aux yeux bleus	adj	B1	corps	blue-eyed
+1593	croiser les jambes	expr	B1	corps	to cross your legs
+1594	se ronger les ongles	expr	B1	corps	to bite your nails
+1342	colonne vertébrale	n	B2	corps	spine
+1346	paupière	n	B2	corps	eyelid
+1350	mollet	n	B2	corps	calf muscle
+1355	hausser les épaules	v	B2	corps	shrug
+1356	s'agenouiller	v	B2	corps	kneel
+1359	caresser	v	B2	corps	stroke
+1363	tache de rousseur	n	B2	corps	freckle
+1364	ride	n	B2	corps	wrinkle
+1368	myope	adj	B2	corps	short-sighted
+1369	bien bâti	adj	B2	corps	well-built
+1371	digérer	v	B2	corps	digest
+1372	digestion	n	B2	corps	digestion
+1377	intestin	n	B2	corps	intestine
+1378	hormone	n	B2	corps	hormone
+1379	système immunitaire	n	B2	corps	immune system
+1380	système nerveux	n	B2	corps	nervous system
+1381	réflexe	n	B2	corps	reflex
+1385	narine	n	B2	corps	nostril
+1386	gencive	n	B2	corps	gum
+1387	tempe	n	B2	corps	temple
+1390	aisselle	n	B2	corps	armpit
+1391	genoux (sur les)	n	B2	corps	lap
+1394	bout du doigt	n	B2	corps	fingertip
+1396	chair de poule	n	B2	corps	goosebumps
+1397	hoquet	n	B2	corps	hiccup
+1399	soupirer	v	B2	corps	sigh
+1400	s'évanouir	v	B2	corps	faint
+1401	s'accroupir	v	B2	corps	squat
+1409	engourdi	adj	B2	corps	numb
+1410	qui gratte, qui démange	adj	B2	corps	itchy
+1411	enflé, gonflé	adj	B2	corps	swollen
+1418	sixième sens	n	B2	corps	sixth sense
+1419	langage corporel	n	B2	corps	body language
+1420	expression du visage	n	B2	corps	facial expression
+1423	tache de naissance	n	B2	corps	birthmark
+1430	à la peau foncée	adj	B2	corps	dark-skinned
+1431	à la peau claire	adj	B2	corps	fair-skinned
+1433	fréquence cardiaque	n	B2	corps	heart rate
+1434	groupe sanguin	n	B2	corps	blood type
+1435	température corporelle	n	B2	corps	body temperature
+1438	pommette	n	B2	corps	cheekbone
+1440	omoplate	n	B2	corps	shoulder blade
+1446	rotule	n	B2	corps	kneecap
+1447	tibia	n	B2	corps	shin
+1451	cage thoracique	n	B2	corps	ribcage
+1453	vaisseau sanguin	n	B2	corps	blood vessel
+1454	cellule sanguine	n	B2	corps	blood cell
+1457	sourire largement	v	B2	corps	to grin
+1458	potelé, dodu	adj	B2	corps	plump
+1462	appendice	n	B2	corps	appendix
+1463	amygdales	n	B2	corps	tonsils
+1473	clavicule	n	B2	corps	collarbone
+1478	triceps	n	B2	corps	triceps
+1480	tablettes de chocolat (abdos)	n	B2	corps	six-pack
+1485	pomme d'Adam	n	B2	corps	Adam's apple
+1486	cuir chevelu	n	B2	corps	scalp
+1487	pattes (favoris)	n	B2	corps	sideburns
+1488	barbichette, bouc	n	B2	corps	goatee
+1489	barbe de trois jours	n	B2	corps	stubble
+1490	zone dégarnie	n	B2	corps	bald patch
+1496	raie (cheveux)	n	B2	corps	parting
+1497	circulation sanguine	n	B2	corps	bloodstream
+1498	chair	n	B2	corps	flesh
+1500	intestin ; instinct	n	B2	corps	gut
+1508	brune (femme)	n	B2	corps	brunette
+1520	roux, rousse	n	B2	corps	redhead
+1561	cordes vocales	n	B2	corps	vocal cords
+1562	moelle épinière	n	B2	corps	spinal cord
+1569	aux formes généreuses ; sinueux	adj	B2	corps	curvy
+1571	beau mec ; gros morceau	n	B2	corps	hunk
+1581	touffu, broussailleux	adj	B2	corps	bushy
+1582	morve	n	B2	corps	snot
+1587	auburn, châtain roux	adj	B2	corps	auburn
+1588	noir de jais	adj	B2	corps	jet black
+1591	lever les yeux au ciel	expr	B2	corps	to roll your eyes
+1592	croiser les bras	expr	B2	corps	to fold your arms
+1596	s'éclaircir la voix	expr	B2	corps	to clear your throat
+1366	teint	n	C1	corps	complexion
+1374	tendon	n	C1	corps	tendon
+1382	papille gustative	n	C1	corps	taste bud
+1388	lobe de l'oreille	n	C1	corps	earlobe
+1393	plante du pied	n	C1	corps	sole
+1403	serrer (les poings, les dents)	v	C1	corps	clench
+1413	essoufflé	adj	C1	corps	breathless
+1416	abdomen	n	C1	corps	abdomen
+1422	fossette	n	C1	corps	dimple
+1450	pore	n	C1	corps	pore
+1459	trapu	adj	C1	corps	stocky
+1464	rétine	n	C1	corps	retina
+1467	trachée	n	C1	corps	windpipe
+1471	pancréas	n	C1	corps	pancreas
+1475	ischio-jambier	n	C1	corps	hamstring
+1482	incisive	n	C1	corps	incisor
+1492	front qui se dégarnit	n	C1	corps	receding hairline
+1503	abdominal	adj	C1	corps	abdominal
+1511	barbu	adj	C1	corps	bearded
+1515	cavité ; carie	n	C1	corps	cavity
+1532	cordon ombilical	n	C1	corps	umbilical cord
+1548	uriner	v	C1	corps	to urinate
+1557	ventricule	n	C1	corps	ventricle
+1560	péroné	n	C1	corps	fibula
+1567	urinaire	adj	C1	corps	urinary
+1595	faire craquer ses doigts	expr	C1	corps	to crack your knuckles
+1406	faire la moue	v	C2	corps	pout
+1507	postérieur	adj	C2	corps	posterior
+1517	lobe	n	C2	corps	lobe
+1523	vertèbre	n	C2	corps	vertebra
+1530	lombaire	adj	C2	corps	lumbar
+1537	hypophyse	n	C2	corps	pituitary gland
+1542	thorax	n	C2	corps	thorax
+1550	follicule pileux	n	C2	corps	hair follicle
+1555	mandibule	n	C2	corps	mandible
+1572	ventral	adj	C2	corps	ventral
+1578	artère carotide	n	C2	corps	carotid artery
+1606	bien dormir	expr	A1	sante	to sleep well
+1660	se laver les mains	expr	A1	sante	wash your hands
+1598	mal de ventre	n	A2	sante	stomachache
+1599	mal de gorge	n	A2	sante	sore throat
+1600	aller mieux	expr	A2	sante	to feel better
+1601	dentiste	n	A2	sante	dentist
+1602	ambulance	n	A2	sante	ambulance
+1603	faire de l'exercice	v	A2	sante	to exercise
+1612	bon rétablissement	expr	A2	sante	get well soon
+1615	salle d'attente	n	A2	sante	waiting room
+1621	pansement adhésif	n	A2	sante	plaster
+1626	grippe	n	A2	sante	flu
+1634	coupure	n	A2	sante	cut
+1637	mal de dos	n	A2	sante	backache
+1638	mal de dents	n	A2	sante	toothache
+1639	mal d'oreille	n	A2	sante	earache
+1640	nez qui coule	n	A2	sante	runny nose
+1655	avoir mal au cœur	expr	A2	sante	feel sick
+1656	attraper un rhume	expr	A2	sante	catch a cold
+1674	jambe cassée	n	A2	sante	broken leg
+1678	gouttes	n	A2	sante	drops
+1686	alcool	n	A2	sante	alcohol
+1701	aspirine	n	A2	sante	aspirin
+1702	paracétamol	n	A2	sante	paracetamol
+1720	cigarette	n	A2	sante	cigarette
+2007	forte fièvre	n	A2	sante	high temperature
+2009	piqûre d'insecte	n	A2	sante	insect bite
+2012	sirop contre la toux	n	A2	sante	cough syrup
+2016	prendre rendez-vous	expr	A2	sante	to make an appointment
+2017	alimentation saine	n	A2	sante	healthy eating
+2060	examen de la vue	n	A2	sante	eye test
+2066	médecin de famille	n	A2	sante	family doctor
+2092	respirer profondément	expr	A2	sante	to take a deep breath
+2093	prendre des médicaments	expr	A2	sante	to take medicine
+2094	avoir mal à la tête	expr	A2	sante	to have a headache
+2095	être enrhumé	expr	A2	sante	to have a cold
+2097	sauver des vies	expr	A2	sante	to save lives
+2103	à l'hôpital	adv	A2	sante	in hospital
+2110	prendre sa température	expr	A2	sante	to take your temperature
+1604	en forme	adj	B1	sante	fit
+1605	maigrir	expr	B1	sante	to lose weight
+1607	stress	n	B1	sante	stress
+1608	pris de vertige	adj	B1	sante	dizzy
+1609	fauteuil roulant	n	B1	sante	wheelchair
+1611	bilan de santé	n	B1	sante	check-up
+1613	médecin généraliste	n	B1	sante	GP
+1614	clinique, centre médical	n	B1	sante	clinic
+1618	radiographie	n	B1	sante	X-ray
+1619	prise de sang	n	B1	sante	blood test
+1622	thermomètre	n	B1	sante	thermometer
+1623	antidouleur	n	B1	sante	painkiller
+1627	infection	n	B1	sante	infection
+1630	crise cardiaque	n	B1	sante	heart attack
+1633	brûlure	n	B1	sante	burn
+1641	nez bouché	n	B1	sante	blocked nose
+1647	santé mentale	n	B1	sante	mental health
+1649	alimentation équilibrée	n	B1	sante	balanced diet
+1654	se remettre de	v	B1	sante	recover from
+1657	mode de vie	n	B1	sante	lifestyle
+1659	arrêter de fumer	expr	B1	sante	quit smoking
+1664	lentilles de contact	n	B1	sante	contact lenses
+1666	canne	n	B1	sante	walking stick
+1667	handicapé	adj	B1	sante	disabled
+1670	allergique	adj	B1	sante	allergic
+1671	rhume des foins	n	B1	sante	hay fever
+1672	démangeaison	n	B1	sante	itch
+1673	ampoule (peau)	n	B1	sante	blister
+1675	aiguille	n	B1	sante	needle
+1676	tension artérielle	n	B1	sante	blood pressure
+1677	gélule	n	B1	sante	capsule
+1680	certificat d'arrêt de travail	n	B1	sante	sick note
+1683	prendre du poids	expr	B1	sante	to put on weight
+1684	séance de sport	n	B1	sante	workout
+1689	intoxication alimentaire	n	B1	sante	food poisoning
+1703	ibuprofène	n	B1	sante	ibuprofen
+1708	donneur de sang	n	B1	sante	blood donor
+1715	plombage	n	B1	sante	filling
+1717	dent de sagesse	n	B1	sante	wisdom tooth
+1718	passer le fil dentaire	v	B1	sante	to floss
+1719	fil dentaire	n	B1	sante	dental floss
+1725	fumeur	n	B1	sante	smoker
+1726	gonfler, enfler	v	B1	sante	to swell
+1728	tabac	n	B1	sante	tobacco
+2008	gonflement, enflure	n	B1	sante	swelling
+2010	varicelle	n	B1	sante	chickenpox
+2011	indigestion	n	B1	sante	indigestion
+2013	collyre, gouttes pour les yeux	n	B1	sante	eye drops
+2015	souffrant, patraque	adj	B1	sante	poorly
+2019	carie dentaire	n	B1	sante	tooth decay
+2022	daltonien	adj	B1	sante	colour-blind
+2057	masque à oxygène	n	B1	sante	oxygen mask
+2061	test auditif	n	B1	sante	hearing test
+2062	test de grossesse	n	B1	sante	pregnancy test
+2063	maison de retraite médicalisée	n	B1	sante	nursing home
+2067	liste d'attente	n	B1	sante	waiting list
+2070	réaction allergique	n	B1	sante	allergic reaction
+2077	douleur thoracique	n	B1	sante	chest pain
+2082	somnifère	n	B1	sante	sleeping pill
+2086	œil au beurre noir	n	B1	sante	black eye
+2087	saignement de nez	n	B1	sante	nosebleed
+2096	se faire opérer	expr	B1	sante	to have an operation
+2102	hors de danger	adj	B1	sante	out of danger
+2105	essoufflé, hors d'haleine	adj	B1	sante	out of breath
+2106	annuler un rendez-vous	expr	B1	sante	to cancel an appointment
+2111	torticolis	n	B1	sante	stiff neck
+2112	se tordre la cheville	expr	B1	sante	to twist your ankle
+2113	gravement malade	adj	B1	sante	seriously ill
+2114	blessure légère	n	B1	sante	minor injury
+1610	être en arrêt maladie	expr	B2	sante	to be on sick leave
+1616	brancard	n	B2	sante	stretcher
+1617	béquilles	n	B2	sante	crutches
+1620	vacciner	v	B2	sante	vaccinate
+1624	antibiotique	n	B2	sante	antibiotic
+1625	effet secondaire	n	B2	sante	side effect
+1628	asthme	n	B2	sante	asthma
+1629	diabète	n	B2	sante	diabetes
+1631	hypertension	n	B2	sante	high blood pressure
+1632	éruption cutanée, rougeurs	n	B2	sante	rash
+1635	points de suture	n	B2	sante	stitches
+1636	entorse de la cheville	n	B2	sante	sprained ankle
+1642	nausée	n	B2	sante	nausea
+1643	vomir	v	B2	sante	vomit
+1645	thérapie	n	B2	sante	therapy
+1646	convalescence	n	B2	sante	recovery period
+1648	formation aux premiers secours	n	B2	sante	first-aid course
+1650	soins de santé	n	B2	sante	healthcare
+1651	assurance maladie	n	B2	sante	health insurance
+1652	dossier médical	n	B2	sante	medical record
+1661	contagieux	adj	B2	sante	contagious
+1662	pandémie	n	B2	sante	pandemic
+1663	quarantaine	n	B2	sante	quarantine
+1665	appareil auditif	n	B2	sante	hearing aid
+1679	bloc opératoire	n	B2	sante	operating theatre
+1681	santé publique	n	B2	sante	public health
+1682	trop maigre, en sous-poids	adj	B2	sante	underweight
+1685	thérapeute	n	B2	sante	therapist
+1687	vertiges	n	B2	sante	dizziness
+1688	constipation	n	B2	sante	constipation
+1690	déshydratation	n	B2	sante	dehydration
+1691	déshydraté	adj	B2	sante	dehydrated
+1692	coup de chaleur	n	B2	sante	heatstroke
+1694	cholestérol	n	B2	sante	cholesterol
+1695	arthrite	n	B2	sante	arthritis
+1697	maladie d'Alzheimer	n	B2	sante	Alzheimer's
+1700	antibiotiques	n	B2	sante	antibiotics
+1704	stéthoscope	n	B2	sante	stethoscope
+1705	IRM	n	B2	sante	MRI
+1706	échographie	n	B2	sante	ultrasound
+1707	donneur d'organes	n	B2	sante	organ donor
+1710	surdose	n	B2	sante	overdose
+1713	espérance de vie	n	B2	sante	life expectancy
+1721	carence	n	B2	sante	deficiency
+1722	VIH	n	B2	sante	HIV
+1723	injecter	v	B2	sante	to inject
+1724	nutriment	n	B2	sante	nutrient
+1727	syndrome	n	B2	sante	syndrome
+1729	toxicomane, accro	n	B2	sante	addict
+1730	dépendant, accro	adj	B2	sante	addicted
+1731	alcoolisme	n	B2	sante	alcoholism
+1732	antibactérien	adj	B2	sante	antibacterial
+1733	chimiothérapie	n	B2	sante	chemotherapy
+1734	compresse	n	B2	sante	compress
+1735	dentaire	adj	B2	sante	dental
+1736	épuisement	n	B2	sante	exhaustion
+1738	hospitaliser	v	B2	sante	to hospitalise
+1739	incurable	adj	B2	sante	incurable
+1740	infecter, contaminer	v	B2	sante	to infect
+1741	infecté	adj	B2	sante	infected
+1743	paludisme	n	B2	sante	malaria
+1745	pénicilline	n	B2	sante	penicillin
+1746	pneumonie	n	B2	sante	pneumonia
+1747	polio	n	B2	sante	polio
+1748	prescrire	v	B2	sante	to prescribe
+1753	chirurgical	adj	B2	sante	surgical
+1775	cigare	n	B2	sante	cigar
+1834	rougeole	n	B2	sante	measles
+1835	migraine	n	B2	sante	migraine
+1862	coronavirus	n	B2	sante	coronavirus
+1865	poux	n	B2	sante	lice
+1874	kinésithérapie	n	B2	sante	physiotherapy
+1917	(s')hydrater	v	B2	sante	to hydrate
+1929	rougeur	n	B2	sante	redness
+1939	inhalateur	n	B2	sante	inhaler
+1943	béquille	n	B2	sante	crutch
+1982	oreillons	n	B2	sante	mumps
+2001	appendicite	n	B2	sante	appendicitis
+2018	somnambule	n	B2	sante	sleepwalker
+2020	maladie des gencives	n	B2	sante	gum disease
+2021	hypermétrope, presbyte	adj	B2	sante	long-sighted
+2038	ulcère	n	B2	sante	ulcer
+2047	formulaire de consentement	n	B2	sante	consent form
+2056	secouriste	n	B2	sante	first aider
+2058	glycémie, taux de sucre dans le sang	n	B2	sante	blood sugar
+2059	antécédents médicaux	n	B2	sante	medical history
+2065	infirmière à domicile	n	B2	sante	district nurse
+2068	table d'opération	n	B2	sante	operating table
+2069	salle de réveil	n	B2	sante	recovery room
+2071	crise d'angoisse	n	B2	sante	panic attack
+2072	dépression nerveuse	n	B2	sante	nervous breakdown
+2073	maladie mentale	n	B2	sante	mental illness
+2074	mémoire à court terme	n	B2	sante	short-term memory
+2075	perte de mémoire	n	B2	sante	memory loss
+2076	perte auditive	n	B2	sante	hearing loss
+2079	nausées matinales	n	B2	sante	morning sickness
+2080	mal des transports	n	B2	sante	motion sickness
+2081	mal des montagnes	n	B2	sante	altitude sickness
+2083	soulagement de la douleur, antalgique	n	B2	sante	pain relief
+2084	bouffée de chaleur	n	B2	sante	hot flush
+2085	sueurs froides	n	B2	sante	cold sweat
+2088	qui met la vie en danger, potentiellement mortel	adj	B2	sante	life-threatening
+2089	indolore, sans douleur	adj	B2	sante	pain-free
+2090	sans rendez-vous ; (placard) dans lequel on peut entrer	adj	B2	sante	walk-in
+2091	toxicomane	n	B2	sante	drug addict
+2100	avoir de la fièvre	expr	B2	sante	to run a temperature
+2104	en état de choc	adj	B2	sante	in shock
+2107	vaccin contre la grippe	n	B2	sante	flu jab
+2108	sans ordonnance	adv	B2	sante	over the counter
+2109	sur ordonnance	adv	B2	sante	on prescription
+2115	douleur vive	n	B2	sante	sharp pain
+2116	douleur sourde	n	B2	sante	dull pain
+2117	gros fumeur	n	B2	sante	heavy smoker
+1644	diagnostiquer	v	C1	sante	diagnose
+1668	hijama, ventouses	n	C1	sante	cupping
+1696	démence	n	C1	sante	dementia
+1709	chronique	adj	C1	sante	chronic
+1714	mortalité	n	C1	sante	mortality
+1742	intraveineux	adj	C1	sante	intravenous
+1750	transfusion	n	C1	sante	transfusion
+1754	rééducation, réinsertion	n	C1	sante	rehabilitation
+1757	thérapeutique	adj	C1	sante	therapeutic
+1760	insuline	n	C1	sante	insulin
+1763	glucose	n	C1	sante	glucose
+1766	paranoïaque	adj	C1	sante	paranoid
+1769	cardiovasculaire	adj	C1	sante	cardiovascular
+1773	physiologie	n	C1	sante	physiology
+1778	psychiatrie	n	C1	sante	psychiatry
+1783	hépatite	n	C1	sante	hepatitis
+1790	anticorps	n	C1	sante	antibody
+1793	opium	n	C1	sante	opium
+1806	clinique	adj	C1	sante	clinical
+1809	adrénaline	n	C1	sante	adrenaline
+1812	léthargie	n	C1	sante	lethargy
+1815	rechute	n	C1	sante	relapse
+1842	psychopathe	n	C1	sante	psychopath
+1850	seringue	n	C1	sante	syringe
+1859	rage (maladie)	n	C1	sante	rabies
+1877	non assuré	adj	C1	sante	uninsured
+1883	pharmacologie	n	C1	sante	pharmacology
+1886	préventif	adj	C1	sante	preventative
+1890	inhalation	n	C1	sante	inhalation
+1896	soins palliatifs	n	C1	sante	palliative care
+1903	morgue	n	C1	sante	morgue
+1907	eczéma	n	C1	sante	eczema
+1914	acupuncture	n	C1	sante	acupuncture
+1921	abus, usage excessif	n	C1	sante	overuse
+1924	respirateur artificiel	n	C1	sante	ventilator
+1937	bronchite	n	C1	sante	bronchitis
+1945	anomalie	n	C1	sante	abnormality
+1949	hallucination	n	C1	sante	hallucination
+1957	entaille, balafre	n	C1	sante	gash
+1963	soignable	adj	C1	sante	treatable
+1974	fiévreux ; fébrile	adj	C1	sante	feverish
+1992	croûte	n	C1	sante	scab
+2014	patient hospitalisé	n	C1	sante	inpatient
+2028	prénatal	adj	C1	sante	prenatal
+2032	cancéreux	adj	C1	sante	cancerous
+2044	zézaiement, cheveu sur la langue	n	C1	sante	lisp
+2049	acide lactique	n	C1	sante	lactic acid
+2055	cataracte	n	C1	sante	cataract
+2098	en pleine forme	expr	C1	sante	as right as rain
+1770	efficacité	n	C2	sante	efficacy
+1786	vasculaire	adj	C2	sante	vascular
+1796	paranoïa	n	C2	sante	paranoia
+1802	morphine	n	C2	sante	morphine
+1819	obstétrique (profession de sage-femme)	n	C2	sante	midwifery
+1824	réanimer	v	C2	sante	to resuscitate
+1829	hypnothérapie	n	C2	sante	hypnotherapy
+1836	opioïde	n	C2	sante	opioid
+1843	biopsie	n	C2	sante	biopsy
+1851	sérotonine	n	C2	sante	serotonin
+1858	psychose	n	C2	sante	psychosis
+1866	infecté, septique	adj	C2	sante	septic
+1871	sobriété	n	C2	sante	sobriety
+1880	élixir	n	C2	sante	elixir
+1897	sensibilité, prédisposition	n	C2	sante	susceptibility

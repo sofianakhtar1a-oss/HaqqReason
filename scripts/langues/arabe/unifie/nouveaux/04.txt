@@ -1,0 +1,383 @@
+2976 | vetements | طِلَاءُ الْأَظَافِرِ | vernis à ongles | n | A2 | ṭilāʾ al-aẓāfir | - | وَضَعَتِ الْبِنْتُ طِلَاءَ الْأَظَافِرِ الْأَحْمَرَ. | La fille a mis du vernis à ongles rouge.
+3007 | vetements | حِذَاءُ الرَّكْضِ | chaussures de course | n | A2 | ḥidhāʾ ar-rakḍ | أَحْذِيَةُ الرَّكْضِ | اِشْتَرَى أَخِي حِذَاءَ الرَّكْضِ أَمْسِ. | Mon frère a acheté des chaussures de course hier.
+3008 | vetements | حِذَاءُ الْمَشْيِ | chaussures de marche, de randonnée | n | A2 | ḥidhāʾ al-mashy | أَحْذِيَةُ الْمَشْيِ | لَبِسْتُ حِذَاءَ الْمَشْيِ لِلرِّحْلَةِ الْجَبَلِيَّةِ. | J'ai mis mes chaussures de randonnée pour la sortie en montagne.
+3013 | vetements | رَائِجٌ | à la mode, en vogue | adj | A2 | rāʾij | رَائِجَةٌ · رَائِجُونَ | هٰذَا اللَّوْنُ رَائِجٌ هٰذِهِ السَّنَةَ. | Cette couleur est à la mode cette année.
+2772 | vetements | صَدْرِيَّةٌ | gilet (sans manches) | n | B1 | ṣadriyya | صَدْرِيَّاتٌ | يَلْبَسُ الرَّجُلُ صَدْرِيَّةً فَوْقَ الْقَمِيصِ. | L'homme porte un gilet par-dessus la chemise.
+2774 | vetements | بَدْلَةٌ رِيَاضِيَّةٌ | survêtement | n | B1 | badla riyāḍiyya | بَدْلَاتٌ رِيَاضِيَّةٌ | يَرْتَدِي اللَّاعِبُ بَدْلَةً رِيَاضِيَّةً قَبْلَ الْمُبَارَاةِ. | Le joueur met un survêtement avant le match.
+2807 | vetements | مَلَابِسُ رِيَاضِيَّةٌ | vêtements de sport | n | B1 | malābis riyāḍiyya | - | أَشْتَرِي مَلَابِسَ رِيَاضِيَّةً لِابْنِي. | J'achète des vêtements de sport pour mon fils.
+2775 | vetements | بَدْلَةُ الْعَمَلِ | bleu de travail, tenue de travail | n | B1 | badlat al-ʿamal | بَدْلَاتُ الْعَمَلِ | يَلْبَسُ الْعَامِلُ بَدْلَةَ الْعَمَلِ فِي الْمَصْنَعِ. | L'ouvrier porte sa tenue de travail à l'usine.
+2776 | vetements | مِرْيَلَةٌ | tablier | n | B1 | miryala | مَرَايِلُ | تَلْبَسُ أُمِّي مِرْيَلَةً فِي الْمَطْبَخِ. | Ma mère porte un tablier dans la cuisine.
+2778 | vetements | يَاقَةٌ | col (de vêtement) | n | B1 | yāqa | يَاقَاتٌ | يَاقَةُ الْقَمِيصِ نَظِيفَةٌ. | Le col de la chemise est propre.
+2779 | vetements | سَحَّابٌ | fermeture éclair | n | B1 | saḥḥāb | - | اِنْكَسَرَ سَحَّابُ الْمِعْطَفِ. | La fermeture éclair du manteau s'est cassée.
+2789 | vetements | زَرَّرَ | boutonner | v | B1 | zarrara | يُزَرِّرُ · تَزْرِيرٌ | زَرَّرَ الْوَلَدُ قَمِيصَهُ بِسُرْعَةٍ. | Le garçon a boutonné sa chemise rapidement.
+2790 | vetements | عُقْدَةٌ | nœud | n | B1 | ʿuqda | عُقَدٌ | عَقَدَ الْوَلَدُ عُقْدَةً فِي الْحَبْلِ. | Le garçon a fait un nœud dans la corde.
+2794 | vetements | مُنَقَّطٌ | à pois, pointillé | adj | B2 | munaqqaṭ | مُنَقَّطَةٌ · مُنَقَّطُونَ | لَبِسَتِ الْبِنْتُ فُسْتَانًا مُنَقَّطًا. | La fille a mis une robe à pois.
+2795 | vetements | مُزَهَّرٌ | à fleurs, fleuri | adj | B2 | muzahhar | مُزَهَّرَةٌ · مُزَهَّرُونَ | تُحِبُّ أُمِّي الْقُمَاشَ الْمُزَهَّرَ. | Ma mère aime le tissu à fleurs.
+2924 | vetements | مُنَقَّشٌ | à motifs, orné de dessins | adj | B1 | munaqqash | مُنَقَّشَةٌ · مُنَقَّشُونَ | اِشْتَرَيْتُ سَجَّادَةً مُنَقَّشَةً مِنَ السُّوقِ. | J'ai acheté un tapis à motifs au marché.
+2799 | vetements | قَدِيمُ الطِّرَازِ | démodé, à l'ancienne | adj | B1 | qadīm aṭ-ṭirāz | قَدِيمَةُ الطِّرَازِ | هٰذَا الْفُسْتَانُ قَدِيمُ الطِّرَازِ. | Cette robe est démodée.
+2801 | vetements | شَمَّاعَةٌ | cintre, portemanteau | n | B1 | shammāʿa | شَمَّاعَاتٌ | عَلَّقْتُ الْمِعْطَفَ عَلَى الشَّمَّاعَةِ. | J'ai accroché le manteau au cintre.
+2802 | vetements | سَلَّةُ الْغَسِيلِ | panier à linge | n | B1 | sallat al-ghasīl | سِلَالُ الْغَسِيلِ | ضَعِ الْقَمِيصَ الْمُتَّسِخَ فِي سَلَّةِ الْغَسِيلِ. | Mets la chemise sale dans le panier à linge.
+2812 | vetements | عَرْضُ أَزْيَاءَ | défilé de mode | n | B1 | ʿarḍ azyāʾ | عُرُوضُ أَزْيَاءَ | حَضَرَتْ أُخْتِي عَرْضَ أَزْيَاءَ فِي الْمَدِينَةِ. | Ma sœur a assisté à un défilé de mode en ville.
+2814 | vetements | تَسْرِيحَةٌ | coiffure | n | B1 | tasrīḥa | تَسْرِيحَاتٌ | أَعْجَبَتْنِي تَسْرِيحَةُ شَعْرِهَا الْجَدِيدَةُ. | Sa nouvelle coiffure m'a plu.
+2816 | vetements | ذَيْلُ الْحِصَانِ | queue de cheval (coiffure) | n | B1 | dhayl al-ḥiṣān | - | رَبَطَتِ الْبِنْتُ شَعْرَهَا عَلَى شَكْلِ ذَيْلِ الْحِصَانِ. | La fille a attaché ses cheveux en queue de cheval.
+2820 | vetements | مُوسَى حِلَاقَةٍ | rasoir | n | B1 | mūsā ḥilāqa | - | يَسْتَعْمِلُ أَبِي مُوسَى حِلَاقَةٍ كُلَّ صَبَاحٍ. | Mon père utilise un rasoir chaque matin.
+2822 | vetements | بَلِيَ | s'user (vêtement), être usé | v | B1 | baliya | يَبْلَى · بِلًى | بَلِيَ الْحِذَاءُ مِنْ كَثْرَةِ الْمَشْيِ. | Les chaussures se sont usées à force de marcher.
+2823 | vetements | بَالٍ | usé, élimé | adj | B1 | bāl | بَالِيَةٌ · بَالُونَ | هٰذَا الْقَمِيصُ بَالٍ، فَلْنَشْتَرِ غَيْرَهُ. | Cette chemise est usée, achetons-en une autre.
+2825 | vetements | مُتَنَاسِقٌ | assorti, harmonieux | adj | B1 | mutanāsiq | مُتَنَاسِقَةٌ · مُتَنَاسِقُونَ | أَلْوَانُ الْمَلَابِسِ مُتَنَاسِقَةٌ. | Les couleurs des vêtements sont assorties.
+2826 | vetements | مُقَاوِمٌ لِلْمَاءِ | imperméable, étanche | adj | B1 | muqāwim lil-māʾ | مُقَاوِمَةٌ لِلْمَاءِ | هٰذَا الْمِعْطَفُ مُقَاوِمٌ لِلْمَاءِ. | Ce manteau est imperméable.
+2841 | vetements | قُبَّعَةٌ صُوفِيَّةٌ | bonnet (de laine) | n | B1 | qubbaʿa ṣūfiyya | قُبَّعَاتٌ صُوفِيَّةٌ | لَبِسَ الطِّفْلُ قُبَّعَةً صُوفِيَّةً فِي الْبَرْدِ. | L'enfant a mis un bonnet de laine dans le froid.
+2845 | vetements | قَمِيصٌ دَاخِلِيٌّ | maillot de corps | n | B1 | qamīṣ dākhilī | قُمْصَانٌ دَاخِلِيَّةٌ | أَلْبَسُ قَمِيصًا دَاخِلِيًّا تَحْتَ الثَّوْبِ. | Je porte un maillot de corps sous le vêtement.
+2846 | vetements | قَمِيصُ نَوْمٍ | chemise de nuit | n | B1 | qamīṣ nawm | قُمْصَانُ نَوْمٍ | لَبِسَتِ الْمَرْأَةُ قَمِيصَ نَوْمٍ أَبْيَضَ. | La femme a mis une chemise de nuit blanche.
+2847 | vetements | رِدَاءُ الْحَمَّامِ | peignoir, robe de chambre | n | B1 | ridāʾ al-ḥammām | أَرْدِيَةُ الْحَمَّامِ | لَبِسَ الْوَلَدُ رِدَاءَ الْحَمَّامِ بَعْدَ الِاسْتِحْمَامِ. | Le garçon a mis un peignoir après la douche.
+2849 | vetements | جَزْمَةٌ مَطَّاطِيَّةٌ | bottes en caoutchouc | n | B1 | jazma maṭṭāṭiyya | جَزْمَاتٌ مَطَّاطِيَّةٌ | يَلْبَسُ الْوَلَدُ جَزْمَةً مَطَّاطِيَّةً فِي الْمَطَرِ. | Le garçon met des bottes en caoutchouc sous la pluie.
+2864 | vetements | شَمَّرَ | retrousser (les manches) | v | B1 | shammara | يُشَمِّرُ · تَشْمِيرٌ | شَمَّرَ الْأَبُ كُمَّيْهِ لِيَغْسِلَ السَّيَّارَةَ. | Le père a retroussé ses manches pour laver la voiture.
+2876 | vetements | قُبَّعَةُ سِبَاحَةٍ | bonnet de bain | n | B1 | qubbaʿat sibāḥa | قُبَّعَاتُ سِبَاحَةٍ | تَلْبَسُ السَّبَّاحَةُ قُبَّعَةَ سِبَاحَةٍ. | La nageuse porte un bonnet de bain.
+2878 | vetements | حَقِيبَةُ أَوْرَاقٍ | mallette, porte-documents | n | B1 | ḥaqībat awrāq | حَقَائِبُ أَوْرَاقٍ | يَحْمِلُ الْمُدِيرُ حَقِيبَةَ أَوْرَاقٍ سَوْدَاءَ. | Le directeur porte une mallette noire.
+2879 | vetements | سَاعَةُ يَدٍ | montre-bracelet | n | B1 | sāʿat yad | سَاعَاتُ يَدٍ | أَهْدَانِي أَبِي سَاعَةَ يَدٍ جَمِيلَةً. | Mon père m'a offert une belle montre.
+2880 | vetements | مَلَابِسُ مُسْتَعْمَلَةٌ | vêtements d'occasion | n | B1 | malābis mustaʿmala | - | نَشْتَرِي مَلَابِسَ مُسْتَعْمَلَةً بِسِعْرٍ رَخِيصٍ. | Nous achetons des vêtements d'occasion à bas prix.
+2886 | vetements | مِعْطَفُ الْمَطَرِ | imperméable, trench-coat | n | B1 | miʿṭaf al-maṭar | مَعَاطِفُ الْمَطَرِ | أَخَذْتُ مِعْطَفَ الْمَطَرِ لِأَنَّ السَّمَاءَ غَائِمَةٌ. | J'ai pris l'imperméable car le ciel est couvert.
+2892 | vetements | فُسْتَانُ سَهْرَةٍ | robe de soirée | n | B1 | fustān sahra | فَسَاتِينُ سَهْرَةٍ | لَبِسَتِ الْعَرُوسُ فُسْتَانَ سَهْرَةٍ طَوِيلًا. | La mariée a mis une longue robe de soirée.
+2896 | vetements | سِرْوَالٌ دَاخِلِيٌّ | culotte, caleçon, slip | n | B1 | sirwāl dākhilī | سَرَاوِيلُ دَاخِلِيَّةٌ | أَضَعُ السِّرْوَالَ الدَّاخِلِيَّ فِي حَقِيبَةِ السَّفَرِ. | Je mets le caleçon dans la valise.
+2905 | vetements | شَالٌ | châle | n | B1 | shāl | شَالَاتٌ | تَلُفُّ الْمَرْأَةُ شَالًا حَوْلَ كَتِفَيْهَا. | La femme enroule un châle autour de ses épaules.
+2917 | vetements | فَرْوٌ صِنَاعِيٌّ | fausse fourrure | n | B1 | farw ṣināʿī | فِرَاءٌ صِنَاعِيَّةٌ | هٰذَا الْمِعْطَفُ مِنَ الْفَرْوِ الصِّنَاعِيِّ. | Ce manteau est en fausse fourrure.
+2987 | vetements | حَقِيبَةُ كَتِفٍ | sac à bandoulière | n | B1 | ḥaqībat katif | حَقَائِبُ كَتِفٍ | تَحْمِلُ الطَّالِبَةُ حَقِيبَةَ كَتِفٍ ثَقِيلَةً. | L'étudiante porte un lourd sac à bandoulière.
+2989 | vetements | كُحْلٌ | khôl, eye-liner | n | B1 | kuḥl | أَكْحَالٌ | تَضَعُ الْعَرُوسُ الْكُحْلَ فِي عَيْنَيْهَا. | La mariée met du khôl sur ses yeux.
+2990 | vetements | أَحْمَرُ الْخُدُودِ | fard à joues | n | B1 | aḥmar al-khudūd | - | اِسْتَعْمَلَتِ الْمَرْأَةُ أَحْمَرَ الْخُدُودِ. | La femme a utilisé du fard à joues.
+
+2797 | vetements | غَيْرُ رَسْمِيٍّ | informel, décontracté | adj | B1 | ghayr rasmī | - | نَلْبَسُ لِبَاسًا غَيْرَ رَسْمِيٍّ فِي الْعُطْلَةِ. | Nous portons une tenue décontractée pendant les vacances.
+2800 | vetements | قَوَاعِدُ اللِّبَاسِ | code vestimentaire | n | B2 | qawāʿid al-libās | - | تَفْرِضُ الشَّرِكَةُ قَوَاعِدَ اللِّبَاسِ عَلَى الْمُوَظَّفِينَ. | L'entreprise impose un code vestimentaire aux employés.
+2804 | vetements | رَقَعَ | rapiécer, raccommoder | v | B2 | raqaʿa | يَرْقَعُ · رَقْعٌ | رَقَعَتِ الْجَدَّةُ الْقَمِيصَ الْمُمَزَّقَ. | La grand-mère a rapiécé la chemise déchirée.
+2811 | sport | مِنَصَّةٌ | estrade, podium | n | B2 | minaṣṣa | مِنَصَّاتٌ | صَعِدَ الْفَائِزُ إِلَى الْمِنَصَّةِ. | Le vainqueur est monté sur le podium.
+2817 | vetements | طُرَّةٌ | frange (de cheveux) | n | B2 | ṭurra | طُرَرٌ | قَصَّتِ الْبِنْتُ طُرَّةَ شَعْرِهَا. | La fille a coupé la frange de ses cheveux.
+2827 | vetements | بِلَا أَكْمَامٍ | sans manches | adj | B2 | bilā akmām | - | اِشْتَرَى أَبِي سُتْرَةً بِلَا أَكْمَامٍ لِلشِّتَاءِ. | Mon père a acheté un gilet sans manches pour l'hiver.
+2828 | vetements | طَوِيلُ الْأَكْمَامِ | à manches longues | adj | B2 | ṭawīl al-akmām | طَوِيلَةُ الْأَكْمَامِ | أُفَضِّلُ قَمِيصًا طَوِيلَ الْأَكْمَامِ فِي الشِّتَاءِ. | Je préfère une chemise à manches longues en hiver.
+2857 | vetements | كَتَّانٌ | lin (tissu) | n | B2 | kattān | - | قَمِيصُ الْكَتَّانِ خَفِيفٌ فِي الصَّيْفِ. | La chemise en lin est légère en été.
+2858 | vetements | مَخْمَلٌ | velours | n | B2 | makhmal | - | السِّتَارَةُ مِنَ الْمَخْمَلِ الْأَحْمَرِ. | Le rideau est en velours rouge.
+2870 | vetements | قَفْطَانٌ | caftan | n | B2 | qaftān | قَفَاطِينُ | لَبِسَ الْعَرِيسُ قَفْطَانًا أَبْيَضَ. | Le marié a mis un caftan blanc.
+2872 | vetements | قَلَنْسُوَةٌ | calotte, bonnet (kufi) | n | B2 | qalansuwa | قَلَانِسُ | يَلْبَسُ الرَّجُلُ قَلَنْسُوَةً بَيْضَاءَ فِي الصَّلَاةِ. | L'homme porte une calotte blanche pendant la prière.
+2902 | vetements | نِقَابٌ | niqab, voile du visage | n | B2 | niqāb | نُقُبٌ | تَضَعُ الْمَرْأَةُ نِقَابًا عَلَى وَجْهِهَا. | La femme met un niqab sur son visage.
+2919 | vetements | مَنْسُوجٌ | tissé | adj | B2 | mansūj | مَنْسُوجَةٌ · مَنْسُوجُونَ | هٰذِهِ السَّجَّادَةُ مَنْسُوجَةٌ بِالْيَدِ. | Ce tapis est tissé à la main.
+2931 | vetements | أَزْيَاءُ مُحْتَشِمَةٌ | mode pudique | n | B2 | azyāʾ muḥtashima | - | تَنْتَشِرُ الْأَزْيَاءُ الْمُحْتَشِمَةُ بَيْنَ الشَّابَّاتِ. | La mode pudique se répand parmi les jeunes femmes.
+2939 | vetements | شَارَةٌ | insigne, badge | n | B2 | shāra | شَارَاتٌ | عَلَّقَ الطَّالِبُ شَارَةً عَلَى قَمِيصِهِ. | L'élève a accroché un badge à sa chemise.
+2940 | vetements | صِبْغَةٌ | teinture, colorant | n | B2 | ṣibgha | صِبَغٌ | اِسْتَعْمَلَ الْحَرَفِيُّ صِبْغَةً طَبِيعِيَّةً لِلصُّوفِ. | L'artisan a utilisé une teinture naturelle pour la laine.
+2945 | vetements | نَسَجَ | tisser | v | B2 | nasaja | يَنْسِجُ · نَسْجٌ | نَسَجَتِ الْجَدَّةُ ثَوْبًا مِنَ الصُّوفِ. | La grand-mère a tissé un vêtement en laine.
+2946 | vetements | مَنْسُوجَاتٌ | textiles, tissus | n | B2 | mansūjāt | - | تُصَدِّرُ الْبِلَادُ الْمَنْسُوجَاتِ إِلَى أُورُوبَّا. | Le pays exporte des textiles vers l'Europe.
+2948 | vetements | شَعْرٌ مُسْتَعَارٌ | perruque | n | B2 | shaʿr mustaʿār | - | لَبِسَ الْمُمَثِّلُ شَعْرًا مُسْتَعَارًا فِي الْمَسْرَحِيَّةِ. | L'acteur a mis une perruque dans la pièce de théâtre.
+2975 | vetements | مَرِنٌ | souple, élastique | adj | B2 | marin | مَرِنَةٌ · مَرِنُونَ | هٰذَا الْقُمَاشُ مَرِنٌ وَمُرِيحٌ. | Ce tissu est souple et confortable.
+2979 | vetements | عُرْوَةٌ | boutonnière, anse | n | B2 | ʿurwa | عُرًى | أَدْخَلَ الطِّفْلُ الزِّرَّ فِي الْعُرْوَةِ. | L'enfant a passé le bouton dans la boutonnière.
+3011 | vetements | قَابِلٌ لِلْغَسْلِ | lavable | adj | B2 | qābil lil-ghasl | قَابِلَةٌ لِلْغَسْلِ | هٰذَا الْقُمَاشُ قَابِلٌ لِلْغَسْلِ. | Ce tissu est lavable.
+2805 | vetements | حَاشِيَةٌ | ourlet, bordure, marge | n | C1 | ḥāshiya | حَوَاشٍ | رَفَعَتِ الْخَيَّاطَةُ حَاشِيَةَ التَّنُّورَةِ. | La couturière a relevé l'ourlet de la jupe.
+2862 | vetements | تَطْرِيزٌ | broderie | n | C1 | taṭrīz | - | التَّطْرِيزُ فَنٌّ قَدِيمٌ فِي بِلَادِ الشَّامِ. | La broderie est un art ancien au Levant.
+2941 | vetements | صَارِخٌ | criard, voyant | adj | C1 | ṣārikh | صَارِخَةٌ · صَارِخُونَ | هٰذَا اللَّوْنُ صَارِخٌ جِدًّا. | Cette couleur est très criarde.
+2996 | vetements | لَابِسٌ | vêtu (de), qui porte | adj | C1 | lābis | لَابِسَةٌ · لَابِسُونَ | دَخَلَ الرَّجُلُ لَابِسًا ثَوْبًا أَبْيَضَ. | L'homme est entré vêtu d'une robe blanche.
+2833 | vetements | رَثٌّ | élimé, miteux | adj | C1 | rathth | رَثَّةٌ · رِثَاثٌ | كَانَ الْفَقِيرُ يَلْبَسُ ثَوْبًا رَثًّا. | Le pauvre portait un vêtement élimé.
+3017 | manger-boire | بَيْضَةٌ | œuf | n | A1 | bayḍa | بَيْضٌ · بَيْضَاتٌ | أَكَلْتُ بَيْضَةً عَلَى الْفُطُورِ. | J'ai mangé un œuf au petit-déjeuner.
+3018 | manger-boire | تُفَّاحَةٌ | pomme | n | A1 | tuffāḥa | تُفَّاحٌ | الْوَلَدُ يَأْكُلُ تُفَّاحَةً حَمْرَاءَ. | Le garçon mange une pomme rouge.
+3035 | manger-boire | مَوْزَةٌ | banane | n | A1 | mawza | مَوْزٌ | قَشَرَ الطِّفْلُ مَوْزَةً وَأَكَلَهَا. | L'enfant a épluché une banane et l'a mangée.
+3036 | manger-boire | كُمَّثْرَى | poire | n | A1 | kummathrā | كُمَّثْرَيَاتٌ | الْكُمَّثْرَى حُلْوَةٌ وَلَذِيذَةٌ. | La poire est douce et délicieuse.
+3080 | manger-boire | كَعْكٌ | biscuits, petits gâteaux secs | n | A1 | kaʿk | - | نَأْكُلُ الْكَعْكَ مَعَ الشَّايِ. | Nous mangeons des biscuits avec le thé.
+3081 | manger-boire | كَعْكَةٌ | gâteau | n | A1 | kaʿka | كَعْكَاتٌ | خَبَزَتْ أُمِّي كَعْكَةً لِلضُّيُوفِ. | Ma mère a fait un gâteau pour les invités.
+3082 | manger-boire | شُوكُولَاتَةٌ | chocolat | n | A1 | shūkūlāta | - | يُحِبُّ الْأَطْفَالُ الشُّوكُولَاتَةَ. | Les enfants aiment le chocolat.
+3085 | manger-boire | بَطَاطَا مَقْلِيَّةٌ | frites | n | A1 | baṭāṭā maqliyya | - | يَطْلُبُ الْوَلَدُ بَطَاطَا مَقْلِيَّةً مَعَ الدَّجَاجِ. | Le garçon commande des frites avec du poulet.
+3084 | manger-boire | رُقَائِقُ الْبَطَاطَا | chips (de pomme de terre) | n | A2 | ruqāʾiq al-baṭāṭā | - | لَا آكُلُ رُقَائِقَ الْبَطَاطَا كَثِيرًا. | Je ne mange pas beaucoup de chips.
+3375 | manger-boire | سَلَطَةُ فَوَاكِهَ | salade de fruits | n | A2 | salaṭat fawākih | - | طَلَبْتُ سَلَطَةَ فَوَاكِهَ بَعْدَ الْغَدَاءِ. | J'ai commandé une salade de fruits après le déjeuner.
+3424 | manger-boire | دَجَاجٌ مَشْوِيٌّ | poulet rôti, poulet grillé | n | A1 | dajāj mashwī | - | أَكَلْنَا دَجَاجًا مَشْوِيًّا مَعَ الْأُرْزِ. | Nous avons mangé du poulet rôti avec du riz.
+3201 | manger-boire | هَامْبُرْغَرٌ | hamburger | n | A1 | hāmburghar | - | طَلَبَ الْوَلَدُ هَامْبُرْغَرًا وَعَصِيرًا. | Le garçon a commandé un hamburger et un jus.
+3182 | manger-boire | خُبْزٌ فَرَنْسِيٌّ | baguette, pain français | n | A2 | khubz faransī | - | أَشْتَرِي خُبْزًا فَرَنْسِيًّا مِنَ الْمَخْبَزِ. | J'achète une baguette à la boulangerie.
+3019 | manger-boire | مُتَبَّلٌ | épicé, assaisonné | adj | A2 | mutabbal | مُتَبَّلَةٌ · مُتَبَّلُونَ | هٰذَا الطَّعَامُ مُتَبَّلٌ جِدًّا. | Ce plat est très épicé.
+3022 | manger-boire | وَصْفَةُ طَبْخٍ | recette (de cuisine) | n | A2 | waṣfat ṭabkh | وَصَفَاتُ طَبْخٍ | كَتَبَتْ جَدَّتِي وَصْفَةَ طَبْخٍ جَدِيدَةً. | Ma grand-mère a écrit une nouvelle recette de cuisine.
+3023 | manger-boire | أَغْلَى | faire bouillir | v | A2 | aghlā | يُغْلِي · إِغْلَاءٌ | أَغْلَتِ الْأُمُّ الْمَاءَ لِلشَّايِ. | La mère a fait bouillir l'eau pour le thé.
+3024 | manger-boire | قَلَى | frire, faire frire | v | A2 | qalā | يَقْلِي · قَلْيٌ | قَلَتْ أُمِّي السَّمَكَ فِي الزَّيْتِ. | Ma mère a fait frire le poisson dans l'huile.
+3025 | manger-boire | خَبَزَ | cuire au four, faire du pain | v | A2 | khabaza | يَخْبِزُ · خَبْزٌ | تَخْبِزُ جَدَّتِي الْخُبْزَ كُلَّ صَبَاحٍ. | Ma grand-mère fait cuire le pain chaque matin.
+3027 | metiers | نَادِلٌ | serveur | n | A2 | nādil | نُدُلٌ | جَاءَ النَّادِلُ بِقَائِمَةِ الطَّعَامِ. | Le serveur est venu avec la carte.
+3031 | manger-boire | نَبَاتِيٌّ | végétarien | adj | A2 | nabātī | نَبَاتِيَّةٌ · نَبَاتِيُّونَ | أَخِي نَبَاتِيٌّ وَلَا يَأْكُلُ اللَّحْمَ. | Mon frère est végétarien et ne mange pas de viande.
+3032 | manger-boire | مُكَوِّنَاتٌ | ingrédients | n | A2 | mukawwināt | مُكَوِّنٌ | اِقْرَأْ مُكَوِّنَاتِ الْوَجْبَةِ جَيِّدًا. | Lis bien les ingrédients du plat.
+3037 | manger-boire | كَرَزٌ | cerise, cerises | n | A2 | karaz | كَرَزَةٌ | الْكَرَزُ أَحْمَرُ وَحُلْوٌ. | Les cerises sont rouges et sucrées.
+3038 | manger-boire | بِطِّيخٌ أَحْمَرُ | pastèque | n | A2 | biṭṭīkh aḥmar | - | نَأْكُلُ بِطِّيخًا أَحْمَرَ فِي الصَّيْفِ. | Nous mangeons de la pastèque en été.
+3039 | manger-boire | شَمَّامٌ | melon | n | A2 | shammām | - | الشَّمَّامُ حُلْوٌ وَرَائِحَتُهُ طَيِّبَةٌ. | Le melon est sucré et son parfum est agréable.
+3040 | manger-boire | أَنَانَاسٌ | ananas | n | A2 | ananās | - | عَصِيرُ الْأَنَانَاسِ لَذِيذٌ. | Le jus d'ananas est délicieux.
+3041 | manger-boire | مَانْجُو | mangue | n | A2 | mānjū | - | أُحِبُّ الْمَانْجُو فِي الصَّيْفِ. | J'aime la mangue en été.
+3046 | manger-boire | زَيْتُونٌ | olives, olivier | n | A2 | zaytūn | زَيْتُونَةٌ | نَأْكُلُ الزَّيْتُونَ مَعَ الْخُبْزِ. | Nous mangeons des olives avec du pain.
+3051 | manger-boire | فُولٌ سُودَانِيٌّ | cacahuète | n | A2 | fūl sūdānī | - | أَشْتَرِي كِيسًا مِنَ الْفُولِ السُّودَانِيِّ. | J'achète un sachet de cacahuètes.
+3053 | manger-boire | خَسٌّ | laitue | n | A2 | khass | - | أَضَعُ الْخَسَّ وَالطَّمَاطِمَ فِي السَّلَطَةِ. | Je mets de la laitue et des tomates dans la salade.
+3055 | manger-boire | بَازِلَّاءُ | petits pois | n | A2 | bāzillāʾ | - | تُحِبُّ الْبِنْتُ الْبَازِلَّاءَ. | La fille aime les petits pois.
+3056 | manger-boire | قَرْعٌ | citrouille, courge | n | A2 | qarʿ | - | طَبَخَتْ أُمِّي حَسَاءَ الْقَرْعِ. | Ma mère a préparé une soupe de courge.
+3060 | manger-boire | بُرُوكُلِي | brocoli | n | A2 | burūkulī | - | الْبُرُوكُلِي أَخْضَرُ وَمُفِيدٌ لِلصِّحَّةِ. | Le brocoli est vert et bon pour la santé.
+3066 | manger-boire | لَحْمُ الْحَمَلِ | viande d'agneau | n | A2 | laḥm al-ḥamal | - | يُحِبُّ أَبِي لَحْمَ الْحَمَلِ الْمَشْوِيَّ. | Mon père aime la viande d'agneau grillée.
+3067 | manger-boire | لَحْمُ الْبَقَرِ | bœuf (viande) | n | A2 | laḥm al-baqar | - | لَحْمُ الْبَقَرِ أَغْلَى مِنَ الدَّجَاجِ. | Le bœuf est plus cher que le poulet.
+3069 | manger-boire | نَقَانِقُ | saucisses | n | A2 | naqāniq | - | يَطْلُبُ الْوَلَدُ نَقَانِقَ الدَّجَاجِ. | Le garçon demande des saucisses de poulet.
+3070 | manger-boire | شَرِيحَةُ لَحْمٍ | steak, tranche de viande | n | A2 | sharīḥat laḥm | شَرَائِحُ لَحْمٍ | قَطَعَ الطَّبَّاخُ شَرِيحَةَ لَحْمٍ سَمِيكَةً. | Le cuisinier a coupé un steak épais.
+3072 | manger-boire | تُونَةٌ | thon | n | A2 | tūna | - | فَتَحْتُ عُلْبَةَ تُونَةٍ. | J'ai ouvert une boîte de thon.
+3073 | manger-boire | سَلْمُونٌ | saumon | n | A2 | salmūn | - | اِشْتَرَى أَبِي سَلْمُونًا طَازِجًا. | Mon père a acheté du saumon frais.
+3079 | manger-boire | شَعْرِيَّةٌ | vermicelles, nouilles fines | n | A2 | shaʿriyya | - | تَطْبُخُ أُمِّي الشَّعْرِيَّةَ مَعَ الْحَلِيبِ. | Ma mère cuisine les vermicelles au lait.
+3086 | manger-boire | ذُرَةٌ مُفَرْقَعَةٌ | pop-corn | n | A2 | dhura mufarqaʿa | - | نَأْكُلُ الذُّرَةَ الْمُفَرْقَعَةَ فِي السِّينَمَا. | Nous mangeons du pop-corn au cinéma.
+3151 | manger-boire | ذُرَةٌ | maïs | n | A2 | dhura | - | تَنْمُو الذُّرَةُ فِي الْحُقُولِ الْكَبِيرَةِ. | Le maïs pousse dans les grands champs.
+3087 | manger-boire | فَطِيرَةٌ | crêpe, galette, tourte | n | A2 | faṭīra | فَطَائِرُ | تُقَدِّمُ أُمِّي فَطِيرَةً بِالْعَسَلِ. | Ma mère sert une crêpe au miel.
+3088 | manger-boire | شَرِيحَةُ خُبْزٍ | tranche de pain | n | A2 | sharīḥat khubz | شَرَائِحُ خُبْزٍ | أَكَلْتُ شَرِيحَةَ خُبْزٍ بِالزُّبْدَةِ. | J'ai mangé une tranche de pain avec du beurre.
+3089 | manger-boire | كُسْكُسٌ | couscous | n | A2 | kuskus | - | نَأْكُلُ الْكُسْكُسَ يَوْمَ الْجُمُعَةِ. | Nous mangeons du couscous le vendredi.
+3091 | manger-boire | كَارِي | curry | n | A2 | kārī | - | أُضِيفُ الْكَارِي إِلَى الدَّجَاجِ. | J'ajoute du curry au poulet.
+3098 | manger-boire | عُلْبَةُ الطَّعَامِ | boîte à repas | n | A2 | ʿulbat aṭ-ṭaʿām | - | يَحْمِلُ الطِّفْلُ عُلْبَةَ الطَّعَامِ إِلَى الْمَدْرَسَةِ. | L'enfant porte sa boîte à repas à l'école.
+3100 | manger-boire | مَرْطَبَانٌ | bocal, pot | n | A2 | marṭabān | مَرْطَبَانَاتٌ | وَضَعْتُ الْمُرَبَّى فِي مَرْطَبَانٍ. | J'ai mis la confiture dans un bocal.
+3439 | manger-boire | مُعَلَّبٌ | en conserve | adj | A2 | muʿallab | مُعَلَّبَةٌ · مُعَلَّبُونَ | اِشْتَرَيْتُ فُولًا مُعَلَّبًا. | J'ai acheté des fèves en conserve.
+3106 | manger-boire | مِلْعَقَةُ شَايٍ | cuillère à café | n | A2 | milʿaqat shāy | مَلَاعِقُ شَايٍ | أَضَعُ مِلْعَقَةَ شَايٍ مِنَ السُّكَّرِ. | Je mets une cuillère à café de sucre.
+3107 | manger-boire | مِلْعَقَةُ طَعَامٍ | cuillère à soupe | n | A2 | milʿaqat ṭaʿām | مَلَاعِقُ طَعَامٍ | أَضِفْ مِلْعَقَةَ طَعَامٍ مِنَ الزَّيْتِ. | Ajoute une cuillère à soupe d'huile.
+3112 | manger-boire | فَاصُولْيَا خَضْرَاءُ | haricots verts | n | A2 | fāṣūlyā khaḍrāʾ | - | نَطْبُخُ الْفَاصُولْيَا الْخَضْرَاءَ بِالطَّمَاطِمِ. | Nous cuisinons les haricots verts avec des tomates.
+3113 | manger-boire | كِيوِي | kiwi | n | A2 | kīwī | - | الْكِيوِي فَاكِهَةٌ خَضْرَاءُ وَحَامِضَةٌ. | Le kiwi est un fruit vert et acide.
+3122 | manger-boire | بَيْضَةٌ مَسْلُوقَةٌ | œuf dur, œuf à la coque | n | A2 | bayḍa maslūqa | - | يَأْكُلُ أَبِي بَيْضَةً مَسْلُوقَةً كُلَّ صَبَاحٍ. | Mon père mange un œuf dur chaque matin.
+3123 | manger-boire | بَيْضَةٌ مَقْلِيَّةٌ | œuf au plat | n | A2 | bayḍa maqliyya | - | هَلْ تُرِيدُ بَيْضَةً مَقْلِيَّةً؟ | Veux-tu un œuf au plat ?
+3124 | manger-boire | عُجَّةٌ | omelette | n | A2 | ʿujja | - | صَنَعَتْ أُخْتِي عُجَّةً بِالْجُبْنِ. | Ma sœur a fait une omelette au fromage.
+3129 | manger-boire | كُفْتَةٌ | boulette de viande | n | A2 | kufta | - | تَطْبُخُ أُمِّي كُفْتَةً بِالْبَطَاطَا. | Ma mère cuisine des boulettes de viande avec des pommes de terre.
+3140 | manger-boire | لَيْمُونٌ أَخْضَرُ | citron vert | n | A2 | laymūn akhḍar | - | أَعْصِرُ لَيْمُونًا أَخْضَرَ عَلَى السَّلَطَةِ. | Je presse un citron vert sur la salade.
+3142 | manger-boire | يُوسُفِيٌّ | mandarine | n | A2 | yūsufī | - | نَأْكُلُ الْيُوسُفِيَّ فِي الشِّتَاءِ. | Nous mangeons des mandarines en hiver.
+3144 | manger-boire | تُوتٌ | mûre, mûrier (fruit) | n | A2 | tūt | - | مُرَبَّى التُّوتِ لَذِيذٌ. | La confiture de mûres est délicieuse.
+3161 | manger-boire | فُلْفُلٌ أَسْوَدُ | poivre noir | n | A2 | fulful aswad | - | أُضِيفُ الْمِلْحَ وَالْفُلْفُلَ الْأَسْوَدَ. | J'ajoute le sel et le poivre noir.
+3164 | manger-boire | مُكَسَّرَاتٌ | noix, fruits à coque | n | A2 | mukassarāt | - | الْمُكَسَّرَاتُ مُفِيدَةٌ لِلْجِسْمِ. | Les fruits à coque sont bons pour le corps.
+3173 | manger-boire | مُهَلَّبِيَّةٌ | crème de lait, flan (dessert) | n | A2 | muhallabiyya | - | تُحَضِّرُ أُمِّي الْمُهَلَّبِيَّةَ بَعْدَ الْعَشَاءِ. | Ma mère prépare le flan après le dîner.
+3187 | manger-boire | مَشْرُوبٌ غَازِيٌّ | boisson gazeuse | n | A2 | mashrūb ghāzī | مَشْرُوبَاتٌ غَازِيَّةٌ | لَا يَشْرَبُ الطَّبِيبُ الْمَشْرُوبَاتِ الْغَازِيَّةَ. | Le médecin ne boit pas de boissons gazeuses.
+3188 | manger-boire | مَاءٌ مَعْدِنِيٌّ | eau minérale | n | A2 | māʾ maʿdinī | - | أَطْلُبُ زُجَاجَةَ مَاءٍ مَعْدِنِيٍّ. | Je demande une bouteille d'eau minérale.
+3196 | manger-boire | خُبْزٌ عَرَبِيٌّ | pain pita, pain arabe | n | A2 | khubz ʿarabī | - | نَأْكُلُ الْخُبْزَ الْعَرَبِيَّ مَعَ الْحُمُّصِ. | Nous mangeons du pain pita avec du houmous.
+3203 | manger-boire | هُلَامٌ | gelée | n | A2 | hulām | - | يُحِبُّ الْأَطْفَالُ الْهُلَامَ بِطَعْمِ الْفَرَاوِلَةِ. | Les enfants aiment la gelée au goût de fraise.
+3205 | manger-boire | مَقْلِيٌّ | frit | adj | A2 | maqlī | مَقْلِيَّةٌ · مَقْلِيُّونَ | السَّمَكُ الْمَقْلِيُّ لَذِيذٌ. | Le poisson frit est délicieux.
+3320 | manger-boire | قِطْعَةُ سُكَّرٍ | morceau de sucre | n | A2 | qiṭʿat sukkar | قِطَعُ سُكَّرٍ | وَضَعْتُ قِطْعَةَ سُكَّرٍ فِي الشَّايِ. | J'ai mis un morceau de sucre dans le thé.
+3331 | manger-boire | صَلْصَةٌ حَارَّةٌ | sauce piquante | n | A2 | ṣalṣa ḥārra | - | أُضِيفُ صَلْصَةً حَارَّةً إِلَى الدَّجَاجِ. | J'ajoute de la sauce piquante au poulet.
+3349 | manger-boire | خُبْزٌ أَسْمَرُ | pain complet, pain bis | n | A2 | khubz asmar | - | الْخُبْزُ الْأَسْمَرُ مُفِيدٌ لِلصِّحَّةِ. | Le pain complet est bon pour la santé.
+3359 | manger-boire | أُرْزٌ بِالْحَلِيبِ | riz au lait | n | A2 | urz bil-ḥalīb | - | الْأُرْزُ بِالْحَلِيبِ حَلْوَى بَسِيطَةٌ. | Le riz au lait est un dessert simple.
+3360 | manger-boire | مُثَلَّجَاتٌ | glaces, crèmes glacées | n | A2 | muthallajāt | - | نَشْتَرِي الْمُثَلَّجَاتِ فِي الصَّيْفِ. | Nous achetons des glaces en été.
+3367 | manger-boire | بَطَاطَا مَهْرُوسَةٌ | purée de pommes de terre | n | A2 | baṭāṭā mahrūsa | - | تُقَدِّمُ الْأُمُّ بَطَاطَا مَهْرُوسَةً مَعَ اللَّحْمِ. | La mère sert de la purée avec la viande.
+3368 | manger-boire | بَطَاطَا مَشْوِيَّةٌ | pommes de terre rôties | n | A2 | baṭāṭā mashwiyya | - | أُحِبُّ الْبَطَاطَا الْمَشْوِيَّةَ فِي الشِّتَاءِ. | J'aime les pommes de terre rôties en hiver.
+3381 | manger-boire | أَطْعِمَةٌ مُجَمَّدَةٌ | surgelés | n | A2 | aṭʿima mujammada | - | نَحْفَظُ الْأَطْعِمَةَ الْمُجَمَّدَةَ فِي الثَّلَّاجَةِ. | Nous gardons les surgelés dans le réfrigérateur.
+3390 | manger-boire | صَدْرُ دَجَاجٍ | blanc de poulet | n | A2 | ṣadr dajāj | - | أَطْبُخُ صَدْرَ دَجَاجٍ بِالْخَضْرَوَاتِ. | Je cuisine du blanc de poulet avec des légumes.
+3391 | manger-boire | جَنَاحُ دَجَاجٍ | aile de poulet | n | A2 | janāḥ dajāj | أَجْنِحَةُ دَجَاجٍ | يَأْكُلُ ابْنِي أَجْنِحَةَ الدَّجَاجِ. | Mon fils mange des ailes de poulet.
+3397 | manger-boire | سَلْمُونٌ مُدَخَّنٌ | saumon fumé | n | A2 | salmūn mudakhkhan | - | تَنَاوَلْنَا سَلْمُونًا مُدَخَّنًا فِي الْفُطُورِ. | Nous avons pris du saumon fumé au petit-déjeuner.
+3405 | manger-boire | سُكَّرٌ بُنِّيٌّ | sucre roux | n | A2 | sukkar bunnī | - | أَسْتَعْمِلُ السُّكَّرَ الْبُنِّيَّ فِي الْقَهْوَةِ. | J'utilise du sucre roux dans le café.
+3408 | manger-boire | زُبْدَةُ الْفُولِ السُّودَانِيِّ | beurre de cacahuète | n | A2 | zubdat al-fūl as-sūdānī | - | يَدْهَنُ الْوَلَدُ الْخُبْزَ بِزُبْدَةِ الْفُولِ السُّودَانِيِّ. | Le garçon tartine du pain de beurre de cacahuète.
+3414 | manger-boire | قِشْدَةٌ | crème (de lait), chantilly | n | A2 | qishda | - | وَضَعَتِ الْأُمُّ قِشْدَةً عَلَى الْكَعْكَةِ. | La mère a mis de la crème sur le gâteau.
+3427 | manger-boire | زَيْتُ عَبَّادِ الشَّمْسِ | huile de tournesol | n | A2 | zayt ʿabbād ash-shams | - | تَقْلِي أُمِّي السَّمَكَ بِزَيْتِ عَبَّادِ الشَّمْسِ. | Ma mère fait frire le poisson à l'huile de tournesol.
+3431 | manger-boire | بَصَلٌ أَخْضَرُ | oignon nouveau, ciboule | n | A2 | baṣal akhḍar | - | أَقْطَعُ الْبَصَلَ الْأَخْضَرَ لِلسَّلَطَةِ. | Je coupe l'oignon nouveau pour la salade.
+3478 | manger-boire | غِذَاءٌ عُضْوِيٌّ | alimentation biologique | n | A2 | ghidhāʾ ʿuḍwī | - | نُفَضِّلُ الْغِذَاءَ الْعُضْوِيَّ. | Nous préférons l'alimentation biologique.
+
+3028 | manger-boire | طَبَقٌ رَئِيسِيٌّ | plat principal | n | B1 | ṭabaq raʾīsī | أَطْبَاقٌ رَئِيسِيَّةٌ | الدَّجَاجُ هُوَ الطَّبَقُ الرَّئِيسِيُّ الْيَوْمَ. | Le poulet est le plat principal aujourd'hui.
+3030 | manger-boire | بَقَايَا | restes, reliefs | n | B1 | baqāyā | بَقِيَّةٌ | نَحْفَظُ بَقَايَا الطَّعَامِ فِي الثَّلَّاجَةِ. | Nous gardons les restes du repas au réfrigérateur.
+3033 | manger-boire | مَنْزِلِيُّ الصُّنْعِ | fait maison | adj | B1 | manzilī aṣ-ṣunʿ | مَنْزِلِيَّةُ الصُّنْعِ | هٰذَا الْخُبْزُ مَنْزِلِيُّ الصُّنْعِ. | Ce pain est fait maison.
+3042 | manger-boire | مِشْمِشٌ | abricot | n | B1 | mishmish | - | الْمِشْمِشُ يَنْضَجُ فِي أَوَّلِ الصَّيْفِ. | Les abricots mûrissent au début de l'été.
+3043 | manger-boire | بَرْقُوقٌ | prune | n | B1 | barqūq | - | الْبَرْقُوقُ فَاكِهَةٌ حُلْوَةٌ وَحَامِضَةٌ. | La prune est un fruit sucré et acide.
+3047 | manger-boire | جَوْزُ الْهِنْدِ | noix de coco | n | B1 | jawz al-hind | - | نَشْرَبُ مَاءَ جَوْزِ الْهِنْدِ فِي الْحَرِّ. | Nous buvons de l'eau de coco quand il fait chaud.
+3048 | manger-boire | لَوْزٌ | amandes | n | B1 | lawz | لَوْزَةٌ | يَأْكُلُ جَدِّي اللَّوْزَ كُلَّ يَوْمٍ. | Mon grand-père mange des amandes chaque jour.
+3049 | manger-boire | جَوْزٌ | noix | n | B1 | jawz | جَوْزَةٌ | كَسَرْتُ الْجَوْزَ بِحَجَرٍ. | J'ai cassé les noix avec une pierre.
+3050 | manger-boire | بُنْدُقٌ | noisette | n | B1 | bunduq | - | نَضَعُ الْبُنْدُقَ فِي الْكَعْكَةِ. | Nous mettons des noisettes dans le gâteau.
+3054 | manger-boire | سَبَانِخُ | épinards | n | B1 | sabānikh | - | السَّبَانِخُ غَنِيَّةٌ بِالْحَدِيدِ. | Les épinards sont riches en fer.
+3058 | manger-boire | بَاذِنْجَانٌ | aubergine | n | B1 | bādhinjān | - | حَشَوْنَا الْبَاذِنْجَانَ بِاللَّحْمِ. | Nous avons farci les aubergines de viande.
+3059 | manger-boire | قَرْنَبِيطٌ | chou-fleur | n | B1 | qarnabīṭ | - | الْقَرْنَبِيطُ أَبْيَضُ اللَّوْنِ. | Le chou-fleur est de couleur blanche.
+3061 | manger-boire | كَرَفْسٌ | céleri | n | B1 | karafs | - | أُضِيفُ الْكَرَفْسَ إِلَى الْحَسَاءِ. | J'ajoute du céleri à la soupe.
+3065 | manger-boire | حُمُّصٌ | pois chiche | n | B1 | ḥummuṣ | - | الْحُمُّصُ مِنْ أَشْهَرِ الْأَطْعِمَةِ الْعَرَبِيَّةِ. | Le pois chiche fait partie des plats arabes les plus connus.
+3071 | manger-boire | لَحْمٌ مَفْرُومٌ | viande hachée | n | B1 | laḥm mafrūm | - | اِشْتَرَيْتُ لَحْمًا مَفْرُومًا لِلْكُفْتَةِ. | J'ai acheté de la viande hachée pour les boulettes.
+3074 | manger-boire | سَرْدِينٌ | sardine | n | B1 | sardīn | - | أُحِبُّ السَّرْدِينَ الْمُعَلَّبَ. | J'aime les sardines en conserve.
+3075 | manger-boire | قُرَيْدِسٌ | crevette | n | B1 | quraydis | - | طَبَخْنَا الْقُرَيْدِسَ بِالثُّومِ. | Nous avons cuisiné les crevettes à l'ail.
+3076 | manger-boire | مَأْكُولَاتٌ بَحْرِيَّةٌ | fruits de mer | n | B1 | maʾkūlāt baḥriyya | - | يُقَدِّمُ الْمَطْعَمُ مَأْكُولَاتٍ بَحْرِيَّةً طَازِجَةً. | Le restaurant sert des fruits de mer frais.
+3077 | manger-boire | شَوْفَانٌ | avoine, flocons d'avoine | n | B1 | shawfān | - | أَتَنَاوَلُ الشَّوْفَانَ بِالْحَلِيبِ فِي الصَّبَاحِ. | Je prends des flocons d'avoine au lait le matin.
+3090 | manger-boire | يَخْنَةٌ | ragoût | n | B1 | yakhna | يَخَنَاتٌ | تَطْبُخُ جَدَّتِي يَخْنَةً بِاللَّحْمِ وَالْبَطَاطَا. | Ma grand-mère prépare un ragoût de viande et de pommes de terre.
+3094 | manger-boire | بُرُوتِينٌ | protéine | n | B1 | burūtīn | بُرُوتِينَاتٌ | الْبَيْضُ غَنِيٌّ بِالْبُرُوتِينِ. | Les œufs sont riches en protéines.
+3095 | manger-boire | فِيتَامِينٌ | vitamine | n | B1 | fītāmīn | فِيتَامِينَاتٌ | الْفَاكِهَةُ غَنِيَّةٌ بِالْفِيتَامِينَاتِ. | Les fruits sont riches en vitamines.
+3097 | manger-boire | سُعْرَةٌ حَرَارِيَّةٌ | calorie | n | B1 | suʿra ḥarāriyya | سُعْرَاتٌ حَرَارِيَّةٌ | تَحْتَوِي الْكَعْكَةُ عَلَى سُعْرَاتٍ حَرَارِيَّةٍ كَثِيرَةٍ. | Le gâteau contient beaucoup de calories.
+3104 | manger-boire | حُزْمَةٌ | botte, paquet | n | B1 | ḥuzma | حُزَمٌ | اِشْتَرَيْتُ حُزْمَةَ نَعْنَاعٍ مِنَ السُّوقِ. | J'ai acheté une botte de menthe au marché.
+3111 | manger-boire | بَطَاطَا حُلْوَةٌ | patate douce | n | B1 | baṭāṭā ḥulwa | - | الْبَطَاطَا الْحُلْوَةُ تُشْوَى فِي الْفُرْنِ. | La patate douce se cuit au four.
+3116 | manger-boire | زَبِيبٌ | raisin sec | n | B1 | zabīb | - | أُضِيفُ الزَّبِيبَ إِلَى الْأُرْزِ. | J'ajoute des raisins secs au riz.
+3117 | manger-boire | فَوَاكِهُ مُجَفَّفَةٌ | fruits secs | n | B1 | fawākih mujaffafa | - | نَأْكُلُ الْفَوَاكِهَ الْمُجَفَّفَةَ فِي رَمَضَانَ. | Nous mangeons des fruits secs pendant le Ramadan.
+3119 | manger-boire | أُرْزٌ أَسْمَرُ | riz complet | n | B1 | urz asmar | - | الْأُرْزُ الْأَسْمَرُ أَغْنَى بِالْأَلْيَافِ. | Le riz complet est plus riche en fibres.
+3120 | manger-boire | صُفَارُ الْبَيْضِ | jaune d'œuf | n | B1 | ṣufār al-bayḍ | - | صُفَارُ الْبَيْضِ أَصْفَرُ اللَّوْنِ. | Le jaune d'œuf est de couleur jaune.
+3121 | manger-boire | بَيَاضُ الْبَيْضِ | blanc d'œuf | n | B1 | bayāḍ al-bayḍ | - | بَيَاضُ الْبَيْضِ غَنِيٌّ بِالْبُرُوتِينِ. | Le blanc d'œuf est riche en protéines.
+3125 | manger-boire | جُبْنُ الْمَاعِزِ | fromage de chèvre | n | B1 | jubn al-māʿiz | - | أُحِبُّ جُبْنَ الْمَاعِزِ مَعَ الْخُبْزِ. | J'aime le fromage de chèvre avec du pain.
+3147 | manger-boire | لِفْتٌ | navet | n | B1 | lift | - | نَضَعُ اللِّفْتَ فِي الْكُسْكُسِ. | Nous mettons des navets dans le couscous.
+3149 | manger-boire | فُولٌ | fève(s) | n | B1 | fūl | - | يَأْكُلُ الْمِصْرِيُّونَ الْفُولَ فِي الْفُطُورِ. | Les Égyptiens mangent des fèves au petit-déjeuner.
+3150 | manger-boire | فَاصُولْيَا حَمْرَاءُ | haricots rouges | n | B1 | fāṣūlyā ḥamrāʾ | - | تَطْبُخُ أُمِّي الْفَاصُولْيَا الْحَمْرَاءَ بِاللَّحْمِ. | Ma mère cuisine les haricots rouges avec de la viande.
+3156 | manger-boire | إِكْلِيلُ الْجَبَلِ | romarin | n | B1 | iklīl al-jabal | - | نَضَعُ إِكْلِيلَ الْجَبَلِ عَلَى الدَّجَاجِ. | Nous mettons du romarin sur le poulet.
+3165 | manger-boire | كَاجُو | noix de cajou | n | B1 | kājū | - | الْكَاجُو غَالِي الثَّمَنِ. | Les noix de cajou sont chères.
+3166 | manger-boire | سِمْسِمٌ | sésame | n | B1 | simsim | - | يَنْثُرُ الْخَبَّازُ السِّمْسِمَ عَلَى الْخُبْزِ. | Le boulanger saupoudre le pain de sésame.
+3183 | manger-boire | خَمِيرَةٌ | levure | n | B1 | khamīra | خَمَائِرُ | نَضَعُ الْخَمِيرَةَ فِي الْعَجِينِ. | Nous mettons la levure dans la pâte.
+3184 | manger-boire | خَمِيرَةٌ كِيمْيَائِيَّةٌ | levure chimique | n | B1 | khamīra kīmyāʾiyya | - | أَضَافَتِ الْأُمُّ خَمِيرَةً كِيمْيَائِيَّةً إِلَى الْكَعْكَةِ. | La mère a ajouté de la levure chimique au gâteau.
+3193 | manger-boire | رَاحَةُ الْحُلْقُومِ | loukoum | n | B1 | rāḥat al-ḥulqūm | - | رَاحَةُ الْحُلْقُومِ حَلْوَى تُرْكِيَّةٌ. | Le loukoum est une confiserie turque.
+3194 | manger-boire | شَاوَرْمَا | chawarma | n | B1 | shāwarmā | - | نَأْكُلُ الشَّاوَرْمَا فِي الْمَطْعَمِ. | Nous mangeons du chawarma au restaurant.
+3207 | manger-boire | عِلْكٌ | chewing-gum | n | B1 | ʿilk | - | لَا تَمْضَغِ الْعِلْكَ فِي الصَّفِّ. | Ne mâche pas de chewing-gum en classe.
+3208 | manger-boire | صَلْصَةٌ | sauce | n | B1 | ṣalṣa | صَلْصَاتٌ | صَلْصَةُ الطَّمَاطِمِ لَذِيذَةٌ مَعَ الْمَكَرُونَةِ. | La sauce tomate est délicieuse avec les pâtes.
+3209 | manger-boire | مُغَذٍّ | nourrissant, nutritif | adj | B1 | mughadhdh | مُغَذِّيَةٌ · مُغَذُّونَ | الْحَلِيبُ غِذَاءٌ مُغَذٍّ لِلطِّفْلِ. | Le lait est un aliment nutritif pour l'enfant.
+3211 | manger-boire | مَحْشُوٌّ | farci | adj | B1 | maḥshuww | مَحْشُوَّةٌ · مَحْشُوُّونَ | تُقَدِّمُ جَدَّتِي الْبَاذِنْجَانَ الْمَحْشُوَّ. | Ma grand-mère sert des aubergines farcies.
+3321 | manger-boire | مُكَعَّبُ مَرَقٍ | cube de bouillon | n | B1 | mukaʿʿab maraq | مُكَعَّبَاتُ مَرَقٍ | أَضَعُ مُكَعَّبَ مَرَقٍ فِي الْمَاءِ السَّاخِنِ. | Je mets un cube de bouillon dans l'eau chaude.
+3339 | manger-boire | مُخَلَّلَاتٌ | cornichons, légumes marinés | n | B1 | mukhallalāt | - | نَأْكُلُ الْمُخَلَّلَاتِ مَعَ الشَّاوَرْمَا. | Nous mangeons des légumes marinés avec le chawarma.
+3380 | manger-boire | وَجْبَةٌ جَاهِزَةٌ | plat préparé | n | B1 | wajba jāhiza | وَجَبَاتٌ جَاهِزَةٌ | اِشْتَرَيْتُ وَجْبَةً جَاهِزَةً لِلْعَشَاءِ. | J'ai acheté un plat préparé pour le dîner.
+3387 | manger-boire | طَبْخٌ مَنْزِلِيٌّ | cuisine maison | n | B1 | ṭabkh manzilī | - | أُفَضِّلُ الطَّبْخَ الْمَنْزِلِيَّ عَلَى الْمَطَاعِمِ. | Je préfère la cuisine maison aux restaurants.
+3389 | manger-boire | قِشْرَةُ الْبَيْضَةِ | coquille d'œuf | n | B1 | qishrat al-bayḍa | - | قِشْرَةُ الْبَيْضَةِ رَقِيقَةٌ. | La coquille de l'œuf est fine.
+3396 | manger-boire | فَخِذُ الْخَرُوفِ | gigot (de mouton) | n | B1 | fakhidh al-kharūf | - | شَوَيْنَا فَخِذَ الْخَرُوفِ فِي الْعِيدِ. | Nous avons rôti le gigot pour la fête.
+3446 | manger-boire | فَخِذُ دَجَاجٍ | cuisse de poulet | n | B1 | fakhidh dajāj | أَفْخَاذُ دَجَاجٍ | اِشْتَرَيْنَا فَخِذَ دَجَاجٍ لِلْعَشَاءِ. | Nous avons acheté une cuisse de poulet pour le dîner.
+3404 | manger-boire | سُكَّرٌ مَطْحُونٌ | sucre glace, sucre en poudre | n | B1 | sukkar maṭḥūn | - | أَنْثُرُ السُّكَّرَ الْمَطْحُونَ عَلَى الْكَعْكَةِ. | Je saupoudre le gâteau de sucre glace.
+3419 | manger-boire | فُتَاتُ الْخُبْزِ | chapelure, miettes de pain | n | B1 | futāt al-khubz | - | نَرْمِي فُتَاتَ الْخُبْزِ لِلْعَصَافِيرِ. | Nous jetons des miettes de pain aux oiseaux.
+3464 | manger-boire | مُنَكَّهٌ | aromatisé | adj | B1 | munakkah | مُنَكَّهَةٌ · مُنَكَّهُونَ | هٰذَا الْحَلِيبُ مُنَكَّهٌ بِالشُّوكُولَاتَةِ. | Ce lait est aromatisé au chocolat.
+3465 | manger-boire | كُوزُ ذُرَةٍ | épi de maïs | n | B1 | kūz dhura | أَكْوَازُ ذُرَةٍ | نَشْوِي كُوزَ ذُرَةٍ عَلَى الْفَحْمِ. | Nous grillons un épi de maïs sur le charbon.
+3485 | manger-boire | مَوْسِمِيٌّ | de saison | adj | B1 | mawsimī | مَوْسِمِيَّةٌ · مَوْسِمِيُّونَ | الْفَوَاكِهُ الْمَوْسِمِيَّةُ أَرْخَصُ ثَمَنًا. | Les fruits de saison sont moins chers.
+3491 | manger-boire | مَنْزُوعُ الدَّسَمِ | écrémé, sans matières grasses | adj | B1 | manzūʿ ad-dasam | مَنْزُوعَةُ الدَّسَمِ | أَشْرَبُ حَلِيبًا مَنْزُوعَ الدَّسَمِ. | Je bois du lait écrémé.
+3045 | manger-boire | رُمَّانٌ | grenade (fruit) | n | B2 | rummān | رُمَّانَةٌ | يَحْتَوِي الرُّمَّانُ عَلَى حَبَّاتٍ حَمْرَاءَ. | La grenade contient des grains rouges.
+3052 | manger-boire | فُسْتُقٌ | pistache | n | B2 | fustuq | - | تُحْشَى الْبَقْلَاوَةُ بِالْفُسْتُقِ. | On garnit le baklava de pistaches.
+3062 | manger-boire | كُرَّاثٌ | poireau | n | B2 | kurrāth | - | الْكُرَّاثُ يَدْخُلُ فِي الْحَسَاءِ. | Le poireau entre dans la soupe.
+3063 | manger-boire | شَمَنْدَرٌ | betterave | n | B2 | shamandar | - | لَوْنُ الشَّمَنْدَرِ أَحْمَرُ دَاكِنٌ. | La betterave est d'un rouge foncé.
+3064 | manger-boire | فُجْلٌ | radis | n | B2 | fujl | - | الْفُجْلُ حَارٌّ قَلِيلًا. | Le radis est un peu piquant.
+3068 | manger-boire | لَحْمُ الْعِجْلِ | veau (viande) | n | B2 | laḥm al-ʿijl | - | لَحْمُ الْعِجْلِ طَرِيٌّ. | La viande de veau est tendre.
+3078 | manger-boire | سَمِيدٌ | semoule | n | B2 | samīd | - | يُصْنَعُ الْكُسْكُسُ مِنَ السَّمِيدِ. | Le couscous se fait avec de la semoule.
+3096 | manger-boire | أَلْيَافٌ | fibres | n | B2 | alyāf | لِيفٌ | الْأَلْيَافُ تُسَاعِدُ عَلَى الْهَضْمِ. | Les fibres aident à la digestion.
+3118 | manger-boire | حُبُوبٌ كَامِلَةٌ | céréales complètes | n | B2 | ḥubūb kāmila | - | تَحْتَوِي الْحُبُوبُ الْكَامِلَةُ عَلَى أَلْيَافٍ كَثِيرَةٍ. | Les céréales complètes contiennent beaucoup de fibres.
+3126 | manger-boire | بُرْغُلٌ | boulgour | n | B2 | burghul | - | نَطْبُخُ الْبُرْغُلَ بِالطَّمَاطِمِ. | Nous cuisinons le boulgour avec des tomates.
+3154 | manger-boire | بَامِيَةٌ | gombo | n | B2 | bāmiya | - | تُحِبُّ أُمِّي طَبْخَ الْبَامِيَةِ بِاللَّحْمِ. | Ma mère aime cuisiner le gombo avec de la viande.
+3158 | manger-boire | كُرْكُمٌ | curcuma | n | B2 | kurkum | - | الْكُرْكُمُ يُعْطِي الْأُرْزَ لَوْنًا أَصْفَرَ. | Le curcuma donne au riz une couleur jaune.
+3159 | manger-boire | هَيْلٌ | cardamome | n | B2 | hayl | - | نَضَعُ الْهَيْلَ فِي الْقَهْوَةِ الْعَرَبِيَّةِ. | Nous mettons de la cardamome dans le café arabe.
+3160 | manger-boire | قَرَنْفُلٌ | clou de girofle | n | B2 | qaranful | - | رَائِحَةُ الْقَرَنْفُلِ قَوِيَّةٌ. | L'odeur du clou de girofle est forte.
+3163 | manger-boire | طَحِينَةٌ | tahini, purée de sésame | n | B2 | ṭaḥīna | - | نَخْلِطُ الْحُمُّصَ بِالطَّحِينَةِ. | Nous mélangeons le pois chiche avec du tahini.
+3189 | manger-boire | دِبْسُ التَّمْرِ | sirop de datte | n | B2 | dibs at-tamr | - | يَأْكُلُ الطِّفْلُ الْخُبْزَ بِدِبْسِ التَّمْرِ. | L'enfant mange du pain avec du sirop de datte.
+3190 | manger-boire | مَاءُ الْوَرْدِ | eau de rose | n | B2 | māʾ al-ward | - | تَضَعُ الْجَدَّةُ مَاءَ الْوَرْدِ فِي الْحَلْوَى. | La grand-mère met de l'eau de rose dans la pâtisserie.
+3191 | manger-boire | مَاءُ الزَّهْرِ | eau de fleur d'oranger | n | B2 | māʾ az-zahr | - | رَائِحَةُ مَاءِ الزَّهْرِ طَيِّبَةٌ. | L'odeur de l'eau de fleur d'oranger est agréable.
+3195 | manger-boire | مُقَبِّلَاتٌ | entrées, mezzé | n | B2 | muqabbilāt | - | نَبْدَأُ الْعَشَاءَ بِالْمُقَبِّلَاتِ. | Nous commençons le dîner par les entrées.
+3216 | manger-boire | حَمْضِيَّاتٌ | agrumes | n | B2 | ḥamḍiyyāt | - | الْبُرْتُقَالُ وَالْيُوسُفِيُّ مِنَ الْحَمْضِيَّاتِ. | L'orange et la mandarine sont des agrumes.
+3224 | manger-boire | كِتَابُ طَبْخٍ | livre de cuisine | n | B2 | kitāb ṭabkh | كُتُبُ طَبْخٍ | اِشْتَرَيْتُ كِتَابَ طَبْخٍ جَدِيدًا. | J'ai acheté un nouveau livre de cuisine.
+3225 | manger-boire | عُشْبِيٌّ | à base de plantes, d'herbes | adj | B2 | ʿushbī | عُشْبِيَّةٌ · عُشْبِيُّونَ | شَرِبْتُ شَايًا عُشْبِيًّا. | J'ai bu une infusion de plantes.
+3248 | manger-boire | عَجِينٌ | pâte | n | B2 | ʿajīn | - | تَعْجِنُ الْأُمُّ الْعَجِينَ بِيَدَيْهَا. | La mère pétrit la pâte avec ses mains.
+3256 | manger-boire | مُرَبًّى | confiture, marmelade | n | B2 | murabbā | مُرَبَّيَاتٌ | نَدْهَنُ الْخُبْزَ بِالْمُرَبَّى. | Nous tartinons le pain de confiture.
+3271 | nature | عَبَّادُ الشَّمْسِ | tournesol | n | B2 | ʿabbād ash-shams | - | تَدُورُ زَهْرَةُ عَبَّادِ الشَّمْسِ مَعَ الشَّمْسِ. | La fleur de tournesol tourne avec le soleil.
+3273 | manger-boire | نَشَا | amidon, fécule | n | B2 | nashā | - | يُسْتَخْرَجُ النَّشَا مِنَ الذُّرَةِ. | L'amidon s'extrait du maïs.
+3276 | manger-boire | قِشْرِيَّاتٌ | crustacés | n | B2 | qishriyyāt | - | عِنْدَ أَخِي حَسَاسِيَّةٌ مِنَ الْقِشْرِيَّاتِ. | Mon frère est allergique aux crustacés.
+3279 | manger-boire | طَزَاجَةٌ | fraîcheur | n | B2 | ṭazāja | - | تَظْهَرُ طَزَاجَةُ السَّمَكِ فِي لَوْنِ عَيْنَيْهِ. | La fraîcheur du poisson se voit à la couleur de ses yeux.
+3280 | manger-boire | نَعْنَاعٌ | menthe | n | B2 | naʿnāʿ | - | نَشْرَبُ الشَّايَ بِالنَّعْنَاعِ. | Nous buvons le thé à la menthe.
+3291 | manger-boire | شَمَارٌ | fenouil | n | B2 | shamār | - | نَشْرَبُ مَنْقُوعَ الشَّمَارِ بَعْدَ الْأَكْلِ. | Nous buvons une infusion de fenouil après le repas.
+3295 | manger-boire | مُحَلٍّ | édulcorant | n | B2 | muḥall | مُحَلِّيَاتٌ | يَسْتَعْمِلُ الْمَرِيضُ مُحَلِّيًا بَدَلَ السُّكَّرِ. | Le malade utilise un édulcorant à la place du sucre.
+3318 | manger-boire | تَتْبِيلَةٌ | marinade, assaisonnement | n | B2 | tatbīla | تَتْبِيلَاتٌ | تَرَكْتُ اللَّحْمَ فِي التَّتْبِيلَةِ لَيْلَةً. | J'ai laissé la viande dans la marinade une nuit.
+3468 | manger-boire | مُقَرْمِشٌ | croustillant | adj | B2 | muqarmish | مُقَرْمِشَةٌ · مُقَرْمِشُونَ | الْبَطَاطَا الْمَقْلِيَّةُ مُقَرْمِشَةٌ. | Les frites sont croustillantes.
+3474 | manger-boire | مُجَفَّفٌ | séché | adj | B2 | mujaffaf | مُجَفَّفَةٌ · مُجَفَّفُونَ | التِّينُ الْمُجَفَّفُ طَعَامٌ مُفِيدٌ. | La figue séchée est un aliment bon pour la santé.
+3479 | manger-boire | أَطْعِمَةٌ مُصَنَّعَةٌ | aliments transformés | n | B2 | aṭʿima muṣannaʿa | - | نَتَجَنَّبُ الْأَطْعِمَةَ الْمُصَنَّعَةَ. | Nous évitons les aliments transformés.
+3482 | manger-boire | كُزْبَرَةٌ | coriandre | n | B2 | kuzbara | - | تَدْخُلُ الْكُزْبَرَةُ فِي الْحَسَاءِ. | La coriandre entre dans la soupe.
+3483 | manger-boire | جِرْجِيرٌ | roquette | n | B2 | jirjīr | - | نُضِيفُ الْجِرْجِيرَ إِلَى السَّلَطَةِ. | Nous ajoutons de la roquette à la salade.
+3110 | manger-boire | حَشَا | farcir, bourrer | v | B2 | ḥashā | يَحْشُو · حَشْوٌ | حَشَتِ الْأُمُّ الدَّجَاجَةَ بِالْأُرْزِ. | La mère a farci la poule de riz.
+3130 | manger-boire | أَحْشَاءٌ | abats, entrailles | n | C1 | aḥshāʾ | - | تُؤْكَلُ أَحْشَاءُ الْخَرُوفِ فِي بَعْضِ الْبِلَادِ. | On mange les abats du mouton dans certains pays.
+3213 | manger-boire | غِذَائِيٌّ | alimentaire, diététique | adj | C1 | ghidhāʾī | غِذَائِيَّةٌ · غِذَائِيُّونَ | يَتَّبِعُ الْمَرِيضُ نِظَامًا غِذَائِيًّا صَارِمًا. | Le malade suit un régime alimentaire strict.
+3221 | manger-boire | مَرَقٌ | bouillon, jus de viande | n | C1 | maraq | - | يُقَدَّمُ الْمَرَقُ سَاخِنًا. | Le bouillon se sert chaud.
+3227 | manger-boire | غِذَاءٌ أَسَاسِيٌّ | aliment de base | n | C1 | ghidhāʾ asāsī | - | الْأُرْزُ غِذَاءٌ أَسَاسِيٌّ فِي آسِيَا. | Le riz est un aliment de base en Asie.
+3272 | manger-boire | دُخْنٌ | millet | n | C1 | dukhn | - | يَزْرَعُ الْفَلَّاحُونَ الدُّخْنَ فِي الْأَرَاضِي الْجَافَّةِ. | Les paysans cultivent le millet dans les terres sèches.
+3293 | manger-boire | فُلْفُلٌ حَارٌّ | piment fort | n | C1 | fulful ḥārr | - | الْفُلْفُلُ الْحَارُّ يَحْرِقُ الْفَمَ. | Le piment fort brûle la bouche.
+3305 | manger-boire | سَرِيعُ التَّلَفِ | périssable | adj | C1 | sarīʿ at-talaf | سَرِيعَةُ التَّلَفِ | الْحَلِيبُ سَرِيعُ التَّلَفِ فِي الصَّيْفِ. | Le lait se gâte vite en été.
+
+2781 | vetements | رِبَاطُ الْحِذَاءِ | lacet (de chaussure) | n | B1 | ribāṭ al-ḥidhāʾ | أَرْبِطَةُ الْحِذَاءِ | اِنْفَكَّ رِبَاطُ حِذَائِي. | Le lacet de ma chaussure s'est défait.
+2782 | vetements | كَعْبٌ عَالٍ | talon haut | n | B1 | kaʿb ʿāl | - | لَا تَلْبَسِي الْكَعْبَ الْعَالِيَ كَثِيرًا. | Ne porte pas trop souvent de talons hauts.
+2843 | vetements | جَوْرَبٌ طَوِيلٌ | bas, chaussette longue | n | B1 | jawrab ṭawīl | جَوَارِبُ طَوِيلَةٌ | تَلْبَسُ الْبِنْتُ جَوْرَبًا طَوِيلًا تَحْتَ التَّنُّورَةِ. | La fille porte des bas sous la jupe.
+2883 | vetements | قَمِيصٌ بِلَا أَكْمَامٍ | débardeur | n | B1 | qamīṣ bilā akmām | قُمْصَانٌ بِلَا أَكْمَامٍ | يَلْبَسُ الْعَدَّاءُ قَمِيصًا بِلَا أَكْمَامٍ فِي الْحَرِّ. | Le coureur porte un débardeur quand il fait chaud.
+2899 | vetements | حِذَاءٌ مُسَطَّحٌ | chaussure plate, ballerine | n | B1 | ḥidhāʾ musaṭṭaḥ | أَحْذِيَةٌ مُسَطَّحَةٌ | تُفَضِّلُ الْمَرْأَةُ حِذَاءً مُسَطَّحًا لِلْمَشْيِ. | La femme préfère des chaussures plates pour marcher.
+2915 | vetements | نَايْلُونٌ | nylon | n | B1 | nāylūn | - | هٰذَا الْجَوْرَبُ مَصْنُوعٌ مِنَ النَّايْلُونِ. | Cette chaussette est faite de nylon.
+2914 | vetements | سَاتَانٌ | satin | n | B2 | sātān | - | لَبِسَتِ الْعَرُوسُ فُسْتَانًا مِنَ السَّاتَانِ. | La mariée a mis une robe de satin.
+2916 | vetements | كَشْمِيرٌ | cachemire | n | B2 | kashmīr | - | الْكَشْمِيرُ صُوفٌ نَاعِمٌ وَغَالٍ. | Le cachemire est une laine douce et chère.
+3001 | vetements | جَدْوَلُ الْمَقَاسَاتِ | guide des tailles | n | B1 | jadwal al-maqāsāt | - | اُنْظُرْ إِلَى جَدْوَلِ الْمَقَاسَاتِ قَبْلَ الشِّرَاءِ. | Regarde le guide des tailles avant d'acheter.
+3005 | vetements | مِرْيَلَةُ الطِّفْلِ | bavoir | n | B1 | miryalat aṭ-ṭifl | - | وَضَعَتِ الْأُمُّ مِرْيَلَةَ الطِّفْلِ قَبْلَ الْأَكْلِ. | La mère a mis le bavoir de l'enfant avant le repas.
+2796 | vetements | أَشْعَثُ | ébouriffé, négligé | adj | B2 | ashʿath | شَعْثَاءُ · شُعْثٌ | دَخَلَ الرَّجُلُ أَشْعَثَ الشَّعْرِ. | L'homme est entré les cheveux ébouriffés.
+2911 | vetements | فَتْحَةُ الرَّقَبَةِ | encolure | n | B2 | fatḥat ar-raqaba | - | فَتْحَةُ الرَّقَبَةِ فِي هٰذَا الْقَمِيصِ ضَيِّقَةٌ. | L'encolure de cette chemise est étroite.
+2960 | vetements | خَاكِيٌّ | kaki | adj | B2 | khākī | خَاكِيَّةٌ · خَاكِيُّونَ | يَلْبَسُ الْجُنْدِيُّ بَدْلَةً خَاكِيَّةً. | Le soldat porte un uniforme kaki.
+2963 | vetements | كِيمُونُو | kimono | n | B2 | kīmūnū | - | الْكِيمُونُو لِبَاسٌ يَابَانِيٌّ تَقْلِيدِيٌّ. | Le kimono est un vêtement traditionnel japonais.
+3000 | vetements | لِلْجِنْسَيْنِ | unisexe, pour les deux sexes | adj | B2 | lil-jinsayn | - | هٰذَا الْمِعْطَفُ لِلْجِنْسَيْنِ. | Ce manteau est unisexe.
+3016 | vetements | نَعْلٌ دَاخِلِيٌّ | semelle intérieure | n | B2 | naʿl dākhilī | نِعَالٌ دَاخِلِيَّةٌ | وَضَعْتُ نَعْلًا دَاخِلِيًّا فِي الْحِذَاءِ. | J'ai mis une semelle intérieure dans la chaussure.
+3162 | manger-boire | صَلْصَةُ الصُّويَا | sauce soja | n | A2 | ṣalṣat aṣ-ṣūyā | - | يُضِيفُ الطَّبَّاخُ صَلْصَةَ الصُّويَا إِلَى الْأُرْزِ. | Le cuisinier ajoute de la sauce soja au riz.
+3178 | manger-boire | سُوشِي | sushi | n | A2 | sūshī | - | يُقَدِّمُ هٰذَا الْمَطْعَمُ السُّوشِي الطَّازِجَ. | Ce restaurant sert des sushis frais.
+3180 | manger-boire | لَفَائِفُ الرَّبِيعِ | nems, rouleaux de printemps | n | A2 | lafāʾif ar-rabīʿ | - | طَلَبْنَا لَفَائِفَ الرَّبِيعِ مَعَ الصَّلْصَةِ. | Nous avons commandé des nems avec de la sauce.
+3204 | manger-boire | مَكَرُونَةٌ | pâtes, macaronis, spaghettis | n | A2 | makarūna | - | تَأْكُلُ الْعَائِلَةُ الْمَكَرُونَةَ يَوْمَ الْأَحَدِ. | La famille mange des pâtes le dimanche.
+3347 | manger-boire | خُبْزُ الثُّومِ | pain à l'ail | n | A2 | khubz ath-thūm | - | يُقَدَّمُ خُبْزُ الثُّومِ مَعَ الْمَكَرُونَةِ. | Le pain à l'ail se sert avec les pâtes.
+3407 | manger-boire | شَرَابُ الْقَيْقَبِ | sirop d'érable | n | A2 | sharāb al-qayqab | - | أَصُبُّ شَرَابَ الْقَيْقَبِ عَلَى الْفَطِيرَةِ. | Je verse du sirop d'érable sur la crêpe.
+3409 | manger-boire | جُبْنٌ كَرِيمِيٌّ | fromage frais à tartiner | n | A2 | jubn karīmī | - | أَدْهَنُ الْخُبْزَ بِالْجُبْنِ الْكَرِيمِيِّ. | Je tartine le pain de fromage frais.
+3421 | manger-boire | رُقَائِقُ الذُّرَةِ | pétales de maïs, corn-flakes | n | A2 | ruqāʾiq adh-dhura | - | يَتَنَاوَلُ الطِّفْلُ رُقَائِقَ الذُّرَةِ بِالْحَلِيبِ. | L'enfant prend des corn-flakes avec du lait.
+3423 | manger-boire | ضِلْعُ حَمَلٍ | côtelette d'agneau | n | A2 | ḍilʿ ḥamal | أَضْلَاعُ حَمَلٍ | شَوَى الْأَبُ ضِلْعَ حَمَلٍ عَلَى النَّارِ. | Le père a grillé une côtelette d'agneau sur le feu.
+3438 | manger-boire | صَلْصَةُ السَّلَطَةِ | vinaigrette, sauce pour salade | n | A2 | ṣalṣat as-salaṭa | - | صَنَعَتْ أُمِّي صَلْصَةَ السَّلَطَةِ بِالزَّيْتِ وَعَصِيرِ اللَّيْمُونِ. | Ma mère a préparé la vinaigrette avec de l'huile et du jus de citron.
+3103 | manger-boire | عُلْبَةٌ كَرْتُونِيَّةٌ | brique, boîte en carton | n | B1 | ʿulba kartūniyya | - | اِشْتَرَيْتُ عُلْبَةً كَرْتُونِيَّةً مِنَ الْعَصِيرِ. | J'ai acheté une brique de jus.
+3114 | manger-boire | عُلَّيْقٌ | ronce, framboisier | n | B1 | ʿullayq | - | يَنْمُو الْعُلَّيْقُ قُرْبَ السُّورِ. | Les ronces poussent près du mur.
+3115 | manger-boire | تُوتٌ أَزْرَقُ | myrtille | n | B1 | tūt azraq | - | أُضِيفُ التُّوتَ الْأَزْرَقَ إِلَى الزَّبَادِي. | J'ajoute des myrtilles au yaourt.
+3135 | manger-boire | بَلَحُ الْبَحْرِ | moules | n | B1 | balaḥ al-baḥr | - | يُحِبُّ الْفَرَنْسِيُّونَ بَلَحَ الْبَحْرِ. | Les Français aiment les moules.
+3145 | manger-boire | بَابَايَا | papaye | n | B1 | bābāyā | - | الْبَابَايَا فَاكِهَةٌ اِسْتِوَائِيَّةٌ. | La papaye est un fruit tropical.
+3155 | manger-boire | زَعْتَرٌ | thym, zaatar | n | B1 | zaʿtar | - | نَأْكُلُ الْخُبْزَ بِالزَّعْتَرِ وَالزَّيْتِ. | Nous mangeons du pain au thym et à l'huile.
+3326 | manger-boire | لَوْزٌ مَطْحُونٌ | poudre d'amandes | n | B1 | lawz maṭḥūn | - | أَسْتَعْمِلُ لَوْزًا مَطْحُونًا فِي الْحَلْوَى. | J'utilise de la poudre d'amandes dans le dessert.
+3328 | manger-boire | مُرَكَّزُ الطَّمَاطِمِ | concentré de tomate | n | B1 | murakkaz aṭ-ṭamāṭim | - | أَضَعُ مُرَكَّزَ الطَّمَاطِمِ فِي الصَّلْصَةِ. | Je mets du concentré de tomate dans la sauce.
+3385 | manger-boire | أَطْعِمَةٌ صِحِّيَّةٌ | aliments sains, produits diététiques | n | B1 | aṭʿima ṣiḥḥiyya | - | يَنْصَحُ الطَّبِيبُ بِالْأَطْعِمَةِ الصِّحِّيَّةِ. | Le médecin conseille les aliments sains.
+3477 | manger-boire | بِطَاقَةُ الْمُكَوِّنَاتِ | étiquette alimentaire | n | B1 | biṭāqat al-mukawwināt | - | أَقْرَأُ بِطَاقَةَ الْمُكَوِّنَاتِ عَلَى الْعُلْبَةِ. | Je lis l'étiquette des ingrédients sur la boîte.
+3487 | manger-boire | خَالٍ مِنَ اللَّحْمِ | sans viande | adj | B1 | khāl min al-laḥm | - | هٰذَا الطَّبَقُ خَالٍ مِنَ اللَّحْمِ. | Ce plat ne contient pas de viande.
+3488 | manger-boire | قَلِيلُ السُّعْرَاتِ | hypocalorique, allégé | adj | B1 | qalīl as-suʿrāt | - | أَخْتَارُ طَعَامًا قَلِيلَ السُّعْرَاتِ. | Je choisis une nourriture pauvre en calories.
+3192 | manger-boire | حَلَاوَةٌ طَحِينِيَّةٌ | halva | n | B2 | ḥalāwa ṭaḥīniyya | - | تُصْنَعُ الْحَلَاوَةُ الطَّحِينِيَّةُ مِنَ السِّمْسِمِ. | Le halva se fait avec du sésame.
+3223 | manger-boire | عَصِيدَةُ الشَّوْفَانِ | porridge, bouillie d'avoine | n | B2 | ʿaṣīdat ash-shawfān | - | أَتَنَاوَلُ عَصِيدَةَ الشَّوْفَانِ فِي الْفُطُورِ. | Je prends du porridge au petit-déjeuner.
+3238 | manger-boire | تُوفُو | tofu | n | B2 | tūfū | - | يَأْكُلُ النَّبَاتِيُّ التُّوفُو بَدَلَ اللَّحْمِ. | Le végétarien mange du tofu à la place de la viande.
+3274 | manger-boire | جِيلَاتِينٌ | gélatine | n | B2 | jīlātīn | - | يُصْنَعُ الْهُلَامُ مِنَ الْجِيلَاتِينِ. | La gelée se fait avec de la gélatine.
+3275 | manger-boire | كَرْبُوهِيدْرَاتٌ | glucides | n | B2 | karbūhīdrāt | - | الْخُبْزُ غَنِيٌّ بِالْكَرْبُوهِيدْرَاتِ. | Le pain est riche en glucides.
+3277 | manger-boire | لَاكْتُوزٌ | lactose | n | B2 | lāktūz | - | لَا يَشْرَبُ أَخِي الْحَلِيبَ بِسَبَبِ اللَّاكْتُوزِ. | Mon frère ne boit pas de lait à cause du lactose.
+3458 | manger-boire | كَافْيَارٌ | caviar | n | B2 | kāfyār | - | الْكَافْيَارُ طَعَامٌ غَالِي الثَّمَنِ. | Le caviar est un aliment très cher.
+3461 | manger-boire | صُويَا | soja | n | B2 | ṣūyā | - | يَحْتَوِي الصُّويَا عَلَى بُرُوتِينٍ كَثِيرٍ. | Le soja contient beaucoup de protéines.
+3472 | manger-boire | مَشْوًى | grill, restaurant de grillades | n | B2 | mashwā | مَشَاوٍ | تَعَشَّيْنَا فِي مَشْوًى قُرْبَ الْبَحْرِ. | Nous avons dîné dans un restaurant de grillades près de la mer.
+3476 | manger-boire | قِيمَةٌ غِذَائِيَّةٌ | valeur nutritive | n | B2 | qīma ghidhāʾiyya | قِيَمٌ غِذَائِيَّةٌ | تَظْهَرُ الْقِيمَةُ الْغِذَائِيَّةُ عَلَى الْعُلْبَةِ. | La valeur nutritive figure sur la boîte.
+3489 | manger-boire | غَنِيٌّ بِالْبُرُوتِينِ | riche en protéines | adj | B2 | ghanī bil-burūtīn | - | الْعَدَسُ غَنِيٌّ بِالْبُرُوتِينِ. | Les lentilles sont riches en protéines.
+
+3168 | manger-boire | وَافِلٌ | gaufre | n | A2 | wāfil | - | يَأْكُلُ الطِّفْلُ وَافِلًا بِالْعَسَلِ. | L'enfant mange une gaufre au miel.
+3170 | manger-boire | مَافِنٌ | muffin | n | A2 | māfin | - | اِشْتَرَيْتُ مَافِنًا بِالشُّوكُولَاتَةِ. | J'ai acheté un muffin au chocolat.
+3176 | manger-boire | لَازَانْيَا | lasagnes | n | A2 | lāzānyā | - | طَبَخَتْ أُمِّي لَازَانْيَا بِاللَّحْمِ. | Ma mère a préparé des lasagnes à la viande.
+3177 | manger-boire | رِيزُوتُو | risotto | n | B1 | rīzūtū | - | يُقَدِّمُ الْمَطْعَمُ رِيزُوتُو بِالْفُطْرِ. | Le restaurant sert un risotto aux champignons.
+3175 | manger-boire | بَايِيلَا | paella | n | B1 | bāyīlā | - | الْبَايِيلَا طَبَقٌ إِسْبَانِيٌّ مَعْرُوفٌ. | La paella est un plat espagnol connu.
+3139 | manger-boire | مُوتْزَارِيلَا | mozzarella | n | A2 | mūtzārīlā | - | نَضَعُ الْمُوتْزَارِيلَا فَوْقَ الْبِيتْزَا. | Nous mettons la mozzarella sur la pizza.
+3237 | manger-boire | شِيدَرٌ | cheddar | n | B2 | shīdar | - | الشِّيدَرُ جُبْنٌ إِنْجِلِيزِيٌّ قَوِيُّ النَّكْهَةِ. | Le cheddar est un fromage anglais au goût fort.
+3138 | manger-boire | فِيتَا | feta | n | B1 | fītā | - | أَضَعُ جُبْنَ الْفِيتَا فِي السَّلَطَةِ. | Je mets du fromage feta dans la salade.
+3174 | manger-boire | بِرْيَانِي | biryani | n | B2 | biryānī | - | الْبِرْيَانِي أُرْزٌ بِالتَّوَابِلِ وَاللَّحْمِ. | Le biryani est du riz aux épices et à la viande.
+3198 | manger-boire | نَانٌ | naan | n | B1 | nān | - | نَأْكُلُ النَّانَ الْهِنْدِيَّ مَعَ الدَّجَاجِ. | Nous mangeons du naan indien avec du poulet.
+3200 | manger-boire | تُورْتِيلَا | tortilla | n | B1 | tūrtīlā | - | نَلُفُّ الدَّجَاجَ فِي التُّورْتِيلَا. | Nous enroulons le poulet dans la tortilla.
+3264 | manger-boire | نَكْتَارِينٌ | nectarine | n | B2 | naktārīn | - | النَّكْتَارِينُ يُشْبِهُ الْخَوْخَ. | La nectarine ressemble à la pêche.
+2850 | vetements | حِذَاءٌ بِلَا رِبَاطٍ | mocassins, chaussures sans lacets | n | B2 | ḥidhāʾ bilā ribāṭ | - | يَلْبَسُ أَبِي حِذَاءً بِلَا رِبَاطٍ فِي الْعَمَلِ. | Mon père porte des mocassins au travail.
+2852 | vetements | يَاقَةٌ عَالِيَةٌ | col haut, col montant | n | B2 | yāqa ʿāliya | - | لَبِسْتُ قَمِيصًا بِيَاقَةٍ عَالِيَةٍ فِي الشِّتَاءِ. | J'ai mis une chemise à col haut en hiver.
+2855 | vetements | مِعْطَفٌ وَاقٍ | anorak, coupe-vent | n | B2 | miʿṭaf wāq | مَعَاطِفُ وَاقِيَةٌ | حَمَلْتُ مِعْطَفًا وَاقِيًا مِنَ الرِّيحِ. | J'ai pris un coupe-vent.
+2856 | vetements | بُونْشُو | poncho | n | B2 | būnshū | - | لَبِسَ الرَّاعِي بُونْشُو صُوفِيًّا. | Le berger a mis un poncho de laine.
+2873 | vetements | غِطَاءُ الْأُذُنَيْنِ | cache-oreilles | n | B2 | ghiṭāʾ al-udhunayn | - | يَضَعُ الْوَلَدُ غِطَاءَ الْأُذُنَيْنِ فِي الْبَرْدِ. | Le garçon met des cache-oreilles quand il fait froid.
+2885 | vetements | مِعْطَفٌ طَوِيلٌ | pardessus, manteau long | n | B2 | miʿṭaf ṭawīl | مَعَاطِفُ طَوِيلَةٌ | يَلْبَسُ الرَّجُلُ مِعْطَفًا طَوِيلًا فِي الشِّتَاءِ. | L'homme porte un pardessus en hiver.
+2889 | vetements | بَدْلَةُ سَهْرَةٍ | smoking, costume de soirée | n | B2 | badlat sahra | - | لَبِسَ الْعَرِيسُ بَدْلَةَ سَهْرَةٍ سَوْدَاءَ. | Le marié a mis un smoking noir.
+2906 | vetements | حَمَّالَةٌ | bretelle | n | B2 | ḥammāla | حَمَّالَاتٌ | اِنْقَطَعَتْ حَمَّالَةُ الْحَقِيبَةِ. | La bretelle du sac s'est cassée.
+2928 | vetements | تَنْظِيفٌ جَافٌّ | nettoyage à sec | n | B2 | tanẓīf jāff | - | أَعْطَيْتُ الْبَدْلَةَ لِلتَّنْظِيفِ الْجَافِّ. | J'ai donné le costume au nettoyage à sec.
+2949 | vetements | كُولُونْيَا | eau de Cologne | n | B2 | kūlūnyā | - | يَضَعُ الرَّجُلُ الْكُولُونْيَا بَعْدَ الْحِلَاقَةِ. | L'homme met de l'eau de Cologne après le rasage.
+2956 | vetements | مَاسْكَارَا | mascara | n | B2 | māskārā | - | وَضَعَتِ الْبِنْتُ الْمَاسْكَارَا عَلَى رُمُوشِهَا. | La fille a mis du mascara sur ses cils.
+2983 | vetements | كَعْبٌ رَفِيعٌ | talon aiguille | n | B2 | kaʿb rafīʿ | - | الْكَعْبُ الرَّفِيعُ يُتْعِبُ الْقَدَمَيْنِ. | Les talons aiguilles fatiguent les pieds.
+2985 | vetements | حِذَاءٌ بِرِبَاطٍ | chaussures à lacets | n | B2 | ḥidhāʾ biribāṭ | - | أُفَضِّلُ حِذَاءً بِرِبَاطٍ لِلْعَمَلِ. | Je préfère des chaussures à lacets pour le travail.
+2995 | vetements | تَمْوِيجُ الشَّعْرِ | permanente, ondulation des cheveux | n | B2 | tamwīj ash-shaʿr | - | ذَهَبَتِ الْمَرْأَةُ إِلَى الْمُصَفِّفَةِ لِتَمْوِيجِ الشَّعْرِ. | La femme est allée chez la coiffeuse pour une permanente.
+3014 | vetements | حَشْوَةُ الْكَتِفِ | épaulette | n | B2 | ḥashwat al-katif | - | فِي سُتْرَتِي حَشْوَةُ كَتِفٍ. | Ma veste a des épaulettes.
+2809 | vetements | مَحْبُوكَاتٌ | tricots, lainages | n | C1 | maḥbūkāt | - | يَبِيعُ الْمَحَلُّ الْمَحْبُوكَاتِ الصُّوفِيَّةَ. | Le magasin vend des tricots de laine.
+2953 | vetements | عِنَايَةٌ بِالْقَدَمَيْنِ | pédicure | n | C1 | ʿināya bil-qadamayn | - | تَأْخُذُ الْمَرْأَةُ مَوْعِدًا لِلْعِنَايَةِ بِالْقَدَمَيْنِ. | La femme prend rendez-vous pour une pédicure.
+2961 | vetements | مِشَدٌّ | corset, gaine | n | C1 | mishadd | مَشَادُّ | كَانَتِ النِّسَاءُ يَلْبَسْنَ الْمِشَدَّ قَدِيمًا. | Autrefois, les femmes portaient un corset.
+2966 | vetements | تُوبَازٌ | topaze | n | C2 | tūbāz | - | فِي الْخَاتَمِ حَجَرُ تُوبَازٍ أَصْفَرُ. | Dans la bague, il y a une pierre de topaze jaune.
+2972 | vetements | شَاشٌ | mousseline, gaze | n | C2 | shāsh | - | سِتَارَةُ الشَّاشِ خَفِيفَةٌ وَشَفَّافَةٌ. | Le rideau de mousseline est léger et transparent.
++ | vetements | مِقَصٌّ | ciseaux | n | A2 | miqaṣṣ | - | قَصَصْتُ الْقُمَاشَ بِالْمِقَصِّ. | J'ai coupé le tissu avec les ciseaux.
++ | vetements | دَبُّوسٌ | épingle | n | B1 | dabbūs | دَبَابِيسُ | ثَبَّتَتِ الْخَيَّاطَةُ الْقُمَاشَ بِدَبُّوسٍ. | La couturière a fixé le tissu avec une épingle.
++ | vetements | مَقَاسٌ | taille, pointure, mesure | n | A2 | maqās | مَقَاسَاتٌ | مَا مَقَاسُ حِذَائِكَ؟ | Quelle est ta pointure ?
++ | manger-boire | مِغْرَفَةٌ | louche | n | B1 | mighrafa | مَغَارِفُ | أَسْكُبُ الْحَسَاءَ بِالْمِغْرَفَةِ. | Je verse la soupe avec la louche.
++ | manger-boire | فَرَاوِلَةٌ | fraise | n | A2 | farāwila | - | أُحِبُّ الْفَرَاوِلَةَ بِالْقِشْدَةِ. | J'aime les fraises à la crème.
++ | manger-boire | خَوْخٌ | pêche | n | A2 | khawkh | - | الْخَوْخُ نَاضِجٌ فِي الصَّيْفِ. | Les pêches sont mûres en été.
++ | manger-boire | جَزَرٌ | carotte | n | A2 | jazar | جَزَرَةٌ | أَقْطَعُ الْجَزَرَ لِلْحَسَاءِ. | Je coupe les carottes pour la soupe.
++ | manger-boire | طَمَاطِمُ | tomates | n | A1 | ṭamāṭim | - | الطَّمَاطِمُ حَمْرَاءُ وَنَاضِجَةٌ. | Les tomates sont rouges et mûres.
++ | manger-boire | بَطَاطَا | pomme de terre | n | A1 | baṭāṭā | - | تَطْبُخُ أُمِّي الْبَطَاطَا مَعَ اللَّحْمِ. | Ma mère cuisine les pommes de terre avec de la viande.
++ | manger-boire | مَلْفُوفٌ | chou | n | A2 | malfūf | - | نَحْشُو الْمَلْفُوفَ بِالْأُرْزِ وَاللَّحْمِ. | Nous farcissons le chou de riz et de viande.
++ | manger-boire | بَقْدُونِسٌ | persil | n | A2 | baqdūnis | - | أُضِيفُ الْبَقْدُونِسَ إِلَى الْحُمُّصِ. | J'ajoute du persil au houmous.
++ | manger-boire | كَمُّونٌ | cumin | n | B1 | kammūn | - | يُعْطِي الْكَمُّونُ الْحُمُّصَ نَكْهَةً قَوِيَّةً. | Le cumin donne au houmous un goût fort.
++ | manger-boire | قِرْفَةٌ | cannelle | n | B1 | qirfa | - | أَضَعُ الْقِرْفَةَ فِي الْأُرْزِ بِالْحَلِيبِ. | Je mets de la cannelle dans le riz au lait.
++ | manger-boire | زَنْجَبِيلٌ | gingembre | n | B1 | zanjabīl | - | الزَّنْجَبِيلُ يَنْفَعُ فِي الْبَرْدِ. | Le gingembre est utile contre le rhume.
++ | manger-boire | تَوَابِلُ | épices | n | B1 | tawābil | - | يَبِيعُ الْعَطَّارُ التَّوَابِلَ وَالْأَعْشَابَ. | L'herboriste vend des épices et des herbes.
++ | manger-boire | طَازِجٌ | frais | adj | A2 | ṭāzij | طَازِجَةٌ · طَازِجُونَ | أُحِبُّ الْخُبْزَ الطَّازِجَ. | J'aime le pain frais.
++ | manger-boire | نِيءٌ | cru | adj | B1 | nīʾ | نِيئَةٌ · نِيئُونَ | لَا آكُلُ اللَّحْمَ النِّيءَ. | Je ne mange pas de viande crue.
++ | manger-boire | أَفُوكَادُو | avocat (fruit) | n | A2 | afūkādū | - | الْأَفُوكَادُو غَنِيٌّ بِالدُّهُونِ الصِّحِّيَّةِ. | L'avocat est riche en graisses saines.
++ | manger-boire | عُنْقُودٌ | grappe | n | B2 | ʿunqūd | عَنَاقِيدُ | عُنْقُودُ الْعِنَبِ ثَقِيلٌ. | La grappe de raisin est lourde.
+
+3253 | manger-boire | أُورِيغَانُو | origan | n | B2 | ūrīghānū | - | أَرُشُّ الْأُورِيغَانُو عَلَى الْبِيتْزَا. | Je saupoudre la pizza d'origan.
+3254 | manger-boire | فَصُّ ثُومٍ | gousse d'ail | n | B2 | faṣṣ thūm | فُصُوصُ ثُومٍ | أَهْرِسُ فَصَّ ثُومٍ وَأَضَعُهُ فِي الصَّلْصَةِ. | J'écrase une gousse d'ail et je la mets dans la sauce.
+3257 | manger-boire | كَسْتَرْدٌ | crème anglaise | n | B2 | kastard | - | يُحِبُّ الْأَطْفَالُ الْكَسْتَرْدَ مَعَ الْفَاكِهَةِ. | Les enfants aiment la crème anglaise avec des fruits.
+3325 | manger-boire | جَوْزُ الْهِنْدِ الْمَبْشُورُ | noix de coco râpée | n | B2 | jawz al-hind al-mabshūr | - | نَنْثُرُ جَوْزَ الْهِنْدِ الْمَبْشُورَ عَلَى الْكَعْكَةِ. | Nous saupoudrons le gâteau de noix de coco râpée.
+3337 | manger-boire | فُجْلٌ حَارٌّ | raifort | n | B2 | fujl ḥārr | - | يُقَدَّمُ الْفُجْلُ الْحَارُّ مَعَ اللَّحْمِ. | Le raifort se sert avec la viande.
+3340 | manger-boire | مَلْفُوفٌ مُخَلَّلٌ | choucroute | n | B2 | malfūf mukhallal | - | يَأْكُلُ الْأَلْمَانُ الْمَلْفُوفَ الْمُخَلَّلَ. | Les Allemands mangent de la choucroute.
+3402 | manger-boire | صُودَا الْخَبْزِ | bicarbonate de soude | n | B2 | ṣūdā al-khabz | - | أَضَافَتِ الْأُمُّ صُودَا الْخَبْزِ إِلَى الْعَجِينِ. | La mère a ajouté du bicarbonate à la pâte.
+3473 | manger-boire | خَالٍ مِنَ الدُّهُونِ | sans matières grasses | adj | B1 | khāl min ad-duhūn | - | هٰذَا الزَّبَادِي خَالٍ مِنَ الدُّهُونِ. | Ce yaourt ne contient pas de matières grasses.
+3101 | manger-boire | مُعَلَّبَاتٌ | conserves | n | A2 | muʿallabāt | - | نَحْفَظُ الْمُعَلَّبَاتِ فِي الْخِزَانَةِ. | Nous gardons les conserves dans le placard.
+3341 | manger-boire | سَلَطَةُ مَلْفُوفٍ | salade de chou cru | n | B1 | salaṭat malfūf | - | تُقَدَّمُ سَلَطَةُ مَلْفُوفٍ مَعَ الدَّجَاجِ الْمَقْلِيِّ. | La salade de chou est servie avec le poulet frit.
+3342 | manger-boire | سَلَطَةُ بَطَاطَا | salade de pommes de terre | n | A2 | salaṭat baṭāṭā | - | أَعْدَدْتُ سَلَطَةَ بَطَاطَا لِلنُّزْهَةِ. | J'ai préparé une salade de pommes de terre pour le pique-nique.
+3379 | manger-boire | سَلَطَةٌ جَانِبِيَّةٌ | salade d'accompagnement | n | A2 | salaṭa jānibiyya | - | أَطْلُبُ سَلَطَةً جَانِبِيَّةً مَعَ السَّمَكِ. | Je demande une salade d'accompagnement avec le poisson.
+3358 | manger-boire | فَطِيرَةُ التُّفَّاحِ | tarte aux pommes | n | A2 | faṭīrat at-tuffāḥ | - | تَخْبِزُ جَدَّتِي فَطِيرَةَ التُّفَّاحِ فِي الشِّتَاءِ. | Ma grand-mère fait cuire une tarte aux pommes en hiver.
+3357 | manger-boire | فَطِيرَةُ الْمُرَبَّى | tartelette à la confiture | n | B1 | faṭīrat al-murabbā | - | أَكَلَ الطِّفْلُ فَطِيرَةَ الْمُرَبَّى. | L'enfant a mangé une tartelette à la confiture.
+3365 | manger-boire | هَامْبُرْغَرٌ نَبَاتِيٌّ | burger végétarien | n | A2 | hāmburghar nabātī | - | يَطْلُبُ أَخِي هَامْبُرْغَرًا نَبَاتِيًّا. | Mon frère commande un burger végétarien.
+3442 | manger-boire | كَعْكَةٌ بِالْقِشْدَةِ | gâteau à la crème | n | A2 | kaʿka bil-qishda | - | اِشْتَرَيْنَا كَعْكَةً بِالْقِشْدَةِ لِلضُّيُوفِ. | Nous avons acheté un gâteau à la crème pour les invités.
+3355 | manger-boire | كَعْكَةُ الْجَزَرِ | gâteau aux carottes | n | B1 | kaʿkat al-jazar | - | كَعْكَةُ الْجَزَرِ حُلْوَةٌ وَطَرِيَّةٌ. | Le gâteau aux carottes est sucré et moelleux.
+3354 | manger-boire | كَعْكَةُ الْفَوَاكِهِ | cake aux fruits | n | B1 | kaʿkat al-fawākih | - | نُقَدِّمُ كَعْكَةَ الْفَوَاكِهِ فِي الْأَعْيَادِ. | Nous servons le cake aux fruits pendant les fêtes.
+3353 | manger-boire | كَعْكَةٌ إِسْفَنْجِيَّةٌ | génoise, gâteau éponge | n | B1 | kaʿka isfanjiyya | - | الْكَعْكَةُ الْإِسْفَنْجِيَّةُ خَفِيفَةٌ جِدًّا. | La génoise est très légère.

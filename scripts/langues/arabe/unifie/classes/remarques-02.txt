@@ -1,0 +1,9 @@
+ar:frequence:itiqad | quasi-doublon de ar:frequence:aqida (« croyance ») | fusionner ou différencier le sens (itiqad : « conviction, fait de croire »)
+ar:frequence:aqida | quasi-doublon de ar:frequence:itiqad | voir ci-dessus
+ar:frequence:tilqaiyy | quasi-doublon de ar:frequence:tilqai (adjectif / adverbe) ; ligne adverbiale correcte | aucune correction, garder les deux si l'adverbe est voulu
+ar:frequence:muhadathat | quasi-doublon de ar:frequence:mubahathat (« pourparlers ») | préciser : muhadathat « entretiens, conversations », mubahathat « négociations, pourparlers »
+ar:frequence:majhud | quasi-doublon de ar:frequence:juhd (« effort ») | préciser : majhud « effort fourni, dépense d'énergie »
+ar:frequence:mufaddal | sens « préféré » correct ; exemple à vérifier : forme participiale, non comparative | aucune
+ar:frequence:mukhtass | sens français « compétent, spécialisé » acceptable ; plus exact : « spécialiste, compétent (en la matière) » | spécialiste, compétent
+ar:frequence:mukallaf | nature adjectif, sens « chargé de » ; en droit musulman signifie aussi « responsable de ses actes (pubère et sain d'esprit) » | ajouter ce sens
+ar:frequence:muahhal | nature n, mais le sens « qualifié » est adjectival | nature adj, « qualifié, apte »

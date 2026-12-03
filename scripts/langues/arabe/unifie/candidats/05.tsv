@@ -1,0 +1,611 @@
+n	français	nature	niveau	thème anglais	anglais
+3229	calorique	adj	C2	nourriture	calorific
+3287	fructose	n	C2	nourriture	fructose
+3303	mixture, breuvage	n	C2	nourriture	concoction
+3315	garniture, accompagnements	n	C2	nourriture	trimmings
+3493	bière	n	A1	manger-boire	beer
+3494	sandwich	n	A1	manger-boire	sandwich
+3495	salade	n	A1	manger-boire	salad
+3496	pizza	n	A1	manger-boire	pizza
+3497	yaourt	n	A1	manger-boire	yoghurt
+3498	pain grillé	n	A1	manger-boire	toast
+3525	pâtes	n	A1	manger-boire	pasta
+3575	carotte	n	A1	manger-boire	carrot
+3576	pomme de terre	n	A1	manger-boire	potato
+3577	tomate	n	A1	manger-boire	tomato
+3605	bon appétit	expr	A1	manger-boire	enjoy your meal
+3606	l'addition, s'il vous plaît	expr	A1	manger-boire	the bill, please
+3710	une table pour deux	expr	A1	manger-boire	table for two
+3499	grillé	adj	A2	manger-boire	grilled
+3500	bouilli	adj	A2	manger-boire	boiled
+3501	croquant	adj	A2	manger-boire	crunchy
+3502	juteux	adj	A2	manger-boire	juicy
+3503	surgelé	adj	A2	manger-boire	frozen
+3504	en-cas	n	A2	manger-boire	snack
+3505	limonade	n	A2	manger-boire	lemonade
+3506	milk-shake	n	A2	manger-boire	milkshake
+3507	chocolat chaud	n	A2	manger-boire	hot chocolate
+3508	herbe aromatique	n	A2	manger-boire	herb
+3509	épice	n	A2	manger-boire	spice
+3510	vanille	n	A2	manger-boire	vanilla
+3511	confiture	n	A2	manger-boire	jam
+3512	crème	n	A2	manger-boire	cream
+3513	omelette	n	A2	manger-boire	omelette
+3514	ketchup	n	A2	manger-boire	ketchup
+3515	bol	n	A2	manger-boire	bowl
+3516	mordre	v	A2	manger-boire	to bite
+3517	couper en tranches	v	A2	manger-boire	to slice
+3518	débarrasser la table	expr	A2	manger-boire	to clear the table
+3572	huile d'olive	n	A2	manger-boire	olive oil
+3578	haricot	n	A2	manger-boire	bean
+3580	champignon	n	A2	manger-boire	mushroom
+3581	chou	n	A2	manger-boire	cabbage
+3582	concombre	n	A2	manger-boire	cucumber
+3584	pourboire	n	A2	manger-boire	tip
+3585	bouilloire	n	A2	manger-boire	kettle
+3586	casserole	n	A2	manger-boire	saucepan
+3587	thé à la menthe	n	A2	manger-boire	mint tea
+3588	menthe	n	A2	manger-boire	mint
+3595	houmous	n	A2	manger-boire	hummus
+3596	falafel	n	A2	manger-boire	falafel
+3597	kebab	n	A2	manger-boire	kebab
+3603	panier de pique-nique	n	A2	manger-boire	picnic basket
+3607	plat à emporter	n	A2	manger-boire	takeaway
+3608	restauration rapide	n	A2	manger-boire	fast food
+3617	bien cuit	adj	A2	manger-boire	well done
+3619	gourde	n	A2	manger-boire	water bottle
+3620	eau gazeuse	n	A2	manger-boire	sparkling water
+3621	eau plate	n	A2	manger-boire	still water
+3622	eau du robinet	n	A2	manger-boire	tap water
+3623	boisson non alcoolisée	n	A2	manger-boire	soft drink
+3624	smoothie	n	A2	manger-boire	smoothie
+3626	paille	n	A2	manger-boire	straw
+3629	ingrédient	n	A2	manger-boire	ingredient
+3638	brûlé	adj	A2	manger-boire	burnt
+3641	nourriture saine	n	A2	manger-boire	healthy food
+3651	planche à découper	n	A2	manger-boire	chopping board
+3657	mixeur	n	A2	manger-boire	blender
+3660	réserver une table	expr	A2	manger-boire	to book a table
+3661	plat du jour	n	A2	manger-boire	dish of the day
+3681	soda	n	A2	manger-boire	soda
+3695	pizzeria	n	A2	manger-boire	pizzeria
+3700	sachet de thé	n	A2	manger-boire	tea bag
+3701	sirop d'orange	n	A2	manger-boire	orange squash
+3702	thé glacé	n	A2	manger-boire	iced tea
+3703	thé vert	n	A2	manger-boire	green tea
+3704	café noir	n	A2	manger-boire	black coffee
+3706	cappuccino	n	A2	manger-boire	cappuccino
+3708	café soluble	n	A2	manger-boire	instant coffee
+3711	carte des desserts	n	A2	manger-boire	dessert menu
+3713	corbeille à pain	n	A2	manger-boire	bread basket
+3717	payer séparément	expr	A2	manger-boire	to pay separately
+3720	plat végétarien (au menu)	n	A2	manger-boire	vegetarian option
+3721	menu enfant	n	A2	manger-boire	kids' menu
+3722	carte des plats à emporter	n	A2	manger-boire	takeaway menu
+3723	livraison de repas	n	A2	manger-boire	food delivery
+3725	restaurant de kebabs	n	A2	manger-boire	kebab shop
+3731	bar à salades	n	A2	manger-boire	salad bar
+3736	prendre un en-cas, grignoter	expr	A2	manger-boire	to have a snack
+3737	faire une tasse de thé	expr	A2	manger-boire	to make a cup of tea
+3739	commander à emporter	expr	A2	manger-boire	to order a takeaway
+3740	prendre un verre	expr	A2	manger-boire	to have a drink
+3741	sel et poivre ; poivre et sel (cheveux)	expr	A2	manger-boire	salt and pepper
+3744	vous avez choisi ?	expr	A2	manger-boire	are you ready to order
+3745	je voudrais réserver une table	expr	A2	manger-boire	I'd like to book a table
+3750	café fort, café serré	n	A2	manger-boire	strong coffee
+3519	siroter	v	B1	manger-boire	to sip
+3520	éplucher	v	B1	manger-boire	to peel
+3521	râper	v	B1	manger-boire	to grate
+3522	battre au fouet	v	B1	manger-boire	to whisk
+3523	avoir envie de	v	B1	manger-boire	to fancy
+3524	couper en morceaux	expr	B1	manger-boire	to cut into pieces
+3526	moutarde	n	B1	manger-boire	mustard
+3527	vinaigre	n	B1	manger-boire	vinegar
+3528	mayonnaise	n	B1	manger-boire	mayonnaise
+3530	brunch	n	B1	manger-boire	brunch
+3531	cocktail	n	B1	manger-boire	cocktail
+3532	expresso	n	B1	manger-boire	espresso
+3533	pétillant, gazeux	adj	B1	manger-boire	sparkling
+3534	crémeux, onctueux	adj	B1	manger-boire	creamy
+3535	cru	adj	B1	manger-boire	raw
+3536	fumé	adj	B1	manger-boire	smoked
+3537	sans sucre	adj	B1	manger-boire	sugar-free
+3538	allégé	adj	B1	manger-boire	low-fat
+3539	porridge	n	B1	manger-boire	porridge
+3569	végétalien	adj	B1	manger-boire	vegan
+3570	cannelle	n	B1	manger-boire	cinnamon
+3573	rôtir	v	B1	manger-boire	to roast
+3579	lentille	n	B1	manger-boire	lentil
+3583	gingembre	n	B1	manger-boire	ginger
+3589	persil	n	B1	manger-boire	parsley
+3590	coriandre	n	B1	manger-boire	coriander
+3591	cumin	n	B1	manger-boire	cumin
+3593	paprika	n	B1	manger-boire	paprika
+3594	harissa	n	B1	manger-boire	harissa
+3598	tajine	n	B1	manger-boire	tagine
+3599	baklava	n	B1	manger-boire	baklava
+3600	iftar	n	B1	manger-boire	iftar
+3604	bonnes manières à table	n	B1	manger-boire	table manners
+3609	cuisine de rue	n	B1	manger-boire	street food
+3610	stand de nourriture	n	B1	manger-boire	food stall
+3611	portion	n	B1	manger-boire	portion
+3618	saignant	adj	B1	manger-boire	rare
+3625	tisane	n	B1	manger-boire	herbal tea
+3627	nappe	n	B1	manger-boire	tablecloth
+3628	baguettes	n	B1	manger-boire	chopsticks
+3632	écraser, réduire en purée	v	B1	manger-boire	to mash
+3634	décongeler	v	B1	manger-boire	to defrost
+3636	appétit	n	B1	manger-boire	appetite
+3639	tout prêt	adj	B1	manger-boire	ready-made
+3640	malbouffe	n	B1	manger-boire	junk food
+3645	soucoupe	n	B1	manger-boire	saucer
+3646	couverts	n	B1	manger-boire	cutlery
+3647	économe, éplucheur	n	B1	manger-boire	peeler
+3648	râpe	n	B1	manger-boire	grater
+3649	tamis, passoire fine	n	B1	manger-boire	sieve
+3652	rouleau à pâtisserie	n	B1	manger-boire	rolling pin
+3653	wok	n	B1	manger-boire	wok
+3654	cocotte, plat à four	n	B1	manger-boire	casserole dish
+3655	gant de cuisine	n	B1	manger-boire	oven glove
+3656	set de table	n	B1	manger-boire	placemat
+3658	robot de cuisine	n	B1	manger-boire	food processor
+3659	batteur, robot pâtissier	n	B1	manger-boire	mixer
+3662	menu à prix fixe	n	B1	manger-boire	set menu
+3669	du gâteau, un jeu d'enfant	expr	B1	manger-boire	a piece of cake
+3682	alcoolisé	adj	B1	manger-boire	alcoholic
+3683	ivre, soûl	adj	B1	manger-boire	drunk
+3684	rafraîchissements	n	B1	manger-boire	refreshments
+3696	cuillerée	n	B1	manger-boire	spoonful
+3705	déca, café décaféiné	n	B1	manger-boire	decaf
+3707	café filtre	n	B1	manger-boire	filter coffee
+3712	plateau de fromages	n	B1	manger-boire	cheese board
+3716	partager l'addition	expr	B1	manger-boire	to split the bill
+3719	informations sur les allergènes	n	B1	manger-boire	allergy information
+3724	chaîne de restauration rapide	n	B1	manger-boire	fast-food chain
+3726	friterie (poisson-frites)	n	B1	manger-boire	chip shop
+3728	salon de thé	n	B1	manger-boire	tearoom
+3729	bar à jus	n	B1	manger-boire	juice bar
+3730	sandwicherie	n	B1	manger-boire	sandwich bar
+3733	buffet à volonté	n	B1	manger-boire	all-you-can-eat buffet
+3734	camion de cuisine de rue	n	B1	manger-boire	food truck
+3735	glacier (boutique)	n	B1	manger-boire	ice-cream parlour
+3738	mettre l'eau à chauffer	expr	B1	manger-boire	to put the kettle on
+3743	aigre-doux	adj	B1	manger-boire	sweet and sour
+3746	boire une gorgée	expr	B1	manger-boire	to take a sip
+3747	prendre une bouchée	expr	B1	manger-boire	to take a bite
+3748	tire-bouchon	n	B1	manger-boire	corkscrew
+3749	repas léger	n	B1	manger-boire	light meal
+3751	thé léger	n	B1	manger-boire	weak tea
+3753	fraîchement pressé	adj	B1	manger-boire	freshly squeezed
+3529	pâte à pain	n	B2	manger-boire	dough
+3540	très savoureux	adj	B2	manger-boire	flavourful
+3541	assaisonnement	n	B2	manger-boire	seasoning
+3542	arôme	n	B2	manger-boire	aroma
+3543	texture	n	B2	manger-boire	texture
+3544	miette	n	B2	manger-boire	crumb
+3545	accompagnement	n	B2	manger-boire	side dish
+3546	tapas	n	B2	manger-boire	tapas
+3547	sans alcool	adj	B2	manger-boire	non-alcoholic
+3548	réchauffer	v	B2	manger-boire	reheat
+3563	mourir de faim	v	B2	manger-boire	to starve
+3564	avaler d'un trait	v	B2	manger-boire	to gulp
+3565	mâchonner, croquer (bruyamment)	v	B2	manger-boire	to munch
+3566	grignoter	v	B2	manger-boire	to nibble
+3567	aimer les sucreries	expr	B2	manger-boire	to have a sweet tooth
+3568	sans gluten	adj	B2	manger-boire	gluten-free
+3574	mijoter	v	B2	manger-boire	to simmer
+3592	safran	n	B2	manger-boire	saffron
+3601	sahûr	n	B2	manger-boire	suhoor
+3602	festin	n	B2	manger-boire	feast
+3612	deuxième portion	n	B2	manger-boire	second helping
+3613	trop manger	v	B2	manger-boire	overeat
+3614	fade	adj	B2	manger-boire	bland
+3615	trop cuit	adj	B2	manger-boire	overcooked
+3616	pas assez cuit	adj	B2	manger-boire	undercooked
+3630	faire sauter	v	B2	manger-boire	to sauté
+3631	faire sauter au wok	v	B2	manger-boire	to stir-fry
+3633	saupoudrer	v	B2	manger-boire	to sprinkle
+3635	engloutir	v	B2	manger-boire	to gobble
+3637	caoutchouteux, à mâcher	adj	B2	manger-boire	chewy
+3642	casher	adj	B2	manger-boire	kosher
+3643	sans lactose	adj	B2	manger-boire	lactose-free
+3644	sans produits laitiers	adj	B2	manger-boire	dairy-free
+3650	passoire	n	B2	manger-boire	colander
+3663	à la carte	adv	B2	manger-boire	à la carte
+3664	repas partagé	n	B2	manger-boire	potluck
+3665	dire le bénédicité	expr	B2	manger-boire	to say grace
+3666	qui a un petit creux	adj	B2	manger-boire	peckish
+3667	manger comme quatre	expr	B2	manger-boire	to eat like a horse
+3668	manger comme un moineau	expr	B2	manger-boire	to eat like a bird
+3670	matière à réflexion	expr	B2	manger-boire	food for thought
+3671	avoir beaucoup à faire	expr	B2	manger-boire	to have a lot on your plate
+3675	devenir fou	expr	B2	manger-boire	to go bananas
+3685	potable, buvable	adj	B2	manger-boire	drinkable
+3686	caféine	n	B2	manger-boire	caffeine
+3689	cidre	n	B2	manger-boire	cider
+3690	café au lait	n	B2	manger-boire	latte
+3694	bistrot	n	B2	manger-boire	bistro
+3714	sac pour emporter les restes	n	B2	manger-boire	doggy bag
+3715	prix du couvert	n	B2	manger-boire	cover charge
+3727	brasserie	n	B2	manger-boire	brasserie
+3752	goût pour les sucreries	n	B2	manger-boire	sweet tooth
+3549	dévorer	v	C1	manger-boire	to devour
+3552	pétrir	v	C1	manger-boire	to knead
+3555	fermenter	v	C1	manger-boire	to ferment
+3558	millésime	n	C1	manger-boire	vintage
+3561	avoir une envie irrésistible de	v	C1	manger-boire	to crave
+3672	plein d'énergie	expr	C1	manger-boire	full of beans
+3676	le grand patron	expr	C1	manger-boire	the big cheese
+3679	enrober, édulcorer	v	C1	manger-boire	to sugar-coat
+3691	domaine viticole	n	C1	manger-boire	winery
+3718	note d'hygiène alimentaire	n	C1	manger-boire	food hygiene rating
+3680	mariner dans son jus	expr	C2	manger-boire	to stew in your own juice
+3813	supermarché	n	A1	achats	supermarket
+3836	courses, shopping	n	A1	achats	shopping
+3839	pièces de monnaie	n	A1	achats	coins
+3947	c'est combien ?	expr	A1	achats	how much is it
+3948	je peux vous aider ?	expr	A1	achats	can I help you
+3754	bonne affaire	n	A2	achats	bargain
+3755	file d'attente	n	A2	achats	queue
+3756	caddie	n	A2	achats	trolley
+3757	marque	n	A2	achats	brand
+3758	étiquette	n	A2	achats	label
+3761	en ligne	adv	A2	achats	online
+3763	colis	n	A2	achats	parcel
+3774	d'occasion	adj	A2	achats	second-hand
+3803	payer en plusieurs fois	expr	A2	achats	to pay in instalments
+3804	payer par carte	expr	A2	achats	to pay by card
+3806	commander en ligne	expr	A2	achats	to order online
+3809	liste de courses	n	A2	achats	shopping list
+3810	payer en espèces	expr	A2	achats	to pay in cash
+3812	porte-monnaie	n	A2	achats	purse
+3815	sac fourre-tout	n	A2	achats	tote bag
+3820	grand magasin	n	A2	achats	department store
+3821	centre commercial	n	A2	achats	shopping mall
+3822	heures d'ouverture	n	A2	achats	opening hours
+3823	offre spéciale	n	A2	achats	special offer
+3827	vitrine	n	A2	achats	shop window
+3830	boutique de cadeaux	n	A2	achats	gift shop
+3833	magasin de jouets	n	A2	achats	toy shop
+3834	magasin de chaussures	n	A2	achats	shoe shop
+3835	boucherie	n	A2	achats	butcher's shop
+3838	sac de courses	n	A2	achats	shopping bag
+3842	acheter en ligne	expr	A2	achats	to shop online
+3843	livraison gratuite	n	A2	achats	free delivery
+3856	logo	n	A2	achats	logo
+3867	heure de fermeture	n	A2	achats	closing time
+3898	livraison à domicile	n	A2	achats	home delivery
+3915	ticket de caisse	n	A2	achats	till receipt
+3916	sac en papier	n	A2	achats	paper bag
+3917	caddie, chariot	n	A2	achats	shopping trolley
+3918	horaires d'ouverture	n	A2	achats	opening times
+3934	mode d'emploi	n	A2	achats	instruction manual
+3942	terminal de paiement	n	A2	achats	card machine
+3949	je regarde seulement	expr	A2	achats	I'm just looking
+3950	gardez la monnaie	expr	A2	achats	keep the change
+3953	en vente ; en solde (US)	adj	A2	achats	on sale
+3759	cabine d'essayage	n	B1	achats	fitting room
+3760	étiquette de prix	n	B1	achats	price tag
+3762	livrer	v	B1	achats	to deliver
+3765	carte cadeau	n	B1	achats	gift card
+3766	bon d'achat	n	B1	achats	voucher
+3767	emballage	n	B1	achats	packaging
+3768	carte de fidélité	n	B1	achats	loyalty card
+3769	bon de réduction	n	B1	achats	coupon
+3770	sans contact	adj	B1	achats	contactless
+3772	en rupture de stock	expr	B1	achats	out of stock
+3773	en stock	expr	B1	achats	in stock
+3775	service client	n	B1	achats	customer service
+3777	gamme	n	B1	achats	range
+3778	jean, denim	n	B1	achats	denim
+3779	assortir	v	B1	achats	to match
+3780	aller à quelqu'un	v	B1	achats	to suit
+3781	classique	adj	B1	achats	classic
+3783	comparer les prix	expr	B1	achats	to compare prices
+3791	scanner	v	B1	achats	to scan
+3794	marché aux puces	n	B1	achats	flea market
+3795	catalogue	n	B1	achats	catalogue
+3805	papier cadeau	n	B1	achats	wrapping paper
+3807	achats en ligne	n	B1	achats	online shopping
+3814	étal de marché	n	B1	achats	market stall
+3816	liste des prix	n	B1	achats	price list
+3817	lèche-vitrines	expr	B1	achats	window shopping
+3824	un acheté, un offert	expr	B1	achats	buy one get one free
+3825	épuisé	adj	B1	achats	sold out
+3828	paiement sans contact	n	B1	achats	contactless payment
+3829	libre-service	n	B1	achats	self-service
+3831	marchand de journaux	n	B1	achats	newsagent
+3832	quincaillerie	n	B1	achats	hardware shop
+3837	code-barres	n	B1	achats	barcode
+3841	bon rapport qualité-prix	n	B1	achats	good value
+3844	livraison en 24 heures	n	B1	achats	next-day delivery
+3845	numéro de suivi	n	B1	achats	tracking number
+3846	point relais	n	B1	achats	collection point
+3847	déballer	v	B1	achats	to unbox
+3849	étal, stand	n	B1	achats	stall
+3855	nom de marque	n	B1	achats	brand name
+3860	accro du shopping	n	B1	achats	shopaholic
+3863	se faire plaisir	expr	B1	achats	to treat yourself
+3864	liste d'envies	n	B1	achats	wishlist
+3865	Black Friday	n	B1	achats	Black Friday
+3870	nettoyage à sec	n	B1	achats	dry cleaning
+3871	service d'assistance	n	B1	achats	helpdesk
+3872	ligne d'assistance	n	B1	achats	hotline
+3873	avis en ligne	n	B1	achats	online review
+3874	noter, évaluer	v	B1	achats	to rate
+3878	date limite de consommation	n	B1	achats	use-by date
+3879	date d'expiration	n	B1	achats	expiry date
+3882	faire du lèche-vitrines	v	B1	achats	to window-shop
+3883	antiquité, objet ancien	n	B1	achats	antique
+3895	banque en ligne	n	B1	achats	online banking
+3899	frais de livraison	n	B1	achats	delivery charge
+3900	étiquette de retour	n	B1	achats	return label
+3902	code promo	n	B1	achats	discount code
+3903	avis client	n	B1	achats	customer review
+3913	vide-grenier (devant chez soi)	n	B1	achats	garage sale
+3914	devanture, vitrine	n	B1	achats	shop front
+3920	de nouveau disponible	expr	B1	achats	back in stock
+3922	marché couvert, halles	n	B1	achats	covered market
+3923	magasin de bricolage	n	B1	achats	DIY store
+3925	kiosque à journaux	n	B1	achats	newsstand
+3928	timbre au tarif rapide	n	B1	achats	first-class stamp
+3930	vitrine, étalage	n	B1	achats	window display
+3931	friperie, boutique vintage	n	B1	achats	vintage shop
+3932	points de fidélité	n	B1	achats	loyalty points
+3935	guide d'utilisation	n	B1	achats	user guide
+3936	notice de montage	n	B1	achats	assembly instructions
+3937	pièce de rechange	n	B1	achats	spare part
+3938	à bas prix, à bas coût	adj	B1	achats	low-cost
+3943	rayon fromage (à la coupe)	n	B1	achats	cheese counter
+3944	rayon poissonnerie	n	B1	achats	fish counter
+3945	sac réutilisable	n	B1	achats	bag for life
+3946	date limite de vente	n	B1	achats	sell-by date
+3952	en promotion	adj	B1	achats	on offer
+3764	politique de retour	n	B2	achats	return policy
+3771	sans espèces	adj	B2	achats	cashless
+3776	brochure, dépliant	n	B2	achats	brochure
+3782	jetable	adj	B2	achats	disposable
+3788	faire des provisions	expr	B2	achats	to stock up
+3790	comparer les offres	expr	B2	achats	to shop around
+3798	accessoire	n	B2	achats	accessory
+3800	magasin d'usine	n	B2	achats	outlet
+3802	frais de port	n	B2	achats	postage
+3808	retrait en magasin	n	B2	achats	click and collect
+3811	remise en argent	n	B2	achats	cashback
+3818	épicier	n	B2	achats	grocer
+3826	vitrine, présentoir	n	B2	achats	display
+3840	versements échelonnés	n	B2	achats	instalments
+3848	emballé (en cadeau)	adj	B2	achats	gift-wrapped
+3850	marchand (sur un marché)	n	B2	achats	stallholder
+3851	marchand forain, commerçant sur les marchés	n	B2	achats	market trader
+3854	magasin d'une chaîne, enseigne	n	B2	achats	chain store
+3857	marque de distributeur	n	B2	achats	own brand
+3859	haut de gamme	adj	B2	achats	high-end
+3861	faire une folie	v	B2	achats	to splash out
+3862	virée shopping	n	B2	achats	shopping spree
+3866	liquidation avant fermeture	n	B2	achats	closing-down sale
+3868	mannequin (de vitrine)	n	B2	achats	mannequin
+3869	retouche	n	B2	achats	alteration
+3875	comparaison des prix	n	B2	achats	price comparison
+3876	gamme de prix	n	B2	achats	price range
+3881	Cyber Monday	n	B2	achats	Cyber Monday
+3884	enchérir	v	B2	achats	to bid
+3885	enchères	n	B2	achats	bidding
+3886	carton	n	B2	achats	cardboard
+3890	salle d'exposition	n	B2	achats	showroom
+3896	créneau de livraison	n	B2	achats	delivery slot
+3897	consigne à colis	n	B2	achats	parcel locker
+3901	carte de magasin	n	B2	achats	store card
+3912	vente de charité (d'objets d'occasion)	n	B2	achats	jumble sale
+3919	satisfait ou remboursé	n	B2	achats	money-back guarantee
+3924	étal de livres, kiosque à journaux	n	B2	achats	bookstall
+3926	envoi recommandé	n	B2	achats	registered post
+3927	envoi avec accusé de réception	n	B2	achats	recorded delivery
+3929	boîte postale	n	B2	achats	PO box
+3933	avoir (en magasin)	n	B2	achats	store credit
+3940	porte-à-porte ; de porte à porte	adj	B2	achats	door-to-door
+3941	à la périphérie (de la ville)	adj	B2	achats	out-of-town
+3951	se vendre comme des petits pains	expr	B2	achats	to sell like hot cakes
+3954	papeterie	n	B2	achats	stationer's
+3955	magasin de vins et spiritueux	n	B2	achats	off-licence
+3956	large éventail, grand choix	n	B2	achats	wide range
+3784	chasseur de bonnes affaires	n	C1	achats	bargain hunter
+3787	dépenser sans compter	v	C1	achats	to splurge
+3793	précommande	n	C1	achats	pre-order
+3799	baisse de prix	n	C1	achats	markdown
+3852	détaillant	n	C1	achats	retailer
+3877	achat en gros	n	C1	achats	bulk buying
+3888	promotionnel	adj	C1	achats	promotional
+3904	prime (d'assurance) ; de qualité supérieure	n	C1	achats	premium
+3907	carat	n	C1	achats	carat
+3910	liasse ; tampon	n	C1	achats	wad
+3939	à prix réduit, au rabais	adj	C1	achats	cut-price
+3889	revente	n	C2	achats	resale
+3957	pièce de monnaie	n	A2	consommation	coin
+3958	ticket de caisse, reçu	n	A2	consommation	receipt
+4001	carte de crédit	n	A2	consommation	credit card
+4008	dépenser de l'argent	expr	A2	consommation	spend money
+4024	louer une voiture	expr	A2	consommation	rent a car
+4117	centime	n	A2	consommation	cent
+4118	pence (centimes britanniques)	n	A2	consommation	pence
+3959	billet de banque	n	B1	consommation	banknote
+3961	remboursement	n	B1	consommation	refund
+3963	économies	n	B1	consommation	savings
+3965	prime	n	B1	consommation	bonus
+3970	gaspiller de l'argent	expr	B1	consommation	to waste money
+3976	abordable	adj	B1	consommation	affordable
+3980	se permettre financièrement	v	B1	consommation	afford
+3993	dépenses	n	B1	consommation	spending
+3998	abonnement	n	B1	consommation	subscription
+4002	carte de débit	n	B1	consommation	debit card
+4011	millionnaire	n	B1	consommation	millionaire
+4012	fauché	adj	B1	consommation	broke
+4017	biologique	adj	B1	consommation	organic
+4019	périmé	adj	B1	consommation	out of date
+4020	hausse des prix	n	B1	consommation	price rise
+4022	boutique d'occasion	n	B1	consommation	second-hand shop
+4023	boutique solidaire	n	B1	consommation	charity shop
+4043	friperie, boutique solidaire (US)	n	B1	consommation	thrift store
+4081	magasin discount	n	B1	consommation	discount store
+4082	magasin à une livre	n	B1	consommation	pound shop
+4086	cookies (internet)	n	B1	consommation	cookies
+4093	retours (de marchandises)	n	B1	consommation	returns
+4094	retours gratuits	n	B1	consommation	free returns
+4112	envies et besoins	expr	B1	consommation	wants and needs
+4120	penny, centime	n	B1	consommation	penny
+4129	à court de	adj	B1	consommation	short of
+4130	chaque petit geste compte	expr	B1	consommation	every little helps
+3960	TVA	n	B2	consommation	VAT
+3962	pénurie	n	B2	consommation	shortage
+3964	prêt immobilier	n	B2	consommation	mortgage
+3966	retraite	n	B2	consommation	pension
+3968	taux de change	n	B2	consommation	exchange rate
+3969	taux d'intérêt	n	B2	consommation	interest rate
+3971	dépenser trop	v	B2	consommation	to overspend
+3972	réduire les coûts	expr	B2	consommation	to cut costs
+3974	en faillite	adj	B2	consommation	bankrupt
+3977	trop cher	adj	B2	consommation	overpriced
+3978	inestimable	adj	B2	consommation	priceless
+3979	sans valeur	adj	B2	consommation	worthless
+3981	grimper en flèche	v	B2	consommation	soar
+3995	gaspilleur	adj	B2	consommation	wasteful
+3996	économe	adj	B2	consommation	thrifty
+3997	rembourser	v	B2	consommation	to repay
+4000	crédit	n	B2	consommation	credit
+4005	commerce équitable	n	B2	consommation	fair trade
+4009	budget du ménage	n	B2	consommation	household budget
+4010	coûter une fortune	expr	B2	consommation	cost a fortune
+4013	jour de paie	n	B2	consommation	payday
+4018	date de durabilité minimale (à consommer de préférence avant)	n	B2	consommation	best-before date
+4025	cotisation	n	B2	consommation	membership fee
+4027	habitudes d'achat	n	B2	consommation	shopping habits
+4029	indispensable	n	B2	consommation	must-have
+4034	société de consommation	n	B2	consommation	consumer society
+4036	annonceur	n	B2	consommation	advertiser
+4037	public cible	n	B2	consommation	target audience
+4045	box d'abonnement	n	B2	consommation	subscription box
+4052	achetez maintenant, payez plus tard	expr	B2	consommation	buy now pay later
+4058	produits locaux	n	B2	consommation	local produce
+4067	marchandises défectueuses	n	B2	consommation	faulty goods
+4068	politique de remboursement	n	B2	consommation	refund policy
+4069	petits caractères	n	B2	consommation	small print
+4071	service après-vente	n	B2	consommation	after-sales service
+4072	satisfaction client	n	B2	consommation	customer satisfaction
+4076	frais cachés	n	B2	consommation	hidden fees
+4077	taxe sur les ventes	n	B2	consommation	sales tax
+4083	chasse aux coupons	n	B2	consommation	couponing
+4084	programme de fidélité	n	B2	consommation	loyalty scheme
+4085	publicités ciblées	n	B2	consommation	targeted ads
+4087	données personnelles	n	B2	consommation	personal data
+4090	commerce en ligne	n	B2	consommation	e-commerce
+4095	mode jetable	n	B2	consommation	fast fashion
+4098	travail des enfants	n	B2	consommation	child labour
+4100	production de masse	n	B2	consommation	mass production
+4101	chaîne de montage	n	B2	consommation	assembly line
+4103	grandes entreprises	n	B2	consommation	big business
+4109	produits de première nécessité	n	B2	consommation	essentials
+4110	non essentiel	adj	B2	consommation	non-essential
+4111	besoins fondamentaux	n	B2	consommation	basic needs
+4119	sans le sou	adj	B2	consommation	penniless
+4121	guichetier (banque)	n	B2	consommation	teller
+4122	débit	n	B2	consommation	debit
+3967	dividende	n	C1	consommation	dividend
+3982	chuter brutalement	v	C1	consommation	plummet
+3985	faire défaut	v	C1	consommation	to default
+3989	fiscal	adj	C1	consommation	fiscal
+3992	dépensier, extravagant	adj	C1	consommation	extravagant
+4004	consumérisme	n	C1	consommation	consumerism
+4014	droits du consommateur	n	C1	consommation	consumer rights
+4021	guerre des prix	n	C1	consommation	price war
+4030	fidélité des clients	n	C1	consommation	customer loyalty
+4035	fidélité à la marque	n	C1	consommation	brand loyalty
+4040	signe extérieur de richesse	n	C1	consommation	status symbol
+4044	économie collaborative	n	C1	consommation	sharing economy
+4049	coupes budgétaires	n	C1	consommation	cutbacks
+4053	achats compulsifs	n	C1	consommation	compulsive buying
+4056	matérialiste	adj	C1	consommation	materialistic
+4060	écolabel	n	C1	consommation	eco-label
+4063	protection des consommateurs	n	C1	consommation	consumer protection
+4070	extension de garantie	n	C1	consommation	extended warranty
+4075	publicité mensongère	n	C1	consommation	false advertising
+4088	exploration de données	n	C1	consommation	data mining
+4092	livraison du dernier kilomètre	n	C1	consommation	last-mile delivery
+4099	chaîne d'approvisionnement	n	C1	consommation	supply chain
+4105	lobbying	n	C1	consommation	lobbying
+4123	prépayé	adj	C1	consommation	prepaid
+3986	insolvable	adj	C2	consommation	insolvent
+4080	produit d'appel	n	C2	consommation	loss leader
+4116	stagflation	n	C2	consommation	stagflation
+6612	arrêt de bus	n	A1	ville	bus stop
+6614	taxi	n	A1	ville	taxi
+6617	loin de	expr	A1	ville	far from
+6654	tourner à droite	expr	A1	ville	turn right
+6609	bureau de poste	n	A2	ville	post office
+6611	commissariat	n	A2	ville	police station
+6613	métro	n	A2	ville	underground
+6615	feux de circulation	n	A2	ville	traffic lights
+6618	en face de	prep	A2	ville	opposite
+6619	bruyant	adj	A2	ville	noisy
+6621	centre-ville	n	A2	ville	city centre
+6627	comment aller à	expr	A2	ville	how do I get to
+6629	caserne de pompiers	n	A2	ville	fire station
+6630	gare routière	n	A2	ville	bus station
+6636	place du marché	n	A2	ville	market square
+6637	vieille ville	n	A2	ville	old town
+6650	rue animée	n	A2	ville	busy street
+6655	passer devant	v	A2	ville	go past
+6656	au bout de la rue	expr	A2	ville	at the end of the street
+6657	au coin	expr	A2	ville	on the corner
+6668	arrêt de tram	n	A2	ville	tram stop
+6682	immeuble d'habitation	n	A2	ville	apartment building
+6683	pub, bar	n	A2	ville	pub
+6687	tunnel	n	A2	ville	tunnel
+6705	toilettes publiques	n	A2	ville	public toilet
+6706	panneau de signalisation	n	A2	ville	road sign
+6714	pâté de maisons	n	A2	ville	block
+6715	coin de rue	n	A2	ville	street corner
+6728	tube ; métro de Londres	n	A2	ville	tube
+6729	feu de circulation	n	A2	ville	traffic light
+6730	escalator, escalier mécanique	n	A2	ville	escalator
+6763	cabine téléphonique	n	A2	ville	phone box
+6775	porte automatique	n	A2	ville	automatic door
+6777	c'est au coin de la rue	expr	A2	ville	it's on the corner
+6610	mairie	n	B1	ville	town hall
+6616	carrefour	n	B1	ville	crossroads
+6620	banlieue	n	B1	ville	suburbs
+6622	piéton	n	B1	ville	pedestrian
+6623	rond-point	n	B1	ville	roundabout
+6624	heure de pointe	n	B1	ville	rush hour
+6626	se situer	expr	B1	ville	to be located
+6628	carte de bibliothèque	n	B1	ville	library card
+6631	gratte-ciel	n	B1	ville	skyscraper
+6632	réverbère	n	B1	ville	street light
+6633	passage piéton	n	B1	ville	zebra crossing
+6634	rue à sens unique	n	B1	ville	one-way street
+6635	rue principale	n	B1	ville	high street
+6638	médina	n	B1	ville	medina
+6646	transports en commun	n	B1	ville	public transport
+6647	station de taxis	n	B1	ville	taxi rank
+6648	panneau indicateur	n	B1	ville	signpost
+6649	graffitis	n	B1	ville	graffiti
+6651	paisible	adj	B1	ville	peaceful
+6652	cité antique	n	B1	ville	ancient city
+6653	centre historique	n	B1	ville	historic centre
+6658	tout près	expr	B1	ville	around the corner
+6662	voie de bus	n	B1	ville	bus lane
+6663	parcmètre	n	B1	ville	parking meter
+6665	contravention (stationnement)	n	B1	ville	parking ticket
+6671	hôtel de ville	n	B1	ville	city hall
+6675	lampadaire	n	B1	ville	lamppost
+6676	cathédrale	n	B1	ville	cathedral
+6678	le métro de Londres	n	B1	ville	the Tube
+6684	chantier	n	B1	ville	construction site
+6685	grue	n	B1	ville	crane
+6688	canal	n	B1	ville	canal
+6689	bord de rivière	n	B1	ville	riverside
+6702	agent de propreté	n	B1	ville	street cleaner
+6710	zone piétonne	n	B1	ville	pedestrian zone
+6713	espace vert	n	B1	ville	green space
+6716	rue transversale	n	B1	ville	side street
+6725	ville jumelée	n	B1	ville	twin town
+6727	court séjour en ville	n	B1	ville	city break

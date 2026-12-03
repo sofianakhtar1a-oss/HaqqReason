@@ -1,0 +1,377 @@
+1936 | sante | طِبُّ الْعُيُونِ | ophtalmologie | n | C2 | ṭibb al-ʿuyūn | - | يَدْرُسُ أَخِي طِبَّ الْعُيُونِ فِي الْجَامِعَةِ. | Mon frère étudie l'ophtalmologie à l'université.
+1966 | sante | جِرَاحَةُ الْأَعْصَابِ | neurochirurgie | n | C2 | jirāḥa al-aʿṣāb | - | أُجْرِيَتْ لَهُ جِرَاحَةُ الْأَعْصَابِ بِنَجَاحٍ. | Il a subi une neurochirurgie avec succès.
+1973 | sante | طَنِينٌ | bourdonnement d'oreille, acouphène | n | C2 | ṭanīn | - | يَشْكُو الْمَرِيضُ مِنْ طَنِينٍ فِي أُذُنَيْهِ. | Le patient se plaint d'un bourdonnement dans les oreilles.
+1986 | sante | زُحَارٌ | dysenterie | n | C2 | zuḥār | - | أَصَابَهُ الزُّحَارُ بَعْدَ شُرْبِ مَاءٍ مُلَوَّثٍ. | Il a contracté la dysenterie après avoir bu de l'eau polluée.
+1993 | sante | تَصَلُّبُ الشَّرَايِينِ | artériosclérose, durcissement des artères | n | C2 | taṣallub ash-sharāyīn | - | يَزِيدُ التَّدْخِينُ مِنْ خَطَرِ تَصَلُّبِ الشَّرَايِينِ. | Le tabac augmente le risque d'artériosclérose.
+1998 | sante | فَرْطُ الْحَسَاسِيَّةِ | hypersensibilité | n | C2 | farṭ al-ḥasāsiyya | - | يُعَانِي الطِّفْلُ مِنْ فَرْطِ الْحَسَاسِيَّةِ تِجَاهَ الْغُبَارِ. | L'enfant souffre d'hypersensibilité à la poussière.
+2006 | sante | تِيفُوسٌ | typhus | n | C2 | tīfūs | - | اِنْتَشَرَ التِّيفُوسُ فِي السُّجُونِ الْقَدِيمَةِ. | Le typhus s'est répandu dans les anciennes prisons.
+2041 | sante | جُدَرِيٌّ | variole | n | C2 | judarī | - | قَضَى التَّطْعِيمُ عَلَى مَرَضِ الْجُدَرِيِّ. | La vaccination a éliminé la variole.
+2052 | sante | اِبْتِلَاعٌ | ingestion, fait d'avaler | n | C2 | ibtilāʿ | - | اِبْتِلَاعُ الدَّوَاءِ صَعْبٌ عَلَى الطِّفْلِ. | Avaler le médicament est difficile pour l'enfant.
+2118 | maison | اِسْتَحَمَّ | se laver, prendre un bain ou une douche | v | A2 | istaḥamma | يَسْتَحِمُّ · اِسْتِحْمَامٌ | اِسْتَحَمَّ الْوَلَدُ ثُمَّ أَكَلَ الْفُطُورَ. | Le garçon a pris une douche puis a mangé le petit déjeuner.
+2119 | maison | اِسْتَاكَ | se nettoyer les dents avec le siwāk | v | B1 | istāka | يَسْتَاكُ · اِسْتِيَاكٌ | يَسْتَاكُ أَبِي قَبْلَ كُلِّ صَلَاةٍ. | Mon père se nettoie les dents avec le siwāk avant chaque prière.
+2136 | temps | نِهَايَةُ الْأُسْبُوعِ | week-end, fin de semaine | n | A1 | nihāya al-usbūʿ | - | نَزُورُ جَدَّتِي فِي نِهَايَةِ الْأُسْبُوعِ. | Nous rendons visite à ma grand-mère le week-end.
+2168 | maison | تَمَشَّطَ | se peigner | v | A2 | tamashshaṭa | يَتَمَشَّطُ · تَمَشُّطٌ | تَمَشَّطَتِ الْبِنْتُ أَمَامَ الْمِرْآةِ. | La fille s'est peignée devant le miroir.
+2123 | achats | بَقَّالَةٌ | épicerie | n | A2 | baqqāla | بَقَّالَاتٌ | اِشْتَرَيْتُ الْخُبْزَ مِنَ الْبَقَّالَةِ الْقَرِيبَةِ. | J'ai acheté le pain à l'épicerie du coin.
+2126 | maison | قَيْلُولَةٌ | sieste | n | A2 | qaylūla | - | يَأْخُذُ جَدِّي قَيْلُولَةً بَعْدَ الظُّهْرِ. | Mon grand-père fait la sieste dans l'après-midi.
+2128 | verbes | غَفَا | s'assoupir, s'endormir | v | A2 | ghafā | يَغْفُو · غَفْوٌ | غَفَا الطِّفْلُ فِي حِضْنِ أُمِّهِ. | L'enfant s'est assoupi dans les bras de sa mère.
+2129 | maison | مُنَبِّهٌ | réveil | n | A2 | munabbih | مُنَبِّهَاتٌ | رَنَّ الْمُنَبِّهُ فِي السَّاعَةِ الْخَامِسَةِ. | Le réveil a sonné à cinq heures.
+2146 | maison | اِسْتِرَاحَةٌ | pause, moment de repos | n | A2 | istirāḥa | اِسْتِرَاحَاتٌ | نَأْخُذُ اِسْتِرَاحَةً قَصِيرَةً بَعْدَ الدَّرْسِ. | Nous faisons une courte pause après le cours.
+2150 | verbes | شَحَنَ | charger (une batterie), expédier | v | A2 | shaḥana | يَشْحَنُ · شَحْنٌ | شَحَنْتُ هَاتِفِي قَبْلَ النَّوْمِ. | J'ai chargé mon téléphone avant de dormir.
+2155 | maison | حَيَاةٌ يَوْمِيَّةٌ | vie quotidienne | n | A2 | ḥayā yawmiyya | - | تَتَغَيَّرُ الْحَيَاةُ الْيَوْمِيَّةُ فِي رَمَضَانَ. | La vie quotidienne change pendant le Ramadan.
+2156 | maison | أَعْمَالٌ مَنْزِلِيَّةٌ | tâches ménagères | n | A2 | aʿmāl manziliyya | - | تُسَاعِدُ الْبِنْتُ أُمَّهَا فِي الْأَعْمَالِ الْمَنْزِلِيَّةِ. | La fille aide sa mère dans les tâches ménagères.
+2167 | maison | مِكْنَسَةٌ كَهْرَبَائِيَّةٌ | aspirateur | n | A2 | miknasa kahrabāʾiyya | - | نَظَّفَتِ الْأُمُّ السَّجَّادَةَ بِالْمِكْنَسَةِ الْكَهْرَبَائِيَّةِ. | La mère a nettoyé le tapis avec l'aspirateur.
+2170 | medias | نَشْرَةُ الْأَخْبَارِ | bulletin d'informations | n | A2 | nashra al-akhbār | - | يُتَابِعُ أَبِي نَشْرَةَ الْأَخْبَارِ كُلَّ لَيْلَةٍ. | Mon père suit le bulletin d'informations chaque soir.
+2203 | medias | طَابِعٌ بَرِيدِيٌّ | timbre | n | A2 | ṭābiʿ barīdī | طَوَابِعُ بَرِيدِيَّةٌ | أَلْصَقْتُ الطَّابِعَ الْبَرِيدِيَّ عَلَى الرِّسَالَةِ. | J'ai collé le timbre sur la lettre.
+2204 | maison | شَرِيطٌ لَاصِقٌ | ruban adhésif | n | A2 | sharīṭ lāṣiq | - | أَغْلَقَ الْعَامِلُ الصُّنْدُوقَ بِالشَّرِيطِ اللَّاصِقِ. | L'ouvrier a fermé la caisse avec du ruban adhésif.
+2205 | ville | بِطَاقَةُ الْهُوِيَّةِ | pièce d'identité | n | A2 | biṭāqa al-huwiyya | - | أَحْضَرَ الرَّجُلُ بِطَاقَةَ الْهُوِيَّةِ إِلَى الْمَكْتَبِ. | L'homme a apporté sa pièce d'identité au bureau.
+2232 | caractere | عَادَةٌ سَيِّئَةٌ | mauvaise habitude | n | A2 | ʿāda sayyiʾa | - | السَّهَرُ الطَّوِيلُ عَادَةٌ سَيِّئَةٌ. | Veiller tard est une mauvaise habitude.
+2233 | maison | ثَقِيلُ النَّوْمِ | qui a le sommeil lourd | adj | B2 | thaqīl an-nawm | - | أَخِي ثَقِيلُ النَّوْمِ فَلَا يَسْمَعُ الْمُنَبِّهَ. | Mon frère a le sommeil lourd : il n'entend pas le réveil.
+2234 | maison | خَفِيفُ النَّوْمِ | qui a le sommeil léger | adj | B2 | khafīf an-nawm | - | أَبِي خَفِيفُ النَّوْمِ فَيَسْتَيْقِظُ لِأَقَلِّ صَوْتٍ. | Mon père a le sommeil léger : il se réveille au moindre bruit.
+2231 | maison | نَوْمٌ عَمِيقٌ | sommeil profond | n | B1 | nawm ʿamīq | - | نَامَ الطِّفْلُ نَوْمًا عَمِيقًا بَعْدَ يَوْمٍ طَوِيلٍ. | L'enfant a dormi d'un sommeil profond après une longue journée.
+2206 | maison | وَلَّاعَةٌ | briquet | n | B1 | wallāʿa | وَلَّاعَاتٌ | أَشْعَلَ الْأَبُ الشَّمْعَةَ بِوَلَّاعَةٍ. | Le père a allumé la bougie avec un briquet.
+2207 | medias | مُكَبِّرُ الصَّوْتِ | haut-parleur | n | B1 | mukabbir aṣ-ṣawt | مُكَبِّرَاتُ الصَّوْتِ | يُسْمَعُ الْأَذَانُ مِنْ مُكَبِّرِ الصَّوْتِ فِي الْمَسْجِدِ. | L'appel à la prière s'entend par le haut-parleur de la mosquée.
+2208 | medias | طَرْدٌ | colis, paquet | n | B1 | ṭard | طُرُودٌ | وَصَلَنِي طَرْدٌ مِنَ الْبَرِيدِ الْيَوْمَ. | Un colis m'est parvenu par la poste aujourd'hui.
+2210 | medias | بَرِيدِيٌّ | postal | adj | B2 | barīdī | بَرِيدِيَّةٌ | تَصِلُ الْحَوَالَةُ الْبَرِيدِيَّةُ غَدًا. | Le mandat postal arrive demain.
+2212 | ecole | صَمْغٌ | colle, gomme | n | B2 | ṣamgh | - | أَلْصَقَ الطِّفْلُ الْوَرَقَةَ بِالصَّمْغِ. | L'enfant a collé la feuille avec de la colle.
+2216 | ecole | قِرْطَاسِيَّةٌ | papeterie, fournitures de bureau | n | B2 | qirṭāsiyya | - | نَشْتَرِي الْقِرْطَاسِيَّةَ مِنْ مَكْتَبَةِ الْحَيِّ. | Nous achetons les fournitures de bureau à la librairie du quartier.
+2213 | travail | خَرْطُوشَةٌ | cartouche | n | B2 | kharṭūsha | خَرَاطِيشُ | غَيَّرْتُ خَرْطُوشَةَ الْحِبْرِ فِي الطَّابِعَةِ. | J'ai changé la cartouche d'encre de l'imprimante.
+2214 | adjectifs | لَاصِقٌ | adhésif, collant | adj | C1 | lāṣiq | لَاصِقَةٌ | هٰذِهِ وَرَقَةٌ لَاصِقَةٌ مِنْ جِهَةٍ وَاحِدَةٍ. | C'est une feuille adhésive d'un seul côté.
+2241 | maison | غُرْفَةُ الطَّعَامِ | salle à manger | n | A2 | ghurfa aṭ-ṭaʿām | غُرَفُ الطَّعَامِ | نَجْلِسُ فِي غُرْفَةِ الطَّعَامِ لِنَتَنَاوَلَ الْغَدَاءَ. | Nous nous asseyons dans la salle à manger pour prendre le déjeuner.
++ | maison | غُرْفَةُ النَّوْمِ | chambre à coucher | n | A1 | ghurfa an-nawm | غُرَفُ النَّوْمِ | تَنَامُ الْبِنْتُ فِي غُرْفَةِ النَّوْمِ الصَّغِيرَةِ. | La fille dort dans la petite chambre à coucher.
++ | maison | غُرْفَةُ الْجُلُوسِ | salon, pièce de séjour | n | A2 | ghurfa al-julūs | غُرَفُ الْجُلُوسِ | يَسْتَقْبِلُ أَبِي الضُّيُوفَ فِي غُرْفَةِ الْجُلُوسِ. | Mon père reçoit les invités dans le salon.
+2287 | maison | حَوْضُ اِسْتِحْمَامٍ | baignoire | n | A2 | ḥawḍ istiḥmām | أَحْوَاضُ اِسْتِحْمَامٍ | فِي الْحَمَّامِ حَوْضُ اِسْتِحْمَامٍ كَبِيرٌ. | Dans la salle de bain, il y a une grande baignoire.
+2301 | maison | بَابٌ رَئِيسِيٌّ | porte d'entrée, porte principale | n | A2 | bāb raʾīsī | أَبْوَابٌ رَئِيسِيَّةٌ | أَغْلَقَ الْحَارِسُ الْبَابَ الرَّئِيسِيَّ لَيْلًا. | Le gardien a fermé la porte principale pendant la nuit.
+2302 | maison | بَابٌ خَلْفِيٌّ | porte de derrière | n | A2 | bāb khalfī | أَبْوَابٌ خَلْفِيَّةٌ | خَرَجَ الْقِطُّ مِنَ الْبَابِ الْخَلْفِيِّ. | Le chat est sorti par la porte de derrière.
+2236 | maison | دُرْجٌ | tiroir | n | A2 | durj | أَدْرَاجٌ | وَضَعْتُ الْمَفَاتِيحَ فِي الدُّرْجِ. | J'ai mis les clés dans le tiroir.
+2237 | maison | مِغْسَلَةٌ | lavabo, évier | n | A2 | mighsala | مَغَاسِلُ | غَسَلَتِ الْبِنْتُ يَدَيْهَا فِي الْمِغْسَلَةِ. | La fille s'est lavé les mains au lavabo.
+2245 | maison | طَابِقٌ أَرْضِيٌّ | rez-de-chaussée | n | A2 | ṭābiq arḍī | - | مَطْبَخُنَا فِي الطَّابِقِ الْأَرْضِيِّ. | Notre cuisine est au rez-de-chaussée.
+2248 | maison | كُرْسِيٌّ مُرِيحٌ | fauteuil | n | A2 | kursī murīḥ | - | يَقْرَأُ جَدِّي الْجَرِيدَةَ فِي كُرْسِيٍّ مُرِيحٍ. | Mon grand-père lit le journal dans un fauteuil.
+2249 | maison | مِلَاءَةٌ | drap | n | A2 | milāʾa | مِلَاءَاتٌ | غَيَّرَتِ الْأُمُّ مِلَاءَةَ السَّرِيرِ. | La mère a changé le drap du lit.
+2256 | maison | مُجَمِّدٌ | congélateur | n | A2 | mujammid | مُجَمِّدَاتٌ | نَحْفَظُ اللَّحْمَ فِي الْمُجَمِّدِ. | Nous conservons la viande au congélateur.
+2257 | maison | مِحْمَصَةُ الْخُبْزِ | grille-pain | n | B1 | miḥmaṣa al-khubz | مَحَامِصُ الْخُبْزِ | اِشْتَرَتْ أُمِّي مِحْمَصَةَ خُبْزٍ جَدِيدَةً. | Ma mère a acheté un nouveau grille-pain.
+2259 | maison | قِدْرٌ | marmite | n | A2 | qidr | قُدُورٌ | تَطْبُخُ جَدَّتِي الْحَسَاءَ فِي قِدْرٍ كَبِيرَةٍ. | Ma grand-mère cuisine la soupe dans une grande marmite.
+2268 | maison | صُنْدُوقُ الْبَرِيدِ | boîte aux lettres | n | A2 | ṣundūq al-barīd | صَنَادِيقُ الْبَرِيدِ | وَجَدْتُ رِسَالَةً فِي صُنْدُوقِ الْبَرِيدِ. | J'ai trouvé une lettre dans la boîte aux lettres.
+2276 | maison | سِلْسِلَةُ الْمَفَاتِيحِ | porte-clés | n | A2 | silsila al-mafātīḥ | - | عَلَّقْتُ سِلْسِلَةَ الْمَفَاتِيحِ عَلَى الْجِدَارِ. | J'ai accroché le porte-clés au mur.
+2304 | maison | سَرِيرٌ مُزْدَوِجٌ | lit double | n | A2 | sarīr muzdawij | أَسِرَّةٌ مُزْدَوِجَةٌ | نَامَ الزَّوْجَانِ عَلَى سَرِيرٍ مُزْدَوِجٍ. | Les époux ont dormi sur un lit double.
+2306 | maison | مِزْهَرِيَّةٌ | vase | n | A2 | mizhariyya | مِزْهَرِيَّاتٌ | وَضَعَتِ الْبِنْتُ الْوَرْدَ فِي الْمِزْهَرِيَّةِ. | La fille a mis les roses dans le vase.
+2309 | maison | سَلَّةُ الْمُهْمَلَاتِ | poubelle, corbeille à papier | n | A2 | salla al-muhmalāt | - | رَمَيْتُ الْوَرَقَةَ فِي سَلَّةِ الْمُهْمَلَاتِ. | J'ai jeté la feuille dans la corbeille.
+2313 | ville | رَمْزٌ بَرِيدِيٌّ | code postal | n | A2 | ramz barīdī | - | اُكْتُبْ رَمْزَكَ الْبَرِيدِيَّ فِي آخِرِ الْعُنْوَانِ. | Écris ton code postal à la fin de l'adresse.
+2349 | maison | غُرْفَةُ الْأَلْعَابِ | salle de jeux | n | A2 | ghurfa al-alʿāb | - | يَلْعَبُ الْأَطْفَالُ فِي غُرْفَةِ الْأَلْعَابِ. | Les enfants jouent dans la salle de jeux.
+2312 | achats | لِلْبَيْعِ | à vendre | expr | A2 | lil-bayʿ | - | هٰذَا الْبَيْتُ لِلْبَيْعِ. | Cette maison est à vendre.
+2629 | achats | لِلْإِيجَارِ | à louer | expr | B1 | lil-ījār | - | شَقَّةٌ لِلْإِيجَارِ فِي وَسَطِ الْمَدِينَةِ. | Appartement à louer au centre-ville.
+2258 | maison | مِقْلَاةٌ | poêle à frire | n | B1 | miqlā | مَقَالٍ | قَلَتْ أُمِّي السَّمَكَ فِي الْمِقْلَاةِ. | Ma mère a fait frire le poisson dans la poêle.
+2238 | maison | صُنْبُورٌ | robinet | n | B1 | ṣunbūr | صَنَابِيرُ | أَغْلِقِ الصُّنْبُورَ لِتُوَفِّرَ الْمَاءَ. | Ferme le robinet pour économiser l'eau.
+2242 | maison | عِلِّيَّةٌ | grenier, mansarde | n | B1 | ʿilliyya | - | نَحْفَظُ الْأَغْرَاضَ الْقَدِيمَةَ فِي الْعِلِّيَّةِ. | Nous gardons les vieilles affaires au grenier.
+2244 | maison | قَبْوٌ | sous-sol, cave voûtée | n | B1 | qabw | أَقْبِيَةٌ | تَرَكْنَا الدَّرَّاجَةَ فِي الْقَبْوِ. | Nous avons laissé le vélo au sous-sol.
+2243 | maison | سِرْدَابٌ | cave, souterrain | n | B2 | sirdāb | سَرَادِيبُ | يَنْزِلُ الْمُزَارِعُ إِلَى السِّرْدَابِ لِيُخْرِجَ الزَّيْتَ. | L'agriculteur descend à la cave pour sortir l'huile.
+2250 | maison | لِحَافٌ | couette, édredon | n | B1 | liḥāf | لُحُفٌ | تَغَطَّى الْوَلَدُ بِلِحَافٍ دَافِئٍ. | Le garçon s'est couvert d'une couette chaude.
+2262 | maison | تَكْيِيفٌ | climatisation | n | B1 | takyīf | - | يَعْمَلُ التَّكْيِيفُ فِي الْمَكْتَبِ طَوَالَ الصَّيْفِ. | La climatisation fonctionne au bureau tout l'été.
+2264 | maison | آجُرٌّ | brique | n | B1 | ājurr | - | بَنَى الْعَامِلُ الْجِدَارَ بِالْآجُرِّ. | L'ouvrier a construit le mur en briques.
+2277 | maison | مِقْبَضٌ | poignée | n | B1 | miqbaḍ | مَقَابِضُ | كُسِرَ مِقْبَضُ الْبَابِ. | La poignée de la porte a été cassée.
+2278 | maison | مِصْرَاعٌ | volet, battant | n | B1 | miṣrāʿ | مَصَارِيعُ | فَتَحْتُ مِصْرَاعَ النَّافِذَةِ صَبَاحًا. | J'ai ouvert le volet de la fenêtre le matin.
+2455 | maison | مِنْدِيلٌ | serviette de table, mouchoir | n | B1 | mindīl | مَنَادِيلُ | مَسَحَ الرَّجُلُ فَمَهُ بِالْمِنْدِيلِ. | L'homme s'est essuyé la bouche avec la serviette.
+2457 | manger-boire | مِمْلَحَةٌ | salière | n | B1 | mimlaḥa | مَمَالِحُ | أَعْطِنِي الْمِمْلَحَةَ مِنْ فَضْلِكَ. | Donne-moi la salière, s'il te plaît.
+2463 | manger-boire | عَصَّارَةٌ | presse-agrumes, centrifugeuse | n | B1 | ʿaṣṣāra | عَصَّارَاتٌ | نَصْنَعُ عَصِيرَ الْبُرْتُقَالِ بِالْعَصَّارَةِ. | Nous faisons du jus d'orange avec le presse-agrumes.
+2482 | manger-boire | سَفُّودٌ | broche, brochette | n | B1 | saffūd | سَفَافِيدُ | شَوَى الطَّبَّاخُ اللَّحْمَ عَلَى السَّفُّودِ. | Le cuisinier a grillé la viande à la broche.
+2483 | maison | مِلْقَطٌ | pince, pincette | n | B1 | milqaṭ | مَلَاقِطُ | رَفَعْتُ الْقِطْعَةَ بِالْمِلْقَطِ. | J'ai soulevé le morceau avec la pince.
+2505 | maison | عَدَّادٌ | compteur | n | B1 | ʿaddād | عَدَّادَاتٌ | قَرَأَ الْمُوَظَّفُ عَدَّادَ الْكَهْرَبَاءِ. | L'employé a relevé le compteur d'électricité.
+2600 | maison | قَرْمِيدٌ | tuile (de toit) | n | B1 | qarmīd | قَرَامِيدُ | غُطِّيَ السَّطْحُ بِالْقَرْمِيدِ الْأَحْمَرِ. | Le toit a été couvert de tuiles rouges.
+2617 | maison | خَزَّانٌ | réservoir, citerne | n | B1 | khazzān | خَزَّانَاتٌ | يُمْلَأُ الْخَزَّانُ بِالْمَاءِ كُلَّ يَوْمٍ. | Le réservoir se remplit d'eau chaque jour.
+2266 | maison | رِوَاقٌ | porche, galerie couverte | n | B2 | riwāq | أَرْوِقَةٌ | جَلَسْنَا فِي الرِّوَاقِ نَشْرَبُ الشَّايَ. | Nous nous sommes assis sous le porche pour boire le thé.
+2274 | verbes-plus | رَمَّمَ | restaurer, rénover | v | B2 | rammama | يُرَمِّمُ · تَرْمِيمٌ | رَمَّمَتِ الْبَلَدِيَّةُ الْمَسْجِدَ الْقَدِيمَ. | La municipalité a restauré l'ancienne mosquée.
+2314 | maison | تَرْمِيمٌ | restauration, rénovation | n | B2 | tarmīm | تَرْمِيمَاتٌ | يَحْتَاجُ الْبَيْتُ إِلَى تَرْمِيمٍ. | La maison a besoin d'être rénovée.
+2327 | maison | مِفْصَلَةٌ | charnière, gond | n | B2 | mifṣala | مَفَاصِلُ | صَدَرَ صَوْتٌ مِنْ مِفْصَلَةِ الْبَابِ. | Un bruit est sorti de la charnière de la porte.
+2328 | maison | مِزْلَاجٌ | verrou, loquet | n | B2 | mizlāj | مَزَالِيجُ | أَغْلَقَ الْحَارِسُ الْبَابَ بِالْمِزْلَاجِ. | Le gardien a fermé la porte au verrou.
+2376 | maison | إِضَاءَةٌ | éclairage | n | B2 | iḍāʾa | إِضَاءَاتٌ | إِضَاءَةُ الْغُرْفَةِ ضَعِيفَةٌ. | L'éclairage de la pièce est faible.
+2381 | maison | خُرْطُومٌ | tuyau souple, trompe | n | B1 | khurṭūm | خَرَاطِيمُ | سَقَيْتُ الْحَدِيقَةَ بِالْخُرْطُومِ. | J'ai arrosé le jardin avec le tuyau.
+2384 | maison | قِمْعٌ | entonnoir | n | B2 | qimʿ | أَقْمَاعٌ | صَبَّ الْعَامِلُ الزَّيْتَ فِي الْقِمْعِ. | L'ouvrier a versé l'huile dans l'entonnoir.
+2507 | maison | عَزْلٌ | isolation | n | B2 | ʿazl | - | الْعَزْلُ الْحَرَارِيُّ يُوَفِّرُ الطَّاقَةَ. | L'isolation thermique économise l'énergie.
+2508 | maison | أُنْبُوبٌ | tuyau, conduite | n | B1 | unbūb | أَنَابِيبُ | اِنْفَجَرَ أُنْبُوبُ الْمَاءِ فِي الشَّارِعِ. | La conduite d'eau a éclaté dans la rue.
+2516 | maison | عَتَلَةٌ | pied-de-biche, levier | n | B2 | ʿatala | عَتَلَاتٌ | اِسْتَعْمَلَ الْعَامِلُ عَتَلَةً لِفَتْحِ الصُّنْدُوقِ. | L'ouvrier a utilisé un pied-de-biche pour ouvrir la caisse.
+2383 | maison | خَزَفٌ | céramique | n | C1 | khazaf | - | صُنِعَتْ هٰذِهِ الْأَوَانِي مِنَ الْخَزَفِ. | Ces récipients sont faits de céramique.
+2387 | maison | سِبَاكَةٌ | plomberie | n | B2 | sibāka | - | يَعْمَلُ أَخِي فِي السِّبَاكَةِ. | Mon frère travaille dans la plomberie.
+2390 | maison | تَهْوِيَةٌ | aération, ventilation | n | C1 | tahwiya | - | تَحْتَاجُ الْغُرْفَةُ إِلَى تَهْوِيَةٍ جَيِّدَةٍ. | La pièce a besoin d'une bonne aération.
+2395 | maison | ثُرَيَّا | lustre | n | C1 | thurayyā | ثُرَيَّاتٌ | عَلَّقُوا ثُرَيَّا كَبِيرَةً فِي الْقَاعَةِ. | Ils ont accroché un grand lustre dans la salle.
+2551 | maison | عَرِيشَةٌ | tonnelle, pergola | n | C1 | ʿarīsha | عَرَائِشُ | جَلَسْنَا تَحْتَ الْعَرِيشَةِ فِي الْحَدِيقَةِ. | Nous nous sommes assis sous la tonnelle dans le jardin.
+2566 | maison | سَدَّادَةٌ | bouchon | n | C1 | saddāda | سَدَّادَاتٌ | أَغْلَقَتِ الْأُمُّ الزُّجَاجَةَ بِسَدَّادَةٍ. | La mère a fermé la bouteille avec un bouchon.
+2759 | vetements | سُتْرَةٌ صُوفِيَّةٌ | pull en laine, gilet de laine | n | A2 | sutra ṣūfiyya | - | لَبِسَ الْوَلَدُ سُتْرَةً صُوفِيَّةً فِي الشِّتَاءِ. | Le garçon a mis un pull en laine en hiver.
+2762 | vetements | سِرْوَالٌ قَصِيرٌ | short | n | A2 | sirwāl qaṣīr | - | يَلْعَبُ الْأَوْلَادُ الْكُرَةَ بِسِرْوَالٍ قَصِيرٍ. | Les garçons jouent au ballon en short.
+2890 | vetements | سِرْوَالٌ رِيَاضِيٌّ | pantalon de sport, survêtement | n | A2 | sirwāl riyāḍī | - | اِرْتَدَى الْمُتَسَابِقُ سِرْوَالًا رِيَاضِيًّا. | Le coureur a enfilé un pantalon de sport.
+2764 | vetements | شِبْشِبٌ | pantoufle, tong | n | A2 | shibshib | شَبَاشِبُ | تَرَكَ الضَّيْفُ حِذَاءَهُ وَلَبِسَ الشِّبْشِبَ. | L'invité a laissé ses chaussures et a mis les pantoufles.
+2763 | vetements | خُفٌّ | khuff (chausson de cuir) | n | B1 | khuff | خِفَافٌ | يَمْسَحُ الْمُسَافِرُ عَلَى الْخُفَّيْنِ فِي الْوُضُوءِ. | Le voyageur passe la main mouillée sur ses chaussons de cuir pendant l'ablution.
+2766 | vetements | رَبْطَةُ الْعُنُقِ | cravate | n | A2 | rabṭa al-ʿunuq | - | وَضَعَ الْمُدِيرُ رَبْطَةَ عُنُقٍ زَرْقَاءَ. | Le directeur a mis une cravate bleue.
+2767 | vetements | بِيجَامَةٌ | pyjama | n | A2 | bījāma | بِيجَامَاتٌ | يَنَامُ الطِّفْلُ بِالْبِيجَامَةِ الزَّرْقَاءِ. | L'enfant dort dans son pyjama bleu.
+2768 | vetements | مَلَابِسُ دَاخِلِيَّةٌ | sous-vêtements | n | A2 | malābis dākhiliyya | - | غَسَلْتُ الْمَلَابِسَ الدَّاخِلِيَّةَ بِيَدِي. | J'ai lavé les sous-vêtements à la main.
+2769 | vetements | زِيٌّ | uniforme, tenue | n | A2 | ziyy | أَزْيَاءُ | يَلْبَسُ التَّلَامِيذُ زِيًّا مُوَحَّدًا. | Les élèves portent un uniforme.
+2771 | vetements | بُلُوزَةٌ | chemisier | n | A2 | bulūza | بُلُوزَاتٌ | اِشْتَرَتْ أُخْتِي بُلُوزَةً بَيْضَاءَ. | Ma sœur a acheté un chemisier blanc.
+2784 | vetements | سِوَارٌ | bracelet | n | A2 | siwār | أَسْوِرَةٌ | لَبِسَتِ الْعَرُوسُ سِوَارًا ذَهَبِيًّا. | La mariée a mis un bracelet en or.
+2785 | vetements | قُرْطٌ | boucle d'oreille | n | A2 | qurṭ | أَقْرَاطٌ | أَهْدَى الزَّوْجُ زَوْجَتَهُ قُرْطَيْنِ مِنَ الْفِضَّةِ. | Le mari a offert à sa femme des boucles d'oreilles en argent.
+2786 | vetements | نَظَّارَةٌ شَمْسِيَّةٌ | lunettes de soleil | n | A2 | naẓẓāra shamsiyya | - | وَضَعَ السَّائِحُ نَظَّارَةً شَمْسِيَّةً عَلَى عَيْنَيْهِ. | Le touriste a mis des lunettes de soleil sur ses yeux.
+2787 | vetements | حَقِيبَةُ يَدٍ | sac à main | n | A2 | ḥaqība yad | - | وَضَعَتِ الْمَرْأَةُ هَاتِفَهَا فِي حَقِيبَةِ يَدِهَا. | La femme a mis son téléphone dans son sac à main.
+2877 | vetements | حَقِيبَةُ ظَهْرٍ | sac à dos | n | A2 | ḥaqība ẓahr | - | يَحْمِلُ التِّلْمِيذُ حَقِيبَةَ ظَهْرٍ ثَقِيلَةً. | L'élève porte un sac à dos lourd.
+2815 | vetements | قَصَّةُ الشَّعْرِ | coupe de cheveux | n | A2 | qaṣṣa ash-shaʿr | قَصَّاتُ الشَّعْرِ | أَعْجَبَتْنِي قَصَّةُ الشَّعْرِ الْجَدِيدَةُ. | J'ai aimé la nouvelle coupe de cheveux.
+2818 | vetements | أَحْمَرُ الشِّفَاهِ | rouge à lèvres | n | A2 | aḥmar ash-shifāh | - | وَضَعَتِ الْعَرُوسُ أَحْمَرَ الشِّفَاهِ. | La mariée a mis du rouge à lèvres.
+2819 | vetements | فُرْشَاةُ الشَّعْرِ | brosse à cheveux | n | A2 | furshā ash-shaʿr | - | اِشْتَرَيْتُ فُرْشَاةَ الشَّعْرِ مِنَ الصَّيْدَلِيَّةِ. | J'ai acheté la brosse à cheveux à la pharmacie.
+2821 | vetements | مُجَفِّفُ الشَّعْرِ | sèche-cheveux | n | A2 | mujaffif ash-shaʿr | مُجَفِّفَاتُ الشَّعْرِ | اِسْتَعْمَلَتِ الْأُخْتُ مُجَفِّفَ الشَّعْرِ بَعْدَ الْحَمَّامِ. | La sœur a utilisé le sèche-cheveux après le bain.
+2701 | maison | مُجَفِّفُ الْمَلَابِسِ | sèche-linge | n | B1 | mujaffif al-malābis | - | وَضَعْتُ الْقُمْصَانَ فِي مُجَفِّفِ الْمَلَابِسِ. | J'ai mis les chemises dans le sèche-linge.
+2901 | vetements | رِبَاطٌ | lien, lacet, attache | n | A2 | ribāṭ | أَرْبِطَةٌ | رَبَطَ الطِّفْلُ رِبَاطَ حِذَائِهِ. | L'enfant a noué le lacet de sa chaussure.
+2909 | vetements | مِشْبَكُ شَعْرٍ | barrette | n | A2 | mishbak shaʿr | - | ثَبَّتَتِ الْبِنْتُ شَعْرَهَا بِمِشْبَكِ شَعْرٍ. | La fille a fixé ses cheveux avec une barrette.
+2935 | vetements | شَرِيطٌ | ruban, bande | n | A2 | sharīṭ | شَرَائِطُ | رَبَطَتِ الْأُمُّ شَرِيطًا أَحْمَرَ فِي شَعْرِ ابْنَتِهَا. | La mère a noué un ruban rouge dans les cheveux de sa fille.
+2908 | vetements | عِصَابَةُ الرَّأْسِ | bandeau | n | B1 | ʿiṣāba ar-raʾs | - | لَفَّ الْعَدَّاءُ عِصَابَةَ الرَّأْسِ حَوْلَ جَبِينِهِ. | Le coureur a noué un bandeau autour de son front.
+2910 | vetements | كُمٌّ | manche | n | A2 | kumm | أَكْمَامٌ | هٰذَا قَمِيصٌ قَصِيرُ الْكُمِّ. | C'est une chemise à manches courtes.
+2638 | maison | إِسْفَنْجَةٌ | éponge | n | A2 | isfanja | إِسْفَنْجَاتٌ | غَسَلْتُ الصُّحُونَ بِإِسْفَنْجَةٍ. | J'ai lavé la vaisselle avec une éponge.
+2639 | maison | خِرْقَةٌ | chiffon | n | A2 | khirqa | خِرَقٌ | مَسَحَتِ الْأُمُّ الطَّاوِلَةَ بِخِرْقَةٍ نَظِيفَةٍ. | La mère a essuyé la table avec un chiffon propre.
+2710 | maison | فُرْشَاةُ الْأَسْنَانِ | brosse à dents | n | A2 | furshā al-asnān | - | تُوجَدُ فُرْشَاةُ الْأَسْنَانِ فِي الْحَمَّامِ. | La brosse à dents est dans la salle de bain.
+2709 | maison | مَعْجُونُ الْأَسْنَانِ | dentifrice | n | A2 | maʿjūn al-asnān | - | نَفِدَ مَعْجُونُ الْأَسْنَانِ مِنَ الْبَيْتِ. | Il n'y a plus de dentifrice à la maison.
+2711 | maison | شَامْبُو | shampooing | n | A2 | shāmbū | - | غَسَلَتِ الْبِنْتُ شَعْرَهَا بِالشَّامْبُو. | La fille s'est lavé les cheveux avec du shampooing.
+2678 | maison | وَرَقُ الْمِرْحَاضِ | papier toilette | n | A2 | waraq al-mirḥāḍ | - | اِشْتَرَيْنَا وَرَقَ الْمِرْحَاضِ مِنَ الْبَقَّالَةِ. | Nous avons acheté du papier toilette à l'épicerie.
+2683 | maison | كِيسُ الْقُمَامَةِ | sac poubelle | n | A2 | kīs al-qumāma | أَكْيَاسُ الْقُمَامَةِ | أَخْرَجَ الْأَبُ كِيسَ الْقُمَامَةِ مِنَ الْبَيْتِ. | Le père a sorti le sac poubelle de la maison.
+2644 | maison | قُمَامَةٌ | ordures, détritus | n | B1 | qumāma | - | تُرْمَى الْقُمَامَةُ فِي حَاوِيَةٍ خَارِجَ الْعِمَارَةِ. | Les ordures sont jetées dans un conteneur à l'extérieur de l'immeuble.
+2675 | environnement | نُفَايَاتٌ | déchets | n | B1 | nufāyāt | - | تَجْمَعُ الْبَلَدِيَّةُ النُّفَايَاتِ كُلَّ صَبَاحٍ. | La commune ramasse les déchets chaque matin.
+2640 | maison | مِمْسَحَةٌ | serpillière, balai à franges | n | B1 | mimsaḥa | مَمَاسِحُ | غَسَلَتِ الْأُمُّ الْأَرْضَ بِالْمِمْسَحَةِ. | La mère a lavé le sol avec la serpillière.
+2645 | environnement | إِعَادَةُ التَّدْوِيرِ | recyclage | n | B1 | iʿāda at-tadwīr | - | تُشَجِّعُ الْمَدْرَسَةُ التَّلَامِيذَ عَلَى إِعَادَةِ التَّدْوِيرِ. | L'école encourage les élèves à recycler.
+2648 | verbes | دَعَكَ | frotter, récurer | v | B1 | daʿaka | يَدْعَكُ · دَعْكٌ | دَعَكَ الْعَامِلُ الْبُقْعَةَ بِفُرْشَاةٍ. | L'ouvrier a frotté la tache avec une brosse.
+2650 | verbes-plus | لَمَّعَ | faire briller, polir | v | B1 | lammaʿa | يُلَمِّعُ · تَلْمِيعٌ | لَمَّعَ الْوَلَدُ حِذَاءَهُ قَبْلَ الذَّهَابِ إِلَى الْمَدْرَسَةِ. | Le garçon a fait briller ses chaussures avant d'aller à l'école.
+2651 | verbes | شَطَفَ | rincer | v | B1 | shaṭafa | يَشْطِفُ · شَطْفٌ | شَطَفَتِ الْأُمُّ الْأَطْبَاقَ بِالْمَاءِ. | La mère a rincé les assiettes à l'eau.
+2685 | manger-boire | نَقَعَ | faire tremper | v | B1 | naqaʿa | يَنْقَعُ · نَقْعٌ | نَقَعَتِ الْجَدَّةُ الْحِمَّصَ لَيْلَةً كَامِلَةً. | La grand-mère a fait tremper les pois chiches toute une nuit.
+2698 | maison | مَسْحُوقُ الْغَسِيلِ | lessive en poudre | n | B1 | masḥūq al-ghasīl | - | أَضَافَتْ أُمِّي مَسْحُوقَ الْغَسِيلِ إِلَى الْغَسَّالَةِ. | Ma mère a mis de la lessive dans la machine à laver.
+2693 | maison | سَائِلُ غَسْلِ الصُّحُونِ | liquide vaisselle | n | B1 | sāʾil ghasl aṣ-ṣuḥūn | - | نَفِدَ سَائِلُ غَسْلِ الصُّحُونِ مِنَ الْمَطْبَخِ. | Il n'y a plus de liquide vaisselle dans la cuisine.
+2700 | maison | مِشْبَكُ الْغَسِيلِ | pince à linge | n | B1 | mishbak al-ghasīl | - | مِشْبَكُ الْغَسِيلِ مَصْنُوعٌ مِنَ الْخَشَبِ. | La pince à linge est en bois.
+2702 | maison | طَاوِلَةُ الْكَيِّ | planche à repasser | n | B1 | ṭāwila al-kayy | - | وَضَعْتُ الْقَمِيصَ عَلَى طَاوِلَةِ الْكَيِّ. | J'ai posé la chemise sur la planche à repasser.
++ | maison | مِكْوَاةٌ | fer à repasser | n | B1 | mikwā | مَكَاوٍ | سَخَّنَتِ الْأُمُّ الْمِكْوَاةَ لِكَيِّ الْقَمِيصِ. | La mère a chauffé le fer pour repasser la chemise.
+2706 | adjectifs | كَرِيهُ الرَّائِحَةِ | malodorant | adj | B1 | karīh ar-rāʾiḥa | - | الْمَاءُ الرَّاكِدُ كَرِيهُ الرَّائِحَةِ. | L'eau stagnante sent mauvais.
+2745 | maison | مِبْرَدٌ | lime | n | B1 | mibrad | مَبَارِدُ | بَرَدَ النَّجَّارُ الْخَشَبَ بِمِبْرَدٍ. | Le menuisier a limé le bois avec une lime.
+2746 | sante | قُطْنٌ طِبِّيٌّ | coton hydrophile | n | B1 | quṭn ṭibbī | - | مَسَحَتِ الْمُمَرِّضَةُ الْجُرْحَ بِقُطْنٍ طِبِّيٍّ. | L'infirmière a essuyé la plaie avec du coton hydrophile.
+2747 | sante | عُودُ قُطْنٍ | coton-tige | n | B1 | ʿūd quṭn | أَعْوَادُ قُطْنٍ | تَضَعُ الْأُمُّ الدَّوَاءَ بِعُودِ قُطْنٍ. | La mère applique le médicament avec un coton-tige.
+2748 | maison | مَنْشَرُ الْغَسِيلِ | étendoir à linge | n | B1 | manshar al-ghasīl | - | نَشَرْتُ الْمَلَابِسَ عَلَى مَنْشَرِ الْغَسِيلِ. | J'ai étendu les vêtements sur l'étendoir à linge.
+2750 | maison | مُزِيلُ الْبُقَعِ | détachant | n | B1 | muzīl al-buqaʿ | - | صَبَّتِ الْأُمُّ مُزِيلَ الْبُقَعِ عَلَى الْقَمِيصِ. | La mère a versé du détachant sur la chemise.
+2732 | maison | شَفْرَةٌ | lame | n | B1 | shafra | شَفَرَاتٌ | قَطَعَ الْخَيَّاطُ الْقُمَاشَ بِشَفْرَةٍ حَادَّةٍ. | Le tailleur a coupé le tissu avec une lame tranchante.
+2637 | maison | مُبَيِّضٌ | eau de Javel, agent de blanchiment | n | B2 | mubayyiḍ | مُبَيِّضَاتٌ | يَحْتَاجُ تَنْظِيفُ الْحَمَّامِ إِلَى مُبَيِّضٍ. | Le nettoyage de la salle de bain demande de l'eau de Javel.
+2689 | sante | عَقَّمَ | stériliser, désinfecter | v | B2 | ʿaqqama | يُعَقِّمُ · تَعْقِيمٌ | عَقَّمَتِ الْمُمَرِّضَةُ الْأَدَوَاتِ قَبْلَ الْعَمَلِيَّةِ. | L'infirmière a stérilisé les instruments avant l'opération.
+2680 | sante | مُطَهِّرٌ | désinfectant, antiseptique | n | B2 | muṭahhir | مُطَهِّرَاتٌ | وَضَعَ الطَّبِيبُ مُطَهِّرًا عَلَى الْجُرْحِ. | Le médecin a mis un antiseptique sur la plaie.
+2666 | maison | وَسَخٌ | crasse, saleté | n | C1 | wasakh | أَوْسَاخٌ | ظَهَرَ الْوَسَخُ عَلَى الْجِدَارِ بَعْدَ سَنَوَاتٍ. | La crasse est apparue sur le mur après des années.
+2661 | adjectifs | دُهْنِيٌّ | gras, huileux | adj | B1 | duhnī | دُهْنِيَّةٌ | الشَّعْرُ الدُّهْنِيُّ يَحْتَاجُ إِلَى غَسْلٍ يَوْمِيٍّ. | Les cheveux gras ont besoin d'un lavage quotidien.
+2662 | maison | عَفَنٌ | moisissure, pourriture | n | B1 | ʿafan | - | ظَهَرَ الْعَفَنُ عَلَى الْخُبْزِ الْقَدِيمِ. | La moisissure est apparue sur le vieux pain.
+2663 | adjectifs | مُبَعْثَرٌ | éparpillé, en désordre | adj | B1 | mubaʿthar | مُبَعْثَرَةٌ · مُبَعْثَرُونَ | كَانَتِ الْكُتُبُ مُبَعْثَرَةً عَلَى الْأَرْضِ. | Les livres étaient éparpillés par terre.
+2672 | environnement | قَابِلٌ لِلتَّحَلُّلِ الْحَيَوِيِّ | biodégradable | adj | C1 | qābil lit-taḥallul al-ḥayawī | - | هٰذَا الْكِيسُ قَابِلٌ لِلتَّحَلُّلِ الْحَيَوِيِّ. | Ce sac est biodégradable.
+2697 | maison | مُعَطِّرُ الْجَوِّ | désodorisant d'ambiance | n | B2 | muʿaṭṭir al-jaww | - | وَضَعَتِ الْأُمُّ مُعَطِّرَ الْجَوِّ فِي الْغُرْفَةِ. | La mère a mis du désodorisant dans la pièce.
+2690 | maison | مُنَظِّفٌ | produit de nettoyage | n | B2 | munaẓẓif | مُنَظِّفَاتٌ | تَحْتَ الْمِغْسَلَةِ مُنَظِّفٌ لِلْأَرْضِيَّاتِ. | Sous l'évier, il y a un produit pour nettoyer les sols.
+2647 | environnement | صَرْفٌ صِحِّيٌّ | assainissement, eaux usées | n | C1 | ṣarf ṣiḥḥī | - | تَصِلُ شَبَكَةُ الصَّرْفِ الصِّحِّيِّ إِلَى كُلِّ الْأَحْيَاءِ. | Le réseau d'assainissement atteint tous les quartiers.
+2731 | corps | فَضْلَةٌ | excrément, déchet, reste | n | C2 | faḍla | فَضَلَاتٌ | تَنْتَشِرُ فَضَلَاتُ الطُّيُورِ عَلَى السَّطْحِ. | Les fientes d'oiseaux se répandent sur le toit.
+2120 | maison | غَسْلُ الصُّحُونِ | faire la vaisselle | expr | A2 | ghasl aṣ-ṣuḥūn | - | بَعْدَ الْغَدَاءِ يَتَوَلَّى أَخِي غَسْلَ الصُّحُونِ. | Après le déjeuner, mon frère se charge de faire la vaisselle.
+2121 | maison | غَسْلُ الْمَلَابِسِ | faire la lessive | expr | A2 | ghasl al-malābis | - | تَقُومُ أُمِّي بِغَسْلِ الْمَلَابِسِ كُلَّ يَوْمِ سَبْتٍ. | Ma mère fait la lessive chaque samedi.
+2190 | maison | كَيُّ الْمَلَابِسِ | repasser le linge | expr | A2 | kayy al-malābis | - | أَقُومُ بِكَيِّ الْمَلَابِسِ قَبْلَ الْعِيدِ. | Je repasse les vêtements avant l'Aïd.
+2219 | maison | تَنْظِيفُ الْمَنْزِلِ | faire le ménage | expr | A2 | tanẓīf al-manzil | - | نَتَشَارَكُ فِي تَنْظِيفِ الْمَنْزِلِ يَوْمَ الْجُمُعَةِ. | Nous nous partageons le ménage le vendredi.
+2221 | maison | تَجْهِيزُ الْمَائِدَةِ | mettre la table | expr | A2 | tajhīz al-māʾida | - | أَنَا مَسْؤُولٌ عَنْ تَجْهِيزِ الْمَائِدَةِ الْيَوْمَ. | Je suis chargé de mettre la table aujourd'hui.
+2220 | manger-boire | إِعْدَادُ الطَّعَامِ | préparer le repas, cuisiner | expr | A2 | iʿdād aṭ-ṭaʿām | - | يَسْتَغْرِقُ إِعْدَادُ الطَّعَامِ سَاعَةً كَامِلَةً. | Préparer le repas prend une heure entière.
+2153 | maison | ضَبْطُ الْمُنَبِّهِ | mettre le réveil | expr | A2 | ḍabṭ al-munabbih | - | نَسِيتُ ضَبْطَ الْمُنَبِّهِ فَتَأَخَّرْتُ. | J'ai oublié de mettre le réveil, alors j'ai été en retard.
+2178 | achats | سَدَادُ الْفَوَاتِيرِ | payer les factures | expr | A2 | sadād al-fawātīr | - | أَتَوَلَّى سَدَادَ الْفَوَاتِيرِ فِي نِهَايَةِ كُلِّ شَهْرٍ. | Je me charge de payer les factures à la fin de chaque mois.
+2181 | famille | زِيَارَةُ الْأَصْدِقَاءِ | rendre visite à des amis | expr | A2 | ziyāra al-aṣdiqāʾ | - | أُحِبُّ زِيَارَةَ الْأَصْدِقَاءِ فِي الْعُطْلَةِ. | J'aime rendre visite à mes amis pendant les vacances.
+2191 | maison | إِخْرَاجُ الْقُمَامَةِ | sortir la poubelle | expr | A2 | ikhrāj al-qumāma | - | إِخْرَاجُ الْقُمَامَةِ مِنْ وَاجِبَاتِ أَخِي الصَّغِيرِ. | Sortir la poubelle fait partie des tâches de mon petit frère.
+2157 | travail | قَائِمَةُ الْمَهَامِّ | liste de tâches | n | B1 | qāʾima al-mahāmm | - | كَتَبْتُ فِي قَائِمَةِ الْمَهَامِّ ثَلَاثَةَ أَعْمَالٍ لِلْغَدِ. | J'ai écrit dans la liste de tâches trois choses à faire pour demain.
+2161 | maison | مَوْعِدُ النَّوْمِ | heure du coucher | n | A2 | mawʿid an-nawm | - | مَوْعِدُ النَّوْمِ عِنْدَ الْأَطْفَالِ فِي التَّاسِعَةِ لَيْلًا. | L'heure du coucher des enfants est à neuf heures du soir.
+2147 | travail | اِسْتِرَاحَةُ الْغَدَاءِ | pause déjeuner | n | A2 | istirāḥa al-ghadāʾ | - | تَبْدَأُ اِسْتِرَاحَةُ الْغَدَاءِ عِنْدَ الظُّهْرِ. | La pause déjeuner commence à midi.
+2173 | religion | الصَّلَوَاتُ الْخَمْسُ | les cinq prières quotidiennes | n | B1 | aṣ-ṣalawāt al-khams | - | يُؤَدِّي الْمُسْلِمُ الصَّلَوَاتِ الْخَمْسَ كُلَّ يَوْمٍ. | Le musulman accomplit les cinq prières chaque jour.
+2223 | verbes | جَزَّ | tondre, couper (l'herbe) | v | B1 | jazza | يَجُزُّ · جَزٌّ | جَزَّ الْجَارُ الْعُشْبَ فِي الْحَدِيقَةِ. | Le voisin a tondu l'herbe du jardin.
+2626 | verbes | سَدَلَ | baisser, laisser tomber (un rideau) | v | B1 | sadala | يَسْدُلُ · سَدْلٌ | سَدَلَتِ الْأُمُّ السِّتَارَةَ لِتَمْنَعَ الشَّمْسَ. | La mère a tiré le rideau pour bloquer le soleil.
+2610 | maison | سُورُ الْحَدِيقَةِ | mur du jardin | n | A2 | sūr al-ḥadīqa | - | تَسَلَّقَ الْقِطُّ سُورَ الْحَدِيقَةِ. | Le chat a escaladé le mur du jardin.
+2609 | maison | بَوَّابَةُ الْحَدِيقَةِ | portail du jardin | n | A2 | bawwāba al-ḥadīqa | - | اِفْتَحْ بَوَّابَةَ الْحَدِيقَةِ مِنْ فَضْلِكَ. | Ouvre le portail du jardin, s'il te plaît.
+2612 | maison | مَمَرُّ الْحَدِيقَةِ | allée du jardin | n | A2 | mamarr al-ḥadīqa | - | يُؤَدِّي مَمَرُّ الْحَدِيقَةِ إِلَى بَابِ الْبَيْتِ. | L'allée du jardin mène à la porte de la maison.
+2298 | maison | حَدِيقَةٌ خَلْفِيَّةٌ | jardin de derrière | n | A2 | ḥadīqa khalfiyya | - | يَلْعَبُ الصِّغَارُ فِي حَدِيقَةٍ خَلْفِيَّةٍ وَاسِعَةٍ. | Les petits jouent dans un vaste jardin de derrière.
+2299 | maison | حَدِيقَةٌ أَمَامِيَّةٌ | jardin de devant | n | B1 | ḥadīqa amāmiyya | - | زَرَعَ الْجَدُّ الْوَرْدَ فِي الْحَدِيقَةِ الْأَمَامِيَّةِ. | Le grand-père a planté des roses dans le jardin de devant.
+2300 | maison | مَمَرُّ السَّيَّارَاتِ | allée (devant la maison) | n | B1 | mamarr as-sayyārāt | - | أَوْقَفَ أَبِي السَّيَّارَةَ فِي مَمَرِّ السَّيَّارَاتِ. | Mon père a garé la voiture dans l'allée.
+2369 | maison | رَفُّ الْكُتُبِ | étagère à livres | n | A2 | raff al-kutub | - | اِشْتَرَى أَبِي رَفَّ الْكُتُبِ مِنَ السُّوقِ. | Mon père a acheté l'étagère à livres au marché.
+2254 | maison | مِصْبَاحُ الْمَكْتَبِ | lampe de bureau | n | A2 | miṣbāḥ al-maktab | - | أَشْعَلْتُ مِصْبَاحَ الْمَكْتَبِ لِأُذَاكِرَ. | J'ai allumé la lampe de bureau pour réviser.
+2255 | maison | فُرْنُ الْمَوْجَاتِ الدَّقِيقَةِ | four à micro-ondes | n | B1 | furn al-mawjāt ad-daqīqa | - | سَخَّنْتُ الْحَسَاءَ فِي فُرْنِ الْمَوْجَاتِ الدَّقِيقَةِ. | J'ai réchauffé la soupe au four à micro-ondes.
+2267 | maison | مِمْسَحَةُ الْأَقْدَامِ | paillasson | n | B1 | mimsaḥa al-aqdām | - | نَمْسَحُ أَحْذِيَتَنَا عَلَى مِمْسَحَةِ الْأَقْدَامِ. | Nous essuyons nos chaussures sur le paillasson.
+2340 | maison | مِشْجَبٌ | porte-manteau, patère | n | B1 | mishjab | مَشَاجِبُ | عَلَّقَ الضَّيْفُ مِعْطَفَهُ عَلَى الْمِشْجَبِ. | L'invité a accroché son manteau au porte-manteau.
+2285 | maison | حَامِلُ الْأَحْذِيَةِ | range-chaussures | n | B1 | ḥāmil al-aḥdhiya | - | يُوجَدُ حَامِلُ الْأَحْذِيَةِ عِنْدَ الْمَدْخَلِ. | Le range-chaussures se trouve à l'entrée.
+2289 | maison | غِطَاءُ الْمِرْحَاضِ | abattant des toilettes | n | B1 | ghiṭāʾ al-mirḥāḍ | - | غِطَاءُ الْمِرْحَاضِ مَكْسُورٌ. | L'abattant des toilettes est cassé.
+2290 | maison | خِزَانَةُ الْحَمَّامِ | armoire de toilette | n | B1 | khizāna al-ḥammām | - | وَضَعْتُ الْأَدْوِيَةَ فِي خِزَانَةِ الْحَمَّامِ. | J'ai mis les médicaments dans l'armoire de la salle de bain.
+2263 | maison | بَلَاطَةٌ | carreau, dalle | n | B1 | balāṭa | بَلَاطَاتٌ | اِنْكَسَرَتْ بَلَاطَةٌ فِي أَرْضِ الْمَطْبَخِ. | Un carreau s'est cassé dans le sol de la cuisine.
+2317 | adjectifs | مَفْرُوشٌ | meublé | adj | B1 | mafrūsh | مَفْرُوشَةٌ | اِسْتَأْجَرْنَا شَقَّةً مَفْرُوشَةً لِمُدَّةِ شَهْرٍ. | Nous avons loué un appartement meublé pour un mois.
+2318 | maison | غَيْرُ مَفْرُوشٍ | non meublé | expr | B1 | ghayr mafrūsh | - | نَبْحَثُ عَنْ شَقَّةٍ غَيْرِ مَفْرُوشَةٍ. | Nous cherchons un appartement non meublé.
+2366 | maison | شَالِيهٌ | chalet de vacances | n | B1 | shālīh | شَالِيهَاتٌ | قَضَيْنَا الْعُطْلَةَ فِي شَالِيهٍ عَلَى الْبَحْرِ. | Nous avons passé les vacances dans un chalet au bord de la mer.
+2378 | manger-boire | أَدَوَاتُ الْمَائِدَةِ | couverts, ustensiles de table | n | B2 | adawāt al-māʾida | - | غَسَلَتِ الْجَدَّةُ أَدَوَاتِ الْمَائِدَةِ. | La grand-mère a lavé les couverts.
+2441 | manger-boire | مِلْعَقَةٌ خَشَبِيَّةٌ | cuillère en bois | n | A2 | milʿaqa khashabiyya | - | تُحَرِّكُ الْجَدَّةُ الْحَسَاءَ بِمِلْعَقَةٍ خَشَبِيَّةٍ. | La grand-mère remue la soupe avec une cuillère en bois.
+2442 | manger-boire | فَتَّاحَةُ الْعُلَبِ | ouvre-boîte | n | A2 | fattāḥa al-ʿulab | - | أَحْتَاجُ إِلَى فَتَّاحَةِ الْعُلَبِ لِفَتْحِ الْفُولِ. | J'ai besoin d'un ouvre-boîte pour ouvrir les fèves.
+2443 | manger-boire | فَتَّاحَةُ الزُّجَاجَاتِ | décapsuleur | n | A2 | fattāḥa az-zujājāt | - | فَتَّاحَةُ الزُّجَاجَاتِ فِي دُرْجِ الْمَطْبَخِ. | Le décapsuleur est dans le tiroir de la cuisine.
+2444 | manger-boire | وَرَقُ الْمَطْبَخِ | essuie-tout | n | A2 | waraq al-maṭbakh | - | نَشَّفْتُ الْمَاءَ بِوَرَقِ الْمَطْبَخِ. | J'ai épongé l'eau avec de l'essuie-tout.
+2446 | manger-boire | وَرَقُ الْأَلُومِنْيُومِ | papier d'aluminium | n | A2 | waraq al-alūminyūm | - | لَفَّتِ الْأُمُّ الْخُبْزَ بِوَرَقِ الْأَلُومِنْيُومِ. | La mère a enveloppé le pain dans du papier d'aluminium.
+2452 | manger-boire | كُوبٌ مُدَرَّجٌ | verre doseur | n | B1 | kūb mudarraj | - | قَاسَتِ الْأُمُّ الدَّقِيقَ بِكُوبٍ مُدَرَّجٍ. | La mère a mesuré la farine avec un verre doseur.
+2459 | manger-boire | طَبَقُ الزُّبْدَةِ | beurrier | n | B1 | ṭabaq az-zubda | - | طَبَقُ الزُّبْدَةِ عَلَى الْمَائِدَةِ. | Le beurrier est sur la table.
+2466 | manger-boire | قِدْرُ الضَّغْطِ | autocuiseur, cocotte-minute | n | B1 | qidr aḍ-ḍaghṭ | قُدُورُ الضَّغْطِ | تَطْبُخُ الْجَدَّةُ اللَّحْمَ فِي قِدْرِ الضَّغْطِ. | La grand-mère cuit la viande à l'autocuiseur.
+2469 | manger-boire | صِينِيَّةُ الْفُرْنِ | plat à rôtir | n | B1 | ṣīniyya al-furn | - | وَضَعَتِ الْأُمُّ الدَّجَاجَ فِي صِينِيَّةِ الْفُرْنِ. | La mère a mis le poulet dans le plat à rôtir.
+2481 | manger-boire | ثِرْمُوسٌ | thermos, bouteille isotherme | n | B1 | thirmūs | - | حَمَلْنَا ثِرْمُوسَ الشَّايِ إِلَى الْمُتَنَزَّهِ. | Nous avons emporté le thermos de thé au parc.
+2501 | maison | إِطَارُ الْبَابِ | encadrement de porte | n | B1 | iṭār al-bāb | - | طَلَى النَّجَّارُ إِطَارَ الْبَابِ بِاللَّوْنِ الْأَبْيَضِ. | Le menuisier a peint l'encadrement de la porte en blanc.
+2502 | maison | إِطَارُ النَّافِذَةِ | châssis de fenêtre | n | B1 | iṭār an-nāfidha | - | إِطَارُ النَّافِذَةِ مَصْنُوعٌ مِنَ الْأَلُومِنْيُومِ. | Le châssis de la fenêtre est en aluminium.
+2524 | maison | غِرَاءٌ | colle forte | n | B2 | ghirāʾ | - | أَلْصَقَ النَّجَّارُ الْقِطْعَتَيْنِ بِالْغِرَاءِ. | Le menuisier a collé les deux pièces avec de la colle forte.
+2528 | maison | عُلْبَةُ طِلَاءٍ | pot de peinture | n | B1 | ʿulba ṭilāʾ | - | فَتَحَ الصَّبَّاغُ عُلْبَةَ طِلَاءٍ جَدِيدَةً. | Le peintre a ouvert un nouveau pot de peinture.
++ | maison | طِلَاءٌ | peinture (pour les murs), enduit | n | B1 | ṭilāʾ | أَطْلِيَةٌ | اِخْتَرْنَا طِلَاءً أَبْيَضَ لِلْجُدْرَانِ. | Nous avons choisi une peinture blanche pour les murs.
+2533 | maison | أَرْضِيَّةٌ خَشَبِيَّةٌ | parquet | n | B2 | arḍiyya khashabiyya | - | تَلْمَعُ الْأَرْضِيَّةُ الْخَشَبِيَّةُ بَعْدَ التَّنْظِيفِ. | Le parquet brille après le nettoyage.
+2515 | maison | مِطْرَقَةٌ خَشَبِيَّةٌ | maillet | n | B2 | miṭraqa khashabiyya | - | طَرَقَ النَّجَّارُ الْوَتَدَ بِمِطْرَقَةٍ خَشَبِيَّةٍ. | Le menuisier a frappé le piquet avec un maillet.
+2517 | maison | مِنْشَارُ الْمَعَادِنِ | scie à métaux | n | B2 | minshār al-maʿādin | - | قَطَعَ الْحَدَّادُ الْقُضْبَانَ بِمِنْشَارِ الْمَعَادِنِ. | Le forgeron a coupé les barres avec une scie à métaux.
+2546 | nature | مُبِيدُ الْأَعْشَابِ | désherbant | n | B2 | mubīd al-aʿshāb | - | اِسْتَعْمَلَ الْمُزَارِعُ مُبِيدَ الْأَعْشَابِ فِي الْحَقْلِ. | L'agriculteur a utilisé du désherbant dans le champ.
+2337 | nature | حَوْضُ الزُّهُورِ | parterre de fleurs, jardinière | n | B1 | ḥawḍ az-zuhūr | - | زَرَعَتِ الْأُخْتُ الْوَرْدَ فِي حَوْضِ الزُّهُورِ. | La sœur a planté des roses dans le parterre de fleurs.
+2558 | maison | قَاطِعُ الدَّارَةِ | disjoncteur | n | B2 | qāṭiʿ ad-dāra | - | أَعَادَ الْكَهْرَبَائِيُّ تَشْغِيلَ قَاطِعِ الدَّارَةِ. | L'électricien a remis le disjoncteur en marche.
+2570 | maison | ضَوْءُ الشُّمُوعِ | lueur des bougies | n | B2 | ḍawʾ ash-shumūʿ | - | تَنَاوَلْنَا الْعَشَاءَ عَلَى ضَوْءِ الشُّمُوعِ. | Nous avons dîné à la lueur des bougies.
+2580 | maison | مِصْبَاحٌ لَيْلِيٌّ | veilleuse | n | B1 | miṣbāḥ laylī | - | تَضَعُ الْأُمُّ مِصْبَاحًا لَيْلِيًّا فِي غُرْفَةِ الطِّفْلِ. | La mère met une veilleuse dans la chambre de l'enfant.
+2582 | maison | مَطْبَخٌ مَفْتُوحٌ | cuisine ouverte | n | B1 | maṭbakh maftūḥ | - | يَتَّصِلُ الْمَطْبَخُ الْمَفْتُوحُ بِغُرْفَةِ الْجُلُوسِ. | La cuisine ouverte donne sur le salon.
+2583 | maison | مَطْبَخٌ مُجَهَّزٌ | cuisine équipée | n | B1 | maṭbakh mujahhaz | - | فِي الشَّقَّةِ مَطْبَخٌ مُجَهَّزٌ بِكُلِّ شَيْءٍ. | Dans l'appartement, il y a une cuisine entièrement équipée.
+2587 | maison | غُرْفَةُ مَلَابِسَ | dressing | n | B1 | ghurfa malābis | - | تَحْتَوِي غُرْفَةُ النَّوْمِ عَلَى غُرْفَةِ مَلَابِسَ صَغِيرَةٍ. | La chambre comporte un petit dressing.
+2589 | maison | حَدِيقَةٌ عَلَى السَّطْحِ | jardin sur le toit | n | B2 | ḥadīqa ʿalā as-saṭḥ | - | زَرَعُوا الْخُضْرَوَاتِ فِي حَدِيقَةٍ عَلَى السَّطْحِ. | Ils ont planté des légumes dans un jardin sur le toit.
+2602 | maison | سَطْحٌ مُسَطَّحٌ | toit plat | n | B1 | saṭḥ musaṭṭaḥ | - | كَثِيرٌ مِنَ الْبُيُوتِ لَهَا سَطْحٌ مُسَطَّحٌ. | Beaucoup de maisons ont un toit plat.
+2619 | maison | بِئْرُ الْمِصْعَدِ | cage d'ascenseur | n | C1 | biʾr al-miṣʿad | - | يَمُرُّ الْكَابِلُ دَاخِلَ بِئْرِ الْمِصْعَدِ. | Le câble passe à l'intérieur de la cage d'ascenseur.
+2621 | maison | مَظَلَّةُ الدَّرَّاجَاتِ | abri à vélos | n | B1 | maẓalla ad-darrājāt | - | أَوْقَفَ الْوَلَدُ دَرَّاجَتَهُ تَحْتَ مَظَلَّةِ الدَّرَّاجَاتِ. | Le garçon a rangé son vélo sous l'abri à vélos.
+2622 | maison | حَدِيقَةٌ مُشْتَرَكَةٌ | jardin commun | n | B2 | ḥadīqa mushtaraka | - | يَتَقَاسَمُ السُّكَّانُ حَدِيقَةً مُشْتَرَكَةً. | Les habitants partagent un jardin commun.
+2634 | maison | مِقَصُّ التَّقْلِيمِ | sécateur | n | B2 | miqaṣṣ at-taqlīm | - | قَلَّمَ الْبُسْتَانِيُّ الشَّجَرَةَ بِمِقَصِّ التَّقْلِيمِ. | Le jardinier a taillé l'arbre avec un sécateur.
+2240 | maison | جَرَسُ الْبَابِ | sonnette | n | B1 | jaras al-bāb | - | ضَغَطَ الزَّائِرُ عَلَى جَرَسِ الْبَابِ. | Le visiteur a appuyé sur la sonnette.
+2261 | maison | مِفْتَاحُ الضَّوْءِ | interrupteur | n | B1 | miftāḥ aḍ-ḍawʾ | - | ضَغَطْتُ عَلَى مِفْتَاحِ الضَّوْءِ فَأَضَاءَتِ الْغُرْفَةُ. | J'ai appuyé sur l'interrupteur et la pièce s'est éclairée.
+2273 | maison | وَرَقُ الْجُدْرَانِ | papier peint | n | B1 | waraq al-judrān | - | غَيَّرْنَا وَرَقَ الْجُدْرَانِ فِي غُرْفَةِ النَّوْمِ. | Nous avons changé le papier peint de la chambre.
+2283 | maison | طَاوِلَةُ الْقَهْوَةِ | table basse | n | B1 | ṭāwila al-qahwa | - | وَضَعَتِ الْأُمُّ الْأَكْوَابَ عَلَى طَاوِلَةِ الْقَهْوَةِ. | La mère a posé les tasses sur la table basse.
+2253 | maison | مِنْضَدَةُ السَّرِيرِ | table de chevet | n | B1 | minḍada as-sarīr | - | وَضَعْتُ سَاعَتِي عَلَى مِنْضَدَةِ السَّرِيرِ. | J'ai posé ma montre sur la table de chevet.
+2329 | maison | جِهَازُ الْإِنْذَارِ | alarme | n | B1 | jihāz al-indhār | أَجْهِزَةُ الْإِنْذَارِ | رَنَّ جِهَازُ الْإِنْذَارِ فِي اللَّيْلِ. | L'alarme a sonné dans la nuit.
+2655 | maison | إِزَالَةُ الْكِلْسِ | détartrage | n | B2 | izāla al-kils | - | تَحْتَاجُ الْغَسَّالَةُ إِلَى إِزَالَةِ الْكِلْسِ. | La machine à laver a besoin d'être détartrée.
+2715 | maison | تَنْظِيفٌ شَامِلٌ | grand ménage | n | B2 | tanẓīf shāmil | - | قَبْلَ الْعِيدِ نَقُومُ بِتَنْظِيفٍ شَامِلٍ لِلْبَيْتِ. | Avant l'Aïd, nous faisons un grand ménage de la maison.
+2228 | adjectifs | غَارِقٌ فِي النَّوْمِ | profondément endormi | adj | B2 | ghāriq fī an-nawm | - | الطِّفْلُ غَارِقٌ فِي النَّوْمِ. | L'enfant est plongé dans le sommeil.
+2230 | expressions | نَامَ مِلْءَ جَفْنَيْهِ | dormir à poings fermés | expr | B2 | nāma milʾa jafnayhi | - | نَامَ الْمُسَافِرُ مِلْءَ جَفْنَيْهِ بَعْدَ الرِّحْلَةِ. | Le voyageur a dormi à poings fermés après le voyage.
+2185 | maison | تَسْرِيحُ الشَّعْرِ | se coiffer, coiffure | expr | A2 | tasrīḥ ash-shaʿr | - | تَسْرِيحُ الشَّعْرِ يَأْخُذُ مِنْهَا وَقْتًا طَوِيلًا. | Se coiffer lui prend beaucoup de temps.
+2179 | maison | قَصُّ الشَّعْرِ | se faire couper les cheveux | expr | A2 | qaṣṣ ash-shaʿr | - | يَذْهَبُ أَبِي إِلَى الْحَلَّاقِ لِقَصِّ الشَّعْرِ. | Mon père va chez le coiffeur pour se faire couper les cheveux.
+2184 | maison | خَلْعُ الْمَلَابِسِ | se déshabiller | expr | A2 | khalʿ al-malābis | - | بَعْدَ خَلْعِ الْمَلَابِسِ دَخَلَ الْحَمَّامَ. | Après s'être déshabillé, il est entré dans la salle de bain.
+2201 | maison | مُغَادَرَةُ الْبَيْتِ | quitter la maison | expr | A2 | mughādara al-bayt | - | مُغَادَرَةُ الْبَيْتِ مُبَكِّرًا تُجَنِّبُنَا الزِّحَامَ. | Quitter la maison tôt nous évite les embouteillages.
+2143 | voyage | رُكُوبُ الْحَافِلَةِ | prendre le bus | expr | A2 | rukūb al-ḥāfila | - | أُفَضِّلُ رُكُوبَ الْحَافِلَةِ عَلَى السَّيَّارَةِ. | Je préfère prendre le bus plutôt que la voiture.
+2202 | achats | شَحْنُ الرَّصِيدِ | recharger (un compte, un forfait) | expr | B1 | shaḥn ar-raṣīd | - | نَسِيتُ شَحْنَ الرَّصِيدِ فِي هَاتِفِي. | J'ai oublié de recharger mon forfait de téléphone.
+2135 | famille | قَضَاءُ الْوَقْتِ مَعًا | passer du temps ensemble | expr | B1 | qaḍāʾ al-waqt maʿā | - | نُحِبُّ قَضَاءَ الْوَقْتِ مَعًا فِي نِهَايَةِ الْأُسْبُوعِ. | Nous aimons passer du temps ensemble le week-end.
+2164 | famille | اِصْطِحَابُ الْأَطْفَالِ | accompagner les enfants, aller les chercher | expr | B1 | iṣṭiḥāb al-aṭfāl | - | يَتَوَلَّى الْأَبُ اِصْطِحَابَ الْأَطْفَالِ مِنَ الْمَدْرَسَةِ. | Le père se charge d'aller chercher les enfants à l'école.
+2884 | vetements | سُتْرَةٌ رِيَاضِيَّةٌ | sweat-shirt, veste de sport | n | A2 | sutra riyāḍiyya | - | لَبِسَ اللَّاعِبُ سُتْرَةً رِيَاضِيَّةً قَبْلَ التَّمْرِينِ. | Le joueur a mis un sweat avant l'entraînement.
+2034 | sante | مِبْضَعٌ | bistouri | n | C2 | mibḍaʿ | مَبَاضِعُ | شَقَّ الْجَرَّاحُ الْجِلْدَ بِالْمِبْضَعِ. | Le chirurgien a incisé la peau avec le bistouri.
+2192 | achats | مُشْتَرَيَاتٌ | achats, courses | n | A2 | mushtarayāt | - | حَمَلَتِ الْأُمُّ الْمُشْتَرَيَاتِ إِلَى الْبَيْتِ. | La mère a porté les courses à la maison.
+2169 | verbes-plus | تَزَيَّنَ | se parer, se maquiller | v | A2 | tazayyana | يَتَزَيَّنُ · تَزَيُّنٌ | تَزَيَّنَتِ الْعَرُوسُ قَبْلَ الْحَفْلَةِ. | La mariée s'est maquillée avant la fête.
+2425 | maison | فَخَّارٌ | poterie, terre cuite | n | C1 | fakhkhār | - | شَرِبْنَا الْمَاءَ مِنْ جَرَّةٍ مِنَ الْفَخَّارِ. | Nous avons bu l'eau d'une jarre en terre cuite.
+2364 | maison | كُوخٌ | hutte, cabane | n | B1 | kūkh | أَكْوَاخٌ | يَعِيشُ الرَّاعِي فِي كُوخٍ صَغِيرٍ قُرْبَ الْجَبَلِ. | Le berger vit dans une petite cabane près de la montagne.
+2372 | maison | بُرْغِيٌّ | vis | n | B1 | burghī | بَرَاغِيُّ | شَدَّ النَّجَّارُ الْبُرْغِيَّ بِمِفَكٍّ. | Le menuisier a serré la vis avec un tournevis.
+2520 | maison | كَمَّاشَةٌ | pince, tenailles | n | B2 | kammāsha | كَمَّاشَاتٌ | شَدَّ الْعَامِلُ السِّلْكَ بِالْكَمَّاشَةِ. | L'ouvrier a serré le fil avec la pince.
+2519 | maison | مِشْرَطٌ | cutter, scalpel | n | B2 | mishraṭ | مَشَارِطُ | قَطَعَ الْخَيَّاطُ الْوَرَقَ بِمِشْرَطٍ حَادٍّ. | Le tailleur a coupé le papier avec un cutter tranchant.
+2521 | maison | صَامُولَةٌ | écrou | n | B2 | ṣāmūla | صَوَامِيلُ | شَدَّ الْمِيكَانِيكِيُّ الصَّامُولَةَ بِالْمِفْتَاحِ. | Le mécanicien a serré l'écrou avec la clé.
+2536 | maison | سَقِيفَةٌ | hangar, appentis | n | B2 | saqīfa | سَقَائِفُ | وَضَعَ الْفَلَّاحُ الْمِحْرَاثَ فِي السَّقِيفَةِ. | Le paysan a mis la charrue dans le hangar.
+2545 | nature | تُرْبَةٌ | terre, sol (cultivable) | n | B1 | turba | تُرَبٌ | اِمْلَأِ الْأَصِيصَ بِتُرْبَةٍ خَصْبَةٍ. | Remplis le pot de terre fertile.
+2543 | maison | أَصِيصٌ | pot de fleurs | n | A2 | aṣīṣ | - | زَرَعَتِ الْجَدَّةُ النَّعْنَاعَ فِي أَصِيصٍ. | La grand-mère a planté de la menthe dans un pot.
++ | manger-boire | مِهْرَاسٌ | mortier | n | B2 | mihrās | مَهَارِيسُ | دَقَّتِ الْجَدَّةُ الثُّومَ فِي الْمِهْرَاسِ. | La grand-mère a pilé l'ail dans le mortier.
+2458 | manger-boire | مِطْحَنَةٌ | moulin | n | B1 | miṭḥana | مَطَاحِنُ | طَحَنَ الْجَدُّ الْقَمْحَ فِي الْمِطْحَنَةِ. | Le grand-père a moulu le blé au moulin.
+2449 | manger-boire | سُكَّرِيَّةٌ | sucrier | n | B1 | sukkariyya | سُكَّرِيَّاتٌ | وَضَعَتِ الْجَدَّةُ السُّكَّرِيَّةَ عَلَى الصِّينِيَّةِ. | La grand-mère a posé le sucrier sur le plateau.
+2491 | manger-boire | طَقْمُ الشَّايِ | service à thé | n | B1 | ṭaqm ash-shāy | - | أَهْدَتْنِي جَدَّتِي طَقْمَ شَايٍ جَمِيلًا. | Ma grand-mère m'a offert un joli service à thé.
+2492 | manger-boire | طَقْمُ الْمَائِدَةِ | service de table | n | B1 | ṭaqm al-māʾida | - | اِشْتَرَى الْعَرِيسَانِ طَقْمَ الْمَائِدَةِ لِبَيْتِهِمَا. | Les mariés ont acheté le service de table pour leur maison.
+2497 | maison | حَامِلُ الْمَنَاشِفِ | porte-serviettes | n | B1 | ḥāmil al-manāshif | - | عَلَّقْتُ الْمِنْشَفَةَ عَلَى حَامِلِ الْمَنَاشِفِ. | J'ai accroché la serviette au porte-serviettes.
+2496 | maison | سَجَّادَةُ الْحَمَّامِ | tapis de bain | n | A2 | sajjāda al-ḥammām | - | وَقَفَ الطِّفْلُ عَلَى سَجَّادَةِ الْحَمَّامِ. | L'enfant s'est tenu sur le tapis de bain.
+2484 | manger-boire | قُفَّازُ الْفُرْنِ | gant de four | n | A2 | quffāz al-furn | - | لَبِسَتِ الْأُمُّ قُفَّازَ الْفُرْنِ لِتُخْرِجَ الْخُبْزَ. | La mère a mis le gant de four pour sortir le pain.
+2503 | maison | مِرْوَحَةٌ سَقْفِيَّةٌ | ventilateur de plafond | n | B1 | mirwaḥa saqfiyya | - | تَدُورُ الْمِرْوَحَةُ السَّقْفِيَّةُ طَوَالَ اللَّيْلِ. | Le ventilateur de plafond tourne toute la nuit.
+2620 | maison | بَابٌ مُنْزَلِقٌ | porte coulissante | n | B1 | bāb munzaliq | - | يُفْتَحُ الْبَابُ الْمُنْزَلِقُ بِسُهُولَةٍ. | La porte coulissante s'ouvre facilement.
+2606 | maison | بَابٌ زُجَاجِيٌّ | porte vitrée | n | B2 | bāb zujājī | - | يُؤَدِّي الْبَابُ الزُّجَاجِيُّ إِلَى الشُّرْفَةِ. | La porte vitrée donne sur le balcon.
+2611 | maison | سِيَاجٌ | clôture, haie | n | B2 | siyāj | سِيَاجَاتٌ | بَنَى الْفَلَّاحُ سِيَاجًا حَوْلَ الْحَقْلِ. | Le paysan a construit une clôture autour du champ.
+2624 | maison | بَيْتُ الْعَنْكَبُوتِ | toile d'araignée | n | B2 | bayt al-ʿankabūt | بُيُوتُ الْعَنْكَبُوتِ | ظَهَرَ بَيْتُ الْعَنْكَبُوتِ فِي زَاوِيَةِ الْغُرْفَةِ. | Une toile d'araignée est apparue dans un coin de la pièce.
+2417 | maison | بِئْرُ السُّلَّمِ | cage d'escalier | n | C1 | biʾr as-sullam | - | يُضِيءُ الْمِصْبَاحُ بِئْرَ السُّلَّمِ لَيْلًا. | Une lampe éclaire la cage d'escalier la nuit.
+2597 | maison | جِدَارٌ حَامِلٌ | mur porteur | n | C1 | jidār ḥāmil | - | لَا يَجُوزُ هَدْمُ الْجِدَارِ الْحَامِلِ. | Il est interdit de démolir le mur porteur.
+2557 | maison | سَكَنٌ | logement, habitation | n | B1 | sakan | - | تُوَفِّرُ الدَّوْلَةُ سَكَنًا لِلْأُسَرِ الْفَقِيرَةِ. | L'État fournit un logement aux familles pauvres.
+2554 | economie | وَكَالَةٌ عَقَارِيَّةٌ | agence immobilière | n | B2 | wakāla ʿaqāriyya | - | زُرْنَا وَكَالَةً عَقَارِيَّةً لِنَبْحَثَ عَنْ شَقَّةٍ. | Nous avons visité une agence immobilière pour chercher un appartement.
+2535 | maison | عَيْنٌ سِحْرِيَّةٌ | judas | n | B2 | ʿayn siḥriyya | - | نَظَرْتُ مِنَ الْعَيْنِ السِّحْرِيَّةِ قَبْلَ فَتْحِ الْبَابِ. | J'ai regardé par le judas avant d'ouvrir la porte.
+2429 | maison | ثَقْبُ الْمِفْتَاحِ | trou de serrure | n | B2 | thaqb al-miftāḥ | - | اِنْسَدَّ ثَقْبُ الْمِفْتَاحِ بِالْغُبَارِ. | Le trou de la serrure s'est bouché de poussière.
+2402 | maison | فُوَّهَةٌ | bec, goulot, orifice | n | B2 | fuwwaha | فُوَّهَاتٌ | صَبَّتِ الْأُمُّ الْمَاءَ مِنْ فُوَّهَةِ الْإِبْرِيقِ. | La mère a versé l'eau par le bec de la cruche.
+2488 | maison | عُودُ ثِقَابٍ | allumette | n | B1 | ʿūd thiqāb | أَعْوَادُ ثِقَابٍ | أَشْعَلَ الْأَبُ الشَّمْعَةَ بِعُودِ ثِقَابٍ. | Le père a allumé la bougie avec une allumette.
+2293 | maison | غُرْفَةُ الضُّيُوفِ | chambre d'amis, pièce des invités | n | B1 | ghurfa aḍ-ḍuyūf | - | نَامَ عَمِّي فِي غُرْفَةِ الضُّيُوفِ. | Mon oncle a dormi dans la chambre d'amis.
+2305 | maison | غِلَافُ الْوِسَادَةِ | taie d'oreiller | n | B1 | ghilāf al-wisāda | - | غَسَلْتُ غِلَافَ الْوِسَادَةِ. | J'ai lavé la taie d'oreiller.
+2347 | maison | كُرْسِيٌّ هَزَّازٌ | fauteuil à bascule | n | B1 | kursī hazzāz | - | تَجْلِسُ الْجَدَّةُ عَلَى كُرْسِيٍّ هَزَّازٍ. | La grand-mère s'assoit sur un fauteuil à bascule.
+2338 | maison | حَبْلُ الْغَسِيلِ | corde à linge | n | B1 | ḥabl al-ghasīl | - | نَشَرَتِ الْأُمُّ الثِّيَابَ عَلَى حَبْلِ الْغَسِيلِ. | La mère a étendu les vêtements sur la corde à linge.
+2331 | maison | تَخْزِينٌ | stockage, rangement | n | B1 | takhzīn | - | يَحْتَاجُ الطَّعَامُ إِلَى تَخْزِينٍ جَيِّدٍ. | La nourriture a besoin d'un bon stockage.
+2333 | maison | مُؤْنَةٌ | provisions | n | B2 | muʾna | مُؤَنٌ | اِدَّخَرَتِ الْأُسْرَةُ مُؤْنَةَ الشِّتَاءِ. | La famille a mis de côté les provisions d'hiver.
++ | maison | دُشٌّ | douche | n | A2 | dushsh | دُشَّاتٌ | فِي الْحَمَّامِ دُشٌّ بِالْمَاءِ السَّاخِنِ. | Dans la salle de bain, il y a une douche à l'eau chaude.
+2495 | maison | سِتَارَةُ الدُّشِّ | rideau de douche | n | A2 | sitāra ad-dushsh | - | سِتَارَةُ الدُّشِّ مُبَلَّلَةٌ. | Le rideau de douche est mouillé.
++ | medias | شَاحِنٌ | chargeur | n | A2 | shāḥin | شَوَاحِنُ | نَسِيتُ الشَّاحِنَ فِي الْمَكْتَبِ. | J'ai oublié le chargeur au bureau.
+2158 | adjectifs | نَعْسَانُ | somnolent, qui a sommeil | adj | A2 | naʿsān | نَعْسَى · نَعَاسَى | الطِّفْلُ نَعْسَانُ بَعْدَ الْغَدَاءِ. | L'enfant a sommeil après le déjeuner.
+2246 | maison | الطَّابِقُ الْأَوَّلُ | premier étage | n | A2 | aṭ-ṭābiq al-awwal | - | غُرَفُ النَّوْمِ فِي الطَّابِقِ الْأَوَّلِ. | Les chambres à coucher sont au premier étage.
+2275 | maison | جِهَازٌ مَنْزِلِيٌّ | appareil électroménager | n | B2 | jihāz manzilī | أَجْهِزَةٌ مَنْزِلِيَّةٌ | هٰذَا الْجِهَازُ الْمَنْزِلِيُّ يُوَفِّرُ الْكَهْرَبَاءَ. | Cet appareil ménager économise l'électricité.
+2279 | maison | عَتَبَةُ النَّافِذَةِ | rebord de fenêtre | n | B2 | ʿataba an-nāfidha | - | وَضَعَتِ الْجَدَّةُ الزَّهْرَةَ عَلَى عَتَبَةِ النَّافِذَةِ. | La grand-mère a posé la fleur sur le rebord de la fenêtre.
+2322 | maison | عَتَبَةُ الْبَابِ | pas de la porte | n | B2 | ʿataba al-bāb | - | جَلَسَ الْقِطُّ عَلَى عَتَبَةِ الْبَابِ. | Le chat s'est assis sur le pas de la porte.
+2282 | maison | طَاوِلَةُ الزِّينَةِ | coiffeuse | n | B2 | ṭāwila az-zīna | - | تَجْلِسُ الْعَرُوسُ أَمَامَ طَاوِلَةِ الزِّينَةِ. | La mariée s'assoit devant la coiffeuse.
+2291 | maison | سَطْحُ الْعَمَلِ | plan de travail | n | B2 | saṭḥ al-ʿamal | - | نَظَّفَ الطَّبَّاخُ سَطْحَ الْعَمَلِ. | Le cuisinier a nettoyé le plan de travail.
+2294 | maison | غُرْفَةُ الْغَسِيلِ | buanderie | n | B2 | ghurfa al-ghasīl | - | تُوجَدُ الْغَسَّالَةُ فِي غُرْفَةِ الْغَسِيلِ. | La machine à laver est dans la buanderie.
+2316 | metiers | عَامِلُ صِيَانَةٍ | homme à tout faire, agent d'entretien | n | B2 | ʿāmil ṣiyāna | - | اِسْتَدْعَيْنَا عَامِلَ صِيَانَةٍ لِإِصْلَاحِ الْبَابِ. | Nous avons appelé un agent d'entretien pour réparer la porte.
+2321 | maison | تَدْبِيرُ الْمَنْزِلِ | tenue de la maison, économie domestique | n | B2 | tadbīr al-manzil | - | تُتْقِنُ جَدَّتِي تَدْبِيرَ الْمَنْزِلِ. | Ma grand-mère maîtrise la tenue de la maison.
+2335 | maison | حَدِيقَةٌ شِتَوِيَّةٌ | véranda, jardin d'hiver | n | B2 | ḥadīqa shitawiyya | - | نَشْرَبُ الشَّايَ فِي الْحَدِيقَةِ الشِّتَوِيَّةِ. | Nous buvons le thé dans la véranda.
+2361 | maison | بَيْتٌ عَائِمٌ | péniche aménagée | n | B2 | bayt ʿāʾim | - | يَسْكُنُ الصَّيَّادُ فِي بَيْتٍ عَائِمٍ عَلَى النَّهْرِ. | Le pêcheur habite dans une maison flottante sur le fleuve.
+2404 | maison | زُجَاجُ النَّافِذَةِ | vitre de fenêtre | n | B2 | zujāj an-nāfidha | - | اِنْكَسَرَ زُجَاجُ النَّافِذَةِ بِسَبَبِ الْكُرَةِ. | La vitre de la fenêtre s'est brisée à cause du ballon.
+2409 | maison | مُوَزِّعٌ | distributeur | n | B2 | muwazziʿ | مُوَزِّعَاتٌ | يُوجَدُ مُوَزِّعُ الْمَاءِ فِي الرَّدْهَةِ. | Le distributeur d'eau se trouve dans le hall d'entrée.
+2423 | manger-boire | كَسَّارَةُ الْمُكَسَّرَاتِ | casse-noix | n | B2 | kassāra al-mukassarāt | - | كَسَرَ الطِّفْلُ الْجَوْزَ بِكَسَّارَةِ الْمُكَسَّرَاتِ. | L'enfant a cassé les noix avec le casse-noix.
+2431 | manger-boire | عُودُ أَسْنَانٍ | cure-dent | n | B2 | ʿūd asnān | أَعْوَادُ أَسْنَانٍ | تُوجَدُ أَعْوَادُ أَسْنَانٍ عَلَى الْمَائِدَةِ. | Il y a des cure-dents sur la table.
+2478 | manger-boire | قَالَبُ الثَّلْجِ | bac à glaçons | n | B1 | qālab ath-thalj | - | مَلَأْتُ قَالَبَ الثَّلْجِ بِالْمَاءِ. | J'ai rempli le bac à glaçons d'eau.
+2451 | manger-boire | قَالَبٌ | moule | n | B1 | qālab | قَوَالِبُ | صَبَّ الْحَلْوَانِيُّ الْعَجِينَ فِي قَالَبٍ. | Le pâtissier a versé la pâte dans un moule.
+2479 | manger-boire | كِيسُ التَّجْمِيدِ | sac de congélation | n | B1 | kīs at-tajmīd | - | وَضَعْتُ اللَّحْمَ فِي كِيسِ التَّجْمِيدِ. | J'ai mis la viande dans le sac de congélation.
+2485 | manger-boire | حَامِلُ الصُّحُونِ | égouttoir à vaisselle, support à assiettes | n | B1 | ḥāmil aṣ-ṣuḥūn | - | رَتَّبَتِ الْأُمُّ الْأَطْبَاقَ عَلَى حَامِلِ الصُّحُونِ. | La mère a rangé les assiettes sur l'égouttoir.
+2489 | manger-boire | مِطْحَنَةُ الْفُلْفُلِ | moulin à poivre, poivrière | n | B1 | miṭḥana al-fulful | - | مِطْحَنَةُ الْفُلْفُلِ بِجَانِبِ الْمِمْلَحَةِ. | Le moulin à poivre est à côté de la salière.
+2499 | maison | كِيسُ الْمَاءِ السَّاخِنِ | bouillotte | n | B1 | kīs al-māʾ as-sākhin | - | وَضَعَتِ الْجَدَّةُ كِيسَ الْمَاءِ السَّاخِنِ عَلَى قَدَمَيْهَا. | La grand-mère a posé la bouillotte sur ses pieds.
+2510 | maison | تَحْسِينَاتٌ مَنْزِلِيَّةٌ | travaux d'aménagement | n | B2 | taḥsīnāt manziliyya | - | تَشْمَلُ التَّحْسِينَاتُ الْمَنْزِلِيَّةُ طِلَاءَ الْجُدْرَانِ. | Les travaux d'aménagement comprennent la peinture des murs.
+2512 | maison | أَثَاثٌ جَاهِزٌ لِلتَّرْكِيبِ | meubles en kit | n | B2 | athāth jāhiz lit-tarkīb | - | اِشْتَرَيْنَا أَثَاثًا جَاهِزًا لِلتَّرْكِيبِ. | Nous avons acheté des meubles à monter soi-même.
+2518 | maison | مِطْوَاةٌ | canif | n | B1 | miṭwā | مَطَاوٍ | قَشَّرَ الْجَدُّ التُّفَّاحَةَ بِمِطْوَاةٍ. | Le grand-père a épluché la pomme avec un canif.
+2530 | maison | طِلَاءٌ لَامِعٌ | peinture brillante | n | B2 | ṭilāʾ lāmiʿ | - | اِخْتَارَ الصَّبَّاغُ طِلَاءً لَامِعًا لِلْبَابِ. | Le peintre a choisi une peinture brillante pour la porte.
+2531 | maison | غِطَاءٌ وَاقٍ | bâche de protection | n | B2 | ghiṭāʾ wāq | - | غَطَّى الْعُمَّالُ الْأَثَاثَ بِغِطَاءٍ وَاقٍ. | Les ouvriers ont couvert les meubles d'une bâche de protection.
+2532 | maison | غِرَاءُ وَرَقِ الْجُدْرَانِ | colle à papier peint | n | B2 | ghirāʾ waraq al-judrān | - | يَحْتَاجُ الْعَامِلُ إِلَى غِرَاءِ وَرَقِ الْجُدْرَانِ. | L'ouvrier a besoin de colle à papier peint.
+2534 | maison | مُشَمَّعٌ | toile cirée, linoléum | n | B2 | mushammaʿ | - | غُطِّيَتْ أَرْضُ الْمَطْبَخِ بِالْمُشَمَّعِ. | Le sol de la cuisine a été recouvert de linoléum.
+2555 | maison | الْبَحْثُ عَنْ سَكَنٍ | recherche de logement | expr | B2 | al-baḥth ʿan sakan | - | الْبَحْثُ عَنْ سَكَنٍ مُنَاسِبٍ يَأْخُذُ وَقْتًا. | La recherche d'un logement convenable prend du temps.
+2574 | manger-boire | مِقْلَاةٌ كَهْرَبَائِيَّةٌ | friteuse | n | B2 | miqlā kahrabāʾiyya | - | تَقْلِي الْأُمُّ الْبَطَاطَا فِي مِقْلَاةٍ كَهْرَبَائِيَّةٍ. | La mère fait frire les pommes de terre dans une friteuse.
+2581 | maison | مَسَاحَةُ الْمَعِيشَةِ | espace de vie | n | B2 | masāḥa al-maʿīsha | - | مَسَاحَةُ الْمَعِيشَةِ فِي الشَّقَّةِ وَاسِعَةٌ. | L'espace de vie de l'appartement est vaste.
+2584 | maison | جَزِيرَةُ الْمَطْبَخِ | îlot central | n | B2 | jazīra al-maṭbakh | - | نَتَنَاوَلُ الْفُطُورَ عِنْدَ جَزِيرَةِ الْمَطْبَخِ. | Nous prenons le petit déjeuner à l'îlot de la cuisine.
+2586 | maison | حَمَّامٌ دَاخِلِيٌّ | salle de bains privée (dans la chambre) | n | B2 | ḥammām dākhilī | - | فِي غُرْفَةِ النَّوْمِ حَمَّامٌ دَاخِلِيٌّ. | La chambre a une salle de bains attenante.
+2588 | maison | شُرْفَةٌ عَلَى السَّطْحِ | toit-terrasse | n | B2 | shurfa ʿalā as-saṭḥ | - | نَجْلِسُ فِي شُرْفَةٍ عَلَى السَّطْحِ مَسَاءً. | Nous nous asseyons le soir sur le toit-terrasse.
+2590 | maison | شَقَّةٌ فِي الطَّابِقِ السُّفْلِيِّ | appartement en sous-sol | n | B2 | shaqqa fī aṭ-ṭābiq as-suflī | - | تَسْكُنُ الْعَائِلَةُ فِي شَقَّةٍ فِي الطَّابِقِ السُّفْلِيِّ. | La famille habite un appartement en sous-sol.
+2594 | maison | بُرْجٌ سَكَنِيٌّ | tour d'habitation | n | B2 | burj sakanī | - | يَقَعُ مَكْتَبِي فِي بُرْجٍ سَكَنِيٍّ عَالٍ. | Mon bureau est dans une haute tour d'habitation.
+2596 | maison | قِطْعَةُ أَرْضٍ | terrain, parcelle | n | B2 | qiṭʿa arḍ | - | اِشْتَرَى الرَّجُلُ قِطْعَةَ أَرْضٍ لِيَبْنِيَ بَيْتًا. | L'homme a acheté un terrain pour construire une maison.
+2598 | maison | جِدَارٌ فَاصِلٌ | cloison | n | B2 | jidār fāṣil | - | بَنَى الْعُمَّالُ جِدَارًا فَاصِلًا بَيْنَ الْغُرْفَتَيْنِ. | Les ouvriers ont construit une cloison entre les deux pièces.
+2604 | maison | نَافِذَةٌ بَارِزَةٌ | fenêtre en saillie, bow-window | n | B2 | nāfidha bāriza | - | فِي الصَّالُونِ نَافِذَةٌ بَارِزَةٌ تُطِلُّ عَلَى الشَّارِعِ. | Dans le salon, une fenêtre en saillie donne sur la rue.
+2613 | maison | بَلَاطَةُ الرَّصْفِ | pavé, dalle | n | B2 | balāṭa ar-raṣf | - | رَفَعَ الْعَامِلُ بَلَاطَةَ الرَّصْفِ. | L'ouvrier a soulevé le pavé.
+2633 | maison | مِجْرَفَةٌ صَغِيرَةٌ | petite pelle (de jardinage) | n | B2 | mijrafa ṣaghīra | - | حَفَرَ الْبُسْتَانِيُّ حُفْرَةً بِمِجْرَفَةٍ صَغِيرَةٍ. | Le jardinier a creusé un trou avec une petite pelle.
+2292 | maison | شَفَّاطُ الْهَوَاءِ | hotte, extracteur d'air | n | C1 | shaffāṭ al-hawāʾ | - | يَشْفُطُ شَفَّاطُ الْهَوَاءِ دُخَانَ الطَّبْخِ. | La hotte aspire la fumée de cuisson.
+2540 | nature | حَدِيقَةٌ صَخْرِيَّةٌ | rocaille | n | C1 | ḥadīqa ṣakhriyya | - | تَنْمُو فِي الْحَدِيقَةِ الصَّخْرِيَّةِ نَبَاتَاتٌ جَبَلِيَّةٌ. | Des plantes de montagne poussent dans la rocaille.
+2694 | maison | مِنْشَفَةُ الْمَطْبَخِ | torchon | n | B1 | minshafa al-maṭbakh | - | جَفَّفَتِ الْأُمُّ الْكُوبَ بِمِنْشَفَةِ الْمَطْبَخِ. | La mère a essuyé le verre avec le torchon.
+2695 | maison | قُفَّازٌ مَطَّاطِيٌّ | gant en caoutchouc | n | B1 | quffāz maṭṭāṭī | - | تَلْبَسُ الْعَامِلَةُ قُفَّازَيْنِ مَطَّاطِيَّيْنِ أَثْنَاءَ التَّنْظِيفِ. | L'ouvrière porte des gants en caoutchouc pendant le nettoyage.
+2708 | maison | مَنَادِيلُ مُبَلَّلَةٌ | lingettes | n | B1 | manādīl muballala | - | أَحْتَفِظُ بِمَنَادِيلَ مُبَلَّلَةٍ فِي الْحَقِيبَةِ. | Je garde des lingettes dans mon sac.
+2718 | maison | أَحْدَثَ فَوْضَى | mettre le désordre | expr | B1 | aḥdatha fawḍā | - | أَحْدَثَ الْأَطْفَالُ فَوْضَى فِي الْغُرْفَةِ. | Les enfants ont mis la pagaille dans la pièce.
+2725 | maison | بَلْسَمُ الشَّعْرِ | après-shampoing | n | B2 | balsam ash-shaʿr | - | تَسْتَعْمِلُ الْبِنْتُ بَلْسَمَ الشَّعْرِ بَعْدَ الشَّامْبُو. | La fille utilise de l'après-shampoing après le shampooing.
+2729 | maison | مُزِيلُ الْعَرَقِ | déodorant | n | B1 | muzīl al-ʿaraq | - | وَضَعَ اللَّاعِبُ مُزِيلَ الْعَرَقِ بَعْدَ التَّمْرِينِ. | Le joueur a mis du déodorant après l'entraînement.
+2736 | maison | لِيفَةُ التَّنْظِيفِ | tampon à récurer | n | B1 | līfa at-tanẓīf | - | فَرَكْتُ الْقِدْرَ بِلِيفَةِ التَّنْظِيفِ. | J'ai frotté la marmite avec le tampon à récurer.
+2738 | maison | غَسُولُ الْفَمِ | bain de bouche | n | B1 | ghasūl al-fam | - | نَصَحَنِي الطَّبِيبُ بِاسْتِعْمَالِ غَسُولِ الْفَمِ. | Le médecin m'a conseillé d'utiliser un bain de bouche.
+2739 | maison | رَغْوَةُ الْحِلَاقَةِ | mousse à raser | n | B1 | raghwa al-ḥilāqa | - | وَضَعَ أَبِي رَغْوَةَ الْحِلَاقَةِ عَلَى وَجْهِهِ. | Mon père a mis de la mousse à raser sur son visage.
+2749 | maison | مُلَيِّنُ الْأَقْمِشَةِ | assouplissant | n | B1 | mulayyin al-aqmisha | - | أَضَفْتُ مُلَيِّنَ الْأَقْمِشَةِ إِلَى الْغَسِيلِ. | J'ai ajouté de l'assouplissant à la lessive.
+2124 | travail | التَّنَقُّلُ الْيَوْمِيُّ إِلَى الْعَمَلِ | faire le trajet domicile-travail | expr | B1 | at-tanaqqul al-yawmī ilā al-ʿamal | - | يَسْتَغْرِقُ التَّنَقُّلُ الْيَوْمِيُّ إِلَى الْعَمَلِ سَاعَةً. | Le trajet quotidien vers le travail prend une heure.
+2222 | maison | تَفْرِيغُ غَسَّالَةِ الصُّحُونِ | vider le lave-vaisselle | expr | A2 | tafrīgh ghassāla aṣ-ṣuḥūn | - | يَتَوَلَّى أَخِي تَفْرِيغَ غَسَّالَةِ الصُّحُونِ صَبَاحًا. | Mon frère se charge de vider le lave-vaisselle le matin.
+2166 | maison | تَعْبِئَةُ غَسَّالَةِ الصُّحُونِ | remplir le lave-vaisselle | expr | B1 | taʿbiʾa ghassāla aṣ-ṣuḥūn | - | تَعْبِئَةُ غَسَّالَةِ الصُّحُونِ تَأْخُذُ خَمْسَ دَقَائِقَ. | Remplir le lave-vaisselle prend cinq minutes.
+2142 | maison | الْعَوْدَةُ إِلَى الْبَيْتِ | rentrer à la maison | expr | A1 | al-ʿawda ilā al-bayt | - | أُحِبُّ الْعَوْدَةَ إِلَى الْبَيْتِ بَعْدَ الْعَمَلِ. | J'aime rentrer à la maison après le travail.
+2127 | maison | الذَّهَابُ إِلَى الْفِرَاشِ | aller se coucher | expr | A1 | adh-dhahāb ilā al-firāsh | - | الذَّهَابُ إِلَى الْفِرَاشِ مُبَكِّرًا عَادَةٌ جَيِّدَةٌ. | Aller se coucher tôt est une bonne habitude.
+2182 | maison | الْبَقَاءُ فِي الْبَيْتِ | rester à la maison | expr | A1 | al-baqāʾ fī al-bayt | - | أُفَضِّلُ الْبَقَاءَ فِي الْبَيْتِ يَوْمَ الْأَحَدِ. | Je préfère rester à la maison le dimanche.
+2180 | religion | الذَّهَابُ إِلَى الْمَسْجِدِ | aller à la mosquée | expr | A1 | adh-dhahāb ilā al-masjid | - | يُحِبُّ جَدِّي الذَّهَابَ إِلَى الْمَسْجِدِ قَبْلَ الْأَذَانِ. | Mon grand-père aime aller à la mosquée avant l'appel à la prière.
+2186 | travail | الذَّهَابُ إِلَى الْعَمَلِ | aller au travail | expr | A1 | adh-dhahāb ilā al-ʿamal | - | الذَّهَابُ إِلَى الْعَمَلِ بِالْقِطَارِ سَرِيعٌ. | Aller au travail en train est rapide.
+2187 | ecole | الذَّهَابُ إِلَى الْمَدْرَسَةِ | aller à l'école | expr | A1 | adh-dhahāb ilā al-madrasa | - | يُحِبُّ الْأَطْفَالُ الذَّهَابَ إِلَى الْمَدْرَسَةِ. | Les enfants aiment aller à l'école.
+2125 | liaison | فِي الْمَوْعِدِ | à l'heure | expr | A2 | fī al-mawʿid | - | وَصَلَ الْقِطَارُ فِي الْمَوْعِدِ. | Le train est arrivé à l'heure.
+2130 | maison | رُوتِينٌ | routine | n | B1 | rūtīn | - | اِعْتَدْتُ رُوتِينًا ثَابِتًا كُلَّ صَبَاحٍ. | Je me suis habitué à une routine fixe chaque matin.
+2183 | maison | زِرُّ الْغَفْوَةِ | bouton de répétition (réveil) | n | B1 | zirr al-ghafwa | - | ضَغَطْتُ عَلَى زِرِّ الْغَفْوَةِ مَرَّتَيْنِ. | J'ai appuyé deux fois sur le bouton de répétition.
+2761 | vetements | سُتْرَةٌ بِقُبَّعَةٍ | sweat à capuche | n | B1 | sutra bi-qubbaʿa | - | لَبِسَ الْوَلَدُ سُتْرَةً بِقُبَّعَةٍ لِأَنَّ الْجَوَّ بَارِدٌ. | Le garçon a mis un sweat à capuche car il fait froid.
+2310 | maison | شَاحِنَةُ نَقْلِ الْأَثَاثِ | camion de déménagement | n | B1 | shāḥina naql al-athāth | - | وَصَلَتْ شَاحِنَةُ نَقْلِ الْأَثَاثِ إِلَى الْعِمَارَةِ. | Le camion de déménagement est arrivé à l'immeuble.
+2635 | nature | حَدِيقَةُ خُضْرَوَاتٍ | potager | n | B1 | ḥadīqa khuḍrawāt | - | يَعْتَنِي جَدِّي بِحَدِيقَةِ خُضْرَوَاتٍ خَلْفَ الْبَيْتِ. | Mon grand-père s'occupe d'un potager derrière la maison.
+2171 | medias | قِرَاءَةُ الْجَرِيدَةِ | lire le journal | expr | A2 | qirāʾa al-jarīda | - | يُحِبُّ جَدِّي قِرَاءَةَ الْجَرِيدَةِ مَعَ الْقَهْوَةِ. | Mon grand-père aime lire le journal avec son café.
+2149 | medias | تَفَقُّدُ الْبَرِيدِ الْإِلِكْتْرُونِيِّ | consulter ses e-mails | expr | A2 | tafaqqud al-barīd al-iliktrūnī | - | أَبْدَأُ يَوْمِي بِتَفَقُّدِ الْبَرِيدِ الْإِلِكْتْرُونِيِّ. | Je commence ma journée en consultant mes e-mails.
+2177 | medias | إِرْسَالُ رِسَالَةٍ بِالْبَرِيدِ | poster une lettre | expr | A2 | irsāl risāla bi-l-barīd | - | أُرِيدُ إِرْسَالَ رِسَالَةٍ بِالْبَرِيدِ إِلَى أُخْتِي. | Je veux envoyer une lettre par la poste à ma sœur.
+2172 | sport | الْخُرُوجُ لِلْجَرْيِ | aller courir | expr | A2 | al-khurūj lil-jary | - | أُحِبُّ الْخُرُوجَ لِلْجَرْيِ بَعْدَ صَلَاةِ الْفَجْرِ. | J'aime aller courir après la prière de l'aube.
+2148 | medias | إِجْرَاءُ مُكَالَمَةٍ هَاتِفِيَّةٍ | passer un coup de fil | expr | A2 | ijrāʾ mukālama hātifiyya | - | أَحْتَاجُ إِلَى إِجْرَاءِ مُكَالَمَةٍ هَاتِفِيَّةٍ قَصِيرَةٍ. | J'ai besoin de passer un bref coup de téléphone.
+2151 | nature | سَقْيُ النَّبَاتَاتِ | arroser les plantes | expr | A2 | saqy an-nabātāt | - | سَقْيُ النَّبَاتَاتِ عَمَلُ أُخْتِي كُلَّ صَبَاحٍ. | Arroser les plantes est la tâche de ma sœur chaque matin.
+2195 | travail | اِسْتِرَاحَةُ الْقَهْوَةِ | pause-café | n | A2 | istirāḥa al-qahwa | - | نَتَحَدَّثُ فِي اِسْتِرَاحَةِ الْقَهْوَةِ عَنِ الْعَمَلِ. | Nous parlons du travail pendant la pause-café.
+2198 | maison | السَّهَرُ إِلَى وَقْتٍ مُتَأَخِّرٍ | veiller tard | expr | A2 | as-sahar ilā waqt mutaʾakhkhir | - | السَّهَرُ إِلَى وَقْتٍ مُتَأَخِّرٍ يُتْعِبُ الْجِسْمَ. | Veiller tard fatigue le corps.
+2162 | maison | النَّوْمُ حَتَّى وَقْتٍ مُتَأَخِّرٍ | faire la grasse matinée | expr | B1 | an-nawm ḥattā waqt mutaʾakhkhir | - | أُحِبُّ النَّوْمَ حَتَّى وَقْتٍ مُتَأَخِّرٍ يَوْمَ الْعُطْلَةِ. | J'aime faire la grasse matinée les jours de congé.
+2336 | maison | جَزَّازَةُ الْعُشْبِ | tondeuse à gazon | n | B1 | jazzāza al-ʿushb | - | دَفَعَ الْجَارُ جَزَّازَةَ الْعُشْبِ فِي الْحَدِيقَةِ. | Le voisin a poussé la tondeuse à gazon dans le jardin.
+2573 | maison | سِلْكُ تَمْدِيدٍ | rallonge électrique | n | B1 | silk tamdīd | - | وَصَلْتُ الْمِصْبَاحَ بِسِلْكِ تَمْدِيدٍ. | J'ai branché la lampe à une rallonge.
++ | maison | مَقْبَسٌ | prise de courant | n | B1 | maqbas | مَقَابِسُ | أَدْخَلْتُ الشَّاحِنَ فِي الْمَقْبَسِ. | J'ai branché le chargeur dans la prise.
+2374 | manger-boire | وِعَاءُ الْخَلْطِ | grand bol à mélanger | n | B1 | wiʿāʾ al-khalṭ | - | صَبَّتِ الْأُمُّ الدَّقِيقَ فِي وِعَاءِ الْخَلْطِ. | La mère a versé la farine dans le grand bol.
+2467 | manger-boire | جِهَازُ طَهْيِ الْأَرُزِّ | cuiseur à riz | n | B1 | jihāz ṭahy al-aruzz | - | اِشْتَرَيْنَا جِهَازَ طَهْيِ الْأَرُزِّ مِنَ السُّوقِ. | Nous avons acheté le cuiseur à riz au marché.
+2468 | manger-boire | وِعَاءُ الطَّهْيِ بِالْبُخَارِ | cuit-vapeur | n | B1 | wiʿāʾ aṭ-ṭahy bi-l-bukhār | - | طَهَتِ الْأُمُّ السَّمَكَ فِي وِعَاءِ الطَّهْيِ بِالْبُخَارِ. | La mère a cuit le poisson dans le cuit-vapeur.
+2493 | manger-boire | دُرْجُ أَدَوَاتِ الْمَائِدَةِ | tiroir à couverts | n | B1 | durj adawāt al-māʾida | - | فِي دُرْجِ أَدَوَاتِ الْمَائِدَةِ مَلَاعِقُ وَشُوَكٌ. | Dans le tiroir à couverts, il y a des cuillères et des fourchettes.
+2498 | maison | مِيزَانُ الْحَمَّامِ | pèse-personne | n | A2 | mīzān al-ḥammām | - | وَقَفَتِ الْبِنْتُ عَلَى مِيزَانِ الْحَمَّامِ. | La fille est montée sur le pèse-personne.
+2572 | maison | وَحْدَةُ تَخْزِينٍ | box de stockage | n | B2 | waḥda takhzīn | - | اِسْتَأْجَرْنَا وَحْدَةَ تَخْزِينٍ لِلْأَثَاثِ. | Nous avons loué un box de stockage pour les meubles.
+2591 | maison | بَيْتٌ عَلَى الشَّاطِئِ | maison au bord de la plage | n | A2 | bayt ʿalā ash-shāṭiʾ | - | يَمْلِكُ عَمِّي بَيْتًا عَلَى الشَّاطِئِ. | Mon oncle possède une maison au bord de la plage.
+2362 | maison | بَيْتٌ عَلَى شَجَرَةٍ | cabane dans un arbre | n | A2 | bayt ʿalā shajara | - | بَنَى الْأَبُ لِأَوْلَادِهِ بَيْتًا عَلَى شَجَرَةٍ. | Le père a construit à ses enfants une cabane dans un arbre.

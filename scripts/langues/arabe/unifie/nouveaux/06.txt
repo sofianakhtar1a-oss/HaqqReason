@@ -1,0 +1,404 @@
+6731 | nature | ضَوْءُ النَّهَارِ | lumière du jour | n | B1 | ḍawʾ an-nahār | - | نَعْمَلُ فِي ضَوْءِ النَّهَارِ. | Nous travaillons à la lumière du jour.
+6733 | ville | سَكَنِيٌّ | résidentiel, d'habitation | adj | B1 | sakanī | سَكَنِيَّةٌ · سَكَنِيُّونَ | نَسْكُنُ فِي حَيٍّ سَكَنِيٍّ هَادِئٍ. | Nous habitons dans un quartier résidentiel calme.
+6778 | ville | شَاحِنَةُ الْقُمَامَةِ | camion-poubelle | n | B1 | shāḥinat al-qumāma | - | تَأْتِي شَاحِنَةُ الْقُمَامَةِ كُلَّ صَبَاحٍ. | Le camion-poubelle passe chaque matin.
+6781 | ville | قَيْدُ الْإِنْشَاءِ | en construction | expr | B1 | qayd al-inshāʾ | - | الْمَدْرَسَةُ الْجَدِيدَةُ قَيْدُ الْإِنْشَاءِ. | La nouvelle école est en construction.
+6625 | ville | مَعْلَمٌ | monument, point de repère | n | B2 | maʿlam | مَعَالِمُ | الْمَسْجِدُ الْكَبِيرُ مَعْلَمٌ مَشْهُورٌ فِي الْمَدِينَةِ. | La grande mosquée est un monument célèbre de la ville.
+6639 | ville | مِنْطَقَةٌ صِنَاعِيَّةٌ | zone industrielle | n | B2 | minṭaqa ṣināʿiyya | مَنَاطِقُ صِنَاعِيَّةٌ | تَقَعُ الْمَصَانِعُ فِي الْمِنْطَقَةِ الصِّنَاعِيَّةِ. | Les usines se trouvent dans la zone industrielle.
+6640 | ville | مُجَمَّعٌ سَكَنِيٌّ | lotissement, ensemble résidentiel | n | B2 | mujammaʿ sakanī | مُجَمَّعَاتٌ سَكَنِيَّةٌ | يَضُمُّ الْمُجَمَّعُ السَّكَنِيُّ مَدْرَسَةً وَحَدِيقَةً. | L'ensemble résidentiel comprend une école et un jardin.
+6659 | voyage | عَلَى الْأَقْدَامِ | à pied | expr | A1 | ʿalā l-aqdām | - | نَذْهَبُ إِلَى الْمَدْرَسَةِ عَلَى الْأَقْدَامِ. | Nous allons à l'école à pied.
+6667 | ville | جِسْرُ الْمُشَاةِ | passerelle pour piétons | n | B2 | jisr al-mushāh | - | يَعْبُرُ التَّلَامِيذُ الطَّرِيقَ عَلَى جِسْرِ الْمُشَاةِ. | Les élèves traversent la route sur la passerelle piétonne.
+6670 | ville | حَيَاةٌ لَيْلِيَّةٌ | vie nocturne | n | B2 | ḥayāh layliyya | - | تَنْشَطُ الْحَيَاةُ اللَّيْلِيَّةُ فِي رَمَضَانَ. | La vie nocturne s'anime pendant le ramadan.
+6672 | droit | قَصْرُ الْعَدْلِ | palais de justice | n | B2 | qaṣr al-ʿadl | - | يَعْمَلُ الْقَاضِي فِي قَصْرِ الْعَدْلِ. | Le juge travaille au palais de justice.
+6673 | ville | حَافَّةُ الرَّصِيفِ | bord du trottoir | n | B2 | ḥāffat ar-raṣīf | - | وَقَفَ الْوَلَدُ عَلَى حَافَّةِ الرَّصِيفِ. | Le garçon s'est arrêté au bord du trottoir.
+6674 | ville | مِيزَابٌ | gouttière, déversoir | n | B2 | mīzāb | مَيَازِيبُ | يَجْرِي الْمَاءُ فِي الْمِيزَابِ بَعْدَ الْمَطَرِ. | L'eau coule dans la gouttière après la pluie.
+6770 | ville | بَالُوعَةٌ | bouche d'égout, puisard | n | B2 | bāluʿa | بَوَالِيعُ | سَقَطَتِ الْكُرَةُ فِي الْبَالُوعَةِ. | Le ballon est tombé dans la bouche d'égout.
+6700 | ville | سَكَنٌ اِجْتِمَاعِيٌّ | logement social | n | B2 | sakan ijtimāʿī | - | تَبْنِي الدَّوْلَةُ سَكَنًا اِجْتِمَاعِيًّا لِلْأُسَرِ الْفَقِيرَةِ. | L'État construit des logements sociaux pour les familles pauvres.
+6701 | droit | مُعَدَّلُ الْجَرِيمَةِ | taux de criminalité | n | B2 | muʿaddal al-jarīma | - | اِنْخَفَضَ مُعَدَّلُ الْجَرِيمَةِ فِي الْحَيِّ. | Le taux de criminalité a baissé dans le quartier.
+6707 | ville | طَرِيقٌ دَائِرِيٌّ | périphérique, rocade | n | B2 | ṭarīq dāʾirī | طُرُقٌ دَائِرِيَّةٌ | الطَّرِيقُ الدَّائِرِيُّ يُحِيطُ بِالْمَدِينَةِ. | Le périphérique entoure la ville.
+6735 | ville | صَالُونُ حِلَاقَةٍ | salon de coiffure pour hommes | n | B2 | ṣālūn ḥilāqa | صَالُونَاتُ حِلَاقَةٍ | يَقْصِدُ أَبِي صَالُونَ الْحِلَاقَةِ كُلَّ أُسْبُوعٍ. | Mon père va au salon de coiffure chaque semaine.
+6741 | ville | صَالُونُ تَجْمِيلٍ | salon de beauté | n | B1 | ṣālūn tajmīl | صَالُونَاتُ تَجْمِيلٍ | تَعْمَلُ أُخْتِي فِي صَالُونِ تَجْمِيلٍ. | Ma sœur travaille dans un salon de beauté.
+6738 | ville | مُفْتَرَقٌ | carrefour, intersection | n | B2 | muftaraq | مُفْتَرَقَاتٌ | اِنْعَطِفْ يَمِينًا عِنْدَ الْمُفْتَرَقِ. | Tourne à droite au carrefour.
+6739 | ville | رَصَفَ | paver, daller | v | B2 | raṣafa | يَرْصُفُ · رَصْفٌ | رَصَفَ الْعُمَّالُ الشَّارِعَ بِالْحِجَارَةِ. | Les ouvriers ont pavé la rue avec des pierres.
+6740 | ville | مُنْحَدَرٌ | rampe, pente | n | B2 | munḥadar | مُنْحَدَرَاتٌ | بُنِيَ مُنْحَدَرٌ لِلْكَرَاسِي الْمُتَحَرِّكَةِ. | On a construit une rampe pour les fauteuils roulants.
+6774 | ville | بَابٌ دَوَّارٌ | porte à tambour | n | B2 | bāb dawwār | أَبْوَابٌ دَوَّارَةٌ | يَدْخُلُ الزَّبَائِنُ مِنَ الْبَابِ الدَّوَّارِ. | Les clients entrent par la porte à tambour.
+6767 | ville | حَضَرِيٌّ | urbain | adj | B2 | ḥaḍarī | حَضَرِيَّةٌ · حَضَرِيُّونَ | يَزْدَادُ سُكَّانُ الْمَنَاطِقِ الْحَضَرِيَّةِ كُلَّ سَنَةٍ. | La population des zones urbaines augmente chaque année.
+6644 | ville | بَلَدِيٌّ | municipal, communal | adj | C1 | baladī | بَلَدِيَّةٌ · بَلَدِيُّونَ | يَجْتَمِعُ الْمَجْلِسُ الْبَلَدِيُّ كُلَّ شَهْرٍ. | Le conseil municipal se réunit chaque mois.
+6694 | ville | مَهْجُورٌ | abandonné, délaissé | adj | C1 | mahjūr | مَهْجُورَةٌ · مَهْجُورُونَ | يَقَعُ الْبَيْتُ الْمَهْجُورُ عِنْدَ آخِرِ الطَّرِيقِ. | La maison abandonnée est au bout de la route.
+6787 | verbes-plus | دَرْدَشَ | bavarder, papoter | v | A2 | dardasha | يُدَرْدِشُ · دَرْدَشَةٌ | دَرْدَشَتِ الْبَنَاتُ فِي الْحَدِيقَةِ. | Les filles ont bavardé dans le jardin.
+6816 | sport | رَاكِبُ دَرَّاجَةٍ | cycliste | n | A2 | rākib darrāja | رُكَّابُ دَرَّاجَاتٍ | مَرَّ رَاكِبُ الدَّرَّاجَةِ بِسُرْعَةٍ. | Le cycliste est passé à toute vitesse.
+6924 | loisirs | مَدِينَةُ الْأَلْعَابِ | parc d'attractions | n | A2 | madīnat al-alʿāb | - | ذَهَبْنَا إِلَى مَدِينَةِ الْأَلْعَابِ يَوْمَ الْجُمُعَةِ. | Nous sommes allés au parc d'attractions vendredi.
+6938 | manger-boire | مَقْصِفٌ | buvette, cafétéria | n | A2 | maqṣif | مَقَاصِفُ | نَتَغَدَّى فِي مَقْصِفِ الْمَدْرَسَةِ. | Nous déjeunons à la cafétéria de l'école.
+6957 | ville | مَظَلَّةُ الْحَافِلَةِ | abribus | n | A2 | maẓallat al-ḥāfila | - | اِنْتَظَرْنَا تَحْتَ مَظَلَّةِ الْحَافِلَةِ. | Nous avons attendu sous l'abribus.
+6784 | ville | عَابِرُ سَبِيلٍ | passant | n | B1 | ʿābir sabīl | عَابِرُو سَبِيلٍ | سَأَلْتُ عَابِرَ سَبِيلٍ عَنِ الطَّرِيقِ. | J'ai demandé mon chemin à un passant.
+6786 | verbes-plus | أَوْمَأَ | faire un signe de la tête | v | B1 | awmaʾa | يُومِئُ · إِيمَاءٌ | أَوْمَأَ الْمُعَلِّمُ بِرَأْسِهِ مُوَافِقًا. | Le maître a fait oui de la tête.
+6789 | verbes-plus | صَادَفَ | rencontrer par hasard, tomber sur | v | B1 | ṣādafa | يُصَادِفُ · مُصَادَفَةٌ | صَادَفْتُ جَارِي فِي السُّوقِ. | Je suis tombé sur mon voisin au marché.
+6790 | verbes-plus | عَرَّجَ | passer chez, faire un détour par | v | B2 | ʿarraja | يُعَرِّجُ · تَعْرِيجٌ | عَرَّجْنَا عَلَى بَيْتِ عَمِّي فِي طَرِيقِنَا. | Nous sommes passés chez mon oncle en chemin.
+6794 | verbes-plus | حَدَّقَ | fixer du regard | v | B1 | ḥaddaqa | يُحَدِّقُ · تَحْدِيقٌ | حَدَّقَ الطِّفْلُ فِي الْقِطَّةِ. | L'enfant a fixé le chat du regard.
+6795 | expressions | أَلْقَى نَظْرَةً | jeter un coup d'œil | expr | B1 | alqā naẓra | - | أَلْقَيْتُ نَظْرَةً عَلَى الْخَرِيطَةِ. | J'ai jeté un coup d'œil à la carte.
+6797 | maison | رَدْهَةٌ | hall d'entrée | n | B1 | radha | رَدَهَاتٌ | اِنْتَظَرَنَا الضَّيْفُ فِي رَدْهَةِ الْفُنْدُقِ. | L'invité nous a attendus dans le hall de l'hôtel.
+6798 | maison | فِنَاءٌ | cour intérieure | n | B1 | fināʾ | أَفْنِيَةٌ | يَلْعَبُ الْأَطْفَالُ فِي فِنَاءِ الْبَيْتِ. | Les enfants jouent dans la cour de la maison.
+6800 | ville | جَادَّةٌ | avenue, grande artère | n | B1 | jādda | جَادَّاتٌ | تَمْتَدُّ الْجَادَّةُ بَيْنَ صَفَّيْنِ مِنَ الْأَشْجَارِ. | L'avenue s'étend entre deux rangées d'arbres.
+6802 | ville | نُصُبٌ تِذْكَارِيٌّ | monument commémoratif | n | B1 | nuṣub tidhkārī | أَنْصَابٌ تِذْكَارِيَّةٌ | زُرْنَا النُّصُبَ التِّذْكَارِيَّ فِي السَّاحَةِ. | Nous avons visité le monument commémoratif sur la place.
+6825 | ville | قَرَوِيٌّ | villageois, campagnard | n | B1 | qarawī | قَرَوِيُّونَ | يَبِيعُ الْقَرَوِيُّونَ خُضَرَهُمْ فِي السُّوقِ. | Les villageois vendent leurs légumes au marché.
+6832 | achats | جِهَازُ بَيْعٍ آلِيٌّ | distributeur automatique | n | B1 | jihāz bayʿ ālī | أَجْهِزَةُ بَيْعٍ آلِيَّةٌ | اِشْتَرَيْتُ زُجَاجَةَ مَاءٍ مِنْ جِهَازِ الْبَيْعِ الْآلِيِّ. | J'ai acheté une bouteille d'eau au distributeur automatique.
+6837 | verbes-plus | اِصْطَفَّ | se mettre en rang, faire la queue | v | B1 | iṣṭaffa | يَصْطَفُّ · اِصْطِفَافٌ | اِصْطَفَّ النَّاسُ أَمَامَ الْمَخْبَزِ. | Les gens ont fait la queue devant la boulangerie.
+6842 | caractere | مِضْيَافٌ | hospitalier, généreux avec ses hôtes | adj | B1 | miḍyāf | - | جَدِّي رَجُلٌ مِضْيَافٌ يُكْرِمُ كُلَّ ضَيْفٍ. | Mon grand-père est un homme hospitalier qui honore chaque invité.
+6844 | ville | مَكَانٌ عَامٌّ | lieu public | n | B1 | makān ʿāmm | أَمَاكِنُ عَامَّةٌ | السُّوقُ مَكَانٌ عَامٌّ يَدْخُلُهُ كُلُّ النَّاسِ. | Le marché est un lieu public où tout le monde entre.
+6845 | droit | مِلْكِيَّةٌ خَاصَّةٌ | propriété privée | n | B1 | milkiyya khāṣṣa | - | هٰذِهِ الْأَرْضُ مِلْكِيَّةٌ خَاصَّةٌ. | Ce terrain est une propriété privée.
+6850 | caractere | عَبْقَرِيٌّ | génie | n | B1 | ʿabqarī | عَبَاقِرَةٌ | كَانَ اِبْنُ سِينَا عَبْقَرِيًّا فِي الطِّبِّ. | Avicenne était un génie en médecine.
+6911 | ville | مَغْسَلَةُ سَيَّارَاتٍ | station de lavage | n | B1 | maghsalat sayyārāt | - | غَسَلْنَا السَّيَّارَةَ فِي مَغْسَلَةِ سَيَّارَاتٍ. | Nous avons lavé la voiture dans une station de lavage.
+6912 | maison | مَغْسَلَةُ مَلَابِسَ | laverie | n | B1 | maghsalat malābis | - | غَسَلْتُ الْأَغْطِيَةَ فِي مَغْسَلَةِ مَلَابِسَ. | J'ai lavé les couvertures à la laverie.
+6919 | arts | دَارُ الْأُوبِرَا | opéra (bâtiment) | n | B1 | dār al-ūbirā | - | تُقَامُ الْحَفْلَةُ فِي دَارِ الْأُوبِرَا. | Le concert a lieu à l'opéra.
+6920 | arts | قَاعَةُ الْحَفَلَاتِ | salle des fêtes, salle de concert | n | B1 | qāʿat al-ḥafalāt | - | اِمْتَلَأَتْ قَاعَةُ الْحَفَلَاتِ بِالْحَاضِرِينَ. | La salle des fêtes s'est remplie de monde.
+6933 | societe | دَارُ الْمُسِنِّينَ | maison de retraite | n | B1 | dār al-musinnīn | - | يَعْمَلُ أَخِي مُمَرِّضًا فِي دَارِ الْمُسِنِّينَ. | Mon frère travaille comme infirmier à la maison de retraite.
+6935 | ville | مَأْوًى | abri, refuge | n | B1 | maʾwā | - | وَجَدَ الْمُسَافِرُ مَأْوًى لِلَّيْلَةِ. | Le voyageur a trouvé un abri pour la nuit.
+6937 | voyage | نُزُلٌ | auberge, hôtellerie | n | B2 | nuzul | - | بِتْنَا لَيْلَةً فِي نُزُلٍ صَغِيرٍ. | Nous avons passé une nuit dans une petite auberge.
+6940 | metiers | سَمَّاكٌ | poissonnier | n | B1 | sammāk | سَمَّاكُونَ | يَبِيعُ السَّمَّاكُ سَمَكًا كَثِيرًا فِي الصَّبَاحِ. | Le poissonnier vend beaucoup de poisson le matin.
+6941 | metiers | خَضَّارٌ | marchand de légumes, primeur | n | B1 | khaḍḍār | خَضَّارُونَ | اِشْتَرَيْنَا الْبَطَاطِسَ مِنَ الْخَضَّارِ. | Nous avons acheté les pommes de terre chez le primeur.
+6948 | metiers | صَائِغٌ | bijoutier, orfèvre | n | B1 | ṣāʾigh | صَاغَةٌ | يَصْنَعُ الصَّائِغُ خَاتَمًا مِنَ الذَّهَبِ. | Le bijoutier fabrique une bague en or.
+6948 | vetements | مُجَوْهَرَاتٌ | bijoux | n | B1 | mujawharāt | - | تَلْبَسُ الْعَرُوسُ مُجَوْهَرَاتٍ ذَهَبِيَّةً. | La mariée porte des bijoux en or.
+6950 | nature | مَشْتَلٌ | pépinière | n | B1 | mashtal | مَشَاتِلُ | اِشْتَرَى أَبِي شَجَرَةً مِنَ الْمَشْتَلِ. | Mon père a acheté un arbre à la pépinière.
+6971 | ecole | غُرْفَةُ الْمُدَرِّسِينَ | salle des professeurs | n | B1 | ghurfat al-mudarrisīn | - | يَجْتَمِعُ الْمُعَلِّمُونَ فِي غُرْفَةِ الْمُدَرِّسِينَ. | Les enseignants se réunissent dans la salle des professeurs.
+6973 | vetements | غُرْفَةُ الْمَلَابِسِ | vestiaire, salle d'habillage | n | B1 | ghurfat al-malābis | - | وَضَعْتُ حَقِيبَتِي فِي غُرْفَةِ الْمَلَابِسِ. | J'ai posé mon sac au vestiaire.
+6792 | verbes-plus | ثَرْثَرَ | bavarder à tort et à travers | v | B2 | tharthara | يُثَرْثِرُ · ثَرْثَرَةٌ | ثَرْثَرَ الْجَارَانِ طَوِيلًا عِنْدَ الْبَابِ. | Les deux voisins ont longuement papoté à la porte.
+6834 | metiers | بَائِعٌ مُتَجَوِّلٌ | vendeur ambulant | n | B2 | bāʾiʿ mutajawwil | بَاعَةٌ مُتَجَوِّلُونَ | يَمُرُّ الْبَائِعُ الْمُتَجَوِّلُ بِحَيِّنَا كُلَّ صَبَاحٍ. | Le vendeur ambulant passe dans notre quartier chaque matin.
+6835 | societe | مُتَسَوِّلٌ | mendiant | n | B2 | mutasawwil | مُتَسَوِّلُونَ | أَعْطَيْتُ الْمُتَسَوِّلَ شَيْئًا مِنَ الْمَالِ. | J'ai donné un peu d'argent au mendiant.
+6848 | societe | مُتَبَرِّعٌ | donateur | n | B2 | mutabarriʿ | مُتَبَرِّعُونَ | شَكَرَتِ الْجَمْعِيَّةُ كُلَّ مُتَبَرِّعٍ. | L'association a remercié chaque donateur.
+6852 | histoire | رَائِدٌ | pionnier | n | B2 | rāʾid | رُوَّادٌ | كَانَ جَابِرُ بْنُ حَيَّانَ رَائِدًا فِي الْكِيمِيَاءِ. | Jabir ibn Hayyan fut un pionnier de la chimie.
+6863 | societe | طَالِبُ لُجُوءٍ | demandeur d'asile | n | B2 | ṭālib lujūʾ | طَالِبُو لُجُوءٍ | قَدَّمَ طَالِبُ اللُّجُوءِ طَلَبًا إِلَى الدَّوْلَةِ. | Le demandeur d'asile a déposé une demande auprès de l'État.
+6903 | caractere | رَجُلُ كَلِمَةٍ | homme de parole | expr | B2 | rajul kalima | - | أَبِي رَجُلُ كَلِمَةٍ إِذَا وَعَدَ وَفَى. | Mon père est un homme de parole : quand il promet, il tient.
+6923 | nature | حَدِيقَةٌ نَبَاتِيَّةٌ | jardin botanique | n | B2 | ḥadīqa nabātiyya | حَدَائِقُ نَبَاتِيَّةٌ | زَارَتِ الْمَدْرَسَةُ الْحَدِيقَةَ النَّبَاتِيَّةَ. | L'école a visité le jardin botanique.
+6930 | histoire | دَيْرٌ | monastère, couvent | n | B2 | dayr | أَدْيَارٌ | بَنَى الرُّهْبَانُ دَيْرًا فَوْقَ الْجَبَلِ. | Les moines ont bâti un monastère au sommet de la montagne.
+6934 | societe | دَارُ الْأَيْتَامِ | orphelinat | n | B2 | dār al-aytām | - | يَزُورُ الْأَطْفَالُ دَارَ الْأَيْتَامِ فِي رَمَضَانَ. | Les enfants rendent visite à l'orphelinat pendant le ramadan.
+6952 | travail | وِكَالَةُ تَوْظِيفٍ | agence de placement | n | B2 | wikālat tawẓīf | وِكَالَاتُ تَوْظِيفٍ | سَجَّلْتُ اِسْمِي فِي وِكَالَةِ تَوْظِيفٍ. | J'ai inscrit mon nom dans une agence de placement.
+6959 | geographie | مَعْبَرٌ حُدُودِيٌّ | poste-frontière | n | B2 | maʿbar ḥudūdī | مَعَابِرُ حُدُودِيَّةٌ | أُغْلِقَ الْمَعْبَرُ الْحُدُودِيُّ لَيْلًا. | Le poste-frontière a été fermé pour la nuit.
+6966 | sciences | مَرْصَدٌ فَلَكِيٌّ | observatoire astronomique | n | B2 | marṣad falakī | مَرَاصِدُ فَلَكِيَّةٌ | رَصَدَ الْعُلَمَاءُ النُّجُومَ مِنَ الْمَرْصَدِ الْفَلَكِيِّ. | Les savants ont observé les étoiles depuis l'observatoire astronomique.
+6969 | travail | غُرْفَةُ التَّحَكُّمِ | salle de contrôle | n | B2 | ghurfat at-taḥakkum | - | يُرَاقِبُ الْمُهَنْدِسُ الشَّاشَاتِ فِي غُرْفَةِ التَّحَكُّمِ. | L'ingénieur surveille les écrans dans la salle de contrôle.
+6979 | societe | مُشَرَّدٌ | sans-abri, sans domicile | n | B2 | musharrad | مُشَرَّدُونَ | تُقَدِّمُ الْجَمْعِيَّةُ وَجْبَةً لِلْمُشَرَّدِينَ. | L'association offre un repas aux sans-abri.
+6847 | loisirs | مُتَفَرِّجٌ | spectateur, badaud | n | C1 | mutafarrij | مُتَفَرِّجُونَ | وَقَفَ الْمُتَفَرِّجُونَ حَوْلَ الْحَادِثِ. | Les badauds se sont rassemblés autour de l'accident.
+6859 | caractere | نَبِيلٌ | noble, magnanime | adj | C1 | nabīl | نَبِيلَةٌ · نُبَلَاءُ | هُوَ رَجُلٌ نَبِيلٌ لَا يَكْذِبُ أَبَدًا. | C'est un homme noble qui ne ment jamais.
+6870 | societe | مُنْشَقٌّ | dissident | n | C1 | munshaqq | مُنْشَقُّونَ | اِنْضَمَّ مُنْشَقٌّ إِلَى الْمُعَارَضَةِ. | Un dissident a rejoint l'opposition.
+6883 | expressions | كَبْشُ فِدَاءٍ | bouc émissaire | n | C1 | kabsh fidāʾ | - | لَا تَجْعَلْهُ كَبْشَ فِدَاءٍ لِأَخْطَائِكَ. | N'en fais pas le bouc émissaire de tes erreurs.
+6910 | droit | ثُكْنَةٌ | caserne | n | C1 | thukna | ثُكُنَاتٌ | يَتَدَرَّبُ الْجُنُودُ فِي الثُّكْنَةِ. | Les soldats s'entraînent à la caserne.
+6988 | langue | نَاطِقٌ بِالْفَرَنْسِيَّةِ | francophone | n | C1 | nāṭiq bil-faransiyya | نَاطِقُونَ بِالْفَرَنْسِيَّةِ | تَضُمُّ الْجَامِعَةُ طُلَّابًا نَاطِقِينَ بِالْفَرَنْسِيَّةِ. | L'université accueille des étudiants francophones.
+6812 | verbes-plus | تَسَكَّعَ | flâner, traîner | v | C1 | tasakkaʿa | يَتَسَكَّعُ · تَسَكُّعٌ | تَسَكَّعَ الشُّبَّانُ فِي الشَّوَارِعِ بِلَا عَمَلٍ. | Les jeunes ont traîné dans les rues sans travail.
+6865 | societe | مُتَشَرِّدٌ | vagabond | n | C2 | mutasharrid | مُتَشَرِّدُونَ | نَامَ الْمُتَشَرِّدُ تَحْتَ الْجِسْرِ. | Le vagabond a dormi sous le pont.
+6035 | voyage | مَحَطَّةُ الْقِطَارِ | gare | n | A1 | maḥaṭṭat al-qiṭār | - | نَنْتَظِرُ أَخِي فِي مَحَطَّةِ الْقِطَارِ. | Nous attendons mon frère à la gare.
+6378 | voyage | سَيَّارَةُ أُجْرَةٍ | taxi | n | A1 | sayyārat ujra | سَيَّارَاتُ أُجْرَةٍ | رَكِبْنَا سَيَّارَةَ أُجْرَةٍ إِلَى الْمَطَارِ. | Nous avons pris un taxi jusqu'à l'aéroport.
+6390 | voyage | بِالسَّيَّارَةِ | en voiture | adv | A1 | bi-s-sayyāra | - | نُسَافِرُ بِالسَّيَّارَةِ كُلَّ صَيْفٍ. | Nous voyageons en voiture chaque été.
+6391 | voyage | بِالْقِطَارِ | en train | adv | A1 | bi-l-qiṭār | - | يَذْهَبُ أَبِي إِلَى الْعَمَلِ بِالْقِطَارِ. | Mon père va au travail en train.
+6392 | voyage | بِالطَّائِرَةِ | en avion | adv | A1 | bi-ṭ-ṭāʾira | - | وَصَلَتْ جَدَّتِي بِالطَّائِرَةِ أَمْسِ. | Ma grand-mère est arrivée en avion hier.
+6393 | voyage | بِالدَّرَّاجَةِ | à vélo | adv | A1 | bi-d-darrāja | - | أَذْهَبُ إِلَى الْمَدْرَسَةِ بِالدَّرَّاجَةِ. | Je vais à l'école à vélo.
+6033 | voyage | بِطَاقَةُ الصُّعُودِ | carte d'embarquement | n | A2 | biṭāqat aṣ-ṣuʿūd | - | أَرَيْتُ بِطَاقَةَ الصُّعُودِ لِلْمُوَظَّفِ. | J'ai montré ma carte d'embarquement à l'employé.
+6036 | voyage | تَذْكِرَةُ ذَهَابٍ وَإِيَابٍ | billet aller-retour | n | A2 | tadhkirat dhahāb wa-iyāb | - | اِشْتَرَيْتُ تَذْكِرَةَ ذَهَابٍ وَإِيَابٍ إِلَى الْقَاهِرَةِ. | J'ai acheté un billet aller-retour pour Le Caire.
+6037 | voyage | تَذْكِرَةُ ذَهَابٍ فَقَطْ | billet aller simple | n | A2 | tadhkirat dhahāb faqaṭ | - | طَلَبَ الرَّاكِبُ تَذْكِرَةَ ذَهَابٍ فَقَطْ. | Le passager a demandé un aller simple.
+6038 | voyage | فِي الْخَارِجِ | à l'étranger | adv | A2 | fī l-khārij | - | يَدْرُسُ أَخِي فِي الْخَارِجِ. | Mon frère étudie à l'étranger.
+6040 | voyage | إِرْشَادٌ | guidage, renseignements | n | A2 | irshād | إِرْشَادَاتٌ | طَلَبْتُ إِرْشَادَاتٍ مِنَ الشُّرْطِيِّ. | J'ai demandé des indications au policier.
+6043 | voyage | حَزَمَ | faire (ses bagages), emballer | v | A2 | ḥazama | يَحْزِمُ · حَزْمٌ | حَزَمَتْ أُمِّي الْحَقَائِبَ لِلسَّفَرِ. | Ma mère a fait les valises pour le voyage.
+6052 | voyage | مَرْوَحِيَّةٌ | hélicoptère | n | A2 | marwaḥiyya | مَرْوَحِيَّاتٌ | هَبَطَتِ الْمَرْوَحِيَّةُ عَلَى سَطْحِ الْمُسْتَشْفَى. | L'hélicoptère s'est posé sur le toit de l'hôpital.
+6056 | voyage | رُخْصَةُ الْقِيَادَةِ | permis de conduire | n | A2 | rukhṣat al-qiyāda | - | حَصَلَ أَخِي عَلَى رُخْصَةِ الْقِيَادَةِ. | Mon frère a obtenu son permis de conduire.
+6103 | voyage | مُلْغًى | annulé, supprimé | adj | A2 | mulghā | مُلْغَاةٌ | كَانَتِ الرِّحْلَةُ مُلْغَاةً بِسَبَبِ الْعَاصِفَةِ. | Le vol était annulé à cause de la tempête.
+6107 | voyage | رِحْلَةٌ مُبَاشِرَةٌ | vol direct | n | A2 | riḥla mubāshira | رِحْلَاتٌ مُبَاشِرَةٌ | هَلْ هُنَاكَ رِحْلَةٌ مُبَاشِرَةٌ إِلَى بَارِيسَ؟ | Y a-t-il un vol direct pour Paris ?
+6109 | voyage | حِزَامُ الْأَمَانِ | ceinture de sécurité | n | A2 | ḥizām al-amān | أَحْزِمَةُ الْأَمَانِ | رَبَطَ السَّائِقُ حِزَامَ الْأَمَانِ. | Le conducteur a attaché sa ceinture de sécurité.
+6110 | voyage | شَرِكَةُ طَيَرَانٍ | compagnie aérienne | n | A2 | sharikat ṭayarān | شَرِكَاتُ طَيَرَانٍ | تَعْمَلُ أُخْتِي فِي شَرِكَةِ طَيَرَانٍ كَبِيرَةٍ. | Ma sœur travaille dans une grande compagnie aérienne.
+6112 | voyage | سَيَّارَةٌ مُسْتَأْجَرَةٌ | voiture de location | n | A2 | sayyāra mustaʾjara | سَيَّارَاتٌ مُسْتَأْجَرَةٌ | سَافَرْنَا فِي سَيَّارَةٍ مُسْتَأْجَرَةٍ. | Nous avons voyagé dans une voiture de location.
+6114 | voyage | جَوْلَةٌ إِرْشَادِيَّةٌ | visite guidée | n | A2 | jawla irshādiyya | جَوْلَاتٌ إِرْشَادِيَّةٌ | شَارَكْنَا فِي جَوْلَةٍ إِرْشَادِيَّةٍ فِي الْمَدِينَةِ الْقَدِيمَةِ. | Nous avons participé à une visite guidée de la vieille ville.
+6116 | voyage | بَيْتُ الشَّبَابِ | auberge de jeunesse | n | A2 | bayt ash-shabāb | بُيُوتُ الشَّبَابِ | نَزَلْنَا فِي بَيْتِ الشَّبَابِ لِأَنَّهُ رَخِيصٌ. | Nous avons logé à l'auberge de jeunesse parce qu'elle est bon marché.
+6118 | voyage | غُرْفَةٌ فَرْدِيَّةٌ | chambre simple | n | A2 | ghurfa fardiyya | غُرَفٌ فَرْدِيَّةٌ | حَجَزْتُ غُرْفَةً فَرْدِيَّةً لِثَلَاثِ لَيَالٍ. | J'ai réservé une chambre simple pour trois nuits.
+6119 | voyage | غُرْفَةٌ مُزْدَوِجَةٌ | chambre double | n | A2 | ghurfa muzdawija | غُرَفٌ مُزْدَوِجَةٌ | نُرِيدُ غُرْفَةً مُزْدَوِجَةً مِنْ فَضْلِكَ. | Nous voulons une chambre double, s'il vous plaît.
+6124 | voyage | وَكَالَةُ سَفَرٍ | agence de voyages | n | B1 | wakālat safar | وَكَالَاتُ سَفَرٍ | حَجَزْنَا الرِّحْلَةَ فِي وَكَالَةِ سَفَرٍ. | Nous avons réservé le voyage dans une agence de voyages.
+6149 | voyage | مِكْبَحٌ | frein | n | A2 | mikbaḥ | مَكَابِحُ | ضَغَطَ السَّائِقُ عَلَى الْمِكْبَحِ بِقُوَّةٍ. | Le conducteur a appuyé fort sur le frein.
+6150 | voyage | طَرِيقٌ سَرِيعٌ | autoroute, voie rapide | n | A2 | ṭarīq sarīʿ | طُرُقٌ سَرِيعَةٌ | يَصِلُ الطَّرِيقُ السَّرِيعُ إِلَى الْمَدِينَةِ فِي سَاعَةٍ. | L'autoroute mène à la ville en une heure.
+6249 | voyage | مَسَارُ الدَّرَّاجَاتِ | piste cyclable | n | A2 | masār ad-darrājāt | - | نَرْكَبُ الدَّرَّاجَةَ عَلَى مَسَارِ الدَّرَّاجَاتِ. | Nous faisons du vélo sur la piste cyclable.
+6255 | voyage | سَيَّارَةٌ رِيَاضِيَّةٌ | voiture de sport | n | A2 | sayyāra riyāḍiyya | سَيَّارَاتٌ رِيَاضِيَّةٌ | يَحْلُمُ أَخِي بِسَيَّارَةٍ رِيَاضِيَّةٍ حَمْرَاءَ. | Mon frère rêve d'une voiture de sport rouge.
+6257 | voyage | سَيَّارَةٌ مُسْتَعْمَلَةٌ | voiture d'occasion | n | A2 | sayyāra mustaʿmala | سَيَّارَاتٌ مُسْتَعْمَلَةٌ | اِشْتَرَى أَبِي سَيَّارَةً مُسْتَعْمَلَةً. | Mon père a acheté une voiture d'occasion.
+6330 | voyage | حَافِلَةٌ بِطَابِقَيْنِ | bus à impériale | n | A2 | ḥāfila bi-ṭābiqayn | حَافِلَاتٌ بِطَابِقَيْنِ | رَكِبْنَا حَافِلَةً بِطَابِقَيْنِ فِي لَنْدَنَ. | Nous avons pris un bus à impériale à Londres.
+6334 | voyage | رِحْلَةُ الْعَوْدَةِ | vol retour, voyage de retour | n | A2 | riḥlat al-ʿawda | - | كَانَتْ رِحْلَةُ الْعَوْدَةِ طَوِيلَةً. | Le voyage de retour a été long.
+6355 | voyage | قَارِبٌ شِرَاعِيٌّ | voilier | n | A2 | qārib shirāʿī | قَوَارِبُ شِرَاعِيَّةٌ | أَبْحَرَ الْقَارِبُ الشِّرَاعِيُّ فِي الصَّبَاحِ. | Le voilier a pris la mer le matin.
+6371 | maison | مُحَوِّلُ كَهْرَبَاءَ | adaptateur, transformateur électrique | n | A2 | muḥawwil kahrabāʾ | مُحَوِّلَاتُ كَهْرَبَاءَ | نَسِيتُ مُحَوِّلَ الْكَهْرَبَاءِ فِي الْفُنْدُقِ. | J'ai oublié l'adaptateur électrique à l'hôtel.
+6382 | voyage | مَحْجُوزٌ | réservé, pris | adj | A2 | maḥjūz | مَحْجُوزَةٌ · مَحْجُوزُونَ | هٰذَا الْمَقْعَدُ مَحْجُوزٌ. | Cette place est réservée.
+6044 | voyage | فَارِقُ التَّوْقِيتِ | décalage horaire | n | B1 | fāriq at-tawqīt | - | شَعَرْتُ بِالتَّعَبِ بِسَبَبِ فَارِقِ التَّوْقِيتِ. | Je me suis senti fatigué à cause du décalage horaire.
+6055 | voyage | خَزَّانُ الْوَقُودِ | réservoir de carburant | n | B1 | khazzān al-waqūd | - | اِمْتَلَأَ خَزَّانُ الْوَقُودِ. | Le réservoir de carburant est plein.
+6057 | voyage | أَبْحَرَ | prendre la mer, naviguer | v | B1 | abḥara | يُبْحِرُ · إِبْحَارٌ | أَبْحَرَتِ السَّفِينَةُ مِنَ الْمِينَاءِ. | Le navire a quitté le port.
+6059 | voyage | مَقْعَدُ الْمَمَرِّ | siège côté couloir | n | B1 | maqʿad al-mamarr | - | أُفَضِّلُ مَقْعَدَ الْمَمَرِّ. | Je préfère la place côté couloir.
+6060 | voyage | مَقْصُورَةٌ | cabine, compartiment | n | B1 | maqṣūra | مَقَاصِيرُ | يَنَامُ الْمُسَافِرُونَ فِي مَقْصُورَةٍ صَغِيرَةٍ. | Les voyageurs dorment dans une petite cabine.
+6062 | voyage | عَلَى مَتْنِ الطَّائِرَةِ | à bord de l'avion | expr | B1 | ʿalā matn aṭ-ṭāʾira | - | نَحْنُ الْآنَ عَلَى مَتْنِ الطَّائِرَةِ. | Nous sommes maintenant à bord de l'avion.
+6064 | voyage | اِسْتِلَامُ الْأَمْتِعَةِ | récupération des bagages | n | B1 | istilām al-amtiʿa | - | اِنْتَظَرْنَا حَقَائِبَنَا عِنْدَ اِسْتِلَامِ الْأَمْتِعَةِ. | Nous avons attendu nos valises à la récupération des bagages.
+6065 | voyage | تَفْتِيشٌ أَمْنِيٌّ | contrôle de sécurité | n | B1 | taftīsh amnī | - | يَمُرُّ الرُّكَّابُ بِتَفْتِيشٍ أَمْنِيٍّ دَقِيقٍ. | Les passagers passent un contrôle de sécurité minutieux.
+6070 | voyage | دُوَارُ الْبَحْرِ | mal de mer | n | B1 | duwār al-baḥr | - | يُصِيبُنِي دُوَارُ الْبَحْرِ فِي السَّفِينَةِ. | J'ai le mal de mer sur le bateau.
+6076 | voyage | ذَهَابٌ وَإِيَابٌ | aller-retour | n | B1 | dhahāb wa-iyāb | - | يَسْتَغْرِقُ الذَّهَابُ وَالْإِيَابُ يَوْمًا كَامِلًا. | L'aller-retour prend une journée entière.
+6080 | voyage | طَرِيقٌ مُخْتَصَرٌ | raccourci | n | B1 | ṭarīq mukhtaṣar | طُرُقٌ مُخْتَصَرَةٌ | سَلَكْنَا طَرِيقًا مُخْتَصَرًا فَوَصَلْنَا مُبَكِّرًا. | Nous avons pris un raccourci et sommes arrivés tôt.
+6083 | voyage | عُطْلٌ | panne, défaut | n | B1 | ʿuṭl | أَعْطَالٌ | حَدَثَ عُطْلٌ فِي مُحَرِّكِ السَّيَّارَةِ. | Une panne est survenue dans le moteur de la voiture.
+6085 | voyage | حَدُّ السُّرْعَةِ | limitation de vitesse | n | B1 | ḥadd as-surʿa | - | لَا تَتَجَاوَزْ حَدَّ السُّرْعَةِ. | Ne dépasse pas la limitation de vitesse.
+6089 | voyage | مُرَاقَبَةُ الْجَوَازَاتِ | contrôle des passeports | n | B1 | murāqabat al-jawāzāt | - | وَقَفْنَا فِي طَابُورٍ أَمَامَ مُرَاقَبَةِ الْجَوَازَاتِ. | Nous avons fait la queue devant le contrôle des passeports.
+6090 | voyage | قَاعَةُ الْمُغَادَرَةِ | salle d'embarquement | n | B1 | qāʿat al-mughādara | - | جَلَسْنَا فِي قَاعَةِ الْمُغَادَرَةِ. | Nous nous sommes assis dans la salle d'embarquement.
+6091 | voyage | قَاعَةُ الْوُصُولِ | hall des arrivées | n | B1 | qāʿat al-wuṣūl | - | وَقَفَ أَبِي فِي قَاعَةِ الْوُصُولِ يَنْتَظِرُنَا. | Mon père nous attendait dans le hall des arrivées.
+6092 | voyage | مَكْتَبُ التَّسْجِيلِ | comptoir d'enregistrement | n | B1 | maktab at-tasjīl | - | سَجَّلْنَا أَمْتِعَتَنَا عِنْدَ مَكْتَبِ التَّسْجِيلِ. | Nous avons enregistré nos bagages au comptoir d'enregistrement.
+6099 | voyage | تَأْجِيرٌ | mise en location | n | B1 | taʾjīr | - | يُقَدِّمُ الْمَكْتَبُ خِدْمَةَ تَأْجِيرِ السَّيَّارَاتِ. | Le bureau propose un service de location de voitures.
+6100 | voyage | عَبَّارَةٌ | ferry, bac | n | B1 | ʿabbāra | عَبَّارَاتٌ | عَبَرْنَا الْبَحْرَ عَلَى مَتْنِ عَبَّارَةٍ. | Nous avons traversé la mer à bord d'un ferry.
+6106 | voyage | أَمْتِعَةٌ مَفْقُودَةٌ | bagages perdus | n | B1 | amtiʿa mafqūda | - | قَدَّمْتُ شَكْوَى بِسَبَبِ الْأَمْتِعَةِ الْمَفْقُودَةِ. | J'ai déposé une réclamation à cause des bagages perdus.
+6117 | voyage | بَيْتُ ضِيَافَةٍ | maison d'hôtes, chambre d'hôtes | n | B1 | bayt ḍiyāfa | بُيُوتُ ضِيَافَةٍ | أَقَمْنَا فِي بَيْتِ ضِيَافَةٍ عِنْدَ أُسْرَةٍ لَطِيفَةٍ. | Nous avons séjourné dans une maison d'hôtes chez une famille aimable.
+6120 | voyage | غُرْفَةٌ بِسَرِيرَيْنِ | chambre à deux lits | n | B1 | ghurfa bi-sarīrayn | - | طَلَبْنَا غُرْفَةً بِسَرِيرَيْنِ. | Nous avons demandé une chambre à deux lits.
+6123 | voyage | خِدْمَةُ الْإِيقَاظِ | réveil téléphonique | n | B1 | khidmat al-īqāẓ | - | طَلَبْتُ خِدْمَةَ الْإِيقَاظِ فِي السَّاعَةِ السَّادِسَةِ. | J'ai demandé le réveil téléphonique à six heures.
+6148 | voyage | طَائِرَةٌ نَفَّاثَةٌ | avion à réaction | n | B1 | ṭāʾira naffātha | طَائِرَاتٌ نَفَّاثَةٌ | عَبَرَتْ طَائِرَةٌ نَفَّاثَةٌ السَّمَاءَ. | Un avion à réaction a traversé le ciel.
+6153 | voyage | سِكَّةُ الْحَدِيدِ | chemin de fer, voie ferrée | n | B1 | sikkat al-ḥadīd | سِكَكُ الْحَدِيدِ | يَمُرُّ الْقِطَارُ عَلَى سِكَّةِ الْحَدِيدِ. | Le train roule sur la voie ferrée.
+6154 | voyage | زُجَاجٌ أَمَامِيٌّ | pare-brise | n | B1 | zujāj amāmī | - | تَكَسَّرَ الزُّجَاجُ الْأَمَامِيُّ فِي الْحَادِثِ. | Le pare-brise s'est brisé dans l'accident.
+6238 | voyage | حَافِلَةٌ صَغِيرَةٌ | minibus | n | B1 | ḥāfila ṣaghīra | حَافِلَاتٌ صَغِيرَةٌ | رَكِبَتِ الْعَائِلَةُ حَافِلَةً صَغِيرَةً. | La famille est montée dans un minibus.
+6240 | voyage | مِقْوَدٌ | volant, guidon | n | B1 | miqwad | مَقَاوِدُ | أَمْسَكَ السَّائِقُ الْمِقْوَدَ بِيَدَيْهِ. | Le conducteur a tenu le volant à deux mains.
+6256 | voyage | دَفْعٌ رُبَاعِيٌّ | quatre-quatre, traction intégrale | n | B1 | dafʿ rubāʿī | - | تَسِيرُ سَيَّارَةُ الدَّفْعِ الرُّبَاعِيِّ فِي الصَّحْرَاءِ. | La voiture à quatre roues motrices roule dans le désert.
+6259 | voyage | تَجْرِبَةُ قِيَادَةٍ | essai sur route | n | B1 | tajribat qiyāda | - | قُمْتُ بِتَجْرِبَةِ قِيَادَةٍ قَبْلَ الشِّرَاءِ. | J'ai fait un essai sur route avant l'achat.
+6271 | voyage | لَوْحَةُ التَّرْقِيمِ | plaque d'immatriculation | n | B1 | lawḥat at-tarqīm | - | كَتَبْتُ رَقْمَ لَوْحَةِ التَّرْقِيمِ. | J'ai noté le numéro de la plaque d'immatriculation.
+6273 | voyage | مِكْبَحُ الْيَدِ | frein à main | n | B1 | mikbaḥ al-yad | - | شَدَّ السَّائِقُ مِكْبَحَ الْيَدِ. | Le conducteur a serré le frein à main.
+6278 | voyage | إِطَارٌ اِحْتِيَاطِيٌّ | roue de secours | n | B1 | iṭār iḥtiyāṭī | إِطَارَاتٌ اِحْتِيَاطِيَّةٌ | غَيَّرْنَا الْإِطَارَ بِإِطَارٍ اِحْتِيَاطِيٍّ. | Nous avons remplacé le pneu par une roue de secours.
+6285 | voyage | مِضَخَّةٌ | pompe | n | B1 | miḍakhkha | مَضَخَّاتٌ | تَعْمَلُ مِضَخَّةُ الْوَقُودِ فِي الْمَحَطَّةِ. | La pompe à carburant fonctionne à la station.
+6316 | voyage | مَطَبٌّ | ralentisseur, trou d'air | n | B1 | maṭabb | مَطَبَّاتٌ | خَفَّفَ السَّائِقُ سُرْعَتَهُ قَبْلَ الْمَطَبِّ. | Le conducteur a ralenti avant le ralentisseur.
+6321 | voyage | مِرْآةٌ خَلْفِيَّةٌ | rétroviseur | n | B1 | mirʾāa khalfiyya | مَرَايَا خَلْفِيَّةٌ | نَظَرَ السَّائِقُ فِي الْمِرْآةِ الْخَلْفِيَّةِ. | Le conducteur a regardé dans le rétroviseur.
+6329 | voyage | أَفْسَحَ | faire place, céder le passage | v | B1 | afsaḥa | يُفْسِحُ · إِفْسَاحٌ | أَفْسَحَ لِي الشَّابُّ مَكَانًا فِي الْحَافِلَةِ. | Le jeune homme m'a fait une place dans le bus.
+6335 | voyage | بُرْجُ الْمُرَاقَبَةِ | tour de contrôle | n | B1 | burj al-murāqaba | - | يُوَجِّهُ بُرْجُ الْمُرَاقَبَةِ الطَّائِرَاتِ. | La tour de contrôle guide les avions.
+6356 | voyage | فَائِقُ السُّرْعَةِ | à très grande vitesse | adj | B1 | fāʾiq as-surʿa | - | سَافَرْنَا فِي قِطَارٍ فَائِقِ السُّرْعَةِ. | Nous avons voyagé dans un train à grande vitesse.
+6365 | voyage | سُتْرَةُ نَجَاةٍ | gilet de sauvetage | n | B1 | sutrat najāh | سُتَرُ نَجَاةٍ | لَبِسَ الرُّكَّابُ سُتَرَ النَّجَاةِ. | Les passagers ont enfilé leurs gilets de sauvetage.
+6368 | voyage | حَقِيبَةٌ ذَاتُ عَجَلَاتٍ | valise à roulettes | n | B1 | ḥaqība dhāt ʿajalāt | - | جَرَرْتُ حَقِيبَةً ذَاتَ عَجَلَاتٍ. | J'ai tiré une valise à roulettes.
+6372 | voyage | صَدْمَةٌ حَضَارِيَّةٌ | choc culturel | n | B1 | ṣadma ḥaḍāriyya | - | شَعَرْتُ بِصَدْمَةٍ حَضَارِيَّةٍ فِي الْيَابَانِ. | J'ai ressenti un choc culturel au Japon.
+6373 | voyage | حَاجِزُ اللُّغَةِ | barrière de la langue | n | B1 | ḥājiz al-lugha | - | يَتَعَثَّرُ الْمُسَافِرُ أَحْيَانًا بِحَاجِزِ اللُّغَةِ. | Le voyageur se heurte parfois à la barrière de la langue.
+6375 | voyage | دَرَجَةُ رِجَالِ الْأَعْمَالِ | classe affaires | n | B1 | darajat rijāl al-aʿmāl | - | سَافَرَ الْمُدِيرُ فِي دَرَجَةِ رِجَالِ الْأَعْمَالِ. | Le directeur a voyagé en classe affaires.
+6383 | expressions | رَافَقَتْكَ السَّلَامَةُ | bonne route (que la sécurité t'accompagne) | expr | B1 | rāfaqatka as-salāma | - | رَافَقَتْكَ السَّلَامَةُ يَا أَخِي. | Bonne route, mon frère.
+6388 | voyage | فِي عُرْضِ الْبَحْرِ | en pleine mer | expr | B1 | fī ʿurḍ al-baḥr | - | تَوَقَّفَتِ السَّفِينَةُ فِي عُرْضِ الْبَحْرِ. | Le navire s'est arrêté en pleine mer.
+6394 | voyage | بِأَقْصَى سُرْعَةٍ | à toute vitesse | expr | B1 | bi-aqṣā surʿa | - | رَكَضَ الْوَلَدُ بِأَقْصَى سُرْعَةٍ. | Le garçon a couru à toute vitesse.
+6045 | voyage | خَطُّ السَّيْرِ | itinéraire | n | B2 | khaṭṭ as-sayr | خُطُوطُ السَّيْرِ | رَسَمْنَا خَطَّ السَّيْرِ عَلَى الْخَرِيطَةِ. | Nous avons tracé l'itinéraire sur la carte.
+6068 | voyage | مَدْرَجٌ | piste d'atterrissage, gradins | n | B2 | madraj | مَدَارِجُ | هَبَطَتِ الطَّائِرَةُ عَلَى الْمَدْرَجِ. | L'avion a atterri sur la piste.
+6075 | voyage | تَأْمِينُ السَّفَرِ | assurance voyage | n | B2 | taʾmīn as-safar | - | اِشْتَرَيْتُ تَأْمِينَ السَّفَرِ قَبْلَ الرِّحْلَةِ. | J'ai pris une assurance voyage avant le départ.
+6093 | voyage | أَمْتِعَةٌ زَائِدَةٌ | excédent de bagages | n | B2 | amtiʿa zāʾida | - | دَفَعْنَا رُسُومًا عَنِ الْأَمْتِعَةِ الزَّائِدَةِ. | Nous avons payé des frais pour l'excédent de bagages.
+6101 | voyage | رِحْلَةٌ بَحْرِيَّةٌ | croisière, traversée | n | B1 | riḥla baḥriyya | رِحْلَاتٌ بَحْرِيَّةٌ | قَضَيْنَا أُسْبُوعًا فِي رِحْلَةٍ بَحْرِيَّةٍ. | Nous avons passé une semaine en croisière.
+6160 | voyage | مِلَاحَةٌ | navigation | n | B2 | milāḥa | - | تَطَوَّرَتْ عُلُومُ الْمِلَاحَةِ عِنْدَ الْعَرَبِ. | Les sciences de la navigation se sont développées chez les Arabes.
+6127 | voyage | سِيَاحِيٌّ | touristique | adj | B2 | siyāḥī | سِيَاحِيَّةٌ · سِيَاحِيُّونَ | هٰذِهِ الْمَدِينَةُ سِيَاحِيَّةٌ جِدًّا. | Cette ville est très touristique.
+6133 | voyage | تَوَقُّفٌ | escale, arrêt | n | B2 | tawaqquf | تَوَقُّفَاتٌ | فِي رِحْلَتِنَا تَوَقُّفٌ قَصِيرٌ فِي دُبَيٍّ. | Notre vol comporte une courte escale à Dubaï.
+6136 | societe | مُغْتَرِبٌ | expatrié | n | B2 | mughtarib | مُغْتَرِبُونَ | يُرْسِلُ الْمُغْتَرِبُ مَالًا إِلَى أُسْرَتِهِ. | L'expatrié envoie de l'argent à sa famille.
+6138 | droit | حَاجِزُ تَفْتِيشٍ | poste de contrôle | n | B2 | ḥājiz taftīsh | حَوَاجِزُ تَفْتِيشٍ | أَوْقَفَنَا الْجُنْدِيُّ عِنْدَ حَاجِزِ التَّفْتِيشِ. | Le soldat nous a arrêtés au poste de contrôle.
+6141 | droit | مَنْعُ السَّفَرِ | interdiction de voyager | n | B2 | manʿ as-safar | - | صَدَرَ قَرَارٌ بِمَنْعِ السَّفَرِ. | Une décision d'interdiction de voyager a été prise.
+6155 | voyage | مُتَعَلِّقَاتٌ | affaires, effets personnels | n | B2 | mutaʿalliqāt | - | لَا تَنْسَ مُتَعَلِّقَاتِكَ الشَّخْصِيَّةَ. | N'oublie pas tes affaires personnelles.
+6156 | voyage | مُصَدِّمٌ | pare-chocs | n | B2 | muṣaddim | مُصَدِّمَاتٌ | اِنْكَسَرَ الْمُصَدِّمُ الْأَمَامِيُّ لِلسَّيَّارَةِ. | Le pare-chocs avant de la voiture s'est cassé.
+6159 | voyage | بَعِيدُ الْمَدَى | de longue distance, de longue portée | adj | B2 | baʿīd al-madā | - | سَافَرْنَا فِي قِطَارٍ بَعِيدِ الْمَدَى. | Nous avons voyagé dans un train de longue distance.
+6164 | voyage | دَوَّاسَةٌ | pédale | n | B2 | dawwāsa | دَوَّاسَاتٌ | ضَغَطْتُ عَلَى دَوَّاسَةِ الْوَقُودِ. | J'ai appuyé sur la pédale d'accélérateur.
+6166 | voyage | غَرَقٌ | noyade, naufrage | n | B2 | gharaq | - | نَجَا الرَّجُلُ مِنَ الْغَرَقِ. | L'homme a échappé à la noyade.
+6167 | verbes-plus | أَفْرَغَ | vider, décharger | v | B2 | afragha | يُفْرِغُ · إِفْرَاغٌ | أَفْرَغَ الْعُمَّالُ الشَّاحِنَةَ. | Les ouvriers ont déchargé le camion.
+6168 | voyage | شَحْنَةٌ | cargaison, chargement | n | B2 | shaḥna | شَحَنَاتٌ | وَصَلَتِ الشَّحْنَةُ إِلَى الْمِينَاءِ. | La cargaison est arrivée au port.
+6169 | voyage | طَيَرَانٌ | aviation, vol | n | B2 | ṭayarān | - | يُحِبُّ الْوَلَدُ الطَّيَرَانَ مُنْذُ صِغَرِهِ. | Le garçon aime l'aviation depuis son enfance.
+6176 | voyage | سَيَّارَةٌ مَكْشُوفَةٌ | décapotable | n | B2 | sayyāra makshūfa | سَيَّارَاتٌ مَكْشُوفَةٌ | يَقُودُ الثَّرِيُّ سَيَّارَةً مَكْشُوفَةً. | Le riche conduit une décapotable.
+6184 | voyage | طَوْفٌ | radeau | n | B2 | ṭawf | أَطْوَافٌ | صَنَعَ الصَّيَّادُونَ طَوْفًا مِنَ الْخَشَبِ. | Les pêcheurs ont fabriqué un radeau en bois.
+6186 | metiers | مُضِيفٌ | steward, hôte de l'air | n | B2 | muḍīf | مُضِيفُونَ | قَدَّمَ الْمُضِيفُ الْمَاءَ لِلرُّكَّابِ. | Le steward a servi de l'eau aux passagers.
+6242 | voyage | رِفْرِفٌ | garde-boue, aile | n | B2 | rifrif | رَفَارِفُ | تَضَرَّرَ رِفْرِفُ السَّيَّارَةِ بَعْدَ الْحَادِثِ. | L'aile de la voiture a été endommagée après l'accident.
+6258 | metiers | وَكِيلُ سَيَّارَاتٍ | concessionnaire automobile | n | B2 | wakīl sayyārāt | وُكَلَاءُ سَيَّارَاتٍ | اِشْتَرَيْتُ سَيَّارَتِي مِنْ وَكِيلِ سَيَّارَاتٍ. | J'ai acheté ma voiture chez un concessionnaire.
+6263 | voyage | عَدَّادُ السُّرْعَةِ | compteur de vitesse | n | B2 | ʿaddād as-surʿa | - | يُشِيرُ عَدَّادُ السُّرْعَةِ إِلَى تِسْعِينَ. | Le compteur de vitesse indique quatre-vingt-dix.
+6265 | voyage | مُؤَشِّرُ الْوَقُودِ | jauge de carburant | n | B2 | muʾashshir al-waqūd | - | مُؤَشِّرُ الْوَقُودِ يُظْهِرُ أَنَّ الْخَزَّانَ فَارِغٌ. | La jauge de carburant montre que le réservoir est vide.
+6284 | voyage | مُضَادُّ التَّجَمُّدِ | antigel | n | B2 | muḍādd at-tajammud | - | أَضَافَ الْمَيْكَانِيكِيُّ مُضَادَّ التَّجَمُّدِ. | Le mécanicien a ajouté de l'antigel.
+6357 | adjectifs | مُعَطَّلٌ | en panne, hors service | adj | B2 | muʿaṭṭal | مُعَطَّلَةٌ · مُعَطَّلُونَ | الْمَصْعَدُ مُعَطَّلٌ الْيَوْمَ. | L'ascenseur est en panne aujourd'hui.
+6374 | voyage | سَيَّارَةٌ هَجِينَةٌ | véhicule hybride | n | B2 | sayyāra hajīna | سَيَّارَاتٌ هَجِينَةٌ | تَسْتَهْلِكُ السَّيَّارَةُ الْهَجِينَةُ وَقُودًا أَقَلَّ. | La voiture hybride consomme moins de carburant.
+6379 | verbes-plus | اِسْتَوْقَفَ | arrêter, héler (quelqu'un) | v | B2 | istawqafa | يَسْتَوْقِفُ · اِسْتِيقَافٌ | اِسْتَوْقَفْتُ سَيَّارَةَ أُجْرَةٍ فِي الشَّارِعِ. | J'ai hélé un taxi dans la rue.
+6389 | adjectifs | مُتَنَقِّلٌ | ambulant, mobile | adj | B2 | mutanaqqil | مُتَنَقِّلَةٌ · مُتَنَقِّلُونَ | عَمِلَ الطَّبِيبُ فِي عِيَادَةٍ مُتَنَقِّلَةٍ. | Le médecin a travaillé dans une clinique mobile.
+6142 | voyage | سِيَاحَةٌ مُفْرِطَةٌ | surtourisme | n | C1 | siyāḥa mufriṭa | - | تُعَانِي الْمَدِينَةُ مِنْ سِيَاحَةٍ مُفْرِطَةٍ. | La ville souffre d'un tourisme excessif.
+6189 | verbes-plus | زَمَّرَ | klaxonner | v | B2 | zammara | يُزَمِّرُ · تَزْمِيرٌ | زَمَّرَ السَّائِقُ لِلْمَارَّةِ. | Le conducteur a klaxonné les passants.
+6228 | sciences | مُوَلِّدٌ | générateur, alternateur | n | C1 | muwallid | مُوَلِّدَاتٌ | يُنْتِجُ الْمُوَلِّدُ الْكَهْرَبَاءَ. | Le générateur produit de l'électricité.
+6236 | voyage | عَابِرٌ لِلْقَارَّاتِ | transcontinental | adj | C2 | ʿābir lil-qārrāt | - | نُشَاهِدُ قِطَارًا عَابِرًا لِلْقَارَّاتِ. | Nous regardons un train transcontinental.
+6354 | expressions | عُنُقُ الزُّجَاجَةِ | goulet d'étranglement, impasse | n | C1 | ʿunuq az-zujāja | - | وَقَعَ الْمَشْرُوعُ فِي عُنُقِ الزُّجَاجَةِ. | Le projet s'est retrouvé dans un goulet d'étranglement.
+6289 | voyage | شَمْعَةُ الْإِشْعَالِ | bougie d'allumage | n | C1 | shamʿat al-ishʿāl | - | تَعَطَّلَتْ شَمْعَةُ الْإِشْعَالِ فَتَوَقَّفَ الْمُحَرِّكُ. | La bougie d'allumage est tombée en panne et le moteur s'est arrêté.
+6194 | voyage | طَافَ | faire le tour de, parcourir | v | C2 | ṭāfa | يَطُوفُ · طَوَافٌ | طَافَ الرَّحَّالَةُ حَوْلَ الْعَالَمِ. | Le voyageur a fait le tour du monde.
+6348 | verbes-plus | اِنْحَرَفَ | dévier, faire un écart | v | B2 | inḥarafa | يَنْحَرِفُ · اِنْحِرَافٌ | اِنْحَرَفَتِ السَّيَّارَةُ عَنِ الطَّرِيقِ. | La voiture a dévié de la route.
+6495 | voyage | عُطْلَةٌ صَيْفِيَّةٌ | vacances d'été | n | A1 | ʿuṭla ṣayfiyya | عُطَلٌ صَيْفِيَّةٌ | نَقْضِي الْعُطْلَةَ الصَّيْفِيَّةَ عِنْدَ جَدِّي. | Nous passons les vacances d'été chez mon grand-père.
+6500 | loisirs | دَلْوٌ | seau | n | A1 | dalw | دِلَاءٌ | مَلَأَ الطِّفْلُ الدَّلْوَ بِالرَّمْلِ. | L'enfant a rempli le seau de sable.
+6547 | loisirs | مَسْبَحٌ | piscine | n | A1 | masbaḥ | مَسَابِحُ | يَسْبَحُ الْأَوْلَادُ فِي الْمَسْبَحِ. | Les garçons nagent dans la piscine.
+6581 | loisirs | كُرَةُ الشَّاطِئِ | ballon de plage | n | A1 | kurat ash-shāṭiʾ | - | يَلْعَبُ الْأَطْفَالُ بِكُرَةِ الشَّاطِئِ. | Les enfants jouent avec le ballon de plage.
+6402 | sante | وَاقِي الشَّمْسِ | crème solaire | n | A2 | wāqī ash-shams | - | وَضَعْتُ وَاقِيَ الشَّمْسِ عَلَى وَجْهِي. | J'ai mis de la crème solaire sur mon visage.
+6403 | vetements | لِبَاسُ السِّبَاحَةِ | maillot de bain | n | A2 | libās as-sibāḥa | - | نَسِيتُ لِبَاسَ السِّبَاحَةِ فِي الْبَيْتِ. | J'ai oublié mon maillot de bain à la maison.
+6408 | medias | بِطَاقَةٌ بَرِيدِيَّةٌ | carte postale | n | A2 | biṭāqa barīdiyya | بِطَاقَاتٌ بَرِيدِيَّةٌ | أَرْسَلْتُ بِطَاقَةً بَرِيدِيَّةً إِلَى جَدَّتِي. | J'ai envoyé une carte postale à ma grand-mère.
+6422 | sport | تَزَلَّجَ | patiner, skier | v | A2 | tazallaja | يَتَزَلَّجُ · تَزَلُّجٌ | يَتَزَلَّجُ أَخِي عَلَى الْجَلِيدِ فِي الشِّتَاءِ. | Mon frère patine sur la glace en hiver.
+6446 | manger-boire | شِوَاءٌ | grillade, barbecue | n | A2 | shiwāʾ | - | أَكَلْنَا الشِّوَاءَ فِي الْحَدِيقَةِ. | Nous avons mangé des grillades dans le jardin.
+6447 | animaux | صَدَفَةٌ | coquillage | n | A2 | ṣadafa | صَدَفٌ | جَمَعَتِ الْبِنْتُ صَدَفًا مِنَ الشَّاطِئِ. | La fille a ramassé des coquillages sur la plage.
+6456 | nature | جُرْفٌ | falaise, berge escarpée | n | A2 | jurf | جُرُوفٌ | يَقِفُ الْبَيْتُ عَلَى حَافَّةِ الْجُرْفِ. | La maison se dresse au bord de la falaise.
+6471 | vetements | مِظَلَّةٌ | parasol, parapluie | n | A2 | miẓalla | مِظَلَّاتٌ | جَلَسْنَا تَحْتَ الْمِظَلَّةِ عَلَى الشَّاطِئِ. | Nous nous sommes assis sous le parasol sur la plage.
+6477 | voyage | إِطْلَالَةٌ | vue (sur), échappée | n | A2 | iṭlāla | إِطْلَالَاتٌ | لِغُرْفَتِنَا إِطْلَالَةٌ عَلَى الْبَحْرِ. | Notre chambre a vue sur la mer.
+6493 | voyage | حَقِيبَةُ سَفَرٍ | sac de voyage | n | A2 | ḥaqībat safar | حَقَائِبُ سَفَرٍ | وَضَعْتُ ثِيَابِي فِي حَقِيبَةِ السَّفَرِ. | J'ai mis mes vêtements dans le sac de voyage.
+6497 | voyage | مُنْتَجَعٌ | station de villégiature | n | B1 | muntajaʿ | مُنْتَجَعَاتٌ | قَضَيْنَا الْعُطْلَةَ فِي مُنْتَجَعٍ عَلَى الْبَحْرِ. | Nous avons passé les vacances dans une station balnéaire.
+6498 | loisirs | تَشَمَّسَ | prendre un bain de soleil | v | A2 | tashammasa | يَتَشَمَّسُ · تَشَمُّسٌ | تَشَمَّسْنَا عَلَى الشَّاطِئِ. | Nous avons pris un bain de soleil sur la plage.
+6541 | fetes | أَلْعَابٌ نَارِيَّةٌ | feu d'artifice | n | A2 | alʿāb nāriyya | - | شَاهَدْنَا الْأَلْعَابَ النَّارِيَّةَ لَيْلَةَ الْعِيدِ. | Nous avons vu le feu d'artifice la nuit de l'Aïd.
+6543 | sante | تَدْلِيكٌ | massage | n | A2 | tadlīk | - | يُرِيحُ التَّدْلِيكُ الْعَضَلَاتِ. | Le massage détend les muscles.
+6544 | sante | حَمَّامٌ بُخَارِيٌّ | sauna, bain de vapeur | n | A2 | ḥammām bukhārī | حَمَّامَاتٌ بُخَارِيَّةٌ | يَسْتَرِيحُ أَبِي فِي الْحَمَّامِ الْبُخَارِيِّ. | Mon père se détend au sauna.
+6560 | ecole | عَامٌ دِرَاسِيٌّ | année scolaire | n | A2 | ʿām dirāsī | أَعْوَامٌ دِرَاسِيَّةٌ | يَبْدَأُ الْعَامُ الدِّرَاسِيُّ فِي الْخَرِيفِ. | L'année scolaire commence en automne.
+6571 | ecole | عُطْلَةٌ مَدْرَسِيَّةٌ | vacances scolaires | n | A2 | ʿuṭla madrasiyya | - | تَنْتَهِي الْعُطْلَةُ الْمَدْرَسِيَّةُ فِي آخِرِ الصَّيْفِ. | Les vacances scolaires se terminent à la fin de l'été.
+6587 | voyage | غُرْفَةٌ عَائِلِيَّةٌ | chambre familiale | n | A2 | ghurfa ʿāʾiliyya | غُرَفٌ عَائِلِيَّةٌ | حَجَزْنَا غُرْفَةً عَائِلِيَّةً فِي الْفُنْدُقِ. | Nous avons réservé une chambre familiale à l'hôtel.
+6596 | voyage | دَلِيلُ السَّفَرِ | guide de voyage | n | A2 | dalīl as-safar | - | قَرَأْتُ دَلِيلَ السَّفَرِ قَبْلَ الرِّحْلَةِ. | J'ai lu le guide de voyage avant le départ.
+6604 | voyage | مَكْتَبُ السِّيَاحَةِ | office de tourisme | n | A2 | maktab as-siyāḥa | - | سَأَلْنَا فِي مَكْتَبِ السِّيَاحَةِ عَنْ جَوْلَةٍ. | Nous nous sommes renseignés sur une visite à l'office de tourisme.
+6407 | sante | لَفْحَةُ شَمْسٍ | coup de soleil | n | B1 | lafḥat shams | - | أَصَابَتْنِي لَفْحَةُ شَمْسٍ عَلَى الشَّاطِئِ. | J'ai pris un coup de soleil sur la plage.
+6410 | voyage | كِيسُ نَوْمٍ | sac de couchage | n | B1 | kīs nawm | أَكْيَاسُ نَوْمٍ | نِمْتُ فِي كِيسِ نَوْمٍ دَافِئٍ. | J'ai dormi dans un sac de couchage chaud.
+6411 | voyage | نَارُ الْمُخَيَّمِ | feu de camp | n | B1 | nār al-mukhayyam | - | جَلَسْنَا حَوْلَ نَارِ الْمُخَيَّمِ. | Nous nous sommes assis autour du feu de camp.
+6417 | voyage | مَنْزِلٌ مُتَنَقِّلٌ | camping-car | n | B1 | manzil mutanaqqil | - | سَافَرَتِ الْعَائِلَةُ فِي مَنْزِلٍ مُتَنَقِّلٍ. | La famille a voyagé en camping-car.
+6429 | fetes | عُطْلَةٌ رَسْمِيَّةٌ | jour férié | n | B1 | ʿuṭla rasmiyya | عُطَلٌ رَسْمِيَّةٌ | الْمَكَاتِبُ مُغْلَقَةٌ فِي الْعُطْلَةِ الرَّسْمِيَّةِ. | Les bureaux sont fermés les jours fériés.
+6431 | voyage | رِحْلَةٌ مُنَظَّمَةٌ | voyage organisé | n | B1 | riḥla munaẓẓama | رِحْلَاتٌ مُنَظَّمَةٌ | اِشْتَرَكْنَا فِي رِحْلَةٍ مُنَظَّمَةٍ إِلَى الْمَغْرِبِ. | Nous avons pris part à un voyage organisé au Maroc.
+6432 | verbes-plus | اِسْمَرَّ | brunir, bronzer | v | B1 | ismarra | يَسْمَرُّ · اِسْمِرَارٌ | اِسْمَرَّ وَجْهُهُ بَعْدَ أُسْبُوعٍ عَلَى الشَّاطِئِ. | Son visage a bruni après une semaine à la plage.
++ | voyage | زَوْرَقٌ | canot, petit bateau | n | A2 | zawraq | زَوَارِقُ | رَكِبْنَا زَوْرَقًا عَلَى الْبُحَيْرَةِ. | Nous sommes montés dans un canot sur le lac.
+6135 | voyage | عُطْلَةُ نِهَايَةِ الْأُسْبُوعِ | week-end | n | B1 | ʿuṭlat nihāyat al-usbūʿ | - | قَضَيْنَا عُطْلَةَ نِهَايَةِ الْأُسْبُوعِ عِنْدَ جَدِّي. | Nous avons passé le week-end chez mon grand-père.
+6686 | ville | سِقَالَةٌ | échafaudage | n | B2 | siqāla | سِقَالَاتٌ | وَقَفَ الْعُمَّالُ عَلَى السِّقَالَةِ لِيَدْهَنُوا الْجِدَارَ. | Les ouvriers se sont tenus sur l'échafaudage pour peindre le mur.
+6695 | ville | حَيٌّ عَشْوَائِيٌّ | quartier insalubre, bidonville | n | B2 | ḥayy ʿashwāʾī | أَحْيَاءٌ عَشْوَائِيَّةٌ | يَفْتَقِرُ الْحَيُّ الْعَشْوَائِيُّ إِلَى الْمَاءِ وَالْكَهْرَبَاءِ. | Le bidonville manque d'eau et d'électricité.
+6691 | societe | تَحَضُّرٌ | urbanisation, vie citadine | n | C1 | taḥaḍḍur | - | يَزْدَادُ التَّحَضُّرُ فِي الدُّوَلِ النَّامِيَةِ. | L'urbanisation progresse dans les pays en développement.
+6752 | ville | مَمْشًى | allée piétonne, promenade aménagée | n | B1 | mamshā | مَمَاشٍ | يَمْتَدُّ مَمْشًى جَمِيلٌ عَلَى طُولِ الْبَحْرِ. | Une belle promenade longe la mer.
+6960 | voyage | رَصِيفٌ بَحْرِيٌّ | jetée, quai maritime | n | C1 | raṣīf baḥrī | أَرْصِفَةٌ بَحْرِيَّةٌ | وَقَفَ الصَّيَّادُ عَلَى الرَّصِيفِ الْبَحْرِيِّ. | Le pêcheur s'est tenu sur la jetée.
+6963 | voyage | مَهْبِطُ الْمَرْوَحِيَّاتِ | héliport | n | C1 | mahbiṭ al-marwaḥiyyāt | - | يَقَعُ مَهْبِطُ الْمَرْوَحِيَّاتِ فَوْقَ الْمُسْتَشْفَى. | L'héliport se trouve au-dessus de l'hôpital.
+6967 | sciences | مَرْكَزُ بَيَانَاتٍ | centre de données | n | C1 | markaz bayānāt | مَرَاكِزُ بَيَانَاتٍ | تُخَزِّنُ الشَّرِكَةُ مَلَفَّاتِهَا فِي مَرْكَزِ بَيَانَاتٍ. | L'entreprise stocke ses fichiers dans un centre de données.
+6796 | ville | بَوَّابَةٌ دَوَّارَةٌ | tourniquet | n | B1 | bawwāba dawwāra | بَوَّابَاتٌ دَوَّارَةٌ | مَرَرْنَا مِنَ الْبَوَّابَةِ الدَّوَّارَةِ إِلَى الْمَلْعَبِ. | Nous sommes passés par le tourniquet pour entrer au stade.
+6822 | ville | جَانِبُ الطَّرِيقِ | bord de la route | n | B2 | jānib aṭ-ṭarīq | - | وَقَفَ السَّائِقُ عَلَى جَانِبِ الطَّرِيقِ. | Le conducteur s'est arrêté au bord de la route.
+6858 | societe | طَبَقَةٌ عُلْيَا | classe supérieure | n | B2 | ṭabaqa ʿulyā | - | تَسْكُنُ الطَّبَقَةُ الْعُلْيَا فِي أَحْيَاءٍ هَادِئَةٍ. | La classe supérieure habite dans des quartiers calmes.
+6878 | loisirs | قَارِئٌ نَهِمٌ | grand lecteur, rat de bibliothèque | n | B2 | qāriʾ nahim | - | جَدِّي قَارِئٌ نَهِمٌ لَا يَنَامُ قَبْلَ أَنْ يَقْرَأَ. | Mon grand-père est un grand lecteur : il ne dort pas avant de lire.
+6899 | sport | رُوحٌ رِيَاضِيَّةٌ | esprit sportif, fair-play | n | B2 | rūḥ riyāḍiyya | - | يَتَمَيَّزُ الْفَرِيقُ بِرُوحٍ رِيَاضِيَّةٍ عَالِيَةٍ. | L'équipe se distingue par un excellent esprit sportif.
+6916 | sport | مِضْمَارٌ | piste de course | n | B2 | miḍmār | مَضَامِيرُ | يَرْكُضُ الْعَدَّاؤُونَ فِي الْمِضْمَارِ. | Les coureurs courent sur la piste.
+6968 | travail | مَرْكَزُ اتِّصَالٍ | centre d'appels | n | B2 | markaz ittiṣāl | مَرَاكِزُ اتِّصَالٍ | تَعْمَلُ سَلْمَى فِي مَرْكَزِ اتِّصَالٍ. | Salma travaille dans un centre d'appels.
+6989 | adjectifs | أَصْلِيٌّ | original (non copié), d'origine | adj | B2 | aṣlī | أَصْلِيَّةٌ · أَصْلِيُّونَ | هٰذِهِ نُسْخَةٌ أَصْلِيَّةٌ مِنَ الْكِتَابِ. | C'est un exemplaire original du livre.
+6851 | societe | مُحَارِبٌ قَدِيمٌ | ancien combattant | n | B2 | muḥārib qadīm | مُحَارِبُونَ قُدَمَاءُ | يُكَرِّمُ الْبَلَدُ الْمُحَارِبِينَ الْقُدَمَاءَ. | Le pays honore ses anciens combattants.
+6892 | caractere | بَكَّاءٌ | pleurnichard, qui pleure facilement | adj | B1 | bakkāʾ | بَكَّاءَةٌ · بَكَّاؤُونَ | الطِّفْلُ بَكَّاءٌ يَبْكِي لِأَتْفَهِ سَبَبٍ. | L'enfant est pleurnichard : il pleure pour la moindre raison.
+6893 | caractere | مُقَلِّدٌ | imitateur, copieur | n | B1 | muqallid | مُقَلِّدُونَ | لَا تَكُنْ مُقَلِّدًا لِغَيْرِكَ. | Ne sois pas un simple imitateur des autres.
+6915 | sport | مَرْكَزٌ رِيَاضِيٌّ | centre sportif | n | A2 | markaz riyāḍī | مَرَاكِزُ رِيَاضِيَّةٌ | يَذْهَبُ أَخِي إِلَى الْمَرْكَزِ الرِّيَاضِيِّ كُلَّ مَسَاءٍ. | Mon frère va au centre sportif chaque soir.
+6918 | sport | حَلْبَةُ التَّزَلُّجِ | patinoire | n | A2 | ḥalbat at-tazalluj | - | نَتَزَلَّجُ عَلَى حَلْبَةِ التَّزَلُّجِ فِي الشِّتَاءِ. | Nous patinons sur la patinoire en hiver.
+6975 | maison | طَابِقٌ عُلْوِيٌّ | dernier étage, étage supérieur | n | A2 | ṭābiq ʿulwī | طَوَابِقُ عُلْوِيَّةٌ | نَسْكُنُ فِي الطَّابِقِ الْعُلْوِيِّ. | Nous habitons au dernier étage.
+6051 | voyage | شَاحِنَةٌ صَغِيرَةٌ | camionnette | n | A2 | shāḥina ṣaghīra | شَاحِنَاتٌ صَغِيرَةٌ | نَقَلْنَا الْأَثَاثَ فِي شَاحِنَةٍ صَغِيرَةٍ. | Nous avons transporté les meubles dans une camionnette.
+6063 | voyage | حَقِيبَةُ الْيَدِ | bagage à main | n | B1 | ḥaqībat al-yad | حَقَائِبُ الْيَدِ | وَضَعْتُ حَقِيبَةَ الْيَدِ فَوْقَ الْمَقْعَدِ. | J'ai posé mon bagage à main sur le siège.
+6077 | voyage | مُدَّةُ الرِّحْلَةِ | durée du trajet | n | B1 | muddat ar-riḥla | - | مُدَّةُ الرِّحْلَةِ ثَلَاثُ سَاعَاتٍ. | La durée du trajet est de trois heures.
+6081 | voyage | نِظَامُ تَحْدِيدِ الْمَوَاقِعِ | GPS | n | B1 | niẓām taḥdīd al-mawāqiʿ | - | يُرْشِدُنَا نِظَامُ تَحْدِيدِ الْمَوَاقِعِ إِلَى الطَّرِيقِ. | Le GPS nous guide sur la route.
+6097 | voyage | خِزَانَةُ الْأَمَانَاتِ | consigne, casier de consigne | n | B2 | khizānat al-amānāt | - | تَرَكْنَا حَقَائِبَنَا فِي خِزَانَةِ الْأَمَانَاتِ. | Nous avons laissé nos valises à la consigne.
+6188 | voyage | رَاكِبُ دَرَّاجَةٍ نَارِيَّةٍ | motard | n | B2 | rākib darrāja nāriyya | - | يَرْتَدِي رَاكِبُ الدَّرَّاجَةِ النَّارِيَّةِ خُوذَةً. | Le motard porte un casque.
+6208 | voyage | مَقْعَدٌ خَلْفِيٌّ | siège arrière | n | B2 | maqʿad khalfī | مَقَاعِدُ خَلْفِيَّةٌ | جَلَسَ الْأَطْفَالُ فِي الْمَقْعَدِ الْخَلْفِيِّ. | Les enfants se sont assis sur la banquette arrière.
+6239 | voyage | سَقْفٌ مُتَحَرِّكٌ | toit ouvrant | n | B2 | saqf mutaḥarrik | - | فَتَحْنَا السَّقْفَ الْمُتَحَرِّكَ لِلسَّيَّارَةِ. | Nous avons ouvert le toit ouvrant de la voiture.
+6250 | voyage | حَامِلُ أَمْتِعَةٍ | galerie de toit, porte-bagages | n | B2 | ḥāmil amtiʿa | حَوَامِلُ أَمْتِعَةٍ | رَبَطْنَا الْحَقِيبَةَ عَلَى حَامِلِ الْأَمْتِعَةِ. | Nous avons attaché la valise sur la galerie.
+6260 | voyage | وَاقِيَةُ الشَّمْسِ | pare-soleil | n | B2 | wāqiyat ash-shams | - | أَنْزَلَ السَّائِقُ وَاقِيَةَ الشَّمْسِ. | Le conducteur a baissé le pare-soleil.
+6266 | voyage | مِصْبَاحُ التَّحْذِيرِ | voyant d'alerte | n | B2 | miṣbāḥ at-taḥdhīr | مَصَابِيحُ التَّحْذِيرِ | أَضَاءَ مِصْبَاحُ التَّحْذِيرِ فِي لَوْحَةِ الْقِيَادَةِ. | Le voyant d'alerte s'est allumé au tableau de bord.
+6267 | voyage | أَضْوَاءُ الطَّوَارِئِ | feux de détresse | n | B2 | aḍwāʾ aṭ-ṭawāriʾ | - | شَغَّلَ السَّائِقُ أَضْوَاءَ الطَّوَارِئِ. | Le conducteur a mis les feux de détresse.
+6268 | voyage | أَضْوَاءُ الضَّبَابِ | feux antibrouillard | n | B2 | aḍwāʾ aḍ-ḍabāb | - | نُشَغِّلُ أَضْوَاءَ الضَّبَابِ عَلَى الطَّرِيقِ. | Nous allumons les antibrouillards sur la route.
+6270 | voyage | أَضْوَاءُ الْمَكَابِحِ | feux stop | n | B2 | aḍwāʾ al-makābiḥ | - | أَضَاءَتْ أَضْوَاءُ الْمَكَابِحِ فَجْأَةً. | Les feux stop se sont allumés soudain.
+6269 | voyage | أَضْوَاءٌ عَالِيَةٌ | pleins phares, feux de route | n | C1 | aḍwāʾ ʿāliya | - | أَطْفِئِ الْأَضْوَاءَ الْعَالِيَةَ عِنْدَ الْمُنْعَطَفِ. | Éteins les pleins phares au virage.
+6272 | voyage | رَقْمُ اللَّوْحَةِ | numéro d'immatriculation | n | B2 | raqm al-lawḥa | - | سَجَّلَ الشُّرْطِيُّ رَقْمَ اللَّوْحَةِ. | Le policier a noté le numéro de la plaque.
+6277 | voyage | إِقْفَالٌ مَرْكَزِيٌّ | verrouillage centralisé | n | B2 | iqfāl markazī | - | يُغْلِقُ الْإِقْفَالُ الْمَرْكَزِيُّ كُلَّ الْأَبْوَابِ. | Le verrouillage centralisé ferme toutes les portes.
+6281 | voyage | ضَغْطُ الْإِطَارَاتِ | pression des pneus | n | B2 | ḍaghṭ al-iṭārāt | - | نَفْحَصُ ضَغْطَ الْإِطَارَاتِ كُلَّ شَهْرٍ. | Nous vérifions la pression des pneus chaque mois.
+6311 | voyage | عَرَبَةُ الْمَطْعَمِ | wagon-restaurant | n | B2 | ʿarabat al-maṭʿam | - | تَنَاوَلْنَا الْعَشَاءَ فِي عَرَبَةِ الْمَطْعَمِ. | Nous avons dîné dans le wagon-restaurant.
+6317 | voyage | أَشْغَالُ الطَّرِيقِ | travaux sur la route | n | B1 | ashghāl aṭ-ṭarīq | - | تَسْتَمِرُّ أَشْغَالُ الطَّرِيقِ شَهْرَيْنِ. | Les travaux de la route durent deux mois.
+6320 | voyage | مِرْآةٌ جَانِبِيَّةٌ | rétroviseur extérieur | n | B1 | mirʾāa jānibiyya | مَرَايَا جَانِبِيَّةٌ | كُسِرَتِ الْمِرْآةُ الْجَانِبِيَّةُ. | Le rétroviseur extérieur a été cassé.
+6322 | voyage | ذِرَاعُ تَغْيِيرِ السُّرْعَةِ | levier de vitesse | n | B1 | dhirāʿ taghyīr as-surʿa | - | أَمْسَكَ السَّائِقُ ذِرَاعَ تَغْيِيرِ السُّرْعَةِ. | Le conducteur a saisi le levier de vitesse.
+6324 | voyage | عَادِمٌ | échappement, pot d'échappement | n | B1 | ʿādim | عَوَادِمُ | يَخْرُجُ الدُّخَانُ مِنَ الْعَادِمِ. | La fumée sort du pot d'échappement.
+6325 | voyage | فَحْصٌ فَنِّيٌّ | contrôle technique | n | B2 | faḥṣ fannī | - | تَخْضَعُ السَّيَّارَةُ لِلْفَحْصِ الْفَنِّيِّ كُلَّ سَنَةٍ. | La voiture est soumise au contrôle technique chaque année.
+6331 | voyage | لَوْحَةُ الْمُغَادَرَاتِ | tableau des départs | n | B1 | lawḥat al-mughādarāt | - | نَظَرْنَا إِلَى لَوْحَةِ الْمُغَادَرَاتِ. | Nous avons regardé le tableau des départs.
+6336 | voyage | طَيَرَانٌ اِقْتِصَادِيٌّ | vol à bas prix, compagnie low cost | n | B1 | ṭayarān iqtiṣādī | - | سَافَرْنَا بِطَيَرَانٍ اِقْتِصَادِيٍّ لِنُوَفِّرَ الْمَالَ. | Nous avons voyagé sur un vol à bas prix pour économiser.
+6351 | voyage | سَيَّارَةُ تَوْصِيلٍ | camionnette de livraison | n | B1 | sayyārat tawṣīl | - | جَاءَتْ سَيَّارَةُ التَّوْصِيلِ بِالطَّلَبِ. | La camionnette de livraison est arrivée avec la commande.
+6363 | voyage | رَقْمُ الرِّحْلَةِ | numéro de vol | n | A2 | raqm ar-riḥla | - | مَا رَقْمُ الرِّحْلَةِ؟ | Quel est le numéro du vol ?
+6362 | voyage | رِحْلَةٌ مُتَأَخِّرَةٌ | vol retardé | n | A2 | riḥla mutaʾakhkhira | رِحْلَاتٌ مُتَأَخِّرَةٌ | أُعْلِنَ عَنْ رِحْلَةٍ مُتَأَخِّرَةٍ إِلَى جِدَّةَ. | On a annoncé un vol retardé pour Djeddah.
+6361 | voyage | بِطَاقَةُ الْأَمْتِعَةِ | étiquette à bagages | n | A2 | biṭāqat al-amtiʿa | - | عَلَّقْتُ بِطَاقَةَ الْأَمْتِعَةِ عَلَى الْحَقِيبَةِ. | J'ai accroché l'étiquette à bagages sur la valise.
+6369 | voyage | وِسَادَةُ السَّفَرِ | coussin de voyage | n | A2 | wisādat as-safar | - | نِمْتُ فِي الطَّائِرَةِ عَلَى وِسَادَةِ السَّفَرِ. | J'ai dormi dans l'avion sur mon coussin de voyage.
+6386 | voyage | تَحْوِيلَةٌ | déviation, détour | n | B1 | taḥwīla | تَحْوِيلَاتٌ | أَخَذْنَا تَحْوِيلَةً بِسَبَبِ الْحَادِثِ. | Nous avons pris une déviation à cause de l'accident.
+6397 | voyage | تَخْيِيمٌ | camping | n | A2 | takhyīm | - | نُحِبُّ التَّخْيِيمَ فِي الْجَبَلِ. | Nous aimons camper à la montagne.
+6404 | vetements | مِنْشَفَةُ الشَّاطِئِ | serviette de plage | n | A2 | minshafat ash-shāṭiʾ | - | نَشَرْتُ مِنْشَفَةَ الشَّاطِئِ عَلَى الرَّمْلِ. | J'ai étalé la serviette de plage sur le sable.
+6409 | loisirs | قَلْعَةٌ رَمْلِيَّةٌ | château de sable | n | A2 | qalʿa ramliyya | قِلَاعٌ رَمْلِيَّةٌ | بَنَى الْأَطْفَالُ قَلْعَةً رَمْلِيَّةً. | Les enfants ont construit un château de sable.
+6527 | voyage | قَائِمَةُ الْأَمْتِعَةِ | liste de bagages | n | A2 | qāʾimat al-amtiʿa | - | كَتَبْتُ قَائِمَةَ الْأَمْتِعَةِ قَبْلَ السَّفَرِ. | J'ai écrit la liste des bagages avant le départ.
+6531 | manger-boire | عَرَبَةُ الْمُثَلَّجَاتِ | chariot de glaces, glacier ambulant | n | A2 | ʿarabat al-muthallajāt | - | يَقِفُ الْأَطْفَالُ حَوْلَ عَرَبَةِ الْمُثَلَّجَاتِ. | Les enfants s'attroupent autour du chariot de glaces.
+6578 | loisirs | مَسَارُ الْمَشْيِ | sentier de randonnée | n | A2 | masār al-mashy | - | نَسِيرُ فِي مَسَارِ الْمَشْيِ بَيْنَ الْأَشْجَارِ. | Nous marchons sur le sentier entre les arbres.
+6589 | voyage | مَوْعِدُ الْمُغَادَرَةِ | heure de départ (de la chambre) | n | A2 | mawʿid al-mughādara | - | مَوْعِدُ الْمُغَادَرَةِ هُوَ الظُّهْرُ. | L'heure du départ de la chambre est midi.
+6598 | voyage | فَوْجٌ سِيَاحِيٌّ | groupe de touristes | n | A2 | fawj siyāḥī | أَفْوَاجٌ سِيَاحِيَّةٌ | وَصَلَ فَوْجٌ سِيَاحِيٌّ إِلَى الْفُنْدُقِ. | Un groupe de touristes est arrivé à l'hôtel.
+6599 | voyage | جَوْلَةٌ عَلَى الْأَقْدَامِ | visite à pied | n | A2 | jawla ʿalā l-aqdām | - | قُمْنَا بِجَوْلَةٍ عَلَى الْأَقْدَامِ فِي الْمَدِينَةِ. | Nous avons fait une visite à pied de la ville.
+6602 | voyage | رَسْمُ الدُّخُولِ | droit d'entrée | n | A2 | rasm ad-dukhūl | - | رَسْمُ الدُّخُولِ إِلَى الْمَتْحَفِ رَخِيصٌ. | Le droit d'entrée du musée est bon marché.
+6605 | expressions | لَدَيَّ حَجْزٌ | j'ai une réservation | expr | A2 | ladayya ḥajz | - | لَدَيَّ حَجْزٌ بِاسْمِ أَحْمَدَ. | J'ai une réservation au nom d'Ahmed.
+6608 | voyage | خَمْسُ نُجُومٍ | cinq étoiles | expr | A2 | khams nujūm | - | نَزَلْنَا فِي فُنْدُقِ خَمْسِ نُجُومٍ. | Nous avons séjourné dans un hôtel cinq étoiles.
+6412 | sport | لَوْحُ رُكُوبِ الْأَمْوَاجِ | planche de surf | n | B1 | lawḥ rukūb al-amwāj | - | يَحْمِلُ الشَّابُّ لَوْحَ رُكُوبِ الْأَمْوَاجِ إِلَى الْبَحْرِ. | Le jeune homme porte sa planche de surf vers la mer.
+6762 | ville | مَبْنَى مَكَاتِبَ | immeuble de bureaux | n | B1 | mabnā makātib | مَبَانِي مَكَاتِبَ | يَعْمَلُ أَبِي فِي مَبْنَى مَكَاتِبَ كَبِيرٍ. | Mon père travaille dans un grand immeuble de bureaux.
+6645 | societe | مَجْلِسٌ بَلَدِيٌّ | conseil municipal | n | B2 | majlis baladī | مَجَالِسُ بَلَدِيَّةٌ | صَوَّتَ الْمَجْلِسُ الْبَلَدِيُّ عَلَى الْمَشْرُوعِ. | Le conseil municipal a voté le projet.
+6659 | expressions | عَلَى مَسَافَةِ مَشْيٍ | à distance de marche | expr | B2 | ʿalā masāfat mashy | - | الْمَدْرَسَةُ عَلَى مَسَافَةِ مَشْيٍ مِنَ الْبَيْتِ. | L'école est à distance de marche de la maison.
+6677 | ville | مَوْقِفٌ مُتَعَدِّدُ الطَّوَابِقِ | parking à étages | n | B2 | mawqif mutaʿaddid aṭ-ṭawābiq | - | رَكَنَّا سَيَّارَتَنَا فِي مَوْقِفٍ مُتَعَدِّدِ الطَّوَابِقِ. | Nous avons garé notre voiture dans un parking à étages.
+6776 | societe | ذَوُو الِاحْتِيَاجَاتِ الْخَاصَّةِ | personnes en situation de handicap | n | B2 | dhawū l-iḥtiyājāt al-khāṣṣa | - | تُخَصِّصُ الْبَلَدِيَّةُ مَوَاقِفَ لِذَوِي الِاحْتِيَاجَاتِ الْخَاصَّةِ. | La mairie réserve des places aux personnes en situation de handicap.
++ | metiers | مُنْقِذٌ | sauveteur, maître-nageur | n | B1 | munqidh | مُنْقِذُونَ | أَنْقَذَ الْمُنْقِذُ الطِّفْلَ مِنَ الْغَرَقِ. | Le sauveteur a sauvé l'enfant de la noyade.
++ | voyage | فَنَارٌ | phare (maritime) | n | B2 | fanār | فَنَارَاتٌ | يُضِيءُ الْفَنَارُ لِلسُّفُنِ لَيْلًا. | Le phare éclaire les navires la nuit.
++ | voyage | مِنْطَادٌ | montgolfière, ballon | n | B2 | minṭād | مَنَاطِيدُ | رَكِبْنَا مِنْطَادًا فَوْقَ الصَّحْرَاءِ. | Nous sommes montés dans une montgolfière au-dessus du désert.
++ | voyage | قَاطِرَةٌ | locomotive | n | B2 | qāṭira | قَاطِرَاتٌ | تَجُرُّ الْقَاطِرَةُ عَرَبَاتِ الْقِطَارِ. | La locomotive tire les wagons du train.
++ | voyage | قِطَارُ الْأَنْفَاقِ | métro | n | A2 | qiṭār al-anfāq | - | نَرْكَبُ قِطَارَ الْأَنْفَاقِ إِلَى الْعَمَلِ. | Nous prenons le métro pour aller au travail.
++ | voyage | كَاسِرُ الْأَمْوَاجِ | brise-lames | n | C1 | kāsir al-amwāj | - | يَحْمِي كَاسِرُ الْأَمْوَاجِ الْمِينَاءَ مِنَ الْعَوَاصِفِ. | Le brise-lames protège le port des tempêtes.
++ | travail | مُوَظَّفُ الِاسْتِقْبَالِ | réceptionniste | n | A2 | muwaẓẓaf al-istiqbāl | مُوَظَّفُو الِاسْتِقْبَالِ | سَأَلْنَا مُوَظَّفَ الِاسْتِقْبَالِ عَنِ الْفُطُورِ. | Nous avons interrogé le réceptionniste sur le petit-déjeuner.
++ | metiers | شُرْطِيُّ الْمُرُورِ | policier de la circulation | n | B1 | shurṭī al-murūr | - | أَشَارَ شُرْطِيُّ الْمُرُورِ إِلَى السَّائِقِ بِالتَّوَقُّفِ. | Le policier de la circulation a fait signe au conducteur de s'arrêter.
++ | voyage | شُبَّاكُ التَّذَاكِرِ | guichet | n | A2 | shubbāk at-tadhākir | شَبَابِيكُ التَّذَاكِرِ | اِشْتَرَيْتُ التَّذْكِرَةَ مِنْ شُبَّاكِ التَّذَاكِرِ. | J'ai acheté le billet au guichet.
++ | voyage | مَطَارٌ دَوْلِيٌّ | aéroport international | n | A2 | maṭār dawlī | مَطَارَاتٌ دَوْلِيَّةٌ | يَسْتَقْبِلُ الْمَطَارُ الدَّوْلِيُّ آلَافًا مِنَ الرُّكَّابِ. | L'aéroport international accueille des milliers de passagers.
++ | ville | إِنَارَةُ الشَّوَارِعِ | éclairage public | n | B1 | inārat ash-shawāriʿ | - | تَعَطَّلَتْ إِنَارَةُ الشَّوَارِعِ فِي الْحَيِّ. | L'éclairage public est tombé en panne dans le quartier.
++ | voyage | مَحَطَّةُ وَقُودٍ | station-service | n | A2 | maḥaṭṭat waqūd | مَحَطَّاتُ وَقُودٍ | مَلَأْنَا الْخَزَّانَ فِي مَحَطَّةِ وَقُودٍ. | Nous avons rempli le réservoir dans une station-service.
++ | ville | اِتِّجَاهٌ وَاحِدٌ | sens unique | n | A2 | ittijāh wāḥid | - | هٰذَا الشَّارِعُ فِي اِتِّجَاهٍ وَاحِدٍ. | Cette rue est à sens unique.
+6126 | voyage | خَارِجَ الْمَوْسِمِ | hors saison | expr | B1 | khārija l-mawsim | - | الْأَسْعَارُ أَرْخَصُ خَارِجَ الْمَوْسِمِ. | Les prix sont moins chers hors saison.
+6252 | voyage | سَيَّارَةٌ عَائِلِيَّةٌ | voiture familiale, monospace | n | B2 | sayyāra ʿāʾiliyya | سَيَّارَاتٌ عَائِلِيَّةٌ | اِشْتَرَيْنَا سَيَّارَةً عَائِلِيَّةً تَتَّسِعُ لِسَبْعَةٍ. | Nous avons acheté un monospace de sept places.
+6275 | voyage | مُثَبِّتُ السُّرْعَةِ | régulateur de vitesse | n | B2 | muthabbit as-surʿa | - | شَغَّلْتُ مُثَبِّتَ السُّرْعَةِ عَلَى الطَّرِيقِ السَّرِيعِ. | J'ai activé le régulateur de vitesse sur l'autoroute.
+6326 | voyage | اِخْتِبَارُ الْقِيَادَةِ | examen du permis de conduire | n | A2 | ikhtibār al-qiyāda | - | نَجَحَ أَخِي فِي اِخْتِبَارِ الْقِيَادَةِ. | Mon frère a réussi l'examen de conduite.
+6370 | voyage | حِزَامُ النُّقُودِ | ceinture porte-billets | n | B1 | ḥizām an-nuqūd | - | أَخْفَى السَّائِحُ مَالَهُ فِي حِزَامِ النُّقُودِ. | Le touriste a caché son argent dans sa ceinture porte-billets.
+6244 | voyage | قُفْلُ الدَّرَّاجَةِ | antivol de vélo | n | A2 | qufl ad-darrāja | - | اِشْتَرَيْتُ قُفْلَ الدَّرَّاجَةِ لِحِمَايَتِهَا مِنَ السَّرِقَةِ. | J'ai acheté un antivol pour protéger mon vélo du vol.
+6248 | voyage | مِنْفَاخُ الدَّرَّاجَةِ | pompe à vélo | n | A2 | minfākh ad-darrāja | - | نَفَخْتُ الْإِطَارَ بِمِنْفَاخِ الدَّرَّاجَةِ. | J'ai gonflé le pneu avec la pompe à vélo.
+6245 | voyage | حَامِلُ الدَّرَّاجَاتِ | porte-vélos | n | B1 | ḥāmil ad-darrājāt | - | رَكَّبَ أَبِي حَامِلَ الدَّرَّاجَاتِ عَلَى السَّيَّارَةِ. | Mon père a monté le porte-vélos sur la voiture.
+6088 | droit | مُرَاقَبَةُ الْحُدُودِ | contrôle aux frontières | n | B2 | murāqabat al-ḥudūd | - | شَدَّدَتِ الدَّوْلَةُ مُرَاقَبَةَ الْحُدُودِ. | L'État a renforcé le contrôle aux frontières.
+6087 | voyage | طَلَبُ تَأْشِيرَةٍ | demande de visa | n | B2 | ṭalab taʾshīra | طَلَبَاتُ تَأْشِيرَةٍ | قَدَّمْتُ طَلَبَ تَأْشِيرَةٍ إِلَى السَّفَارَةِ. | J'ai déposé une demande de visa à l'ambassade.
+6122 | voyage | بِطَاقَةُ الْمِفْتَاحِ | carte-clé | n | B1 | biṭāqat al-miftāḥ | - | فَتَحْتُ الْغُرْفَةَ بِبِطَاقَةِ الْمِفْتَاحِ. | J'ai ouvert la chambre avec la carte-clé.
+6406 | voyage | سَرِيرُ التَّشَمُّسِ | transat, bain de soleil | n | B1 | sarīr at-tashammus | - | اِسْتَلْقَيْنَا عَلَى سَرِيرِ التَّشَمُّسِ. | Nous nous sommes allongés sur le transat.
+6405 | voyage | كُرْسِيُّ الشَّاطِئِ | chaise longue de plage | n | B1 | kursī ash-shāṭiʾ | كَرَاسِي الشَّاطِئِ | جَلَسَ جَدِّي عَلَى كُرْسِيِّ الشَّاطِئِ. | Mon grand-père s'est assis sur la chaise de plage.
+6808 | societe | هَامِشٌ | marge, périphérie | n | C1 | hāmish | هَوَامِشُ | يَعِيشُ كَثِيرٌ مِنَ النَّاسِ عَلَى هَامِشِ الْمَدِينَةِ. | Beaucoup de gens vivent en marge de la ville.
++ | societe | سَيَّارَةُ الشُّرْطَةِ | voiture de police | n | A2 | sayyārat ash-shurṭa | - | وَصَلَتْ سَيَّارَةُ الشُّرْطَةِ بِسُرْعَةٍ. | La voiture de police est arrivée rapidement.
++ | metiers | رَجُلُ الْإِطْفَاءِ | pompier | n | B1 | rajul al-iṭfāʾ | رِجَالُ الْإِطْفَاءِ | أَنْقَذَ رَجُلُ الْإِطْفَاءِ الطِّفْلَ مِنَ الْحَرِيقِ. | Le pompier a sauvé l'enfant de l'incendie.
++ | ville | بُرْجُ السَّاعَةِ | tour de l'horloge | n | B1 | burj as-sāʿa | - | نَلْتَقِي تَحْتَ بُرْجِ السَّاعَةِ. | Nous nous retrouvons sous la tour de l'horloge.
++ | ville | مَكْتَبَةٌ عَامَّةٌ | bibliothèque publique | n | A2 | maktaba ʿāmma | مَكْتَبَاتٌ عَامَّةٌ | نَقْرَأُ الْكُتُبَ فِي الْمَكْتَبَةِ الْعَامَّةِ. | Nous lisons des livres à la bibliothèque publique.
++ | ville | حَدِيقَةُ الْحَيَوَانَاتِ | zoo | n | A2 | ḥadīqat al-ḥayawānāt | - | زُرْنَا حَدِيقَةَ الْحَيَوَانَاتِ يَوْمَ الْأَحَدِ. | Nous avons visité le zoo dimanche.
++ | sante | مَرْكَزٌ صِحِّيٌّ | centre de santé | n | A2 | markaz ṣiḥḥī | مَرَاكِزُ صِحِّيَّةٌ | يَقَعُ الْمَرْكَزُ الصِّحِّيُّ قُرْبَ الْمَدْرَسَةِ. | Le centre de santé se trouve près de l'école.
++ | histoire | خَانٌ | caravansérail, auberge de caravaniers | n | B2 | khān | خَانَاتٌ | نَزَلَ التُّجَّارُ فِي الْخَانِ لَيْلًا. | Les marchands ont passé la nuit au caravansérail.
+6475 | voyage | نُزْهَةٌ بِالْقَارِبِ | excursion en bateau | n | A2 | nuzha bil-qārib | - | قُمْنَا بِنُزْهَةٍ بِالْقَارِبِ عَلَى النَّهْرِ. | Nous avons fait une excursion en bateau sur le fleuve.
+6482 | voyage | يَوْمُ السُّوقِ | jour de marché | n | A2 | yawm as-sūq | - | يَوْمُ السُّوقِ فِي قَرْيَتِنَا هُوَ الْخَمِيسُ. | Le jour de marché dans notre village est le jeudi.
+6484 | loisirs | أَلْبُومُ صُوَرٍ | album photo | n | A2 | albūm ṣuwar | - | رَأَيْنَا صُوَرَ الْعُطْلَةِ فِي أَلْبُومِ الصُّوَرِ. | Nous avons regardé les photos des vacances dans l'album.
+6506 | loisirs | قَارِبٌ بِالدَّوَّاسَاتِ | pédalo | n | A2 | qārib bid-dawwāsāt | - | رَكِبَ الْأَوْلَادُ قَارِبًا بِالدَّوَّاسَاتِ فِي الْبُحَيْرَةِ. | Les garçons sont montés dans un pédalo sur le lac.
+6532 | manger-boire | مَقْهَى الشَّاطِئِ | café de plage, paillote | n | A2 | maqhā ash-shāṭiʾ | - | شَرِبْنَا الْعَصِيرَ فِي مَقْهَى الشَّاطِئِ. | Nous avons bu du jus au café de la plage.
++ | societe | مَرْفِقٌ عَامٌّ | service public, équipement collectif | n | B2 | marfiq ʿāmm | مَرَافِقُ عَامَّةٌ | تُدِيرُ الدَّوْلَةُ الْمَرَافِقَ الْعَامَّةَ. | L'État gère les services publics.
++ | societe | بِنْيَةٌ تَحْتِيَّةٌ | infrastructure | n | B2 | binya taḥtiyya | بُنًى تَحْتِيَّةٌ | تَحْتَاجُ الْمَدِينَةُ إِلَى بِنْيَةٍ تَحْتِيَّةٍ جَدِيدَةٍ. | La ville a besoin d'une nouvelle infrastructure.
++ | societe | تَخْطِيطٌ عُمْرَانِيٌّ | urbanisme | n | B2 | takhṭīṭ ʿumrānī | - | يُنَظِّمُ التَّخْطِيطُ الْعُمْرَانِيُّ نُمُوَّ الْمُدُنِ. | L'urbanisme organise la croissance des villes.
++ | ville | عَلَامَةُ الْمُرُورِ | panneau de signalisation | n | A2 | ʿalāmat al-murūr | عَلَامَاتُ الْمُرُورِ | تَعَلَّمَ الْأَطْفَالُ عَلَامَاتِ الْمُرُورِ فِي الْمَدْرَسَةِ. | Les enfants ont appris les panneaux de signalisation à l'école.
++ | environnement | مَحَطَّةُ شَحْنٍ | borne de recharge | n | B2 | maḥaṭṭat shaḥn | مَحَطَّاتُ شَحْنٍ | تُوجَدُ مَحَطَّةُ شَحْنٍ قُرْبَ الْمَوْقِفِ. | Il y a une borne de recharge près du parking.
++ | environnement | سَيَّارَةٌ كَهْرَبَائِيَّةٌ | voiture électrique | n | B2 | sayyāra kahrabāʾiyya | سَيَّارَاتٌ كَهْرَبَائِيَّةٌ | لَا تُلَوِّثُ السَّيَّارَةُ الْكَهْرَبَائِيَّةُ الْهَوَاءَ. | La voiture électrique ne pollue pas l'air.
++ | voyage | مَوْعِدُ الْوُصُولِ | heure d'arrivée | n | A2 | mawʿid al-wuṣūl | - | مَا مَوْعِدُ الْوُصُولِ إِلَى الْمَدِينَةِ؟ | Quelle est l'heure d'arrivée dans la ville ?
++ | voyage | مَقْصِدٌ سِيَاحِيٌّ | destination touristique | n | B1 | maqṣid siyāḥī | مَقَاصِدُ سِيَاحِيَّةٌ | مَرَّاكِشُ مَقْصِدٌ سِيَاحِيٌّ مَشْهُورٌ. | Marrakech est une destination touristique célèbre.
++ | voyage | تِذْكَارٌ | souvenir (objet) | n | A2 | tidhkār | تِذْكَارَاتٌ | اِشْتَرَيْتُ تِذْكَارًا لِأُمِّي مِنَ السُّوقِ. | J'ai acheté un souvenir pour ma mère au marché.
++ | droit | حَرَسُ الْحُدُودِ | garde-frontière | n | B2 | ḥaras al-ḥudūd | - | أَوْقَفَ حَرَسُ الْحُدُودِ الشَّاحِنَةَ لِلتَّفْتِيشِ. | Les gardes-frontières ont arrêté le camion pour le contrôler.
+6034 | voyage | بَوَّابَةُ الصُّعُودِ | porte d'embarquement | n | A2 | bawwābat aṣ-ṣuʿūd | - | تُغْلَقُ بَوَّابَةُ الصُّعُودِ قَبْلَ الْإِقْلَاعِ بِنِصْفِ سَاعَةٍ. | La porte d'embarquement ferme une demi-heure avant le décollage.
+6111 | voyage | بِطَاقَةُ تَخْفِيضٍ | carte de réduction | n | B1 | biṭāqat takhfīḍ | - | تُعْطِي بِطَاقَةُ التَّخْفِيضِ سِعْرًا أَقَلَّ لِلْقِطَارِ. | La carte de réduction donne un prix plus bas pour le train.
+6113 | voyage | دَلِيلُ الْمُحَادَثَةِ | guide de conversation | n | B1 | dalīl al-muḥādatha | - | اِشْتَرَيْتُ دَلِيلَ الْمُحَادَثَةِ قَبْلَ السَّفَرِ إِلَى تُرْكِيَا. | J'ai acheté un guide de conversation avant de partir en Turquie.
+6095 | voyage | قِطَارٌ لَيْلِيٌّ | train de nuit | n | B1 | qiṭār laylī | قِطَارَاتٌ لَيْلِيَّةٌ | سَافَرْنَا فِي قِطَارٍ لَيْلِيٍّ إِلَى أَسْوَانَ. | Nous avons voyagé de nuit en train jusqu'à Assouan.
+6312 | voyage | حَافِلَةٌ لَيْلِيَّةٌ | bus de nuit | n | A2 | ḥāfila layliyya | حَافِلَاتٌ لَيْلِيَّةٌ | تَمُرُّ الْحَافِلَةُ اللَّيْلِيَّةُ بَعْدَ مُنْتَصَفِ اللَّيْلِ. | Le bus de nuit passe après minuit.
+6364 | voyage | مَسَاحَةٌ لِلسَّاقَيْنِ | place pour les jambes | n | B1 | masāḥa lis-sāqayn | - | الْمَقْعَدُ ضَيِّقٌ وَلَا تُوجَدُ مَسَاحَةٌ لِلسَّاقَيْنِ. | Le siège est étroit et il n'y a pas de place pour les jambes.
+6366 | voyage | وَجْبَةُ الطَّائِرَةِ | repas à bord | n | B1 | wajbat aṭ-ṭāʾira | - | كَانَتْ وَجْبَةُ الطَّائِرَةِ لَذِيذَةً. | Le repas servi dans l'avion était délicieux.
+6293 | voyage | مَخْرُوطٌ مُرُورِيٌّ | cône de signalisation | n | B1 | makhrūṭ murūrī | مَخْرُوطَاتٌ مُرُورِيَّةٌ | وَضَعَ الْعُمَّالُ مَخْرُوطًا مُرُورِيًّا عِنْدَ الْحُفْرَةِ. | Les ouvriers ont placé un cône de signalisation près du trou.
+6302 | voyage | مَعْبَرُ السِّكَّةِ | passage à niveau | n | B1 | maʿbar as-sikka | - | يَنْتَظِرُ السَّائِقُونَ عِنْدَ مَعْبَرِ السِّكَّةِ. | Les conducteurs attendent au passage à niveau.
+6261 | voyage | حَامِلُ الْأَكْوَابِ | porte-gobelet | n | B1 | ḥāmil al-akwāb | - | وَضَعْتُ كُوبَ الشَّايِ فِي حَامِلِ الْأَكْوَابِ. | J'ai posé le verre de thé dans le porte-gobelet.
+6359 | voyage | قَاعَةُ الْعُبُورِ | salle de transit | n | B2 | qāʿat al-ʿubūr | - | اِنْتَظَرْنَا الطَّائِرَةَ التَّالِيَةَ فِي قَاعَةِ الْعُبُورِ. | Nous avons attendu l'avion suivant dans la salle de transit.
+6360 | voyage | جِهَازُ الْمَسْحِ الْأَمْنِيِّ | scanner de sécurité | n | B2 | jihāz al-masḥ al-amnī | - | مَرَّ الرُّكَّابُ مِنْ جِهَازِ الْمَسْحِ الْأَمْنِيِّ. | Les passagers sont passés par le scanner de sécurité.
+6328 | voyage | ضَرِيبَةُ السَّيَّارَةِ | taxe sur les véhicules | n | B2 | ḍarībat as-sayyāra | - | يَدْفَعُ أَبِي ضَرِيبَةَ السَّيَّارَةِ كُلَّ سَنَةٍ. | Mon père paie la taxe sur le véhicule chaque année.
+6314 | voyage | مَدْخَلُ الطَّرِيقِ السَّرِيعِ | bretelle d'accès | n | B2 | madkhal aṭ-ṭarīq as-sarīʿ | - | اِسْتَخْدَمْنَا مَدْخَلَ الطَّرِيقِ السَّرِيعِ بَعْدَ الْجِسْرِ. | Nous avons pris la bretelle d'accès à l'autoroute après le pont.
+6310 | voyage | بَوَّابَةُ التَّذَاكِرِ | portillon d'accès | n | B2 | bawwābat at-tadhākir | - | مَرَّرْتُ التَّذْكِرَةَ عَلَى بَوَّابَةِ التَّذَاكِرِ. | J'ai passé mon billet au portillon d'accès.
+6301 | voyage | طَرِيقٌ ذُو رُسُومٍ | route à péage | n | B2 | ṭarīq dhū rusūm | طُرُقٌ ذَاتُ رُسُومٍ | سَلَكْنَا طَرِيقًا ذَا رُسُومٍ لِنَصِلَ مُبَكِّرًا. | Nous avons pris une route à péage pour arriver plus tôt.
+6292 | voyage | مِفْتَاحٌ عَنْ بُعْدٍ | télécommande de clé | n | B2 | miftāḥ ʿan buʿd | - | فَتَحْتُ السَّيَّارَةَ بِمِفْتَاحٍ عَنْ بُعْدٍ. | J'ai ouvert la voiture avec une clé à distance.
+6294 | voyage | حَاجِزٌ وَاقٍ | glissière de sécurité | n | B2 | ḥājiz wāq | - | رَكَّبُوا حَاجِزًا وَاقِيًا عَلَى جَانِبِ الطَّرِيقِ. | Ils ont installé une glissière de sécurité au bord de la route.
+6262 | voyage | كَامِيرَا السَّيَّارَةِ | caméra embarquée | n | B2 | kāmīrā as-sayyāra | - | سَجَّلَتْ كَامِيرَا السَّيَّارَةِ الْحَادِثَ. | La caméra embarquée a enregistré l'accident.
+6241 | voyage | ذِرَاعُ الْمِكْبَحِ | levier de frein | n | B2 | dhirāʿ al-mikbaḥ | - | شَدَدْتُ ذِرَاعَ الْمِكْبَحِ بِقُوَّةٍ. | J'ai tiré fort sur le levier de frein.
+6171 | voyage | شَحْمٌ | graisse (mécanique), suif | n | B2 | shaḥm | شُحُومٌ | مَسَحَ الْمَيْكَانِيكِيُّ الشَّحْمَ عَنْ يَدَيْهِ. | Le mécanicien s'est essuyé les mains de la graisse.
+6079 | voyage | اِلْتِفَافٌ | détour, contournement | n | B2 | iltifāf | اِلْتِفَافَاتٌ | قُمْنَا بِاِلْتِفَافٍ طَوِيلٍ حَوْلَ الْجَبَلِ. | Nous avons fait un long détour autour de la montagne.
+6472 | vetements | قُبَّعَةٌ شَمْسِيَّةٌ | chapeau de soleil | n | A2 | qubbaʿa shamsiyya | قُبَّعَاتٌ شَمْسِيَّةٌ | لَبِسَتِ الطِّفْلَةُ قُبَّعَةً شَمْسِيَّةً. | La petite fille a mis un chapeau de soleil.
+6550 | voyage | غُرْفَةٌ ذَاتُ إِطْلَالَةٍ | chambre avec vue | n | A2 | ghurfa dhāt iṭlāla | - | طَلَبْنَا غُرْفَةً ذَاتَ إِطْلَالَةٍ عَلَى الْبَحْرِ. | Nous avons demandé une chambre avec vue sur la mer.
+6561 | travail | اِسْتِئْنَافُ الْعَمَلِ | reprise du travail | n | B1 | istiʾnāf al-ʿamal | - | يَكُونُ اِسْتِئْنَافُ الْعَمَلِ يَوْمَ الْأَحَدِ. | La reprise du travail a lieu dimanche.
+6560 | ecole | الْعَوْدَةُ إِلَى الْمَدَارِسِ | la rentrée des classes | expr | A2 | al-ʿawda ilā l-madāris | - | تَبْدَأُ الْعَوْدَةُ إِلَى الْمَدَارِسِ فِي الْخَرِيفِ. | La rentrée des classes a lieu à l'automne.
+6573 | voyage | رِحْلَةٌ بِالْحَافِلَةِ | excursion en car | n | A2 | riḥla bil-ḥāfila | - | نَظَّمَتِ الْمَدْرَسَةُ رِحْلَةً بِالْحَافِلَةِ إِلَى الْجَبَلِ. | L'école a organisé une excursion en car à la montagne.
+6423 | voyage | مِصْعَدُ التَّزَلُّجِ | remontée mécanique | n | B1 | miṣʿad at-tazalluj | - | رَكِبْنَا مِصْعَدَ التَّزَلُّجِ إِلَى قِمَّةِ الْجَبَلِ. | Nous avons pris la remontée mécanique jusqu'au sommet de la montagne.
+6426 | sante | مُنْتَجَعٌ صِحِّيٌّ | spa, centre de bien-être | n | B1 | muntajaʿ ṣiḥḥī | - | قَضَتْ أُمِّي عُطْلَةً فِي مُنْتَجَعٍ صِحِّيٍّ. | Ma mère a passé des vacances dans un centre de bien-être.
+6815 | travail | مُسَافِرٌ يَوْمِيٌّ | navetteur | n | B2 | musāfir yawmī | مُسَافِرُونَ يَوْمِيُّونَ | يَرْكَبُ الْمُسَافِرُ الْيَوْمِيُّ الْقِطَارَ كُلَّ صَبَاحٍ. | Le navetteur prend le train chaque matin.
+6909 | economie | أَرْضُ الْمَعَارِضِ | parc des expositions | n | B2 | arḍ al-maʿāriḍ | - | تُقَامُ الْمَعَارِضُ الدَّوْلِيَّةُ فِي أَرْضِ الْمَعَارِضِ. | Les expositions internationales ont lieu au parc des expositions.
+6927 | nature | مَوْقِعٌ خَلَّابٌ | site enchanteur, pittoresque | n | B2 | mawqiʿ khallāb | مَوَاقِعُ خَلَّابَةٌ | يَجْذِبُ الْمَوْقِعُ الْخَلَّابُ آلَافَ الزُّوَّارِ. | Ce site pittoresque attire des milliers de visiteurs.
+6953 | economie | حَيُّ الْأَعْمَالِ | quartier d'affaires | n | B2 | ḥayy al-aʿmāl | - | تَقَعُ الْبُنُوكُ فِي حَيِّ الْأَعْمَالِ. | Les banques se trouvent dans le quartier d'affaires.
+6954 | economie | مُجَمَّعُ أَعْمَالٍ | parc d'activités | n | B2 | mujammaʿ aʿmāl | مُجَمَّعَاتُ أَعْمَالٍ | تَعْمَلُ عِدَّةُ شَرِكَاتٍ فِي مُجَمَّعِ أَعْمَالٍ وَاحِدٍ. | Plusieurs entreprises travaillent dans un même parc d'activités.
+6955 | achats | مُجَمَّعٌ تِجَارِيٌّ | galerie marchande, zone commerciale | n | B2 | mujammaʿ tijārī | مُجَمَّعَاتٌ تِجَارِيَّةٌ | يَضُمُّ الْمُجَمَّعُ التِّجَارِيُّ مَتَاجِرَ كَثِيرَةً. | La galerie marchande compte de nombreux magasins.
+6888 | caractere | رُوحُ الْفَرِيقِ | esprit d'équipe | n | B2 | rūḥ al-farīq | - | يَنْجَحُ الْعَمَلُ بِرُوحِ الْفَرِيقِ. | Le travail réussit grâce à l'esprit d'équipe.
+6895 | caractere | مُتَحَذْلِقٌ | qui fait le malin, prétentieux | adj | B2 | mutaḥadhliq | مُتَحَذْلِقَةٌ · مُتَحَذْلِقُونَ | لَا أُحِبُّ الطَّالِبَ الْمُتَحَذْلِقَ. | Je n'aime pas l'étudiant qui fait le malin.
+6703 | societe | عُضْوُ الْمَجْلِسِ الْبَلَدِيِّ | conseiller municipal | n | C1 | ʿuḍw al-majlis al-baladī | أَعْضَاءُ الْمَجْلِسِ الْبَلَدِيِّ | اِنْتَخَبَ السُّكَّانُ عُضْوَ الْمَجْلِسِ الْبَلَدِيِّ. | Les habitants ont élu le conseiller municipal.
+6718 | ville | مَدِينَةٌ عِمْلَاقَةٌ | mégapole | n | C1 | madīna ʿimlāqa | مُدُنٌ عِمْلَاقَةٌ | تُعَدُّ الْقَاهِرَةُ مَدِينَةً عِمْلَاقَةً. | Le Caire est considérée comme une mégapole.
+6711 | adjectifs | مُخَصَّصٌ لِلْمُشَاةِ | piétonnier, réservé aux piétons | adj | C1 | mukhaṣṣaṣ lil-mushāh | - | هٰذَا الشَّارِعُ مُخَصَّصٌ لِلْمُشَاةِ. | Cette rue est réservée aux piétons.
+6736 | ville | حَمَّامٌ عُمُومِيٌّ | bains publics, hammam | n | C1 | ḥammām ʿumūmī | حَمَّامَاتٌ عُمُومِيَّةٌ | زُرْنَا الْحَمَّامَ الْعُمُومِيَّ الْقَدِيمَ فِي دِمَشْقَ. | Nous avons visité l'ancien hammam de Damas.
+6755 | ville | طَرِيقٌ ثُنَائِيُّ الِاتِّجَاهِ | route à double sens | n | C1 | ṭarīq thunāʾī al-ittijāh | - | وَسَّعَتِ الْبَلَدِيَّةُ طَرِيقًا ثُنَائِيَّ الِاتِّجَاهِ. | La mairie a élargi une route à double sens.
+6769 | ville | حَجَرُ الرَّصِيفِ | bordure de trottoir | n | C1 | ḥajar ar-raṣīf | - | تَعَثَّرَ الرَّجُلُ بِحَجَرِ الرَّصِيفِ. | L'homme a trébuché sur la bordure du trottoir.
+6690 | ville | أُفُقُ الْمَدِينَةِ | silhouette de la ville | n | B2 | ufuq al-madīna | - | تُزَيِّنُ الْأَبْرَاجُ أُفُقَ الْمَدِينَةِ. | Les tours ornent la silhouette de la ville.
+6664 | ville | مُرَاقِبُ الْمَوَاقِفِ | contractuel | n | B2 | murāqib al-mawāqif | مُرَاقِبُو الْمَوَاقِفِ | كَتَبَ مُرَاقِبُ الْمَوَاقِفِ مُخَالَفَةً. | Le contractuel a dressé une contravention.
+6669 | ville | دَرَّاجَاتٌ مُشْتَرَكَةٌ | vélos en libre-service | n | B2 | darrājāt mushtaraka | - | تُوَفِّرُ الْمَدِينَةُ دَرَّاجَاتٍ مُشْتَرَكَةً لِلسُّكَّانِ. | La ville met des vélos en libre-service à disposition des habitants.

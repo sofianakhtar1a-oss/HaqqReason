@@ -1,0 +1,373 @@
+9408 | arts | تَشْوِيقٌ | suspense, art de tenir en haleine | n | B2 | tashwīq | - | فِي هٰذِهِ الرِّوَايَةِ تَشْوِيقٌ كَبِيرٌ. | Il y a beaucoup de suspense dans ce roman.
+9413 | arts | عَازِفُ بِيَانُو | pianiste | n | B2 | ʿāzif biyānū | عَازِفُو بِيَانُو | أَعْجَبَنِي عَازِفُ الْبِيَانُو فِي الْحَفْلِ. | Le pianiste m'a plu pendant le concert.
+9415 | arts | حُورِيَّةُ الْبَحْرِ | sirène (créature marine) | n | B2 | ḥūriyyat al-baḥr | حُورِيَّاتُ الْبَحْرِ | تَحْكِي الْقِصَّةُ عَنْ حُورِيَّةِ الْبَحْرِ. | L'histoire parle de la sirène.
+9542 | arts | كِتَابُ قِصَصٍ | livre d'histoires | n | B2 | kitāb qiṣaṣ | كُتُبُ قِصَصٍ | قَرَأَتْ أُمِّي لِي كِتَابَ قِصَصٍ. | Ma mère m'a lu un livre d'histoires.
+9552 | arts | مِعْمَارِيٌّ | architectural | adj | B2 | miʿmārī | مِعْمَارِيَّةٌ | يَتَمَيَّزُ الْجَامِعُ بِطِرَازٍ مِعْمَارِيٍّ رَائِعٍ. | La grande mosquée se distingue par un magnifique style architectural.
+9591 | arts | صَنْجٌ | cymbale | n | B2 | ṣanj | صُنُوجٌ | ضَرَبَ الْعَازِفُ الصَّنْجَ بِقُوَّةٍ. | Le musicien a frappé la cymbale avec force.
+9623 | couleurs | يَاقُوتٌ | rubis (pierre précieuse) | n | B2 | yāqūt | يَوَاقِيتُ | فِي الْخَاتَمِ حَجَرٌ مِنَ الْيَاقُوتِ. | La bague est ornée d'un rubis.
+9211 | arts | ضَرْبَةُ فُرْشَاةٍ | coup de pinceau | n | C1 | ḍarbat furshā | ضَرَبَاتُ فُرْشَاةٍ | رَسَمَ الْفَنَّانُ اللَّوْحَةَ بِضَرَبَاتِ فُرْشَاةٍ سَرِيعَةٍ. | L'artiste a peint le tableau à coups de pinceau rapides.
+9232 | arts | نَقْشٌ بَارِزٌ | bas-relief | n | C1 | naqsh bāriz | نُقُوشٌ بَارِزَةٌ | عَلَى الْجِدَارِ نَقْشٌ بَارِزٌ قَدِيمٌ. | Sur le mur il y a un ancien bas-relief.
+9283 | arts | وَاقِعِيَّةٌ | réalisme | n | C1 | wāqiʿiyya | - | تَمِيلُ هٰذِهِ الرِّوَايَةُ إِلَى الْوَاقِعِيَّةِ. | Ce roman penche vers le réalisme.
+9286 | arts | سُورِيَالِيَّةٌ | surréalisme | n | C1 | sūriyāliyya | - | تَأَثَّرَ الرَّسَّامُ بِالسُّورِيَالِيَّةِ. | Le peintre a été influencé par le surréalisme.
+9294 | arts | تَنَاظُرٌ | symétrie | n | C1 | tanāẓur | - | فِي الْمَبْنَى تَنَاظُرٌ جَمِيلٌ بَيْنَ الْجَانِبَيْنِ. | Le bâtiment présente une belle symétrie entre les deux côtés.
+9298 | arts | مَقْطَعٌ شِعْرِيٌّ | strophe | n | C1 | maqṭaʿ shiʿrī | مَقَاطِعُ شِعْرِيَّةٌ | حَفِظْتُ الْمَقْطَعَ الْأَوَّلَ مِنَ الْقَصِيدَةِ. | J'ai appris la première strophe du poème.
+9337 | arts | رَمْزِيَّةٌ | symbolisme, caractère symbolique | n | C1 | ramziyya | - | تَظْهَرُ الرَّمْزِيَّةُ فِي أَشْعَارِهِ. | Le symbolisme apparaît dans ses poèmes.
+9400 | arts | سِينَمَائِيٌّ | cinématographique, de cinéma | adj | C1 | sīnamāʾī | سِينَمَائِيَّةٌ | شَاهَدْنَا عَرْضًا سِينَمَائِيًّا مُمْتِعًا. | Nous avons assisté à une agréable projection cinématographique.
+9429 | arts | مُخَيِّبٌ لِلْآمَالِ | décevant | adj | C1 | mukhayyib lil-āmāl | مُخَيِّبَةٌ لِلْآمَالِ | كَانَتْ نِهَايَةُ الْفِيلْمِ مُخَيِّبَةً لِلْآمَالِ. | La fin du film était décevante.
+9498 | arts | اِرْتِجَالٌ | improvisation | n | C1 | irtijāl | - | أَبْدَعَ الْعَازِفُ فِي الِارْتِجَالِ. | Le musicien a excellé dans l'improvisation.
+9215 | arts | طَلِيعِيٌّ | d'avant-garde | adj | C2 | ṭalīʿī | طَلِيعِيَّةٌ | قَدَّمَتِ الْفِرْقَةُ مَسْرَحِيَّةً طَلِيعِيَّةً. | La troupe a présenté une pièce d'avant-garde.
+9449 | arts | غِنَائِيٌّ | lyrique, de chant | adj | C2 | ghināʾī | غِنَائِيَّةٌ | شَاهَدْنَا عَرْضًا غِنَائِيًّا فِي دَارِ الْأُوبِرَا. | Nous avons vu un spectacle lyrique à l'opéra.
+9459 | arts | مَجَازِيٌّ | figuré, métaphorique | adj | C2 | majāzī | مَجَازِيَّةٌ | هٰذِهِ الْقِصَّةُ لَهَا مَعْنًى مَجَازِيٌّ. | Cette histoire a un sens figuré.
+9482 | arts | حَدَاثِيٌّ | moderniste | adj | C2 | ḥadāthī | حَدَاثِيَّةٌ | كَتَبَ الشَّاعِرُ قَصَائِدَ حَدَاثِيَّةً. | Le poète a écrit des poèmes modernistes.
+9524 | arts | نَحْتِيٌّ | sculptural, de sculpture | adj | C2 | naḥtī | نَحْتِيَّةٌ | فِي السَّاحَةِ عَمَلٌ نَحْتِيٌّ كَبِيرٌ. | Sur la place se trouve une grande œuvre sculpturale.
+9531 | arts | سِمْفُونِيٌّ | symphonique | adj | C2 | simfūnī | سِمْفُونِيَّةٌ | حَضَرْنَا حَفْلًا سِمْفُونِيًّا فِي الْمَسْرَحِ. | Nous avons assisté à un concert symphonique au théâtre.
+9540 | arts | إِفْرِيزٌ | frise | n | C2 | ifrīz | أَفَارِيزُ | يُزَيِّنُ أَعْلَى الْجِدَارِ إِفْرِيزٌ مَنْقُوشٌ. | Une frise sculptée orne le haut du mur.
+9669 | medias | هَاتِفٌ مَحْمُولٌ | téléphone portable | n | A1 | hātif maḥmūl | هَوَاتِفُ مَحْمُولَةٌ | نَسِيتُ هَاتِفِي الْمَحْمُولَ فِي الْبَيْتِ. | J'ai oublié mon téléphone portable à la maison.
+9978 | medias | قُرْصٌ مُدْمَجٌ | CD, disque compact | n | A2 | qurṣ mudmaj | أَقْرَاصٌ مُدْمَجَةٌ | اِشْتَرَيْتُ قُرْصًا مُدْمَجًا لِأَغَانِي فَيْرُوزَ. | J'ai acheté un CD des chansons de Fairouz.
+9652 | medias | مِيكْرُوفُونٌ | microphone | n | A2 | mīkrūfūn | مِيكْرُوفُونَاتٌ | تَكَلَّمَ الْخَطِيبُ أَمَامَ الْمِيكْرُوفُونِ. | L'orateur a parlé devant le microphone.
+9685 | medias | بَرْنَامَجٌ تِلْفَازِيٌّ | émission de télévision | n | A2 | barnāmaj tilfāzī | بَرَامِجُ تِلْفَازِيَّةٌ | نُشَاهِدُ بَرْنَامَجًا تِلْفَازِيًّا كُلَّ مَسَاءٍ. | Nous regardons une émission de télévision chaque soir.
+9710 | medias | جِهَازُ تَحَكُّمٍ عَنْ بُعْدٍ | télécommande | n | A2 | jihāz taḥakkum ʿan buʿd | أَجْهِزَةُ تَحَكُّمٍ عَنْ بُعْدٍ | أَيْنَ جِهَازُ التَّحَكُّمِ عَنْ بُعْدٍ؟ | Où est la télécommande ?
+9699 | medias | صُورَةٌ ذَاتِيَّةٌ | selfie, autoportrait photographique | n | A2 | ṣūra dhātiyya | صُوَرٌ ذَاتِيَّةٌ | اِلْتَقَطَتْ صُورَةً ذَاتِيَّةً أَمَامَ الْبَحْرِ. | Elle a pris un selfie devant la mer.
+9753 | medias | صَفْحَةٌ رَئِيسِيَّةٌ | page d'accueil | n | A2 | ṣafḥa raʾīsiyya | صَفَحَاتٌ رَئِيسِيَّةٌ | اُنْقُرْ عَلَى الصَّفْحَةِ الرَّئِيسِيَّةِ لِلْمَوْقِعِ. | Clique sur la page d'accueil du site.
+9766 | medias | مَحَطَّةٌ إِذَاعِيَّةٌ | station de radio | n | A2 | maḥaṭṭa idhāʿiyya | مَحَطَّاتٌ إِذَاعِيَّةٌ | أَسْتَمِعُ إِلَى مَحَطَّةٍ إِذَاعِيَّةٍ كُلَّ صَبَاحٍ. | J'écoute une station de radio chaque matin.
+9786 | medias | صَفْحَةٌ إِلِكْتُرُونِيَّةٌ | page web | n | A2 | ṣafḥa iliktrūniyya | صَفَحَاتٌ إِلِكْتُرُونِيَّةٌ | فَتَحْتُ صَفْحَةً إِلِكْتُرُونِيَّةً جَدِيدَةً. | J'ai ouvert une nouvelle page web.
+9787 | medias | كَامِيرَا رَقْمِيَّةٌ | appareil photo numérique | n | A2 | kāmīrā raqmiyya | كَامِيرَاتٌ رَقْمِيَّةٌ | أَهْدَانِي أَبِي كَامِيرَا رَقْمِيَّةً. | Mon père m'a offert un appareil photo numérique.
+9840 | medias | غِلَافُ هَاتِفٍ | coque de téléphone | n | A2 | ghilāf hātif | أَغْلِفَةُ هَاتِفٍ | اِشْتَرَيْتُ غِلَافَ هَاتِفٍ أَزْرَقَ. | J'ai acheté une coque de téléphone bleue.
+9842 | medias | شَاحِنُ هَاتِفٍ | chargeur de téléphone | n | A2 | shāḥin hātif | شَوَاحِنُ هَاتِفٍ | أَحْتَاجُ إِلَى شَاحِنِ هَاتِفٍ جَدِيدٍ. | J'ai besoin d'un nouveau chargeur de téléphone.
+9844 | medias | شَرِيحَةُ هَاتِفٍ | carte SIM | n | A2 | sharīḥat hātif | شَرَائِحُ هَاتِفٍ | وَضَعْتُ شَرِيحَةَ الْهَاتِفِ فِي الْجِهَازِ. | J'ai mis la carte SIM dans l'appareil.
+9845 | medias | بِطَاقَةُ ذَاكِرَةٍ | carte mémoire | n | A2 | biṭāqat dhākira | بِطَاقَاتُ ذَاكِرَةٍ | اِمْتَلَأَتْ بِطَاقَةُ الذَّاكِرَةِ بِالصُّوَرِ. | La carte mémoire s'est remplie de photos.
+9849 | medias | رِسَالَةٌ صَوْتِيَّةٌ | message vocal | n | A2 | risāla ṣawtiyya | رَسَائِلُ صَوْتِيَّةٌ | أَرْسَلَتْ لِي صَدِيقَتِي رِسَالَةً صَوْتِيَّةً. | Mon amie m'a envoyé un message vocal.
+9850 | medias | قَائِمَةُ جِهَاتِ الِاتِّصَالِ | liste de contacts | n | A2 | qāʾimat jihāt al-ittiṣāl | قَوَائِمُ جِهَاتِ الِاتِّصَالِ | أَضَفْتُ اسْمَهُ إِلَى قَائِمَةِ جِهَاتِ الِاتِّصَالِ. | J'ai ajouté son nom à la liste de contacts.
+9863 | medias | شَرِيطُ بَحْثٍ | barre de recherche | n | A2 | sharīṭ baḥth | أَشْرِطَةُ بَحْثٍ | اُكْتُبِ الْكَلِمَةَ فِي شَرِيطِ الْبَحْثِ. | Écris le mot dans la barre de recherche.
+9873 | medias | اِسْمُ مِلَفٍّ | nom de fichier | n | A2 | ism milaff | أَسْمَاءُ مِلَفَّاتٍ | غَيَّرْتُ اسْمَ الْمِلَفِّ. | J'ai changé le nom du fichier.
+9877 | medias | حَاسُوبٌ مَكْتَبِيٌّ | ordinateur de bureau | n | A2 | ḥāsūb maktabī | حَوَاسِيبُ مَكْتَبِيَّةٌ | عِنْدَنَا فِي الْبَيْتِ حَاسُوبٌ مَكْتَبِيٌّ. | Nous avons un ordinateur de bureau à la maison.
+9881 | medias | خَرْطُوشَةُ حِبْرٍ | cartouche d'encre | n | A2 | kharṭūshat ḥibr | خَرَاطِيشُ حِبْرٍ | نَفِدَتْ خَرْطُوشَةُ الْحِبْرِ فِي الطَّابِعَةِ. | La cartouche d'encre de l'imprimante est vide.
+9897 | medias | طَلَبُ صَدَاقَةٍ | demande d'ami | n | A2 | ṭalab ṣadāqa | طَلَبَاتُ صَدَاقَةٍ | قَبِلْتُ طَلَبَ الصَّدَاقَةِ مِنْ زَمِيلِي. | J'ai accepté la demande d'ami de mon camarade.
+9906 | medias | وَضْعُ الطَّيَرَانِ | mode avion | n | A2 | waḍʿ aṭ-ṭayarān | - | شَغَّلْتُ وَضْعَ الطَّيَرَانِ قَبْلَ الْإِقْلَاعِ. | J'ai activé le mode avion avant le décollage.
+9907 | medias | وَضْعٌ صَامِتٌ | mode silencieux | n | A2 | waḍʿ ṣāmit | - | ضَعْ هَاتِفَكَ عَلَى وَضْعٍ صَامِتٍ فِي الْمَسْجِدِ. | Mets ton téléphone en mode silencieux à la mosquée.
+9910 | medias | شَاشَةٌ مُتَشَقِّقَةٌ | écran fissuré | n | A2 | shāsha mutashaqqiqa | شَاشَاتٌ مُتَشَقِّقَةٌ | سَقَطَ الْهَاتِفُ فَصَارَتِ الشَّاشَةُ مُتَشَقِّقَةً. | Le téléphone est tombé et l'écran s'est fissuré.
+9911 | medias | مُكَالَمَةٌ فَائِتَةٌ | appel manqué | n | A2 | mukālama fāʾita | مُكَالَمَاتٌ فَائِتَةٌ | لَدَيَّ ثَلَاثُ مُكَالَمَاتٍ فَائِتَةٍ مِنْ أُمِّي. | J'ai trois appels manqués de ma mère.
+9916 | medias | إِعْدَادَاتٌ | réglages, paramètres | n | A2 | iʿdādāt | - | اِفْتَحِ الْإِعْدَادَاتِ وَغَيِّرِ اللُّغَةَ. | Ouvre les réglages et change la langue.
+9919 | medias | سَاعَةٌ ذَكِيَّةٌ | montre connectée | n | A2 | sāʿa dhakiyya | سَاعَاتٌ ذَكِيَّةٌ | تُظْهِرُ السَّاعَةُ الذَّكِيَّةُ الرَّسَائِلَ. | La montre connectée affiche les messages.
+9923 | medias | فَاكْسٌ | fax, télécopie | n | A2 | fāks | فَاكْسَاتٌ | أَرْسَلَ الْمُدِيرُ الْمُسْتَنَدَ بِالْفَاكْسِ. | Le directeur a envoyé le document par fax.
+9925 | medias | شَرِيطُ كَاسِيتٍ | cassette audio | n | A2 | sharīṭ kāsīt | أَشْرِطَةُ كَاسِيتٍ | وَجَدَ جَدِّي شَرِيطَ كَاسِيتٍ قَدِيمًا. | Mon grand-père a retrouvé une vieille cassette.
+9946 | medias | كِتَابٌ إِلِكْتُرُونِيٌّ | livre numérique | n | A2 | kitāb iliktrūnī | كُتُبٌ إِلِكْتُرُونِيَّةٌ | قَرَأْتُ كِتَابًا إِلِكْتُرُونِيًّا فِي الْقِطَارِ. | J'ai lu un livre numérique dans le train.
+9947 | medias | كِتَابٌ مَسْمُوعٌ | livre audio | n | A2 | kitāb masmūʿ | كُتُبٌ مَسْمُوعَةٌ | أَسْتَمِعُ إِلَى كِتَابٍ مَسْمُوعٍ فِي السَّيَّارَةِ. | J'écoute un livre audio dans la voiture.
+9952 | medias | تَرَكَ رِسَالَةً | laisser un message | expr | A2 | taraka risāla | - | تَرَكْتُ لَهُ رِسَالَةً عَلَى هَاتِفِهِ. | Je lui ai laissé un message sur son téléphone.
+9954 | medias | غَيَّرَ الْقَنَاةَ | changer de chaîne | expr | A2 | ghayyara al-qanāh | - | غَيَّرَ أَبِي الْقَنَاةَ لِيُشَاهِدَ الْمُبَارَاةَ. | Mon père a changé de chaîne pour regarder le match.
+9955 | medias | رَفَعَ الصَّوْتَ | monter le son | expr | A2 | rafaʿa aṣ-ṣawt | - | اِرْفَعِ الصَّوْتَ مِنْ فَضْلِكَ. | Monte le son, s'il te plaît.
+9956 | medias | خَفَضَ الصَّوْتَ | baisser le son | expr | A2 | khafaḍa aṣ-ṣawt | - | اِخْفِضِ الصَّوْتَ، فَالطِّفْلُ نَائِمٌ. | Baisse le son, l'enfant dort.
+9958 | medias | حَفِظَ الْمِلَفَّ | enregistrer un fichier | expr | A2 | ḥafiẓa al-milaff | - | حَفِظْتُ الْمِلَفَّ قَبْلَ إِغْلَاقِ الْبَرْنَامَجِ. | J'ai enregistré le fichier avant de fermer le programme.
+9960 | medias | نَشَرَ صُورَةً | publier une photo | expr | A2 | nashara ṣūra | - | نَشَرَتْ صُورَةً جَمِيلَةً لِلْحَدِيقَةِ. | Elle a publié une belle photo du jardin.
+9966 | medias | رَقْمٌ خَاطِئٌ | faux numéro | n | A2 | raqm khāṭiʾ | أَرْقَامٌ خَاطِئَةٌ | اِتَّصَلْتَ بِرَقْمٍ خَاطِئٍ. | Tu as appelé un faux numéro.
+9977 | medias | عَبْرَ الْبَرِيدِ | par la poste | adv | A2 | ʿabr al-barīd | - | أَرْسَلْتُ الطَّرْدَ عَبْرَ الْبَرِيدِ. | J'ai envoyé le colis par la poste.
+9635 | medias | عُنْوَانٌ رَئِيسِيٌّ | gros titre, manchette | n | B1 | ʿunwān raʾīsī | عَنَاوِينُ رَئِيسِيَّةٌ | قَرَأْتُ الْعُنْوَانَ الرَّئِيسِيَّ لِلصَّحِيفَةِ. | J'ai lu la manchette du journal.
+9636 | medias | نَشْرَةٌ بَرِيدِيَّةٌ | lettre d'information, newsletter | n | B1 | nashra barīdiyya | نَشَرَاتٌ بَرِيدِيَّةٌ | أَشْتَرِكُ فِي نَشْرَةٍ بَرِيدِيَّةٍ عَنِ الْعُلُومِ. | Je suis abonné à une lettre d'information scientifique.
+9637 | medias | بُودْكَاسْتٌ | podcast, balado | n | B1 | būdkāst | بُودْكَاسْتَاتٌ | أَسْتَمِعُ إِلَى بُودْكَاسْتٍ عَنِ التَّارِيخِ. | J'écoute un podcast sur l'histoire.
+9654 | medias | طَبَقٌ لَاقِطٌ | antenne parabolique | n | B1 | ṭabaq lāqiṭ | أَطْبَاقٌ لَاقِطَةٌ | رَكَّبَ الْعَامِلُ طَبَقًا لَاقِطًا عَلَى السَّطْحِ. | L'ouvrier a installé une antenne parabolique sur le toit.
+9664 | medias | مَرَّرَ | faire défiler (une page, un écran), faire passer | v | B1 | marrara | يُمَرِّرُ · تَمْرِيرٌ | مَرَّرْتُ الصَّفْحَةَ إِلَى الْأَسْفَلِ. | J'ai fait défiler la page vers le bas.
+9665 | medias | هَاشْتَاغٌ | mot-dièse, hashtag | n | B1 | hāshtāgh | هَاشْتَاغَاتٌ | اِسْتَخْدَمْنَا هَاشْتَاغًا وَاحِدًا لِلْحَمْلَةِ. | Nous avons utilisé un seul mot-dièse pour la campagne.
+9668 | medias | مُشْتَرِكٌ | abonné | n | B1 | mushtarik | مُشْتَرِكُونَ | زَادَ عَدَدُ الْمُشْتَرِكِينَ فِي الْقَنَاةِ. | Le nombre d'abonnés de la chaîne a augmenté.
+9687 | medias | خَبَرٌ عَاجِلٌ | dernière minute, information urgente | n | B1 | khabar ʿājil | أَخْبَارٌ عَاجِلَةٌ | ظَهَرَ خَبَرٌ عَاجِلٌ عَلَى الشَّاشَةِ. | Une information de dernière minute est apparue à l'écran.
+9689 | medias | بَرْنَامَجٌ حِوَارِيٌّ | talk-show | n | B1 | barnāmaj ḥiwārī | بَرَامِجُ حِوَارِيَّةٌ | اُسْتُضِيفَ الْكَاتِبُ فِي بَرْنَامَجٍ حِوَارِيٍّ. | L'écrivain a été invité dans un talk-show.
+9690 | medias | تِلْفِزْيُونُ الْوَاقِعِ | téléréalité | n | B1 | tilfizyūn al-wāqiʿ | - | لَا أُحِبُّ بَرَامِجَ تِلْفِزْيُونِ الْوَاقِعِ. | Je n'aime pas les émissions de téléréalité.
+9698 | medias | مِلَفٌّ شَخْصِيٌّ | profil | n | B1 | milaff shakhṣī | مِلَفَّاتٌ شَخْصِيَّةٌ | أَضَفْتُ صُورَةً إِلَى مِلَفِّي الشَّخْصِيِّ. | J'ai ajouté une photo à mon profil.
+9712 | medias | كَتَمَ الصَّوْتَ | couper le son | expr | B1 | katama aṣ-ṣawt | - | كَتَمْتُ الصَّوْتَ أَثْنَاءَ الِاجْتِمَاعِ. | J'ai coupé le son pendant la réunion.
+9726 | medias | فَاصِلٌ إِعْلَانِيٌّ | coupure publicitaire | n | B1 | fāṣil iʿlānī | فَوَاصِلُ إِعْلَانِيَّةٌ | يَتَكَرَّرُ الْفَاصِلُ الْإِعْلَانِيُّ كَثِيرًا. | La coupure publicitaire revient très souvent.
+9728 | medias | مُسْتَمِعٌ | auditeur | n | B1 | mustamiʿ | مُسْتَمِعُونَ | اِتَّصَلَ مُسْتَمِعٌ بِالْإِذَاعَةِ. | Un auditeur a appelé la radio.
+9733 | medias | مُسَابَقَةٌ تِلْفَازِيَّةٌ | jeu télévisé, jeu-questionnaire | n | B1 | musābaqa tilfāziyya | مُسَابَقَاتٌ تِلْفَازِيَّةٌ | فَازَ الشَّابُّ فِي مُسَابَقَةٍ تِلْفَازِيَّةٍ. | Le jeune homme a gagné un jeu télévisé.
+9740 | medias | مِنَصَّةُ بَثٍّ | plateforme de streaming | n | B1 | minaṣṣat bathth | مِنَصَّاتُ بَثٍّ | اِشْتَرَكْنَا فِي مِنَصَّةِ بَثٍّ جَدِيدَةٍ. | Nous nous sommes abonnés à une nouvelle plateforme de streaming.
+9751 | medias | نُسْخَةٌ إِلِكْتُرُونِيَّةٌ | édition en ligne, version numérique | n | B1 | nuskha iliktrūniyya | نُسَخٌ إِلِكْتُرُونِيَّةٌ | تَصْدُرُ الْجَرِيدَةُ بِنُسْخَةٍ إِلِكْتُرُونِيَّةٍ أَيْضًا. | Le journal paraît aussi en version numérique.
+9761 | arts | سِينَارْيُو | scénario | n | B1 | sīnāryū | سِينَارْيُوهَاتٌ | كَتَبَ الْأَدِيبُ سِينَارْيُو الْفِيلْمِ. | L'écrivain a écrit le scénario du film.
+9789 | medias | مَقْطَعٌ مَرْئِيٌّ | extrait vidéo, clip | n | B1 | maqṭaʿ marʾī | مَقَاطِعُ مَرْئِيَّةٌ | شَاهَدْتُ مَقْطَعًا مَرْئِيًّا قَصِيرًا عَنِ الْبَحْرِ. | J'ai regardé un court extrait vidéo sur la mer.
+9790 | medias | مُنْتَدًى | forum (en ligne) | n | B1 | muntadā | مُنْتَدَيَاتٌ | كَتَبْتُ سُؤَالِي فِي مُنْتَدًى عِلْمِيٍّ. | J'ai écrit ma question sur un forum scientifique.
+9841 | medias | وَاقِي شَاشَةٍ | protection d'écran | n | B1 | wāqī shāsha | وَاقِيَاتُ شَاشَةٍ | وَضَعْتُ وَاقِيَ شَاشَةٍ عَلَى هَاتِفِي. | J'ai posé une protection d'écran sur mon téléphone.
+9843 | medias | كَابِلُ شَحْنٍ | câble de charge | n | B1 | kābil shaḥn | كَابِلَاتُ شَحْنٍ | كَابِلُ الشَّحْنِ قَصِيرٌ جِدًّا. | Le câble de charge est très court.
+9846 | medias | هَاتِفٌ أَرْضِيٌّ | téléphone fixe | n | B1 | hātif arḍī | هَوَاتِفُ أَرْضِيَّةٌ | رَنَّ الْهَاتِفُ الْأَرْضِيُّ فِي الصَّالَةِ. | Le téléphone fixe a sonné dans le salon.
+9818 | medias | بَرِيدٌ صَوْتِيٌّ | messagerie vocale | n | B2 | barīd ṣawtī | - | تَرَكْتُ لَهُ رِسَالَةً فِي الْبَرِيدِ الصَّوْتِيِّ. | Je lui ai laissé un message sur la messagerie vocale.
+9851 | medias | شَاشَةٌ رَئِيسِيَّةٌ | écran d'accueil | n | B1 | shāsha raʾīsiyya | شَاشَاتٌ رَئِيسِيَّةٌ | رَتَّبْتُ التَّطْبِيقَاتِ عَلَى الشَّاشَةِ الرَّئِيسِيَّةِ. | J'ai rangé les applications sur l'écran d'accueil.
+9852 | medias | شَاشَةُ قَفْلٍ | écran de verrouillage | n | B1 | shāshat qafl | شَاشَاتُ قَفْلٍ | ظَهَرَتِ الرِّسَالَةُ عَلَى شَاشَةِ الْقَفْلِ. | Le message est apparu sur l'écran de verrouillage.
+9853 | medias | رَمْزُ دُخُولٍ | code d'accès | n | B1 | ramz dukhūl | رُمُوزُ دُخُولٍ | نَسِيتُ رَمْزَ الدُّخُولِ إِلَى هَاتِفِي. | J'ai oublié le code d'accès de mon téléphone.
+9855 | medias | مَتْجَرُ تَطْبِيقَاتٍ | boutique d'applications | n | B1 | matjar taṭbīqāt | مَتَاجِرُ تَطْبِيقَاتٍ | نَزَّلْتُ اللُّعْبَةَ مِنْ مَتْجَرِ التَّطْبِيقَاتِ. | J'ai téléchargé le jeu depuis la boutique d'applications.
+9856 | medias | تَحْدِيثٌ | mise à jour | n | B1 | taḥdīth | تَحْدِيثَاتٌ | يَحْتَاجُ الْهَاتِفُ إِلَى تَحْدِيثٍ جَدِيدٍ. | Le téléphone a besoin d'une nouvelle mise à jour.
+9858 | medias | حِسَابُ مُسْتَخْدِمٍ | compte utilisateur | n | B1 | ḥisāb mustakhdim | حِسَابَاتُ مُسْتَخْدِمٍ | أَنْشَأْتُ حِسَابَ مُسْتَخْدِمٍ جَدِيدًا. | J'ai créé un nouveau compte utilisateur.
+9915 | medias | بَرِيدٌ مُزْعِجٌ | pourriel, spam | n | B1 | barīd muzʿij | - | حَذَفْتُ الْبَرِيدَ الْمُزْعِجَ مِنْ صُنْدُوقِي. | J'ai supprimé les pourriels de ma boîte.
+9864 | medias | نَتَائِجُ بَحْثٍ | résultats de recherche | n | B1 | natāʾij baḥth | - | قَرَأْتُ نَتَائِجَ الْبَحْثِ بِعِنَايَةٍ. | J'ai lu attentivement les résultats de recherche.
+9865 | medias | مُتَصَفِّحٌ | navigateur internet | n | B1 | mutaṣaffiḥ | مُتَصَفِّحَاتٌ | أَفْتَحُ الْمَوْقِعَ فِي مُتَصَفِّحٍ آخَرَ. | J'ouvre le site dans un autre navigateur.
+9867 | medias | قَائِمَةٌ مُنْسَدِلَةٌ | menu déroulant | n | B1 | qāʾima munsadila | قَوَائِمُ مُنْسَدِلَةٌ | اِخْتَرِ اللُّغَةَ مِنَ الْقَائِمَةِ الْمُنْسَدِلَةِ. | Choisis la langue dans le menu déroulant.
+9868 | medias | شَرِيطُ أَدَوَاتٍ | barre d'outils | n | B1 | sharīṭ adawāt | أَشْرِطَةُ أَدَوَاتٍ | يَظْهَرُ شَرِيطُ الْأَدَوَاتِ أَعْلَى الصَّفْحَةِ. | La barre d'outils apparaît en haut de la page.
+9872 | medias | رِسَالَةُ خَطَأٍ | message d'erreur | n | B1 | risālat khaṭaʾ | رَسَائِلُ خَطَأٍ | ظَهَرَتْ رِسَالَةُ خَطَأٍ عَلَى الشَّاشَةِ. | Un message d'erreur est apparu à l'écran.
+9879 | medias | قُرْصٌ صُلْبٌ خَارِجِيٌّ | disque dur externe | n | B1 | qurṣ ṣulb khārijī | أَقْرَاصٌ صُلْبَةٌ خَارِجِيَّةٌ | نَقَلْتُ الصُّوَرَ إِلَى قُرْصٍ صُلْبٍ خَارِجِيٍّ. | J'ai transféré les photos sur un disque dur externe.
+9886 | medias | تِلْفَازٌ ذَكِيٌّ | télévision connectée | n | B1 | tilfāz dhakī | تِلْفَازَاتٌ ذَكِيَّةٌ | اِشْتَرَيْنَا تِلْفَازًا ذَكِيًّا لِلصَّالَةِ. | Nous avons acheté une télévision connectée pour le salon.
+9890 | medias | مُسَابَقَةُ مَوَاهِبَ | concours de talents | n | B1 | musābaqat mawāhib | مُسَابَقَاتُ مَوَاهِبَ | شَارَكَتْ أُخْتِي فِي مُسَابَقَةِ مَوَاهِبَ. | Ma sœur a participé à un concours de talents.
+9898 | medias | مَقْطَعٌ مُنْتَشِرٌ | vidéo virale | n | B1 | maqṭaʿ muntashir | مَقَاطِعُ مُنْتَشِرَةٌ | شَاهَدَ الْمَلَايِينُ الْمَقْطَعَ الْمُنْتَشِرَ. | Des millions de personnes ont vu la vidéo virale.
+9912 | medias | غُرْفَةُ دَرْدَشَةٍ | salon de discussion | n | B1 | ghurfat dardasha | غُرَفُ دَرْدَشَةٍ | دَخَلْتُ غُرْفَةَ دَرْدَشَةٍ لِلْمُبْرِمِجِينَ. | Je suis entré dans un salon de discussion pour programmeurs.
+9914 | medias | مُحَوِّلٌ | adaptateur, transformateur | n | B1 | muḥawwil | مُحَوِّلَاتٌ | أَحْتَاجُ إِلَى مُحَوِّلٍ لِلْقَابِسِ. | J'ai besoin d'un adaptateur pour la prise.
+9917 | medias | أَلْغَى الِاشْتِرَاكَ | se désabonner | expr | B1 | alghā al-ishtirāk | - | أَلْغَيْتُ الِاشْتِرَاكَ فِي الْقَنَاةِ. | Je me suis désabonné de la chaîne.
+9920 | medias | طَابِعَةٌ ثُلَاثِيَّةُ الْأَبْعَادِ | imprimante 3D | n | B1 | ṭābiʿa thulāthiyyat al-abʿād | طَابِعَاتٌ ثُلَاثِيَّةُ الْأَبْعَادِ | صَنَعَتِ الْمَدْرَسَةُ مُجَسَّمًا بِطَابِعَةٍ ثُلَاثِيَّةِ الْأَبْعَادِ. | L'école a fabriqué une maquette avec une imprimante 3D.
+9924 | medias | بَرْقِيَّةٌ | télégramme | n | B1 | barqiyya | بَرْقِيَّاتٌ | وَصَلَتْنَا بَرْقِيَّةٌ مِنَ الْجَدِّ. | Nous avons reçu un télégramme de grand-père.
+9948 | arts | نَاقِدٌ أَدَبِيٌّ | critique littéraire | n | B1 | nāqid adabī | نُقَّادٌ أَدَبِيُّونَ | كَتَبَ النَّاقِدُ الْأَدَبِيُّ مَقَالًا عَنِ الرِّوَايَةِ. | Le critique littéraire a écrit un article sur le roman.
+9962 | medias | مَنْ يَتَكَلَّمُ | qui est à l'appareil ? | expr | B1 | man yatakallam | - | مَنْ يَتَكَلَّمُ مِنْ فَضْلِكَ؟ | Qui est à l'appareil, s'il vous plaît ?
+9965 | medias | الْخَطُّ مَشْغُولٌ | la ligne est occupée | expr | B1 | al-khaṭṭ mashghūl | - | حَاوَلْتُ الِاتِّصَالَ لٰكِنَّ الْخَطَّ مَشْغُولٌ. | J'ai essayé d'appeler mais la ligne est occupée.
+9970 | medias | لَا تُغْلِقِ الْخَطَّ | ne quittez pas | expr | B1 | lā tughliqi al-khaṭṭ | - | لَا تُغْلِقِ الْخَطَّ مِنْ فَضْلِكَ. | Ne quittez pas, s'il vous plaît.
+9638 | medias | مُدَوِّنٌ | blogueur | n | B2 | mudawwin | مُدَوِّنُونَ | يَكْتُبُ الْمُدَوِّنُ عَنْ رِحْلَاتِهِ. | Le blogueur écrit sur ses voyages.
+9643 | medias | تَحَيُّزٌ | biais, parti pris | n | B2 | taḥayyuz | - | فِي التَّقْرِيرِ تَحَيُّزٌ وَاضِحٌ. | Le rapport contient un biais évident.
+9646 | medias | أَخْبَارٌ زَائِفَةٌ | fausses informations | n | B2 | akhbār zāʾifa | - | تَنْتَشِرُ الْأَخْبَارُ الزَّائِفَةُ بِسُرْعَةٍ. | Les fausses informations se répandent vite.
+9649 | medias | بَيَانٌ صَحَفِيٌّ | communiqué de presse | n | B2 | bayān ṣaḥafī | بَيَانَاتٌ صَحَفِيَّةٌ | أَصْدَرَتِ الشَّرِكَةُ بَيَانًا صَحَفِيًّا. | L'entreprise a publié un communiqué de presse.
+9650 | medias | مُؤْتَمَرٌ صَحَفِيٌّ | conférence de presse | n | B2 | muʾtamar ṣaḥafī | مُؤْتَمَرَاتٌ صَحَفِيَّةٌ | عَقَدَ الْوَزِيرُ مُؤْتَمَرًا صَحَفِيًّا. | Le ministre a tenu une conférence de presse.
+9657 | medias | اِسْتِطْلَاعُ رَأْيٍ | sondage | n | B2 | istiṭlāʿ raʾy | اِسْتِطْلَاعَاتُ رَأْيٍ | أَظْهَرَ اسْتِطْلَاعُ الرَّأْيِ نَتَائِجَ مُفَاجِئَةً. | Le sondage a montré des résultats surprenants.
+9660 | medias | نَاطِقٌ رَسْمِيٌّ | porte-parole | n | B2 | nāṭiq rasmī | نَاطِقُونَ رَسْمِيُّونَ | تَحَدَّثَ النَّاطِقُ الرَّسْمِيُّ بِاسْمِ الْحُكُومَةِ. | Le porte-parole a parlé au nom du gouvernement.
+9673 | medias | اِفْتِتَاحِيَّةٌ | éditorial | n | B2 | iftitāḥiyya | اِفْتِتَاحِيَّاتٌ | قَرَأْتُ افْتِتَاحِيَّةَ الْجَرِيدَةِ هٰذَا الصَّبَاحَ. | J'ai lu l'éditorial du journal ce matin.
+9674 | medias | تَغْطِيَةٌ إِعْلَامِيَّةٌ | couverture médiatique | n | B2 | taghṭiya iʿlāmiyya | تَغْطِيَاتٌ إِعْلَامِيَّةٌ | نَالَ الْحَدَثُ تَغْطِيَةً إِعْلَامِيَّةً وَاسِعَةً. | L'événement a bénéficié d'une large couverture médiatique.
+9688 | medias | أَحْدَاثٌ جَارِيَةٌ | actualité, événements en cours | n | B2 | aḥdāth jāriya | - | أُتَابِعُ الْأَحْدَاثَ الْجَارِيَةَ كُلَّ يَوْمٍ. | Je suis l'actualité chaque jour.
+9693 | medias | حُرِّيَّةُ الصَّحَافَةِ | liberté de la presse | n | B2 | ḥurriyyat aṣ-ṣaḥāfa | - | تَحْمِي الْقَوَانِينُ حُرِّيَّةَ الصَّحَافَةِ. | Les lois protègent la liberté de la presse.
+9715 | medias | تَنَمُّرٌ إِلِكْتُرُونِيٌّ | cyberharcèlement | n | B2 | tanammur iliktrūnī | - | يُعَانِي بَعْضُ الْمُرَاهِقِينَ مِنَ التَّنَمُّرِ الْإِلِكْتُرُونِيِّ. | Certains adolescents souffrent de cyberharcèlement.
+9724 | medias | إِعْلَانَاتٌ مُبَوَّبَةٌ | petites annonces | n | B2 | iʿlānāt mubawwaba | - | وَجَدْتُ الشَّقَّةَ فِي الْإِعْلَانَاتِ الْمُبَوَّبَةِ. | J'ai trouvé l'appartement dans les petites annonces.
+9735 | medias | عَلَى الْهَوَاءِ | à l'antenne, en direct à l'antenne | expr | B2 | ʿalā al-hawāʾ | - | نَحْنُ الْآنَ عَلَى الْهَوَاءِ مُبَاشَرَةً. | Nous sommes maintenant à l'antenne en direct.
+9737 | medias | وَقْتُ الذُّرْوَةِ | heure de grande écoute (télévision) | n | B2 | waqt adh-dhurwa | - | يُعْرَضُ الْمُسَلْسَلُ فِي وَقْتِ الذُّرْوَةِ. | Le feuilleton passe aux heures de grande écoute.
+9738 | medias | إِعَادَةُ بَثٍّ | rediffusion | n | B2 | iʿādat bathth | إِعَادَاتُ بَثٍّ | شَاهَدْتُ إِعَادَةَ بَثِّ الْمُبَارَاةِ. | J'ai regardé la rediffusion du match.
+9764 | medias | تَرَدُّدٌ | fréquence (radio) | n | B2 | taraddud | تَرَدُّدَاتٌ | غَيَّرْتُ تَرَدُّدَ الْمِذْيَاعِ. | J'ai changé la fréquence de la radio.
+9788 | medias | مُرْسَلٌ إِلَيْهِ | destinataire | n | B2 | mursal ilayh | - | كَتَبْتُ عُنْوَانَ الْمُرْسَلِ إِلَيْهِ عَلَى الظَّرْفِ. | J'ai écrit l'adresse du destinataire sur l'enveloppe.
+9822 | medias | مُرْسِلٌ | expéditeur, émetteur | n | B2 | mursil | مُرْسِلُونَ | لَمْ أَعْرِفِ اسْمَ الْمُرْسِلِ. | Je n'ai pas reconnu le nom de l'expéditeur.
+9792 | medias | اِتِّصَالَاتٌ | télécommunications | n | B2 | ittiṣālāt | - | تَعْمَلُ أُخْتِي فِي شَرِكَةِ اتِّصَالَاتٍ. | Ma sœur travaille dans une entreprise de télécommunications.
+9797 | medias | مَطْوِيَّةٌ | dépliant, prospectus | n | B2 | maṭwiyya | مَطْوِيَّاتٌ | وَزَّعُوا مَطْوِيَّاتٍ عَنِ الْمَعْرِضِ. | Ils ont distribué des dépliants sur l'exposition.
+9805 | medias | دَلِيلٌ هَاتِفِيٌّ | annuaire téléphonique | n | B2 | dalīl hātifī | أَدِلَّةٌ هَاتِفِيَّةٌ | بَحَثْتُ عَنِ الرَّقْمِ فِي الدَّلِيلِ الْهَاتِفِيِّ. | J'ai cherché le numéro dans l'annuaire téléphonique.
+9806 | medias | هَوَائِيٌّ | antenne (de réception) | n | B2 | hawāʾī | هَوَائِيَّاتٌ | ضَعُفَتِ الصُّورَةُ لِأَنَّ الْهَوَائِيَّ مَائِلٌ. | L'image est faible parce que l'antenne est penchée.
+9807 | medias | مُسَجِّلُ صَوْتٍ | enregistreur audio, magnétophone | n | B2 | musajjil ṣawt | مُسَجِّلَاتُ صَوْتٍ | سَجَّلْتُ الْمُحَاضَرَةَ بِمُسَجِّلِ صَوْتٍ. | J'ai enregistré la conférence avec un enregistreur audio.
+9808 | medias | كِتَابُ جَيْبٍ | livre de poche | n | B2 | kitāb jayb | كُتُبُ جَيْبٍ | آخُذُ كِتَابَ جَيْبٍ فِي كُلِّ رِحْلَةٍ. | J'emporte un livre de poche à chaque voyage.
+9810 | medias | مُتَعَدِّدُ الْوَسَائِطِ | multimédia | adj | B2 | mutaʿaddid al-wasāʾiṭ | مُتَعَدِّدَةُ الْوَسَائِطِ | عَرَضَ الْمُعَلِّمُ دَرْسًا مُتَعَدِّدَ الْوَسَائِطِ. | Le professeur a présenté un cours multimédia.
+9831 | medias | عَرْضٌ تَقْدِيمِيٌّ | diaporama, présentation | n | B2 | ʿarḍ taqdīmī | عُرُوضٌ تَقْدِيمِيَّةٌ | أَعْدَدْتُ عَرْضًا تَقْدِيمِيًّا لِلِاجْتِمَاعِ. | J'ai préparé un diaporama pour la réunion.
+9854 | medias | تَعَرُّفٌ عَلَى الْوَجْهِ | reconnaissance faciale | n | B2 | taʿarruf ʿalā al-wajh | - | يُفْتَحُ الْهَاتِفُ بِتَقْنِيَّةِ التَّعَرُّفِ عَلَى الْوَجْهِ. | Le téléphone se déverrouille par reconnaissance faciale.
+9857 | medias | نِظَامُ تَشْغِيلٍ | système d'exploitation | n | B2 | niẓām tashghīl | أَنْظِمَةُ تَشْغِيلٍ | حَدَّثْتُ نِظَامَ التَّشْغِيلِ فِي حَاسُوبِي. | J'ai mis à jour le système d'exploitation de mon ordinateur.
+9866 | medias | سِجِلُّ تَصَفُّحٍ | historique de navigation | n | B2 | sijill taṣaffuḥ | سِجِلَّاتُ تَصَفُّحٍ | مَسَحْتُ سِجِلَّ التَّصَفُّحِ. | J'ai effacé l'historique de navigation.
+9871 | medias | نَافِذَةُ حِوَارٍ | boîte de dialogue | n | B2 | nāfidhat ḥiwār | نَوَافِذُ حِوَارٍ | ظَهَرَتْ نَافِذَةُ حِوَارٍ تَسْأَلُنِي عَنِ الْحِفْظِ. | Une boîte de dialogue m'a demandé si je voulais enregistrer.
+9874 | medias | صِيغَةُ مِلَفٍّ | format de fichier | n | B2 | ṣīghat milaff | صِيَغُ مِلَفَّاتٍ | هٰذِهِ الصِّيغَةُ لَا يَدْعَمُهَا الْبَرْنَامَجُ. | Le programme ne prend pas en charge ce format.
+9875 | medias | مُعَالِجُ نُصُوصٍ | logiciel de traitement de texte | n | B2 | muʿālij nuṣūṣ | مُعَالِجَاتُ نُصُوصٍ | أَكْتُبُ الْمَقَالَ فِي مُعَالِجِ نُصُوصٍ. | J'écris l'article dans un traitement de texte.
+9899 | medias | مَوْضُوعٌ رَائِجٌ | sujet tendance | n | B2 | mawḍūʿ rāʾij | مَوْضُوعَاتٌ رَائِجَةٌ | أَصْبَحَ الْخَبَرُ مَوْضُوعًا رَائِجًا. | L'information est devenue un sujet tendance.
+9902 | medias | أَلْيَافٌ ضَوْئِيَّةٌ | fibre optique | n | B2 | alyāf ḍawʾiyya | - | رَبَطُوا الْحَيَّ بِالْإِنْتَرْنِتِ عَبْرَ أَلْيَافٍ ضَوْئِيَّةٍ. | Ils ont relié le quartier à internet par fibre optique.
+9921 | medias | وَاقِعٌ مُعَزَّزٌ | réalité augmentée | n | B2 | wāqiʿ muʿazzaz | - | تَسْتَخْدِمُ اللُّعْبَةُ تِقْنِيَّةَ الْوَاقِعِ الْمُعَزَّزِ. | Le jeu utilise la technologie de la réalité augmentée.
+9928 | medias | بَايْتٌ | octet | n | B2 | bāyt | بَايْتَاتٌ | يَحْتَوِي الْمِلَفُّ عَلَى مَلَايِينِ الْبَايْتَاتِ. | Le fichier contient des millions d'octets.
+9938 | medias | سِيَاسَةُ خُصُوصِيَّةٍ | politique de confidentialité | n | B2 | siyāsat khuṣūṣiyya | سِيَاسَاتُ خُصُوصِيَّةٍ | قَرَأْتُ سِيَاسَةَ الْخُصُوصِيَّةِ قَبْلَ التَّسْجِيلِ. | J'ai lu la politique de confidentialité avant de m'inscrire.
+9944 | medias | قَابِلٌ لِلطِّبَاعَةِ | imprimable | adj | B2 | qābil liṭ-ṭibāʿa | قَابِلَةٌ لِلطِّبَاعَةِ | هٰذَا الْمِلَفُّ قَابِلٌ لِلطِّبَاعَةِ. | Ce fichier est imprimable.
+9975 | medias | قَيْدُ الِانْتِظَارِ | en attente | adj | B2 | qayd al-intiẓār | - | طَلَبِي مَا زَالَ قَيْدَ الِانْتِظَارِ. | Ma demande est toujours en attente.
+9678 | medias | وَكَالَةُ أَنْبَاءٍ | agence de presse | n | C1 | wakālat anbāʾ | وَكَالَاتُ أَنْبَاءٍ | نَقَلَتْ وَكَالَةُ الْأَنْبَاءِ الْخَبَرَ فَوْرًا. | L'agence de presse a transmis l'information aussitôt.
+9705 | medias | غُرْفَةُ أَخْبَارٍ | salle de rédaction | n | C1 | ghurfat akhbār | غُرَفُ أَخْبَارٍ | يَعْمَلُ الصَّحَفِيُّونَ فِي غُرْفَةِ الْأَخْبَارِ لَيْلًا. | Les journalistes travaillent la nuit dans la salle de rédaction.
+9730 | medias | فَصْلِيٌّ | trimestriel, saisonnier | adj | C1 | faṣlī | فَصْلِيَّةٌ | تَصْدُرُ هٰذِهِ الْمَجَلَّةُ بِشَكْلٍ فَصْلِيٍّ. | Cette revue paraît tous les trimestres.
+9927 | medias | إِخْبَارِيٌّ | informatif, d'information | adj | C1 | ikhbārī | إِخْبَارِيَّةٌ | شَاهَدْنَا تَقْرِيرًا إِخْبَارِيًّا عَنِ الْفَيَضَانَاتِ. | Nous avons vu un reportage d'information sur les inondations.
+9749 | medias | إِثَارَةٌ | sensationnalisme, excitation | n | C2 | ithāra | - | تَعْتَمِدُ بَعْضُ الصُّحُفِ عَلَى الْإِثَارَةِ. | Certains journaux misent sur le sensationnalisme.
+5504 | medias | مَوْقِعٌ إِلِكْتُرُونِيٌّ | site web | n | A2 | mawqiʿ iliktrūnī | مَوَاقِعُ إِلِكْتُرُونِيَّةٌ | زُرْتُ الْمَوْقِعَ الْإِلِكْتُرُونِيَّ لِلْمَدْرَسَةِ. | J'ai visité le site web de l'école.
+5517 | medias | هَاتِفٌ ذَكِيٌّ | smartphone | n | A2 | hātif dhakī | هَوَاتِفُ ذَكِيَّةٌ | يَسْتَخْدِمُ أَخِي هَاتِفًا ذَكِيًّا. | Mon frère utilise un smartphone.
+5518 | sciences | حَاسُوبٌ مَحْمُولٌ | ordinateur portable | n | A2 | ḥāsūb maḥmūl | حَوَاسِيبُ مَحْمُولَةٌ | أَحْمِلُ حَاسُوبِي الْمَحْمُولَ إِلَى الْجَامِعَةِ. | J'emporte mon ordinateur portable à l'université.
+5519 | sciences | لَوْحَةُ مَفَاتِيحَ | clavier | n | A2 | lawḥat mafātīḥ | لَوْحَاتُ مَفَاتِيحَ | لَوْحَةُ الْمَفَاتِيحِ مَلِيئَةٌ بِالْغُبَارِ. | Le clavier est plein de poussière.
+5527 | sciences | اِسْمُ مُسْتَخْدِمٍ | nom d'utilisateur | n | A2 | ism mustakhdim | أَسْمَاءُ مُسْتَخْدِمِينَ | اِخْتَرِ اسْمَ مُسْتَخْدِمٍ سَهْلًا. | Choisis un nom d'utilisateur facile.
+5528 | sciences | رُوبُوتٌ | robot | n | A2 | rūbūt | رُوبُوتَاتٌ | صَنَعَ الطُّلَّابُ رُوبُوتًا صَغِيرًا. | Les étudiants ont construit un petit robot.
+5591 | sciences | مَجْمُوعَةٌ شَمْسِيَّةٌ | système solaire | n | A2 | majmūʿa shamsiyya | مَجْمُوعَاتٌ شَمْسِيَّةٌ | تَدُورُ الْكَوَاكِبُ فِي الْمَجْمُوعَةِ الشَّمْسِيَّةِ. | Les planètes tournent dans le système solaire.
+6032 | sciences | أَجْرَى تَجْرِبَةً | faire une expérience | expr | A2 | ajrā tajriba | - | أَجْرَى الطُّلَّابُ تَجْرِبَةً فِي الْمُخْتَبَرِ. | Les élèves ont fait une expérience au laboratoire.
+5480 | sciences | بَرْمَجِيَّةٌ | logiciel | n | B1 | barmajiyya | بَرْمَجِيَّاتٌ | ثَبَّتُّ بَرْمَجِيَّةً جَدِيدَةً عَلَى حَاسُوبِي. | J'ai installé un nouveau logiciel sur mon ordinateur.
+5484 | sciences | تَحْمِيلٌ | téléchargement, chargement | n | B1 | taḥmīl | تَحْمِيلَاتٌ | يَسْتَغْرِقُ تَحْمِيلُ الْمِلَفِّ دَقِيقَتَيْنِ. | Le téléchargement du fichier prend deux minutes.
+5485 | sciences | خَلَلٌ بَرْمَجِيٌّ | bogue | n | B1 | khalal barmajī | - | أَصْلَحَ الْمُبَرْمِجُ الْخَلَلَ الْبَرْمَجِيَّ. | Le programmeur a corrigé le bogue.
+5496 | sciences | لَاسِلْكِيٌّ | sans fil | adj | B1 | lāsilkī | لَاسِلْكِيَّةٌ | اِشْتَرَيْتُ فَأْرَةً لَاسِلْكِيَّةً. | J'ai acheté une souris sans fil.
+5508 | sciences | أُكْسِجِينٌ | oxygène | n | B1 | uksijīn | - | يَحْتَاجُ الْإِنْسَانُ إِلَى الْأُكْسِجِينِ لِيَعِيشَ. | L'être humain a besoin d'oxygène pour vivre.
+5511 | sciences | مَادَّةٌ كِيمْيَائِيَّةٌ | produit chimique | n | B1 | mādda kīmyāʾiyya | مَوَادُّ كِيمْيَائِيَّةٌ | لَا تَلْمِسِ الْمَادَّةَ الْكِيمْيَائِيَّةَ بِيَدِكَ. | Ne touche pas le produit chimique avec la main.
+5522 | sciences | مُحَرِّكُ بَحْثٍ | moteur de recherche | n | B1 | muḥarrik baḥth | مُحَرِّكَاتُ بَحْثٍ | أَسْتَخْدِمُ مُحَرِّكَ بَحْثٍ لِإِيجَادِ الْمَعْلُومَاتِ. | J'utilise un moteur de recherche pour trouver des informations.
+5532 | sciences | قَمَرٌ اصْطِنَاعِيٌّ | satellite | n | B1 | qamar iṣṭināʿī | أَقْمَارٌ اصْطِنَاعِيَّةٌ | أَطْلَقُوا قَمَرًا اصْطِنَاعِيًّا جَدِيدًا. | Ils ont lancé un nouveau satellite.
+5544 | sciences | مِعْطَفُ مُخْتَبَرٍ | blouse de laboratoire | n | B1 | miʿṭaf mukhtabar | مَعَاطِفُ مُخْتَبَرٍ | لَبِسَ الْعَالِمُ مِعْطَفَ الْمُخْتَبَرِ. | Le savant a enfilé sa blouse de laboratoire.
+5545 | sciences | أُنْبُوبُ اخْتِبَارٍ | éprouvette, tube à essai | n | B1 | unbūb ikhtibār | أَنَابِيبُ اخْتِبَارٍ | صَبَّ الطَّالِبُ الْمَاءَ فِي أُنْبُوبِ الِاخْتِبَارِ. | L'élève a versé l'eau dans l'éprouvette.
+5546 | sciences | عَدَسَةٌ مُكَبِّرَةٌ | loupe | n | B1 | ʿadasa mukabbira | عَدَسَاتٌ مُكَبِّرَةٌ | نَظَرْتُ إِلَى الْحَشَرَةِ بِعَدَسَةٍ مُكَبِّرَةٍ. | J'ai regardé l'insecte avec une loupe.
+5585 | sciences | لَيْزَرٌ | laser | n | B1 | layzar | - | يَسْتَخْدِمُ الطَّبِيبُ أَشِعَّةَ اللَّيْزَرِ فِي الْعَمَلِيَّةِ. | Le médecin utilise des rayons laser pendant l'opération.
+5599 | sciences | مَحَطَّةٌ فَضَائِيَّةٌ | station spatiale | n | B1 | maḥaṭṭa faḍāʾiyya | مَحَطَّاتٌ فَضَائِيَّةٌ | يَعِيشُ رُوَّادُ الْفَضَاءِ فِي مَحَطَّةٍ فَضَائِيَّةٍ. | Les astronautes vivent dans une station spatiale.
+5602 | sciences | ذَكَاءٌ اصْطِنَاعِيٌّ | intelligence artificielle | n | B1 | dhakāʾ iṣṭināʿī | - | يُغَيِّرُ الذَّكَاءُ الِاصْطِنَاعِيُّ طَرِيقَةَ عَمَلِنَا. | L'intelligence artificielle change notre façon de travailler.
+5608 | sciences | رَسْمٌ بَيَانِيٌّ | graphique | n | B1 | rasm bayānī | رُسُومٌ بَيَانِيَّةٌ | يُوَضِّحُ الرَّسْمُ الْبَيَانِيُّ زِيَادَةَ الْمَبِيعَاتِ. | Le graphique montre la hausse des ventes.
+5622 | sciences | ذَرِّيٌّ | atomique | adj | B1 | dharrī | ذَرِّيَّةٌ | دَرَسْنَا الْبِنَاءَ الذَّرِّيَّ لِلْمَادَّةِ. | Nous avons étudié la structure atomique de la matière.
+5628 | sciences | فُولَاذٌ | acier | n | B1 | fūlādh | - | صُنِعَ الْجِسْرُ مِنَ الْفُولَاذِ. | Le pont est fait d'acier.
+6012 | sciences | دَرْبُ التَّبَّانَةِ | Voie lactée | n | B1 | darb at-tabbāna | - | نَرَى دَرْبَ التَّبَّانَةِ فِي لَيَالِي الصَّحْرَاءِ. | On voit la Voie lactée dans les nuits du désert.
+6013 | sciences | مَكُّوكٌ فَضَائِيٌّ | navette spatiale | n | B1 | makkūk faḍāʾī | مَكُّوكَاتٌ فَضَائِيَّةٌ | أَقْلَعَ الْمَكُّوكُ الْفَضَائِيُّ مِنَ الْقَاعِدَةِ. | La navette spatiale a décollé de la base.
+5475 | sciences | جُزَيْءٌ | molécule | n | B2 | juzayʾ | جُزَيْئَاتٌ | يَتَكَوَّنُ جُزَيْءُ الْمَاءِ مِنْ ثَلَاثِ ذَرَّاتٍ. | La molécule d'eau est formée de trois atomes.
+5479 | sciences | خَوَارِزْمِيَّةٌ | algorithme | n | B2 | khawārizmiyya | خَوَارِزْمِيَّاتٌ | تَعْتَمِدُ الْبَرْمَجَةُ عَلَى خَوَارِزْمِيَّةٍ دَقِيقَةٍ. | La programmation repose sur un algorithme précis.
+5481 | sciences | عَتَادٌ | matériel informatique, équipement | n | B2 | ʿatād | - | عَتَادُ الْحَاسُوبِ قَدِيمٌ جِدًّا. | Le matériel de l'ordinateur est très ancien.
+5482 | sciences | مُعَالِجٌ مَرْكَزِيٌّ | processeur | n | B2 | muʿālij markazī | مُعَالِجَاتٌ مَرْكَزِيَّةٌ | يَتَحَكَّمُ الْمُعَالِجُ الْمَرْكَزِيُّ فِي سُرْعَةِ الْحَاسُوبِ. | Le processeur détermine la vitesse de l'ordinateur.
+5483 | sciences | قَاعِدَةُ بَيَانَاتٍ | base de données | n | B2 | qāʿidat bayānāt | قَوَاعِدُ بَيَانَاتٍ | تَحْفَظُ الْمَكْتَبَةُ أَسْمَاءَ الْكُتُبِ فِي قَاعِدَةِ بَيَانَاتٍ. | La bibliothèque garde les titres des livres dans une base de données.
+5491 | sciences | نَمُوذَجٌ أَوَّلِيٌّ | prototype | n | B2 | namūdhaj awwalī | نَمَاذِجُ أَوَّلِيَّةٌ | صَنَعَ الْمُهَنْدِسُ نَمُوذَجًا أَوَّلِيًّا لِلْآلَةِ. | L'ingénieur a fabriqué un prototype de la machine.
+5492 | sciences | اِفْتِرَاضِيٌّ | virtuel | adj | B2 | iftirāḍī | اِفْتِرَاضِيَّةٌ | نَحْضُرُ الدَّرْسَ فِي فَصْلٍ اِفْتِرَاضِيٍّ. | Nous suivons le cours dans une classe virtuelle.
+5494 | sciences | مُسْتَشْعِرٌ | capteur | n | B2 | mustashʿir | مُسْتَشْعِرَاتٌ | يَقِيسُ الْمُسْتَشْعِرُ دَرَجَةَ الْحَرَارَةِ. | Le capteur mesure la température.
+5497 | sciences | نِطَاقٌ عَرِيضٌ | haut débit | n | B2 | niṭāq ʿarīḍ | - | اِشْتَرَكْنَا فِي إِنْتَرْنِتٍ بِنِطَاقٍ عَرِيضٍ. | Nous avons souscrit à un internet à haut débit.
+5501 | sciences | قُرْصَانٌ | pirate (informatique ou de la mer) | n | B2 | qurṣān | قَرَاصِنَةٌ | اِخْتَرَقَ الْقُرْصَانُ مَوْقِعَ الشَّرِكَةِ. | Le pirate a piraté le site de l'entreprise.
+5509 | sciences | حَمْضٌ نَوَوِيٌّ | ADN, acide nucléique | n | B2 | ḥamḍ nawawī | أَحْمَاضٌ نَوَوِيَّةٌ | يَحْمِلُ الْحَمْضُ النَّوَوِيُّ الصِّفَاتِ الْوِرَاثِيَّةَ. | L'ADN porte les caractères héréditaires.
+5510 | sciences | حَفْرِيَّةٌ | fossile | n | B2 | ḥafriyya | حَفْرِيَّاتٌ | وَجَدَ الْعُلَمَاءُ حَفْرِيَّةً لِسَمَكَةٍ قَدِيمَةٍ. | Les savants ont trouvé le fossile d'un ancien poisson.
+5513 | sciences | مَرْكَزُ أَبْحَاثٍ | centre de recherche | n | B2 | markaz abḥāth | مَرَاكِزُ أَبْحَاثٍ | يَعْمَلُ أَخِي فِي مَرْكَزِ أَبْحَاثٍ طِبِّيٍّ. | Mon frère travaille dans un centre de recherche médicale.
+5514 | sciences | تَحْلِيلُ بَيَانَاتٍ | analyse de données | n | B2 | taḥlīl bayānāt | - | يَحْتَاجُ الْبَحْثُ إِلَى تَحْلِيلِ بَيَانَاتٍ دَقِيقٍ. | La recherche nécessite une analyse de données précise.
+5523 | sciences | تَخْزِينٌ سَحَابِيٌّ | stockage en ligne, stockage dans le nuage | n | B2 | takhzīn saḥābī | - | أَحْفَظُ صُوَرِي فِي التَّخْزِينِ السَّحَابِيِّ. | Je garde mes photos dans le stockage en ligne.
+5533 | sciences | مَرْكَبَةٌ فَضَائِيَّةٌ | vaisseau spatial | n | B2 | markaba faḍāʾiyya | مَرْكَبَاتٌ فَضَائِيَّةٌ | هَبَطَتِ الْمَرْكَبَةُ الْفَضَائِيَّةُ عَلَى الْقَمَرِ. | Le vaisseau spatial s'est posé sur la lune.
+5534 | sciences | عِلْمُ الْفَلَكِ | astronomie | n | B2 | ʿilm al-falak | - | أُحِبُّ عِلْمَ الْفَلَكِ مُنْذُ الصِّغَرِ. | J'aime l'astronomie depuis l'enfance.
+5535 | sciences | فِيزْيَائِيٌّ | physicien | n | B2 | fīzyāʾī | فِيزْيَائِيُّونَ | شَرَحَ الْفِيزْيَائِيُّ قَانُونَ الْجَاذِبِيَّةِ. | Le physicien a expliqué la loi de la gravité.
+5536 | sciences | كِيمْيَائِيٌّ | chimiste | n | B2 | kīmyāʾī | كِيمْيَائِيُّونَ | يَعْمَلُ الْكِيمْيَائِيُّ فِي مُخْتَبَرٍ كَبِيرٍ. | Le chimiste travaille dans un grand laboratoire.
+5537 | sciences | عَالِمُ أَحْيَاءٍ | biologiste | n | B2 | ʿālim aḥyāʾ | عُلَمَاءُ أَحْيَاءٍ | دَرَسَ عَالِمُ الْأَحْيَاءِ حَيَاةَ الْأَسْمَاكِ. | Le biologiste a étudié la vie des poissons.
+5538 | sciences | عَالِمُ رِيَاضِيَّاتٍ | mathématicien | n | B2 | ʿālim riyāḍiyyāt | عُلَمَاءُ رِيَاضِيَّاتٍ | حَلَّ عَالِمُ الرِّيَاضِيَّاتِ الْمَسْأَلَةَ الصَّعْبَةَ. | Le mathématicien a résolu le problème difficile.
+5539 | sciences | جَبْرٌ | algèbre | n | B2 | jabr | - | وَضَعَ الْخَوَارِزْمِيُّ أُسُسَ عِلْمِ الْجَبْرِ. | Al-Khwârizmî a posé les bases de l'algèbre.
+5547 | sciences | نُقْطَةُ الْغَلَيَانِ | point d'ébullition | n | B2 | nuqṭat al-ghalayān | - | نُقْطَةُ الْغَلَيَانِ لِلْمَاءِ مِئَةُ دَرَجَةٍ. | Le point d'ébullition de l'eau est de cent degrés.
+5583 | sciences | نُقْطَةُ الِانْصِهَارِ | point de fusion | n | B2 | nuqṭat al-inṣihār | - | نُقْطَةُ انْصِهَارِ الْجَلِيدِ صِفْرٌ. | Le point de fusion de la glace est zéro.
+5550 | sciences | اِنْفِجَارٌ عَظِيمٌ | big bang | n | B2 | infijār ʿaẓīm | - | تَقُولُ النَّظَرِيَّةُ إِنَّ الْكَوْنَ بَدَأَ بِانْفِجَارٍ عَظِيمٍ. | La théorie dit que l'univers a commencé par un big bang.
+5554 | sciences | مَاصَّةٌ | pipette | n | B2 | māṣṣa | مَاصَّاتٌ | سَحَبَ الطَّالِبُ السَّائِلَ بِالْمَاصَّةِ. | L'élève a aspiré le liquide avec la pipette.
+5556 | sciences | مَنْهَجٌ عِلْمِيٌّ | méthode scientifique | n | B2 | manhaj ʿilmī | مَنَاهِجُ عِلْمِيَّةٌ | يَعْتَمِدُ الْبَاحِثُ عَلَى الْمَنْهَجِ الْعِلْمِيِّ. | Le chercheur s'appuie sur la méthode scientifique.
+5558 | sciences | فَلَكِيٌّ | astronome | n | B2 | falakī | فَلَكِيُّونَ | رَصَدَ الْفَلَكِيُّ الْكَوَاكِبَ بِالتِّلِسْكُوبِ. | L'astronome a observé les planètes au télescope.
+5559 | sciences | جِيُولُوجِيَا | géologie | n | B2 | jiyūlūjiyā | - | تَدْرُسُ الْجِيُولُوجِيَا طَبَقَاتِ الْأَرْضِ. | La géologie étudie les couches de la Terre.
+5574 | sciences | تَكَيُّفٌ | adaptation | n | B2 | takayyuf | - | لِلْحَيَوَانَاتِ قُدْرَةٌ عَلَى التَّكَيُّفِ مَعَ الْبِيئَةِ. | Les animaux ont la capacité de s'adapter à l'environnement.
+5576 | sciences | جَدْوَلٌ دَوْرِيٌّ | tableau périodique | n | B2 | jadwal dawrī | - | حَفِظَ الطُّلَّابُ الْجَدْوَلَ الدَّوْرِيَّ لِلْعَنَاصِرِ. | Les élèves ont appris le tableau périodique des éléments.
+5577 | sciences | هِيلِيُومٌ | hélium | n | B2 | hīliyūm | - | الْهِيلِيُومُ غَازٌ أَخَفُّ مِنَ الْهَوَاءِ. | L'hélium est un gaz plus léger que l'air.
+5578 | sciences | تَفَاعُلٌ كِيمْيَائِيٌّ | réaction chimique | n | B2 | tafāʿul kīmyāʾī | تَفَاعُلَاتٌ كِيمْيَائِيَّةٌ | حَدَثَ تَفَاعُلٌ كِيمْيَائِيٌّ فِي الْأُنْبُوبِ. | Une réaction chimique s'est produite dans le tube.
+5581 | sciences | تَبَخُّرٌ | évaporation | n | B2 | tabakhkhur | - | يُسَرِّعُ الْحَرُّ تَبَخُّرَ الْمَاءِ. | La chaleur accélère l'évaporation de l'eau.
+5582 | sciences | تَكَثُّفٌ | condensation | n | B2 | takaththuf | - | يَحْدُثُ التَّكَثُّفُ عِنْدَمَا يَبْرُدُ الْبُخَارُ. | La condensation se produit quand la vapeur refroidit.
+5586 | sciences | مَنْشُورٌ زُجَاجِيٌّ | prisme | n | B2 | manshūr zujājī | مَنَاشِيرُ زُجَاجِيَّةٌ | يُحَلِّلُ الْمَنْشُورُ الزُّجَاجِيُّ الضَّوْءَ إِلَى أَلْوَانٍ. | Le prisme décompose la lumière en couleurs.
+5592 | sciences | كُوَيْكِبٌ | astéroïde | n | B2 | kuwaykib | كُوَيْكِبَاتٌ | يَدُورُ كُوَيْكِبٌ حَوْلَ الشَّمْسِ. | Un astéroïde tourne autour du soleil.
+5594 | sciences | نَيْزَكٌ | météorite | n | B2 | nayzak | نَيَازِكُ | سَقَطَ نَيْزَكٌ فِي الصَّحْرَاءِ. | Une météorite est tombée dans le désert.
+5595 | sciences | ثَقْبٌ أَسْوَدُ | trou noir | n | B2 | thaqb aswad | ثُقُوبٌ سَوْدَاءُ | يَجْذِبُ الثَّقْبُ الْأَسْوَدُ كُلَّ شَيْءٍ قَرِيبٍ مِنْهُ. | Le trou noir attire tout ce qui est proche de lui.
+5598 | sciences | سَنَةٌ ضَوْئِيَّةٌ | année-lumière | n | B2 | sana ḍawʾiyya | سَنَوَاتٌ ضَوْئِيَّةٌ | تَبْعُدُ النَّجْمَةُ أَرْبَعَ سَنَوَاتٍ ضَوْئِيَّةٍ. | L'étoile est à quatre années-lumière.
+5600 | sciences | مِسْبَارٌ | sonde (spatiale) | n | B2 | misbār | مَسَابِيرُ | أَرْسَلُوا مِسْبَارًا إِلَى الْمِرِّيخِ. | Ils ont envoyé une sonde vers Mars.
+5611 | sciences | مُحَاكَاةٌ | simulation | n | B2 | muḥākāh | مُحَاكَيَاتٌ | أَجْرَى الْمُهَنْدِسُ مُحَاكَاةً لِلْجِسْرِ عَلَى الْحَاسُوبِ. | L'ingénieur a fait une simulation du pont sur ordinateur.
+5621 | sciences | اِسْتَنْسَخَ | cloner, copier | v | B2 | istansakha | يَسْتَنْسِخُ · اِسْتِنْسَاخٌ | اِسْتَنْسَخَ الْعُلَمَاءُ نَعْجَةً. | Les savants ont cloné une brebis.
+5623 | sciences | كِيمْيَاءٌ حَيَوِيَّةٌ | biochimie | n | B2 | kīmyāʾ ḥayawiyya | - | تَدْرُسُ الْكِيمْيَاءُ الْحَيَوِيَّةُ تَفَاعُلَاتِ الْخَلِيَّةِ. | La biochimie étudie les réactions de la cellule.
+5630 | sciences | أَلُومِنْيُومٌ | aluminium | n | B2 | alūminyūm | - | عُلْبَةُ الْمَشْرُوبِ مَصْنُوعَةٌ مِنَ الْأَلُومِنْيُومِ. | La canette de boisson est faite d'aluminium.
+5632 | sciences | نُسْخَةٌ احْتِيَاطِيَّةٌ | sauvegarde | n | B2 | nuskha iḥtiyāṭiyya | نُسَخٌ احْتِيَاطِيَّةٌ | اِحْتَفَظْتُ بِنُسْخَةٍ احْتِيَاطِيَّةٍ مِنَ الْمِلَفَّاتِ. | J'ai gardé une sauvegarde des fichiers.
+5633 | sciences | مُفَضَّلَةٌ | favoris, marque-page | n | B2 | mufaḍḍala | - | أَضَفْتُ الْمَوْقِعَ إِلَى الْمُفَضَّلَةِ. | J'ai ajouté le site aux favoris.
+5637 | sciences | مُؤَشِّرُ الْفَأْرَةِ | curseur | n | B2 | muʾashshir al-faʾra | مُؤَشِّرَاتُ الْفَأْرَةِ | تَحَرَّكَ مُؤَشِّرُ الْفَأْرَةِ إِلَى الزَّاوِيَةِ. | Le curseur de la souris s'est déplacé vers le coin.
+5638 | sciences | فَضَاءٌ إِلِكْتُرُونِيٌّ | cyberespace | n | B2 | faḍāʾ iliktrūnī | - | يَقْضِي الشَّبَابُ وَقْتًا طَوِيلًا فِي الْفَضَاءِ الْإِلِكْتُرُونِيِّ. | Les jeunes passent beaucoup de temps dans le cyberespace.
+5640 | sciences | إِلِكْتُرُونِيٌّ | électronique | adj | B2 | iliktrūnī | إِلِكْتُرُونِيَّةٌ | أَدْفَعُ الْفَوَاتِيرَ بِطَرِيقَةٍ إِلِكْتُرُونِيَّةٍ. | Je paie les factures par voie électronique.
+5643 | sciences | قُرْصٌ صُلْبٌ | disque dur | n | B2 | qurṣ ṣulb | أَقْرَاصٌ صُلْبَةٌ | تَعَطَّلَ الْقُرْصُ الصُّلْبُ فَضَاعَتِ الْمِلَفَّاتُ. | Le disque dur est tombé en panne et les fichiers ont été perdus.
+5645 | sciences | هَجِينٌ | hybride | adj | B2 | hajīn | هَجِينَةٌ · هُجُنٌ | اِشْتَرَى أَبِي سَيَّارَةً هَجِينَةً. | Mon père a acheté une voiture hybride.
+5647 | sciences | تَفَاعُلِيٌّ | interactif | adj | B2 | tafāʿulī | تَفَاعُلِيَّةٌ | يَتَعَلَّمُ الْأَطْفَالُ بِاللَّوْحِ التَّفَاعُلِيِّ. | Les enfants apprennent avec le tableau interactif.
+5651 | sciences | مَجْهَرِيٌّ | microscopique | adj | B2 | majharī | مَجْهَرِيَّةٌ | الْجَرَاثِيمُ كَائِنَاتٌ مَجْهَرِيَّةٌ. | Les microbes sont des êtres microscopiques.
+5654 | sciences | رَادَارٌ | radar | n | B2 | rādār | رَادَارَاتٌ | رَصَدَ الرَّادَارُ طَائِرَةً قَرِيبَةً. | Le radar a repéré un avion proche.
+5658 | sciences | اِهْتِزَازٌ | vibration | n | B2 | ihtizāz | اِهْتِزَازَاتٌ | شَعَرْتُ بِاهْتِزَازِ الْهَاتِفِ فِي جَيْبِي. | J'ai senti la vibration du téléphone dans ma poche.
+5682 | sciences | لَقْطَةُ شَاشَةٍ | capture d'écran | n | B2 | laqṭat shāsha | لَقَطَاتُ شَاشَةٍ | أَرْسَلْتُ لَهُ لَقْطَةَ شَاشَةٍ لِلرِّسَالَةِ. | Je lui ai envoyé une capture d'écran du message.
+5686 | sciences | بِكْسِلٌ | pixel | n | B2 | biksil | بِكْسِلَاتٌ | تَتَكَوَّنُ الصُّورَةُ الرَّقْمِيَّةُ مِنْ بِكْسِلَاتٍ. | L'image numérique est faite de pixels.
+5708 | sciences | مُوَجِّهٌ | routeur | n | B2 | muwajjih | مُوَجِّهَاتٌ | أَعَدْتُ تَشْغِيلَ الْمُوَجِّهِ فَعَادَ الْإِنْتَرْنِتُ. | J'ai redémarré le routeur et internet est revenu.
+5711 | sciences | تَسْجِيلُ دُخُولٍ | connexion, ouverture de session | n | B2 | tasjīl dukhūl | - | يَتَطَلَّبُ الْمَوْقِعُ تَسْجِيلَ دُخُولٍ أَوَّلًا. | Le site exige d'abord une connexion.
+5786 | sciences | كَلِمَةٌ مِفْتَاحِيَّةٌ | mot-clé | n | B2 | kalima miftāḥiyya | كَلِمَاتٌ مِفْتَاحِيَّةٌ | اُكْتُبْ كَلِمَةً مِفْتَاحِيَّةً فِي الْبَحْثِ. | Écris un mot-clé dans la recherche.
+5815 | sciences | شَاشَةٌ لَمْسِيَّةٌ | écran tactile | n | B2 | shāsha lamsiyya | شَاشَاتٌ لَمْسِيَّةٌ | شَاشَةُ هَاتِفِي لَمْسِيَّةٌ وَحَسَّاسَةٌ. | L'écran de mon téléphone est tactile et sensible.
+5884 | sciences | شَرِيحَةٌ إِلِكْتُرُونِيَّةٌ | puce électronique | n | B2 | sharīḥa iliktrūniyya | شَرَائِحُ إِلِكْتُرُونِيَّةٌ | تَحْتَوِي الْبِطَاقَةُ عَلَى شَرِيحَةٍ إِلِكْتُرُونِيَّةٍ صَغِيرَةٍ. | La carte contient une petite puce électronique.
+5920 | sciences | غِشَاءٌ خَلَوِيٌّ | membrane cellulaire | n | B2 | ghishāʾ khalawī | أَغْشِيَةٌ خَلَوِيَّةٌ | يُحِيطُ الْغِشَاءُ الْخَلَوِيُّ بِالْخَلِيَّةِ. | La membrane cellulaire entoure la cellule.
+5923 | sciences | جِهَازٌ تَنَاسُلِيٌّ | appareil reproducteur | n | B2 | jihāz tanāsulī | أَجْهِزَةٌ تَنَاسُلِيَّةٌ | دَرَسْنَا الْجِهَازَ التَّنَاسُلِيَّ فِي دَرْسِ الْأَحْيَاءِ. | Nous avons étudié l'appareil reproducteur en cours de biologie.
+5926 | sciences | لَافَقَارِيٌّ | invertébré | n | B2 | lāfaqārī | لَافَقَارِيَّاتٌ | الْأُخْطُبُوطُ حَيَوَانٌ لَافَقَارِيٌّ. | La pieuvre est un animal invertébré.
+5943 | sciences | عَازِلٌ | isolant | n | B2 | ʿāzil | عَوَازِلُ | الْمَطَّاطُ عَازِلٌ جَيِّدٌ لِلْكَهْرَبَاءِ. | Le caoutchouc est un bon isolant électrique.
+5945 | sciences | مَوْجَةٌ صَوْتِيَّةٌ | onde sonore | n | B2 | mawja ṣawtiyya | مَوْجَاتٌ صَوْتِيَّةٌ | تَنْتَقِلُ الْمَوْجَةُ الصَّوْتِيَّةُ فِي الْهَوَاءِ. | L'onde sonore se propage dans l'air.
+5949 | sciences | تَجْرِيبِيٌّ | expérimental | adj | B2 | tajrībī | تَجْرِيبِيَّةٌ | يَقُومُ الْعَالِمُ بِبَحْثٍ تَجْرِيبِيٍّ جَدِيدٍ. | Le savant mène une nouvelle recherche expérimentale.
+5950 | sciences | مَوْثُوقِيَّةٌ | fiabilité | n | B2 | mawthūqiyya | - | تَعْتَمِدُ قِيمَةُ الْبَحْثِ عَلَى مَوْثُوقِيَّةِ مَصَادِرِهِ. | La valeur de la recherche dépend de la fiabilité de ses sources.
+5476 | sciences | إِلِكْتُرُونٌ | électron | n | C1 | iliktrūn | إِلِكْتُرُونَاتٌ | يَدُورُ الْإِلِكْتُرُونُ حَوْلَ النَّوَاةِ. | L'électron tourne autour du noyau.
+5500 | sciences | أَمْنٌ سَيْبَرَانِيٌّ | cybersécurité | n | C1 | amn saybarānī | - | تَهْتَمُّ الْمُؤَسَّسَاتُ بِالْأَمْنِ السَّيْبَرَانِيِّ. | Les institutions se soucient de la cybersécurité.
+5507 | sciences | اِحْتِكَاكٌ | frottement, friction | n | C1 | iḥtikāk | - | يُقَلِّلُ الزَّيْتُ الِاحْتِكَاكَ بَيْنَ الْقِطَعِ. | L'huile réduit le frottement entre les pièces.
+5557 | sciences | مَجْمُوعَةٌ ضَابِطَةٌ | groupe témoin | n | C1 | majmūʿa ḍābiṭa | مَجْمُوعَاتٌ ضَابِطَةٌ | قَارَنَ الْبَاحِثُ بَيْنَ الْمَجْمُوعَةِ الضَّابِطَةِ وَالْمَجْمُوعَةِ التَّجْرِيبِيَّةِ. | Le chercheur a comparé le groupe témoin au groupe expérimental.
+5563 | sciences | عَالِمُ نَبَاتٍ | botaniste | n | C1 | ʿālim nabāt | عُلَمَاءُ نَبَاتٍ | جَمَعَ عَالِمُ النَّبَاتِ أَزْهَارًا نَادِرَةً. | Le botaniste a récolté des fleurs rares.
+5566 | sciences | مِغْنَاطِيسٌ | aimant, magnétisme | n | C1 | mighnāṭīs | - | الْمِغْنَاطِيسُ يَجْذِبُ الْحَدِيدَ. | L'aimant attire le fer.
+5744 | sciences | مِغْنَاطِيسِيٌّ | magnétique | adj | C1 | mighnāṭīsī | مِغْنَاطِيسِيَّةٌ | لِلْأَرْضِ مَجَالٌ مِغْنَاطِيسِيٌّ. | La Terre a un champ magnétique.
+5572 | sciences | صِبْغِيٌّ | chromosome | n | C1 | ṣibghī | صِبْغِيَّاتٌ | يَحْمِلُ الصِّبْغِيُّ الْمَادَّةَ الْوِرَاثِيَّةَ. | Le chromosome porte le matériel génétique.
+5579 | sciences | مُحَفِّزٌ | catalyseur | n | C1 | muḥaffiz | مُحَفِّزَاتٌ | يُسَرِّعُ الْمُحَفِّزُ التَّفَاعُلَ الْكِيمْيَائِيَّ. | Le catalyseur accélère la réaction chimique.
+5587 | sciences | اِنْكِسَارٌ | réfraction | n | C1 | inkisār | - | يَظْهَرُ الْقَلَمُ مَكْسُورًا بِسَبَبِ انْكِسَارِ الضَّوْءِ. | Le crayon paraît brisé à cause de la réfraction de la lumière.
+5590 | sciences | نِسْبِيَّةٌ | relativité | n | C1 | nisbiyya | - | وَضَعَ عَالِمٌ شَهِيرٌ نَظَرِيَّةَ النِّسْبِيَّةِ. | Un savant célèbre a élaboré la théorie de la relativité.
+5650 | sciences | كَائِنٌ دَقِيقٌ | micro-organisme | n | C1 | kāʾin daqīq | كَائِنَاتٌ دَقِيقَةٌ | تَعِيشُ كَائِنَاتٌ دَقِيقَةٌ فِي التُّرْبَةِ. | Des micro-organismes vivent dans le sol.
+5661 | sciences | جُزَيْئِيٌّ | moléculaire | adj | C1 | juzayʾī | جُزَيْئِيَّةٌ | يَدْرُسُ الْبَاحِثُ الْبِنَاءَ الْجُزَيْئِيَّ لِلْمَادَّةِ. | Le chercheur étudie la structure moléculaire de la matière.
+5668 | sciences | ثُنَائِيٌّ | binaire | adj | C1 | thunāʾī | ثُنَائِيَّةٌ | يَعْمَلُ الْحَاسُوبُ بِالنِّظَامِ الثُّنَائِيِّ. | L'ordinateur fonctionne avec le système binaire.
+5671 | sciences | خَلَوِيٌّ | cellulaire | adj | C1 | khalawī | خَلَوِيَّةٌ | تَنْقَسِمُ الْخَلِيَّةُ فِي عَمَلِيَّةِ الِانْقِسَامِ الْخَلَوِيِّ. | La cellule se divise lors de la division cellulaire.
+5704 | sciences | كَوْكَبِيٌّ | planétaire | adj | C1 | kawkabī | كَوْكَبِيَّةٌ | يَدْرُسُ الْفَلَكِيُّونَ الْحَرَكَةَ الْكَوْكَبِيَّةَ. | Les astronomes étudient le mouvement planétaire.
+5740 | sciences | عَيِّنَةٌ | échantillon, spécimen | n | C1 | ʿayyina | عَيِّنَاتٌ | أَخَذَ الطَّبِيبُ عَيِّنَةً مِنَ الدَّمِ. | Le médecin a prélevé un échantillon de sang.
+5747 | sciences | رَقْمَنَ | numériser | v | C1 | raqmana | يُرَقْمِنُ · رَقْمَنَةٌ | رَقْمَنَتِ الْمَكْتَبَةُ الْمَخْطُوطَاتِ الْقَدِيمَةَ. | La bibliothèque a numérisé les anciens manuscrits.
+5818 | sciences | تَكَافُؤٌ | équivalence, égalité | n | C1 | takāfuʾ | - | بَيْنَ الْعَدَدَيْنِ تَكَافُؤٌ فِي الْقِيمَةِ. | Il y a équivalence de valeur entre les deux nombres.
+5854 | sciences | سُدَاسِيٌّ | hexagonal | adj | C1 | sudāsī | سُدَاسِيَّةٌ | خَلِيَّةُ النَّحْلِ سُدَاسِيَّةُ الشَّكْلِ. | L'alvéole de l'abeille est de forme hexagonale.
+5877 | sciences | مُثَمَّنٌ | octogone | n | C1 | muthamman | مُثَمَّنَاتٌ | رَسَمَ الطَّالِبُ مُثَمَّنًا عَلَى السَّبُّورَةِ. | L'élève a dessiné un octogone au tableau.
+5917 | sciences | حَاسُوبٌ فَائِقٌ | superordinateur | n | C1 | ḥāsūb fāʾiq | حَوَاسِيبُ فَائِقَةٌ | يُجْرِي الْحَاسُوبُ الْفَائِقُ مَلَايِينَ الْعَمَلِيَّاتِ فِي الثَّانِيَةِ. | Le superordinateur effectue des millions d'opérations par seconde.
+5947 | sciences | اِنْدِمَاجٌ نَوَوِيٌّ | fusion nucléaire | n | C1 | indimāj nawawī | - | تُنْتِجُ الشَّمْسُ طَاقَتَهَا بِالِانْدِمَاجِ النَّوَوِيِّ. | Le soleil produit son énergie par fusion nucléaire.
+5991 | sciences | مَخْرُوطِيٌّ | conique | adj | C1 | makhrūṭī | مَخْرُوطِيَّةٌ | لِلْقُبَّعَةِ شَكْلٌ مَخْرُوطِيٌّ. | Le chapeau a une forme conique.
+6017 | sciences | مُعَادَلَةٌ تَرْبِيعِيَّةٌ | équation du second degré | n | C1 | muʿādala tarbīʿiyya | مُعَادَلَاتٌ تَرْبِيعِيَّةٌ | حَلَلْنَا مُعَادَلَةً تَرْبِيعِيَّةً فِي الصَّفِّ. | Nous avons résolu une équation du second degré en classe.
+5674 | sciences | كَالْسِيُومٌ | calcium | n | C1 | kālsiyūm | - | الْحَلِيبُ غَنِيٌّ بِالْكَالْسِيُومِ. | Le lait est riche en calcium.
+5701 | sciences | بُوتَاسِيُومٌ | potassium | n | C1 | būtāsiyūm | - | تَحْتَوِي الْمَوْزَةُ عَلَى الْبُوتَاسِيُومِ. | La banane contient du potassium.
+5677 | sciences | نِيكِلٌ | nickel | n | C1 | nīkil | - | صُنِعَتِ الْعُمْلَةُ مِنَ النِّيكِلِ. | La pièce est faite de nickel.
+5724 | sciences | كُلُورٌ | chlore | n | C1 | kulūr | - | يُضَافُ الْكُلُورُ إِلَى مَاءِ الْمَسْبَحِ. | On ajoute du chlore à l'eau de la piscine.
+5813 | sciences | يُودٌ | iode | n | C2 | yūd | - | يُسَاعِدُ الْيُودُ الْغُدَّةَ الدَّرَقِيَّةَ. | L'iode aide la glande thyroïde.
+5710 | sciences | مَجَرِّيٌّ | galactique | adj | C2 | majarrī | مَجَرِّيَّةٌ | يَدْرُسُ الْفَلَكِيُّونَ الْمَجْمُوعَاتِ الْمَجَرِّيَّةَ. | Les astronomes étudient les amas galactiques.
+5721 | sciences | مِكْبَسٌ | piston, presse | n | C2 | mikbas | مَكَابِسُ | يَتَحَرَّكُ الْمِكْبَسُ دَاخِلَ الْأُسْطُوَانَةِ. | Le piston se déplace à l'intérieur du cylindre.
+5743 | sciences | مُتَنَحٍّ | récessif | adj | C2 | mutanaḥḥ | مُتَنَحِّيَةٌ | الْجِينُ الْمُتَنَحِّي لَا يَظْهَرُ دَائِمًا. | Le gène récessif n'apparaît pas toujours.
+5763 | sciences | حَرَكِيٌّ | cinétique | adj | C2 | ḥarakī | حَرَكِيَّةٌ | لِلْجِسْمِ الْمُتَحَرِّكِ طَاقَةٌ حَرَكِيَّةٌ. | Le corps en mouvement possède une énergie cinétique.
+5768 | sciences | مَعْرِفِيٌّ | cognitif | adj | C2 | maʿrifī | مَعْرِفِيَّةٌ | يَدْرُسُ عِلْمُ النَّفْسِ النُّمُوَّ الْمَعْرِفِيَّ لِلطِّفْلِ. | La psychologie étudie le développement cognitif de l'enfant.
+5779 | sciences | جُرْثُومِيٌّ | microbien | adj | C2 | jurthūmī | جُرْثُومِيَّةٌ | سَبَبُ الْمَرَضِ اِلْتِهَابٌ جُرْثُومِيٌّ. | La cause de la maladie est une infection microbienne.
+5796 | sciences | عِلْمُ الْأَحْيَاءِ الدَّقِيقَةِ | microbiologie | n | C2 | ʿilm al-aḥyāʾ ad-daqīqa | - | تَخَصَّصَتْ أُخْتِي فِي عِلْمِ الْأَحْيَاءِ الدَّقِيقَةِ. | Ma sœur s'est spécialisée en microbiologie.
+5803 | sciences | جَنِينِيٌّ | embryonnaire | adj | C2 | janīnī | جَنِينِيَّةٌ | يَمُرُّ الْإِنْسَانُ بِمَرْحَلَةٍ جَنِينِيَّةٍ قَبْلَ الْوِلَادَةِ. | L'être humain passe par un stade embryonnaire avant la naissance.
+5688 | medias | صُورَةٌ رَمْزِيَّةٌ | avatar | n | B2 | ṣūra ramziyya | صُوَرٌ رَمْزِيَّةٌ | غَيَّرْتُ صُورَتِي الرَّمْزِيَّةَ فِي الْحِسَابِ. | J'ai changé mon avatar sur le compte.
+5719 | sciences | مُوَصِّلٌ | connecteur, conducteur | n | C1 | muwaṣṣil | مُوَصِّلَاتٌ | النُّحَاسُ مُوَصِّلٌ جَيِّدٌ لِلْكَهْرَبَاءِ. | Le cuivre est un bon conducteur d'électricité.
+9791 | medias | وَسَائِلُ التَّوَاصُلِ الِاجْتِمَاعِيِّ | médias sociaux, réseaux sociaux | n | B1 | wasāʾil at-tawāṣul al-ijtimāʿī | - | يَقْضِي الْمُرَاهِقُونَ سَاعَاتٍ فِي وَسَائِلِ التَّوَاصُلِ الِاجْتِمَاعِيِّ. | Les adolescents passent des heures sur les réseaux sociaux.
+9896 | medias | شَبَكَةٌ اجْتِمَاعِيَّةٌ | réseau social | n | A2 | shabaka ijtimāʿiyya | شَبَكَاتٌ اجْتِمَاعِيَّةٌ | أَنْشَأْتُ حِسَابًا فِي شَبَكَةٍ اجْتِمَاعِيَّةٍ. | J'ai créé un compte sur un réseau social.
+9972 | medias | عَبْرَ الْهَاتِفِ | au téléphone, par téléphone | adv | A1 | ʿabr al-hātif | - | تَحَدَّثْتُ مَعَهُ عَبْرَ الْهَاتِفِ. | Je lui ai parlé au téléphone.
+9974 | medias | عَبْرَ الْإِذَاعَةِ | à la radio | adv | A1 | ʿabr al-idhāʿa | - | سَمِعْنَا الْخَبَرَ عَبْرَ الْإِذَاعَةِ. | Nous avons entendu la nouvelle à la radio.
+9701 | medias | صَانِعُ مُحْتَوًى | créateur de contenu | n | B2 | ṣāniʿ muḥtawā | صُنَّاعُ مُحْتَوًى | يُنْتِجُ صَانِعُ الْمُحْتَوَى مَقَاطِعَ تَعْلِيمِيَّةً. | Le créateur de contenu produit des vidéos éducatives.
+9703 | medias | مُصَوِّرٌ صَحَفِيٌّ | photographe de presse | n | B2 | muṣawwir ṣaḥafī | مُصَوِّرُونَ صَحَفِيُّونَ | اِلْتَقَطَ الْمُصَوِّرُ الصَّحَفِيُّ صُورَةً لِلْحَدَثِ. | Le photographe de presse a pris une photo de l'événement.
+9883 | medias | سَمَّاعَةٌ عَازِلَةٌ لِلضَّوْضَاءِ | casque à réduction de bruit | n | B2 | sammāʿa ʿāzila liḍ-ḍawḍāʾ | سَمَّاعَاتٌ عَازِلَةٌ لِلضَّوْضَاءِ | أَلْبَسُ سَمَّاعَةً عَازِلَةً لِلضَّوْضَاءِ فِي الْقِطَارِ. | Je mets un casque à réduction de bruit dans le train.
++ | arts | أُمْسِيَّةٌ شِعْرِيَّةٌ | soirée poétique | n | B2 | umsiyya shiʿriyya | أُمْسِيَّاتٌ شِعْرِيَّةٌ | حَضَرْتُ أُمْسِيَّةً شِعْرِيَّةً فِي الْمَكْتَبَةِ. | J'ai assisté à une soirée poétique à la bibliothèque.
+9784 | medias | فِيدْيُو | vidéo | n | A1 | fīdyū | فِيدْيُوهَاتٌ | شَاهَدْتُ فِيدْيُو عَنِ الْبَحْرِ. | J'ai regardé une vidéo sur la mer.
+9973 | medias | عَلَى التِّلْفَازِ | à la télé, à la télévision | adv | A1 | ʿalā at-tilfāz | - | رَأَيْتُ الْمُبَارَاةَ عَلَى التِّلْفَازِ. | J'ai vu le match à la télé.
+9848 | medias | جِهَازُ رَدٍّ آلِيٍّ | répondeur | n | B1 | jihāz radd ālī | أَجْهِزَةُ رَدٍّ آلِيٍّ | سَجَّلَ الْمُتَّصِلُ رِسَالَةً عَلَى جِهَازِ الرَّدِّ الْآلِيِّ. | L'appelant a laissé un message sur le répondeur.
+9870 | medias | خَانَةُ اخْتِيَارٍ | case à cocher | n | B1 | khānat ikhtiyār | خَانَاتُ اخْتِيَارٍ | ضَعْ عَلَامَةً فِي خَانَةِ الِاخْتِيَارِ. | Coche la case.
+9891 | medias | بَرْنَامَجُ طَبْخٍ | émission de cuisine | n | B1 | barnāmaj ṭabkh | بَرَامِجُ طَبْخٍ | تُحِبُّ أُمِّي بَرْنَامَجَ طَبْخٍ عَلَى الْقَنَاةِ. | Ma mère aime une émission de cuisine sur cette chaîne.
+9895 | arts | سَجَّادَةٌ حَمْرَاءُ | tapis rouge | n | B1 | sajjāda ḥamrāʾ | سَجَّادَاتٌ حَمْرَاءُ | مَشَى الْمُمَثِّلُ عَلَى السَّجَّادَةِ الْحَمْرَاءِ. | L'acteur a marché sur le tapis rouge.
+9930 | medias | شَرِيطُ فِيدْيُو | cassette vidéo | n | B1 | sharīṭ fīdyū | أَشْرِطَةُ فِيدْيُو | وَجَدْنَا شَرِيطَ فِيدْيُو قَدِيمًا لِلْعَائِلَةِ. | Nous avons retrouvé une vieille cassette vidéo de la famille.
+9968 | medias | أَعَادَ تَسْمِيَةَ الْمِلَفِّ | renommer le fichier | expr | B1 | aʿāda tasmiyat al-milaff | - | أَعَدْتُ تَسْمِيَةَ الْمِلَفِّ لِأَجِدَهُ بِسُهُولَةٍ. | J'ai renommé le fichier pour le retrouver facilement.
+9679 | medias | طَبْعَةٌ | édition | n | B1 | ṭabʿa | طَبَعَاتٌ | صَدَرَتِ الطَّبْعَةُ الثَّانِيَةُ مِنَ الْكِتَابِ. | La deuxième édition du livre est parue.
++ | medias | مِذْيَاعٌ | poste de radio | n | B1 | midhyāʿ | مَذَايِيعُ | أَسْمَعُ الْأَخْبَارَ مِنَ الْمِذْيَاعِ. | J'écoute les nouvelles à la radio.
+9780 | medias | مُسْتَشَارٌ إِعْلَامِيٌّ | conseiller en communication | n | C1 | mustashār iʿlāmī | مُسْتَشَارُونَ إِعْلَامِيُّونَ | يَعْمَلُ أَخِي مُسْتَشَارًا إِعْلَامِيًّا لِلْوَزِيرِ. | Mon frère est conseiller en communication du ministre.
+9934 | medias | قَلَمٌ لَمْسِيٌّ | stylet | n | C1 | qalam lamsī | أَقْلَامٌ لَمْسِيَّةٌ | أَكْتُبُ عَلَى اللَّوْحِ بِقَلَمٍ لَمْسِيٍّ. | J'écris sur la tablette avec un stylet.
+9800 | medias | اِقْتِبَاسٌ | citation | n | B2 | iqtibās | اِقْتِبَاسَاتٌ | وَضَعَ الْكَاتِبُ اقْتِبَاسًا مِنَ الْقُرْآنِ فِي مَقَالِهِ. | L'auteur a mis une citation du Coran dans son article.
+9802 | medias | لَقْطَةٌ | plan (cinéma), prise de vue | n | B2 | laqṭa | لَقَطَاتٌ | صَوَّرَ الْمُخْرِجُ لَقْطَةً طَوِيلَةً لِلْبَحْرِ. | Le réalisateur a tourné un long plan de la mer.
+9862 | medias | قَائِمَةٌ بَرِيدِيَّةٌ | liste de diffusion | n | B2 | qāʾima barīdiyya | قَوَائِمُ بَرِيدِيَّةٌ | أُرْسِلَ الْإِعْلَانُ إِلَى الْقَائِمَةِ الْبَرِيدِيَّةِ. | L'annonce a été envoyée à la liste de diffusion.
+9869 | medias | شَرِيطُ تَمْرِيرٍ | barre de défilement | n | B2 | sharīṭ tamrīr | أَشْرِطَةُ تَمْرِيرٍ | اِسْحَبْ شَرِيطَ التَّمْرِيرِ إِلَى الْأَسْفَلِ. | Fais glisser la barre de défilement vers le bas.
+9904 | medias | رُسُومُ تَجَوُّلٍ | frais d'itinérance | n | B2 | rusūm tajawwul | - | تَدْفَعُ رُسُومَ تَجَوُّلٍ عِنْدَ السَّفَرِ. | Tu paies des frais d'itinérance quand tu voyages.
+9909 | medias | إِعَادَةُ ضَبْطِ الْمَصْنَعِ | réinitialisation d'usine | n | B2 | iʿādat ḍabṭ al-maṣnaʿ | - | أَجْرَيْتُ إِعَادَةَ ضَبْطِ الْمَصْنَعِ لِهَاتِفِي. | J'ai fait une réinitialisation d'usine de mon téléphone.
+9969 | medias | رَقْمٌ مَجَّانِيٌّ | numéro vert, appel gratuit | n | B2 | raqm majjānī | أَرْقَامٌ مَجَّانِيَّةٌ | اِتَّصَلْتُ بِالرَّقْمِ الْمَجَّانِيِّ لِلشَّرِكَةِ. | J'ai appelé le numéro vert de l'entreprise.
++ | medias | مَاسِحٌ ضَوْئِيٌّ | scanner | n | A2 | māsiḥ ḍawʾī | مَاسِحَاتٌ ضَوْئِيَّةٌ | وَضَعْتُ الْوَرَقَةَ عَلَى الْمَاسِحِ الضَّوْئِيِّ. | J'ai posé la feuille sur le scanner.
++ | medias | جِدَارٌ نَارِيٌّ | pare-feu | n | B2 | jidār nārī | جُدْرَانٌ نَارِيَّةٌ | يَحْمِي الْجِدَارُ النَّارِيُّ الشَّبَكَةَ مِنَ الْهَجَمَاتِ. | Le pare-feu protège le réseau des attaques.
++ | medias | تَشْفِيرٌ | chiffrement, cryptage | n | B2 | tashfīr | - | يَحْمِي التَّشْفِيرُ رَسَائِلَنَا. | Le chiffrement protège nos messages.
++ | verbes | حَذَفَ | supprimer, effacer | v | B1 | ḥadhafa | يَحْذِفُ · حَذْفٌ | حَذَفْتُ الصُّورَةَ الْقَدِيمَةَ مِنَ الْهَاتِفِ. | J'ai supprimé l'ancienne photo du téléphone.
++ | medias | مُتَابِعٌ | abonné (d'un compte), follower | n | B1 | mutābiʿ | مُتَابِعُونَ | لَهَا آلَافُ الْمُتَابِعِينَ عَلَى الشَّبَكَةِ. | Elle a des milliers d'abonnés sur le réseau.
+5520 | medias | وَايْ فَايْ | wifi | n | A2 | wāy fāy | - | هَلْ يُوجَدُ وَايْ فَايْ فِي الْمَقْهَى؟ | Y a-t-il du wifi dans le café ?
+5543 | sciences | مَعْرِضٌ عِلْمِيٌّ | salon des sciences, exposition scientifique | n | B1 | maʿriḍ ʿilmī | مَعَارِضُ عِلْمِيَّةٌ | شَارَكَتْ مَدْرَسَتُنَا فِي مَعْرِضٍ عِلْمِيٍّ. | Notre école a participé à un salon des sciences.
+5609 | sciences | رَسْمٌ تَخْطِيطِيٌّ | schéma | n | B1 | rasm takhṭīṭī | رُسُومٌ تَخْطِيطِيَّةٌ | رَسَمَ الْمُعَلِّمُ رَسْمًا تَخْطِيطِيًّا لِلْخَلِيَّةِ. | Le professeur a dessiné un schéma de la cellule.
+5617 | sciences | عُلُومٌ طَبِيعِيَّةٌ | sciences naturelles | n | B2 | ʿulūm ṭabīʿiyya | - | تَشْمَلُ الْعُلُومُ الطَّبِيعِيَّةُ الْفِيزْيَاءَ وَالْأَحْيَاءَ. | Les sciences naturelles comprennent la physique et la biologie.
+5618 | sciences | عُلُومٌ اجْتِمَاعِيَّةٌ | sciences sociales | n | B2 | ʿulūm ijtimāʿiyya | - | يَدْرُسُ أَخِي الْعُلُومَ الِاجْتِمَاعِيَّةَ فِي الْجَامِعَةِ. | Mon frère étudie les sciences sociales à l'université.
+5619 | sciences | عُلُومُ الْحَيَاةِ | sciences de la vie | n | C1 | ʿulūm al-ḥayāh | - | تَجْمَعُ عُلُومُ الْحَيَاةِ الْأَحْيَاءَ وَالطِّبَّ. | Les sciences de la vie réunissent la biologie et la médecine.
+5614 | sciences | طَرِيقَةُ الْمُحَاوَلَةِ وَالْخَطَأِ | méthode par essais et erreurs, tâtonnements | expr | B2 | ṭarīqat al-muḥāwala wa-l-khaṭaʾ | - | تَعَلَّمَ الطِّفْلُ بِطَرِيقَةِ الْمُحَاوَلَةِ وَالْخَطَأِ. | L'enfant a appris par tâtonnements.
+5601 | sciences | مَرْكَبَةُ اسْتِكْشَافٍ | astromobile, rover | n | B2 | markabat istikshāf | مَرْكَبَاتُ اسْتِكْشَافٍ | تَجُولُ مَرْكَبَةُ الِاسْتِكْشَافِ عَلَى سَطْحِ الْمِرِّيخِ. | Le rover parcourt la surface de Mars.
+5541 | sciences | حَجْمُ عَيِّنَةٍ | taille de l'échantillon | n | C1 | ḥajm ʿayyina | - | كُلَّمَا كَبُرَ حَجْمُ الْعَيِّنَةِ زَادَتْ دِقَّةُ النَّتَائِجِ. | Plus l'échantillon est grand, plus les résultats sont précis.
+5542 | sciences | مُرَاجَعَةُ أَقْرَانٍ | évaluation par les pairs | n | C2 | murājaʿat aqrān | - | يَخْضَعُ الْبَحْثُ لِمُرَاجَعَةِ أَقْرَانٍ قَبْلَ النَّشْرِ. | La recherche est soumise à une évaluation par les pairs avant publication.
+5603 | sciences | تِقْنِيَّةُ النَّانُو | nanotechnologie | n | C1 | tiqniyyat an-nānū | - | تُسْتَخْدَمُ تِقْنِيَّةُ النَّانُو فِي الطِّبِّ. | La nanotechnologie est utilisée en médecine.
+5606 | sciences | اِسْتِنْسَاخٌ | clonage | n | C1 | istinsākh | - | يُثِيرُ الِاسْتِنْسَاخُ نِقَاشًا أَخْلَاقِيًّا. | Le clonage suscite un débat éthique.
+5665 | sciences | سِيلِيكُونٌ | silicium, silicone | n | C1 | sīlīkūn | - | تُصْنَعُ الشَّرَائِحُ الْإِلِكْتُرُونِيَّةُ مِنَ السِّيلِيكُونِ. | Les puces électroniques sont fabriquées en silicium.
+5690 | sciences | أُكْسِيدٌ | oxyde | n | C1 | uksīd | أَكَاسِيدُ | يَتَكَوَّنُ الصَّدَأُ مِنْ أُكْسِيدِ الْحَدِيدِ. | La rouille est formée d'oxyde de fer.
+5712 | sciences | مَغْنِيسِيُومٌ | magnésium | n | C1 | maghnīsiyūm | - | الْمَغْنِيسِيُومُ مَعْدِنٌ خَفِيفٌ. | Le magnésium est un métal léger.
+5942 | sciences | أَمْبِيرٌ | ampère | n | C1 | ambīr | أَمْبِيرَاتٌ | يُقَاسُ التَّيَّارُ الْكَهْرَبَائِيُّ بِالْأَمْبِيرِ. | Le courant électrique se mesure en ampères.
+9605 | arts | شَرِكَةُ تَسْجِيلَاتٍ | maison de disques | n | B2 | sharikat tasjīlāt | شَرِكَاتُ تَسْجِيلَاتٍ | وَقَّعَ الْمُغَنِّي عَقْدًا مَعَ شَرِكَةِ تَسْجِيلَاتٍ. | Le chanteur a signé un contrat avec une maison de disques.
+9618 | arts | كِتَابٌ شَيِّقٌ | livre captivant | n | B2 | kitāb shayyiq | كُتُبٌ شَيِّقَةٌ | قَرَأْتُ كِتَابًا شَيِّقًا فِي لَيْلَةٍ وَاحِدَةٍ. | J'ai lu un livre captivant en une seule nuit.
+9502 | arts | كَاتِبُ سِيرَةٍ | biographe | n | C1 | kātib sīra | كُتَّابُ سِيرَةٍ | كَتَبَ كَاتِبُ السِّيرَةِ عَنْ حَيَاةِ الشَّاعِرِ. | Le biographe a écrit sur la vie du poète.
+9454 | arts | مُدِيرُ التَّصْوِيرِ | directeur de la photographie | n | C2 | mudīr at-taṣwīr | مُدِيرُو التَّصْوِيرِ | اِخْتَارَ مُدِيرُ التَّصْوِيرِ إِضَاءَةً هَادِئَةً لِلْمَشْهَدِ. | Le directeur de la photographie a choisi un éclairage doux pour la scène.
+9474 | arts | أُمْسِيَّةٌ مُوسِيقِيَّةٌ | récital, soirée musicale | n | C2 | umsiyya mūsīqiyya | أُمْسِيَّاتٌ مُوسِيقِيَّةٌ | أَحْيَتِ الْعَازِفَةُ أُمْسِيَّةً مُوسِيقِيَّةً هَادِئَةً. | La musicienne a donné un récital paisible.
+9549 | arts | زَخْرَفَةٌ | ornementation, décoration | n | C2 | zakhrafa | زَخَارِفُ | تُزَيِّنُ الزَّخْرَفَةُ جُدْرَانَ الْمَسْجِدِ. | L'ornementation décore les murs de la mosquée.
+9885 | medias | مُكَبِّرُ صَوْتٍ ذَكِيٌّ | enceinte connectée | n | B1 | mukabbir ṣawt dhakī | مُكَبِّرَاتُ صَوْتٍ ذَكِيَّةٌ | يُشَغِّلُ مُكَبِّرُ الصَّوْتِ الذَّكِيُّ الْأَنَاشِيدَ بِالْأَمْرِ الصَّوْتِيِّ. | L'enceinte connectée joue des chants à la commande vocale.
+9903 | medias | بَيَانَاتُ الْجَوَّالِ | données mobiles | n | B1 | bayānāt al-jawwāl | - | أَغْلَقْتُ بَيَانَاتِ الْجَوَّالِ لِأُوَفِّرَ رَصِيدِي. | J'ai coupé les données mobiles pour économiser mon crédit.
+9908 | medias | عُمْرُ الْبَطَّارِيَّةِ | autonomie de la batterie | n | B1 | ʿumr al-baṭṭāriyya | - | عُمْرُ الْبَطَّارِيَّةِ فِي هٰذَا الْهَاتِفِ طَوِيلٌ. | L'autonomie de la batterie de ce téléphone est longue.
+9918 | medias | عَلَامَةُ تَبْوِيبٍ | onglet | n | B1 | ʿalāmat tabwīb | عَلَامَاتُ تَبْوِيبٍ | فَتَحْتُ عَشْرَ عَلَامَاتِ تَبْوِيبٍ فِي الْمُتَصَفِّحِ. | J'ai ouvert dix onglets dans le navigateur.
+5521 | medias | غَيْرُ مُتَّصِلٍ بِالْإِنْتَرْنِتِ | hors ligne, non connecté à internet | adj | B1 | ghayr muttaṣil bil-intarnit | غَيْرُ مُتَّصِلَةٍ بِالْإِنْتَرْنِتِ | أَصْبَحَ الْحَاسُوبُ غَيْرَ مُتَّصِلٍ بِالْإِنْتَرْنِتِ. | L'ordinateur est devenu hors ligne.
+9697 | medias | قِسْمُ التَّعْلِيقَاتِ | espace commentaires | n | B2 | qism at-taʿlīqāt | - | كَتَبْتُ رَأْيِي فِي قِسْمِ التَّعْلِيقَاتِ. | J'ai écrit mon avis dans l'espace commentaires.
+9696 | medias | عُنْوَانٌ خَادِعٌ | piège à clics, titre racoleur | n | B2 | ʿunwān khādiʿ | عَنَاوِينُ خَادِعَةٌ | لَا تُصَدِّقْ كُلَّ عُنْوَانٍ خَادِعٍ تَرَاهُ. | Ne crois pas chaque titre racoleur que tu vois.
+9716 | medias | إِدْمَانُ الشَّاشَاتِ | dépendance aux écrans | n | B2 | idmān ash-shāshāt | - | يُحَذِّرُ الْأَطِبَّاءُ مِنْ إِدْمَانِ الشَّاشَاتِ. | Les médecins mettent en garde contre la dépendance aux écrans.
+9721 | medias | مُذِيعُ الْأَخْبَارِ | présentateur du journal | n | B2 | mudhīʿ al-akhbār | مُذِيعُو الْأَخْبَارِ | يَقْرَأُ مُذِيعُ الْأَخْبَارِ النَّشْرَةَ بِهُدُوءٍ. | Le présentateur du journal lit le bulletin calmement.
+9771 | medias | فَتْرَةُ بَثٍّ | créneau de diffusion | n | B2 | fatrat bathth | فَتَرَاتُ بَثٍّ | حَصَلَ الْبَرْنَامَجُ عَلَى فَتْرَةِ بَثٍّ مُمَيَّزَةٍ. | L'émission a obtenu un créneau de diffusion privilégié.
+9976 | medias | تَحْتَ الْأَضْوَاءِ | sous les projecteurs | expr | B2 | taḥt al-aḍwāʾ | - | أَصْبَحَ الْفَنَّانُ تَحْتَ الْأَضْوَاءِ بَعْدَ فِيلْمِهِ. | L'artiste est passé sous les projecteurs après son film.
+9929 | medias | مُسَلْسَلٌ قَصِيرٌ | mini-série | n | B2 | musalsal qaṣīr | مُسَلْسَلَاتٌ قَصِيرَةٌ | شَاهَدْنَا مُسَلْسَلًا قَصِيرًا مِنْ سِتِّ حَلَقَاتٍ. | Nous avons regardé une mini-série de six épisodes.
+9653 | medias | جِهَازُ إِرْسَالٍ | émetteur (appareil) | n | C1 | jihāz irsāl | أَجْهِزَةُ إِرْسَالٍ | رَكَّبُوا جِهَازَ إِرْسَالٍ قَوِيًّا عَلَى الْجَبَلِ. | Ils ont installé un puissant émetteur sur la montagne.
+9773 | medias | صَحَافَةُ الْفَضَائِحِ | presse à scandale | n | C1 | ṣaḥāfat al-faḍāʾiḥ | - | لَا أَقْرَأُ صَحَافَةَ الْفَضَائِحِ. | Je ne lis pas la presse à scandale.
+9783 | medias | تَرْبِيَةٌ إِعْلَامِيَّةٌ | éducation aux médias | n | C1 | tarbiya iʿlāmiyya | - | تُدَرِّسُ الْمَدْرَسَةُ التَّرْبِيَةَ الْإِعْلَامِيَّةَ لِلتَّلَامِيذِ. | L'école enseigne l'éducation aux médias aux élèves.
+9826 | medias | مُلْحَقٌ صَحَفِيٌّ | attaché de presse | n | C2 | mulḥaq ṣaḥafī | مُلْحَقُونَ صَحَفِيُّونَ | أَجَابَ الْمُلْحَقُ الصَّحَفِيُّ عَنْ أَسْئِلَةِ الصَّحَفِيِّينَ. | L'attaché de presse a répondu aux questions des journalistes.
+9838 | medias | مُسْتَجِدَّاتٌ | nouvelles, derniers développements | n | C2 | mustajiddāt | - | أَتَابِعُ الْمُسْتَجِدَّاتِ عَلَى الْمَوْقِعِ. | Je suis les dernières nouvelles sur le site.
+5531 | sciences | رُوبُوتُ دَرْدَشَةٍ | agent conversationnel | n | B2 | rūbūt dardasha | رُوبُوتَاتُ دَرْدَشَةٍ | أَجَابَنِي رُوبُوتُ الدَّرْدَشَةِ بِسُرْعَةٍ. | L'agent conversationnel m'a répondu rapidement.
+5551 | sciences | كَأْسٌ مُدَرَّجَةٌ | bécher, verre gradué | n | B2 | kaʾs mudarraja | كُؤُوسٌ مُدَرَّجَةٌ | صَبَّ الطَّالِبُ الْمَاءَ فِي الْكَأْسِ الْمُدَرَّجَةِ. | L'élève a versé l'eau dans le bécher gradué.
+5553 | sciences | مِصْبَاحُ بُنْسِنَ | bec Bunsen | n | B2 | miṣbāḥ bunsin | مَصَابِيحُ بُنْسِنَ | أَشْعَلَ الْمُعَلِّمُ مِصْبَاحَ بُنْسِنَ فِي الْمُخْتَبَرِ. | Le professeur a allumé le bec Bunsen au laboratoire.
+5780 | sciences | فَوْقَ بَنَفْسَجِيٍّ | ultraviolet | adj | C1 | fawq banafsajī | فَوْقَ بَنَفْسَجِيَّةٍ | تَضُرُّ الْأَشِعَّةُ فَوْقَ الْبَنَفْسَجِيَّةِ بِالْجِلْدِ. | Les rayons ultraviolets abîment la peau.
+5831 | sciences | كَائِنٌ فَضَائِيٌّ | extraterrestre | n | C1 | kāʾin faḍāʾī | كَائِنَاتٌ فَضَائِيَّةٌ | تَدُورُ الْقِصَّةُ حَوْلَ كَائِنٍ فَضَائِيٍّ. | L'histoire tourne autour d'un extraterrestre.
+5841 | sciences | زَيْتُ تَشْحِيمٍ | lubrifiant, huile de graissage | n | C1 | zayt tashḥīm | زُيُوتُ تَشْحِيمٍ | أَضَافَ الْمِيكَانِيكِيُّ زَيْتَ تَشْحِيمٍ إِلَى الْمُحَرِّكِ. | Le mécanicien a ajouté de l'huile de graissage au moteur.
+5934 | sciences | أَيُونٌ | ion | n | C1 | ayūn | أَيُونَاتٌ | يَحْمِلُ الْأَيُونُ شُحْنَةً كَهْرَبَائِيَّةً. | L'ion porte une charge électrique.
+5785 | sciences | سُونَارٌ | sonar | n | C2 | sūnār | - | تَسْتَخْدِمُ الْغَوَّاصَةُ السُّونَارَ لِرَصْدِ الْأَعْمَاقِ. | Le sous-marin utilise le sonar pour sonder les profondeurs.

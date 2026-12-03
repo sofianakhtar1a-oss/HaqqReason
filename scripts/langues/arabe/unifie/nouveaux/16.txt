@@ -1,0 +1,373 @@
+11397 | droit | زِرُّ الْإِنْذَارِ | bouton d'alarme | n | B2 | zirr al-indhār | أَزْرَارُ الْإِنْذَارِ | ضَغَطَ الْحَارِسُ عَلَى زِرِّ الْإِنْذَارِ. | Le gardien a appuyé sur le bouton d'alarme.
+11399 | droit | مَسَارُ الْإِخْلَاءِ | voie d'évacuation | n | B2 | masār al-ikhlāʾ | مَسَارَاتُ الْإِخْلَاءِ | اِتَّبَعَ النَّاسُ مَسَارَ الْإِخْلَاءِ بِهُدُوءٍ. | Les gens ont suivi la voie d'évacuation dans le calme.
+11401 | droit | مَلَابِسُ وَاقِيَةٌ | vêtements de protection | n | B2 | malābis wāqiya | - | يَرْتَدِي الْعُمَّالُ مَلَابِسَ وَاقِيَةً فِي الْمَصْنَعِ. | Les ouvriers portent des vêtements de protection à l'usine.
+11403 | droit | سُتْرَةٌ عَاكِسَةٌ | gilet haute visibilité | n | B2 | sutra ʿākisa | سُتَرٌ عَاكِسَةٌ | لَبِسَ عَامِلُ الطَّرِيقِ سُتْرَةً عَاكِسَةً. | L'ouvrier de la route a enfilé un gilet haute visibilité.
+11405 | droit | شَبَكَةُ أَمَانٍ | filet de sécurité | n | B2 | shabakat amān | شَبَكَاتُ أَمَانٍ | وُضِعَتْ شَبَكَةُ أَمَانٍ تَحْتَ الْعُمَّالِ. | On a placé un filet de sécurité sous les ouvriers.
+11409 | droit | طَرْدٌ مَشْبُوهٌ | colis suspect | n | B2 | ṭard mashbūh | طُرُودٌ مَشْبُوهَةٌ | أَبْلَغَ الرَّجُلُ الشُّرْطَةَ عَنْ طَرْدٍ مَشْبُوهٍ. | L'homme a signalé un colis suspect à la police.
+11410 | droit | حَقِيبَةٌ مَتْرُوكَةٌ | bagage abandonné | n | B2 | ḥaqība matrūka | حَقَائِبُ مَتْرُوكَةٌ | وَجَدَ الْأَمْنُ حَقِيبَةً مَتْرُوكَةً فِي الْمَحَطَّةِ. | La sécurité a trouvé un bagage abandonné dans la gare.
+11411 | droit | شَخْصٌ مَفْقُودٌ | personne disparue | n | B2 | shakhṣ mafqūd | أَشْخَاصٌ مَفْقُودُونَ | تَبْحَثُ الْعَائِلَةُ عَنْ شَخْصٍ مَفْقُودٍ مُنْذُ أُسْبُوعٍ. | La famille cherche une personne disparue depuis une semaine.
+11412 | droit | فَرِيقُ بَحْثٍ | équipe de recherche | n | B2 | farīq baḥth | فِرَقُ بَحْثٍ | وَصَلَ فَرِيقُ بَحْثٍ إِلَى الْجَبَلِ. | Une équipe de recherche est arrivée à la montagne.
+11419 | droit | سَطَا | dévaliser, attaquer de force | v | B2 | saṭā | يَسْطُو · سَطْوٌ | سَطَا لِصٌّ عَلَى الْمَتْجَرِ لَيْلًا. | Un voleur a dévalisé le magasin de nuit.
+11421 | droit | سِلَاحٌ نَارِيٌّ | arme à feu | n | B2 | silāḥ nārī | أَسْلِحَةٌ نَارِيَّةٌ | يَمْنَعُ الْقَانُونُ حَمْلَ سِلَاحٍ نَارِيٍّ. | La loi interdit de porter une arme à feu.
+11422 | droit | حَرْبُ عِصَابَاتٍ | guérilla | n | B2 | ḥarb ʿiṣābāt | - | خَاضَ الثُّوَّارُ حَرْبَ عِصَابَاتٍ فِي الْجِبَالِ. | Les insurgés ont mené une guérilla dans les montagnes.
+11423 | droit | طَلْقَةٌ نَارِيَّةٌ | coup de feu | n | B2 | ṭalqa nāriyya | طَلَقَاتٌ نَارِيَّةٌ | سَمِعْنَا طَلْقَةً نَارِيَّةً فِي اللَّيْلِ. | Nous avons entendu un coup de feu dans la nuit.
+11424 | droit | اِخْتَطَفَ | enlever, kidnapper ; détourner (un avion) | v | B2 | ikhtaṭafa | يَخْتَطِفُ · اِخْتِطَافٌ | اِخْتَطَفَ مُسَلَّحُونَ طَائِرَةً مَدَنِيَّةً. | Des hommes armés ont détourné un avion civil.
+11428 | droit | عَذَّبَ | torturer | v | B2 | ʿadhdhaba | يُعَذِّبُ · تَعْذِيبٌ | كَانَ الطَّاغِيَةُ يُعَذِّبُ مُعَارِضِيهِ. | Le tyran torturait ses opposants.
+11429 | droit | سَفِينَةٌ حَرْبِيَّةٌ | navire de guerre | n | B2 | safīna ḥarbiyya | سُفُنٌ حَرْبِيَّةٌ | رَسَتْ سَفِينَةٌ حَرْبِيَّةٌ فِي الْمِينَاءِ. | Un navire de guerre a mouillé dans le port.
+11446 | droit | كَاشِفٌ | détecteur (de fumée, de gaz, etc.) | n | B2 | kāshif | كَوَاشِفُ | يَرِنُّ كَاشِفُ الدُّخَانِ عِنْدَ الْحَرِيقِ. | Le détecteur de fumée sonne en cas d'incendie.
+11523 | droit | بَطَّانِيَّةُ إِطْفَاءٍ | couverture anti-feu | n | B2 | baṭṭāniyyat iṭfāʾ | بَطَّانِيَّاتُ إِطْفَاءٍ | غَطَّى الطَّاهِي النَّارَ بِبَطَّانِيَّةِ إِطْفَاءٍ. | Le cuisinier a couvert le feu avec une couverture anti-feu.
+11524 | droit | سِلْسِلَةُ أَمَانٍ | chaîne de sûreté | n | B2 | silsilat amān | سَلَاسِلُ أَمَانٍ | رَبَطَ الْجَارُ بَابَهُ بِسِلْسِلَةِ أَمَانٍ. | Le voisin a fermé sa porte avec une chaîne de sûreté.
+11527 | droit | كَامِيرَا مُرَاقَبَةٍ | caméra de vidéosurveillance | n | B2 | kāmīrā murāqaba | كَامِيرَاتُ مُرَاقَبَةٍ | رَصَدَتْ كَامِيرَا مُرَاقَبَةٍ اللِّصَّ. | Une caméra de vidéosurveillance a repéré le voleur.
+11530 | droit | هُجُومٌ سَيْبَرَانِيٌّ | cyberattaque | n | B2 | hujūm saybarānī | - | تَعَرَّضَ الْمَصْرِفُ لِهُجُومٍ سَيْبَرَانِيٍّ. | La banque a subi une cyberattaque.
+11539 | droit | بِطَاقَةٌ مَغْنَاطِيسِيَّةٌ | carte magnétique | n | B2 | biṭāqa maghnāṭīsiyya | بِطَاقَاتٌ مَغْنَاطِيسِيَّةٌ | يُفْتَحُ بَابُ الْغُرْفَةِ بِبِطَاقَةٍ مَغْنَاطِيسِيَّةٍ. | La porte de la chambre s'ouvre avec une carte magnétique.
+11540 | droit | حَنَفِيَّةُ حَرِيقٍ | bouche d'incendie | n | B2 | ḥanafiyyat ḥarīq | حَنَفِيَّاتُ حَرِيقٍ | وَقَفَتْ شَاحِنَةُ الْإِطْفَاءِ عِنْدَ حَنَفِيَّةِ حَرِيقٍ. | Le camion de pompiers s'est arrêté près d'une bouche d'incendie.
+11545 | droit | حَارِسٌ لَيْلِيٌّ | veilleur de nuit | n | B2 | ḥāris laylī | حُرَّاسٌ لَيْلِيُّونَ | يَعْمَلُ أَبِي حَارِسًا لَيْلِيًّا فِي الْمَصْنَعِ. | Mon père travaille comme veilleur de nuit à l'usine.
+11562 | droit | حَادِثٌ مُمِيتٌ | accident mortel | n | B2 | ḥādith mumīt | حَوَادِثُ مُمِيتَةٌ | وَقَعَ حَادِثٌ مُمِيتٌ عَلَى الطَّرِيقِ السَّرِيعِ. | Un accident mortel s'est produit sur l'autoroute.
+11300 | droit | طَوْقٌ أَمْنِيٌّ | cordon de sécurité | n | C1 | ṭawq amnī | أَطْوَاقٌ أَمْنِيَّةٌ | فَرَضَتِ الشُّرْطَةُ طَوْقًا أَمْنِيًّا حَوْلَ الْمَبْنَى. | La police a établi un cordon de sécurité autour du bâtiment.
+11315 | droit | رَدَعَ | dissuader, réprimer | v | C1 | radaʿa | يَرْدَعُ · رَدْعٌ | تَرْدَعُ الْعُقُوبَةُ الْمُجْرِمَ عَنِ الْجَرِيمَةِ. | La sanction dissuade le criminel de commettre le crime.
+11346 | droit | تَقْيِيمُ الْمَخَاطِرِ | évaluation des risques | n | C1 | taqyīm al-makhāṭir | - | بَدَأَ الْمُهَنْدِسُونَ بِتَقْيِيمِ الْمَخَاطِرِ قَبْلَ الْعَمَلِ. | Les ingénieurs ont commencé par évaluer les risques avant le travail.
+11365 | droit | حَرِيقٌ مُتَعَمَّدٌ | incendie criminel | n | C1 | ḥarīq mutaʿammad | حَرَائِقُ مُتَعَمَّدَةٌ | أَكَّدَ التَّحْقِيقُ أَنَّ الْحَرِيقَ مُتَعَمَّدٌ. | L'enquête a confirmé que l'incendie était criminel.
+11375 | droit | عَمَلِيَّةُ بَحْثٍ وَإِنْقَاذٍ | opération de recherche et de sauvetage | n | C1 | ʿamaliyyat baḥth wa-inqādh | - | اِسْتَمَرَّتْ عَمَلِيَّةُ بَحْثٍ وَإِنْقَاذٍ ثَلَاثَةَ أَيَّامٍ. | L'opération de recherche et de sauvetage a duré trois jours.
+11426 | droit | مُظَلِّيٌّ | parachutiste | n | C1 | muẓallī | مُظَلِّيُّونَ | قَفَزَ الْمُظَلِّيُّ مِنَ الطَّائِرَةِ. | Le parachutiste a sauté de l'avion.
+11431 | droit | مُرَافَقَةٌ أَمْنِيَّةٌ | escorte | n | C1 | murāfaqa amniyya | - | يَتَنَقَّلُ الْوَزِيرُ بِمُرَافَقَةٍ أَمْنِيَّةٍ. | Le ministre se déplace sous escorte.
+11435 | droit | ذَخِيرَةٌ | munitions | n | C1 | dhakhīra | ذَخَائِرُ | نَفِدَتِ الذَّخِيرَةُ فِي الْمَعْرَكَةِ. | Les munitions se sont épuisées pendant la bataille.
+11438 | droit | جَمَاعَةٌ مُسَلَّحَةٌ | groupe armé, milice | n | C1 | jamāʿa musallaḥa | جَمَاعَاتٌ مُسَلَّحَةٌ | سَيْطَرَتْ جَمَاعَةٌ مُسَلَّحَةٌ عَلَى الطَّرِيقِ. | Un groupe armé a pris le contrôle de la route.
+11441 | droit | بُنْدُقِيَّةُ صَيْدٍ | fusil de chasse | n | C1 | bunduqiyyat ṣayd | بَنَادِقُ صَيْدٍ | حَمَلَ الصَّيَّادُ بُنْدُقِيَّةَ صَيْدٍ. | Le chasseur portait un fusil de chasse.
+11444 | droit | قَنَّاصٌ | tireur embusqué, sniper | n | C1 | qannāṣ | قَنَّاصُونَ | اِخْتَبَأَ الْقَنَّاصُ عَلَى السَّطْحِ. | Le sniper s'est caché sur le toit.
+11456 | droit | خِنْجَرٌ | poignard, dague | n | C1 | khinjar | خَنَاجِرُ | حَمَلَ الْفَارِسُ خِنْجَرًا فِي حِزَامِهِ. | Le cavalier portait un poignard à sa ceinture.
+11459 | droit | إِطْلَاقُ نَارٍ | tirs, fusillade | n | C1 | iṭlāq nār | - | سُمِعَ إِطْلَاقُ نَارٍ قُرْبَ الْمَيْدَانِ. | On a entendu des tirs près de la place.
+11463 | droit | تَعَقَّبَ | traquer, suivre à la trace | v | C1 | taʿaqqaba | يَتَعَقَّبُ · تَعَقُّبٌ | تَعَقَّبَتِ الشُّرْطَةُ اللِّصَّ حَتَّى أَمْسَكَتْ بِهِ. | La police a traqué le voleur jusqu'à l'attraper.
+11468 | droit | سَطْوٌ مُسَلَّحٌ | braquage, attaque à main armée | n | C1 | saṭw musallaḥ | - | وَقَعَ سَطْوٌ مُسَلَّحٌ عَلَى الْمَصْرِفِ. | Un braquage a eu lieu contre la banque.
+11480 | droit | وَقْفُ إِطْلَاقِ النَّارِ | cessez-le-feu | n | C1 | waqf iṭlāq an-nār | - | اِتَّفَقَ الطَّرَفَانِ عَلَى وَقْفِ إِطْلَاقِ النَّارِ. | Les deux parties se sont accordées sur un cessez-le-feu.
+11499 | droit | مُعْتَدٍ | agresseur, assaillant | n | C1 | muʿtad | مُعْتَدُونَ | قَبَضَتِ الشُّرْطَةُ عَلَى الْمُعْتَدِي. | La police a arrêté l'agresseur.
+11505 | droit | مُطَارَدَةٌ | poursuite, chasse à l'homme | n | C1 | muṭārada | مُطَارَدَاتٌ | بَدَأَتِ الشُّرْطَةُ مُطَارَدَةَ الْهَارِبِ. | La police a commencé la poursuite du fugitif.
+11513 | droit | هُجُومٌ مُضَادٌّ | contre-attaque | n | C1 | hujūm muḍādd | - | شَنَّ الْجَيْشُ هُجُومًا مُضَادًّا عَلَى الْعَدُوِّ. | L'armée a lancé une contre-attaque contre l'ennemi.
+11548 | droit | هِرَاوَةٌ | matraque, gourdin | n | C1 | hirāwa | هِرَاوَاتٌ · هَرَاوَى | رَفَعَ الشُّرْطِيُّ هِرَاوَتَهُ. | Le policier a levé sa matraque.
+11552 | droit | مِدْفَعُ مِيَاهٍ | canon à eau | n | C1 | midfaʿ miyāh | مَدَافِعُ مِيَاهٍ | فَرَّقَتِ الشُّرْطَةُ الْحَشْدَ بِمِدْفَعِ مِيَاهٍ. | La police a dispersé la foule avec un canon à eau.
+11302 | droit | حِمَايَةُ الشُّهُودِ | protection des témoins | n | C2 | ḥimāyat ash-shuhūd | - | تَطْلُبُ النِّيَابَةُ حِمَايَةَ الشُّهُودِ فِي الْقَضِيَّةِ. | Le parquet demande la protection des témoins dans l'affaire.
+11493 | droit | تَشْوِيهٌ | défiguration, mutilation | n | C2 | tashwīh | - | تَعَرَّضَ الضَّحِيَّةُ لِتَشْوِيهٍ خَطِيرٍ. | La victime a subi une grave défiguration.
+11506 | droit | رَأْسٌ حَرْبِيٌّ | ogive | n | C2 | raʾs ḥarbī | رُؤُوسٌ حَرْبِيَّةٌ | حَمَلَ الصَّارُوخُ رَأْسًا حَرْبِيًّا. | Le missile portait une ogive.
+10015 | histoire | مَلِكَةٌ | reine | n | A2 | malika | مَلِكَاتٌ | زَارَتِ الْمَلِكَةُ الْمَدِينَةَ الْقَدِيمَةَ. | La reine a visité la vieille ville.
+10028 | histoire | أَمِيرَةٌ | princesse | n | A2 | amīra | أَمِيرَاتٌ | عَاشَتِ الْأَمِيرَةُ فِي قَصْرٍ كَبِيرٍ. | La princesse vivait dans un grand palais.
+9981 | histoire | إِمْبَرَاطُورٌ | empereur | n | B1 | imbarāṭūr | أَبَاطِرَةٌ | كَانَ الْإِمْبَرَاطُورُ يَحْكُمُ بِلَادًا وَاسِعَةً. | L'empereur gouvernait un vaste pays.
+9984 | histoire | أَطْلَالٌ | ruines, vestiges | n | B1 | aṭlāl | - | زُرْنَا أَطْلَالَ مَدِينَةٍ قَدِيمَةٍ. | Nous avons visité les ruines d'une ville ancienne.
+9987 | histoire | تَقْلِيدِيٌّ | traditionnel | adj | B1 | taqlīdī | تَقْلِيدِيَّةٌ · تَقْلِيدِيُّونَ | يَلْبَسُ الْجَدُّ ثَوْبًا تَقْلِيدِيًّا فِي الْعِيدِ. | Le grand-père porte une tenue traditionnelle le jour de l'Aïd.
+10002 | histoire | مُسْتَعْمَرَةٌ | colonie | n | B1 | mustaʿmara | مُسْتَعْمَرَاتٌ | كَانَتْ هٰذِهِ الْجَزِيرَةُ مُسْتَعْمَرَةً قَدِيمَةً. | Cette île était une ancienne colonie.
+10016 | histoire | الْعُصُورُ الْوُسْطَى | Moyen Âge | n | B1 | al-ʿuṣūr al-wusṭā | - | بُنِيَتْ هٰذِهِ الْقَلْعَةُ فِي الْعُصُورِ الْوُسْطَى. | Ce château a été construit au Moyen Âge.
+10021 | histoire | حَرْبٌ عَالَمِيَّةٌ | guerre mondiale | n | B1 | ḥarb ʿālamiyya | حُرُوبٌ عَالَمِيَّةٌ | قَتَلَتِ الْحَرْبُ الْعَالَمِيَّةُ الْأُولَى مَلَايِينَ الْبَشَرِ. | La Première Guerre mondiale a tué des millions d'êtres humains.
+10066 | histoire | مُومِيَاءُ | momie | n | B1 | mūmiyāʾ | مُومِيَاوَاتٌ | عُثِرَ عَلَى مُومِيَاءَ فِي الْمَقْبَرَةِ. | On a trouvé une momie dans la nécropole.
+10111 | histoire | مُحَارِبٌ | guerrier, combattant | n | B1 | muḥārib | مُحَارِبُونَ | كَانَ الْمُحَارِبُ يَحْمِلُ سَيْفًا وَدِرْعًا. | Le guerrier portait une épée et un bouclier.
+9983 | histoire | قِطْعَةٌ أَثَرِيَّةٌ | objet archéologique, artefact | n | B2 | qiṭʿa athariyya | قِطَعٌ أَثَرِيَّةٌ | عُرِضَتْ قِطْعَةٌ أَثَرِيَّةٌ نَادِرَةٌ فِي الْمَتْحَفِ. | Un objet archéologique rare a été exposé au musée.
+9985 | histoire | عِلْمُ الْآثَارِ | archéologie | n | B2 | ʿilm al-āthār | - | يَدْرُسُ أَخِي عِلْمَ الْآثَارِ فِي الْجَامِعَةِ. | Mon frère étudie l'archéologie à l'université.
+9988 | histoire | طُقُوسٌ | rites, rituels | n | B2 | ṭuqūs | - | تُمَارِسُ الْقَبِيلَةُ طُقُوسًا قَدِيمَةً. | La tribu pratique des rites anciens.
+9991 | histoire | سَاحَةُ الْمَعْرَكَةِ | champ de bataille | n | B2 | sāḥat al-maʿraka | سَاحَاتُ الْمَعَارِكِ | سَقَطَ الْجُنْدِيُّ فِي سَاحَةِ الْمَعْرَكَةِ. | Le soldat est tombé sur le champ de bataille.
+10003 | histoire | مَحْفُوظَاتٌ | archives | n | B2 | maḥfūẓāt | - | تُحْفَظُ وَثَائِقُ قَدِيمَةٌ فِي مَحْفُوظَاتِ الدَّوْلَةِ. | D'anciens documents sont conservés dans les archives de l'État.
+10008 | histoire | عَصْرٌ حَجَرِيٌّ | âge de pierre | n | B2 | ʿaṣr ḥajarī | عُصُورٌ حَجَرِيَّةٌ | سَكَنَ الْإِنْسَانُ الْكُهُوفَ فِي الْعَصْرِ الْحَجَرِيِّ. | L'homme habitait les grottes à l'âge de pierre.
+10013 | histoire | فِرْعَوْنُ | pharaon | n | B2 | firʿawn | فَرَاعِنَةٌ | كَانَ فِرْعَوْنُ يَحْكُمُ وَادِيَ النِّيلِ. | Le pharaon gouvernait la vallée du Nil.
+10014 | histoire | طَاعُونٌ | peste | n | B2 | ṭāʿūn | طَوَاعِينُ | قَتَلَ الطَّاعُونُ كَثِيرًا مِنَ النَّاسِ. | La peste a tué beaucoup de gens.
+10017 | histoire | الْعُصُورُ الْقَدِيمَةُ | Antiquité, temps anciens | n | B2 | al-ʿuṣūr al-qadīma | - | شَيَّدَ الْمِصْرِيُّونَ أَهْرَامًا فِي الْعُصُورِ الْقَدِيمَةِ. | Les Égyptiens ont bâti des pyramides dans l'Antiquité.
+10018 | histoire | عَصْرٌ ذَهَبِيٌّ | âge d'or | n | B2 | ʿaṣr dhahabī | عُصُورٌ ذَهَبِيَّةٌ | شَهِدَتِ الْأَنْدَلُسُ عَصْرًا ذَهَبِيًّا فِي الْعِلْمِ وَالْفَنِّ. | Al-Andalus a connu un âge d'or des sciences et des arts.
+10022 | histoire | مُعَاهَدَةُ سَلَامٍ | traité de paix | n | B2 | muʿāhadat salām | مُعَاهَدَاتُ سَلَامٍ | وَقَّعَ الطَّرَفَانِ مُعَاهَدَةَ سَلَامٍ. | Les deux parties ont signé un traité de paix.
+10023 | histoire | بَحْرِيَّةٌ | marine (militaire) | n | B2 | baḥriyya | - | اِلْتَحَقَ أَخِي بِالْبَحْرِيَّةِ. | Mon frère a rejoint la marine.
+10025 | histoire | قُوَّاتٌ | forces, troupes | n | B2 | quwwāt | - | دَخَلَتِ الْقُوَّاتُ الْمَدِينَةَ فَجْرًا. | Les troupes sont entrées dans la ville à l'aube.
+10027 | histoire | عُبُودِيَّةٌ | esclavage | n | B2 | ʿubūdiyya | - | أُلْغِيَتِ الْعُبُودِيَّةُ فِي كَثِيرٍ مِنَ الْبُلْدَانِ. | L'esclavage a été aboli dans beaucoup de pays.
+10029 | histoire | مَوْقِعٌ تُرَاثِيٌّ | site patrimonial | n | B2 | mawqiʿ turāthī | مَوَاقِعُ تُرَاثِيَّةٌ | صُنِّفَتِ الْمَدِينَةُ الْقَدِيمَةُ مَوْقِعًا تُرَاثِيًّا. | La vieille ville a été classée site patrimonial.
+10034 | histoire | اِنْهِيَارٌ | effondrement | n | B2 | inhiyār | - | شَهِدَتِ الدَّوْلَةُ اِنْهِيَارًا سَرِيعًا. | L'État a connu un effondrement rapide.
+10036 | histoire | طَرِيقُ الْحَرِيرِ | route de la soie | n | B2 | ṭarīq al-ḥarīr | - | كَانَتِ الْقَوَافِلُ تَسْلُكُ طَرِيقَ الْحَرِيرِ. | Les caravanes empruntaient la route de la soie.
+10049 | histoire | مَا قَبْلَ التَّارِيخِ | préhistoire | n | B2 | mā qabl at-tārīkh | - | تَعُودُ هٰذِهِ الرُّسُومُ إِلَى مَا قَبْلَ التَّارِيخِ. | Ces dessins remontent à la préhistoire.
+10048 | histoire | تَارِيخٌ قَدِيمٌ | histoire ancienne | n | B2 | tārīkh qadīm | - | يُحِبُّ جَدِّي قِرَاءَةَ التَّارِيخِ الْقَدِيمِ. | Mon grand-père aime lire l'histoire ancienne.
+10053 | histoire | تَارِيخٌ حَدِيثٌ | histoire moderne | n | B2 | tārīkh ḥadīth | - | تَبْدَأُ دِرَاسَةُ التَّارِيخِ الْحَدِيثِ بِالْقَرْنِ السَّادِسَ عَشَرَ. | L'étude de l'histoire moderne commence au seizième siècle.
+10050 | histoire | عَصْرٌ بُرُونْزِيٌّ | âge du bronze | n | B2 | ʿaṣr burūnzī | عُصُورٌ بُرُونْزِيَّةٌ | صَنَعَ النَّاسُ أَسْلِحَتَهُمْ مِنَ الْبُرُونْزِ فِي الْعَصْرِ الْبُرُونْزِيِّ. | Les gens fabriquaient leurs armes en bronze à l'âge du bronze.
+10051 | histoire | عَصْرٌ حَدِيدِيٌّ | âge du fer | n | B2 | ʿaṣr ḥadīdī | عُصُورٌ حَدِيدِيَّةٌ | اِسْتَخْدَمَ النَّاسُ الْحَدِيدَ فِي الْعَصْرِ الْحَدِيدِيِّ. | Les gens utilisaient le fer à l'âge du fer.
+10052 | histoire | ثَوْرَةٌ صِنَاعِيَّةٌ | révolution industrielle | n | B2 | thawra ṣināʿiyya | ثَوْرَاتٌ صِنَاعِيَّةٌ | غَيَّرَتِ الثَّوْرَةُ الصِّنَاعِيَّةُ حَيَاةَ النَّاسِ. | La révolution industrielle a changé la vie des gens.
+10055 | histoire | إِمْبَرَاطُورَةٌ | impératrice | n | B2 | imbarāṭūra | إِمْبَرَاطُورَاتٌ | حَكَمَتِ الْإِمْبَرَاطُورَةُ الْبِلَادَ سَنَوَاتٍ طَوِيلَةً. | L'impératrice a gouverné le pays de longues années.
+10060 | histoire | حَرْبٌ أَهْلِيَّةٌ | guerre civile | n | B2 | ḥarb ahliyya | حُرُوبٌ أَهْلِيَّةٌ | دَمَّرَتِ الْحَرْبُ الْأَهْلِيَّةُ الْبِلَادَ. | La guerre civile a détruit le pays.
+10075 | histoire | لَوْحَةٌ تِذْكَارِيَّةٌ | plaque commémorative | n | B2 | lawḥa tidhkāriyya | لَوْحَاتٌ تِذْكَارِيَّةٌ | عُلِّقَتْ لَوْحَةٌ تِذْكَارِيَّةٌ عَلَى جِدَارِ الْمَبْنَى. | On a accroché une plaque commémorative sur le mur du bâtiment.
+10077 | histoire | جِسْرٌ مُتَحَرِّكٌ | pont-levis, pont mobile | n | B2 | jisr mutaḥarrik | جُسُورٌ مُتَحَرِّكَةٌ | رُفِعَ الْجِسْرُ الْمُتَحَرِّكُ عِنْدَ الْمَسَاءِ. | On a levé le pont-levis le soir.
+10078 | histoire | زِنْزَانَةٌ | cachot, cellule | n | B2 | zinzāna | زَنَازِينُ | قَضَى السَّجِينُ لَيْلَتَهُ فِي زِنْزَانَةٍ ضَيِّقَةٍ. | Le prisonnier a passé la nuit dans un cachot étroit.
+10081 | histoire | دِيكْتَاتُورٌ | dictateur | n | B2 | dīktātūr | دِيكْتَاتُورُونَ | سَقَطَ الدِّيكْتَاتُورُ بَعْدَ ثَوْرَةٍ شَعْبِيَّةٍ. | Le dictateur est tombé après une révolution populaire.
+10086 | histoire | حَرْبٌ بَارِدَةٌ | guerre froide | n | B2 | ḥarb bārida | - | اِسْتَمَرَّتِ الْحَرْبُ الْبَارِدَةُ عَشَرَاتِ السِّنِينَ. | La guerre froide a duré des dizaines d'années.
+10094 | histoire | اِسْتِكْشَافٌ | exploration | n | B2 | istikshāf | - | بَدَأَ عَصْرُ الِاسْتِكْشَافِ بِرِحْلَاتٍ بَحْرِيَّةٍ طَوِيلَةٍ. | L'âge des explorations a commencé par de longs voyages en mer.
+10096 | histoire | طَرِيقٌ تِجَارِيٌّ | route commerciale | n | B2 | ṭarīq tijārī | طُرُقٌ تِجَارِيَّةٌ | رَبَطَ الطَّرِيقُ التِّجَارِيُّ الشَّرْقَ بِالْغَرْبِ. | La route commerciale reliait l'Orient à l'Occident.
+10110 | histoire | مُسْتَوْطِنٌ | colon (qui s'établit sur une terre) | n | B2 | mustawṭin | مُسْتَوْطِنُونَ | بَنَى الْمُسْتَوْطِنُونَ قَرْيَةً جَدِيدَةً. | Les colons ont construit un nouveau village.
+10120 | histoire | زَمَنُ الْحَرْبِ | temps de guerre | n | B2 | zaman al-ḥarb | - | يَقِلُّ الطَّعَامُ فِي زَمَنِ الْحَرْبِ. | La nourriture se raréfie en temps de guerre.
+10121 | histoire | إِمْبَرَاطُورِيٌّ | impérial | adj | B2 | imbarāṭūrī | إِمْبَرَاطُورِيَّةٌ | سَكَنَتِ الْعَائِلَةُ الْإِمْبَرَاطُورِيَّةُ فِي قَصْرٍ ضَخْمٍ. | La famille impériale habitait dans un immense palais.
+10221 | histoire | مِقْصَلَةٌ | guillotine | n | B2 | miqṣala | مَقَاصِلُ | نُفِّذَ الْإِعْدَامُ بِالْمِقْصَلَةِ فِي ذٰلِكَ الْعَصْرِ. | L'exécution se faisait à la guillotine à cette époque.
+10225 | histoire | غَازٍ | envahisseur, conquérant | n | B2 | ghāz | غُزَاةٌ | قَاوَمَ الشَّعْبُ الْغَازِيَ سَنَوَاتٍ طَوِيلَةً. | Le peuple a résisté à l'envahisseur pendant de longues années.
+10227 | histoire | شَنَّ | lancer (une guerre, une attaque) | v | B2 | shanna | يَشُنُّ · شَنٌّ | شَنَّ الْمَلِكُ حَرْبًا عَلَى جِيرَانِهِ. | Le roi a lancé une guerre contre ses voisins.
+9994 | histoire | اِسْتِعْمَارِيٌّ | colonial | adj | C1 | istiʿmārī | اِسْتِعْمَارِيَّةٌ · اِسْتِعْمَارِيُّونَ | قَاوَمَ الْأَهَالِي الْحُكْمَ الِاسْتِعْمَارِيَّ. | Les habitants ont résisté à la domination coloniale.
+10006 | histoire | حَمْلَةٌ صَلِيبِيَّةٌ | croisade | n | C1 | ḥamla ṣalībiyya | حَمَلَاتٌ صَلِيبِيَّةٌ | خَرَجَتْ حَمْلَةٌ صَلِيبِيَّةٌ مِنْ أُورُوبَّا إِلَى الشَّرْقِ. | Une croisade est partie d'Europe vers l'Orient.
+10072 | histoire | عِلْمُ الْأَنْسَابِ | généalogie | n | C1 | ʿilm al-ansāb | - | اِهْتَمَّ الْعَرَبُ بِعِلْمِ الْأَنْسَابِ. | Les Arabes se sont intéressés à la généalogie.
+10082 | societe | حَقُّ الِاقْتِرَاعِ | droit de vote, suffrage | n | C1 | ḥaqq al-iqtirāʿ | - | نَالَتِ الْمَرْأَةُ حَقَّ الِاقْتِرَاعِ فِي الْقَرْنِ الْمَاضِي. | La femme a obtenu le droit de vote au siècle dernier.
+10085 | societe | فَصْلٌ عُنْصُرِيٌّ | ségrégation raciale | n | C1 | faṣl ʿunṣurī | - | أَلْغَى الْقَانُونُ الْفَصْلَ الْعُنْصُرِيَّ. | La loi a aboli la ségrégation raciale.
+10097 | histoire | تِجَارَةُ التَّوَابِلِ | commerce des épices | n | C1 | tijārat at-tawābil | - | اِزْدَهَرَتْ تِجَارَةُ التَّوَابِلِ فِي الْمَوَانِئِ الْعَرَبِيَّةِ. | Le commerce des épices a prospéré dans les ports arabes.
+10112 | histoire | نُبَلَاءُ | nobles, noblesse | n | C1 | nubalāʾ | - | عَاشَ النُّبَلَاءُ فِي قُصُورٍ فَخْمَةٍ. | Les nobles vivaient dans de somptueux palais.
+10136 | histoire | تَتْوِيجٌ | couronnement | n | C1 | tatwīj | - | حَضَرَ الْآلَافُ حَفْلَةَ تَتْوِيجِ الْمَلِكِ. | Des milliers de personnes ont assisté à la cérémonie de couronnement du roi.
+10154 | histoire | بَارُودٌ | poudre à canon | n | C1 | bārūd | - | اُخْتُرِعَ الْبَارُودُ فِي الصِّينِ. | La poudre à canon a été inventée en Chine.
+10205 | histoire | سِرْبٌ | escadrille ; volée (d'oiseaux) | n | C1 | sirb | أَسْرَابٌ | مَرَّ سِرْبٌ مِنَ الطَّائِرَاتِ فَوْقَ الْمَدِينَةِ. | Une escadrille d'avions est passée au-dessus de la ville.
+10224 | histoire | أُنْشُوطَةٌ | nœud coulant | n | C1 | unshūṭa | أَنَاشِيطُ | عَقَدَ الصَّيَّادُ أُنْشُوطَةً مِنَ الْحَبْلِ. | Le chasseur a fait un nœud coulant avec la corde.
+10037 | histoire | أَسْطُرْلَابٌ | astrolabe | n | C2 | asṭurlāb | - | اِسْتَعْمَلَ الْفَلَكِيُّونَ الْأَسْطُرْلَابَ لِرَصْدِ النُّجُومِ. | Les astronomes utilisaient l'astrolabe pour observer les étoiles.
+10057 | histoire | قِنٌّ | serf, esclave de naissance | n | C2 | qinn | أَقْنَانٌ | كَانَ الْقِنُّ يَعْمَلُ فِي أَرْضِ السَّيِّدِ. | Le serf travaillait sur la terre du seigneur.
+10183 | histoire | نَصْلُ سَهْمٍ | pointe de flèche | n | C2 | naṣl sahm | نِصَالُ سِهَامٍ | عَثَرَ الْأَثَرِيُّونَ عَلَى نَصْلِ سَهْمٍ حَجَرِيٍّ. | Les archéologues ont trouvé une pointe de flèche en pierre.
+10199 | histoire | تَابُوتٌ | cercueil, sarcophage | n | C2 | tābūt | تَوَابِيتُ | وُضِعَتِ الْمُومِيَاءُ فِي تَابُوتٍ حَجَرِيٍّ. | La momie a été placée dans un sarcophage de pierre.
++ | histoire | غَزْوَةٌ | expédition militaire (du temps du Prophète) | n | B2 | ghazwa | غَزَوَاتٌ | شَارَكَ الصَّحَابِيُّ فِي غَزْوَةِ بَدْرٍ. | Le compagnon a participé à la bataille de Badr.
++ | histoire | حِقْبَةٌ | période, époque | n | B2 | ḥiqba | حِقَبٌ | تُمَثِّلُ هٰذِهِ الْحِقْبَةُ مَرْحَلَةً مُهِمَّةً مِنَ التَّارِيخِ. | Cette période représente une étape importante de l'histoire.
++ | histoire | إِقْطَاعِيٌّ | féodal | adj | C2 | iqṭāʿī | إِقْطَاعِيَّةٌ · إِقْطَاعِيُّونَ | كَانَ النِّظَامُ الْإِقْطَاعِيُّ سَائِدًا فِي أُورُوبَّا. | Le système féodal dominait en Europe.
+7009 | geographie | أَدْغَالٌ | jungle | n | A2 | adghāl | - | يَعِيشُ النَّمِرُ فِي أَدْغَالِ آسِيَا. | Le tigre vit dans les jungles d'Asie.
+6999 | geographie | أَطْلَسٌ | atlas | n | B1 | aṭlas | أَطَالِسُ | فَتَحَ الْوَلَدُ الْأَطْلَسَ لِيَجِدَ الْبَلَدَ. | Le garçon a ouvert l'atlas pour trouver le pays.
+7000 | geographie | كُرَةٌ أَرْضِيَّةٌ | globe terrestre | n | B1 | kura arḍiyya | كُرَاتٌ أَرْضِيَّةٌ | أَدَارَتِ الْمُعَلِّمَةُ الْكُرَةَ الْأَرْضِيَّةَ أَمَامَ التَّلَامِيذِ. | L'institutrice a fait tourner le globe devant les élèves.
+6995 | geographie | قُطْبٌ | pôle | n | B1 | quṭb | أَقْطَابٌ | لِكُلِّ مَغْنَاطِيسٍ قُطْبَانِ مُخْتَلِفَانِ. | Chaque aimant a deux pôles différents.
+7121 | geographie | قُطْبٌ شَمَالِيٌّ | pôle Nord | n | A2 | quṭb shamālī | - | تَعِيشُ الدِّبَبَةُ الْبَيْضَاءُ قُرْبَ الْقُطْبِ الشَّمَالِيِّ. | Les ours blancs vivent près du pôle Nord.
+7122 | geographie | قُطْبٌ جَنُوبِيٌّ | pôle Sud | n | A2 | quṭb janūbī | - | الْجَوُّ شَدِيدُ الْبُرُودَةِ فِي الْقُطْبِ الْجَنُوبِيِّ. | Il fait très froid au pôle Sud.
+7002 | geographie | سِلْسِلَةٌ جَبَلِيَّةٌ | chaîne de montagnes | n | B1 | silsila jabaliyya | سَلَاسِلُ جَبَلِيَّةٌ | تَمْتَدُّ سِلْسِلَةٌ جَبَلِيَّةٌ طَوِيلَةٌ شَمَالَ الْبِلَادِ. | Une longue chaîne de montagnes s'étend au nord du pays.
+7008 | geographie | غَابَةٌ مَطِيرَةٌ | forêt pluviale, forêt tropicale humide | n | B1 | ghāba maṭīra | غَابَاتٌ مَطِيرَةٌ | تَنْمُو أَشْجَارٌ ضَخْمَةٌ فِي الْغَابَةِ الْمَطِيرَةِ. | De grands arbres poussent dans la forêt tropicale.
+7016 | geographie | مَدَارِيٌّ | tropical | adj | B1 | madārī | مَدَارِيَّةٌ | أُحِبُّ الْفَوَاكِهَ الْمَدَارِيَّةَ. | J'aime les fruits tropicaux.
+7058 | geographie | مِنْطَقَةٌ زَمَنِيَّةٌ | fuseau horaire | n | B1 | minṭaqa zamaniyya | مَنَاطِقُ زَمَنِيَّةٌ | تَخْتَلِفُ السَّاعَةُ مِنْ مِنْطَقَةٍ زَمَنِيَّةٍ إِلَى أُخْرَى. | L'heure change d'un fuseau horaire à l'autre.
+7182 | geographie | لُغَةٌ رَسْمِيَّةٌ | langue officielle | n | B1 | lugha rasmiyya | لُغَاتٌ رَسْمِيَّةٌ | الْعَرَبِيَّةُ لُغَةٌ رَسْمِيَّةٌ فِي دُوَلٍ كَثِيرَةٍ. | L'arabe est une langue officielle dans de nombreux pays.
+7115 | geographie | شَمَالٌ شَرْقِيٌّ | nord-est | n | A2 | shamāl sharqī | - | تَقَعُ الْقَرْيَةُ فِي الشَّمَالِ الشَّرْقِيِّ مِنَ الْبِلَادِ. | Le village se trouve dans le nord-est du pays.
+7116 | geographie | جَنُوبٌ غَرْبِيٌّ | sud-ouest | n | A2 | janūb gharbī | - | تَهُبُّ الرِّيحُ مِنَ الْجَنُوبِ الْغَرْبِيِّ. | Le vent souffle du sud-ouest.
+7189 | geographie | شَمَالٌ غَرْبِيٌّ | nord-ouest | n | B1 | shamāl gharbī | - | يَمْتَدُّ الْجَبَلُ فِي الشَّمَالِ الْغَرْبِيِّ. | La montagne s'étend dans le nord-ouest.
+7190 | geographie | جَنُوبٌ شَرْقِيٌّ | sud-est | n | B1 | janūb sharqī | - | تَقَعُ الْغَابَةُ فِي الْجَنُوبِ الشَّرْقِيِّ. | La forêt se trouve dans le sud-est.
+7191 | geographie | إِقْلِيمِيٌّ | régional | adj | B1 | iqlīmī | إِقْلِيمِيَّةٌ | عُقِدَ مُؤْتَمَرٌ إِقْلِيمِيٌّ فِي الْعَاصِمَةِ. | Une conférence régionale s'est tenue dans la capitale.
+6994 | geographie | خَطُّ الِاسْتِوَاءِ | équateur | n | B2 | khaṭṭ al-istiwāʾ | - | الْحَرَارَةُ مُرْتَفِعَةٌ قُرْبَ خَطِّ الِاسْتِوَاءِ. | Il fait très chaud près de l'équateur.
+7144 | geographie | سَاحِلِيٌّ | côtier, littoral | adj | B2 | sāḥilī | سَاحِلِيَّةٌ | يَعِيشُ الصَّيَّادُ فِي مَدِينَةٍ سَاحِلِيَّةٍ. | Le pêcheur vit dans une ville côtière.
+7018 | geographie | جَبَلِيٌّ | montagneux | adj | B2 | jabalī | جَبَلِيَّةٌ | تَقَعُ الْقَرْيَةُ فِي مِنْطَقَةٍ جَبَلِيَّةٍ. | Le village se trouve dans une région montagneuse.
+7022 | geographie | مَجْمُوعَةٌ عِرْقِيَّةٌ | groupe ethnique | n | B2 | majmūʿa ʿirqiyya | مَجْمُوعَاتٌ عِرْقِيَّةٌ | تَعِيشُ مَجْمُوعَاتٌ عِرْقِيَّةٌ كَثِيرَةٌ فِي هٰذَا الْبَلَدِ. | De nombreux groupes ethniques vivent dans ce pays.
+7055 | geographie | الْعَالَمُ الْإِسْلَامِيُّ | monde musulman | n | B2 | al-ʿālam al-islāmī | - | يَمْتَدُّ الْعَالَمُ الْإِسْلَامِيُّ مِنَ الْمَغْرِبِ إِلَى إِنْدُونِيسِيَا. | Le monde musulman s'étend du Maroc à l'Indonésie.
+7056 | geographie | دَوْلَةٌ نَامِيَةٌ | pays en développement | n | B2 | dawla nāmiya | دُوَلٌ نَامِيَةٌ | تَحْتَاجُ الدُّوَلُ النَّامِيَةُ إِلَى مَدَارِسَ وَمُسْتَشْفَيَاتٍ. | Les pays en développement ont besoin d'écoles et d'hôpitaux.
+7059 | geographie | مُسْتَوَى سَطْحِ الْبَحْرِ | niveau de la mer | n | B2 | mustawā saṭḥ al-baḥr | - | تَرْتَفِعُ الْقِمَّةُ أَلْفَ مِتْرٍ فَوْقَ مُسْتَوَى سَطْحِ الْبَحْرِ. | Le sommet s'élève à mille mètres au-dessus du niveau de la mer.
+7062 | geographie | جُغْرَافِيٌّ | géographique | adj | B2 | jughrāfī | جُغْرَافِيَّةٌ | مَوْقِعُ الْبَلَدِ الْجُغْرَافِيُّ مُمَيَّزٌ. | La situation géographique du pays est remarquable.
+7063 | geographie | جَزِيرَةٌ مَعْزُولَةٌ | île isolée | n | B2 | jazīra maʿzūla | جُزُرٌ مَعْزُولَةٌ | يَعِيشُ فِي هٰذِهِ الْجَزِيرَةِ الْمَعْزُولَةِ نَحْوُ مِئَةِ صَيَّادٍ. | Une centaine de pêcheurs vivent sur cette île isolée.
+7141 | geographie | مِنْطَقَةٌ مُنَاخِيَّةٌ | zone climatique | n | B2 | minṭaqa munākhiyya | مَنَاطِقُ مُنَاخِيَّةٌ | تَنْقَسِمُ الْأَرْضُ إِلَى مَنَاطِقَ مُنَاخِيَّةٍ مُخْتَلِفَةٍ. | La Terre se divise en différentes zones climatiques.
+7172 | geographie | اِحْتِيَاطِيَّاتٌ | réserves (de pétrole, etc.) | n | B2 | iḥtiyāṭiyyāt | - | تَمْلِكُ الْبِلَادُ اِحْتِيَاطِيَّاتٍ كَبِيرَةً مِنَ النَّفْطِ. | Le pays possède de grandes réserves de pétrole.
+7174 | geographie | تَيَّارٌ بَحْرِيٌّ | courant océanique | n | B2 | tayyār baḥrī | تَيَّارَاتٌ بَحْرِيَّةٌ | يَحْمِلُ التَّيَّارُ الْبَحْرِيُّ مِيَاهًا دَافِئَةً. | Le courant océanique transporte des eaux chaudes.
+7235 | geographie | مِينَاءٌ بَحْرِيٌّ | port maritime | n | B2 | mīnāʾ baḥrī | مَوَانِئُ بَحْرِيَّةٌ | هٰذَا أَكْبَرُ مِينَاءٍ بَحْرِيٍّ فِي الْبِلَادِ. | C'est le plus grand port maritime du pays.
+7255 | geographie | جُدْرَانٌ صَخْرِيَّةٌ | parois rocheuses | n | B2 | judrān ṣakhriyya | - | تَسَلَّقَ الرَّجُلُ الْجُدْرَانَ الصَّخْرِيَّةَ بِحَبْلٍ. | L'homme a escaladé les parois rocheuses avec une corde.
+7257 | geographie | مَجْرَى النَّهْرِ | lit de la rivière, cours d'eau | n | B2 | majrā an-nahr | مَجَارِي الْأَنْهَارِ | جَفَّ مَجْرَى النَّهْرِ فِي الصَّيْفِ. | Le lit de la rivière s'est asséché en été.
+7258 | geographie | مَصَبٌّ | embouchure | n | B2 | maṣabb | مَصَابُّ | تَقَعُ الْمَدِينَةُ عِنْدَ مَصَبِّ النَّهْرِ. | La ville se trouve à l'embouchure du fleuve.
+6996 | geographie | نِصْفُ الْكُرَةِ | hémisphère | n | C1 | niṣf al-kura | - | يَقَعُ هٰذَا الْبَلَدُ فِي نِصْفِ الْكُرَةِ الشَّمَالِيِّ. | Ce pays se trouve dans l'hémisphère nord.
+7001 | geographie | كَثِيفُ السُّكَّانِ | densément peuplé | adj | C1 | kathīf as-sukkān | كَثِيفَةُ السُّكَّانِ | هٰذِهِ الْمِنْطَقَةُ كَثِيفَةُ السُّكَّانِ. | Cette région est densément peuplée.
+7057 | geographie | دَوْلَةٌ عُظْمَى | superpuissance | n | C1 | dawla ʿuẓmā | دُوَلٌ عُظْمَى | تَمْلِكُ الدَّوْلَةُ الْعُظْمَى أَقْوَى جَيْشٍ. | La superpuissance possède l'armée la plus forte.
+7120 | geographie | مَدَارُ السَّرَطَانِ | tropique du Cancer | n | C1 | madār as-saraṭān | - | يَمُرُّ مَدَارُ السَّرَطَانِ بِالصَّحْرَاءِ الْكُبْرَى. | Le tropique du Cancer traverse le Grand Sahara.
+7173 | geographie | رِيَاحٌ تِجَارِيَّةٌ | alizés | n | C1 | riyāḥ tijāriyya | - | تُسَاعِدُ الرِّيَاحُ التِّجَارِيَّةُ السُّفُنَ الشِّرَاعِيَّةَ. | Les alizés aident les voiliers.
+7177 | geographie | صَدْعٌ | faille, fissure | n | C1 | ṣadʿ | صُدُوعٌ | يَمْتَدُّ صَدْعٌ عَمِيقٌ فِي الصَّخْرِ. | Une faille profonde s'étend dans la roche.
+7199 | geographie | جَرَانِيتٌ | granit | n | C1 | jarānīt | - | بُنِيَ الْجِدَارُ مِنَ الْجَرَانِيتِ. | Le mur a été construit en granit.
+7203 | geographie | بُرْكَانِيٌّ | volcanique | adj | C1 | burkānī | بُرْكَانِيَّةٌ | التُّرْبَةُ الْبُرْكَانِيَّةُ خَصْبَةٌ. | Le sol volcanique est fertile.
+7212 | geographie | مَحْجَرٌ | carrière (de pierre) | n | C1 | maḥjar | مَحَاجِرُ | يَعْمَلُ الرَّجُلُ فِي مَحْجَرٍ لِلْحِجَارَةِ. | L'homme travaille dans une carrière de pierre.
+7223 | geographie | سَرَابٌ | mirage | n | C1 | sarāb | - | رَأَى الْمُسَافِرُ سَرَابًا فِي الصَّحْرَاءِ. | Le voyageur a vu un mirage dans le désert.
+7267 | geographie | هَزَّةٌ اِرْتِدَادِيَّةٌ | réplique sismique | n | C1 | hazza irtidādiyya | هَزَّاتٌ اِرْتِدَادِيَّةٌ | تَبِعَتِ الْهَزَّةَ الْكُبْرَى هَزَّةٌ اِرْتِدَادِيَّةٌ. | Une réplique a suivi le grand séisme.
+7007 | geographie | أَرْخَبِيلٌ | archipel | n | C2 | arkhabīl | أَرْخَبِيلَاتٌ | يَتَأَلَّفُ الْأَرْخَبِيلُ مِنْ مِئَاتِ الْجُزُرِ. | L'archipel se compose de centaines d'îles.
+7179 | geographie | تَضَارِيسُ | relief, topographie | n | C2 | taḍārīs | - | تَتَمَيَّزُ الْبِلَادُ بِتَضَارِيسَ مُتَنَوِّعَةٍ. | Le pays se distingue par un relief varié.
+7210 | geographie | خَطُّ الطُّولِ | méridien, ligne de longitude | n | C2 | khaṭṭ aṭ-ṭūl | خُطُوطُ الطُّولِ | يُحَدِّدُ خَطُّ الطُّولِ مَوْقِعَ الْمَكَانِ شَرْقًا وَغَرْبًا. | Le méridien détermine la position d'un lieu vers l'est et vers l'ouest.
+7225 | geographie | اِسْتِوَائِيٌّ | équatorial | adj | C2 | istiwāʾī | اِسْتِوَائِيَّةٌ | الْغَابَاتُ الِاسْتِوَائِيَّةُ مَلِيئَةٌ بِالْحَيَاةِ. | Les forêts équatoriales regorgent de vie.
+7232 | geographie | هُوَّةٌ | gouffre, abîme | n | C2 | huwwa | - | سَقَطَ الْحَجَرُ فِي هُوَّةٍ عَمِيقَةٍ. | La pierre est tombée dans un gouffre profond.
+7238 | geographie | طَمْيٌ | limon, alluvions | n | C2 | ṭamy | - | يَتْرُكُ الْفَيَضَانُ طَمْيًا خَصْبًا عَلَى الْأَرْضِ. | La crue laisse un limon fertile sur la terre.
+7252 | geographie | رُسُوبِيٌّ | sédimentaire | adj | C2 | rusūbī | رُسُوبِيَّةٌ | تَتَكَوَّنُ الصُّخُورُ الرُّسُوبِيَّةُ مِنْ طَبَقَاتٍ. | Les roches sédimentaires se forment en couches.
++ | geographie | دِلْتَا | delta | n | B2 | dilta | - | تُعْتَبَرُ دِلْتَا النِّيلِ مِنْ أَخْصَبِ الْأَرَاضِي. | Le delta du Nil est l'une des terres les plus fertiles.
++ | geographie | خَطُّ الْعَرْضِ | parallèle, ligne de latitude | n | C2 | khaṭṭ al-ʿarḍ | خُطُوطُ الْعَرْضِ | تُقَاسُ الْمَسَافَةُ شَمَالًا وَجَنُوبًا بِخَطِّ الْعَرْضِ. | La distance vers le nord et le sud se mesure par la latitude.
+10597 | religion | كِتَابٌ مُقَدَّسٌ | livre saint | n | A2 | kitāb muqaddas | كُتُبٌ مُقَدَّسَةٌ | الْقُرْآنُ كِتَابٌ مُقَدَّسٌ عِنْدَ الْمُسْلِمِينَ. | Le Coran est un livre saint pour les musulmans.
+10377 | religion | أُسْقُفٌ | évêque | n | B1 | usquf | أَسَاقِفَةٌ | زَارَ الْأُسْقُفُ الْكَنِيسَةَ الْجَدِيدَةَ. | L'évêque a visité la nouvelle église.
+10379 | religion | مَسِيحِيٌّ | chrétien | adj | B1 | masīḥī | مَسِيحِيَّةٌ · مَسِيحِيُّونَ | يَعِيشُ الْمُسْلِمُونَ وَالْمَسِيحِيُّونَ فِي الْحَيِّ نَفْسِهِ. | Les musulmans et les chrétiens vivent dans le même quartier.
+10380 | pensee | مَجْدٌ | gloire | n | B1 | majd | أَمْجَادٌ | سَعَى الْقَائِدُ إِلَى الْمَجْدِ وَالشُّهْرَةِ. | Le chef a cherché la gloire et la célébrité.
+10592 | religion | صَلَاةُ الْجُمُعَةِ | prière du vendredi | n | B1 | ṣalāt al-jumuʿa | - | يَذْهَبُ أَبِي إِلَى الْمَسْجِدِ لِصَلَاةِ الْجُمُعَةِ. | Mon père va à la mosquée pour la prière du vendredi.
+10596 | religion | مُصَلًّى | salle de prière | n | B1 | muṣallā | مُصَلَّيَاتٌ | فِي الْمَطَارِ مُصَلًّى لِلرِّجَالِ وَالنِّسَاءِ. | Il y a une salle de prière pour les hommes et les femmes à l'aéroport.
+10598 | religion | مَدِينَةٌ مُقَدَّسَةٌ | ville sainte | n | B1 | madīna muqaddasa | مُدُنٌ مُقَدَّسَةٌ | تَسْتَقْبِلُ الْمَدِينَةُ الْمُقَدَّسَةُ مَلَايِينَ الزُّوَّارِ. | La ville sainte accueille des millions de visiteurs.
+10605 | religion | أَرْكَانُ الْإِسْلَامِ | piliers de l'islam | n | B1 | arkān al-islām | - | تَعَلَّمَ الْأَطْفَالُ أَرْكَانَ الْإِسْلَامِ الْخَمْسَةَ. | Les enfants ont appris les cinq piliers de l'islam.
+10620 | religion | مَسِيحِيَّةٌ | christianisme | n | B1 | masīḥiyya | - | اِنْتَشَرَتِ الْمَسِيحِيَّةُ فِي أُورُوبَّا قَبْلَ قُرُونٍ. | Le christianisme s'est répandu en Europe il y a des siècles.
+10621 | religion | يَهُودِيَّةٌ | judaïsme | n | B1 | yahūdiyya | - | تُعَدُّ الْيَهُودِيَّةُ مِنَ الْأَدْيَانِ الْقَدِيمَةِ. | Le judaïsme compte parmi les religions anciennes.
+10629 | religion | كَاثُولِيكِيٌّ | catholique | adj | B1 | kāthūlīkī | كَاثُولِيكِيَّةٌ · كَاثُولِيكِيُّونَ | هُوَ مِنْ أُسْرَةٍ كَاثُولِيكِيَّةٍ. | Il est d'une famille catholique.
+10231 | pensee | مُعْضِلَةٌ | dilemme, problème épineux | n | B2 | muʿḍila | مُعْضِلَاتٌ | وَقَعَ الطَّبِيبُ فِي مُعْضِلَةٍ أَخْلَاقِيَّةٍ. | Le médecin s'est trouvé devant un dilemme moral.
+10232 | pensee | مُفَارَقَةٌ | paradoxe, ironie du sort | n | B2 | mufāraqa | مُفَارَقَاتٌ | مِنَ الْمُفَارَقَاتِ أَنَّ الْغَنِيَّ قَدْ يَكُونُ حَزِينًا. | Il est paradoxal que le riche puisse être triste.
+10238 | pensee | فَانٍ | mortel, périssable | adj | B2 | fān | فَانِيَةٌ · فَانُونَ | الْإِنْسَانُ فَانٍ وَالْعَمَلُ الصَّالِحُ بَاقٍ. | L'homme est mortel, et la bonne action demeure.
+10239 | pensee | تَأَمُّلٌ | méditation, contemplation | n | B2 | taʾammul | - | يَجِدُ الْحَكِيمُ رَاحَتَهُ فِي التَّأَمُّلِ. | Le sage trouve son repos dans la méditation.
+10244 | caractere | نَزَاهَةٌ | intégrité, probité | n | B2 | nazāha | - | اِشْتُهِرَ الْقَاضِي بِنَزَاهَتِهِ. | Le juge était connu pour son intégrité.
+10254 | pensee | ذَاتِيٌّ | subjectif | adj | B2 | dhātī | ذَاتِيَّةٌ | رَأْيُ النَّاقِدِ ذَاتِيٌّ وَلَيْسَ عِلْمِيًّا. | L'avis du critique est subjectif et non scientifique.
+10256 | pensee | مُجَرَّدٌ | abstrait | adj | B2 | mujarrad | مُجَرَّدَةٌ · مُجَرَّدُونَ | الْحُرِّيَّةُ فِكْرَةٌ مُجَرَّدَةٌ. | La liberté est une idée abstraite.
+10259 | pensee | إِلٰهِيٌّ | divin | adj | B2 | ilāhī | إِلٰهِيَّةٌ | آمَنَ الْمُؤْمِنُ بِالْقُدْرَةِ الْإِلٰهِيَّةِ. | Le croyant a cru en la puissance divine.
+10262 | religion | صَنَمٌ | idole | n | B2 | ṣanam | أَصْنَامٌ | كَانَ الْمُشْرِكُونَ يَعْبُدُونَ صَنَمًا مِنْ حَجَرٍ. | Les polythéistes adoraient une idole de pierre.
+10264 | religion | يَوْمُ الْحِسَابِ | Jour du Jugement, jour de la reddition des comptes | n | B2 | yawm al-ḥisāb | - | يُؤْمِنُ الْمُسْلِمُ بِيَوْمِ الْحِسَابِ. | Le musulman croit au Jour du Jugement.
+10266 | pensee | مُلْحِدٌ | athée | n | B2 | mulḥid | مُلْحِدُونَ | يُنْكِرُ الْمُلْحِدُ وُجُودَ الْخَالِقِ. | L'athée nie l'existence du Créateur.
+10278 | religion | كَنِيسٌ | synagogue | n | B2 | kanīs | كُنُسٌ | يُصَلِّي الْيَهُودُ فِي الْكَنِيسِ. | Les juifs prient à la synagogue.
+10279 | religion | حَاخَامٌ | rabbin | n | B2 | ḥākhām | حَاخَامَاتٌ | أَلْقَى الْحَاخَامُ كَلِمَةً فِي الْكَنِيسِ. | Le rabbin a prononcé un discours à la synagogue.
+10280 | religion | رَاهِبَةٌ | religieuse, nonne | n | B2 | rāhiba | رَاهِبَاتٌ | تَعْمَلُ الرَّاهِبَةُ فِي الْمُسْتَشْفَى. | La religieuse travaille à l'hôpital.
+10338 | pensee | مَلْمُوسٌ | concret, tangible | adj | B2 | malmūs | مَلْمُوسَةٌ | نُرِيدُ نَتَائِجَ مَلْمُوسَةً لَا وُعُودًا. | Nous voulons des résultats concrets, pas des promesses.
+10362 | pensee | تَفْكِيرٌ نَقْدِيٌّ | esprit critique, pensée critique | n | B2 | tafkīr naqdī | - | تُنَمِّي الْمَدْرَسَةُ التَّفْكِيرَ النَّقْدِيَّ عِنْدَ التَّلَامِيذِ. | L'école développe l'esprit critique des élèves.
+10383 | pensee | عَقْلٌ بَاطِنٌ | subconscient | n | B2 | ʿaql bāṭin | - | يَقُولُونَ إِنَّ الْأَحْلَامَ تَصْدُرُ مِنَ الْعَقْلِ الْبَاطِنِ. | On dit que les rêves viennent du subconscient.
+10385 | religion | مَذْبَحٌ | autel | n | B2 | madhbaḥ | مَذَابِحُ | وَضَعَ الْكَاهِنُ الشَّمْعَةَ عَلَى الْمَذْبَحِ. | Le prêtre a posé la bougie sur l'autel.
+10387 | pensee | غَيْرُ أَخْلَاقِيٍّ | immoral | adj | B2 | ghayr akhlāqī | - | هٰذَا التَّصَرُّفُ غَيْرُ أَخْلَاقِيٍّ. | Ce comportement est immoral.
+10389 | maison | بَخُورٌ | encens | n | B2 | bakhūr | - | يُحِبُّ جَدِّي رَائِحَةَ الْبَخُورِ فِي الْبَيْتِ. | Mon grand-père aime l'odeur de l'encens dans la maison.
+10390 | pensee | غَرِيزَةٌ | instinct | n | B2 | gharīza | غَرَائِزُ | لِلْحَيَوَانِ غَرِيزَةُ الْبَقَاءِ. | L'animal a l'instinct de survie.
+10603 | religion | تَسَامُحٌ دِينِيٌّ | tolérance religieuse | n | B2 | tasāmuḥ dīnī | - | يَنْشُرُ الْمَسْجِدُ ثَقَافَةَ التَّسَامُحِ الدِّينِيِّ بَيْنَ الشَّبَابِ. | La mosquée diffuse une culture de tolérance religieuse parmi les jeunes.
+10606 | religion | الشَّهَادَتَانِ | les deux attestations de foi (shahāda) | n | B2 | ash-shahādatān | - | نَطَقَ الرَّجُلُ بِالشَّهَادَتَيْنِ فَأَسْلَمَ. | L'homme a prononcé les deux attestations de foi et s'est converti à l'islam.
+10616 | expressions | مَعَاذَ اللّٰهِ | à Dieu ne plaise, Dieu m'en garde | expr | B2 | maʿādh Allāh | - | مَعَاذَ اللّٰهِ أَنْ أَظْلِمَ أَحَدًا. | Dieu m'en garde de léser quiconque.
+10631 | religion | سُنِّيٌّ | sunnite | adj | B2 | sunnī | سُنِّيَّةٌ · سُنِّيُّونَ | يَعِيشُ السُّنِّيُّونَ وَالشِّيعَةُ فِي بَلَدٍ وَاحِدٍ. | Les sunnites et les chiites vivent dans un même pays.
+10632 | religion | شِيعِيٌّ | chiite | adj | B2 | shīʿī | شِيعِيَّةٌ · شِيعَةٌ | زَارَ صَدِيقِي الشِّيعِيُّ الْمَسْجِدَ مَعَنَا. | Mon ami chiite a visité la mosquée avec nous.
+10633 | religion | دَارُ عِبَادَةٍ | lieu de culte | n | B2 | dār ʿibāda | دُورُ عِبَادَةٍ | الْمَسْجِدُ وَالْكَنِيسَةُ دَارَا عِبَادَةٍ. | La mosquée et l'église sont des lieux de culte.
+10622 | religion | هِنْدُوسِيَّةٌ | hindouisme | n | B2 | hindūsiyya | - | تُعَدُّ الْهِنْدُوسِيَّةُ مِنْ أَقْدَمِ الدِّيَانَاتِ. | L'hindouisme compte parmi les plus anciennes religions.
+10623 | religion | بُوذِيَّةٌ | bouddhisme | n | B2 | būdhiyya | - | نَشَأَتِ الْبُوذِيَّةُ فِي شَمَالِ الْهِنْدِ. | Le bouddhisme est né dans le nord de l'Inde.
+10230 | caractere | رَذِيلَةٌ | vice | n | C1 | radhīla | رَذَائِلُ | يُحَذِّرُنَا الدِّينُ مِنَ الرَّذَائِلِ. | La religion nous met en garde contre les vices.
+10249 | pensee | حَتْمِيَّةٌ | déterminisme, fatalité | n | C1 | ḥatmiyya | - | يُؤْمِنُ بَعْضُ الْفَلَاسِفَةِ بِالْحَتْمِيَّةِ. | Certains philosophes croient au déterminisme.
+10284 | religion | وَحْدَانِيَّةٌ | unicité (de Dieu) | n | C1 | waḥdāniyya | - | يَشْهَدُ الْمُسْلِمُ بِوَحْدَانِيَّةِ اللّٰهِ. | Le musulman atteste l'unicité de Dieu.
+10604 | religion | مُوَحِّدٌ | monothéiste | n | C1 | muwaḥḥid | مُوَحِّدُونَ | كَانَ إِبْرَاهِيمُ مُوَحِّدًا لَا يَعْبُدُ الْأَصْنَامَ. | Abraham était monothéiste et n'adorait pas les idoles.
+10267 | pensee | إِلْحَادٌ | athéisme | n | C1 | ilḥād | - | يَنْتَشِرُ الْإِلْحَادُ فِي بَعْضِ الْمُجْتَمَعَاتِ الْحَدِيثَةِ. | L'athéisme se répand dans certaines sociétés modernes.
+10281 | religion | هَرْطَقَةٌ | hérésie | n | C1 | harṭaqa | هَرْطَقَاتٌ | اِتَّهَمَتِ الْكَنِيسَةُ الْعَالِمَ بِالْهَرْطَقَةِ. | L'Église a accusé le savant d'hérésie.
+10296 | pensee | مُتَّسِقٌ | cohérent | adj | C1 | muttasiq | مُتَّسِقَةٌ · مُتَّسِقُونَ | كَانَ حَدِيثُهُ مُتَّسِقًا مِنَ الْبِدَايَةِ إِلَى النِّهَايَةِ. | Son discours était cohérent du début à la fin.
+10312 | pensee | شَكِّيَّةٌ | scepticisme | n | C1 | shakkiyya | - | تَقُومُ الشَّكِّيَّةُ عَلَى الشَّكِّ فِي إِمْكَانِ الْمَعْرِفَةِ. | Le scepticisme repose sur le doute quant à la possibilité de connaître.
+10330 | pensee | حُجَّةٌ أَخْلَاقِيَّةٌ | argument moral | n | C1 | ḥujja akhlāqiyya | حُجَجٌ أَخْلَاقِيَّةٌ | تَقُولُ الْحُجَّةُ الْأَخْلَاقِيَّةُ إِنَّ الضَّمِيرَ يَدُلُّ عَلَى خَالِقٍ. | L'argument moral dit que la conscience renvoie à un Créateur.
+10335 | pensee | مَوْضُوعِيَّةٌ | objectivité | n | C1 | mawḍūʿiyya | - | يَجِبُ عَلَى الْحَكَمِ أَنْ يَتَمَسَّكَ بِالْمَوْضُوعِيَّةِ. | L'arbitre doit s'en tenir à l'objectivité.
+10360 | pensee | مَدِينَةٌ فَاضِلَةٌ | cité idéale, utopie | n | C1 | madīna fāḍila | مُدُنٌ فَاضِلَةٌ | تَخَيَّلَ الْفَارَابِيُّ مَدِينَةً فَاضِلَةً. | Al-Fârâbî a imaginé une cité idéale.
+10384 | pensee | مِحْنَةٌ | adversité, épreuve douloureuse | n | C1 | miḥna | مِحَنٌ | صَبَرَ الْمُؤْمِنُ عَلَى الْمِحْنَةِ. | Le croyant a supporté l'épreuve avec patience.
+10397 | pensee | رُؤْيَةٌ كَوْنِيَّةٌ | vision du monde | n | C1 | ruʾya kawniyya | - | لِكُلِّ فَيْلَسُوفٍ رُؤْيَةٌ كَوْنِيَّةٌ خَاصَّةٌ. | Chaque philosophe a sa propre vision du monde.
+10418 | religion | وَثَنِيٌّ | païen, idolâtre | adj | C1 | wathanī | وَثَنِيَّةٌ · وَثَنِيُّونَ | كَانَ كَثِيرٌ مِنَ الْعَرَبِ وَثَنِيِّينَ قَبْلَ الْإِسْلَامِ. | Beaucoup d'Arabes étaient païens avant l'islam.
+10443 | religion | نَبَوِيٌّ | prophétique, du Prophète | adj | C1 | nabawī | نَبَوِيَّةٌ | حَفِظْتُ حَدِيثًا نَبَوِيًّا قَصِيرًا. | J'ai appris par cœur un court hadith du Prophète.
+10496 | religion | تَصَوُّفٌ | soufisme | n | C1 | taṣawwuf | - | يَهْتَمُّ التَّصَوُّفُ بِتَزْكِيَةِ النَّفْسِ. | Le soufisme s'intéresse à la purification de l'âme.
+10523 | pensee | عَقْلَانِيَّةٌ | rationalité, rationalisme | n | C1 | ʿaqlāniyya | - | يَدْعُو الْفَيْلَسُوفُ إِلَى الْعَقْلَانِيَّةِ فِي الْحُكْمِ عَلَى الْأُمُورِ. | Le philosophe appelle à la rationalité dans le jugement des choses.
+10542 | religion | حِوَارُ الْأَدْيَانِ | dialogue interreligieux | n | C1 | ḥiwār al-adyān | - | أُقِيمَ مُؤْتَمَرٌ لِحِوَارِ الْأَدْيَانِ. | Une conférence sur le dialogue interreligieux a eu lieu.
+10582 | religion | تَمِيمَةٌ | amulette | n | C1 | tamīma | تَمَائِمُ | كَانَتِ الْعَرَبُ تُعَلِّقُ تَمِيمَةً عَلَى الطِّفْلِ فِي الْجَاهِلِيَّةِ. | Les Arabes suspendaient une amulette à l'enfant à l'époque préislamique.
+10599 | religion | صِفَاتُ اللّٰهِ | attributs de Dieu | n | C1 | ṣifāt Allāh | - | يَتَعَلَّمُ الطَّالِبُ صِفَاتِ اللّٰهِ فِي دَرْسِ الْعَقِيدَةِ. | L'étudiant apprend les attributs de Dieu au cours de croyance.
+10566 | religion | سَاحِرَةٌ | sorcière, magicienne | n | C1 | sāḥira | سَاحِرَاتٌ | فِي الْحِكَايَةِ سَاحِرَةٌ شِرِّيرَةٌ. | Dans le conte, il y a une méchante sorcière.
+10246 | pensee | عَدَمِيَّةٌ | nihilisme | n | C2 | ʿadamiyya | - | تُنْكِرُ الْعَدَمِيَّةُ وُجُودَ أَيِّ قِيمَةٍ مُطْلَقَةٍ. | Le nihilisme nie l'existence de toute valeur absolue.
+10290 | pensee | ضَبْطٌ دَقِيقٌ | réglage fin | n | C2 | ḍabṭ daqīq | - | يَسْتَدِلُّ بَعْضُهُمْ بِالضَّبْطِ الدَّقِيقِ لِلْكَوْنِ عَلَى وُجُودِ خَالِقٍ. | Certains s'appuient sur le réglage fin de l'univers pour affirmer l'existence d'un Créateur.
+10298 | pensee | اِسْتِدْلَالٌ دَائِرِيٌّ | raisonnement circulaire | n | C2 | istidlāl dāʾirī | - | يَقَعُ فِي اِسْتِدْلَالٍ دَائِرِيٍّ مَنْ يَجْعَلُ النَّتِيجَةَ دَلِيلًا عَلَى نَفْسِهَا. | Tombe dans un raisonnement circulaire celui qui fait de la conclusion sa propre preuve.
+10304 | pensee | قَبْلِيٌّ | a priori | adj | C2 | qablī | قَبْلِيَّةٌ | الْمَعْرِفَةُ الْقَبْلِيَّةُ لَا تَحْتَاجُ إِلَى التَّجْرِبَةِ. | La connaissance a priori n'a pas besoin de l'expérience.
+10309 | pensee | دَامِغٌ | irréfutable, accablant | adj | C2 | dāmigh | دَامِغَةٌ | قَدَّمَ الْمُحَامِي دَلِيلًا دَامِغًا. | L'avocat a présenté une preuve irréfutable.
+10318 | pensee | مَذْهَبُ اللَّذَّةِ | hédonisme | n | C2 | madhhab al-ladhdha | - | يَرَى مَذْهَبُ اللَّذَّةِ أَنَّ اللَّذَّةَ هِيَ الْخَيْرُ الْأَسْمَى. | L'hédonisme considère que le plaisir est le bien suprême.
+10327 | pensee | بُرْهَانٌ كَوْنِيٌّ | argument cosmologique | n | C2 | burhān kawnī | - | يَنْطَلِقُ الْبُرْهَانُ الْكَوْنِيُّ مِنْ أَنَّ لِكُلِّ حَادِثٍ سَبَبًا. | L'argument cosmologique part du principe que tout événement a une cause.
+10365 | pensee | دَحْضٌ | réfutation | n | C2 | daḥḍ | - | أَلَّفَ الْعَالِمُ كِتَابًا فِي دَحْضِ الشُّبُهَاتِ. | Le savant a écrit un livre pour réfuter les objections.
+10406 | religion | عِنَايَةٌ إِلٰهِيَّةٌ | providence | n | C2 | ʿināya ilāhiyya | - | نَجَا الصَّبِيُّ بِعِنَايَةٍ إِلٰهِيَّةٍ. | Le garçon a été sauvé par la providence divine.
+10452 | adjectifs | جَهَنَّمِيٌّ | infernal | adj | C2 | jahannamī | جَهَنَّمِيَّةٌ | كَانَتِ الْحَرَارَةُ جَهَنَّمِيَّةً فِي الصَّحْرَاءِ. | La chaleur était infernale dans le désert.
+10478 | pensee | عِلْمُ التَّأْوِيلِ | herméneutique | n | C2 | ʿilm at-taʾwīl | - | يَدْرُسُ عِلْمُ التَّأْوِيلِ طُرُقَ فَهْمِ النُّصُوصِ. | L'herméneutique étudie les façons de comprendre les textes.
+10488 | religion | مُرْتَدٌّ | apostat | n | C2 | murtadd | مُرْتَدُّونَ | قَاتَلَ أَبُو بَكْرٍ الْمُرْتَدِّينَ بَعْدَ وَفَاةِ النَّبِيِّ. | Abou Bakr a combattu les apostats après la mort du Prophète.
+10504 | expressions | كَيْلٌ بِمِكْيَالَيْنِ | deux poids, deux mesures | expr | C2 | kayl bi-mikyālayn | - | الْكَيْلُ بِمِكْيَالَيْنِ ظُلْمٌ وَاضِحٌ. | Appliquer deux poids, deux mesures est une injustice flagrante.
+10516 | religion | اِسْتِشْهَادٌ | martyre | n | C2 | istishhād | - | حَزِنَ النَّاسُ لِاسْتِشْهَادِ الْقَائِدِ فِي الْمَعْرَكَةِ. | Les gens ont été attristés par le martyre du chef dans la bataille.
+10528 | societe | فَوْضَوِيَّةٌ | anarchisme | n | C2 | fawḍawiyya | - | تَرْفُضُ الْفَوْضَوِيَّةُ سُلْطَةَ الدَّوْلَةِ. | L'anarchisme rejette l'autorité de l'État.
++ | pensee | لَاأَدْرِيَّةٌ | agnosticisme | n | C1 | lā adriyya | - | تَقِفُ اللَّاأَدْرِيَّةُ مَوْقِفَ الشَّكِّ مِنْ وُجُودِ اللّٰهِ. | L'agnosticisme adopte une position de doute quant à l'existence de Dieu.
++ | pensee | مَادِّيَّةٌ | matérialisme | n | C1 | māddiyya | - | تَرَى الْمَادِّيَّةُ أَنَّ الْمَادَّةَ هِيَ أَصْلُ كُلِّ شَيْءٍ. | Le matérialisme considère que la matière est l'origine de toute chose.
++ | pensee | وُجُودِيَّةٌ | existentialisme | n | C2 | wujūdiyya | - | اِشْتُهِرَتِ الْوُجُودِيَّةُ فِي الْقَرْنِ الْعِشْرِينَ. | L'existentialisme s'est fait connaître au vingtième siècle.
++ | pensee | مِثَالِيَّةٌ | idéalisme | n | C2 | mithāliyya | - | تُقَدِّمُ الْمِثَالِيَّةُ الْفِكْرَ عَلَى الْمَادَّةِ. | L'idéalisme place la pensée avant la matière.
+7024 | presentation | إِسْبَانِيَّةٌ | l'espagnol (langue) | n | A1 | isbāniyya | - | أَتَعَلَّمُ الْإِسْبَانِيَّةَ فِي الْمَدْرَسَةِ. | J'apprends l'espagnol à l'école.
+7025 | presentation | أَلْمَانِيَّةٌ | l'allemand (langue) | n | A1 | almāniyya | - | تَتَكَلَّمُ جَارَتُنَا الْأَلْمَانِيَّةَ جَيِّدًا. | Notre voisine parle bien l'allemand.
+7026 | presentation | لُغَةٌ صِينِيَّةٌ | chinois (langue) | n | A2 | lugha ṣīniyya | - | الصِّينِيَّةُ لُغَةٌ صَعْبَةٌ لِلْمُبْتَدِئِينَ. | Le chinois est une langue difficile pour les débutants.
+7274 | presentation | لَاتِينِيَّةٌ | le latin (langue) | n | A2 | lātīniyya | - | دَرَسَ الْعُلَمَاءُ الْقُدَمَاءُ اللَّاتِينِيَّةَ. | Les anciens savants étudiaient le latin.
+7095 | presentation | عِبْرِيَّةٌ | l'hébreu (langue) | n | B2 | ʿibriyya | - | كُتِبَتِ التَّوْرَاةُ بِالْعِبْرِيَّةِ. | La Torah a été écrite en hébreu.
+7093 | presentation | فَارِسِيٌّ | persan | adj | B2 | fārisī | فَارِسِيَّةٌ · فُرْسٌ | كَتَبَ الشَّاعِرُ الْفَارِسِيُّ قَصَائِدَ جَمِيلَةً. | Le poète persan a écrit de beaux poèmes.
+7096 | presentation | أَمَازِيغِيٌّ | berbère, amazigh | adj | B2 | amāzīghī | أَمَازِيغِيَّةٌ · أَمَازِيغُ | يَتَكَلَّمُ جَدِّي اللُّغَةَ الْأَمَازِيغِيَّةَ. | Mon grand-père parle la langue berbère.
+7053 | presentation | أَمْرِيكِيٌّ | américain | adj | A1 | amrīkī | أَمْرِيكِيَّةٌ · أَمْرِيكِيُّونَ | زَمِيلِي فِي الْعَمَلِ أَمْرِيكِيٌّ. | Mon collègue de travail est américain.
+7068 | presentation | إِيطَالِيٌّ | italien | adj | A1 | īṭālī | إِيطَالِيَّةٌ · إِيطَالِيُّونَ | أُحِبُّ الطَّعَامَ الْإِيطَالِيَّ. | J'aime la cuisine italienne.
+7069 | presentation | بُرْتُغَالِيٌّ | portugais | adj | A2 | burtughālī | بُرْتُغَالِيَّةٌ · بُرْتُغَالِيُّونَ | هٰذَا اللَّاعِبُ بُرْتُغَالِيٌّ. | Ce joueur est portugais.
+7070 | presentation | رُوسِيٌّ | russe | adj | A2 | rūsī | رُوسِيَّةٌ · رُوسِيُّونَ | جَارِي رُوسِيٌّ وَيَتَكَلَّمُ الْعَرَبِيَّةَ. | Mon voisin est russe et parle arabe.
+7071 | presentation | يَابَانِيٌّ | japonais | adj | A2 | yābānī | يَابَانِيَّةٌ · يَابَانِيُّونَ | السَّيَّارَةُ الْيَابَانِيَّةُ اِقْتِصَادِيَّةٌ. | La voiture japonaise est économique.
+7072 | presentation | هِنْدِيٌّ | indien (de l'Inde) | adj | A2 | hindī | هِنْدِيَّةٌ · هُنُودٌ | أَكَلْنَا طَعَامًا هِنْدِيًّا حَارًّا. | Nous avons mangé un repas indien épicé.
+7073 | presentation | تُونِسِيٌّ | tunisien | adj | A2 | tūnisī | تُونِسِيَّةٌ · تُونِسِيُّونَ | الْكُسْكُسُ طَبَقٌ تُونِسِيٌّ مَشْهُورٌ. | Le couscous est un plat tunisien célèbre.
+7084 | presentation | بَلْجِيكِيٌّ | belge | adj | A2 | baljīkī | بَلْجِيكِيَّةٌ · بَلْجِيكِيُّونَ | اِشْتَرَيْتُ شُوكُولَاتَةً بَلْجِيكِيَّةً. | J'ai acheté du chocolat belge.
+7085 | presentation | كَنَدِيٌّ | canadien | adj | A2 | kanadī | كَنَدِيَّةٌ · كَنَدِيُّونَ | مُعَلِّمُنَا فِي الْجَامِعَةِ كَنَدِيٌّ. | Notre professeur est canadien.
+7086 | presentation | بَرَازِيلِيٌّ | brésilien | adj | A2 | barāzīlī | بَرَازِيلِيَّةٌ · بَرَازِيلِيُّونَ | هُوَ لَاعِبٌ بَرَازِيلِيٌّ مَشْهُورٌ. | C'est un célèbre joueur brésilien.
+7087 | presentation | مَكْسِيكِيٌّ | mexicain | adj | A2 | maksīkī | مَكْسِيكِيَّةٌ · مَكْسِيكِيُّونَ | الطَّعَامُ الْمَكْسِيكِيُّ حَارٌّ جِدًّا. | La cuisine mexicaine est très épicée.
+7092 | presentation | يُونَانِيٌّ | grec | adj | A2 | yūnānī | يُونَانِيَّةٌ · يُونَانِيُّونَ | تَعَلَّمْنَا أَسَاطِيرَ يُونَانِيَّةً. | Nous avons appris des mythes grecs.
+7074 | presentation | سِنِغَالِيٌّ | sénégalais | adj | B1 | sinighālī | سِنِغَالِيَّةٌ · سِنِغَالِيُّونَ | زَارَنَا طَبِيبٌ سِنِغَالِيٌّ. | Un médecin sénégalais nous a rendu visite.
+7076 | presentation | لُبْنَانِيٌّ | libanais | adj | B1 | lubnānī | لُبْنَانِيَّةٌ · لُبْنَانِيُّونَ | الْمَطْبَخُ اللُّبْنَانِيُّ مَشْهُورٌ بِالْمَقْبَلَاتِ. | La cuisine libanaise est célèbre pour ses mezzés.
+7077 | presentation | عِرَاقِيٌّ | irakien | adj | B1 | ʿirāqī | عِرَاقِيَّةٌ · عِرَاقِيُّونَ | هُوَ شَاعِرٌ عِرَاقِيٌّ كَبِيرٌ. | C'est un grand poète irakien.
+7078 | presentation | إِيرَانِيٌّ | iranien | adj | B1 | īrānī | إِيرَانِيَّةٌ · إِيرَانِيُّونَ | السَّجَّادُ الْإِيرَانِيُّ جَمِيلٌ جِدًّا. | Le tapis iranien est très beau.
+7079 | presentation | بَاكِسْتَانِيٌّ | pakistanais | adj | B1 | bākistānī | بَاكِسْتَانِيَّةٌ · بَاكِسْتَانِيُّونَ | صَدِيقِي بَاكِسْتَانِيٌّ يَدْرُسُ الطِّبَّ. | Mon ami pakistanais étudie la médecine.
+7080 | presentation | إِنْدُونِيسِيٌّ | indonésien | adj | B1 | indūnīsī | إِنْدُونِيسِيَّةٌ · إِنْدُونِيسِيُّونَ | فِي صَفِّنَا طَالِبٌ إِنْدُونِيسِيٌّ. | Dans notre classe, il y a un étudiant indonésien.
+7081 | presentation | مَالِيزِيٌّ | malaisien | adj | B1 | mālīzī | مَالِيزِيَّةٌ · مَالِيزِيُّونَ | زُرْتُ سُوقًا مَالِيزِيًّا قَدِيمًا. | J'ai visité un vieux marché malaisien.
+7082 | presentation | سُعُودِيٌّ | saoudien | adj | B1 | suʿūdī | سُعُودِيَّةٌ · سُعُودِيُّونَ | التَّمْرُ السُّعُودِيُّ لَذِيذٌ. | Les dattes saoudiennes sont délicieuses.
+7083 | presentation | فِلَسْطِينِيٌّ | palestinien | adj | B1 | filasṭīnī | فِلَسْطِينِيَّةٌ · فِلَسْطِينِيُّونَ | الزَّيْتُونُ الْفِلَسْطِينِيُّ مَعْرُوفٌ بِجَوْدَتِهِ. | L'olive palestinienne est connue pour sa qualité.
+7050 | presentation | أُورُوبِّيٌّ | européen | adj | A2 | ūrūbbī | أُورُوبِّيَّةٌ · أُورُوبِّيُّونَ | زُرْنَا عِدَّةَ دُوَلٍ أُورُوبِّيَّةٍ. | Nous avons visité plusieurs pays européens.
+7051 | presentation | إِفْرِيقِيٌّ | africain | adj | A2 | ifrīqī | إِفْرِيقِيَّةٌ · أَفَارِقَةٌ | الْفِيلُ الْإِفْرِيقِيُّ حَيَوَانٌ ضَخْمٌ. | L'éléphant d'Afrique est un animal énorme.
+7052 | presentation | آسْيَوِيٌّ | asiatique | adj | A2 | āsyawī | آسْيَوِيَّةٌ · آسْيَوِيُّونَ | تُنْتِجُ الدُّوَلُ الْآسْيَوِيَّةُ كَثِيرًا مِنَ الْأَرُزِّ. | Les pays asiatiques produisent beaucoup de riz.
+7054 | presentation | بَرِيطَانِيٌّ | britannique | adj | A2 | barīṭānī | بَرِيطَانِيَّةٌ · بَرِيطَانِيُّونَ | هُوَ ضَابِطٌ بَرِيطَانِيٌّ سَابِقٌ. | C'est un ancien officier britannique.
+7091 | presentation | هُولَنْدِيٌّ | néerlandais | adj | A2 | hūlandī | هُولَنْدِيَّةٌ · هُولَنْدِيُّونَ | اِشْتَرَيْتُ جُبْنًا هُولَنْدِيًّا. | J'ai acheté du fromage néerlandais.
+10625 | religion | يَهُودِيٌّ | juif | adj | A2 | yahūdī | يَهُودِيَّةٌ · يَهُودٌ | يَعِيشُ جَارٌ يَهُودِيٌّ فِي بِنَايَتِنَا. | Un voisin juif habite dans notre immeuble.
+10626 | religion | هِنْدُوسِيٌّ | hindou | adj | B1 | hindūsī | هِنْدُوسِيَّةٌ · هِنْدُوسٌ | زُرْنَا مَعْبَدًا هِنْدُوسِيًّا كَبِيرًا. | Nous avons visité un grand temple hindou.
+10627 | religion | بُوذِيٌّ | bouddhiste | adj | B1 | būdhī | بُوذِيَّةٌ · بُوذِيُّونَ | يَلْبَسُ الرَّاهِبُ الْبُوذِيُّ ثَوْبًا بُرْتُقَالِيًّا. | Le moine bouddhiste porte une robe orange.
+11550 | droit | غَازٌ مُسِيلٌ لِلدُّمُوعِ | gaz lacrymogène | n | B2 | ghāz musīl lid-dumūʿ | - | أَطْلَقَتِ الشُّرْطَةُ غَازًا مُسِيلًا لِلدُّمُوعِ. | La police a lancé du gaz lacrymogène.
+11537 | droit | نِظَامُ إِطْفَاءٍ تِلْقَائِيٌّ | système d'extinction automatique | n | B2 | niẓām iṭfāʾ tilqāʾī | أَنْظِمَةُ إِطْفَاءٍ تِلْقَائِيَّةٌ | يَعْمَلُ نِظَامُ الْإِطْفَاءِ التِّلْقَائِيُّ عِنْدَ اِرْتِفَاعِ الْحَرَارَةِ. | Le système d'extinction automatique se déclenche quand la chaleur monte.
+11538 | droit | بَابٌ مُقَاوِمٌ لِلْحَرِيقِ | porte coupe-feu | n | B2 | bāb muqāwim lil-ḥarīq | أَبْوَابٌ مُقَاوِمَةٌ لِلْحَرِيقِ | يُغْلَقُ الْبَابُ الْمُقَاوِمُ لِلْحَرِيقِ تِلْقَائِيًّا. | La porte coupe-feu se ferme automatiquement.
+11422 | droit | مُقَاتِلُ عِصَابَاتٍ | guérillero | n | B2 | muqātil ʿiṣābāt | مُقَاتِلُو عِصَابَاتٍ | اِخْتَبَأَ مُقَاتِلُ الْعِصَابَاتِ فِي الْجَبَلِ. | Le guérillero s'est caché dans la montagne.
+11534 | droit | عَاكِسٌ | réflecteur, catadioptre | n | B2 | ʿākis | عَوَاكِسُ | رَكَّبْتُ عَاكِسًا عَلَى الدَّرَّاجَةِ لِلسَّلَامَةِ. | J'ai fixé un catadioptre sur le vélo pour la sécurité.
+11525 | droit | قُفْلُ أَمَانٍ | verrou de sécurité | n | C1 | qufl amān | أَقْفَالُ أَمَانٍ | رَكَّبَ النَّجَّارُ قُفْلَ أَمَانٍ عَلَى الْبَابِ. | Le menuisier a posé un verrou de sécurité sur la porte.
+11490 | droit | مُضَادٌّ لِلرَّصَاصِ | pare-balles | adj | C1 | muḍādd lir-raṣāṣ | مُضَادَّةٌ لِلرَّصَاصِ | لَبِسَ الْحَارِسُ سُتْرَةً مُضَادَّةً لِلرَّصَاصِ. | Le garde a enfilé un gilet pare-balles.
+11486 | ecole | عَمِيدٌ | doyen (d'une faculté) ; général de brigade | n | C2 | ʿamīd | عُمَدَاءُ | اِجْتَمَعَ عَمِيدُ الْكُلِّيَّةِ بِالطُّلَّابِ. | Le doyen de la faculté s'est réuni avec les étudiants.
++ | droit | كَمِينٌ | embuscade | n | B2 | kamīn | كَمَائِنُ | نَصَبَ الْمُقَاتِلُونَ كَمِينًا لِلْقَافِلَةِ. | Les combattants ont tendu une embuscade au convoi.
++ | droit | قَذِيفَةٌ | obus, projectile | n | B2 | qadhīfa | قَذَائِفُ | سَقَطَتْ قَذِيفَةٌ بِجِوَارِ الْمَدْرَسَةِ. | Un obus est tombé près de l'école.
++ | droit | لُغْمٌ | mine (explosive) | n | B2 | lughm | أَلْغَامٌ | اِنْفَجَرَ لُغْمٌ قَدِيمٌ فِي الْحَقْلِ. | Une vieille mine a explosé dans le champ.
++ | droit | عُبُوَّةٌ نَاسِفَةٌ | engin explosif | n | C1 | ʿubuwwa nāsifa | عُبُوَّاتٌ نَاسِفَةٌ | فَكَّكَ الْخُبَرَاءُ عُبُوَّةً نَاسِفَةً. | Les experts ont désamorcé un engin explosif.
+10089 | societe | شُيُوعِيَّةٌ | communisme | n | B2 | shuyūʿiyya | - | اِنْتَشَرَتِ الشُّيُوعِيَّةُ فِي عِدَّةِ بُلْدَانٍ. | Le communisme s'est répandu dans plusieurs pays.
+10108 | droit | خَارِجٌ عَنِ الْقَانُونِ | hors-la-loi | n | B2 | khārij ʿan al-qānūn | خَارِجُونَ عَنِ الْقَانُونِ | طَارَدَتِ الشُّرْطَةُ خَارِجًا عَنِ الْقَانُونِ. | La police a pourchassé un hors-la-loi.
+10186 | histoire | بُرْجُ حِرَاسَةٍ | tour de guet | n | C1 | burj ḥirāsa | أَبْرَاجُ حِرَاسَةٍ | صَعِدَ الْجُنْدِيُّ إِلَى بُرْجِ الْحِرَاسَةِ. | Le soldat est monté dans la tour de guet.
+10212 | histoire | إِمْبِرْيَالِيٌّ | impérialiste | adj | C1 | imbiryālī | إِمْبِرْيَالِيَّةٌ · إِمْبِرْيَالِيُّونَ | قَاوَمَتِ الشُّعُوبُ السِّيَاسَةَ الْإِمْبِرْيَالِيَّةَ. | Les peuples ont résisté à la politique impérialiste.
+10107 | histoire | تَدْوِينُ التَّارِيخِ | historiographie, écriture de l'histoire | n | C2 | tadwīn at-tārīkh | - | اِزْدَهَرَ تَدْوِينُ التَّارِيخِ فِي الْعَصْرِ الْعَبَّاسِيِّ. | L'historiographie a prospéré à l'époque abbasside.
++ | histoire | جَاهِلِيَّةٌ | époque préislamique (Jâhiliyya) | n | B2 | jāhiliyya | - | عَاشَ الشَّاعِرُ فِي الْجَاهِلِيَّةِ. | Le poète a vécu à l'époque préislamique.
++ | histoire | خَرَاجٌ | impôt foncier (kharâj) | n | C1 | kharāj | - | دَفَعَ الْفَلَّاحُونَ الْخَرَاجَ لِلدَّوْلَةِ. | Les paysans payaient l'impôt foncier à l'État.
++ | histoire | مُسْتَشْرِقٌ | orientaliste | n | C1 | mustashriq | مُسْتَشْرِقُونَ | دَرَسَ الْمُسْتَشْرِقُ الْمَخْطُوطَاتِ الْعَرَبِيَّةَ. | L'orientaliste a étudié les manuscrits arabes.
++ | histoire | مَمْلُوكٌ | mamelouk, esclave | n | C1 | mamlūk | مَمَالِيكُ | حَكَمَ الْمَمَالِيكُ مِصْرَ وَالشَّامَ قُرُونًا. | Les Mamelouks ont gouverné l'Égypte et le Levant pendant des siècles.
+7117 | geographie | نِصْفُ الْكُرَةِ الشَّمَالِيُّ | hémisphère nord | n | B2 | niṣf al-kura ash-shamālī | - | يَقَعُ الْمَغْرِبُ فِي نِصْفِ الْكُرَةِ الشَّمَالِيِّ. | Le Maroc se trouve dans l'hémisphère nord.
+7118 | geographie | نِصْفُ الْكُرَةِ الْجَنُوبِيُّ | hémisphère sud | n | B2 | niṣf al-kura al-janūbī | - | الْفُصُولُ فِي نِصْفِ الْكُرَةِ الْجَنُوبِيِّ عَكْسُ الشَّمَالِ. | Les saisons de l'hémisphère sud sont inverses à celles du nord.
+7181 | geographie | سُكَّانٌ أَصْلِيُّونَ | populations autochtones | n | C1 | sukkān aṣliyyūn | - | يُدَافِعُ السُّكَّانُ الْأَصْلِيُّونَ عَنْ أَرْضِهِمْ. | Les populations autochtones défendent leur terre.
+7169 | geographie | خَطُّ الْكَفَافِ | courbe de niveau | n | C1 | khaṭṭ al-kafāf | خُطُوطُ الْكَفَافِ | تُبَيِّنُ خُطُوطُ الْكَفَافِ اِرْتِفَاعَ الْأَرْضِ عَلَى الْخَرِيطَةِ. | Les courbes de niveau indiquent l'altitude du terrain sur la carte.
+7010 | geographie | سَافَانَا | savane | n | B2 | sāfāna | - | تَعِيشُ الزَّرَافَةُ فِي السَّافَانَا الْإِفْرِيقِيَّةِ. | La girafe vit dans la savane africaine.
+10243 | caractere | تَوَاضُعٌ | humilité | n | B2 | tawāḍuʿ | - | يُحِبُّ النَّاسُ تَوَاضُعَ الْعُلَمَاءِ. | Les gens aiment l'humilité des savants.
+10277 | religion | حَوَارِيٌّ | disciple de Jésus (apôtre) | n | B2 | ḥawārī | حَوَارِيُّونَ | اِتَّبَعَ الْحَوَارِيُّونَ عِيسَى وَنَصَرُوهُ. | Les disciples ont suivi Jésus et l'ont soutenu.
+10273 | religion | إِنْجِيلٌ | Évangile | n | B2 | injīl | أَنَاجِيلُ | يُؤْمِنُ الْمُسْلِمُ بِأَنَّ الْإِنْجِيلَ أُنْزِلَ عَلَى عِيسَى. | Le musulman croit que l'Évangile a été révélé à Jésus.
+10274 | religion | تَوْرَاةٌ | Torah | n | B2 | tawrā | - | أُنْزِلَتِ التَّوْرَاةُ عَلَى مُوسَى. | La Torah a été révélée à Moïse.
+10287 | pensee | لَانِهَائِيٌّ | infini | adj | B2 | lā-nihāʾī | لَانِهَائِيَّةٌ | الْأَعْدَادُ فِي الرِّيَاضِيَّاتِ لَانِهَائِيَّةٌ. | Les nombres sont infinis.
+10322 | pensee | مَعْنَى الْحَيَاةِ | sens de la vie | n | B2 | maʿnā al-ḥayāt | - | يَسْأَلُ الْفَلَاسِفَةُ عَنْ مَعْنَى الْحَيَاةِ. | Les philosophes s'interrogent sur le sens de la vie.
+10593 | religion | لَيْلَةُ الْقَدْرِ | la Nuit du Destin | n | B2 | laylat al-qadr | - | نَطْلُبُ لَيْلَةَ الْقَدْرِ فِي الْعَشْرِ الْأَوَاخِرِ مِنْ رَمَضَانَ. | Nous recherchons la Nuit du Destin durant les dix dernières nuits de Ramadan.
+10409 | nature | هَالَةٌ | halo, auréole | n | C1 | hāla | هَالَاتٌ | رَأَيْنَا هَالَةً حَوْلَ الْقَمَرِ. | Nous avons vu un halo autour de la lune.
+10551 | religion | تَبْشِيرٌ | annonce de la bonne nouvelle ; évangélisation (mission chrétienne) | n | C2 | tabshīr | - | اِنْتَشَرَتْ حَرَكَاتُ التَّبْشِيرِ فِي بَعْضِ الْبُلْدَانِ. | Les mouvements d'évangélisation se sont répandus dans certains pays.
+10581 | pensee | مُجَسَّدٌ | personnifié, incarné | adj | C2 | mujassad | مُجَسَّدَةٌ | يُمَثِّلُ هٰذَا التِّمْثَالُ الْعَدْلَ مُجَسَّدًا. | Cette statue représente la justice personnifiée.
+10398 | religion | فِرْقَةٌ | courant, groupe (religieux, doctrinal) ; troupe | n | B2 | firqa | فِرَقٌ | ظَهَرَتْ فِرَقٌ كَثِيرَةٌ بَعْدَ وَفَاةِ الْخَلِيفَةِ. | De nombreux courants sont apparus après la mort du calife.
+11407 | droit | سَلَامَةٌ مِهْنِيَّةٌ | santé et sécurité au travail | n | B2 | salāma mihniyya | - | تُدَرِّبُ الشَّرِكَةُ الْعُمَّالَ عَلَى السَّلَامَةِ الْمِهْنِيَّةِ. | L'entreprise forme les ouvriers à la sécurité au travail.
+11547 | droit | بِالزِّيِّ الْمَدَنِيِّ | en civil | expr | B2 | bi-az-ziyy al-madanī | - | كَانَ الشُّرْطِيُّ بِالزِّيِّ الْمَدَنِيِّ. | Le policier était en civil.
+11561 | droit | مَمْنُوعُ الدُّخُولِ | accès interdit | expr | B2 | mamnūʿ ad-dukhūl | - | كُتِبَ عَلَى الْبَابِ: مَمْنُوعُ الدُّخُولِ. | Il était écrit sur la porte : accès interdit.
+11394 | droit | وِقَايَةٌ مِنَ الْجَرِيمَةِ | prévention de la délinquance | n | C1 | wiqāya min al-jarīma | - | تَعْمَلُ الْبَلَدِيَّةُ عَلَى الْوِقَايَةِ مِنَ الْجَرِيمَةِ بَيْنَ الشَّبَابِ. | La commune œuvre pour prévenir la délinquance chez les jeunes.
+11473 | droit | فِرَارٌ مِنَ الْجَيْشِ | désertion | n | C1 | firār min al-jaysh | - | عُوقِبَ الْجُنْدِيُّ عَلَى فِرَارِهِ مِنَ الْجَيْشِ. | Le soldat a été puni pour sa désertion.
+11496 | societe | طَرِيقٌ مَسْدُودٌ | impasse | n | C1 | ṭarīq masdūd | طُرُقٌ مَسْدُودَةٌ | وَصَلَتِ الْمُفَاوَضَاتُ إِلَى طَرِيقٍ مَسْدُودٍ. | Les négociations ont abouti à une impasse.
+10095 | histoire | الْعَالَمُ الْجَدِيدُ | le Nouveau Monde | n | B2 | al-ʿālam al-jadīd | - | اِكْتَشَفَ الْمَلَّاحُونَ الْأُورُوبِّيُّونَ الْعَالَمَ الْجَدِيدَ. | Les navigateurs européens ont découvert le Nouveau Monde.
+10178 | histoire | إِنْسَانُ الْكُهُوفِ | homme des cavernes | n | B2 | insān al-kuhūf | - | كَانَ إِنْسَانُ الْكُهُوفِ يَصْطَادُ بِالْحِجَارَةِ. | L'homme des cavernes chassait avec des pierres.
+10229 | histoire | فِي حَالَةِ حَرْبٍ | en guerre | expr | B1 | fī ḥālat ḥarb | - | الدَّوْلَتَانِ فِي حَالَةِ حَرْبٍ مُنْذُ سَنَوَاتٍ. | Les deux pays sont en guerre depuis des années.
+7119 | geographie | مِنْطَقَةٌ مَدَارِيَّةٌ | zone tropicale, les tropiques | n | B2 | minṭaqa madāriyya | مَنَاطِقُ مَدَارِيَّةٌ | تَكْثُرُ الْأَمْطَارُ فِي الْمَنَاطِقِ الْمَدَارِيَّةِ. | Les pluies sont nombreuses dans les zones tropicales.
+10514 | religion | رَجُلُ دِينٍ | homme de religion, ecclésiastique | n | C1 | rajul dīn | رِجَالُ دِينٍ | اِسْتَشَارَ الشَّابُّ رَجُلَ دِينٍ فِي أَمْرِ زَوَاجِهِ. | Le jeune homme a consulté un homme de religion au sujet de son mariage.
+10381 | religion | إِلٰهَةٌ | déesse | n | B1 | ilāha | إِلٰهَاتٌ | كَانَتْ إِيزِيسُ إِلٰهَةً عِنْدَ الْمِصْرِيِّينَ الْقُدَمَاءِ. | Isis était une déesse chez les anciens Égyptiens.
+10638 | religion | سَفِينَةُ نُوحٍ | arche de Noé | n | B1 | safīnat nūḥ | - | نَجَا الْمُؤْمِنُونَ فِي سَفِينَةِ نُوحٍ. | Les croyants ont été sauvés dans l'arche de Noé.
+10634 | religion | الْأَرْضُ الْمُقَدَّسَةُ | Terre sainte | n | B2 | al-arḍ al-muqaddasa | - | يَحْلُمُ الْمُسَافِرُ بِزِيَارَةِ الْأَرْضِ الْمُقَدَّسَةِ. | Le voyageur rêve de visiter la Terre sainte.
+10436 | religion | شَمَّاسٌ | diacre | n | C2 | shammās | شَمَامِسَةٌ | خَدَمَ الشَّمَّاسُ فِي الْكَنِيسَةِ سَنَوَاتٍ طَوِيلَةً. | Le diacre a servi à l'église de longues années.
+10473 | religion | قُدَّاسٌ | messe, liturgie | n | C2 | quddās | قَدَادِيسُ | حَضَرَ الْمُؤْمِنُونَ الْقُدَّاسَ يَوْمَ الْأَحَدِ. | Les fidèles ont assisté à la messe le dimanche.
+10570 | religion | مَلَكُ الْمَوْتِ | l'ange de la mort | n | C1 | malak al-mawt | - | يُؤْمِنُ الْمُسْلِمُ بِأَنَّ مَلَكَ الْمَوْتِ يَقْبِضُ الْأَرْوَاحَ. | Le musulman croit que l'ange de la mort reprend les âmes.
+10463 | pensee | غَيْبِيٌّ | relatif à l'invisible (al-ghayb), métaphysique | adj | C2 | ghaybī | غَيْبِيَّةٌ | تُؤْمِنُ الْأَدْيَانُ بِحَقَائِقَ غَيْبِيَّةٍ. | Les religions croient à des réalités invisibles.
+10546 | religion | تَكْرِيسٌ | consécration | n | C2 | takrīs | - | تَمَّ تَكْرِيسُ الْكَنِيسَةِ بِحُضُورِ الْأُسْقُفِ. | La consécration de l'église a eu lieu en présence de l'évêque.
++ | geographie | رَافِدٌ | affluent (d'un fleuve) | n | B2 | rāfid | رَوَافِدُ | يَصُبُّ هٰذَا الرَّافِدُ فِي النَّهْرِ الْكَبِيرِ. | Cet affluent se jette dans le grand fleuve.
++ | geographie | مُرْتَفَعَاتٌ | hauteurs, terres élevées | n | B2 | murtafaʿāt | - | تَنْخَفِضُ الْحَرَارَةُ فِي الْمُرْتَفَعَاتِ. | La température baisse en altitude.
++ | droit | مُدَمِّرَةٌ | destroyer (navire) | n | C1 | mudammira | مُدَمِّرَاتٌ | أَبْحَرَتْ مُدَمِّرَةٌ نَحْوَ الْمِينَاءِ. | Un destroyer a pris la mer vers le port.
++ | droit | جُنْحَةٌ | délit (mineur) | n | C1 | junḥa | جُنَحٌ | حَكَمَ الْقَاضِي عَلَيْهِ فِي جُنْحَةٍ بَسِيطَةٍ. | Le juge l'a condamné pour un délit mineur.
++ | histoire | سِجِلٌّ | registre, annales | n | C1 | sijill | سِجِلَّاتٌ | حُفِظَتْ أَسْمَاءُ الْمُحَارِبِينَ فِي سِجِلٍّ قَدِيمٍ. | Les noms des combattants ont été conservés dans un vieux registre.
++ | histoire | بَيْتُ الْمَالِ | trésor public (de l'État islamique) | n | C1 | bayt al-māl | - | كَانَ الْخَلِيفَةُ يَصْرِفُ مِنْ بَيْتِ الْمَالِ عَلَى الْفُقَرَاءِ. | Le calife dépensait du trésor public pour les pauvres.
++ | histoire | حَضَارَةٌ إِسْلَامِيَّةٌ | civilisation islamique | n | B2 | ḥaḍāra islāmiyya | - | أَسْهَمَتِ الْحَضَارَةُ الْإِسْلَامِيَّةُ فِي تَقَدُّمِ الْعُلُومِ. | La civilisation islamique a contribué au progrès des sciences.
++ | histoire | الْخُلَفَاءُ الرَّاشِدُونَ | les califes bien guidés | n | B2 | al-khulafāʾ ar-rāshidūn | - | حَكَمَ الْخُلَفَاءُ الرَّاشِدُونَ بَعْدَ وَفَاةِ النَّبِيِّ. | Les califes bien guidés ont gouverné après la mort du Prophète.
++ | droit | مَدْفَعِيَّةٌ | artillerie | n | B2 | madfaʿiyya | - | أَطْلَقَتِ الْمَدْفَعِيَّةُ نِيرَانَهَا عَلَى الْحُصُونِ. | L'artillerie a ouvert le feu sur les forts.
+11400 | droit | وَاقٍ | protecteur, de protection | adj | B2 | wāq | وَاقِيَةٌ · وَاقُونَ | اِرْتَدَى الْعَامِلُ قُفَّازَاتٍ وَاقِيَةً. | L'ouvrier a enfilé des gants de protection.
+11564 | droit | سِرِّيٌّ لِلْغَايَةِ | top secret, strictement confidentiel | expr | B2 | sirrī lil-ghāya | - | هٰذِهِ الْوَثِيقَةُ سِرِّيَّةٌ لِلْغَايَةِ. | Ce document est top secret.
+10150 | histoire | صَاحِبُ السُّمُوِّ | Son Altesse | n | C2 | ṣāḥib as-sumuww | - | حَضَرَ صَاحِبُ السُّمُوِّ الْأَمِيرُ الْحَفْلَ. | Son Altesse le prince a assisté à la cérémonie.
+7088 | presentation | أُسْتُرَالِيٌّ | australien | adj | A2 | ustrālī | أُسْتُرَالِيَّةٌ · أُسْتُرَالِيُّونَ | يَعْمَلُ أَخِي مَعَ مُهَنْدِسٍ أُسْتُرَالِيٍّ. | Mon frère travaille avec un ingénieur australien.
+7089 | presentation | اِسْكُتْلَنْدِيٌّ | écossais | adj | A2 | iskutlandī | اِسْكُتْلَنْدِيَّةٌ · اِسْكُتْلَنْدِيُّونَ | الْمُغَنِّي الْمَشْهُورُ اِسْكُتْلَنْدِيٌّ. | Le chanteur est écossais.
+7090 | presentation | أَيْرَلَنْدِيٌّ | irlandais | adj | A2 | ayralandī | أَيْرَلَنْدِيَّةٌ · أَيْرَلَنْدِيُّونَ | جَارَتُنَا أَيْرَلَنْدِيَّةٌ وَتُحِبُّ الشَّايَ. | Notre voisine est irlandaise et aime le thé.
++ | pensee | مِيتَافِيزِيقَا | métaphysique | n | C1 | mītāfīzīqā | - | تَبْحَثُ الْمِيتَافِيزِيقَا فِي طَبِيعَةِ الْوُجُودِ. | La métaphysique étudie la nature de l'être.
++ | pensee | نَفْعِيَّةٌ | utilitarisme | n | C2 | nafʿiyya | - | تَقِيسُ النَّفْعِيَّةُ الْأَفْعَالَ بِمَا تَجْلِبُهُ مِنْ سَعَادَةٍ. | L'utilitarisme juge les actes d'après le bonheur qu'ils procurent.
++ | pensee | سَبَبِيَّةٌ | causalité | n | C1 | sababiyya | - | يَقُومُ الْعِلْمُ عَلَى مَبْدَأِ السَّبَبِيَّةِ. | La science repose sur le principe de causalité.
+9980 | histoire | عَاهِلٌ | monarque, souverain | n | B2 | ʿāhil | - | اِسْتَقْبَلَ الْعَاهِلُ الضُّيُوفَ فِي الْقَصْرِ. | Le monarque a reçu les invités au palais.
+7015 | geographie | مَا وَرَاءَ الْبِحَارِ | outre-mer | expr | B2 | mā warāʾ al-biḥār | - | هَاجَرَ كَثِيرٌ مِنَ الْعَرَبِ إِلَى مَا وَرَاءَ الْبِحَارِ. | Beaucoup d'Arabes ont émigré outre-mer.
+10370 | pensee | تَمْوِيهٌ | diversion, leurre, camouflage | n | C1 | tamwīh | - | كَانَ الْهُجُومُ مُجَرَّدَ تَمْوِيهٍ لِإِخْفَاءِ الْخُطَّةِ الْحَقِيقِيَّةِ. | L'attaque n'était qu'une diversion pour cacher le vrai plan.
+10373 | pensee | مُتَنَاقِضٌ | contradictoire, incohérent | adj | C1 | mutanāqiḍ | مُتَنَاقِضَةٌ · مُتَنَاقِضُونَ | كَلَامُ الشَّاهِدِ مُتَنَاقِضٌ. | Les propos du témoin sont contradictoires.
+10412 | pensee | نِهَايَةُ الْعَالَمِ | fin du monde, apocalypse | n | C1 | nihāyat al-ʿālam | - | تُحَدِّثُنَا النُّبُوءَاتُ الْقَدِيمَةُ عَنْ نِهَايَةِ الْعَالَمِ. | Les anciennes prophéties nous parlent de la fin du monde.
+10522 | religion | مَطْهَرٌ | purgatoire | n | C2 | maṭhar | - | يُؤْمِنُ الْكَاثُولِيكُ بِالْمَطْهَرِ. | Les catholiques croient au purgatoire.
+10091 | histoire | نَازِيَّةٌ | nazisme | n | C1 | nāziyya | - | هُزِمَتِ النَّازِيَّةُ فِي الْحَرْبِ الْعَالَمِيَّةِ الثَّانِيَةِ. | Le nazisme a été vaincu pendant la Seconde Guerre mondiale.
+10079 | histoire | مَحْرَقَةٌ | Holocauste (Shoah) ; bûcher | n | B2 | maḥraqa | مَحَارِقُ | يَدْرُسُ التَّلَامِيذُ الْمَحْرَقَةَ فِي مَادَّةِ التَّارِيخِ. | Les élèves étudient l'Holocauste en cours d'histoire.
+11467 | droit | اِنْدِلَاعُ الْعُنْفِ | flambée de violence | n | C2 | indilāʿ al-ʿunf | - | حَذَّرَ الْمَسْؤُولُ مِنِ اِنْدِلَاعِ الْعُنْفِ فِي الْمِنْطَقَةِ. | Le responsable a mis en garde contre une flambée de violence dans la région.
+11514 | droit | حَمْلَةٌ عَسْكَرِيَّةٌ | expédition militaire, corps expéditionnaire | n | C2 | ḥamla ʿaskariyya | حَمَلَاتٌ عَسْكَرِيَّةٌ | أَرْسَلَ الْمَلِكُ حَمْلَةً عَسْكَرِيَّةً إِلَى الشَّمَالِ. | Le roi a envoyé une expédition militaire vers le nord.
+7268 | geographie | اِنْزِلَاقٌ طِينِيٌّ | coulée de boue, glissement de boue | n | B2 | inzilāq ṭīnī | اِنْزِلَاقَاتٌ طِينِيَّةٌ | دَفَنَ اِنْزِلَاقٌ طِينِيٌّ عَدَدًا مِنَ الْمَنَازِلِ. | Une coulée de boue a enseveli plusieurs maisons.
++ | pensee | سَفْسَطَةٌ | sophistique, argumentation spécieuse | n | C2 | safsaṭa | - | اِتَّهَمَ الْخَصْمُ مُحَاوِرَهُ بِالسَّفْسَطَةِ. | L'adversaire a accusé son interlocuteur de sophistique.
++ | histoire | عَصْرُ التَّنْوِيرِ | siècle des Lumières | n | C1 | ʿaṣr at-tanwīr | - | اِزْدَهَرَتِ الْفَلْسَفَةُ فِي عَصْرِ التَّنْوِيرِ. | La philosophie a prospéré au siècle des Lumières.
++ | histoire | عَصْرُ النَّهْضَةِ | Renaissance | n | C1 | ʿaṣr an-nahḍa | - | ظَهَرَ كَثِيرٌ مِنَ الْفَنَّانِينَ فِي عَصْرِ النَّهْضَةِ. | De nombreux artistes sont apparus à la Renaissance.
++ | histoire | اِسْتِشْرَاقٌ | orientalisme | n | C2 | istishrāq | - | اِنْتَقَدَ الْبَاحِثُونَ الِاسْتِشْرَاقَ التَّقْلِيدِيَّ. | Les chercheurs ont critiqué l'orientalisme traditionnel.
++ | histoire | فِرْعَوْنِيٌّ | pharaonique | adj | B2 | firʿawnī | فِرْعَوْنِيَّةٌ | زُرْتُ مَعْبَدًا فِرْعَوْنِيًّا قُرْبَ الْأُقْصُرِ. | J'ai visité un temple pharaonique près de Louxor.

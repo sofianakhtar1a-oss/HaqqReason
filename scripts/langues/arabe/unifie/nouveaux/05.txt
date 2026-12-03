@@ -1,0 +1,377 @@
+3494 | manger-boire | شَطِيرَةٌ | sandwich | n | A1 | shaṭīra | شَطَائِرُ | أَكَلْتُ شَطِيرَةً مَعَ الْجُبْنِ. | J'ai mangé un sandwich au fromage.
+3495 | manger-boire | سَلَطَةٌ | salade | n | A1 | salaṭa | سَلَطَاتٌ | أَكَلْنَا سَلَطَةً مَعَ الْغَدَاءِ. | Nous avons mangé une salade au déjeuner.
+3496 | manger-boire | بِيتْزَا | pizza | n | A1 | bītzā | - | طَلَبْنَا بِيتْزَا كَبِيرَةً لِلْعَائِلَةِ. | Nous avons commandé une grande pizza pour la famille.
+3498 | manger-boire | خُبْزٌ مُحَمَّصٌ | pain grillé | n | A1 | khubz muḥammaṣ | - | أَكَلْتُ خُبْزًا مُحَمَّصًا فِي الصَّبَاحِ. | J'ai mangé du pain grillé le matin.
+3605 | manger-boire | هَنِيئًا مَرِيئًا | bon appétit | expr | A1 | hanīʾan marīʾan | - | قَالَ الْمُضِيفُ لِلضُّيُوفِ: هَنِيئًا مَرِيئًا! | L'hôte a dit à ses invités : bon appétit !
+3499 | manger-boire | مَشْوِيٌّ | grillé | adj | A2 | mashwī | مَشْوِيَّةٌ · مَشْوِيُّونَ | أَكَلْنَا سَمَكًا مَشْوِيًّا عَلَى الشَّاطِئِ. | Nous avons mangé du poisson grillé sur la plage.
+3500 | manger-boire | مَسْلُوقٌ | bouilli, cuit à l'eau | adj | A2 | maslūq | مَسْلُوقَةٌ · مَسْلُوقُونَ | آكُلُ بَيْضَةً مَسْلُوقَةً كُلَّ صَبَاحٍ. | Je mange un œuf bouilli chaque matin.
+3503 | manger-boire | مُجَمَّدٌ | congelé, surgelé | adj | A2 | mujammad | مُجَمَّدَةٌ · مُجَمَّدُونَ | فِي الثَّلَّاجَةِ لَحْمٌ مُجَمَّدٌ. | Dans le réfrigérateur, il y a de la viande congelée.
+3504 | manger-boire | وَجْبَةٌ خَفِيفَةٌ | en-cas, repas léger | n | A2 | wajba khafīfa | وَجَبَاتٌ خَفِيفَةٌ | آكُلُ وَجْبَةً خَفِيفَةً بَعْدَ الدَّرْسِ. | Je mange un en-cas après le cours.
+3505 | manger-boire | لَيْمُونَادَةٌ | limonade | n | A2 | laymūnāda | - | الْوَلَدُ يَشْرَبُ لَيْمُونَادَةً بَارِدَةً. | Le garçon boit une limonade fraîche.
+3507 | manger-boire | شُوكُولَاتَةٌ سَاخِنَةٌ | chocolat chaud | n | A2 | shūkūlāta sākhina | - | تَشْرَبُ الْبِنْتُ شُوكُولَاتَةً سَاخِنَةً فِي الشِّتَاءِ. | La fille boit un chocolat chaud en hiver.
+3508 | manger-boire | عُشْبَةٌ عَطْرِيَّةٌ | herbe aromatique | n | A2 | ʿushba ʿaṭriyya | أَعْشَابٌ عَطْرِيَّةٌ | أَزْرَعُ عُشْبَةً عَطْرِيَّةً فِي الْحَدِيقَةِ. | Je plante une herbe aromatique dans le jardin.
+3509 | manger-boire | بَهَارٌ | épice | n | A2 | bahār | بَهَارَاتٌ | تُضِيفُ جَدَّتِي الْبَهَارَ إِلَى الْأُرْزِ. | Ma grand-mère ajoute des épices au riz.
+3516 | manger-boire | عَضَّ | mordre | v | A2 | ʿaḍḍa | يَعَضُّ · عَضٌّ | عَضَّ الْوَلَدُ التُّفَّاحَةَ. | Le garçon a mordu dans la pomme.
+3572 | manger-boire | زَيْتُ الزَّيْتُونِ | huile d'olive | n | A2 | zayt az-zaytūn | - | نُحِبُّ زَيْتَ الزَّيْتُونِ مَعَ الْخُبْزِ. | Nous aimons l'huile d'olive avec du pain.
+3578 | manger-boire | لُوبِيَاءُ | haricot | n | A2 | lūbiyāʾ | - | طَبَخَتْ أُمِّي اللُّوبِيَاءَ مَعَ اللَّحْمِ. | Ma mère a cuisiné les haricots avec la viande.
+3580 | manger-boire | فُطْرٌ | champignon | n | A2 | fuṭr | - | هَلْ تُحِبُّ الْفُطْرَ فِي الْحَسَاءِ؟ | Aimes-tu les champignons dans la soupe ?
+3581 | manger-boire | كُرُنْبٌ | chou | n | A2 | kurunb | - | يَنْمُو الْكُرُنْبُ فِي الشِّتَاءِ. | Le chou pousse en hiver.
+3584 | manger-boire | إِكْرَامِيَّةٌ | pourboire | n | A2 | ikrāmiyya | - | تَرَكَ الزَّبُونُ إِكْرَامِيَّةً لِلنَّادِلِ. | Le client a laissé un pourboire au serveur.
+3585 | manger-boire | غَلَّايَةٌ | bouilloire | n | A2 | ghallāya | غَلَّايَاتٌ | أَضَعُ الْمَاءَ فِي الْغَلَّايَةِ. | Je mets l'eau dans la bouilloire.
+3586 | manger-boire | طَنْجَرَةٌ | casserole, marmite | n | A2 | ṭanjara | طَنَاجِرُ | الْحَسَاءُ فِي الطَّنْجَرَةِ عَلَى النَّارِ. | La soupe est dans la casserole sur le feu.
+3587 | manger-boire | شَايٌ بِالنَّعْنَاعِ | thé à la menthe | n | A2 | shāy bi-n-naʿnāʿ | - | يَشْرَبُ جَدِّي شَايًا بِالنَّعْنَاعِ بَعْدَ الْغَدَاءِ. | Mon grand-père boit du thé à la menthe après le déjeuner.
+3596 | manger-boire | فَلَافِلُ | falafel | n | A2 | falāfil | - | الْفَلَافِلُ طَعَامٌ مَشْهُورٌ فِي بِلَادِ الشَّامِ. | Le falafel est un plat célèbre au Levant.
+3597 | manger-boire | كَبَابٌ | kebab | n | A2 | kabāb | - | أَكَلْنَا الْكَبَابَ مَعَ الْأُرْزِ. | Nous avons mangé le kebab avec du riz.
+3608 | manger-boire | وَجْبَةٌ سَرِيعَةٌ | repas rapide, fast-food | n | A2 | wajba sarīʿa | وَجَبَاتٌ سَرِيعَةٌ | الْوَجَبَاتُ السَّرِيعَةُ لَيْسَتْ صِحِّيَّةً دَائِمًا. | Les repas rapides ne sont pas toujours sains.
+3626 | manger-boire | مِصَاصَةٌ | paille | n | A2 | miṣāṣa | مِصَاصَاتٌ | يَشْرَبُ الطِّفْلُ الْعَصِيرَ بِالْمِصَاصَةِ. | L'enfant boit le jus avec la paille.
+3629 | manger-boire | مُكَوِّنٌ | ingrédient, composant | n | A2 | mukawwin | مُكَوِّنَاتٌ | أَقْرَأُ مُكَوِّنَاتِ الطَّبَقِ قَبْلَ الطَّبْخِ. | Je lis les ingrédients du plat avant de cuisiner.
+3638 | manger-boire | مَحْرُوقٌ | brûlé | adj | A2 | maḥrūq | مَحْرُوقَةٌ · مَحْرُوقُونَ | رَائِحَةُ الْخُبْزِ الْمَحْرُوقِ قَوِيَّةٌ. | L'odeur du pain brûlé est forte.
+3651 | manger-boire | لَوْحُ التَّقْطِيعِ | planche à découper | n | A2 | lawḥ at-taqṭīʿ | أَلْوَاحُ التَّقْطِيعِ | أَقْطَعُ الْبَصَلَ عَلَى لَوْحِ التَّقْطِيعِ. | Je coupe l'oignon sur la planche à découper.
+3657 | manger-boire | خَلَّاطٌ | mixeur | n | A2 | khallāṭ | خَلَّاطَاتٌ | أَصْنَعُ الْعَصِيرَ بِالْخَلَّاطِ. | Je prépare le jus avec le mixeur.
+3700 | manger-boire | كِيسُ شَايٍ | sachet de thé | n | A2 | kīs shāy | أَكْيَاسُ شَايٍ | أَضَعُ كِيسَ شَايٍ فِي الْفِنْجَانِ. | Je mets un sachet de thé dans la tasse.
+3703 | manger-boire | شَايٌ أَخْضَرُ | thé vert | n | A2 | shāy akhḍar | - | أَشْرَبُ الشَّايَ الْأَخْضَرَ بِلَا سُكَّرٍ. | Je bois le thé vert sans sucre.
+3704 | manger-boire | قَهْوَةٌ سَادَةٌ | café nature, sans sucre | n | A2 | qahwa sāda | - | يَشْرَبُ أَبِي قَهْوَةً سَادَةً فِي الصَّبَاحِ. | Mon père boit du café sans sucre le matin.
+3708 | manger-boire | قَهْوَةٌ فَوْرِيَّةٌ | café soluble | n | A2 | qahwa fawriyya | - | أَحْيَانًا أَشْرَبُ قَهْوَةً فَوْرِيَّةً. | Parfois je bois du café soluble.
+3519 | manger-boire | اِرْتَشَفَ | siroter | v | B1 | irtashafa | يَرْتَشِفُ · اِرْتِشَافٌ | اِرْتَشَفَ الْجَدُّ الشَّايَ بِهُدُوءٍ. | Le grand-père a siroté le thé tranquillement.
+3520 | manger-boire | قَشَّرَ | éplucher | v | B1 | qashshara | يُقَشِّرُ · تَقْشِيرٌ | قَشَّرَتِ الْبِنْتُ الْبُرْتُقَالَةَ. | La fille a épluché l'orange.
+3521 | manger-boire | بَشَرَ | râper (gratter la surface) | v | B1 | bashara | يَبْشُرُ · بَشْرٌ | بَشَرَتْ أُمِّي الْجَزَرَ لِلسَّلَطَةِ. | Ma mère a râpé les carottes pour la salade.
+3522 | manger-boire | خَفَقَ | fouetter, battre (des œufs) | v | B1 | khafaqa | يَخْفِقُ · خَفْقٌ | خَفَقَتِ الْأُمُّ الْبَيْضَ وَالسُّكَّرَ. | La mère a battu les œufs et le sucre.
+3523 | manger-boire | اِشْتَهَى | avoir envie de, désirer (un mets) | v | B1 | ishtahā | يَشْتَهِي · اِشْتِهَاءٌ | اِشْتَهَى الطِّفْلُ قِطْعَةً مِنَ الْحَلْوَى. | L'enfant a eu envie d'un morceau de dessert.
+3526 | manger-boire | خَرْدَلٌ | moutarde | n | B1 | khardal | - | أَضَعُ الْخَرْدَلَ عَلَى الشَّطِيرَةِ. | Je mets de la moutarde sur le sandwich.
+3527 | manger-boire | خَلٌّ | vinaigre | n | B1 | khall | - | تَضَعُ أُمِّي قَلِيلًا مِنَ الْخَلِّ فِي السَّلَطَةِ. | Ma mère met un peu de vinaigre dans la salade.
+3533 | manger-boire | فَوَّارٌ | pétillant, gazeux | adj | B1 | fawwār | فَوَّارَةٌ · فَوَّارُونَ | أُحِبُّ الْمَاءَ الْفَوَّارَ. | J'aime l'eau pétillante.
+3536 | manger-boire | مُدَخَّنٌ | fumé | adj | B1 | mudakhkhan | مُدَخَّنَةٌ · مُدَخَّنُونَ | أُحِبُّ السَّمَكَ الْمُدَخَّنَ. | J'aime le poisson fumé.
+3539 | manger-boire | عَصِيدَةٌ | bouillie, porridge | n | B1 | ʿaṣīda | - | يَأْكُلُ الطِّفْلُ عَصِيدَةَ الشَّوْفَانِ فِي الصَّبَاحِ. | L'enfant mange une bouillie d'avoine le matin.
+3599 | manger-boire | بَقْلَاوَةٌ | baklava | n | B1 | baqlāwa | - | أَهْدَيْنَا الْجِيرَانَ طَبَقًا مِنَ الْبَقْلَاوَةِ. | Nous avons offert aux voisins un plat de baklava.
+3625 | manger-boire | مَنْقُوعٌ | infusion, tisane | n | B1 | manqūʿ | - | أَشْرَبُ مَنْقُوعَ الْأَعْشَابِ قَبْلَ النَّوْمِ. | Je bois une infusion d'herbes avant de dormir.
+3627 | manger-boire | سُفْرَةٌ | nappe de repas, table à manger | n | B1 | sufra | سُفَرٌ | وَضَعَتِ الْأُمُّ السُّفْرَةَ لِلْعَشَاءِ. | La mère a dressé la table pour le dîner.
+3632 | manger-boire | هَرَسَ | écraser, réduire en purée | v | B1 | harasa | يَهْرِسُ · هَرْسٌ | هَرَسَتْ أُمِّي الْبَطَاطَا لِلطِّفْلِ. | Ma mère a écrasé les pommes de terre pour l'enfant.
+3636 | manger-boire | شَهِيَّةٌ | appétit | n | B1 | shahiyya | - | فَقَدَ الْمَرِيضُ شَهِيَّتَهُ لِلطَّعَامِ. | Le malade a perdu l'appétit.
+3647 | manger-boire | مِقْشَرَةٌ | éplucheur | n | B1 | miqshara | مَقَاشِرُ | أَسْتَعْمِلُ الْمِقْشَرَةَ لِتَقْشِيرِ الْجَزَرِ. | J'utilise l'éplucheur pour éplucher les carottes.
+3648 | manger-boire | مِبْشَرَةٌ | râpe | n | B1 | mibshara | مَبَاشِرُ | أَبْشُرُ الْجُبْنَ بِالْمِبْشَرَةِ. | Je râpe le fromage avec la râpe.
+3649 | manger-boire | مِنْخَلٌ | tamis | n | B1 | minkhal | مَنَاخِلُ | تَنْخُلُ أُمِّي الدَّقِيقَ بِالْمِنْخَلِ. | Ma mère tamise la farine avec le tamis.
+3684 | manger-boire | مُرَطِّبٌ | boisson rafraîchissante | n | B1 | muraṭṭib | مُرَطِّبَاتٌ | نُقَدِّمُ الْمُرَطِّبَاتِ لِلضُّيُوفِ. | Nous servons des rafraîchissements aux invités.
+3541 | manger-boire | تَتْبِيلٌ | assaisonnement | n | B2 | tatbīl | - | يَحْتَاجُ اللَّحْمُ إِلَى تَتْبِيلٍ جَيِّدٍ. | La viande a besoin d'un bon assaisonnement.
+3542 | manger-boire | نَكْهَةٌ | saveur, arôme | n | B2 | nakha | نَكَهَاتٌ | لِلْقَهْوَةِ نَكْهَةٌ قَوِيَّةٌ. | Le café a un arôme fort.
+3543 | manger-boire | قَوَامٌ | consistance, texture | n | B2 | qawām | - | قَوَامُ الْحَسَاءِ سَمِيكٌ جِدًّا. | La consistance de la soupe est très épaisse.
+3544 | manger-boire | فُتَاتٌ | miettes | n | B2 | futāt | - | سَقَطَ فُتَاتُ الْخُبْزِ عَلَى الْأَرْضِ. | Les miettes de pain sont tombées par terre.
+3545 | manger-boire | طَبَقٌ جَانِبِيٌّ | accompagnement | n | B2 | ṭabaq jānibī | أَطْبَاقٌ جَانِبِيَّةٌ | يُقَدَّمُ الْأُرْزُ مَعَ طَبَقٍ جَانِبِيٍّ. | Le riz est servi avec un accompagnement.
+3563 | manger-boire | تَضَوَّرَ | se tordre de faim | v | B2 | taḍawwara | يَتَضَوَّرُ · تَضَوُّرٌ | تَضَوَّرَ الطِّفْلُ جُوعًا. | L'enfant se tordait de faim.
+3564 | manger-boire | جَرَعَ | avaler d'un trait | v | B2 | jaraʿa | يَجْرَعُ · جَرْعٌ | جَرَعَ الْعَطْشَانُ الْمَاءَ دُفْعَةً وَاحِدَةً. | L'assoiffé a avalé l'eau d'un trait.
+3565 | manger-boire | قَضَمَ | croquer, grignoter | v | B2 | qaḍama | يَقْضِمُ · قَضْمٌ | قَضَمَ الْأَرْنَبُ الْجَزَرَةَ. | Le lapin a grignoté la carotte.
+3592 | manger-boire | زَعْفَرَانٌ | safran | n | B2 | zaʿfarān | - | يُعْطِي الزَّعْفَرَانُ الْأُرْزَ لَوْنًا أَصْفَرَ. | Le safran donne au riz une couleur jaune.
+3614 | manger-boire | عَدِيمُ الطَّعْمِ | fade, sans goût | adj | B2 | ʿadīm aṭ-ṭaʿm | - | هٰذَا الْحَسَاءُ عَدِيمُ الطَّعْمِ. | Cette soupe est fade.
+3633 | manger-boire | رَشَّ | saupoudrer, asperger | v | B2 | rashsha | يَرُشُّ · رَشٌّ | رَشَّتِ الْأُمُّ السُّكَّرَ عَلَى الْحَلْوَى. | La mère a saupoudré le dessert de sucre.
+3549 | manger-boire | اِلْتَهَمَ | dévorer | v | C1 | iltahama | يَلْتَهِمُ · اِلْتِهَامٌ | اِلْتَهَمَ الْجَائِعُ الطَّعَامَ فِي دَقَائِقَ. | L'affamé a dévoré la nourriture en quelques minutes.
+3552 | manger-boire | عَجَنَ | pétrir | v | C1 | ʿajana | يَعْجِنُ · عَجْنٌ | عَجَنَتِ الْجَدَّةُ الدَّقِيقَ بِالْمَاءِ. | La grand-mère a pétri la farine avec de l'eau.
+3555 | manger-boire | اِخْتَمَرَ | fermenter, lever (pâte) | v | C1 | ikhtamara | يَخْتَمِرُ · اِخْتِمَارٌ | اِخْتَمَرَ الْعَجِينُ بَعْدَ سَاعَتَيْنِ. | La pâte a levé au bout de deux heures.
+3813 | achats | سُوبَرْمَارْكِتٌ | supermarché | n | A1 | sūbarmārkit | - | نَشْتَرِي الْخُبْزَ وَالْحَلِيبَ مِنَ السُّوبَرْمَارْكِتِ. | Nous achetons le pain et le lait au supermarché.
+3836 | achats | تَسَوُّقٌ | courses, shopping | n | A1 | tasawwuq | - | أُحِبُّ التَّسَوُّقَ مَعَ أُمِّي. | J'aime faire les courses avec ma mère.
+3839 | achats | عُمْلَةٌ مَعْدِنِيَّةٌ | pièce de monnaie | n | A1 | ʿumla maʿdiniyya | عُمْلَاتٌ مَعْدِنِيَّةٌ | أَعْطَيْتُ الطِّفْلَ عُمْلَةً مَعْدِنِيَّةً. | J'ai donné une pièce de monnaie à l'enfant.
+3947 | achats | بِكَمْ هٰذَا | c'est combien ? | expr | A1 | bi-kam hādhā | - | بِكَمْ هٰذَا الْقَمِيصُ؟ | Combien coûte cette chemise ?
+3948 | achats | هَلْ أَسْتَطِيعُ مُسَاعَدَتَكَ | puis-je vous aider ? | expr | A2 | hal astaṭīʿu musāʿadataka | - | قَالَ الْبَائِعُ: هَلْ أَسْتَطِيعُ مُسَاعَدَتَكَ؟ | Le vendeur a dit : puis-je vous aider ?
+3754 | achats | صَفْقَةٌ رَابِحَةٌ | bonne affaire | n | A2 | ṣafqa rābiḥa | صَفَقَاتٌ رَابِحَةٌ | اِشْتَرَيْتُ الْحِذَاءَ بِنِصْفِ ثَمَنِهِ، وَكَانَتْ صَفْقَةً رَابِحَةً. | J'ai acheté les chaussures à moitié prix : c'était une bonne affaire.
+3755 | achats | طَابُورٌ | file d'attente, queue | n | A2 | ṭābūr | طَوَابِيرُ | وَقَفَ النَّاسُ فِي طَابُورٍ طَوِيلٍ. | Les gens ont fait la queue dans une longue file.
+3756 | achats | عَرَبَةُ تَسَوُّقٍ | caddie, chariot | n | A2 | ʿarabat tasawwuq | عَرَبَاتُ تَسَوُّقٍ | أَدْفَعُ عَرَبَةَ التَّسَوُّقِ بَيْنَ الرُّفُوفِ. | Je pousse le caddie entre les rayons.
+3757 | achats | عَلَامَةٌ تِجَارِيَّةٌ | marque (commerciale) | n | A2 | ʿalāma tijāriyya | عَلَامَاتٌ تِجَارِيَّةٌ | هٰذِهِ عَلَامَةٌ تِجَارِيَّةٌ مَشْهُورَةٌ. | C'est une marque célèbre.
+3761 | achats | عَبْرَ الْإِنْتَرْنِتِ | en ligne, par internet | expr | A2 | ʿabra al-intirnit | - | أَشْتَرِي الْكُتُبَ عَبْرَ الْإِنْتَرْنِتِ. | J'achète les livres en ligne.
+3774 | achats | مُسْتَعْمَلٌ | d'occasion, usagé | adj | A2 | mustaʿmal | مُسْتَعْمَلَةٌ · مُسْتَعْمَلُونَ | اِشْتَرَيْتُ دَرَّاجَةً مُسْتَعْمَلَةً. | J'ai acheté un vélo d'occasion.
+3803 | achats | تَقْسِيطٌ | paiement échelonné | n | A2 | taqsīṭ | - | اِشْتَرَى أَبِي السَّيَّارَةَ بِالتَّقْسِيطِ. | Mon père a acheté la voiture en plusieurs fois.
+3804 | achats | الدَّفْعُ بِالْبِطَاقَةِ | paiement par carte | expr | A2 | ad-dafʿ bil-biṭāqa | - | يُمْكِنُكَ الدَّفْعُ بِالْبِطَاقَةِ هُنَا. | Vous pouvez payer par carte ici.
+3810 | achats | الدَّفْعُ نَقْدًا | paiement en espèces | expr | A2 | ad-dafʿ naqdan | - | أُفَضِّلُ الدَّفْعَ نَقْدًا. | Je préfère payer en espèces.
+3809 | achats | قَائِمَةُ الْمُشْتَرَيَاتِ | liste de courses | n | A2 | qāʾimat al-mushtarayāt | - | كَتَبَتْ أُمِّي قَائِمَةَ الْمُشْتَرَيَاتِ. | Ma mère a écrit la liste de courses.
+3815 | achats | حَقِيبَةٌ قُمَاشِيَّةٌ | sac en tissu, cabas | n | A2 | ḥaqība qumāshiyya | حَقَائِبُ قُمَاشِيَّةٌ | أَحْمِلُ الْخُضْرَوَاتِ فِي حَقِيبَةٍ قُمَاشِيَّةٍ. | Je porte les légumes dans un sac en tissu.
+3820 | achats | مَتْجَرٌ كَبِيرٌ | grand magasin | n | A2 | matjar kabīr | مَتَاجِرُ كَبِيرَةٌ | أَشْتَرِي الْمَلَابِسَ مِنْ مَتْجَرٍ كَبِيرٍ. | J'achète les vêtements dans un grand magasin.
+3821 | achats | مَرْكَزٌ تِجَارِيٌّ | centre commercial | n | A2 | markaz tijārī | مَرَاكِزُ تِجَارِيَّةٌ | يَذْهَبُ النَّاسُ إِلَى الْمَرْكَزِ التِّجَارِيِّ فِي الْعُطْلَةِ. | Les gens vont au centre commercial pendant les vacances.
+3822 | achats | مَوَاعِيدُ الْعَمَلِ | heures d'ouverture | n | A2 | mawāʿīd al-ʿamal | - | مَا هِيَ مَوَاعِيدُ الْعَمَلِ فِي الْمَتْجَرِ؟ | Quelles sont les heures d'ouverture du magasin ?
+3867 | achats | مَوْعِدُ الْإِغْلَاقِ | heure de fermeture | n | A2 | mawʿid al-ighlāq | مَوَاعِيدُ الْإِغْلَاقِ | مَوْعِدُ الْإِغْلَاقِ فِي الْعَاشِرَةِ لَيْلًا. | La fermeture est à dix heures du soir.
+3823 | achats | عَرْضٌ خَاصٌّ | offre spéciale | n | A2 | ʿarḍ khāṣṣ | عُرُوضٌ خَاصَّةٌ | يَنْتَهِي الْعَرْضُ الْخَاصُّ غَدًا. | L'offre spéciale se termine demain.
+3827 | achats | وَاجِهَةٌ | vitrine, devanture, façade | n | A2 | wājiha | وَاجِهَاتٌ | نَظَرْتُ إِلَى وَاجِهَةِ الْمَتْجَرِ الْجَمِيلَةِ. | J'ai regardé la belle vitrine du magasin.
+3830 | achats | مَحَلُّ هَدَايَا | boutique de cadeaux | n | A2 | maḥall hadāyā | - | اِشْتَرَيْتُ هَدِيَّةً لِأُخْتِي مِنْ مَحَلِّ هَدَايَا. | J'ai acheté un cadeau pour ma sœur dans une boutique de cadeaux.
+3833 | achats | مَتْجَرُ أَلْعَابٍ | magasin de jouets | n | A2 | matjar alʿāb | - | يُحِبُّ الطِّفْلُ الذَّهَابَ إِلَى مَتْجَرِ أَلْعَابٍ. | L'enfant aime aller dans un magasin de jouets.
+3834 | achats | مَتْجَرُ أَحْذِيَةٍ | magasin de chaussures | n | A2 | matjar aḥdhiya | - | يُوجَدُ مَتْجَرُ أَحْذِيَةٍ بِجَانِبِ الْمَدْرَسَةِ. | Il y a un magasin de chaussures à côté de l'école.
+3835 | achats | مَحَلُّ جَزَّارٍ | boucherie | n | A2 | maḥall jazzār | - | نَشْتَرِي اللَّحْمَ مِنْ مَحَلِّ الْجَزَّارِ. | Nous achetons la viande à la boucherie.
+3838 | achats | كِيسُ التَّسَوُّقِ | sac de courses | n | A2 | kīs at-tasawwuq | أَكْيَاسُ التَّسَوُّقِ | حَمَلْتُ كِيسَ التَّسَوُّقِ الثَّقِيلَ. | J'ai porté le lourd sac de courses.
+3843 | achats | تَوْصِيلٌ مَجَّانِيٌّ | livraison gratuite | n | A2 | tawṣīl majjānī | - | يُقَدِّمُ الْمَتْجَرُ تَوْصِيلًا مَجَّانِيًّا. | Le magasin propose la livraison gratuite.
+3898 | achats | تَوْصِيلٌ إِلَى الْمَنْزِلِ | livraison à domicile | n | A2 | tawṣīl ilā al-manzil | - | يُقَدِّمُ الْمَطْعَمُ تَوْصِيلًا إِلَى الْمَنْزِلِ. | Le restaurant propose la livraison à domicile.
+3915 | achats | إِيصَالٌ | reçu, ticket de caisse | n | A2 | īṣāl | إِيصَالَاتٌ | خُذِ الْإِيصَالَ مِنَ الْبَائِعِ. | Prends le reçu auprès du vendeur.
+3916 | achats | كِيسٌ وَرَقِيٌّ | sac en papier | n | A2 | kīs waraqī | أَكْيَاسٌ وَرَقِيَّةٌ | ضَعِ الْخُبْزَ فِي كِيسٍ وَرَقِيٍّ. | Mets le pain dans un sac en papier.
+3942 | achats | جِهَازُ الدَّفْعِ | terminal de paiement | n | A2 | jihāz ad-dafʿ | أَجْهِزَةُ الدَّفْعِ | ضَعْ بِطَاقَتَكَ فِي جِهَازِ الدَّفْعِ. | Mets ta carte dans le terminal de paiement.
+3949 | achats | أَنَا أَنْظُرُ فَقَطْ | je regarde seulement | expr | A2 | anā anẓuru faqaṭ | - | قُلْتُ لِلْبَائِعِ: أَنَا أَنْظُرُ فَقَطْ. | J'ai dit au vendeur : je regarde seulement.
+3950 | achats | اِحْتَفِظْ بِالْبَاقِي | gardez la monnaie | expr | A2 | iḥtafiẓ bil-bāqī | - | قَالَ الزَّبُونُ لِلسَّائِقِ: اِحْتَفِظْ بِالْبَاقِي. | Le client a dit au chauffeur : gardez la monnaie.
+3953 | achats | مُخَفَّضٌ | réduit, soldé | adj | A2 | mukhaffaḍ | مُخَفَّضَةٌ · مُخَفَّضُونَ | الْأَحْذِيَةُ مُخَفَّضَةٌ هٰذَا الْأُسْبُوعَ. | Les chaussures sont soldées cette semaine.
+3759 | achats | غُرْفَةُ الْقِيَاسِ | cabine d'essayage | n | B1 | ghurfat al-qiyās | غُرَفُ الْقِيَاسِ | أُجَرِّبُ الْقَمِيصَ فِي غُرْفَةِ الْقِيَاسِ. | J'essaie la chemise dans la cabine d'essayage.
+3760 | achats | بِطَاقَةُ السِّعْرِ | étiquette de prix | n | B1 | biṭāqat as-siʿr | - | لَمْ أَجِدْ بِطَاقَةَ السِّعْرِ عَلَى الْقَمِيصِ. | Je n'ai pas trouvé l'étiquette de prix sur la chemise.
+3765 | achats | بِطَاقَةُ هَدِيَّةٍ | carte cadeau | n | B1 | biṭāqat hadiyya | - | أَهْدَتْنِي أُخْتِي بِطَاقَةَ هَدِيَّةٍ لِلْمَكْتَبَةِ. | Ma sœur m'a offert une carte cadeau pour la librairie.
+3766 | achats | قَسِيمَةٌ | bon d'achat | n | B1 | qasīma | قَسَائِمُ | مَعِي قَسِيمَةٌ لِلشِّرَاءِ مِنَ الْمَتْجَرِ. | J'ai un bon d'achat pour ce magasin.
+3767 | achats | تَغْلِيفٌ | emballage, emballage cadeau | n | B1 | taghlīf | - | تَغْلِيفُ الْهَدِيَّةِ جَمِيلٌ جِدًّا. | L'emballage du cadeau est très joli.
+3768 | achats | بِطَاقَةُ الْوَلَاءِ | carte de fidélité | n | B1 | biṭāqat al-walāʾ | - | أَسْتَعْمِلُ بِطَاقَةَ الْوَلَاءِ فِي هٰذَا الْمَتْجَرِ. | J'utilise la carte de fidélité dans ce magasin.
+3769 | achats | قَسِيمَةُ تَخْفِيضٍ | bon de réduction, coupon | n | B1 | qasīmat takhfīḍ | قَسَائِمُ تَخْفِيضٍ | وَجَدْتُ قَسِيمَةَ تَخْفِيضٍ فِي الْجَرِيدَةِ. | J'ai trouvé un bon de réduction dans le journal.
+3772 | achats | غَيْرُ مُتَوَفِّرٍ | indisponible, en rupture de stock | expr | B1 | ghayr mutawaffir | - | هٰذَا الْحِذَاءُ غَيْرُ مُتَوَفِّرٍ فِي الْمَتْجَرِ. | Cette paire de chaussures n'est pas disponible dans le magasin.
+3775 | achats | خِدْمَةُ الْعُمَلَاءِ | service client | n | B1 | khidmat al-ʿumalāʾ | - | اِتَّصَلْتُ بِخِدْمَةِ الْعُمَلَاءِ لِأَشْكُوَ مِنَ الطَّلَبِ. | J'ai appelé le service client pour me plaindre de la commande.
+3871 | achats | خَطٌّ سَاخِنٌ | ligne d'assistance, hotline | n | B1 | khaṭṭ sākhin | خُطُوطٌ سَاخِنَةٌ | اِتَّصَلْتُ بِالْخَطِّ السَّاخِنِ لِلشَّرِكَةِ. | J'ai appelé la ligne d'assistance de l'entreprise.
+3777 | achats | تَشْكِيلَةٌ | gamme, assortiment | n | B1 | tashkīla | تَشْكِيلَاتٌ | فِي الْمَتْجَرِ تَشْكِيلَةٌ وَاسِعَةٌ مِنَ الْأَحْذِيَةِ. | Le magasin propose une large gamme de chaussures.
+3781 | adjectifs | كَلَاسِيكِيٌّ | classique | adj | B1 | kalāsīkī | كَلَاسِيكِيَّةٌ · كَلَاسِيكِيُّونَ | أُحِبُّ الْأَحْذِيَةَ الْكَلَاسِيكِيَّةَ. | J'aime les chaussures classiques.
+3791 | travail | مَسَحَ ضَوْئِيًّا | scanner | expr | B1 | masaḥa ḍawʾiyyan | - | مَسَحَ الْمُوَظَّفُ الْوَرَقَةَ ضَوْئِيًّا. | L'employé a scanné la feuille.
+3805 | achats | وَرَقُ التَّغْلِيفِ | papier cadeau | n | B1 | waraq at-taghlīf | - | اِشْتَرَيْتُ وَرَقَ التَّغْلِيفِ لِلْهَدِيَّةِ. | J'ai acheté du papier cadeau pour le cadeau.
+3807 | achats | تَسَوُّقٌ عَبْرَ الْإِنْتَرْنِتِ | achats en ligne | n | B1 | tasawwuq ʿabra al-intirnit | - | التَّسَوُّقُ عَبْرَ الْإِنْتَرْنِتِ مُرِيحٌ. | Les achats en ligne sont pratiques.
+3816 | achats | قَائِمَةُ الْأَسْعَارِ | liste des prix | n | B1 | qāʾimat al-asʿār | - | اِطَّلَعْتُ عَلَى قَائِمَةِ الْأَسْعَارِ. | J'ai consulté la liste des prix.
+3825 | achats | نَفِدَ | s'épuiser, être épuisé | v | B1 | nafida | يَنْفَدُ · نَفَادٌ | نَفِدَتِ الْكُتُبُ مِنَ الْمَتْجَرِ. | Les livres sont épuisés dans le magasin.
+3831 | metiers | بَائِعُ الصُّحُفِ | marchand de journaux | n | B1 | bāʾiʿ aṣ-ṣuḥuf | - | يَقِفُ بَائِعُ الصُّحُفِ عِنْدَ الْمَحَطَّةِ. | Le marchand de journaux se tient près de la gare.
+3845 | achats | رَقْمُ التَّتَبُّعِ | numéro de suivi | n | B1 | raqm at-tatabbuʿ | - | أَرْسَلَ الْمَتْجَرُ رَقْمَ التَّتَبُّعِ. | Le magasin a envoyé le numéro de suivi.
+3864 | achats | قَائِمَةُ الرَّغَبَاتِ | liste d'envies | n | B1 | qāʾimat ar-raghabāt | - | أَضَفْتُ الْكِتَابَ إِلَى قَائِمَةِ الرَّغَبَاتِ. | J'ai ajouté le livre à ma liste d'envies.
+3874 | achats | قَيَّمَ | évaluer, noter | v | B1 | qayyama | يُقَيِّمُ · تَقْيِيمٌ | قَيَّمَ الزَّبُونُ الْخِدْمَةَ بِخَمْسَةِ نُجُومٍ. | Le client a noté le service cinq étoiles.
+3878 | achats | صَلَاحِيَّةٌ | validité, péremption (d'un produit) | n | B1 | ṣalāḥiyya | - | اِنْتَهَتْ صَلَاحِيَّةُ الْحَلِيبِ أَمْسِ. | Le lait a dépassé sa date limite hier.
+3879 | achats | تَارِيخُ اِنْتِهَاءِ الصَّلَاحِيَّةِ | date d'expiration | n | B1 | tārīkh intihāʾ aṣ-ṣalāḥiyya | - | اُنْظُرْ إِلَى تَارِيخِ اِنْتِهَاءِ الصَّلَاحِيَّةِ قَبْلَ الشِّرَاءِ. | Regarde la date d'expiration avant d'acheter.
+3899 | achats | رُسُومُ التَّوْصِيلِ | frais de livraison | n | B1 | rusūm at-tawṣīl | - | رُسُومُ التَّوْصِيلِ غَالِيَةٌ هٰذِهِ الْمَرَّةَ. | Les frais de livraison sont élevés cette fois.
+3902 | achats | رَمْزُ الْخَصْمِ | code promo | n | B1 | ramz al-khaṣm | - | أَدْخَلْتُ رَمْزَ الْخَصْمِ فِي الْمَوْقِعِ. | J'ai saisi le code promo sur le site.
+3903 | achats | تَقْيِيمُ الْعُمَلَاءِ | avis client | n | B1 | taqyīm al-ʿumalāʾ | - | أَقْرَأُ تَقْيِيمَ الْعُمَلَاءِ قَبْلَ الشِّرَاءِ. | Je lis les avis clients avant d'acheter.
+3922 | achats | سُوقٌ مُغَطًّى | marché couvert | n | B1 | sūq mughaṭṭā | أَسْوَاقٌ مُغَطَّاةٌ | نَشْتَرِي الْخُضْرَوَاتِ مِنَ السُّوقِ الْمُغَطَّى. | Nous achetons les légumes au marché couvert.
+3925 | achats | كُشْكٌ | kiosque | n | B1 | kushk | أَكْشَاكٌ | اِشْتَرَيْتُ جَرِيدَةً مِنَ الْكُشْكِ. | J'ai acheté un journal au kiosque.
+3931 | achats | مَحَلُّ مَلَابِسَ مُسْتَعْمَلَةٍ | friperie | n | B1 | maḥall malābis mustaʿmala | - | وَجَدْتُ الْمِعْطَفَ فِي مَحَلِّ مَلَابِسَ مُسْتَعْمَلَةٍ. | J'ai trouvé le manteau dans une friperie.
+3932 | achats | نِقَاطُ الْوَلَاءِ | points de fidélité | n | B1 | niqāṭ al-walāʾ | - | جَمَعْتُ نِقَاطَ الْوَلَاءِ هٰذِهِ السَّنَةَ. | J'ai accumulé des points de fidélité cette année.
+3935 | achats | دَلِيلُ الْمُسْتَخْدِمِ | guide d'utilisation | n | B1 | dalīl al-mustakhdim | - | اِقْرَأْ دَلِيلَ الْمُسْتَخْدِمِ قَبْلَ التَّشْغِيلِ. | Lis le guide d'utilisation avant la mise en marche.
+3936 | achats | تَعْلِيمَاتُ التَّرْكِيبِ | notice de montage | n | B1 | taʿlīmāt at-tarkīb | - | تَعْلِيمَاتُ التَّرْكِيبِ مَوْجُودَةٌ فِي الْعُلْبَةِ. | La notice de montage est dans la boîte.
+3937 | achats | قِطْعَةُ غِيَارٍ | pièce de rechange | n | B1 | qiṭʿat ghiyār | قِطَعُ غِيَارٍ | يَحْتَاجُ الْمُحَرِّكُ إِلَى قِطْعَةِ غِيَارٍ جَدِيدَةٍ. | Le moteur a besoin d'une pièce de rechange neuve.
+3938 | achats | مُنْخَفِضُ التَّكْلِفَةِ | à bas coût | adj | B1 | munkhafiḍ at-taklifa | - | هٰذِهِ شَرِكَةُ طَيَرَانٍ مُنْخَفِضَةُ التَّكْلِفَةِ. | C'est une compagnie aérienne à bas coût.
+3945 | achats | كِيسٌ قَابِلٌ لِإِعَادَةِ الِاسْتِعْمَالِ | sac réutilisable | n | B1 | kīs qābil li-iʿādat al-istiʿmāl | - | أَحْمِلُ كِيسًا قَابِلًا لِإِعَادَةِ الِاسْتِعْمَالِ إِلَى السُّوقِ. | J'emporte un sac réutilisable au marché.
+3764 | achats | سِيَاسَةُ الْإِرْجَاعِ | politique de retour | n | B2 | siyāsat al-irjāʿ | - | تَسْمَحُ سِيَاسَةُ الْإِرْجَاعِ بِإِعَادَةِ السِّلْعَةِ خِلَالَ أُسْبُوعٍ. | La politique de retour permet de rendre l'article dans la semaine.
+3771 | achats | غَيْرُ نَقْدِيٍّ | sans espèces | adj | B2 | ghayr naqdī | - | أَصْبَحَ الدَّفْعُ غَيْرَ نَقْدِيٍّ فِي مُعْظَمِ الْمَتَاجِرِ. | Le paiement est devenu sans espèces dans la plupart des magasins.
+3776 | achats | كُتَيِّبٌ | brochure, livret | n | B2 | kutayyib | كُتَيِّبَاتٌ | أَخَذْتُ كُتَيِّبًا عَنِ الْمَعْرِضِ. | J'ai pris une brochure sur l'exposition.
+3802 | achats | رُسُومُ الشَّحْنِ | frais de port | n | B2 | rusūm ash-shaḥn | - | رُسُومُ الشَّحْنِ مَدْفُوعَةٌ مُسْبَقًا. | Les frais de port sont payés d'avance.
+3811 | achats | اِسْتِرْدَادٌ نَقْدِيٌّ | remise en argent, cashback | n | B2 | istirdād naqdī | - | يَمْنَحُنِي الْبَنْكُ اِسْتِرْدَادًا نَقْدِيًّا عَلَى مُشْتَرَيَاتِي. | La banque me rend de l'argent sur mes achats.
+3818 | achats | بَقَّالٌ | épicier | n | B2 | baqqāl | بَقَّالُونَ | اِشْتَرَيْتُ الْأُرْزَ مِنَ الْبَقَّالِ. | J'ai acheté le riz chez l'épicier.
+3840 | achats | قِسْطٌ | mensualité, échéance | n | B2 | qisṭ | أَقْسَاطٌ | أَدْفَعُ قِسْطَ السَّيَّارَةِ كُلَّ شَهْرٍ. | Je paie l'échéance de la voiture chaque mois.
+3848 | achats | مُغَلَّفٌ | emballé, enveloppé | adj | B2 | mughallaf | مُغَلَّفَةٌ · مُغَلَّفُونَ | الْهَدِيَّةُ مُغَلَّفَةٌ بِوَرَقٍ أَحْمَرَ. | Le cadeau est emballé dans du papier rouge.
+3875 | achats | مُقَارَنَةُ الْأَسْعَارِ | comparaison des prix | n | B2 | muqāranat al-asʿār | - | مُقَارَنَةُ الْأَسْعَارِ تُوَفِّرُ الْمَالَ. | Comparer les prix fait économiser de l'argent.
+3876 | achats | نِطَاقُ الْأَسْعَارِ | gamme de prix | n | B2 | niṭāq al-asʿār | - | نِطَاقُ الْأَسْعَارِ هُنَا وَاسِعٌ. | La gamme de prix ici est étendue.
+3869 | vetements | تَعْدِيلُ الْمَلَابِسِ | retouche de vêtements | n | B2 | taʿdīl al-malābis | - | طَلَبْتُ تَعْدِيلَ الْمَلَابِسِ عِنْدَ الْخَيَّاطِ. | J'ai demandé une retouche au tailleur.
+3884 | achats | زَايَدَ | enchérir | v | B2 | zāyada | يُزَايِدُ · مُزَايَدَةٌ | زَايَدَ الرَّجُلُ عَلَى اللَّوْحَةِ. | L'homme a enchéri sur le tableau.
+3885 | achats | مَزَادٌ | vente aux enchères | n | B2 | mazād | مَزَادَاتٌ | بِيعَتِ اللَّوْحَةُ فِي مَزَادٍ عَلَنِيٍّ. | Le tableau a été vendu aux enchères publiques.
+3886 | achats | كَرْتُونٌ | carton | n | B2 | kartūn | - | وَضَعْتُ الْكُتُبَ فِي صُنْدُوقٍ مِنَ الْكَرْتُونِ. | J'ai mis les livres dans une boîte en carton.
+3890 | achats | صَالَةُ الْعَرْضِ | salle d'exposition | n | B2 | ṣālat al-ʿarḍ | صَالَاتُ الْعَرْضِ | شَاهَدْنَا السَّيَّارَاتِ فِي صَالَةِ الْعَرْضِ. | Nous avons vu les voitures dans la salle d'exposition.
+3896 | achats | مَوْعِدُ التَّسْلِيمِ | date de livraison | n | B2 | mawʿid at-taslīm | مَوَاعِيدُ التَّسْلِيمِ | حَدَّدْنَا مَوْعِدَ التَّسْلِيمِ يَوْمَ الْخَمِيسِ. | Nous avons fixé la livraison au jeudi.
+3912 | achats | سُوقٌ خَيْرِيٌّ | vente de charité | n | B2 | sūq khayrī | أَسْوَاقٌ خَيْرِيَّةٌ | أَقَامَتِ الْمَدْرَسَةُ سُوقًا خَيْرِيًّا. | L'école a organisé une vente de charité.
+3919 | achats | ضَمَانُ اِسْتِرْدَادِ الْمَالِ | garantie de remboursement (satisfait ou remboursé) | n | B2 | ḍamān istirdād al-māl | - | يُقَدِّمُ الْمَتْجَرُ ضَمَانَ اِسْتِرْدَادِ الْمَالِ. | Le magasin offre la garantie satisfait ou remboursé.
+3926 | medias | بَرِيدٌ مُسَجَّلٌ | envoi recommandé | n | B2 | barīd musajjal | - | أَرْسَلْتُ الْوَثِيقَةَ بِبَرِيدٍ مُسَجَّلٍ. | J'ai envoyé le document en recommandé.
+3940 | achats | مِنْ بَابٍ إِلَى بَابٍ | de porte à porte | expr | B2 | min bāb ilā bāb | - | يَبِيعُ الرَّجُلُ الْكُتُبَ مِنْ بَابٍ إِلَى بَابٍ. | L'homme vend des livres de porte à porte.
+3787 | achats | بَذَّرَ | dilapider, gaspiller | v | C1 | badhdhara | يُبَذِّرُ · تَبْذِيرٌ | بَذَّرَ الشَّابُّ مَالَ أَبِيهِ. | Le jeune homme a dilapidé l'argent de son père.
+3793 | achats | طَلَبٌ مُسْبَقٌ | précommande | n | C1 | ṭalab musbaq | - | قُمْتُ بِطَلَبٍ مُسْبَقٍ لِلْكِتَابِ الْجَدِيدِ. | J'ai précommandé le nouveau livre.
+3799 | achats | تَخْفِيضُ الْأَسْعَارِ | baisse de prix | n | C1 | takhfīḍ al-asʿār | - | أَعْلَنَ الْمَتْجَرُ تَخْفِيضَ الْأَسْعَارِ. | Le magasin a annoncé une baisse des prix.
+3852 | economie | تَجْزِئَةٌ | vente au détail | n | C1 | tajziʾa | - | يَعْمَلُ أَخِي فِي تِجَارَةِ التَّجْزِئَةِ. | Mon frère travaille dans le commerce de détail.
+3877 | achats | شِرَاءٌ بِالْجُمْلَةِ | achat en gros | n | C1 | shirāʾ bil-jumla | - | الشِّرَاءُ بِالْجُمْلَةِ أَرْخَصُ. | L'achat en gros est moins cher.
+3888 | achats | تَرْوِيجِيٌّ | promotionnel | adj | C1 | tarwījī | تَرْوِيجِيَّةٌ · تَرْوِيجِيُّونَ | أَطْلَقَتِ الشَّرِكَةُ حَمْلَةً تَرْوِيجِيَّةً. | L'entreprise a lancé une campagne promotionnelle.
+3907 | achats | قِيرَاطٌ | carat | n | C1 | qīrāṭ | قَرَارِيطُ | الذَّهَبُ الْخَالِصُ أَرْبَعَةٌ وَعِشْرُونَ قِيرَاطًا. | L'or pur fait vingt-quatre carats.
+3889 | achats | إِعَادَةُ الْبَيْعِ | revente | n | C2 | iʿādat al-bayʿ | - | يَرْبَحُ التَّاجِرُ مِنْ إِعَادَةِ الْبَيْعِ. | Le commerçant gagne de l'argent grâce à la revente.
+4001 | achats | بِطَاقَةُ الِائْتِمَانِ | carte de crédit | n | A2 | biṭāqat al-iʾtimān | - | دَفَعْتُ بِبِطَاقَةِ الِائْتِمَانِ فِي الْمَتْجَرِ. | J'ai payé avec ma carte de crédit dans le magasin.
+4117 | achats | سَنْتِيمٌ | centime | n | A2 | santīm | سَنْتِيمَاتٌ | يُكَلِّفُ الْقَلَمُ خَمْسِينَ سَنْتِيمًا. | Le stylo coûte cinquante centimes.
+3959 | achats | وَرَقَةٌ نَقْدِيَّةٌ | billet de banque | n | B1 | waraqa naqdiyya | أَوْرَاقٌ نَقْدِيَّةٌ | أَعْطَيْتُ الْبَائِعَ وَرَقَةً نَقْدِيَّةً. | J'ai donné un billet au vendeur.
+3961 | achats | اِسْتِرْدَادٌ | remboursement, récupération | n | B1 | istirdād | - | طَلَبْتُ اِسْتِرْدَادَ ثَمَنِ الْقَمِيصِ. | J'ai demandé le remboursement du prix de la chemise.
+3963 | economie | مُدَّخَرَاتٌ | économies | n | B1 | muddakharāt | - | عِنْدِي مُدَّخَرَاتٌ فِي الْبَنْكِ. | J'ai des économies à la banque.
+3965 | travail | عِلَاوَةٌ | prime, augmentation | n | B1 | ʿilāwa | عِلَاوَاتٌ | حَصَلَ الْمُوَظَّفُ عَلَى عِلَاوَةٍ فِي رَاتِبِهِ. | L'employé a obtenu une augmentation de salaire.
+3976 | achats | مَعْقُولٌ | raisonnable, abordable | adj | B1 | maʿqūl | مَعْقُولَةٌ · مَعْقُولُونَ | سِعْرُ الْكِتَابِ مَعْقُولٌ. | Le prix du livre est raisonnable.
+3998 | achats | اِشْتِرَاكٌ | abonnement | n | B1 | ishtirāk | اِشْتِرَاكَاتٌ | عِنْدِي اِشْتِرَاكٌ شَهْرِيٌّ فِي النَّادِي. | J'ai un abonnement mensuel au club.
+4011 | economie | مِلْيُونِيرٌ | millionnaire | n | B1 | milyūnīr | مِلْيُونِيرَاتٌ | أَصْبَحَ التَّاجِرُ مِلْيُونِيرًا. | Le commerçant est devenu millionnaire.
+4012 | economie | مُفْلِسٌ | fauché, failli | adj | B1 | muflis | مُفْلِسَةٌ · مُفْلِسُونَ | أَنَا مُفْلِسٌ فِي آخِرِ الشَّهْرِ. | Je suis fauché en fin de mois.
+4017 | achats | عُضْوِيٌّ | biologique | adj | B1 | ʿuḍwī | عُضْوِيَّةٌ · عُضْوِيُّونَ | نَشْتَرِي فَوَاكِهَ عُضْوِيَّةً مِنَ الْمَزْرَعَةِ. | Nous achetons des fruits bio à la ferme.
+4093 | achats | مُرْتَجَعٌ | article retourné, marchandise retournée | n | B1 | murtajaʿ | مُرْتَجَعَاتٌ | تُعِيدُ الشَّرِكَةُ ثَمَنَ كُلِّ مُرْتَجَعٍ. | L'entreprise rembourse le prix de chaque article retourné.
+4081 | achats | مَتْجَرُ تَخْفِيضَاتٍ | magasin discount | n | B1 | matjar takhfīḍāt | - | أَشْتَرِي الْمَلَابِسَ مِنْ مَتْجَرِ تَخْفِيضَاتٍ. | J'achète les vêtements dans un magasin discount.
+4023 | achats | مَتْجَرٌ خَيْرِيٌّ | boutique solidaire | n | B1 | matjar khayrī | مَتَاجِرُ خَيْرِيَّةٌ | تَبَرَّعْتُ بِالْكُتُبِ لِمَتْجَرٍ خَيْرِيٍّ. | J'ai donné les livres à une boutique solidaire.
+3960 | economie | ضَرِيبَةُ الْقِيمَةِ الْمُضَافَةِ | taxe sur la valeur ajoutée (TVA) | n | B2 | ḍarībat al-qīma al-muḍāfa | - | تُضَافُ ضَرِيبَةُ الْقِيمَةِ الْمُضَافَةِ إِلَى السِّعْرِ. | La TVA s'ajoute au prix.
+3962 | economie | نُدْرَةٌ | pénurie, rareté | n | B2 | nudra | - | هُنَاكَ نُدْرَةٌ فِي الْمَاءِ هٰذِهِ السَّنَةَ. | Il y a une pénurie d'eau cette année.
+3966 | travail | تَقَاعُدٌ | retraite | n | B2 | taqāʿud | - | خَرَجَ أَبِي إِلَى التَّقَاعُدِ مُنْذُ سَنَتَيْنِ. | Mon père est parti à la retraite il y a deux ans.
+3968 | economie | سِعْرُ الصَّرْفِ | taux de change | n | B2 | siʿr aṣ-ṣarf | - | سِعْرُ الصَّرْفِ يَتَغَيَّرُ كُلَّ يَوْمٍ. | Le taux de change varie chaque jour.
+3969 | economie | سِعْرُ الْفَائِدَةِ | taux d'intérêt | n | B2 | siʿr al-fāʾida | - | رَفَعَ الْبَنْكُ سِعْرَ الْفَائِدَةِ. | La banque a relevé le taux d'intérêt.
+3972 | economie | خَفَّضَ التَّكَالِيفَ | réduire les coûts | expr | B2 | khaffaḍa at-takālīf | - | خَفَّضَتِ الشَّرِكَةُ التَّكَالِيفَ هٰذِهِ السَّنَةَ. | L'entreprise a réduit ses coûts cette année.
+3979 | adjectifs | عَدِيمُ الْقِيمَةِ | sans valeur | adj | B2 | ʿadīm al-qīma | - | الشَّيْكُ عَدِيمُ الْقِيمَةِ بِلَا تَوْقِيعٍ. | Le chèque n'a aucune valeur sans signature.
+3995 | caractere | مُبَذِّرٌ | gaspilleur, prodigue | adj | B2 | mubadhdhir | مُبَذِّرَةٌ · مُبَذِّرُونَ | لَا تَكُنْ مُبَذِّرًا فِي الطَّعَامِ. | Ne sois pas gaspilleur avec la nourriture.
+3996 | caractere | مُقْتَصِدٌ | économe | adj | B2 | muqtaṣid | مُقْتَصِدَةٌ · مُقْتَصِدُونَ | جَدِّي رَجُلٌ مُقْتَصِدٌ فِي مَصْرُوفِهِ. | Mon grand-père est économe dans ses dépenses.
+4000 | economie | اِئْتِمَانٌ | crédit (bancaire) | n | B2 | iʾtimān | - | يَمْنَحُ الْبَنْكُ اِئْتِمَانًا لِلشَّرِكَاتِ. | La banque accorde du crédit aux entreprises.
+4005 | economie | التِّجَارَةُ الْعَادِلَةُ | commerce équitable | n | B2 | at-tijāra al-ʿādila | - | نَدْعَمُ التِّجَارَةَ الْعَادِلَةَ بِشِرَاءِ الْقَهْوَةِ مِنَ الْمُزَارِعِينَ. | Nous soutenons le commerce équitable en achetant le café aux agriculteurs.
+4009 | achats | مِيزَانِيَّةُ الْأُسْرَةِ | budget du ménage | n | B2 | mīzāniyyat al-usra | - | نُرَاجِعُ مِيزَانِيَّةَ الْأُسْرَةِ كُلَّ شَهْرٍ. | Nous révisons le budget du ménage chaque mois.
+4025 | achats | رَسْمُ الْعُضْوِيَّةِ | cotisation | n | B2 | rasm al-ʿuḍwiyya | رُسُومُ الْعُضْوِيَّةِ | دَفَعْتُ رَسْمَ الْعُضْوِيَّةِ لِلنَّادِي. | J'ai payé la cotisation du club.
+4027 | achats | عَادَاتُ الشِّرَاءِ | habitudes d'achat | n | B2 | ʿādāt ash-shirāʾ | - | عَادَاتُ الشِّرَاءِ تَتَغَيَّرُ مَعَ الزَّمَنِ. | Les habitudes d'achat changent avec le temps.
+4029 | expressions | لَا غِنَى عَنْهُ | indispensable | expr | B2 | lā ghinā ʿanhu | - | الْمَاءُ لَا غِنَى عَنْهُ لِلْحَيَاةِ. | L'eau est indispensable à la vie.
+4034 | achats | مُجْتَمَعٌ اِسْتِهْلَاكِيٌّ | société de consommation | n | B2 | mujtamaʿ istihlākī | - | نَعِيشُ فِي مُجْتَمَعٍ اِسْتِهْلَاكِيٍّ. | Nous vivons dans une société de consommation.
+4037 | medias | الْجُمْهُورُ الْمُسْتَهْدَفُ | public cible | n | B2 | al-jumhūr al-mustahdaf | - | تُحَدِّدُ الشَّرِكَةُ الْجُمْهُورَ الْمُسْتَهْدَفَ قَبْلَ الْإِعْلَانِ. | L'entreprise définit le public cible avant la publicité.
+4058 | achats | مُنْتَجَاتٌ مَحَلِّيَّةٌ | produits locaux | n | B2 | muntajāt maḥalliyya | - | أُفَضِّلُ الْمُنْتَجَاتِ الْمَحَلِّيَّةَ. | Je préfère les produits locaux.
+4067 | achats | بِضَاعَةٌ مَعِيبَةٌ | marchandise défectueuse | n | B2 | biḍāʿa maʿība | بَضَائِعُ مَعِيبَةٌ | أَعَدْتُ الْبِضَاعَةَ الْمَعِيبَةَ إِلَى الْمَتْجَرِ. | J'ai rapporté la marchandise défectueuse au magasin.
+4071 | achats | خِدْمَةُ مَا بَعْدَ الْبَيْعِ | service après-vente | n | B2 | khidmat mā baʿd al-bayʿ | - | يَضْمَنُ الْمَتْجَرُ خِدْمَةَ مَا بَعْدَ الْبَيْعِ. | Le magasin garantit le service après-vente.
+4072 | achats | رِضَا الْعُمَلَاءِ | satisfaction client | n | B2 | riḍā al-ʿumalāʾ | - | رِضَا الْعُمَلَاءِ هَدَفُ الشَّرِكَةِ. | La satisfaction des clients est le but de l'entreprise.
+4076 | achats | رُسُومٌ خَفِيَّةٌ | frais cachés | n | B2 | rusūm khafiyya | - | لَا أُحِبُّ الرُّسُومَ الْخَفِيَّةَ فِي الْفَاتُورَةِ. | Je n'aime pas les frais cachés sur la facture.
+4077 | economie | ضَرِيبَةُ الْمَبِيعَاتِ | taxe sur les ventes | n | B2 | ḍarībat al-mabīʿāt | - | تُضَافُ ضَرِيبَةُ الْمَبِيعَاتِ عِنْدَ الدَّفْعِ. | La taxe sur les ventes s'ajoute au moment du paiement.
+4084 | achats | بَرْنَامَجُ الْوَلَاءِ | programme de fidélité | n | B2 | barnāmaj al-walāʾ | بَرَامِجُ الْوَلَاءِ | اِنْضَمَمْتُ إِلَى بَرْنَامَجِ الْوَلَاءِ فِي الْمَتْجَرِ. | J'ai rejoint le programme de fidélité du magasin.
+4085 | medias | إِعْلَانَاتٌ مُوَجَّهَةٌ | publicités ciblées | n | B2 | iʿlānāt muwajjaha | - | تَظْهَرُ لِي إِعْلَانَاتٌ مُوَجَّهَةٌ عَلَى الْهَاتِفِ. | Des publicités ciblées s'affichent sur mon téléphone.
+4087 | medias | بَيَانَاتٌ شَخْصِيَّةٌ | données personnelles | n | B2 | bayānāt shakhṣiyya | - | يَجِبُ حِمَايَةُ الْبَيَانَاتِ الشَّخْصِيَّةِ. | Il faut protéger les données personnelles.
+4090 | economie | التِّجَارَةُ الْإِلِكْتْرُونِيَّةُ | commerce électronique | n | B2 | at-tijāra al-iliktrūniyya | - | نَمَتِ التِّجَارَةُ الْإِلِكْتْرُونِيَّةُ بِسُرْعَةٍ. | Le commerce électronique s'est développé rapidement.
+4095 | achats | الْمَوْضَةُ السَّرِيعَةُ | mode jetable (fast fashion) | n | B2 | al-mawḍa as-sarīʿa | - | الْمَوْضَةُ السَّرِيعَةُ تُلَوِّثُ الْبِيئَةَ. | La mode jetable pollue l'environnement.
+4098 | societe | عَمَالَةُ الْأَطْفَالِ | travail des enfants | n | B2 | ʿamālat al-aṭfāl | - | تَمْنَعُ الْقَوَانِينُ عَمَالَةَ الْأَطْفَالِ. | Les lois interdisent le travail des enfants.
+4101 | economie | خَطُّ التَّجْمِيعِ | chaîne de montage | n | B2 | khaṭṭ at-tajmīʿ | خُطُوطُ التَّجْمِيعِ | يَعْمَلُ الْعُمَّالُ عَلَى خَطِّ التَّجْمِيعِ. | Les ouvriers travaillent sur la chaîne de montage.
+4103 | economie | الشَّرِكَاتُ الْكُبْرَى | grandes entreprises | n | B2 | ash-sharikāt al-kubrā | - | تُنَافِسُ الشَّرِكَاتُ الْكُبْرَى الْمَتَاجِرَ الصَّغِيرَةَ. | Les grandes entreprises concurrencent les petits commerces.
+4109 | achats | سِلَعٌ أَسَاسِيَّةٌ | produits de première nécessité | n | B2 | silaʿ asāsiyya | - | تَشْمَلُ السِّلَعُ الْأَسَاسِيَّةُ الْخُبْزَ وَالْمَاءَ. | Les produits de première nécessité comprennent le pain et l'eau.
+4110 | achats | غَيْرُ ضَرُورِيٍّ | non essentiel | adj | B2 | ghayr ḍarūrī | - | هٰذَا الشِّرَاءُ غَيْرُ ضَرُورِيٍّ. | Cet achat n'est pas nécessaire.
+4111 | achats | الْحَاجَاتُ الْأَسَاسِيَّةُ | besoins fondamentaux | n | B2 | al-ḥājāt al-asāsiyya | - | يَحْتَاجُ كُلُّ إِنْسَانٍ إِلَى تَلْبِيَةِ الْحَاجَاتِ الْأَسَاسِيَّةِ. | Tout être humain a besoin de satisfaire ses besoins fondamentaux.
+4119 | economie | مُعْدَمٌ | démuni, sans le sou | adj | B2 | muʿdam | مُعْدَمَةٌ · مُعْدَمُونَ | سَاعَدْنَا رَجُلًا مُعْدَمًا فِي الشَّارِعِ. | Nous avons aidé un homme démuni dans la rue.
+4121 | metiers | أَمِينُ الصُّنْدُوقِ | guichetier, caissier | n | B2 | amīn aṣ-ṣundūq | أُمَنَاءُ الصُّنْدُوقِ | سَلَّمْتُ النُّقُودَ إِلَى أَمِينِ الصُّنْدُوقِ. | J'ai remis l'argent au caissier.
+3967 | economie | أَرْبَاحٌ مُوَزَّعَةٌ | dividendes | n | C1 | arbāḥ muwazzaʿa | - | تَدْفَعُ الشَّرِكَةُ أَرْبَاحًا مُوَزَّعَةً لِلْمُسَاهِمِينَ. | L'entreprise verse des dividendes aux actionnaires.
+3985 | economie | تَخَلَّفَ عَنِ السَّدَادِ | faire défaut, ne pas rembourser | expr | C1 | takhallafa ʿani as-sadād | - | تَخَلَّفَ الْمَدِينُ عَنِ السَّدَادِ. | Le débiteur n'a pas remboursé.
+3989 | economie | ضَرِيبِيٌّ | fiscal | adj | C1 | ḍarībī | ضَرِيبِيَّةٌ · ضَرِيبِيُّونَ | أَعْلَنَتِ الدَّوْلَةُ إِصْلَاحًا ضَرِيبِيًّا. | L'État a annoncé une réforme fiscale.
+4004 | achats | النَّزْعَةُ الِاسْتِهْلَاكِيَّةُ | consumérisme | n | C1 | an-nazʿa al-istihlākiyya | - | تَنْتَقِدُ الْمَقَالَةُ النَّزْعَةَ الِاسْتِهْلَاكِيَّةَ. | L'article critique le consumérisme.
+4014 | droit | حُقُوقُ الْمُسْتَهْلِكِ | droits du consommateur | n | C1 | ḥuqūq al-mustahlik | - | تَحْمِي الْقَوَانِينُ حُقُوقَ الْمُسْتَهْلِكِ. | Les lois protègent les droits du consommateur.
+4021 | economie | حَرْبُ الْأَسْعَارِ | guerre des prix | n | C1 | ḥarb al-asʿār | - | اِشْتَعَلَتْ حَرْبُ الْأَسْعَارِ بَيْنَ الْمَتَاجِرِ. | Une guerre des prix a éclaté entre les magasins.
+4030 | achats | وَلَاءُ الْعُمَلَاءِ | fidélité des clients | n | C1 | walāʾ al-ʿumalāʾ | - | تَسْعَى الشَّرِكَةُ إِلَى كَسْبِ وَلَاءِ الْعُمَلَاءِ. | L'entreprise cherche à gagner la fidélité de ses clients.
+4040 | achats | رَمْزُ الْمَكَانَةِ الِاجْتِمَاعِيَّةِ | symbole de statut social | n | C1 | ramz al-makāna al-ijtimāʿiyya | - | السَّيَّارَةُ الْفَاخِرَةُ رَمْزُ الْمَكَانَةِ الِاجْتِمَاعِيَّةِ عِنْدَ بَعْضِهِمْ. | La voiture de luxe est un symbole de statut pour certains.
+4044 | economie | الِاقْتِصَادُ التَّشَارُكِيُّ | économie collaborative | n | C1 | al-iqtiṣād at-tashārukī | - | يَعْتَمِدُ الِاقْتِصَادُ التَّشَارُكِيُّ عَلَى تَبَادُلِ الْخِدْمَاتِ. | L'économie collaborative repose sur l'échange de services.
+4049 | economie | تَقْلِيصُ النَّفَقَاتِ | réduction des dépenses, coupes budgétaires | n | C1 | taqlīṣ an-nafaqāt | - | قَرَّرَتِ الْحُكُومَةُ تَقْلِيصَ النَّفَقَاتِ. | Le gouvernement a décidé de réduire les dépenses.
+4053 | achats | الشِّرَاءُ الْقَهْرِيُّ | achats compulsifs | n | C1 | ash-shirāʾ al-qahrī | - | الشِّرَاءُ الْقَهْرِيُّ عَادَةٌ سَيِّئَةٌ. | L'achat compulsif est une mauvaise habitude.
+4063 | droit | حِمَايَةُ الْمُسْتَهْلِكِ | protection des consommateurs | n | C1 | ḥimāyat al-mustahlik | - | تُشْرِفُ الدَّوْلَةُ عَلَى حِمَايَةِ الْمُسْتَهْلِكِ. | L'État veille à la protection des consommateurs.
+4070 | achats | ضَمَانٌ مُمَدَّدٌ | extension de garantie | n | C1 | ḍamān mumaddad | - | اِشْتَرَيْتُ ضَمَانًا مُمَدَّدًا لِلثَّلَّاجَةِ. | J'ai acheté une extension de garantie pour le réfrigérateur.
+4075 | medias | إِعْلَانٌ مُضَلِّلٌ | publicité mensongère | n | C1 | iʿlān muḍallil | إِعْلَانَاتٌ مُضَلِّلَةٌ | يُعَاقِبُ الْقَانُونُ عَلَى الْإِعْلَانِ الْمُضَلِّلِ. | La loi punit la publicité mensongère.
+4088 | sciences | تَنْقِيبُ الْبَيَانَاتِ | exploration de données | n | C1 | tanqīb al-bayānāt | - | يُسْتَخْدَمُ تَنْقِيبُ الْبَيَانَاتِ فِي التَّسْوِيقِ. | L'exploration de données est utilisée en marketing.
+4099 | economie | سِلْسِلَةُ التَّوْرِيدِ | chaîne d'approvisionnement | n | C1 | silsilat at-tawrīd | سَلَاسِلُ التَّوْرِيدِ | تَأَثَّرَتْ سِلْسِلَةُ التَّوْرِيدِ بِالْأَزْمَةِ. | La chaîne d'approvisionnement a été touchée par la crise.
+4105 | societe | الضَّغْطُ السِّيَاسِيُّ | lobbying, pression politique | n | C1 | aḍ-ḍaghṭ as-siyāsī | - | تُمَارِسُ الشَّرِكَاتُ الضَّغْطَ السِّيَاسِيَّ. | Les entreprises font du lobbying.
+4123 | achats | مَدْفُوعٌ مُسْبَقًا | prépayé | adj | C1 | madfūʿ musbaqan | - | هٰذِهِ بِطَاقَةٌ مَدْفُوعَةٌ مُسْبَقًا. | C'est une carte prépayée.
+3986 | economie | مُعْسِرٌ | insolvable, dans la gêne | adj | C2 | muʿsir | مُعْسِرَةٌ · مُعْسِرُونَ | أَصْبَحَ الْمَدِينُ مُعْسِرًا بَعْدَ الْخَسَارَةِ. | Le débiteur est devenu insolvable après la perte.
+4116 | economie | رُكُودٌ تَضَخُّمِيٌّ | stagflation | n | C2 | rukūd tadakhkhumī | - | يُعَانِي الِاقْتِصَادُ مِنْ رُكُودٍ تَضَخُّمِيٍّ. | L'économie souffre de stagflation.
+6612 | ville | مَوْقِفُ الْحَافِلَةِ | arrêt de bus | n | A1 | mawqif al-ḥāfila | مَوَاقِفُ الْحَافِلَاتِ | مَوْقِفُ الْحَافِلَةِ قَرِيبٌ مِنْ بَيْتِي. | L'arrêt de bus est près de chez moi.
+6614 | voyage | تَاكْسِي | taxi | n | A1 | tāksī | تَاكْسِيَاتٌ | رَكِبْتُ التَّاكْسِيَ إِلَى الْمَطَارِ. | J'ai pris le taxi pour aller à l'aéroport.
+6609 | ville | مَكْتَبُ الْبَرِيدِ | bureau de poste | n | A2 | maktab al-barīd | مَكَاتِبُ الْبَرِيدِ | أَذْهَبُ إِلَى مَكْتَبِ الْبَرِيدِ لِإِرْسَالِ الرِّسَالَةِ. | Je vais au bureau de poste pour envoyer la lettre.
+6611 | ville | مَرْكَزُ الشُّرْطَةِ | commissariat | n | A2 | markaz ash-shurṭa | مَرَاكِزُ الشُّرْطَةِ | ذَهَبَ الرَّجُلُ إِلَى مَرْكَزِ الشُّرْطَةِ. | L'homme est allé au commissariat.
+6613 | voyage | مِتْرُو | métro | n | A2 | mitrū | - | آخُذُ الْمِتْرُو إِلَى الْعَمَلِ كُلَّ صَبَاحٍ. | Je prends le métro pour aller au travail chaque matin.
+6615 | ville | إِشَارَةُ الْمُرُورِ | feu de circulation | n | A2 | ishārat al-murūr | إِشَارَاتُ الْمُرُورِ | تَوَقَّفَتِ السَّيَّارَةُ عِنْدَ إِشَارَةِ الْمُرُورِ. | La voiture s'est arrêtée au feu de circulation.
+6619 | ville | صَاخِبٌ | bruyant | adj | A2 | ṣākhib | صَاخِبَةٌ · صَاخِبُونَ | الشَّارِعُ صَاخِبٌ فِي اللَّيْلِ. | La rue est bruyante la nuit.
+6621 | ville | وَسَطُ الْمَدِينَةِ | centre-ville | n | A2 | wasaṭ al-madīna | - | الْمَتَاجِرُ الْكَبِيرَةُ فِي وَسَطِ الْمَدِينَةِ. | Les grands magasins sont au centre-ville.
+6629 | ville | مَرْكَزُ الْإِطْفَاءِ | caserne de pompiers | n | A2 | markaz al-iṭfāʾ | مَرَاكِزُ الْإِطْفَاءِ | يَقَعُ مَرْكَزُ الْإِطْفَاءِ بِجَانِبِ الْمُسْتَشْفَى. | La caserne de pompiers est à côté de l'hôpital.
+6630 | ville | مَحَطَّةُ الْحَافِلَاتِ | gare routière | n | A2 | maḥaṭṭat al-ḥāfilāt | - | تَصِلُ الْحَافِلَةُ إِلَى مَحَطَّةِ الْحَافِلَاتِ فِي الصَّبَاحِ. | Le car arrive à la gare routière le matin.
+6636 | ville | سَاحَةُ السُّوقِ | place du marché | n | A2 | sāḥat as-sūq | - | يَجْتَمِعُ النَّاسُ فِي سَاحَةِ السُّوقِ. | Les gens se réunissent sur la place du marché.
+6637 | ville | الْمَدِينَةُ الْقَدِيمَةُ | vieille ville | n | A2 | al-madīna al-qadīma | - | نَمْشِي فِي أَزِقَّةِ الْمَدِينَةِ الْقَدِيمَةِ. | Nous marchons dans les ruelles de la vieille ville.
+6650 | ville | شَارِعٌ مُزْدَحِمٌ | rue animée, rue encombrée | n | A2 | shāriʿ muzdaḥim | شَوَارِعُ مُزْدَحِمَةٌ | الشَّارِعُ الْمُزْدَحِمُ قَرِيبٌ مِنَ السُّوقِ. | La rue animée est près du marché.
+6656 | ville | فِي آخِرِ الشَّارِعِ | au bout de la rue | expr | A2 | fī ākhir ash-shāriʿ | - | الْمَدْرَسَةُ فِي آخِرِ الشَّارِعِ. | L'école est au bout de la rue.
+6657 | ville | عِنْدَ الزَّاوِيَةِ | au coin | expr | A2 | ʿinda az-zāwiya | - | تَجِدُ الصَّيْدَلِيَّةَ عِنْدَ الزَّاوِيَةِ. | Tu trouveras la pharmacie au coin.
+6668 | ville | مَحَطَّةُ التَّرَامِ | arrêt de tram | n | A2 | maḥaṭṭat at-tarām | - | أَنْتَظِرُ صَدِيقِي عِنْدَ مَحَطَّةِ التَّرَامِ. | J'attends mon ami à l'arrêt de tram.
+6682 | ville | عِمَارَةٌ سَكَنِيَّةٌ | immeuble d'habitation | n | A2 | ʿimāra sakaniyya | عِمَارَاتٌ سَكَنِيَّةٌ | نَسْكُنُ فِي عِمَارَةٍ سَكَنِيَّةٍ كَبِيرَةٍ. | Nous habitons dans un grand immeuble d'habitation.
+6687 | ville | نَفَقٌ | tunnel | n | A2 | nafaq | أَنْفَاقٌ | دَخَلَتِ السَّيَّارَةُ النَّفَقَ الطَّوِيلَ. | La voiture est entrée dans le long tunnel.
+6705 | ville | مِرْحَاضٌ عَامٌّ | toilettes publiques | n | A2 | mirḥāḍ ʿāmm | مَرَاحِيضُ عَامَّةٌ | أَيْنَ الْمِرْحَاضُ الْعَامُّ؟ | Où sont les toilettes publiques ?
+6706 | ville | لَافِتَةٌ | panneau, enseigne | n | A2 | lāfita | لَافِتَاتٌ | قَرَأْتُ اللَّافِتَةَ عَلَى الطَّرِيقِ. | J'ai lu le panneau sur la route.
+6715 | ville | زَاوِيَةُ الشَّارِعِ | coin de rue | n | A2 | zāwiyat ash-shāriʿ | - | وَقَفَ الْبَائِعُ عِنْدَ زَاوِيَةِ الشَّارِعِ. | Le vendeur s'est tenu au coin de la rue.
+6730 | ville | سُلَّمٌ كَهْرَبَائِيٌّ | escalator | n | A2 | sullam kahrabāʾī | سَلَالِمُ كَهْرَبَائِيَّةٌ | صَعِدْنَا إِلَى الطَّابِقِ الثَّانِي بِالسُّلَّمِ الْكَهْرَبَائِيِّ. | Nous sommes montés au deuxième étage par l'escalator.
+6763 | ville | هَاتِفٌ عُمُومِيٌّ | téléphone public | n | A2 | hātif ʿumūmī | هَوَاتِفُ عُمُومِيَّةٌ | نَادِرًا مَا نَرَى هَاتِفًا عُمُومِيًّا الْيَوْمَ. | On voit rarement un téléphone public aujourd'hui.
+6775 | ville | بَابٌ آلِيٌّ | porte automatique | n | A2 | bāb ālī | أَبْوَابٌ آلِيَّةٌ | يَنْفَتِحُ الْبَابُ الْآلِيُّ وَحْدَهُ. | La porte automatique s'ouvre toute seule.
+6616 | ville | مُفْتَرَقُ طُرُقٍ | carrefour | n | B1 | muftaraq ṭuruq | مُفْتَرَقَاتُ طُرُقٍ | عِنْدَ مُفْتَرَقِ الطُّرُقِ اِنْعَطِفْ يَمِينًا. | Au carrefour, tourne à droite.
+6620 | ville | ضَاحِيَةٌ | banlieue | n | B1 | ḍāḥiya | ضَوَاحٍ | نَسْكُنُ فِي ضَاحِيَةٍ هَادِئَةٍ. | Nous habitons dans une banlieue tranquille.
+6622 | ville | مَارٌّ | passant, piéton | n | B1 | mārr | مَارَّةٌ | عَبَرَ الْمَارُّ الشَّارِعَ بِحَذَرٍ. | Le passant a traversé la rue avec prudence.
+6623 | ville | دَوَّارٌ | rond-point | n | B1 | dawwār | دَوَّارَاتٌ | بَعْدَ الدَّوَّارِ اِنْعَطِفْ يَسَارًا. | Après le rond-point, tourne à gauche.
+6624 | ville | سَاعَةُ الذُّرْوَةِ | heure de pointe | n | B1 | sāʿat adh-dhurwa | - | نَتَجَنَّبُ الْمُرُورَ فِي سَاعَةِ الذُّرْوَةِ. | Nous évitons de circuler aux heures de pointe.
+6628 | ville | بِطَاقَةُ الْمَكْتَبَةِ | carte de bibliothèque | n | B1 | biṭāqat al-maktaba | - | أُحْضِرُ بِطَاقَةَ الْمَكْتَبَةِ كُلَّ أُسْبُوعٍ. | J'apporte ma carte de bibliothèque chaque semaine.
+6631 | ville | نَاطِحَةُ سَحَابٍ | gratte-ciel | n | B1 | nāṭiḥat saḥāb | نَاطِحَاتُ سَحَابٍ | نَرَى نَاطِحَاتِ السَّحَابِ مِنْ بَعِيدٍ. | Nous voyons les gratte-ciel de loin.
+6632 | ville | عَمُودُ إِنَارَةٍ | réverbère, lampadaire | n | B1 | ʿamūd ināra | أَعْمِدَةُ إِنَارَةٍ | يُضِيءُ عَمُودُ الْإِنَارَةِ الشَّارِعَ لَيْلًا. | Le réverbère éclaire la rue la nuit.
+6633 | ville | مَمَرُّ الْمُشَاةِ | passage piéton | n | B1 | mamarr al-mushāt | - | عَبَرْنَا الشَّارِعَ مِنْ مَمَرِّ الْمُشَاةِ. | Nous avons traversé la rue par le passage piéton.
+6634 | ville | شَارِعٌ بِاتِّجَاهٍ وَاحِدٍ | rue à sens unique | n | B1 | shāriʿ bi-ittijāh wāḥid | - | هٰذَا الشَّارِعُ بِاتِّجَاهٍ وَاحِدٍ. | Cette rue est à sens unique.
+6635 | ville | الشَّارِعُ الرَّئِيسِيُّ | rue principale | n | B1 | ash-shāriʿ ar-raʾīsī | - | الْمَتَاجِرُ كُلُّهَا فِي الشَّارِعِ الرَّئِيسِيِّ. | Tous les magasins sont dans la rue principale.
+6638 | ville | الْمَدِينَةُ الْعَتِيقَةُ | médina | n | B1 | al-madīna al-ʿatīqa | - | تَشْتَهِرُ الْمَدِينَةُ الْعَتِيقَةُ بِأَسْوَاقِهَا. | La médina est connue pour ses marchés.
+6646 | voyage | النَّقْلُ الْعَامُّ | transports en commun | n | B1 | an-naql al-ʿāmm | - | أَسْتَعْمِلُ النَّقْلَ الْعَامَّ كُلَّ يَوْمٍ. | J'utilise les transports en commun tous les jours.
+6647 | ville | مَوْقِفُ سَيَّارَاتِ الْأُجْرَةِ | station de taxis | n | B1 | mawqif sayyārāt al-ujra | - | وَجَدْتُ تَاكْسِيًا فِي مَوْقِفِ سَيَّارَاتِ الْأُجْرَةِ. | J'ai trouvé un taxi à la station de taxis.
+6648 | ville | لَوْحَةُ إِرْشَادٍ | panneau indicateur | n | B1 | lawḥat irshād | لَوْحَاتُ إِرْشَادٍ | تُرْشِدُنَا لَوْحَةُ إِرْشَادٍ إِلَى الْمَطَارِ. | Un panneau indicateur nous guide vers l'aéroport.
+6649 | ville | كِتَابَاتٌ عَلَى الْجُدْرَانِ | graffitis | n | B1 | kitābāt ʿalā al-judrān | - | رَسَمَ الشَّبَابُ كِتَابَاتٍ عَلَى الْجُدْرَانِ فِي حَيِّنَا. | Les jeunes ont dessiné des graffitis sur les murs de notre quartier.
+6652 | ville | مَدِينَةٌ أَثَرِيَّةٌ | cité antique | n | B1 | madīna athariyya | مُدُنٌ أَثَرِيَّةٌ | زُرْنَا مَدِينَةً أَثَرِيَّةً قُرْبَ الْبَحْرِ. | Nous avons visité une cité antique près de la mer.
+6653 | ville | الْمَرْكَزُ التَّارِيخِيُّ | centre historique | n | B1 | al-markaz at-tārīkhī | - | تَقَعُ الْمَتَاحِفُ فِي الْمَرْكَزِ التَّارِيخِيِّ. | Les musées sont dans le centre historique.
+6662 | ville | مَسَارُ الْحَافِلَاتِ | voie de bus | n | B1 | masār al-ḥāfilāt | - | لَا تَقِفْ فِي مَسَارِ الْحَافِلَاتِ. | Ne t'arrête pas sur la voie de bus.
+6663 | ville | عَدَّادُ الْمَوْقِفِ | parcmètre | n | B1 | ʿaddād al-mawqif | عَدَّادَاتُ الْمَوَاقِفِ | أَدْخَلْتُ النُّقُودَ فِي عَدَّادِ الْمَوْقِفِ. | J'ai mis des pièces dans le parcmètre.
+6665 | ville | مُخَالَفَةُ الْوُقُوفِ | contravention (stationnement) | n | B1 | mukhālafat al-wuqūf | - | أَخَذْتُ مُخَالَفَةَ وُقُوفٍ أَمَامَ الْبَنْكِ. | J'ai eu une contravention devant la banque.
+6671 | ville | دَارُ الْبَلَدِيَّةِ | hôtel de ville | n | B1 | dār al-baladiyya | - | تَقَعُ دَارُ الْبَلَدِيَّةِ فِي سَاحَةِ الْمَدِينَةِ. | L'hôtel de ville est sur la place de la ville.
+6676 | ville | كَاتِدْرَائِيَّةٌ | cathédrale | n | B1 | kātidrāʾiyya | كَاتِدْرَائِيَّاتٌ | بُنِيَتِ الْكَاتِدْرَائِيَّةُ قَبْلَ قُرُونٍ. | La cathédrale a été construite il y a des siècles.
+6684 | ville | وَرْشَةُ بِنَاءٍ | chantier | n | B1 | warshat bināʾ | وَرَشُ بِنَاءٍ | يَعْمَلُ أَخِي فِي وَرْشَةِ بِنَاءٍ. | Mon frère travaille sur un chantier.
+6685 | ville | رَافِعَةٌ | grue | n | B1 | rāfiʿa | رَافِعَاتٌ | تَرْفَعُ الرَّافِعَةُ الْحَدِيدَ الثَّقِيلَ. | La grue soulève le fer lourd.
+6689 | ville | ضِفَّةُ النَّهْرِ | berge, bord de rivière | n | B1 | ḍiffat an-nahr | ضِفَافُ الْأَنْهَارِ | نَجْلِسُ عَلَى ضِفَّةِ النَّهْرِ. | Nous nous asseyons au bord de la rivière.
+6702 | ville | كَنَّاسٌ | balayeur, agent de propreté | n | B1 | kannās | كَنَّاسُونَ | يُنَظِّفُ الْكَنَّاسُ الشَّارِعَ فِي الصَّبَاحِ. | Le balayeur nettoie la rue le matin.
+6713 | ville | مِسَاحَةٌ خَضْرَاءُ | espace vert | n | B1 | misāḥa khaḍrāʾ | مِسَاحَاتٌ خَضْرَاءُ | تَحْتَاجُ الْمَدِينَةُ إِلَى مِسَاحَاتٍ خَضْرَاءَ أَكْثَرَ. | La ville a besoin de plus d'espaces verts.
+6716 | ville | شَارِعٌ فَرْعِيٌّ | rue transversale, rue secondaire | n | B1 | shāriʿ farʿī | شَوَارِعُ فَرْعِيَّةٌ | مَرَرْنَا بِشَارِعٍ فَرْعِيٍّ هَادِئٍ. | Nous sommes passés par une rue secondaire tranquille.
+6725 | ville | مَدِينَةٌ شَقِيقَةٌ | ville jumelée | n | B1 | madīna shaqīqa | مُدُنٌ شَقِيقَةٌ | مَدِينَتُنَا مَدِينَةٌ شَقِيقَةٌ لِمَدِينَةٍ فِي الْمَغْرِبِ. | Notre ville est jumelée avec une ville du Maroc.
+3619 | manger-boire | قِنِّينَةُ مَاءٍ | bouteille d'eau, gourde | n | A2 | qinnīnat māʾ | - | أَحْمِلُ قِنِّينَةَ مَاءٍ فِي حَقِيبَتِي. | Je porte une bouteille d'eau dans mon sac.
+3622 | manger-boire | مَاءُ الصُّنْبُورِ | eau du robinet | n | A2 | māʾ aṣ-ṣunbūr | - | نَشْرَبُ مَاءَ الصُّنْبُورِ فِي الْبَيْتِ. | Nous buvons l'eau du robinet à la maison.
+3711 | manger-boire | قَائِمَةُ الْحَلْوَيَاتِ | carte des desserts | n | A2 | qāʾimat al-ḥalwayāt | - | طَلَبْتُ قَائِمَةَ الْحَلْوَيَاتِ مِنَ النَّادِلِ. | J'ai demandé la carte des desserts au serveur.
+3722 | manger-boire | قَائِمَةُ الطَّعَامِ | menu, carte du restaurant | n | A2 | qāʾimat aṭ-ṭaʿām | قَوَائِمُ الطَّعَامِ | أَعْطَانَا النَّادِلُ قَائِمَةَ الطَّعَامِ. | Le serveur nous a donné la carte.
+3721 | manger-boire | قَائِمَةُ طَعَامِ الْأَطْفَالِ | menu enfant | n | A2 | qāʾimat ṭaʿām al-aṭfāl | - | اِخْتَارَ الْوَلَدُ مِنْ قَائِمَةِ طَعَامِ الْأَطْفَالِ. | Le garçon a choisi dans le menu enfant.
+3713 | manger-boire | سَلَّةُ الْخُبْزِ | corbeille à pain | n | A2 | sallat al-khubz | - | وَضَعَ النَّادِلُ سَلَّةَ الْخُبْزِ عَلَى الطَّاوِلَةِ. | Le serveur a posé la corbeille à pain sur la table.
+3720 | manger-boire | طَبَقٌ نَبَاتِيٌّ | plat végétarien | n | A2 | ṭabaq nabātī | أَطْبَاقٌ نَبَاتِيَّةٌ | هَلْ يُوجَدُ طَبَقٌ نَبَاتِيٌّ فِي الْقَائِمَةِ؟ | Y a-t-il un plat végétarien au menu ?
+3745 | manger-boire | أُرِيدُ حَجْزَ طَاوِلَةٍ | je voudrais réserver une table | expr | A2 | urīdu ḥajza ṭāwila | - | قُلْتُ فِي الْهَاتِفِ: أُرِيدُ حَجْزَ طَاوِلَةٍ لِأَرْبَعَةِ أَشْخَاصٍ. | J'ai dit au téléphone : je voudrais réserver une table pour quatre personnes.
+3750 | manger-boire | قَهْوَةٌ قَوِيَّةٌ | café fort | n | A2 | qahwa qawiyya | - | يُحِبُّ جَدِّي الْقَهْوَةَ الْقَوِيَّةَ. | Mon grand-père aime le café fort.
+3751 | manger-boire | شَايٌ خَفِيفٌ | thé léger | n | B1 | shāy khafīf | - | أَشْرَبُ شَايًا خَفِيفًا بَعْدَ الْعَشَاءِ. | Je bois un thé léger après le dîner.
+3712 | manger-boire | طَبَقُ أَجْبَانٍ | plateau de fromages | n | B1 | ṭabaq ajbān | أَطْبَاقُ أَجْبَانٍ | قَدَّمَ الْمَطْعَمُ طَبَقَ أَجْبَانٍ مُتَنَوِّعًا. | Le restaurant a servi un plateau de fromages variés.
+3724 | manger-boire | سِلْسِلَةُ مَطَاعِمَ | chaîne de restaurants | n | B1 | silsilat maṭāʿim | سَلَاسِلُ مَطَاعِمَ | فَتَحَتْ سِلْسِلَةُ مَطَاعِمَ فَرْعًا جَدِيدًا. | Une chaîne de restaurants a ouvert une nouvelle succursale.
+3729 | manger-boire | مَحَلُّ عَصِيرٍ | bar à jus | n | B1 | maḥall ʿaṣīr | - | نَشْرَبُ الْعَصِيرَ الطَّبِيعِيَّ فِي مَحَلِّ عَصِيرٍ. | Nous buvons du jus naturel dans un bar à jus.
+3730 | manger-boire | مَحَلُّ شَطَائِرَ | sandwicherie | n | B1 | maḥall shaṭāʾir | - | نَتَغَدَّى فِي مَحَلِّ شَطَائِرَ قَرِيبٍ مِنَ الْمَكْتَبِ. | Nous déjeunons dans une sandwicherie proche du bureau.
+3733 | manger-boire | بُوفِيهٌ مَفْتُوحٌ | buffet à volonté | n | B1 | būfīh maftūḥ | - | تَنَاوَلْنَا الْعَشَاءَ فِي بُوفِيهٍ مَفْتُوحٍ. | Nous avons dîné dans un buffet à volonté.
+3734 | manger-boire | شَاحِنَةُ طَعَامٍ | camion de cuisine de rue | n | B1 | shāḥinat ṭaʿām | شَاحِنَاتُ طَعَامٍ | وَقَفَتْ شَاحِنَةُ طَعَامٍ أَمَامَ الْمَدْرَسَةِ. | Un camion de cuisine de rue s'est arrêté devant l'école.
+3735 | manger-boire | مَحَلُّ مُثَلَّجَاتٍ | glacier (boutique) | n | B1 | maḥall muthallajāt | - | يَقِفُ الْأَطْفَالُ أَمَامَ مَحَلِّ مُثَلَّجَاتٍ. | Les enfants se tiennent devant un glacier.
+3743 | manger-boire | حُلْوٌ وَحَامِضٌ | aigre-doux | adj | B1 | ḥulw wa-ḥāmiḍ | - | طَعْمُ هٰذَا الطَّبَقِ حُلْوٌ وَحَامِضٌ. | Le goût de ce plat est aigre-doux.
+3610 | manger-boire | كُشْكُ طَعَامٍ | stand de nourriture | n | B1 | kushk ṭaʿām | أَكْشَاكُ طَعَامٍ | اِشْتَرَيْنَا الذُّرَةَ مِنْ كُشْكِ طَعَامٍ. | Nous avons acheté du maïs à un stand de nourriture.
+3609 | manger-boire | طَعَامُ الشَّارِعِ | cuisine de rue | n | B1 | ṭaʿām ash-shāriʿ | - | طَعَامُ الشَّارِعِ رَخِيصٌ وَلَذِيذٌ. | La cuisine de rue est bon marché et délicieuse.
+3604 | manger-boire | آدَابُ الْمَائِدَةِ | bonnes manières à table | n | B1 | ādāb al-māʾida | - | نُعَلِّمُ أَطْفَالَنَا آدَابَ الْمَائِدَةِ. | Nous apprenons à nos enfants les bonnes manières à table.
+3628 | manger-boire | عِيدَانُ الطَّعَامِ | baguettes (pour manger) | n | B1 | ʿīdān aṭ-ṭaʿām | - | يَأْكُلُ بَعْضُ النَّاسِ بِعِيدَانِ الطَّعَامِ. | Certaines personnes mangent avec des baguettes.
+3658 | manger-boire | مُحَضِّرُ الطَّعَامِ | robot de cuisine | n | B1 | muḥaḍḍir aṭ-ṭaʿām | - | يُسَاعِدُنِي مُحَضِّرُ الطَّعَامِ فِي الْمَطْبَخِ. | Le robot de cuisine m'aide en cuisine.
+3659 | manger-boire | خَفَّاقَةٌ | batteur, mixeur à main | n | B1 | khaffāqa | خَفَّاقَاتٌ | أَخْفِقُ الْبَيْضَ بِالْخَفَّاقَةِ. | Je bats les œufs avec le batteur.
+3643 | manger-boire | خَالٍ مِنَ اللَّاكْتُوزِ | sans lactose | adj | B2 | khālin mina al-lāktūz | - | هٰذَا الْحَلِيبُ خَالٍ مِنَ اللَّاكْتُوزِ. | Ce lait est sans lactose.
+3612 | manger-boire | حِصَّةٌ ثَانِيَةٌ | deuxième portion | n | B2 | ḥiṣṣa thāniya | - | طَلَبَ الضَّيْفُ حِصَّةً ثَانِيَةً مِنَ الْأُرْزِ. | L'invité a demandé une deuxième portion de riz.
+3616 | manger-boire | غَيْرُ نَاضِجٍ | pas assez cuit, pas mûr | adj | B2 | ghayr nāḍij | - | هٰذَا اللَّحْمُ غَيْرُ نَاضِجٍ. | Cette viande n'est pas assez cuite.
+3665 | religion | بَسْمَلَ | dire « bismillah » | v | B2 | basmala | يُبَسْمِلُ · بَسْمَلَةٌ | بَسْمَلَ الْوَلَدُ قَبْلَ الْأَكْلِ. | Le garçon a dit « bismillah » avant de manger.
+3685 | manger-boire | صَالِحٌ لِلشُّرْبِ | potable | adj | B2 | ṣāliḥ lish-shurb | - | هٰذَا الْمَاءُ صَالِحٌ لِلشُّرْبِ. | Cette eau est potable.
+3859 | achats | فَاخِرٌ | luxueux, haut de gamme | adj | B2 | fākhir | فَاخِرَةٌ · فَاخِرُونَ | اِشْتَرَتْ أُمِّي حَقِيبَةً فَاخِرَةً. | Ma mère a acheté un sac haut de gamme.
+3862 | achats | جَوْلَةُ تَسَوُّقٍ | tournée des magasins, sortie shopping | n | B2 | jawlat tasawwuq | جَوْلَاتُ تَسَوُّقٍ | قُمْنَا بِجَوْلَةِ تَسَوُّقٍ طَوِيلَةٍ. | Nous avons fait une longue tournée des magasins.
+3846 | achats | نُقْطَةُ الِاسْتِلَامِ | point relais | n | B1 | nuqṭat al-istilām | نِقَاطُ الِاسْتِلَامِ | سَأَسْتَلِمُ الطَّرْدَ مِنْ نُقْطَةِ الِاسْتِلَامِ. | Je retirerai le colis au point relais.
+3901 | achats | بِطَاقَةُ الْمَتْجَرِ | carte de magasin | n | B2 | biṭāqat al-matjar | - | أَصْدَرَ الْمَتْجَرُ بِطَاقَةً لِزَبَائِنِهِ. | Le magasin a émis une carte pour ses clients.
+3927 | achats | إِشْعَارُ الِاسْتِلَامِ | accusé de réception | n | B2 | ishʿār al-istilām | إِشْعَارَاتُ الِاسْتِلَامِ | وَصَلَنِي إِشْعَارُ الِاسْتِلَامِ بِالْبَرِيدِ. | L'accusé de réception m'est parvenu par la poste.
+3790 | achats | قَارَنَ بَيْنَ الْعُرُوضِ | comparer les offres | expr | B2 | qārana bayna al-ʿurūḍ | - | قَارَنَ الزَّبُونُ بَيْنَ الْعُرُوضِ قَبْلَ الشِّرَاءِ. | Le client a comparé les offres avant d'acheter.
+3788 | achats | تَمَوَّنَ | faire des provisions, s'approvisionner | v | B2 | tamawwana | يَتَمَوَّنُ · تَمَوُّنٌ | تَمَوَّنَتِ الْأُسْرَةُ بِالطَّعَامِ قَبْلَ رَمَضَانَ. | La famille a fait des provisions de nourriture avant le Ramadan.
+3837 | achats | رَمْزٌ شَرِيطِيٌّ | code-barres | n | B1 | ramz sharīṭī | رُمُوزٌ شَرِيطِيَّةٌ | يَمْسَحُ الْعَامِلُ الرَّمْزَ الشَّرِيطِيَّ عِنْدَ الصُّنْدُوقِ. | L'employé scanne le code-barres à la caisse.
+3829 | achats | الْخِدْمَةُ الذَّاتِيَّةُ | libre-service | n | B1 | al-khidma adh-dhātiyya | - | تَعْمَلُ الْمَحَطَّةُ بِنِظَامِ الْخِدْمَةِ الذَّاتِيَّةِ. | La station fonctionne en libre-service.
+3828 | achats | الدَّفْعُ بِلَا تَلَامُسٍ | paiement sans contact | n | B1 | ad-dafʿ bilā talāmus | - | أُفَضِّلُ الدَّفْعَ بِلَا تَلَامُسٍ. | Je préfère le paiement sans contact.
+3860 | achats | مُدْمِنُ التَّسَوُّقِ | dépendant du shopping, accro au shopping | n | B1 | mudmin at-tasawwuq | - | أُخْتِي مُدْمِنَةُ التَّسَوُّقِ. | Ma sœur est accro au shopping.
+4020 | achats | اِرْتِفَاعُ الْأَسْعَارِ | hausse des prix | n | B1 | irtifāʿ al-asʿār | - | يَشْكُو النَّاسُ مِنِ اِرْتِفَاعِ الْأَسْعَارِ. | Les gens se plaignent de la hausse des prix.
+4019 | achats | مُنْتَهِي الصَّلَاحِيَّةِ | périmé | adj | B1 | muntahī aṣ-ṣalāḥiyya | - | لَا تَأْكُلْ هٰذَا الْجُبْنَ لِأَنَّهُ مُنْتَهِي الصَّلَاحِيَّةِ. | Ne mange pas ce fromage car il est périmé.
+4094 | achats | إِرْجَاعٌ مَجَّانِيٌّ | retours gratuits | n | B1 | irjāʿ majjānī | - | يُقَدِّمُ الْمَوْقِعُ إِرْجَاعًا مَجَّانِيًّا. | Le site propose des retours gratuits.
+4010 | achats | كَلَّفَ ثَرْوَةً | coûter une fortune | expr | B2 | kallafa tharwa | - | كَلَّفَ الْبَيْتُ صَاحِبَهُ ثَرْوَةً. | La maison a coûté une fortune à son propriétaire.
+4036 | medias | مُعْلِنٌ | annonceur | n | B2 | muʿlin | مُعْلِنُونَ | يَدْفَعُ الْمُعْلِنُ مَالًا لِلْقَنَاةِ. | L'annonceur paie la chaîne.
+4100 | economie | إِنْتَاجٌ ضَخْمٌ | production de masse | n | B2 | intāj ḍakhm | - | يُخَفِّضُ الْإِنْتَاجُ الضَّخْمُ سِعْرَ السِّلْعَةِ. | La production de masse réduit le prix de la marchandise.
+6627 | ville | كَيْفَ أَصِلُ إِلَى | comment aller à | expr | A2 | kayfa aṣilu ilā | - | كَيْفَ أَصِلُ إِلَى مَحَطَّةِ الْقِطَارِ؟ | Comment aller à la gare ?
+6710 | ville | مَنْطِقَةٌ لِلْمُشَاةِ | zone piétonne | n | B1 | manṭiqa lil-mushāt | مَنَاطِقُ لِلْمُشَاةِ | هٰذِهِ مَنْطِقَةٌ لِلْمُشَاةِ فَقَطْ. | C'est une zone réservée aux piétons.
+6714 | ville | كُتْلَةٌ سَكَنِيَّةٌ | pâté de maisons | n | B1 | kutla sakaniyya | كُتَلٌ سَكَنِيَّةٌ | نَمْشِي حَوْلَ الْكُتْلَةِ السَّكَنِيَّةِ كُلَّ مَسَاءٍ. | Nous faisons le tour du pâté de maisons chaque soir.
++ | achats | عَرَبَةٌ | chariot, charrette | n | A2 | ʿaraba | عَرَبَاتٌ | يَدْفَعُ الْبَائِعُ عَرَبَةً مَلِيئَةً بِالْفَاكِهَةِ. | Le vendeur pousse une charrette pleine de fruits.
++ | achats | عُبْوَةٌ | récipient, contenant (bouteille, boîte) | n | B1 | ʿubwa | عُبُوَاتٌ | اِشْتَرَيْتُ عُبْوَةَ عَصِيرٍ كَبِيرَةً. | J'ai acheté une grande bouteille de jus.
++ | achats | صَرَّافٌ | changeur de monnaie | n | B1 | ṣarrāf | صَرَّافُونَ | أَبْدَلْتُ النُّقُودَ عِنْدَ الصَّرَّافِ. | J'ai changé l'argent chez le changeur.
++ | manger-boire | بِطِّيخٌ | pastèque | n | A2 | biṭṭīkh | - | نَأْكُلُ الْبِطِّيخَ فِي الصَّيْفِ. | Nous mangeons de la pastèque en été.
++ | maison | قَارُورَةٌ | flacon, bouteille | n | B1 | qārūra | قَوَارِيرُ | تَحْتَوِي الْقَارُورَةُ عَلَى مَاءِ الْوَرْدِ. | Le flacon contient de l'eau de rose.
++ | ville | نَافُورَةٌ | fontaine | n | A2 | nāfūra | نَوَافِيرُ | تَقَعُ نَافُورَةٌ كَبِيرَةٌ فِي وَسَطِ السَّاحَةِ. | Une grande fontaine se trouve au milieu de la place.
++ | arts | سِينَمَا | cinéma | n | A2 | sīnamā | - | نَذْهَبُ إِلَى السِّينَمَا يَوْمَ الْجُمُعَةِ. | Nous allons au cinéma le vendredi.
+3502 | manger-boire | مَلِيءٌ بِالْعَصِيرِ | juteux | adj | A2 | malīʾ bil-ʿaṣīr | - | هٰذَا الْبُرْتُقَالُ مَلِيءٌ بِالْعَصِيرِ. | Cette orange est juteuse.
+3617 | manger-boire | مَطْهُوٌّ جَيِّدًا | bien cuit | adj | A2 | maṭhuww jayyidan | - | أُحِبُّ الدَّجَاجَ مَطْهُوًّا جَيِّدًا. | J'aime le poulet bien cuit.
+3537 | manger-boire | خَالٍ مِنَ السُّكَّرِ | sans sucre | adj | B1 | khālin mina as-sukkar | - | هٰذَا الْعَصِيرُ خَالٍ مِنَ السُّكَّرِ. | Ce jus est sans sucre.
+3538 | manger-boire | قَلِيلُ الدَّسَمِ | allégé, pauvre en matières grasses | adj | B1 | qalīl ad-dasam | - | أَشْرَبُ حَلِيبًا قَلِيلَ الدَّسَمِ. | Je bois du lait allégé.
+3618 | manger-boire | نِصْفُ نَاضِجٍ | saignant, à moitié cuit | adj | B1 | niṣf nāḍij | - | يَطْلُبُ أَبِي اللَّحْمَ نِصْفَ نَاضِجٍ. | Mon père commande la viande saignante.
+3707 | manger-boire | قَهْوَةٌ مُرَشَّحَةٌ | café filtre | n | B1 | qahwa murashshaḥa | - | تُحَضِّرُ أُمِّي قَهْوَةً مُرَشَّحَةً فِي الصَّبَاحِ. | Ma mère prépare du café filtre le matin.
+3662 | manger-boire | قَائِمَةٌ ثَابِتَةُ السِّعْرِ | menu à prix fixe | n | B1 | qāʾima thābitat as-siʿr | - | اِخْتَرْنَا قَائِمَةً ثَابِتَةَ السِّعْرِ فِي الْمَطْعَمِ. | Nous avons choisi un menu à prix fixe au restaurant.
+3719 | manger-boire | مُسَبِّبُ الْحَسَّاسِيَّةِ | allergène | n | B2 | musabbib al-ḥassāsiyya | مُسَبِّبَاتُ الْحَسَّاسِيَّةِ | تَجِدُ مُسَبِّبَاتِ الْحَسَّاسِيَّةِ مَكْتُوبَةً عَلَى الْعُلْبَةِ. | Tu trouves les allergènes indiqués sur la boîte.
+3568 | manger-boire | خَالٍ مِنَ الْغُلُوتِينِ | sans gluten | adj | B2 | khālin mina al-ghulūtīn | - | يَأْكُلُ ابْنِي خُبْزًا خَالِيًا مِنَ الْغُلُوتِينِ. | Mon fils mange du pain sans gluten.
+3644 | manger-boire | خَالٍ مِنَ الْأَلْبَانِ | sans produits laitiers | adj | B2 | khālin mina al-albān | - | هٰذِهِ الْحَلْوَى خَالِيَةٌ مِنَ الْأَلْبَانِ. | Ce dessert est sans produits laitiers.
+3663 | liaison | حَسَبَ الطَّلَبِ | à la demande, sur commande | adv | B2 | ḥasaba aṭ-ṭalab | - | يُحَضِّرُ الطَّبَّاخُ الطَّعَامَ حَسَبَ الطَّلَبِ. | Le cuisinier prépare les plats à la demande.
+3715 | manger-boire | رَسْمُ الْخِدْمَةِ | frais de service | n | B2 | rasm al-khidma | - | أُضِيفَ رَسْمُ الْخِدْمَةِ إِلَى الْفَاتُورَةِ. | Les frais de service ont été ajoutés à la facture.
+3547 | manger-boire | خَالٍ مِنَ الْكُحُولِ | sans alcool | adj | B2 | khālin mina al-kuḥūl | - | هٰذَا الْمَشْرُوبُ خَالٍ مِنَ الْكُحُولِ. | Cette boisson est sans alcool.
+3574 | manger-boire | طَهَا عَلَى نَارٍ هَادِئَةٍ | mijoter | expr | B2 | ṭahā ʿalā nār hādiʾa | - | طَهَتِ الْجَدَّةُ الْحَسَاءَ عَلَى نَارٍ هَادِئَةٍ. | La grand-mère a fait mijoter la soupe.
+3943 | achats | قِسْمُ الْأَجْبَانِ | rayon fromage | n | B1 | qism al-ajbān | - | تَجِدُ هٰذَا الْجُبْنَ فِي قِسْمِ الْأَجْبَانِ. | Tu trouveras ce fromage au rayon fromage.
+3944 | achats | قِسْمُ الْأَسْمَاكِ | rayon poissonnerie | n | B1 | qism al-asmāk | - | يَبِيعُ قِسْمُ الْأَسْمَاكِ سَمَكًا طَازَجًا. | Le rayon poissonnerie vend du poisson frais.
+4022 | achats | مَتْجَرُ الْأَشْيَاءِ الْمُسْتَعْمَلَةِ | boutique d'occasion | n | B1 | matjar al-ashyāʾ al-mustaʿmala | - | وَجَدْتُ طَاوِلَةً جَيِّدَةً فِي مَتْجَرِ الْأَشْيَاءِ الْمُسْتَعْمَلَةِ. | J'ai trouvé une bonne table dans une boutique d'occasion.
+3808 | achats | اِسْتِلَامٌ مِنَ الْمَتْجَرِ | retrait en magasin | n | B2 | istilām mina al-matjar | - | اِخْتَرْتُ الِاسْتِلَامَ مِنَ الْمَتْجَرِ. | J'ai choisi le retrait en magasin.
+3924 | achats | كُشْكُ كُتُبٍ | kiosque à livres | n | B2 | kushk kutub | أَكْشَاكُ كُتُبٍ | وَجَدْتُ الرِّوَايَةَ فِي كُشْكِ كُتُبٍ قَدِيمٍ. | J'ai trouvé le roman dans un vieux kiosque à livres.
+3977 | achats | بَاهِظٌ | exorbitant, très cher | adj | B2 | bāhiẓ | بَاهِظَةٌ · بَاهِظُونَ | ثَمَنُ الْغُرْفَةِ بَاهِظٌ فِي هٰذَا الْفُنْدُقِ. | Le prix de la chambre est exorbitant dans cet hôtel.
+4013 | travail | يَوْمُ قَبْضِ الرَّاتِبِ | jour de paie | n | B2 | yawm qabḍ ar-rātib | - | يَوْمُ قَبْضِ الرَّاتِبِ هُوَ آخِرُ الشَّهْرِ. | Le jour de paie tombe en fin de mois.
+3904 | economie | قِسْطُ التَّأْمِينِ | prime d'assurance | n | C1 | qisṭ at-taʾmīn | أَقْسَاطُ التَّأْمِينِ | اِرْتَفَعَ قِسْطُ التَّأْمِينِ هٰذِهِ السَّنَةَ. | La prime d'assurance a augmenté cette année.
+4060 | environnement | عَلَامَةٌ بِيئِيَّةٌ | écolabel | n | C1 | ʿalāma biʾiyya | عَلَامَاتٌ بِيئِيَّةٌ | يَحْمِلُ الْمُنْتَجُ عَلَامَةً بِيئِيَّةً. | Le produit porte un écolabel.
++ | ville | مَقْهًى | café (lieu) | n | A1 | maqhā | مَقَاهٍ | نَجْلِسُ فِي الْمَقْهَى بَعْدَ الدَّرْسِ. | Nous nous asseyons au café après le cours.
++ | metiers | حَلَّاقٌ | coiffeur pour hommes, barbier | n | A2 | ḥallāq | حَلَّاقُونَ | ذَهَبَ أَخِي إِلَى الْحَلَّاقِ. | Mon frère est allé chez le coiffeur.
++ | metiers | عَطَّارٌ | herboriste, marchand d'épices | n | B1 | ʿaṭṭār | عَطَّارُونَ | يَبِيعُ الْعَطَّارُ الْأَعْشَابَ وَالْبَهَارَاتِ. | L'herboriste vend des plantes et des épices.
++ | ville | كُورْنِيشٌ | corniche, promenade en bord de mer | n | B1 | kūrnīsh | - | نَمْشِي عَلَى الْكُورْنِيشِ عِنْدَ الْغُرُوبِ. | Nous marchons sur la corniche au coucher du soleil.
++ | ville | مُنْتَزَهٌ | parc public, lieu de promenade | n | A2 | muntazah | مُنْتَزَهَاتٌ | يَلْعَبُ الْأَطْفَالُ فِي الْمُنْتَزَهِ. | Les enfants jouent dans le parc.
++ | ville | مُنْعَطَفٌ | virage, tournant | n | B1 | munʿaṭaf | مُنْعَطَفَاتٌ | خَفِّفِ السُّرْعَةَ عِنْدَ الْمُنْعَطَفِ. | Ralentis au virage.
++ | ville | سُورٌ | rempart, mur d'enceinte | n | B1 | sūr | أَسْوَارٌ | يُحِيطُ السُّورُ الْقَدِيمُ بِالْمَدِينَةِ. | L'ancien rempart entoure la ville.
++ | ville | ضَرِيحٌ | mausolée | n | C1 | ḍarīḥ | أَضْرِحَةٌ | يَقَعُ الضَّرِيحُ الْقَدِيمُ خَارِجَ الْمَدِينَةِ. | L'ancien mausolée se trouve en dehors de la ville.
++ | ville | قُبَّةٌ | dôme, coupole | n | B1 | qubba | قِبَابٌ | تَعْلُو الْمَسْجِدَ قُبَّةٌ كَبِيرَةٌ. | Une grande coupole surmonte la mosquée.

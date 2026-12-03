@@ -1,0 +1,383 @@
+4132 | temps | فِبْرَايِرُ | février | n | A1 | fibrāyir | - | فِبْرَايِرُ هُوَ أَقْصَرُ شُهُورِ السَّنَةِ. | Février est le plus court des mois de l'année.
+4133 | temps | مَارِسُ | mars | n | A1 | māris | - | يَبْدَأُ الرَّبِيعُ فِي شَهْرِ مَارِسَ. | Le printemps commence au mois de mars.
+4134 | temps | مَايُو | mai | n | A1 | māyū | - | نُسَافِرُ إِلَى الْجَبَلِ فِي شَهْرِ مَايُو. | Nous voyageons à la montagne au mois de mai.
+4135 | temps | يُونْيُو | juin | n | A1 | yūnyū | - | تَبْدَأُ الْعُطْلَةُ الصَّيْفِيَّةُ فِي شَهْرِ يُونْيُو. | Les vacances d'été commencent au mois de juin.
+4136 | temps | يُولْيُو | juillet | n | A1 | yūlyū | - | الْجَوُّ حَارٌّ جِدًّا فِي شَهْرِ يُولْيُو. | Il fait très chaud au mois de juillet.
+4137 | temps | أُغُسْطُسُ | août | n | A1 | ughusṭus | - | نَزُورُ جَدَّتِي فِي شَهْرِ أُغُسْطُسَ. | Nous rendons visite à ma grand-mère au mois d'août.
+4138 | temps | سِبْتَمْبَرُ | septembre | n | A1 | sibtambar | - | تَبْدَأُ الدِّرَاسَةُ فِي شَهْرِ سِبْتَمْبَرَ. | Les cours commencent au mois de septembre.
+4139 | temps | أُكْتُوبَرُ | octobre | n | A1 | uktūbar | - | يَكُونُ الْجَوُّ لَطِيفًا فِي شَهْرِ أُكْتُوبَرَ. | Le temps est agréable au mois d'octobre.
+4140 | temps | نُوفَمْبَرُ | novembre | n | A1 | nūfambar | - | تَنْزِلُ الْأَمْطَارُ كَثِيرًا فِي شَهْرِ نُوفَمْبَرَ. | Il pleut beaucoup au mois de novembre.
+4157 | nombres | مِتْرٌ | mètre | n | A1 | mitr | أَمْتَارٌ | طُولُ هٰذِهِ الْغُرْفَةِ أَرْبَعَةُ أَمْتَارٍ. | La longueur de cette chambre est de quatre mètres.
+4158 | nombres | سَنْتِيمِتْرٌ | centimètre | n | A1 | santīmitr | سَنْتِيمِتْرَاتٌ | طُولُ الْقَلَمِ عَشَرَةُ سَنْتِيمِتْرَاتٍ. | Le stylo mesure dix centimètres de long.
+4159 | nombres | كِيلُومِتْرٌ | kilomètre | n | A1 | kīlūmitr | كِيلُومِتْرَاتٌ | تَبْعُدُ الْمَدْرَسَةُ عَنْ بَيْتِنَا كِيلُومِتْرًا وَاحِدًا. | L'école est à un kilomètre de chez nous.
+4161 | nombres | كِيلُو | kilo | n | A1 | kīlū | - | اِشْتَرَيْتُ كِيلُو مِنَ التُّفَّاحِ. | J'ai acheté un kilo de pommes.
+4174 | nombres | قِطْعَةٌ | morceau, pièce | n | A1 | qiṭʿa | قِطَعٌ | أَكَلَ الْوَلَدُ قِطْعَةً مِنَ الْخُبْزِ. | Le garçon a mangé un morceau de pain.
+4183 | temps | نِصْفُ سَاعَةٍ | une demi-heure | expr | A1 | niṣf sāʿa | - | اِنْتَظَرْنَا الْحَافِلَةَ نِصْفَ سَاعَةٍ. | Nous avons attendu le bus une demi-heure.
+4185 | temps | بَعْدَ غَدٍ | après-demain | expr | A1 | baʿda ghad | - | سَنَزُورُ الطَّبِيبَ بَعْدَ غَدٍ. | Nous irons voir le médecin après-demain.
+4186 | temps | أَوَّلَ أَمْسِ | avant-hier | expr | A1 | awwala ams | - | رَأَيْتُ صَدِيقِي أَوَّلَ أَمْسِ. | J'ai vu mon ami avant-hier.
+4231 | nombres | أَرْبَعَةَ عَشَرَ | quatorze | det | A2 | arbaʿata ʿashara | - | فِي صَفِّنَا أَرْبَعَةَ عَشَرَ طَالِبًا. | Dans notre classe, il y a quatorze élèves.
+4232 | nombres | سِتَّةَ عَشَرَ | seize | det | A2 | sittata ʿashara | - | عُمْرُ أُخْتِي سِتَّةَ عَشَرَ عَامًا. | Ma sœur a seize ans.
+4233 | nombres | سَبْعَةَ عَشَرَ | dix-sept | det | A2 | sabʿata ʿashara | - | قَرَأْتُ سَبْعَةَ عَشَرَ كِتَابًا هٰذِهِ السَّنَةَ. | J'ai lu dix-sept livres cette année.
+4234 | nombres | ثَمَانِيَةَ عَشَرَ | dix-huit | det | A2 | thamāniyata ʿashara | - | يَسْكُنُ فِي الْعِمَارَةِ ثَمَانِيَةَ عَشَرَ جَارًا. | Dix-huit voisins habitent dans l'immeuble.
+4235 | nombres | تِسْعَةَ عَشَرَ | dix-neuf | det | A2 | tisʿata ʿashara | - | اِشْتَرَيْتُ تِسْعَةَ عَشَرَ قَلَمًا لِلْفَصْلِ. | J'ai acheté dix-neuf stylos pour la classe.
+4298 | temps | مَرَّةً فِي الْأُسْبُوعِ | une fois par semaine | adv | A1 | marratan fī l-usbūʿ | - | أَزُورُ جَدِّي مَرَّةً فِي الْأُسْبُوعِ. | Je rends visite à mon grand-père une fois par semaine.
+4299 | temps | كَمِ السَّاعَةُ | quelle heure est-il ? | expr | A1 | kami s-sāʿa | - | عَفْوًا، كَمِ السَّاعَةُ الْآنَ؟ | Excusez-moi, quelle heure est-il maintenant ?
+4131 | temps | مُنْتَصَفُ اللَّيْلِ | minuit | n | A2 | muntaṣaf al-layl | - | يَنَامُ الْأَطْفَالُ قَبْلَ مُنْتَصَفِ اللَّيْلِ. | Les enfants dorment avant minuit.
+4141 | temps | مُفَكِّرَةٌ | agenda, carnet de notes | n | A2 | mufakkira | مُفَكِّرَاتٌ | كَتَبْتُ الْمَوْعِدَ فِي الْمُفَكِّرَةِ. | J'ai noté le rendez-vous dans l'agenda.
+4150 | nombres | مَرَّتَيْنِ | deux fois | adv | A2 | marratayn | - | قَرَأْتُ الْكِتَابَ مَرَّتَيْنِ. | J'ai lu le livre deux fois.
+4154 | nombres | نِسْبَةٌ مِئَوِيَّةٌ | pourcentage | n | B1 | nisba miʾawiyya | نِسَبٌ مِئَوِيَّةٌ | تَبْلُغُ النِّسْبَةُ الْمِئَوِيَّةُ لِلنَّاجِحِينَ فِي صَفِّنَا تِسْعِينَ فِي الْمِئَةِ. | Le pourcentage de réussite dans notre classe atteint quatre-vingt-dix pour cent.
+4160 | nombres | مِيلٌ | mile | n | A2 | mīl | أَمْيَالٌ | قَطَعْنَا مِيلًا وَاحِدًا عَلَى الْأَقْدَامِ. | Nous avons parcouru un mile à pied.
+4163 | nombres | لِتْرٌ | litre | n | A2 | litr | لِتْرَاتٌ | شَرِبَ الْوَلَدُ لِتْرًا مِنَ الْحَلِيبِ. | Le garçon a bu un litre de lait.
+4182 | temps | يَوْمُ عَمَلٍ | jour ouvrable, jour de semaine | n | A2 | yawm ʿamal | أَيَّامُ عَمَلٍ | الْأَحَدُ يَوْمُ عَمَلٍ فِي بَعْضِ الْبِلَادِ. | Le dimanche est un jour ouvrable dans certains pays.
+4184 | temps | رُبْعُ سَاعَةٍ | un quart d'heure | expr | A2 | rubʿ sāʿa | - | يَصِلُ الْقِطَارُ بَعْدَ رُبْعِ سَاعَةٍ. | Le train arrive dans un quart d'heure.
+4199 | temps | فِي هٰذِهِ الْأَيَّامِ | ces jours-ci, de nos jours | expr | A2 | fī hādhihi l-ayyām | - | الْجَوُّ بَارِدٌ فِي هٰذِهِ الْأَيَّامِ. | Il fait froid ces jours-ci.
+4207 | temps | طِوَالَ الْيَوْمِ | toute la journée | expr | A2 | ṭiwāla l-yawm | - | بَقِيَ أَبِي فِي الْعَمَلِ طِوَالَ الْيَوْمِ. | Mon père est resté au travail toute la journée.
+4208 | temps | لَيْلًا وَنَهَارًا | jour et nuit | adv | A2 | laylan wa-nahārā | - | يَعْمَلُ الْمُسْعِفُونَ لَيْلًا وَنَهَارًا. | Les secouristes travaillent jour et nuit.
+4217 | nombres | مِلِّيمِتْرٌ | millimètre | n | A2 | millīmitr | مِلِّيمِتْرَاتٌ | سُمْكُ الْوَرَقَةِ أَقَلُّ مِنْ مِلِّيمِتْرٍ. | L'épaisseur de la feuille est inférieure à un millimètre.
+4218 | nombres | كِيلُوغْرَامٌ | kilogramme | n | A2 | kīlūghrām | كِيلُوغْرَامَاتٌ | وَزْنُ الْحَقِيبَةِ عَشَرَةُ كِيلُوغْرَامَاتٍ. | Le sac pèse dix kilogrammes.
+4220 | nombres | مِلِّيلِتْرٌ | millilitre | n | A2 | millīlitr | مِلِّيلِتْرَاتٌ | يَأْخُذُ الْمَرِيضُ خَمْسَةَ مِلِّيلِتْرَاتٍ مِنَ الشَّرَابِ. | Le malade prend cinq millilitres de sirop.
+4225 | nombres | كِيلُومِتْرٌ فِي السَّاعَةِ | kilomètre par heure | n | A2 | kīlūmitr fī s-sāʿa | - | تَسِيرُ السَّيَّارَةُ بِسُرْعَةِ مِئَةِ كِيلُومِتْرٍ فِي السَّاعَةِ. | La voiture roule à cent kilomètres par heure.
+4236 | nombres | حَادِيَ عَشَرَ | onzième | adj | A2 | ḥādiya ʿashar | - | هٰذَا هُوَ الْبَابُ الْحَادِيَ عَشَرَ مِنَ الْكِتَابِ. | C'est le onzième chapitre du livre.
+4237 | nombres | ثَانِيَ عَشَرَ | douzième | adj | A2 | thāniya ʿashar | - | الشَّهْرُ الثَّانِيَ عَشَرَ هُوَ دِيسَمْبَرُ. | Le douzième mois est décembre.
+4289 | temps | مِرَارًا وَتَكْرَارًا | maintes fois, encore et encore | adv | A2 | mirāran wa-takrārā | - | طَلَبْتُ مِنْهُ الْمُسَاعَدَةَ مِرَارًا وَتَكْرَارًا. | Je lui ai demandé de l'aide maintes fois.
+4290 | temps | لِلتَّوِّ | à l'instant, tout juste | adv | A2 | lit-taww | - | وَصَلَ الضَّيْفُ لِلتَّوِّ. | L'invité est arrivé à l'instant.
+4294 | temps | مُنْذُ فَتْرَةٍ | depuis un moment, il y a un moment | expr | A2 | mundhu fatra | - | لَمْ أَرَ أَخِي مُنْذُ فَتْرَةٍ. | Je n'ai pas vu mon frère depuis un moment.
+4295 | temps | مُنْذُ زَمَنٍ طَوِيلٍ | depuis longtemps, il y a longtemps | expr | A2 | mundhu zaman ṭawīl | - | يَسْكُنُ جَدِّي فِي هٰذِهِ الْقَرْيَةِ مُنْذُ زَمَنٍ طَوِيلٍ. | Mon grand-père habite ce village depuis longtemps.
+4302 | temps | فِي أَيِّ وَقْتٍ | à tout moment, n'importe quand | adv | A2 | fī ayyi waqt | - | يُمْكِنُكَ أَنْ تَزُورَنَا فِي أَيِّ وَقْتٍ. | Tu peux nous rendre visite n'importe quand.
+4145 | temps | فِي أَثْنَاءِ ذٰلِكَ | pendant ce temps | adv | B1 | fī athnāʾi dhālik | - | طَبَخَتْ أُمِّي وَفِي أَثْنَاءِ ذٰلِكَ لَعِبَ الْأَوْلَادُ. | Ma mère a cuisiné et, pendant ce temps, les enfants ont joué.
+4164 | nombres | طُنٌّ | tonne | n | B1 | ṭunn | أَطْنَانٌ | تَحْمِلُ الشَّاحِنَةُ عَشَرَةَ أَطْنَانٍ. | Le camion transporte dix tonnes.
+4165 | nombres | مِتْرٌ مُرَبَّعٌ | mètre carré | n | B1 | mitr murabbaʿ | أَمْتَارٌ مُرَبَّعَةٌ | مِسَاحَةُ الشَّقَّةِ مِئَةُ مِتْرٍ مُرَبَّعٍ. | La superficie de l'appartement est de cent mètres carrés.
+4177 | temps | إِلَى الْأَبَدِ | pour toujours | adv | B1 | ilā l-abad | - | سَتَبْقَى ذِكْرَاهُ فِي قَلْبِي إِلَى الْأَبَدِ. | Son souvenir restera dans mon cœur pour toujours.
+4178 | temps | مُؤَقِّتٌ | minuteur | n | B1 | muʾaqqit | مُؤَقِّتَاتٌ | ضَبَطَتْ أُمِّي الْمُؤَقِّتَ عَلَى عَشْرِ دَقَائِقَ. | Ma mère a réglé le minuteur sur dix minutes.
+4180 | religion | أَوْقَاتُ الصَّلَاةِ | horaires de prière | n | B1 | awqāt aṣ-ṣalāt | - | نَجِدُ أَوْقَاتَ الصَّلَاةِ فِي هٰذَا التَّطْبِيقِ. | Nous trouvons les horaires de prière dans cette application.
+4195 | temps | سَاعَةٌ رَمْلِيَّةٌ | sablier | n | B1 | sāʿa ramliyya | سَاعَاتٌ رَمْلِيَّةٌ | قَلَبَ الْجَدُّ السَّاعَةَ الرَّمْلِيَّةَ عَلَى الطَّاوِلَةِ. | Le grand-père a retourné le sablier sur la table.
+4203 | temps | بَيْنَ حِينٍ وَآخَرَ | de temps en temps | adv | B1 | bayna ḥīn wa-ākhar | - | يَزُورُنَا عَمِّي بَيْنَ حِينٍ وَآخَرَ. | Mon oncle nous rend visite de temps en temps.
+4228 | temps | كَحَدٍّ أَقْصَى | au maximum, tout au plus | expr | B1 | kaḥadd aqṣā | - | سَنَصِلُ بَعْدَ سَاعَةٍ كَحَدٍّ أَقْصَى. | Nous arriverons dans une heure au maximum.
+4288 | temps | يَوْمًا بَعْدَ يَوْمٍ | jour après jour | adv | B1 | yawman baʿda yawm | - | يَتَحَسَّنُ حَالُ الْمَرِيضِ يَوْمًا بَعْدَ يَوْمٍ. | L'état du malade s'améliore de jour en jour.
+4291 | temps | مِنَ الْآنَ فَصَاعِدًا | désormais, dorénavant | adv | B1 | mina l-āna fa-ṣāʿidā | - | سَأَسْتَيْقِظُ بَاكِرًا مِنَ الْآنَ فَصَاعِدًا. | Je me lèverai tôt dorénavant.
+4292 | temps | مُسْبَقًا | à l'avance | adv | B1 | musbaqā | - | يَجِبُ أَنْ نَحْجِزَ الْمَقَاعِدَ مُسْبَقًا. | Nous devons réserver les places à l'avance.
+4296 | temps | فِي الْمُسْتَقْبَلِ الْقَرِيبِ | dans un avenir proche | expr | B1 | fī l-mustaqbal al-qarīb | - | سَنَفْتَحُ مَتْجَرًا جَدِيدًا فِي الْمُسْتَقْبَلِ الْقَرِيبِ. | Nous ouvrirons un nouveau magasin dans un avenir proche.
+4301 | liaison | فِي الْمُتَوَسِّطِ | en moyenne | adv | B1 | fī l-mutawassiṭ | - | أَقْرَأُ سَاعَةً فِي الْمُتَوَسِّطِ كُلَّ يَوْمٍ. | Je lis une heure en moyenne chaque jour.
+4148 | temps | سَنَةٌ كَبِيسَةٌ | année bissextile | n | B2 | sana kabīsa | سَنَوَاتٌ كَبِيسَةٌ | فِبْرَايِرُ فِي السَّنَةِ الْكَبِيسَةِ تِسْعَةٌ وَعِشْرُونَ يَوْمًا. | En année bissextile, février compte vingt-neuf jours.
+4155 | nombres | عَشْرِيٌّ | décimal | adj | B2 | ʿashriyy | عَشْرِيَّةٌ | نَكْتُبُ الْعَدَدَ الْعَشْرِيَّ بَعْدَ الْفَاصِلَةِ. | Nous écrivons le nombre décimal après la virgule.
+4166 | nombres | شَرِيطُ قِيَاسٍ | mètre ruban | n | B2 | sharīṭ qiyās | - | قَاسَ الْخَيَّاطُ الْقُمَاشَ بِشَرِيطِ الْقِيَاسِ. | Le tailleur a mesuré le tissu avec le mètre ruban.
+4181 | temps | تَقْوِيمٌ قَمَرِيٌّ | calendrier lunaire | n | B2 | taqwīm qamariyy | تَقَاوِيمُ قَمَرِيَّةٌ | يَبْدَأُ التَّقْوِيمُ الْقَمَرِيُّ الْإِسْلَامِيُّ بِالْهِجْرَةِ. | Le calendrier lunaire islamique commence avec l'hégire.
+4281 | temps | شَهْرٌ قَمَرِيٌّ | mois lunaire | n | B2 | shahr qamariyy | شُهُورٌ قَمَرِيَّةٌ | الشَّهْرُ الْقَمَرِيُّ تِسْعَةٌ وَعِشْرُونَ يَوْمًا أَوْ ثَلَاثُونَ يَوْمًا. | Le mois lunaire compte vingt-neuf ou trente jours.
+4201 | temps | كُلَّ سَاعَةٍ | toutes les heures | adv | B2 | kull sāʿa | - | يَمُرُّ الْقِطَارُ بِالْمَحَطَّةِ كُلَّ سَاعَةٍ. | Le train passe à la gare toutes les heures.
+4206 | temps | فِي لَمْحِ الْبَصَرِ | en un clin d'œil | expr | B2 | fī lamḥ al-baṣar | - | اِخْتَفَى اللِّصُّ فِي لَمْحِ الْبَصَرِ. | Le voleur a disparu en un clin d'œil.
+4209 | temps | عَلَى مَدَارِ السَّاعَةِ | vingt-quatre heures sur vingt-quatre | expr | B2 | ʿalā madār as-sāʿa | - | تَعْمَلُ الصَّيْدَلِيَّةُ عَلَى مَدَارِ السَّاعَةِ. | La pharmacie est ouverte vingt-quatre heures sur vingt-quatre.
+4212 | temps | عَلَى الْمَدَى الْقَصِيرِ | à court terme | expr | B2 | ʿalā l-madā al-qaṣīr | - | نُرِيدُ نَتَائِجَ عَلَى الْمَدَى الْقَصِيرِ. | Nous voulons des résultats à court terme.
+4215 | temps | تَوْقِيتٌ صَيْفِيٌّ | heure d'été | n | B2 | tawqīt ṣayfiyy | - | تُغَيِّرُ بَعْضُ الدُّوَلِ التَّوْقِيتَ الصَّيْفِيَّ كُلَّ عَامٍ. | Certains pays passent à l'heure d'été chaque année.
+4219 | nombres | أُونْصَةٌ | once | n | B2 | ūnṣa | أُونْصَاتٌ | يَزِنُ هٰذَا الْخَاتَمُ أُونْصَةً وَاحِدَةً. | Cette bague pèse une once.
+4222 | nombres | جَالُونٌ | gallon | n | B2 | jālūn | جَالُونَاتٌ | يَسَعُ الْخَزَّانُ عِدَّةَ جَالُونَاتٍ. | Le réservoir contient plusieurs gallons.
+4223 | nombres | هِكْتَارٌ | hectare | n | B2 | hiktār | هِكْتَارَاتٌ | يَزْرَعُ الْفَلَّاحُ الْقَمْحَ فِي عَشَرَةِ هِكْتَارَاتٍ. | L'agriculteur cultive le blé sur dix hectares.
+4242 | nombres | دَرَجَةٌ مِئَوِيَّةٌ | degré Celsius | n | B2 | daraja miʾawiyya | دَرَجَاتٌ مِئَوِيَّةٌ | بَلَغَتْ حَرَارَةُ الْجَوِّ أَرْبَعِينَ دَرَجَةً مِئَوِيَّةً. | La température a atteint quarante degrés Celsius.
+4243 | couleurs | مَخْرُوطٌ | cône | n | B2 | makhrūṭ | مَخَارِيطُ | شَكْلُ الْخَيْمَةِ يُشْبِهُ الْمَخْرُوطَ. | La forme de la tente ressemble à un cône.
+4244 | nombres | مِتْرِيٌّ | métrique | adj | B2 | mitriyy | مِتْرِيَّةٌ | يَسْتَعْمِلُ مُعْظَمُ الْعَالَمِ النِّظَامَ الْمِتْرِيَّ. | La plus grande partie du monde utilise le système métrique.
+4245 | couleurs | مُخَمَّسٌ | pentagone | n | B2 | mukhammas | مُخَمَّسَاتٌ | رَسَمَ الطَّالِبُ مُخَمَّسًا عَلَى السَّبُّورَةِ. | L'élève a dessiné un pentagone au tableau.
+4246 | nombres | سُمْكٌ | épaisseur | n | B2 | sumk | - | سُمْكُ الْجِدَارِ نِصْفُ مِتْرٍ. | L'épaisseur du mur est d'un demi-mètre.
+4247 | couleurs | أُسْطُوَانَةٌ | cylindre | n | B2 | usṭuwāna | أُسْطُوَانَاتٌ | عُلْبَةُ الْحَلِيبِ عَلَى شَكْلِ أُسْطُوَانَةٍ. | La boîte de lait a la forme d'un cylindre.
+4250 | couleurs | مُكَعَّبٌ | cubique | adj | B2 | mukaʿʿab | مُكَعَّبَةٌ | الْحَجْمُ يُقَاسُ بِالْمِتْرِ الْمُكَعَّبِ. | Le volume se mesure en mètre cube.
+4251 | nombres | عَدٌّ تَنَازُلِيٌّ | compte à rebours | n | B2 | ʿadd tanāzuliyy | - | بَدَأَ الْعَدُّ التَّنَازُلِيُّ لِإِطْلَاقِ الصَّارُوخِ. | Le compte à rebours pour le lancement de la fusée a commencé.
+4265 | nombres | ضَرْبٌ | multiplication | n | B2 | ḍarb | - | تَعَلَّمَ التَّلَامِيذُ جَدْوَلَ الضَّرْبِ. | Les élèves ont appris la table de multiplication.
+4147 | temps | أَلْفِيَّةٌ | millénaire | n | C1 | alfiyya | أَلْفِيَّاتٌ | بَدَأَتِ الْأَلْفِيَّةُ الثَّالِثَةُ فِي سَنَةِ أَلْفَيْنِ. | Le troisième millénaire a commencé en l'an deux mille.
+4260 | couleurs | أُسْطُوَانِيٌّ | cylindrique | adj | C1 | usṭuwāniyy | أُسْطُوَانِيَّةٌ | لِلْعُلْبَةِ شَكْلٌ أُسْطُوَانِيٌّ. | La boîte a une forme cylindrique.
+4261 | couleurs | عَمُودِيٌّ | perpendiculaire, vertical | adj | C2 | ʿamūdiyy | عَمُودِيَّةٌ | يَرْسُمُ الْمُهَنْدِسُ خَطًّا عَمُودِيًّا عَلَى الْمُسْتَقِيمِ. | L'ingénieur trace une droite perpendiculaire à la droite.
+1436 | corps | يَدٌ يُسْرَى | main gauche | n | A1 | yad yusrā | - | أَكْتُبُ بِيَدِي الْيُسْرَى لِأَنِّي أَعْسَرُ. | J'écris de la main gauche parce que je suis gaucher.
+1437 | corps | يَدٌ يُمْنَى | main droite | n | A1 | yad yumnā | - | أُمْسِكُ الْقَلَمَ بِيَدِي الْيُمْنَى. | Je tiens le stylo de la main droite.
+1336 | corps | إِبْهَامٌ | pouce | n | A2 | ibhām | أَبَاهِيمُ | رَفَعَ الرَّجُلُ إِبْهَامَهُ عَلَامَةً عَلَى الرِّضَا. | L'homme a levé le pouce en signe de satisfaction.
+1339 | corps | إِصْبَعُ الْقَدَمِ | orteil | n | A2 | iṣbaʿ al-qadam | أَصَابِعُ الْقَدَمِ | آلَمَنِي إِصْبَعُ قَدَمِي الصَّغِيرُ. | Mon petit orteil me fait mal.
+1340 | corps | كَاحِلٌ | cheville | n | A2 | kāḥil | كَوَاحِلُ | لَوَى اللَّاعِبُ كَاحِلَهُ فِي الْمُبَارَاةِ. | Le joueur s'est tordu la cheville pendant le match.
+1343 | corps | ذَقَنٌ | menton | n | A2 | dhaqan | أَذْقَانٌ | وَضَعَ الطِّفْلُ يَدَهُ تَحْتَ ذَقَنِهِ. | L'enfant a posé sa main sous son menton.
+1347 | corps | شَارِبٌ | moustache | n | A2 | shārib | شَوَارِبُ | لِجَدِّي شَارِبٌ أَبْيَضُ. | Mon grand-père a une moustache blanche.
+1427 | corps | شَيْبٌ | cheveux blancs | n | A2 | shayb | - | ظَهَرَ الشَّيْبُ فِي رَأْسِ أَبِي. | Des cheveux blancs sont apparus sur la tête de mon père.
+1428 | corps | شَعْرٌ مُسْتَرْسِلٌ | cheveux lisses | n | A2 | shaʿr mustarsil | - | لِأُخْتِي شَعْرٌ مُسْتَرْسِلٌ طَوِيلٌ. | Ma sœur a de longs cheveux lisses.
+1442 | corps | إِصْبَعٌ وُسْطَى | majeur | n | A2 | iṣbaʿ wusṭā | أَصَابِعُ وُسْطَى | الْإِصْبَعُ الْوُسْطَى أَطْوَلُ أَصَابِعِ الْيَدِ. | Le majeur est le plus long des doigts de la main.
+1443 | corps | بِنْصِرٌ | annulaire | n | A2 | binṣir | بَنَاصِرُ | تَلْبَسُ الْعَرُوسُ خَاتَمَهَا فِي الْبِنْصِرِ. | La mariée porte sa bague à l'annulaire.
+1444 | corps | خِنْصِرٌ | auriculaire, petit doigt | n | A2 | khinṣir | خَنَاصِرُ | الْخِنْصِرُ أَصْغَرُ إِصْبَعٍ فِي الْيَدِ. | L'auriculaire est le plus petit doigt de la main.
+1484 | corps | سِنٌّ لَبَنِيَّةٌ | dent de lait | n | A2 | sinn labaniyya | أَسْنَانٌ لَبَنِيَّةٌ | سَقَطَتْ سِنُّ ابْنِي اللَّبَنِيَّةُ. | La dent de lait de mon fils est tombée.
+1337 | corps | وَرِكٌ | hanche | n | B1 | warik | أَوْرَاكٌ | شَعَرَ الْمَرِيضُ بِأَلَمٍ فِي وَرِكِهِ. | Le malade a senti une douleur à la hanche.
+1341 | corps | كَعْبٌ | talon (du pied) | n | B1 | kaʿb | كُعُوبٌ | جَرَحَ الْحِذَاءُ الْجَدِيدُ كَعْبِي. | Les chaussures neuves m'ont blessé le talon.
+1344 | corps | فَكٌّ | mâchoire | n | B1 | fakk | فُكُوكٌ | تَحَرَّكَ فَكُّ الطِّفْلِ وَهُوَ يَمْضُغُ الْخُبْزَ. | La mâchoire de l'enfant bougeait pendant qu'il mâchait le pain.
+1345 | corps | رِمْشٌ | cil | n | B1 | rimsh | رُمُوشٌ | لِلطِّفْلَةِ رُمُوشٌ طَوِيلَةٌ. | La fillette a de longs cils.
+1348 | corps | قَبْضَةٌ | poing, poignée | n | B1 | qabḍa | قَبَضَاتٌ | شَدَّ الرَّجُلُ قَبْضَتَهُ مِنَ الْغَضَبِ. | L'homme a serré le poing de colère.
+1349 | corps | فَخِذٌ | cuisse | n | B1 | fakhidh | أَفْخَاذٌ | تَأَلَّمَ الْعَدَّاءُ مِنْ فَخِذِهِ. | Le coureur a eu mal à la cuisse.
+1351 | corps | عَرَقٌ | sueur | n | B1 | ʿaraq | - | سَالَ الْعَرَقُ عَلَى جَبِينِ الْعَامِلِ. | La sueur coulait sur le front de l'ouvrier.
+1352 | corps | خَفَقَانُ الْقَلْبِ | battement de cœur, palpitations | n | B1 | khafaqān al-qalb | - | سَمِعْتُ خَفَقَانَ قَلْبِي مِنَ الْخَوْفِ. | J'ai entendu mon cœur battre de peur.
+1354 | corps | غَمَزَ | faire un clin d'œil, pincer | v | B1 | ghamaza | يَغْمِزُ · غَمْزٌ | غَمَزَ الْأَبُ لِابْنِهِ بِعَيْنِهِ. | Le père a fait un clin d'œil à son fils.
+1358 | corps | حَكَّ | gratter, se gratter | v | B1 | ḥakka | يَحُكُّ · حَكٌّ | حَكَّ الطِّفْلُ رَأْسَهُ وَفَكَّرَ. | L'enfant s'est gratté la tête et a réfléchi.
+1360 | corps | أَعْسَرُ | gaucher | adj | B1 | aʿsar | عَسْرَاءُ · عُسْرٌ | أَخِي أَعْسَرُ فَيَكْتُبُ بِيَدِهِ الْيُسْرَى. | Mon frère est gaucher et écrit de la main gauche.
+1362 | corps | أَصْلَعُ | chauve | adj | B1 | aṣlaʿ | صَلْعَاءُ · صُلْعٌ | صَارَ عَمِّي أَصْلَعَ بَعْدَ الْأَرْبَعِينَ. | Mon oncle est devenu chauve après quarante ans.
+1365 | corps | نَدْبَةٌ | cicatrice | n | B1 | nadba | نُدُوبٌ | فِي وَجْهِهِ نَدْبَةٌ قَدِيمَةٌ. | Il a une vieille cicatrice au visage.
+1398 | corps | غَطَّ | ronfler | v | B1 | ghaṭṭa | يَغِطُّ · غَطِيطٌ | غَطَّ الرَّجُلُ فِي نَوْمِهِ فَأَزْعَجَ جَارَهُ. | L'homme a ronflé dans son sommeil et a dérangé son voisin.
+1407 | corps | وَشْمٌ | tatouage | n | B1 | washm | وُشُومٌ | عَلَى ذِرَاعِهِ وَشْمٌ قَدِيمٌ. | Il a un vieux tatouage sur le bras.
+1412 | corps | عَرِقٌ | en sueur | adj | B1 | ʿariq | عَرِقَةٌ · عَرِقُونَ | عَادَ اللَّاعِبُ عَرِقًا مِنَ الْمَلْعَبِ. | Le joueur est revenu du terrain en sueur.
+1426 | corps | أَشْعَرُ | poilu, velu | adj | B1 | ashʿar | شَعْرَاءُ · شُعْرٌ | لِعَمِّي صَدْرٌ أَشْعَرُ. | Mon oncle a le torse velu.
+1429 | corps | مُمَوَّجٌ | ondulé | adj | B1 | mumawwaj | مُمَوَّجَةٌ | لِأُمِّي شَعْرٌ مُمَوَّجٌ. | Ma mère a les cheveux ondulés.
+1441 | corps | عَضُدٌ | haut du bras | n | B1 | ʿaḍud | أَعْضَادٌ | حَقَنَتِ الْمُمَرِّضَةُ الطِّفْلَ فِي عَضُدِهِ. | L'infirmière a fait une piqûre à l'enfant dans le haut du bras.
+1445 | corps | أَسْفَلُ الظَّهْرِ | bas du dos | n | B1 | asfal aẓ-ẓahr | - | أَشْعُرُ بِأَلَمٍ فِي أَسْفَلِ الظَّهْرِ. | J'ai mal dans le bas du dos.
+1493 | corps | ضَفِيرَةٌ | tresse | n | B1 | ḍafīra | ضَفَائِرُ | تَجْمَعُ الْأُمُّ شَعْرَ بِنْتِهَا فِي ضَفِيرَةٍ. | La mère rassemble les cheveux de sa fille en une tresse.
+1342 | corps | عَمُودٌ فَقْرِيٌّ | colonne vertébrale | n | B2 | ʿamūd faqriyy | أَعْمِدَةٌ فَقْرِيَّةٌ | الْعَمُودُ الْفَقْرِيُّ يَحْمِلُ جِسْمَ الْإِنْسَانِ. | La colonne vertébrale soutient le corps de l'homme.
+1346 | corps | جَفْنٌ | paupière | n | B2 | jafn | جُفُونٌ · أَجْفَانٌ | أَغْلَقَ الطِّفْلُ جَفْنَيْهِ وَنَامَ. | L'enfant a fermé les paupières et s'est endormi.
+1356 | corps | جَثَا | s'agenouiller | v | B2 | jathā | يَجْثُو · جُثُوٌّ | جَثَا الْجُنْدِيُّ عَلَى رُكْبَتَيْهِ لِيَرْبِطَ حِذَاءَهُ. | Le soldat s'est agenouillé pour attacher sa chaussure.
+1364 | corps | تَجْعِيدَةٌ | ride | n | B2 | tajʿīda | تَجَاعِيدُ | ظَهَرَتْ تَجَاعِيدُ حَوْلَ عَيْنَيْ جَدَّتِي. | Des rides sont apparues autour des yeux de ma grand-mère.
+1368 | corps | قَصِيرُ النَّظَرِ | myope | adj | B2 | qaṣīr an-naẓar | قَصِيرَةُ النَّظَرِ | أَخِي قَصِيرُ النَّظَرِ فَيَلْبَسُ نَظَّارَةً. | Mon frère est myope, alors il porte des lunettes.
+1371 | corps | هَضَمَ | digérer | v | B2 | haḍama | يَهْضِمُ · هَضْمٌ | تَهْضِمُ الْمَعِدَةُ الطَّعَامَ بِبُطْءٍ. | L'estomac digère les aliments lentement.
+1377 | corps | مِعًى | intestin | n | B2 | miʿā | أَمْعَاءٌ | تَمْتَصُّ الْأَمْعَاءُ الْغِذَاءَ مِنَ الطَّعَامِ. | Les intestins absorbent les nutriments des aliments.
+1379 | corps | جِهَازٌ مَنَاعِيٌّ | système immunitaire | n | B2 | jihāz manāʿiyy | أَجْهِزَةٌ مَنَاعِيَّةٌ | النَّوْمُ الْكَافِي يُقَوِّي الْجِهَازَ الْمَنَاعِيَّ. | Un sommeil suffisant renforce le système immunitaire.
+1380 | corps | جِهَازٌ عَصَبِيٌّ | système nerveux | n | B2 | jihāz ʿaṣabiyy | أَجْهِزَةٌ عَصَبِيَّةٌ | يَتَحَكَّمُ الْجِهَازُ الْعَصَبِيُّ فِي حَرَكَاتِنَا. | Le système nerveux commande nos mouvements.
+1381 | corps | فِعْلٌ مُنْعَكِسٌ | réflexe | n | B2 | fiʿl munʿakis | أَفْعَالٌ مُنْعَكِسَةٌ | سَحَبْتُ يَدِي مِنَ النَّارِ بِفِعْلٍ مُنْعَكِسٍ. | J'ai retiré ma main du feu par réflexe.
+1385 | corps | مَنْخِرٌ | narine | n | B2 | mankhir | مَنَاخِرُ | تَتَّسِعُ مَنَاخِرُ الْحِصَانِ عِنْدَ الْجَرْيِ. | Les naseaux du cheval se dilatent quand il court.
+1386 | corps | لِثَةٌ | gencive | n | B2 | litha | لِثَاتٌ | تَنْزِفُ لِثَتِي عِنْدَ تَنْظِيفِ أَسْنَانِي. | Mes gencives saignent quand je me brosse les dents.
+1387 | corps | صُدْغٌ | tempe | n | B2 | ṣudgh | أَصْدَاغٌ | ضَغَطَ الطَّبِيبُ عَلَى صُدْغِ الْمَرِيضِ. | Le médecin a appuyé sur la tempe du patient.
+1390 | corps | إِبْطٌ | aisselle | n | B2 | ibṭ | آبَاطٌ | وَضَعَ الطَّبِيبُ الْمِحْرَارَ تَحْتَ إِبْطِي. | Le médecin a placé le thermomètre sous mon aisselle.
+1391 | corps | حِجْرٌ | giron, genoux (où l'on assoit un enfant) | n | B2 | ḥijr | حُجُورٌ | جَلَسَ الطِّفْلُ فِي حِجْرِ أُمِّهِ. | L'enfant s'est assis sur les genoux de sa mère.
+1394 | corps | أُنْمُلَةٌ | bout du doigt, phalange | n | B2 | unmula | أَنَامِلُ | جُرِحَتْ أُنْمُلَةُ إِصْبَعِي بِالسِّكِّينِ. | Le bout de mon doigt a été entaillé par le couteau.
+1396 | corps | قُشَعْرِيرَةٌ | frisson, chair de poule | n | B2 | qushaʿrīra | - | أَصَابَتْنِي قُشَعْرِيرَةٌ مِنَ الْبَرْدِ. | J'ai eu des frissons à cause du froid.
+1397 | corps | فُوَاقٌ | hoquet | n | B2 | fuwāq | - | أَصَابَهُ فُوَاقٌ بَعْدَ الضَّحِكِ. | Il a eu le hoquet après avoir ri.
+1399 | corps | تَنَهَّدَ | soupirer | v | B2 | tanahhada | يَتَنَهَّدُ · تَنَهُّدٌ | تَنَهَّدَتِ الْأُمُّ مِنَ التَّعَبِ. | La mère a soupiré de fatigue.
+1400 | corps | أُغْمِيَ عَلَيْهِ | s'évanouir | expr | B2 | ughmiya ʿalayh | - | أُغْمِيَ عَلَى الرَّجُلِ مِنْ شِدَّةِ الْحَرِّ. | L'homme s'est évanoui à cause de la forte chaleur.
+1409 | corps | خَدِرٌ | engourdi | adj | B2 | khadir | خَدِرَةٌ · خَدِرُونَ | رِجْلِي خَدِرَةٌ مِنْ طُولِ الْجُلُوسِ. | Ma jambe est engourdie à force de rester assis longtemps.
+1411 | corps | مُتَوَرِّمٌ | enflé | adj | B2 | mutawarrim | مُتَوَرِّمَةٌ · مُتَوَرِّمُونَ | كَاحِلُ اللَّاعِبِ مُتَوَرِّمٌ بَعْدَ السُّقُوطِ. | La cheville du joueur est enflée après la chute.
+1418 | corps | حَاسَّةٌ سَادِسَةٌ | sixième sens | n | B2 | ḥāssa sādisa | - | تَقُولُ جَدَّتِي إِنَّ لِلْأُمِّ حَاسَّةً سَادِسَةً. | Ma grand-mère dit que les mères ont un sixième sens.
+1419 | corps | لُغَةُ الْجَسَدِ | langage corporel | n | B2 | lugha al-jasad | - | تُظْهِرُ لُغَةُ الْجَسَدِ مَشَاعِرَ الْإِنْسَانِ. | Le langage corporel révèle les sentiments d'une personne.
+1420 | corps | تَعْبِيرُ الْوَجْهِ | expression du visage | n | B2 | taʿbīr al-wajh | تَعَابِيرُ الْوَجْهِ | كَانَ تَعْبِيرُ وَجْهِهِ يَدُلُّ عَلَى الْفَرَحِ. | L'expression de son visage montrait la joie.
+1434 | corps | فَصِيلَةُ الدَّمِ | groupe sanguin | n | B2 | faṣīla ad-dam | فَصَائِلُ الدَّمِ | مَا هِيَ فَصِيلَةُ دَمِكَ؟ | Quel est ton groupe sanguin ?
+1435 | corps | دَرَجَةُ حَرَارَةِ الْجِسْمِ | température corporelle | n | B2 | daraja ḥarāra al-jism | - | ارْتَفَعَتْ دَرَجَةُ حَرَارَةِ الْجِسْمِ إِلَى تِسْعٍ وَثَلَاثِينَ دَرَجَةً. | La température du corps est montée à trente-neuf degrés.
+1438 | corps | وَجْنَةٌ | pommette, joue | n | B2 | wajna | وَجَنَاتٌ | احْمَرَّتْ وَجْنَتَا الْبِنْتِ مِنَ الْخَجَلِ. | Les joues de la fille ont rougi de timidité.
+1440 | corps | لَوْحُ الْكَتِفِ | omoplate | n | B2 | lawḥ al-katif | أَلْوَاحُ الْكَتِفِ | يَظْهَرُ لَوْحُ الْكَتِفِ تَحْتَ الْجِلْدِ. | L'omoplate se voit sous la peau.
+1451 | corps | قَفَصٌ صَدْرِيٌّ | cage thoracique | n | B2 | qafaṣ ṣadriyy | أَقْفَاصٌ صَدْرِيَّةٌ | يَحْمِي الْقَفَصُ الصَّدْرِيُّ الْقَلْبَ وَالرِّئَتَيْنِ. | La cage thoracique protège le cœur et les poumons.
+1453 | corps | وِعَاءٌ دَمَوِيٌّ | vaisseau sanguin | n | B2 | wiʿāʾ damawiyy | أَوْعِيَةٌ دَمَوِيَّةٌ | تَنْقُلُ الْأَوْعِيَةُ الدَّمَوِيَّةُ الدَّمَ إِلَى الْأَعْضَاءِ. | Les vaisseaux sanguins transportent le sang vers les organes.
+1454 | corps | خَلِيَّةٌ دَمَوِيَّةٌ | cellule sanguine | n | B2 | khaliyya damawiyya | خَلَايَا دَمَوِيَّةٌ | فِي الدَّمِ خَلَايَا دَمَوِيَّةٌ حَمْرَاءُ وَبَيْضَاءُ. | Dans le sang, il y a des cellules sanguines rouges et blanches.
+1462 | corps | زَائِدَةٌ دُودِيَّةٌ | appendice | n | B2 | zāʾida dūdiyya | زَوَائِدُ دُودِيَّةٌ | أَزَالَ الْجَرَّاحُ الزَّائِدَةَ الدُّودِيَّةَ مِنَ الْمَرِيضِ. | Le chirurgien a retiré l'appendice du malade.
+1463 | corps | لَوْزَةٌ | amygdale | n | B2 | lawza | لَوْزَاتٌ | اِلْتَهَبَتْ لَوْزَتَا الطِّفْلِ فَارْتَفَعَتْ حَرَارَتُهُ. | Les amygdales de l'enfant se sont enflammées et sa fièvre a monté.
+1473 | corps | تَرْقُوَةٌ | clavicule | n | B2 | tarquwa | تَرَاقٍ | كُسِرَتْ تَرْقُوَةُ اللَّاعِبِ فِي الْمُبَارَاةِ. | La clavicule du joueur s'est cassée pendant le match.
+1485 | corps | تُفَّاحَةُ آدَمَ | pomme d'Adam | n | B2 | tuffāḥa ādam | - | تَظْهَرُ تُفَّاحَةُ آدَمَ فِي رَقَبَةِ الرَّجُلِ. | La pomme d'Adam se voit dans le cou de l'homme.
+1486 | corps | فَرْوَةُ الرَّأْسِ | cuir chevelu | n | B2 | farwa ar-raʾs | - | تُسَبِّبُ الْقِشْرَةُ حِكَّةً فِي فَرْوَةِ الرَّأْسِ. | Les pellicules provoquent des démangeaisons du cuir chevelu.
+1496 | corps | فَرْقُ الشَّعْرِ | raie (des cheveux) | n | B2 | farq ash-shaʿr | - | جَعَلَ الْأَبُ فَرْقَ الشَّعْرِ عَلَى الْجَانِبِ. | Le père a fait sa raie sur le côté.
+1561 | corps | أَوْتَارٌ صَوْتِيَّةٌ | cordes vocales | n | B2 | awtār ṣawtiyya | - | تَتَأَثَّرُ الْأَوْتَارُ الصَّوْتِيَّةُ بِالصُّرَاخِ الْكَثِيرِ. | Les cordes vocales souffrent quand on crie beaucoup.
+1562 | corps | نُخَاعٌ شَوْكِيٌّ | moelle épinière | n | B2 | nukhāʿ shawkiyy | - | يَمُرُّ النُّخَاعُ الشَّوْكِيُّ دَاخِلَ الْعَمُودِ الْفَقْرِيِّ. | La moelle épinière passe à l'intérieur de la colonne vertébrale.
+1581 | corps | كَثٌّ | touffu, épais | adj | B2 | kathth | كَثَّةٌ · كِثَاثٌ | لِلرَّجُلِ لِحْيَةٌ كَثَّةٌ بَيْضَاءُ. | L'homme a une barbe blanche et touffue.
+1582 | corps | مُخَاطٌ | mucus, morve | n | B2 | mukhāṭ | - | يَسِيلُ الْمُخَاطُ مِنْ أَنْفِ الطِّفْلِ الْمَزْكُومِ. | La morve coule du nez de l'enfant enrhumé.
+1588 | couleurs | حَالِكٌ | noir de jais, très sombre | adj | B2 | ḥālik | حَالِكَةٌ · حَوَالِكُ | خَرَجْنَا فِي لَيْلٍ حَالِكٍ. | Nous sommes sortis par une nuit noire.
+1366 | corps | بَشَرَةٌ | peau, teint | n | C1 | bashara | بَشَرَاتٌ | تَحْمِي الْكَرِيمَاتُ الْبَشَرَةَ مِنَ الشَّمْسِ. | Les crèmes protègent la peau du soleil.
+1374 | corps | وَتَرٌ | tendon | n | C1 | watar | أَوْتَارٌ | اِلْتَهَبَ وَتَرُ الْعَدَّاءِ بَعْدَ السِّبَاقِ. | Le tendon du coureur s'est enflammé après la course.
+1382 | corps | بُرْعُمٌ ذَوْقِيٌّ | papille gustative | n | C1 | burʿum dhawqiyy | بَرَاعِمُ ذَوْقِيَّةٌ | عَلَى اللِّسَانِ بَرَاعِمُ ذَوْقِيَّةٌ كَثِيرَةٌ. | Il y a beaucoup de papilles gustatives sur la langue.
+1388 | corps | شَحْمَةُ الْأُذُنِ | lobe de l'oreille | n | C1 | shaḥma al-udhun | - | عَلَّقَتِ الْبِنْتُ قُرْطًا فِي شَحْمَةِ أُذُنِهَا. | La fille a accroché une boucle d'oreille à son lobe.
+1393 | corps | أَخْمَصُ الْقَدَمِ | plante du pied | n | C1 | akhmaṣ al-qadam | أَخَامِصُ الْقَدَمِ | جُرِحَ أَخْمَصُ قَدَمِي بِقِطْعَةِ زُجَاجٍ. | La plante de mon pied a été coupée par un morceau de verre.
+1403 | corps | صَرَّ | grincer (des dents) | v | C1 | ṣarra | يَصِرُّ · صَرِيرٌ | صَرَّ الْغَاضِبُ بِأَسْنَانِهِ وَلَمْ يَتَكَلَّمْ. | L'homme en colère a grincé des dents sans parler.
+1413 | corps | مَبْهُورٌ | essoufflé, ébloui | adj | C1 | mabhūr | مَبْهُورَةٌ · مَبْهُورُونَ | وَصَلَ الْعَدَّاءُ مَبْهُورَ الْأَنْفَاسِ. | Le coureur est arrivé à bout de souffle.
+1450 | corps | مَسَامُّ | pores | n | C1 | masāmm | - | تَتَّسِعُ مَسَامُّ الْجِلْدِ فِي الْحَرِّ. | Les pores de la peau se dilatent quand il fait chaud.
+1464 | corps | شَبَكِيَّةٌ | rétine | n | C1 | shabakiyya | - | تَسْتَقْبِلُ الشَّبَكِيَّةُ الضَّوْءَ دَاخِلَ الْعَيْنِ. | La rétine reçoit la lumière à l'intérieur de l'œil.
+1467 | corps | قَصَبَةٌ هَوَائِيَّةٌ | trachée | n | C1 | qaṣaba hawāʾiyya | قَصَبَاتٌ هَوَائِيَّةٌ | يَمُرُّ الْهَوَاءُ فِي الْقَصَبَةِ الْهَوَائِيَّةِ إِلَى الرِّئَتَيْنِ. | L'air passe par la trachée jusqu'aux poumons.
+1471 | corps | بَنْكِرِيَاسٌ | pancréas | n | C1 | bankiriyās | - | يُنْتِجُ الْبَنْكِرِيَاسُ الْإِنْسُولِينَ. | Le pancréas produit l'insuline.
+1482 | corps | ثَنِيَّةٌ | incisive | n | C1 | thaniyya | ثَنَايَا | نَبَتَتْ لِلطِّفْلِ ثَنِيَّةٌ جَدِيدَةٌ. | Une nouvelle incisive a poussé chez l'enfant.
+1503 | corps | بَطْنِيٌّ | abdominal | adj | C1 | baṭniyy | بَطْنِيَّةٌ | تُقَوِّي هٰذِهِ التَّمَارِينُ الْعَضَلَاتِ الْبَطْنِيَّةَ. | Ces exercices renforcent les muscles abdominaux.
+1511 | corps | مُلْتَحٍ | barbu | adj | C1 | multaḥ | مُلْتَحِيَةٌ · مُلْتَحُونَ | دَخَلَ رَجُلٌ مُلْتَحٍ إِلَى الْمَسْجِدِ. | Un homme barbu est entré dans la mosquée.
+1532 | corps | حَبْلٌ سُرِّيٌّ | cordon ombilical | n | C1 | ḥabl surriyy | حِبَالٌ سُرِّيَّةٌ | قَطَعَتِ الْقَابِلَةُ الْحَبْلَ السُّرِّيَّ. | La sage-femme a coupé le cordon ombilical.
+1548 | corps | بَالَ | uriner | v | C1 | bāla | يَبُولُ · بَوْلٌ | بَالَ الطِّفْلُ الصَّغِيرُ فِي ثِيَابِهِ. | Le petit enfant a uriné dans ses vêtements.
+1557 | corps | بُطَيْنٌ | ventricule | n | C1 | buṭayn | بُطَيْنَاتٌ | لِلْقَلْبِ بُطَيْنَانِ وَأُذَيْنَانِ. | Le cœur a deux ventricules et deux oreillettes.
+1567 | corps | بَوْلِيٌّ | urinaire | adj | C1 | bawliyy | بَوْلِيَّةٌ | عَالَجَ الطَّبِيبُ اِلْتِهَابًا فِي الْمَجَارِي الْبَوْلِيَّةِ. | Le médecin a soigné une infection des voies urinaires.
+1507 | adjectifs | خَلْفِيٌّ | postérieur, arrière | adj | C2 | khalfiyy | خَلْفِيَّةٌ | الْبَابُ الْخَلْفِيُّ لِلسَّيَّارَةِ مَفْتُوحٌ. | La porte arrière de la voiture est ouverte.
+1517 | corps | فَصٌّ | lobe (d'un organe) | n | C2 | faṣṣ | فُصُوصٌ | لِلرِّئَةِ الْيُمْنَى ثَلَاثَةُ فُصُوصٍ. | Le poumon droit a trois lobes.
+1523 | corps | فَقَارَةٌ | vertèbre | n | C2 | faqāra | فَقَارَاتٌ | فِي عُنُقِ الْإِنْسَانِ سَبْعُ فَقَارَاتٍ. | Le cou de l'être humain compte sept vertèbres.
+1530 | corps | قَطَنِيٌّ | lombaire | adj | C2 | qaṭaniyy | قَطَنِيَّةٌ | أَجْرَى الطَّبِيبُ تَصْوِيرًا لِلْفَقَرَاتِ الْقَطَنِيَّةِ. | Le médecin a fait une imagerie des vertèbres lombaires.
+1537 | corps | غُدَّةٌ نُخَامِيَّةٌ | hypophyse | n | C2 | ghudda nukhāmiyya | غُدَدٌ نُخَامِيَّةٌ | تُفْرِزُ الْغُدَّةُ النُّخَامِيَّةُ هُرْمُونَاتِ النُّمُوِّ. | L'hypophyse sécrète les hormones de croissance.
+1555 | corps | فَكٌّ سُفْلِيٌّ | mandibule | n | C2 | fakk sufliyy | فُكُوكٌ سُفْلِيَّةٌ | كُسِرَ الْفَكُّ السُّفْلِيُّ فِي الْحَادِثِ. | La mandibule a été fracturée dans l'accident.
+1578 | corps | شِرْيَانٌ سُبَاتِيٌّ | artère carotide | n | C2 | shiryān subātiyy | شَرَايِينُ سُبَاتِيَّةٌ | يَمُرُّ الشِّرْيَانُ السُّبَاتِيُّ فِي جَانِبِ الْعُنُقِ. | L'artère carotide passe sur le côté du cou.
+1598 | sante | مَغَصٌ | colique, mal de ventre | n | A2 | maghaṣ | - | أُصِيبَ الطِّفْلُ بِمَغَصٍ شَدِيدٍ فِي الْبَطْنِ. | L'enfant a eu de fortes coliques au ventre.
+1599 | sante | اِلْتِهَابُ الْحَلْقِ | mal de gorge, angine | n | A2 | iltihāb al-ḥalq | - | اِلْتِهَابُ الْحَلْقِ يَمْنَعُنِي مِنَ الْكَلَامِ. | Le mal de gorge m'empêche de parler.
+1601 | sante | طَبِيبُ أَسْنَانٍ | dentiste | n | A2 | ṭabīb asnān | أَطِبَّاءُ أَسْنَانٍ | ذَهَبْتُ إِلَى طَبِيبِ الْأَسْنَانِ لِيَفْحَصَ أَسْنَانِي. | Je suis allé chez le dentiste pour qu'il examine mes dents.
+1602 | sante | سَيَّارَةُ إِسْعَافٍ | ambulance | n | A2 | sayyāra isʿāf | سَيَّارَاتُ إِسْعَافٍ | وَصَلَتْ سَيَّارَةُ الْإِسْعَافِ بَعْدَ دَقَائِقَ. | L'ambulance est arrivée au bout de quelques minutes.
+1615 | sante | قَاعَةُ الِانْتِظَارِ | salle d'attente | n | A2 | qāʿa al-intiẓār | قَاعَاتُ الِانْتِظَارِ | جَلَسَ الْمَرْضَى فِي قَاعَةِ الِانْتِظَارِ. | Les malades se sont assis dans la salle d'attente.
+1626 | sante | إِنْفِلُونْزَا | grippe | n | A2 | infilūnzā | - | أُصِيبَ أَخِي بِالْإِنْفِلُونْزَا فِي الشِّتَاءِ. | Mon frère a attrapé la grippe en hiver.
+1701 | sante | أَسْبِرِينٌ | aspirine | n | A2 | asbirīn | - | تَنَاوَلْتُ حَبَّةَ أَسْبِرِينٍ لِلصُّدَاعِ. | J'ai pris un cachet d'aspirine pour le mal de tête.
+1702 | sante | بَارَاسِيتَامُولٌ | paracétamol | n | A2 | bārāsītāmūl | - | يُعْطَى الْبَارَاسِيتَامُولُ لِلْأَطْفَالِ عِنْدَ الْحُمَّى. | On donne du paracétamol aux enfants en cas de fièvre.
+1720 | sante | سِيجَارَةٌ | cigarette | n | A2 | sījāra | سَجَائِرُ | تَضُرُّ السِّيجَارَةُ بِالصِّحَّةِ. | La cigarette nuit à la santé.
+2009 | sante | لَدْغَةٌ | piqûre, morsure (d'insecte) | n | A2 | ladgha | لَدَغَاتٌ | آلَمَتْنِي لَدْغَةُ النَّحْلَةِ. | La piqûre de l'abeille m'a fait mal.
+2012 | sante | شَرَابُ السُّعَالِ | sirop contre la toux | n | A2 | sharāb as-suʿāl | - | أَخَذَ الْوَلَدُ مِلْعَقَةً مِنْ شَرَابِ السُّعَالِ. | Le garçon a pris une cuillère de sirop contre la toux.
+2016 | sante | حَجَزَ مَوْعِدًا | prendre rendez-vous | expr | A2 | ḥajaza mawʿidā | - | حَجَزْتُ مَوْعِدًا عِنْدَ الطَّبِيبِ يَوْمَ الثُّلَاثَاءِ. | J'ai pris rendez-vous chez le médecin mardi.
+2060 | sante | فَحْصُ النَّظَرِ | examen de la vue | n | A2 | faḥṣ an-naẓar | - | أَجْرَيْتُ فَحْصَ النَّظَرِ عِنْدَ طَبِيبِ الْعُيُونِ. | J'ai passé l'examen de la vue chez l'ophtalmologue.
+2066 | sante | طَبِيبُ الْعَائِلَةِ | médecin de famille | n | A2 | ṭabīb al-ʿāʾila | أَطِبَّاءُ الْعَائِلَةِ | يَعْرِفُ طَبِيبُ الْعَائِلَةِ تَارِيخَنَا الصِّحِّيَّ. | Le médecin de famille connaît notre histoire médicale.
+1604 | sante | لَائِقٌ بَدَنِيًّا | en forme (physiquement) | adj | B1 | lāʾiq badaniyyā | لَائِقَةٌ بَدَنِيًّا | يَتَمَرَّنُ الْجُنْدِيُّ لِيَبْقَى لَائِقًا بَدَنِيًّا. | Le soldat s'entraîne pour rester en forme.
+1605 | sante | نَحُفَ | maigrir | v | B1 | naḥufa | يَنْحُفُ · نَحَافَةٌ | نَحُفَ جَدِّي بَعْدَ الْمَرَضِ. | Mon grand-père a maigri après la maladie.
+1607 | sante | ضَغْطٌ نَفْسِيٌّ | stress | n | B1 | ḍaghṭ nafsiyy | ضُغُوطٌ نَفْسِيَّةٌ | يَشْعُرُ الطُّلَّابُ بِضَغْطٍ نَفْسِيٍّ قَبْلَ الِامْتِحَانِ. | Les élèves ressentent du stress avant l'examen.
+1609 | sante | كُرْسِيٌّ مُتَحَرِّكٌ | fauteuil roulant | n | B1 | kursiyy mutaḥarrik | كَرَاسِيُّ مُتَحَرِّكَةٌ | يَسْتَعْمِلُ جَدِّي كُرْسِيًّا مُتَحَرِّكًا. | Mon grand-père utilise un fauteuil roulant.
+1611 | sante | فَحْصٌ طِبِّيٌّ | bilan de santé, examen médical | n | B1 | faḥṣ ṭibbiyy | فُحُوصٌ طِبِّيَّةٌ | أَجْرَيْتُ فَحْصًا طِبِّيًّا شَامِلًا هٰذَا الْعَامَ. | J'ai passé un bilan de santé complet cette année.
+1618 | sante | أَشِعَّةٌ سِينِيَّةٌ | radiographie, rayons X | n | B1 | ashiʿʿa sīniyya | - | طَلَبَ الطَّبِيبُ أَشِعَّةً سِينِيَّةً لِلصَّدْرِ. | Le médecin a demandé une radiographie du thorax.
+1619 | sante | تَحْلِيلُ الدَّمِ | prise de sang, analyse de sang | n | B1 | taḥlīl ad-dam | تَحَالِيلُ الدَّمِ | أَجْرَيْتُ تَحْلِيلَ الدَّمِ صَبَاحَ الْيَوْمِ. | J'ai fait ma prise de sang ce matin.
+1622 | sante | مِحْرَارٌ | thermomètre | n | B1 | miḥrār | مَحَارِيرُ | وَضَعَتِ الْأُمُّ الْمِحْرَارَ تَحْتَ لِسَانِ الطِّفْلِ. | La mère a mis le thermomètre sous la langue de l'enfant.
+1630 | sante | نَوْبَةٌ قَلْبِيَّةٌ | crise cardiaque | n | B1 | nawba qalbiyya | نَوْبَاتٌ قَلْبِيَّةٌ | أُصِيبَ الرَّجُلُ بِنَوْبَةٍ قَلْبِيَّةٍ فَنُقِلَ إِلَى الْمُسْتَشْفَى. | L'homme a eu une crise cardiaque et a été transporté à l'hôpital.
+1633 | sante | حَرْقٌ | brûlure | n | B1 | ḥarq | حُرُوقٌ | أُصِيبَتْ يَدُهَا بِحَرْقٍ مِنَ الْمَاءِ السَّاخِنِ. | Sa main a été brûlée par l'eau chaude.
+1647 | sante | صِحَّةٌ نَفْسِيَّةٌ | santé mentale | n | B1 | ṣiḥḥa nafsiyya | - | الصِّحَّةُ النَّفْسِيَّةُ مُهِمَّةٌ كَالصِّحَّةِ الْجَسَدِيَّةِ. | La santé mentale est aussi importante que la santé physique.
+1649 | sante | نِظَامٌ غِذَائِيٌّ | régime alimentaire | n | B1 | niẓām ghidhāʾiyy | أَنْظِمَةٌ غِذَائِيَّةٌ | يَتَّبِعُ جَدِّي نِظَامًا غِذَائِيًّا مُتَوَازِنًا. | Mon grand-père suit un régime alimentaire équilibré.
+1657 | sante | نَمَطُ حَيَاةٍ | mode de vie | n | B1 | namaṭ ḥayā | أَنْمَاطُ حَيَاةٍ | نَصَحَنِي الطَّبِيبُ بِتَغْيِيرِ نَمَطِ حَيَاتِي. | Le médecin m'a conseillé de changer de mode de vie.
+1664 | sante | عَدَسَاتٌ لَاصِقَةٌ | lentilles de contact | n | B1 | ʿadasāt lāṣiqa | - | تَضَعُ أُخْتِي عَدَسَاتٍ لَاصِقَةً بَدَلَ النَّظَّارَةِ. | Ma sœur met des lentilles de contact au lieu de lunettes.
+1666 | sante | عُكَّازٌ | béquille, canne | n | B1 | ʿukkāz | عَكَاكِيزُ | يَمْشِي جَدِّي مُعْتَمِدًا عَلَى عُكَّازٍ. | Mon grand-père marche en s'appuyant sur une canne.
+1667 | sante | مُعَاقٌ | handicapé | adj | B1 | muʿāq | مُعَاقَةٌ · مُعَاقُونَ | يَحْتَاجُ الْمُعَاقُ إِلَى مَمَرٍّ خَاصٍّ فِي الْمَبْنَى. | La personne handicapée a besoin d'un passage spécial dans le bâtiment.
+1672 | sante | حِكَّةٌ | démangeaison | n | B1 | ḥikka | - | أَشْعُرُ بِحِكَّةٍ فِي ذِرَاعِي. | J'ai des démangeaisons au bras.
+1675 | sante | إِبْرَةٌ | aiguille | n | B1 | ibra | إِبَرٌ | خَافَ الطِّفْلُ مِنْ إِبْرَةِ الطَّبِيبِ. | L'enfant a eu peur de l'aiguille du médecin.
+1676 | sante | ضَغْطُ الدَّمِ | tension artérielle | n | B1 | ḍaghṭ ad-dam | - | قَاسَتِ الْمُمَرِّضَةُ ضَغْطَ الدَّمِ. | L'infirmière a mesuré la tension artérielle.
+1677 | sante | كَبْسُولَةٌ | gélule, capsule | n | B1 | kabsūla | كَبْسُولَاتٌ | اِبْتَلَعَ الْمَرِيضُ كَبْسُولَةً بِالْمَاءِ. | Le malade a avalé une gélule avec de l'eau.
+1680 | sante | إِجَازَةٌ مَرَضِيَّةٌ | congé maladie, arrêt de travail | n | B1 | ijāza maraḍiyya | إِجَازَاتٌ مَرَضِيَّةٌ | أَخَذَ الْمُوَظَّفُ إِجَازَةً مَرَضِيَّةً لِثَلَاثَةِ أَيَّامٍ. | L'employé a pris un arrêt maladie de trois jours.
+1683 | sante | سَمِنَ | grossir | v | B1 | samina | يَسْمَنُ · سِمَنٌ | سَمِنَ أَخِي لِأَنَّهُ لَا يَتَحَرَّكُ. | Mon frère a grossi parce qu'il ne bouge pas.
+1689 | sante | تَسَمُّمٌ غِذَائِيٌّ | intoxication alimentaire | n | B1 | tasammum ghidhāʾiyy | - | أُصِيبَ الضُّيُوفُ بِتَسَمُّمٍ غِذَائِيٍّ بَعْدَ الْوَلِيمَةِ. | Les invités ont eu une intoxication alimentaire après le festin.
+1708 | sante | مُتَبَرِّعٌ بِالدَّمِ | donneur de sang | n | B1 | mutabarriʿ bi-d-dam | مُتَبَرِّعُونَ بِالدَّمِ | يَحْتَاجُ الْمُسْتَشْفَى إِلَى مُتَبَرِّعِينَ بِالدَّمِ. | L'hôpital a besoin de donneurs de sang.
+1715 | sante | حَشْوَةٌ | plombage | n | B1 | ḥashwa | حَشَوَاتٌ | وَضَعَ الطَّبِيبُ حَشْوَةً فِي سِنِّي الْمُسَوَّسَةِ. | Le dentiste a mis un plombage dans ma dent cariée.
+1717 | sante | ضِرْسُ الْعَقْلِ | dent de sagesse | n | B1 | ḍirs al-ʿaql | أَضْرَاسُ الْعَقْلِ | نَبَتَ ضِرْسُ الْعَقْلِ فِي فَمِي فَتَأَلَّمْتُ. | Ma dent de sagesse a poussé et j'ai souffert.
+1725 | sante | مُدَخِّنٌ | fumeur | n | B1 | mudakhkhin | مُدَخِّنُونَ | يَجِبُ عَلَى الْمُدَخِّنِ أَنْ يَتْرُكَ التَّدْخِينَ. | Le fumeur doit arrêter de fumer.
+1728 | sante | تَبْغٌ | tabac | n | B1 | tabgh | - | يَضُرُّ التَّبْغُ بِالرِّئَتَيْنِ. | Le tabac nuit aux poumons.
+2008 | sante | وَرَمٌ | enflure, tumeur | n | B1 | waram | أَوْرَامٌ | ظَهَرَ وَرَمٌ فِي قَدَمِ الطِّفْلِ. | Une enflure est apparue au pied de l'enfant.
+2010 | sante | جُدَرِيٌّ مَائِيٌّ | varicelle | n | B1 | judariyy māʾiyy | - | أُصِيبَ ابْنُ جَارِنَا بِالْجُدَرِيِّ الْمَائِيِّ. | Le fils de notre voisin a attrapé la varicelle.
+2011 | sante | عُسْرُ الْهَضْمِ | indigestion | n | B1 | ʿusr al-haḍm | - | سَبَّبَ لِي الْأَكْلُ الْكَثِيرُ عُسْرَ الْهَضْمِ. | Manger trop m'a donné une indigestion.
+2013 | sante | قَطْرَةُ الْعَيْنِ | collyre, gouttes pour les yeux | n | B1 | qaṭra al-ʿayn | قَطَرَاتُ الْعَيْنِ | اِسْتَعْمَلْتُ قَطْرَةَ الْعَيْنِ مَرَّتَيْنِ فِي الْيَوْمِ. | J'ai mis le collyre deux fois par jour.
+2019 | sante | تَسَوُّسُ الْأَسْنَانِ | carie dentaire | n | B1 | tasawwus al-asnān | - | تُسَبِّبُ الْحَلْوَى تَسَوُّسَ الْأَسْنَانِ. | Les sucreries provoquent la carie des dents.
+2062 | sante | اِخْتِبَارُ الْحَمْلِ | test de grossesse | n | B1 | ikhtibār al-ḥaml | - | أَجْرَتِ الزَّوْجَةُ اخْتِبَارَ الْحَمْلِ فَكَانَتِ النَّتِيجَةُ إِيجَابِيَّةً. | L'épouse a fait le test de grossesse et le résultat était positif.
+2067 | sante | قَائِمَةُ الِانْتِظَارِ | liste d'attente | n | B1 | qāʾima al-intiẓār | قَوَائِمُ الِانْتِظَارِ | اِسْمِي فِي قَائِمَةِ الِانْتِظَارِ. | Mon nom est sur la liste d'attente.
+2082 | sante | مُنَوِّمٌ | somnifère | n | B1 | munawwim | مُنَوِّمَاتٌ | لَا يَأْخُذُ الْمَرِيضُ الْمُنَوِّمَ إِلَّا بِوَصْفَةٍ. | Le malade ne prend le somnifère que sur ordonnance.
+2087 | sante | رُعَافٌ | saignement de nez | n | B1 | ruʿāf | - | أَصَابَهُ رُعَافٌ مِنَ الْحَرِّ. | Il a saigné du nez à cause de la chaleur.
+2112 | sante | اِلْتَوَى | se tordre | v | B1 | iltawā | يَلْتَوِي · اِلْتِوَاءٌ | اِلْتَوَى كَاحِلُهُ أَثْنَاءَ الْجَرْيِ. | Sa cheville s'est tordue pendant qu'il courait.
+1616 | sante | نَقَّالَةٌ | brancard | n | B2 | naqqāla | نَقَّالَاتٌ | حَمَلَ الْمُسْعِفُونَ الْجَرِيحَ عَلَى نَقَّالَةٍ. | Les secouristes ont transporté le blessé sur un brancard.
+1620 | sante | لَقَّحَ | vacciner | v | B2 | laqqaḥa | يُلَقِّحُ · تَلْقِيحٌ | لَقَّحَ الطَّبِيبُ الطِّفْلَ ضِدَّ الْحَصْبَةِ. | Le médecin a vacciné l'enfant contre la rougeole.
+1624 | sante | مُضَادٌّ حَيَوِيٌّ | antibiotique | n | B2 | muḍādd ḥayawiyy | مُضَادَّاتٌ حَيَوِيَّةٌ | وَصَفَ الطَّبِيبُ مُضَادًّا حَيَوِيًّا لِلْعَدْوَى. | Le médecin a prescrit un antibiotique contre l'infection.
+1625 | sante | أَثَرٌ جَانِبِيٌّ | effet secondaire | n | B2 | athar jānibiyy | آثَارٌ جَانِبِيَّةٌ | ظَهَرَ أَثَرٌ جَانِبِيٌّ بَعْدَ تَنَاوُلِ الدَّوَاءِ. | Un effet secondaire est apparu après la prise du médicament.
+1628 | sante | رَبْوٌ | asthme | n | B2 | rabw | - | يَحْمِلُ مَرِيضُ الرَّبْوِ جِهَازًا لِلتَّنَفُّسِ. | Le patient asthmatique porte un appareil pour respirer.
+1629 | sante | دَاءُ السُّكَّرِيِّ | diabète | n | B2 | dāʾ as-sukkariyy | - | يُعَانِي عَمِّي مِنْ دَاءِ السُّكَّرِيِّ. | Mon oncle souffre de diabète.
+1631 | sante | اِرْتِفَاعُ ضَغْطِ الدَّمِ | hypertension | n | B2 | irtifāʿ ḍaghṭ ad-dam | - | يُسَبِّبُ الْمِلْحُ الْكَثِيرُ ارْتِفَاعَ ضَغْطِ الدَّمِ. | Trop de sel provoque l'hypertension.
+1635 | sante | غُرْزَةٌ | point de suture | n | B2 | ghurza | غُرَزٌ | وَضَعَ الطَّبِيبُ ثَلَاثَ غُرَزٍ فِي الْجُرْحِ. | Le médecin a mis trois points de suture à la plaie.
+1642 | sante | غَثَيَانٌ | nausée | n | B2 | ghathayān | - | أَشْعُرُ بِغَثَيَانٍ فِي السَّيَّارَةِ. | J'ai la nausée en voiture.
+1643 | sante | قَاءَ | vomir | v | B2 | qāʾa | يَقِيءُ · قَيْءٌ | قَاءَ الطِّفْلُ بَعْدَ الْأَكْلِ. | L'enfant a vomi après le repas.
+1646 | sante | نَقَاهَةٌ | convalescence | n | B2 | naqāha | - | يَقْضِي الْمَرِيضُ فَتْرَةَ النَّقَاهَةِ فِي الْبَيْتِ. | Le malade passe sa convalescence à la maison.
+1648 | sante | إِسْعَافَاتٌ أَوَّلِيَّةٌ | premiers secours | n | B2 | isʿāfāt awwaliyya | - | تَعَلَّمْنَا الْإِسْعَافَاتِ الْأَوَّلِيَّةَ فِي الْمَدْرَسَةِ. | Nous avons appris les premiers secours à l'école.
+1650 | sante | رِعَايَةٌ صِحِّيَّةٌ | soins de santé | n | B2 | riʿāya ṣiḥḥiyya | - | تُقَدِّمُ الدَّوْلَةُ رِعَايَةً صِحِّيَّةً مَجَّانِيَّةً. | L'État fournit des soins de santé gratuits.
+1651 | sante | تَأْمِينٌ صِحِّيٌّ | assurance maladie | n | B2 | taʾmīn ṣiḥḥiyy | - | يَدْفَعُ الْمُوَظَّفُ اشْتِرَاكًا فِي التَّأْمِينِ الصِّحِّيِّ. | L'employé verse une cotisation à l'assurance maladie.
+1652 | sante | مِلَفٌّ طِبِّيٌّ | dossier médical | n | B2 | milaff ṭibbiyy | مِلَفَّاتٌ طِبِّيَّةٌ | فَتَحَتِ الْمُمَرِّضَةُ الْمِلَفَّ الطِّبِّيَّ لِلْمَرِيضِ. | L'infirmière a ouvert le dossier médical du patient.
+1661 | sante | مُعْدٍ | contagieux | adj | B2 | muʿd | مُعْدِيَةٌ | الزُّكَامُ مَرَضٌ مُعْدٍ. | Le rhume est une maladie contagieuse.
+1662 | sante | جَائِحَةٌ | pandémie | n | B2 | jāʾiḥa | جَوَائِحُ | غَيَّرَتِ الْجَائِحَةُ حَيَاةَ النَّاسِ. | La pandémie a changé la vie des gens.
+1663 | sante | حَجْرٌ صِحِّيٌّ | quarantaine | n | B2 | ḥajr ṣiḥḥiyy | - | بَقِيَ الْمُسَافِرُ فِي الْحَجْرِ الصِّحِّيِّ أُسْبُوعَيْنِ. | Le voyageur est resté en quarantaine deux semaines.
+1679 | sante | غُرْفَةُ الْعَمَلِيَّاتِ | bloc opératoire | n | B2 | ghurfa al-ʿamaliyyāt | - | دَخَلَ الْجَرَّاحُ غُرْفَةَ الْعَمَلِيَّاتِ. | Le chirurgien est entré dans le bloc opératoire.
+1681 | sante | صِحَّةٌ عَامَّةٌ | santé publique | n | B2 | ṣiḥḥa ʿāmma | - | تَهْتَمُّ وِزَارَةُ الصِّحَّةِ بِالصِّحَّةِ الْعَامَّةِ. | Le ministère de la Santé s'occupe de la santé publique.
+1685 | sante | مُعَالِجٌ | thérapeute | n | B2 | muʿālij | مُعَالِجُونَ | يَزُورُ الْمَرِيضُ الْمُعَالِجَ كُلَّ أُسْبُوعٍ. | Le patient rend visite au thérapeute chaque semaine.
+1687 | sante | دُوَارٌ | vertige, étourdissement | n | B2 | duwār | - | أَصَابَنِي دُوَارٌ عِنْدَمَا وَقَفْتُ بِسُرْعَةٍ. | J'ai eu un vertige quand je me suis levé vite.
+1688 | sante | إِمْسَاكٌ | constipation | n | B2 | imsāk | - | يُسَاعِدُ شُرْبُ الْمَاءِ عَلَى عِلَاجِ الْإِمْسَاكِ. | Boire de l'eau aide à soigner la constipation.
+1692 | sante | ضَرْبَةُ شَمْسٍ | insolation, coup de chaleur | n | B2 | ḍarba shams | ضَرَبَاتُ شَمْسٍ | أُصِيبَ الْعَامِلُ بِضَرْبَةِ شَمْسٍ فِي الصَّيْفِ. | L'ouvrier a fait une insolation en été.
+1694 | sante | كُولِيسْتِرُولٌ | cholestérol | n | B2 | kūlīstirūl | - | يَرْفَعُ الدُّهْنُ الْكَثِيرُ الْكُولِيسْتِرُولَ فِي الدَّمِ. | Trop de graisse augmente le cholestérol dans le sang.
+1695 | sante | اِلْتِهَابُ الْمَفَاصِلِ | arthrite | n | B2 | iltihāb al-mafāṣil | - | يُؤْلِمُ اِلْتِهَابُ الْمَفَاصِلِ جَدَّتِي فِي الشِّتَاءِ. | L'arthrite fait souffrir ma grand-mère en hiver.
+1704 | sante | سَمَّاعَةٌ طِبِّيَّةٌ | stéthoscope | n | B2 | sammāʿa ṭibbiyya | سَمَّاعَاتٌ طِبِّيَّةٌ | وَضَعَ الطَّبِيبُ السَّمَّاعَةَ الطِّبِّيَّةَ عَلَى صَدْرِي. | Le médecin a posé le stéthoscope sur ma poitrine.
+1710 | sante | جُرْعَةٌ زَائِدَةٌ | surdose | n | B2 | jurʿa zāʾida | جُرُعَاتٌ زَائِدَةٌ | الْجُرْعَةُ الزَّائِدَةُ مِنَ الدَّوَاءِ خَطِيرَةٌ. | Une surdose de médicament est dangereuse.
+1723 | sante | حَقَنَ | injecter | v | B2 | ḥaqana | يَحْقِنُ · حَقْنٌ | حَقَنَتِ الْمُمَرِّضَةُ الْمَرِيضَ بِالدَّوَاءِ. | L'infirmière a injecté le médicament au malade.
+1724 | sante | مَادَّةٌ غِذَائِيَّةٌ | nutriment, aliment nutritif | n | B2 | mādda ghidhāʾiyya | مَوَادُّ غِذَائِيَّةٌ | الْحَلِيبُ مَادَّةٌ غِذَائِيَّةٌ مُفِيدَةٌ. | Le lait est un aliment nutritif et bénéfique.
+1727 | sante | مُتَلَازِمَةٌ | syndrome | n | B2 | mutalāzima | مُتَلَازِمَاتٌ | تُسَمَّى هٰذِهِ الْحَالَةُ مُتَلَازِمَةَ التَّعَبِ الْمُزْمِنِ. | Cet état s'appelle le syndrome de fatigue chronique.
+1729 | sante | مُدْمِنٌ | dépendant, toxicomane | n | B2 | mudmin | مُدْمِنُونَ | يَحْتَاجُ الْمُدْمِنُ إِلَى مُسَاعَدَةِ الْأَطِبَّاءِ. | Le toxicomane a besoin de l'aide des médecins.
+1733 | sante | عِلَاجٌ كِيمْيَائِيٌّ | chimiothérapie | n | B2 | ʿilāj kīmyāʾiyy | - | يَتَلَقَّى الْمَرِيضُ الْعِلَاجَ الْكِيمْيَائِيَّ فِي الْمُسْتَشْفَى. | Le patient reçoit sa chimiothérapie à l'hôpital.
+1734 | sante | كَمَّادَةٌ | compresse | n | B2 | kammāda | كَمَّادَاتٌ | وَضَعَتِ الْأُمُّ كَمَّادَةً بَارِدَةً عَلَى جَبِينِ الطِّفْلِ. | La mère a posé une compresse froide sur le front de l'enfant.
+1736 | sante | إِرْهَاقٌ | épuisement | n | B2 | irhāq | - | أَصَابَهُ إِرْهَاقٌ شَدِيدٌ مِنْ كَثْرَةِ الْعَمَلِ. | Il a été pris d'un grand épuisement à force de travailler.
+1739 | sante | دَاءٌ عُضَالٌ | maladie incurable | n | B2 | dāʾ ʿuḍāl | - | يُعَانِي الرَّجُلُ مِنْ دَاءٍ عُضَالٍ. | L'homme souffre d'une maladie incurable.
+1743 | sante | مَلَارِيَا | paludisme | n | B2 | malāriyā | - | تَنْقُلُ الْبَعُوضَةُ مَرَضَ الْمَلَارِيَا. | Le moustique transmet le paludisme.
+1745 | sante | بِنِسِلِينٌ | pénicilline | n | B2 | binisilīn | - | اِكْتَشَفَ الْعَالِمُ الْبِنِسِلِينَ بِالصُّدْفَةِ. | Le savant a découvert la pénicilline par hasard.
+1746 | sante | اِلْتِهَابٌ رِئَوِيٌّ | pneumonie | n | B2 | iltihāb riʾawiyy | - | دَخَلَ الْمَرِيضُ الْمُسْتَشْفَى بِسَبَبِ اِلْتِهَابٍ رِئَوِيٍّ. | Le malade est entré à l'hôpital à cause d'une pneumonie.
+1747 | sante | شَلَلُ الْأَطْفَالِ | polio | n | B2 | shalal al-aṭfāl | - | يَحْمِي اللِّقَاحُ الْأَطْفَالَ مِنْ شَلَلِ الْأَطْفَالِ. | Le vaccin protège les enfants de la polio.
+1753 | sante | جِرَاحِيٌّ | chirurgical | adj | B2 | jirāḥiyy | جِرَاحِيَّةٌ | أُجْرِيَتْ لَهُ عَمَلِيَّةٌ جِرَاحِيَّةٌ نَاجِحَةٌ. | Il a subi une opération chirurgicale réussie.
+1834 | sante | حَصْبَةٌ | rougeole | n | B2 | ḥaṣba | - | ظَهَرَتِ الْحَصْبَةُ عِنْدَ بَعْضِ التَّلَامِيذِ. | La rougeole est apparue chez quelques élèves.
+1835 | sante | شَقِيقَةٌ | migraine | n | B2 | shaqīqa | - | تُعَانِي أُمِّي مِنْ شَقِيقَةٍ تَدُومُ يَوْمًا كَامِلًا. | Ma mère souffre d'une migraine qui dure toute une journée.
+1865 | sante | قَمْلٌ | poux | n | B2 | qaml | - | ظَهَرَ الْقَمْلُ فِي شَعْرِ بَعْضِ الْأَوْلَادِ. | Des poux sont apparus dans les cheveux de certains enfants.
+1874 | sante | عِلَاجٌ طَبِيعِيٌّ | kinésithérapie, physiothérapie | n | B2 | ʿilāj ṭabīʿiyy | - | يَحْتَاجُ الْمَرِيضُ إِلَى الْعِلَاجِ الطَّبِيعِيِّ لِيَمْشِيَ مِنْ جَدِيدٍ. | Le malade a besoin de kinésithérapie pour remarcher.
+1982 | sante | نُكَافٌ | oreillons | n | B2 | nukāf | - | تَوَرَّمَ خَدُّ الطِّفْلِ بِسَبَبِ النُّكَافِ. | La joue de l'enfant a gonflé à cause des oreillons.
+2021 | sante | طَوِيلُ النَّظَرِ | hypermétrope | adj | B2 | ṭawīl an-naẓar | طَوِيلَةُ النَّظَرِ | جَدِّي طَوِيلُ النَّظَرِ فَيَقْرَأُ بِنَظَّارَةٍ. | Mon grand-père est hypermétrope, alors il lit avec des lunettes.
+2038 | sante | قُرْحَةٌ | ulcère | n | B2 | qurḥa | قُرَحٌ | عِنْدَ الرَّجُلِ قُرْحَةٌ فِي الْمَعِدَةِ. | L'homme a un ulcère à l'estomac.
+2056 | sante | مُسْعِفٌ | secouriste | n | B2 | musʿif | مُسْعِفُونَ | وَصَلَ الْمُسْعِفُ إِلَى مَكَانِ الْحَادِثِ. | Le secouriste est arrivé sur les lieux de l'accident.
+2058 | sante | سُكَّرُ الدَّمِ | glycémie, taux de sucre dans le sang | n | B2 | sukkar ad-dam | - | يَقِيسُ الْمَرِيضُ سُكَّرَ الدَّمِ كُلَّ صَبَاحٍ. | Le malade mesure sa glycémie chaque matin.
+2071 | sante | نَوْبَةُ هَلَعٍ | crise d'angoisse | n | B2 | nawba halaʿ | نَوْبَاتُ هَلَعٍ | أُصِيبَتْ بِنَوْبَةِ هَلَعٍ فِي الزِّحَامِ. | Elle a eu une crise d'angoisse dans la foule.
+2075 | sante | فَقْدُ الذَّاكِرَةِ | perte de mémoire | n | B2 | faqd adh-dhākira | - | سَبَّبَ الْحَادِثُ فَقْدَ الذَّاكِرَةِ لِلسَّائِقِ. | L'accident a causé une perte de mémoire au conducteur.
+2076 | sante | فَقْدُ السَّمْعِ | perte auditive | n | B2 | faqd as-samʿ | - | يُسَبِّبُ الضَّجِيجُ الْعَالِي فَقْدَ السَّمْعِ. | Le bruit fort provoque la perte de l'audition.
+1644 | sante | شَخَّصَ | diagnostiquer | v | C1 | shakhkhaṣa | يُشَخِّصُ · تَشْخِيصٌ | شَخَّصَ الطَّبِيبُ الْمَرَضَ مِنْ أَعْرَاضِهِ. | Le médecin a diagnostiqué la maladie d'après ses symptômes.
+1668 | sante | حِجَامَةٌ | hijama, ventouses | n | C1 | ḥijāma | - | يَعْرِفُ كَثِيرٌ مِنَ النَّاسِ الْحِجَامَةَ طَرِيقَةً لِلْعِلَاجِ. | Beaucoup de gens connaissent la hijama comme méthode de soin.
+1696 | sante | خَرَفٌ | démence, sénilité | n | C1 | kharaf | - | يُصِيبُ الْخَرَفُ بَعْضَ كِبَارِ السِّنِّ. | La démence touche certaines personnes âgées.
+1709 | sante | مُزْمِنٌ | chronique | adj | C1 | muzmin | مُزْمِنَةٌ | السُّكَّرِيُّ مَرَضٌ مُزْمِنٌ. | Le diabète est une maladie chronique.
+1742 | sante | وَرِيدِيٌّ | intraveineux | adj | C1 | warīdiyy | وَرِيدِيَّةٌ | أَخَذَ الْمَرِيضُ حَقْنَةً وَرِيدِيَّةً. | Le malade a reçu une injection intraveineuse.
+1750 | sante | نَقْلُ الدَّمِ | transfusion | n | C1 | naql ad-dam | - | اِحْتَاجَ الْجَرِيحُ إِلَى نَقْلِ الدَّمِ. | Le blessé a eu besoin d'une transfusion sanguine.
+1754 | sante | تَأْهِيلٌ | rééducation, réinsertion | n | C1 | taʾhīl | - | يَبْدَأُ تَأْهِيلُ الْمَرِيضِ بَعْدَ الْعَمَلِيَّةِ. | La rééducation du malade commence après l'opération.
+1757 | sante | عِلَاجِيٌّ | thérapeutique | adj | C1 | ʿilājiyy | عِلَاجِيَّةٌ | لِهٰذَا الدَّوَاءِ أَثَرٌ عِلَاجِيٌّ وَاضِحٌ. | Ce médicament a un effet thérapeutique évident.
+1760 | sante | إِنْسُولِينٌ | insuline | n | C1 | insūlīn | - | يَحْقِنُ مَرِيضُ السُّكَّرِيِّ نَفْسَهُ بِالْإِنْسُولِينِ. | Le diabétique s'injecte de l'insuline.
+1763 | sante | جُلُوكُوزٌ | glucose | n | C1 | julūkūz | - | يَحْتَاجُ الدِّمَاغُ إِلَى الْجُلُوكُوزِ. | Le cerveau a besoin de glucose.
+1773 | sante | عِلْمُ وَظَائِفِ الْأَعْضَاءِ | physiologie | n | C1 | ʿilm waẓāʾif al-aʿḍāʾ | - | يَدْرُسُ طُلَّابُ الطِّبِّ عِلْمَ وَظَائِفِ الْأَعْضَاءِ. | Les étudiants en médecine étudient la physiologie.
+1778 | sante | طِبٌّ نَفْسِيٌّ | psychiatrie | n | C1 | ṭibb nafsiyy | - | تَخَصَّصَ الطَّبِيبُ فِي الطِّبِّ النَّفْسِيِّ. | Le médecin s'est spécialisé en psychiatrie.
+1783 | sante | اِلْتِهَابُ الْكَبِدِ | hépatite | n | C1 | iltihāb al-kabid | - | اِلْتِهَابُ الْكَبِدِ مَرَضٌ خَطِيرٌ. | L'hépatite est une maladie grave.
+1790 | sante | جِسْمٌ مُضَادٌّ | anticorps | n | C1 | jism muḍādd | أَجْسَامٌ مُضَادَّةٌ | يُنْتِجُ الْجِسْمُ أَجْسَامًا مُضَادَّةً ضِدَّ الْفَيْرُوسِ. | Le corps produit des anticorps contre le virus.
+1793 | sante | أَفْيُونٌ | opium | n | C1 | afyūn | - | يُسْتَخْرَجُ الْمُورْفِينُ الطِّبِّيُّ مِنَ الْأَفْيُونِ. | La morphine médicale est extraite de l'opium.
+1806 | sante | سَرِيرِيٌّ | clinique | adj | C1 | sarīriyy | سَرِيرِيَّةٌ | يَقُومُ الطَّبِيبُ بِدِرَاسَةٍ سَرِيرِيَّةٍ لِلدَّوَاءِ. | Le médecin mène une étude clinique du médicament.
+1809 | sante | أَدْرِينَالِينٌ | adrénaline | n | C1 | adrīnālīn | - | يَرْفَعُ الْخَوْفُ مُسْتَوَى الْأَدْرِينَالِينِ فِي الدَّمِ. | La peur augmente le taux d'adrénaline dans le sang.
+1812 | sante | خُمُولٌ | léthargie, torpeur | n | C1 | khumūl | - | أَشْعُرُ بِخُمُولٍ فِي الصَّبَاحِ. | Je ressens de la torpeur le matin.
+1815 | sante | اِنْتِكَاسٌ | rechute | n | C1 | intikās | اِنْتِكَاسَاتٌ | أُصِيبَ الْمَرِيضُ بِانْتِكَاسٍ بَعْدَ أَسَابِيعَ مِنَ الْعِلَاجِ. | Le malade a fait une rechute après des semaines de traitement.
+1850 | sante | مِحْقَنَةٌ | seringue | n | C1 | miḥqana | مَحَاقِنُ | مَلَأَتِ الْمُمَرِّضَةُ الْمِحْقَنَةَ بِالدَّوَاءِ. | L'infirmière a rempli la seringue de médicament.
+1859 | sante | كَلَبٌ | rage (maladie) | n | C1 | kalab | - | يَنْقُلُ الْكَلْبُ الْمَسْعُورُ دَاءَ الْكَلَبِ. | Le chien enragé transmet la rage.
+1883 | sante | عِلْمُ الْأَدْوِيَةِ | pharmacologie | n | C1 | ʿilm al-adwiya | - | يَدْرُسُ الصَّيْدَلِيُّ عِلْمَ الْأَدْوِيَةِ. | Le pharmacien étudie la pharmacologie.
+1886 | sante | وِقَائِيٌّ | préventif | adj | C1 | wiqāʾiyy | وِقَائِيَّةٌ | الْفَحْصُ الدَّوْرِيُّ إِجْرَاءٌ وِقَائِيٌّ مُهِمٌّ. | Le contrôle périodique est une mesure préventive importante.
+1890 | sante | اِسْتِنْشَاقٌ | inhalation | n | C1 | istinshāq | - | يُسَاعِدُ اسْتِنْشَاقُ الْبُخَارِ عَلَى فَتْحِ الْأَنْفِ. | Inhaler de la vapeur aide à dégager le nez.
+1903 | sante | مَشْرَحَةٌ | morgue | n | C1 | mashraḥa | مَشَارِحُ | نُقِلَتِ الْجُثَّةُ إِلَى الْمَشْرَحَةِ. | Le corps a été transporté à la morgue.
+1907 | sante | إِكْزِيمَا | eczéma | n | C1 | ikzīmā | - | تُعَانِي الطِّفْلَةُ مِنْ إِكْزِيمَا فِي يَدَيْهَا. | La fillette souffre d'eczéma aux mains.
+1949 | sante | هَلْوَسَةٌ | hallucination | n | C1 | halwasa | هَلْوَسَاتٌ | عَانَى الْمَرِيضُ مِنْ هَلْوَسَةٍ بَعْدَ الْحُمَّى. | Le malade a eu des hallucinations après la fièvre.
+1974 | sante | مَحْمُومٌ | fiévreux | adj | C1 | maḥmūm | مَحْمُومَةٌ · مَحْمُومُونَ | بَقِيَ الطِّفْلُ مَحْمُومًا طِوَالَ اللَّيْلِ. | L'enfant est resté fiévreux toute la nuit.
+2032 | sante | سَرَطَانِيٌّ | cancéreux | adj | C1 | saraṭāniyy | سَرَطَانِيَّةٌ | فَحَصَ الطَّبِيبُ الْخَلَايَا السَّرَطَانِيَّةَ تَحْتَ الْمِجْهَرِ. | Le médecin a examiné les cellules cancéreuses au microscope.
+2044 | sante | لُثْغَةٌ | défaut de prononciation (zézaiement) | n | C1 | luthgha | - | كَانَ فِي كَلَامِ الطِّفْلِ لُثْغَةٌ خَفِيفَةٌ. | Il y avait un léger zézaiement dans la parole de l'enfant.
+1770 | sante | فَاعِلِيَّةٌ | efficacité | n | C2 | fāʿiliyya | - | أَثْبَتَتِ التَّجَارِبُ فَاعِلِيَّةَ الدَّوَاءِ. | Les essais ont prouvé l'efficacité du médicament.
+1786 | sante | وِعَائِيٌّ | vasculaire | adj | C2 | wiʿāʾiyy | وِعَائِيَّةٌ | يَدْرُسُ الْجَرَّاحُ الْأَمْرَاضَ الْوِعَائِيَّةَ. | Le chirurgien étudie les maladies vasculaires.
+1802 | sante | مُورْفِينٌ | morphine | n | C2 | mūrfīn | - | يُعْطِي الطَّبِيبُ الْمُورْفِينَ لِتَخْفِيفِ الْأَلَمِ الشَّدِيدِ. | Le médecin donne de la morphine pour calmer une forte douleur.
+1843 | sante | خَزْعَةٌ | biopsie | n | C2 | khazʿa | خَزَعَاتٌ | أَخَذَ الطَّبِيبُ خَزْعَةً مِنَ الْوَرَمِ. | Le médecin a prélevé une biopsie de la tumeur.
+1851 | sante | سِيرُوتُونِينٌ | sérotonine | n | C2 | sīrūtūnīn | - | يُؤَثِّرُ السِّيرُوتُونِينُ فِي الْمِزَاجِ. | La sérotonine influence l'humeur.
+1858 | sante | ذُهَانٌ | psychose | n | C2 | dhuhān | - | يُعَالِجُ الطَّبِيبُ النَّفْسِيُّ مَرِيضَ الذُّهَانِ. | Le psychiatre soigne le patient atteint de psychose.
+1880 | sante | إِكْسِيرٌ | élixir | n | C2 | iksīr | أَكَاسِيرُ | بَحَثَ الْقُدَمَاءُ عَنْ إِكْسِيرِ الْحَيَاةِ. | Les anciens ont cherché l'élixir de vie.
+1423 | corps | شَامَةٌ | grain de beauté, tache de naissance | n | B2 | shāma | شَامَاتٌ | لِلطِّفْلِ شَامَةٌ صَغِيرَةٌ عَلَى خَدِّهِ. | L'enfant a un petit grain de beauté sur la joue.
+1596 | corps | تَنَحْنَحَ | s'éclaircir la voix, toussoter | v | B2 | tanaḥnaḥa | يَتَنَحْنَحُ · تَنَحْنُحٌ | تَنَحْنَحَ الْخَطِيبُ ثُمَّ بَدَأَ كَلَامَهُ. | Le prédicateur s'est éclairci la voix puis a commencé son discours.
+1589 | corps | حَبَسَ أَنْفَاسَهُ | retenir son souffle | expr | B1 | ḥabasa anfāsahu | - | حَبَسَ الْغَوَّاصُ أَنْفَاسَهُ تَحْتَ الْمَاءِ. | Le plongeur a retenu son souffle sous l'eau.
+1594 | corps | قَضَمَ أَظَافِرَهُ | se ronger les ongles | expr | B1 | qaḍama aẓāfirahu | - | يَقْضِمُ الطِّفْلُ أَظَافِرَهُ عِنْدَمَا يَخَافُ. | L'enfant se ronge les ongles quand il a peur.
+1637 | sante | أَلَمُ الظَّهْرِ | mal de dos | n | A2 | alam aẓ-ẓahr | - | يَشْكُو جَدِّي مِنْ أَلَمِ الظَّهْرِ. | Mon grand-père se plaint du mal de dos.
+1638 | sante | وَجَعُ الْأَسْنَانِ | mal de dents | n | A2 | wajaʿ al-asnān | - | لَمْ أَنَمْ مِنْ وَجَعِ الْأَسْنَانِ. | Je n'ai pas dormi à cause du mal de dents.
+1639 | sante | وَجَعُ الْأُذُنِ | mal d'oreille | n | A2 | wajaʿ al-udhun | - | بَكَى الطِّفْلُ مِنْ وَجَعِ الْأُذُنِ. | L'enfant a pleuré à cause du mal d'oreille.
+1640 | sante | سَيَلَانُ الْأَنْفِ | nez qui coule | n | A2 | sayalān al-anf | - | سَيَلَانُ الْأَنْفِ يُزْعِجُنِي فِي الشِّتَاءِ. | Le nez qui coule me gêne en hiver.
+1641 | sante | اِنْسِدَادُ الْأَنْفِ | nez bouché | n | B1 | insidād al-anf | - | اِنْسِدَادُ الْأَنْفِ يَمْنَعُنِي مِنَ النَّوْمِ. | Le nez bouché m'empêche de dormir.
+2007 | sante | حُمَّى شَدِيدَةٌ | forte fièvre | n | A2 | ḥummā shadīda | - | أَصَابَتِ الطِّفْلَ حُمَّى شَدِيدَةٌ لَيْلَةَ أَمْسِ. | L'enfant a eu une forte fièvre hier soir.
+2017 | sante | غِذَاءٌ صِحِّيٌّ | alimentation saine | n | A2 | ghidhāʾ ṣiḥḥiyy | - | الْغِذَاءُ الصِّحِّيُّ يُقَوِّي الْجِسْمَ. | Une alimentation saine fortifie le corps.
+2092 | sante | تَنَفَّسَ بِعُمْقٍ | respirer profondément | expr | A2 | tanaffasa bi-ʿumq | - | طَلَبَ الطَّبِيبُ مِنِّي أَنْ أَتَنَفَّسَ بِعُمْقٍ. | Le médecin m'a demandé de respirer profondément.
+2093 | sante | تَنَاوَلَ الدَّوَاءَ | prendre un médicament | expr | A2 | tanāwala d-dawāʾ | - | تَنَاوَلَ الْمَرِيضُ الدَّوَاءَ بَعْدَ الْأَكْلِ. | Le malade a pris son médicament après le repas.
+2095 | sante | أُصِيبَ بِالزُّكَامِ | être enrhumé, attraper un rhume | expr | A2 | uṣība bi-z-zukām | - | أُصِيبَ أَخِي بِالزُّكَامِ بَعْدَ الْمَطَرِ. | Mon frère a attrapé un rhume après la pluie.
+2097 | sante | أَنْقَذَ الْأَرْوَاحَ | sauver des vies | expr | A2 | anqadha l-arwāḥ | - | أَنْقَذَ الْمُسْعِفُونَ الْأَرْوَاحَ فِي الزِّلْزَالِ. | Les secouristes ont sauvé des vies pendant le séisme.
+2110 | sante | قَاسَ حَرَارَتَهُ | prendre sa température | expr | A2 | qāsa ḥarāratahu | - | قَاسَتِ الْأُمُّ حَرَارَةَ الطِّفْلِ بِالْمِحْرَارِ. | La mère a pris la température de l'enfant avec le thermomètre.
+1659 | sante | أَقْلَعَ عَنِ التَّدْخِينِ | arrêter de fumer | expr | B1 | aqlaʿa ʿani t-tadkhīn | - | أَقْلَعَ أَبِي عَنِ التَّدْخِينِ مُنْذُ سَنَتَيْنِ. | Mon père a arrêté de fumer il y a deux ans.
+1684 | sport | حِصَّةٌ رِيَاضِيَّةٌ | séance de sport | n | B1 | ḥiṣṣa riyāḍiyya | حِصَصٌ رِيَاضِيَّةٌ | لَدَيْنَا حِصَّةٌ رِيَاضِيَّةٌ كُلَّ أُسْبُوعٍ. | Nous avons une séance de sport chaque semaine.
+1671 | sante | حُمَّى الْقَشِّ | rhume des foins | n | B1 | ḥummā al-qashsh | - | تُصِيبُنِي حُمَّى الْقَشِّ فِي الرَّبِيعِ. | Le rhume des foins me prend au printemps.
+1673 | sante | نَفْطَةٌ | ampoule (de la peau) | n | B1 | nafṭa | نَفَطَاتٌ | ظَهَرَتْ نَفْطَةٌ فِي قَدَمِي مِنَ الْحِذَاءِ الْجَدِيدِ. | Une ampoule est apparue à mon pied à cause des chaussures neuves.
+1718 | sante | خَيْطُ الْأَسْنَانِ | fil dentaire | n | B1 | khayṭ al-asnān | - | أَسْتَعْمِلُ خَيْطَ الْأَسْنَانِ كُلَّ مَسَاءٍ. | J'utilise le fil dentaire chaque soir.
+1726 | verbes-plus | اِنْتَفَخَ | gonfler, enfler | v | B1 | intafakha | يَنْتَفِخُ · اِنْتِفَاخٌ | اِنْتَفَخَ وَجْهُ الطِّفْلِ بَعْدَ لَدْغَةِ النَّحْلَةِ. | Le visage de l'enfant a enflé après la piqûre de l'abeille.
+2022 | sante | مُصَابٌ بِعَمَى الْأَلْوَانِ | daltonien | adj | B1 | muṣāb bi-ʿamā al-alwān | مُصَابَةٌ بِعَمَى الْأَلْوَانِ | أَخِي مُصَابٌ بِعَمَى الْأَلْوَانِ فَلَا يُمَيِّزُ الْأَحْمَرَ مِنَ الْأَخْضَرِ. | Mon frère est daltonien et ne distingue pas le rouge du vert.
+2057 | sante | قِنَاعُ الْأُكْسِجِينِ | masque à oxygène | n | B1 | qināʿ al-uksijīn | - | وَضَعَتِ الْمُمَرِّضَةُ قِنَاعَ الْأُكْسِجِينِ عَلَى وَجْهِ الْمَرِيضِ. | L'infirmière a posé le masque à oxygène sur le visage du malade.
+2061 | sante | فَحْصُ السَّمْعِ | test auditif | n | B1 | faḥṣ as-samʿ | - | أَجْرَى الطَّبِيبُ فَحْصَ السَّمْعِ لِلطِّفْلِ. | Le médecin a fait passer un test auditif à l'enfant.
+2106 | sante | أَلْغَى الْمَوْعِدَ | annuler le rendez-vous | expr | B1 | alghā l-mawʿid | - | أَلْغَيْتُ الْمَوْعِدَ لِأَنِّي مَرِضْتُ. | J'ai annulé le rendez-vous parce que je suis tombé malade.
+2114 | sante | إِصَابَةٌ طَفِيفَةٌ | blessure légère | n | B1 | iṣāba ṭafīfa | إِصَابَاتٌ طَفِيفَةٌ | لَمْ يُصَبْ فِي الْحَادِثِ إِلَّا بِإِصَابَةٍ طَفِيفَةٍ. | Il n'a eu qu'une blessure légère dans l'accident.
+1608 | sante | دَائِخٌ | pris de vertige, étourdi | adj | B1 | dāʾikh | دَائِخَةٌ · دَائِخُونَ | وَقَفْتُ بِسُرْعَةٍ فَشَعَرْتُ أَنِّي دَائِخٌ. | Je me suis levé vite et je me suis senti étourdi.
+1613 | sante | طَبِيبٌ عَامٌّ | médecin généraliste | n | B1 | ṭabīb ʿāmm | أَطِبَّاءُ عَامُّونَ | يَرَى الْمَرِيضُ الطَّبِيبَ الْعَامَّ أَوَّلًا. | Le patient voit d'abord le médecin généraliste.
+1740 | sante | أَعْدَى | contaminer, transmettre une maladie | v | B2 | aʿdā | يُعْدِي · إِعْدَاءٌ | أَعْدَى الْمَرِيضُ أَخَاهُ بِالزُّكَامِ. | Le malade a passé son rhume à son frère.
+1929 | sante | اِحْمِرَارٌ | rougeur | n | B2 | iḥmirār | - | ظَهَرَ اِحْمِرَارٌ حَوْلَ الْجُرْحِ. | Une rougeur est apparue autour de la plaie.
+1939 | sante | بَخَّاخٌ | inhalateur, spray | n | B2 | bakhkhākh | بَخَّاخَاتٌ | يَسْتَعْمِلُ مَرِيضُ الرَّبْوِ بَخَّاخًا. | Le patient asthmatique utilise un inhalateur.
+2001 | sante | اِلْتِهَابُ الزَّائِدَةِ الدُّودِيَّةِ | appendicite | n | B2 | iltihāb az-zāʾida ad-dūdiyya | - | أُجْرِيَتْ لِلطِّفْلِ عَمَلِيَّةٌ بِسَبَبِ اِلْتِهَابِ الزَّائِدَةِ الدُّودِيَّةِ. | L'enfant a été opéré à cause d'une appendicite.
+2059 | sante | تَارِيخٌ مَرَضِيٌّ | antécédents médicaux | n | B2 | tārīkh maraḍiyy | - | سَأَلَ الطَّبِيبُ الْمَرِيضَ عَنْ تَارِيخِهِ الْمَرَضِيِّ. | Le médecin a interrogé le patient sur ses antécédents médicaux.
+2073 | sante | مَرَضٌ نَفْسِيٌّ | maladie mentale | n | B2 | maraḍ nafsiyy | أَمْرَاضٌ نَفْسِيَّةٌ | الْمَرَضُ النَّفْسِيُّ يَحْتَاجُ إِلَى عِلَاجٍ وَصَبْرٍ. | La maladie mentale demande des soins et de la patience.
+2107 | sante | لِقَاحُ الْإِنْفِلُونْزَا | vaccin contre la grippe | n | B2 | liqāḥ al-infilūnzā | - | يَأْخُذُ كِبَارُ السِّنِّ لِقَاحَ الْإِنْفِلُونْزَا كُلَّ خَرِيفٍ. | Les personnes âgées font le vaccin contre la grippe chaque automne.
+2108 | sante | بِدُونِ وَصْفَةٍ | sans ordonnance | adv | B2 | bi-dūn waṣfa | - | يُبَاعُ هٰذَا الدَّوَاءُ بِدُونِ وَصْفَةٍ. | Ce médicament se vend sans ordonnance.
+2109 | sante | بِوَصْفَةٍ طِبِّيَّةٍ | sur ordonnance | adv | B2 | bi-waṣfa ṭibbiyya | - | لَا يُبَاعُ هٰذَا الدَّوَاءُ إِلَّا بِوَصْفَةٍ طِبِّيَّةٍ. | Ce médicament ne se vend que sur ordonnance.
+2115 | sante | أَلَمٌ حَادٌّ | douleur vive | n | B2 | alam ḥādd | آلَامٌ حَادَّةٌ | شَعَرْتُ بِأَلَمٍ حَادٍّ فِي بَطْنِي. | J'ai senti une douleur vive au ventre.
+1937 | sante | اِلْتِهَابُ الشُّعَبِ الْهَوَائِيَّةِ | bronchite | n | C1 | iltihāb ash-shuʿab al-hawāʾiyya | - | اِلْتِهَابُ الشُّعَبِ الْهَوَائِيَّةِ يُسَبِّبُ سُعَالًا شَدِيدًا. | La bronchite provoque une forte toux.
+1819 | sante | قِبَالَةٌ | métier de sage-femme, obstétrique | n | C2 | qibāla | - | دَرَسَتِ الْمَرْأَةُ الْقِبَالَةَ فِي كُلِّيَّةِ الطِّبِّ. | La femme a étudié l'obstétrique à la faculté de médecine.
+4213 | temps | عَلَى أَبْعَدِ تَقْدِيرٍ | au plus tard | expr | B1 | ʿalā abʿad taqdīr | - | سَأُسَلِّمُ التَّقْرِيرَ يَوْمَ الْخَمِيسِ عَلَى أَبْعَدِ تَقْدِيرٍ. | Je rendrai le rapport jeudi au plus tard.
+4214 | temps | فِي أَقْرَبِ وَقْتٍ | au plus tôt, dès que possible | expr | B1 | fī aqrab waqt | - | سَنُجِيبُكَ فِي أَقْرَبِ وَقْتٍ. | Nous te répondrons dès que possible.
+4274 | temps | مُنْتَصَفُ الْأُسْبُوعِ | milieu de semaine | n | B2 | muntaṣaf al-usbūʿ | - | يَكُونُ الِاجْتِمَاعُ فِي مُنْتَصَفِ الْأُسْبُوعِ. | La réunion a lieu en milieu de semaine.
+4283 | temps | طِوَالَ الْعَامِ | toute l'année | expr | B2 | ṭiwāla l-ʿām | - | تُزْهِرُ هٰذِهِ الشَّجَرَةُ طِوَالَ الْعَامِ. | Cet arbre fleurit toute l'année.
+4272 | temps | بُزُوغُ الْفَجْرِ | point du jour | n | C1 | buzūgh al-fajr | - | نَهَضْنَا عِنْدَ بُزُوغِ الْفَجْرِ. | Nous nous sommes levés au point du jour.
+4279 | temps | مُنْتَصَفُ الصَّيْفِ | plein été | n | C1 | muntaṣaf aṣ-ṣayf | - | تَبْلُغُ الْحَرَارَةُ ذُرْوَتَهَا فِي مُنْتَصَفِ الصَّيْفِ. | La chaleur atteint son maximum en plein été.
+4256 | nombres | ثَالِثَ عَشَرَ | treizième | adj | B1 | thālitha ʿashar | - | نَحْنُ فِي الْيَوْمِ الثَّالِثَ عَشَرَ مِنَ الشَّهْرِ. | Nous sommes le treize du mois.
+4257 | nombres | رَابِعَ عَشَرَ | quatorzième | adj | B1 | rābiʿa ʿashar | - | وُلِدَ أَخِي فِي الْيَوْمِ الرَّابِعَ عَشَرَ مِنْ مَارِسَ. | Mon frère est né le quatorze mars.
+4258 | nombres | خَامِسَ عَشَرَ | quinzième | adj | B1 | khāmisa ʿashar | - | عَاشَ الْعَالِمُ فِي الْقَرْنِ الْخَامِسَ عَشَرَ. | Le savant a vécu au quinzième siècle.
+4254 | nombres | سَادِسَ عَشَرَ | seizième | adj | B1 | sādisa ʿashar | - | سَكَنْتُ فِي الطَّابِقِ السَّادِسَ عَشَرَ. | J'ai habité au seizième étage.
+4259 | nombres | سَابِعَ عَشَرَ | dix-septième | adj | B1 | sābiʿa ʿashar | - | جَاءَ التِّلْمِيذُ السَّابِعَ عَشَرَ إِلَى الْمَدْرَسَةِ مُتَأَخِّرًا. | Le dix-septième élève est arrivé en retard à l'école.
+4253 | nombres | ثَامِنَ عَشَرَ | dix-huitième | adj | B1 | thāmina ʿashar | - | اِحْتَلَّ الْفَرِيقُ الْمَرْكَزَ الثَّامِنَ عَشَرَ. | L'équipe a occupé la dix-huitième place.
+4249 | nombres | تَاسِعَ عَشَرَ | dix-neuvième | adj | B1 | tāsiʿa ʿashar | - | كُتِبَتِ الرِّوَايَةُ فِي الْقَرْنِ التَّاسِعَ عَشَرَ. | Le roman a été écrit au dix-neuvième siècle.

@@ -1,0 +1,601 @@
+n	français	nature	niveau	thème anglais	anglais
+11397	bouton d'alarme	n	B2	securite	panic button
+11399	voie d'évacuation	n	B2	securite	escape route
+11400	protecteur, de protection	adj	B2	securite	protective
+11401	vêtements de protection	n	B2	securite	protective clothing
+11403	gilet jaune, gilet haute visibilité	n	B2	securite	high-visibility jacket
+11405	filet de sécurité	n	B2	securite	safety net
+11407	hygiène et sécurité	n	B2	securite	health and safety
+11408	sur ses gardes	expr	B2	securite	on guard
+11409	colis suspect	n	B2	securite	suspicious package
+11410	bagage abandonné	n	B2	securite	unattended bag
+11411	personne disparue	n	B2	securite	missing person
+11412	équipe de recherche	n	B2	securite	search party
+11413	chien renifleur	n	B2	securite	sniffer dog
+11418	bombardier ; poseur de bombe	n	B2	securite	bomber
+11419	cambrioler	v	B2	securite	to burgle
+11420	combats	n	B2	securite	fighting
+11421	arme à feu	n	B2	securite	firearm
+11422	guérillero ; guérilla	n	B2	securite	guerrilla
+11423	coup de feu	n	B2	securite	gunshot
+11424	détourner (un avion, un véhicule)	v	B2	securite	to hijack
+11425	naval	adj	B2	securite	naval
+11428	torturer	v	B2	securite	to torture
+11429	navire de guerre	n	B2	securite	warship
+11433	pistolet	n	B2	securite	pistol
+11446	détecteur	n	B2	securite	detector
+11523	couverture anti-feu	n	B2	securite	fire blanket
+11524	chaîne de sûreté	n	B2	securite	door chain
+11526	éclairage à détecteur	n	B2	securite	security light
+11527	caméra de vidéosurveillance	n	B2	securite	CCTV camera
+11529	rehausseur	n	B2	securite	booster seat
+11530	cyberattaque	n	B2	securite	cyber attack
+11534	catadioptre, réflecteur	n	B2	securite	reflector
+11537	système d'extinction automatique	n	B2	securite	sprinkler system
+11538	porte coupe-feu	n	B2	securite	fire door
+11539	carte magnétique	n	B2	securite	swipe card
+11540	bouche d'incendie	n	B2	securite	fire hydrant
+11545	veilleur de nuit	n	B2	securite	night watchman
+11547	en civil	adj	B2	securite	plain-clothes
+11550	gaz lacrymogène	n	B2	securite	tear gas
+11556	se mettre à l'abri	expr	B2	securite	to take cover
+11557	prendre quelqu'un en otage	expr	B2	securite	to take someone hostage
+11561	interdit d'accès	adj	B2	securite	off limits
+11562	accident mortel	n	B2	securite	fatal accident
+11564	strictement confidentiel, top secret	adj	B2	securite	top-secret
+11293	cambriolage	n	C1	securite	burglary
+11300	cordon	n	C1	securite	cordon
+11315	dissuader	v	C1	securite	to deter
+11336	premier intervenant	n	C1	securite	first responder
+11340	position latérale de sécurité	n	C1	securite	recovery position
+11346	évaluation des risques	n	C1	securite	risk assessment
+11365	incendie criminel	n	C1	securite	arson
+11375	recherche et sauvetage	n	C1	securite	search and rescue
+11394	prévention de la délinquance	n	C1	securite	crime prevention
+11426	parachutiste (militaire)	n	C1	securite	paratrooper
+11431	escorte	n	C1	securite	escort
+11435	munitions	n	C1	securite	ammunition
+11438	milice	n	C1	securite	militia
+11441	fusil de chasse	n	C1	securite	shotgun
+11444	tireur embusqué, sniper	n	C1	securite	sniper
+11448	périmètre	n	C1	securite	perimeter
+11452	sabotage	n	C1	securite	sabotage
+11456	poignard, dague	n	C1	securite	dagger
+11459	fusillade	n	C1	securite	shootout
+11463	traquer, harceler	v	C1	securite	to stalk
+11468	casse, braquage	n	C1	securite	heist
+11473	désertion	n	C1	securite	desertion
+11480	cessez-le-feu	n	C1	securite	ceasefire
+11490	pare-balles	adj	C1	securite	bulletproof
+11496	impasse, face-à-face	n	C1	securite	stand-off
+11499	agresseur, assaillant	n	C1	securite	assailant
+11505	chasse à l'homme	n	C1	securite	manhunt
+11513	contre-attaque	n	C1	securite	counter-attack
+11525	verrou de sécurité	n	C1	securite	deadbolt
+11533	siège éjectable	n	C1	securite	ejection seat
+11543	garde à vue	n	C1	securite	police custody
+11548	matraque	n	C1	securite	truncheon
+11552	canon à eau	n	C1	securite	water cannon
+11565	représenter une menace	expr	C1	securite	to pose a threat
+11302	protection des témoins	n	C2	securite	witness protection
+11467	déchaînement de violence	n	C2	securite	rampage
+11476	arsenal	n	C2	securite	armoury
+11486	général de brigade	n	C2	securite	brigadier
+11493	mutilation	n	C2	securite	mutilation
+11506	ogive	n	C2	securite	warhead
+11514	corps expéditionnaire	n	C2	securite	expeditionary force
+11519	napalm	n	C2	securite	napalm
+10009	château fort	n	A2	histoire	castle
+10015	reine	n	A2	histoire	queen
+10028	princesse	n	A2	histoire	princess
+10067	romain	adj	A2	histoire	Roman
+9979	décennie	n	B1	histoire	decade
+9981	empereur	n	B1	histoire	emperor
+9984	ruines	n	B1	histoire	ruins
+9987	traditionnel	adj	B1	histoire	traditional
+10000	chapelle	n	B1	histoire	chapel
+10002	colonie	n	B1	histoire	colony
+10005	chevalier	n	B1	histoire	knight
+10016	Moyen Âge	n	B1	histoire	Middle Ages
+10021	guerre mondiale	n	B1	histoire	world war
+10042	Égypte ancienne	n	B1	histoire	ancient Egypt
+10043	Empire romain	n	B1	histoire	Roman Empire
+10066	momie	n	B1	histoire	mummy
+10068	Viking	n	B1	histoire	Viking
+10088	mur de Berlin	n	B1	histoire	Berlin Wall
+10111	guerrier	n	B1	histoire	warrior
+10229	en guerre	adj	B1	histoire	at war
+9980	monarque	n	B2	histoire	monarch
+9983	artefact	n	B2	histoire	artefact
+9985	archéologie	n	B2	histoire	archaeology
+9986	médiéval	adj	B2	histoire	medieval
+9988	rituel	n	B2	histoire	ritual
+9990	restaurer	v	B2	histoire	to restore
+9991	champ de bataille	n	B2	histoire	battlefield
+9993	préhistorique	adj	B2	histoire	prehistoric
+9998	abbaye	n	B2	histoire	abbey
+9999	monastère	n	B2	histoire	monastery
+10003	archives	n	B2	histoire	archive
+10008	âge de pierre	n	B2	histoire	Stone Age
+10013	pharaon	n	B2	histoire	pharaoh
+10014	peste	n	B2	histoire	plague
+10017	Antiquité	n	B2	histoire	Antiquity
+10018	âge d'or	n	B2	histoire	golden age
+10019	Empire ottoman	n	B2	histoire	Ottoman Empire
+10020	Andalousie	n	B2	histoire	Andalusia
+10022	traité de paix	n	B2	histoire	peace treaty
+10023	marine (militaire)	n	B2	histoire	navy
+10024	armure	n	B2	histoire	armour
+10025	troupes	n	B2	histoire	troops
+10027	esclavage	n	B2	histoire	slavery
+10029	site patrimonial	n	B2	histoire	heritage site
+10033	remonter (à une époque)	v	B2	histoire	date back
+10034	effondrement ; s'effondrer	n	B2	histoire	collapse
+10036	route de la soie	n	B2	histoire	Silk Road
+10040	bédouin	n	B2	histoire	Bedouin
+10045	Empire perse	n	B2	histoire	Persian Empire
+10048	histoire ancienne	n	B2	histoire	ancient history
+10049	préhistoire	n	B2	histoire	prehistory
+10050	âge du bronze	n	B2	histoire	Bronze Age
+10051	âge du fer	n	B2	histoire	Iron Age
+10052	révolution industrielle	n	B2	histoire	Industrial Revolution
+10053	histoire moderne	n	B2	histoire	modern history
+10055	impératrice	n	B2	histoire	empress
+10060	guerre civile	n	B2	histoire	civil war
+10061	conquérant	n	B2	histoire	conqueror
+10064	ottoman	adj	B2	histoire	Ottoman
+10069	Celte	n	B2	histoire	Celt
+10070	Gaule ; Gaulois	n	B2	histoire	Gaul
+10071	vestiges, restes	n	B2	histoire	remains
+10074	mémorial, monument aux morts	n	B2	histoire	memorial
+10075	plaque commémorative	n	B2	histoire	plaque
+10076	douves	n	B2	histoire	moat
+10077	pont-levis	n	B2	histoire	drawbridge
+10078	cachot	n	B2	histoire	dungeon
+10079	Shoah, Holocauste	n	B2	histoire	Holocaust
+10081	dictateur	n	B2	histoire	dictator
+10086	guerre froide	n	B2	histoire	Cold War
+10089	communisme	n	B2	histoire	communism
+10094	exploration	n	B2	histoire	exploration
+10095	le Nouveau Monde	n	B2	histoire	the New World
+10096	route commerciale	n	B2	histoire	trade route
+10099	tournant	n	B2	histoire	turning point
+10108	hors-la-loi	n	B2	histoire	outlaw
+10109	réunification	n	B2	histoire	reunification
+10110	colon	n	B2	histoire	settler
+10117	pirate	n	B2	histoire	pirate
+10120	temps de guerre	n	B2	histoire	wartime
+10121	impérial	adj	B2	histoire	imperial
+10125	cow-boy	n	B2	histoire	cowboy
+10178	homme des cavernes	n	B2	histoire	caveman
+10221	guillotine	n	B2	histoire	guillotine
+10225	envahisseur	n	B2	histoire	invader
+10227	faire la guerre	expr	B2	histoire	to make war
+10228	prendre le pouvoir	expr	B2	histoire	to take power
+9982	relique	n	C1	histoire	relic
+9994	colonial	adj	C1	histoire	colonial
+9997	tapisserie	n	C1	histoire	tapestry
+10006	croisade	n	C1	histoire	crusade
+10011	déchiffrer	v	C1	histoire	to decipher
+10030	pièce de musée	n	C1	histoire	museum piece
+10035	déclin	n	C1	histoire	decline
+10044	byzantin	adj	C1	histoire	Byzantine
+10062	colonialisme	n	C1	histoire	colonialism
+10072	généalogie	n	C1	histoire	genealogy
+10082	droit de vote, suffrage	n	C1	histoire	suffrage
+10085	ségrégation	n	C1	histoire	segregation
+10091	nazisme	n	C1	histoire	nazism
+10097	commerce des épices	n	C1	histoire	spice trade
+10102	crucial, charnière	adj	C1	histoire	pivotal
+10112	aristocratie	n	C1	histoire	aristocracy
+10115	lance	n	C1	histoire	lance
+10119	maçonnerie, ouvrage de pierre	n	C1	histoire	stonework
+10124	baron	n	C1	histoire	baron
+10128	duchesse	n	C1	histoire	duchess
+10132	assassin	n	C1	histoire	assassin
+10136	couronnement	n	C1	histoire	coronation
+10154	poudre à canon	n	C1	histoire	gunpowder
+10164	arbalète	n	C1	histoire	crossbow
+10186	tour de guet	n	C1	histoire	watchtower
+10205	escadron, escadrille	n	C1	histoire	squadron
+10212	impérialiste	adj	C1	histoire	imperialist
+10218	sphinx	n	C1	histoire	sphinx
+10224	nœud coulant	n	C1	histoire	noose
+10037	astrolabe	n	C2	histoire	astrolabe
+10057	serf	n	C2	histoire	serf
+10107	historiographie	n	C2	histoire	historiography
+10139	proclamation	n	C2	histoire	proclamation
+10145	unification	n	C2	histoire	unification
+10150	altesse	n	C2	histoire	highness
+10159	chevalerie ; galanterie	n	C2	histoire	chivalry
+10166	servitude	n	C2	histoire	servitude
+10172	révisionniste	adj	C2	histoire	revisionist
+10177	protectorat	n	C2	histoire	protectorate
+10183	pointe de flèche	n	C2	histoire	arrowhead
+10189	concubine	n	C2	histoire	concubine
+10194	génocidaire	adj	C2	histoire	genocidal
+10199	sarcophage	n	C2	histoire	sarcophagus
+10207	matériel d'artillerie, munitions	n	C2	histoire	ordnance
+10216	rune	n	C2	histoire	rune
+7024	espagnol	n	A1	geographie	Spanish
+7025	allemand	n	A1	geographie	German
+7030	Angleterre	n	A1	geographie	England
+7033	États-Unis	n	A1	geographie	United States
+7037	Espagne	n	A1	geographie	Spain
+7038	Allemagne	n	A1	geographie	Germany
+7039	Italie	n	A1	geographie	Italy
+7053	américain	adj	A1	geographie	American
+7068	italien	adj	A1	geographie	Italian
+7003	cascade	n	A2	geographie	waterfall
+7009	jungle	n	A2	geographie	jungle
+7026	chinois	n	A2	geographie	Chinese
+7031	Grande-Bretagne	n	A2	geographie	Britain
+7032	Royaume-Uni	n	A2	geographie	United Kingdom
+7034	Écosse	n	A2	geographie	Scotland
+7035	Irlande	n	A2	geographie	Ireland
+7040	Belgique	n	A2	geographie	Belgium
+7041	Suisse	n	A2	geographie	Switzerland
+7043	Inde	n	A2	geographie	India
+7044	Japon	n	A2	geographie	Japan
+7045	Russie	n	A2	geographie	Russia
+7046	Canada	n	A2	geographie	Canada
+7047	Brésil	n	A2	geographie	Brazil
+7050	européen	adj	A2	geographie	European
+7051	africain	adj	A2	geographie	African
+7052	asiatique	adj	A2	geographie	Asian
+7054	britannique	adj	A2	geographie	British
+7069	portugais	adj	A2	geographie	Portuguese
+7070	russe	adj	A2	geographie	Russian
+7071	japonais	adj	A2	geographie	Japanese
+7072	indien	adj	A2	geographie	Indian
+7073	tunisien	adj	A2	geographie	Tunisian
+7084	belge	adj	A2	geographie	Belgian
+7085	canadien	adj	A2	geographie	Canadian
+7086	brésilien	adj	A2	geographie	Brazilian
+7087	mexicain	adj	A2	geographie	Mexican
+7088	australien	adj	A2	geographie	Australian
+7089	écossais	adj	A2	geographie	Scottish
+7090	irlandais	adj	A2	geographie	Irish
+7091	néerlandais	adj	A2	geographie	Dutch
+7092	grec	adj	A2	geographie	Greek
+7097	Pays-Bas	n	A2	geographie	Netherlands
+7098	Portugal	n	A2	geographie	Portugal
+7099	Grèce	n	A2	geographie	Greece
+7100	Mexique	n	A2	geographie	Mexico
+7101	Australie	n	A2	geographie	Australia
+7115	nord-est	n	A2	geographie	north-east
+7116	sud-ouest	n	A2	geographie	south-west
+7121	pôle Nord	n	A2	geographie	North Pole
+7122	pôle Sud	n	A2	geographie	South Pole
+7138	Seine	n	A2	geographie	Seine
+7147	Afrique du Nord	n	A2	geographie	North Africa
+7149	Afrique de l'Ouest	n	A2	geographie	West Africa
+7150	Afrique de l'Est	n	A2	geographie	East Africa
+7154	Amérique du Sud	n	A2	geographie	South America
+7155	Amérique du Nord	n	A2	geographie	North America
+7164	Irlande du Nord	n	A2	geographie	Northern Ireland
+7165	Argentine	n	A2	geographie	Argentina
+7166	Bosnie	n	A2	geographie	Bosnia
+7167	Albanie	n	A2	geographie	Albania
+7259	dune de sable	n	A2	geographie	sand dune
+7272	Jérusalem	n	A2	geographie	Jerusalem
+7274	latin	n	A2	geographie	Latin
+6992	Méditerranée	n	B1	geographie	Mediterranean
+6993	Atlantique	n	B1	geographie	Atlantic
+6995	pôle	n	B1	geographie	pole
+6999	atlas	n	B1	geographie	atlas
+7000	globe	n	B1	geographie	globe
+7002	chaîne de montagnes	n	B1	geographie	mountain range
+7006	baie	n	B1	geographie	bay
+7008	forêt tropicale	n	B1	geographie	rainforest
+7016	tropical	adj	B1	geographie	tropical
+7021	natal ; autochtone	adj	B1	geographie	native
+7023	Moyen-Orient	n	B1	geographie	Middle East
+7027	Océanie	n	B1	geographie	Oceania
+7028	Antarctique	n	B1	geographie	Antarctica
+7029	Arctique	n	B1	geographie	Arctic
+7036	pays de Galles	n	B1	geographie	Wales
+7042	Sénégal	n	B1	geographie	Senegal
+7048	Indonésie	n	B1	geographie	Indonesia
+7049	Pakistan	n	B1	geographie	Pakistan
+7058	fuseau horaire	n	B1	geographie	time zone
+7074	sénégalais	adj	B1	geographie	Senegalese
+7075	malien	adj	B1	geographie	Malian
+7076	libanais	adj	B1	geographie	Lebanese
+7077	irakien	adj	B1	geographie	Iraqi
+7078	iranien	adj	B1	geographie	Iranian
+7079	pakistanais	adj	B1	geographie	Pakistani
+7080	indonésien	adj	B1	geographie	Indonesian
+7081	malaisien	adj	B1	geographie	Malaysian
+7082	saoudien	adj	B1	geographie	Saudi
+7083	palestinien	adj	B1	geographie	Palestinian
+7102	Iran	n	B1	geographie	Iran
+7103	Jordanie	n	B1	geographie	Jordan
+7104	Malaisie	n	B1	geographie	Malaysia
+7105	Mali	n	B1	geographie	Mali
+7106	Nigeria	n	B1	geographie	Nigeria
+7107	Afrique du Sud	n	B1	geographie	South Africa
+7108	Sahara	n	B1	geographie	Sahara
+7109	Nil	n	B1	geographie	Nile
+7110	Alpes	n	B1	geographie	Alps
+7112	océan Indien	n	B1	geographie	Indian Ocean
+7113	mer Rouge	n	B1	geographie	Red Sea
+7123	mer Morte	n	B1	geographie	Dead Sea
+7124	mer Noire	n	B1	geographie	Black Sea
+7125	mer du Nord	n	B1	geographie	North Sea
+7132	Pyrénées	n	B1	geographie	Pyrenees
+7134	Amazone ; Amazonie	n	B1	geographie	Amazon
+7137	Loire	n	B1	geographie	Loire
+7139	Tamise	n	B1	geographie	Thames
+7151	Asie du Sud-Est	n	B1	geographie	Southeast Asia
+7153	Amérique latine	n	B1	geographie	Latin America
+7156	Amérique centrale	n	B1	geographie	Central America
+7157	Caraïbes	n	B1	geographie	Caribbean
+7158	Scandinavie	n	B1	geographie	Scandinavia
+7182	langue officielle	n	B1	geographie	official language
+7188	sommet de la montagne	n	B1	geographie	mountaintop
+7189	nord-ouest	n	B1	geographie	northwest
+7190	sud-est	n	B1	geographie	southeast
+7191	régional	adj	B1	geographie	regional
+7264	récif corallien	n	B1	geographie	coral reef
+6994	équateur	n	B2	geographie	equator
+7010	savane	n	B2	geographie	savannah
+7013	littoral	n	B2	geographie	coastline
+7014	à l'intérieur des terres	adv	B2	geographie	inland
+7015	outre-mer, à l'étranger	adv	B2	geographie	overseas
+7018	montagneux	adj	B2	geographie	mountainous
+7020	urbain	adj	B2	geographie	urban
+7022	groupe ethnique	n	B2	geographie	ethnic group
+7055	monde musulman	n	B2	geographie	Muslim world
+7056	pays en développement	n	B2	geographie	developing country
+7059	niveau de la mer	n	B2	geographie	sea level
+7060	altitude	n	B2	geographie	altitude
+7062	géographique	adj	B2	geographie	geographical
+7063	île isolée	n	B2	geographie	remote island
+7093	persan	adj	B2	geographie	Persian
+7094	ourdou	n	B2	geographie	Urdu
+7095	hébreu	n	B2	geographie	Hebrew
+7096	berbère	adj	B2	geographie	Berber
+7111	Himalaya	n	B2	geographie	Himalayas
+7114	comté	n	B2	geographie	county
+7117	hémisphère Nord	n	B2	geographie	northern hemisphere
+7118	hémisphère Sud	n	B2	geographie	southern hemisphere
+7119	les tropiques	n	B2	geographie	the tropics
+7126	mer Caspienne	n	B2	geographie	Caspian Sea
+7127	golfe Persique	n	B2	geographie	Persian Gulf
+7128	péninsule Arabique	n	B2	geographie	Arabian Peninsula
+7129	Andes	n	B2	geographie	Andes
+7130	massif de l'Atlas	n	B2	geographie	Atlas Mountains
+7131	montagnes Rocheuses	n	B2	geographie	Rockies
+7133	Euphrate	n	B2	geographie	Euphrates
+7135	Danube	n	B2	geographie	Danube
+7136	Rhin	n	B2	geographie	Rhine
+7140	Mississippi	n	B2	geographie	Mississippi
+7141	zone climatique	n	B2	geographie	climate zone
+7144	côtier	adj	B2	geographie	coastal
+7146	Extrême-Orient	n	B2	geographie	Far East
+7152	Asie centrale	n	B2	geographie	Central Asia
+7159	les Balkans	n	B2	geographie	the Balkans
+7161	Mésopotamie	n	B2	geographie	Mesopotamia
+7162	péninsule Ibérique	n	B2	geographie	Iberian Peninsula
+7163	îles Britanniques	n	B2	geographie	British Isles
+7168	heure de Greenwich	n	B2	geographie	GMT
+7172	réserves de pétrole	n	B2	geographie	oil reserves
+7174	courant océanique	n	B2	geographie	ocean current
+7228	bord du lac	n	B2	geographie	lakeside
+7235	port maritime	n	B2	geographie	seaport
+7255	paroi rocheuse	n	B2	geographie	rock face
+7257	lit de la rivière	n	B2	geographie	river bed
+7258	embouchure	n	B2	geographie	river mouth
+7261	raz-de-marée	n	B2	geographie	tidal wave
+7268	coulée de boue	n	B2	geographie	mudslide
+6996	hémisphère	n	C1	geographie	hemisphere
+7001	densément peuplé	adj	C1	geographie	densely populated
+7011	toundra	n	C1	geographie	tundra
+7057	superpuissance	n	C1	geographie	superpower
+7120	tropique du Cancer	n	C1	geographie	Tropic of Cancer
+7145	Proche-Orient	n	C1	geographie	Near East
+7169	courbe de niveau	n	C1	geographie	contour line
+7173	alizés	n	C1	geographie	trade winds
+7177	ligne de faille	n	C1	geographie	fault line
+7181	autochtone, indigène	adj	C1	geographie	indigenous
+7185	territoire d'outre-mer	n	C1	geographie	overseas territory
+7193	paysage lunaire	n	C1	geographie	moonscape
+7196	tropique	n	C1	geographie	tropic
+7199	granit	n	C1	geographie	granite
+7203	volcanique	adj	C1	geographie	volcanic
+7206	alpin	adj	C1	geographie	alpine
+7212	carrière (de pierre) ; proie	n	C1	geographie	quarry
+7223	mirage	n	C1	geographie	mirage
+7245	flanc de montagne	n	C1	geographie	mountainside
+7256	chemin de halage	n	C1	geographie	towpath
+7263	courant d'arrachement, baïne	n	C1	geographie	rip current
+7267	réplique (sismique)	n	C1	geographie	aftershock
+7007	archipel	n	C2	geographie	archipelago
+7179	topographie	n	C2	geographie	topography
+7210	méridien	n	C2	geographie	meridian
+7219	plaque de glace flottante, floe	n	C2	geographie	ice floe
+7225	équatorial	adj	C2	geographie	equatorial
+7232	gouffre, abîme	n	C2	geographie	chasm
+7238	alluvial	adj	C2	geographie	alluvial
+7244	îlot	n	C2	geographie	islet
+7252	sédimentaire	adj	C2	geographie	sedimentary
+10588	Allah (Dieu, en arabe)	n	A2	philosophie	Allah
+10597	livre saint	n	A2	philosophie	holy book
+10612	Bible	n	A2	philosophie	Bible
+10625	juif	adj	A2	philosophie	Jewish
+10639	Jésus	n	A2	philosophie	Jesus
+10640	Moïse	n	A2	philosophie	Moses
+10641	Noé	n	A2	philosophie	Noah
+10642	Ève	n	A2	philosophie	Eve
+10257	concept	n	B1	philosophie	concept
+10258	exister	v	B1	philosophie	to exist
+10265	diable	n	B1	philosophie	devil
+10377	évêque	n	B1	philosophie	bishop
+10378	fraternité	n	B1	philosophie	brotherhood
+10379	chrétien	adj	B1	philosophie	Christian
+10380	gloire	n	B1	philosophie	glory
+10381	déesse	n	B1	philosophie	goddess
+10498	pape	n	B1	philosophie	pope
+10590	La Mecque ; (fig.) haut lieu	n	B1	philosophie	Mecca
+10592	prière du vendredi	n	B1	philosophie	Friday prayer
+10596	salle de prière	n	B1	philosophie	prayer hall
+10598	ville sainte	n	B1	philosophie	holy city
+10605	piliers de l'islam	n	B1	philosophie	pillars of Islam
+10608	l'Aïd al-Adha (fête du Sacrifice)	n	B1	philosophie	Eid al-Adha
+10609	l'Aïd al-Fitr (fête de la rupture du jeûne)	n	B1	philosophie	Eid al-Fitr
+10611	prière de la nuit	n	B1	philosophie	night prayer
+10615	Dieu merci	expr	B1	philosophie	thank God
+10617	que Dieu te bénisse	expr	B1	philosophie	God bless you
+10620	christianisme	n	B1	philosophie	Christianity
+10621	judaïsme	n	B1	philosophie	Judaism
+10626	hindou	n	B1	philosophie	Hindu
+10627	bouddhiste	adj	B1	philosophie	Buddhist
+10629	catholique	adj	B1	philosophie	Catholic
+10630	protestant	adj	B1	philosophie	Protestant
+10638	arche de Noé	n	B1	philosophie	Noah's Ark
+10649	dire une prière	expr	B1	philosophie	to say a prayer
+10231	dilemme	n	B2	philosophie	dilemma
+10232	paradoxe	n	B2	philosophie	paradox
+10238	mortel	adj	B2	philosophie	mortal
+10239	méditation	n	B2	philosophie	meditation
+10241	raisonner	v	B2	philosophie	to reason
+10243	humilité	n	B2	philosophie	humility
+10244	intégrité	n	B2	philosophie	integrity
+10252	spéculer	v	B2	philosophie	to speculate
+10254	subjectif	adj	B2	philosophie	subjective
+10256	abstrait	adj	B2	philosophie	abstract
+10259	divin	adj	B2	philosophie	divine
+10262	idole	n	B2	philosophie	idol
+10264	Jour du Jugement	n	B2	philosophie	Day of Judgement
+10266	athée	n	B2	philosophie	atheist
+10273	Évangile	n	B2	philosophie	Gospel
+10274	Torah	n	B2	philosophie	Torah
+10277	disciple	n	B2	philosophie	disciple
+10278	synagogue	n	B2	philosophie	synagogue
+10279	rabbin	n	B2	philosophie	rabbi
+10280	religieuse	n	B2	philosophie	nun
+10287	infini	adj	B2	philosophie	infinite
+10297	valide	adj	B2	philosophie	valid
+10322	sens de la vie	n	B2	philosophie	meaning of life
+10337	universel	adj	B2	philosophie	universal
+10338	concret	adj	B2	philosophie	concrete
+10362	esprit critique	n	B2	philosophie	critical thinking
+10382	céleste, divin	adj	B2	philosophie	heavenly
+10383	subconscient	adj	B2	philosophie	subconscious
+10385	autel	n	B2	philosophie	altar
+10387	immoral	adj	B2	philosophie	immoral
+10389	encens	n	B2	philosophie	incense
+10390	instinct	n	B2	philosophie	instinct
+10392	pasteur	n	B2	philosophie	pastor
+10395	surnaturel	adj	B2	philosophie	supernatural
+10398	secte ; culte	n	B2	philosophie	cult
+10589	la Sunna (tradition prophétique)	n	B2	philosophie	the Sunnah
+10593	la Nuit du Destin	n	B2	philosophie	Night of Power
+10595	repas d'avant l'aube (suhour)	n	B2	philosophie	pre-dawn meal
+10600	serviteur de Dieu	n	B2	philosophie	servant of God
+10603	tolérance religieuse	n	B2	philosophie	religious tolerance
+10606	profession de foi (attestation)	n	B2	philosophie	declaration of faith
+10613	Ancien Testament	n	B2	philosophie	Old Testament
+10614	Nouveau Testament	n	B2	philosophie	New Testament
+10616	à Dieu ne plaise	expr	B2	philosophie	God forbid
+10619	mosquée al-Aqsa	n	B2	philosophie	Al-Aqsa Mosque
+10622	hindouisme	n	B2	philosophie	Hinduism
+10623	bouddhisme	n	B2	philosophie	Buddhism
+10628	sikh	n	B2	philosophie	Sikh
+10631	sunnite	adj	B2	philosophie	Sunni
+10632	chiite	adj	B2	philosophie	Shia
+10633	lieu de culte	n	B2	philosophie	place of worship
+10634	Terre sainte	n	B2	philosophie	Holy Land
+10635	eau bénite	n	B2	philosophie	holy water
+10636	Saint-Esprit	n	B2	philosophie	Holy Spirit
+10637	jardin d'Éden	n	B2	philosophie	Garden of Eden
+10643	Ismaël	n	B2	philosophie	Ishmael
+10644	Salomon	n	B2	philosophie	Solomon
+10645	Jonas	n	B2	philosophie	Jonah
+10646	Élie	n	B2	philosophie	Elijah
+10648	Jean-Baptiste	n	B2	philosophie	John the Baptist
+10230	vice	n	C1	philosophie	vice
+10235	credo	n	C1	philosophie	creed
+10240	vénérer	v	C1	philosophie	to revere
+10249	déterminisme	n	C1	philosophie	determinism
+10260	monothéisme	n	C1	philosophie	monotheism
+10267	athéisme	n	C1	philosophie	atheism
+10272	théologien	n	C1	philosophie	theologian
+10281	hérésie	n	C1	philosophie	heresy
+10284	unicité	n	C1	philosophie	oneness
+10296	cohérent	adj	C1	philosophie	coherent
+10312	scepticisme	n	C1	philosophie	scepticism
+10320	absurde	adj	C1	philosophie	absurd
+10330	argument moral	n	C1	philosophie	moral argument
+10335	objectivité	n	C1	philosophie	objectivity
+10340	méthode socratique	n	C1	philosophie	Socratic method
+10355	identité personnelle	n	C1	philosophie	personal identity
+10360	utopie	n	C1	philosophie	utopia
+10366	concéder	v	C1	philosophie	to concede
+10370	diversion, fausse piste	n	C1	philosophie	red herring
+10373	incohérent	adj	C1	philosophie	incoherent
+10384	adversité	n	C1	philosophie	adversity
+10393	possédé	adj	C1	philosophie	possessed
+10397	vision du monde	n	C1	philosophie	worldview
+10401	karma	n	C1	philosophie	karma
+10405	gourou	n	C1	philosophie	guru
+10409	auréole	n	C1	philosophie	halo
+10412	apocalypse	n	C1	philosophie	apocalypse
+10418	païen	adj	C1	philosophie	pagan
+10426	transe	n	C1	philosophie	trance
+10433	zodiaque	n	C1	philosophie	zodiac
+10439	intellect	n	C1	philosophie	intellect
+10443	prophétique	adj	C1	philosophie	prophetic
+10482	omniprésent	adj	C1	philosophie	omnipresent
+10487	hérétique	n	C1	philosophie	heretic
+10496	soufisme	n	C1	philosophie	Sufism
+10514	ecclésiastique, pasteur	n	C1	philosophie	clergyman
+10523	rationalité	n	C1	philosophie	rationality
+10542	interreligieux	adj	C1	philosophie	interfaith
+10570	la Grande Faucheuse	n	C1	philosophie	Grim Reaper
+10582	amulette	n	C1	philosophie	amulet
+10585	exorciste	n	C1	philosophie	exorcist
+10599	attributs de Dieu	n	C1	philosophie	attributes of God
+10604	monothéiste	n	C1	philosophie	monotheist
+10618	oumma, communauté des croyants	n	C1	philosophie	ummah
+10650	faire vœu, prononcer un vœu	expr	C1	philosophie	to take a vow
+10246	nihilisme	n	C2	philosophie	nihilism
+10269	théisme	n	C2	philosophie	theism
+10290	réglage fin	n	C2	philosophie	fine-tuning
+10298	raisonnement circulaire	n	C2	philosophie	circular reasoning
+10304	a priori	adv	C2	philosophie	a priori
+10309	irréfutable	adj	C2	philosophie	irrefutable
+10318	hédonisme	n	C2	philosophie	hedonism
+10327	argument cosmologique	n	C2	philosophie	cosmological argument
+10341	maïeutique	n	C2	philosophie	maieutics
+10347	positivisme	n	C2	philosophie	positivism
+10353	émergence	n	C2	philosophie	emergence
+10365	réfutation, réplique	n	C2	philosophie	rebuttal
+10406	providence	n	C2	philosophie	providence
+10421	frères (en religion)	n	C2	philosophie	brethren
+10430	apocalyptique	adj	C2	philosophie	apocalyptic
+10436	diacre	n	C2	philosophie	deacon
+10447	solipsisme	n	C2	philosophie	solipsism
+10452	infernal	adj	C2	philosophie	infernal
+10457	sauveur	n	C2	philosophie	saviour
+10463	occulte	adj	C2	philosophie	occult
+10468	chaire	n	C2	philosophie	pulpit
+10473	liturgie	n	C2	philosophie	liturgy
+10478	herméneutique	n	C2	philosophie	hermeneutics
+10488	apostat	n	C2	philosophie	apostate
+10495	mysticisme	n	C2	philosophie	mysticism
+10504	argument spécieux, deux poids deux mesures	n	C2	philosophie	special pleading
+10509	apologétique	n	C2	philosophie	apologetics
+10516	martyre	n	C2	philosophie	martyrdom
+10522	purgatoire	n	C2	philosophie	purgatory
+10528	anarchisme	n	C2	philosophie	anarchism
+10534	déterministe	adj	C2	philosophie	deterministic
+10540	épître	n	C2	philosophie	epistle
+10546	consécration	n	C2	philosophie	consecration
+10551	évangélisation, prosélytisme	n	C2	philosophie	evangelism
+10556	sanctuaire ; refuge	n	C2	philosophie	sanctum
+10561	pontife	n	C2	philosophie	pontiff
+10566	sorcière, magicienne	n	C2	philosophie	sorceress
+10576	prieuré	n	C2	philosophie	priory
+10581	incarné	adj	C2	philosophie	incarnate

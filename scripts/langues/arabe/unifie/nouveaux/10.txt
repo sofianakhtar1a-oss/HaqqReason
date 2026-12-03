@@ -1,0 +1,379 @@
+7763 | animaux | مُنْقَرِضٌ | éteint, disparu (espèce) | adj | B2 | munqariḍ | مُنْقَرِضَةٌ · مُنْقَرِضُونَ | الدِّينَاصُورُ حَيَوَانٌ مُنْقَرِضٌ مُنْذُ زَمَنٍ بَعِيدٍ. | Le dinosaure est un animal disparu depuis longtemps.
+7765 | animaux | نَوْعٌ مُهَدَّدٌ | espèce menacée | n | B2 | nawʿ muhaddad | أَنْوَاعٌ مُهَدَّدَةٌ | الْفَهْدُ نَوْعٌ مُهَدَّدٌ يَحْتَاجُ إِلَى الْحِمَايَةِ. | Le guépard est une espèce menacée qui a besoin de protection.
+7767 | animaux | قَسْوَةٌ عَلَى الْحَيَوَانِ | cruauté envers les animaux | n | B2 | qaswa ʿalā al-ḥayawān | - | يُعَاقِبُ الْقَانُونُ عَلَى الْقَسْوَةِ عَلَى الْحَيَوَانِ. | La loi punit la cruauté envers les animaux.
+7819 | animaux | حُقُوقُ الْحَيَوَانِ | droits des animaux | n | B2 | ḥuqūq al-ḥayawān | - | تُدَافِعُ الْجَمْعِيَّةُ عَنْ حُقُوقِ الْحَيَوَانِ. | L'association défend les droits des animaux.
+7777 | animaux | وَشَقٌ | lynx | n | B2 | washaq | - | يَصْطَادُ الْوَشَقُ الْأَرَانِبَ فِي الْغَابَاتِ الْبَارِدَةِ. | Le lynx chasse les lapins dans les forêts froides.
+7778 | animaux | بَعِيرٌ | chameau, dromadaire (terme littéraire, cité dans le Coran) | n | B2 | baʿīr | أَبْعِرَةٌ · أَبَاعِرُ | حَمَلَ الْبَعِيرُ أَمْتِعَةَ الْقَافِلَةِ عَبْرَ الصَّحْرَاءِ. | Le chameau a porté les bagages de la caravane à travers le désert.
+7782 | animaux | خِشْفٌ | faon (petit de la gazelle) | n | B2 | khishf | أَخْشَافٌ | تَبِعَ الْخِشْفُ أُمَّهُ بَيْنَ الْأَشْجَارِ. | Le faon a suivi sa mère entre les arbres.
+7790 | animaux | اِبْنُ عِرْسٍ | belette | n | B2 | ibn ʿirs | بَنَاتُ عِرْسٍ | رَأَيْتُ اِبْنَ عِرْسٍ يَجْرِي بَيْنَ الصُّخُورِ. | J'ai vu une belette courir entre les rochers.
+7792 | animaux | ظَرِبَانٌ | mouffette | n | B2 | ẓaribān | ظَرَابِينُ | يَرُشُّ الظَّرِبَانُ سَائِلًا كَرِيهَ الرَّائِحَةِ عِنْدَ الْخَطَرِ. | La mouffette projette un liquide malodorant en cas de danger.
+7804 | animaux | عَقْعَقٌ | pie (oiseau) | n | B2 | ʿaqʿaq | عَقَاعِقُ | وَقَفَ الْعَقْعَقُ عَلَى غُصْنِ الشَّجَرَةِ. | La pie s'est posée sur une branche de l'arbre.
+7806 | animaux | مَالِكُ الْحَزِينِ | héron | n | B2 | mālik al-ḥazīn | - | وَقَفَ مَالِكُ الْحَزِينِ سَاكِنًا عَلَى حَافَّةِ النَّهْرِ. | Le héron est resté immobile au bord de la rivière.
+7810 | animaux | خَيْشُومٌ | branchie (de poisson), fosse nasale | n | B2 | khayshūm | خَيَاشِيمُ | تَتَنَفَّسُ الْأَسْمَاكُ بِالْخَيَاشِيمِ. | Les poissons respirent par les branchies.
+7814 | animaux | آكِلٌ لِلَّحْمِ وَالنَّبَاتِ | omnivore | adj | B2 | ākil li-l-laḥm wa-n-nabāt | - | الدُّبُّ حَيَوَانٌ آكِلٌ لِلَّحْمِ وَالنَّبَاتِ. | L'ours est un animal omnivore.
+7815 | animaux | سُبَاتٌ شِتْوِيٌّ | hibernation | n | B2 | subāt shitwī | - | يَدْخُلُ الدُّبُّ فِي سُبَاتٍ شِتْوِيٍّ طَوِيلٍ. | L'ours entre dans une longue hibernation.
+7817 | animaux | خَطْمٌ | museau, groin | n | B2 | khaṭm | خُطُومٌ | شَمَّ الْكَلْبُ الْأَرْضَ بِخَطْمِهِ. | Le chien a flairé le sol avec son museau.
+7820 | animaux | عَاجٌ | ivoire | n | B2 | ʿāj | - | صُنِعَتْ هٰذِهِ الْقِطْعَةُ مِنَ الْعَاجِ. | Cette pièce est faite d'ivoire.
+7822 | animaux | قَفَصُ طُيُورٍ | cage à oiseaux | n | B2 | qafaṣ ṭuyūr | أَقْفَاصُ طُيُورٍ | عَلَّقَ جَدِّي قَفَصَ طُيُورٍ عِنْدَ النَّافِذَةِ. | Mon grand-père a accroché une cage à oiseaux près de la fenêtre.
+7860 | animaux | يَرَاعَةٌ | luciole, ver luisant | n | B2 | yarāʿa | يَرَاعَاتٌ | تُضِيءُ الْيَرَاعَةُ فِي ظَلَامِ اللَّيْلِ. | La luciole brille dans l'obscurité de la nuit.
+7924 | animaux | آكِلُ النَّمْلِ | fourmilier | n | B2 | ākil an-naml | آكِلَاتُ النَّمْلِ | يَأْكُلُ آكِلُ النَّمْلِ آلَافَ النَّمْلِ كُلَّ يَوْمٍ. | Le fourmilier mange des milliers de fourmis chaque jour.
+7926 | animaux | نِمْسٌ | mangouste | n | B2 | nims | - | يُقَاتِلُ النِّمْسُ الثَّعَابِينَ. | La mangouste combat les serpents.
+7648 | animaux | سَمَكُ الْبَبَّغَاءِ | poisson-perroquet | n | C1 | samak al-babbaghāʾ | - | يَعِيشُ سَمَكُ الْبَبَّغَاءِ قُرْبَ الشِّعَابِ الْمَرْجَانِيَّةِ. | Le poisson-perroquet vit près des récifs coralliens.
+7684 | animaux | نَقَّ | coasser | v | C1 | naqqa | يَنِقُّ · نَقِيقٌ | نَقَّتِ الضَّفَادِعُ طَوَالَ اللَّيْلِ. | Les grenouilles ont coassé toute la nuit.
+7698 | animaux | آكِلُ اللَّحْمِ | carnivore | n | C1 | ākil al-laḥm | آكِلَاتُ اللُّحُومِ | الْأَسَدُ حَيَوَانٌ آكِلُ اللَّحْمِ. | Le lion est un animal carnivore.
+7721 | animaux | شَرْنَقَةٌ | cocon, chrysalide | n | C1 | sharnaqa | شَرَانِقُ | خَرَجَتِ الْفَرَاشَةُ مِنَ الشَّرْنَقَةِ. | Le papillon est sorti du cocon.
+7742 | animaux | اِبْنُ آوَى | chacal | n | C1 | ibn āwā | بَنَاتُ آوَى | عَوَى اِبْنُ آوَى فِي الْوَادِي لَيْلًا. | Le chacal a hurlé la nuit dans la vallée.
+7761 | animaux | رَفْرَفَ | voleter, battre des ailes | v | C1 | rafrafa | يُرَفْرِفُ · رَفْرَفَةٌ | رَفْرَفَتِ الْعَصَافِيرُ فَوْقَ الشَّجَرَةِ. | Les moineaux ont voleté au-dessus de l'arbre.
+7829 | animaux | كَلْبُ صَيْدٍ | chien de chasse | n | C1 | kalb ṣayd | كِلَابُ صَيْدٍ | يُدَرِّبُ الصَّيَّادُ كَلْبَ صَيْدٍ جَدِيدًا. | Le chasseur dresse un nouveau chien de chasse.
+7833 | animaux | طُفَيْلِيٌّ | parasite | n | C1 | ṭufaylī | طُفَيْلِيَّاتٌ | يَعِيشُ الطُّفَيْلِيُّ عَلَى جِسْمِ الْحَيَوَانِ وَيَمْتَصُّ دَمَهُ. | Le parasite vit sur le corps de l'animal et suce son sang.
+7847 | animaux | نَابٌ | croc, canine | n | C1 | nāb | أَنْيَابٌ | لِلذِّئْبِ نَابٌ حَادٌّ يُمَزِّقُ بِهِ الْفَرِيسَةَ. | Le loup a un croc acéré dont il déchire sa proie.
+7858 | animaux | عَلَقَةٌ | sangsue ; (Coran) caillot de sang | n | C1 | ʿalaqa | عَلَقٌ | تَمْتَصُّ الْعَلَقَةُ الدَّمَ مِنَ الْجِلْدِ. | La sangsue suce le sang à travers la peau.
+7888 | animaux | أَفْعَى الْجَرَسِ | serpent à sonnette | n | C1 | afʿā al-jaras | أَفَاعِي الْجَرَسِ | تُصْدِرُ أَفْعَى الْجَرَسِ صَوْتًا بِذَيْلِهَا قَبْلَ أَنْ تَهْجُمَ. | Le serpent à sonnette produit un son avec sa queue avant d'attaquer.
+7898 | animaux | حُوتٌ أَحْدَبُ | baleine à bosse | n | C1 | ḥūt aḥdab | - | يَقْفِزُ الْحُوتُ الْأَحْدَبُ فَوْقَ سَطْحِ الْمَاءِ. | La baleine à bosse saute au-dessus de la surface de l'eau.
+7908 | animaux | قُنْفُذُ الْبَحْرِ | oursin | n | C1 | qunfudh al-baḥr | قَنَافِذُ الْبَحْرِ | وَخَزَتْنِي شَوْكَةُ قُنْفُذِ الْبَحْرِ فِي قَدَمِي. | L'épine d'un oursin m'a piqué le pied.
+7969 | animaux | دَوَاجِنُ | volaille, animaux de basse-cour | n | C1 | dawājin | - | يُرَبِّي الْفَلَّاحُ الدَّوَاجِنَ فِي مَزْرَعَتِهِ. | Le paysan élève de la volaille dans sa ferme.
+7984 | animaux | سُلَحْفَاةُ الْمَاءِ الْعَذْبِ | tortue d'eau douce | n | C1 | sulaḥfāt al-māʾ al-ʿadhb | - | تَعِيشُ سُلَحْفَاةُ الْمَاءِ الْعَذْبِ فِي الْبُحَيْرَاتِ وَالْأَنْهَارِ. | La tortue d'eau douce vit dans les lacs et les rivières.
+7839 | animaux | آكِلُ الْجِيَفِ | charognard | n | C2 | ākil al-jiyaf | آكِلَاتُ الْجِيَفِ | الضَّبُعُ حَيَوَانٌ آكِلُ الْجِيَفِ. | La hyène est un animal charognard.
+7844 | animaux | تَحْدِيدُ الْمَوْقِعِ بِالصَّدَى | écholocation | n | C2 | taḥdīd al-mawqiʿ bi-ṣ-ṣadā | - | تَسْتَخْدِمُ الْخَفَافِيشُ تَحْدِيدَ الْمَوْقِعِ بِالصَّدَى فِي الظَّلَامِ. | Les chauves-souris utilisent l'écholocation dans l'obscurité.
+7856 | animaux | حَجَلَةٌ | perdrix | n | C2 | ḥajala | حَجَلٌ | خَرَجَتِ الْحَجَلَةُ مِنْ بَيْنِ الْأَعْشَابِ. | La perdrix est sortie d'entre les herbes.
+7879 | animaux | نَوْعٌ فَرْعِيٌّ | sous-espèce | n | C2 | nawʿ farʿī | أَنْوَاعٌ فَرْعِيَّةٌ | يَنْقَسِمُ هٰذَا النَّوْعُ إِلَى عِدَّةِ أَنْوَاعٍ فَرْعِيَّةٍ. | Cette espèce se divise en plusieurs sous-espèces.
+7891 | animaux | حَرْبَةٌ | harpon, lance | n | C2 | ḥarba | حِرَابٌ | رَمَى الصَّيَّادُ الْحَرْبَةَ نَحْوَ السَّمَكَةِ الْكَبِيرَةِ. | Le pêcheur a lancé le harpon vers le gros poisson.
+7897 | animaux | مَفْقَسٌ | couvoir, écloserie | n | C2 | mafqas | مَفَاقِسُ | تُوضَعُ الْبُيُوضُ فِي الْمَفْقَسِ حَتَّى تَفْقِسَ. | On met les œufs dans le couvoir jusqu'à ce qu'ils éclosent.
+8261 | environnement | بِلَاسْتِيكٌ | plastique | n | A2 | bilāstīk | - | زُجَاجَةُ الْمَاءِ مَصْنُوعَةٌ مِنَ الْبِلَاسْتِيكِ. | La bouteille d'eau est en plastique.
+8262 | environnement | كِيسٌ بِلَاسْتِيكِيٌّ | sac en plastique | n | A2 | kīs bilāstīkī | أَكْيَاسٌ بِلَاسْتِيكِيَّةٌ | وَضَعْتُ الْفَاكِهَةَ فِي كِيسٍ بِلَاسْتِيكِيٍّ. | J'ai mis les fruits dans un sac en plastique.
+8382 | environnement | تَلَوُّثُ الْهَوَاءِ | pollution de l'air | n | A2 | talawwuth al-hawāʾ | - | تَلَوُّثُ الْهَوَاءِ يُضِرُّ بِصِحَّةِ الْأَطْفَالِ. | La pollution de l'air nuit à la santé des enfants.
+8232 | environnement | تَلَوُّثُ الْمَاءِ | pollution de l'eau | n | B1 | talawwuth al-māʾ | - | تَلَوُّثُ الْمَاءِ يُهَدِّدُ الْأَسْمَاكَ فِي النَّهْرِ. | La pollution de l'eau menace les poissons de la rivière.
+8233 | environnement | تَلَوُّثُ التُّرْبَةِ | pollution des sols | n | B2 | talawwuth at-turba | - | تَلَوُّثُ التُّرْبَةِ يَضُرُّ بِالْمَزْرُوعَاتِ. | La pollution des sols nuit aux cultures.
+8204 | environnement | تَلَوُّثٌ ضَوْضَائِيٌّ | pollution sonore | n | B2 | talawwuth ḍawḍāʾī | - | يَشْكُو سُكَّانُ الْمَدِينَةِ مِنَ التَّلَوُّثِ الضَّوْضَائِيِّ. | Les habitants de la ville se plaignent de la pollution sonore.
+8234 | environnement | تَلَوُّثٌ بِالْبِلَاسْتِيكِ | pollution plastique | n | B1 | talawwuth bi-l-bilāstīk | - | الْبِحَارُ تُعَانِي مِنَ التَّلَوُّثِ بِالْبِلَاسْتِيكِ. | Les mers souffrent de la pollution plastique.
+8207 | environnement | قَابِلٌ لِإِعَادَةِ التَّدْوِيرِ | recyclable | adj | B1 | qābil li-iʿādat at-tadwīr | - | هٰذِهِ الْعُلْبَةُ قَابِلَةٌ لِإِعَادَةِ التَّدْوِيرِ. | Cette boîte est recyclable.
+8208 | environnement | فَرَزَ | trier | v | B1 | faraza | يَفْرِزُ · فَرْزٌ | فَرَزْنَا النِّفَايَاتِ قَبْلَ رَمْيِهَا. | Nous avons trié les déchets avant de les jeter.
+8211 | environnement | مُرَشِّحٌ | filtre | n | B1 | murashshiḥ | مُرَشِّحَاتٌ | غَيَّرْتُ مُرَشِّحَ الْمَاءِ فِي الْمَطْبَخِ. | J'ai changé le filtre à eau de la cuisine.
+8226 | environnement | حَاوِيَةُ إِعَادَةِ التَّدْوِيرِ | bac de recyclage | n | B1 | ḥāwiyat iʿādat at-tadwīr | حَاوِيَاتُ إِعَادَةِ التَّدْوِيرِ | أَلْقَيْتُ الْوَرَقَ فِي حَاوِيَةِ إِعَادَةِ التَّدْوِيرِ. | J'ai jeté le papier dans le bac de recyclage.
+8239 | environnement | مَوَادُّ كِيمْيَائِيَّةٌ | produits chimiques | n | B1 | mawādd kīmiyāʾiyya | - | يَحْفَظُ الْمُخْتَبَرُ الْمَوَادَّ الْكِيمْيَائِيَّةَ فِي خِزَانَةٍ مُغْلَقَةٍ. | Le laboratoire garde les produits chimiques dans une armoire fermée.
+8246 | environnement | غَيْرُ ضَارٍّ | inoffensif | adj | B1 | ghayr ḍārr | - | هٰذَا الدَّوَاءُ غَيْرُ ضَارٍّ لِلْأَطْفَالِ. | Ce médicament est inoffensif pour les enfants.
+8247 | environnement | طَاقَةٌ نَظِيفَةٌ | énergie propre | n | B1 | ṭāqa naẓīfa | - | الرِّيَاحُ وَالشَّمْسُ مَصْدَرَانِ لِلطَّاقَةِ النَّظِيفَةِ. | Le vent et le soleil sont des sources d'énergie propre.
+8552 | environnement | طَاقَةٌ خَضْرَاءُ | énergie verte | n | B1 | ṭāqa khaḍrāʾ | - | تَسْتَثْمِرُ الدَّوْلَةُ فِي الطَّاقَةِ الْخَضْرَاءِ. | L'État investit dans l'énergie verte.
+8317 | environnement | سَمَادٌ عُضْوِيٌّ | compost, engrais organique | n | B1 | samād ʿuḍwī | - | يَصْنَعُ جَدِّي سَمَادًا عُضْوِيًّا مِنْ بَقَايَا الطَّعَامِ. | Mon grand-père fait du compost avec des restes de nourriture.
+8318 | environnement | هَدْرُ الطَّعَامِ | gaspillage alimentaire | n | B1 | hadr aṭ-ṭaʿām | - | يَجِبُ أَنْ نُقَلِّلَ مِنْ هَدْرِ الطَّعَامِ. | Nous devons réduire le gaspillage alimentaire.
+8335 | environnement | سَامٌّ | toxique, vénéneux | adj | B1 | sāmm | سَامَّةٌ · سَامُّونَ | بَعْضُ الْفُطْرِ سَامٌّ فَلَا تَأْكُلْهُ. | Certains champignons sont toxiques : ne les mange pas.
+8343 | environnement | تَنْظِيفُ الشَّاطِئِ | nettoyage de plage | n | B1 | tanẓīf ash-shāṭiʾ | - | شَارَكْنَا فِي حَمْلَةِ تَنْظِيفِ الشَّاطِئِ. | Nous avons participé à la campagne de nettoyage de la plage.
+8363 | environnement | مُعَادُ التَّدْوِيرِ | recyclé | adj | B1 | muʿād at-tadwīr | - | أَشْتَرِي وَرَقًا مُعَادَ التَّدْوِيرِ. | J'achète du papier recyclé.
+8376 | environnement | غَرْسُ الْأَشْجَارِ | plantation d'arbres | n | B1 | gharṣ al-ashjār | - | نَظَّمَتِ الْمَدْرَسَةُ يَوْمًا لِغَرْسِ الْأَشْجَارِ. | L'école a organisé une journée de plantation d'arbres.
+8380 | environnement | جَمْعُ النِّفَايَاتِ | ramassage des déchets | n | B1 | jamʿ an-nifāyāt | - | يَبْدَأُ جَمْعُ النِّفَايَاتِ فِي الصَّبَاحِ الْبَاكِرِ. | Le ramassage des déchets commence tôt le matin.
+8381 | environnement | شُحُّ الْمِيَاهِ | pénurie d'eau | n | B1 | shuḥḥ al-miyāh | - | يُعَانِي الْبَلَدُ مِنْ شُحِّ الْمِيَاهِ فِي الصَّيْفِ. | Le pays souffre de pénurie d'eau en été.
+8167 | environnement | ضَبَابٌ دُخَانِيٌّ | smog | n | B2 | ḍabāb dukhānī | - | غَطَّى الضَّبَابُ الدُّخَانِيُّ سَمَاءَ الْمَدِينَةِ. | Le smog a couvert le ciel de la ville.
+8168 | environnement | غَازَاتُ الْعَادِمِ | gaz d'échappement | n | B2 | ghāzāt al-ʿādim | - | تَنْبَعِثُ غَازَاتُ الْعَادِمِ مِنَ السَّيَّارَاتِ. | Les gaz d'échappement s'échappent des voitures.
+8169 | environnement | كَرْبُونٌ | carbone | n | B2 | karbūn | - | يَحْتَوِي الْفَحْمُ عَلَى نِسْبَةٍ عَالِيَةٍ مِنَ الْكَرْبُونِ. | Le charbon contient une forte proportion de carbone.
+8170 | environnement | بَصْمَةٌ كَرْبُونِيَّةٌ | empreinte carbone | n | B2 | baṣma karbūniyya | بَصَمَاتٌ كَرْبُونِيَّةٌ | أُرِيدُ أَنْ أُقَلِّلَ بَصْمَتِيَ الْكَرْبُونِيَّةَ. | Je veux réduire mon empreinte carbone.
+8171 | environnement | غَازَاتُ الدَّفِيئَةِ | gaz à effet de serre | n | B2 | ghāzāt ad-dafīʾa | - | تَزِيدُ غَازَاتُ الدَّفِيئَةِ حَرَارَةَ الْأَرْضِ. | Les gaz à effet de serre augmentent la chaleur de la Terre.
+8177 | environnement | لَوَّثَ | polluer | v | B2 | lawwatha | يُلَوِّثُ · تَلْوِيثٌ | لَوَّثَ الْمَصْنَعُ مَاءَ النَّهْرِ. | L'usine a pollué l'eau de la rivière.
+8178 | environnement | تَسَرُّبٌ نَفْطِيٌّ | fuite de pétrole (marée noire) | n | B2 | tasarrub nafṭī | - | تَسَبَّبَ التَّسَرُّبُ النَّفْطِيُّ فِي مَوْتِ الطُّيُورِ. | La marée noire a causé la mort des oiseaux.
+8181 | environnement | طَبَقَةُ الْأُوزُونِ | couche d'ozone | n | B2 | ṭabaqat al-ūzūn | - | تَحْمِي طَبَقَةُ الْأُوزُونِ الْأَرْضَ مِنَ الْأَشِعَّةِ الضَّارَّةِ. | La couche d'ozone protège la Terre des rayons nocifs.
+8182 | environnement | إِزَالَةُ الْغَابَاتِ | déforestation | n | B2 | izālat al-ghābāt | - | إِزَالَةُ الْغَابَاتِ تُدَمِّرُ مَوَاطِنَ الْحَيَوَانَاتِ. | La déforestation détruit les habitats des animaux.
+8186 | environnement | تَنَوُّعٌ حَيَوِيٌّ | biodiversité | n | B2 | tanawwuʿ ḥayawī | - | تَتَمَيَّزُ الْغَابَاتُ الْمَطِيرَةُ بِتَنَوُّعٍ حَيَوِيٍّ كَبِيرٍ. | Les forêts pluviales se distinguent par une grande biodiversité.
+8193 | environnement | مَجْرَى الصَّرْفِ | égout | n | B2 | majrā aṣ-ṣarf | مَجَارِي الصَّرْفِ | اِنْسَدَّ مَجْرَى الصَّرْفِ بَعْدَ الْمَطَرِ. | L'égout s'est bouché après la pluie.
+8190 | environnement | مَكَبُّ النِّفَايَاتِ | décharge | n | B2 | makabb an-nifāyāt | مَكَبَّاتُ النِّفَايَاتِ | تُنْقَلُ الْقُمَامَةُ إِلَى مَكَبِّ النِّفَايَاتِ خَارِجَ الْمَدِينَةِ. | Les ordures sont transportées à la décharge hors de la ville.
+8199 | environnement | مُلَوِّثٌ | pollueur, polluant | n | B2 | mulawwith | مُلَوِّثَاتٌ | يَجِبُ أَنْ يَدْفَعَ الْمُلَوِّثُ ثَمَنَ الضَّرَرِ. | Le pollueur doit payer le prix du dommage.
+8200 | environnement | مُبِيدُ الْآفَاتِ | pesticide | n | B2 | mubīd al-āfāt | مُبِيدَاتُ الْآفَاتِ | يَرُشُّ الْمُزَارِعُ مُبِيدَ الْآفَاتِ عَلَى الْحَقْلِ. | L'agriculteur pulvérise du pesticide sur le champ.
+8212 | environnement | مَوْطِنٌ طَبِيعِيٌّ | habitat naturel | n | B2 | mawṭin ṭabīʿī | مَوَاطِنُ طَبِيعِيَّةٌ | يَفْقِدُ الدُّبُّ مَوْطِنَهُ الطَّبِيعِيَّ بِسَبَبِ التَّلَوُّثِ. | L'ours perd son habitat naturel à cause de la pollution.
+8214 | environnement | عَرَّضَ لِلْخَطَرِ | mettre en danger | expr | B2 | ʿarraḍa li-l-khaṭar | - | عَرَّضَ السَّائِقُ الرُّكَّابَ لِلْخَطَرِ. | Le conducteur a mis les passagers en danger.
+8215 | environnement | نِظَامٌ بِيئِيٌّ | écosystème | n | B2 | niẓām bīʾī | نُظُمٌ بِيئِيَّةٌ | يَتَأَثَّرُ النِّظَامُ الْبِيئِيُّ بِارْتِفَاعِ الْحَرَارَةِ. | L'écosystème est touché par la hausse de la température.
+8216 | environnement | اِحْتِبَاسٌ حَرَارِيٌّ | réchauffement climatique | n | B2 | iḥtibās ḥarārī | - | يُسَبِّبُ الِاحْتِبَاسُ الْحَرَارِيُّ ذَوَبَانَ الْجَلِيدِ. | Le réchauffement climatique provoque la fonte des glaces.
+8217 | environnement | حَيَاةٌ بَرِّيَّةٌ | faune sauvage | n | B2 | ḥayāt barriyya | - | تَحْمِي الْمَحْمِيَّةُ الْحَيَاةَ الْبَرِّيَّةَ. | La réserve protège la faune sauvage.
+8218 | environnement | سَمَّمَ | empoisonner | v | B2 | sammama | يُسَمِّمُ · تَسْمِيمٌ | سَمَّمَتِ الْمَصَانِعُ مِيَاهَ الْبُحَيْرَةِ. | Les usines ont empoisonné l'eau du lac.
+8222 | environnement | أُحَادِيُّ الِاسْتِخْدَامِ | à usage unique | adj | B2 | uḥādī al-istikhdām | - | هٰذَا كُوبٌ أُحَادِيُّ الِاسْتِخْدَامِ فَارْمِهِ بَعْدَ الشُّرْبِ. | Ce gobelet est à usage unique : jette-le après avoir bu.
+8223 | environnement | نِفَايَاتُ التَّغْلِيفِ | déchets d'emballage | n | B2 | nifāyāt at-taghlīf | - | تَزْدَادُ نِفَايَاتُ التَّغْلِيفِ بَعْدَ الْأَعْيَادِ. | Les déchets d'emballage augmentent après les fêtes.
+8224 | environnement | نِفَايَاتٌ مَنْزِلِيَّةٌ | ordures ménagères | n | B2 | nifāyāt manziliyya | - | تَجْمَعُ الْبَلَدِيَّةُ النِّفَايَاتِ الْمَنْزِلِيَّةَ يَوْمِيًّا. | La commune ramasse les ordures ménagères tous les jours.
+8231 | environnement | جَوْدَةُ الْهَوَاءِ | qualité de l'air | n | B2 | jawdat al-hawāʾ | - | تَقِيسُ الْبَلَدِيَّةُ جَوْدَةَ الْهَوَاءِ كُلَّ يَوْمٍ. | La commune mesure la qualité de l'air chaque jour.
+8243 | environnement | سَحَابَةُ غُبَارٍ | nuage de poussière | n | B2 | saḥābat ghubār | سُحُبُ غُبَارٍ | اِرْتَفَعَتْ سَحَابَةُ غُبَارٍ خَلْفَ الشَّاحِنَةِ. | Un nuage de poussière s'est élevé derrière le camion.
+8244 | environnement | نَتُنَ | puer, sentir mauvais | v | B2 | natuna | يَنْتُنُ · نَتْنٌ | نَتُنَتِ الْقُمَامَةُ فِي حَرِّ الصَّيْفِ. | Les ordures se sont mises à puer dans la chaleur de l'été.
+8263 | environnement | ثَانِي أُكْسِيدِ الْكَرْبُونِ | dioxyde de carbone | n | B2 | thānī uksīd al-karbūn | - | تَمْتَصُّ النَّبَاتَاتُ ثَانِيَ أُكْسِيدِ الْكَرْبُونِ. | Les plantes absorbent le dioxyde de carbone.
+8364 | environnement | أَوَّلُ أُكْسِيدِ الْكَرْبُونِ | monoxyde de carbone | n | B2 | awwal uksīd al-karbūn | - | أَوَّلُ أُكْسِيدِ الْكَرْبُونِ غَازٌ خَطِيرٌ لَا رَائِحَةَ لَهُ. | Le monoxyde de carbone est un gaz dangereux sans odeur.
+8265 | environnement | اِنْجِرَافُ التُّرْبَةِ | érosion (des sols) | n | B2 | injirāf at-turba | - | تَمْنَعُ جُذُورُ الْأَشْجَارِ اِنْجِرَافَ التُّرْبَةِ. | Les racines des arbres empêchent l'érosion du sol.
+8269 | environnement | نِفَايَاتٌ نَوَوِيَّةٌ | déchets nucléaires | n | B2 | nifāyāt nawawiyya | - | تُدْفَنُ النِّفَايَاتُ النَّوَوِيَّةُ فِي أَمَاكِنَ بَعِيدَةٍ. | Les déchets nucléaires sont enfouis dans des lieux éloignés.
+8267 | environnement | نِفَايَاتٌ صِنَاعِيَّةٌ | déchets industriels | n | B2 | nifāyāt ṣināʿiyya | - | تُلْقِي الْمَصَانِعُ نِفَايَاتٍ صِنَاعِيَّةً فِي النَّهْرِ. | Les usines jettent des déchets industriels dans la rivière.
+8270 | environnement | إِشْعَاعٌ | rayonnement, radiations | n | B2 | ishʿāʿ | إِشْعَاعَاتٌ | يَحْمِي الرَّصَاصُ مِنَ الْإِشْعَاعِ. | Le plomb protège du rayonnement.
+8276 | environnement | صَدِيقٌ لِلْبِيئَةِ | respectueux de l'environnement | adj | B2 | ṣadīq li-l-bīʾa | صَدِيقَةٌ لِلْبِيئَةِ · أَصْدِقَاءُ لِلْبِيئَةِ | الدَّرَّاجَةُ وَسِيلَةُ نَقْلٍ صَدِيقَةٌ لِلْبِيئَةِ. | Le vélo est un moyen de transport respectueux de l'environnement.
+8291 | environnement | ذَوَبَانُ الْجَلِيدِ | fonte des glaces | n | B2 | dhawabān al-jalīd | - | ذَوَبَانُ الْجَلِيدِ يَرْفَعُ مَنْسُوبَ الْبِحَارِ. | La fonte des glaces fait monter le niveau des mers.
+8292 | environnement | اِرْتِفَاعُ مَنْسُوبِ الْبَحْرِ | montée du niveau de la mer | n | B2 | irtifāʿ mansūb al-baḥr | - | يُهَدِّدُ اِرْتِفَاعُ مَنْسُوبِ الْبَحْرِ الْمُدُنَ السَّاحِلِيَّةَ. | La montée du niveau de la mer menace les villes côtières.
+8299 | environnement | مُنَقِّي الْهَوَاءِ | purificateur d'air | n | B2 | munaqqī al-hawāʾ | - | وَضَعْنَا مُنَقِّيَ الْهَوَاءِ فِي غُرْفَةِ النَّوْمِ. | Nous avons mis le purificateur d'air dans la chambre.
+8301 | environnement | خَالٍ مِنَ الرَّصَاصِ | sans plomb | adj | B2 | khāl min ar-raṣāṣ | - | وَقُودُ هٰذِهِ السَّيَّارَةِ خَالٍ مِنَ الرَّصَاصِ. | Le carburant de cette voiture est sans plomb.
+8323 | environnement | قَطْرَانٌ | goudron | n | B2 | qaṭrān | - | تَفُوحُ مِنَ الطَّرِيقِ رَائِحَةُ الْقَطْرَانِ. | Une odeur de goudron se dégage de la route.
+8324 | environnement | نَاقِلَةُ نَفْطٍ | pétrolier | n | B2 | nāqilat nafṭ | نَاقِلَاتُ نَفْطٍ | غَرِقَتْ نَاقِلَةُ نَفْطٍ قُرْبَ السَّاحِلِ. | Un pétrolier a coulé près de la côte.
+8331 | environnement | إِضْرَابٌ مِنْ أَجْلِ الْمُنَاخِ | grève pour le climat | n | B2 | iḍrāb min ajl al-munākh | - | شَارَكَ التَّلَامِيذُ فِي إِضْرَابٍ مِنْ أَجْلِ الْمُنَاخِ. | Les élèves ont participé à une grève pour le climat.
+8333 | environnement | نَاشِطٌ بِيئِيٌّ | écologiste, militant écologiste | n | B2 | nāshiṭ bīʾī | نُشَطَاءُ بِيئِيُّونَ | يَدْعُو النَّاشِطُ الْبِيئِيُّ إِلَى حِمَايَةِ الْغَابَاتِ. | Le militant écologiste appelle à protéger les forêts.
+8334 | environnement | عِلْمُ الْبِيئَةِ | écologie (science) | n | B2 | ʿilm al-bīʾa | - | يَدْرُسُ أَخِي عِلْمَ الْبِيئَةِ فِي الْجَامِعَةِ. | Mon frère étudie l'écologie à l'université.
+8340 | environnement | خَطُّ أَنَابِيبَ | oléoduc, gazoduc, pipeline | n | B2 | khaṭṭ anābīb | خُطُوطُ أَنَابِيبَ | يَمْتَدُّ خَطُّ أَنَابِيبَ طَوِيلٌ عَبْرَ الصَّحْرَاءِ. | Un long pipeline traverse le désert.
+8342 | geographie | قَاعُ الْبَحْرِ | fond marin | n | B2 | qāʿ al-baḥr | - | غَاصَ الْغَوَّاصُ إِلَى قَاعِ الْبَحْرِ. | Le plongeur est descendu au fond de la mer.
+8356 | manger-boire | زَيْتُ النَّخِيلِ | huile de palme | n | B2 | zayt an-nakhīl | - | يَدْخُلُ زَيْتُ النَّخِيلِ فِي صِنَاعَةِ كَثِيرٍ مِنَ الْأَطْعِمَةِ. | L'huile de palme entre dans la fabrication de beaucoup d'aliments.
+8365 | environnement | أَنْقَاضٌ | décombres | n | B2 | anqāḍ | - | رَفَعَ الْعُمَّالُ الْأَنْقَاضَ مِنَ الشَّارِعِ. | Les ouvriers ont dégagé les décombres de la rue.
+8370 | environnement | اِنْبِعَاثٌ | émission, dégagement | n | B2 | inbiʿāth | اِنْبِعَاثَاتٌ | يَجِبُ تَقْلِيلُ اِنْبِعَاثَاتِ الْمَصَانِعِ. | Il faut réduire les émissions des usines.
+8374 | sante | غَيْرُ مُدَخِّنٍ | non-fumeur | adj | B2 | ghayr mudakhkhin | - | اِخْتَرْتُ غُرْفَةً لِغَيْرِ الْمُدَخِّنِينَ. | J'ai choisi une chambre pour non-fumeurs.
+8386 | environnement | تَنْمِيَةٌ مُسْتَدَامَةٌ | développement durable | n | B2 | tanmiya mustadāma | - | تَهْدِفُ الدَّوْلَةُ إِلَى تَنْمِيَةٍ مُسْتَدَامَةٍ. | L'État vise un développement durable.
+8275 | environnement | اِسْتِدَامَةٌ | durabilité | n | C1 | istidāma | - | تَقُومُ الْمَشَارِيعُ الْحَدِيثَةُ عَلَى مَبْدَأِ الِاسْتِدَامَةِ. | Les projets modernes reposent sur le principe de durabilité.
+8369 | environnement | غَيْرُ مُسْتَدَامٍ | non durable, insoutenable | adj | C1 | ghayr mustadām | - | الْإِفْرَاطُ فِي اِسْتِهْلَاكِ الْمَاءِ نَمَطٌ غَيْرُ مُسْتَدَامٍ. | La surconsommation d'eau est un mode non durable.
+8189 | environnement | مِدْخَنَةٌ | cheminée (d'usine) | n | C1 | midkhana | مَدَاخِنُ | تَنْفُثُ مِدْخَنَةُ الْمَصْنَعِ دُخَانًا أَسْوَدَ. | La cheminée de l'usine crache une fumée noire.
+8198 | environnement | سُخَامٌ | suie | n | C1 | sukhām | - | غَطَّى السُّخَامُ جُدْرَانَ الْمَطْبَخِ. | La suie a couvert les murs de la cuisine.
+8209 | environnement | كِبْرِيتٌ | soufre | n | C1 | kibrīt | - | رَائِحَةُ الْكِبْرِيتِ تُشْبِهُ رَائِحَةَ الْبَيْضِ الْفَاسِدِ. | L'odeur du soufre ressemble à celle des œufs pourris.
+8241 | environnement | زِئْبَقٌ | mercure | n | C1 | ziʾbaq | - | الزِّئْبَقُ مَعْدِنٌ سَامٌّ سَائِلٌ. | Le mercure est un métal toxique et liquide.
+8203 | environnement | مُشِعٌّ | radioactif | adj | C1 | mushiʿʿ | مُشِعَّةٌ · مُشِعُّونَ | يَحْذَرُ الْعُلَمَاءُ مِنَ الْمَوَادِّ الْمُشِعَّةِ. | Les scientifiques se méfient des matières radioactives.
+8219 | environnement | غَيْرُ مُعَالَجٍ | non traité | adj | C1 | ghayr muʿālaj | - | يُصَبُّ الْمَاءُ غَيْرُ الْمُعَالَجِ فِي الْبَحْرِ. | L'eau non traitée est déversée dans la mer.
+8254 | environnement | صَيْدٌ جَائِرٌ | surpêche | n | C1 | ṣayd jāʾir | - | يُهَدِّدُ الصَّيْدُ الْجَائِرُ الثَّرْوَةَ السَّمَكِيَّةَ. | La surpêche menace les ressources en poissons.
+8257 | environnement | حِزَامٌ أَخْضَرُ | ceinture verte | n | C1 | ḥizām akhḍar | أَحْزِمَةٌ خَضْرَاءُ | يُحِيطُ حِزَامٌ أَخْضَرُ بِالْمَدِينَةِ. | Une ceinture verte entoure la ville.
+8296 | environnement | أَرْضٌ رَطْبَةٌ | zone humide | n | C1 | arḍ raṭba | أَرَاضٍ رَطْبَةٌ | تَعِيشُ طُيُورٌ كَثِيرَةٌ فِي الْأَرَاضِي الرَّطْبَةِ. | Beaucoup d'oiseaux vivent dans les zones humides.
+8359 | environnement | مِيَاهٌ جَوْفِيَّةٌ | nappe phréatique, eaux souterraines | n | C1 | miyāh jawfiyya | - | يَحْفِرُ الْفَلَّاحُ بِئْرًا لِيَصِلَ إِلَى الْمِيَاهِ الْجَوْفِيَّةِ. | Le paysan creuse un puits pour atteindre la nappe phréatique.
+8249 | environnement | مُحَايِدُ الْكَرْبُونِ | neutre en carbone | adj | C1 | muḥāyid al-karbūn | - | تَسْعَى الشَّرِكَةُ إِلَى أَنْ تَصِيرَ مُحَايِدَةَ الْكَرْبُونِ. | L'entreprise cherche à devenir neutre en carbone.
+8358 | environnement | رَعْيٌ جَائِرٌ | surpâturage | n | C2 | raʿy jāʾir | - | الرَّعْيُ الْجَائِرُ يُحَوِّلُ الْمَرَاعِيَ إِلَى صَحْرَاءَ. | Le surpâturage transforme les pâturages en désert.
+8498 | environnement | كَابِلٌ | câble | n | A2 | kābil | كَابِلَاتٌ | اِشْتَرَيْتُ كَابِلًا جَدِيدًا لِلْحَاسُوبِ. | J'ai acheté un nouveau câble pour l'ordinateur.
+8435 | environnement | سِلْكٌ كَهْرَبَائِيٌّ | fil électrique | n | B1 | silk kahrabāʾī | أَسْلَاكٌ كَهْرَبَائِيَّةٌ | لَا تَلْمِسِ السِّلْكَ الْكَهْرَبَائِيَّ بِيَدٍ مُبْتَلَّةٍ. | Ne touche pas le fil électrique avec une main mouillée.
+8508 | environnement | تَوْفِيرُ الطَّاقَةِ | économie d'énergie, économiser l'énergie | n | B1 | tawfīr aṭ-ṭāqa | - | تَوْفِيرُ الطَّاقَةِ يُخَفِّضُ الْفَاتُورَةَ. | Économiser l'énergie fait baisser la facture.
+8439 | environnement | هَدْرُ الطَّاقَةِ | gaspillage d'énergie | n | B1 | hadr aṭ-ṭāqa | - | إِطْفَاءُ الْأَنْوَارِ يَمْنَعُ هَدْرَ الطَّاقَةِ. | Éteindre les lumières évite le gaspillage d'énergie.
+8537 | nature | ضَوْءُ الشَّمْسِ | lumière du soleil | n | A2 | ḍawʾ ash-shams | - | يَدْخُلُ ضَوْءُ الشَّمْسِ مِنَ النَّافِذَةِ. | La lumière du soleil entre par la fenêtre.
+8538 | maison | مِصْبَاحٌ يَدَوِيٌّ | lampe de poche | n | A2 | miṣbāḥ yadawī | مَصَابِيحُ يَدَوِيَّةٌ | أَخَذْتُ مِصْبَاحًا يَدَوِيًّا إِلَى الْكَهْفِ. | J'ai pris une lampe de poche pour aller dans la grotte.
+8443 | maison | مَاءٌ سَاخِنٌ | eau chaude | n | A2 | māʾ sākhin | - | أُحِبُّ الِاسْتِحْمَامَ بِمَاءٍ سَاخِنٍ. | J'aime me laver à l'eau chaude.
+8389 | environnement | دِيزِلٌ | gazole, diesel | n | B1 | dīzil | - | تَسِيرُ هٰذِهِ الشَّاحِنَةُ عَلَى الدِّيزِلِ. | Ce camion roule au gazole.
+8390 | environnement | فَحْمٌ | charbon | n | B1 | faḥm | - | تَحْرِقُ الْمَحَطَّةُ الْفَحْمَ لِتَوْلِيدِ الْكَهْرَبَاءِ. | La centrale brûle du charbon pour produire de l'électricité.
+8393 | environnement | لَوْحٌ شَمْسِيٌّ | panneau solaire | n | B1 | lawḥ shamsī | أَلْوَاحٌ شَمْسِيَّةٌ | رَكَّبْنَا أَلْوَاحًا شَمْسِيَّةً عَلَى السَّطْحِ. | Nous avons installé des panneaux solaires sur le toit.
+8394 | environnement | تُورْبِينُ رِيَاحٍ | éolienne | n | B1 | tūrbīn riyāḥ | تُورْبِينَاتُ رِيَاحٍ | يَدُورُ تُورْبِينُ الرِّيَاحِ بِسُرْعَةٍ. | L'éolienne tourne vite.
+8433 | environnement | طَاقَةُ الرِّيَاحِ | énergie éolienne | n | B1 | ṭāqat ar-riyāḥ | - | تُنْتِجُ الدَّوْلَةُ كَهْرَبَاءَ مِنْ طَاقَةِ الرِّيَاحِ. | L'État produit de l'électricité à partir de l'énergie éolienne.
+8423 | environnement | مَزْرَعَةُ رِيَاحٍ | parc éolien | n | B2 | mazraʿat riyāḥ | مَزَارِعُ رِيَاحٍ | تُقَامُ مَزْرَعَةُ رِيَاحٍ عَلَى السَّاحِلِ. | Un parc éolien est construit sur la côte.
+8408 | adjectifs | فَعَّالٌ | efficace | adj | B1 | faʿʿāl | فَعَّالَةٌ · فَعَّالُونَ | هٰذَا الدَّوَاءُ فَعَّالٌ ضِدَّ الصُّدَاعِ. | Ce médicament est efficace contre les maux de tête.
+8420 | environnement | مَحَطَّةُ تَوْلِيدِ الْكَهْرَبَاءِ | centrale électrique | n | B1 | maḥaṭṭat tawlīd al-kahrabāʾ | مَحَطَّاتُ تَوْلِيدِ الْكَهْرَبَاءِ | تُزَوِّدُ مَحَطَّةُ تَوْلِيدِ الْكَهْرَبَاءِ الْمَدِينَةَ بِالتَّيَّارِ. | La centrale électrique alimente la ville en courant.
+8471 | environnement | مَحَطَّةُ طَاقَةٍ شَمْسِيَّةٍ | centrale solaire | n | B2 | maḥaṭṭat ṭāqa shamsiyya | مَحَطَّاتُ طَاقَةٍ شَمْسِيَّةٍ | بُنِيَتْ مَحَطَّةُ طَاقَةٍ شَمْسِيَّةٍ فِي الصَّحْرَاءِ. | Une centrale solaire a été construite dans le désert.
+8475 | environnement | مَحَطَّةٌ نَوَوِيَّةٌ | centrale nucléaire | n | B2 | maḥaṭṭa nawawiyya | مَحَطَّاتٌ نَوَوِيَّةٌ | تَبْنِي الدَّوْلَةُ مَحَطَّةً نَوَوِيَّةً جَدِيدَةً. | L'État construit une nouvelle centrale nucléaire.
+8430 | voyage | مَلَأَ الْخَزَّانَ | faire le plein | expr | B1 | malaʾa al-khazzān | - | مَلَأْتُ الْخَزَّانَ قَبْلَ السَّفَرِ. | J'ai fait le plein avant le voyage.
+8455 | environnement | طَاقَةٌ شَمْسِيَّةٌ | énergie solaire | n | B1 | ṭāqa shamsiyya | - | تُسَخِّنُ الطَّاقَةُ الشَّمْسِيَّةُ مَاءَ الْبَيْتِ. | L'énergie solaire chauffe l'eau de la maison.
+8436 | environnement | مِصْهَرٌ | fusible | n | B1 | miṣhar | مَصَاهِرُ | اِحْتَرَقَ الْمِصْهَرُ فَانْقَطَعَ التَّيَّارُ. | Le fusible a grillé et le courant s'est coupé.
+8437 | environnement | ضَخَّ | pomper | v | B1 | ḍakhkha | يَضُخُّ · ضَخٌّ | ضَخَّتِ الْآلَةُ الْمَاءَ إِلَى الْخَزَّانِ. | La machine a pompé l'eau vers le réservoir.
+8446 | environnement | فَاتُورَةُ الْكَهْرَبَاءِ | facture d'électricité | n | B1 | fātūrat al-kahrabāʾ | فَوَاتِيرُ الْكَهْرَبَاءِ | اِرْتَفَعَتْ فَاتُورَةُ الْكَهْرَبَاءِ هٰذَا الشَّهْرَ. | La facture d'électricité a augmenté ce mois-ci.
+8506 | environnement | فَاتُورَةُ الْغَازِ | facture de gaz | n | B1 | fātūrat al-ghāz | - | دَفَعْتُ فَاتُورَةَ الْغَازِ أَمْسِ. | J'ai payé la facture de gaz hier.
+8470 | environnement | مَصْدَرُ طَاقَةٍ | source d'énergie | n | B1 | maṣdar ṭāqa | مَصَادِرُ طَاقَةٍ | الشَّمْسُ مَصْدَرُ طَاقَةٍ لَا يَنْفَدُ. | Le soleil est une source d'énergie inépuisable.
+8472 | environnement | حَطَبٌ | bois de chauffage | n | B1 | ḥaṭab | - | جَمَعَ الرَّجُلُ حَطَبًا لِلشِّتَاءِ. | L'homme a ramassé du bois de chauffage pour l'hiver.
+8474 | environnement | أُسْطُوَانَةُ غَازٍ | bouteille de gaz | n | B1 | usṭuwānat ghāz | - | فَرَغَتْ أُسْطُوَانَةُ الْغَازِ. | La bouteille de gaz est vide.
+8482 | environnement | غَازٌ طَبِيعِيٌّ | gaz naturel | n | B1 | ghāz ṭabīʿī | - | يُسْتَخْرَجُ الْغَازُ الطَّبِيعِيُّ مِنْ بَاطِنِ الْأَرْضِ. | Le gaz naturel est extrait du sous-sol.
+8503 | environnement | تَدْفِئَةٌ مَرْكَزِيَّةٌ | chauffage central | n | B1 | tadfiʾa markaziyya | - | فِي بُيُوتِ الْمَدِينَةِ تَدْفِئَةٌ مَرْكَزِيَّةٌ. | Les maisons de la ville ont un chauffage central.
+8541 | environnement | سِعْرُ النَّفْطِ | prix du pétrole | n | B1 | siʿr an-nafṭ | - | يَتَغَيَّرُ سِعْرُ النَّفْطِ كُلَّ يَوْمٍ. | Le prix du pétrole change chaque jour.
+8391 | environnement | نَفْطٌ خَامٌ | pétrole brut | n | B2 | nafṭ khām | - | تَبِيعُ الْبِلَادُ النَّفْطَ الْخَامَ إِلَى الْخَارِجِ. | Le pays vend du pétrole brut à l'étranger.
+8392 | environnement | مُتَجَدِّدٌ | renouvelable | adj | B2 | mutajaddid | مُتَجَدِّدَةٌ · مُتَجَدِّدُونَ | الرِّيَاحُ مَصْدَرٌ مُتَجَدِّدٌ لِلطَّاقَةِ. | Le vent est une source d'énergie renouvelable.
+8481 | environnement | غَيْرُ مُتَجَدِّدٍ | non renouvelable | adj | B2 | ghayr mutajaddid | - | الْفَحْمُ مَوْرِدٌ غَيْرُ مُتَجَدِّدٍ. | Le charbon est une ressource non renouvelable.
+8400 | environnement | شَبَكَةُ الْكَهْرَبَاءِ | réseau électrique | n | B2 | shabakat al-kahrabāʾ | شَبَكَاتُ الْكَهْرَبَاءِ | تَرْبِطُ شَبَكَةُ الْكَهْرَبَاءِ الْقُرَى بِالْمَدِينَةِ. | Le réseau électrique relie les villages à la ville.
+8401 | environnement | اِنْقِطَاعُ الْكَهْرَبَاءِ | coupure de courant, panne d'électricité | n | B2 | inqiṭāʿ al-kahrabāʾ | - | دَامَ اِنْقِطَاعُ الْكَهْرَبَاءِ ثَلَاثَ سَاعَاتٍ. | La coupure de courant a duré trois heures.
+8403 | environnement | عَزْلٌ حَرَارِيٌّ | isolation thermique | n | B2 | ʿazl ḥarārī | - | الْعَزْلُ الْحَرَارِيُّ يُوَفِّرُ الطَّاقَةَ. | L'isolation thermique économise l'énergie.
+8404 | environnement | مُنَظِّمُ الْحَرَارَةِ | thermostat | n | B2 | munaẓẓim al-ḥarāra | - | ضَبَطْتُ مُنَظِّمَ الْحَرَارَةِ عَلَى دَرَجَةٍ مُعْتَدِلَةٍ. | J'ai réglé le thermostat sur une température modérée.
+8411 | sciences | وَاطٌ | watt | n | B2 | wāṭ | - | الْوَاطُ وَحْدَةُ قِيَاسِ الْقُدْرَةِ. | Le watt est l'unité de mesure de la puissance.
+8494 | sciences | فُولْتٌ | volt | n | B2 | fūlt | - | الْفُولْتُ وَحْدَةُ قِيَاسِ الْجُهْدِ الْكَهْرَبَائِيِّ. | Le volt est l'unité de mesure de la tension électrique.
+8412 | environnement | وَقُودٌ أُحْفُورِيٌّ | combustible fossile | n | B2 | waqūd uḥfūrī | - | يُلَوِّثُ الْوَقُودُ الْأُحْفُورِيُّ الْهَوَاءَ. | Le combustible fossile pollue l'air.
+8415 | nature | مَدٌّ وَجَزْرٌ | marée | n | B2 | madd wa-jazr | - | يَتَغَيَّرُ مَنْسُوبُ الْبَحْرِ بِالْمَدِّ وَالْجَزْرِ. | Le niveau de la mer change avec la marée.
+8417 | environnement | سَدٌّ | barrage | n | B2 | sadd | سُدُودٌ | بُنِيَ سَدٌّ عَظِيمٌ عَلَى النَّهْرِ. | Un immense barrage a été construit sur le fleuve.
+8429 | maison | تَيَّارُ هَوَاءٍ | courant d'air | n | B2 | tayyār hawāʾ | تَيَّارَاتُ هَوَاءٍ | أَغْلِقِ النَّافِذَةَ، فَهُنَاكَ تَيَّارُ هَوَاءٍ. | Ferme la fenêtre : il y a un courant d'air.
+8424 | environnement | طَاقَةٌ نَوَوِيَّةٌ | énergie nucléaire | n | B2 | ṭāqa nawawiyya | - | تَعْتَمِدُ بَعْضُ الدُّوَلِ عَلَى الطَّاقَةِ النَّوَوِيَّةِ. | Certains pays dépendent de l'énergie nucléaire.
+8450 | environnement | حَقْلُ نَفْطٍ | champ pétrolifère, gisement de pétrole | n | B2 | ḥaql nafṭ | حُقُولُ نَفْطٍ | يَعْمَلُ أَبِي فِي حَقْلِ نَفْطٍ. | Mon père travaille dans un champ pétrolier.
+8454 | environnement | مَنْجَمُ فَحْمٍ | mine de charbon | n | B2 | manjam faḥm | مَنَاجِمُ فَحْمٍ | يَنْزِلُ الْعُمَّالُ إِلَى مَنْجَمِ فَحْمٍ عَمِيقٍ. | Les ouvriers descendent dans une mine de charbon profonde.
+8462 | environnement | وَصْلَةُ كَهْرَبَاءٍ | rallonge électrique | n | B2 | waṣlat kahrabāʾ | وَصْلَاتُ كَهْرَبَاءٍ | اِشْتَرَيْتُ وَصْلَةَ كَهْرَبَاءٍ طَوِيلَةً. | J'ai acheté une longue rallonge électrique.
+8463 | environnement | مَاسٌّ كَهْرَبَائِيٌّ | court-circuit | n | B2 | māss kahrabāʾī | - | سَبَبُ الْحَرِيقِ مَاسٌّ كَهْرَبَائِيٌّ. | La cause de l'incendie est un court-circuit.
+8464 | environnement | مُوَفِّرٌ لِلطَّاقَةِ | économe en énergie | adj | B2 | muwaffir li-ṭ-ṭāqa | مُوَفِّرَةٌ لِلطَّاقَةِ | اِشْتَرَيْنَا ثَلَّاجَةً مُوَفِّرَةً لِلطَّاقَةِ. | Nous avons acheté un réfrigérateur économe en énergie.
+8466 | environnement | أَزْمَةُ الطَّاقَةِ | crise énergétique | n | B2 | azmat aṭ-ṭāqa | - | تُعَانِي أُورُوبَّا مِنْ أَزْمَةِ الطَّاقَةِ. | L'Europe souffre de la crise énergétique.
+8484 | environnement | بِئْرُ نَفْطٍ | puits de pétrole | n | B2 | biʾr nafṭ | آبَارُ نَفْطٍ | حُفِرَتْ بِئْرُ نَفْطٍ جَدِيدَةٌ فِي الصَّحْرَاءِ. | Un nouveau puits de pétrole a été creusé dans le désert.
+8486 | environnement | بَرْمِيلٌ | baril, fût | n | B2 | barmīl | بَرَامِيلُ | اِمْتَلَأَ الْبَرْمِيلُ بِالنَّفْطِ. | Le baril s'est rempli de pétrole.
+8528 | environnement | صَعْقَةٌ كَهْرَبَائِيَّةٌ | décharge électrique | n | B2 | ṣaʿqa kahrabāʾiyya | صَعَقَاتٌ كَهْرَبَائِيَّةٌ | تَلَقَّى الْعَامِلُ صَعْقَةً كَهْرَبَائِيَّةً. | L'ouvrier a reçu une décharge électrique.
+8553 | environnement | طَاقَةٌ كَهْرَمَائِيَّةٌ | énergie hydroélectrique | n | B2 | ṭāqa kahramāʾiyya | - | تُنْتِجُ السُّدُودُ طَاقَةً كَهْرَمَائِيَّةً. | Les barrages produisent de l'énergie hydroélectrique.
+8510 | environnement | مِصْبَاحٌ مُوَفِّرٌ لِلطَّاقَةِ | ampoule basse consommation | n | B2 | miṣbāḥ muwaffir li-ṭ-ṭāqa | مَصَابِيحُ مُوَفِّرَةٌ لِلطَّاقَةِ | غَيَّرْتُ مَصَابِيحَ الْبَيْتِ بِمَصَابِيحَ مُوَفِّرَةٍ لِلطَّاقَةِ. | J'ai remplacé les ampoules de la maison par des ampoules basse consommation.
+8452 | environnement | مَصْفَاةُ نَفْطٍ | raffinerie | n | C1 | maṣfāt nafṭ | مَصَافِي نَفْطٍ | تُحَوِّلُ الْمَصْفَاةُ النَّفْطَ الْخَامَ إِلَى بَنْزِينٍ. | La raffinerie transforme le pétrole brut en essence.
+8485 | environnement | حَفْرٌ | forage, creusement | n | C1 | ḥafr | - | بَدَأَ حَفْرُ بِئْرٍ جَدِيدَةٍ فِي الصَّحْرَاءِ. | Le forage d'un nouveau puits a commencé dans le désert.
+8473 | environnement | مِدْفَأَةُ حَطَبٍ | poêle à bois | n | C1 | midfaʾat ḥaṭab | مَدَافِئُ حَطَبٍ | تُدَفِّئُ مِدْفَأَةُ الْحَطَبِ الْغُرْفَةَ كُلَّهَا. | Le poêle à bois chauffe toute la pièce.
+8496 | environnement | تَيَّارٌ مُسْتَمِرٌّ | courant continu | n | C1 | tayyār mustamirr | - | تُعْطِي الْبَطَّارِيَّةُ تَيَّارًا مُسْتَمِرًّا. | La batterie fournit un courant continu.
+8465 | environnement | اِسْتِهْلَاكُ الْكَهْرَبَاءِ | consommation électrique | n | C1 | istihlāk al-kahrabāʾ | - | يَزْدَادُ اِسْتِهْلَاكُ الْكَهْرَبَاءِ فِي الصَّيْفِ. | La consommation d'électricité augmente en été.
+8509 | environnement | كَفَاءَةُ الطَّاقَةِ | efficacité énergétique | n | C1 | kafāʾat aṭ-ṭāqa | - | تُحَسِّنُ الْعَوَازِلُ كَفَاءَةَ الطَّاقَةِ فِي الْمَبَانِي. | Les isolants améliorent l'efficacité énergétique des bâtiments.
+8522 | environnement | خَلِيَّةُ وَقُودٍ | pile à combustible | n | C1 | khaliyyat waqūd | خَلَايَا وَقُودٍ | تَعْمَلُ بَعْضُ السَّيَّارَاتِ بِخَلِيَّةِ وَقُودٍ. | Certaines voitures fonctionnent avec une pile à combustible.
+8536 | environnement | طَاقَةٌ حَرَارِيَّةٌ | énergie thermique | n | C1 | ṭāqa ḥarāriyya | - | تُحَوِّلُ الْمِدْفَأَةُ الْحَطَبَ إِلَى طَاقَةٍ حَرَارِيَّةٍ. | Le poêle transforme le bois en énergie thermique.
+8557 | environnement | مَنْجَمٌ مَكْشُوفٌ | mine à ciel ouvert | n | C1 | manjam makshūf | مَنَاجِمُ مَكْشُوفَةٌ | يُسْتَخْرَجُ الْفَحْمُ مِنْ مَنْجَمٍ مَكْشُوفٍ. | Le charbon est extrait d'une mine à ciel ouvert.
+8478 | environnement | طَاقَةُ الْمَدِّ وَالْجَزْرِ | énergie marémotrice | n | C1 | ṭāqat al-madd wa-l-jazr | - | تَسْتَغِلُّ بَعْضُ الدُّوَلِ طَاقَةَ الْمَدِّ وَالْجَزْرِ. | Certains pays exploitent l'énergie marémotrice.
+8551 | environnement | كَهْرَبَةٌ | électrification | n | C2 | kahraba | - | وَصَلَتْ كَهْرَبَةُ الْقُرَى إِلَى الْجِبَالِ. | L'électrification des villages a atteint les montagnes.
+8517 | environnement | اِنْشِطَارٌ نَوَوِيٌّ | fission nucléaire | n | C2 | inshiṭār nawawī | - | يُنْتِجُ الِانْشِطَارُ النَّوَوِيُّ طَاقَةً هَائِلَةً. | La fission nucléaire produit une énergie énorme.
+1061 | emotions | مُنْدَهِشٌ | surpris, étonné | adj | A2 | mundahish | مُنْدَهِشَةٌ · مُنْدَهِشُونَ | كَانَتْ أُمِّي مُنْدَهِشَةً مِنَ الْهَدِيَّةِ. | Ma mère était surprise par le cadeau.
+1113 | emotions | مُفَاجَأَةٌ | surprise | n | A2 | mufājaʾa | مُفَاجَآتٌ | أَعَدَّتْ لِي أُخْتِي مُفَاجَأَةً جَمِيلَةً. | Ma sœur m'a préparé une belle surprise.
+1060 | emotions | ضَجِرٌ | qui s'ennuie, las | adj | A2 | ḍajir | ضَجِرَةٌ · ضَجِرُونَ | كَانَ الْوَلَدُ ضَجِرًا أَثْنَاءَ الرِّحْلَةِ الطَّوِيلَةِ. | Le garçon s'ennuyait pendant le long voyage.
+1089 | emotions | مُسْتَرْخٍ | détendu, relâché | adj | A2 | mustarkh | مُسْتَرْخِيَةٌ · مُسْتَرْخُونَ | جَلَسَ جَدِّي مُسْتَرْخِيًا عَلَى الْأَرِيكَةِ. | Mon grand-père s'est assis, détendu, sur le canapé.
+1092 | emotions | حَائِرٌ | perplexe, désemparé | adj | A2 | ḥāʾir | حَائِرَةٌ · حَيَارَى | وَقَفَ الطَّالِبُ حَائِرًا أَمَامَ السُّؤَالِ. | L'élève est resté perplexe devant la question.
+1104 | emotions | فِي مِزَاجٍ جَيِّدٍ | de bonne humeur | expr | A2 | fī mizāj jayyid | - | أَبِي فِي مِزَاجٍ جَيِّدٍ الْيَوْمَ. | Mon père est de bonne humeur aujourd'hui.
+1105 | emotions | فِي مِزَاجٍ سَيِّئٍ | de mauvaise humeur | expr | A2 | fī mizāj sayyiʾ | - | لَا تُكَلِّمْهُ الْآنَ فَهُوَ فِي مِزَاجٍ سَيِّئٍ. | Ne lui parle pas maintenant, il est de mauvaise humeur.
+1062 | emotions | خَجِلٌ | honteux, confus | adj | B1 | khajil | خَجِلَةٌ · خَجِلُونَ | كَانَ الْوَلَدُ خَجِلًا مِنْ خَطَئِهِ. | Le garçon avait honte de son erreur.
+1065 | emotions | رَفَعَ الْمَعْنَوِيَّاتِ | remonter le moral | expr | B1 | rafaʿa al-maʿnawiyyāt | - | رَفَعَ الْمُدَرِّبُ مَعْنَوِيَّاتِ اللَّاعِبِينَ. | L'entraîneur a remonté le moral des joueurs.
+1066 | emotions | تَاقَ | aspirer à, avoir hâte de | v | B1 | tāqa | يَتُوقُ · تَوْقٌ | تَاقَ الطِّفْلُ إِلَى رُؤْيَةِ جَدَّتِهِ. | L'enfant avait hâte de voir sa grand-mère.
+1067 | emotions | سَئِمَ | en avoir assez de, se lasser | v | B1 | saʾima | يَسْأَمُ · سَأَمٌ | سَئِمَ الْجَارُ مِنَ الضَّجِيجِ. | Le voisin en a eu assez du bruit.
+1068 | emotions | مِزَاجٌ | humeur, tempérament | n | B1 | mizāj | أَمْزِجَةٌ | مِزَاجُ أَخِي يَتَغَيَّرُ سَرِيعًا. | L'humeur de mon frère change vite.
+1076 | emotions | اِنْفِعَالٌ | émotion vive, emportement | n | B1 | infiʿāl | اِنْفِعَالَاتٌ | سَيْطَرَ الْمُمَثِّلُ عَلَى اِنْفِعَالَاتِهِ. | L'acteur a maîtrisé ses émotions.
+1078 | emotions | مُكْتَئِبٌ | déprimé | adj | B1 | muktaʾib | مُكْتَئِبَةٌ · مُكْتَئِبُونَ | أَصْبَحَ مُكْتَئِبًا بَعْدَ فَقْدِ وَظِيفَتِهِ. | Il est devenu déprimé après avoir perdu son travail.
+1084 | emotions | مُحْبَطٌ | frustré, découragé | adj | B1 | muḥbaṭ | مُحْبَطَةٌ · مُحْبَطُونَ | كَانَ اللَّاعِبُ مُحْبَطًا بَعْدَ الْخَسَارَةِ. | Le joueur était découragé après la défaite.
+1082 | emotions | مُنْزَعِجٌ | agacé, dérangé | adj | B1 | munzaʿij | مُنْزَعِجَةٌ · مُنْزَعِجُونَ | أَنَا مُنْزَعِجٌ مِنْ صَوْتِ الْمُوسِيقَى. | Je suis agacé par le bruit de la musique.
+1081 | emotions | مُغْتَاظٌ | furieux, très agacé | adj | B1 | mughtāẓ | مُغْتَاظَةٌ · مُغْتَاظُونَ | خَرَجَ الْمُدِيرُ مُغْتَاظًا مِنَ الِاجْتِمَاعِ. | Le directeur est sorti furieux de la réunion.
+1085 | emotions | مُسْتَاءٌ | mécontent, froissé | adj | B1 | mustāʾ | مُسْتَاءَةٌ · مُسْتَاؤُونَ | كَانَ الزَّبُونُ مُسْتَاءً مِنَ الْخِدْمَةِ. | Le client était mécontent du service.
+1086 | emotions | مَذْعُورٌ | terrifié, pris de panique | adj | B1 | madhʿūr | مَذْعُورَةٌ · مَذْعُورُونَ | رَكَضَ الطِّفْلُ مَذْعُورًا مِنَ الْكَلْبِ. | L'enfant a couru, terrifié par le chien.
+1091 | emotions | مَصْدُومٌ | choqué, sous le choc | adj | B1 | maṣdūm | مَصْدُومَةٌ · مَصْدُومُونَ | بَقِيَ مَصْدُومًا بَعْدَ سَمَاعِ الْخَبَرِ. | Il est resté sous le choc après avoir entendu la nouvelle.
+1093 | emotions | آمِلٌ | plein d'espoir | adj | B1 | āmil | آمِلَةٌ · آمِلُونَ | أَنَا آمِلٌ أَنْ أَنْجَحَ فِي الِامْتِحَانِ. | J'ai bon espoir de réussir l'examen.
+1094 | emotions | يَائِسٌ | désespéré | adj | B1 | yāʾis | يَائِسَةٌ · يَائِسُونَ | لَا تَكُنْ يَائِسًا فَالْفَرَجُ قَرِيبٌ. | Ne sois pas désespéré, le soulagement est proche.
+1100 | emotions | مُشْمَئِزٌّ | dégoûté | adj | B1 | mushmaʾizz | مُشْمَئِزَّةٌ · مُشْمَئِزُّونَ | كَانَ مُشْمَئِزًّا مِنْ رَائِحَةِ الْقُمَامَةِ. | Il était dégoûté par l'odeur des ordures.
+1114 | emotions | خَائِبُ الْأَمَلِ | déçu | adj | B1 | khāʾib al-amal | - | عَادَ الْفَرِيقُ خَائِبَ الْأَمَلِ. | L'équipe est rentrée déçue.
+1115 | emotions | ثِقَةٌ بِالنَّفْسِ | confiance en soi | n | B1 | thiqa bi-n-nafs | - | الثِّقَةُ بِالنَّفْسِ أَهَمُّ أَسْرَارِ النَّجَاحِ. | La confiance en soi est l'un des principaux secrets de la réussite.
+1140 | emotions | طَارَ فَرَحًا | être transporté de joie (litt. voler de joie) | expr | B1 | ṭāra faraḥan | - | طَارَ الْوَلَدُ فَرَحًا بِالْهَدِيَّةِ. | Le garçon était transporté de joie devant le cadeau.
+1304 | emotions | فَقَدَ الْأَمَلَ | perdre espoir | expr | B1 | faqada al-amal | - | فَقَدَ الْمَرِيضُ الْأَمَلَ فِي الشِّفَاءِ. | Le malade a perdu l'espoir de guérir.
+1306 | emotions | رَفَعَ صَوْتَهُ | hausser le ton, élever la voix | expr | B1 | rafaʿa ṣawtahu | - | رَفَعَ الْمُدِيرُ صَوْتَهُ غَاضِبًا. | Le directeur a haussé le ton, en colère.
+1309 | emotions | مُولَعٌ | passionné, fou de | adj | B1 | mūlaʿ | مُولَعَةٌ · مُولَعُونَ | أَخِي مُولَعٌ بِكُرَةِ الْقَدَمِ. | Mon frère est fou de football.
+1324 | emotions | بَاكٍ | en larmes, qui pleure | adj | B1 | bāk | بَاكِيَةٌ · بَاكُونَ | خَرَجَتِ الطِّفْلَةُ مِنَ الْغُرْفَةِ بَاكِيَةً. | La petite fille est sortie de la pièce en pleurs.
+1075 | emotions | طُمَأْنِينَةٌ | tranquillité d'esprit, sérénité | n | B2 | ṭumaʾnīna | - | وَجَدْتُ طُمَأْنِينَةً فِي الصَّلَاةِ. | J'ai trouvé la sérénité dans la prière.
+1069 | emotions | مُثْقَلٌ | accablé, surchargé | adj | B2 | muthqal | مُثْقَلَةٌ · مُثْقَلُونَ | وَالِدِي مُثْقَلٌ بِالدُّيُونِ وَالْهُمُومِ. | Mon père est accablé de dettes et de soucis.
+1079 | emotions | مُنْهَارٌ | anéanti, effondré | adj | B2 | munhār | مُنْهَارَةٌ · مُنْهَارُونَ | كَانَ مُنْهَارًا بَعْدَ وَفَاةِ صَدِيقِهِ. | Il était anéanti après la mort de son ami.
+1088 | emotions | مُحْرَجٌ | gêné, embarrassé, mal à l'aise | adj | B2 | muḥraj | مُحْرَجَةٌ · مُحْرَجُونَ | شَعَرْتُ أَنِّي مُحْرَجٌ أَمَامَ الضُّيُوفِ. | Je me suis senti gêné devant les invités.
+1073 | emotions | فِي قِمَّةِ السَّعَادَةِ | au comble du bonheur (litt. au sommet du bonheur) | expr | B2 | fī qimmat as-saʿāda | - | كَانَتِ الْعَرُوسُ فِي قِمَّةِ السَّعَادَةِ. | La mariée était au comble du bonheur.
+1077 | emotions | مُبْتَهِجٌ | ravi, jubilant, fou de joie | adj | C1 | mubtahij | مُبْتَهِجَةٌ · مُبْتَهِجُونَ | عَادَ الطُّلَّابُ مُبْتَهِجِينَ بِنَتِيجَةِ الِامْتِحَانِ. | Les élèves sont rentrés ravis du résultat de l'examen.
+1074 | emotions | فَقَدَ أَعْصَابَهُ | perdre son calme, perdre ses nerfs | expr | B2 | faqada aʿṣābahu | - | فَقَدَ السَّائِقُ أَعْصَابَهُ فِي الزِّحَامِ. | Le conducteur a perdu son calme dans les embouteillages.
+1141 | emotions | حَافَظَ عَلَى هُدُوئِهِ | garder son calme | expr | B2 | ḥāfaẓa ʿalā hudūʾihi | - | حَافَظَ الطَّبِيبُ عَلَى هُدُوئِهِ أَمَامَ الْمَرِيضِ. | Le médecin a gardé son calme devant le malade.
+1323 | emotions | فَقَدَ صَوَابَهُ | perdre la tête | expr | B2 | faqada ṣawābahu | - | فَقَدَ الرَّجُلُ صَوَابَهُ مِنْ شِدَّةِ الْخَوْفِ. | L'homme a perdu la tête tant il avait peur.
+1095 | emotions | شُعُورٌ بِالذَّنْبِ | culpabilité | n | B2 | shuʿūr bi-dh-dhanb | - | يُلَازِمُهُ شُعُورٌ بِالذَّنْبِ بَعْدَ مَا حَدَثَ. | Un sentiment de culpabilité le poursuit après ce qui s'est passé.
+1097 | emotions | اِمْتِنَانٌ | gratitude, reconnaissance | n | B2 | imtinān | - | أَعْرَبَ الْمَرِيضُ عَنِ اِمْتِنَانِهِ لِلْمُمَرِّضَةِ. | Le malade a exprimé sa gratitude à l'infirmière.
+1102 | emotions | قَلِيلُ الثِّقَةِ بِنَفْسِهِ | qui manque d'assurance | adj | B2 | qalīl ath-thiqa bi-nafsih | - | سَامِي قَلِيلُ الثِّقَةِ بِنَفْسِهِ فِي الْمُقَابَلَاتِ. | Sami manque d'assurance lors des entretiens.
+1108 | emotions | مَشَاعِرُ مُخْتَلِطَةٌ | sentiments partagés | n | B2 | mashāʿir mukhtaliṭa | - | غَادَرَتْ بَلَدَهَا بِمَشَاعِرَ مُخْتَلِطَةٍ. | Elle a quitté son pays avec des sentiments partagés.
+1119 | emotions | مَذْهُولٌ | abasourdi, stupéfait | adj | B2 | madhhūl | مَذْهُولَةٌ · مَذْهُولُونَ | وَقَفَ مَذْهُولًا أَمَامَ الْمَنْظَرِ. | Il est resté abasourdi devant le spectacle.
+1188 | emotions | ذُهُولٌ | stupéfaction | n | B2 | dhuhūl | - | أَصَابَهُ الذُّهُولُ عِنْدَمَا رَأَى النَّتِيجَةَ. | La stupéfaction l'a saisi quand il a vu le résultat.
+1120 | emotions | مَفْزُوعٌ | épouvanté, horrifié | adj | B2 | mafzūʿ | مَفْزُوعَةٌ · مَفْزُوعُونَ | اِسْتَيْقَظَ الطِّفْلُ مَفْزُوعًا مِنْ كَابُوسٍ. | L'enfant s'est réveillé épouvanté par un cauchemar.
+1122 | emotions | عَبُوسٌ | renfrogné, grognon | adj | B2 | ʿabūs | عَبُوسُونَ | كَانَ وَجْهُ الْمُعَلِّمِ عَبُوسًا هٰذَا الصَّبَاحَ. | Le visage du professeur était renfrogné ce matin.
+1127 | emotions | مُضْطَرِبٌ | agité, troublé | adj | B2 | muḍṭarib | مُضْطَرِبَةٌ · مُضْطَرِبُونَ | كَانَ صَوْتُهُ مُضْطَرِبًا مِنَ الْخَوْفِ. | Sa voix était troublée par la peur.
+1130 | emotions | كَرَاهِيَةٌ | haine, aversion | n | B2 | karāhiya | - | الْكَرَاهِيَةُ تَهْدِمُ الْمُجْتَمَعَاتِ. | La haine détruit les sociétés.
+1133 | emotions | إِعْجَابٌ | admiration | n | B2 | iʿjāb | - | نَظَرْتُ إِلَيْهِ بِإِعْجَابٍ. | Je l'ai regardé avec admiration.
+1134 | emotions | إِحْبَاطٌ | frustration, découragement | n | B2 | iḥbāṭ | - | شَعَرَ الْفَرِيقُ بِالْإِحْبَاطِ بَعْدَ الْهَزِيمَةِ. | L'équipe a ressenti de la frustration après la défaite.
+1174 | emotions | رَعْشَةٌ | frisson, tremblement | n | B2 | raʿsha | رَعَشَاتٌ | سَرَتْ رَعْشَةٌ فِي جَسَدِي مِنَ الْبَرْدِ. | Un frisson m'a parcouru le corps à cause du froid.
+1175 | emotions | شَفَقَةٌ | pitié, compassion | n | B2 | shafaqa | - | شَعَرَ الرَّجُلُ بِشَفَقَةٍ عَلَى الْيَتِيمِ. | L'homme a ressenti de la pitié pour l'orphelin.
+1183 | emotions | نَشْوَةٌ | exaltation, extase | n | B2 | nashwa | - | عَمَّتِ النَّشْوَةُ الْمَلْعَبَ بَعْدَ الْهَدَفِ. | L'exaltation a gagné le stade après le but.
+1189 | emotions | نَفَادُ الصَّبْرِ | impatience | n | B2 | nafād aṣ-ṣabr | - | ظَهَرَ نَفَادُ الصَّبْرِ عَلَى وَجْهِ الْمُسَافِرِ. | L'impatience se lisait sur le visage du voyageur.
+1195 | emotions | اِسْتِيَاءٌ | mécontentement | n | B2 | istiyāʾ | - | عَبَّرَ السُّكَّانُ عَنِ اِسْتِيَائِهِمْ مِنَ الضَّجِيجِ. | Les habitants ont exprimé leur mécontentement face au bruit.
+1202 | emotions | اِنْزِعَاجٌ | agacement, gêne | n | B2 | inziʿāj | - | لَاحَظْتُ اِنْزِعَاجَهُ مِنْ كَثْرَةِ الْأَسْئِلَةِ. | J'ai remarqué son agacement devant tant de questions.
+1197 | emotions | مُنْبَهِرٌ | fasciné, ébloui | adj | B2 | munbahir | مُنْبَهِرَةٌ · مُنْبَهِرُونَ | وَقَفَ الزُّوَّارُ مُنْبَهِرِينَ بِجَمَالِ الْقَصْرِ. | Les visiteurs sont restés fascinés par la beauté du palais.
+1198 | emotions | اِنْبِهَارٌ | fascination, émerveillement | n | B2 | inbihār | - | نَظَرَ الطِّفْلُ إِلَى الْبَالُونَاتِ بِاِنْبِهَارٍ. | L'enfant a regardé les ballons avec émerveillement.
+1205 | emotions | هَوَسٌ | obsession, manie | n | B2 | hawas | - | عِنْدَهُ هَوَسٌ بِالنَّظَافَةِ. | Il a une obsession de la propreté.
+1206 | emotions | اِسْتِنْكَارٌ | indignation, réprobation | n | B2 | istinkār | - | قُوبِلَ الْقَرَارُ بِاِسْتِنْكَارٍ وَاسِعٍ. | La décision a été accueillie par une large indignation.
+1260 | emotions | رُهَابٌ | phobie | n | B2 | ruhāb | - | يُعَانِي أَخِي مِنْ رُهَابِ الْمُرْتَفَعَاتِ. | Mon frère souffre de la phobie des hauteurs.
+1293 | emotions | مُقْلِقٌ | inquiétant, angoissant | adj | B2 | muqliq | مُقْلِقَةٌ · مُقْلِقُونَ | كَانَتْ نَتَائِجُ الْفَحْصِ مُقْلِقَةً. | Les résultats de l'examen étaient inquiétants.
+1325 | emotions | مُنْفَعِلٌ | énervé, emporté | adj | B2 | munfaʿil | مُنْفَعِلَةٌ · مُنْفَعِلُونَ | تَكَلَّمَ الْمُدَرِّبُ بِصَوْتٍ مُنْفَعِلٍ. | L'entraîneur a parlé d'une voix emportée.
+1330 | emotions | تَحَسَّرَ | regretter amèrement | v | B2 | taḥassara | يَتَحَسَّرُ · تَحَسُّرٌ | تَحَسَّرَ الرَّجُلُ عَلَى أَيَّامِ شَبَابِهِ. | L'homme a regretté amèrement les jours de sa jeunesse.
+1333 | emotions | أَمَلٌ كَاذِبٌ | faux espoir | n | B2 | amal kādhib | - | لَا تُعْطِ النَّاسَ أَمَلًا كَاذِبًا. | Ne donne pas de faux espoirs aux gens.
+1335 | emotions | حَقَّقَ حُلْمًا | réaliser un rêve | expr | B2 | ḥaqqaqa ḥulman | - | حَقَّقَ الْمُهَنْدِسُ حُلْمًا قَدِيمًا. | L'ingénieur a réalisé un vieux rêve.
+1096 | emotions | حَاسِدٌ | envieux, jaloux du bien d'autrui | adj | C1 | ḥāsid | حَاسِدَةٌ · حُسَّادٌ | الْحَاسِدُ لَا يَفْرَحُ بِنَجَاحِ غَيْرِهِ. | L'envieux ne se réjouit pas de la réussite des autres.
+1111 | emotions | قَنَاعَةٌ | contentement (de peu) | n | C1 | qanāʿa | - | الْقَنَاعَةُ كَنْزٌ لَا يَفْنَى. | Le contentement est un trésor qui ne s'épuise pas.
+1126 | emotions | خَامِلٌ | apathique, indolent | adj | C1 | khāmil | خَامِلَةٌ · خَامِلُونَ | ذٰلِكَ الشَّابُّ خَامِلٌ لَا يُحِبُّ الْعَمَلَ. | Ce jeune homme est indolent et n'aime pas travailler.
+1132 | emotions | اِحْتِقَارٌ | mépris | n | C1 | iḥtiqār | - | نَظَرَ إِلَيْهِ بِاِحْتِقَارٍ. | Il l'a regardé avec mépris.
+1142 | emotions | كَبَتَ | refouler, réprimer | v | C1 | kabata | يَكْبِتُ · كَبْتٌ | كَبَتَ غَضَبَهُ وَلَمْ يَتَكَلَّمْ. | Il a réprimé sa colère et n'a pas parlé.
+1146 | emotions | مُفْجِعٌ | déchirant, tragique | adj | C1 | mufjiʿ | مُفْجِعَةٌ · مُفْجِعُونَ | وَقَعَ حَادِثٌ مُفْجِعٌ عَلَى الطَّرِيقِ السَّرِيعِ. | Un accident tragique est survenu sur l'autoroute.
+1169 | emotions | مُعَانَاةٌ | souffrance, calvaire | n | C1 | muʿāna | - | عَاشَ الْمَرِيضُ سَنَوَاتٍ مِنَ الْمُعَانَاةِ. | Le malade a vécu des années de souffrance.
+1178 | emotions | عُقْدَةُ النَّقْصِ | complexe d'infériorité | n | C1 | ʿuqdat an-naqṣ | - | يُعَانِي مِنْ عُقْدَةِ النَّقْصِ مُنْذُ طُفُولَتِهِ. | Il souffre d'un complexe d'infériorité depuis son enfance.
+1192 | emotions | أَسًى | affliction, désolation | n | C1 | asā | - | عَمَّ الْأَسَى الْبَلَدَ بَعْدَ الزَّلْزَالِ. | L'affliction a gagné le pays après le séisme.
+1211 | emotions | اِنْتِقَامٌ | vengeance | n | C1 | intiqām | - | تَرَكَ الِانْتِقَامَ وَاخْتَارَ الْعَفْوَ. | Il a renoncé à la vengeance et a choisi le pardon.
+1224 | emotions | كَئِيبٌ | morose, sombre, triste | adj | C1 | kaʾīb | كَئِيبَةٌ · كَئِيبُونَ | كَانَ الْجَوُّ فِي الْبَيْتِ كَئِيبًا بَعْدَ رَحِيلِهِ. | L'ambiance dans la maison était sombre après son départ.
+1310 | emotions | مُتَلَهِّفٌ | impatient, avide de | adj | C1 | mutalahhif | مُتَلَهِّفَةٌ · مُتَلَهِّفُونَ | أَنَا مُتَلَهِّفٌ إِلَى لِقَاءِ أَصْدِقَائِي. | J'ai hâte de retrouver mes amis.
+1156 | emotions | مُسْتَفَزٌّ | exaspéré, provoqué | adj | C1 | mustafazz | مُسْتَفَزَّةٌ · مُسْتَفَزُّونَ | كَانَ مُسْتَفَزًّا مِنْ كَلَامِ خَصْمِهِ. | Il était exaspéré par les propos de son adversaire.
+1258 | emotions | مَفْجُوعٌ | éperdu de douleur, bouleversé | adj | C1 | mafjūʿ | مَفْجُوعَةٌ · مَفْجُوعُونَ | بَكَتِ الْأُمُّ الْمَفْجُوعَةُ عَلَى وَلَدِهَا. | La mère bouleversée a pleuré son fils.
+1230 | emotions | سَكِينَةٌ | sérénité, quiétude | n | C1 | sakīna | - | تَسُودُ السَّكِينَةُ الْقَرْيَةَ بَعْدَ الْمَغْرِبِ. | La quiétude règne sur le village après le coucher du soleil.
+1331 | emotions | بَكَى بِحُرْقَةٍ | pleurer à chaudes larmes | expr | C1 | bakā bi-ḥurqa | - | بَكَتِ الْأُمُّ بِحُرْقَةٍ عَلَى اِبْنِهَا. | La mère a pleuré son fils à chaudes larmes.
+1107 | emotions | اِنْفَجَرَ ضَاحِكًا | éclater de rire | expr | B2 | infajara ḍāḥikan | - | اِنْفَجَرَ الْوَلَدُ ضَاحِكًا عِنْدَمَا رَأَى الْمُهَرِّجَ. | Le garçon a éclaté de rire en voyant le clown.
+1106 | emotions | اِنْفَجَرَ بَاكِيًا | fondre en larmes | expr | B2 | infajara bākiyan | - | اِنْفَجَرَتِ الْبِنْتُ بَاكِيَةً عِنْدَمَا سَمِعَتِ الْخَبَرَ. | La fille a fondu en larmes en entendant la nouvelle.
+1279 | emotions | هَاجِسٌ | pressentiment, hantise | n | C2 | hājis | هَوَاجِسُ | يُرَاوِدُنِي هَاجِسٌ بِأَنَّ شَيْئًا سَيَحْدُثُ. | J'ai le pressentiment que quelque chose va arriver.
+1164 | emotions | شَجَنٌ | mélancolie, peine tendre | n | C2 | shajan | أَشْجَانٌ | تَحْمِلُ الْأُغْنِيَةُ شَجَنًا قَدِيمًا. | La chanson porte une vieille mélancolie.
+1240 | emotions | سَلْوَى | consolation, réconfort | n | C2 | salwā | - | وَجَدَ فِي الْقِرَاءَةِ سَلْوَى. | Il a trouvé un réconfort dans la lecture.
+1246 | emotions | إِغْرَاءٌ | séduction, tentation | n | C2 | ighrāʾ | - | قَاوَمَ الشَّابُّ إِغْرَاءَ الْمَالِ. | Le jeune homme a résisté à la tentation de l'argent.
+1235 | emotions | نُفُورٌ | répulsion, aversion | n | C2 | nufūr | - | يَشْعُرُ بِنُفُورٍ مِنَ الْكَذِبِ. | Il ressent de l'aversion pour le mensonge.
+1131 | emotions | اِشْمِئْزَازٌ | dégoût | n | B2 | ishmiʾzāz | - | شَعَرْتُ بِاِشْمِئْزَازٍ مِنَ الْمَنْظَرِ. | J'ai ressenti du dégoût devant le spectacle.
+1161 | emotions | قَنِطَ | désespérer | v | C1 | qaniṭa | يَقْنَطُ · قُنُوطٌ | لَا تَقْنَطْ مِنْ رَحْمَةِ اللّٰهِ. | Ne désespère pas de la miséricorde de Dieu.
+674 | caractere | خَدُومٌ | serviable, obligeant | adj | A2 | khadūm | خَدُومَةٌ · خَدُومُونَ | جَارُنَا خَدُومٌ يُسَاعِدُ الْجَمِيعَ. | Notre voisin est serviable et aide tout le monde.
+800 | caractere | لُطْفٌ | amabilité, gentillesse | n | B1 | luṭf | - | عَامَلَنِي الطَّبِيبُ بِلُطْفٍ كَبِيرٍ. | Le médecin m'a traité avec beaucoup d'amabilité.
+698 | caractere | طِيبَةٌ | bonté, gentillesse | n | B1 | ṭība | - | تُعْرَفُ جَدَّتِي بِطِيبَتِهَا. | Ma grand-mère est connue pour sa bonté.
+672 | caractere | طَمَّاعٌ | avide, cupide | adj | B1 | ṭammāʿ | طَمَّاعَةٌ · طَمَّاعُونَ | التَّاجِرُ الطَّمَّاعُ يَرْفَعُ الْأَسْعَارَ. | Le commerçant cupide augmente les prix.
+672 | caractere | شَرِهٌ | glouton, goinfre | adj | B1 | sharih | شَرِهَةٌ · شَرِهُونَ | الْوَلَدُ شَرِهٌ يَأْكُلُ بِسُرْعَةٍ. | Le garçon est glouton et mange très vite.
+678 | caractere | غَيْرُ مُنَظَّمٍ | désorganisé, brouillon | adj | B1 | ghayr munaẓẓam | - | زَمِيلِي غَيْرُ مُنَظَّمٍ فَتَضِيعُ أَوْرَاقُهُ. | Mon collègue est désorganisé, alors ses papiers se perdent.
+679 | caractere | مُلْتَزِمٌ بِالْمَوَاعِيدِ | ponctuel | adj | B1 | multazim bi-l-mawāʿīd | - | الطَّبِيبُ مُلْتَزِمٌ بِالْمَوَاعِيدِ. | Le médecin est ponctuel.
+680 | caractere | شَارِدُ الذِّهْنِ | distrait, l'esprit ailleurs | adj | B1 | shārid adh-dhihn | - | كَانَ الطَّالِبُ شَارِدَ الذِّهْنِ أَثْنَاءَ الدَّرْسِ. | L'élève était distrait pendant le cours.
+694 | caractere | رُومَانْسِيٌّ | romantique | adj | B1 | rūmānsī | رُومَانْسِيَّةٌ · رُومَانْسِيُّونَ | هُوَ زَوْجٌ رُومَانْسِيٌّ يُهْدِي زَوْجَتَهُ الْوُرُودَ. | C'est un mari romantique qui offre des roses à sa femme.
+697 | caractere | ضَعْفٌ | faiblesse | n | B1 | ḍaʿf | - | الصَّبْرُ لَيْسَ ضَعْفًا بَلْ قُوَّةٌ. | La patience n'est pas une faiblesse mais une force.
+799 | caractere | حِسٌّ سَلِيمٌ | bon sens | n | B1 | ḥiss salīm | - | يَتَمَتَّعُ الْقَاضِي بِحِسٍّ سَلِيمٍ. | Le juge a du bon sens.
+676 | caractere | مَغْرُورٌ | vaniteux, imbu de lui-même | adj | B2 | maghrūr | مَغْرُورَةٌ · مَغْرُورُونَ | لَا يُحِبُّهُ أَحَدٌ لِأَنَّهُ مَغْرُورٌ. | Personne ne l'aime parce qu'il est vaniteux.
+686 | caractere | ضَيِّقُ الْأُفُقِ | étroit d'esprit | adj | B2 | ḍayyiq al-ufuq | - | الرَّجُلُ ضَيِّقُ الْأُفُقِ يَرْفُضُ كُلَّ جَدِيدٍ. | L'homme étroit d'esprit refuse toute nouveauté.
+699 | caractere | أَنَانِيَّةٌ | égoïsme | n | B2 | anāniyya | - | الْأَنَانِيَّةُ تُبْعِدُ النَّاسَ عَنْ صَاحِبِهَا. | L'égoïsme éloigne les gens de celui qui en fait preuve.
+700 | caractere | كَسَلٌ | paresse | n | B2 | kasal | - | الْكَسَلُ عَدُوُّ النَّجَاحِ. | La paresse est l'ennemie de la réussite.
+715 | caractere | جَسُورٌ | audacieux, intrépide | adj | B2 | jasūr | جَسُورَةٌ · جَسُورُونَ | كَانَ الْقَائِدُ جَسُورًا فِي الْمَعْرَكَةِ. | Le chef était intrépide dans la bataille.
+716 | caractere | عَاصٍ | désobéissant, rebelle | adj | B2 | ʿāṣ | عَاصِيَةٌ · عُصَاةٌ | الْوَلَدُ الْعَاصِي لَا يَسْمَعُ كَلَامَ أَبِيهِ. | Le garçon désobéissant n'écoute pas son père.
+720 | caractere | دِبْلُومَاسِيٌّ | diplomatique, plein de tact | adj | B2 | diblūmāsī | دِبْلُومَاسِيَّةٌ · دِبْلُومَاسِيُّونَ | أَجَابَ الْوَزِيرُ بِطَرِيقَةٍ دِبْلُومَاسِيَّةٍ. | Le ministre a répondu de manière diplomatique.
+722 | caractere | غَيْرُ مَسْؤُولٍ | irresponsable | adj | B2 | ghayr masʾūl | - | تَصَرُّفُهُ غَيْرُ مَسْؤُولٍ. | Sa conduite est irresponsable.
+725 | caractere | مُنْدَفِعٌ | impulsif, fonceur | adj | B2 | mundafiʿ | مُنْدَفِعَةٌ · مُنْدَفِعُونَ | الشَّابُّ مُنْدَفِعٌ يَتَكَلَّمُ قَبْلَ أَنْ يُفَكِّرَ. | Le jeune homme est impulsif et parle avant de réfléchir.
+762 | caractere | مُتَطَلِّبٌ | exigeant | adj | B2 | mutaṭallib | مُتَطَلِّبَةٌ · مُتَطَلِّبُونَ | الْمُدِيرُ مُتَطَلِّبٌ جِدًّا مَعَ مُوَظَّفِيهِ. | Le directeur est très exigeant avec ses employés.
+763 | caractere | قَنُوعٌ | qui se contente de peu | adj | B2 | qanūʿ | قَنُوعَةٌ · قَنُوعُونَ | الرَّجُلُ الْقَنُوعُ يَرْضَى بِقَلِيلِهِ. | L'homme qui se contente de peu est satisfait de ce qu'il a.
+773 | caractere | مُتَسَاهِلٌ | indulgent, laxiste | adj | B2 | mutasāhil | مُتَسَاهِلَةٌ · مُتَسَاهِلُونَ | الْمُعَلِّمُ مُتَسَاهِلٌ فِي الْوَاجِبَاتِ. | Le professeur est indulgent sur les devoirs.
+801 | caractere | تَسْوِيفٌ | procrastination | n | B2 | taswīf | - | التَّسْوِيفُ يُضَيِّعُ الْوَقْتَ. | La procrastination fait perdre du temps.
++ | caractere | لَئِيمٌ | vil, méchant, mesquin | adj | B2 | laʾīm | لَئِيمَةٌ · لِئَامٌ | كَانَ الْخَصْمُ لَئِيمًا فِي كَلَامِهِ. | L'adversaire était mesquin dans ses paroles.
++ | caractere | مُتَعَجْرِفٌ | arrogant, hautain | adj | C1 | mutaʿajrif | مُتَعَجْرِفَةٌ · مُتَعَجْرِفُونَ | رَفَضَ الْمُوَظَّفُ الْمُتَعَجْرِفُ مُسَاعَدَتَنَا. | L'employé arrogant a refusé de nous aider.
++ | caractere | شَهْمٌ | généreux, chevaleresque | adj | C1 | shahm | شَهْمَةٌ | كَانَ الشَّابُّ شَهْمًا فَسَاعَدَ الْمَرْأَةَ الْعَجُوزَ. | Le jeune homme était généreux et a aidé la vieille femme.
+7948 | animaux | جُنْدُبٌ | sauterelle | n | B2 | jundub | جَنَادِبُ | قَفَزَ الْجُنْدُبُ بَيْنَ الْأَعْشَابِ. | La sauterelle a sauté parmi les herbes.
++ | animaux | زُرْزُورٌ | étourneau | n | B2 | zurzūr | زَرَازِيرُ | تَطِيرُ الزَّرَازِيرُ فِي أَسْرَابٍ كَبِيرَةٍ. | Les étourneaux volent en grands vols.
++ | animaux | صَرَّارُ اللَّيْلِ | grillon | n | B2 | ṣarrār al-layl | - | يُغَنِّي صَرَّارُ اللَّيْلِ بَيْنَ الْحَشَائِشِ. | Le grillon chante parmi les herbes.
++ | animaux | حِدَأَةٌ | milan (oiseau de proie) | n | C1 | ḥidaʾa | حِدَأٌ | حَلَّقَتِ الْحِدَأَةُ فَوْقَ الْحَقْلِ. | Le milan a plané au-dessus du champ.
++ | animaux | تَيْسٌ | bouc | n | B2 | tays | تُيُوسٌ | نَطَحَ التَّيْسُ السُّورَ بِقَرْنَيْهِ. | Le bouc a donné des coups de cornes dans la clôture.
++ | animaux | وَعْلٌ | bouquetin | n | C1 | waʿl | أَوْعَالٌ | يَتَسَلَّقُ الْوَعْلُ الصُّخُورَ الْعَالِيَةَ. | Le bouquetin escalade les hauts rochers.
+8264 | environnement | أُوزُونٌ | ozone | n | B2 | ūzūn | - | الْأُوزُونُ غَازٌ يُحِيطُ بِالْأَرْضِ. | L'ozone est un gaz qui entoure la Terre.
+8220 | environnement | نِفَايَاتٌ بِلَاسْتِيكِيَّةٌ | déchets plastiques | n | B1 | nifāyāt bilāstīkiyya | - | وَجَدْنَا نِفَايَاتٍ بِلَاسْتِيكِيَّةً عَلَى الشَّاطِئِ. | Nous avons trouvé des déchets plastiques sur la plage.
+8319 | environnement | نِفَايَاتٌ إِلِكْتُرُونِيَّةٌ | déchets électroniques | n | C1 | nifāyāt iliktrūniyya | - | تُجْمَعُ النِّفَايَاتُ الْإِلِكْتُرُونِيَّةُ فِي مَرَاكِزَ خَاصَّةٍ. | Les déchets électroniques sont collectés dans des centres spéciaux.
+8345 | environnement | مَرْكَزُ إِعَادَةِ التَّدْوِيرِ | centre de recyclage, déchetterie | n | B1 | markaz iʿādat at-tadwīr | - | أَخَذْنَا الْوَرَقَ الْقَدِيمَ إِلَى مَرْكَزِ إِعَادَةِ التَّدْوِيرِ. | Nous avons porté les vieux papiers au centre de recyclage.
+8460 | environnement | قَابِلٌ لِإِعَادَةِ الشَّحْنِ | rechargeable | adj | B1 | qābil li-iʿādat ash-shaḥn | - | هٰذِهِ الْبَطَّارِيَّةُ قَابِلَةٌ لِإِعَادَةِ الشَّحْنِ. | Cette batterie est rechargeable.
+8445 | environnement | فَاتُورَةُ الطَّاقَةِ | facture d'énergie | n | B1 | fātūrat aṭ-ṭāqa | فَوَاتِيرُ الطَّاقَةِ | اِرْتَفَعَتْ فَاتُورَةُ الطَّاقَةِ فِي الشِّتَاءِ. | La facture d'énergie a augmenté en hiver.
+8505 | environnement | فَاتُورَةُ التَّدْفِئَةِ | facture de chauffage | n | B1 | fātūrat at-tadfiʾa | - | دَفَعْنَا فَاتُورَةَ التَّدْفِئَةِ لِلشَّهْرِ الْمَاضِي. | Nous avons payé la facture de chauffage du mois dernier.
+8492 | environnement | قِرَاءَةُ الْعَدَّادِ | relevé de compteur | n | B2 | qirāʾat al-ʿaddād | - | جَاءَ الْمُوَظَّفُ لِقِرَاءَةِ الْعَدَّادِ. | L'employé est venu relever le compteur.
+8491 | environnement | عَدَّادٌ ذَكِيٌّ | compteur communicant, compteur intelligent | n | B2 | ʿaddād dhakī | عَدَّادَاتٌ ذَكِيَّةٌ | رَكَّبَتِ الشَّرِكَةُ عَدَّادًا ذَكِيًّا فِي الْبَيْتِ. | La société a installé un compteur communicant dans la maison.
+8499 | environnement | خَطٌّ كَهْرَبَائِيٌّ | ligne électrique | n | B2 | khaṭṭ kahrabāʾī | خُطُوطٌ كَهْرَبَائِيَّةٌ | سَقَطَ غُصْنٌ عَلَى الْخَطِّ الْكَهْرَبَائِيِّ. | Une branche est tombée sur la ligne électrique.
+8501 | environnement | زُجَاجٌ مُزْدَوَجٌ | double vitrage | n | B2 | zujāj muzdawaj | - | الزُّجَاجُ الْمُزْدَوَجُ يَحْفَظُ الْحَرَارَةَ دَاخِلَ الْبَيْتِ. | Le double vitrage garde la chaleur dans la maison.
+8504 | environnement | تَدْفِئَةٌ أَرْضِيَّةٌ | chauffage au sol | n | B2 | tadfiʾa arḍiyya | - | فِي الْحَمَّامِ تَدْفِئَةٌ أَرْضِيَّةٌ. | Il y a un chauffage au sol dans la salle de bain.
+8507 | environnement | مُزَوِّدُ الطَّاقَةِ | fournisseur d'énergie | n | B2 | muzawwid aṭ-ṭāqa | مُزَوِّدُو الطَّاقَةِ | غَيَّرْتُ مُزَوِّدَ الطَّاقَةِ لِأَنَّ سِعْرَهُ أَقَلُّ. | J'ai changé de fournisseur d'énergie parce que son prix est plus bas.
+8512 | environnement | بَطَاقَةُ الطَّاقَةِ | étiquette énergétique | n | B2 | baṭāqat aṭ-ṭāqa | - | تُبَيِّنُ بَطَاقَةُ الطَّاقَةِ اِسْتِهْلَاكَ الثَّلَّاجَةِ. | L'étiquette énergétique indique la consommation du réfrigérateur.
+8554 | environnement | بُرْجُ كَهْرَبَاءٍ | pylône électrique | n | B2 | burj kahrabāʾ | أَبْرَاجُ كَهْرَبَاءٍ | يَحْمِلُ بُرْجُ الْكَهْرَبَاءِ الْأَسْلَاكَ الْعَالِيَةَ. | Le pylône électrique porte les câbles élevés.
+8555 | environnement | إِمْدَادُ الطَّاقَةِ | approvisionnement énergétique | n | B2 | imdād aṭ-ṭāqa | - | اِنْقَطَعَ إِمْدَادُ الطَّاقَةِ عَنِ الْقَرْيَةِ. | L'approvisionnement en énergie du village a été coupé.
+8422 | environnement | وَضْعُ الِاسْتِعْدَادِ | mode veille | n | C1 | waḍʿ al-istiʿdād | - | يَسْتَهْلِكُ التِّلْفَازُ طَاقَةً فِي وَضْعِ الِاسْتِعْدَادِ. | Le téléviseur consomme de l'énergie en mode veille.
+8441 | environnement | مَحَطَّةُ تَحْوِيلٍ | poste électrique, sous-station | n | C2 | maḥaṭṭat taḥwīl | مَحَطَّاتُ تَحْوِيلٍ | تُخَفِّضُ مَحَطَّةُ التَّحْوِيلِ جُهْدَ التَّيَّارِ. | Le poste électrique abaisse la tension du courant.
+8307 | environnement | تُرْبَةٌ دَائِمَةُ التَّجَمُّدِ | pergélisol | n | C2 | turba dāʾimat at-tajammud | - | تَذُوبُ التُّرْبَةُ الدَّائِمَةُ التَّجَمُّدِ فِي الشَّمَالِ. | Le pergélisol fond dans le nord.
++ | environnement | تَصَحُّرٌ | désertification | n | B2 | taṣaḥḥur | - | يُهَدِّدُ التَّصَحُّرُ الْأَرَاضِيَ الزِّرَاعِيَّةَ. | La désertification menace les terres agricoles.
++ | environnement | تَغَيُّرٌ مُنَاخِيٌّ | changement climatique | n | B2 | taghayyur munākhī | - | يُنَاقِشُ الْعُلَمَاءُ التَّغَيُّرَ الْمُنَاخِيَّ فِي الْمُؤْتَمَرِ. | Les scientifiques discutent du changement climatique lors de la conférence.
++ | environnement | وَقُودٌ حَيَوِيٌّ | biocarburant | n | B2 | waqūd ḥayawī | - | يُصْنَعُ الْوَقُودُ الْحَيَوِيُّ مِنَ النَّبَاتَاتِ. | Le biocarburant est fabriqué à partir de plantes.
++ | environnement | تَرْشِيدُ الِاسْتِهْلَاكِ | consommation raisonnée, rationalisation de la consommation | n | B2 | tarshīd al-istihlāk | - | تَدْعُو الْحَمْلَةُ إِلَى تَرْشِيدِ الِاسْتِهْلَاكِ. | La campagne appelle à une consommation raisonnée.
++ | emotions | مُمْتَنٌّ | reconnaissant | adj | B2 | mumtann | مُمْتَنَّةٌ · مُمْتَنُّونَ | أَنَا مُمْتَنٌّ لَكَ عَلَى مُسَاعَدَتِكَ. | Je te suis reconnaissant pour ton aide.
++ | emotions | حَسْرَةٌ | regret amer, chagrin | n | C1 | ḥasra | حَسَرَاتٌ | تَنَهَّدَ الْعَجُوزُ بِحَسْرَةٍ عَلَى مَاضِيهِ. | Le vieillard a soupiré avec un regret amer sur son passé.
++ | emotions | غُصَّةٌ | nœud dans la gorge, chagrin | n | C1 | ghuṣṣa | غُصَصٌ | شَعَرْتُ بِغُصَّةٍ فِي حَلْقِي عِنْدَ الْوَدَاعِ. | J'ai senti un nœud dans la gorge lors des adieux.
++ | emotions | وَحْشَةٌ | sentiment de solitude, tristesse du lieu désert | n | C1 | waḥsha | - | شَعَرْتُ بِوَحْشَةٍ فِي الْبَيْتِ الْخَالِي. | J'ai ressenti une impression de désolation dans la maison vide.
++ | emotions | اِرْتِيَاحٌ | soulagement, aise | n | B1 | irtiyāḥ | - | تَنَفَّسْتُ بِاِرْتِيَاحٍ بَعْدَ الِامْتِحَانِ. | J'ai respiré de soulagement après l'examen.
++ | emotions | تَأَفَّفَ | soupirer d'agacement, maugréer | v | B2 | taʾaffafa | يَتَأَفَّفُ · تَأَفُّفٌ | تَأَفَّفَ الْمُسَافِرُ مِنَ الِانْتِظَارِ الطَّوِيلِ. | Le voyageur a soupiré d'agacement devant la longue attente.
++ | emotions | غِبْطَةٌ | joie profonde, bonheur (aussi : envie sans malice) | n | C1 | ghibṭa | - | غَمَرَتْهُ الْغِبْطَةُ يَوْمَ تَخَرُّجِهِ. | Une joie profonde l'a envahi le jour de son diplôme.
++ | emotions | كَآبَةٌ | tristesse profonde, mélancolie sombre | n | C1 | kaʾāba | - | أَصَابَتْهُ كَآبَةٌ بَعْدَ رَحِيلِ أَصْدِقَائِهِ. | Une tristesse profonde l'a saisi après le départ de ses amis.
++ | emotions | إِحْرَاجٌ | embarras, gêne | n | B2 | iḥrāj | - | وَقَعَ الطَّالِبُ فِي إِحْرَاجٍ أَمَامَ زُمَلَائِهِ. | L'élève s'est trouvé dans l'embarras devant ses camarades.
+1101 | emotions | مَجْرُوحُ الْكَرَامَةِ | vexé, blessé dans son amour-propre | adj | B2 | majrūḥ al-karāma | - | خَرَجَ الضَّيْفُ مَجْرُوحَ الْكَرَامَةِ مِنَ الِاجْتِمَاعِ. | L'invité est sorti de la réunion vexé.
+1137 | emotions | ضَاقَ صَدْرُهُ | se sentir oppressé, perdre patience (litt. sa poitrine s'est rétrécie) | expr | B2 | ḍāqa ṣadruhu | - | ضَاقَ صَدْرُ الْمَرِيضِ مِنَ الْوَحْدَةِ. | Le malade se sentait oppressé par la solitude.
+1139 | emotions | كَادَ يَمُوتُ خَوْفًا | mourir de peur (faillir) | expr | B2 | kāda yamūtu khawfan | - | كَادَ الطِّفْلُ يَمُوتُ خَوْفًا مِنَ الرَّعْدِ. | L'enfant a failli mourir de peur à cause du tonnerre.
+1297 | emotions | اِسْتَاءَ | s'offenser, être mécontent | v | B2 | istāʾa | يَسْتَاءُ · اِسْتِيَاءٌ | اِسْتَاءَ الْجِيرَانُ مِنَ الضَّوْضَاءِ. | Les voisins se sont offusqués du bruit.
+1163 | emotions | مُفْعَمٌ بِالْحَيَوِيَّةِ | plein de vitalité | adj | C1 | mufʿam bi-l-ḥayawiyya | - | هِيَ طِفْلَةٌ مُفْعَمَةٌ بِالْحَيَوِيَّةِ. | C'est une petite fille pleine de vitalité.
+1208 | emotions | تَهَكُّمٌ | sarcasme, raillerie | n | C1 | tahakkum | - | تَكَلَّمَ بِتَهَكُّمٍ ظَاهِرٍ. | Il a parlé avec un sarcasme évident.
+1227 | emotions | خَيْبَةٌ | désillusion, déconvenue | n | C1 | khayba | - | أَصَابَتْنِي خَيْبَةٌ كَبِيرَةٌ بَعْدَ الْخَبَرِ. | Une grande désillusion m'a saisi après la nouvelle.
+1262 | emotions | سُخْطٌ | indignation, courroux | n | C1 | sukhṭ | - | عَمَّ السُّخْطُ الشَّارِعَ بَعْدَ الْقَرَارِ. | L'indignation a gagné la rue après la décision.
+688 | caractere | سَهْلُ الْمُعَاشَرَةِ | facile à vivre | adj | B1 | sahl al-muʿāshara | - | جَارِي سَهْلُ الْمُعَاشَرَةِ وَطَيِّبُ الْقَلْبِ. | Mon voisin est facile à vivre et a bon cœur.
+690 | caractere | حَادُّ الطَّبْعِ | irritable, coléreux | adj | B2 | ḥādd aṭ-ṭabʿ | - | الْمُدَرِّبُ حَادُّ الطَّبْعِ لٰكِنَّهُ عَادِلٌ. | L'entraîneur est irritable mais juste.
+733 | caractere | مُتَطَفِّلٌ | importun, qui s'immisce chez autrui | adj | B2 | mutaṭaffil | مُتَطَفِّلَةٌ · مُتَطَفِّلُونَ | لَا أُحِبُّ الْجَارَ الْمُتَطَفِّلَ عَلَى حَيَاةِ النَّاسِ. | Je n'aime pas le voisin qui s'immisce dans la vie des gens.
+735 | caractere | صَعْبُ الْإِرْضَاءِ | difficile à satisfaire | adj | B2 | ṣaʿb al-irḍāʾ | - | الزَّبُونُ صَعْبُ الْإِرْضَاءِ يُغَيِّرُ رَأْيَهُ دَائِمًا. | Le client difficile à satisfaire change toujours d'avis.
+737 | caractere | مُدْمِنُ عَمَلٍ | bourreau de travail | n | B2 | mudmin ʿamal | مُدْمِنُو عَمَلٍ | أَبِي مُدْمِنُ عَمَلٍ لَا يَرْتَاحُ أَبَدًا. | Mon père est un bourreau de travail qui ne se repose jamais.
+746 | caractere | هَادِئُ الْأَعْصَابِ | calme, imperturbable | adj | B2 | hādiʾ al-aʿṣāb | - | كَانَ الْحَكَمُ هَادِئَ الْأَعْصَابِ رَغْمَ الصِّيَاحِ. | L'arbitre est resté flegmatique malgré les cris.
+747 | caractere | مُتَصَلِّبٌ | rigide, intransigeant | adj | B2 | mutaṣallib | مُتَصَلِّبَةٌ · مُتَصَلِّبُونَ | بَقِيَ مُتَصَلِّبًا فِي رَأْيِهِ وَلَمْ يَتَرَاجَعْ. | Il est resté intransigeant dans son opinion et n'a pas reculé.
+753 | caractere | قَابِلٌ لِلتَّكَيُّفِ | capable de s'adapter, adaptable | adj | B2 | qābil li-t-takayyuf | - | الْحَيَوَانُ الْقَابِلُ لِلتَّكَيُّفِ يَعِيشُ فِي بِيئَاتٍ كَثِيرَةٍ. | L'animal adaptable vit dans de nombreux milieux.
+760 | caractere | مُرَحِّبٌ | accueillant | adj | B2 | muraḥḥib | مُرَحِّبَةٌ · مُرَحِّبُونَ | كَانَ أَهْلُ الْقَرْيَةِ مُرَحِّبِينَ بِالضُّيُوفِ. | Les gens du village étaient accueillants envers les invités.
+7917 | animaux | مِعْلَفٌ | mangeoire, auge | n | B2 | miʿlaf | مَعَالِفُ | وَضَعَ الْفَلَّاحُ التِّبْنَ فِي الْمِعْلَفِ. | Le paysan a mis la paille dans la mangeoire.
+7965 | animaux | بَقَرِيٌّ | bovin, de bœuf | adj | C2 | baqarī | بَقَرِيَّةٌ | يُبَاعُ اللَّحْمُ الْبَقَرِيُّ فِي هٰذَا الْمَحَلِّ. | La viande bovine est vendue dans ce magasin.
+8316 | environnement | حَاوِيَةٌ ذَاتُ عَجَلَاتٍ | poubelle à roulettes | n | B1 | ḥāwiya dhāt ʿajalāt | - | أَخْرَجْتُ الْحَاوِيَةَ ذَاتَ الْعَجَلَاتِ إِلَى الشَّارِعِ. | J'ai sorti la poubelle à roulettes dans la rue.
+8349 | environnement | خَالٍ مِنَ السَّيَّارَاتِ | sans voiture | adj | B2 | khāl min as-sayyārāt | - | اِفْتُتِحَ شَارِعٌ خَالٍ مِنَ السَّيَّارَاتِ فِي وَسَطِ الْمَدِينَةِ. | Une rue sans voitures a été ouverte au centre-ville.
+8383 | environnement | نَاشِطٌ فِي مَجَالِ الْمُنَاخِ | militant pour le climat | n | B2 | nāshiṭ fī majāl al-munākh | - | تَحَدَّثَ نَاشِطٌ فِي مَجَالِ الْمُنَاخِ أَمَامَ التَّلَامِيذِ. | Un militant pour le climat a parlé devant les élèves.
+8384 | environnement | جَمْعِيَّةٌ بِيئِيَّةٌ | association écologiste | n | B2 | jamʿiyya bīʾiyya | جَمْعِيَّاتٌ بِيئِيَّةٌ | تُنَظِّمُ جَمْعِيَّةٌ بِيئِيَّةٌ حَمْلَةً لِتَنْظِيفِ الْغَابَةِ. | Une association écologiste organise une campagne de nettoyage de la forêt.
+8282 | environnement | إِنْذَارُ التَّلَوُّثِ | alerte à la pollution | n | B2 | indhār at-talawwuth | - | أَعْلَنَتِ الْبَلَدِيَّةُ إِنْذَارَ التَّلَوُّثِ فِي الْمَدِينَةِ. | La commune a déclenché l'alerte à la pollution dans la ville.
+8227 | environnement | حَاوِيَةُ الزُّجَاجِ | conteneur à verre | n | B2 | ḥāwiyat az-zujāj | حَاوِيَاتُ الزُّجَاجِ | أَلْقَيْتُ الزُّجَاجَةَ فِي حَاوِيَةِ الزُّجَاجِ. | J'ai jeté la bouteille dans le conteneur à verre.
+8285 | environnement | مِنْطَقَةٌ مَيِّتَةٌ | zone morte | n | C1 | minṭaqa mayyita | مَنَاطِقُ مَيِّتَةٌ | لَا تَعِيشُ الْأَسْمَاكُ فِي الْمِنْطَقَةِ الْمَيِّتَةِ مِنَ الْبَحْرِ. | Les poissons ne vivent pas dans la zone morte de la mer.
+8279 | environnement | مَبْدَأُ الْمُلَوِّثِ الدَّافِعِ | principe du pollueur-payeur | expr | C1 | mabdaʾ al-mulawwith ad-dāfiʿ | - | يَقُومُ الْقَانُونُ عَلَى مَبْدَأِ الْمُلَوِّثِ الدَّافِعِ. | La loi repose sur le principe du pollueur-payeur.
+8236 | environnement | مَكَبٌّ عَشْوَائِيٌّ | dépôt sauvage | n | C1 | makabb ʿashwāʾī | - | تُزِيلُ الْبَلَدِيَّةُ الْمَكَبَّ الْعَشْوَائِيَّ قُرْبَ النَّهْرِ. | La commune enlève le dépôt sauvage près de la rivière.
+8184 | environnement | جَرَيَانٌ سَطْحِيٌّ | ruissellement | n | C1 | jarayān saṭḥī | - | يَحْمِلُ الْجَرَيَانُ السَّطْحِيُّ الْأَسْمِدَةَ إِلَى النَّهْرِ. | Le ruissellement entraîne les engrais vers la rivière.

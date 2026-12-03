@@ -1,0 +1,40 @@
+supprimé | مَعَارِكُ | doublon : pluriel de مَعْرَكَةٌ (bataille), déjà dans existants.tsv
+supprimé | هُوِيَّةٌ شَخْصِيَّةٌ | doublon de هُوِيَّةٌ (identité) ; en arabe courant désigne la carte d'identité, sens ambigu
+supprimé | شَاطِئُ الْبُحَيْرَةِ | simple annexion libre (شَاطِئٌ + بُحَيْرَةٌ), pas un terme à part
+supprimé | بِنَاءٌ حَجَرِيٌّ | combinaison libre ; sens français « maçonnerie » non garanti
+supprimé | مَنْبَعٌ | doublon de sens avec نَبْعٌ (source), déjà présent
+supprimé | فُتُوحَاتٌ | doublon de sens avec فَتْحٌ (conquête), déjà présent
+supprimé | اِسْتِنْبَاطٌ | doublon de sens avec اِسْتِنْتَاجٌ (déduction), déjà présent
+corrigé | سَطَا | français « dévaliser, attaquer de force » (et non cambrioler) ; exemple français ajusté
+corrigé | اِخْتَطَفَ | français précisé : enlever, kidnapper ; détourner (un avion)
+corrigé | كَاشِفٌ | français précisé : détecteur (de fumée, de gaz, etc.)
+corrigé | كَامِيرَا مُرَاقَبَةٍ | exemple français aligné sur le mot (vidéosurveillance), « a repéré » pour رَصَدَتْ
+corrigé | هِرَاوَةٌ | pluriel هَرَاوَاتٌ (faux) devient هِرَاوَاتٌ · هَرَاوَى
+corrigé | تَشْوِيهٌ | français : défiguration, mutilation (ordre) ; exemple français ajusté
+corrigé | الْعُصُورُ الْقَدِيمَةُ | exemple : أَهْرَامَاتٍ devient أَهْرَامًا (pluriel correct d'هَرَمٌ)
+corrigé | مُسْتَوْطِنٌ | français « colonisateur » retiré (c'est مُسْتَعْمِرٌ) : colon (qui s'établit sur une terre)
+corrigé | سِرْبٌ | français : escadrille ; volée (d'oiseaux)
+corrigé | إِقْطَاعِيٌّ | français : « seigneur féodal » retiré (adjectif)
+corrigé | قُطْبٌ | exemple français : chaque aimant a deux pôles différents
+corrigé | غَابَةٌ مَطِيرَةٌ | français : forêt pluviale, forêt tropicale humide
+corrigé | خَطُّ الطُّولِ | exemple français : méridien (et non longitude)
+corrigé | مُفَارَقَةٌ | exemple français : « Il est paradoxal que… »
+corrigé | مِحْنَةٌ | français : adversité, épreuve douloureuse (distinct d'اِبْتِلَاءٌ) ; exemple français reformulé
+corrigé | سَاحِرَةٌ | exemple français : une méchante sorcière
+corrigé | عَمِيدٌ | thème droit devient ecole ; exemple sur le doyen de la faculté (sens le plus courant)
+corrigé | كَمِينٌ | pluriel أَكْمِنَةٌ devient كَمَائِنُ (courant)
+corrigé | مُضَادٌّ لِلرَّصَاصِ | féminin ajouté : مُضَادَّةٌ لِلرَّصَاصِ
+corrigé | شُيُوعِيَّةٌ | thème pensee devient societe
+corrigé | خَارِجٌ عَنِ الْقَانُونِ | thème histoire devient droit
+corrigé | سُكَّانٌ أَصْلِيُّونَ | français : populations autochtones
+corrigé | حَوَارِيٌّ | français : disciple de Jésus (apôtre)
+corrigé | هَالَةٌ | thème pensee devient nature (exemple : halo autour de la lune)
+corrigé | تَبْشِيرٌ | français : annonce de la bonne nouvelle ; évangélisation (mission chrétienne)
+corrigé | مُجَسَّدٌ | français : personnifié, incarné (ordre)
+corrigé | فِرْقَةٌ | français : « secte » retiré : courant, groupe (religieux, doctrinal) ; troupe
+corrigé | غَيْبِيٌّ | français : relatif à l'invisible (al-ghayb), métaphysique (et non occulte)
+corrigé | مُرْتَفَعَاتٌ | français : hauteurs, terres élevées (et non hauts plateaux)
+corrigé | سَفْسَطَةٌ | français : sophistique, argumentation spécieuse (sophisme = مُغَالَطَةٌ, déjà présent) ; exemple français ajusté
+corrigé | اِنْدِلَاعُ الْعُنْفِ | français : flambée de violence
+corrigé | إِسْكُتْلَنْدِيٌّ | devient اِسْكُتْلَنْدِيٌّ (graphie اسكتلندا la plus courante dans la presse) ; féminin et pluriel idem
+corrigé | إِيرْلَنْدِيٌّ | devient أَيْرَلَنْدِيٌّ (graphie أيرلندا la plus courante) ; translittération ayralandī ; féminin, pluriel et exemple idem

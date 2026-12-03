@@ -1,0 +1,361 @@
+11589 | presentation | كَمْ عُمْرُكَ | quel âge as-tu ? | expr | A1 | kam ʿumruk | - | كَمْ عُمْرُكَ يَا صَدِيقِي؟ | Quel âge as-tu, mon ami ?
+11598 | liaison | لَا شَيْءَ | rien | pron | A1 | lā shayʾ | - | لَا شَيْءَ فِي الصُّنْدُوقِ. | Il n'y a rien dans la boîte.
+11602 | liaison | إِمَّا | soit… soit | conj | A2 | immā | - | سَأَشْتَرِي إِمَّا كِتَابًا وَإِمَّا دَفْتَرًا. | J'achèterai soit un livre, soit un cahier.
+11607 | essentiels | آهِ | aïe, ah | expr | A2 | āh | - | آهِ! أُصِبْتُ فِي إِصْبَعِي. | Aïe ! je me suis blessé au doigt.
+11592 | liaison | عَلَى طُولِ | le long de | prep | A2 | ʿalā ṭūl | - | مَشَيْنَا عَلَى طُولِ النَّهْرِ. | Nous avons marché le long de la rivière.
+11612 | liaison | بِشَرْطِ أَنْ | à condition que | conj | B1 | bi-sharṭ an | - | سَأَذْهَبُ مَعَكَ بِشَرْطِ أَنْ نَعُودَ مُبَكِّرًا. | J'irai avec toi à condition que nous rentrions tôt.
+11613 | liaison | خَشْيَةَ أَنْ | de peur que | conj | C2 | khashya an | - | سَكَتَ خَشْيَةَ أَنْ يَغْضَبَ أَبُوهُ. | Il s'est tu de peur que son père ne se fâche.
+11618 | liaison | كُلُّ مَنْ | quiconque, tous ceux qui | pron | C2 | kull man | - | كُلُّ مَنْ يَجْتَهِدُ يَنْجَحُ. | Quiconque s'applique réussit.
+11620 | expressions | إِلَى آخِرِهِ | et ainsi de suite, etc. | expr | C1 | ilā ākhirih | - | ذَكَرَ الْأَسْمَاءَ وَالْأَعْمَارَ إِلَى آخِرِهِ. | Il a cité les noms, les âges, et ainsi de suite.
+11624 | nombres | حَفْنَةٌ | poignée | n | B2 | ḥafna | حَفَنَاتٌ | أَخَذَ حَفْنَةً مِنَ التَّمْرِ. | Il a pris une poignée de dattes.
+588 | presentation | رَقْمُ هَاتِفٍ | numéro de téléphone | n | A1 | raqm hātif | أَرْقَامُ هَاتِفٍ | كَتَبْتُ رَقْمَ هَاتِفِهِ فِي الدَّفْتَرِ. | J'ai écrit son numéro de téléphone dans le cahier.
+589 | medias | بَرِيدٌ إِلِكْتُرُونِيٌّ | e-mail, courrier électronique | n | A1 | barīd ilikturūnī | - | أَرْسَلْتُ لَهُ رِسَالَةً عَبْرَ الْبَرِيدِ الْإِلِكْتُرُونِيِّ. | Je lui ai envoyé un message par e-mail.
+603 | presentation | اِسْمٌ كَامِلٌ | nom complet | n | A1 | ism kāmil | - | اُكْتُبِ اسْمَكَ الْكَامِلَ هُنَا. | Écris ici ton nom complet.
+606 | presentation | بِطَاقَةُ هُوِيَّةٍ | carte d'identité | n | A2 | biṭāqat huwiyya | بِطَاقَاتُ هُوِيَّةٍ | أَحْمِلُ بِطَاقَةَ هُوِيَّتِي دَائِمًا. | Je porte toujours ma carte d'identité sur moi.
+612 | corps | شَعْرٌ بُنِّيٌّ | cheveux châtains, cheveux bruns | n | A1 | shaʿr bunnī | - | لِأَخِي شَعْرٌ بُنِّيٌّ نَاعِمٌ. | Mon frère a des cheveux châtains et doux.
+613 | corps | شَعْرٌ أَسْوَدُ | cheveux noirs | n | A1 | shaʿr aswad | - | شَعْرُ جَدَّتِي كَانَ أَسْوَدَ. | Les cheveux de ma grand-mère étaient noirs.
+614 | corps | شَعْرٌ أَحْمَرُ | cheveux roux | n | A1 | shaʿr aḥmar | - | لِلْوَلَدِ شَعْرٌ أَحْمَرُ. | Le garçon a les cheveux roux.
+615 | corps | شَعْرٌ طَوِيلٌ | cheveux longs | n | A1 | shaʿr ṭawīl | - | لِلْبِنْتِ شَعْرٌ طَوِيلٌ. | La fille a les cheveux longs.
+616 | corps | شَعْرٌ قَصِيرٌ | cheveux courts | n | A1 | shaʿr qaṣīr | - | قَصَّ الْحَلَّاقُ شَعْرِي فَصَارَ قَصِيرًا. | Le coiffeur a coupé mes cheveux et ils sont devenus courts.
+617 | corps | عَيْنٌ زَرْقَاءُ | œil bleu, yeux bleus | n | A1 | ʿayn zarqāʾ | - | عُيُونُ الطِّفْلِ زَرْقَاءُ. | Les yeux de l'enfant sont bleus.
+618 | corps | عَيْنٌ بُنِّيَّةٌ | œil marron, yeux marron | n | A1 | ʿayn bunniyya | - | عُيُونُ أُمِّي بُنِّيَّةٌ. | Les yeux de ma mère sont marron.
+619 | corps | عَيْنٌ خَضْرَاءُ | œil vert, yeux verts | n | A1 | ʿayn khaḍrāʾ | - | لِلْقِطَّةِ عُيُونٌ خَضْرَاءُ. | La chatte a les yeux verts.
+628 | presentation | خَانَةٌ | case (d'un formulaire) | n | A1 | khāna | خَانَاتٌ | ضَعْ عَلَامَةً فِي الْخَانَةِ. | Mets une marque dans la case.
+644 | expressions | يَوْمٌ سَعِيدٌ | bonne journée | expr | A1 | yawm saʿīd | - | إِلَى اللِّقَاءِ، يَوْمٌ سَعِيدٌ! | À bientôt, bonne journée !
+647 | expressions | مَاذَا تَعْمَلُ | que fais-tu dans la vie ? | expr | A1 | mādhā taʿmal | - | مَاذَا تَعْمَلُ يَا أَخِي؟ | Que fais-tu dans la vie, mon frère ?
+648 | expressions | مِنْ أَيْنَ أَنْتَ | d'où es-tu ? | expr | A1 | min ayn anta | - | مِنْ أَيْنَ أَنْتَ يَا صَدِيقِي؟ | D'où es-tu, mon ami ?
+650 | expressions | مَا اسْمُكَ | comment t'appelles-tu ? | expr | A1 | mā ismuk | - | مَا اسْمُكَ يَا صَغِيرُ؟ | Comment t'appelles-tu, petit ?
+46 | famille | عِيدُ مِيلَادٍ | anniversaire | n | A1 | ʿīd mīlād | أَعْيَادُ مِيلَادٍ | غَدًا عِيدُ مِيلَادِ أُخْتِي. | Demain, c'est l'anniversaire de ma sœur.
+525 | presentation | اِهْتِمَامٌ | intérêt, centre d'intérêt | n | A2 | ihtimām | اِهْتِمَامَاتٌ | لِي اهْتِمَامٌ كَبِيرٌ بِالتَّارِيخِ. | J'ai un grand intérêt pour l'histoire.
+528 | caractere | فُضُولِيٌّ | curieux, indiscret | adj | A2 | fuḍūlī | فُضُولِيَّةٌ · فُضُولِيُّونَ | الطِّفْلُ فُضُولِيٌّ وَيَسْأَلُ كَثِيرًا. | L'enfant est curieux et pose beaucoup de questions.
+529 | caractere | حَذِرٌ | prudent, sur ses gardes | adj | A2 | ḥadhir | حَذِرَةٌ · حَذِرُونَ | كُنْ حَذِرًا عِنْدَ عُبُورِ الطَّرِيقِ. | Sois prudent en traversant la route.
+532 | ecole | هَجَّى | épeler | v | A2 | hajjā | يُهَجِّي · تَهْجِيَةٌ | هَجَّى الطِّفْلُ الْكَلِمَةَ حَرْفًا حَرْفًا. | L'enfant a épelé le mot lettre par lettre.
+533 | presentation | كُنْيَةٌ | kunya (surnom du type « Abū… »), surnom | n | B1 | kunya | كُنًى | كُنْيَتُهُ أَبُو أَحْمَدَ. | Sa kunya est Abū Aḥmad.
+580 | corps | جَعْدٌ | bouclé, frisé | adj | A2 | jaʿd | جَعْدَةٌ · جِعَادٌ | لِأُخْتِي شَعْرٌ جَعْدٌ. | Ma sœur a les cheveux bouclés.
+590 | presentation | تَارِيخُ الْمِيلَادِ | date de naissance | n | A2 | tārīkh al-mīlād | تَوَارِيخُ الْمِيلَادِ | اُكْتُبْ تَارِيخَ مِيلَادِكَ هُنَا. | Écris ici ta date de naissance.
+611 | corps | قَامَةٌ | taille, stature | n | A2 | qāma | قَامَاتٌ | هُوَ رَجُلٌ طَوِيلُ الْقَامَةِ. | C'est un homme de grande taille.
+627 | ecole | اِسْتِمَارَةٌ | formulaire, fiche | n | A2 | istimāra | اِسْتِمَارَاتٌ | مَلَأْتُ الِاسْتِمَارَةَ بِالْقَلَمِ. | J'ai rempli le formulaire au stylo.
+643 | expressions | سَيِّدَاتِي وَسَادَتِي | mesdames et messieurs | expr | A2 | sayyidātī wa-sādatī | - | سَيِّدَاتِي وَسَادَتِي، مَرْحَبًا بِكُمْ. | Mesdames et messieurs, bienvenue.
+645 | expressions | يَرْحَمُكَ اللّٰهُ | que Dieu te fasse miséricorde (après un éternuement) | expr | A2 | yarḥamuk Allāh | - | عَطَسَ جَارِي فَقُلْتُ لَهُ يَرْحَمُكَ اللّٰهُ. | Mon voisin a éternué et je lui ai dit : que Dieu te fasse miséricorde.
+657 | expressions | أَحْلَامًا سَعِيدَةً | fais de beaux rêves | expr | A2 | aḥlāman saʿīda | - | تُصْبِحُ عَلَى خَيْرٍ وَأَحْلَامًا سَعِيدَةً. | Bonne nuit et fais de beaux rêves.
+658 | expressions | حَمْدًا لِلّٰهِ عَلَى السَّلَامَةِ | Dieu soit loué que tu sois revenu sain et sauf (bon retour) | expr | A2 | ḥamdan lillāh ʿalā as-salāma | - | حَمْدًا لِلّٰهِ عَلَى السَّلَامَةِ يَا أَبِي! | Dieu soit loué que tu sois bien rentré, papa !
+659 | expressions | مَا الْأَخْبَارُ | quoi de neuf ? | expr | A2 | mā al-akhbār | - | مَا الْأَخْبَارُ يَا صَدِيقِي؟ | Quoi de neuf, mon ami ?
+663 | expressions | وَإِيَّاكَ | et à toi de même | expr | A2 | wa-iyyāk | - | قُلْتُ لَهُ جَزَاكَ اللّٰهُ خَيْرًا فَقَالَ وَإِيَّاكَ. | Je lui ai dit : « Que Dieu te récompense en bien », et il a répondu : « Et toi de même. »
+665 | expressions | أَطْيَبُ التَّمَنِّيَاتِ | mes meilleurs vœux | expr | A2 | aṭyab at-tamanniyāt | - | أَرْسَلْتُ إِلَيْهِ أَطْيَبَ التَّمَنِّيَاتِ. | Je lui ai envoyé mes meilleurs vœux.
+669 | verbes-plus | لَوَّحَ | faire signe de la main, agiter | v | A2 | lawwaḥa | يُلَوِّحُ · تَلْوِيحٌ | لَوَّحَ الْوَلَدُ بِيَدِهِ لِأُمِّهِ. | Le garçon a fait un signe de la main à sa mère.
+7 | famille | اِبْنُ الْأَخِ | neveu (fils du frère) | n | A2 | ibn al-akh | أَبْنَاءُ الْأَخِ | اِبْنُ أَخِي طَالِبٌ فِي الْجَامِعَةِ. | Mon neveu est étudiant à l'université.
+8 | famille | بِنْتُ الْأَخِ | nièce (fille du frère) | n | A2 | bint al-akh | بَنَاتُ الْأَخِ | بِنْتُ أَخِي تَلْعَبُ فِي الْحَدِيقَةِ. | Ma nièce joue dans le jardin.
+6 | famille | اِبْنُ عَمٍّ | cousin (fils de l'oncle paternel) | n | A1 | ibn ʿamm | أَبْنَاءُ عَمٍّ | زَارَنَا اِبْنُ عَمِّي أَمْسِ. | Mon cousin nous a rendu visite hier.
+19 | famille | مُرَاهِقٌ | adolescent | n | A2 | murāhiq | مُرَاهِقُونَ | الْمُرَاهِقُ يُحِبُّ الِاسْتِقْلَالَ. | L'adolescent aime l'indépendance.
+22 | famille | حَفِيدَةٌ | petite-fille | n | A2 | ḥafīda | حَفِيدَاتٌ | حَفِيدَتِي تَزُورُنِي كُلَّ أُسْبُوعٍ. | Ma petite-fille me rend visite chaque semaine.
+41 | adjectifs | أَكْبَرُ | plus grand, plus âgé | adj | A1 | akbar | كُبْرَى · أَكَابِرُ | أَخِي أَكْبَرُ مِنِّي بِسَنَتَيْنِ. | Mon frère est plus âgé que moi de deux ans.
+42 | adjectifs | أَصْغَرُ | plus petit, plus jeune | adj | A1 | aṣghar | صُغْرَى · أَصَاغِرُ | أُخْتِي أَصْغَرُ مِنِّي. | Ma sœur est plus jeune que moi.
+66 | famille | أُسَرِيٌّ | familial, de la famille | adj | A2 | usarī | أُسَرِيَّةٌ · أُسَرِيُّونَ | تُعَلِّمُنَا الْحَيَاةُ الْأُسَرِيَّةُ الْمَحَبَّةَ. | La vie de famille nous apprend l'affection.
+164 | famille | رَضَّاعَةٌ | biberon | n | A2 | raḍḍāʿa | رَضَّاعَاتٌ | شَرِبَ الرَّضِيعُ الْحَلِيبَ مِنَ الرَّضَّاعَةِ. | Le nourrisson a bu le lait au biberon.
+28 | famille | صِهْرٌ | gendre, beau-frère, parent par alliance | n | B1 | ṣihr | أَصْهَارٌ | هُوَ صِهْرِي زَوْجُ اِبْنَتِي. | C'est mon gendre, le mari de ma fille.
+12 | famille | زَوْجَةُ الْأَبِ | belle-mère (épouse du père) | n | B1 | zawjat al-ab | زَوْجَاتُ الْآبَاءِ | تُعَامِلُنِي زَوْجَةُ أَبِي بِلُطْفٍ. | La femme de mon père me traite avec gentillesse.
++ | famille | زَوْجُ الْأُمِّ | beau-père (mari de la mère) | n | B1 | zawj al-umm | أَزْوَاجُ الْأُمَّهَاتِ | أَحْتَرِمُ زَوْجَ أُمِّي كَثِيرًا. | Je respecte beaucoup le mari de ma mère.
+27 | famille | كَنَّةٌ | belle-fille (épouse du fils), bru | n | B1 | kanna | كَنَائِنُ | تُحِبُّ الْحَمَاةُ كَنَّتَهَا. | La belle-mère aime sa belle-fille.
++ | famille | حَمَاةٌ | belle-mère (mère de l'épouse ou de l'époux) | n | B1 | ḥamā | حَمَوَاتٌ | زَارَتْنَا حَمَاتِي أَمْسِ. | Ma belle-mère nous a rendu visite hier.
+15 | famille | شَجَرَةُ الْعَائِلَةِ | arbre généalogique | n | B1 | shajarat al-ʿāʾila | - | رَسَمْنَا شَجَرَةَ الْعَائِلَةِ فِي الْمَدْرَسَةِ. | Nous avons dessiné l'arbre généalogique à l'école.
+20 | famille | شَقِيقٌ | frère (de mêmes parents) | n | B1 | shaqīq | شَقِيقَةٌ · أَشِقَّاءُ | هُمَا شَقِيقَانِ يَسْكُنَانِ فِي بَيْتٍ وَاحِدٍ. | Ce sont deux frères qui habitent dans la même maison.
+21 | famille | لَمُّ الشَّمْلِ | réunion de famille, retrouvailles | n | B1 | lamm ash-shaml | - | فَرِحَتِ الْأُسْرَةُ بِلَمِّ الشَّمْلِ فِي الْعِيدِ. | La famille s'est réjouie des retrouvailles pour la fête.
+39 | famille | بِكْرٌ | premier-né, aîné | adj | B1 | bikr | بِكْرٌ · أَبْكَارٌ | هُوَ اِبْنِي الْبِكْرُ. | C'est mon fils aîné.
+51 | famille | حِكَايَةٌ قَبْلَ النَّوْمِ | histoire du soir | n | B1 | ḥikāya qabl an-nawm | - | تَرْوِي لِي جَدَّتِي حِكَايَةً قَبْلَ النَّوْمِ. | Ma grand-mère me raconte une histoire avant de dormir.
+57 | famille | رَبَّةُ بَيْتٍ | femme au foyer | n | B1 | rabbat bayt | رَبَّاتُ بُيُوتٍ | أُمِّي رَبَّةُ بَيْتٍ. | Ma mère est femme au foyer.
+87 | famille | عَرَبَةُ أَطْفَالٍ | poussette | n | B1 | ʿarabat aṭfāl | عَرَبَاتُ أَطْفَالٍ | دَفَعَتِ الْأُمُّ عَرَبَةَ الْأَطْفَالِ فِي الْحَدِيقَةِ. | La mère a poussé la poussette dans le jardin.
+97 | famille | مُنْفَصِلٌ | séparé | adj | B1 | munfaṣil | مُنْفَصِلَةٌ · مُنْفَصِلُونَ | الزَّوْجَانِ مُنْفَصِلَانِ مُنْذُ سَنَةٍ. | Les époux sont séparés depuis un an.
+77 | famille | زَوْجٌ سَابِقٌ | ex-mari | n | B1 | zawj sābiq | - | الْتَقَتْ بِزَوْجِهَا السَّابِقِ فِي السُّوقِ. | Elle a croisé son ex-mari au marché.
+78 | famille | زَوْجَةٌ سَابِقَةٌ | ex-épouse | n | B1 | zawja sābiqa | - | تَكَلَّمَ مَعَ زَوْجَتِهِ السَّابِقَةِ بِهُدُوءٍ. | Il a parlé calmement avec son ex-épouse.
+103 | economie | شَرِكَةٌ عَائِلِيَّةٌ | entreprise familiale | n | B1 | sharika ʿāʾiliyya | شَرِكَاتٌ عَائِلِيَّةٌ | يَعْمَلُ أَبِي فِي شَرِكَةٍ عَائِلِيَّةٍ. | Mon père travaille dans une entreprise familiale.
+105 | expressions | هٰذَا الشِّبْلُ مِنْ ذَاكَ الْأَسَدِ | tel père, tel fils (proverbe) | expr | B1 | hādhā ash-shibl min dhāka al-asad | - | هٰذَا الشِّبْلُ مِنْ ذَاكَ الْأَسَدِ. | Tel père, tel fils.
+120 | famille | نَعْشٌ | civière funéraire, cercueil | n | B1 | naʿsh | نُعُوشٌ | حَمَلَ الرِّجَالُ النَّعْشَ إِلَى الْمَقْبَرَةِ. | Les hommes ont porté la civière funéraire jusqu'au cimetière.
+121 | famille | وَدَاعٌ | adieux, au revoir | n | B1 | wadāʿ | - | سَافَرَ بَعْدَ وَدَاعِ أَهْلِهِ. | Il est parti après avoir fait ses adieux à sa famille.
+122 | adjectifs | اِحْتِفَالِيٌّ | festif, de fête | adj | B1 | iḥtifālī | اِحْتِفَالِيَّةٌ · اِحْتِفَالِيُّونَ | كَانَ الْجَوُّ اِحْتِفَالِيًّا فِي الْبَيْتِ. | L'ambiance était festive à la maison.
+16 | famille | سَلَفٌ | ancêtre, prédécesseur | n | B2 | salaf | أَسْلَافٌ | اِفْتَخَرَ الْوَلَدُ بِسَلَفِهِ الْعَظِيمِ. | Le garçon était fier de son grand ancêtre.
+18 | famille | مُتَمَاسِكٌ | soudé, solide | adj | B2 | mutamāsik | مُتَمَاسِكَةٌ · مُتَمَاسِكُونَ | أُسْرَتُنَا مُتَمَاسِكَةٌ فِي الشَّدَائِدِ. | Notre famille reste soudée dans les épreuves.
+34 | famille | رَبِيبٌ | beau-fils (fils de l'épouse né d'un autre mariage) | n | B2 | rabīb | رَبِيبَةٌ · رَبَائِبُ | رَبَّى الرَّجُلُ رَبِيبَهُ كَأَنَّهُ اِبْنُهُ. | L'homme a élevé le fils de sa femme comme son propre fils.
+37 | famille | أُسْرَةٌ حَاضِنَةٌ | famille d'accueil | n | B2 | usra ḥāḍina | أُسَرٌ حَاضِنَةٌ | عَاشَ الطِّفْلُ مَعَ أُسْرَةٍ حَاضِنَةٍ. | L'enfant a vécu dans une famille d'accueil.
+47 | verbes-plus | أَرْضَعَ | allaiter | v | B2 | arḍaʿa | يُرْضِعُ · إِرْضَاعٌ | أَرْضَعَتِ الْأُمُّ طِفْلَهَا. | La mère a allaité son enfant.
+48 | famille | مَهْدٌ | berceau | n | B2 | mahd | مُهُودٌ | نَامَ الطِّفْلُ فِي الْمَهْدِ. | L'enfant s'est endormi dans le berceau.
+50 | famille | تَهْوِيدَةٌ | berceuse | n | B2 | tahwīda | تَهَاوِيدُ | غَنَّتِ الْأُمُّ تَهْوِيدَةً لِطِفْلِهَا. | La mère a chanté une berceuse à son enfant.
+58 | famille | رَبُّ الْأُسْرَةِ | chef de famille | n | B2 | rabb al-usra | أَرْبَابُ الْأُسَرِ | رَبُّ الْأُسْرَةِ مَسْؤُولٌ عَنْ أَهْلِهِ. | Le chef de famille est responsable des siens.
+68 | famille | أُسْرَةٌ مُمْتَدَّةٌ | famille élargie | n | B2 | usra mumtadda | أُسَرٌ مُمْتَدَّةٌ | يَعِيشُ الْجَدُّ فِي أُسْرَةٍ مُمْتَدَّةٍ. | Le grand-père vit dans une famille élargie.
+71 | religion | صِلَةُ الرَّحِمِ | maintien des liens de parenté | n | B2 | ṣilat ar-raḥim | - | صِلَةُ الرَّحِمِ وَاجِبَةٌ فِي الْإِسْلَامِ. | Maintenir les liens de parenté est un devoir en islam.
+125 | famille | بَالِغٌ | pubère, majeur, adulte | n | B2 | bāligh | بَالِغُونَ | أَصْبَحَ الْوَلَدُ بَالِغًا. | Le garçon est devenu adulte.
+161 | fetes | حَفْلُ تَأْبِينٍ | cérémonie d'hommage à un défunt | n | B2 | ḥafl taʾbīn | - | أُقِيمَ حَفْلُ تَأْبِينٍ لِلْفَقِيدِ. | Une cérémonie d'hommage a été organisée pour le défunt.
+36 | societe | كَفَالَةُ يَتِيمٍ | prise en charge d'un orphelin | n | B2 | kafālat yatīm | - | كَفَالَةُ يَتِيمٍ أَجْرُهَا عَظِيمٌ. | La prise en charge d'un orphelin vaut une grande récompense.
+52 | famille | قَرَابَةٌ | parenté, lien de sang | n | C1 | qarāba | - | تَرْبِطُنَا بِهِ قَرَابَةٌ قَوِيَّةٌ. | Un lien de parenté fort nous unit à lui.
+61 | famille | أُمُومَةٌ | maternité (condition de mère) | n | C1 | umūma | - | الْأُمُومَةُ مَسْؤُولِيَّةٌ كَبِيرَةٌ. | Être mère est une grande responsabilité.
+91 | famille | أُبُوَّةٌ | paternité (condition de père) | n | C1 | ubuwwa | - | تَتَطَلَّبُ الْأُبُوَّةُ صَبْرًا. | Être père demande de la patience.
+82 | famille | أَقْرَبُ الْأَقَارِبِ | plus proche parent | n | C1 | aqrab al-aqārib | - | هُوَ أَقْرَبُ أَقَارِبِهَا. | C'est son plus proche parent.
+131 | adjectifs | أَبَوِيٌّ | paternel, parental | adj | C1 | abawī | أَبَوِيَّةٌ · أَبَوِيُّونَ | يَحْتَاجُ الطِّفْلُ إِلَى الْحَنَانِ الْأَبَوِيِّ. | L'enfant a besoin de la tendresse de ses parents.
+139 | famille | شَاهِدُ الْقَبْرِ | pierre tombale | n | C1 | shāhid al-qabr | شَوَاهِدُ الْقُبُورِ | كُتِبَ اسْمُ الْمَيِّتِ عَلَى شَاهِدِ الْقَبْرِ. | Le nom du défunt a été écrit sur la pierre tombale.
+163 | famille | فِرَاشُ الْمَوْتِ | lit de mort | n | C1 | firāsh al-mawt | - | أَوْصَى جَدِّي وَهُوَ عَلَى فِرَاشِ الْمَوْتِ. | Mon grand-père a fait son testament sur son lit de mort.
+124 | adjectifs | بُنُوِيٌّ | filial | adj | C2 | bunuwī | بُنُوِيَّةٌ · بُنُوِيُّونَ | تَرْبِطُهُمَا عَاطِفَةٌ بُنُوِيَّةٌ. | Un sentiment filial les lie.
+145 | famille | نَجْلٌ | fils, rejeton, descendant | n | C2 | najl | أَنْجَالٌ | هُوَ نَجْلُ أُسْرَةٍ عَرِيقَةٍ. | Il est le rejeton d'une famille de vieille souche.
+30 | famille | زَوْجُ الْأُخْتِ | beau-frère (mari de la sœur) | n | B1 | zawj al-ukht | أَزْوَاجُ الْأَخَوَاتِ | زَوْجُ أُخْتِي يَعْمَلُ مُهَنْدِسًا. | Le mari de ma sœur est ingénieur.
+31 | famille | زَوْجَةُ الْأَخِ | belle-sœur (épouse du frère) | n | B1 | zawjat al-akh | زَوْجَاتُ الْإِخْوَةِ | زَوْجَةُ أَخِي طَبِيبَةٌ. | La femme de mon frère est médecin.
+32 | famille | أَخٌ غَيْرُ شَقِيقٍ | demi-frère | n | B1 | akh ghayr shaqīq | إِخْوَةٌ غَيْرُ أَشِقَّاءَ | لِي أَخٌ غَيْرُ شَقِيقٍ مِنْ أَبِي. | J'ai un demi-frère du côté de mon père.
+33 | famille | أُخْتٌ غَيْرُ شَقِيقَةٍ | demi-sœur | n | B1 | ukht ghayr shaqīqa | أَخَوَاتٌ غَيْرُ شَقِيقَاتٍ | هِيَ أُخْتٌ غَيْرُ شَقِيقَةٍ لِي مِنْ أُمِّي. | C'est ma demi-sœur du côté de ma mère.
+9 | famille | اِبْنٌ وَحِيدٌ | enfant unique (fils) | n | A2 | ibn waḥīd | - | هُوَ اِبْنٌ وَحِيدٌ لِأَبَوَيْهِ. | Il est le fils unique de ses parents.
+67 | famille | وَجْبَةٌ عَائِلِيَّةٌ | repas de famille | n | A2 | wajba ʿāʾiliyya | وَجَبَاتٌ عَائِلِيَّةٌ | نَجْتَمِعُ عَلَى وَجْبَةٍ عَائِلِيَّةٍ كُلَّ جُمُعَةٍ. | Nous nous réunissons pour un repas de famille chaque vendredi.
+89 | maison | كُرْسِيُّ الرَّضِيعِ | chaise haute | n | A2 | kursī ar-raḍīʿ | كَرَاسِيُّ الرُّضَّعِ | أَجْلَسَتِ الْأُمُّ طِفْلَهَا عَلَى كُرْسِيِّ الرَّضِيعِ. | La mère a installé son enfant sur la chaise haute.
+165 | manger-boire | غِذَاءُ الْأَطْفَالِ | alimentation pour bébé | n | A2 | ghidhāʾ al-aṭfāl | - | اِشْتَرَتْ غِذَاءَ الْأَطْفَالِ مِنَ الصَّيْدَلِيَّةِ. | Elle a acheté de la nourriture pour bébé à la pharmacie.
+183 | famille | رُزِقَ بِطِفْلٍ | avoir la joie d'avoir un enfant | expr | A2 | ruziqa bi-ṭifl | - | رُزِقَ الزَّوْجَانِ بِطِفْلٍ جَمِيلٍ. | Le couple a eu la joie d'avoir un bel enfant.
+157 | ecole | رَوْضَةُ أَطْفَالٍ | école maternelle, jardin d'enfants | n | B2 | rawḍat aṭfāl | رِيَاضُ أَطْفَالٍ | تَذْهَبُ إِلَى رَوْضَةِ الْأَطْفَالِ كُلَّ صَبَاحٍ. | Elle va à la maternelle chaque matin.
+64 | famille | تَأْدِيبٌ | discipline, éducation morale | n | B2 | taʾdīb | - | التَّأْدِيبُ بِالرِّفْقِ أَفْضَلُ مِنَ الْعِقَابِ. | Éduquer avec douceur vaut mieux que punir.
+169 | sante | طَفْحٌ جِلْدِيٌّ | éruption cutanée, érythème | n | B2 | ṭafḥ jildī | - | ظَهَرَ طَفْحٌ جِلْدِيٌّ عَلَى جِسْمِ الطِّفْلِ. | Une éruption est apparue sur le corps de l'enfant.
+191 | famille | شَرِيكُ الْحَيَاةِ | conjoint, partenaire de vie | n | A2 | sharīk al-ḥayāh | شُرَكَاءُ الْحَيَاةِ | يَبْحَثُ كُلُّ شَابٍّ عَنْ شَرِيكِ الْحَيَاةِ. | Chaque jeune homme cherche son partenaire de vie.
+196 | fetes | ذِكْرَى الزَّوَاجِ | anniversaire de mariage | n | A2 | dhikrā az-zawāj | - | اِحْتَفَلَا بِذِكْرَى زَوَاجِهِمَا فِي الْبَيْتِ. | Ils ont fêté l'anniversaire de leur mariage à la maison.
+199 | verbes-plus | عَانَقَ | étreindre, serrer dans ses bras | v | A2 | ʿānaqa | يُعَانِقُ · مُعَانَقَةٌ | عَانَقَ الْأَبُ اِبْنَهُ بَعْدَ غِيَابٍ طَوِيلٍ. | Le père a serré son fils dans ses bras après une longue absence.
+256 | famille | رِسَالَةُ حُبٍّ | lettre d'amour | n | A2 | risālat ḥubb | رَسَائِلُ حُبٍّ | كَتَبَ لِزَوْجَتِهِ رِسَالَةَ حُبٍّ. | Il a écrit une lettre d'amour à son épouse.
+253 | fetes | فُسْتَانُ الزِّفَافِ | robe de mariée | n | A2 | fustān az-zifāf | فَسَاتِينُ الزِّفَافِ | اِشْتَرَتِ الْعَرُوسُ فُسْتَانَ الزِّفَافِ. | La mariée a acheté sa robe de mariée.
+319 | fetes | كَعْكَةُ الزِّفَافِ | gâteau de mariage | n | A2 | kaʿkat az-zifāf | - | قَطَعَ الْعَرُوسَانِ كَعْكَةَ الزِّفَافِ. | Les mariés ont coupé le gâteau de mariage.
+321 | fetes | بِطَاقَةُ دَعْوَةٍ | carton d'invitation, faire-part | n | A2 | biṭāqat daʿwa | بِطَاقَاتُ دَعْوَةٍ | أَرْسَلْنَا بِطَاقَاتِ الدَّعْوَةِ إِلَى الضُّيُوفِ. | Nous avons envoyé les cartons d'invitation aux invités.
+320 | fetes | مَدْعُوٌّ | invité | n | A2 | madʿuww | مَدْعُوُّونَ | وَصَلَ الْمَدْعُوُّونَ إِلَى الْحَفْلِ. | Les invités sont arrivés à la fête.
+195 | fetes | شَهْرُ الْعَسَلِ | lune de miel | n | B1 | shahr al-ʿasal | - | قَضَيَا شَهْرَ الْعَسَلِ فِي مَرَاكِشَ. | Ils ont passé leur lune de miel à Marrakech.
+200 | verbes-plus | دَاعَبَ | taquiner, plaisanter avec | v | B1 | dāʿaba | يُدَاعِبُ · مُدَاعَبَةٌ | دَاعَبَ الْجَدُّ حَفِيدَهُ. | Le grand-père a taquiné son petit-fils.
+247 | emotions | فِرَاقٌ | séparation, rupture | n | B1 | firāq | - | أَبْكَاهَا فِرَاقُ صَدِيقَتِهَا. | La séparation d'avec son amie l'a fait pleurer.
+251 | fetes | خَاتَمُ الْخِطْبَةِ | bague de fiançailles | n | B1 | khātam al-khiṭba | خَوَاتِمُ الْخِطْبَةِ | أَهْدَاهَا خَاتَمَ الْخِطْبَةِ. | Il lui a offert la bague de fiançailles.
+252 | famille | خَطِيبَةٌ | fiancée | n | B1 | khaṭība | خَطِيبَاتٌ | أُقَدِّمُ لَكُمْ خَطِيبَتِي. | Je vous présente ma fiancée.
+254 | fetes | قَائِمَةُ الْمَدْعُوِّينَ | liste des invités | n | B1 | qāʾimat al-madʿuwwīn | - | كَتَبْنَا قَائِمَةَ الْمَدْعُوِّينَ لِلْحَفْلِ. | Nous avons rédigé la liste des invités pour la fête.
+276 | emotions | حُبٌّ مِنْ أَوَّلِ نَظْرَةٍ | coup de foudre | expr | B1 | ḥubb min awwal naẓra | - | كَانَ بَيْنَ الزَّوْجَيْنِ حُبٌّ مِنْ أَوَّلِ نَظْرَةٍ. | Entre les époux, ce fut le coup de foudre.
+309 | fetes | بَاقَةٌ | bouquet | n | B1 | bāqa | بَاقَاتٌ | أَهْدَيْتُ أُمِّي بَاقَةَ وُرُودٍ. | J'ai offert un bouquet de fleurs à ma mère.
+318 | fetes | قَاعَةُ أَفْرَاحٍ | salle des fêtes (de mariage) | n | B1 | qāʿat afrāḥ | قَاعَاتُ أَفْرَاحٍ | أَقَمْنَا الْحَفْلَ فِي قَاعَةِ أَفْرَاحٍ كَبِيرَةٍ. | Nous avons donné la fête dans une grande salle des fêtes.
+324 | fetes | لَيْلَةُ الْحِنَّاءِ | soirée du henné | n | B1 | laylat al-ḥinnāʾ | - | غَنَّتِ الْفَتَيَاتُ فِي لَيْلَةِ الْحِنَّاءِ. | Les jeunes filles ont chanté lors de la soirée du henné.
+346 | fetes | حَفْلُ الْخِطْبَةِ | fête de fiançailles | n | B1 | ḥafl al-khiṭba | - | دَعَوْنَا الْأَقَارِبَ إِلَى حَفْلِ الْخِطْبَةِ. | Nous avons invité les proches à la fête de fiançailles.
+347 | fetes | حَفْلُ الزِّفَافِ | réception de mariage | n | B1 | ḥafl az-zifāf | - | أُقِيمَ حَفْلُ الزِّفَافِ مَسَاءً. | La réception de mariage a eu lieu le soir.
+353 | emotions | قَلْبٌ مَكْسُورٌ | cœur brisé | n | B1 | qalb maksūr | - | عَادَتْ إِلَى بَيْتِهَا بِقَلْبٍ مَكْسُورٍ. | Elle est rentrée chez elle le cœur brisé.
+203 | arts | قِصَّةُ حُبٍّ | histoire d'amour | n | B1 | qiṣṣat ḥubb | قِصَصُ حُبٍّ | قَرَأْتُ قِصَّةَ حُبٍّ جَمِيلَةً. | J'ai lu une belle histoire d'amour.
+267 | arts | رِوَايَةٌ عَاطِفِيَّةٌ | roman d'amour | n | B1 | riwāya ʿāṭifiyya | رِوَايَاتٌ عَاطِفِيَّةٌ | تَقْرَأُ أُخْتِي رِوَايَةً عَاطِفِيَّةً. | Ma sœur lit un roman d'amour.
+268 | emotions | حُبٌّ حَقِيقِيٌّ | vrai amour | n | B1 | ḥubb ḥaqīqī | - | حُبُّ الْأُمِّ حُبٌّ حَقِيقِيٌّ. | L'amour d'une mère est un vrai amour.
+255 | emotions | عَاشِقٌ | amoureux | adj | B1 | ʿāshiq | عَاشِقَةٌ · عُشَّاقٌ | هُوَ عَاشِقٌ لِلْكُتُبِ وَالْقِرَاءَةِ. | Il est amoureux des livres et de la lecture.
+218 | verbes-plus | اِنْسَجَمَ | s'accorder, s'entendre harmonieusement | v | A2 | insajama | يَنْسَجِمُ · اِنْسِجَامٌ | اِنْسَجَمَ الْجِيرَانُ مَعَ بَعْضِهِمْ. | Les voisins se sont bien entendus entre eux.
+202 | caractere | مُتَفَانٍ | dévoué, qui se donne tout entier | adj | B2 | mutafān | مُتَفَانِيَةٌ · مُتَفَانُونَ | هُوَ مُوَظَّفٌ مُتَفَانٍ فِي عَمَلِهِ. | C'est un employé dévoué à son travail.
+244 | caractere | تَفَانٍ | dévouement | n | B2 | tafān | - | عَمِلَ بِتَفَانٍ كَبِيرٍ. | Il a travaillé avec un grand dévouement.
+208 | verbes | عَبَسَ | froncer les sourcils, faire grise mine | v | B2 | ʿabasa | يَعْبِسُ · عُبُوسٌ | عَبَسَ الطِّفْلُ حِينَ رَفَضْتُ طَلَبَهُ. | L'enfant a froncé les sourcils quand j'ai refusé sa demande.
+211 | verbes-plus | تَآلَفَ | se lier, s'habituer les uns aux autres | v | B2 | taʾālafa | يَتَآلَفُ · تَآلُفٌ | تَآلَفَ الْجِيرَانُ بَعْدَ سَنَوَاتٍ. | Les voisins sont devenus proches au fil des années.
+213 | nature | شَرَارَةٌ | étincelle | n | B2 | sharāra | شَرَارَاتٌ | خَرَجَتْ شَرَارَةٌ مِنَ النَّارِ. | Une étincelle est sortie du feu.
+219 | pensee | اِنْسِجَامٌ | harmonie, entente | n | B2 | insijām | - | بَيْنَ الزَّوْجَيْنِ اِنْسِجَامٌ كَبِيرٌ. | Il y a une grande harmonie entre les époux.
+220 | adjectifs | مُتَوَافِقٌ | compatible, en accord | adj | B2 | mutawāfiq | مُتَوَافِقَةٌ · مُتَوَافِقُونَ | طَبْعُ الزَّوْجَيْنِ مُتَوَافِقٌ، وَلِذٰلِكَ يَعِيشَانِ بِسَعَادَةٍ. | Les deux époux ont des caractères compatibles, et vivent donc heureux.
+227 | verbes-plus | تَسَامَحَ | se montrer tolérant, faire preuve d'indulgence | v | B2 | tasāmaḥa | يَتَسَامَحُ · تَسَامُحٌ | يَتَسَامَحُ الْمُسْلِمُ مَعَ جِيرَانِهِ. | Le musulman se montre tolérant envers ses voisins.
+230 | verbes-plus | تَكَيَّفَ | s'adapter | v | B2 | takayyafa | يَتَكَيَّفُ · تَكَيُّفٌ | تَكَيَّفَ الطَّالِبُ مَعَ الْمَدِينَةِ الْجَدِيدَةِ. | L'étudiant s'est adapté à la nouvelle ville.
+271 | pensee | اِحْتِرَامٌ مُتَبَادَلٌ | respect mutuel | n | B2 | iḥtirām mutabādal | - | يَقُومُ الزَّوَاجُ عَلَى الِاحْتِرَامِ الْمُتَبَادَلِ. | Le mariage repose sur le respect mutuel.
+250 | fetes | عَقْدُ الزَّوَاجِ | contrat de mariage, acte de mariage | n | B2 | ʿaqd az-zawāj | عُقُودُ الزَّوَاجِ | كَتَبَ الْمَأْذُونُ عَقْدَ الزَّوَاجِ. | L'officier du mariage a rédigé l'acte de mariage.
+260 | caractere | مُتَفَهِّمٌ | compréhensif | adj | B2 | mutafahhim | مُتَفَهِّمَةٌ · مُتَفَهِّمُونَ | أَبِي مُتَفَهِّمٌ وَيَسْمَعُ لَنَا. | Mon père est compréhensif et nous écoute.
+261 | caractere | دَاعِمٌ | qui soutient, d'un grand soutien | adj | B2 | dāʿim | دَاعِمَةٌ · دَاعِمُونَ | هُوَ زَوْجٌ دَاعِمٌ لِزَوْجَتِهِ. | C'est un mari qui soutient son épouse.
+264 | fetes | زَوَاجٌ تَقْلِيدِيٌّ | mariage traditionnel (arrangé par les familles) | n | B2 | zawāj taqlīdī | - | كَانَ الزَّوَاجُ التَّقْلِيدِيُّ شَائِعًا قَدِيمًا. | Le mariage traditionnel était courant autrefois.
+279 | sciences | اِنْجِذَابٌ | attraction, attirance (vers) | n | B2 | injidhāb | - | لِلْمِغْنَاطِيسِ اِنْجِذَابٌ إِلَى الْحَدِيدِ. | L'aimant a une attraction pour le fer.
+292 | emotions | مُغْرَمٌ | épris, passionné (de) | adj | B2 | mughram | مُغْرَمَةٌ · مُغْرَمُونَ | هُوَ مُغْرَمٌ بِالْكُتُبِ. | Il est passionné de livres.
+306 | emotions | مُعْجَبٌ | admiratif (de), qui admire | adj | B2 | muʿjab | مُعْجَبَةٌ · مُعْجَبُونَ | أَنَا مُعْجَبٌ بِهٰذَا الْكَاتِبِ. | J'admire cet écrivain.
+351 | liaison | يَدًا بِيَدٍ | main dans la main | adv | B2 | yadan bi-yad | - | مَشَى الصَّدِيقَانِ يَدًا بِيَدٍ. | Les deux amis ont marché main dans la main.
+205 | famille | رِفْقَةٌ | compagnie, groupe de compagnons | n | C1 | rifqa | - | سَافَرْتُ فِي رِفْقَةِ أَصْدِقَائِي. | J'ai voyagé en compagnie de mes amis.
+241 | verbes-plus | وَاسَى | consoler, réconforter | v | C1 | wāsā | يُوَاسِي · مُوَاسَاةٌ | وَاسَى الْجِيرَانُ الْأُسْرَةَ الْحَزِينَةَ. | Les voisins ont consolé la famille affligée.
+272 | adjectifs | زَوْجِيٌّ | conjugal | adj | C1 | zawjī | زَوْجِيَّةٌ | الْحَيَاةُ الزَّوْجِيَّةُ تَحْتَاجُ إِلَى التَّفَاهُمِ. | La vie conjugale demande de la compréhension.
+312 | famille | إِرْشَادٌ أُسَرِيٌّ | conseil familial, conseil conjugal | n | C1 | irshād usarī | - | ذَهَبَ الزَّوْجَانِ إِلَى مَرْكَزِ إِرْشَادٍ أُسَرِيٍّ. | Les époux sont allés dans un centre de conseil familial.
+332 | famille | كَاتِمُ السِّرِّ | confident (qui garde le secret) | n | C1 | kātim as-sirr | كَاتِمُو السِّرِّ | هُوَ صَدِيقِي وَكَاتِمُ سِرِّي. | C'est mon ami et mon confident.
+349 | adjectifs | وُدِّيٌّ | amical, à l'amiable | adj | C1 | wuddī | وُدِّيَّةٌ | اِنْتَهَى النِّقَاشُ بِحَلٍّ وُدِّيٍّ. | La discussion s'est terminée par un règlement à l'amiable.
+339 | adjectifs | مُغْرٍ | tentant, alléchant | adj | C1 | mughr | مُغْرِيَةٌ · مُغْرُونَ | قَدَّمَ لَنَا الْبَائِعُ عَرْضًا مُغْرِيًا. | Le vendeur nous a fait une offre alléchante.
+334 | famille | عُزُوبَةٌ | célibat | n | C2 | ʿuzūba | - | فَضَّلَ الْعُزُوبَةَ عَلَى الزَّوَاجِ. | Il a préféré le célibat au mariage.
+413 | loisirs | دُمْيَةٌ | poupée, jouet en forme de personnage | n | A1 | dumya | دُمًى | تَلْعَبُ الْبِنْتُ بِدُمْيَتِهَا. | La fille joue avec sa poupée.
+414 | loisirs | دُبٌّ مَحْشُوٌّ | ours en peluche | n | A1 | dubb maḥshuww | أَدْبَابٌ مَحْشُوَّةٌ | نَامَ الطِّفْلُ وَمَعَهُ دُبُّهُ الْمَحْشُوُّ. | L'enfant s'est endormi avec son ours en peluche.
+382 | ecole | مَدْرَسَةٌ اِبْتِدَائِيَّةٌ | école primaire | n | A2 | madrasa ibtidāʾiyya | مَدَارِسُ اِبْتِدَائِيَّةٌ | أُخْتِي الصَّغِيرَةُ فِي مَدْرَسَةٍ اِبْتِدَائِيَّةٍ. | Ma petite sœur est dans une école primaire.
+385 | ecole | زَمِيلُ الصَّفِّ | camarade de classe | n | A2 | zamīl aṣ-ṣaff | زُمَلَاءُ الصَّفِّ | زَمِيلُ الصَّفِّ أَعَارَنِي قَلَمًا. | Mon camarade de classe m'a prêté un stylo.
+386 | caractere | مُشَاغِبٌ | turbulent, espiègle | adj | A2 | mushāghib | مُشَاغِبَةٌ · مُشَاغِبُونَ | الْوَلَدُ مُشَاغِبٌ فِي الْفَصْلِ. | Le garçon est turbulent en classe.
+397 | verbes | زَحَفَ | ramper, avancer à quatre pattes | v | A2 | zaḥafa | يَزْحَفُ · زَحْفٌ | زَحَفَ الطِّفْلُ نَحْوَ أُمِّهِ. | L'enfant a rampé vers sa mère.
+409 | verbes-plus | اِخْتَبَأَ | se cacher | v | A2 | ikhtabaʾa | يَخْتَبِئُ · اِخْتِبَاءٌ | اِخْتَبَأَ الطِّفْلُ خَلْفَ الْبَابِ. | L'enfant s'est caché derrière la porte.
+411 | loisirs | أُرْجُوحَةٌ | balançoire | n | A2 | urjūḥa | أَرَاجِيحُ | لَعِبَتِ الْبِنْتُ عَلَى الْأُرْجُوحَةِ. | La fille a joué sur la balançoire.
+415 | loisirs | لُعْبَةٌ إِلِكْتُرُونِيَّةٌ | jeu vidéo | n | A2 | luʿba ilikturūniyya | أَلْعَابٌ إِلِكْتُرُونِيَّةٌ | يُحِبُّ أَخِي اللُّعْبَةَ الْإِلِكْتُرُونِيَّةَ الْجَدِيدَةَ. | Mon frère aime le nouveau jeu vidéo.
+431 | loisirs | مُخَيَّمٌ صَيْفِيٌّ | colonie de vacances | n | A2 | mukhayyam ṣayfī | مُخَيَّمَاتٌ صَيْفِيَّةٌ | ذَهَبْنَا إِلَى مُخَيَّمٍ صَيْفِيٍّ فِي الْجَبَلِ. | Nous sommes allés dans une colonie de vacances à la montagne.
+444 | medias | رَمْزٌ تَعْبِيرِيٌّ | émoji | n | A2 | ramz taʿbīrī | رُمُوزٌ تَعْبِيرِيَّةٌ | أَرْسَلَ لِي صَدِيقِي رَمْزًا تَعْبِيرِيًّا ضَاحِكًا. | Mon ami m'a envoyé un émoji qui rit.
+446 | vetements | حِذَاءٌ رِيَاضِيٌّ | chaussure de sport, basket | n | A2 | ḥidhāʾ riyāḍī | أَحْذِيَةٌ رِيَاضِيَّةٌ | اِشْتَرَيْتُ حِذَاءً رِيَاضِيًّا جَدِيدًا. | J'ai acheté une nouvelle paire de chaussures de sport.
+450 | medias | سَمَّاعَةٌ | écouteur, casque audio | n | A2 | sammāʿa | سَمَّاعَاتٌ | وَضَعْتُ السَّمَّاعَةَ عَلَى أُذُنَيَّ. | J'ai mis le casque sur mes oreilles.
+452 | medias | قَائِمَةُ تَشْغِيلٍ | liste de lecture | n | A2 | qāʾimat tashghīl | قَوَائِمُ تَشْغِيلٍ | أَنْشَأْتُ قَائِمَةَ تَشْغِيلٍ لِتِلَاوَاتٍ جَمِيلَةٍ. | J'ai créé une liste de lecture de belles récitations.
+457 | sante | حَبُّ الشَّبَابِ | acné, boutons d'adolescence | n | A2 | ḥabb ash-shabāb | - | ظَهَرَ حَبُّ الشَّبَابِ عَلَى وَجْهِهِ. | De l'acné est apparue sur son visage.
+481 | medias | رِسَالَةٌ نَصِّيَّةٌ | SMS, message texte | n | A2 | risāla naṣṣiyya | رَسَائِلُ نَصِّيَّةٌ | أَرْسَلَتْ لِي أُخْتِي رِسَالَةً نَصِّيَّةً. | Ma sœur m'a envoyé un SMS.
+482 | medias | مُحَادَثَةٌ جَمَاعِيَّةٌ | conversation de groupe | n | A2 | muḥādatha jamāʿiyya | مُحَادَثَاتٌ جَمَاعِيَّةٌ | نَكْتُبُ فِي مُحَادَثَةٍ جَمَاعِيَّةٍ مَعَ الْأَقَارِبِ. | Nous écrivons dans une conversation de groupe avec les proches.
+484 | maison | مُلْصَقٌ | affiche, autocollant | n | A2 | mulṣaq | مُلْصَقَاتٌ | عَلَّقْتُ مُلْصَقًا عَلَى جِدَارِ غُرْفَتِي. | J'ai accroché une affiche sur le mur de ma chambre.
+361 | verbes-plus | تَنَمَّرَ | harceler, intimider | v | B1 | tanammara | يَتَنَمَّرُ · تَنَمُّرٌ | لَا تَتَنَمَّرْ عَلَى زَمِيلِكَ. | Ne harcèle pas ton camarade.
+378 | sante | تَقْوِيمُ الْأَسْنَانِ | appareil dentaire, orthodontie | n | B1 | taqwīm al-asnān | - | يَحْتَاجُ اِبْنِي إِلَى تَقْوِيمِ الْأَسْنَانِ. | Mon fils a besoin d'un appareil dentaire.
+391 | verbes-plus | وَبَّخَ | réprimander, gronder | v | B1 | wabbakha | يُوَبِّخُ · تَوْبِيخٌ | وَبَّخَ الْمُعَلِّمُ الْوَلَدَ لِتَأَخُّرِهِ. | Le maître a grondé le garçon pour son retard.
+393 | verbes-plus | قَهْقَهَ | rire aux éclats | v | B1 | qahqaha | يُقَهْقِهُ · قَهْقَهَةٌ | قَهْقَهَ الْأَطْفَالُ فِي الْحَفْلِ. | Les enfants ont éclaté de rire pendant la fête.
+395 | verbes-plus | تَذَمَّرَ | grommeler, se plaindre | v | B1 | tadhammara | يَتَذَمَّرُ · تَذَمُّرٌ | تَذَمَّرَ الْوَلَدُ مِنْ كَثْرَةِ الْوَاجِبَاتِ. | Le garçon a grommelé parce qu'il avait trop de devoirs.
+399 | verbes-plus | دَغْدَغَ | chatouiller | v | B1 | daghdagha | يُدَغْدِغُ · دَغْدَغَةٌ | دَغْدَغَ الْأَبُ بَطْنَ طِفْلِهِ فَضَحِكَ. | Le père a chatouillé le ventre de son enfant, et il a ri.
+406 | travail | عَمَلٌ صَيْفِيٌّ | job d'été | n | B1 | ʿamal ṣayfī | - | وَجَدْتُ عَمَلًا صَيْفِيًّا فِي مَطْعَمٍ. | J'ai trouvé un job d'été dans un restaurant.
+407 | travail | دَوَامٌ جُزْئِيٌّ | temps partiel | n | B1 | dawām juzʾī | - | أَعْمَلُ بِدَوَامٍ جُزْئِيٍّ. | Je travaille à temps partiel.
+410 | loisirs | حَبْلُ الْقَفْزِ | corde à sauter | n | B1 | ḥabl al-qafz | حِبَالُ الْقَفْزِ | تَقْفِزُ الْبِنْتُ بِحَبْلِ الْقَفْزِ. | La fille saute à la corde.
+416 | loisirs | جِهَازُ أَلْعَابٍ | console de jeux | n | B1 | jihāz alʿāb | أَجْهِزَةُ أَلْعَابٍ | أَهْدَانِي أَبِي جِهَازَ أَلْعَابٍ. | Mon père m'a offert une console de jeux.
+417 | medias | وَقْتُ الشَّاشَةِ | temps d'écran | n | B1 | waqt ash-shāsha | - | يَجِبُ تَقْلِيلُ وَقْتِ الشَّاشَةِ لِلْأَطْفَالِ. | Il faut réduire le temps d'écran des enfants.
+427 | maison | شَرِيكٌ فِي السَّكَنِ | colocataire | n | B1 | sharīk fī as-sakan | شُرَكَاءُ فِي السَّكَنِ | أَسْكُنُ مَعَ شَرِيكٍ فِي السَّكَنِ. | Je vis avec un colocataire.
+432 | loisirs | كَشَّافٌ | scout | n | B1 | kashshāf | كَشَّافُونَ | أَخِي كَشَّافٌ يُسَاعِدُ النَّاسَ. | Mon frère est scout et aide les gens.
+433 | ecole | تَخَرُّجٌ | obtention du diplôme, fin d'études | n | B1 | takharruj | - | حَضَرْنَا حَفْلَ تَخَرُّجِ أَخِي. | Nous avons assisté à la remise des diplômes de mon frère.
+438 | famille | صَدِيقٌ حَمِيمٌ | ami intime, meilleur ami | n | B1 | ṣadīq ḥamīm | أَصْدِقَاءُ حَمِيمُونَ | هُوَ صَدِيقِي الْحَمِيمُ مُنْذُ الطُّفُولَةِ. | C'est mon ami intime depuis l'enfance.
+453 | medias | بَثٌّ مُبَاشِرٌ | diffusion en direct | n | B1 | bathth mubāshir | - | شَاهَدْنَا الْمُبَارَاةَ فِي بَثٍّ مُبَاشِرٍ. | Nous avons regardé le match en direct.
+454 | arts | حَفْلٌ مُوسِيقِيٌّ | concert | n | B1 | ḥafl mūsīqī | حَفَلَاتٌ مُوسِيقِيَّةٌ | حَضَرْتُ حَفْلًا مُوسِيقِيًّا فِي الْمَدِينَةِ. | J'ai assisté à un concert dans la ville.
+463 | ecole | مُثَقَّفٌ | cultivé, intellectuel | adj | B1 | muthaqqaf | مُثَقَّفَةٌ · مُثَقَّفُونَ | جَدِّي رَجُلٌ مُثَقَّفٌ يُحِبُّ الْكُتُبَ. | Mon grand-père est un homme cultivé qui aime les livres.
+474 | ecole | تَوْجِيهٌ مِهْنِيٌّ | orientation professionnelle | n | B1 | tawjīh mihnī | - | أَحْتَاجُ إِلَى تَوْجِيهٍ مِهْنِيٍّ بَعْدَ الثَّانَوِيَّةِ. | J'ai besoin d'une orientation professionnelle après le lycée.
+480 | langue | عَامِّيَّةٌ | arabe dialectal, dialecte | n | B1 | ʿāmmiyya | - | يَتَكَلَّمُ النَّاسُ بِالْعَامِّيَّةِ فِي الشَّارِعِ. | Les gens parlent le dialecte dans la rue.
+483 | medias | رِسَالَةٌ خَاصَّةٌ | message privé | n | B1 | risāla khāṣṣa | رَسَائِلُ خَاصَّةٌ | أَرْسَلْتُ لَهُ رِسَالَةً خَاصَّةً. | Je lui ai envoyé un message privé.
+519 | voyage | دَرَّاجَةٌ ثُلَاثِيَّةٌ | tricycle | n | B1 | darrāja thulāthiyya | دَرَّاجَاتٌ ثُلَاثِيَّةٌ | رَكِبَ الطِّفْلُ دَرَّاجَةً ثُلَاثِيَّةً. | L'enfant est monté sur un tricycle.
+521 | caractere | سَيِّئُ التَّرْبِيَةِ | mal élevé | adj | B1 | sayyiʾ at-tarbiya | - | الطِّفْلُ سَيِّئُ التَّرْبِيَةِ لَا يَسْمَعُ كَلَامَ أَحَدٍ. | L'enfant mal élevé n'écoute personne.
+359 | societe | حَظْرُ التَّجَوُّلِ | couvre-feu | n | B2 | ḥaẓr at-tajawwul | - | فُرِضَ حَظْرُ التَّجَوُّلِ لَيْلًا. | Un couvre-feu a été imposé la nuit.
+360 | achats | مَصْرُوفُ الْجَيْبِ | argent de poche | n | B2 | maṣrūf al-jayb | - | يُعْطِينِي أَبِي مَصْرُوفَ الْجَيْبِ كُلَّ أُسْبُوعٍ. | Mon père me donne de l'argent de poche chaque semaine.
+364 | caractere | طَائِشٌ | irréfléchi, étourdi | adj | B2 | ṭāʾish | طَائِشَةٌ · طَائِشُونَ | اِتَّخَذَ قَرَارًا طَائِشًا. | Il a pris une décision irréfléchie.
+366 | caractere | لَا مُبَالٍ | insouciant, indifférent | adj | B2 | lā mubāl | لَا مُبَالِيَةٌ · لَا مُبَالُونَ | هُوَ شَابٌّ لَا مُبَالٍ بِدُرُوسِهِ. | C'est un jeune homme indifférent à ses cours.
+370 | caractere | وَقِحٌ | effronté, impudent | adj | B2 | waqiḥ | وَقِحَةٌ · وَقِحُونَ | رَدَّ عَلَيْهِ بِجَوَابٍ وَقِحٍ. | Il lui a répondu avec effronterie.
+373 | sport | نَادِي الشَّبَابِ | club de jeunes | n | B2 | nādī ash-shabāb | نَوَادِي الشَّبَابِ | أَلْعَبُ كُرَةَ الْقَدَمِ فِي نَادِي الشَّبَابِ. | Je joue au football au club des jeunes.
+380 | caractere | مُتَقَلِّبُ الْمِزَاجِ | d'humeur changeante | adj | B2 | mutaqallib al-mizāj | - | الْمُرَاهِقُ مُتَقَلِّبُ الْمِزَاجِ. | L'adolescent a l'humeur changeante.
+455 | emotions | تَقَلُّبُ الْمِزَاجِ | sautes d'humeur | n | B2 | taqallub al-mizāj | - | يَشْكُو مِنْ تَقَلُّبِ الْمِزَاجِ. | Il se plaint de sautes d'humeur.
+384 | caractere | مُتَمَرِّدٌ | rebelle | adj | B2 | mutamarrid | مُتَمَرِّدَةٌ · مُتَمَرِّدُونَ | اِبْنِي مُتَمَرِّدٌ عَلَى كُلِّ شَيْءٍ. | Mon fils se rebelle contre tout.
+394 | verbes | نَشَجَ | sangloter | v | B2 | nashaja | يَنْشِجُ · نَشِيجٌ | نَشَجَتِ الْبِنْتُ بِصَوْتٍ خَافِتٍ. | La fille a sangloté à voix basse.
+396 | verbes-plus | نَاغَى | gazouiller avec (un bébé) | v | B2 | nāghā | يُنَاغِي · مُنَاغَاةٌ | نَاغَتِ الْأُمُّ رَضِيعَهَا. | La mère a gazouillé avec son nourrisson.
+400 | verbes-plus | تَلَوَّى | se tordre, se tortiller | v | B2 | talawwā | يَتَلَوَّى · تَلَوٍّ | تَلَوَّى الطِّفْلُ مِنَ الضَّحِكِ. | L'enfant s'est tordu de rire.
+401 | verbes-plus | تَجَشَّأَ | roter | v | B2 | tajashshaʾa | يَتَجَشَّأُ · تَجَشُّؤٌ | تَجَشَّأَ الرَّضِيعُ بَعْدَ الرَّضَاعَةِ. | Le nourrisson a fait son rot après la tétée.
+418 | societe | ضَغْطُ الْأَقْرَانِ | pression des pairs | n | B2 | ḍaghṭ al-aqrān | - | يَتَأَثَّرُ الْمُرَاهِقُ بِضَغْطِ الْأَقْرَانِ. | L'adolescent subit la pression de ses pairs.
+423 | famille | سِنُّ الرُّشْدِ | âge de la majorité, âge adulte | n | B2 | sinn ar-rushd | - | بَلَغَ الشَّابُّ سِنَّ الرُّشْدِ. | Le jeune homme a atteint l'âge adulte.
+456 | sciences | هُرْمُونٌ | hormone | n | B2 | hurmūn | هُرْمُونَاتٌ | تَتَغَيَّرُ الْهُرْمُونَاتُ فِي سِنِّ الْبُلُوغِ. | Les hormones changent à la puberté.
+458 | emotions | اِحْتِرَامُ الذَّاتِ | estime de soi | n | B2 | iḥtirām adh-dhāt | - | يَحْتَاجُ الطِّفْلُ إِلَى اِحْتِرَامِ الذَّاتِ. | L'enfant a besoin d'estime de soi.
+462 | caractere | مُنْعَزِلٌ | isolé, solitaire | adj | B2 | munʿazil | مُنْعَزِلَةٌ · مُنْعَزِلُونَ | هُوَ شَابٌّ مُنْعَزِلٌ لَا يُحِبُّ الْمُخَالَطَةَ. | C'est un jeune solitaire qui n'aime pas fréquenter les gens.
+473 | ecole | مُتَسَرِّبٌ | élève qui abandonne l'école | n | B2 | mutasarrib | مُتَسَرِّبُونَ | اِرْتَفَعَ عَدَدُ الْمُتَسَرِّبِينَ مِنَ الْمَدَارِسِ. | Le nombre d'élèves qui quittent l'école a augmenté.
+497 | droit | مُخَرِّبٌ | saboteur, vandale | n | B2 | mukharrib | مُخَرِّبُونَ | قَبَضَتِ الشُّرْطَةُ عَلَى الْمُخَرِّبِ. | La police a arrêté le vandale.
+511 | droit | هَارِبٌ | fugitif, fugueur | n | B2 | hārib | هَارِبُونَ | عَادَ الْهَارِبُ إِلَى بَيْتِهِ. | Le fugueur est rentré chez lui.
+513 | loisirs | رَفِيقُ اللَّعِبِ | camarade de jeu | n | B2 | rafīq al-laʿib | رُفَقَاءُ اللَّعِبِ | هُوَ رَفِيقِي فِي اللَّعِبِ مُنْذُ سَنَوَاتٍ. | C'est mon camarade de jeu depuis des années.
+365 | adjectifs | مُتَهَوِّرٌ | téméraire, imprudent | adj | C1 | mutahawwir | مُتَهَوِّرَةٌ · مُتَهَوِّرُونَ | قَادَ السَّائِقُ بِسُرْعَةٍ مُتَهَوِّرَةٍ. | Le conducteur a roulé à une vitesse imprudente.
+477 | histoire | طَقْسُ عُبُورٍ | rite de passage | n | C1 | ṭaqs ʿubūr | طُقُوسُ عُبُورٍ | فِي بَعْضِ الْقَبَائِلِ طَقْسُ عُبُورٍ لِلشَّبَابِ. | Dans certaines tribus, il existe un rite de passage pour les jeunes.
+11574 | liaison | بِنَفْسِي | moi-même, par moi-même | expr | A2 | bi-nafsī | - | كَتَبْتُ الرِّسَالَةَ بِنَفْسِي. | J'ai écrit la lettre moi-même.
+11585 | essentiels | لِمَنْ | à qui ? | expr | A2 | li-man | - | لِمَنْ هٰذَا الْكِتَابُ؟ | À qui est ce livre ?
+11587 | liaison | كَمْ مَرَّةً | combien de fois, à quelle fréquence | expr | A2 | kam marra | - | كَمْ مَرَّةً تَزُورُ جَدَّكَ فِي الشَّهْرِ؟ | Combien de fois par mois rends-tu visite à ton grand-père ?
+11588 | essentiels | كَمِ الْمَسَافَةُ | quelle est la distance ? | expr | A2 | kami l-masāfa | - | كَمِ الْمَسَافَةُ بَيْنَ الْبَيْتِ وَالْمَدْرَسَةِ؟ | Quelle distance y a-t-il entre la maison et l'école ?
+11586 | essentiels | كَمْ مِنَ الْوَقْتِ | combien de temps | expr | A1 | kam mina l-waqt | - | كَمْ مِنَ الْوَقْتِ يَلْزَمُكَ لِلْوُصُولِ؟ | Combien de temps te faut-il pour arriver ?
+11622 | nombres | عَدَدٌ كَبِيرٌ | grand nombre | n | B1 | ʿadad kabīr | - | حَضَرَ عَدَدٌ كَبِيرٌ مِنَ النَّاسِ. | Un grand nombre de gens sont venus.
+11623 | nombres | عَدَدٌ مُتَزَايِدٌ | nombre croissant | n | B2 | ʿadad mutazāyid | - | هُنَاكَ عَدَدٌ مُتَزَايِدٌ مِنَ الطُّلَّابِ فِي الْجَامِعَةِ. | Il y a un nombre croissant d'étudiants à l'université.
+11621 | nombres | قَدْرٌ كَبِيرٌ | grande quantité, grande part | n | B2 | qadr kabīr | - | يَحْتَاجُ الْعَمَلُ إِلَى قَدْرٍ كَبِيرٍ مِنَ الصَّبْرِ. | Ce travail demande beaucoup de patience.
+11601 | liaison | وَلَا | ni, et non plus | conj | B1 | wa-lā | - | لَا أُحِبُّ الْكَسَلَ وَلَا الْغِشَّ. | Je n'aime ni la paresse ni la tricherie.
+11600 | liaison | بَعْضُهُمْ بَعْضًا | les uns les autres (eux) | expr | B1 | baʿḍuhum baʿḍan | - | يُسَاعِدُ النَّاسُ بَعْضُهُمْ بَعْضًا. | Les gens s'entraident les uns les autres.
+522 | presentation | اِسْمِي | mon nom est, je m'appelle | expr | A1 | ismī | - | اِسْمِي يُوسُفُ وَأَنَا مِنَ الْمَغْرِبِ. | Je m'appelle Youssef et je viens du Maroc.
+526 | caractere | وَدُودٌ | amical, affectueux | adj | A1 | wadūd | وَدُودٌ · وَدُودُونَ | جَارَتُنَا سَيِّدَةٌ وَدُودٌ. | Notre voisine est une dame affectueuse.
+622 | adjectifs | وَسِيمٌ | beau (de visage) | adj | B1 | wasīm | وَسِيمَةٌ · وُسَمَاءُ | هُوَ شَابٌّ وَسِيمٌ وَمُهَذَّبٌ. | C'est un jeune homme beau et poli.
+166 | maison | مِنْدِيلٌ مُبَلَّلٌ | lingette humide | n | A2 | mindīl muballal | مَنَادِيلُ مُبَلَّلَةٌ | مَسَحَتِ الْأُمُّ وَجْهَ طِفْلِهَا بِمِنْدِيلٍ مُبَلَّلٍ. | La mère a essuyé le visage de son enfant avec une lingette humide.
+514 | ecole | تِلْمِيذَةٌ | écolière, élève (fille) | n | A1 | tilmīdha | تِلْمِيذَاتٌ | التِّلْمِيذَةُ تَكْتُبُ الدَّرْسَ. | L'écolière écrit la leçon.
+597 | adjectifs | طَلِيقُ اللِّسَانِ | qui parle couramment, éloquent | adj | B1 | ṭalīq al-lisān | - | هُوَ طَلِيقُ اللِّسَانِ فِي الْعَرَبِيَّةِ. | Il parle couramment l'arabe.
+634 | langue | حَدِيثٌ عَابِرٌ | conversation anodine, banalités | n | B2 | ḥadīth ʿābir | - | تَبَادَلْنَا حَدِيثًا عَابِرًا عَنِ الطَّقْسِ. | Nous avons échangé quelques banalités sur le temps.
+636 | presentation | اِنْطِبَاعٌ أَوَّلُ | première impression | n | B1 | inṭibāʿ awwal | - | الِانْطِبَاعُ الْأَوَّلُ مُهِمٌّ فِي الْمُقَابَلَةِ. | La première impression compte dans un entretien.
+637 | expressions | تَرَكَ اِنْطِبَاعًا حَسَنًا | faire bonne impression | expr | B1 | taraka inṭibāʿan ḥasanan | - | تَرَكَ الْمُوَظَّفُ اِنْطِبَاعًا حَسَنًا فِي الْمُقَابَلَةِ. | L'employé a fait bonne impression à l'entretien.
+638 | presentation | آدَابٌ | bonnes manières, convenances | n | A2 | ādāb | - | مِنْ آدَابِ الْمَائِدَةِ أَنْ نَبْدَأَ بِاسْمِ اللّٰهِ. | Parmi les bonnes manières à table : commencer au nom de Dieu.
+626 | adjectifs | كَهْلٌ | d'âge mûr, quadragénaire ou plus | adj | B1 | kahl | كَهْلَةٌ · كُهُولٌ | جَلَسَ رَجُلٌ كَهْلٌ عَلَى الْمَقْعَدِ. | Un homme d'âge mûr s'est assis sur le banc.
+350 | expressions | الْكَلِمَةُ الْأَخِيرَةُ | le dernier mot | n | B2 | al-kalima al-akhīra | - | فِي الْبَيْتِ تَكُونُ لِلْأُمِّ الْكَلِمَةُ الْأَخِيرَةُ. | À la maison, c'est la mère qui a le dernier mot.
+231 | travail | أَوْلَوِيَّةٌ | priorité | n | C1 | awlawiyya | أَوْلَوِيَّاتٌ | لِلدِّرَاسَةِ الْأَوْلَوِيَّةُ عِنْدِي. | Les études sont ma priorité.
+229 | verbes-plus | أَلَحَّ | insister (auprès de), importuner | v | B2 | alaḥḥa | يُلِحُّ · إِلْحَاحٌ | أَلَحَّ الطِّفْلُ عَلَى أُمِّهِ لِتَشْتَرِيَ لَهُ لُعْبَةً. | L'enfant a insisté auprès de sa mère pour qu'elle lui achète un jouet.
+404 | ecole | حَيَاةٌ جَامِعِيَّةٌ | vie étudiante | n | B1 | ḥayāh jāmiʿiyya | - | أَحْبَبْتُ الْحَيَاةَ الْجَامِعِيَّةَ. | J'ai aimé la vie étudiante.
+405 | travail | أَوَّلُ وَظِيفَةٍ | premier emploi | n | B1 | awwal waẓīfa | - | حَصَلْتُ عَلَى أَوَّلِ وَظِيفَةٍ فِي حَيَاتِي. | J'ai obtenu le premier emploi de ma vie.
+435 | voyage | دَرْسُ قِيَادَةٍ | leçon de conduite | n | A2 | dars qiyāda | دُرُوسُ قِيَادَةٍ | لَدَيَّ دَرْسُ قِيَادَةٍ غَدًا. | J'ai une leçon de conduite demain.
+440 | emotions | خَيْبَةُ أَمَلٍ | déception | n | B2 | khaybat amal | - | أَصَابَتْهُ خَيْبَةُ أَمَلٍ كَبِيرَةٌ. | Il a ressenti une grande déception.
+441 | famille | رِعَايَةُ الْأَطْفَالِ | garde d'enfants | n | A2 | riʿāyat al-aṭfāl | - | تَعْمَلُ جَارَتُنَا فِي رِعَايَةِ الْأَطْفَالِ. | Notre voisine travaille dans la garde d'enfants.
+442 | loisirs | مُلْتَقًى | lieu de rencontre | n | B2 | multaqā | مُلْتَقَيَاتٌ | الْمَقْهَى مُلْتَقَى الشَّبَابِ. | Le café est le lieu de rencontre des jeunes.
+490 | pensee | مِثَالٌ أَعْلَى | modèle, idéal à imiter | n | B2 | mithāl aʿlā | - | أَبِي هُوَ مِثَالِي الْأَعْلَى. | Mon père est mon modèle.
+494 | droit | سِنٌّ قَانُونِيَّةٌ | âge légal | n | B2 | sinn qānūniyya | - | بَلَغَ السِّنَّ الْقَانُونِيَّةَ لِلْعَمَلِ. | Il a atteint l'âge légal pour travailler.
+506 | adjectifs | مُرِيبٌ | louche, suspect | adj | B2 | murīb | مُرِيبَةٌ · مُرِيبُونَ | رَأَيْتُ رَجُلًا مُرِيبًا قُرْبَ الْبَيْتِ. | J'ai vu un homme louche près de la maison.
+510 | adjectifs | صَغِيرُ الْحَجْمِ | de petit format, de poche | adj | B2 | ṣaghīr al-ḥajm | - | هٰذَا قَامُوسٌ صَغِيرُ الْحَجْمِ. | C'est un dictionnaire de petit format.
++ | famille | نَسِيبٌ | parent par alliance | n | B2 | nasīb | نُسَبَاءُ | زَارَنَا نَسِيبُنَا مِنَ الْقَرْيَةِ. | Notre parent par alliance nous a rendu visite depuis le village.
++ | fetes | خَاطِبَةٌ | marieuse (femme qui cherche une épouse pour un homme) | n | C1 | khāṭiba | خَوَاطِبُ | ذَهَبَتِ الْخَاطِبَةُ إِلَى بَيْتِ الْفَتَاةِ. | La marieuse est allée chez la jeune fille.
++ | famille | حِدَادٌ | deuil | n | C1 | ḥidād | - | لَبِسَتِ الْأَرْمَلَةُ ثِيَابَ الْحِدَادِ. | La veuve a porté des vêtements de deuil.
++ | metiers | قَابِلَةٌ | sage-femme | n | B1 | qābila | قَوَابِلُ | سَاعَدَتِ الْقَابِلَةُ الْأُمَّ عِنْدَ الْوِلَادَةِ. | La sage-femme a aidé la mère pendant l'accouchement.
++ | famille | فِطَامٌ | sevrage | n | C1 | fiṭām | - | بَدَأَ الْفِطَامُ بَعْدَ عَامَيْنِ. | Le sevrage a commencé après deux ans.
++ | famille | غُلَامٌ | garçon, jeune garçon | n | B1 | ghulām | غِلْمَانٌ | نَادَى الرَّجُلُ الْغُلَامَ بِاسْمِهِ. | L'homme a appelé le garçon par son nom.
++ | famille | صَبِيٌّ | garçon (petit), gamin | n | B1 | ṣabiyy | صِبْيَةٌ · صِبْيَانٌ | لَعِبَ الصَّبِيُّ فِي الْحَارَةِ. | Le garçon a joué dans le quartier.
++ | famille | فَتًى | adolescent, jeune homme | n | B1 | fatā | فِتْيَانٌ | فَتًى شُجَاعٌ أَنْقَذَ الطِّفْلَ مِنَ الْغَرَقِ. | Un jeune homme courageux a sauvé l'enfant de la noyade.
++ | famille | شَابَّةٌ | jeune femme | n | A2 | shābba | شَابَّاتٌ | الشَّابَّةُ تَدْرُسُ الطِّبَّ. | La jeune femme étudie la médecine.
++ | famille | يَتِيمَةٌ | orpheline | n | B1 | yatīma | يَتِيمَاتٌ | رَعَتِ الْجَارَةُ الْيَتِيمَةَ. | La voisine a pris soin de l'orpheline.
++ | adjectifs | مُسِنٌّ | âgé, vieillard | adj | B1 | musinn | مُسِنَّةٌ · مُسِنُّونَ | سَاعَدْتُ رَجُلًا مُسِنًّا عَلَى عُبُورِ الشَّارِعِ. | J'ai aidé un vieil homme à traverser la rue.
++ | caractere | وَقُورٌ | digne, posé | adj | B2 | waqūr | - | جَدِّي رَجُلٌ وَقُورٌ يَحْتَرِمُهُ الْجَمِيعُ. | Mon grand-père est un homme digne que tout le monde respecte.
++ | famille | وَارِثٌ | héritier | n | B2 | wārith | وَرَثَةٌ | لَيْسَ لِلْمَيِّتِ وَارِثٌ إِلَّا اِبْنُهُ. | Le défunt n'a pas d'autre héritier que son fils.
++ | droit | قَاصِرٌ | mineur (juridique) | n | C1 | qāṣir | قُصَّرٌ | لَا يَجُوزُ تَزْوِيجُ الْقَاصِرِ. | Il n'est pas permis de marier un mineur.
+535 | caractere | أَنَانِيٌّ | égoïste | adj | B1 | anānī | أَنَانِيَّةٌ · أَنَانِيُّونَ | لَا تَكُنْ أَنَانِيًّا مَعَ إِخْوَتِكَ. | Ne sois pas égoïste avec tes frères et sœurs.
+537 | caractere | مَوْثُوقٌ | fiable, digne de confiance | adj | B1 | mawthūq | مَوْثُوقَةٌ · مَوْثُوقُونَ | عَلِيٌّ صَدِيقٌ مَوْثُوقٌ. | Ali est un ami fiable.
+538 | presentation | مَسْقِطُ الرَّأْسِ | lieu de naissance, ville natale | n | B1 | masqiṭ ar-raʾs | - | مَسْقِطُ رَأْسِي قَرْيَةٌ صَغِيرَةٌ. | Mon lieu de naissance est un petit village.
+541 | langue | طَلَاقَةٌ | aisance (à parler), fluidité | n | B1 | ṭalāqa | - | يَتَكَلَّمُ الْعَرَبِيَّةَ بِطَلَاقَةٍ. | Il parle l'arabe avec aisance.
+542 | langue | ثُنَائِيُّ اللُّغَةِ | bilingue | adj | B1 | thunāʾī al-lugha | ثُنَائِيَّةُ اللُّغَةِ · ثُنَائِيُّو اللُّغَةِ | هُوَ طِفْلٌ ثُنَائِيُّ اللُّغَةِ. | C'est un enfant bilingue.
+543 | langue | نَاطِقٌ أَصْلِيٌّ | locuteur natif | n | B1 | nāṭiq aṣlī | نَاطِقُونَ أَصْلِيُّونَ | تَعَلَّمْتُ الْعَرَبِيَّةَ مِنْ نَاطِقٍ أَصْلِيٍّ. | J'ai appris l'arabe auprès d'un locuteur natif.
+546 | emotions | شَغُوفٌ | passionné, avide (de) | adj | B1 | shaghūf | شَغُوفَةٌ · شَغُوفُونَ | هُوَ شَغُوفٌ بِالْقِرَاءَةِ. | Il est passionné de lecture.
+574 | ecole | جِهَازُ عَرْضٍ | vidéoprojecteur | n | B1 | jihāz ʿarḍ | أَجْهِزَةُ عَرْضٍ | وَصَلَ الْمُعَلِّمُ جِهَازَ الْعَرْضِ بِالْحَاسُوبِ. | L'enseignant a branché le vidéoprojecteur à l'ordinateur.
+583 | langue | تَوَاصُلٌ بَصَرِيٌّ | contact visuel | n | B1 | tawāṣul baṣarī | - | التَّوَاصُلُ الْبَصَرِيُّ مُهِمٌّ فِي الْحَدِيثِ. | Le contact visuel est important dans la conversation.
+594 | caractere | طُمُوحٌ | ambition | n | B1 | ṭumūḥ | - | لِلشَّابِّ طُمُوحٌ كَبِيرٌ. | Le jeune homme a une grande ambition.
+596 | adjectifs | ذُو خِبْرَةٍ | expérimenté | adj | B1 | dhū khibra | ذَاتُ خِبْرَةٍ · ذَوُو خِبْرَةٍ | هُوَ طَبِيبٌ ذُو خِبْرَةٍ. | C'est un médecin expérimenté.
+598 | langue | لُغَةٌ أُمٌّ | langue maternelle | n | B1 | lugha umm | - | الْعَرَبِيَّةُ لُغَتِي الْأُمُّ. | L'arabe est ma langue maternelle.
+620 | corps | نَمَشٌ | taches de rousseur | n | B1 | namash | - | عَلَى وَجْهِهَا نَمَشٌ خَفِيفٌ. | Elle a de légères taches de rousseur sur le visage.
+632 | presentation | مُصَافَحَةٌ | poignée de main | n | B1 | muṣāfaḥa | مُصَافَحَاتٌ | تَبَادَلَ الرَّجُلَانِ الْمُصَافَحَةَ عِنْدَ اللِّقَاءِ. | Les deux hommes se sont serré la main en se retrouvant.
+666 | expressions | فِي خِدْمَتِكَ | à votre service | expr | B1 | fī khidmatik | - | أَنَا فِي خِدْمَتِكَ دَائِمًا. | Je suis toujours à votre service.
+668 | langue | لُكْنَةٌ | accent (étranger), défaut de prononciation | n | B1 | lukna | - | فِي كَلَامِهِ لُكْنَةٌ أَجْنَبِيَّةٌ. | Il y a un accent étranger dans sa façon de parler.
+549 | caractere | فُكَاهِيٌّ | drôle, humoristique | adj | B2 | fukāhī | فُكَاهِيَّةٌ · فُكَاهِيُّونَ | هُوَ كَاتِبٌ فُكَاهِيٌّ. | C'est un écrivain humoristique.
+550 | caractere | ثَرْثَارٌ | bavard | adj | B2 | tharthār | ثَرْثَارَةٌ · ثَرْثَارُونَ | جَارِي ثَرْثَارٌ لَا يَسْكُتُ. | Mon voisin est bavard et ne se tait jamais.
+551 | caractere | طَيِّبُ الْقَلْبِ | au grand cœur, bon | adj | B2 | ṭayyib al-qalb | طَيِّبُو الْقَلْبِ | جَدِّي طَيِّبُ الْقَلْبِ. | Mon grand-père a bon cœur.
+553 | caractere | دُعَابَةٌ | humour, plaisanterie | n | B2 | duʿāba | - | تُعْجِبُنِي دُعَابَةُ جَدِّي وَضَحِكُهُ الْجَمِيلُ. | J'aime l'humour de mon grand-père et son beau rire.
+578 | pensee | عَصْفٌ ذِهْنِيٌّ | remue-méninges | n | B2 | ʿaṣf dhihnī | - | بَدَأَ الْفَرِيقُ بِجَلْسَةِ عَصْفٍ ذِهْنِيٍّ. | L'équipe a commencé par une séance de remue-méninges.
+581 | caractere | وَاسِعُ الْخَيَالِ | imaginatif | adj | B2 | wāsiʿ al-khayāl | وَاسِعُو الْخَيَالِ | الطِّفْلُ وَاسِعُ الْخَيَالِ. | L'enfant a une grande imagination.
+584 | corps | وَضْعِيَّةٌ | posture, position | n | B2 | waḍʿiyya | وَضْعِيَّاتٌ | اِجْلِسْ فِي وَضْعِيَّةٍ مُرِيحَةٍ. | Assieds-toi dans une position confortable.
+587 | presentation | فِئَةٌ عُمْرِيَّةٌ | tranche d'âge | n | B2 | fiʾa ʿumriyya | فِئَاتٌ عُمْرِيَّةٌ | هٰذَا الْكِتَابُ لِلْفِئَةِ الْعُمْرِيَّةِ الصَّغِيرَةِ. | Ce livre s'adresse à la tranche d'âge des petits.
+591 | presentation | حَالَةٌ اِجْتِمَاعِيَّةٌ | situation de famille | n | B2 | ḥāla ijtimāʿiyya | - | مَا حَالَتُكَ الِاجْتِمَاعِيَّةُ؟ | Quelle est ta situation familiale ?
+595 | caractere | مَوْهُوبٌ | doué, talentueux | adj | B2 | mawhūb | مَوْهُوبَةٌ · مَوْهُوبُونَ | هِيَ طِفْلَةٌ مَوْهُوبَةٌ فِي الرَّسْمِ. | C'est une enfant douée pour le dessin.
+600 | langue | خَطَابَةٌ | art oratoire, prise de parole en public | n | B2 | khaṭāba | - | أَحْضُرُ دَوْرَةً فِي فَنِّ الْخَطَابَةِ. | Je suis une formation à l'art oratoire.
+601 | emotions | رَهْبَةُ الْمَسْرَحِ | trac | n | B2 | rahbat al-masraḥ | - | أَصَابَتْهُ رَهْبَةُ الْمَسْرَحِ. | Il a été pris de trac.
+621 | corps | غَمَّازَةٌ | fossette | n | B2 | ghammāza | غَمَّازَاتٌ | لِلطِّفْلَةِ غَمَّازَتَانِ جَمِيلَتَانِ. | La petite fille a de jolies fossettes.
+667 | expressions | تَحْتَ تَصَرُّفِكَ | à votre disposition | expr | B2 | taḥta taṣarrufik | - | الْكُتُبُ تَحْتَ تَصَرُّفِكَ. | Les livres sont à ta disposition.
+556 | caractere | عِصَامِيٌّ | qui s'est fait tout seul (self-made-man) | adj | C1 | ʿiṣāmī | عِصَامِيَّةٌ · عِصَامِيُّونَ | كَانَ رَجُلًا عِصَامِيًّا بَنَى ثَرْوَتَهُ بِنَفْسِهِ. | C'était un homme qui s'est fait tout seul et a bâti sa fortune par lui-même.
+568 | adjectifs | مُتَعَدِّدُ الْمَهَارَاتِ | polyvalent | adj | C1 | mutaʿaddid al-mahārāt | - | هُوَ مُوَظَّفٌ مُتَعَدِّدُ الْمَهَارَاتِ. | C'est un employé polyvalent.
+639 | caractere | لَبَاقَةٌ | tact, savoir-vivre | n | C1 | labāqa | - | تَحَدَّثَ بِلَبَاقَةٍ مَعَ الضُّيُوفِ. | Il a parlé avec tact aux invités.
+570 | adjectifs | غَرِيبُ الْأَطْوَارِ | excentrique | adj | C2 | gharīb al-aṭwār | غَرِيبُو الْأَطْوَارِ | كَانَ الْعَالِمُ غَرِيبَ الْأَطْوَارِ. | Le savant était excentrique.
+530 | expressions | قَضَى وَقْتًا | passer du temps | expr | A2 | qaḍā waqtan | - | أَقْضِي وَقْتًا جَمِيلًا مَعَ عَائِلَتِي. | Je passe un bon moment avec ma famille.
+11597 | liaison | الْأَفْضَلُ أَنْ | il vaut mieux que, mieux vaut | expr | B1 | al-afḍal an | - | الْأَفْضَلُ أَنْ تَنَامَ مُبَكِّرًا. | Il vaut mieux que tu te couches tôt.
+11608 | liaison | إِلَى هٰذَا الْحَدِّ | à ce point, tellement | expr | B1 | ilā hādhā al-ḥadd | - | لَمْ أَتَوَقَّعْ أَنْ يَغْضَبَ إِلَى هٰذَا الْحَدِّ. | Je ne m'attendais pas à ce qu'il se fâche à ce point.
+11609 | liaison | مُنْذُ ذٰلِكَ الْحِينِ | depuis lors, depuis ce moment | expr | B1 | mundhu dhālika l-ḥīn | - | لَمْ أَرَهُ مُنْذُ ذٰلِكَ الْحِينِ. | Je ne l'ai pas revu depuis lors.
+11606 | expressions | يَا إِلٰهِي | mon Dieu ! | expr | A2 | yā ilāhī | - | يَا إِلٰهِي! نَسِيتُ الْمِفْتَاحَ. | Mon Dieu ! J'ai oublié la clé.
+607 | expressions | أَرَاكَ لَاحِقًا | à plus tard | expr | A1 | arāk lāḥiqan | - | إِلَى اللِّقَاءِ، أَرَاكَ لَاحِقًا. | Au revoir, à plus tard.
+631 | expressions | كَيْفَ تُكْتَبُ هٰذِهِ الْكَلِمَةُ | comment s'écrit ce mot ? | expr | A1 | kayfa tuktab hādhihi al-kalima | - | كَيْفَ تُكْتَبُ هٰذِهِ الْكَلِمَةُ؟ | Comment s'écrit ce mot ?
+653 | expressions | هَا هُوَ ذَا | le voici, et voilà | expr | B1 | hā huwa dhā | - | اُنْظُرْ، هَا هُوَ ذَا يَصِلُ. | Regarde, le voici qui arrive.
+660 | expressions | كَيْفَ الْحَالُ | comment ça va ? | expr | A2 | kayfa al-ḥāl | - | كَيْفَ الْحَالُ يَا صَدِيقِي؟ | Comment ça va, mon ami ?
+664 | expressions | دُمْتَ بِخَيْرٍ | reste en bonne santé, bonne continuation | expr | B1 | dumta bi-khayr | - | شُكْرًا لَكَ، دُمْتَ بِخَيْرٍ. | Merci à toi, bonne continuation.
+554 | caractere | وَاثِقٌ مِنْ نَفْسِهِ | sûr de soi | adj | B2 | wāthiq min nafsih | - | هُوَ وَاثِقٌ مِنْ نَفْسِهِ أَمَامَ الْجُمْهُورِ. | Il est sûr de lui devant le public.
+599 | expressions | دَخَلَ فِي صُلْبِ الْمَوْضُوعِ | en venir au fait | expr | B2 | dakhala fī ṣulb al-mawḍūʿ | - | اُدْخُلْ فِي صُلْبِ الْمَوْضُوعِ مُبَاشَرَةً. | Va droit au but.
+604 | langue | الْأَحْرُفُ الْأُولَى | initiales | n | A2 | al-aḥruf al-ūlā | - | كَتَبَ الْأَحْرُفَ الْأُولَى مِنِ اسْمِهِ. | Il a écrit les initiales de son nom.
+630 | langue | أَحْرُفٌ كَبِيرَةٌ | majuscules | n | A2 | aḥruf kabīra | - | اُكْتُبِ اسْمَكَ بِأَحْرُفٍ كَبِيرَةٍ. | Écris ton nom en majuscules.
+527 | caractere | نَزِيهٌ | intègre, honnête | adj | B1 | nazīh | نَزِيهَةٌ · نُزَهَاءُ | الْقَاضِي رَجُلٌ نَزِيهٌ لَا يَقْبَلُ الرِّشْوَةَ. | Le juge est un homme intègre qui n'accepte pas de pot-de-vin.
+65 | famille | زِيَارَةُ الْأَقَارِبِ | visite aux proches | n | A2 | ziyārat al-aqārib | - | نَقُومُ بِزِيَارَةِ الْأَقَارِبِ فِي الْعِيدِ. | Nous rendons visite à nos proches pour la fête.
+70 | famille | أُسْرَةٌ كَثِيرَةُ الْأَفْرَادِ | famille nombreuse | n | B1 | usra kathīrat al-afrād | - | نَحْنُ أُسْرَةٌ كَثِيرَةُ الْأَفْرَادِ. | Nous sommes une famille nombreuse.
+88 | maison | سَرِيرُ الطِّفْلِ | lit de bébé | n | B1 | sarīr aṭ-ṭifl | أَسِرَّةُ الْأَطْفَالِ | نَامَ الرَّضِيعُ فِي سَرِيرِهِ. | Le nourrisson s'est endormi dans son lit.
+156 | famille | جِهَازُ مُرَاقَبَةِ الطِّفْلِ | babyphone | n | B1 | jihāz murāqabat aṭ-ṭifl | - | وَضَعَتِ الْأُمُّ جِهَازَ مُرَاقَبَةِ الطِّفْلِ بِجَانِبِهَا. | La mère a posé le babyphone près d'elle.
+181 | famille | قَرِيبٌ بَعِيدٌ | parent éloigné | n | B1 | qarīb baʿīd | أَقَارِبُ بُعَدَاءُ | هُوَ قَرِيبٌ بَعِيدٌ لَنَا. | C'est un parent éloigné de notre famille.
+63 | famille | تَرْبِيَةُ الْأَبْنَاءِ | éducation des enfants | n | B2 | tarbiyat al-abnāʾ | - | تَرْبِيَةُ الْأَبْنَاءِ مَسْؤُولِيَّةٌ كَبِيرَةٌ. | Éduquer ses enfants est une grande responsabilité.
+162 | fetes | بِطَاقَةُ تَعْزِيَةٍ | carte de condoléances | n | B2 | biṭāqat taʿziya | بِطَاقَاتُ تَعْزِيَةٍ | أَرْسَلْنَا بِطَاقَةَ تَعْزِيَةٍ لِلْأُسْرَةِ. | Nous avons envoyé une carte de condoléances à la famille.
+104 | famille | إِرْثٌ عَائِلِيٌّ | héritage familial, objet de famille | n | C1 | irth ʿāʾilī | - | هٰذَا السَّيْفُ إِرْثٌ عَائِلِيٌّ. | Ce sabre est un héritage de famille.
+110 | famille | غَيْرَةٌ بَيْنَ الْإِخْوَةِ | jalousie entre frères et sœurs | n | C1 | ghayra bayna al-ikhwa | - | تَظْهَرُ الْغَيْرَةُ بَيْنَ الْإِخْوَةِ عِنْدَ وِلَادَةِ طِفْلٍ جَدِيدٍ. | La jalousie entre frères et sœurs apparaît à la naissance d'un nouvel enfant.
+154 | religion | مَحْرَمٌ | mahram (proche parent avec qui le mariage est interdit) | n | C2 | maḥram | مَحَارِمُ | سَافَرَتِ الْمَرْأَةُ مَعَ مَحْرَمٍ لَهَا. | La femme a voyagé avec un de ses mahrams.
+223 | fetes | طَلَبُ الزَّوَاجِ | demande en mariage | n | B1 | ṭalab az-zawāj | - | قَدَّمَ طَلَبَ الزَّوَاجِ إِلَى أَهْلِهَا. | Il a présenté la demande en mariage à sa famille.
+269 | emotions | الْحُبُّ الْأَوَّلُ | premier amour | n | B1 | al-ḥubb al-awwal | - | لَا يُنْسَى الْحُبُّ الْأَوَّلُ. | On n'oublie pas le premier amour.
+284 | famille | زَوَاجٌ عَنْ حُبٍّ | mariage d'amour | n | C1 | zawāj ʿan ḥubb | - | كَانَ زَوَاجُهُمَا زَوَاجًا عَنْ حُبٍّ. | Leur mariage était un mariage d'amour.
+315 | famille | الزَّوَاجُ الْأُحَادِيُّ | monogamie | n | C1 | az-zawāj al-uḥādī | - | يَقُومُ الزَّوَاجُ الْأُحَادِيُّ عَلَى زَوْجَةٍ وَاحِدَةٍ. | La monogamie repose sur une seule épouse.
++ | famille | تَعَدُّدُ الزَّوْجَاتِ | polygamie | n | C1 | taʿaddud az-zawjāt | - | يُنَظِّمُ الْقَانُونُ تَعَدُّدَ الزَّوْجَاتِ. | La loi encadre la polygamie.
+372 | ecole | سَاحَةُ الْمَدْرَسَةِ | cour de récréation | n | A2 | sāḥat al-madrasa | - | يَلْعَبُ الْأَوْلَادُ فِي سَاحَةِ الْمَدْرَسَةِ. | Les garçons jouent dans la cour de l'école.
+398 | corps | مَشَى عَلَى أَطْرَافِ أَصَابِعِهِ | marcher sur la pointe des pieds | expr | B1 | mashā ʿalā aṭrāf aṣābiʿih | - | مَشَى الْوَلَدُ عَلَى أَطْرَافِ أَصَابِعِهِ حَتَّى لَا يُوقِظَ أُمَّهُ. | Le garçon a marché sur la pointe des pieds pour ne pas réveiller sa mère.
+468 | voyage | سَائِقٌ مُتَدَرِّبٌ | apprenti conducteur | n | B2 | sāʾiq mutadarrib | سَائِقُونَ مُتَدَرِّبُونَ | يَقُودُ السَّائِقُ الْمُتَدَرِّبُ بِبُطْءٍ. | L'apprenti conducteur roule lentement.
+375 | ecole | طَالِبُ السَّنَةِ الْأُولَى | étudiant de première année | n | B2 | ṭālib as-sana al-ūlā | طُلَّابُ السَّنَةِ الْأُولَى | أَنَا طَالِبُ السَّنَةِ الْأُولَى فِي الْجَامِعَةِ. | Je suis étudiant de première année à l'université.
+6 | famille | بِنْتُ عَمٍّ | cousine (fille de l'oncle paternel) | n | A1 | bint ʿamm | بَنَاتُ عَمٍّ | بِنْتُ عَمِّي تَسْكُنُ فِي بَارِيسَ. | Ma cousine habite à Paris.
+6 | famille | بِنْتُ خَالَةٍ | cousine (fille de la tante maternelle) | n | A1 | bint khāla | بَنَاتُ خَالَةٍ | بِنْتُ خَالَتِي طَبِيبَةٌ. | Ma cousine maternelle est médecin.
+7 | famille | اِبْنُ الْأُخْتِ | neveu (fils de la sœur) | n | A2 | ibn al-ukht | أَبْنَاءُ الْأُخْتِ | اِبْنُ أُخْتِي يُحِبُّ كُرَةَ الْقَدَمِ. | Le fils de ma sœur aime le football.
++ | famille | طِفْلَةٌ | petite fille, enfant (fille) | n | A1 | ṭifla | طِفْلَاتٌ | الطِّفْلَةُ تَرْسُمُ زَهْرَةً. | La petite fille dessine une fleur.
++ | famille | أُخُوَّةٌ | fraternité | n | B2 | ukhuwwa | - | تَجْمَعُ الْأُخُوَّةُ بَيْنَ الْمُسْلِمِينَ. | La fraternité unit les musulmans.
++ | famille | بَارٌّ | pieux envers ses parents, respectueux | adj | B2 | bārr | بَارَّةٌ · بَرَرَةٌ | هُوَ اِبْنٌ بَارٌّ بِوَالِدَيْهِ. | C'est un fils respectueux envers ses parents.
++ | famille | عُقُوقٌ | désobéissance et ingratitude envers ses parents | n | C1 | ʿuqūq | - | عُقُوقُ الْوَالِدَيْنِ مِنَ الْكَبَائِرِ. | Désobéir à ses parents fait partie des grands péchés.
++ | caractere | مُدَلَّلٌ | gâté, chouchouté | adj | B2 | mudallal | مُدَلَّلَةٌ · مُدَلَّلُونَ | هُوَ اِبْنُ الْأُسْرَةِ الْمُدَلَّلُ. | C'est l'enfant chouchouté de la famille.
++ | ecole | وَلِيُّ الْأَمْرِ | tuteur légal, responsable de l'élève | n | B2 | waliyy al-amr | أَوْلِيَاءُ الْأُمُورِ | حَضَرَ وَلِيُّ الْأَمْرِ إِلَى الْمَدْرَسَةِ. | Le parent de l'élève est venu à l'école.
++ | famille | فَقِيدٌ | défunt (que l'on regrette) | n | C1 | faqīd | فُقَدَاءُ | حَزِنَ النَّاسُ عَلَى فَقِيدِ الْأُسْرَةِ. | Les gens ont pleuré le défunt de la famille.
++ | famille | سِبْطٌ | petit-fils (fils de la fille) | n | C2 | sibṭ | أَسْبَاطٌ | هٰذَا الْوَلَدُ سِبْطُ الشَّيْخِ، فَأُمُّهُ اِبْنَتُهُ. | Ce garçon est le petit-fils du cheikh : sa mère est sa fille.
+44 | famille | وَضَعَتْ حَمْلَهَا | accoucher, mettre au monde (elle) | expr | B1 | waḍaʿat ḥamlahā | - | وَضَعَتِ الْمَرْأَةُ حَمْلَهَا فِي الْمُسْتَشْفَى. | La femme a accouché à l'hôpital.
+545 | presentation | اِسْمُ الْأَبِ | prénom du père (deuxième nom) | n | B1 | ism al-ab | - | اُكْتُبِ اسْمَكَ وَاسْمَ الْأَبِ. | Écris ton nom et le prénom de ton père.
+11578 | liaison | نَفْسُهُ | lui-même (renforcement) | pron | B1 | nafsuh | - | جَاءَ الْمُدِيرُ نَفْسُهُ لِيَسْتَقْبِلَنَا. | Le directeur lui-même est venu nous accueillir.
+193 | famille | صَدِيقَةٌ | amie | n | A1 | ṣadīqa | صَدِيقَاتٌ | صَدِيقَتِي تَسْكُنُ بِجَانِبِ الْمَدْرَسَةِ. | Mon amie habite près de l'école.
++ | famille | جَارَةٌ | voisine | n | A1 | jāra | جَارَاتٌ | جَارَتُنَا تَزُورُنَا كُلَّ يَوْمِ جُمُعَةٍ. | Notre voisine nous rend visite chaque vendredi.
++ | emotions | مَوَدَّةٌ | affection, amitié tendre | n | B2 | mawadda | - | بَيْنَ الزَّوْجَيْنِ مَوَدَّةٌ وَرَحْمَةٌ. | Il y a entre les époux de l'affection et de la compassion.
++ | fetes | زَغْرُودَةٌ | youyou (cri de joie des femmes) | n | B2 | zaghrūda | زَغَارِيدُ | أَطْلَقَتِ النِّسَاءُ الزَّغَارِيدَ فِي الْعُرْسِ. | Les femmes ont poussé des youyous pendant la noce.
++ | fetes | زَفَّ | conduire la mariée en cortège | v | B2 | zaffa | يَزِفُّ · زِفَافٌ | زَفَّ أَهْلُ الْقَرْيَةِ الْعَرُوسَ بِالْأَنَاشِيدِ. | Les villageois ont conduit la mariée en cortège en chantant.
++ | liaison | لَوْلَا | sans, s'il n'y avait pas | conj | B2 | lawlā | - | لَوْلَا الْمَطَرُ لَذَهَبْنَا إِلَى الْحَدِيقَةِ. | S'il n'y avait pas la pluie, nous serions allés au jardin.

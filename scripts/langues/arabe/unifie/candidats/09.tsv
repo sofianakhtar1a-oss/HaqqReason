@@ -1,0 +1,611 @@
+n	français	nature	niveau	thème anglais	anglais
+9009	ailier	n	B2	sport	winger
+9010	barre transversale	n	B2	sport	crossbar
+9011	as (service gagnant)	n	B2	sport	ace
+9012	palet	n	B2	sport	puck
+9019	Grand Chelem	n	B2	sport	Grand Slam
+9021	mercato	n	B2	sport	transfer window
+9022	relégation	n	B2	sport	relegation
+9023	derby	n	B2	sport	derby
+9024	triplé	n	B2	sport	hat-trick
+9027	but égalisateur	n	B2	sport	equaliser
+9028	série de victoires	n	B2	sport	winning streak
+9029	série de défaites	n	B2	sport	losing streak
+9032	avantage du terrain	n	B2	sport	home advantage
+9038	boxeur	n	B2	sport	boxer
+9039	de gymnastique	adj	B2	sport	gymnastic
+9040	art martial	n	B2	sport	martial art
+9041	coup de poing	n	B2	sport	punch
+9042	skateur, planchiste	n	B2	sport	skateboarder
+9046	selle	n	B2	sport	saddle
+9048	buteur, marqueur	n	B2	sport	scorer
+9050	jockey	n	B2	sport	jockey
+9051	lutteur, catcheur	n	B2	sport	wrestler
+9054	finaliste	n	B2	sport	finalist
+9055	coureur (automobile, cycliste)	n	B2	sport	racer
+9069	patineur	n	B2	sport	skater
+9070	surfeur	n	B2	sport	surfer
+9073	triathlon	n	B2	sport	triathlon
+9076	tableau d'affichage	n	B2	sport	scoreboard
+9078	skieur	n	B2	sport	skier
+9083	gymnaste	n	B2	sport	gymnast
+9085	champ de courses, circuit	n	B2	sport	racetrack
+9089	culturiste	n	B2	sport	bodybuilder
+9092	cheval de course	n	B2	sport	racehorse
+9093	alpinisme	n	B2	sport	mountaineering
+9097	randonneur	n	B2	sport	hiker
+9101	netball (sorte de basket)	n	B2	sport	netball
+9105	course d'orientation	n	B2	sport	orienteering
+9106	concours hippique, saut d'obstacles	n	B2	sport	show jumping
+9107	fente (exercice)	n	B2	sport	lunge
+9108	nage libre	n	B2	sport	freestyle
+9114	slalom	n	B2	sport	slalom
+9115	rameur	n	B2	sport	rower
+9127	surface de réparation	n	B2	sport	penalty area
+9128	point de penalty	n	B2	sport	penalty spot
+9129	ligne de touche	n	B2	sport	touchline
+9130	drapeau de corner	n	B2	sport	corner flag
+9133	voiturette de golf	n	B2	sport	golf buggy
+9143	vélo elliptique	n	B2	sport	cross trainer
+9144	kettlebell	n	B2	sport	kettlebell
+9146	sac de frappe	n	B2	sport	punchbag
+9149	starting-block	n	B2	sport	starting block
+9150	pistolet du starter	n	B2	sport	starting gun
+9152	arrêt aux stands ; pause rapide	n	B2	sport	pit stop
+9160	planche de paddle	n	B2	sport	paddleboard
+9162	record, qui bat tous les records	adj	B2	sport	record-breaking
+9164	établir un record	expr	B2	sport	to set a record
+9167	coup de pied de but, six mètres	n	B2	sport	goal kick
+9169	défenseur central	n	B2	sport	centre-back
+9170	coup droit	n	B2	sport	forehand
+9171	jeu décisif	n	B2	sport	tie-break
+9174	brasse papillon	n	B2	sport	butterfly stroke
+9176	curling	n	B2	sport	curling
+9177	étrier	n	B2	sport	stirrup
+9179	contre-la-montre	n	B2	sport	time trial
+9181	match de barrage ; phase finale	n	B2	sport	playoff
+9182	coup de circuit (baseball)	n	B2	sport	home run
+8933	esprit sportif	n	C1	sport	sportsmanship
+8938	marquer plus que	v	C1	sport	outscore
+8967	pied d'athlète (mycose)	n	C1	sport	athlete's foot
+9004	disqualification	n	C1	sport	disqualification
+9043	archer	n	C1	sport	archer
+9047	bâton de relais ; matraque	n	C1	sport	baton
+9053	lanceur (cricket, bowling)	n	C1	sport	bowler
+9060	alpiniste	n	C1	sport	mountaineer
+9067	pom-pom girl ; supporter fervent	n	C1	sport	cheerleader
+9074	volée	n	C1	sport	volley
+9080	sprinteur	n	C1	sport	sprinter
+9088	buteur	n	C1	sport	goalscorer
+9112	putt (golf)	n	C1	sport	putt
+9120	tremplin	n	C1	sport	springboard
+9153	drapeau à damier	n	C1	sport	chequered flag
+9178	peloton	n	C1	sport	peloton
+9056	interception	n	C2	sport	interception
+9066	acrobatique	adj	C2	sport	acrobatic
+9087	fairway (golf)	n	C2	sport	fairway
+9098	matador	n	C2	sport	matador
+7280	parapluie	n	A1	meteo	umbrella
+7400	au soleil	adv	A1	meteo	in the sun
+7275	venteux	adj	A2	meteo	windy
+7276	brumeux	adj	A2	meteo	foggy
+7277	glacial	adj	A2	meteo	freezing
+7279	arc-en-ciel	n	A2	meteo	rainbow
+7287	coucher de soleil	n	A2	meteo	sunset
+7304	enneigé	adj	A2	meteo	snowy
+7305	ciel dégagé	n	A2	meteo	clear sky
+7306	bulletin météo	n	A2	meteo	weather forecast
+7309	en dessous de zéro	expr	A2	meteo	below zero
+7323	fortes pluies	n	A2	meteo	heavy rain
+7324	pluie fine	n	A2	meteo	light rain
+7325	vent fort	n	A2	meteo	strong wind
+7359	bonhomme de neige	n	A2	meteo	snowman
+7360	boule de neige	n	A2	meteo	snowball
+7368	goutte de pluie	n	A2	meteo	raindrop
+7396	carte météo	n	A2	meteo	weather map
+7399	à l'ombre	adv	A2	meteo	in the shade
+7401	sous la pluie	adv	A2	meteo	in the rain
+7278	prévisions	n	B1	meteo	forecast
+7281	averse	n	B1	meteo	shower
+7282	canicule	n	B1	meteo	heatwave
+7283	changement climatique	n	B1	meteo	climate change
+7284	se dégager	v	B1	meteo	to clear up
+7285	pleuvoir à verse	v	B1	meteo	to pour
+7289	grêle	n	B1	meteo	hail
+7292	orage	n	B1	meteo	thunderstorm
+7293	tornade	n	B1	meteo	tornado
+7297	brume	n	B1	meteo	mist
+7300	orageux	adj	B1	meteo	stormy
+7303	verglacé	adj	B1	meteo	icy
+7308	Celsius	n	B1	meteo	Celsius
+7311	saison sèche	n	B1	meteo	dry season
+7312	saison des pluies	n	B1	meteo	rainy season
+7314	chute de neige	n	B1	meteo	snowfall
+7315	trempé	adj	B1	meteo	soaked
+7317	alerte météo	n	B1	meteo	weather warning
+7330	Fahrenheit	n	B1	meteo	Fahrenheit
+7337	clair de lune	n	B1	meteo	moonlight
+7350	s'éclaircir	v	B1	meteo	to brighten up
+7395	avis de tempête	n	B1	meteo	storm warning
+7402	brouillard épais	n	B1	meteo	thick fog
+7286	il pleut des cordes	expr	B2	meteo	it's raining cats and dogs
+7288	trombe d'eau	n	B2	meteo	downpour
+7291	tempête de neige	n	B2	meteo	blizzard
+7296	tempête de sable	n	B2	meteo	sandstorm
+7298	rosée	n	B2	meteo	dew
+7302	givré, glacial	adj	B2	meteo	frosty
+7310	vague de froid	n	B2	meteo	cold spell
+7316	précipitations	n	B2	meteo	rainfall
+7318	conditions météorologiques	n	B2	meteo	weather conditions
+7319	sans nuages	adj	B2	meteo	cloudless
+7321	point de congélation	n	B2	meteo	freezing point
+7326	grêlon	n	B2	meteo	hailstone
+7329	prévisionniste, météorologue	n	B2	meteo	forecaster
+7331	baromètre	n	B2	meteo	barometer
+7332	stalactite de glace	n	B2	meteo	icicle
+7333	verglas	n	B2	meteo	black ice
+7334	orage de grêle	n	B2	meteo	hailstorm
+7335	tempête de poussière	n	B2	meteo	dust storm
+7336	girouette	n	B2	meteo	weather vane
+7341	instable (temps)	adj	B2	meteo	unsettled
+7342	changeant	adj	B2	meteo	changeable
+7345	tempéré	adj	B2	meteo	temperate
+7347	indice UV	n	B2	meteo	UV index
+7348	insolation	n	B2	meteo	sunstroke
+7349	gelure	n	B2	meteo	frostbite
+7357	haute pression	n	B2	meteo	high pressure
+7358	visibilité	n	B2	meteo	visibility
+7362	tourbillon	n	B2	meteo	whirlwind
+7365	été indien	n	B2	meteo	Indian summer
+7366	giboulées de mars	n	B2	meteo	April showers
+7369	le calme avant la tempête	expr	B2	meteo	the calm before the storm
+7372	un rayon de soleil	expr	B2	meteo	a ray of sunshine
+7376	effet de serre	n	B2	meteo	greenhouse effect
+7378	pluie torrentielle, orage	n	B2	meteo	rainstorm
+7394	coup de tonnerre	n	B2	meteo	thunderclap
+7397	phénomènes météorologiques extrêmes	n	B2	meteo	extreme weather
+7398	éclaircies	n	B2	meteo	sunny spells
+7403	brise légère	n	B2	meteo	gentle breeze
+7290	neige fondue	n	C1	meteo	sleet
+7299	bruineux	adj	C1	meteo	drizzly
+7313	coup de vent	n	C1	meteo	gale
+7327	congère	n	C1	meteo	snowdrift
+7340	mêlé de neige fondue	adj	C1	meteo	sleety
+7346	refroidissement éolien	n	C1	meteo	wind chill
+7353	courant-jet	n	C1	meteo	jet stream
+7356	anticyclone	n	C1	meteo	anticyclone
+7367	accalmie	n	C1	meteo	lull
+7373	surmonter la crise	expr	C1	meteo	to weather the storm
+7379	secousse ; tremblement	n	C1	meteo	tremor
+7383	solstice	n	C1	meteo	solstice
+7387	d'est	adj	C1	meteo	easterly
+7392	givre	n	C1	meteo	hoar frost
+7338	cumulus	n	C2	meteo	cumulus
+7388	au vent	adj	C2	meteo	windward
+7404	colline	n	A2	nature	hill
+7405	abeille	n	A2	nature	bee
+7406	fourmi	n	A2	nature	ant
+7411	lever du soleil	n	A2	nature	sunrise
+7412	aller se promener	expr	A2	nature	to go for a walk
+7414	buisson	n	A2	nature	bush
+7417	palmier	n	A2	nature	palm tree
+7422	tournesol	n	A2	nature	sunflower
+7432	pleine lune	n	A2	nature	full moon
+7445	fleurs sauvages	n	A2	nature	wild flowers
+7449	cactus	n	A2	nature	cactus
+7617	étoile filante	n	A2	nature	shooting star
+7407	sauvage	adj	B1	nature	wild
+7408	graine	n	B1	nature	seed
+7409	recycler	v	B1	nature	to recycle
+7410	déchets ; gaspillage	n	B1	nature	waste
+7415	bûche, rondin	n	B1	nature	log
+7416	chêne	n	B1	nature	oak
+7419	olivier	n	B1	nature	olive tree
+7420	tulipe	n	B1	nature	tulip
+7421	marguerite	n	B1	nature	daisy
+7424	pétale	n	B1	nature	petal
+7428	univers	n	B1	nature	universe
+7431	croissant de lune	n	B1	nature	crescent moon
+7434	réserve naturelle	n	B1	nature	nature reserve
+7435	parc national	n	B1	nature	national park
+7443	diamant	n	B1	nature	diamond
+7450	bambou	n	B1	nature	bamboo
+7455	pomme de pin	n	B1	nature	pine cone
+7457	sommet de colline	n	B1	nature	hilltop
+7458	rive	n	B1	nature	riverbank
+7463	ver de terre	n	B1	nature	earthworm
+7467	cycle de l'eau	n	B1	nature	water cycle
+7468	eau de pluie	n	B1	nature	rainwater
+7476	sapin	n	B1	nature	fir
+7484	lys	n	B1	nature	lily
+7485	coquelicot	n	B1	nature	poppy
+7486	pissenlit	n	B1	nature	dandelion
+7487	lavande	n	B1	nature	lavender
+7488	violette	n	B1	nature	violet
+7496	fleur sauvage	n	B1	nature	wildflower
+7497	sentier de découverte	n	B1	nature	nature trail
+7500	iceberg	n	B1	nature	iceberg
+7525	marée haute	n	B1	nature	high tide
+7526	marée basse	n	B1	nature	low tide
+7539	rocheux	adj	B1	nature	rocky
+7540	de sable, sablonneux	adj	B1	nature	sandy
+7542	ombragé	adj	B1	nature	shady
+7544	herbeux	adj	B1	nature	grassy
+7547	vallonné	adj	B1	nature	hilly
+7552	eau de mer	n	B1	nature	seawater
+7615	nouvelle lune	n	B1	nature	new moon
+7616	demi-lune	n	B1	nature	half moon
+7618	aurores boréales	n	B1	nature	northern lights
+7624	incendie de forêt	n	B1	nature	forest fire
+7626	au loin	adv	B1	nature	in the distance
+7413	à couper le souffle	adj	B2	nature	breathtaking
+7418	palmier dattier	n	B2	nature	date palm
+7423	jasmin	n	B2	nature	jasmine
+7425	épine	n	B2	nature	thorn
+7426	fleurir	v	B2	nature	bloom
+7429	comète	n	B2	nature	comet
+7430	éclipse	n	B2	nature	eclipse
+7438	ressources naturelles	n	B2	nature	natural resources
+7441	minéral	n	B2	nature	mineral
+7442	cristal	n	B2	nature	crystal
+7444	cuivre	n	B2	nature	copper
+7446	bourgeon	n	B2	nature	bud
+7447	tige	n	B2	nature	stem
+7448	pollen	n	B2	nature	pollen
+7453	cueillette des champignons	n	B2	nature	mushroom picking
+7459	peinture rupestre	n	B2	nature	cave painting
+7460	pittoresque	adj	B2	nature	scenic
+7462	dense	adj	B2	nature	dense
+7464	chaîne alimentaire	n	B2	nature	food chain
+7466	s'évaporer	v	B2	nature	evaporate
+7469	bouleau	n	B2	nature	birch
+7470	saule	n	B2	nature	willow
+7471	érable	n	B2	nature	maple
+7472	hêtre	n	B2	nature	beech
+7475	cèdre	n	B2	nature	cedar
+7479	arbuste	n	B2	nature	shrub
+7481	prairie (Amérique du Nord)	n	B2	nature	prairie
+7482	tourbière, marécage	n	B2	nature	bog
+7483	crique	n	B2	nature	cove
+7489	orchidée	n	B2	nature	orchid
+7490	jacinthe des bois	n	B2	nature	bluebell
+7491	bouton-d'or	n	B2	nature	buttercup
+7492	trèfle	n	B2	nature	clover
+7493	bruyère	n	B2	nature	heather
+7494	chardon	n	B2	nature	thistle
+7495	ortie	n	B2	nature	nettle
+7498	lave	n	B2	nature	lava
+7499	cratère	n	B2	nature	crater
+7502	source chaude	n	B2	nature	hot spring
+7514	souche	n	B2	nature	stump
+7516	flaque entre les rochers	n	B2	nature	rock pool
+7523	rapides	n	B2	nature	rapids
+7527	glissement de terrain	n	B2	nature	landslide
+7532	se faner, flétrir	v	B2	nature	to wilt
+7533	à feuilles persistantes	adj	B2	nature	evergreen
+7541	feuillu, verdoyant	adj	B2	nature	leafy
+7543	boisé	adj	B2	nature	wooded
+7545	moussu	adj	B2	nature	mossy
+7546	épineux	adj	B2	nature	thorny
+7550	majestueux	adj	B2	nature	majestic
+7551	nectar	n	B2	nature	nectar
+7553	en fleur	adj	B2	nature	blooming
+7554	palourde	n	B2	nature	clam
+7555	corail	n	B2	nature	coral
+7556	entrer en éruption ; éclater	v	B2	nature	to erupt
+7557	éruption	n	B2	nature	eruption
+7559	bois de construction	n	B2	nature	timber
+7560	rouille	n	B2	nature	rust
+7561	liège ; bouchon	n	B2	nature	cork
+7567	tsunami	n	B2	nature	tsunami
+7581	lilas	n	B2	nature	lilac
+7582	aloe vera	n	B2	nature	aloe vera
+7584	d'eau de mer, d'eau salée	adj	B2	nature	saltwater
+7597	bonsaï	n	B2	nature	bonsai
+7611	eucalyptus	n	B2	nature	eucalyptus
+7614	sol forestier	n	B2	nature	forest floor
+7622	prairie fleurie	n	B2	nature	wildflower meadow
+7627	au clair de lune	adv	B2	nature	by moonlight
+7427	se faner	v	C1	nature	wither
+7437	faune	n	C1	nature	fauna
+7451	roseau	n	C1	nature	reed
+7456	brindille	n	C1	nature	twig
+7473	orme	n	C1	nature	elm
+7478	peuplier	n	C1	nature	poplar
+7503	crête, arête	n	C1	nature	ridge
+7506	crevasse	n	C1	nature	crevasse
+7512	canopée	n	C1	nature	canopy
+7517	banc de sable	n	C1	nature	sandbank
+7524	reflux	n	C1	nature	ebb
+7531	germer	v	C1	nature	to germinate
+7536	espèce invasive	n	C1	nature	invasive species
+7549	étendue sauvage	n	C1	nature	wilderness
+7563	laurier	n	C1	nature	laurel
+7566	d'eau douce	adj	C1	nature	freshwater
+7572	résine	n	C1	nature	resin
+7585	braise	n	C1	nature	ember
+7595	gui	n	C1	nature	mistletoe
+7605	aubépine	n	C1	nature	hawthorn
+7610	azalée	n	C1	nature	azalea
+7623	pollinisateur	n	C1	nature	pollinator
+7507	éboulis	n	C2	nature	scree
+7521	isthme	n	C2	nature	isthmus
+7574	acajou	n	C2	nature	mahogany
+7579	horticulture	n	C2	nature	horticulture
+7591	paillis	n	C2	nature	mulch
+7598	herbacé	adj	C2	nature	herbaceous
+7607	genévrier	n	C2	nature	juniper
+7991	grange	n	A2	campagne	barn
+7994	haie	n	A2	campagne	hedge
+7999	tracteur	n	A2	campagne	tractor
+8007	chèvre	n	A2	campagne	goat
+8016	écurie	n	A2	campagne	stable
+8021	boueux	adj	A2	campagne	muddy
+8022	cochon	n	A2	campagne	pig
+8032	aller chercher	v	A2	campagne	to fetch
+8050	charrette	n	A2	campagne	cart
+8061	flaque	n	A2	campagne	puddle
+8065	marché fermier	n	A2	campagne	farmer's market
+8073	cueillir des fruits	expr	A2	campagne	pick fruit
+8081	air pur	n	A2	campagne	fresh air
+8085	animal de ferme	n	A2	campagne	farm animal
+8101	arrosoir	n	A2	campagne	watering can
+7992	foin	n	B1	campagne	hay
+7993	vignoble	n	B1	campagne	vineyard
+7996	flanc de colline	n	B1	campagne	hillside
+7997	rural	adj	B1	campagne	rural
+8003	brouette	n	B1	campagne	wheelbarrow
+8004	gravier	n	B1	campagne	gravel
+8024	ratisser	v	B1	campagne	to rake
+8028	tondre	v	B1	campagne	to mow
+8033	désherber	v	B1	campagne	to weed
+8037	taureau	n	B1	campagne	bull
+8038	agneau	n	B1	campagne	lamb
+8051	moulin	n	B1	campagne	mill
+8058	galet	n	B1	campagne	pebble
+8060	lierre	n	B1	campagne	ivy
+8062	bruine	n	B1	campagne	drizzle
+8064	flocon de neige	n	B1	campagne	snowflake
+8066	période des récoltes	n	B1	campagne	harvest time
+8067	grain, céréale	n	B1	campagne	grain
+8068	rizière	n	B1	campagne	rice field
+8074	traire une vache	expr	B1	campagne	milk a cow
+8084	moulin à vent	n	B1	campagne	windmill
+8086	cour de ferme	n	B1	campagne	farmyard
+8087	porcherie	n	B1	campagne	pigsty
+8088	remorque	n	B1	campagne	trailer
+8094	porcelet	n	B1	campagne	piglet
+8103	salle des fêtes	n	B1	campagne	village hall
+8106	vie à la campagne	n	B1	campagne	country life
+8107	maison de campagne	n	B1	campagne	country house
+8113	cueillette des fruits	n	B1	campagne	fruit picking
+8122	boutique de la ferme, vente à la ferme	n	B1	campagne	farm shop
+8123	marché de producteurs	n	B1	campagne	farmers' market
+8139	terres agricoles	n	B1	campagne	farmland
+8140	chariot, wagon	n	B1	campagne	wagon
+8162	champ de blé	n	B1	campagne	cornfield
+8166	au milieu de nulle part	adv	B1	campagne	in the middle of nowhere
+8001	poulailler	n	B2	campagne	chicken coop
+8008	laiterie, produits laitiers	n	B2	campagne	dairy
+8010	jardin ouvrier	n	B2	campagne	allotment
+8011	compost	n	B2	campagne	compost
+8014	silo	n	B2	campagne	silo
+8018	isolé	adj	B2	campagne	isolated
+8019	saisonnier	adj	B2	campagne	seasonal
+8020	fertile	adj	B2	campagne	fertile
+8025	tailler	v	B2	campagne	to prune
+8029	clôturer	v	B2	campagne	to fence
+8034	rustique	adj	B2	campagne	rustic
+8040	blaireau	n	B2	campagne	badger
+8041	lièvre	n	B2	campagne	hare
+8045	fertiliser	v	B2	campagne	to fertilise
+8053	sillon	n	B2	campagne	furrow
+8055	moissonneuse-batteuse	n	B2	campagne	combine harvester
+8056	apiculteur	n	B2	campagne	beekeeper
+8069	oliveraie	n	B2	campagne	olive grove
+8070	récolte des dattes	n	B2	campagne	date harvest
+8072	pas mûr	adj	B2	campagne	unripe
+8075	poule pondeuse	n	B2	campagne	egg-laying hen
+8076	étable	n	B2	campagne	cowshed
+8077	case en terre	n	B2	campagne	mud hut
+8079	chemin de terre	n	B2	campagne	dirt road
+8080	petite route de campagne	n	B2	campagne	country lane
+8082	meule de foin	n	B2	campagne	haystack
+8089	seigle	n	B2	campagne	rye
+8092	agriculture biologique	n	B2	campagne	organic farming
+8093	bélier	n	B2	campagne	ram
+8095	jeune coq	n	B2	campagne	cockerel
+8096	bergère	n	B2	campagne	shepherdess
+8097	exploitation laitière	n	B2	campagne	dairy farm
+8098	fabrication du fromage	n	B2	campagne	cheese-making
+8099	apiculture	n	B2	campagne	beekeeping
+8100	meunier	n	B2	campagne	miller
+8102	pré communal	n	B2	campagne	village green
+8104	bourg, ville de marché	n	B2	campagne	market town
+8108	chaumière	n	B2	campagne	thatched cottage
+8109	toit de chaume	n	B2	campagne	thatched roof
+8112	ouvrier agricole	n	B2	campagne	farmhand
+8114	vendanges	n	B2	campagne	grape harvest
+8120	village abandonné	n	B2	campagne	deserted village
+8124	élevé en plein air	adj	B2	campagne	free-range
+8136	pêcheur à la ligne	n	B2	campagne	angler
+8137	appât	n	B2	campagne	bait
+8138	élevage ; reproduction	n	B2	campagne	breeding
+8143	ranch	n	B2	campagne	ranch
+8144	vigne	n	B2	campagne	vine
+8151	canne à sucre	n	B2	campagne	sugar cane
+8159	bas-côté, accotement	n	B2	campagne	verge
+8163	élevage de poissons	n	B2	campagne	fish farm
+8165	cueilleur de fruits	n	B2	campagne	fruit picker
+7995	échalier	n	C1	campagne	stile
+8002	épouvantail	n	C1	campagne	scarecrow
+8009	petite exploitation	n	C1	campagne	smallholding
+8015	abreuvoir, auge	n	C1	campagne	trough
+8030	paître, brouter	v	C1	campagne	to graze
+8039	brebis	n	C1	campagne	ewe
+8044	biner, sarcler	v	C1	campagne	to hoe
+8052	faucille	n	C1	campagne	sickle
+8059	grès	n	C1	campagne	sandstone
+8078	campagnard	n	C1	campagne	countryman
+8091	betterave sucrière	n	C1	campagne	sugar beet
+8111	propriétaire terrien	n	C1	campagne	landowner
+8117	pressoir à olives	n	C1	campagne	olive press
+8125	poule de batterie	n	C1	campagne	battery hen
+8128	agriculture durable	n	C1	campagne	sustainable farming
+8132	coopérative	n	C1	campagne	co-operative
+8135	chasse au renard	n	C1	campagne	fox hunting
+8146	génisse	n	C1	campagne	heifer
+8152	abattoir	n	C1	campagne	slaughterhouse
+8017	grenier à foin	n	C2	campagne	hayloft
+8119	dépeuplement	n	C2	campagne	depopulation
+8153	élevage	n	C2	campagne	animal husbandry
+8158	hacienda	n	C2	campagne	hacienda
+7628	animal de compagnie	n	A1	animaux	pet
+7703	zoo	n	A1	animaux	zoo
+7629	chiot	n	A2	animaux	puppy
+7630	chaton	n	A2	animaux	kitten
+7631	hamster	n	A2	animaux	hamster
+7632	perroquet	n	A2	animaux	parrot
+7633	poisson rouge	n	A2	animaux	goldfish
+7634	oie	n	A2	animaux	goose
+7635	dinde	n	A2	animaux	turkey
+7636	zèbre	n	A2	animaux	zebra
+7637	cerf, chevreuil	n	A2	animaux	deer
+7638	écureuil	n	A2	animaux	squirrel
+7642	crabe	n	A2	animaux	crab
+7645	manchot, pingouin	n	A2	animaux	penguin
+7646	hibou, chouette	n	A2	animaux	owl
+7649	mouche	n	A2	animaux	fly
+7650	moustique	n	A2	animaux	mosquito
+7654	escargot	n	A2	animaux	snail
+7656	kangourou	n	A2	animaux	kangaroo
+7657	panda	n	A2	animaux	panda
+7665	queue	n	A2	animaux	tail
+7673	aboyer	v	A2	animaux	bark
+7704	cage	n	A2	animaux	cage
+7711	promener le chien	expr	A2	animaux	walk the dog
+7748	koala	n	A2	animaux	koala
+7749	ours polaire	n	A2	animaux	polar bear
+7754	poney	n	A2	animaux	pony
+7764	dinosaure	n	A2	animaux	dinosaur
+7768	nourriture pour animaux	n	A2	animaux	pet food
+7772	animal sauvage	n	A2	animaux	wild animal
+7639	hérisson	n	B1	animaux	hedgehog
+7640	lézard	n	B1	animaux	lizard
+7641	pieuvre	n	B1	animaux	octopus
+7643	méduse	n	B1	animaux	jellyfish
+7644	phoque	n	B1	animaux	seal
+7647	cygne	n	B1	animaux	swan
+7651	guêpe	n	B1	animaux	wasp
+7652	scarabée, coléoptère	n	B1	animaux	beetle
+7653	coccinelle	n	B1	animaux	ladybird
+7655	chauve-souris	n	B1	animaux	bat
+7658	gorille	n	B1	animaux	gorilla
+7659	rhinocéros	n	B1	animaux	rhinoceros
+7660	hippopotame	n	B1	animaux	hippopotamus
+7664	patte	n	B1	animaux	paw
+7666	fourrure, pelage	n	B1	animaux	fur
+7667	griffe	n	B1	animaux	claw
+7668	corne	n	B1	animaux	horn
+7669	trompe	n	B1	animaux	trunk
+7676	miauler	v	B1	animaux	miaow
+7677	rugir	v	B1	animaux	roar
+7679	bourdonner	v	B1	animaux	buzz
+7681	meugler	v	B1	animaux	moo
+7687	pondre	expr	B1	animaux	lay eggs
+7693	mammifère	n	B1	animaux	mammal
+7694	reptile	n	B1	animaux	reptile
+7705	nid	n	B1	animaux	nest
+7709	aquarium	n	B1	animaux	aquarium
+7710	laisse	n	B1	animaux	leash
+7712	rendez-vous chez le vétérinaire	n	B1	animaux	vet appointment
+7713	refuge pour animaux	n	B1	animaux	animal shelter
+7717	poussin	n	B1	animaux	chick
+7720	chenille	n	B1	animaux	caterpillar
+7722	mouette	n	B1	animaux	seagull
+7728	homard	n	B1	animaux	lobster
+7729	étoile de mer	n	B1	animaux	starfish
+7736	bosse	n	B1	animaux	hump
+7739	buffle	n	B1	animaux	buffalo
+7751	cochon d'Inde	n	B1	animaux	guinea pig
+7752	canari	n	B1	animaux	canary
+7753	perruche	n	B1	animaux	budgie
+7756	dresser un chien	expr	B1	animaux	train a dog
+7758	lécher	v	B1	animaux	lick
+7769	litière	n	B1	animaux	litter box
+7771	safari	n	B1	animaux	safari
+7773	animal domestique	n	B1	animaux	domestic animal
+7774	lionne	n	B1	animaux	lioness
+7775	panthère	n	B1	animaux	panther
+7776	jaguar	n	B1	animaux	jaguar
+7779	lama	n	B1	animaux	llama
+7783	renne	n	B1	animaux	reindeer
+7785	sanglier	n	B1	animaux	wild boar
+7787	chimpanzé	n	B1	animaux	chimpanzee
+7793	otarie	n	B1	animaux	sea lion
+7794	limace	n	B1	animaux	slug
+7796	papillon de nuit, mite	n	B1	animaux	moth
+7797	sauterelle	n	B1	animaux	grasshopper
+7798	libellule	n	B1	animaux	dragonfly
+7799	cafard, blatte	n	B1	animaux	cockroach
+7801	alligator	n	B1	animaux	alligator
+7805	merle	n	B1	animaux	blackbird
+7809	colibri	n	B1	animaux	hummingbird
+7812	ruche	n	B1	animaux	hive
+7813	toile (d'araignée)	n	B1	animaux	web
+7816	chien errant	n	B1	animaux	stray dog
+7818	propriétaire d'animal	n	B1	animaux	pet owner
+7925	suricate	n	B1	animaux	meerkat
+7940	coucou	n	B1	animaux	cuckoo
+7942	gerbille	n	B1	animaux	gerbil
+7945	carpe	n	B1	animaux	carp
+7954	fer à cheval	n	B1	animaux	horseshoe
+7962	caniche	n	B1	animaux	poodle
+7983	tigresse	n	B1	animaux	tigress
+7986	tarentule, mygale	n	B1	animaux	tarantula
+7987	orque, épaulard	n	B1	animaux	orca
+7661	guépard	n	B2	animaux	cheetah
+7662	autruche	n	B2	animaux	ostrich
+7663	mule	n	B2	animaux	mule
+7670	nageoire	n	B2	animaux	fin
+7672	crinière	n	B2	animaux	mane
+7674	grogner	v	B2	animaux	growl
+7675	ronronner	v	B2	animaux	purr
+7678	siffler (serpent)	v	B2	animaux	hiss
+7680	cancaner	v	B2	animaux	quack
+7685	couiner	v	B2	animaux	squeak
+7686	éclore	v	B2	animaux	hatch
+7688	hiberner	v	B2	animaux	hibernate
+7689	migrer	v	B2	animaux	migrate
+7690	migration	n	B2	animaux	migration
+7691	proie	n	B2	animaux	prey
+7692	prédateur	n	B2	animaux	predator
+7696	rongeur	n	B2	animaux	rodent
+7699	errant	adj	B2	animaux	stray
+7700	apprivoisé	adj	B2	animaux	tame
+7706	tanière	n	B2	animaux	den
+7708	niche, chenil	n	B2	animaux	kennel
+7715	banc de poissons	n	B2	animaux	school of fish
+7716	petit (lion, ours)	n	B2	animaux	cub
+7718	caneton	n	B2	animaux	duckling
+7723	rouge-gorge	n	B2	animaux	robin
+7724	paon	n	B2	animaux	peacock
+7725	flamant rose	n	B2	animaux	flamingo
+7727	calmar	n	B2	animaux	squid
+7730	huître	n	B2	animaux	oyster
+7731	hippocampe	n	B2	animaux	seahorse
+7732	loutre	n	B2	animaux	otter
+7733	castor	n	B2	animaux	beaver
+7734	taupe	n	B2	animaux	mole
+7735	raton laveur	n	B2	animaux	raccoon
+7738	règne animal	n	B2	animaux	animal kingdom
+7740	antilope	n	B2	animaux	antelope
+7741	hyène	n	B2	animaux	hyena
+7743	cobra	n	B2	animaux	cobra
+7744	python	n	B2	animaux	python
+7745	caméléon	n	B2	animaux	chameleon
+7746	iguane	n	B2	animaux	iguana
+7747	crapaud	n	B2	animaux	toad
+7757	renifler	v	B2	animaux	sniff
+7759	picorer, donner un coup de bec	v	B2	animaux	peck
+7760	galoper	v	B2	animaux	gallop

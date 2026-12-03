@@ -1,0 +1,611 @@
+n	français	nature	niveau	thème anglais	anglais
+5824	d'observation	adj	C2	sciences	observational
+5832	filament	n	C2	sciences	filament
+5839	polarité	n	C2	sciences	polarity
+5849	incandescent	adj	C2	sciences	incandescent
+5856	plasticité	n	C2	sciences	plasticity
+5862	obsidienne	n	C2	sciences	obsidian
+5869	grossissement	n	C2	sciences	magnification
+5876	cryptographie	n	C2	sciences	cryptography
+5883	superstructure	n	C2	sciences	superstructure
+5889	parallaxe	n	C2	sciences	parallax
+5895	insoluble	adj	C2	sciences	insoluble
+5900	centrifugeuse	n	C2	sciences	centrifuge
+5905	acétone	n	C2	sciences	acetone
+5910	parabolique	adj	C2	sciences	parabolic
+5915	perméable	adj	C2	sciences	permeable
+5931	soluté	n	C2	sciences	solute
+5961	spectroscopie	n	C2	sciences	spectroscopy
+5966	segmentation	n	C2	sciences	segmentation
+5972	palladium	n	C2	sciences	palladium
+5980	acétate	n	C2	sciences	acetate
+5986	polynôme	n	C2	sciences	polynomial
+5995	maximal	adj	C2	sciences	maximal
+6001	diffraction	n	C2	sciences	diffraction
+6006	gélose, agar-agar	n	C2	sciences	agar
+6011	gestation	n	C2	sciences	gestation
+6023	polyéthylène	n	C2	sciences	polyethylene
+6029	asexué	adj	C2	sciences	asexual
+4906	euro	n	A1	economie	euro
+4907	dollar	n	A1	economie	dollar
+4908	compte bancaire	n	A2	economie	bank account
+4912	distributeur de billets	n	A2	economie	cashpoint
+4927	classe économique	n	A2	economie	economy class
+5108	tirelire	n	A2	economie	piggy bank
+5109	facture de téléphone	n	A2	economie	phone bill
+5123	numéro de compte	n	A2	economie	account number
+5139	gagner de l'argent	expr	A2	economie	to make money
+4864	marketing	n	B1	economie	marketing
+4866	services	n	B1	economie	services
+4905	bureau de change	n	B1	economie	currency exchange
+4910	compte épargne	n	B1	economie	savings account
+4913	code secret	n	B1	economie	PIN
+4915	chèque	n	B1	economie	cheque
+4929	prêt bancaire	n	B1	economie	bank loan
+4931	risqué	adj	B1	economie	risky
+4934	petite entreprise	n	B1	economie	small business
+5036	marchand, concessionnaire	n	B1	economie	dealer
+5102	compte joint	n	B1	economie	joint account
+5103	relevé bancaire	n	B1	economie	bank statement
+5106	virement bancaire	n	B1	economie	bank transfer
+5107	chéquier	n	B1	economie	chequebook
+5121	coordonnées bancaires	n	B1	economie	bank details
+5130	devises étrangères	n	B1	economie	foreign currency
+5133	chiffres de vente	n	B1	economie	sales figures
+5140	faire des affaires	expr	B1	economie	to do business
+5141	faire une offre	expr	B1	economie	to make an offer
+5142	faire fortune	expr	B1	economie	to make a fortune
+5143	faire un bénéfice	expr	B1	economie	to make a profit
+5145	conclure un marché	expr	B1	economie	to make a deal
+5147	collecter des fonds	expr	B1	economie	to raise money
+5148	augmenter les prix	expr	B1	economie	to raise prices
+5151	pièce de dix cents (US)	n	B1	economie	dime
+5152	dollar (US, familier)	n	B1	economie	buck
+5157	endetté	adj	B1	economie	in debt
+5158	par chèque	adv	B1	economie	by cheque
+5160	petite monnaie	n	B1	economie	small change
+4848	jeune pousse	n	B2	economie	start-up
+4849	entrepreneur	n	B2	economie	entrepreneur
+4850	PDG	n	B2	economie	CEO
+4855	revenus, gains	n	B2	economie	earnings
+4865	campagne publicitaire	n	B2	economie	advertising campaign
+4867	fournisseur	n	B2	economie	supplier
+4868	fabricant	n	B2	economie	manufacturer
+4870	vente au détail	n	B2	economie	retail
+4872	partenariat	n	B2	economie	partnership
+4876	licencier (économique)	v	B2	economie	lay off
+4878	négociation	n	B2	economie	negotiation
+4881	taux de chômage	n	B2	economie	unemployment rate
+4883	secteur privé	n	B2	economie	private sector
+4884	secteur public	n	B2	economie	public sector
+4887	contrôle qualité	n	B2	economie	quality control
+4889	image de marque	n	B2	economie	brand image
+4891	matières premières	n	B2	economie	raw materials
+4909	compte courant	n	B2	economie	current account
+4914	relevé (bancaire)	n	B2	economie	statement
+4918	impôt sur le revenu	n	B2	economie	income tax
+4919	déclaration d'impôts	n	B2	economie	tax return
+4921	coût de la vie	n	B2	economie	cost of living
+4922	salaire minimum	n	B2	economie	minimum wage
+4923	niveau de vie	n	B2	economie	standard of living
+4925	rentable	adj	B2	economie	profitable
+4928	finance	n	B2	economie	finance
+4932	marché du travail	n	B2	economie	job market
+4935	plan d'affaires	n	B2	economie	business plan
+4936	étude de marché	n	B2	economie	market research
+4940	économie de marché	n	B2	economie	market economy
+4941	libre marché	n	B2	economie	free market
+4942	l'offre et la demande	expr	B2	economie	supply and demand
+4943	croissance économique	n	B2	economie	economic growth
+4944	crise financière	n	B2	economie	financial crisis
+4946	banque centrale	n	B2	economie	central bank
+4947	secteur bancaire	n	B2	economie	banking
+4952	actions	n	B2	economie	shares
+4953	capitaliste	adj	B2	economie	capitalist
+4963	cryptomonnaie	n	B2	economie	cryptocurrency
+4964	bitcoin	n	B2	economie	bitcoin
+4971	secteur des services	n	B2	economie	service sector
+4972	industrie manufacturière	n	B2	economie	manufacturing
+4980	sécurité sociale	n	B2	economie	social security
+4982	âge de la retraite	n	B2	economie	retirement age
+4983	budget annuel	n	B2	economie	annual budget
+4986	brut	adj	B2	economie	gross
+4993	taux d'inflation	n	B2	economie	inflation rate
+5000	trader, opérateur de marché	n	B2	economie	trader
+5001	négoce, transactions	n	B2	economie	trading
+5005	Wall Street	n	B2	economie	Wall Street
+5010	financement participatif	n	B2	economie	crowdfunding
+5020	marché noir	n	B2	economie	black market
+5037	innovateur	n	B2	economie	innovator
+5038	en développement	adj	B2	economie	developing
+5040	expansion, extension	n	B2	economie	expansion
+5045	fournisseur, prestataire	n	B2	economie	provider
+5047	machines, machinerie	n	B2	economie	machinery
+5095	roupie	n	B2	economie	rupee
+5104	prélèvement automatique	n	B2	economie	direct debit
+5110	taxe d'habitation	n	B2	economie	council tax
+5112	livre (sterling, familier)	n	B2	economie	quid
+5126	exonéré d'impôt, hors taxes	adj	B2	economie	tax-free
+5127	sans intérêts	adj	B2	economie	interest-free
+5128	sans risque	adj	B2	economie	risk-free
+5131	rapport annuel	n	B2	economie	annual report
+5132	modèle économique	n	B2	economie	business model
+5134	leader du marché	n	B2	economie	market leader
+5135	marché cible	n	B2	economie	target market
+5136	frais de fonctionnement	n	B2	economie	running costs
+5137	réduction des coûts	n	B2	economie	cost-cutting
+5138	salon professionnel, foire commerciale	n	B2	economie	trade fair
+5144	être en déficit, perdre de l'argent	expr	B2	economie	to make a loss
+5146	faire les comptes	expr	B2	economie	to do the accounts
+5153	l'argent ouvre toutes les portes	expr	B2	economie	money talks
+5154	rien n'est gratuit en ce bas monde	expr	B2	economie	there's no such thing as a free lunch
+5155	répondre aux besoins de	expr	B2	economie	to meet the needs of
+5159	plafond de crédit	n	B2	economie	credit limit
+5161	estimation approximative	n	B2	economie	rough estimate
+4851	conseil d'administration	n	C1	economie	board of directors
+4854	chiffre d'affaires	n	C1	economie	turnover
+4858	agent de recouvrement	n	C1	economie	debt collector
+4861	bilan	n	C1	economie	balance sheet
+4869	logistique	n	C1	economie	logistics
+4874	rachat	n	C1	economie	takeover
+4879	taux de croissance	n	C1	economie	growth rate
+4885	multinationale	n	C1	economie	multinational
+4890	biens de consommation	n	C1	economie	consumer goods
+4894	nationaliser	v	C1	economie	nationalise
+4897	déficit commercial	n	C1	economie	trade deficit
+4902	spéculation	n	C1	economie	speculation
+4911	découvert	n	C1	economie	overdraft
+4920	fraude fiscale	n	C1	economie	tax evasion
+4930	finance islamique	n	C1	economie	Islamic finance
+4938	exercice fiscal	n	C1	economie	fiscal year
+4949	dette publique	n	C1	economie	public debt
+4955	impôt sur les sociétés	n	C1	economie	corporation tax
+4958	allègement fiscal	n	C1	economie	tax break
+4961	accord commercial	n	C1	economie	trade agreement
+4966	technologie financière	n	C1	economie	fintech
+4969	secteur secondaire	n	C1	economie	secondary sector
+4974	relance (économique)	n	C1	economie	stimulus
+4978	politique monétaire	n	C1	economie	monetary policy
+4984	auditeur, commissaire aux comptes	n	C1	economie	auditor
+4988	coûts variables	n	C1	economie	variable costs
+4991	emprunteur	n	C1	economie	borrower
+4996	spéculateur	n	C1	economie	speculator
+4999	agent de change	n	C1	economie	stockbroker
+5007	riba (intérêt usuraire)	n	C1	economie	riba
+5011	investisseur providentiel	n	C1	economie	business angel
+5014	fonds de commerce ; bonne volonté	n	C1	economie	goodwill
+5017	délocalisation	n	C1	economie	offshoring
+5022	économie souterraine	n	C1	economie	underground economy
+5031	protectionnisme	n	C1	economie	protectionism
+5042	mécaniser	v	C1	economie	to mechanise
+5046	recette, bénéfices	n	C1	economie	proceeds
+5050	automobile (industrie)	adj	C1	economie	automotive
+5053	fleuron, produit phare	n	C1	economie	flagship
+5064	concession (automobile)	n	C1	economie	dealership
+5076	exportateur	n	C1	economie	exporter
+5085	budgétaire	adj	C1	economie	budgetary
+5089	vendable, commercialisable	adj	C1	economie	marketable
+5111	trésor public, ministère des Finances	n	C1	economie	treasury
+5116	réticent au risque, frileux	adj	C1	economie	risk-averse
+5120	remboursement d'impôt	n	C1	economie	tax rebate
+5129	criblé de dettes	adj	C1	economie	debt-ridden
+5156	prêté, en prêt	adj	C1	economie	on loan
+4899	embargo	n	C2	economie	embargo
+4994	resserrement du crédit	n	C2	economie	credit crunch
+5025	délit d'initié	n	C2	economie	insider trading
+5032	mercantilisme	n	C2	economie	mercantilism
+5055	consortium	n	C2	economie	consortium
+5062	liquidités	n	C2	economie	liquidity
+5070	émoluments, rémunération	n	C2	economie	emolument
+5075	fonderie	n	C2	economie	foundry
+5082	lingots	n	C2	economie	bullion
+5093	macroéconomique	adj	C2	economie	macroeconomic
+5099	actuariel	adj	C2	economie	actuarial
+5125	admissible, déductible	adj	C2	economie	allowable
+10787	drapeau	n	A1	societe	flag
+10717	voter pour	v	A2	societe	vote for
+10970	photo d'identité	n	A2	societe	passport photo
+10972	formulaire d'inscription	n	A2	societe	registration form
+10984	Halloween	n	A2	societe	Halloween
+10653	campagne électorale	n	B1	societe	campaign
+10660	illégal	adj	B1	societe	illegal
+10661	droits de l'homme	n	B1	societe	human rights
+10674	association caritative	n	B1	societe	charity
+10675	se porter volontaire	v	B1	societe	to volunteer
+10680	maire	n	B1	societe	mayor
+10685	Premier ministre	n	B1	societe	prime minister
+10696	sans-abri	adj	B1	societe	homeless
+10698	assistant social	n	B1	societe	social worker
+10707	école publique	n	B1	societe	state school
+10713	centre social	n	B1	societe	community centre
+10726	parti politique	n	B1	societe	political party
+10727	démocratique	adj	B1	societe	democratic
+10728	conseil municipal	n	B1	societe	local council
+10788	première dame	n	B1	societe	first lady
+10791	vice-président	n	B1	societe	vice president
+10967	acte de naissance	n	B1	societe	birth certificate
+10971	justificatif de domicile	n	B1	societe	proof of address
+10983	Thanksgiving, fête de l'Action de grâce (US)	n	B1	societe	Thanksgiving
+10985	fête de l'Indépendance (US, 4 juillet)	n	B1	societe	Independence Day
+10988	signer une pétition	expr	B1	societe	to sign a petition
+10993	en public	adv	B1	societe	in public
+10994	en privé	adv	B1	societe	in private
+10652	sénat	n	B2	societe	senate
+10654	bulletin de vote, scrutin	n	B2	societe	ballot
+10657	dictature	n	B2	societe	dictatorship
+10658	monarchie	n	B2	societe	monarchy
+10659	réglementation	n	B2	societe	regulation
+10662	inégalité	n	B2	societe	inequality
+10663	discrimination	n	B2	societe	discrimination
+10666	civique	adj	B2	societe	civic
+10668	immigration	n	B2	societe	immigration
+10669	service public	n	B2	societe	public service
+10672	discriminer	v	B2	societe	to discriminate
+10676	manifestant	n	B2	societe	protester
+10677	contribuable	n	B2	societe	taxpayer
+10679	scandale	n	B2	societe	scandal
+10683	sénateur	n	B2	societe	senator
+10686	de gauche	adj	B2	societe	left-wing
+10687	de droite	adj	B2	societe	right-wing
+10688	bureau de vote	n	B2	societe	polling station
+10689	opinion publique	n	B2	societe	public opinion
+10690	liberté d'expression	n	B2	societe	freedom of speech
+10691	liberté de culte	n	B2	societe	freedom of religion
+10693	préjugé	n	B2	societe	prejudice
+10694	stéréotype	n	B2	societe	stereotype
+10699	allocations, aides sociales	n	B2	societe	benefits
+10700	fossé des générations	n	B2	societe	generation gap
+10701	égalité des sexes	n	B2	societe	gender equality
+10702	ONG	n	B2	societe	NGO
+10704	collecte de fonds	n	B2	societe	fundraising
+10705	pétition	n	B2	societe	petition
+10708	classe moyenne	n	B2	societe	middle class
+10709	classe ouvrière	n	B2	societe	working class
+10710	aisé	adj	B2	societe	well-off
+10714	justice sociale	n	B2	societe	social justice
+10716	droits civiques	n	B2	societe	civil rights
+10718	élections municipales	n	B2	societe	local elections
+10719	chef d'État	n	B2	societe	head of state
+10721	vivre-ensemble	n	B2	societe	living together
+10729	sexisme	n	B2	societe	sexism
+10732	minorité ethnique	n	B2	societe	ethnic minority
+10733	crise du logement	n	B2	societe	housing crisis
+10734	services publics	n	B2	societe	public services
+10737	classe sociale	n	B2	societe	social class
+10738	privilège	n	B2	societe	privilege
+10741	taux de natalité	n	B2	societe	birth rate
+10742	taux de mortalité	n	B2	societe	death rate
+10743	croissance démographique	n	B2	societe	population growth
+10745	féministe	n	B2	societe	feminist
+10746	droits des femmes	n	B2	societe	women's rights
+10748	LGBT	adj	B2	societe	LGBT
+10756	valeurs	n	B2	societe	values
+10764	services sociaux	n	B2	societe	social services
+10765	banque alimentaire	n	B2	societe	food bank
+10766	soupe populaire	n	B2	societe	soup kitchen
+10785	service militaire	n	B2	societe	national service
+10789	nationaliste	n	B2	societe	nationalist
+10790	racial	adj	B2	societe	racial
+10792	abus ; maltraitance	n	B2	societe	abuse
+10793	chancelier	n	B2	societe	chancellor
+10794	ethnique	adj	B2	societe	ethnic
+10795	fédéral	adj	B2	societe	federal
+10797	patriote	n	B2	societe	patriot
+10798	raciste	n	B2	societe	racist
+10801	parlementaire	adj	B2	societe	parliamentary
+10804	caritatif ; charitable	adj	B2	societe	charitable
+10805	humanitaire	adj	B2	societe	humanitarian
+10949	Chambre des communes	n	B2	societe	House of Commons
+10952	élections législatives	n	B2	societe	general election
+10954	socialiste	n	B2	societe	socialist
+10955	communiste	n	B2	societe	communist
+10957	chambre (assemblée, salle)	n	B2	societe	chamber
+10958	démocrate	n	B2	societe	democrat
+10968	acte de décès	n	B2	societe	death certificate
+10969	acte de mariage	n	B2	societe	marriage certificate
+10978	parti écologiste	n	B2	societe	Green Party
+10980	rendre hommage à	expr	B2	societe	to pay tribute to
+10981	gagner des voix	expr	B2	societe	to win votes
+10982	sensibiliser	expr	B2	societe	to raise awareness
+10986	liberté religieuse	n	B2	societe	religious freedom
+10987	organiser une élection	expr	B2	societe	to hold an election
+10989	lancer une campagne	expr	B2	societe	to launch a campaign
+10991	procéder à un vote	expr	B2	societe	to take a vote
+10995	grande majorité	n	B2	societe	vast majority
+10996	rôle clé	n	B2	societe	key role
+10997	réaliser une enquête	expr	B2	societe	to conduct a survey
+10998	avoir un impact sur	expr	B2	societe	to have an impact on
+11000	apporter sa contribution	expr	B2	societe	to make a contribution
+10655	taux de participation	n	C1	societe	turnout
+10665	subvention	n	C1	societe	subsidy
+10671	promulguer	v	C1	societe	to enact
+10681	se présenter à une élection	expr	C1	societe	to run for office
+10692	laïcité	n	C1	societe	secularism
+10703	à but non lucratif	adj	C1	societe	non-profit
+10712	inclusion	n	C1	societe	inclusion
+10723	marginalisé	adj	C1	societe	marginalised
+10731	multiculturalisme	n	C1	societe	multiculturalism
+10739	exclusion sociale	n	C1	societe	social exclusion
+10749	mariage homosexuel	n	C1	societe	same-sex marriage
+10752	peine capitale	n	C1	societe	capital punishment
+10755	tabou	n	C1	societe	taboo
+10761	groupe de pression	n	C1	societe	pressure group
+10767	revenu minimum	n	C1	societe	minimum income
+10770	renouvellement urbain	n	C1	societe	urban regeneration
+10773	xénophobie	n	C1	societe	xenophobia
+10776	discours de haine	n	C1	societe	hate speech
+10782	transparence	n	C1	societe	transparency
+10786	conscription	n	C1	societe	conscription
+10800	sous-culture	n	C1	societe	subculture
+10806	fasciste	n	C1	societe	fascist
+10809	bilatéral	adj	C1	societe	bilateral
+10817	organisme de régulation	n	C1	societe	regulator
+10825	démographie, données démographiques	n	C1	societe	demographics
+10836	multiculturel	adj	C1	societe	multicultural
+10843	élitiste	adj	C1	societe	elitist
+10847	bureaucratique	adj	C1	societe	bureaucratic
+10885	aliénation, sentiment d'exclusion	n	C1	societe	alienation
+10888	féminité	n	C1	societe	femininity
+10894	seigneur de guerre	n	C1	societe	warlord
+10898	pacifiste	n	C1	societe	pacifist
+10906	sociologue	n	C1	societe	sociologist
+10918	coexistence	n	C1	societe	coexistence
+10950	groupe de réflexion	n	C1	societe	think tank
+10956	naturalisation	n	C1	societe	naturalisation
+10965	réhabiliter, réinsérer	v	C1	societe	to rehabilitate
+10979	présenter ses condoléances, rendre un dernier hommage	expr	C1	societe	to pay your respects
+10999	combler le fossé	expr	C1	societe	to bridge the gap
+10722	privé de ses droits	adj	C2	societe	disenfranchised
+10779	méritocratie	n	C2	societe	meritocracy
+10812	action de proximité, sensibilisation	n	C2	societe	outreach
+10822	sociétal	adj	C2	societe	societal
+10830	sous-comité	n	C2	societe	subcommittee
+10835	bourgeois	adj	C2	societe	bourgeois
+10845	paternaliste	adj	C2	societe	paternalistic
+10853	égalitaire	adj	C2	societe	egalitarian
+10858	philanthropique	adj	C2	societe	philanthropic
+10863	unilatéral	adj	C2	societe	unilateral
+10868	syndicaliste ; unioniste	n	C2	societe	unionist
+10873	aristocratique	adj	C2	societe	aristocratic
+10878	transnational	adj	C2	societe	transnational
+10884	insurrection	n	C2	societe	insurrection
+10899	quorum	n	C2	societe	quorum
+10907	bourgeoisie	n	C2	societe	bourgeoisie
+10914	dictatorial	adj	C2	societe	dictatorial
+10920	misogyne	n	C2	societe	misogynist
+10925	ascendant, suprématie	n	C2	societe	ascendancy
+10930	décadence	n	C2	societe	decadence
+10935	totalitarisme	n	C2	societe	totalitarianism
+10940	indigent	n	C2	societe	pauper
+10945	traditionaliste	n	C2	societe	traditionalist
+10964	cannibalisme	n	C2	societe	cannibalism
+11284	en prison	adv	A2	droit	in prison
+11004	suspect	n	B1	droit	suspect
+11011	meurtre	n	B1	droit	murder
+11026	défendre	v	B1	droit	defend
+11123	meurtre, tuerie	n	B1	droit	killing
+11213	excès de vitesse	n	B1	droit	speeding
+11237	braquage de banque	n	B1	droit	bank robbery
+11238	vol de voiture	n	B1	droit	car theft
+11246	trafiquant de drogue, dealer	n	B1	droit	drug dealer
+11272	porter plainte, faire une réclamation	expr	B1	droit	to make a complaint
+11274	enfreindre la loi	expr	B1	droit	to break the law
+11275	enfreindre le règlement	expr	B1	droit	to break the rules
+11276	payer une amende	expr	B1	droit	to pay a fine
+11280	commettre un crime	expr	B1	droit	to commit a crime
+11283	illégal, interdit par la loi	adj	B1	droit	against the law
+11286	en état d'arrestation	adj	B1	droit	under arrest
+11001	jury	n	B2	droit	jury
+11007	poursuivre en justice	v	B2	droit	sue
+11008	réclamation, demande d'indemnisation ; affirmation	n	B2	droit	claim
+11010	fraude	n	B2	droit	fraud
+11013	vandalisme	n	B2	droit	vandalism
+11014	vol à l'étalage	n	B2	droit	shoplifting
+11017	conseil juridique	n	B2	droit	legal advice
+11020	conditions générales	n	B2	droit	terms and conditions
+11024	salle d'audience	n	B2	droit	courtroom
+11027	empreinte digitale	n	B2	droit	fingerprint
+11029	menottes	n	B2	droit	handcuffs
+11032	système judiciaire	n	B2	droit	justice system
+11036	qui a droit à	adj	B2	droit	entitled
+11043	bail	n	B2	droit	lease
+11044	restitution de la caution	n	B2	droit	deposit refund
+11052	peine de mort	n	B2	droit	death penalty
+11057	système juridique	n	B2	droit	legal system
+11062	droits et devoirs	n	B2	droit	rights and duties
+11067	déposer une plainte	expr	B2	droit	file a complaint
+11068	infraction routière	n	B2	droit	traffic offence
+11069	amende pour excès de vitesse	n	B2	droit	speeding ticket
+11077	avocat de la défense	n	B2	droit	defence lawyer
+11079	non coupable	expr	B2	droit	not guilty
+11080	innocence	n	B2	droit	innocence
+11091	trafic de drogue	n	B2	droit	drug trafficking
+11103	objection	n	B2	droit	objection
+11111	protection des données	n	B2	droit	data protection
+11120	poursuites judiciaires	n	B2	droit	legal action
+11124	donner droit à	v	B2	droit	to entitle
+11126	piratage ; piraterie	n	B2	droit	piracy
+11127	voler à l'étalage	v	B2	droit	to shoplift
+11128	non autorisé	adj	B2	droit	unauthorised
+11130	mafia	n	B2	droit	mafia
+11211	délit de fuite	n	B2	droit	hit-and-run
+11212	conduite en état d'ivresse	n	B2	droit	drink-driving
+11214	points de pénalité (sur le permis)	n	B2	droit	penalty points
+11218	casier judiciaire	n	B2	droit	criminal record
+11219	détournement (d'avion, de véhicule)	n	B2	droit	hijacking
+11223	bail, contrat de location	n	B2	droit	tenancy agreement
+11233	permis de construire	n	B2	droit	planning permission
+11234	scène de crime	n	B2	droit	crime scene
+11236	vol à main armée	n	B2	droit	armed robbery
+11240	délinquance de rue	n	B2	droit	street crime
+11242	crime organisé	n	B2	droit	organised crime
+11244	usurpation d'identité	n	B2	droit	identity fraud
+11247	voiture des fuyards	n	B2	droit	getaway car
+11248	suspect numéro un	n	B2	droit	prime suspect
+11250	photo d'identité judiciaire	n	B2	droit	mugshot
+11254	peine de prison	n	B2	droit	prison sentence
+11255	surveillant de prison	n	B2	droit	prison officer
+11261	frais d'avocat, frais de justice	n	B2	droit	legal fees
+11264	équipe de la défense	n	B2	droit	defence team
+11277	ordre public	expr	B2	droit	law and order
+11278	voter une loi	expr	B2	droit	to pass a law
+11281	prendre effet, entrer en vigueur	expr	B2	droit	to take effect
+11285	en fuite, en cavale	adj	B2	droit	on the run
+11002	plaignant	n	C1	droit	plaintiff
+11006	liberté conditionnelle	n	C1	droit	parole
+11015	chantage	n	C1	droit	blackmail
+11019	clause	n	C1	droit	clause
+11023	marque déposée	n	C1	droit	trademark
+11030	mandat de perquisition	n	C1	droit	search warrant
+11034	faille juridique	n	C1	droit	loophole
+11038	faire appliquer	v	C1	droit	enforce
+11041	aide juridictionnelle	n	C1	droit	legal aid
+11046	complice	n	C1	droit	accomplice
+11049	travaux d'intérêt général	n	C1	droit	community service
+11053	traite des êtres humains	n	C1	droit	human trafficking
+11058	droit pénal	n	C1	droit	criminal law
+11063	cour d'appel	n	C1	droit	appeal court
+11066	porter plainte	expr	C1	droit	press charges
+11075	juré	n	C1	droit	juror
+11081	condamnation	n	C1	droit	conviction
+11088	homicide involontaire	n	C1	droit	manslaughter
+11092	contrefaçon	n	C1	droit	counterfeiting
+11099	plaider coupable	expr	C1	droit	to plead guilty
+11105	mandat d'arrêt	n	C1	droit	arrest warrant
+11113	fiqh (jurisprudence islamique)	n	C1	droit	fiqh
+11119	paperasserie	n	C1	droit	red tape
+11125	pénaliser	v	C1	droit	to penalise
+11132	exempté, exonéré	adj	C1	droit	exempt
+11139	détenu	n	C1	droit	inmate
+11148	médico-légal	adj	C1	droit	forensic
+11173	entrer sans autorisation	v	C1	droit	to trespass
+11190	non signalé	adj	C1	droit	unreported
+11210	ravisseur	n	C1	droit	kidnapper
+11217	tribunal de première instance	n	C1	droit	magistrates' court
+11222	accord de divorce	n	C1	droit	divorce settlement
+11229	confiscation	n	C1	droit	confiscation
+11235	vague de criminalité	n	C1	droit	crime wave
+11243	délinquance en col blanc	n	C1	droit	white-collar crime
+11251	assignation à résidence	n	C1	droit	house arrest
+11256	codétenu	n	C1	droit	cellmate
+11260	tribunal pour enfants	n	C1	droit	youth court
+11265	plaidoirie finale, réquisitoire	n	C1	droit	closing speech
+11269	demande d'indemnisation	n	C1	droit	compensation claim
+11279	porter un jugement	expr	C1	droit	to pass judgement
+11056	propriétaire légitime	n	C2	droit	lawful owner
+11082	acquittement	n	C2	droit	acquittal
+11095	common law, droit coutumier	n	C2	droit	common law
+11106	assignation à comparaître	n	C2	droit	subpoena
+11116	cour d'assises (GB)	n	C2	droit	crown court
+11138	obstruction	n	C2	droit	obstruction
+11146	officier d'état civil ; greffier	n	C2	droit	registrar
+11152	procédural	adj	C2	droit	procedural
+11157	d'appel	adj	C2	droit	appellate
+11163	promulgation	n	C2	droit	enactment
+11168	sollicitation ; racolage	n	C2	droit	solicitation
+11175	potence, gibet	n	C2	droit	gallows
+11180	complicité	n	C2	droit	complicity
+11186	y, à cela	adv	C2	droit	thereto
+11193	préambule	n	C2	droit	preamble
+11198	inculper, mettre en accusation	v	C2	droit	to indict
+11204	extorquer	v	C2	droit	to extort
+11225	ci-inclus, dans les présentes	adv	C2	droit	herein
+11268	séquestration, détention arbitraire	n	C2	droit	false imprisonment
+11287	alarme	n	A2	securite	alarm
+11317	voiture de police	n	A2	securite	police car
+11319	numéro d'urgence	n	A2	securite	emergency number
+11320	alarme incendie	n	A2	securite	fire alarm
+11327	mot de passe	n	A2	securite	password
+11329	caméra	n	A2	securite	camera
+11352	fermer la porte à clé	expr	A2	securite	lock the door
+11358	pompiers (corps)	n	A2	securite	fire brigade
+11359	camion de pompiers	n	A2	securite	fire engine
+11360	sortie de secours	n	A2	securite	fire exit
+11361	policière	n	A2	securite	policewoman
+11363	appeler la police	expr	A2	securite	to call the police
+11370	code PIN	n	A2	securite	PIN code
+11380	sol glissant	n	A2	securite	wet floor
+11406	la sécurité d'abord	expr	A2	securite	safety first
+11415	arme à feu, pistolet	n	A2	securite	gun
+11528	alarme de voiture	n	A2	securite	car alarm
+11558	en danger	adj	A2	securite	in danger
+11559	en feu	adj	A2	securite	on fire
+11288	détecteur de fumée	n	B1	securite	smoke detector
+11289	extincteur	n	B1	securite	fire extinguisher
+11290	issue de secours	n	B1	securite	emergency exit
+11291	trousse de premiers secours	n	B1	securite	first aid kit
+11303	volé	adj	B1	securite	stolen
+11304	déverrouillé	adj	B1	securite	unlocked
+11306	premiers secours	n	B1	securite	first aid
+11309	maître nageur sauveteur	n	B1	securite	lifeguard
+11311	blesser	v	B1	securite	to injure
+11318	services d'urgence	n	B1	securite	emergency services
+11334	signaler un crime	expr	B1	securite	report a crime
+11335	appel d'urgence	n	B1	securite	emergency call
+11341	glissant	adj	B1	securite	slippery
+11343	fragile	adj	B1	securite	fragile
+11345	consignes de sécurité	n	B1	securite	safety rules
+11348	sécurité routière	n	B1	securite	road safety
+11349	siège auto	n	B1	securite	child seat
+11353	code de sécurité	n	B1	securite	security code
+11362	flic	n	B1	securite	cop
+11368	caméra de surveillance	n	B1	securite	security camera
+11372	antivirus	n	B1	securite	antivirus
+11378	panneau d'avertissement	n	B1	securite	warning sign
+11379	attention à la marche	expr	B1	securite	mind the gap
+11385	détecteur de métaux	n	B1	securite	metal detector
+11390	catastrophe naturelle	n	B1	securite	natural disaster
+11391	kit de survie	n	B1	securite	survival kit
+11402	bouchons d'oreille	n	B1	securite	ear plugs
+11404	épingle à nourrice	n	B1	securite	safety pin
+11416	armée de l'air	n	B1	securite	air force
+11417	shérif	n	B1	securite	sheriff
+11541	fourgon de police	n	B1	securite	police van
+11542	chien policier	n	B1	securite	police dog
+11553	sécurité incendie	n	B1	securite	fire safety
+11554	à l'abri de	adj	B1	securite	safe from
+11555	mettre le feu à	expr	B1	securite	to set fire to
+11292	intrus	n	B2	securite	intruder
+11294	cambrioleur	n	B2	securite	burglar
+11296	alerter	v	B2	securite	to alert
+11297	vulnérable	adj	B2	securite	vulnerable
+11298	prudent	adj	B2	securite	cautious
+11305	patrouiller	v	B2	securite	to patrol
+11307	évacuation	n	B2	securite	evacuation
+11308	sauveteur	n	B2	securite	rescuer
+11312	entorse	n	B2	securite	sprain
+11313	antiseptique	n	B2	securite	antiseptic
+11314	exercice d'évacuation	n	B2	securite	fire drill
+11321	escalier de secours	n	B2	securite	fire escape
+11322	point de rassemblement	n	B2	securite	assembly point
+11323	lunettes de protection	n	B2	securite	safety glasses
+11324	casque de chantier	n	B2	securite	hard hat
+11325	gilet fluorescent	n	B2	securite	high-visibility vest
+11326	canot de sauvetage	n	B2	securite	lifeboat
+11328	vidéosurveillance	n	B2	securite	CCTV
+11330	pickpocket	n	B2	securite	pickpocket
+11331	arnaque	n	B2	securite	scam
+11332	arnaqueur	n	B2	securite	scammer
+11337	ambulancier, secouriste	n	B2	securite	paramedic
+11347	confinement	n	B2	securite	lockdown
+11350	coussin gonflable	n	B2	securite	airbag
+11351	veste réfléchissante	n	B2	securite	reflective jacket
+11356	analyse antivirus	n	B2	securite	virus scan
+11357	trousse d'urgence	n	B2	securite	emergency kit
+11364	voleur à l'étalage	n	B2	securite	shoplifter
+11367	videur	n	B2	securite	bouncer
+11371	pirater	v	B2	securite	to hack
+11373	bouée de sauvetage	n	B2	securite	lifebuoy
+11374	noyade	n	B2	securite	drowning
+11376	garde-côte	n	B2	securite	coastguard
+11377	secours en montagne	n	B2	securite	mountain rescue
+11381	haute tension	n	B2	securite	high voltage
+11382	explosif	n	B2	securite	explosive
+11383	alerte à la bombe	n	B2	securite	bomb scare
+11384	terroriste	n	B2	securite	terrorist
+11386	fouille corporelle	n	B2	securite	body search
+11387	CRS, police antiémeute	n	B2	securite	riot police
+11389	état d'urgence	n	B2	securite	state of emergency
+11392	survivant, rescapé	n	B2	securite	survivor
+11395	légitime défense, autodéfense	n	B2	securite	self-defence
+11396	bombe au poivre	n	B2	securite	pepper spray

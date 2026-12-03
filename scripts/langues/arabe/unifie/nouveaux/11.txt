@@ -1,0 +1,372 @@
+806 | caractere | أَنَاقَةٌ | élégance | n | B2 | anāqa | - | تَتَمَيَّزُ الْمُدَرِّسَةُ بِأَنَاقَتِهَا وَهُدُوئِهَا. | L'enseignante se distingue par son élégance et son calme.
+812 | caractere | أَصَالَةٌ | originalité, authenticité | n | B2 | aṣāla | - | أُعْجِبْتُ بِأَصَالَةِ فِكْرَةِ الْكِتَابِ. | J'ai admiré l'originalité de l'idée du livre.
+814 | caractere | مُثَابَرَةٌ | persévérance | n | B2 | muthābara | - | بِالْمُثَابَرَةِ نَجَحَ الطَّالِبُ فِي الِامْتِحَانِ. | Grâce à la persévérance, l'étudiant a réussi l'examen.
+815 | caractere | عَزِيمَةٌ | résolution, volonté ferme | n | B2 | ʿazīma | عَزَائِمُ | يَمْلِكُ الشَّابُّ عَزِيمَةً لَا تَلِينُ. | Le jeune homme a une résolution qui ne faiblit pas.
+816 | caractere | اِلْتِزَامٌ بِالْمَوَاعِيدِ | ponctualité | n | B2 | iltizām bi-l-mawāʿīd | - | الِالْتِزَامُ بِالْمَوَاعِيدِ صِفَةٌ مُهِمَّةٌ فِي الْعَمَلِ. | La ponctualité est une qualité importante au travail.
+826 | caractere | غَبَاءٌ | stupidité, bêtise | n | B2 | ghabāʾ | - | يَدُلُّ تَصَرُّفُهُ عَلَى غَبَاءٍ كَبِيرٍ. | Sa conduite montre une grande bêtise.
+896 | caractere | حَالِمٌ | rêveur | n | B2 | ḥālim | حَالِمُونَ | الْحَالِمُ يَرَى مَا لَا يَرَاهُ غَيْرُهُ. | Le rêveur voit ce que les autres ne voient pas.
+903 | caractere | غَشَّاشٌ | tricheur, fraudeur | n | B2 | ghashshāsh | غَشَّاشُونَ | طَرَدَ الْمُعَلِّمُ الطَّالِبَ الْغَشَّاشَ مِنَ الْقَاعَةِ. | Le professeur a renvoyé de la salle l'élève tricheur.
+989 | caractere | قِلَّةُ أَدَبٍ | impolitesse, grossièreté | n | B2 | qillat adab | - | قِلَّةُ الْأَدَبِ مَعَ الْكِبَارِ عَيْبٌ كَبِيرٌ. | L'impolitesse envers les aînés est un grave défaut.
+973 | caractere | مَهَارَةٌ يَدَوِيَّةٌ | habileté manuelle, dextérité | n | B2 | mahāra yadawiyya | مَهَارَاتٌ يَدَوِيَّةٌ | يَحْتَاجُ الْخَيَّاطُ إِلَى مَهَارَةٍ يَدَوِيَّةٍ عَالِيَةٍ. | Le tailleur a besoin d'une grande habileté manuelle.
+687 | caractere | رَحْبُ الصَّدْرِ | ouvert d'esprit, patient | adj | C1 | raḥb aṣ-ṣadr | - | كَانَ جَدِّي رَحْبَ الصَّدْرِ يَسْتَمِعُ إِلَى كُلِّ الْآرَاءِ. | Mon grand-père était ouvert d'esprit et écoutait toutes les opinions.
+703 | caractere | تَعَاطُفٌ | sympathie, empathie | n | C1 | taʿāṭuf | - | أَشْعُرُ بِتَعَاطُفٍ كَبِيرٍ مَعَ الْمَرْضَى. | Je ressens une grande sympathie pour les malades.
+713 | caractere | مَرَحٌ | gaieté, entrain | n | C1 | maraḥ | - | مَلَأَ الْأَطْفَالُ الْحَفْلَةَ مَرَحًا. | Les enfants ont rempli la fête de gaieté.
+727 | caractere | حَازِمٌ | ferme, résolu | adj | C1 | ḥāzim | حَازِمَةٌ · حَازِمُونَ | كَانَ الْقَائِدُ حَازِمًا فِي قَرَارَاتِهِ. | Le chef était ferme dans ses décisions.
+730 | caractere | مُخَادِعٌ | trompeur, fourbe | adj | C1 | mukhādiʿ | مُخَادِعَةٌ · مُخَادِعُونَ | لَا تَثِقْ بِالتَّاجِرِ الْمُخَادِعِ. | Ne fais pas confiance au commerçant trompeur.
+734 | caractere | نَمَّامٌ | rapporteur, colporteur de ragots | adj | C1 | nammām | نَمَّامُونَ | الشَّخْصُ النَّمَّامُ يُفْسِدُ الْعَلَاقَاتِ بَيْنَ النَّاسِ. | Celui qui colporte des ragots abîme les relations entre les gens.
+757 | caractere | سَرِيعُ الْغَضَبِ | colérique, qui se fâche vite | adj | C1 | sarīʿ al-ghaḍab | - | كَانَ جَدِّي سَرِيعَ الْغَضَبِ وَسَرِيعَ الرِّضَا. | Mon grand-père se fâchait vite et se calmait vite.
+766 | caractere | ذُو مَبَادِئَ | qui a des principes | adj | C1 | dhū mabādiʾ | - | الْقَاضِي رَجُلٌ ذُو مَبَادِئَ لَا يَتَنَازَلُ عَنْهَا. | Le juge est un homme de principes qui n'y renonce pas.
+769 | caractere | مُرَاوِغٌ | fuyant, rusé | adj | C1 | murāwigh | مُرَاوِغَةٌ · مُرَاوِغُونَ | كَانَ الْخَصْمُ مُرَاوِغًا فِي أَجْوِبَتِهِ. | L'adversaire était fuyant dans ses réponses.
+782 | caractere | مُثَابِرٌ | persévérant | adj | C1 | muthābir | مُثَابِرَةٌ · مُثَابِرُونَ | الطَّالِبُ الْمُثَابِرُ يَصِلُ إِلَى هَدَفِهِ. | L'élève persévérant atteint son but.
+807 | caractere | فِطْرِيٌّ | inné, instinctif | adj | C1 | fiṭrī | فِطْرِيَّةٌ · فِطْرِيُّونَ | الْخَوْفُ مِنَ الظَّلَامِ شُعُورٌ فِطْرِيٌّ عِنْدَ الْأَطْفَالِ. | La peur du noir est un sentiment inné chez les enfants.
+810 | caractere | مُرْتَابٌ | méfiant, soupçonneux | adj | C1 | murtāb | مُرْتَابَةٌ · مُرْتَابُونَ | كَانَ الْعَجُوزُ مُرْتَابًا فِي كُلِّ غَرِيبٍ. | Le vieil homme se méfiait de tout étranger.
+817 | caractere | مُشَاكِسٌ | querelleur, hargneux | adj | C1 | mushākis | مُشَاكِسَةٌ · مُشَاكِسُونَ | جَارُنَا رَجُلٌ مُشَاكِسٌ يُخَاصِمُ الْجَمِيعَ. | Notre voisin est un homme querelleur qui se dispute avec tout le monde.
+825 | caractere | رُجُولِيٌّ | viril | adj | C1 | rujūlī | رُجُولِيَّةٌ | يَتَمَيَّزُ صَوْتُهُ بِنَبْرَةٍ رُجُولِيَّةٍ. | Sa voix se distingue par un ton viril.
+829 | caractere | اِعْتِدَالٌ | modération | n | C1 | iʿtidāl | - | الِاعْتِدَالُ فِي الْأَكْلِ يَحْفَظُ الصِّحَّةَ. | La modération dans la nourriture préserve la santé.
+832 | caractere | مُحْتَالٌ | escroc | n | C1 | muḥtāl | مُحْتَالُونَ | قَبَضَتِ الشُّرْطَةُ عَلَى الْمُحْتَالِ. | La police a arrêté l'escroc.
+835 | caractere | بَغِيضٌ | odieux, détestable | adj | C1 | baghīḍ | بَغِيضَةٌ · بَغِيضُونَ | تَصَرُّفُهُ مَعَ الْجِيرَانِ بَغِيضٌ. | Sa conduite envers les voisins est odieuse.
+842 | caractere | تَبْذِيرٌ | prodigalité, gaspillage | n | C1 | tabdhīr | - | التَّبْذِيرُ فِي الطَّعَامِ مَنْهِيٌّ عَنْهُ فِي الْإِسْلَامِ. | Le gaspillage de nourriture est interdit en islam.
+845 | caractere | مُهْمِلٌ | négligent | adj | C1 | muhmil | مُهْمِلَةٌ · مُهْمِلُونَ | الْعَامِلُ الْمُهْمِلُ قَدْ يَخْسَرُ وَظِيفَتَهُ. | L'ouvrier négligent peut perdre son emploi.
+851 | caractere | سَذَاجَةٌ | naïveté | n | C1 | sadhāja | - | أَضْحَكَتْنِي سَذَاجَةُ الطِّفْلِ. | La naïveté de l'enfant m'a fait rire.
+854 | caractere | صُمُودٌ | résilience, fermeté face à l'épreuve | n | C1 | ṣumūd | - | أَدْهَشَنِي صُمُودُ النَّاسِ بَعْدَ الزِّلْزَالِ. | La résilience des gens après le séisme m'a étonné.
+858 | caractere | بَرَاعَةٌ | ingéniosité, brio | n | C1 | barāʿa | - | أُعْجِبْتُ بِبَرَاعَةِ الْمُهَنْدِسِ فِي حَلِّ الْمُشْكِلَةِ. | J'ai admiré l'ingéniosité de l'ingénieur à résoudre le problème.
+897 | caractere | مُبْتَكِرٌ | inventif, novateur | adj | C1 | mubtakir | مُبْتَكِرَةٌ · مُبْتَكِرُونَ | هِيَ طَالِبَةٌ مُبْتَكِرَةٌ تَجِدُ حُلُولًا جَدِيدَةً. | C'est une étudiante inventive qui trouve des solutions nouvelles.
+1008 | caractere | سَاخِرٌ | sarcastique, moqueur | adj | C1 | sākhir | سَاخِرَةٌ · سَاخِرُونَ | ابْتَسَمَ الرَّجُلُ ابْتِسَامَةً سَاخِرَةً. | L'homme a eu un sourire narquois.
+1017 | caractere | عَدَمُ النُّضْجِ | immaturité | n | C1 | ʿadam an-nuḍj | - | يَدُلُّ تَصَرُّفُهُ عَلَى عَدَمِ النُّضْجِ. | Sa conduite révèle de l'immaturité.
+1054 | caractere | بِدَمٍ بَارِدٍ | de sang-froid | expr | C1 | bi-dam bārid | - | اِرْتَكَبَ الْمُجْرِمُ جَرِيمَتَهُ بِدَمٍ بَارِدٍ. | Le criminel a commis son crime de sang-froid.
+1057 | caractere | هَادِئُ الصَّوْتِ | à la voix douce | adj | C1 | hādiʾ aṣ-ṣawt | - | الْمُعَلِّمُ هَادِئُ الصَّوْتِ وَلَطِيفُ الْكَلَامِ. | Le maître a la voix douce et des paroles aimables.
+706 | caractere | إِيثَارِيٌّ | altruiste | adj | C2 | īthārī | إِيثَارِيَّةٌ · إِيثَارِيُّونَ | الْمُتَطَوِّعُ إِنْسَانٌ إِيثَارِيٌّ يُقَدِّمُ غَيْرَهُ عَلَى نَفْسِهِ. | Le bénévole est altruiste : il met les autres avant lui-même.
+794 | caractere | بَشُوشٌ | avenant, au visage souriant | adj | C1 | bashūsh | - | جَدِّي رَجُلٌ بَشُوشٌ يَسْتَقْبِلُ ضُيُوفَهُ بِابْتِسَامَةٍ. | Mon grand-père est avenant et accueille ses invités avec un sourire.
+860 | caractere | غَرَابَةُ أَطْوَارٍ | excentricité | n | C2 | gharābat aṭwār | - | اِشْتُهِرَ الْعَالِمُ بِغَرَابَةِ أَطْوَارِهِ. | Le savant était célèbre pour son excentricité.
+901 | caractere | نَابِغَةٌ | prodige, génie précoce | n | C1 | nābigha | نَوَابِغُ | كَانَ نَابِغَةً فِي الرِّيَاضِيَّاتِ مُنْذُ صِغَرِهِ. | Il était un prodige en mathématiques depuis son enfance.
+911 | caractere | جَشَعٌ | cupidité, avidité | n | C2 | jashaʿ | - | أَهْلَكَ الْجَشَعُ كَثِيرًا مِنَ التُّجَّارِ. | La cupidité a perdu beaucoup de commerçants.
+911 | caractere | بُخْلٌ | avarice | n | B2 | bukhl | - | الْبُخْلُ صِفَةٌ مَذْمُومَةٌ عِنْدَ النَّاسِ. | L'avarice est un défaut blâmé par les gens.
+921 | caractere | مُتَسَلِّطٌ | autoritaire, dominateur | adj | C2 | mutasallit | مُتَسَلِّطَةٌ · مُتَسَلِّطُونَ | لَا يُحِبُّ الْمُوَظَّفُونَ مُدِيرًا مُتَسَلِّطًا. | Les employés n'aiment pas un directeur autoritaire.
+941 | adjectifs | عَصِيٌّ | rebelle, qui résiste (à) | adj | C2 | ʿaṣiyy | عَصِيَّةٌ | هٰذِهِ الْمُشْكِلَةُ عَصِيَّةٌ عَلَى الْحَلِّ. | Ce problème résiste à toute solution.
+1004 | caractere | نَزْوَةٌ | caprice, lubie | n | C2 | nazwa | نَزَوَاتٌ | اِشْتَرَى السَّاعَةَ لِنَزْوَةٍ عَابِرَةٍ. | Il a acheté la montre sur un caprice passager.
+1012 | caractere | طُفُولِيٌّ | infantile, puéril | adj | C2 | ṭufūlī | طُفُولِيَّةٌ · طُفُولِيُّونَ | تَصَرُّفُهُ طُفُولِيٌّ لَا يَلِيقُ بِرَجُلٍ كَبِيرٍ. | Sa conduite est puérile et ne convient pas à un grand homme.
++ | caractere | كَتُومٌ | discret, qui garde les secrets | adj | B2 | katūm | - | أُخْتِي كَتُومٌ لَا تُفْشِي سِرَّ أَحَدٍ. | Ma sœur est discrète : elle ne dévoile le secret de personne.
+12139 | verbes | مَزَحَ | plaisanter | v | A2 | mazaḥa | يَمْزَحُ · مُزَاحٌ | كَانَ أَبِي يَمْزَحُ مَعَنَا كَثِيرًا. | Mon père plaisantait beaucoup avec nous.
+12128 | verbes-plus | تَدَفَّأَ | se réchauffer, se tenir chaud | v | A2 | tadaffaʾa | يَتَدَفَّأُ · تَدَفُّؤٌ | تَدَفَّأْنَا بِجَانِبِ الْمِدْفَأَةِ. | Nous nous sommes réchauffés près du poêle.
+12463 | verbes | بَذَلَ | déployer, consacrer (un effort) | v | A2 | badhala | يَبْذُلُ · بَذْلٌ | بَذَلَ الطَّالِبُ جُهْدًا كَبِيرًا فِي الدِّرَاسَةِ. | L'étudiant a fait un grand effort dans ses études.
+12495 | verbes | خَطَا | faire un pas, avancer | v | A2 | khaṭā | يَخْطُو · خَطْوٌ | خَطَا الطِّفْلُ خُطْوَتَهُ الْأُولَى. | L'enfant a fait son premier pas.
+12479 | verbes | ضَجَّ | faire du bruit, retentir | v | A2 | ḍajja | يَضِجُّ · ضَجِيجٌ | ضَجَّ الصَّفُّ بِأَصْوَاتِ التَّلَامِيذِ. | La classe a retenti des voix des élèves.
+12067 | verbes-plus | أَرْبَكَ | embrouiller, déconcerter | v | B1 | arbaka | يُرْبِكُ · إِرْبَاكٌ | أَرْبَكَنِي السُّؤَالُ الْمُفَاجِئُ. | La question inattendue m'a déconcerté.
+12068 | verbes-plus | أَتْلَفَ | endommager, détériorer | v | B1 | atlafa | يُتْلِفُ · إِتْلَافٌ | أَتْلَفَ الْمَاءُ الْكُتُبَ الْقَدِيمَةَ. | L'eau a endommagé les vieux livres.
+12073 | verbes | طَفَا | flotter | v | B1 | ṭafā | يَطْفُو · طَفْوٌ | تَطْفُو الْخَشَبَةُ عَلَى سَطْحِ الْمَاءِ. | Le morceau de bois flotte à la surface de l'eau.
+12078 | verbes-plus | عَدَّدَ | énumérer | v | B1 | ʿaddada | يُعَدِّدُ · تَعْدِيدٌ | عَدَّدَ الْمُعَلِّمُ فَوَائِدَ الْقِرَاءَةِ. | Le maître a énuméré les bienfaits de la lecture.
+12085 | verbes-plus | اِنْتَقَى | sélectionner, choisir avec soin | v | B1 | intaqā | يَنْتَقِي · اِنْتِقَاءٌ | اِنْتَقَى الْمُدَرِّبُ أَفْضَلَ اللَّاعِبِينَ. | L'entraîneur a sélectionné les meilleurs joueurs.
+12086 | verbes-plus | أَلْصَقَ | coller | v | B1 | alṣaqa | يُلْصِقُ · إِلْصَاقٌ | أَلْصَقْتُ الصُّورَةَ فِي الدَّفْتَرِ. | J'ai collé la photo dans le cahier.
+12102 | verbes-plus | خَيَّبَ | décevoir | v | B1 | khayyaba | يُخَيِّبُ · تَخْيِيبٌ | لَا تُخَيِّبْ أَمَلَ وَالِدَيْكَ. | Ne déçois pas l'espoir de tes parents.
+12116 | verbes-plus | اِسْتَفَزَّ | exaspérer, agacer | v | B1 | istafazza | يَسْتَفِزُّ · اِسْتِفْزَازٌ | اِسْتَفَزَّنِي كَلَامُهُ الْوَقِحُ. | Ses paroles insolentes m'ont agacé.
+12130 | verbes-plus | تَشَوَّقَ | avoir hâte, aspirer (à) | v | B1 | tashawwaqa | يَتَشَوَّقُ · تَشَوُّقٌ | أَتَشَوَّقُ إِلَى رُؤْيَةِ أُسْرَتِي. | J'ai hâte de revoir ma famille.
+12141 | verbes | فَرَكَ | frotter | v | B1 | faraka | يَفْرُكُ · فَرْكٌ | فَرَكَ الْوَلَدُ يَدَيْهِ مِنَ الْبَرْدِ. | Le garçon s'est frotté les mains à cause du froid.
+12149 | verbes-plus | أَمَلَّ | ennuyer, lasser | v | B1 | amalla | يُمِلُّ · إِمْلَالٌ | أَمَلَّنِي الْحَدِيثُ الطَّوِيلُ. | La longue conversation m'a ennuyé.
+12155 | verbes | سَحَرَ | charmer, fasciner, ensorceler | v | B1 | saḥara | يَسْحَرُ · سِحْرٌ | سَحَرَ جَمَالُ الْمَنْظَرِ كُلَّ مَنْ رَآهُ. | La beauté du paysage a fasciné tous ceux qui l'ont vu.
+12156 | verbes | حَجَلَ | sautiller (sur un pied) | v | B1 | ḥajala | يَحْجِلُ · حَجْلٌ | حَجَلَ الطِّفْلُ عَلَى رِجْلٍ وَاحِدَةٍ. | L'enfant a sauté à cloche-pied.
+12165 | verbes-plus | بَسَّطَ | simplifier | v | B1 | bassaṭa | يُبَسِّطُ · تَبْسِيطٌ | بَسَّطَ الْمُعَلِّمُ الدَّرْسَ لِلتَّلَامِيذِ. | Le maître a simplifié la leçon pour les élèves.
+12064 | verbes | أَسَرَ | capturer, faire prisonnier | v | B2 | asara | يَأْسِرُ · أَسْرٌ | أَسَرَ الْجُنُودُ قَائِدَ الْعَدُوِّ. | Les soldats ont capturé le chef ennemi.
+12071 | verbes-plus | أَلْهَى | distraire, détourner (de) | v | B2 | alhā | يُلْهِي · إِلْهَاءٌ | أَلْهَتْنِي الْأَلْعَابُ عَنِ الدِّرَاسَةِ. | Les jeux m'ont détourné de mes études.
+12088 | verbes | مَالَ | pencher, incliner (vers) | v | B2 | māla | يَمِيلُ · مَيْلٌ | يَمِيلُ الطِّفْلُ إِلَى اللَّعِبِ أَكْثَرَ مِنَ الدِّرَاسَةِ. | L'enfant a plus de goût pour le jeu que pour l'étude.
+12104 | verbes-plus | أَبْرَزَ | mettre en relief, souligner | v | B2 | abraza | يُبْرِزُ · إِبْرَازٌ | أَبْرَزَ الْكَاتِبُ أَهَمِّيَّةَ الْقِرَاءَةِ. | L'auteur a souligné l'importance de la lecture.
+12106 | verbes-plus | حَفَّزَ | motiver, stimuler | v | B2 | ḥaffaza | يُحَفِّزُ · تَحْفِيزٌ | يُحَفِّزُ الْمُعَلِّمُ تَلَامِيذَهُ عَلَى الْقِرَاءَةِ. | Le maître motive ses élèves à lire.
+12112 | verbes-plus | تَنَوَّعَ | varier, être varié | v | B2 | tanawwaʿa | يَتَنَوَّعُ · تَنَوُّعٌ | تَتَنَوَّعُ الْأَطْعِمَةُ فِي الْمَطْبَخِ الْعَرَبِيِّ. | Les plats varient dans la cuisine arabe.
+12114 | verbes-plus | اِمْتَصَّ | absorber | v | B2 | imtaṣṣa | يَمْتَصُّ · اِمْتِصَاصٌ | يَمْتَصُّ الْقُمَاشُ الْمَاءَ بِسُرْعَةٍ. | Le tissu absorbe l'eau rapidement.
+12218 | verbes | مَصَّ | sucer | v | B2 | maṣṣa | يَمُصُّ · مَصٌّ | يَمُصُّ الرَّضِيعُ الْحَلِيبَ. | Le nourrisson tète le lait.
+12123 | verbes | جَفَّ | s'assécher, tarir | v | B2 | jaffa | يَجِفُّ · جَفَافٌ | جَفَّ النَّهْرُ فِي الصَّيْفِ. | La rivière s'est asséchée en été.
+12125 | verbes-plus | دَافَعَ | défendre, se défendre | v | B2 | dāfaʿa | يُدَافِعُ · دِفَاعٌ | دَافَعَ الْمُحَامِي عَنْ مُوَكِّلِهِ. | L'avocat a défendu son client.
+12138 | manger-boire | طَحَنَ | moudre, broyer | v | B2 | ṭaḥana | يَطْحَنُ · طَحْنٌ | طَحَنَ الْفَلَّاحُ الْقَمْحَ. | Le paysan a moulu le blé.
+12142 | verbes | صَفَعَ | gifler | v | B2 | ṣafaʿa | يَصْفَعُ · صَفْعٌ | صَفَعَ الرَّجُلُ الْغَاضِبُ خَصْمَهُ. | L'homme en colère a giflé son adversaire.
+12451 | verbes-plus | رَبَّتَ | donner une tape, tapoter | v | B2 | rabbata | يُرَبِّتُ · تَرْبِيتٌ | رَبَّتَ الْمُعَلِّمُ عَلَى كَتِفِ التِّلْمِيذِ. | Le maître a tapoté l'épaule de l'élève.
+12143 | verbes | بَصَقَ | cracher | v | B2 | baṣaqa | يَبْصُقُ · بَصْقٌ | لَا يَجُوزُ أَنْ يَبْصُقَ الْإِنْسَانُ فِي الشَّارِعِ. | On ne doit pas cracher dans la rue.
+12153 | verbes-plus | اِجْتَاحَ | ravager, submerger | v | B2 | ijtāḥa | يَجْتَاحُ · اِجْتِيَاحٌ | اِجْتَاحَ الْفَيَضَانُ الْقُرَى الْمُجَاوِرَةَ. | L'inondation a ravagé les villages voisins.
+12157 | verbes-plus | أَفْزَعَ | épouvanter, effrayer | v | B2 | afzaʿa | يُفْزِعُ · إِفْزَاعٌ | أَفْزَعَنِي صَوْتُ الرَّعْدِ. | Le bruit du tonnerre m'a épouvanté.
+12166 | verbes | صَعَقَ | foudroyer, sidérer | v | B2 | ṣaʿaqa | يَصْعَقُ · صَعْقٌ | صَعَقَنِي الْخَبَرُ الْمُفَاجِئُ. | La nouvelle soudaine m'a sidéré.
+12168 | verbes-plus | ضَخَّمَ | amplifier, grossir (une affaire) | v | B2 | ḍakhkhama | يُضَخِّمُ · تَضْخِيمٌ | ضَخَّمَتِ الصَّحِيفَةُ الْخَبَرَ. | Le journal a amplifié la nouvelle.
+12182 | verbes-plus | شَوَّشَ | brouiller, perturber | v | B2 | shawwasha | يُشَوِّشُ · تَشْوِيشٌ | يُشَوِّشُ الضَّجِيجُ عَلَى تَرْكِيزِي. | Le bruit perturbe ma concentration.
+12188 | verbes-plus | حَلَّقَ | planer, voler en cercle | v | B2 | ḥallaqa | يُحَلِّقُ · تَحْلِيقٌ | تُحَلِّقُ الطَّائِرَةُ فَوْقَ الْمَدِينَةِ. | L'avion vole au-dessus de la ville.
+12195 | verbes-plus | تَمْتَمَ | marmonner | v | B2 | tamtama | يُتَمْتِمُ · تَمْتَمَةٌ | تَمْتَمَ الرَّجُلُ بِكَلِمَاتٍ لَمْ أَفْهَمْهَا. | L'homme a marmonné des mots que je n'ai pas compris.
+12509 | verbes-plus | أَدْرَجَ | insérer, faire figurer | v | B2 | adraja | يُدْرِجُ · إِدْرَاجٌ | أَدْرَجَ الْمُدِيرُ اسْمَهُ فِي الْقَائِمَةِ. | Le directeur a fait figurer son nom sur la liste.
+12220 | verbes-plus | اِهْتَزَّ | vibrer, être secoué | v | B2 | ihtazza | يَهْتَزُّ · اِهْتِزَازٌ | اِهْتَزَّ الْهَاتِفُ عَلَى الطَّاوِلَةِ. | Le téléphone a vibré sur la table.
+12221 | verbes-plus | أَضْعَفَ | affaiblir | v | B2 | aḍʿafa | يُضْعِفُ · إِضْعَافٌ | أَضْعَفَ الْمَرَضُ جِسْمَهُ. | La maladie a affaibli son corps.
+12222 | verbes-plus | تَفَاقَمَ | s'aggraver, empirer | v | B2 | tafāqama | يَتَفَاقَمُ · تَفَاقُمٌ | تَفَاقَمَتِ الْأَزْمَةُ الِاقْتِصَادِيَّةُ. | La crise économique s'est aggravée.
+12376 | verbes-plus | تَدَهْوَرَ | se détériorer | v | B2 | tadahwara | يَتَدَهْوَرُ · تَدَهْوُرٌ | تَدَهْوَرَتْ صِحَّتُهُ بَعْدَ الْعَمَلِيَّةِ. | Sa santé s'est détériorée après l'opération.
+12224 | verbes-plus | نَسَّقَ | coordonner | v | B2 | nassaqa | يُنَسِّقُ · تَنْسِيقٌ | نَسَّقَ الْمُدِيرُ الْعَمَلَ بَيْنَ الْأَقْسَامِ. | Le directeur a coordonné le travail entre les services.
+12225 | verbes-plus | فَعَّلَ | activer | v | B2 | faʿʿala | يُفَعِّلُ · تَفْعِيلٌ | فَعَّلْتُ الْخِدْمَةَ عَلَى هَاتِفِي. | J'ai activé le service sur mon téléphone.
+12231 | verbes | قَطَرَ | goutter, dégouliner | v | B2 | qaṭara | يَقْطُرُ · قَطْرٌ | يَقْطُرُ الْمَاءُ مِنَ الصُّنْبُورِ. | L'eau goutte du robinet.
+12242 | verbes-plus | أَرْخَى | desserrer, relâcher | v | B2 | arkhā | يُرْخِي · إِرْخَاءٌ | أَرْخَى الرَّجُلُ رِبَاطَ عُنُقِهِ. | L'homme a desserré sa cravate.
+12244 | verbes-plus | لَيَّنَ | adoucir, ramollir | v | B2 | layyana | يُلَيِّنُ · تَلْيِينٌ | لَيَّنَتِ الْحَرَارَةُ الشَّمْعَ. | La chaleur a ramolli la cire.
+12379 | verbes | شَحَذَ | aiguiser | v | B2 | shaḥadha | يَشْحَذُ · شَحْذٌ | شَحَذَ الْحَدَّادُ السِّكِّينَ. | Le forgeron a aiguisé le couteau.
+12379 | verbes | بَرَى | tailler (un crayon) | v | B2 | barā | يَبْرِي · بَرْيٌ | بَرَى التِّلْمِيذُ قَلَمَ الرَّصَاصِ. | L'élève a taillé son crayon.
+12450 | verbes | جَرَّ | traîner, remorquer | v | B2 | jarra | يَجُرُّ · جَرٌّ | جَرَّ الْجَرَّارُ الْعَرَبَةَ. | Le tracteur a remorqué la charrette.
+12075 | verbes-plus | لَمَّحَ | faire allusion, sous-entendre | v | C1 | lammaḥa | يُلَمِّحُ · تَلْمِيحٌ | لَمَّحَ الْوَزِيرُ إِلَى تَغْيِيرٍ قَرِيبٍ. | Le ministre a laissé entendre un changement prochain.
+12121 | verbes-plus | تَطَابَقَ | concorder, correspondre exactement | v | C1 | taṭābaqa | يَتَطَابَقُ · تَطَابُقٌ | تَطَابَقَتْ أَقْوَالُ الشُّهُودِ. | Les déclarations des témoins concordent.
+12145 | verbes-plus | خَفَّفَ | alléger, soulager | v | C1 | khaffafa | يُخَفِّفُ · تَخْفِيفٌ | خَفَّفَ الدَّوَاءُ أَلَمَهُ. | Le médicament a soulagé sa douleur.
+12173 | verbes-plus | تَفَوَّهَ | proférer, lâcher (des mots) | v | C1 | tafawwaha | يَتَفَوَّهُ · تَفَوُّهٌ | لَمْ يَتَفَوَّهْ بِكَلِمَةٍ طَوَالَ الْجَلْسَةِ. | Il n'a pas prononcé un mot pendant toute la séance.
+12191 | verbes-plus | عَرَّضَ | exposer (à un danger), mettre en péril | v | C1 | ʿarraḍa | يُعَرِّضُ · تَعْرِيضٌ | عَرَّضَ السَّائِقُ الرُّكَّابَ لِلْخَطَرِ. | Le conducteur a exposé les passagers au danger.
+12243 | verbes-plus | تَلَمَّسَ | tâtonner, chercher à tâtons | v | C1 | talammasa | يَتَلَمَّسُ · تَلَمُّسٌ | تَلَمَّسَ الرَّجُلُ طَرِيقَهُ فِي الظَّلَامِ. | L'homme a cherché son chemin à tâtons dans l'obscurité.
+12253 | verbes | رَنَّ | retentir, sonner | v | B2 | ranna | يَرِنُّ · رَنِينٌ | رَنَّ الْجَرَسُ فِي الْمَدْرَسَةِ. | La cloche a sonné à l'école.
+12256 | verbes-plus | تَفَتَّتَ | s'effriter, s'émietter | v | C1 | tafattata | يَتَفَتَّتُ · تَفَتُّتٌ | تَفَتَّتَ الْخُبْزُ الْقَدِيمُ فِي يَدِي. | Le vieux pain s'est émietté dans ma main.
+12259 | verbes-plus | تَبَايَنَ | diverger, différer fortement | v | C1 | tabāyana | يَتَبَايَنُ · تَبَايُنٌ | تَبَايَنَتْ آرَاءُ الْخُبَرَاءِ حَوْلَ الْقَضِيَّةِ. | Les avis des experts ont divergé sur la question.
+12273 | verbes-plus | خَشْخَشَ | bruisser, faire un bruit de froissement | v | C1 | khashkhasha | يُخَشْخِشُ · خَشْخَشَةٌ | خَشْخَشَتِ الْأَوْرَاقُ الْجَافَّةُ تَحْتَ قَدَمَيَّ. | Les feuilles sèches ont bruissé sous mes pieds.
+12327 | verbes-plus | تَأَوَّهَ | gémir, pousser un soupir de douleur | v | C1 | taʾawwaha | يَتَأَوَّهُ · تَأَوُّهٌ | تَأَوَّهَ الْمَرِيضُ مِنْ شِدَّةِ الْأَلَمِ. | Le malade a gémi sous l'effet de la douleur.
+12392 | verbes-plus | تَعَايَشَ | coexister, vivre ensemble | v | C1 | taʿāyasha | يَتَعَايَشُ · تَعَايُشٌ | يَتَعَايَشُ النَّاسُ مِنْ أَدْيَانٍ مُخْتَلِفَةٍ فِي الْمَدِينَةِ. | Des gens de religions différentes vivent ensemble dans la ville.
+12403 | verbes-plus | تَدَلَّى | pendre, être suspendu | v | C1 | tadallā | يَتَدَلَّى · تَدَلٍّ | تَدَلَّتِ الثِّمَارُ مِنَ الْأَغْصَانِ. | Les fruits pendaient des branches.
+12418 | verbes-plus | أَظْلَمَ | s'assombrir, devenir sombre | v | C1 | aẓlama | يُظْلِمُ · إِظْلَامٌ | أَظْلَمَ الْجَوُّ قَبْلَ الْمَطَرِ. | Le ciel s'est assombri avant la pluie.
+12422 | verbes | هَذَى | divaguer, délirer | v | C1 | hadhā | يَهْذِي · هَذَيَانٌ | هَذَى الْمَرِيضُ مِنْ شِدَّةِ الْحُمَّى. | Le malade a déliré sous l'effet de la forte fièvre.
+12436 | verbes-plus | تَسَرَّبَ | fuir (liquide, gaz), fuiter | v | C1 | tasarraba | يَتَسَرَّبُ · تَسَرُّبٌ | تَسَرَّبَ الْمَاءُ مِنَ الْأُنْبُوبِ. | L'eau a fui du tuyau.
+12432 | verbes | رَشَحَ | suinter | v | C1 | rashaḥa | يَرْشَحُ · رَشْحٌ | رَشَحَ الْمَاءُ مِنَ الْجِدَارِ. | L'eau a suinté du mur.
+12294 | verbes-plus | نَافَقَ | faire l'hypocrite, agir par hypocrisie | v | C2 | nāfaqa | يُنَافِقُ · نِفَاقٌ | نَافَقَ الرَّجُلُ لِيَنَالَ رِضَا الْمُدِيرِ. | L'homme a fait l'hypocrite pour s'attirer les bonnes grâces du directeur.
+12309 | verbes-plus | اِشْمَأَزَّ | éprouver du dégoût (devant), être écœuré (par) | v | C2 | ishmaʾazza | يَشْمَئِزُّ · اِشْمِئْزَازٌ | اِشْمَأَزَّتْ مِنْ رَائِحَةِ الْمَكَانِ. | Elle a été dégoûtée par l'odeur de l'endroit.
+12340 | verbes-plus | أَبْطَلَ | invalider, rendre nul | v | C2 | abṭala | يُبْطِلُ · إِبْطَالٌ | أَبْطَلَتِ الْمَحْكَمَةُ الْقَرَارَ. | Le tribunal a annulé la décision.
+12350 | verbes-plus | اِسْتَطْرَدَ | faire une digression | v | C2 | istaṭrada | يَسْتَطْرِدُ · اِسْتِطْرَادٌ | اِسْتَطْرَدَ الْمُحَاضِرُ فِي الْحَدِيثِ عَنِ التَّارِيخِ. | Le conférencier s'est lancé dans une digression sur l'histoire.
+12355 | verbes-plus | لَطَّفَ | adoucir, atténuer | v | C2 | laṭṭafa | يُلَطِّفُ · تَلْطِيفٌ | لَطَّفَتِ الْأَمْطَارُ حَرَارَةَ الْجَوِّ. | Les pluies ont adouci la chaleur de l'air.
+12360 | verbes-plus | تَوَسَّلَ | implorer, conjurer | v | C2 | tawassala | يَتَوَسَّلُ · تَوَسُّلٌ | تَوَسَّلَ الْوَلَدُ إِلَى أَبِيهِ أَنْ يَسْمَحَ لَهُ. | L'enfant a imploré son père de le lui permettre.
+12370 | verbes-plus | تَبَدَّدَ | se dissiper | v | C2 | tabaddada | يَتَبَدَّدُ · تَبَدُّدٌ | تَبَدَّدَ الضَّبَابُ مَعَ شُرُوقِ الشَّمْسِ. | Le brouillard s'est dissipé au lever du soleil.
+12370 | verbes-plus | بَدَّدَ | dilapider, gaspiller (un bien) | v | C2 | baddada | يُبَدِّدُ · تَبْدِيدٌ | بَدَّدَ الشَّابُّ ثَرْوَةَ أَبِيهِ. | Le jeune homme a dilapidé la fortune de son père.
+12387 | verbes-plus | دَنَّسَ | souiller, profaner | v | C2 | dannasa | يُدَنِّسُ · تَدْنِيسٌ | دَنَّسَتِ النِّفَايَاتُ مِيَاهَ النَّهْرِ. | Les déchets ont souillé l'eau de la rivière.
+12406 | verbes-plus | تَرَتَّبَ | s'ensuivre, découler | v | C2 | tarattaba | يَتَرَتَّبُ · تَرَتُّبٌ | تَرَتَّبَتْ عَلَى الْقَرَارِ نَتَائِجُ كَثِيرَةٌ. | De nombreuses conséquences ont découlé de la décision.
+12425 | verbes-plus | اِسْتَعْبَدَ | asservir, réduire en esclavage | v | C2 | istaʿbada | يَسْتَعْبِدُ · اِسْتِعْبَادٌ | رَفَضَ الْأَحْرَارُ أَنْ يَسْتَعْبِدَهُمْ أَحَدٌ. | Les hommes libres ont refusé que quiconque les asservisse.
+12440 | verbes-plus | غَرَّرَ | duper, abuser par la ruse | v | C2 | gharrara | يُغَرِّرُ · تَغْرِيرٌ | غَرَّرَ الْمُحْتَالُ بِالشَّابِّ وَأَخَذَ مَالَهُ. | L'escroc a dupé le jeune homme et lui a pris son argent.
+12446 | sante | تَقَيَّحَ | suppurer, s'infecter | v | C2 | taqayyaḥa | يَتَقَيَّحُ · تَقَيُّحٌ | تَقَيَّحَ الْجُرْحُ بَعْدَ أَيَّامٍ. | La plaie s'est infectée au bout de quelques jours.
+14072 | verbes-plus | أَبْطَأَ | ralentir, aller lentement | v | A2 | abṭaʾa | يُبْطِئُ · إِبْطَاءٌ | أَبْطَأَتِ السَّيَّارَةُ عِنْدَ الْمُنْعَطَفِ. | La voiture a ralenti au virage.
+14053 | verbes-plus | تَحَوَّلَ | se transformer (en), se changer | v | B1 | taḥawwala | يَتَحَوَّلُ · تَحَوُّلٌ | تَحَوَّلَ الْمَاءُ إِلَى جَلِيدٍ فِي الشِّتَاءِ. | L'eau s'est transformée en glace en hiver.
+14221 | verbes | نَبَشَ | déterrer, fouiller le sol | v | B1 | nabasha | يَنْبُشُ · نَبْشٌ | نَبَشَ الْكَلْبُ التُّرَابَ. | Le chien a fouillé la terre.
+14239 | verbes | تَلَا | réciter, lire à voix haute | v | B1 | talā | يَتْلُو · تِلَاوَةٌ | تَلَا الطَّالِبُ الْآيَاتِ بِصَوْتٍ جَمِيلٍ. | L'élève a récité les versets d'une belle voix.
+14245 | verbes-plus | اِسْتَأْنَفَ | reprendre (après une interruption) | v | B2 | istaʾnafa | يَسْتَأْنِفُ · اِسْتِئْنَافٌ | اِسْتَأْنَفَ الْعُمَّالُ الْعَمَلَ بَعْدَ الْعُطْلَةِ. | Les ouvriers ont repris le travail après les vacances.
+14424 | verbes-plus | اِسْتَعَارَ | emprunter (un objet) | v | B1 | istaʿāra | يَسْتَعِيرُ · اِسْتِعَارَةٌ | اِسْتَعَرْتُ كِتَابًا مِنَ الْمَكْتَبَةِ. | J'ai emprunté un livre à la bibliothèque.
+14437 | verbes-plus | تَبَادَلَ | échanger (mutuellement) | v | B1 | tabādala | يَتَبَادَلُ · تَبَادُلٌ | تَبَادَلَ الْأَصْدِقَاءُ الْهَدَايَا فِي الْعِيدِ. | Les amis se sont échangé des cadeaux pour la fête.
+14054 | verbes-plus | تَبَيَّنَ | s'avérer, apparaître clairement | v | B2 | tabayyana | يَتَبَيَّنُ · تَبَيُّنٌ | تَبَيَّنَ أَنَّ الْخَبَرَ غَيْرُ صَحِيحٍ. | Il s'est avéré que la nouvelle était fausse.
+14062 | verbes-plus | تَفَكَّكَ | se disloquer, tomber en morceaux | v | B2 | tafakkaka | يَتَفَكَّكُ · تَفَكُّكٌ | تَفَكَّكَتِ الْأُسْرَةُ بَعْدَ الطَّلَاقِ. | La famille s'est disloquée après le divorce.
+14063 | verbes-plus | تَخَلَّفَ | rester en arrière, prendre du retard | v | B2 | takhallafa | يَتَخَلَّفُ · تَخَلُّفٌ | تَخَلَّفَ التِّلْمِيذُ عَنْ زُمَلَائِهِ فِي الدِّرَاسَةِ. | L'élève a pris du retard sur ses camarades dans les études.
+14064 | verbes-plus | تَخَاصَمَ | se brouiller, entrer en conflit | v | B2 | takhāṣama | يَتَخَاصَمُ · تَخَاصُمٌ | تَخَاصَمَ الْأَخَوَانِ بَعْدَ الْمِيرَاثِ. | Les deux frères se sont brouillés après l'héritage.
+14065 | verbes-plus | اِنْخَدَعَ | se laisser tromper | v | B2 | inkhadaʿa | يَنْخَدِعُ · اِنْخِدَاعٌ | اِنْخَدَعَ كَثِيرُونَ بِالْإِعْلَانِ الْكَاذِبِ. | Beaucoup de gens se sont laissé tromper par la fausse annonce.
+14073 | verbes-plus | تَقَيَّدَ | se conformer (à), s'en tenir (à) | v | B2 | taqayyada | يَتَقَيَّدُ · تَقَيُّدٌ | يَجِبُ أَنْ نَتَقَيَّدَ بِالْقَوَانِينِ. | Nous devons nous conformer aux lois.
+14077 | verbes-plus | اِسْتَغْنَى | se passer (de) | v | B2 | istaghnā | يَسْتَغْنِي · اِسْتِغْنَاءٌ | لَا أَسْتَطِيعُ أَنْ أَسْتَغْنِيَ عَنْ هَاتِفِي. | Je ne peux pas me passer de mon téléphone.
+14087 | verbes-plus | اِنْقَرَضَ | disparaître (espèce), s'éteindre | v | B2 | inqaraḍa | يَنْقَرِضُ · اِنْقِرَاضٌ | اِنْقَرَضَتِ الدِّينَاصُورَاتُ مُنْذُ مَلَايِينِ السِّنِينَ. | Les dinosaures ont disparu il y a des millions d'années.
+14133 | verbes-plus | اِنْتَقَمَ | se venger (de) | v | B2 | intaqama | يَنْتَقِمُ · اِنْتِقَامٌ | اِنْتَقَمَ الرَّجُلُ مِنْ أَعْدَائِهِ. | L'homme s'est vengé de ses ennemis.
+14226 | verbes-plus | تَآمَرَ | comploter, se liguer (contre) | v | B2 | taʾāmara | يَتَآمَرُ · تَآمُرٌ | تَآمَرَ الْأَعْدَاءُ عَلَى الْمَلِكِ. | Les ennemis ont comploté contre le roi.
+14231 | verbes-plus | تَبَاعَدَ | s'éloigner l'un de l'autre | v | B2 | tabāʿada | يَتَبَاعَدُ · تَبَاعُدٌ | تَبَاعَدَ الصَّدِيقَانِ بَعْدَ السَّفَرِ. | Les deux amis se sont éloignés après le voyage.
+14264 | verbes-plus | تَسَلَّطَ | dominer, tyranniser | v | B2 | tasallaṭa | يَتَسَلَّطُ · تَسَلُّطٌ | تَسَلَّطَ الْأَخُ الْأَكْبَرُ عَلَى إِخْوَتِهِ. | Le frère aîné a tyrannisé ses frères.
+14271 | verbes-plus | تَدَثَّرَ | s'emmitoufler | v | B2 | tadaththara | يَتَدَثَّرُ · تَدَثُّرٌ | تَدَثَّرَ الطِّفْلُ بِالْبَطَّانِيَّةِ. | L'enfant s'est emmitouflé dans la couverture.
+14285 | verbes-plus | تَكَوَّرَ | se mettre en boule, se pelotonner | v | B2 | takawwara | يَتَكَوَّرُ · تَكَوُّرٌ | تَكَوَّرَتِ الْقِطَّةُ عَلَى الْكُرْسِيِّ. | La chatte s'est mise en boule sur la chaise.
+14298 | verbes-plus | اِنْخَرَطَ | adhérer (à), s'enrôler (dans) | v | B2 | inkharaṭa | يَنْخَرِطُ · اِنْخِرَاطٌ | اِنْخَرَطَ الشَّابُّ فِي الْعَمَلِ التَّطَوُّعِيِّ. | Le jeune homme s'est engagé dans le bénévolat.
+14307 | verbes-plus | تَصَفَّحَ | feuilleter, parcourir | v | B2 | taṣaffaḥa | يَتَصَفَّحُ · تَصَفُّحٌ | تَصَفَّحْتُ الْمَجَلَّةَ أَثْنَاءَ الِانْتِظَارِ. | J'ai feuilleté le magazine pendant l'attente.
+14333 | verbes-plus | تَلَفَّتَ | regarder autour de soi, se retourner | v | B2 | talaffata | يَتَلَفَّتُ · تَلَفُّتٌ | تَلَفَّتَ الطِّفْلُ حَوْلَهُ بِخَوْفٍ. | L'enfant a regardé autour de lui avec crainte.
+14369 | verbes-plus | نَفَّرَ | faire fuir, rebuter | v | B2 | naffara | يُنَفِّرُ · تَنْفِيرٌ | نَفَّرَ الضَّجِيجُ الطُّيُورَ مِنَ الْحَقْلِ. | Le bruit a fait fuir les oiseaux du champ.
+14380 | verbes-plus | تَكَاسَلَ | se relâcher, paresser | v | B2 | takāsala | يَتَكَاسَلُ · تَكَاسُلٌ | تَكَاسَلَ الطَّالِبُ عَنْ مُرَاجَعَةِ دُرُوسِهِ. | L'étudiant a négligé de réviser ses leçons par paresse.
+14395 | verbes-plus | تَطَاوَلَ | se montrer insolent (envers), manquer de respect | v | B2 | taṭāwala | يَتَطَاوَلُ · تَطَاوُلٌ | تَطَاوَلَ الْوَلَدُ عَلَى مُعَلِّمِهِ. | Le garçon a manqué de respect à son maître.
+14411 | verbes-plus | تَآكَلَ | s'éroder, s'user | v | B2 | taʾākala | يَتَآكَلُ · تَآكُلٌ | تَآكَلَتِ الصُّخُورُ بِفِعْلِ الرِّيَاحِ. | Les roches se sont érodées sous l'action du vent.
+819 | caractere | عَابِسٌ | renfrogné, austère | adj | B2 | ʿābis | عَابِسَةٌ · عَابِسُونَ | دَخَلَ الْمُدِيرُ الْقَاعَةَ بِوَجْهٍ عَابِسٍ. | Le directeur est entré dans la salle le visage renfrogné.
+1036 | caractere | كَثِيرُ التَّرْحَالِ | qui voyage beaucoup, grand voyageur | adj | B2 | kathīr at-tarḥāl | - | كَانَ ابْنُ بَطُّوطَةَ كَثِيرَ التَّرْحَالِ. | Ibn Battûta était un grand voyageur.
+1042 | caractere | تَقَبَّلَ الْمُزَاحَ | accepter la plaisanterie | expr | B2 | taqabbala al-muzāḥ | - | يَتَقَبَّلُ جَدِّي الْمُزَاحَ بِصَدْرٍ رَحْبٍ. | Mon grand-père accepte la plaisanterie de bon cœur.
+1051 | caractere | كَسَبَ الِاحْتِرَامَ | gagner le respect | expr | B2 | kasaba al-iḥtirām | - | كَسَبَ الْمُدَرِّسُ احْتِرَامَ تَلَامِيذِهِ بِعَدْلِهِ. | Le professeur a gagné le respect de ses élèves par son équité.
+750 | caractere | غَادِرٌ | perfide, déloyal | adj | C1 | ghādir | غَادِرَةٌ · غَادِرُونَ | لَا يَأْمَنُ النَّاسُ الرَّجُلَ الْغَادِرَ. | Les gens ne se fient pas à l'homme perfide.
+777 | caractere | مُتَشَدِّقٌ | grandiloquent, pompeux | adj | C2 | mutashaddiq | مُتَشَدِّقَةٌ · مُتَشَدِّقُونَ | كَانَ الْخَطِيبُ مُتَشَدِّقًا يُكْثِرُ مِنَ الْكَلِمَاتِ الْغَرِيبَةِ. | L'orateur était grandiloquent et abusait des mots rares.
+967 | caractere | اِنْطِوَائِيٌّ | renfermé, introverti | adj | C1 | inṭiwāʾī | اِنْطِوَائِيَّةٌ · اِنْطِوَائِيُّونَ | أَخِي اِنْطِوَائِيٌّ يُحِبُّ الْجُلُوسَ وَحْدَهُ. | Mon frère est renfermé et aime rester seul.
+1039 | caractere | مُصِرٌّ | obstiné, résolu | adj | C1 | muṣirr | مُصِرَّةٌ · مُصِرُّونَ | هِيَ طَالِبَةٌ مُصِرَّةٌ عَلَى النَّجَاحِ. | C'est une étudiante résolue à réussir.
+956 | caractere | غِرٌّ | inexpérimenté, novice | adj | C2 | ghirr | غِرَّةٌ · أَغْرَارٌ | كَانَ الشَّابُّ غِرًّا لَا يَعْرِفُ مَكَايِدَ النَّاسِ. | Le jeune homme était inexpérimenté et ne connaissait pas les ruses des gens.
+997 | caractere | شَهَامَةٌ | noblesse d'âme, bravoure généreuse | n | C2 | shahāma | - | أَظْهَرَ الشَّابُّ شَهَامَةً حِينَ أَنْقَذَ الْعَجُوزَ. | Le jeune homme a montré de la noblesse en sauvant le vieillard.
+865 | caractere | تَسَاهُلٌ | indulgence, laxisme | n | C1 | tasāhul | - | لَا يَنْبَغِي التَّسَاهُلُ فِي تَطْبِيقِ الْقَانُونِ. | On ne doit pas faire preuve de laxisme dans l'application de la loi.
+891 | caractere | مُنْحَطٌّ | vil, dégradé | adj | C2 | munḥaṭṭ | مُنْحَطَّةٌ · مُنْحَطُّونَ | هٰذَا سُلُوكٌ مُنْحَطٌّ لَا يَلِيقُ بِالْمُسْلِمِ. | C'est une conduite vile qui ne convient pas à un musulman.
+12062 | verbes-plus | اِنْبَهَرَ | être ébloui (par), être émerveillé (par) | v | B1 | inbahara | يَنْبَهِرُ · اِنْبِهَارٌ | اِنْبَهَرْتُ بِجَمَالِ الْمَسْجِدِ الْكَبِيرِ. | J'ai été émerveillé par la beauté de la grande mosquée.
+12472 | verbes-plus | أَسْدَى | rendre (un service), accorder (un bienfait) | v | B1 | asdā | يُسْدِي · إِسْدَاءٌ | أَسْدَى إِلَيَّ جَارِي خِدْمَةً كَبِيرَةً. | Mon voisin m'a rendu un grand service.
+12072 | verbes-plus | أَفْلَتَ | s'échapper, échapper (à) | v | B1 | aflata | يُفْلِتُ · إِفْلَاتٌ | أَفْلَتَتِ الْكُرَةُ مِنْ يَدِ الطِّفْلِ. | Le ballon a échappé à la main de l'enfant.
+12069 | verbes-plus | عَارَضَ | faire opposition à, désapprouver | v | B1 | ʿāraḍa | يُعَارِضُ · مُعَارَضَةٌ | عَارَضَ الْأَبُ فِكْرَةَ السَّفَرِ. | Le père s'est opposé à l'idée du voyage.
+12124 | verbes | خَفَتَ | s'estomper, faiblir (son, lumière) | v | B2 | khafata | يَخْفُتُ · خُفُوتٌ | خَفَتَ صَوْتُ الْمُغَنِّي شَيْئًا فَشَيْئًا. | La voix du chanteur s'est estompée peu à peu.
+12151 | verbes-plus | اِتَّسَمَ | se caractériser (par) | v | C1 | ittasama | يَتَّسِمُ · اِتِّسَامٌ | يَتَّسِمُ الْمُدَرِّسُ بِالصَّبْرِ وَالْهُدُوءِ. | Le professeur se caractérise par la patience et le calme.
+12159 | verbes-plus | أَوْجَزَ | résumer brièvement, exposer en gros | v | B2 | awjaza | يُوجِزُ · إِيجَازٌ | أَوْجَزَ الْمُتَحَدِّثُ فِكْرَتَهُ فِي دَقِيقَتَيْنِ. | L'orateur a résumé son idée en deux minutes.
+12167 | verbes-plus | تَهَاوَى | s'écrouler, dégringoler | v | B2 | tahāwā | يَتَهَاوَى · تَهَاوٍ | تَهَاوَتِ الْجُدْرَانُ الْقَدِيمَةُ بَعْدَ الزِّلْزَالِ. | Les vieux murs se sont écroulés après le séisme.
+12179 | verbes-plus | اِسْتَهْجَنَ | réprouver, trouver blâmable | v | B2 | istahjana | يَسْتَهْجِنُ · اِسْتِهْجَانٌ | اِسْتَهْجَنَ النَّاسُ تَصَرُّفَهُ الْوَقِحَ. | Les gens ont réprouvé son comportement insolent.
+12187 | verbes | هَلِعَ | être pris de panique, s'affoler | v | B2 | haliʿa | يَهْلَعُ · هَلَعٌ | هَلِعَ الرُّكَّابُ حِينَ تَوَقَّفَ الْقِطَارُ. | Les passagers ont paniqué quand le train s'est arrêté.
+12194 | verbes-plus | عَصْرَنَ | moderniser | v | B2 | ʿaṣrana | يُعَصْرِنُ · عَصْرَنَةٌ | عَصْرَنَتِ الْحُكُومَةُ الْمَدَارِسَ الْقَدِيمَةَ. | Le gouvernement a modernisé les anciennes écoles.
+14216 | verbes-plus | اِجْتَثَّ | déraciner, extirper | v | B2 | ijtaththa | يَجْتَثُّ · اِجْتِثَاثٌ | اِجْتَثَّ الْعُمَّالُ الْأَشْجَارَ الْمَيِّتَةَ. | Les ouvriers ont déraciné les arbres morts.
+14416 | verbes-plus | عَاوَدَ | recommencer, refaire (une démarche) | v | B2 | ʿāwada | يُعَاوِدُ · مُعَاوَدَةٌ | عَاوَدْتُ الِاتِّصَالَ بِهِ مَسَاءً. | Je l'ai rappelé dans la soirée.
+14109 | verbes-plus | فَكَّكَ | démonter, démanteler | v | B2 | fakkaka | يُفَكِّكُ · تَفْكِيكٌ | فَكَّكَ الْمِيكَانِيكِيُّ الْمُحَرِّكَ. | Le mécanicien a démonté le moteur.
+14127 | verbes | عَبِثَ | jouer (avec), tripoter, manipuler sans soin | v | B2 | ʿabitha | يَعْبَثُ · عَبَثٌ | عَبِثَ الْوَلَدُ بِالْأَزْرَارِ وَأَفْسَدَ الْجِهَازَ. | Le garçon a tripoté les boutons et abîmé l'appareil.
+14242 | verbes-plus | تَرَوَّى | réfléchir posément, prendre son temps | v | C1 | tarawwā | يَتَرَوَّى · تَرَوٍّ | تَرَوَّى الْمُدِيرُ قَبْلَ أَنْ يَتَّخِذَ الْقَرَارَ. | Le directeur a pris le temps de réfléchir avant de prendre la décision.
+14243 | verbes | صَمَدَ | tenir bon, résister | v | B2 | ṣamada | يَصْمُدُ · صُمُودٌ | صَمَدَ الْجُنُودُ أَمَامَ الْهُجُومِ. | Les soldats ont tenu bon face à l'attaque.
+14244 | verbes-plus | اِسْتَهَلَّ | commencer (un discours), débuter par | v | C1 | istahalla | يَسْتَهِلُّ · اِسْتِهْلَالٌ | اِسْتَهَلَّ الْمُحَاضِرُ كَلِمَتَهُ بِالْحَمْدِ. | Le conférencier a ouvert son discours par la louange.
+14249 | verbes-plus | أَمْعَنَ | examiner attentivement, scruter | v | B2 | amʿana | يُمْعِنُ · إِمْعَانٌ | أَمْعَنَ الطَّالِبُ النَّظَرَ فِي السُّؤَالِ. | L'élève a examiné la question avec attention.
+14358 | verbes | نَفَخَ | souffler, gonfler | v | B2 | nafakha | يَنْفُخُ · نَفْخٌ | نَفَخَ الْعَامِلُ الْإِطَارَ. | L'ouvrier a gonflé le pneu.
+12482 | verbes-plus | اِسْتَثْنَى | faire une exception, exclure | v | B1 | istathnā | يَسْتَثْنِي · اِسْتِثْنَاءٌ | اِسْتَثْنَى الْمُعَلِّمُ الْمَرِيضَ مِنَ الِامْتِحَانِ. | Le maître a dispensé le malade de l'examen.
+12083 | verbes-plus | أَحَالَ | renvoyer (à), faire référence (à) | v | B2 | aḥāla | يُحِيلُ · إِحَالَةٌ | أَحَالَ الْكَاتِبُ الْقَارِئَ إِلَى كِتَابٍ آخَرَ. | L'auteur a renvoyé le lecteur à un autre livre.
+14112 | verbes | زَالَ | s'effacer, cesser d'exister | v | B2 | zāla | يَزُولُ · زَوَالٌ | زَالَتِ الْبُقْعَةُ بَعْدَ الْغَسْلِ. | La tache a disparu après le lavage.
+12133 | verbes-plus | تَسَارَعَ | s'accélérer | v | B2 | tasāraʿa | يَتَسَارَعُ · تَسَارُعٌ | تَسَارَعَتْ خُطَى الرَّجُلِ نَحْوَ الْبَابِ. | Les pas de l'homme se sont accélérés vers la porte.
+14236 | verbes-plus | تَطَلَّعَ | aspirer (à), regarder vers l'avenir | v | B2 | taṭallaʿa | يَتَطَلَّعُ · تَطَلُّعٌ | نَتَطَلَّعُ إِلَى مُسْتَقْبَلٍ أَفْضَلَ. | Nous aspirons à un avenir meilleur.
+12091 | verbes | اِرْتَكَبَ خَطَأً | faire une erreur | expr | A2 | irtakaba khaṭaʾan | - | اِرْتَكَبْتُ خَطَأً فِي الْحِسَابِ. | J'ai fait une erreur de calcul.
+12095 | verbes | قَالَ الْحَقِيقَةَ | dire la vérité | expr | A2 | qāla al-ḥaqīqa | - | قَالَ الْوَلَدُ الْحَقِيقَةَ لِأُمِّهِ. | Le garçon a dit la vérité à sa mère.
+12465 | verbes | أَحْرَزَ تَقَدُّمًا | faire des progrès | expr | A2 | aḥraza taqadduman | - | أَحْرَزَ الطَّالِبُ تَقَدُّمًا وَاضِحًا فِي الْعَرَبِيَّةِ. | L'élève a fait des progrès nets en arabe.
+12468 | verbes | قَدَّمَ نَصِيحَةً | donner un conseil | expr | A2 | qaddama naṣīḥa | - | قَدَّمَ لِي صَدِيقِي نَصِيحَةً مُفِيدَةً. | Mon ami m'a donné un conseil utile.
+12470 | verbes | كَتَمَ السِّرَّ | garder un secret | expr | A2 | katama as-sirr | - | كَتَمَتِ الْبِنْتُ السِّرَّ عَنْ أُمِّهَا. | La fille a gardé le secret vis-à-vis de sa mère.
+12475 | verbes | قَدَّمَ اقْتِرَاحًا | faire une suggestion | expr | A2 | qaddama iqtirāḥan | - | قَدَّمَ التِّلْمِيذُ اقْتِرَاحًا لِلْمُعَلِّمِ. | L'élève a fait une suggestion au maître.
+12477 | verbes | قَطَعَ وَعْدًا | faire une promesse | expr | A2 | qaṭaʿa waʿdan | - | قَطَعَ أَبِي وَعْدًا بِزِيَارَتِنَا. | Mon père a promis de nous rendre visite.
+12478 | verbes | تَمَنَّى أُمْنِيَةً | formuler un souhait, faire un vœu | expr | A2 | tamannā umniyya | - | تَمَنَّى الْوَلَدُ أُمْنِيَةً غَالِيَةً: أَنْ يَصِيرَ طَبِيبًا. | Le garçon a formulé un souhait cher : devenir médecin.
+12515 | verbes | حَلَّ مُشْكِلَةً | résoudre un problème | expr | A2 | ḥalla mushkila | - | حَلَّ الْمُهَنْدِسُ الْمُشْكِلَةَ بِسُرْعَةٍ. | L'ingénieur a résolu le problème rapidement.
+14046 | expressions | هَيَّا | allons, allez | expr | A2 | hayyā | - | هَيَّا بِنَا نَذْهَبْ إِلَى الْحَدِيقَةِ! | Allons, partons au jardin !
+14067 | medias | سَجَّلَ الدُّخُولَ | se connecter | expr | A2 | sajjala ad-dukhūl | - | سَجَّلْتُ الدُّخُولَ إِلَى حِسَابِي. | Je me suis connecté à mon compte.
+14068 | medias | سَجَّلَ الْخُرُوجَ | se déconnecter | expr | A2 | sajjala al-khurūj | - | لَا تَنْسَ أَنْ تُسَجِّلَ الْخُرُوجَ مِنَ الْحِسَابِ. | N'oublie pas de te déconnecter du compte.
+12089 | verbes | وَفَّرَ الْوَقْتَ | gagner du temps | expr | B1 | waffara al-waqt | - | يُوَفِّرُ الْقِطَارُ السَّرِيعُ الْوَقْتَ. | Le train rapide fait gagner du temps.
+12090 | verbes | أَضَاعَ الْوَقْتَ | perdre du temps | expr | B1 | aḍāʿa al-waqt | - | أَضَاعَ الْوَلَدُ الْوَقْتَ فِي اللَّعِبِ. | Le garçon a perdu son temps à jouer.
+12092 | verbes | اِتَّخَذَ قَرَارًا | prendre une décision | expr | B1 | ittakhadha qarāran | - | اِتَّخَذَ الْمُدِيرُ قَرَارًا مُهِمًّا. | Le directeur a pris une décision importante.
+12466 | verbes | أَحْدَثَ فَرْقًا | faire la différence, changer les choses | expr | B1 | aḥdatha farqan | - | أَحْدَثَتِ الْمُسَاعَدَةُ فَرْقًا كَبِيرًا. | L'aide a fait une grande différence.
+12469 | verbes | أَلْقَى كَلِمَةً | faire un discours | expr | B1 | alqā kalima | - | أَلْقَى الْمُدِيرُ كَلِمَةً فِي الْحَفْلِ. | Le directeur a fait un discours à la cérémonie.
+12471 | verbes | طَلَبَ خِدْمَةً | demander un service | expr | B1 | ṭalaba khidma | - | طَلَبْتُ مِنْ جَارِي خِدْمَةً صَغِيرَةً. | J'ai demandé un petit service à mon voisin.
+12474 | verbes | فَعَلَ الْخَيْرَ | faire le bien | expr | B1 | faʿala al-khayr | - | فَعَلَ الرَّجُلُ الْخَيْرَ دُونَ انْتِظَارِ الشُّكْرِ. | L'homme a fait le bien sans attendre de remerciement.
+12476 | verbes | اِخْتَلَقَ عُذْرًا | trouver une excuse (inventée) | expr | B1 | ikhtalaqa ʿudhran | - | اِخْتَلَقَ الْوَلَدُ عُذْرًا لِيَتَغَيَّبَ عَنِ الْمَدْرَسَةِ. | Le garçon a inventé une excuse pour manquer l'école.
+12494 | verbes | قَدَّمَ طَلَبًا | faire une demande | expr | B1 | qaddama ṭalaban | - | قَدَّمْتُ طَلَبًا لِلْحُصُولِ عَلَى الْوَظِيفَةِ. | J'ai déposé une demande pour obtenir le poste.
+12486 | verbes | جَرَّبَ حَظَّهُ | tenter sa chance | expr | B1 | jarraba ḥaẓẓah | - | جَرَّبَ الشَّابُّ حَظَّهُ فِي مَدِينَةٍ أُخْرَى. | Le jeune homme a tenté sa chance dans une autre ville.
+12496 | verbes | لَزِمَ مَكَانَهُ | rester immobile, ne pas bouger | expr | B1 | lazima makānah | - | لَزِمَ الطِّفْلُ مَكَانَهُ وَلَمْ يَتَحَرَّكْ. | L'enfant est resté en place sans bouger.
+12499 | verbes | فَقَدَ السَّيْطَرَةَ | perdre le contrôle | expr | B1 | faqada as-sayṭara | - | فَقَدَ السَّائِقُ السَّيْطَرَةَ عَلَى السَّيَّارَةِ. | Le conducteur a perdu le contrôle de la voiture.
+12503 | verbes | لَعِبَ دَوْرًا | jouer un rôle | expr | B1 | laʿiba dawran | - | يَلْعَبُ الْمُعَلِّمُ دَوْرًا كَبِيرًا فِي حَيَاتِنَا. | Le maître joue un grand rôle dans notre vie.
+12504 | verbes | فَوَّتَ فُرْصَةً | rater une occasion | expr | B1 | fawwata furṣa | - | لَا تُفَوِّتْ فُرْصَةَ التَّعَلُّمِ. | Ne rate pas l'occasion d'apprendre.
+14058 | medias | أَنْهَى الْمُكَالَمَةَ | raccrocher | expr | B1 | anhā al-mukālama | - | أَنْهَيْتُ الْمُكَالَمَةَ وَعُدْتُ إِلَى الْعَمَلِ. | J'ai raccroché et je suis retourné au travail.
+14059 | expressions | اِنْتَظِرْ لَحْظَةً | attends un instant | expr | B1 | intaẓir laḥẓa | - | اِنْتَظِرْ لَحْظَةً مِنْ فَضْلِكَ. | Attends un instant, s'il te plaît.
+14098 | verbes | سَمَحَ بِالدُّخُولِ | laisser entrer | expr | B1 | samaḥa bi-d-dukhūl | - | سَمَحَ الْحَارِسُ لِلزُّوَّارِ بِالدُّخُولِ. | Le gardien a laissé entrer les visiteurs.
+14134 | verbes | مَنَعَ مِنَ الدُّخُولِ | empêcher d'entrer | expr | B1 | manaʿa min ad-dukhūl | - | مَنَعَ الْحَارِسُ الْأَطْفَالَ مِنَ الدُّخُولِ. | Le gardien a empêché les enfants d'entrer.
+14113 | medias | كَبَّرَ الصُّورَةَ | agrandir l'image, zoomer | expr | B1 | kabbara aṣ-ṣūra | - | كَبَّرْتُ الصُّورَةَ لِأَرَى التَّفَاصِيلَ. | J'ai agrandi l'image pour voir les détails.
+14080 | maison | اِنْتَقَلَ إِلَى بَيْتٍ جَدِيدٍ | emménager | expr | B1 | intaqala ilā bayt jadīd | - | اِنْتَقَلَتْ أُسْرَتُنَا إِلَى بَيْتٍ جَدِيدٍ. | Notre famille a emménagé dans une nouvelle maison.
+14232 | verbes | تَلَقَّى أَخْبَارًا | recevoir des nouvelles | expr | B1 | talaqqā akhbāran | - | تَلَقَّيْتُ أَخْبَارًا سَارَّةً مِنْ أَخِي. | J'ai reçu de bonnes nouvelles de mon frère.
+12144 | verbes | نَصَبَ فَخًّا | tendre un piège | expr | B2 | naṣaba fakhkhan | - | نَصَبَ الصَّيَّادُ فَخًّا لِلْأَرْنَبِ. | Le chasseur a tendu un piège au lièvre.
+12193 | verbes | أَسَاءَ الْفَهْمَ | mal comprendre | expr | B2 | asāʾa al-fahm | - | أَسَاءَ الْوَلَدُ الْفَهْمَ فَأَخْطَأَ فِي الْإِجَابَةِ. | Le garçon a mal compris et s'est trompé dans sa réponse.
+12163 | verbes | أَعَادَ الْبِنَاءَ | reconstruire | expr | B2 | aʿāda al-bināʾ | - | أَعَادَ الْأَهَالِي الْبِنَاءَ بَعْدَ الْفَيَضَانِ. | Les habitants ont reconstruit après l'inondation.
+12162 | verbes | أَعَادَ التَّرْتِيبَ | réarranger | expr | B2 | aʿāda at-tartīb | - | أَعَادَتْ أُمِّي التَّرْتِيبَ فِي الْغُرْفَةِ. | Ma mère a réarrangé la pièce.
+12212 | verbes | أَعَادَ التَّنْظِيمَ | réorganiser | expr | B2 | aʿāda at-tanẓīm | - | أَعَادَ الْمُدِيرُ التَّنْظِيمَ دَاخِلَ الْمَكْتَبِ. | Le directeur a réorganisé l'intérieur du bureau.
+12210 | verbes | أَعَادَ النَّظَرَ | reconsidérer, repenser | expr | B2 | aʿāda an-naẓar | - | أَعَادَ الْوَزِيرُ النَّظَرَ فِي الْقَرَارِ. | Le ministre a reconsidéré la décision.
+12204 | verbes | سَمِعَ مُصَادَفَةً | entendre par hasard | expr | B2 | samiʿa muṣādafatan | - | سَمِعْتُ الْخَبَرَ مُصَادَفَةً وَأَنَا فِي السُّوقِ. | J'ai entendu la nouvelle par hasard au marché.
+12219 | verbes | حَلَّ الْعُقْدَةَ | dénouer | expr | B2 | ḥalla al-ʿuqda | - | حَلَّ الْبَحَّارُ الْعُقْدَةَ بِسُهُولَةٍ. | Le marin a dénoué le nœud facilement.
+12473 | verbes | أَلْحَقَ أَضْرَارًا | causer des dégâts | expr | B2 | alḥaqa aḍrāran | - | أَلْحَقَتِ الْعَاصِفَةُ أَضْرَارًا كَبِيرَةً بِالْبُيُوتِ. | La tempête a causé de gros dégâts aux maisons.
+12483 | verbes | أَبْدَى مُلَاحَظَةً | faire une remarque | expr | B2 | abdā mulāḥaẓa | - | أَبْدَى الْمُعَلِّمُ مُلَاحَظَةً عَلَى الْوَاجِبِ. | Le maître a fait une remarque sur le devoir.
+12484 | verbes | اِتَّخَذَ تَرْتِيبَاتٍ | prendre des dispositions | expr | B2 | ittakhadha tartībāt | - | اِتَّخَذَ الْمُنَظِّمُونَ تَرْتِيبَاتٍ لِلْحَفْلِ. | Les organisateurs ont pris des dispositions pour la fête.
+12487 | verbes | تَحَمَّلَ الْمَسْؤُولِيَّةَ | assumer la responsabilité | expr | B2 | taḥammala al-masʾūliyya | - | تَحَمَّلَ الْأَبُ الْمَسْؤُولِيَّةَ كَامِلَةً. | Le père a assumé toute la responsabilité.
+12490 | verbes | اِتَّخَذَ إِجْرَاءَاتٍ | prendre des mesures | expr | B2 | ittakhadha ijrāʾāt | - | اِتَّخَذَتِ الْمَدِينَةُ إِجْرَاءَاتٍ لِحِمَايَةِ الْبِيئَةِ. | La ville a pris des mesures pour protéger l'environnement.
+12489 | verbes | تَوَلَّى زِمَامَ الْأُمُورِ | prendre les choses en main | expr | B2 | tawallā zimām al-umūr | - | تَوَلَّى الْأَخُ الْأَكْبَرُ زِمَامَ الْأُمُورِ بَعْدَ وَفَاةِ أَبِيهِ. | Le frère aîné a pris les choses en main après la mort de son père.
+12492 | verbes | تَحَمَّلَ اللَّوْمَ | endosser le blâme | expr | B2 | taḥammala al-lawm | - | تَحَمَّلَ الْقَائِدُ اللَّوْمَ عَلَى الْهَزِيمَةِ. | Le chef a endossé le blâme de la défaite.
+12493 | verbes | نَسَبَ الْفَضْلَ لِنَفْسِهِ | s'attribuer le mérite | expr | B2 | nasaba al-faḍl li-nafsih | - | نَسَبَ الْمُوَظَّفُ الْفَضْلَ لِنَفْسِهِ. | L'employé s'est attribué le mérite.
+12497 | verbes | كَسَرَ الصَّمْتَ | rompre le silence | expr | B2 | kasara aṣ-ṣamt | - | كَسَرَ الشَّيْخُ الصَّمْتَ وَبَدَأَ الْكَلَامَ. | Le vieil homme a rompu le silence et s'est mis à parler.
+12498 | verbes | دَفَعَ الثَّمَنَ | payer le prix (de ses actes) | expr | B2 | dafaʿa ath-thaman | - | دَفَعَ الْمُهْمِلُ الثَّمَنَ غَالِيًا. | Le négligent en a payé le prix fort.
+12500 | verbes | طَرَحَ سُؤَالًا | soulever une question | expr | B2 | ṭaraḥa suʾālan | - | طَرَحَ الطَّالِبُ سُؤَالًا ذَكِيًّا. | L'étudiant a soulevé une question intelligente.
+12501 | verbes | خَلَصَ إِلَى نَتِيجَةٍ | tirer une conclusion | expr | B2 | khalaṣa ilā natīja | - | خَلَصَ الْبَاحِثُ إِلَى نَتِيجَةٍ جَدِيدَةٍ. | Le chercheur est arrivé à une conclusion nouvelle.
+12502 | verbes | لَفَتَ الِانْتِبَاهَ | attirer l'attention | expr | B2 | lafata al-intibāh | - | لَفَتَ الْمَنْظَرُ الِانْتِبَاهَ. | Le paysage a attiré l'attention.
+12506 | verbes | اِتَّخَذَ شَكْلًا | prendre forme | expr | B2 | ittakhadha shaklan | - | بَدَأَ الْمَشْرُوعُ يَتَّخِذُ شَكْلًا وَاضِحًا. | Le projet a commencé à prendre une forme claire.
+12507 | verbes | أَخَذَ فِي الِاعْتِبَارِ | prendre en compte | expr | B2 | akhadha fī al-iʿtibār | - | يَجِبُ أَنْ نَأْخُذَ الظُّرُوفَ فِي الِاعْتِبَارِ. | Nous devons prendre les circonstances en compte.
+12491 | verbes | اِتَّخَذَ مَوْقِفًا | prendre position | expr | C1 | ittakhadha mawqifan | - | اِتَّخَذَ الْعُلَمَاءُ مَوْقِفًا وَاضِحًا مِنَ الْقَضِيَّةِ. | Les savants ont pris une position claire sur la question.
+12510 | verbes | آمَنَ إِيمَانًا رَاسِخًا | croire fermement | expr | B2 | āmana īmānan rāsikhan | - | آمَنَ الْمُسْلِمُ بِرَبِّهِ إِيمَانًا رَاسِخًا. | Le musulman croit fermement en son Seigneur.
+12132 | verbes | حَسُنَتْ نِيَّتُهُ | avoir de bonnes intentions | expr | B2 | ḥasunat niyyatuh | - | حَسُنَتْ نِيَّتُهُ وَلٰكِنَّ النَّتِيجَةَ كَانَتْ سَيِّئَةً. | Il avait de bonnes intentions mais le résultat a été mauvais.
+12513 | pensee | فِكْرَةٌ تَقْرِيبِيَّةٌ | idée approximative | n | B2 | fikra taqrībiyya | - | عِنْدِي فِكْرَةٌ تَقْرِيبِيَّةٌ عَنِ الْمَوْضُوعِ. | J'ai une idée approximative du sujet.
+14049 | verbes | تَدَبَّرَ أَمْرَهُ | se débrouiller | expr | B2 | tadabbara amrah | - | تَدَبَّرَ الشَّابُّ أَمْرَهُ بِرَاتِبٍ صَغِيرٍ. | Le jeune homme s'est débrouillé avec un petit salaire.
+14071 | voyage | أَوْقَفَ السَّيَّارَةَ جَانِبًا | garer (la voiture) sur le côté | expr | B2 | awqafa as-sayyāra jāniban | - | أَوْقَفَ السَّائِقُ السَّيَّارَةَ جَانِبًا. | Le conducteur a garé la voiture sur le côté.
+14076 | verbes | أَغْلَقَ نِهَائِيًّا | fermer définitivement | expr | B2 | aghlaqa nihāʾiyyan | - | أَغْلَقَ الْمَطْعَمُ أَبْوَابَهُ نِهَائِيًّا. | Le restaurant a fermé ses portes définitivement.
+14097 | verbes | أَفْقَدَ الْوَعْيَ | assommer, faire perdre connaissance | expr | B2 | afqada al-waʿy | - | أَفْقَدَتِ الضَّرْبَةُ اللَّاعِبَ الْوَعْيَ. | Le coup a fait perdre connaissance au joueur.
+14103 | verbes | طَوَى الصَّفْحَةَ | passer à autre chose, tourner la page | expr | B2 | ṭawā aṣ-ṣafḥa | - | طَوَيْنَا الصَّفْحَةَ وَبَدَأْنَا مِنْ جَدِيدٍ. | Nous avons tourné la page et recommencé à zéro.
+14215 | verbes | ضَبَطَ مُتَلَبِّسًا | prendre sur le fait | expr | B2 | ḍabaṭa mutalabbisan | - | ضَبَطَتِ الشُّرْطَةُ اللِّصَّ مُتَلَبِّسًا. | La police a pris le voleur sur le fait.
+14338 | verbes | كَانَ عَلَى قَدْرِ الْمَسْؤُولِيَّةِ | être à la hauteur | expr | B2 | kāna ʿalā qadr al-masʾūliyya | - | كَانَ الشَّابُّ عَلَى قَدْرِ الْمَسْؤُولِيَّةِ. | Le jeune homme a été à la hauteur de la responsabilité.
+12527 | adjectifs | بَسِيطٌ | simple | adj | A2 | basīṭ | بَسِيطَةٌ · بُسَطَاءُ | هٰذَا تَمْرِينٌ بَسِيطٌ. | C'est un exercice simple.
+12517 | couleurs | أَزْرَقُ دَاكِنٌ | bleu foncé | adj | A2 | azraq dākin | زَرْقَاءُ دَاكِنَةٌ | لَبِسَ الرَّجُلُ بَدْلَةً زَرْقَاءَ دَاكِنَةً. | L'homme portait un costume bleu foncé.
+12518 | couleurs | أَزْرَقُ فَاتِحٌ | bleu clair | adj | A2 | azraq fātiḥ | زَرْقَاءُ فَاتِحَةٌ | لَوْنُ السَّمَاءِ أَزْرَقُ فَاتِحٌ. | La couleur du ciel est bleu clair.
+12522 | couleurs | مُلَوَّنٌ | coloré | adj | A2 | mulawwan | مُلَوَّنَةٌ · مُلَوَّنُونَ | رَسَمَ الْأَطْفَالُ لَوْحَةً مُلَوَّنَةً. | Les enfants ont dessiné un tableau coloré.
+12516 | couleurs | بَنَفْسَجِيٌّ | violet | adj | A1 | banafsajī | بَنَفْسَجِيَّةٌ | لَبِسَتْ أُخْتِي فُسْتَانًا بَنَفْسَجِيًّا. | Ma sœur a mis une robe violette.
+12523 | adjectifs | فَظِيعٌ | affreux | adj | A2 | faẓīʿ | فَظِيعَةٌ · فَظِيعُونَ | كَانَ الْحَادِثُ فَظِيعًا. | L'accident était affreux.
+12528 | adjectifs | مُثِيرٌ لِلِاهْتِمَامِ | intéressant | adj | A1 | muthīr li-l-ihtimām | - | هٰذَا كِتَابٌ مُثِيرٌ لِلِاهْتِمَامِ. | C'est un livre intéressant.
+12566 | adjectifs | مَحْظُوظٌ | chanceux | adj | A2 | maḥẓūẓ | مَحْظُوظَةٌ · مَحْظُوظُونَ | أَنْتَ مَحْظُوظٌ لِأَنَّكَ نَجَحْتَ. | Tu as de la chance d'avoir réussi.
+12783 | adjectifs | ضَائِعٌ | perdu | adj | A2 | ḍāʾiʿ | ضَائِعَةٌ · ضَائِعُونَ | وَجَدْتُ الطِّفْلَ الضَّائِعَ فِي السُّوقِ. | J'ai trouvé l'enfant perdu au marché.
+12782 | achats | بِنِصْفِ السِّعْرِ | à moitié prix | expr | A2 | bi-niṣf as-siʿr | - | اِشْتَرَيْتُ الْحِذَاءَ بِنِصْفِ السِّعْرِ. | J'ai acheté les chaussures à moitié prix.
+12637 | liaison | بِحَذَرٍ | prudemment, avec prudence | adv | A2 | bi-ḥadhar | - | عَبَرَ الْعَجُوزُ الشَّارِعَ بِحَذَرٍ. | Le vieil homme a traversé la rue avec prudence.
+12638 | liaison | بِسُهُولَةٍ | facilement | adv | A2 | bi-suhūla | - | فَتَحَ الْوَلَدُ الْبَابَ بِسُهُولَةٍ. | Le garçon a ouvert la porte facilement.
+12642 | liaison | بِسَعَادَةٍ | joyeusement, avec bonheur | adv | A2 | bi-saʿāda | - | قَبِلَتِ الْبِنْتُ الْهَدِيَّةَ بِسَعَادَةٍ. | La fille a accepté le cadeau avec joie.
+12644 | liaison | بِأَدَبٍ | poliment | adv | A2 | bi-adab | - | تَكَلَّمَ التِّلْمِيذُ مَعَ مُعَلِّمِهِ بِأَدَبٍ. | L'élève a parlé poliment à son maître.
+12652 | liaison | بِالضَّبْطِ | exactement | adv | A2 | bi-ḍ-ḍabṭ | - | وَصَلْتُ فِي السَّاعَةِ الثَّامِنَةِ بِالضَّبْطِ. | Je suis arrivé à huit heures précises.
+12682 | liaison | بِشَكْلٍ طَبِيعِيٍّ | normalement | adv | A2 | bi-shakl ṭabīʿī | - | يَعْمَلُ الْجِهَازُ بِشَكْلٍ طَبِيعِيٍّ. | L'appareil fonctionne normalement.
+12061 | verbes-plus | أَوْحَى | suggérer, évoquer | v | B1 | awḥā | يُوحِي · إِيحَاءٌ | أَوْحَى إِلَيَّ الْمَنْظَرُ بِفِكْرَةٍ جَدِيدَةٍ. | Le paysage m'a suggéré une idée nouvelle.
+12082 | verbes-plus | تَنَبَّهَ | s'apercevoir, prendre conscience | v | B1 | tanabbaha | يَتَنَبَّهُ · تَنَبُّهٌ | تَنَبَّهْتُ إِلَى الْخَطَأِ بَعْدَ سَاعَةٍ. | Je me suis aperçu de l'erreur au bout d'une heure.
+12087 | verbes | بَقِيَ عَلَى قَيْدِ الْحَيَاةِ | survivre, rester en vie | expr | B1 | baqiya ʿalā qayd al-ḥayāt | - | بَقِيَ الْمُسَافِرُ عَلَى قَيْدِ الْحَيَاةِ بَعْدَ الْحَادِثِ. | Le voyageur a survécu après l'accident.
+12129 | verbes | أَرْخَى قَبْضَتَهُ | lâcher prise, relâcher son étreinte | expr | B1 | arkhā qabḍatah | - | أَرْخَى الرَّجُلُ قَبْضَتَهُ فَسَقَطَ الْحَبْلُ. | L'homme a relâché sa prise et la corde est tombée.
+12135 | voyage | اِصْطَحَبَ فِي جَوْلَةٍ | faire visiter, emmener faire un tour | expr | B1 | iṣṭaḥaba fī jawla | - | اِصْطَحَبَنَا الْمُرْشِدُ فِي جَوْلَةٍ حَوْلَ الْقَلْعَةِ. | Le guide nous a fait visiter les abords de la citadelle.
+12105 | verbes | حَدَّدَ الْمَوْقِعَ | localiser, déterminer l'emplacement | expr | B2 | ḥaddada al-mawqiʿ | - | حَدَّدَ الْمُهَنْدِسُ الْمَوْقِعَ الْمُنَاسِبَ لِلْمَشْرُوعِ. | L'ingénieur a déterminé l'emplacement adapté au projet.
+12107 | verbes-plus | ذَلَّلَ | surmonter, lever (un obstacle) | v | B2 | dhallala | يُذَلِّلُ · تَذْلِيلٌ | ذَلَّلَ الْفَرِيقُ الصُّعُوبَاتِ بِالتَّعَاوُنِ. | L'équipe a surmonté les difficultés par la coopération.
+12113 | verbes-plus | تَخَلَّى | abandonner, se détacher (de) | v | B2 | takhallā | يَتَخَلَّى · تَخَلٍّ | تَخَلَّى الْأَمِيرُ عَنِ الْعَرْشِ. | Le prince a renoncé au trône.
+12161 | verbes | جَهَرَ | proclamer, dire à haute voix | v | C1 | jahara | يَجْهَرُ · جَهْرٌ | جَهَرَ الْمُؤْمِنُ بِالْحَقِّ دُونَ خَوْفٍ. | Le croyant a proclamé la vérité sans crainte.
+12175 | verbes-plus | صَادَقَ | certifier, ratifier | v | B2 | ṣādaqa | يُصَادِقُ · مُصَادَقَةٌ | صَادَقَ الْمُوَظَّفُ عَلَى صِحَّةِ الْوَثِيقَةِ. | Le fonctionnaire a certifié l'authenticité du document.
+12190 | verbes-plus | تَطَفَّلَ | s'immiscer, s'imposer | v | B2 | taṭaffala | يَتَطَفَّلُ · تَطَفُّلٌ | تَطَفَّلَ الْغَرِيبُ عَلَى أَحَادِيثِنَا. | L'étranger s'est immiscé dans nos conversations.
+12198 | verbes-plus | اِهْتَدَى | trouver son chemin, s'orienter | v | B2 | ihtadā | يَهْتَدِي · اِهْتِدَاءٌ | اِهْتَدَى الْمُسَافِرُ إِلَى الطَّرِيقِ بِالنُّجُومِ. | Le voyageur a trouvé la route grâce aux étoiles.
+12110 | verbes-plus | نَشَّطَ | stimuler, dynamiser | v | B2 | nashshaṭa | يُنَشِّطُ · تَنْشِيطٌ | تُنَشِّطُ الرِّيَاضَةُ الدَّوْرَةَ الدَّمَوِيَّةَ. | Le sport stimule la circulation du sang.
+12205 | verbes | طَغَى | déborder, dépasser les bornes ; l'emporter (sur) | v | C1 | ṭaghā | يَطْغَى · طُغْيَانٌ | طَغَى الْقَلَقُ عَلَى فَرَحِ الْعِيدِ. | L'inquiétude a éclipsé la joie de la fête.
+12214 | verbes-plus | تَخَبَّطَ | se débattre, tâtonner | v | C1 | takhabbaṭa | يَتَخَبَّطُ · تَخَبُّطٌ | تَخَبَّطَ الْمُسَافِرُ فِي الظَّلَامِ بَحْثًا عَنِ الْبَابِ. | Le voyageur a tâtonné dans le noir en cherchant la porte.
+12247 | verbes | غَسَلَ دِمَاغَهُ | faire un lavage de cerveau | expr | C1 | ghasala dimāghah | - | غَسَلَ الْمُتَطَرِّفُونَ دِمَاغَ الشَّابِّ. | Les extrémistes ont fait un lavage de cerveau au jeune homme.
+12388 | verbes-plus | عَظَّمَ | magnifier, révérer | v | C1 | ʿaẓẓama | يُعَظِّمُ · تَعْظِيمٌ | عَظَّمَ الْمُسْلِمُونَ شَعَائِرَ اللّٰهِ. | Les musulmans ont révéré les rites de Dieu.
+12460 | verbes-plus | اِلْتَصَقَ | se coller, se blottir | v | B2 | iltaṣaqa | يَلْتَصِقُ · اِلْتِصَاقٌ | اِلْتَصَقَ الطِّفْلُ بِأُمِّهِ مِنَ الْخَوْفِ. | L'enfant s'est blotti contre sa mère de peur.
+12279 | corps | سَالَ لُعَابُهُ | saliver, avoir l'eau à la bouche | expr | C2 | sāla luʿābuh | - | سَالَ لُعَابُ الطِّفْلِ حِينَ رَأَى الْحَلْوَى. | L'enfant a eu l'eau à la bouche en voyant les sucreries.
+14051 | verbes-plus | أَرْجَعَ | remettre, renvoyer | v | A2 | arjaʿa | يُرْجِعُ · إِرْجَاعٌ | أَرْجَعْتُ الْكِتَابَ إِلَى الرَّفِّ. | J'ai remis le livre sur l'étagère.
+14209 | verbes | سَأَلَ عَنْ أَحْوَالِهِ | demander de ses nouvelles | expr | B2 | saʾala ʿan aḥwālih | - | سَأَلَ الْجَارُ عَنْ أَحْوَالِ أَبِي. | Le voisin a demandé des nouvelles de mon père.
+14311 | verbes-plus | تَسَاهَلَ | se montrer indulgent, y aller doucement | v | B2 | tasāhala | يَتَسَاهَلُ · تَسَاهُلٌ | تَسَاهَلَ الْمُدَرِّسُ مَعَ التَّلَامِيذِ فِي الْوَاجِبَاتِ. | Le professeur s'est montré indulgent avec les élèves pour les devoirs.
+12524 | adjectifs | لَا يُصَدَّقُ | incroyable | expr | A2 | lā yuṣaddaq | - | مَا حَدَثَ أَمْسِ أَمْرٌ لَا يُصَدَّقُ. | Ce qui s'est passé hier est incroyable.
+12533 | adjectifs | فَاتِنٌ | ravissant, envoûtant | adj | B1 | fātin | فَاتِنَةٌ · فَاتِنُونَ | مَنْظَرُ الْغُرُوبِ فَاتِنٌ. | Le spectacle du coucher de soleil est ravissant.
+12534 | adjectifs | مُرْعِبٌ | terrifiant, horrible | adj | A2 | murʿib | مُرْعِبَةٌ · مُرْعِبُونَ | شَاهَدْتُ مَنْظَرًا مُرْعِبًا. | J'ai vu un spectacle terrifiant.
+12781 | adjectifs | آسِرٌ | fascinant, captivant | adj | B1 | āsir | آسِرَةٌ · آسِرُونَ | لِلْقِصَّةِ نِهَايَةٌ آسِرَةٌ. | L'histoire a une fin captivante.
+970 | caractere | عُصَابِيٌّ | névrosé | adj | C1 | ʿuṣābī | عُصَابِيَّةٌ | يَقُولُ الطَّبِيبُ إِنَّ الْمَرِيضَ عُصَابِيٌّ. | Le médecin dit que le patient est névrosé.
+902 | caractere | قَوِيُّ الشَّخْصِيَّةِ | qui a une forte personnalité, énergique | adj | C1 | qawiyy ash-shakhṣiyya | - | كَانَ الْقَائِدُ قَوِيَّ الشَّخْصِيَّةِ. | Le chef avait une forte personnalité.
+778 | caractere | وَاعِظٌ | moralisateur, prêcheur | adj | C2 | wāʿiẓ | وَاعِظَةٌ · وَاعِظُونَ | لَا أُحِبُّ نَبْرَتَهُ الْوَاعِظَةَ. | Je n'aime pas son ton moralisateur.
+916 | caractere | مُنْطَلِقٌ | exubérant, expansif | adj | C1 | munṭaliq | مُنْطَلِقَةٌ · مُنْطَلِقُونَ | أُخْتِي مُنْطَلِقَةٌ تُحِبُّ الْحَدِيثَ مَعَ الْجَمِيعِ. | Ma sœur est expansive et aime parler avec tout le monde.
+708 | caractere | عَدِيمُ الرَّحْمَةِ | impitoyable, sans cœur | adj | C1 | ʿadīm ar-raḥma | - | كَانَ الطَّاغِيَةُ عَدِيمَ الرَّحْمَةِ. | Le tyran était impitoyable.
+805 | caractere | عَدَمُ الْأَمَانَةِ | malhonnêteté | n | B2 | ʿadam al-amāna | - | عَدَمُ الْأَمَانَةِ يُفْقِدُ التَّاجِرَ زَبَائِنَهُ. | La malhonnêteté fait perdre ses clients au commerçant.
+14212 | verbes | اِحْتَرَقَ عَنْ آخِرِهِ | brûler entièrement | expr | B1 | iḥtaraqa ʿan ākhirih | - | اِحْتَرَقَ الْمَخْزَنُ عَنْ آخِرِهِ. | L'entrepôt a entièrement brûlé.
+14427 | verbes | صَرَخَ فِي وَجْهِهِ | crier après quelqu'un | expr | B1 | ṣarakha fī wajhih | - | صَرَخَ الرَّجُلُ فِي وَجْهِ ابْنِهِ. | L'homme a crié au visage de son fils.
+14377 | maison | قَطَعَ الْكَهْرَبَاءَ | couper l'électricité | expr | B2 | qaṭaʿa al-kahrabāʾ | - | قَطَعَ الْعَامِلُ الْكَهْرَبَاءَ لِإِصْلَاحِ الْخَلَلِ. | L'ouvrier a coupé l'électricité pour réparer la panne.
+14074 | verbes | فَكَّرَ مَلِيًّا | réfléchir longuement | expr | B2 | fakkara maliyyan | - | فَكَّرَ الْمُدِيرُ مَلِيًّا قَبْلَ أَنْ يُجِيبَ. | Le directeur a longuement réfléchi avant de répondre.
+14079 | verbes | أَفْسَدَ الْأَمْرَ | rater, tout gâcher | expr | B2 | afsada al-amr | - | أَفْسَدَ الْمُتَسَرِّعُ الْأَمْرَ بِكَلَامِهِ. | L'impulsif a tout gâché par ses paroles.
+14082 | verbes | وَضَعَ جَانِبًا | mettre de côté | expr | B2 | waḍaʿa jāniban | - | وَضَعَتِ الْأُمُّ بَعْضَ الْمَالِ جَانِبًا. | La mère a mis un peu d'argent de côté.
+14101 | verbes | عَاشَ عَلَى الْكَفَافِ | vivre de peu, vivre chichement | expr | B2 | ʿāsha ʿalā al-kafāf | - | عَاشَتِ الْأُسْرَةُ عَلَى الْكَفَافِ. | La famille vivait de peu.
+14122 | ecole | جَدَّدَ مَعْلُومَاتِهِ | rafraîchir ses connaissances | expr | B2 | jaddada maʿlūmātih | - | جَدَّدَ الطَّبِيبُ مَعْلُومَاتِهِ فِي الدَّوْرَةِ. | Le médecin a rafraîchi ses connaissances pendant le stage.
+14124 | verbes | طَالَ أَمَدُهُ | s'éterniser | expr | B2 | ṭāla amaduh | - | طَالَ أَمَدُ الْحَرْبِ سَنَوَاتٍ. | La guerre s'est éternisée pendant des années.
+14126 | verbes | تَابَعَ الْمَوْضُوعَ | donner suite, assurer le suivi | expr | B2 | tābaʿa al-mawḍūʿ | - | تَابَعَتِ الْمُحَامِيَةُ الْمَوْضُوعَ مَعَ الْمَحْكَمَةِ. | L'avocate a assuré le suivi du dossier auprès du tribunal.
+14130 | verbes | سَارَ عَكْسَ التَّيَّارِ | aller à l'encontre, nager à contre-courant | expr | B2 | sāra ʿaksa at-tayyār | - | سَارَ الشَّابُّ عَكْسَ التَّيَّارِ وَتَرَكَ الْمَدِينَةَ. | Le jeune homme est allé à contre-courant et a quitté la ville.
+14140 | verbes | وَقَفَ مُتَفَرِّجًا | rester passif, regarder sans agir | expr | B2 | waqafa mutafarrijan | - | وَقَفَ الْجَارُ مُتَفَرِّجًا وَلَمْ يُسَاعِدْنَا. | Le voisin est resté spectateur et ne nous a pas aidés.
+14142 | verbes | وَقَفَ إِلَى جَانِبِهِ | soutenir, se tenir aux côtés de | expr | B2 | waqafa ilā jānibih | - | وَقَفَ الْأَصْدِقَاءُ إِلَى جَانِبِ زَمِيلِهِمْ. | Les amis ont soutenu leur camarade.
+14258 | achats | طَلَبَ تَخْفِيضَ السِّعْرِ | demander une baisse du prix | expr | B2 | ṭalaba takhfīḍ as-siʿr | - | طَلَبَ الزَّبُونُ تَخْفِيضَ السِّعْرِ. | Le client a demandé une baisse du prix.
+14262 | ville | سَدَّ الطَّرِيقَ | bloquer, barrer la route | expr | B2 | sadda aṭ-ṭarīq | - | سَدَّتِ الشَّاحِنَةُ الطَّرِيقَ. | Le camion a barré la route.
+14263 | verbes | حَجَبَ الرُّؤْيَةَ | bloquer la vue, occulter | expr | B2 | ḥajaba ar-ruʾya | - | حَجَبَ الضَّبَابُ الرُّؤْيَةَ عَنِ السَّائِقِينَ. | Le brouillard a masqué la vue aux conducteurs.
+14305 | voyage | أَشَارَ بِالتَّوَقُّفِ | faire signe de s'arrêter | expr | B2 | ashāra bi-t-tawaqquf | - | أَشَارَ الشُّرْطِيُّ بِالتَّوَقُّفِ. | Le policier a fait signe de s'arrêter.
+14322 | verbes | بَدَأَ مَفْعُولُهُ | faire effet, entrer en action | expr | B2 | badaʾa mafʿūluh | - | بَدَأَ مَفْعُولُ الدَّوَاءِ بَعْدَ سَاعَةٍ. | Le médicament a commencé à faire effet au bout d'une heure.
+14400 | verbes | أَدْخَلَ تَعْدِيلَاتٍ | apporter des modifications (à) | expr | B2 | adkhala taʿdīlāt | - | أَدْخَلَ الرَّسَّامُ تَعْدِيلَاتٍ عَلَى اللَّوْحَةِ. | Le peintre a retouché le tableau.
+14423 | verbes | حَالَ | faire obstacle (à), s'interposer (entre) | v | B2 | ḥāla | يَحُولُ · حَيْلُولَةٌ | حَالَ الْمَطَرُ دُونَ خُرُوجِنَا. | La pluie nous a empêchés de sortir.
++ | caractere | حِلْمٌ | longanimité, clémence | n | C1 | ḥilm | - | الْحِلْمُ عِنْدَ الْغَضَبِ صِفَةُ الْكِرَامِ. | La longanimité dans la colère est la qualité des gens nobles.
++ | caractere | وَقَارٌ | maintien digne et posé | n | C1 | waqār | - | يَمْشِي الشَّيْخُ بِوَقَارٍ. | Le vieil homme marche avec dignité.
++ | caractere | عِنَادٌ | entêtement | n | B2 | ʿinād | - | عِنَادُ الطِّفْلِ يُتْعِبُ أُمَّهُ. | L'entêtement de l'enfant fatigue sa mère.
++ | caractere | فَطْنَةٌ | perspicacité, finesse d'esprit | n | C1 | faṭna | - | أُعْجِبْتُ بِفَطْنَةِ الْوَلَدِ فِي الْجَوَابِ. | J'ai admiré la finesse d'esprit du garçon dans sa réponse.
++ | caractere | رَصَانَةٌ | pondération, sérieux | n | C2 | raṣāna | - | يَتَمَيَّزُ كَلَامُهُ بِالرَّصَانَةِ. | Ses paroles se distinguent par leur pondération.
++ | caractere | نَخْوَةٌ | fierté généreuse, sens de l'honneur | n | C2 | nakhwa | - | هَبَّ الشَّابُّ لِنَجْدَتِهِ بِنَخْوَةٍ. | Le jeune homme s'est porté à son secours avec noblesse.
++ | caractere | مُرُوءَةٌ | noblesse morale, générosité de cœur | n | C1 | murūʾa | - | مِنَ الْمُرُوءَةِ أَنْ تُسَاعِدَ الْجَارَ. | C'est de la noblesse que d'aider le voisin.
++ | caractere | عِفَّةٌ | retenue, chasteté | n | C1 | ʿiffa | - | الْعِفَّةُ خُلُقٌ كَرِيمٌ فِي الْإِسْلَامِ. | La retenue est une noble qualité en islam.
++ | caractere | صَرَامَةٌ | rigueur, sévérité | n | C1 | ṣarāma | - | تَعَامَلَ الْمُدِيرُ مَعَ الْمُخَالَفَاتِ بِصَرَامَةٍ. | Le directeur a traité les infractions avec sévérité.
++ | caractere | خُبْثٌ | malice, perfidie | n | C1 | khubth | - | ظَهَرَ خُبْثُهُ فِي كَلَامِهِ. | Sa perfidie est apparue dans ses paroles.
++ | caractere | مَكْرٌ | fourberie, manigance | n | B2 | makr | - | وَقَعَ الْأَرْنَبُ فِي مَكْرِ الثَّعْلَبِ. | Le lièvre est tombé dans la manigance du renard.
++ | caractere | دَهَاءٌ | finesse rusée, habileté manœuvrière | n | C1 | dahāʾ | - | اِشْتُهِرَ الْمُفَاوِضُ بِدَهَائِهِ. | Le négociateur était célèbre pour sa finesse rusée.
++ | caractere | رِيَاءٌ | ostentation (faire le bien pour être vu) | n | C1 | riyāʾ | - | الرِّيَاءُ يُفْسِدُ الْعَمَلَ الصَّالِحَ. | L'ostentation corrompt la bonne action.
++ | caractere | تَهَوُّرٌ | témérité, imprudence | n | C1 | tahawwur | - | قِيَادَتُهُ السَّرِيعَةُ تَهَوُّرٌ. | Sa conduite rapide est une imprudence.
++ | caractere | عَجْرَفَةٌ | arrogance, morgue | n | C1 | ʿajrafa | - | لَا أَتَحَمَّلُ عَجْرَفَةَ الْمُوَظَّفِ مَعَ الزَّبَائِنِ. | Je ne supporte pas la morgue de l'employé envers les clients.
++ | caractere | حَسَدٌ | envie, jalousie malveillante | n | B2 | ḥasad | - | الْحَسَدُ يَأْكُلُ الْحَسَنَاتِ. | L'envie dévore les bonnes actions.
++ | caractere | خَجَلٌ | timidité, honte | n | B1 | khajal | - | اِحْمَرَّ وَجْهُهُ مِنَ الْخَجَلِ. | Son visage a rougi de honte.
++ | caractere | وَدِيعٌ | paisible, docile | adj | B2 | wadīʿ | وَدِيعَةٌ · وُدَعَاءُ | الْحَمَلُ حَيَوَانٌ وَدِيعٌ. | L'agneau est un animal paisible.
++ | caractere | خَلُوقٌ | de bonne moralité, au caractère aimable | adj | B2 | khalūq | - | هُوَ شَابٌّ خَلُوقٌ يُحْتَرَمُ فِي حَيِّهِ. | C'est un jeune homme de bonne moralité, respecté dans son quartier.
++ | caractere | شَرَاهَةٌ | gloutonnerie, voracité | n | C1 | sharāha | - | أَكَلَ بِشَرَاهَةٍ بَعْدَ الصِّيَامِ. | Il a mangé goulûment après le jeûne.
++ | caractere | نُبْلٌ | noblesse d'âme | n | C1 | nubl | - | أَدْهَشَنِي نُبْلُ أَخْلَاقِهِ. | La noblesse de son caractère m'a étonné.
++ | caractere | رِقَّةٌ | délicatesse, raffinement | n | B2 | riqqa | - | تَتَمَيَّزُ الطَّبِيبَةُ بِرِقَّةِ الْمُعَامَلَةِ. | La doctoresse se distingue par la délicatesse de son accueil.
++ | caractere | حَصَافَةٌ | sagacité, jugement sûr | n | C2 | ḥaṣāfa | - | تُظْهِرُ قَرَارَاتُهُ حَصَافَةً. | Ses décisions montrent un jugement sûr.
++ | caractere | ظَرَافَةٌ | grâce enjouée, humour fin | n | C1 | ẓarāfa | - | أُحِبُّ ظَرَافَةَ جَدِّي فِي الْحَدِيثِ. | J'aime l'humour fin de mon grand-père dans la conversation.
+12134 | verbes | خَرَجَ مُسْرِعًا | sortir en trombe | expr | B2 | kharaja musriʿan | - | خَرَجَ الْوَلَدُ مُسْرِعًا مِنَ الصَّفِّ. | Le garçon est sorti de la classe en trombe.
+12136 | verbes | وَقَفَ بِلَا حَرَاكٍ | rester immobile | expr | B1 | waqafa bi-lā ḥarāk | - | وَقَفَ الْجُنْدِيُّ بِلَا حَرَاكٍ. | Le soldat est resté debout sans bouger.
+12154 | verbes | أَوْقَفَ التَّشْغِيلَ | désactiver, arrêter le fonctionnement | expr | B2 | awqafa at-tashghīl | - | أَوْقَفْتُ تَشْغِيلَ الْمُنَبِّهِ. | J'ai désactivé le réveil.
+12180 | maison | فَصَلَ الْجِهَازَ | débrancher, déconnecter | expr | B2 | faṣala al-jihāz | - | فَصَلْتُ الْجِهَازَ عَنِ الْكَهْرَبَاءِ. | J'ai débranché l'appareil du courant.
+14388 | verbes | وَجَدَ وَقْتًا | trouver le temps, caser | expr | B2 | wajada waqtan | - | وَجَدْتُ وَقْتًا لِزِيَارَةِ جَدَّتِي. | J'ai trouvé le temps de rendre visite à ma grand-mère.
+14397 | verbes-plus | تَعَاضَدَ | s'entraider, faire cause commune | v | B2 | taʿāḍada | يَتَعَاضَدُ · تَعَاضُدٌ | تَعَاضَدَ الْجِيرَانُ لِبِنَاءِ الْمَسْجِدِ. | Les voisins se sont unis pour construire la mosquée.
+14418 | verbes-plus | جَارَى | suivre le jeu, se mettre au diapason | v | B2 | jārā | يُجَارِي · مُجَارَاةٌ | جَارَى الْمُعَلِّمُ تَلَامِيذَهُ فِي لَعِبِهِمْ. | Le maître a suivi le jeu de ses élèves.
+14272 | verbes | اِنْخَرَطَ فِي الْبُكَاءِ | fondre en larmes | expr | B2 | inkharaṭa fī al-bukāʾ | - | اِنْخَرَطَتِ الْبِنْتُ فِي الْبُكَاءِ. | La fille a fondu en larmes.
+14275 | verbes | جَبُنَ | être lâche, manquer de courage | v | B2 | jabuna | يَجْبُنُ · جُبْنٌ | جَبُنَ الْمُتَسَابِقُ عِنْدَ خَطِّ الْبِدَايَةِ. | Le concurrent a manqué de courage sur la ligne de départ.
++ | caractere | خَصْلَةٌ | trait de caractère | n | B2 | khaṣla | خِصَالٌ | الصِّدْقُ خَصْلَةٌ حَمِيدَةٌ. | L'honnêteté est un beau trait de caractère.
++ | caractere | سَجِيَّةٌ | naturel, trait inné | n | C2 | sajiyya | سَجَايَا | الْكَرَمُ سَجِيَّةٌ فِيهِ. | La générosité est chez lui une seconde nature.
++ | caractere | شِيمَةٌ | trait de noblesse, vertu naturelle | n | C2 | shīma | شِيَمٌ | الْوَفَاءُ مِنْ شِيَمِ الْكِرَامِ. | La fidélité est l'un des traits des nobles.
+14235 | verbes | بَثَّ الْحَيَوِيَّةَ | animer, égayer | expr | B2 | baththa al-ḥayawiyya | - | بَثَّتِ الْمُعَلِّمَةُ الْحَيَوِيَّةَ فِي الصَّفِّ. | La maîtresse a mis de l'animation dans la classe.
+12228 | verbes | اِنْفَجَرَ غَاضِبًا | fulminer, exploser de colère | expr | C1 | infajara ghāḍiban | - | اِنْفَجَرَ الْمُدِيرُ غَاضِبًا عِنْدَ سَمَاعِ الْخَبَرِ. | Le directeur a explosé de colère en apprenant la nouvelle.
+12208 | verbes | شَغَلَ بَالَهُ | préoccuper | expr | C1 | shaghala bālah | - | شَغَلَتْ حَالَةُ أُمِّهِ بَالَهُ. | L'état de sa mère l'a préoccupé.
+12262 | verbes | وَقَفَ مَشْدُوهًا | rester bouche bée | expr | C1 | waqafa mashdūhan | - | وَقَفَ الْوَلَدُ مَشْدُوهًا أَمَامَ الْمُفَاجَأَةِ. | Le garçon est resté bouche bée devant la surprise.
+12428 | verbes | بَالَغَ فِي رَدِّ فِعْلِهِ | réagir de manière excessive | expr | C1 | bālagha fī radd fiʿlih | - | بَالَغَ الرَّجُلُ فِي رَدِّ فِعْلِهِ عَلَى الْمُزَاحِ. | L'homme a réagi de façon excessive à la plaisanterie.

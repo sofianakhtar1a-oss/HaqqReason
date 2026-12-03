@@ -1,0 +1,611 @@
+n	français	nature	niveau	thème anglais	anglais
+4630	programmeur	n	B1	metiers	programmer
+4631	banquier	n	B1	metiers	banker
+4632	apprenti	n	B1	metiers	apprentice
+4633	astronaute	n	B1	metiers	astronaut
+4634	coursier, livreur	n	B1	metiers	courier
+4635	nounou, gouvernante	n	B1	metiers	nanny
+4636	opticien	n	B1	metiers	optician
+4652	stagiaire en formation	n	B1	metiers	trainee
+4662	servir les clients	expr	B1	metiers	to serve customers
+4666	esthéticienne	n	B1	metiers	beautician
+4668	chauffeur de camion	n	B1	metiers	lorry driver
+4672	secrétaire	n	B1	metiers	secretary
+4673	ouvrier du bâtiment	n	B1	metiers	builder
+4683	développeur web	n	B1	metiers	web developer
+4692	livreur	n	B1	metiers	delivery driver
+4693	pâtissier	n	B1	metiers	pastry chef
+4694	agent de sécurité	n	B1	metiers	security officer
+4696	hôtesse de l'air	n	B1	metiers	air hostess
+4697	steward, hôtesse de l'air	n	B1	metiers	flight attendant
+4699	barbier, coiffeur pour hommes	n	B1	metiers	barber
+4708	technicien	n	B1	metiers	technician
+4711	gagner sa vie	expr	B1	metiers	earn a living
+4716	barista	n	B1	metiers	barista
+4717	barman	n	B1	metiers	bartender
+4720	peintre décorateur	n	B1	metiers	decorator
+4723	concepteur de sites web	n	B1	metiers	web designer
+4724	développeur	n	B1	metiers	developer
+4725	technicien informatique	n	B1	metiers	IT technician
+4734	aide-soignant, auxiliaire de vie	n	B1	metiers	care worker
+4735	assistante maternelle	n	B1	metiers	childminder
+4736	moniteur de fitness	n	B1	metiers	fitness instructor
+4739	vendeuse, commerciale	n	B1	metiers	saleswoman
+4742	magasinier	n	B1	metiers	warehouse worker
+4767	maquilleur	n	B1	metiers	make-up artist
+4774	illustrateur	n	B1	metiers	illustrator
+4776	concepteur de jeux vidéo	n	B1	metiers	game designer
+4783	perceuse	n	B1	metiers	drill
+4784	moniteur, instructeur	n	B1	metiers	instructor
+4836	cordonnerie	n	B1	metiers	shoe repair
+4844	maître d'hôtel	n	B1	metiers	head waiter
+4846	critique gastronomique	n	B1	metiers	food critic
+4637	architecte	n	B2	metiers	architect
+4638	soudeur	n	B2	metiers	welder
+4639	serrurier	n	B2	metiers	locksmith
+4640	vétérinaire	n	B2	metiers	veterinarian
+4641	bibliothécaire	n	B2	metiers	librarian
+4642	chirurgien	n	B2	metiers	surgeon
+4643	psychologue	n	B2	metiers	psychologist
+4644	kinésithérapeute	n	B2	metiers	physiotherapist
+4645	sage-femme	n	B2	metiers	midwife
+4646	économiste	n	B2	metiers	economist
+4647	homme politique, femme politique	n	B2	metiers	politician
+4648	garde du corps	n	B2	metiers	bodyguard
+4649	apprentissage	n	B2	metiers	apprenticeship
+4650	stagiaire	n	B2	metiers	intern
+4651	mentor	n	B2	metiers	mentor
+4661	prendre des commandes	expr	B2	metiers	to take orders
+4663	travailler par roulement	expr	B2	metiers	to work shifts
+4669	superviseur	n	B2	metiers	supervisor
+4671	garde forestier	n	B2	metiers	ranger
+4675	cordonnier	n	B2	metiers	cobbler
+4677	potier	n	B2	metiers	potter
+4678	aide-soignant	n	B2	metiers	nurse's aide
+4684	ingénieur logiciel	n	B2	metiers	software engineer
+4686	graphiste	n	B2	metiers	graphic designer
+4688	agent immobilier	n	B2	metiers	real estate agent
+4689	agent d'assurances	n	B2	metiers	insurance agent
+4690	consultant	n	B2	metiers	consultant
+4695	douanier	n	B2	metiers	customs officer
+4698	poissonnier	n	B2	metiers	fishmonger
+4700	couturière	n	B2	metiers	dressmaker
+4701	bijoutier	n	B2	metiers	jeweller
+4703	forgeron	n	B2	metiers	blacksmith
+4704	peintre en bâtiment	n	B2	metiers	painter and decorator
+4709	community manager	n	B2	metiers	social media manager
+4710	intitulé de poste	n	B2	metiers	job title
+4712	reconversion	n	B2	metiers	career change
+4715	satisfaction au travail	n	B2	metiers	job satisfaction
+4718	cordonnier, chausseur	n	B2	metiers	shoemaker
+4719	paysagiste	n	B2	metiers	landscaper
+4721	ingénieur en génie civil	n	B2	metiers	civil engineer
+4726	analyste de données	n	B2	metiers	data analyst
+4728	conseiller financier	n	B2	metiers	financial adviser
+4730	contrôleur aérien	n	B2	metiers	air traffic controller
+4733	aidant, auxiliaire de vie	n	B2	metiers	carer
+4740	représentant commercial	n	B2	metiers	sales rep
+4741	responsable RH	n	B2	metiers	HR manager
+4743	cariste	n	B2	metiers	forklift driver
+4744	majordome	n	B2	metiers	butler
+4745	tisserand	n	B2	metiers	weaver
+4751	diététicien	n	B2	metiers	dietitian
+4752	nutritionniste	n	B2	metiers	nutritionist
+4753	orthophoniste	n	B2	metiers	speech therapist
+4762	auxiliaire vétérinaire	n	B2	metiers	veterinary nurse
+4764	technicien de laboratoire	n	B2	metiers	lab technician
+4765	ingénieur du son	n	B2	metiers	sound engineer
+4766	cascadeur	n	B2	metiers	stuntman
+4768	costumier	n	B2	metiers	costume designer
+4769	décorateur de théâtre	n	B2	metiers	set designer
+4770	scénariste	n	B2	metiers	screenwriter
+4775	animateur (dessin animé)	n	B2	metiers	animator
+4778	animateur de communauté	n	B2	metiers	community manager
+4781	chef de projet	n	B2	metiers	project manager
+4785	contremaître	n	B2	metiers	foreman
+4786	masseur	n	B2	metiers	masseur
+4788	opérateur, standardiste	n	B2	metiers	operator
+4789	styliste ; coiffeur	n	B2	metiers	stylist
+4790	ciment	n	B2	metiers	cement
+4804	artisans	n	B2	metiers	craftsmen
+4805	tournevis	n	B2	metiers	screwdriver
+4806	clé (à molette, plate)	n	B2	metiers	spanner
+4807	papier de verre	n	B2	metiers	sandpaper
+4808	boîte à outils	n	B2	metiers	toolbox
+4810	rouleau à peinture	n	B2	metiers	paint roller
+4814	libraire	n	B2	metiers	bookseller
+4823	lieutenant	n	B2	metiers	lieutenant
+4825	colonel	n	B2	metiers	colonel
+4826	déménageur	n	B2	metiers	removal man
+4831	top-modèle	n	B2	metiers	supermodel
+4835	reproduction de clés	n	B2	metiers	key cutting
+4838	sac postal	n	B2	metiers	mailbag
+4843	ramoneur	n	B2	metiers	chimney sweep
+4845	second de cuisine, sous-chef	n	B2	metiers	sous-chef
+4847	mineur de charbon	n	B2	metiers	coal miner
+4653	archéologue	n	C1	metiers	archaeologist
+4656	entrepreneur de pompes funèbres	n	C1	metiers	undertaker
+4676	souffleur de verre	n	C1	metiers	glassblower
+4681	dermatologue	n	C1	metiers	dermatologist
+4687	rédacteur en chef	n	C1	metiers	editor in chief
+4706	carreleur	n	C1	metiers	tiler
+4722	dessinateur industriel	n	C1	metiers	draughtsman
+4746	relieur	n	C1	metiers	bookbinder
+4754	ergothérapeute	n	C1	metiers	occupational therapist
+4757	ophtalmologiste	n	C1	metiers	ophthalmologist
+4760	podologue	n	C1	metiers	podiatrist
+4771	rédacteur publicitaire	n	C1	metiers	copywriter
+4777	designer UX	n	C1	metiers	UX designer
+4782	chef de produit	n	C1	metiers	product manager
+4792	asphalte, bitume	n	C1	metiers	asphalt
+4796	secouriste, médecin militaire	n	C1	metiers	medic
+4809	niveau à bulle	n	C1	metiers	spirit level
+4815	linguiste	n	C1	metiers	linguist
+4828	commissaire-priseur	n	C1	metiers	auctioneer
+4837	centre de tri (postal)	n	C1	metiers	sorting office
+4842	constructeur	n	C1	metiers	constructor
+4657	tailleur de pierre	n	C2	metiers	stonemason
+4749	actuaire	n	C2	metiers	actuary
+4801	contreplaqué	n	C2	metiers	plywood
+4818	neurochirurgien	n	C2	metiers	neurosurgeon
+4830	aumônier (militaire)	n	C2	metiers	padre
+8634	prendre des photos	expr	A1	loisirs	take photos
+8641	cartes (jeu)	n	A1	loisirs	cards
+8649	s'amuser	expr	A1	loisirs	have fun
+8655	écouter de la musique	expr	A1	loisirs	listen to music
+8658	aller nager	expr	A1	loisirs	go swimming
+8671	danse	n	A1	loisirs	dancing
+8694	hot-dog	n	A1	loisirs	hot dog
+8800	fête d'anniversaire	n	A1	loisirs	birthday party
+8804	carte d'anniversaire	n	A1	loisirs	birthday card
+8846	prendre une photo	expr	A1	loisirs	to take a photo
+8852	bien s'amuser, passer un bon moment	expr	A1	loisirs	to have a good time
+8558	se détendre	v	A2	loisirs	to relax
+8561	athlète, sportif	n	A2	loisirs	athlete
+8565	faire du jogging	v	A2	loisirs	to jog
+8566	faire du vélo	v	A2	loisirs	to cycle
+8568	grimper, escalader	v	A2	loisirs	to climb
+8569	patiner	v	A2	loisirs	to skate
+8572	s'étirer	v	A2	loisirs	to stretch
+8573	yoga	n	A2	loisirs	yoga
+8574	salle de sport	n	A2	loisirs	gym
+8575	basket, chaussure de sport	n	A2	loisirs	sneaker
+8580	pique-niquer	v	A2	loisirs	to picnic
+8596	dés	n	A2	loisirs	dice
+8598	collectionner	v	A2	loisirs	to collect
+8604	jouer du piano	expr	A2	loisirs	to play the piano
+8605	jouer de la guitare	expr	A2	loisirs	to play the guitar
+8611	karaoké	n	A2	loisirs	karaoke
+8617	frisbee	n	A2	loisirs	frisbee
+8619	skateboard	n	A2	loisirs	skateboard
+8622	coloriage	n	A2	loisirs	colouring
+8625	tricot	n	A2	loisirs	knitting
+8626	parc d'attractions	n	A2	loisirs	amusement park
+8629	parc aquatique	n	A2	loisirs	water park
+8631	jardinage	n	A2	loisirs	gardening
+8633	cours de cuisine	n	A2	loisirs	cooking class
+8645	excursion d'une journée	n	A2	loisirs	day trip
+8646	promenade à cheval	n	A2	loisirs	horse ride
+8647	balade à vélo	n	A2	loisirs	bike ride
+8650	bien s'amuser	expr	A2	loisirs	enjoy yourself
+8656	jouer d'un instrument	expr	A2	loisirs	play an instrument
+8657	aller à la pêche	expr	A2	loisirs	go fishing
+8659	cerf-volant	n	A2	loisirs	kite
+8673	club de lecture	n	A2	loisirs	book club
+8683	fléchettes	n	A2	loisirs	darts
+8684	baby-foot	n	A2	loisirs	table football
+8687	grande roue	n	A2	loisirs	big wheel
+8688	manège	n	A2	loisirs	merry-go-round
+8690	autos tamponneuses	n	A2	loisirs	bumper cars
+8691	train fantôme	n	A2	loisirs	ghost train
+8692	barbe à papa	n	A2	loisirs	candyfloss
+8695	sortie à la journée	n	A2	loisirs	day out
+8702	faire voler un cerf-volant	expr	A2	loisirs	to fly a kite
+8703	yo-yo	n	A2	loisirs	yo-yo
+8704	billes	n	A2	loisirs	marbles
+8705	marelle	n	A2	loisirs	hopscotch
+8706	chasse au trésor	n	A2	loisirs	treasure hunt
+8711	bande dessinée	n	A2	loisirs	comic book
+8713	manga	n	A2	loisirs	manga
+8714	anime, dessin animé japonais	n	A2	loisirs	anime
+8720	voiture télécommandée	n	A2	loisirs	remote-controlled car
+8774	cartes à jouer	n	A2	loisirs	playing cards
+8777	discothèque, disco	n	A2	loisirs	disco
+8801	fête surprise	n	A2	loisirs	surprise party
+8806	carte de remerciement	n	A2	loisirs	thank-you card
+8807	coffret cadeau	n	A2	loisirs	gift box
+8809	chapeau de fête	n	A2	loisirs	party hat
+8817	cours de danse	n	A2	loisirs	dance class
+8819	premier rang	n	A2	loisirs	front row
+8820	livre de coloriage	n	A2	loisirs	colouring book
+8821	filet de pêche	n	A2	loisirs	fishing net
+8824	château gonflable	n	A2	loisirs	bouncy castle
+8829	peluche	n	A2	loisirs	soft toy
+8830	cubes (de construction)	n	A2	loisirs	building blocks
+8831	coffre à jouets	n	A2	loisirs	toy box
+8832	maison de poupée	n	A2	loisirs	doll's house
+8835	pâte à modeler	n	A2	loisirs	play dough
+8837	album d'autocollants	n	A2	loisirs	sticker book
+8838	album illustré	n	A2	loisirs	picture book
+8841	jeu des chaises musicales	n	A2	loisirs	musical chairs
+8843	chasse aux œufs	n	A2	loisirs	Easter egg hunt
+8844	maquillage pour enfants	n	A2	loisirs	face painting
+8847	aller se baigner	expr	A2	loisirs	to go for a swim
+8848	faire un tour en voiture	expr	A2	loisirs	to go for a drive
+8849	aller au restaurant	expr	A2	loisirs	to go out for a meal
+8853	raconter une blague	expr	A2	loisirs	to tell a joke
+8855	gagner un prix	expr	A2	loisirs	to win a prize
+8856	gagner au loto	expr	A2	loisirs	to win the lottery
+8857	raconter une histoire	expr	A2	loisirs	to tell a story
+8859	faire un puzzle	expr	A2	loisirs	to do a puzzle
+8861	jouer aux échecs	expr	A2	loisirs	to play chess
+8866	machine à coudre	n	A2	loisirs	sewing machine
+8559	se décontracter	v	B1	loisirs	to unwind
+8560	battre	v	B1	loisirs	to beat
+8562	spectateur	n	B1	loisirs	spectator
+8563	terrain de sport	n	B1	loisirs	pitch
+8564	marathon	n	B1	loisirs	marathon
+8567	randonner	v	B1	loisirs	to hike
+8570	surfer	v	B1	loisirs	to surf
+8576	jeu de société	n	B1	loisirs	board game
+8577	puzzle, casse-tête	n	B1	loisirs	puzzle
+8578	tricoter	v	B1	loisirs	to knit
+8582	se relaxer	expr	B1	loisirs	to chill out
+8583	hamac	n	B1	loisirs	hammock
+8584	bronzer au soleil	v	B1	loisirs	to sunbathe
+8585	bowling	n	B1	loisirs	bowling
+8594	puzzle	n	B1	loisirs	jigsaw
+8595	jeu de dames	n	B1	loisirs	checkers
+8597	jeu de cartes	n	B1	loisirs	card game
+8601	ramer	v	B1	loisirs	to row
+8602	faire du canoë	v	B1	loisirs	to canoe
+8603	jouer au golf	v	B1	loisirs	to golf
+8607	divertissement	n	B1	loisirs	entertainment
+8610	faire de l'équitation	v	B1	loisirs	to ride
+8612	tour de magie	n	B1	loisirs	magic trick
+8613	origami	n	B1	loisirs	origami
+8614	mots croisés	n	B1	loisirs	crossword
+8615	sudoku	n	B1	loisirs	sudoku
+8618	cyclisme	n	B1	loisirs	cycling
+8620	snowboard	n	B1	loisirs	snowboarding
+8623	salsa	n	B1	loisirs	salsa
+8627	montagnes russes	n	B1	loisirs	roller coaster
+8628	fête foraine	n	B1	loisirs	funfair
+8630	escape game	n	B1	loisirs	escape room
+8632	bricolage	n	B1	loisirs	DIY
+8642	dominos	n	B1	loisirs	dominoes
+8643	devinette	n	B1	loisirs	riddle
+8644	soirée quiz	n	B1	loisirs	quiz night
+8651	tuer le temps	expr	B1	loisirs	kill time
+8652	se mettre à un passe-temps	expr	B1	loisirs	take up a hobby
+8653	passionné par	expr	B1	loisirs	keen on
+8654	divertissant	adj	B1	loisirs	entertaining
+8660	bac à sable	n	B1	loisirs	sandpit
+8661	pataugeoire	n	B1	loisirs	paddling pool
+8662	trampoline	n	B1	loisirs	trampoline
+8663	menuiserie (loisir)	n	B1	loisirs	woodwork
+8665	collection (activité)	n	B1	loisirs	collecting
+8666	philatélie	n	B1	loisirs	stamp collecting
+8668	backgammon, jacquet	n	B1	loisirs	backgammon
+8669	manette (de jeu)	n	B1	loisirs	joystick
+8674	cercle de lecture	n	B1	loisirs	reading group
+8675	se mettre à, s'intéresser à	v	B1	loisirs	to get into
+8677	écriture de blog	n	B1	loisirs	blogging
+8679	vlogging	n	B1	loisirs	vlogging
+8681	billard	n	B1	loisirs	billiards
+8682	snooker	n	B1	loisirs	snooker
+8685	salle de jeux d'arcade	n	B1	loisirs	amusement arcade
+8686	champ de foire	n	B1	loisirs	fairground
+8689	carrousel, manège	n	B1	loisirs	carousel
+8693	pomme d'amour	n	B1	loisirs	toffee apple
+8698	quiz (au pub)	n	B1	loisirs	pub quiz
+8701	jonglage	n	B1	loisirs	juggling
+8707	jeu de piste	n	B1	loisirs	scavenger hunt
+8708	charades mimées	n	B1	loisirs	charades
+8709	fantasy, fantastique	n	B1	loisirs	fantasy
+8710	cosplay	n	B1	loisirs	cosplay
+8717	collectionneur	n	B1	loisirs	collector
+8718	drone	n	B1	loisirs	drone
+8719	train miniature	n	B1	loisirs	model railway
+8724	cueillette de baies	n	B1	loisirs	berry picking
+8725	mangeoire à oiseaux	n	B1	loisirs	bird feeder
+8726	promenade de chiens	n	B1	loisirs	dog walking
+8727	tai-chi	n	B1	loisirs	tai chi
+8728	journée au spa	n	B1	loisirs	spa day
+8731	loterie	n	B1	loisirs	lottery
+8732	parachute	n	B1	loisirs	parachute
+8771	cage à grimper	n	B1	loisirs	climbing frame
+8773	croquis, dessin à main levée	n	B1	loisirs	sketching
+8776	code de triche	n	B1	loisirs	cheat code
+8778	farceur ; joker	n	B1	loisirs	joker
+8792	Scrabble	n	B1	loisirs	Scrabble
+8795	juke-box	n	B1	loisirs	jukebox
+8796	cerceau	n	B1	loisirs	hula hoop
+8802	déguisement	n	B1	loisirs	fancy dress
+8803	garden-party	n	B1	loisirs	garden party
+8805	carte de vœux, carte de circonstance	n	B1	loisirs	greetings card
+8808	sachet de fête (pour les enfants)	n	B1	loisirs	party bag
+8810	cierge magique	n	B1	loisirs	sparkler
+8811	fête de quartier	n	B1	loisirs	street party
+8814	marché artisanal	n	B1	loisirs	craft fair
+8815	événement caritatif	n	B1	loisirs	charity event
+8816	billet de tombola	n	B1	loisirs	raffle ticket
+8822	aire de jeux (d'aventure)	n	B1	loisirs	adventure playground
+8825	minigolf	n	B1	loisirs	crazy golf
+8826	karting	n	B1	loisirs	go-karting
+8827	paintball	n	B1	loisirs	paintball
+8828	laser game	n	B1	loisirs	laser tag
+8833	cheval à bascule	n	B1	loisirs	rocking horse
+8834	train électrique (jouet)	n	B1	loisirs	train set
+8836	peinture au doigt	n	B1	loisirs	finger painting
+8839	comptine	n	B1	loisirs	nursery rhyme
+8840	échelle horizontale (jeu)	n	B1	loisirs	monkey bars
+8845	après-midi de jeu (entre enfants)	n	B1	loisirs	playdate
+8850	recevoir des amis chez soi	expr	B1	loisirs	to have friends round
+8851	organiser une fête	expr	B1	loisirs	to throw a party
+8854	tenir un journal	expr	B1	loisirs	to keep a diary
+8858	passer le temps	expr	B1	loisirs	to pass the time
+8860	faire des mots croisés	expr	B1	loisirs	to do a crossword
+8862	jouer un tour à	expr	B1	loisirs	to play a trick on
+8864	en plein air	adv	B1	loisirs	in the open air
+8571	pagayer	v	B2	loisirs	to paddle
+8579	pêcher à la ligne	v	B2	loisirs	to angle
+8581	rêvasser	v	B2	loisirs	to daydream
+8586	centre de loisirs	n	B2	loisirs	leisure centre
+8587	loisirs, détente	n	B2	loisirs	recreation
+8590	dribbler	v	B2	loisirs	to dribble
+8591	tacler	v	B2	loisirs	to tackle
+8592	sprinter	v	B2	loisirs	to sprint
+8599	jongler	v	B2	loisirs	to juggle
+8600	faire de l'escalade	expr	B2	loisirs	to rock climb
+8606	passionné, passionnée	n	B2	loisirs	enthusiast
+8608	coudre à la main	v	B2	loisirs	to stitch
+8609	faire du crochet	v	B2	loisirs	to crochet
+8621	griffonner	v	B2	loisirs	to doodle
+8624	pilates	n	B2	loisirs	pilates
+8635	calligraphie	n	B2	loisirs	calligraphy
+8636	scrapbooking	n	B2	loisirs	scrapbooking
+8638	observation des oiseaux	n	B2	loisirs	birdwatching
+8639	observation des étoiles	n	B2	loisirs	stargazing
+8640	regarder en rafale	v	B2	loisirs	binge-watch
+8664	charpenterie, menuiserie	n	B2	loisirs	carpentry
+8667	numismatique	n	B2	loisirs	coin collecting
+8670	réalité virtuelle	n	B2	loisirs	virtual reality
+8672	adhésion	n	B2	loisirs	membership
+8676	tenue d'un journal	n	B2	loisirs	journaling
+8678	création de podcasts	n	B2	loisirs	podcasting
+8680	géocaching	n	B2	loisirs	geocaching
+8696	visionnage en rafale	n	B2	loisirs	binge-watching
+8697	coffret (série)	n	B2	loisirs	box set
+8699	culture générale (questions)	n	B2	loisirs	trivia
+8700	casse-tête	n	B2	loisirs	brain teaser
+8712	roman graphique	n	B2	loisirs	graphic novel
+8715	fanfiction	n	B2	loisirs	fan fiction
+8721	détection de métaux	n	B2	loisirs	metal detecting
+8729	chouchoutage, soins	n	B2	loisirs	pampering
+8733	jeux d'argent	n	B2	loisirs	gambling
+8734	défilé	n	B2	loisirs	parade
+8735	tapecul, bascule	n	B2	loisirs	seesaw
+8737	marcheur, randonneur	n	B2	loisirs	walker
+8742	labyrinthe	n	B2	loisirs	maze
+8743	multijoueur	adj	B2	loisirs	multiplayer
+8747	fléchette	n	B2	loisirs	dart
+8752	équitation	n	B2	loisirs	horseback riding
+8756	gonflable	adj	B2	loisirs	inflatable
+8757	domino	n	B2	loisirs	domino
+8758	luge, traîneau	n	B2	loisirs	sled
+8762	boomerang	n	B2	loisirs	boomerang
+8765	album (de souvenirs)	n	B2	loisirs	scrapbook
+8770	motoneige	n	B2	loisirs	snowmobile
+8772	cinéphile	n	B2	loisirs	film buff
+8775	pêche à la ligne	n	B2	loisirs	angling
+8779	tandem	n	B2	loisirs	tandem
+8780	jouable	adj	B2	loisirs	playable
+8781	personne qui trouve	n	B2	loisirs	finder
+8784	lutin, farfadet	n	B2	loisirs	pixie
+8786	ogre	n	B2	loisirs	ogre
+8790	menuiserie, travail du bois	n	B2	loisirs	woodworking
+8791	serpentin ; diffuseur en direct	n	B2	loisirs	streamer
+8793	pochette-surprise	n	B2	loisirs	goody bag
+8798	lance-pierre ; catapulte	n	B2	loisirs	catapult
+8818	échec et mat	n	B2	loisirs	checkmate
+8823	aire de jeux (intérieure, rembourrée)	n	B2	loisirs	soft play
+8842	jeu du colis (on fait passer un paquet)	n	B2	loisirs	pass the parcel
+8863	faire trempette, piquer une tête	expr	B2	loisirs	to take a dip
+8865	aiguille à tricoter	n	B2	loisirs	knitting needle
+8869	couture, travaux d'aiguille	n	B2	loisirs	needlework
+8871	grand lecteur, lecteur passionné	n	B2	loisirs	avid reader
+8588	endurance	n	C1	loisirs	endurance
+8616	bricoler	v	C1	loisirs	to tinker
+8716	fanzine	n	C1	loisirs	fanzine
+8730	repaire, lieu de prédilection	n	C1	loisirs	haunt
+8739	photographique	adj	C1	loisirs	photographic
+8744	pavillon	n	C1	loisirs	pavilion
+8748	gros lot	n	C1	loisirs	jackpot
+8753	roulette	n	C1	loisirs	roulette
+8761	trépied	n	C1	loisirs	tripod
+8768	bandeau (sur les yeux)	n	C1	loisirs	blindfold
+8785	cyclope	n	C1	loisirs	cyclops
+8794	guirlande de fanions	n	C1	loisirs	bunting
+8813	jeu de massacre (aux noix de coco)	n	C1	loisirs	coconut shy
+8870	pelote à épingles	n	C1	loisirs	pincushion
+8751	pari	n	C2	loisirs	wager
+8782	lutin	n	C2	loisirs	sprite
+8872	basket-ball	n	A1	sport	basketball
+8876	course à pied	n	A1	sport	running
+8873	volley-ball	n	A2	sport	volleyball
+8874	rugby	n	A2	sport	rugby
+8875	handball	n	A2	sport	handball
+8877	boxe	n	A2	sport	boxing
+8878	judo	n	A2	sport	judo
+8879	karaté	n	A2	sport	karate
+8881	gymnastique	n	A2	sport	gymnastics
+8885	tennis de table	n	A2	sport	table tennis
+8886	badminton	n	A2	sport	badminton
+8887	filet	n	A2	sport	net
+8888	raquette	n	A2	sport	racket
+8891	donner un coup de pied	v	A2	sport	kick
+8892	gardien de but	n	A2	sport	goalkeeper
+8897	médaille	n	A2	sport	medal
+8906	finale	n	A2	sport	final
+8912	soulever des poids	expr	A2	sport	lift weights
+8941	Jeux olympiques	n	A2	sport	Olympic Games
+8942	Coupe du monde	n	A2	sport	World Cup
+8954	surf	n	A2	sport	surfing
+8955	jogging	n	A2	sport	jogging
+8960	marquer un but	expr	A2	sport	score a goal
+8961	gagner une médaille	expr	A2	sport	win a medal
+8972	médaille d'or	n	A2	sport	gold medal
+8973	médaille d'argent	n	A2	sport	silver medal
+8974	médaille de bronze	n	A2	sport	bronze medal
+8977	hockey	n	A2	sport	hockey
+8987	patinage	n	A2	sport	skating
+8994	ping-pong	n	A2	sport	ping-pong
+8997	aérobic	n	A2	sport	aerobics
+8999	étirements	n	A2	sport	stretching
+9014	chaussures de sport à crampons	n	A2	sport	boots
+9016	numéro de maillot	n	A2	sport	shirt number
+9020	Tour de France	n	A2	sport	Tour de France
+9030	match à domicile	n	A2	sport	home game
+9031	match à l'extérieur	n	A2	sport	away game
+9033	footballeur	n	A2	sport	footballer
+9119	cours de natation	n	A2	sport	swimming lesson
+9123	chaussures de foot, crampons	n	A2	sport	football boots
+9124	terrain de football	n	A2	sport	football pitch
+9125	club de football	n	A2	sport	football club
+9131	raquette de tennis	n	A2	sport	tennis racket
+9132	court de tennis	n	A2	sport	tennis court
+9134	piste de ski	n	A2	sport	ski slope
+9136	chaussures de ski	n	A2	sport	ski boots
+9137	patins à glace	n	A2	sport	ice skates
+9141	brassards (de natation)	n	A2	sport	armbands
+9145	tapis de yoga	n	A2	sport	yoga mat
+9159	casque de vélo	n	A2	sport	cycling helmet
+9163	arriver premier	expr	A2	sport	to come first
+9165	faire du yoga	expr	A2	sport	to do yoga
+8880	arts martiaux	n	B1	sport	martial arts
+8882	athlétisme	n	B1	sport	athletics
+8889	sifflet	n	B1	sport	whistle
+8890	faire match nul	expr	B1	sport	draw a match
+8893	attaquant	n	B1	sport	striker
+8894	coéquipier	n	B1	sport	teammate
+8896	tournoi	n	B1	sport	tournament
+8898	trophée	n	B1	sport	trophy
+8899	record	n	B1	sport	record
+8900	mi-temps	n	B1	sport	half-time
+8902	penalty, pénalité	n	B1	sport	penalty
+8904	carton jaune	n	B1	sport	yellow card
+8905	carton rouge	n	B1	sport	red card
+8907	demi-finale	n	B1	sport	semi-final
+8908	forme physique	n	B1	sport	fitness
+8911	pompe	n	B1	sport	push-up
+8918	remplaçant	n	B1	sport	substitute
+8919	ligne d'arrivée	n	B1	sport	finish line
+8920	ligne de départ	n	B1	sport	starting line
+8922	saut en hauteur	n	B1	sport	high jump
+8923	saut en longueur	n	B1	sport	long jump
+8925	plongeon	n	B1	sport	diving
+8928	lunettes de natation	n	B1	sport	goggles
+8929	acclamer	v	B1	sport	cheer
+8932	amateur	n	B1	sport	amateur
+8943	VTT	n	B1	sport	mountain biking
+8944	hockey sur glace	n	B1	sport	ice hockey
+8946	plongée sous-marine	n	B1	sport	scuba diving
+8949	sports extrêmes	n	B1	sport	extreme sports
+8951	athlétique, sportif	adj	B1	sport	athletic
+8956	cricket	n	B1	sport	cricket
+8957	base-ball	n	B1	sport	baseball
+8958	club de golf	n	B1	sport	golf club
+8959	chronomètre	n	B1	sport	stopwatch
+8962	battre un record	expr	B1	sport	break a record
+8963	éducation physique	n	B1	sport	physical education
+8964	coach personnel	n	B1	sport	personal trainer
+8966	vélo d'appartement	n	B1	sport	exercise bike
+8969	esprit d'équipe	n	B1	sport	team spirit
+8971	quart de finale	n	B1	sport	quarter-final
+8975	record du monde	n	B1	sport	world record
+8976	tribunes	n	B1	sport	stands
+8978	taekwondo	n	B1	sport	taekwondo
+8979	tir (sportif)	n	B1	sport	shooting
+8980	water-polo	n	B1	sport	water polo
+8981	canoë-kayak (activité)	n	B1	sport	canoeing
+8982	haies	n	B1	sport	hurdles
+8983	triple saut	n	B1	sport	triple jump
+8984	saut à la perche	n	B1	sport	pole vault
+8988	patinage artistique	n	B1	sport	figure skating
+8990	course automobile	n	B1	sport	motor racing
+8991	Formule 1	n	B1	sport	Formula One
+8993	squash	n	B1	sport	squash
+8995	boules, pétanque	n	B1	sport	bowls
+8996	musculation	n	B1	sport	bodybuilding
+8998	crossfit	n	B1	sport	crossfit
+9007	tir, coup	n	B1	sport	shot
+9013	protège-tibias	n	B1	sport	shin pads
+9015	maillot	n	B1	sport	jersey
+9017	mascotte	n	B1	sport	mascot
+9018	Jeux paralympiques	n	B1	sport	Paralympics
+9026	but contre son camp	n	B1	sport	own goal
+9034	grimpeur, alpiniste	n	B1	sport	climber
+9035	golfeur	n	B1	sport	golfer
+9036	patinage sur glace	n	B1	sport	ice skating
+9037	nageur	n	B1	sport	swimmer
+9102	semi-marathon	n	B1	sport	half marathon
+9103	ski nautique	n	B1	sport	water skiing
+9104	roller (en ligne)	n	B1	sport	rollerblading
+9109	à cheval	expr	B1	sport	on horseback
+9117	parachutisme	n	B1	sport	skydiving
+9126	poteau (de but)	n	B1	sport	goalpost
+9135	forfait de ski	n	B1	sport	ski pass
+9138	plongeoir	n	B1	sport	diving board
+9139	grand bain	n	B1	sport	deep end
+9140	petit bain	n	B1	sport	shallow end
+9142	abonnement à la salle de sport	n	B1	sport	gym membership
+9147	gants de boxe	n	B1	sport	boxing gloves
+9148	ring de boxe	n	B1	sport	boxing ring
+9151	piste d'athlétisme	n	B1	sport	running track
+9155	équipe qui reçoit	n	B1	sport	home team
+9156	équipe visiteuse	n	B1	sport	away team
+9157	meilleur buteur	n	B1	sport	top scorer
+9161	mur d'escalade	n	B1	sport	climbing wall
+9166	pas en forme	adj	B1	sport	out of shape
+9168	rentrée de touche	n	B1	sport	throw-in
+9172	ramasseur de balles	n	B1	sport	ball boy
+9173	dos crawlé	n	B1	sport	backstroke
+9175	ceinture noire	n	B1	sport	black belt
+8883	tir à l'arc	n	B2	sport	archery
+8884	escrime	n	B2	sport	fencing
+8895	rival	n	B2	sport	rival
+8901	prolongations	n	B2	sport	extra time
+8903	hors-jeu	adj	B2	sport	offside
+8909	tapis de course	n	B2	sport	treadmill
+8910	haltérophilie	n	B2	sport	weightlifting
+8913	record personnel	n	B2	sport	personal best
+8914	arrêts de jeu	n	B2	sport	injury time
+8915	coup d'envoi	n	B2	sport	kick-off
+8916	corner	n	B2	sport	corner kick
+8917	coup franc	n	B2	sport	free kick
+8921	relais	n	B2	sport	relay
+8924	javelot	n	B2	sport	javelin
+8926	brasse	n	B2	sport	breaststroke
+8927	crawl	n	B2	sport	front crawl
+8930	huer	v	B2	sport	boo
+8931	arbitre (tennis, cricket)	n	B2	sport	umpire
+8934	fair-play	n	B2	sport	fair play
+8936	crampe	n	B2	sport	cramp
+8939	élimination directe ; K.-O.	n	B2	sport	knockout
+8945	aviron	n	B2	sport	rowing
+8947	parapente	n	B2	sport	paragliding
+8948	saut à l'élastique	n	B2	sport	bungee jumping
+8950	qui a l'esprit de compétition	adj	B2	sport	competitive
+8952	invaincu	adj	B2	sport	unbeaten
+8965	haltère	n	B2	sport	dumbbell
+8968	élongation	n	B2	sport	pulled muscle
+8970	juge de touche	n	B2	sport	linesman
+8985	lancer du poids	n	B2	sport	shot put
+8986	décathlon	n	B2	sport	decathlon
+8992	rallye	n	B2	sport	rally
+9000	souplesse	n	B2	sport	flexibility
+9001	condition physique	n	B2	sport	fitness level
+9002	contrôle antidopage	n	B2	sport	drug test
+9006	tirs au but	n	B2	sport	penalty shoot-out
+9008	milieu de terrain	n	B2	sport	midfielder

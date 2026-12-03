@@ -1,0 +1,611 @@
+n	français	nature	niveau	thème anglais	anglais
+2976	vernis à ongles	n	A2	vetements	nail varnish
+3007	chaussures de course	n	A2	vetements	running shoes
+3008	chaussures de randonnée	n	A2	vetements	walking boots
+3013	à la mode	adj	A2	vetements	in fashion
+2772	gilet	n	B1	vetements	waistcoat
+2773	cardigan, gilet	n	B1	vetements	cardigan
+2774	survêtement	n	B1	vetements	tracksuit
+2775	salopette, bleu de travail	n	B1	vetements	overalls
+2776	tablier	n	B1	vetements	apron
+2777	manche	n	B1	vetements	sleeve
+2778	col	n	B1	vetements	collar
+2779	fermeture éclair	n	B1	vetements	zip
+2780	capuche	n	B1	vetements	hood
+2781	lacet ; dentelle	n	B1	vetements	lace
+2782	talons hauts	n	B1	vetements	heels
+2789	boutonner	v	B1	vetements	button up
+2790	faire un nœud	expr	B1	vetements	tie a knot
+2791	serré	adj	B1	vetements	tight
+2792	à rayures	adj	B1	vetements	striped
+2793	à carreaux	adj	B1	vetements	checked
+2797	décontracté	adj	B1	vetements	casual
+2798	habillé, formel	adj	B1	vetements	formal
+2799	démodé	adj	B1	vetements	old-fashioned
+2801	cintre	n	B1	vetements	hanger
+2802	panier à linge	n	B1	vetements	laundry basket
+2807	vêtements de sport	n	B1	vetements	sportswear
+2812	défilé de mode	n	B1	vetements	fashion show
+2813	allure, look	n	B1	vetements	look
+2814	coiffure	n	B1	vetements	hairstyle
+2816	queue de cheval	n	B1	vetements	ponytail
+2820	rasoir	n	B1	vetements	razor
+2822	user (jusqu'à la corde)	v	B1	vetements	wear out
+2823	usé	adj	B1	vetements	worn-out
+2824	tout neuf	adj	B1	vetements	brand-new
+2825	assorti	adj	B1	vetements	matching
+2826	imperméable, étanche	adj	B1	vetements	waterproof
+2836	nœud papillon	n	B1	vetements	bow tie
+2841	bonnet	n	B1	vetements	beanie
+2842	moufle	n	B1	vetements	mitten
+2843	collants	n	B1	vetements	tights
+2844	legging	n	B1	vetements	leggings
+2845	maillot de corps, débardeur	n	B1	vetements	vest
+2846	chemise de nuit	n	B1	vetements	nightdress
+2847	robe de chambre	n	B1	vetements	dressing gown
+2849	bottes en caoutchouc	n	B1	vetements	wellies
+2851	polo	n	B1	vetements	polo shirt
+2864	retrousser	v	B1	vetements	roll up
+2876	bonnet de bain	n	B1	vetements	swimming cap
+2878	mallette, porte-documents	n	B1	vetements	briefcase
+2879	montre-bracelet	n	B1	vetements	wristwatch
+2880	vêtements d'occasion	n	B1	vetements	second-hand clothes
+2881	pressing	n	B1	vetements	dry cleaner's
+2883	débardeur	n	B1	vetements	tank top
+2886	trench-coat, imperméable	n	B1	vetements	trench coat
+2887	parka	n	B1	vetements	parka
+2892	robe de soirée	n	B1	vetements	evening dress
+2893	combinaison	n	B1	vetements	jumpsuit
+2894	salopette	n	B1	vetements	dungarees
+2896	culotte	n	B1	vetements	knickers
+2899	ballerines, chaussures plates	n	B1	vetements	flats
+2905	châle	n	B1	vetements	shawl
+2912	col en V	n	B1	vetements	V-neck
+2915	nylon	n	B1	vetements	nylon
+2917	fausse fourrure	n	B1	vetements	fake fur
+2918	tricoté	adj	B1	vetements	knitted
+2922	pois (motif)	n	B1	vetements	polka dot
+2924	à motifs	adj	B1	vetements	patterned
+2926	aller avec	v	B1	vetements	to go with
+2929	styliste, créateur de mode	n	B1	vetements	fashion designer
+2930	vêtements vintage	n	B1	vetements	vintage clothes
+2936	mouchoir	n	B1	vetements	handkerchief
+2937	rayure	n	B1	vetements	stripe
+2938	slip, caleçon	n	B1	vetements	underpants
+2969	bas de survêtement	n	B1	vetements	tracksuit bottoms
+2980	pantalon chino	n	B1	vetements	chinos
+2984	bottines	n	B1	vetements	ankle boots
+2986	bonnet à pompon	n	B1	vetements	bobble hat
+2987	sac à bandoulière	n	B1	vetements	shoulder bag
+2989	eye-liner, crayon pour les yeux	n	B1	vetements	eyeliner
+2990	fard à joues	n	B1	vetements	blusher
+3001	guide des tailles	n	B1	vetements	size chart
+3005	bavoir ; dossard	n	B1	vetements	bib
+3006	veste de survêtement	n	B1	vetements	tracksuit top
+3010	se faire les ongles	expr	B1	vetements	to do your nails
+2788	porte-parapluie	n	B2	vetements	umbrella stand
+2794	à pois	adj	B2	vetements	spotted
+2795	à fleurs	adj	B2	vetements	floral
+2796	débraillé	adj	B2	vetements	scruffy
+2800	code vestimentaire	n	B2	vetements	dress code
+2803	faire un trou	expr	B2	vetements	tear a hole
+2804	raccommoder	v	B2	vetements	mend
+2810	marque de créateur	n	B2	vetements	designer label
+2811	podium (défilé)	n	B2	vetements	catwalk
+2817	frange	n	B2	vetements	fringe
+2827	sans manches	adj	B2	vetements	sleeveless
+2828	à manches longues	adj	B2	vetements	long-sleeved
+2831	chic	adj	B2	vetements	chic
+2832	glamour	adj	B2	vetements	glamorous
+2840	béret	n	B2	vetements	beret
+2850	mocassins	n	B2	vetements	loafers
+2852	col roulé	n	B2	vetements	turtleneck
+2853	haut court	n	B2	vetements	crop top
+2854	polaire	n	B2	vetements	fleece
+2855	anorak	n	B2	vetements	anorak
+2856	poncho	n	B2	vetements	poncho
+2857	lin	n	B2	vetements	linen
+2858	velours	n	B2	vetements	velvet
+2859	polyester	n	B2	vetements	polyester
+2863	déboutonner	v	B2	vetements	unbutton
+2865	défroisser au fer	v	B2	vetements	iron out
+2866	pli, faux pli	n	B2	vetements	crease
+2868	vêtement hérité	n	B2	vetements	hand-me-down
+2869	djellaba	n	B2	vetements	djellaba
+2870	caftan	n	B2	vetements	kaftan
+2872	calotte, kufi	n	B2	vetements	prayer cap
+2873	cache-oreilles	n	B2	vetements	earmuffs
+2882	sur mesure	adj	B2	vetements	tailor-made
+2885	pardessus	n	B2	vetements	overcoat
+2888	gilet sans manches	n	B2	vetements	gilet
+2889	smoking	n	B2	vetements	tuxedo
+2900	chaussures sans lacets	n	B2	vetements	slip-ons
+2902	niqab	n	B2	vetements	niqab
+2903	jilbab	n	B2	vetements	jilbab
+2904	kufi, calotte	n	B2	vetements	kufi
+2906	bretelles (US)	n	B2	vetements	suspenders
+2907	pochette (sac)	n	B2	vetements	clutch
+2911	encolure, décolleté	n	B2	vetements	neckline
+2913	col rond	n	B2	vetements	crew neck
+2914	satin	n	B2	vetements	satin
+2916	cachemire	n	B2	vetements	cashmere
+2919	tissé	adj	B2	vetements	woven
+2920	écossais, à carreaux	adj	B2	vetements	plaid
+2921	tartan, écossais	n	B2	vetements	tartan
+2925	ajusté, cintré	adj	B2	vetements	fitted
+2928	nettoyer à sec	v	B2	vetements	to dry-clean
+2931	mode pudique	n	B2	vetements	modest fashion
+2933	tenue de ville décontractée	expr	B2	vetements	smart casual
+2934	étiquette d'entretien	n	B2	vetements	care label
+2939	badge, insigne	n	B2	vetements	badge
+2940	teinture	n	B2	vetements	dye
+2944	déshabillé	adj	B2	vetements	undressed
+2945	tisser	v	B2	vetements	to weave
+2946	textile	n	B2	vetements	textile
+2947	rétro	adj	B2	vetements	retro
+2948	perruque	n	B2	vetements	wig
+2949	eau de Cologne	n	B2	vetements	cologne
+2956	mascara	n	B2	vetements	mascara
+2960	kaki	adj	B2	vetements	khaki
+2963	kimono	n	B2	vetements	kimono
+2964	kilt	n	B2	vetements	kilt
+2975	élastique, extensible	adj	B2	vetements	stretchy
+2977	coupe-vent (léger, à capuche)	n	B2	vetements	cagoule
+2978	duffel-coat	n	B2	vetements	duffel coat
+2979	boutonnière	n	B2	vetements	buttonhole
+2981	pantalon cargo, treillis	n	B2	vetements	cargo trousers
+2982	tennis (chaussures de toile)	n	B2	vetements	plimsolls
+2983	talons aiguilles	n	B2	vetements	stilettos
+2985	chaussures à lacets	n	B2	vetements	lace-ups
+2988	chouchou (pour cheveux)	n	B2	vetements	scrunchie
+2991	velours côtelé	n	B2	vetements	corduroy
+2992	en dentelle	adj	B2	vetements	lacy
+2994	flanelle ; gant de toilette	n	B2	vetements	flannel
+2995	permanente	n	B2	vetements	perm
+3000	unisexe	adj	B2	vetements	unisex
+3004	visière	n	B2	vetements	visor
+3009	(manteau, miroir) long, en pied ; (film) long métrage	adj	B2	vetements	full-length
+3011	lavable	adj	B2	vetements	washable
+3012	maillot de corps (US)	n	B2	vetements	undershirt
+3014	épaulette	n	B2	vetements	shoulder pad
+3015	passant de ceinture	n	B2	vetements	belt loop
+3016	semelle intérieure	n	B2	vetements	insole
+2805	ourlet	n	C1	vetements	hem
+2809	tricots, lainages	n	C1	vetements	knitwear
+2833	miteux, élimé	adj	C1	vetements	shabby
+2839	pendentif	n	C1	vetements	pendant
+2862	broderie	n	C1	vetements	embroidery
+2874	cagoule	n	C1	vetements	balaclava
+2941	criard, tape-à-l'œil	adj	C1	vetements	gaudy
+2950	lingerie	n	C1	vetements	lingerie
+2953	pédicure (soin)	n	C1	vetements	pedicure
+2961	corset	n	C1	vetements	corset
+2996	porteur (d'un vêtement, de lunettes)	n	C1	vetements	wearer
+2834	sans style, mal fagoté	adj	C2	vetements	dowdy
+2966	topaze	n	C2	vetements	topaz
+2972	mousseline	n	C2	vetements	chiffon
+2999	fraise (col plissé)	n	C2	vetements	ruff
+3017	œuf	n	A1	nourriture	egg
+3018	pomme	n	A1	nourriture	apple
+3020	qui a faim	adj	A1	nourriture	hungry
+3021	qui a soif	adj	A1	nourriture	thirsty
+3029	dessert	n	A1	nourriture	dessert
+3035	banane	n	A1	nourriture	banana
+3036	poire	n	A1	nourriture	pear
+3080	biscuit	n	A1	nourriture	biscuit
+3081	gâteau	n	A1	nourriture	cake
+3082	chocolat	n	A1	nourriture	chocolate
+3083	bonbons	n	A1	nourriture	sweets
+3085	frites	n	A1	nourriture	chips
+3146	légume	n	A1	nourriture	vegetable
+3167	biscuit, cookie	n	A1	nourriture	cookie
+3182	baguette	n	A1	nourriture	baguette
+3201	hamburger	n	A1	nourriture	hamburger
+3375	salade de fruits	n	A1	nourriture	fruit salad
+3424	poulet rôti	n	A1	nourriture	roast chicken
+3019	épicé, pimenté	adj	A2	nourriture	spicy
+3022	recette	n	A2	nourriture	recipe
+3023	faire bouillir	v	A2	nourriture	to boil
+3024	faire frire	v	A2	nourriture	to fry
+3025	faire cuire au four	v	A2	nourriture	to bake
+3026	commander	v	A2	nourriture	to order
+3027	serveur	n	A2	nourriture	waiter
+3031	végétarien	adj	A2	nourriture	vegetarian
+3032	ingrédients	n	A2	nourriture	ingredients
+3037	cerise	n	A2	nourriture	cherry
+3038	pastèque	n	A2	nourriture	watermelon
+3039	melon	n	A2	nourriture	melon
+3040	ananas	n	A2	nourriture	pineapple
+3041	mangue	n	A2	nourriture	mango
+3046	olive	n	A2	nourriture	olive
+3051	cacahuète	n	A2	nourriture	peanut
+3053	laitue	n	A2	nourriture	lettuce
+3055	petit pois	n	A2	nourriture	pea
+3056	potiron, citrouille	n	A2	nourriture	pumpkin
+3060	brocoli	n	A2	nourriture	broccoli
+3066	viande d'agneau	n	A2	nourriture	lamb meat
+3067	bœuf	n	A2	nourriture	beef
+3069	saucisse	n	A2	nourriture	sausage
+3070	steak	n	A2	nourriture	steak
+3072	thon	n	A2	nourriture	tuna
+3073	saumon	n	A2	nourriture	salmon
+3079	nouilles	n	A2	nourriture	noodles
+3084	chips	n	A2	nourriture	crisps
+3086	pop-corn	n	A2	nourriture	popcorn
+3087	crêpe	n	A2	nourriture	pancake
+3088	tranche de pain	n	A2	nourriture	slice of bread
+3089	couscous	n	A2	nourriture	couscous
+3091	curry	n	A2	nourriture	curry
+3098	boîte à repas	n	A2	nourriture	lunchbox
+3100	bocal, pot	n	A2	nourriture	jar
+3101	boîte de conserve	n	A2	nourriture	tin
+3102	paquet	n	A2	nourriture	packet
+3106	cuillère à café	n	A2	nourriture	teaspoon
+3107	cuillère à soupe	n	A2	nourriture	tablespoon
+3112	haricots verts	n	A2	nourriture	green beans
+3113	kiwi	n	A2	nourriture	kiwi
+3122	œuf dur, œuf à la coque	n	A2	nourriture	boiled egg
+3123	œuf au plat	n	A2	nourriture	fried egg
+3124	œufs brouillés	n	A2	nourriture	scrambled eggs
+3129	boulette de viande	n	A2	nourriture	meatball
+3139	mozzarella	n	A2	nourriture	mozzarella
+3140	citron vert	n	A2	nourriture	lime
+3141	pamplemousse	n	A2	nourriture	grapefruit
+3142	mandarine	n	A2	nourriture	mandarin
+3143	clémentine	n	A2	nourriture	clementine
+3144	mûre	n	A2	nourriture	blackberry
+3151	maïs doux	n	A2	nourriture	sweetcorn
+3161	poivre noir	n	A2	nourriture	black pepper
+3162	sauce soja	n	A2	nourriture	soy sauce
+3164	noix, fruits à coque	n	A2	nourriture	nuts
+3168	gaufre	n	A2	nourriture	waffle
+3169	beignet	n	A2	nourriture	doughnut
+3170	muffin	n	A2	nourriture	muffin
+3171	tourte, tarte	n	A2	nourriture	pie
+3173	dessert ; pudding	n	A2	nourriture	pudding
+3176	lasagnes	n	A2	nourriture	lasagne
+3178	sushi	n	A2	nourriture	sushi
+3180	nem, rouleau de printemps	n	A2	nourriture	spring roll
+3181	bagel	n	A2	nourriture	bagel
+3186	muesli	n	A2	nourriture	muesli
+3187	boisson gazeuse	n	A2	nourriture	fizzy drink
+3188	eau minérale	n	A2	nourriture	mineral water
+3196	pain pita	n	A2	nourriture	pita bread
+3202	jambon	n	A2	nourriture	ham
+3203	gelée	n	A2	nourriture	jelly
+3204	spaghettis	n	A2	nourriture	spaghetti
+3205	frit	adj	A2	nourriture	fried
+3320	morceau de sucre	n	A2	nourriture	sugar cube
+3331	sauce piquante	n	A2	nourriture	chilli sauce
+3335	compote de pommes	n	A2	nourriture	apple sauce
+3342	salade de pommes de terre	n	A2	nourriture	potato salad
+3347	pain à l'ail	n	A2	nourriture	garlic bread
+3349	pain complet, pain bis	n	A2	nourriture	brown bread
+3350	petit pain	n	A2	nourriture	bread roll
+3358	tarte aux pommes (couverte)	n	A2	nourriture	apple pie
+3359	riz au lait	n	A2	nourriture	rice pudding
+3360	glace à l'eau, sucette glacée	n	A2	nourriture	ice lolly
+3362	bâtonnets de poisson pané	n	A2	nourriture	fish fingers
+3363	poisson-frites	n	A2	nourriture	fish and chips
+3364	croquette de poulet	n	A2	nourriture	chicken nugget
+3365	burger végétarien	n	A2	nourriture	veggie burger
+3366	pomme de terre au four (en robe des champs)	n	A2	nourriture	jacket potato
+3367	purée de pommes de terre	n	A2	nourriture	mashed potato
+3368	pommes de terre rôties	n	A2	nourriture	roast potatoes
+3373	toast au fromage fondu	n	A2	nourriture	cheese on toast
+3377	club-sandwich	n	A2	nourriture	club sandwich
+3379	salade d'accompagnement	n	A2	nourriture	side salad
+3381	surgelés	n	A2	nourriture	frozen food
+3390	blanc de poulet	n	A2	nourriture	chicken breast
+3391	aile de poulet	n	A2	nourriture	chicken wing
+3397	saumon fumé	n	A2	nourriture	smoked salmon
+3405	sucre roux	n	A2	nourriture	brown sugar
+3407	sirop d'érable	n	A2	nourriture	maple syrup
+3408	beurre de cacahuète	n	A2	nourriture	peanut butter
+3409	fromage frais à tartiner	n	A2	nourriture	cream cheese
+3414	crème fouettée, chantilly	n	A2	nourriture	whipped cream
+3418	pain de mie en tranches	n	A2	nourriture	sliced bread
+3421	pétales de maïs	n	A2	nourriture	cornflakes
+3423	côtelette d'agneau	n	A2	nourriture	lamb chop
+3426	quiche	n	A2	nourriture	quiche
+3427	huile de tournesol	n	A2	nourriture	sunflower oil
+3428	sucette	n	A2	nourriture	lollipop
+3431	oignon nouveau, cébette	n	A2	nourriture	spring onion
+3435	haricots blancs à la sauce tomate	n	A2	nourriture	baked beans
+3438	vinaigrette, sauce pour salade	n	A2	nourriture	salad dressing
+3439	en conserve	adj	A2	nourriture	tinned
+3442	gâteau à la crème	n	A2	nourriture	cream cake
+3444	steak haché (en burger)	n	A2	nourriture	beefburger
+3459	cheeseburger	n	A2	nourriture	cheeseburger
+3460	macaronis	n	A2	nourriture	macaroni
+3478	alimentation biologique	n	A2	nourriture	organic food
+3028	plat principal	n	B1	nourriture	main course
+3030	restes	n	B1	nourriture	leftovers
+3033	fait maison	adj	B1	nourriture	homemade
+3034	une pincée de	expr	B1	nourriture	a pinch of
+3042	abricot	n	B1	nourriture	apricot
+3043	prune	n	B1	nourriture	plum
+3044	figue	n	B1	nourriture	fig
+3047	noix de coco	n	B1	nourriture	coconut
+3048	amande	n	B1	nourriture	almond
+3049	noix	n	B1	nourriture	walnut
+3050	noisette	n	B1	nourriture	hazelnut
+3054	épinards	n	B1	nourriture	spinach
+3057	courgette	n	B1	nourriture	courgette
+3058	aubergine	n	B1	nourriture	aubergine
+3059	chou-fleur	n	B1	nourriture	cauliflower
+3061	céleri	n	B1	nourriture	celery
+3065	pois chiche	n	B1	nourriture	chickpea
+3071	viande hachée	n	B1	nourriture	mince
+3074	sardine	n	B1	nourriture	sardine
+3075	crevette	n	B1	nourriture	prawn
+3076	fruits de mer	n	B1	nourriture	seafood
+3077	flocons d'avoine	n	B1	nourriture	oats
+3090	ragoût	n	B1	nourriture	stew
+3092	halal	adj	B1	nourriture	halal
+3094	protéine	n	B1	nourriture	protein
+3095	vitamine	n	B1	nourriture	vitamin
+3097	calorie	n	B1	nourriture	calorie
+3099	épicerie, produits alimentaires	n	B1	nourriture	grocery
+3103	brique (lait, jus)	n	B1	nourriture	carton
+3104	botte, grappe	n	B1	nourriture	bunch
+3105	cube	n	B1	nourriture	cube
+3108	plat à four	n	B1	nourriture	oven dish
+3109	cuire à la vapeur	v	B1	nourriture	steam
+3111	patate douce	n	B1	nourriture	sweet potato
+3114	framboise	n	B1	nourriture	raspberry
+3115	myrtille	n	B1	nourriture	blueberry
+3116	raisin sec	n	B1	nourriture	raisin
+3117	fruits secs	n	B1	nourriture	dried fruit
+3119	riz complet	n	B1	nourriture	brown rice
+3120	jaune d'œuf	n	B1	nourriture	egg yolk
+3121	blanc d'œuf	n	B1	nourriture	egg white
+3125	fromage de chèvre	n	B1	nourriture	goat's cheese
+3131	cabillaud, morue	n	B1	nourriture	cod
+3132	maquereau	n	B1	nourriture	mackerel
+3133	truite	n	B1	nourriture	trout
+3135	moules	n	B1	nourriture	mussels
+3138	feta	n	B1	nourriture	feta
+3145	papaye	n	B1	nourriture	papaya
+3147	navet	n	B1	nourriture	turnip
+3149	fèves	n	B1	nourriture	broad beans
+3150	haricots rouges	n	B1	nourriture	kidney beans
+3152	artichaut	n	B1	nourriture	artichoke
+3153	asperges	n	B1	nourriture	asparagus
+3155	thym	n	B1	nourriture	thyme
+3156	romarin	n	B1	nourriture	rosemary
+3165	noix de cajou	n	B1	nourriture	cashews
+3166	sésame	n	B1	nourriture	sesame
+3172	tarte	n	B1	nourriture	tart
+3175	paella	n	B1	nourriture	paella
+3177	risotto	n	B1	nourriture	risotto
+3179	raviole, boulette de pâte	n	B1	nourriture	dumpling
+3183	levure	n	B1	nourriture	yeast
+3184	levure chimique	n	B1	nourriture	baking powder
+3185	granola	n	B1	nourriture	granola
+3193	loukoum	n	B1	nourriture	Turkish delight
+3194	chawarma	n	B1	nourriture	shawarma
+3197	galette de pain	n	B1	nourriture	flatbread
+3198	naan	n	B1	nourriture	naan
+3200	tortilla	n	B1	nourriture	tortilla
+3206	bacon, lard	n	B1	nourriture	bacon
+3207	chewing-gum	n	B1	nourriture	chewing gum
+3208	sauce (au jus de viande)	n	B1	nourriture	gravy
+3209	nourrissant, nutritif	adj	B1	nourriture	nutritious
+3210	porc (viande)	n	B1	nourriture	pork
+3211	farci ; repu	adj	B1	nourriture	stuffed
+3301	margarine	n	B1	nourriture	margarine
+3321	cube de bouillon	n	B1	nourriture	stock cube
+3322	colorant alimentaire	n	B1	nourriture	food colouring
+3323	herbes de Provence, mélange d'herbes	n	B1	nourriture	mixed herbs
+3326	poudre d'amandes	n	B1	nourriture	ground almonds
+3327	tomates concassées	n	B1	nourriture	chopped tomatoes
+3328	concentré de tomate	n	B1	nourriture	tomato purée
+3330	pesto	n	B1	nourriture	pesto
+3333	sauce tartare	n	B1	nourriture	tartare sauce
+3334	sauce à la menthe	n	B1	nourriture	mint sauce
+3339	cornichon	n	B1	nourriture	gherkin
+3341	salade de chou cru	n	B1	nourriture	coleslaw
+3343	guacamole	n	B1	nourriture	guacamole
+3344	galette de riz	n	B1	nourriture	rice cake
+3345	gressin	n	B1	nourriture	breadstick
+3346	croûton	n	B1	nourriture	crouton
+3348	pain de seigle	n	B1	nourriture	rye bread
+3352	viennoiserie danoise	n	B1	nourriture	Danish pastry
+3353	génoise, gâteau éponge	n	B1	nourriture	sponge cake
+3354	cake aux fruits confits	n	B1	nourriture	fruit cake
+3355	gâteau aux carottes	n	B1	nourriture	carrot cake
+3356	gâteau roulé	n	B1	nourriture	Swiss roll
+3357	tartelette à la confiture	n	B1	nourriture	jam tart
+3361	esquimau	n	B1	nourriture	choc ice
+3369	quartiers de pommes de terre au four	n	B1	nourriture	potato wedges
+3371	hachis Parmentier (à l'agneau)	n	B1	nourriture	shepherd's pie
+3372	haricots blancs à la tomate sur pain grillé	n	B1	nourriture	beans on toast
+3374	bonbons durs, berlingots	n	B1	nourriture	boiled sweets
+3376	garniture de sandwich	n	B1	nourriture	sandwich filling
+3378	rôti du dimanche	n	B1	nourriture	Sunday roast
+3380	plat préparé, plat cuisiné	n	B1	nourriture	ready meal
+3384	amuse-bouches, bouchées à manger avec les doigts	n	B1	nourriture	finger food
+3385	aliments diététiques, produits bio	n	B1	nourriture	health food
+3387	cuisine maison	n	B1	nourriture	home cooking
+3388	œufs de poules élevées en plein air	n	B1	nourriture	free-range eggs
+3389	coquille d'œuf	n	B1	nourriture	eggshell
+3392	pilon (de volaille)	n	B1	nourriture	drumstick
+3393	bœuf haché	n	B1	nourriture	beef mince
+3396	gigot d'agneau	n	B1	nourriture	leg of lamb
+3398	croquette de poisson	n	B1	nourriture	fish cake
+3399	cocktail de crevettes	n	B1	nourriture	prawn cocktail
+3401	farine à levure incorporée	n	B1	nourriture	self-raising flour
+3403	sucre en poudre (fin)	n	B1	nourriture	caster sugar
+3404	sucre glace	n	B1	nourriture	icing sugar
+3410	fromage blanc granuleux	n	B1	nourriture	cottage cheese
+3411	crème aigre	n	B1	nourriture	sour cream
+3412	crème entière épaisse	n	B1	nourriture	double cream
+3413	crème liquide	n	B1	nourriture	single cream
+3417	pain complet	n	B1	nourriture	wholemeal bread
+3419	chapelure	n	B1	nourriture	breadcrumbs
+3420	croque-monsieur, sandwich grillé	n	B1	nourriture	toastie
+3422	œuf poché	n	B1	nourriture	poached egg
+3429	guimauve	n	B1	nourriture	marshmallow
+3430	groseille	n	B1	nourriture	redcurrant
+3432	échalote	n	B1	nourriture	shallot
+3433	courge musquée	n	B1	nourriture	butternut squash
+3434	haricot rouge	n	B1	nourriture	kidney bean
+3436	fève	n	B1	nourriture	broad bean
+3443	yaourt glacé	n	B1	nourriture	frozen yoghurt
+3445	frites au four	n	B1	nourriture	oven chips
+3446	haut de cuisse de poulet	n	B1	nourriture	chicken thigh
+3449	filet de cabillaud	n	B1	nourriture	cod fillet
+3450	pavé de thon	n	B1	nourriture	tuna steak
+3464	aromatisé	adj	B1	nourriture	flavoured
+3465	épi de maïs	n	B1	nourriture	corn on the cob
+3466	nachos	n	B1	nourriture	nachos
+3470	bretzel	n	B1	nourriture	pretzel
+3473	sans matières grasses	adj	B1	nourriture	fat-free
+3475	(restaurant) au volant, service à l'auto	adj	B1	nourriture	drive-through
+3477	étiquette alimentaire	n	B1	nourriture	food label
+3480	anchois	n	B1	nourriture	anchovy
+3481	espadon	n	B1	nourriture	swordfish
+3485	de saison	adj	B1	nourriture	in season
+3487	sans viande	adj	B1	nourriture	meat-free
+3488	hypocalorique, allégé	adj	B1	nourriture	low-calorie
+3490	demi-écrémé	adj	B1	nourriture	semi-skimmed
+3491	écrémé	adj	B1	nourriture	skimmed
+3045	grenade	n	B2	nourriture	pomegranate
+3052	pistache	n	B2	nourriture	pistachio
+3062	poireau	n	B2	nourriture	leek
+3063	betterave	n	B2	nourriture	beetroot
+3064	radis	n	B2	nourriture	radish
+3068	veau (viande)	n	B2	nourriture	veal
+3078	semoule	n	B2	nourriture	semolina
+3093	nutrition	n	B2	nourriture	nutrition
+3096	fibres	n	B2	nourriture	fibre
+3110	farcir	v	B2	nourriture	stuff
+3118	céréale complète	n	B2	nourriture	whole grain
+3126	boulgour	n	B2	nourriture	bulgur
+3127	quinoa	n	B2	nourriture	quinoa
+3128	côtelette	n	B2	nourriture	cutlet
+3134	bar, loup de mer	n	B2	nourriture	sea bass
+3148	panais	n	B2	nourriture	parsnip
+3154	gombo	n	B2	nourriture	okra
+3157	aneth	n	B2	nourriture	dill
+3158	curcuma	n	B2	nourriture	turmeric
+3159	cardamome	n	B2	nourriture	cardamom
+3160	clous de girofle	n	B2	nourriture	cloves
+3163	tahini, purée de sésame	n	B2	nourriture	tahini
+3174	biryani	n	B2	nourriture	biryani
+3189	sirop de datte	n	B2	nourriture	date syrup
+3190	eau de rose	n	B2	nourriture	rose water
+3191	eau de fleur d'oranger	n	B2	nourriture	orange blossom water
+3192	halva	n	B2	nourriture	halva
+3195	mezzé	n	B2	nourriture	mezze
+3199	chapati	n	B2	nourriture	chapati
+3212	noix, fruit à coque	n	B2	nourriture	nut
+3215	gluten	n	B2	nourriture	gluten
+3216	agrume	n	B2	nourriture	citrus
+3218	caramel	n	B2	nourriture	caramel
+3219	biscuit salé	n	B2	nourriture	cracker
+3220	nouille	n	B2	nourriture	noodle
+3223	flocons d'avoine, porridge	n	B2	nourriture	oatmeal
+3224	livre de cuisine	n	B2	nourriture	cookbook
+3225	à base de plantes	adj	B2	nourriture	herbal
+3232	petit gâteau, cupcake	n	B2	nourriture	cupcake
+3233	épicerie fine, traiteur	n	B2	nourriture	deli
+3234	caramel mou	n	B2	nourriture	fudge
+3237	cheddar	n	B2	nourriture	cheddar
+3238	tofu	n	B2	nourriture	tofu
+3239	fruité	adj	B2	nourriture	fruity
+3240	gâteau au fromage	n	B2	nourriture	cheesecake
+3241	brownie	n	B2	nourriture	brownie
+3243	préchauffer	v	B2	nourriture	to preheat
+3248	pâte à frire, pâte à crêpes	n	B2	nourriture	batter
+3249	scone (petit pain anglais)	n	B2	nourriture	scone
+3252	ciboulette	n	B2	nourriture	chives
+3253	origan	n	B2	nourriture	oregano
+3254	clou de girofle ; gousse	n	B2	nourriture	clove
+3256	confiture d'oranges	n	B2	nourriture	marmalade
+3257	crème anglaise	n	B2	nourriture	custard
+3258	sorbet	n	B2	nourriture	sorbet
+3259	meringue	n	B2	nourriture	meringue
+3263	fruit de la passion	n	B2	nourriture	passion fruit
+3264	nectarine	n	B2	nourriture	nectarine
+3266	cassis	n	B2	nourriture	blackcurrant
+3267	canneberge, cranberry	n	B2	nourriture	cranberry
+3271	graines de tournesol	n	B2	nourriture	sunflower seeds
+3273	fécule de maïs	n	B2	nourriture	cornflour
+3274	gélatine	n	B2	nourriture	gelatine
+3275	glucide	n	B2	nourriture	carbohydrate
+3276	fruits de mer, crustacés	n	B2	nourriture	shellfish
+3277	lactose	n	B2	nourriture	lactose
+3278	gaufrette	n	B2	nourriture	wafer
+3279	fraîcheur	n	B2	nourriture	freshness
+3280	menthe poivrée	n	B2	nourriture	peppermint
+3282	ragoût ; cocotte	n	B2	nourriture	casserole
+3286	pain d'épices	n	B2	nourriture	gingerbread
+3288	filet (de viande, de poisson)	n	B2	nourriture	fillet
+3289	rhubarbe	n	B2	nourriture	rhubarb
+3291	fenouil	n	B2	nourriture	fennel
+3295	édulcorant	n	B2	nourriture	sweetener
+3297	purée	n	B2	nourriture	purée
+3299	pain de viande	n	B2	nourriture	meatloaf
+3309	pain au levain	n	B2	nourriture	sourdough
+3314	coupe glacée	n	B2	nourriture	sundae
+3318	marinade	n	B2	nourriture	marinade
+3324	cerise confite	n	B2	nourriture	glacé cherry
+3325	noix de coco râpée	n	B2	nourriture	desiccated coconut
+3329	coulis de tomate	n	B2	nourriture	passata
+3332	sauce brune (condiment anglais)	n	B2	nourriture	brown sauce
+3336	sauce aux canneberges	n	B2	nourriture	cranberry sauce
+3337	raifort	n	B2	nourriture	horseradish
+3338	chutney, condiment aigre-doux	n	B2	nourriture	chutney
+3340	choucroute	n	B2	nourriture	sauerkraut
+3351	brioche aux raisins (de Pâques)	n	B2	nourriture	hot cross bun
+3370	Yorkshire pudding (petit pain soufflé)	n	B2	nourriture	Yorkshire pudding
+3382	produits tout prêts	n	B2	nourriture	convenience food
+3383	plat réconfortant	n	B2	nourriture	comfort food
+3386	super-aliment	n	B2	nourriture	superfood
+3394	aloyau, faux-filet	n	B2	nourriture	sirloin
+3400	scampi, langoustines panées	n	B2	nourriture	scampi
+3402	bicarbonate de soude	n	B2	nourriture	bicarbonate of soda
+3406	mélasse claire, sirop de sucre	n	B2	nourriture	golden syrup
+3415	petite crêpe épaisse (à griller)	n	B2	nourriture	crumpet
+3416	barre aux flocons d'avoine	n	B2	nourriture	flapjack
+3425	chausson (à la viande et aux légumes)	n	B2	nourriture	pasty
+3437	haricot d'Espagne	n	B2	nourriture	runner bean
+3440	galette d'avoine	n	B2	nourriture	oatcake
+3441	pain aux céréales	n	B2	nourriture	granary bread
+3447	rumsteck	n	B2	nourriture	rump steak
+3448	bœuf à braiser	n	B2	nourriture	stewing steak
+3452	crème anglaise en poudre	n	B2	nourriture	custard powder
+3453	mélange d'épices (pour pâtisserie)	n	B2	nourriture	mixed spice
+3456	substance gluante	n	B2	nourriture	goo
+3458	caviar	n	B2	nourriture	caviar
+3461	graine de soja	n	B2	nourriture	soya bean
+3467	charnu, de viande ; substantiel	adj	B2	nourriture	meaty
+3468	croustillant	adj	B2	nourriture	crusty
+3472	grill, restaurant de grillades	n	B2	nourriture	steakhouse
+3474	séché au soleil	adj	B2	nourriture	sun-dried
+3476	valeurs nutritionnelles	n	B2	nourriture	nutritional information
+3479	aliments transformés	n	B2	nourriture	processed food
+3482	coriandre fraîche (US)	n	B2	nourriture	cilantro
+3483	roquette (US)	n	B2	nourriture	arugula
+3484	oignon vert, cébette (US)	n	B2	nourriture	scallion
+3486	sauté (au wok)	adj	B2	nourriture	stir-fried
+3489	riche en protéines	adj	B2	nourriture	high-protein
+3492	assiette de fritures (petit-déjeuner anglais)	n	B2	nourriture	fry-up
+3130	abats	n	C1	nourriture	offal
+3213	alimentaire	adj	C1	nourriture	dietary
+3221	bouillon	n	C1	nourriture	broth
+3227	aliment de base	n	C1	nourriture	staple
+3236	amidon, féculents	n	C1	nourriture	starch
+3245	caraméliser	v	C1	nourriture	to caramelise
+3250	rutabaga	n	C1	nourriture	swede
+3261	litchi	n	C1	nourriture	lychee
+3268	noix de pécan	n	C1	nourriture	pecan
+3272	millet	n	C1	nourriture	millet
+3285	igname	n	C1	nourriture	yam
+3293	piment de Cayenne	n	C1	nourriture	cayenne pepper
+3305	périssable	adj	C1	nourriture	perishable
+3312	ginseng	n	C1	nourriture	ginseng
+3395	poitrine de bœuf	n	C1	nourriture	brisket
+3455	malt	n	C1	nourriture	malt

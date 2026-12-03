@@ -1,0 +1,16 @@
+ar:frequence:habbadha | nature « det » douteuse : formule figée de louange (« quel bonheur que… ») | nature « expr » (rangé dans expressions)
+ar:frequence:hasha | nature « prep » acceptable, mais حَاشَا s'emploie aussi comme verbe/interjection (حَاشَا لِلّٰهِ) | préciser le sens : « excepté ; à Dieu ne plaise »
+ar:frequence:sakata | quasi-doublon de ar:frequence:samata (se taire) | garder les deux avec nuance : sakata = cesser de parler ; samata = garder le silence
+ar:frequence:sarakha | quasi-doublon de ar:frequence:saha-crier (crier / hurler) | nuancer : صَاحَ crier, صَرَخَ pousser un cri perçant
+ar:frequence:mazaja | quasi-doublon de ar:frequence:khalata (mélanger) | nuancer : مَزَجَ mêler intimement (liquides), خَلَطَ mélanger
+ar:frequence:dahisha | quasi-doublon de ar:frequence:dhahila (être stupéfait) | garder un seul ou nuancer : دَهِشَ être interdit, ذَهِلَ être éperdu / oublier
+ar:frequence:khammana | français « deviner, estimer » : خَمَّنَ = conjecturer, estimer | « conjecturer, estimer »
+ar:frequence:ajuz | nature « adj » : عَجُوزٌ s'emploie surtout comme nom (vieille femme) | nature « n »
+ar:frequence:hirafi | nature n mais forme de nisba adjectivale ; sens « artisan » à vérifier | « artisanal ; artisan »
+ar:frequence:dain | sens « cause, motif, appelant » : trois sens disparates pour دَاعٍ | « qui appelle ; motif »
+ar:frequence:hamil | « porteur, enceinte » : au féminin sans tāʾ marbūṭa, mots de nature mixte n/adj | nature « adj », sens « enceinte ; porteur »
+ar:frequence:bas | « force, violence, mal » : بَأْسٌ = vaillance, rigueur ; « mal » vague | « vaillance, rigueur, violence »
+ar:frequence:mustadaf | nature « n » : مُسْتَضْعَفٌ est un participe-adjectif (opprimé, tenu pour faible) | nature « adj »
+ar:frequence:muhkam | sens « explicite, clair (verset) » : مُحْكَمٌ = ferme, bien établi ; « explicite » est le sens technique | « bien établi ; (verset) explicite »
+ar:frequence:ihtasaba | « compter, espérer la récompense de Dieu » : deux sens très éloignés | séparer : « escompter la récompense divine »
+ar:frequence:irtadda | « revenir, rebondir, apostasier » : trois sens, le plus courant à mettre en tête | « revenir en arrière ; apostasier »

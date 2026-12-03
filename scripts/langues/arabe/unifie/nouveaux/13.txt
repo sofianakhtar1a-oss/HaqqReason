@@ -1,0 +1,396 @@
+13643 | liaison | بِشَكْلٍ مُدْهِشٍ | de façon étonnante, étonnamment | adv | B2 | bi-shakl mudhish | - | تَحَسَّنَتْ حَالَةُ الْمَرِيضِ بِشَكْلٍ مُدْهِشٍ. | L'état du malade s'est amélioré de façon étonnante.
+13644 | liaison | بِشَكْلٍ مُنَاسِبٍ | de façon appropriée, convenablement | adv | B2 | bi-shakl munāsib | - | تَصَرَّفَ الضَّيْفُ بِشَكْلٍ مُنَاسِبٍ. | L'invité s'est comporté de façon appropriée.
+13645 | liaison | اِصْطِنَاعِيًّا | artificiellement | adv | B2 | iṣṭināʿiyyā | - | يُنْتَجُ هٰذَا الْعِطْرُ اصْطِنَاعِيًّا فِي الْمَصْنَعِ. | Ce parfum est fabriqué artificiellement à l'usine.
+13646 | liaison | بِانْتِبَاهٍ | attentivement, avec attention | adv | B2 | bi-intibāh | - | اِسْتَمَعَ الطُّلَّابُ إِلَى الْمُعَلِّمِ بِانْتِبَاهٍ. | Les élèves ont écouté le maître attentivement.
+13647 | liaison | بِمَرَارَةٍ | amèrement, avec amertume | adv | B2 | bi-marāra | - | بَكَى الطِّفْلُ بِمَرَارَةٍ عَلَى لُعْبَتِهِ الضَّائِعَةِ. | L'enfant a pleuré amèrement sur son jouet perdu.
+13649 | liaison | بِتَفَوُّقٍ | brillamment, avec distinction | adv | B2 | bi-tafawwuq | - | نَجَحَ الطَّالِبُ فِي الِامْتِحَانِ بِتَفَوُّقٍ. | L'étudiant a réussi l'examen brillamment.
+13650 | liaison | إِجْمَالًا | globalement, en gros | adv | B2 | ijmālā | - | كَانَ الْعَرْضُ جَيِّدًا إِجْمَالًا. | Le spectacle était bon dans l'ensemble.
+13652 | liaison | بِبَهْجَةٍ | joyeusement, gaiement | adv | B2 | bi-bahja | - | لَعِبَ الْأَطْفَالُ فِي الْحَدِيقَةِ بِبَهْجَةٍ. | Les enfants ont joué joyeusement dans le jardin.
+13653 | liaison | بِرَاحَةٍ | confortablement, à l'aise | adv | B2 | bi-rāḥa | - | جَلَسَ الضَّيْفُ بِرَاحَةٍ عَلَى الْأَرِيكَةِ. | L'invité s'est assis confortablement sur le canapé.
+13654 | liaison | بِثِقَةٍ | avec assurance, avec confiance | adv | B2 | bi-thiqa | - | تَكَلَّمَ الطَّالِبُ أَمَامَ الْجُمْهُورِ بِثِقَةٍ. | L'étudiant a parlé devant le public avec assurance.
+13655 | liaison | بِشَكْلٍ كَبِيرٍ | considérablement, largement | adv | B2 | bi-shakl kabīr | - | اِرْتَفَعَتِ الْأَسْعَارُ بِشَكْلٍ كَبِيرٍ هٰذَا الْعَامَ. | Les prix ont considérablement augmenté cette année.
+13729 | liaison | بِشَكْلٍ مَلْحُوظٍ | nettement, de façon notable | adv | B2 | bi-shakl malḥūẓ | - | اِنْخَفَضَتْ دَرَجَاتُ الْحَرَارَةِ بِشَكْلٍ مَلْحُوظٍ. | Les températures ont nettement baissé.
+13657 | liaison | بِطَرِيقَةٍ إِبْدَاعِيَّةٍ | de façon créative | adv | B2 | bi-ṭarīqa ibdāʿiyya | - | حَلَّ الْمُهَنْدِسُ الْمُشْكِلَةَ بِطَرِيقَةٍ إِبْدَاعِيَّةٍ. | L'ingénieur a résolu le problème de façon créative.
+13660 | liaison | بِقَسْوَةٍ | cruellement, durement | adv | B2 | bi-qaswa | - | عَامَلَ الْقَائِدُ الْجُنُودَ بِقَسْوَةٍ. | Le chef a traité les soldats durement.
+13661 | liaison | ثَقَافِيًّا | culturellement | adv | B2 | thaqāfiyyā | - | تَتَنَوَّعُ الْبِلَادُ الْعَرَبِيَّةُ ثَقَافِيًّا. | Les pays arabes sont variés sur le plan culturel.
+13663 | liaison | بِرِفْقٍ | avec douceur, délicatement | adv | B2 | bi-rifq | - | حَمَلَتِ الْأُمُّ الطِّفْلَ بِرِفْقٍ. | La mère a porté l'enfant avec douceur.
+13683 | liaison | بِمَوَدَّةٍ | affectueusement, avec affection | adv | B2 | bi-mawadda | - | اِسْتَقْبَلَنَا الْجَارُ بِمَوَدَّةٍ. | Le voisin nous a accueillis avec affection.
+13664 | liaison | بِكَثَافَةٍ | densément, de façon dense | adv | B2 | bi-kathāfa | - | تَنْمُو الْأَشْجَارُ بِكَثَافَةٍ فِي هٰذِهِ الْغَابَةِ. | Les arbres poussent densément dans cette forêt.
+13665 | liaison | بِيَأْسٍ | désespérément, avec désespoir | adv | B2 | bi-yaʾs | - | حَاوَلَ الْغَرِيقُ بِيَأْسٍ أَنْ يَصِلَ إِلَى الشَّاطِئِ. | L'homme en train de se noyer a essayé désespérément d'atteindre le rivage.
+13668 | liaison | بِشَغَفٍ | avec passion, avidement | adv | B2 | bi-shaghaf | - | قَرَأَ الطِّفْلُ الْقِصَّةَ بِشَغَفٍ. | L'enfant a lu l'histoire avec passion.
+13669 | liaison | شَرْقًا | vers l'est | adv | B2 | sharqā | - | سَارَتِ الْقَافِلَةُ شَرْقًا نَحْوَ الْوَاحَةِ. | La caravane a marché vers l'est en direction de l'oasis.
+13711 | liaison | شَمَالًا | vers le nord | adv | B2 | shamālā | - | طَارَتِ الطُّيُورُ شَمَالًا فِي الرَّبِيعِ. | Les oiseaux ont volé vers le nord au printemps.
+13732 | liaison | جَنُوبًا | vers le sud | adv | B2 | janūbā | - | تَتَّجِهُ السَّيَّارَةُ جَنُوبًا نَحْوَ الصَّحْرَاءِ. | La voiture se dirige vers le sud, vers le désert.
+13670 | liaison | بِيئِيًّا | sur le plan écologique, écologiquement | adv | B2 | bīʾiyyā | - | هٰذَا الْمَصْنَعُ آمِنٌ بِيئِيًّا. | Cette usine est sûre sur le plan écologique.
+13671 | liaison | إِلِكْتُرُونِيًّا | électroniquement | adv | B2 | ilikturūniyyā | - | يُمْكِنُكَ دَفْعُ الْفَاتُورَةِ إِلِكْتُرُونِيًّا. | Tu peux payer la facture électroniquement.
+13672 | liaison | بِأَنَاقَةٍ | élégamment, avec élégance | adv | B2 | bi-anāqa | - | يَلْبَسُ جَدِّي بِأَنَاقَةٍ دَائِمًا. | Mon grand-père s'habille toujours avec élégance.
+13789 | liaison | بِلَا تَوَقُّفٍ | sans arrêt, sans cesse | adv | C1 | bi-lā tawaqquf | - | نَزَلَ الْمَطَرُ بِلَا تَوَقُّفٍ. | Il a plu sans arrêt.
+13677 | liaison | اِسْتِثْنَائِيًّا | exceptionnellement | adv | B2 | istithnāʾiyyā | - | كَانَ هٰذَا الشِّتَاءُ بَارِدًا اسْتِثْنَائِيًّا. | Cet hiver a été exceptionnellement froid.
+13678 | liaison | حَصْرِيًّا | exclusivement, en exclusivité | adv | B2 | ḥaṣriyyā | - | تُبَثُّ هٰذِهِ الْمُقَابَلَةُ حَصْرِيًّا عَلَى قَنَاتِنَا. | Cet entretien est diffusé en exclusivité sur notre chaîne.
+13681 | liaison | بِدِقَّةٍ | avec précision, minutieusement | adv | B2 | bi-diqqa | - | قَاسَ النَّجَّارُ الْخَشَبَ بِدِقَّةٍ. | Le menuisier a mesuré le bois avec précision.
+13682 | liaison | بِمُرُونَةٍ | avec souplesse, de façon flexible | adv | B2 | bi-murūna | - | تَتَعَامَلُ الشَّرِكَةُ مَعَ الْعُمَلَاءِ بِمُرُونَةٍ. | L'entreprise traite ses clients avec souplesse.
+13684 | liaison | بِغَبَاءٍ | bêtement, stupidement | adv | B2 | bi-ghabāʾ | - | تَصَرَّفْتُ بِغَبَاءٍ حِينَ صَدَّقْتُهُ. | J'ai agi bêtement quand je l'ai cru.
+13688 | liaison | بِسَخَاءٍ | généreusement | adv | B2 | bi-sakhāʾ | - | تَبَرَّعَ التَّاجِرُ بِسَخَاءٍ لِلْمَسْجِدِ. | Le commerçant a donné généreusement à la mosquée.
+13689 | liaison | بِصِدْقٍ | sincèrement, honnêtement | adv | B2 | bi-ṣidq | - | أَجَابَ الشَّاهِدُ بِصِدْقٍ. | Le témoin a répondu honnêtement.
+13916 | liaison | بِإِخْلَاصٍ | avec dévouement, avec loyauté | adv | B2 | bi-ikhlāṣ | - | يَعْمَلُ الْمُعَلِّمُ بِإِخْلَاصٍ. | Le maître travaille avec dévouement.
+13690 | liaison | عَالَمِيًّا | mondialement, à l'échelle mondiale | adv | B2 | ʿālamiyyā | - | يُعْرَفُ هٰذَا الْمُنْتَجُ عَالَمِيًّا. | Ce produit est connu dans le monde entier.
+13692 | liaison | بِعَجَلَةٍ | à la hâte, en hâte | adv | B2 | bi-ʿajala | - | كَتَبَ الطَّالِبُ الْجَوَابَ بِعَجَلَةٍ. | L'élève a écrit la réponse à la hâte.
+13694 | liaison | بِفَارِغِ الصَّبْرِ | avec impatience | adv | B2 | bi-fārigh aṣ-ṣabr | - | نَنْتَظِرُ وُصُولَ جَدِّي بِفَارِغِ الصَّبْرِ. | Nous attendons l'arrivée de mon grand-père avec impatience.
+13695 | liaison | بِوَقَاحَةٍ | avec impolitesse, insolemment | adv | B2 | bi-waqāḥa | - | رَدَّ الْوَلَدُ عَلَى مُعَلِّمِهِ بِوَقَاحَةٍ. | Le garçon a répondu à son maître avec insolence.
+13697 | liaison | بِشَكْلٍ مُسْتَقِلٍّ | de façon indépendante | adv | B2 | bi-shakl mustaqill | - | تَعْمَلُ كُلُّ لَجْنَةٍ بِشَكْلٍ مُسْتَقِلٍّ. | Chaque commission travaille de façon indépendante.
+13698 | liaison | بِبَرَاءَةٍ | innocemment, avec innocence | adv | B2 | bi-barāʾa | - | اِبْتَسَمَ الطِّفْلُ بِبَرَاءَةٍ. | L'enfant a souri innocemment.
+13700 | liaison | بِتَهَكُّمٍ | d'un ton sarcastique, ironiquement | adv | B2 | bi-tahakkum | - | قَالَ الْأُسْتَاذُ ذٰلِكَ بِتَهَكُّمٍ. | Le professeur a dit cela d'un ton sarcastique.
+13707 | liaison | بِفَارِقٍ ضَئِيلٍ | de justesse, de peu | adv | B2 | bi-fāriq ḍaʾīl | - | فَازَ فَرِيقُنَا بِفَارِقٍ ضَئِيلٍ. | Notre équipe a gagné de justesse.
+13708 | liaison | بِالضَّرُورَةِ | nécessairement, forcément | adv | B2 | bi-ḍ-ḍarūra | - | لَيْسَ كُلُّ غَنِيٍّ سَعِيدًا بِالضَّرُورَةِ. | Tout riche n'est pas forcément heureux.
+13709 | liaison | سَلْبًا | négativement | adv | B2 | salbā | - | يُؤَثِّرُ السَّهَرُ سَلْبًا عَلَى الصِّحَّةِ. | Veiller tard agit négativement sur la santé.
+13922 | liaison | إِلَى أَنْ | jusqu'à ce que | conj | A2 | ilā an | - | سَأَبْقَى هُنَا إِلَى أَنْ تَعُودَ. | Je resterai ici jusqu'à ce que tu reviennes.
+13940 | liaison | أَوَّلًا وَقَبْلَ كُلِّ شَيْءٍ | tout d'abord, avant toute chose | expr | A2 | awwalā wa-qabla kulli shayʾ | - | أَوَّلًا وَقَبْلَ كُلِّ شَيْءٍ، اِغْسِلْ يَدَيْكَ. | Avant toute chose, lave-toi les mains.
+13948 | liaison | عَلَى الْأَرْجَحِ | probablement | adv | A2 | ʿalā l-arjaḥ | - | سَيَنْجَحُ أَخِي عَلَى الْأَرْجَحِ. | Mon frère réussira probablement.
+13950 | liaison | نَوْعًا مَا | assez, plutôt, quelque peu | adv | A2 | nawʿā mā | - | هٰذَا الْكِتَابُ صَعْبٌ نَوْعًا مَا. | Ce livre est plutôt difficile.
+13959 | liaison | فِي الطَّابِقِ الْعُلْوِيِّ | en haut, à l'étage | adv | A2 | fī ṭ-ṭābiq al-ʿulwī | - | غُرْفَةُ النَّوْمِ فِي الطَّابِقِ الْعُلْوِيِّ. | La chambre est à l'étage.
+13960 | liaison | فِي الطَّابِقِ السُّفْلِيِّ | en bas, à l'étage inférieur | adv | A2 | fī ṭ-ṭābiq as-suflī | - | الْمَطْبَخُ فِي الطَّابِقِ السُّفْلِيِّ. | La cuisine est en bas.
+13961 | liaison | فِي كُلِّ مَكَانٍ | partout | adv | A2 | fī kulli makān | - | بَحَثْتُ عَنِ الْمِفْتَاحِ فِي كُلِّ مَكَانٍ. | J'ai cherché la clé partout.
+13962 | liaison | فِي مَكَانٍ مَا | quelque part | adv | A2 | fī makān mā | - | تَرَكْتُ نَظَّارَتِي فِي مَكَانٍ مَا. | J'ai laissé mes lunettes quelque part.
+13964 | liaison | فِي أَيِّ مَكَانٍ | n'importe où | adv | A2 | fī ayyi makān | - | يُمْكِنُكَ أَنْ تَجْلِسَ فِي أَيِّ مَكَانٍ. | Tu peux t'asseoir n'importe où.
+13998 | liaison | فِي رَأْيِي | à mon avis | expr | A2 | fī raʾyī | - | فِي رَأْيِي، هٰذَا الْحَلُّ أَفْضَلُ. | À mon avis, cette solution est meilleure.
+14025 | liaison | كَمَا قُلْتُ | comme je l'ai dit | expr | A2 | kamā qult | - | كَمَا قُلْتُ لَكَ، الْوَقْتُ ضَيِّقٌ. | Comme je te l'ai dit, le temps presse.
+13923 | liaison | حَتَّى لَوْ | même si | conj | B1 | ḥattā law | - | سَأَذْهَبُ حَتَّى لَوْ كَانَ الْجَوُّ بَارِدًا. | J'irai même s'il fait froid.
+13930 | liaison | مَا لَمْ | à moins que, sauf si | conj | B1 | mā lam | - | لَنْ تَنْجَحَ مَا لَمْ تَجْتَهِدْ. | Tu ne réussiras pas à moins de t'appliquer.
+13943 | liaison | فِي الْخِتَامِ | en conclusion, pour finir | expr | B1 | fī l-khitām | - | فِي الْخِتَامِ، أَشْكُرُكُمْ عَلَى حُسْنِ الْإِصْغَاءِ. | Pour finir, je vous remercie de votre bonne écoute.
+13945 | liaison | مِنَ الْوَاضِحِ | il est clair que, de toute évidence | expr | B1 | mina l-wāḍiḥ | - | مِنَ الْوَاضِحِ أَنَّ الطَّقْسَ تَغَيَّرَ. | Il est clair que le temps a changé.
+13946 | liaison | بِوُضُوحٍ | clairement, nettement | adv | B1 | bi-wuḍūḥ | - | تَكَلَّمَ الْمُعَلِّمُ بِوُضُوحٍ. | Le maître a parlé clairement.
+13947 | liaison | عَلَى مَا يَبْدُو | apparemment, à ce qu'il semble | adv | B1 | ʿalā mā yabdū | - | عَلَى مَا يَبْدُو، تَأَخَّرَ الْقِطَارُ. | Apparemment, le train a du retard.
+13949 | liaison | قَطْعًا | absolument, en aucun cas | adv | B1 | qaṭʿā | - | لَنْ أَقْبَلَ ذٰلِكَ قَطْعًا. | Je n'accepterai cela en aucun cas.
+13952 | liaison | لِلْغَايَةِ | extrêmement | adv | B1 | lil-ghāya | - | كَانَتِ الرِّحْلَةُ مُمْتِعَةً لِلْغَايَةِ. | Le voyage a été extrêmement agréable.
+13953 | liaison | عَلَى أَيِّ حَالٍ | de toute façon, en tout cas | adv | B1 | ʿalā ayyi ḥāl | - | عَلَى أَيِّ حَالٍ، سَأَتَّصِلُ بِكَ غَدًا. | De toute façon, je t'appellerai demain.
+13975 | liaison | شَخْصِيًّا | personnellement | adv | B1 | shakhṣiyyā | - | شَخْصِيًّا، لَا أُحِبُّ الْقَهْوَةَ. | Personnellement, je n'aime pas le café.
+13988 | liaison | ثَالِثًا | troisièmement | adv | B1 | thālithā | - | أَوَّلًا نَقْرَأُ، وَثَانِيًا نَكْتُبُ، وَثَالِثًا نُرَاجِعُ. | Premièrement nous lisons, deuxièmement nous écrivons, troisièmement nous révisons.
+14000 | liaison | مِنْ وِجْهَةِ نَظَرِي | de mon point de vue | expr | B1 | min wijhat naẓarī | - | مِنْ وِجْهَةِ نَظَرِي، الْحَلُّ بَسِيطٌ. | De mon point de vue, la solution est simple.
+14005 | liaison | بِالْمُقَارَنَةِ مَعَ | par rapport à, comparé à | prep | B1 | bi-l-muqārana maʿa | - | الْبَيْتُ صَغِيرٌ بِالْمُقَارَنَةِ مَعَ بَيْتِنَا. | La maison est petite par rapport à la nôtre.
+14024 | liaison | صَدِّقْ أَوْ لَا تُصَدِّقْ | crois-le ou non | expr | B1 | ṣaddiq aw lā tuṣaddiq | - | صَدِّقْ أَوْ لَا تُصَدِّقْ، فَازَ فَرِيقُنَا. | Crois-le ou non, notre équipe a gagné.
+14028 | liaison | فِي هٰذِهِ الْحَالَةِ | dans ce cas | expr | B1 | fī hādhihi l-ḥāla | - | هُوَ مَرِيضٌ؛ فِي هٰذِهِ الْحَالَةِ سَنَزُورُهُ. | Il est malade ; dans ce cas, nous lui rendrons visite.
+14034 | liaison | بِطَرِيقَةٍ مَا | d'une manière ou d'une autre | adv | B1 | bi-ṭarīqa mā | - | سَنَجِدُ حَلًّا بِطَرِيقَةٍ مَا. | Nous trouverons une solution d'une manière ou d'une autre.
+14037 | liaison | لَا شَكَّ أَنَّ | il n'y a aucun doute que | expr | B1 | lā shakk anna | - | لَا شَكَّ أَنَّ الْعِلْمَ نُورٌ. | Il n'y a aucun doute que la science est une lumière.
+13924 | liaison | عِلَاوَةً عَلَى ذٰلِكَ | de plus, en outre | adv | B2 | ʿilāwa ʿalā dhālik | - | الْمَطْعَمُ رَخِيصٌ، عِلَاوَةً عَلَى ذٰلِكَ هُوَ قَرِيبٌ. | Le restaurant est bon marché ; de plus, il est proche.
+13937 | liaison | نَظَرًا لِ | en raison de, vu | prep | B2 | naẓarā li | - | أُلْغِيَتِ الرِّحْلَةُ نَظَرًا لِسُوءِ الطَّقْسِ. | Le voyage a été annulé en raison du mauvais temps.
+14012 | liaison | بِالنَّظَرِ إِلَى | étant donné, eu égard à | prep | B2 | bi-n-naẓar ilā | - | بِالنَّظَرِ إِلَى عُمْرِهِ، هُوَ نَشِيطٌ جِدًّا. | Vu son âge, il est très actif.
+13956 | liaison | فِي الْمُقَابِلِ | en revanche, en contrepartie | adv | B2 | fī l-muqābil | - | الْبَيْتُ صَغِيرٌ، وَفِي الْمُقَابِلِ سِعْرُهُ مُنَاسِبٌ. | La maison est petite ; en revanche, son prix est raisonnable.
+13957 | liaison | عَلَى عَكْسِ | contrairement à, à l'inverse de | prep | B2 | ʿalā ʿaks | - | عَلَى عَكْسِ أَخِيهِ، هُوَ يُحِبُّ الْقِرَاءَةَ. | Contrairement à son frère, il aime la lecture.
+13990 | liaison | فِي الْخُلَاصَةِ | en résumé, en somme | expr | B2 | fī l-khulāṣa | - | فِي الْخُلَاصَةِ، الْمَشْرُوعُ نَاجِحٌ. | En résumé, le projet est réussi.
+13992 | liaison | كَقَاعِدَةٍ عَامَّةٍ | en règle générale | expr | B2 | ka-qāʿida ʿāmma | - | كَقَاعِدَةٍ عَامَّةٍ، نَنَامُ مُبَكِّرًا. | En règle générale, nous nous couchons tôt.
+14002 | liaison | مِنْ حَيْثُ | du point de vue de, sur le plan de | prep | B2 | min ḥayth | - | هٰذَا الْمَنْزِلُ جَيِّدٌ مِنْ حَيْثُ الْمَوْقِعِ. | Cette maison est bonne du point de vue de l'emplacement.
+14026 | liaison | إِلَى حَدٍّ مَا | dans une certaine mesure | expr | B2 | ilā ḥadd mā | - | هُوَ صَادِقٌ إِلَى حَدٍّ مَا. | Il est sincère dans une certaine mesure.
+14027 | liaison | إِنْ صَحَّ التَّعْبِيرُ | pour ainsi dire | expr | B2 | in ṣaḥḥa t-taʿbīr | - | هُوَ، إِنْ صَحَّ التَّعْبِيرُ، أَبُو الْفَرِيقِ. | Il est, pour ainsi dire, le père de l'équipe.
+14031 | liaison | فِي أَحْسَنِ الْأَحْوَالِ | au mieux | adv | B2 | fī aḥsan al-aḥwāl | - | سَنَصِلُ فِي أَحْسَنِ الْأَحْوَالِ عِنْدَ الظُّهْرِ. | Nous arriverons au mieux à midi.
+14032 | liaison | فِي أَسْوَأِ الْأَحْوَالِ | au pire | adv | B2 | fī aswaʾ al-aḥwāl | - | فِي أَسْوَأِ الْأَحْوَالِ، سَنَعُودُ غَدًا. | Au pire, nous reviendrons demain.
+14033 | liaison | بِدَوْرِهِ | à son tour | adv | B2 | bi-dawrih | - | سَاعَدَ أَحْمَدُ خَالِدًا، فَسَاعَدَ خَالِدٌ أَخَاهُ بِدَوْرِهِ. | Ahmad a aidé Khalid, et Khalid a aidé son frère à son tour.
+14040 | liaison | رَدًّا عَلَى | en réponse à | prep | B2 | raddā ʿalā | - | كَتَبَ الْوَزِيرُ بَيَانًا رَدًّا عَلَى الْأَسْئِلَةِ. | Le ministre a écrit un communiqué en réponse aux questions.
+13955 | liaison | عَلَى غِرَارِ | à l'instar de, à la manière de | prep | C1 | ʿalā ghirār | - | بَنَى مَسْجِدًا عَلَى غِرَارِ الْمَسَاجِدِ الْقَدِيمَةِ. | Il a construit une mosquée sur le modèle des anciennes mosquées.
+14039 | liaison | فِي حَالَةِ | en cas de, dans le cas de | prep | B2 | fī ḥālat | - | اِتَّصِلْ بِي فِي حَالَةِ الطَّوَارِئِ. | Appelle-moi en cas d'urgence.
+14019 | liaison | بِالْمُنَاسَبَةِ | au fait, à propos | adv | C1 | bi-l-munāsaba | - | بِالْمُنَاسَبَةِ، هَلْ رَأَيْتَ أَخِي الْيَوْمَ؟ | Au fait, as-tu vu mon frère aujourd'hui ?
+14041 | liaison | بِدَرَجَةٍ أَقَلَّ | dans une moindre mesure | expr | C1 | bi-daraja aqall | - | يُحِبُّ الشَّايَ، وَالْقَهْوَةَ بِدَرَجَةٍ أَقَلَّ. | Il aime le thé, et le café dans une moindre mesure.
+13989 | liaison | فِيمَا بَعْدُ | par la suite, plus tard | adv | C1 | fīmā baʿd | - | سَنَتَحَدَّثُ عَنِ الْأَمْرِ فِيمَا بَعْدُ. | Nous parlerons de cette affaire plus tard.
+13996 | liaison | مِنَ الْمُحْتَمَلِ | il est probable que | expr | C1 | mina l-muḥtamal | - | مِنَ الْمُحْتَمَلِ أَنْ يَتَأَخَّرَ الْقِطَارُ. | Il est probable que le train aura du retard.
+14003 | liaison | جَرَّاءَ | à cause de, par suite de | prep | C1 | jarrāʾ | - | تَضَرَّرَتِ الْمَحَاصِيلُ جَرَّاءَ الْجَفَافِ. | Les récoltes ont souffert à cause de la sécheresse.
+14013 | liaison | فِي ضَوْءِ | à la lumière de, compte tenu de | prep | C1 | fī ḍawʾ | - | غَيَّرَ الْمُدِيرُ خُطَّتَهُ فِي ضَوْءِ النَّتَائِجِ. | Le directeur a changé son plan à la lumière des résultats.
+13925 | liaison | فَضْلًا عَنْ ذٰلِكَ | de surcroît, par ailleurs | adv | C1 | faḍlā ʿan dhālik | - | تَكَلَّمَ بِطَلَاقَةٍ، فَضْلًا عَنْ ذٰلِكَ كَانَ مُقْنِعًا. | Il a parlé avec aisance ; en outre, il était convaincant.
+13983 | liaison | وَبِذٰلِكَ | et ainsi, de ce fait | adv | C1 | wa-bi-dhālik | - | أَنْهَى دِرَاسَتَهُ وَبِذٰلِكَ تَخَرَّجَ مِنَ الْجَامِعَةِ. | Il a fini ses études et ainsi il a obtenu son diplôme.
+13888 | liaison | بِلَا شَكٍّ | sans aucun doute | adv | C1 | bi-lā shakk | - | هُوَ بِلَا شَكٍّ أَذْكَى طَالِبٍ فِي الصَّفِّ. | Il est sans aucun doute l'élève le plus intelligent de la classe.
+13733 | liaison | بِصَرَامَةٍ | strictement, avec rigueur | adv | B2 | bi-ṣarāma | - | يُطَبِّقُ الْمُدِيرُ الْقَوَانِينَ بِصَرَامَةٍ. | Le directeur applique les règlements avec rigueur.
+13734 | liaison | بِعِنَادٍ | obstinément, avec entêtement | adv | B2 | bi-ʿinād | - | رَفَضَ الطِّفْلُ أَنْ يَأْكُلَ بِعِنَادٍ. | L'enfant a refusé obstinément de manger.
+13736 | liaison | بِرِيبَةٍ | avec méfiance, avec suspicion | adv | B2 | bi-rība | - | نَظَرَ الْحَارِسُ إِلَى الْغَرِيبِ بِرِيبَةٍ. | Le gardien a regardé l'inconnu avec méfiance.
+13737 | liaison | مُؤَقَّتًا | temporairement | adv | B2 | muʾaqqatā | - | أُغْلِقَ الطَّرِيقُ مُؤَقَّتًا. | La route a été fermée temporairement.
+13744 | liaison | بِشَكْلٍ عَاجِلٍ | d'urgence, de toute urgence | adv | B2 | bi-shakl ʿājil | - | يَحْتَاجُ الْمَرِيضُ إِلَى دَوَاءٍ بِشَكْلٍ عَاجِلٍ. | Le malade a besoin d'un médicament d'urgence.
+13745 | liaison | شَفَوِيًّا | oralement, de vive voix | adv | B2 | shafawiyyā | - | أَبْلَغَنِي الْمُدِيرُ بِالْقَرَارِ شَفَوِيًّا. | Le directeur m'a informé de la décision oralement.
+13748 | liaison | بِضَعْفٍ | faiblement, d'une voix faible | adv | B2 | bi-ḍaʿf | - | تَكَلَّمَ الْمَرِيضُ بِضَعْفٍ. | Le malade a parlé faiblement.
+13749 | liaison | عَنْ طِيبِ خَاطِرٍ | de bon cœur, de bon gré | adv | B2 | ʿan ṭīb khāṭir | - | سَاعَدَنَا الْجِيرَانُ عَنْ طِيبِ خَاطِرٍ. | Les voisins nous ont aidés de bon cœur.
+13751 | liaison | ظُلْمًا | à tort, injustement | adv | B2 | ẓulmā | - | اُتُّهِمَ الرَّجُلُ ظُلْمًا بِالسَّرِقَةِ. | L'homme a été accusé de vol à tort.
+13752 | liaison | فِي مُنْتَصَفِ الطَّرِيقِ | à mi-chemin | adv | B2 | fī muntaṣaf aṭ-ṭarīq | - | تَوَقَّفْنَا لِلرَّاحَةِ فِي مُنْتَصَفِ الطَّرِيقِ. | Nous nous sommes arrêtés pour nous reposer à mi-chemin.
+13753 | liaison | حَتْمًا | forcément, inévitablement | adv | B2 | ḥatmā | - | سَيَنْجَحُ حَتْمًا مَنْ يَجْتَهِدُ. | Celui qui s'applique réussira forcément.
+13764 | adjectifs | حَافٍ | pieds nus, nu-pieds | adj | B2 | ḥāf | حَافِيَةٌ · حُفَاةٌ | مَشَى الْوَلَدُ حَافِيًا عَلَى الرَّمْلِ. | Le garçon a marché pieds nus sur le sable.
+13883 | liaison | بِاتِّجَاهِ عَقَارِبِ السَّاعَةِ | dans le sens des aiguilles d'une montre | adv | B2 | bi-ttijāh ʿaqārib as-sāʿa | - | أَدِرِ الْمِفْتَاحَ بِاتِّجَاهِ عَقَارِبِ السَّاعَةِ. | Tourne la clé dans le sens des aiguilles d'une montre.
+13884 | liaison | عَكْسَ اتِّجَاهِ عَقَارِبِ السَّاعَةِ | dans le sens inverse des aiguilles d'une montre | adv | B2 | ʿaksa ttijāh ʿaqārib as-sāʿa | - | أَدِرِ الْغِطَاءَ عَكْسَ اتِّجَاهِ عَقَارِبِ السَّاعَةِ. | Tourne le couvercle dans le sens inverse des aiguilles d'une montre.
+13921 | liaison | بِكَفَاءَةٍ | avec compétence, efficacement | adv | B2 | bi-kafāʾa | - | تُدِيرُ الْمُهَنْدِسَةُ الْفَرِيقَ بِكَفَاءَةٍ. | L'ingénieure dirige l'équipe avec compétence.
+13721 | liaison | جَذْرِيًّا | radicalement | adv | B2 | jadhriyyā | - | تَغَيَّرَتِ الْحَيَاةُ فِي الْمَدِينَةِ جَذْرِيًّا. | La vie en ville a radicalement changé.
+13720 | liaison | نَفْسِيًّا | psychologiquement, moralement | adv | B2 | nafsiyyā | - | كَانَ الْفَرِيقُ مُسْتَعِدًّا نَفْسِيًّا لِلْمُبَارَاةِ. | L'équipe était prête psychologiquement pour le match.
+13714 | liaison | أَكْثَرَ مِنَ اللَّازِمِ | trop, plus que nécessaire | adv | B2 | akthara mina l-lāzim | - | تَكَلَّمَ أَكْثَرَ مِنَ اللَّازِمِ. | Il a parlé plus que nécessaire.
+13725 | liaison | بِشَكْلٍ لَافِتٍ | de façon remarquable, de façon frappante | adv | B2 | bi-shakl lāfit | - | تَحَسَّنَ مُسْتَوَاهُ بِشَكْلٍ لَافِتٍ. | Son niveau s'est amélioré de façon frappante.
+13727 | liaison | بِحَقٍّ | à juste titre | adv | B2 | bi-ḥaqq | - | اِفْتَخَرَ بِهِ أَهْلُهُ بِحَقٍّ. | Sa famille était fière de lui à juste titre.
+13730 | liaison | بِبَرَاعَةٍ | habilement, avec brio | adv | B2 | bi-barāʿa | - | عَزَفَ الْمُوسِيقِيُّ عَلَى الْعُودِ بِبَرَاعَةٍ. | Le musicien a joué du luth avec brio.
+13610 | liaison | لَا إِرَادِيًّا | involontairement | adv | C1 | lā irādiyyā | - | ضَحِكَ الْوَلَدُ لَا إِرَادِيًّا. | Le garçon a ri involontairement.
+13762 | liaison | بِشَكْلٍ مَوْثُوقٍ | de façon fiable | adv | C1 | bi-shakl mawthūq | - | يَعْمَلُ هٰذَا الْجِهَازُ بِشَكْلٍ مَوْثُوقٍ. | Cet appareil fonctionne de façon fiable.
+13768 | liaison | عَلَى مَضَضٍ | à contrecœur | adv | C1 | ʿalā maḍaḍ | - | وَافَقَ الْأَبُ عَلَى مَضَضٍ. | Le père a accepté à contrecœur.
+13780 | liaison | إِيجَابًا | positivement, favorablement | adv | C1 | ījābā | - | تُؤَثِّرُ الرِّيَاضَةُ إِيجَابًا عَلَى الْمِزَاجِ. | Le sport agit positivement sur l'humeur.
+13795 | liaison | بِصَرَاحَةٍ | franchement, en toute franchise | adv | C1 | bi-ṣarāḥa | - | بِصَرَاحَةٍ، لَمْ يُعْجِبْنِي الْمَطْعَمُ. | Franchement, le restaurant ne m'a pas plu.
+13810 | liaison | بِشَكْلٍ مُسْتَدَامٍ | de façon durable | adv | C1 | bi-shakl mustadām | - | يَجِبُ أَنْ نَسْتَخْدِمَ الْمَوَارِدَ بِشَكْلٍ مُسْتَدَامٍ. | Nous devons utiliser les ressources de façon durable.
+13813 | liaison | بِالْحَدْسِ | par intuition, intuitivement | adv | C1 | bi-l-ḥads | - | عَرَفَ الطَّبِيبُ الْجَوَابَ بِالْحَدْسِ. | Le médecin a trouvé la réponse par intuition.
+13816 | liaison | بِسَذَاجَةٍ | naïvement | adv | C1 | bi-sadhāja | - | صَدَّقَ الصَّبِيُّ الْقِصَّةَ بِسَذَاجَةٍ. | Le garçon a cru l'histoire naïvement.
+13821 | liaison | تِجَارِيًّا | commercialement, sur le plan commercial | adv | C1 | tijāriyyā | - | نَجَحَ هٰذَا الْمُنْتَجُ تِجَارِيًّا. | Ce produit a réussi commercialement.
+13826 | liaison | بِرَتَابَةٍ | de façon monotone | adv | C1 | bi-ratāba | - | تَمُرُّ الْأَيَّامُ بِرَتَابَةٍ فِي الْقَرْيَةِ. | Les jours passent de façon monotone au village.
+13880 | liaison | بِمَسْؤُولِيَّةٍ | avec responsabilité, de façon responsable | adv | C1 | bi-masʾūliyya | - | تَصَرَّفَ الْمُوَظَّفُ بِمَسْؤُولِيَّةٍ. | L'employé s'est comporté de façon responsable.
+13893 | liaison | بِحِكْمَةٍ | sagement, avec sagesse | adv | C1 | bi-ḥikma | - | حَلَّ الشَّيْخُ الْخِلَافَ بِحِكْمَةٍ. | Le cheikh a réglé le différend avec sagesse.
+13908 | liaison | عِرْقِيًّا | ethniquement, sur le plan ethnique | adv | C1 | ʿirqiyyā | - | الْبَلَدُ مُتَنَوِّعٌ عِرْقِيًّا. | Le pays est diversifié sur le plan ethnique.
+13912 | liaison | عَسْكَرِيًّا | militairement | adv | C1 | ʿaskariyyā | - | تَدَخَّلَتِ الدَّوْلَةُ عَسْكَرِيًّا فِي الْأَزْمَةِ. | L'État est intervenu militairement dans la crise.
+13917 | liaison | ظَاهِرِيًّا | en apparence, extérieurement | adv | C1 | ẓāhiriyyā | - | بَدَا الرَّجُلُ هَادِئًا ظَاهِرِيًّا. | L'homme semblait calme en apparence.
+13807 | liaison | بِعَدْلٍ | avec justice, équitablement | adv | C1 | bi-ʿadl | - | حَكَمَ الْقَاضِي بِعَدْلٍ. | Le juge a rendu son jugement avec équité.
+13856 | liaison | بِعِنَايَةٍ | avec soin, soigneusement | adv | C1 | bi-ʿināya | - | غَسَلَتِ الْأُمُّ الصُّحُونَ بِعِنَايَةٍ. | La mère a lavé les assiettes avec soin.
+13761 | liaison | حَسَبَ الْأُصُولِ | dans les règles, dûment | adv | C2 | ḥasaba l-uṣūl | - | سُجِّلَ الْعَقْدُ حَسَبَ الْأُصُولِ. | Le contrat a été enregistré dans les règles.
+13831 | liaison | بِإِصْرَارٍ | avec détermination, obstinément | adv | C2 | bi-iṣrār | - | طَالَبَ الْعُمَّالُ بِحُقُوقِهِمْ بِإِصْرَارٍ. | Les ouvriers ont réclamé leurs droits avec détermination.
+13841 | liaison | بِشَكْلٍ كَارِثِيٍّ | de façon catastrophique | adv | C2 | bi-shakl kārithī | - | اِنْخَفَضَ الْإِنْتَاجُ بِشَكْلٍ كَارِثِيٍّ. | La production a chuté de façon catastrophique.
+13851 | liaison | بِجِدٍّ | avec application, assidûment | adv | C2 | bi-jidd | - | يَدْرُسُ الطَّالِبُ بِجِدٍّ لِلِامْتِحَانِ. | L'étudiant travaille avec application pour l'examen.
+13871 | liaison | بِحَنِينٍ | avec nostalgie | adv | C2 | bi-ḥanīn | - | تَذَكَّرَ الْجَدُّ شَبَابَهُ بِحَنِينٍ. | Le grand-père s'est rappelé sa jeunesse avec nostalgie.
+11627 | medias | مُحَادَثَةٌ | conversation, entretien | n | A1 | muḥādatha | مُحَادَثَاتٌ | كَانَتْ مُحَادَثَتُنَا قَصِيرَةً وَلَطِيفَةً. | Notre conversation a été courte et agréable.
+11632 | emotions | مَتَاعِبُ | ennuis, soucis | n | A2 | matāʿib | - | لَا أُرِيدُ أَنْ أُسَبِّبَ لَكَ مَتَاعِبَ. | Je ne veux pas te causer d'ennuis.
+11641 | travail | رَئِيسُ مَجْلِسِ الْإِدَارَةِ | président du conseil d'administration | n | B1 | raʾīs majlis al-idāra | رُؤَسَاءُ مَجَالِسِ الْإِدَارَةِ | اِجْتَمَعَ رَئِيسُ مَجْلِسِ الْإِدَارَةِ بِالْمُوَظَّفِينَ. | Le président du conseil d'administration s'est réuni avec les employés.
+11647 | emotions | اِرْتِبَاكٌ | trouble, confusion, embarras | n | B1 | irtibāk | - | أَصَابَهُ اِرْتِبَاكٌ حِينَ سَمِعَ السُّؤَالَ. | Il a été troublé en entendant la question.
+11649 | caractere | تَمَيُّزٌ | distinction, fait de se démarquer | n | B1 | tamayyuz | - | نَالَ الطَّالِبُ الشَّهَادَةَ بِتَمَيُّزٍ. | L'élève a obtenu son diplôme avec distinction.
+11654 | famille | سُوءُ تَفَاهُمٍ | malentendu | n | B1 | sūʾ tafāhum | - | حَدَثَ سُوءُ تَفَاهُمٍ بَيْنَ الْجَارَيْنِ. | Un malentendu a eu lieu entre les deux voisins.
+11655 | pensee | هُرَاءٌ | bêtises, balivernes | n | B1 | hurāʾ | - | لَا تُصَدِّقْ هٰذَا الْهُرَاءَ. | Ne crois pas ces balivernes.
+11656 | temps | وَتِيرَةٌ | rythme, cadence | n | B1 | watīra | وَتَائِرُ | تَسِيرُ الْأُمُورُ بِوَتِيرَةٍ سَرِيعَةٍ. | Les choses avancent à un rythme rapide.
+11657 | maison | مَسْحُوقٌ | poudre | n | B1 | masḥūq | مَسَاحِيقُ | أَذَابَتِ الْأُمُّ الْمَسْحُوقَ فِي الْمَاءِ. | La mère a dissous la poudre dans l'eau.
+11658 | pensee | تَفْضِيلٌ | préférence | n | B1 | tafḍīl | تَفْضِيلَاتٌ | لِكُلِّ شَخْصٍ تَفْضِيلَاتُهُ فِي الطَّعَامِ. | Chacun a ses préférences en matière de nourriture.
+11659 | travail | مُتَطَلَّبٌ | exigence, condition requise | n | B1 | mutaṭallab | مُتَطَلَّبَاتٌ | الشَّهَادَةُ الْجَامِعِيَّةُ مِنْ مُتَطَلَّبَاتِ الْوَظِيفَةِ. | Le diplôme universitaire fait partie des conditions du poste.
+11661 | nature | بَقَاءٌ | survie, fait de subsister | n | B1 | baqāʾ | - | تُحَارِبُ الْحَيَوَانَاتُ مِنْ أَجْلِ الْبَقَاءِ. | Les animaux luttent pour survivre.
+11662 | emotions | رِيبَةٌ | soupçon, méfiance | n | B1 | rība | رِيَبٌ | أَثَارَ تَصَرُّفُهُ رِيبَةَ الْحَارِسِ. | Son comportement a éveillé les soupçons du gardien.
+11652 | societe | مَلَاذٌ | refuge, havre | n | B2 | malādh | مَلَاذَاتٌ | وَجَدَ النَّازِحُونَ مَلَاذًا فِي الْمَدِينَةِ. | Les déplacés ont trouvé refuge en ville.
+11705 | ville | مَلْجَأٌ | abri, asile | n | B2 | malja | مَلَاجِئُ | اِخْتَبَأَ النَّاسُ فِي الْمَلْجَأِ أَثْنَاءَ الْغَارَةِ. | Les gens se sont cachés dans l'abri pendant le raid.
+11668 | maison | نَصْلٌ | lame | n | B2 | naṣl | نِصَالٌ | حَدَّ الْحَدَّادُ نَصْلَ السِّكِّينِ. | Le forgeron a aiguisé la lame du couteau.
+11670 | achats | إِغْلَاقٌ | fermeture | n | B2 | ighlāq | إِغْلَاقَاتٌ | مَوْعِدُ إِغْلَاقِ الْمَتْجَرِ هُوَ الثَّامِنَةُ مَسَاءً. | L'heure de fermeture du magasin est huit heures du soir.
+11671 | pensee | صُدْفَةٌ | hasard, coïncidence | n | B2 | ṣudfa | صُدَفٌ | لِقَاؤُنَا هُنَا مُجَرَّدُ صُدْفَةٍ. | Notre rencontre ici n'est qu'une coïncidence.
+11677 | ecole | تَشَتُّتُ الِانْتِبَاهِ | distraction, inattention | n | B2 | tashattut al-intibāh | - | الْهَاتِفُ سَبَبٌ فِي تَشَتُّتِ الِانْتِبَاهِ. | Le téléphone est une cause de distraction.
+11680 | caractere | مُبَالَغَةٌ | exagération | n | B2 | mubālagha | مُبَالَغَاتٌ | فِي كَلَامِكَ مُبَالَغَةٌ وَاضِحَةٌ. | Il y a une exagération évidente dans tes propos.
+11681 | langue | اِسْتِثْنَاءٌ | exception | n | B2 | istithnāʾ | اِسْتِثْنَاءَاتٌ | لِكُلِّ قَاعِدَةٍ اسْتِثْنَاءٌ. | Chaque règle a son exception.
+11682 | nature | لَهَبٌ | flamme | n | B2 | lahab | - | اِرْتَفَعَ اللَّهَبُ مِنَ الْمَوْقِدِ. | La flamme s'est élevée du foyer.
+11687 | maison | خُطَّافٌ | crochet | n | B2 | khuṭṭāf | خَطَاطِيفُ | عَلَّقَ الرَّجُلُ مِعْطَفَهُ عَلَى الْخُطَّافِ. | L'homme a accroché son manteau au crochet.
+11689 | caractere | مُبَادَرَةٌ | initiative | n | B2 | mubādara | مُبَادَرَاتٌ | شَكَرْنَا الشَّابَّ عَلَى مُبَادَرَتِهِ. | Nous avons remercié le jeune homme pour son initiative.
+11696 | emotions | إِزْعَاجٌ | dérangement, nuisance | n | B2 | izʿāj | - | نَعْتَذِرُ عَنِ الْإِزْعَاجِ. | Nous nous excusons du dérangement.
+11698 | pensee | إِقْنَاعٌ | persuasion | n | B2 | iqnāʿ | - | يَحْتَاجُ الْخَطِيبُ إِلَى قُدْرَةٍ عَلَى الْإِقْنَاعِ. | L'orateur a besoin d'un pouvoir de persuasion.
+11699 | societe | شَعْبِيَّةٌ | popularité | n | B2 | shaʿbiyya | - | زَادَتْ شَعْبِيَّةُ الْفَرِيقِ هٰذَا الْمَوْسِمَ. | La popularité de l'équipe a augmenté cette saison.
+11706 | travail | بَدِيلٌ | alternative, solution de remplacement | n | B2 | badīl | بَدَائِلُ | لَا يُوجَدُ بَدِيلٌ عَنِ الْمَاءِ. | Il n'existe pas d'alternative à l'eau.
+11708 | societe | نَكْسَةٌ | revers, échec cuisant | n | B2 | naksa | نَكَسَاتٌ | كَانَتِ الْهَزِيمَةُ نَكْسَةً كَبِيرَةً لِلْفَرِيقِ. | La défaite a été un grand revers pour l'équipe.
+11721 | societe | تَدَخُّلٌ | intervention, ingérence | n | B2 | tadakhkhul | تَدَخُّلَاتٌ | طَلَبَ الْجِيرَانُ تَدَخُّلَ الشُّرْطَةِ. | Les voisins ont demandé l'intervention de la police.
+11722 | fetes | تَكْرِيمٌ | hommage, honneur rendu | n | B2 | takrīm | - | أُقِيمَ حَفْلُ تَكْرِيمٍ لِلْمُعَلِّمِ. | Une cérémonie d'hommage a été organisée pour le maître.
+11723 | pensee | شِدَّةٌ | intensité, force, rigueur | n | B2 | shidda | - | تَزْدَادُ شِدَّةُ الْمَطَرِ مَسَاءً. | L'intensité de la pluie augmente le soir.
+11724 | ecole | نَظْرَةٌ عَامَّةٌ | vue d'ensemble, aperçu | n | B2 | naẓra ʿāmma | نَظَرَاتٌ عَامَّةٌ | قَدَّمَ الْأُسْتَاذُ نَظْرَةً عَامَّةً عَنِ الدَّرْسِ. | Le professeur a présenté une vue d'ensemble de la leçon.
+11725 | sciences | دَوَرَانٌ | rotation | n | B2 | dawarān | - | دَوَرَانُ الْأَرْضِ حَوْلَ نَفْسِهَا يُنْتِجُ اللَّيْلَ وَالنَّهَارَ. | La rotation de la Terre sur elle-même produit le jour et la nuit.
+11673 | pensee | حَجَرُ الزَّاوِيَةِ | pierre angulaire | n | C1 | ḥajar az-zāwiya | - | الثِّقَةُ حَجَرُ الزَّاوِيَةِ فِي كُلِّ عَلَاقَةٍ. | La confiance est la pierre angulaire de toute relation.
+11693 | societe | عَصْرَنَةٌ | modernisation | n | C1 | ʿaṣrana | - | تَسْعَى الدَّوْلَةُ إِلَى عَصْرَنَةِ التَّعْلِيمِ. | L'État cherche à moderniser l'enseignement.
+11729 | medias | تَشْوِيشٌ | brouillage, interférence | n | C1 | tashwīsh | - | هُنَاكَ تَشْوِيشٌ عَلَى الْإِرْسَالِ. | Il y a des interférences sur la transmission.
+11733 | societe | تَدَاعِيَاتٌ | suites, répercussions | n | C1 | tadāʿiyāt | - | لِلْأَزْمَةِ تَدَاعِيَاتٌ خَطِيرَةٌ عَلَى الِاقْتِصَادِ. | La crise a de graves répercussions sur l'économie.
+11740 | droit | أَهْلِيَّةٌ | aptitude, éligibilité | n | C1 | ahliyya | - | يَشْتَرِطُ الْقَانُونُ الْأَهْلِيَّةَ لِلتَّرَشُّحِ. | La loi exige d'être éligible pour se porter candidat.
+11743 | maison | بَكَرَةٌ | bobine, poulie | n | C1 | bakara | بَكَرَاتٌ | لَفَّتِ الْخَيَّاطَةُ الْخَيْطَ حَوْلَ الْبَكَرَةِ. | La couturière a enroulé le fil autour de la bobine.
+11751 | pensee | هَشَاشَةٌ | fragilité, vulnérabilité | n | C1 | hashāsha | - | تُظْهِرُ الْأَزْمَةُ هَشَاشَةَ النِّظَامِ. | La crise montre la fragilité du système.
+11766 | economie | تَرَاكُمٌ | accumulation | n | C1 | tarākum | تَرَاكُمَاتٌ | يَتَسَبَّبُ تَرَاكُمُ النُّفَايَاتِ فِي الْأَمْرَاضِ. | L'accumulation des déchets provoque des maladies.
+11795 | pensee | اِخْتِلَالٌ | déséquilibre, dysfonctionnement | n | C1 | ikhtilāl | اِخْتِلَالَاتٌ | فِي الْمِيزَانِيَّةِ اخْتِلَالٌ وَاضِحٌ. | Il y a un déséquilibre évident dans le budget.
+11804 | caractere | إِصْرَارٌ | détermination, insistance | n | C1 | iṣrār | - | نَجَحَ الطَّالِبُ بِفَضْلِ إِصْرَارِهِ. | L'élève a réussi grâce à sa détermination.
+11812 | economie | اِسْتِبْدَالٌ | remplacement, substitution, échange | n | C1 | istibdāl | - | يُمْكِنُكَ اسْتِبْدَالُ الْمُنْتَجِ خِلَالَ أُسْبُوعٍ. | Tu peux échanger le produit dans la semaine.
+11818 | caractere | ثَرْثَرَةٌ | bavardage | n | C1 | tharthara | - | سَئِمْنَا مِنْ ثَرْثَرَتِهِ الْمُسْتَمِرَّةِ. | Nous sommes las de son bavardage continuel.
+11850 | pensee | تَجَانُسٌ | homogénéité, uniformité | n | C1 | tajānus | - | يَتَمَيَّزُ الْمُجْتَمَعُ بِتَجَانُسٍ كَبِيرٍ. | La société se distingue par une grande homogénéité.
+11854 | emotions | رَتَابَةٌ | monotonie | n | C1 | ratāba | - | كَسَرَ السَّفَرُ رَتَابَةَ الْحَيَاةِ الْيَوْمِيَّةِ. | Le voyage a rompu la monotonie de la vie quotidienne.
+11943 | animaux | زَغَبٌ | duvet | n | C1 | zaghab | - | الْفَرْخُ الصَّغِيرُ مَكْسُوٌّ بِالزَّغَبِ. | Le petit poussin est couvert de duvet.
+11760 | langue | مُشْتَقٌّ | dérivé | n | C2 | mushtaqq | مُشْتَقَّاتٌ | اِسْمُ الْفَاعِلِ مِنَ الْمُشْتَقَّاتِ. | Le participe actif fait partie des dérivés.
+11776 | sante | تَجَنُّبٌ | évitement, fait d'éviter | n | C2 | tajannub | - | تَجَنُّبُ الْإِفْرَاطِ فِي الْأَكْلِ يَحْمِي الْجِسْمَ. | Éviter l'excès de nourriture protège le corps.
+11787 | droit | هُرُوبٌ | fuite, évasion | n | C2 | hurūb | - | تَمَّ الْقَبْضُ عَلَى الْمُتَّهَمِ بَعْدَ هُرُوبِهِ مِنَ السِّجْنِ. | L'accusé a été arrêté après son évasion de prison.
+11796 | sante | تَخْفِيفٌ | atténuation, allègement | n | C2 | takhfīf | - | يُسَاعِدُ هٰذَا الدَّوَاءُ عَلَى تَخْفِيفِ الْأَلَمِ. | Ce médicament aide à atténuer la douleur.
+11813 | economie | دَمْجٌ | intégration, fusion | n | C2 | damj | - | تَمَّ دَمْجُ الشَّرِكَتَيْنِ فِي شَرِكَةٍ وَاحِدَةٍ. | Les deux sociétés ont été fusionnées en une seule.
+11822 | langue | إِدْرَاجٌ | insertion, inscription | n | C2 | idrāj | - | تَمَّ إِدْرَاجُ الْكَلِمَةِ الْجَدِيدَةِ فِي الْمُعْجَمِ. | Le nouveau mot a été inséré dans le dictionnaire.
+11856 | caractere | مَيْلٌ | penchant, inclination | n | C2 | mayl | مُيُولٌ | لَدَيْهِ مَيْلٌ إِلَى الشِّعْرِ مُنْذُ صِغَرِهِ. | Il a un penchant pour la poésie depuis son enfance.
+11866 | sciences | لُدُونَةٌ | malléabilité, souplesse | n | C2 | ludūna | - | يَتَمَيَّزُ الذَّهَبُ بِلُدُونَةٍ كَبِيرَةٍ. | L'or se distingue par une grande malléabilité.
+11908 | droit | اِسْتِرْجَاعٌ | récupération, restitution | n | C2 | istirjāʿ | - | طَالَبَ الْمَالِكُ بِاسْتِرْجَاعِ حَقِّهِ. | Le propriétaire a réclamé la restitution de son droit.
+11955 | societe | إِهَانَةٌ | insulte, offense | n | C2 | ihāna | إِهَانَاتٌ | تَلَقَّى الْمُوَظَّفُ إِهَانَةً مِنْ مُدِيرِهِ. | L'employé a reçu une insulte de son directeur.
+11965 | histoire | نِيرٌ | joug | n | C2 | nīr | - | تَحَرَّرَ الشَّعْبُ مِنْ نِيرِ الِاحْتِلَالِ. | Le peuple s'est libéré du joug de l'occupation.
+11970 | ecole | مُخْتَصَرٌ | abrégé, précis | n | C2 | mukhtaṣar | مُخْتَصَرَاتٌ | قَرَأَ الطَّالِبُ مُخْتَصَرًا فِي الْفِقْهِ. | L'étudiant a lu un abrégé de jurisprudence islamique (fiqh).
+12000 | travail | تَجْمِيعٌ | assemblage, regroupement | n | C2 | tajmīʿ | - | يَتَوَلَّى الْعُمَّالُ تَجْمِيعَ أَجْزَاءِ السَّيَّارَةِ. | Les ouvriers se chargent de l'assemblage des pièces de la voiture.
+12010 | langue | سَلَاسَةٌ | fluidité, aisance | n | C2 | salāsa | - | يَتَمَيَّزُ أُسْلُوبُهُ بِالسَّلَاسَةِ. | Son style se distingue par sa fluidité.
+12044 | pensee | عَالَمٌ مُصَغَّرٌ | microcosme, monde en miniature | n | C2 | ʿālam muṣaghghar | - | الْأُسْرَةُ عَالَمٌ مُصَغَّرٌ لِلْمُجْتَمَعِ. | La famille est un microcosme de la société.
+9205 | arts | غِيتَارٌ | guitare | n | A1 | ghītār | غِيتَارَاتٌ | يَعْزِفُ أَخِي عَلَى الْغِيتَارِ كُلَّ مَسَاءٍ. | Mon frère joue de la guitare chaque soir.
+9206 | arts | بِيَانُو | piano | n | A1 | biyānū | - | تَتَعَلَّمُ أُخْتِي الْعَزْفَ عَلَى الْبِيَانُو. | Ma sœur apprend à jouer du piano.
+9574 | arts | دَرْسُ مُوسِيقَى | cours de musique | n | A1 | dars mūsīqā | دُرُوسُ مُوسِيقَى | عِنْدِي دَرْسُ مُوسِيقَى يَوْمَ السَّبْتِ. | J'ai cours de musique le samedi.
+9196 | arts | كُومِيدِيَا | comédie | n | A2 | kūmidiyā | - | شَاهَدْنَا فِيلْمَ كُومِيدِيَا مُضْحِكًا. | Nous avons regardé une comédie amusante.
+9201 | arts | حَلْقَةٌ مِنَ الْمُسَلْسَلِ | épisode (d'une série) | n | A2 | ḥalqa mina l-musalsal | - | شَاهَدْنَا حَلْقَةً مِنَ الْمُسَلْسَلِ أَمْسِ. | Nous avons regardé un épisode de la série hier.
+9239 | arts | بُوقٌ | trompette | n | A2 | būq | أَبْوَاقٌ | نَفَخَ الْفَتَى فِي الْبُوقِ. | Le jeune homme a soufflé dans la trompette.
+9240 | arts | نَايٌ | flûte (nay) | n | A2 | nāy | نَايَاتٌ | يَعْزِفُ الرَّاعِي عَلَى النَّايِ فِي الْجَبَلِ. | Le berger joue de la flûte dans la montagne.
+9256 | arts | مُمَثِّلَةٌ | actrice | n | A2 | mumaththila | مُمَثِّلَاتٌ | الْمُمَثِّلَةُ فِي هٰذَا الْفِيلْمِ مَشْهُورَةٌ. | L'actrice de ce film est célèbre.
+9258 | arts | حِكَايَةٌ شَعْبِيَّةٌ | conte populaire | n | A2 | ḥikāya shaʿbiyya | حِكَايَاتٌ شَعْبِيَّةٌ | تَرْوِي الْجَدَّةُ حِكَايَةً شَعْبِيَّةً قَبْلَ النَّوْمِ. | La grand-mère raconte un conte populaire avant de dormir.
+9329 | arts | عَرْضُ دُمًى | spectacle de marionnettes | n | A2 | ʿarḍ dumā | عُرُوضُ دُمًى | أَحَبَّ الْأَطْفَالُ عَرْضَ الدُّمَى. | Les enfants ont aimé le spectacle de marionnettes.
+9341 | arts | مُوسِيقَى كَلَاسِيكِيَّةٌ | musique classique | n | A2 | mūsīqā kalāsīkiyya | - | يَسْتَمِعُ جَدِّي إِلَى مُوسِيقَى كَلَاسِيكِيَّةٍ. | Mon grand-père écoute de la musique classique.
+9611 | arts | نَجْمُ سِينَمَا | star de cinéma | n | A2 | najm sīnamā | نُجُومُ سِينَمَا | قَابَلْتُ نَجْمَ سِينَمَا فِي الْمَطَارِ. | J'ai croisé une star de cinéma à l'aéroport.
+9612 | arts | مِهْرَجَانٌ سِينَمَائِيٌّ | festival de cinéma | n | A2 | mihrajān sīnamāʾī | مِهْرَجَانَاتٌ سِينَمَائِيَّةٌ | يُقَامُ الْمِهْرَجَانُ السِّينَمَائِيُّ كُلَّ خَرِيفٍ. | Le festival de cinéma a lieu chaque automne.
+9614 | arts | مَعْرِضٌ فَنِّيٌّ | exposition d'art | n | A2 | maʿriḍ fannī | مَعَارِضُ فَنِّيَّةٌ | زُرْنَا مَعْرِضًا فَنِّيًّا فِي الْمَدِينَةِ. | Nous avons visité une exposition d'art en ville.
+9620 | arts | شَخْصِيَّةٌ رَئِيسِيَّةٌ | personnage principal | n | A2 | shakhṣiyya raʾīsiyya | شَخْصِيَّاتٌ رَئِيسِيَّةٌ | الشَّخْصِيَّةُ الرَّئِيسِيَّةُ فِي الْقِصَّةِ فَتَاةٌ شُجَاعَةٌ. | Le personnage principal de l'histoire est une fille courageuse.
+9183 | arts | نَحْتٌ | sculpture (art) | n | B1 | naḥt | - | يُحِبُّ جَدِّي فَنَّ النَّحْتِ. | Mon grand-père aime l'art de la sculpture.
+9184 | arts | قَاعَةُ عَرْضٍ | galerie d'art, salle d'exposition | n | B1 | qāʿat ʿarḍ | قَاعَاتُ عَرْضٍ | عُرِضَتِ اللَّوْحَاتُ فِي قَاعَةِ عَرْضٍ جَدِيدَةٍ. | Les tableaux ont été exposés dans une nouvelle galerie.
+9187 | arts | فِرْقَةٌ مُوسِيقِيَّةٌ | orchestre, groupe de musique | n | B1 | firqa mūsīqiyya | فِرَقٌ مُوسِيقِيَّةٌ | تَعْزِفُ الْفِرْقَةُ الْمُوسِيقِيَّةُ أَمَامَ الْجُمْهُورِ. | L'orchestre joue devant le public.
+9190 | arts | تَصْفِيقٌ | applaudissements | n | B1 | taṣfīq | - | عَلَا التَّصْفِيقُ فِي الْقَاعَةِ بَعْدَ الْعَرْضِ. | Les applaudissements ont retenti dans la salle après le spectacle.
+9195 | arts | فِيلْمٌ وَثَائِقِيٌّ | documentaire | n | B1 | fīlm wathāʾiqī | أَفْلَامٌ وَثَائِقِيَّةٌ | شَاهَدْنَا فِيلْمًا وَثَائِقِيًّا عَنِ الْحَيَوَانَاتِ. | Nous avons regardé un documentaire sur les animaux.
+9197 | arts | فِيلْمُ تَشْوِيقٍ | thriller, film à suspense | n | B1 | fīlm tashwīq | أَفْلَامُ تَشْوِيقٍ | شَاهَدْنَا فِيلْمَ تَشْوِيقٍ مُمْتِعًا أَمْسِ. | Nous avons regardé hier un film à suspense passionnant.
+9198 | arts | فِيلْمُ رُعْبٍ | film d'horreur | n | B1 | fīlm ruʿb | أَفْلَامُ رُعْبٍ | لَا يُحِبُّ أَخِي مُشَاهَدَةَ فِيلْمِ رُعْبٍ لَيْلًا. | Mon frère n'aime pas regarder un film d'horreur la nuit.
+9202 | arts | لَازِمَةٌ | refrain | n | B1 | lāzima | لَوَازِمُ | يُرَدِّدُ الْجُمْهُورُ لَازِمَةَ الْأُغْنِيَةِ. | Le public répète le refrain de la chanson.
+9207 | arts | كَمَانٌ | violon | n | B1 | kamān | كَمَانَاتٌ | عَزَفَتِ الْفَتَاةُ لَحْنًا جَمِيلًا عَلَى الْكَمَانِ. | La jeune fille a joué une belle mélodie au violon.
+9560 | arts | عَازِفُ كَمَانٍ | violoniste | n | B1 | ʿāzif kamān | عَازِفُو كَمَانٍ | أَبِي عَازِفُ كَمَانٍ مَاهِرٌ. | Mon père est un violoniste habile.
+9346 | arts | عَازِفُ غِيتَارٍ | guitariste | n | B1 | ʿāzif ghītār | عَازِفُو غِيتَارٍ | أَخِي عَازِفُ غِيتَارٍ فِي فِرْقَةٍ صَغِيرَةٍ. | Mon frère est guitariste dans un petit groupe.
+9229 | arts | كَلِمَاتُ الْأُغْنِيَةِ | paroles (d'une chanson) | n | B1 | kalimāt al-ughniya | - | أَحْفَظُ كَلِمَاتِ الْأُغْنِيَةِ كُلَّهَا. | Je connais toutes les paroles de la chanson.
+9246 | arts | جَوْقَةٌ | chorale, chœur | n | B1 | jawqa | جَوْقَاتٌ | تُغَنِّي الْجَوْقَةُ فِي الْحَفْلِ الْمَدْرَسِيِّ. | La chorale chante à la fête de l'école.
+9247 | arts | رَسْمٌ تَوْضِيحِيٌّ | illustration | n | B1 | rasm tawḍīḥī | رُسُومٌ تَوْضِيحِيَّةٌ | فِي الْكِتَابِ رُسُومٌ تَوْضِيحِيَّةٌ جَمِيلَةٌ. | Le livre contient de belles illustrations.
+9251 | arts | هَنْدَسَةٌ مِعْمَارِيَّةٌ | architecture | n | B1 | handasa miʿmāriyya | - | تَتَمَيَّزُ الْمَسَاجِدُ الْقَدِيمَةُ بِهَنْدَسَةٍ مِعْمَارِيَّةٍ رَائِعَةٍ. | Les anciennes mosquées se distinguent par une architecture magnifique.
+9260 | arts | أَكْثَرُ الْكُتُبِ مَبِيعًا | succès de librairie, meilleures ventes | n | B1 | akthar al-kutub mabīʿā | - | هٰذَا الْكِتَابُ مِنْ أَكْثَرِ الْكُتُبِ مَبِيعًا. | Ce livre est l'un des plus vendus.
+9262 | arts | نِهَايَةٌ سَعِيدَةٌ | fin heureuse | n | B1 | nihāya saʿīda | نِهَايَاتٌ سَعِيدَةٌ | تَنْتَهِي الْقِصَّةُ بِنِهَايَةٍ سَعِيدَةٍ. | L'histoire s'achève sur une fin heureuse.
+9263 | arts | عَمَلٌ فَنِّيٌّ | œuvre d'art | n | B1 | ʿamal fannī | أَعْمَالٌ فَنِّيَّةٌ | هٰذِهِ اللَّوْحَةُ عَمَلٌ فَنِّيٌّ نَادِرٌ. | Ce tableau est une œuvre d'art rare.
+9271 | arts | لَوْحَةٌ زَيْتِيَّةٌ | peinture à l'huile | n | B1 | lawḥa zaytiyya | لَوْحَاتٌ زَيْتِيَّةٌ | عَلَّقْنَا لَوْحَةً زَيْتِيَّةً فِي الصَّالُونِ. | Nous avons accroché une peinture à l'huile au salon.
+9289 | arts | فَنٌّ حَدِيثٌ | art moderne | n | B1 | fann ḥadīth | - | يَهْتَمُّ الْمَتْحَفُ بِالْفَنِّ الْحَدِيثِ. | Le musée s'intéresse à l'art moderne.
+9309 | arts | خَيَالٌ عِلْمِيٌّ | science-fiction | n | B1 | khayāl ʿilmī | - | يُحِبُّ أَخِي قِرَاءَةَ رِوَايَاتِ الْخَيَالِ الْعِلْمِيِّ. | Mon frère aime lire des romans de science-fiction.
+9310 | arts | رِوَايَةٌ بُولِيسِيَّةٌ | roman policier | n | B1 | riwāya būlīsiyya | رِوَايَاتٌ بُولِيسِيَّةٌ | قَرَأْتُ رِوَايَةً بُولِيسِيَّةً مُشَوِّقَةً. | J'ai lu un roman policier captivant.
+9316 | arts | قِيثَارَةٌ | harpe, lyre | n | B1 | qīthāra | قَيَاثِيرُ | تَعْزِفُ الْفَنَّانَةُ عَلَى الْقِيثَارَةِ. | L'artiste joue de la harpe.
+9321 | arts | مُؤَثِّرَاتٌ خَاصَّةٌ | effets spéciaux | n | B1 | muʾaththirāt khāṣṣa | - | يَحْتَوِي الْفِيلْمُ عَلَى مُؤَثِّرَاتٍ خَاصَّةٍ مُذْهِلَةٍ. | Le film contient des effets spéciaux impressionnants.
+9325 | arts | دَوْرٌ رَئِيسِيٌّ | rôle principal | n | B1 | dawr raʾīsī | أَدْوَارٌ رَئِيسِيَّةٌ | لَعِبَتِ الْمُمَثِّلَةُ الدَّوْرَ الرَّئِيسِيَّ فِي الْمُسَلْسَلِ. | L'actrice a joué le rôle principal dans la série.
+9578 | arts | خَطٌّ عَرَبِيٌّ | écriture arabe, calligraphie arabe | n | B1 | khaṭṭ ʿarabī | خُطُوطٌ عَرَبِيَّةٌ | يَتَعَلَّمُ الْوَلَدُ الْخَطَّ الْعَرَبِيَّ. | Le garçon apprend l'écriture arabe.
+9584 | arts | نُوتَةٌ مُوسِيقِيَّةٌ | partition | n | B1 | nūta mūsīqiyya | نُوتَاتٌ مُوسِيقِيَّةٌ | تَقْرَأُ الْعَازِفَةُ النُّوتَةَ الْمُوسِيقِيَّةَ بِسُرْعَةٍ. | La musicienne lit la partition rapidement.
+9585 | arts | حَامِلُ نُوتَةٍ | pupitre | n | B1 | ḥāmil nūta | حَوَامِلُ نُوتَةٍ | وَضَعَ الْعَازِفُ الْأَوْرَاقَ عَلَى حَامِلِ النُّوتَةِ. | Le musicien a posé les feuilles sur le pupitre.
+9589 | arts | دُفٌّ | tambourin (daff) | n | B1 | duff | دُفُوفٌ | يَضْرِبُ الْأَطْفَالُ عَلَى الدُّفِّ فِي الْعِيدِ. | Les enfants battent le tambourin pendant la fête.
+9599 | arts | اِسْتُودْيُو تَسْجِيلٍ | studio d'enregistrement | n | B1 | istūdyū tasjīl | - | سَجَّلَ الْمُنْشِدُ الْأُنْشُودَةَ فِي اسْتُودْيُو تَسْجِيلٍ. | Le chanteur a enregistré le chant dans un studio.
+9609 | arts | مَوْقِعُ تَصْوِيرٍ | plateau de tournage, lieu de tournage | n | B1 | mawqiʿ taṣwīr | - | زُرْنَا مَوْقِعَ تَصْوِيرِ الْفِيلْمِ. | Nous avons visité le lieu de tournage du film.
+9610 | arts | طَاقَمُ تَصْوِيرٍ | équipe de tournage | n | B1 | ṭāqam taṣwīr | - | وَصَلَ طَاقَمُ التَّصْوِيرِ مُبَكِّرًا. | L'équipe de tournage est arrivée tôt.
+9617 | arts | حَفْلُ تَوْقِيعِ كِتَابٍ | séance de dédicaces | n | B1 | ḥafl tawqīʿ kitāb | - | حَضَرْتُ حَفْلَ تَوْقِيعِ كِتَابِ الشَّاعِرِ. | J'ai assisté à la séance de dédicaces du livre du poète.
+9185 | arts | أَدَبٌ رِوَائِيٌّ | fiction, littérature romanesque | n | B2 | adab riwāʾī | - | يُفَضِّلُ الْقُرَّاءُ الْأَدَبَ الرِّوَائِيَّ عَلَى الشِّعْرِ. | Les lecteurs préfèrent la fiction à la poésie.
+9188 | arts | قَائِدُ فِرْقَةٍ مُوسِيقِيَّةٍ | chef d'orchestre | n | B2 | qāʾid firqa mūsīqiyya | قَادَةُ فِرَقٍ مُوسِيقِيَّةٍ | رَفَعَ قَائِدُ الْفِرْقَةِ الْمُوسِيقِيَّةِ يَدَيْهِ. | Le chef d'orchestre a levé les mains.
+9192 | arts | مُوسِيقَى تَصْوِيرِيَّةٌ | bande originale, musique de film | n | B2 | mūsīqā taṣwīriyya | - | أَعْجَبَتْنِي الْمُوسِيقَى التَّصْوِيرِيَّةُ لِلْفِيلْمِ. | La musique du film m'a plu.
+9203 | arts | إِيقَاعٌ | rythme | n | B2 | īqāʿ | إِيقَاعَاتٌ | إِيقَاعُ هٰذِهِ الْأُغْنِيَةِ سَرِيعٌ. | Le rythme de cette chanson est rapide.
+9204 | arts | تَنَاغُمٌ | harmonie (musicale) | n | B2 | tanāghum | - | تَنَاغُمُ الْأَصْوَاتِ فِي الْجَوْقَةِ جَمِيلٌ. | L'harmonie des voix dans la chorale est belle.
+9217 | arts | حَامِلُ لَوْحَاتٍ | chevalet | n | B2 | ḥāmil lawḥāt | - | وَضَعَ الرَّسَّامُ لَوْحَتَهُ عَلَى حَامِلِ اللَّوْحَاتِ. | Le peintre a posé son tableau sur le chevalet.
+9220 | arts | أَلْوَانٌ مَائِيَّةٌ | aquarelle | n | B2 | alwān māʾiyya | - | يَرْسُمُ الْفَنَّانُ الطَّبِيعَةَ بِالْأَلْوَانِ الْمَائِيَّةِ. | L'artiste peint la nature à l'aquarelle.
+9227 | arts | سِيمْفُونِيَّةٌ | symphonie | n | B2 | sīmfūniyya | سِيمْفُونِيَّاتٌ | عَزَفَتِ الْفِرْقَةُ سِيمْفُونِيَّةً شَهِيرَةً. | L'orchestre a joué une célèbre symphonie.
+9230 | arts | كَشَّافٌ ضَوْئِيٌّ | projecteur, spot | n | B2 | kashshāf ḍawʾī | كَشَّافَاتٌ ضَوْئِيَّةٌ | سُلِّطَ الْكَشَّافُ الضَّوْئِيُّ عَلَى الْمُمَثِّلِ. | Le projecteur a été braqué sur l'acteur.
+9236 | arts | فُسَيْفِسَاءُ | mosaïque | n | B2 | fusayfisāʾ | فُسَيْفِسَاءَاتٌ | تُزَيِّنُ الْفُسَيْفِسَاءُ جُدْرَانَ الْمَسْجِدِ. | La mosaïque orne les murs de la mosquée.
+9237 | arts | دَنْدَنَ | fredonner | v | B2 | dandana | يُدَنْدِنُ · دَنْدَنَةٌ | دَنْدَنَ الْوَلَدُ لَحْنًا وَهُوَ يَلْعَبُ. | Le garçon a fredonné un air en jouant.
+9245 | arts | اِخْتِبَارُ أَدَاءٍ | audition (casting) | n | B2 | ikhtibār adāʾ | - | اِجْتَازَتِ الْفَتَاةُ اخْتِبَارَ الْأَدَاءِ لِلْمَسْرَحِيَّةِ. | La jeune fille a réussi l'audition pour la pièce.
+9250 | arts | زَخْرَفَةٌ هَنْدَسِيَّةٌ | motif géométrique | n | B2 | zakhrafa handasiyya | - | تَتَمَيَّزُ الْمَسَاجِدُ بِزَخْرَفَةٍ هَنْدَسِيَّةٍ دَقِيقَةٍ. | Les mosquées se distinguent par un décor géométrique minutieux.
+9257 | arts | قَاصٌّ | conteur, nouvelliste | n | B2 | qāṣṣ | قُصَّاصٌ | جَلَسَ الْأَطْفَالُ يَسْتَمِعُونَ إِلَى الْقَاصِّ. | Les enfants se sont assis pour écouter le conteur.
+9259 | arts | رِوَائِيٌّ | romancier | n | B2 | riwāʾī | رِوَائِيُّونَ | فَازَ الرِّوَائِيُّ بِجَائِزَةٍ أَدَبِيَّةٍ. | Le romancier a remporté un prix littéraire.
+9261 | arts | بَطَلَةٌ | héroïne, championne | n | B2 | baṭala | بَطَلَاتٌ | الْبَطَلَةُ فِي الرِّوَايَةِ فَتَاةٌ ذَكِيَّةٌ. | L'héroïne du roman est une fille intelligente.
+9265 | arts | إِبْدَاعٌ | création, créativité | n | B2 | ibdāʿ | - | يَظْهَرُ الْإِبْدَاعُ فِي لَوْحَاتِهِ. | La créativité se voit dans ses tableaux.
+9266 | arts | إِلْهَامٌ | inspiration | n | B2 | ilhām | إِلْهَامَاتٌ | وَجَدَ الشَّاعِرُ إِلْهَامَهُ فِي الطَّبِيعَةِ. | Le poète a trouvé son inspiration dans la nature.
+9268 | arts | أَنْشَدَ | réciter (un poème), chanter (un chant) | v | B2 | anshada | يُنْشِدُ · إِنْشَادٌ | أَنْشَدَ الشَّاعِرُ قَصِيدَةً أَمَامَ الْحَاضِرِينَ. | Le poète a récité un poème devant l'assistance.
+9269 | arts | نَسْجٌ | tissage | n | B2 | nasj | - | تَشْتَهِرُ هٰذِهِ الْقَرْيَةُ بِالنَّسْجِ. | Ce village est réputé pour le tissage.
+9275 | arts | جِدَارِيَّةٌ | fresque, peinture murale | n | B2 | jidāriyya | جِدَارِيَّاتٌ | رَسَمَ الْفَنَّانُ جِدَارِيَّةً عَلَى جِدَارِ الْمَدْرَسَةِ. | L'artiste a peint une fresque sur le mur de l'école.
+9280 | arts | زُجَاجٌ مُعَشَّقٌ | vitrail | n | B2 | zujāj muʿashshaq | - | نَوَافِذُ الْمَسْجِدِ مِنَ الزُّجَاجِ الْمُعَشَّقِ. | Les fenêtres de la mosquée sont en vitrail.
+9301 | arts | كَاتِبٌ مَسْرَحِيٌّ | dramaturge | n | B2 | kātib masraḥī | كُتَّابٌ مَسْرَحِيُّونَ | الْكَاتِبُ الْمَسْرَحِيُّ يَكْتُبُ نَصًّا جَدِيدًا. | Le dramaturge écrit un nouveau texte.
+9319 | arts | تَصْفِيقٌ حَارٌّ | ovation, applaudissements chaleureux | n | B2 | taṣfīq ḥārr | - | نَالَ الْمُغَنِّي تَصْفِيقًا حَارًّا. | Le chanteur a reçu des applaudissements chaleureux.
+9320 | arts | خَلْفَ الْكَوَالِيسِ | en coulisses | adv | B2 | khalfa l-kawālīs | - | يَعْمَلُ الْمُنَظِّمُونَ خَلْفَ الْكَوَالِيسِ. | Les organisateurs travaillent en coulisses.
+9323 | arts | دَبْلَجَةٌ | doublage | n | B2 | dablaja | - | تَمَّتْ دَبْلَجَةُ الْفِيلْمِ إِلَى الْعَرَبِيَّةِ. | Le film a été doublé en arabe.
+9330 | arts | مُمَثِّلٌ إِيمَائِيٌّ | mime | n | B2 | mumaththil īmāʾī | مُمَثِّلُونَ إِيمَائِيُّونَ | ضَحِكَ الْجُمْهُورُ عَلَى الْمُمَثِّلِ الْإِيمَائِيِّ. | Le public a ri du mime.
+9350 | arts | عَلَى خَشَبَةِ الْمَسْرَحِ | sur scène | adv | B2 | ʿalā khashabat al-masraḥ | - | وَقَفَ الْمُمَثِّلُ عَلَى خَشَبَةِ الْمَسْرَحِ. | L'acteur s'est tenu sur la scène.
+9353 | arts | مُضَخِّمُ صَوْتٍ | amplificateur | n | B2 | muḍakhkhim ṣawt | - | وَصَلَ الْعَازِفُ الْغِيتَارَ بِمُضَخِّمِ الصَّوْتِ. | Le musicien a branché la guitare à l'amplificateur.
+9367 | arts | إِيقَاعِيٌّ | rythmique, rythmé | adj | B2 | īqāʿī | إِيقَاعِيَّةٌ · إِيقَاعِيُّونَ | هٰذِهِ مُوسِيقَى إِيقَاعِيَّةٌ سَرِيعَةٌ. | C'est une musique rythmée et rapide.
+9370 | arts | عَزْفٌ مُنْفَرِدٌ | solo | n | B2 | ʿazf munfarid | - | أُعْجِبَ الْجُمْهُورُ بِالْعَزْفِ الْمُنْفَرِدِ. | Le public a admiré le solo.
+9395 | arts | شِعْرِيٌّ | poétique | adj | B2 | shiʿrī | شِعْرِيَّةٌ | لِلْقَصِيدَةِ جَمَالٌ شِعْرِيٌّ خَاصٌّ. | Le poème a une beauté poétique particulière.
+9326 | arts | دَوْرٌ ثَانَوِيٌّ | second rôle | n | B2 | dawr thānawī | أَدْوَارٌ ثَانَوِيَّةٌ | أَدَّى الْمُمَثِّلُ دَوْرًا ثَانَوِيًّا. | L'acteur a joué un second rôle.
+9290 | arts | فَنٌّ مُعَاصِرٌ | art contemporain | n | B2 | fann muʿāṣir | - | يَعْرِضُ الْمَعْرِضُ أَعْمَالَ الْفَنِّ الْمُعَاصِرِ. | L'exposition présente des œuvres d'art contemporain.
+9248 | arts | فَنٌّ تَجْرِيدِيٌّ | art abstrait | n | B2 | fann tajrīdī | - | لَا أَفْهَمُ الْفَنَّ التَّجْرِيدِيَّ بِسُهُولَةٍ. | Je ne comprends pas facilement l'art abstrait.
+9281 | arts | فَنٌّ إِسْلَامِيٌّ | art islamique | n | B2 | fann islāmī | - | يَجْمَعُ الْمَتْحَفُ تُحَفًا مِنَ الْفَنِّ الْإِسْلَامِيِّ. | Le musée rassemble des chefs-d'œuvre de l'art islamique.
++ | arts | عُودٌ | luth (oud) | n | B1 | ʿūd | عِيدَانٌ | يَعْزِفُ الْفَنَّانُ عَلَى الْعُودِ لَحْنًا حَزِينًا. | L'artiste joue un air triste au luth.
++ | arts | طَبْلٌ | tambour | n | B1 | ṭabl | طُبُولٌ | ضَرَبَ الْجُنْدِيُّ عَلَى الطَّبْلِ. | Le soldat a battu le tambour.
++ | arts | مِزْمَارٌ | pipeau, flûte de berger | n | B2 | mizmār | مَزَامِيرُ | يَنْفُخُ الرَّاعِي فِي الْمِزْمَارِ. | Le berger souffle dans le pipeau.
++ | arts | مُنْشِدٌ | chanteur de chants religieux | n | B2 | munshid | مُنْشِدُونَ | يُنْشِدُ الْمُنْشِدُ أُنْشُودَةً عَنْ رَمَضَانَ. | Le chanteur entonne un chant sur le Ramadan.
++ | arts | مُعَلَّقَاتٌ | Muʿallaqāt (grands poèmes préislamiques) | n | C1 | muʿallaqāt | - | حَفِظَ الطَّالِبُ أَبْيَاتًا مِنَ الْمُعَلَّقَاتِ. | L'étudiant a mémorisé des vers des Muʿallaqāt.
++ | arts | مَقَامَةٌ | maqāma (récit en prose rimée) | n | C1 | maqāma | مَقَامَاتٌ | كَتَبَ الْحَرِيرِيُّ مَقَامَاتٍ مَشْهُورَةً. | Al-Ḥarīrī a écrit des maqāmāt célèbres.
++ | arts | حَبْكَةٌ | intrigue, trame | n | B2 | ḥabka | - | حَبْكَةُ الْفِيلْمِ مُعَقَّدَةٌ. | L'intrigue du film est compliquée.
++ | arts | أَدَاءٌ | performance, interprétation | n | B2 | adāʾ | - | أَعْجَبَنِي أَدَاءُ الْمُمَثِّلِ فِي الْمَسْرَحِيَّةِ. | J'ai aimé le jeu de l'acteur dans la pièce.
++ | arts | شَاعِرَةٌ | poétesse | n | A2 | shāʿira | شَاعِرَاتٌ | الشَّاعِرَةُ تَقْرَأُ قَصِيدَةً جَدِيدَةً. | La poétesse lit un nouveau poème.
++ | arts | مُخْرِجَةٌ | réalisatrice, metteuse en scène | n | B1 | mukhrija | مُخْرِجَاتٌ | الْمُخْرِجَةُ تُوَجِّهُ الْمُمَثِّلِينَ. | La réalisatrice dirige les acteurs.
+13658 | liaison | بِشَكْلٍ نَقْدِيٍّ | de façon critique | adv | B2 | bi-shakl naqdī | - | قَرَأَ الطَّالِبُ النَّصَّ بِشَكْلٍ نَقْدِيٍّ. | L'étudiant a lu le texte de façon critique.
+13676 | liaison | أَبَدِيًّا | éternellement | adv | B2 | abadiyyā | - | سَيَبْقَى اسْمُهُ مَحْفُورًا فِي الذَّاكِرَةِ أَبَدِيًّا. | Son nom restera gravé éternellement dans la mémoire.
+13679 | liaison | بِشَكْلٍ غَيْرِ عَادِيٍّ | de façon extraordinaire, de façon inhabituelle | adv | B2 | bi-shakl ghayr ʿādī | - | كَانَ الطَّقْسُ دَافِئًا بِشَكْلٍ غَيْرِ عَادِيٍّ. | Le temps était d'une douceur inhabituelle.
+13686 | liaison | بِجُنُونٍ | frénétiquement, comme un fou | adv | B2 | bi-junūn | - | رَكَضَ الْأَوْلَادُ بِجُنُونٍ نَحْوَ الْبَابِ. | Les enfants ont couru frénétiquement vers la porte.
+13693 | liaison | بِشَكْلٍ هَائِلٍ | énormément, de façon colossale | adv | B2 | bi-shakl hāʾil | - | نَمَتِ الْمَدِينَةُ بِشَكْلٍ هَائِلٍ. | La ville a énormément grandi.
+13696 | liaison | بِشَكْلٍ غَيْرِ لَائِقٍ | de façon inconvenante | adv | B2 | bi-shakl ghayr lāʾiq | - | تَصَرَّفَ الضَّيْفُ بِشَكْلٍ غَيْرِ لَائِقٍ. | L'invité s'est comporté de façon inconvenante.
+13723 | liaison | إِلَى حَدٍّ مَعْقُولٍ | raisonnablement, dans une mesure raisonnable | adv | B2 | ilā ḥadd maʿqūl | - | الْأَسْعَارُ مُنَاسِبَةٌ إِلَى حَدٍّ مَعْقُولٍ. | Les prix sont acceptables, dans une mesure raisonnable.
+13728 | liaison | بِحِدَّةٍ | brusquement, sèchement | adv | B2 | bi-ḥidda | - | رَدَّ الْمُدِيرُ بِحِدَّةٍ عَلَى السُّؤَالِ. | Le directeur a répondu sèchement à la question.
+13740 | liaison | بِشَكْلٍ غَيْرِ مُرِيحٍ | de façon inconfortable | adv | B2 | bi-shakl ghayr murīḥ | - | جَلَسَ الْمُسَافِرُ بِشَكْلٍ غَيْرِ مُرِيحٍ. | Le voyageur s'est assis de façon inconfortable.
+13747 | liaison | بِشَكْلٍ ظَاهِرٍ | visiblement, de façon visible | adv | B2 | bi-shakl ẓāhir | - | كَانَ الطِّفْلُ حَزِينًا بِشَكْلٍ ظَاهِرٍ. | L'enfant était visiblement triste.
+13759 | liaison | بِشَكْلٍ فَظِيعٍ | horriblement, de façon affreuse | adv | B2 | bi-shakl faẓīʿ | - | تَأَذَّى الْعَامِلُ بِشَكْلٍ فَظِيعٍ فِي الْحَادِثِ. | L'ouvrier a été horriblement blessé dans l'accident.
+13754 | liaison | نُزُولًا | en descendant | adv | B2 | nuzūlā | - | مَشَيْنَا نُزُولًا نَحْوَ الْوَادِي. | Nous avons marché en descendant vers la vallée.
+13766 | liaison | صُعُودًا | en montant | adv | B2 | ṣuʿūdā | - | رَكَضَ الْعَدَّاءُ صُعُودًا نَحْوَ الْقِمَّةِ. | Le coureur a couru en montée vers le sommet.
+13777 | liaison | بِلَا تَفْسِيرٍ | sans explication, de façon inexplicable | adv | C1 | bi-lā tafsīr | - | اِخْتَفَى الْمِفْتَاحُ بِلَا تَفْسِيرٍ. | La clé a disparu sans explication.
+13783 | liaison | بِمَتَانَةٍ | solidement, avec robustesse | adv | C1 | bi-matāna | - | بُنِيَ الْجِسْرُ بِمَتَانَةٍ. | Le pont a été construit solidement.
+13804 | liaison | بِخُبْثٍ | avec malice, sournoisement | adv | C1 | bi-khubth | - | اِبْتَسَمَ الرَّجُلُ بِخُبْثٍ. | L'homme a souri avec malice.
+13742 | liaison | بِشَكْلٍ لَا لَبْسَ فِيهِ | sans équivoque, de façon non ambiguë | adv | C1 | bi-shakl lā labsa fīh | - | أَكَّدَ الْوَزِيرُ مَوْقِفَهُ بِشَكْلٍ لَا لَبْسَ فِيهِ. | Le ministre a confirmé sa position sans équivoque.
+13958 | liaison | فِيمَا عَدَا | à part, hormis | prep | B1 | fīmā ʿadā | - | أَحْضَرَ كُلَّ شَيْءٍ فِيمَا عَدَا الْخُبْزِ. | Il a tout apporté, sauf le pain.
+14011 | liaison | حَيْثُ إِنَّ | étant donné que, attendu que | conj | B2 | ḥaythu inna | - | حَيْثُ إِنَّ الْوَقْتَ ضَيِّقٌ، سَنَبْدَأُ الْآنَ. | Étant donné que le temps presse, nous commençons maintenant.
+14017 | liaison | لِهٰذَا الْغَرَضِ | dans ce but, à cet effet | expr | B2 | li-hādhā l-gharaḍ | - | بُنِيَتْ هٰذِهِ الْقَاعَةُ لِهٰذَا الْغَرَضِ. | Cette salle a été construite à cet effet.
+14018 | liaison | وَأَخِيرًا وَلَيْسَ آخِرًا | enfin, et non des moindres | expr | B2 | wa-akhīrā wa-laysa ākhirā | - | وَأَخِيرًا وَلَيْسَ آخِرًا، أَشْكُرُ أُسْرَتِي. | Enfin, et non des moindres, je remercie ma famille.
+13986 | liaison | زِدْ عَلَى ذٰلِكَ | qui plus est, ajoute à cela | expr | B2 | zid ʿalā dhālik | - | زِدْ عَلَى ذٰلِكَ أَنَّهُ كَرِيمٌ. | Qui plus est, il est généreux.
+11633 | travail | سُمْعَةٌ سَيِّئَةٌ | mauvaise réputation | n | C2 | sumʿa sayyiʾa | - | نَالَتِ الشَّرِكَةُ سُمْعَةً سَيِّئَةً. | L'entreprise s'est fait une mauvaise réputation.
+11701 | societe | مَأْزِقٌ | impasse, situation difficile | n | C1 | maʾziq | مَآزِقُ | وَقَعَتِ الشَّرِكَةُ فِي مَأْزِقٍ مَالِيٍّ. | L'entreprise est tombée dans une impasse financière.
+11769 | caractere | تَفَوُّقٌ | supériorité, excellence | n | C1 | tafawwuq | - | أَثْبَتَ الْفَرِيقُ تَفَوُّقَهُ عَلَى خَصْمِهِ. | L'équipe a prouvé sa supériorité sur son adversaire.
+11897 | caractere | تَطَفُّلٌ | indiscrétion, intrusion | n | C2 | taṭafful | - | أَزْعَجَنِي تَطَفُّلُ الْجَارِ عَلَى حَيَاتِي. | L'indiscrétion du voisin dans ma vie m'a dérangé.
+11692 | voyage | تَنَقُّلٌ | déplacement, mobilité | n | B2 | tanaqqul | - | يُسَهِّلُ الْقِطَارُ التَّنَقُّلَ بَيْنَ الْمُدُنِ. | Le train facilite les déplacements entre les villes.
+9253 | couleurs | رُخَامٌ | marbre | n | B2 | rukhām | - | بُنِيَ الْمَحْرَابُ مِنَ الرُّخَامِ الْأَبْيَضِ. | Le mihrab a été construit en marbre blanc.
+9628 | arts | عَازِفُ بُوقٍ | trompettiste | n | B1 | ʿāzif būq | عَازِفُو بُوقٍ | عَازِفُ بُوقٍ يَقِفُ فِي مُقَدِّمَةِ الْفِرْقَةِ. | Un trompettiste se tient à l'avant de l'orchestre.
+9608 | arts | لَيْلَةُ الْعَرْضِ الْأَوَّلِ | soir de la première | n | B1 | laylat al-ʿarḍ al-awwal | - | كَانَ الْمُمَثِّلُونَ قَلِقِينَ لَيْلَةَ الْعَرْضِ الْأَوَّلِ. | Les acteurs étaient inquiets le soir de la première.
+9619 | arts | تَطَوُّرٌ مُفَاجِئٌ | rebondissement | n | B1 | taṭawwur mufājiʾ | تَطَوُّرَاتٌ مُفَاجِئَةٌ | فِي الْقِصَّةِ تَطَوُّرٌ مُفَاجِئٌ فِي النِّهَايَةِ. | L'histoire a un rebondissement à la fin.
+9324 | arts | تَرْجَمَةٌ عَلَى الشَّاشَةِ | sous-titres | n | A2 | tarjama ʿalā sh-shāsha | - | أَقْرَأُ التَّرْجَمَةَ عَلَى الشَّاشَةِ أَثْنَاءَ الْفِيلْمِ. | Je lis les sous-titres pendant le film.
+9209 | maison | دَهَنَ | peindre (un mur), enduire | v | A2 | dahana | يَدْهَنُ · دَهْنٌ | دَهَنَ الْعَامِلُ الْجِدَارَ بِاللَّوْنِ الْأَبْيَضِ. | L'ouvrier a peint le mur en blanc.
+9347 | arts | اِسْتِرَاحَةٌ بَيْنَ الْفَصْلَيْنِ | entracte | n | B2 | istirāḥa bayna l-faṣlayn | - | شَرِبْنَا الْعَصِيرَ فِي الِاسْتِرَاحَةِ بَيْنَ الْفَصْلَيْنِ. | Nous avons bu du jus pendant l'entracte.
+9601 | arts | مُغَنٍّ رَئِيسِيٌّ | chanteur principal | n | B1 | mughannin raʾīsī | - | قَادَ الْمُغَنِّي الرَّئِيسِيُّ الْجَوْقَةَ. | Le chanteur principal a mené le chœur.
+9573 | arts | تَدْرِيبُ الْجَوْقَةِ | répétition de chorale | n | B1 | tadrīb al-jawqa | - | يَبْدَأُ تَدْرِيبُ الْجَوْقَةِ بَعْدَ الظُّهْرِ. | La répétition de la chorale commence l'après-midi.
+9264 | arts | تُحْفَةٌ فَنِّيَّةٌ | chef-d'œuvre, œuvre remarquable | n | B2 | tuḥfa fanniyya | تُحَفٌ فَنِّيَّةٌ | هٰذِهِ اللَّوْحَةُ تُحْفَةٌ فَنِّيَّةٌ نَادِرَةٌ. | Ce tableau est un chef-d'œuvre rare.
++ | arts | رَبَابَةٌ | rebab (instrument à cordes frottées) | n | B2 | rabāba | رَبَابَاتٌ | عَزَفَ الشَّيْخُ لَحْنًا عَلَى الرَّبَابَةِ. | Le vieil homme a joué un air au rebab.
++ | arts | مُوَشَّحٌ | muwashshaḥ (poème strophique andalou) | n | C1 | muwashshaḥ | مُوَشَّحَاتٌ | اِشْتَهَرَ الْأَنْدَلُسُ بِالْمُوَشَّحَاتِ. | L'Andalousie est célèbre pour ses muwashshaḥāt.
++ | arts | بَيْتُ شِعْرٍ | vers (d'un poème) | n | B1 | bayt shiʿr | أَبْيَاتُ شِعْرٍ | حَفِظْتُ بَيْتَ شِعْرٍ جَمِيلًا. | J'ai appris par cœur un beau vers.
++ | arts | بَحْرٌ شِعْرِيٌّ | mètre poétique | n | C1 | baḥr shiʿrī | بُحُورٌ شِعْرِيَّةٌ | لِلشِّعْرِ الْعَرَبِيِّ بُحُورٌ شِعْرِيَّةٌ كَثِيرَةٌ. | La poésie arabe a de nombreux mètres.
++ | arts | عَرُوضٌ | prosodie, science de la métrique | n | C2 | ʿarūḍ | - | دَرَسَ الطَّالِبُ عِلْمَ الْعَرُوضِ. | L'étudiant a étudié la science de la prosodie.
++ | arts | رِثَاءٌ | élégie, poème de deuil | n | C1 | rithāʾ | - | كَتَبَ الشَّاعِرُ قَصِيدَةَ رِثَاءٍ لِأُمِّهِ. | Le poète a écrit une élégie pour sa mère.
++ | arts | قِصَّةٌ قَصِيرَةٌ | nouvelle, conte court | n | B1 | qiṣṣa qaṣīra | قِصَصٌ قَصِيرَةٌ | قَرَأْتُ قِصَّةً قَصِيرَةً قَبْلَ النَّوْمِ. | J'ai lu une nouvelle avant de dormir.
++ | arts | خَطٌّ كُوفِيٌّ | écriture coufique | n | B2 | khaṭṭ kūfī | - | كُتِبَتْ هٰذِهِ الْآيَةُ بِالْخَطِّ الْكُوفِيِّ. | Ce verset a été écrit en écriture coufique.
++ | arts | تَذْهِيبٌ | dorure, enluminure à l'or | n | C2 | tadhhīb | - | يُزَيِّنُ التَّذْهِيبُ صَفَحَاتِ الْمُصْحَفِ الْقَدِيمِ. | La dorure orne les pages de l'ancien exemplaire du Coran.
++ | arts | عَرْضٌ مَسْرَحِيٌّ | représentation théâtrale | n | B1 | ʿarḍ masraḥī | عُرُوضٌ مَسْرَحِيَّةٌ | حَضَرْنَا عَرْضًا مَسْرَحِيًّا رَائِعًا. | Nous avons assisté à une magnifique représentation théâtrale.
++ | arts | نَصٌّ مَسْرَحِيٌّ | texte de théâtre | n | B2 | naṣṣ masraḥī | نُصُوصٌ مَسْرَحِيَّةٌ | حَفِظَ الْمُمَثِّلُ النَّصَّ الْمَسْرَحِيَّ. | L'acteur a appris le texte de la pièce.
++ | arts | سِتَارُ الْمَسْرَحِ | rideau de scène | n | B1 | sitār al-masraḥ | - | اِنْفَتَحَ سِتَارُ الْمَسْرَحِ وَبَدَأَ الْعَرْضُ. | Le rideau s'est ouvert et le spectacle a commencé.
++ | arts | مَسْرَحِيَّةٌ هَزْلِيَّةٌ | comédie (théâtre) | n | B1 | masraḥiyya hazliyya | مَسْرَحِيَّاتٌ هَزْلِيَّةٌ | ضَحِكْنَا كَثِيرًا فِي الْمَسْرَحِيَّةِ الْهَزْلِيَّةِ. | Nous avons beaucoup ri pendant la comédie.
++ | pensee | نُقْطَةُ تَحَوُّلٍ | tournant, moment décisif | n | B2 | nuqṭat taḥawwul | نِقَاطُ تَحَوُّلٍ | كَانَ ذٰلِكَ اللِّقَاءُ نُقْطَةَ تَحَوُّلٍ فِي حَيَاتِهِ. | Cette rencontre a été un tournant dans sa vie.
+11631 | pensee | وَاقِعَةٌ | fait, événement | n | A2 | wāqiʿa | وَقَائِعُ | رَوَى الشَّاهِدُ الْوَاقِعَةَ كَمَا حَدَثَتْ. | Le témoin a raconté le fait tel qu'il s'est produit.
+11664 | pensee | عَدَمُ الْيَقِينِ | incertitude | n | B1 | ʿadam al-yaqīn | - | يَعِيشُ النَّاسُ حَالَةَ عَدَمِ الْيَقِينِ. | Les gens vivent dans l'incertitude.
+11683 | nature | وَهَجٌ | ardeur, chaleur brûlante | n | B2 | wahaj | - | آذَانِي وَهَجُ الشَّمْسِ فِي الظَّهِيرَةِ. | L'ardeur du soleil m'a incommodé à midi.
+11726 | sciences | كَشْفٌ | détection, découverte | n | C1 | kashf | كُشُوفٌ | سَاعَدَ الْكَشْفُ الْمُبَكِّرُ عَلَى إِنْقَاذِ الْمَرِيضِ. | La détection précoce a aidé à sauver le malade.
+11747 | economie | تَعَطُّلٌ | arrêt, perturbation, panne | n | C1 | taʿaṭṭul | - | سَبَّبَ تَعَطُّلُ الْقِطَارَاتِ زِحَامًا كَبِيرًا. | L'arrêt des trains a provoqué une grande cohue.
+11789 | famille | مُزَاحٌ | plaisanterie, taquinerie | n | C1 | muzāḥ | - | يُحِبُّ جَدِّي الْمُزَاحَ مَعَ أَحْفَادِهِ. | Mon grand-père aime plaisanter avec ses petits-enfants.
+11827 | societe | اِصْطِفَافٌ | alignement, mise en rang | n | C1 | iṣṭifāf | - | يَبْدَأُ الْيَوْمُ بِاصْطِفَافِ الطُّلَّابِ فِي السَّاحَةِ. | La journée commence par la mise en rang des élèves dans la cour.
+11843 | ville | دِعَامَةٌ | étai, support, pilier | n | C1 | diʿāma | دَعَائِمُ | تَحْمِلُ الدَّعَائِمُ سَقْفَ الْمَسْجِدِ. | Les piliers soutiennent le toit de la mosquée.
+11847 | economie | خَتْمٌ | tampon, cachet | n | C1 | khatm | أَخْتَامٌ | وَضَعَ الْمُوَظَّفُ الْخَتْمَ عَلَى الْوَرَقَةِ. | L'employé a mis le tampon sur le document.
+11635 | pensee | لَعْنَةٌ | malédiction | n | B1 | laʿna | لَعَنَاتٌ | الظُّلْمُ لَعْنَةٌ تُصِيبُ صَاحِبَهُ. | L'injustice est une malédiction qui frappe son auteur.
+13898 | liaison | بِشَكْلٍ مُخِيفٍ | de façon effrayante, de façon inquiétante | adv | C1 | bi-shakl mukhīf | - | كَانَ الْمَكَانُ هَادِئًا بِشَكْلٍ مُخِيفٍ. | L'endroit était d'un calme effrayant.
+13666 | liaison | بِشَكْلٍ مُضَاعَفٍ | doublement, au double | adv | B2 | bi-shakl muḍāʿaf | - | زَادَ الطَّلَبُ بِشَكْلٍ مُضَاعَفٍ. | La demande a augmenté au double.
+13648 | liaison | بِلَا تَفْكِيرٍ | sans réfléchir, sans y penser | adv | B2 | bi-lā tafkīr | - | لَا تَثِقْ بِالنَّاسِ بِلَا تَفْكِيرٍ. | Ne fais pas confiance aux gens sans réfléchir.
+13757 | liaison | فِي أَعْلَى النَّهْرِ | en amont | adv | C1 | fī aʿlā n-nahr | - | تَقَعُ الْقَرْيَةُ فِي أَعْلَى النَّهْرِ. | Le village se situe en amont du fleuve.
+13972 | liaison | لَيْسَ فَقَطْ بَلْ أَيْضًا | non seulement... mais aussi | expr | B1 | laysa faqaṭ bal ayḍā | - | هُوَ لَيْسَ فَقَطْ ذَكِيًّا بَلْ أَيْضًا مُتَوَاضِعًا. | Il n'est pas seulement intelligent, il est aussi modeste.
++ | arts | عَازِفُ عُودٍ | joueur de luth | n | B1 | ʿāzif ʿūd | عَازِفُو عُودٍ | جَدِّي عَازِفُ عُودٍ مَعْرُوفٌ فِي قَرْيَتِنَا. | Mon grand-père est un joueur de luth connu dans notre village.
++ | arts | نَجْمَةُ سِينَمَا | star de cinéma (femme) | n | A2 | najmat sīnamā | نَجْمَاتُ سِينَمَا | رَأَيْنَا نَجْمَةَ سِينَمَا مَشْهُورَةً فِي الْمَهْرَجَانِ. | Nous avons vu une célèbre star de cinéma au festival.
++ | arts | عَمَلٌ أَدَبِيٌّ | œuvre littéraire | n | B2 | ʿamal adabī | أَعْمَالٌ أَدَبِيَّةٌ | تُرْجِمَ هٰذَا الْعَمَلُ الْأَدَبِيُّ إِلَى لُغَاتٍ كَثِيرَةٍ. | Cette œuvre littéraire a été traduite en de nombreuses langues.
++ | arts | جَائِزَةٌ أَدَبِيَّةٌ | prix littéraire | n | B2 | jāʾiza adabiyya | جَوَائِزُ أَدَبِيَّةٌ | نَالَ الرِّوَائِيُّ جَائِزَةً أَدَبِيَّةً كَبِيرَةً. | Le romancier a reçu un grand prix littéraire.
++ | arts | مَسْرَحِيٌّ | théâtral, de théâtre | adj | B1 | masraḥī | مَسْرَحِيَّةٌ · مَسْرَحِيُّونَ | يَدْرُسُ أَخِي الْفَنَّ الْمَسْرَحِيَّ فِي الْجَامِعَةِ. | Mon frère étudie l'art théâtral à l'université.
+13656 | liaison | فِي الْوَقْتِ الْمُنَاسِبِ | au bon moment, opportunément | adv | B2 | fī l-waqt al-munāsib | - | وَصَلَتْ سَيَّارَةُ الْإِسْعَافِ فِي الْوَقْتِ الْمُنَاسِبِ. | L'ambulance est arrivée au bon moment.
+13774 | liaison | بِرَاحَةِ بَالٍ | l'esprit tranquille, l'esprit en paix | adv | C1 | bi-rāḥat bāl | - | نَامَ الشَّيْخُ بِرَاحَةِ بَالٍ. | Le vieil homme s'est endormi l'esprit tranquille.
+13836 | liaison | عَلَى غَيْرِ هُدًى | au hasard, à l'aveuglette | adv | C2 | ʿalā ghayr hudā | - | سَارَ التَّائِهُ فِي الصَّحْرَاءِ عَلَى غَيْرِ هُدًى. | L'égaré a marché dans le désert à l'aveuglette.
+13889 | liaison | عَالِيًا | haut, en l'air | adv | C2 | ʿāliyā | - | رَفَعَ الْقَائِدُ الْعَلَمَ عَالِيًا. | Le chef a levé le drapeau bien haut.
+13703 | liaison | عَنْ عِلْمٍ | sciemment, en connaissance de cause | adv | C1 | ʿan ʿilm | - | فَعَلَ ذٰلِكَ عَنْ عِلْمٍ وَلَيْسَ عَنْ جَهْلٍ. | Il l'a fait sciemment et non par ignorance.
+13965 | liaison | أَيًّا كَانَ | quel qu'il soit, quoi que ce soit | expr | B1 | ayyā kāna | - | أَيًّا كَانَ الْجَوَابُ، قُلْ لِي الْحَقِيقَةَ. | Quelle que soit la réponse, dis-moi la vérité.
+14035 | liaison | مِنَ الشَّائِعِ أَنَّ | il est courant de penser que | expr | B2 | mina sh-shāʾiʿ anna | - | مِنَ الشَّائِعِ أَنَّ الْقَهْوَةَ تُنَشِّطُ الْجِسْمَ. | On pense couramment que le café stimule le corps.
+11773 | emotions | عَنَاءٌ | peine, tracas | n | B2 | ʿanāʾ | - | تَحَمَّلَ الْأَبُ عَنَاءَ السَّفَرِ مِنْ أَجْلِنَا. | Le père a supporté la peine du voyage pour nous.
+11834 | pensee | مَعْقُولِيَّةٌ | plausibilité, caractère raisonnable | n | C1 | maʿqūliyya | - | شَكَّ الْقَاضِي فِي مَعْقُولِيَّةِ الرِّوَايَةِ. | Le juge a douté de la plausibilité du récit.
+11840 | droit | حَائِزٌ | détenteur, titulaire | n | C1 | ḥāʾiz | حَائِزُونَ | الْحَائِزُ عَلَى الشَّهَادَةِ يَسْتَطِيعُ التَّقَدُّمَ لِلْوَظِيفَةِ. | Le titulaire du diplôme peut postuler à l'emploi.
+11950 | travail | أَعْمَالٌ تَحْضِيرِيَّةٌ | travaux préparatoires | n | C2 | aʿmāl taḥḍīriyya | - | بَدَأَتِ الْأَعْمَالُ التَّحْضِيرِيَّةُ لِلْمَعْرِضِ. | Les travaux préparatoires de l'exposition ont commencé.
+11960 | caractere | هُجُومٌ لَاذِعٌ | diatribe, attaque virulente | n | C2 | hujūm lādhiʿ | - | شَنَّ الْكَاتِبُ هُجُومًا لَاذِعًا عَلَى الْفَسَادِ. | L'écrivain a lancé une attaque virulente contre la corruption.
+12017 | pensee | تَشَابُكٌ | enchevêtrement, imbrication | n | C2 | tashābuk | - | يُعَقِّدُ تَشَابُكُ الْأَسْبَابِ فَهْمَ الْأَزْمَةِ. | L'enchevêtrement des causes complique la compréhension de la crise.
+12052 | emotions | بَشَاعَةٌ | horreur, monstruosité | n | C2 | bashāʿa | - | صُدِمَ النَّاسُ مِنْ بَشَاعَةِ الْجَرِيمَةِ. | Les gens ont été choqués par l'horreur du crime.
+9200 | arts | مُسَلْسَلٌ | série télévisée, feuilleton | n | A2 | musalsal | مُسَلْسَلَاتٌ | نُتَابِعُ مُسَلْسَلًا جَدِيدًا كُلَّ مَسَاءٍ. | Nous suivons une nouvelle série chaque soir.
+9344 | arts | آلَاتٌ نُحَاسِيَّةٌ | cuivres (instruments) | n | B1 | ālāt nuḥāsiyya | - | تَضُمُّ الْفِرْقَةُ آلَاتٍ نُحَاسِيَّةً وَأُخْرَى وَتَرِيَّةً. | L'orchestre comprend des cuivres et des cordes.
+9373 | arts | ثُلَاثِيٌّ | trio | n | B2 | thulāthī | ثُلَاثِيَّاتٌ | قَدَّمَ الثُّلَاثِيُّ مَقْطُوعَةً هَادِئَةً. | Le trio a présenté un morceau paisible.
+9394 | arts | كَاتِبُ أَغَانٍ | parolier, auteur de chansons | n | B2 | kātib aghān | كُتَّابُ أَغَانٍ | كَاتِبُ الْأَغَانِي يَجْلِسُ مَعَ الْمُلَحِّنِ. | Le parolier est assis avec le compositeur.
++ | arts | فَنَّانٌ | artiste | n | A2 | fannān | فَنَّانُونَ | الْفَنَّانُ يَرْسُمُ لَوْحَةً جَدِيدَةً. | L'artiste peint un nouveau tableau.
++ | arts | فَنَّانَةٌ | artiste (femme) | n | A2 | fannāna | فَنَّانَاتٌ | الْفَنَّانَةُ تَعْرِضُ أَعْمَالَهَا فِي الْمَتْحَفِ. | L'artiste expose ses œuvres au musée.
++ | arts | رَسَّامَةٌ | peintre, dessinatrice | n | A2 | rassāma | رَسَّامَاتٌ | أُخْتِي رَسَّامَةٌ مَوْهُوبَةٌ. | Ma sœur est une peintre douée.
++ | arts | كَاتِبَةٌ | écrivaine | n | A2 | kātiba | كَاتِبَاتٌ | الْكَاتِبَةُ تُوَقِّعُ كُتُبَهَا لِلْقُرَّاءِ. | L'écrivaine dédicace ses livres aux lecteurs.
++ | arts | عَازِفَةٌ | musicienne | n | A2 | ʿāzifa | عَازِفَاتٌ | الْعَازِفَةُ تَجْلِسُ أَمَامَ الْبِيَانُو. | La musicienne est assise devant le piano.
++ | arts | مُصَمِّمٌ | concepteur, graphiste | n | B1 | muṣammim | مُصَمِّمُونَ | الْمُصَمِّمُ يَرْسُمُ شِعَارًا لِلشَّرِكَةِ. | Le designer dessine un logo pour l'entreprise.
++ | arts | مُؤَلِّفَةٌ | auteure | n | B1 | muʾallifa | مُؤَلِّفَاتٌ | الْمُؤَلِّفَةُ تَكْتُبُ كِتَابًا عَنِ الْأَطْفَالِ. | L'auteure écrit un livre sur les enfants.
++ | arts | مَتْحَفُ فَنٍّ | musée d'art | n | B1 | matḥaf fann | مَتَاحِفُ فَنٍّ | زُرْنَا مَتْحَفَ فَنٍّ كَبِيرًا فِي الْعَاصِمَةِ. | Nous avons visité un grand musée d'art dans la capitale.

@@ -1,0 +1,375 @@
+12784 | adjectifs | مَفْقُودٌ | disparu, manquant | adj | A2 | mafqūd | مَفْقُودَةٌ · مَفْقُودُونَ | كَانَ الْكِتَابُ مَفْقُودًا مِنَ الْمَكْتَبَةِ. | Le livre manquait à la bibliothèque.
+12785 | sport | أُولِمْبِيٌّ | olympique | adj | A2 | ūlimbī | أُولِمْبِيَّةٌ · أُولِمْبِيُّونَ | يَحْلُمُ الْعَدَّاءُ بِالْفَوْزِ فِي الْأَلْعَابِ الْأُولِمْبِيَّةِ. | Le coureur rêve de gagner aux Jeux olympiques.
+12787 | adjectifs | لَا يُنْسَى | inoubliable | adj | A2 | lā yunsā | - | كَانَتْ رِحْلَتُنَا تَجْرِبَةً لَا تُنْسَى. | Notre voyage a été une expérience inoubliable.
+12791 | adjectifs | خَشَبِيٌّ | en bois | adj | A2 | khashabī | خَشَبِيَّةٌ | جَلَسَ الطِّفْلُ عَلَى كُرْسِيٍّ خَشَبِيٍّ. | L'enfant s'est assis sur une chaise en bois.
+13556 | couleurs | سَمَاوِيٌّ | bleu ciel, céleste | adj | A2 | samāwī | سَمَاوِيَّةٌ | لَبِسَتِ الْبِنْتُ ثَوْبًا سَمَاوِيَّ اللَّوْنِ. | La fille a mis une robe bleu ciel.
+12521 | couleurs | كُحْلِيٌّ | bleu marine | adj | B1 | kuḥlī | كُحْلِيَّةٌ | يَلْبَسُ أَبِي بَدْلَةً كُحْلِيَّةً. | Mon père porte un costume bleu marine.
+12531 | adjectifs | عَدِيمُ الْفَائِدَةِ | inutile, sans utilité | adj | B1 | ʿadīm al-fāʾida | - | هٰذَا الْجِهَازُ الْقَدِيمُ عَدِيمُ الْفَائِدَةِ. | Ce vieil appareil est inutile.
+12536 | adjectifs | غَيْرُ مَأْلُوفٍ | inhabituel, inaccoutumé | adj | B1 | ghayr maʾlūf | - | سَمِعْنَا صَوْتًا غَيْرَ مَأْلُوفٍ فِي اللَّيْلِ. | Nous avons entendu un bruit inhabituel dans la nuit.
+12538 | adjectifs | بَعِيدُ الِاحْتِمَالِ | peu probable, improbable | adj | B1 | baʿīd al-iḥtimāl | - | نَجَاحُ هٰذَا الْمَشْرُوعِ بَعِيدُ الِاحْتِمَالِ. | La réussite de ce projet est peu probable.
+12543 | adjectifs | اِحْتِيَاطِيٌّ | de réserve, de rechange | adj | B1 | iḥtiyāṭī | اِحْتِيَاطِيَّةٌ | أَحْتَفِظُ بِمِفْتَاحٍ اِحْتِيَاطِيٍّ فِي الْخِزَانَةِ. | Je garde une clé de rechange dans l'armoire.
+12548 | adjectifs | عِمْلَاقٌ | géant, gigantesque | adj | B1 | ʿimlāq | عِمْلَاقَةٌ · عَمَالِقَةٌ | رَأَيْنَا حُوتًا عِمْلَاقًا فِي الْبَحْرِ. | Nous avons vu une baleine géante dans la mer.
+12556 | adjectifs | لَزِجٌ | visqueux, collant | adj | B1 | lazij | لَزِجَةٌ · لَزِجُونَ | الْعَسَلُ لَزِجٌ وَيَلْتَصِقُ بِالْأَصَابِعِ. | Le miel est collant et adhère aux doigts.
+12559 | adjectifs | تَالِفٌ | endommagé, abîmé | adj | B1 | tālif | تَالِفَةٌ · تَالِفُونَ | وَصَلَ الطَّرْدُ تَالِفًا. | Le colis est arrivé abîmé.
+12561 | adjectifs | غَيْرُ مُرِيحٍ | inconfortable | adj | B1 | ghayr murīḥ | - | هٰذَا الْكُرْسِيُّ الْقَدِيمُ غَيْرُ مُرِيحٍ. | Cette vieille chaise est inconfortable.
+12562 | adjectifs | كَرِيهٌ | désagréable, repoussant | adj | B1 | karīh | كَرِيهَةٌ | فِي الْغُرْفَةِ رَائِحَةٌ كَرِيهَةٌ. | Il y a une odeur désagréable dans la pièce.
+12587 | adjectifs | مُقَزِّزٌ | dégoûtant, répugnant | adj | B2 | muqazziz | مُقَزِّزَةٌ · مُقَزِّزُونَ | مَنْظَرُ الطَّعَامِ الْفَاسِدِ مُقَزِّزٌ. | La vue de la nourriture avariée est répugnante.
+12567 | adjectifs | سَيِّئُ الْحَظِّ | malchanceux | adj | B1 | sayyiʾ al-ḥaẓẓ | - | كَانَ الْمُسَافِرُ سَيِّئَ الْحَظِّ فَفَاتَتْهُ الطَّائِرَةُ. | Le voyageur était malchanceux : il a raté son avion.
+12598 | sante | غَيْرُ صِحِّيٍّ | malsain, mauvais pour la santé | adj | B1 | ghayr ṣiḥḥī | - | الْأَكْلُ الْكَثِيرُ بَيْنَ الْوَجَبَاتِ غَيْرُ صِحِّيٍّ. | Manger beaucoup entre les repas est mauvais pour la santé.
+12612 | adjectifs | مَقْلُوبٌ | à l'envers, renversé | adj | B1 | maqlūb | مَقْلُوبَةٌ · مَقْلُوبُونَ | عَلَّقَ الصُّورَةَ مَقْلُوبَةً بِالْخَطَأِ. | Il a accroché la photo à l'envers par erreur.
+12618 | adjectifs | مَرْكَزِيٌّ | central | adj | B1 | markazī | مَرْكَزِيَّةٌ | تَقَعُ الْمَحَطَّةُ الْمَرْكَزِيَّةُ وَسَطَ الْمَدِينَةِ. | La gare centrale se trouve au milieu de la ville.
+12640 | liaison | بِهُدُوءٍ | doucement, calmement | adv | B1 | bi-hudūʾ | - | تَكَلَّمَتِ الْمُعَلِّمَةُ بِهُدُوءٍ. | L'enseignante a parlé calmement.
+12641 | liaison | بِلُطْفٍ | avec douceur, gentiment | adv | B1 | bi-luṭf | - | عَامَلَتِ الْمُمَرِّضَةُ الْمَرِيضَ بِلُطْفٍ. | L'infirmière a traité le malade avec douceur.
+12643 | liaison | بِغَضَبٍ | avec colère | adv | B1 | bi-ghaḍab | - | أَغْلَقَ الرَّجُلُ الْبَابَ بِغَضَبٍ. | L'homme a fermé la porte avec colère.
+12645 | liaison | بِفَظَاظَةٍ | avec rudesse, grossièrement | adv | B1 | bi-faẓāẓa | - | كَلَّمَ الْبَائِعُ الزَّبُونَ بِفَظَاظَةٍ. | Le vendeur a parlé au client avec rudesse.
+12647 | liaison | بِفَخْرٍ | avec fierté, fièrement | adv | B1 | bi-fakhr | - | تَحَدَّثَ الْأَبُ بِفَخْرٍ عَنِ اِبْنِهِ. | Le père a parlé fièrement de son fils.
+12648 | liaison | بِعَصَبِيَّةٍ | nerveusement | adv | B1 | bi-ʿaṣabiyya | - | اِنْتَظَرَ الطَّالِبُ النَّتِيجَةَ بِعَصَبِيَّةٍ. | L'étudiant a attendu le résultat nerveusement.
+12649 | liaison | بِصَبْرٍ | patiemment, avec patience | adv | B1 | bi-ṣabr | - | اِنْتَظَرَ الْمَرِيضُ دَوْرَهُ بِصَبْرٍ. | Le malade a attendu son tour avec patience.
+12650 | liaison | بِجِدِّيَّةٍ | sérieusement, avec sérieux | adv | B1 | bi-jiddiyya | - | يَدْرُسُ الطَّالِبُ بِجِدِّيَّةٍ قَبْلَ الِامْتِحَانِ. | L'étudiant travaille sérieusement avant l'examen.
+12651 | liaison | بِبَسَاطَةٍ | simplement, avec simplicité | adv | B1 | bi-basāṭa | - | شَرَحَ الْأُسْتَاذُ الدَّرْسَ بِبَسَاطَةٍ. | Le professeur a expliqué la leçon simplement.
+12653 | liaison | بِانْتِظَامٍ | régulièrement | adv | B1 | bi-ntiẓām | - | أُمَارِسُ الرِّيَاضَةَ بِانْتِظَامٍ. | Je fais du sport régulièrement.
+12669 | liaison | عَلَى أَكْمَلِ وَجْهٍ | parfaitement, au mieux | adv | B1 | ʿalā akmal wajh | - | أَدَّى الْعَامِلُ عَمَلَهُ عَلَى أَكْمَلِ وَجْهٍ. | L'ouvrier a accompli son travail parfaitement.
+12703 | liaison | بِالصُّدْفَةِ | par hasard, accidentellement | adv | B1 | bi-ṣ-ṣudfa | - | الْتَقَيْتُ بِصَدِيقِي الْقَدِيمِ بِالصُّدْفَةِ. | J'ai rencontré mon vieil ami par hasard.
+12704 | liaison | عَشْوَائِيًّا | au hasard | adv | B2 | ʿashwāʾiyyā | - | اِخْتَارَ الْمُعَلِّمُ تِلْمِيذًا عَشْوَائِيًّا. | L'enseignant a choisi un élève au hasard.
+12613 | liaison | إِلَى الْوَرَاءِ | en arrière, vers l'arrière | adv | B1 | ilā l-warāʾ | - | اِبْتَعَدَ الْوَلَدُ خُطْوَةً إِلَى الْوَرَاءِ. | L'enfant a reculé d'un pas.
+12614 | liaison | إِلَى الْأَمَامِ | en avant, vers l'avant | adv | B1 | ilā l-amām | - | تَقَدَّمَ الْجُنْدِيُّ خُطْوَةً إِلَى الْأَمَامِ. | Le soldat a avancé d'un pas.
+12733 | adjectifs | مُثِيرٌ لِلْإِعْجَابِ | impressionnant, admirable | adj | B1 | muthīr lil-iʿjāb | - | أَدَاؤُهُ فِي الْمُبَارَاةِ مُثِيرٌ لِلْإِعْجَابِ. | Sa performance pendant le match est impressionnante.
+12765 | adjectifs | مَحْمُولٌ | portable, portatif | adj | B1 | maḥmūl | مَحْمُولَةٌ | أَكْتُبُ عَلَى حَاسُوبٍ مَحْمُولٍ. | J'écris sur un ordinateur portable.
+12774 | couleurs | مُثَلَّثُ الشَّكْلِ | triangulaire | adj | B1 | muthallath ash-shakl | - | لِلسَّفِينَةِ شِرَاعٌ مُثَلَّثُ الشَّكْلِ. | Le bateau a une voile triangulaire.
+12788 | adjectifs | غَيْرُ مُهِمٍّ | sans importance, peu important | adj | B1 | ghayr muhimm | - | هٰذَا الْأَمْرُ غَيْرُ مُهِمٍّ عِنْدِي. | Cette affaire n'a pas d'importance pour moi.
+12792 | adjectifs | سَهْلُ الْوُصُولِ | accessible, facile d'accès | adj | B1 | sahl al-wuṣūl | - | الْفُنْدُقُ سَهْلُ الْوُصُولِ مِنَ الْمَحَطَّةِ. | L'hôtel est facile d'accès depuis la gare.
+12797 | emotions | مُحْبِطٌ | décourageant, déprimant | adj | B1 | muḥbiṭ | مُحْبِطَةٌ · مُحْبِطُونَ | كَانَتِ النَّتِيجَةُ مُحْبِطَةً لِلْفَرِيقِ. | Le résultat était décourageant pour l'équipe.
+12798 | adjectifs | مُدَمِّرٌ | destructeur, dévastateur | adj | B1 | mudammir | مُدَمِّرَةٌ · مُدَمِّرُونَ | كَانَ الزِّلْزَالُ مُدَمِّرًا لِلْقَرْيَةِ. | Le séisme a été dévastateur pour le village.
+12807 | adjectifs | مُعَلَّقٌ | suspendu, accroché | adj | B1 | muʿallaq | مُعَلَّقَةٌ · مُعَلَّقُونَ | الْمِعْطَفُ مُعَلَّقٌ عَلَى الْبَابِ. | Le manteau est accroché à la porte.
+12809 | adjectifs | غَيْرُ مُبَاشِرٍ | indirect | adj | B1 | ghayr mubāshir | - | هٰذَا سَبَبٌ غَيْرُ مُبَاشِرٍ لِلْمُشْكِلَةِ. | C'est une cause indirecte du problème.
+12810 | liaison | مَدَى الْحَيَاةِ | à vie, toute la vie | adv | B1 | madā al-ḥayā | - | سَأَذْكُرُ هٰذَا الْيَوْمَ مَدَى الْحَيَاةِ. | Je me souviendrai de ce jour toute ma vie.
+12811 | adjectifs | سِحْرِيٌّ | magique | adj | B1 | siḥrī | سِحْرِيَّةٌ | لِلسَّاحِرِ عَصًا سِحْرِيَّةٌ. | Le magicien a une baguette magique.
+12814 | adjectifs | مُسِيءٌ | offensant, injurieux | adj | B1 | musīʾ | مُسِيئَةٌ · مُسِيئُونَ | كَانَتْ كَلِمَاتُهُ مُسِيئَةً لِلْجَمِيعِ. | Ses paroles étaient offensantes pour tous.
+12815 | adjectifs | بِدَائِيٌّ | primitif, rudimentaire | adj | B1 | bidāʾī | بِدَائِيَّةٌ | صَنَعَ الْإِنْسَانُ الْقَدِيمُ أَدَوَاتٍ بِدَائِيَّةً. | L'homme ancien a fabriqué des outils primitifs.
+12816 | adjectifs | سَخِيفٌ | ridicule, absurde | adj | B1 | sakhīf | سَخِيفَةٌ · سُخَفَاءُ | كَانَ اِقْتِرَاحُهُ سَخِيفًا فَلَمْ يَقْبَلْهُ أَحَدٌ. | Sa proposition était ridicule et personne ne l'a acceptée.
+12817 | adjectifs | صَادِمٌ | choquant, bouleversant | adj | B1 | ṣādim | صَادِمَةٌ · صَادِمُونَ | كَانَ الْخَبَرُ صَادِمًا لِلْعَائِلَةِ. | La nouvelle était choquante pour la famille.
+12823 | adjectifs | عَالِقٌ | coincé, bloqué | adj | B1 | ʿāliq | عَالِقَةٌ · عَالِقُونَ | بَقِيَتِ السَّيَّارَةُ عَالِقَةً فِي الطِّينِ. | La voiture est restée coincée dans la boue.
+12826 | adjectifs | مُهَدِّدٌ | menaçant | adj | B1 | muhaddid | مُهَدِّدَةٌ · مُهَدِّدُونَ | كَانَ صَوْتُهُ مُهَدِّدًا. | Sa voix était menaçante.
+12829 | adjectifs | مَأْسَاوِيٌّ | tragique | adj | B1 | maʾsāwī | مَأْسَاوِيَّةٌ | اِنْتَهَتِ الْقِصَّةُ نِهَايَةً مَأْسَاوِيَّةً. | L'histoire s'est terminée de façon tragique.
+12832 | adjectifs | غَيْرُ مُتَوَقَّعٍ | inattendu | adj | B1 | ghayr mutawaqqaʿ | - | جَاءَنَا ضَيْفٌ غَيْرُ مُتَوَقَّعٍ. | Un invité inattendu est venu chez nous.
+12808 | adjectifs | غَيْرُ لَائِقٍ | inconvenant, inapproprié | adj | B2 | ghayr lāʾiq | - | هٰذَا التَّصَرُّفُ غَيْرُ لَائِقٍ. | Cette conduite est inconvenante.
+12839 | adjectifs | غَيْرُ مَرْغُوبٍ فِيهِ | indésirable, non désiré | adj | B1 | ghayr marghūb fīh | - | كَانَ الضَّيْفُ غَيْرَ مَرْغُوبٍ فِيهِ. | L'invité n'était pas le bienvenu.
+12841 | adjectifs | جَدِيرٌ | digne de, qui mérite | adj | B1 | jadīr | جَدِيرَةٌ · جَدِيرُونَ | هٰذَا الْكِتَابُ جَدِيرٌ بِالْقِرَاءَةِ. | Ce livre mérite d'être lu.
+12972 | adjectifs | مَصْنُوعٌ يَدَوِيًّا | fait main | adj | B1 | maṣnūʿ yadawiyyā | - | هٰذِهِ السَّجَّادَةُ مَصْنُوعَةٌ يَدَوِيًّا. | Ce tapis est fait main.
+13527 | adjectifs | سَهْلُ الِاسْتِخْدَامِ | facile à utiliser, convivial | adj | B1 | sahl al-istikhdām | - | هٰذَا التَّطْبِيقُ سَهْلُ الِاسْتِخْدَامِ. | Cette application est facile à utiliser.
+13528 | adjectifs | مُلَائِمٌ لِلْأَطْفَالِ | adapté aux enfants | adj | B1 | mulāʾim lil-aṭfāl | - | هٰذَا الْمَطْعَمُ مُلَائِمٌ لِلْأَطْفَالِ. | Ce restaurant convient aux enfants.
+13539 | adjectifs | ذَائِعُ الصِّيتِ | réputé, très célèbre | adj | B1 | dhāʾiʿ aṣ-ṣīt | - | هُوَ طَبِيبٌ ذَائِعُ الصِّيتِ. | C'est un médecin très réputé.
+13542 | adjectifs | عَالِي الْجَوْدَةِ | de haute qualité | adj | B1 | ʿālī al-jawda | - | نَبِيعُ أَقْمِشَةً عَالِيَةَ الْجَوْدَةِ. | Nous vendons des tissus de haute qualité.
+13557 | couleurs | زَيْتُونِيٌّ | vert olive | adj | B1 | zaytūnī | زَيْتُونِيَّةٌ | لَبِسَ الْجُنْدِيُّ بَدْلَةً زَيْتُونِيَّةً. | Le soldat a revêtu une tenue vert olive.
+13568 | couleurs | مُتَعَدِّدُ الْأَلْوَانِ | multicolore | adj | B1 | mutaʿaddid al-alwān | - | لِلْبَبَّغَاءِ رِيشٌ مُتَعَدِّدُ الْأَلْوَانِ. | Le perroquet a un plumage multicolore.
+12520 | couleurs | فَيْرُوزِيٌّ | turquoise | adj | B2 | fayrūzī | فَيْرُوزِيَّةٌ | الْبَحْرُ فَيْرُوزِيُّ اللَّوْنِ. | La mer est turquoise.
+12542 | adjectifs | أَوَّلِيٌّ | initial, préliminaire | adj | B2 | awwalī | أَوَّلِيَّةٌ | نَشَرَتِ اللَّجْنَةُ النَّتَائِجَ الْأَوَّلِيَّةَ لِلِانْتِخَابَاتِ. | La commission a publié les résultats préliminaires des élections.
+12545 | adjectifs | وَجِيزٌ | bref, concis | adj | B2 | wajīz | وَجِيزَةٌ | أَلْقَى الْمُدِيرُ كَلِمَةً وَجِيزَةً. | Le directeur a prononcé quelques mots brefs.
+12546 | adjectifs | لَا يَنْتَهِي | interminable, sans fin | adj | B2 | lā yantahī | - | اِنْتَظَرْنَا فِي طَابُورٍ لَا يَنْتَهِي. | Nous avons attendu dans une file interminable.
+12549 | adjectifs | مُصَغَّرٌ | miniature, réduit | adj | B2 | muṣaghghar | مُصَغَّرَةٌ | اِشْتَرَى الْوَلَدُ نَمُوذَجًا مُصَغَّرًا لِلسَّيَّارَةِ. | Le garçon a acheté un modèle réduit de voiture.
+12551 | couleurs | بَيْضَاوِيٌّ | ovale, elliptique | adj | B2 | bayḍāwī | بَيْضَاوِيَّةٌ | لِلطَّاوِلَةِ شَكْلٌ بَيْضَاوِيٌّ. | La table a une forme ovale.
+12552 | couleurs | مُدَبَّبٌ | pointu, taillé en pointe | adj | B2 | mudabbab | مُدَبَّبَةٌ | رَأْسُ الْقَلَمِ مُدَبَّبٌ. | Le bout du crayon est pointu.
+12553 | couleurs | مُجَوَّفٌ | creux, évidé | adj | B2 | mujawwaf | مُجَوَّفَةٌ | جِذْعُ الشَّجَرَةِ مُجَوَّفٌ. | Le tronc de l'arbre est creux.
+12563 | adjectifs | وَجِيهٌ | pertinent, valable | adj | B2 | wajīh | وَجِيهَةٌ | طَرَحَ الطَّالِبُ سُؤَالًا وَجِيهًا. | L'étudiant a posé une question pertinente.
+12573 | adjectifs | غَيْرُ وَاضِحٍ | peu clair, indistinct | adj | B2 | ghayr wāḍiḥ | - | كَانَ الْخَطُّ فِي الْوَرَقَةِ غَيْرَ وَاضِحٍ. | L'écriture sur la feuille n'était pas claire.
+12575 | adjectifs | تَدْرِيجِيٌّ | progressif, graduel | adj | B2 | tadrījī | تَدْرِيجِيَّةٌ | نَلْحَظُ تَحَسُّنًا تَدْرِيجِيًّا فِي الْحَالَةِ. | Nous constatons une amélioration progressive de l'état.
+12786 | societe | تَقَدُّمِيٌّ | progressiste | adj | B2 | taqaddumī | تَقَدُّمِيَّةٌ · تَقَدُّمِيُّونَ | هُوَ مُفَكِّرٌ تَقَدُّمِيٌّ. | C'est un penseur progressiste.
+12581 | adjectifs | تَقْرِيبِيٌّ | approximatif | adj | B2 | taqrībī | تَقْرِيبِيَّةٌ | هٰذَا عَدَدٌ تَقْرِيبِيٌّ فَقَطْ. | Ce n'est qu'un nombre approximatif.
+12584 | adjectifs | مَثْنِيٌّ | plié, courbé | adj | B2 | mathnī | مَثْنِيَّةٌ | كَانَتِ الْوَرَقَةُ مَثْنِيَّةً. | La feuille était pliée.
+12583 | adjectifs | مُعْوَجٌّ | tordu, de travers | adj | C1 | muʿwajj | مُعْوَجَّةٌ | كَتَبَ الْوَلَدُ سَطْرًا مُعْوَجًّا. | Le garçon a écrit une ligne de travers.
+12932 | nature | مُتَعَرِّجٌ | sinueux, en zigzag | adj | B2 | mutaʿarrij | مُتَعَرِّجَةٌ | سِرْنَا فِي طَرِيقٍ جَبَلِيٍّ مُتَعَرِّجٍ. | Nous avons marché sur un chemin de montagne sinueux.
+12585 | nature | شَدِيدُ الِانْحِدَارِ | raide, escarpé | adj | B2 | shadīd al-inḥidār | - | الطَّرِيقُ إِلَى الْقِمَّةِ شَدِيدُ الِانْحِدَارِ. | Le chemin vers le sommet est très raide.
+12591 | adjectifs | غَافِلٌ | inattentif, inconscient de | adj | B2 | ghāfil | غَافِلَةٌ · غَافِلُونَ | كَانَ غَافِلًا عَنِ الْخَطَرِ. | Il n'avait pas conscience du danger.
+12592 | sante | فَاقِدُ الْوَعْيِ | inconscient, évanoui | adj | B2 | fāqid al-waʿy | - | وَجَدُوا الْمُصَابَ فَاقِدَ الْوَعْيِ. | Ils ont trouvé le blessé inconscient.
+12593 | adjectifs | غَيْرُ رَاغِبٍ | peu disposé, réticent | adj | B2 | ghayr rāghib | - | كَانَ غَيْرَ رَاغِبٍ فِي الْكَلَامِ. | Il n'avait pas envie de parler.
+12594 | adjectifs | مَشْكُوكٌ فِيهِ | douteux | adj | B2 | mashkūk fīh | - | هٰذَا الْخَبَرُ مَشْكُوكٌ فِيهِ. | Cette nouvelle est douteuse.
+12599 | sante | مُحْتَضِرٌ | mourant, agonisant | adj | B2 | muḥtaḍir | مُحْتَضِرَةٌ · مُحْتَضِرُونَ | زَارَ الْأَبْنَاءُ أَبَاهُمُ الْمُحْتَضِرَ. | Les enfants ont rendu visite à leur père mourant.
+12607 | adjectifs | مُمَاثِلٌ | analogue, équivalent | adj | B2 | mumāthil | مُمَاثِلَةٌ · مُمَاثِلُونَ | هٰذِهِ النُّسْخَةُ مُمَاثِلَةٌ لِلْأَصْلِ. | Cette copie est analogue à l'original.
+12608 | adjectifs | عَكْسِيٌّ | inverse, contraire | adj | B2 | ʿaksī | عَكْسِيَّةٌ | سَارَتِ السَّيَّارَةُ فِي الِاتِّجَاهِ الْعَكْسِيِّ. | La voiture a roulé dans le sens inverse.
+12610 | couleurs | أُفُقِيٌّ | horizontal | adj | B2 | ufuqī | أُفُقِيَّةٌ | رَسَمَ الْمُعَلِّمُ خَطًّا أُفُقِيًّا عَلَى السَّبُّورَةِ. | L'enseignant a tracé une ligne horizontale au tableau.
+12615 | adjectifs | جَانِبِيٌّ | latéral, de côté | adj | B2 | jānibī | جَانِبِيَّةٌ | دَخَلْتُ مِنَ الْبَابِ الْجَانِبِيِّ. | Je suis entré par la porte latérale.
+12623 | adjectifs | غَيْرُ مُكْتَمِلٍ | inachevé, incomplet | adj | B2 | ghayr muktamil | - | لَا يَزَالُ الْبِنَاءُ غَيْرَ مُكْتَمِلٍ. | Le bâtiment n'est toujours pas achevé.
+12627 | adjectifs | ثَانَوِيٌّ | secondaire | adj | B2 | thānawī | ثَانَوِيَّةٌ | هٰذَا عَامِلٌ ثَانَوِيٌّ فِي الْمَسْأَلَةِ. | C'est un facteur secondaire dans cette question.
+12631 | adjectifs | اِسْتِثْنَائِيٌّ | exceptionnel | adj | B2 | istithnāʾī | اِسْتِثْنَائِيَّةٌ | حَقَّقَ الطَّالِبُ نَتِيجَةً اِسْتِثْنَائِيَّةً. | L'étudiant a obtenu un résultat exceptionnel.
+12632 | adjectifs | خَارِقٌ لِلْعَادَةِ | extraordinaire, hors du commun | adj | B2 | khāriq lil-ʿāda | - | لِهٰذَا الْوَلَدِ ذَكَاءٌ خَارِقٌ لِلْعَادَةِ. | Ce garçon a une intelligence hors du commun.
+12725 | caractere | مُنْتَبِهٌ | attentif, vigilant | adj | B2 | muntabih | مُنْتَبِهَةٌ · مُنْتَبِهُونَ | التِّلْمِيذُ مُنْتَبِهٌ فِي الْفَصْلِ. | L'élève est attentif en classe.
+12735 | adjectifs | حَتْمِيٌّ | inévitable, fatal | adj | B2 | ḥatmī | حَتْمِيَّةٌ | أَصْبَحَ الْخِلَافُ بَيْنَهُمَا حَتْمِيًّا. | Le conflit entre eux est devenu inévitable.
+12749 | vetements | مُجَعَّدٌ | froissé, plissé | adj | B2 | mujaʿʿad | مُجَعَّدَةٌ | لَبِسَ قَمِيصًا مُجَعَّدًا. | Il a mis une chemise froissée.
+12750 | nature | وَعْرٌ | accidenté, rude | adj | B2 | waʿr | وَعْرَةٌ | كَانَ الطَّرِيقُ إِلَى الْقَرْيَةِ وَعْرًا. | Le chemin du village était accidenté.
+12752 | vetements | حَرِيرِيٌّ | soyeux, de soie | adj | B2 | ḥarīrī | حَرِيرِيَّةٌ | لَبِسَتِ الْعَرُوسُ ثَوْبًا حَرِيرِيًّا. | La mariée a porté une robe de soie.
+12756 | adjectifs | نَتِنٌ | puant, fétide | adj | B2 | natin | نَتِنَةٌ | خَرَجَتْ مِنَ الْقُمَامَةِ رَائِحَةٌ نَتِنَةٌ. | Une odeur fétide sortait des ordures.
+12766 | adjectifs | ذُو دَلَالَةٍ | significatif, révélateur | adj | B2 | dhū dalāla | - | هٰذَا الرَّقْمُ ذُو دَلَالَةٍ كَبِيرَةٍ. | Ce chiffre est très significatif.
+12794 | adjectifs | مُتَوَاصِلٌ | continuel, ininterrompu | adj | B2 | mutawāṣil | مُتَوَاصِلَةٌ | أَمْطَرَتِ السَّمَاءُ مَطَرًا مُتَوَاصِلًا. | La pluie est tombée sans arrêt.
+12801 | adjectifs | هَابِطٌ | descendant, en baisse | adj | B2 | hābiṭ | هَابِطَةٌ | تَسِيرُ الْأَسْعَارُ فِي اِتِّجَاهٍ هَابِطٍ. | Les prix sont orientés à la baisse.
+12840 | adjectifs | صَاعِدٌ | ascendant, montant | adj | B2 | ṣāʿid | صَاعِدَةٌ | يَسِيرُ الِاقْتِصَادُ فِي اِتِّجَاهٍ صَاعِدٍ. | L'économie suit une pente ascendante.
+12804 | adjectifs | مُوَاتٍ | favorable, propice | adj | B2 | muwāt | مُوَاتِيَةٌ | كَانَ الطَّقْسُ مُوَاتِيًا لِلرِّحْلَةِ. | Le temps était propice à l'excursion.
+12819 | adjectifs | لَوْلَبِيٌّ | en spirale, hélicoïdal | adj | B2 | lawlabī | لَوْلَبِيَّةٌ | صَعِدْنَا سُلَّمًا لَوْلَبِيًّا إِلَى الْمَنَارَةِ. | Nous avons monté un escalier en colimaçon jusqu'au minaret.
+12820 | adjectifs | اِسْتِرَاتِيجِيٌّ | stratégique | adj | B2 | istirātījī | اِسْتِرَاتِيجِيَّةٌ | تَقَعُ الْمَدِينَةُ فِي مَوْقِعٍ اِسْتِرَاتِيجِيٍّ. | La ville est située à un emplacement stratégique.
+12825 | adjectifs | مَنْهَجِيٌّ | méthodique, systématique | adj | B2 | manhajī | مَنْهَجِيَّةٌ | يَعْمَلُ الْبَاحِثُ بِطَرِيقَةٍ مَنْهَجِيَّةٍ. | Le chercheur travaille de façon méthodique.
+12834 | adjectifs | غَيْرُ مَسْبُوقٍ | sans précédent, inouï | adj | B2 | ghayr masbūq | - | حَقَّقَ الْفَرِيقُ نَجَاحًا غَيْرَ مَسْبُوقٍ. | L'équipe a connu un succès sans précédent.
+12944 | adjectifs | غَيْرُ ذِي صِلَةٍ | sans rapport, hors de propos | adj | B2 | ghayr dhī ṣila | - | سُؤَالُهُ غَيْرُ ذِي صِلَةٍ بِالْمَوْضُوعِ. | Sa question n'a aucun rapport avec le sujet.
+12843 | adjectifs | قَابِلٌ لِلتَّحْقِيقِ | réalisable | adj | B2 | qābil lit-taḥqīq | - | هٰذَا الْهَدَفُ قَابِلٌ لِلتَّحْقِيقِ. | Cet objectif est réalisable.
+12844 | adjectifs | مُرْفَقٌ | joint, ci-joint | adj | B2 | murfaq | مُرْفَقَةٌ | الصُّورَةُ مُرْفَقَةٌ بِالرِّسَالَةِ. | La photo est jointe au message.
+12849 | adjectifs | هَشٌّ | fragile, friable | adj | B2 | hashsh | هَشَّةٌ | الزُّجَاجُ هَشٌّ فَاحْذَرْ. | Le verre est fragile, fais attention.
+12850 | adjectifs | كَارِثِيٌّ | catastrophique, désastreux | adj | B2 | kārithī | كَارِثِيَّةٌ | كَانَتْ نَتَائِجُ الْفَيَضَانِ كَارِثِيَّةً. | Les conséquences de l'inondation ont été catastrophiques.
+12851 | adjectifs | فَوْضَوِيٌّ | chaotique, anarchique | adj | B2 | fawḍawī | فَوْضَوِيَّةٌ | كَانَ الْمُرُورُ فَوْضَوِيًّا فِي الْمَدِينَةِ. | La circulation était chaotique en ville.
+12856 | adjectifs | زُخْرُفِيٌّ | décoratif, ornemental | adj | B2 | zukhrufī | زُخْرُفِيَّةٌ | عَلَى الْجِدَارِ نُقُوشٌ زُخْرُفِيَّةٌ جَمِيلَةٌ. | Il y a de beaux motifs décoratifs sur le mur.
+12857 | adjectifs | وَصْفِيٌّ | descriptif | adj | B2 | waṣfī | وَصْفِيَّةٌ | كَتَبَ الطَّالِبُ نَصًّا وَصْفِيًّا. | L'étudiant a écrit un texte descriptif.
+12859 | adjectifs | مُنْقَسِمٌ | divisé, partagé | adj | B2 | munqasim | مُنْقَسِمَةٌ · مُنْقَسِمُونَ | الرَّأْيُ مُنْقَسِمٌ حَوْلَ الْقَرَارِ. | L'opinion est divisée sur la décision.
+12863 | adjectifs | مُرْهِقٌ | épuisant, harassant | adj | B2 | murhiq | مُرْهِقَةٌ | كَانَ السَّفَرُ طَوِيلًا وَمُرْهِقًا. | Le voyage était long et épuisant.
+12864 | adjectifs | مُعَبِّرٌ | expressif, éloquent | adj | B2 | muʿabbir | مُعَبِّرَةٌ · مُعَبِّرُونَ | لِلْمُمَثِّلِ وَجْهٌ مُعَبِّرٌ. | L'acteur a un visage expressif.
+12865 | adjectifs | خُرَافِيٌّ | fabuleux, démesuré | adj | B2 | khurāfī | خُرَافِيَّةٌ | رَبِحَتِ الشَّرِكَةُ أَرْبَاحًا خُرَافِيَّةً. | L'entreprise a réalisé des profits fabuleux.
+12866 | adjectifs | وَظِيفِيٌّ | fonctionnel, relatif à la fonction | adj | B2 | waẓīfī | وَظِيفِيَّةٌ | تَصْمِيمُ الْمَطْبَخِ وَظِيفِيٌّ وَمُرِيحٌ. | La conception de la cuisine est fonctionnelle et confortable.
+12870 | adjectifs | مُذِلٌّ | humiliant, avilissant | adj | B2 | mudhill | مُذِلَّةٌ | كَانَتِ الْهَزِيمَةُ مُذِلَّةً. | La défaite était humiliante.
+12871 | adjectifs | غَيْرُ عَمَلِيٍّ | peu pratique | adj | B2 | ghayr ʿamalī | - | هٰذَا الْحَلُّ غَيْرُ عَمَلِيٍّ. | Cette solution n'est pas pratique.
+12922 | adjectifs | غَيْرُ وَاقِعِيٍّ | irréaliste | adj | B2 | ghayr wāqiʿī | - | كَانَ وَعْدُهُ غَيْرَ وَاقِعِيٍّ. | Sa promesse n'était pas réaliste.
+12875 | adjectifs | قَلِيلُ الْخِبْرَةِ | inexpérimenté | adj | B2 | qalīl al-khibra | - | الْمُوَظَّفُ الْجَدِيدُ قَلِيلُ الْخِبْرَةِ. | Le nouvel employé a peu d'expérience.
+12876 | adjectifs | اِبْتِكَارِيٌّ | innovant, novateur | adj | B2 | ibtikārī | اِبْتِكَارِيَّةٌ | قَدَّمَ الْمُهَنْدِسُ حَلًّا اِبْتِكَارِيًّا. | L'ingénieur a proposé une solution innovante.
+12877 | adjectifs | لَا يَنْفَصِلُ | inséparable | adj | B2 | lā yanfaṣil | - | هٰذَا الْكَلْبُ رَفِيقٌ لَا يَنْفَصِلُ عَنْ صَاحِبِهِ. | Ce chien est un compagnon inséparable de son maître.
+12878 | adjectifs | مُلْهِمٌ | inspirant | adj | B2 | mulhim | مُلْهِمَةٌ | كَانَتْ كَلِمَةُ الْمُعَلِّمِ مُلْهِمَةً. | Le discours de l'enseignant était inspirant.
+12881 | adjectifs | لَا يُقَاوَمُ | irrésistible | adj | B2 | lā yuqāwam | - | لِلْحَلْوَى رَائِحَةٌ لَا تُقَاوَمُ. | Les friandises ont une odeur irrésistible.
+12882 | adjectifs | مُثِيرٌ لِلْأَعْصَابِ | agaçant, énervant | adj | B2 | muthīr lil-aʿṣāb | - | ضَجِيجُ الْجِيرَانِ مُثِيرٌ لِلْأَعْصَابِ. | Le bruit des voisins est énervant.
+12883 | adjectifs | أُسْطُورِيٌّ | légendaire | adj | B2 | usṭūrī | أُسْطُورِيَّةٌ | هُوَ لَاعِبٌ أُسْطُورِيٌّ فِي تَارِيخِ النَّادِي. | C'est un joueur légendaire dans l'histoire du club.
+12885 | adjectifs | حَرْفِيٌّ | littéral | adj | B2 | ḥarfī | حَرْفِيَّةٌ | التَّرْجَمَةُ الْحَرْفِيَّةُ تُفْسِدُ الْمَعْنَى أَحْيَانًا. | La traduction littérale altère parfois le sens.
+12886 | adjectifs | طَوِيلُ الْأَمَدِ | à long terme | adj | B2 | ṭawīl al-amad | - | نَحْتَاجُ إِلَى خُطَّةٍ طَوِيلَةِ الْأَمَدِ. | Nous avons besoin d'un plan à long terme.
+12888 | adjectifs | رَدِيءٌ | médiocre, de mauvaise qualité | adj | B2 | radīʾ | رَدِيئَةٌ | هٰذَا قُمَاشٌ رَدِيءٌ. | C'est un tissu de mauvaise qualité.
+12890 | adjectifs | مَرْمُوقٌ | prestigieux, respecté | adj | B2 | marmūq | مَرْمُوقَةٌ | دَرَسَ فِي جَامِعَةٍ مَرْمُوقَةٍ. | Il a étudié dans une université prestigieuse.
+12891 | adjectifs | مُجَرَّبٌ | éprouvé, testé | adj | B2 | mujarrab | مُجَرَّبَةٌ | هٰذَا دَوَاءٌ مُجَرَّبٌ مُنْذُ سَنَوَاتٍ. | C'est un remède éprouvé depuis des années.
+12896 | adjectifs | مُرْضٍ | satisfaisant | adj | B2 | murḍ | مُرْضِيَةٌ | كَانَتْ نَتِيجَتُهُ مُرْضِيَةً. | Son résultat était satisfaisant.
+12897 | couleurs | قِرْمِزِيٌّ | écarlate | adj | B2 | qirmizī | قِرْمِزِيَّةٌ | كَانَتِ الْوَرْدَةُ قِرْمِزِيَّةَ اللَّوْنِ. | La rose était d'un rouge écarlate.
+12899 | adjectifs | مَزْعُومٌ | prétendu, soi-disant | adj | B2 | mazʿūm | مَزْعُومَةٌ | هٰذَا الْإِنْجَازُ الْمَزْعُومُ لَمْ يَحْدُثْ. | Ce prétendu exploit n'a pas eu lieu.
+12900 | adjectifs | لَافِتٌ | frappant, remarquable | adj | B2 | lāfit | لَافِتَةٌ | كَانَ الْفَرْقُ بَيْنَهُمَا لَافِتًا. | La différence entre eux était frappante.
+12901 | adjectifs | مُتَتَالٍ | successif, consécutif | adj | B2 | mutatāl | مُتَتَالِيَةٌ | فَازَ الْفَرِيقُ ثَلَاثَ مَرَّاتٍ مُتَتَالِيَةٍ. | L'équipe a gagné trois fois de suite.
+12904 | adjectifs | مُثِيرٌ | excitant, palpitant | adj | B2 | muthīr | مُثِيرَةٌ | كَانَتِ الْمُبَارَاةُ مُثِيرَةً. | Le match était palpitant.
+12907 | adjectifs | غَيْرُ مَقْبُولٍ | inacceptable | adj | B2 | ghayr maqbūl | - | هٰذَا السُّلُوكُ غَيْرُ مَقْبُولٍ. | Ce comportement est inacceptable.
+12910 | sport | لَا يُهْزَمُ | imbattable, invaincu | adj | B2 | lā yuhzam | - | كَانَ الْفَرِيقُ لَا يُهْزَمُ طَوَالَ الْمَوْسِمِ. | L'équipe est restée invaincue pendant toute la saison.
+12917 | adjectifs | لَا يُتَصَوَّرُ | inimaginable | adj | B2 | lā yutaṣawwar | - | عَانَى النَّاسُ مُعَانَاةً لَا تُتَصَوَّرُ. | Les gens ont connu une souffrance inimaginable.
+12918 | adjectifs | غَيْرُ مَحْدُودٍ | illimité | adj | B2 | ghayr maḥdūd | - | لِلنَّادِي دَعْمٌ غَيْرُ مَحْدُودٍ مِنَ الْجُمْهُورِ. | Le club bénéficie d'un soutien illimité du public.
+12921 | societe | غَيْرُ شَعْبِيٍّ | impopulaire | adj | B2 | ghayr shaʿbī | - | اِتَّخَذَ الْوَزِيرُ قَرَارًا غَيْرَ شَعْبِيٍّ. | Le ministre a pris une décision impopulaire.
+12923 | adjectifs | غَيْرُ مَعْقُولٍ | déraisonnable, absurde | adj | B2 | ghayr maʿqūl | - | طَلَبُهُ غَيْرُ مَعْقُولٍ. | Sa demande est déraisonnable.
+12924 | adjectifs | غَيْرُ مُرْضٍ | insatisfaisant | adj | B2 | ghayr murḍ | - | كَانَتِ النَّتِيجَةُ غَيْرَ مُرْضِيَةٍ. | Le résultat n'était pas satisfaisant.
+12926 | adjectifs | غَيْرُ مُنَاسِبٍ | inapproprié, inopportun | adj | B2 | ghayr munāsib | - | هٰذَا الْوَقْتُ غَيْرُ مُنَاسِبٍ لِلزِّيَارَةِ. | Ce moment ne convient pas pour la visite.
+12928 | adjectifs | غَيْرُ حَكِيمٍ | imprudent, peu judicieux | adj | B2 | ghayr ḥakīm | - | كَانَ قَرَارُهُ غَيْرَ حَكِيمٍ. | Sa décision n'était pas judicieuse.
+12931 | adjectifs | حَسَنُ التَّنْظِيمِ | bien organisé | adj | B2 | ḥasan at-tanẓīm | - | كَانَ الْمَعْرِضُ حَسَنَ التَّنْظِيمِ. | L'exposition était bien organisée.
+12940 | adjectifs | يُرْثَى لَهُ | pitoyable, digne de pitié | adj | B2 | yurthā lah | - | كَانَ مَنْظَرُ الْمَدِينَةِ بَعْدَ الزِّلْزَالِ يُرْثَى لَهُ. | L'aspect de la ville après le séisme faisait pitié.
+12947 | adjectifs | سِرِّيٌّ | confidentiel, secret | adj | B2 | sirrī | سِرِّيَّةٌ | هٰذِهِ مَعْلُومَاتٌ سِرِّيَّةٌ. | Ce sont des informations confidentielles.
+12951 | adjectifs | بُطُولِيٌّ | héroïque | adj | B2 | buṭūlī | بُطُولِيَّةٌ | قَامَ الْجُنْدِيُّ بِعَمَلٍ بُطُولِيٍّ. | Le soldat a accompli un acte héroïque.
+12968 | adjectifs | عَفَا عَلَيْهِ الزَّمَنُ | dépassé, obsolète | adj | B2 | ʿafā ʿalayh az-zaman | - | هٰذَا الْجِهَازُ عَفَا عَلَيْهِ الزَّمَنُ. | Cet appareil est dépassé.
+13344 | couleurs | مَائِلٌ إِلَى الْبُنِّيِّ | brunâtre | adj | B2 | māʾil ilā l-bunnī | - | لِلتُّرَابِ لَوْنٌ مَائِلٌ إِلَى الْبُنِّيِّ. | La terre a une couleur brunâtre.
+13514 | couleurs | مَائِلٌ إِلَى الْخُضْرَةِ | verdâtre | adj | B2 | māʾil ilā l-khuḍra | - | مَاءُ الْبِرْكَةِ مَائِلٌ إِلَى الْخُضْرَةِ. | L'eau de l'étang est verdâtre.
+13518 | couleurs | مَائِلٌ إِلَى الْبَيَاضِ | blanchâtre | adj | B2 | māʾil ilā l-bayāḍ | - | الدُّخَانُ الْخَارِجُ مِنَ الْمَدْخَنَةِ مَائِلٌ إِلَى الْبَيَاضِ. | La fumée qui sort de la cheminée est blanchâtre.
+13493 | sport | دِفَاعِيٌّ | défensif | adj | B2 | difāʿī | دِفَاعِيَّةٌ | اِعْتَمَدَ الْمُدَرِّبُ خُطَّةً دِفَاعِيَّةً. | L'entraîneur a adopté un plan défensif.
+13494 | adjectifs | جَمَاعِيٌّ | collectif | adj | B2 | jamāʿī | جَمَاعِيَّةٌ | الْقَرَارُ جَمَاعِيٌّ لَا فَرْدِيٌّ. | La décision est collective, non individuelle.
+13512 | adjectifs | لَا يُعَوَّضُ | irremplaçable | adj | B2 | lā yuʿawwaḍ | - | خَسِرْنَا صَدِيقًا لَا يُعَوَّضُ. | Nous avons perdu un ami irremplaçable.
+13538 | adjectifs | مُثِيرٌ لِلتَّفْكِيرِ | qui fait réfléchir | adj | B2 | muthīr lit-tafkīr | - | الْكِتَابُ مُثِيرٌ لِلتَّفْكِيرِ. | Ce livre fait réfléchir.
+13545 | adjectifs | مُسْتَحَقٌّ | mérité, dû | adj | B2 | mustaḥaqq | مُسْتَحَقَّةٌ | نَالَ الْفَرِيقُ فَوْزًا مُسْتَحَقًّا. | L'équipe a obtenu une victoire méritée.
+13547 | adjectifs | قَصِيرُ الْأَمَدِ | de courte durée, éphémère | adj | B2 | qaṣīr al-amad | - | كَانَتْ فَرْحَتُهُ قَصِيرَةَ الْأَمَدِ. | Sa joie a été de courte durée.
+13548 | adjectifs | وَاسِعُ النِّطَاقِ | à grande échelle | adj | B2 | wāsiʿ an-niṭāq | - | بَدَأَتِ الدَّوْلَةُ حَمْلَةً وَاسِعَةَ النِّطَاقِ. | L'État a lancé une campagne de grande ampleur.
+13549 | adjectifs | مَحْدُودُ النِّطَاقِ | à petite échelle, limité | adj | B2 | maḥdūd an-niṭāq | - | هُوَ مَشْرُوعٌ مَحْدُودُ النِّطَاقِ. | C'est un projet à petite échelle.
+13550 | adjectifs | ذُو اِتِّجَاهَيْنِ | à double sens | adj | B2 | dhū ittijāhayn | - | هٰذَا شَارِعٌ ذُو اِتِّجَاهَيْنِ. | C'est une rue à double sens.
+13553 | adjectifs | مُلِمٌّ | au fait de, versé dans | adj | B2 | mulimm | مُلِمَّةٌ · مُلِمُّونَ | هُوَ مُلِمٌّ بِقَوَاعِدِ اللُّغَةِ. | Il connaît bien les règles de la langue.
+13577 | adjectifs | وَثِيقُ الصِّلَةِ | étroitement lié, très proche | adj | B2 | wathīq aṣ-ṣila | - | هٰذَا الْمَوْضُوعُ وَثِيقُ الصِّلَةِ بِدِرَاسَتِنَا. | Ce sujet est étroitement lié à notre étude.
+13578 | adjectifs | مُخْتَلَقٌ | inventé, fabriqué | adj | B2 | mukhtalaq | مُخْتَلَقَةٌ | كَانَتِ الْقِصَّةُ مُخْتَلَقَةً. | L'histoire était inventée.
+13580 | liaison | بِشَكْلٍ صَحِيحٍ | correctement | adv | A2 | bi-shakl ṣaḥīḥ | - | أَجَابَ الطَّالِبُ بِشَكْلٍ صَحِيحٍ. | L'étudiant a répondu correctement.
+13581 | liaison | بِشَكْلٍ مُخْتَلِفٍ | différemment | adv | A2 | bi-shakl mukhtalif | - | يُفَكِّرُ كُلُّ إِنْسَانٍ بِشَكْلٍ مُخْتَلِفٍ. | Chaque personne pense différemment.
+13582 | liaison | بِغَزَارَةٍ | abondamment, à verse | adv | A2 | bi-ghazāra | - | نَزَلَ الْمَطَرُ بِغَزَارَةٍ. | La pluie est tombée abondamment.
+13583 | liaison | بِصَمْتٍ | silencieusement, en silence | adv | A2 | bi-ṣamt | - | جَلَسَ الطُّلَّابُ بِصَمْتٍ. | Les étudiants se sont assis en silence.
+13585 | liaison | بِقُوَّةٍ | fortement, avec force | adv | A2 | bi-quwwa | - | دَفَعَ الرَّجُلُ الْبَابَ بِقُوَّةٍ. | L'homme a poussé la porte avec force.
+13586 | liaison | بِنَجَاحٍ | avec succès | adv | A2 | bi-najāḥ | - | أَنْهَى الطَّالِبُ دِرَاسَتَهُ بِنَجَاحٍ. | L'étudiant a terminé ses études avec succès.
+13584 | liaison | بِسَلَاسَةٍ | sans à-coups, en douceur | adv | B1 | bi-salāsa | - | سَارَتِ الْأُمُورُ بِسَلَاسَةٍ. | Les choses se sont déroulées sans accroc.
+13588 | liaison | بِقَلَقٍ | avec inquiétude, anxieusement | adv | B1 | bi-qalaq | - | اِنْتَظَرَتِ الْأُمُّ اِبْنَهَا بِقَلَقٍ. | La mère a attendu son fils avec inquiétude.
+13589 | liaison | بِشَكْلٍ رَائِعٍ | magnifiquement, admirablement | adv | B1 | bi-shakl rāʾiʿ | - | غَنَّى الطِّفْلُ بِشَكْلٍ رَائِعٍ. | L'enfant a chanté de façon admirable.
+13590 | liaison | بِجُرْأَةٍ | hardiment, avec audace | adv | B1 | bi-juʾra | - | عَبَّرَ الصَّحَفِيُّ عَنْ رَأْيِهِ بِجُرْأَةٍ. | Le journaliste a exprimé son avis avec audace.
+13591 | liaison | بِشَجَاعَةٍ | courageusement | adv | B1 | bi-shajāʿa | - | دَافَعَ الْجُنْدِيُّ عَنِ الْمَدِينَةِ بِشَجَاعَةٍ. | Le soldat a défendu la ville courageusement.
+13592 | liaison | بِإِيجَازٍ | brièvement | adv | B1 | bi-ījāz | - | لَخَّصَ الْمُعَلِّمُ الدَّرْسَ بِإِيجَازٍ. | L'enseignant a résumé la leçon brièvement.
+13596 | liaison | بِلَا اِنْقِطَاعٍ | sans interruption, continuellement | adv | B1 | bi-lā inqiṭāʿ | - | عَمِلَ الْعُمَّالُ بِلَا اِنْقِطَاعٍ طَوَالَ اللَّيْلِ. | Les ouvriers ont travaillé sans interruption toute la nuit.
+13597 | liaison | بِفُضُولٍ | avec curiosité, curieusement | adv | B1 | bi-fuḍūl | - | نَظَرَ الطِّفْلُ إِلَى الْحَيَوَانِ بِفُضُولٍ. | L'enfant a regardé l'animal avec curiosité.
+13598 | liaison | بِشَكْلٍ خَطِيرٍ | dangereusement | adv | B1 | bi-shakl khaṭīr | - | قَادَ السَّائِقُ السَّيَّارَةَ بِشَكْلٍ خَطِيرٍ. | Le chauffeur a conduit la voiture de façon dangereuse.
+13600 | liaison | بِحَمَاسٍ | avec enthousiasme | adv | B1 | bi-ḥamās | - | صَفَّقَ الْجُمْهُورُ بِحَمَاسٍ. | Le public a applaudi avec enthousiasme.
+13604 | liaison | بِإِحْكَامٍ | fermement, solidement | adv | B1 | bi-iḥkām | - | أَغْلَقَ الْعَامِلُ الصُّنْدُوقَ بِإِحْكَامٍ. | L'ouvrier a fermé la caisse fermement.
+13605 | liaison | بِحُرِّيَّةٍ | librement | adv | B1 | bi-ḥurriyya | - | يَتَكَلَّمُ الطُّلَّابُ بِحُرِّيَّةٍ فِي الْقَاعَةِ. | Les étudiants parlent librement dans la salle.
+13608 | liaison | بِشَكْلٍ غَيْرِ قَانُونِيٍّ | illégalement | adv | B1 | bi-shakl ghayr qānūnī | - | دَخَلَ الرَّجُلُ الْبَلَدَ بِشَكْلٍ غَيْرِ قَانُونِيٍّ. | L'homme est entré dans le pays illégalement.
+13611 | liaison | بِخِفَّةٍ | légèrement, avec légèreté | adv | B1 | bi-khiffa | - | لَمَسَتِ الْأُمُّ جَبِينَ الطِّفْلِ بِخِفَّةٍ. | La mère a touché légèrement le front de l'enfant.
+13612 | liaison | بِحُبٍّ | tendrement, avec amour | adv | B1 | bi-ḥubb | - | نَظَرَتِ الْجَدَّةُ إِلَى أَحْفَادِهَا بِحُبٍّ. | La grand-mère a regardé ses petits-enfants avec amour.
+13613 | liaison | بِصَخَبٍ | bruyamment | adv | B1 | bi-ṣakhab | - | لَعِبَ الْأَطْفَالُ بِصَخَبٍ فِي الْحَدِيقَةِ. | Les enfants ont joué bruyamment dans le jardin.
+13614 | liaison | بِشَكْلٍ دَائِمٍ | définitivement, en permanence | adv | B1 | bi-shakl dāʾim | - | سَيَسْكُنُ فِي الْمَدِينَةِ بِشَكْلٍ دَائِمٍ. | Il habitera en ville de façon permanente.
+13617 | liaison | كَمَا يَجِبُ | comme il faut, correctement | adv | B1 | kamā yajib | - | لَمْ يَعْمَلِ الْجِهَازُ كَمَا يَجِبُ. | L'appareil n'a pas fonctionné comme il faut.
+13618 | liaison | عِدَّةَ مَرَّاتٍ | à plusieurs reprises | adv | B1 | ʿidda marrāt | - | زُرْتُ الْمَتْحَفَ عِدَّةَ مَرَّاتٍ. | J'ai visité le musée à plusieurs reprises.
+13619 | liaison | بِشِدَّةٍ | fortement, sévèrement | adv | B1 | bi-shidda | - | تَأَذَّى الرَّجُلُ بِشِدَّةٍ فِي الْحَادِثِ. | L'homme a été gravement touché dans l'accident.
+13620 | liaison | خِصِّيصًا | spécialement, exprès | adv | B1 | khiṣṣīṣā | - | صَنَعَتْ أُمِّي هٰذِهِ الْكَعْكَةَ خِصِّيصًا لَكَ. | Ma mère a fait ce gâteau spécialement pour toi.
+13621 | liaison | بِغَرَابَةٍ | étrangement, bizarrement | adv | B1 | bi-gharāba | - | نَظَرَ إِلَيَّ الرَّجُلُ بِغَرَابَةٍ. | L'homme m'a regardé étrangement.
+13624 | liaison | تَقْلِيدِيًّا | traditionnellement | adv | B1 | taqlīdiyyā | - | يُحْتَفَلُ بِالْعِيدِ تَقْلِيدِيًّا بِزِيَارَةِ الْأَقَارِبِ. | On fête traditionnellement l'Aïd en rendant visite aux proches.
+13627 | liaison | عَلَى غَيْرِ الْعَادَةِ | contre l'habitude, exceptionnellement | adv | B1 | ʿalā ghayr al-ʿāda | - | اِسْتَيْقَظَ أَبِي مُبَكِّرًا عَلَى غَيْرِ الْعَادَةِ. | Mon père s'est réveillé tôt, chose inhabituelle.
+13628 | liaison | بِعُنْفٍ | violemment | adv | B1 | bi-ʿunf | - | ضَرَبَتِ الرِّيحُ النَّوَافِذَ بِعُنْفٍ. | Le vent a frappé les fenêtres violemment.
+13631 | liaison | بِحَرَارَةٍ | chaleureusement, avec chaleur | adv | B1 | bi-ḥarāra | - | اِسْتَقْبَلَنَا الْجِيرَانُ بِحَرَارَةٍ. | Les voisins nous ont reçus chaleureusement.
+13606 | liaison | وِرَاثِيًّا | génétiquement, par hérédité | adv | B2 | wirāthiyyā | - | تَنْتَقِلُ هٰذِهِ الصِّفَةُ وِرَاثِيًّا. | Ce trait se transmet par hérédité.
+13609 | liaison | دُوَلِيًّا | internationalement | adv | B2 | duwaliyyā | - | الشَّرِكَةُ مَعْرُوفَةٌ دُوَلِيًّا. | L'entreprise est connue à l'échelle internationale.
+13629 | liaison | بَصَرِيًّا | visuellement | adv | B2 | baṣariyyā | - | يَتَعَلَّمُ بَعْضُ الطُّلَّابِ بَصَرِيًّا. | Certains étudiants apprennent visuellement.
+13632 | liaison | غَرْبًا | vers l'ouest | adv | B2 | gharbā | - | سَارَتِ الْقَافِلَةُ غَرْبًا. | La caravane a marché vers l'ouest.
+13634 | liaison | بِشَكْلٍ غَيْرِ طَبِيعِيٍّ | anormalement | adv | B2 | bi-shakl ghayr ṭabīʿī | - | كَانَتِ الْحَرَارَةُ مُرْتَفِعَةً بِشَكْلٍ غَيْرِ طَبِيعِيٍّ. | La chaleur était anormalement élevée.
+13636 | liaison | بِنَشَاطٍ | activement, avec entrain | adv | B2 | bi-nashāṭ | - | يُشَارِكُ أَخِي بِنَشَاطٍ فِي أَعْمَالِ الْحَيِّ. | Mon frère participe activement aux activités du quartier.
+13638 | liaison | بِشَكْلٍ كَافٍ | suffisamment | adv | B2 | bi-shakl kāf | - | لَمْ يَنَمِ الطِّفْلُ بِشَكْلٍ كَافٍ. | L'enfant n'a pas dormi suffisamment.
+13639 | liaison | بِإِعْجَابٍ | avec admiration | adv | B2 | bi-iʿjāb | - | نَظَرَ الطِّفْلُ إِلَى أَبِيهِ بِإِعْجَابٍ. | L'enfant a regardé son père avec admiration.
+13641 | liaison | بِحَنَانٍ | affectueusement, avec tendresse | adv | B2 | bi-ḥanān | - | اِحْتَضَنَتِ الْأُمُّ طِفْلَهَا بِحَنَانٍ. | La mère a serré son enfant avec tendresse.
+13642 | liaison | بِعُدْوَانِيَّةٍ | agressivement | adv | B2 | bi-ʿudwāniyya | - | تَصَرَّفَ الْجَارُ بِعُدْوَانِيَّةٍ مَعَنَا. | Le voisin s'est comporté agressivement avec nous.
+12655 | liaison | بِاسْتِمْرَارٍ | constamment, sans cesse | adv | B2 | bi-stimrār | - | يُرَاجِعُ الطَّالِبُ دُرُوسَهُ بِاسْتِمْرَارٍ. | L'étudiant révise ses leçons constamment.
+12663 | liaison | عَنْ كَثَبٍ | de près | adv | B2 | ʿan kathab | - | شَاهَدْنَا الْمُبَارَاةَ عَنْ كَثَبٍ. | Nous avons suivi le match de près.
+12675 | liaison | حَرْفِيًّا | littéralement, mot à mot | adv | B2 | ḥarfiyyā | - | تَرْجَمَ الطَّالِبُ الْجُمْلَةَ حَرْفِيًّا. | L'étudiant a traduit la phrase littéralement.
+12691 | liaison | فِي مَكَانٍ آخَرَ | ailleurs | adv | B2 | fī makān ākhar | - | سَأَبْحَثُ عَنْهُ فِي مَكَانٍ آخَرَ. | Je le chercherai ailleurs.
+12693 | liaison | عَلَى حِدَةٍ | à part, séparément | adv | B2 | ʿalā ḥida | - | وَضَعْتُ كُلَّ نَوْعٍ عَلَى حِدَةٍ. | J'ai mis chaque sorte à part.
+12697 | liaison | فُرَادَى | un à un, individuellement | adv | B2 | furādā | - | دَخَلَ الطُّلَّابُ إِلَى الْقَاعَةِ فُرَادَى. | Les étudiants sont entrés dans la salle un par un.
+12700 | liaison | بِإِهْمَالٍ | négligemment, avec négligence | adv | B2 | bi-ihmāl | - | كَتَبَ الْوَلَدُ وَاجِبَهُ بِإِهْمَالٍ. | Le garçon a écrit ses devoirs avec négligence.
+12706 | liaison | جَسَدِيًّا | physiquement | adv | B2 | jasadiyyā | - | الْعَمَلُ فِي الْمَنْجَمِ مُتْعِبٌ جَسَدِيًّا. | Le travail à la mine est fatigant physiquement.
+12707 | liaison | ذِهْنِيًّا | mentalement, intellectuellement | adv | B2 | dhihniyyā | - | كَانَ الطُّلَّابُ مُتْعَبِينَ ذِهْنِيًّا بَعْدَ الِامْتِحَانِ. | Les étudiants étaient fatigués mentalement après l'examen.
+12708 | liaison | عَاطِفِيًّا | affectivement, émotionnellement | adv | B2 | ʿāṭifiyyā | - | الطِّفْلُ مُتَعَلِّقٌ بِأُمِّهِ عَاطِفِيًّا. | L'enfant est attaché à sa mère affectivement.
+12710 | liaison | مَالِيًّا | financièrement | adv | B2 | māliyyā | - | سَاعَدَنِي أَخِي مَالِيًّا. | Mon frère m'a aidé financièrement.
+12712 | liaison | قَانُونِيًّا | légalement, juridiquement | adv | B2 | qānūniyyā | - | هٰذَا الْعَقْدُ صَحِيحٌ قَانُونِيًّا. | Ce contrat est valable légalement.
+12717 | liaison | تَقْنِيًّا | techniquement | adv | B2 | taqniyyā | - | الْمُشْكِلَةُ بَسِيطَةٌ تَقْنِيًّا. | Le problème est simple techniquement.
+12532 | adjectifs | خَالِي الْوِفَاضِ | les mains vides | adj | C1 | khālī al-wifāḍ | - | عَادَ الصَّيَّادُ خَالِيَ الْوِفَاضِ. | Le chasseur est rentré les mains vides.
+12557 | adjectifs | مَتِينٌ | solide, robuste | adj | C1 | matīn | مَتِينَةٌ | بَنَى الْفَلَّاحُ جِدَارًا مَتِينًا. | Le paysan a bâti un mur solide.
+12569 | adjectifs | غَيْرُ مُتَكَافِئٍ | inégal, déséquilibré | adj | C1 | ghayr mutakāfiʾ | - | كَانَتِ الْمُنَافَسَةُ غَيْرَ مُتَكَافِئَةٍ. | La compétition était inégale.
+12606 | adjectifs | تَرْكِيبِيٌّ | synthétique, de synthèse | adj | C1 | tarkībī | تَرْكِيبِيَّةٌ | تَصْنَعُ الْكِيمْيَاءُ التَّرْكِيبِيَّةُ مَوَادَّ جَدِيدَةً. | La chimie de synthèse fabrique de nouvelles matières.
+12626 | adjectifs | نِهَائِيٌّ | final, définitif | adj | C1 | nihāʾī | نِهَائِيَّةٌ | هٰذَا هُوَ الْقَرَارُ النِّهَائِيُّ. | C'est la décision définitive.
+12671 | liaison | حَصْرًا | exclusivement, uniquement | adv | C1 | ḥaṣrā | - | هٰذَا الْمَوْقِفُ مُخَصَّصٌ لِلزَّبَائِنِ حَصْرًا. | Ce parking est réservé exclusivement aux clients.
+12684 | liaison | إِلَى حَدٍّ كَبِيرٍ | dans une large mesure, en grande partie | adv | C1 | ilā ḥadd kabīr | - | نَجَحَ الْمَشْرُوعُ إِلَى حَدٍّ كَبِيرٍ. | Le projet a réussi en grande partie.
+12690 | liaison | وَإِلَّا | sinon, autrement | conj | C1 | wa-illā | - | اِدْرُسْ وَإِلَّا رَسَبْتَ. | Étudie, sinon tu échoueras.
+12698 | liaison | جَمَاعِيًّا | collectivement | adv | C1 | jamāʿiyyā | - | اِتَّخَذَ الْأَعْضَاءُ الْقَرَارَ جَمَاعِيًّا. | Les membres ont pris la décision collectivement.
+12709 | liaison | اِجْتِمَاعِيًّا | socialement | adv | C1 | ijtimāʿiyyā | - | هُوَ شَخْصٌ نَشِيطٌ اِجْتِمَاعِيًّا. | C'est quelqu'un d'actif socialement.
+12714 | liaison | رُوحِيًّا | spirituellement | adv | C1 | rūḥiyyā | - | يَنْمُو الْإِنْسَانُ رُوحِيًّا بِالْعِبَادَةِ. | L'être humain grandit spirituellement par l'adoration.
+12738 | adjectifs | سَيِّئُ السُّمْعَةِ | de mauvaise réputation, notoire | adj | C1 | sayyiʾ as-sumʿa | - | هٰذَا الْحَيُّ سَيِّئُ السُّمْعَةِ. | Ce quartier a mauvaise réputation.
+12757 | adjectifs | عَدِيمُ الرَّائِحَةِ | inodore | adj | C1 | ʿadīm ar-rāʾiḥa | - | الْمَاءُ النَّقِيُّ عَدِيمُ الرَّائِحَةِ. | L'eau pure est inodore.
+12775 | couleurs | كُرَوِيٌّ | sphérique | adj | C1 | kurawī | كُرَوِيَّةٌ | الْأَرْضُ كُرَوِيَّةُ الشَّكْلِ. | La Terre a une forme sphérique.
+12898 | adjectifs | مُتَزَامِنٌ | simultané | adj | C1 | mutazāmin | مُتَزَامِنَةٌ | هُنَاكَ تَرْجَمَةٌ مُتَزَامِنَةٌ لِلْخُطْبَةِ. | Il y a une traduction simultanée du discours.
+12915 | adjectifs | طَارِئٌ | imprévu, d'urgence | adj | C1 | ṭāriʾ | طَارِئَةٌ | حَدَثَ ظَرْفٌ طَارِئٌ فَأَلْغَيْتُ السَّفَرَ. | Un imprévu est survenu et j'ai annulé le voyage.
+12942 | adjectifs | مِحْوَرِيٌّ | central, déterminant | adj | C1 | miḥwarī | مِحْوَرِيَّةٌ | لَعِبَ الْمُدَرِّبُ دَوْرًا مِحْوَرِيًّا فِي الْفَوْزِ. | L'entraîneur a joué un rôle déterminant dans la victoire.
+12949 | adjectifs | اِنْتِقَائِيٌّ | sélectif | adj | C1 | intiqāʾī | اِنْتِقَائِيَّةٌ | تَتَّبِعُ الْمَدْرَسَةُ سِيَاسَةً اِنْتِقَائِيَّةً فِي الْقَبُولِ. | L'école suit une politique sélective pour les admissions.
+12958 | adjectifs | تَحْلِيلِيٌّ | analytique | adj | C1 | taḥlīlī | تَحْلِيلِيَّةٌ | كَتَبَ الْبَاحِثُ دِرَاسَةً تَحْلِيلِيَّةً. | Le chercheur a écrit une étude analytique.
+12961 | liaison | قَبْلَ الْأَوَانِ | avant l'heure, prématurément | adv | C1 | qabl al-awān | - | وُلِدَ الطِّفْلُ قَبْلَ الْأَوَانِ. | L'enfant est né prématurément.
+12965 | adjectifs | وَشِيكٌ | imminent | adj | C1 | washīk | وَشِيكَةٌ | أَصْبَحَ الْخَطَرُ عَلَى الْمَدِينَةِ وَشِيكًا. | Le danger pour la ville est devenu imminent.
+12974 | adjectifs | جَذْرِيٌّ | radical, de fond | adj | C1 | jadhrī | جَذْرِيَّةٌ | نَحْتَاجُ إِلَى تَغْيِيرٍ جَذْرِيٍّ. | Nous avons besoin d'un changement radical.
+12987 | adjectifs | مُلْتَهِبٌ | ardent, enflammé | adj | C1 | multahib | مُلْتَهِبَةٌ | أَلْقَى الْخَطِيبُ خُطْبَةً مُلْتَهِبَةً. | L'orateur a prononcé un discours enflammé.
+13002 | adjectifs | لَا هَوَادَةَ فِيهِ | implacable, sans relâche | adj | C1 | lā hawāda fīh | - | شَنَّ الْجَيْشُ هُجُومًا لَا هَوَادَةَ فِيهِ. | L'armée a lancé une attaque implacable.
+13011 | adjectifs | تَحْفِيزِيٌّ | motivant, stimulant | adj | C1 | taḥfīzī | تَحْفِيزِيَّةٌ | أَلْقَى الْمُدَرِّبُ كَلِمَةً تَحْفِيزِيَّةً. | L'entraîneur a prononcé quelques mots motivants.
+13020 | adjectifs | خَانِقٌ | étouffant, oppressant | adj | C1 | khāniq | خَانِقَةٌ | كَانَ الْجَوُّ فِي الْغُرْفَةِ خَانِقًا. | L'air dans la pièce était étouffant.
+13025 | adjectifs | مُعْجِزٌ | miraculeux, prodigieux | adj | C1 | muʿjiz | مُعْجِزَةٌ | كَانَ شِفَاؤُهُ مُعْجِزًا. | Sa guérison a été miraculeuse.
+13044 | adjectifs | يُغْبَطُ عَلَيْهِ | enviable | adj | C1 | yughbaṭ ʿalayh | - | هُوَ فِي مَرْكَزٍ يُغْبَطُ عَلَيْهِ. | Il occupe une position enviable.
+13056 | adjectifs | لَا يُفَسَّرُ | inexplicable | adj | C1 | lā yufassar | - | حَدَثَتْ أُمُورٌ لَا تُفَسَّرُ فِي تِلْكَ اللَّيْلَةِ. | Des choses inexplicables se sont produites cette nuit-là.
+13062 | adjectifs | لَا يَنْضُبُ | inépuisable, intarissable | adj | C1 | lā yanḍub | - | الشَّمْسُ مَصْدَرٌ لِطَاقَةٍ لَا تَنْضُبُ. | Le soleil est une source d'énergie inépuisable.
+13065 | adjectifs | مُتَبَايِنٌ | divergent, contrasté | adj | C1 | mutabāyin | مُتَبَايِنَةٌ | آرَاءُ الْخُبَرَاءِ فِي هٰذِهِ الْمَسْأَلَةِ مُتَبَايِنَةٌ. | Les avis des experts sur cette question divergent.
+13068 | adjectifs | مُسْتَفِزٌّ | provocateur, irritant | adj | C1 | mustafizz | مُسْتَفِزَّةٌ | كَانَ سُؤَالُهُ مُسْتَفِزًّا. | Sa question était provocatrice.
+13071 | adjectifs | غَيْرُ مَأْهُولٍ | inhabité, sans équipage | adj | C1 | ghayr maʾhūl | - | أُرْسِلَتْ مَرْكَبَةٌ غَيْرُ مَأْهُولَةٍ إِلَى الْمِرِّيخِ. | Un engin sans équipage a été envoyé sur Mars.
+13080 | adjectifs | خَطِّيٌّ | linéaire | adj | C1 | khaṭṭī | خَطِّيَّةٌ | الْعَلَاقَةُ بَيْنَ الْمُتَغَيِّرَيْنِ خَطِّيَّةٌ. | La relation entre les deux variables est linéaire.
+13087 | adjectifs | مُتَشَابِكٌ | enchevêtré, emmêlé | adj | C1 | mutashābik | مُتَشَابِكَةٌ | كَانَتِ الْأَسْلَاكُ مُتَشَابِكَةً. | Les fils étaient emmêlés.
+13091 | adjectifs | لَا يُذْكَرُ | négligeable, insignifiant | adj | C1 | lā yudhkar | - | الْفَرْقُ بَيْنَهُمَا لَا يُذْكَرُ. | La différence entre eux est négligeable.
+13109 | langue | سِيَاقِيٌّ | contextuel | adj | C1 | siyāqī | سِيَاقِيَّةٌ | لِلْكَلِمَةِ مَعْنًى سِيَاقِيٌّ يَتَغَيَّرُ مِنْ جُمْلَةٍ إِلَى أُخْرَى. | Le mot a un sens contextuel qui change d'une phrase à l'autre.
+13112 | adjectifs | دَالٌّ | révélateur, indicatif | adj | C1 | dāll | دَالَّةٌ | هٰذَا تَصَرُّفٌ دَالٌّ عَلَى نِيَّتِهِ. | Cette conduite est révélatrice de son intention.
+13115 | adjectifs | رَتِيبٌ | monotone | adj | C1 | ratīb | رَتِيبَةٌ | حَيَاتُهُ رَتِيبَةٌ لَا جَدِيدَ فِيهَا. | Sa vie est monotone, sans nouveauté.
+13203 | adjectifs | لَا إِرَادِيٌّ | involontaire | adj | C1 | lā irādī | لَا إِرَادِيَّةٌ | ضَحِكَ ضَحْكَةً لَا إِرَادِيَّةً. | Il a eu un rire involontaire.
+13209 | adjectifs | قَابِلٌ لِلْقِيَاسِ | mesurable | adj | C1 | qābil lil-qiyās | - | التَّقَدُّمُ فِي الدِّرَاسَةِ قَابِلٌ لِلْقِيَاسِ. | Le progrès dans les études est mesurable.
+13217 | couleurs | نِيلِيٌّ | indigo | adj | C1 | nīlī | نِيلِيَّةٌ | السَّمَاءُ نِيلِيَّةٌ بَعْدَ الْغُرُوبِ. | Le ciel est indigo après le coucher du soleil.
+13221 | adjectifs | مُسْتَفِيضٌ | détaillé, exhaustif | adj | C1 | mustafīḍ | مُسْتَفِيضَةٌ | قَدَّمَ الطَّبِيبُ شَرْحًا مُسْتَفِيضًا. | Le médecin a donné une explication détaillée.
+13281 | adjectifs | مَعْدُومٌ | inexistant, nul | adj | C1 | maʿdūm | مَعْدُومَةٌ | فُرَصُ النَّجَاحِ مَعْدُومَةٌ. | Les chances de succès sont nulles.
+13349 | adjectifs | لَا يُوصَفُ | indescriptible, indicible | adj | C1 | lā yūṣaf | - | كَانَتْ فَرْحَتُنَا لَا تُوصَفُ. | Notre joie était indescriptible.
+13359 | adjectifs | غَيْرُ مَنْطِقِيٍّ | illogique | adj | C1 | ghayr manṭiqī | - | هٰذَا الْكَلَامُ غَيْرُ مَنْطِقِيٍّ. | Ces propos sont illogiques.
+13371 | adjectifs | مَصِيرِيٌّ | décisif, fatidique | adj | C1 | maṣīrī | مَصِيرِيَّةٌ | اِتَّخَذَ الْقَائِدُ قَرَارًا مَصِيرِيًّا. | Le chef a pris une décision fatidique.
+13395 | adjectifs | لَا مَفَرَّ مِنْهُ | inéluctable, inévitable | adj | C1 | lā mafarr minh | - | الْمَوْتُ حَقٌّ لَا مَفَرَّ مِنْهُ. | La mort est une réalité inéluctable.
+13476 | adjectifs | مُقَاوِمٌ لِلْحَرِيقِ | ignifugé, résistant au feu | adj | C1 | muqāwim lil-ḥarīq | - | بُنِيَ الْجِدَارُ مِنْ مَوَادَّ مُقَاوِمَةٍ لِلْحَرِيقِ. | Le mur a été bâti avec des matériaux résistants au feu.
+13496 | adjectifs | مُؤَسَّسِيٌّ | institutionnel | adj | C1 | muʾassasī | مُؤَسَّسِيَّةٌ | يَحْتَاجُ الْبَلَدُ إِلَى إِصْلَاحٍ مُؤَسَّسِيٍّ. | Le pays a besoin d'une réforme institutionnelle.
+13511 | adjectifs | نَافِذُ الْبَصِيرَةِ | averti, perspicace | adj | C1 | nāfidh al-baṣīra | - | هُوَ قَاضٍ نَافِذُ الْبَصِيرَةِ. | C'est un juge perspicace.
+12747 | adjectifs | بَائِسٌ | misérable, malheureux | adj | C2 | bāʾis | بَائِسَةٌ · بَائِسُونَ | عَاشَ الْيَتِيمُ حَيَاةً بَائِسَةً. | L'orphelin a vécu une vie misérable.
+12966 | adjectifs | اِفْتِتَاحِيٌّ | inaugural, d'ouverture | adj | C2 | iftitāḥī | اِفْتِتَاحِيَّةٌ | أَلْقَى الرَّئِيسُ الْكَلِمَةَ الِافْتِتَاحِيَّةَ. | Le président a prononcé le discours d'ouverture.
+12983 | adjectifs | رَمْزِيٌّ | symbolique, nominal | adj | C2 | ramzī | رَمْزِيَّةٌ | دَفَعْتُ ثَمَنًا رَمْزِيًّا. | J'ai payé un prix symbolique.
+13126 | adjectifs | تَهَكُّمِيٌّ | ironique, moqueur | adj | C2 | tahakkumī | تَهَكُّمِيَّةٌ | رَدَّ عَلَيْهِ بِلَهْجَةٍ تَهَكُّمِيَّةٍ. | Il lui a répondu sur un ton ironique.
+13131 | adjectifs | قَاطِعٌ | catégorique, tranchant | adj | C2 | qāṭiʿ | قَاطِعَةٌ | كَانَ رَفْضُهُ قَاطِعًا. | Son refus était catégorique.
+13141 | adjectifs | مَكَانِيٌّ | spatial, de lieu | adj | C2 | makānī | مَكَانِيَّةٌ | تَدْرُسُ الْجُغْرَافِيَا التَّوْزِيعَ الْمَكَانِيَّ لِلسُّكَّانِ. | La géographie étudie la répartition spatiale de la population.
+13171 | adjectifs | مُرَقَّطٌ | tacheté, moucheté | adj | C2 | muraqqaṭ | مُرَقَّطَةٌ | لِلنَّمِرِ جِلْدٌ مُرَقَّطٌ. | Le tigre a une peau tachetée.
+13176 | adjectifs | مُدَوٍّ | retentissant, éclatant | adj | C2 | mudaww | مُدَوِّيَةٌ | حَقَّقَ الْفَرِيقُ فَوْزًا مُدَوِّيًا. | L'équipe a remporté une victoire retentissante.
+13191 | adjectifs | ضِمْنِيٌّ | implicite, tacite | adj | C2 | ḍimnī | ضِمْنِيَّةٌ | هُنَاكَ اِتِّفَاقٌ ضِمْنِيٌّ بَيْنَنَا. | Il y a un accord tacite entre nous.
+13216 | adjectifs | عَرَضِيٌّ | accessoire, fortuit | adj | C2 | ʿaraḍī | عَرَضِيَّةٌ | كَانَ لِقَاؤُنَا عَرَضِيًّا. | Notre rencontre était fortuite.
+13228 | adjectifs | مُتَقَطِّعٌ | intermittent, sporadique | adj | C2 | mutaqaṭṭiʿ | مُتَقَطِّعَةٌ | كَانَتِ الْأَمْطَارُ مُتَقَطِّعَةً. | Les pluies étaient intermittentes.
+13243 | adjectifs | مُتَزَعْزِعٌ | précaire, ébranlé | adj | C2 | mutazaʿziʿ | مُتَزَعْزِعَةٌ | وَضْعُهُمُ الْمَالِيُّ مُتَزَعْزِعٌ. | Leur situation financière est précaire.
+13249 | adjectifs | هَرَمِيٌّ | hiérarchique, pyramidal | adj | C2 | haramī | هَرَمِيَّةٌ | لِلشَّرِكَةِ بِنْيَةٌ هَرَمِيَّةٌ. | L'entreprise a une structure hiérarchique.
+13285 | adjectifs | مُرْتَجَلٌ | improvisé, de fortune | adj | C2 | murtajal | مُرْتَجَلَةٌ | بَنَى النَّاسُ مَأْوًى مُرْتَجَلًا. | Les gens ont construit un abri de fortune.
+13291 | adjectifs | لَاذِعٌ | mordant, acerbe | adj | C2 | lādhiʿ | لَاذِعَةٌ | كَانَ نَقْدُهُ لَاذِعًا. | Sa critique était mordante.
+13331 | adjectifs | مُتَنَافِرٌ | discordant, mal assorti | adj | C2 | mutanāfir | مُتَنَافِرَةٌ | أَلْوَانُ الثَّوْبِ مُتَنَافِرَةٌ. | Les couleurs de la robe sont mal assorties.
+13438 | adjectifs | اِسْتِغْلَالِيٌّ | qui exploite, abusif | adj | C2 | istighlālī | اِسْتِغْلَالِيَّةٌ | لِلشَّرِكَةِ سِيَاسَةٌ اِسْتِغْلَالِيَّةٌ تُجَاهَ الْعُمَّالِ. | L'entreprise mène une politique d'exploitation envers les ouvriers.
+13456 | adjectifs | لَا يُمْحَى | indélébile, ineffaçable | adj | C2 | lā yumḥā | - | تَرَكَتْ هٰذِهِ الْحَادِثَةُ أَثَرًا لَا يُمْحَى. | Cet événement a laissé une trace indélébile.
+13489 | adjectifs | مُصَاحِبٌ | concomitant, accompagnant | adj | C2 | muṣāḥib | مُصَاحِبَةٌ | الْأَعْرَاضُ الْمُصَاحِبَةُ لِلْمَرَضِ خَفِيفَةٌ. | Les symptômes qui accompagnent la maladie sont légers.
+12537 | adjectifs | نَمُوذَجِيٌّ | exemplaire, modèle | adj | B1 | namūdhajī | نَمُوذَجِيَّةٌ | هٰذَا طَالِبٌ نَمُوذَجِيٌّ فِي أَخْلَاقِهِ. | C'est un élève modèle par sa conduite.
+12576 | adjectifs | مُتَكَرِّرٌ | répété, fréquent | adj | B1 | mutakarrir | مُتَكَرِّرَةٌ | زِيَارَاتُهُ إِلَيْنَا مُتَكَرِّرَةٌ. | Ses visites chez nous sont fréquentes.
+12796 | adjectifs | مُعْتَمِدٌ | dépendant (de), qui compte sur | adj | B1 | muʿtamid | مُعْتَمِدَةٌ · مُعْتَمِدُونَ | الطِّفْلُ مُعْتَمِدٌ عَلَى أُمِّهِ فِي كُلِّ شَيْءٍ. | L'enfant dépend de sa mère en tout.
+12837 | adjectifs | لَا يُمْكِنُ التَّنَبُّؤُ بِهِ | imprévisible | adj | B1 | lā yumkin at-tanabbuʾ bih | - | الطَّقْسُ فِي الْجَبَلِ لَا يُمْكِنُ التَّنَبُّؤُ بِهِ. | Le temps en montagne est imprévisible.
+13530 | adjectifs | مُسْتَهْلِكٌ لِلْوَقْتِ | chronophage, qui prend du temps | adj | B1 | mustahlik lil-waqt | - | تَرْجَمَةُ الْكُتُبِ عَمَلٌ مُسْتَهْلِكٌ لِلْوَقْتِ. | Traduire des livres est un travail qui prend du temps.
+13564 | couleurs | لَيْمُونِيٌّ | jaune citron | adj | B1 | laymūnī | لَيْمُونِيَّةٌ | لَبِسَتْ أُخْتِي ثَوْبًا لَيْمُونِيَّ اللَّوْنِ. | Ma sœur a mis une robe jaune citron.
+12769 | manger-boire | مُفْرِطُ النُّضْجِ | trop mûr, blet | adj | B2 | mufriṭ an-nuḍj | - | اِشْتَرَيْتُ مَوْزًا مُفْرِطَ النُّضْجِ. | J'ai acheté des bananes trop mûres.
+12771 | adjectifs | مُرْتَعِشٌ | tremblant, tremblotant | adj | B2 | murtaʿish | مُرْتَعِشَةٌ · مُرْتَعِشُونَ | كَانَ صَوْتُ الْعَجُوزِ مُرْتَعِشًا. | La voix du vieillard tremblait.
+12772 | adjectifs | مُلْتَوٍ | tordu, tortueux | adj | B2 | multaw | مُلْتَوِيَةٌ | كَانَ الْفَرْعُ مُلْتَوِيًا مِنْ شِدَّةِ الرِّيَاحِ. | La branche était tordue par la force des vents.
+12776 | adjectifs | مُنْحَدِرٌ | en pente, incliné | adj | B2 | munḥadir | مُنْحَدِرَةٌ | سَقْفُ الْبَيْتِ مُنْحَدِرٌ. | Le toit de la maison est en pente.
+12848 | adjectifs | مُجْدٍ | fructueux, rentable | adj | B2 | mujd | مُجْدِيَةٌ | كَانَتِ الزِّيَارَةُ مُجْدِيَةً. | La visite a été fructueuse.
+12927 | adjectifs | عَدِيمُ الْمَوْهِبَةِ | sans talent | adj | B2 | ʿadīm al-mawhiba | - | لَيْسَ الْوَلَدُ عَدِيمَ الْمَوْهِبَةِ بَلْ كَسُولًا. | Le garçon n'est pas sans talent, il est paresseux.
+12941 | adjectifs | قَابِلٌ لِلْمُقَارَنَةِ | comparable | adj | B2 | qābil lil-muqārana | - | هٰذَا الْمُنْتَجُ قَابِلٌ لِلْمُقَارَنَةِ بِغَيْرِهِ. | Ce produit est comparable à d'autres.
+13012 | couleurs | عُنَّابِيٌّ | bordeaux, grenat | adj | B2 | ʿunnābī | عُنَّابِيَّةٌ | لَبِسَ الْمُعَلِّمُ رَبْطَةَ عُنُقٍ عُنَّابِيَّةً. | L'enseignant portait une cravate bordeaux.
+13348 | adjectifs | لَا يَنْكَسِرُ | incassable | adj | B2 | lā yankasir | - | هٰذَا الزُّجَاجُ لَا يَنْكَسِرُ. | Ce verre est incassable.
+13497 | adjectifs | غَيْرُ حَقِيقِيٍّ | irréel, factice | adj | B2 | ghayr ḥaqīqī | - | بَدَا لِي الْمَشْهَدُ غَيْرَ حَقِيقِيٍّ. | La scène m'a semblé irréelle.
+13515 | couleurs | بَيَاضٌ | blancheur, blanc | n | B2 | bayāḍ | - | يُدْهِشُنِي بَيَاضُ الثَّلْجِ. | La blancheur de la neige m'émerveille.
+13521 | adjectifs | قُبْحٌ | laideur | n | B2 | qubḥ | - | قُبْحُ الْوَجْهِ لَا يُنْقِصُ مِنْ قَدْرِ الْإِنْسَانِ. | La laideur du visage ne diminue pas la valeur d'une personne.
+13533 | adjectifs | لَافِتٌ لِلنَّظَرِ | accrocheur, qui attire l'œil | adj | B2 | lāfit lin-naẓar | - | كَانَ الْإِعْلَانُ لَافِتًا لِلنَّظَرِ. | La publicité attirait l'œil.
+13540 | adjectifs | عَالَمِيُّ الْمُسْتَوَى | de niveau mondial | adj | B2 | ʿālamī al-mustawā | - | هٰذِهِ جَامِعَةٌ عَالَمِيَّةُ الْمُسْتَوَى. | C'est une université de niveau mondial.
+13571 | adjectifs | عَلَى دِرَايَةٍ تَامَّةٍ | parfaitement au courant | adj | B2 | ʿalā dirāya tāmma | - | هُوَ عَلَى دِرَايَةٍ تَامَّةٍ بِالْمُشْكِلَةِ. | Il est parfaitement au courant du problème.
+13593 | liaison | بِسُطُوعٍ | avec éclat, brillamment | adv | B1 | bi-suṭūʿ | - | تَلْمَعُ النُّجُومُ بِسُطُوعٍ فِي سَمَاءِ الصَّحْرَاءِ. | Les étoiles brillent avec éclat dans le ciel du désert.
+13625 | liaison | عَلَى حِينِ غِرَّةٍ | à l'improviste, de façon inattendue | adv | B1 | ʿalā ḥīn ghirra | - | هَاجَمَ الْعَدُوُّ الْمَدِينَةَ عَلَى حِينِ غِرَّةٍ. | L'ennemi a attaqué la ville à l'improviste.
+13594 | liaison | بِشَكْلٍ شَائِعٍ | couramment, communément | adv | B1 | bi-shakl shāʾiʿ | - | يُسْتَعْمَلُ هٰذَا الْمُصْطَلَحُ بِشَكْلٍ شَائِعٍ. | Ce terme est couramment employé.
+13601 | liaison | بِإِسْهَابٍ | longuement, en détail | adv | B2 | bi-ishāb | - | تَحَدَّثَ الْوَزِيرُ بِإِسْهَابٍ عَنِ الْمَشْرُوعِ. | Le ministre a parlé longuement du projet.
+13603 | liaison | بِلَهْفَةٍ | fébrilement, avec impatience | adv | B2 | bi-lahfa | - | اِنْتَظَرَ الْأَطْفَالُ الْعِيدَ بِلَهْفَةٍ. | Les enfants ont attendu l'Aïd avec impatience.
+13119 | liaison | بِلَا مُسَاعَدَةٍ | sans aide | adv | C1 | bi-lā musāʿada | - | أَنْجَزَ الطِّفْلُ الْوَاجِبَ بِلَا مُسَاعَدَةٍ. | L'enfant a fait ses devoirs sans aide.
+12574 | adjectifs | مَرْئِيٌّ | visible | adj | B2 | marʾī | مَرْئِيَّةٌ | النُّجُومُ مَرْئِيَّةٌ فِي اللَّيْلِ الصَّافِي. | Les étoiles sont visibles par une nuit claire.
+12540 | adjectifs | مَضْبُوطٌ | exact, juste | adj | B1 | maḍbūṭ | مَضْبُوطَةٌ | هٰذَا هُوَ الْمَوْعِدُ الْمَضْبُوطُ لِلرِّحْلَةِ. | C'est la date exacte du voyage.
+12633 | adjectifs | رَفِيعُ الْمُسْتَوَى | de haut niveau, superbe | adj | B2 | rafīʿ al-mustawā | - | قَدَّمَ الْفَرِيقُ أَدَاءً رَفِيعَ الْمُسْتَوَى. | L'équipe a offert une performance de haut niveau.
+12730 | adjectifs | مُمِيتٌ | mortel, fatal | adj | B2 | mumīt | مُمِيتَةٌ | كَانَ السُّمُّ مُمِيتًا. | Le poison était mortel.
+12812 | adjectifs | مَلْحُوظٌ | marqué, sensible | adj | B2 | malḥūẓ | مَلْحُوظَةٌ | حَدَثَ تَحَسُّنٌ مَلْحُوظٌ فِي صِحَّتِهِ. | Une nette amélioration est survenue dans sa santé.
+12831 | adjectifs | جَامِحٌ | fougueux, indomptable | adj | B2 | jāmiḥ | جَامِحَةٌ | كَانَ الْحِصَانُ جَامِحًا. | Le cheval était fougueux.
+12854 | adjectifs | مُوحِشٌ | lugubre, sinistre | adj | B2 | mūḥish | مُوحِشَةٌ | كَانَ الْبَيْتُ الْمَهْجُورُ مُوحِشًا. | La maison abandonnée était sinistre.
+12862 | adjectifs | تَقْدِيرِيٌّ | estimatif, approximatif | adj | B2 | taqdīrī | تَقْدِيرِيَّةٌ | السِّعْرُ تَقْدِيرِيٌّ وَلَيْسَ نِهَائِيًّا. | Le prix est estimatif et non définitif.
+12990 | adjectifs | تَكْرَارِيٌّ | répétitif | adj | B2 | takrārī | تَكْرَارِيَّةٌ | كَانَ الْعَمَلُ فِي الْمَصْنَعِ تَكْرَارِيًّا. | Le travail à l'usine était répétitif.
+13382 | adjectifs | مُتَرَنِّحٌ | chancelant, titubant | adj | B2 | mutaranniḥ | مُتَرَنِّحَةٌ | سَارَ الرَّجُلُ مُتَرَنِّحًا. | L'homme marchait en titubant.
+13166 | adjectifs | مُتَهَالِكٌ | délabré, branlant | adj | C2 | mutahālik | مُتَهَالِكَةٌ | يَسْكُنُونَ فِي بَيْتٍ مُتَهَالِكٍ. | Ils habitent dans une maison délabrée.
+13522 | adjectifs | عَبَثِيٌّ | absurde, insensé | adj | C1 | ʿabathī | عَبَثِيَّةٌ | رَأَى الْكَاتِبُ الْحَيَاةَ عَبَثِيَّةً. | L'écrivain voyait la vie comme absurde.
+12852 | adjectifs | قَابِلٌ لِلتَّصَوُّرِ | concevable | adj | C1 | qābil lit-taṣawwur | - | هٰذَا الِاحْتِمَالُ قَابِلٌ لِلتَّصَوُّرِ. | Cette éventualité est concevable.
+12858 | adjectifs | يُمْكِنُ الِاسْتِغْنَاءُ عَنْهُ | dont on peut se passer | adj | C1 | yumkin al-istighnāʾ ʿanh | - | هٰذَا الْجِهَازُ يُمْكِنُ الِاسْتِغْنَاءُ عَنْهُ. | On peut se passer de cet appareil.
+13074 | adjectifs | لَا يُحْسَدُ عَلَيْهِ | peu enviable | adj | C1 | lā yuḥsad ʿalayh | - | هُوَ فِي مَوْقِفٍ لَا يُحْسَدُ عَلَيْهِ. | Il est dans une situation peu enviable.
+13238 | adjectifs | غَيْرُ مَقْصُودٍ | involontaire, non intentionnel | adj | C1 | ghayr maqṣūd | - | كَانَ الْخَطَأُ غَيْرَ مَقْصُودٍ. | L'erreur n'était pas voulue.
+13296 | adjectifs | مُبْهَمٌ | vague, énigmatique | adj | C2 | mubham | مُبْهَمَةٌ | كَانَتْ إِجَابَتُهُ مُبْهَمَةً. | Sa réponse était vague.
+13258 | adjectifs | تَوَافُقِيٌّ | consensuel | adj | C2 | tawāfuqī | تَوَافُقِيَّةٌ | اِتَّخَذُوا قَرَارًا تَوَافُقِيًّا. | Ils ont pris une décision consensuelle.
+13406 | adjectifs | لِيفِيٌّ | fibreux, riche en fibres | adj | C2 | līfī | لِيفِيَّةٌ | الْأَطْعِمَةُ اللِّيفِيَّةُ مُفِيدَةٌ لِلْهَضْمِ. | Les aliments fibreux sont bons pour la digestion.
+12616 | adjectifs | عُلْوِيٌّ | du dessus, supérieur | adj | B2 | ʿulwī | عُلْوِيَّةٌ | وَضَعْتُ الْكُتُبَ فِي الرَّفِّ الْعُلْوِيِّ. | J'ai rangé les livres sur l'étagère du haut.
+12973 | couleurs | فُسْفُورِيٌّ | fluo, phosphorescent | adj | B2 | fusfūrī | فُسْفُورِيَّةٌ | يَلْبَسُ الْعُمَّالُ سُتَرًا فُسْفُورِيَّةً. | Les ouvriers portent des gilets fluo.
+13239 | adjectifs | مُشَوَّشٌ | flou, brouillé | adj | B2 | mushawwash | مُشَوَّشَةٌ | كَانَتِ الصُّورَةُ مُشَوَّشَةً. | L'image était floue.
+13508 | adjectifs | مُتَنَاهِي الصِّغَرِ | minuscule, infime | adj | B2 | mutanāhī aṣ-ṣighar | - | الْجَرَاثِيمُ مُتَنَاهِيَةُ الصِّغَرِ. | Les microbes sont infiniment petits.
+13516 | adjectifs | حَسَنُ الذَّوْقِ | de bon goût | adj | B2 | ḥasan adh-dhawq | - | هِيَ سَيِّدَةٌ حَسَنَةُ الذَّوْقِ فِي لِبَاسِهَا. | C'est une dame de bon goût dans sa façon de s'habiller.
+13543 | adjectifs | خَالٍ مِنَ الْمَشَاكِلِ | sans problème | adj | B2 | khāl min al-mashākil | - | كَانَتِ الرِّحْلَةُ خَالِيَةً مِنَ الْمَشَاكِلِ. | Le voyage s'est passé sans problème.
+13570 | adjectifs | يُنْصَحُ بِهِ بِشِدَّةٍ | vivement recommandé | adj | B2 | yunṣaḥ bih bi-shidda | - | هٰذَا الْمَطْعَمُ يُنْصَحُ بِهِ بِشِدَّةٍ. | Ce restaurant est vivement recommandé.
+12754 | adjectifs | مُشَبَّعٌ بِالْمَاءِ | détrempé, imbibé d'eau | adj | B2 | mushabbaʿ bil-māʾ | - | الْأَرْضُ مُشَبَّعَةٌ بِالْمَاءِ بَعْدَ الْمَطَرِ. | Le sol est détrempé après la pluie.
+13420 | adjectifs | مُخْتَلُّ التَّوَازُنِ | déséquilibré, de travers | adj | C1 | mukhtall at-tawāzun | - | الْمِيزَانُ مُخْتَلُّ التَّوَازُنِ. | La balance est déséquilibrée.
+13453 | adjectifs | غَيْرُ مُعَقَّدٍ | simple, sans complications | adj | C1 | ghayr muʿaqqad | - | هٰذَا الْإِجْرَاءُ غَيْرُ مُعَقَّدٍ. | Cette démarche est simple.
+13161 | adjectifs | لَا دَاعِيَ لَهُ | superflu, sans nécessité | adj | C2 | lā dāʿiya lah | - | هٰذَا الْكَلَامُ لَا دَاعِيَ لَهُ. | Ces paroles sont superflues.
+13186 | adjectifs | نَاشِئٌ | naissant, émergent | adj | C2 | nāshiʾ | نَاشِئَةٌ | تَدْعَمُ الدَّوْلَةُ الصِّنَاعَاتِ النَّاشِئَةَ. | L'État soutient les industries émergentes.
+13306 | adjectifs | شَكْلِيٌّ | de pure forme, formel | adj | C2 | shaklī | شَكْلِيَّةٌ | كَانَتْ زِيَارَتُهُ شَكْلِيَّةً. | Sa visite était de pure forme.
++ | emotions | مُرْتَبِكٌ | confus, troublé | adj | B2 | murtabik | مُرْتَبِكَةٌ · مُرْتَبِكُونَ | وَقَفَ الطَّالِبُ مُرْتَبِكًا أَمَامَ الْأَسْئِلَةِ. | L'étudiant est resté troublé devant les questions.
++ | emotions | مُبْتَسِمٌ | souriant | adj | B1 | mubtasim | مُبْتَسِمَةٌ · مُبْتَسِمُونَ | دَخَلَ الطَّبِيبُ الْغُرْفَةَ مُبْتَسِمًا. | Le médecin est entré dans la pièce en souriant.
++ | emotions | مُبْهِجٌ | réjouissant, joyeux | adj | B2 | mubhij | مُبْهِجَةٌ | كَانَ خَبَرُ نَجَاحِكَ مُبْهِجًا. | La nouvelle de ta réussite était réjouissante.
++ | adjectifs | مُتَعَجِّلٌ | pressé, hâtif | adj | B2 | mutaʿajjil | مُتَعَجِّلَةٌ · مُتَعَجِّلُونَ | لَا تَكُنْ مُتَعَجِّلًا فِي حُكْمِكَ. | Ne sois pas hâtif dans ton jugement.
++ | adjectifs | مُحَيِّرٌ | déroutant, déconcertant | adj | B2 | muḥayyir | مُحَيِّرَةٌ | كَانَ السُّؤَالُ مُحَيِّرًا لِلطُّلَّابِ. | La question déroutait les étudiants.
++ | adjectifs | مُنْفَرِدٌ | seul, isolé | adj | B2 | munfarid | مُنْفَرِدَةٌ · مُنْفَرِدُونَ | جَلَسَ الشَّيْخُ مُنْفَرِدًا تَحْتَ الشَّجَرَةِ. | Le vieil homme s'est assis seul sous l'arbre.
++ | couleurs | أُرْجُوَانِيٌّ | pourpre | adj | B2 | urjuwānī | أُرْجُوَانِيَّةٌ | لَبِسَ الْمَلِكُ عَبَاءَةً أُرْجُوَانِيَّةً. | Le roi a porté un manteau pourpre.
++ | couleurs | عَسَلِيٌّ | couleur miel, noisette | adj | B1 | ʿasalī | عَسَلِيَّةٌ | لِلْفَتَاةِ عَيْنَانِ عَسَلِيَّتَانِ. | La jeune fille a les yeux noisette.
++ | couleurs | زَاهٍ | vif, éclatant | adj | B2 | zāh | زَاهِيَةٌ | تُحِبُّ الْفَتَاةُ الْأَلْوَانَ الزَّاهِيَةَ. | La fille aime les couleurs vives.
++ | couleurs | مُزَخْرَفٌ | orné, décoré | adj | B2 | muzakhraf | مُزَخْرَفَةٌ | الْبَابُ الْقَدِيمُ مُزَخْرَفٌ بِنُقُوشٍ جَمِيلَةٍ. | La vieille porte est ornée de beaux motifs.
+12836 | adjectifs | غَيْرُ شَيِّقٍ | sans intérêt, peu captivant | adj | B1 | ghayr shayyiq | - | كَانَ الْكِتَابُ غَيْرَ شَيِّقٍ. | Le livre n'était pas captivant.
+12821 | adjectifs | مُجْهِدٌ | éprouvant, stressant | adj | B1 | mujhid | مُجْهِدَةٌ | كَانَ الْعَمَلُ مُجْهِدًا لِلْأَعْصَابِ. | Le travail était éprouvant pour les nerfs.
+12908 | adjectifs | غَيْرُ جَذَّابٍ | peu attrayant | adj | B2 | ghayr jadhdhāb | - | كَانَ الْعَرْضُ غَيْرَ جَذَّابٍ. | L'offre n'était pas attrayante.
+12914 | adjectifs | فَاتِرُ الْحَمَاسِ | peu enthousiaste, tiède | adj | B2 | fātir al-ḥamās | - | كَانَ الْجُمْهُورُ فَاتِرَ الْحَمَاسِ. | Le public était peu enthousiaste.
+12911 | adjectifs | عَلَى حَالِهِ | inchangé, tel quel | adj | B2 | ʿalā ḥālih | - | بَقِيَ الْوَضْعُ عَلَى حَالِهِ. | La situation est restée inchangée.
+13509 | manger-boire | هُلَامِيٌّ | gélatineux, mou | adj | C1 | hulāmī | هُلَامِيَّةٌ | قَوَامُ الْحَلْوَى هُلَامِيٌّ. | La consistance du dessert est gélatineuse.
+13444 | manger-boire | مُتَكَتِّلٌ | grumeleux | adj | C1 | mutakattil | مُتَكَتِّلَةٌ | صَارَ الْحَسَاءُ مُتَكَتِّلًا. | La soupe est devenue grumeleuse.
+13384 | couleurs | تُرَابِيٌّ | terreux, couleur de terre | adj | C1 | turābī | تُرَابِيَّةٌ | لِلْحَائِطِ لَوْنٌ تُرَابِيٌّ. | Le mur a une couleur terre.
+13224 | nature | حَجَرِيٌّ | pierreux, de pierre | adj | C1 | ḥajarī | حَجَرِيَّةٌ | الْأَرْضُ حَجَرِيَّةٌ لَا تَصْلُحُ لِلزِّرَاعَةِ. | Le sol est pierreux et ne convient pas à l'agriculture.

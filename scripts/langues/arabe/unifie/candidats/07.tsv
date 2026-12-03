@@ -1,0 +1,611 @@
+n	français	nature	niveau	thème anglais	anglais
+6440	quitter l'hôtel	expr	B1	vacances	to check out
+6442	pendant la nuit ; du jour au lendemain	adv	B1	vacances	overnight
+6444	algue	n	B1	vacances	seaweed
+6448	attraction touristique	n	B1	vacances	tourist attraction
+6452	aérogare	n	B1	vacances	terminal
+6453	décollage	n	B1	vacances	takeoff
+6454	boutique de souvenirs	n	B1	vacances	souvenir shop
+6465	lanterne	n	B1	vacances	lantern
+6468	maison de vacances	n	B1	vacances	holiday home
+6469	villa	n	B1	vacances	villa
+6478	service en chambre	n	B1	vacances	room service
+6481	cuisine locale	n	B1	vacances	local cuisine
+6483	carnet de voyage	n	B1	vacances	travel diary
+6485	souvenirs (mémoire)	n	B1	vacances	memories
+6489	louer un vélo	expr	B1	vacances	hire a bike
+6492	période des fêtes	n	B1	vacances	holiday season
+6494	station balnéaire	n	B1	vacances	holiday resort
+6496	vacances de mi-trimestre	n	B1	vacances	half-term
+6502	randonnée palmée, snorkeling	n	B1	vacances	snorkelling
+6503	planche à voile	n	B1	vacances	windsurfing
+6504	kitesurf	n	B1	vacances	kitesurfing
+6505	scooter des mers	n	B1	vacances	jet ski
+6508	bronzage	n	B1	vacances	suntan
+6509	réchaud de camping	n	B1	vacances	camping stove
+6511	trekking, randonnée	n	B1	vacances	trekking
+6512	télésiège	n	B1	vacances	chairlift
+6514	téléphérique	n	B1	vacances	cable car
+6517	paquebot de croisière	n	B1	vacances	cruise ship
+6518	détente	n	B1	vacances	relaxation
+6519	court séjour	n	B1	vacances	short break
+6525	brochure de voyage	n	B1	vacances	travel brochure
+6528	photos de vacances	n	B1	vacances	holiday snaps
+6533	cabine de plage	n	B1	vacances	beach hut
+6536	tyrolienne	n	B1	vacances	zip line
+6538	randonnée à poney	n	B1	vacances	pony trekking
+6539	vacances à vélo	n	B1	vacances	cycling holiday
+6545	hammam	n	B1	vacances	hammam
+6546	jacuzzi, bain à remous	n	B1	vacances	hot tub
+6549	bord de piscine	n	B1	vacances	poolside
+6551	arrivée anticipée	n	B1	vacances	early check-in
+6552	départ tardif	n	B1	vacances	late check-out
+6557	produit anti-moustiques	n	B1	vacances	insect repellent
+6558	moustiquaire	n	B1	vacances	mosquito net
+6562	préparation des bagages	n	B1	vacances	packing
+6570	campeur ; camping-car	n	B1	vacances	camper
+6572	voyage organisé	n	B1	vacances	package tour
+6576	matelas pneumatique	n	B1	vacances	air mattress
+6577	lampe frontale	n	B1	vacances	head torch
+6580	sac isotherme	n	B1	vacances	cool bag
+6586	porte-bagages	n	B1	vacances	luggage rack
+6588	suite nuptiale	n	B1	vacances	honeymoon suite
+6590	numéro de réservation	n	B1	vacances	booking reference
+6591	frais d'annulation	n	B1	vacances	cancellation fee
+6593	prix de la chambre	n	B1	vacances	room rate
+6595	village de vacances	n	B1	vacances	holiday camp
+6600	croisière fluviale	n	B1	vacances	river cruise
+6601	audioguide	n	B1	vacances	audio guide
+6603	centre d'accueil des visiteurs	n	B1	vacances	visitor centre
+6606	avez-vous des chambres libres ?	expr	B1	vacances	do you have any vacancies
+6607	hors saison	adv	B1	vacances	out of season
+6413	combinaison de plongée	n	B2	vacances	wetsuit
+6425	surf des neiges	n	B2	vacances	snowboard
+6427	se ressourcer	v	B2	vacances	to recharge
+6430	de dernière minute	adj	B2	vacances	last-minute
+6433	vacancier	n	B2	vacances	holidaymaker
+6438	nomade	n	B2	vacances	nomad
+6441	chambre libre	n	B2	vacances	vacancy
+6449	objets trouvés	n	B2	vacances	lost property
+6450	place côté fenêtre	n	B2	vacances	window seat
+6451	escale	n	B2	vacances	stopover
+6457	canyon	n	B2	vacances	canyon
+6460	marais	n	B2	vacances	marsh
+6461	marécage	n	B2	vacances	swamp
+6470	burkini	n	B2	vacances	burkini
+6473	jetée	n	B2	vacances	pier
+6474	port de plaisance	n	B2	vacances	marina
+6479	demi-pension	n	B2	vacances	half board
+6480	pension complète	n	B2	vacances	full board
+6486	omra	n	B2	vacances	umrah
+6487	hajj (grand pèlerinage)	n	B2	vacances	hajj
+6488	voyager léger	expr	B2	vacances	travel light
+6490	incontournable	n	B2	vacances	must-see
+6491	attrape-touristes	n	B2	vacances	tourist trap
+6510	randonnée (longue)	n	B2	vacances	trek
+6515	résidence secondaire	n	B2	vacances	second home
+6520	décrocher de tout	expr	B2	vacances	to get away from it all
+6521	recharger ses batteries	expr	B2	vacances	to recharge your batteries
+6522	lézarder au soleil	expr	B2	vacances	to soak up the sun
+6526	voyagiste	n	B2	vacances	tour operator
+6534	tour des îles	n	B2	vacances	island hopping
+6535	descente en rappel	n	B2	vacances	abseiling
+6537	deltaplane	n	B2	vacances	hang-gliding
+6548	piscine à débordement	n	B2	vacances	infinity pool
+6555	concierge (d'hôtel)	n	B2	vacances	concierge
+6556	groom	n	B2	vacances	bellboy
+6559	déprime de la rentrée	n	B2	vacances	holiday blues
+6563	yacht, voilier	n	B2	vacances	yacht
+6564	suite (hôtel)	n	B2	vacances	suite
+6565	terrain de camping	n	B2	vacances	campground
+6582	en location (sans repas), en gestion libre	adj	B2	vacances	self-catering
+6585	coffre-fort (d'hôtel, de banque)	n	B2	vacances	safe deposit box
+6592	client qui ne se présente pas	n	B2	vacances	no-show
+6597	écrivain voyageur	n	B2	vacances	travel writer
+6434	vacances à la maison	n	C1	vacances	staycation
+6443	lumière des étoiles	n	C1	vacances	starlight
+6458	dune	n	C1	vacances	dune
+6463	récif	n	C1	vacances	reef
+6566	canot, dériveur	n	C1	vacances	dinghy
+6575	tapis de sol	n	C1	vacances	groundsheet
+6567	piscine en plein air	n	C2	vacances	lido
+5163	devoirs	n	A1	ecole	homework
+5221	heure du déjeuner	n	A1	ecole	lunchtime
+5226	ciseaux	n	A1	ecole	scissors
+5237	lever la main	expr	A1	ecole	to raise your hand
+5288	élémentaire	adj	A1	ecole	elementary
+5449	crayons de couleur	n	A1	ecole	colouring pencils
+5455	faire ses devoirs	expr	A1	ecole	to do your homework
+5460	pourriez-vous répéter ?	expr	A1	ecole	could you repeat that
+5461	je ne comprends pas	expr	A1	ecole	I don't understand
+5462	je ne sais pas	expr	A1	ecole	I don't know
+5463	pourriez-vous parler plus lentement ?	expr	A1	ecole	could you speak more slowly
+5464	qu'est-ce que ça veut dire ?	expr	A1	ecole	what does it mean
+5465	comment dit-on… ?	expr	A1	ecole	how do you say
+5467	à l'école	adv	A1	ecole	at school
+5170	école maternelle	n	A2	ecole	nursery school
+5171	collège, lycée	n	A2	ecole	secondary school
+5172	lycée	n	A2	ecole	high school
+5174	année scolaire	n	A2	ecole	school year
+5175	tableau noir	n	A2	ecole	blackboard
+5177	trousse	n	A2	ecole	pencil case
+5178	cartable	n	A2	ecole	schoolbag
+5180	cahier d'exercices	n	A2	ecole	exercise book
+5181	calculatrice	n	A2	ecole	calculator
+5183	cours d'arts plastiques	n	A2	ecole	art class
+5184	EPS	n	A2	ecole	PE
+5186	langue étrangère	n	A2	ecole	foreign language
+5187	orthographe	n	A2	ecole	spelling
+5188	quiz, interrogation	n	A2	ecole	quiz
+5201	sortie scolaire	n	A2	ecole	school trip
+5203	cantine	n	A2	ecole	canteen
+5215	école privée	n	A2	ecole	private school
+5223	uniforme scolaire	n	A2	ecole	school uniform
+5224	taille-crayon	n	A2	ecole	sharpener
+5225	bâton de colle	n	A2	ecole	glue stick
+5227	surligneur	n	A2	ecole	highlighter
+5228	feutre	n	A2	ecole	felt-tip pen
+5229	marqueur	n	A2	ecole	marker
+5232	classeur	n	A2	ecole	binder
+5234	examen oral	n	A2	ecole	oral exam
+5235	examen écrit	n	A2	ecole	written exam
+5257	journée sportive	n	A2	ecole	sports day
+5259	cantine scolaire	n	A2	ecole	school canteen
+5260	repas de la cantine	n	A2	ecole	school dinner
+5261	panier-repas	n	A2	ecole	packed lunch
+5262	laboratoire de sciences	n	A2	ecole	science lab
+5263	salle informatique	n	A2	ecole	computer room
+5264	souligner	v	A2	ecole	to underline
+5266	dictée	n	A2	ecole	dictation
+5280	premier de la classe	expr	A2	ecole	top of the class
+5289	adjectif	n	A2	ecole	adjective
+5293	majuscule	n	A2	ecole	capital letter
+5294	travail scolaire	n	A2	ecole	schoolwork
+5295	correspondant	n	A2	ecole	penfriend
+5422	stylo plume	n	A2	ecole	fountain pen
+5424	trombone	n	A2	ecole	paper clip
+5425	punaise	n	A2	ecole	drawing pin
+5426	ruban adhésif, scotch	n	A2	ecole	sticky tape
+5432	table de multiplication	n	A2	ecole	times table
+5439	crayon de couleur (gras)	n	A2	ecole	crayon
+5450	portail de l'école	n	A2	ecole	school gate
+5451	car scolaire	n	A2	ecole	school bus
+5456	suivre une formation	expr	A2	ecole	to do a course
+5459	passer un examen	expr	A2	ecole	to take an exam
+5468	au crayon	adv	A2	ecole	in pencil
+5469	réussir un examen	expr	A2	ecole	to pass an exam
+5470	rater un examen, échouer à un examen	expr	A2	ecole	to fail an exam
+5474	collège (US)	n	A2	ecole	middle school
+5164	obtenir son diplôme	v	B1	ecole	to graduate
+5166	prendre des notes	expr	B1	ecole	to take notes
+5167	vocabulaire	n	B1	ecole	vocabulary
+5168	tricher	v	B1	ecole	to cheat
+5169	directeur d'école	n	B1	ecole	headteacher
+5173	internat	n	B1	ecole	boarding school
+5176	craie	n	B1	ecole	chalk
+5179	manuel scolaire	n	B1	ecole	textbook
+5182	biologie	n	B1	ecole	biology
+5185	informatique	n	B1	ecole	computer science
+5189	bulletin scolaire	n	B1	ecole	report card
+5193	campus	n	B1	ecole	campus
+5200	retenue, colle	n	B1	ecole	detention
+5202	réunion parents-professeurs	n	B1	ecole	parents' evening
+5204	gymnase	n	B1	ecole	gymnasium
+5205	casier	n	B1	ecole	locker
+5206	école coranique	n	B1	ecole	Quran school
+5207	révisions	n	B1	ecole	revision
+5208	fiche, carte mémoire	n	B1	ecole	flashcard
+5209	apprenant	n	B1	ecole	learner
+5210	cours en ligne	n	B1	ecole	online course
+5214	directrice d'école	n	B1	ecole	headmistress
+5218	assistant d'éducation	n	B1	ecole	teaching assistant
+5220	année universitaire, année scolaire	n	B1	ecole	academic year
+5222	registre d'appel	n	B1	ecole	register
+5230	rapporteur	n	B1	ecole	protractor
+5231	équerre	n	B1	ecole	set square
+5233	examen blanc	n	B1	ecole	mock exam
+5238	enseignement religieux	n	B1	ecole	religious education
+5246	dortoir	n	B1	ecole	dormitory
+5247	amphithéâtre	n	B1	ecole	lecture hall
+5255	sortie pédagogique	n	B1	ecole	field trip
+5256	journée portes ouvertes	n	B1	ecole	open day
+5265	dicter	v	B1	ecole	to dictate
+5267	compréhension écrite	n	B1	ecole	reading comprehension
+5275	cours du soir	n	B1	ecole	evening class
+5281	chouchou du prof	n	B1	ecole	teacher's pet
+5290	comparatif	n	B1	ecole	comparative
+5291	superlatif	n	B1	ecole	superlative
+5292	ponctuation	n	B1	ecole	punctuation
+5296	adverbe	n	B1	ecole	adverb
+5297	antonyme	n	B1	ecole	antonym
+5298	virgule	n	B1	ecole	comma
+5299	consonne	n	B1	ecole	consonant
+5300	article défini	n	B1	ecole	definite article
+5301	article indéfini	n	B1	ecole	indefinite article
+5302	examinateur	n	B1	ecole	examiner
+5303	expression idiomatique	n	B1	ecole	idiom
+5304	infinitif	n	B1	ecole	infinitive
+5305	verbe modal	n	B1	ecole	modal verb
+5306	verbe à particule	n	B1	ecole	phrasal verb
+5307	panneau d'affichage	n	B1	ecole	noticeboard
+5309	préfixe	n	B1	ecole	prefix
+5310	suffixe	n	B1	ecole	suffix
+5311	point d'interrogation	n	B1	ecole	question mark
+5312	questionnaire	n	B1	ecole	questionnaire
+5313	réécrire	v	B1	ecole	to rewrite
+5314	camarade d'école	n	B1	ecole	schoolmate
+5315	voyelle	n	B1	ecole	vowel
+5396	fiche d'exercices	n	B1	ecole	worksheet
+5398	soustraction	n	B1	ecole	subtraction
+5405	bloc-notes	n	B1	ecole	notepad
+5420	faire l'appel	expr	B1	ecole	to take the register
+5421	stylo-bille, bic	n	B1	ecole	biro
+5423	perforatrice	n	B1	ecole	hole punch
+5427	tableau blanc interactif	n	B1	ecole	interactive whiteboard
+5434	feuille de réponses	n	B1	ecole	answer sheet
+5435	à choix multiples	adj	B1	ecole	multiple choice
+5441	retrouvailles d'anciens élèves	n	B1	ecole	school reunion
+5442	cours particulier	n	B1	ecole	private lesson
+5443	soutien scolaire	n	B1	ecole	tutoring
+5444	activité périscolaire, garderie	n	B1	ecole	after-school club
+5448	liste de lectures	n	B1	ecole	reading list
+5453	réfectoire	n	B1	ecole	dining hall
+5457	faire des études supérieures, préparer un diplôme	expr	B1	ecole	to do a degree
+5471	faire de gros efforts	expr	B1	ecole	to try hard
+5473	diplôme de fin d'études secondaires (US)	n	B1	ecole	high school diploma
+5165	bourse d'études	n	B2	ecole	scholarship
+5190	cursus universitaire	n	B2	ecole	degree course
+5191	master	n	B2	ecole	master's degree
+5194	frais de scolarité	n	B2	ecole	tuition fees
+5195	maître de conférences	n	B2	ecole	lecturer
+5196	travaux dirigés	n	B2	ecole	tutorial
+5197	travaux notés	n	B2	ecole	coursework
+5211	apprentissage en ligne	n	B2	ecole	e-learning
+5212	apprentissage autonome	n	B2	ecole	self-study
+5213	système éducatif	n	B2	ecole	education system
+5216	lycée sélectif (GB)	n	B2	ecole	grammar school
+5217	directeur adjoint	n	B2	ecole	deputy head
+5219	professeur remplaçant	n	B2	ecole	supply teacher
+5236	session de rattrapage	n	B2	ecole	resit
+5239	sociologie	n	B2	ecole	sociology
+5240	psychologie	n	B2	ecole	psychology
+5242	fiche de préparation	n	B2	ecole	lesson plan
+5243	étudiant de licence	n	B2	ecole	undergraduate
+5245	résidence universitaire	n	B2	ecole	hall of residence
+5251	admission	n	B2	ecole	admission
+5252	concours d'entrée	n	B2	ecole	entrance exam
+5253	renvoyé, exclu	adj	B2	ecole	expelled
+5258	remise des prix	n	B2	ecole	prize-giving
+5270	instruction à la maison	n	B2	ecole	homeschooling
+5271	enseignement à distance	n	B2	ecole	distance learning
+5274	formation des adultes	n	B2	ecole	adult education
+5276	formation professionnelle	n	B2	ecole	vocational training
+5277	besoins éducatifs particuliers	n	B2	ecole	special needs
+5278	troubles de l'apprentissage	n	B2	ecole	learning difficulties
+5279	dyslexie	n	B2	ecole	dyslexia
+5282	bûcheur, polar	n	B2	ecole	swot
+5283	potasser	v	B2	ecole	to swot up
+5284	bachoter	v	B2	ecole	to cram
+5285	faire l'école buissonnière	expr	B2	ecole	to play truant
+5286	que des excellentes notes	expr	B2	ecole	straight A's
+5287	se remettre à niveau en	v	B2	ecole	to brush up on
+5308	participe	n	B2	ecole	participle
+5316	alphabétique	adj	B2	ecole	alphabetical
+5317	apostrophe	n	B2	ecole	apostrophe
+5319	deux-points	n	B2	ecole	colon
+5320	point-virgule	n	B2	ecole	semicolon
+5321	conjonction	n	B2	ecole	conjunction
+5322	déterminant	n	B2	ecole	determiner
+5323	dortoir ; résidence universitaire	n	B2	ecole	dorm
+5324	optionnel ; électif	adj	B2	ecole	elective
+5325	point d'exclamation	n	B2	ecole	exclamation mark
+5326	première personne	n	B2	ecole	first person
+5327	deuxième personne	n	B2	ecole	second person
+5328	troisième personne	n	B2	ecole	third person
+5329	note de bas de page	n	B2	ecole	footnote
+5331	trait d'union	n	B2	ecole	hyphen
+5335	guillemets	n	B2	ecole	inverted commas
+5338	gribouillage	n	B2	ecole	scribble
+5339	barre oblique	n	B2	ecole	slash
+5341	syllabe	n	B2	ecole	syllable
+5343	module	n	B2	ecole	module
+5376	faute de frappe	n	B2	ecole	typo
+5379	webinaire	n	B2	ecole	webinar
+5387	abréviation	n	B2	ecole	abbreviation
+5388	italique	n	B2	ecole	italics
+5411	minuscules	n	B2	ecole	lower case
+5428	professeur principal	n	B2	ecole	form tutor
+5429	association des étudiants, foyer étudiant	n	B2	ecole	students' union
+5430	classes de première et terminale	n	B2	ecole	sixth form
+5437	exclamation	n	B2	ecole	exclamation
+5440	braille	n	B2	ecole	braille
+5447	capacité de concentration	n	B2	ecole	attention span
+5452	dame qui fait traverser les enfants	n	B2	ecole	lollipop lady
+5454	petite boutique de friandises (dans une école)	n	B2	ecole	tuck shop
+5458	faire le calcul	expr	B2	ecole	to do the maths
+5192	doctorat	n	C1	ecole	PhD
+5241	programme scolaire	n	C1	ecole	curriculum
+5249	président d'université	n	C1	ecole	vice-chancellor
+5268	maîtrise du calcul	n	C1	ecole	numeracy
+5273	formation tout au long de la vie	n	C1	ecole	lifelong learning
+5332	mettre en retrait (un paragraphe)	v	C1	ecole	to indent
+5337	élève responsable ; préfet	n	C1	ecole	prefect
+5344	bibliographie	n	C1	ecole	bibliography
+5347	lettres et sciences humaines	n	C1	ecole	humanities
+5352	transcription	n	C1	ecole	transcription
+5355	immersion	n	C1	ecole	immersion
+5361	conditionnel	adj	C1	ecole	conditional
+5374	grammatical	adj	C1	ecole	grammatical
+5383	glossaire	n	C1	ecole	glossary
+5390	paraphraser	v	C1	ecole	to paraphrase
+5394	phonétique	adj	C1	ecole	phonetic
+5401	annotation	n	C1	ecole	annotation
+5407	intonation	n	C1	ecole	intonation
+5415	jeu de mots	n	C1	ecole	wordplay
+5431	école privée prestigieuse (en Angleterre)	n	C1	ecole	public school
+5445	instructif	adj	C1	ecole	instructive
+5472	mieux comprendre, se faire une idée de	expr	C1	ecole	to gain insight into
+5336	attribut (grammaire)	adj	C2	ecole	predicative
+5359	interdisciplinaire	adj	C2	ecole	interdisciplinary
+5368	idiomatique	adj	C2	ecole	idiomatic
+5373	épithète (grammaire)	adj	C2	ecole	attributive
+5384	institut universitaire technique (polytechnic)	n	C2	ecole	polytechnic
+5402	inflexion, flexion	n	C2	ecole	inflection
+5413	appellation	n	C2	ecole	appellation
+4322	e-mail, courriel	n	A1	travail	email
+4599	au travail	adv	A1	travail	at work
+4306	CV	n	A2	travail	CV
+4317	télétravailler	expr	A2	travail	work from home
+4323	appel téléphonique	n	A2	travail	phone call
+4325	appel vidéo	n	A2	travail	video call
+4349	imprimante	n	A2	travail	printer
+4355	heures de bureau	n	A2	travail	office hours
+4365	salle de réunion	n	A2	travail	meeting room
+4389	compétences	n	A2	travail	skills
+4405	carte de visite	n	A2	travail	business card
+4584	avoir une réunion	expr	A2	travail	to have a meeting
+4593	remplir un formulaire	expr	A2	travail	to fill in a form
+4604	postuler à un emploi	expr	A2	travail	to apply for a job
+4606	pense-bête autocollant, papillon adhésif	n	A2	travail	sticky note
+4609	travailler dur	expr	A2	travail	to work hard
+4610	travail acharné	n	A2	travail	hard work
+4303	embaucher	v	B1	travail	to hire
+4304	postuler à	v	B1	travail	to apply for
+4305	entretien d'embauche	n	B1	travail	job interview
+4307	à temps plein	adj	B1	travail	full-time
+4308	à temps partiel	adj	B1	travail	part-time
+4309	au chômage	adj	B1	travail	unemployed
+4310	être responsable de	expr	B1	travail	to be in charge of
+4311	diriger une entreprise	expr	B1	travail	to run a business
+4314	heures supplémentaires	n	B1	travail	overtime
+4315	prendre un jour de congé	expr	B1	travail	to take a day off
+4316	carrière	n	B1	travail	career
+4318	télétravail	n	B1	travail	remote work
+4319	réunion du personnel	n	B1	travail	staff meeting
+4326	voyage d'affaires	n	B1	travail	business trip
+4330	augmentation de salaire	n	B1	travail	pay rise
+4332	flexible	adj	B1	travail	flexible
+4334	équipe de nuit	n	B1	travail	night shift
+4335	offre d'emploi	n	B1	travail	job offer
+4336	annonce d'emploi	n	B1	travail	job advert
+4337	lettre de motivation	n	B1	travail	cover letter
+4339	temporaire	adj	B1	travail	temporary
+4341	recherche d'emploi	n	B1	travail	job hunting
+4348	photocopieuse	n	B1	travail	photocopier
+4350	agrafeuse	n	B1	travail	stapler
+4356	travail d'équipe	n	B1	travail	teamwork
+4362	chef d'équipe	n	B1	travail	team leader
+4366	équipe de jour	n	B1	travail	day shift
+4372	arrêt maladie	n	B1	travail	sick leave
+4375	formulaire de candidature	n	B1	travail	application form
+4376	recruteur (en entretien)	n	B1	travail	interviewer
+4383	agence pour l'emploi	n	B1	travail	job centre
+4388	responsabilités	n	B1	travail	responsibilities
+4391	diplômes, qualifications	n	B1	travail	qualifications
+4406	transférer (un mail)	v	B1	travail	to forward
+4408	boîte de réception	n	B1	travail	inbox
+4409	tableur	n	B1	travail	spreadsheet
+4414	priorité	n	B1	travail	priority
+4415	dès que possible	expr	B1	travail	ASAP
+4419	RH (ressources humaines)	n	B1	travail	HR
+4433	non rémunéré	adj	B1	travail	unpaid
+4443	payé, rémunéré	adj	B1	travail	paid
+4444	photocopie	n	B1	travail	photocopy
+4445	se spécialiser	v	B1	travail	to specialise
+4528	voiture de fonction	n	B1	travail	company car
+4530	classeur à tiroirs, meuble de classement	n	B1	travail	filing cabinet
+4532	visioconférence	n	B1	travail	video conference
+4534	stage de formation	n	B1	travail	training course
+4541	pot de départ	n	B1	travail	leaving party
+4549	associé	n	B1	travail	business partner
+4550	objectif de vente	n	B1	travail	sales target
+4561	semaine de travail	n	B1	travail	working week
+4562	conditions de travail	n	B1	travail	working conditions
+4563	fête de bureau	n	B1	travail	office party
+4564	formation du personnel	n	B1	travail	staff training
+4569	salle de conférence	n	B1	travail	conference room
+4571	intervenant invité	n	B1	travail	guest speaker
+4574	politique de l'entreprise	n	B1	travail	company policy
+4582	faire des heures supplémentaires	expr	B1	travail	to do overtime
+4585	acquérir de l'expérience	expr	B1	travail	to gain experience
+4586	cordialement	expr	B1	travail	kind regards
+4587	veuillez agréer mes salutations distinguées (destinataire nommé)	expr	B1	travail	yours sincerely
+4591	se fixer un objectif	expr	B1	travail	to set a goal
+4592	signer un contrat	expr	B1	travail	to sign a contract
+4595	prendre des congés	expr	B1	travail	to take time off
+4598	pour affaires	adv	B1	travail	on business
+4600	de service, de garde	adj	B1	travail	on duty
+4603	par écrit	adv	B1	travail	in writing
+4607	absent du bureau ; message d'absence	adj	B1	travail	out of office
+4615	atteindre un objectif	expr	B1	travail	to achieve a goal
+4312	charge de travail	n	B2	travail	workload
+4313	respecter un délai	expr	B2	travail	to meet a deadline
+4320	ordre du jour	n	B2	travail	agenda
+4324	conférence téléphonique	n	B2	travail	conference call
+4327	congés annuels	n	B2	travail	annual leave
+4328	congé maternité	n	B2	travail	maternity leave
+4331	fiche de paie	n	B2	travail	payslip
+4333	horaires de bureau	adj	B2	travail	nine-to-five
+4338	période d'essai	n	B2	travail	probation period
+4340	intérimaire	n	B2	travail	temp
+4342	parcours professionnel	n	B2	travail	career path
+4344	fonctions, tâches	n	B2	travail	duties
+4345	ressources humaines	n	B2	travail	human resources
+4347	open space	n	B2	travail	open-plan office
+4351	paperasse	n	B2	travail	paperwork
+4354	équilibre vie pro-vie perso	n	B2	travail	work-life balance
+4357	productif	adj	B2	travail	productive
+4358	non qualifié	adj	B2	travail	unskilled
+4361	lieu de travail	n	B2	travail	workplace
+4363	siège social	n	B2	travail	head office
+4364	box (bureau)	n	B2	travail	cubicle
+4367	travail posté, en équipes	n	B2	travail	shift work
+4368	CDD	n	B2	travail	fixed-term contract
+4369	CDI	n	B2	travail	permanent contract
+4371	avantages (en nature)	n	B2	travail	perks
+4373	congé paternité	n	B2	travail	paternity leave
+4378	recrutement	n	B2	travail	recruitment
+4379	virer	v	B2	travail	to sack
+4381	licencié (économique)	adj	B2	travail	redundant
+4382	demandeur d'emploi	n	B2	travail	jobseeker
+4384	allocation chômage	n	B2	travail	unemployment benefit
+4387	fiche de poste	n	B2	travail	job description
+4390	compétences relationnelles	n	B2	travail	soft skills
+4395	collaborer	v	B2	travail	to collaborate
+4396	collaboration	n	B2	travail	collaboration
+4400	horaires flexibles	n	B2	travail	flexitime
+4401	en télétravail	expr	B2	travail	WFH
+4403	réseauter	v	B2	travail	to network
+4404	réseautage	n	B2	travail	networking
+4407	mettre en copie	v	B2	travail	to cc
+4410	note de service	n	B2	travail	memo
+4411	réunion d'information, briefing	n	B2	travail	briefing
+4413	travail multitâche	n	B2	travail	multitasking
+4416	rater une échéance	expr	B2	travail	to miss a deadline
+4417	feuille de temps	n	B2	travail	time sheet
+4420	assistant(e) de direction	n	B2	travail	PA
+4421	start-up, jeune pousse	n	B2	travail	startup
+4423	espace de coworking	n	B2	travail	coworking space
+4424	vendredi décontracté	n	B2	travail	casual Friday
+4425	fontaine à eau	n	B2	travail	water cooler
+4428	égalité salariale	n	B2	travail	equal pay
+4431	pause dans la carrière	n	B2	travail	career break
+4432	sécurité de l'emploi	n	B2	travail	job security
+4434	sous-payé	adj	B2	travail	underpaid
+4435	surmené	adj	B2	travail	overworked
+4437	travailleur manuel	n	B2	travail	manual worker
+4440	activité d'appoint	n	B2	travail	side hustle
+4442	surmenage	n	B2	travail	overwork
+4446	restauration (service traiteur)	n	B2	travail	catering
+4447	certification, attestation	n	B2	travail	certification
+4448	de bureau	adj	B2	travail	clerical
+4449	adjoint	n	B2	travail	deputy
+4451	non professionnel, amateur	adj	B2	travail	non-professional
+4452	organisateur	n	B2	travail	organiser
+4456	bien payé	adj	B2	travail	well-paid
+4457	administrateur	n	B2	travail	administrator
+4460	coordinateur	n	B2	travail	coordinator
+4464	agenda ; planificateur	n	B2	travail	planner
+4467	liste de contrôle	n	B2	travail	checklist
+4483	machine à écrire	n	B2	travail	typewriter
+4487	PDG, directeur général	n	B2	travail	chief executive
+4491	sans emploi	adj	B2	travail	jobless
+4498	trousse à outils, boîte à outils	n	B2	travail	toolkit
+4501	poste de travail	n	B2	travail	workstation
+4505	journée de travail	n	B2	travail	workday
+4512	bulldozer	n	B2	travail	bulldozer
+4516	espace de travail	n	B2	travail	workspace
+4525	bourrage papier	n	B2	travail	paper jam
+4526	donner sa démission, poser son préavis	expr	B2	travail	to hand in your notice
+4529	fauteuil pivotant	n	B2	travail	swivel chair
+4533	supérieur hiérarchique direct	n	B2	travail	line manager
+4535	chaîne de production	n	B2	travail	production line
+4536	brouillon, ébauche	n	B2	travail	draft
+4546	congé parental	n	B2	travail	parental leave
+4547	mal payé	adj	B2	travail	low-paid
+4548	sur place	adj	B2	travail	on-site
+4551	argumentaire de vente	n	B2	travail	sales pitch
+4553	baisse de salaire	n	B2	travail	pay cut
+4554	écart de salaire	n	B2	travail	pay gap
+4558	évolution de carrière	n	B2	travail	career move
+4559	permis de travail	n	B2	travail	work permit
+4560	éthique du travail, ardeur au travail	n	B2	travail	work ethic
+4565	renforcement de l'esprit d'équipe	n	B2	travail	team building
+4566	séance de remue-méninges	n	B2	travail	brainstorming session
+4567	rapport d'avancement	n	B2	travail	progress report
+4573	code de conduite	n	B2	travail	code of conduct
+4579	préretraite, retraite anticipée	n	B2	travail	early retirement
+4580	régime de retraite	n	B2	travail	pension scheme
+4581	retraite de l'État	n	B2	travail	state pension
+4583	toucher un mot à quelqu'un	expr	B2	travail	to have a word with someone
+4588	à qui de droit	expr	B2	travail	to whom it may concern
+4589	répondre aux attentes	expr	B2	travail	to meet expectations
+4590	parvenir à un accord	expr	B2	travail	to reach an agreement
+4594	tenir un registre, garder une trace	expr	B2	travail	to keep a record
+4597	au nom de, de la part de	prep	B2	travail	on behalf of
+4601	qui n'est pas de service	adj	B2	travail	off duty
+4602	en avance (sur le planning)	adj	B2	travail	ahead of schedule
+4605	contrat à durée déterminée, CDD	n	B2	travail	temporary contract
+4608	hautement qualifié	adj	B2	travail	highly skilled
+4611	savoir-faire	n	B2	travail	know-how
+4614	s'attaquer à un problème	expr	B2	travail	to tackle a problem
+4616	tableau de service, planning	n	B2	travail	roster
+4321	compte rendu (de réunion)	n	C1	travail	minutes
+4346	chasseur de têtes	n	C1	travail	headhunter
+4359	licenciement	n	C1	travail	dismissal
+4374	droit à congés	n	C1	travail	holiday entitlement
+4385	rétrogradation	n	C1	travail	demotion
+4393	bilan de performance	n	C1	travail	performance review
+4398	débrayage	n	C1	travail	walkout
+4418	paie, masse salariale	n	C1	travail	payroll
+4427	plafond de verre	n	C1	travail	glass ceiling
+4436	employé de bureau (col blanc)	adj	C1	travail	white-collar
+4450	relationnel	adj	C1	travail	interpersonal
+4455	peiner, trimer	v	C1	travail	to toil
+4461	initié ; quelqu'un de la maison	n	C1	travail	insider
+4466	main-d'œuvre	n	C1	travail	manpower
+4470	collaborateur	n	C1	travail	collaborator
+4473	prédécesseur	n	C1	travail	predecessor
+4484	peu professionnel	adj	C1	travail	unprofessional
+4490	flux de travail, organisation du travail	n	C1	travail	workflow
+4503	broyeur (de documents)	n	C1	travail	shredder
+4508	source de motivation	n	C1	travail	motivator
+4513	chariot élévateur	n	C1	travail	forklift
+4518	mentorat	n	C1	travail	mentorship
+4527	cotisations sociales (au Royaume-Uni)	n	C1	travail	National Insurance
+4538	chargeur (machine) ; manutentionnaire	n	C1	travail	loader
+4545	spécialiste du marketing	n	C1	travail	marketer
+4556	paie, enveloppe de paie	n	C1	travail	wage packet
+4570	discours d'ouverture, allocution principale	n	C1	travail	keynote speech
+4577	entretien de départ	n	C1	travail	exit interview
+4612	bouche-trou, solution provisoire	n	C1	travail	stopgap
+4399	convention collective	n	C2	travail	collective agreement
+4478	praticien	n	C2	travail	practitioner
+4485	arrêt de travail	n	C2	travail	stoppage
+4497	répartiteur	n	C2	travail	dispatcher
+4511	personne nommée	n	C2	travail	appointee
+4524	volant (d'inertie)	n	C2	travail	flywheel
+4622	caissier	n	A1	metiers	cashier
+4617	plombier	n	A2	metiers	plumber
+4618	électricien	n	A2	metiers	electrician
+4619	mécanicien	n	A2	metiers	mechanic
+4620	pompier	n	A2	metiers	firefighter
+4621	chef cuisinier	n	A2	metiers	chef
+4623	facteur	n	A2	metiers	postman
+4624	coiffeur, coiffeuse	n	A2	metiers	hairdresser
+4625	agent d'entretien	n	A2	metiers	cleaner
+4626	jardinier	n	A2	metiers	gardener
+4627	baby-sitter	n	A2	metiers	babysitter
+4665	serveuse	n	A2	metiers	waitress
+4667	conducteur de bus	n	A2	metiers	bus driver
+4674	fleuriste	n	A2	metiers	florist
+4691	chauffeur de taxi	n	A2	metiers	taxi driver
+4707	ouvrier d'usine	n	A2	metiers	factory worker
+4731	chauffeur routier (US)	n	A2	metiers	truck driver
+4732	conducteur de train	n	A2	metiers	train driver
+4737	homme d'affaires	n	A2	metiers	businessman
+4738	femme d'affaires	n	A2	metiers	businesswoman
+4822	mécanicien automobile	n	A2	metiers	car mechanic
+4839	factrice	n	A2	metiers	postwoman
+4628	réceptionniste	n	B1	metiers	receptionist
+4629	interprète	n	B1	metiers	interpreter

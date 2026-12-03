@@ -1,0 +1,611 @@
+n	français	nature	niveau	thème anglais	anglais
+6731	lumière du jour	n	B1	ville	daylight
+6732	stationnement	n	B1	ville	parking
+6733	résidentiel	adj	B1	ville	residential
+6734	virage, embranchement	n	B1	ville	turning
+6762	immeuble de bureaux	n	B1	ville	office block
+6764	kiosque	n	B1	ville	kiosk
+6771	toilettes pour dames	n	B1	ville	the ladies
+6772	toilettes pour hommes	n	B1	ville	the gents
+6773	toilettes pour personnes handicapées	n	B1	ville	disabled toilet
+6776	stationnement réservé aux personnes handicapées	n	B1	ville	disabled parking
+6778	camion-poubelle (US)	n	B1	ville	garbage truck
+6780	parking couvert (US)	n	B1	ville	parking garage
+6781	en construction	adj	B1	ville	under construction
+6625	monument, point de repère	n	B2	ville	landmark
+6639	zone industrielle	n	B2	ville	industrial area
+6640	lotissement, cité	n	B2	ville	housing estate
+6645	conseil municipal, mairie	n	B2	ville	council
+6659	accessible à pied	expr	B2	ville	within walking distance
+6661	maison de ville	n	B2	ville	townhouse
+6664	contractuel	n	B2	ville	traffic warden
+6666	passage souterrain	n	B2	ville	underpass
+6667	passerelle	n	B2	ville	footbridge
+6669	vélos en libre-service	n	B2	ville	bike sharing
+6670	vie nocturne	n	B2	ville	nightlife
+6672	palais de justice	n	B2	ville	courthouse
+6673	bord du trottoir	n	B2	ville	kerb
+6674	caniveau ; gouttière	n	B2	ville	gutter
+6677	parking à étages	n	B2	ville	multi-storey car park
+6680	tour d'habitation	n	B2	ville	tower block
+6681	immeuble de grande hauteur	n	B2	ville	high-rise
+6686	échafaudage	n	B2	ville	scaffolding
+6690	silhouette de la ville	n	B2	ville	skyline
+6695	bidonville, taudis	n	B2	ville	slum
+6699	cité HLM	n	B2	ville	council estate
+6700	logement social	n	B2	ville	social housing
+6701	taux de criminalité	n	B2	ville	crime rate
+6707	périphérique, rocade	n	B2	ville	ring road
+6724	ville nouvelle	n	B2	ville	new town
+6735	salon de coiffure (pour hommes)	n	B2	ville	barbershop
+6737	cabine ; stand	n	B2	ville	booth
+6738	carrefour, intersection	n	B2	ville	intersection
+6739	paver	v	B2	ville	to pave
+6740	rampe (d'accès)	n	B2	ville	ramp
+6741	salon (de coiffure, de beauté)	n	B2	ville	salon
+6744	petit restaurant ; dîneur	n	B2	ville	diner
+6765	salon de tatouage	n	B2	ville	tattoo parlour
+6767	urbanisé	adj	B2	ville	built-up
+6770	plaque d'égout	n	B2	ville	manhole cover
+6774	porte à tambour	n	B2	ville	revolving door
+6779	benne à ordures (US)	n	B2	ville	dumpster
+6641	quartiers défavorisés du centre	n	C1	ville	inner city
+6644	municipal	adj	C1	ville	municipal
+6691	urbanisation	n	C1	ville	urbanisation
+6694	abandonné, en ruine	adj	C1	ville	derelict
+6703	conseiller municipal	n	C1	ville	councillor
+6711	piétonnier	adj	C1	ville	pedestrianised
+6718	mégapole	n	C1	ville	megacity
+6722	grande banlieue	n	C1	ville	commuter belt
+6736	bains publics, hammam	n	C1	ville	bathhouse
+6745	façade	n	C1	ville	facade
+6752	passerelle, allée piétonne	n	C1	ville	walkway
+6755	route à quatre voies	n	C1	ville	dual carriageway
+6761	borne, potelet	n	C1	ville	bollard
+6769	bordure de trottoir	n	C1	ville	kerbstone
+6698	embourgeoisement	n	C2	ville	gentrification
+6750	signalisation	n	C2	ville	signage
+6840	meilleur ami	n	A1	gens-lieux	best friend
+6855	tout le monde	pron	A1	gens-lieux	everyone
+6787	bavarder	v	A2	gens-lieux	to chat
+6793	montrer du doigt	expr	A2	gens-lieux	to point at
+6803	fontaine	n	A2	gens-lieux	fountain
+6816	cycliste	n	A2	gens-lieux	cyclist
+6831	place de parking	n	A2	gens-lieux	parking space
+6838	sourire à	v	A2	gens-lieux	smile at
+6839	se faire des amis	expr	A2	gens-lieux	make friends
+6915	centre sportif	n	A2	gens-lieux	sports centre
+6918	patinoire	n	A2	gens-lieux	ice rink
+6924	parc à thème	n	A2	gens-lieux	theme park
+6926	aire de pique-nique	n	A2	gens-lieux	picnic area
+6938	cafétéria	n	A2	gens-lieux	cafeteria
+6939	snack	n	A2	gens-lieux	snack bar
+6942	épicerie	n	A2	gens-lieux	grocer's
+6943	épicerie du coin	n	A2	gens-lieux	corner shop
+6949	animalerie	n	A2	gens-lieux	pet shop
+6957	abribus	n	A2	gens-lieux	bus shelter
+6975	dernier étage	n	A2	gens-lieux	top floor
+6782	nouveau venu	n	B1	gens-lieux	newcomer
+6783	habitant du coin	n	B1	gens-lieux	local
+6784	passant	n	B1	gens-lieux	passer-by
+6785	faire signe d'approcher	v	B1	gens-lieux	to beckon
+6786	hocher la tête	v	B1	gens-lieux	to nod
+6788	errer, flâner	v	B1	gens-lieux	to wander
+6789	tomber sur quelqu'un	expr	B1	gens-lieux	to bump into
+6790	passer voir	expr	B1	gens-lieux	to drop by
+6791	passer rapidement	expr	B1	gens-lieux	to pop in
+6794	dévisager	v	B1	gens-lieux	to stare
+6795	jeter un coup d'œil	v	B1	gens-lieux	to glance
+6796	tourniquet	n	B1	gens-lieux	turnstile
+6797	hall	n	B1	gens-lieux	lobby
+6798	cour intérieure	n	B1	gens-lieux	courtyard
+6800	boulevard	n	B1	gens-lieux	boulevard
+6801	avenue	n	B1	gens-lieux	avenue
+6802	monument	n	B1	gens-lieux	monument
+6820	froncer les sourcils	v	B1	gens-lieux	to frown
+6821	faire un geste	v	B1	gens-lieux	to gesture
+6825	villageois	n	B1	gens-lieux	villager
+6832	distributeur automatique	n	B1	gens-lieux	vending machine
+6837	faire la queue	v	B1	gens-lieux	queue up
+6842	accueillant	adj	B1	gens-lieux	welcoming
+6844	lieu public	n	B1	gens-lieux	public place
+6845	propriété privée	n	B1	gens-lieux	private property
+6849	milliardaire	n	B1	gens-lieux	billionaire
+6850	génie	n	B1	gens-lieux	genius
+6853	personne âgée	n	B1	gens-lieux	senior citizen
+6892	pleurnichard	n	B1	gens-lieux	crybaby
+6893	copieur	n	B1	gens-lieux	copycat
+6911	station de lavage	n	B1	gens-lieux	car wash
+6912	laverie automatique	n	B1	gens-lieux	launderette
+6913	institut de beauté	n	B1	gens-lieux	beauty salon
+6914	bar à ongles	n	B1	gens-lieux	nail bar
+6917	terrain de golf	n	B1	gens-lieux	golf course
+6919	opéra (bâtiment)	n	B1	gens-lieux	opera house
+6920	salle de concert	n	B1	gens-lieux	concert hall
+6921	boîte de nuit	n	B1	gens-lieux	nightclub
+6922	casino	n	B1	gens-lieux	casino
+6925	terrain pour caravanes	n	B1	gens-lieux	caravan park
+6933	maison de retraite	n	B1	gens-lieux	care home
+6935	abri, refuge	n	B1	gens-lieux	shelter
+6936	motel	n	B1	gens-lieux	motel
+6940	poissonnerie	n	B1	gens-lieux	fishmonger's
+6941	primeur, marchand de fruits et légumes	n	B1	gens-lieux	greengrocer's
+6944	supérette	n	B1	gens-lieux	convenience store
+6945	hypermarché	n	B1	gens-lieux	hypermarket
+6947	magasin d'antiquités	n	B1	gens-lieux	antique shop
+6948	bijouterie	n	B1	gens-lieux	jeweller's
+6950	jardinerie	n	B1	gens-lieux	garden centre
+6956	aire de restauration	n	B1	gens-lieux	food court
+6971	salle des professeurs	n	B1	gens-lieux	staffroom
+6972	salle commune, foyer	n	B1	gens-lieux	common room
+6973	vestiaire	n	B1	gens-lieux	cloakroom
+6976	Anglais (homme)	n	B1	gens-lieux	Englishman
+6977	à côté, chez le voisin	expr	B1	gens-lieux	next door
+6792	cancaner, bavarder	v	B2	gens-lieux	to gossip
+6799	grande place	n	B2	gens-lieux	plaza
+6804	place publique	n	B2	gens-lieux	public square
+6815	navetteur, navetteuse	n	B2	gens-lieux	commuter
+6817	automobiliste	n	B2	gens-lieux	motorist
+6822	bord de la route	n	B2	gens-lieux	roadside
+6823	périphérie, abords	n	B2	gens-lieux	outskirts
+6824	bord de l'eau	n	B2	gens-lieux	waterfront
+6828	faire de l'autostop	v	B2	gens-lieux	to hitchhike
+6829	autostoppeur	n	B2	gens-lieux	hitchhiker
+6830	nid-de-poule	n	B2	gens-lieux	pothole
+6834	vendeur ambulant	n	B2	gens-lieux	street vendor
+6835	mendiant	n	B2	gens-lieux	beggar
+6846	gars, bonhomme	n	B2	gens-lieux	chap
+6848	donneur, donateur	n	B2	gens-lieux	donor
+6851	vétéran, ancien combattant	n	B2	gens-lieux	veteran
+6852	pionnier	n	B2	gens-lieux	pioneer
+6854	icône	n	B2	gens-lieux	icon
+6858	classe supérieure	n	B2	gens-lieux	upper class
+6863	demandeur d'asile	n	B2	gens-lieux	asylum seeker
+6872	retardataire	n	B2	gens-lieux	latecomer
+6876	fauteur de troubles	n	B2	gens-lieux	troublemaker
+6877	fêtard	n	B2	gens-lieux	party animal
+6878	rat de bibliothèque	n	B2	gens-lieux	bookworm
+6885	moulin à paroles	n	B2	gens-lieux	chatterbox
+6887	personne sociable	n	B2	gens-lieux	people person
+6888	personne qui a l'esprit d'équipe	n	B2	gens-lieux	team player
+6891	lambin	n	B2	gens-lieux	slowcoach
+6895	petit malin	n	B2	gens-lieux	wise guy
+6898	mauvais perdant	n	B2	gens-lieux	sore loser
+6899	beau joueur	n	B2	gens-lieux	good sport
+6903	homme de parole	expr	B2	gens-lieux	man of his word
+6907	bazar, marché oriental	n	B2	gens-lieux	bazaar
+6908	souk	n	B2	gens-lieux	souk
+6909	parc des expositions	n	B2	gens-lieux	exhibition centre
+6916	hippodrome	n	B2	gens-lieux	racecourse
+6923	jardin botanique	n	B2	gens-lieux	botanical garden
+6927	site pittoresque	n	B2	gens-lieux	beauty spot
+6929	funérarium, pompes funèbres	n	B2	gens-lieux	funeral home
+6930	couvent	n	B2	gens-lieux	convent
+6934	orphelinat	n	B2	gens-lieux	orphanage
+6937	auberge	n	B2	gens-lieux	inn
+6952	agence d'intérim, agence de placement	n	B2	gens-lieux	employment agency
+6953	quartier d'affaires	n	B2	gens-lieux	business district
+6954	parc d'activités	n	B2	gens-lieux	business park
+6955	zone commerciale	n	B2	gens-lieux	retail park
+6958	aire de stationnement (bord de route)	n	B2	gens-lieux	lay-by
+6959	poste-frontière	n	B2	gens-lieux	border crossing
+6966	planétarium	n	B2	gens-lieux	planetarium
+6968	centre d'appels	n	B2	gens-lieux	call centre
+6969	salle de contrôle	n	B2	gens-lieux	control room
+6978	insulaire, îlien	n	B2	gens-lieux	islander
+6979	vagabond, clochard	n	B2	gens-lieux	tramp
+6989	aborigène	adj	B2	gens-lieux	Aboriginal
+6990	hippie	n	B2	gens-lieux	hippy
+6991	sosie	n	B2	gens-lieux	lookalike
+6805	grand hall	n	C1	gens-lieux	concourse
+6808	périphérie	n	C1	gens-lieux	periphery
+6812	traîner	v	C1	gens-lieux	to loiter
+6826	donner un coup de coude	v	C1	gens-lieux	to nudge
+6836	musicien de rue	n	C1	gens-lieux	busker
+6847	badaud, spectateur	n	C1	gens-lieux	onlooker
+6859	aristocrate	n	C1	gens-lieux	aristocrat
+6866	personne sans attaches	n	C1	gens-lieux	drifter
+6870	dissident	n	C1	gens-lieux	dissident
+6874	lanceur de mode	n	C1	gens-lieux	trendsetter
+6880	amateur de sensations fortes	n	C1	gens-lieux	thrill-seeker
+6883	bouc émissaire	n	C1	gens-lieux	scapegoat
+6889	loup solitaire	n	C1	gens-lieux	lone wolf
+6900	passager qui donne des conseils de conduite	n	C1	gens-lieux	backseat driver
+6904	le sel de la terre, quelqu'un de bien	expr	C1	gens-lieux	salt of the earth
+6910	caserne	n	C1	gens-lieux	barracks
+6932	société de crédit immobilier	n	C1	gens-lieux	building society
+6960	jetée, embarcadère	n	C1	gens-lieux	jetty
+6963	héliport	n	C1	gens-lieux	heliport
+6967	centre de données	n	C1	gens-lieux	data centre
+6981	créole	n	C1	gens-lieux	Creole
+6988	francophone	adj	C1	gens-lieux	francophone
+6811	flâner, déambuler	v	C2	gens-lieux	to saunter
+6865	vagabond, sans-abri	n	C2	gens-lieux	vagrant
+6982	sbire, larbin	n	C2	gens-lieux	minion
+6035	gare	n	A1	voyage	train station
+6042	tourner à gauche	expr	A1	voyage	to turn left
+6376	monter dans le bus	expr	A1	voyage	to get on the bus
+6377	descendre du bus	expr	A1	voyage	to get off the bus
+6378	prendre un taxi	expr	A1	voyage	to take a taxi
+6381	garer la voiture	expr	A1	voyage	to park the car
+6387	à pied	adv	A1	voyage	on foot
+6390	en voiture	adv	A1	voyage	by car
+6391	en train	adv	A1	voyage	by train
+6392	en avion	adv	A1	voyage	by plane
+6393	à vélo	adv	A1	voyage	by bike
+6033	carte d'embarquement	n	A2	voyage	boarding pass
+6034	porte d'embarquement	n	A2	voyage	gate
+6036	billet aller-retour	n	A2	voyage	return ticket
+6037	aller simple	n	A2	voyage	one-way ticket
+6038	à l'étranger	adv	A2	voyage	abroad
+6039	rater (un transport)	v	A2	voyage	to miss
+6040	indications (chemin)	n	A2	voyage	directions
+6041	tout droit	expr	A2	voyage	straight on
+6043	faire ses bagages	v	A2	voyage	to pack
+6050	tramway	n	A2	voyage	tram
+6051	camionnette	n	A2	voyage	van
+6052	hélicoptère	n	A2	voyage	helicopter
+6056	permis de conduire	n	A2	voyage	driving licence
+6103	annulé	adj	A2	voyage	cancelled
+6107	vol direct	n	A2	voyage	direct flight
+6109	ceinture de sécurité	n	A2	voyage	seat belt
+6110	compagnie aérienne	n	A2	voyage	airline
+6112	voiture de location	n	A2	voyage	rental car
+6114	visite guidée	n	A2	voyage	guided tour
+6115	demander son chemin	expr	A2	voyage	to ask for directions
+6116	auberge de jeunesse	n	A2	voyage	youth hostel
+6118	chambre simple	n	A2	voyage	single room
+6119	chambre double	n	A2	voyage	double room
+6124	agent de voyages	n	A2	voyage	travel agent
+6131	faire du tourisme	expr	A2	voyage	to go sightseeing
+6149	frein	n	A2	voyage	brake
+6150	grande route, autoroute (US)	n	A2	voyage	highway
+6244	antivol (de vélo)	n	A2	voyage	bike lock
+6248	pompe à vélo	n	A2	voyage	bicycle pump
+6249	piste cyclable	n	A2	voyage	cycle path
+6255	voiture de sport	n	A2	voyage	sports car
+6257	voiture d'occasion	n	A2	voyage	second-hand car
+6308	carte de bus, abonnement	n	A2	voyage	bus pass
+6312	bus de nuit	n	A2	voyage	night bus
+6326	examen du permis de conduire	n	A2	voyage	driving test
+6330	bus à impériale	n	A2	voyage	double-decker
+6334	vol retour	n	A2	voyage	return flight
+6355	voilier	n	A2	voyage	sailing boat
+6361	étiquette à bagages	n	A2	voyage	luggage tag
+6362	vol retardé	n	A2	voyage	delayed flight
+6363	numéro de vol	n	A2	voyage	flight number
+6367	bagage cabine	n	A2	voyage	cabin bag
+6369	coussin de voyage	n	A2	voyage	travel pillow
+6371	adaptateur de voyage	n	A2	voyage	travel adaptor
+6380	emmener quelqu'un en voiture	expr	A2	voyage	to give someone a lift
+6382	cette place est-elle prise ?	expr	A2	voyage	is this seat taken
+6395	conduire prudemment	expr	A2	voyage	to drive carefully
+6044	décalage horaire	n	B1	voyage	jet lag
+6046	hébergement	n	B1	voyage	accommodation
+6053	autoroute	n	B1	voyage	motorway
+6055	réservoir d'essence	n	B1	voyage	petrol tank
+6057	partir en bateau	v	B1	voyage	sail away
+6058	prix du billet	n	B1	voyage	fare
+6059	place côté couloir	n	B1	voyage	aisle seat
+6060	cabine	n	B1	voyage	cabin
+6061	équipage	n	B1	voyage	crew
+6062	à bord	expr	B1	voyage	on board
+6063	bagage à main	n	B1	voyage	hand luggage
+6064	retrait des bagages	n	B1	voyage	baggage claim
+6065	contrôle de sécurité	n	B1	voyage	security check
+6066	hors taxes	adj	B1	voyage	duty-free
+6070	qui a le mal de mer	adj	B1	voyage	seasick
+6072	voyage en voiture	n	B1	voyage	road trip
+6073	routard	n	B1	voyage	backpacker
+6074	agence de voyages	n	B1	voyage	travel agency
+6076	aller-retour	n	B1	voyage	round trip
+6077	durée du trajet	n	B1	voyage	journey time
+6078	itinéraire, trajet	n	B1	voyage	route
+6080	raccourci	n	B1	voyage	shortcut
+6081	GPS	n	B1	voyage	sat nav
+6083	panne	n	B1	voyage	breakdown
+6084	pneu crevé	n	B1	voyage	flat tyre
+6085	limitation de vitesse	n	B1	voyage	speed limit
+6089	contrôle des passeports	n	B1	voyage	passport control
+6090	salle d'embarquement	n	B1	voyage	departure lounge
+6091	hall des arrivées	n	B1	voyage	arrivals hall
+6092	comptoir d'enregistrement	n	B1	voyage	check-in desk
+6095	train de nuit	n	B1	voyage	overnight train
+6099	location de voiture	n	B1	voyage	car hire
+6100	traversée en ferry	n	B1	voyage	ferry crossing
+6102	voyage sac au dos	n	B1	voyage	backpacking
+6104	embarquement	n	B1	voyage	boarding
+6106	bagages perdus	n	B1	voyage	lost luggage
+6111	carte de réduction (train)	n	B1	voyage	railcard
+6113	guide de conversation	n	B1	voyage	phrasebook
+6117	chambre d'hôtes	n	B1	voyage	B&B
+6120	chambre à deux lits	n	B1	voyage	twin room
+6122	carte-clé	n	B1	voyage	key card
+6123	réveil téléphonique	n	B1	voyage	wake-up call
+6126	basse saison	n	B1	voyage	low season
+6132	visiter les curiosités	expr	B1	voyage	to see the sights
+6135	escapade d'un week-end	n	B1	voyage	weekend break
+6137	passer la frontière	expr	B1	voyage	to cross the border
+6148	avion à réaction, jet	n	B1	voyage	jet
+6151	immigrer	v	B1	voyage	to immigrate
+6152	rail ; chemin de fer	n	B1	voyage	rail
+6153	chemin de fer, voie ferrée	n	B1	voyage	railway
+6154	pare-brise	n	B1	voyage	windscreen
+6230	essuie-glace	n	B1	voyage	windscreen wiper
+6238	minibus	n	B1	voyage	minibus
+6240	guidon	n	B1	voyage	handlebars
+6245	support à vélos, porte-vélos	n	B1	voyage	bike rack
+6256	quatre-quatre	n	B1	voyage	four-wheel drive
+6259	essai sur route	n	B1	voyage	test drive
+6261	porte-gobelet	n	B1	voyage	cup holder
+6271	plaque d'immatriculation	n	B1	voyage	number plate
+6273	frein à main	n	B1	voyage	handbrake
+6274	voiture à boîte manuelle	n	B1	voyage	manual car
+6278	roue de secours	n	B1	voyage	spare wheel
+6285	pompe à essence	n	B1	voyage	petrol pump
+6293	cône de signalisation, plot	n	B1	voyage	traffic cone
+6302	passage à niveau	n	B1	voyage	level crossing
+6304	aire de service	n	B1	voyage	motorway services
+6316	ralentisseur, dos-d'âne	n	B1	voyage	speed bump
+6317	travaux (sur la route)	n	B1	voyage	roadworks
+6318	pneu de secours	n	B1	voyage	spare tyre
+6320	rétroviseur extérieur	n	B1	voyage	wing mirror
+6321	rétroviseur (intérieur)	n	B1	voyage	rear-view mirror
+6322	levier de vitesse	n	B1	voyage	gear stick
+6323	boîte à gants	n	B1	voyage	glove compartment
+6324	pot d'échappement	n	B1	voyage	exhaust pipe
+6329	céder le passage	v	B1	voyage	to give way
+6331	tableau des départs	n	B1	voyage	departure board
+6335	tour de contrôle	n	B1	voyage	control tower
+6336	compagnie aérienne à bas prix	n	B1	voyage	budget airline
+6351	camionnette de livraison	n	B1	voyage	delivery van
+6356	à grande vitesse	adj	B1	voyage	high-speed
+6364	place pour les jambes	n	B1	voyage	legroom
+6365	gilet de sauvetage	n	B1	voyage	life vest
+6366	repas à bord	n	B1	voyage	in-flight meal
+6368	valise à roulettes	n	B1	voyage	wheelie case
+6370	ceinture porte-billets	n	B1	voyage	money belt
+6372	choc culturel	n	B1	voyage	culture shock
+6373	barrière de la langue	n	B1	voyage	language barrier
+6375	classe affaires	n	B1	voyage	business class
+6383	bon voyage, bonne route	expr	B1	voyage	safe journey
+6385	prendre un raccourci	expr	B1	voyage	to take a shortcut
+6386	faire un détour	expr	B1	voyage	to take a detour
+6388	en mer	adv	B1	voyage	at sea
+6394	à toute vitesse	adv	B1	voyage	at full speed
+6396	circulation dense	n	B1	voyage	heavy traffic
+6045	itinéraire	n	B2	voyage	itinerary
+6047	se mettre en route	v	B2	voyage	to set off
+6048	pèlerinage	n	B2	voyage	pilgrimage
+6049	hors des sentiers battus	expr	B2	voyage	off the beaten track
+6054	péage	n	B2	voyage	toll
+6067	correspondance (vol)	n	B2	voyage	connecting flight
+6068	piste (d'aéroport)	n	B2	voyage	runway
+6069	turbulences	n	B2	voyage	turbulence
+6071	qui a le mal des transports	adj	B2	voyage	carsick
+6075	assurance voyage	n	B2	voyage	travel insurance
+6079	détour	n	B2	voyage	detour
+6082	faire de l'auto-stop	expr	B2	voyage	hitch a ride
+6087	demande de visa	n	B2	voyage	visa application
+6088	contrôle aux frontières	n	B2	voyage	border control
+6093	excédent de bagages	n	B2	voyage	excess baggage
+6094	qui souffre du décalage horaire	adj	B2	voyage	jetlagged
+6096	wagon-lit	n	B2	voyage	sleeper car
+6097	consigne	n	B2	voyage	left luggage
+6098	auto-stop	n	B2	voyage	hitchhiking
+6101	traversée, long voyage (en mer)	n	B2	voyage	voyage
+6105	franchise bagages	n	B2	voyage	baggage allowance
+6108	personnel de bord	n	B2	voyage	cabin crew
+6121	avec salle de bains privée	adj	B2	voyage	en suite
+6125	haute saison	n	B2	voyage	peak season
+6127	trop touristique	adj	B2	voyage	touristy
+6128	mal du pays	n	B2	voyage	homesickness
+6129	globe-trotteur	n	B2	voyage	globetrotter
+6133	faire escale	v	B2	voyage	to stop over
+6134	escapade	n	B2	voyage	getaway
+6136	expatrié	n	B2	voyage	expat
+6138	poste de contrôle	n	B2	voyage	checkpoint
+6141	interdiction de voyager	n	B2	voyage	travel ban
+6145	camping de luxe	n	B2	voyage	glamping
+6146	couchsurfing (hébergement chez l'habitant)	n	B2	voyage	couchsurfing
+6147	voyage en Interrail	n	B2	voyage	interrailing
+6155	affaires, effets personnels	n	B2	voyage	belongings
+6156	pare-chocs	n	B2	voyage	bumper
+6157	ferry, bac	n	B2	voyage	ferryboat
+6159	longue distance	adj	B2	voyage	long-distance
+6160	navigation	n	B2	voyage	navigation
+6161	non-fumeur	adj	B2	voyage	non-smoking
+6162	par-dessus bord	adv	B2	voyage	overboard
+6164	pédale	n	B2	voyage	pedal
+6165	scooter ; trottinette	n	B2	voyage	scooter
+6166	naufrage ; épave	n	B2	voyage	shipwreck
+6167	décharger	v	B2	voyage	to unload
+6168	cargaison, fret	n	B2	voyage	cargo
+6169	aviation	n	B2	voyage	aviation
+6170	navette	n	B2	voyage	shuttle
+6171	graisse	n	B2	voyage	grease
+6173	bosse, enfoncement	n	B2	voyage	dent
+6174	compartiment	n	B2	voyage	compartment
+6176	décapotable	n	B2	voyage	convertible
+6181	pneu	n	B2	voyage	tyre
+6184	radeau	n	B2	voyage	raft
+6186	steward, intendant	n	B2	voyage	steward
+6188	motard	n	B2	voyage	biker
+6198	limousine	n	B2	voyage	limo
+6203	crevaison	n	B2	voyage	puncture
+6208	siège arrière	n	B2	voyage	back seat
+6219	phare (de voiture)	n	B2	voyage	headlight
+6227	prix du billet d'avion	n	B2	voyage	airfare
+6239	toit ouvrant	n	B2	voyage	sunroof
+6241	levier de frein	n	B2	voyage	brake lever
+6242	garde-boue	n	B2	voyage	mudguard
+6246	béquille (de vélo, de moto)	n	B2	voyage	kickstand
+6247	chambre à air	n	B2	voyage	inner tube
+6250	galerie (de toit)	n	B2	voyage	roof rack
+6252	monospace	n	B2	voyage	people carrier
+6253	break	n	B2	voyage	estate car
+6254	voiture à hayon, cinq portes	n	B2	voyage	hatchback
+6258	concessionnaire automobile	n	B2	voyage	car dealer
+6260	pare-soleil	n	B2	voyage	sun visor
+6262	caméra embarquée	n	B2	voyage	dashcam
+6263	compteur de vitesse	n	B2	voyage	speedometer
+6265	jauge de carburant	n	B2	voyage	fuel gauge
+6266	voyant d'alerte	n	B2	voyage	warning light
+6267	feux de détresse, warnings	n	B2	voyage	hazard lights
+6268	feux antibrouillard	n	B2	voyage	fog lights
+6270	feux stop	n	B2	voyage	brake lights
+6272	numéro d'immatriculation	n	B2	voyage	registration number
+6275	régulateur de vitesse	n	B2	voyage	cruise control
+6276	direction assistée	n	B2	voyage	power steering
+6277	verrouillage centralisé	n	B2	voyage	central locking
+6280	enjoliveur	n	B2	voyage	hubcap
+6281	pression des pneus	n	B2	voyage	tyre pressure
+6284	antigel	n	B2	voyage	antifreeze
+6286	peinture (d'une voiture)	n	B2	voyage	paintwork
+6292	télécommande de clé	n	B2	voyage	key fob
+6294	glissière de sécurité	n	B2	voyage	crash barrier
+6297	lignes jaunes (stationnement interdit)	n	B2	voyage	double yellow lines
+6299	mini rond-point	n	B2	voyage	mini roundabout
+6301	route à péage	n	B2	voyage	toll road
+6305	parking relais	n	B2	voyage	park and ride
+6306	taxi (sur réservation), VTC	n	B2	voyage	minicab
+6307	taxi londonien	n	B2	voyage	black cab
+6310	portillon (d'accès)	n	B2	voyage	ticket barrier
+6311	voiture-bar	n	B2	voyage	buffet car
+6313	covoiturage	n	B2	voyage	lift share
+6314	bretelle d'accès	n	B2	voyage	slip road
+6315	bande d'arrêt d'urgence	n	B2	voyage	hard shoulder
+6319	cric	n	B2	voyage	jack
+6325	contrôle technique	n	B2	voyage	MOT
+6327	plaques « apprenti conducteur »	n	B2	voyage	L-plates
+6328	vignette automobile, taxe de circulation	n	B2	voyage	road tax
+6332	bagages en soute	n	B2	voyage	hold luggage
+6333	coffre à bagages (en cabine)	n	B2	voyage	overhead locker
+6352	traîneau	n	B2	voyage	sleigh
+6357	en panne ; délabré	adj	B2	voyage	broken-down
+6358	tout-terrain	adj	B2	voyage	off-road
+6359	salle de transit	n	B2	voyage	transit lounge
+6360	scanner corporel	n	B2	voyage	body scanner
+6374	véhicule hybride	n	B2	voyage	hybrid vehicle
+6379	héler un taxi	expr	B2	voyage	to hail a taxi
+6384	prendre le volant	expr	B2	voyage	to take the wheel
+6389	en mouvement, en déplacement	adj	B2	voyage	on the move
+6130	membre de la jet-set	n	C1	voyage	jetsetter
+6142	surtourisme	n	C1	voyage	overtourism
+6163	surréserver	v	C1	voyage	to overbook
+6177	berline	n	C1	voyage	saloon
+6182	péniche	n	C1	voyage	barge
+6189	klaxonner	v	C1	voyage	to honk
+6192	affréter	v	C1	voyage	to charter
+6202	déraper	v	C1	voyage	to skid
+6220	faire une embardée	v	C1	voyage	to swerve
+6225	pousse-pousse, rickshaw	n	C1	voyage	rickshaw
+6243	sacoche (de vélo)	n	C1	voyage	pannier
+6269	pleins phares, feux de route	n	C1	voyage	full beam
+6283	câbles de démarrage	n	C1	voyage	jump leads
+6289	bougie d'allumage	n	C1	voyage	spark plug
+6295	terre-plein central	n	C1	voyage	central reservation
+6300	bouchon, file de voitures	n	C1	voyage	tailback
+6337	voyage inaugural	n	C1	voyage	maiden voyage
+6340	surmultipliée ; (fig.) suractivité	n	C1	voyage	overdrive
+6348	virer, dévier	v	C1	voyage	to veer
+6354	goulet d'étranglement	n	C1	voyage	bottleneck
+6086	envie de voyager	n	C2	voyage	wanderlust
+6194	faire le tour de (en bateau)	v	C2	voyage	to circumnavigate
+6204	cuisine (d'avion, de bateau) ; galère	n	C2	voyage	galley
+6210	quille	n	C2	voyage	keel
+6216	bateau à vapeur	n	C2	voyage	steamship
+6228	alternateur	n	C2	voyage	alternator
+6236	transcontinental	adj	C2	voyage	transcontinental
+6345	automobile, de véhicules	adj	C2	voyage	vehicular
+6466	grandes vacances	n	A1	vacances	summer holidays
+6467	partir en vacances	expr	A1	vacances	go on holiday
+6476	chambre d'hôtel	n	A1	vacances	hotel room
+6495	vacances d'été	n	A1	vacances	summer holiday
+6500	seau et pelle	n	A1	vacances	bucket and spade
+6501	sandales	n	A1	vacances	sandals
+6542	bar	n	A1	vacances	bar
+6547	piscine	n	A1	vacances	pool
+6581	ballon de plage	n	A1	vacances	beach ball
+6584	clé de chambre	n	A1	vacances	room key
+6397	camping	n	A2	vacances	campsite
+6401	bord de mer	n	A2	vacances	seaside
+6402	crème solaire	n	A2	vacances	sunscreen
+6403	maillot de bain	n	A2	vacances	swimsuit
+6404	serviette de plage	n	A2	vacances	beach towel
+6408	carte postale	n	A2	vacances	postcard
+6409	château de sable	n	A2	vacances	sandcastle
+6419	faire du camping	expr	A2	vacances	to go camping
+6421	ski	n	A2	vacances	skiing
+6422	skier	v	A2	vacances	to ski
+6446	barbecue	n	A2	vacances	barbecue
+6447	coquillage	n	A2	vacances	shell
+6456	falaise	n	A2	vacances	cliff
+6471	parasol	n	A2	vacances	beach umbrella
+6472	chapeau de soleil	n	A2	vacances	sunhat
+6475	excursion en bateau	n	A2	vacances	boat trip
+6477	vue sur la mer	n	A2	vacances	sea view
+6482	jour de marché	n	A2	vacances	market day
+6484	album photo	n	A2	vacances	photo album
+6493	sac de voyage	n	A2	vacances	travel bag
+6497	station de ski	n	A2	vacances	ski resort
+6498	bain de soleil	n	A2	vacances	sunbathing
+6499	bikini	n	A2	vacances	bikini
+6506	pédalo	n	A2	vacances	pedalo
+6507	kayak	n	A2	vacances	kayak
+6513	luge (activité)	n	A2	vacances	sledging
+6523	partir à l'étranger	expr	A2	vacances	to go abroad
+6524	réserver des vacances	expr	A2	vacances	to book a holiday
+6527	liste de bagages	n	A2	vacances	packing list
+6529	perche à selfie	n	A2	vacances	selfie stick
+6530	club de vacances	n	A2	vacances	holiday club
+6531	camion de glaces	n	A2	vacances	ice-cream van
+6532	bar de plage, paillote	n	A2	vacances	beach bar
+6540	carnaval	n	A2	vacances	carnival
+6541	feu d'artifice	n	A2	vacances	fireworks
+6543	massage	n	A2	vacances	massage
+6544	sauna	n	A2	vacances	sauna
+6550	chambre avec vue	n	A2	vacances	room with a view
+6553	minibar	n	A2	vacances	minibar
+6554	ne pas déranger	expr	A2	vacances	do not disturb
+6560	la rentrée	expr	A2	vacances	back to school
+6561	retour au travail	expr	A2	vacances	back to work
+6571	vacances scolaires	n	A2	vacances	school holidays
+6573	excursion en car	n	A2	vacances	coach trip
+6578	sentier de randonnée	n	A2	vacances	hiking trail
+6579	couverture de pique-nique	n	A2	vacances	picnic blanket
+6583	hall d'hôtel	n	A2	vacances	hotel lobby
+6587	chambre familiale	n	A2	vacances	family room
+6589	heure de libération de la chambre	n	A2	vacances	check-out time
+6594	gîte	n	A2	vacances	holiday cottage
+6596	guide de voyage	n	A2	vacances	travel guide
+6598	groupe de touristes	n	A2	vacances	tour group
+6599	visite à pied	n	A2	vacances	walking tour
+6602	droit d'entrée	n	A2	vacances	entrance fee
+6604	office de tourisme	n	A2	vacances	tourist office
+6605	j'ai une réservation	expr	A2	vacances	I have a reservation
+6608	cinq étoiles	adj	A2	vacances	five-star
+6398	petite maison de campagne, cottage	n	B1	vacances	cottage
+6399	station balnéaire, complexe hôtelier	n	B1	vacances	resort
+6400	tout compris	adj	B1	vacances	all-inclusive
+6405	chaise longue	n	B1	vacances	deckchair
+6406	transat	n	B1	vacances	sunbed
+6407	coup de soleil	n	B1	vacances	sunburn
+6410	sac de couchage	n	B1	vacances	sleeping bag
+6411	feu de camp	n	B1	vacances	campfire
+6412	planche de surf	n	B1	vacances	surfboard
+6414	faire de la plongée en surface	v	B1	vacances	to snorkel
+6415	naviguer à la voile	v	B1	vacances	to sail
+6416	croisière	n	B1	vacances	cruise
+6417	camping-car	n	B1	vacances	camper van
+6418	sentier	n	B1	vacances	trail
+6420	monter une tente	expr	B1	vacances	to pitch a tent
+6423	remontée mécanique	n	B1	vacances	ski lift
+6424	piste, pente	n	B1	vacances	slope
+6426	spa, centre de bien-être	n	B1	vacances	spa
+6428	partir loin, s'évader	expr	B1	vacances	to get away
+6429	jour férié	n	B1	vacances	bank holiday
+6431	séjour organisé	n	B1	vacances	package holiday
+6432	bronzer	v	B1	vacances	to tan
+6436	guide touristique	n	B1	vacances	tour guide
+6439	défaire ses valises	v	B1	vacances	to unpack

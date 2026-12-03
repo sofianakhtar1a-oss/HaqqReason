@@ -1,0 +1,611 @@
+n	français	nature	niveau	thème anglais	anglais
+7763	éteint, disparu (espèce)	adj	B2	animaux	extinct
+7765	espèce menacée	n	B2	animaux	endangered species
+7767	cruauté envers les animaux	n	B2	animaux	cruelty to animals
+7770	soigneur de zoo	n	B2	animaux	zookeeper
+7777	lynx	n	B2	animaux	lynx
+7778	dromadaire	n	B2	animaux	dromedary
+7780	cerf	n	B2	animaux	stag
+7781	biche	n	B2	animaux	doe
+7782	faon	n	B2	animaux	fawn
+7784	bison	n	B2	animaux	bison
+7786	grand singe	n	B2	animaux	ape
+7788	orang-outan	n	B2	animaux	orangutan
+7789	babouin	n	B2	animaux	baboon
+7790	belette	n	B2	animaux	weasel
+7791	furet	n	B2	animaux	ferret
+7792	mouffette	n	B2	animaux	skunk
+7795	frelon	n	B2	animaux	hornet
+7800	vipère	n	B2	animaux	viper
+7802	triton	n	B2	animaux	newt
+7803	grand corbeau	n	B2	animaux	raven
+7804	pie	n	B2	animaux	magpie
+7806	héron	n	B2	animaux	heron
+7808	rossignol	n	B2	animaux	nightingale
+7810	branchie	n	B2	animaux	gill
+7814	omnivore	n	B2	animaux	omnivore
+7815	hibernation	n	B2	animaux	hibernation
+7817	museau ; muselière	n	B2	animaux	muzzle
+7819	droits des animaux	n	B2	animaux	animal rights
+7820	ivoire	n	B2	animaux	ivory
+7821	beagle	n	B2	animaux	beagle
+7822	cage à oiseaux	n	B2	animaux	birdcage
+7827	hareng	n	B2	animaux	herring
+7831	bouledogue	n	B2	animaux	bulldog
+7846	oies	n	B2	animaux	geese
+7860	luciole	n	B2	animaux	firefly
+7868	pélican	n	B2	animaux	pelican
+7882	bourdon	n	B2	animaux	bumblebee
+7917	mangeoire (sur pied)	n	B2	animaux	bird table
+7918	bain d'oiseaux	n	B2	animaux	birdbath
+7919	nichoir	n	B2	animaux	nesting box
+7921	wallaby	n	B2	animaux	wallaby
+7922	ornithorynque	n	B2	animaux	platypus
+7923	tatou	n	B2	animaux	armadillo
+7924	fourmilier	n	B2	animaux	anteater
+7926	mangouste	n	B2	animaux	mongoose
+7927	phacochère	n	B2	animaux	warthog
+7928	lémurien	n	B2	animaux	lemur
+7929	yack	n	B2	animaux	yak
+7930	poulain (mâle)	n	B2	animaux	colt
+7932	pinson	n	B2	animaux	finch
+7933	mésange bleue	n	B2	animaux	blue tit
+7938	macareux	n	B2	animaux	puffin
+7939	émeu	n	B2	animaux	emu
+7944	boa constricteur	n	B2	animaux	boa constrictor
+7947	marsouin	n	B2	animaux	porpoise
+7948	criquet (migrateur), sauterelle	n	B2	animaux	locust
+7949	pou	n	B2	animaux	louse
+7950	chiot ; petit (de phoque, de loup)	n	B2	animaux	pup
+7953	lévrier	n	B2	animaux	greyhound
+7957	carlin	n	B2	animaux	pug
+7958	mante religieuse	n	B2	animaux	praying mantis
+7968	goéland, mouette	n	B2	animaux	gull
+7970	golden retriever (chien)	n	B2	animaux	golden retriever
+7974	hululer ; klaxonner	v	B2	animaux	to hoot
+7976	colley	n	B2	animaux	collie
+7978	anaconda	n	B2	animaux	anaconda
+7980	glousser, caqueter	v	B2	animaux	to cluck
+7981	dard, aiguillon	n	B2	animaux	stinger
+7988	brochet	n	B2	animaux	pike
+7989	cloporte	n	B2	animaux	woodlouse
+7990	ver luisant	n	B2	animaux	glow-worm
+7648	poisson-perroquet	n	C1	animaux	parrot fish
+7684	coasser	v	C1	animaux	croak
+7698	carnivore	n	C1	animaux	carnivore
+7707	terrier	n	C1	animaux	burrow
+7721	cocon	n	C1	animaux	cocoon
+7742	chacal	n	C1	animaux	jackal
+7761	voleter	v	C1	animaux	flutter
+7807	martin-pêcheur	n	C1	animaux	kingfisher
+7824	larve	n	C1	animaux	larva
+7829	chien de chasse	n	C1	animaux	hound
+7833	parasite	n	C1	animaux	parasite
+7847	croc	n	C1	animaux	fang
+7852	anguille	n	C1	animaux	eel
+7858	sangsue	n	C1	animaux	leech
+7862	débandade, ruée	n	C1	animaux	stampede
+7866	museau, groin	n	C1	animaux	snout
+7874	faisan	n	C1	animaux	pheasant
+7883	gecko	n	C1	animaux	gecko
+7888	serpent à sonnette	n	C1	animaux	rattlesnake
+7898	baleine à bosse	n	C1	animaux	humpback whale
+7903	nageoire ; palme	n	C1	animaux	flipper
+7908	oursin	n	C1	animaux	sea urchin
+7931	jeune cygne	n	C1	animaux	cygnet
+7936	geai	n	C1	animaux	jay
+7943	vipère péliade	n	C1	animaux	adder
+7952	glapir, japper	v	C1	animaux	to yelp
+7960	gnou	n	C1	animaux	gnu
+7969	volaille	n	C1	animaux	fowl
+7977	caribou	n	C1	animaux	caribou
+7984	tortue d'eau douce	n	C1	animaux	terrapin
+7671	carapace	n	C2	animaux	carapace
+7839	charognard	n	C2	animaux	scavenger
+7844	écholocation	n	C2	animaux	echolocation
+7856	perdrix	n	C2	animaux	partridge
+7872	clapier	n	C2	animaux	hutch
+7879	sous-espèce	n	C2	animaux	subspecies
+7891	harpon	n	C2	animaux	harpoon
+7897	couvoir, écloserie	n	C2	animaux	hatchery
+7909	bécasse	n	C2	animaux	woodcock
+7915	moucheron	n	C2	animaux	midge
+7965	bovin	adj	C2	animaux	bovine
+8259	ordures	n	A2	pollution	garbage
+8260	déchets, poubelle	n	A2	pollution	trash
+8261	plastique	n	A2	pollution	plastic
+8262	sac plastique	n	A2	pollution	plastic bag
+8379	paille en plastique	n	A2	pollution	plastic straw
+8382	pollution de l'air	n	A2	pollution	air pollution
+8192	écologique	adj	B1	pollution	eco-friendly
+8207	recyclable	adj	B1	pollution	recyclable
+8208	trier	v	B1	pollution	to sort
+8211	filtre	n	B1	pollution	filter
+8220	déchets plastiques	n	B1	pollution	plastic waste
+8226	bac de recyclage	n	B1	pollution	recycling bin
+8228	réutiliser	v	B1	pollution	reuse
+8232	pollution de l'eau	n	B1	pollution	water pollution
+8234	pollution plastique	n	B1	pollution	plastic pollution
+8235	poubelle publique	n	B1	pollution	litter bin
+8237	nettoyage	n	B1	pollution	clean-up
+8239	produits chimiques	n	B1	pollution	chemicals
+8245	nocif	adj	B1	pollution	harmful
+8246	inoffensif	adj	B1	pollution	harmless
+8247	énergie propre	n	B1	pollution	clean energy
+8273	recharge	n	B1	pollution	refill
+8316	poubelle à roulettes	n	B1	pollution	wheelie bin
+8317	tas de compost	n	B1	pollution	compost heap
+8318	gaspillage alimentaire	n	B1	pollution	food waste
+8335	toxique, vénéneux	adj	B1	pollution	poisonous
+8343	nettoyage de plage	n	B1	pollution	beach clean
+8344	pince à déchets	n	B1	pollution	litter picker
+8345	déchetterie	n	B1	pollution	recycling centre
+8346	éboueur	n	B1	pollution	binman
+8351	feu de jardin, feu de joie	n	B1	pollution	bonfire
+8363	recyclé	adj	B1	pollution	recycled
+8376	plantation d'arbres	n	B1	pollution	tree planting
+8380	ramassage des déchets	n	B1	pollution	litter picking
+8381	pénurie d'eau	n	B1	pollution	water shortage
+8167	smog	n	B2	pollution	smog
+8168	gaz d'échappement	n	B2	pollution	exhaust
+8169	carbone	n	B2	pollution	carbon
+8170	empreinte carbone	n	B2	pollution	carbon footprint
+8171	gaz à effet de serre	n	B2	pollution	greenhouse gas
+8173	toxique	adj	B2	pollution	toxic
+8177	polluer	v	B2	pollution	to pollute
+8178	marée noire	n	B2	pollution	oil spill
+8180	émanations, vapeurs	n	B2	pollution	fumes
+8181	couche d'ozone	n	B2	pollution	ozone layer
+8182	déforestation	n	B2	pollution	deforestation
+8186	biodiversité	n	B2	pollution	biodiversity
+8190	décharge	n	B2	pollution	landfill
+8193	égout	n	B2	pollution	sewer
+8196	décharge, dépotoir	n	B2	pollution	dump
+8199	pollueur	n	B2	pollution	polluter
+8200	pesticide	n	B2	pollution	pesticide
+8204	pollution sonore	n	B2	pollution	noise pollution
+8212	habitat	n	B2	pollution	habitat
+8214	mettre en danger	v	B2	pollution	to endanger
+8215	écosystème	n	B2	pollution	ecosystem
+8216	réchauffement climatique	n	B2	pollution	global warming
+8217	faune sauvage	n	B2	pollution	wildlife
+8218	empoisonner	v	B2	pollution	to poison
+8222	à usage unique	adj	B2	pollution	single-use
+8223	déchets d'emballage	n	B2	pollution	packaging waste
+8224	ordures ménagères	n	B2	pollution	household waste
+8225	ramassage des ordures	n	B2	pollution	waste collection
+8227	conteneur à verre	n	B2	pollution	bottle bank
+8230	zéro déchet	n	B2	pollution	zero waste
+8231	qualité de l'air	n	B2	pollution	air quality
+8233	pollution des sols	n	B2	pollution	soil pollution
+8243	nuage de poussière	n	B2	pollution	dust cloud
+8244	puer	v	B2	pollution	stink
+8263	dioxyde de carbone	n	B2	pollution	carbon dioxide
+8264	ozone	n	B2	pollution	ozone
+8265	érosion	n	B2	pollution	erosion
+8267	déchets industriels	n	B2	pollution	industrial waste
+8269	déchets nucléaires	n	B2	pollution	nuclear waste
+8270	rayonnement, radiations	n	B2	pollution	radiation
+8276	respectueux de l'environnement	adj	B2	pollution	environmentally friendly
+8282	alerte à la pollution	n	B2	pollution	smog alert
+8283	algues	n	B2	pollution	algae
+8291	fonte des calottes glaciaires	n	B2	pollution	melting ice caps
+8292	montée du niveau de la mer	n	B2	pollution	sea level rise
+8299	purificateur d'air	n	B2	pollution	air purifier
+8301	sans plomb	adj	B2	pollution	unleaded
+8309	feu de forêt	n	B2	pollution	wildfire
+8320	ferraille	n	B2	pollution	scrap metal
+8321	casse, dépotoir	n	B2	pollution	junkyard
+8323	goudron	n	B2	pollution	tar
+8324	pétrolier	n	B2	pollution	oil tanker
+8331	grève pour le climat	n	B2	pollution	climate strike
+8333	écologiste, écologue	n	B2	pollution	ecologist
+8334	écologie	n	B2	pollution	ecology
+8340	oléoduc, gazoduc	n	B2	pollution	pipeline
+8342	fond marin	n	B2	pollution	seabed
+8349	sans voiture	adj	B2	pollution	car-free
+8356	huile de palme	n	B2	pollution	palm oil
+8364	monoxyde de carbone	n	B2	pollution	carbon monoxide
+8365	décombres	n	B2	pollution	rubble
+8366	ferraille ; bout	n	B2	pollution	scrap
+8370	émissions	n	B2	pollution	emissions
+8374	non-fumeur, sans tabac	adj	B2	pollution	smoke-free
+8375	émissions de carbone	n	B2	pollution	carbon emissions
+8378	plastique à usage unique	n	B2	pollution	single-use plastic
+8383	militant pour le climat	n	B2	pollution	climate activist
+8384	association écologiste	n	B2	pollution	environmental group
+8386	développement durable	n	B2	pollution	sustainable development
+8388	inquiétude croissante	n	B2	pollution	growing concern
+8172	toxine	n	C1	pollution	toxin
+8176	polluant	n	C1	pollution	pollutant
+8184	ruissellement	n	C1	pollution	runoff
+8189	cheminée d'usine	n	C1	pollution	smokestack
+8198	noirci par la suie	adj	C1	pollution	soot-stained
+8203	radioactif	adj	C1	pollution	radioactive
+8209	soufre	n	C1	pollution	sulphur
+8219	non traité	adj	C1	pollution	untreated
+8236	dépôt sauvage	n	C1	pollution	fly-tipping
+8241	mercure	n	C1	pollution	mercury
+8249	neutre en carbone	adj	C1	pollution	carbon neutral
+8254	surpêche	n	C1	pollution	overfishing
+8257	ceinture verte	n	C1	pollution	green belt
+8271	incinérer	v	C1	pollution	to incinerate
+8275	durabilité	n	C1	pollution	sustainability
+8279	principe du pollueur-payeur	expr	C1	pollution	polluter pays
+8285	zone morte	n	C1	pollution	dead zone
+8296	zone humide	n	C1	pollution	wetland
+8300	pot catalytique	n	C1	pollution	catalytic converter
+8306	point de basculement	n	C1	pollution	tipping point
+8311	puits de carbone	n	C1	pollution	carbon sink
+8319	déchets électroniques	n	C1	pollution	e-waste
+8327	en suspension dans l'air	adj	C1	pollution	airborne
+8330	éco-anxiété	n	C1	pollution	eco-anxiety
+8338	fosse septique	n	C1	pollution	septic tank
+8348	péage urbain	n	C1	pollution	congestion charge
+8359	nappe phréatique	n	C1	pollution	water table
+8369	non durable, insoutenable	adj	C1	pollution	unsustainable
+8387	objectif de réduction des émissions	n	C1	pollution	emissions target
+8185	eutrophisation	n	C2	pollution	eutrophication
+8258	écoblanchiment	n	C2	pollution	greenwashing
+8289	acidification des océans	n	C2	pollution	ocean acidification
+8307	pergélisol	n	C2	pollution	permafrost
+8341	pétrochimique	adj	C2	pollution	petrochemical
+8358	surpâturage	n	C2	pollution	overgrazing
+8372	réhabilitation (de terrain), assèchement	n	C2	pollution	reclamation
+8405	radiateur	n	A2	energie	radiator
+8406	brancher	expr	A2	energie	to plug in
+8425	recharger	v	A2	energie	to charge
+8431	station-service	n	A2	energie	petrol station
+8434	prise de courant	n	A2	energie	socket
+8438	tuyau	n	A2	energie	pipe
+8443	eau chaude	n	A2	energie	hot water
+8458	voiture électrique	n	A2	energie	electric car
+8498	câble	n	A2	energie	cable
+8508	économiser l'énergie	expr	A2	energie	to save energy
+8537	lumière du soleil	n	A2	energie	sunlight
+8538	lampe de poche (US)	n	A2	energie	flashlight
+8389	gazole	n	B1	energie	diesel
+8390	charbon	n	B1	energie	coal
+8393	panneau solaire	n	B1	energie	solar panel
+8394	éolienne	n	B1	energie	wind turbine
+8398	chargeur	n	B1	energie	charger
+8407	débrancher	v	B1	energie	to unplug
+8408	efficace	adj	B1	energie	efficient
+8409	compteur	n	B1	energie	meter
+8420	centrale électrique	n	B1	energie	power station
+8428	chaudière	n	B1	energie	boiler
+8430	faire le plein	v	B1	energie	to refuel
+8432	solaire	adj	B1	energie	solar
+8433	énergie éolienne	n	B1	energie	wind power
+8435	fil électrique	n	B1	energie	wire
+8436	fusible	n	B1	energie	fuse
+8437	pomper	v	B1	energie	to pump
+8439	gaspiller de l'énergie	expr	B1	energie	to waste energy
+8444	ampoule LED	n	B1	energie	LED bulb
+8445	facture d'énergie	n	B1	energie	energy bill
+8446	facture d'électricité	n	B1	energie	electricity bill
+8455	énergie solaire	n	B1	energie	solar energy
+8460	rechargeable	adj	B1	energie	rechargeable
+8461	batterie externe	n	B1	energie	power bank
+8470	source d'énergie	n	B1	energie	energy source
+8472	bois de chauffage	n	B1	energie	firewood
+8474	bouteille de gaz	n	B1	energie	gas cylinder
+8482	gaz naturel	n	B1	energie	natural gas
+8487	réservoir	n	B1	energie	fuel tank
+8503	chauffage central	n	B1	energie	central heating
+8505	facture de chauffage	n	B1	energie	heating bill
+8506	facture de gaz	n	B1	energie	gas bill
+8511	LED, diode	n	B1	energie	LED
+8541	prix du pétrole	n	B1	energie	oil price
+8552	énergie verte	n	B1	energie	green energy
+8391	pétrole brut	n	B2	energie	crude oil
+8392	renouvelable	adj	B2	energie	renewable
+8399	générateur	n	B2	energie	generator
+8400	réseau électrique	n	B2	energie	grid
+8401	coupure de courant	n	B2	energie	outage
+8402	panne d'électricité	n	B2	energie	blackout
+8403	isolation	n	B2	energie	insulation
+8404	thermostat	n	B2	energie	thermostat
+8411	watt	n	B2	energie	watt
+8412	combustible fossile, énergie fossile	n	B2	energie	fossil fuel
+8415	marée	n	B2	energie	tide
+8417	barrage	n	B2	energie	dam
+8421	économie d'énergie	n	B2	energie	energy saving
+8423	parc éolien	n	B2	energie	wind farm
+8424	énergie nucléaire	n	B2	energie	nuclear power
+8429	courant d'air	n	B2	energie	draught
+8450	gisement de pétrole	n	B2	energie	oil field
+8454	mine de charbon	n	B2	energie	coal mine
+8459	borne de recharge	n	B2	energie	charging station
+8462	rallonge électrique	n	B2	energie	extension lead
+8463	court-circuit	n	B2	energie	short circuit
+8464	économe en énergie	adj	B2	energie	energy-efficient
+8466	crise énergétique	n	B2	energie	energy crisis
+8469	basse consommation	adj	B2	energie	low-energy
+8471	centrale solaire	n	B2	energie	solar farm
+8475	centrale nucléaire	n	B2	energie	nuclear plant
+8480	énergie renouvelable	n	B2	energie	renewable energy
+8481	non renouvelable	adj	B2	energie	non-renewable
+8484	puits de pétrole	n	B2	energie	oil well
+8486	baril	n	B2	energie	barrel
+8488	panne de courant (US)	n	B2	energie	power outage
+8491	compteur communicant	n	B2	energie	smart meter
+8492	relevé de compteur	n	B2	energie	meter reading
+8493	kilowattheure	n	B2	energie	kilowatt-hour
+8494	volt	n	B2	energie	volt
+8497	boîte à fusibles	n	B2	energie	fuse box
+8499	ligne électrique	n	B2	energie	power line
+8501	double vitrage	n	B2	energie	double glazing
+8504	chauffage au sol	n	B2	energie	underfloor heating
+8507	fournisseur d'énergie	n	B2	energie	energy supplier
+8510	ampoule basse consommation	n	B2	energie	low-energy bulb
+8512	étiquette énergétique	n	B2	energie	energy label
+8523	véhicule électrique	n	B2	energie	electric vehicle
+8524	kilométrage	n	B2	energie	mileage
+8525	chevaux (puissance)	n	B2	energie	horsepower
+8528	décharge électrique	n	B2	energie	electric shock
+8530	heures de pointe	n	B2	energie	peak hours
+8531	heures creuses	adj	B2	energie	off-peak
+8544	en mer, offshore	adj	B2	energie	offshore
+8553	énergie hydroélectrique	n	B2	energie	hydroelectric power
+8554	pylône électrique	n	B2	energie	electricity pylon
+8555	approvisionnement énergétique	n	B2	energie	energy supply
+8395	hydroélectrique	adj	C1	energie	hydroelectric
+8410	kilowatt	n	C1	energie	kilowatt
+8416	marémoteur	adj	C1	energie	tidal
+8422	veille	n	C1	energie	standby
+8440	pylône	n	C1	energie	pylon
+8448	uranium	n	C1	energie	uranium
+8452	raffinerie	n	C1	energie	refinery
+8465	consommation électrique	n	C1	energie	power consumption
+8473	poêle à bois	n	C1	energie	woodburner
+8478	énergie marémotrice	n	C1	energie	tidal power
+8485	forage	n	C1	energie	drilling
+8496	courant continu	n	C1	energie	direct current
+8509	efficacité énergétique	n	C1	energie	energy efficiency
+8518	fusion du cœur ; effondrement	n	C1	energie	meltdown
+8522	pile à combustible	n	C1	energie	fuel cell
+8529	électrocuter	v	C1	energie	to electrocute
+8536	énergie thermique	n	C1	energie	thermal energy
+8542	précarité énergétique	n	C1	energie	energy poverty
+8557	mine à ciel ouvert	n	C1	energie	open-cast mine
+8441	poste électrique	n	C2	energie	substation
+8517	fission	n	C2	energie	fission
+8546	hydrocarbure	n	C2	energie	hydrocarbon
+8551	électrification	n	C2	energie	electrification
+1060	qui s'ennuie	adj	A2	emotions	bored
+1061	surpris	adj	A2	emotions	surprised
+1089	détendu	adj	A2	emotions	relaxed
+1092	perplexe	adj	A2	emotions	confused
+1104	de bonne humeur	expr	A2	emotions	in a good mood
+1105	de mauvaise humeur	expr	A2	emotions	in a bad mood
+1113	surprise	n	A2	emotions	surprise
+1300	avoir une conversation	expr	A2	emotions	to have a conversation
+1307	intéressé par, qui s'intéresse à	adj	A2	emotions	interested in
+1308	fâché contre, en colère contre	adj	A2	emotions	angry with
+1310	impatient de, tout excité à l'idée de	adj	A2	emotions	excited about
+1311	inquiet pour, inquiet au sujet de	adj	A2	emotions	worried about
+1313	content de, satisfait de	adj	A2	emotions	pleased with
+1062	honteux	adj	B1	emotions	ashamed
+1063	soulagé	adj	B1	emotions	relieved
+1064	stressé	adj	B1	emotions	stressed
+1065	remonter le moral	v	B1	emotions	to cheer up
+1066	avoir hâte de	expr	B1	emotions	to look forward to
+1067	en avoir assez de	expr	B1	emotions	to be fed up with
+1068	humeur	n	B1	emotions	mood
+1071	anxieux	adj	B1	emotions	anxious
+1076	émotion	n	B1	emotions	emotion
+1078	déprimé	adj	B1	emotions	depressed
+1081	furieux	adj	B1	emotions	furious
+1082	agacé	adj	B1	emotions	annoyed
+1084	frustré	adj	B1	emotions	frustrated
+1085	excédé, qui en a marre	adj	B1	emotions	fed up
+1086	terrifié	adj	B1	emotions	terrified
+1091	choqué	adj	B1	emotions	shocked
+1093	plein d'espoir	adj	B1	emotions	hopeful
+1094	désespéré	adj	B1	emotions	hopeless
+1098	qui a le mal du pays	adj	B1	emotions	homesick
+1100	dégoûté	adj	B1	emotions	disgusted
+1114	déception	n	B1	emotions	disappointment
+1115	confiance en soi	n	B1	emotions	confidence
+1118	déprimé, abattu	adj	B1	emotions	down
+1140	sauter de joie	expr	B1	emotions	to jump for joy
+1181	petit rire, gloussement	n	B1	emotions	chuckle
+1184	histoires, agitation	n	B1	emotions	fuss
+1185	nervosité	n	B1	emotions	nervousness
+1294	sans stress	adj	B1	emotions	stress-free
+1295	faire un compliment à quelqu'un	expr	B1	emotions	to pay someone a compliment
+1296	faire impression	expr	B1	emotions	to make an impression
+1301	avoir l'impression, le pressentiment	expr	B1	emotions	to have a feeling
+1302	perdre tout intérêt, se désintéresser	expr	B1	emotions	to lose interest
+1303	perdre patience	expr	B1	emotions	to lose patience
+1304	perdre espoir	expr	B1	emotions	to lose hope
+1306	hausser le ton	expr	B1	emotions	to raise your voice
+1309	fou de, dingue de	adj	B1	emotions	crazy about
+1312	déçu par, déçu de	adj	B1	emotions	disappointed with
+1315	passionné de, passionné par	adj	B1	emotions	passionate about
+1318	se moquer de	expr	B1	emotions	make fun of
+1322	le temps guérit toutes les blessures	expr	B1	emotions	time heals all wounds
+1324	en larmes	adj	B1	emotions	in tears
+1326	en paix	adj	B1	emotions	at peace
+1069	submergé, dépassé	adj	B2	emotions	overwhelmed
+1070	qui a le cœur brisé	adj	B2	emotions	heartbroken
+1072	avoir le moral à zéro	expr	B2	emotions	to feel down
+1073	aux anges	expr	B2	emotions	over the moon
+1074	perdre son calme	expr	B2	emotions	to lose your temper
+1075	tranquillité d'esprit	expr	B2	emotions	peace of mind
+1079	anéanti	adj	B2	emotions	devastated
+1083	irrité	adj	B2	emotions	irritated
+1088	mal à l'aise	adj	B2	emotions	uneasy
+1090	étonné	adj	B2	emotions	astonished
+1095	culpabilité	n	B2	emotions	guilt
+1097	gratitude	n	B2	emotions	gratitude
+1099	nostalgique	adj	B2	emotions	nostalgic
+1101	vexé	adj	B2	emotions	offended
+1102	qui manque d'assurance	adj	B2	emotions	insecure
+1106	fondre en larmes	expr	B2	emotions	burst into tears
+1107	éclater de rire	expr	B2	emotions	burst out laughing
+1108	sentiments partagés	n	B2	emotions	mixed feelings
+1109	anxiété	n	B2	emotions	anxiety
+1119	abasourdi	adj	B2	emotions	stunned
+1120	horrifié	adj	B2	emotions	horrified
+1121	méfiant, soupçonneux	adj	B2	emotions	suspicious
+1122	grincheux, de mauvais poil	adj	B2	emotions	cranky
+1125	indifférent	adj	B2	emotions	indifferent
+1127	agité	adj	B2	emotions	restless
+1130	haine	n	B2	emotions	hatred
+1131	dégoût	n	B2	emotions	disgust
+1133	admiration	n	B2	emotions	admiration
+1134	frustration	n	B2	emotions	frustration
+1137	avoir le cafard	expr	B2	emotions	to feel blue
+1138	avoir le trac	expr	B2	emotions	to have butterflies in your stomach
+1139	mort de peur	expr	B2	emotions	scared stiff
+1141	garder son calme	expr	B2	emotions	to keep your cool
+1145	réconfortant, touchant	adj	B2	emotions	heartwarming
+1174	frisson, grande excitation	n	B2	emotions	thrill
+1175	pitié	n	B2	emotions	pity
+1182	hébétude (in a daze)	n	B2	emotions	daze
+1183	extase	n	B2	emotions	ecstasy
+1188	stupéfaction	n	B2	emotions	amazement
+1189	impatience ; anticipation	n	B2	emotions	anticipation
+1190	ennuyé, dérangé	adj	B2	emotions	bothered
+1195	mécontentement, insatisfaction	n	B2	emotions	dissatisfaction
+1197	fasciné	adj	B2	emotions	fascinated
+1198	fascination	n	B2	emotions	fascination
+1200	impulsion, pulsion	n	B2	emotions	impulse
+1202	irritation, agacement	n	B2	emotions	irritation
+1204	nerfs, trac	n	B2	emotions	nerves
+1205	obsession	n	B2	emotions	obsession
+1206	indignation, scandale	n	B2	emotions	outrage
+1207	secoué, ébranlé	adj	B2	emotions	shaken
+1260	phobie	n	B2	emotions	phobia
+1285	vexé, de mauvaise humeur	expr	B2	emotions	in a huff
+1290	en larmes, larmoyant	adj	B2	emotions	tearful
+1291	impatience	n	B2	emotions	impatience
+1293	stressant, angoissant	adj	B2	emotions	nerve-racking
+1297	s'offenser, se vexer	expr	B2	emotions	to take offence
+1298	être fier de, mettre un point d'honneur à	expr	B2	emotions	to take pride in
+1299	le prendre personnellement	expr	B2	emotions	to take it personally
+1305	prendre de l'assurance	expr	B2	emotions	to gain confidence
+1314	méfiant envers, qui se méfie de	adj	B2	emotions	suspicious of
+1320	vert de jalousie	expr	B2	emotions	green with envy
+1323	perdre la tête	expr	B2	emotions	to lose your mind
+1325	dans tous ses états	adj	B2	emotions	in a state
+1327	profondément ému	adj	B2	emotions	deeply moved
+1329	très apprécié	adj	B2	emotions	greatly appreciated
+1330	regretter profondément	expr	B2	emotions	to deeply regret
+1332	grands espoirs	n	B2	emotions	high hopes
+1333	faux espoir	n	B2	emotions	false hope
+1334	perturbé, déboussolé	adj	B2	emotions	mixed-up
+1335	réaliser un rêve	expr	B2	emotions	to fulfil a dream
+1077	fou de joie	adj	C1	emotions	ecstatic
+1096	envieux	adj	C1	emotions	envious
+1111	contentement	n	C1	emotions	contentment
+1117	furieux, livide de colère	adj	C1	emotions	livid
+1126	apathique	adj	C1	emotions	apathetic
+1132	mépris	n	C1	emotions	contempt
+1142	refouler (ses émotions)	v	C1	emotions	to bottle up
+1146	déchirant	adj	C1	emotions	heart-wrenching
+1150	découragé	adj	C1	emotions	dejected
+1156	exaspéré	adj	C1	emotions	exasperated
+1160	sidéré	adj	C1	emotions	dumbfounded
+1163	exubérant	adj	C1	emotions	exuberant
+1169	supplice, douleur atroce	n	C1	emotions	agony
+1172	tourmente, désarroi	n	C1	emotions	turmoil
+1178	complexe d'infériorité	n	C1	emotions	inferiority complex
+1186	réconforté, exalté	adj	C1	emotions	uplifted
+1192	désolation	n	C1	emotions	desolation
+1199	tollé, scandale	n	C1	emotions	furore
+1208	ricanement, sourire méprisant	n	C1	emotions	sneer
+1211	vengeance	n	C1	emotions	vengeance
+1214	frénésie	n	C1	emotions	frenzy
+1218	contrainte ; compulsion	n	C1	emotions	compulsion
+1221	consternation	n	C1	emotions	dismay
+1224	morose, abattu	adj	C1	emotions	glum
+1227	désillusion	n	C1	emotions	disillusionment
+1230	tranquillité, sérénité	n	C1	emotions	tranquillity
+1249	intrigué	adj	C1	emotions	intrigued
+1258	éperdu, bouleversé	adj	C1	emotions	distraught
+1262	indignation	n	C1	emotions	indignation
+1265	infériorité	n	C1	emotions	inferiority
+1269	impuissance	n	C1	emotions	helplessness
+1278	agitation, nervosité	n	C1	emotions	restlessness
+1287	déprime, rabat-joie	n	C1	emotions	downer
+1292	enchantement	n	C1	emotions	enchantment
+1319	conversation à cœur ouvert	n	C1	emotions	heart-to-heart
+1331	pleurer à chaudes larmes	expr	C1	emotions	to cry bitterly
+1149	déconfit, abattu	adj	C2	emotions	crestfallen
+1164	mélancolique, rêveur	adj	C2	emotions	wistful
+1215	inhibition	n	C2	emotions	inhibition
+1235	répulsion, dégoût	n	C2	emotions	revulsion
+1240	réconfort	n	C2	emotions	solace
+1246	séduction	n	C2	emotions	seduction
+1254	animosité	n	C2	emotions	animosity
+1271	malaise	n	C2	emotions	malaise
+1279	pressentiment, appréhension	n	C2	emotions	foreboding
+670	impoli	adj	A2	caractere	rude
+674	serviable	adj	A2	caractere	helpful
+758	agaçant, énervant	adj	A2	caractere	annoying
+1043	gentil avec	adj	A2	caractere	kind to
+671	autoritaire	adj	B1	caractere	bossy
+672	gourmand, avide	adj	B1	caractere	greedy
+675	malhonnête	adj	B1	caractere	dishonest
+677	puéril	adj	B1	caractere	childish
+678	désorganisé	adj	B1	caractere	disorganised
+679	ponctuel	adj	B1	caractere	punctual
+680	étourdi, distrait	adj	B1	caractere	forgetful
+682	motivé	adj	B1	caractere	motivated
+684	aventureux	adj	B1	caractere	adventurous
+688	facile à vivre	adj	B1	caractere	easy-going
+694	romantique	adj	B1	caractere	romantic
+695	émotif	adj	B1	caractere	emotional
+696	énergique	adj	B1	caractere	energetic
+697	faiblesse	n	B1	caractere	weakness
+698	gentillesse	n	B1	caractere	kindness
+711	grognon	adj	B1	caractere	grumpy
+712	de mauvaise humeur, irritable	adj	B1	caractere	bad-tempered
+717	gâté	adj	B1	caractere	spoilt
+799	bon sens	n	B1	caractere	common sense
+800	amabilité, gentillesse	n	B1	caractere	friendliness
+1044	impoli envers, grossier avec	adj	B1	caractere	rude to
+1047	têtu comme une mule	expr	B1	caractere	as stubborn as a mule
+1049	la patience est une vertu	expr	B1	caractere	patience is a virtue
+673	prévenant	adj	B2	caractere	considerate
+676	vaniteux	adj	B2	caractere	vain
+681	distrait, tête en l'air	adj	B2	caractere	absent-minded
+683	persévérant, tenace	adj	B2	caractere	persistent
+685	ouvert d'esprit	adj	B2	caractere	open-minded
+686	étroit d'esprit	adj	B2	caractere	narrow-minded
+690	soupe au lait	adj	B2	caractere	short-tempered
+699	égoïsme	n	B2	caractere	selfishness
+700	paresse	n	B2	caractere	laziness
+702	avidité	n	B2	caractere	greed
+714	pétillant (personne)	adj	B2	caractere	bubbly
+715	intrépide	adj	B2	caractere	fearless
+716	désobéissant	adj	B2	caractere	disobedient
+720	diplomate	adj	B2	caractere	diplomatic
+722	irresponsable	adj	B2	caractere	irresponsible
+725	impulsif	adj	B2	caractere	impulsive
+726	indécis	adj	B2	caractere	indecisive
+733	curieux, fouineur	adj	B2	caractere	nosy
+735	difficile à satisfaire	expr	B2	caractere	hard to please
+736	perfectionniste	n	B2	caractere	perfectionist
+737	bourreau de travail	n	B2	caractere	workaholic
+738	pantouflard	n	B2	caractere	couch potato
+739	lève-tôt	n	B2	caractere	early bird
+740	couche-tard	n	B2	caractere	night owl
+741	je-sais-tout	n	B2	caractere	know-it-all
+746	décontracté, cool	adj	B2	caractere	laid-back
+747	coincé, crispé	adj	B2	caractere	uptight
+748	prétentieux, qui a la grosse tête	adj	B2	caractere	big-headed
+749	peu fiable	adj	B2	caractere	unreliable
+753	capable de s'adapter	adj	B2	caractere	adaptable
+760	accueillant, hospitalier	adj	B2	caractere	hospitable
+761	peu serviable	adj	B2	caractere	unhelpful
+762	exigeant	adj	B2	caractere	demanding
+763	facile à contenter	expr	B2	caractere	easy to please
+764	conformiste, conventionnel	adj	B2	caractere	conventional
+773	indulgent, qui pardonne	adj	B2	caractere	forgiving
+793	abordable, accessible	adj	B2	caractere	approachable
+801	procrastination	n	B2	caractere	procrastination
+802	bonne volonté, empressement	n	B2	caractere	willingness
