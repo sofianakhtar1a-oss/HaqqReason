@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeft, ArrowRight, Ear, GraduationCap, Grid3x3, Mic2, Sparkles, Volume2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, Ear, GraduationCap, Grid3x3, Mic2, PenLine, Sparkles, Volume2 } from "lucide-react";
 import { useMemo, useState } from "react";
 import {
   carteLettre,
@@ -28,6 +28,7 @@ import { description, Prononciation, syllabe } from "./Prononciation";
 import { BienPrononcer } from "./BienPrononcer";
 import { QuizAlphabet } from "./QuizAlphabet";
 import { Syllabes } from "./Syllabes";
+import { EcrireLettres } from "./Ecrire";
 import { LeconTajwidVue, ParcoursTajwid } from "./Tajwid";
 import { leconTajwid, LECONS_TAJWID } from "@/lib/langues/arabe/tajwid/lecons";
 import "./arabe.css";
@@ -37,7 +38,7 @@ import "./arabe.css";
  * formes, son, bouche en coupe, caractéristiques, mots), les signes (harakat), la bouche en coupe
  * pour tous les sons, les paires qui trompent l'oreille et le quiz.
  * Adresses : #alphabet, #alphabet/lettre/<id>, #alphabet/signe/<id>, #alphabet/etape/<n>,
- * #alphabet/quiz, #alphabet/paires, #alphabet/bouche, #alphabet/syllabes, #alphabet/lire[/<étape>|/seul],
+ * #alphabet/quiz, #alphabet/paires, #alphabet/bouche, #alphabet/syllabes, #alphabet/ecrire[/<lettre>], #alphabet/lire[/<étape>|/seul],
  * #alphabet/tajwid[/<leçon>].
  */
 
@@ -71,6 +72,8 @@ export function Alphabet({ detail, onOuvrir }: { detail: string | null; onOuvrir
   if (genre === "tajwid") return <ParcoursTajwid onOuvrir={onOuvrir} />;
   // Toutes les syllabes : chaque lettre avec chaque voyelle, le tanwīn et le son seul (« syllabes »).
   if (genre === "syllabes") return <Syllabes onOuvrir={onOuvrir} />;
+  // Écrire les lettres : tracer chaque lettre sous ses quatre formes (« ecrire », « ecrire/qaf »).
+  if (genre === "ecrire") return <EcrireLettres key={id ?? "toutes"} id={id ?? undefined} onOuvrir={onOuvrir} />;
   // Apprendre à lire : le parcours (« lire ») et chacune de ses étapes (« lire/fatha »).
   // « Lis tout seul » : de vrais mots de 2, 3, 4, 5 lettres et plus, lus sans aide (« lire/seul »).
   if (genre === "lire" && id === "seul") return <LisToutSeul onOuvrir={onOuvrir} />;
@@ -163,6 +166,13 @@ function AccueilAlphabet({ onOuvrir }: { onOuvrir: Ouvrir }) {
             <span>
               <span lang="ar">بَ بِ بُ</span>, <span lang="ar">بَا</span>, <span lang="ar">بٌ</span>, <span lang="ar">أَبْ</span>
             </span>
+          </span>
+        </button>
+        <button type="button" className="ar-raccourci" onClick={() => onOuvrir("ecrire")}>
+          <PenLine className="size-6" aria-hidden="true" />
+          <span>
+            <strong>Écrire les lettres</strong>
+            <span>Tracer chaque forme du doigt</span>
           </span>
         </button>
         <button type="button" className="ar-raccourci" onClick={() => onOuvrir("quiz")}>
