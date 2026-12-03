@@ -55,7 +55,7 @@ ar:religion:sadaqa | صَدَقَةٌ | aumône (volontaire) | n | A2 | ṣadaqa
 ar:frequence:waqf | وَقْفٌ | fondation pieuse, arrêt | n | A2 | waqf | أَوْقَافٌ | أَنْشَأَ الْغَنِيُّ وَقْفًا لِلْفُقَرَاءِ. | Le riche a créé une fondation pieuse pour les pauvres.
 ar:religion:sawm | صَوْمٌ | jeûne | n | A2 | ṣawm | - | صَوْمُ رَمَضَانَ فَرِيضَةٌ. | Le jeûne de Ramadan est une obligation.
 ar:religion:rukn | رُكْنٌ | pilier | n | A2 | rukn | أَرْكَانٌ | لِلْإِسْلَامِ خَمْسَةُ أَرْكَانٍ. | L'islam a cinq piliers.
-ar:frequence:istijaba | اِسْتِجَابَةٌ | réponse, exaucement | n | A2 | istijāba | اِسْتِجَابَاتٌ | نَرْجُو مِنَ اللّٰهِ اِسْتِجَابَةَ الدُّعَاءِ. | Nous demandons à Allah l'exaucement de la prière.
+ar:frequence:istijaba | اِسْتِجَابَةٌ | réponse, exaucement | n | A2 | istijāba | اِسْتِجَابَاتٌ | نَرْجُو مِنَ اللّٰهِ اسْتِجَابَةَ الدُّعَاءِ. | Nous demandons à Allah l'exaucement de la prière.
 ar:frequence:khalq | خَلْقٌ | création, créature | n | A2 | khalq | - | نَتَأَمَّلُ فِي خَلْقِ اللّٰهِ. | Nous méditons sur la création d'Allah.
 ar:frequence:shari | شَرْعِيٌّ | légitime, légal, conforme à la loi religieuse | adj | A2 | sharʿī | شَرْعِيَّةٌ | هٰذَا حَقٌّ شَرْعِيٌّ لِكُلِّ وَاحِدٍ مِنَّا. | C'est un droit légitime pour chacun de nous.
 ar:frequence:ilah | إِلٰهٌ | divinité, dieu | n | A2 | ilāh | آلِهَةٌ | يُؤْمِنُ الْمُسْلِمُ بِإِلٰهٍ وَاحِدٍ. | Le musulman croit en un Dieu unique.
@@ -89,7 +89,7 @@ ar:religion:maryam | مَرْيَمُ | Marie | n | A2 | maryam | - | وَلَم
 ar:religion:taba | تَابَ | se repentir | v | A2 | tāba | يَتُوبُ · تَوْبَةٌ | وَإِنِّي لَغَفَّارٌ لِمَنْ تَابَ وَآمَنَ وَعَمِلَ صَالِحًا ثُمَّ اهْتَدَى. | Je pardonne largement à celui qui se repent, croit, accomplit le bien, puis suit la bonne voie (Coran 20:82).
 ar:religion:miskin | مِسْكِينٌ | pauvre, indigent | n | A2 | miskīn | مَسَاكِينُ | أَعْطَى الرَّجُلُ الْمِسْكِينَ طَعَامًا. | L'homme a donné de la nourriture au pauvre.
 ar:religion:dhikr | ذِكْرٌ | évocation de Dieu, rappel | n | B1 | dhikr | أَذْكَارٌ | يُحِبُّ الْمُسْلِمُ ذِكْرَ اللّٰهِ صَبَاحًا وَمَسَاءً. | Le musulman aime évoquer Dieu matin et soir.
-ar:religion:ad-dunya | الدُّنْيَا | ici-bas, la vie présente | n | B1 | ad-dunyā | - | الدُّنْيَا دَارُ اِمْتِحَانٍ. | La vie d'ici-bas est une demeure d'épreuve.
+ar:religion:ad-dunya | الدُّنْيَا | ici-bas, la vie présente | n | B1 | ad-dunyā | - | الدُّنْيَا دَارُ امْتِحَانٍ. | La vie d'ici-bas est une demeure d'épreuve.
 ar:religion:al-akhira | الْآخِرَةُ | l'au-delà | n | B1 | al-ākhira | - | الدُّنْيَا فَانِيَةٌ وَالْآخِرَةُ بَاقِيَةٌ. | La vie d'ici-bas est éphémère et l'au-delà est durable.
 ar:religion:shahada | شَهَادَةٌ | témoignage ; attestation de foi | n | B1 | shahāda | شَهَادَاتٌ | الشَّهَادَةُ هِيَ أَوَّلُ رُكْنٍ فِي الْإِسْلَامِ. | L'attestation de foi est le premier pilier de l'islam.
 ar:religion:hisab | حِسَابٌ | compte, calcul ; jugement des actes | n | B1 | ḥisāb | - | يَخَافُ الْمُؤْمِنُ يَوْمَ الْحِسَابِ. | Le croyant craint le jour du jugement.
@@ -117,7 +117,7 @@ ar:frequence:ghusl | غُسْلٌ | lavage, grande ablution | n | B1 | ghusl | �
 ar:frequence:ruku | رُكُوعٌ | inclinaison (dans la prière) | n | B1 | rukūʿ | - | الرُّكُوعُ رُكْنٌ مِنْ أَرْكَانِ الصَّلَاةِ. | L'inclinaison est un pilier de la prière.
 ar:religion:sujud | سُجُودٌ | prosternation | n | B1 | sujūd | - | فِي السُّجُودِ يَضَعُ الْمُصَلِّي جَبْهَتَهُ عَلَى الْأَرْضِ. | Dans la prosternation, le priant pose son front sur le sol.
 ar:frequence:tasbih | تَسْبِيحٌ | glorification de Dieu | n | B1 | tasbīḥ | - | بَعْدَ الصَّلَاةِ نَقُولُ التَّسْبِيحَ وَالتَّحْمِيدَ. | Après la prière, nous disons la glorification et la louange.
-ar:frequence:istighfar | اِسْتِغْفَارٌ | demande de pardon | n | B1 | istighfār | - | الْمُؤْمِنُ يُكْثِرُ مِنِ اِسْتِغْفَارِ رَبِّهِ. | Le croyant multiplie les demandes de pardon à son Seigneur.
+ar:frequence:istighfar | اِسْتِغْفَارٌ | demande de pardon | n | B1 | istighfār | - | الْمُؤْمِنُ يُكْثِرُ مِنِ اسْتِغْفَارِ رَبِّهِ. | Le croyant multiplie les demandes de pardon à son Seigneur.
 ar:frequence:ikhlas | إِخْلَاصٌ | sincérité, dévotion exclusive | n | B1 | ikhlāṣ | - | يُحِبُّ اللّٰهُ الْإِخْلَاصَ فِي الْعَمَلِ. | Dieu aime la sincérité dans l'action.
 ar:frequence:shirk | شِرْكٌ | association (à Dieu), polythéisme | n | B1 | shirk | - | الشِّرْكُ بِاللّٰهِ ذَنْبٌ عَظِيمٌ. | Associer quelqu'un à Dieu est un péché immense.
 ar:frequence:nifaq | نِفَاقٌ | hypocrisie | n | B1 | nifāq | - | النِّفَاقُ صِفَةٌ مَذْمُومَةٌ. | L'hypocrisie est un défaut blâmable.
@@ -133,7 +133,7 @@ ar:frequence:mushaf | مُصْحَفٌ | exemplaire du Coran | n | B1 | muṣḥ
 ar:frequence:tawil | تَأْوِيلٌ | interprétation | n | B1 | taʾwīl | تَأْوِيلَاتٌ | لِهٰذِهِ الْآيَةِ تَأْوِيلٌ آخَرُ. | Ce verset a une autre interprétation.
 ar:frequence:tilawa | تِلَاوَةٌ | récitation | n | B1 | tilāwa | تِلَاوَاتٌ | أُحِبُّ تِلَاوَةَ الْقُرْآنِ فِي الْفَجْرِ. | J'aime la récitation du Coran à l'aube.
 ar:frequence:hafiz | حَافِظٌ | gardien, qui a mémorisé | n | B1 | ḥāfiẓ | حُفَّاظٌ | هُوَ حَافِظٌ لِلْقُرْآنِ مُنْذُ صِغَرِهِ. | Il connaît le Coran par cœur depuis son enfance.
-ar:frequence:ibtila | اِبْتِلَاءٌ | épreuve | n | B1 | ibtilāʾ | - | الْمَرَضُ اِبْتِلَاءٌ مِنَ اللّٰهِ. | La maladie est une épreuve venant de Dieu.
+ar:frequence:ibtila | اِبْتِلَاءٌ | épreuve | n | B1 | ibtilāʾ | - | الْمَرَضُ ابْتِلَاءٌ مِنَ اللّٰهِ. | La maladie est une épreuve venant de Dieu.
 ar:frequence:ibra | عِبْرَةٌ | leçon, enseignement | n | B1 | ʿibra | عِبَرٌ | فِي قِصَصِ الْأَنْبِيَاءِ عِبْرَةٌ لِلنَّاسِ. | Dans les récits des prophètes, il y a une leçon pour les gens.
 ar:frequence:mawiza | مَوْعِظَةٌ | exhortation, sermon | n | B1 | mawʿiẓa | مَوَاعِظُ | أَلْقَى الْإِمَامُ مَوْعِظَةً بَعْدَ الصَّلَاةِ. | L'imam a prononcé un sermon après la prière.
 ar:frequence:daiya | دَاعِيَةٌ | prédicateur | n | B1 | dāʿiya | دُعَاةٌ | الدَّاعِيَةُ يَدْعُو النَّاسَ إِلَى الْخَيْرِ. | Le prédicateur appelle les gens au bien.
@@ -154,7 +154,7 @@ ar:frequence:ijtihad | اِجْتِهَادٌ | effort, jurisprudence personnell
 ar:frequence:mutadayyin | مُتَدَيِّنٌ | pieux, religieux | adj | B1 | mutadayyin | مُتَدَيِّنَةٌ · مُتَدَيِّنُونَ | نَشَأَ فِي أُسْرَةٍ مُتَدَيِّنَةٍ. | Il a grandi dans une famille pieuse.
 ar:frequence:hamd | حَمْدٌ | louange | n | B1 | ḥamd | - | نَبْدَأُ كَلَامَنَا بِحَمْدِ اللّٰهِ. | Nous commençons notre discours par la louange d'Allah.
 ar:frequence:waliyy | وَلِيٌّ | tuteur, ami de Dieu, saint | n | B1 | walī | أَوْلِيَاءُ | حَضَرَ وَلِيُّ التِّلْمِيذِ إِلَى الْمَدْرَسَةِ. | Le tuteur de l'élève est venu à l'école.
-ar:frequence:itiqad | اِعْتِقَادٌ | conviction, fait de croire | n | B1 | iʿtiqād | اِعْتِقَادَاتٌ | نَحْتَرِمُ اِعْتِقَادَ كُلِّ إِنْسَانٍ. | Nous respectons la croyance de chaque personne.
+ar:frequence:itiqad | اِعْتِقَادٌ | conviction, fait de croire | n | B1 | iʿtiqād | اِعْتِقَادَاتٌ | نَحْتَرِمُ اعْتِقَادَ كُلِّ إِنْسَانٍ. | Nous respectons la croyance de chaque personne.
 ar:frequence:ajal-terme | أَجَلٌ | terme, échéance, heure de la mort | n | B1 | ajal | آجَالٌ | لِكُلِّ إِنْسَانٍ أَجَلٌ مَعْلُومٌ. | Chaque être humain a un terme fixé.
 ar:frequence:jaza | جَزَاءٌ | rétribution, récompense | n | B1 | jazāʾ | - | جَزَاءُ الْإِحْسَانِ الْإِحْسَانُ. | La récompense du bien est le bien.
 ar:frequence:hidaya | هِدَايَةٌ | guidance | n | B1 | hidāya | - | نَسْأَلُ اللّٰهَ الْهِدَايَةَ. | Nous demandons à Dieu la guidance.
@@ -280,7 +280,7 @@ ar:religion:ismail | إِسْمَاعِيلُ | Ismaël | n | B2 | ismāʿīl | 
 ar:religion:sulayman | سُلَيْمَانُ | Salomon | n | B2 | sulaymān | - | كَانَ سُلَيْمَانُ نَبِيًّا وَمَلِكًا. | Salomon était prophète et roi.
 ar:religion:yunus | يُونُسُ | Jonas | n | B2 | yūnus | - | اِبْتَلَعَ الْحُوتُ يُونُسَ. | Le poisson a avalé Jonas.
 ar:religion:ilyas | إِلْيَاسُ | Élie | n | B2 | ilyās | - | إِلْيَاسُ نَبِيٌّ مَذْكُورٌ فِي الْقُرْآنِ. | Élie est un prophète mentionné dans le Coran.
-ar:religion:yahya | يَحْيَى | Jean-Baptiste | n | B2 | yaḥyā | - | يَحْيَى اِبْنُ زَكَرِيَّا. | Jean-Baptiste est le fils de Zacharie.
+ar:religion:yahya | يَحْيَى | Jean-Baptiste | n | B2 | yaḥyā | - | يَحْيَى ابْنُ زَكَرِيَّا. | Jean-Baptiste est le fils de Zacharie.
 ar:religion:qass | قَسٌّ | prêtre (chrétien), curé | n | B2 | qass | قُسُوسٌ | تَكَلَّمَ الْقَسُّ فِي الْكَنِيسَةِ. | Le prêtre a parlé à l'église.
 ar:religion:taifa-diniyya | طَائِفَةٌ دِينِيَّةٌ | communauté religieuse, confession ; groupe religieux (parfois : secte) | n | B2 | ṭāʾifa dīniyya | طَوَائِفُ دِينِيَّةٌ | اِنْضَمَّ الشَّابُّ إِلَى طَائِفَةٍ دِينِيَّةٍ غَرِيبَةٍ. | Le jeune homme a rejoint un étrange groupe religieux.
 ar:religion:abd-allah | عَبْدُ اللّٰهِ | serviteur de Dieu | n | B2 | ʿabd Allāh | عِبَادُ اللّٰهِ | كُلُّ مُؤْمِنٍ عَبْدُ اللّٰهِ. | Tout croyant est un serviteur de Dieu.
@@ -317,7 +317,7 @@ ar:frequence:fidya | فِدْيَةٌ | rançon, compensation | n | C1 | fidya |
 ar:frequence:khitan | خِتَانٌ | circoncision | n | C1 | khitān | - | أَقَامَتِ الْأُسْرَةُ حَفْلًا بِمُنَاسَبَةِ خِتَانِ الطِّفْلِ. | La famille a organisé une fête à l'occasion de la circoncision de l'enfant.
 ar:frequence:kafan | كَفَنٌ | linceul | n | C1 | kafan | أَكْفَانٌ | لُفَّ الْمَيِّتُ فِي كَفَنٍ أَبْيَضَ. | Le défunt a été enveloppé dans un linceul blanc.
 ar:frequence:wari | وَرِعٌ | scrupuleux, pieux | adj | C1 | wariʿ | وَرِعَةٌ · وَرِعُونَ | كَانَ الْعَالِمُ وَرِعًا لَا يَأْكُلُ إِلَّا الْحَلَالَ. | Le savant était scrupuleux et ne mangeait que le licite.
-ar:frequence:iqtida | اِقْتِدَاءٌ | imitation d'un modèle | n | C1 | iqtidāʾ | - | صَلَّى الْمَأْمُومُ اِقْتِدَاءً بِالْإِمَامِ. | Le fidèle a prié en suivant l'imam.
+ar:frequence:iqtida | اِقْتِدَاءٌ | imitation d'un modèle | n | C1 | iqtidāʾ | - | صَلَّى الْمَأْمُومُ اقْتِدَاءً بِالْإِمَامِ. | Le fidèle a prié en suivant l'imam.
 ar:frequence:muhkam | مُحْكَمٌ | solide, bien établi ; (verset) explicite | adj | C1 | muḥkam | مُحْكَمَةٌ | هٰذِهِ آيَةٌ مُحْكَمَةٌ وَاضِحَةُ الْمَعْنَى. | C'est un verset explicite, au sens clair.
 ar:frequence:matn | مَتْنٌ | texte (d'un hadith) | n | C1 | matn | مُتُونٌ | قَرَأَ الطَّالِبُ مَتْنَ الْحَدِيثِ وَسَنَدَهُ. | L'étudiant a lu le texte du hadith et sa chaîne de transmission.
 ar:frequence:rawi | رَاوٍ | transmetteur | n | C1 | rāwī | رُوَاةٌ | هٰذَا الْحَدِيثُ نَقَلَهُ رَاوٍ ثِقَةٌ. | Ce hadith a été rapporté par un transmetteur fiable.
@@ -364,7 +364,7 @@ ar:religion:nar-jahannam | نَارُ جَهَنَّمَ | feu de l'enfer | n | 
 ar:religion:salb | صَلْبٌ | crucifixion | n | C1 | ṣalb | - | يَعْتَقِدُ الْمَسِيحِيُّونَ بِصَلْبِ الْمَسِيحِ. | Les chrétiens croient à la crucifixion du Christ.
 ar:religion:khatia-asliyya | خَطِيئَةٌ أَصْلِيَّةٌ | péché originel | n | C1 | khaṭīʾa aṣliyya | - | لَا يَقُولُ الْإِسْلَامُ بِالْخَطِيئَةِ الْأَصْلِيَّةِ. | L'islam ne professe pas le péché originel.
 ar:religion:zindiq | زِنْدِيقٌ | hérétique, impie (qui dissimule son incroyance) | n | C1 | zindīq | زَنَادِقَةٌ | اُتُّهِمَ الرَّجُلُ بِأَنَّهُ زِنْدِيقٌ. | L'homme a été accusé d'être un hérétique.
-ar:religion:al-masih | الْمَسِيحُ | le Messie | n | C1 | al-masīḥ | - | عِيسَى هُوَ الْمَسِيحُ اِبْنُ مَرْيَمَ. | Jésus est le Messie, fils de Marie.
+ar:religion:al-masih | الْمَسِيحُ | le Messie | n | C1 | al-masīḥ | - | عِيسَى هُوَ الْمَسِيحُ ابْنُ مَرْيَمَ. | Jésus est le Messie, fils de Marie.
 ar:religion:misbaha | مِسْبَحَةٌ | chapelet de prière (pour le tasbīḥ) | n | C1 | misbaḥa | مَسَابِحُ | يُسَبِّحُ جَدِّي بِالْمِسْبَحَةِ بَعْدَ الصَّلَاةِ. | Mon grand-père glorifie Dieu sur son chapelet après la prière.
 ar:religion:usuli | أُصُولِيٌّ | spécialiste des fondements (uṣūl) du droit ; fondamentaliste | n | C1 | uṣūlī | أُصُولِيُّونَ | دَرَسَ الْأُصُولِيُّ قَوَاعِدَ اسْتِنْبَاطِ الْأَحْكَامِ. | Le spécialiste des fondements du droit a étudié les règles de déduction des jugements.
 ar:religion:fudu | فُودُو | vaudou | n | C1 | fūdū | - | شَاهَدْنَا فِيلْمًا عَنِ الْفُودُو فِي هَايِتِي. | Nous avons vu un film sur le vaudou en Haïti.
@@ -375,7 +375,7 @@ ar:religion:ruyat-al-hilal | رُؤْيَةُ الْهِلَالِ | observation
 ar:religion:sikhiyya | سِيخِيَّةٌ | sikhisme | n | C1 | sīkhiyya | - | نَشَأَتِ السِّيخِيَّةُ فِي الْهِنْدِ. | Le sikhisme est né en Inde.
 ar:religion:bayna-al-adyan | بَيْنَ الْأَدْيَانِ | interreligieux, entre les religions | expr | C1 | bayna al-adyān | - | عُقِدَ مُؤْتَمَرٌ لِلْحِوَارِ بَيْنَ الْأَدْيَانِ. | Une conférence de dialogue interreligieux a été tenue.
 ar:religion:mamudiyya | مَعْمُودِيَّةٌ | baptême | n | C1 | maʿmūdiyya | - | حَضَرَتِ الْعَائِلَةُ مَعْمُودِيَّةَ الطِّفْلِ فِي الْكَنِيسَةِ. | La famille a assisté au baptême de l'enfant à l'église.
-ar:religion:qiddis | قِدِّيسٌ | saint (dans le christianisme) | n | C1 | qiddīs | قِدِّيسُونَ | تَحْمِلُ هٰذِهِ الْكَنِيسَةُ اِسْمَ قِدِّيسٍ قَدِيمٍ. | Cette église porte le nom d'un ancien saint.
+ar:religion:qiddis | قِدِّيسٌ | saint (dans le christianisme) | n | C1 | qiddīs | قِدِّيسُونَ | تَحْمِلُ هٰذِهِ الْكَنِيسَةُ اسْمَ قِدِّيسٍ قَدِيمٍ. | Cette église porte le nom d'un ancien saint.
 ar:religion:taabbada | تَعَبَّدَ | s'adonner à l'adoration | v | C1 | taʿabbada | يَتَعَبَّدُ · تَعَبُّدٌ | يَتَعَبَّدُ الرَّجُلُ فِي اللَّيْلِ. | L'homme s'adonne à l'adoration pendant la nuit.
 ar:frequence:ibtahala | اِبْتَهَلَ | supplier | v | C2 | ibtahala | يَبْتَهِلُ · اِبْتِهَالٌ | اِبْتَهَلَ الْعَبْدُ إِلَى رَبِّهِ. | Le serviteur a supplié son Seigneur.
 ar:frequence:ihtasaba | اِحْتَسَبَ | escompter la récompense divine | v | C2 | iḥtasaba | يَحْتَسِبُ · اِحْتِسَابٌ | اِحْتَسَبَ الصَّابِرُ أَجْرَهُ عِنْدَ اللّٰهِ. | Le patient a espéré sa récompense auprès de Dieu.
@@ -425,7 +425,7 @@ ar:religion:mufti | مُفْتٍ | mufti | n | C2 | muftī | مُفْتُونَ 
 ar:religion:khulud-fi-an-nar | خُلُودٌ فِي النَّارِ | damnation éternelle | expr | C2 | khulūd fī an-nār | - | حَذَّرَ الْوَاعِظُ مِنَ الْخُلُودِ فِي النَّارِ. | Le prédicateur a mis en garde contre la damnation éternelle.
 ar:religion:daa-ila-dinih | دَعَا إِلَى دِينِهِ | appeler à sa religion, faire du prosélytisme | expr | C2 | daʿā ilā dīnih | - | دَعَا الْمُبَشِّرُ النَّاسَ إِلَى دِينِهِ بِلُطْفٍ. | Le missionnaire a appelé les gens à sa religion avec douceur.
 ar:religion:ushr | عُشْرٌ | dîme, dixième | n | C2 | ʿushr | أَعْشَارٌ | دَفَعَ الْفَلَّاحُ الْعُشْرَ مِنْ مَحْصُولِهِ. | Le paysan a versé la dîme de sa récolte.
-ar:religion:inshiqaq | اِنْشِقَاقٌ | schisme, scission ; défection | n | C2 | inshiqāq | - | حَدَثَ اِنْشِقَاقٌ كَبِيرٌ فِي الْكَنِيسَةِ. | Un grand schisme s'est produit dans l'Église.
+ar:religion:inshiqaq | اِنْشِقَاقٌ | schisme, scission ; défection | n | C2 | inshiqāq | - | حَدَثَ انْشِقَاقٌ كَبِيرٌ فِي الْكَنِيسَةِ. | Un grand schisme s'est produit dans l'Église.
 ar:religion:rijs | رِجْسٌ | souillure, abomination | n | C2 | rijs | أَرْجَاسٌ | الْخَمْرُ وَالْمَيْسِرُ رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ. | Le vin et le jeu de hasard sont une abomination, œuvre de Satan.
 ar:religion:tutam | طُوطَمٌ | totem | n | C2 | ṭūṭam | طُوطَمَاتٌ | عَبَدَتِ الْقَبِيلَةُ طُوطَمًا عَلَى شَكْلِ ذِئْبٍ. | La tribu adorait un totem en forme de loup.
 ar:religion:qurbani | قُرْبَانِيٌّ | sacrificiel | adj | C2 | qurbānī | قُرْبَانِيَّةٌ | قَدَّمُوا ذَبِيحَةً قُرْبَانِيَّةً فِي الْمَعْبَدِ. | Ils ont offert une victime sacrificielle dans le temple.

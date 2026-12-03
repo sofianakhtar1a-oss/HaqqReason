@@ -71,7 +71,7 @@ ar:ville:kayfa-asilu-ila | كَيْفَ أَصِلُ إِلَى | comment aller 
 ar:ville:nafura | نَافُورَةٌ | fontaine | n | A2 | nāfūra | نَوَافِيرُ | تَقَعُ نَافُورَةٌ كَبِيرَةٌ فِي وَسَطِ السَّاحَةِ. | Une grande fontaine se trouve au milieu de la place.
 ar:ville:muntazah | مُنْتَزَهٌ | parc public, lieu de promenade | n | A2 | muntazah | مُنْتَزَهَاتٌ | يَلْعَبُ الْأَطْفَالُ فِي الْمُنْتَزَهِ. | Les enfants jouent dans le parc.
 ar:ville:mazallat-al-hafila | مَظَلَّةُ الْحَافِلَةِ | abribus | n | A2 | maẓallat al-ḥāfila | - | اِنْتَظَرْنَا تَحْتَ مَظَلَّةِ الْحَافِلَةِ. | Nous avons attendu sous l'abribus.
-ar:ville:ittijah-wahid | اِتِّجَاهٌ وَاحِدٌ | sens unique | n | A2 | ittijāh wāḥid | - | هٰذَا الشَّارِعُ فِي اِتِّجَاهٍ وَاحِدٍ. | Cette rue est à sens unique.
+ar:ville:ittijah-wahid | اِتِّجَاهٌ وَاحِدٌ | sens unique | n | A2 | ittijāh wāḥid | - | هٰذَا الشَّارِعُ فِي اتِّجَاهٍ وَاحِدٍ. | Cette rue est à sens unique.
 ar:ville:maktaba-amma | مَكْتَبَةٌ عَامَّةٌ | bibliothèque publique | n | A2 | maktaba ʿāmma | مَكْتَبَاتٌ عَامَّةٌ | نَقْرَأُ الْكُتُبَ فِي الْمَكْتَبَةِ الْعَامَّةِ. | Nous lisons des livres à la bibliothèque publique.
 ar:ville:hadiqat-al-hayawanat | حَدِيقَةُ الْحَيَوَانَاتِ | zoo | n | A2 | ḥadīqat al-ḥayawānāt | - | زُرْنَا حَدِيقَةَ الْحَيَوَانَاتِ يَوْمَ الْأَحَدِ. | Nous avons visité le zoo dimanche.
 ar:ville:alamat-al-murur | عَلَامَةُ الْمُرُورِ | panneau de signalisation | n | A2 | ʿalāmat al-murūr | عَلَامَاتُ الْمُرُورِ | تَعَلَّمَ الْأَطْفَالُ عَلَامَاتِ الْمُرُورِ فِي الْمَدْرَسَةِ. | Les enfants ont appris les panneaux de signalisation à l'école.
@@ -91,10 +91,10 @@ ar:ville:rasif | رَصِيفٌ | trottoir, quai | n | B1 | raṣīf | أَرْ�
 ar:ville:ziham | زِحَامٌ | embouteillage, foule | n | B1 | ziḥām | - | فِي الْمَدِينَةِ زِحَامٌ كَثِيرٌ صَبَاحًا. | Il y a beaucoup d'embouteillages en ville le matin.
 ar:frequence:marafiq | مَرَافِقُ | équipements, infrastructures | n | B1 | marāfiq | - | تَفْتَقِرُ الْقَرْيَةُ إِلَى الْمَرَافِقِ الْعَامَّةِ. | Le village manque d'équipements publics.
 ar:ville:inatafa | اِنْعَطَفَ | tourner | v | B1 | inʿaṭafa | يَنْعَطِفُ · اِنْعِطَافٌ | اِنْعَطَفَ السَّائِقُ عِنْدَ الْجِسْرِ. | Le chauffeur a tourné au niveau du pont.
-ar:ville:muftaraq-turuq | مُفْتَرَقُ طُرُقٍ | carrefour | n | B1 | muftaraq ṭuruq | مُفْتَرَقَاتُ طُرُقٍ | عِنْدَ مُفْتَرَقِ الطُّرُقِ اِنْعَطِفْ يَمِينًا. | Au carrefour, tourne à droite.
+ar:ville:muftaraq-turuq | مُفْتَرَقُ طُرُقٍ | carrefour | n | B1 | muftaraq ṭuruq | مُفْتَرَقَاتُ طُرُقٍ | عِنْدَ مُفْتَرَقِ الطُّرُقِ انْعَطِفْ يَمِينًا. | Au carrefour, tourne à droite.
 ar:ville:dahiya | ضَاحِيَةٌ | banlieue | n | B1 | ḍāḥiya | ضَوَاحٍ | نَسْكُنُ فِي ضَاحِيَةٍ هَادِئَةٍ. | Nous habitons dans une banlieue tranquille.
 ar:ville:marr | مَارٌّ | passant, piéton | n | B1 | mārr | مَارَّةٌ | عَبَرَ الْمَارُّ الشَّارِعَ بِحَذَرٍ. | Le passant a traversé la rue avec prudence.
-ar:ville:dawwar | دَوَّارٌ | rond-point | n | B1 | dawwār | دَوَّارَاتٌ | بَعْدَ الدَّوَّارِ اِنْعَطِفْ يَسَارًا. | Après le rond-point, tourne à gauche.
+ar:ville:dawwar | دَوَّارٌ | rond-point | n | B1 | dawwār | دَوَّارَاتٌ | بَعْدَ الدَّوَّارِ انْعَطِفْ يَسَارًا. | Après le rond-point, tourne à gauche.
 ar:ville:saat-adh-dhurwa | سَاعَةُ الذُّرْوَةِ | heure de pointe | n | B1 | sāʿat adh-dhurwa | - | نَتَجَنَّبُ الْمُرُورَ فِي سَاعَةِ الذُّرْوَةِ. | Nous évitons de circuler aux heures de pointe.
 ar:ville:bitaqat-al-maktaba | بِطَاقَةُ الْمَكْتَبَةِ | carte de bibliothèque | n | B1 | biṭāqat al-maktaba | - | أُحْضِرُ بِطَاقَةَ الْمَكْتَبَةِ كُلَّ أُسْبُوعٍ. | J'apporte ma carte de bibliothèque chaque semaine.
 ar:ville:natihat-sahab | نَاطِحَةُ سَحَابٍ | gratte-ciel | n | B1 | nāṭiḥat saḥāb | نَاطِحَاتُ سَحَابٍ | نَرَى نَاطِحَاتِ السَّحَابِ مِنْ بَعِيدٍ. | Nous voyons les gratte-ciel de loin.
@@ -143,7 +143,7 @@ ar:ville:mabna-makatib | مَبْنَى مَكَاتِبَ | immeuble de bureaux
 ar:ville:inarat-ash-shawari | إِنَارَةُ الشَّوَارِعِ | éclairage public | n | B1 | inārat ash-shawāriʿ | - | تَعَطَّلَتْ إِنَارَةُ الشَّوَارِعِ فِي الْحَيِّ. | L'éclairage public est tombé en panne dans le quartier.
 ar:ville:burj-as-saa | بُرْجُ السَّاعَةِ | tour de l'horloge | n | B1 | burj as-sāʿa | - | نَلْتَقِي تَحْتَ بُرْجِ السَّاعَةِ. | Nous nous retrouvons sous la tour de l'horloge.
 ar:ville:wafid-jadid | وَافِدٌ جَدِيدٌ | nouveau venu | n | B1 | wāfid jadīd | - | رَحَّبَ الْجِيرَانُ بِالْوَافِدِ الْجَدِيدِ. | Les voisins ont souhaité la bienvenue au nouveau venu.
-ar:ville:ibn-al-hayy | اِبْنُ الْحَيِّ | habitant du coin, enfant du quartier | n | B1 | ibn al-ḥayy | أَبْنَاءُ الْحَيِّ | هُوَ اِبْنُ الْحَيِّ وَيَعْرِفُ كُلَّ الْأَزِقَّةِ. | C'est un enfant du quartier et il connaît toutes les ruelles.
+ar:ville:ibn-al-hayy | اِبْنُ الْحَيِّ | habitant du coin, enfant du quartier | n | B1 | ibn al-ḥayy | أَبْنَاءُ الْحَيِّ | هُوَ ابْنُ الْحَيِّ وَيَعْرِفُ كُلَّ الْأَزِقَّةِ. | C'est un enfant du quartier et il connaît toutes les ruelles.
 ar:ville:maghsala-dhatiyyat-al-khidma | مَغْسَلَةٌ ذَاتِيَّةُ الْخِدْمَةِ | laverie automatique | n | B1 | maghsala dhātiyyat al-khidma | - | غَسَلْتُ مَلَابِسِي فِي مَغْسَلَةٍ ذَاتِيَّةِ الْخِدْمَةِ. | J'ai lavé mes vêtements dans une laverie automatique.
 ar:ville:markaz-tajmil | مَرْكَزُ تَجْمِيلٍ | institut de beauté | n | B1 | markaz tajmīl | - | ذَهَبَتِ الْعَرُوسُ إِلَى مَرْكَزِ تَجْمِيلٍ قَبْلَ الْحَفْلِ. | La mariée est allée dans un institut de beauté avant la fête.
 ar:ville:salun-azafir | صَالُونُ أَظَافِرَ | bar à ongles | n | B1 | ṣālūn aẓāfir | - | اِفْتَتَحَتْ سَيِّدَةٌ صَالُونَ أَظَافِرَ جَدِيدًا. | Une dame a ouvert un nouveau bar à ongles.
@@ -173,7 +173,7 @@ ar:ville:hayah-layliyya | حَيَاةٌ لَيْلِيَّةٌ | vie nocturne |
 ar:ville:haffat-ar-rasif | حَافَّةُ الرَّصِيفِ | bord du trottoir | n | B2 | ḥāffat ar-raṣīf | - | وَقَفَ الْوَلَدُ عَلَى حَافَّةِ الرَّصِيفِ. | Le garçon s'est arrêté au bord du trottoir.
 ar:ville:mizab | مِيزَابٌ | gouttière, déversoir | n | B2 | mīzāb | مَيَازِيبُ | يَجْرِي الْمَاءُ فِي الْمِيزَابِ بَعْدَ الْمَطَرِ. | L'eau coule dans la gouttière après la pluie.
 ar:ville:balua | بَالُوعَةٌ | bouche d'égout, puisard | n | B2 | bālūʿa | بَوَالِيعُ | سَقَطَتِ الْكُرَةُ فِي الْبَالُوعَةِ. | Le ballon est tombé dans la bouche d'égout.
-ar:ville:sakan-ijtimai | سَكَنٌ اِجْتِمَاعِيٌّ | logement social | n | B2 | sakan ijtimāʿī | - | تَبْنِي الدَّوْلَةُ سَكَنًا اِجْتِمَاعِيًّا لِلْأُسَرِ الْفَقِيرَةِ. | L'État construit des logements sociaux pour les familles pauvres.
+ar:ville:sakan-ijtimai | سَكَنٌ اجْتِمَاعِيٌّ | logement social | n | B2 | sakan ijtimāʿī | - | تَبْنِي الدَّوْلَةُ سَكَنًا اجْتِمَاعِيًّا لِلْأُسَرِ الْفَقِيرَةِ. | L'État construit des logements sociaux pour les familles pauvres.
 ar:ville:tariq-dairi | طَرِيقٌ دَائِرِيٌّ | périphérique, rocade | n | B2 | ṭarīq dāʾirī | طُرُقٌ دَائِرِيَّةٌ | الطَّرِيقُ الدَّائِرِيُّ يُحِيطُ بِالْمَدِينَةِ. | Le périphérique entoure la ville.
 ar:ville:salun-hilaqa | صَالُونُ حِلَاقَةٍ | salon de coiffure pour hommes | n | B2 | ṣālūn ḥilāqa | صَالُونَاتُ حِلَاقَةٍ | يَقْصِدُ أَبِي صَالُونَ الْحِلَاقَةِ كُلَّ أُسْبُوعٍ. | Mon père va au salon de coiffure chaque semaine.
 ar:ville:muftaraq | مُفْتَرَقٌ | carrefour, intersection | n | B2 | muftaraq | مُفْتَرَقَاتٌ | اِنْعَطِفْ يَمِينًا عِنْدَ الْمُفْتَرَقِ. | Tourne à droite au carrefour.

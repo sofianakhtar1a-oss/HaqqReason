@@ -65,7 +65,7 @@ export const COURS: Record<string, Cours> = {
       { quand: "Le relatif est sujet : pas de rappel", en: "الرَّجُلُ [a:الَّذِي] سَافَرَ هُنَا.", fr: "L'homme qui a voyagé est ici." },
       { quand: "Le relatif est objet : on garde le rappel", en: "الْكِتَابُ [a:الَّذِي] قَرَأْتُ[o:هُ].", fr: "Le livre que j'ai lu." },
       { quand: "Rappel avec une préposition", en: "الْبَيْتُ [a:الَّذِي] سَكَنْتُ [o:فِيهِ].", fr: "La maison dans laquelle j'ai habité." },
-      { quand: "Le pluriel de choses", en: "الْكُتُبُ [a:الَّتِي] اِشْتَرَيْتُ[o:هَا].", fr: "Les livres que j'ai achetés." },
+      { quand: "Le pluriel de choses", en: "الْكُتُبُ [a:الَّتِي] اشْتَرَيْتُ[o:هَا].", fr: "Les livres que j'ai achetés." },
     ],
     francais:
       "Le français a « qui », « que », « dont », « où », qui changent selon la fonction. L'arabe, lui, s'accorde en genre et en nombre avec le nom, et utilise le même relatif quelle que soit la fonction ; pour dire « que » (objet), il garde le pronom de rappel : « le livre que je l'ai lu ». Autre différence : le relatif n'existe qu'après un nom défini.",

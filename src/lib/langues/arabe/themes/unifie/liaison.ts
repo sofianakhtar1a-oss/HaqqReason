@@ -31,7 +31,7 @@ ar:frequence:haythu | حَيْثُ | où, là où | adv | A1 | ḥaythu | - | ذ
 ar:frequence:khilal | خِلَالَ | pendant, au cours de | prep | A1 | khilāl | - | سَافَرْنَا خِلَالَ الصَّيْفِ. | Nous avons voyagé pendant l'été.
 ar:liaison:faqat | فَقَطْ | seulement | adv | A1 | faqaṭ | - | عِنْدِي أَخٌ وَاحِدٌ فَقَطْ. | J'ai un seul frère.
 ar:frequence:haula | هٰؤُلَاءِ | ces, ceux-ci | pron | A1 | hāʾulāʾ | - | هٰؤُلَاءِ الطُّلَّابُ مُجْتَهِدُونَ. | Ces étudiants sont studieux.
-ar:frequence:allati | الَّتِي | qui, que (relatif féminin) | pron | A1 | allatī | - | هٰذِهِ هِيَ السَّيَّارَةُ الَّتِي اِشْتَرَيْتُهَا. | Voici la voiture que j'ai achetée.
+ar:frequence:allati | الَّتِي | qui, que (relatif féminin) | pron | A1 | allatī | - | هٰذِهِ هِيَ السَّيَّارَةُ الَّتِي اشْتَرَيْتُهَا. | Voici la voiture que j'ai achetée.
 ar:frequence:alladhin | الَّذِينَ | qui, ceux qui (pluriel masculin) | pron | A1 | alladhīn | - | الَّذِينَ يَدْرُسُونَ بِجِدٍّ يَنْجَحُونَ. | Ceux qui étudient avec sérieux réussissent.
 ar:frequence:ayy | أَيُّ | quel, lequel | pron | A1 | ayy | - | أَيَّ كِتَابٍ تُرِيدُ؟ | Quel livre veux-tu ?
 ar:frequence:lidhalik | لِذٰلِكَ | c'est pourquoi, donc | conj | A1 | lidhālik | - | كُنْتُ مَرِيضًا، لِذٰلِكَ بَقِيتُ فِي الْبَيْتِ. | J'étais malade, c'est pourquoi je suis resté à la maison.
@@ -77,7 +77,7 @@ ar:frequence:kay | كَيْ | afin de, pour que | conj | A1 | kay | - | دَرَ
 ar:frequence:laalla | لَعَلَّ | peut-être, il se peut que | det | A1 | laʿalla | - | لَعَلَّ الطَّقْسَ جَمِيلٌ غَدًا. | Peut-être que le temps sera beau demain.
 ar:frequence:rubbama | رُبَّمَا | peut-être | adv | A1 | rubbamā | - | رُبَّمَا أَزُورُكَ غَدًا. | Peut-être te rendrai-je visite demain.
 ar:frequence:kaanna | كَأَنَّ | comme si | conj | A1 | kaʾanna | - | يَتَكَلَّمُ كَأَنَّهُ يَعْرِفُ كُلَّ شَيْءٍ. | Il parle comme s'il savait tout.
-ar:frequence:idhan | إِذًا | donc, alors | adv | A1 | idhan | - | أَنْتَ مَرِيضٌ، إِذًا اِبْقَ فِي الْبَيْتِ. | Tu es malade, donc reste à la maison.
+ar:frequence:idhan | إِذًا | donc, alors | adv | A1 | idhan | - | أَنْتَ مَرِيضٌ، إِذًا ابْقَ فِي الْبَيْتِ. | Tu es malade, donc reste à la maison.
 ar:frequence:hakadha | هٰكَذَا | ainsi, de cette manière | adv | A1 | hākadhā | - | هٰكَذَا نَكْتُبُ الْكَلِمَةَ. | C'est ainsi que nous écrivons le mot.
 ar:frequence:kullama | كُلَّمَا | chaque fois que, plus... plus | conj | A1 | kullamā | - | كُلَّمَا قَرَأْتُ تَعَلَّمْتُ أَكْثَرَ. | Chaque fois que je lis, j'apprends davantage.
 ar:frequence:badama | بَعْدَمَا | après que | conj | A1 | baʿdamā | - | أَكَلْنَا بَعْدَمَا صَلَّيْنَا. | Nous avons mangé après avoir prié.
@@ -273,24 +273,24 @@ ar:liaison:bi-hudu | بِهُدُوءٍ | doucement, calmement | adv | B1 | bi-h
 ar:liaison:bi-lutf | بِلُطْفٍ | avec douceur, gentiment | adv | B1 | bi-luṭf | - | عَامَلَتِ الْمُمَرِّضَةُ الْمَرِيضَ بِلُطْفٍ. | L'infirmière a traité le malade avec douceur.
 ar:liaison:bi-ghadab | بِغَضَبٍ | avec colère | adv | B1 | bi-ghaḍab | - | أَغْلَقَ الرَّجُلُ الْبَابَ بِغَضَبٍ. | L'homme a fermé la porte avec colère.
 ar:liaison:bi-fazaza | بِفَظَاظَةٍ | avec rudesse, grossièrement | adv | B1 | bi-faẓāẓa | - | كَلَّمَ الْبَائِعُ الزَّبُونَ بِفَظَاظَةٍ. | Le vendeur a parlé au client avec rudesse.
-ar:liaison:bi-fakhr | بِفَخْرٍ | avec fierté, fièrement | adv | B1 | bi-fakhr | - | تَحَدَّثَ الْأَبُ بِفَخْرٍ عَنِ اِبْنِهِ. | Le père a parlé fièrement de son fils.
+ar:liaison:bi-fakhr | بِفَخْرٍ | avec fierté, fièrement | adv | B1 | bi-fakhr | - | تَحَدَّثَ الْأَبُ بِفَخْرٍ عَنِ ابْنِهِ. | Le père a parlé fièrement de son fils.
 ar:liaison:bi-asabiyya | بِعَصَبِيَّةٍ | nerveusement | adv | B1 | bi-ʿaṣabiyya | - | اِنْتَظَرَ الطَّالِبُ النَّتِيجَةَ بِعَصَبِيَّةٍ. | L'étudiant a attendu le résultat nerveusement.
 ar:liaison:bi-sabr | بِصَبْرٍ | patiemment, avec patience | adv | B1 | bi-ṣabr | - | اِنْتَظَرَ الْمَرِيضُ دَوْرَهُ بِصَبْرٍ. | Le malade a attendu son tour avec patience.
 ar:liaison:bi-jiddiyya | بِجِدِّيَّةٍ | sérieusement, avec sérieux | adv | B1 | bi-jiddiyya | - | يَدْرُسُ الطَّالِبُ بِجِدِّيَّةٍ قَبْلَ الِامْتِحَانِ. | L'étudiant travaille sérieusement avant l'examen.
 ar:liaison:bi-basata | بِبَسَاطَةٍ | simplement, avec simplicité | adv | B1 | bi-basāṭa | - | شَرَحَ الْأُسْتَاذُ الدَّرْسَ بِبَسَاطَةٍ. | Le professeur a expliqué la leçon simplement.
 ar:liaison:bi-ntizam | بِانْتِظَامٍ | régulièrement | adv | B1 | bi-ntiẓām | - | أُمَارِسُ الرِّيَاضَةَ بِانْتِظَامٍ. | Je fais du sport régulièrement.
 ar:liaison:ala-akmal-wajh | عَلَى أَكْمَلِ وَجْهٍ | parfaitement, au mieux | adv | B1 | ʿalā akmal wajh | - | أَدَّى الْعَامِلُ عَمَلَهُ عَلَى أَكْمَلِ وَجْهٍ. | L'ouvrier a accompli son travail parfaitement.
-ar:liaison:bi-s-sudfa | بِالصُّدْفَةِ | par hasard, accidentellement | adv | B1 | bi-ṣ-ṣudfa | - | الْتَقَيْتُ بِصَدِيقِي الْقَدِيمِ بِالصُّدْفَةِ. | J'ai rencontré mon vieil ami par hasard.
+ar:liaison:bi-s-sudfa | بِالصُّدْفَةِ | par hasard, accidentellement | adv | B1 | bi-ṣ-ṣudfa | - | اِلْتَقَيْتُ بِصَدِيقِي الْقَدِيمِ بِالصُّدْفَةِ. | J'ai rencontré mon vieil ami par hasard.
 ar:liaison:ila-l-wara | إِلَى الْوَرَاءِ | en arrière, vers l'arrière | adv | B1 | ilā l-warāʾ | - | اِبْتَعَدَ الْوَلَدُ خُطْوَةً إِلَى الْوَرَاءِ. | L'enfant a reculé d'un pas.
 ar:liaison:ila-l-amam | إِلَى الْأَمَامِ | en avant, vers l'avant ; tout droit | adv | B1 | ilā l-amām | - | تَقَدَّمَ الْجُنْدِيُّ خُطْوَةً إِلَى الْأَمَامِ. | Le soldat a avancé d'un pas.
 ar:liaison:mada-al-haya | مَدَى الْحَيَاةِ | à vie, toute la vie | adv | B1 | madā al-ḥayā | - | سَأَذْكُرُ هٰذَا الْيَوْمَ مَدَى الْحَيَاةِ. | Je me souviendrai de ce jour toute ma vie.
 ar:liaison:bi-salasa | بِسَلَاسَةٍ | sans à-coups, en douceur | adv | B1 | bi-salāsa | - | سَارَتِ الْأُمُورُ بِسَلَاسَةٍ. | Les choses se sont déroulées sans accroc.
-ar:liaison:bi-qalaq | بِقَلَقٍ | avec inquiétude, anxieusement | adv | B1 | bi-qalaq | - | اِنْتَظَرَتِ الْأُمُّ اِبْنَهَا بِقَلَقٍ. | La mère a attendu son fils avec inquiétude.
+ar:liaison:bi-qalaq | بِقَلَقٍ | avec inquiétude, anxieusement | adv | B1 | bi-qalaq | - | اِنْتَظَرَتِ الْأُمُّ ابْنَهَا بِقَلَقٍ. | La mère a attendu son fils avec inquiétude.
 ar:liaison:bi-shakl-rai | بِشَكْلٍ رَائِعٍ | magnifiquement, admirablement | adv | B1 | bi-shakl rāʾiʿ | - | غَنَّى الطِّفْلُ بِشَكْلٍ رَائِعٍ. | L'enfant a chanté de façon admirable.
 ar:liaison:bi-jura | بِجُرْأَةٍ | hardiment, avec audace | adv | B1 | bi-juʾra | - | عَبَّرَ الصَّحَفِيُّ عَنْ رَأْيِهِ بِجُرْأَةٍ. | Le journaliste a exprimé son avis avec audace.
 ar:liaison:bi-shajaa | بِشَجَاعَةٍ | courageusement | adv | B1 | bi-shajāʿa | - | دَافَعَ الْجُنْدِيُّ عَنِ الْمَدِينَةِ بِشَجَاعَةٍ. | Le soldat a défendu la ville courageusement.
 ar:liaison:bi-ijaz | بِإِيجَازٍ | brièvement | adv | B1 | bi-ījāz | - | لَخَّصَ الْمُعَلِّمُ الدَّرْسَ بِإِيجَازٍ. | L'enseignant a résumé la leçon brièvement.
-ar:liaison:bi-la-inqita | بِلَا اِنْقِطَاعٍ | sans interruption, continuellement | adv | B1 | bi-lā inqiṭāʿ | - | عَمِلَ الْعُمَّالُ بِلَا اِنْقِطَاعٍ طَوَالَ اللَّيْلِ. | Les ouvriers ont travaillé sans interruption toute la nuit.
+ar:liaison:bi-la-inqita | بِلَا انْقِطَاعٍ | sans interruption, continuellement | adv | B1 | bi-lā inqiṭāʿ | - | عَمِلَ الْعُمَّالُ بِلَا انْقِطَاعٍ طَوَالَ اللَّيْلِ. | Les ouvriers ont travaillé sans interruption toute la nuit.
 ar:liaison:bi-fudul | بِفُضُولٍ | avec curiosité, curieusement | adv | B1 | bi-fuḍūl | - | نَظَرَ الطِّفْلُ إِلَى الْحَيَوَانِ بِفُضُولٍ. | L'enfant a regardé l'animal avec curiosité.
 ar:liaison:bi-shakl-khatir | بِشَكْلٍ خَطِيرٍ | dangereusement | adv | B1 | bi-shakl khaṭīr | - | قَادَ السَّائِقُ السَّيَّارَةَ بِشَكْلٍ خَطِيرٍ. | Le chauffeur a conduit la voiture de façon dangereuse.
 ar:liaison:bi-hamas | بِحَمَاسٍ | avec enthousiasme | adv | B1 | bi-ḥamās | - | صَفَّقَ الْجُمْهُورُ بِحَمَاسٍ. | Le public a applaudi avec enthousiasme.
@@ -544,7 +544,7 @@ ar:liaison:hasra | حَصْرًا | exclusivement, uniquement | adv | C1 | ḥa�
 ar:liaison:ila-hadd-kabir | إِلَى حَدٍّ كَبِيرٍ | dans une large mesure, en grande partie | adv | C1 | ilā ḥadd kabīr | - | نَجَحَ الْمَشْرُوعُ إِلَى حَدٍّ كَبِيرٍ. | Le projet a réussi en grande partie.
 ar:liaison:wa-illa | وَإِلَّا | sinon, autrement | conj | C1 | wa-illā | - | اِدْرُسْ وَإِلَّا رَسَبْتَ. | Étudie, sinon tu échoueras.
 ar:liaison:jamaiyya | جَمَاعِيًّا | collectivement | adv | C1 | jamāʿiyyā | - | اِتَّخَذَ الْأَعْضَاءُ الْقَرَارَ جَمَاعِيًّا. | Les membres ont pris la décision collectivement.
-ar:liaison:ijtimaiyya | اِجْتِمَاعِيًّا | socialement | adv | C1 | ijtimāʿiyyā | - | هُوَ شَخْصٌ نَشِيطٌ اِجْتِمَاعِيًّا. | C'est quelqu'un d'actif socialement.
+ar:liaison:ijtimaiyya | اِجْتِمَاعِيًّا | socialement | adv | C1 | ijtimāʿiyyā | - | هُوَ شَخْصٌ نَشِيطٌ اجْتِمَاعِيًّا. | C'est quelqu'un d'actif socialement.
 ar:liaison:ruhiyya | رُوحِيًّا | spirituellement | adv | C1 | rūḥiyyā | - | يَنْمُو الْإِنْسَانُ رُوحِيًّا بِالْعِبَادَةِ. | L'être humain grandit spirituellement par l'adoration.
 ar:liaison:qabl-al-awan | قَبْلَ الْأَوَانِ | avant l'heure, prématurément | adv | C1 | qabl al-awān | - | وُلِدَ الطِّفْلُ قَبْلَ الْأَوَانِ. | L'enfant est né prématurément.
 ar:liaison:bi-la-musaada | بِلَا مُسَاعَدَةٍ | sans aide | adv | C1 | bi-lā musāʿada | - | أَنْجَزَ الطِّفْلُ الْوَاجِبَ بِلَا مُسَاعَدَةٍ. | L'enfant a fait ses devoirs sans aide.
@@ -604,7 +604,7 @@ ar:liaison:qatiyya | قَطْعِيًّا | catégoriquement, absolument | adv |
 ar:liaison:bi-jadhibiyya | بِجَاذِبِيَّةٍ | de façon engageante, attirante | adv | C1 | bi-jādhibiyya | - | رُتِّبَتِ الْمَائِدَةُ بِجَاذِبِيَّةٍ. | La table a été dressée de façon engageante.
 ar:liaison:bi-sura-la-tuqawam | بِصُورَةٍ لَا تُقَاوَمُ | irrésistiblement | adv | C1 | bi-ṣūra lā tuqāwam | - | جَذَبَتْنَا الرَّائِحَةُ بِصُورَةٍ لَا تُقَاوَمُ. | L'odeur nous a attirés de façon irrésistible.
 ar:liaison:li-lahza | لِلَحْظَةٍ | momentanément, un instant | adv | C1 | li-laḥẓa | - | تَوَقَّفَ الْمُتَحَدِّثُ لِلَحْظَةٍ. | L'orateur s'est arrêté un instant.
-ar:liaison:irtijala | اِرْتِجَالًا | au pied levé, sans préparation | adv | C1 | irtijālā | - | أَلْقَى الْوَزِيرُ كَلِمَةً اِرْتِجَالًا. | Le ministre a prononcé un discours au pied levé.
+ar:liaison:irtijala | اِرْتِجَالًا | au pied levé, sans préparation | adv | C1 | irtijālā | - | أَلْقَى الْوَزِيرُ كَلِمَةً ارْتِجَالًا. | Le ministre a prononcé un discours au pied levé.
 ar:liaison:nahwa-s-sama | نَحْوَ السَّمَاءِ | vers le ciel | adv | C1 | naḥwa s-samāʾ | - | رَفَعَ الْوَلَدُ نَظَرَهُ نَحْوَ السَّمَاءِ. | Le garçon a levé les yeux vers le ciel.
 ar:liaison:ila-hadd-la-yutasawwar | إِلَى حَدٍّ لَا يُتَصَوَّرُ | de façon impensable | adv | C1 | ilā ḥadd lā yutaṣawwar | - | كَانَ الْمَشْهَدُ مُؤْلِمًا إِلَى حَدٍّ لَا يُتَصَوَّرُ. | La scène était douloureuse de façon impensable.
 ar:liaison:bi-hayawiyya | بِحَيَوِيَّةٍ | vigoureusement, avec vitalité | adv | C1 | bi-ḥayawiyya | - | تَحَرَّكَ الْأَطْفَالُ بِحَيَوِيَّةٍ فِي السَّاحَةِ. | Les enfants se sont agités avec vitalité dans la cour.
@@ -645,7 +645,7 @@ ar:liaison:dakhiliyya | دَاخِلِيًّا | sur le plan intérieur, en inte
 ar:liaison:bi-zdira | بِازْدِرَاءٍ | avec mépris, avec dédain ; de façon cynique | adv | C1 | bi-zdirāʾ | - | تَحَدَّثَ عَنِ الْفُقَرَاءِ بِازْدِرَاءٍ. | Il a parlé des pauvres avec mépris.
 ar:liaison:bi-taassub | بِتَعَصُّبٍ | fanatiquement | adv | C1 | bi-taʿaṣṣub | - | يُشَجِّعُ الْمُشَجِّعُ فَرِيقَهُ بِتَعَصُّبٍ. | Le supporter encourage son équipe avec fanatisme.
 ar:liaison:bi-sura-khariqa | بِصُورَةٍ خَارِقَةٍ | phénoménalement, de façon prodigieuse | adv | C1 | bi-ṣūra khāriqa | - | نَجَحَ الْمَشْرُوعُ بِصُورَةٍ خَارِقَةٍ. | Le projet a réussi de façon phénoménale.
-ar:liaison:infijariyya | اِنْفِجَارِيًّا | de façon explosive | adv | C1 | infijāriyyā | - | اِزْدَادَ عَدَدُ الْمُسْتَخْدِمِينَ اِنْفِجَارِيًّا. | Le nombre d'utilisateurs a augmenté de façon explosive.
+ar:liaison:infijariyya | اِنْفِجَارِيًّا | de façon explosive | adv | C1 | infijāriyyā | - | اِزْدَادَ عَدَدُ الْمُسْتَخْدِمِينَ انْفِجَارِيًّا. | Le nombre d'utilisateurs a augmenté de façon explosive.
 ar:liaison:bi-sura-murawwia | بِصُورَةٍ مُرَوِّعَةٍ | épouvantablement, de façon terrifiante | adv | C1 | bi-ṣūra murawwiʿa | - | اِرْتَفَعَ عَدَدُ الضَّحَايَا بِصُورَةٍ مُرَوِّعَةٍ. | Le nombre de victimes a augmenté de façon épouvantable.
 ar:liaison:bi-waqiiyya | بِوَاقِعِيَّةٍ | de façon réaliste | adv | C1 | bi-wāqiʿiyya | - | عَلَيْنَا أَنْ نُفَكِّرَ بِوَاقِعِيَّةٍ. | Nous devons penser de façon réaliste.
 ar:liaison:bi-sura-masawiyya | بِصُورَةٍ مَأْسَاوِيَّةٍ | tragiquement | adv | C1 | bi-ṣūra maʾsāwiyya | - | اِنْتَهَتِ الْقِصَّةُ بِصُورَةٍ مَأْسَاوِيَّةٍ. | L'histoire s'est terminée tragiquement.

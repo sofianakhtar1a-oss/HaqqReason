@@ -28,7 +28,7 @@ ar:fetes:wilada | وِلَادَةٌ | naissance, accouchement | n | A2 | wilād
 ar:frequence:hafla | حَفْلَةٌ | fête, soirée | n | A2 | ḥafla | حَفَلَاتٌ | حَضَرْنَا حَفْلَةَ الزَّوَاجِ مَسَاءً. | Nous avons assisté à la fête de mariage le soir.
 ar:fetes:aftara | أَفْطَرَ | rompre le jeûne | v | A2 | afṭara | يُفْطِرُ · إِفْطَارٌ | أَفْطَرَ الصَّائِمُ عَلَى تَمْرٍ. | Le jeûneur a rompu son jeûne avec des dattes.
 ar:frequence:ihtifal | اِحْتِفَالٌ | célébration | n | A2 | iḥtifāl | اِحْتِفَالَاتٌ | يَبْدَأُ الِاحْتِفَالُ بِالْعِيدِ بَعْدَ الصَّلَاةِ. | La célébration de l'Aïd commence après la prière.
-ar:frequence:istiqbal | اِسْتِقْبَالٌ | accueil, réception | n | A2 | istiqbāl | - | كَانَ اِسْتِقْبَالُ الضُّيُوفِ حَارًّا. | L'accueil des invités était chaleureux.
+ar:frequence:istiqbal | اِسْتِقْبَالٌ | accueil, réception | n | A2 | istiqbāl | - | كَانَ اسْتِقْبَالُ الضُّيُوفِ حَارًّا. | L'accueil des invités était chaleureux.
 ar:fetes:iftar | إِفْطَارٌ | rupture du jeûne | n | A2 | ifṭār | - | نَجْتَمِعُ عَلَى الْإِفْطَارِ بَعْدَ الْمَغْرِبِ. | Nous nous réunissons pour la rupture du jeûne après le coucher du soleil.
 ar:fetes:saim | صَائِمٌ | jeûneur | n | A2 | ṣāʾim | صَائِمُونَ | الصَّائِمُ يَنْتَظِرُ الْأَذَانَ. | Le jeûneur attend l'appel à la prière.
 ar:fetes:halwa | حَلْوَى | douceur, pâtisserie ; bonbons | n | A2 | ḥalwā | حَلَوِيَّاتٌ | تَصْنَعُ أُمِّي حَلْوَى لَذِيذَةً لِلْعِيدِ. | Ma mère prépare une délicieuse pâtisserie pour la fête.
@@ -95,7 +95,7 @@ ar:fetes:aqad-al-qiran | عَقَدَ الْقِرَانَ | se marier, conclure
 ar:fetes:al-yubil-adh-dhahabi | الْيُوبِيلُ الذَّهَبِيُّ | noces d'or, jubilé d'or | n | B2 | al-yūbīl adh-dhahabī | - | اِحْتَفَلَ الْجَدُّ وَالْجَدَّةُ بِالْيُوبِيلِ الذَّهَبِيِّ. | Grand-père et grand-mère ont fêté leurs noces d'or.
 ar:fetes:al-yubil-al-fiddi | الْيُوبِيلُ الْفِضِّيُّ | noces d'argent, jubilé d'argent | n | B2 | al-yūbīl al-fiḍḍī | - | يُقِيمُ أَبِي حَفْلًا لِلْيُوبِيلِ الْفِضِّيِّ. | Mon père organise une fête pour les noces d'argent.
 ar:fetes:wasif | وَصِيفٌ | garçon d'honneur, page | n | B2 | waṣīf | وُصَفَاءُ | سَارَ الْوَصِيفُ أَمَامَ الْعَرِيسِ. | Le garçon d'honneur a marché devant le marié.
-ar:fetes:hafl-istiqbal-al-mawlud | حَفْلُ اِسْتِقْبَالِ الْمَوْلُودِ | fête pour accueillir le nouveau-né | n | B2 | ḥafl istiqbāl al-mawlūd | - | أَقَامَتِ الصَّدِيقَاتُ حَفْلَ اِسْتِقْبَالِ الْمَوْلُودِ. | Les amies ont organisé une fête pour accueillir le bébé.
+ar:fetes:hafl-istiqbal-al-mawlud | حَفْلُ اسْتِقْبَالِ الْمَوْلُودِ | fête pour accueillir le nouveau-né | n | B2 | ḥafl istiqbāl al-mawlūd | - | أَقَامَتِ الصَّدِيقَاتُ حَفْلَ اسْتِقْبَالِ الْمَوْلُودِ. | Les amies ont organisé une fête pour accueillir le bébé.
 ar:fetes:tamid | تَعْمِيدٌ | baptême | n | B2 | taʿmīd | - | حَضَرَ الْجِيرَانُ الْمَسِيحِيُّونَ تَعْمِيدَ الطِّفْلِ. | Les voisins chrétiens ont assisté au baptême de l'enfant.
 ar:fetes:maktab-khidmat-al-janaiz | مَكْتَبُ خِدْمَاتِ الْجَنَائِزِ | funérarium, pompes funèbres | n | B2 | maktab khidmāt al-janāʾiz | - | اِتَّصَلَتِ الْأُسْرَةُ بِمَكْتَبِ خِدْمَاتِ الْجَنَائِزِ. | La famille a contacté les pompes funèbres.
 ar:fetes:kis-al-hadaya | كِيسُ الْهَدَايَا | pochette-surprise | n | B2 | kīs al-hadāyā | أَكْيَاسُ الْهَدَايَا | أَخَذَ كُلُّ طِفْلٍ كِيسَ الْهَدَايَا. | Chaque enfant a pris une pochette-surprise.

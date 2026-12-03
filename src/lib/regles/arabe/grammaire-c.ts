@@ -55,7 +55,7 @@ export const AR_GRAMMAIRE_C: Lecon[] = [
     declic: {
       scene: "🏃 ❓ 🧭",
       image: "Après un verbe, on peut poser quatre questions : comment ? pourquoi ? avec qui ? quand ou où ? Chaque réponse se met à l'accusatif.",
-      sens: "Le complément absolu répète le verbe sous forme de nom (فَرِحَ فَرَحًا : il s'est réjoui d'une joie). Le complément de but dit le motif (وَقَفُوا اِحْتِرَامًا : ils se sont levés par respect). Le complément de concomitance dit « avec » après un وَ (سِرْتُ وَالنِّيلَ : j'ai marché le long du Nil). Le complément de temps et de lieu dit quand et où (يَوْمَ الْجُمُعَةِ, أَمَامَ الْبَابِ).",
+      sens: "Le complément absolu répète le verbe sous forme de nom (فَرِحَ فَرَحًا : il s'est réjoui d'une joie). Le complément de but dit le motif (وَقَفُوا احْتِرَامًا : ils se sont levés par respect). Le complément de concomitance dit « avec » après un وَ (سِرْتُ وَالنِّيلَ : j'ai marché le long du Nil). Le complément de temps et de lieu dit quand et où (يَوْمَ الْجُمُعَةِ, أَمَامَ الْبَابِ).",
     },
     demo: {
       legende: {
@@ -66,7 +66,7 @@ export const AR_GRAMMAIRE_C: Lecon[] = [
       },
       etapes: [
         { p: "[v:فَرِحَ] عَلِيٌّ [c:فَرَحًا] [j:كَبِيرًا].", n: "Complément absolu : un nom d'action (masdar) de la même racine que le verbe. Il renforce ou précise (une grande joie) ; l'adjectif l'accompagne à l'accusatif aussi." },
-        { p: "[v:وَقَفَ] الطُّلَّابُ [c:اِحْتِرَامًا] لِلْمُعَلِّمِ.", n: "Complément de but : un masdar indéfini à l'accusatif qui répond à « pourquoi ? » (par respect)." },
+        { p: "[v:وَقَفَ] الطُّلَّابُ [c:احْتِرَامًا] لِلْمُعَلِّمِ.", n: "Complément de but : un masdar indéfini à l'accusatif qui répond à « pourquoi ? » (par respect)." },
         { p: "[v:سِرْتُ] [k:وَ][c:النِّيلَ].", n: "Complément de concomitance : après وَ qui veut dire « avec », le nom est à l'accusatif (j'ai marché le long du Nil)." },
         { p: "[v:سَافَرْتُ] [c:يَوْمَ] الْجُمُعَةِ.", n: "Complément de temps : يَوْمَ est à l'accusatif et le mot suivant est au génitif (annexion)." },
         { p: "[v:جَلَسَ] الطِّفْلُ [c:أَمَامَ] الْبَابِ.", n: "Complément de lieu : أَمَامَ (devant) est à l'accusatif ; la porte qui suit est au génitif." },
@@ -78,7 +78,7 @@ export const AR_GRAMMAIRE_C: Lecon[] = [
       { q: "Complète (à la recherche de) : سَافَرَ أَحْمَدُ ___ لِلْعِلْمِ.", o: ["طَلَبًا", "طَلَبٌ", "طَلَبٍ"], i: "Même cas que le complément qui dit le motif.", e: "طَلَبًا : accusatif, complément de but." },
       { q: "Complète (devant) : جَلَسْتُ ___ الْبَابِ.", o: ["أَمَامَ", "أَمَامُ", "أَمَامٍ"], i: "Un complément de lieu est à l'accusatif, et il n'a pas de tanwîn car il est annexé.", e: "أَمَامَ : accusatif ; الْبَابِ est au génitif." },
       { q: "Complément de concomitance : اِسْتَيْقَظْتُ وَ___ الشَّمْسِ (au lever du soleil).", o: ["طُلُوعَ", "طُلُوعُ", "طُلُوعِ"], i: "Après le وَ qui veut dire « avec », le nom est à l'accusatif : il n'est pas un deuxième réveillé.", e: "اِسْتَيْقَظْتُ وَطُلُوعَ الشَّمْسِ : le lever du soleil ne se réveille pas, c'est un « avec » à l'accusatif." },
-      { q: "Quelle phrase contient un complément absolu ?", o: ["اِنْتَظَرْتُ اِنْتِظَارًا طَوِيلًا", "اِنْتَظَرْتُ يَوْمًا طَوِيلًا", "اِنْتَظَرْتُ أَمَامَ الْبَابِ"], i: "Le complément absolu est de la même racine que le verbe.", e: "اِنْتِظَارًا vient de اِنْتَظَرَ. يَوْمًا est un complément de temps et أَمَامَ un complément de lieu." },
+      { q: "Quelle phrase contient un complément absolu ?", o: ["اِنْتَظَرْتُ انْتِظَارًا طَوِيلًا", "اِنْتَظَرْتُ يَوْمًا طَوِيلًا", "اِنْتَظَرْتُ أَمَامَ الْبَابِ"], i: "Le complément absolu est de la même racine que le verbe.", e: "اِنْتِظَارًا vient de اِنْتَظَرَ. يَوْمًا est un complément de temps et أَمَامَ un complément de lieu." },
       { q: "Touche le complément de but (le motif).", p: "سَافَرَ أَحْمَدُ *طَلَبًا لِلْعِلْمِ.", i: "Il répond à la question « pourquoi ? ».", e: "طَلَبًا : il dit pourquoi Ahmad a voyagé." },
       { q: "Touche le complément de lieu.", p: "الْقِطَّةُ *تَحْتَ الطَّاوِلَةِ.", i: "Il dit où se trouve le chat.", e: "تَحْتَ (sous) : un mot de lieu à l'accusatif, suivi d'un génitif." },
     ],

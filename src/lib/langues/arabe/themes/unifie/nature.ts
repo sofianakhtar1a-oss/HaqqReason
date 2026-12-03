@@ -283,7 +283,7 @@ ar:nature:shujayra | شُجَيْرَةٌ | arbuste, buisson | n | B2 | shujayra
 ar:nature:birsim | بِرْسِيمٌ | trèfle (d'Alexandrie) | n | B2 | birsīm | - | تَأْكُلُ الْمَاشِيَةُ الْبِرْسِيمَ الْأَخْضَرَ. | Le bétail mange le trèfle vert.
 ar:nature:qurras | قُرَّاصٌ | ortie | n | B2 | qurrāṣ | - | لَسَعَنِي الْقُرَّاصُ فِي يَدِي. | L'ortie m'a piqué la main.
 ar:nature:yanbu-harr | يَنْبُوعٌ حَارٌّ | source chaude | n | B2 | yanbūʿ ḥārr | يَنَابِيعُ حَارَّةٌ | يَسْتَحِمُّ النَّاسُ فِي يَنْبُوعٍ حَارٍّ. | Les gens se baignent dans une source chaude.
-ar:nature:inhiyar-ardi | اِنْهِيَارٌ أَرْضِيٌّ | glissement de terrain | n | B2 | inhiyār arḍī | اِنْهِيَارَاتٌ أَرْضِيَّةٌ | سَدَّ اِنْهِيَارٌ أَرْضِيٌّ الطَّرِيقَ الْجَبَلِيَّ. | Un glissement de terrain a bloqué la route de montagne.
+ar:nature:inhiyar-ardi | اِنْهِيَارٌ أَرْضِيٌّ | glissement de terrain | n | B2 | inhiyār arḍī | اِنْهِيَارَاتٌ أَرْضِيَّةٌ | سَدَّ انْهِيَارٌ أَرْضِيٌّ الطَّرِيقَ الْجَبَلِيَّ. | Un glissement de terrain a bloqué la route de montagne.
 ar:nature:dhabula | ذَبُلَ | se faner, se flétrir ; dépérir, languir | v | B2 | dhabula | يَذْبُلُ · ذُبُولٌ | ذَبُلَتِ الْوَرْدَةُ لِأَنَّهَا بِلَا مَاءٍ. | La rose s'est fanée parce qu'elle n'a pas d'eau.
 ar:nature:daim-al-khudra | دَائِمُ الْخُضْرَةِ | à feuilles persistantes | adj | B2 | dāʾim al-khuḍra | دَائِمَةُ الْخُضْرَةِ | الصَّنَوْبَرُ شَجَرٌ دَائِمُ الْخُضْرَةِ. | Le pin est un arbre à feuilles persistantes.
 ar:nature:muriq | مُورِقٌ | feuillu | adj | B2 | mūriq | مُورِقَةٌ | جَلَسْنَا تَحْتَ شَجَرَةٍ مُورِقَةٍ. | Nous nous sommes assis sous un arbre feuillu.
@@ -498,7 +498,7 @@ ar:nature:talalu | تَلَأْلُؤٌ | scintillement | n | C1 | talaʾluʾ | 
 ar:nature:wamid | وَمِيضٌ | lueur, éclat furtif | n | C1 | wamīḍ | - | رَأَيْنَا وَمِيضَ نَارٍ بَعِيدَةٍ. | Nous avons vu la lueur d'un feu lointain.
 ar:nature:manghruf | مَانْغْرُوفٌ | mangrove | n | C1 | mānghrūf | - | يَنْمُو الْمَانْغْرُوفُ فِي الْمِيَاهِ الْمَالِحَةِ عِنْدَ الشَّاطِئِ. | La mangrove pousse dans l'eau salée près du rivage.
 ar:nature:ghayr-mamsus | غَيْرُ مَمْسُوسٍ | intact, vierge | adj | C1 | ghayr mamsūs | - | بَقِيَتِ الْغَابَةُ غَيْرَ مَمْسُوسَةٍ لِقُرُونٍ. | La forêt est restée intacte pendant des siècles.
-ar:nature:inhiyar-jalidiyy | اِنْهِيَارٌ جَلِيدِيٌّ | avalanche | n | C1 | inhiyār jalīdī | اِنْهِيَارَاتٌ جَلِيدِيَّةٌ | دَفَنَ اِنْهِيَارٌ جَلِيدِيٌّ الْقَرْيَةَ الصَّغِيرَةَ. | Une avalanche a enseveli le petit village.
+ar:nature:inhiyar-jalidiyy | اِنْهِيَارٌ جَلِيدِيٌّ | avalanche | n | C1 | inhiyār jalīdī | اِنْهِيَارَاتٌ جَلِيدِيَّةٌ | دَفَنَ انْهِيَارٌ جَلِيدِيٌّ الْقَرْيَةَ الصَّغِيرَةَ. | Une avalanche a enseveli le petit village.
 ar:nature:birkat-as-sukhur | بِرْكَةُ الصُّخُورِ | flaque de marée | n | C1 | birkat aṣ-ṣukhūr | - | وَجَدَ الطِّفْلُ سَمَكَةً صَغِيرَةً فِي بِرْكَةِ الصُّخُورِ. | L'enfant a trouvé un petit poisson dans la flaque de marée.
 ar:nature:matla | مَطْلَعٌ | lever (d'un astre) | n | C1 | maṭlaʿ | مَطَالِعُ | مَطْلَعُ الشَّمْسِ فِي الشَّرْقِ. | Le lever du soleil est à l'est.
 ar:frequence:rayhan | رَيْحَانٌ | basilic, plante odorante | n | C2 | rayḥān | رَيَاحِينُ | تَفُوحُ مِنَ الْحَدِيقَةِ رَائِحَةُ الرَّيْحَانِ. | Une odeur de basilic se dégage du jardin.

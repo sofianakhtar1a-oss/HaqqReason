@@ -84,7 +84,7 @@ ar:histoire:bahriyya | بَحْرِيَّةٌ | marine (militaire) | n | B2 | ba
 ar:histoire:quwwat | قُوَّاتٌ | forces, troupes | n | B2 | quwwāt | - | دَخَلَتِ الْقُوَّاتُ الْمَدِينَةَ فَجْرًا. | Les troupes sont entrées dans la ville à l'aube.
 ar:histoire:ubudiyya | عُبُودِيَّةٌ | esclavage | n | B2 | ʿubūdiyya | - | أُلْغِيَتِ الْعُبُودِيَّةُ فِي كَثِيرٍ مِنَ الْبُلْدَانِ. | L'esclavage a été aboli dans beaucoup de pays.
 ar:histoire:mawqi-turathi | مَوْقِعٌ تُرَاثِيٌّ | site patrimonial | n | B2 | mawqiʿ turāthī | مَوَاقِعُ تُرَاثِيَّةٌ | صُنِّفَتِ الْمَدِينَةُ الْقَدِيمَةُ مَوْقِعًا تُرَاثِيًّا. | La vieille ville a été classée site patrimonial.
-ar:histoire:inhiyar | اِنْهِيَارٌ | effondrement | n | B2 | inhiyār | - | شَهِدَتِ الدَّوْلَةُ اِنْهِيَارًا سَرِيعًا. | L'État a connu un effondrement rapide.
+ar:histoire:inhiyar | اِنْهِيَارٌ | effondrement | n | B2 | inhiyār | - | شَهِدَتِ الدَّوْلَةُ انْهِيَارًا سَرِيعًا. | L'État a connu un effondrement rapide.
 ar:histoire:tariq-al-harir | طَرِيقُ الْحَرِيرِ | route de la soie | n | B2 | ṭarīq al-ḥarīr | - | كَانَتِ الْقَوَافِلُ تَسْلُكُ طَرِيقَ الْحَرِيرِ. | Les caravanes empruntaient la route de la soie.
 ar:histoire:ma-qabl-at-tarikh | مَا قَبْلَ التَّارِيخِ | préhistoire | n | B2 | mā qabl at-tārīkh | - | تَعُودُ هٰذِهِ الرُّسُومُ إِلَى مَا قَبْلَ التَّارِيخِ. | Ces dessins remontent à la préhistoire.
 ar:histoire:tarikh-qadim | تَارِيخٌ قَدِيمٌ | histoire ancienne | n | B2 | tārīkh qadīm | - | يُحِبُّ جَدِّي قِرَاءَةَ التَّارِيخِ الْقَدِيمِ. | Mon grand-père aime lire l'histoire ancienne.

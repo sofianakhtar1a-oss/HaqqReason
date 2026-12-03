@@ -13,6 +13,7 @@
  * Dans chaque thème, les mots vont du A1 au C2 ; à niveau égal, les plus fréquents d'abord.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { alifsDeLiaison } from "../../../../src/lib/langues/arabe/ecriture";
 import { ANCIENNES_BANDES_AR, ANCIENS_THEMES_AR } from "../../../../src/lib/langues/arabe/themes/anciens";
 import { slugArabe } from "../../../../src/lib/langues/arabe/themes/outil";
 import { NIVEAUX, type Entree, type Nature } from "../../../../src/lib/langues/types";
@@ -222,6 +223,21 @@ for (const m of [...tous].sort((a, b) => ordreTheme.get(a.theme)! - ordreTheme.g
     }
   if (inconnus.length) throw new Error(`Corrections : fiche(s) introuvable(s) : ${inconnus.join(", ")}`);
 }
+
+/*
+ * L'alif de liaison écrit comme il se dit et comme le lit la voix (voir alifsDeLiaison) : nu au milieu de
+ * la phrase et après un proclitique (طَبَقَةٌ اجْتِمَاعِيَّةٌ, بِارْتِيَاحٍ) ; en tête de phrase, le verbe en لْتَـ
+ * prend sa kasra (اِلْتَقَطَ). Chaque forme se cite seule.
+ */
+let liaisons = 0;
+for (const m of tous) {
+  const avant = [m.en, m.formes, m.exEn].join("|");
+  m.en = alifsDeLiaison(m.en);
+  if (m.formes) m.formes = m.formes.split(" · ").map(alifsDeLiaison).join(" · ");
+  m.exEn = alifsDeLiaison(m.exEn);
+  if ([m.en, m.formes, m.exEn].join("|") !== avant) liaisons++;
+}
+console.log(`Alif de liaison écrit comme il se dit : ${liaisons} fiche(s)`);
 
 // Une ligne par mot ; aucun champ ne doit contenir le séparateur.
 const champ = (s: string | undefined, quoi: string, id: string) => {

@@ -14,7 +14,7 @@ ar:nombres:adad | عَدَدٌ | nombre, quantité | n | A1 | ʿadad | أَعْ�
 ar:frequence:idda | عِدَّةٌ | plusieurs, nombre | n | A1 | ʿidda | - | حَضَرَتْ عِدَّةُ أَشْخَاصٍ. | Plusieurs personnes sont venues.
 ar:nombres:thanin | ثَانٍ | deuxième, second | adj | A1 | thānin | ثَانِيَةٌ | هُوَ الْوَلَدُ الثَّانِي فِي الْأُسْرَةِ. | C'est le deuxième enfant de la famille.
 ar:nombres:thalith | ثَالِثٌ | troisième | adj | A1 | thālith | ثَالِثَةٌ | أَسْكُنُ فِي الطَّابِقِ الثَّالِثِ. | J'habite au troisième étage.
-ar:nombres:ithnan | اِثْنَانِ | deux | det | A1 | ithnān | - | عِنْدِي أَخَوَانِ اِثْنَانِ. | J'ai deux frères.
+ar:nombres:ithnan | اِثْنَانِ | deux | det | A1 | ithnān | - | عِنْدِي أَخَوَانِ اثْنَانِ. | J'ai deux frères.
 ar:nombres:thalatha | ثَلَاثَةٌ | trois | det | A1 | thalātha | - | فِي الْبَيْتِ ثَلَاثَةُ رِجَالٍ. | Il y a trois hommes dans la maison.
 ar:nombres:arbaa | أَرْبَعَةٌ | quatre | det | A1 | arbaʿa | - | فِي السَّنَةِ أَرْبَعَةُ فُصُولٍ. | Il y a quatre saisons dans l'année.
 ar:nombres:khamsa | خَمْسَةٌ | cinq | det | A1 | khamsa | - | نُصَلِّي خَمْسَ صَلَوَاتٍ فِي الْيَوْمِ. | Nous faisons cinq prières par jour.
@@ -64,7 +64,7 @@ ar:nombres:sabi | سَابِعٌ | septième | adj | A2 | sābiʿ | سَابِع
 ar:nombres:ashir | عَاشِرٌ | dixième | adj | A2 | ʿāshir | عَاشِرَةٌ | هٰذَا هُوَ الدَّرْسُ الْعَاشِرُ. | C'est la dixième leçon.
 ar:frequence:taqsim | تَقْسِيمٌ | division, répartition | n | A2 | taqsīm | تَقْسِيمَاتٌ | تَمَّ تَقْسِيمُ الْأَرْضِ بَيْنَ الْإِخْوَةِ. | La terre a été partagée entre les frères.
 ar:nombres:ahada-ashar | أَحَدَ عَشَرَ | onze | det | A2 | aḥada ʿashar | - | فِي الصَّفِّ أَحَدَ عَشَرَ طَالِبًا. | Il y a onze élèves dans la classe.
-ar:nombres:ithna-ashar | اِثْنَا عَشَرَ | douze | det | A2 | ithnā ʿashar | - | فِي السَّنَةِ اِثْنَا عَشَرَ شَهْرًا. | Il y a douze mois dans l'année.
+ar:nombres:ithna-ashar | اِثْنَا عَشَرَ | douze | det | A2 | ithnā ʿashar | - | فِي السَّنَةِ اثْنَا عَشَرَ شَهْرًا. | Il y a douze mois dans l'année.
 ar:nombres:sittun | سِتُّونَ | soixante | det | A2 | sittūn | - | مَشَيْنَا سِتِّينَ دَقِيقَةً. | Nous avons marché soixante minutes.
 ar:nombres:adda | عَدَّ | compter | v | A2 | ʿadda | يَعُدُّ · عَدٌّ | عَدَّ الْوَلَدُ الْكُتُبَ. | Le garçon a compté les livres.
 ar:nombres:thulth | ثُلُثٌ | tiers | n | A2 | thuluth | أَثْلَاثٌ | ثُلُثُ الْكِتَابِ سَهْلٌ. | Le tiers du livre est facile.

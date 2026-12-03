@@ -1,0 +1,16 @@
+# Mots d'emprunt : leur alif initial porte une hamza (hamzat qaṭʿ), comme إِسْكُتْلَنْدَا : إِسْتِرَاتِيجِيٌّ, إِسْكُتْلَنْدِيٌّ, إِسْتُودْيُو.
+ar:adjectifs:istiratiji | ar | إِسْتِرَاتِيجِيٌّ
+ar:adjectifs:istiratiji | formes | إِسْتِرَاتِيجِيَّةٌ
+ar:adjectifs:istiratiji | exAr | تَقَعُ الْمَدِينَةُ فِي مَوْقِعٍ إِسْتِرَاتِيجِيٍّ.
+ar:arts:istudyu-tasjil | ar | إِسْتُودْيُو تَسْجِيلٍ
+ar:arts:istudyu-tasjil | exAr | سَجَّلَ الْمُنْشِدُ الْأُنْشُودَةَ فِي إِسْتُودْيُو تَسْجِيلٍ.
+ar:frequence:istiratijiyya | ar | إِسْتِرَاتِيجِيَّةٌ
+ar:frequence:istiratijiyya | formes | إِسْتِرَاتِيجِيَّاتٌ
+ar:frequence:istiratijiyya | exAr | وَضَعَتِ الْحُكُومَةُ إِسْتِرَاتِيجِيَّةً جَدِيدَةً.
+ar:metiers:muhandis-sawt | exAr | يُسَجِّلُ مُهَنْدِسُ الصَّوْتِ الْأُغْنِيَةَ فِي الْإِسْتُودْيُو.
+ar:presentation:iskutlandi | ar | إِسْكُتْلَنْدِيٌّ
+ar:presentation:iskutlandi | formes | إِسْكُتْلَنْدِيَّةٌ · إِسْكُتْلَنْدِيُّونَ
+ar:presentation:iskutlandi | exAr | الْمُغَنِّي الْمَشْهُورُ إِسْكُتْلَنْدِيٌّ.
+ar:travail:mukhattit-istiratijiyy | ar | مُخَطِّطٌ إِسْتِرَاتِيجِيٌّ
+ar:travail:mukhattit-istiratijiyy | formes | مُخَطِّطُونَ إِسْتِرَاتِيجِيُّونَ
+ar:travail:mukhattit-istiratijiyy | exAr | هُوَ مُخَطِّطٌ إِسْتِرَاتِيجِيٌّ بَارِعٌ.

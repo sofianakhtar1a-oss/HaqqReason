@@ -8,7 +8,7 @@ export const THEME_TRAVAIL = themeArUnifie(
   "Briefcase",
   `
 ar:travail:amal | عَمَلٌ | travail, emploi | n | A1 | ʿamal | أَعْمَالٌ | أَذْهَبُ إِلَى الْعَمَلِ بِالْحَافِلَةِ. | Je vais au travail en bus.
-ar:frequence:istikhdam | اِسْتِخْدَامٌ | utilisation | n | A1 | istikhdām | - | يَزْدَادُ اِسْتِخْدَامُ الْهَاتِفِ كُلَّ يَوْمٍ. | L'utilisation du téléphone augmente chaque jour.
+ar:frequence:istikhdam | اِسْتِخْدَامٌ | utilisation | n | A1 | istikhdām | - | يَزْدَادُ اسْتِخْدَامُ الْهَاتِفِ كُلَّ يَوْمٍ. | L'utilisation du téléphone augmente chaque jour.
 ar:frequence:amaliyya | عَمَلِيَّةٌ | opération, processus | n | A1 | ʿamaliyya | عَمَلِيَّاتٌ | أَجْرَى الطَّبِيبُ عَمَلِيَّةً نَاجِحَةً. | Le médecin a pratiqué une opération réussie.
 ar:frequence:tanzim | تَنْظِيمٌ | organisation | n | A1 | tanẓīm | تَنْظِيمَاتٌ | أَحْسَنَ الْمُدِيرُ تَنْظِيمَ الْعَمَلِ. | Le directeur a bien organisé le travail.
 ar:frequence:tanfidh | تَنْفِيذٌ | exécution, mise en œuvre | n | A1 | tanfīdh | - | بَدَأَ تَنْفِيذُ الْمَشْرُوعِ هٰذَا الشَّهْرَ. | L'exécution du projet a commencé ce mois-ci.
@@ -18,7 +18,7 @@ ar:frequence:malaff | مَلَفٌّ | dossier | n | A1 | malaff | مَلَفَ�
 ar:travail:adh-dhahab-ila-al-amal | الذَّهَابُ إِلَى الْعَمَلِ | aller au travail | expr | A1 | adh-dhahāb ilā al-ʿamal | - | الذَّهَابُ إِلَى الْعَمَلِ بِالْقِطَارِ سَرِيعٌ. | Aller au travail en train est rapide.
 ar:travail:fi-al-amal | فِي الْعَمَلِ | au travail | expr | A1 | fī al-ʿamal | - | أَنَا فِي الْعَمَلِ الْآنَ. | Je suis au travail maintenant.
 ar:travail:mudir | مُدِيرٌ | directeur, responsable | n | A2 | mudīr | مُدَرَاءُ | الْمُدِيرُ يَنْتَظِرُنَا فِي مَكْتَبِهِ. | Le directeur nous attend dans son bureau.
-ar:travail:ijtima | اِجْتِمَاعٌ | réunion | n | A2 | ijtimāʿ | اِجْتِمَاعَاتٌ | عِنْدَنَا اِجْتِمَاعٌ فِي الصَّبَاحِ. | Nous avons une réunion le matin.
+ar:travail:ijtima | اِجْتِمَاعٌ | réunion | n | A2 | ijtimāʿ | اِجْتِمَاعَاتٌ | عِنْدَنَا اجْتِمَاعٌ فِي الصَّبَاحِ. | Nous avons une réunion le matin.
 ar:travail:wazifa | وَظِيفَةٌ | emploi, poste | n | A2 | waẓīfa | وَظَائِفُ | وَجَدَ أَخِي وَظِيفَةً جَدِيدَةً. | Mon frère a trouvé un nouvel emploi.
 ar:travail:muwazzaf | مُوَظَّفٌ | employé, fonctionnaire | n | A2 | muwaẓẓaf | مُوَظَّفُونَ | الْمُوَظَّفُ يَصِلُ مُبَكِّرًا. | L'employé arrive tôt.
 ar:frequence:khutta | خُطَّةٌ | plan | n | A2 | khuṭṭa | خُطَطٌ | وَضَعْنَا خُطَّةً لِلسَّفَرِ. | Nous avons établi un plan pour le voyage.
@@ -40,8 +40,8 @@ ar:frequence:takhtit | تَخْطِيطٌ | planification | n | A2 | takhṭī�
 ar:frequence:jalsa | جَلْسَةٌ | séance, session | n | A2 | jalsa | جَلَسَاتٌ | بَدَأَتِ الْجَلْسَةُ الْأُولَى فِي الصَّبَاحِ. | La première séance a commencé le matin.
 ar:travail:zamil | زَمِيلٌ | collègue | n | A2 | zamīl | زُمَلَاءُ | زَمِيلِي يَعْمَلُ مَعِي فِي الْمَكْتَبِ. | Mon collègue travaille avec moi au bureau.
 ar:travail:ratib | رَاتِبٌ | salaire | n | A2 | rātib | رَوَاتِبُ | يَأْخُذُ الْعَامِلُ رَاتِبَهُ آخِرَ الشَّهْرِ. | L'ouvrier reçoit son salaire en fin de mois.
-ar:travail:istiraha-al-ghada | اِسْتِرَاحَةُ الْغَدَاءِ | pause déjeuner | n | A2 | istirāḥa al-ghadāʾ | - | تَبْدَأُ اِسْتِرَاحَةُ الْغَدَاءِ عِنْدَ الظُّهْرِ. | La pause déjeuner commence à midi.
-ar:travail:istiraha-al-qahwa | اِسْتِرَاحَةُ الْقَهْوَةِ | pause-café | n | A2 | istirāḥa al-qahwa | - | نَتَحَدَّثُ فِي اِسْتِرَاحَةِ الْقَهْوَةِ عَنِ الْعَمَلِ. | Nous parlons du travail pendant la pause-café.
+ar:travail:istiraha-al-ghada | اِسْتِرَاحَةُ الْغَدَاءِ | pause déjeuner | n | A2 | istirāḥa al-ghadāʾ | - | تَبْدَأُ اسْتِرَاحَةُ الْغَدَاءِ عِنْدَ الظُّهْرِ. | La pause déjeuner commence à midi.
+ar:travail:istiraha-al-qahwa | اِسْتِرَاحَةُ الْقَهْوَةِ | pause-café | n | A2 | istirāḥa al-qahwa | - | نَتَحَدَّثُ فِي اسْتِرَاحَةِ الْقَهْوَةِ عَنِ الْعَمَلِ. | Nous parlons du travail pendant la pause-café.
 ar:travail:muwazzaf-al-istiqbal | مُوَظَّفُ الِاسْتِقْبَالِ | réceptionniste | n | A2 | muwaẓẓaf al-istiqbāl | مُوَظَّفُو الِاسْتِقْبَالِ | سَأَلْنَا مُوَظَّفَ الِاسْتِقْبَالِ عَنِ الْفُطُورِ. | Nous avons interrogé le réceptionniste sur le petit-déjeuner.
 ar:travail:sira-dhatiyya | سِيرَةٌ ذَاتِيَّةٌ | CV, curriculum vitæ | n | A2 | sīra dhātiyya | سِيَرٌ ذَاتِيَّةٌ | أَرْسَلْتُ سِيرَتِي الذَّاتِيَّةَ إِلَى الشَّرِكَةِ. | J'ai envoyé mon CV à l'entreprise.
 ar:travail:tabia | طَابِعَةٌ | imprimante | n | A2 | ṭābiʿa | طَابِعَاتٌ | الطَّابِعَةُ فِي الْمَكْتَبِ لَا تَعْمَلُ. | L'imprimante du bureau ne marche pas.
@@ -51,8 +51,8 @@ ar:travail:bitaqat-ziyara | بِطَاقَةُ زِيَارَةٍ | carte de vis
 ar:travail:waraqa-lasiqa | وَرَقَةٌ لَاصِقَةٌ | pense-bête autocollant | n | A2 | waraqa lāṣiqa | أَوْرَاقٌ لَاصِقَةٌ | كَتَبْتُ مُلَاحَظَةً عَلَى وَرَقَةٍ لَاصِقَةٍ. | J'ai écrit une note sur un pense-bête autocollant.
 ar:travail:amila-an-bud | عَمِلَ عَنْ بُعْدٍ | télétravailler | expr | A2 | ʿamila ʿan buʿd | - | تَعْمَلُ أُخْتِي عَنْ بُعْدٍ مِنَ الْبَيْتِ. | Ma sœur télétravaille depuis la maison.
 ar:travail:saat-ad-dawam | سَاعَاتُ الدَّوَامِ | heures de bureau | n | A2 | sāʿāt ad-dawām | - | تَبْدَأُ سَاعَاتُ الدَّوَامِ فِي الثَّامِنَةِ. | Les heures de bureau commencent à huit heures.
-ar:travail:aqada-ijtimaan | عَقَدَ اِجْتِمَاعًا | tenir une réunion, avoir une réunion | expr | A2 | ʿaqada ijtimāʿan | - | عَقَدَ الْمُدِيرُ اِجْتِمَاعًا مَعَ الْمُوَظَّفِينَ. | Le directeur a tenu une réunion avec les employés.
-ar:travail:malaa-istimara | مَلَأَ اِسْتِمَارَةً | remplir un formulaire | expr | A2 | malaʾa istimāra | - | مَلَأْتُ الِاسْتِمَارَةَ بِبَيَانَاتِي. | J'ai rempli le formulaire avec mes données.
+ar:travail:aqada-ijtimaan | عَقَدَ اجْتِمَاعًا | tenir une réunion, avoir une réunion | expr | A2 | ʿaqada ijtimāʿan | - | عَقَدَ الْمُدِيرُ اجْتِمَاعًا مَعَ الْمُوَظَّفِينَ. | Le directeur a tenu une réunion avec les employés.
+ar:travail:malaa-istimara | مَلَأَ اسْتِمَارَةً | remplir un formulaire | expr | A2 | malaʾa istimāra | - | مَلَأْتُ الِاسْتِمَارَةَ بِبَيَانَاتِي. | J'ai rempli le formulaire avec mes données.
 ar:travail:taqaddama-li-wazifa | تَقَدَّمَ لِوَظِيفَةٍ | postuler à un emploi | expr | A2 | taqaddama li waẓīfa | - | تَقَدَّمَتْ أُخْتِي لِوَظِيفَةٍ فِي مَصْرِفٍ. | Ma sœur a postulé à un emploi dans une banque.
 ar:travail:amila-bi-jidd | عَمِلَ بِجِدٍّ | travailler dur | expr | A2 | ʿamila bi jidd | - | عَمِلَ الْفَلَّاحُ بِجِدٍّ طَوَالَ الْيَوْمِ. | Le paysan a travaillé dur toute la journée.
 ar:travail:amal-daub | عَمَلٌ دَؤُوبٌ | travail acharné | n | A2 | ʿamal daʾūb | - | نَجَحَ بِفَضْلِ الْعَمَلِ الدَّؤُوبِ. | Il a réussi grâce à un travail acharné.
@@ -84,7 +84,7 @@ ar:travail:qaima-al-mahamm | قَائِمَةُ الْمَهَامِّ | liste d
 ar:travail:at-tanaqqul-al-yawmi-ila-al-amal | التَّنَقُّلُ الْيَوْمِيُّ إِلَى الْعَمَلِ | faire le trajet domicile-travail | expr | B1 | at-tanaqqul al-yawmī ilā al-ʿamal | - | يَسْتَغْرِقُ التَّنَقُّلُ الْيَوْمِيُّ إِلَى الْعَمَلِ سَاعَةً. | Le trajet quotidien vers le travail prend une heure.
 ar:travail:masaha-dawiyyan | مَسَحَ ضَوْئِيًّا | scanner | expr | B1 | masaḥa ḍawʾiyyan | - | مَسَحَ الْمُوَظَّفُ الْوَرَقَةَ ضَوْئِيًّا. | L'employé a scanné la feuille.
 ar:travail:ilawa | عِلَاوَةٌ | prime, augmentation | n | B1 | ʿilāwa | عِلَاوَاتٌ | حَصَلَ الْمُوَظَّفُ عَلَى عِلَاوَةٍ فِي رَاتِبِهِ. | L'employé a obtenu une augmentation de salaire.
-ar:travail:istinaf-al-amal | اِسْتِئْنَافُ الْعَمَلِ | reprise du travail | n | B1 | istiʾnāf al-ʿamal | - | يَكُونُ اِسْتِئْنَافُ الْعَمَلِ يَوْمَ الْأَحَدِ. | La reprise du travail a lieu dimanche.
+ar:travail:istinaf-al-amal | اِسْتِئْنَافُ الْعَمَلِ | reprise du travail | n | B1 | istiʾnāf al-ʿamal | - | يَكُونُ اسْتِئْنَافُ الْعَمَلِ يَوْمَ الْأَحَدِ. | La reprise du travail a lieu dimanche.
 ar:travail:atil | عَاطِلٌ | au chômage, sans emploi | adj | B1 | ʿāṭil | عَاطِلَةٌ · عَاطِلُونَ | أَصْبَحَ أَخِي عَاطِلًا عَنِ الْعَمَلِ بَعْدَ إِغْلَاقِ الْمَصْنَعِ. | Mon frère est devenu chômeur après la fermeture de l'usine.
 ar:travail:dawam-kamil | دَوَامٌ كَامِلٌ | temps plein | n | B1 | dawām kāmil | - | تَعْمَلُ أُخْتِي بِدَوَامٍ كَامِلٍ فِي مُسْتَشْفًى. | Ma sœur travaille à temps plein dans un hôpital.
 ar:travail:saat-idafiyya | سَاعَاتٌ إِضَافِيَّةٌ | heures supplémentaires | n | B1 | sāʿāt iḍāfiyya | - | عَمِلْنَا سَاعَاتٍ إِضَافِيَّةً هٰذَا الْأُسْبُوعَ. | Nous avons fait des heures supplémentaires cette semaine.
@@ -104,7 +104,7 @@ ar:travail:nawba-layliyya | نَوْبَةٌ لَيْلِيَّةٌ | équipe de
 ar:travail:nawba-nahariyya | نَوْبَةٌ نَهَارِيَّةٌ | équipe de jour | n | B1 | nawba nahāriyya | نَوْبَاتٌ نَهَارِيَّةٌ | تَبْدَأُ النَّوْبَةُ النَّهَارِيَّةُ فِي السَّابِعَةِ صَبَاحًا. | L'équipe de jour commence à sept heures du matin.
 ar:travail:ilan-wazifa | إِعْلَانُ وَظِيفَةٍ | annonce d'emploi | n | B1 | iʿlān waẓīfa | إِعْلَانَاتُ وَظَائِفَ | قَرَأْتُ إِعْلَانَ وَظِيفَةٍ فِي الْجَرِيدَةِ. | J'ai lu une annonce d'emploi dans le journal.
 ar:travail:risalat-taqdim | رِسَالَةُ تَقْدِيمٍ | lettre de motivation | n | B1 | risālat taqdīm | - | كَتَبْتُ رِسَالَةَ تَقْدِيمٍ مَعَ سِيرَتِي الذَّاتِيَّةِ. | J'ai écrit une lettre de motivation avec mon CV.
-ar:travail:maktab-at-tashghil | مَكْتَبُ التَّشْغِيلِ | agence pour l'emploi | n | B1 | maktab at-tashghīl | مَكَاتِبُ التَّشْغِيلِ | سَجَّلْتُ اِسْمِي فِي مَكْتَبِ التَّشْغِيلِ. | Je me suis inscrit à l'agence pour l'emploi.
+ar:travail:maktab-at-tashghil | مَكْتَبُ التَّشْغِيلِ | agence pour l'emploi | n | B1 | maktab at-tashghīl | مَكَاتِبُ التَّشْغِيلِ | سَجَّلْتُ اسْمِي فِي مَكْتَبِ التَّشْغِيلِ. | Je me suis inscrit à l'agence pour l'emploi.
 ar:travail:ghayr-madfu-al-ajr | غَيْرُ مَدْفُوعِ الْأَجْرِ | non rémunéré | adj | B1 | ghayr madfūʿ al-ajr | - | هٰذَا تَدْرِيبٌ غَيْرُ مَدْفُوعِ الْأَجْرِ. | C'est un stage non rémunéré.
 ar:travail:madfu-al-ajr | مَدْفُوعُ الْأَجْرِ | rémunéré, payé | adj | B1 | madfūʿ al-ajr | - | الْإِجَازَةُ مَدْفُوعَةُ الْأَجْرِ عِنْدَنَا. | Chez nous, les congés sont payés.
 ar:travail:sayyarat-ash-sharika | سَيَّارَةُ الشَّرِكَةِ | voiture de fonction | n | B1 | sayyārat ash-sharika | - | يَسْتَعْمِلُ الْمُدِيرُ سَيَّارَةَ الشَّرِكَةِ. | Le directeur utilise la voiture de l'entreprise.
@@ -117,7 +117,7 @@ ar:travail:alat-naskh | آلَةُ نَسْخٍ | photocopieuse | n | B1 | ālat
 ar:travail:nuskha-musawwara | نُسْخَةٌ مُصَوَّرَةٌ | photocopie | n | B1 | nuskha muṣawwara | نُسَخٌ مُصَوَّرَةٌ | أُرِيدُ نُسْخَةً مُصَوَّرَةً مِنْ هٰذَا الْمُسْتَنَدِ. | Je voudrais une photocopie de ce document.
 ar:travail:muhadir-dayf | مُحَاضِرٌ ضَيْفٌ | intervenant invité | n | B1 | muḥāḍir ḍayf | مُحَاضِرُونَ ضُيُوفٌ | دَعَتِ الْجَامِعَةُ مُحَاضِرًا ضَيْفًا مِنْ بَلَدٍ آخَرَ. | L'université a invité un intervenant venu d'un autre pays.
 ar:travail:mukafaa | مُكَافَأَةٌ | prime, récompense | n | B1 | mukāfaʾa | مُكَافَآتٌ | نَالَ الْعَامِلُ مُكَافَأَةً لِإِخْلَاصِهِ. | L'ouvrier a reçu une prime pour sa loyauté.
-ar:travail:ijtima-al-muwazzafin | اِجْتِمَاعُ الْمُوَظَّفِينَ | réunion du personnel | n | B1 | ijtimāʿ al-muwaẓẓafīn | - | يُعْقَدُ اِجْتِمَاعُ الْمُوَظَّفِينَ كُلَّ أُسْبُوعٍ. | La réunion du personnel a lieu chaque semaine.
+ar:travail:ijtima-al-muwazzafin | اِجْتِمَاعُ الْمُوَظَّفِينَ | réunion du personnel | n | B1 | ijtimāʿ al-muwaẓẓafīn | - | يُعْقَدُ اجْتِمَاعُ الْمُوَظَّفِينَ كُلَّ أُسْبُوعٍ. | La réunion du personnel a lieu chaque semaine.
 ar:travail:al-bahth-an-amal | الْبَحْثُ عَنْ عَمَلٍ | recherche d'emploi | n | B1 | al-baḥth ʿan ʿamal | - | بَدَأَ الْبَحْثَ عَنْ عَمَلٍ بَعْدَ التَّخَرُّجِ. | Il a commencé sa recherche d'emploi après l'obtention de son diplôme.
 ar:travail:masul-at-tawzif | مَسْؤُولُ التَّوْظِيفِ | recruteur | n | B1 | masʾūl at-tawẓīf | مَسْؤُولُو التَّوْظِيفِ | سَأَلَنِي مَسْؤُولُ التَّوْظِيفِ عَنْ خِبْرَتِي. | Le recruteur m'a interrogé sur mon expérience.
 ar:travail:hafl-wada | حَفْلُ وَدَاعٍ | pot de départ | n | B1 | ḥafl wadāʿ | - | أَقَامَ الزُّمَلَاءُ حَفْلَ وَدَاعٍ لِلْمُدِيرِ. | Les collègues ont organisé un pot de départ pour le directeur.
@@ -134,7 +134,7 @@ ar:travail:bi-dawam-juziyy | بِدَوَامٍ جُزْئِيٍّ | à temps pa
 ar:travail:tawalla-masuliyya | تَوَلَّى مَسْؤُولِيَّةَ | être responsable de, assumer la charge de | expr | B1 | tawallā masʾūliyya | - | تَوَلَّى خَالِدٌ مَسْؤُولِيَّةَ الْقِسْمِ. | Khaled a pris la responsabilité du service.
 ar:travail:adara-sharika | أَدَارَ شَرِكَةً | diriger une entreprise | expr | B1 | adāra sharika | - | يُدِيرُ عَمِّي شَرِكَةً صَغِيرَةً. | Mon oncle dirige une petite entreprise.
 ar:travail:akhadha-yawm-ijaza | أَخَذَ يَوْمَ إِجَازَةٍ | prendre un jour de congé | expr | B1 | akhadha yawm ijāza | - | أَخَذْتُ يَوْمَ إِجَازَةٍ لِزِيَارَةِ الطَّبِيبِ. | J'ai pris un jour de congé pour aller chez le médecin.
-ar:travail:istimarat-at-taqdim | اِسْتِمَارَةُ التَّقْدِيمِ | formulaire de candidature | n | B1 | istimārat at-taqdīm | - | أَرْسَلْتُ اِسْتِمَارَةَ التَّقْدِيمِ بِالْبَرِيدِ. | J'ai envoyé le formulaire de candidature par courrier.
+ar:travail:istimarat-at-taqdim | اِسْتِمَارَةُ التَّقْدِيمِ | formulaire de candidature | n | B1 | istimārat at-taqdīm | - | أَرْسَلْتُ اسْتِمَارَةَ التَّقْدِيمِ بِالْبَرِيدِ. | J'ai envoyé le formulaire de candidature par courrier.
 ar:travail:hawwala-ar-risala | حَوَّلَ الرِّسَالَةَ | transférer un courriel | expr | B1 | ḥawwala ar-risāla | - | حَوَّلْتُ الرِّسَالَةَ إِلَى الْمُدِيرِ. | J'ai transféré le message au directeur.
 ar:travail:al-mawarid-al-bashariyya | الْمَوَارِدُ الْبَشَرِيَّةُ | ressources humaines (RH) | n | B1 | al-mawārid al-bashariyya | - | تَعْمَلُ سَارَةُ فِي قِسْمِ الْمَوَارِدِ الْبَشَرِيَّةِ. | Sara travaille au service des ressources humaines.
 ar:travail:haflat-ash-sharika | حَفْلَةُ الشَّرِكَةِ | fête de bureau, fête d'entreprise | n | B1 | ḥaflat ash-sharika | - | حَضَرَ الْجَمِيعُ حَفْلَةَ الشَّرِكَةِ السَّنَوِيَّةَ. | Tout le monde a assisté à la fête annuelle de l'entreprise.
@@ -153,7 +153,7 @@ ar:travail:taqaada | تَقَاعَدَ | prendre sa retraite | v | B2 | taqāʿ
 ar:frequence:hafiz-stimulant | حَافِزٌ | stimulant, incitation | n | B2 | ḥāfiz | حَوَافِزُ | الْمَالُ لَيْسَ الْحَافِزَ الْوَحِيدَ لِلْعَمَلِ. | L'argent n'est pas le seul stimulant pour travailler.
 ar:frequence:riyada | رِيَادَةٌ | leadership, esprit pionnier | n | B2 | riyāda | - | تَشْتَهِرُ الشَّرِكَةُ بِرِيَادَتِهَا فِي مَجَالِ الطِّبِّ. | L'entreprise est connue pour son rôle de pionnière dans le domaine médical.
 ar:frequence:taattala | تَعَطَّلَ | tomber en panne, chômer | v | B2 | taʿaṭṭala | يَتَعَطَّلُ · تَعَطُّلٌ | تَعَطَّلَتِ السَّيَّارَةُ فِي الطَّرِيقِ. | La voiture est tombée en panne en route.
-ar:frequence:niqaba | نِقَابَةٌ | syndicat | n | B2 | niqāba | نِقَابَاتٌ | دَعَتِ النِّقَابَةُ الْعُمَّالَ إِلَى اِجْتِمَاعٍ. | Le syndicat a convoqué les ouvriers à une réunion.
+ar:frequence:niqaba | نِقَابَةٌ | syndicat | n | B2 | niqāba | نِقَابَاتٌ | دَعَتِ النِّقَابَةُ الْعُمَّالَ إِلَى اجْتِمَاعٍ. | Le syndicat a convoqué les ouvriers à une réunion.
 ar:frequence:dawama | دَاوَمَ | persévérer, être assidu | v | B2 | dāwama | يُدَاوِمُ · مُدَاوَمَةٌ | يُدَاوِمُ الطَّالِبُ عَلَى حُضُورِ الدَّرْسِ. | L'étudiant est assidu au cours.
 ar:frequence:tarqiya | تَرْقِيَةٌ | promotion | n | B2 | tarqiya | تَرْقِيَاتٌ | حَصَلَ الْمُوَظَّفُ عَلَى تَرْقِيَةٍ فِي عَمَلِهِ. | L'employé a obtenu une promotion dans son travail.
 ar:frequence:tatil | تَعْطِيلٌ | blocage, suspension | n | B2 | taʿṭīl | - | سَبَّبَ الْإِضْرَابُ تَعْطِيلَ الدِّرَاسَةِ. | La grève a entraîné la suspension des cours.
@@ -161,9 +161,9 @@ ar:frequence:rutba | رُتْبَةٌ | grade, rang | n | B2 | rutba | رُتَ�
 ar:travail:khartusha | خَرْطُوشَةٌ | cartouche | n | B2 | kharṭūsha | خَرَاطِيشُ | غَيَّرْتُ خَرْطُوشَةَ الْحِبْرِ فِي الطَّابِعَةِ. | J'ai changé la cartouche d'encre de l'imprimante.
 ar:travail:taqaud | تَقَاعُدٌ | retraite | n | B2 | taqāʿud | - | خَرَجَ أَبِي إِلَى التَّقَاعُدِ مُنْذُ سَنَتَيْنِ. | Mon père est parti à la retraite il y a deux ans.
 ar:travail:yawm-qabd-ar-ratib | يَوْمُ قَبْضِ الرَّاتِبِ | jour de paie | n | B2 | yawm qabḍ ar-rātib | - | يَوْمُ قَبْضِ الرَّاتِبِ هُوَ آخِرُ الشَّهْرِ. | Le jour de paie tombe en fin de mois.
-ar:travail:wikalat-tawzif | وِكَالَةُ تَوْظِيفٍ | agence de placement | n | B2 | wikālat tawẓīf | وِكَالَاتُ تَوْظِيفٍ | سَجَّلْتُ اِسْمِي فِي وِكَالَةِ تَوْظِيفٍ. | J'ai inscrit mon nom dans une agence de placement.
+ar:travail:wikalat-tawzif | وِكَالَةُ تَوْظِيفٍ | agence de placement | n | B2 | wikālat tawẓīf | وِكَالَاتُ تَوْظِيفٍ | سَجَّلْتُ اسْمِي فِي وِكَالَةِ تَوْظِيفٍ. | J'ai inscrit mon nom dans une agence de placement.
 ar:travail:ghurfat-at-tahakkum | غُرْفَةُ التَّحَكُّمِ | salle de contrôle | n | B2 | ghurfat at-taḥakkum | - | يُرَاقِبُ الْمُهَنْدِسُ الشَّاشَاتِ فِي غُرْفَةِ التَّحَكُّمِ. | L'ingénieur surveille les écrans dans la salle de contrôle.
-ar:travail:markaz-ittisal | مَرْكَزُ اِتِّصَالٍ | centre d'appels | n | B2 | markaz ittiṣāl | مَرَاكِزُ اِتِّصَالٍ | تَعْمَلُ سَلْمَى فِي مَرْكَزِ اِتِّصَالٍ. | Salma travaille dans un centre d'appels.
+ar:travail:markaz-ittisal | مَرْكَزُ اتِّصَالٍ | centre d'appels | n | B2 | markaz ittiṣāl | مَرَاكِزُ اتِّصَالٍ | تَعْمَلُ سَلْمَى فِي مَرْكَزِ اتِّصَالٍ. | Salma travaille dans un centre d'appels.
 ar:travail:musafir-yawmi | مُسَافِرٌ يَوْمِيٌّ | navetteur | n | B2 | musāfir yawmī | مُسَافِرُونَ يَوْمِيُّونَ | يَرْكَبُ الْمُسَافِرُ الْيَوْمِيُّ الْقِطَارَ كُلَّ صَبَاحٍ. | Le navetteur prend le train chaque matin.
 ar:travail:ib-al-amal | عِبْءُ الْعَمَلِ | charge de travail | n | B2 | ʿibʾ al-ʿamal | - | زَادَ عِبْءُ الْعَمَلِ عَلَيْنَا هٰذَا الشَّهْرَ. | La charge de travail a augmenté pour nous ce mois-ci.
 ar:travail:jadwal-al-amal | جَدْوَلُ الْأَعْمَالِ | ordre du jour | n | B2 | jadwal al-aʿmāl | - | سَنَقْرَأُ جَدْوَلَ الْأَعْمَالِ قَبْلَ الِاجْتِمَاعِ. | Nous lirons l'ordre du jour avant la réunion.
@@ -204,7 +204,7 @@ ar:travail:fajwat-al-ujur | فَجْوَةُ الْأُجُورِ | écart de sa
 ar:travail:nizam-at-taqaud | نِظَامُ التَّقَاعُدِ | régime de retraite | n | B2 | niẓām at-taqāʿud | - | يَشْتَرِكُ الْعَامِلُ فِي نِظَامِ التَّقَاعُدِ. | L'ouvrier cotise au régime de retraite.
 ar:travail:muwazzaf-muaqqat | مُوَظَّفٌ مُؤَقَّتٌ | intérimaire | n | B2 | muwaẓẓaf muʾaqqat | مُوَظَّفُونَ مُؤَقَّتُونَ | عَيَّنَتِ الشَّرِكَةُ مُوَظَّفًا مُؤَقَّتًا لِثَلَاثَةِ أَشْهُرٍ. | L'entreprise a engagé un intérimaire pour trois mois.
 ar:travail:wasf-wazifi | وَصْفٌ وَظِيفِيٌّ | fiche de poste | n | B2 | waṣf waẓīfī | - | قَرَأْتُ الْوَصْفَ الْوَظِيفِيَّ بِدِقَّةٍ. | J'ai lu attentivement la fiche de poste.
-ar:travail:maharat-ijtimaiyya | مَهَارَاتٌ اِجْتِمَاعِيَّةٌ | compétences relationnelles | n | B2 | mahārāt ijtimāʿiyya | - | الْمَهَارَاتُ الِاجْتِمَاعِيَّةُ مُهِمَّةٌ فِي الْعَمَلِ. | Les compétences relationnelles sont importantes au travail.
+ar:travail:maharat-ijtimaiyya | مَهَارَاتٌ اجْتِمَاعِيَّةٌ | compétences relationnelles | n | B2 | mahārāt ijtimāʿiyya | - | الْمَهَارَاتُ الِاجْتِمَاعِيَّةُ مُهِمَّةٌ فِي الْعَمَلِ. | Les compétences relationnelles sont importantes au travail.
 ar:travail:dawam-marin | دَوَامٌ مَرِنٌ | horaires flexibles | n | B2 | dawām marin | - | تُقَدِّمُ الشَّرِكَةُ دَوَامًا مَرِنًا لِلْأُمَّهَاتِ. | L'entreprise offre des horaires flexibles aux mères.
 ar:travail:ghayr-muahhal | غَيْرُ مُؤَهَّلٍ | non qualifié | adj | B2 | ghayr muʾahhal | - | لَا نُوَظِّفُ عَامِلًا غَيْرَ مُؤَهَّلٍ لِهٰذَا الْعَمَلِ. | Nous n'embauchons pas un ouvrier non qualifié pour ce travail.
 ar:travail:daif-al-ajr | ضَعِيفُ الْأَجْرِ | sous-payé, mal rémunéré | adj | B2 | ḍaʿīf al-ajr | - | عَمَلُهُ شَاقٌّ لٰكِنَّهُ ضَعِيفُ الْأَجْرِ. | Son travail est pénible mais mal payé.
@@ -220,7 +220,7 @@ ar:travail:mazaya-wazifiyya | مَزَايَا وَظِيفِيَّةٌ | avanta
 ar:travail:masul-mubashir | مَسْؤُولٌ مُبَاشِرٌ | supérieur hiérarchique direct | n | B2 | masʾūl mubāshir | مَسْؤُولُونَ مُبَاشِرُونَ | أَطْلَعْتُ مَسْؤُولِي الْمُبَاشِرَ عَلَى الْمَوْضُوعِ. | J'ai informé mon supérieur direct de l'affaire.
 ar:travail:mibrad-al-ma | مِبْرَدُ الْمَاءِ | fontaine à eau | n | B2 | mibrad al-māʾ | مَبَارِدُ الْمَاءِ | شَرِبْتُ مِنْ مِبْرَدِ الْمَاءِ فِي الْمَكْتَبِ. | J'ai bu à la fontaine à eau du bureau.
 ar:travail:ijaza-walidiyya | إِجَازَةٌ وَالِدِيَّةٌ | congé parental | n | B2 | ijāza wālidiyya | - | يَحِقُّ لِلْأَبَوَيْنِ أَخْذُ إِجَازَةٍ وَالِدِيَّةٍ. | Les deux parents ont le droit de prendre un congé parental.
-ar:travail:inhishar-al-waraq | اِنْحِشَارُ الْوَرَقِ | bourrage papier | n | B2 | inḥishār al-waraq | - | تَوَقَّفَتِ الطَّابِعَةُ بِسَبَبِ اِنْحِشَارِ الْوَرَقِ. | L'imprimante s'est arrêtée à cause d'un bourrage papier.
+ar:travail:inhishar-al-waraq | اِنْحِشَارُ الْوَرَقِ | bourrage papier | n | B2 | inḥishār al-waraq | - | تَوَقَّفَتِ الطَّابِعَةُ بِسَبَبِ انْحِشَارِ الْوَرَقِ. | L'imprimante s'est arrêtée à cause d'un bourrage papier.
 ar:travail:ijraat-waraqiyya | إِجْرَاءَاتٌ وَرَقِيَّةٌ | paperasse, démarches administratives | n | B2 | ijrāʾāt waraqiyya | - | تَأْخُذُ الْإِجْرَاءَاتُ الْوَرَقِيَّةُ وَقْتًا طَوِيلًا. | Les démarches administratives prennent beaucoup de temps.
 ar:travail:musamma-wazifi | مُسَمًّى وَظِيفِيٌّ | intitulé de poste | n | B2 | musammā waẓīfī | مُسَمَّيَاتٌ وَظِيفِيَّةٌ | مَا الْمُسَمَّى الْوَظِيفِيُّ لِعَمَلِكَ؟ | Quel est l'intitulé de ton poste ?
 ar:travail:rida-wazifi | رِضًا وَظِيفِيٌّ | satisfaction au travail | n | B2 | riḍā waẓīfī | - | يَزِيدُ الرَّاتِبُ الْجَيِّدُ مِنَ الرِّضَا الْوَظِيفِيِّ. | Un bon salaire accroît la satisfaction au travail.
@@ -230,7 +230,7 @@ ar:travail:amila-bi-nizam-an-nawbat | عَمِلَ بِنِظَامِ النَّ
 ar:travail:badil | بَدِيلٌ | alternative, solution de remplacement | n | B2 | badīl | بَدَائِلُ | لَا يُوجَدُ بَدِيلٌ عَنِ الْمَاءِ. | Il n'existe pas d'alternative à l'eau.
 ar:travail:alayhi-mahamm-kathira | عَلَيْهِ مَهَامُّ كَثِيرَةٌ | avoir beaucoup à faire | expr | B2 | ʿalayhi mahāmm kathīra | - | عَلَيْهِ مَهَامُّ كَثِيرَةٌ هٰذَا الْأُسْبُوعَ. | Il a beaucoup à faire cette semaine.
 ar:travail:khatt-tawjihi | خَطٌّ تَوْجِيهِيٌّ | directive, ligne directrice | n | B2 | khaṭṭ tawjīhī | خُطُوطٌ تَوْجِيهِيَّةٌ | اِتَّبَعَ الْمُدِيرُ الْخُطُوطَ التَّوْجِيهِيَّةَ لِلشَّرِكَةِ. | Le directeur a suivi les lignes directrices de l'entreprise.
-ar:travail:qama-bi-asf-dhihni | قَامَ بِعَصْفٍ ذِهْنِيٍّ | faire un remue-méninges | expr | B2 | qāma bi-ʿaṣf dhihnī | - | قَامَ الْفَرِيقُ بِعَصْفٍ ذِهْنِيٍّ لِاخْتِيَارِ اِسْمِ الْمَشْرُوعِ. | L'équipe a fait un remue-méninges pour choisir le nom du projet.
+ar:travail:qama-bi-asf-dhihni | قَامَ بِعَصْفٍ ذِهْنِيٍّ | faire un remue-méninges | expr | B2 | qāma bi-ʿaṣf dhihnī | - | قَامَ الْفَرِيقُ بِعَصْفٍ ذِهْنِيٍّ لِاخْتِيَارِ اسْمِ الْمَشْرُوعِ. | L'équipe a fait un remue-méninges pour choisir le nom du projet.
 ar:travail:ajaba-an-al-asila | أَجَابَ عَنِ الْأَسْئِلَةِ | répondre aux questions | expr | B2 | ajāba ʿan al-asʾila | - | أَجَابَ الْمُحَاضِرُ عَنِ الْأَسْئِلَةِ فِي نِهَايَةِ الْعَرْضِ. | Le conférencier a répondu aux questions à la fin de l'exposé.
 ar:travail:nashat-kasr-al-jalid | نَشَاطُ كَسْرِ الْجَلِيدِ | brise-glace (activité) | expr | B2 | nashāṭ kasr al-jalīd | - | بَدَأَ الْمُدَرِّبُ الدَّوْرَةَ بِنَشَاطِ كَسْرِ الْجَلِيدِ. | Le formateur a ouvert la session par une activité brise-glace.
 ar:travail:iltazama-bi-al-mawid-an-nihaiyy | اِلْتَزَمَ بِالْمَوْعِدِ النِّهَائِيِّ | respecter un délai | expr | B2 | iltazama bi al-mawʿid an-nihāʾī | - | اِلْتَزَمَ الْفَرِيقُ بِالْمَوْعِدِ النِّهَائِيِّ. | L'équipe a respecté le délai.
@@ -247,18 +247,18 @@ ar:travail:arsala-nuskhatan | أَرْسَلَ نُسْخَةً | mettre en copi
 ar:travail:ihata | إِحَاطَةٌ | réunion d'information, briefing | n | B2 | iḥāṭa | إِحَاطَاتٌ | قَدَّمَ الْوَزِيرُ إِحَاطَةً إِعْلَامِيَّةً. | Le ministre a donné un briefing à la presse.
 ar:travail:taaddud-al-mahamm | تَعَدُّدُ الْمَهَامِّ | travail multitâche | n | B2 | taʿaddud al-mahāmm | - | يَتَطَلَّبُ هٰذَا الْعَمَلُ تَعَدُّدَ الْمَهَامِّ. | Ce travail demande de mener plusieurs tâches de front.
 ar:travail:kashf-al-hudur | كَشْفُ الْحُضُورِ | feuille de temps, feuille de présence | n | B2 | kashf al-ḥuḍūr | - | وَقَّعَ الْمُوَظَّفُ عَلَى كَشْفِ الْحُضُورِ. | L'employé a signé la feuille de présence.
-ar:travail:fatrat-inqita-an-al-amal | فَتْرَةُ اِنْقِطَاعٍ عَنِ الْعَمَلِ | pause dans la carrière | n | B2 | fatrat inqiṭāʿ ʿan al-ʿamal | - | أَخَذَتْ فَتْرَةَ اِنْقِطَاعٍ عَنِ الْعَمَلِ لِلْعِنَايَةِ بِأُمِّهَا. | Elle a fait une pause dans sa carrière pour s'occuper de sa mère.
+ar:travail:fatrat-inqita-an-al-amal | فَتْرَةُ انْقِطَاعٍ عَنِ الْعَمَلِ | pause dans la carrière | n | B2 | fatrat inqiṭāʿ ʿan al-ʿamal | - | أَخَذَتْ فَتْرَةَ انْقِطَاعٍ عَنِ الْعَمَلِ لِلْعِنَايَةِ بِأُمِّهَا. | Elle a fait une pause dans sa carrière pour s'occuper de sa mère.
 ar:travail:amal-idafiyy | عَمَلٌ إِضَافِيٌّ | travail supplémentaire, heures supplémentaires, activité d'appoint | n | B2 | ʿamal iḍāfī | - | لَدَيْهِ عَمَلٌ إِضَافِيٌّ بَعْدَ الظُّهْرِ. | Il a une activité d'appoint l'après-midi.
-ar:travail:shahadat-itimad | شَهَادَةُ اِعْتِمَادٍ | certification, attestation | n | B2 | shahādat iʿtimād | شَهَادَاتُ اِعْتِمَادٍ | حَصَلَ الْمُدَرِّبُ عَلَى شَهَادَةِ اِعْتِمَادٍ دَوْلِيَّةٍ. | Le formateur a obtenu une certification internationale.
+ar:travail:shahadat-itimad | شَهَادَةُ اعْتِمَادٍ | certification, attestation | n | B2 | shahādat iʿtimād | شَهَادَاتُ اعْتِمَادٍ | حَصَلَ الْمُدَرِّبُ عَلَى شَهَادَةِ اعْتِمَادٍ دَوْلِيَّةٍ. | Le formateur a obtenu une certification internationale.
 ar:travail:mahattat-amal | مَحَطَّةُ عَمَلٍ | poste de travail | n | B2 | maḥaṭṭat ʿamal | مَحَطَّاتُ عَمَلٍ | فِي كُلِّ مَحَطَّةِ عَمَلٍ حَاسُوبٌ. | Chaque poste de travail est équipé d'un ordinateur.
 ar:travail:masahat-al-amal | مَسَاحَةُ الْعَمَلِ | espace de travail | n | B2 | masāḥat al-ʿamal | - | رَتَّبَتْ زَيْنَبُ مَسَاحَةَ الْعَمَلِ. | Zeinab a rangé l'espace de travail.
-ar:travail:qaddama-istiqalatah | قَدَّمَ اِسْتِقَالَتَهُ | donner sa démission | expr | B2 | qaddama istiqālatah | - | قَدَّمَ الْمُوَظَّفُ اِسْتِقَالَتَهُ إِلَى الْمُدِيرِ. | L'employé a donné sa démission au directeur.
+ar:travail:qaddama-istiqalatah | قَدَّمَ اسْتِقَالَتَهُ | donner sa démission | expr | B2 | qaddama istiqālatah | - | قَدَّمَ الْمُوَظَّفُ اسْتِقَالَتَهُ إِلَى الْمُدِيرِ. | L'employé a donné sa démission au directeur.
 ar:travail:fi-al-mawqi | فِي الْمَوْقِعِ | sur place, sur le site | expr | B2 | fī al-mawqiʿ | - | يَعْمَلُ الْمُهَنْدِسُ فِي الْمَوْقِعِ. | L'ingénieur travaille sur place.
 ar:travail:ard-tarwijiyy | عَرْضٌ تَرْوِيجِيٌّ | offre promotionnelle, présentation commerciale | n | B2 | ʿarḍ tarwījī | عُرُوضٌ تَرْوِيجِيَّةٌ | أَقْنَعَنِي الْبَائِعُ بِعَرْضِهِ التَّرْوِيجِيِّ. | Le vendeur m'a convaincu avec son offre promotionnelle.
 ar:travail:taziz-ruh-al-fariq | تَعْزِيزُ رُوحِ الْفَرِيقِ | renforcement de l'esprit d'équipe | n | B2 | taʿzīz rūḥ al-farīq | - | يُسَاهِمُ هٰذَا النَّشَاطُ فِي تَعْزِيزِ رُوحِ الْفَرِيقِ. | Cette activité contribue à renforcer l'esprit d'équipe.
 ar:travail:maash-taqaudiyy | مَعَاشٌ تَقَاعُدِيٌّ | retraite, pension de retraite | n | B2 | maʿāsh taqāʿudī | مَعَاشَاتٌ تَقَاعُدِيَّةٌ | يَتَقَاضَى جَدِّي مَعَاشًا تَقَاعُدِيًّا. | Mon grand-père perçoit une pension de retraite.
 ar:travail:labba-at-tawaqquat | لَبَّى التَّوَقُّعَاتِ | répondre aux attentes | expr | B2 | labbā at-tawaqquʿāt | - | لَبَّى الْمَشْرُوعُ تَوَقُّعَاتِ الْعُمَلَاءِ. | Le projet a répondu aux attentes des clients.
-ar:travail:tawassala-ila-ittifaq | تَوَصَّلَ إِلَى اِتِّفَاقٍ | parvenir à un accord | expr | B2 | tawaṣṣala ilā ittifāq | - | تَوَصَّلَ الطَّرَفَانِ إِلَى اِتِّفَاقٍ. | Les deux parties sont parvenues à un accord.
+ar:travail:tawassala-ila-ittifaq | تَوَصَّلَ إِلَى اتِّفَاقٍ | parvenir à un accord | expr | B2 | tawaṣṣala ilā ittifāq | - | تَوَصَّلَ الطَّرَفَانِ إِلَى اتِّفَاقٍ. | Les deux parties sont parvenues à un accord.
 ar:travail:ihtafaza-bi-sijill | اِحْتَفَظَ بِسِجِلٍّ | tenir un registre, garder une trace | expr | B2 | iḥtafaẓa bi sijill | - | يَحْتَفِظُ الْمُحَاسِبُ بِسِجِلٍّ دَقِيقٍ. | Le comptable tient un registre précis.
 ar:travail:kharija-ad-dawam | خَارِجَ الدَّوَامِ | hors des heures de travail, qui n'est pas de service | expr | B2 | khārija ad-dawām | - | هُوَ خَارِجَ الدَّوَامِ الْآنَ. | Il n'est pas de service en ce moment.
 ar:travail:qabla-al-mawid | قَبْلَ الْمَوْعِدِ | en avance sur le planning, avant l'échéance | expr | B2 | qabla al-mawʿid | - | أَنْجَزْنَا الْمَشْرُوعَ قَبْلَ الْمَوْعِدِ. | Nous avons terminé le projet avant l'échéance.
@@ -317,7 +317,7 @@ ar:travail:nushara | نُشَارَةٌ | sciure | n | C1 | nushāra | - | غَ�
 ar:travail:al-irshad-al-mihniyy | الْإِرْشَادُ الْمِهْنِيُّ | orientation professionnelle, accompagnement professionnel | n | C1 | al-irshād al-mihnī | - | يَسْتَفِيدُ الْمُوَظَّفُونَ الْجُدُدُ مِنَ الْإِرْشَادِ الْمِهْنِيِّ. | Les nouveaux employés bénéficient de l'accompagnement professionnel.
 ar:travail:maqsam-hatifiyy | مَقْسَمٌ هَاتِفِيٌّ | standard téléphonique | n | C1 | maqsam hātifī | مَقَاسِمُ هَاتِفِيَّةٌ | تَعْمَلُ سَلْمَى عِنْدَ الْمَقْسَمِ الْهَاتِفِيِّ. | Salma travaille au standard téléphonique.
 ar:travail:miqass-al-asyija | مِقَصُّ الْأَسْيِجَةِ | taille-haie | n | C1 | miqaṣṣ al-asyija | - | قَصَّ الْبُسْتَانِيُّ السِّيَاجَ بِمِقَصِّ الْأَسْيِجَةِ. | Le jardinier a taillé la haie avec le taille-haie.
-ar:travail:ishtirakat-ijtimaiyya | اِشْتِرَاكَاتٌ اِجْتِمَاعِيَّةٌ | cotisations sociales | n | C1 | ishtirākāt ijtimāʿiyya | - | يَدْفَعُ الْعَامِلُ اشْتِرَاكَاتِهِ الِاجْتِمَاعِيَّةَ كُلَّ شَهْرٍ. | Le salarié verse ses cotisations sociales chaque mois.
+ar:travail:ishtirakat-ijtimaiyya | اِشْتِرَاكَاتٌ اجْتِمَاعِيَّةٌ | cotisations sociales | n | C1 | ishtirākāt ijtimāʿiyya | - | يَدْفَعُ الْعَامِلُ اشْتِرَاكَاتِهِ الِاجْتِمَاعِيَّةَ كُلَّ شَهْرٍ. | Le salarié verse ses cotisations sociales chaque mois.
 ar:travail:udw-at-taqam | عُضْوُ الطَّاقَمِ | membre du personnel, membre de l'équipe | n | C1 | ʿuḍw aṭ-ṭāqam | أَعْضَاءُ الطَّاقَمِ | رَحَّبَ عُضْوُ الطَّاقَمِ بِالزُّوَّارِ. | Le membre du personnel a accueilli les visiteurs.
 ar:travail:hamish-al-haraka | هَامِشُ الْحَرَكَةِ | marge de manœuvre | n | C1 | hāmish al-ḥaraka | - | ضَاقَ هَامِشُ الْحَرَكَةِ أَمَامَ الْحُكُومَةِ. | La marge de manœuvre du gouvernement s'est réduite.
 ar:travail:tajmid-al-ujur | تَجْمِيدُ الْأُجُورِ | gel des salaires | n | C1 | tajmīd al-ujūr | - | قَرَّرَتِ الشَّرِكَةُ تَجْمِيدَ الْأُجُورِ سَنَةً كَامِلَةً. | L'entreprise a décidé de geler les salaires pour toute une année.
@@ -342,7 +342,7 @@ ar:travail:amal-tamhidi | عَمَلٌ تَمْهِيدِيٌّ | travail prépa
 ar:travail:amal-than | عَمَلٌ ثَانٍ | deuxième emploi, second travail | n | C2 | ʿamal thān | - | يَقُومُ بِعَمَلٍ ثَانٍ فِي اللَّيْلِ. | Il fait un deuxième travail la nuit.
 ar:travail:kana-halqata-wasl | كَانَ حَلْقَةَ وَصْلٍ | assurer la liaison, servir de lien | expr | C2 | kāna ḥalqata waṣl | - | كَانَ الْمُتَرْجِمُ حَلْقَةَ وَصْلٍ بَيْنَ الْوَفْدَيْنِ. | Le traducteur a assuré la liaison entre les deux délégations.
 ar:travail:kadh | كَدْحٌ | labeur pénible, dur travail | n | C2 | kadḥ | - | عَاشَ حَيَاتَهُ فِي الْكَدْحِ مِنْ أَجْلِ أَوْلَادِهِ. | Il a passé sa vie à peiner pour ses enfants.
-ar:travail:mukhattit-istiratijiyy | مُخَطِّطٌ اِسْتِرَاتِيجِيٌّ | planificateur stratégique, stratège | n | C2 | mukhaṭṭiṭ istirātījī | مُخَطِّطُونَ اِسْتِرَاتِيجِيُّونَ | هُوَ مُخَطِّطٌ اِسْتِرَاتِيجِيٌّ بَارِعٌ. | C'est un stratège habile.
+ar:travail:mukhattit-istiratijiyy | مُخَطِّطٌ إِسْتِرَاتِيجِيٌّ | planificateur stratégique, stratège | n | C2 | mukhaṭṭiṭ istirātījī | مُخَطِّطُونَ إِسْتِرَاتِيجِيُّونَ | هُوَ مُخَطِّطٌ إِسْتِرَاتِيجِيٌّ بَارِعٌ. | C'est un stratège habile.
 ar:travail:amal-mutarakima | أَعْمَالٌ مُتَرَاكِمَةٌ | retard accumulé, travaux en retard | n | C2 | aʿmāl mutarākima | - | تَأَخَّرَ الْمَشْرُوعُ بِسَبَبِ الْأَعْمَالِ الْمُتَرَاكِمَةِ. | Le projet a pris du retard à cause du travail accumulé.
 ar:travail:ighlaq-al-masna-fi-wajh-al-ummal | إِغْلَاقُ الْمَصْنَعِ فِي وَجْهِ الْعُمَّالِ | lock-out | n | C2 | ighlāq al-maṣnaʿ fī wajh al-ʿummāl | - | رَدَّ صَاحِبُ الْمَصْنَعِ عَلَى الْإِضْرَابِ بِإِغْلَاقِ الْمَصْنَعِ فِي وَجْهِ الْعُمَّالِ. | Le patron a répondu à la grève par un lock-out.
 ar:travail:lahhama | لَحَّمَ | souder | v | C2 | laḥḥama | يُلَحِّمُ · تَلْحِيمٌ | لَحَّمَ الْعَامِلُ قِطْعَتَيْنِ مِنَ الْحَدِيدِ. | L'ouvrier a soudé deux morceaux de fer.

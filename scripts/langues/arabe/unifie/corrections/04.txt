@@ -7,10 +7,6 @@ ar:frequence:sukhriyya | exAr | سَمِعْتُ سُخْرِيَّةً فِي �
 # عِزَّة : sens premier dignité, fierté
 ar:frequence:izza | fr | dignité, fierté, puissance
 ar:frequence:izza | exFr | La dignité du croyant est dans sa foi.
-# دِبْلُومَاسِيٌّ : voyelle initiale kasra (comme la fiche voisine)
-ar:caractere:dublumasi | ar | دِبْلُومَاسِيٌّ
-ar:caractere:dublumasi | api | diblūmāsī
-ar:caractere:dublumasi | exAr | أَجَابَ الْوَزِيرُ بِأُسْلُوبٍ دِبْلُومَاسِيٍّ.
 # adjectifs de choses : pas de pluriel humain en -ūna
 ar:arts:iqai | formes | إِيقَاعِيَّةٌ
 ar:arts:uslubi | formes | أُسْلُوبِيَّةٌ

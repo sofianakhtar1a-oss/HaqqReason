@@ -14,7 +14,7 @@ ar:frequence:ibara | عِبَارَةٌ | expression, phrase | n | A1 | ʿibāra
 ar:frequence:wasf | وَصْفٌ | description | n | A1 | waṣf | أَوْصَافٌ | كَتَبَ الطَّالِبُ وَصْفًا دَقِيقًا لِلْمَدِينَةِ. | L'élève a écrit une description précise de la ville.
 ar:frequence:kalam | كَلَامٌ | parole, discours | n | A1 | kalām | - | كَلَامُهُ وَاضِحٌ وَمُفِيدٌ. | Ses paroles sont claires et utiles.
 ar:frequence:qawl | قَوْلٌ | parole, propos | n | A1 | qawl | أَقْوَالٌ | هٰذَا قَوْلٌ مَشْهُورٌ عِنْدَ الْعَرَبِ. | C'est un dicton célèbre chez les Arabes.
-ar:langue:madi | مَاضٍ | accompli (temps du passé) | n | A2 | māḍī | - | الْفِعْلُ الْمَاضِي يَدُلُّ عَلَى حَدَثٍ اِنْتَهَى. | Le verbe à l'accompli indique un événement terminé.
+ar:langue:madi | مَاضٍ | accompli (temps du passé) | n | A2 | māḍī | - | الْفِعْلُ الْمَاضِي يَدُلُّ عَلَى حَدَثٍ انْتَهَى. | Le verbe à l'accompli indique un événement terminé.
 ar:langue:fil | فِعْلٌ | verbe (classe de mots qui exprime une action ou un état dans le temps) | n | A2 | fiʿl | أَفْعَالٌ | الْفِعْلُ يَدُلُّ عَلَى حَدَثٍ فِي زَمَنٍ. | Le verbe indique un événement situé dans le temps.
 ar:frequence:tarjama | تَرْجَمَ | traduire | v | A2 | tarjama | يُتَرْجِمُ · تَرْجَمَةٌ | تَرْجَمَ الْكَاتِبُ الْكِتَابَ إِلَى الْفَرَنْسِيَّةِ. | L'auteur a traduit le livre en français.
 ar:frequence:khitab | خِطَابٌ | discours, lettre | n | A2 | khiṭāb | خِطَابَاتٌ | أَلْقَى الرَّئِيسُ خِطَابًا مُهِمًّا. | Le président a prononcé un discours important.
@@ -36,18 +36,18 @@ ar:langue:fatha | فَتْحَةٌ | fatha (voyelle brève « a », tracée au-d
 ar:langue:sukun | سُكُونٌ | soukoun (signe qui indique l'absence de voyelle) | n | A2 | sukūn | - | السُّكُونُ يَعْنِي أَنَّ الْحَرْفَ بِلَا حَرَكَةٍ. | Le soukoun signifie que la lettre n'a pas de voyelle.
 ar:langue:shadda | شَدَّةٌ | chadda (signe qui indique une lettre doublée) | n | A2 | shadda | شَدَّاتٌ | الشَّدَّةُ تَدُلُّ عَلَى حَرْفٍ مُكَرَّرٍ. | La chadda indique une lettre doublée.
 ar:langue:mufrad | مُفْرَدٌ | singulier | n | A2 | mufrad | - | الْمُفْرَدُ يَدُلُّ عَلَى وَاحِدٍ. | Le singulier désigne un seul être ou une seule chose.
-ar:langue:mudhakkar | مُذَكَّرٌ | masculin | n | A2 | mudhakkar | - | الْقَلَمُ اِسْمٌ مُذَكَّرٌ. | « Stylo » est un nom masculin.
-ar:langue:muannath | مُؤَنَّثٌ | féminin | n | A2 | muʾannath | - | السَّيَّارَةُ اِسْمٌ مُؤَنَّثٌ. | « Voiture » est un nom féminin.
+ar:langue:mudhakkar | مُذَكَّرٌ | masculin | n | A2 | mudhakkar | - | الْقَلَمُ اسْمٌ مُذَكَّرٌ. | « Stylo » est un nom masculin.
+ar:langue:muannath | مُؤَنَّثٌ | féminin | n | A2 | muʾannath | - | السَّيَّارَةُ اسْمٌ مُؤَنَّثٌ. | « Voiture » est un nom féminin.
 ar:langue:damma | ضَمَّةٌ | damma (voyelle brève « ou », petit wāw au-dessus de la lettre) | n | A2 | ḍamma | ضَمَّاتٌ | الضَّمَّةُ تُشْبِهُ وَاوًا صَغِيرَةً فَوْقَ الْحَرْفِ. | La damma ressemble à un petit wāw au-dessus de la lettre.
 ar:langue:kasra | كَسْرَةٌ | kasra (voyelle brève « i », tracée sous la lettre) | n | A2 | kasra | كَسَرَاتٌ | الْكَسْرَةُ تُكْتَبُ تَحْتَ الْحَرْفِ. | La kasra s'écrit sous la lettre.
-ar:langue:ism | اِسْمٌ | nom (classe de mots qui désigne un être, une chose ou une idée) | n | A2 | ism | أَسْمَاءٌ | الْوَلَدُ وَالْبَيْتُ اِسْمَانِ. | Le garçon et la maison sont des noms.
+ar:langue:ism | اِسْمٌ | nom (classe de mots qui désigne un être, une chose ou une idée) | n | A2 | ism | أَسْمَاءٌ | الْوَلَدُ وَالْبَيْتُ اسْمَانِ. | Le garçon et la maison sont des noms.
 ar:langue:haraka | حَرَكَةٌ | voyelle brève (fatha, damma ou kasra) | n | A2 | ḥaraka | حَرَكَاتٌ | الْفَتْحَةُ وَالضَّمَّةُ وَالْكَسْرَةُ حَرَكَاتٌ. | La fatha, la damma et la kasra sont des voyelles brèves.
 ar:langue:amr | أَمْرٌ | impératif ; ordre | n | A2 | amr | أَوَامِرُ | فِعْلُ الْأَمْرِ يَطْلُبُ حُدُوثَ شَيْءٍ. | Le verbe à l'impératif demande qu'une chose se fasse.
 ar:langue:al-ahruf-al-ula | الْأَحْرُفُ الْأُولَى | initiales | n | A2 | al-aḥruf al-ūlā | - | كَتَبَ الْأَحْرُفَ الْأُولَى مِنِ اسْمِهِ. | Il a écrit les initiales de son nom.
 ar:langue:ahruf-kabira | أَحْرُفٌ كَبِيرَةٌ | majuscules | n | A2 | aḥruf kabīra | - | اُكْتُبِ اسْمَكَ بِأَحْرُفٍ كَبِيرَةٍ. | Écris ton nom en majuscules.
 ar:langue:satr | سَطْرٌ | ligne (d'écriture) | n | A2 | saṭr | سُطُورٌ | اُكْتُبْ سَطْرًا وَاحِدًا عَنْ بَيْتِكَ. | Écris une seule ligne sur ta maison.
 ar:langue:khabar | خَبَرٌ | prédicat de la phrase nominale ; nouvelle | n | B1 | khabar | أَخْبَارٌ | الْخَبَرُ يُتِمُّ مَعْنَى الْمُبْتَدَأِ. | Le prédicat complète le sens du sujet.
-ar:langue:idafa | إِضَافَةٌ | annexion (lien entre deux noms, comme « livre de l'élève ») ; ajout, addition | n | B1 | iḍāfa | - | الْإِضَافَةُ تَرْبِطُ بَيْنَ اِسْمَيْنِ. | L'annexion relie deux noms.
+ar:langue:idafa | إِضَافَةٌ | annexion (lien entre deux noms, comme « livre de l'élève ») ; ajout, addition | n | B1 | iḍāfa | - | الْإِضَافَةُ تَرْبِطُ بَيْنَ اسْمَيْنِ. | L'annexion relie deux noms.
 ar:langue:sifa | صِفَةٌ | adjectif qualificatif ; qualité | n | B1 | ṣifa | صِفَاتٌ | الصِّفَةُ تُوَافِقُ مَا قَبْلَهَا فِي الْجِنْسِ وَالْعَدَدِ. | L'adjectif s'accorde avec ce qui le précède en genre et en nombre.
 ar:langue:fail | فَاعِلٌ | sujet du verbe (celui qui fait l'action) | n | B1 | fāʿil | - | مَنْ فَعَلَ الْفِعْلَ فَهُوَ الْفَاعِلُ. | Celui qui accomplit l'action est le sujet du verbe.
 ar:langue:nahw | نَحْوٌ | grammaire (syntaxe) | n | B1 | naḥw | - | نَدْرُسُ النَّحْوَ كُلَّ يَوْمٍ. | Nous étudions la grammaire chaque jour.
@@ -73,19 +73,19 @@ ar:frequence:nida | نِدَاءٌ | appel | n | B1 | nidāʾ | نِدَاءَا
 ar:langue:hamza | هَمْزَةٌ | hamza (coup de glotte) | n | B1 | hamza | هَمَزَاتٌ | تُكْتَبُ الْهَمْزَةُ عَلَى الْأَلِفِ أَوْ تَحْتَهُ. | La hamza s'écrit sur l'alif ou sous lui.
 ar:langue:jidhr | جِذْرٌ | racine (lettres de base d'un mot) | n | B1 | jidhr | جُذُورٌ | لِكُلِّ كَلِمَةٍ عَرَبِيَّةٍ جِذْرٌ مِنْ ثَلَاثَةِ حُرُوفٍ غَالِبًا. | Chaque mot arabe a le plus souvent une racine de trois lettres.
 ar:langue:mudari | مُضَارِعٌ | inaccompli (présent et futur) | n | B1 | muḍāriʿ | - | الْفِعْلُ الْمُضَارِعُ يَدُلُّ عَلَى الْحَاضِرِ أَوِ الْمُسْتَقْبَلِ. | Le verbe à l'inaccompli indique le présent ou le futur.
-ar:langue:muthanna | مُثَنًّى | duel (deux êtres ou deux choses) | n | B1 | muthannā | - | الْمُثَنَّى يَدُلُّ عَلَى اِثْنَيْنِ. | Le duel désigne deux êtres ou deux choses.
+ar:langue:muthanna | مُثَنًّى | duel (deux êtres ou deux choses) | n | B1 | muthannā | - | الْمُثَنَّى يَدُلُّ عَلَى اثْنَيْنِ. | Le duel désigne deux êtres ou deux choses.
 ar:langue:maful-bih | مَفْعُولٌ بِهِ | complément d'objet direct (ce sur quoi porte l'action) | n | B1 | mafʿūl bih | - | مَنْ وَقَعَ عَلَيْهِ الْفِعْلُ فَهُوَ الْمَفْعُولُ بِهِ. | Ce sur quoi porte l'action est le complément d'objet direct.
-ar:langue:mubtada | مُبْتَدَأٌ | sujet de la phrase nominale | n | B1 | mubtadaʾ | - | الْمُبْتَدَأُ اِسْمٌ مَرْفُوعٌ فِي أَوَّلِ الْجُمْلَةِ. | Le sujet de la phrase nominale est un nom au nominatif placé au début.
+ar:langue:mubtada | مُبْتَدَأٌ | sujet de la phrase nominale | n | B1 | mubtadaʾ | - | الْمُبْتَدَأُ اسْمٌ مَرْفُوعٌ فِي أَوَّلِ الْجُمْلَةِ. | Le sujet de la phrase nominale est un nom au nominatif placé au début.
 ar:langue:mudaf | مُضَافٌ | premier terme d'une annexion | n | B1 | muḍāf | - | أَوَّلُ كَلِمَةٍ فِي الْإِضَافَةِ هِيَ الْمُضَافُ. | Le premier mot d'une annexion est le premier terme.
 ar:langue:nakira | نَكِرَةٌ | indéfini | n | B1 | nakira | - | الْقَلَمُ مَعْرِفَةٌ وَقَلَمٌ نَكِرَةٌ. | « Le stylo » est défini et « un stylo » est indéfini.
 ar:langue:tanwin | تَنْوِينٌ | tanwîn (son « n » ajouté à la fin d'un nom indéfini) | n | B1 | tanwīn | - | التَّنْوِينُ نُونٌ سَاكِنَةٌ فِي آخِرِ الْكَلِمَةِ. | Le tanwîn est un « n » sans voyelle à la fin du mot.
 ar:langue:marfu | مَرْفُوعٌ | au nominatif (cas du sujet, marqué par la damma) | n | B1 | marfūʿ | - | الْفَاعِلُ دَائِمًا مَرْفُوعٌ وَعَلَامَتُهُ الضَّمَّةُ. | Le sujet du verbe est toujours au nominatif, marqué par la damma.
 ar:langue:mansub | مَنْصُوبٌ | à l'accusatif (cas du complément d'objet, marqué par la fatha) | n | B1 | manṣūb | - | الْمَفْعُولُ بِهِ مَنْصُوبٌ وَعَلَامَتُهُ الْفَتْحَةُ. | Le complément d'objet direct est à l'accusatif, marqué par la fatha.
-ar:langue:majrur | مَجْرُورٌ | au génitif (cas après une préposition, marqué par la kasra) | n | B1 | majrūr | - | كُلُّ اِسْمٍ بَعْدَ حَرْفِ الْجَرِّ مَجْرُورٌ. | Tout nom après une préposition est au génitif.
-ar:langue:jumla-ismiyya | جُمْلَةٌ اِسْمِيَّةٌ | phrase nominale (qui commence par un nom) | n | B1 | jumla ismiyya | - | الْجُمْلَةُ الَّتِي تَبْدَأُ بِاسْمٍ هِيَ جُمْلَةٌ اِسْمِيَّةٌ. | La phrase qui commence par un nom est une phrase nominale.
+ar:langue:majrur | مَجْرُورٌ | au génitif (cas après une préposition, marqué par la kasra) | n | B1 | majrūr | - | كُلُّ اسْمٍ بَعْدَ حَرْفِ الْجَرِّ مَجْرُورٌ. | Tout nom après une préposition est au génitif.
+ar:langue:jumla-ismiyya | جُمْلَةٌ اسْمِيَّةٌ | phrase nominale (qui commence par un nom) | n | B1 | jumla ismiyya | - | الْجُمْلَةُ الَّتِي تَبْدَأُ بِاسْمٍ هِيَ جُمْلَةٌ اسْمِيَّةٌ. | La phrase qui commence par un nom est une phrase nominale.
 ar:langue:jumla-filiyya | جُمْلَةٌ فِعْلِيَّةٌ | phrase verbale (qui commence par un verbe) | n | B1 | jumla fiʿliyya | - | الْجُمْلَةُ الَّتِي تَبْدَأُ بِفِعْلٍ هِيَ جُمْلَةٌ فِعْلِيَّةٌ. | La phrase qui commence par un verbe est une phrase verbale.
-ar:langue:mudaf-ilayh | مُضَافٌ إِلَيْهِ | complément du nom (second terme d'une annexion) | n | B1 | muḍāf ilayh | - | الْمُضَافُ إِلَيْهِ اِسْمٌ مَجْرُورٌ دَائِمًا. | Le complément du nom est toujours un nom au génitif.
-ar:langue:harf-jarr | حَرْفُ جَرٍّ | préposition (particule qui met un nom au génitif) | n | B1 | ḥarf jarr | حُرُوفُ جَرٍّ | حَرْفُ الْجَرِّ يَأْتِي قَبْلَ اِسْمٍ مَجْرُورٍ. | La préposition vient devant un nom au génitif.
+ar:langue:mudaf-ilayh | مُضَافٌ إِلَيْهِ | complément du nom (second terme d'une annexion) | n | B1 | muḍāf ilayh | - | الْمُضَافُ إِلَيْهِ اسْمٌ مَجْرُورٌ دَائِمًا. | Le complément du nom est toujours un nom au génitif.
+ar:langue:harf-jarr | حَرْفُ جَرٍّ | préposition (particule qui met un nom au génitif) | n | B1 | ḥarf jarr | حُرُوفُ جَرٍّ | حَرْفُ الْجَرِّ يَأْتِي قَبْلَ اسْمٍ مَجْرُورٍ. | La préposition vient devant un nom au génitif.
 ar:langue:damir | ضَمِيرٌ | pronom | n | B1 | ḍamīr | ضَمَائِرُ | الضَّمِيرُ يُغْنِي عَنْ تَكْرَارِ الْكَلِمَةِ. | Le pronom évite de répéter le mot.
 ar:langue:marifa | مَعْرِفَةٌ | défini | n | B1 | maʿrifa | - | الْكِتَابُ مَعْرِفَةٌ وَكِتَابٌ نَكِرَةٌ. | « Le livre » est défini et « un livre » est indéfini.
 ar:langue:masdar | مَصْدَرٌ | nom verbal (nom d'action, maṣdar) | n | B1 | maṣdar | مَصَادِرُ | مَصْدَرُ كَتَبَ هُوَ كِتَابَةٌ. | Le nom d'action du verbe « écrire » est « écriture ».
@@ -102,7 +102,7 @@ ar:langue:alamat-at-tarqim | عَلَامَاتُ التَّرْقِيمِ | pon
 ar:langue:fasila | فَاصِلَةٌ | virgule | n | B1 | fāṣila | فَوَاصِلُ | ضَعْ فَاصِلَةً بَعْدَ هٰذِهِ الْكَلِمَةِ. | Mets une virgule après ce mot.
 ar:langue:harf-samit | حَرْفٌ صَامِتٌ | consonne | n | B1 | ḥarf ṣāmit | حُرُوفٌ صَامِتَةٌ | الْبَاءُ وَالتَّاءُ حَرْفَانِ صَامِتَانِ. | Le bāʾ et le tāʾ sont deux consonnes.
 ar:langue:harf-sait | حَرْفٌ صَائِتٌ | voyelle | n | B1 | ḥarf ṣāʾit | حُرُوفٌ صَائِتَةٌ | يَحْتَوِي الْمَقْطَعُ عَلَى حَرْفٍ صَائِتٍ وَاحِدٍ. | La syllabe contient une seule voyelle.
-ar:langue:tabir-istilahi | تَعْبِيرٌ اِصْطِلَاحِيٌّ | expression idiomatique | n | B1 | taʿbīr iṣṭilāḥī | تَعْبِيرَاتٌ اِصْطِلَاحِيَّةٌ | لِكُلِّ لُغَةٍ تَعْبِيرَاتٌ اِصْطِلَاحِيَّةٌ لَا تُتَرْجَمُ حَرْفِيًّا. | Chaque langue a des expressions idiomatiques qui ne se traduisent pas mot à mot.
+ar:langue:tabir-istilahi | تَعْبِيرٌ اصْطِلَاحِيٌّ | expression idiomatique | n | B1 | taʿbīr iṣṭilāḥī | تَعْبِيرَاتٌ اصْطِلَاحِيَّةٌ | لِكُلِّ لُغَةٍ تَعْبِيرَاتٌ اصْطِلَاحِيَّةٌ لَا تُتَرْجَمُ حَرْفِيًّا. | Chaque langue a des expressions idiomatiques qui ne se traduisent pas mot à mot.
 ar:langue:sabiqa | سَابِقَةٌ | préfixe | n | B1 | sābiqa | سَوَابِقُ | تُضَافُ السَّابِقَةُ إِلَى أَوَّلِ الْكَلِمَةِ. | On ajoute le préfixe au début du mot.
 ar:langue:lahiqa | لَاحِقَةٌ | suffixe | n | B1 | lāḥiqa | لَوَاحِقُ | تُضَافُ اللَّاحِقَةُ إِلَى آخِرِ الْكَلِمَةِ. | On ajoute le suffixe à la fin du mot.
 ar:langue:alamat-al-istifham | عَلَامَةُ الِاسْتِفْهَامِ | point d'interrogation | n | B1 | ʿalāmat al-istifhām | - | تَأْتِي عَلَامَةُ الِاسْتِفْهَامِ فِي آخِرِ السُّؤَالِ. | Le point d'interrogation vient à la fin de la question.
@@ -173,7 +173,7 @@ ar:frequence:saj | سَجْعٌ | prose rimée | n | C2 | sajʿ | - | كَلَا
 ar:frequence:rakik | رَكِيكٌ | faible, maladroit | adj | C2 | rakīk | رَكِيكَةٌ | عِبَارَاتُهُ رَكِيكَةٌ وَأَخْطَاؤُهُ كَثِيرَةٌ. | Ses phrases sont maladroites et ses fautes nombreuses.
 ar:frequence:ayiyy | عَيِيٌّ | maladroit à parler | adj | C2 | ʿayī | عَيِيَّةٌ · أَعِيَاءُ | الْخَطِيبُ لَيْسَ عَيِيًّا فَهُوَ يَتَكَلَّمُ بِطَلَاقَةٍ. | L'orateur n'est pas maladroit à parler : il s'exprime avec aisance.
 ar:langue:nat | نَعْتٌ | épithète, adjectif qualificatif | n | C2 | naʿt | نُعُوتٌ | تُسَمَّى الصِّفَةُ بَعْدَ الِاسْمِ نَعْتًا. | L'adjectif placé après le nom s'appelle une épithète.
-ar:langue:istilahi | اِصْطِلَاحِيٌّ | conventionnel, idiomatique | adj | C2 | iṣṭilāḥī | اِصْطِلَاحِيَّةٌ | هٰذَا مَعْنًى اِصْطِلَاحِيٌّ لَا حَرْفِيٌّ. | C'est un sens conventionnel et non un sens littéral.
+ar:langue:istilahi | اِصْطِلَاحِيٌّ | conventionnel, idiomatique | adj | C2 | iṣṭilāḥī | اِصْطِلَاحِيَّةٌ | هٰذَا مَعْنًى اصْطِلَاحِيٌّ لَا حَرْفِيٌّ. | C'est un sens conventionnel et non un sens littéral.
 ar:langue:mushtaqq | مُشْتَقٌّ | dérivé | n | C2 | mushtaqq | مُشْتَقَّاتٌ | اِسْمُ الْفَاعِلِ مِنَ الْمُشْتَقَّاتِ. | Le participe actif fait partie des dérivés.
 ar:langue:idraj | إِدْرَاجٌ | insertion, inscription | n | C2 | idrāj | - | تَمَّ إِدْرَاجُ الْكَلِمَةِ الْجَدِيدَةِ فِي الْمُعْجَمِ. | Le nouveau mot a été inséré dans le dictionnaire.
 ar:langue:salasa | سَلَاسَةٌ | fluidité, aisance | n | C2 | salāsa | - | يَتَمَيَّزُ أُسْلُوبُهُ بِالسَّلَاسَةِ. | Son style se distingue par sa fluidité.

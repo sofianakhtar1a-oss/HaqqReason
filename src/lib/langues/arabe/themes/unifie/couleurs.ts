@@ -128,6 +128,6 @@ ar:couleurs:amudiyy | عَمُودِيٌّ | perpendiculaire, vertical | adj | C
 ar:couleurs:lamsa | لَمْسَةٌ | nuance, pointe | n | C2 | lamsa | لَمَسَاتٌ | أَضَافَتْ لَمْسَةً مِنَ الْحُزْنِ إِلَى كَلَامِهَا. | Elle a ajouté une pointe de tristesse à ses paroles.
 ar:couleurs:rub-ad-daira | رُبْعُ الدَّائِرَةِ | quadrant, quart de cercle | n | C2 | rubʿ ad-dāʾira | - | رَسَمَ الْمُدَرِّسُ رُبْعَ الدَّائِرَةِ عَلَى السَّبُّورَةِ. | Le professeur a dessiné un quart de cercle au tableau.
 ar:couleurs:muhaddab | مُحَدَّبٌ | convexe | adj | C2 | muḥaddab | مُحَدَّبَةٌ | الْعَدَسَةُ الْمُحَدَّبَةُ تَجْمَعُ الضَّوْءَ. | La lentille convexe concentre la lumière.
-ar:couleurs:inhina | اِنْحِنَاءٌ | courbure, incurvation | n | C2 | inḥināʾ | - | يَظْهَرُ اِنْحِنَاءُ الْأَرْضِ مِنَ الْفَضَاءِ. | La courbure de la Terre se voit depuis l'espace.
+ar:couleurs:inhina | اِنْحِنَاءٌ | courbure, incurvation | n | C2 | inḥināʾ | - | يَظْهَرُ انْحِنَاءُ الْأَرْضِ مِنَ الْفَضَاءِ. | La courbure de la Terre se voit depuis l'espace.
 `,
 );

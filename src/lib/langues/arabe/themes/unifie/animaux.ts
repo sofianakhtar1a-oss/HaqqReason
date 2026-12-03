@@ -211,7 +211,7 @@ ar:animaux:huquq-al-hayawan | حُقُوقُ الْحَيَوَانِ | droits d
 ar:animaux:washaq | وَشَقٌ | lynx | n | B2 | washaq | - | يَصْطَادُ الْوَشَقُ الْأَرَانِبَ فِي الْغَابَاتِ الْبَارِدَةِ. | Le lynx chasse les lapins dans les forêts froides.
 ar:animaux:bair | بَعِيرٌ | chameau, dromadaire (terme littéraire, cité dans le Coran) | n | B2 | baʿīr | أَبْعِرَةٌ · أَبَاعِرُ | حَمَلَ الْبَعِيرُ أَمْتِعَةَ الْقَافِلَةِ عَبْرَ الصَّحْرَاءِ. | Le chameau a porté les bagages de la caravane à travers le désert.
 ar:animaux:khishf | خِشْفٌ | faon (petit de la gazelle) | n | B2 | khishf | أَخْشَافٌ | تَبِعَ الْخِشْفُ أُمَّهُ بَيْنَ الْأَشْجَارِ. | Le faon a suivi sa mère entre les arbres.
-ar:animaux:ibn-irs | اِبْنُ عِرْسٍ | belette | n | B2 | ibn ʿirs | بَنَاتُ عِرْسٍ | رَأَيْتُ اِبْنَ عِرْسٍ يَجْرِي بَيْنَ الصُّخُورِ. | J'ai vu une belette courir entre les rochers.
+ar:animaux:ibn-irs | اِبْنُ عِرْسٍ | belette | n | B2 | ibn ʿirs | بَنَاتُ عِرْسٍ | رَأَيْتُ ابْنَ عِرْسٍ يَجْرِي بَيْنَ الصُّخُورِ. | J'ai vu une belette courir entre les rochers.
 ar:animaux:zariban | ظَرِبَانٌ | mouffette | n | B2 | ẓaribān | ظَرَابِينُ | يَرُشُّ الظَّرِبَانُ سَائِلًا كَرِيهَ الرَّائِحَةِ عِنْدَ الْخَطَرِ. | La mouffette projette un liquide malodorant en cas de danger.
 ar:animaux:aqaq | عَقْعَقٌ | pie (oiseau) | n | B2 | ʿaqʿaq | عَقَاعِقُ | وَقَفَ الْعَقْعَقُ عَلَى غُصْنِ الشَّجَرَةِ. | La pie s'est posée sur une branche de l'arbre.
 ar:animaux:malik-al-hazin | مَالِكُ الْحَزِينِ | héron | n | B2 | mālik al-ḥazīn | - | وَقَفَ مَالِكُ الْحَزِينِ سَاكِنًا عَلَى حَافَّةِ النَّهْرِ. | Le héron est resté immobile au bord de la rivière.
@@ -256,7 +256,7 @@ ar:animaux:samak-al-babbagha | سَمَكُ الْبَبَّغَاءِ | poisson
 ar:animaux:naqqa | نَقَّ | coasser | v | C1 | naqqa | يَنِقُّ · نَقِيقٌ | نَقَّتِ الضَّفَادِعُ طَوَالَ اللَّيْلِ. | Les grenouilles ont coassé toute la nuit.
 ar:animaux:akil-al-lahm | آكِلُ اللَّحْمِ | carnivore | n | C1 | ākil al-laḥm | آكِلَاتُ اللُّحُومِ | الْأَسَدُ حَيَوَانٌ آكِلُ اللَّحْمِ. | Le lion est un animal carnivore.
 ar:animaux:sharnaqa | شَرْنَقَةٌ | cocon, chrysalide | n | C1 | sharnaqa | شَرَانِقُ | خَرَجَتِ الْفَرَاشَةُ مِنَ الشَّرْنَقَةِ. | Le papillon est sorti du cocon.
-ar:animaux:ibn-awa | اِبْنُ آوَى | chacal | n | C1 | ibn āwā | بَنَاتُ آوَى | عَوَى اِبْنُ آوَى فِي الْوَادِي لَيْلًا. | Le chacal a hurlé la nuit dans la vallée.
+ar:animaux:ibn-awa | اِبْنُ آوَى | chacal | n | C1 | ibn āwā | بَنَاتُ آوَى | عَوَى ابْنُ آوَى فِي الْوَادِي لَيْلًا. | Le chacal a hurlé la nuit dans la vallée.
 ar:animaux:rafrafa | رَفْرَفَ | voleter, battre des ailes | v | C1 | rafrafa | يُرَفْرِفُ · رَفْرَفَةٌ | رَفْرَفَتِ الْعَصَافِيرُ فَوْقَ الشَّجَرَةِ. | Les moineaux ont voleté au-dessus de l'arbre.
 ar:animaux:kalb-sayd | كَلْبُ صَيْدٍ | chien de chasse | n | C1 | kalb ṣayd | كِلَابُ صَيْدٍ | يُدَرِّبُ الصَّيَّادُ كَلْبَ صَيْدٍ جَدِيدًا. | Le chasseur dresse un nouveau chien de chasse.
 ar:animaux:tufayli | طُفَيْلِيٌّ | parasite | n | C1 | ṭufaylī | طُفَيْلِيَّاتٌ | يَعِيشُ الطُّفَيْلِيُّ عَلَى جِسْمِ الْحَيَوَانِ وَيَمْتَصُّ دَمَهُ. | Le parasite vit sur le corps de l'animal et suce son sang.

@@ -84,7 +84,7 @@ ar:sciences:hallala | حَلَّلَ | analyser | v | B2 | ḥallala | يُحَ�
 ar:sciences:unsur | عُنْصُرٌ | élément | n | B2 | ʿunṣur | عَنَاصِرُ | يَتَكَوَّنُ الْمَاءُ مِنْ عُنْصُرَيْنِ. | L'eau est composée de deux éléments.
 ar:sciences:fada | فَضَاءٌ | espace, cosmos | n | B2 | faḍāʾ | - | تَسْبَحُ الْكَوَاكِبُ فِي الْفَضَاءِ. | Les planètes flottent dans l'espace.
 ar:sciences:rasada | رَصَدَ | observer, surveiller ; détecter | v | B2 | raṣada | يَرْصُدُ · رَصْدٌ | يَرْصُدُ الْعَالِمُ حَرَكَةَ الْكَوَاكِبِ. | Le savant observe le mouvement des planètes.
-ar:sciences:iktishaf | اِكْتِشَافٌ | découverte | n | B2 | iktishāf | اِكْتِشَافَاتٌ | كَانَ اِكْتِشَافُ الْكَهْرَبَاءِ مُهِمًّا. | La découverte de l'électricité a été importante.
+ar:sciences:iktishaf | اِكْتِشَافٌ | découverte | n | B2 | iktishāf | اِكْتِشَافَاتٌ | كَانَ اكْتِشَافُ الْكَهْرَبَاءِ مُهِمًّا. | La découverte de l'électricité a été importante.
 ar:sciences:qasa | قَاسَ | mesurer | v | B2 | qāsa | يَقِيسُ · قِيَاسٌ | يَقِيسُ الطَّبِيبُ حَرَارَةَ الْمَرِيضِ. | Le médecin mesure la température du malade.
 ar:sciences:mulahaza | مُلَاحَظَةٌ | observation, remarque | n | B2 | mulāḥaẓa | مُلَاحَظَاتٌ | سَجَّلَ الْعَالِمُ مُلَاحَظَاتِهِ فِي دَفْتَرٍ. | Le savant a noté ses observations dans un cahier.
 ar:sciences:falak | فَلَكٌ | orbite, sphère céleste | n | B2 | falak | أَفْلَاكٌ | دَرَسَ الْعُلَمَاءُ الْمُسْلِمُونَ عِلْمَ الْفَلَكِ. | Les savants musulmans ont étudié l'astronomie.
@@ -103,7 +103,7 @@ ar:frequence:tasaru | تَسَارُعٌ | accélération | n | B2 | tasāruʿ |
 ar:frequence:kathafa | كَثَافَةٌ | densité | n | B2 | kathāfa | - | تَزْدَادُ كَثَافَةُ السُّكَّانِ فِي الْمُدُنِ. | La densité de la population augmente dans les villes.
 ar:frequence:mazij | مَزِيجٌ | mélange | n | B2 | mazīj | - | هٰذَا الشَّرَابُ مَزِيجٌ مِنَ الْعَسَلِ وَالْمَاءِ. | Cette boisson est un mélange de miel et d'eau.
 ar:sciences:mijhar | مِجْهَرٌ | microscope | n | B2 | mijhar | مَجَاهِرُ | نَرَى الْجَرَاثِيمَ بِالْمِجْهَرِ. | Nous voyons les microbes au microscope.
-ar:sciences:injidhab | اِنْجِذَابٌ | attraction, attirance (vers) | n | B2 | injidhāb | - | لِلْمِغْنَاطِيسِ اِنْجِذَابٌ إِلَى الْحَدِيدِ. | L'aimant a une attraction pour le fer.
+ar:sciences:injidhab | اِنْجِذَابٌ | attraction, attirance (vers) | n | B2 | injidhāb | - | لِلْمِغْنَاطِيسِ انْجِذَابٌ إِلَى الْحَدِيدِ. | L'aimant a une attraction pour le fer.
 ar:sciences:hurmun | هُرْمُونٌ | hormone | n | B2 | hurmūn | هُرْمُونَاتٌ | تَتَغَيَّرُ الْهُرْمُونَاتُ فِي سِنِّ الْبُلُوغِ. | Les hormones changent à la puberté.
 ar:sciences:marsad-falaki | مَرْصَدٌ فَلَكِيٌّ | observatoire astronomique | n | B2 | marṣad falakī | مَرَاصِدُ فَلَكِيَّةٌ | رَصَدَ الْعُلَمَاءُ النُّجُومَ مِنَ الْمَرْصَدِ الْفَلَكِيِّ. | Les savants ont observé les étoiles depuis l'observatoire astronomique.
 ar:sciences:ilm-al-ijtima | عِلْمُ الِاجْتِمَاعِ | sociologie | n | B2 | ʿilm al-ijtimāʿ | - | يَدْرُسُ عِلْمَ الِاجْتِمَاعِ فِي الْجَامِعَةِ. | Il étudie la sociologie à l'université.
@@ -117,7 +117,7 @@ ar:sciences:atad | عَتَادٌ | matériel informatique, équipement | n | B2
 ar:sciences:mualij-markazi | مُعَالِجٌ مَرْكَزِيٌّ | processeur | n | B2 | muʿālij markazī | مُعَالِجَاتٌ مَرْكَزِيَّةٌ | يَتَحَكَّمُ الْمُعَالِجُ الْمَرْكَزِيُّ فِي سُرْعَةِ الْحَاسُوبِ. | Le processeur détermine la vitesse de l'ordinateur.
 ar:sciences:qaidat-bayanat | قَاعِدَةُ بَيَانَاتٍ | base de données | n | B2 | qāʿidat bayānāt | قَوَاعِدُ بَيَانَاتٍ | تَحْفَظُ الْمَكْتَبَةُ أَسْمَاءَ الْكُتُبِ فِي قَاعِدَةِ بَيَانَاتٍ. | La bibliothèque garde les titres des livres dans une base de données.
 ar:sciences:namudhaj-awwali | نَمُوذَجٌ أَوَّلِيٌّ | prototype | n | B2 | namūdhaj awwalī | نَمَاذِجُ أَوَّلِيَّةٌ | صَنَعَ الْمُهَنْدِسُ نَمُوذَجًا أَوَّلِيًّا لِلْآلَةِ. | L'ingénieur a fabriqué un prototype de la machine.
-ar:sciences:iftiradi | اِفْتِرَاضِيٌّ | virtuel ; hypothétique | adj | B2 | iftirāḍī | اِفْتِرَاضِيَّةٌ | نَحْضُرُ الدَّرْسَ فِي فَصْلٍ اِفْتِرَاضِيٍّ. | Nous suivons le cours dans une classe virtuelle.
+ar:sciences:iftiradi | اِفْتِرَاضِيٌّ | virtuel ; hypothétique | adj | B2 | iftirāḍī | اِفْتِرَاضِيَّةٌ | نَحْضُرُ الدَّرْسَ فِي فَصْلٍ افْتِرَاضِيٍّ. | Nous suivons le cours dans une classe virtuelle.
 ar:sciences:mustashir | مُسْتَشْعِرٌ | capteur | n | B2 | mustashʿir | مُسْتَشْعِرَاتٌ | يَقِيسُ الْمُسْتَشْعِرُ دَرَجَةَ الْحَرَارَةِ. | Le capteur mesure la température.
 ar:sciences:nitaq-arid | نِطَاقٌ عَرِيضٌ | haut débit | n | B2 | niṭāq ʿarīḍ | - | اِشْتَرَكْنَا فِي إِنْتَرْنِتٍ بِنِطَاقٍ عَرِيضٍ. | Nous avons souscrit à un internet à haut débit.
 ar:sciences:qursan | قُرْصَانٌ | pirate (informatique ou de la mer) ; boucanier | n | B2 | qurṣān | قَرَاصِنَةٌ | اِخْتَرَقَ الْقُرْصَانُ مَوْقِعَ الشَّرِكَةِ. | Le pirate a piraté le site de l'entreprise.
@@ -413,7 +413,7 @@ ar:sciences:mikbas | مِكْبَسٌ | piston, presse | n | C2 | mikbas | مَ�
 ar:sciences:mutanahh | مُتَنَحٍّ | récessif | adj | C2 | mutanaḥḥ | مُتَنَحِّيَةٌ | الْجِينُ الْمُتَنَحِّي لَا يَظْهَرُ دَائِمًا. | Le gène récessif n'apparaît pas toujours.
 ar:sciences:haraki | حَرَكِيٌّ | cinétique | adj | C2 | ḥarakī | حَرَكِيَّةٌ | لِلْجِسْمِ الْمُتَحَرِّكِ طَاقَةٌ حَرَكِيَّةٌ. | Le corps en mouvement possède une énergie cinétique.
 ar:sciences:marifi | مَعْرِفِيٌّ | cognitif | adj | C2 | maʿrifī | مَعْرِفِيَّةٌ | يَدْرُسُ عِلْمُ النَّفْسِ النُّمُوَّ الْمَعْرِفِيَّ لِلطِّفْلِ. | La psychologie étudie le développement cognitif de l'enfant.
-ar:sciences:jurthumi | جُرْثُومِيٌّ | microbien | adj | C2 | jurthūmī | جُرْثُومِيَّةٌ | سَبَبُ الْمَرَضِ اِلْتِهَابٌ جُرْثُومِيٌّ. | La cause de la maladie est une infection microbienne.
+ar:sciences:jurthumi | جُرْثُومِيٌّ | microbien | adj | C2 | jurthūmī | جُرْثُومِيَّةٌ | سَبَبُ الْمَرَضِ الْتِهَابٌ جُرْثُومِيٌّ. | La cause de la maladie est une infection microbienne.
 ar:sciences:ilm-al-ahya-ad-daqiqa | عِلْمُ الْأَحْيَاءِ الدَّقِيقَةِ | microbiologie | n | C2 | ʿilm al-aḥyāʾ ad-daqīqa | - | تَخَصَّصَتْ أُخْتِي فِي عِلْمِ الْأَحْيَاءِ الدَّقِيقَةِ. | Ma sœur s'est spécialisée en microbiologie.
 ar:sciences:janini | جَنِينِيٌّ | embryonnaire | adj | C2 | janīnī | جَنِينِيَّةٌ | يَمُرُّ الْإِنْسَانُ بِمَرْحَلَةٍ جَنِينِيَّةٍ قَبْلَ الْوِلَادَةِ. | L'être humain passe par un stade embryonnaire avant la naissance.
 ar:sciences:murajaat-aqran | مُرَاجَعَةُ أَقْرَانٍ | évaluation par les pairs | n | C2 | murājaʿat aqrān | - | يَخْضَعُ الْبَحْثُ لِمُرَاجَعَةِ أَقْرَانٍ قَبْلَ النَّشْرِ. | La recherche est soumise à une évaluation par les pairs avant publication.
@@ -556,7 +556,7 @@ ar:sciences:kulurufurm | كُلُورُوفُورْمٌ | chloroforme | n | C2 |
 ar:sciences:tanaduh | تَنَاضُحٌ | osmose | n | C2 | tanāḍuḥ | - | يَدْخُلُ الْمَاءُ جُذُورَ النَّبَاتِ بِالتَّنَاضُحِ. | L'eau entre dans les racines de la plante par osmose.
 ar:sciences:mukafiiyy | مُكَافِئِيٌّ | parabolique | adj | C2 | mukāfiʾī | مُكَافِئِيَّةٌ | لِلْهَوَائِيِّ شَكْلٌ مُكَافِئِيٌّ يُجَمِّعُ الْإِشَارَةَ. | L'antenne a une forme parabolique qui rassemble le signal.
 ar:sciences:muhawwar-wirathiyya | مُحَوَّرٌ وِرَاثِيًّا | génétiquement modifié, transgénique | adj | C2 | muḥawwar wirāthiyyā | مُحَوَّرَةٌ وِرَاثِيًّا | تَزْرَعُ الْمَزْرَعَةُ ذُرَةً مُحَوَّرَةً وِرَاثِيًّا. | La ferme cultive du maïs génétiquement modifié.
-ar:sciences:nuqtat-irtikaz | نُقْطَةُ اِرْتِكَازٍ | point d'appui, pivot | n | C2 | nuqṭat irtikāz | - | تَدُورُ الْعَتَلَةُ حَوْلَ نُقْطَةِ اِرْتِكَازٍ ثَابِتَةٍ. | Le levier tourne autour d'un point d'appui fixe.
+ar:sciences:nuqtat-irtikaz | نُقْطَةُ ارْتِكَازٍ | point d'appui, pivot | n | C2 | nuqṭat irtikāz | - | تَدُورُ الْعَتَلَةُ حَوْلَ نُقْطَةِ ارْتِكَازٍ ثَابِتَةٍ. | Le levier tourne autour d'un point d'appui fixe.
 ar:sciences:rihla-fadaiyya | رِحْلَةٌ فَضَائِيَّةٌ | vol spatial | n | C2 | riḥla faḍāʾiyya | رِحْلَاتٌ فَضَائِيَّةٌ | اِسْتَغْرَقَتِ الرِّحْلَةُ الْفَضَائِيَّةُ سَبْعَةَ أَيَّامٍ. | Le vol spatial a duré sept jours.
 ar:sciences:ilm-al-maadin | عِلْمُ الْمَعَادِنِ | minéralogie | n | C2 | ʿilm al-maʿādin | - | يُصَنِّفُ عِلْمُ الْمَعَادِنِ الصُّخُورَ وَالْبَلُّورَاتِ. | La minéralogie classe les roches et les cristaux.
 ar:sciences:ribusum | رِيبُوسُومٌ | ribosome | n | C2 | rībūsūm | رِيبُوسُومَاتٌ | تُصَنِّعُ الرِّيبُوسُومَاتُ الْبُرُوتِينَاتِ فِي الْخَلِيَّةِ. | Les ribosomes fabriquent les protéines dans la cellule.
@@ -584,7 +584,7 @@ ar:sciences:istir | إِسْتِرٌ | ester | n | C2 | istir | إِسْتِرَ
 ar:sciences:dayud | دَيُودٌ | diode | n | C2 | dayūd | دَيُودَاتٌ | يَسْمَحُ الدَّيُودُ بِمُرُورِ التَّيَّارِ فِي اتِّجَاهٍ وَاحِدٍ. | La diode laisse passer le courant dans un seul sens.
 ar:sciences:namat-zahiriyy | نَمَطٌ ظَاهِرِيٌّ | phénotype | n | C2 | namaṭ ẓāhirī | أَنْمَاطٌ ظَاهِرِيَّةٌ | يَظْهَرُ النَّمَطُ الظَّاهِرِيُّ فِي لَوْنِ الْعَيْنَيْنِ وَالشَّعْرِ. | Le phénotype se voit dans la couleur des yeux et des cheveux.
 ar:sciences:hulughrafiyy | هُولُوغْرَافِيٌّ | holographique | adj | C2 | hūlūghrāfī | هُولُوغْرَافِيَّةٌ | تَظْهَرُ الصُّورَةُ الْهُولُوغْرَافِيَّةُ ثُلَاثِيَّةَ الْأَبْعَادِ. | L'image holographique apparaît en trois dimensions.
-ar:sciences:iniraj | اِنْعِرَاجٌ | diffraction | n | C2 | inʿirāj | - | يُسَبِّبُ اِنْعِرَاجُ الضَّوْءِ أَلْوَانًا جَمِيلَةً عَلَى الْأُسْطُوَانَةِ. | La diffraction de la lumière produit de belles couleurs sur le disque.
+ar:sciences:iniraj | اِنْعِرَاجٌ | diffraction | n | C2 | inʿirāj | - | يُسَبِّبُ انْعِرَاجُ الضَّوْءِ أَلْوَانًا جَمِيلَةً عَلَى الْأُسْطُوَانَةِ. | La diffraction de la lumière produit de belles couleurs sur le disque.
 ar:sciences:muwallid-maghnatisiyy | مُوَلِّدٌ مَغْنَاطِيسِيٌّ | magnéto | n | C2 | muwallid maghnāṭīsī | - | يُوَلِّدُ الْمُوَلِّدُ الْمَغْنَاطِيسِيُّ الشَّرَارَةَ فِي مُحَرِّكِ الدَّرَّاجَةِ. | La magnéto produit l'étincelle dans le moteur de la moto.
 ar:sciences:tinsur | تِنْسُورٌ | tenseur | n | C2 | tinsūr | تِنْسُورَاتٌ | يَسْتَخْدِمُ الْفِيزِيَائِيُّ التِّنْسُورَ لِوَصْفِ الْقُوَى. | Le physicien utilise le tenseur pour décrire les forces.
 ar:sciences:um | أُومٌ | ohm | n | C2 | ūm | - | تَبْلُغُ مُقَاوَمَةُ الْمِصْبَاحِ مِئَةَ أُومٍ. | La résistance de l'ampoule atteint cent ohms.

@@ -21,7 +21,7 @@ ar:frequence:qalaq | قَلَقٌ | inquiétude | n | A2 | qalaq | - | أَشْ�
 ar:frequence:shukr | شُكْرٌ | remerciement | n | A2 | shukr | - | لَكَ مِنِّي كُلُّ الشُّكْرِ. | Tu as tous mes remerciements.
 ar:frequence:musiba | مُصِيبَةٌ | malheur, calamité | n | A2 | muṣība | مَصَائِبُ | أَصَابَتْهُمْ مُصِيبَةٌ كَبِيرَةٌ. | Un grand malheur les a frappés.
 ar:frequence:tawattur | تَوَتُّرٌ | tension | n | A2 | tawattur | تَوَتُّرَاتٌ | زَادَ التَّوَتُّرُ بَيْنَ الْبَلَدَيْنِ. | La tension a augmenté entre les deux pays.
-ar:frequence:intiba | اِنْطِبَاعٌ | impression | n | A2 | inṭibāʿ | اِنْطِبَاعَاتٌ | تَرَكَ الْمَعْرِضُ اِنْطِبَاعًا جَيِّدًا عِنْدِي. | L'exposition m'a laissé une bonne impression.
+ar:frequence:intiba | اِنْطِبَاعٌ | impression | n | A2 | inṭibāʿ | اِنْطِبَاعَاتٌ | تَرَكَ الْمَعْرِضُ انْطِبَاعًا جَيِّدًا عِنْدِي. | L'exposition m'a laissé une bonne impression.
 ar:frequence:tashji | تَشْجِيعٌ | encouragement | n | A2 | tashjīʿ | - | نَجَحَ الْوَلَدُ بِتَشْجِيعِ أُمِّهِ. | Le garçon a réussi grâce à l'encouragement de sa mère.
 ar:frequence:mutaaththir | مُتَأَثِّرٌ | influencé, ému | adj | A2 | mutaʾaththir | مُتَأَثِّرَةٌ · مُتَأَثِّرُونَ | كَانَ الْجَمِيعُ مُتَأَثِّرِينَ بِالْخَبَرِ. | Tout le monde était touché par la nouvelle.
 ar:emotions:kariha | كَرِهَ | détester | v | A2 | kariha | يَكْرَهُ · كُرْهٌ | كَرِهَ الطِّفْلُ الدَّوَاءَ. | L'enfant a détesté le médicament.
@@ -50,7 +50,7 @@ ar:emotions:wathiqa | وَثِقَ | faire confiance | v | B1 | wathiqa | يَث
 ar:frequence:ihsas | إِحْسَاسٌ | sensation, sentiment | n | B1 | iḥsās | أَحَاسِيسُ | أَشْعُرُ بِإِحْسَاسٍ غَرِيبٍ. | Je ressens une sensation étrange.
 ar:frequence:asada | أَسْعَدَ | rendre heureux | v | B1 | asʿada | يُسْعِدُ · إِسْعَادٌ | أَسْعَدَتْنِي زِيَارَةُ صَدِيقِي. | La visite de mon ami m'a rendu heureux.
 ar:frequence:habib | حَبِيبٌ | aimé, bien-aimé | adj | B1 | ḥabīb | حَبِيبَةٌ · أَحِبَّاءُ | هٰذَا وَلَدِي الْحَبِيبُ. | Voici mon fils bien-aimé.
-ar:frequence:radiya | رَضِيَ | être satisfait, consentir | v | B1 | raḍiya | يَرْضَى · رِضًا | رَضِيَ الْأَبُ بِنَجَاحِ اِبْنِهِ. | Le père a été satisfait de la réussite de son fils.
+ar:frequence:radiya | رَضِيَ | être satisfait, consentir | v | B1 | raḍiya | يَرْضَى · رِضًا | رَضِيَ الْأَبُ بِنَجَاحِ ابْنِهِ. | Le père a été satisfait de la réussite de son fils.
 ar:frequence:muhibb | مُحِبٌّ | aimant, amateur de | adj | B1 | muḥibb | مُحِبَّةٌ · مُحِبُّونَ | هُوَ مُحِبٌّ لِلْقِرَاءَةِ. | Il aime lire.
 ar:frequence:mahbub | مَحْبُوبٌ | aimé, apprécié | adj | B1 | maḥbūb | مَحْبُوبَةٌ | الْمُعَلِّمُ مَحْبُوبٌ عِنْدَ طُلَّابِهِ. | Le professeur est aimé de ses élèves.
 ar:frequence:ahassa | أَحَسَّ | sentir, ressentir | v | B1 | aḥassa | يُحِسُّ · إِحْسَاسٌ | أَحَسَّ الْمَرِيضُ بِأَلَمٍ فِي صَدْرِهِ. | Le malade a ressenti une douleur dans la poitrine.
@@ -89,7 +89,7 @@ ar:emotions:rafaa-al-manawiyyat | رَفَعَ الْمَعْنَوِيَّات�
 ar:emotions:taqa | تَاقَ | aspirer à, avoir hâte de | v | B1 | tāqa | يَتُوقُ · تَوْقٌ | تَاقَ الطِّفْلُ إِلَى رُؤْيَةِ جَدَّتِهِ. | L'enfant avait hâte de voir sa grand-mère.
 ar:emotions:saima | سَئِمَ | en avoir assez de, se lasser | v | B1 | saʾima | يَسْأَمُ · سَأَمٌ | سَئِمَ الْجَارُ مِنَ الضَّجِيجِ. | Le voisin en a eu assez du bruit.
 ar:emotions:mizaj | مِزَاجٌ | humeur, tempérament | n | B1 | mizāj | أَمْزِجَةٌ | مِزَاجُ أَخِي يَتَغَيَّرُ سَرِيعًا. | L'humeur de mon frère change vite.
-ar:emotions:infial | اِنْفِعَالٌ | émotion vive, emportement | n | B1 | infiʿāl | اِنْفِعَالَاتٌ | سَيْطَرَ الْمُمَثِّلُ عَلَى اِنْفِعَالَاتِهِ. | L'acteur a maîtrisé ses émotions.
+ar:emotions:infial | اِنْفِعَالٌ | émotion vive, emportement | n | B1 | infiʿāl | اِنْفِعَالَاتٌ | سَيْطَرَ الْمُمَثِّلُ عَلَى انْفِعَالَاتِهِ. | L'acteur a maîtrisé ses émotions.
 ar:emotions:muktaib | مُكْتَئِبٌ | déprimé | adj | B1 | muktaʾib | مُكْتَئِبَةٌ · مُكْتَئِبُونَ | أَصْبَحَ مُكْتَئِبًا بَعْدَ فَقْدِ وَظِيفَتِهِ. | Il est devenu déprimé après avoir perdu son travail.
 ar:emotions:muhbat | مُحْبَطٌ | frustré, découragé | adj | B1 | muḥbaṭ | مُحْبَطَةٌ · مُحْبَطُونَ | كَانَ اللَّاعِبُ مُحْبَطًا بَعْدَ الْخَسَارَةِ. | Le joueur était découragé après la défaite.
 ar:emotions:munzaij | مُنْزَعِجٌ | agacé, dérangé | adj | B1 | munzaʿij | مُنْزَعِجَةٌ · مُنْزَعِجُونَ | أَنَا مُنْزَعِجٌ مِنْ صَوْتِ الْمُوسِيقَى. | Je suis agacé par le bruit de la musique.
@@ -107,13 +107,13 @@ ar:emotions:faqada-al-amal | فَقَدَ الْأَمَلَ | perdre espoir | e
 ar:emotions:rafaa-sawtahu | رَفَعَ صَوْتَهُ | hausser le ton, élever la voix | expr | B1 | rafaʿa ṣawtahu | - | رَفَعَ الْمُدِيرُ صَوْتَهُ غَاضِبًا. | Le directeur a haussé le ton, en colère.
 ar:emotions:mula | مُولَعٌ | passionné, fou de | adj | B1 | mūlaʿ | مُولَعَةٌ · مُولَعُونَ | أَخِي مُولَعٌ بِكُرَةِ الْقَدَمِ. | Mon frère est fou de football.
 ar:emotions:bak | بَاكٍ | en larmes, qui pleure | adj | B1 | bāk | بَاكِيَةٌ · بَاكُونَ | خَرَجَتِ الطِّفْلَةُ مِنَ الْغُرْفَةِ بَاكِيَةً. | La petite fille est sortie de la pièce en pleurs.
-ar:emotions:irtiyah | اِرْتِيَاحٌ | soulagement, aise | n | B1 | irtiyāḥ | - | تَنَفَّسْتُ بِاِرْتِيَاحٍ بَعْدَ الِامْتِحَانِ. | J'ai respiré de soulagement après l'examen.
+ar:emotions:irtiyah | اِرْتِيَاحٌ | soulagement, aise | n | B1 | irtiyāḥ | - | تَنَفَّسْتُ بِارْتِيَاحٍ بَعْدَ الِامْتِحَانِ. | J'ai respiré de soulagement après l'examen.
 ar:emotions:muhbit | مُحْبِطٌ | décourageant, déprimant | adj | B1 | muḥbiṭ | مُحْبِطَةٌ · مُحْبِطُونَ | كَانَتِ النَّتِيجَةُ مُحْبِطَةً لِلْفَرِيقِ. | Le résultat était décourageant pour l'équipe.
 ar:emotions:mubtasim | مُبْتَسِمٌ | souriant | adj | B1 | mubtasim | مُبْتَسِمَةٌ · مُبْتَسِمُونَ | دَخَلَ الطَّبِيبُ الْغُرْفَةَ مُبْتَسِمًا. | Le médecin est entré dans la pièce en souriant.
-ar:emotions:irtibak | اِرْتِبَاكٌ | trouble, confusion, embarras | n | B1 | irtibāk | - | أَصَابَهُ اِرْتِبَاكٌ حِينَ سَمِعَ السُّؤَالَ. | Il a été troublé en entendant la question.
+ar:emotions:irtibak | اِرْتِبَاكٌ | trouble, confusion, embarras | n | B1 | irtibāk | - | أَصَابَهُ ارْتِبَاكٌ حِينَ سَمِعَ السُّؤَالَ. | Il a été troublé en entendant la question.
 ar:emotions:riba | رِيبَةٌ | soupçon, méfiance | n | B1 | rība | رِيَبٌ | أَثَارَ تَصَرُّفُهُ رِيبَةَ الْحَارِسِ. | Son comportement a éveillé les soupçons du gardien.
 ar:emotions:mutasall | مُتَسَلٍّ | amusé, diverti | adj | B1 | mutasall | مُتَسَلِّيَةٌ · مُتَسَلُّونَ | كَانَ الْأَطْفَالُ مُتَسَلِّينَ بِاللُّعْبَةِ. | Les enfants s'amusaient avec le jeu.
-ar:emotions:tanaffasa-as-suada | تَنَفَّسَ الصُّعَدَاءَ | être soulagé, pousser un soupir de soulagement | expr | B1 | tanaffasa aṣ-ṣuʿadāʾ | - | تَنَفَّسَتِ الْأُمُّ الصُّعَدَاءَ حِينَ عَادَ اِبْنُهَا سَالِمًا. | La mère a poussé un soupir de soulagement quand son fils est rentré sain et sauf.
+ar:emotions:tanaffasa-as-suada | تَنَفَّسَ الصُّعَدَاءَ | être soulagé, pousser un soupir de soulagement | expr | B1 | tanaffasa aṣ-ṣuʿadāʾ | - | تَنَفَّسَتِ الْأُمُّ الصُّعَدَاءَ حِينَ عَادَ ابْنُهَا سَالِمًا. | La mère a poussé un soupir de soulagement quand son fils est rentré sain et sauf.
 ar:emotions:mushtaq-ila-al-watan | مُشْتَاقٌ إِلَى الْوَطَنِ | qui a le mal du pays | adj | B1 | mushtāq ilā al-waṭan | مُشْتَاقَةٌ إِلَى الْوَطَنِ | عَاشَ فِي الْغُرْبَةِ وَهُوَ مُشْتَاقٌ إِلَى الْوَطَنِ. | Il a vécu à l'étranger avec le mal du pays.
 ar:emotions:qafaza-farahan | قَفَزَ فَرَحًا | sauter de joie | expr | B1 | qafaza faraḥan | - | قَفَزَ الطِّفْلُ فَرَحًا حِينَ رَأَى الْهَدِيَّةَ. | L'enfant a sauté de joie en voyant le cadeau.
 ar:emotions:dahka-khafifa | ضَحْكَةٌ خَفِيفَةٌ | petit rire, gloussement | n | B1 | ḍaḥka khafīfa | ضَحَكَاتٌ خَفِيفَةٌ | أَطْلَقَ الْجَدُّ ضَحْكَةً خَفِيفَةً. | Grand-père a laissé échapper un petit rire.
@@ -158,7 +158,7 @@ ar:frequence:muta | مُتْعَةٌ | plaisir, jouissance | n | B2 | mutʿa | �
 ar:emotions:mughram | مُغْرَمٌ | épris, passionné (de) | adj | B2 | mughram | مُغْرَمَةٌ · مُغْرَمُونَ | هُوَ مُغْرَمٌ بِالْكُتُبِ. | Il est passionné de livres.
 ar:emotions:mujab | مُعْجَبٌ | admiratif (de), qui admire | adj | B2 | muʿjab | مُعْجَبَةٌ · مُعْجَبُونَ | أَنَا مُعْجَبٌ بِهٰذَا الْكَاتِبِ. | J'admire cet écrivain.
 ar:emotions:taqallub-al-mizaj | تَقَلُّبُ الْمِزَاجِ | sautes d'humeur | n | B2 | taqallub al-mizāj | - | يَشْكُو مِنْ تَقَلُّبِ الْمِزَاجِ. | Il se plaint de sautes d'humeur.
-ar:emotions:ihtiram-adh-dhat | اِحْتِرَامُ الذَّاتِ | estime de soi | n | B2 | iḥtirām adh-dhāt | - | يَحْتَاجُ الطِّفْلُ إِلَى اِحْتِرَامِ الذَّاتِ. | L'enfant a besoin d'estime de soi.
+ar:emotions:ihtiram-adh-dhat | اِحْتِرَامُ الذَّاتِ | estime de soi | n | B2 | iḥtirām adh-dhāt | - | يَحْتَاجُ الطِّفْلُ إِلَى احْتِرَامِ الذَّاتِ. | L'enfant a besoin d'estime de soi.
 ar:emotions:khaybat-amal | خَيْبَةُ أَمَلٍ | déception | n | B2 | khaybat amal | - | أَصَابَتْهُ خَيْبَةُ أَمَلٍ كَبِيرَةٌ. | Il a ressenti une grande déception.
 ar:emotions:rahbat-al-masrah | رَهْبَةُ الْمَسْرَحِ | trac | n | B2 | rahbat al-masraḥ | - | أَصَابَتْهُ رَهْبَةُ الْمَسْرَحِ. | Il a été pris de trac.
 ar:emotions:mawadda | مَوَدَّةٌ | affection, amitié tendre | n | B2 | mawadda | - | بَيْنَ الزَّوْجَيْنِ مَوَدَّةٌ وَرَحْمَةٌ. | Il y a entre les époux de l'affection et de la compassion.
@@ -171,7 +171,7 @@ ar:emotions:faqada-asabahu | فَقَدَ أَعْصَابَهُ | perdre son ca
 ar:emotions:hafaza-ala-huduihi | حَافَظَ عَلَى هُدُوئِهِ | garder son calme | expr | B2 | ḥāfaẓa ʿalā hudūʾihi | - | حَافَظَ الطَّبِيبُ عَلَى هُدُوئِهِ أَمَامَ الْمَرِيضِ. | Le médecin a gardé son calme devant le malade.
 ar:emotions:faqada-sawabahu | فَقَدَ صَوَابَهُ | perdre la tête | expr | B2 | faqada ṣawābahu | - | فَقَدَ الرَّجُلُ صَوَابَهُ مِنْ شِدَّةِ الْخَوْفِ. | L'homme a perdu la tête tant il avait peur.
 ar:emotions:shuur-bi-dh-dhanb | شُعُورٌ بِالذَّنْبِ | culpabilité | n | B2 | shuʿūr bi-dh-dhanb | - | يُلَازِمُهُ شُعُورٌ بِالذَّنْبِ بَعْدَ مَا حَدَثَ. | Un sentiment de culpabilité le poursuit après ce qui s'est passé.
-ar:emotions:imtinan | اِمْتِنَانٌ | gratitude, reconnaissance | n | B2 | imtinān | - | أَعْرَبَ الْمَرِيضُ عَنِ اِمْتِنَانِهِ لِلْمُمَرِّضَةِ. | Le malade a exprimé sa gratitude à l'infirmière.
+ar:emotions:imtinan | اِمْتِنَانٌ | gratitude, reconnaissance | n | B2 | imtinān | - | أَعْرَبَ الْمَرِيضُ عَنِ امْتِنَانِهِ لِلْمُمَرِّضَةِ. | Le malade a exprimé sa gratitude à l'infirmière.
 ar:emotions:qalil-ath-thiqa-bi-nafsih | قَلِيلُ الثِّقَةِ بِنَفْسِهِ | qui manque d'assurance | adj | B2 | qalīl ath-thiqa bi-nafsih | - | سَامِي قَلِيلُ الثِّقَةِ بِنَفْسِهِ فِي الْمُقَابَلَاتِ. | Sami manque d'assurance lors des entretiens.
 ar:emotions:mashair-mukhtalita | مَشَاعِرُ مُخْتَلِطَةٌ | sentiments partagés | n | B2 | mashāʿir mukhtaliṭa | - | غَادَرَتْ بَلَدَهَا بِمَشَاعِرَ مُخْتَلِطَةٍ. | Elle a quitté son pays avec des sentiments partagés.
 ar:emotions:madhhul | مَذْهُولٌ | abasourdi, stupéfait | adj | B2 | madhhūl | مَذْهُولَةٌ · مَذْهُولُونَ | وَقَفَ مَذْهُولًا أَمَامَ الْمَنْظَرِ. | Il est resté abasourdi devant le spectacle.
@@ -186,12 +186,12 @@ ar:emotions:rasha | رَعْشَةٌ | frisson, tremblement | n | B2 | raʿsha |
 ar:emotions:shafaqa | شَفَقَةٌ | pitié, compassion | n | B2 | shafaqa | - | شَعَرَ الرَّجُلُ بِشَفَقَةٍ عَلَى الْيَتِيمِ. | L'homme a ressenti de la pitié pour l'orphelin.
 ar:emotions:nashwa | نَشْوَةٌ | exaltation, extase | n | B2 | nashwa | - | عَمَّتِ النَّشْوَةُ الْمَلْعَبَ بَعْدَ الْهَدَفِ. | L'exaltation a gagné le stade après le but.
 ar:emotions:nafad-as-sabr | نَفَادُ الصَّبْرِ | impatience | n | B2 | nafād aṣ-ṣabr | - | ظَهَرَ نَفَادُ الصَّبْرِ عَلَى وَجْهِ الْمُسَافِرِ. | L'impatience se lisait sur le visage du voyageur.
-ar:emotions:istiya | اِسْتِيَاءٌ | mécontentement | n | B2 | istiyāʾ | - | عَبَّرَ السُّكَّانُ عَنِ اِسْتِيَائِهِمْ مِنَ الضَّجِيجِ. | Les habitants ont exprimé leur mécontentement face au bruit.
-ar:emotions:inziaj | اِنْزِعَاجٌ | agacement, gêne | n | B2 | inziʿāj | - | لَاحَظْتُ اِنْزِعَاجَهُ مِنْ كَثْرَةِ الْأَسْئِلَةِ. | J'ai remarqué son agacement devant tant de questions.
+ar:emotions:istiya | اِسْتِيَاءٌ | mécontentement | n | B2 | istiyāʾ | - | عَبَّرَ السُّكَّانُ عَنِ اسْتِيَائِهِمْ مِنَ الضَّجِيجِ. | Les habitants ont exprimé leur mécontentement face au bruit.
+ar:emotions:inziaj | اِنْزِعَاجٌ | agacement, gêne | n | B2 | inziʿāj | - | لَاحَظْتُ انْزِعَاجَهُ مِنْ كَثْرَةِ الْأَسْئِلَةِ. | J'ai remarqué son agacement devant tant de questions.
 ar:emotions:munbahir | مُنْبَهِرٌ | fasciné, ébloui | adj | B2 | munbahir | مُنْبَهِرَةٌ · مُنْبَهِرُونَ | وَقَفَ الزُّوَّارُ مُنْبَهِرِينَ بِجَمَالِ الْقَصْرِ. | Les visiteurs sont restés fascinés par la beauté du palais.
-ar:emotions:inbihar | اِنْبِهَارٌ | fascination, émerveillement | n | B2 | inbihār | - | نَظَرَ الطِّفْلُ إِلَى الْبَالُونَاتِ بِاِنْبِهَارٍ. | L'enfant a regardé les ballons avec émerveillement.
+ar:emotions:inbihar | اِنْبِهَارٌ | fascination, émerveillement | n | B2 | inbihār | - | نَظَرَ الطِّفْلُ إِلَى الْبَالُونَاتِ بِانْبِهَارٍ. | L'enfant a regardé les ballons avec émerveillement.
 ar:emotions:hawas | هَوَسٌ | obsession, manie | n | B2 | hawas | - | عِنْدَهُ هَوَسٌ بِالنَّظَافَةِ. | Il a une obsession de la propreté.
-ar:emotions:istinkar | اِسْتِنْكَارٌ | indignation, réprobation | n | B2 | istinkār | - | قُوبِلَ الْقَرَارُ بِاِسْتِنْكَارٍ وَاسِعٍ. | La décision a été accueillie par une large indignation.
+ar:emotions:istinkar | اِسْتِنْكَارٌ | indignation, réprobation | n | B2 | istinkār | - | قُوبِلَ الْقَرَارُ بِاسْتِنْكَارٍ وَاسِعٍ. | La décision a été accueillie par une large indignation.
 ar:emotions:ruhab | رُهَابٌ | phobie | n | B2 | ruhāb | - | يُعَانِي أَخِي مِنْ رُهَابِ الْمُرْتَفَعَاتِ. | Mon frère souffre de la phobie des hauteurs.
 ar:emotions:muqliq | مُقْلِقٌ | inquiétant, angoissant | adj | B2 | muqliq | مُقْلِقَةٌ · مُقْلِقُونَ | كَانَتْ نَتَائِجُ الْفَحْصِ مُقْلِقَةً. | Les résultats de l'examen étaient inquiétants.
 ar:emotions:munfail | مُنْفَعِلٌ | énervé, emporté | adj | B2 | munfaʿil | مُنْفَعِلَةٌ · مُنْفَعِلُونَ | تَكَلَّمَ الْمُدَرِّبُ بِصَوْتٍ مُنْفَعِلٍ. | L'entraîneur a parlé d'une voix emportée.
@@ -200,7 +200,7 @@ ar:emotions:amal-kadhib | أَمَلٌ كَاذِبٌ | faux espoir | n | B2 | a
 ar:emotions:haqqaqa-hulman | حَقَّقَ حُلْمًا | réaliser un rêve | expr | B2 | ḥaqqaqa ḥulman | - | حَقَّقَ الْمُهَنْدِسُ حُلْمًا قَدِيمًا. | L'ingénieur a réalisé un vieux rêve.
 ar:emotions:infajara-dahikan | اِنْفَجَرَ ضَاحِكًا | éclater de rire | expr | B2 | infajara ḍāḥikan | - | اِنْفَجَرَ الْوَلَدُ ضَاحِكًا عِنْدَمَا رَأَى الْمُهَرِّجَ. | Le garçon a éclaté de rire en voyant le clown.
 ar:emotions:infajara-bakiyan | اِنْفَجَرَ بَاكِيًا | fondre en larmes | expr | B2 | infajara bākiyan | - | اِنْفَجَرَتِ الْبِنْتُ بَاكِيَةً عِنْدَمَا سَمِعَتِ الْخَبَرَ. | La fille a fondu en larmes en entendant la nouvelle.
-ar:emotions:ishmizaz | اِشْمِئْزَازٌ | dégoût | n | B2 | ishmiʾzāz | - | شَعَرْتُ بِاِشْمِئْزَازٍ مِنَ الْمَنْظَرِ. | J'ai ressenti du dégoût devant le spectacle.
+ar:emotions:ishmizaz | اِشْمِئْزَازٌ | dégoût | n | B2 | ishmiʾzāz | - | شَعَرْتُ بِاشْمِئْزَازٍ مِنَ الْمَنْظَرِ. | J'ai ressenti du dégoût devant le spectacle.
 ar:emotions:mumtann | مُمْتَنٌّ | reconnaissant | adj | B2 | mumtann | مُمْتَنَّةٌ · مُمْتَنُّونَ | أَنَا مُمْتَنٌّ لَكَ عَلَى مُسَاعَدَتِكَ. | Je te suis reconnaissant pour ton aide.
 ar:emotions:taaffafa | تَأَفَّفَ | soupirer d'agacement, maugréer | v | B2 | taʾaffafa | يَتَأَفَّفُ · تَأَفُّفٌ | تَأَفَّفَ الْمُسَافِرُ مِنَ الِانْتِظَارِ الطَّوِيلِ. | Le voyageur a soupiré d'agacement devant la longue attente.
 ar:emotions:ihraj | إِحْرَاجٌ | embarras, gêne | n | B2 | iḥrāj | - | وَقَعَ الطَّالِبُ فِي إِحْرَاجٍ أَمَامَ زُمَلَائِهِ. | L'élève s'est trouvé dans l'embarras devant ses camarades.
@@ -223,7 +223,7 @@ ar:emotions:iktasaba-thiqa-bi-nafsih | اِكْتَسَبَ ثِقَةً بِن�
 ar:emotions:fi-halat-idtirab | فِي حَالَةِ اضْطِرَابٍ | dans tous ses états, bouleversé | adj | B2 | fī ḥālat iḍṭirāb | - | كَانَتْ فِي حَالَةِ اضْطِرَابٍ قَبْلَ الزِّفَافِ. | Elle était dans tous ses états avant le mariage.
 ar:emotions:muqaddar | مُقَدَّرٌ | très apprécié, estimé | adj | B2 | muqaddar | مُقَدَّرَةٌ · مُقَدَّرُونَ | جُهْدُكُمْ مُقَدَّرٌ جِدًّا. | Votre effort est très apprécié.
 ar:emotions:asifa | أَسِفَ | regretter profondément, être navré | v | B2 | asifa | يَأْسَفُ · أَسَفٌ | أَسِفَ الْمُدِيرُ عَلَى مَا حَدَثَ. | Le directeur a profondément regretté ce qui s'est passé.
-ar:emotions:amal-kabira | آمَالٌ كَبِيرَةٌ | grands espoirs | n | B2 | āmāl kabīra | - | عَلَّقَتِ الْأُسْرَةُ آمَالًا كَبِيرَةً عَلَى اِبْنِهَا. | La famille a placé de grands espoirs en son fils.
+ar:emotions:amal-kabira | آمَالٌ كَبِيرَةٌ | grands espoirs | n | B2 | āmāl kabīra | - | عَلَّقَتِ الْأُسْرَةُ آمَالًا كَبِيرَةً عَلَى ابْنِهَا. | La famille a placé de grands espoirs en son fils.
 ar:emotions:inkisar-al-qalb | اِنْكِسَارُ الْقَلْبِ | chagrin d'amour, cœur brisé | n | B2 | inkisār al-qalb | - | عَانَى مِنِ انْكِسَارِ الْقَلْبِ بَعْدَ فَسْخِ الْخِطْبَةِ. | Il a souffert d'un chagrin d'amour après la rupture des fiançailles.
 ar:emotions:nazra-ghadiba | نَظْرَةٌ غَاضِبَةٌ | regard furieux | n | B2 | naẓra ghāḍiba | نَظَرَاتٌ غَاضِبَةٌ | رَمَقَنِي الْأُسْتَاذُ بِنَظْرَةٍ غَاضِبَةٍ. | Le professeur m'a jeté un regard furieux.
 ar:emotions:kaabat-ma-bada-al-utla | كَآبَةُ مَا بَعْدَ الْعُطْلَةِ | déprime post-vacances, blues de la rentrée | n | B2 | kaʾābat mā baʿda al-ʿuṭla | - | يُعَانِي كَثِيرُونَ مِنْ كَآبَةِ مَا بَعْدَ الْعُطْلَةِ. | Beaucoup souffrent de la déprime post-vacances.
@@ -262,7 +262,7 @@ ar:emotions:mubtahij | مُبْتَهِجٌ | ravi, jubilant, fou de joie | adj 
 ar:emotions:hasid | حَاسِدٌ | envieux, jaloux du bien d'autrui | adj | C1 | ḥāsid | حَاسِدَةٌ · حُسَّادٌ | الْحَاسِدُ لَا يَفْرَحُ بِنَجَاحِ غَيْرِهِ. | L'envieux ne se réjouit pas de la réussite des autres.
 ar:emotions:qanaa | قَنَاعَةٌ | contentement (de peu) | n | C1 | qanāʿa | - | الْقَنَاعَةُ كَنْزٌ لَا يَفْنَى. | Le contentement est un trésor qui ne s'épuise pas.
 ar:emotions:khamil | خَامِلٌ | apathique, indolent ; inerte (gaz, substance) | adj | C1 | khāmil | خَامِلَةٌ · خَامِلُونَ | ذٰلِكَ الشَّابُّ خَامِلٌ لَا يُحِبُّ الْعَمَلَ. | Ce jeune homme est indolent et n'aime pas travailler.
-ar:emotions:ihtiqar | اِحْتِقَارٌ | mépris | n | C1 | iḥtiqār | - | نَظَرَ إِلَيْهِ بِاِحْتِقَارٍ. | Il l'a regardé avec mépris.
+ar:emotions:ihtiqar | اِحْتِقَارٌ | mépris | n | C1 | iḥtiqār | - | نَظَرَ إِلَيْهِ بِاحْتِقَارٍ. | Il l'a regardé avec mépris.
 ar:emotions:kabata | كَبَتَ | refouler, réprimer | v | C1 | kabata | يَكْبِتُ · كَبْتٌ | كَبَتَ غَضَبَهُ وَلَمْ يَتَكَلَّمْ. | Il a réprimé sa colère et n'a pas parlé.
 ar:emotions:mufji | مُفْجِعٌ | déchirant, tragique | adj | C1 | mufjiʿ | مُفْجِعَةٌ · مُفْجِعُونَ | وَقَعَ حَادِثٌ مُفْجِعٌ عَلَى الطَّرِيقِ السَّرِيعِ. | Un accident tragique est survenu sur l'autoroute.
 ar:emotions:muana | مُعَانَاةٌ | souffrance, calvaire | n | C1 | muʿānāh | - | عَاشَ الْمَرِيضُ سَنَوَاتٍ مِنَ الْمُعَانَاةِ. | Le malade a vécu des années de souffrance.
@@ -274,7 +274,7 @@ ar:emotions:mutalahhif | مُتَلَهِّفٌ | impatient, avide de | adj | C1
 ar:emotions:mustafazz | مُسْتَفَزٌّ | exaspéré, provoqué | adj | C1 | mustafazz | مُسْتَفَزَّةٌ · مُسْتَفَزُّونَ | كَانَ مُسْتَفَزًّا مِنْ كَلَامِ خَصْمِهِ. | Il était exaspéré par les propos de son adversaire.
 ar:emotions:mafju | مَفْجُوعٌ | éperdu de douleur, bouleversé | adj | C1 | mafjūʿ | مَفْجُوعَةٌ · مَفْجُوعُونَ | بَكَتِ الْأُمُّ الْمَفْجُوعَةُ عَلَى وَلَدِهَا. | La mère bouleversée a pleuré son fils.
 ar:emotions:sakina | سَكِينَةٌ | sérénité, quiétude | n | C1 | sakīna | - | تَسُودُ السَّكِينَةُ الْقَرْيَةَ بَعْدَ الْمَغْرِبِ. | La quiétude règne sur le village après le coucher du soleil.
-ar:emotions:baka-bi-hurqa | بَكَى بِحُرْقَةٍ | pleurer à chaudes larmes | expr | C1 | bakā bi-ḥurqa | - | بَكَتِ الْأُمُّ بِحُرْقَةٍ عَلَى اِبْنِهَا. | La mère a pleuré son fils à chaudes larmes.
+ar:emotions:baka-bi-hurqa | بَكَى بِحُرْقَةٍ | pleurer à chaudes larmes | expr | C1 | bakā bi-ḥurqa | - | بَكَتِ الْأُمُّ بِحُرْقَةٍ عَلَى ابْنِهَا. | La mère a pleuré son fils à chaudes larmes.
 ar:emotions:qanita | قَنِطَ | désespérer | v | C1 | qaniṭa | يَقْنَطُ · قُنُوطٌ | لَا تَقْنَطْ مِنْ رَحْمَةِ اللّٰهِ. | Ne désespère pas de la miséricorde de Dieu.
 ar:emotions:hasra | حَسْرَةٌ | regret amer, chagrin | n | C1 | ḥasra | حَسَرَاتٌ | تَنَهَّدَ الْعَجُوزُ بِحَسْرَةٍ عَلَى مَاضِيهِ. | Le vieillard a soupiré avec un regret amer sur son passé.
 ar:emotions:ghussa | غُصَّةٌ | nœud dans la gorge, chagrin | n | C1 | ghuṣṣa | غُصَصٌ | شَعَرْتُ بِغُصَّةٍ فِي حَلْقِي عِنْدَ الْوَدَاعِ. | J'ai senti un nœud dans la gorge lors des adieux.
@@ -299,7 +299,7 @@ ar:emotions:ratha | رَثَى | pleurer (un mort), faire son éloge funèbre | 
 ar:emotions:mashdud-al-asab | مَشْدُودُ الْأَعْصَابِ | à cran, tendu | adj | C1 | mashdūd al-aʿṣāb | مَشْدُودَةُ الْأَعْصَابِ | كَانَ مَشْدُودَ الْأَعْصَابِ قَبْلَ إِعْلَانِ النَّتِيجَةِ. | Il était à cran avant l'annonce du résultat.
 ar:emotions:hanaq | حَنَقٌ | fureur, rage | n | C1 | ḥanaq | - | صَرَخَ الرَّجُلُ فِي حَنَقٍ شَدِيدٍ. | L'homme a crié dans une grande fureur.
 ar:emotions:tanib-ad-damir | تَأْنِيبُ الضَّمِيرِ | remords | n | C1 | taʾnīb aḍ-ḍamīr | - | شَعَرَ بِتَأْنِيبِ الضَّمِيرِ بَعْدَ الْكَذِبِ. | Il a eu des remords après avoir menti.
-ar:emotions:intisha | اِنْتِشَاءٌ | euphorie | n | C1 | intishāʾ | - | عَاشَ اللَّاعِبُونَ حَالَةَ اِنْتِشَاءٍ بَعْدَ الْفَوْزِ. | Les joueurs ont vécu une euphorie après la victoire.
+ar:emotions:intisha | اِنْتِشَاءٌ | euphorie | n | C1 | intishāʾ | - | عَاشَ اللَّاعِبُونَ حَالَةَ انْتِشَاءٍ بَعْدَ الْفَوْزِ. | Les joueurs ont vécu une euphorie après la victoire.
 ar:emotions:afragha-ghadabah | أَفْرَغَ غَضَبَهُ | se défouler, exprimer sa colère | expr | C1 | afragha ghaḍabah | - | أَفْرَغَ الشَّابُّ غَضَبَهُ فِي الرِّيَاضَةِ. | Le jeune homme s'est défoulé en faisant du sport.
 ar:emotions:hulw-murr | حُلْوٌ مُرٌّ | doux-amer | adj | C1 | ḥulw murr | حُلْوَةٌ مُرَّةٌ | كَانَ الْوَدَاعُ حُلْوًا مُرًّا. | Les adieux étaient doux-amers.
 ar:emotions:shaji | شَجِيٌّ | poignant, mélancolique | adj | C1 | shajī | شَجِيَّةٌ · شَجِيُّونَ | غَنَّى بِصَوْتٍ شَجِيٍّ عَنِ الْوَطَنِ. | Il a chanté la patrie d'une voix poignante.
@@ -314,7 +314,7 @@ ar:emotions:khanaqathu-al-abra | خَنَقَتْهُ الْعَبْرَةُ | a
 ar:emotions:hara-fi-amrih | حَارَ فِي أَمْرِهِ | se tourmenter, hésiter longuement | expr | C1 | ḥāra fī amrih | - | حَارَ الشَّابُّ فِي أَمْرِهِ بَيْنَ الْعَمَلِ وَالدِّرَاسَةِ. | Le jeune homme a longuement hésité entre le travail et les études.
 ar:emotions:baddada-al-awham | بَدَّدَ الْأَوْهَامَ | désillusionner, dissiper les illusions | expr | C1 | baddada al-awhām | - | بَدَّدَتِ التَّجْرِبَةُ أَوْهَامَ الشَّابِّ. | L'expérience a dissipé les illusions du jeune homme.
 ar:emotions:madin-bi-l-fadl | مَدِينٌ بِالْفَضْلِ | redevable | adj | C1 | madīn bi-l-faḍl | مَدِينَةٌ بِالْفَضْلِ | أَنَا مَدِينٌ لِأُسْتَاذِي بِالْفَضْلِ. | Je suis redevable à mon professeur.
-ar:emotions:ibtisama-sakhira | اِبْتِسَامَةٌ سَاخِرَةٌ | sourire moqueur, sourire narquois | n | C1 | ibtisāma sākhira | اِبْتِسَامَاتٌ سَاخِرَةٌ | رَدَّ عَلَيْنَا بِاِبْتِسَامَةٍ سَاخِرَةٍ. | Il nous a répondu par un sourire moqueur.
+ar:emotions:ibtisama-sakhira | اِبْتِسَامَةٌ سَاخِرَةٌ | sourire moqueur, sourire narquois | n | C1 | ibtisāma sākhira | اِبْتِسَامَاتٌ سَاخِرَةٌ | رَدَّ عَلَيْنَا بِابْتِسَامَةٍ سَاخِرَةٍ. | Il nous a répondu par un sourire moqueur.
 ar:emotions:mashur | مَسْحُورٌ | captivé, envoûté | adj | C1 | masḥūr | مَسْحُورَةٌ · مَسْحُورُونَ | اِسْتَمَعَ الْأَطْفَالُ إِلَى الْقِصَّةِ مَسْحُورِينَ. | Les enfants ont écouté l'histoire, captivés.
 ar:emotions:ghayz | غَيْظٌ | dépit, rage contenue | n | C1 | ghayẓ | - | كَتَمَ غَيْظَهُ وَسَكَتَ. | Il a contenu son dépit et s'est tu.
 ar:emotions:hiyaj | هِيَاجٌ | frénésie, agitation violente | n | C1 | hiyāj | - | دَخَلَ الْجُمْهُورُ فِي هِيَاجٍ بَعْدَ الْهَدَفِ. | Le public s'est mis en frénésie après le but.
@@ -333,7 +333,7 @@ ar:emotions:qillat-al-hila | قِلَّةُ الْحِيلَةِ | impuissance, 
 ar:emotions:radd-fil-mubalagh-fih | رَدُّ فِعْلٍ مُبَالَغٌ فِيهِ | réaction excessive | n | C1 | radd fiʿl mubālagh fīh | - | كَانَ رَدُّ فِعْلِكَ مُبَالَغًا فِيهِ. | Ta réaction était excessive.
 ar:emotions:junna-jununuh | جُنَّ جُنُونُهُ | devenir fou furieux | expr | C1 | junna junūnuh | - | جُنَّ جُنُونُ الْمُدِيرِ حِينَ رَأَى الْخَسَارَةَ. | Le directeur est devenu fou furieux en voyant la perte.
 ar:emotions:fujia | فُوجِئَ | être pris au dépourvu, être interloqué | v | C1 | fūjiʾa | يُفَاجَأُ · مُفَاجَأَةٌ | فُوجِئَ الْجَمِيعُ بِالْخَبَرِ. | Tout le monde a été interloqué par la nouvelle.
-ar:emotions:iftitan | اِفْتِتَانٌ | enchantement, fascination | n | C1 | iftitān | - | نَظَرَ إِلَى الْبَحْرِ بِاِفْتِتَانٍ. | Il a regardé la mer avec enchantement.
+ar:emotions:iftitan | اِفْتِتَانٌ | enchantement, fascination | n | C1 | iftitān | - | نَظَرَ إِلَى الْبَحْرِ بِافْتِتَانٍ. | Il a regardé la mer avec enchantement.
 ar:emotions:mustaghriq-fi | مُسْتَغْرِقٌ فِي | absorbé par, plongé dans | adj | C1 | mustaghriq fī | مُسْتَغْرِقَةٌ فِي · مُسْتَغْرِقُونَ فِي | كَانَ مُسْتَغْرِقًا فِي الْقِرَاءَةِ. | Il était absorbé par la lecture.
 ar:emotions:ahsana-az-zann | أَحْسَنَ الظَّنَّ | avoir bonne opinion (de quelqu'un), penser du bien | expr | C1 | aḥsana aẓ-ẓann | - | أَحْسَنَ الطَّالِبُ الظَّنَّ بِأُسْتَاذِهِ. | L'élève avait bonne opinion de son professeur.
 ar:emotions:hadith-min-al-qalb | حَدِيثٌ مِنَ الْقَلْبِ | conversation à cœur ouvert | n | C1 | ḥadīth min al-qalb | - | أَجْرَيْتُ حَدِيثًا مِنَ الْقَلْبِ مَعَ صَدِيقِي. | J'ai eu une conversation à cœur ouvert avec mon ami.

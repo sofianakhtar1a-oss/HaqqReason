@@ -94,7 +94,7 @@ ar:coran:junah | جُنَاحٌ | faute, blâme (« il n'y a pas de mal à… »
 ar:coran:makara | مَكَرَ | comploter, user de ruse | v | B2 | makara | يَمْكُرُ · مَكْرٌ | وَقَدْ مَكَرَ الَّذِينَ مِنْ قَبْلِهِمْ. | Ceux d'avant eux ont déjà comploté (Coran 13:42).
 ar:coran:gharra | غَرَّ | tromper, leurrer | v | B2 | gharra | يَغُرُّ · غُرُورٌ | فَلَا تَغُرَّنَّكُمُ الْحَيَاةُ الدُّنْيَا. | Que la vie d'ici-bas ne vous trompe donc pas (Coran 35:5) !
 ar:coran:bagha | بَغَى | vouloir, rechercher ; se rebeller | v | B2 | baghā | يَبْغِي · بَغْيٌ | لَا يَبْغُونَ عَنْهَا حِوَلًا. | Ils ne souhaiteront pas en changer (Coran 18:108).
-ar:frequence:furqan | فُرْقَانٌ | critère de discernement | n | C1 | furqān | - | الْفُرْقَانُ اِسْمٌ مِنْ أَسْمَاءِ الْقُرْآنِ. | Al-Furqān est l'un des noms du Coran.
+ar:frequence:furqan | فُرْقَانٌ | critère de discernement | n | C1 | furqān | - | الْفُرْقَانُ اسْمٌ مِنْ أَسْمَاءِ الْقُرْآنِ. | Al-Furqān est l'un des noms du Coran.
 ar:frequence:kayd | كَيْدٌ | ruse, machination | n | C1 | kayd | كُيُودٌ | كَيْدُ الشَّيْطَانِ ضَعِيفٌ. | La ruse de Satan est faible.
 ar:frequence:malakut | مَلَكُوتٌ | royaume (céleste) | n | C1 | malakūt | - | تَأَمَّلَ فِي مَلَكُوتِ السَّمَاوَاتِ وَالْأَرْضِ. | Il a médité sur le royaume des cieux et de la terre.
 ar:frequence:nadhir | نَذِيرٌ | avertisseur | n | C1 | nadhīr | نُذُرٌ | كَانَ النَّبِيُّ بَشِيرًا وَنَذِيرًا. | Le Prophète était un annonciateur de bonne nouvelle et un avertisseur.

@@ -110,7 +110,7 @@ ar:frequence:salbi | سَلْبِيٌّ | négatif | adj | A2 | salbī | سَل�
 ar:frequence:amali | عَمَلِيٌّ | pratique ; pragmatique | adj | A2 | ʿamalī | عَمَلِيَّةٌ · عَمَلِيُّونَ | أُحِبُّ الْحُلُولَ الْعَمَلِيَّةَ لِلْمَشَاكِلِ. | J'aime les solutions pratiques aux problèmes.
 ar:frequence:waqii | وَاقِعِيٌّ | réaliste | adj | A2 | wāqiʿī | وَاقِعِيَّةٌ · وَاقِعِيُّونَ | كَانَ الْمُدِيرُ وَاقِعِيًّا فِي خُطَّتِهِ. | Le directeur a été réaliste dans son plan.
 ar:frequence:mutawaqqa | مُتَوَقَّعٌ | attendu, prévu | adj | A2 | mutawaqqaʿ | مُتَوَقَّعَةٌ | كَانَتِ النَّتِيجَةُ مُتَوَقَّعَةً مِنْ قَبْلُ. | Le résultat était attendu d'avance.
-ar:frequence:mutabadal | مُتَبَادَلٌ | réciproque | adj | A2 | mutabādal | مُتَبَادَلَةٌ | بَيْنَ الْبَلَدَيْنِ اِحْتِرَامٌ مُتَبَادَلٌ. | Il y a un respect réciproque entre les deux pays.
+ar:frequence:mutabadal | مُتَبَادَلٌ | réciproque | adj | A2 | mutabādal | مُتَبَادَلَةٌ | بَيْنَ الْبَلَدَيْنِ احْتِرَامٌ مُتَبَادَلٌ. | Il y a un respect réciproque entre les deux pays.
 ar:frequence:mutanawwi | مُتَنَوِّعٌ | varié | adj | A2 | mutanawwiʿ | مُتَنَوِّعَةٌ | يَبِيعُ السُّوقُ بَضَائِعَ مُتَنَوِّعَةً. | Le marché vend des marchandises variées.
 ar:frequence:mutazayid | مُتَزَايِدٌ | croissant | adj | A2 | mutazāyid | مُتَزَايِدَةٌ | يَشْعُرُ النَّاسُ بِقَلَقٍ مُتَزَايِدٍ مِنَ الْغَلَاءِ. | Les gens ressentent une inquiétude croissante face à la cherté.
 ar:frequence:muttasil | مُتَّصِلٌ | relié, continu | adj | A2 | muttaṣil | مُتَّصِلَةٌ | هٰذَا الطَّرِيقُ مُتَّصِلٌ بِالْمَدِينَةِ الْكَبِيرَةِ. | Cette route est reliée à la grande ville.
@@ -179,7 +179,7 @@ ar:frequence:jahiz | جَاهِزٌ | prêt | adj | B1 | jāhiz | جَاهِزَ
 ar:frequence:mutah | مُتَاحٌ | disponible | adj | B1 | mutāḥ | مُتَاحَةٌ | الْكِتَابُ مُتَاحٌ لِلْجَمِيعِ عَلَى الشَّبَكَةِ. | Le livre est disponible pour tous sur le réseau.
 ar:frequence:mahdud | مَحْدُودٌ | limité | adj | B1 | maḥdūd | مَحْدُودَةٌ | الْوَقْتُ مَحْدُودٌ وَالْعَمَلُ كَثِيرٌ. | Le temps est limité et le travail est abondant.
 ar:frequence:mutlaq | مُطْلَقٌ | absolu | adj | B1 | muṭlaq | مُطْلَقَةٌ | لَا أَحَدَ يَمْلِكُ الْحَقِيقَةَ الْمُطْلَقَةَ. | Personne ne détient la vérité absolue.
-ar:frequence:kulliyy-total | كُلِّيٌّ | total, global ; universel | adj | B1 | kullī | كُلِّيَّةٌ | هُنَاكَ اِنْقِطَاعٌ كُلِّيٌّ لِلْكَهْرَبَاءِ. | Il y a une coupure totale d'électricité.
+ar:frequence:kulliyy-total | كُلِّيٌّ | total, global ; universel | adj | B1 | kullī | كُلِّيَّةٌ | هُنَاكَ انْقِطَاعٌ كُلِّيٌّ لِلْكَهْرَبَاءِ. | Il y a une coupure totale d'électricité.
 ar:frequence:juziyy-partiel | جُزْئِيٌّ | partiel | adj | B1 | juzʾī | جُزْئِيَّةٌ | كَانَ الْحَلُّ جُزْئِيًّا. | La solution était partielle.
 ar:frequence:nisbiyy-relatif | نِسْبِيٌّ | relatif | adj | B1 | nisbī | نِسْبِيَّةٌ | الْجَمَالُ أَمْرٌ نِسْبِيٌّ. | La beauté est une chose relative.
 ar:frequence:mutad | مُعْتَادٌ | habituel | adj | B1 | muʿtād | مُعْتَادَةٌ | وَصَلَ الْقِطَارُ فِي مَوْعِدِهِ الْمُعْتَادِ. | Le train est arrivé à son heure habituelle.
@@ -202,7 +202,7 @@ ar:frequence:mubdi | مُبْدِعٌ | créatif | adj | B1 | mubdiʿ | مُبْ
 ar:frequence:fashil | فَاشِلٌ | raté, qui échoue | adj | B1 | fāshil | فَاشِلَةٌ · فَاشِلُونَ | كَانَ الْمَشْرُوعُ فَاشِلًا. | Le projet était un échec.
 ar:frequence:wasatiyy | وَسَطِيٌّ | modéré, médian ; centriste | adj | B1 | wasaṭī | وَسَطِيَّةٌ | الْإِسْلَامُ دِينٌ وَسَطِيٌّ. | L'islam est une religion du juste milieu.
 ar:frequence:ijbari | إِجْبَارِيٌّ | obligatoire | adj | B1 | ijbārī | إِجْبَارِيَّةٌ | التَّعْلِيمُ إِجْبَارِيٌّ لِلْأَطْفَالِ. | L'enseignement est obligatoire pour les enfants.
-ar:frequence:ikhtiyari | اِخْتِيَارِيٌّ | facultatif | adj | B1 | ikhtiyārī | اِخْتِيَارِيَّةٌ | الْحُضُورُ اِخْتِيَارِيٌّ فِي هٰذَا الدَّرْسِ. | La présence est facultative dans ce cours.
+ar:frequence:ikhtiyari | اِخْتِيَارِيٌّ | facultatif | adj | B1 | ikhtiyārī | اِخْتِيَارِيَّةٌ | الْحُضُورُ اخْتِيَارِيٌّ فِي هٰذَا الدَّرْسِ. | La présence est facultative dans ce cours.
 ar:frequence:tilqai | تِلْقَائِيٌّ | spontané, automatique | adj | B1 | tilqāʾī | تِلْقَائِيَّةٌ | كَانَ جَوَابُهُ تِلْقَائِيًّا وَصَادِقًا. | Sa réponse a été spontanée et sincère.
 ar:frequence:yadawi | يَدَوِيٌّ | manuel | adj | B1 | yadawī | يَدَوِيَّةٌ | تَبِيعُ الْمَرْأَةُ أَعْمَالًا يَدَوِيَّةً فِي السُّوقِ. | La femme vend des travaux manuels au marché.
 ar:frequence:wirathi | وِرَاثِيٌّ | héréditaire, génétique | adj | B1 | wirāthī | وِرَاثِيَّةٌ | هٰذَا الْمَرَضُ وِرَاثِيٌّ فِي الْأُسْرَةِ. | Cette maladie est héréditaire dans la famille.
@@ -255,7 +255,7 @@ ar:frequence:muntazim | مُنْتَظِمٌ | régulier | adj | B1 | muntaẓim
 ar:frequence:murtah | مُرْتَاحٌ | à l'aise, reposé | adj | B1 | murtāḥ | مُرْتَاحَةٌ · مُرْتَاحُونَ | أَنَا مُرْتَاحٌ فِي بَيْتِي الْجَدِيدِ. | Je suis à l'aise dans ma nouvelle maison.
 ar:frequence:ghaib | غَائِبٌ | absent | adj | B1 | ghāʾib | غَائِبَةٌ · غَائِبُونَ | كَانَ التِّلْمِيذُ غَائِبًا أَمْسِ. | L'élève était absent hier.
 ar:adjectifs:mumtali | مُمْتَلِئٌ | plein, rempli | adj | B1 | mumtaliʾ | مُمْتَلِئَةٌ | الْكُوبُ مُمْتَلِئٌ بِالْمَاءِ. | Le verre est plein d'eau.
-ar:adjectifs:ihtifali | اِحْتِفَالِيٌّ | festif, de fête | adj | B1 | iḥtifālī | اِحْتِفَالِيَّةٌ · اِحْتِفَالِيُّونَ | كَانَ الْجَوُّ اِحْتِفَالِيًّا فِي الْبَيْتِ. | L'ambiance était festive à la maison.
+ar:adjectifs:ihtifali | اِحْتِفَالِيٌّ | festif, de fête | adj | B1 | iḥtifālī | اِحْتِفَالِيَّةٌ · اِحْتِفَالِيُّونَ | كَانَ الْجَوُّ احْتِفَالِيًّا فِي الْبَيْتِ. | L'ambiance était festive à la maison.
 ar:adjectifs:wasim | وَسِيمٌ | beau (de visage) | adj | B1 | wasīm | وَسِيمَةٌ · وُسَمَاءُ | هُوَ شَابٌّ وَسِيمٌ وَمُهَذَّبٌ. | C'est un jeune homme beau et poli.
 ar:adjectifs:taliq-al-lisan | طَلِيقُ اللِّسَانِ | qui parle couramment, éloquent ; volubile, qui a la parole facile | adj | B1 | ṭalīq al-lisān | - | هُوَ طَلِيقُ اللِّسَانِ فِي الْعَرَبِيَّةِ. | Il parle couramment l'arabe.
 ar:adjectifs:kahl | كَهْلٌ | d'âge mûr, quadragénaire ou plus | adj | B1 | kahl | كَهْلَةٌ · كُهُولٌ | جَلَسَ رَجُلٌ كَهْلٌ عَلَى الْمَقْعَدِ. | Un homme d'âge mûr s'est assis sur le banc.
@@ -272,7 +272,7 @@ ar:adjectifs:asir | آسِرٌ | fascinant, captivant | adj | B1 | āsir | آس�
 ar:adjectifs:adim-al-faida | عَدِيمُ الْفَائِدَةِ | inutile, sans utilité | adj | B1 | ʿadīm al-fāʾida | - | هٰذَا الْجِهَازُ الْقَدِيمُ عَدِيمُ الْفَائِدَةِ. | Ce vieil appareil est inutile.
 ar:adjectifs:ghayr-maluf | غَيْرُ مَأْلُوفٍ | inhabituel, inaccoutumé | adj | B1 | ghayr maʾlūf | - | سَمِعْنَا صَوْتًا غَيْرَ مَأْلُوفٍ فِي اللَّيْلِ. | Nous avons entendu un bruit inhabituel dans la nuit.
 ar:adjectifs:baid-al-ihtimal | بَعِيدُ الِاحْتِمَالِ | peu probable, improbable | adj | B1 | baʿīd al-iḥtimāl | - | نَجَاحُ هٰذَا الْمَشْرُوعِ بَعِيدُ الِاحْتِمَالِ. | La réussite de ce projet est peu probable.
-ar:adjectifs:ihtiyati | اِحْتِيَاطِيٌّ | de réserve, de rechange | adj | B1 | iḥtiyāṭī | اِحْتِيَاطِيَّةٌ | أَحْتَفِظُ بِمِفْتَاحٍ اِحْتِيَاطِيٍّ فِي الْخِزَانَةِ. | Je garde une clé de rechange dans l'armoire.
+ar:adjectifs:ihtiyati | اِحْتِيَاطِيٌّ | de réserve, de rechange | adj | B1 | iḥtiyāṭī | اِحْتِيَاطِيَّةٌ | أَحْتَفِظُ بِمِفْتَاحٍ احْتِيَاطِيٍّ فِي الْخِزَانَةِ. | Je garde une clé de rechange dans l'armoire.
 ar:adjectifs:imlaq | عِمْلَاقٌ | géant, gigantesque ; colosse | adj | B1 | ʿimlāq | عِمْلَاقَةٌ · عَمَالِقَةٌ | رَأَيْنَا حُوتًا عِمْلَاقًا فِي الْبَحْرِ. | Nous avons vu une baleine géante dans la mer.
 ar:adjectifs:lazij | لَزِجٌ | visqueux, collant | adj | B1 | lazij | لَزِجَةٌ · لَزِجُونَ | الْعَسَلُ لَزِجٌ وَيَلْتَصِقُ بِالْأَصَابِعِ. | Le miel est collant et adhère aux doigts.
 ar:adjectifs:talif | تَالِفٌ | endommagé, abîmé | adj | B1 | tālif | تَالِفَةٌ · تَالِفُونَ | وَصَلَ الطَّرْدُ تَالِفًا. | Le colis est arrivé abîmé.
@@ -291,7 +291,7 @@ ar:adjectifs:ghayr-mubashir | غَيْرُ مُبَاشِرٍ | indirect | adj |
 ar:adjectifs:sihri | سِحْرِيٌّ | magique | adj | B1 | siḥrī | سِحْرِيَّةٌ | لِلسَّاحِرِ عَصًا سِحْرِيَّةٌ. | Le magicien a une baguette magique.
 ar:adjectifs:musi | مُسِيءٌ | offensant, injurieux | adj | B1 | musīʾ | مُسِيئَةٌ · مُسِيئُونَ | كَانَتْ كَلِمَاتُهُ مُسِيئَةً لِلْجَمِيعِ. | Ses paroles étaient offensantes pour tous.
 ar:adjectifs:bidai | بِدَائِيٌّ | primitif, rudimentaire | adj | B1 | bidāʾī | بِدَائِيَّةٌ | صَنَعَ الْإِنْسَانُ الْقَدِيمُ أَدَوَاتٍ بِدَائِيَّةً. | L'homme ancien a fabriqué des outils primitifs.
-ar:adjectifs:sakhif | سَخِيفٌ | ridicule, absurde | adj | B1 | sakhīf | سَخِيفَةٌ · سُخَفَاءُ | كَانَ اِقْتِرَاحُهُ سَخِيفًا فَلَمْ يَقْبَلْهُ أَحَدٌ. | Sa proposition était ridicule et personne ne l'a acceptée.
+ar:adjectifs:sakhif | سَخِيفٌ | ridicule, absurde | adj | B1 | sakhīf | سَخِيفَةٌ · سُخَفَاءُ | كَانَ اقْتِرَاحُهُ سَخِيفًا فَلَمْ يَقْبَلْهُ أَحَدٌ. | Sa proposition était ridicule et personne ne l'a acceptée.
 ar:adjectifs:sadim | صَادِمٌ | choquant, bouleversant | adj | B1 | ṣādim | صَادِمَةٌ · صَادِمُونَ | كَانَ الْخَبَرُ صَادِمًا لِلْعَائِلَةِ. | La nouvelle était choquante pour la famille.
 ar:adjectifs:aliq | عَالِقٌ | coincé, bloqué | adj | B1 | ʿāliq | عَالِقَةٌ · عَالِقُونَ | بَقِيَتِ السَّيَّارَةُ عَالِقَةً فِي الطِّينِ. | La voiture est restée coincée dans la boue.
 ar:adjectifs:muhaddid | مُهَدِّدٌ | menaçant | adj | B1 | muhaddid | مُهَدِّدَةٌ · مُهَدِّدُونَ | كَانَ صَوْتُهُ مُهَدِّدًا. | Sa voix était menaçante.
@@ -343,7 +343,7 @@ ar:frequence:khalid | خَالِدٌ | éternel, immortel | adj | B2 | khālid |
 ar:frequence:khalis | خَالِصٌ | pur, sincère | adj | B2 | khāliṣ | خَالِصَةٌ · خَالِصُونَ | أَشْكُرُكَ شُكْرًا خَالِصًا مِنْ قَلْبِي. | Je te remercie sincèrement, du fond du cœur.
 ar:frequence:rasikh | رَاسِخٌ | solide, enraciné | adj | B2 | rāsikh | رَاسِخَةٌ · رَاسِخُونَ | عِنْدَهُ إِيمَانٌ رَاسِخٌ بِاللّٰهِ. | Il a une foi solide en Dieu.
 ar:frequence:raqin | رَاقٍ | élevé, raffiné | adj | B2 | rāqin | رَاقِيَةٌ · رَاقُونَ | يَعِيشُ النَّاسُ فِي مُجْتَمَعٍ رَاقٍ. | Les gens vivent dans une société raffinée.
-ar:frequence:rahib | رَهِيبٌ | terrible, redoutable | adj | B2 | rahīb | رَهِيبَةٌ · رَهِيبُونَ | سَمِعْنَا صَوْتَ اِنْفِجَارٍ رَهِيبٍ. | Nous avons entendu le bruit d'une explosion terrible.
+ar:frequence:rahib | رَهِيبٌ | terrible, redoutable | adj | B2 | rahīb | رَهِيبَةٌ · رَهِيبُونَ | سَمِعْنَا صَوْتَ انْفِجَارٍ رَهِيبٍ. | Nous avons entendu le bruit d'une explosion terrible.
 ar:frequence:samin | سَامٍ | élevé, sublime | adj | B2 | sāmin | سَامِيَةٌ · سَامُونَ | يَسْعَى إِلَى هَدَفٍ سَامٍ. | Il poursuit un but sublime.
 ar:frequence:sawiyy | سَوِيٌّ | droit, équilibré, normal | adj | B2 | sawī | سَوِيَّةٌ · أَسْوِيَاءُ | يَنْمُو الطِّفْلُ نُمُوًّا سَوِيًّا. | L'enfant grandit normalement.
 ar:frequence:shaqq | شَاقٌّ | pénible | adj | B2 | shāqq | شَاقَّةٌ · شَاقُّونَ | كَانَ السَّفَرُ طَوِيلًا وَشَاقًّا. | Le voyage était long et pénible.
@@ -391,17 +391,17 @@ ar:adjectifs:aksi | عَكْسِيٌّ | inverse, contraire | adj | B2 | ʿaksī
 ar:adjectifs:janibi | جَانِبِيٌّ | latéral, de côté | adj | B2 | jānibī | جَانِبِيَّةٌ | دَخَلْتُ مِنَ الْبَابِ الْجَانِبِيِّ. | Je suis entré par la porte latérale.
 ar:adjectifs:ghayr-muktamil | غَيْرُ مُكْتَمِلٍ | inachevé, incomplet | adj | B2 | ghayr muktamil | - | لَا يَزَالُ الْبِنَاءُ غَيْرَ مُكْتَمِلٍ. | Le bâtiment n'est toujours pas achevé.
 ar:adjectifs:thanawi | ثَانَوِيٌّ | secondaire | adj | B2 | thānawī | ثَانَوِيَّةٌ | هٰذَا عَامِلٌ ثَانَوِيٌّ فِي الْمَسْأَلَةِ. | C'est un facteur secondaire dans cette question.
-ar:adjectifs:istithnai | اِسْتِثْنَائِيٌّ | exceptionnel | adj | B2 | istithnāʾī | اِسْتِثْنَائِيَّةٌ | حَقَّقَ الطَّالِبُ نَتِيجَةً اِسْتِثْنَائِيَّةً. | L'étudiant a obtenu un résultat exceptionnel.
+ar:adjectifs:istithnai | اِسْتِثْنَائِيٌّ | exceptionnel | adj | B2 | istithnāʾī | اِسْتِثْنَائِيَّةٌ | حَقَّقَ الطَّالِبُ نَتِيجَةً اسْتِثْنَائِيَّةً. | L'étudiant a obtenu un résultat exceptionnel.
 ar:adjectifs:khariq-lil-ada | خَارِقٌ لِلْعَادَةِ | extraordinaire, hors du commun | adj | B2 | khāriq lil-ʿāda | - | لِهٰذَا الْوَلَدِ ذَكَاءٌ خَارِقٌ لِلْعَادَةِ. | Ce garçon a une intelligence hors du commun.
 ar:adjectifs:hatmi | حَتْمِيٌّ | inévitable, fatal | adj | B2 | ḥatmī | حَتْمِيَّةٌ | أَصْبَحَ الْخِلَافُ بَيْنَهُمَا حَتْمِيًّا. | Le conflit entre eux est devenu inévitable.
 ar:adjectifs:natin | نَتِنٌ | puant, fétide | adj | B2 | natin | نَتِنَةٌ | خَرَجَتْ مِنَ الْقُمَامَةِ رَائِحَةٌ نَتِنَةٌ. | Une odeur fétide sortait des ordures.
 ar:adjectifs:dhu-dalala | ذُو دَلَالَةٍ | significatif, révélateur | adj | B2 | dhū dalāla | - | هٰذَا الرَّقْمُ ذُو دَلَالَةٍ كَبِيرَةٍ. | Ce chiffre est très significatif.
 ar:adjectifs:mutawasil | مُتَوَاصِلٌ | continuel, ininterrompu | adj | B2 | mutawāṣil | مُتَوَاصِلَةٌ | أَمْطَرَتِ السَّمَاءُ مَطَرًا مُتَوَاصِلًا. | La pluie est tombée sans arrêt.
-ar:adjectifs:habit | هَابِطٌ | descendant, en baisse | adj | B2 | hābiṭ | هَابِطَةٌ | تَسِيرُ الْأَسْعَارُ فِي اِتِّجَاهٍ هَابِطٍ. | Les prix sont orientés à la baisse.
-ar:adjectifs:said-2 | صَاعِدٌ | ascendant, montant | adj | B2 | ṣāʿid | صَاعِدَةٌ | يَسِيرُ الِاقْتِصَادُ فِي اِتِّجَاهٍ صَاعِدٍ. | L'économie suit une pente ascendante.
+ar:adjectifs:habit | هَابِطٌ | descendant, en baisse | adj | B2 | hābiṭ | هَابِطَةٌ | تَسِيرُ الْأَسْعَارُ فِي اتِّجَاهٍ هَابِطٍ. | Les prix sont orientés à la baisse.
+ar:adjectifs:said-2 | صَاعِدٌ | ascendant, montant | adj | B2 | ṣāʿid | صَاعِدَةٌ | يَسِيرُ الِاقْتِصَادُ فِي اتِّجَاهٍ صَاعِدٍ. | L'économie suit une pente ascendante.
 ar:adjectifs:muwat | مُوَاتٍ | favorable, propice | adj | B2 | muwāt | مُوَاتِيَةٌ | كَانَ الطَّقْسُ مُوَاتِيًا لِلرِّحْلَةِ. | Le temps était propice à l'excursion.
 ar:adjectifs:lawlabi | لَوْلَبِيٌّ | en spirale, hélicoïdal | adj | B2 | lawlabī | لَوْلَبِيَّةٌ | صَعِدْنَا سُلَّمًا لَوْلَبِيًّا إِلَى الْمَنَارَةِ. | Nous avons monté un escalier en colimaçon jusqu'au minaret.
-ar:adjectifs:istiratiji | اِسْتِرَاتِيجِيٌّ | stratégique | adj | B2 | istirātījī | اِسْتِرَاتِيجِيَّةٌ | تَقَعُ الْمَدِينَةُ فِي مَوْقِعٍ اِسْتِرَاتِيجِيٍّ. | La ville est située à un emplacement stratégique.
+ar:adjectifs:istiratiji | إِسْتِرَاتِيجِيٌّ | stratégique | adj | B2 | istirātījī | إِسْتِرَاتِيجِيَّةٌ | تَقَعُ الْمَدِينَةُ فِي مَوْقِعٍ إِسْتِرَاتِيجِيٍّ. | La ville est située à un emplacement stratégique.
 ar:adjectifs:manhaji | مَنْهَجِيٌّ | méthodique, systématique ; méthodologique | adj | B2 | manhajī | مَنْهَجِيَّةٌ | يَعْمَلُ الْبَاحِثُ بِطَرِيقَةٍ مَنْهَجِيَّةٍ. | Le chercheur travaille de façon méthodique.
 ar:adjectifs:ghayr-masbuq | غَيْرُ مَسْبُوقٍ | sans précédent, inouï | adj | B2 | ghayr masbūq | - | حَقَّقَ الْفَرِيقُ نَجَاحًا غَيْرَ مَسْبُوقٍ. | L'équipe a connu un succès sans précédent.
 ar:adjectifs:ghayr-dhi-sila | غَيْرُ ذِي صِلَةٍ | sans rapport, hors de propos | adj | B2 | ghayr dhī ṣila | - | سُؤَالُهُ غَيْرُ ذِي صِلَةٍ بِالْمَوْضُوعِ. | Sa question n'a aucun rapport avec le sujet.
@@ -421,7 +421,7 @@ ar:adjectifs:mudhill | مُذِلٌّ | humiliant, avilissant | adj | B2 | mudhi
 ar:adjectifs:ghayr-amali | غَيْرُ عَمَلِيٍّ | peu pratique | adj | B2 | ghayr ʿamalī | - | هٰذَا الْحَلُّ غَيْرُ عَمَلِيٍّ. | Cette solution n'est pas pratique.
 ar:adjectifs:ghayr-waqii | غَيْرُ وَاقِعِيٍّ | irréaliste | adj | B2 | ghayr wāqiʿī | - | كَانَ وَعْدُهُ غَيْرَ وَاقِعِيٍّ. | Sa promesse n'était pas réaliste.
 ar:adjectifs:qalil-al-khibra | قَلِيلُ الْخِبْرَةِ | inexpérimenté | adj | B2 | qalīl al-khibra | - | الْمُوَظَّفُ الْجَدِيدُ قَلِيلُ الْخِبْرَةِ. | Le nouvel employé a peu d'expérience.
-ar:adjectifs:ibtikari | اِبْتِكَارِيٌّ | innovant, novateur | adj | B2 | ibtikārī | اِبْتِكَارِيَّةٌ | قَدَّمَ الْمُهَنْدِسُ حَلًّا اِبْتِكَارِيًّا. | L'ingénieur a proposé une solution innovante.
+ar:adjectifs:ibtikari | اِبْتِكَارِيٌّ | innovant, novateur | adj | B2 | ibtikārī | اِبْتِكَارِيَّةٌ | قَدَّمَ الْمُهَنْدِسُ حَلًّا ابْتِكَارِيًّا. | L'ingénieur a proposé une solution innovante.
 ar:adjectifs:la-yanfasil | لَا يَنْفَصِلُ | inséparable | adj | B2 | lā yanfaṣil | - | هٰذَا الْكَلْبُ رَفِيقٌ لَا يَنْفَصِلُ عَنْ صَاحِبِهِ. | Ce chien est un compagnon inséparable de son maître.
 ar:adjectifs:mulhim | مُلْهِمٌ | inspirant | adj | B2 | mulhim | مُلْهِمَةٌ | كَانَتْ كَلِمَةُ الْمُعَلِّمِ مُلْهِمَةً. | Le discours de l'enseignant était inspirant.
 ar:adjectifs:la-yuqawam | لَا يُقَاوَمُ | irrésistible | adj | B2 | lā yuqāwam | - | لِلْحَلْوَى رَائِحَةٌ لَا تُقَاوَمُ. | Les friandises ont une odeur irrésistible.
@@ -456,7 +456,7 @@ ar:adjectifs:mustahaqq | مُسْتَحَقٌّ | mérité, dû | adj | B2 | mus
 ar:adjectifs:qasir-al-amad | قَصِيرُ الْأَمَدِ | de courte durée, éphémère | adj | B2 | qaṣīr al-amad | - | كَانَتْ فَرْحَتُهُ قَصِيرَةَ الْأَمَدِ. | Sa joie a été de courte durée.
 ar:adjectifs:wasi-an-nitaq | وَاسِعُ النِّطَاقِ | à grande échelle | adj | B2 | wāsiʿ an-niṭāq | - | بَدَأَتِ الدَّوْلَةُ حَمْلَةً وَاسِعَةَ النِّطَاقِ. | L'État a lancé une campagne de grande ampleur.
 ar:adjectifs:mahdud-an-nitaq | مَحْدُودُ النِّطَاقِ | à petite échelle, limité | adj | B2 | maḥdūd an-niṭāq | - | هُوَ مَشْرُوعٌ مَحْدُودُ النِّطَاقِ. | C'est un projet à petite échelle.
-ar:adjectifs:dhu-ittijahayn | ذُو اِتِّجَاهَيْنِ | à double sens | adj | B2 | dhū ittijāhayn | - | هٰذَا شَارِعٌ ذُو اِتِّجَاهَيْنِ. | C'est une rue à double sens.
+ar:adjectifs:dhu-ittijahayn | ذُو اتِّجَاهَيْنِ | à double sens | adj | B2 | dhū ittijāhayn | - | هٰذَا شَارِعٌ ذُو اتِّجَاهَيْنِ. | C'est une rue à double sens.
 ar:adjectifs:mulimm | مُلِمٌّ | au fait de, versé dans | adj | B2 | mulimm | مُلِمَّةٌ · مُلِمُّونَ | هُوَ مُلِمٌّ بِقَوَاعِدِ اللُّغَةِ. | Il connaît bien les règles de la langue.
 ar:adjectifs:wathiq-as-sila | وَثِيقُ الصِّلَةِ | étroitement lié, très proche | adj | B2 | wathīq aṣ-ṣila | - | هٰذَا الْمَوْضُوعُ وَثِيقُ الصِّلَةِ بِدِرَاسَتِنَا. | Ce sujet est étroitement lié à notre étude.
 ar:adjectifs:mukhtalaq | مُخْتَلَقٌ | inventé, fabriqué | adj | B2 | mukhtalaq | مُخْتَلَقَةٌ | كَانَتِ الْقِصَّةُ مُخْتَلَقَةً. | L'histoire était inventée.
@@ -571,7 +571,7 @@ ar:adjectifs:adim-ar-raiha | عَدِيمُ الرَّائِحَةِ | inodore |
 ar:adjectifs:mutazamin | مُتَزَامِنٌ | simultané ; synchrone | adj | C1 | mutazāmin | مُتَزَامِنَةٌ | هُنَاكَ تَرْجَمَةٌ مُتَزَامِنَةٌ لِلْخُطْبَةِ. | Il y a une traduction simultanée du discours.
 ar:adjectifs:tari | طَارِئٌ | imprévu, d'urgence | adj | C1 | ṭāriʾ | طَارِئَةٌ | حَدَثَ ظَرْفٌ طَارِئٌ فَأَلْغَيْتُ السَّفَرَ. | Un imprévu est survenu et j'ai annulé le voyage.
 ar:adjectifs:mihwari | مِحْوَرِيٌّ | central, déterminant ; axial | adj | C1 | miḥwarī | مِحْوَرِيَّةٌ | لَعِبَ الْمُدَرِّبُ دَوْرًا مِحْوَرِيًّا فِي الْفَوْزِ. | L'entraîneur a joué un rôle déterminant dans la victoire.
-ar:adjectifs:intiqai | اِنْتِقَائِيٌّ | sélectif | adj | C1 | intiqāʾī | اِنْتِقَائِيَّةٌ | تَتَّبِعُ الْمَدْرَسَةُ سِيَاسَةً اِنْتِقَائِيَّةً فِي الْقَبُولِ. | L'école suit une politique sélective pour les admissions.
+ar:adjectifs:intiqai | اِنْتِقَائِيٌّ | sélectif | adj | C1 | intiqāʾī | اِنْتِقَائِيَّةٌ | تَتَّبِعُ الْمَدْرَسَةُ سِيَاسَةً انْتِقَائِيَّةً فِي الْقَبُولِ. | L'école suit une politique sélective pour les admissions.
 ar:adjectifs:tahlili | تَحْلِيلِيٌّ | analytique | adj | C1 | taḥlīlī | تَحْلِيلِيَّةٌ | كَتَبَ الْبَاحِثُ دِرَاسَةً تَحْلِيلِيَّةً. | Le chercheur a écrit une étude analytique.
 ar:adjectifs:washik | وَشِيكٌ | imminent | adj | C1 | washīk | وَشِيكَةٌ | أَصْبَحَ الْخَطَرُ عَلَى الْمَدِينَةِ وَشِيكًا. | Le danger pour la ville est devenu imminent.
 ar:adjectifs:jadhri | جَذْرِيٌّ | radical, de fond | adj | C1 | jadhrī | جَذْرِيَّةٌ | نَحْتَاجُ إِلَى تَغْيِيرٍ جَذْرِيٍّ. | Nous avons besoin d'un changement radical.
@@ -694,7 +694,7 @@ ar:adjectifs:hail | هَائِلٌ | monumental, immense | adj | C1 | hāʾil | 
 ar:adjectifs:wahshi | وَحْشِيٌّ | monstrueux, sauvage, barbare ; sauvage (non domestiqué) | adj | C1 | waḥshī | وَحْشِيَّةٌ · وَحْشِيُّونَ | اِرْتَكَبُوا فِعْلًا وَحْشِيًّا. | Ils ont commis un acte monstrueux.
 ar:adjectifs:qadim-jiddan | قَدِيمٌ جِدًّا | très ancien, archaïque | adj | C1 | qadīm jiddan | قَدِيمَةٌ جِدًّا | هٰذِهِ الْكَلِمَةُ قَدِيمَةٌ جِدًّا. | Ce mot est très ancien.
 ar:adjectifs:mutaawwid | مُتَعَوِّدٌ | habitué, accoutumé | adj | C1 | mutaʿawwid | مُتَعَوِّدَةٌ · مُتَعَوِّدُونَ | أَنَا مُتَعَوِّدٌ عَلَى السَّهَرِ. | Je suis habitué à veiller tard.
-ar:adjectifs:dhu-imtiyaz | ذُو اِمْتِيَازٍ | privilégié | adj | C1 | dhū imtiyāz | ذَاتُ اِمْتِيَازٍ · ذَوُو اِمْتِيَازٍ | هُوَ ذُو اِمْتِيَازٍ فِي الشَّرِكَةِ. | Il a un statut privilégié dans l'entreprise.
+ar:adjectifs:dhu-imtiyaz | ذُو امْتِيَازٍ | privilégié | adj | C1 | dhū imtiyāz | ذَاتُ امْتِيَازٍ · ذَوُو امْتِيَازٍ | هُوَ ذُو امْتِيَازٍ فِي الشَّرِكَةِ. | Il a un statut privilégié dans l'entreprise.
 ar:adjectifs:ratib-2 | رَطِبٌ | moite, humide | adj | C1 | raṭib | رَطِبَةٌ · رَطِبُونَ | كَانَتْ يَدُهُ رَطِبَةً. | Sa main était moite.
 ar:adjectifs:baid-an | بَعِيدٌ عَنْ | éloigné de | adj | C1 | baʿīd ʿan | بَعِيدَةٌ عَنْ · بَعِيدُونَ عَنْ | بَيْتُنَا بَعِيدٌ عَنِ الْمَدِينَةِ. | Notre maison est éloignée de la ville.
 ar:adjectifs:muhtari | مُهْتَرِئٌ | vétuste, usé jusqu'à la corde | adj | C1 | muhtariʾ | مُهْتَرِئَةٌ | كَانَ الْمِعْطَفُ مُهْتَرِئًا. | Le manteau était usé jusqu'à la corde.
@@ -777,7 +777,7 @@ ar:adjectifs:qati | قَاطِعٌ | catégorique, tranchant | adj | C2 | qāṭ
 ar:adjectifs:makani | مَكَانِيٌّ | spatial, de lieu | adj | C2 | makānī | مَكَانِيَّةٌ | تَدْرُسُ الْجُغْرَافِيَا التَّوْزِيعَ الْمَكَانِيَّ لِلسُّكَّانِ. | La géographie étudie la répartition spatiale de la population.
 ar:adjectifs:muraqqat | مُرَقَّطٌ | tacheté, moucheté | adj | C2 | muraqqaṭ | مُرَقَّطَةٌ | لِلنَّمِرِ جِلْدٌ مُرَقَّطٌ. | Le tigre a une peau tachetée.
 ar:adjectifs:mudaww | مُدَوٍّ | retentissant, éclatant | adj | C2 | mudaww | مُدَوِّيَةٌ | حَقَّقَ الْفَرِيقُ فَوْزًا مُدَوِّيًا. | L'équipe a remporté une victoire retentissante.
-ar:adjectifs:dimni | ضِمْنِيٌّ | implicite, tacite | adj | C2 | ḍimnī | ضِمْنِيَّةٌ | هُنَاكَ اِتِّفَاقٌ ضِمْنِيٌّ بَيْنَنَا. | Il y a un accord tacite entre nous.
+ar:adjectifs:dimni | ضِمْنِيٌّ | implicite, tacite | adj | C2 | ḍimnī | ضِمْنِيَّةٌ | هُنَاكَ اتِّفَاقٌ ضِمْنِيٌّ بَيْنَنَا. | Il y a un accord tacite entre nous.
 ar:adjectifs:aradi | عَرَضِيٌّ | accessoire, fortuit | adj | C2 | ʿaraḍī | عَرَضِيَّةٌ | كَانَ لِقَاؤُنَا عَرَضِيًّا. | Notre rencontre était fortuite.
 ar:adjectifs:mutaqatti | مُتَقَطِّعٌ | intermittent, sporadique | adj | C2 | mutaqaṭṭiʿ | مُتَقَطِّعَةٌ | كَانَتِ الْأَمْطَارُ مُتَقَطِّعَةً. | Les pluies étaient intermittentes.
 ar:adjectifs:mutazazi | مُتَزَعْزِعٌ | précaire, ébranlé | adj | C2 | mutazaʿziʿ | مُتَزَعْزِعَةٌ | وَضْعُهُمُ الْمَالِيُّ مُتَزَعْزِعٌ. | Leur situation financière est précaire.
@@ -785,7 +785,7 @@ ar:adjectifs:harami | هَرَمِيٌّ | hiérarchique, pyramidal | adj | C2 |
 ar:adjectifs:murtajal | مُرْتَجَلٌ | improvisé, de fortune | adj | C2 | murtajal | مُرْتَجَلَةٌ | بَنَى النَّاسُ مَأْوًى مُرْتَجَلًا. | Les gens ont construit un abri de fortune.
 ar:adjectifs:ladhi | لَاذِعٌ | mordant, acerbe ; caustique, piquant | adj | C2 | lādhiʿ | لَاذِعَةٌ | كَانَ نَقْدُهُ لَاذِعًا. | Sa critique était mordante.
 ar:adjectifs:mutanafir | مُتَنَافِرٌ | discordant, mal assorti | adj | C2 | mutanāfir | مُتَنَافِرَةٌ | أَلْوَانُ الثَّوْبِ مُتَنَافِرَةٌ. | Les couleurs de la robe sont mal assorties.
-ar:adjectifs:istighlali | اِسْتِغْلَالِيٌّ | qui exploite, abusif | adj | C2 | istighlālī | اِسْتِغْلَالِيَّةٌ | لِلشَّرِكَةِ سِيَاسَةٌ اِسْتِغْلَالِيَّةٌ تُجَاهَ الْعُمَّالِ. | L'entreprise mène une politique d'exploitation envers les ouvriers.
+ar:adjectifs:istighlali | اِسْتِغْلَالِيٌّ | qui exploite, abusif | adj | C2 | istighlālī | اِسْتِغْلَالِيَّةٌ | لِلشَّرِكَةِ سِيَاسَةٌ اسْتِغْلَالِيَّةٌ تُجَاهَ الْعُمَّالِ. | L'entreprise mène une politique d'exploitation envers les ouvriers.
 ar:adjectifs:la-yumha | لَا يُمْحَى | indélébile, ineffaçable | adj | C2 | lā yumḥā | - | تَرَكَتْ هٰذِهِ الْحَادِثَةُ أَثَرًا لَا يُمْحَى. | Cet événement a laissé une trace indélébile.
 ar:adjectifs:musahib | مُصَاحِبٌ | concomitant, accompagnant | adj | C2 | muṣāḥib | مُصَاحِبَةٌ | الْأَعْرَاضُ الْمُصَاحِبَةُ لِلْمَرَضِ خَفِيفَةٌ. | Les symptômes qui accompagnent la maladie sont légers.
 ar:adjectifs:mutahalik | مُتَهَالِكٌ | délabré, branlant | adj | C2 | mutahālik | مُتَهَالِكَةٌ | يَسْكُنُونَ فِي بَيْتٍ مُتَهَالِكٍ. | Ils habitent dans une maison délabrée.
@@ -858,7 +858,7 @@ ar:adjectifs:tafdili | تَفْضِيلِيٌّ | préférentiel | adj | C2 | ta
 ar:adjectifs:haddam | هَدَّامٌ | subversif, destructeur | adj | C2 | haddām | هَدَّامَةٌ | اِنْتَشَرَ فِكْرٌ هَدَّامٌ بَيْنَ الشَّبَابِ. | Une pensée subversive s'est répandue parmi les jeunes.
 ar:adjectifs:ihai | إِيحَائِيٌّ | évocateur, suggestif | adj | C2 | īḥāʾī | إِيحَائِيَّةٌ | اِسْتَعْمَلَ الشَّاعِرُ لُغَةً إِيحَائِيَّةً. | Le poète a employé une langue évocatrice.
 ar:adjectifs:shibh-shaffaf | شِبْهُ شَفَّافٍ | translucide | adj | C2 | shibh shaffāf | شِبْهُ شَفَّافَةٍ | الزُّجَاجُ الْمُصَنْفَرُ شِبْهُ شَفَّافٍ. | Le verre dépoli est translucide.
-ar:adjectifs:istikshafi | اِسْتِكْشَافِيٌّ | exploratoire | adj | C2 | istikshāfī | اِسْتِكْشَافِيَّةٌ | أَجْرَى الْبَاحِثُونَ دِرَاسَةً اِسْتِكْشَافِيَّةً. | Les chercheurs ont mené une étude exploratoire.
+ar:adjectifs:istikshafi | اِسْتِكْشَافِيٌّ | exploratoire | adj | C2 | istikshāfī | اِسْتِكْشَافِيَّةٌ | أَجْرَى الْبَاحِثُونَ دِرَاسَةً اسْتِكْشَافِيَّةً. | Les chercheurs ont mené une étude exploratoire.
 ar:adjectifs:mahfuf-bi-l-makhatir | مَحْفُوفٌ بِالْمَخَاطِرِ | périlleux, semé de dangers | adj | C2 | maḥfūf bi-l-makhāṭir | مَحْفُوفَةٌ بِالْمَخَاطِرِ | كَانَتِ الرِّحْلَةُ مَحْفُوفَةً بِالْمَخَاطِرِ. | Le voyage était périlleux.
 ar:adjectifs:munharif | مُنْحَرِفٌ | déviant, dévoyé ; aberrant | adj | C2 | munḥarif | مُنْحَرِفَةٌ · مُنْحَرِفُونَ | سُلُوكُهُ مُنْحَرِفٌ عَنِ الْمَأْلُوفِ. | Son comportement s'écarte de l'ordinaire.
 ar:adjectifs:hasif | حَصِيفٌ | judicieux, sensé | adj | C2 | ḥaṣīf | حَصِيفَةٌ | اِتَّخَذَ الْمُدِيرُ قَرَارًا حَصِيفًا. | Le directeur a pris une décision judicieuse.
@@ -900,7 +900,7 @@ ar:adjectifs:ghariq-fi | غَارِقٌ فِي | inondé de, noyé dans | adj | 
 ar:adjectifs:mustahjan | مُسْتَهْجَنٌ | inadmissible, répugnant | adj | C2 | mustahjan | مُسْتَهْجَنَةٌ | هٰذَا سُلُوكٌ مُسْتَهْجَنٌ فِي حَقِّ الضُّيُوفِ. | C'est une conduite inadmissible envers les invités.
 ar:adjectifs:mughal | مُغَالٍ | exagéré, outrancier | adj | C2 | mughāl | مُغَالِيَةٌ | طَلَبَ التَّاجِرُ سِعْرًا مُغَالِيًا. | Le commerçant a demandé un prix outrancier.
 ar:adjectifs:shahwani | شَهْوَانِيٌّ | sensuel, voluptueux | adj | C2 | shahwānī | شَهْوَانِيَّةٌ | حَذَّرَ الْوَاعِظُ مِنَ الْمَيْلِ الشَّهْوَانِيِّ. | Le prédicateur a mis en garde contre le penchant sensuel.
-ar:adjectifs:ihtirazi | اِحْتِرَازِيٌّ | de prudence, préventif | adj | C2 | iḥtirāzī | اِحْتِرَازِيَّةٌ | اِتَّخَذَتِ الْمَدْرَسَةُ إِجْرَاءً اِحْتِرَازِيًّا. | L'école a pris une mesure de précaution.
+ar:adjectifs:ihtirazi | اِحْتِرَازِيٌّ | de prudence, préventif | adj | C2 | iḥtirāzī | اِحْتِرَازِيَّةٌ | اِتَّخَذَتِ الْمَدْرَسَةُ إِجْرَاءً احْتِرَازِيًّا. | L'école a pris une mesure de précaution.
 ar:adjectifs:zilzali | زِلْزَالِيٌّ | sismique | adj | C2 | zilzālī | زِلْزَالِيَّةٌ | النَّشَاطُ الزِّلْزَالِيُّ قَوِيٌّ فِي هٰذِهِ الْمِنْطَقَةِ. | L'activité sismique est forte dans cette région.
 ar:adjectifs:tubughrafi | طُوبُوغْرَافِيٌّ | topographique | adj | C2 | ṭūbūghrāfī | طُوبُوغْرَافِيَّةٌ | تُبَيِّنُ الْخَرِيطَةُ الطُّوبُوغْرَافِيَّةُ ارْتِفَاعَ الْجِبَالِ. | La carte topographique montre la hauteur des montagnes.
 ar:adjectifs:munsahir | مُنْصَهِرٌ | en fusion, fondu | adj | C2 | munṣahir | مُنْصَهِرَةٌ | الْحُمَمُ الْبُرْكَانِيَّةُ صُخُورٌ مُنْصَهِرَةٌ. | La lave volcanique est faite de roches en fusion.

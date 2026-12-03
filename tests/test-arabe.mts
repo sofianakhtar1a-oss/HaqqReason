@@ -9,7 +9,7 @@ import { carteLettre, formes, LETTRES, PAIRES, PARCOURS_ALPHABET, SIGNES } from 
 import { GESTES } from "../src/lib/langues/arabe/articulation";
 import { apocopeSepare, conjuguer, ecrite, idVerbe, PERSONNES, tempsDe, VERBES } from "../src/lib/langues/arabe/conjugaison";
 import { ecritureUsuelle, versLaVoix } from "../src/lib/langues/voix";
-import { formeArabe, motsMalVocalises, soukounsQuiSeSuivent, verifierArabe } from "../src/lib/langues/arabe/ecriture";
+import { alifsDeLiaison, formeArabe, motsMalVocalises, soukounsQuiSeSuivent, verifierArabe } from "../src/lib/langues/arabe/ecriture";
 import { BANDES_AR, THEMES_AR, TOUTES_LES_ENTREES_AR } from "../src/lib/langues/arabe/themes/index";
 import { ANCIENNES_ENTREES_AR } from "../src/lib/langues/arabe/themes/anciens";
 import { NIVEAUX } from "../src/lib/langues/types";
@@ -371,11 +371,35 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
     ["قُلْ هُوَ اللَّهُ أَحَدٌ", "قُلْ هُوَ اللَّهُ أَحَدٌ"],
     ["(كُلْ، خُذْ، مُرْ)", "(كُلْ، خُذْ، مُرْ)"],
     ["أَلْ", "أَلْ"],
+    ["بِاِرْتِيَاحٍ", "بِارْتِيَاحٍ"],
+    ["فَاُنْظُرْ إِلَيْهَا", "فَانْظُرْ إِلَيْهَا"],
+    ["وَاحِدٌ", "وَاحِدٌ"],
+    ["اسْمُكَ جَمِيلٌ", "اِسْمُكَ جَمِيلٌ"],
+    ["ابْنُ الْجِيرَانِ", "اِبْنُ الْجِيرَانِ"],
+    ["امْرُؤٌ", "اِمْرُؤٌ"],
   ];
   for (const [texte, attendu] of usuels) assert.equal(ecritureUsuelle(texte).normalize("NFC"), attendu.normalize("NFC"), texte);
+  // Le nūn du tanwīn enchaîne sur l'alif de liaison avec une kasra ; la pause coupe l'enchaînement.
+  for (const [texte, attendu] of [
+    ["طَبَقَةٌ اجْتِمَاعِيَّةٌ", "طَبَقَةُنِ اجْتِمَاعِيَّةُنْ"],
+    ["رَأَيْتُ رَجُلًا اسْمُهُ زَيْدٌ.", "رَأَيْتُ رَجُلَنِ اسْمُهُ زَيْدُنْ."],
+    ["كِتَابٌ. الْبَيْتُ", "كِتَابُنْ. الْبَيْتُ"],
+  ]) assert.equal(versLaVoix(texte, "complet").normalize("NFC"), attendu.normalize("NFC"), texte);
+  // L'écriture de l'alif de liaison, comme la voix le dit : nu au milieu de la phrase et après un proclitique ;
+  // en tête, le verbe en لْتَـ prend sa kasra pour ne pas passer pour l'article.
+  for (const [texte, attendu] of [
+    ["مَا اِسْمُكَ؟ اِسْمِي سَعِيدٌ.", "مَا اسْمُكَ؟ اِسْمِي سَعِيدٌ."],
+    ["تَلَقَّيْتُ اِتِّصَالًا مِنْ صَدِيقِي.", "تَلَقَّيْتُ اتِّصَالًا مِنْ صَدِيقِي."],
+    ["تَنَفَّسْتُ بِاِرْتِيَاحٍ.", "تَنَفَّسْتُ بِارْتِيَاحٍ."],
+    ["الْتَقَطَ الْمُصَوِّرُ صُورَةً.", "اِلْتَقَطَ الْمُصَوِّرُ صُورَةً."],
+    ["ثُمَّ الْتَفَتَ إِلَيْهِ.", "ثُمَّ الْتَفَتَ إِلَيْهِ."],
+    ["هِيَ، اِبْنَتِي", "هِيَ، اِبْنَتِي"],
+    ["الشَّمْسُ كَبِيرَةٌ وَاللَّيْلُ طَوِيلٌ.", "الشَّمْسُ كَبِيرَةٌ وَاللَّيْلُ طَوِيلٌ."],
+    ["Le mot اِسْمٌ veut dire « nom ».", "Le mot اِسْمٌ veut dire « nom »."],
+  ]) assert.equal(alifsDeLiaison(texte).normalize("NFC"), attendu.normalize("NFC"), texte);
   // La chadda avant la voyelle, dans l'ordre où l'on tape l'arabe.
   assert.equal(versLaVoix("رَبِّ", "complet"), "ر\u064Eب\u0651\u0650");
-  ok("voix : le petit alif, le nom d'Allah, les signes du muṣḥaf, l'alif de liaison et l'article ramenés à ce qui se prononce ; la chadda avant la voyelle");
+  ok("voix : le petit alif, le nom d'Allah, les signes du muṣḥaf, l'alif de liaison et l'article ramenés à ce qui se prononce ; la chadda avant la voyelle ; le tanwīn enchaîne sur l'alif de liaison ; l'alif de liaison écrit comme il se dit");
 }
 
 /* ---------- Dictées et histoires ---------- */

@@ -10,7 +10,7 @@ export const THEME_MEDIAS = themeArUnifie(
 ar:frequence:taqrir | تَقْرِيرٌ | rapport | n | A1 | taqrīr | تَقَارِيرُ | كَتَبَ الْمُدِيرُ تَقْرِيرًا طَوِيلًا. | Le directeur a écrit un long rapport.
 ar:frequence:bayan | بَيَانٌ | communiqué, déclaration | n | A1 | bayān | بَيَانَاتٌ | أَصْدَرَتِ الْحُكُومَةُ بَيَانًا رَسْمِيًّا. | Le gouvernement a publié un communiqué officiel.
 ar:frequence:tasrih | تَصْرِيحٌ | déclaration | n | A1 | taṣrīḥ | تَصْرِيحَاتٌ | أَدْلَى الْوَزِيرُ بِتَصْرِيحٍ لِلصُّحُفِ. | Le ministre a fait une déclaration à la presse.
-ar:frequence:ittisal | اِتِّصَالٌ | communication, appel | n | A1 | ittiṣāl | اِتِّصَالَاتٌ | تَلَقَّيْتُ اِتِّصَالًا مِنْ صَدِيقِي. | J'ai reçu un appel de mon ami.
+ar:frequence:ittisal | اِتِّصَالٌ | communication, appel | n | A1 | ittiṣāl | اِتِّصَالَاتٌ | تَلَقَّيْتُ اتِّصَالًا مِنْ صَدِيقِي. | J'ai reçu un appel de mon ami.
 ar:frequence:tawasul | تَوَاصُلٌ | communication, continuité | n | A1 | tawāṣul | - | التَّوَاصُلُ مَعَ الْأَهْلِ مُهِمٌّ لِلْغَرِيبِ. | Rester en contact avec la famille est important pour l'exilé.
 ar:medias:barid-ilikturuni | بَرِيدٌ إِلِكْتُرُونِيٌّ | e-mail, courrier électronique | n | A1 | barīd ilikturūnī | - | أَرْسَلْتُ لَهُ رِسَالَةً عَبْرَ الْبَرِيدِ الْإِلِكْتُرُونِيِّ. | Je lui ai envoyé un message par e-mail.
 ar:medias:muhadatha | مُحَادَثَةٌ | conversation, entretien | n | A1 | muḥādatha | مُحَادَثَاتٌ | كَانَتْ مُحَادَثَتُنَا قَصِيرَةً وَلَطِيفَةً. | Notre conversation a été courte et agréable.
@@ -129,7 +129,7 @@ ar:frequence:allaqa | عَلَّقَ | suspendre, commenter | v | B1 | ʿallaqa 
 ar:frequence:khataba | خَاطَبَ | s'adresser à | v | B1 | khāṭaba | يُخَاطِبُ · مُخَاطَبَةٌ | خَاطَبَ الرَّئِيسُ الشَّعْبَ. | Le président s'est adressé au peuple.
 ar:frequence:intaqada | اِنْتَقَدَ | critiquer | v | B1 | intaqada | يَنْتَقِدُ · اِنْتِقَادٌ | اِنْتَقَدَ الصَّحَفِيُّ قَرَارَ الْحُكُومَةِ. | Le journaliste a critiqué la décision du gouvernement.
 ar:frequence:barid | بَرِيدٌ | courrier, poste | n | B1 | barīd | - | وَصَلَنِي الْبَرِيدُ صَبَاحًا. | Le courrier m'est arrivé le matin.
-ar:frequence:intiqad | اِنْتِقَادٌ | critique | n | B1 | intiqād | اِنْتِقَادَاتٌ | قَبِلَ الْمُدِيرُ اِنْتِقَادَ الْمُوَظَّفِينَ. | Le directeur a accepté la critique des employés.
+ar:frequence:intiqad | اِنْتِقَادٌ | critique | n | B1 | intiqād | اِنْتِقَادَاتٌ | قَبِلَ الْمُدِيرُ انْتِقَادَ الْمُوَظَّفِينَ. | Le directeur a accepté la critique des employés.
 ar:frequence:nashir | نَاشِرٌ | éditeur | n | B1 | nāshir | نَاشِرُونَ | وَافَقَ النَّاشِرُ عَلَى طِبَاعَةِ الرِّوَايَةِ. | L'éditeur a accepté d'imprimer le roman.
 ar:frequence:tibaa | طِبَاعَةٌ | impression | n | B1 | ṭibāʿa | - | اِرْتَفَعَ ثَمَنُ طِبَاعَةِ الْكُتُبِ. | Le prix d'impression des livres a augmenté.
 ar:medias:mushahid | مُشَاهِدٌ | téléspectateur | n | B1 | mushāhid | مُشَاهِدُونَ | الْمُشَاهِدُونَ يَنْتَظِرُونَ الْبَرْنَامَجَ. | Les téléspectateurs attendent l'émission.
@@ -308,7 +308,7 @@ ar:medias:sura-ramziyya | صُورَةٌ رَمْزِيَّةٌ | avatar | n | B
 ar:medias:sani-muhtawa | صَانِعُ مُحْتَوًى | créateur de contenu | n | B2 | ṣāniʿ muḥtawā | صُنَّاعُ مُحْتَوًى | يُنْتِجُ صَانِعُ الْمُحْتَوَى مَقَاطِعَ تَعْلِيمِيَّةً. | Le créateur de contenu produit des vidéos éducatives.
 ar:medias:musawwir-sahafi | مُصَوِّرٌ صَحَفِيٌّ | photographe de presse | n | B2 | muṣawwir ṣaḥafī | مُصَوِّرُونَ صَحَفِيُّونَ | اِلْتَقَطَ الْمُصَوِّرُ الصَّحَفِيُّ صُورَةً لِلْحَدَثِ. | Le photographe de presse a pris une photo de l'événement.
 ar:medias:sammaa-azila-lid-dawda | سَمَّاعَةٌ عَازِلَةٌ لِلضَّوْضَاءِ | casque à réduction de bruit | n | B2 | sammāʿa ʿāzila liḍ-ḍawḍāʾ | سَمَّاعَاتٌ عَازِلَةٌ لِلضَّوْضَاءِ | أَلْبَسُ سَمَّاعَةً عَازِلَةً لِلضَّوْضَاءِ فِي الْقِطَارِ. | Je mets un casque à réduction de bruit dans le train.
-ar:medias:iqtibas | اِقْتِبَاسٌ | citation | n | B2 | iqtibās | اِقْتِبَاسَاتٌ | وَضَعَ الْكَاتِبُ اِقْتِبَاسًا مِنَ الْقُرْآنِ فِي مَقَالِهِ. | L'auteur a mis une citation du Coran dans son article.
+ar:medias:iqtibas | اِقْتِبَاسٌ | citation | n | B2 | iqtibās | اِقْتِبَاسَاتٌ | وَضَعَ الْكَاتِبُ اقْتِبَاسًا مِنَ الْقُرْآنِ فِي مَقَالِهِ. | L'auteur a mis une citation du Coran dans son article.
 ar:medias:laqta | لَقْطَةٌ | plan (cinéma), prise de vue | n | B2 | laqṭa | لَقَطَاتٌ | صَوَّرَ الْمُخْرِجُ لَقْطَةً طَوِيلَةً لِلْبَحْرِ. | Le réalisateur a tourné un long plan de la mer.
 ar:medias:qaima-baridiyya | قَائِمَةٌ بَرِيدِيَّةٌ | liste de diffusion | n | B2 | qāʾima barīdiyya | قَوَائِمُ بَرِيدِيَّةٌ | أُرْسِلَ الْإِعْلَانُ إِلَى الْقَائِمَةِ الْبَرِيدِيَّةِ. | L'annonce a été envoyée à la liste de diffusion.
 ar:medias:sharit-tamrir | شَرِيطُ تَمْرِيرٍ | barre de défilement | n | B2 | sharīṭ tamrīr | أَشْرِطَةُ تَمْرِيرٍ | اِسْحَبْ شَرِيطَ التَّمْرِيرِ إِلَى الْأَسْفَلِ. | Fais glisser la barre de défilement vers le bas.
@@ -381,7 +381,7 @@ ar:medias:sahifa-safra | صَحِيفَةٌ صَفْرَاءُ | tabloïd | n | 
 ar:medias:ibara-mujaza-muaththira | عِبَارَةٌ مُوجَزَةٌ مُؤَثِّرَةٌ | petite phrase choc | n | C1 | ʿibāra mūjaza muʾaththira | - | اِقْتَبَسَتِ الْقَنَاةُ عِبَارَةً مُوجَزَةً مُؤَثِّرَةً مِنَ الْخُطْبَةِ. | La chaîne a cité une petite phrase choc du discours.
 ar:medias:mualliq | مُعَلِّقٌ | commentateur | n | C1 | muʿalliq | مُعَلِّقُونَ | وَصَفَ الْمُعَلِّقُ الْمُبَارَاةَ بِحَمَاسٍ. | Le commentateur a décrit le match avec enthousiasme.
 ar:medias:laqatat-arshifiyya | لَقَطَاتٌ أَرْشِيفِيَّةٌ | images d'archives | n | C1 | laqaṭāt arshīfiyya | - | عَرَضَ الْفِيلْمُ لَقَطَاتٍ أَرْشِيفِيَّةً لِلْمَدِينَةِ. | Le film a montré des images d'archives de la ville.
-ar:medias:sahafa-istiqsaiyya | صَحَافَةٌ اِسْتِقْصَائِيَّةٌ | journalisme d'investigation | n | C1 | ṣaḥāfa istiqṣāʾiyya | - | كَشَفَتِ الصَّحَافَةُ الِاسْتِقْصَائِيَّةُ الْفَسَادَ. | Le journalisme d'investigation a révélé la corruption.
+ar:medias:sahafa-istiqsaiyya | صَحَافَةٌ اسْتِقْصَائِيَّةٌ | journalisme d'investigation | n | C1 | ṣaḥāfa istiqṣāʾiyya | - | كَشَفَتِ الصَّحَافَةُ الِاسْتِقْصَائِيَّةُ الْفَسَادَ. | Le journalisme d'investigation a révélé la corruption.
 ar:medias:tahaqqaqa-min-al-waqai | تَحَقَّقَ مِنَ الْوَقَائِعِ | vérifier les faits | expr | C1 | taḥaqqaqa min al-waqāʾiʿ | - | تَحَقَّقَ الْمُحَرِّرُ مِنَ الْوَقَائِعِ قَبْلَ النَّشْرِ. | Le rédacteur a vérifié les faits avant la publication.
 ar:medias:mutahayyiz | مُتَحَيِّزٌ | partial, orienté | adj | C1 | mutaḥayyiz | مُتَحَيِّزَةٌ · مُتَحَيِّزُونَ | بَدَا التَّقْرِيرُ مُتَحَيِّزًا لِأَحَدِ الطَّرَفَيْنِ. | Le rapport semblait partial en faveur d'une des deux parties.
 ar:medias:sahifa-rasina | صَحِيفَةٌ رَصِينَةٌ | journal sérieux, journal de référence | n | C1 | ṣaḥīfa raṣīna | صُحُفٌ رَصِينَةٌ | يَقْرَأُ أَبِي صَحِيفَةً رَصِينَةً كُلَّ صَبَاحٍ. | Mon père lit un journal sérieux chaque matin.

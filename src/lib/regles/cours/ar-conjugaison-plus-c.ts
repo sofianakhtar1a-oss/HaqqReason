@@ -94,7 +94,7 @@ export const COURS: Record<string, Cours> = {
     forme: [
       { nom: "Maṣdar mīmī (forme I)", modele: "مَفْعَلٌ · مَفْعِلٌ", exemple: "لِكُلِّ طَالِبٍ [p:مَ][r:دْخَلٌ] إِلَى الْعِلْمِ." },
       { nom: "Nom d'une fois (forme I)", modele: "فَعْلَةٌ", exemple: "نَظَرَ إِلَيَّ [r:نَظْرَ][p:ةً] وَاحِدَةً ثُمَّ ذَهَبَ." },
-      { nom: "Nom d'une fois (formes dérivées)", modele: "maṣdar + ةٌ", exemple: "اِبْتَسَمَ الطَّبِيبُ [r:اِبْتِسَامَ][p:ةً] صَغِيرَةً." },
+      { nom: "Nom d'une fois (formes dérivées)", modele: "maṣdar + ةٌ", exemple: "اِبْتَسَمَ الطَّبِيبُ [r:ابْتِسَامَ][p:ةً] صَغِيرَةً." },
       { nom: "Nom de manière", modele: "فِعْلَةٌ", exemple: "مَشَى الْمَرِيضُ [r:مِشْيَ][p:ةَ] الشَّيْخِ." },
       { nom: "Maṣdar industriel", modele: "nom + ـِيَّةٌ", exemple: "[r:الْحُرِّ][p:يَّةُ] نِعْمَةٌ." },
     ],

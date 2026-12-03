@@ -32,7 +32,7 @@ export const AR_GRAMMAIRE_PLUS_B: Ajout[] = [
           { p: "[m:اِ]سْمِي [x:أَ]حْمَدُ.", n: "Au début de la phrase, l'alif de liaison se prononce, avec une kasra : ismī Aḥmad." },
           { p: "ذَهَبَ [m:ا]لْوَلَدُ [x:إِ]لَى [m:ا]لْمَدْرَسَةِ.", n: "إِلَى garde sa hamza de coupure ; les deux alifs des articles sont de liaison et ne se disent pas." },
           { p: "[m:اِ]جْتَمَعَ الطُّلَّابُ ثُمَّ [x:أَ]خْرَجُوا كُتُبَهُمْ.", n: "Les formes VII à X (اِنْفَعَلَ, اِفْتَعَلَ, اِسْتَفْعَلَ) ont une hamza de liaison ; la forme IV (أَفْعَلَ) a une hamza de coupure." },
-          { p: "[m:اُ]كْتُبِ [m:ا]لدَّرْسَ ثُمَّ [m:اِ]قْرَأْهُ.", n: "À l'impératif de la forme I, l'alif de liaison prend une damma (اُكْتُبْ) ou une kasra (اِقْرَأْ). Devant l'alif muet de الدَّرْسَ, le bâ reçoit une kasra." },
+          { p: "[m:اُ]كْتُبِ [m:ا]لدَّرْسَ ثُمَّ [m:ا]قْرَأْهُ.", n: "À l'impératif de la forme I, l'alif de liaison prend une damma (اُكْتُبْ) ou une kasra (اِقْرَأْ) quand on commence par lui. Devant l'alif muet de الدَّرْسَ, le bâ reçoit une kasra ; après ثُمَّ, l'alif de اقْرَأْهُ ne se dit pas non plus : « thumma qraʾhu »." },
         ],
       },
       defi: [

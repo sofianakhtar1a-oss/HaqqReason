@@ -200,7 +200,7 @@ ar:corps:fatih-al-bashara | فَاتِحُ الْبَشَرَةِ | à la peau c
 ar:corps:muaddal-darabat-al-qalb | مُعَدَّلُ ضَرَبَاتِ الْقَلْبِ | fréquence cardiaque | n | B2 | muʿaddal ḍarabāt al-qalb | - | يَقِيسُ الطَّبِيبُ مُعَدَّلَ ضَرَبَاتِ الْقَلْبِ. | Le médecin mesure la fréquence cardiaque.
 ar:corps:radafa | رَضَفَةٌ | rotule | n | B2 | raḍafa | رَضَفَاتٌ | كُسِرَتْ رَضَفَةُ اللَّاعِبِ. | La rotule du joueur s'est brisée.
 ar:corps:qasabat-as-saq | قَصَبَةُ السَّاقِ | tibia | n | B2 | qaṣabat as-sāq | - | أَصَابَتِ الْكُرَةُ قَصَبَةَ سَاقِهِ. | Le ballon l'a touché au tibia.
-ar:corps:ibtasama-ibtisama-arida | اِبْتَسَمَ اِبْتِسَامَةً عَرِيضَةً | sourire largement | expr | B2 | ibtasama ibtisāma ʿarīḍa | - | اِبْتَسَمَ الْفَائِزُ اِبْتِسَامَةً عَرِيضَةً. | Le gagnant a souri largement.
+ar:corps:ibtasama-ibtisama-arida | اِبْتَسَمَ ابْتِسَامَةً عَرِيضَةً | sourire largement | expr | B2 | ibtasama ibtisāma ʿarīḍa | - | اِبْتَسَمَ الْفَائِزُ ابْتِسَامَةً عَرِيضَةً. | Le gagnant a souri largement.
 ar:corps:lihya-khafifa | لِحْيَةٌ خَفِيفَةٌ | barbe naissante, barbe de quelques jours | n | B2 | liḥya khafīfa | - | ظَهَرَتْ عَلَى وَجْهِهِ لِحْيَةٌ خَفِيفَةٌ. | Une barbe naissante est apparue sur son visage.
 ar:corps:sala | صَلْعَةٌ | zone dégarnie, calvitie partielle | n | B2 | ṣalʿa | صَلْعَاتٌ | ظَهَرَتْ صَلْعَةٌ فِي مُقَدِّمَةِ رَأْسِهِ. | Une zone dégarnie est apparue à l'avant de sa tête.
 ar:corps:majra-ad-dam | مَجْرَى الدَّمِ | circulation sanguine, flux sanguin | n | B2 | majrā ad-dam | - | يَنْتَقِلُ الدَّوَاءُ فِي مَجْرَى الدَّمِ. | Le médicament circule dans le sang.
@@ -240,7 +240,7 @@ ar:corps:multah | مُلْتَحٍ | barbu | adj | C1 | multaḥ | مُلْتَ�
 ar:corps:habl-surriyy | حَبْلٌ سُرِّيٌّ | cordon ombilical | n | C1 | ḥabl surrī | حِبَالٌ سُرِّيَّةٌ | قَطَعَتِ الْقَابِلَةُ الْحَبْلَ السُّرِّيَّ. | La sage-femme a coupé le cordon ombilical.
 ar:corps:bala | بَالَ | uriner | v | C1 | bāla | يَبُولُ · بَوْلٌ | بَالَ الطِّفْلُ الصَّغِيرُ فِي ثِيَابِهِ. | Le petit enfant a uriné dans ses vêtements.
 ar:corps:butayn | بُطَيْنٌ | ventricule | n | C1 | buṭayn | بُطَيْنَاتٌ | لِلْقَلْبِ بُطَيْنَانِ وَأُذَيْنَانِ. | Le cœur a deux ventricules et deux oreillettes.
-ar:corps:bawliyy | بَوْلِيٌّ | urinaire | adj | C1 | bawlī | بَوْلِيَّةٌ | عَالَجَ الطَّبِيبُ اِلْتِهَابًا فِي الْمَجَارِي الْبَوْلِيَّةِ. | Le médecin a soigné une infection des voies urinaires.
+ar:corps:bawliyy | بَوْلِيٌّ | urinaire | adj | C1 | bawlī | بَوْلِيَّةٌ | عَالَجَ الطَّبِيبُ الْتِهَابًا فِي الْمَجَارِي الْبَوْلِيَّةِ. | Le médecin a soigné une infection des voies urinaires.
 ar:corps:adrad | أَدْرَدُ | édenté | adj | C1 | adrad | دَرْدَاءُ · دُرْدٌ | اِبْتَسَمَ الرَّجُلُ الْأَدْرَدُ لِلطِّفْلِ. | L'homme édenté a souri à l'enfant.
 ar:corps:ajrad | أَجْرَدُ | glabre, sans poils | adj | C1 | ajrad | جَرْدَاءُ · جُرْدٌ | هٰذَا الْقِطُّ أَجْرَدُ لَا شَعْرَ عَلَى جِلْدِهِ. | Ce chat est glabre : sa peau n'est couverte d'aucun poil.
 ar:corps:dail-al-jism | ضَئِيلُ الْجِسْمِ | menu, frêle | adj | C1 | ḍaʾīl al-jism | - | هِيَ فَتَاةٌ ضَئِيلَةُ الْجِسْمِ. | C'est une fille menue.

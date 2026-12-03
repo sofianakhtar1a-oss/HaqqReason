@@ -82,7 +82,7 @@ ar:frequence:ustura | أُسْطُورَةٌ | mythe, légende | n | B1 | usṭ�
 ar:frequence:rasm | رَسْمٌ | dessin, droit (taxe) | n | B1 | rasm | رُسُومٌ | عَلَّقَ الْوَلَدُ رَسْمَهُ عَلَى الْجِدَارِ. | Le garçon a accroché son dessin au mur.
 ar:frequence:nazm | نَظْمٌ | versification, mise en vers | n | B1 | naẓm | - | تَعَلَّمَ الطَّالِبُ نَظْمَ الشِّعْرِ. | L'élève a appris à composer des vers.
 ar:frequence:rassam | رَسَّامٌ | peintre, dessinateur | n | B1 | rassām | رَسَّامُونَ | رَسَمَ الرَّسَّامُ لَوْحَةً عَنِ الْبَحْرِ. | Le peintre a réalisé un tableau sur la mer.
-ar:frequence:musawwir | مُصَوِّرٌ | photographe | n | B1 | muṣawwir | مُصَوِّرُونَ | الْتَقَطَ الْمُصَوِّرُ صُورَةً لِلْعَرُوسَيْنِ. | Le photographe a pris une photo des mariés.
+ar:frequence:musawwir | مُصَوِّرٌ | photographe | n | B1 | muṣawwir | مُصَوِّرُونَ | اِلْتَقَطَ الْمُصَوِّرُ صُورَةً لِلْعَرُوسَيْنِ. | Le photographe a pris une photo des mariés.
 ar:frequence:lawha | لَوْحَةٌ | tableau, panneau | n | B1 | lawḥa | لَوْحَاتٌ | عَلَّقَ الرَّسَّامُ لَوْحَةً عَلَى الْجِدَارِ. | Le peintre a accroché un tableau au mur.
 ar:frequence:nuskha | نُسْخَةٌ | exemplaire, copie | n | B1 | nuskha | نُسَخٌ | أَهْدَانِي صَدِيقِي نُسْخَةً مِنَ الْكِتَابِ. | Mon ami m'a offert un exemplaire du livre.
 ar:arts:qissat-hubb | قِصَّةُ حُبٍّ | histoire d'amour | n | B1 | qiṣṣat ḥubb | قِصَصُ حُبٍّ | قَرَأْتُ قِصَّةَ حُبٍّ جَمِيلَةً. | J'ai lu une belle histoire d'amour.
@@ -119,7 +119,7 @@ ar:arts:khatt-arabi | خَطٌّ عَرَبِيٌّ | écriture arabe, calligrap
 ar:arts:nuta-musiqiyya | نُوتَةٌ مُوسِيقِيَّةٌ | partition | n | B1 | nūta mūsīqiyya | نُوتَاتٌ مُوسِيقِيَّةٌ | تَقْرَأُ الْعَازِفَةُ النُّوتَةَ الْمُوسِيقِيَّةَ بِسُرْعَةٍ. | La musicienne lit la partition rapidement.
 ar:arts:hamil-nuta | حَامِلُ نُوتَةٍ | pupitre | n | B1 | ḥāmil nūta | حَوَامِلُ نُوتَةٍ | وَضَعَ الْعَازِفُ الْأَوْرَاقَ عَلَى حَامِلِ النُّوتَةِ. | Le musicien a posé les feuilles sur le pupitre.
 ar:arts:duff | دُفٌّ | tambourin (daff) | n | B1 | duff | دُفُوفٌ | يَضْرِبُ الْأَطْفَالُ عَلَى الدُّفِّ فِي الْعِيدِ. | Les enfants battent le tambourin pendant la fête.
-ar:arts:istudyu-tasjil | اِسْتُودْيُو تَسْجِيلٍ | studio d'enregistrement | n | B1 | istūdyū tasjīl | - | سَجَّلَ الْمُنْشِدُ الْأُنْشُودَةَ فِي اسْتُودْيُو تَسْجِيلٍ. | Le chanteur a enregistré le chant dans un studio.
+ar:arts:istudyu-tasjil | إِسْتُودْيُو تَسْجِيلٍ | studio d'enregistrement | n | B1 | istūdyū tasjīl | - | سَجَّلَ الْمُنْشِدُ الْأُنْشُودَةَ فِي إِسْتُودْيُو تَسْجِيلٍ. | Le chanteur a enregistré le chant dans un studio.
 ar:arts:mawqi-taswir | مَوْقِعُ تَصْوِيرٍ | plateau de tournage, lieu de tournage | n | B1 | mawqiʿ taṣwīr | - | زُرْنَا مَوْقِعَ تَصْوِيرِ الْفِيلْمِ. | Nous avons visité le lieu de tournage du film.
 ar:arts:taqam-taswir | طَاقَمُ تَصْوِيرٍ | équipe de tournage | n | B1 | ṭāqam taṣwīr | - | وَصَلَ طَاقَمُ التَّصْوِيرِ مُبَكِّرًا. | L'équipe de tournage est arrivée tôt.
 ar:arts:hafl-tawqi-kitab | حَفْلُ تَوْقِيعِ كِتَابٍ | séance de dédicaces | n | B1 | ḥafl tawqīʿ kitāb | - | حَضَرْتُ حَفْلَ تَوْقِيعِ كِتَابِ الشَّاعِرِ. | J'ai assisté à la séance de dédicaces du livre du poète.
@@ -316,7 +316,7 @@ ar:arts:naqara-ala-al-awtar | نَقَرَ عَلَى الْأَوْتَارِ |
 ar:arts:arabisk | أَرَابِيسْكٌ | arabesque | n | C1 | arābīsk | - | يُزَيِّنُ الْأَرَابِيسْكُ جُدْرَانَ الْمَسْجِدِ. | L'arabesque orne les murs de la mosquée.
 ar:arts:tashkhisiyy | تَشْخِيصِيٌّ | figuratif | adj | C1 | tashkhīṣī | تَشْخِيصِيَّةٌ · تَشْخِيصِيُّونَ | يَمِيلُ الرَّسَّامُ إِلَى الْفَنِّ التَّشْخِيصِيِّ. | Le peintre préfère l'art figuratif.
 ar:arts:intibaiyya | اِنْطِبَاعِيَّةٌ | impressionnisme | n | C1 | inṭibāʿiyya | - | ظَهَرَتِ الِانْطِبَاعِيَّةُ فِي فَرَنْسَا. | L'impressionnisme est apparu en France.
-ar:arts:intibaiyy | اِنْطِبَاعِيٌّ | impressionniste | adj | C1 | inṭibāʿī | اِنْطِبَاعِيَّةٌ · اِنْطِبَاعِيُّونَ | رَسَمَ الْفَنَّانُ لَوْحَةً اِنْطِبَاعِيَّةً. | L'artiste a peint un tableau impressionniste.
+ar:arts:intibaiyy | اِنْطِبَاعِيٌّ | impressionniste | adj | C1 | inṭibāʿī | اِنْطِبَاعِيَّةٌ · اِنْطِبَاعِيُّونَ | رَسَمَ الْفَنَّانُ لَوْحَةً انْطِبَاعِيَّةً. | L'artiste a peint un tableau impressionniste.
 ar:arts:takibiyya | تَكْعِيبِيَّةٌ | cubisme | n | C1 | takʿībiyya | - | اِشْتُهِرَ بِيكَاسُو بِالتَّكْعِيبِيَّةِ. | Picasso est devenu célèbre grâce au cubisme.
 ar:arts:rumansiyya | رُومَانْسِيَّةٌ | romantisme (courant artistique) | n | C1 | rūmānsiyya | - | اِزْدَهَرَتِ الرُّومَانْسِيَّةُ فِي الْأَدَبِ وَالْفَنِّ. | Le romantisme a fleuri dans la littérature et l'art.
 ar:arts:barukiyy | بَارُوكِيٌّ | baroque | adj | C1 | bārūkī | بَارُوكِيَّةٌ · بَارُوكِيُّونَ | بُنِيَ الْقَصْرُ بِطِرَازٍ بَارُوكِيٍّ. | Le palais a été construit dans un style baroque.
@@ -370,8 +370,8 @@ ar:arts:baritun | بَارِيتُونٌ | baryton | n | C1 | bārītūn | - | �
 ar:arts:risha-al-azf | رِيشَةُ الْعَزْفِ | médiator | n | C1 | rīsha al-ʿazf | - | عَزَفَ بِرِيشَةِ الْعَزْفِ عَلَى أَوْتَارِ الْعُودِ. | Il a joué avec un médiator sur les cordes de l'oud.
 ar:arts:shawka-rannana | شَوْكَةٌ رَنَّانَةٌ | diapason | n | C1 | shawka rannāna | - | ضَبَطَ الْمُدَرِّسُ الْآلَةَ بِشَوْكَةٍ رَنَّانَةٍ. | Le professeur a accordé l'instrument avec un diapason.
 ar:arts:basun | بَاصُونٌ | basson | n | C1 | bāṣūn | - | تَعْزِفُ أُخْتِي عَلَى الْبَاصُونِ فِي الْمَعْهَدِ. | Ma sœur joue du basson à l'institut.
-ar:arts:iftitah-al-marid | اِفْتِتَاحُ الْمَعْرِضِ | vernissage, ouverture d'une exposition | n | C1 | iftitāḥ al-maʿriḍ | - | حَضَرَ كَثِيرٌ مِنَ الْفَنَّانِينَ اِفْتِتَاحَ الْمَعْرِضِ. | Beaucoup d'artistes ont assisté au vernissage.
-ar:arts:mashhad-istirjai | مَشْهَدٌ اِسْتِرْجَاعِيٌّ | retour en arrière, flash-back | n | C1 | mashhad istirjāʿī | مَشَاهِدُ اِسْتِرْجَاعِيَّةٌ | يَبْدَأُ الْفِيلْمُ بِمَشْهَدٍ اِسْتِرْجَاعِيٍّ عَنْ طُفُولَةِ الْبَطَلِ. | Le film commence par un flash-back sur l'enfance du héros.
+ar:arts:iftitah-al-marid | اِفْتِتَاحُ الْمَعْرِضِ | vernissage, ouverture d'une exposition | n | C1 | iftitāḥ al-maʿriḍ | - | حَضَرَ كَثِيرٌ مِنَ الْفَنَّانِينَ افْتِتَاحَ الْمَعْرِضِ. | Beaucoup d'artistes ont assisté au vernissage.
+ar:arts:mashhad-istirjai | مَشْهَدٌ اسْتِرْجَاعِيٌّ | retour en arrière, flash-back | n | C1 | mashhad istirjāʿī | مَشَاهِدُ اسْتِرْجَاعِيَّةٌ | يَبْدَأُ الْفِيلْمُ بِمَشْهَدٍ اسْتِرْجَاعِيٍّ عَنْ طُفُولَةِ الْبَطَلِ. | Le film commence par un flash-back sur l'enfance du héros.
 ar:arts:fiyula | فِيُولَا | alto (instrument) | n | C1 | fiyūlā | - | تَعْزِفُ الطَّالِبَةُ عَلَى الْفِيُولَا فِي الْمَعْهَدِ. | L'élève joue de l'alto à l'institut.
 ar:arts:rafiq-al-batal | رَفِيقُ الْبَطَلِ | acolyte, faire-valoir | n | C1 | rafīq al-baṭal | رُفَقَاءُ الْبَطَلِ | كَانَ الْمُهَرِّجُ رَفِيقَ الْبَطَلِ فِي الْمَسْرَحِيَّةِ. | Le clown était l'acolyte du héros dans la pièce.
 ar:arts:fannan-ash-shari | فَنَّانُ الشَّارِعِ | musicien de rue, artiste de rue | n | C1 | fannān ash-shāriʿ | - | غَنَّى فَنَّانُ الشَّارِعِ أَمَامَ الْمَحَطَّةِ. | Le musicien de rue a chanté devant la gare.
@@ -407,13 +407,13 @@ ar:arts:tadwin-musiqi | تَدْوِينٌ مُوسِيقِيٌّ | notation mus
 ar:arts:bahraj | بَهْرَجٌ | clinquant, faste factice | n | C2 | bahraj | - | لَا يُعْجِبُنِي الْبَهْرَجُ فِي الْحَفَلَاتِ. | Je n'aime pas le clinquant dans les fêtes.
 ar:arts:fann-rasm-al-wujuh | فَنُّ رَسْمِ الْوُجُوهِ | art du portrait | n | C2 | fann rasm al-wujūh | - | بَرَعَ الرَّسَّامُ فِي فَنِّ رَسْمِ الْوُجُوهِ. | Le peintre excellait dans l'art du portrait.
 ar:arts:hadatha | حَدَاثَةٌ | modernisme, modernité | n | C2 | ḥadātha | - | ظَهَرَتِ الْحَدَاثَةُ فِي الشِّعْرِ الْعَرَبِيِّ بَعْدَ الْحَرْبِ. | Le modernisme est apparu dans la poésie arabe après la guerre.
-ar:arts:marid-istiadi | مَعْرِضٌ اِسْتِعَادِيٌّ | rétrospective | n | C2 | maʿriḍ istiʿādī | مَعَارِضُ اِسْتِعَادِيَّةٌ | أُقِيمَ مَعْرِضٌ اِسْتِعَادِيٌّ لِأَعْمَالِ الرَّسَّامِ. | Une rétrospective des œuvres du peintre a eu lieu.
+ar:arts:marid-istiadi | مَعْرِضٌ اسْتِعَادِيٌّ | rétrospective | n | C2 | maʿriḍ istiʿādī | مَعَارِضُ اسْتِعَادِيَّةٌ | أُقِيمَ مَعْرِضٌ اسْتِعَادِيٌّ لِأَعْمَالِ الرَّسَّامِ. | Une rétrospective des œuvres du peintre a eu lieu.
 ar:arts:fasil-musiqi | فَاصِلٌ مُوسِيقِيٌّ | intermède musical | n | C2 | fāṣil mūsīqī | فَوَاصِلُ مُوسِيقِيَّةٌ | تَخَلَّلَ الْعَرْضَ فَاصِلٌ مُوسِيقِيٌّ قَصِيرٌ. | Un court intermède musical a ponctué le spectacle.
 ar:arts:rakhim | رَخِيمٌ | mélodieux, doux (voix) | adj | C2 | rakhīm | رَخِيمَةٌ | لَهَا صَوْتٌ رَخِيمٌ. | Elle a une voix douce et mélodieuse.
 ar:arts:suriyali | سُورِيَالِيٌّ | surréaliste | n | C2 | sūriyālī | سُورِيَالِيُّونَ | هٰذَا الرَّسَّامُ سُورِيَالِيٌّ مَعْرُوفٌ. | Ce peintre est un surréaliste connu.
 ar:arts:aada-taba | أَعَادَ طَبْعَ | rééditer, réimprimer | expr | C2 | aʿāda ṭabʿa | - | أَعَادَتِ الدَّارُ طَبْعَ الْكِتَابِ. | La maison d'édition a réédité le livre.
 ar:arts:azif-bari | عَازِفٌ بَارِعٌ | virtuose | n | C2 | ʿāzif bāriʿ | عَازِفُونَ بَارِعُونَ | هُوَ عَازِفٌ بَارِعٌ يُدْهِشُ الْجُمْهُورَ. | C'est un virtuose qui étonne le public.
-ar:arts:irtijali | اِرْتِجَالِيٌّ | d'improvisation, improvisé | adj | C2 | irtijālī | اِرْتِجَالِيَّةٌ | أَلْقَى الشَّاعِرُ قَصِيدَةً اِرْتِجَالِيَّةً. | Le poète a récité un poème improvisé.
+ar:arts:irtijali | اِرْتِجَالِيٌّ | d'improvisation, improvisé | adj | C2 | irtijālī | اِرْتِجَالِيَّةٌ | أَلْقَى الشَّاعِرُ قَصِيدَةً ارْتِجَالِيَّةً. | Le poète a récité un poème improvisé.
 ar:arts:mutaahhid-hafalat | مُتَعَهِّدُ حَفَلَاتٍ | imprésario | n | C2 | mutaʿahhid ḥafalāt | - | وَقَّعَ الْمُغَنِّي عَقْدًا مَعَ مُتَعَهِّدِ حَفَلَاتٍ. | Le chanteur a signé un contrat avec un imprésario.
 ar:arts:abanus | آبَنُوسٌ | ébène | n | C2 | ābanūs | - | صَنَعَ النَّجَّارُ صُنْدُوقًا مِنَ الْآبَنُوسِ. | Le menuisier a fabriqué un coffre en ébène.
 ar:arts:muntaj | مُونْتَاجٌ | montage (cinéma) | n | C2 | mūntāj | - | يَعْمَلُ أَخِي فِي مُونْتَاجِ الْأَفْلَامِ. | Mon frère travaille dans le montage des films.

@@ -22,10 +22,10 @@ export const AR_CONJUGAISON_PLUS_B: Ajout[] = [
       demo: {
         legende: { s: "le sujet", v: "le verbe", x: "la lettre née de l'assimilation du tâ", a: "le préfixe de l'inaccompli", o: "le pronom « je »", n: "le nom (maṣdar)", j: "l'adjectif" },
         etapes: [
-          { p: "[s:السَّائِقُ] [v:اِصْ][x:طَ][v:دَمَ] بِالْجِدَارِ.", n: "Le conducteur a heurté le mur. Racine ص د م : après le ṣād, le tâ devient ṭā' (اِصْتَدَمَ → اِصْطَدَمَ). Inaccompli : يَصْطَدِمُ ; maṣdar : اِصْطِدَامٌ." },
-          { p: "[s:الْمُسَافِرُ] [v:اِضْ][x:طَ][v:رَّ] إِلَى الْمَبِيتِ.", n: "Le voyageur a été contraint de passer la nuit. Racine ض ر ر : même changement après le ḍād, et la racine est sourde (deux rā' identiques) : اِضْطَرَّ, يَضْطَرُّ ; maṣdar : اِضْطِرَارٌ." },
-          { p: "[s:الْأَبُ] [v:اِ][x:دَّ][v:خَرَ] مَالًا.", n: "Le père a mis de l'argent de côté. Racine ذ خ ر : اِذْتَخَرَ → اِذْدَخَرَ (le tâ devient dāl après le dhāl), puis les deux lettres voisines se fondent : اِدَّخَرَ. Maṣdar : اِدِّخَارٌ." },
-          { p: "[s:الطَّالِبُ] [v:اِ][x:تَّ][v:خَذَ] قَرَارًا.", n: "L'étudiant a pris une décision. Racine أ خ ذ : le hamza initial devient tâ et se fond dans le tâ du moule. Inaccompli : يَتَّخِذُ ; maṣdar : اِتِّخَاذٌ. Même mécanisme que اِتَّصَلَ (و ص ل)." },
+          { p: "[s:السَّائِقُ] [v:اصْ][x:طَ][v:دَمَ] بِالْجِدَارِ.", n: "Le conducteur a heurté le mur. Racine ص د م : après le ṣād, le tâ devient ṭā' (اِصْتَدَمَ → اِصْطَدَمَ). Inaccompli : يَصْطَدِمُ ; maṣdar : اِصْطِدَامٌ." },
+          { p: "[s:الْمُسَافِرُ] [v:اضْ][x:طَ][v:رَّ] إِلَى الْمَبِيتِ.", n: "Le voyageur a été contraint de passer la nuit. Racine ض ر ر : même changement après le ḍād, et la racine est sourde (deux rā' identiques) : اِضْطَرَّ, يَضْطَرُّ ; maṣdar : اِضْطِرَارٌ." },
+          { p: "[s:الْأَبُ] [v:ا][x:دَّ][v:خَرَ] مَالًا.", n: "Le père a mis de l'argent de côté. Racine ذ خ ر : اِذْتَخَرَ → اِذْدَخَرَ (le tâ devient dāl après le dhāl), puis les deux lettres voisines se fondent : اِدَّخَرَ. Maṣdar : اِدِّخَارٌ." },
+          { p: "[s:الطَّالِبُ] [v:ا][x:تَّ][v:خَذَ] قَرَارًا.", n: "L'étudiant a pris une décision. Racine أ خ ذ : le hamza initial devient tâ et se fond dans le tâ du moule. Inaccompli : يَتَّخِذُ ; maṣdar : اِتِّخَاذٌ. Même mécanisme que اِتَّصَلَ (و ص ل)." },
           { p: "[o:أَنَا] [a:أَ][x:تَّ][v:صِلُ] بِأَبِي كُلَّ يَوْمٍ.", n: "Je contacte mon père chaque jour. Avec « je », le préfixe est أَـ : أَتَّصِلُ (l'inaccompli n'a pas d'alif de liaison). Le tâ doublé et la kasra avant la dernière radicale restent." },
           { p: "[n:الِازْدِحَامُ] [j:شَدِيدٌ] فِي الْمَدِينَةِ.", n: "L'encombrement est fort en ville. Racine ز ح م : le tâ devient dāl après le zāy (اِزْدَحَمَ). Tous les maṣdars suivent اِفْتِعَالٌ : اِصْطِدَامٌ, اِضْطِرَارٌ, اِدِّخَارٌ, اِتِّخَاذٌ, اِزْدِحَامٌ." },
         ],
@@ -145,8 +145,8 @@ export const AR_CONJUGAISON_PLUS_B: Ajout[] = [
         legende: { v: "le verbe", s: "le sujet", r: "la base du verbe, avant la terminaison", t: "la terminaison", a: "la particule", o: "le pronom « je »" },
         etapes: [
           { p: "[v:أَقَامَ] [s:الْأَبُ] فِي الْمَدِينَةِ سَنَةً.", n: "Forme IV d'un creux (ق و م) : « il a résidé ». Inaccompli : يُقِيمُ ; maṣdar : إِقَامَةٌ (le second alif est remplacé par ة). La forme X اِسْتَقَامَ fait pareil : يَسْتَقِيمُ, اِسْتِقَامَةٌ." },
-          { p: "[o:أَنَا] [r:اِخْتَرْ][t:تُ] هَذَا الْكِتَابَ.", n: "Forme VIII d'un creux (خ ي ر) : devant ـتُ, l'alif de اِخْتَارَ tombe. Inaccompli : يَخْتَارُ ; maṣdar : اِخْتِيَارٌ ; apocopé : لَمْ يَخْتَرْ." },
-          { p: "[v:أَعْطَى] [s:الْأَبُ] اِبْنَهُ كِتَابًا.", n: "Forme IV d'un défectueux (ع ط و) : « il a donné ». Inaccompli : يُعْطِي ; maṣdar : إِعْطَاءٌ ; avec je : أَعْطَيْتُ ; avec ils : أَعْطَوْا ; apocopé : لَمْ يُعْطِ." },
+          { p: "[o:أَنَا] [r:اخْتَرْ][t:تُ] هَذَا الْكِتَابَ.", n: "Forme VIII d'un creux (خ ي ر) : devant ـتُ, l'alif de اِخْتَارَ tombe. Inaccompli : يَخْتَارُ ; maṣdar : اِخْتِيَارٌ ; apocopé : لَمْ يَخْتَرْ." },
+          { p: "[v:أَعْطَى] [s:الْأَبُ] ابْنَهُ كِتَابًا.", n: "Forme IV d'un défectueux (ع ط و) : « il a donné ». Inaccompli : يُعْطِي ; maṣdar : إِعْطَاءٌ ; avec je : أَعْطَيْتُ ; avec ils : أَعْطَوْا ; apocopé : لَمْ يُعْطِ." },
           { p: "[v:تَمَنَّى] [s:الطَّالِبُ] [a:أَنْ] [v:يَنْتَهِيَ] الدَّرْسُ.", n: "L'étudiant a souhaité que le cours finisse. تَمَنَّى (forme V) fait يَتَمَنَّى (maṣdar تَمَنٍّ) ; اِنْتَهَى (VIII) fait يَنْتَهِي. Au subjonctif, le yâ prend une fatha : أَنْ يَنْتَهِيَ." },
           { p: "[o:أَنَا] [r:أَحْبَبْ][t:تُ] الْعِلْمَ.", n: "Forme IV d'un sourd (ح ب ب) : devant ـتُ, les deux bā' se séparent. À la 3e personne, ils restent fondus : أَحَبَّ, يُحِبُّ, لَمْ يُحِبَّ." },
           { p: "[v:اِحْتَلَّ] [s:الْجَيْشُ] الْمَدِينَةَ.", n: "Forme VIII d'un sourd (ح ل ل) : اِحْتَلَّ, يَحْتَلُّ ; maṣdar : اِحْتِلَالٌ. Avec je : اِحْتَلَلْتُ." },
@@ -187,10 +187,10 @@ export const AR_CONJUGAISON_PLUS_B: Ajout[] = [
         etapes: [
           { p: "[v:نَمْ] مُبَكِّرًا [k:يَا] وَلَدُ.", n: "Verbe creux : تَنَامُ → لَمْ تَنَمْ → نَمْ. Comme قُلْ (de قَالَ) et بِعْ (de بَاعَ). Au féminin, la voyelle longue revient : نَامِي, قُولِي, بِيعِي." },
           { p: "[v:اُدْعُ] صَدِيقَكَ إِلَى الْبَيْتِ.", n: "Défectueux : تَدْعُو → لَمْ تَدْعُ → اُدْعُ. L'alif de liaison prend une damma quand la 2e radicale porte une damma à l'inaccompli (يَدْعُو). Féminin : اُدْعِي ; pluriel : اُدْعُوا." },
-          { p: "[v:اِرْمِ] الْكُرَةَ ثُمَّ [v:اِنْسَ] مَا حَدَثَ.", n: "تَرْمِي → لَمْ تَرْمِ → اِرْمِ (kasra de liaison). نَسِيَ, تَنْسَى → لَمْ تَنْسَ → اِنْسَ : la fatha reste, et l'alif de liaison prend une kasra." },
+          { p: "[v:اِرْمِ] الْكُرَةَ ثُمَّ [v:انْسَ] مَا حَدَثَ.", n: "تَرْمِي → لَمْ تَرْمِ → اِرْمِ (kasra de liaison). نَسِيَ, تَنْسَى → لَمْ تَنْسَ → اِنْسَ : la fatha reste, et l'alif de liaison prend une kasra." },
           { p: "[v:كُلْ] قَلِيلًا، وَ[v:خُذْ] كِتَابَكَ، وَ[v:مُرْ] وَلَدَكَ بِالْقِرَاءَةِ.", n: "Les trois hamzés qui perdent leur hamza : أَكَلَ → كُلْ, أَخَذَ → خُذْ, أَمَرَ → مُرْ. Féminin : كُلِي, خُذِي, مُرِي ; pluriel : كُلُوا, خُذُوا, مُرُوا." },
           { p: "[v:قِ] نَفْسَكَ مِنَ الْكَسَلِ، وَ[v:عِ] الدَّرْسَ.", n: "Deux verbes à la fois assimilés et défectueux : وَقَى → قِ, وَعَى → عِ. Il ne reste qu'une lettre. Féminin : قِي, عِي ; pluriel : قُوا, عُوا." },
-          { p: "[v:مُدَّ] يَدَكَ، أَوِ [v:اُرْدُدِ] السَّلَامَ.", n: "Sourd : مُدَّ ou اُمْدُدْ ; رُدَّ ou اُرْدُدْ. Devant الْ, اُرْدُدْ prend une kasra : اُرْدُدِ." },
+          { p: "[v:مُدَّ] يَدَكَ، أَوِ [v:ارْدُدِ] السَّلَامَ.", n: "Sourd : مُدَّ ou اُمْدُدْ ; رُدَّ ou اُرْدُدْ. Devant الْ, اُرْدُدْ prend une kasra : اُرْدُدِ." },
         ],
       },
       defi: [
@@ -267,7 +267,7 @@ export const AR_CONJUGAISON_PLUS_B: Ajout[] = [
         etapes: [
           { p: "[v:أَعْطَى] [s:الْأَبُ] [c:الْوَلَدَ] [n:كِتَابًا].", n: "Le père a donné un livre à l'enfant. الْوَلَدَ et كِتَابًا sont tous deux à l'accusatif." },
           { p: "[v:مَنَحَ] [s:الْمُدِيرُ] [c:الطَّالِبَ] [n:جَائِزَةً].", n: "Le directeur a accordé un prix à l'étudiant. مَنَحَ : accorder, octroyer." },
-          { p: "[v:سَمَّى] [s:الْأَبُ] [c:اِبْنَهُ] [n:مُحَمَّدًا].", n: "Le père a appelé son fils Muhammad : le 2e complément est le nom donné." },
+          { p: "[v:سَمَّى] [s:الْأَبُ] [c:ابْنَهُ] [n:مُحَمَّدًا].", n: "Le père a appelé son fils Muhammad : le 2e complément est le nom donné." },
           { p: "[v:أَلْبَسَتِ] [s:الْأُمُّ] [c:الطِّفْلَ] [n:مِعْطَفًا].", n: "La mère a fait porter un manteau à l'enfant : أَلْبَسَ, habiller quelqu'un de quelque chose." },
           { p: "[v:عَلَّمَ] [s:الْمُعَلِّمُ] [c:الطُّلَّابَ] [n:الْقِرَاءَةَ].", n: "Le professeur a enseigné la lecture aux étudiants." },
           { p: "[v:عَلَّمَ][c:نِي] [s:أَبِي] [n:الصَّبْرَ].", n: "Si le 1er complément est un pronom, il s'attache au verbe : عَلَّمَنِي, mon père m'a enseigné la patience." },
@@ -276,12 +276,12 @@ export const AR_CONJUGAISON_PLUS_B: Ajout[] = [
       defi: [
         { q: "Dans أَعْطَى الْأَبُ الْوَلَدَ كِتَابًا, « الْوَلَدَ » est…", o: ["le 1er complément : celui qui reçoit", "le 2e complément : la chose donnée", "le sujet"], i: "Qui reçoit le livre ?", e: "الْوَلَدَ reçoit : 1er complément." },
         { q: "Complète : مَنَحَ الْمُدِيرُ ___ جَائِزَةً.", o: ["الطَّالِبَ", "الطَّالِبُ", "الطَّالِبِ"], i: "C'est un complément direct.", e: "Accusatif : الطَّالِبَ." },
-        { q: "Complète : سَمَّى الْأَبُ اِبْنَهُ ___.", o: ["مُحَمَّدًا", "مُحَمَّدٌ", "مُحَمَّدٍ"], i: "Le 2e complément est à l'accusatif.", e: "مُحَمَّدًا." },
+        { q: "Complète : سَمَّى الْأَبُ ابْنَهُ ___.", o: ["مُحَمَّدًا", "مُحَمَّدٌ", "مُحَمَّدٍ"], i: "Le 2e complément est à l'accusatif.", e: "مُحَمَّدًا." },
         { q: "Touche le 2e complément (la chose enseignée).", p: "عَلَّمَ الْمُعَلِّمُ الطُّلَّابَ *الْقِرَاءَةَ.", i: "Ce n'est pas la personne.", e: "الْقِرَاءَةَ." },
         { q: "Écris « Mon père m'a enseigné la patience » avec عَلَّمَ.", r: ["عَلَّمَنِي أَبِي الصَّبْرَ", "علمني أبي الصبر", "عَلَّمَنِي الصَّبْرَ أَبِي"], i: "Le pronom « moi » s'attache au verbe.", e: "عَلَّمَنِي أَبِي الصَّبْرَ." },
         { q: "Quelle phrase est correcte ?", o: ["أَلْبَسَتِ الْأُمُّ الطِّفْلَ مِعْطَفًا", "أَلْبَسَتِ الْأُمُّ الطِّفْلُ مِعْطَفًا", "أَلْبَسَتِ الْأُمَّ الطِّفْلَ مِعْطَفًا"], i: "Un seul sujet, au nominatif.", e: "الْأُمُّ est le sujet (nominatif) ; الطِّفْلَ et مِعْطَفًا sont des compléments." },
         { q: "Écris le verbe « il m'a donné » (أَعْطَى + moi).", r: ["أَعْطَانِي", "اعطاني"], i: "Le pronom s'attache au verbe avec nûn de protection.", e: "أَعْطَانِي." },
-        { q: "Dans سَمَّى الْأَبُ اِبْنَهُ مُحَمَّدًا, que veut dire le 2e complément ?", o: ["Le nom donné", "La personne qui reçoit", "Le lieu"], i: "On donne un nom.", e: "مُحَمَّدًا est le nom donné." },
+        { q: "Dans سَمَّى الْأَبُ ابْنَهُ مُحَمَّدًا, que veut dire le 2e complément ?", o: ["Le nom donné", "La personne qui reçoit", "Le lieu"], i: "On donne un nom.", e: "مُحَمَّدًا est le nom donné." },
       ],
       secret: {
         titre: "Deux accusatifs de suite : la personne d'abord",

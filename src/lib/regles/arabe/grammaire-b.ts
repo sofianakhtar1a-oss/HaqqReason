@@ -97,11 +97,11 @@ export const AR_GRAMMAIRE_B: Lecon[] = [
       legende: { a: "le pronom relatif", o: "le pronom de rappel (عَائِدٌ), qui reprend le nom" },
       etapes: [
         { p: "جَاءَ الرَّجُلُ [a:الَّذِي] سَافَرَ أَمْسِ.", n: "الَّذِي (masculin singulier) : le relatif est le sujet de سَافَرَ, pas de rappel." },
-        { p: "قَرَأْتُ الْكِتَابَ [a:الَّذِي] اِشْتَرَيْتُ[o:هُ].", n: "Le livre est l'objet de اِشْتَرَيْتُ : le pronom ـهُ le reprend, et on le garde (avec une préposition, il est toujours obligatoire)." },
+        { p: "قَرَأْتُ الْكِتَابَ [a:الَّذِي] اشْتَرَيْتُ[o:هُ].", n: "Le livre est l'objet de اِشْتَرَيْتُ : le pronom ـهُ le reprend, et on le garde (avec une préposition, il est toujours obligatoire)." },
         { p: "ذَهَبْتُ إِلَى الْمَدْرَسَةِ [a:الَّتِي] تَعَلَّمْتُ [o:فِيهَا].", n: "الَّتِي (féminin singulier) ; le rappel peut être une préposition + pronom : فِيهَا." },
         { p: "الْكُتُبُ [a:الَّتِي] قَرَأْتُ[o:هَا] مُفِيدَةٌ.", n: "Un pluriel de choses est un féminin singulier : الَّتِي et ـهَا." },
-        { p: "جَاءَ الطَّالِبَانِ [a:اللَّذَانِ] نَجَحَا، وَالطَّالِبَتَانِ [a:اللَّتَانِ] اِجْتَهَدَتَا.", n: "Les duels : اللَّذَانِ (masculin) et اللَّتَانِ (féminin) au nominatif." },
-        { p: "[a:مَنِ] اِجْتَهَدَ نَجَحَ. أَعْجَبَنِي [a:مَا] قُلْتَ.", n: "مَنْ : celui qui (une personne). مَا : ce que (une chose). Ils n'ont pas besoin de nom devant eux." },
+        { p: "جَاءَ الطَّالِبَانِ [a:اللَّذَانِ] نَجَحَا، وَالطَّالِبَتَانِ [a:اللَّتَانِ] اجْتَهَدَتَا.", n: "Les duels : اللَّذَانِ (masculin) et اللَّتَانِ (féminin) au nominatif." },
+        { p: "[a:مَنِ] اجْتَهَدَ نَجَحَ. أَعْجَبَنِي [a:مَا] قُلْتَ.", n: "مَنْ : celui qui (une personne). مَا : ce que (une chose). Ils n'ont pas besoin de nom devant eux." },
       ],
     },
     defi: [

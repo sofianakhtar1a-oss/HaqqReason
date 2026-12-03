@@ -12,7 +12,7 @@
   "minutes": 17,
   "chapitres": 12,
   "longue": true,
-  "version": "2d7e515a76"
+  "version": "27469f5a70"
  },
  {
   "id": "ar-le-chat-de-la-bibliotheque",
@@ -185,7 +185,7 @@
   "mots": 1342,
   "minutes": 21,
   "chapitres": 10,
-  "version": "6739c61f57"
+  "version": "215b4e924c"
  },
  {
   "id": "ar-la-voix-de-l-oasis",
@@ -200,7 +200,7 @@
   "minutes": 30,
   "chapitres": 16,
   "longue": true,
-  "version": "369513a40e"
+  "version": "a47490f8ff"
  },
  {
   "id": "ar-le-manuscrit-de-tombouctou",
@@ -214,7 +214,7 @@
   "mots": 1210,
   "minutes": 19,
   "chapitres": 10,
-  "version": "96cf7d88e3"
+  "version": "e578828d50"
  },
  {
   "id": "ar-le-pilote-des-moussons",
@@ -243,7 +243,7 @@
   "mots": 1436,
   "minutes": 19,
   "chapitres": 10,
-  "version": "746d55fb2b"
+  "version": "e09e62cacf"
  },
  {
   "id": "ar-la-ville-des-ponts",
@@ -273,7 +273,7 @@
   "minutes": 34,
   "chapitres": 18,
   "longue": true,
-  "version": "c758423042"
+  "version": "f2533eec80"
  },
  {
   "id": "ar-l-encre-et-le-temps",
@@ -288,7 +288,7 @@
   "minutes": 35,
   "chapitres": 18,
   "longue": true,
-  "version": "4fa57470de"
+  "version": "fc00cabc61"
  },
  {
   "id": "ar-la-derniere-caravane",
@@ -303,7 +303,7 @@
   "minutes": 28,
   "chapitres": 18,
   "longue": true,
-  "version": "e883a4897c"
+  "version": "0ae49f8a70"
  },
  {
   "id": "ar-la-maison-aux-moucharabiehs",
@@ -317,6 +317,6 @@
   "mots": 1624,
   "minutes": 19,
   "chapitres": 10,
-  "version": "02b557f88d"
+  "version": "0b53c40107"
  }
 ]

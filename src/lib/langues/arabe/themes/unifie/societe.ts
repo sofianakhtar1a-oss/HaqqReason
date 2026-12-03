@@ -22,7 +22,7 @@ ar:frequence:duwali | دُوَلِيٌّ | international | adj | A1 | duwalī | 
 ar:frequence:alami | عَالَمِيٌّ | mondial | adj | A1 | ʿālamī | عَالَمِيَّةٌ | شَارَكَ الْفَرِيقُ فِي بُطُولَةٍ عَالَمِيَّةٍ. | L'équipe a participé à un championnat mondial.
 ar:frequence:watani | وَطَنِيٌّ | national, patriotique | adj | A1 | waṭanī | وَطَنِيَّةٌ · وَطَنِيُّونَ | نَحْتَفِلُ بِالْعِيدِ الْوَطَنِيِّ كُلَّ عَامٍ. | Nous célébrons la fête nationale chaque année.
 ar:frequence:siyasi | سِيَاسِيٌّ | politique ; homme politique | adj | A1 | siyāsī | سِيَاسِيَّةٌ · سِيَاسِيُّونَ | قَرَأْتُ مَقَالًا سِيَاسِيًّا فِي الْجَرِيدَةِ. | J'ai lu un article politique dans le journal.
-ar:frequence:ijtimai | اِجْتِمَاعِيٌّ | social | adj | A1 | ijtimāʿī | اِجْتِمَاعِيَّةٌ | لِلْمُسْلِمِ حَيَاةٌ اِجْتِمَاعِيَّةٌ نَشِيطَةٌ. | Le musulman a une vie sociale active.
+ar:frequence:ijtimai | اِجْتِمَاعِيٌّ | social | adj | A1 | ijtimāʿī | اِجْتِمَاعِيَّةٌ | لِلْمُسْلِمِ حَيَاةٌ اجْتِمَاعِيَّةٌ نَشِيطَةٌ. | Le musulman a une vie sociale active.
 ar:frequence:shabiyy | شَعْبِيٌّ | populaire | adj | A1 | shaʿbī | شَعْبِيَّةٌ | نُحِبُّ الْأَكْلَاتِ الشَّعْبِيَّةَ. | Nous aimons les plats populaires.
 ar:frequence:muwafaqa | مُوَافَقَةٌ | accord, approbation | n | A1 | muwāfaqa | مُوَافَقَاتٌ | أَخَذْتُ مُوَافَقَةَ وَالِدِي عَلَى السَّفَرِ. | J'ai obtenu l'accord de mon père pour voyager.
 ar:frequence:rafd | رَفْضٌ | refus | n | A1 | rafḍ | - | كَانَ رَفْضُهُ وَاضِحًا. | Son refus était clair.
@@ -31,8 +31,8 @@ ar:frequence:riasa | رِئَاسَةٌ | présidence | n | A1 | riʾāsa | رِ
 ar:frequence:riasi | رِئَاسِيٌّ | présidentiel | adj | A1 | riʾāsī | رِئَاسِيَّةٌ | يَسْكُنُ الرَّئِيسُ فِي الْقَصْرِ الرِّئَاسِيِّ. | Le président habite dans le palais présidentiel.
 ar:frequence:jumhuriyya | جُمْهُورِيَّةٌ | république | n | A1 | jumhūriyya | جُمْهُورِيَّاتٌ | تَحَوَّلَتِ الْمَمْلَكَةُ إِلَى جُمْهُورِيَّةٍ. | Le royaume est devenu une république.
 ar:frequence:wilaya | وِلَايَةٌ | province, État (d'une fédération) ; tutelle, mandat | n | A1 | wilāya | وِلَايَاتٌ | يَعِيشُ أَخِي فِي وِلَايَةٍ بَعِيدَةٍ. | Mon frère vit dans une province éloignée.
-ar:frequence:ittifaqiyya | اِتِّفَاقِيَّةٌ | convention, accord | n | A1 | ittifāqiyya | اِتِّفَاقِيَّاتٌ | وَقَّعَتِ الدَّوْلَتَانِ اِتِّفَاقِيَّةً جَدِيدَةً. | Les deux pays ont signé une nouvelle convention.
-ar:frequence:ittihad | اِتِّحَادٌ | union, fédération | n | A1 | ittiḥād | اِتِّحَادَاتٌ | اِتِّحَادُ الْكُتَّابِ يَعْقِدُ اِجْتِمَاعًا كُلَّ شَهْرٍ. | L'union des écrivains tient une réunion chaque mois.
+ar:frequence:ittifaqiyya | اِتِّفَاقِيَّةٌ | convention, accord | n | A1 | ittifāqiyya | اِتِّفَاقِيَّاتٌ | وَقَّعَتِ الدَّوْلَتَانِ اتِّفَاقِيَّةً جَدِيدَةً. | Les deux pays ont signé une nouvelle convention.
+ar:frequence:ittihad | اِتِّحَادٌ | union, fédération | n | A1 | ittiḥād | اِتِّحَادَاتٌ | اِتِّحَادُ الْكُتَّابِ يَعْقِدُ اجْتِمَاعًا كُلَّ شَهْرٍ. | L'union des écrivains tient une réunion chaque mois.
 ar:frequence:muwajaha | مُوَاجَهَةٌ | confrontation | n | A1 | muwājaha | مُوَاجَهَاتٌ | لَا بُدَّ مِنْ مُوَاجَهَةِ الْمُشْكِلَةِ بِشَجَاعَةٍ. | Il faut affronter le problème avec courage.
 ar:frequence:nasr | نَصْرٌ | victoire, secours | n | A1 | naṣr | - | الصَّبْرُ سَبِيلُ النَّصْرِ. | La patience est le chemin de la victoire.
 ar:frequence:dam | دَعْمٌ | soutien | n | A1 | daʿm | - | نَشْكُرُكُمْ عَلَى دَعْمِكُمْ لَنَا. | Nous vous remercions de votre soutien.
@@ -69,9 +69,9 @@ ar:frequence:mutadil | مُعْتَدِلٌ | modéré, tempéré | adj | A2 | m
 ar:frequence:malaki | مَلَكِيٌّ | royal ; royaliste | adj | A2 | malakī | مَلَكِيَّةٌ | صَدَرَ مَرْسُومٌ مَلَكِيٌّ جَدِيدٌ. | Un nouveau décret royal a été publié.
 ar:frequence:mamlaka | مَمْلَكَةٌ | royaume | n | A2 | mamlaka | مَمَالِكُ | حَكَمَ الْمَلِكُ الْمَمْلَكَةَ سَنَوَاتٍ طَوِيلَةً. | Le roi a gouverné le royaume pendant de longues années.
 ar:frequence:imara | إِمَارَةٌ | émirat, principauté | n | A2 | imāra | إِمَارَاتٌ | حَكَمَ الْأَمِيرُ الْإِمَارَةَ بِالْعَدْلِ. | L'émir a gouverné l'émirat avec justice.
-ar:frequence:inqilab | اِنْقِلَابٌ | coup d'État, renversement | n | A2 | inqilāb | اِنْقِلَابَاتٌ | وَقَعَ اِنْقِلَابٌ عَسْكَرِيٌّ فِي الْبِلَادِ. | Un coup d'État militaire a eu lieu dans le pays.
-ar:frequence:intifada | اِنْتِفَاضَةٌ | soulèvement ; insurrection | n | A2 | intifāḍa | اِنْتِفَاضَاتٌ | قَامَتِ اِنْتِفَاضَةٌ شَعْبِيَّةٌ ضِدَّ الظُّلْمِ. | Un soulèvement populaire a eu lieu contre l'injustice.
-ar:frequence:istifta | اِسْتِفْتَاءٌ | référendum | n | A2 | istiftāʾ | اِسْتِفْتَاءَاتٌ | أَجْرَتِ الدَّوْلَةُ اِسْتِفْتَاءً حَوْلَ الدُّسْتُورِ. | L'État a organisé un référendum sur la constitution.
+ar:frequence:inqilab | اِنْقِلَابٌ | coup d'État, renversement | n | A2 | inqilāb | اِنْقِلَابَاتٌ | وَقَعَ انْقِلَابٌ عَسْكَرِيٌّ فِي الْبِلَادِ. | Un coup d'État militaire a eu lieu dans le pays.
+ar:frequence:intifada | اِنْتِفَاضَةٌ | soulèvement ; insurrection | n | A2 | intifāḍa | اِنْتِفَاضَاتٌ | قَامَتِ انْتِفَاضَةٌ شَعْبِيَّةٌ ضِدَّ الظُّلْمِ. | Un soulèvement populaire a eu lieu contre l'injustice.
+ar:frequence:istifta | اِسْتِفْتَاءٌ | référendum | n | A2 | istiftāʾ | اِسْتِفْتَاءَاتٌ | أَجْرَتِ الدَّوْلَةُ اسْتِفْتَاءً حَوْلَ الدُّسْتُورِ. | L'État a organisé un référendum sur la constitution.
 ar:frequence:istiqrar | اِسْتِقْرَارٌ | stabilité | n | A2 | istiqrār | - | تَحْتَاجُ الْبِلَادُ إِلَى الِاسْتِقْرَارِ وَالْأَمْنِ. | Le pays a besoin de stabilité et de sécurité.
 ar:frequence:intima | اِنْتِمَاءٌ | appartenance | n | A2 | intimāʾ | - | يَشْعُرُ الْمُسْلِمُ بِالِانْتِمَاءِ إِلَى أُمَّتِهِ. | Le musulman éprouve un sentiment d'appartenance à sa communauté.
 ar:frequence:tajammu | تَجَمُّعٌ | rassemblement | n | A2 | tajammuʿ | تَجَمُّعَاتٌ | شَاهَدْنَا تَجَمُّعًا كَبِيرًا أَمَامَ الْمَسْجِدِ. | Nous avons vu un grand rassemblement devant la mosquée.
@@ -100,7 +100,7 @@ ar:frequence:aqiba | عَقِبَ | à la suite de, après | prep | A2 | ʿaqiba
 ar:frequence:mukafaha | مُكَافَحَةٌ | lutte | n | A2 | mukāfaḥa | - | تَعْمَلُ الدَّوْلَةُ عَلَى مُكَافَحَةِ الْفَقْرِ. | L'État œuvre à la lutte contre la pauvreté.
 ar:frequence:mubahathat | مُبَاحَثَاتٌ | négociations, pourparlers | n | A2 | mubāḥathāt | - | بَدَأَتِ الْمُبَاحَثَاتُ بَيْنَ الْوَفْدَيْنِ. | Les pourparlers ont commencé entre les deux délégations.
 ar:frequence:muhadathat | مُحَادَثَاتٌ | entretiens, conversations | n | A2 | muḥādathāt | - | أَجْرَى الْوَزِيرَانِ مُحَادَثَاتٍ طَوِيلَةً. | Les deux ministres ont mené de longs entretiens.
-ar:frequence:istiqala | اِسْتِقَالَةٌ | démission | n | A2 | istiqāla | اِسْتِقَالَاتٌ | قَدَّمَ الْوَزِيرُ اِسْتِقَالَتَهُ أَمْسِ. | Le ministre a présenté sa démission hier.
+ar:frequence:istiqala | اِسْتِقَالَةٌ | démission | n | A2 | istiqāla | اِسْتِقَالَاتٌ | قَدَّمَ الْوَزِيرُ اسْتِقَالَتَهُ أَمْسِ. | Le ministre a présenté sa démission hier.
 ar:frequence:tayin | تَعْيِينٌ | nomination | n | A2 | taʿyīn | تَعْيِينَاتٌ | صَدَرَ قَرَارُ تَعْيِينِ مُدِيرٍ جَدِيدٍ. | La décision de nommer un nouveau directeur a été publiée.
 ar:frequence:mulk | مُلْكٌ | royauté, souveraineté | n | A2 | mulk | - | لِلّٰهِ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ. | À Dieu la souveraineté des cieux et de la terre.
 ar:frequence:tazayada | تَزَايَدَ | s'accroître | v | A2 | tazāyada | يَتَزَايَدُ · تَزَايُدٌ | يَتَزَايَدُ عَدَدُ السُّكَّانِ كُلَّ سَنَةٍ. | Le nombre d'habitants s'accroît chaque année.
@@ -115,7 +115,7 @@ ar:societe:kalimat-al-murur | كَلِمَةُ الْمُرُورِ | mot de pas
 ar:societe:aghlaqa-al-bab-bil-miftah | أَغْلَقَ الْبَابَ بِالْمِفْتَاحِ | fermer la porte à clé | expr | A2 | aghlaqa al-bāb bil-miftāḥ | - | أَغْلَقْتُ الْبَابَ بِالْمِفْتَاحِ قَبْلَ الْخُرُوجِ. | J'ai fermé la porte à clé avant de sortir.
 ar:societe:ardiyya-zaliqa | أَرْضِيَّةٌ زَلِقَةٌ | sol glissant | n | A2 | arḍiyya zaliqa | أَرْضِيَّاتٌ زَلِقَةٌ | الْأَرْضِيَّةُ زَلِقَةٌ، فَاحْذَرْ. | Le sol est glissant, fais attention.
 ar:societe:sawwata-li-salih | صَوَّتَ لِصَالِحِ | voter pour | expr | A2 | ṣawwata li-ṣāliḥ | - | صَوَّتَ أَبِي لِصَالِحِ الْمُرَشَّحِ الشَّابِّ. | Mon père a voté pour le jeune candidat.
-ar:societe:istimarat-at-tasjil | اِسْتِمَارَةُ التَّسْجِيلِ | formulaire d'inscription | n | A2 | istimārat at-tasjīl | اِسْتِمَارَاتُ التَّسْجِيلِ | مَلَأْتُ اِسْتِمَارَةَ التَّسْجِيلِ فِي الْجَامِعَةِ. | J'ai rempli le formulaire d'inscription à l'université.
+ar:societe:istimarat-at-tasjil | اِسْتِمَارَةُ التَّسْجِيلِ | formulaire d'inscription | n | A2 | istimārat at-tasjīl | اِسْتِمَارَاتُ التَّسْجِيلِ | مَلَأْتُ اسْتِمَارَةَ التَّسْجِيلِ فِي الْجَامِعَةِ. | J'ai rempli le formulaire d'inscription à l'université.
 ar:societe:rais | رَئِيسٌ | président, chef | n | B1 | raʾīs | رُؤَسَاءُ | اِجْتَمَعَ الرَّئِيسُ بِالْوُزَرَاءِ. | Le président s'est réuni avec les ministres.
 ar:societe:hukuma | حُكُومَةٌ | gouvernement | n | B1 | ḥukūma | حُكُومَاتٌ | اِجْتَمَعَتِ الْحُكُومَةُ الْيَوْمَ. | Le gouvernement s'est réuni aujourd'hui.
 ar:societe:mujtama | مُجْتَمَعٌ | société | n | B1 | mujtamaʿ | مُجْتَمَعَاتٌ | يَحْتَاجُ الْمُجْتَمَعُ إِلَى التَّعَاوُنِ. | La société a besoin de coopération.
@@ -142,11 +142,11 @@ ar:frequence:fajjara | فَجَّرَ | faire exploser | v | B1 | fajjara | يُ
 ar:frequence:hasara | حَاصَرَ | assiéger, encercler | v | B1 | ḥāṣara | يُحَاصِرُ · حِصَارٌ | حَاصَرَ الْجَيْشُ الْقَلْعَةَ. | L'armée a assiégé la citadelle.
 ar:frequence:istahdafa | اِسْتَهْدَفَ | viser, cibler | v | B1 | istahdafa | يَسْتَهْدِفُ · اِسْتِهْدَافٌ | يَسْتَهْدِفُ الْإِعْلَانُ الشَّبَابَ. | La publicité cible les jeunes.
 ar:frequence:bashar | بَشَرٌ | humains, mortels | n | B1 | bashar | - | جَمِيعُ الْبَشَرِ يَحْتَاجُونَ إِلَى الْمَاءِ. | Tous les humains ont besoin d'eau.
-ar:frequence:ihtijaj | اِحْتِجَاجٌ | protestation | n | B1 | iḥtijāj | اِحْتِجَاجَاتٌ | خَرَجَ النَّاسُ فِي اِحْتِجَاجٍ سِلْمِيٍّ. | Les gens sont sortis dans une protestation pacifique.
+ar:frequence:ihtijaj | اِحْتِجَاجٌ | protestation | n | B1 | iḥtijāj | اِحْتِجَاجَاتٌ | خَرَجَ النَّاسُ فِي احْتِجَاجٍ سِلْمِيٍّ. | Les gens sont sortis dans une protestation pacifique.
 ar:frequence:idrab | إِضْرَابٌ | grève | n | B1 | iḍrāb | إِضْرَابَاتٌ | بَدَأَ الْعُمَّالُ إِضْرَابًا عَنِ الْعَمَلِ. | Les ouvriers ont commencé une grève.
 ar:frequence:tatarruf | تَطَرُّفٌ | extrémisme ; radicalisation | n | B1 | taṭarruf | - | الْجَهْلُ يُؤَدِّي إِلَى التَّطَرُّفِ. | L'ignorance mène à l'extrémisme.
 ar:frequence:tasamuh | تَسَامُحٌ | tolérance | n | B1 | tasāmuḥ | - | الْإِسْلَامُ دِينُ التَّسَامُحِ وَالرَّحْمَةِ. | L'islam est la religion de la tolérance et de la miséricorde.
-ar:frequence:inqisam | اِنْقِسَامٌ | division | n | B1 | inqisām | اِنْقِسَامَاتٌ | يُضْعِفُ اِنْقِسَامُ الصَّفِّ الْجَمَاعَةَ. | La division des rangs affaiblit le groupe.
+ar:frequence:inqisam | اِنْقِسَامٌ | division | n | B1 | inqisām | اِنْقِسَامَاتٌ | يُضْعِفُ انْقِسَامُ الصَّفِّ الْجَمَاعَةَ. | La division des rangs affaiblit le groupe.
 ar:frequence:hudna | هُدْنَةٌ | trêve ; armistice | n | B1 | hudna | هُدَنٌ | أَعْلَنَ الطَّرَفَانِ هُدْنَةً مُؤَقَّتَةً. | Les deux parties ont annoncé une trêve provisoire.
 ar:frequence:tanazala | تَنَازَلَ | renoncer, céder | v | B1 | tanāzala | يَتَنَازَلُ · تَنَازُلٌ | تَنَازَلَ الرَّجُلُ عَنْ حَقِّهِ. | L'homme a renoncé à son droit.
 ar:frequence:thara | ثَارَ | se soulever, se révolter | v | B1 | thāra | يَثُورُ · ثَوْرَةٌ | ثَارَ الشَّعْبُ عَلَى الظُّلْمِ. | Le peuple s'est soulevé contre l'injustice.
@@ -161,7 +161,7 @@ ar:frequence:sulh | صُلْحٌ | réconciliation, accord de paix | n | B1 | �
 ar:frequence:tahaluf | تَحَالُفٌ | alliance | n | B1 | taḥāluf | تَحَالُفَاتٌ | تَشَكَّلَ تَحَالُفٌ بَيْنَ الْحِزْبَيْنِ. | Une alliance s'est formée entre les deux partis.
 ar:frequence:ghaza | غَزَا | envahir, mener une expédition | v | B1 | ghazā | يَغْزُو · غَزْوٌ | غَزَا الْجَيْشُ الْبِلَادَ الْمُجَاوِرَةَ. | L'armée a envahi le pays voisin.
 ar:frequence:adraba | أَضْرَبَ | faire grève | v | B1 | aḍraba | يُضْرِبُ · إِضْرَابٌ | أَضْرَبَ الْعُمَّالُ عَنِ الْعَمَلِ يَوْمَيْنِ. | Les ouvriers ont fait grève pendant deux jours.
-ar:frequence:istislam | اِسْتِسْلَامٌ | reddition, soumission ; capitulation | n | B1 | istislām | - | رَفَضَ الْقَائِدُ فِكْرَةَ اِسْتِسْلَامِ الْجَيْشِ. | Le commandant a rejeté l'idée de la reddition de l'armée.
+ar:frequence:istislam | اِسْتِسْلَامٌ | reddition, soumission ; capitulation | n | B1 | istislām | - | رَفَضَ الْقَائِدُ فِكْرَةَ اسْتِسْلَامِ الْجَيْشِ. | Le commandant a rejeté l'idée de la reddition de l'armée.
 ar:frequence:tamarrud | تَمَرُّدٌ | rébellion ; mutinerie | n | B1 | tamarrud | - | قَمَعَ الْجَيْشُ التَّمَرُّدَ فِي الْجَنُوبِ. | L'armée a réprimé la rébellion dans le sud.
 ar:frequence:maskan | مَسْكَنٌ | logement, habitation | n | B1 | maskan | مَسَاكِنُ | يَبْحَثُ الطَّالِبُ عَنْ مَسْكَنٍ قَرِيبٍ مِنَ الْجَامِعَةِ. | L'étudiant cherche un logement proche de l'université.
 ar:frequence:mawtin | مَوْطِنٌ | pays natal, lieu d'origine | n | B1 | mawṭin | مَوَاطِنُ | عَادَ الْمُهَاجِرُ إِلَى مَوْطِنِهِ بَعْدَ سَنَوَاتٍ. | L'émigré est retourné dans son pays natal après des années.
@@ -176,7 +176,7 @@ ar:frequence:taifa | طَائِفَةٌ | communauté confessionnelle, groupe | 
 ar:frequence:nukhba | نُخْبَةٌ | élite | n | B1 | nukhba | نُخَبٌ | اِجْتَمَعَتِ النُّخْبَةُ الْمُثَقَّفَةُ فِي الْعَاصِمَةِ. | L'élite intellectuelle s'est réunie dans la capitale.
 ar:frequence:tawari | طَوَارِئُ | urgences | n | B1 | ṭawāriʾ | - | أُعْلِنَتْ حَالَةُ الطَّوَارِئِ فِي الْمَدِينَةِ. | L'état d'urgence a été déclaré dans la ville.
 ar:frequence:wafd | وَفْدٌ | délégation | n | B1 | wafd | وُفُودٌ | وَصَلَ الْوَفْدُ الرَّسْمِيُّ إِلَى الْعَاصِمَةِ. | La délégation officielle est arrivée dans la capitale.
-ar:frequence:ahli | أَهْلِيٌّ | privé, civil, familial ; autochtone, indigène | adj | B1 | ahlī | أَهْلِيَّةٌ · أَهْلِيُّونَ | يَدْرُسُ اِبْنِي فِي مَدْرَسَةٍ أَهْلِيَّةٍ. | Mon fils étudie dans une école privée.
+ar:frequence:ahli | أَهْلِيٌّ | privé, civil, familial ; autochtone, indigène | adj | B1 | ahlī | أَهْلِيَّةٌ · أَهْلِيُّونَ | يَدْرُسُ ابْنِي فِي مَدْرَسَةٍ أَهْلِيَّةٍ. | Mon fils étudie dans une école privée.
 ar:frequence:asri | عَصْرِيٌّ | moderne | adj | B1 | ʿaṣrī | عَصْرِيَّةٌ · عَصْرِيُّونَ | بَنَيْنَا بَيْتًا عَصْرِيًّا قُرْبَ الْبَحْرِ. | Nous avons construit une maison moderne près de la mer.
 ar:frequence:almani | عَلْمَانِيٌّ | laïque | adj | B1 | ʿalmānī | عَلْمَانِيَّةٌ · عَلْمَانِيُّونَ | يُنَاقِشُ الْمُفَكِّرُونَ فِكْرَةَ الدَّوْلَةِ الْعَلْمَانِيَّةِ. | Les penseurs discutent l'idée de l'État laïque.
 ar:frequence:unsuriyya | عُنْصُرِيَّةٌ | racisme | n | B1 | ʿunṣuriyya | - | يَرْفُضُ الْإِسْلَامُ الْعُنْصُرِيَّةَ وَالتَّمْيِيزَ. | L'islam rejette le racisme et la discrimination.
@@ -232,10 +232,10 @@ ar:societe:naib-ar-rais | نَائِبُ الرَّئِيسِ | vice-président 
 ar:societe:rais-al-baladiyya | رَئِيسُ الْبَلَدِيَّةِ | maire | n | B1 | raʾīs al-baladiyya | رُؤَسَاءُ الْبَلَدِيَّةِ | وَعَدَ رَئِيسُ الْبَلَدِيَّةِ بِتَنْظِيفِ الشَّوَارِعِ. | Le maire a promis de nettoyer les rues.
 ar:societe:dimuqrati | دِيمُقْرَاطِيٌّ | démocratique ; démocrate | adj | B1 | dīmuqrāṭī | دِيمُقْرَاطِيَّةٌ | الْبَلَدُ دِيمُقْرَاطِيٌّ وَالشَّعْبُ يَنْتَخِبُ رَئِيسَهُ. | Le pays est démocratique et le peuple élit son président.
 ar:societe:shahada-milad | شَهَادَةُ مِيلَادٍ | acte de naissance | n | B1 | shahāda mīlād | شَهَادَاتُ مِيلَادٍ | أَحْضَرَ الْأَبُ شَهَادَةَ مِيلَادِ الطِّفْلِ. | Le père a apporté l'acte de naissance de l'enfant.
-ar:societe:markaz-ijtimai | مَرْكَزٌ اِجْتِمَاعِيٌّ | centre social, centre communautaire | n | B1 | markaz ijtimāʿī | مَرَاكِزُ اِجْتِمَاعِيَّةٌ | تُقَامُ دُرُوسٌ لِلْكِبَارِ فِي الْمَرْكَزِ الِاجْتِمَاعِيِّ. | Des cours pour adultes sont donnés au centre social.
+ar:societe:markaz-ijtimai | مَرْكَزٌ اجْتِمَاعِيٌّ | centre social, centre communautaire | n | B1 | markaz ijtimāʿī | مَرَاكِزُ اجْتِمَاعِيَّةٌ | تُقَامُ دُرُوسٌ لِلْكِبَارِ فِي الْمَرْكَزِ الِاجْتِمَاعِيِّ. | Des cours pour adultes sont donnés au centre social.
 ar:societe:as-sayyida-al-ula | السَّيِّدَةُ الْأُولَى | première dame | n | B1 | as-sayyida al-ūlā | - | اِفْتَتَحَتِ السَّيِّدَةُ الْأُولَى مَدْرَسَةً جَدِيدَةً. | La première dame a inauguré une nouvelle école.
 ar:societe:ithbat-unwan | إِثْبَاتُ عُنْوَانٍ | justificatif de domicile | n | B1 | ithbāt ʿunwān | - | أَحْتَاجُ إِلَى إِثْبَاتِ عُنْوَانٍ لِفَتْحِ حِسَابٍ. | J'ai besoin d'un justificatif de domicile pour ouvrir un compte.
-ar:societe:hamla-intikhabiyya | حَمْلَةٌ اِنْتِخَابِيَّةٌ | campagne électorale | n | B1 | ḥamla intikhābiyya | حَمَلَاتٌ اِنْتِخَابِيَّةٌ | بَدَأَتِ الْحَمْلَةُ الِانْتِخَابِيَّةُ فِي الْمَدِينَةِ. | La campagne électorale a commencé dans la ville.
+ar:societe:hamla-intikhabiyya | حَمْلَةٌ انْتِخَابِيَّةٌ | campagne électorale | n | B1 | ḥamla intikhābiyya | حَمَلَاتٌ انْتِخَابِيَّةٌ | بَدَأَتِ الْحَمْلَةُ الِانْتِخَابِيَّةُ فِي الْمَدِينَةِ. | La campagne électorale a commencé dans la ville.
 ar:societe:tatawwaa | تَطَوَّعَ | se porter volontaire, faire du bénévolat | v | B1 | taṭawwaʿa | يَتَطَوَّعُ · تَطَوُّعٌ | تَطَوَّعَ الطُّلَّابُ لِتَنْظِيفِ الشَّاطِئِ. | Les élèves se sont portés volontaires pour nettoyer la plage.
 ar:societe:faaliyya-khayriyya | فَعَالِيَّةٌ خَيْرِيَّةٌ | événement caritatif | n | B1 | faʿāliyya khayriyya | فَعَالِيَّاتٌ خَيْرِيَّةٌ | نَظَّمَتِ الْمَدْرَسَةُ فَعَالِيَّةً خَيْرِيَّةً. | L'école a organisé un événement caritatif.
 ar:societe:ghayr-muqfal | غَيْرُ مُقْفَلٍ | déverrouillé | adj | B1 | ghayr muqfal | غَيْرُ مُقْفَلَةٍ | وَجَدْتُ الْبَابَ غَيْرَ مُقْفَلٍ. | J'ai trouvé la porte déverrouillée.
@@ -244,7 +244,7 @@ ar:societe:maqad-atfal | مَقْعَدُ أَطْفَالٍ | siège auto (pour
 ar:societe:ramz-al-aman | رَمْزُ الْأَمَانِ | code de sécurité | n | B1 | ramz al-amān | رُمُوزُ الْأَمَانِ | أَدْخِلْ رَمْزَ الْأَمَانِ الْمَكْتُوبَ عَلَى الْبِطَاقَةِ. | Saisis le code de sécurité écrit sur la carte.
 ar:societe:lafitat-tahdhir | لَافِتَةُ تَحْذِيرٍ | panneau d'avertissement | n | B1 | lāfitat taḥdhīr | لَافِتَاتُ تَحْذِيرٍ | عَلَّقَ الْعُمَّالُ لَافِتَةَ تَحْذِيرٍ عَلَى الْبَابِ. | Les ouvriers ont accroché un panneau d'avertissement sur la porte.
 ar:societe:intabih-lil-fajwa | اِنْتَبِهْ لِلْفَجْوَةِ | attention à l'écart (entre le train et le quai) | expr | B1 | intabih lil-fajwa | - | تَقُولُ اللَّافِتَةُ: اِنْتَبِهْ لِلْفَجْوَةِ بَيْنَ الْقِطَارِ وَالرَّصِيفِ. | Le panneau dit : « Attention à l'écart entre le train et le quai. »
-ar:societe:akhsaiyy-ijtimaiyy | أَخْصَائِيٌّ اِجْتِمَاعِيٌّ | assistant social | n | B1 | akhṣāʾī ijtimāʿī | أَخْصَائِيُّونَ اِجْتِمَاعِيُّونَ | زَارَتِ الْأَخْصَائِيَّةُ الِاجْتِمَاعِيَّةُ الْأُسْرَةَ الْفَقِيرَةَ. | L'assistante sociale a rendu visite à la famille pauvre.
+ar:societe:akhsaiyy-ijtimaiyy | أَخْصَائِيٌّ اجْتِمَاعِيٌّ | assistant social | n | B1 | akhṣāʾī ijtimāʿī | أَخْصَائِيُّونَ اجْتِمَاعِيُّونَ | زَارَتِ الْأَخْصَائِيَّةُ الِاجْتِمَاعِيَّةُ الْأُسْرَةَ الْفَقِيرَةَ. | L'assistante sociale a rendu visite à la famille pauvre.
 ar:societe:hizb-siyasiyy | حِزْبٌ سِيَاسِيٌّ | parti politique | n | B1 | ḥizb siyāsī | أَحْزَابٌ سِيَاسِيَّةٌ | اِنْضَمَّ أَخِي إِلَى حِزْبٍ سِيَاسِيٍّ جَدِيدٍ. | Mon frère a rejoint un nouveau parti politique.
 ar:societe:waqqaa-arida | وَقَّعَ عَرِيضَةً | signer une pétition | expr | B1 | waqqaʿa ʿarīḍa | - | وَقَّعَ الْجِيرَانُ عَرِيضَةً ضِدَّ الضَّجِيجِ. | Les voisins ont signé une pétition contre le bruit.
 ar:societe:alaniyatan | عَلَانِيَةً | en public, ouvertement | adv | B1 | ʿalāniyatan | - | تَحَدَّثَ الْوَزِيرُ عَلَانِيَةً عَنِ الْمُشْكِلَةِ. | Le ministre a parlé ouvertement du problème.
@@ -292,7 +292,7 @@ ar:frequence:munadil | مُنَاضِلٌ | militant | n | B2 | munāḍil | م�
 ar:frequence:manzila | مَنْزِلَةٌ | rang, statut, étape | n | B2 | manzila | مَنَازِلُ | لِلْعِلْمِ مَنْزِلَةٌ عَظِيمَةٌ فِي الْإِسْلَامِ. | Le savoir a un rang élevé dans l'islam.
 ar:frequence:hilf | حِلْفٌ | alliance, pacte, serment | n | B2 | ḥilf | أَحْلَافٌ | عَقَدَتِ الْقَبِيلَتَانِ حِلْفًا بَيْنَهُمَا. | Les deux tribus ont conclu une alliance entre elles.
 ar:frequence:baya | بَيْعَةٌ | serment d'allégeance | n | B2 | bayʿa | بَيْعَاتٌ | أَخَذَ الْخَلِيفَةُ الْبَيْعَةَ مِنَ النَّاسِ. | Le calife a reçu le serment d'allégeance des gens.
-ar:frequence:rashshaha | رَشَّحَ | présenter comme candidat | v | B2 | rashshaḥa | يُرَشِّحُ · تَرْشِيحٌ | رَشَّحَ الْحِزْبُ اِمْرَأَةً لِرِئَاسَةِ الْبَلَدِيَّةِ. | Le parti a présenté une femme comme candidate à la présidence de la municipalité.
+ar:frequence:rashshaha | رَشَّحَ | présenter comme candidat | v | B2 | rashshaḥa | يُرَشِّحُ · تَرْشِيحٌ | رَشَّحَ الْحِزْبُ امْرَأَةً لِرِئَاسَةِ الْبَلَدِيَّةِ. | Le parti a présenté une femme comme candidate à la présidence de la municipalité.
 ar:frequence:sallaha | سَلَّحَ | armer | v | B2 | sallaḥa | يُسَلِّحُ · تَسْلِيحٌ | سَلَّحَتِ الدَّوْلَةُ جَيْشَهَا بِأَسْلِحَةٍ حَدِيثَةٍ. | L'État a armé son armée d'armes modernes.
 ar:frequence:talaub | تَلَاعُبٌ | manipulation | n | B2 | talāʿub | - | اِكْتَشَفَ الْمُفَتِّشُ تَلَاعُبًا فِي الْحِسَابَاتِ. | L'inspecteur a découvert une manipulation dans les comptes.
 ar:frequence:zaama-leadership | زَعَامَةٌ | leadership | n | B2 | zaʿāma | - | تَوَلَّى الرَّجُلُ زَعَامَةَ الْقَبِيلَةِ. | L'homme a pris la direction de la tribu.
@@ -331,7 +331,7 @@ ar:societe:shahada-wafa | شَهَادَةُ وَفَاةٍ | acte de décès | 
 ar:societe:arida | عَرِيضَةٌ | pétition, requête | n | B2 | ʿarīḍa | عَرَائِضُ | وَقَّعَ السُّكَّانُ عَرِيضَةً ضِدَّ بِنَاءِ الْمَصْنَعِ. | Les habitants ont signé une pétition contre la construction de l'usine.
 ar:societe:majlis-ash-shuyukh | مَجْلِسُ الشُّيُوخِ | sénat | n | B2 | majlis ash-shuyūkh | مَجَالِسُ الشُّيُوخِ | صَوَّتَ مَجْلِسُ الشُّيُوخِ عَلَى الْقَانُونِ الْجَدِيدِ. | Le Sénat a voté la nouvelle loi.
 ar:societe:iqtira | اِقْتِرَاعٌ | scrutin, vote | n | B2 | iqtirāʿ | - | يَبْدَأُ الِاقْتِرَاعُ صَبَاحًا وَيَنْتَهِي مَسَاءً. | Le scrutin commence le matin et finit le soir.
-ar:societe:markaz-iqtira | مَرْكَزُ اِقْتِرَاعٍ | bureau de vote | n | B2 | markaz iqtirāʿ | مَرَاكِزُ اِقْتِرَاعٍ | ذَهَبَ الْمُوَاطِنُونَ إِلَى مَرْكَزِ الِاقْتِرَاعِ. | Les citoyens sont allés au bureau de vote.
+ar:societe:markaz-iqtira | مَرْكَزُ اقْتِرَاعٍ | bureau de vote | n | B2 | markaz iqtirāʿ | مَرَاكِزُ اقْتِرَاعٍ | ذَهَبَ الْمُوَاطِنُونَ إِلَى مَرْكَزِ الِاقْتِرَاعِ. | Les citoyens sont allés au bureau de vote.
 ar:societe:diktaturiyya | دِكْتَاتُورِيَّةٌ | dictature | n | B2 | diktātūriyya | دِكْتَاتُورِيَّاتٌ | سَقَطَتِ الدِّكْتَاتُورِيَّةُ بَعْدَ الثَّوْرَةِ. | La dictature est tombée après la révolution.
 ar:societe:malakiyya | مَلَكِيَّةٌ | monarchie | n | B2 | malakiyya | مَلَكِيَّاتٌ | تَحْكُمُ الْمَلَكِيَّةُ هٰذَا الْبَلَدَ مُنْذُ قُرُونٍ. | La monarchie gouverne ce pays depuis des siècles.
 ar:societe:tafawut | تَفَاوُتٌ | inégalité, disparité | n | B2 | tafāwut | تَفَاوُتَاتٌ | يَزِيدُ التَّفَاوُتُ بَيْنَ الْأَغْنِيَاءِ وَالْفُقَرَاءِ. | L'inégalité entre riches et pauvres s'accroît.
@@ -347,18 +347,18 @@ ar:societe:sura-namatiyya | صُورَةٌ نَمَطِيَّةٌ | stéréotype
 ar:societe:iana | إِعَانَةٌ | aide, allocation | n | B2 | iʿāna | إِعَانَاتٌ | تَدْفَعُ الدَّوْلَةُ إِعَانَةً لِلْعَاطِلِينَ عَنِ الْعَمَلِ. | L'État verse une allocation aux chômeurs.
 ar:societe:tabaqa-mutawassita | طَبَقَةٌ مُتَوَسِّطَةٌ | classe moyenne | n | B2 | ṭabaqa mutawassiṭa | - | تَشْتَكِي الطَّبَقَةُ الْمُتَوَسِّطَةُ مِنْ غَلَاءِ الْأَسْعَارِ. | La classe moyenne se plaint de la cherté des prix.
 ar:societe:tabaqa-amila | طَبَقَةٌ عَامِلَةٌ | classe ouvrière | n | B2 | ṭabaqa ʿāmila | - | أَبْنَاءُ الطَّبَقَةِ الْعَامِلَةِ يَدْرُسُونَ فِي الْمَدَارِسِ الْعَامَّةِ. | Les enfants de la classe ouvrière étudient dans les écoles publiques.
-ar:societe:tabaqa-ijtimaiyya | طَبَقَةٌ اِجْتِمَاعِيَّةٌ | classe sociale | n | B2 | ṭabaqa ijtimāʿiyya | طَبَقَاتٌ اِجْتِمَاعِيَّةٌ | تَخْتَلِفُ الطَّبَقَاتُ الِاجْتِمَاعِيَّةُ فِي مُسْتَوَى الدَّخْلِ. | Les classes sociales diffèrent par le niveau de revenu.
-ar:societe:adala-ijtimaiyya | عَدَالَةٌ اِجْتِمَاعِيَّةٌ | justice sociale | n | B2 | ʿadāla ijtimāʿiyya | - | يَطْلُبُ الشَّعْبُ عَدَالَةً اِجْتِمَاعِيَّةً. | Le peuple réclame la justice sociale.
+ar:societe:tabaqa-ijtimaiyya | طَبَقَةٌ اجْتِمَاعِيَّةٌ | classe sociale | n | B2 | ṭabaqa ijtimāʿiyya | طَبَقَاتٌ اجْتِمَاعِيَّةٌ | تَخْتَلِفُ الطَّبَقَاتُ الِاجْتِمَاعِيَّةُ فِي مُسْتَوَى الدَّخْلِ. | Les classes sociales diffèrent par le niveau de revenu.
+ar:societe:adala-ijtimaiyya | عَدَالَةٌ اجْتِمَاعِيَّةٌ | justice sociale | n | B2 | ʿadāla ijtimāʿiyya | - | يَطْلُبُ الشَّعْبُ عَدَالَةً اجْتِمَاعِيَّةً. | Le peuple réclame la justice sociale.
 ar:societe:huquq-madaniyya | حُقُوقٌ مَدَنِيَّةٌ | droits civiques, droits civils | n | B2 | ḥuqūq madaniyya | - | يَطْلُبُ الْمُتَظَاهِرُونَ الْحُقُوقَ الْمَدَنِيَّةَ لِلْجَمِيعِ. | Les manifestants réclament les droits civiques pour tous.
 ar:societe:huquq-al-mara | حُقُوقُ الْمَرْأَةِ | droits des femmes | n | B2 | ḥuqūq al-marʾa | - | يُدَافِعُ كِتَابُهُ عَنْ حُقُوقِ الْمَرْأَةِ. | Son livre défend les droits des femmes.
-ar:societe:imtiyaz | اِمْتِيَازٌ | privilège | n | B2 | imtiyāz | اِمْتِيَازَاتٌ | لِلنُّوَّابِ اِمْتِيَازَاتٌ لَيْسَتْ لِلْمُوَاطِنِينَ الْآخَرِينَ. | Les députés ont des privilèges que n'ont pas les autres citoyens.
+ar:societe:imtiyaz | اِمْتِيَازٌ | privilège | n | B2 | imtiyāz | اِمْتِيَازَاتٌ | لِلنُّوَّابِ امْتِيَازَاتٌ لَيْسَتْ لِلْمُوَاطِنِينَ الْآخَرِينَ. | Les députés ont des privilèges que n'ont pas les autres citoyens.
 ar:societe:khidma-askariyya | خِدْمَةٌ عَسْكَرِيَّةٌ | service militaire | n | B2 | khidma ʿaskariyya | - | أَدَّى الشَّابُّ خِدْمَتَهُ الْعَسْكَرِيَّةَ فِي الْجَيْشِ. | Le jeune homme a fait son service militaire dans l'armée.
 ar:societe:qawmi | قَوْمِيٌّ | nationaliste, national | adj | B2 | qawmī | قَوْمِيَّةٌ · قَوْمِيُّونَ | ظَهَرَتْ حَرَكَةٌ قَوْمِيَّةٌ فِي الْقَرْنِ الْعِشْرِينَ. | Un mouvement nationaliste est apparu au vingtième siècle.
 ar:societe:unsuri | عُنْصُرِيٌّ | raciste, racial | adj | B2 | ʿunṣurī | عُنْصُرِيَّةٌ · عُنْصُرِيُّونَ | الْكَلَامُ الْعُنْصُرِيُّ مَرْفُوضٌ فِي الْإِسْلَامِ. | Les propos racistes sont rejetés en islam.
 ar:societe:isaa | إِسَاءَةٌ | mauvais traitement, offense | n | B2 | isāʾa | إِسَاءَاتٌ | عَاقَبَتِ الْمَدْرَسَةُ التِّلْمِيذَ عَلَى إِسَاءَتِهِ لِزَمِيلِهِ. | L'école a puni l'élève pour avoir offensé son camarade.
 ar:societe:irqi | عِرْقِيٌّ | ethnique, racial | adj | B2 | ʿirqī | عِرْقِيَّةٌ | تَعِيشُ فِي الْبِلَادِ مَجْمُوعَاتٌ عِرْقِيَّةٌ كَثِيرَةٌ. | De nombreux groupes ethniques vivent dans le pays.
 ar:societe:ittihadi | اِتِّحَادِيٌّ | fédéral | adj | B2 | ittiḥādī | اِتِّحَادِيَّةٌ | تَدْعَمُ الْحُكُومَةُ الِاتِّحَادِيَّةُ الْوِلَايَاتِ. | Le gouvernement fédéral soutient les États.
-ar:societe:barlamani | بَرْلَمَانِيٌّ | parlementaire | adj | B2 | barlamānī | بَرْلَمَانِيَّةٌ · بَرْلَمَانِيُّونَ | يُجْرِي الْبَلَدُ اِنْتِخَابَاتٍ بَرْلَمَانِيَّةً كُلَّ أَرْبَعِ سَنَوَاتٍ. | Le pays organise des élections parlementaires tous les quatre ans.
+ar:societe:barlamani | بَرْلَمَانِيٌّ | parlementaire | adj | B2 | barlamānī | بَرْلَمَانِيَّةٌ · بَرْلَمَانِيُّونَ | يُجْرِي الْبَلَدُ انْتِخَابَاتٍ بَرْلَمَانِيَّةً كُلَّ أَرْبَعِ سَنَوَاتٍ. | Le pays organise des élections parlementaires tous les quatre ans.
 ar:societe:khayri | خَيْرِيٌّ | caritatif, de bienfaisance | adj | B2 | khayrī | خَيْرِيَّةٌ | هٰذَا عَمَلٌ خَيْرِيٌّ لِمُسَاعَدَةِ الْيَتَامَى. | C'est une œuvre de bienfaisance pour aider les orphelins.
 ar:societe:insani | إِنْسَانِيٌّ | humain, humanitaire | adj | B2 | insānī | إِنْسَانِيَّةٌ | تُقَدِّمُ الْمُنَظَّمَةُ مُسَاعَدَاتٍ إِنْسَانِيَّةً لِلَّاجِئِينَ. | L'organisation offre une aide humanitaire aux réfugiés.
 ar:societe:intikhabat-tashriiyya | اِنْتِخَابَاتٌ تَشْرِيعِيَّةٌ | élections législatives | n | B2 | intikhābāt tashrīʿiyya | - | تُجْرَى الِانْتِخَابَاتُ التَّشْرِيعِيَّةُ فِي الرَّبِيعِ. | Les élections législatives ont lieu au printemps.
@@ -377,10 +377,10 @@ ar:societe:muaddal-al-wafayat | مُعَدَّلُ الْوَفَيَاتِ | ta
 ar:societe:fajwa-al-ajyal | فَجْوَةُ الْأَجْيَالِ | fossé des générations | n | B2 | fajwa al-ajyāl | - | تَزْدَادُ فَجْوَةُ الْأَجْيَالِ مَعَ مُرُورِ الزَّمَنِ. | Le fossé des générations se creuse avec le temps.
 ar:societe:muhasaba | مُحَاسَبَةٌ | reddition de comptes, comptabilité | n | B2 | muḥāsaba | - | مُحَاسَبَةُ الْمَسْؤُولِينَ ضَرُورِيَّةٌ فِي كُلِّ دَوْلَةٍ. | Demander des comptes aux responsables est nécessaire dans chaque État.
 ar:societe:wal | وَالٍ | wali, gouverneur de province | n | B2 | wāl | وُلَاةٌ | عَيَّنَ الْخَلِيفَةُ وَالِيًا عَلَى الْمَدِينَةِ. | Le calife a nommé un gouverneur sur la ville.
-ar:societe:itisam | اِعْتِصَامٌ | sit-in, occupation pacifique | n | B2 | iʿtiṣām | اِعْتِصَامَاتٌ | نَظَّمَ الْعُمَّالُ اِعْتِصَامًا أَمَامَ الْمَصْنَعِ. | Les ouvriers ont organisé un sit-in devant l'usine.
+ar:societe:itisam | اِعْتِصَامٌ | sit-in, occupation pacifique | n | B2 | iʿtiṣām | اِعْتِصَامَاتٌ | نَظَّمَ الْعُمَّالُ اعْتِصَامًا أَمَامَ الْمَصْنَعِ. | Les ouvriers ont organisé un sit-in devant l'usine.
 ar:societe:tarashshaha | تَرَشَّحَ | se porter candidat | v | B2 | tarashshaḥa | يَتَرَشَّحُ · تَرَشُّحٌ | تَرَشَّحَ الطَّبِيبُ لِلِانْتِخَابَاتِ الْبَلَدِيَّةِ. | Le médecin s'est porté candidat aux élections municipales.
 ar:societe:al-aghlabiyya-al-uzma | الْأَغْلَبِيَّةُ الْعُظْمَى | l'écrasante majorité | n | B2 | al-aghlabiyya al-ʿuẓmā | - | رَفَضَتِ الْأَغْلَبِيَّةُ الْعُظْمَى الِاقْتِرَاحَ. | L'écrasante majorité a rejeté la proposition.
-ar:societe:khadamat-ijtimaiyya | خَدَمَاتٌ اِجْتِمَاعِيَّةٌ | services sociaux | n | B2 | khadamāt ijtimāʿiyya | - | تُقَدِّمُ الدَّوْلَةُ خَدَمَاتٍ اِجْتِمَاعِيَّةً لِلْأُسَرِ الْفَقِيرَةِ. | L'État offre des services sociaux aux familles pauvres.
+ar:societe:khadamat-ijtimaiyya | خَدَمَاتٌ اجْتِمَاعِيَّةٌ | services sociaux | n | B2 | khadamāt ijtimāʿiyya | - | تُقَدِّمُ الدَّوْلَةُ خَدَمَاتٍ اجْتِمَاعِيَّةً لِلْأُسَرِ الْفَقِيرَةِ. | L'État offre des services sociaux aux familles pauvres.
 ar:societe:khadamat-amma | خَدَمَاتٌ عَامَّةٌ | services publics | n | B2 | khadamāt ʿāmma | - | تَشْمَلُ الْخَدَمَاتُ الْعَامَّةُ الْمَاءَ وَالْكَهْرَبَاءَ. | Les services publics comprennent l'eau et l'électricité.
 ar:societe:matbakh-khayri | مَطْبَخٌ خَيْرِيٌّ | soupe populaire | n | B2 | maṭbakh khayrī | مَطَابِخُ خَيْرِيَّةٌ | يُقَدِّمُ الْمَطْبَخُ الْخَيْرِيُّ وَجْبَةً سَاخِنَةً لِلْمُحْتَاجِينَ. | La soupe populaire sert un repas chaud aux nécessiteux.
 ar:societe:shuyuiyya | شُيُوعِيَّةٌ | communisme | n | B2 | shuyūʿiyya | - | اِنْتَشَرَتِ الشُّيُوعِيَّةُ فِي عِدَّةِ بُلْدَانٍ. | Le communisme s'est répandu dans plusieurs pays.
@@ -409,12 +409,12 @@ ar:societe:hizb-biiyy | حِزْبٌ بِيئِيٌّ | parti écologiste | n | 
 ar:societe:kasaba-aswatan | كَسَبَ أَصْوَاتًا | gagner des voix | expr | B2 | kasaba aṣwātan | - | كَسَبَ الْمُرَشَّحُ أَصْوَاتًا كَثِيرَةً فِي الْمَدِينَةِ. | Le candidat a gagné beaucoup de voix dans la ville.
 ar:societe:nashara-al-way | نَشَرَ الْوَعْيَ | sensibiliser | expr | B2 | nashara al-waʿy | - | نَشَرَتِ الْجَمْعِيَّةُ الْوَعْيَ بِأَخْطَارِ التَّدْخِينِ. | L'association a sensibilisé aux dangers du tabac.
 ar:societe:hurriyya-diniyya | حُرِّيَّةٌ دِينِيَّةٌ | liberté religieuse | n | B2 | ḥurriyya dīniyya | - | تَحْمِي الدَّوْلَةُ الْحُرِّيَّةَ الدِّينِيَّةَ لِمُوَاطِنِيهَا. | L'État protège la liberté religieuse de ses citoyens.
-ar:societe:ajra-intikhabat | أَجْرَى اِنْتِخَابَاتٍ | organiser une élection | expr | B2 | ajrā intikhābāt | - | أَجْرَتِ الْبِلَادُ اِنْتِخَابَاتٍ حُرَّةً. | Le pays a organisé des élections libres.
+ar:societe:ajra-intikhabat | أَجْرَى انْتِخَابَاتٍ | organiser une élection | expr | B2 | ajrā intikhābāt | - | أَجْرَتِ الْبِلَادُ انْتِخَابَاتٍ حُرَّةً. | Le pays a organisé des élections libres.
 ar:societe:atlaqa-hamla | أَطْلَقَ حَمْلَةً | lancer une campagne | expr | B2 | aṭlaqa ḥamla | - | أَطْلَقَتِ الْوِزَارَةُ حَمْلَةً لِلتَّوْعِيَةِ الصِّحِّيَّةِ. | Le ministère a lancé une campagne de sensibilisation à la santé.
 ar:societe:ajra-taswitan | أَجْرَى تَصْوِيتًا | procéder à un vote | expr | B2 | ajrā taṣwītan | - | أَجْرَى الْمَجْلِسُ تَصْوِيتًا عَلَى الْقَرَارِ. | Le conseil a procédé à un vote sur la décision.
 ar:societe:aghlabiyya-sahiqa | أَغْلَبِيَّةٌ سَاحِقَةٌ | majorité écrasante | n | B2 | aghlabiyya sāḥiqa | - | فَازَ الْمُرَشَّحُ بِأَغْلَبِيَّةٍ سَاحِقَةٍ. | Le candidat a gagné à une écrasante majorité.
 ar:societe:dawr-mihwariyy | دَوْرٌ مِحْوَرِيٌّ | rôle clé | n | B2 | dawr miḥwarī | أَدْوَارٌ مِحْوَرِيَّةٌ | لِلْمُعَلِّمِ دَوْرٌ مِحْوَرِيٌّ فِي التَّرْبِيَةِ. | L'enseignant a un rôle clé dans l'éducation.
-ar:societe:ajra-istitlaan | أَجْرَى اِسْتِطْلَاعًا | réaliser un sondage, mener une enquête d'opinion | expr | B2 | ajrā istiṭlāʿan | - | أَجْرَى الْبَاحِثُونَ اِسْتِطْلَاعًا بَيْنَ الطُّلَّابِ. | Les chercheurs ont réalisé un sondage auprès des étudiants.
+ar:societe:ajra-istitlaan | أَجْرَى اسْتِطْلَاعًا | réaliser un sondage, mener une enquête d'opinion | expr | B2 | ajrā istiṭlāʿan | - | أَجْرَى الْبَاحِثُونَ اسْتِطْلَاعًا بَيْنَ الطُّلَّابِ. | Les chercheurs ont réalisé un sondage auprès des étudiants.
 ar:societe:aththara-fi | أَثَّرَ فِي | avoir un impact sur | expr | B2 | aththara fī | - | أَثَّرَ الْقَرَارُ فِي حَيَاةِ النَّاسِ. | La décision a eu un impact sur la vie des gens.
 ar:societe:muarada | مُعَارَضَةٌ | opposition | n | C1 | muʿāraḍa | - | تُرَاقِبُ الْمُعَارَضَةُ عَمَلَ الْحُكُومَةِ. | L'opposition surveille l'action du gouvernement.
 ar:societe:aghlabiyya | أَغْلَبِيَّةٌ | majorité | n | C1 | aghlabiyya | - | فَازَ الْحِزْبُ بِالْأَغْلَبِيَّةِ. | Le parti a remporté la majorité.
@@ -441,8 +441,8 @@ ar:societe:maysur-al-hal | مَيْسُورُ الْحَالِ | aisé, qui vit 
 ar:societe:tajnid | تَجْنِيدٌ | conscription, recrutement militaire | n | C1 | tajnīd | - | يُفْرَضُ التَّجْنِيدُ عَلَى الشَّبَابِ فِي بَعْضِ الْبُلْدَانِ. | La conscription est imposée aux jeunes dans certains pays.
 ar:societe:muhammash | مُهَمَّشٌ | marginalisé | adj | C1 | muhammash | مُهَمَّشَةٌ · مُهَمَّشُونَ | يَعِيشُ سُكَّانٌ مُهَمَّشُونَ فِي أَطْرَافِ الْمَدِينَةِ. | Des habitants marginalisés vivent à la périphérie de la ville.
 ar:societe:ightirab | اِغْتِرَابٌ | déracinement, aliénation | n | C1 | ightirāb | - | شَعَرَ الْمُهَاجِرُ بِالِاغْتِرَابِ فِي الْبَلَدِ الْجَدِيدِ. | L'immigré s'est senti déraciné dans le nouveau pays.
-ar:societe:alim-ijtima | عَالِمُ اِجْتِمَاعٍ | sociologue | n | C1 | ʿālim ijtimāʿ | عُلَمَاءُ اِجْتِمَاعٍ | يَدْرُسُ عَالِمُ الِاجْتِمَاعِ سُلُوكَ الْجَمَاعَاتِ. | Le sociologue étudie le comportement des groupes.
-ar:societe:taayush | تَعَايُشٌ | coexistence, vivre-ensemble ; symbiose | n | C1 | taʿāyush | - | يَقُومُ التَّعَايُشُ عَلَى اِحْتِرَامِ الْآخَرِ. | La coexistence repose sur le respect de l'autre.
+ar:societe:alim-ijtima | عَالِمُ اجْتِمَاعٍ | sociologue | n | C1 | ʿālim ijtimāʿ | عُلَمَاءُ اجْتِمَاعٍ | يَدْرُسُ عَالِمُ الِاجْتِمَاعِ سُلُوكَ الْجَمَاعَاتِ. | Le sociologue étudie le comportement des groupes.
+ar:societe:taayush | تَعَايُشٌ | coexistence, vivre-ensemble ; symbiose | n | C1 | taʿāyush | - | يَقُومُ التَّعَايُشُ عَلَى احْتِرَامِ الْآخَرِ. | La coexistence repose sur le respect de l'autre.
 ar:societe:tajannus | تَجَنُّسٌ | naturalisation | n | C1 | tajannus | - | قَدَّمَ الْمُهَاجِرُ طَلَبَ تَجَنُّسٍ بَعْدَ عَشْرِ سَنَوَاتٍ. | L'immigré a déposé une demande de naturalisation après dix ans.
 ar:societe:jamaa-daght | جَمَاعَةُ ضَغْطٍ | groupe de pression, lobby | n | C1 | jamāʿa ḍaghṭ | جَمَاعَاتُ ضَغْطٍ | تُحَاوِلُ جَمَاعَةُ ضَغْطٍ التَّأْثِيرَ فِي الْبَرْلَمَانِ. | Un groupe de pression essaie d'influencer le parlement.
 ar:societe:karahiya-al-ajanib | كَرَاهِيَةُ الْأَجَانِبِ | xénophobie | n | C1 | karāhiya al-ajānib | - | تُحَارِبُ الْمَدْرَسَةُ كَرَاهِيَةَ الْأَجَانِبِ. | L'école lutte contre la xénophobie.
@@ -459,7 +459,7 @@ ar:societe:nisba-al-musharaka | نِسْبَةُ الْمُشَارَكَةِ | 
 ar:societe:ghayr-ribhi | غَيْرُ رِبْحِيٍّ | à but non lucratif | adj | C1 | ghayr ribḥī | - | هِيَ مُؤَسَّسَةٌ غَيْرُ رِبْحِيَّةٍ تُسَاعِدُ الْأَيْتَامَ. | C'est une fondation à but non lucratif qui aide les orphelins.
 ar:societe:idmaj | إِدْمَاجٌ | intégration, inclusion | n | C1 | idmāj | - | تُشَجِّعُ الْمَدْرَسَةُ إِدْمَاجَ ذَوِي الِاحْتِيَاجَاتِ الْخَاصَّةِ. | L'école encourage l'inclusion des personnes à besoins spécifiques.
 ar:societe:taaddudiyya-thaqafiyya | تَعَدُّدِيَّةٌ ثَقَافِيَّةٌ | multiculturalisme, pluralisme culturel | n | C1 | taʿaddudiyya thaqāfiyya | - | تُشَجِّعُ الدَّوْلَةُ التَّعَدُّدِيَّةَ الثَّقَافِيَّةَ. | L'État encourage le multiculturalisme.
-ar:societe:iqsa-ijtimai | إِقْصَاءٌ اِجْتِمَاعِيٌّ | exclusion sociale | n | C1 | iqṣāʾ ijtimāʿī | - | يُسَبِّبُ الْفَقْرُ الْإِقْصَاءَ الِاجْتِمَاعِيَّ. | La pauvreté provoque l'exclusion sociale.
+ar:societe:iqsa-ijtimai | إِقْصَاءٌ اجْتِمَاعِيٌّ | exclusion sociale | n | C1 | iqṣāʾ ijtimāʿī | - | يُسَبِّبُ الْفَقْرُ الْإِقْصَاءَ الِاجْتِمَاعِيَّ. | La pauvreté provoque l'exclusion sociale.
 ar:societe:tajdid-hadari | تَجْدِيدٌ حَضَرِيٌّ | renouvellement urbain | n | C1 | tajdīd ḥaḍarī | - | يَشْمَلُ التَّجْدِيدُ الْحَضَرِيُّ تَرْمِيمَ الْأَحْيَاءِ الْقَدِيمَةِ. | Le renouvellement urbain comprend la restauration des vieux quartiers.
 ar:societe:thaqafa-fariyya | ثَقَافَةٌ فَرْعِيَّةٌ | sous-culture | n | C1 | thaqāfa farʿiyya | ثَقَافَاتٌ فَرْعِيَّةٌ | لِلشَّبَابِ ثَقَافَةٌ فَرْعِيَّةٌ خَاصَّةٌ بِهِمْ. | Les jeunes ont une sous-culture qui leur est propre.
 ar:societe:fashi | فَاشِيٌّ | fasciste | adj | C1 | fāshī | فَاشِيَّةٌ · فَاشِيُّونَ | كَانَ النِّظَامُ فَاشِيًّا وَقَمَعَ الْمُعَارِضِينَ. | Le régime était fasciste et a réprimé les opposants.
@@ -515,8 +515,8 @@ ar:societe:tabadul-itlaq-an-nar | تَبَادُلُ إِطْلَاقِ النَ
 ar:societe:maqad-qadhif | مَقْعَدٌ قَاذِفٌ | siège éjectable | n | C1 | maqʿad qādhif | مَقَاعِدُ قَاذِفَةٌ | نَجَا الطَّيَّارُ بِفَضْلِ الْمَقْعَدِ الْقَاذِفِ. | Le pilote a été sauvé grâce au siège éjectable.
 ar:societe:najat-biujuba | نَجَاةٌ بِأُعْجُوبَةٍ | survie miraculeuse, fait d'y échapper de justesse | n | C1 | najāh biʾuʿjūba | - | كَانَتْ نَجَاةُ الرُّكَّابِ بِأُعْجُوبَةٍ. | Les passagers ont échappé de justesse, presque par miracle.
 ar:societe:shakkala-tahdidan | شَكَّلَ تَهْدِيدًا | représenter une menace | expr | C1 | shakkala tahdīdan | - | يُشَكِّلُ هٰذَا الْوَضْعُ تَهْدِيدًا لِلْأَمْنِ. | Cette situation représente une menace pour la sécurité.
-ar:societe:itilaf | اِئْتِلَافٌ | coalition | n | C1 | iʾtilāf | اِئْتِلَافَاتٌ | شَكَّلَتِ الْأَحْزَابُ اِئْتِلَافًا حُكُومِيًّا. | Les partis ont formé une coalition gouvernementale.
-ar:societe:riaya-ijtimaiyya | رِعَايَةٌ اِجْتِمَاعِيَّةٌ | aide sociale, protection sociale | n | C1 | riʿāya ijtimāʿiyya | - | تُوَفِّرُ الدَّوْلَةُ الرِّعَايَةَ الِاجْتِمَاعِيَّةَ لِلْمُحْتَاجِينَ. | L'État fournit l'aide sociale aux nécessiteux.
+ar:societe:itilaf | اِئْتِلَافٌ | coalition | n | C1 | iʾtilāf | اِئْتِلَافَاتٌ | شَكَّلَتِ الْأَحْزَابُ ائْتِلَافًا حُكُومِيًّا. | Les partis ont formé une coalition gouvernementale.
+ar:societe:riaya-ijtimaiyya | رِعَايَةٌ اجْتِمَاعِيَّةٌ | aide sociale, protection sociale | n | C1 | riʿāya ijtimāʿiyya | - | تُوَفِّرُ الدَّوْلَةُ الرِّعَايَةَ الِاجْتِمَاعِيَّةَ لِلْمُحْتَاجِينَ. | L'État fournit l'aide sociale aux nécessiteux.
 ar:societe:diblumasiyya | دِبْلُومَاسِيَّةٌ | diplomatie | n | C1 | diblūmāsiyya | - | حَلَّتِ الدِّبْلُومَاسِيَّةُ الْأَزْمَةَ دُونَ حَرْبٍ. | La diplomatie a résolu la crise sans guerre.
 ar:societe:tarashshaha-lil-intikhabat | تَرَشَّحَ لِلِانْتِخَابَاتِ | se présenter à une élection | expr | C1 | tarashshaḥa lil-intikhābāt | - | تَرَشَّحَ الطَّبِيبُ لِلِانْتِخَابَاتِ الْبَلَدِيَّةِ. | Le médecin s'est présenté aux élections municipales.
 ar:societe:haqq-an-naqd | حَقُّ النَّقْضِ | veto | n | C1 | ḥaqq an-naqḍ | - | اِسْتَخْدَمَتِ الدَّوْلَةُ حَقَّ النَّقْضِ فِي الْمَجْلِسِ. | Le pays a utilisé son droit de veto au conseil.
@@ -525,17 +525,17 @@ ar:societe:ruhab-al-islam | رُهَابُ الْإِسْلَامِ | islamophob
 ar:societe:tasharrud | تَشَرُّدٌ | vagabondage, fait d'être sans abri (sans-abrisme) | n | C1 | tasharrud | - | يَزْدَادُ التَّشَرُّدُ فِي الْمُدُنِ الْكَبِيرَةِ شِتَاءً. | Le sans-abrisme augmente l'hiver dans les grandes villes.
 ar:societe:mahrum | مَحْرُومٌ | défavorisé | adj | C1 | maḥrūm | مَحْرُومَةٌ · مَحْرُومُونَ | تُسَاعِدُ الْجَمْعِيَّةُ الْأُسَرَ الْمَحْرُومَةَ. | L'association aide les familles défavorisées.
 ar:societe:karama-insaniyya | كَرَامَةٌ إِنْسَانِيَّةٌ | dignité humaine | n | C1 | karāma insāniyya | - | يَحْفَظُ الْإِسْلَامُ الْكَرَامَةَ الْإِنْسَانِيَّةَ. | L'islam préserve la dignité humaine.
-ar:societe:tamasuk-ijtimaiyy | تَمَاسُكٌ اِجْتِمَاعِيٌّ | cohésion sociale | n | C1 | tamāsuk ijtimāʿī | - | يُقَوِّي التَّعَاوُنُ التَّمَاسُكَ الِاجْتِمَاعِيَّ. | La solidarité renforce la cohésion sociale.
+ar:societe:tamasuk-ijtimaiyy | تَمَاسُكٌ اجْتِمَاعِيٌّ | cohésion sociale | n | C1 | tamāsuk ijtimāʿī | - | يُقَوِّي التَّعَاوُنُ التَّمَاسُكَ الِاجْتِمَاعِيَّ. | La solidarité renforce la cohésion sociale.
 ar:societe:mujtama-madaniyy | مُجْتَمَعٌ مَدَنِيٌّ | société civile | n | C1 | mujtamaʿ madanī | - | يَلْعَبُ الْمُجْتَمَعُ الْمَدَنِيُّ دَوْرًا مُهِمًّا فِي الْبِلَادِ. | La société civile joue un rôle important dans le pays.
 ar:societe:nashat-huquqiyy | نَشَاطٌ حُقُوقِيٌّ | militantisme | n | C1 | nashāṭ ḥuqūqī | - | عُرِفَ الْمُحَامِي بِنَشَاطِهِ الْحُقُوقِيِّ. | L'avocat était connu pour son militantisme en faveur des droits.
-ar:societe:harak-ijtimaiyy | حَرَاكٌ اِجْتِمَاعِيٌّ | mobilité sociale, ascenseur social | n | C1 | ḥarāk ijtimāʿī | - | يُتِيحُ التَّعْلِيمُ الْحَرَاكَ الِاجْتِمَاعِيَّ لِلْفُقَرَاءِ. | L'éducation offre aux pauvres une mobilité sociale.
+ar:societe:harak-ijtimaiyy | حَرَاكٌ اجْتِمَاعِيٌّ | mobilité sociale, ascenseur social | n | C1 | ḥarāk ijtimāʿī | - | يُتِيحُ التَّعْلِيمُ الْحَرَاكَ الِاجْتِمَاعِيَّ لِلْفُقَرَاءِ. | L'éducation offre aux pauvres une mobilité sociale.
 ar:societe:shaykhukhat-as-sukkan | شَيْخُوخَةُ السُّكَّانِ | vieillissement de la population | n | C1 | shaykhūkhat as-sukkān | - | تُعَانِي أُورُوبَّا مِنْ شَيْخُوخَةِ السُّكَّانِ. | L'Europe souffre du vieillissement de sa population.
 ar:societe:zawaj-al-mithliyyin | زَوَاجُ الْمِثْلِيِّينَ | mariage homosexuel | n | C1 | zawāj al-mithliyyīn | - | يَرْفُضُ كَثِيرٌ مِنَ النَّاسِ زَوَاجَ الْمِثْلِيِّينَ. | Beaucoup de gens refusent le mariage homosexuel.
 ar:societe:shabawiyya | شَعْبَوِيَّةٌ | populisme | n | C1 | shaʿbawiyya | - | تَنْتَشِرُ الشَّعْبَوِيَّةُ فِي أَوْقَاتِ الْأَزَمَاتِ. | Le populisme se répand en temps de crise.
-ar:societe:muharram-ijtimaiyy | مُحَرَّمٌ اِجْتِمَاعِيٌّ | tabou | n | C1 | muḥarram ijtimāʿī | مُحَرَّمَاتٌ اِجْتِمَاعِيَّةٌ | يَبْقَى الْحَدِيثُ عَنْ هٰذَا الْمَوْضُوعِ مُحَرَّمًا اِجْتِمَاعِيًّا. | En parler reste un tabou social.
+ar:societe:muharram-ijtimaiyy | مُحَرَّمٌ اجْتِمَاعِيٌّ | tabou | n | C1 | muḥarram ijtimāʿī | مُحَرَّمَاتٌ اجْتِمَاعِيَّةٌ | يَبْقَى الْحَدِيثُ عَنْ هٰذَا الْمَوْضُوعِ مُحَرَّمًا اجْتِمَاعِيًّا. | En parler reste un tabou social.
 ar:societe:as-salih-al-amm | الصَّالِحُ الْعَامُّ | bien commun | n | C1 | aṣ-ṣāliḥ al-ʿāmm | - | يَجِبُ أَنْ نَعْمَلَ لِلصَّالِحِ الْعَامِّ. | Nous devons travailler pour le bien commun.
 ar:societe:al-maslaha-al-amma | الْمَصْلَحَةُ الْعَامَّةُ | intérêt général | n | C1 | al-maṣlaḥa al-ʿāmma | - | قَدَّمَ الْوَزِيرُ الْمَصْلَحَةَ الْعَامَّةَ عَلَى مَصْلَحَتِهِ. | Le ministre a placé l'intérêt général avant le sien.
-ar:societe:istiab | اِسْتِيعَابٌ | intégration, absorption (de nouveaux arrivants) | n | C1 | istīʿāb | - | يَحْتَاجُ اِسْتِيعَابُ الْمُهَاجِرِينَ إِلَى وَقْتٍ طَوِيلٍ. | L'intégration des immigrés demande beaucoup de temps.
+ar:societe:istiab | اِسْتِيعَابٌ | intégration, absorption (de nouveaux arrivants) | n | C1 | istīʿāb | - | يَحْتَاجُ اسْتِيعَابُ الْمُهَاجِرِينَ إِلَى وَقْتٍ طَوِيلٍ. | L'intégration des immigrés demande beaucoup de temps.
 ar:societe:bawtaqa | بَوْتَقَةٌ | creuset (culturel) | n | C1 | bawtaqa | بَوَاتِقُ | كَانَتِ الْمَدِينَةُ بَوْتَقَةً لِثَقَافَاتٍ كَثِيرَةٍ. | La ville était un creuset de nombreuses cultures.
 ar:societe:muadat-as-samiyya | مُعَادَاةُ السَّامِيَّةِ | antisémitisme | n | C1 | muʿādāt as-sāmiyya | - | يُدِينُ الْقَانُونُ مُعَادَاةَ السَّامِيَّةِ. | La loi condamne l'antisémitisme.
 ar:societe:tamyiz-ijabiyy | تَمْيِيزٌ إِيجَابِيٌّ | discrimination positive | n | C1 | tamyīz ījābī | - | تَدْعَمُ الْجَامِعَةُ التَّمْيِيزَ الْإِيجَابِيَّ لِلْأَقَلِّيَّاتِ. | L'université soutient la discrimination positive pour les minorités.
@@ -544,8 +544,8 @@ ar:societe:wajib-madaniyy | وَاجِبٌ مَدَنِيٌّ | devoir civique |
 ar:societe:rajul-dawla | رَجُلُ دَوْلَةٍ | homme d'État | n | C1 | rajul dawla | رِجَالُ دَوْلَةٍ | كَانَ الْمَلِكُ رَجُلَ دَوْلَةٍ حَكِيمًا. | Le roi était un sage homme d'État.
 ar:societe:hawkama | حَوْكَمَةٌ | gouvernance | n | C1 | ḥawkama | - | تَهْتَمُّ الشَّرِكَةُ بِالْحَوْكَمَةِ الرَّشِيدَةِ. | L'entreprise se soucie d'une bonne gouvernance.
 ar:societe:aydiyulujiyy | أَيْدِيُولُوجِيٌّ | idéologique | adj | C1 | aydiyūlūjī | أَيْدِيُولُوجِيَّةٌ | وَقَعَ خِلَافٌ أَيْدِيُولُوجِيٌّ بَيْنَ الْحِزْبَيْنِ. | Un désaccord idéologique a opposé les deux partis.
-ar:societe:intima-irqiyy | اِنْتِمَاءٌ عِرْقِيٌّ | appartenance ethnique | n | C1 | intimāʾ ʿirqī | - | لَا يُسْأَلُ الطَّالِبُ عَنِ اِنْتِمَائِهِ الْعِرْقِيِّ. | On ne demande pas à l'élève son appartenance ethnique.
-ar:societe:thunaiyy-al-atraf | ثُنَائِيُّ الْأَطْرَافِ | bilatéral | adj | C1 | thunāʾī al-aṭrāf | ثُنَائِيَّةُ الْأَطْرَافِ | وَقَّعَ الْبَلَدَانِ اِتِّفَاقًا ثُنَائِيَّ الْأَطْرَافِ. | Les deux pays ont signé un accord bilatéral.
+ar:societe:intima-irqiyy | اِنْتِمَاءٌ عِرْقِيٌّ | appartenance ethnique | n | C1 | intimāʾ ʿirqī | - | لَا يُسْأَلُ الطَّالِبُ عَنِ انْتِمَائِهِ الْعِرْقِيِّ. | On ne demande pas à l'élève son appartenance ethnique.
+ar:societe:thunaiyy-al-atraf | ثُنَائِيُّ الْأَطْرَافِ | bilatéral | adj | C1 | thunāʾī al-aṭrāf | ثُنَائِيَّةُ الْأَطْرَافِ | وَقَّعَ الْبَلَدَانِ اتِّفَاقًا ثُنَائِيَّ الْأَطْرَافِ. | Les deux pays ont signé un accord bilatéral.
 ar:societe:haya-nakhiba | هَيْئَةٌ نَاخِبَةٌ | électorat | n | C1 | hayʾa nākhiba | - | تَسْعَى الْأَحْزَابُ إِلَى كَسْبِ الْهَيْئَةِ النَّاخِبَةِ. | Les partis cherchent à gagner l'électorat.
 ar:societe:qunsul | قُنْصُلٌ | consul | n | C1 | qunṣul | قَنَاصِلُ | زَارَ الْقُنْصُلُ الْجَالِيَةَ فِي الْمَدِينَةِ. | Le consul a rendu visite à la communauté dans la ville.
 ar:societe:tamyiziyy | تَمْيِيزِيٌّ | discriminatoire | adj | C1 | tamyīzī | تَمْيِيزِيَّةٌ | أَلْغَتِ الْمَحْكَمَةُ قَرَارًا تَمْيِيزِيًّا. | Le tribunal a annulé une décision discriminatoire.
@@ -558,12 +558,12 @@ ar:societe:infisaliyy | اِنْفِصَالِيٌّ | séparatiste | n | C1 | i
 ar:societe:muhsin | مُحْسِنٌ | bienfaiteur | n | C1 | muḥsin | مُحْسِنُونَ | بَنَى مُحْسِنٌ كَرِيمٌ مَدْرَسَةً فِي الْقَرْيَةِ. | Un généreux bienfaiteur a construit une école au village.
 ar:societe:qamiyy | قَمْعِيٌّ | répressif | adj | C1 | qamʿī | قَمْعِيَّةٌ | يَرْفُضُ الشَّعْبُ النِّظَامَ الْقَمْعِيَّ. | Le peuple rejette le régime répressif.
 ar:societe:dain-ila-as-silm | دَاعٍ إِلَى السِّلْمِ | pacifiste | n | C1 | dāʿin ilā as-silm | دُعَاةٌ إِلَى السِّلْمِ | كَانَ جَدِّي دَاعِيًا إِلَى السِّلْمِ فِي شَبَابِهِ. | Mon grand-père était pacifiste dans sa jeunesse.
-ar:societe:la-unfiyy | لَا عُنْفِيٌّ | non violent | adj | C1 | lā ʿunfī | لَا عُنْفِيَّةٌ | نَظَّمَ الْمُتَظَاهِرُونَ اِحْتِجَاجًا لَا عُنْفِيًّا. | Les manifestants ont organisé une protestation non violente.
+ar:societe:la-unfiyy | لَا عُنْفِيٌّ | non violent | adj | C1 | lā ʿunfī | لَا عُنْفِيَّةٌ | نَظَّمَ الْمُتَظَاهِرُونَ احْتِجَاجًا لَا عُنْفِيًّا. | Les manifestants ont organisé une protestation non violente.
 ar:societe:karih-lil-ajanib | كَارِهٌ لِلْأَجَانِبِ | xénophobe | adj | C1 | kārih lil-ajānib | كَارِهَةٌ لِلْأَجَانِبِ | رَفَضَ الْمُجْتَمَعُ الْخِطَابَ الْكَارِهَ لِلْأَجَانِبِ. | La société a rejeté le discours xénophobe.
 ar:societe:taghin | طَاغٍ | tyrannique | adj | C1 | ṭāghin | طَاغِيَةٌ | سَقَطَ النِّظَامُ الطَّاغِي بَعْدَ سَنَوَاتٍ طَوِيلَةٍ. | Le régime tyrannique est tombé après de longues années.
 ar:societe:barlaman-muallaq | بَرْلَمَانٌ مُعَلَّقٌ | parlement sans majorité | n | C1 | barlamān muʿallaq | - | نَتَجَ عَنِ الِانْتِخَابَاتِ بَرْلَمَانٌ مُعَلَّقٌ. | Les élections ont donné un parlement sans majorité.
 ar:societe:naib-adiyy | نَائِبٌ عَادِيٌّ | simple député | n | C1 | nāʾib ʿādī | نُوَّابٌ عَادِيُّونَ | بَقِيَ نَائِبًا عَادِيًّا طَوَالَ حَيَاتِهِ السِّيَاسِيَّةِ. | Il est resté simple député toute sa vie politique.
-ar:societe:intikhabat-fariyya | اِنْتِخَابَاتٌ فَرْعِيَّةٌ | élection partielle | n | C1 | intikhābāt farʿiyya | - | تُجْرَى اِنْتِخَابَاتٌ فَرْعِيَّةٌ لِمَلْءِ الْمَقْعَدِ الشَّاغِرِ. | Une élection partielle a lieu pour pourvoir le siège vacant.
+ar:societe:intikhabat-fariyya | اِنْتِخَابَاتٌ فَرْعِيَّةٌ | élection partielle | n | C1 | intikhābāt farʿiyya | - | تُجْرَى انْتِخَابَاتٌ فَرْعِيَّةٌ لِمَلْءِ الْمَقْعَدِ الشَّاغِرِ. | Une élection partielle a lieu pour pourvoir le siège vacant.
 ar:societe:nakhib-mutaraddid | نَاخِبٌ مُتَرَدِّدٌ | électeur indécis | n | C1 | nākhib mutaraddid | نَاخِبُونَ مُتَرَدِّدُونَ | لَمْ يَحْسِمِ النَّاخِبُ الْمُتَرَدِّدُ قَرَارَهُ بَعْدُ. | L'électeur indécis n'a pas encore pris sa décision.
 ar:societe:tansib | تَنْصِيبٌ | investiture, inauguration | n | C1 | tanṣīb | - | حَضَرَ الضُّيُوفُ حَفْلَ تَنْصِيبِ الرَّئِيسِ. | Les invités ont assisté à la cérémonie d'investiture du président.
 ar:societe:aada-tahil | أَعَادَ تَأْهِيلَ | réinsérer, rééduquer | expr | C1 | aʿāda taʾhīl | - | أَعَادَ الْمَرْكَزُ تَأْهِيلَ السُّجَنَاءِ لِلْحَيَاةِ الْعَامَّةِ. | Le centre a réinséré les détenus dans la vie ordinaire.
@@ -586,7 +586,7 @@ ar:societe:burjuwaziyya | بُورْجُوَازِيَّةٌ | bourgeoisie | n |
 ar:societe:ihsani | إِحْسَانِيٌّ | philanthropique | adj | C2 | iḥsānī | إِحْسَانِيَّةٌ | قَامَ الثَّرِيُّ بِأَعْمَالٍ إِحْسَانِيَّةٍ كَثِيرَةٍ. | Le riche a accompli de nombreuses œuvres de bienfaisance.
 ar:societe:aristuqrati | أَرِسْتُقْرَاطِيٌّ | aristocratique | adj | C2 | aristuqrāṭī | أَرِسْتُقْرَاطِيَّةٌ · أَرِسْتُقْرَاطِيُّونَ | عَاشَتْ أُسْرَةٌ أَرِسْتُقْرَاطِيَّةٌ فِي الْقَصْرِ. | Une famille aristocratique vivait dans le palais.
 ar:societe:abir-lil-hudud | عَابِرٌ لِلْحُدُودِ | transnational, qui traverse les frontières | adj | C2 | ʿābir lil-ḥudūd | عَابِرَةٌ لِلْحُدُودِ | الْجَرِيمَةُ الْمُنَظَّمَةُ ظَاهِرَةٌ عَابِرَةٌ لِلْحُدُودِ. | Le crime organisé est un phénomène transnational.
-ar:societe:istibdadi | اِسْتِبْدَادِيٌّ | despotique, dictatorial | adj | C2 | istibdādī | اِسْتِبْدَادِيَّةٌ · اِسْتِبْدَادِيُّونَ | حَكَمَ الْمَلِكُ بِأُسْلُوبٍ اِسْتِبْدَادِيٍّ. | Le roi a gouverné de façon despotique.
+ar:societe:istibdadi | اِسْتِبْدَادِيٌّ | despotique, dictatorial | adj | C2 | istibdādī | اِسْتِبْدَادِيَّةٌ · اِسْتِبْدَادِيُّونَ | حَكَمَ الْمَلِكُ بِأُسْلُوبٍ اسْتِبْدَادِيٍّ. | Le roi a gouverné de façon despotique.
 ar:societe:haymana | هَيْمَنَةٌ | hégémonie, domination | n | C2 | haymana | - | فَرَضَتِ الدَّوْلَةُ الْقَوِيَّةُ هَيْمَنَتَهَا عَلَى الْمِنْطَقَةِ. | L'État puissant a imposé sa domination sur la région.
 ar:societe:inhitat | اِنْحِطَاطٌ | décadence, déclin | n | C2 | inḥiṭāṭ | - | اِنْحِطَاطُ الْحَضَارَةِ يَبْدَأُ بِفَسَادِ الْأَخْلَاقِ. | La décadence d'une civilisation commence par la corruption des mœurs.
 ar:societe:fawdawiyya | فَوْضَوِيَّةٌ | anarchisme | n | C2 | fawḍawiyya | - | تَرْفُضُ الْفَوْضَوِيَّةُ سُلْطَةَ الدَّوْلَةِ. | L'anarchisme rejette l'autorité de l'État.
@@ -621,17 +621,17 @@ ar:societe:madfaiyy | مَدْفَعِيٌّ | artilleur | n | C2 | madfaʿī | 
 ar:societe:quwwa-nariyya | قُوَّةٌ نَارِيَّةٌ | puissance de feu | n | C2 | quwwa nāriyya | - | تَتَمَيَّزُ الْفِرْقَةُ بِقُوَّةٍ نَارِيَّةٍ عَالِيَةٍ. | La division se distingue par une grande puissance de feu.
 ar:societe:shibh-askariyy | شِبْهُ عَسْكَرِيٍّ | paramilitaire | adj | C2 | shibh ʿaskarī | شِبْهُ عَسْكَرِيَّةٍ | تَدَرَّبَتْ مَجْمُوعَةٌ شِبْهُ عَسْكَرِيَّةٍ فِي الْجَبَلِ. | Un groupe paramilitaire s'est entraîné dans la montagne.
 ar:societe:qirab-al-musaddas | قِرَابُ الْمُسَدَّسِ | étui de pistolet, holster | n | C2 | qirāb al-musaddas | - | وَضَعَ الضَّابِطُ سِلَاحَهُ فِي قِرَابِ الْمُسَدَّسِ. | L'officier a rangé son arme dans l'étui de son pistolet.
-ar:societe:dawiyy-infijar | دَوِيُّ اِنْفِجَارٍ | bruit d'explosion, détonation | n | C2 | dawī infijār | - | سُمِعَ دَوِيُّ اِنْفِجَارٍ قَوِيٍّ فِي الْمَدِينَةِ. | On a entendu une forte détonation dans la ville.
+ar:societe:dawiyy-infijar | دَوِيُّ انْفِجَارٍ | bruit d'explosion, détonation | n | C2 | dawī infijār | - | سُمِعَ دَوِيُّ انْفِجَارٍ قَوِيٍّ فِي الْمَدِينَةِ. | On a entendu une forte détonation dans la ville.
 ar:societe:hariq | حَارِقٌ | incendiaire | adj | C2 | ḥāriq | حَارِقَةٌ | أُلْقِيَتْ قُنْبُلَةٌ حَارِقَةٌ عَلَى الْمَخْزَنِ. | Une bombe incendiaire a été lancée sur l'entrepôt.
-ar:societe:ijtiyah | اِجْتِيَاحٌ | invasion, offensive dévastatrice | n | C2 | ijtiyāḥ | - | أَدَانَتِ الدُّوَلُ اِجْتِيَاحَ الْحُدُودِ. | Les pays ont condamné l'invasion de la frontière.
-ar:societe:nida-istighatha | نِدَاءُ اِسْتِغَاثَةٍ | appel de détresse | n | C2 | nidāʾ istighātha | نِدَاءَاتُ اِسْتِغَاثَةٍ | تَلَقَّى الْحَرَسُ نِدَاءَ اِسْتِغَاثَةٍ مِنَ الْبَحْرِ. | Les gardes ont reçu un appel de détresse venant de la mer.
+ar:societe:ijtiyah | اِجْتِيَاحٌ | invasion, offensive dévastatrice | n | C2 | ijtiyāḥ | - | أَدَانَتِ الدُّوَلُ اجْتِيَاحَ الْحُدُودِ. | Les pays ont condamné l'invasion de la frontière.
+ar:societe:nida-istighatha | نِدَاءُ اسْتِغَاثَةٍ | appel de détresse | n | C2 | nidāʾ istighātha | نِدَاءَاتُ اسْتِغَاثَةٍ | تَلَقَّى الْحَرَسُ نِدَاءَ اسْتِغَاثَةٍ مِنَ الْبَحْرِ. | Les gardes ont reçu un appel de détresse venant de la mer.
 ar:societe:jisr-jawwiyy | جِسْرٌ جَوِّيٌّ | pont aérien | n | C2 | jisr jawwī | جُسُورٌ جَوِّيَّةٌ | أَنْشَأَتِ الدَّوْلَةُ جِسْرًا جَوِّيًّا لِنَقْلِ الْمُؤَنِ. | L'État a établi un pont aérien pour transporter les vivres.
 ar:societe:istiqtab | اِسْتِقْطَابٌ | polarisation | n | C2 | istiqṭāb | - | يَزْدَادُ الِاسْتِقْطَابُ السِّيَاسِيُّ قَبْلَ الِانْتِخَابَاتِ. | La polarisation politique augmente avant les élections.
 ar:societe:nizam-abawiyy | نِظَامٌ أَبَوِيٌّ | patriarcat | n | C2 | niẓām abawī | - | يَنْتَقِدُ الْبَاحِثُونَ النِّظَامَ الْأَبَوِيَّ فِي بَعْضِ الْمُجْتَمَعَاتِ. | Les chercheurs critiquent le patriarcat dans certaines sociétés.
 ar:societe:qillat-al-labaqa | قِلَّةُ اللَّبَاقَةِ | incivilité | n | C2 | qillat al-labāqa | - | تُزْعِجُنَا قِلَّةُ اللَّبَاقَةِ فِي الْمُوَاصَلَاتِ الْعَامَّةِ. | L'incivilité dans les transports en commun nous dérange.
-ar:societe:aqd-ijtimaiyy | عَقْدٌ اِجْتِمَاعِيٌّ | contrat social | n | C2 | ʿaqd ijtimāʿī | - | كَتَبَ رُوسُو عَنِ الْعَقْدِ الِاجْتِمَاعِيِّ. | Rousseau a écrit sur le contrat social.
+ar:societe:aqd-ijtimaiyy | عَقْدٌ اجْتِمَاعِيٌّ | contrat social | n | C2 | ʿaqd ijtimāʿī | - | كَتَبَ رُوسُو عَنِ الْعَقْدِ الِاجْتِمَاعِيِّ. | Rousseau a écrit sur le contrat social.
 ar:societe:muhabat-al-aqarib | مُحَابَاةُ الْأَقَارِبِ | népotisme | n | C2 | muḥābāt al-aqārib | - | تُفْسِدُ مُحَابَاةُ الْأَقَارِبِ الْإِدَارَةَ. | Le népotisme corrompt l'administration.
-ar:societe:daira-intikhabiyya | دَائِرَةٌ اِنْتِخَابِيَّةٌ | circonscription | n | C2 | dāʾira intikhābiyya | دَوَائِرُ اِنْتِخَابِيَّةٌ | يُمَثِّلُ النَّائِبُ دَائِرَةً اِنْتِخَابِيَّةً فِي الْجَنُوبِ. | Le député représente une circonscription du sud.
+ar:societe:daira-intikhabiyya | دَائِرَةٌ انْتِخَابِيَّةٌ | circonscription | n | C2 | dāʾira intikhābiyya | دَوَائِرُ انْتِخَابِيَّةٌ | يُمَثِّلُ النَّائِبُ دَائِرَةً انْتِخَابِيَّةً فِي الْجَنُوبِ. | Le député représente une circonscription du sud.
 ar:societe:wasma | وَصْمَةٌ | stigmate, flétrissure, opprobre | n | C2 | waṣma | وَصَمَاتٌ | تُلَاحِقُ وَصْمَةُ الْعَارِ الْمُجْرِمَ بَعْدَ خُرُوجِهِ. | L'opprobre poursuit le criminel après sa sortie.
 ar:societe:tathir | تَطْهِيرٌ | purge, épuration | n | C2 | taṭhīr | - | أَمَرَ الْحَاكِمُ بِتَطْهِيرِ الْجَيْشِ مِنَ الْخَوَنَةِ. | Le dirigeant a ordonné la purge de l'armée des traîtres.
 ar:societe:libraliyya | لِيبْرَالِيَّةٌ | libéralisme | n | C2 | lībrāliyya | - | تَدْعُو اللِّيبْرَالِيَّةُ إِلَى حُرِّيَّةِ الْفَرْدِ. | Le libéralisme prône la liberté de l'individu.
@@ -641,7 +641,7 @@ ar:societe:aghlabiyya-nisbiyya | أَغْلَبِيَّةٌ نِسْبِيَّة
 ar:societe:thunaiyy-al-ahzab | ثُنَائِيُّ الْأَحْزَابِ | bipartite, des deux partis | adj | C2 | thunāʾī al-aḥzāb | - | يَعِيشُ الْبَلَدُ نِظَامًا ثُنَائِيَّ الْأَحْزَابِ. | Le pays vit sous un système bipartite.
 ar:societe:shabawiyy | شَعْبَوِيٌّ | populiste | adj | C2 | shaʿbawī | شَعْبَوِيَّةٌ | أَلْقَى خِطَابًا شَعْبَوِيًّا أَمَامَ الْجُمْهُورِ. | Il a prononcé un discours populiste devant le public.
 ar:societe:fawdawiyy | فَوْضَوِيٌّ | anarchiste | n | C2 | fawḍawī | فَوْضَوِيُّونَ | اِتَّهَمَتِ الشُّرْطَةُ فَوْضَوِيًّا بِإِشْعَالِ الشَّغَبِ. | La police a accusé un anarchiste d'avoir provoqué l'émeute.
-ar:societe:tanshia-ijtimaiyya | تَنْشِئَةٌ اِجْتِمَاعِيَّةٌ | socialisation | n | C2 | tanshiʾa ijtimāʿiyya | - | تَبْدَأُ التَّنْشِئَةُ الِاجْتِمَاعِيَّةُ فِي الْأُسْرَةِ. | La socialisation commence dans la famille.
+ar:societe:tanshia-ijtimaiyya | تَنْشِئَةٌ اجْتِمَاعِيَّةٌ | socialisation | n | C2 | tanshiʾa ijtimāʿiyya | - | تَبْدَأُ التَّنْشِئَةُ الِاجْتِمَاعِيَّةُ فِي الْأُسْرَةِ. | La socialisation commence dans la famille.
 ar:societe:fardiyya | فَرْدِيَّةٌ | individualisme | n | C2 | fardiyya | - | تَنْتَشِرُ الْفَرْدِيَّةُ فِي الْمُجْتَمَعَاتِ الْحَدِيثَةِ. | L'individualisme se répand dans les sociétés modernes.
 ar:societe:musawatiyy | مُسَاوَاتِيٌّ | égalitaire | adj | C2 | musāwātī | مُسَاوَاتِيَّةٌ | يَحْلُمُ بِمُجْتَمَعٍ مُسَاوَاتِيٍّ. | Il rêve d'une société égalitaire.
 ar:societe:fail-khayr | فَاعِلُ خَيْرٍ | philanthrope | n | C2 | fāʿil khayr | فَاعِلُو خَيْرٍ | بَنَى فَاعِلُ خَيْرٍ مُسْتَشْفًى لِلْفُقَرَاءِ. | Un philanthrope a construit un hôpital pour les pauvres.
@@ -678,7 +678,7 @@ ar:societe:la-siyasiyy | لَا سِيَاسِيٌّ | apolitique | adj | C2 | l
 ar:societe:istifta-shabiyy | اِسْتِفْتَاءٌ شَعْبِيٌّ | référendum (populaire) | n | C2 | istiftāʾ shaʿbī | اِسْتِفْتَاءَاتٌ شَعْبِيَّةٌ | أُجْرِيَ اسْتِفْتَاءٌ شَعْبِيٌّ عَلَى الدُّسْتُورِ. | Un référendum populaire a eu lieu sur la constitution.
 ar:societe:tadarruj-tabaqiyy | تَدَرُّجٌ طَبَقِيٌّ | stratification | n | C2 | tadarruj ṭabaqī | - | يَدْرُسُ عُلَمَاءُ الِاجْتِمَاعِ التَّدَرُّجَ الطَّبَقِيَّ. | Les sociologues étudient la stratification sociale.
 ar:societe:taqlidiyy | تَقْلِيدِيٌّ | traditionaliste | n | C2 | taqlīdī | تَقْلِيدِيُّونَ | يَتَمَسَّكُ التَّقْلِيدِيُّ بِعَادَاتِ أَجْدَادِهِ. | Le traditionaliste s'accroche aux coutumes de ses ancêtres.
-ar:societe:thulathiyy-al-ahzab | ثُلَاثِيُّ الْأَحْزَابِ | tripartite | adj | C2 | thulāthī al-aḥzāb | - | تَكَوَّنَ اِئْتِلَافٌ ثُلَاثِيُّ الْأَحْزَابِ بَعْدَ الِانْتِخَابَاتِ. | Une coalition tripartite s'est formée après les élections.
+ar:societe:thulathiyy-al-ahzab | ثُلَاثِيُّ الْأَحْزَابِ | tripartite | adj | C2 | thulāthī al-aḥzāb | - | تَكَوَّنَ ائْتِلَافٌ ثُلَاثِيُّ الْأَحْزَابِ بَعْدَ الِانْتِخَابَاتِ. | Une coalition tripartite s'est formée après les élections.
 ar:societe:wahdawiyy | وَحْدَوِيٌّ | unitaire | adj | C2 | waḥdawī | وَحْدَوِيَّةٌ | تَبَنَّتِ الدَّوْلَةُ نِظَامًا وَحْدَوِيًّا. | L'État a adopté un système unitaire.
 ar:societe:ghawgha | غَوْغَاءُ | populace, cohue | n | C2 | ghawghāʾ | - | تَجَمَّعَتِ الْغَوْغَاءُ أَمَامَ الْمَبْنَى. | La populace s'est rassemblée devant le bâtiment.
 ar:societe:akl-luhum-al-bashar | أَكْلُ لُحُومِ الْبَشَرِ | cannibalisme | n | C2 | akl luḥūm al-bashar | - | يَرْوِي الْمُؤَرِّخُونَ قِصَصَ أَكْلِ لُحُومِ الْبَشَرِ وَقْتَ الْمَجَاعَةِ. | Les historiens racontent des cas de cannibalisme en temps de famine.

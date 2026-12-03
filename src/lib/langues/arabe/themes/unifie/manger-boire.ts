@@ -383,7 +383,7 @@ ar:manger-boire:ulba-kartuniyya | عُلْبَةٌ كَرْتُونِيَّةٌ 
 ar:manger-boire:ullayq | عُلَّيْقٌ | ronce, framboisier | n | B1 | ʿullayq | - | يَنْمُو الْعُلَّيْقُ قُرْبَ السُّورِ. | Les ronces poussent près du mur.
 ar:manger-boire:tut-azraq | تُوتٌ أَزْرَقُ | myrtille | n | B1 | tūt azraq | - | أُضِيفُ التُّوتَ الْأَزْرَقَ إِلَى الزَّبَادِي. | J'ajoute des myrtilles au yaourt.
 ar:manger-boire:balah-al-bahr | بَلَحُ الْبَحْرِ | moules | n | B1 | balaḥ al-baḥr | - | يُحِبُّ الْفَرَنْسِيُّونَ بَلَحَ الْبَحْرِ. | Les Français aiment les moules.
-ar:manger-boire:babaya | بَابَايَا | papaye | n | B1 | bābāyā | - | الْبَابَايَا فَاكِهَةٌ اِسْتِوَائِيَّةٌ. | La papaye est un fruit tropical.
+ar:manger-boire:babaya | بَابَايَا | papaye | n | B1 | bābāyā | - | الْبَابَايَا فَاكِهَةٌ اسْتِوَائِيَّةٌ. | La papaye est un fruit tropical.
 ar:manger-boire:zatar | زَعْتَرٌ | thym, zaatar | n | B1 | zaʿtar | - | نَأْكُلُ الْخُبْزَ بِالزَّعْتَرِ وَالزَّيْتِ. | Nous mangeons du pain au thym et à l'huile.
 ar:manger-boire:lawz-mathun | لَوْزٌ مَطْحُونٌ | poudre d'amandes | n | B1 | lawz maṭḥūn | - | أَسْتَعْمِلُ لَوْزًا مَطْحُونًا فِي الْحَلْوَى. | J'utilise de la poudre d'amandes dans le dessert.
 ar:manger-boire:murakkaz-at-tamatim | مُرَكَّزُ الطَّمَاطِمِ | concentré de tomate | n | B1 | murakkaz aṭ-ṭamāṭim | - | أَضَعُ مُرَكَّزَ الطَّمَاطِمِ فِي الصَّلْصَةِ. | Je mets du concentré de tomate dans la sauce.

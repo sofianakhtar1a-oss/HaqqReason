@@ -138,3 +138,67 @@ export function soukounsQuiSeSuivent(texte: string): string[] {
   }
   return fautes;
 }
+
+const FATHA = "َ";
+const DAMMA = "ُ";
+const KASRA = "ِ";
+/** Ponctuation qui ferme un mot : après . ؟ ! ؛ : on reprend la lecture (comme après un guillemet ouvrant). */
+const PONCTUATION_FIN = /[.،؛؟!?:;,…»"”')\]]+$/;
+const ARRET_FORT = /[.؛؟!?:…»"”]/;
+const ARRET_FAIBLE = /[،,]/;
+
+/** L'indice de l'alif qui suit les proclitiques d'un mot (وَ فَ, puis بِ لِ كَ), ou -1. */
+function alifApresProclitiques(l: { lettre: string; signes: string }[]): number {
+  let i = 0;
+  if (l.length > 2 && "وف".includes(l[0].lettre) && l[0].signes === FATHA) i = 1;
+  const p = l[i];
+  if (l.length > i + 2 && p && "بلك".includes(p.lettre) && (p.signes === KASRA || (p.lettre === "ك" && p.signes === FATHA)) && l[i + 1].lettre === ALIF) i++;
+  return l[i]?.lettre === ALIF ? i : -1;
+}
+
+/** Après l'alif, une lettre sans voyelle (ou doublée) : c'est la forme d'un alif de liaison (اسْمٌ, اتِّصَالٌ, الْـ). */
+const formeDeLiaison = (l: { lettre: string; signes: string }[], a: number) => {
+  const n = l[a + 1];
+  return !!n && (n.signes.includes(SOUKOUN) || n.signes.includes(CHADDA) || (n.lettre === LAM && n.signes === ""));
+};
+
+/**
+ * L'alif de liaison écrit comme il se dit, selon le cours de lecture et comme le lit la voix :
+ * - au milieu de la phrase (après un mot arabe sans ponctuation) ou après un proclitique, il ne porte pas
+ *   de voyelle : مَا اسْمُكَ, طَبَقَةٌ اجْتِمَاعِيَّةٌ, بِارْتِيَاحٍ, فَانْظُرْ ;
+ * - en tête de phrase, le verbe de forme VIII en lām reçoit sa voyelle (اِلْتَفَتَ), sans quoi on le lirait
+ *   comme l'article suivi d'un verbe (« al-tafata ») ; le reste est laissé tel quel (اِسْمِي ou اسْمِي).
+ * Les mots non touchés sont rendus à l'identique.
+ */
+export function alifsDeLiaison(texte: string): string {
+  const morceaux = texte.split(/(\s+)/);
+  let avant: "fort" | "faible" | "milieu" = "fort";
+  return morceaux
+    .map((m) => {
+      if (!m || /^\s+$/.test(m)) return m;
+      const ouvre = (m.match(/^[«"“(\[]+/) ?? [""])[0];
+      const reste = m.slice(ouvre.length);
+      const ferme = (reste.match(PONCTUATION_FIN) ?? [""])[0];
+      const mot = reste.slice(0, reste.length - ferme.length);
+      const arabe = LETTRE.test(mot) && !/[A-Za-zÀ-ÿ0-9ـ]/.test(mot);
+      const contexte = ouvre ? "fort" : avant;
+      avant = !arabe || ARRET_FORT.test(ferme) ? "fort" : ARRET_FAIBLE.test(ferme) ? "faible" : "milieu";
+      if (!arabe) return m;
+      const l = lettresEtSignes(mot);
+      const a = alifApresProclitiques(l);
+      if (a < 0 || !formeDeLiaison(l, a)) return m;
+      const alif = l[a];
+      const voyelle = [...alif.signes].find((c) => c === FATHA || c === DAMMA || c === KASRA);
+      const article = l[a + 1].lettre === LAM;
+      let change = false;
+      if (voyelle && alif.signes === voyelle && (a > 0 || contexte === "milieu") && (voyelle !== FATHA || article)) {
+        alif.signes = "";
+        change = true;
+      } else if (a === 0 && !alif.signes && contexte !== "milieu" && article && l[1].signes === SOUKOUN && l[2] && SOLAIRES.has(l[2].lettre) && !l[2].signes.includes(CHADDA)) {
+        alif.signes = l[2].signes.includes(DAMMA) ? DAMMA : KASRA;
+        change = true;
+      }
+      return change ? ouvre + l.map((x) => x.lettre + x.signes).join("") + ferme : m;
+    })
+    .join("");
+}

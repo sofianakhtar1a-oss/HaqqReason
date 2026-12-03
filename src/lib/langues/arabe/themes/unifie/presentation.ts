@@ -70,7 +70,7 @@ ar:presentation:lugha-siniyya | لُغَةٌ صِينِيَّةٌ | chinois (lan
 ar:presentation:latiniyya | لَاتِينِيَّةٌ | le latin (langue) | n | A2 | lātīniyya | - | دَرَسَ الْعُلَمَاءُ الْقُدَمَاءُ اللَّاتِينِيَّةَ. | Les anciens savants étudiaient le latin.
 ar:presentation:burtughali | بُرْتُغَالِيٌّ | portugais | adj | A2 | burtughālī | بُرْتُغَالِيَّةٌ · بُرْتُغَالِيُّونَ | هٰذَا اللَّاعِبُ بُرْتُغَالِيٌّ. | Ce joueur est portugais.
 ar:presentation:rusi | رُوسِيٌّ | russe | adj | A2 | rūsī | رُوسِيَّةٌ · رُوسِيُّونَ | جَارِي رُوسِيٌّ وَيَتَكَلَّمُ الْعَرَبِيَّةَ. | Mon voisin est russe et parle arabe.
-ar:presentation:yabani | يَابَانِيٌّ | japonais | adj | A2 | yābānī | يَابَانِيَّةٌ · يَابَانِيُّونَ | السَّيَّارَةُ الْيَابَانِيَّةُ اِقْتِصَادِيَّةٌ. | La voiture japonaise est économique.
+ar:presentation:yabani | يَابَانِيٌّ | japonais | adj | A2 | yābānī | يَابَانِيَّةٌ · يَابَانِيُّونَ | السَّيَّارَةُ الْيَابَانِيَّةُ اقْتِصَادِيَّةٌ. | La voiture japonaise est économique.
 ar:presentation:hindi | هِنْدِيٌّ | indien (de l'Inde) | adj | A2 | hindī | هِنْدِيَّةٌ · هُنُودٌ | أَكَلْنَا طَعَامًا هِنْدِيًّا حَارًّا. | Nous avons mangé un repas indien épicé.
 ar:presentation:tunisi | تُونِسِيٌّ | tunisien | adj | A2 | tūnisī | تُونِسِيَّةٌ · تُونِسِيُّونَ | الْكُسْكُسُ طَبَقٌ تُونِسِيٌّ مَشْهُورٌ. | Le couscous est un plat tunisien célèbre.
 ar:presentation:baljiki | بَلْجِيكِيٌّ | belge | adj | A2 | baljīkī | بَلْجِيكِيَّةٌ · بَلْجِيكِيُّونَ | اِشْتَرَيْتُ شُوكُولَاتَةً بَلْجِيكِيَّةً. | J'ai acheté du chocolat belge.
@@ -84,7 +84,7 @@ ar:presentation:asyawi | آسْيَوِيٌّ | asiatique | adj | A2 | āsyawī 
 ar:presentation:baritani | بَرِيطَانِيٌّ | britannique | adj | A2 | barīṭānī | بَرِيطَانِيَّةٌ · بَرِيطَانِيُّونَ | هُوَ ضَابِطٌ بَرِيطَانِيٌّ سَابِقٌ. | C'est un ancien officier britannique.
 ar:presentation:hulandi | هُولَنْدِيٌّ | néerlandais | adj | A2 | hūlandī | هُولَنْدِيَّةٌ · هُولَنْدِيُّونَ | اِشْتَرَيْتُ جُبْنًا هُولَنْدِيًّا. | J'ai acheté du fromage néerlandais.
 ar:presentation:ustrali | أُسْتُرَالِيٌّ | australien | adj | A2 | usturālī | أُسْتُرَالِيَّةٌ · أُسْتُرَالِيُّونَ | يَعْمَلُ أَخِي مَعَ مُهَنْدِسٍ أُسْتُرَالِيٍّ. | Mon frère travaille avec un ingénieur australien.
-ar:presentation:iskutlandi | اِسْكُتْلَنْدِيٌّ | écossais | adj | A2 | iskutlandī | اِسْكُتْلَنْدِيَّةٌ · اِسْكُتْلَنْدِيُّونَ | الْمُغَنِّي الْمَشْهُورُ اِسْكُتْلَنْدِيٌّ. | Le chanteur est écossais.
+ar:presentation:iskutlandi | إِسْكُتْلَنْدِيٌّ | écossais | adj | A2 | iskutlandī | إِسْكُتْلَنْدِيَّةٌ · إِسْكُتْلَنْدِيُّونَ | الْمُغَنِّي الْمَشْهُورُ إِسْكُتْلَنْدِيٌّ. | Le chanteur est écossais.
 ar:presentation:ayralandi | أَيْرَلَنْدِيٌّ | irlandais | adj | A2 | ayralandī | أَيْرَلَنْدِيَّةٌ · أَيْرَلَنْدِيُّونَ | جَارَتُنَا أَيْرَلَنْدِيَّةٌ وَتُحِبُّ الشَّايَ. | Notre voisine est irlandaise et aime le thé.
 ar:presentation:taarrafa | تَعَرَّفَ | faire la connaissance (de) | v | B1 | taʿarrafa | يَتَعَرَّفُ · تَعَرُّفٌ | تَعَرَّفْتُ عَلَى أَخِيكَ أَمْسِ. | J'ai fait la connaissance de ton frère hier.
 ar:presentation:mutallaq | مُطَلَّقٌ | divorcé | adj | B1 | muṭallaq | مُطَلَّقَةٌ · مُطَلَّقُونَ | هُوَ رَجُلٌ مُطَلَّقٌ. | C'est un homme divorcé.
@@ -103,7 +103,7 @@ ar:presentation:malizi | مَالِيزِيٌّ | malaisien | adj | B1 | mālīz
 ar:presentation:suudi | سُعُودِيٌّ | saoudien | adj | B1 | suʿūdī | سُعُودِيَّةٌ · سُعُودِيُّونَ | التَّمْرُ السُّعُودِيُّ لَذِيذٌ. | Les dattes saoudiennes sont délicieuses.
 ar:presentation:filastini | فِلَسْطِينِيٌّ | palestinien | adj | B1 | filasṭīnī | فِلَسْطِينِيَّةٌ · فِلَسْطِينِيُّونَ | الزَّيْتُونُ الْفِلَسْطِينِيُّ مَعْرُوفٌ بِجَوْدَتِهِ. | L'olive palestinienne est connue pour sa qualité.
 ar:presentation:takallama-bi-talaqa | تَكَلَّمَ بِطَلَاقَةٍ | parler couramment | expr | B1 | takallama bi-ṭalāqa | - | تَكَلَّمَ الْأُسْتَاذُ بِطَلَاقَةٍ بِثَلَاثِ لُغَاتٍ. | Le professeur parlait couramment trois langues.
-ar:presentation:ism-awsat | اِسْمٌ أَوْسَطُ | deuxième prénom | expr | B1 | ism awsaṭ | - | أَكْتُبُ اِسْمِي الْأَوْسَطَ فِي الِاسْتِمَارَةِ. | J'écris mon deuxième prénom dans le formulaire.
+ar:presentation:ism-awsat | اِسْمٌ أَوْسَطُ | deuxième prénom | expr | B1 | ism awsaṭ | - | أَكْتُبُ اسْمِي الْأَوْسَطَ فِي الِاسْتِمَارَةِ. | J'écris mon deuxième prénom dans le formulaire.
 ar:presentation:hadaf-fi-al-hayah | هَدَفٌ فِي الْحَيَاةِ | but dans la vie | expr | B1 | hadaf fī al-ḥayāh | - | أَنْ أَصِيرَ طَبِيبًا هُوَ هَدَفِي فِي الْحَيَاةِ. | Devenir médecin est mon but dans la vie.
 ar:presentation:fi-al-ishrinat-min-umrih | فِي الْعِشْرِينَاتِ مِنْ عُمْرِهِ | dans la vingtaine | expr | B1 | fī al-ʿishrīnāt min ʿumrih | - | هُوَ شَابٌّ فِي الْعِشْرِينَاتِ مِنْ عُمْرِهِ. | C'est un jeune homme dans la vingtaine.
 ar:presentation:fi-ath-thalathinat-min-umriha | فِي الثَّلَاثِينَاتِ مِنْ عُمْرِهَا | dans la trentaine | expr | B1 | fī ath-thalāthīnāt min ʿumrihā | - | مُدَرِّسَتُنَا فِي الثَّلَاثِينَاتِ مِنْ عُمْرِهَا. | Notre professeure est dans la trentaine.
@@ -112,7 +112,7 @@ ar:presentation:lukna-thaqila | لُكْنَةٌ ثَقِيلَةٌ | fort accen
 ar:presentation:kana-milkan-li | كَانَ مِلْكًا لِ | appartenir à (être la propriété de) | expr | B1 | kāna milkan li | - | كَانَ هٰذَا الْبَيْتُ مِلْكًا لِجَدِّي. | Cette maison appartenait à mon grand-père.
 ar:frequence:antunna | أَنْتُنَّ | vous (pluriel féminin) | pron | B2 | antunna | - | أَنْتُنَّ مَدْعُوَّاتٌ إِلَى الْحَفْلِ. | Vous êtes invitées à la fête.
 ar:presentation:fia-umriyya | فِئَةٌ عُمْرِيَّةٌ | tranche d'âge | n | B2 | fiʾa ʿumriyya | فِئَاتٌ عُمْرِيَّةٌ | هٰذَا الْكِتَابُ لِلْفِئَةِ الْعُمْرِيَّةِ الصَّغِيرَةِ. | Ce livre s'adresse à la tranche d'âge des petits.
-ar:presentation:hala-ijtimaiyya | حَالَةٌ اِجْتِمَاعِيَّةٌ | situation de famille | n | B2 | ḥāla ijtimāʿiyya | - | مَا حَالَتُكَ الِاجْتِمَاعِيَّةُ؟ | Quelle est ta situation familiale ?
+ar:presentation:hala-ijtimaiyya | حَالَةٌ اجْتِمَاعِيَّةٌ | situation de famille | n | B2 | ḥāla ijtimāʿiyya | - | مَا حَالَتُكَ الِاجْتِمَاعِيَّةُ؟ | Quelle est ta situation familiale ?
 ar:presentation:ibriyya | عِبْرِيَّةٌ | l'hébreu (langue) | n | B2 | ʿibriyya | - | كُتِبَتِ التَّوْرَاةُ بِالْعِبْرِيَّةِ. | La Torah a été écrite en hébreu.
 ar:presentation:farisi | فَارِسِيٌّ | persan | adj | B2 | fārisī | فَارِسِيَّةٌ · فُرْسٌ | كَتَبَ الشَّاعِرُ الْفَارِسِيُّ قَصَائِدَ جَمِيلَةً. | Le poète persan a écrit de beaux poèmes.
 ar:presentation:amazighi | أَمَازِيغِيٌّ | berbère, amazigh | adj | B2 | amāzīghī | أَمَازِيغِيَّةٌ · أَمَازِيغُ | يَتَكَلَّمُ جَدِّي اللُّغَةَ الْأَمَازِيغِيَّةَ. | Mon grand-père parle la langue berbère.

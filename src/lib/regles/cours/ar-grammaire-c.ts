@@ -33,7 +33,7 @@ export const COURS: Record<string, Cours> = {
       "Quatre compléments se mettent à l'accusatif. Le complément absolu (الْمَفْعُولُ الْمُطْلَقُ) est le nom d'action du verbe lui-même : il renforce (فَرِحَ فَرَحًا), précise (فَرَحًا كَبِيرًا) ou compte (ضَرْبَتَيْنِ). Le complément de but (الْمَفْعُولُ لِأَجْلِهِ) donne le motif : un masdar indéfini qui répond à « pourquoi ? ». Le complément de concomitance (الْمَفْعُولُ مَعَهُ) vient après وَ au sens de « avec ». Le complément de temps et de lieu (الظَّرْفُ) dit quand et où : يَوْمَ, صَبَاحًا, أَمَامَ, تَحْتَ.",
     forme: [
       { nom: "Complément absolu", modele: "verbe + masdar de la même racine (accusatif) + adjectif éventuel", exemple: "[v:فَرِحَ] عَلِيٌّ [c:فَرَحًا] [j:كَبِيرًا]" },
-      { nom: "Complément de but", modele: "verbe + masdar indéfini à l'accusatif (le motif)", exemple: "[v:وَقَفَ] الطُّلَّابُ [c:اِحْتِرَامًا] لِلْمُعَلِّمِ" },
+      { nom: "Complément de but", modele: "verbe + masdar indéfini à l'accusatif (le motif)", exemple: "[v:وَقَفَ] الطُّلَّابُ [c:احْتِرَامًا] لِلْمُعَلِّمِ" },
       { nom: "Complément de concomitance", modele: "verbe + وَ + nom à l'accusatif", exemple: "[v:سِرْتُ] [k:وَ][c:النِّيلَ]" },
       { nom: "Temps et lieu", modele: "verbe + mot de temps ou de lieu (accusatif) + nom au génitif", exemple: "[v:جَلَسْتُ] [c:أَمَامَ] الْبَابِ" },
     ],
@@ -47,7 +47,7 @@ export const COURS: Record<string, Cours> = {
     francais:
       "Le français exprime ces nuances avec des prépositions (« avec », « par », « pour ») ou des adverbes. L'arabe, lui, utilise un simple accusatif. Le piège est de mettre le complément de but au génitif ou au nominatif, ou d'oublier que le masdar du complément absolu vient de la même racine que le verbe.",
     pieges: [
-      { faux: "[x:وَقَفَ الطُّلَّابُ اِحْتِرَامٌ لِلْمُعَلِّمِ]", juste: "[v:وَقَفَ] الطُّلَّابُ [c:اِحْتِرَامًا] لِلْمُعَلِّمِ", pourquoi: "Le complément de but est à l'accusatif." },
+      { faux: "[x:وَقَفَ الطُّلَّابُ احْتِرَامٌ لِلْمُعَلِّمِ]", juste: "[v:وَقَفَ] الطُّلَّابُ [c:احْتِرَامًا] لِلْمُعَلِّمِ", pourquoi: "Le complément de but est à l'accusatif." },
       { faux: "[x:جَلَسْتُ أَمَامُ الْبَابِ]", juste: "[v:جَلَسْتُ] [c:أَمَامَ] الْبَابِ", pourquoi: "Un mot de lieu après le verbe est à l'accusatif." },
     ],
     retenir: "Comment ? Pourquoi ? Avec quoi ? Quand ou où ? : l'accusatif (ـًا, ـَ).",

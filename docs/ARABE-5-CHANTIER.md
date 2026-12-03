@@ -11,13 +11,21 @@ l'arabe et que l'arabe traduit bien le français ; corriger chaque erreur. Pour 
 - [x] La prononciation contrôlée mot à mot (15) : les 1 189 écarts relevés par la machine entre les
   harakat (ce que dit la voix) et la translittération, revus fiche par fiche ; les 64 154 textes arabes
   du site passés dans la voix, aucun ne la fait trébucher.
-- [x] Le sens, première relecture complète (40) : les 17 109 fiches en 29 lots de 600, dans les deux
+- [x] Le sens, première relecture complète (35) : les 17 109 fiches en 29 lots de 600, dans les deux
   sens ; corrections dans `scripts/langues/arabe/unifie/corrections/NN.txt`, appliquées en dernier par
-  `construire.mts` et contrôlées par `verifier-corrections.mts`. Le lot `99.txt` harmonise الْإِنْتَرْنِت
+  `construire.mts` et contrôlées par `verifier-corrections.mts`. Le lot `30.txt` harmonise الْإِنْتَرْنِت
   et إِلِكْتُرُونِيّ et réunit les doublons nés des corrections (17 107 fiches).
-- [ ] Seconde vérification, les harakat des phrases (15) : contrôle automatique de toutes les phrases
+- [x] Seconde vérification, les harakat des phrases (10) : contrôle automatique de toutes les phrases
   arabes pour les fautes que la voix prononcerait mal (مِنْ الْ pour مِنَ الْ, tanwīn après l'article,
-  chadda des lettres solaires, terminaison après une préposition…), puis correction de chaque cas.
+  chadda des lettres solaires, terminaison après une préposition, mode du verbe, hamza sur un alif de
+  liaison…). Seule vraie famille de fautes : l'alif de liaison écrit avec sa voyelle au milieu de la
+  phrase (مَا اِسْمُكَ, بِاِرْتِيَاحٍ), que la voix ne prononce pas. Règle du cours appliquée partout
+  (`alifsDeLiaison`, dans `ecriture.ts`, appliquée par `construire.mts`) ; en tête de phrase, le verbe en
+  لْتَـ prend sa kasra (اِلْتَفَتَ). La voix enchaîne le tanwīn sur l'alif de liaison (« ṭabaqatuni
+  jtimāʿiyya ») et dit « i » devant اسْمٌ, ابْنٌ, امْرَأَةٌ, اثْنَانِ. Mots d'emprunt avec hamza : إِسْتِرَاتِيجِيّ,
+  إِسْكُتْلَنْدِيّ, إِسْتُودْيُو (lot `31.txt`).
+- [ ] Seconde lecture du sens, par la traduction inverse (10) : pour chaque fiche, le mot qu'on attendrait
+  à partir du français seul, et le sens qu'on attendrait à partir de l'arabe seul ; chaque écart revu.
 - [x] Les autres mots du module (5) : alphabet, lecture, jeux, conjugueur, prononcer, et les 2 842 mots
   des racines de « Comprendre ».
 - [ ] Vérifications et mise en ligne (10).
@@ -30,3 +38,6 @@ l'arabe et que l'arabe traduit bien le français ; corriger chaque erreur. Pour 
   lecture, une paire d'exemples de la prononciation. Deux corrections de relecteur écartées : هَرَبٌ est
   usuel (comme هُرُوبٌ) ; طَوَالَ est la vocalisation classique (la fiche le dit, comme طِوَالَ la
   courante). 75 %.
+- 4 déc. 00 h 25 — Seconde vérification des harakat : l'alif de liaison écrit comme il se dit dans
+  414 fiches, 9 histoires, 5 textes de « Comprendre » et 25 exemples de grammaire ; la voix enchaîne le
+  tanwīn ; mots d'emprunt avec hamza. Plan repondéré (une seconde lecture du sens ajoutée) : 80 %.

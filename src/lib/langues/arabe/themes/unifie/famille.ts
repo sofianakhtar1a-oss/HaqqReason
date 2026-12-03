@@ -9,7 +9,7 @@ export const THEME_FAMILLE = themeArUnifie(
   `
 ar:frequence:rajul | رَجُلٌ | homme | n | A1 | rajul | رِجَالٌ | جَاءَ رَجُلٌ إِلَى بَيْتِنَا. | Un homme est venu chez nous.
 ar:famille:ahabba | أَحَبَّ | aimer | v | A1 | aḥabba | يُحِبُّ · حُبٌّ | أُحِبُّ أُمِّي كَثِيرًا. | J'aime beaucoup ma mère.
-ar:frequence:imraa | اِمْرَأَةٌ | femme | n | A1 | imraʾa | نِسَاءٌ · نِسْوَةٌ | تَقِفُ اِمْرَأَةٌ أَمَامَ الْبَابِ. | Une femme se tient devant la porte.
+ar:frequence:imraa | اِمْرَأَةٌ | femme | n | A1 | imraʾa | نِسَاءٌ · نِسْوَةٌ | تَقِفُ امْرَأَةٌ أَمَامَ الْبَابِ. | Une femme se tient devant la porte.
 ar:famille:walad | وَلَدٌ | garçon, enfant | n | A1 | walad | أَوْلَادٌ | الْوَلَدُ يَلْعَبُ فِي الْحَدِيقَةِ. | Le garçon joue dans le jardin.
 ar:famille:ahl | أَهْلٌ | proches, famille | n | A1 | ahl | - | أَهْلِي يَسْكُنُونَ فِي قَرْيَةٍ. | Mes proches habitent dans un village.
 ar:famille:zara | زَارَ | rendre visite ; visiter | v | A1 | zāra | يَزُورُ · زِيَارَةٌ | زُرْتُ جَدَّتِي أَمْسِ. | J'ai rendu visite à ma grand-mère hier.
@@ -35,7 +35,7 @@ ar:famille:khal | خَالٌ | oncle maternel | n | A1 | khāl | أَخْوَا�
 ar:famille:amma | عَمَّةٌ | tante paternelle ; tata | n | A1 | ʿamma | عَمَّاتٌ | عَمَّتِي تَزُورُنَا كُلَّ جُمُعَةٍ. | Ma tante paternelle nous rend visite chaque vendredi.
 ar:famille:khala | خَالَةٌ | tante maternelle ; tata | n | A1 | khāla | خَالَاتٌ | خَالَتِي تَسْكُنُ قَرِيبًا مِنَّا. | Ma tante maternelle habite près de chez nous.
 ar:famille:id-milad | عِيدُ مِيلَادٍ | anniversaire | n | A1 | ʿīd mīlād | أَعْيَادُ مِيلَادٍ | غَدًا عِيدُ مِيلَادِ أُخْتِي. | Demain, c'est l'anniversaire de ma sœur.
-ar:famille:ibn-amm | اِبْنُ عَمٍّ | cousin (fils de l'oncle paternel) | n | A1 | ibn ʿamm | أَبْنَاءُ عَمٍّ | زَارَنَا اِبْنُ عَمِّي أَمْسِ. | Mon cousin nous a rendu visite hier.
+ar:famille:ibn-amm | اِبْنُ عَمٍّ | cousin (fils de l'oncle paternel) | n | A1 | ibn ʿamm | أَبْنَاءُ عَمٍّ | زَارَنَا ابْنُ عَمِّي أَمْسِ. | Mon cousin nous a rendu visite hier.
 ar:famille:bint-amm | بِنْتُ عَمٍّ | cousine (fille de l'oncle paternel) | n | A1 | bint ʿamm | بَنَاتُ عَمٍّ | بِنْتُ عَمِّي تَسْكُنُ فِي بَارِيسَ. | Ma cousine habite à Paris.
 ar:famille:bint-khala | بِنْتُ خَالَةٍ | cousine (fille de la tante maternelle) | n | A1 | bint khāla | بَنَاتُ خَالَةٍ | بِنْتُ خَالَتِي طَبِيبَةٌ. | Ma cousine maternelle est médecin.
 ar:famille:tifla | طِفْلَةٌ | petite fille, enfant (fille) | n | A1 | ṭifla | طِفْلَاتٌ | الطِّفْلَةُ تَرْسُمُ زَهْرَةً. | La petite fille dessine une fleur.
@@ -62,7 +62,7 @@ ar:famille:murahiq | مُرَاهِقٌ | adolescent ; ado | n | A2 | murāhiq |
 ar:famille:hafida | حَفِيدَةٌ | petite-fille | n | A2 | ḥafīda | حَفِيدَاتٌ | حَفِيدَتِي تَزُورُنِي كُلَّ أُسْبُوعٍ. | Ma petite-fille me rend visite chaque semaine.
 ar:famille:usari | أُسَرِيٌّ | familial, de la famille | adj | A2 | usarī | أُسَرِيَّةٌ | تُعَلِّمُنَا الْحَيَاةُ الْأُسَرِيَّةُ الْمَحَبَّةَ. | La vie de famille nous apprend l'affection.
 ar:famille:raddaa | رَضَّاعَةٌ | biberon | n | A2 | raḍḍāʿa | رَضَّاعَاتٌ | شَرِبَ الرَّضِيعُ الْحَلِيبَ مِنَ الرَّضَّاعَةِ. | Le nourrisson a bu le lait au biberon.
-ar:famille:ibn-wahid | اِبْنٌ وَحِيدٌ | enfant unique (fils) | n | A2 | ibn waḥīd | - | هُوَ اِبْنٌ وَحِيدٌ لِأَبَوَيْهِ. | Il est le fils unique de ses parents.
+ar:famille:ibn-wahid | اِبْنٌ وَحِيدٌ | enfant unique (fils) | n | A2 | ibn waḥīd | - | هُوَ ابْنٌ وَحِيدٌ لِأَبَوَيْهِ. | Il est le fils unique de ses parents.
 ar:famille:wajba-ailiyya | وَجْبَةٌ عَائِلِيَّةٌ | repas de famille | n | A2 | wajba ʿāʾiliyya | وَجَبَاتٌ عَائِلِيَّةٌ | نَجْتَمِعُ عَلَى وَجْبَةٍ عَائِلِيَّةٍ كُلَّ جُمُعَةٍ. | Nous nous réunissons pour un repas de famille chaque vendredi.
 ar:famille:ruziqa-bi-tifl | رُزِقَ بِطِفْلٍ | être gratifié d'un enfant ; avoir un bébé | expr | A2 | ruziqa bi-ṭifl | - | رُزِقَ الزَّوْجَانِ بِطِفْلٍ جَمِيلٍ. | Le couple a été gratifié d'un bel enfant.
 ar:famille:sharik-al-hayah | شَرِيكُ الْحَيَاةِ | conjoint, partenaire de vie | n | A2 | sharīk al-ḥayāh | شُرَكَاءُ الْحَيَاةِ | يَبْحَثُ كُلُّ شَابٍّ عَنْ شَرِيكِ الْحَيَاةِ. | Chaque jeune homme cherche son partenaire de vie.
@@ -95,14 +95,14 @@ ar:frequence:talaq | طَلَاقٌ | divorce | n | B1 | ṭalāq | - | وَقَ
 ar:famille:yatim | يَتِيمٌ | orphelin | n | B1 | yatīm | أَيْتَامٌ | أَحْسِنْ إِلَى الْيَتِيمِ. | Sois bon envers l'orphelin.
 ar:frequence:khatib | خَطِيبٌ | orateur, prédicateur (du vendredi) ; fiancé | n | B1 | khaṭīb | خُطَبَاءُ | الْخَطِيبُ يَخْطُبُ يَوْمَ الْجُمُعَةِ. | Le prédicateur prononce le sermon le vendredi.
 ar:frequence:ajdad | أَجْدَادٌ | ancêtres, grands-parents | n | B1 | ajdād | جَدٌّ | يَفْخَرُ الْوَلَدُ بِأَجْدَادِهِ. | Le garçon est fier de ses ancêtres.
-ar:frequence:zawwaja | زَوَّجَ | marier | v | B1 | zawwaja | يُزَوِّجُ · تَزْوِيجٌ | زَوَّجَ الرَّجُلُ اِبْنَتَهُ مِنْ شَابٍّ صَالِحٍ. | L'homme a marié sa fille à un jeune homme vertueux.
+ar:frequence:zawwaja | زَوَّجَ | marier | v | B1 | zawwaja | يُزَوِّجُ · تَزْوِيجٌ | زَوَّجَ الرَّجُلُ ابْنَتَهُ مِنْ شَابٍّ صَالِحٍ. | L'homme a marié sa fille à un jeune homme vertueux.
 ar:frequence:akha | آخَى | établir des liens de fraternité | v | B1 | ākhā | يُؤَاخِي · مُؤَاخَاةٌ | آخَى الْإِسْلَامُ بَيْنَ الْمُؤْمِنِينَ. | L'islam a établi la fraternité entre les croyants.
 ar:famille:khitba | خِطْبَةٌ | fiançailles | n | B1 | khiṭba | خِطَبٌ | تَمَّتْ خِطْبَةُ أُخْتِي أَمْسِ. | Les fiançailles de ma sœur ont eu lieu hier.
 ar:famille:tawam | تَوْأَمٌ | jumeau | n | B1 | tawʾam | تَوَائِمُ | هُمَا تَوْأَمَانِ. | Ce sont des jumeaux.
 ar:frequence:dhakar | ذَكَرٌ | mâle | n | B1 | dhakar | ذُكُورٌ | وَلَدَتِ الْقِطَّةُ ذَكَرًا وَأُنْثَى. | La chatte a mis bas un mâle et une femelle.
 ar:famille:rabba | رَبَّى | élever, éduquer | v | B1 | rabbā | يُرَبِّي · تَرْبِيَةٌ | رَبَّتْنِي جَدَّتِي. | Ma grand-mère m'a élevé.
 ar:famille:birr-al-walidayn | بِرُّ الْوَالِدَيْنِ | piété filiale, bonté envers ses parents | expr | B1 | birr al-wālidayn | - | بِرُّ الْوَالِدَيْنِ وَاجِبٌ عَلَى كُلِّ مُسْلِمٍ. | La bonté envers ses parents est un devoir pour tout musulman.
-ar:famille:sihr | صِهْرٌ | gendre, beau-frère, parent par alliance | n | B1 | ṣihr | أَصْهَارٌ | هُوَ صِهْرِي زَوْجُ اِبْنَتِي. | C'est mon gendre, le mari de ma fille.
+ar:famille:sihr | صِهْرٌ | gendre, beau-frère, parent par alliance | n | B1 | ṣihr | أَصْهَارٌ | هُوَ صِهْرِي زَوْجُ ابْنَتِي. | C'est mon gendre, le mari de ma fille.
 ar:famille:zawjat-al-ab | زَوْجَةُ الْأَبِ | belle-mère (épouse du père) | n | B1 | zawjat al-ab | زَوْجَاتُ الْآبَاءِ | تُعَامِلُنِي زَوْجَةُ أَبِي بِلُطْفٍ. | La femme de mon père me traite avec gentillesse.
 ar:famille:zawj-al-umm | زَوْجُ الْأُمِّ | beau-père (mari de la mère) | n | B1 | zawj al-umm | أَزْوَاجُ الْأُمَّهَاتِ | أَحْتَرِمُ زَوْجَ أُمِّي كَثِيرًا. | Je respecte beaucoup le mari de ma mère.
 ar:famille:kanna | كَنَّةٌ | belle-fille (épouse du fils), bru | n | B1 | kanna | كَنَائِنُ | تُحِبُّ الْحَمَاةُ كَنَّتَهَا. | La belle-mère aime sa belle-fille.
@@ -110,12 +110,12 @@ ar:famille:hama | حَمَاةٌ | belle-mère (mère de l'épouse ou de l'épou
 ar:famille:shajarat-al-aila | شَجَرَةُ الْعَائِلَةِ | arbre généalogique | n | B1 | shajarat al-ʿāʾila | - | رَسَمْنَا شَجَرَةَ الْعَائِلَةِ فِي الْمَدْرَسَةِ. | Nous avons dessiné l'arbre généalogique à l'école.
 ar:famille:shaqiq | شَقِيقٌ | frère (de mêmes parents) | n | B1 | shaqīq | شَقِيقَةٌ · أَشِقَّاءُ | هُمَا شَقِيقَانِ يَسْكُنَانِ فِي بَيْتٍ وَاحِدٍ. | Ce sont deux frères qui habitent dans la même maison.
 ar:famille:lamm-ash-shaml | لَمُّ الشَّمْلِ | réunion de famille, retrouvailles | n | B1 | lamm ash-shaml | - | فَرِحَتِ الْأُسْرَةُ بِلَمِّ الشَّمْلِ فِي الْعِيدِ. | La famille s'est réjouie des retrouvailles pour la fête.
-ar:famille:bikr | بِكْرٌ | premier-né, aîné | adj | B1 | bikr | بِكْرٌ · أَبْكَارٌ | هُوَ اِبْنِي الْبِكْرُ. | C'est mon fils aîné.
+ar:famille:bikr | بِكْرٌ | premier-né, aîné | adj | B1 | bikr | بِكْرٌ · أَبْكَارٌ | هُوَ ابْنِي الْبِكْرُ. | C'est mon fils aîné.
 ar:famille:hikaya-qabl-an-nawm | حِكَايَةٌ قَبْلَ النَّوْمِ | histoire du soir | n | B1 | ḥikāya qabl an-nawm | - | تَرْوِي لِي جَدَّتِي حِكَايَةً قَبْلَ النَّوْمِ. | Ma grand-mère me raconte une histoire avant de dormir.
 ar:famille:rabbat-bayt | رَبَّةُ بَيْتٍ | femme au foyer ; mère au foyer | n | B1 | rabbat bayt | رَبَّاتُ بُيُوتٍ | أُمِّي رَبَّةُ بَيْتٍ. | Ma mère est femme au foyer.
 ar:famille:arabat-atfal | عَرَبَةُ أَطْفَالٍ | poussette ; landau | n | B1 | ʿarabat aṭfāl | عَرَبَاتُ أَطْفَالٍ | دَفَعَتِ الْأُمُّ عَرَبَةَ الْأَطْفَالِ فِي الْحَدِيقَةِ. | La mère a poussé la poussette dans le jardin.
 ar:famille:munfasil | مُنْفَصِلٌ | séparé | adj | B1 | munfaṣil | مُنْفَصِلَةٌ · مُنْفَصِلُونَ | الزَّوْجَانِ مُنْفَصِلَانِ مُنْذُ سَنَةٍ. | Les époux sont séparés depuis un an.
-ar:famille:zawj-sabiq | زَوْجٌ سَابِقٌ | ex-mari | n | B1 | zawj sābiq | - | الْتَقَتْ بِزَوْجِهَا السَّابِقِ فِي السُّوقِ. | Elle a croisé son ex-mari au marché.
+ar:famille:zawj-sabiq | زَوْجٌ سَابِقٌ | ex-mari | n | B1 | zawj sābiq | - | اِلْتَقَتْ بِزَوْجِهَا السَّابِقِ فِي السُّوقِ. | Elle a croisé son ex-mari au marché.
 ar:famille:zawja-sabiqa | زَوْجَةٌ سَابِقَةٌ | ex-épouse ; ex-femme | n | B1 | zawja sābiqa | - | تَكَلَّمَ مَعَ زَوْجَتِهِ السَّابِقَةِ بِهُدُوءٍ. | Il a parlé calmement avec son ex-épouse.
 ar:famille:nash | نَعْشٌ | civière funéraire, cercueil | n | B1 | naʿsh | نُعُوشٌ | حَمَلَ الرِّجَالُ النَّعْشَ إِلَى الْمَقْبَرَةِ. | Les hommes ont porté la civière funéraire jusqu'au cimetière.
 ar:famille:wada | وَدَاعٌ | adieux, au revoir | n | B1 | wadāʿ | - | سَافَرَ بَعْدَ وَدَاعِ أَهْلِهِ. | Il est parti après avoir fait ses adieux à sa famille.
@@ -134,7 +134,7 @@ ar:famille:jihaz-muraqabat-at-tifl | جِهَازُ مُرَاقَبَةِ ال�
 ar:famille:qarib-baid | قَرِيبٌ بَعِيدٌ | parent éloigné | n | B1 | qarīb baʿīd | أَقَارِبُ بُعَدَاءُ | هُوَ قَرِيبٌ بَعِيدٌ لَنَا. | C'est un parent éloigné de notre famille.
 ar:famille:wadaat-hamlaha | وَضَعَتْ حَمْلَهَا | accoucher, mettre au monde (elle) | expr | B1 | waḍaʿat ḥamlahā | - | وَضَعَتِ الْمَرْأَةُ حَمْلَهَا فِي الْمُسْتَشْفَى. | La femme a accouché à l'hôpital.
 ar:famille:qada-al-waqt-maa | قَضَاءُ الْوَقْتِ مَعًا | passer du temps ensemble | expr | B1 | qaḍāʾ al-waqt maʿā | - | نُحِبُّ قَضَاءَ الْوَقْتِ مَعًا فِي نِهَايَةِ الْأُسْبُوعِ. | Nous aimons passer du temps ensemble le week-end.
-ar:famille:istihab-al-atfal | اِصْطِحَابُ الْأَطْفَالِ | accompagner les enfants, aller les chercher | expr | B1 | iṣṭiḥāb al-aṭfāl | - | يَتَوَلَّى الْأَبُ اِصْطِحَابَ الْأَطْفَالِ مِنَ الْمَدْرَسَةِ. | Le père se charge d'aller chercher les enfants à l'école.
+ar:famille:istihab-al-atfal | اِصْطِحَابُ الْأَطْفَالِ | accompagner les enfants, aller les chercher | expr | B1 | iṣṭiḥāb al-aṭfāl | - | يَتَوَلَّى الْأَبُ اصْطِحَابَ الْأَطْفَالِ مِنَ الْمَدْرَسَةِ. | Le père se charge d'aller chercher les enfants à l'école.
 ar:famille:su-tafahum | سُوءُ تَفَاهُمٍ | malentendu | n | B1 | sūʾ tafāhum | - | حَدَثَ سُوءُ تَفَاهُمٍ بَيْنَ الْجَارَيْنِ. | Un malentendu a eu lieu entre les deux voisins.
 ar:famille:tatbiq-at-taaruf | تَطْبِيقُ التَّعَارُفِ | application de rencontre | n | B1 | taṭbīq at-taʿāruf | تَطْبِيقَاتُ التَّعَارُفِ | حَذَفَتْ هِنْدٌ تَطْبِيقَ التَّعَارُفِ مِنْ هَاتِفِهَا. | Hind a supprimé l'application de rencontre de son téléphone.
 ar:famille:taaruf-abra-al-intirnit | تَعَارُفٌ عَبْرَ الْإِنْتَرْنِتِ | rencontres en ligne | n | B1 | taʿāruf ʿabra al-intarnit | - | يَنْتَشِرُ التَّعَارُفُ عَبْرَ الْإِنْتَرْنِتِ بَيْنَ الشَّبَابِ. | Les rencontres en ligne se répandent chez les jeunes.
@@ -145,7 +145,7 @@ ar:famille:mujab-sirri | مُعْجَبٌ سِرِّيٌّ | admirateur secret |
 ar:famille:asha-ala-daw-ash-shumu | عَشَاءٌ عَلَى ضَوْءِ الشُّمُوعِ | dîner aux chandelles | n | B1 | ʿashāʾ ʿalā ḍawʾ ash-shumūʿ | - | دَعَا زَوْجَتَهُ إِلَى عَشَاءٍ عَلَى ضَوْءِ الشُّمُوعِ. | Il a invité sa femme à un dîner aux chandelles.
 ar:famille:ashar | أَصْهَارٌ | belle-famille, parents par alliance | n | B1 | aṣhār | - | يَزُورُنَا أَصْهَارِي فِي الْعُطْلَةِ. | Ma belle-famille nous rend visite pendant les vacances.
 ar:famille:arrab | عَرَّابٌ | parrain | n | B1 | ʿarrāb | عَرَّابُونَ | اِخْتَارَ الْأَبَوَانِ عَرَّابًا لِلطِّفْلِ. | Les parents ont choisi un parrain pour l'enfant.
-ar:famille:mutabannan | مُتَبَنًّى | adopté | adj | B1 | mutabannan | مُتَبَنَّاةٌ · مُتَبَنَّوْنَ | الْوَلَدُ الْمُتَبَنَّى يَحْمِلُ اِسْمَ أُسْرَتِهِ الْجَدِيدَةِ. | L'enfant adopté porte le nom de sa nouvelle famille.
+ar:famille:mutabannan | مُتَبَنًّى | adopté | adj | B1 | mutabannan | مُتَبَنَّاةٌ · مُتَبَنَّوْنَ | الْوَلَدُ الْمُتَبَنَّى يَحْمِلُ اسْمَ أُسْرَتِهِ الْجَدِيدَةِ. | L'enfant adopté porte le nom de sa nouvelle famille.
 ar:famille:walid-wahid | وَالِدٌ وَحِيدٌ | parent isolé, parent seul | n | B1 | wālid waḥīd | وَالِدُونَ وَحِيدُونَ | يُرَبِّي الْوَالِدُ الْوَحِيدُ أَطْفَالَهُ بِمُفْرَدِهِ. | Le parent isolé élève seul ses enfants.
 ar:famille:jadd-akbar | جَدٌّ أَكْبَرُ | arrière-grand-père, aïeul | n | B1 | jadd akbar | - | عَاشَ جَدِّي الْأَكْبَرُ فِي هٰذِهِ الْقَرْيَةِ. | Mon arrière-grand-père a vécu dans ce village.
 ar:famille:jadda-kubra | جَدَّةٌ كُبْرَى | arrière-grand-mère | n | B1 | jadda kubrā | - | تَحْكِي جَدَّتِي الْكُبْرَى قِصَصًا قَدِيمَةً. | Mon arrière-grand-mère raconte de vieilles histoires.
@@ -166,7 +166,7 @@ ar:famille:dudat-kutub | دُودَةُ كُتُبٍ | rat de bibliothèque, gra
 ar:famille:mamnu-min-al-khuruj | مَمْنُوعٌ مِنَ الْخُرُوجِ | privé de sortie | adj | B1 | mamnūʿ min al-khurūj | مَمْنُوعَةٌ مِنَ الْخُرُوجِ | بَقِيَ الْوَلَدُ فِي الْبَيْتِ مَمْنُوعًا مِنَ الْخُرُوجِ عِقَابًا لَهُ. | Le garçon est resté à la maison, privé de sortie pour le punir.
 ar:famille:sadiq-mada-al-hayah | صَدِيقٌ مَدَى الْحَيَاةِ | ami pour la vie | n | B1 | ṣadīq madā al-ḥayāh | أَصْدِقَاءُ مَدَى الْحَيَاةِ | هُوَ صَدِيقِي مَدَى الْحَيَاةِ مُنْذُ الطُّفُولَةِ. | C'est mon ami pour la vie depuis l'enfance.
 ar:famille:mazha | مَزْحَةٌ | farce, blague | n | B1 | mazḥa | مَزَحَاتٌ | أَطْلَقَ الْوَلَدُ مَزْحَةً عَلَى أُخْتِهِ. | Le garçon a fait une blague à sa sœur.
-ar:famille:ibna | اِبْنَةٌ | fille (« fille de… » dans une filiation) | n | B1 | ibna | بَنَاتٌ | وَمَرْيَمَ اِبْنَتَ عِمْرَانَ. | et Marie, fille de ʿImrān (Coran 66:12).
+ar:famille:ibna | اِبْنَةٌ | fille (« fille de… » dans une filiation) | n | B1 | ibna | بَنَاتٌ | وَمَرْيَمَ ابْنَتَ عِمْرَانَ. | et Marie, fille de ʿImrān (Coran 66:12).
 ar:famille:abawan | أَبَوَانِ | les deux parents (père et mère) | n | B1 | abawān | أَبَوَيْنِ | آوَى إِلَيْهِ أَبَوَيْهِ. | il accueillit auprès de lui ses parents (Coran 12:99).
 ar:famille:untha | أُنْثَى | femelle, femme | n | B1 | unthā | إِنَاثٌ | الذَّكَرَ وَالْأُنْثَى. | le mâle et la femelle (Coran 53:45).
 ar:famille:radi | رَضِيعٌ | nourrisson ; bébé | n | B2 | raḍīʿ | رُضَّعٌ | الرَّضِيعُ يَنَامُ فِي حِضْنِ أُمِّهِ. | Le nourrisson dort dans les bras de sa mère.
@@ -186,7 +186,7 @@ ar:frequence:rafiq | رَفِيقٌ | compagnon, camarade ; copain | n | B2 | ra
 ar:frequence:sadaqa | صَدَاقَةٌ | amitié | n | B2 | ṣadāqa | صَدَاقَاتٌ | تَجْمَعُ بَيْنَنَا صَدَاقَةٌ قَدِيمَةٌ. | Une vieille amitié nous unit.
 ar:famille:salaf | سَلَفٌ | ancêtre, prédécesseur | n | B2 | salaf | أَسْلَافٌ | اِفْتَخَرَ الْوَلَدُ بِسَلَفِهِ الْعَظِيمِ. | Le garçon était fier de son grand ancêtre.
 ar:famille:mutamasik | مُتَمَاسِكٌ | soudé, solide | adj | B2 | mutamāsik | مُتَمَاسِكَةٌ · مُتَمَاسِكُونَ | أُسْرَتُنَا مُتَمَاسِكَةٌ فِي الشَّدَائِدِ. | Notre famille reste soudée dans les épreuves.
-ar:famille:rabib | رَبِيبٌ | beau-fils (fils de l'épouse né d'un autre mariage) | n | B2 | rabīb | رَبِيبَةٌ · رَبَائِبُ | رَبَّى الرَّجُلُ رَبِيبَهُ كَأَنَّهُ اِبْنُهُ. | L'homme a élevé le fils de sa femme comme son propre fils.
+ar:famille:rabib | رَبِيبٌ | beau-fils (fils de l'épouse né d'un autre mariage) | n | B2 | rabīb | رَبِيبَةٌ · رَبَائِبُ | رَبَّى الرَّجُلُ رَبِيبَهُ كَأَنَّهُ ابْنُهُ. | L'homme a élevé le fils de sa femme comme son propre fils.
 ar:famille:usra-hadina | أُسْرَةٌ حَاضِنَةٌ | famille d'accueil ; parents d'accueil | n | B2 | usra ḥāḍina | أُسَرٌ حَاضِنَةٌ | عَاشَ الطِّفْلُ مَعَ أُسْرَةٍ حَاضِنَةٍ. | L'enfant a vécu dans une famille d'accueil.
 ar:famille:mahd | مَهْدٌ | berceau | n | B2 | mahd | مُهُودٌ | نَامَ الطِّفْلُ فِي الْمَهْدِ. | L'enfant s'est endormi dans le berceau.
 ar:famille:tahwida | تَهْوِيدَةٌ | berceuse | n | B2 | tahwīda | تَهَاوِيدُ | غَنَّتِ الْأُمُّ تَهْوِيدَةً لِطِفْلِهَا. | La mère a chanté une berceuse à son enfant.
@@ -196,17 +196,17 @@ ar:famille:baligh | بَالِغٌ | pubère, majeur, adulte | n | B2 | bāligh 
 ar:famille:tadib | تَأْدِيبٌ | discipline, éducation morale | n | B2 | taʾdīb | - | التَّأْدِيبُ بِالرِّفْقِ أَفْضَلُ مِنَ الْعِقَابِ. | Éduquer avec douceur vaut mieux que punir.
 ar:famille:sinn-ar-rushd | سِنُّ الرُّشْدِ | âge de la majorité, âge adulte | n | B2 | sinn ar-rushd | - | بَلَغَ الشَّابُّ سِنَّ الرُّشْدِ. | Le jeune homme a atteint l'âge adulte.
 ar:famille:nasib | نَسِيبٌ | parent par alliance | n | B2 | nasīb | نُسَبَاءُ | زَارَنَا نَسِيبُنَا مِنَ الْقَرْيَةِ. | Notre parent par alliance nous a rendu visite depuis le village.
-ar:famille:warith | وَارِثٌ | héritier | n | B2 | wārith | وَرَثَةٌ | لَيْسَ لِلْمَيِّتِ وَارِثٌ إِلَّا اِبْنُهُ. | Le défunt n'a pas d'autre héritier que son fils.
+ar:famille:warith | وَارِثٌ | héritier | n | B2 | wārith | وَرَثَةٌ | لَيْسَ لِلْمَيِّتِ وَارِثٌ إِلَّا ابْنُهُ. | Le défunt n'a pas d'autre héritier que son fils.
 ar:famille:tarbiyat-al-abna | تَرْبِيَةُ الْأَبْنَاءِ | éducation des enfants | n | B2 | tarbiyat al-abnāʾ | - | تَرْبِيَةُ الْأَبْنَاءِ مَسْؤُولِيَّةٌ كَبِيرَةٌ. | Éduquer ses enfants est une grande responsabilité.
 ar:famille:ukhuwwa | أُخُوَّةٌ | fraternité | n | B2 | ukhuwwa | - | تَجْمَعُ الْأُخُوَّةُ بَيْنَ الْمُسْلِمِينَ. | La fraternité unit les musulmans.
-ar:famille:barr | بَارٌّ | pieux envers ses parents, respectueux | adj | B2 | bārr | بَارَّةٌ · بَرَرَةٌ | هُوَ اِبْنٌ بَارٌّ بِوَالِدَيْهِ. | C'est un fils respectueux envers ses parents.
+ar:famille:barr | بَارٌّ | pieux envers ses parents, respectueux | adj | B2 | bārr | بَارَّةٌ · بَرَرَةٌ | هُوَ ابْنٌ بَارٌّ بِوَالِدَيْهِ. | C'est un fils respectueux envers ses parents.
 ar:famille:tadlil | تَدْلِيلٌ | fait de dorloter, de gâter (un enfant) | n | B2 | tadlīl | - | تُحِبُّ الْجَدَّةُ تَدْلِيلَ أَحْفَادِهَا. | La grand-mère aime chouchouter ses petits-enfants.
 ar:famille:sharik-sabiq | شَرِيكٌ سَابِقٌ | ex-partenaire | n | B2 | sharīk sābiq | شُرَكَاءُ سَابِقُونَ | لَا تَتَحَدَّثْ عَنْ شَرِيكِكَ السَّابِقِ أَمَامَ زَوْجَتِكَ. | Ne parle pas de ton ex-partenaire devant ta femme.
 ar:famille:tawassala-ila-hall-wasat | تَوَصَّلَ إِلَى حَلٍّ وَسَطٍ | trouver un compromis, un terrain d'entente | expr | B2 | tawaṣṣala ilā ḥall wasaṭ | - | تَوَصَّلَ الزَّوْجَانِ إِلَى حَلٍّ وَسَطٍ. | Les époux ont trouvé un terrain d'entente.
 ar:famille:hamimiyya | حَمِيمِيَّةٌ | intimité | n | B2 | ḥamīmiyya | - | تَقُومُ الصَّدَاقَةُ عَلَى الثِّقَةِ وَالْحَمِيمِيَّةِ. | L'amitié repose sur la confiance et l'intimité.
 ar:famille:tajahhama | تَجَهَّمَ | bouder, faire la tête | v | B2 | tajahhama | يَتَجَهَّمُ · تَجَهُّمٌ | تَجَهَّمَ الْوَلَدُ لِأَنَّهُ لَمْ يَحْصُلْ عَلَى الْهَدِيَّةِ. | Le garçon a boudé parce qu'il n'a pas eu le cadeau.
 ar:famille:kasara-qalbahu | كَسَرَ قَلْبَهُ | briser le cœur | expr | B2 | kasara qalbahu | - | كَسَرَ الْخَبَرُ قَلْبَ أُمِّهِ. | La nouvelle a brisé le cœur de sa mère.
-ar:famille:alahha-ala | أَلَحَّ عَلَى | insister auprès de, presser | v | B2 | alaḥḥa ʿalā | يُلِحُّ · إِلْحَاحٌ | أَلَحَّتِ الْأُمُّ عَلَى اِبْنِهَا لِيَتَنَاوَلَ دَوَاءَهُ. | La mère a insisté auprès de son fils pour qu'il prenne son médicament.
+ar:famille:alahha-ala | أَلَحَّ عَلَى | insister auprès de, presser | v | B2 | alaḥḥa ʿalā | يُلِحُّ · إِلْحَاحٌ | أَلَحَّتِ الْأُمُّ عَلَى ابْنِهَا لِيَتَنَاوَلَ دَوَاءَهُ. | La mère a insisté auprès de son fils pour qu'il prenne son médicament.
 ar:famille:alaqa-muharrama | عَلَاقَةٌ مُحَرَّمَةٌ | liaison (interdite) | n | B2 | ʿalāqa muḥarrama | عَلَاقَاتٌ مُحَرَّمَةٌ | يَنْهَى الْإِسْلَامُ عَنِ الْعَلَاقَةِ الْمُحَرَّمَةِ. | L'islam interdit les liaisons illicites.
 ar:famille:khiyana-zawjiyya | خِيَانَةٌ زَوْجِيَّةٌ | infidélité conjugale | n | B2 | khiyāna zawjiyya | - | كَانَتِ الْخِيَانَةُ الزَّوْجِيَّةُ سَبَبَ الطَّلَاقِ. | L'infidélité conjugale fut la cause du divorce.
 ar:famille:ashiq | عَشِيقٌ | amant | n | B2 | ʿashīq | عُشَّاقٌ | ذَكَرَ الشَّاعِرُ عَشِيقَهُ فِي الْقَصِيدَةِ. | Le poète a évoqué son amant dans le poème.
@@ -216,7 +216,7 @@ ar:famille:zawaj-murattab | زَوَاجٌ مُرَتَّبٌ | mariage arrangé
 ar:famille:tazawwaja-thaniyatan | تَزَوَّجَ ثَانِيَةً | se remarier | expr | B2 | tazawwaja thāniyatan | - | تَزَوَّجَ الرَّجُلُ ثَانِيَةً بَعْدَ وَفَاةِ زَوْجَتِهِ. | L'homme s'est remarié après la mort de sa femme.
 ar:famille:ashiqa | عَشِيقَةٌ | maîtresse, amante | n | B2 | ʿashīqa | عَشِيقَاتٌ | ذُكِرَتْ عَشِيقَةُ الْمَلِكِ فِي الرِّوَايَةِ. | La maîtresse du roi est mentionnée dans le roman.
 ar:famille:usra-maishiyya | أُسْرَةٌ مَعِيشِيَّةٌ | foyer, ménage | n | B2 | usra maʿīshiyya | أُسَرٌ مَعِيشِيَّةٌ | تَضُمُّ الْأُسْرَةُ الْمَعِيشِيَّةُ خَمْسَةَ أَفْرَادٍ. | Ce ménage compte cinq personnes.
-ar:famille:ism-al-aila-qabl-az-zawaj | اِسْمُ الْعَائِلَةِ قَبْلَ الزَّوَاجِ | nom de jeune fille | n | B2 | ism al-ʿāʾila qabl az-zawāj | - | كَتَبَتِ الْمَرْأَةُ اِسْمَ الْعَائِلَةِ قَبْلَ الزَّوَاجِ فِي الِاسْتِمَارَةِ. | La femme a écrit son nom de jeune fille sur le formulaire.
+ar:famille:ism-al-aila-qabl-az-zawaj | اِسْمُ الْعَائِلَةِ قَبْلَ الزَّوَاجِ | nom de jeune fille | n | B2 | ism al-ʿāʾila qabl az-zawāj | - | كَتَبَتِ الْمَرْأَةُ اسْمَ الْعَائِلَةِ قَبْلَ الزَّوَاجِ فِي الِاسْتِمَارَةِ. | La femme a écrit son nom de jeune fille sur le formulaire.
 ar:famille:rawabit-usariyya | رَوَابِطُ أُسَرِيَّةٌ | liens familiaux | n | B2 | rawābiṭ usariyya | - | تَقْوَى الرَّوَابِطُ الْأُسَرِيَّةُ بِزِيَارَةِ الْأَقَارِبِ. | Les liens familiaux se renforcent en rendant visite aux proches.
 ar:famille:tabanni | تَبَنٍّ | adoption | n | B2 | tabannī | - | تَخْتَلِفُ قَوَانِينُ التَّبَنِّي مِنْ بَلَدٍ إِلَى آخَرَ. | Les lois sur l'adoption diffèrent d'un pays à l'autre.
 ar:famille:tifl-makful | طِفْلٌ مَكْفُولٌ | enfant placé, enfant pris en charge (kafala) | n | B2 | ṭifl makfūl | أَطْفَالٌ مَكْفُولُونَ | رَعَتِ الْأُسْرَةُ طِفْلًا مَكْفُولًا. | La famille a pris soin d'un enfant pris en charge.
@@ -231,7 +231,7 @@ ar:famille:mishayat-atfal | مِشَايَةُ أَطْفَالٍ | trotteur, yo
 ar:famille:addadat-at-tasnin | عَضَّاضَةُ التَّسْنِينِ | anneau de dentition | n | B2 | ʿaḍḍāḍat at-tasnīn | - | أَعْطَيْتُ الرَّضِيعَ عَضَّاضَةَ التَّسْنِينِ. | J'ai donné un anneau de dentition au bébé.
 ar:famille:tadrib-ala-qada-al-haja | تَدْرِيبٌ عَلَى قَضَاءِ الْحَاجَةِ | apprentissage de la propreté | n | B2 | tadrīb ʿalā qaḍāʾ al-ḥāja | - | يَبْدَأُ التَّدْرِيبُ عَلَى قَضَاءِ الْحَاجَةِ بَعْدَ السَّنَةِ الثَّانِيَةِ. | L'apprentissage de la propreté commence après la deuxième année.
 ar:famille:walidan-bit-tabanni | وَالِدَانِ بِالتَّبَنِّي | parents adoptifs | n | B2 | wālidān bit-tabannī | - | أَحَبَّ الطِّفْلُ وَالِدَيْهِ بِالتَّبَنِّي. | L'enfant a aimé ses parents adoptifs.
-ar:famille:umm-bayulujiyya | أُمٌّ بَيُولُوجِيَّةٌ | mère biologique | n | B2 | umm bayūlūjiyya | - | الْتَقَى الشَّابُّ بِأُمِّهِ الْبَيُولُوجِيَّةِ. | Le jeune homme a rencontré sa mère biologique.
+ar:famille:umm-bayulujiyya | أُمٌّ بَيُولُوجِيَّةٌ | mère biologique | n | B2 | umm bayūlūjiyya | - | اِلْتَقَى الشَّابُّ بِأُمِّهِ الْبَيُولُوجِيَّةِ. | Le jeune homme a rencontré sa mère biologique.
 ar:famille:jumhur-al-mujabin | جُمْهُورُ الْمُعْجَبِينَ | communauté de fans | n | B2 | jumhūr al-muʿjabīn | - | كَبُرَ جُمْهُورُ الْمُعْجَبِينَ بِهٰذَا اللَّاعِبِ سَرِيعًا. | La communauté de fans de ce joueur a vite grandi.
 ar:famille:najm-ash-shabab | نَجْمُ الشَّبَابِ | idole des jeunes | n | B2 | najm ash-shabāb | نُجُومُ الشَّبَابِ | صَارَ الْمُغَنِّي نَجْمَ الشَّبَابِ فِي سَنَةٍ وَاحِدَةٍ. | Le chanteur est devenu l'idole des jeunes en un an.
 ar:famille:jil-al-alfiyya | جِيلُ الْأَلْفِيَّةِ | génération du millénaire, millennials | n | B2 | jīl al-alfiyya | - | يُحِبُّ جِيلُ الْأَلْفِيَّةِ الْهَوَاتِفَ الذَّكِيَّةَ. | La génération du millénaire aime les smartphones.
@@ -245,7 +245,7 @@ ar:famille:qaraba | قَرَابَةٌ | parenté, lien de sang | n | C1 | qarā
 ar:famille:umuma | أُمُومَةٌ | maternité (condition de mère) | n | C1 | umūma | - | الْأُمُومَةُ مَسْؤُولِيَّةٌ كَبِيرَةٌ. | Être mère est une grande responsabilité.
 ar:famille:ubuwwa | أُبُوَّةٌ | paternité (condition de père) | n | C1 | ubuwwa | - | تَتَطَلَّبُ الْأُبُوَّةُ صَبْرًا. | Être père demande de la patience.
 ar:famille:aqrab-al-aqarib | أَقْرَبُ الْأَقَارِبِ | plus proche parent | n | C1 | aqrab al-aqārib | - | هُوَ أَقْرَبُ أَقَارِبِهَا. | C'est son plus proche parent.
-ar:famille:shahid-al-qabr | شَاهِدُ الْقَبْرِ | pierre tombale | n | C1 | shāhid al-qabr | شَوَاهِدُ الْقُبُورِ | كُتِبَ اِسْمُ الْمَيِّتِ عَلَى شَاهِدِ الْقَبْرِ. | Le nom du défunt a été écrit sur la pierre tombale.
+ar:famille:shahid-al-qabr | شَاهِدُ الْقَبْرِ | pierre tombale | n | C1 | shāhid al-qabr | شَوَاهِدُ الْقُبُورِ | كُتِبَ اسْمُ الْمَيِّتِ عَلَى شَاهِدِ الْقَبْرِ. | Le nom du défunt a été écrit sur la pierre tombale.
 ar:famille:firash-al-mawt | فِرَاشُ الْمَوْتِ | lit de mort | n | C1 | firāsh al-mawt | - | أَوْصَى جَدِّي وَهُوَ عَلَى فِرَاشِ الْمَوْتِ. | Mon grand-père a fait son testament sur son lit de mort.
 ar:famille:rifqa | رِفْقَةٌ | compagnie, groupe de compagnons | n | C1 | rifqa | - | سَافَرْتُ فِي رِفْقَةِ أَصْدِقَائِي. | J'ai voyagé en compagnie de mes amis.
 ar:famille:irshad-usari | إِرْشَادٌ أُسَرِيٌّ | conseil familial, conseil conjugal | n | C1 | irshād usarī | - | ذَهَبَ الزَّوْجَانِ إِلَى مَرْكَزِ إِرْشَادٍ أُسَرِيٍّ. | Les époux sont allés dans un centre de conseil familial.
@@ -280,12 +280,12 @@ ar:famille:tafra-an-numuww | طَفْرَةُ النُّمُوِّ | poussée de
 ar:famille:balagha-sinna-ar-rushd | بَلَغَ سِنَّ الرُّشْدِ | atteindre la majorité | expr | C1 | balagha sinna ar-rushd | - | بَلَغَ الْفَتَى سِنَّ الرُّشْدِ فِي الثَّامِنَةَ عَشْرَةَ. | Le jeune homme a atteint la majorité à dix-huit ans.
 ar:famille:istaqalla-an-usratih | اِسْتَقَلَّ عَنْ أُسْرَتِهِ | quitter le nid familial, devenir indépendant | v | C1 | istaqalla ʿan usratih | يَسْتَقِلُّ · اِسْتِقْلَالٌ | اِسْتَقَلَّ الشَّابُّ عَنْ أُسْرَتِهِ بَعْدَ حُصُولِهِ عَلَى عَمَلٍ. | Le jeune homme a quitté le nid familial après avoir trouvé du travail.
 ar:famille:jamaa-al-aqran | جَمَاعَةُ الْأَقْرَانِ | groupe de pairs | n | C1 | jamāʿa al-aqrān | - | تُؤَثِّرُ جَمَاعَةُ الْأَقْرَانِ فِي سُلُوكِ الْمُرَاهِقِ. | Le groupe de pairs influence le comportement de l'adolescent.
-ar:famille:walid-mufrit-fi-al-himaya | وَالِدٌ مُفْرِطٌ فِي الْحِمَايَةِ | parent hélicoptère, parent surprotecteur | n | C1 | wālid mufriṭ fī al-ḥimāya | - | يَخَافُ الْوَالِدُ الْمُفْرِطُ فِي الْحِمَايَةِ عَلَى اِبْنِهِ. | Le parent surprotecteur a peur pour son fils.
+ar:famille:walid-mufrit-fi-al-himaya | وَالِدٌ مُفْرِطٌ فِي الْحِمَايَةِ | parent hélicoptère, parent surprotecteur | n | C1 | wālid mufriṭ fī al-ḥimāya | - | يَخَافُ الْوَالِدُ الْمُفْرِطُ فِي الْحِمَايَةِ عَلَى ابْنِهِ. | Le parent surprotecteur a peur pour son fils.
 ar:famille:fatah-mustarjila | فَتَاةٌ مُسْتَرْجِلَةٌ | garçon manqué | n | C1 | fatāh mustarjila | - | هِيَ فَتَاةٌ مُسْتَرْجِلَةٌ تَلْعَبُ كُرَةَ الْقَدَمِ. | C'est un garçon manqué qui joue au football.
 ar:famille:muil-al-usra | مُعِيلُ الْأُسْرَةِ | soutien de famille, personne qui fait vivre sa famille | n | C1 | muʿīl al-usra | - | الْأَبُ هُوَ مُعِيلُ الْأُسْرَةِ. | Le père est le soutien de la famille.
 ar:famille:najl | نَجْلٌ | fils, rejeton, descendant | n | C2 | najl | أَنْجَالٌ | هُوَ نَجْلُ أُسْرَةٍ عَرِيقَةٍ. | Il est le rejeton d'une famille de vieille souche.
 ar:famille:uzuba | عُزُوبَةٌ | célibat | n | C2 | ʿuzūba | - | فَضَّلَ الْعُزُوبَةَ عَلَى الزَّوَاجِ. | Il a préféré le célibat au mariage.
-ar:famille:sibt | سِبْطٌ | petit-fils (fils de la fille) | n | C2 | sibṭ | أَسْبَاطٌ | هٰذَا الْوَلَدُ سِبْطُ الشَّيْخِ، فَأُمُّهُ اِبْنَتُهُ. | Ce garçon est le petit-fils du cheikh : sa mère est sa fille.
+ar:famille:sibt | سِبْطٌ | petit-fils (fils de la fille) | n | C2 | sibṭ | أَسْبَاطٌ | هٰذَا الْوَلَدُ سِبْطُ الشَّيْخِ، فَأُمُّهُ ابْنَتُهُ. | Ce garçon est le petit-fils du cheikh : sa mère est sa fille.
 ar:famille:kharij-itar-az-zawaj | خَارِجَ إِطَارِ الزَّوَاجِ | hors mariage | expr | C2 | khārij iṭār az-zawāj | - | يَمْنَعُ الْإِسْلَامُ الْعَلَاقَةَ خَارِجَ إِطَارِ الزَّوَاجِ. | L'islam interdit la relation hors mariage.
 ar:famille:kabirat-al-aila | كَبِيرَةُ الْعَائِلَةِ | matriarche | n | C2 | kabīrat al-ʿāʾila | - | الْجَدَّةُ هِيَ كَبِيرَةُ الْعَائِلَةِ. | La grand-mère est la matriarche de la famille.
 ar:famille:kabir-al-aila | كَبِيرُ الْعَائِلَةِ | patriarche | n | C2 | kabīr al-ʿāʾila | - | يَسْتَشِيرُ الْجَمِيعُ كَبِيرَ الْعَائِلَةِ. | Tout le monde consulte le patriarche de la famille.

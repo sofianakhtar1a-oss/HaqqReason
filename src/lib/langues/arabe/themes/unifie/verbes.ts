@@ -39,7 +39,7 @@ ar:frequence:arada | عَرَضَ | présenter, exposer | v | A1 | ʿaraḍa | �
 ar:frequence:bana | بَنَى | construire | v | A1 | banā | يَبْنِي · بِنَاءٌ | بَنَى الْعُمَّالُ بَيْتًا جَدِيدًا. | Les ouvriers ont construit une maison neuve.
 ar:frequence:hakama | حَكَمَ | gouverner, juger | v | A1 | ḥakama | يَحْكُمُ · حُكْمٌ | حَكَمَ الْقَاضِي بِالْعَدْلِ. | Le juge a jugé avec équité.
 ar:frequence:halla | حَلَّ | résoudre, descendre, arriver | v | A1 | ḥalla | يَحُلُّ · حَلٌّ | حَلَّ الطَّالِبُ الْمَسْأَلَةَ بِسُهُولَةٍ. | L'élève a résolu le problème facilement.
-ar:frequence:daama | دَعَمَ | soutenir, appuyer | v | A1 | daʿama | يَدْعَمُ · دَعْمٌ | دَعَمَ الْأَبُ اِبْنَهُ فِي دِرَاسَتِهِ. | Le père a soutenu son fils dans ses études.
+ar:frequence:daama | دَعَمَ | soutenir, appuyer | v | A1 | daʿama | يَدْعَمُ · دَعْمٌ | دَعَمَ الْأَبُ ابْنَهُ فِي دِرَاسَتِهِ. | Le père a soutenu son fils dans ses études.
 ar:frequence:rafada | رَفَضَ | refuser | v | A1 | rafaḍa | يَرْفُضُ · رَفْضٌ | رَفَضَ الْوَلَدُ أَنْ يَأْكُلَ. | Le garçon a refusé de manger.
 ar:frequence:rafaa | رَفَعَ | lever, élever ; hisser | v | A1 | rafaʿa | يَرْفَعُ · رَفْعٌ | رَفَعَ الطَّالِبُ يَدَهُ لِيَسْأَلَ. | L'élève a levé la main pour poser une question.
 ar:frequence:zada | زَادَ | augmenter, ajouter | v | A1 | zāda | يَزِيدُ · زِيَادَةٌ | زَادَ سِعْرُ الْخُبْزِ هٰذَا الشَّهْرَ. | Le prix du pain a augmenté ce mois-ci.
@@ -82,7 +82,7 @@ ar:frequence:qasada | قَصَدَ | viser, avoir l'intention de | v | A2 | qa�
 ar:frequence:qada | قَضَى | passer (du temps), juger, décréter | v | A2 | qaḍā | يَقْضِي · قَضَاءٌ | قَضَيْنَا الْعُطْلَةَ عِنْدَ جَدِّي. | Nous avons passé les vacances chez mon grand-père.
 ar:frequence:kashafa | كَشَفَ | révéler, découvrir | v | A2 | kashafa | يَكْشِفُ · كَشْفٌ | كَشَفَ الطَّبِيبُ سَبَبَ الْمَرَضِ. | Le médecin a découvert la cause de la maladie.
 ar:frequence:nafa | نَفَى | nier, exiler | v | A2 | nafā | يَنْفِي · نَفْيٌ | نَفَى الْمُتَّهَمُ التُّهْمَةَ. | L'accusé a nié l'accusation.
-ar:frequence:warada | وَرَدَ | arriver, être mentionné | v | A2 | warada | يَرِدُ · وُرُودٌ | وَرَدَ اِسْمُهُ فِي التَّقْرِيرِ. | Son nom est mentionné dans le rapport.
+ar:frequence:warada | وَرَدَ | arriver, être mentionné | v | A2 | warada | يَرِدُ · وُرُودٌ | وَرَدَ اسْمُهُ فِي التَّقْرِيرِ. | Son nom est mentionné dans le rapport.
 ar:frequence:wasafa | وَصَفَ | décrire | v | A2 | waṣafa | يَصِفُ · وَصْفٌ | وَصَفَ الرَّجُلُ الطَّرِيقَ لِلسَّائِحِ. | L'homme a décrit la route au touriste.
 ar:verbes:amara | أَمَرَ | ordonner | v | A2 | amara | يَأْمُرُ · أَمْرٌ | أَمَرَ الْأُسْتَاذُ الطُّلَّابَ بِالْهُدُوءِ. | Le professeur a ordonné le silence aux élèves.
 ar:frequence:dama | دَامَ | durer, continuer d'être | v | A2 | dāma | يَدُومُ · دَوَامٌ | لَا شَيْءَ يَدُومُ إِلَى الْأَبَدِ. | Rien ne dure éternellement.
@@ -109,9 +109,9 @@ ar:frequence:tabaa-imprimer | طَبَعَ | imprimer, sceller | v | A2 | ṭaba
 ar:frequence:asa | عَسَى | peut-être, il se peut que | v | A2 | ʿasā | - | عَسَى أَنْ يَعُودَ أَخِي غَدًا. | Peut-être que mon frère reviendra demain.
 ar:frequence:faqa | فَاقَ | surpasser | v | A2 | fāqa | يَفُوقُ · فَوْقٌ | فَاقَ الطَّالِبُ زُمَلَاءَهُ فِي الْحِسَابِ. | L'élève a surpassé ses camarades en calcul.
 ar:frequence:qasara | قَصَرَ | raccourcir, limiter | v | A2 | qaṣara | يَقْصُرُ · قَصْرٌ | قَصَرَ الْمُسَافِرُ الصَّلَاةَ فِي السَّفَرِ. | Le voyageur a raccourci la prière en voyage.
-ar:frequence:qaliqa | قَلِقَ | s'inquiéter | v | A2 | qaliqa | يَقْلَقُ · قَلَقٌ | قَلِقَتِ الْأُمُّ عَلَى اِبْنِهَا. | La mère s'est inquiétée pour son fils.
+ar:frequence:qaliqa | قَلِقَ | s'inquiéter | v | A2 | qaliqa | يَقْلَقُ · قَلَقٌ | قَلِقَتِ الْأُمُّ عَلَى ابْنِهَا. | La mère s'est inquiétée pour son fils.
 ar:frequence:manna | مَنَّ | accorder une faveur | v | A2 | manna | يَمُنُّ · مَنٌّ | مَنَّ اللّٰهُ عَلَى عِبَادِهِ بِنِعَمٍ كَثِيرَةٍ. | Dieu a comblé ses serviteurs de nombreux bienfaits.
-ar:frequence:nada | نَادَى | appeler, héler | v | A2 | nādā | يُنَادِي · نِدَاءٌ | نَادَى الْأَبُ اِبْنَهُ مِنَ النَّافِذَةِ. | Le père a appelé son fils depuis la fenêtre.
+ar:frequence:nada | نَادَى | appeler, héler | v | A2 | nādā | يُنَادِي · نِدَاءٌ | نَادَى الْأَبُ ابْنَهُ مِنَ النَّافِذَةِ. | Le père a appelé son fils depuis la fenêtre.
 ar:frequence:nasaba | نَسَبَ | attribuer | v | A2 | nasaba | يَنْسِبُ · نَسْبٌ | نَسَبَ الْقَارِئُ الْكِتَابَ إِلَى كَاتِبٍ مَشْهُورٍ. | Le lecteur a attribué le livre à un auteur célèbre.
 ar:frequence:naqada | نَقَدَ | critiquer, payer comptant | v | A2 | naqada | يَنْقُدُ · نَقْدٌ | نَقَدَ النَّاقِدُ الْكِتَابَ الْجَدِيدَ بِصَرَاحَةٍ. | Le critique a critiqué le nouveau livre avec franchise.
 ar:travail:taiba | تَعِبَ | se fatiguer | v | A2 | taʿiba | يَتْعَبُ · تَعَبٌ | تَعِبْتُ مِنَ الْعَمَلِ الْكَثِيرِ. | Je me suis fatigué à force de beaucoup travailler.
@@ -191,7 +191,7 @@ ar:frequence:batala | بَطَلَ | être nul, devenir vain | v | B1 | baṭala
 ar:frequence:habasa | حَبَسَ | emprisonner, retenir | v | B1 | ḥabasa | يَحْبِسُ · حَبْسٌ | حَبَسَ الْقَاضِي الْمُجْرِمَ شَهْرًا. | Le juge a emprisonné le criminel pendant un mois.
 ar:frequence:harama | حَرَمَ | priver | v | B1 | ḥarama | يَحْرِمُ · حِرْمَانٌ | حَرَمَ الْمَرَضُ الْوَلَدَ مِنَ الْمَدْرَسَةِ. | La maladie a privé le garçon d'école.
 ar:frequence:hasara-limiter | حَصَرَ | limiter, recenser | v | B1 | ḥaṣara | يَحْصُرُ · حَصْرٌ | حَصَرَ الْمُوَظَّفُ أَسْمَاءَ الْمُشَارِكِينَ. | L'employé a recensé les noms des participants.
-ar:frequence:khalafa-succeder | خَلَفَ | succéder à | v | B1 | khalafa | يَخْلُفُ · خِلَافَةٌ | خَلَفَ الْمَلِكَ اِبْنُهُ. | Son fils a succédé au roi.
+ar:frequence:khalafa-succeder | خَلَفَ | succéder à | v | B1 | khalafa | يَخْلُفُ · خِلَافَةٌ | خَلَفَ الْمَلِكَ ابْنُهُ. | Son fils a succédé au roi.
 ar:frequence:daqqa | دَقَّ | frapper, cogner | v | B1 | daqqa | يَدُقُّ · دَقٌّ | دَقَّ الضَّيْفُ الْبَابَ. | L'invité a frappé à la porte.
 ar:frequence:rajaha | رَجَحَ | l'emporter, prévaloir | v | B1 | rajaḥa | يَرْجَحُ · رُجْحَانٌ | رَجَحَ رَأْيُ الْأَغْلَبِيَّةِ. | L'avis de la majorité l'a emporté.
 ar:frequence:raa-faire | رَعَى | faire paître, veiller sur | v | B1 | raʿā | يَرْعَى · رَعْيٌ | رَعَى الرَّاعِي الْغَنَمَ فِي الْوَادِي. | Le berger a fait paître les moutons dans la vallée.
@@ -232,7 +232,7 @@ ar:frequence:khadaa-se | خَضَعَ | se soumettre | v | B1 | khaḍaʿa | ي�
 ar:frequence:shakka | شَكَّ | douter | v | B1 | shakka | يَشُكُّ · شَكٌّ | لَا أَشُكُّ فِي صِدْقِكَ. | Je ne doute pas de ta sincérité.
 ar:frequence:dabata | ضَبَطَ | régler, maîtriser, saisir | v | B1 | ḍabaṭa | يَضْبِطُ · ضَبْطٌ | ضَبَطَتِ الشُّرْطَةُ اللِّصَّ أَمْسِ. | La police a arrêté le voleur hier.
 ar:frequence:faragha | فَرَغَ | finir, se vider | v | B1 | faragha | يَفْرُغُ · فَرَاغٌ | فَرَغَ الطَّالِبُ مِنَ الْوَاجِبِ مُبَكِّرًا. | L'élève a fini ses devoirs tôt.
-ar:frequence:lafata | لَفَتَ | tourner, attirer (l'attention) | v | B1 | lafata | يَلْفِتُ · لَفْتٌ | لَفَتَ الْخَبَرُ اِنْتِبَاهَ النَّاسِ. | La nouvelle a attiré l'attention des gens.
+ar:frequence:lafata | لَفَتَ | tourner, attirer (l'attention) | v | B1 | lafata | يَلْفِتُ · لَفْتٌ | لَفَتَ الْخَبَرُ انْتِبَاهَ النَّاسِ. | La nouvelle a attiré l'attention des gens.
 ar:verbes:daa | دَعَا | inviter, invoquer ; appeler | v | B1 | daʿā | يَدْعُو · دُعَاءٌ | دَعَوْتُ صَدِيقِي إِلَى الْعَشَاءِ. | J'ai invité mon ami au dîner.
 ar:verbes:daaka | دَعَكَ | frotter, récurer | v | B1 | daʿaka | يَدْعَكُ · دَعْكٌ | دَعَكَ الْعَامِلُ الْبُقْعَةَ بِفُرْشَاةٍ. | L'ouvrier a frotté la tache avec une brosse.
 ar:verbes:shatafa | شَطَفَ | rincer | v | B1 | shaṭafa | يَشْطِفُ · شَطْفٌ | شَطَفَتِ الْأُمُّ الْأَطْبَاقَ بِالْمَاءِ. | La mère a rincé les assiettes à l'eau.
@@ -339,7 +339,7 @@ ar:frequence:sadda-repousser | صَدَّ | repousser, détourner | v | B2 | ṣ
 ar:frequence:samata | صَمَتَ | garder le silence | v | B2 | ṣamata | يَصْمُتُ · صَمْتٌ | صَمَتَ الطَّالِبُ وَلَمْ يُجِبْ. | L'étudiant s'est tu et n'a pas répondu.
 ar:frequence:tamia | طَمِعَ | convoiter | v | B2 | ṭamiʿa | يَطْمَعُ · طَمَعٌ | طَمِعَ التَّاجِرُ فِي الرِّبْحِ الْكَبِيرِ. | Le marchand a convoité le gros profit.
 ar:frequence:aba | عَابَ | critiquer, blâmer | v | B2 | ʿāba | يَعِيبُ · عَيْبٌ | عَابَ النَّاسُ عَلَى الرَّجُلِ بُخْلَهُ. | Les gens ont blâmé l'homme pour son avarice.
-ar:frequence:ataba | عَاتَبَ | reprocher | v | B2 | ʿātaba | يُعَاتِبُ · عِتَابٌ | عَاتَبَ الْأَبُ اِبْنَهُ عَلَى تَأَخُّرِهِ. | Le père a reproché à son fils son retard.
+ar:frequence:ataba | عَاتَبَ | reprocher | v | B2 | ʿātaba | يُعَاتِبُ · عِتَابٌ | عَاتَبَ الْأَبُ ابْنَهُ عَلَى تَأَخُّرِهِ. | Le père a reproché à son fils son retard.
 ar:frequence:ashara | عَاشَرَ | fréquenter | v | B2 | ʿāshara | يُعَاشِرُ · مُعَاشَرَةٌ | عَاشَرْتُ هٰذَا الرَّجُلَ سَنَوَاتٍ طَوِيلَةً. | J'ai fréquenté cet homme pendant de longues années.
 ar:frequence:athara-trebucher | عَثَرَ | trébucher, trouver | v | B2 | ʿathara | يَعْثُرُ · عُثُورٌ | عَثَرَ الْوَلَدُ عَلَى مِفْتَاحٍ فِي الْحَدِيقَةِ. | Le garçon a trouvé une clé dans le jardin.
 ar:frequence:araja | عَرَجَ | monter, s'élever, boiter | v | B2 | ʿaraja | يَعْرُجُ · عُرُوجٌ | تَعْرُجُ الْمَلَائِكَةُ إِلَى السَّمَاءِ. | Les anges montent vers le ciel.
@@ -445,7 +445,7 @@ ar:verbes:masaha-bi-rifq | مَسَحَ بِرِفْقٍ | tamponner, essuyer d�
 ar:verbes:natara | نَتَرَ | tirer d'un coup sec, arracher | v | B2 | natara | يَنْتُرُ · نَتْرٌ | نَتَرَ الرَّجُلُ يَدَهُ مِنْ قَبْضَةِ الصَّبِيِّ. | L'homme a retiré sa main d'un coup sec de la poigne du garçon.
 ar:verbes:afsaha-at-tariq | أَفْسَحَ الطَّرِيقَ | céder la place à, ouvrir la voie | expr | B2 | afsaḥa aṭ-ṭarīq | - | أَفْسَحَ الشَّيْخُ الطَّرِيقَ لِلْجِيلِ الشَّابِّ. | Le vieil homme a cédé la place à la jeune génération.
 ar:verbes:lafata-al-intibah-ila | لَفَتَ الِانْتِبَاهَ إِلَى | attirer l'attention sur | expr | B2 | lafata al-intibāh ilā | - | لَفَتَ الْكَاتِبُ الِانْتِبَاهَ إِلَى الْمُشْكِلَةِ. | L'auteur a attiré l'attention sur le problème.
-ar:verbes:thana-an | ثَنَى عَنْ | dissuader de, détourner de | v | B2 | thanā ʿan | يَثْنِي · ثَنْيٌ | ثَنَى الْأَبُ اِبْنَهُ عَنِ السَّفَرِ. | Le père a dissuadé son fils de voyager.
+ar:verbes:thana-an | ثَنَى عَنْ | dissuader de, détourner de | v | B2 | thanā ʿan | يَثْنِي · ثَنْيٌ | ثَنَى الْأَبُ ابْنَهُ عَنِ السَّفَرِ. | Le père a dissuadé son fils de voyager.
 ar:verbes:ladha-bi-al-firar | لَاذَ بِالْفِرَارِ | filer, déguerpir, prendre la fuite | expr | B2 | lādha bi al-firār | - | لَاذَ اللِّصُّ بِالْفِرَارِ عِنْدَ وُصُولِ الشُّرْطَةِ. | Le voleur a filé à l'arrivée de la police.
 ar:verbes:shaara-bi-al-qudra-ala | شَعَرَ بِالْقُدْرَةِ عَلَى | se sentir capable de | expr | B2 | shaʿara bi al-qudra ʿalā | - | شَعَرْتُ بِالْقُدْرَةِ عَلَى إِنْهَاءِ الْعَمَلِ. | Je me suis senti capable de terminer le travail.
 ar:verbes:amara-wa-naha | أَمَرَ وَنَهَى | mener à la baguette, faire la loi | expr | B2 | amara wa nahā | - | أَمَرَ وَنَهَى فِي الدَّارِ كَمَا يَشَاءُ. | Il a fait la loi dans la maison comme il l'entendait.

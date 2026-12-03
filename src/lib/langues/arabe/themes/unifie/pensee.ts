@@ -26,7 +26,7 @@ ar:frequence:tahawwul | تَحَوُّلٌ | transformation, changement ; métam
 ar:frequence:taghayyur | تَغَيُّرٌ | changement | n | A1 | taghayyur | تَغَيُّرَاتٌ | يَشْعُرُ النَّاسُ بِتَغَيُّرِ الْمُنَاخِ كُلَّ سَنَةٍ. | Les gens ressentent le changement du climat chaque année.
 ar:frequence:itar | إِطَارٌ | cadre ; pneu | n | A1 | iṭār | أُطُرٌ | عَلَّقَ الْوَلَدُ الصُّورَةَ فِي إِطَارٍ جَمِيلٍ. | Le garçon a accroché la photo dans un joli cadre.
 ar:frequence:iada | إِعَادَةٌ | répétition, restitution | n | A1 | iʿāda | - | طَلَبَ الْمُعَلِّمُ إِعَادَةَ الْجُمْلَةِ. | Le professeur a demandé de répéter la phrase.
-ar:frequence:ikhtilaf | اِخْتِلَافٌ | différence, divergence | n | A1 | ikhtilāf | اِخْتِلَافَاتٌ | هُنَاكَ اِخْتِلَافٌ كَبِيرٌ بَيْنَ الْمَدِينَةِ وَالْقَرْيَةِ. | Il y a une grande différence entre la ville et le village.
+ar:frequence:ikhtilaf | اِخْتِلَافٌ | différence, divergence | n | A1 | ikhtilāf | اِخْتِلَافَاتٌ | هُنَاكَ اخْتِلَافٌ كَبِيرٌ بَيْنَ الْمَدِينَةِ وَالْقَرْيَةِ. | Il y a une grande différence entre la ville et le village.
 ar:frequence:itimad | اِعْتِمَادٌ | dépendance, confiance, accréditation | n | A1 | iʿtimād | - | اِعْتِمَادُ الْبَلَدِ عَلَى النَّفْطِ كَبِيرٌ. | La dépendance du pays envers le pétrole est grande.
 ar:frequence:takid | تَأْكِيدٌ | confirmation | n | A1 | taʾkīd | تَأْكِيدَاتٌ | أَرْسَلَ الْفُنْدُقُ تَأْكِيدَ الْحَجْزِ. | L'hôtel a envoyé la confirmation de la réservation.
 ar:frequence:taziz | تَعْزِيزٌ | renforcement | n | A1 | taʿzīz | - | نَسْعَى إِلَى تَعْزِيزِ الثِّقَةِ بَيْنَنَا. | Nous cherchons à renforcer la confiance entre nous.
@@ -54,7 +54,7 @@ ar:frequence:fursa | فُرْصَةٌ | occasion, chance | n | A2 | furṣa | ف
 ar:frequence:ahammiyya | أَهَمِّيَّةٌ | importance | n | A2 | ahammiyya | - | لِلتَّعْلِيمِ أَهَمِّيَّةٌ كَبِيرَةٌ. | L'éducation a une grande importance.
 ar:frequence:darura | ضَرُورَةٌ | nécessité | n | A2 | ḍarūra | ضَرُورَاتٌ | الْمَاءُ ضَرُورَةٌ لِلْحَيَاةِ. | L'eau est une nécessité pour la vie.
 ar:frequence:imkaniyya | إِمْكَانِيَّةٌ | possibilité ; potentiel | n | A2 | imkāniyya | إِمْكَانِيَّاتٌ | عِنْدَنَا إِمْكَانِيَّةُ السَّفَرِ غَدًا. | Nous avons la possibilité de voyager demain.
-ar:frequence:ihtimal | اِحْتِمَالٌ | probabilité | n | A2 | iḥtimāl | اِحْتِمَالَاتٌ | هُنَاكَ اِحْتِمَالٌ كَبِيرٌ لِلْمَطَرِ. | Il y a une forte probabilité de pluie.
+ar:frequence:ihtimal | اِحْتِمَالٌ | probabilité | n | A2 | iḥtimāl | اِحْتِمَالَاتٌ | هُنَاكَ احْتِمَالٌ كَبِيرٌ لِلْمَطَرِ. | Il y a une forte probabilité de pluie.
 ar:frequence:waqi | وَاقِعٌ | réalité | n | A2 | wāqiʿ | - | يَجِبُ أَنْ نَعْرِفَ الْوَاقِعَ. | Il faut que nous connaissions la réalité.
 ar:frequence:qudra | قُدْرَةٌ | capacité, pouvoir | n | A2 | qudra | قُدُرَاتٌ | لِلطَّائِرِ قُدْرَةٌ عَلَى الطَّيَرَانِ. | L'oiseau a la capacité de voler.
 ar:frequence:hadith-evenement | حَادِثٌ | événement, accident | n | A2 | ḥādith | حَوَادِثُ | وَقَعَ حَادِثٌ عَلَى الطَّرِيقِ. | Un accident s'est produit sur la route.
@@ -62,7 +62,7 @@ ar:frequence:haditha | حَادِثَةٌ | incident, accident | n | A2 | ḥād
 ar:frequence:asas | أَسَاسٌ | base, fondement | n | A2 | asās | أُسُسٌ | الصِّدْقُ أَسَاسُ الصَّدَاقَةِ. | La sincérité est la base de l'amitié.
 ar:frequence:hadd | حَدٌّ | limite | n | A2 | ḥadd | حُدُودٌ | لِكُلِّ شَيْءٍ حَدٌّ. | Toute chose a une limite.
 ar:frequence:nitaq | نِطَاقٌ | étendue, cadre | n | A2 | niṭāq | - | اِتَّسَعَ نِطَاقُ الْمَشْرُوعِ كَثِيرًا. | La portée du projet s'est beaucoup élargie.
-ar:frequence:ittijah | اِتِّجَاهٌ | direction, tendance | n | A2 | ittijāh | اِتِّجَاهَاتٌ | سِرْنَا فِي اِتِّجَاهِ الشَّمَالِ. | Nous avons marché en direction du nord.
+ar:frequence:ittijah | اِتِّجَاهٌ | direction, tendance | n | A2 | ittijāh | اِتِّجَاهَاتٌ | سِرْنَا فِي اتِّجَاهِ الشَّمَالِ. | Nous avons marché en direction du nord.
 ar:frequence:munaqasha | مُنَاقَشَةٌ | discussion, débat | n | A2 | munāqasha | مُنَاقَشَاتٌ | كَانَتِ الْمُنَاقَشَةُ هَادِئَةً. | La discussion était calme.
 ar:frequence:manawiyy | مَعْنَوِيٌّ | moral, immatériel | adj | A2 | maʿnawī | مَعْنَوِيَّةٌ | الْمُعَلِّمُ يُقَدِّمُ دَعْمًا مَعْنَوِيًّا لِطُلَّابِهِ. | Le professeur apporte un soutien moral à ses élèves.
 ar:frequence:ruhiyy | رُوحِيٌّ | spirituel | adj | A2 | rūḥī | رُوحِيَّةٌ | لِلصِّيَامِ فَوَائِدُ رُوحِيَّةٌ وَصِحِّيَّةٌ. | Le jeûne a des bienfaits spirituels et sanitaires.
@@ -81,10 +81,10 @@ ar:frequence:tawdih | تَوْضِيحٌ | éclaircissement | n | A2 | tawḍī�
 ar:frequence:insaniyya | إِنْسَانِيَّةٌ | humanité | n | A2 | insāniyya | - | عَامَلَ الطَّبِيبُ الْمَرْضَى بِإِنْسَانِيَّةٍ. | Le médecin a traité les malades avec humanité.
 ar:frequence:inha | إِنْهَاءٌ | achèvement | n | A2 | inhāʾ | - | يَحْتَاجُ إِنْهَاءُ الْعَمَلِ إِلَى أُسْبُوعٍ آخَرَ. | L'achèvement du travail demande encore une semaine.
 ar:frequence:falsafi | فَلْسَفِيٌّ | philosophique | adj | A2 | falsafī | فَلْسَفِيَّةٌ | قَرَأْتُ كِتَابًا فَلْسَفِيًّا عَنِ الْحَيَاةِ. | J'ai lu un livre philosophique sur la vie.
-ar:frequence:irtibat | اِرْتِبَاطٌ | lien, attachement ; corrélation | n | A2 | irtibāṭ | - | لِلطِّفْلِ اِرْتِبَاطٌ قَوِيٌّ بِأُمِّهِ. | L'enfant a un lien fort avec sa mère.
+ar:frequence:irtibat | اِرْتِبَاطٌ | lien, attachement ; corrélation | n | A2 | irtibāṭ | - | لِلطِّفْلِ ارْتِبَاطٌ قَوِيٌّ بِأُمِّهِ. | L'enfant a un lien fort avec sa mère.
 ar:frequence:istidad | اِسْتِعْدَادٌ | préparation, disposition | n | A2 | istiʿdād | اِسْتِعْدَادَاتٌ | يَبْدَأُ الطُّلَّابُ الِاسْتِعْدَادَ لِلِامْتِحَانِ. | Les élèves commencent la préparation à l'examen.
 ar:frequence:itibar | اِعْتِبَارٌ | considération | n | A2 | iʿtibār | اِعْتِبَارَاتٌ | يَجِبُ أَنْ نَأْخُذَ الْوَقْتَ بِعَيْنِ الِاعْتِبَارِ. | Il faut prendre le temps en considération.
-ar:frequence:iqtirah | اِقْتِرَاحٌ | proposition | n | A2 | iqtirāḥ | اِقْتِرَاحَاتٌ | قَدَّمَ الْمُهَنْدِسُ اِقْتِرَاحًا جَدِيدًا. | L'ingénieur a présenté une nouvelle proposition.
+ar:frequence:iqtirah | اِقْتِرَاحٌ | proposition | n | A2 | iqtirāḥ | اِقْتِرَاحَاتٌ | قَدَّمَ الْمُهَنْدِسُ اقْتِرَاحًا جَدِيدًا. | L'ingénieur a présenté une nouvelle proposition.
 ar:frequence:intishar | اِنْتِشَارٌ | propagation, diffusion | n | A2 | intishār | - | اِنْتِشَارُ الْمَرَضِ سَرِيعٌ فِي الشِّتَاءِ. | La propagation de la maladie est rapide en hiver.
 ar:frequence:istimal | اِسْتِعْمَالٌ | emploi, usage | n | A2 | istiʿmāl | - | اِسْتِعْمَالُ الْهَاتِفِ مَمْنُوعٌ فِي الْقَاعَةِ. | L'usage du téléphone est interdit dans la salle.
 ar:frequence:intibah | اِنْتِبَاهٌ | attention | n | A2 | intibāh | - | طَلَبَ الْمُعَلِّمُ مِنَّا الِانْتِبَاهَ. | Le professeur nous a demandé de l'attention.
@@ -128,9 +128,9 @@ ar:frequence:muqarana | مُقَارَنَةٌ | comparaison | n | B1 | muqāran
 ar:frequence:khayal | خَيَالٌ | imagination | n | B1 | khayāl | - | لِلطِّفْلِ خَيَالٌ وَاسِعٌ. | L'enfant a une vaste imagination.
 ar:frequence:dhakira | ذَاكِرَةٌ | mémoire | n | B1 | dhākira | ذَوَاكِرُ | ذَاكِرَةُ جَدِّي قَوِيَّةٌ. | La mémoire de mon grand-père est solide.
 ar:frequence:miyar | مِعْيَارٌ | critère, norme | n | B1 | miʿyār | مَعَايِيرُ | لِلْجَوْدَةِ مَعَايِيرُ مُحَدَّدَةٌ. | La qualité obéit à des normes précises.
-ar:frequence:inhiraf | اِنْحِرَافٌ | déviation ; perversion, déformation | n | B1 | inḥirāf | اِنْحِرَافَاتٌ | حَذَّرَ الْأَبُ اِبْنَهُ مِنَ الِانْحِرَافِ. | Le père a mis son fils en garde contre la déviance.
-ar:frequence:inikas | اِنْعِكَاسٌ | reflet, répercussion | n | B1 | inʿikās | اِنْعِكَاسَاتٌ | لِلْأَزْمَةِ اِنْعِكَاسٌ سَيِّئٌ عَلَى الْأَسْعَارِ. | La crise a une mauvaise répercussion sur les prix.
-ar:frequence:inqita | اِنْقِطَاعٌ | interruption | n | B1 | inqiṭāʿ | - | حَدَثَ اِنْقِطَاعٌ فِي الْكَهْرَبَاءِ. | Il y a eu une coupure d'électricité.
+ar:frequence:inhiraf | اِنْحِرَافٌ | déviation ; perversion, déformation | n | B1 | inḥirāf | اِنْحِرَافَاتٌ | حَذَّرَ الْأَبُ ابْنَهُ مِنَ الِانْحِرَافِ. | Le père a mis son fils en garde contre la déviance.
+ar:frequence:inikas | اِنْعِكَاسٌ | reflet, répercussion | n | B1 | inʿikās | اِنْعِكَاسَاتٌ | لِلْأَزْمَةِ انْعِكَاسٌ سَيِّئٌ عَلَى الْأَسْعَارِ. | La crise a une mauvaise répercussion sur les prix.
+ar:frequence:inqita | اِنْقِطَاعٌ | interruption | n | B1 | inqiṭāʿ | - | حَدَثَ انْقِطَاعٌ فِي الْكَهْرَبَاءِ. | Il y a eu une coupure d'électricité.
 ar:frequence:tahaffuz | تَحَفُّظٌ | réserve | n | B1 | taḥaffuẓ | تَحَفُّظَاتٌ | عَبَّرَ الْوَفْدُ عَنْ تَحَفُّظِهِ عَلَى الْقَرَارِ. | La délégation a exprimé sa réserve sur la décision.
 ar:frequence:tashil | تَسْهِيلٌ | facilitation | n | B1 | tashīl | تَسْهِيلَاتٌ | يَهْدِفُ الْقَرَارُ إِلَى تَسْهِيلِ الْإِجْرَاءَاتِ. | La décision vise à faciliter les démarches.
 ar:frequence:tashabuh | تَشَابُهٌ | ressemblance | n | B1 | tashābuh | - | هُنَاكَ تَشَابُهٌ كَبِيرٌ بَيْنَ الْأَخَوَيْنِ. | Il y a une grande ressemblance entre les deux frères.
@@ -204,9 +204,9 @@ ar:frequence:tayf | طَيْفٌ | spectre, apparition | n | B2 | ṭayf | أَ�
 ar:frequence:kamal | كَمَالٌ | perfection | n | B2 | kamāl | - | لَا كَمَالَ إِلَّا لِلّٰهِ. | Il n'y a de perfection qu'en Dieu.
 ar:pensee:tahaqqaqa | تَحَقَّقَ | vérifier, s'assurer (de) | v | B2 | taḥaqqaqa | يَتَحَقَّقُ · تَحَقُّقٌ | يَتَحَقَّقُ الْعَالِمُ مِنَ النَّتَائِجِ. | Le savant vérifie les résultats.
 ar:pensee:adl | عَدْلٌ | équité, justice | n | B2 | ʿadl | - | أَمَرَ الْإِسْلَامُ بِالْعَدْلِ. | L'islam a ordonné l'équité.
-ar:pensee:qaida | قَاعِدَةٌ | règle | n | B2 | qāʿida | قَوَاعِدُ | لِكُلِّ قَاعِدَةٍ اِسْتِثْنَاءٌ. | Toute règle a son exception.
+ar:pensee:qaida | قَاعِدَةٌ | règle | n | B2 | qāʿida | قَوَاعِدُ | لِكُلِّ قَاعِدَةٍ اسْتِثْنَاءٌ. | Toute règle a son exception.
 ar:pensee:mawqif | مَوْقِفٌ | position, attitude | n | B2 | mawqif | مَوَاقِفُ | اِتَّخَذَ الْعَالِمُ مَوْقِفًا وَاضِحًا. | Le savant a pris une position claire.
-ar:pensee:insijam | اِنْسِجَامٌ | harmonie, entente ; cohérence | n | B2 | insijām | - | بَيْنَ الزَّوْجَيْنِ اِنْسِجَامٌ كَبِيرٌ. | Il y a une grande harmonie entre les époux.
+ar:pensee:insijam | اِنْسِجَامٌ | harmonie, entente ; cohérence | n | B2 | insijām | - | بَيْنَ الزَّوْجَيْنِ انْسِجَامٌ كَبِيرٌ. | Il y a une grande harmonie entre les époux.
 ar:pensee:ihtiram-mutabadal | اِحْتِرَامٌ مُتَبَادَلٌ | respect mutuel | n | B2 | iḥtirām mutabādal | - | يَقُومُ الزَّوَاجُ عَلَى الِاحْتِرَامِ الْمُتَبَادَلِ. | Le mariage repose sur le respect mutuel.
 ar:pensee:mithal-ala | مِثَالٌ أَعْلَى | modèle, idéal à imiter | n | B2 | mithāl aʿlā | - | أَبِي هُوَ مِثَالِي الْأَعْلَى. | Mon père est mon modèle.
 ar:pensee:asf-dhihni | عَصْفٌ ذِهْنِيٌّ | remue-méninges | n | B2 | ʿaṣf dhihnī | - | بَدَأَ الْفَرِيقُ بِجَلْسَةِ عَصْفٍ ذِهْنِيٍّ. | L'équipe a commencé par une séance de remue-méninges.
@@ -337,7 +337,7 @@ ar:pensee:muhasabat-an-nafs | مُحَاسَبَةُ النَّفْسِ | examen
 ar:pensee:iman-ama | إِيمَانٌ أَعْمَى | foi aveugle | n | C1 | īmān aʿmā | - | يَحُثُّ الْقُرْآنُ عَلَى التَّفَكُّرِ وَالتَّدَبُّرِ لَا عَلَى الْإِيمَانِ الْأَعْمَى. | Le Coran incite à la réflexion et à la méditation, non à la foi aveugle.
 ar:pensee:aliyya | آلِيَّةٌ | mécanisme | n | C1 | āliyya | آلِيَّاتٌ | تُوَضِّحُ الْوَرَقَةُ آلِيَّةَ عَمَلِ الْقَلْبِ. | Le document explique le mécanisme du cœur.
 ar:pensee:aydiyulujiya | أَيْدِيُولُوجِيَا | idéologie | n | C1 | aydiyūlūjiyā | أَيْدِيُولُوجِيَّاتٌ | تُؤَثِّرُ الْأَيْدِيُولُوجِيَا فِي الْقَرَارَاتِ السِّيَاسِيَّةِ. | L'idéologie influence les décisions politiques.
-ar:pensee:marhala-intiqaliyya | مَرْحَلَةٌ اِنْتِقَالِيَّةٌ | transition | n | C1 | marḥala intiqāliyya | مَرَاحِلُ اِنْتِقَالِيَّةٌ | تَمُرُّ الْبِلَادُ بِمَرْحَلَةٍ اِنْتِقَالِيَّةٍ. | Le pays traverse une période de transition.
+ar:pensee:marhala-intiqaliyya | مَرْحَلَةٌ انْتِقَالِيَّةٌ | transition | n | C1 | marḥala intiqāliyya | مَرَاحِلُ انْتِقَالِيَّةٌ | تَمُرُّ الْبِلَادُ بِمَرْحَلَةٍ انْتِقَالِيَّةٍ. | Le pays traverse une période de transition.
 ar:pensee:ghumud | غُمُوضٌ | ambiguïté, flou | n | C1 | ghumūḍ | - | يَكْتَنِفُ الْغُمُوضُ نَصَّ الْعَقْدِ. | Le texte du contrat est empreint d'ambiguïté.
 ar:pensee:muqaddima | مُقَدِّمَةٌ | prémisse, introduction | n | C2 | muqaddima | مُقَدِّمَاتٌ | تَقُومُ نَتِيجَةُ الْحُجَّةِ عَلَى مُقَدِّمَاتِهَا. | La conclusion d'un argument repose sur ses prémisses.
 ar:pensee:badihi | بَدِيهِيٌّ | évident, axiomatique | adj | C2 | badīhī | بَدِيهِيَّةٌ | هٰذَا أَمْرٌ بَدِيهِيٌّ. | C'est une chose évidente.
@@ -350,7 +350,7 @@ ar:pensee:alam-musaghghar | عَالَمٌ مُصَغَّرٌ | microcosme, mond
 ar:pensee:tashabuk | تَشَابُكٌ | enchevêtrement, imbrication | n | C2 | tashābuk | - | يُعَقِّدُ تَشَابُكُ الْأَسْبَابِ فَهْمَ الْأَزْمَةِ. | L'enchevêtrement des causes complique la compréhension de la crise.
 ar:pensee:adamiyya | عَدَمِيَّةٌ | nihilisme | n | C2 | ʿadamiyya | - | تُنْكِرُ الْعَدَمِيَّةُ وُجُودَ أَيِّ قِيمَةٍ مُطْلَقَةٍ. | Le nihilisme nie l'existence de toute valeur absolue.
 ar:pensee:dabt-daqiq | ضَبْطٌ دَقِيقٌ | réglage fin | n | C2 | ḍabṭ daqīq | - | يَسْتَدِلُّ بَعْضُهُمْ بِالضَّبْطِ الدَّقِيقِ لِلْكَوْنِ عَلَى وُجُودِ خَالِقٍ. | Certains s'appuient sur le réglage fin de l'univers pour affirmer l'existence d'un Créateur.
-ar:pensee:istidlal-dairi | اِسْتِدْلَالٌ دَائِرِيٌّ | raisonnement circulaire | n | C2 | istidlāl dāʾirī | - | يَقَعُ فِي اِسْتِدْلَالٍ دَائِرِيٍّ مَنْ يَجْعَلُ النَّتِيجَةَ دَلِيلًا عَلَى نَفْسِهَا. | Tombe dans un raisonnement circulaire celui qui fait de la conclusion sa propre preuve.
+ar:pensee:istidlal-dairi | اِسْتِدْلَالٌ دَائِرِيٌّ | raisonnement circulaire | n | C2 | istidlāl dāʾirī | - | يَقَعُ فِي اسْتِدْلَالٍ دَائِرِيٍّ مَنْ يَجْعَلُ النَّتِيجَةَ دَلِيلًا عَلَى نَفْسِهَا. | Tombe dans un raisonnement circulaire celui qui fait de la conclusion sa propre preuve.
 ar:pensee:qabli | قَبْلِيٌّ | a priori | adj | C2 | qablī | قَبْلِيَّةٌ | الْمَعْرِفَةُ الْقَبْلِيَّةُ لَا تَحْتَاجُ إِلَى التَّجْرِبَةِ. | La connaissance a priori n'a pas besoin de l'expérience.
 ar:pensee:damigh | دَامِغٌ | irréfutable, accablant | adj | C2 | dāmigh | دَامِغَةٌ | قَدَّمَ الْمُحَامِي دَلِيلًا دَامِغًا. | L'avocat a présenté une preuve irréfutable.
 ar:pensee:madhhab-al-ladhdha | مَذْهَبُ اللَّذَّةِ | hédonisme | n | C2 | madhhab al-ladhdha | - | يَرَى مَذْهَبُ اللَّذَّةِ أَنَّ اللَّذَّةَ هِيَ الْخَيْرُ الْأَسْمَى. | L'hédonisme considère que le plaisir est le bien suprême.
@@ -442,7 +442,7 @@ ar:pensee:madrasiyya | مَدْرَسِيَّةٌ | scolastique | n | C2 | madra
 ar:pensee:uhadiyya | أُحَادِيَّةٌ | monisme | n | C2 | uḥādiyya | - | تَرَى الْأُحَادِيَّةُ أَنَّ الْوُجُودَ مِنْ جَوْهَرٍ وَاحِدٍ. | Le monisme considère que l'être est d'une seule substance.
 ar:pensee:madhhab-tabii | مَذْهَبٌ طَبِيعِيٌّ | naturalisme | n | C2 | madhhab ṭabīʿī | - | يُفَسِّرُ الْمَذْهَبُ الطَّبِيعِيُّ الْعَالَمَ بِأَسْبَابٍ طَبِيعِيَّةٍ. | Le naturalisme explique le monde par des causes naturelles.
 ar:pensee:ikhtizaliyya | اِخْتِزَالِيَّةٌ | réductionnisme | n | C2 | ikhtizāliyya | - | يَنْتَقِدُ الْبَاحِثُ اخْتِزَالِيَّةَ هٰذَا التَّفْسِيرِ. | Le chercheur critique le réductionnisme de cette explication.
-ar:pensee:inbithaq | اِنْبِثَاقٌ | émergence | n | C2 | inbithāq | - | تَدْرُسُ الْفَلْسَفَةُ اِنْبِثَاقَ الْوَعْيِ مِنَ الدِّمَاغِ. | La philosophie étudie l'émergence de la conscience à partir du cerveau.
+ar:pensee:inbithaq | اِنْبِثَاقٌ | émergence | n | C2 | inbithāq | - | تَدْرُسُ الْفَلْسَفَةُ انْبِثَاقَ الْوَعْيِ مِنَ الدِّمَاغِ. | La philosophie étudie l'émergence de la conscience à partir du cerveau.
 ar:pensee:ghayriyya | غَيْرِيَّةٌ | altérité | n | C2 | ghayriyya | - | يَتَنَاوَلُ الْكِتَابُ مَفْهُومَ الْغَيْرِيَّةِ فِي الْفَلْسَفَةِ. | Le livre traite de la notion d'altérité en philosophie.
 ar:pensee:halat-at-tabia | حَالَةُ الطَّبِيعَةِ | état de nature | n | C2 | ḥālat aṭ-ṭabīʿa | - | تَخَيَّلَ هُوبْز حَالَةَ الطَّبِيعَةِ حَرْبًا دَائِمَةً. | Hobbes a imaginé l'état de nature comme une guerre perpétuelle.
 ar:pensee:nasha | نَشْأَةٌ | genèse, origine | n | C2 | nashʾa | - | يَدْرُسُ الْعَالِمُ نَشْأَةَ الْكَوْنِ. | Le savant étudie la genèse de l'univers.
@@ -476,7 +476,7 @@ ar:pensee:wadaa-musallama | وَضَعَ مُسَلَّمَةً | postuler | exp
 ar:pensee:mumawwah | مُمَوَّهٌ | spécieux, trompeur | adj | C2 | mumawwah | مُمَوَّهَةٌ | سَاقَ الْخَطِيبُ حُجَّةً مُمَوَّهَةً لِيُقْنِعَ النَّاسَ. | L'orateur a avancé un argument spécieux pour convaincre les gens.
 ar:pensee:natija-hatmiyya | نَتِيجَةٌ حَتْمِيَّةٌ | conséquence inévitable, corollaire | n | C2 | natīja ḥatmiyya | نَتَائِجُ حَتْمِيَّةٌ | الْفَقْرُ نَتِيجَةٌ حَتْمِيَّةٌ لِلْبَطَالَةِ الطَّوِيلَةِ. | La pauvreté est la conséquence inévitable d'un long chômage.
 ar:pensee:takhmin | تَخْمِينٌ | conjecture, supposition, estimation | n | C2 | takhmīn | تَخْمِينَاتٌ | كَلَامُهُ تَخْمِينٌ لَا دَلِيلَ عَلَيْهِ. | Ses propos sont une conjecture sans preuve.
-ar:pensee:iftirad-musbaq | اِفْتِرَاضٌ مُسْبَقٌ | présupposé | n | C2 | iftirāḍ musbaq | اِفْتِرَاضَاتٌ مُسْبَقَةٌ | يَقُومُ بَحْثُهُ عَلَى اِفْتِرَاضٍ مُسْبَقٍ خَاطِئٍ. | Sa recherche repose sur un présupposé erroné.
-ar:pensee:iktimal | اِكْتِمَالٌ | plénitude, achèvement | n | C2 | iktimāl | - | بَلَغَ الْقَمَرُ اِكْتِمَالَهُ فِي مُنْتَصَفِ الشَّهْرِ. | La lune a atteint sa plénitude au milieu du mois.
+ar:pensee:iftirad-musbaq | اِفْتِرَاضٌ مُسْبَقٌ | présupposé | n | C2 | iftirāḍ musbaq | اِفْتِرَاضَاتٌ مُسْبَقَةٌ | يَقُومُ بَحْثُهُ عَلَى افْتِرَاضٍ مُسْبَقٍ خَاطِئٍ. | Sa recherche repose sur un présupposé erroné.
+ar:pensee:iktimal | اِكْتِمَالٌ | plénitude, achèvement | n | C2 | iktimāl | - | بَلَغَ الْقَمَرُ اكْتِمَالَهُ فِي مُنْتَصَفِ الشَّهْرِ. | La lune a atteint sa plénitude au milieu du mois.
 `,
 );

@@ -7,7 +7,7 @@ export const THEME_ECOLE = themeArUnifie(
   "L'école, l'université, les matières, les fournitures, les examens et les verbes de l'étude.",
   "GraduationCap",
   `
-ar:ecole:kataba | كَتَبَ | écrire | v | A1 | kataba | يَكْتُبُ · كِتَابَةٌ | كَتَبَتِ الْبِنْتُ اِسْمَهَا. | La fille a écrit son nom.
+ar:ecole:kataba | كَتَبَ | écrire | v | A1 | kataba | يَكْتُبُ · كِتَابَةٌ | كَتَبَتِ الْبِنْتُ اسْمَهَا. | La fille a écrit son nom.
 ar:ecole:dakhala | دَخَلَ | entrer | v | A1 | dakhala | يَدْخُلُ · دُخُولٌ | دَخَلَ الْمُعَلِّمُ الصَّفَّ. | L'enseignant est entré en classe.
 ar:ecole:qaraa | قَرَأَ | lire | v | A1 | qaraʾa | يَقْرَأُ · قِرَاءَةٌ | قَرَأَ الْوَلَدُ الْقِصَّةَ. | Le garçon a lu l'histoire.
 ar:ecole:kitab | كِتَابٌ | livre | n | A1 | kitāb | كُتُبٌ | هٰذَا كِتَابٌ مُفِيدٌ. | C'est un livre utile.
@@ -44,7 +44,7 @@ ar:ecole:najaha | نَجَحَ | réussir | v | A2 | najaḥa | يَنْجَحُ
 ar:ecole:ustadh | أُسْتَاذٌ | professeur | n | A2 | ustādh | أَسَاتِذَةٌ | الْأُسْتَاذُ فِي الْجَامِعَةِ رَجُلٌ عَالِمٌ. | Le professeur de l'université est un homme savant.
 ar:ecole:ulum | عُلُومٌ | sciences | n | A2 | ʿulūm | - | أُحِبُّ دَرْسَ الْعُلُومِ. | J'aime le cours de sciences.
 ar:ecole:nasiya | نَسِيَ | oublier | v | A2 | nasiya | يَنْسَى · نِسْيَانٌ | نَسِيتُ كِتَابِي فِي الْبَيْتِ. | J'ai oublié mon livre à la maison.
-ar:ecole:imtihan | اِمْتِحَانٌ | examen | n | A2 | imtiḥān | اِمْتِحَانَاتٌ | غَدًا عِنْدَنَا اِمْتِحَانٌ. | Demain nous avons un examen.
+ar:ecole:imtihan | اِمْتِحَانٌ | examen | n | A2 | imtiḥān | اِمْتِحَانَاتٌ | غَدًا عِنْدَنَا امْتِحَانٌ. | Demain nous avons un examen.
 ar:ecole:wajib | وَاجِبٌ | devoir ; obligation | n | A2 | wājib | وَاجِبَاتٌ | أَكْتُبُ الْوَاجِبَ بَعْدَ الْغَدَاءِ. | J'écris le devoir après le déjeuner.
 ar:ecole:sharaha | شَرَحَ | expliquer | v | A2 | sharaḥa | يَشْرَحُ · شَرْحٌ | شَرَحَ الْأُسْتَاذُ الدَّرْسَ مَرَّةً أُخْرَى. | Le professeur a expliqué la leçon de nouveau.
 ar:frequence:tarbiya | تَرْبِيَةٌ | éducation, pédagogie | n | A2 | tarbiya | - | تَرْبِيَةُ الْأَطْفَالِ مَسْؤُولِيَّةٌ كَبِيرَةٌ. | L'éducation des enfants est une grande responsabilité.
@@ -73,13 +73,13 @@ ar:ecole:sabbura | سَبُّورَةٌ | tableau (noir) | n | A2 | sabbūra | �
 ar:ecole:mistara | مِسْطَرَةٌ | règle | n | A2 | misṭara | مَسَاطِرُ | أَرْسُمُ خَطًّا بِالْمِسْطَرَةِ. | Je trace une ligne avec la règle.
 ar:ecole:hajja | هَجَّى | épeler | v | A2 | hajjā | يُهَجِّي · تَهْجِيَةٌ | هَجَّى الطِّفْلُ الْكَلِمَةَ حَرْفًا حَرْفًا. | L'enfant a épelé le mot lettre par lettre.
 ar:ecole:istimara | اِسْتِمَارَةٌ | formulaire, fiche | n | A2 | istimāra | اِسْتِمَارَاتٌ | مَلَأْتُ الِاسْتِمَارَةَ بِالْقَلَمِ. | J'ai rempli le formulaire au stylo.
-ar:ecole:madrasa-ibtidaiyya | مَدْرَسَةٌ اِبْتِدَائِيَّةٌ | école primaire | n | A2 | madrasa ibtidāʾiyya | مَدَارِسُ اِبْتِدَائِيَّةٌ | أُخْتِي الصَّغِيرَةُ فِي مَدْرَسَةٍ اِبْتِدَائِيَّةٍ. | Ma petite sœur est dans une école primaire.
+ar:ecole:madrasa-ibtidaiyya | مَدْرَسَةٌ ابْتِدَائِيَّةٌ | école primaire | n | A2 | madrasa ibtidāʾiyya | مَدَارِسُ ابْتِدَائِيَّةٌ | أُخْتِي الصَّغِيرَةُ فِي مَدْرَسَةٍ ابْتِدَائِيَّةٍ. | Ma petite sœur est dans une école primaire.
 ar:ecole:zamil-as-saff | زَمِيلُ الصَّفِّ | camarade de classe | n | A2 | zamīl aṣ-ṣaff | زُمَلَاءُ الصَّفِّ | زَمِيلُ الصَّفِّ أَعَارَنِي قَلَمًا. | Mon camarade de classe m'a prêté un stylo.
 ar:ecole:sahat-al-madrasa | سَاحَةُ الْمَدْرَسَةِ | cour de récréation | n | A2 | sāḥat al-madrasa | - | يَلْعَبُ الْأَوْلَادُ فِي سَاحَةِ الْمَدْرَسَةِ. | Les garçons jouent dans la cour de l'école.
 ar:ecole:am-dirasi | عَامٌ دِرَاسِيٌّ | année scolaire | n | A2 | ʿām dirāsī | أَعْوَامٌ دِرَاسِيَّةٌ | يَبْدَأُ الْعَامُ الدِّرَاسِيُّ فِي الْخَرِيفِ. | L'année scolaire commence en automne.
 ar:ecole:utla-madrasiyya | عُطْلَةٌ مَدْرَسِيَّةٌ | vacances scolaires | n | A2 | ʿuṭla madrasiyya | - | تَنْتَهِي الْعُطْلَةُ الْمَدْرَسِيَّةُ فِي آخِرِ الصَّيْفِ. | Les vacances scolaires se terminent à la fin de l'été.
 ar:ecole:al-awda-ila-l-madaris | الْعَوْدَةُ إِلَى الْمَدَارِسِ | la rentrée des classes | expr | A2 | al-ʿawda ilā l-madāris | - | تَبْدَأُ الْعَوْدَةُ إِلَى الْمَدَارِسِ فِي الْخَرِيفِ. | La rentrée des classes a lieu à l'automne.
-ar:ecole:ibtidai | اِبْتِدَائِيٌّ | primaire, élémentaire | adj | A2 | ibtidāʾī | اِبْتِدَائِيَّةٌ | أُخْتِي الصَّغِيرَةُ فِي مَدْرَسَةٍ اِبْتِدَائِيَّةٍ. | Ma petite sœur est dans une école primaire.
+ar:ecole:ibtidai | اِبْتِدَائِيٌّ | primaire, élémentaire | adj | A2 | ibtidāʾī | اِبْتِدَائِيَّةٌ | أُخْتِي الصَّغِيرَةُ فِي مَدْرَسَةٍ ابْتِدَائِيَّةٍ. | Ma petite sœur est dans une école primaire.
 ar:ecole:madrasa-idadiyya | مَدْرَسَةٌ إِعْدَادِيَّةٌ | collège | n | A2 | madrasa iʿdādiyya | مَدَارِسُ إِعْدَادِيَّةٌ | أَخِي فِي مَدْرَسَةٍ إِعْدَادِيَّةٍ قَرِيبَةٍ مِنَ الْبَيْتِ. | Mon frère est dans un collège proche de la maison.
 ar:ecole:madrasa-thanawiyya | مَدْرَسَةٌ ثَانَوِيَّةٌ | lycée | n | A2 | madrasa thānawiyya | مَدَارِسُ ثَانَوِيَّةٌ | تَدْرُسُ أُخْتِي فِي مَدْرَسَةٍ ثَانَوِيَّةٍ كَبِيرَةٍ. | Ma sœur étudie dans un grand lycée.
 ar:ecole:miqlama | مِقْلَمَةٌ | trousse | n | A2 | miqlama | مَقَالِمُ | وَضَعْتُ الْأَقْلَامَ وَالْمِمْحَاةَ فِي الْمِقْلَمَةِ. | J'ai mis les stylos et la gomme dans la trousse.
@@ -89,12 +89,12 @@ ar:ecole:tarbiya-badaniyya | تَرْبِيَةٌ بَدَنِيَّةٌ | éduc
 ar:ecole:lugha-ajnabiyya | لُغَةٌ أَجْنَبِيَّةٌ | langue étrangère | n | A2 | lugha ajnabiyya | لُغَاتٌ أَجْنَبِيَّةٌ | أَتَعَلَّمُ لُغَةً أَجْنَبِيَّةً ثَانِيَةً. | J'apprends une deuxième langue étrangère.
 ar:ecole:rihla-madrasiyya | رِحْلَةٌ مَدْرَسِيَّةٌ | sortie scolaire | n | A2 | riḥla madrasiyya | رِحْلَاتٌ مَدْرَسِيَّةٌ | ذَهَبْنَا فِي رِحْلَةٍ مَدْرَسِيَّةٍ إِلَى الْمَتْحَفِ. | Nous sommes allés au musée en sortie scolaire.
 ar:ecole:madrasa-khassa | مَدْرَسَةٌ خَاصَّةٌ | école privée | n | A2 | madrasa khāṣṣa | مَدَارِسُ خَاصَّةٌ | دَرَسَ أَخِي فِي مَدْرَسَةٍ خَاصَّةٍ. | Mon frère a étudié dans une école privée.
-ar:ecole:imtihan-shafawi | اِمْتِحَانٌ شَفَوِيٌّ | examen oral | n | A2 | imtiḥān shafawī | اِمْتِحَانَاتٌ شَفَوِيَّةٌ | غَدًا عِنْدِي اِمْتِحَانٌ شَفَوِيٌّ فِي اللُّغَةِ الْعَرَبِيَّةِ. | Demain j'ai un examen oral de langue arabe.
+ar:ecole:imtihan-shafawi | اِمْتِحَانٌ شَفَوِيٌّ | examen oral | n | A2 | imtiḥān shafawī | اِمْتِحَانَاتٌ شَفَوِيَّةٌ | غَدًا عِنْدِي امْتِحَانٌ شَفَوِيٌّ فِي اللُّغَةِ الْعَرَبِيَّةِ. | Demain j'ai un examen oral de langue arabe.
 ar:ecole:imtihan-kitabi | اِمْتِحَانٌ كِتَابِيٌّ | examen écrit | n | A2 | imtiḥān kitābī | اِمْتِحَانَاتٌ كِتَابِيَّةٌ | يَبْدَأُ الِامْتِحَانُ الْكِتَابِيُّ فِي التَّاسِعَةِ صَبَاحًا. | L'examen écrit commence à neuf heures du matin.
 ar:ecole:imla | إِمْلَاءٌ | dictée | n | A2 | imlāʾ | - | كَتَبْنَا الْإِمْلَاءَ دُونَ أَخْطَاءٍ. | Nous avons écrit la dictée sans fautes.
 ar:ecole:sadiq-murasala | صَدِيقُ مُرَاسَلَةٍ | correspondant (ami par lettres) | n | A2 | ṣadīq murāsala | أَصْدِقَاءُ مُرَاسَلَةٍ | لِي صَدِيقُ مُرَاسَلَةٍ فِي بَلَدٍ بَعِيدٍ. | J'ai un correspondant dans un pays lointain.
 ar:ecole:mishbak | مِشْبَكٌ | trombone, pince | n | A2 | mishbak | مَشَابِكُ | ضَعْ مِشْبَكًا عَلَى الْأَوْرَاقِ. | Mets un trombone sur les feuilles.
-ar:ecole:ikhtibar-qasir | اِخْتِبَارٌ قَصِيرٌ | interrogation, quiz | n | A2 | ikhtibār qaṣīr | اِخْتِبَارَاتٌ قَصِيرَةٌ | لَدَيْنَا اِخْتِبَارٌ قَصِيرٌ غَدًا. | Nous avons une interrogation demain.
+ar:ecole:ikhtibar-qasir | اِخْتِبَارٌ قَصِيرٌ | interrogation, quiz | n | A2 | ikhtibār qaṣīr | اِخْتِبَارَاتٌ قَصِيرَةٌ | لَدَيْنَا اخْتِبَارٌ قَصِيرٌ غَدًا. | Nous avons une interrogation demain.
 ar:ecole:qalam-hibr | قَلَمُ حِبْرٍ | stylo plume | n | A2 | qalam ḥibr | أَقْلَامُ حِبْرٍ | أَكْتُبُ الرِّسَالَةَ بِقَلَمِ حِبْرٍ أَزْرَقَ. | J'écris la lettre avec un stylo plume bleu.
 ar:ecole:qalam-jaff | قَلَمٌ جَافٌّ | stylo à bille | n | A2 | qalam jāff | أَقْلَامٌ جَافَّةٌ | أَكْتُبُ بِقَلَمٍ جَافٍّ أَسْوَدَ. | J'écris avec un stylo à bille noir.
 ar:ecole:kurrasat-tamarin | كُرَّاسَةُ تَمَارِينَ | cahier d'exercices | n | A2 | kurrāsat tamārīn | كُرَّاسَاتُ تَمَارِينَ | حَلَلْتُ التَّمْرِينَ فِي كُرَّاسَةِ التَّمَارِينِ. | J'ai fait l'exercice dans le cahier d'exercices.
@@ -114,9 +114,9 @@ ar:ecole:wajba-mahmula | وَجْبَةٌ مَحْمُولَةٌ | panier-repas 
 ar:ecole:mukhtabar-al-ulum | مُخْتَبَرُ الْعُلُومِ | laboratoire de sciences | n | A2 | mukhtabar al-ʿulūm | - | نَعْمَلُ فِي مُخْتَبَرِ الْعُلُومِ. | Nous travaillons au laboratoire de sciences.
 ar:ecole:amal-madrasi | عَمَلٌ مَدْرَسِيٌّ | travail scolaire | n | A2 | ʿamal madrasī | - | يَكْتُبُ الطِّفْلُ عَمَلَهُ الْمَدْرَسِيَّ. | L'enfant écrit son travail scolaire.
 ar:ecole:iltahaq-bidawra | اِلْتَحَقَ بِدَوْرَةٍ | suivre une formation | expr | A2 | iltaḥaq bidawra | - | اِلْتَحَقَ أَبِي بِدَوْرَةٍ فِي الْحَاسُوبِ. | Mon père suit une formation en informatique.
-ar:ecole:adda-imtihana | أَدَّى اِمْتِحَانًا | passer un examen | expr | A2 | addā imtiḥānā | - | أَدَّى الطُّلَّابُ اِمْتِحَانًا صَعْبًا. | Les étudiants ont passé un examen difficile.
+ar:ecole:adda-imtihana | أَدَّى امْتِحَانًا | passer un examen | expr | A2 | addā imtiḥānā | - | أَدَّى الطُّلَّابُ امْتِحَانًا صَعْبًا. | Les étudiants ont passé un examen difficile.
 ar:ecole:biqalam-ar-rasas | بِقَلَمِ الرَّصَاصِ | au crayon | adv | A2 | biqalam ar-raṣāṣ | - | اُكْتُبْ بِقَلَمِ الرَّصَاصِ. | Écris au crayon.
-ar:ecole:istirahat-al-madrasa | اِسْتِرَاحَةُ الْمَدْرَسَةِ | récréation | n | A2 | istirāḥat al-madrasa | - | فِي اِسْتِرَاحَةِ الْمَدْرَسَةِ يَلْعَبُ التَّلَامِيذُ فِي السَّاحَةِ. | À la récréation, les élèves jouent dans la cour.
+ar:ecole:istirahat-al-madrasa | اِسْتِرَاحَةُ الْمَدْرَسَةِ | récréation | n | A2 | istirāḥat al-madrasa | - | فِي اسْتِرَاحَةِ الْمَدْرَسَةِ يَلْعَبُ التَّلَامِيذُ فِي السَّاحَةِ. | À la récréation, les élèves jouent dans la cour.
 ar:ecole:sabbura-bayda | سَبُّورَةٌ بَيْضَاءُ | tableau blanc | n | A2 | sabbūra bayḍāʾ | سَبُّورَاتٌ بَيْضَاءُ | كَتَبَ الْمُعَلِّمُ الدَّرْسَ عَلَى السَّبُّورَةِ الْبَيْضَاءِ. | Le professeur a écrit la leçon sur le tableau blanc.
 ar:ecole:ashshara-ala | أَشَّرَ عَلَى | cocher, marquer d'un signe | v | A2 | ashshara ʿalā | يُؤَشِّرُ · تَأْشِيرٌ | أَشَّرَ الطَّالِبُ عَلَى الْجَوَابِ الصَّحِيحِ. | L'élève a coché la bonne réponse.
 ar:ecole:ilm | عِلْمٌ | science, savoir | n | B1 | ʿilm | عُلُومٌ | الْعِلْمُ نُورٌ. | Le savoir est une lumière.
@@ -172,18 +172,18 @@ ar:ecole:dars-khususi | دَرْسٌ خُصُوصِيٌّ | cours particulier | 
 ar:ecole:bitaqat-murajaa | بِطَاقَةُ مُرَاجَعَةٍ | fiche de révision | n | B1 | biṭāqat murājaʿa | بِطَاقَاتُ مُرَاجَعَةٍ | أَكْتُبُ الْكَلِمَاتِ الْجَدِيدَةَ عَلَى بِطَاقَةِ مُرَاجَعَةٍ. | J'écris les mots nouveaux sur une fiche de révision.
 ar:ecole:yawm-maftuh | يَوْمٌ مَفْتُوحٌ | journée portes ouvertes | n | B1 | yawm maftūḥ | - | زُرْنَا الْجَامِعَةَ فِي يَوْمِهَا الْمَفْتُوحِ. | Nous avons visité l'université lors de sa journée portes ouvertes.
 ar:ecole:durus-masaiyya | دُرُوسٌ مَسَائِيَّةٌ | cours du soir | n | B1 | durūs masāʾiyya | - | يَحْضُرُ دُرُوسًا مَسَائِيَّةً بَعْدَ الْعَمَلِ. | Il suit des cours du soir après le travail.
-ar:ecole:zamil-ad-dirasa | زَمِيلُ الدِّرَاسَةِ | camarade d'école | n | B1 | zamīl ad-dirāsa | زُمَلَاءُ الدِّرَاسَةِ | الْتَقَيْتُ زَمِيلَ الدِّرَاسَةِ بَعْدَ سَنَوَاتٍ. | J'ai retrouvé mon camarade d'école après des années.
-ar:ecole:ikhtiyar-min-mutaaddid | اِخْتِيَارٌ مِنْ مُتَعَدِّدٍ | choix multiple | n | B1 | ikhtiyār min mutaʿaddid | - | أَسْئِلَةُ الِامْتِحَانِ كُلُّهَا اِخْتِيَارٌ مِنْ مُتَعَدِّدٍ. | Toutes les questions de l'examen sont à choix multiple.
+ar:ecole:zamil-ad-dirasa | زَمِيلُ الدِّرَاسَةِ | camarade d'école | n | B1 | zamīl ad-dirāsa | زُمَلَاءُ الدِّرَاسَةِ | اِلْتَقَيْتُ زَمِيلَ الدِّرَاسَةِ بَعْدَ سَنَوَاتٍ. | J'ai retrouvé mon camarade d'école après des années.
+ar:ecole:ikhtiyar-min-mutaaddid | اِخْتِيَارٌ مِنْ مُتَعَدِّدٍ | choix multiple | n | B1 | ikhtiyār min mutaʿaddid | - | أَسْئِلَةُ الِامْتِحَانِ كُلُّهَا اخْتِيَارٌ مِنْ مُتَعَدِّدٍ. | Toutes les questions de l'examen sont à choix multiple.
 ar:ecole:dam-dirasi | دَعْمٌ دِرَاسِيٌّ | soutien scolaire | n | B1 | daʿm dirāsī | - | يَحْتَاجُ الطِّفْلُ إِلَى دَعْمٍ دِرَاسِيٍّ فِي الْقِرَاءَةِ. | L'enfant a besoin de soutien scolaire en lecture.
 ar:ecole:mutafawwiq | مُتَفَوِّقٌ | brillant, premier de sa classe | adj | B1 | mutafawwiq | مُتَفَوِّقَةٌ · مُتَفَوِّقُونَ | هُوَ طَالِبٌ مُتَفَوِّقٌ فِي الرِّيَاضِيَّاتِ. | C'est un élève brillant en mathématiques.
 ar:ecole:mudir-al-madrasa | مُدِيرُ الْمَدْرَسَةِ | directeur d'école | n | B1 | mudīr al-madrasa | مُدَرَاءُ الْمَدَارِسِ | يَسْتَقْبِلُ مُدِيرُ الْمَدْرَسَةِ أَوْلِيَاءَ الْأُمُورِ. | Le directeur de l'école reçoit les parents d'élèves.
 ar:ecole:mudirat-al-madrasa | مُدِيرَةُ الْمَدْرَسَةِ | directrice d'école | n | B1 | mudīrat al-madrasa | - | شَكَرَتْ مُدِيرَةُ الْمَدْرَسَةِ الْمُعَلِّمِينَ عَلَى جُهُودِهِمْ. | La directrice de l'école a remercié les enseignants de leurs efforts.
-ar:ecole:ijtima-awliya-al-umur | اِجْتِمَاعُ أَوْلِيَاءِ الْأُمُورِ | réunion parents-professeurs | n | B1 | ijtimāʿ awliyāʾ al-umūr | - | يُعْقَدُ اِجْتِمَاعُ أَوْلِيَاءِ الْأُمُورِ يَوْمَ الْخَمِيسِ. | La réunion parents-professeurs a lieu jeudi.
+ar:ecole:ijtima-awliya-al-umur | اِجْتِمَاعُ أَوْلِيَاءِ الْأُمُورِ | réunion parents-professeurs | n | B1 | ijtimāʿ awliyāʾ al-umūr | - | يُعْقَدُ اجْتِمَاعُ أَوْلِيَاءِ الْأُمُورِ يَوْمَ الْخَمِيسِ. | La réunion parents-professeurs a lieu jeudi.
 ar:ecole:dawra-abra-al-intirnit | دَوْرَةٌ عَبْرَ الْإِنْتَرْنِتِ | cours en ligne | n | B1 | dawra ʿabra al-intarnit | - | أَتَعَلَّمُ الْعَرَبِيَّةَ فِي دَوْرَةٍ عَبْرَ الْإِنْتَرْنِتِ. | J'apprends l'arabe dans un cours en ligne.
-ar:ecole:imtihan-tajribi | اِمْتِحَانٌ تَجْرِيبِيٌّ | examen blanc | n | B1 | imtiḥān tajrībī | اِمْتِحَانَاتٌ تَجْرِيبِيَّةٌ | قَدَّمْنَا اِمْتِحَانًا تَجْرِيبِيًّا قَبْلَ الِامْتِحَانِ الْحَقِيقِيِّ. | Nous avons passé un examen blanc avant le vrai examen.
+ar:ecole:imtihan-tajribi | اِمْتِحَانٌ تَجْرِيبِيٌّ | examen blanc | n | B1 | imtiḥān tajrībī | اِمْتِحَانَاتٌ تَجْرِيبِيَّةٌ | قَدَّمْنَا امْتِحَانًا تَجْرِيبِيًّا قَبْلَ الِامْتِحَانِ الْحَقِيقِيِّ. | Nous avons passé un examen blanc avant le vrai examen.
 ar:ecole:mahja | مَهْجَعٌ | dortoir | n | B1 | mahjaʿ | مَهَاجِعُ | يَنَامُ التَّلَامِيذُ فِي الْمَهْجَعِ. | Les élèves dorment dans le dortoir.
 ar:ecole:sabbura-tafauliyya | سَبُّورَةٌ تَفَاعُلِيَّةٌ | tableau blanc interactif | n | B1 | sabbūra tafāʿuliyya | سَبُّورَاتٌ تَفَاعُلِيَّةٌ | نَسْتَعْمِلُ سَبُّورَةً تَفَاعُلِيَّةً فِي الْفَصْلِ. | Nous utilisons un tableau blanc interactif en classe.
-ar:ecole:waraqat-al-ijaba | وَرَقَةُ الْإِجَابَةِ | feuille de réponses | n | B1 | waraqat al-ijāba | أَوْرَاقُ الْإِجَابَةِ | اُكْتُبِ اِسْمَكَ عَلَى وَرَقَةِ الْإِجَابَةِ. | Écris ton nom sur la feuille de réponses.
+ar:ecole:waraqat-al-ijaba | وَرَقَةُ الْإِجَابَةِ | feuille de réponses | n | B1 | waraqat al-ijāba | أَوْرَاقُ الْإِجَابَةِ | اُكْتُبِ اسْمَكَ عَلَى وَرَقَةِ الْإِجَابَةِ. | Écris ton nom sur la feuille de réponses.
 ar:ecole:fahm-al-maqru | فَهْمُ الْمَقْرُوءِ | compréhension écrite | n | B1 | fahm al-maqrūʾ | - | اِمْتِحَانُ فَهْمِ الْمَقْرُوءِ صَعْبٌ. | L'épreuve de compréhension écrite est difficile.
 ar:ecole:waraqat-tamarin | وَرَقَةُ تَمَارِينَ | fiche d'exercices | n | B1 | waraqat tamārīn | أَوْرَاقُ تَمَارِينَ | وَزَّعَ الْمُعَلِّمُ وَرَقَةَ تَمَارِينَ عَلَى الطُّلَّابِ. | Le professeur a distribué une fiche d'exercices aux élèves.
 ar:ecole:kharrama | خَرَّامَةٌ | perforatrice | n | B1 | kharrāma | خَرَّامَاتٌ | اِسْتَعْمَلْتُ الْخَرَّامَةَ لِثَقْبِ الْأَوْرَاقِ. | J'ai utilisé la perforatrice pour percer les feuilles.
@@ -231,7 +231,7 @@ ar:ecole:ustadh-muhadir | أُسْتَاذٌ مُحَاضِرٌ | maître de con
 ar:ecole:naib-al-mudir | نَائِبُ الْمُدِيرِ | directeur adjoint | n | B2 | nāʾib al-mudīr | نُوَّابُ الْمُدِيرِ | اِسْتَدْعَانِي نَائِبُ الْمُدِيرِ إِلَى مَكْتَبِهِ. | Le directeur adjoint m'a convoqué dans son bureau.
 ar:ecole:muallim-badil | مُعَلِّمٌ بَدِيلٌ | professeur remplaçant | n | B2 | muʿallim badīl | مُعَلِّمُونَ بُدَلَاءُ | جَاءَ مُعَلِّمٌ بَدِيلٌ لِأَنَّ أُسْتَاذَنَا مَرِيضٌ. | Un professeur remplaçant est venu parce que notre professeur est malade.
 ar:ecole:sakan-jamii | سَكَنٌ جَامِعِيٌّ | résidence universitaire | n | B2 | sakan jāmiʿī | - | يَسْكُنُ الطَّالِبُ فِي السَّكَنِ الْجَامِعِيِّ. | L'étudiant loge dans la résidence universitaire.
-ar:ecole:imtihan-al-qabul | اِمْتِحَانُ الْقَبُولِ | concours d'entrée | n | B2 | imtiḥān al-qabūl | - | نَجَحَ أَخِي فِي اِمْتِحَانِ الْقَبُولِ لِكُلِّيَّةِ الطِّبِّ. | Mon frère a réussi le concours d'entrée de la faculté de médecine.
+ar:ecole:imtihan-al-qabul | اِمْتِحَانُ الْقَبُولِ | concours d'entrée | n | B2 | imtiḥān al-qabūl | - | نَجَحَ أَخِي فِي امْتِحَانِ الْقَبُولِ لِكُلِّيَّةِ الطِّبِّ. | Mon frère a réussi le concours d'entrée de la faculté de médecine.
 ar:ecole:hafl-tawzi-al-jawaiz | حَفْلُ تَوْزِيعِ الْجَوَائِزِ | remise des prix | n | B2 | ḥafl tawzīʿ al-jawāʾiz | - | حَضَرْنَا حَفْلَ تَوْزِيعِ الْجَوَائِزِ فِي الْمَدْرَسَةِ. | Nous avons assisté à la remise des prix à l'école.
 ar:ecole:talim-al-kibar | تَعْلِيمُ الْكِبَارِ | formation des adultes | n | B2 | taʿlīm al-kibār | - | اِفْتَتَحَتِ الْبَلَدِيَّةُ مَرْكَزًا لِتَعْلِيمِ الْكِبَارِ. | La mairie a ouvert un centre de formation pour adultes.
 ar:ecole:wahda-dirasiyya | وَحْدَةٌ دِرَاسِيَّةٌ | module, unité d'enseignement | n | B2 | waḥda dirāsiyya | وَحَدَاتٌ دِرَاسِيَّةٌ | أَنْهَيْتُ الْوَحْدَةَ الدِّرَاسِيَّةَ الْأُولَى. | J'ai terminé le premier module.
@@ -244,7 +244,7 @@ ar:ecole:jaddada-malumatih | جَدَّدَ مَعْلُومَاتِهِ | rafra
 ar:ecole:tashattut-al-intibah | تَشَتُّتُ الِانْتِبَاهِ | distraction, inattention | n | B2 | tashattut al-intibāh | - | الْهَاتِفُ سَبَبٌ فِي تَشَتُّتِ الِانْتِبَاهِ. | Le téléphone est une cause de distraction.
 ar:ecole:nazra-amma | نَظْرَةٌ عَامَّةٌ | vue d'ensemble, aperçu | n | B2 | naẓra ʿāmma | نَظَرَاتٌ عَامَّةٌ | قَدَّمَ الْأُسْتَاذُ نَظْرَةً عَامَّةً عَنِ الدَّرْسِ. | Le professeur a présenté une vue d'ensemble de la leçon.
 ar:ecole:amal-as-sana | أَعْمَالُ السَّنَةِ | travaux notés de l'année, contrôle continu | n | B2 | aʿmāl as-sana | - | تُحْسَبُ أَعْمَالُ السَّنَةِ فِي الْعَلَامَةِ النِّهَائِيَّةِ. | Le contrôle continu compte dans la note finale.
-ar:ecole:imtihan-ad-dawr-ath-thani | اِمْتِحَانُ الدَّوْرِ الثَّانِي | session de rattrapage | n | B2 | imtiḥān ad-dawr ath-thānī | - | رَسَبَ فِي الصَّيْفِ فَأَدَّى اِمْتِحَانَ الدَّوْرِ الثَّانِي. | Il a échoué en été et a passé la session de rattrapage.
+ar:ecole:imtihan-ad-dawr-ath-thani | اِمْتِحَانُ الدَّوْرِ الثَّانِي | session de rattrapage | n | B2 | imtiḥān ad-dawr ath-thānī | - | رَسَبَ فِي الصَّيْفِ فَأَدَّى امْتِحَانَ الدَّوْرِ الثَّانِي. | Il a échoué en été et a passé la session de rattrapage.
 ar:ecole:khutta-ad-dars | خُطَّةُ الدَّرْسِ | fiche de préparation (plan de cours) | n | B2 | khuṭṭa ad-dars | خُطَطُ الدَّرْسِ | كَتَبَ الْمُعَلِّمُ خُطَّةَ الدَّرْسِ قَبْلَ الْحِصَّةِ. | Le professeur a rédigé sa fiche de préparation avant le cours.
 ar:ecole:talib-jamii | طَالِبٌ جَامِعِيٌّ | étudiant de licence, étudiant universitaire | n | B2 | ṭālib jāmiʿī | طُلَّابٌ جَامِعِيُّونَ | هُوَ طَالِبٌ جَامِعِيٌّ فِي سَنَتِهِ الثَّانِيَةِ. | Il est étudiant à l'université, en deuxième année.
 ar:ecole:talim-manzili | تَعْلِيمٌ مَنْزِلِيٌّ | instruction à la maison | n | B2 | taʿlīm manzilī | - | اِخْتَارَتِ الْأُسْرَةُ التَّعْلِيمَ الْمَنْزِلِيَّ. | La famille a choisi l'instruction à la maison.
@@ -255,7 +255,7 @@ ar:ecole:ajra-al-hisab | أَجْرَى الْحِسَابَ | faire le calcul |
 ar:ecole:qard-dirasi | قَرْضٌ دِرَاسِيٌّ | prêt étudiant | n | B2 | qarḍ dirāsī | قُرُوضٌ دِرَاسِيَّةٌ | حَصَلَ الطَّالِبُ عَلَى قَرْضٍ دِرَاسِيٍّ لِيَدْفَعَ رُسُومَ الْجَامِعَةِ. | L'étudiant a obtenu un prêt étudiant pour payer ses frais d'université.
 ar:ecole:laib-al-adwar | لَعِبُ الْأَدْوَارِ | jeu de rôle | n | B2 | laʿib al-adwār | - | تَدَرَّبَ الطُّلَّابُ عَلَى الْمُحَادَثَةِ بِلَعِبِ الْأَدْوَارِ. | Les élèves se sont entraînés à la conversation par le jeu de rôle.
 ar:ecole:mutasarrib-mina-ad-dirasa | مُتَسَرِّبٌ مِنَ الدِّرَاسَةِ | décrocheur | n | B2 | mutasarrib mina ad-dirāsa | مُتَسَرِّبُونَ مِنَ الدِّرَاسَةِ | يَحْتَاجُ الْمُتَسَرِّبُونَ مِنَ الدِّرَاسَةِ إِلَى مُسَاعَدَةٍ. | Les décrocheurs ont besoin d'aide.
-ar:ecole:sanat-istiraha | سَنَةُ اِسْتِرَاحَةٍ | année sabbatique | n | B2 | sanat istirāḥa | - | أَخَذَ الطَّالِبُ سَنَةَ اِسْتِرَاحَةٍ قَبْلَ الْجَامِعَةِ. | L'étudiant a pris une année sabbatique avant l'université.
+ar:ecole:sanat-istiraha | سَنَةُ اسْتِرَاحَةٍ | année sabbatique | n | B2 | sanat istirāḥa | - | أَخَذَ الطَّالِبُ سَنَةَ اسْتِرَاحَةٍ قَبْلَ الْجَامِعَةِ. | L'étudiant a pris une année sabbatique avant l'université.
 ar:ecole:hafl-nihayat-ad-dirasa | حَفْلُ نِهَايَةِ الدِّرَاسَةِ | bal de fin d'année | n | B2 | ḥafl nihāyat ad-dirāsa | - | حَضَرَ الطُّلَّابُ حَفْلَ نِهَايَةِ الدِّرَاسَةِ بِأَجْمَلِ ثِيَابِهِمْ. | Les élèves ont assisté au bal de fin d'année dans leurs plus beaux habits.
 ar:ecole:mulzama | مُلْزَمَةٌ | polycopié, document distribué | n | B2 | mulzama | مُلْزَمَاتٌ | وَزَّعَ الْأُسْتَاذُ مُلْزَمَةً عَلَى الطُّلَّابِ. | Le professeur a distribué un polycopié aux étudiants.
 ar:ecole:lawh-qallab | لَوْحٌ قَلَّابٌ | tableau à feuilles | expr | B2 | lawḥ qallāb | - | كَتَبَ الْمُدَرِّبُ الْأَفْكَارَ عَلَى لَوْحٍ قَلَّابٍ. | Le formateur a écrit les idées sur un tableau à feuilles.
@@ -271,7 +271,7 @@ ar:ecole:dukturah | دُكْتُورَاهٌ | doctorat | n | C1 | duktūrāh | 
 ar:ecole:talqin | تَلْقِينٌ | apprentissage par cœur imposé, inculcation ; endoctrinement | n | C1 | talqīn | - | يَعْتَمِدُ هٰذَا التَّعْلِيمُ عَلَى التَّلْقِينِ. | Cet enseignement repose sur l'apprentissage par cœur.
 ar:ecole:mahw-al-ummiyya | مَحْوُ الْأُمِّيَّةِ | alphabétisation | n | C1 | maḥw al-ummiyya | - | تَدْعَمُ الدَّوْلَةُ بَرَامِجَ مَحْوِ الْأُمِّيَّةِ. | L'État soutient les programmes d'alphabétisation.
 ar:ecole:ummiyya | أُمِّيَّةٌ | analphabétisme, illettrisme | n | C1 | ummiyya | - | تَنْتَشِرُ الْأُمِّيَّةُ فِي بَعْضِ الْقُرَى. | L'analphabétisme est répandu dans certains villages.
-ar:ecole:khirrij | خِرِّيجٌ | diplômé, ancien élève | n | C1 | khirrīj | خِرِّيجُونَ | الْتَقَى الْخِرِّيجُونَ فِي الْجَامِعَةِ. | Les anciens élèves se sont retrouvés à l'université.
+ar:ecole:khirrij | خِرِّيجٌ | diplômé, ancien élève | n | C1 | khirrīj | خِرِّيجُونَ | اِلْتَقَى الْخِرِّيجُونَ فِي الْجَامِعَةِ. | Les anciens élèves se sont retrouvés à l'université.
 ar:ecole:mushrif-ad-dakhiliyya | مُشْرِفُ الدَّاخِلِيَّةِ | surveillant d'internat | n | C1 | mushrif ad-dākhiliyya | - | يُرَاقِبُ مُشْرِفُ الدَّاخِلِيَّةِ الطُّلَّابَ لَيْلًا. | Le surveillant d'internat surveille les élèves la nuit.
 ar:ecole:tadibi | تَأْدِيبِيٌّ | disciplinaire | adj | C1 | taʾdībī | تَأْدِيبِيَّةٌ | عُقِدَ مَجْلِسٌ تَأْدِيبِيٌّ لِلطَّالِبِ. | Un conseil de discipline a été réuni pour l'étudiant.
 ar:ecole:tamhidi | تَمْهِيدِيٌّ | d'introduction, préparatoire | adj | C1 | tamhīdī | تَمْهِيدِيَّةٌ | اِلْتَحَقَ بِدَوْرَةٍ تَمْهِيدِيَّةٍ. | Il s'est inscrit à un cours d'introduction.

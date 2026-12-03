@@ -28,7 +28,8 @@ lignes.forEach((brut, i) => {
   if (champs.length !== 3) return void problemes.push(`${ou} : 3 champs attendus (id | champ | valeur), ${champs.length} trouvés`);
   const [id, quoi, valeur] = champs;
   n++;
-  if (!ids.has(id)) problemes.push(`${ou} : fiche inconnue « ${id} »`);
+  // Une fiche déjà retirée n'est plus dans le vocabulaire rangé ; construire.mts vérifie qu'elle existait.
+  if (!ids.has(id) && quoi !== "retirer") problemes.push(`${ou} : fiche inconnue « ${id} »`);
   if (!CHAMPS.has(quoi)) problemes.push(`${ou} : champ inconnu « ${quoi} »`);
   if (!valeur && quoi !== "formes") problemes.push(`${ou} : valeur vide`);
   if (quoi === "nature" && !NATURES.has(valeur)) problemes.push(`${ou} : nature inconnue « ${valeur} »`);

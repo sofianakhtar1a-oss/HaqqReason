@@ -81,8 +81,8 @@ ar:frequence:layl | لَيْلًا | de nuit | adv | A2 | layl | - | تَظْه�
 ar:frequence:yawmiyy-quotidiennement | يَوْمِيًّا | quotidiennement | adv | A2 | yawmī | - | أَقْرَأُ الْقُرْآنَ يَوْمِيًّا. | Je lis le Coran quotidiennement.
 ar:frequence:sanawiyy | سَنَوِيًّا | annuellement | adv | A2 | sanawī | - | تُقَامُ الْمُسَابَقَةُ سَنَوِيًّا فِي الْمَدِينَةِ. | Le concours a lieu chaque année dans la ville.
 ar:frequence:shahriyy | شَهْرِيًّا | mensuellement | adv | A2 | shahrī | - | يَقْبِضُ الْعَامِلُ أَجْرَهُ شَهْرِيًّا. | L'ouvrier touche son salaire mensuellement.
-ar:frequence:intizar | اِنْتِظَارٌ | attente | n | A2 | intiẓār | - | طَالَ اِنْتِظَارُنَا أَمَامَ الْبَابِ. | Notre attente devant la porte s'est prolongée.
-ar:frequence:intiha | اِنْتِهَاءٌ | fin, achèvement | n | A2 | intihāʾ | - | بَعْدَ اِنْتِهَاءِ الدَّرْسِ خَرَجْنَا إِلَى السَّاحَةِ. | Après la fin du cours, nous sommes sortis dans la cour.
+ar:frequence:intizar | اِنْتِظَارٌ | attente | n | A2 | intiẓār | - | طَالَ انْتِظَارُنَا أَمَامَ الْبَابِ. | Notre attente devant la porte s'est prolongée.
+ar:frequence:intiha | اِنْتِهَاءٌ | fin, achèvement | n | A2 | intihāʾ | - | بَعْدَ انْتِهَاءِ الدَّرْسِ خَرَجْنَا إِلَى السَّاحَةِ. | Après la fin du cours, nous sommes sortis dans la cour.
 ar:frequence:istimrar | اِسْتِمْرَارٌ | continuité | n | A2 | istimrār | - | نَجَاحُ الْعَمَلِ يَحْتَاجُ إِلَى الِاسْتِمْرَارِ. | La réussite du travail demande de la continuité.
 ar:frequence:takhir | تَأْخِيرٌ | retard | n | A2 | taʾkhīr | - | نَعْتَذِرُ عَنِ التَّأْخِيرِ فِي الرَّدِّ. | Nous nous excusons du retard dans la réponse.
 ar:temps:muharram | مُحَرَّمٌ | Muharram (1er mois hégirien) | n | A2 | muḥarram | - | مُحَرَّمٌ أَوَّلُ شُهُورِ السَّنَةِ الْهِجْرِيَّةِ. | Muharram est le premier mois de l'année hégirienne.
@@ -111,7 +111,7 @@ ar:temps:fi-ayyi-waqt | فِي أَيِّ وَقْتٍ | à tout moment, n'impor
 ar:temps:bada-daqiqa | بَعْدَ دَقِيقَةٍ | dans une minute | expr | A2 | baʿda daqīqa | - | سَأَصِلُ بَعْدَ دَقِيقَةٍ. | J'arrive dans une minute.
 ar:temps:bada-lahza | بَعْدَ لَحْظَةٍ | dans un instant | expr | A2 | baʿda laḥẓa | - | سَأَعُودُ إِلَيْكَ بَعْدَ لَحْظَةٍ. | Je reviens vers toi dans un instant.
 ar:temps:qabla-ayyam | قَبْلَ أَيَّامٍ | l'autre jour, il y a quelques jours | expr | A2 | qabla ayyām | - | رَأَيْتُهُ قَبْلَ أَيَّامٍ فِي السُّوقِ. | Je l'ai vu l'autre jour au marché.
-ar:temps:arafa-al-waqt | عَرَفَ الْوَقْتَ | lire l'heure, savoir l'heure | expr | A2 | ʿarafa al-waqt | - | يَعْرِفُ اِبْنِي الْوَقْتَ مِنَ السَّاعَةِ. | Mon fils sait lire l'heure sur l'horloge.
+ar:temps:arafa-al-waqt | عَرَفَ الْوَقْتَ | lire l'heure, savoir l'heure | expr | A2 | ʿarafa al-waqt | - | يَعْرِفُ ابْنِي الْوَقْتَ مِنَ السَّاعَةِ. | Mon fils sait lire l'heure sur l'horloge.
 ar:temps:fi-ayyam-al-usbu | فِي أَيَّامِ الْأُسْبُوعِ | en semaine | expr | A2 | fī ayyām al-usbūʿ | - | أَعْمَلُ فِي أَيَّامِ الْأُسْبُوعِ فَقَطْ. | Je travaille seulement en semaine.
 ar:frequence:tala | طَالَ | durer, s'allonger | v | B1 | ṭāla | يَطُولُ · طُولٌ | طَالَ اللَّيْلُ فِي الشِّتَاءِ. | La nuit s'est allongée en hiver.
 ar:frequence:mawsim | مَوْسِمٌ | saison, période | n | B1 | mawsim | مَوَاسِمُ | مَوْسِمُ الْحَصَادِ قَرِيبٌ. | La saison des moissons est proche.
@@ -173,7 +173,7 @@ ar:temps:alfiyya | أَلْفِيَّةٌ | millénaire | n | C1 | alfiyya | أ�
 ar:temps:buzugh-al-fajr | بُزُوغُ الْفَجْرِ | point du jour | n | C1 | buzūgh al-fajr | - | نَهَضْنَا عِنْدَ بُزُوغِ الْفَجْرِ. | Nous nous sommes levés au point du jour.
 ar:temps:muntasaf-as-sayf | مُنْتَصَفُ الصَّيْفِ | plein été | n | C1 | muntaṣaf aṣ-ṣayf | - | تَبْلُغُ الْحَرَارَةُ ذُرْوَتَهَا فِي مُنْتَصَفِ الصَّيْفِ. | La chaleur atteint son maximum en plein été.
 ar:temps:lahza-hasima | لَحْظَةٌ حَاسِمَةٌ | moment critique, instant décisif | n | C1 | laḥẓa ḥāsima | لَحَظَاتٌ حَاسِمَةٌ | جَاءَتِ اللَّحْظَةُ الْحَاسِمَةُ فِي الْمُبَارَاةِ. | Le moment décisif est arrivé dans le match.
-ar:temps:inqida | اِنْقِضَاءٌ | expiration, écoulement | n | C1 | inqiḍāʾ | - | اِنْتَظَرْنَا اِنْقِضَاءَ الْمُهْلَةِ. | Nous avons attendu l'expiration du délai.
+ar:temps:inqida | اِنْقِضَاءٌ | expiration, écoulement | n | C1 | inqiḍāʾ | - | اِنْتَظَرْنَا انْقِضَاءَ الْمُهْلَةِ. | Nous avons attendu l'expiration du délai.
 ar:temps:mizwala | مِزْوَلَةٌ | cadran solaire | n | C1 | mizwala | مَزَاوِلُ | تُبَيِّنُ الْمِزْوَلَةُ الْوَقْتَ بِظِلِّ الشَّمْسِ. | Le cadran solaire indique l'heure par l'ombre du soleil.
 ar:temps:hulul-al-layl | حُلُولُ اللَّيْلِ | tombée de la nuit | n | C1 | ḥulūl al-layl | - | عُدْنَا إِلَى الْبَيْتِ قَبْلَ حُلُولِ اللَّيْلِ. | Nous sommes rentrés avant la tombée de la nuit.
 ar:temps:adh-dhikra-al-miawiyya-ath-thaniya | الذِّكْرَى الْمِئَوِيَّةُ الثَّانِيَةُ | bicentenaire | n | C2 | adh-dhikrā al-miʾawiyya ath-thāniya | - | اِحْتَفَلَتِ الْبِلَادُ بِالذِّكْرَى الْمِئَوِيَّةِ الثَّانِيَةِ لِلِاسْتِقْلَالِ. | Le pays a fêté le bicentenaire de l'indépendance.

@@ -263,11 +263,17 @@ function motUsuel(mot: string, debut: boolean): string {
   // Écrit sans voyelle au début (اسْتَمَعَ, الْتَفَتَ), il reçoit la sienne : « i », ou « u » si la troisième
   // lettre porte une damma (اُكْتُبْ) ; sans quoi une voix lirait الْتَفَتَ comme l'article (« al-tafata »).
   // L'article reste tel quel : son lām est sans voyelle devant une lettre lunaire, la solaire suivante est chaddée.
-  const voyelleDeLiaison = () => (g[2]?.m.includes("\u064F") ? "\u064F" : "\u0650");
+  // Les noms اِسْمٌ, اِبْنٌ, اِمْرَأَةٌ (اِمْرُؤٌ), اِثْنَانِ prennent toujours « i » : la damma de اسْمُكَ est celle du cas.
+  const nomEnI = /^[اٱ](?:سم|بن|مر|ثن)/.test(g.map((x) => x.l).join(""));
+  const voyelleDeLiaison = () => (g[2]?.m.includes("\u064F") && !nomEnI ? "\u064F" : "\u0650");
   const troisieme = g[2];
   const article = g[1]?.l === "ل" && (g[1].m === "" || g[1].m === SOUKOUN) && !(g[1].m === SOUKOUN && troisieme !== undefined && "تثدذرزسشصضطظلن".includes(troisieme.l) && !troisieme.m.includes(CHADDA));
+  // Les proclitiques (وَ فَ بِ لِ كَ) devant l'alif : il est dans le mot, donc muet, même écrit avec sa voyelle (بِاِرْتِيَاحٍ).
+  let proclitiques = 0;
+  while (proclitiques < 2 && "وفبلك".includes(g[proclitiques]?.l ?? "-") && VOYELLE_BREVE.test(g[proclitiques].m) && !g[proclitiques].m.includes(CHADDA)) proclitiques++;
   g = g.map((x, i) => {
     if (i > 0 && x.l === "\u0671") return { l: "ا", m: "" };
+    if (i > 0 && i === proclitiques && x.l === "ا" && VOYELLE_BREVE.test(x.m) && !x.m.includes(CHADDA) && (g[i + 1]?.m.includes(SOUKOUN) || g[i + 1]?.m.includes(CHADDA) || (g[i + 1]?.l === "ل" && !g[i + 1].m))) return { l: "ا", m: "" };
     if (i !== 0 || (x.l !== "\u0671" && x.l !== "ا")) return x;
     if (!debut) return VOYELLE_BREVE.test(x.m) && !x.m.includes(CHADDA) ? { l: "ا", m: "" } : { l: "ا", m: x.m };
     if (x.m || article || !g[1] || !g[1].m.includes(SOUKOUN)) return { l: "ا", m: x.m };
@@ -327,6 +333,11 @@ function lireSelon(texte: string, facon: FaconDeLire): string {
     if (attendu || /[.؟!؛:?]["»)]*$/.test(m)) derniers.add(i);
     attendu = false;
   }
+  // Le mot suivant commence par un alif de liaison, muet ici (\u0627\u0633\u0652\u0645\u064F\u0647\u064F, \u0627\u0644\u0652\u0628\u064E\u064A\u0652\u062A\u0650) : il faut encha\u00EEner.
+  const liaisonApres = (i: number) => {
+    const g = enGrappes(morceaux[i + 2] ?? "");
+    return g[0]?.l === "\u0627" && !g[0].m && !!g[1] && (g[1].l === "\u0644" || g[1].m.includes(SOUKOUN) || g[1].m.includes(CHADDA));
+  };
   return morceaux
     .map((m, i) => {
       if (!estMot(m)) return m;
@@ -335,7 +346,10 @@ function lireSelon(texte: string, facon: FaconDeLire): string {
       const seule = lettreSeule(coeur);
       if (seule) return seule + ponct;
       if (facon === "pause") return motPause(coeur, true) + ponct;
-      return (facon === "phrase" && derniers.has(i) ? motPause(coeur) : motComplet(coeur)) + ponct;
+      if (facon === "phrase" && derniers.has(i)) return motPause(coeur) + ponct;
+      const lu = motComplet(coeur);
+      // Le n\u016Bn du tanw\u012Bn prend une kasra devant l'alif de liaison : \u0637\u064E\u0628\u064E\u0642\u064E\u0629\u064C \u0627\u062C\u0652\u062A\u0650\u0645\u064E\u0627\u0639\u0650\u064A\u064E\u0651\u0629\u064C \u00AB \u1E6Dabaqatuni jtim\u0101\u02BFiyya \u00BB.
+      return (!ponct && /[\u064B-\u064D]/.test(coeur) && liaisonApres(i) ? lu.replace(/\u0646\u0652$/, "\u0646\u0650") : lu) + ponct;
     })
     .join("");
 }

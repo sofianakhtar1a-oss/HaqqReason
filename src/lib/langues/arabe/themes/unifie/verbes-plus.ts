@@ -11,7 +11,7 @@ ar:frequence:asbaha | أَصْبَحَ | devenir, se retrouver au matin | v | A1
 ar:frequence:alana | أَعْلَنَ | annoncer, déclarer | v | A1 | aʿlana | يُعْلِنُ · إِعْلَانٌ | أَعْلَنَتِ الْمَدْرَسَةُ مَوْعِدَ الرِّحْلَةِ. | L'école a annoncé la date du voyage.
 ar:frequence:akkada | أَكَّدَ | confirmer, affirmer | v | A1 | akkada | يُؤَكِّدُ · تَأْكِيدٌ | أَكَّدَ الطَّبِيبُ أَنَّ الْمَرِيضَ بِخَيْرٍ. | Le médecin a confirmé que le malade va bien.
 ar:frequence:adafa | أَضَافَ | ajouter | v | A1 | aḍāfa | يُضِيفُ · إِضَافَةٌ | أَضَافَتْ أُمِّي مِلْحًا إِلَى الطَّعَامِ. | Ma mère a ajouté du sel à la nourriture.
-ar:frequence:samma | سَمَّى | nommer, appeler | v | A1 | sammā | يُسَمِّي · تَسْمِيَةٌ | سَمَّى الرَّجُلُ اِبْنَهُ عُمَرَ. | L'homme a appelé son fils Omar.
+ar:frequence:samma | سَمَّى | nommer, appeler | v | A1 | sammā | يُسَمِّي · تَسْمِيَةٌ | سَمَّى الرَّجُلُ ابْنَهُ عُمَرَ. | L'homme a appelé son fils Omar.
 ar:frequence:intaha | اِنْتَهَى | finir, se terminer | v | A1 | intahā | يَنْتَهِي · اِنْتِهَاءٌ | اِنْتَهَى الْحَفْلُ مُتَأَخِّرًا. | La fête s'est terminée tard.
 ar:frequence:istamarra | اِسْتَمَرَّ | continuer, durer | v | A1 | istamarra | يَسْتَمِرُّ · اِسْتِمْرَارٌ | اِسْتَمَرَّ الْمَطَرُ ثَلَاثَةَ أَيَّامٍ. | La pluie a duré trois jours.
 ar:frequence:tahaddatha | تَحَدَّثَ | parler, s'entretenir | v | A1 | taḥaddatha | يَتَحَدَّثُ · تَحَدُّثٌ | تَحَدَّثَ الْمُعَلِّمُ عَنِ الصِّدْقِ. | L'enseignant a parlé de la sincérité.
@@ -170,7 +170,7 @@ ar:frequence:wassa | وَصَّى | recommander, léguer | v | A2 | waṣṣā |
 ar:frequence:wakkala | وَكَّلَ | mandater | v | A2 | wakkala | يُوَكِّلُ · تَوْكِيلٌ | وَكَّلَ الرَّجُلُ مُحَامِيًا لِيَدْفَعَ عَنْهُ فِي الْقَضِيَّةِ. | L'homme a mandaté un avocat pour le défendre dans l'affaire.
 ar:frequence:athara | آثَرَ | préférer | v | A2 | āthara | يُؤْثِرُ · إِيثَارٌ | آثَرَ الطَّالِبُ الْهُدُوءَ عَلَى اللَّعِبِ. | L'élève a préféré le calme au jeu.
 ar:frequence:ablagha | أَبْلَغَ | informer, faire parvenir | v | A2 | ablagha | يُبْلِغُ · إِبْلَاغٌ | أَبْلَغَ الرَّجُلُ الشُّرْطَةَ بِالسَّرِقَةِ. | L'homme a signalé le vol à la police.
-ar:frequence:abrama | أَبْرَمَ | conclure (un accord) | v | A2 | abrama | يُبْرِمُ · إِبْرَامٌ | أَبْرَمَتِ الدَّوْلَتَانِ اِتِّفَاقًا جَدِيدًا. | Les deux États ont conclu un nouvel accord.
+ar:frequence:abrama | أَبْرَمَ | conclure (un accord) | v | A2 | abrama | يُبْرِمُ · إِبْرَامٌ | أَبْرَمَتِ الدَّوْلَتَانِ اتِّفَاقًا جَدِيدًا. | Les deux États ont conclu un nouvel accord.
 ar:frequence:ajjala | أَجَّلَ | reporter | v | A2 | ajjala | يُؤَجِّلُ · تَأْجِيلٌ | أَجَّلَتِ الْمَدْرَسَةُ الْعَرْضَ إِلَى الْأُسْبُوعِ الْقَادِمِ. | L'école a reporté le spectacle à la semaine prochaine.
 ar:frequence:ahraja | أَحْرَجَ | embarrasser | v | A2 | aḥraja | يُحْرِجُ · إِحْرَاجٌ | أَحْرَجَنِي السُّؤَالُ أَمَامَ الْجَمِيعِ. | La question m'a embarrassé devant tout le monde.
 ar:frequence:ashfaqa | أَشْفَقَ | avoir pitié, craindre | v | A2 | ashfaqa | يُشْفِقُ · إِشْفَاقٌ | أَشْفَقَتِ الْأُمُّ عَلَى وَلَدِهَا الْمَرِيضِ. | La mère a eu pitié de son fils malade.
@@ -210,7 +210,7 @@ ar:frequence:tasabbaba | تَسَبَّبَ | causer, provoquer | v | A2 | tasab
 ar:frequence:saytara-dominer | سَيْطَرَ | dominer, contrôler | v | A2 | sayṭara | يُسَيْطِرُ · سَيْطَرَةٌ | سَيْطَرَ الْجَيْشُ عَلَى الْمَدِينَةِ. | L'armée a pris le contrôle de la ville.
 ar:frequence:marasa | مَارَسَ | pratiquer, exercer | v | A2 | mārasa | يُمَارِسُ · مُمَارَسَةٌ | يُمَارِسُ أَخِي الرِّيَاضَةَ كُلَّ يَوْمٍ. | Mon frère pratique le sport tous les jours.
 ar:verbes-plus:lawwaha | لَوَّحَ | faire signe de la main, agiter | v | A2 | lawwaḥa | يُلَوِّحُ · تَلْوِيحٌ | لَوَّحَ الْوَلَدُ بِيَدِهِ لِأُمِّهِ. | Le garçon a fait un signe de la main à sa mère.
-ar:verbes-plus:anaqa | عَانَقَ | étreindre, serrer dans ses bras | v | A2 | ʿānaqa | يُعَانِقُ · مُعَانَقَةٌ | عَانَقَ الْأَبُ اِبْنَهُ بَعْدَ غِيَابٍ طَوِيلٍ. | Le père a serré son fils dans ses bras après une longue absence.
+ar:verbes-plus:anaqa | عَانَقَ | étreindre, serrer dans ses bras | v | A2 | ʿānaqa | يُعَانِقُ · مُعَانَقَةٌ | عَانَقَ الْأَبُ ابْنَهُ بَعْدَ غِيَابٍ طَوِيلٍ. | Le père a serré son fils dans ses bras après une longue absence.
 ar:verbes-plus:insajama | اِنْسَجَمَ | s'accorder, s'entendre harmonieusement | v | A2 | insajama | يَنْسَجِمُ · اِنْسِجَامٌ | اِنْسَجَمَ الْجِيرَانُ مَعَ بَعْضِهِمْ. | Les voisins se sont bien entendus entre eux.
 ar:verbes-plus:ikhtabaa | اِخْتَبَأَ | se cacher | v | A2 | ikhtabaʾa | يَخْتَبِئُ · اِخْتِبَاءٌ | اِخْتَبَأَ الطِّفْلُ خَلْفَ الْبَابِ. | L'enfant s'est caché derrière la porte.
 ar:verbes-plus:tazayyana | تَزَيَّنَ | se parer, se maquiller | v | A2 | tazayyana | يَتَزَيَّنُ · تَزَيُّنٌ | تَزَيَّنَتِ الْعَرُوسُ قَبْلَ الْحَفْلَةِ. | La mariée s'est maquillée avant la fête.
@@ -324,7 +324,7 @@ ar:frequence:qataa-boycotter | قَاطَعَ | boycotter, interrompre | v | B1 
 ar:frequence:qattaa | قَطَّعَ | découper, mettre en morceaux | v | B1 | qaṭṭaʿa | يُقَطِّعُ · تَقْطِيعٌ | قَطَّعَتِ الْأُمُّ اللَّحْمَ قِطَعًا صَغِيرَةً. | La mère a découpé la viande en petits morceaux.
 ar:frequence:qallada | قَلَّدَ | imiter | v | B1 | qallada | يُقَلِّدُ · تَقْلِيدٌ | قَلَّدَ الطِّفْلُ صَوْتَ أَبِيهِ. | L'enfant a imité la voix de son père.
 ar:frequence:kallama | كَلَّمَ | parler à | v | B1 | kallama | يُكَلِّمُ · تَكْلِيمٌ | كَلَّمَ الْمُدِيرُ الْمُوَظَّفَ بِهُدُوءٍ. | Le directeur a parlé à l'employé avec calme.
-ar:frequence:laaba | لَاعَبَ | jouer avec | v | B1 | lāʿaba | يُلَاعِبُ · مُلَاعَبَةٌ | لَاعَبَ الْأَبُ اِبْنَهُ فِي الْحَدِيقَةِ. | Le père a joué avec son fils dans le jardin.
+ar:frequence:laaba | لَاعَبَ | jouer avec | v | B1 | lāʿaba | يُلَاعِبُ · مُلَاعَبَةٌ | لَاعَبَ الْأَبُ ابْنَهُ فِي الْحَدِيقَةِ. | Le père a joué avec son fils dans le jardin.
 ar:frequence:naqada-contredire | نَاقَضَ | contredire | v | B1 | nāqaḍa | يُنَاقِضُ · مُنَاقَضَةٌ | نَاقَضَ الرَّجُلُ نَفْسَهُ فِي كَلَامِهِ. | L'homme s'est contredit dans ses propos.
 ar:frequence:najja | نَجَّى | sauver | v | B1 | najjā | يُنَجِّي · تَنْجِيَةٌ | نَجَّى الْمُنْقِذُ الطِّفْلَ مِنَ الْغَرَقِ. | Le sauveteur a sauvé l'enfant de la noyade.
 ar:frequence:walla | وَلَّى | tourner le dos, nommer | v | B1 | wallā | يُوَلِّي · تَوْلِيَةٌ | وَلَّى الْعَدُوُّ هَارِبًا. | L'ennemi a tourné le dos en fuyant.
@@ -424,7 +424,7 @@ ar:verbes-plus:istathna | اِسْتَثْنَى | faire une exception, exclure 
 ar:verbes-plus:awha | أَوْحَى | suggérer, évoquer | v | B1 | awḥā | يُوحِي · إِيحَاءٌ | أَوْحَى إِلَيَّ الْمَنْظَرُ بِفِكْرَةٍ جَدِيدَةٍ. | Le paysage m'a suggéré une idée nouvelle.
 ar:verbes-plus:tanabbaha | تَنَبَّهَ | s'apercevoir, prendre conscience | v | B1 | tanabbaha | يَتَنَبَّهُ · تَنَبُّهٌ | تَنَبَّهْتُ إِلَى الْخَطَأِ بَعْدَ سَاعَةٍ. | Je me suis aperçu de l'erreur au bout d'une heure.
 ar:verbes-plus:laama | لَاءَمَ | assortir, adapter, convenir à | v | B1 | lāʾama | يُلَائِمُ · مُلَاءَمَةٌ | هٰذَا اللَّوْنُ يُلَائِمُ الْقَمِيصَ. | Cette couleur s'assortit à la chemise.
-ar:verbes-plus:samma-ala-ism | سَمَّى عَلَى اسْمِ | donner le nom de, nommer d'après | v | B1 | sammā ʿalā ism | يُسَمِّي · تَسْمِيَةٌ | سَمَّى الْأَبُ اِبْنَهُ عَلَى اسْمِ جَدِّهِ. | Le père a donné à son fils le nom de son grand-père.
+ar:verbes-plus:samma-ala-ism | سَمَّى عَلَى اسْمِ | donner le nom de, nommer d'après | v | B1 | sammā ʿalā ism | يُسَمِّي · تَسْمِيَةٌ | سَمَّى الْأَبُ ابْنَهُ عَلَى اسْمِ جَدِّهِ. | Le père a donné à son fils le nom de son grand-père.
 ar:verbes-plus:arraja-ala | عَرَّجَ عَلَى | passer voir, faire un détour chez | v | B1 | ʿarraja ʿalā | يُعَرِّجُ · تَعْرِيجٌ | عَرَّجْتُ عَلَى صَدِيقِي فِي طَرِيقِي إِلَى الْبَيْتِ. | Je suis passé voir mon ami en rentrant chez moi.
 ar:verbes-plus:hawala-at-takhmin | حَاوَلَ التَّخْمِينَ | essayer de deviner | expr | B1 | ḥāwala at-takhmīn | - | حَاوَلَ الطِّفْلُ التَّخْمِينَ دُونَ جَدْوَى. | L'enfant a essayé de deviner en vain.
 ar:verbes-plus:ujiba | أُعْجِبَ | admirer, être séduit par | v | B1 | uʿjiba | يُعْجَبُ · إِعْجَابٌ | أُعْجِبْتُ بِشَجَاعَةِ الْجُنُودِ. | J'ai admiré le courage des soldats.
@@ -480,7 +480,7 @@ ar:frequence:tafawwaqa | تَفَوَّقَ | exceller, surpasser | v | B2 | taf
 ar:frequence:taqabala | تَقَابَلَ | se rencontrer, se faire face | v | B2 | taqābala | يَتَقَابَلُ · تَقَابُلٌ | تَقَابَلَ الصَّدِيقَانِ فِي الْمَقْهَى. | Les deux amis se sont rencontrés au café.
 ar:frequence:tanaqada | تَنَاقَضَ | se contredire | v | B2 | tanāqaḍa | يَتَنَاقَضُ · تَنَاقُضٌ | تَنَاقَضَ كَلَامُهُ مَعَ أَفْعَالِهِ. | Ses paroles sont en contradiction avec ses actes.
 ar:frequence:dayyaqa | ضَيَّقَ | rétrécir, resserrer | v | B2 | ḍayyaqa | يُضَيِّقُ · تَضْيِيقٌ | ضَيَّقَ الْخَيَّاطُ الْقَمِيصَ. | Le tailleur a rétréci la chemise.
-ar:frequence:qabbala | قَبَّلَ | embrasser | v | B2 | qabbala | يُقَبِّلُ · تَقْبِيلٌ | قَبَّلَتِ الْأُمُّ اِبْنَهَا عَلَى جَبِينِهِ. | La mère a embrassé son fils sur le front.
+ar:frequence:qabbala | قَبَّلَ | embrasser | v | B2 | qabbala | يُقَبِّلُ · تَقْبِيلٌ | قَبَّلَتِ الْأُمُّ ابْنَهَا عَلَى جَبِينِهِ. | La mère a embrassé son fils sur le front.
 ar:frequence:kammala | كَمَّلَ | compléter | v | B2 | kammala | يُكَمِّلُ · تَكْمِيلٌ | كَمَّلَ الطَّالِبُ وَاجِبَهُ. | L'élève a complété son devoir.
 ar:frequence:yassara | يَسَّرَ | faciliter | v | B2 | yassara | يُيَسِّرُ · تَيْسِيرٌ | يَسَّرَ اللّٰهُ لَنَا الْأَمْرَ. | Dieu nous a facilité l'affaire.
 ar:frequence:sakhkhana | سَخَّنَ | chauffer | v | B2 | sakhkhana | يُسَخِّنُ · تَسْخِينٌ | سَخَّنَتِ الْأُمُّ الطَّعَامَ لِلْأَوْلَادِ. | La mère a chauffé le repas pour les enfants.
@@ -968,7 +968,7 @@ ar:verbes-plus:tahammasa | تَحَمَّسَ | s'enthousiasmer | v | C2 | taḥ
 ar:verbes-plus:lawwaha-bi | لَوَّحَ بِ | brandir, agiter en l'air | v | C2 | lawwaḥa bi | يُلَوِّحُ · تَلْوِيحٌ | لَوَّحَ الْجُنْدِيُّ بِسَيْفِهِ أَمَامَ الْجُمُوعِ. | Le soldat a brandi son épée devant les foules.
 ar:verbes-plus:ghashsha | غَشَّى | recouvrir, revêtir d'une couche | v | C2 | ghashshā | يُغَشِّي · تَغْشِيَةٌ | غَشَّى الْعَامِلُ الْجِدَارَ بِطَبَقَةٍ مِنَ الطِّلَاءِ. | L'ouvrier a recouvert le mur d'une couche de peinture.
 ar:verbes-plus:tajassada | تَجَسَّدَ | s'incarner, se concrétiser | v | C2 | tajassada | يَتَجَسَّدُ · تَجَسُّدٌ | تَجَسَّدَ حُلْمُهُ فِي مَشْرُوعٍ كَبِيرٍ. | Son rêve s'est concrétisé dans un grand projet.
-ar:verbes-plus:iftakhara-bi | اِفْتَخَرَ بِ | se glorifier de, s'enorgueillir de | v | C2 | iftakhara bi | يَفْتَخِرُ · اِفْتِخَارٌ | اِفْتَخَرَ الْأَبُ بِنَجَاحِ اِبْنِهِ. | Le père s'est enorgueilli de la réussite de son fils.
+ar:verbes-plus:iftakhara-bi | اِفْتَخَرَ بِ | se glorifier de, s'enorgueillir de | v | C2 | iftakhara bi | يَفْتَخِرُ · اِفْتِخَارٌ | اِفْتَخَرَ الْأَبُ بِنَجَاحِ ابْنِهِ. | Le père s'est enorgueilli de la réussite de son fils.
 ar:verbes-plus:taqafaza | تَقَافَزَ | gambader, sautiller | v | C2 | taqāfaza | يَتَقَافَزُ · تَقَافُزٌ | تَقَافَزَتِ الْخِرَافُ فِي الْمَرْجِ الْأَخْضَرِ. | Les moutons ont gambadé dans la prairie verte.
 ar:verbes-plus:talazama | تَلَازَمَ | être corrélé, aller de pair | v | C2 | talāzama | يَتَلَازَمُ · تَلَازُمٌ | يَتَلَازَمُ الْفَقْرُ وَالْجَهْلُ فِي بَعْضِ الْبِلَادِ. | La pauvreté et l'ignorance vont de pair dans certains pays.
 ar:verbes-plus:azala-al-ghumud-an | أَزَالَ الْغُمُوضَ عَنْ | dissiper le mystère de, démystifier | expr | C2 | azāla al-ghumūḍ ʿan | - | أَزَالَ الْكِتَابُ الْغُمُوضَ عَنْ تَارِيخِ الْمَدِينَةِ. | Le livre a dissipé le mystère qui entourait l'histoire de la ville.
@@ -1003,7 +1003,7 @@ ar:verbes-plus:badala | بَادَلَ | rendre la pareille, échanger (en retou
 ar:verbes-plus:kaddasa | كَدَّسَ | entasser, amasser | v | C2 | kaddasa | يُكَدِّسُ · تَكْدِيسٌ | كَدَّسَ الْبَخِيلُ الْمَالَ فِي صُنْدُوقٍ قَدِيمٍ. | L'avare a entassé l'argent dans un vieux coffre.
 ar:verbes-plus:tadakhala | تَدَاخَلَ | se chevaucher, s'imbriquer, empiéter | v | C2 | tadākhala | يَتَدَاخَلُ · تَدَاخُلٌ | تَدَاخَلَتِ الْمَوَاعِيدُ فَلَمْ أَسْتَطِعِ الْحُضُورَ. | Les rendez-vous se sont chevauchés et je n'ai pas pu venir.
 ar:verbes-plus:atala-at-tafkir-fi | أَطَالَ التَّفْكِيرَ فِي | réfléchir longuement à | expr | C2 | aṭāla at-tafkīr fī | - | أَطَالَ الْقَاضِي التَّفْكِيرَ فِي الْقَضِيَّةِ. | Le juge a longuement réfléchi à l'affaire.
-ar:verbes-plus:saraha | صَارَحَ | être franc avec, parler franchement à | v | C2 | ṣāraḥa | يُصَارِحُ · مُصَارَحَةٌ | صَارَحَ الْأَبُ اِبْنَهُ بِحَقِيقَةِ الْوَضْعِ. | Le père a été franc avec son fils sur la réalité de la situation.
+ar:verbes-plus:saraha | صَارَحَ | être franc avec, parler franchement à | v | C2 | ṣāraḥa | يُصَارِحُ · مُصَارَحَةٌ | صَارَحَ الْأَبُ ابْنَهُ بِحَقِيقَةِ الْوَضْعِ. | Le père a été franc avec son fils sur la réalité de la situation.
 ar:verbes-plus:asafa | أَسْعَفَ | dépanner, secourir | v | C2 | asʿafa | يُسْعِفُ · إِسْعَافٌ | أَسْعَفَنِي صَدِيقِي بِقَرْضٍ إِلَى آخِرِ الشَّهْرِ. | Mon ami m'a dépanné par un prêt jusqu'à la fin du mois.
 ar:verbes-plus:kabara | كَابَرَ | s'obstiner, nier l'évidence par entêtement | v | C2 | kābara | يُكَابِرُ · مُكَابَرَةٌ | كَابَرَ الْمُتَّهَمُ وَأَنْكَرَ كُلَّ شَيْءٍ. | L'accusé s'est obstiné et a tout nié.
 ar:verbes-plus:tazallafa-ila | تَزَلَّفَ إِلَى | flatter servilement | v | C2 | tazallafa ilā | يَتَزَلَّفُ · تَزَلُّفٌ | تَزَلَّفَ الْمُوَظَّفُ إِلَى مُدِيرِهِ بِالثَّنَاءِ. | L'employé a flatté servilement son directeur par des éloges.

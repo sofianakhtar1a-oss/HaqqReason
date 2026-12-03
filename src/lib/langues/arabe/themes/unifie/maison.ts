@@ -61,14 +61,14 @@ ar:maison:istahamma | اِسْتَحَمَّ | se laver, prendre un bain ou une 
 ar:maison:tamashshata | تَمَشَّطَ | se peigner | v | A2 | tamashshaṭa | يَتَمَشَّطُ · تَمَشُّطٌ | تَمَشَّطَتِ الْبِنْتُ أَمَامَ الْمِرْآةِ. | La fille s'est peignée devant le miroir.
 ar:maison:qaylula | قَيْلُولَةٌ | sieste | n | A2 | qaylūla | - | يَأْخُذُ جَدِّي قَيْلُولَةً بَعْدَ الظُّهْرِ. | Mon grand-père fait la sieste dans l'après-midi.
 ar:maison:munabbih | مُنَبِّهٌ | réveil | n | A2 | munabbih | مُنَبِّهَاتٌ | رَنَّ الْمُنَبِّهُ فِي السَّاعَةِ الْخَامِسَةِ. | Le réveil a sonné à cinq heures.
-ar:maison:istiraha | اِسْتِرَاحَةٌ | pause, moment de repos | n | A2 | istirāḥa | اِسْتِرَاحَاتٌ | نَأْخُذُ اِسْتِرَاحَةً قَصِيرَةً بَعْدَ الدَّرْسِ. | Nous faisons une courte pause après le cours.
+ar:maison:istiraha | اِسْتِرَاحَةٌ | pause, moment de repos | n | A2 | istirāḥa | اِسْتِرَاحَاتٌ | نَأْخُذُ اسْتِرَاحَةً قَصِيرَةً بَعْدَ الدَّرْسِ. | Nous faisons une courte pause après le cours.
 ar:maison:haya-yawmiyya | حَيَاةٌ يَوْمِيَّةٌ | vie quotidienne | n | A2 | ḥayā yawmiyya | - | تَتَغَيَّرُ الْحَيَاةُ الْيَوْمِيَّةُ فِي رَمَضَانَ. | La vie quotidienne change pendant le Ramadan.
 ar:maison:amal-manziliyya | أَعْمَالٌ مَنْزِلِيَّةٌ | tâches ménagères | n | A2 | aʿmāl manziliyya | - | تُسَاعِدُ الْبِنْتُ أُمَّهَا فِي الْأَعْمَالِ الْمَنْزِلِيَّةِ. | La fille aide sa mère dans les tâches ménagères.
 ar:maison:miknasa-kahrabaiyya | مِكْنَسَةٌ كَهْرَبَائِيَّةٌ | aspirateur | n | A2 | miknasa kahrabāʾiyya | - | نَظَّفَتِ الْأُمُّ السَّجَّادَةَ بِالْمِكْنَسَةِ الْكَهْرَبَائِيَّةِ. | La mère a nettoyé le tapis avec l'aspirateur.
 ar:maison:sharit-lasiq | شَرِيطٌ لَاصِقٌ | ruban adhésif | n | A2 | sharīṭ lāṣiq | - | أَغْلَقَ الْعَامِلُ الصُّنْدُوقَ بِالشَّرِيطِ اللَّاصِقِ. | L'ouvrier a fermé la caisse avec du ruban adhésif.
 ar:maison:ghurfa-at-taam | غُرْفَةُ الطَّعَامِ | salle à manger | n | A2 | ghurfa aṭ-ṭaʿām | غُرَفُ الطَّعَامِ | نَجْلِسُ فِي غُرْفَةِ الطَّعَامِ لِنَتَنَاوَلَ الْغَدَاءَ. | Nous nous asseyons dans la salle à manger pour prendre le déjeuner.
 ar:maison:ghurfa-al-julus | غُرْفَةُ الْجُلُوسِ | salon, pièce de séjour | n | A2 | ghurfa al-julūs | غُرَفُ الْجُلُوسِ | يَسْتَقْبِلُ أَبِي الضُّيُوفَ فِي غُرْفَةِ الْجُلُوسِ. | Mon père reçoit les invités dans le salon.
-ar:maison:hawd-istihmam | حَوْضُ اِسْتِحْمَامٍ | baignoire | n | A2 | ḥawḍ istiḥmām | أَحْوَاضُ اِسْتِحْمَامٍ | فِي الْحَمَّامِ حَوْضُ اِسْتِحْمَامٍ كَبِيرٌ. | Dans la salle de bain, il y a une grande baignoire.
+ar:maison:hawd-istihmam | حَوْضُ اسْتِحْمَامٍ | baignoire | n | A2 | ḥawḍ istiḥmām | أَحْوَاضُ اسْتِحْمَامٍ | فِي الْحَمَّامِ حَوْضُ اسْتِحْمَامٍ كَبِيرٌ. | Dans la salle de bain, il y a une grande baignoire.
 ar:maison:bab-raisi | بَابٌ رَئِيسِيٌّ | porte d'entrée, porte principale | n | A2 | bāb raʾīsī | أَبْوَابٌ رَئِيسِيَّةٌ | أَغْلَقَ الْحَارِسُ الْبَابَ الرَّئِيسِيَّ لَيْلًا. | Le gardien a fermé la porte principale pendant la nuit.
 ar:maison:bab-khalfi | بَابٌ خَلْفِيٌّ | porte de derrière ; hayon | n | A2 | bāb khalfī | أَبْوَابٌ خَلْفِيَّةٌ | خَرَجَ الْقِطُّ مِنَ الْبَابِ الْخَلْفِيِّ. | Le chat est sorti par la porte de derrière.
 ar:maison:durj | دُرْجٌ | tiroir | n | A2 | durj | أَدْرَاجٌ | وَضَعْتُ الْمَفَاتِيحَ فِي الدُّرْجِ. | J'ai mis les clés dans le tiroir.
@@ -145,7 +145,7 @@ ar:maison:jill-al-istihmam | جِلُّ الِاسْتِحْمَامِ | gel dou
 ar:maison:murattib-al-yadayn | مُرَطِّبُ الْيَدَيْنِ | crème pour les mains | n | A2 | muraṭṭib al-yadayn | - | أَضَعُ مُرَطِّبَ الْيَدَيْنِ فِي الشِّتَاءِ. | Je mets de la crème pour les mains en hiver.
 ar:maison:akhadha-qaylula | أَخَذَ قَيْلُولَةً | faire une sieste | expr | A2 | akhadha qaylūla | - | أَخَذَ جَدِّي قَيْلُولَةً بَعْدَ صَلَاةِ الظُّهْرِ. | Mon grand-père a fait une sieste après la prière de midi.
 ar:maison:kharaja-min-al-bayt | خَرَجَ مِنَ الْبَيْتِ | sortir de chez soi | expr | A2 | kharaja min al-bayt | - | خَرَجَ أَبِي مِنَ الْبَيْتِ بَاكِرًا. | Mon père est sorti de chez lui tôt.
-ar:maison:akhadha-istiraha | أَخَذَ اِسْتِرَاحَةً | faire une pause | expr | A2 | akhadha istirāḥa | - | أَخَذَ الْعُمَّالُ اِسْتِرَاحَةً قَصِيرَةً. | Les ouvriers ont fait une courte pause.
+ar:maison:akhadha-istiraha | أَخَذَ اسْتِرَاحَةً | faire une pause | expr | A2 | akhadha istirāḥa | - | أَخَذَ الْعُمَّالُ اسْتِرَاحَةً قَصِيرَةً. | Les ouvriers ont fait une courte pause.
 ar:maison:istahaba-al-awlad-min-al-madrasa | اِصْطَحَبَ الْأَوْلَادَ مِنَ الْمَدْرَسَةِ | aller chercher les enfants à l'école | expr | A2 | iṣṭaḥaba al-awlād min al-madrasa | - | اِصْطَحَبَتِ الْأُمُّ الْأَوْلَادَ مِنَ الْمَدْرَسَةِ ظُهْرًا. | La mère est allée chercher les enfants à l'école à midi.
 ar:maison:kanasa-bi-al-miknasa-al-kahrabaiyya | كَنَسَ بِالْمِكْنَسَةِ الْكَهْرَبَائِيَّةِ | passer l'aspirateur | expr | A2 | kanasa bi-al-miknasa al-kahrabāʾiyya | - | كَنَسَتْ أُخْتِي الْغُرْفَةَ بِالْمِكْنَسَةِ الْكَهْرَبَائِيَّةِ. | Ma sœur a passé l'aspirateur dans la pièce.
 ar:maison:fakka-al-qufl | فَكَّ الْقُفْلَ | déverrouiller | expr | A2 | fakka al-qufl | - | فَكَّ الرَّجُلُ الْقُفْلَ بِالْمِفْتَاحِ. | L'homme a déverrouillé le cadenas avec la clé.

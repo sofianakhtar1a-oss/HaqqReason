@@ -6,9 +6,9 @@ export const COURS: Record<string, Cours> = {
     regle:
       "À la forme VIII (اِفْتَعَلَ), le tâ du moule se place juste après la 1re radicale. Il change pour rester facile à prononcer. Après ص ض ط ظ (lettres lourdes), il devient ط : اِصْطَدَمَ (ص د م), اِضْطَرَّ (ض ر ر). Après ز د ذ (lettres sonores), il devient د : اِزْدَحَمَ (ز ح م), et pour ذ, les deux lettres voisines se fondent en un dāl doublé : اِدَّخَرَ (ذ خ ر). Si la 1re radicale est و ou ء, elle devient tâ et se fond dans le tâ du moule : اِتَّصَلَ (و ص ل), اِتَّخَذَ (أ خ ذ). Les autres lettres laissent le tâ intact : اِجْتَمَعَ. Cette règle ne change pas les voyelles : inaccompli en يَفْتَعِلُ, maṣdar en اِفْتِعَالٌ.",
     forme: [
-      { nom: "Après une lettre lourde : ص ض ط ظ", modele: "ص ض ط ظ + ت → ط", exemple: "[s:السَّائِقُ] [v:اِصْطَدَمَ] بِالْجِدَارِ." },
-      { nom: "Après une lettre sonore : ز د ذ", modele: "ز د ذ + ت → د", exemple: "[s:الشَّارِعُ] [v:اِزْدَحَمَ] بِالسَّيَّارَاتِ." },
-      { nom: "Racine commençant par و ou ء", modele: "و ou ء + ت → تّ", exemple: "[s:الطَّالِبُ] [v:اِتَّخَذَ] قَرَارًا." },
+      { nom: "Après une lettre lourde : ص ض ط ظ", modele: "ص ض ط ظ + ت → ط", exemple: "[s:السَّائِقُ] [v:اصْطَدَمَ] بِالْجِدَارِ." },
+      { nom: "Après une lettre sonore : ز د ذ", modele: "ز د ذ + ت → د", exemple: "[s:الشَّارِعُ] [v:ازْدَحَمَ] بِالسَّيَّارَاتِ." },
+      { nom: "Racine commençant par و ou ء", modele: "و ou ء + ت → تّ", exemple: "[s:الطَّالِبُ] [v:اتَّخَذَ] قَرَارًا." },
       { nom: "Inaccompli", modele: "يَفْتَعِلُ", exemple: "[s:الْأَبُ] [v:يَدَّخِرُ] مَالًا." },
       { nom: "Maṣdar", modele: "اِفْتِعَالٌ", exemple: "[n:اِتِّخَاذُ] الْقَرَارِ [j:صَعْبٌ]." },
     ],
@@ -88,9 +88,9 @@ export const COURS: Record<string, Cours> = {
       "Les règles des verbes faibles vues à la forme I valent aux formes dérivées. Un creux (أَقَامَ, اِخْتَارَ, اِسْتَقَامَ) garde un alif long et le raccourcit devant un soukoun : أَقَمْتُ, اِخْتَرْتُ, اِسْتَقَمْتُ, لَمْ يُقِمْ. Son maṣdar à la forme IV ou X perd l'alif et reçoit ة : إِقَامَةٌ, اِسْتِقَامَةٌ ; à la forme VIII, il garde l'alif : اِخْتِيَارٌ. Un défectueux (أَعْطَى, اِنْتَهَى, تَمَنَّى) finit par un alif maqṣūra ; le yâ reparaît devant ـتُ (أَعْطَيْتُ), s'efface devant ـُوا (أَعْطَوْا) et tombe à l'apocopé (لَمْ يُعْطِ). Un sourd (أَحَبَّ, اِحْتَلَّ) sépare ses deux lettres identiques devant ـتُ (أَحْبَبْتُ, اِحْتَلَلْتُ) et les garde fondues devant une voyelle (أَحَبَّ, لَمْ يُحِبَّ).",
     forme: [
       { nom: "IV creux", modele: "أَقَامَ يُقِيمُ إِقَامَةٌ", exemple: "[v:أَقَامَ] [s:الْأَبُ] فِي الْمَدِينَةِ سَنَةً." },
-      { nom: "VIII creux", modele: "اِخْتَارَ يَخْتَارُ اِخْتِيَارٌ", exemple: "[o:أَنَا] [r:اِخْتَرْ][t:تُ] هَذَا الْكِتَابَ." },
+      { nom: "VIII creux", modele: "اِخْتَارَ يَخْتَارُ اِخْتِيَارٌ", exemple: "[o:أَنَا] [r:اخْتَرْ][t:تُ] هَذَا الْكِتَابَ." },
       { nom: "X creux", modele: "اِسْتَقَامَ يَسْتَقِيمُ اِسْتِقَامَةٌ", exemple: "[v:اِسْتَقَامَ] [s:الرَّجُلُ] عَلَى الصِّدْقِ." },
-      { nom: "IV défectueux", modele: "أَعْطَى يُعْطِي إِعْطَاءٌ", exemple: "[v:أَعْطَى] [s:الْأَبُ] اِبْنَهُ كِتَابًا." },
+      { nom: "IV défectueux", modele: "أَعْطَى يُعْطِي إِعْطَاءٌ", exemple: "[v:أَعْطَى] [s:الْأَبُ] ابْنَهُ كِتَابًا." },
       { nom: "V défectueux", modele: "تَمَنَّى يَتَمَنَّى تَمَنٍّ", exemple: "[v:تَمَنَّى] [s:الطَّالِبُ] أَنْ [v:يَنْتَهِيَ] الدَّرْسُ." },
       { nom: "IV sourd", modele: "أَحَبَّ يُحِبُّ", exemple: "[o:أَنَا] [r:أَحْبَبْ][t:تُ] الْعِلْمَ." },
       { nom: "VIII sourd", modele: "اِحْتَلَّ يَحْتَلُّ اِحْتِلَالٌ", exemple: "[v:اِحْتَلَّ] [s:الْجَيْشُ] الْمَدِينَةَ." },
@@ -174,7 +174,7 @@ export const COURS: Record<string, Cours> = {
     usages: [
       { quand: "Donner", en: "[v:أَعْطَى] [s:الْمُعَلِّمُ] [c:الطَّالِبَ] [n:كِتَابًا].", fr: "Le professeur a donné un livre à l'étudiant." },
       { quand: "Accorder", en: "[v:مَنَحَ] [s:الْمُدِيرُ] [c:الطَّالِبَ] [n:جَائِزَةً].", fr: "Le directeur a accordé un prix à l'étudiant." },
-      { quand: "Nommer", en: "[v:سَمَّى] [s:الْأَبُ] [c:اِبْنَهُ] [n:مُحَمَّدًا].", fr: "Le père a appelé son fils Muhammad." },
+      { quand: "Nommer", en: "[v:سَمَّى] [s:الْأَبُ] [c:ابْنَهُ] [n:مُحَمَّدًا].", fr: "Le père a appelé son fils Muhammad." },
       { quand: "Habiller de", en: "[v:أَلْبَسَتِ] [s:الْأُمُّ] [c:الطِّفْلَ] [n:مِعْطَفًا].", fr: "La mère a fait porter un manteau à l'enfant." },
       { quand: "Enseigner", en: "[v:عَلَّمَ] [s:الْمُعَلِّمُ] [c:الطُّلَّابَ] [n:الْقِرَاءَةَ].", fr: "Le professeur a enseigné la lecture aux étudiants." },
     ],
@@ -182,7 +182,7 @@ export const COURS: Record<string, Cours> = {
       "Le français dit « donner un livre à l'enfant », avec « à » devant la personne. L'arabe n'a pas de préposition : les deux compléments se suivent à l'accusatif. Quand la personne est un pronom, il est collé au verbe, comme « il m'a donné ».",
     pieges: [
       { faux: "مَنَحَ الْمُدِيرُ [x:الطَّالِبُ] جَائِزَةً.", juste: "[v:مَنَحَ] [s:الْمُدِيرُ] [c:الطَّالِبَ] [n:جَائِزَةً].", pourquoi: "Le 1er complément est à l'accusatif." },
-      { faux: "سَمَّى الْأَبُ اِبْنَهُ [x:مُحَمَّدٌ].", juste: "[v:سَمَّى] [s:الْأَبُ] [c:اِبْنَهُ] [n:مُحَمَّدًا].", pourquoi: "Le nom donné est le 2e complément : accusatif." },
+      { faux: "سَمَّى الْأَبُ ابْنَهُ [x:مُحَمَّدٌ].", juste: "[v:سَمَّى] [s:الْأَبُ] [c:ابْنَهُ] [n:مُحَمَّدًا].", pourquoi: "Le nom donné est le 2e complément : accusatif." },
       { faux: "عَلَّمَ أَبِي [x:أَنَا] الصَّبْرَ.", juste: "[v:عَلَّمَ][c:نِي] [s:أَبِي] [n:الصَّبْرَ].", pourquoi: "Le pronom complément s'attache au verbe." },
     ],
     retenir: "Deux compléments directs, tous deux à l'accusatif : la personne d'abord, la chose ensuite (أَعْطَى الْوَلَدَ كِتَابًا).",
