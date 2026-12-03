@@ -28,7 +28,7 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
 /* ---------- Vocabulaire ---------- */
 {
   assert.equal(THEMES_AR.length, 42);
-  assert.ok(TOUTES_LES_ENTREES_AR.length >= 10000, `${TOUTES_LES_ENTREES_AR.length} mots`);
+  assert.ok(TOUTES_LES_ENTREES_AR.length >= 16900, `${TOUTES_LES_ENTREES_AR.length} mots`);
   // Une seule section : plus de liste à part, et chaque mot déjà là garde son identifiant (ses progrès).
   assert.equal(BANDES_AR.length, 0);
   const presents = new Set(TOUTES_LES_ENTREES_AR.map((e) => e.id));

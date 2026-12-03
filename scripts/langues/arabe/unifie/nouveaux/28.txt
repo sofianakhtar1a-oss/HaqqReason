@@ -1,0 +1,259 @@
+503 | expressions | لَا نَعِيشُ إِلَّا مَرَّةً وَاحِدَةً | on ne vit qu'une fois | expr | B2 | lā naʿīshu illā marratan wāḥida | - | لَا نَعِيشُ إِلَّا مَرَّةً وَاحِدَةً، فَلْنَفْرَحْ بِالْحَيَاةِ. | On ne vit qu'une fois, alors réjouissons-nous de la vie.
+507 | famille | جِيلُ الْأَلْفِيَّةِ | génération du millénaire, millennials | n | B2 | jīl al-alfiyya | - | يُحِبُّ جِيلُ الْأَلْفِيَّةِ الْهَوَاتِفَ الذَّكِيَّةَ. | La génération du millénaire aime les smartphones.
+508 | famille | جِيلُ طَفْرَةِ الْمَوَالِيدِ | génération du baby-boom, baby-boomers | n | B2 | jīl ṭafra al-mawālīd | - | تَقَاعَدَ كَثِيرٌ مِنْ جِيلِ طَفْرَةِ الْمَوَالِيدِ. | Beaucoup de baby-boomers ont pris leur retraite.
+509 | verbes-plus | تَسَلَّلَ مِنَ الْبَيْتِ | faire le mur, sortir de la maison en cachette | v | B2 | tasallala mina al-bayt | يَتَسَلَّلُ · تَسَلُّلٌ | تَسَلَّلَ الْوَلَدُ مِنَ الْبَيْتِ لَيْلًا. | Le garçon est sorti de la maison en cachette la nuit.
+358 | famille | اِنْتِقَالٌ إِلَى مَرْحَلَةِ الرُّشْدِ | passage à l'âge adulte | n | C1 | intiqāl ilā marḥala ar-rushd | - | يَأْتِي الِانْتِقَالُ إِلَى مَرْحَلَةِ الرُّشْدِ بَعْدَ الْمُرَاهَقَةِ. | Le passage à l'âge adulte vient après l'adolescence.
+368 | caractere | شَيْطَنَةٌ | espièglerie, malice d'enfant | n | C1 | shayṭana | شَيْطَنَاتٌ | ضَحِكْنَا مِنْ شَيْطَنَةِ الطِّفْلِ. | Nous avons ri de l'espièglerie de l'enfant.
+383 | caractere | نُضْجٌ | maturité | n | C1 | nuḍj | - | يَظْهَرُ نُضْجُ الشَّابِّ فِي كَلَامِهِ. | La maturité du jeune homme se voit dans ses paroles.
+402 | famille | بَزَغَتْ أَسْنَانُهُ | faire ses dents (bébé) | expr | C1 | bazaghat asnānuh | - | بَزَغَتْ أَسْنَانُ الطِّفْلِ الصَّغِيرِ. | Le petit enfant a fait ses dents.
+419 | famille | أَزْمَةُ الْهُوِيَّةِ | crise d'identité | n | C1 | azma al-huwiyya | - | يَمُرُّ الْمُرَاهِقُ بِأَزْمَةِ الْهُوِيَّةِ. | L'adolescent traverse une crise d'identité.
+421 | famille | طَفْرَةُ النُّمُوِّ | poussée de croissance | n | C1 | ṭafra an-numuww | - | طَالَ الْوَلَدُ فِي طَفْرَةِ النُّمُوِّ. | Le garçon a grandi pendant une poussée de croissance.
+422 | famille | بَلَغَ سِنَّ الرُّشْدِ | atteindre la majorité | expr | C1 | balagha sinna ar-rushd | - | بَلَغَ الْفَتَى سِنَّ الرُّشْدِ فِي الثَّامِنَةَ عَشْرَةَ. | Le jeune homme a atteint la majorité à dix-huit ans.
+428 | famille | اِسْتَقَلَّ عَنْ أُسْرَتِهِ | quitter le nid familial, devenir indépendant | v | C1 | istaqalla ʿan usratih | يَسْتَقِلُّ · اِسْتِقْلَالٌ | اِسْتَقَلَّ الشَّابُّ عَنْ أُسْرَتِهِ بَعْدَ الْعَمَلِ. | Le jeune homme a quitté le nid familial après avoir trouvé du travail.
+437 | arts | رِوَايَةُ التَّكَوُّنِ | roman d'apprentissage, récit initiatique | n | C1 | riwāya at-takawwun | - | قَرَأْنَا رِوَايَةَ التَّكَوُّنِ فِي الصَّفِّ. | Nous avons lu un roman d'apprentissage en classe.
+493 | arts | فِيلْمُ التَّكَوُّنِ | film initiatique | n | C1 | fīlm at-takawwun | - | شَاهَدْنَا فِيلْمَ التَّكَوُّنِ عَنْ فَتًى فِي الْقَرْيَةِ. | Nous avons vu un film initiatique sur un garçon du village.
+459 | emotions | عَدَمُ الثِّقَةِ بِالنَّفْسِ | manque d'assurance, insécurité | n | C1 | ʿadam ath-thiqa bin-nafs | - | يُعَانِي الطَّالِبُ مِنْ عَدَمِ الثِّقَةِ بِالنَّفْسِ. | L'étudiant souffre d'un manque d'assurance.
+460 | famille | جَمَاعَةُ الْأَقْرَانِ | groupe de pairs | n | C1 | jamāʿa al-aqrān | - | تُؤَثِّرُ جَمَاعَةُ الْأَقْرَانِ فِي سُلُوكِ الْمُرَاهِقِ. | Le groupe de pairs influence le comportement de l'adolescent.
+471 | ecole | مُتَغَيِّبٌ | absent, absentéiste (élève) | n | C1 | mutaghayyib | مُتَغَيِّبُونَ | عَاقَبَتِ الْمَدْرَسَةُ التِّلْمِيذَ الْمُتَغَيِّبَ. | L'école a puni l'élève absentéiste.
+472 | ecole | تَغَيُّبٌ مَدْرَسِيٌّ | absentéisme scolaire | n | C1 | taghayyub madrasī | - | يَزْدَادُ التَّغَيُّبُ الْمَدْرَسِيُّ فِي الشِّتَاءِ. | L'absentéisme scolaire augmente en hiver.
+487 | famille | وَالِدٌ مُفْرِطٌ فِي الْحِمَايَةِ | parent hélicoptère, parent surprotecteur | n | C1 | wālid mufriṭ fī al-ḥimāya | - | يَخَافُ الْوَالِدُ الْمُفْرِطُ فِي الْحِمَايَةِ عَلَى ابْنِهِ. | Le parent surprotecteur a peur pour son fils.
+495 | droit | حَدَثٌ جَانِحٌ | jeune délinquant, mineur délinquant | n | C1 | ḥadath jāniḥ | - | يَرْعَى الْمَرْكَزُ الْأَحْدَاثَ الْجَانِحِينَ. | Le centre s'occupe des jeunes délinquants.
+515 | caractere | طِفْلٌ مُشَاكِسٌ | enfant turbulent, sale gosse | n | C1 | ṭifl mushākis | - | لَا أُحِبُّ الطِّفْلَ الْمُشَاكِسَ فِي الْحَيِّ. | Je n'aime pas le sale gosse du quartier.
+518 | famille | فَتَاةٌ مُسْتَرْجِلَةٌ | garçon manqué | n | C1 | fatāh mustarjila | - | هِيَ فَتَاةٌ مُسْتَرْجِلَةٌ تَلْعَبُ كُرَةَ الْقَدَمِ. | C'est un garçon manqué qui joue au football.
+13929 | liaison | لَا هٰذَا وَلَا ذَاكَ | ni l'un ni l'autre | expr | B1 | lā hādhā wa-lā dhāk | - | لَا هٰذَا وَلَا ذَاكَ يُنَاسِبُنِي. | Ni l'un ni l'autre ne me convient.
+13931 | liaison | تَحَسُّبًا | au cas où, par précaution | adv | B1 | taḥassuban | - | خُذْ مِظَلَّةً تَحَسُّبًا لِلْمَطَرِ. | Prends un parapluie au cas où il pleuvrait.
+13935 | liaison | بَدَلًا مِنْ ذٰلِكَ | à la place, au lieu de cela | adv | B1 | badalan min dhālik | - | لَمْ أَشْرَبْ قَهْوَةً، شَرِبْتُ شَايًا بَدَلًا مِنْ ذٰلِكَ. | Je n'ai pas bu de café, j'ai bu du thé à la place.
+13942 | liaison | بَادِئَ ذِي بَدْءٍ | pour commencer, tout d'abord | expr | B1 | bādiʾa dhī badʾ | - | بَادِئَ ذِي بَدْءٍ، أَشْكُرُكُمْ عَلَى حُضُورِكُمْ. | Pour commencer, je vous remercie de votre présence.
+13963 | liaison | لَا مَكَانَ | nulle part, aucun endroit | adv | B1 | lā makān | - | لَا مَكَانَ أَجْمَلُ مِنَ الْبَيْتِ. | Nulle part n'est plus beau que la maison.
+13967 | liaison | بَعْدَ كُلِّ شَيْءٍ | après tout | expr | B1 | baʿda kull shayʾ | - | هُوَ صَدِيقِي بَعْدَ كُلِّ شَيْءٍ. | Après tout, c'est mon ami.
+13969 | liaison | عَلَى وَجْهِ الْخُصُوصِ | en particulier, surtout | expr | B1 | ʿalā wajh al-khuṣūṣ | - | أُحِبُّ الْفَوَاكِهَ، وَالتُّفَّاحَ عَلَى وَجْهِ الْخُصُوصِ. | J'aime les fruits, et les pommes en particulier.
+14004 | liaison | لِهٰذَا السَّبَبِ | pour cette raison | expr | B1 | li-hādhā as-sabab | - | لِهٰذَا السَّبَبِ تَأَخَّرْتُ عَنِ الْمَوْعِدِ. | C'est pour cette raison que je suis arrivé en retard au rendez-vous.
+14023 | liaison | بِوَجْهٍ عَامٍّ | d'une manière générale, en général | adv | B1 | bi-wajh ʿāmm | - | بِوَجْهٍ عَامٍّ، الطَّقْسُ مُعْتَدِلٌ فِي الرَّبِيعِ. | D'une manière générale, le temps est doux au printemps.
+14044 | liaison | السَّبَبُ الَّذِي مِنْ أَجْلِهِ | la raison pour laquelle | expr | B1 | as-sabab alladhī min ajlih | - | هٰذَا هُوَ السَّبَبُ الَّذِي مِنْ أَجْلِهِ سَافَرْتُ. | Voilà la raison pour laquelle j'ai voyagé.
+13927 | liaison | بِالتَّالِي | en conséquence, par conséquent | adv | B2 | bit-tālī | - | لَمْ يَدْرُسْ كَثِيرًا، وَبِالتَّالِي رَسَبَ. | Il n'a pas beaucoup étudié, et par conséquent il a échoué.
+13955 | liaison | بِالطَّرِيقَةِ نَفْسِهَا | de la même façon | adv | B2 | biṭ-ṭarīqa nafsihā | - | تَعَلَّمْتُ الْعَرَبِيَّةَ بِالطَّرِيقَةِ نَفْسِهَا. | J'ai appris l'arabe de la même façon.
+13987 | liaison | إِضَافَةً إِلَى ذٰلِكَ | en plus de cela | expr | B2 | iḍāfatan ilā dhālik | - | إِضَافَةً إِلَى ذٰلِكَ، السِّعْرُ مُنَاسِبٌ. | En plus de cela, le prix est correct.
+13999 | liaison | بِالنِّسْبَةِ لِي | en ce qui me concerne, pour moi | expr | B2 | bin-nisba lī | - | بِالنِّسْبَةِ لِي، الصِّحَّةُ أَهَمُّ مِنَ الْمَالِ. | En ce qui me concerne, la santé compte plus que l'argent.
+14035 | liaison | يُعْتَقَدُ عَلَى نَطَاقٍ وَاسِعٍ أَنَّ | on pense généralement que | expr | B2 | yuʿtaqadu ʿalā niṭāq wāsiʿ anna | - | يُعْتَقَدُ عَلَى نَطَاقٍ وَاسِعٍ أَنَّ الرِّيَاضَةَ مُفِيدَةٌ. | On pense généralement que le sport est utile.
+14043 | liaison | كَوْنُ | le fait que | expr | B2 | kawn | - | كَوْنُ الْأَمْرِ سَهْلًا لَا يَعْنِي أَنَّهُ بِلَا قِيمَةٍ. | Le fait que ce soit facile ne veut pas dire que cela est sans valeur.
+13926 | liaison | بَيْدَ أَنَّ | néanmoins, toutefois | conj | C1 | bayda anna | - | الْخُطَّةُ جَيِّدَةٌ، بَيْدَ أَنَّ تَنْفِيذَهَا صَعْبٌ. | Le plan est bon, néanmoins sa mise en œuvre est difficile.
+13984 | liaison | بِالْعَكْسِ | inversement, au contraire | adv | C1 | bil-ʿaks | - | هُوَ لَيْسَ كَسُولًا، بِالْعَكْسِ، هُوَ مُجْتَهِدٌ. | Il n'est pas paresseux, au contraire, il est travailleur.
+13993 | liaison | عَلَى النَّقِيضِ | par contraste, au contraire | expr | C1 | ʿalā an-naqīḍ | - | عَلَى النَّقِيضِ مِنْ أَخِيهِ، هُوَ يُحِبُّ الصَّمْتَ. | Par contraste avec son frère, il aime le silence.
+13994 | liaison | صَحِيحٌ أَنَّ | il est vrai que, certes | expr | C1 | ṣaḥīḥ anna | - | صَحِيحٌ أَنَّ الطَّرِيقَ طَوِيلٌ، لٰكِنَّهُ جَمِيلٌ. | Il est vrai que la route est longue, mais elle est belle.
+14001 | liaison | بِخُصُوصِ | en ce qui concerne, au sujet de | prep | C1 | bi-khuṣūṣ | - | بِخُصُوصِ الرِّحْلَةِ، سَنَتَكَلَّمُ غَدًا. | En ce qui concerne le voyage, nous en parlerons demain.
+14006 | liaison | عَلَى خِلَافِ | par opposition à, contrairement à | prep | C1 | ʿalā khilāf | - | عَلَى خِلَافِ أَخِيهِ، هُوَ هَادِئٌ. | Contrairement à son frère, il est calme.
+14008 | liaison | مَا إِنْ | à peine... que | conj | C1 | mā in | - | مَا إِنْ جَلَسْنَا حَتَّى بَدَأَ الْمَطَرُ. | À peine étions-nous assis que la pluie a commencé.
+14015 | liaison | فِي ضَوْءِ ذٰلِكَ | dans cette optique, à la lumière de cela | expr | C1 | fī ḍawʾ dhālik | - | فِي ضَوْءِ ذٰلِكَ، غَيَّرْنَا الْخُطَّةَ. | Dans cette optique, nous avons changé le plan.
+14036 | liaison | يُمْكِنُ الْقَوْلُ إِنَّ | on pourrait soutenir que, on peut dire que | expr | C1 | yumkin al-qawl inna | - | يُمْكِنُ الْقَوْلُ إِنَّ الْقِرَاءَةَ تُوَسِّعُ الْعَقْلَ. | On pourrait soutenir que la lecture élargit l'esprit.
+14038 | liaison | تَجْدُرُ الْإِشَارَةُ إِلَى أَنَّ | il convient de noter que | expr | C1 | tajdur al-ishāra ilā anna | - | تَجْدُرُ الْإِشَارَةُ إِلَى أَنَّ الْمَكْتَبَةَ مُغْلَقَةٌ. | Il convient de noter que la bibliothèque est fermée.
+14042 | liaison | بِالْمَعْنَى الدَّقِيقِ | à proprement parler | expr | C1 | bil-maʿnā ad-daqīq | - | لَيْسَ هٰذَا خَطَأً بِالْمَعْنَى الدَّقِيقِ. | Ce n'est pas une faute à proprement parler.
+13978 | liaison | بِمُوجِبِهِ | en vertu duquel, par lequel | adv | C2 | bi-mūjibih | - | وَقَّعَ عَقْدًا بِمُوجِبِهِ يَسْتَأْجِرُ الْبَيْتَ. | Il a signé un contrat par lequel il loue la maison.
+13979 | liaison | بِغَضِّ النَّظَرِ عَنْ | indépendamment de, sans tenir compte de | prep | C2 | bi-ghaḍḍ an-naẓar ʿan | - | سَنَذْهَبُ بِغَضِّ النَّظَرِ عَنِ الطَّقْسِ. | Nous irons indépendamment du temps.
+13980 | liaison | بِقَدْرِ مَا | dans la mesure où, autant que | conj | C2 | bi-qadr mā | - | أُسَاعِدُ بِقَدْرِ مَا أَسْتَطِيعُ. | J'aide dans la mesure de mes moyens.
+8634 | loisirs | اِلْتَقَطَ صُوَرًا | prendre des photos | expr | A1 | iltaqaṭa ṣuwar | - | اِلْتَقَطْنَا صُوَرًا جَمِيلَةً فِي الْحَدِيقَةِ. | Nous avons pris de belles photos dans le jardin.
+8649 | loisirs | تَسَلَّى | s'amuser, se distraire | v | A1 | tasallā | يَتَسَلَّى · تَسَلٍّ | تَسَلَّى الْأَطْفَالُ بِاللَّعِبِ. | Les enfants se sont amusés en jouant.
+8650 | loisirs | اِسْتَمْتَعَ بِوَقْتِهِ | bien s'amuser, profiter de son temps | expr | A2 | istamtaʿa biwaqtih | - | اِسْتَمْتَعْنَا بِوَقْتِنَا فِي الْحَفْلَةِ. | Nous nous sommes bien amusés à la fête.
+8655 | loisirs | اِسْتَمَعَ إِلَى الْمُوسِيقَى | écouter de la musique | expr | A1 | istamaʿa ilā al-mūsīqā | - | أَسْتَمِعُ إِلَى الْمُوسِيقَى فِي الْمَسَاءِ. | J'écoute de la musique le soir.
+8658 | loisirs | ذَهَبَ لِلسِّبَاحَةِ | aller nager | expr | A1 | dhahaba lis-sibāḥa | - | ذَهَبْنَا لِلسِّبَاحَةِ فِي الْبَحْرِ. | Nous sommes allés nager dans la mer.
+8800 | fetes | حَفْلَةُ عِيدِ الْمِيلَادِ | fête d'anniversaire | n | A1 | ḥafla ʿīd al-mīlād | - | دَعَتْنِي صَدِيقَتِي إِلَى حَفْلَةِ عِيدِ الْمِيلَادِ. | Mon amie m'a invité à sa fête d'anniversaire.
+8804 | fetes | بِطَاقَةُ عِيدِ الْمِيلَادِ | carte d'anniversaire | n | A1 | biṭāqa ʿīd al-mīlād | - | كَتَبْتُ بِطَاقَةَ عِيدِ الْمِيلَادِ لِأُمِّي. | J'ai écrit une carte d'anniversaire pour ma mère.
+8572 | loisirs | تَمَطَّى | s'étirer | v | A2 | tamaṭṭā | يَتَمَطَّى · تَمَطٍّ | تَمَطَّى الرَّجُلُ بَعْدَ النَّوْمِ. | L'homme s'est étiré après le sommeil.
+8573 | sport | يُوغَا | yoga | n | A2 | yūghā | - | تُمَارِسُ أُمِّي الْيُوغَا كُلَّ صَبَاحٍ. | Ma mère fait du yoga chaque matin.
+8580 | loisirs | تَغَدَّى فِي الْخَلَاءِ | pique-niquer, déjeuner en plein air | expr | A2 | taghaddā fī al-khalāʾ | - | تَغَدَّتِ الْأُسْرَةُ فِي الْخَلَاءِ يَوْمَ الْجُمُعَةِ. | La famille a pique-niqué vendredi.
+8596 | loisirs | زَهْرُ النَّرْدِ | dés | n | A2 | zahr an-nard | - | رَمَى الطِّفْلُ زَهْرَ النَّرْدِ عَلَى الطَّاوِلَةِ. | L'enfant a lancé les dés sur la table.
+8604 | arts | عَزَفَ عَلَى الْبِيَانُو | jouer du piano | expr | A2 | ʿazafa ʿalā al-biyānū | - | تَعْزِفُ أُخْتِي عَلَى الْبِيَانُو كُلَّ مَسَاءٍ. | Ma sœur joue du piano chaque soir.
+8605 | arts | عَزَفَ عَلَى الْجِيتَارِ | jouer de la guitare | expr | A2 | ʿazafa ʿalā al-jītār | - | عَزَفَ الْوَلَدُ عَلَى الْجِيتَارِ أَمَامَ أَصْدِقَائِهِ. | Le garçon a joué de la guitare devant ses amis.
+8611 | loisirs | كَارَاوْكِي | karaoké | n | A2 | kārāwkī | - | غَنَّيْنَا فِي الْكَارَاوْكِي مَعَ الْأَصْدِقَاءِ. | Nous avons chanté au karaoké avec les amis.
+8629 | loisirs | مُنْتَزَهٌ مَائِيٌّ | parc aquatique | n | A2 | muntazah māʾī | مُنْتَزَهَاتٌ مَائِيَّةٌ | ذَهَبَ الْأَوْلَادُ إِلَى الْمُنْتَزَهِ الْمَائِيِّ. | Les enfants sont allés au parc aquatique.
+8646 | loisirs | جَوْلَةٌ عَلَى ظَهْرِ حِصَانٍ | promenade à cheval | n | A2 | jawla ʿalā ẓahr ḥiṣān | - | قُمْنَا بِجَوْلَةٍ عَلَى ظَهْرِ حِصَانٍ فِي الرِّيفِ. | Nous avons fait une promenade à cheval à la campagne.
+8647 | loisirs | جَوْلَةٌ بِالدَّرَّاجَةِ | balade à vélo | n | A2 | jawla bid-darrāja | - | نَقُومُ بِجَوْلَةٍ بِالدَّرَّاجَةِ يَوْمَ الْأَحَدِ. | Nous faisons une balade à vélo le dimanche.
+8657 | loisirs | ذَهَبَ لِصَيْدِ السَّمَكِ | aller à la pêche | expr | A2 | dhahaba li-ṣayd as-samak | - | ذَهَبَ أَبِي لِصَيْدِ السَّمَكِ فَجْرًا. | Mon père est allé à la pêche à l'aube.
+8683 | loisirs | لُعْبَةُ رَمْيِ السِّهَامِ | fléchettes | n | A2 | luʿba ramy as-sihām | - | يُحِبُّ أَخِي لُعْبَةَ رَمْيِ السِّهَامِ. | Mon frère aime le jeu de fléchettes.
+8695 | voyage | رِحْلَةُ يَوْمٍ وَاحِدٍ | sortie à la journée | n | A2 | riḥla yawm wāḥid | - | قَضَيْنَا رِحْلَةَ يَوْمٍ وَاحِدٍ عَلَى الشَّاطِئِ. | Nous avons passé une sortie d'une journée à la plage.
+8703 | loisirs | يُويُو | yo-yo | n | A2 | yūyū | - | يَلْعَبُ الطِّفْلُ بِالْيُويُو فِي الْحَدِيقَةِ. | L'enfant joue au yo-yo dans le jardin.
+8704 | loisirs | كُرَةٌ زُجَاجِيَّةٌ | bille | n | A2 | kura zujājiyya | كُرَاتٌ زُجَاجِيَّةٌ | جَمَعَ الصَّبِيُّ كُرَاتٍ زُجَاجِيَّةً مُلَوَّنَةً. | Le garçon a collectionné des billes colorées.
+8706 | loisirs | لُعْبَةُ الْبَحْثِ عَنِ الْكَنْزِ | chasse au trésor | n | A2 | luʿba al-baḥth ʿan al-kanz | - | لَعِبَ الْأَطْفَالُ لُعْبَةَ الْبَحْثِ عَنِ الْكَنْزِ. | Les enfants ont joué à la chasse au trésor.
+8713 | arts | مَانْغَا | manga | n | A2 | mānghā | - | يَقْرَأُ أَخِي الْمَانْغَا الْيَابَانِيَّةَ. | Mon frère lit des mangas japonais.
+8720 | loisirs | سَيَّارَةٌ بِالتَّحَكُّمِ عَنْ بُعْدٍ | voiture télécommandée | n | A2 | sayyāra bit-taḥakkum ʿan buʿd | سَيَّارَاتٌ بِالتَّحَكُّمِ عَنْ بُعْدٍ | أَهْدَوْا إِلَيَّ سَيَّارَةً بِالتَّحَكُّمِ عَنْ بُعْدٍ. | On m'a offert une voiture télécommandée.
+8774 | loisirs | وَرَقُ اللَّعِبِ | cartes à jouer | n | A2 | waraq al-laʿib | - | لَعِبْنَا بِوَرَقِ اللَّعِبِ فِي الْمَسَاءِ. | Nous avons joué aux cartes le soir.
+8801 | fetes | حَفْلَةُ مُفَاجَأَةٍ | fête surprise | n | A2 | ḥafla mufājaʾa | - | رَتَّبْنَا حَفْلَةَ مُفَاجَأَةٍ لِجَدَّتِي. | Nous avons organisé une fête surprise pour ma grand-mère.
+8807 | achats | عُلْبَةُ هَدَايَا | coffret cadeau | n | A2 | ʿulba hadāyā | - | اِشْتَرَيْتُ عُلْبَةَ هَدَايَا لِصَدِيقِي. | J'ai acheté un coffret cadeau pour mon ami.
+8817 | loisirs | حِصَّةُ الرَّقْصِ | cours de danse | n | A2 | ḥiṣṣa ar-raqṣ | حِصَصُ الرَّقْصِ | تَذْهَبُ أُخْتِي إِلَى حِصَّةِ الرَّقْصِ مَسَاءً. | Ma sœur va au cours de danse le soir.
+8824 | loisirs | قَلْعَةٌ مَنْفُوخَةٌ | château gonflable | n | A2 | qalʿa manfūkha | قِلَاعٌ مَنْفُوخَةٌ | قَفَزَ الْأَطْفَالُ عَلَى الْقَلْعَةِ الْمَنْفُوخَةِ. | Les enfants ont sauté sur le château gonflable.
+8837 | loisirs | أَلْبُومُ الْمُلْصَقَاتِ | album d'autocollants | n | A2 | albūm al-mulṣaqāt | - | يُلْصِقُ الطِّفْلُ الصُّوَرَ فِي أَلْبُومِ الْمُلْصَقَاتِ. | L'enfant colle les images dans son album d'autocollants.
+8841 | loisirs | لُعْبَةُ الْكَرَاسِي الْمُوسِيقِيَّةِ | jeu des chaises musicales | n | A2 | luʿba al-karāsī al-mūsīqiyya | - | لَعِبْنَا لُعْبَةَ الْكَرَاسِي الْمُوسِيقِيَّةِ فِي الْحَفْلَةِ. | Nous avons joué aux chaises musicales à la fête.
+8844 | loisirs | رَسْمٌ عَلَى الْوُجُوهِ | maquillage pour enfants, peinture sur visage | n | A2 | rasm ʿalā al-wujūh | - | أَحَبَّ الْأَطْفَالُ الرَّسْمَ عَلَى الْوُجُوهِ. | Les enfants ont aimé la peinture sur visage.
+8848 | voyage | خَرَجَ فِي جَوْلَةٍ بِالسَّيَّارَةِ | faire un tour en voiture | expr | A2 | kharaja fī jawla bis-sayyāra | - | خَرَجْنَا فِي جَوْلَةٍ بِالسَّيَّارَةِ بَعْدَ الْعَصْرِ. | Nous avons fait un tour en voiture en fin d'après-midi.
+8849 | loisirs | ذَهَبَ إِلَى مَطْعَمٍ | aller au restaurant | expr | A2 | dhahaba ilā maṭʿam | - | ذَهَبْنَا إِلَى مَطْعَمٍ لِنَحْتَفِلَ بِنَجَاحِهِ. | Nous sommes allés au restaurant pour fêter sa réussite.
+8855 | loisirs | فَازَ بِجَائِزَةٍ | gagner un prix | expr | A2 | fāza bi-jāʾiza | - | فَازَ التِّلْمِيذُ بِجَائِزَةٍ فِي الْمُسَابَقَةِ. | L'élève a gagné un prix au concours.
+8856 | loisirs | رَبِحَ فِي الْيَانَصِيبِ | gagner à la loterie | expr | A2 | rabiḥa fī al-yānaṣīb | - | رَبِحَ الرَّجُلُ فِي الْيَانَصِيبِ مَبْلَغًا كَبِيرًا. | L'homme a gagné une grosse somme à la loterie.
+8859 | loisirs | رَكَّبَ أُحْجِيَّةً | faire un puzzle | expr | A2 | rakkaba uḥjiyya | - | رَكَّبَتِ الْبِنْتُ أُحْجِيَّةً جَمِيلَةً. | La fille a fait un joli puzzle.
+8861 | loisirs | لَعِبَ الشِّطْرَنْجَ | jouer aux échecs | expr | A2 | laʿiba ash-shiṭranj | - | يَلْعَبُ جَدِّي الشِّطْرَنْجَ مَعَ جَارِهِ. | Mon grand-père joue aux échecs avec son voisin.
+8567 | loisirs | خَرَجَ فِي رِحْلَةِ مَشْيٍ | randonner, faire une randonnée | expr | B1 | kharaja fī riḥlat mashy | - | خَرَجْنَا فِي رِحْلَةِ مَشْيٍ فِي الْجَبَلِ. | Nous avons fait une randonnée dans la montagne.
+8570 | sport | رَكِبَ الْأَمْوَاجَ | surfer | expr | B1 | rakiba al-amwāj | - | يُحِبُّ الشَّابُّ أَنْ يَرْكَبَ الْأَمْوَاجَ. | Le jeune homme aime surfer.
+8578 | loisirs | حَاكَ الصُّوفَ | tricoter | expr | B1 | ḥāka aṣ-ṣūf | - | تَحُوكُ جَدَّتِي الصُّوفَ فِي الشِّتَاءِ. | Ma grand-mère tricote la laine en hiver.
+8585 | sport | بُولِينْغ | bowling | n | B1 | būlīngh | - | لَعِبْنَا بُولِينْغ مَعَ الْأَصْدِقَاءِ. | Nous avons joué au bowling avec des amis.
+8594 | loisirs | أُحْجِيَّةٌ تَرْكِيبِيَّةٌ | puzzle | n | B1 | uḥjiyya tarkībiyya | أَحَاجِيُّ تَرْكِيبِيَّةٌ | أَنْهَى الطِّفْلُ الْأُحْجِيَّةَ التَّرْكِيبِيَّةَ وَحْدَهُ. | L'enfant a terminé le puzzle tout seul.
+8595 | loisirs | لُعْبَةُ الدَّامَا | jeu de dames | n | B1 | luʿba ad-dāmā | - | عَلَّمَنِي جَدِّي لُعْبَةَ الدَّامَا. | Mon grand-père m'a appris le jeu de dames.
+8597 | loisirs | لُعْبَةُ وَرَقٍ | jeu de cartes | n | B1 | luʿba waraq | - | هٰذِهِ لُعْبَةُ وَرَقٍ سَهْلَةٌ. | C'est un jeu de cartes facile.
+8602 | sport | جَدَّفَ فِي زَوْرَقٍ | faire du canoë | expr | B1 | jaddafa fī zawraq | - | جَدَّفْنَا فِي زَوْرَقٍ عَلَى النَّهْرِ. | Nous avons fait du canoë sur la rivière.
+8603 | sport | لَعِبَ الْجُولْفَ | jouer au golf | expr | B1 | laʿiba al-jūlf | - | يَلْعَبُ عَمِّي الْجُولْفَ يَوْمَ السَّبْتِ. | Mon oncle joue au golf le samedi.
+8610 | sport | مَارَسَ الْفُرُوسِيَّةَ | faire de l'équitation | expr | B1 | mārasa al-furūsiyya | - | مَارَسَتِ الْبِنْتُ الْفُرُوسِيَّةَ فِي النَّادِي. | La fille a fait de l'équitation au club.
+8612 | loisirs | خُدْعَةٌ سِحْرِيَّةٌ | tour de magie | n | B1 | khudʿa siḥriyya | خُدَعٌ سِحْرِيَّةٌ | أَدْهَشَنَا السَّاحِرُ بِخُدْعَةٍ سِحْرِيَّةٍ. | Le magicien nous a émerveillés par un tour de magie.
+8615 | loisirs | سُودُوكُو | sudoku | n | B1 | sūdūkū | - | يَحُلُّ أَبِي السُّودُوكُو كُلَّ صَبَاحٍ. | Mon père fait un sudoku chaque matin.
+8623 | arts | سَالْسَا | salsa | n | B1 | sālsā | - | تَتَعَلَّمُ أُخْتِي رَقْصَةَ السَّالْسَا. | Ma sœur apprend la danse salsa.
+8628 | loisirs | مَدِينَةُ الْمَلَاهِي | parc d'attractions, fête foraine | n | B1 | madīna al-malāhī | - | أَخَذَنَا أَبِي إِلَى مَدِينَةِ الْمَلَاهِي. | Notre père nous a emmenés au parc d'attractions.
+8630 | loisirs | غُرْفَةُ الْهُرُوبِ | escape game | n | B1 | ghurfa al-hurūb | - | حَلَلْنَا الْأَلْغَازَ فِي غُرْفَةِ الْهُرُوبِ. | Nous avons résolu les énigmes dans l'escape game.
+8642 | loisirs | دُومِينُو | dominos | n | B1 | dūmīnū | - | لَعِبَ الْجَدُّ الدُّومِينُو مَعَ أَحْفَادِهِ. | Le grand-père a joué aux dominos avec ses petits-enfants.
+8644 | loisirs | أُمْسِيَةُ الْمُسَابَقَاتِ | soirée quiz | n | B1 | umsiyya al-musābaqāt | - | حَضَرْنَا أُمْسِيَةَ الْمُسَابَقَاتِ فِي الْمَدْرَسَةِ. | Nous avons assisté à la soirée quiz à l'école.
+8668 | loisirs | نَرْدٌ | backgammon, jacquet | n | B1 | nard | - | يَلْعَبُ الرِّجَالُ النَّرْدَ فِي الْمَقْهَى. | Les hommes jouent au backgammon au café.
+8674 | loisirs | نَادِي الْقِرَاءَةِ | cercle de lecture | n | B1 | nādī al-qirāʾa | نَوَادِي الْقِرَاءَةِ | تَنْضَمُّ أُمِّي إِلَى نَادِي الْقِرَاءَةِ. | Ma mère rejoint un cercle de lecture.
+8677 | medias | تَدْوِينٌ | écriture de blog, blogging | n | B1 | tadwīn | - | أُحِبُّ التَّدْوِينَ عَنِ السَّفَرِ. | J'aime tenir un blog sur le voyage.
+8679 | medias | تَدْوِينٌ مَرْئِيٌّ | vlogging | n | B1 | tadwīn marʾī | - | بَدَأَتْ أُخْتِي التَّدْوِينَ الْمَرْئِيَّ عَنِ الطَّبْخِ. | Ma sœur s'est mise au vlogging sur la cuisine.
+8681 | sport | بِلْيَارْدُو | billard | n | B1 | bilyārdū | - | لَعِبَ الشَّبَابُ الْبِلْيَارْدُو فِي النَّادِي. | Les jeunes ont joué au billard au club.
+8685 | loisirs | صَالَةُ الْأَلْعَابِ | salle de jeux d'arcade | n | B1 | ṣāla al-alʿāb | - | يَذْهَبُ الْأَوْلَادُ إِلَى صَالَةِ الْأَلْعَابِ. | Les garçons vont à la salle de jeux.
+8693 | manger-boire | تُفَّاحَةٌ مُكَرْمَلَةٌ | pomme d'amour, pomme caramélisée | n | B1 | tuffāḥa mukarmala | تُفَّاحَاتٌ مُكَرْمَلَةٌ | أَكَلَتِ الْبِنْتُ تُفَّاحَةً مُكَرْمَلَةً فِي الْمَعْرِضِ. | La fille a mangé une pomme d'amour à la foire.
+8701 | loisirs | تَلَاعُبٌ بِالْكُرَاتِ | jonglage | n | B1 | talāʿub bil-kurāt | - | يُتْقِنُ الْمُهَرِّجُ التَّلَاعُبَ بِالْكُرَاتِ. | Le clown maîtrise le jonglage.
+8709 | arts | فَنْتَازِيَا | fantasy, fantastique | n | B1 | fantāziyā | - | يُحِبُّ أَخِي رِوَايَاتِ الْفَنْتَازِيَا. | Mon frère aime les romans de fantasy.
+8717 | loisirs | جَامِعُ التُّحَفِ | collectionneur | n | B1 | jāmiʿ at-tuḥaf | جَامِعُو التُّحَفِ | زَارَنَا جَامِعُ التُّحَفِ الْقَدِيمَةِ. | Le collectionneur d'objets anciens nous a rendu visite.
+8724 | nature | قِطَافُ التُّوتِ | cueillette de mûres, de baies | n | B1 | qiṭāf at-tūt | - | قَضَيْنَا الصَّبَاحَ فِي قِطَافِ التُّوتِ. | Nous avons passé la matinée à cueillir des baies.
+8725 | animaux | مِعْلَفُ الطُّيُورِ | mangeoire à oiseaux | n | B1 | miʿlaf aṭ-ṭuyūr | مَعَالِفُ الطُّيُورِ | عَلَّقَ جَدِّي مِعْلَفَ الطُّيُورِ فِي الْحَدِيقَةِ. | Mon grand-père a accroché une mangeoire à oiseaux dans le jardin.
+8727 | sport | تَايْ تْشِي | tai-chi | n | B1 | tāy tshī | - | يَتَدَرَّبُ الْعَجُوزُ عَلَى التَّايْ تْشِي فِي الْحَدِيقَةِ. | Le vieil homme s'entraîne au tai-chi dans le jardin.
+8728 | sante | يَوْمٌ فِي مَرْكَزِ الِاسْتِجْمَامِ | journée au spa | n | B1 | yawm fī markaz al-istijmām | - | قَضَتْ أُمِّي يَوْمًا فِي مَرْكَزِ الِاسْتِجْمَامِ. | Ma mère a passé une journée au spa.
+8731 | loisirs | يَانَصِيبٌ | loterie | n | B1 | yānaṣīb | - | بَاعَ الرَّجُلُ تَذَاكِرَ الْيَانَصِيبِ. | L'homme a vendu des billets de loterie.
+8732 | sport | بَارَاشُوتٌ | parachute | n | B1 | bārāshūt | - | فَتَحَ الْمِظَلِّيُّ الْبَارَاشُوتَ فِي الْجَوِّ. | Le parachutiste a ouvert son parachute dans les airs.
+8776 | loisirs | رَمْزُ الْغِشِّ | code de triche | n | B1 | ramz al-ghishsh | رُمُوزُ الْغِشِّ | اِسْتَعْمَلَ اللَّاعِبُ رَمْزَ الْغِشِّ فِي اللُّعْبَةِ. | Le joueur a utilisé un code de triche dans le jeu.
+8795 | arts | صُنْدُوقُ الْمُوسِيقَى | juke-box | n | B1 | ṣundūq al-mūsīqā | - | شَغَّلْنَا أُغْنِيَةً فِي صُنْدُوقِ الْمُوسِيقَى. | Nous avons mis une chanson dans le juke-box.
+8796 | sport | طَوْقٌ رِيَاضِيٌّ | cerceau, hula hoop | n | B1 | ṭawq riyāḍī | أَطْوَاقٌ رِيَاضِيَّةٌ | دَوَّرَتِ الْبِنْتُ الطَّوْقَ الرِّيَاضِيَّ حَوْلَ خَصْرِهَا. | La fille a fait tourner le cerceau autour de sa taille.
+8815 | societe | فَعَالِيَّةٌ خَيْرِيَّةٌ | événement caritatif | n | B1 | faʿāliyya khayriyya | فَعَالِيَّاتٌ خَيْرِيَّةٌ | نَظَّمَتِ الْمَدْرَسَةُ فَعَالِيَّةً خَيْرِيَّةً. | L'école a organisé un événement caritatif.
+8816 | loisirs | تَذْكَرَةُ سَحْبٍ | billet de tombola | n | B1 | tadhkira saḥb | تَذَاكِرُ سَحْبٍ | اِشْتَرَيْتُ تَذْكَرَةَ سَحْبٍ لِلْمَدْرَسَةِ. | J'ai acheté un billet de tombola pour l'école.
+8826 | sport | كَارْتِينْغ | karting | n | B1 | kārtīngh | - | سَابَقْنَا أَخِي فِي الْكَارْتِينْغ. | Nous avons fait la course contre mon frère au karting.
+8840 | loisirs | سُلَّمٌ أُفُقِيٌّ | échelle horizontale (jeu) | n | B1 | sullam ufuqī | - | تَعَلَّقَ الْوَلَدُ بِالسُّلَّمِ الْأُفُقِيِّ. | Le garçon s'est suspendu à l'échelle horizontale.
+8845 | loisirs | مَوْعِدُ لَعِبٍ | après-midi de jeu entre enfants | n | B1 | mawʿid laʿib | مَوَاعِيدُ لَعِبٍ | عِنْدَنَا مَوْعِدُ لَعِبٍ مَعَ ابْنِ الْجَارِ. | Nous avons un après-midi de jeu avec le fils du voisin.
+8850 | fetes | اِسْتَضَافَ أَصْدِقَاءَ | recevoir des amis chez soi | expr | B1 | istaḍāfa aṣdiqāʾ | - | اِسْتَضَفْنَا أَصْدِقَاءَ فِي الْبَيْتِ مَسَاءَ الْخَمِيسِ. | Nous avons reçu des amis à la maison jeudi soir.
+8854 | loisirs | دَوَّنَ يَوْمِيَّاتِهِ | tenir un journal | expr | B1 | dawwana yawmiyyātih | - | دَوَّنَتْ جَدَّتِي يَوْمِيَّاتِهَا كُلَّ لَيْلَةٍ. | Ma grand-mère tenait son journal chaque nuit.
+8858 | loisirs | أَمْضَى الْوَقْتَ | passer le temps | expr | B1 | amḍā al-waqt | - | أَمْضَى الْوَلَدُ الْوَقْتَ فِي الْقِرَاءَةِ. | Le garçon a passé le temps à lire.
+8860 | loisirs | حَلَّ الْكَلِمَاتِ الْمُتَقَاطِعَةَ | faire des mots croisés | expr | B1 | ḥalla al-kalimāt al-mutaqāṭiʿa | - | يَحُلُّ جَدِّي الْكَلِمَاتِ الْمُتَقَاطِعَةَ كُلَّ صَبَاحٍ. | Mon grand-père fait des mots croisés chaque matin.
+8579 | loisirs | صَادَ السَّمَكَ بِالسِّنَّارَةِ | pêcher à la ligne | expr | B2 | ṣāda as-samak bis-sinnāra | - | صَادَ أَبِي السَّمَكَ بِالسِّنَّارَةِ عِنْدَ النَّهْرِ. | Mon père a pêché à la ligne près de la rivière.
+8592 | sport | عَدَا بِأَقْصَى سُرْعَةٍ | sprinter | expr | B2 | ʿadā bi-aqṣā surʿa | - | عَدَا الْعَدَّاءُ بِأَقْصَى سُرْعَةٍ نَحْوَ الْخَطِّ. | Le coureur a sprinté vers la ligne.
+8599 | loisirs | تَلَاعَبَ بِالْكُرَاتِ | jongler | expr | B2 | talāʿaba bil-kurāt | - | تَلَاعَبَ الْمُهَرِّجُ بِالْكُرَاتِ أَمَامَ الْأَطْفَالِ. | Le clown a jonglé avec les balles devant les enfants.
+8600 | sport | تَسَلَّقَ الصُّخُورَ | faire de l'escalade | expr | B2 | tasallaqa aṣ-ṣukhūr | - | يَهْوَى أَخِي تَسَلُّقَ الصُّخُورِ. | Mon frère adore l'escalade.
+8608 | loisirs | خَاطَ يَدَوِيًّا | coudre à la main | expr | B2 | khāṭa yadawiyyan | - | خَاطَتِ الْأُمُّ الْقَمِيصَ يَدَوِيًّا. | La mère a cousu la chemise à la main.
+8621 | loisirs | خَرْبَشَ | griffonner | v | B2 | kharbasha | يُخَرْبِشُ · خَرْبَشَةٌ | خَرْبَشَ الطِّفْلُ عَلَى الْوَرَقَةِ. | L'enfant a griffonné sur la feuille.
+8624 | sport | بِيلَاتِس | pilates | n | B2 | bīlātis | - | تُمَارِسُ أُخْتِي بِيلَاتِس فِي النَّادِي. | Ma sœur fait du pilates au club.
+8640 | medias | شَاهَدَ حَلَقَاتٍ مُتَتَالِيَةً | regarder en rafale, enchaîner les épisodes | expr | B2 | shāhada ḥalaqāt mutatāliya | - | شَاهَدْنَا حَلَقَاتٍ مُتَتَالِيَةً طَوَالَ اللَّيْلِ. | Nous avons enchaîné les épisodes toute la nuit.
+8667 | loisirs | جَمْعُ الْعُمُلَاتِ | collection de pièces de monnaie | n | B2 | jamʿ al-ʿumulāt | - | يُحِبُّ جَدِّي جَمْعَ الْعُمُلَاتِ الْقَدِيمَةِ. | Mon grand-père aime collectionner les anciennes pièces.
+8676 | loisirs | تَدْوِينُ الْيَوْمِيَّاتِ | tenue d'un journal | n | B2 | tadwīn al-yawmiyyāt | - | يُسَاعِدُنِي تَدْوِينُ الْيَوْمِيَّاتِ عَلَى التَّفْكِيرِ. | Tenir un journal m'aide à réfléchir.
+8678 | medias | بُودْكَاسْت | podcast, création de podcasts | n | B2 | būdkāst | - | أَسْتَمِعُ إِلَى بُودْكَاسْت عَنِ التَّارِيخِ. | J'écoute un podcast sur l'histoire.
+8715 | arts | قِصَصُ الْمُعْجَبِينَ | fanfiction | n | B2 | qiṣaṣ al-muʿjabīn | - | تَكْتُبُ أُخْتِي قِصَصَ الْمُعْجَبِينَ عَلَى الْإِنْتَرْنِتِ. | Ma sœur écrit des fanfictions sur internet.
+8721 | loisirs | كَشْفُ الْمَعَادِنِ | détection de métaux | n | B2 | kashf al-maʿādin | - | يُحِبُّ الرَّجُلُ كَشْفَ الْمَعَادِنِ عَلَى الشَّاطِئِ. | L'homme aime la détection de métaux sur la plage.
+8733 | loisirs | قِمَارٌ | jeux d'argent | n | B2 | qimār | - | حَرَّمَ الْإِسْلَامُ الْقِمَارَ. | L'islam a interdit les jeux d'argent.
+8743 | loisirs | مُتَعَدِّدُ اللَّاعِبِينَ | multijoueur | adj | B2 | mutaʿaddid al-lāʿibīn | مُتَعَدِّدَةُ اللَّاعِبِينَ | هٰذِهِ لُعْبَةٌ مُتَعَدِّدَةُ اللَّاعِبِينَ. | C'est un jeu multijoueur.
+8756 | loisirs | قَابِلٌ لِلنَّفْخِ | gonflable | adj | B2 | qābil lin-nafkh | قَابِلَةٌ لِلنَّفْخِ | اِشْتَرَيْنَا قَارِبًا قَابِلًا لِلنَّفْخِ. | Nous avons acheté un bateau gonflable.
+8762 | loisirs | بُومَرَانْغ | boomerang | n | B2 | būmarāngh | - | رَمَى الْوَلَدُ الْبُومَرَانْغَ فَعَادَ إِلَيْهِ. | Le garçon a lancé le boomerang et il lui est revenu.
+8770 | voyage | مَرْكَبَةٌ ثَلْجِيَّةٌ | motoneige | n | B2 | markaba thaljiyya | مَرْكَبَاتٌ ثَلْجِيَّةٌ | تَنَقَّلَ الصَّيَّادُ بِمَرْكَبَةٍ ثَلْجِيَّةٍ. | Le chasseur s'est déplacé en motoneige.
+8772 | arts | عَاشِقُ السِّينَمَا | cinéphile | n | B2 | ʿāshiq as-sīnamā | عُشَّاقُ السِّينَمَا | أَخِي عَاشِقٌ لِلسِّينَمَا يُشَاهِدُ فِيلْمًا كُلَّ يَوْمٍ. | Mon frère est un cinéphile qui regarde un film chaque jour.
+8779 | voyage | دَرَّاجَةٌ ثُنَائِيَّةٌ | tandem | n | B2 | darrāja thunāʾiyya | دَرَّاجَاتٌ ثُنَائِيَّةٌ | رَكِبْنَا الدَّرَّاجَةَ الثُّنَائِيَّةَ فِي الْحَدِيقَةِ. | Nous avons fait du tandem dans le parc.
+8786 | arts | غُولٌ | ogre, goule | n | B2 | ghūl | غِيلَانٌ | خَافَ الطِّفْلُ مِنَ الْغُولِ فِي الْحِكَايَةِ. | L'enfant a eu peur de l'ogre dans le conte.
+8793 | fetes | كِيسُ الْهَدَايَا | pochette-surprise | n | B2 | kīs al-hadāyā | أَكْيَاسُ الْهَدَايَا | أَخَذَ كُلُّ طِفْلٍ كِيسَ الْهَدَايَا. | Chaque enfant a pris une pochette-surprise.
+8818 | loisirs | كِشْ مَاتْ | échec et mat | expr | B2 | kish māt | - | قَالَ الْجَدُّ: كِشْ مَاتْ! | Le grand-père a dit : échec et mat !
+8863 | loisirs | غَطَسَ غَطْسَةً | faire trempette, piquer une tête | expr | B2 | ghaṭasa ghaṭsa | - | غَطَسَ الْوَلَدُ غَطْسَةً فِي الْبُحَيْرَةِ. | Le garçon a piqué une tête dans le lac.
+8589 | caractere | رَشَاقَةٌ | agilité | n | C1 | rashāqa | - | تَتَمَيَّزُ الْقِطَّةُ بِرَشَاقَةٍ كَبِيرَةٍ. | Le chat se distingue par une grande agilité.
+8637 | loisirs | صُنْعُ النَّمَاذِجِ الْمُصَغَّرَةِ | maquettisme | n | C1 | ṣunʿ an-namādhij al-muṣaghghara | - | يَهْوَى أَخِي صُنْعَ النَّمَاذِجِ الْمُصَغَّرَةِ. | Mon frère aime le maquettisme.
+8648 | arts | مَسْرَحُ الْهُوَاةِ | théâtre amateur | n | C1 | masraḥ al-huwāt | - | شَارَكْتُ فِي مَسْرَحِ الْهُوَاةِ فِي الْمَدْرَسَةِ. | J'ai participé au théâtre amateur à l'école.
+8716 | medias | مَجَلَّةُ الْمُعْجَبِينَ | fanzine | n | C1 | majalla al-muʿjabīn | - | أَصْدَرَ الشَّبَابُ مَجَلَّةَ الْمُعْجَبِينَ عَنْ كُرَةِ الْقَدَمِ. | Les jeunes ont publié un fanzine sur le football.
+8723 | nature | جَمْعُ النَّبَاتَاتِ الْبَرِّيَّةِ | cueillette sauvage | n | C1 | jamʿ an-nabātāt al-barriyya | - | يُحِبُّ جَدِّي جَمْعَ النَّبَاتَاتِ الْبَرِّيَّةِ فِي الرَّبِيعِ. | Mon grand-père aime cueillir des plantes sauvages au printemps.
+8730 | loisirs | مَرْتَادٌ | lieu de prédilection, lieu fréquenté | n | C1 | martād | - | الْمَقْهَى مَرْتَادُ الْأُدَبَاءِ. | Le café est un lieu fréquenté par les écrivains.
+8736 | loisirs | حَبْلٌ مَشْدُودٌ | corde raide | n | C1 | ḥabl mashdūd | - | مَشَى الْبَهْلَوَانُ عَلَى حَبْلٍ مَشْدُودٍ. | L'acrobate a marché sur une corde raide.
+8738 | loisirs | تَرْفِيهِيٌّ | récréatif, de loisir | adj | C1 | tarfīhī | تَرْفِيهِيَّةٌ | أَقَامَتِ الْمَدِينَةُ مَرْكَزًا تَرْفِيهِيًّا. | La ville a construit un centre de loisirs.
+8739 | arts | فُوتُوغْرَافِيٌّ | photographique | adj | C1 | fūtūghrāfī | فُوتُوغْرَافِيَّةٌ | عَرَضَ الْمُصَوِّرُ مَعْرِضًا فُوتُوغْرَافِيًّا. | Le photographe a présenté une exposition photographique.
+8746 | loisirs | قَاعَةُ الرَّقْصِ | salle de bal | n | C1 | qāʿa ar-raqṣ | قَاعَاتُ الرَّقْصِ | أُقِيمَ الْحَفْلُ فِي قَاعَةِ الرَّقْصِ بِالْفُنْدُقِ. | La fête a eu lieu dans la salle de bal de l'hôtel.
+8748 | loisirs | الْجَائِزَةُ الْكُبْرَى | gros lot | n | C1 | al-jāʾiza al-kubrā | - | فَازَ الشَّابُّ بِالْجَائِزَةِ الْكُبْرَى. | Le jeune homme a gagné le gros lot.
+8750 | loisirs | رُودِيُو | rodéo | n | C1 | rūdiyū | - | شَاهَدْنَا عَرْضَ رُودِيُو فِي الْمَعْرِضِ. | Nous avons vu un spectacle de rodéo à la foire.
+8753 | loisirs | رُولِيت | roulette | n | C1 | rūlīt | - | لُعْبَةُ الرُّولِيتِ مِنْ أَلْعَابِ الْقِمَارِ. | La roulette est un jeu d'argent.
+8767 | loisirs | نَرْجِيلَةٌ | narguilé, chicha | n | C1 | narjīla | نَرَاجِيلُ | يُدَخِّنُ الرَّجُلُ النَّرْجِيلَةَ فِي الْمَقْهَى. | L'homme fume le narguilé au café.
+8769 | arts | مُجَمَّعٌ سِينَمَائِيٌّ | multiplexe | n | C1 | mujammaʿ sīnamāʾī | مُجَمَّعَاتٌ سِينَمَائِيَّةٌ | شَاهَدْنَا الْفِيلْمَ فِي مُجَمَّعٍ سِينَمَائِيٍّ كَبِيرٍ. | Nous avons vu le film dans un grand multiplexe.
+8783 | fetes | سُرَادِقٌ | grande tente, chapiteau | n | C1 | surādiq | سُرَادِقَاتٌ | نُصِبَ سُرَادِقٌ كَبِيرٌ لِحَفْلِ الزَّوَاجِ. | On a dressé un grand chapiteau pour le mariage.
+8785 | arts | عِمْلَاقٌ أَحَادِيُّ الْعَيْنِ | cyclope | n | C1 | ʿimlāq aḥādī al-ʿayn | - | ظَهَرَ عِمْلَاقٌ أَحَادِيُّ الْعَيْنِ فِي الْأُسْطُورَةِ. | Un géant cyclope est apparu dans la légende.
+8788 | caractere | مُنْتَقِمٌ | vengeur | n | C1 | muntaqim | مُنْتَقِمُونَ | ظَهَرَ الْبَطَلُ كَمُنْتَقِمٍ لِلْمَظْلُومِينَ. | Le héros est apparu comme un vengeur des opprimés.
+8867 | loisirs | كُشْتُبَانٌ | dé à coudre | n | C1 | kushtubān | - | وَضَعَتِ الْخَيَّاطَةُ الْكُشْتُبَانَ فِي إِصْبَعِهَا. | La couturière a mis le dé à coudre à son doigt.
+8751 | loisirs | رِهَانٌ | pari | n | C2 | rihān | رِهَانَاتٌ | خَسِرَ الرَّجُلُ الرِّهَانَ. | L'homme a perdu le pari.
+8766 | arts | كَالِيدُوسْكُوبٌ | kaléidoscope | n | C2 | kālīdūskūb | - | نَظَرَ الطِّفْلُ فِي الْكَالِيدُوسْكُوبِ بِدَهْشَةٍ. | L'enfant a regardé dans le kaléidoscope avec étonnement.
+2630 | maison | فِي الْبَيْتِ | à la maison, chez soi | adv | A1 | fī al-bayt | - | أَنَا فِي الْبَيْتِ الْآنَ. | Je suis à la maison maintenant.
+2631 | maison | فِي الْفِرَاشِ | au lit | adv | A1 | fī al-firāsh | - | الطِّفْلُ الْمَرِيضُ فِي الْفِرَاشِ. | L'enfant malade est au lit.
+2260 | maison | قَدَحٌ | mug, grande tasse | n | A2 | qadaḥ | أَقْدَاحٌ | شَرِبْتُ الشَّايَ فِي قَدَحٍ كَبِيرٍ. | J'ai bu le thé dans un grand mug.
+2363 | maison | بَيْتٌ ثَلْجِيٌّ | igloo | n | A2 | bayt thaljī | بُيُوتٌ ثَلْجِيَّةٌ | يَبْنِي الْأَسْكِيمُو بَيْتًا ثَلْجِيًّا. | Les Esquimaux construisent un igloo.
+2371 | maison | غَسْلُ الْأَطْبَاقِ | vaisselle (action de la laver) | n | A2 | ghasl al-aṭbāq | - | غَسْلُ الْأَطْبَاقِ عَمَلُ الْأَوْلَادِ بَعْدَ الْعَشَاءِ. | La vaisselle est le travail des enfants après le dîner.
+2447 | maison | حَامِلُ الْبَيْضِ | coquetier | n | A2 | ḥāmil al-bayḍ | - | وَضَعْتُ الْبَيْضَةَ فِي حَامِلِ الْبَيْضِ. | J'ai mis l'œuf dans le coquetier.
+2450 | maison | إِبْرِيقُ اللَّبَنِ | pot à lait | n | A2 | ibrīq al-laban | - | صَبَّتْ أُخْتِي اللَّبَنَ مِنْ إِبْرِيقِ اللَّبَنِ. | Ma sœur a versé du lait du pot à lait.
+2454 | maison | صُنْدُوقُ الْخُبْزِ | boîte à pain | n | A2 | ṣundūq al-khubz | - | نَحْفَظُ الْخُبْزَ فِي صُنْدُوقِ الْخُبْزِ. | Nous gardons le pain dans la boîte à pain.
+2464 | maison | آلَةُ الْقَهْوَةِ | cafetière électrique | n | A2 | āla al-qahwa | - | اِشْتَرَى أَبِي آلَةَ الْقَهْوَةِ لِلْمَطْبَخِ. | Mon père a acheté une cafetière pour la cuisine.
+2476 | maison | مِيزَانُ الْمَطْبَخِ | balance de cuisine | n | A2 | mīzān al-maṭbakh | مَوَازِينُ الْمَطْبَخِ | وَزَنَتْ أُمِّي الطَّحِينَ بِمِيزَانِ الْمَطْبَخِ. | Ma mère a pesé la farine avec la balance de cuisine.
+2477 | manger-boire | مُكَعَّبُ ثَلْجٍ | glaçon | n | A2 | mukaʿʿab thalj | مُكَعَّبَاتُ ثَلْجٍ | أَضَفْتُ مُكَعَّبَ ثَلْجٍ إِلَى الْعَصِيرِ. | J'ai ajouté un glaçon au jus.
+2627 | maison | اِعْتَنَى بِالْحَدِيقَةِ | jardiner, s'occuper du jardin | expr | A2 | iʿtanā bil-ḥadīqa | - | يَعْتَنِي جَدِّي بِالْحَدِيقَةِ كُلَّ صَبَاحٍ. | Mon grand-père s'occupe du jardin chaque matin.
+2628 | maison | اِسْتَخْدَمَ السُّلَّمَ | prendre l'escalier | expr | A2 | istakhdama as-sullam | - | اِسْتَخْدَمْنَا السُّلَّمَ لِأَنَّ الْمِصْعَدَ مُعَطَّلٌ. | Nous avons pris l'escalier parce que l'ascenseur est en panne.
+2239 | maison | اِقْتَسَمَ شَقَّةً | partager un appartement, être en colocation | expr | B1 | iqtasama shaqqa | - | اِقْتَسَمَ الطَّالِبَانِ شَقَّةً قُرْبَ الْجَامِعَةِ. | Les deux étudiants ont partagé un appartement près de l'université.
+2252 | maison | خِزَانَةٌ ذَاتُ أَدْرَاجٍ | commode | n | B1 | khizāna dhāt adrāj | خَزَائِنُ ذَاتُ أَدْرَاجٍ | وَضَعْتُ الثِّيَابَ فِي خِزَانَةٍ ذَاتِ أَدْرَاجٍ. | J'ai rangé les vêtements dans une commode.
+2269 | maison | بَيْتٌ مُنْفَصِلٌ | maison individuelle | n | B1 | bayt munfaṣil | بُيُوتٌ مُنْفَصِلَةٌ | يَسْكُنُ عَمِّي فِي بَيْتٍ مُنْفَصِلٍ. | Mon oncle habite dans une maison individuelle.
+2281 | maison | سَرِيرٌ ذُو طَابِقَيْنِ | lits superposés | n | B1 | sarīr dhū ṭābiqayn | أَسِرَّةٌ ذَاتُ طَابِقَيْنِ | يَنَامُ أَخِي فِي الطَّابِقِ الْأَعْلَى مِنَ السَّرِيرِ ذِي الطَّابِقَيْنِ. | Mon frère dort à l'étage du haut des lits superposés.
+2286 | religion | سَجَّادَةُ الصَّلَاةِ | tapis de prière | n | B1 | sajjāda aṣ-ṣalāh | سَجَّادَاتُ الصَّلَاةِ | فَرَشَ الْأَبُ سَجَّادَةَ الصَّلَاةِ نَحْوَ الْقِبْلَةِ. | Le père a déroulé le tapis de prière vers la qibla.
+2295 | maison | بَيْتٌ مِنْ طَابِقٍ وَاحِدٍ | maison de plain-pied | n | B1 | bayt min ṭābiq wāḥid | - | يُفَضِّلُ الْعَجُوزَانِ بَيْتًا مِنْ طَابِقٍ وَاحِدٍ. | Les deux vieillards préfèrent une maison de plain-pied.
+2308 | maison | مَوْقِدُ الطَّبْخِ | plaque de cuisson | n | B1 | mawqid aṭ-ṭabkh | مَوَاقِدُ الطَّبْخِ | وَضَعَتِ الْأُمُّ الْقِدْرَ عَلَى مَوْقِدِ الطَّبْخِ. | La mère a posé la marmite sur la plaque de cuisson.
+2326 | maison | مِقْبَضُ الْبَابِ | poignée de porte | n | B1 | miqbaḍ al-bāb | مَقَابِضُ الْبَابِ | أَدَارَ الضَّيْفُ مِقْبَضَ الْبَابِ. | L'invité a tourné la poignée de la porte.
+2329 | maison | إِنْذَارُ السَّرِقَةِ | alarme antivol | n | B1 | indhār as-sariqa | - | رَنَّ إِنْذَارُ السَّرِقَةِ فِي اللَّيْلِ. | L'alarme antivol a retenti dans la nuit.
+2330 | maison | جِهَازُ الِاتِّصَالِ الدَّاخِلِيِّ | interphone | n | B1 | jihāz al-ittiṣāl ad-dākhilī | - | ضَغَطَ الزَّائِرُ عَلَى جِهَازِ الِاتِّصَالِ الدَّاخِلِيِّ. | Le visiteur a appuyé sur l'interphone.
+2342 | maison | أَرِيكَةٌ سَرِيرِيَّةٌ | canapé-lit | n | B1 | arīka sarīriyya | أَرَائِكُ سَرِيرِيَّةٌ | نَامَ الضَّيْفُ عَلَى أَرِيكَةٍ سَرِيرِيَّةٍ. | L'invité a dormi sur un canapé-lit.
+2345 | maison | كُرْسِيٌّ بِلَا ظَهْرٍ | tabouret | n | B1 | kursī bilā ẓahr | كَرَاسِيُّ بِلَا ظَهْرٍ | جَلَسَ الصَّبِيُّ عَلَى كُرْسِيٍّ بِلَا ظَهْرٍ. | Le garçon s'est assis sur un tabouret.
+2348 | maison | طَاوِلَةُ تَغْيِيرِ الْحِفَاضَاتِ | table à langer | n | B1 | ṭāwila taghyīr al-ḥifāḍāt | - | وَضَعَتِ الْأُمُّ الرَّضِيعَ عَلَى طَاوِلَةِ تَغْيِيرِ الْحِفَاضَاتِ. | La mère a posé le bébé sur la table à langer.
+2350 | travail | مَكْتَبٌ مَنْزِلِيٌّ | bureau à domicile | n | B1 | maktab manzilī | مَكَاتِبُ مَنْزِلِيَّةٌ | تَعْمَلُ أُمِّي فِي مَكْتَبٍ مَنْزِلِيٍّ. | Ma mère travaille dans un bureau à domicile.
+2445 | maison | غِلَافٌ بِلَاسْتِيكِيٌّ | film alimentaire, film étirable | n | B1 | ghilāf bilāstīkī | - | غَطَّتِ الْأُمُّ الطَّبَقَ بِغِلَافٍ بِلَاسْتِيكِيٍّ. | La mère a couvert l'assiette avec du film alimentaire.
+2451 | maison | قَالَبُ الْكَعْكِ | moule à gâteau | n | B1 | qālab al-kaʿk | قَوَالِبُ الْكَعْكِ | صَبَّتْ أُمِّي الْعَجِينَ فِي قَالَبِ الْكَعْكِ. | Ma mère a versé la pâte dans le moule à gâteau.
+2456 | maison | قَاعِدَةُ الْكُوبِ | dessous de verre | n | B1 | qāʿida al-kūb | قَوَاعِدُ الْأَكْوَابِ | ضَعِ الْكُوبَ عَلَى قَاعِدَةِ الْكُوبِ. | Pose le verre sur le dessous de verre.
+2461 | maison | هَرَّاسَةُ الْبَطَاطَا | presse-purée | n | B1 | harrāsa al-baṭāṭā | - | هَرَسَتِ الْأُمُّ الْبَطَاطَا بِهَرَّاسَةِ الْبَطَاطَا. | La mère a écrasé les pommes de terre avec le presse-purée.
+2462 | maison | عَصَّارَةُ الثُّومِ | presse-ail | n | B1 | ʿaṣṣāra ath-thūm | - | اِسْتَعْمَلْتُ عَصَّارَةَ الثُّومِ فِي الْمَطْبَخِ. | J'ai utilisé le presse-ail dans la cuisine.
+2465 | maison | قِدْرٌ بَطِيءُ الطَّهْيِ | mijoteuse | n | B1 | qidr baṭīʾ aṭ-ṭahy | قُدُورٌ بَطِيئَةُ الطَّهْيِ | طَبَخَتْ جَدَّتِي اللَّحْمَ فِي قِدْرٍ بَطِيءِ الطَّهْيِ. | Ma grand-mère a cuit la viande dans une mijoteuse.
+2474 | maison | قَطَّاعَةُ الْعَجِينِ | emporte-pièce | n | B1 | qaṭṭāʿa al-ʿajīn | قَطَّاعَاتُ الْعَجِينِ | قَطَعَ الطِّفْلُ الْعَجِينَ بِقَطَّاعَةِ الْعَجِينِ. | L'enfant a découpé la pâte avec l'emporte-pièce.
+2505 | maison | عَدَّادُ الْكَهْرَبَاءِ | compteur électrique | n | B1 | ʿaddād al-kahrabāʾ | عَدَّادَاتُ الْكَهْرَبَاءِ | قَرَأَ الْمُوَظَّفُ عَدَّادَ الْكَهْرَبَاءِ. | L'employé a relevé le compteur électrique.
+2514 | maison | سُلَّمٌ صَغِيرٌ | escabeau | n | B1 | sullam ṣaghīr | سَلَالِمُ صَغِيرَةٌ | صَعِدَ الرَّجُلُ عَلَى سُلَّمٍ صَغِيرٍ لِيُصْلِحَ الْمِصْبَاحَ. | L'homme est monté sur un escabeau pour réparer la lampe.
+2548 | maison | قَزَمُ الْحَدِيقَةِ | nain de jardin | n | B1 | qazam al-ḥadīqa | أَقْزَامُ الْحَدِيقَةِ | وَضَعَ الْجَارُ قَزَمَ الْحَدِيقَةِ بِجَانِبِ الْبَابِ. | Le voisin a posé un nain de jardin près de la porte.
+2608 | maison | مِصْبَاحُ الْمَدْخَلِ | lumière de l'entrée | n | B1 | miṣbāḥ al-madkhal | مَصَابِيحُ الْمَدْخَلِ | أَضَاءَ أَبِي مِصْبَاحَ الْمَدْخَلِ. | Mon père a allumé la lumière de l'entrée.
+2617 | maison | خَزَّانُ الْمَاءِ | réservoir d'eau, cuve | n | B1 | khazzān al-māʾ | خَزَّانَاتُ الْمَاءِ | اِمْتَلَأَ خَزَّانُ الْمَاءِ عَلَى السَّطْحِ. | Le réservoir d'eau sur le toit s'est rempli.
+2623 | maison | وَفَّرَ مَسَاحَةً | gagner de la place | expr | B1 | waffara masāḥa | - | وَفَّرْنَا مَسَاحَةً بِشِرَاءِ سَرِيرٍ صَغِيرٍ. | Nous avons gagné de la place en achetant un petit lit.
+2626 | maison | أَسْدَلَ السَّتَائِرَ | tirer les rideaux | expr | B1 | asdala as-satāʾir | - | أَسْدَلَتِ الْأُمُّ السَّتَائِرَ قَبْلَ النَّوْمِ. | La mère a tiré les rideaux avant de dormir.
+2636 | maison | مُكَيَّفٌ | climatisé | adj | B1 | mukayyaf | مُكَيَّفَةٌ | الْغُرْفَةُ مُكَيَّفَةٌ فِي الصَّيْفِ. | La chambre est climatisée en été.
+2303 | maison | أَلْوَاحُ الْأَرْضِيَّةِ | lattes du plancher | n | B2 | alwāḥ al-arḍiyya | - | صَرَّتْ أَلْوَاحُ الْأَرْضِيَّةِ تَحْتَ قَدَمَيْهِ. | Les lattes du plancher ont grincé sous ses pieds.
+2320 | fetes | حَفْلَةُ الْمَنْزِلِ الْجَدِيدِ | pendaison de crémaillère | n | B2 | ḥafla al-manzil al-jadīd | - | دَعَانَا جَارُنَا إِلَى حَفْلَةِ الْمَنْزِلِ الْجَدِيدِ. | Notre voisin nous a invités à sa pendaison de crémaillère.
+2324 | maison | دَرَابْزِينٌ | rampe d'escalier, balustrade | n | B2 | darābzīn | دَرَابْزِينَاتٌ | أَمْسَكَ الطِّفْلُ بِالدَّرَابْزِينِ وَهُوَ يَنْزِلُ. | L'enfant s'est tenu à la rampe en descendant.
+2332 | maison | غُرْفَةُ التَّخْزِينِ | débarras, petite pièce de rangement | n | B2 | ghurfa at-takhzīn | غُرَفُ التَّخْزِينِ | وَضَعْنَا الصَّنَادِيقَ فِي غُرْفَةِ التَّخْزِينِ. | Nous avons mis les caisses dans le débarras.
+2333 | maison | مَخْزَنُ الْمُؤَنِ | garde-manger, cellier | n | B2 | makhzan al-muʾan | مَخَازِنُ الْمُؤَنِ | حَفِظَتِ الْأُمُّ الْعَدَسَ فِي مَخْزَنِ الْمُؤَنِ. | La mère a gardé les lentilles dans le garde-manger.
+2341 | maison | لَوْحُ رَأْسِ السَّرِيرِ | tête de lit | n | B2 | lawḥ raʾs as-sarīr | أَلْوَاحُ رَأْسِ السَّرِيرِ | عَلَّقْنَا صُورَةً فَوْقَ لَوْحِ رَأْسِ السَّرِيرِ. | Nous avons accroché un tableau au-dessus de la tête de lit.
+2343 | maison | كُرْسِيٌّ قَابِلٌ لِلِاسْتِلْقَاءِ | fauteuil inclinable | n | B2 | kursī qābil lil-istilqāʾ | - | يَنَامُ جَدِّي عَلَى كُرْسِيٍّ قَابِلٍ لِلِاسْتِلْقَاءِ. | Mon grand-père dort dans un fauteuil inclinable.
+2346 | maison | مِسْنَدُ الْقَدَمَيْنِ | repose-pieds | n | B2 | misnad al-qadamayn | - | وَضَعَتِ الْعَجُوزُ قَدَمَيْهَا عَلَى مِسْنَدِ الْقَدَمَيْنِ. | La vieille dame a posé ses pieds sur le repose-pieds.
+2354 | maison | شَقَّةٌ مِنْ طَابِقَيْنِ | duplex | n | B2 | shaqqa min ṭābiqayn | - | سَكَنَتِ الْأُسْرَةُ فِي شَقَّةٍ مِنْ طَابِقَيْنِ. | La famille habitait un duplex.
+2359 | societe | مَأْوًى لِلْمُشَرَّدِينَ | foyer pour sans-abri | n | B2 | maʾwā lil-musharradīn | - | يَجِدُ الْفُقَرَاءُ طَعَامًا فِي مَأْوًى لِلْمُشَرَّدِينَ. | Les pauvres trouvent de la nourriture dans un foyer pour sans-abri.
+2375 | maison | دِفْءٌ مَنْزِلِيٌّ | confort douillet, chaleur du foyer | n | B2 | difʾ manzilī | - | نَشْعُرُ بِدِفْءٍ مَنْزِلِيٍّ عِنْدَ جَدَّتِي. | Nous ressentons la chaleur du foyer chez ma grand-mère.
+2381 | maison | خُرْطُومُ الْمَاءِ | tuyau d'arrosage | n | B2 | khurṭūm al-māʾ | خَرَاطِيمُ الْمَاءِ | سَقَى جَدِّي الْأَزْهَارَ بِخُرْطُومِ الْمَاءِ. | Mon grand-père a arrosé les fleurs avec le tuyau d'arrosage.
+2397 | maison | غِطَاءُ الْمِصْبَاحِ | abat-jour | n | B2 | ghiṭāʾ al-miṣbāḥ | أَغْطِيَةُ الْمَصَابِيحِ | غَيَّرْنَا غِطَاءَ الْمِصْبَاحِ فِي الصَّالَةِ. | Nous avons changé l'abat-jour du salon.
+2453 | maison | حَامِلُ الْخُبْزِ الْمُحَمَّصِ | porte-toasts | n | B2 | ḥāmil al-khubz al-muḥammaṣ | - | وَضَعَتِ الْأُخْتُ الْخُبْزَ الْمُحَمَّصَ فِي حَامِلِ الْخُبْزِ. | La sœur a mis les toasts dans le porte-toasts.
+517 | caractere | عِفْرِيتٌ | ifrit, démon (au figuré : petit diable) | n | C1 | ʿifrīt | عَفَارِيتُ | هٰذَا الْوَلَدُ عِفْرِيتٌ صَغِيرٌ لَا يَهْدَأُ. | Ce garçon est un petit diable qui ne tient pas en place.
+8694 | manger-boire | هُوتْ دُوغْ | hot-dog | n | A1 | hūt dūgh | - | أَكَلَ الصَّبِيُّ هُوتْ دُوغْ فِي الْمَعْرِضِ. | Le garçon a mangé un hot-dog à la foire.
+8684 | loisirs | فُوتْبُولُ الطَّاوِلَةِ | baby-foot | n | A2 | fūtbūl aṭ-ṭāwila | - | لَعِبْنَا فُوتْبُولَ الطَّاوِلَةِ فِي النَّادِي. | Nous avons joué au baby-foot au club.
+8686 | loisirs | أَرْضُ الْمَعْرِضِ | champ de foire, terrain de foire | n | B1 | arḍ al-maʿriḍ | - | اِزْدَحَمَتْ أَرْضُ الْمَعْرِضِ بِالزُّوَّارِ. | Le champ de foire était plein de visiteurs.
+8707 | loisirs | لُعْبَةُ تَتَبُّعِ الْأَثَرِ | jeu de piste | n | B1 | luʿba tatabbuʿ al-athar | - | نَظَّمَ الْكَشَّافُونَ لُعْبَةَ تَتَبُّعِ الْأَثَرِ فِي الْغَابَةِ. | Les scouts ont organisé un jeu de piste dans la forêt.
+8710 | loisirs | تَنَكُّرٌ بِأَزْيَاءِ الشَّخْصِيَّاتِ | cosplay | n | B1 | tanakkur bi-azyāʾ ash-shakhṣiyyāt | - | يُحِبُّ أَخِي التَّنَكُّرَ بِأَزْيَاءِ الشَّخْصِيَّاتِ. | Mon frère aime le cosplay.
+8825 | sport | الْجُولْفُ الْمُصَغَّرُ | minigolf | n | B1 | al-jūlf al-muṣaghghar | - | لَعِبَ الْأَطْفَالُ الْجُولْفَ الْمُصَغَّرَ فِي الْحَدِيقَةِ. | Les enfants ont joué au minigolf dans le parc.
+8827 | sport | بَيْنْتْبُولْ | paintball | n | B1 | baynt būl | - | لَعِبْنَا بَيْنْتْبُولْ فِي الْغَابَةِ. | Nous avons joué au paintball dans la forêt.
+8609 | loisirs | حَاكَ بِالسِّنَّارَةِ | faire du crochet | expr | B2 | ḥāka bis-sinnāra | - | تَحُوكُ أُمِّي بِالسِّنَّارَةِ غِطَاءً لِلسَّرِيرِ. | Ma mère fait au crochet un couvre-lit.
+8696 | medias | مُشَاهَدَةٌ مُتَوَاصِلَةٌ | visionnage en rafale | n | B2 | mushāhada mutawāṣila | - | أَتْعَبَتْنِي الْمُشَاهَدَةُ الْمُتَوَاصِلَةُ لِلْمُسَلْسَلِ. | Le visionnage en rafale de la série m'a fatigué.
+8735 | loisirs | أُرْجُوحَةُ التَّوَازُنِ | tapecul, bascule | n | B2 | urjūḥa at-tawāzun | - | يَلْعَبُ الطِّفْلَانِ عَلَى أُرْجُوحَةِ التَّوَازُنِ. | Les deux enfants jouent sur la bascule.
+8791 | medias | بَاثٌّ مُبَاشِرٌ | diffuseur en direct, streamer | n | B2 | bāthth mubāshir | بَاثُّونَ مُبَاشِرُونَ | يَلْعَبُ الْبَاثُّ الْمُبَاشِرُ أَمَامَ مُتَابِعِيهِ. | Le streamer joue devant ses abonnés.
+8823 | loisirs | مَلْعَبٌ دَاخِلِيٌّ مُبَطَّنٌ | aire de jeux intérieure rembourrée | n | B2 | malʿab dākhilī mubaṭṭan | - | يَزْحَفُ الرُّضَّعُ فِي الْمَلْعَبِ الدَّاخِلِيِّ الْمُبَطَّنِ. | Les bébés rampent dans l'aire de jeux rembourrée.
+8616 | loisirs | اِشْتَغَلَ بِالْأَعْمَالِ الْيَدَوِيَّةِ | bricoler | expr | C1 | ishtaghala bil-aʿmāl al-yadawiyya | - | يَشْتَغِلُ أَبِي بِالْأَعْمَالِ الْيَدَوِيَّةِ فِي نِهَايَةِ الْأُسْبُوعِ. | Mon père bricole le week-end.
+8754 | religion | مُرِيدٌ | fervent adepte, disciple | n | C1 | murīd | مُرِيدُونَ | أَحَاطَ الْمُرِيدُونَ بِشَيْخِهِمْ. | Les adeptes entouraient leur maître.
+8760 | loisirs | سَحْبُ الْجَوَائِزِ | tombola, tirage de prix | n | C1 | saḥb al-jawāʾiz | - | أُجْرِيَ سَحْبُ الْجَوَائِزِ فِي نِهَايَةِ الْحَفْلِ. | La tombola a eu lieu à la fin de la fête.
+8763 | arts | عَرْضٌ ضَخْمٌ | grand spectacle | n | C2 | ʿarḍ ḍakhm | عُرُوضٌ ضَخْمَةٌ | قُدِّمَ عَرْضٌ ضَخْمٌ فِي الْمَلْعَبِ. | Un grand spectacle a été présenté dans le stade.
+2315 | maison | أَعْمَالُ الْإِصْلَاحِ | réparations, travaux | n | B1 | aʿmāl al-iṣlāḥ | - | تَسْتَمِرُّ أَعْمَالُ الْإِصْلَاحِ فِي الْبَيْتِ شَهْرًا. | Les travaux dans la maison durent un mois.
+2471 | maison | قَالَبُ الْمَافِنِ | moule à muffins | n | B1 | qālab al-māfin | قَوَالِبُ الْمَافِنِ | دَهَنَتِ الْأُمُّ قَالَبَ الْمَافِنِ بِالزُّبْدَةِ. | La mère a beurré le moule à muffins.
+2270 | maison | بَيْتٌ مُلَاصِقٌ لِبَيْتٍ آخَرَ | maison jumelée | n | B2 | bayt mulāṣiq li-bayt ākhar | - | نَسْكُنُ فِي بَيْتٍ مُلَاصِقٍ لِبَيْتٍ آخَرَ. | Nous habitons dans une maison jumelée.
+2271 | maison | بَيْتٌ ضِمْنَ صَفٍّ مِنَ الْبُيُوتِ | maison mitoyenne en rangée | n | B2 | bayt ḍimna ṣaff min al-buyūt | - | اِشْتَرَيْنَا بَيْتًا ضِمْنَ صَفٍّ مِنَ الْبُيُوتِ. | Nous avons acheté une maison mitoyenne en rangée.
+2368 | maison | قَصْرٌ رِيفِيٌّ | manoir | n | B2 | qaṣr rīfī | قُصُورٌ رِيفِيَّةٌ | وَرِثَ الرَّجُلُ قَصْرًا رِيفِيًّا قَدِيمًا. | L'homme a hérité d'un vieux manoir.

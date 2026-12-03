@@ -48,7 +48,7 @@ ar:coran:sabil | سَبِيلٌ | voie, chemin | n | B1 | sabīl | سُبُلٌ 
 ar:coran:zalama | ظَلَمَ | être injuste, opprimer | v | B1 | ẓalama | يَظْلِمُ · ظُلْمٌ | ظَلَمَ الْحَاكِمُ النَّاسَ. | Le gouverneur a été injuste envers les gens.
 ar:coran:kafara | كَفَرَ | ne pas croire ; être ingrat | v | B1 | kafara | يَكْفُرُ · كُفْرٌ | كَفَرَ الْغَنِيُّ بِنِعْمَةِ رَبِّهِ. | Le riche a été ingrat envers le bienfait de son Seigneur.
 ar:coran:hada | هَدَى | guider | v | B1 | hadā | يَهْدِي · هِدَايَةٌ | هَدَى الْمُعَلِّمُ الطَّالِبَ إِلَى الطَّرِيقِ. | Le maître a guidé l'élève vers le chemin.
-ar:coran:batil | بَاطِلٌ | faux, vain ; fausseté, vanité | n | B1 | bāṭil | أَبَاطِيلُ | الْبَاطِلُ لَا يَدُومُ. | Le faux ne dure pas.
+ar:coran:batil | بَاطِلٌ | faux, vain ; fausseté, vanité ; non valide, invalide | n | B1 | bāṭil | أَبَاطِيلُ | الْبَاطِلُ لَا يَدُومُ. | Le faux ne dure pas.
 ar:coran:ajr | أَجْرٌ | récompense, salaire | n | B1 | ajr | أُجُورٌ | يَأْخُذُ الْعَامِلُ أَجْرَهُ فِي نِهَايَةِ الشَّهْرِ. | L'ouvrier reçoit son salaire à la fin du mois.
 ar:coran:rahma | رَحْمَةٌ | miséricorde | n | B1 | raḥma | - | فِي قَلْبِ الْأُمِّ رَحْمَةٌ. | Il y a de la miséricorde dans le cœur de la mère.
 ar:coran:arsala | أَرْسَلَ | envoyer | v | B1 | arsala | يُرْسِلُ · إِرْسَالٌ | أَرْسَلَ الْأَبُ رِسَالَةً إِلَى ابْنِهِ. | Le père a envoyé une lettre à son fils.

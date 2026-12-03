@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Les verbes de tous les jours » (446 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Les verbes de tous les jours » (544 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_VERBES = themeArUnifie(
@@ -41,11 +41,11 @@ ar:frequence:hakama | حَكَمَ | gouverner, juger | v | A1 | ḥakama | يَ
 ar:frequence:halla | حَلَّ | résoudre, descendre, arriver | v | A1 | ḥalla | يَحُلُّ · حَلٌّ | حَلَّ الطَّالِبُ الْمَسْأَلَةَ بِسُهُولَةٍ. | L'élève a résolu le problème facilement.
 ar:frequence:daama | دَعَمَ | soutenir, appuyer | v | A1 | daʿama | يَدْعَمُ · دَعْمٌ | دَعَمَ الْأَبُ اِبْنَهُ فِي دِرَاسَتِهِ. | Le père a soutenu son fils dans ses études.
 ar:frequence:rafada | رَفَضَ | refuser | v | A1 | rafaḍa | يَرْفُضُ · رَفْضٌ | رَفَضَ الْوَلَدُ أَنْ يَأْكُلَ. | Le garçon a refusé de manger.
-ar:frequence:rafaa | رَفَعَ | lever, élever | v | A1 | rafaʿa | يَرْفَعُ · رَفْعٌ | رَفَعَ الطَّالِبُ يَدَهُ لِيَسْأَلَ. | L'élève a levé la main pour poser une question.
+ar:frequence:rafaa | رَفَعَ | lever, élever ; hisser | v | A1 | rafaʿa | يَرْفَعُ · رَفْعٌ | رَفَعَ الطَّالِبُ يَدَهُ لِيَسْأَلَ. | L'élève a levé la main pour poser une question.
 ar:frequence:zada | زَادَ | augmenter, ajouter | v | A1 | zāda | يَزِيدُ · زِيَادَةٌ | زَادَ سِعْرُ الْخُبْزِ هٰذَا الشَّهْرَ. | Le prix du pain a augmenté ce mois-ci.
 ar:frequence:zahara | ظَهَرَ | apparaître | v | A1 | ẓahara | يَظْهَرُ · ظُهُورٌ | ظَهَرَ الْقَمَرُ بَعْدَ الْغُرُوبِ. | La lune est apparue après le coucher du soleil.
-ar:frequence:balagha | بَلَغَ | atteindre, parvenir à | v | A1 | balagha | يَبْلُغُ · بُلُوغٌ | بَلَغَ الْوَلَدُ الْعَاشِرَةَ مِنْ عُمُرِهِ. | Le garçon a atteint l'âge de dix ans.
-ar:frequence:taraha | طَرَحَ | proposer, soumettre, jeter | v | A1 | ṭaraḥa | يَطْرَحُ · طَرْحٌ | طَرَحَ الطَّالِبُ فِكْرَةً جَدِيدَةً فِي الْجَلْسَةِ. | L'étudiant a proposé une idée nouvelle pendant la séance.
+ar:frequence:balagha | بَلَغَ | atteindre, parvenir à ; s'élever à (un montant) | v | A1 | balagha | يَبْلُغُ · بُلُوغٌ | بَلَغَ الْوَلَدُ الْعَاشِرَةَ مِنْ عُمُرِهِ. | Le garçon a atteint l'âge de dix ans.
+ar:frequence:taraha | طَرَحَ | proposer, soumettre, jeter ; soustraire | v | A1 | ṭaraḥa | يَطْرَحُ · طَرْحٌ | طَرَحَ الطَّالِبُ فِكْرَةً جَدِيدَةً فِي الْجَلْسَةِ. | L'étudiant a proposé une idée nouvelle pendant la séance.
 ar:frequence:nataja | نَتَجَ | résulter, naître | v | A1 | nataja | يَنْتُجُ · نُتُوجٌ | نَتَجَ الْحَادِثُ عَنْ سُرْعَةِ السَّائِقِ. | L'accident a résulté de la vitesse du conducteur.
 ar:frequence:ata | أَتَى | venir | v | A1 | atā | يَأْتِي · إِتْيَانٌ | أَتَى الضَّيْفُ مِنْ بَعِيدٍ. | L'invité est venu de loin.
 ar:frequence:dara | دَارَ | tourner, se dérouler | v | A1 | dāra | يَدُورُ · دَوَرَانٌ | تَدُورُ الْأَرْضُ حَوْلَ الشَّمْسِ. | La Terre tourne autour du soleil.
@@ -53,14 +53,14 @@ ar:verbes:nama | نَامَ | dormir | v | A1 | nāma | يَنَامُ · نَو
 ar:loisirs:laiba | لَعِبَ | jouer | v | A1 | laʿiba | يَلْعَبُ · لَعِبٌ | يَلْعَبُ الْأَوْلَادُ فِي الْحَدِيقَةِ. | Les garçons jouent dans le jardin.
 ar:loisirs:jara | جَرَى | courir | v | A1 | jarā | يَجْرِي · جَرْيٌ | يَجْرِي الطِّفْلُ خَلْفَ الْكُرَةِ. | L'enfant court derrière le ballon.
 ar:verbes:badaa | بَدَأَ | commencer | v | A2 | badaʾa | يَبْدَأُ · بَدْءٌ | بَدَأَ الدَّرْسُ فِي الصَّبَاحِ. | Le cours a commencé le matin.
-ar:verbes:baqiya | بَقِيَ | rester | v | A2 | baqiya | يَبْقَى · بَقَاءٌ | بَقِيَ الضَّيْفُ عِنْدَنَا يَوْمًا. | L'invité est resté chez nous un jour.
+ar:verbes:baqiya | بَقِيَ | rester ; subsister, demeurer | v | A2 | baqiya | يَبْقَى · بَقَاءٌ | بَقِيَ الضَّيْفُ عِنْدَنَا يَوْمًا. | L'invité est resté chez nous un jour.
 ar:verbes:hamala | حَمَلَ | porter | v | A2 | ḥamala | يَحْمِلُ · حَمْلٌ | حَمَلَ الرَّجُلُ حَقِيبَةً ثَقِيلَةً. | L'homme a porté un sac lourd.
 ar:verbes:waada | وَعَدَ | promettre | v | A2 | waʿada | يَعِدُ · وَعْدٌ | وَعَدَنِي أَبِي بِهَدِيَّةٍ. | Mon père m'a promis un cadeau.
 ar:verbes:saida | صَعِدَ | monter | v | A2 | ṣaʿida | يَصْعَدُ · صُعُودٌ | صَعِدَ الْوَلَدُ إِلَى السَّطْحِ. | Le garçon est monté sur le toit.
 ar:frequence:wajaba | وَجَبَ | être obligatoire, devoir | v | A2 | wajaba | يَجِبُ · وُجُوبٌ | وَجَبَ عَلَى الْمُسْلِمِ أَنْ يَصُومَ رَمَضَانَ. | Il est obligatoire pour le musulman de jeûner le mois de Ramadan.
 ar:frequence:khadama | خَدَمَ | servir | v | A2 | khadama | يَخْدُمُ · خِدْمَةٌ | خَدَمَ الرَّجُلُ وَطَنَهُ بِإِخْلَاصٍ. | L'homme a servi sa patrie avec sincérité.
 ar:frequence:rabiha | رَبِحَ | gagner (un profit) | v | A2 | rabiḥa | يَرْبَحُ · رِبْحٌ | رَبِحَ التَّاجِرُ مَالًا كَثِيرًا. | Le commerçant a gagné beaucoup d'argent.
-ar:frequence:sabaqa | سَبَقَ | devancer, précéder | v | A2 | sabaqa | يَسْبِقُ · سَبْقٌ | سَبَقَ أَخِي الْجَمِيعَ فِي السِّبَاقِ. | Mon frère a devancé tout le monde dans la course.
+ar:frequence:sabaqa | سَبَقَ | devancer, précéder ; distancer | v | A2 | sabaqa | يَسْبِقُ · سَبْقٌ | سَبَقَ أَخِي الْجَمِيعَ فِي السِّبَاقِ. | Mon frère a devancé tout le monde dans la course.
 ar:emotions:shakara | شَكَرَ | remercier | v | A2 | shakara | يَشْكُرُ · شُكْرٌ | شَكَرْتُ الْمُعَلِّمَ. | J'ai remercié le professeur.
 ar:frequence:sanaa | صَنَعَ | fabriquer, faire | v | A2 | ṣanaʿa | يَصْنَعُ · صُنْعٌ | صَنَعَ النَّجَّارُ طَاوِلَةً مِنَ الْخَشَبِ. | Le menuisier a fabriqué une table en bois.
 ar:frequence:aqada | عَقَدَ | conclure, tenir (une réunion), nouer | v | A2 | ʿaqada | يَعْقِدُ · عَقْدٌ | عَقَدَتِ الشَّرِكَةُ صَفْقَةً جَدِيدَةً. | L'entreprise a conclu un nouveau marché.
@@ -97,12 +97,12 @@ ar:frequence:haraqa | حَرَقَ | brûler | v | A2 | ḥaraqa | يَحْرِ�
 ar:frequence:hasama | حَسَمَ | trancher, régler | v | A2 | ḥasama | يَحْسِمُ · حَسْمٌ | حَسَمَ الْقَاضِي الْخِلَافَ بَيْنَ الْأَخَوَيْنِ. | Le juge a tranché le différend entre les deux frères.
 ar:frequence:haka | حَكَى | raconter | v | A2 | ḥakā | يَحْكِي · حِكَايَةٌ | حَكَتِ الْجَدَّةُ قِصَّةً لِلْأَحْفَادِ. | La grand-mère a raconté une histoire à ses petits-enfants.
 ar:frequence:khada | خَاضَ | s'engager dans, plonger dans | v | A2 | khāḍa | يَخُوضُ · خَوْضٌ | خَاضَ الْفَرِيقُ مُبَارَاةً صَعْبَةً. | L'équipe s'est engagée dans un match difficile.
-ar:frequence:saa | سَاءَ | être mauvais, déplaire | v | A2 | sāʾa | يَسُوءُ · سُوءٌ | سَاءَتْ حَالَةُ الطَّقْسِ فِي اللَّيْلِ. | Le temps s'est dégradé pendant la nuit.
+ar:frequence:saa | سَاءَ | être mauvais, déplaire ; contrarier, peiner | v | A2 | sāʾa | يَسُوءُ · سُوءٌ | سَاءَتْ حَالَةُ الطَّقْسِ فِي اللَّيْلِ. | Le temps s'est dégradé pendant la nuit.
 ar:frequence:sahaba | سَحَبَ | tirer, retirer | v | A2 | saḥaba | يَسْحَبُ · سَحْبٌ | سَحَبَ الْعَامِلُ الْحَبْلَ بِقُوَّةٍ. | L'ouvrier a tiré la corde avec force.
 ar:frequence:salaba | سَلَبَ | dépouiller, voler | v | A2 | salaba | يَسْلُبُ · سَلْبٌ | سَلَبَ اللِّصُّ الرَّجُلَ مَالَهُ. | Le voleur a dépouillé l'homme de son argent.
 ar:frequence:shatama | شَتَمَ | injurier | v | A2 | shatama | يَشْتِمُ · شَتْمٌ | لَا تَشْتِمْ أَحَدًا يَا وَلَدُ. | N'injurie personne, mon garçon.
 ar:frequence:shadda | شَدَّ | tirer, serrer | v | A2 | shadda | يَشُدُّ · شَدٌّ | شَدَّ الْوَلَدُ الْحَبْلَ بِيَدَيْهِ. | Le garçon a tiré la corde de ses deux mains.
-ar:frequence:sagha | صَاغَ | formuler, forger | v | A2 | ṣāgha | يَصُوغُ · صِيَاغَةٌ | صَاغَ الشَّاعِرُ كَلَامَهُ فِي أَبْيَاتٍ جَمِيلَةٍ. | Le poète a formulé ses paroles en beaux vers.
+ar:frequence:sagha | صَاغَ | formuler, forger ; élaborer | v | A2 | ṣāgha | يَصُوغُ · صِيَاغَةٌ | صَاغَ الشَّاعِرُ كَلَامَهُ فِي أَبْيَاتٍ جَمِيلَةٍ. | Le poète a formulé ses paroles en beaux vers.
 ar:frequence:daqa | ضَاقَ | devenir étroit, être à l'étroit | v | A2 | ḍāqa | يَضِيقُ · ضِيقٌ | ضَاقَتِ الْغُرْفَةُ بِالضُّيُوفِ. | La pièce est devenue trop étroite pour les invités.
 ar:frequence:taba | طَابَ | être bon, être agréable | v | A2 | ṭāba | يَطِيبُ · طِيبٌ | طَابَ لِي الْعَيْشُ فِي هٰذِهِ الْمَدِينَةِ. | J'ai trouvé agréable de vivre dans cette ville.
 ar:frequence:tabaa-imprimer | طَبَعَ | imprimer, sceller | v | A2 | ṭabaʿa | يَطْبَعُ · طَبْعٌ | طَبَعَتِ الْمَطْبَعَةُ الْكِتَابَ الْجَدِيدَ. | L'imprimerie a imprimé le nouveau livre.
@@ -120,7 +120,7 @@ ar:frequence:bata | بَاتَ | passer la nuit, devenir | v | A2 | bāta | يَ
 ar:frequence:shamila | شَمِلَ | inclure, englober | v | A2 | shamila | يَشْمَلُ · شُمُولٌ | يَشْمَلُ الْعَرْضُ الْإِقَامَةَ وَالطَّعَامَ. | L'offre comprend l'hébergement et les repas.
 ar:frequence:bada | بَدَا | paraître, sembler | v | A2 | badā | يَبْدُو · بُدُوٌّ | يَبْدُو الطَّقْسُ جَمِيلًا الْيَوْمَ. | Le temps paraît beau aujourd'hui.
 ar:verbes:talaba | طَلَبَ | demander, solliciter | v | A2 | ṭalaba | يَطْلُبُ · طَلَبٌ | طَلَبَ الطَّالِبُ كِتَابًا. | L'étudiant a demandé un livre.
-ar:verbes:zahafa | زَحَفَ | ramper, avancer à quatre pattes | v | A2 | zaḥafa | يَزْحَفُ · زَحْفٌ | زَحَفَ الطِّفْلُ نَحْوَ أُمِّهِ. | L'enfant a rampé vers sa mère.
+ar:verbes:zahafa | زَحَفَ | ramper, avancer à quatre pattes ; avancer très lentement | v | A2 | zaḥafa | يَزْحَفُ · زَحْفٌ | زَحَفَ الطِّفْلُ نَحْوَ أُمِّهِ. | L'enfant a rampé vers sa mère.
 ar:verbes:ghafa | غَفَا | s'assoupir, s'endormir | v | A2 | ghafā | يَغْفُو · غَفْوٌ | غَفَا الطِّفْلُ فِي حِضْنِ أُمِّهِ. | L'enfant s'est assoupi dans les bras de sa mère.
 ar:verbes:shahana | شَحَنَ | charger (une batterie), expédier | v | A2 | shaḥana | يَشْحَنُ · شَحْنٌ | شَحَنْتُ هَاتِفِي قَبْلَ النَّوْمِ. | J'ai chargé mon téléphone avant de dormir.
 ar:verbes:mazaha | مَزَحَ | plaisanter | v | A2 | mazaḥa | يَمْزَحُ · مُزَاحٌ | كَانَ أَبِي يَمْزَحُ مَعَنَا كَثِيرًا. | Mon père plaisantait beaucoup avec nous.
@@ -131,17 +131,19 @@ ar:verbes:irtakaba-khataan | اِرْتَكَبَ خَطَأً | faire une erreu
 ar:verbes:qala-al-haqiqa | قَالَ الْحَقِيقَةَ | dire la vérité | expr | A2 | qāla al-ḥaqīqa | - | قَالَ الْوَلَدُ الْحَقِيقَةَ لِأُمِّهِ. | Le garçon a dit la vérité à sa mère.
 ar:verbes:ahraza-taqadduman | أَحْرَزَ تَقَدُّمًا | faire des progrès | expr | A2 | aḥraza taqadduman | - | أَحْرَزَ الطَّالِبُ تَقَدُّمًا وَاضِحًا فِي الْعَرَبِيَّةِ. | L'élève a fait des progrès nets en arabe.
 ar:verbes:qaddama-nasiha | قَدَّمَ نَصِيحَةً | donner un conseil | expr | A2 | qaddama naṣīḥa | - | قَدَّمَ لِي صَدِيقِي نَصِيحَةً مُفِيدَةً. | Mon ami m'a donné un conseil utile.
-ar:verbes:katama-as-sirr | كَتَمَ السِّرَّ | garder un secret | expr | A2 | katama as-sirr | - | كَتَمَتِ الْبِنْتُ السِّرَّ عَنْ أُمِّهَا. | La fille a gardé le secret vis-à-vis de sa mère.
+ar:verbes:katama-as-sirr | كَتَمَ السِّرَّ | garder un secret ; garder secret | expr | A2 | katama as-sirr | - | كَتَمَتِ الْبِنْتُ السِّرَّ عَنْ أُمِّهَا. | La fille a gardé le secret vis-à-vis de sa mère.
 ar:verbes:qaddama-iqtirahan | قَدَّمَ اقْتِرَاحًا | faire une suggestion | expr | A2 | qaddama iqtirāḥan | - | قَدَّمَ التِّلْمِيذُ اقْتِرَاحًا لِلْمُعَلِّمِ. | L'élève a fait une suggestion au maître.
 ar:verbes:qataa-wadan | قَطَعَ وَعْدًا | faire une promesse | expr | A2 | qaṭaʿa waʿdan | - | قَطَعَ أَبِي وَعْدًا بِزِيَارَتِنَا. | Mon père a promis de nous rendre visite.
 ar:verbes:tamanna-umniyya | تَمَنَّى أُمْنِيَةً | formuler un souhait, faire un vœu | expr | A2 | tamannā umniyya | - | تَمَنَّى الْوَلَدُ أُمْنِيَةً غَالِيَةً: أَنْ يَصِيرَ طَبِيبًا. | Le garçon a formulé un souhait cher : devenir médecin.
 ar:verbes:halla-mushkila | حَلَّ مُشْكِلَةً | résoudre un problème | expr | A2 | ḥalla mushkila | - | حَلَّ الْمُهَنْدِسُ الْمُشْكِلَةَ بِسُرْعَةٍ. | L'ingénieur a résolu le problème rapidement.
-ar:verbes:zanna | ظَنَّ | penser, supposer | v | B1 | ẓanna | يَظُنُّ · ظَنٌّ | ظَنَنْتُ أَنَّ الْبَابَ مَفْتُوحٌ. | J'ai cru que la porte était ouverte.
+ar:verbes:badhala-juhdan | بَذَلَ جُهْدًا | faire un effort | expr | A2 | badhala juhdan | - | بَذَلَ الطَّالِبُ جُهْدًا كَبِيرًا قَبْلَ الِامْتِحَانِ. | L'élève a fait un grand effort avant l'examen.
+ar:verbes:asda-nasiha | أَسْدَى نَصِيحَةً | donner des conseils, prodiguer un conseil | expr | A2 | asdā naṣīḥa | - | أَسْدَى إِلَيَّ جَدِّي نَصِيحَةً غَالِيَةً. | Mon grand-père m'a prodigué un précieux conseil.
+ar:verbes:zanna | ظَنَّ | penser, supposer ; prendre pour, tenir pour | v | B1 | ẓanna | يَظُنُّ · ظَنٌّ | ظَنَنْتُ أَنَّ الْبَابَ مَفْتُوحٌ. | J'ai cru que la porte était ouverte.
 ar:verbes:radda | رَدَّ | répondre, rendre | v | B1 | radda | يَرُدُّ · رَدٌّ | رَدَّ الطَّالِبُ عَلَى السُّؤَالِ. | L'élève a répondu à la question.
 ar:frequence:daa | ضَاعَ | se perdre | v | B1 | ḍāʿa | يَضِيعُ · ضَيَاعٌ | ضَاعَ مِفْتَاحِي فِي الْمَدْرَسَةِ. | Ma clé s'est perdue à l'école.
 ar:frequence:kasara | كَسَرَ | casser, briser | v | B1 | kasara | يَكْسِرُ · كَسْرٌ | كَسَرَ الطِّفْلُ الْكُوبَ. | L'enfant a cassé le gobelet.
 ar:frequence:haraba-senfuir | هَرَبَ | s'enfuir | v | B1 | haraba | يَهْرُبُ · هُرُوبٌ | هَرَبَ اللِّصُّ مِنَ السِّجْنِ. | Le voleur s'est enfui de la prison.
-ar:frequence:naja | نَجَا | se sauver, échapper | v | B1 | najā | يَنْجُو · نَجَاةٌ | نَجَا الرَّجُلُ مِنَ الْحَرِيقِ. | L'homme a échappé à l'incendie.
+ar:frequence:naja | نَجَا | se sauver, échapper ; survivre à ; s'en tirer | v | B1 | najā | يَنْجُو · نَجَاةٌ | نَجَا الرَّجُلُ مِنَ الْحَرِيقِ. | L'homme a échappé à l'incendie.
 ar:frequence:thabata | ثَبَتَ | être établi, rester ferme | v | B1 | thabata | يَثْبُتُ · ثُبُوتٌ | ثَبَتَ الْجُنْدِيُّ فِي مَكَانِهِ. | Le soldat est resté ferme à sa place.
 ar:frequence:jalaba | جَلَبَ | apporter | v | B1 | jalaba | يَجْلِبُ · جَلْبٌ | جَلَبَ الْوَلَدُ الْمَاءَ إِلَى أُمِّهِ. | Le garçon a apporté de l'eau à sa mère.
 ar:frequence:khala | خَلَا | être vide, être exempt de | v | B1 | khalā | يَخْلُو · خُلُوٌّ | خَلَا الْمَسْجِدُ مِنَ الْمُصَلِّينَ. | La mosquée était vide de fidèles.
@@ -157,7 +159,7 @@ ar:frequence:dalla | دَلَّ | indiquer, guider vers | v | B1 | dalla | يَ�
 ar:verbes:rama | رَمَى | jeter, lancer | v | B1 | ramā | يَرْمِي · رَمْيٌ | رَمَى الْوَلَدُ الْكُرَةَ. | Le garçon a lancé le ballon.
 ar:frequence:zaama | زَعَمَ | prétendre | v | B1 | zaʿama | يَزْعُمُ · زَعْمٌ | زَعَمَ الرَّجُلُ أَنَّهُ يَعْرِفُ الْجَوَابَ. | L'homme a prétendu connaître la réponse.
 ar:frequence:saa-sefforcer | سَعَى | s'efforcer, chercher à | v | B1 | saʿā | يَسْعَى · سَعْيٌ | يَسْعَى الطَّالِبُ إِلَى النَّجَاحِ. | L'élève s'efforce de réussir.
-ar:frequence:shahida | شَهِدَ | témoigner, assister à | v | B1 | shahida | يَشْهَدُ · شَهَادَةٌ | شَهِدَ الرَّجُلُ أَمَامَ الْقَاضِي. | L'homme a témoigné devant le juge.
+ar:frequence:shahida | شَهِدَ | témoigner, assister à ; attester, être témoin de | v | B1 | shahida | يَشْهَدُ · شَهَادَةٌ | شَهِدَ الرَّجُلُ أَمَامَ الْقَاضِي. | L'homme a témoigné devant le juge.
 ar:frequence:daghata | ضَغَطَ | presser, faire pression | v | B1 | ḍaghaṭa | يَضْغَطُ · ضَغْطٌ | ضَغَطَ الطَّبِيبُ عَلَى الْجُرْحِ. | Le médecin a pressé la plaie.
 ar:frequence:ghafara | غَفَرَ | pardonner | v | B1 | ghafara | يَغْفِرُ · مَغْفِرَةٌ | يَغْفِرُ اللّٰهُ الذُّنُوبَ جَمِيعًا. | Dieu pardonne tous les péchés.
 ar:frequence:faqada | فَقَدَ | perdre | v | B1 | faqada | يَفْقِدُ · فَقْدٌ | فَقَدَ الرَّجُلُ مِفْتَاحَهُ فِي السُّوقِ. | L'homme a perdu sa clé au marché.
@@ -203,10 +205,10 @@ ar:frequence:akasa | عَكَسَ | refléter, inverser | v | B1 | ʿakasa | ي�
 ar:frequence:amma-setendre | عَمَّ | s'étendre à tous, être général | v | B1 | ʿamma | يَعُمُّ · عُمُومٌ | عَمَّ الْفَرَحُ الْمَدِينَةَ كُلَّهَا. | La joie a gagné toute la ville.
 ar:frequence:amara | عَمَرَ | construire, peupler, faire vivre (un lieu) | v | B1 | ʿamara | يَعْمُرُ · عِمَارَةٌ | عَمَرَ الْمُؤْمِنُونَ الْمَسَاجِدَ بِالصَّلَاةِ. | Les croyants ont fait vivre les mosquées par la prière.
 ar:frequence:ghaniya | غَنِيَ | être riche | v | B1 | ghaniya | يَغْنَى · غِنًى | غَنِيَ الرَّجُلُ بَعْدَ سَنَوَاتٍ مِنَ الْعَمَلِ. | L'homme est devenu riche après des années de travail.
-ar:frequence:fasakha | فَسَخَ | annuler, rompre | v | B1 | fasakha | يَفْسَخُ · فَسْخٌ | فَسَخَ الرَّجُلُ الْعَقْدَ مَعَ الشَّرِكَةِ. | L'homme a résilié le contrat avec la société.
+ar:frequence:fasakha | فَسَخَ | annuler, rompre ; résilier | v | B1 | fasakha | يَفْسَخُ · فَسْخٌ | فَسَخَ الرَّجُلُ الْعَقْدَ مَعَ الشَّرِكَةِ. | L'homme a résilié le contrat avec la société.
 ar:frequence:fadaha | فَضَحَ | dévoiler, démasquer | v | B1 | faḍaḥa | يَفْضَحُ · فَضْحٌ | فَضَحَ الصَّحَفِيُّ الْفَسَادَ فِي الشَّرِكَةِ. | Le journaliste a dévoilé la corruption dans la société.
-ar:frequence:qadhafa | قَذَفَ | lancer, diffamer | v | B1 | qadhafa | يَقْذِفُ · قَذْفٌ | قَذَفَ الْوَلَدُ الْكُرَةَ إِلَى صَدِيقِهِ. | Le garçon a lancé le ballon à son ami.
-ar:frequence:qasa | قَسَا | devenir dur | v | B1 | qasā | يَقْسُو · قَسْوَةٌ | قَسَا قَلْبُهُ مِنْ كَثْرَةِ الذُّنُوبِ. | Son cœur s'est endurci à force de péchés.
+ar:frequence:qadhafa | قَذَفَ | lancer, diffamer ; lancer violemment | v | B1 | qadhafa | يَقْذِفُ · قَذْفٌ | قَذَفَ الْوَلَدُ الْكُرَةَ إِلَى صَدِيقِهِ. | Le garçon a lancé le ballon à son ami.
+ar:frequence:qasa | قَسَا | devenir dur ; devenir insensible, s'endurcir (le cœur) | v | B1 | qasā | يَقْسُو · قَسْوَةٌ | قَسَا قَلْبُهُ مِنْ كَثْرَةِ الذُّنُوبِ. | Son cœur s'est endurci à force de péchés.
 ar:frequence:kaffa-cesser | كَفَّ | cesser, s'abstenir | v | B1 | kaffa | يَكُفُّ · كَفٌّ | كَفَّ الرَّجُلُ عَنِ الْكَلَامِ. | L'homme a cessé de parler.
 ar:frequence:laffa | لَفَّ | envelopper, enrouler | v | B1 | laffa | يَلُفُّ · لَفٌّ | لَفَّتِ الْأُمُّ الطِّفْلَ بِالْغِطَاءِ. | La mère a enveloppé l'enfant dans la couverture.
 ar:frequence:lafaza | لَفَظَ | prononcer, rejeter | v | B1 | lafaẓa | يَلْفِظُ · لَفْظٌ | لَفَظَ الطِّفْلُ الْكَلِمَةَ بِصُعُوبَةٍ. | L'enfant a prononcé le mot avec difficulté.
@@ -217,7 +219,7 @@ ar:frequence:nabadha | نَبَذَ | rejeter | v | B1 | nabadha | يَنْبِ�
 ar:frequence:nasaba-dresser | نَصَبَ | dresser, installer | v | B1 | naṣaba | يَنْصِبُ · نَصْبٌ | نَصَبَ الْجُنُودُ الْخَيْمَةَ فِي الصَّحْرَاءِ. | Les soldats ont dressé la tente dans le désert.
 ar:frequence:nahaba | نَهَبَ | piller | v | B1 | nahaba | يَنْهَبُ · نَهْبٌ | نَهَبَ اللُّصُوصُ الْقَافِلَةَ فِي الطَّرِيقِ. | Les voleurs ont pillé la caravane sur la route.
 ar:frequence:haja-sagiter | هَاجَ | s'agiter, s'emporter | v | B1 | hāja | يَهِيجُ · هَيَجَانٌ | هَاجَ الْبَحْرُ فِي اللَّيْلِ. | La mer s'est agitée pendant la nuit.
-ar:frequence:hatafa | هَتَفَ | scander, crier | v | B1 | hatafa | يَهْتِفُ · هُتَافٌ | هَتَفَ الْجُمْهُورُ بِاسْمِ اللَّاعِبِ. | La foule a scandé le nom du joueur.
+ar:frequence:hatafa | هَتَفَ | scander, crier ; acclamer ; s'exclamer | v | B1 | hatafa | يَهْتِفُ · هُتَافٌ | هَتَفَ الْجُمْهُورُ بِاسْمِ اللَّاعِبِ. | La foule a scandé le nom du joueur.
 ar:frequence:halaka | هَلَكَ | périr | v | B1 | halaka | يَهْلِكُ · هَلَاكٌ | هَلَكَ كَثِيرٌ مِنَ النَّاسِ فِي الزِّلْزَالِ. | Beaucoup de gens ont péri dans le séisme.
 ar:frequence:hamasa | هَمَسَ | chuchoter | v | B1 | hamasa | يَهْمِسُ · هَمْسٌ | هَمَسَتِ الْبِنْتُ فِي أُذُنِ أُمِّهَا. | La fille a chuchoté à l'oreille de sa mère.
 ar:frequence:wasama | وَسَمَ | marquer, qualifier | v | B1 | wasama | يَسِمُ · وَسْمٌ | وَسَمَ الرَّاعِي الْغَنَمَ بِعَلَامَةٍ خَاصَّةٍ. | Le berger a marqué les moutons d'un signe particulier.
@@ -238,7 +240,7 @@ ar:verbes:tafa | طَفَا | flotter | v | B1 | ṭafā | يَطْفُو · ط�
 ar:verbes:faraka | فَرَكَ | frotter | v | B1 | faraka | يَفْرُكُ · فَرْكٌ | فَرَكَ الْوَلَدُ يَدَيْهِ مِنَ الْبَرْدِ. | Le garçon s'est frotté les mains à cause du froid.
 ar:verbes:sahara | سَحَرَ | charmer, fasciner, ensorceler | v | B1 | saḥara | يَسْحَرُ · سِحْرٌ | سَحَرَ جَمَالُ الْمَنْظَرِ كُلَّ مَنْ رَآهُ. | La beauté du paysage a fasciné tous ceux qui l'ont vu.
 ar:verbes:hajala | حَجَلَ | sautiller (sur un pied) | v | B1 | ḥajala | يَحْجِلُ · حَجْلٌ | حَجَلَ الطِّفْلُ عَلَى رِجْلٍ وَاحِدَةٍ. | L'enfant a sauté à cloche-pied.
-ar:verbes:nabasha | نَبَشَ | déterrer, fouiller le sol | v | B1 | nabasha | يَنْبُشُ · نَبْشٌ | نَبَشَ الْكَلْبُ التُّرَابَ. | Le chien a fouillé la terre.
+ar:verbes:nabasha | نَبَشَ | déterrer, fouiller le sol ; fouiller dans, remuer (le passé) | v | B1 | nabasha | يَنْبُشُ · نَبْشٌ | نَبَشَ الْكَلْبُ التُّرَابَ. | Le chien a fouillé la terre.
 ar:verbes:tala | تَلَا | réciter, lire à voix haute | v | B1 | talā | يَتْلُو · تِلَاوَةٌ | تَلَا الطَّالِبُ الْآيَاتِ بِصَوْتٍ جَمِيلٍ. | L'élève a récité les versets d'une belle voix.
 ar:verbes:waffara-al-waqt | وَفَّرَ الْوَقْتَ | gagner du temps | expr | B1 | waffara al-waqt | - | يُوَفِّرُ الْقِطَارُ السَّرِيعُ الْوَقْتَ. | Le train rapide fait gagner du temps.
 ar:verbes:adaa-al-waqt | أَضَاعَ الْوَقْتَ | perdre du temps | expr | B1 | aḍāʿa al-waqt | - | أَضَاعَ الْوَلَدُ الْوَقْتَ فِي اللَّعِبِ. | Le garçon a perdu son temps à jouer.
@@ -264,6 +266,23 @@ ar:verbes:sarakha-fi-wajhih | صَرَخَ فِي وَجْهِهِ | crier aprè
 ar:verbes:waqafa-bi-la-harak | وَقَفَ بِلَا حَرَاكٍ | rester immobile | expr | B1 | waqafa bi-lā ḥarāk | - | وَقَفَ الْجُنْدِيُّ بِلَا حَرَاكٍ. | Le soldat est resté debout sans bouger.
 ar:verbes:hadhafa | حَذَفَ | supprimer, effacer | v | B1 | ḥadhafa | يَحْذِفُ · حَذْفٌ | حَذَفْتُ الصُّورَةَ الْقَدِيمَةَ مِنَ الْهَاتِفِ. | J'ai supprimé l'ancienne photo du téléphone.
 ar:verbes:jaraha | جَرَحَ | blesser | v | B1 | jaraḥa | يَجْرَحُ · جَرْحٌ | جَرَحَ الزُّجَاجُ يَدَ الطِّفْلِ. | Le verre a blessé la main de l'enfant.
+ar:verbes:laqa | لَاقَ | aller bien (à), convenir (à) | v | B1 | lāqa | يَلِيقُ · لِيَاقَةٌ | يَلِيقُ بِكِ اللَّوْنُ الْأَخْضَرُ. | Le vert te va bien.
+ar:verbes:jamaa-bayna | جَمَعَ بَيْنَ | combiner, associer | expr | B1 | jamaʿa bayna | - | جَمَعَ الطَّبَّاخُ بَيْنَ الْحَامِضِ وَالْحُلْوِ. | Le cuisinier a combiné l'acide et le sucré.
+ar:verbes:raa-manian | رَأَى مَانِعًا | voir un obstacle, y voir un inconvénient | expr | B1 | raʾā māniʿan | - | رَأَى الْمُدِيرُ مَانِعًا مِنَ السَّفَرِ. | Le directeur a vu un obstacle au voyage.
+ar:verbes:adda-tanazuliyyan | عَدَّ تَنَازُلِيًّا | faire le compte à rebours | expr | B1 | ʿadda tanāzuliyyan | - | عَدَّ الْأَطْفَالُ تَنَازُلِيًّا لِبِدَايَةِ الْعَامِ. | Les enfants ont fait le compte à rebours pour le début de l'année.
+ar:verbes:ala-ila-al-aswa | آلَ إِلَى الْأَسْوَأِ | mal tourner | expr | B1 | āla ilā al-aswaʾ | - | آلَتِ الْأُمُورُ إِلَى الْأَسْوَأِ بَعْدَ الْقَرَارِ. | Les choses ont mal tourné après la décision.
+ar:verbes:asda-marufan | أَسْدَى مَعْرُوفًا | rendre service à quelqu'un | expr | B1 | asdā maʿrūfan | - | أَسْدَى إِلَيَّ جَارِي مَعْرُوفًا. | Mon voisin m'a rendu service.
+ar:verbes:afsaha-makanan | أَفْسَحَ مَكَانًا | faire de la place | expr | B1 | afsaḥa makānan | - | أَفْسَحَ الشَّابُّ مَكَانًا لِلشَّيْخِ فِي الْحَافِلَةِ. | Le jeune homme a fait de la place au vieil homme dans le bus.
+ar:verbes:akhadha-bi-zimam-al-umur | أَخَذَ بِزِمَامِ الْأُمُورِ | prendre le contrôle, prendre les rênes | expr | B1 | akhadha bi zimām al-umūr | - | أَخَذَ الْقَائِدُ بِزِمَامِ الْأُمُورِ. | Le chef a pris les choses en main.
+ar:verbes:khalata-bayna | خَلَطَ بَيْنَ | confondre (deux choses) | expr | B1 | khalaṭa bayna | - | خَلَطَ الطَّالِبُ بَيْنَ الْكَلِمَتَيْنِ. | L'élève a confondu les deux mots.
+ar:verbes:dasa | دَاسَ | marcher sur, piétiner | v | B1 | dāsa | يَدُوسُ · دَوْسٌ | لَا تَدُسِ الْعُشْبَ فِي الْحَدِيقَةِ. | Ne marche pas sur l'herbe du jardin.
+ar:verbes:taraa | طَرَأَ | survenir, surgir (de façon imprévue) | v | B1 | ṭaraʾa | يَطْرَأُ · طُرُوءٌ | طَرَأَتْ مُشْكِلَةٌ فِي آخِرِ لَحْظَةٍ. | Un problème est survenu à la dernière minute.
+ar:verbes:jara-waraa | جَرَى وَرَاءَ | courir après | expr | B1 | jarā warāʾa | - | جَرَى الْوَلَدُ وَرَاءَ الْكُرَةِ. | Le garçon a couru après le ballon.
+ar:verbes:saala-huna-wa-hunak | سَأَلَ هُنَا وَهُنَاكَ | se renseigner autour de soi, demander à droite et à gauche | expr | B1 | saʾala hunā wa hunāk | - | سَأَلْتُ هُنَا وَهُنَاكَ عَنْ بَيْتٍ لِلْإِيجَارِ. | J'ai demandé à droite et à gauche s'il y avait une maison à louer.
+ar:verbes:marra-ka-al-barq | مَرَّ كَالْبَرْقِ | passer très vite, passer comme l'éclair | expr | B1 | marra ka al-barq | - | مَرَّتِ الْعُطْلَةُ كَالْبَرْقِ. | Les vacances sont passées comme l'éclair.
+ar:verbes:samia-an | سَمِعَ عَنْ | entendre parler de | v | B1 | samiʿa ʿan | يَسْمَعُ · سَمَاعٌ | سَمِعْتُ عَنْ هٰذَا الْكِتَابِ مِنْ صَدِيقِي. | J'ai entendu parler de ce livre par mon ami.
+ar:verbes:baqiya-kharijan | بَقِيَ خَارِجًا | rester dehors | expr | B1 | baqiya khārijan | - | بَقِيَ الْوَلَدُ خَارِجًا لِأَنَّ الْبَابَ كَانَ مُغْلَقًا. | Le garçon est resté dehors parce que la porte était fermée.
+ar:verbes:sarakha-fi-wajh | صَرَخَ فِي وَجْهِ | crier sur, crier au visage de | v | B1 | ṣarakha fī wajh | - | صَرَخَ الْمُعَلِّمُ فِي وَجْهِ الطَّالِبِ. | Le professeur a crié sur l'élève.
 ar:frequence:sahula | سَهُلَ | être facile | v | B2 | sahula | يَسْهُلُ · سُهُولَةٌ | سَهُلَ الدَّرْسُ عَلَى الطُّلَّابِ. | La leçon a été facile pour les étudiants.
 ar:frequence:sauba | صَعُبَ | être difficile | v | B2 | ṣaʿuba | يَصْعُبُ · صُعُوبَةٌ | صَعُبَتِ الْمَسْأَلَةُ عَلَى الطُّلَّابِ. | Le problème a été difficile pour les étudiants.
 ar:frequence:nama | نَمَا | croître | v | B2 | namā | يَنْمُو · نُمُوٌّ | نَمَتِ الْأَشْجَارُ بِسُرْعَةٍ. | Les arbres ont poussé vite.
@@ -299,10 +318,10 @@ ar:frequence:fada | فَاضَ | déborder | v | B2 | fāḍa | يَفِيضُ �
 ar:frequence:fajara | فَجَرَ | faire jaillir, vivre dans le vice | v | B2 | fajara | يَفْجُرُ · فَجْرٌ | فَجَرَ الْفَلَّاحُ الْمَاءَ مِنَ الْأَرْضِ بِحَفْرِ بِئْرٍ. | Le paysan a fait jaillir l'eau de la terre en creusant un puits.
 ar:frequence:farra | فَرَّ | fuir | v | B2 | farra | يَفِرُّ · فِرَارٌ | فَرَّ اللِّصُّ مِنَ الشُّرْطَةِ. | Le voleur a fui la police.
 ar:frequence:faqiha | فَقِهَ | comprendre, saisir | v | B2 | faqiha | يَفْقَهُ · فِقْهٌ | لَمْ يَفْقَهِ الطِّفْلُ كَلَامَ الْمُعَلِّمِ. | L'enfant n'a pas saisi les paroles du maître.
-ar:frequence:fakka | فَكَّ | défaire, libérer | v | B2 | fakka | يَفُكُّ · فَكٌّ | فَكَّ الرَّجُلُ الْحَبْلَ عَنِ الْحِصَانِ. | L'homme a défait la corde du cheval.
+ar:frequence:fakka | فَكَّ | défaire, libérer ; déchiffrer (un code) | v | B2 | fakka | يَفُكُّ · فَكٌّ | فَكَّ الرَّجُلُ الْحَبْلَ عَنِ الْحِصَانِ. | L'homme a défait la corde du cheval.
 ar:frequence:qafaza | قَفَزَ | sauter | v | B2 | qafaza | يَقْفِزُ · قَفْزٌ | قَفَزَ الْقِطُّ مِنَ النَّافِذَةِ. | Le chat a sauté de la fenêtre.
 ar:frequence:katama | كَتَمَ | taire, cacher | v | B2 | katama | يَكْتُمُ · كَتْمٌ | كَتَمَ الرَّجُلُ السِّرَّ. | L'homme a gardé le secret.
-ar:frequence:kafala-garantir | كَفَلَ | garantir, prendre en charge | v | B2 | kafala | يَكْفُلُ · كَفَالَةٌ | كَفَلَ الرَّجُلُ يَتِيمًا فِي بَيْتِهِ. | L'homme a pris un orphelin en charge chez lui.
+ar:frequence:kafala-garantir | كَفَلَ | garantir, prendre en charge ; se porter garant de, cautionner | v | B2 | kafala | يَكْفُلُ · كَفَالَةٌ | كَفَلَ الرَّجُلُ يَتِيمًا فِي بَيْتِهِ. | L'homme a pris un orphelin en charge chez lui.
 ar:frequence:laana | لَعَنَ | maudire | v | B2 | laʿana | يَلْعَنُ · لَعْنٌ | لَا تَلْعَنِ النَّاسَ. | Ne maudis pas les gens.
 ar:frequence:lamaa | لَمَعَ | briller | v | B2 | lamaʿa | يَلْمَعُ · لَمَعَانٌ | لَمَعَتِ النُّجُومُ فِي السَّمَاءِ. | Les étoiles ont brillé dans le ciel.
 ar:frequence:mazaja | مَزَجَ | mêler, mélanger intimement | v | B2 | mazaja | يَمْزُجُ · مَزْجٌ | مَزَجَ الرَّسَّامُ اللَّوْنَيْنِ. | Le peintre a mélangé les deux couleurs.
@@ -320,7 +339,7 @@ ar:frequence:ataba | عَاتَبَ | reprocher | v | B2 | ʿātaba | يُعَا
 ar:frequence:ashara | عَاشَرَ | fréquenter | v | B2 | ʿāshara | يُعَاشِرُ · مُعَاشَرَةٌ | عَاشَرْتُ هٰذَا الرَّجُلَ سَنَوَاتٍ طَوِيلَةً. | J'ai fréquenté cet homme pendant de longues années.
 ar:frequence:athara-trebucher | عَثَرَ | trébucher, trouver | v | B2 | ʿathara | يَعْثُرُ · عُثُورٌ | عَثَرَ الْوَلَدُ عَلَى مِفْتَاحٍ فِي الْحَدِيقَةِ. | Le garçon a trouvé une clé dans le jardin.
 ar:frequence:araja | عَرَجَ | monter, s'élever, boiter | v | B2 | ʿaraja | يَعْرُجُ · عُرُوجٌ | تَعْرُجُ الْمَلَائِكَةُ إِلَى السَّمَاءِ. | Les anges montent vers le ciel.
-ar:frequence:ghashsha | غَشَّ | tromper, frauder | v | B2 | ghashsha | يَغُشُّ · غِشٌّ | غَشَّ التَّاجِرُ الزَّبُونَ فِي الْوَزْنِ. | Le marchand a trompé le client sur le poids.
+ar:frequence:ghashsha | غَشَّ | tromper, frauder ; frelater | v | B2 | ghashsha | يَغُشُّ · غِشٌّ | غَشَّ التَّاجِرُ الزَّبُونَ فِي الْوَزْنِ. | Le marchand a trompé le client sur le poids.
 ar:frequence:ghadda | غَضَّ | baisser (le regard) | v | B2 | ghaḍḍa | يَغُضُّ · غَضٌّ | غَضَّ الْمُؤْمِنُ بَصَرَهُ عَنِ الْحَرَامِ. | Le croyant a baissé le regard devant l'interdit.
 ar:frequence:fatana | فَتَنَ | séduire, mettre à l'épreuve | v | B2 | fatana | يَفْتِنُ · فَتْنٌ | فَتَنَ جَمَالُ الْبَحْرِ قَلْبَ الشَّاعِرِ. | La beauté de la mer a séduit le cœur du poète.
 ar:frequence:fadala | فَضَلَ | rester en surplus, surpasser | v | B2 | faḍala | يَفْضُلُ · فَضْلٌ | فَضَلَ مِنَ الطَّعَامِ شَيْءٌ كَثِيرٌ. | Il est resté beaucoup de nourriture.
@@ -352,12 +371,12 @@ ar:verbes:bara | بَرَى | tailler (un crayon) | v | B2 | barā | يَبْر�
 ar:verbes:jarra | جَرَّ | traîner, remorquer | v | B2 | jarra | يَجُرُّ · جَرٌّ | جَرَّ الْجَرَّارُ الْعَرَبَةَ. | Le tracteur a remorqué la charrette.
 ar:verbes:ranna | رَنَّ | retentir, sonner | v | B2 | ranna | يَرِنُّ · رَنِينٌ | رَنَّ الْجَرَسُ فِي الْمَدْرَسَةِ. | La cloche a sonné à l'école.
 ar:verbes:khafata | خَفَتَ | s'estomper, faiblir (son, lumière) | v | B2 | khafata | يَخْفُتُ · خُفُوتٌ | خَفَتَ صَوْتُ الْمُغَنِّي شَيْئًا فَشَيْئًا. | La voix du chanteur s'est estompée peu à peu.
-ar:verbes:halia | هَلِعَ | être pris de panique, s'affoler | v | B2 | haliʿa | يَهْلَعُ · هَلَعٌ | هَلِعَ الرُّكَّابُ حِينَ تَوَقَّفَ الْقِطَارُ. | Les passagers ont paniqué quand le train s'est arrêté.
-ar:verbes:abitha | عَبِثَ | jouer (avec), tripoter, manipuler sans soin | v | B2 | ʿabitha | يَعْبَثُ · عَبَثٌ | عَبِثَ الْوَلَدُ بِالْأَزْرَارِ وَأَفْسَدَ الْجِهَازَ. | Le garçon a tripoté les boutons et abîmé l'appareil.
+ar:verbes:halia | هَلِعَ | être pris de panique, s'affoler ; paniquer | v | B2 | haliʿa | يَهْلَعُ · هَلَعٌ | هَلِعَ الرُّكَّابُ حِينَ تَوَقَّفَ الْقِطَارُ. | Les passagers ont paniqué quand le train s'est arrêté.
+ar:verbes:abitha | عَبِثَ | jouer (avec), tripoter, manipuler sans soin ; trafiquer, toucher à | v | B2 | ʿabitha | يَعْبَثُ · عَبَثٌ | عَبِثَ الْوَلَدُ بِالْأَزْرَارِ وَأَفْسَدَ الْجِهَازَ. | Le garçon a tripoté les boutons et abîmé l'appareil.
 ar:verbes:samada | صَمَدَ | tenir bon, résister | v | B2 | ṣamada | يَصْمُدُ · صُمُودٌ | صَمَدَ الْجُنُودُ أَمَامَ الْهُجُومِ. | Les soldats ont tenu bon face à l'attaque.
 ar:verbes:nafakha | نَفَخَ | souffler, gonfler | v | B2 | nafakha | يَنْفُخُ · نَفْخٌ | نَفَخَ الْعَامِلُ الْإِطَارَ. | L'ouvrier a gonflé le pneu.
 ar:verbes:zala | زَالَ | s'effacer, cesser d'exister | v | B2 | zāla | يَزُولُ · زَوَالٌ | زَالَتِ الْبُقْعَةُ بَعْدَ الْغَسْلِ. | La tache a disparu après le lavage.
-ar:verbes:nasaba-fakhkhan | نَصَبَ فَخًّا | tendre un piège | expr | B2 | naṣaba fakhkhan | - | نَصَبَ الصَّيَّادُ فَخًّا لِلْأَرْنَبِ. | Le chasseur a tendu un piège au lièvre.
+ar:verbes:nasaba-fakhkhan | نَصَبَ فَخًّا | tendre un piège ; piéger | expr | B2 | naṣaba fakhkhan | - | نَصَبَ الصَّيَّادُ فَخًّا لِلْأَرْنَبِ. | Le chasseur a tendu un piège au lièvre.
 ar:verbes:asaa-al-fahm | أَسَاءَ الْفَهْمَ | mal comprendre | expr | B2 | asāʾa al-fahm | - | أَسَاءَ الْوَلَدُ الْفَهْمَ فَأَخْطَأَ فِي الْإِجَابَةِ. | Le garçon a mal compris et s'est trompé dans sa réponse.
 ar:verbes:aada-al-bina | أَعَادَ الْبِنَاءَ | reconstruire | expr | B2 | aʿāda al-bināʾ | - | أَعَادَ الْأَهَالِي الْبِنَاءَ بَعْدَ الْفَيَضَانِ. | Les habitants ont reconstruit après l'inondation.
 ar:verbes:aada-at-tartib | أَعَادَ التَّرْتِيبَ | réarranger | expr | B2 | aʿāda at-tartīb | - | أَعَادَتْ أُمِّي التَّرْتِيبَ فِي الْغُرْفَةِ. | Ma mère a réarrangé la pièce.
@@ -368,13 +387,13 @@ ar:verbes:halla-al-uqda | حَلَّ الْعُقْدَةَ | dénouer | expr | 
 ar:verbes:alhaqa-adraran | أَلْحَقَ أَضْرَارًا | causer des dégâts | expr | B2 | alḥaqa aḍrāran | - | أَلْحَقَتِ الْعَاصِفَةُ أَضْرَارًا كَبِيرَةً بِالْبُيُوتِ. | La tempête a causé de gros dégâts aux maisons.
 ar:verbes:abda-mulahaza | أَبْدَى مُلَاحَظَةً | faire une remarque | expr | B2 | abdā mulāḥaẓa | - | أَبْدَى الْمُعَلِّمُ مُلَاحَظَةً عَلَى الْوَاجِبِ. | Le maître a fait une remarque sur le devoir.
 ar:verbes:ittakhadha-tartibat | اِتَّخَذَ تَرْتِيبَاتٍ | prendre des dispositions | expr | B2 | ittakhadha tartībāt | - | اِتَّخَذَ الْمُنَظِّمُونَ تَرْتِيبَاتٍ لِلْحَفْلِ. | Les organisateurs ont pris des dispositions pour la fête.
-ar:verbes:tahammala-al-masuliyya | تَحَمَّلَ الْمَسْؤُولِيَّةَ | assumer la responsabilité | expr | B2 | taḥammala al-masʾūliyya | - | تَحَمَّلَ الْأَبُ الْمَسْؤُولِيَّةَ كَامِلَةً. | Le père a assumé toute la responsabilité.
+ar:verbes:tahammala-al-masuliyya | تَحَمَّلَ الْمَسْؤُولِيَّةَ | assumer la responsabilité ; endosser la responsabilité | expr | B2 | taḥammala al-masʾūliyya | - | تَحَمَّلَ الْأَبُ الْمَسْؤُولِيَّةَ كَامِلَةً. | Le père a assumé toute la responsabilité.
 ar:verbes:ittakhadha-ijraat | اِتَّخَذَ إِجْرَاءَاتٍ | prendre des mesures | expr | B2 | ittakhadha ijrāʾāt | - | اِتَّخَذَتِ الْمَدِينَةُ إِجْرَاءَاتٍ لِحِمَايَةِ الْبِيئَةِ. | La ville a pris des mesures pour protéger l'environnement.
 ar:verbes:tawalla-zimam-al-umur | تَوَلَّى زِمَامَ الْأُمُورِ | prendre les choses en main | expr | B2 | tawallā zimām al-umūr | - | تَوَلَّى الْأَخُ الْأَكْبَرُ زِمَامَ الْأُمُورِ بَعْدَ وَفَاةِ أَبِيهِ. | Le frère aîné a pris les choses en main après la mort de son père.
 ar:verbes:tahammala-al-lawm | تَحَمَّلَ اللَّوْمَ | endosser le blâme | expr | B2 | taḥammala al-lawm | - | تَحَمَّلَ الْقَائِدُ اللَّوْمَ عَلَى الْهَزِيمَةِ. | Le chef a endossé le blâme de la défaite.
 ar:verbes:nasaba-al-fadl-li-nafsih | نَسَبَ الْفَضْلَ لِنَفْسِهِ | s'attribuer le mérite | expr | B2 | nasaba al-faḍl li-nafsih | - | نَسَبَ الْمُوَظَّفُ الْفَضْلَ لِنَفْسِهِ. | L'employé s'est attribué le mérite.
 ar:verbes:kasara-as-samt | كَسَرَ الصَّمْتَ | rompre le silence | expr | B2 | kasara aṣ-ṣamt | - | كَسَرَ الشَّيْخُ الصَّمْتَ وَبَدَأَ الْكَلَامَ. | Le vieil homme a rompu le silence et s'est mis à parler.
-ar:verbes:dafaa-ath-thaman | دَفَعَ الثَّمَنَ | payer le prix (de ses actes) | expr | B2 | dafaʿa ath-thaman | - | دَفَعَ الْمُهْمِلُ الثَّمَنَ غَالِيًا. | Le négligent en a payé le prix fort.
+ar:verbes:dafaa-ath-thaman | دَفَعَ الثَّمَنَ | payer le prix (de ses actes) ; en payer le prix | expr | B2 | dafaʿa ath-thaman | - | دَفَعَ الْمُهْمِلُ الثَّمَنَ غَالِيًا. | Le négligent en a payé le prix fort.
 ar:verbes:taraha-sualan | طَرَحَ سُؤَالًا | soulever une question | expr | B2 | ṭaraḥa suʾālan | - | طَرَحَ الطَّالِبُ سُؤَالًا ذَكِيًّا. | L'étudiant a soulevé une question intelligente.
 ar:verbes:khalasa-ila-natija | خَلَصَ إِلَى نَتِيجَةٍ | tirer une conclusion | expr | B2 | khalaṣa ilā natīja | - | خَلَصَ الْبَاحِثُ إِلَى نَتِيجَةٍ جَدِيدَةٍ. | Le chercheur est arrivé à une conclusion nouvelle.
 ar:verbes:lafata-al-intibah | لَفَتَ الِانْتِبَاهَ | attirer l'attention | expr | B2 | lafata al-intibāh | - | لَفَتَ الْمَنْظَرُ الِانْتِبَاهَ. | Le paysage a attiré l'attention.
@@ -409,6 +428,26 @@ ar:verbes:wajada-waqtan | وَجَدَ وَقْتًا | trouver le temps, caser 
 ar:verbes:inkharata-fi-al-buka | اِنْخَرَطَ فِي الْبُكَاءِ | fondre en larmes | expr | B2 | inkharaṭa fī al-bukāʾ | - | اِنْخَرَطَتِ الْبِنْتُ فِي الْبُكَاءِ. | La fille a fondu en larmes.
 ar:verbes:jabuna | جَبُنَ | être lâche, manquer de courage | v | B2 | jabuna | يَجْبُنُ · جُبْنٌ | جَبُنَ الْمُتَسَابِقُ عِنْدَ خَطِّ الْبِدَايَةِ. | Le concurrent a manqué de courage sur la ligne de départ.
 ar:verbes:baththa-al-hayawiyya | بَثَّ الْحَيَوِيَّةَ | animer, égayer | expr | B2 | baththa al-ḥayawiyya | - | بَثَّتِ الْمُعَلِّمَةُ الْحَيَوِيَّةَ فِي الصَّفِّ. | La maîtresse a mis de l'animation dans la classe.
+ar:verbes:athna | أَثْنَى | complimenter, faire l'éloge de | v | B2 | athnā | يُثْنِي · ثَنَاءٌ | أَثْنَى الْمُعَلِّمُ عَلَى اجْتِهَادِ التِّلْمِيذِ. | Le maître a complimenté l'élève pour son application.
+ar:verbes:mala-ila | مَالَ إِلَى | avoir tendance à, pencher vers | expr | B2 | māla ilā | - | مَالَ الطَّالِبُ إِلَى الْكَسَلِ. | L'élève avait tendance à la paresse.
+ar:verbes:zada-suratah | زَادَ سُرْعَتَهُ | prendre de la vitesse, accélérer | expr | B2 | zāda surʿatah | - | زَادَ السَّائِقُ سُرْعَتَهُ عَلَى الطَّرِيقِ السَّرِيعِ. | Le conducteur a pris de la vitesse sur l'autoroute.
+ar:verbes:madda-saqayh | مَدَّ سَاقَيْهِ | se dégourdir les jambes | expr | B2 | madda sāqayh | - | مَدَّ الْمُسَافِرُ سَاقَيْهِ بَعْدَ الرِّحْلَةِ. | Le voyageur s'est dégourdi les jambes après le trajet.
+ar:verbes:radda-bi-al-mithl | رَدَّ بِالْمِثْلِ | contrer, riposter, rendre la pareille | expr | B2 | radda bi al-mithl | - | رَدَّ الْخَصْمُ بِالْمِثْلِ. | L'adversaire a riposté de la même façon.
+ar:verbes:arada-al-khutut-al-arida | عَرَضَ الْخُطُوطَ الْعَرِيضَةَ | exposer dans les grandes lignes | expr | B2 | ʿaraḍa al-khuṭūṭ al-ʿarīḍa | - | عَرَضَ الْوَزِيرُ الْخُطُوطَ الْعَرِيضَةَ لِلْخُطَّةِ. | Le ministre a exposé les grandes lignes du plan.
+ar:verbes:alifa | أَلِفَ | se familiariser avec, s'habituer à | v | B2 | alifa | يَأْلَفُ · أُلْفَةٌ | أَلِفَ الطِّفْلُ الْمَدْرَسَةَ بَعْدَ أُسْبُوعٍ. | L'enfant s'est familiarisé avec l'école au bout d'une semaine.
+ar:verbes:balagha-fi-taqdir | بَالَغَ فِي تَقْدِيرِ | surestimer | expr | B2 | bālagha fī taqdīr | - | بَالَغَ التَّاجِرُ فِي تَقْدِيرِ أَرْبَاحِهِ. | Le commerçant a surestimé ses bénéfices.
+ar:verbes:safaqa | صَفَقَ | claquer (une porte) | v | B2 | ṣafaqa | يَصْفِقُ · صَفْقٌ | صَفَقَ الْوَلَدُ الْبَابَ وَخَرَجَ. | Le garçon a claqué la porte et il est sorti.
+ar:verbes:masaha-bi-rifq | مَسَحَ بِرِفْقٍ | tamponner, essuyer délicatement | expr | B2 | masaḥa bi rifq | - | مَسَحَتِ الْمُمَرِّضَةُ الْجُرْحَ بِرِفْقٍ. | L'infirmière a tamponné la plaie avec douceur.
+ar:verbes:natara | نَتَرَ | tirer d'un coup sec, arracher | v | B2 | natara | يَنْتُرُ · نَتْرٌ | نَتَرَ الرَّجُلُ يَدَهُ مِنْ قَبْضَةِ الصَّبِيِّ. | L'homme a retiré sa main d'un coup sec de la poigne du garçon.
+ar:verbes:afsaha-at-tariq | أَفْسَحَ الطَّرِيقَ | céder la place à, ouvrir la voie | expr | B2 | afsaḥa aṭ-ṭarīq | - | أَفْسَحَ الشَّيْخُ الطَّرِيقَ لِلْجِيلِ الشَّابِّ. | Le vieil homme a cédé la place à la jeune génération.
+ar:verbes:lafata-al-intibah-ila | لَفَتَ الِانْتِبَاهَ إِلَى | attirer l'attention sur | expr | B2 | lafata al-intibāh ilā | - | لَفَتَ الْكَاتِبُ الِانْتِبَاهَ إِلَى الْمُشْكِلَةِ. | L'auteur a attiré l'attention sur le problème.
+ar:verbes:thana-an | ثَنَى عَنْ | dissuader de, détourner de | v | B2 | thanā ʿan | يَثْنِي · ثَنْيٌ | ثَنَى الْأَبُ اِبْنَهُ عَنِ السَّفَرِ. | Le père a dissuadé son fils de voyager.
+ar:verbes:ladha-bi-al-firar | لَاذَ بِالْفِرَارِ | filer, déguerpir, prendre la fuite | expr | B2 | lādha bi al-firār | - | لَاذَ اللِّصُّ بِالْفِرَارِ عِنْدَ وُصُولِ الشُّرْطَةِ. | Le voleur a filé à l'arrivée de la police.
+ar:verbes:shaara-bi-al-qudra-ala | شَعَرَ بِالْقُدْرَةِ عَلَى | se sentir capable de | expr | B2 | shaʿara bi al-qudra ʿalā | - | شَعَرْتُ بِالْقُدْرَةِ عَلَى إِنْهَاءِ الْعَمَلِ. | Je me suis senti capable de terminer le travail.
+ar:verbes:amara-wa-naha | أَمَرَ وَنَهَى | mener à la baguette, faire la loi | expr | B2 | amara wa nahā | - | أَمَرَ وَنَهَى فِي الدَّارِ كَمَا يَشَاءُ. | Il a fait la loi dans la maison comme il l'entendait.
+ar:verbes:rafaqa-bi | رَفَقَ بِ | y aller doucement avec, ménager | v | B2 | rafaqa bi | يَرْفُقُ · رِفْقٌ | رَفَقَ الرَّاعِي بِالْغَنَمِ. | Le berger a ménagé les moutons.
+ar:verbes:kharaja-li-lahza | خَرَجَ لِلَحْظَةٍ | sortir un instant | expr | B2 | kharaja li laḥẓa | - | خَرَجَ أَبِي لِلَحْظَةٍ ثُمَّ عَادَ. | Mon père est sorti un instant puis il est revenu.
+ar:verbes:thaqaba | ثَقَبَ | faire un trou, percer | v | B2 | thaqaba | يَثْقُبُ · ثَقْبٌ | ثَقَبَ الْعَامِلُ الْحَائِطَ بِالْمِثْقَابِ. | L'ouvrier a percé le mur avec la perceuse.
 ar:frequence:raqa | رَاقَ | plaire, être limpide | v | C1 | rāqa | يَرُوقُ | رَاقَنِي مَنْظَرُ الْبَحْرِ. | La vue de la mer m'a plu.
 ar:frequence:raja-esperer | رَجَا | espérer, prier | v | C1 | rajā | يَرْجُو · رَجَاءٌ | نَرْجُو مِنَ اللّٰهِ الشِّفَاءَ. | Nous espérons de Dieu la guérison.
 ar:frequence:zalla-glisser | زَلَّ | glisser, faire un faux pas | v | C1 | zalla | يَزِلُّ · زَلَلٌ | زَلَّتْ قَدَمُ الرَّجُلِ عَلَى الْجَلِيدِ. | Le pied de l'homme a glissé sur la glace.
@@ -416,7 +455,7 @@ ar:frequence:watia | وَطِئَ | fouler, piétiner | v | C1 | waṭiʾa | ي�
 ar:frequence:thana-plier | ثَنَى | plier | v | C1 | thanā | يَثْنِي · ثَنْيٌ | ثَنَى الْوَلَدُ الْوَرَقَةَ نِصْفَيْنِ. | Le garçon a plié la feuille en deux.
 ar:frequence:jadda | جَدَّ | s'appliquer, être sérieux | v | C1 | jadda | يَجِدُّ · جِدٌّ | جَدَّ الطَّالِبُ فِي دُرُوسِهِ فَنَجَحَ. | L'étudiant s'est appliqué à ses leçons et il a réussi.
 ar:frequence:janaha | جَنَحَ | pencher, incliner (vers) | v | C1 | janaḥa | يَجْنَحُ · جُنُوحٌ | جَنَحَ الْخَصْمَانِ إِلَى الصُّلْحِ. | Les deux adversaires ont penché vers la réconciliation.
-ar:frequence:haka-imiter | حَاكَى | imiter | v | C1 | ḥākā | يُحَاكِي · مُحَاكَاةٌ | يُحَاكِي الطِّفْلُ كَلَامَ وَالِدِهِ. | L'enfant imite les paroles de son père.
+ar:frequence:haka-imiter | حَاكَى | imiter ; simuler | v | C1 | ḥākā | يُحَاكِي · مُحَاكَاةٌ | يُحَاكِي الطِّفْلُ كَلَامَ وَالِدِهِ. | L'enfant imite les paroles de son père.
 ar:frequence:khaba | خَابَ | être déçu, échouer | v | C1 | khāba | يَخِيبُ · خَيْبَةٌ | خَابَ أَمَلُ الْفَرِيقِ فِي الْفَوْزِ. | L'espoir de victoire de l'équipe a été déçu.
 ar:frequence:khamada | خَمَدَ | s'éteindre | v | C1 | khamada | يَخْمُدُ · خُمُودٌ | خَمَدَتِ النَّارُ بَعْدَ سَاعَةٍ. | Le feu s'est éteint au bout d'une heure.
 ar:frequence:bakhila | بَخِلَ | être avare | v | C1 | bakhila | يَبْخَلُ · بُخْلٌ | لَا يَبْخَلُ الْكَرِيمُ بِمَالِهِ. | Le généreux n'est pas avare de ses biens.
@@ -425,8 +464,8 @@ ar:frequence:bahara | بَهَرَ | éblouir | v | C1 | bahara | يَبْهَر
 ar:frequence:kharaqa | خَرَقَ | percer, enfreindre | v | C1 | kharaqa | يَخْرِقُ · خَرْقٌ | خَرَقَ السَّائِقُ الْقَانُونَ وَدَفَعَ غَرَامَةً. | Le conducteur a enfreint la loi et a payé une amende.
 ar:frequence:khazana | خَزَنَ | stocker | v | C1 | khazana | يَخْزُنُ · خَزْنٌ | يَخْزُنُ الْفَلَّاحُ الْقَمْحَ فِي الْمَخْزَنِ. | Le paysan stocke le blé dans l'entrepôt.
 ar:frequence:dhahila | ذَهِلَ | être éperdu ; oublier sous le choc | v | C1 | dhahila | يَذْهَلُ · ذُهُولٌ | ذَهِلَ النَّاسُ مِنْ هَوْلِ الْمَشْهَدِ. | Les gens ont été stupéfaits par l'horreur de la scène.
-ar:frequence:rasakha | رَسَخَ | s'enraciner | v | C1 | rasakha | يَرْسَخُ · رُسُوخٌ | رَسَخَ الْإِيمَانُ فِي قَلْبِهِ. | La foi s'est enracinée dans son cœur.
-ar:frequence:sharada | شَرَدَ | s'égarer, s'enfuir | v | C1 | sharada | يَشْرُدُ · شُرُودٌ | شَرَدَ ذِهْنِي أَثْنَاءَ الدَّرْسِ. | Mon esprit s'est égaré pendant le cours.
+ar:frequence:rasakha | رَسَخَ | s'enraciner ; être solidement ancré (savoir, idée) | v | C1 | rasakha | يَرْسَخُ · رُسُوخٌ | رَسَخَ الْإِيمَانُ فِي قَلْبِهِ. | La foi s'est enracinée dans son cœur.
+ar:frequence:sharada | شَرَدَ | s'égarer, s'enfuir ; rêvasser ; avoir l'esprit ailleurs, être distrait | v | C1 | sharada | يَشْرُدُ · شُرُودٌ | شَرَدَ ذِهْنِي أَثْنَاءَ الدَّرْسِ. | Mon esprit s'est égaré pendant le cours.
 ar:frequence:tamasa | طَمَسَ | effacer, oblitérer | v | C1 | ṭamasa | يَطْمِسُ · طَمْسٌ | طَمَسَ الْمَطَرُ آثَارَ الْأَقْدَامِ. | La pluie a effacé les traces de pas.
 ar:frequence:aqa | عَاقَ | empêcher, entraver | v | C1 | ʿāqa | يَعُوقُ · عَوْقٌ | عَاقَ الثَّلْجُ حَرَكَةَ الْقِطَارَاتِ. | La neige a entravé la circulation des trains.
 ar:frequence:ghasa | غَاصَ | plonger | v | C1 | ghāṣa | يَغُوصُ · غَوْصٌ | غَاصَ الصَّيَّادُ فِي الْبَحْرِ بَحْثًا عَنِ اللُّؤْلُؤِ. | Le pêcheur a plongé dans la mer à la recherche de perles.
@@ -447,11 +486,70 @@ ar:verbes:infajara-ghadiban | اِنْفَجَرَ غَاضِبًا | fulminer, 
 ar:verbes:shaghala-balah | شَغَلَ بَالَهُ | préoccuper | expr | C1 | shaghala bālah | - | شَغَلَتْ حَالَةُ أُمِّهِ بَالَهُ. | L'état de sa mère l'a préoccupé.
 ar:verbes:waqafa-mashduhan | وَقَفَ مَشْدُوهًا | rester bouche bée | expr | C1 | waqafa mashdūhan | - | وَقَفَ الْوَلَدُ مَشْدُوهًا أَمَامَ الْمُفَاجَأَةِ. | Le garçon est resté bouche bée devant la surprise.
 ar:verbes:balagha-fi-radd-filih | بَالَغَ فِي رَدِّ فِعْلِهِ | réagir de manière excessive | expr | C1 | bālagha fī radd fiʿlih | - | بَالَغَ الرَّجُلُ فِي رَدِّ فِعْلِهِ عَلَى الْمُزَاحِ. | L'homme a réagi de façon excessive à la plaisanterie.
+ar:verbes:nakaza | نَكَزَ | donner un coup de coude, pousser du doigt | v | C1 | nakaza | يَنْكُزُ · نَكْزٌ | نَكَزَنِي صَدِيقِي بِمِرْفَقِهِ لِأَسْكُتَ. | Mon ami m'a donné un coup de coude pour que je me taise.
+ar:verbes:hama | هَامَ | errer, vagabonder | v | C1 | hāma | يَهِيمُ · هَيَمَانٌ | هَامَ الرَّجُلُ فِي الصَّحْرَاءِ بِلَا هَدَفٍ. | L'homme a erré dans le désert sans but.
+ar:verbes:faqada-athar | فَقَدَ أَثَرَ | perdre de vue, perdre la trace de | expr | C1 | faqada athar | - | فَقَدْتُ أَثَرَ صَدِيقِي مُنْذُ سَنَوَاتٍ. | J'ai perdu la trace de mon ami depuis des années.
+ar:verbes:balagha-fi-at-takid-ala | بَالَغَ فِي التَّأْكِيدِ عَلَى | trop insister sur | expr | C1 | bālagha fī at-taʾkīd ʿalā | - | بَالَغَ الْمُدِيرُ فِي التَّأْكِيدِ عَلَى الْأَرْبَاحِ. | Le directeur a trop insisté sur les bénéfices.
+ar:verbes:hakama-musbaqan | حَكَمَ مُسْبَقًا | préjuger, juger d'avance | expr | C1 | ḥakama musbaqan | - | حَكَمَ عَلَيْهِ مُسْبَقًا قَبْلَ سَمَاعِهِ. | Il l'a jugé d'avance avant de l'avoir entendu.
+ar:verbes:khata-khutan-wasia | خَطَا خُطًى وَاسِعَةً | marcher à grands pas | expr | C1 | khaṭā khuṭan wāsiʿa | - | خَطَا الشَّيْخُ خُطًى وَاسِعَةً نَحْوَ الْبَابِ. | Le vieil homme a marché à grands pas vers la porte.
+ar:verbes:hama-2 | حَامَ | rôder, tourner autour | v | C1 | ḥāma | يَحُومُ · حَوْمٌ | حَامَ اللِّصُّ حَوْلَ الْبَيْتِ لَيْلًا. | Le voleur a rôdé autour de la maison la nuit.
+ar:verbes:saffa | صَفَّ | aligner, ranger en rang | v | C1 | ṣaffa | يَصُفُّ · صَفٌّ | صَفَّ الْجُنُودُ السَّيَّارَاتِ فِي سَاحَةِ الْمُعَسْكَرِ. | Les soldats ont aligné les voitures dans la cour du camp.
+ar:verbes:fakka-tashabuk | فَكَّ تَشَابُكَ | démêler | expr | C1 | fakka tashābuk | - | فَكَّتِ الْأُمُّ تَشَابُكَ خُيُوطِ الصُّوفِ. | La mère a démêlé les fils de laine.
+ar:verbes:wafura | وَفُرَ | abonder, être abondant | v | C1 | wafura | يَوْفُرُ · وَفْرَةٌ | وَفُرَتِ الْمَحَاصِيلُ هٰذَا الْعَامَ. | Les récoltes ont été abondantes cette année.
+ar:verbes:masha-bi-khutan-thaqila | مَشَى بِخُطًى ثَقِيلَةٍ | marcher d'un pas lourd | expr | C1 | mashā bi khuṭan thaqīla | - | مَشَى الرَّجُلُ بِخُطًى ثَقِيلَةٍ. | L'homme marchait d'un pas lourd.
+ar:verbes:asha-min-jadid | عَاشَ مِنْ جَدِيدٍ | revivre, vivre à nouveau | expr | C1 | ʿāsha min jadīd | - | عَاشَ الْجَدُّ ذِكْرَيَاتِهِ مِنْ جَدِيدٍ. | Le grand-père a revécu ses souvenirs.
+ar:verbes:dafaa-ila-al-amam | دَفَعَ إِلَى الْأَمَامِ | propulser, faire avancer | expr | C1 | dafaʿa ilā al-amām | - | دَفَعَ الْمُحَرِّكُ السَّفِينَةَ إِلَى الْأَمَامِ. | Le moteur a propulsé le navire vers l'avant.
+ar:verbes:daraba-darban-mubarrihan | ضَرَبَ ضَرْبًا مُبَرِّحًا | rouer de coups | expr | C1 | ḍaraba ḍarban mubarriḥan | - | ضَرَبَهُ اللُّصُوصُ ضَرْبًا مُبَرِّحًا. | Les voleurs l'ont roué de coups.
+ar:verbes:ibtasama-bi-sukhriyya | اِبْتَسَمَ بِسُخْرِيَةٍ | sourire d'un air narquois | expr | C1 | ibtasama bi sukhriyya | - | اِبْتَسَمَ الْخَصْمُ بِسُخْرِيَةٍ. | L'adversaire a souri d'un air narquois.
+ar:verbes:dabata-idadat | ضَبَطَ إِعْدَادَاتِ | configurer, régler les paramètres de | expr | C1 | ḍabaṭa iʿdādāt | - | ضَبَطَ الْمُهَنْدِسُ إِعْدَادَاتِ الشَّبَكَةِ. | L'ingénieur a configuré les paramètres du réseau.
+ar:verbes:zaaqa | زَعَقَ | pousser des cris aigus | v | C1 | zaʿaqa | يَزْعَقُ · زَعْقٌ | زَعَقَتِ الْبِنْتُ مِنَ الْخَوْفِ. | La fille a poussé des cris aigus de peur.
+ar:verbes:azza | أَزَّ | grésiller, siffler | v | C1 | azza | يَئِزُّ · أَزِيزٌ | أَزَّ الزَّيْتُ فِي الْمِقْلَاةِ. | L'huile a grésillé dans la poêle.
+ar:verbes:faqa-adadan | فَاقَ عَدَدًا | être plus nombreux que | expr | C1 | fāqa ʿadadan | - | فَاقَ الْمُتَطَوِّعُونَ الْمُوَظَّفِينَ عَدَدًا. | Les bénévoles étaient plus nombreux que les employés.
+ar:verbes:wathaba | وَثَبَ | bondir, sauter | v | C1 | wathaba | يَثِبُ · وَثْبٌ | وَثَبَ الْأَسَدُ عَلَى فَرِيسَتِهِ. | Le lion a bondi sur sa proie.
+ar:verbes:fatara | فَتَرَ | s'essouffler, faiblir, tourner court | v | C1 | fatara | يَفْتُرُ · فُتُورٌ | فَتَرَ حَمَاسُ النَّاسِ بَعْدَ أُسْبُوعٍ. | L'enthousiasme des gens s'est essoufflé au bout d'une semaine.
+ar:verbes:ada-ila-adatih-al-qadima | عَادَ إِلَى عَادَتِهِ الْقَدِيمَةِ | faire des siennes, retomber dans ses vieilles habitudes | expr | C1 | ʿāda ilā ʿādatih al-qadīma | - | عَادَتِ الْآلَةُ إِلَى عَادَتِهَا الْقَدِيمَةِ وَتَوَقَّفَتْ. | La machine a fait de nouveau des siennes et s'est arrêtée.
+ar:verbes:jadda-fi | جَدَّ فِي | s'y mettre sérieusement, s'appliquer à | v | C1 | jadda fī | يَجِدُّ · جِدٌّ | جَدَّ الطَّالِبُ فِي الدِّرَاسَةِ قَبْلَ الِامْتِحَانِ. | L'étudiant s'est mis sérieusement à étudier avant l'examen.
+ar:verbes:farra-bi | فَرَّ بِ | s'enfuir avec | v | C1 | farra bi | يَفِرُّ · فِرَارٌ | فَرَّ اللِّصُّ بِالْمَالِ. | Le voleur s'est enfui avec l'argent.
+ar:verbes:aza-ila | عَزَا إِلَى | attribuer à, imputer à | v | C1 | ʿazā ilā | يَعْزُو · عَزْوٌ | عَزَا الْعُلَمَاءُ الْجَفَافَ إِلَى قِلَّةِ الْأَمْطَارِ. | Les savants ont attribué la sécheresse au manque de pluie.
+ar:verbes:sarada | سَرَدَ | narrer, raconter ; réciter d'une traite | v | C1 | sarada | يَسْرُدُ · سَرْدٌ | سَرَدَ الطِّفْلُ السُّورَةَ دُونَ تَوَقُّفٍ. | L'enfant a récité la sourate d'une traite.
+ar:verbes:naja-bi-jildih | نَجَا بِجِلْدِهِ | s'en sortir tout juste, sauver sa peau | expr | C1 | najā bi jildih | - | نَجَا الصَّيَّادُ بِجِلْدِهِ مِنَ الْعَاصِفَةِ. | Le pêcheur s'en est sorti tout juste de la tempête.
+ar:verbes:athara-ala | عَثَرَ عَلَى | tomber par hasard sur, trouver | v | C1 | ʿathara ʿalā | يَعْثُرُ · عُثُورٌ | عَثَرَ الْفَلَّاحُ عَلَى كَنْزٍ قَدِيمٍ فِي حَقْلِهِ. | Le paysan est tombé par hasard sur un vieux trésor dans son champ.
+ar:verbes:lajaa-ila | لَجَأَ إِلَى | se rabattre sur, recourir à | v | C1 | lajaʾa ilā | يَلْجَأُ · لُجُوءٌ | لَجَأَ الصَّيَّادُ إِلَى حِيلَةٍ أُخْرَى. | Le chasseur s'est rabattu sur une autre ruse.
+ar:verbes:mada-quduma | مَضَى قُدُمًا | aller de l'avant | expr | C1 | maḍā qudumā | - | مَضَى الْفَرِيقُ قُدُمًا فِي تَنْفِيذِ الْخُطَّةِ. | L'équipe est allée de l'avant dans l'exécution du plan.
+ar:verbes:saa-ila | سَعَى إِلَى | chercher à obtenir, s'efforcer d'obtenir | v | C1 | saʿā ilā | يَسْعَى · سَعْيٌ | سَعَى الشَّابُّ إِلَى مَنْصِبٍ مُهِمٍّ. | Le jeune homme a cherché à obtenir un poste important.
+ar:verbes:laka | لَاكَ | rabâcher, ressasser (lit. mâchonner) | v | C1 | lāka | يَلُوكُ · لَوْكٌ | لَاكَ الْخَطِيبُ الْفِكْرَةَ نَفْسَهَا مِرَارًا. | L'orateur a rabâché la même idée à maintes reprises.
+ar:verbes:hashara | حَشَرَ | coincer, entasser | v | C1 | ḥashara | يَحْشُرُ · حَشْرٌ | حَشَرَ الْوَلَدُ الْكُتُبَ فِي الْحَقِيبَةِ. | Le garçon a coincé les livres dans le cartable.
+ar:verbes:kana-bi-amass-al-haja-ila | كَانَ بِأَمَسِّ الْحَاجَةِ إِلَى | avoir grand besoin de | expr | C1 | kāna bi amass al-ḥāja ilā | - | كَانَ الْمَرِيضُ بِأَمَسِّ الْحَاجَةِ إِلَى الرَّاحَةِ. | Le malade avait grand besoin de repos.
+ar:verbes:ada-adrajah | عَادَ أَدْرَاجَهُ | rebrousser chemin | expr | C1 | ʿāda adrājah | - | عَادَ الْمُسَافِرُ أَدْرَاجَهُ لِأَنَّ الطَّرِيقَ مَقْطُوعٌ. | Le voyageur a rebroussé chemin parce que la route était coupée.
+ar:verbes:nafada-al-ghubar-an | نَفَضَ الْغُبَارَ عَنْ | dépoussiérer, ressortir de l'oubli | expr | C1 | nafaḍa al-ghubār ʿan | - | نَفَضَ الْبَاحِثُ الْغُبَارَ عَنْ مَخْطُوطٍ قَدِيمٍ. | Le chercheur a dépoussiéré un vieux manuscrit.
+ar:verbes:wajada-bada-bahth | وَجَدَ بَعْدَ بَحْثٍ | dénicher, trouver après des recherches | expr | C1 | wajada baʿda baḥth | - | وَجَدْتُ بَعْدَ بَحْثٍ كِتَابًا نَادِرًا فِي السُّوقِ. | J'ai fini par dénicher un livre rare au marché.
+ar:verbes:asha-hayat-at-taraf | عَاشَ حَيَاةَ التَّرَفِ | mener la grande vie | expr | C1 | ʿāsha ḥayāt at-taraf | - | عَاشَ الْأَمِيرُ حَيَاةَ التَّرَفِ فِي قَصْرِهِ. | L'émir a mené la grande vie dans son palais.
+ar:verbes:arada-ala | عَرَضَ عَلَى | soumettre (une idée) à, proposer à | v | C1 | ʿaraḍa ʿalā | يَعْرِضُ · عَرْضٌ | عَرَضَ الْمُوَظَّفُ الْفِكْرَةَ عَلَى الْمُدِيرِ. | L'employé a soumis l'idée au directeur.
 ar:frequence:jamula | جَمُلَ | être beau | v | C2 | jamula | يَجْمُلُ · جَمَالٌ | جَمُلَتِ الْحَدِيقَةُ فِي الرَّبِيعِ. | Le jardin est devenu beau au printemps.
 ar:frequence:sanaha | سَنَحَ | se présenter (occasion) | v | C2 | sanaḥa | يَسْنَحُ · سُنُوحٌ | كُلَّمَا سَنَحَتِ الْفُرْصَةُ زُرْتُ جَدَّتِي. | Chaque fois que l'occasion s'est présentée, j'ai rendu visite à ma grand-mère.
-ar:frequence:shataba | شَطَبَ | rayer, biffer | v | C2 | shaṭaba | يَشْطُبُ · شَطْبٌ | شَطَبَ الْمُعَلِّمُ الْكَلِمَةَ الْخَاطِئَةَ. | Le professeur a rayé le mot erroné.
+ar:frequence:shataba | شَطَبَ | rayer, biffer ; radier | v | C2 | shaṭaba | يَشْطُبُ · شَطْبٌ | شَطَبَ الْمُعَلِّمُ الْكَلِمَةَ الْخَاطِئَةَ. | Le professeur a rayé le mot erroné.
 ar:frequence:ghashiya | غَشِيَ | couvrir, envelopper | v | C2 | ghashiya | يَغْشَى · غِشْيَانٌ | غَشِيَ الضَّبَابُ الْمَدِينَةَ. | Le brouillard a recouvert la ville.
 ar:frequence:labitha | لَبِثَ | demeurer | v | C2 | labitha | يَلْبَثُ · لَبْثٌ | لَبِثَ الضَّيْفُ عِنْدَنَا أُسْبُوعًا كَامِلًا. | L'invité est resté chez nous une semaine entière.
 ar:frequence:lasaa | لَسَعَ | piquer | v | C2 | lasaʿa | يَلْسَعُ · لَسْعٌ | لَسَعَتْنِي نَحْلَةٌ فِي يَدِي. | Une abeille m'a piqué à la main.
+ar:verbes:kamana | كَمَنَ | être latent, se cacher ; sous-tendre | v | C2 | kamana | يَكْمُنُ · كُمُونٌ | كَمَنَ خَلْفَ قَرَارِهِ خَوْفٌ عَمِيقٌ. | Une peur profonde sous-tendait sa décision.
+ar:verbes:qarana-bayna | قَرَنَ بَيْنَ | juxtaposer, associer, mettre côte à côte | expr | C2 | qarana bayna | - | قَرَنَ الْكَاتِبُ بَيْنَ الْفَرَحِ وَالْحُزْنِ فِي الْقَصِيدَةِ. | L'auteur a juxtaposé la joie et la tristesse dans le poème.
+ar:verbes:nassa-ala | نَصَّ عَلَى | stipuler, disposer, prévoir (un texte) | expr | C2 | naṣṣa ʿalā | - | نَصَّ الْعَقْدُ عَلَى شُرُوطٍ وَاضِحَةٍ. | Le contrat stipule des conditions claires.
+ar:verbes:halla-mahalla | حَلَّ مَحَلَّ | remplacer, supplanter | expr | C2 | ḥalla maḥalla | - | حَلَّتِ الْآلَاتُ مَحَلَّ الْعُمَّالِ. | Les machines ont supplanté les ouvriers.
+ar:verbes:afada-kathiran | أَفَادَ كَثِيرًا | être très utile | expr | C2 | afāda kathīran | - | أَفَادَتْنِي هٰذِهِ الْخِبْرَةُ كَثِيرًا. | Cette expérience m'a été très utile.
+ar:verbes:dara-hawla-mihwarih | دَارَ حَوْلَ مِحْوَرِهِ | pivoter, tourner autour de son axe | expr | C2 | dāra ḥawla miḥwarih | - | دَارَتِ الْأَرْضُ حَوْلَ مِحْوَرِهَا. | La Terre a tourné autour de son axe.
+ar:verbes:makhada | مَخَضَ | baratter | v | C2 | makhaḍa | يَمْخُضُ · مَخْضٌ | مَخَضَتِ الْجَدَّةُ اللَّبَنَ لِتَصْنَعَ الزُّبْدَةَ. | La grand-mère a baratté le lait pour faire du beurre.
+ar:verbes:ajja | عَجَّ | grouiller de, être plein de monde | v | C2 | ʿajja | يَعِجُّ · عَجٌّ | عَجَّ السُّوقُ بِالنَّاسِ. | Le marché grouillait de monde.
+ar:verbes:jarra-qadamayh | جَرَّ قَدَمَيْهِ | marcher en traînant les pieds | expr | C2 | jarra qadamayh | - | جَرَّ الْعَجُوزُ قَدَمَيْهِ فِي الْمَمَرِّ. | Le vieillard a marché en traînant les pieds dans le couloir.
+ar:verbes:radakha-li | رَضَخَ لِ | céder à, succomber à, se soumettre à | v | C2 | raḍakha li | يَرْضَخُ · رُضُوخٌ | رَضَخَ الْخَصْمُ لِضُغُوطٍ كَثِيرَةٍ. | L'adversaire a succombé à de nombreuses pressions.
+ar:verbes:afala | أَفَلَ | se coucher (astre) ; décliner, s'éteindre (puissance) | v | C2 | afala | يَأْفِلُ · أُفُولٌ | أَفَلَتِ الشَّمْسُ وَرَاءَ الْجِبَالِ. | Le soleil s'est couché derrière les montagnes.
+ar:verbes:qadaha-fi | قَدَحَ فِي | dénigrer, discréditer | v | C2 | qadaḥa fī | يَقْدَحُ · قَدْحٌ | قَدَحَ الْحَاسِدُ فِي سُمْعَةِ زَمِيلِهِ. | Le jaloux a dénigré la réputation de son collègue.
+ar:verbes:mariha | مَرِحَ | s'ébattre, s'amuser avec entrain | v | C2 | mariḥa | يَمْرَحُ · مَرَحٌ | مَرِحَ الْأَطْفَالُ فِي السَّاحَةِ طَوَالَ النَّهَارِ. | Les enfants se sont ébattus sur la place toute la journée.
+ar:verbes:lafaha | لَفَحَ | roussir, brûler légèrement | v | C2 | lafaḥa | يَلْفَحُ · لَفْحٌ | لَفَحَتِ النَّارُ طَرَفَ الْقُمَاشِ. | La flamme a roussi le bord du tissu.
+ar:verbes:fada-bi | فَاضَ بِ | déborder de, regorger de | v | C2 | fāḍa bi | يَفِيضُ · فَيْضٌ | فَاضَ قَلْبُ الْأُمِّ بِالْحَنَانِ. | Le cœur de la mère débordait de tendresse.
+ar:verbes:maqata | مَقَتَ | abhorrer, avoir en horreur | v | C2 | maqata | يَمْقُتُ · مَقْتٌ | مَقَتَ الْعَاقِلُ الْكَذِبَ وَالنِّفَاقَ. | L'homme sensé a eu en horreur le mensonge et l'hypocrisie.
+ar:verbes:adala-an | عَدَلَ عَنْ | renoncer à, revenir sur (une décision) | v | C2 | ʿadala ʿan | يَعْدِلُ · عُدُولٌ | عَدَلَ الْوَزِيرُ عَنْ قَرَارِهِ بَعْدَ النِّقَاشِ. | Le ministre est revenu sur sa décision après le débat.
+ar:verbes:matta | مَطَّ | étirer, distendre | v | C2 | maṭṭa | يَمُطُّ · مَطٌّ | مَطَّ الصَّانِعُ الْمَطَّاطَ بِيَدَيْهِ. | L'artisan a étiré le caoutchouc de ses mains.
+ar:verbes:qada-ala | قَضَى عَلَى | anéantir, mettre fin à, en finir avec | v | C2 | qaḍā ʿalā | يَقْضِي · قَضَاءٌ | قَضَى الدَّوَاءُ عَلَى الْجَرَاثِيمِ. | Le médicament a anéanti les microbes.
+ar:verbes:dassa | دَسَّ | glisser en cachette, introduire sournoisement | v | C2 | dassa | يَدُسُّ · دَسٌّ | دَسَّ التَّاجِرُ عُمْلَةً مُزَيَّفَةً فِي كِيسِ الزَّبُونِ. | Le marchand a glissé de la fausse monnaie dans le sac du client.
 `,
 );

@@ -1,0 +1,153 @@
+# Sens français du parcours d'anglais ajoutés à un mot arabe déjà présent sur le site.
+# Une ligne : « mot arabe vocalisé (écrit exactement comme dans le site) | sens ajouté », et au besoin
+# « | thème » pour choisir la fiche. construire.mts ajoute le sens à une seule fiche du mot.
+
+# Lot 23
+دَافِعٌ | payeur
+سَاخِطٌ | indigné
+رَوَّعَ | consterner, horrifier
+حَاشِيَةٌ | annotation
+رِبًا | riba
+
+# Lot 26
+تَحَدَّى | lancer un défi
+كَتَمَ السِّرَّ | garder secret
+أُمٌّ | maman
+أَبٌ | papa
+رَضِيعٌ | bébé
+جَدَّةٌ | mamie
+جَدٌّ | papi
+مَوْلُودٌ | né
+رُزِقَ بِطِفْلٍ | avoir un bébé
+مُتَزَوِّجٌ | marié à
+رَبَّةُ بَيْتٍ | mère au foyer
+أُسْرَةٌ حَاضِنَةٌ | parents d'accueil
+عَرَبَةُ أَطْفَالٍ | landau
+حَامِلٌ | future maman
+حَضَانَةٌ | halte-garderie
+خَالَةٌ | tata
+عَمَّةٌ | tata
+زَوْجَةٌ سَابِقَةٌ | ex-femme
+جَمِيعٌ | tout le monde
+حَدَّقَ | dévisager
+زَاحَمَ | jouer des coudes
+مُسِنٌّ | personne âgée
+مُتَأَخِّرٌ | retardataire
+فُضُولِيٌّ | fouineur
+ثَرْثَارٌ | moulin à paroles
+شَحِيحٌ | grippe-sou
+مَيْدَانٌ | grande place
+بَقَّالَةٌ | épicerie du coin
+سُوقٌ | souk
+
+# Lot 27
+قَلْعَةٌ | château fort
+خَنْدَقٌ | douves
+دَيْرٌ | abbaye
+فَارِسٌ | chevalier
+تَلٌّ | butte, monticule
+اِرْتِفَاعٌ | altitude
+مَصَبٌّ | estuaire
+خَلِيجٌ | baie
+غَابَةٌ مَطِيرَةٌ | forêt tropicale
+خَطُّ الْعَرْضِ | latitude
+خَطُّ الطُّولِ | longitude
+إِقْلِيمِيٌّ | territorial
+مُرْتَفَعَاتٌ | hautes terres
+اِسْتِعْمَارٌ | colonialisme
+هُدْنَةٌ | armistice
+تَوْحِيدٌ | unification
+قُرْصَانٌ | boucanier
+عِمْلَاقٌ | colosse
+اِسْتِسْلَامٌ | capitulation
+اِعْتِقَالٌ | internement
+مَلَكِيٌّ | royaliste
+مُحَرِّرٌ | libérateur
+صَاحِبُ السُّمُوِّ | altesse
+إِعْلَانٌ | proclamation
+مُرَاهِقٌ | ado
+رَائِعٌ | génial
+دَخِيلٌ | outsider
+مُشَاغِبٌ | voyou, hooligan, garnement
+ثَرْثَرَ | babiller
+رَفِيقٌ | copain
+صَدِيقٌ | pote
+جَامِعَةٌ | fac
+أَهْلِيٌّ | autochtone, indigène
+مَعْلَمٌ | jalon
+عَقْدٌ | décennie
+دِرْعٌ | armure
+فَكَّ | déchiffrer (un code)
+
+# Lot 28
+اِقْتَنَى | collectionner
+شَرَدَ | rêvasser
+تُحْفَةٌ | bibelot
+مَرْجٌ | pelouse
+مَنْزِلٌ مُتَنَقِّلٌ | mobil-home
+
+# Lot 30
+صَحَفِيٌّ | journalistique
+مُوَجِّهٌ | mentor
+رَاوَغَ | tergiverser
+مُتَقَلِّبٌ | versatile, lunatique
+كَيْفَمَا | de quelque façon que
+أَعْرَبَ | analyser grammaticalement
+سِيَاسِيٌّ | homme politique
+رِسَالَةٌ | mission, vocation
+وَحْشِيٌّ | sauvage (non domestiqué)
+اِنْهَمَرَ | pleuvoir à verse
+قَذِرٌ | sordide
+مَدِيحٌ | panégyrique
+لَقَّحَ | polliniser
+مَائِيٌّ | aquatique
+مَحَارَةٌ | coquillage (palourde)
+سَفْحٌ | contreforts
+أُخْدُودٌ | ravine
+عَذْبٌ | d'eau douce
+مَالِحٌ | d'eau salée
+نَبَتَ | germer
+
+# Lot 31
+إِضَافَةٌ | ajout, addition
+سَلْبِيَّةٌ | inconvénient
+جَاذِبِيَّةٌ | charme, attrait
+تَوْقِيتٌ | moment choisi, minutage
+تَكْرَارٌ | duplication
+تَسْمِيَةٌ | désignation, appellation
+جُمْلَةٌ | totalité
+سَعْيٌ | quête
+تَكْبِيرٌ | agrandissement
+خُصُوصِيَّةٌ | spécificité
+دِقَّةٌ | subtilité
+اِنْحِرَافٌ | perversion, déformation
+كَيْفِيَّةٌ | modalité
+إِبَادَةٌ | anéantissement
+دَمَارٌ | dévastation
+بَقِيَّةٌ | résidu
+مُصَالَحَةٌ | conciliation
+مَدًى | ampleur, magnitude
+حَلْوَى | bonbons
+
+# Lot 32
+تَغْذِيَةٌ | nutrition
+اِسْتَدَلَّ | raisonner
+كُلِّيٌّ | universel
+اِسْتِنْتَاجٌ | inférence
+قَدَّسَ | vénérer
+سَلَّمَ | concéder
+بَاطِلٌ | non valide, invalide
+أُمَّةٌ | oumma
+قَدَرٌ | prédestination
+تَوْحِيدٌ | monothéisme
+سُنَّةٌ | la Sunna
+الْحَمْدُ لِلّٰهِ | Dieu merci
+
+# Lot 33
+إِثْبَاتٌ | affirmation
+هُلَامٌ | gel
+مُكْتَنِزٌ | potelé
+
+# Lot 34
+عَدْوَى | infection
+حَدَّثَ | mettre à jour

@@ -1,0 +1,246 @@
+3411 | manger-boire | قِشْدَةٌ حَامِضَةٌ | crème aigre | n | B1 | qishda ḥāmiḍa | - | أُحِبُّ الْبَطَاطَا مَعَ قِشْدَةٍ حَامِضَةٍ. | J'aime les pommes de terre avec de la crème aigre.
+3412 | manger-boire | قِشْدَةٌ دَسِمَةٌ | crème épaisse, crème entière | n | B1 | qishda dasima | - | وَضَعَتْ أُمِّي قِشْدَةً دَسِمَةً عَلَى الْحَلْوَى. | Ma mère a mis de la crème épaisse sur le dessert.
+3413 | manger-boire | قِشْدَةٌ سَائِلَةٌ | crème liquide | n | B1 | qishda sāʾila | - | أَضَافَ الطَّبَّاخُ قِشْدَةً سَائِلَةً إِلَى الْحِسَاءِ. | Le cuisinier a ajouté de la crème liquide à la soupe.
+3420 | manger-boire | شَطِيرَةٌ مُحَمَّصَةٌ | sandwich grillé, toast garni | n | B1 | shaṭīra muḥammaṣa | شَطَائِرُ مُحَمَّصَةٌ | أَكَلْتُ شَطِيرَةً مُحَمَّصَةً بِالْجُبْنِ. | J'ai mangé un sandwich grillé au fromage.
+3443 | manger-boire | لَبَنٌ رَائِبٌ مُثَلَّجٌ | yaourt glacé | n | B1 | laban rāʾib muthallaj | - | طَلَبْتُ لَبَنًا رَائِبًا مُثَلَّجًا بِالْفَرَاوِلَةِ. | J'ai commandé un yaourt glacé à la fraise.
+3445 | manger-boire | شَرَائِحُ بَطَاطَا مَخْبُوزَةٌ | frites au four | n | B1 | sharāʾiḥ baṭāṭā makhbūza | - | تُفَضِّلُ أُخْتِي شَرَائِحَ الْبَطَاطَا الْمَخْبُوزَةَ. | Ma sœur préfère les frites au four.
+3449 | manger-boire | شَرِيحَةُ سَمَكِ الْقُدِّ | filet de cabillaud | n | B1 | sharīḥat samak al-qudd | شَرَائِحُ سَمَكِ الْقُدِّ | اِشْتَرَيْتُ شَرِيحَةَ سَمَكِ الْقُدِّ مِنَ السُّوقِ. | J'ai acheté un filet de cabillaud au marché.
+3450 | manger-boire | شَرِيحَةُ تُونَةٍ | pavé de thon | n | B1 | sharīḥat tūna | شَرَائِحُ تُونَةٍ | شَوَى الطَّبَّاخُ شَرِيحَةَ تُونَةٍ عَلَى الْفَحْمِ. | Le cuisinier a grillé un pavé de thon sur le charbon.
+3475 | manger-boire | خِدْمَةُ السَّيَّارَاتِ | service au volant (restaurant) | n | B1 | khidmat as-sayyārāt | - | طَلَبْنَا الْغَدَاءَ مِنْ نَافِذَةِ خِدْمَةِ السَّيَّارَاتِ. | Nous avons commandé le déjeuner au guichet du service au volant.
+3480 | manger-boire | أَنْشُوجَةٌ | anchois | n | B1 | anshūja | أَنْشُوجَاتٌ | وَضَعَ الطَّبَّاخُ أَنْشُوجَةً عَلَى الْبِيتْزَا. | Le cuisinier a mis un anchois sur la pizza.
+3481 | manger-boire | سَمَكُ السَّيْفِ | espadon | n | B1 | samak as-sayf | - | سَمَكُ السَّيْفِ يَعِيشُ فِي الْبِحَارِ الدَّافِئَةِ. | L'espadon vit dans les mers chaudes.
+3127 | manger-boire | كِينْوَا | quinoa | n | B2 | kīnwā | - | تَحْتَوِي الْكِينْوَا عَلَى بُرُوتِينَاتٍ كَثِيرَةٍ. | Le quinoa contient beaucoup de protéines.
+3134 | manger-boire | قَارُوصٌ | bar, loup de mer | n | B2 | qārūṣ | - | شَوَيْنَا سَمَكَةَ قَارُوصٍ لِلْعَشَاءِ. | Nous avons grillé un bar pour le dîner.
+3148 | manger-boire | جَزَرٌ أَبْيَضُ | panais | n | B2 | jazar abyaḍ | - | أَضَافَتْ أُمِّي الْجَزَرَ الْأَبْيَضَ إِلَى الْحِسَاءِ. | Ma mère a ajouté du panais à la soupe.
+3199 | manger-boire | خُبْزٌ هِنْدِيٌّ | pain indien, chapati | n | B2 | khubz hindī | - | أَكَلْنَا الْخُبْزَ الْهِنْدِيَّ مَعَ الْعَدَسِ. | Nous avons mangé du pain indien avec des lentilles.
+3215 | manger-boire | غُلُوتِينٌ | gluten | n | B2 | ghulūtīn | - | يَتَجَنَّبُ الْمَرِيضُ الْغُلُوتِينَ فِي طَعَامِهِ. | Le malade évite le gluten dans son alimentation.
+3218 | manger-boire | كَرَامِيلُ | caramel | n | B2 | karāmīl | - | صَبَّتِ الْأُمُّ الْكَرَامِيلَ عَلَى الْحَلْوَى. | La mère a versé le caramel sur le dessert.
+3219 | manger-boire | بِسْكُوِيتٌ مُمَلَّحٌ | biscuit salé | n | B2 | biskuwīt mumallaḥ | - | أَكَلَ الْوَلَدُ بِسْكُوِيتًا مُمَلَّحًا مَعَ الْجُبْنِ. | Le garçon a mangé des biscuits salés avec du fromage.
+3232 | manger-boire | كَعْكَةٌ صَغِيرَةٌ | petit gâteau, cupcake | n | B2 | kaʿka ṣaghīra | كَعْكَاتٌ صَغِيرَةٌ | خَبَزَتِ الْبِنْتُ كَعْكَاتٍ صَغِيرَةً لِلضُّيُوفِ. | La fille a préparé des petits gâteaux pour les invités.
+3233 | manger-boire | مَحَلُّ أَطْعِمَةٍ جَاهِزَةٍ | traiteur, magasin de plats préparés | n | B2 | maḥall aṭʿima jāhiza | - | يَبِيعُ مَحَلُّ الْأَطْعِمَةِ الْجَاهِزَةِ أَطْبَاقًا لَذِيذَةً. | Le traiteur vend de délicieux plats.
+3239 | manger-boire | فَاكِهِيٌّ | fruité, aux saveurs de fruit | adj | B2 | fākihī | فَاكِهِيَّةٌ | لِهٰذَا الْعَصِيرِ طَعْمٌ فَاكِهِيٌّ. | Ce jus a un goût fruité.
+3240 | manger-boire | كَعْكَةُ الْجُبْنِ | gâteau au fromage, cheesecake | n | B2 | kaʿkat al-jubn | كَعْكَاتُ الْجُبْنِ | تُحِبُّ أُخْتِي كَعْكَةَ الْجُبْنِ بِالتُّوتِ. | Ma sœur aime le gâteau au fromage aux fruits rouges.
+3243 | manger-boire | سَخَّنَ الْفُرْنَ مُسْبَقًا | préchauffer le four | expr | B2 | sakhkhana al-furn musbaqan | - | سَخَّنَتِ الْأُمُّ الْفُرْنَ مُسْبَقًا قَبْلَ الْخَبْزِ. | La mère a préchauffé le four avant la cuisson.
+3248 | manger-boire | خَلِيطٌ سَائِلٌ | pâte liquide (à crêpes, à frire) | n | B2 | khalīṭ sāʾil | - | صَبَبْتُ الْخَلِيطَ السَّائِلَ فِي الْمِقْلَاةِ. | J'ai versé la pâte liquide dans la poêle.
+3256 | manger-boire | مُرَبَّى الْبُرْتُقَالِ | confiture d'oranges | n | B2 | murabbā al-burtuqāl | - | يَأْكُلُ أَبِي الْخُبْزَ مَعَ مُرَبَّى الْبُرْتُقَالِ. | Mon père mange du pain avec de la confiture d'oranges.
+3263 | manger-boire | فَاكِهَةُ الْعَاطِفَةِ | fruit de la passion | n | B2 | fākihat al-ʿāṭifa | - | عَصِيرُ فَاكِهَةِ الْعَاطِفَةِ حَامِضٌ وَلَذِيذٌ. | Le jus de fruit de la passion est acidulé et délicieux.
+3266 | manger-boire | كِشْمِشٌ أَسْوَدُ | cassis | n | B2 | kishmish aswad | - | صَنَعَتْ جَدَّتِي مُرَبَّى مِنَ الْكِشْمِشِ الْأَسْوَدِ. | Ma grand-mère a fait de la confiture de cassis.
+3430 | manger-boire | كِشْمِشٌ أَحْمَرُ | groseille | n | B1 | kishmish aḥmar | - | زَيَّنَتِ الْمَرْأَةُ الْحَلْوَى بِالْكِشْمِشِ الْأَحْمَرِ. | La femme a décoré le dessert avec des groseilles.
+3271 | manger-boire | بُذُورُ عَبَّادِ الشَّمْسِ | graines de tournesol | n | B2 | budhūr ʿabbād ash-shams | - | يُحِبُّ جَدِّي أَكْلَ بُذُورِ عَبَّادِ الشَّمْسِ. | Mon grand-père aime manger des graines de tournesol.
+3273 | manger-boire | نَشَا الذُّرَةِ | fécule de maïs | n | B2 | nashā adh-dhura | - | أَضَافَتِ الطَّبَّاخَةُ نَشَا الذُّرَةِ إِلَى الصَّلْصَةِ. | La cuisinière a ajouté de la fécule de maïs à la sauce.
+3280 | manger-boire | نَعْنَاعٌ فُلْفُلِيٌّ | menthe poivrée | n | B2 | naʿnāʿ fulfulī | - | شَرِبْتُ شَايًا بِالنَّعْنَاعِ الْفُلْفُلِيِّ. | J'ai bu un thé à la menthe poivrée.
+3286 | manger-boire | كَعْكَةُ الزَّنْجَبِيلِ | pain d'épices (au gingembre) | n | B2 | kaʿkat az-zanjabīl | كَعْكَاتُ الزَّنْجَبِيلِ | أَكَلَ الْأَطْفَالُ كَعْكَةَ الزَّنْجَبِيلِ فِي الشِّتَاءِ. | Les enfants ont mangé du pain d'épices en hiver.
+3289 | manger-boire | رَاوَنْدٌ | rhubarbe | n | B2 | rāwand | - | طَبَخَتْ جَدَّتِي مُرَبَّى الرَّاوَنْدِ. | Ma grand-mère a fait de la confiture de rhubarbe.
+3299 | manger-boire | رَغِيفُ اللَّحْمِ | pain de viande | n | B2 | raghīf al-laḥm | - | أَعَدَّتْ أُمِّي رَغِيفَ اللَّحْمِ لِلْعَشَاءِ. | Ma mère a préparé un pain de viande pour le dîner.
+3314 | manger-boire | كَأْسُ مُثَلَّجَاتٍ | coupe glacée | n | B2 | kaʾs muthallajāt | كُؤُوسُ مُثَلَّجَاتٍ | طَلَبَ الطِّفْلُ كَأْسَ مُثَلَّجَاتٍ بِالْفَرَاوِلَةِ. | L'enfant a demandé une coupe glacée à la fraise.
+3329 | manger-boire | هَرِيسَةُ الطَّمَاطِمِ | coulis de tomate | n | B2 | harīsat aṭ-ṭamāṭim | - | صَنَعْنَا الصَّلْصَةَ مِنْ هَرِيسَةِ الطَّمَاطِمِ. | Nous avons fait la sauce avec du coulis de tomate.
+3338 | manger-boire | صَلْصَةٌ حُلْوَةٌ حَامِضَةٌ | sauce aigre-douce | n | B2 | ṣalṣa ḥulwa ḥāmiḍa | صَلْصَاتٌ حُلْوَةٌ حَامِضَةٌ | يُقَدِّمُ الْمَطْعَمُ الدَّجَاجَ بِصَلْصَةٍ حُلْوَةٍ حَامِضَةٍ. | Le restaurant sert le poulet avec une sauce aigre-douce.
+3382 | manger-boire | أَطْعِمَةٌ جَاهِزَةٌ | plats préparés, produits tout prêts | n | B2 | aṭʿima jāhiza | - | تُبَاعُ الْأَطْعِمَةُ الْجَاهِزَةُ فِي الْمَتَاجِرِ الْكَبِيرَةِ. | Les plats préparés se vendent dans les grandes surfaces.
+3386 | manger-boire | غِذَاءٌ خَارِقٌ | super-aliment | n | B2 | ghidhāʾ khāriq | أَغْذِيَةٌ خَارِقَةٌ | يُسَمُّونَ التَّمْرَ غِذَاءً خَارِقًا. | On appelle les dattes un super-aliment.
+3406 | manger-boire | شَرَابُ السُّكَّرِ | sirop de sucre | n | B2 | sharāb as-sukkar | - | صَبَّتِ الْجَدَّةُ شَرَابَ السُّكَّرِ عَلَى الْحَلْوَى. | La grand-mère a versé du sirop de sucre sur le dessert.
+3425 | manger-boire | فَطِيرَةٌ مَحْشُوَّةٌ | chausson, tourte farcie | n | B2 | faṭīra maḥshuwwa | فَطَائِرُ مَحْشُوَّةٌ | أَكَلْتُ فَطِيرَةً مَحْشُوَّةً بِاللَّحْمِ. | J'ai mangé un chausson farci à la viande.
+3440 | manger-boire | قُرْصُ شَوْفَانٍ | galette d'avoine | n | B2 | qurṣ shawfān | أَقْرَاصُ شَوْفَانٍ | تَأْكُلُ أُخْتِي قُرْصَ شَوْفَانٍ فِي الصَّبَاحِ. | Ma sœur mange une galette d'avoine le matin.
+3441 | manger-boire | خُبْزُ الْحُبُوبِ | pain aux céréales | n | B2 | khubz al-ḥubūb | - | اِشْتَرَى أَبِي خُبْزَ الْحُبُوبِ مِنَ الْمَخْبَزِ. | Mon père a acheté du pain aux céréales à la boulangerie.
+3448 | manger-boire | لَحْمُ يَخْنَةٍ | viande à ragoût, bœuf à braiser | n | B2 | laḥm yakhna | - | يَحْتَاجُ لَحْمُ الْيَخْنَةِ إِلَى سَاعَتَيْنِ مِنَ الطَّبْخِ. | La viande à ragoût demande deux heures de cuisson.
+3452 | manger-boire | مَسْحُوقُ الْكَسْتَرْدِ | crème anglaise en poudre | n | B2 | masḥūq al-kastard | - | اِشْتَرَتْ أُمِّي مَسْحُوقَ الْكَسْتَرْدِ لِلْحَلْوَى. | Ma mère a acheté de la crème anglaise en poudre pour le dessert.
+3453 | manger-boire | خَلِيطُ التَّوَابِلِ | mélange d'épices | n | B2 | khalīṭ at-tawābil | - | تَضَعُ جَدَّتِي خَلِيطَ التَّوَابِلِ فِي الْكَعْكِ. | Ma grand-mère met un mélange d'épices dans les gâteaux.
+3461 | manger-boire | فُولُ الصُّويَا | graine de soja | n | B2 | fūl aṣ-ṣūyā | - | يُصْنَعُ هٰذَا الزَّيْتُ مِنْ فُولِ الصُّويَا. | Cette huile est fabriquée à partir de graines de soja.
+3467 | manger-boire | لَحِيمٌ | charnu, de viande ; substantiel | adj | B2 | laḥīm | لَحِيمَةٌ | هٰذِهِ سَمَكَةٌ لَحِيمَةٌ وَلَذِيذَةٌ. | C'est un poisson charnu et délicieux.
+3474 | manger-boire | مُجَفَّفٌ بِالشَّمْسِ | séché au soleil | adj | B2 | mujaffaf bi-sh-shams | مُجَفَّفَةٌ بِالشَّمْسِ | أَحْبَبْتُ الطَّمَاطِمَ الْمُجَفَّفَةَ بِالشَّمْسِ. | J'ai aimé les tomates séchées au soleil.
+3136 | manger-boire | سَمْنٌ | ghee, beurre clarifié | n | B2 | samn | - | طَبَخَتِ الْجَدَّةُ الْأُرْزَ بِالسَّمْنِ. | La grand-mère a cuisiné le riz au ghee.
+3137 | manger-boire | لَبْنَةٌ | labné (fromage frais de yaourt) | n | B2 | labna | - | نَأْكُلُ اللَّبْنَةَ مَعَ زَيْتِ الزَّيْتُونِ فِي الصَّبَاحِ. | Nous mangeons du labné avec de l'huile d'olive le matin.
+3217 | manger-boire | مَطْبَخِيٌّ | culinaire, de cuisine | adj | C1 | maṭbakhī | مَطْبَخِيَّةٌ · مَطْبَخِيُّونَ | تَعَلَّمَتْ أُخْتِي مَهَارَاتٍ مَطْبَخِيَّةً كَثِيرَةً. | Ma sœur a appris de nombreuses compétences culinaires.
+3222 | manger-boire | كُرُنْبٌ مُجَعَّدٌ | chou frisé, chou kale | n | C1 | kurunb mujaʿʿad | - | تُضِيفُ الطَّبَّاخَةُ الْكُرُنْبَ الْمُجَعَّدَ إِلَى السَّلَطَةِ. | La cuisinière ajoute du chou frisé à la salade.
+3244 | manger-boire | طَبَخَ عَلَى نَارٍ هَادِئَةٍ | mijoter, braiser | expr | C1 | ṭabakha ʿalā nār hādiʾa | - | طَبَخَتِ الْأُمُّ اللَّحْمَ عَلَى نَارٍ هَادِئَةٍ. | La mère a fait mijoter la viande à feu doux.
+3245 | manger-boire | كَرْمَلَ | caraméliser | v | C1 | karmala | يُكَرْمِلُ · كَرْمَلَةٌ | كَرْمَلَ الطَّبَّاخُ السُّكَّرَ فِي الْمِقْلَاةِ. | Le cuisinier a caramélisé le sucre dans la poêle.
+3247 | manger-boire | مُتَبِّلٌ | condiment, assaisonnement | n | C1 | mutabbil | مُتَبِّلَاتٌ | يُقَدِّمُ الْمَطْعَمُ مُتَبِّلَاتٍ كَثِيرَةً مَعَ الشِّوَاءِ. | Le restaurant sert de nombreux condiments avec les grillades.
+3250 | manger-boire | لِفْتٌ سُوِيدِيٌّ | rutabaga | n | C1 | lift suwīdī | - | يُطْبَخُ اللِّفْتُ السُّوِيدِيُّ فِي الشِّتَاءِ. | On cuisine le rutabaga en hiver.
+3251 | manger-boire | رَشَادٌ | cresson | n | C1 | rashād | - | تَحْتَوِي السَّلَطَةُ عَلَى الرَّشَادِ وَالْجَزَرِ. | La salade contient du cresson et des carottes.
+3260 | manger-boire | سَفَرْجَلٌ | coing | n | C1 | safarjal | - | صَنَعَتْ أُمِّي مُرَبَّى مِنَ السَّفَرْجَلِ. | Ma mère a fait de la confiture de coing.
+3262 | manger-boire | جُوَافَةٌ | goyave | n | C1 | juwāfa | جُوَافَاتٌ | عَصِيرُ الْجُوَافَةِ لَذِيذٌ فِي الصَّيْفِ. | Le jus de goyave est délicieux en été.
+3265 | manger-boire | عِنَبُ الثَّعْلَبِ | groseille à maquereau | n | C1 | ʿinab ath-thaʿlab | - | يُؤْكَلُ عِنَبُ الثَّعْلَبِ طَازَجًا أَوْ مُرَبًّى. | La groseille à maquereau se mange fraîche ou en confiture.
+3269 | manger-boire | مَكَادَامِيَا | noix de macadamia | n | C1 | makādāmiyā | - | الْمَكَادَامِيَا مِنْ أَغْلَى الْمُكَسَّرَاتِ. | La noix de macadamia est l'une des plus chères.
+3283 | manger-boire | كَمْأَةٌ | truffe (notamment la truffe du désert) | n | C1 | kamʾa | - | تُعْتَبَرُ الْكَمْأَةُ مِنْ أَغْلَى الْأَطْعِمَةِ. | La truffe est considérée comme l'un des aliments les plus chers.
+3284 | manger-boire | مَصْلُ اللَّبَنِ | petit-lait, lactosérum | n | C1 | maṣl al-laban | - | يَسْتَعْمِلُ الرِّيَاضِيُّونَ مَسْحُوقَ مَصْلِ اللَّبَنِ. | Les sportifs utilisent de la poudre de lactosérum.
+3290 | manger-boire | حَلْوِيَّاتٌ | confiseries, sucreries | n | C1 | ḥalwiyyāt | - | يَبِيعُ هٰذَا الْمَحَلُّ حَلْوِيَّاتٍ شَرْقِيَّةً. | Ce magasin vend des confiseries orientales.
+3292 | manger-boire | لَبَنٌ مَخِيضٌ | babeurre, lait fermenté | n | C1 | laban makhīḍ | - | شَرِبَ الرَّجُلُ كَأْسًا مِنَ اللَّبَنِ الْمَخِيضِ. | L'homme a bu un verre de babeurre.
+3293 | manger-boire | فُلْفُلُ كَايِينَ | piment de Cayenne | n | C1 | fulful kāyīn | - | أَضَفْتُ قَلِيلًا مِنْ فُلْفُلِ كَايِينَ إِلَى الْحِسَاءِ. | J'ai ajouté un peu de piment de Cayenne à la soupe.
+3294 | sciences | مُضَادُّ الْأَكْسَدَةِ | antioxydant | n | C1 | muḍādd al-aksada | مُضَادَّاتُ الْأَكْسَدَةِ | يَحْتَوِي التُّوتُ عَلَى مُضَادَّاتِ الْأَكْسَدَةِ. | Les baies contiennent des antioxydants.
+3304 | manger-boire | كَسَافَا | manioc | n | C1 | kasāfā | - | يَأْكُلُ كَثِيرٌ مِنَ النَّاسِ فِي أَفْرِيقِيَا الْكَسَافَا. | Beaucoup de gens en Afrique mangent du manioc.
+3307 | manger-boire | حِنْطَةٌ سَوْدَاءُ | sarrasin | n | C1 | ḥinṭa sawdāʾ | - | تُصْنَعُ هٰذِهِ الْفَطِيرَةُ مِنْ دَقِيقِ الْحِنْطَةِ السَّوْدَاءِ. | Cette crêpe est faite de farine de sarrasin.
+3311 | manger-boire | وَاسَابِي | wasabi | n | C1 | wāsābī | - | يُقَدَّمُ الْوَاسَابِي مَعَ السُّوشِي الْيَابَانِيِّ. | Le wasabi est servi avec les sushis japonais.
+3312 | manger-boire | جِنْسِنْغٌ | ginseng | n | C1 | jinsing | - | شَرِبَ الْعَجُوزُ شَايَ الْجِنْسِنْغِ. | Le vieil homme a bu du thé au ginseng.
+3316 | manger-boire | مَنْزُوعُ الْعَظْمِ | désossé | adj | C1 | manzūʿ al-ʿaẓm | مَنْزُوعَةُ الْعَظْمِ | اِشْتَرَيْتُ دَجَاجًا مَنْزُوعَ الْعَظْمِ. | J'ai acheté du poulet désossé.
+3395 | manger-boire | صَدْرُ الْبَقَرِ | poitrine de bœuf | n | C1 | ṣadr al-baqar | - | يُطْبَخُ صَدْرُ الْبَقَرِ سَاعَاتٍ طَوِيلَةً. | La poitrine de bœuf cuit pendant de longues heures.
+3454 | manger-boire | بَيْضُ السَّمَكِ | œufs de poisson | n | C1 | bayḍ as-samak | - | بَيْضُ السَّمَكِ غَنِيٌّ بِالْبُرُوتِينِ. | Les œufs de poisson sont riches en protéines.
+3455 | manger-boire | شَعِيرٌ مُنَبَّتٌ | malt, orge germée | n | C1 | shaʿīr munabbat | - | يُصْنَعُ الْمَلْتُ مِنَ الشَّعِيرِ الْمُنَبَّتِ. | Le malt est fait d'orge germée.
+3229 | manger-boire | عَالِي السُّعْرَاتِ | calorique, riche en calories | adj | C2 | ʿālī as-suʿrāt | عَالِيَةُ السُّعْرَاتِ | هٰذِهِ الْحَلْوَى عَالِيَةُ السُّعْرَاتِ. | Ce dessert est très calorique.
+3230 | manger-boire | مَادَّةٌ مُضَافَةٌ | additif | n | C2 | mādda muḍāfa | مَوَادُّ مُضَافَةٌ | هٰذِهِ مَادَّةٌ مُضَافَةٌ إِلَى الطَّعَامِ. | C'est un additif ajouté à la nourriture.
+3255 | manger-boire | دِبْسُ السُّكَّرِ | mélasse | n | C2 | dibs as-sukkar | - | يُسْتَخْرَجُ دِبْسُ السُّكَّرِ مِنْ قَصَبِ السُّكَّرِ. | La mélasse est extraite de la canne à sucre.
+3281 | manger-boire | مَاءُ الْمِلْحِ | saumure, eau salée | n | C2 | māʾ al-milḥ | - | وَضَعَتِ الْأُمُّ الزَّيْتُونَ فِي مَاءِ الْمِلْحِ. | La mère a mis les olives dans la saumure.
+3287 | sciences | فُرُكْتُوزٌ | fructose | n | C2 | furuktūz | - | يُوجَدُ الْفُرُكْتُوزُ فِي الْعَسَلِ وَالْفَوَاكِهِ. | Le fructose se trouve dans le miel et les fruits.
+3296 | manger-boire | لَحْمُ الْأَيِّلِ | venaison, viande de cerf | n | C2 | laḥm al-ayyil | - | يُقَدَّمُ لَحْمُ الْأَيِّلِ فِي بَعْضِ الْمَطَاعِمِ. | La viande de cerf est servie dans certains restaurants.
+3298 | manger-boire | كَاكَاوٌ | cacao | n | C2 | kākāw | - | تُصْنَعُ الشُّوكُولَاتَةُ مِنْ حُبُوبِ الْكَاكَاوِ. | Le chocolat est fait de fèves de cacao.
+3306 | manger-boire | زَنِخٌ | rance | adj | C2 | zanikh | زَنِخَةٌ | تُرِكَ الْجُبْنُ فِي الْحَرِّ فَصَارَ زَنِخًا. | Le fromage laissé à la chaleur est devenu rance.
+3310 | manger-boire | مِنْثُولٌ | menthol | n | C2 | minthūl | - | يَحْتَوِي هٰذَا الْعِلْكُ عَلَى الْمِنْثُولِ. | Ce chewing-gum contient du menthol.
+3313 | sciences | سُكْرُوزٌ | saccharose | n | C2 | sukrūz | - | السُّكْرُوزُ هُوَ السُّكَّرُ الْعَادِيُّ. | Le saccharose est le sucre ordinaire.
+3471 | manger-boire | قُلْقَاسٌ | taro | n | C2 | qulqās | - | يُطْبَخُ الْقُلْقَاسُ مَعَ السِّلْقِ فِي مِصْرَ. | Le taro est cuisiné avec des blettes en Égypte.
+10612 | religion | الْكِتَابُ الْمُقَدَّسُ | la Bible (livre saint des chrétiens) | n | B1 | al-kitāb al-muqaddas | - | يَضُمُّ الْكِتَابُ الْمُقَدَّسُ الْعَهْدَ الْقَدِيمَ وَالْعَهْدَ الْجَدِيدَ. | La Bible comprend l'Ancien et le Nouveau Testament.
+10639 | religion | عِيسَى | Jésus (ʿĪsā, prophète de l'islam) | n | A2 | ʿīsā | - | ذُكِرَ عِيسَى فِي الْقُرْآنِ الْكَرِيمِ. | Jésus est mentionné dans le noble Coran.
+10640 | religion | مُوسَى | Moïse | n | A2 | mūsā | - | ذَهَبَ مُوسَى إِلَى فِرْعَوْنَ. | Moïse est allé voir Pharaon.
+10641 | religion | نُوحٌ | Noé | n | A2 | nūḥ | - | بَنَى نُوحٌ السَّفِينَةَ بِأَمْرِ اللّٰهِ. | Noé a construit l'arche sur l'ordre de Dieu.
+10642 | religion | حَوَّاءُ | Ève | n | A2 | ḥawwāʾ | - | خَلَقَ اللّٰهُ آدَمَ وَحَوَّاءَ. | Dieu a créé Adam et Ève.
+10643 | religion | إِسْمَاعِيلُ | Ismaël | n | B2 | ismāʿīl | - | بَنَى إِبْرَاهِيمُ وَإِسْمَاعِيلُ الْكَعْبَةَ. | Abraham et Ismaël ont bâti la Kaaba.
+10644 | religion | سُلَيْمَانُ | Salomon | n | B2 | sulaymān | - | كَانَ سُلَيْمَانُ نَبِيًّا وَمَلِكًا. | Salomon était prophète et roi.
+10645 | religion | يُونُسُ | Jonas | n | B2 | yūnus | - | اِبْتَلَعَ الْحُوتُ يُونُسَ. | Le poisson a avalé Jonas.
+10646 | religion | إِلْيَاسُ | Élie | n | B2 | ilyās | - | إِلْيَاسُ نَبِيٌّ مَذْكُورٌ فِي الْقُرْآنِ. | Élie est un prophète mentionné dans le Coran.
+10648 | religion | يَحْيَى | Jean-Baptiste | n | B2 | yaḥyā | - | يَحْيَى اِبْنُ زَكَرِيَّا. | Jean-Baptiste est le fils de Zacharie.
+10647 | religion | زَكَرِيَّا | Zacharie | n | C1 | zakariyyā | - | دَعَا زَكَرِيَّا رَبَّهُ أَنْ يَرْزُقَهُ وَلَدًا. | Zacharie a prié son Seigneur de lui accorder un fils.
+10265 | religion | إِبْلِيسُ | Iblis, le diable | n | B1 | iblīs | - | طَرَدَ اللّٰهُ إِبْلِيسَ مِنَ الْجَنَّةِ. | Dieu a chassé Iblis du Paradis.
+10498 | religion | بَابَا | pape | n | B1 | bābā | - | زَارَ الْبَابَا بَلَدًا أَفْرِيقِيًّا. | Le pape a visité un pays africain.
+10590 | religion | مَكَّةُ | La Mecque | n | B1 | makka | - | يَحُجُّ الْمُسْلِمُونَ إِلَى مَكَّةَ. | Les musulmans font le pèlerinage à La Mecque.
+10611 | religion | صَلَاةُ اللَّيْلِ | prière de la nuit | n | B1 | ṣalāt al-layl | - | يُحِبُّ جَدِّي صَلَاةَ اللَّيْلِ. | Mon grand-père aime la prière de la nuit.
+10630 | religion | بُرُوتِسْتَانْتِيٌّ | protestant | adj | B1 | burūtistāntī | بُرُوتِسْتَانْتِيَّةٌ · بُرُوتِسْتَانْتِيُّونَ | زَارَنَا صَدِيقٌ بُرُوتِسْتَانْتِيٌّ. | Un ami protestant nous a rendu visite.
+10252 | pensee | تَكَهَّنَ | faire des prédictions, conjecturer (à l'origine : pratiquer la divination) | v | B2 | takahhana | يَتَكَهَّنُ · تَكَهُّنٌ | تَكَهَّنَ الْمُحَلِّلُونَ بِنَتِيجَةِ الِانْتِخَابَاتِ. | Les analystes ont fait des prédictions sur le résultat des élections.
+10297 | droit | سَارِي الْمَفْعُولِ | valide, en vigueur | adj | B2 | sārī al-mafʿūl | سَارِيَةُ الْمَفْعُولِ | جَوَازُ سَفَرِي سَارِي الْمَفْعُولِ. | Mon passeport est valide.
+10392 | religion | قَسٌّ | prêtre (chrétien), curé | n | B2 | qass | قُسُوسٌ | تَكَلَّمَ الْقَسُّ فِي الْكَنِيسَةِ. | Le prêtre a parlé à l'église.
+10395 | pensee | خَارِقٌ لِلطَّبِيعَةِ | surnaturel | adj | B2 | khāriq li-ṭ-ṭabīʿa | خَارِقَةٌ لِلطَّبِيعَةِ | يَرْوِي الْكِتَابُ قِصَّةً عَنْ قُوًى خَارِقَةٍ لِلطَّبِيعَةِ. | Le livre raconte une histoire de forces surnaturelles.
+10398 | religion | طَائِفَةٌ دِينِيَّةٌ | communauté religieuse, confession ; groupe religieux (parfois : secte) | n | B2 | ṭāʾifa dīniyya | طَوَائِفُ دِينِيَّةٌ | اِنْضَمَّ الشَّابُّ إِلَى طَائِفَةٍ دِينِيَّةٍ غَرِيبَةٍ. | Le jeune homme a rejoint un étrange groupe religieux.
+10600 | religion | عَبْدُ اللّٰهِ | serviteur de Dieu | n | B2 | ʿabd Allāh | عِبَادُ اللّٰهِ | كُلُّ مُؤْمِنٍ عَبْدُ اللّٰهِ. | Tout croyant est un serviteur de Dieu.
+10613 | religion | الْعَهْدُ الْقَدِيمُ | l'Ancien Testament | n | B2 | al-ʿahd al-qadīm | - | يَضُمُّ الْعَهْدُ الْقَدِيمُ كُتُبَ الْأَنْبِيَاءِ. | L'Ancien Testament contient les livres des prophètes.
+10614 | religion | الْعَهْدُ الْجَدِيدُ | le Nouveau Testament | n | B2 | al-ʿahd al-jadīd | - | يَبْدَأُ الْعَهْدُ الْجَدِيدُ بِالْأَنَاجِيلِ. | Le Nouveau Testament commence par les Évangiles.
+10619 | religion | الْمَسْجِدُ الْأَقْصَى | la mosquée al-Aqsa | n | B2 | al-masjid al-aqṣā | - | يَزُورُ الْمُسْلِمُونَ الْمَسْجِدَ الْأَقْصَى فِي الْقُدْسِ. | Les musulmans visitent la mosquée al-Aqsa à Jérusalem.
+10628 | religion | سِيخِيٌّ | sikh | n | B2 | sīkhī | سِيخِيُّونَ | الرَّجُلُ السِّيخِيُّ يَلْبَسُ عِمَامَةً. | L'homme sikh porte un turban.
+10635 | religion | مَاءٌ مُقَدَّسٌ | eau bénite | n | B2 | māʾ muqaddas | - | رَشَّ الْقَسُّ الْمَاءَ الْمُقَدَّسَ عَلَى الْحَاضِرِينَ. | Le prêtre a aspergé l'assistance d'eau bénite.
+10636 | religion | رُوحُ الْقُدُسِ | l'Esprit saint (en islam : l'ange Gabriel ; chez les chrétiens : le Saint-Esprit) | n | B2 | rūḥ al-qudus | - | أَيَّدَ اللّٰهُ عِيسَى بِرُوحِ الْقُدُسِ. | Dieu a soutenu Jésus par l'Esprit saint (l'ange Gabriel).
+10637 | religion | جَنَّةُ عَدْنٍ | jardin d'Éden, jardin de séjour éternel | n | B2 | jannat ʿadn | - | وَعَدَ اللّٰهُ الْمُؤْمِنِينَ بِجَنَّاتِ عَدْنٍ. | Dieu a promis aux croyants les jardins d'Éden (de séjour éternel).
+10234 | pensee | مُتَشَكِّكٌ | sceptique | n | C1 | mutashakkik | مُتَشَكِّكُونَ | بَقِيَ الْمُتَشَكِّكُ يَسْأَلُ عَنِ الدَّلِيلِ. | Le sceptique a continué à demander la preuve.
+10235 | religion | قَانُونُ الْإِيمَانِ | credo | n | C1 | qānūn al-īmān | - | يَقْرَأُ الْمَسِيحِيُّونَ قَانُونَ الْإِيمَانِ فِي الْكَنِيسَةِ. | Les chrétiens récitent le credo à l'église.
+10242 | pensee | فَنَّدَ | réfuter | v | C1 | fannada | يُفَنِّدُ · تَفْنِيدٌ | فَنَّدَ الْمُحَامِي حُجَجَ الْخَصْمِ. | L'avocat a réfuté les arguments de l'adversaire.
+10245 | pensee | حُرِّيَّةُ الْإِرَادَةِ | libre arbitre | n | C1 | ḥurriyyat al-irāda | - | نَاقَشَ الْعُلَمَاءُ حُرِّيَّةَ الْإِرَادَةِ وَالْقَدَرَ. | Les savants ont débattu du libre arbitre et du destin.
+10250 | pensee | ثُنَائِيَّةٌ | dualisme | n | C1 | thunāʾiyya | - | تَقُولُ الثُّنَائِيَّةُ إِنَّ لِلْعَالَمِ أَصْلَيْنِ. | Le dualisme affirme que le monde a deux principes.
+10251 | pensee | عَقِيدَةٌ جَامِدَةٌ | doctrine figée, dogmatisme | n | C1 | ʿaqīda jāmida | عَقَائِدُ جَامِدَةٌ | رَفَضَ الْفَيْلَسُوفُ كُلَّ عَقِيدَةٍ جَامِدَةٍ. | Le philosophe a rejeté toute doctrine figée.
+10261 | religion | عِبَادَةُ الْأَصْنَامِ | idolâtrie | n | C1 | ʿibādat al-aṣnām | - | جَاءَ الْإِسْلَامُ لِيُنْهِيَ عِبَادَةَ الْأَصْنَامِ. | L'islam est venu mettre fin à l'idolâtrie.
+10263 | religion | تَثْلِيثٌ | trinité (doctrine chrétienne) | n | C1 | tathlīth | - | يُنْكِرُ الْمُسْلِمُونَ التَّثْلِيثَ. | Les musulmans rejettent la trinité.
+10268 | pensee | لَاأَدْرِيٌّ | agnostique | adj | C1 | lā adrī | لَاأَدْرِيَّةٌ · لَاأَدْرِيُّونَ | قَالَ الرَّجُلُ اللَّاأَدْرِيُّ إِنَّهُ لَا يَعْرِفُ. | L'homme agnostique a dit qu'il ne savait pas.
+10271 | religion | لَاهُوتٌ | théologie (chrétienne) | n | C1 | lāhūt | - | دَرَسَ الْكَاهِنُ اللَّاهُوتَ سَنَوَاتٍ طَوِيلَةً. | Le prêtre a étudié la théologie pendant de longues années.
+10272 | religion | لَاهُوتِيٌّ | théologien ; théologique | n | C1 | lāhūtī | لَاهُوتِيُّونَ | كَتَبَ اللَّاهُوتِيُّ كِتَابًا عَنِ الْإِيمَانِ. | Le théologien a écrit un livre sur la foi.
+10275 | religion | زَبُورٌ | Psaumes (livre révélé à David) | n | C1 | zabūr | - | أَنْزَلَ اللّٰهُ الزَّبُورَ عَلَى دَاوُدَ. | Dieu a révélé les Psaumes à David.
+10282 | religion | أُرْثُوذُكْسِيٌّ | orthodoxe | adj | C1 | urthūdhuksī | أُرْثُوذُكْسِيَّةٌ · أُرْثُوذُكْسِيُّونَ | هٰذِهِ كَنِيسَةٌ أُرْثُوذُكْسِيَّةٌ قَدِيمَةٌ. | C'est une vieille église orthodoxe.
+10283 | religion | رُوحَانِيَّةٌ | spiritualité | n | C1 | rūḥāniyya | رُوحَانِيَّاتٌ | يَشْعُرُ الْمُصَلِّي بِرُوحَانِيَّةٍ عَظِيمَةٍ فِي رَمَضَانَ. | Le fidèle ressent une grande spiritualité pendant le Ramadan.
+10289 | pensee | عِلَّةٌ أُولَى | cause première | n | C1 | ʿilla ūlā | - | يَرَى بَعْضُ الْفَلَاسِفَةِ أَنَّ لِلْكَوْنِ عِلَّةً أُولَى. | Certains philosophes pensent que l'univers a une cause première.
+10300 | pensee | عِبْءُ الْإِثْبَاتِ | charge de la preuve | n | C1 | ʿibʾ al-ithbāt | - | يَقَعُ عِبْءُ الْإِثْبَاتِ عَلَى الْمُدَّعِي. | La charge de la preuve incombe au demandeur.
+10311 | pensee | غَيْرُ عَقْلَانِيٍّ | irrationnel | adj | C1 | ghayr ʿaqlānī | - | كَانَ خَوْفُهُ غَيْرَ عَقْلَانِيٍّ. | Sa peur était irrationnelle.
+10315 | pensee | اِسْتِحَالَةٌ | impossibilité | n | C1 | istiḥāla | - | أَثْبَتَ الْعَالِمُ اسْتِحَالَةَ هٰذِهِ التَّجْرِبَةِ. | Le savant a prouvé l'impossibilité de cette expérience.
+10317 | pensee | مُشْكِلَةُ الشَّرِّ | le problème du mal | n | C1 | mushkilat ash-sharr | - | نَاقَشَ الْكِتَابُ مُشْكِلَةَ الشَّرِّ فِي الْعَالَمِ. | Le livre a discuté du problème du mal dans le monde.
+10321 | pensee | عَبَثِيَّةٌ | absurdité | n | C1 | ʿabathiyya | - | تُظْهِرُ الرِّوَايَةُ عَبَثِيَّةَ الْحَيَاةِ. | Le roman montre l'absurdité de la vie.
+10331 | pensee | رِهَانُ بَاسْكَالَ | pari de Pascal | n | C1 | rihān bāskāl | - | يَقُومُ رِهَانُ بَاسْكَالَ عَلَى الْإِيمَانِ بِاللّٰهِ. | Le pari de Pascal repose sur la croyance en Dieu.
+10333 | pensee | تَجْرِبَةٌ فِكْرِيَّةٌ | expérience de pensée | n | C1 | tajriba fikriyya | تَجَارِبُ فِكْرِيَّةٌ | طَرَحَ الْأُسْتَاذُ تَجْرِبَةً فِكْرِيَّةً عَلَى الطُّلَّابِ. | Le professeur a proposé une expérience de pensée aux étudiants.
+10336 | pensee | ذَاتِيَّةٌ | subjectivité | n | C1 | dhātiyya | - | يُحَذِّرُ النَّاقِدُ مِنَ الذَّاتِيَّةِ فِي الْحُكْمِ. | Le critique met en garde contre la subjectivité du jugement.
+10340 | pensee | مَنْهَجٌ سُقْرَاطِيٌّ | méthode socratique | n | C1 | manhaj suqrāṭī | - | يَعْتَمِدُ الْمُعَلِّمُ الْمَنْهَجَ السُّقْرَاطِيَّ فِي الْحِوَارِ. | Le maître adopte la méthode socratique dans le dialogue.
+10346 | pensee | نَزْعَةٌ إِنْسَانِيَّةٌ | humanisme | n | C1 | nazʿa insāniyya | نَزَعَاتٌ إِنْسَانِيَّةٌ | ظَهَرَتِ النَّزْعَةُ الْإِنْسَانِيَّةُ فِي عَصْرِ النَّهْضَةِ. | L'humanisme est apparu à la Renaissance.
+10355 | pensee | هُوِيَّةٌ شَخْصِيَّةٌ | identité personnelle | n | C1 | huwiyya shakhṣiyya | - | يَبْحَثُ الْفَيْلَسُوفُ عَنْ مَعْنَى الْهُوِيَّةِ الشَّخْصِيَّةِ. | Le philosophe cherche le sens de l'identité personnelle.
+10358 | droit | قَانُونٌ طَبِيعِيٌّ | loi naturelle | n | C1 | qānūn ṭabīʿī | قَوَانِينُ طَبِيعِيَّةٌ | يُؤْمِنُ بَعْضُ الْفَلَاسِفَةِ بِالْقَانُونِ الطَّبِيعِيِّ. | Certains philosophes croient à la loi naturelle.
+10359 | droit | حُقُوقٌ طَبِيعِيَّةٌ | droits naturels | n | C1 | ḥuqūq ṭabīʿiyya | - | لِكُلِّ إِنْسَانٍ حُقُوقٌ طَبِيعِيَّةٌ. | Chaque être humain a des droits naturels.
+10361 | pensee | دِيسْتُوبِيَا | dystopie | n | C1 | dīstūbiyā | - | تَصِفُ الرِّوَايَةُ دِيسْتُوبِيَا مُظْلِمَةً. | Le roman décrit une dystopie sombre.
+10364 | pensee | حُجَّةٌ مُضَادَّةٌ | contre-argument | n | C1 | ḥujja muḍādda | حُجَجٌ مُضَادَّةٌ | قَدَّمَ الْخَصْمُ حُجَّةً مُضَادَّةً قَوِيَّةً. | L'adversaire a présenté un solide contre-argument.
+10368 | pensee | مُنْحَدَرٌ زَلِقٌ | pente glissante | n | C1 | munḥadar zaliq | - | يُسَمِّي الْمَنْطِقِيُّونَ هٰذِهِ الْمُغَالَطَةَ الْمُنْحَدَرَ الزَّلِقَ. | Les logiciens appellent ce sophisme la pente glissante.
+10369 | pensee | مُعْضِلَةٌ زَائِفَةٌ | faux dilemme | n | C1 | muʿḍila zāʾifa | مُعْضِلَاتٌ زَائِفَةٌ | هٰذِهِ مُعْضِلَةٌ زَائِفَةٌ لِأَنَّ هُنَاكَ حَلًّا ثَالِثًا. | C'est un faux dilemme, car il existe une troisième solution.
+10371 | pensee | اِحْتِكَامٌ إِلَى السُّلْطَةِ | argument d'autorité | n | C1 | iḥtikām ilā s-sulṭa | - | الِاحْتِكَامُ إِلَى السُّلْطَةِ لَيْسَ دَلِيلًا كَافِيًا. | L'argument d'autorité n'est pas une preuve suffisante.
+10376 | pensee | قَابِلٌ لِلتَّحَقُّقِ | vérifiable | adj | C1 | qābil li-t-taḥaqquq | قَابِلَةٌ لِلتَّحَقُّقِ | هٰذِهِ الْفَرَضِيَّةُ قَابِلَةٌ لِلتَّحَقُّقِ. | Cette hypothèse est vérifiable.
+10375 | pensee | قَابِلٌ لِلتَّفْنِيدِ | réfutable | adj | C2 | qābil li-t-tafnīd | قَابِلَةٌ لِلتَّفْنِيدِ | النَّظَرِيَّةُ الْعِلْمِيَّةُ قَابِلَةٌ لِلتَّفْنِيدِ. | La théorie scientifique est réfutable.
+10388 | religion | خُلُودٌ | immortalité | n | C1 | khulūd | - | يَطْمَعُ الْإِنْسَانُ فِي الْخُلُودِ. | L'homme aspire à l'immortalité.
+10393 | religion | مَمْسُوسٌ | possédé (par un djinn) | adj | C1 | mamsūs | مَمْسُوسَةٌ · مَمْسُوسُونَ | ظَنُّوا أَنَّ الرَّجُلَ مَمْسُوسٌ. | Ils ont cru que l'homme était possédé.
+10396 | pensee | مُنَظِّرٌ | théoricien | n | C1 | munaẓẓir | مُنَظِّرُونَ | هُوَ مُنَظِّرٌ مَعْرُوفٌ فِي عِلْمِ الِاجْتِمَاعِ. | C'est un théoricien connu en sociologie.
+10400 | religion | كَرْدِينَالٌ | cardinal | n | C1 | kardīnāl | كَرَادِلَةٌ | اِنْتَخَبَ الْكَرَادِلَةُ بَابَا جَدِيدًا. | Les cardinaux ont élu un nouveau pape.
+10401 | religion | كَارْمَا | karma | n | C1 | kārmā | - | يُؤْمِنُ الْهِنْدُوسُ بِالْكَارْمَا. | Les hindous croient au karma.
+10404 | religion | رَئِيسُ أَسَاقِفَةٍ | archevêque | n | C1 | raʾīs asāqifa | رُؤَسَاءُ أَسَاقِفَةٍ | اِسْتَقْبَلَ رَئِيسُ الْأَسَاقِفَةِ الْوُفُودَ. | L'archevêque a reçu les délégations.
+10405 | religion | مُرْشِدٌ رُوحِيٌّ | gourou, guide spirituel | n | C1 | murshid rūḥī | مُرْشِدُونَ رُوحِيُّونَ | يَتْبَعُ الشَّابُّ مُرْشِدًا رُوحِيًّا فِي الْهِنْدِ. | Le jeune homme suit un gourou en Inde.
+10407 | pensee | وَسِيطٌ رُوحِيٌّ | médium (spirite) | n | C1 | wasīṭ rūḥī | وُسَطَاءُ رُوحِيُّونَ | يَدَّعِي الْوَسِيطُ الرُّوحِيُّ أَنَّهُ يُكَلِّمُ الْأَمْوَاتَ. | Le médium prétend parler aux morts.
+10410 | religion | رِجَالُ الدِّينِ | hommes de religion, clergé | n | C1 | rijāl ad-dīn | - | اِجْتَمَعَ رِجَالُ الدِّينِ فِي الْمَسْجِدِ. | Les hommes de religion se sont réunis à la mosquée.
+10414 | pensee | مَفَاهِيمِيٌّ | conceptuel | adj | C1 | mafāhīmī | مَفَاهِيمِيَّةٌ · مَفَاهِيمِيُّونَ | قَدَّمَ الْبَاحِثُ إِطَارًا مَفَاهِيمِيًّا جَدِيدًا. | Le chercheur a présenté un nouveau cadre conceptuel.
+10415 | religion | إِنْجِيلِيٌّ | évangélique | adj | C1 | injīlī | إِنْجِيلِيَّةٌ · إِنْجِيلِيُّونَ | زُرْتُ كَنِيسَةً إِنْجِيلِيَّةً صَغِيرَةً. | J'ai visité une petite église évangélique.
+10424 | religion | سَبْتٌ | sabbat (jour de repos des juifs) | n | C1 | sabt | سُبُوتٌ | يَرْتَاحُ الْيَهُودُ يَوْمَ السَّبْتِ. | Les juifs se reposent le jour du sabbat.
+10426 | pensee | حَالَةُ وَجْدٍ | transe, extase | n | C1 | ḥālat wajd | - | دَخَلَ الدَّرْوِيشُ فِي حَالَةِ وَجْدٍ. | Le derviche est entré en transe.
+10429 | religion | قَدَاسَةٌ | sainteté | n | C1 | qadāsa | - | لِلْحَرَمِ الْمَكِّيِّ قَدَاسَةٌ عِنْدَ الْمُسْلِمِينَ. | Le sanctuaire de La Mecque a un caractère sacré pour les musulmans.
+10433 | sciences | فَلَكُ الْبُرُوجِ | zodiaque | n | C1 | falak al-burūj | - | قَسَمَ الْقُدَمَاءُ فَلَكَ الْبُرُوجِ إِلَى اثْنَيْ عَشَرَ بُرْجًا. | Les anciens ont divisé le zodiaque en douze signes.
+10437 | pensee | تَنْجِيمٌ | astrologie | n | C1 | tanjīm | - | يَرْفُضُ الْإِسْلَامُ التَّنْجِيمَ وَادِّعَاءَ الْغَيْبِ. | L'islam rejette l'astrologie et la prétention de connaître l'invisible.
+10440 | emotions | تَبْجِيلٌ | déférence, grand respect, vénération | n | C1 | tabjīl | - | يُعَامَلُ الْعُلَمَاءُ بِتَبْجِيلٍ. | Les savants sont traités avec déférence.
+10442 | caractere | إِيثَارٌ | altruisme | n | C1 | īthār | - | الْإِيثَارُ مِنْ أَجْمَلِ الْأَخْلَاقِ. | L'altruisme est l'une des plus belles qualités morales.
+10460 | religion | تَجْدِيفٌ | blasphème | n | C1 | tajdīf | - | اُتُّهِمَ الْكَاتِبُ بِالتَّجْدِيفِ. | L'écrivain a été accusé de blasphème.
+10481 | religion | نَارُ جَهَنَّمَ | feu de l'enfer | n | C1 | nār jahannam | - | نَعُوذُ بِاللّٰهِ مِنْ نَارِ جَهَنَّمَ. | Nous cherchons refuge auprès de Dieu contre le feu de l'enfer.
+10485 | religion | صَلْبٌ | crucifixion | n | C1 | ṣalb | - | يَعْتَقِدُ الْمَسِيحِيُّونَ بِصَلْبِ الْمَسِيحِ. | Les chrétiens croient à la crucifixion du Christ.
+10486 | religion | خَطِيئَةٌ أَصْلِيَّةٌ | péché originel | n | C1 | khaṭīʾa aṣliyya | - | لَا يَقُولُ الْإِسْلَامُ بِالْخَطِيئَةِ الْأَصْلِيَّةِ. | L'islam ne professe pas le péché originel.
+10487 | religion | زِنْدِيقٌ | hérétique, impie (qui dissimule son incroyance) | n | C1 | zindīq | زَنَادِقَةٌ | اُتُّهِمَ الرَّجُلُ بِأَنَّهُ زِنْدِيقٌ. | L'homme a été accusé d'être un hérétique.
+10492 | religion | الْمَسِيحُ | le Messie | n | C1 | al-masīḥ | - | عِيسَى هُوَ الْمَسِيحُ اِبْنُ مَرْيَمَ. | Jésus est le Messie, fils de Marie.
+10499 | religion | مِسْبَحَةٌ | chapelet de prière (pour le tasbīḥ) | n | C1 | misbaḥa | مَسَابِحُ | يُسَبِّحُ جَدِّي بِالْمِسْبَحَةِ بَعْدَ الصَّلَاةِ. | Mon grand-père glorifie Dieu sur son chapelet après la prière.
+10515 | religion | أُصُولِيٌّ | spécialiste des fondements (uṣūl) du droit ; fondamentaliste | n | C1 | uṣūlī | أُصُولِيُّونَ | دَرَسَ الْأُصُولِيُّ قَوَاعِدَ اسْتِنْبَاطِ الْأَحْكَامِ. | Le spécialiste des fondements du droit a étudié les règles de déduction des jugements.
+10537 | societe | أُصُولِيَّةٌ | fondamentalisme (attachement strict aux principes d'une doctrine) | n | C1 | uṣūliyya | - | ظَهَرَتِ الْأُصُولِيَّةُ فِي أَدْيَانٍ كَثِيرَةٍ. | Le fondamentalisme est apparu dans de nombreuses religions.
+10531 | pensee | بَرَاغْمَاتِيَّةٌ | pragmatisme | n | C1 | barāghmātiyya | - | تُقَدِّمُ الْبَرَاغْمَاتِيَّةُ الْفَائِدَةَ الْعَمَلِيَّةَ عَلَى النَّظَرِيَّةِ. | Le pragmatisme place l'utilité pratique avant la théorie.
+10568 | religion | فُودُو | vaudou | n | C1 | fūdū | - | شَاهَدْنَا فِيلْمًا عَنِ الْفُودُو فِي هَايِتِي. | Nous avons vu un film sur le vaudou en Haïti.
+10569 | pensee | سَبَبِيٌّ | causal | adj | C1 | sababī | سَبَبِيَّةٌ · سَبَبِيُّونَ | يُوجَدُ بَيْنَ الْحَدَثَيْنِ رَابِطٌ سَبَبِيٌّ. | Il existe un lien causal entre les deux événements.
+10572 | pensee | فَأْلٌ | bon présage, bon augure | n | C1 | faʾl | - | نَهَى النَّبِيُّ عَنِ التَّطَيُّرِ وَأَحَبَّ الْفَأْلَ. | Le Prophète a interdit de tirer de mauvais présages et appréciait le bon augure.
+10583 | pensee | مُحَاسَبَةُ النَّفْسِ | examen de conscience, introspection | n | C1 | muḥāsabat an-nafs | - | يَقُومُ الْمُؤْمِنُ بِمُحَاسَبَةِ النَّفْسِ كُلَّ لَيْلَةٍ. | Le croyant fait son examen de conscience chaque nuit.
+10584 | religion | رَئِيسُ الْمَلَائِكَةِ | archange | n | C1 | raʾīs al-malāʾika | رُؤَسَاءُ الْمَلَائِكَةِ | يُسَمِّي الْمَسِيحِيُّونَ مِيخَائِيلَ رَئِيسَ الْمَلَائِكَةِ. | Les chrétiens appellent Michel l'archange.
+10585 | religion | طَارِدُ الْأَرْوَاحِ | exorciste | n | C1 | ṭārid al-arwāḥ | طَارِدُو الْأَرْوَاحِ | اِسْتَدْعَوْا طَارِدَ الْأَرْوَاحِ إِلَى الْبَيْتِ. | Ils ont fait venir l'exorciste à la maison.
+10601 | religion | وَعْظٌ | prédication, sermon | n | C1 | waʿẓ | - | أَثَّرَ وَعْظُ الْإِمَامِ فِي الْحَاضِرِينَ. | Le sermon de l'imam a touché l'assistance.
+10610 | religion | رُؤْيَةُ الْهِلَالِ | observation du croissant de lune | n | C1 | ruʾyat al-hilāl | - | يَبْدَأُ رَمَضَانُ بِرُؤْيَةِ الْهِلَالِ. | Le Ramadan commence par l'observation du croissant.
+10624 | religion | سِيخِيَّةٌ | sikhisme | n | C1 | sīkhiyya | - | نَشَأَتِ السِّيخِيَّةُ فِي الْهِنْدِ. | Le sikhisme est né en Inde.
+10651 | pensee | إِيمَانٌ أَعْمَى | foi aveugle | n | C1 | īmān aʿmā | - | يَحُثُّ الْقُرْآنُ عَلَى التَّفَكُّرِ وَالتَّدَبُّرِ لَا عَلَى الْإِيمَانِ الْأَعْمَى. | Le Coran incite à la réflexion et à la méditation, non à la foi aveugle.
+10247 | pensee | رِوَاقِيَّةٌ | stoïcisme | n | C2 | riwāqiyya | - | تَدْعُو الرِّوَاقِيَّةُ إِلَى الصَّبْرِ وَضَبْطِ النَّفْسِ. | Le stoïcisme appelle à la patience et à la maîtrise de soi.
+10248 | pensee | نَفْعِيٌّ | utilitariste, utilitaire | adj | C2 | nafʿī | نَفْعِيَّةٌ · نَفْعِيُّونَ | يُقَيِّمُ الْفَيْلَسُوفُ النَّفْعِيُّ الْأَفْعَالَ بِنَتَائِجِهَا. | Le philosophe utilitariste évalue les actes selon leurs conséquences.
+10286 | religion | قَادِرٌ عَلَى كُلِّ شَيْءٍ | tout-puissant, capable de toute chose | adj | B2 | qādir ʿalā kulli shayʾ | قَادِرَةٌ عَلَى كُلِّ شَيْءٍ | نُؤْمِنُ بِأَنَّ اللّٰهَ قَادِرٌ عَلَى كُلِّ شَيْءٍ. | Nous croyons que Dieu est capable de toute chose.
+10288 | pensee | مُمْكِنُ الْوُجُودِ | contingent | adj | C2 | mumkin al-wujūd | - | يَقُولُ الْمُتَكَلِّمُونَ إِنَّ الْعَالَمَ مُمْكِنُ الْوُجُودِ. | Les théologiens disent que le monde est contingent.
+10292 | pensee | نَظَرِيَّةُ الْمَعْرِفَةِ | épistémologie, théorie de la connaissance | n | C2 | naẓariyyat al-maʿrifa | - | تَبْحَثُ نَظَرِيَّةُ الْمَعْرِفَةِ فِي حُدُودِ الْعِلْمِ. | L'épistémologie étudie les limites de la connaissance.
+10293 | pensee | عِلْمُ الْوُجُودِ | ontologie | n | C2 | ʿilm al-wujūd | - | يَدْرُسُ عِلْمُ الْوُجُودِ مَعْنَى الْكَيْنُونَةِ. | L'ontologie étudie le sens de l'être.
+10294 | pensee | تَجْرِيبِيَّةٌ | empirisme | n | C2 | tajrībiyya | - | تَعْتَمِدُ التَّجْرِيبِيَّةُ عَلَى الْحَوَاسِّ وَالْخِبْرَةِ. | L'empirisme s'appuie sur les sens et l'expérience.
+10299 | pensee | مُغَالَطَةُ رَجُلِ الْقَشِّ | sophisme de l'homme de paille | n | C2 | mughālaṭat rajul al-qashsh | - | وَقَعَ الْمُنَاظِرُ فِي مُغَالَطَةِ رَجُلِ الْقَشِّ. | Le débatteur est tombé dans le sophisme de l'homme de paille.
+10302 | pensee | جَدَلِيَّةٌ | dialectique | n | C2 | jadaliyya | - | دَرَسْنَا الْجَدَلِيَّةَ عِنْدَ هِيغِلَ. | Nous avons étudié la dialectique chez Hegel.
+10303 | pensee | غَائِيَّةٌ | téléologie, finalité | n | C2 | ghāʾiyya | - | تَرَى الْغَائِيَّةُ أَنَّ لِلْكَوْنِ غَايَةً. | La téléologie considère que l'univers a une finalité.
+10305 | pensee | بَعْدِيًّا | a posteriori | adv | C2 | baʿdiyyan | - | تَتَحَقَّقُ هٰذِهِ الْمَعْرِفَةُ بَعْدِيًّا بِالتَّجْرِبَةِ. | Cette connaissance se vérifie a posteriori par l'expérience.
+10306 | pensee | مُوَجَّهٌ ضِدَّ الشَّخْصِ | ad hominem | adj | C2 | muwajjah ḍidd ash-shakhṣ | مُوَجَّهَةٌ ضِدَّ الشَّخْصِ | هٰذِهِ حُجَّةٌ مُوَجَّهَةٌ ضِدَّ الشَّخْصِ لَا ضِدَّ الْفِكْرَةِ. | C'est un argument contre la personne, non contre l'idée.
+10307 | pensee | عَدَمُ التَّرَابُطِ الْمَنْطِقِيِّ | non sequitur, incohérence logique | n | C2 | ʿadam at-tarābuṭ al-manṭiqī | - | فِي كَلَامِهِ عَدَمُ تَرَابُطٍ مَنْطِقِيٍّ وَاضِحٌ. | Il y a dans son propos un manque de cohérence logique évident.
+10308 | pensee | تَحْصِيلُ الْحَاصِلِ | tautologie | n | C2 | taḥṣīl al-ḥāṣil | - | قَوْلُكَ تَحْصِيلُ الْحَاصِلِ وَلَا يُفِيدُ شَيْئًا. | Ta phrase est une tautologie et n'apporte rien.
+10310 | pensee | مُغَالِطٌ | fallacieux, sophistique | adj | C2 | mughāliṭ | مُغَالِطَةٌ · مُغَالِطُونَ | قَدَّمَ الْخَطِيبُ اسْتِدْلَالًا مُغَالِطًا. | L'orateur a présenté un raisonnement fallacieux.
+10325 | pensee | وَحْدَةُ الْوُجُودِ | unicité de l'être (doctrine soufie), souvent assimilée au panthéisme | n | C2 | waḥdat al-wujūd | - | عُرِفَتْ وَحْدَةُ الْوُجُودِ عِنْدَ بَعْضِ الصُّوفِيَّةِ. | La doctrine de l'unicité de l'être est connue chez certains soufis.
+10326 | pensee | لَاهُوتٌ طَبِيعِيٌّ | théologie naturelle | n | C2 | lāhūt ṭabīʿī | - | يَسْتَدِلُّ اللَّاهُوتُ الطَّبِيعِيُّ بِنِظَامِ الْكَوْنِ. | La théologie naturelle s'appuie sur l'ordre de l'univers.
+10328 | pensee | حُجَّةٌ أُنْطُولُوجِيَّةٌ | argument ontologique | n | C2 | ḥujja unṭūlūjiyya | - | قَدَّمَ أَنْسِلْمُ الْحُجَّةَ الْأُنْطُولُوجِيَّةَ لِإِثْبَاتِ وُجُودِ اللّٰهِ. | Anselme a présenté l'argument ontologique pour prouver l'existence de Dieu.
+10329 | pensee | حُجَّةٌ غَائِيَّةٌ | argument téléologique | n | C2 | ḥujja ghāʾiyya | - | تَسْتَنِدُ الْحُجَّةُ الْغَائِيَّةُ إِلَى إِتْقَانِ الْخَلْقِ. | L'argument téléologique s'appuie sur la perfection de la création.
+10332 | pensee | مُوسَى أُوكَامَ | rasoir d'Ockham | n | C2 | mūsā ūkām | - | يَنْصَحُ مُوسَى أُوكَامَ بِاخْتِيَارِ التَّفْسِيرِ الْأَبْسَطِ. | Le rasoir d'Ockham conseille de choisir l'explication la plus simple.
+10334 | pensee | مَبْدَأُ عَدَمِ التَّنَاقُضِ | principe de non-contradiction | n | C2 | mabdaʾ ʿadam at-tanāquḍ | - | يَقُومُ الْمَنْطِقُ عَلَى مَبْدَأِ عَدَمِ التَّنَاقُضِ. | La logique repose sur le principe de non-contradiction.
+10341 | pensee | فَنُّ التَّوْلِيدِ | maïeutique | n | C2 | fann at-tawlīd | - | سَمَّى سُقْرَاطُ طَرِيقَتَهُ فَنَّ التَّوْلِيدِ. | Socrate a appelé sa méthode l'art d'accoucher les esprits.
+10342 | pensee | سُوفِسْطَائِيٌّ | sophiste | n | C2 | sūfisṭāʾī | سُوفِسْطَائِيُّونَ | اِنْتَقَدَ أَفْلَاطُونُ السُّوفِسْطَائِيِّينَ. | Platon a critiqué les sophistes.
+10343 | pensee | عِلْمُ الْكَلَامِ | kalam, théologie dialectique | n | C2 | ʿilm al-kalām | - | دَافَعَ عِلْمُ الْكَلَامِ عَنِ الْعَقِيدَةِ بِالْأَدِلَّةِ الْعَقْلِيَّةِ. | Le kalam a défendu la croyance par des preuves rationnelles.
+10344 | pensee | فَلْسَفَةٌ إِسْلَامِيَّةٌ | falsafa, philosophie islamique | n | C2 | falsafa islāmiyya | - | اِزْدَهَرَتِ الْفَلْسَفَةُ الْإِسْلَامِيَّةُ عَلَى يَدِ ابْنِ سِينَا. | La philosophie islamique a prospéré avec Avicenne.
+10345 | pensee | مَدْرَسِيَّةٌ | scolastique | n | C2 | madrasiyya | - | اِزْدَهَرَتِ الْمَدْرَسِيَّةُ فِي جَامِعَاتِ أُورُبَّا الْقَدِيمَةِ. | La scolastique a prospéré dans les anciennes universités d'Europe.
+10349 | pensee | أُحَادِيَّةٌ | monisme | n | C2 | uḥādiyya | - | تَرَى الْأُحَادِيَّةُ أَنَّ الْوُجُودَ مِنْ جَوْهَرٍ وَاحِدٍ. | Le monisme considère que l'être est d'une seule substance.
+10350 | pensee | مَذْهَبٌ طَبِيعِيٌّ | naturalisme | n | C2 | madhhab ṭabīʿī | - | يُفَسِّرُ الْمَذْهَبُ الطَّبِيعِيُّ الْعَالَمَ بِأَسْبَابٍ طَبِيعِيَّةٍ. | Le naturalisme explique le monde par des causes naturelles.
+10352 | pensee | اِخْتِزَالِيَّةٌ | réductionnisme | n | C2 | ikhtizāliyya | - | يَنْتَقِدُ الْبَاحِثُ اخْتِزَالِيَّةَ هٰذَا التَّفْسِيرِ. | Le chercheur critique le réductionnisme de cette explication.
+10353 | pensee | اِنْبِثَاقٌ | émergence | n | C2 | inbithāq | - | تَدْرُسُ الْفَلْسَفَةُ اِنْبِثَاقَ الْوَعْيِ مِنَ الدِّمَاغِ. | La philosophie étudie l'émergence de la conscience à partir du cerveau.
+10356 | pensee | غَيْرِيَّةٌ | altérité | n | C2 | ghayriyya | - | يَتَنَاوَلُ الْكِتَابُ مَفْهُومَ الْغَيْرِيَّةِ فِي الْفَلْسَفَةِ. | Le livre traite de la notion d'altérité en philosophie.
+10357 | pensee | حَالَةُ الطَّبِيعَةِ | état de nature | n | C2 | ḥālat aṭ-ṭabīʿa | - | تَخَيَّلَ هُوبْز حَالَةَ الطَّبِيعَةِ حَرْبًا دَائِمَةً. | Hobbes a imaginé l'état de nature comme une guerre perpétuelle.
+10402 | pensee | نَشْأَةٌ | genèse, origine | n | C2 | nashʾa | - | يَدْرُسُ الْعَالِمُ نَشْأَةَ الْكَوْنِ. | Le savant étudie la genèse de l'univers.
+10417 | religion | مُتَصَوِّفٌ | soufi, adepte du soufisme ; mystique | n | C2 | mutaṣawwif | مُتَصَوِّفُونَ | كَانَ الْمُتَصَوِّفُ يَقْضِي لَيَالِيَهُ فِي الذِّكْرِ. | Le mystique passait ses nuits dans l'invocation.
+10422 | religion | أَبْرَشِيَّةٌ | diocèse | n | C2 | abrashiyya | أَبْرَشِيَّاتٌ | يَرْعَى الْأُسْقُفُ أَبْرَشِيَّةً كَبِيرَةً. | L'évêque s'occupe d'un grand diocèse.
+10423 | religion | مَانْتَرَا | mantra | n | C2 | māntara | - | يُرَدِّدُ الْمُتَأَمِّلُ مَانْتَرَا كُلَّ صَبَاحٍ. | Le méditant répète un mantra chaque matin.
+10427 | pensee | وُجُودِيٌّ | existentiel, existentialiste | adj | C2 | wujūdī | وُجُودِيَّةٌ · وُجُودِيُّونَ | طَرَحَ الْكَاتِبُ أَسْئِلَةً وُجُودِيَّةً عَمِيقَةً. | L'auteur a posé de profondes questions existentielles.
+10435 | religion | بَابَوِيٌّ | papal | adj | C2 | bābawī | بَابَوِيَّةٌ · بَابَوِيُّونَ | أَقَامَ الْبَابَا قُدَّاسًا بَابَوِيًّا كَبِيرًا. | Le pape a célébré une grande messe papale.
+10441 | pensee | قَادِرٌ عَلَى الشُّعُورِ | doué de sensibilité | adj | C2 | qādir ʿalā sh-shuʿūr | قَادِرَةٌ عَلَى الشُّعُورِ | الْحَيَوَانُ كَائِنٌ قَادِرٌ عَلَى الشُّعُورِ بِالْأَلَمِ. | L'animal est un être capable de ressentir la douleur.
+10444 | religion | رُهْبَانِيٌّ | monastique | adj | C2 | ruhbānī | رُهْبَانِيَّةٌ · رُهْبَانِيُّونَ | عَاشَ الرَّاهِبُ حَيَاةً رُهْبَانِيَّةً بَسِيطَةً. | Le moine a mené une vie monastique simple.
+10445 | religion | نَاسِكٌ | ermite | n | C2 | nāsik | نُسَّاكٌ | اِعْتَزَلَ النَّاسِكُ النَّاسَ فِي الْجَبَلِ. | L'ermite s'est retiré des gens dans la montagne.
+10446 | pensee | نَمَطٌ أَصْلِيٌّ | archétype | n | C2 | namaṭ aṣlī | أَنْمَاطٌ أَصْلِيَّةٌ | دَرَسَ يُونْغُ الْأَنْمَاطَ الْأَصْلِيَّةَ فِي الْأَحْلَامِ. | Jung a étudié les archétypes dans les rêves.
+10448 | religion | طَرْدُ الْأَرْوَاحِ | exorcisme | n | C2 | ṭard al-arwāḥ | - | يَتَحَدَّثُ الْفِيلْمُ عَنْ طَرْدِ الْأَرْوَاحِ الشِّرِّيرَةِ. | Le film parle de l'exorcisme des esprits mauvais.
+10449 | religion | مَعْصُومٌ | préservé du péché et de l'erreur, infaillible | adj | C2 | maʿṣūm | مَعْصُومَةٌ · مَعْصُومُونَ | الْأَنْبِيَاءُ مَعْصُومُونَ مِنَ الْكَبَائِرِ. | Les prophètes sont préservés des grands péchés.
+10450 | religion | عِصْمَةٌ | préservation divine du péché (ʿiṣma) ; infaillibilité | n | C2 | ʿiṣma | - | يَقُولُ الْكَاثُولِيكُ بِعِصْمَةِ الْبَابَا فِي الْعَقِيدَةِ. | Les catholiques affirment l'infaillibilité du pape en matière de doctrine.
+10451 | pensee | عِرَافَةٌ | divination | n | C2 | ʿirāfa | - | حَرَّمَ الْإِسْلَامُ الْعِرَافَةَ وَالْكِهَانَةَ. | L'islam a interdit la divination et la voyance.
+10453 | religion | رِوَاقُ الدَّيْرِ | cloître | n | C2 | riwāq ad-dayr | أَرْوِقَةُ الدَّيْرِ | يَمْشِي الرُّهْبَانُ فِي رِوَاقِ الدَّيْرِ. | Les moines marchent dans le cloître.
+10457 | religion | مُخَلِّصٌ | sauveur | n | C2 | mukhalliṣ | مُخَلِّصُونَ | يَنْتَظِرُ الْيَهُودُ مُخَلِّصًا. | Les juifs attendent un sauveur.
+10459 | religion | مَجْمَعٌ كَنَسِيٌّ | synode, concile | n | C2 | majmaʿ kanasī | مَجَامِعُ كَنَسِيَّةٌ | اِجْتَمَعَ الْمَجْمَعُ الْكَنَسِيُّ فِي رُومَا. | Le synode s'est réuni à Rome.
+10461 | religion | كَهَنُوتٌ | sacerdoce, prêtrise | n | C2 | kahanūt | - | دَخَلَ الشَّابُّ سِلْكَ الْكَهَنُوتِ. | Le jeune homme est entré dans le sacerdoce.
+3422 | manger-boire | بَيْضَةٌ مَسْلُوقَةٌ بِلَا قِشْرٍ | œuf poché | n | B1 | bayḍa maslūqa bi-lā qishr | بَيْضَاتٌ مَسْلُوقَةٌ بِلَا قِشْرٍ | أَكَلْتُ بَيْضَةً مَسْلُوقَةً بِلَا قِشْرٍ عَلَى الْخُبْزِ. | J'ai mangé un œuf poché sur du pain.
+3466 | manger-boire | رُقَائِقُ التُّورْتِيلَا | nachos, chips de tortilla | n | B1 | ruqāʾiq at-tūrtīlā | - | أَكَلْنَا رُقَائِقَ التُّورْتِيلَا مَعَ الصَّلْصَةِ. | Nous avons mangé des nachos avec de la sauce.
+3308 | manger-boire | حِسَاءٌ سَمَكِيٌّ | soupe de poisson | n | C2 | ḥisāʾ samakī | - | قَدَّمَ الْمَطْعَمُ حِسَاءً سَمَكِيًّا سَاخِنًا. | Le restaurant a servi une soupe de poisson chaude.
+10351 | pensee | فِيزِيَائِيَّةٌ | physicalisme | n | C2 | fīziyāʾiyya | - | تَرَى الْفِيزِيَائِيَّةُ أَنَّ كُلَّ شَيْءٍ مَادِّيٌّ. | Le physicalisme considère que tout est matériel.
+10447 | pensee | أَنَوِيَّةٌ | solipsisme | n | C2 | anawiyya | - | تُنْكِرُ الْأَنَوِيَّةُ وُجُودَ عُقُولٍ غَيْرِ عَقْلِي. | Le solipsisme nie l'existence d'esprits autres que le mien.
+10432 | religion | مَقْعَدُ كَنِيسَةٍ | banc d'église | n | C2 | maqʿad kanīsa | مَقَاعِدُ كَنِيسَةٍ | جَلَسَتِ الْعَائِلَةُ عَلَى مَقْعَدِ كَنِيسَةٍ قَدِيمٍ. | La famille s'est assise sur un vieux banc d'église.
+10542 | religion | بَيْنَ الْأَدْيَانِ | interreligieux, entre les religions | expr | C1 | bayna al-adyān | - | عُقِدَ مُؤْتَمَرٌ لِلْحِوَارِ بَيْنَ الْأَدْيَانِ. | Une conférence de dialogue interreligieux a été tenue.

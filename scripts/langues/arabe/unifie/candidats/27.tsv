@@ -1,0 +1,351 @@
+n	français	nature	niveau	thème anglais	anglais
+7167	Albanie	n	A2	geographie	Albania
+7259	dune de sable	n	A2	geographie	sand dune
+7272	Jérusalem	n	A2	geographie	Jerusalem
+6992	Méditerranée	n	B1	geographie	Mediterranean
+6993	Atlantique	n	B1	geographie	Atlantic
+7006	baie	n	B1	geographie	bay
+7008	forêt tropicale	n	B1	geographie	rainforest
+7021	natal ; autochtone	adj	B1	geographie	native
+7023	Moyen-Orient	n	B1	geographie	Middle East
+7027	Océanie	n	B1	geographie	Oceania
+7028	Antarctique	n	B1	geographie	Antarctica
+7029	Arctique	n	B1	geographie	Arctic
+7036	pays de Galles	n	B1	geographie	Wales
+7042	Sénégal	n	B1	geographie	Senegal
+7048	Indonésie	n	B1	geographie	Indonesia
+7049	Pakistan	n	B1	geographie	Pakistan
+7075	malien	adj	B1	geographie	Malian
+7102	Iran	n	B1	geographie	Iran
+7103	Jordanie	n	B1	geographie	Jordan
+7104	Malaisie	n	B1	geographie	Malaysia
+7105	Mali	n	B1	geographie	Mali
+7106	Nigeria	n	B1	geographie	Nigeria
+7107	Afrique du Sud	n	B1	geographie	South Africa
+7108	Sahara	n	B1	geographie	Sahara
+7109	Nil	n	B1	geographie	Nile
+7110	Alpes	n	B1	geographie	Alps
+7112	océan Indien	n	B1	geographie	Indian Ocean
+7113	mer Rouge	n	B1	geographie	Red Sea
+7123	mer Morte	n	B1	geographie	Dead Sea
+7124	mer Noire	n	B1	geographie	Black Sea
+7125	mer du Nord	n	B1	geographie	North Sea
+7132	Pyrénées	n	B1	geographie	Pyrenees
+7134	Amazone ; Amazonie	n	B1	geographie	Amazon
+7137	Loire	n	B1	geographie	Loire
+7139	Tamise	n	B1	geographie	Thames
+7151	Asie du Sud-Est	n	B1	geographie	Southeast Asia
+7153	Amérique latine	n	B1	geographie	Latin America
+7156	Amérique centrale	n	B1	geographie	Central America
+7157	Caraïbes	n	B1	geographie	Caribbean
+7158	Scandinavie	n	B1	geographie	Scandinavia
+7188	sommet de la montagne	n	B1	geographie	mountaintop
+7014	à l'intérieur des terres	adv	B2	geographie	inland
+7060	altitude	n	B2	geographie	altitude
+7094	ourdou	n	B2	geographie	Urdu
+7111	Himalaya	n	B2	geographie	Himalayas
+7114	comté	n	B2	geographie	county
+7126	mer Caspienne	n	B2	geographie	Caspian Sea
+7127	golfe Persique	n	B2	geographie	Persian Gulf
+7128	péninsule Arabique	n	B2	geographie	Arabian Peninsula
+7129	Andes	n	B2	geographie	Andes
+7130	massif de l'Atlas	n	B2	geographie	Atlas Mountains
+7131	montagnes Rocheuses	n	B2	geographie	Rockies
+7133	Euphrate	n	B2	geographie	Euphrates
+7135	Danube	n	B2	geographie	Danube
+7136	Rhin	n	B2	geographie	Rhine
+7140	Mississippi	n	B2	geographie	Mississippi
+7146	Extrême-Orient	n	B2	geographie	Far East
+7152	Asie centrale	n	B2	geographie	Central Asia
+7159	les Balkans	n	B2	geographie	the Balkans
+7161	Mésopotamie	n	B2	geographie	Mesopotamia
+7162	péninsule Ibérique	n	B2	geographie	Iberian Peninsula
+7163	îles Britanniques	n	B2	geographie	British Isles
+7168	heure de Greenwich	n	B2	geographie	GMT
+7228	bord du lac	n	B2	geographie	lakeside
+7255	paroi rocheuse	n	B2	geographie	rock face
+7261	raz-de-marée	n	B2	geographie	tidal wave
+6997	latitude	n	C1	geographie	latitude
+6998	longitude	n	C1	geographie	longitude
+7004	estuaire	n	C1	geographie	estuary
+7011	toundra	n	C1	geographie	tundra
+7017	aride	adj	C1	geographie	arid
+7019	enclavé	adj	C1	geographie	landlocked
+7064	cap	n	C1	geographie	cape
+7065	fjord	n	C1	geographie	fjord
+7142	densité de population	n	C1	geographie	population density
+7143	peu peuplé	adj	C1	geographie	sparsely populated
+7145	Proche-Orient	n	C1	geographie	Near East
+7148	Afrique subsaharienne	n	C1	geographie	sub-Saharan Africa
+7160	le Levant	n	C1	geographie	the Levant
+7171	ressources minérales	n	C1	geographie	mineral resources
+7175	Gulf Stream	n	C1	geographie	Gulf Stream
+7176	plaque tectonique	n	C1	geographie	tectonic plate
+7177	ligne de faille	n	C1	geographie	fault line
+7178	forme de relief	n	C1	geographie	landform
+7180	démographie	n	C1	geographie	demography
+7181	autochtone, indigène	adj	C1	geographie	indigenous
+7183	siège du gouvernement	n	C1	geographie	seat of government
+7184	Commonwealth	n	C1	geographie	commonwealth
+7185	territoire d'outre-mer	n	C1	geographie	overseas territory
+7187	cité-État	n	C1	geographie	city-state
+7192	plaine, basses terres	n	C1	geographie	lowland
+7193	paysage lunaire	n	C1	geographie	moonscape
+7194	arrière-pays australien, bush	n	C1	geographie	outback
+7195	sous-continent	n	C1	geographie	subcontinent
+7197	continental	adj	C1	geographie	continental
+7198	territorial	adj	C1	geographie	territorial
+7200	silex	n	C1	geographie	flint
+7201	calcaire	n	C1	geographie	limestone
+7204	hautes terres	n	C1	geographie	highland
+7205	quartz	n	C1	geographie	quartz
+7206	alpin	adj	C1	geographie	alpine
+7207	butte, monticule	n	C1	geographie	mound
+7211	géologique	adj	C1	geographie	geological
+7215	panoramique	adj	C1	geographie	panoramic
+7229	caverne	n	C1	geographie	cavern
+7243	le plus au sud	adj	C1	geographie	southernmost
+7245	flanc de montagne	n	C1	geographie	mountainside
+7249	marécageux	adj	C1	geographie	swampy
+7250	schiste	n	C1	geographie	shale
+7256	chemin de halage	n	C1	geographie	towpath
+7262	ressac, contre-courant	n	C1	geographie	undertow
+7263	courant d'arrachement, baïne	n	C1	geographie	rip current
+7265	promontoire, cap	n	C1	geographie	headland
+7266	crique, bras de mer	n	C1	geographie	inlet
+7269	plaine inondable	n	C1	geographie	flood plain
+7273	araméen	n	C1	geographie	Aramaic
+7012	masse continentale	n	C2	geographie	landmass
+7061	cartographie	n	C2	geographie	cartography
+7066	steppe	n	C2	geographie	steppe
+7186	micro-État	n	C2	geographie	microstate
+7202	panorama, perspective	n	C2	geographie	vista
+7208	sédiment	n	C2	geographie	sediment
+7216	sismique	adj	C2	geographie	seismic
+7217	topographique	adj	C2	geographie	topographical
+7218	lande	n	C2	geographie	moor
+7219	plaque de glace flottante, floe	n	C2	geographie	ice floe
+7220	en fusion	adj	C2	geographie	molten
+7221	bastion	n	C2	geographie	bastion
+7222	tourbe	n	C2	geographie	peat
+7226	magma	n	C2	geographie	magma
+7227	confluent	n	C2	geographie	confluence
+7230	chaussée surélevée	n	C2	geographie	causeway
+7231	navigable	adj	C2	geographie	navigable
+7233	subtropical	adj	C2	geographie	subtropical
+7236	grotte	n	C2	geographie	grotto
+7237	arrière-pays	n	C2	geographie	hinterland
+7238	alluvial	adj	C2	geographie	alluvial
+7239	cairn, tas de pierres	n	C2	geographie	cairn
+7241	démarcation	n	C2	geographie	demarcation
+7242	digue	n	C2	geographie	levee
+7246	affleurement (rocheux)	n	C2	geographie	outcrop
+7247	précipice	n	C2	geographie	precipice
+7253	géophysique	adj	C2	geographie	geophysical
+7254	améthyste	n	C2	geographie	amethyst
+7270	onyx	n	C2	geographie	onyx
+7271	mica	n	C2	geographie	mica
+10009	château fort	n	A2	histoire	castle
+10067	romain	adj	A2	histoire	Roman
+9979	décennie	n	B1	histoire	decade
+10000	chapelle	n	B1	histoire	chapel
+10005	chevalier	n	B1	histoire	knight
+10042	Égypte ancienne	n	B1	histoire	ancient Egypt
+10043	Empire romain	n	B1	histoire	Roman Empire
+10068	Viking	n	B1	histoire	Viking
+10088	mur de Berlin	n	B1	histoire	Berlin Wall
+9986	médiéval	adj	B2	histoire	medieval
+9993	préhistorique	adj	B2	histoire	prehistoric
+9998	abbaye	n	B2	histoire	abbey
+10019	Empire ottoman	n	B2	histoire	Ottoman Empire
+10020	Andalousie	n	B2	histoire	Andalusia
+10024	armure	n	B2	histoire	armour
+10045	Empire perse	n	B2	histoire	Persian Empire
+10064	ottoman	adj	B2	histoire	Ottoman
+10069	Celte	n	B2	histoire	Celt
+10070	Gaule ; Gaulois	n	B2	histoire	Gaul
+10074	mémorial, monument aux morts	n	B2	histoire	memorial
+10076	douves	n	B2	histoire	moat
+10109	réunification	n	B2	histoire	reunification
+10125	cow-boy	n	B2	histoire	cowboy
+10227	faire la guerre	expr	B2	histoire	to make war
+10228	prendre le pouvoir	expr	B2	histoire	to take power
+9982	relique	n	C1	histoire	relic
+9989	commémorer	v	C1	histoire	to commemorate
+9992	chronologie	n	C1	histoire	chronology
+9995	ancestral	adj	C1	histoire	ancestral
+9996	folklore	n	C1	histoire	folklore
+10010	hiéroglyphe	n	C1	histoire	hieroglyph
+10011	déchiffrer	v	C1	histoire	to decipher
+10012	parchemin	n	C1	histoire	parchment
+10026	décolonisation	n	C1	histoire	decolonisation
+10030	pièce de musée	n	C1	histoire	museum piece
+10031	source primaire	n	C1	histoire	primary source
+10032	tradition orale	n	C1	histoire	oral tradition
+10041	tribal	adj	C1	histoire	tribal
+10044	byzantin	adj	C1	histoire	Byzantine
+10054	histoire contemporaine	n	C1	histoire	contemporary history
+10058	abolition	n	C1	histoire	abolition
+10062	colonialisme	n	C1	histoire	colonialism
+10063	armistice	n	C1	histoire	armistice
+10065	croisé	n	C1	histoire	crusader
+10073	chronologique	adj	C1	histoire	chronological
+10080	génocide	n	C1	histoire	genocide
+10083	suffragette	n	C1	histoire	suffragette
+10084	apartheid	n	C1	histoire	apartheid
+10087	rideau de fer	n	C1	histoire	Iron Curtain
+10090	fascisme	n	C1	histoire	fascism
+10092	exil	n	C1	histoire	exile
+10093	diaspora	n	C1	histoire	diaspora
+10098	grandeur et décadence	expr	C1	histoire	rise and fall
+10100	étape importante, jalon	n	C1	histoire	milestone
+10103	histoire orale	n	C1	histoire	oral history
+10105	recul, rétrospectivement	n	C1	histoire	hindsight
+10112	aristocratie	n	C1	histoire	aristocracy
+10113	boulet de canon	n	C1	histoire	cannonball
+10114	frégate	n	C1	histoire	frigate
+10118	préindustriel	adj	C1	histoire	pre-industrial
+10122	majesté	n	C1	histoire	majesty
+10123	corporation, guilde	n	C1	histoire	guild
+10124	baron	n	C1	histoire	baron
+10126	assassinat	n	C1	histoire	assassination
+10127	cavalerie	n	C1	histoire	cavalry
+10128	duchesse	n	C1	histoire	duchess
+10131	archéologique	adj	C1	histoire	archaeological
+10132	assassin	n	C1	histoire	assassin
+10133	samouraï	n	C1	histoire	samurai
+10134	comtesse	n	C1	histoire	countess
+10141	d'après-guerre	adj	C1	histoire	post-war
+10151	barbare	n	C1	histoire	barbarian
+10156	gladiateur	n	C1	histoire	gladiator
+10158	crypte	n	C1	histoire	crypt
+10164	arbalète	n	C1	histoire	crossbow
+10165	atrocité	n	C1	histoire	atrocity
+10171	aqueduc	n	C1	histoire	aqueduct
+10202	chasseur-cueilleur	n	C1	histoire	hunter-gatherer
+10210	shilling	n	C1	histoire	shilling
+10211	tsar	n	C1	histoire	tsar
+10215	échafaud	n	C1	histoire	scaffold
+10218	sphinx	n	C1	histoire	sphinx
+10220	temps de paix	n	C1	histoire	peacetime
+10226	bâtiment classé	n	C1	histoire	listed building
+10039	culte des ancêtres	n	C2	histoire	ancestor worship
+10056	courtisan	n	C2	histoire	courtier
+10059	féodalité	n	C2	histoire	feudalism
+10101	tournant décisif	n	C2	histoire	watershed
+10104	anachronisme	n	C2	histoire	anachronism
+10106	révisionnisme	n	C2	histoire	revisionism
+10135	graal	n	C2	histoire	grail
+10137	marquis	n	C2	histoire	marquis
+10138	jubilé	n	C2	histoire	jubilee
+10139	proclamation	n	C2	histoire	proclamation
+10142	centenaire	n	C2	histoire	centenary
+10143	baronne	n	C2	histoire	baroness
+10144	impérialisme	n	C2	histoire	imperialism
+10145	unification	n	C2	histoire	unification
+10146	d'archives	adj	C2	histoire	archival
+10147	tourelle	n	C2	histoire	turret
+10148	boucanier, flibustier	n	C2	histoire	buccaneer
+10149	inquisition	n	C2	histoire	inquisition
+10150	altesse	n	C2	histoire	highness
+10152	émancipation	n	C2	histoire	emancipation
+10153	écuyer, châtelain	n	C2	histoire	squire
+10155	régence	n	C2	histoire	regency
+10157	baïonnette	n	C2	histoire	bayonet
+10159	chevalerie ; galanterie	n	C2	histoire	chivalry
+10160	vice-roi	n	C2	histoire	viceroy
+10161	alchimiste	n	C2	histoire	alchemist
+10162	colosse	n	C2	histoire	colossus
+10163	centurion	n	C2	histoire	centurion
+10166	servitude	n	C2	histoire	servitude
+10167	sabre	n	C2	histoire	sabre
+10170	trappeur	n	C2	histoire	trapper
+10172	révisionniste	adj	C2	histoire	revisionist
+10173	vassal	n	C2	histoire	vassal
+10174	capitulation	n	C2	histoire	capitulation
+10175	mousquet	n	C2	histoire	musket
+10176	papyrus	n	C2	histoire	papyrus
+10177	protectorat	n	C2	histoire	protectorate
+10179	demoiselle	n	C2	histoire	damsel
+10180	titre de chevalier	n	C2	histoire	knighthood
+10181	diligence	n	C2	histoire	stagecoach
+10182	asservissement, réduction en esclavage	n	C2	histoire	enslavement
+10184	inquisiteur	n	C2	histoire	inquisitor
+10187	fortification	n	C2	histoire	fortification
+10189	concubine	n	C2	histoire	concubine
+10190	eunuque	n	C2	histoire	eunuch
+10191	monolithe	n	C2	histoire	monolith
+10192	datation au carbone 14	n	C2	histoire	radiocarbon dating
+10193	abdication	n	C2	histoire	abdication
+10194	génocidaire	adj	C2	histoire	genocidal
+10195	politburo	n	C2	histoire	politburo
+10196	royaliste	n	C2	histoire	royalist
+10197	hospice (pour indigents)	n	C2	histoire	workhouse
+10198	ménestrel	n	C2	histoire	minstrel
+10200	libérateur	n	C2	histoire	liberator
+10201	dynastique	adj	C2	histoire	dynastic
+10203	barbarie	n	C2	histoire	barbarism
+10206	amirauté	n	C2	histoire	admiralty
+10209	crétacé	adj	C2	histoire	Cretaceous
+10213	adjudant-major	n	C2	histoire	adjutant
+10214	fédéraliste	adj	C2	histoire	federalist
+10216	rune	n	C2	histoire	rune
+10219	régimentaire, du régiment	adj	C2	histoire	regimental
+10222	internement	n	C2	histoire	internment
+389	récréation	n	A2	jeunesse	playtime
+392	bien se comporter	v	A2	jeunesse	to behave
+409	cache-cache	n	A2	jeunesse	hide and seek
+412	toboggan	n	A2	jeunesse	slide
+439	premier rendez-vous	n	A2	jeunesse	first date
+441	baby-sitting	n	A2	jeunesse	babysitting
+443	génial	adj	A2	jeunesse	awesome
+448	skatepark	n	A2	jeunesse	skatepark
+478	dix-huitième anniversaire	n	A2	jeunesse	eighteenth birthday
+481	envoi de SMS	n	A2	jeunesse	texting
+500	pote	n	A2	jeunesse	buddy
+371	farce, blague	n	B1	jeunesse	prank
+376	copain	n	B1	jeunesse	pal
+377	béguin	n	B1	jeunesse	crush
+381	garder des enfants	v	B1	jeunesse	to babysit
+390	rester unis	expr	B1	jeunesse	to stick together
+393	glousser	v	B1	jeunesse	to giggle
+403	ado	n	B1	jeunesse	teen
+407	emploi à temps partiel, petit boulot	n	B1	jeunesse	part-time job
+408	soirée pyjama	n	B1	jeunesse	sleepover
+433	remise des diplômes	n	B1	jeunesse	graduation
+438	meilleur(e) ami(e) pour la vie	n	B1	jeunesse	BFF
+445	streetwear, mode urbaine	n	B1	jeunesse	streetwear
+447	piercing	n	B1	jeunesse	piercing
+453	streaming, diffusion en continu	n	B1	jeunesse	streaming
+463	intello	n	B1	jeunesse	nerd
+469	équivalent du brevet (GB)	n	B1	jeunesse	GCSE
+470	équivalent du bac (GB)	n	B1	jeunesse	A level
+475	fac	n	B1	jeunesse	uni
+479	album de fin d'année	n	B1	jeunesse	yearbook
+480	argot	n	B1	jeunesse	slang
+485	privé de sortie	adj	B1	jeunesse	grounded
+491	boys band	n	B1	jeunesse	boy band
+492	film pour ados	n	B1	jeunesse	teen movie
+501	meilleur(e) pote	n	B1	jeunesse	bestie
+364	immature	adj	B2	jeunesse	immature
+374	année sabbatique	n	B2	jeunesse	gap year
+379	faire du stop	v	B2	jeunesse	to hitch
+387	se conduire mal	v	B2	jeunesse	to misbehave
+396	babiller	v	B2	jeunesse	to babble
+401	faire faire son rot	v	B2	jeunesse	to burp
+426	prêt étudiant	n	B2	jeunesse	student loan
+429	jeu de rôle	n	B2	jeunesse	role-play
+430	animateur jeunesse	n	B2	jeunesse	youth worker
+434	bal de fin d'année	n	B2	jeunesse	prom
+436	génération Z	n	B2	jeunesse	generation Z
+440	chagrin d'amour	n	B2	jeunesse	heartbreak
+442	lieu de rendez-vous	n	B2	jeunesse	hangout
+461	marginal, étranger au groupe	n	B2	jeunesse	outsider
+466	gothique	n	B2	jeunesse	goth
+467	hipster, bobo branché	n	B2	jeunesse	hipster
+473	décrocheur	n	B2	jeunesse	dropout
+486	surprotecteur	adj	B2	jeunesse	overprotective
+488	communauté de fans	n	B2	jeunesse	fandom
+490	idole des jeunes	n	B2	jeunesse	teen idol
+498	voyou, hooligan	n	B2	jeunesse	hooligan
+502	peur de rater quelque chose	n	B2	jeunesse	FOMO

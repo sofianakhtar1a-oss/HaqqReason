@@ -1,0 +1,351 @@
+n	français	nature	niveau	thème anglais	anglais
+3948	je peux vous aider ?	expr	A1	achats	can I help you
+3803	payer en plusieurs fois	expr	A2	achats	to pay in instalments
+3804	payer par carte	expr	A2	achats	to pay by card
+3806	commander en ligne	expr	A2	achats	to order online
+3810	payer en espèces	expr	A2	achats	to pay in cash
+3812	porte-monnaie	n	A2	achats	purse
+3815	sac fourre-tout	n	A2	achats	tote bag
+3842	acheter en ligne	expr	A2	achats	to shop online
+3856	logo	n	A2	achats	logo
+3918	horaires d'ouverture	n	A2	achats	opening times
+3934	mode d'emploi	n	A2	achats	instruction manual
+3953	en vente ; en solde (US)	adj	A2	achats	on sale
+3762	livrer	v	B1	achats	to deliver
+3770	sans contact	adj	B1	achats	contactless
+3773	en stock	expr	B1	achats	in stock
+3779	assortir	v	B1	achats	to match
+3780	aller à quelqu'un	v	B1	achats	to suit
+3783	comparer les prix	expr	B1	achats	to compare prices
+3794	marché aux puces	n	B1	achats	flea market
+3795	catalogue	n	B1	achats	catalogue
+3814	étal de marché	n	B1	achats	market stall
+3817	lèche-vitrines	expr	B1	achats	window shopping
+3824	un acheté, un offert	expr	B1	achats	buy one get one free
+3832	quincaillerie	n	B1	achats	hardware shop
+3841	bon rapport qualité-prix	n	B1	achats	good value
+3844	livraison en 24 heures	n	B1	achats	next-day delivery
+3847	déballer	v	B1	achats	to unbox
+3849	étal, stand	n	B1	achats	stall
+3855	nom de marque	n	B1	achats	brand name
+3860	accro du shopping	n	B1	achats	shopaholic
+3863	se faire plaisir	expr	B1	achats	to treat yourself
+3865	Black Friday	n	B1	achats	Black Friday
+3871	service d'assistance	n	B1	achats	helpdesk
+3873	avis en ligne	n	B1	achats	online review
+3878	date limite de consommation	n	B1	achats	use-by date
+3882	faire du lèche-vitrines	v	B1	achats	to window-shop
+3895	banque en ligne	n	B1	achats	online banking
+3900	étiquette de retour	n	B1	achats	return label
+3913	vide-grenier (devant chez soi)	n	B1	achats	garage sale
+3920	de nouveau disponible	expr	B1	achats	back in stock
+3923	magasin de bricolage	n	B1	achats	DIY store
+3925	kiosque à journaux	n	B1	achats	newsstand
+3928	timbre au tarif rapide	n	B1	achats	first-class stamp
+3946	date limite de vente	n	B1	achats	sell-by date
+3952	en promotion	adj	B1	achats	on offer
+3782	jetable	adj	B2	achats	disposable
+3800	magasin d'usine	n	B2	achats	outlet
+3840	versements échelonnés	n	B2	achats	instalments
+3851	marchand forain, commerçant sur les marchés	n	B2	achats	market trader
+3857	marque de distributeur	n	B2	achats	own brand
+3861	faire une folie	v	B2	achats	to splash out
+3862	virée shopping	n	B2	achats	shopping spree
+3866	liquidation avant fermeture	n	B2	achats	closing-down sale
+3868	mannequin (de vitrine)	n	B2	achats	mannequin
+3881	Cyber Monday	n	B2	achats	Cyber Monday
+3885	enchères	n	B2	achats	bidding
+3896	créneau de livraison	n	B2	achats	delivery slot
+3897	consigne à colis	n	B2	achats	parcel locker
+3924	étal de livres, kiosque à journaux	n	B2	achats	bookstall
+3927	envoi avec accusé de réception	n	B2	achats	recorded delivery
+3929	boîte postale	n	B2	achats	PO box
+3941	à la périphérie (de la ville)	adj	B2	achats	out-of-town
+3951	se vendre comme des petits pains	expr	B2	achats	to sell like hot cakes
+3955	magasin de vins et spiritueux	n	B2	achats	off-licence
+3956	large éventail, grand choix	n	B2	achats	wide range
+3784	chasseur de bonnes affaires	n	C1	achats	bargain hunter
+3785	achat impulsif	n	C1	achats	impulse buy
+3786	battage médiatique	n	C1	achats	hype
+3787	dépenser sans compter	v	C1	achats	to splurge
+3789	réapprovisionner	v	C1	achats	to restock
+3792	caisse enregistreuse	n	C1	achats	till
+3796	caisse automatique	n	C1	achats	self-checkout
+3819	marchand de fruits et légumes	n	C1	achats	greengrocer
+3852	détaillant	n	C1	achats	retailer
+3853	grossiste	n	C1	achats	wholesaler
+3858	générique	adj	C1	achats	generic
+3880	durée de conservation	n	C1	achats	shelf life
+3887	prêteur sur gages	n	C1	achats	pawnbroker
+3892	invendu	adj	C1	achats	unsold
+3894	prix sacrifié	n	C1	achats	knockdown price
+3905	marchandisage, produits dérivés	n	C1	achats	merchandising
+3906	étiquetage	n	C1	achats	labelling
+3908	talon (de billet, de chèque) ; mégot	n	C1	achats	stub
+3921	magasin phare	n	C1	achats	flagship store
+3939	à prix réduit, au rabais	adj	C1	achats	cut-price
+12778	super, génial	adj	A1	adjectifs	super
+12529	spécial	adj	A2	adjectifs	special
+12533	charmant, adorable	adj	A2	adjectifs	lovely
+12535	fantastique	adj	A2	adjectifs	fantastic
+12578	peu de	pron	A2	adjectifs	few
+12622	fini, terminé	adj	A2	adjectifs	finished
+12777	qui réussit, couronné de succès	adj	A2	adjectifs	successful
+12779	audio	adj	A2	adjectifs	audio
+12780	habillé	adj	A2	adjectifs	dressed
+13551	mauvais en, nul en	adj	A2	adjectifs	bad at
+12519	beige	adj	B1	adjectifs	beige
+12526	bien au chaud	expr	B1	adjectifs	nice and warm
+12530	bizarre	adj	B1	adjectifs	weird
+12537	typique	adj	B1	adjectifs	typical
+12539	de base	adj	B1	adjectifs	basic
+12554	bleu pâle	adj	B1	adjectifs	pale blue
+12570	incorrect	adj	B1	adjectifs	incorrect
+12572	peu sûr, incertain	adj	B1	adjectifs	unsure
+12595	qui aime bien	adj	B1	adjectifs	fond of
+12596	amusé	adj	B1	adjectifs	amused
+12597	impressionné	adj	B1	adjectifs	impressed
+12617	d'intérieur, en salle	adj	B1	adjectifs	indoor
+12635	attirant	adj	B1	adjectifs	attractive
+12654	fréquemment	adv	B1	adjectifs	frequently
+12656	ces derniers temps	adv	B1	adjectifs	lately
+12666	incroyablement	adv	B1	adjectifs	incredibly
+12667	terriblement	adv	B1	adjectifs	terribly
+12680	avec un peu de chance	adv	B1	adjectifs	hopefully
+12692	à l'intérieur	adv	B1	adjectifs	indoors
+12699	secrètement	adv	B1	adjectifs	secretly
+12723	adorable	adj	B1	adjectifs	adorable
+12737	mystérieux	adj	B1	adjectifs	mysterious
+12751	à poils, en fourrure	adj	B1	adjectifs	furry
+12773	rectangulaire	adj	B1	adjectifs	rectangular
+12802	spectaculaire ; dramatique	adj	B1	adjectifs	dramatic
+12803	encourageant	adj	B1	adjectifs	encouraging
+12810	de toute une vie	adj	B1	adjectifs	lifelong
+12813	mémorable	adj	B1	adjectifs	memorable
+12824	environnant, alentour	adj	B1	adjectifs	surrounding
+12833	impropre, inapte ; pas en forme	adj	B1	adjectifs	unfit
+12841	qui vaut	adj	B1	adjectifs	worth
+12992	plus mince	adj	B1	adjectifs	thinner
+13503	câlin ; en peluche	adj	B1	adjectifs	cuddly
+13529	qui accepte les chiens	adj	B1	adjectifs	dog-friendly
+13539	mondialement connu	adj	B1	adjectifs	world-famous
+13552	doué avec, qui sait s'y prendre avec	adj	B1	adjectifs	good with
+13559	rose vif, rose fuchsia	adj	B1	adjectifs	hot pink
+13560	bleu roi	adj	B1	adjectifs	royal blue
+13562	vert citron, vert anis	adj	B1	adjectifs	lime green
+13563	vert menthe, vert d'eau	adj	B1	adjectifs	mint green
+13565	marron chocolat	adj	B1	adjectifs	chocolate brown
+13567	blanc cassé	adj	B1	adjectifs	off-white
+13572	gravement endommagé	adj	B1	adjectifs	badly damaged
+13573	tout à fait normal	adj	B1	adjectifs	perfectly normal
+12550	compact	adj	B2	adjectifs	compact
+12555	duveteux	adj	B2	adjectifs	fluffy
+12564	crucial	adj	B2	adjectifs	crucial
+12565	option payante	n	B2	adjectifs	optional extra
+12568	coûteux	adj	B2	adjectifs	costly
+12571	incertain	adj	B2	adjectifs	uncertain
+12577	occasionnel	adj	B2	adjectifs	occasional
+12589	rassis	adj	B2	adjectifs	stale
+12600	passif	adj	B2	adjectifs	passive
+12602	âgé de	adj	B2	adjectifs	aged
+12604	subalterne, cadet	adj	B2	adjectifs	junior
+12607	identique	adj	B2	adjectifs	identical
+12620	imparfait	adj	B2	adjectifs	imperfect
+12628	de premier plan	adj	B2	adjectifs	leading
+12634	époustouflant	adj	B2	adjectifs	stunning
+12657	au départ	adv	B2	adjectifs	initially
+12658	en partie	adv	B2	adjectifs	partly
+12659	entièrement	adv	B2	adjectifs	fully
+12661	grandement	adv	B2	adjectifs	greatly
+12674	à peu près	adv	B2	adjectifs	roughly
+12679	sûrement	adv	B2	adjectifs	surely
+12681	idéalement	adv	B2	adjectifs	ideally
+12683	généralement	adv	B2	adjectifs	typically
+12685	spécifiquement	adv	B2	adjectifs	specifically
+12686	de plus en plus	adv	B2	adjectifs	increasingly
+12687	instantanément	adv	B2	adjectifs	instantly
+12701	délibérément	adv	B2	adjectifs	deliberately
+12720	de manière décontractée	adv	B2	adjectifs	casually
+12729	exotique	adj	B2	adjectifs	exotic
+12750	cahoteux, bosselé	adj	B2	adjectifs	bumpy
+12761	délavé, fané	adj	B2	adjectifs	faded
+12768	fictif	adj	B2	adjectifs	fictional
+12828	opportun, qui tombe à point	adj	B2	adjectifs	timely
+12830	sans peur	adj	B2	adjectifs	unafraid
+12831	incontrôlable	adj	B2	adjectifs	uncontrollable
+12848	bénéfique	adj	B2	adjectifs	beneficial
+12854	qui donne la chair de poule, glauque	adj	B2	adjectifs	creepy
+12868	hilarant	adj	B2	adjectifs	hilarious
+12889	prévisible	adj	B2	adjectifs	predictable
+12893	restant	adj	B2	adjectifs	remaining
+12920	officieux, non officiel	adj	B2	adjectifs	unofficial
+12925	inarrêtable	adj	B2	adjectifs	unstoppable
+12934	distinct, net	adj	B2	adjectifs	distinct
+12954	constructif	adj	B2	adjectifs	constructive
+12979	incompris	adj	B2	adjectifs	misunderstood
+12985	ringard ; au fromage	adj	B2	adjectifs	cheesy
+12988	niais, loufoque	adj	B2	adjectifs	goofy
+13000	sournois, en douce	adj	B2	adjectifs	sneaky
+13372	qui fuit, percé	adj	B2	adjectifs	leaky
+13375	faisable	adj	B2	adjectifs	doable
+13410	coulant ; qui coule	adj	B2	adjectifs	runny
+13495	respectif	adj	B2	adjectifs	respective
+13500	rebondissant ; plein d'entrain	adj	B2	adjectifs	bouncy
+13513	sans tête	adj	B2	adjectifs	headless
+13532	qui change la vie	adj	B2	adjectifs	life-changing
+13545	bien mérité	adj	B2	adjectifs	well-earned
+13553	qui connaît bien, familiarisé avec	adj	B2	adjectifs	familiar with
+13558	mauve	adj	B2	adjectifs	mauve
+13561	vert bouteille	adj	B2	adjectifs	bottle green
+13566	noir complet, noir d'encre	adj	B2	adjectifs	pitch black
+13569	rose saumon	adj	B2	adjectifs	salmon pink
+13571	parfaitement conscient	adj	B2	adjectifs	fully aware
+13576	très peu probable	adj	B2	adjectifs	highly unlikely
+12541	d'aujourd'hui	adj	C1	adjectifs	modern-day
+12547	innombrable	adj	C1	adjectifs	countless
+12560	qui en vaut la peine	adj	C1	adjectifs	worthwhile
+12579	insuffisant	adj	C1	adjectifs	insufficient
+12580	excessif	adj	C1	adjectifs	excessive
+12588	comestible	adj	C1	adjectifs	edible
+12601	inactif, oisif	adj	C1	adjectifs	idle
+12603	juvénile, de mineurs	adj	C1	adjectifs	juvenile
+12605	inhumain	adj	C1	adjectifs	inhuman
+12611	diagonal	adj	C1	adjectifs	diagonal
+12619	optimal	adj	C1	adjectifs	optimal
+12624	en cours	adj	C1	adjectifs	ongoing
+12626	ultime	adj	C1	adjectifs	ultimate
+12629	dominant	adj	C1	adjectifs	dominant
+12664	indirectement	adv	C1	adjectifs	indirectly
+12672	purement	adv	C1	adjectifs	purely
+12673	à peine	adv	C1	adjectifs	scarcely
+12676	pratiquement	adv	C1	adjectifs	virtually
+12677	manifestement	adv	C1	adjectifs	evidently
+12678	indubitablement	adv	C1	adjectifs	undoubtedly
+12688	en fin de compte	adv	C1	adjectifs	ultimately
+12689	simultanément	adv	C1	adjectifs	simultaneously
+12695	conjointement	adv	C1	adjectifs	jointly
+12696	mutuellement	adv	C1	adjectifs	mutually
+12702	intentionnellement	adv	C1	adjectifs	intentionally
+12705	manuellement	adv	C1	adjectifs	manually
+12711	politiquement	adv	C1	adjectifs	politically
+12715	historiquement	adv	C1	adjectifs	historically
+12716	scientifiquement	adv	C1	adjectifs	scientifically
+12718	formellement	adv	C1	adjectifs	formally
+12719	de manière informelle	adv	C1	adjectifs	informally
+12724	épouvantable, consternant	adj	C1	adjectifs	appalling
+12726	colossal	adj	C1	adjectifs	colossal
+12736	tristement célèbre	adj	C1	adjectifs	infamous
+12739	scandaleux, outrancier	adj	C1	adjectifs	outrageous
+12742	solennel	adj	C1	adjectifs	solemn
+12743	subtil	adj	C1	adjectifs	subtle
+12744	fastidieux	adj	C1	adjectifs	tedious
+12745	minutieux, approfondi	adj	C1	adjectifs	thorough
+12753	velouté	adj	C1	adjectifs	velvety
+12755	parfumé, odorant	adj	C1	adjectifs	fragrant
+12759	assourdissant	adj	C1	adjectifs	deafening
+12762	opaque	adj	C1	adjectifs	opaque
+12767	inefficace	adj	C1	adjectifs	ineffective
+12770	immangeable	adj	C1	adjectifs	inedible
+12827	tonitruant	adj	C1	adjectifs	thunderous
+12846	atypique	adj	C1	adjectifs	atypical
+12869	de retour, vers la maison	adj	C1	adjectifs	homeward
+12873	inanimé	adj	C1	adjectifs	inanimate
+12880	invariable	adj	C1	adjectifs	invariable
+12884	sans vie, inanimé	adj	C1	adjectifs	lifeless
+12892	pensif ; réfléchissant	adj	C1	adjectifs	reflective
+12895	ruineux	adj	C1	adjectifs	ruinous
+12902	tactile	adj	C1	adjectifs	tactile
+12905	intemporel	adj	C1	adjectifs	timeless
+12916	impie ; indu (heure)	adj	C1	adjectifs	ungodly
+12919	reconnaissable entre tous	adj	C1	adjectifs	unmistakable
+12929	vigoureux	adj	C1	adjectifs	vigorous
+12935	opérationnel	adj	C1	adjectifs	operational
+12937	vocal ; qui se fait entendre	adj	C1	adjectifs	vocal
+12938	applicable	adj	C1	adjectifs	applicable
+12939	minimal	adj	C1	adjectifs	minimal
+12945	viable	adj	C1	adjectifs	viable
+12950	problématique	adj	C1	adjectifs	problematic
+12952	métallique	adj	C1	adjectifs	metallic
+12959	de longue date	adj	C1	adjectifs	longtime
+12960	de luxe	adj	C1	adjectifs	deluxe
+12961	prématuré	adj	C1	adjectifs	premature
+12963	unanime	adj	C1	adjectifs	unanimous
+12967	sain d'esprit	adj	C1	adjectifs	sane
+12977	ignoble, abominable	adj	C1	adjectifs	vile
+12978	factuel	adj	C1	adjectifs	factual
+12980	perpétuel	adj	C1	adjectifs	perpetual
+12982	cramoisi	adj	C1	adjectifs	crimson
+12996	restrictif	adj	C1	adjectifs	restrictive
+12998	utilisable	adj	C1	adjectifs	usable
+12999	vulgaire	adj	C1	adjectifs	vulgar
+13004	qui n'a aucune idée	adj	C1	adjectifs	clueless
+13006	laiteux	adj	C1	adjectifs	milky
+13007	monumental	adj	C1	adjectifs	monumental
+13008	cérémoniel, de cérémonie	adj	C1	adjectifs	ceremonial
+13009	inconditionnel	adj	C1	adjectifs	unconditional
+13014	perturbateur	adj	C1	adjectifs	disruptive
+13015	obscène	adj	C1	adjectifs	obscene
+13018	audible	adj	C1	adjectifs	audible
+13021	d'actualité	adj	C1	adjectifs	topical
+13028	monstrueux	adj	C1	adjectifs	monstrous
+13029	dépendant de	adj	C1	adjectifs	reliant on
+13033	rougeâtre	adj	C1	adjectifs	reddish
+13034	éhonté	adj	C1	adjectifs	shameless
+13036	gérable	adj	C1	adjectifs	manageable
+13037	fluorescent	adj	C1	adjectifs	fluorescent
+13038	identifiable	adj	C1	adjectifs	identifiable
+13040	archaïque	adj	C1	adjectifs	archaic
+13045	habitué	adj	C1	adjectifs	accustomed
+13047	exténuant, éreintant	adj	C1	adjectifs	gruelling
+13048	explicatif	adj	C1	adjectifs	explanatory
+13049	fantomatique	adj	C1	adjectifs	ghostly
+13051	ingérable	adj	C1	adjectifs	unmanageable
+13052	spéculatif	adj	C1	adjectifs	speculative
+13054	avantageux	adj	C1	adjectifs	advantageous
+13059	privilégié	adj	C1	adjectifs	privileged
+13063	incessant	adj	C1	adjectifs	ceaseless
+13064	moite	adj	C1	adjectifs	clammy
+13066	sans but	adj	C1	adjectifs	aimless
+13067	dénué de sens	adj	C1	adjectifs	meaningless
+13070	structurel	adj	C1	adjectifs	structural
+13072	impersonnel	adj	C1	adjectifs	impersonal
+13075	inclusif, compris	adj	C1	adjectifs	inclusive
+13076	peu convaincant	adj	C1	adjectifs	unconvincing
+13078	reconnaissable	adj	C1	adjectifs	recognisable
+13079	cabossé ; battu	adj	C1	adjectifs	battered
+13081	vorace	adj	C1	adjectifs	voracious
+13082	macabre	adj	C1	adjectifs	macabre
+13083	éloigné de	adj	C1	adjectifs	removed from
+13084	loufoque	adj	C1	adjectifs	zany
+13092	dégradant	adj	C1	adjectifs	degrading
+13094	qui rappelle, évocateur	adj	C1	adjectifs	reminiscent
+13095	compromis, affaibli	adj	C1	adjectifs	compromised
+13097	prolifique	adj	C1	adjectifs	prolific
+13102	réglable	adj	C1	adjectifs	adjustable
+13103	phénoménal	adj	C1	adjectifs	phenomenal
+13104	vétuste, désuet	adj	C1	adjectifs	antiquated
+13105	associé à, combiné à	adj	C1	adjectifs	coupled with
+13106	crédible	adj	C1	adjectifs	credible
+13107	prohibitif	adj	C1	adjectifs	prohibitive
+13108	contigu, attenant	adj	C1	adjectifs	adjoining
+13113	grisant, exaltant	adj	C1	adjectifs	exhilarating
+13114	troublant, déstabilisant	adj	C1	adjectifs	unsettling
+13116	ingénieux	adj	C1	adjectifs	ingenious
+13118	inexcusable	adj	C1	adjectifs	inexcusable
+13120	complémentaire	adj	C1	adjectifs	complementary
+13202	qui divise, clivant	adj	C1	adjectifs	divisive
+13212	réversible	adj	C1	adjectifs	reversible
+13213	simpliste	adj	C1	adjectifs	simplistic
+13219	stagnant	adj	C1	adjectifs	stagnant
+13220	concluant	adj	C1	adjectifs	conclusive
+13223	blessant	adj	C1	adjectifs	hurtful
+13230	farfelu	adj	C1	adjectifs	wacky
+13241	imaginable	adj	C1	adjectifs	imaginable
+13253	de première main	adj	C1	adjectifs	first-hand
+13255	bleu canard	adj	C1	adjectifs	teal
+13270	négociable	adj	C1	adjectifs	negotiable
+13278	jaunâtre	adj	C1	adjectifs	yellowish
+13283	trop liquide, aqueux ; délavé	adj	C1	adjectifs	watery
+13289	de mauvais goût, kitsch	adj	C1	adjectifs	tacky
+13333	anecdotique	adj	C1	adjectifs	anecdotal
+13339	asymétrique	adj	C1	adjectifs	asymmetric

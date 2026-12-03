@@ -1,0 +1,351 @@
+n	français	nature	niveau	thème anglais	anglais
+3411	crème aigre	n	B1	nourriture	sour cream
+3412	crème entière épaisse	n	B1	nourriture	double cream
+3413	crème liquide	n	B1	nourriture	single cream
+3420	croque-monsieur, sandwich grillé	n	B1	nourriture	toastie
+3422	œuf poché	n	B1	nourriture	poached egg
+3429	guimauve	n	B1	nourriture	marshmallow
+3430	groseille	n	B1	nourriture	redcurrant
+3432	échalote	n	B1	nourriture	shallot
+3433	courge musquée	n	B1	nourriture	butternut squash
+3443	yaourt glacé	n	B1	nourriture	frozen yoghurt
+3445	frites au four	n	B1	nourriture	oven chips
+3446	haut de cuisse de poulet	n	B1	nourriture	chicken thigh
+3449	filet de cabillaud	n	B1	nourriture	cod fillet
+3450	pavé de thon	n	B1	nourriture	tuna steak
+3466	nachos	n	B1	nourriture	nachos
+3470	bretzel	n	B1	nourriture	pretzel
+3475	(restaurant) au volant, service à l'auto	adj	B1	nourriture	drive-through
+3480	anchois	n	B1	nourriture	anchovy
+3481	espadon	n	B1	nourriture	swordfish
+3490	demi-écrémé	adj	B1	nourriture	semi-skimmed
+3093	nutrition	n	B2	nourriture	nutrition
+3127	quinoa	n	B2	nourriture	quinoa
+3134	bar, loup de mer	n	B2	nourriture	sea bass
+3148	panais	n	B2	nourriture	parsnip
+3157	aneth	n	B2	nourriture	dill
+3160	clous de girofle	n	B2	nourriture	cloves
+3199	chapati	n	B2	nourriture	chapati
+3215	gluten	n	B2	nourriture	gluten
+3218	caramel	n	B2	nourriture	caramel
+3219	biscuit salé	n	B2	nourriture	cracker
+3232	petit gâteau, cupcake	n	B2	nourriture	cupcake
+3233	épicerie fine, traiteur	n	B2	nourriture	deli
+3234	caramel mou	n	B2	nourriture	fudge
+3239	fruité	adj	B2	nourriture	fruity
+3240	gâteau au fromage	n	B2	nourriture	cheesecake
+3241	brownie	n	B2	nourriture	brownie
+3243	préchauffer	v	B2	nourriture	to preheat
+3248	pâte à frire, pâte à crêpes	n	B2	nourriture	batter
+3249	scone (petit pain anglais)	n	B2	nourriture	scone
+3252	ciboulette	n	B2	nourriture	chives
+3256	confiture d'oranges	n	B2	nourriture	marmalade
+3258	sorbet	n	B2	nourriture	sorbet
+3259	meringue	n	B2	nourriture	meringue
+3263	fruit de la passion	n	B2	nourriture	passion fruit
+3266	cassis	n	B2	nourriture	blackcurrant
+3267	canneberge, cranberry	n	B2	nourriture	cranberry
+3271	graines de tournesol	n	B2	nourriture	sunflower seeds
+3273	fécule de maïs	n	B2	nourriture	cornflour
+3278	gaufrette	n	B2	nourriture	wafer
+3280	menthe poivrée	n	B2	nourriture	peppermint
+3286	pain d'épices	n	B2	nourriture	gingerbread
+3288	filet (de viande, de poisson)	n	B2	nourriture	fillet
+3289	rhubarbe	n	B2	nourriture	rhubarb
+3299	pain de viande	n	B2	nourriture	meatloaf
+3309	pain au levain	n	B2	nourriture	sourdough
+3314	coupe glacée	n	B2	nourriture	sundae
+3324	cerise confite	n	B2	nourriture	glacé cherry
+3329	coulis de tomate	n	B2	nourriture	passata
+3332	sauce brune (condiment anglais)	n	B2	nourriture	brown sauce
+3336	sauce aux canneberges	n	B2	nourriture	cranberry sauce
+3338	chutney, condiment aigre-doux	n	B2	nourriture	chutney
+3351	brioche aux raisins (de Pâques)	n	B2	nourriture	hot cross bun
+3370	Yorkshire pudding (petit pain soufflé)	n	B2	nourriture	Yorkshire pudding
+3382	produits tout prêts	n	B2	nourriture	convenience food
+3383	plat réconfortant	n	B2	nourriture	comfort food
+3386	super-aliment	n	B2	nourriture	superfood
+3394	aloyau, faux-filet	n	B2	nourriture	sirloin
+3400	scampi, langoustines panées	n	B2	nourriture	scampi
+3406	mélasse claire, sirop de sucre	n	B2	nourriture	golden syrup
+3415	petite crêpe épaisse (à griller)	n	B2	nourriture	crumpet
+3416	barre aux flocons d'avoine	n	B2	nourriture	flapjack
+3425	chausson (à la viande et aux légumes)	n	B2	nourriture	pasty
+3437	haricot d'Espagne	n	B2	nourriture	runner bean
+3440	galette d'avoine	n	B2	nourriture	oatcake
+3441	pain aux céréales	n	B2	nourriture	granary bread
+3447	rumsteck	n	B2	nourriture	rump steak
+3448	bœuf à braiser	n	B2	nourriture	stewing steak
+3452	crème anglaise en poudre	n	B2	nourriture	custard powder
+3453	mélange d'épices (pour pâtisserie)	n	B2	nourriture	mixed spice
+3456	substance gluante	n	B2	nourriture	goo
+3461	graine de soja	n	B2	nourriture	soya bean
+3467	charnu, de viande ; substantiel	adj	B2	nourriture	meaty
+3474	séché au soleil	adj	B2	nourriture	sun-dried
+3476	valeurs nutritionnelles	n	B2	nourriture	nutritional information
+3482	coriandre fraîche (US)	n	B2	nourriture	cilantro
+3484	oignon vert, cébette (US)	n	B2	nourriture	scallion
+3492	assiette de fritures (petit-déjeuner anglais)	n	B2	nourriture	fry-up
+3136	ghee, beurre clarifié	n	C1	nourriture	ghee
+3137	labneh (fromage frais)	n	C1	nourriture	labneh
+3214	nutritionnel	adj	C1	nourriture	nutritional
+3217	culinaire	adj	C1	nourriture	culinary
+3222	chou frisé, chou kale	n	C1	nourriture	kale
+3235	aromatique	adj	C1	nourriture	aromatic
+3242	pocher	v	C1	nourriture	to poach
+3244	braiser	v	C1	nourriture	to braise
+3245	caraméliser	v	C1	nourriture	to caramelise
+3246	acidulé	adj	C1	nourriture	tangy
+3247	condiment	n	C1	nourriture	condiment
+3250	rutabaga	n	C1	nourriture	swede
+3251	cresson	n	C1	nourriture	watercress
+3260	coing	n	C1	nourriture	quince
+3261	litchi	n	C1	nourriture	lychee
+3262	goyave	n	C1	nourriture	guava
+3265	groseille à maquereau	n	C1	nourriture	gooseberry
+3268	noix de pécan	n	C1	nourriture	pecan
+3269	noix de macadamia	n	C1	nourriture	macadamia
+3270	pignon de pin	n	C1	nourriture	pine nut
+3283	truffe	n	C1	nourriture	truffle
+3284	petit-lait, lactosérum	n	C1	nourriture	whey
+3285	igname	n	C1	nourriture	yam
+3290	confiserie	n	C1	nourriture	confectionery
+3292	babeurre, lait fermenté	n	C1	nourriture	buttermilk
+3293	piment de Cayenne	n	C1	nourriture	cayenne pepper
+3294	antioxydant	n	C1	nourriture	antioxidant
+3304	manioc	n	C1	nourriture	cassava
+3307	sarrasin	n	C1	nourriture	buckwheat
+3311	wasabi	n	C1	nourriture	wasabi
+3312	ginseng	n	C1	nourriture	ginseng
+3316	désossé	adj	C1	nourriture	boneless
+3319	coquille Saint-Jacques	n	C1	nourriture	scallop
+3395	poitrine de bœuf	n	C1	nourriture	brisket
+3451	sauce instantanée (en granulés)	n	C1	nourriture	gravy granules
+3454	œufs de poisson	n	C1	nourriture	roe
+3455	malt	n	C1	nourriture	malt
+3229	calorique	adj	C2	nourriture	calorific
+3230	additif	n	C2	nourriture	additive
+3255	mélasse	n	C2	nourriture	molasses
+3281	saumure	n	C2	nourriture	brine
+3287	fructose	n	C2	nourriture	fructose
+3296	viande de cerf, gibier	n	C2	nourriture	venison
+3298	cacao (fève)	n	C2	nourriture	cacao
+3300	églefin	n	C2	nourriture	haddock
+3303	mixture, breuvage	n	C2	nourriture	concoction
+3306	rance	adj	C2	nourriture	rancid
+3308	soupe épaisse (de poisson)	n	C2	nourriture	chowder
+3310	menthol	n	C2	nourriture	menthol
+3313	saccharose	n	C2	nourriture	sucrose
+3317	longe, filet	n	C2	nourriture	loin
+3457	épeautre	n	C2	nourriture	spelt
+3462	jarret	n	C2	nourriture	shank
+3471	taro	n	C2	nourriture	taro
+10588	Allah (Dieu, en arabe)	n	A2	philosophie	Allah
+10612	Bible	n	A2	philosophie	Bible
+10639	Jésus	n	A2	philosophie	Jesus
+10640	Moïse	n	A2	philosophie	Moses
+10641	Noé	n	A2	philosophie	Noah
+10642	Ève	n	A2	philosophie	Eve
+10257	concept	n	B1	philosophie	concept
+10265	diable	n	B1	philosophie	devil
+10498	pape	n	B1	philosophie	pope
+10590	La Mecque ; (fig.) haut lieu	n	B1	philosophie	Mecca
+10608	l'Aïd al-Adha (fête du Sacrifice)	n	B1	philosophie	Eid al-Adha
+10609	l'Aïd al-Fitr (fête de la rupture du jeûne)	n	B1	philosophie	Eid al-Fitr
+10611	prière de la nuit	n	B1	philosophie	night prayer
+10615	Dieu merci	expr	B1	philosophie	thank God
+10617	que Dieu te bénisse	expr	B1	philosophie	God bless you
+10630	protestant	adj	B1	philosophie	Protestant
+10649	dire une prière	expr	B1	philosophie	to say a prayer
+10241	raisonner	v	B2	philosophie	to reason
+10252	spéculer	v	B2	philosophie	to speculate
+10297	valide	adj	B2	philosophie	valid
+10337	universel	adj	B2	philosophie	universal
+10392	pasteur	n	B2	philosophie	pastor
+10395	surnaturel	adj	B2	philosophie	supernatural
+10398	secte ; culte	n	B2	philosophie	cult
+10589	la Sunna (tradition prophétique)	n	B2	philosophie	the Sunnah
+10595	repas d'avant l'aube (suhour)	n	B2	philosophie	pre-dawn meal
+10600	serviteur de Dieu	n	B2	philosophie	servant of God
+10606	profession de foi (attestation)	n	B2	philosophie	declaration of faith
+10613	Ancien Testament	n	B2	philosophie	Old Testament
+10614	Nouveau Testament	n	B2	philosophie	New Testament
+10619	mosquée al-Aqsa	n	B2	philosophie	Al-Aqsa Mosque
+10628	sikh	n	B2	philosophie	Sikh
+10635	eau bénite	n	B2	philosophie	holy water
+10636	Saint-Esprit	n	B2	philosophie	Holy Spirit
+10637	jardin d'Éden	n	B2	philosophie	Garden of Eden
+10643	Ismaël	n	B2	philosophie	Ishmael
+10644	Salomon	n	B2	philosophie	Solomon
+10645	Jonas	n	B2	philosophie	Jonah
+10646	Élie	n	B2	philosophie	Elijah
+10648	Jean-Baptiste	n	B2	philosophie	John the Baptist
+10233	inférence	n	C1	philosophie	inference
+10234	sceptique	n	C1	philosophie	sceptic
+10235	credo	n	C1	philosophie	creed
+10236	écriture sainte	n	C1	philosophie	scripture
+10240	vénérer	v	C1	philosophie	to revere
+10242	réfuter	v	C1	philosophie	to refute
+10245	libre arbitre	n	C1	philosophie	free will
+10250	dualisme	n	C1	philosophie	dualism
+10251	dogme	n	C1	philosophie	dogma
+10260	monothéisme	n	C1	philosophie	monotheism
+10261	idolâtrie	n	C1	philosophie	idolatry
+10263	Trinité	n	C1	philosophie	Trinity
+10268	agnostique	adj	C1	philosophie	agnostic
+10271	théologie	n	C1	philosophie	theology
+10272	théologien	n	C1	philosophie	theologian
+10275	Psaumes	n	C1	philosophie	Psalms
+10276	apôtre	n	C1	philosophie	apostle
+10282	orthodoxe	adj	C1	philosophie	orthodox
+10283	spiritualité	n	C1	philosophie	spirituality
+10289	cause première	n	C1	philosophie	first cause
+10300	charge de la preuve	n	C1	philosophie	burden of proof
+10311	irrationnel	adj	C1	philosophie	irrational
+10315	impossibilité	n	C1	philosophie	impossibility
+10317	le problème du mal	expr	C1	philosophie	the problem of evil
+10321	absurdité	n	C1	philosophie	absurdity
+10324	théiste	n	C1	philosophie	theist
+10331	pari de Pascal	n	C1	philosophie	Pascal's wager
+10333	expérience de pensée	n	C1	philosophie	thought experiment
+10336	subjectivité	n	C1	philosophie	subjectivity
+10339	perception	n	C1	philosophie	perception
+10340	méthode socratique	n	C1	philosophie	Socratic method
+10346	humanisme	n	C1	philosophie	humanism
+10355	identité personnelle	n	C1	philosophie	personal identity
+10358	loi naturelle	n	C1	philosophie	natural law
+10359	droits naturels	n	C1	philosophie	natural rights
+10361	dystopie	n	C1	philosophie	dystopia
+10364	contre-argument	n	C1	philosophie	counterargument
+10366	concéder	v	C1	philosophie	to concede
+10368	pente glissante	n	C1	philosophie	slippery slope
+10369	faux dilemme	n	C1	philosophie	false dilemma
+10371	argument d'autorité	n	C1	philosophie	appeal to authority
+10372	non valide, invalide	adj	C1	philosophie	invalid
+10376	vérifiable	adj	C1	philosophie	verifiable
+10386	humaniste	n	C1	philosophie	humanist
+10388	immortalité	n	C1	philosophie	immortality
+10393	possédé	adj	C1	philosophie	possessed
+10394	révérence, profond respect	n	C1	philosophie	reverence
+10396	théoricien	n	C1	philosophie	theorist
+10399	biblique	adj	C1	philosophie	biblical
+10400	cardinal	n	C1	philosophie	cardinal
+10401	karma	n	C1	philosophie	karma
+10403	missionnaire	n	C1	philosophie	missionary
+10404	archevêque	n	C1	philosophie	archbishop
+10405	gourou	n	C1	philosophie	guru
+10407	médium ; psychique	n	C1	philosophie	psychic
+10408	théologique	adj	C1	philosophie	theological
+10410	clergé	n	C1	philosophie	clergy
+10411	révérend	n	C1	philosophie	reverend
+10414	conceptuel	adj	C1	philosophie	conceptual
+10415	évangélique	adj	C1	philosophie	evangelical
+10424	sabbat	n	C1	philosophie	Sabbath
+10426	transe	n	C1	philosophie	trance
+10428	paranormal	adj	C1	philosophie	paranormal
+10429	sainteté	n	C1	philosophie	holiness
+10433	zodiaque	n	C1	philosophie	zodiac
+10437	astrologie	n	C1	philosophie	astrology
+10439	intellect	n	C1	philosophie	intellect
+10440	vénération	n	C1	philosophie	veneration
+10442	altruisme	n	C1	philosophie	altruism
+10460	blasphème	n	C1	philosophie	blasphemy
+10481	feu de l'enfer	n	C1	philosophie	hellfire
+10482	omniprésent	adj	C1	philosophie	omnipresent
+10485	crucifixion	n	C1	philosophie	crucifixion
+10486	péché originel	n	C1	philosophie	original sin
+10487	hérétique	n	C1	philosophie	heretic
+10492	Messie	n	C1	philosophie	Messiah
+10499	chapelet	n	C1	philosophie	rosary
+10515	fondamentaliste, intégriste	n	C1	philosophie	fundamentalist
+10531	pragmatisme	n	C1	philosophie	pragmatism
+10537	fondamentalisme, intégrisme	n	C1	philosophie	fundamentalism
+10542	interreligieux	adj	C1	philosophie	interfaith
+10568	vaudou	n	C1	philosophie	voodoo
+10569	causal	adj	C1	philosophie	causal
+10570	la Grande Faucheuse	n	C1	philosophie	Grim Reaper
+10571	yogi	n	C1	philosophie	yogi
+10572	présage	n	C1	philosophie	omen
+10583	introspection	n	C1	philosophie	introspection
+10584	archange	n	C1	philosophie	archangel
+10585	exorciste	n	C1	philosophie	exorcist
+10591	muezzin	n	C1	philosophie	muezzin
+10601	prédication	n	C1	philosophie	preaching
+10607	animal sacrifié	n	C1	philosophie	sacrificial animal
+10610	observation du croissant de lune	n	C1	philosophie	moon sighting
+10618	oumma, communauté des croyants	n	C1	philosophie	ummah
+10624	sikhisme	n	C1	philosophie	Sikhism
+10647	Zacharie	n	C1	philosophie	Zechariah
+10651	foi aveugle	n	C1	philosophie	blind faith
+10247	stoïcisme	n	C2	philosophie	stoicism
+10248	utilitariste	adj	C2	philosophie	utilitarian
+10255	relativisme	n	C2	philosophie	relativism
+10269	théisme	n	C2	philosophie	theism
+10270	déisme	n	C2	philosophie	deism
+10285	transcendant	adj	C2	philosophie	transcendent
+10286	tout-puissant	adj	C2	philosophie	omnipotent
+10288	contingent	adj	C2	philosophie	contingent
+10292	épistémologie	n	C2	philosophie	epistemology
+10293	ontologie	n	C2	philosophie	ontology
+10294	empirisme	n	C2	philosophie	empiricism
+10299	homme de paille	n	C2	philosophie	straw man
+10302	dialectique	n	C2	philosophie	dialectic
+10303	téléologie	n	C2	philosophie	teleology
+10305	a posteriori	adv	C2	philosophie	a posteriori
+10306	ad hominem	adj	C2	philosophie	ad hominem
+10307	non sequitur, incohérence	n	C2	philosophie	non sequitur
+10308	tautologie	n	C2	philosophie	tautology
+10310	fallacieux	adj	C2	philosophie	fallacious
+10314	contingence	n	C2	philosophie	contingency
+10316	prédestination	n	C2	philosophie	predestination
+10325	panthéisme	n	C2	philosophie	pantheism
+10326	théologie naturelle	n	C2	philosophie	natural theology
+10328	argument ontologique	n	C2	philosophie	ontological argument
+10329	argument téléologique	n	C2	philosophie	teleological argument
+10332	rasoir d'Ockham	n	C2	philosophie	Occam's razor
+10334	principe de non-contradiction	n	C2	philosophie	law of non-contradiction
+10341	maïeutique	n	C2	philosophie	maieutics
+10342	sophiste	n	C2	philosophie	sophist
+10343	kalam (théologie dialectique)	n	C2	philosophie	kalam
+10344	falsafa (philosophie islamique)	n	C2	philosophie	falsafa
+10345	scolastique	n	C2	philosophie	scholasticism
+10347	positivisme	n	C2	philosophie	positivism
+10349	monisme	n	C2	philosophie	monism
+10350	naturalisme	n	C2	philosophie	naturalism
+10351	physicalisme	n	C2	philosophie	physicalism
+10352	réductionnisme	n	C2	philosophie	reductionism
+10353	émergence	n	C2	philosophie	emergence
+10354	qualia	n	C2	philosophie	qualia
+10356	altérité	n	C2	philosophie	alterity
+10357	état de nature	n	C2	philosophie	state of nature
+10367	pétition de principe	expr	C2	philosophie	begging the question
+10375	réfutable	adj	C2	philosophie	falsifiable
+10391	mutabilité, inconstance	n	C2	philosophie	mutability
+10402	genèse	n	C2	philosophie	genesis
+10413	oracle	n	C2	philosophie	oracle
+10416	communion	n	C2	philosophie	communion
+10417	mystique	n	C2	philosophie	mystic
+10422	diocèse	n	C2	philosophie	diocese
+10423	mantra	n	C2	philosophie	mantra
+10427	existentiel	adj	C2	philosophie	existential
+10430	apocalyptique	adj	C2	philosophie	apocalyptic
+10431	ordination	n	C2	philosophie	ordination
+10432	banc d'église	n	C2	philosophie	pew
+10435	papal	adj	C2	philosophie	papal
+10441	doué de sensibilité	adj	C2	philosophie	sentient
+10444	monastique	adj	C2	philosophie	monastic
+10445	ermite	n	C2	philosophie	hermit
+10446	archétype	n	C2	philosophie	archetype
+10447	solipsisme	n	C2	philosophie	solipsism
+10448	exorcisme	n	C2	philosophie	exorcism
+10449	infaillible	adj	C2	philosophie	infallible
+10450	infaillibilité	n	C2	philosophie	infallibility
+10451	divination	n	C2	philosophie	divination
+10453	cloître	n	C2	philosophie	cloister
+10455	recteur ; pasteur	n	C2	philosophie	rector
+10456	démoniaque	adj	C2	philosophie	demonic
+10457	sauveur	n	C2	philosophie	saviour
+10458	canonique	adj	C2	philosophie	canonical
+10459	synode	n	C2	philosophie	synod
+10461	sacerdoce, prêtrise	n	C2	philosophie	priesthood
+10462	satanique	adj	C2	philosophie	satanic

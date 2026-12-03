@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Le temps et le calendrier » (144 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Le temps et le calendrier » (169 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_TEMPS = themeArUnifie(
@@ -17,7 +17,7 @@ ar:temps:layl | لَيْلٌ | nuit | n | A1 | layl | - | الْقَمَرُ ي�
 ar:temps:sabah | صَبَاحٌ | matin | n | A1 | ṣabāḥ | - | أَشْرَبُ الشَّايَ فِي الصَّبَاحِ. | Je bois du thé le matin.
 ar:temps:shahr | شَهْرٌ | mois | n | A1 | shahr | شُهُورٌ · أَشْهُرٌ | رَمَضَانُ شَهْرٌ مُبَارَكٌ. | Ramadan est un mois béni.
 ar:temps:usbu | أُسْبُوعٌ | semaine | n | A1 | usbūʿ | أَسَابِيعُ | فِي الْأُسْبُوعِ سَبْعَةُ أَيَّامٍ. | La semaine a sept jours.
-ar:temps:saa | سَاعَةٌ | heure, montre | n | A1 | sāʿa | سَاعَاتٌ | كَمِ السَّاعَةُ الْآنَ؟ | Quelle heure est-il maintenant ?
+ar:temps:saa | سَاعَةٌ | heure, montre ; horloge, pendule | n | A1 | sāʿa | سَاعَاتٌ | كَمِ السَّاعَةُ الْآنَ؟ | Quelle heure est-il maintenant ?
 ar:frequence:bidaya | بِدَايَةٌ | début | n | A1 | bidāya | بِدَايَاتٌ | فِي بِدَايَةِ الْعَامِ نَبْدَأُ دُرُوسًا جَدِيدَةً. | Au début de l'année, nous commençons de nouveaux cours.
 ar:frequence:nihaya | نِهَايَةٌ | fin | n | A1 | nihāya | نِهَايَاتٌ | نَصِلُ إِلَى الْمَدِينَةِ فِي نِهَايَةِ الْأُسْبُوعِ. | Nous arrivons en ville à la fin de la semaine.
 ar:temps:fasl | فَصْلٌ | saison ; chapitre, semestre | n | A1 | faṣl | فُصُولٌ | الشِّتَاءُ فَصْلٌ بَارِدٌ. | L'hiver est une saison froide.
@@ -55,6 +55,17 @@ ar:temps:awwala-ams | أَوَّلَ أَمْسِ | avant-hier | expr | A1 | aww
 ar:temps:marratan-fi-l-usbu | مَرَّةً فِي الْأُسْبُوعِ | une fois par semaine | adv | A1 | marratan fī l-usbūʿ | - | أَزُورُ جَدِّي مَرَّةً فِي الْأُسْبُوعِ. | Je rends visite à mon grand-père une fois par semaine.
 ar:temps:kami-s-saa | كَمِ السَّاعَةُ | quelle heure est-il ? | expr | A1 | kami s-sāʿa | - | عَفْوًا، كَمِ السَّاعَةُ الْآنَ؟ | Excusez-moi, quelle heure est-il maintenant ?
 ar:temps:nihaya-al-usbu | نِهَايَةُ الْأُسْبُوعِ | week-end, fin de semaine | n | A1 | nihāya al-usbūʿ | - | نَزُورُ جَدَّتِي فِي نِهَايَةِ الْأُسْبُوعِ. | Nous rendons visite à ma grand-mère le week-end.
+ar:temps:al-layla | اللَّيْلَةَ | ce soir, cette nuit | adv | A1 | al-layla | - | سَنَزُورُ جَدَّتِي اللَّيْلَةَ. | Nous rendrons visite à ma grand-mère ce soir.
+ar:temps:al-bariha | الْبَارِحَةَ | hier soir, la nuit dernière, hier | adv | A1 | al-bāriḥa | - | نِمْتُ مُبَكِّرًا الْبَارِحَةَ. | Je me suis couché tôt hier soir.
+ar:temps:hadha-as-sabah | هٰذَا الصَّبَاحَ | ce matin | expr | A1 | hādhā aṣ-ṣabāḥ | - | شَرِبْتُ الْقَهْوَةَ هٰذَا الصَّبَاحَ. | J'ai bu du café ce matin.
+ar:temps:al-usbu-al-qadim | الْأُسْبُوعَ الْقَادِمَ | la semaine prochaine | expr | A1 | al-usbūʿ al-qādim | - | سَيَصِلُ وَالِدِي الْأُسْبُوعَ الْقَادِمَ. | Mon père arrivera la semaine prochaine.
+ar:temps:al-usbu-al-madi | الْأُسْبُوعَ الْمَاضِيَ | la semaine dernière | expr | A1 | al-usbūʿ al-māḍī | - | زُرْتُ الْمَدِينَةَ الْأُسْبُوعَ الْمَاضِيَ. | J'ai visité la ville la semaine dernière.
+ar:temps:al-am-al-madi | الْعَامَ الْمَاضِيَ | l'année dernière | expr | A1 | al-ʿām al-māḍī | - | سَافَرْنَا إِلَى الْمَغْرِبِ الْعَامَ الْمَاضِيَ. | Nous avons voyagé au Maroc l'année dernière.
+ar:temps:al-am-al-qadim | الْعَامَ الْقَادِمَ | l'année prochaine | expr | A1 | al-ʿām al-qādim | - | سَأَدْرُسُ فِي الْجَامِعَةِ الْعَامَ الْقَادِمَ. | J'étudierai à l'université l'année prochaine.
+ar:temps:wa-an-nisf | وَالنِّصْفُ | et demie | expr | A1 | wa an-niṣf | - | وَصَلَ الْقِطَارُ فِي السَّاعَةِ الثَّالِثَةِ وَالنِّصْفِ. | Le train est arrivé à trois heures et demie.
+ar:temps:wa-ar-rub | وَالرُّبْعُ | et quart | expr | A1 | wa ar-rubʿ | - | بَدَأَ الدَّرْسُ فِي السَّاعَةِ التَّاسِعَةِ وَالرُّبْعِ. | Le cours a commencé à neuf heures et quart.
+ar:temps:illa-ruban | إِلَّا رُبْعًا | moins le quart | expr | A1 | illā rubʿan | - | السَّاعَةُ الْآنَ الْخَامِسَةُ إِلَّا رُبْعًا. | Il est maintenant cinq heures moins le quart.
+ar:temps:mutaakhkhir-an | مُتَأَخِّرٌ عَنْ | en retard pour, en retard à | adj | A1 | mutaʾakhkhir ʿan | - | كَانَ الطَّالِبُ مُتَأَخِّرًا عَنِ الدَّرْسِ. | L'élève était en retard au cours.
 ar:temps:daiman | دَائِمًا | toujours | adv | A2 | dāʾiman | - | أَقُومُ دَائِمًا مُبَكِّرًا. | Je me lève toujours tôt.
 ar:temps:ahyanan | أَحْيَانًا | parfois | adv | A2 | aḥyānan | - | أَزُورُ جَدَّتِي أَحْيَانًا. | Je rends parfois visite à ma grand-mère.
 ar:frequence:fatra | فَتْرَةٌ | période | n | A2 | fatra | فَتَرَاتٌ | مَرَّتْ فَتْرَةٌ طَوِيلَةٌ بَعْدَ سَفَرِهِ. | Une longue période s'est écoulée depuis son départ.
@@ -67,9 +78,9 @@ ar:temps:fajr | فَجْرٌ | aube ; prière de l'aube | n | A2 | fajr | - | أ
 ar:frequence:masa | مَسَاءً | le soir | adv | A2 | masāʾ | - | يَعُودُ أَبِي مِنَ الْعَمَلِ مَسَاءً. | Mon père rentre du travail le soir.
 ar:frequence:sabah | صَبَاحًا | le matin | adv | A2 | ṣabāḥ | - | أَشْرَبُ الْقَهْوَةَ صَبَاحًا. | Je bois du café le matin.
 ar:frequence:layl | لَيْلًا | de nuit | adv | A2 | layl | - | تَظْهَرُ النُّجُومُ لَيْلًا. | Les étoiles apparaissent la nuit.
-ar:frequence:yawmiyy-quotidiennement | يَوْمِيًّا | quotidiennement | adv | A2 | yawmiyy | - | أَقْرَأُ الْقُرْآنَ يَوْمِيًّا. | Je lis le Coran quotidiennement.
-ar:frequence:sanawiyy | سَنَوِيًّا | annuellement | adv | A2 | sanawiyy | - | تُقَامُ الْمُسَابَقَةُ سَنَوِيًّا فِي الْمَدِينَةِ. | Le concours a lieu chaque année dans la ville.
-ar:frequence:shahriyy | شَهْرِيًّا | mensuellement | adv | A2 | shahriyy | - | يَقْبِضُ الْعَامِلُ أَجْرَهُ شَهْرِيًّا. | L'ouvrier touche son salaire mensuellement.
+ar:frequence:yawmiyy-quotidiennement | يَوْمِيًّا | quotidiennement | adv | A2 | yawmī | - | أَقْرَأُ الْقُرْآنَ يَوْمِيًّا. | Je lis le Coran quotidiennement.
+ar:frequence:sanawiyy | سَنَوِيًّا | annuellement | adv | A2 | sanawī | - | تُقَامُ الْمُسَابَقَةُ سَنَوِيًّا فِي الْمَدِينَةِ. | Le concours a lieu chaque année dans la ville.
+ar:frequence:shahriyy | شَهْرِيًّا | mensuellement | adv | A2 | shahrī | - | يَقْبِضُ الْعَامِلُ أَجْرَهُ شَهْرِيًّا. | L'ouvrier touche son salaire mensuellement.
 ar:frequence:intizar | اِنْتِظَارٌ | attente | n | A2 | intiẓār | - | طَالَ اِنْتِظَارُنَا أَمَامَ الْبَابِ. | Notre attente devant la porte s'est prolongée.
 ar:frequence:intiha | اِنْتِهَاءٌ | fin, achèvement | n | A2 | intihāʾ | - | بَعْدَ اِنْتِهَاءِ الدَّرْسِ خَرَجْنَا إِلَى السَّاحَةِ. | Après la fin du cours, nous sommes sortis dans la cour.
 ar:frequence:istimrar | اِسْتِمْرَارٌ | continuité | n | A2 | istimrār | - | نَجَاحُ الْعَمَلِ يَحْتَاجُ إِلَى الِاسْتِمْرَارِ. | La réussite du travail demande de la continuité.
@@ -97,24 +108,29 @@ ar:temps:lit-taww | لِلتَّوِّ | à l'instant, tout juste | adv | A2 | l
 ar:temps:mundhu-fatra | مُنْذُ فَتْرَةٍ | depuis un moment, il y a un moment | expr | A2 | mundhu fatra | - | لَمْ أَرَ أَخِي مُنْذُ فَتْرَةٍ. | Je n'ai pas vu mon frère depuis un moment.
 ar:temps:mundhu-zaman-tawil | مُنْذُ زَمَنٍ طَوِيلٍ | depuis longtemps, il y a longtemps | expr | A2 | mundhu zaman ṭawīl | - | يَسْكُنُ جَدِّي فِي هٰذِهِ الْقَرْيَةِ مُنْذُ زَمَنٍ طَوِيلٍ. | Mon grand-père habite ce village depuis longtemps.
 ar:temps:fi-ayyi-waqt | فِي أَيِّ وَقْتٍ | à tout moment, n'importe quand | adv | A2 | fī ayyi waqt | - | يُمْكِنُكَ أَنْ تَزُورَنَا فِي أَيِّ وَقْتٍ. | Tu peux nous rendre visite n'importe quand.
+ar:temps:bada-daqiqa | بَعْدَ دَقِيقَةٍ | dans une minute | expr | A2 | baʿda daqīqa | - | سَأَصِلُ بَعْدَ دَقِيقَةٍ. | J'arrive dans une minute.
+ar:temps:bada-lahza | بَعْدَ لَحْظَةٍ | dans un instant | expr | A2 | baʿda laḥẓa | - | سَأَعُودُ إِلَيْكَ بَعْدَ لَحْظَةٍ. | Je reviens vers toi dans un instant.
+ar:temps:qabla-ayyam | قَبْلَ أَيَّامٍ | l'autre jour, il y a quelques jours | expr | A2 | qabla ayyām | - | رَأَيْتُهُ قَبْلَ أَيَّامٍ فِي السُّوقِ. | Je l'ai vu l'autre jour au marché.
+ar:temps:arafa-al-waqt | عَرَفَ الْوَقْتَ | lire l'heure, savoir l'heure | expr | A2 | ʿarafa al-waqt | - | يَعْرِفُ ابْنِي الْوَقْتَ مِنَ السَّاعَةِ. | Mon fils sait lire l'heure sur l'horloge.
+ar:temps:fi-ayyam-al-usbu | فِي أَيَّامِ الْأُسْبُوعِ | en semaine | expr | A2 | fī ayyām al-usbūʿ | - | أَعْمَلُ فِي أَيَّامِ الْأُسْبُوعِ فَقَطْ. | Je travaille seulement en semaine.
 ar:frequence:tala | طَالَ | durer, s'allonger | v | B1 | ṭāla | يَطُولُ · طُولٌ | طَالَ اللَّيْلُ فِي الشِّتَاءِ. | La nuit s'est allongée en hiver.
 ar:frequence:mawsim | مَوْسِمٌ | saison, période | n | B1 | mawsim | مَوَاسِمُ | مَوْسِمُ الْحَصَادِ قَرِيبٌ. | La saison des moissons est proche.
-ar:frequence:shahriyy-mensuel | شَهْرِيٌّ | mensuel | adj | B1 | shahriyy | شَهْرِيَّةٌ | أَقْبِضُ رَاتِبِي الشَّهْرِيَّ فِي آخِرِ الشَّهْرِ. | Je touche mon salaire mensuel à la fin du mois.
-ar:frequence:sanawiyy-annuel | سَنَوِيٌّ | annuel | adj | B1 | sanawiyy | سَنَوِيَّةٌ | لَنَا عُطْلَةٌ سَنَوِيَّةٌ فِي الصَّيْفِ. | Nous avons des congés annuels en été.
-ar:frequence:usbuiyy | أُسْبُوعِيٌّ | hebdomadaire | adj | B1 | usbūʿiyy | أُسْبُوعِيَّةٌ | نَقْرَأُ مَجَلَّةً أُسْبُوعِيَّةً. | Nous lisons une revue hebdomadaire.
-ar:frequence:mutaakhkhir-en | مُتَأَخِّرٌ | en retard, tardif | adj | B1 | mutaʾakhkhir | مُتَأَخِّرَةٌ | وَصَلْتُ إِلَى الْعَمَلِ مُتَأَخِّرًا. | Je suis arrivé au travail en retard.
+ar:frequence:shahriyy-mensuel | شَهْرِيٌّ | mensuel | adj | B1 | shahrī | شَهْرِيَّةٌ | أَقْبِضُ رَاتِبِي الشَّهْرِيَّ فِي آخِرِ الشَّهْرِ. | Je touche mon salaire mensuel à la fin du mois.
+ar:frequence:sanawiyy-annuel | سَنَوِيٌّ | annuel | adj | B1 | sanawī | سَنَوِيَّةٌ | لَنَا عُطْلَةٌ سَنَوِيَّةٌ فِي الصَّيْفِ. | Nous avons des congés annuels en été.
+ar:frequence:usbuiyy | أُسْبُوعِيٌّ | hebdomadaire | adj | B1 | usbūʿī | أُسْبُوعِيَّةٌ | نَقْرَأُ مَجَلَّةً أُسْبُوعِيَّةً. | Nous lisons une revue hebdomadaire.
+ar:frequence:mutaakhkhir-en | مُتَأَخِّرٌ | en retard, tardif ; retardataire | adj | B1 | mutaʾakhkhir | مُتَأَخِّرَةٌ | وَصَلْتُ إِلَى الْعَمَلِ مُتَأَخِّرًا. | Je suis arrivé au travail en retard.
 ar:frequence:lahiq-suivant | لَاحِقٌ | suivant, ultérieur | adj | B1 | lāḥiq | لَاحِقَةٌ | سَنَتَحَدَّثُ فِي وَقْتٍ لَاحِقٍ. | Nous en parlerons plus tard.
-ar:frequence:muaqqat | مُؤَقَّتٌ | provisoire | adj | B1 | muʾaqqat | مُؤَقَّتَةٌ | هٰذَا حَلٌّ مُؤَقَّتٌ. | C'est une solution provisoire.
-ar:frequence:fawriyy | فَوْرِيٌّ | immédiat | adj | B1 | fawriyy | فَوْرِيَّةٌ | نَحْتَاجُ إِلَى حَلٍّ فَوْرِيٍّ. | Nous avons besoin d'une solution immédiate.
+ar:frequence:muaqqat | مُؤَقَّتٌ | provisoire ; temporaire | adj | B1 | muʾaqqat | مُؤَقَّتَةٌ | هٰذَا حَلٌّ مُؤَقَّتٌ. | C'est une solution provisoire.
+ar:frequence:fawriyy | فَوْرِيٌّ | immédiat | adj | B1 | fawrī | فَوْرِيَّةٌ | نَحْتَاجُ إِلَى حَلٍّ فَوْرِيٍّ. | Nous avons besoin d'une solution immédiate.
 ar:frequence:mubkir | مُبْكِرٌ | précoce, tôt | adj | B1 | mubkir | مُبْكِرَةٌ · مُبْكِرُونَ | وَصَلْنَا فِي سَاعَةٍ مُبْكِرَةٍ مِنَ الصَّبَاحِ. | Nous sommes arrivés très tôt le matin.
-ar:frequence:takrar | تَكْرَارٌ | répétition | n | B1 | takrār | - | تَكْرَارُ الْكَلِمَةِ يُسَاعِدُ عَلَى حِفْظِهَا. | La répétition du mot aide à le mémoriser.
-ar:frequence:tawqit | تَوْقِيتٌ | heure, horaire | n | B1 | tawqīt | تَوْقِيتَاتٌ | حَدَّدَ الْمُدِيرُ تَوْقِيتَ الرِّحْلَةِ. | Le directeur a fixé l'horaire du voyage.
+ar:frequence:takrar | تَكْرَارٌ | répétition ; duplication | n | B1 | takrār | - | تَكْرَارُ الْكَلِمَةِ يُسَاعِدُ عَلَى حِفْظِهَا. | La répétition du mot aide à le mémoriser.
+ar:frequence:tawqit | تَوْقِيتٌ | heure, horaire ; moment choisi, minutage | n | B1 | tawqīt | تَوْقِيتَاتٌ | حَدَّدَ الْمُدِيرُ تَوْقِيتَ الرِّحْلَةِ. | Le directeur a fixé l'horaire du voyage.
 ar:frequence:nahar | نَهَارًا | de jour | adv | B1 | nahār | - | نَعْمَلُ نَهَارًا وَنَرْتَاحُ لَيْلًا. | Nous travaillons le jour et nous nous reposons la nuit.
 ar:frequence:zuhr | ظُهْرًا | à midi | adv | B1 | ẓuhr | - | نَتَغَدَّى ظُهْرًا فِي الْبَيْتِ. | Nous déjeunons à midi à la maison.
 ar:frequence:hal-tout | حَالًا | tout de suite | adv | B1 | ḥāl | - | اِتَّصِلْ بِي حَالًا. | Appelle-moi tout de suite.
 ar:frequence:bakir | بَاكِرًا | tôt | adv | B1 | bākir | - | يَسْتَيْقِظُ أَبِي بَاكِرًا كُلَّ يَوْمٍ. | Mon père se lève tôt chaque jour.
 ar:frequence:miad | مِيعَادٌ | rendez-vous, délai | n | B1 | mīʿād | مَوَاعِيدُ | وَصَلْتُ قَبْلَ الْمِيعَادِ بِسَاعَةٍ. | Je suis arrivé une heure avant le rendez-vous.
-ar:frequence:dawriyy | دَوْرِيٌّ | périodique | adj | B1 | dawriyy | دَوْرِيَّةٌ · دَوْرِيُّونَ | يُصْدِرُ الْمَعْهَدُ مَجَلَّةً دَوْرِيَّةً. | L'institut publie une revue périodique.
+ar:frequence:dawriyy | دَوْرِيٌّ | périodique ; cyclique | adj | B1 | dawrī | دَوْرِيَّةٌ · دَوْرِيُّونَ | يُصْدِرُ الْمَعْهَدُ مَجَلَّةً دَوْرِيَّةً. | L'institut publie une revue périodique.
 ar:temps:yanayir | يَنَايِرُ | janvier | n | B1 | yanāyir | - | يَنَايِرُ هُوَ الشَّهْرُ الْأَوَّلُ فِي السَّنَةِ الْمِيلَادِيَّةِ. | Janvier est le premier mois de l'année grégorienne.
 ar:temps:abril | أَبْرِيلُ | avril | n | B1 | abrīl | - | فِي أَبْرِيلَ يَكْثُرُ الْمَطَرُ. | En avril, il pleut beaucoup.
 ar:temps:disambar | دِيسَمْبَرُ | décembre | n | B1 | dīsambar | - | دِيسَمْبَرُ هُوَ الشَّهْرُ الْأَخِيرُ فِي السَّنَةِ. | Décembre est le dernier mois de l'année.
@@ -131,25 +147,34 @@ ar:temps:fi-l-mustaqbal-al-qarib | فِي الْمُسْتَقْبَلِ الْ�
 ar:temps:ala-abad-taqdir | عَلَى أَبْعَدِ تَقْدِيرٍ | au plus tard | expr | B1 | ʿalā abʿad taqdīr | - | سَأُسَلِّمُ التَّقْرِيرَ يَوْمَ الْخَمِيسِ عَلَى أَبْعَدِ تَقْدِيرٍ. | Je rendrai le rapport jeudi au plus tard.
 ar:temps:fi-aqrab-waqt | فِي أَقْرَبِ وَقْتٍ | au plus tôt, dès que possible | expr | B1 | fī aqrab waqt | - | سَنُجِيبُكَ فِي أَقْرَبِ وَقْتٍ. | Nous te répondrons dès que possible.
 ar:temps:watira | وَتِيرَةٌ | rythme, cadence | n | B1 | watīra | وَتَائِرُ | تَسِيرُ الْأُمُورُ بِوَتِيرَةٍ سَرِيعَةٍ. | Les choses avancent à un rythme rapide.
-ar:frequence:mustaqbaliyy | مُسْتَقْبَلِيٌّ | futur, futuriste | adj | B2 | mustaqbaliyy | مُسْتَقْبَلِيَّةٌ · مُسْتَقْبَلِيُّونَ | يَرْسُمُ الْمُهَنْدِسُ مُدُنًا مُسْتَقْبَلِيَّةً. | L'ingénieur dessine des villes futuristes.
+ar:temps:tawala-al-yawm | طَوَالَ الْيَوْمِ | toute la journée | adv | B1 | ṭawāla al-yawm | - | عَمِلْنَا طَوَالَ الْيَوْمِ. | Nous avons travaillé toute la journée.
+ar:temps:fi-ayyi-lahza | فِي أَيِّ لَحْظَةٍ | d'une minute à l'autre, à tout instant | expr | B1 | fī ayyi laḥẓa | - | سَيَصِلُ الضَّيْفُ فِي أَيِّ لَحْظَةٍ. | L'invité arrivera d'une minute à l'autre.
+ar:temps:istaghraqa-waqtan-tawilan | اِسْتَغْرَقَ وَقْتًا طَوِيلًا | prendre un temps fou, durer longtemps | expr | B1 | istaghraqa waqtan ṭawīlan | - | اِسْتَغْرَقَ الْإِصْلَاحُ وَقْتًا طَوِيلًا. | La réparation a pris un temps fou.
+ar:frequence:mustaqbaliyy | مُسْتَقْبَلِيٌّ | futur, futuriste | adj | B2 | mustaqbalī | مُسْتَقْبَلِيَّةٌ · مُسْتَقْبَلِيُّونَ | يَرْسُمُ الْمُهَنْدِسُ مُدُنًا مُسْتَقْبَلِيَّةً. | L'ingénieur dessine des villes futuristes.
 ar:frequence:muajjal | مُؤَجَّلٌ | reporté | adj | B2 | muʾajjal | مُؤَجَّلَةٌ · مُؤَجَّلُونَ | الْمَوْعِدُ مُؤَجَّلٌ إِلَى الْأُسْبُوعِ الْقَادِمِ. | Le rendez-vous est reporté à la semaine prochaine.
 ar:frequence:amad | أَمَدٌ | durée, limite | n | B2 | amad | آمَادٌ | طَالَ الْأَمَدُ بَيْنَ الزِّيَارَتَيْنِ. | L'intervalle s'est allongé entre les deux visites.
 ar:frequence:tamdid | تَمْدِيدٌ | prolongation | n | B2 | tamdīd | - | طَلَبَ الطَّالِبُ تَمْدِيدَ مَوْعِدِ التَّسْلِيمِ. | L'étudiant a demandé la prolongation de la date de remise.
 ar:frequence:zawal | زَوَالٌ | disparition, midi | n | B2 | zawāl | - | تُصَلَّى الظُّهْرُ بَعْدَ الزَّوَالِ. | La prière du dhuhr se fait après le zénith.
 ar:temps:sana-kabisa | سَنَةٌ كَبِيسَةٌ | année bissextile | n | B2 | sana kabīsa | سَنَوَاتٌ كَبِيسَةٌ | فِبْرَايِرُ فِي السَّنَةِ الْكَبِيسَةِ تِسْعَةٌ وَعِشْرُونَ يَوْمًا. | En année bissextile, février compte vingt-neuf jours.
-ar:temps:taqwim-qamariyy | تَقْوِيمٌ قَمَرِيٌّ | calendrier lunaire | n | B2 | taqwīm qamariyy | تَقَاوِيمُ قَمَرِيَّةٌ | يَبْدَأُ التَّقْوِيمُ الْقَمَرِيُّ الْإِسْلَامِيُّ بِالْهِجْرَةِ. | Le calendrier lunaire islamique commence avec l'hégire.
-ar:temps:shahr-qamariyy | شَهْرٌ قَمَرِيٌّ | mois lunaire | n | B2 | shahr qamariyy | شُهُورٌ قَمَرِيَّةٌ | الشَّهْرُ الْقَمَرِيُّ تِسْعَةٌ وَعِشْرُونَ يَوْمًا أَوْ ثَلَاثُونَ يَوْمًا. | Le mois lunaire compte vingt-neuf ou trente jours.
+ar:temps:taqwim-qamariyy | تَقْوِيمٌ قَمَرِيٌّ | calendrier lunaire | n | B2 | taqwīm qamarī | تَقَاوِيمُ قَمَرِيَّةٌ | يَبْدَأُ التَّقْوِيمُ الْقَمَرِيُّ الْإِسْلَامِيُّ بِالْهِجْرَةِ. | Le calendrier lunaire islamique commence avec l'hégire.
+ar:temps:shahr-qamariyy | شَهْرٌ قَمَرِيٌّ | mois lunaire | n | B2 | shahr qamarī | شُهُورٌ قَمَرِيَّةٌ | الشَّهْرُ الْقَمَرِيُّ تِسْعَةٌ وَعِشْرُونَ يَوْمًا أَوْ ثَلَاثُونَ يَوْمًا. | Le mois lunaire compte vingt-neuf ou trente jours.
 ar:temps:kull-saa | كُلَّ سَاعَةٍ | toutes les heures | adv | B2 | kull sāʿa | - | يَمُرُّ الْقِطَارُ بِالْمَحَطَّةِ كُلَّ سَاعَةٍ. | Le train passe à la gare toutes les heures.
 ar:temps:fi-lamh-al-basar | فِي لَمْحِ الْبَصَرِ | en un clin d'œil | expr | B2 | fī lamḥ al-baṣar | - | اِخْتَفَى اللِّصُّ فِي لَمْحِ الْبَصَرِ. | Le voleur a disparu en un clin d'œil.
 ar:temps:ala-madar-as-saa | عَلَى مَدَارِ السَّاعَةِ | vingt-quatre heures sur vingt-quatre | expr | B2 | ʿalā madār as-sāʿa | - | تَعْمَلُ الصَّيْدَلِيَّةُ عَلَى مَدَارِ السَّاعَةِ. | La pharmacie est ouverte vingt-quatre heures sur vingt-quatre.
 ar:temps:ala-l-mada-al-qasir | عَلَى الْمَدَى الْقَصِيرِ | à court terme | expr | B2 | ʿalā l-madā al-qaṣīr | - | نُرِيدُ نَتَائِجَ عَلَى الْمَدَى الْقَصِيرِ. | Nous voulons des résultats à court terme.
-ar:temps:tawqit-sayfiyy | تَوْقِيتٌ صَيْفِيٌّ | heure d'été | n | B2 | tawqīt ṣayfiyy | - | تُغَيِّرُ بَعْضُ الدُّوَلِ التَّوْقِيتَ الصَّيْفِيَّ كُلَّ عَامٍ. | Certains pays passent à l'heure d'été chaque année.
+ar:temps:tawqit-sayfiyy | تَوْقِيتٌ صَيْفِيٌّ | heure d'été | n | B2 | tawqīt ṣayfī | - | تُغَيِّرُ بَعْضُ الدُّوَلِ التَّوْقِيتَ الصَّيْفِيَّ كُلَّ عَامٍ. | Certains pays passent à l'heure d'été chaque année.
 ar:temps:muntasaf-al-usbu | مُنْتَصَفُ الْأُسْبُوعِ | milieu de semaine | n | B2 | muntaṣaf al-usbūʿ | - | يَكُونُ الِاجْتِمَاعُ فِي مُنْتَصَفِ الْأُسْبُوعِ. | La réunion a lieu en milieu de semaine.
 ar:temps:tiwala-l-am | طِوَالَ الْعَامِ | toute l'année | expr | B2 | ṭiwāla l-ʿām | - | تُزْهِرُ هٰذِهِ الشَّجَرَةُ طِوَالَ الْعَامِ. | Cet arbre fleurit toute l'année.
+ar:temps:usbuan | أُسْبُوعَانِ | quinze jours, deux semaines | n | B2 | usbūʿān | - | سَأُسَافِرُ لِمُدَّةِ أُسْبُوعَيْنِ. | Je voyagerai pendant quinze jours.
 ar:frequence:zahira-plein | ظَهِيرَةٌ | plein midi | n | C1 | ẓahīra | - | اِشْتَدَّ الْحَرُّ فِي الظَّهِيرَةِ. | La chaleur est devenue intense en plein midi.
 ar:frequence:ajil-futur | آجِلٌ | futur, différé | adj | C1 | ājil | آجِلَةٌ | هٰذَا دَيْنٌ آجِلٌ يُدْفَعُ بَعْدَ شَهْرٍ. | C'est une dette à terme qui se paie dans un mois.
 ar:temps:alfiyya | أَلْفِيَّةٌ | millénaire | n | C1 | alfiyya | أَلْفِيَّاتٌ | بَدَأَتِ الْأَلْفِيَّةُ الثَّالِثَةُ فِي سَنَةِ أَلْفَيْنِ. | Le troisième millénaire a commencé en l'an deux mille.
 ar:temps:buzugh-al-fajr | بُزُوغُ الْفَجْرِ | point du jour | n | C1 | buzūgh al-fajr | - | نَهَضْنَا عِنْدَ بُزُوغِ الْفَجْرِ. | Nous nous sommes levés au point du jour.
 ar:temps:muntasaf-as-sayf | مُنْتَصَفُ الصَّيْفِ | plein été | n | C1 | muntaṣaf aṣ-ṣayf | - | تَبْلُغُ الْحَرَارَةُ ذُرْوَتَهَا فِي مُنْتَصَفِ الصَّيْفِ. | La chaleur atteint son maximum en plein été.
+ar:temps:lahza-hasima | لَحْظَةٌ حَاسِمَةٌ | moment critique, instant décisif | n | C1 | laḥẓa ḥāsima | لَحَظَاتٌ حَاسِمَةٌ | جَاءَتِ اللَّحْظَةُ الْحَاسِمَةُ فِي الْمُبَارَاةِ. | Le moment décisif est arrivé dans le match.
+ar:temps:inqida | اِنْقِضَاءٌ | expiration, écoulement | n | C1 | inqiḍāʾ | - | اِنْتَظَرْنَا انْقِضَاءَ الْمُهْلَةِ. | Nous avons attendu l'expiration du délai.
+ar:temps:mizwala | مِزْوَلَةٌ | cadran solaire | n | C1 | mizwala | مَزَاوِلُ | تُبَيِّنُ الْمِزْوَلَةُ الْوَقْتَ بِظِلِّ الشَّمْسِ. | Le cadran solaire indique l'heure par l'ombre du soleil.
+ar:temps:hulul-al-layl | حُلُولُ اللَّيْلِ | tombée de la nuit | n | C1 | ḥulūl al-layl | - | عُدْنَا إِلَى الْبَيْتِ قَبْلَ حُلُولِ اللَّيْلِ. | Nous sommes rentrés avant la tombée de la nuit.
+ar:temps:adh-dhikra-al-miawiyya-ath-thaniya | الذِّكْرَى الْمِئَوِيَّةُ الثَّانِيَةُ | bicentenaire | n | C2 | adh-dhikrā al-miʾawiyya ath-thāniya | - | اِحْتَفَلَتِ الْبِلَادُ بِالذِّكْرَى الْمِئَوِيَّةِ الثَّانِيَةِ لِلِاسْتِقْلَالِ. | Le pays a fêté le bicentenaire de l'indépendance.
 `,
 );

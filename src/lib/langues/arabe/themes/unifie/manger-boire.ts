@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Manger, boire et cuisiner » (501 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Manger, boire et cuisiner » (750 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_MANGER_BOIRE = themeArUnifie(
@@ -55,6 +55,13 @@ ar:manger-boire:salata | سَلَطَةٌ | salade | n | A1 | salaṭa | سَل�
 ar:manger-boire:bitza | بِيتْزَا | pizza | n | A1 | bītzā | - | طَلَبْنَا بِيتْزَا كَبِيرَةً لِلْعَائِلَةِ. | Nous avons commandé une grande pizza pour la famille.
 ar:manger-boire:khubz-muhammas | خُبْزٌ مُحَمَّصٌ | pain grillé | n | A1 | khubz muḥammaṣ | - | أَكَلْتُ خُبْزًا مُحَمَّصًا فِي الصَّبَاحِ. | J'ai mangé du pain grillé le matin.
 ar:manger-boire:hanian-marian | هَنِيئًا مَرِيئًا | bon appétit | expr | A1 | hanīʾan marīʾan | - | قَالَ الْمُضِيفُ لِلضُّيُوفِ: هَنِيئًا مَرِيئًا! | L'hôte a dit à ses invités : bon appétit !
+ar:manger-boire:hut-dugh | هُوتْ دُوغْ | hot-dog | n | A1 | hūt dūgh | - | أَكَلَ الصَّبِيُّ هُوتْ دُوغْ فِي الْمَعْرِضِ. | Le garçon a mangé un hot-dog à la foire.
+ar:manger-boire:bira | بِيرَةٌ | bière | n | A1 | bīra | - | الْبِيرَةُ مُحَرَّمَةٌ فِي الْإِسْلَامِ. | La bière est interdite en islam.
+ar:manger-boire:zabadi | زَبَادِي | yaourt | n | A1 | zabādī | - | يَأْكُلُ أَخِي الزَّبَادِي مَعَ الْعَسَلِ كُلَّ صَبَاحٍ. | Mon frère mange du yaourt au miel chaque matin.
+ar:manger-boire:tawila-li-shakhsayn | طَاوِلَةٌ لِشَخْصَيْنِ | une table pour deux | expr | A1 | ṭāwila li shakhṣayn | - | مِنْ فَضْلِكَ أُرِيدُ طَاوِلَةً لِشَخْصَيْنِ. | S'il vous plaît, je voudrais une table pour deux.
+ar:manger-boire:tahliya | تَحْلِيَةٌ | dessert | n | A1 | taḥliya | تَحْلِيَاتٌ | قَدَّمَتْ أُمِّي تَحْلِيَةً لَذِيذَةً بَعْدَ الْعَشَاءِ. | Ma mère a servi un délicieux dessert après le dîner.
+ar:manger-boire:tanawala-al-futur | تَنَاوَلَ الْفُطُورَ | prendre le petit déjeuner | expr | A1 | tanāwala al-fuṭūr | - | تَنَاوَلْنَا الْفُطُورَ مَعًا فِي الْحَدِيقَةِ. | Nous avons pris le petit déjeuner ensemble dans le jardin.
+ar:manger-boire:haddara-al-asha | حَضَّرَ الْعَشَاءَ | préparer le dîner | expr | A1 | ḥaḍḍara al-ʿashāʾ | - | حَضَّرَتْ أُمِّي الْعَشَاءَ لِلْعَائِلَةِ. | Ma mère a préparé le dîner pour la famille.
 ar:manger-boire:harr | حَارٌّ | piquant, chaud | adj | A2 | ḥārr | حَارَّةٌ · حَارُّونَ | الطَّعَامُ حَارٌّ. | La nourriture est épicée.
 ar:frequence:ghidha | غِذَاءٌ | nourriture, aliment | n | A2 | ghidhāʾ | أَغْذِيَةٌ | يَحْتَاجُ الطِّفْلُ إِلَى غِذَاءٍ صِحِّيٍّ. | L'enfant a besoin d'une alimentation saine.
 ar:manger-boire:wajba | وَجْبَةٌ | repas | n | A2 | wajba | وَجَبَاتٌ | الْعَشَاءُ وَجْبَةٌ خَفِيفَةٌ. | Le dîner est un repas léger.
@@ -66,7 +73,7 @@ ar:manger-boire:inab | عِنَبٌ | raisin | n | A2 | ʿinab | أَعْنَا�
 ar:manger-boire:khudrawat | خُضْرَوَاتٌ | légumes | n | A2 | khuḍrawāt | - | الْخُضْرَوَاتُ مُفِيدَةٌ لِلْجِسْمِ. | Les légumes sont bons pour le corps.
 ar:manger-boire:basal | بَصَلٌ | oignon | n | A2 | baṣal | - | أَقْطَعُ الْبَصَلَ بِالسِّكِّينِ. | Je coupe l'oignon avec le couteau.
 ar:manger-boire:shaban | شَبْعَانُ | rassasié | adj | A2 | shabʿān | شَبْعَى · شِبَاعٌ | لَا أَسْتَطِيعُ أَنْ آكُلَ لِأَنِّي شَبْعَانُ. | Je ne peux pas manger car je suis rassasié.
-ar:manger-boire:malih | مَالِحٌ | salé | adj | A2 | māliḥ | مَالِحَةٌ · مَالِحُونَ | الْحَسَاءُ مَالِحٌ جِدًّا. | La soupe est très salée.
+ar:manger-boire:malih | مَالِحٌ | salé ; d'eau salée | adj | A2 | māliḥ | مَالِحَةٌ · مَالِحُونَ | الْحَسَاءُ مَالِحٌ جِدًّا. | La soupe est très salée.
 ar:manger-boire:shawka | شَوْكَةٌ | fourchette | n | A2 | shawka | شَوْكَاتٌ | وَضَعْتُ الشَّوْكَةَ بِجَانِبِ الصَّحْنِ. | J'ai posé la fourchette à côté de l'assiette.
 ar:manger-boire:ghidha-al-atfal | غِذَاءُ الْأَطْفَالِ | alimentation pour bébé | n | A2 | ghidhāʾ al-aṭfāl | - | اِشْتَرَتْ غِذَاءَ الْأَطْفَالِ مِنَ الصَّيْدَلِيَّةِ. | Elle a acheté de la nourriture pour bébé à la pharmacie.
 ar:manger-boire:idad-at-taam | إِعْدَادُ الطَّعَامِ | préparer le repas, cuisiner | expr | A2 | iʿdād aṭ-ṭaʿām | - | يَسْتَغْرِقُ إِعْدَادُ الطَّعَامِ سَاعَةً كَامِلَةً. | Préparer le repas prend une heure entière.
@@ -130,7 +137,7 @@ ar:manger-boire:muhallabiyya | مُهَلَّبِيَّةٌ | crème de lait, fl
 ar:manger-boire:mashrub-ghazi | مَشْرُوبٌ غَازِيٌّ | boisson gazeuse | n | A2 | mashrūb ghāzī | مَشْرُوبَاتٌ غَازِيَّةٌ | لَا يَشْرَبُ الطَّبِيبُ الْمَشْرُوبَاتِ الْغَازِيَّةَ. | Le médecin ne boit pas de boissons gazeuses.
 ar:manger-boire:ma-madini | مَاءٌ مَعْدِنِيٌّ | eau minérale | n | A2 | māʾ maʿdinī | - | أَطْلُبُ زُجَاجَةَ مَاءٍ مَعْدِنِيٍّ. | Je demande une bouteille d'eau minérale.
 ar:manger-boire:khubz-arabi | خُبْزٌ عَرَبِيٌّ | pain pita, pain arabe | n | A2 | khubz ʿarabī | - | نَأْكُلُ الْخُبْزَ الْعَرَبِيَّ مَعَ الْحُمُّصِ. | Nous mangeons du pain pita avec du houmous.
-ar:manger-boire:hulam | هُلَامٌ | gelée | n | A2 | hulām | - | يُحِبُّ الْأَطْفَالُ الْهُلَامَ بِطَعْمِ الْفَرَاوِلَةِ. | Les enfants aiment la gelée au goût de fraise.
+ar:manger-boire:hulam | هُلَامٌ | gelée ; gel | n | A2 | hulām | - | يُحِبُّ الْأَطْفَالُ الْهُلَامَ بِطَعْمِ الْفَرَاوِلَةِ. | Les enfants aiment la gelée au goût de fraise.
 ar:manger-boire:maqli | مَقْلِيٌّ | frit | adj | A2 | maqlī | مَقْلِيَّةٌ · مَقْلِيُّونَ | السَّمَكُ الْمَقْلِيُّ لَذِيذٌ. | Le poisson frit est délicieux.
 ar:manger-boire:qitat-sukkar | قِطْعَةُ سُكَّرٍ | morceau de sucre | n | A2 | qiṭʿat sukkar | قِطَعُ سُكَّرٍ | وَضَعْتُ قِطْعَةَ سُكَّرٍ فِي الشَّايِ. | J'ai mis un morceau de sucre dans le thé.
 ar:manger-boire:salsa-harra | صَلْصَةٌ حَارَّةٌ | sauce piquante | n | A2 | ṣalṣa ḥārra | - | أُضِيفُ صَلْصَةً حَارَّةً إِلَى الدَّجَاجِ. | J'ajoute de la sauce piquante au poulet.
@@ -221,7 +228,58 @@ ar:manger-boire:maqsif | مَقْصِفٌ | buvette, cafétéria | n | A2 | maq�
 ar:manger-boire:shiwa | شِوَاءٌ | grillade, barbecue | n | A2 | shiwāʾ | - | أَكَلْنَا الشِّوَاءَ فِي الْحَدِيقَةِ. | Nous avons mangé des grillades dans le jardin.
 ar:manger-boire:arabat-al-muthallajat | عَرَبَةُ الْمُثَلَّجَاتِ | chariot de glaces, glacier ambulant | n | A2 | ʿarabat al-muthallajāt | - | يَقِفُ الْأَطْفَالُ حَوْلَ عَرَبَةِ الْمُثَلَّجَاتِ. | Les enfants s'attroupent autour du chariot de glaces.
 ar:manger-boire:maqha-ash-shati | مَقْهَى الشَّاطِئِ | café de plage, paillote | n | A2 | maqhā ash-shāṭiʾ | - | شَرِبْنَا الْعَصِيرَ فِي مَقْهَى الشَّاطِئِ. | Nous avons bu du jus au café de la plage.
-ar:frequence:kas | كَأْسٌ | verre, coupe | n | B1 | kaʾs | كُؤُوسٌ | شَرِبْتُ كَأْسًا مِنَ الْمَاءِ. | J'ai bu un verre d'eau.
+ar:manger-boire:maqsaf | مَقْصَفٌ | snack, buvette, snack-bar | n | A2 | maqṣaf | مَقَاصِفُ | تَنَاوَلْنَا شَطِيرَةً فِي الْمَقْصَفِ. | Nous avons mangé un sandwich au snack.
+ar:manger-boire:mukaab-thalj | مُكَعَّبُ ثَلْجٍ | glaçon | n | A2 | mukaʿʿab thalj | مُكَعَّبَاتُ ثَلْجٍ | أَضَفْتُ مُكَعَّبَ ثَلْجٍ إِلَى الْعَصِيرِ. | J'ai ajouté un glaçon au jus.
+ar:manger-boire:makhfuq-al-halib | مَخْفُوقُ الْحَلِيبِ | milk-shake | n | A2 | makhfūq al-ḥalīb | - | طَلَبَتِ الْبِنْتُ مَخْفُوقَ الْحَلِيبِ بِالْفَرَاوِلَةِ. | La fille a commandé un milk-shake à la fraise.
+ar:manger-boire:fanilya | فَانِيلْيَا | vanille | n | A2 | fānīlyā | - | أُحِبُّ الْمُثَلَّجَاتِ بِالْفَانِيلْيَا. | J'aime les glaces à la vanille.
+ar:manger-boire:katshab | كَاتْشَبٌ | ketchup | n | A2 | kātshab | - | وَضَعَ الْوَلَدُ الْكَاتْشَبَ عَلَى الْبَطَاطِسِ. | Le garçon a mis du ketchup sur les frites.
+ar:manger-boire:sahn-amiq | صَحْنٌ عَمِيقٌ | bol, assiette creuse | n | A2 | ṣaḥn ʿamīq | صُحُونٌ عَمِيقَةٌ | شَرِبْتُ الْحَسَاءَ فِي صَحْنٍ عَمِيقٍ. | J'ai pris la soupe dans un bol.
+ar:manger-boire:qattaa-ila-sharaih | قَطَّعَ إِلَى شَرَائِحَ | couper en tranches | expr | A2 | qaṭṭaʿa ilā sharāʾiḥ | - | قَطَّعَتْ أُمِّي الْخُبْزَ إِلَى شَرَائِحَ. | Ma mère a coupé le pain en tranches.
+ar:manger-boire:rafaa-al-maida | رَفَعَ الْمَائِدَةَ | débarrasser la table | expr | A2 | rafaʿa al-māʾida | - | رَفَعَتِ الْبِنْتُ الْمَائِدَةَ بَعْدَ الْغَدَاءِ. | La fille a débarrassé la table après le déjeuner.
+ar:manger-boire:qiththa | قِثَّاءٌ | concombre | n | A2 | qiththāʾ | - | أَضَفْتُ الْقِثَّاءَ وَالطَّمَاطِمَ إِلَى السَّلَطَةِ. | J'ai ajouté le concombre et les tomates à la salade.
+ar:manger-boire:hummus-bi-t-tahina | حُمُّصٌ بِالطَّحِينَةِ | houmous | n | A2 | ḥummuṣ bi-ṭ-ṭaḥīna | - | نَأْكُلُ الْحُمُّصَ بِالطَّحِينَةِ مَعَ الْخُبْزِ. | Nous mangeons le houmous avec du pain.
+ar:manger-boire:salla-nuzha | سَلَّةُ نُزْهَةٍ | panier de pique-nique | n | A2 | salla nuzha | - | حَمَلَتْ أُخْتِي سَلَّةَ النُّزْهَةِ إِلَى الْحَدِيقَةِ. | Ma sœur a porté le panier de pique-nique au jardin.
+ar:manger-boire:wajba-li-al-akhdh | وَجْبَةٌ لِلْأَخْذِ | plat à emporter | n | A2 | wajba li al-akhdh | - | اِشْتَرَيْنَا وَجْبَةً لِلْأَخْذِ وَأَكَلْنَاهَا فِي الْبَيْتِ. | Nous avons acheté un plat à emporter et nous l'avons mangé à la maison.
+ar:manger-boire:wajabat-saria | وَجَبَاتٌ سَرِيعَةٌ | restauration rapide | n | A2 | wajabāt sarīʿa | - | يُقَدِّمُ هٰذَا الْمَحَلُّ وَجَبَاتٍ سَرِيعَةً. | Ce magasin propose de la restauration rapide.
+ar:manger-boire:ma-ghazi | مَاءٌ غَازِيٌّ | eau gazeuse | n | A2 | māʾ ghāzī | - | طَلَبَ الضَّيْفُ مَاءً غَازِيًّا مَعَ اللَّيْمُونِ. | L'invité a demandé de l'eau gazeuse avec du citron.
+ar:manger-boire:ma-ghayr-ghazi | مَاءٌ غَيْرُ غَازِيٍّ | eau plate | n | A2 | māʾ ghayr ghāzī | - | أَفَضِّلُ الْمَاءَ غَيْرَ الْغَازِيِّ. | Je préfère l'eau plate.
+ar:manger-boire:mashrub-ghayr-kuhuli | مَشْرُوبٌ غَيْرُ كُحُولِيٍّ | boisson non alcoolisée | n | A2 | mashrūb ghayr kuḥūlī | مَشْرُوبَاتٌ غَيْرُ كُحُولِيَّةٌ | يُقَدِّمُ الْمَطْعَمُ مَشْرُوبَاتٍ غَيْرَ كُحُولِيَّةٍ فَقَطْ. | Le restaurant sert seulement des boissons non alcoolisées.
+ar:manger-boire:asir-makhfuq | عَصِيرٌ مَخْفُوقٌ | smoothie | n | A2 | ʿaṣīr makhfūq | - | شَرِبْتُ عَصِيرًا مَخْفُوقًا بِالْمَوْزِ. | J'ai bu un smoothie à la banane.
+ar:manger-boire:hajaza-tawila | حَجَزَ طَاوِلَةً | réserver une table | expr | A2 | ḥajaza ṭāwila | - | حَجَزْنَا طَاوِلَةً فِي الْمَطْعَمِ لِلسَّاعَةِ الثَّامِنَةِ. | Nous avons réservé une table au restaurant pour huit heures.
+ar:manger-boire:tabaq-al-yawm | طَبَقُ الْيَوْمِ | plat du jour | n | A2 | ṭabaq al-yawm | - | مَا هُوَ طَبَقُ الْيَوْمِ؟ | Quel est le plat du jour ?
+ar:manger-boire:matam-bitza | مَطْعَمُ بِيتْزَا | pizzeria | n | A2 | maṭʿam bītzā | - | تَعَشَّيْنَا فِي مَطْعَمِ بِيتْزَا قَرِيبٍ مِنَ الْبَيْتِ. | Nous avons dîné dans une pizzeria près de la maison.
+ar:manger-boire:sharab-al-burtuqal | شَرَابُ الْبُرْتُقَالِ | sirop d'orange | n | A2 | sharāb al-burtuqāl | - | صَبَّتِ الْأُمُّ شَرَابَ الْبُرْتُقَالِ فِي الْأَكْوَابِ. | La mère a versé le sirop d'orange dans les verres.
+ar:manger-boire:shay-muthallaj | شَايٌ مُثَلَّجٌ | thé glacé | n | A2 | shāy muthallaj | - | يُنْعِشُنِي الشَّايُ الْمُثَلَّجُ فِي الصَّيْفِ. | Le thé glacé me rafraîchit en été.
+ar:manger-boire:qahwa-sawda | قَهْوَةٌ سَوْدَاءُ | café noir | n | A2 | qahwa sawdāʾ | - | يَشْرَبُ جَدِّي الْقَهْوَةَ السَّوْدَاءَ كُلَّ صَبَاحٍ. | Mon grand-père boit du café noir chaque matin.
+ar:manger-boire:kabutshinu | كَابُتْشِينُو | cappuccino | n | A2 | kābutshīnū | - | طَلَبَتْ سَلْمَى كَابُتْشِينُو بِدُونِ سُكَّرٍ. | Salma a commandé un cappuccino sans sucre.
+ar:manger-boire:dafaa-bi-shakl-munfasil | دَفَعَ بِشَكْلٍ مُنْفَصِلٍ | payer séparément | expr | A2 | dafaʿa bi-shakl munfaṣil | - | دَفَعَ كُلُّ صَدِيقٍ بِشَكْلٍ مُنْفَصِلٍ. | Chaque ami a payé séparément.
+ar:manger-boire:qaima-wajabat-li-al-akhdh | قَائِمَةُ وَجَبَاتٍ لِلْأَخْذِ | carte des plats à emporter | n | A2 | qāʾima wajabāt li al-akhdh | - | أَعْطَانِي الْعَامِلُ قَائِمَةَ وَجَبَاتٍ لِلْأَخْذِ. | L'employé m'a donné la carte des plats à emporter.
+ar:manger-boire:tawsil-al-wajabat | تَوْصِيلُ الْوَجَبَاتِ | livraison de repas | n | A2 | tawṣīl al-wajabāt | - | يَعْمَلُ أَخِي فِي تَوْصِيلِ الْوَجَبَاتِ إِلَى الْبُيُوتِ. | Mon frère travaille dans la livraison de repas à domicile.
+ar:manger-boire:matam-kabab | مَطْعَمُ كَبَابٍ | restaurant de kebabs | n | A2 | maṭʿam kabāb | - | يَقَعُ مَطْعَمُ الْكَبَابِ عِنْدَ زَاوِيَةِ الشَّارِعِ. | Le restaurant de kebabs est au coin de la rue.
+ar:manger-boire:rukn-as-salatat | رُكْنُ السَّلَطَاتِ | bar à salades | n | A2 | rukn as-salaṭāt | - | اِخْتَرْتُ الْخُضَارَ مِنْ رُكْنِ السَّلَطَاتِ. | J'ai choisi des légumes au bar à salades.
+ar:manger-boire:aadda-kub-shay | أَعَدَّ كُوبَ شَايٍ | faire une tasse de thé | expr | A2 | aʿadda kūb shāy | - | أَعَدَّتْ لِي أُمِّي كُوبَ شَايٍ سَاخِنٍ. | Ma mère m'a préparé une tasse de thé chaud.
+ar:manger-boire:talaba-wajba-li-al-akhdh | طَلَبَ وَجْبَةً لِلْأَخْذِ | commander à emporter | expr | A2 | ṭalaba wajba li al-akhdh | - | طَلَبْنَا وَجْبَةً لِلْأَخْذِ لِأَنَّنَا تَأَخَّرْنَا. | Nous avons commandé à emporter parce que nous étions en retard.
+ar:manger-boire:tanawala-mashruba | تَنَاوَلَ مَشْرُوبًا | prendre un verre | expr | A2 | tanāwala mashrūbā | - | تَنَاوَلْنَا مَشْرُوبًا بَارِدًا فِي الْمَقْهَى. | Nous avons pris une boisson fraîche au café.
+ar:manger-boire:hal-ikhtartum | هَلِ اخْتَرْتُمْ | vous avez choisi ? | expr | A2 | hal ikhtartum | - | هَلِ اخْتَرْتُمْ طَلَبَكُمْ؟ | Avez-vous choisi votre commande ?
+ar:manger-boire:ulba-madiniyya | عُلْبَةٌ مَعْدِنِيَّةٌ | boîte de conserve | n | A2 | ʿulba maʿdiniyya | عُلَبٌ مَعْدِنِيَّةٌ | فَتَحَ الْأَبُ عُلْبَةً مَعْدِنِيَّةً مِنَ الذُّرَةِ. | Le père a ouvert une boîte de conserve de maïs.
+ar:manger-boire:bayd-makhfuq | بَيْضٌ مَخْفُوقٌ | œufs brouillés, œufs battus | n | A2 | bayḍ makhfūq | - | أُحِبُّ الْبَيْضَ الْمَخْفُوقَ فِي الصَّبَاحِ. | J'aime les œufs brouillés le matin.
+ar:manger-boire:dhura-hulwa | ذُرَةٌ حُلْوَةٌ | maïs doux | n | A2 | dhura ḥulwa | - | أَكَلَتِ الْبِنْتُ ذُرَةً حُلْوَةً مَعَ السَّلَطَةِ. | La fille a mangé du maïs doux avec la salade.
+ar:manger-boire:fatira-maqliyya | فَطِيرَةٌ مَقْلِيَّةٌ | beignet | n | A2 | faṭīra maqliyya | فَطَائِرُ مَقْلِيَّةٌ | اِشْتَرَى الْوَلَدُ فَطِيرَةً مَقْلِيَّةً مِنَ الْمَخْبَزِ. | Le garçon a acheté un beignet à la boulangerie.
+ar:manger-boire:harisat-at-tuffah | هَرِيسَةُ التُّفَّاحِ | compote de pommes | n | A2 | harīsat at-tuffāḥ | - | يُحِبُّ الصَّغِيرُ هَرِيسَةَ التُّفَّاحِ. | Le petit aime la compote de pommes.
+ar:manger-boire:raghif-saghir | رَغِيفٌ صَغِيرٌ | petit pain | n | A2 | raghīf ṣaghīr | أَرْغِفَةٌ صَغِيرَةٌ | أَكَلْتُ رَغِيفًا صَغِيرًا مَعَ الْجُبْنِ. | J'ai mangé un petit pain avec du fromage.
+ar:manger-boire:asabi-as-samak | أَصَابِعُ السَّمَكِ | bâtonnets de poisson pané | n | A2 | aṣābiʿ as-samak | - | يُقَدِّمُ الْمَطْعَمُ أَصَابِعَ السَّمَكِ لِلْأَطْفَالِ. | Le restaurant sert des bâtonnets de poisson aux enfants.
+ar:manger-boire:qita-dajaj-muqarmasha | قِطَعُ دَجَاجٍ مُقَرْمَشَةٌ | morceaux de poulet croustillants, nuggets | n | A2 | qiṭaʿ dajāj muqarmasha | - | طَلَبَ الْوَلَدُ قِطَعَ دَجَاجٍ مُقَرْمَشَةً. | Le garçon a commandé des morceaux de poulet croustillants.
+ar:manger-boire:khubz-muhammas-bil-jubn | خُبْزٌ مُحَمَّصٌ بِالْجُبْنِ | toast au fromage | n | A2 | khubz muḥammaṣ bil-jubn | - | تَنَاوَلَتِ الْبِنْتُ خُبْزًا مُحَمَّصًا بِالْجُبْنِ. | La fille a pris un toast au fromage.
+ar:manger-boire:khubz-muqatta | خُبْزٌ مُقَطَّعٌ | pain de mie en tranches | n | A2 | khubz muqaṭṭaʿ | - | اِشْتَرَيْتُ خُبْزًا مُقَطَّعًا لِلْإِفْطَارِ. | J'ai acheté du pain en tranches pour le petit-déjeuner.
+ar:manger-boire:fatira-maliha | فَطِيرَةٌ مَالِحَةٌ | tarte salée, quiche | n | A2 | faṭīra māliḥa | فَطَائِرُ مَالِحَةٌ | صَنَعَتِ الْجَدَّةُ فَطِيرَةً مَالِحَةً بِالْجُبْنِ. | La grand-mère a fait une quiche au fromage.
+ar:manger-boire:massasat-halwa | مَصَّاصَةُ حَلْوَى | sucette | n | A2 | maṣṣāṣat ḥalwā | مَصَّاصَاتُ حَلْوَى | أَعْطَى الْبَائِعُ الطِّفْلَ مَصَّاصَةَ حَلْوَى. | Le vendeur a donné une sucette à l'enfant.
+ar:manger-boire:fasuliya-bi-salsat-at-tamatim | فَاصُولْيَا بِصَلْصَةِ الطَّمَاطِمِ | haricots blancs à la sauce tomate | n | A2 | fāṣūliyā bi-ṣalṣat aṭ-ṭamāṭim | - | تَأْكُلُ الْعَائِلَةُ فَاصُولْيَا بِصَلْصَةِ الطَّمَاطِمِ. | La famille mange des haricots blancs à la sauce tomate.
+ar:manger-boire:sharihat-lahm-mafrum | شَرِيحَةُ لَحْمٍ مَفْرُومٍ | steak haché | n | A2 | sharīḥat laḥm mafrūm | شَرَائِحُ لَحْمٍ مَفْرُومٍ | شَوَى الطَّبَّاخُ شَرِيحَةَ لَحْمٍ مَفْرُومٍ. | Le cuisinier a grillé un steak haché.
+ar:manger-boire:sukkariyyat | سُكَّرِيَّاتٌ | sucreries, bonbons | n | A2 | sukkariyyāt | - | لَا يَنْبَغِي لِلْأَطْفَالِ الْإِكْثَارُ مِنَ السُّكَّرِيَّاتِ. | Les enfants ne devraient pas abuser des sucreries.
+ar:manger-boire:samak-wa-batata-maqliyya | سَمَكٌ وَبَطَاطَا مَقْلِيَّةٌ | poisson-frites | n | A2 | samak wa-baṭāṭā maqliyya | - | يُقَدِّمُ الْمَطْعَمُ سَمَكًا وَبَطَاطَا مَقْلِيَّةً. | Le restaurant sert du poisson-frites.
+ar:manger-boire:hamburghar-bil-jubn | هَمْبُرْغَرٌ بِالْجُبْنِ | cheeseburger | n | A2 | hamburghar bil-jubn | - | طَلَبَ الشَّابُّ هَمْبُرْغَرًا بِالْجُبْنِ. | Le jeune homme a commandé un cheeseburger.
+ar:manger-boire:akala-fi-al-matam | أَكَلَ فِي الْمَطْعَمِ | manger au restaurant | expr | A2 | akala fī al-maṭʿam | - | أَكَلْنَا فِي الْمَطْعَمِ يَوْمَ الْجُمُعَةِ. | Nous avons mangé au restaurant vendredi.
+ar:frequence:kas | كَأْسٌ | verre, coupe ; coupe, trophée | n | B1 | kaʾs | كُؤُوسٌ | شَرِبْتُ كَأْسًا مِنَ الْمَاءِ. | J'ai bu un verre d'eau.
 ar:frequence:thamara | ثَمَرَةٌ | fruit | n | B1 | thamara | ثِمَارٌ · ثَمَرَاتٌ | أَكَلْتُ ثَمَرَةً حُلْوَةً. | J'ai mangé un fruit sucré.
 ar:frequence:hubub | حُبُوبٌ | graines, céréales, pilules | n | B1 | ḥubūb | - | يَزْرَعُ الْفَلَّاحُ الْحُبُوبَ فِي الْحَقْلِ. | L'agriculteur sème les céréales dans le champ.
 ar:frequence:finjan | فِنْجَانٌ | tasse | n | B1 | finjān | فَنَاجِينُ | شَرِبْتُ فِنْجَانًا مِنَ الْقَهْوَةِ. | J'ai bu une tasse de café.
@@ -236,7 +294,7 @@ ar:manger-boire:murr | مُرٌّ | amer | adj | B1 | murr | مُرَّةٌ · �
 ar:manger-boire:nadij | نَاضِجٌ | mûr, cuit | adj | B1 | nāḍij | نَاضِجَةٌ · نَاضِجُونَ | الْمَوْزُ نَاضِجٌ. | Les bananes sont mûres.
 ar:frequence:dhawq | ذَوْقٌ | goût | n | B1 | dhawq | أَذْوَاقٌ | لِكُلِّ إِنْسَانٍ ذَوْقٌ خَاصٌّ فِي الْأَلْوَانِ. | Chacun a un goût particulier pour les couleurs.
 ar:frequence:sharab | شَرَابٌ | boisson, sirop | n | B1 | sharāb | أَشْرِبَةٌ | شَرِبَ الْمَرِيضُ شَرَابًا لِلسُّعَالِ. | Le malade a bu un sirop contre la toux.
-ar:frequence:taghdhiya | تَغْذِيَةٌ | alimentation | n | B1 | taghdhiya | - | التَّغْذِيَةُ السَّلِيمَةُ تَحْمِي الْجِسْمَ مِنَ الْأَمْرَاضِ. | Une bonne alimentation protège le corps des maladies.
+ar:frequence:taghdhiya | تَغْذِيَةٌ | alimentation ; nutrition | n | B1 | taghdhiya | - | التَّغْذِيَةُ السَّلِيمَةُ تَحْمِي الْجِسْمَ مِنَ الْأَمْرَاضِ. | Une bonne alimentation protège le corps des maladies.
 ar:frequence:zayt | زَيْتٌ | huile | n | B1 | zayt | زُيُوتٌ | نَسْتَعْمِلُ زَيْتَ الزَّيْتُونِ فِي الطَّبْخِ. | Nous utilisons l'huile d'olive pour la cuisine.
 ar:manger-boire:fulful | فُلْفُلٌ | poivre, piment | n | B1 | fulful | - | الْفُلْفُلُ حَارٌّ. | Le piment est piquant.
 ar:manger-boire:mimlaha | مِمْلَحَةٌ | salière | n | B1 | mimlaḥa | مَمَالِحُ | أَعْطِنِي الْمِمْلَحَةَ مِنْ فَضْلِكَ. | Donne-moi la salière, s'il te plaît.
@@ -388,6 +446,87 @@ ar:manger-boire:nisf-nadij | نِصْفُ نَاضِجٍ | saignant, à moitié 
 ar:manger-boire:qahwa-murashshaha | قَهْوَةٌ مُرَشَّحَةٌ | café filtre | n | B1 | qahwa murashshaḥa | - | تُحَضِّرُ أُمِّي قَهْوَةً مُرَشَّحَةً فِي الصَّبَاحِ. | Ma mère prépare du café filtre le matin.
 ar:manger-boire:qaima-thabitat-as-sir | قَائِمَةٌ ثَابِتَةُ السِّعْرِ | menu à prix fixe | n | B1 | qāʾima thābitat as-siʿr | - | اِخْتَرْنَا قَائِمَةً ثَابِتَةَ السِّعْرِ فِي الْمَطْعَمِ. | Nous avons choisi un menu à prix fixe au restaurant.
 ar:manger-boire:matbakh-mahalli | مَطْبَخٌ مَحَلِّيٌّ | cuisine locale | n | B1 | maṭbakh maḥallī | - | أُحِبُّ تَجْرِبَةَ الْمَطْبَخِ الْمَحَلِّيِّ أَثْنَاءَ السَّفَرِ. | J'aime goûter la cuisine locale en voyage.
+ar:manger-boire:tuffaha-mukarmala | تُفَّاحَةٌ مُكَرْمَلَةٌ | pomme d'amour, pomme caramélisée | n | B1 | tuffāḥa mukarmala | تُفَّاحَاتٌ مُكَرْمَلَةٌ | أَكَلَتِ الْبِنْتُ تُفَّاحَةً مُكَرْمَلَةً فِي الْمَعْرِضِ. | La fille a mangé une pomme d'amour à la foire.
+ar:manger-boire:qattaa-ila-qita | قَطَّعَ إِلَى قِطَعٍ | couper en morceaux | expr | B1 | qaṭṭaʿa ilā qiṭaʿ | - | قَطَّعَ الطَّبَّاخُ اللَّحْمَ إِلَى قِطَعٍ صَغِيرَةٍ. | Le cuisinier a coupé la viande en petits morceaux.
+ar:manger-boire:mayuniz | مَايُونِيزٌ | mayonnaise | n | B1 | māyūnīz | - | أُحِبُّ السَّلَطَةَ مَعَ قَلِيلٍ مِنَ الْمَايُونِيزِ. | J'aime la salade avec un peu de mayonnaise.
+ar:manger-boire:futur-mutaakhkhir | فُطُورٌ مُتَأَخِّرٌ | brunch | n | B1 | fuṭūr mutaʾakhkhir | - | نَتَنَاوَلُ فُطُورًا مُتَأَخِّرًا يَوْمَ الْجُمُعَةِ. | Nous prenons un brunch le vendredi.
+ar:manger-boire:kuktil | كُوكْتِيلٌ | cocktail | n | B1 | kūktīl | كُوكْتِيلَاتٌ | شَرِبْتُ كُوكْتِيلَ فَوَاكِهَ مُنْعِشًا. | J'ai bu un cocktail de fruits rafraîchissant.
+ar:manger-boire:isbirissu | إِسْبِرِيسُّو | expresso | n | B1 | isbirīssū | - | يَطْلُبُ أَبِي إِسْبِرِيسُّو بَعْدَ الْغَدَاءِ. | Mon père commande un expresso après le déjeuner.
+ar:manger-boire:karimi | كَرِيمِيٌّ | crémeux, onctueux | adj | B1 | karīmī | كَرِيمِيَّةٌ | هٰذَا الْحَسَاءُ كَرِيمِيٌّ وَلَذِيذٌ. | Cette soupe est onctueuse et délicieuse.
+ar:manger-boire:nabati-khalis | نَبَاتِيٌّ خَالِصٌ | végétalien | adj | B1 | nabātī khāliṣ | نَبَاتِيَّةٌ خَالِصَةٌ | لَا يَأْكُلُ الْعَامِلُ اللَّحْمَ وَلَا الْأَلْبَانَ لِأَنَّهُ نَبَاتِيٌّ خَالِصٌ. | L'ouvrier ne mange ni viande ni produits laitiers parce qu'il est végétalien.
+ar:manger-boire:shawa-fi-al-furn | شَوَى فِي الْفُرْنِ | rôtir | expr | B1 | shawā fī al-furn | - | شَوَتِ الْأُمُّ الدَّجَاجَةَ فِي الْفُرْنِ. | La mère a rôti le poulet au four.
+ar:manger-boire:babrika | بَابْرِيكَا | paprika | n | B1 | bābrīkā | - | أَضَافَ الطَّبَّاخُ مِلْعَقَةً مِنَ الْبَابْرِيكَا. | Le cuisinier a ajouté une cuillère de paprika.
+ar:manger-boire:harisa | هَرِيسَةٌ | harissa (pâte de piment) | n | B1 | harīsa | - | تُضِيفُ جَدَّتِي الْهَرِيسَةَ إِلَى الْكُسْكُسِ. | Ma grand-mère ajoute de la harissa au couscous.
+ar:manger-boire:tajin | طَاجِنٌ | tajine | n | B1 | ṭājin | طَوَاجِنُ | طَبَخَتِ الْأُمُّ الطَّاجِنَ بِالدَّجَاجِ وَالزَّيْتُونِ. | La mère a cuisiné un tajine au poulet et aux olives.
+ar:manger-boire:azala-at-tajmid | أَزَالَ التَّجْمِيدَ | décongeler | expr | B1 | azāla at-tajmīd | - | أَزَالَتِ الْأُمُّ التَّجْمِيدَ عَنِ اللَّحْمِ قَبْلَ الطَّبْخِ. | La mère a décongelé la viande avant de la cuisiner.
+ar:manger-boire:taam-ghayr-sihhi | طَعَامٌ غَيْرُ صِحِّيٍّ | malbouffe | n | B1 | ṭaʿām ghayr ṣiḥḥī | - | يُسَبِّبُ الطَّعَامُ غَيْرُ الصِّحِّيِّ السِّمْنَةَ. | La malbouffe provoque l'obésité.
+ar:manger-boire:sahn-finjan | صَحْنُ فِنْجَانٍ | soucoupe | n | B1 | ṣaḥn finjān | صُحُونُ فَنَاجِينَ | وَضَعَتِ الْمُضِيفَةُ الْفِنْجَانَ عَلَى صَحْنِ الْفِنْجَانِ. | L'hôtesse a posé la tasse sur la soucoupe.
+ar:manger-boire:miqlah-siniyya | مِقْلَاةٌ صِينِيَّةٌ | wok | n | B1 | miqlāh ṣīniyya | - | طَبَخَ الطَّبَّاخُ الْخُضَارَ فِي مِقْلَاةٍ صِينِيَّةٍ. | Le cuisinier a fait cuire les légumes dans un wok.
+ar:manger-boire:kuhuli | كُحُولِيٌّ | alcoolisé | adj | B1 | kuḥūlī | كُحُولِيَّةٌ · كُحُولِيُّونَ | الْمَشْرُوبَاتُ الْكُحُولِيَّةُ مُحَرَّمَةٌ فِي دِينِنَا. | Les boissons alcoolisées sont interdites dans notre religion.
+ar:manger-boire:sakran | سَكْرَانُ | ivre, soûl | adj | B1 | sakrān | سَكْرَى · سَكَارَى | قَالَ الشُّرْطِيُّ إِنَّ السَّائِقَ كَانَ سَكْرَانَ. | Le policier a dit que le conducteur était ivre.
+ar:manger-boire:murattibat | مُرَطِّبَاتٌ | rafraîchissements | n | B1 | muraṭṭibāt | - | قُدِّمَتِ الْمُرَطِّبَاتُ لِلضُّيُوفِ فِي الْحَفْلَةِ. | On a servi des rafraîchissements aux invités pendant la fête.
+ar:manger-boire:mil-milaqa | مِلْءُ مِلْعَقَةٍ | cuillerée | n | B1 | milʾ milʿaqa | - | أَضَفْتُ مِلْءَ مِلْعَقَةٍ مِنَ الْعَسَلِ إِلَى الشَّايِ. | J'ai ajouté une cuillerée de miel au thé.
+ar:manger-boire:qahwa-manzua-al-kafiyin | قَهْوَةٌ مَنْزُوعَةُ الْكَافِيِينِ | déca, café décaféiné | n | B1 | qahwa manzūʿa al-kāfiyīn | - | يَشْرَبُ جَدِّي قَهْوَةً مَنْزُوعَةَ الْكَافِيِينِ فِي الْمَسَاءِ. | Mon grand-père boit du déca le soir.
+ar:manger-boire:taqasama-al-hisab | تَقَاسَمَ الْحِسَابَ | partager l'addition | expr | B1 | taqāsama al-ḥisāb | - | تَقَاسَمَ الْأَصْدِقَاءُ الْحِسَابَ بَعْدَ الْعَشَاءِ. | Les amis ont partagé l'addition après le dîner.
+ar:manger-boire:malumat-an-al-hasasiyya-al-ghidhaiyya | مَعْلُومَاتٌ عَنِ الْحَسَاسِيَّةِ الْغِذَائِيَّةِ | informations sur les allergies alimentaires | n | B1 | maʿlūmāt ʿan al-ḥasāsiyya al-ghidhāʾiyya | - | تُوجَدُ مَعْلُومَاتٌ عَنِ الْحَسَاسِيَّةِ الْغِذَائِيَّةِ عَلَى الْعُلْبَةِ. | Les informations sur les allergies alimentaires figurent sur la boîte.
+ar:manger-boire:silsila-mataim-al-wajabat-as-saria | سِلْسِلَةُ مَطَاعِمِ الْوَجَبَاتِ السَّرِيعَةِ | chaîne de restauration rapide | n | B1 | silsila maṭāʿim al-wajabāt as-sarīʿa | - | فَتَحَتْ سِلْسِلَةُ مَطَاعِمِ الْوَجَبَاتِ السَّرِيعَةِ فَرْعًا جَدِيدًا. | La chaîne de restauration rapide a ouvert une nouvelle succursale.
+ar:manger-boire:mahall-samak-wa-batatis-maqliyya | مَحَلُّ سَمَكٍ وَبَطَاطِسَ مَقْلِيَّةٍ | friterie (poisson-frites) | n | B1 | maḥall samak wa baṭāṭis maqliyya | - | يَبِيعُ مَحَلُّ السَّمَكِ وَالْبَطَاطِسِ الْمَقْلِيَّةِ وَجَبَاتٍ رَخِيصَةً. | La friterie vend des repas bon marché.
+ar:manger-boire:sala-shay | صَالَةُ شَايٍ | salon de thé | n | B1 | ṣāla shāy | صَالَاتُ شَايٍ | جَلَسَتِ الْعَجُوزَانِ فِي صَالَةِ الشَّايِ. | Les deux vieilles dames se sont assises au salon de thé.
+ar:manger-boire:wadaa-ibriq-al-ma-ala-an-nar | وَضَعَ إِبْرِيقَ الْمَاءِ عَلَى النَّارِ | mettre l'eau à chauffer | expr | B1 | waḍaʿa ibrīq al-māʾ ʿalā an-nār | - | وَضَعَتْ أُمِّي إِبْرِيقَ الْمَاءِ عَلَى النَّارِ لِلشَّايِ. | Ma mère a mis l'eau à chauffer pour le thé.
+ar:manger-boire:irtashafa-rashfa | اِرْتَشَفَ رَشْفَةً | boire une gorgée | expr | B1 | irtashafa rashfa | - | اِرْتَشَفَ الْأَبُ رَشْفَةً مِنَ الْقَهْوَةِ. | Le père a bu une gorgée de café.
+ar:manger-boire:tazij-al-asr | طَازِجُ الْعَصْرِ | fraîchement pressé | adj | B1 | ṭāzij al-ʿaṣr | - | أُفَضِّلُ عَصِيرَ الْبُرْتُقَالِ طَازِجَ الْعَصْرِ. | Je préfère le jus d'orange fraîchement pressé.
+ar:manger-boire:hissa-taam | حِصَّةُ طَعَامٍ | portion | n | B1 | ḥiṣṣa ṭaʿām | - | طَلَبْتُ حِصَّةَ طَعَامٍ صَغِيرَةً. | J'ai commandé une petite portion.
+ar:manger-boire:jahiz-as-sun | جَاهِزُ الصُّنْعِ | tout prêt | adj | B1 | jāhiz aṣ-ṣunʿ | - | تَشْتَرِي أُمِّي الْحَسَاءَ جَاهِزَ الصُّنْعِ أَحْيَانًا. | Ma mère achète parfois de la soupe toute prête.
+ar:manger-boire:tajin-al-furn | طَاجِنُ الْفُرْنِ | cocotte, plat à four | n | B1 | ṭājin al-furn | - | أَخْرَجَتِ الْأُمُّ طَاجِنَ الْفُرْنِ مِنَ الْمَطْبَخِ. | La mère a sorti le plat à four de la cuisine.
+ar:manger-boire:rashsha-2 | رَشَّةٌ | pincée, pointe saupoudrée | n | B1 | rashsha | رَشَّاتٌ | أَضَفْتُ رَشَّةً مِنَ الْمِلْحِ إِلَى الْحِسَاءِ. | J'ai ajouté une pincée de sel à la soupe.
+ar:manger-boire:tabaq-furn | طَبَقُ فُرْنٍ | plat à four | n | B1 | ṭabaq furn | أَطْبَاقُ فُرْنٍ | وَضَعَتِ الْأُمُّ الدَّجَاجَ فِي طَبَقِ الْفُرْنِ. | La mère a mis le poulet dans le plat à four.
+ar:manger-boire:taha-bil-bukhar | طَهَا بِالْبُخَارِ | cuire à la vapeur | expr | B1 | ṭahā bil-bukhār | - | طَهَتِ الْأُمُّ الْخُضْرَوَاتِ بِالْبُخَارِ. | La mère a cuit les légumes à la vapeur.
+ar:manger-boire:tut-al-ullayq | تُوتُ الْعُلَّيْقِ | framboise | n | B1 | tūt al-ʿullayq | - | أَضَافَتْ تُوتَ الْعُلَّيْقِ إِلَى الْحَلْوَى. | Elle a ajouté des framboises au dessert.
+ar:manger-boire:samak-al-qudd | سَمَكُ الْقُدِّ | cabillaud, morue | n | B1 | samak al-qudd | - | طَبَخَتِ الْجَدَّةُ سَمَكَ الْقُدِّ مَعَ الْأَرُزِّ. | La grand-mère a cuisiné du cabillaud avec du riz.
+ar:manger-boire:salmun-muraqqat | سَلْمُونٌ مُرَقَّطٌ | truite | n | B1 | salmūn muraqqaṭ | - | صَادَ الْأَبُ سَلْمُونًا مُرَقَّطًا فِي النَّهْرِ. | Le père a pêché une truite dans la rivière.
+ar:manger-boire:khubz-musattah | خُبْزٌ مُسَطَّحٌ | galette de pain | n | B1 | khubz musaṭṭaḥ | - | نَأْكُلُ الْخُبْزَ الْمُسَطَّحَ مَعَ الْحُمُّصِ. | Nous mangeons la galette de pain avec du houmous.
+ar:manger-boire:lahm-khinzir-muqaddad | لَحْمُ خِنْزِيرٍ مُقَدَّدٌ | lard fumé, bacon | n | B1 | laḥm khinzīr muqaddad | - | لَا يَأْكُلُ الْمُسْلِمُ لَحْمَ خِنْزِيرٍ مُقَدَّدًا. | Le musulman ne mange pas de lard.
+ar:manger-boire:samn-nabati | سَمْنٌ نَبَاتِيٌّ | margarine | n | B1 | samn nabātī | - | تَسْتَعْمِلُ أُمِّي السَّمْنَ النَّبَاتِيَّ فِي الْحَلْوَى. | Ma mère utilise de la margarine dans les gâteaux.
+ar:manger-boire:mulawwin-ghidhai | مُلَوِّنٌ غِذَائِيٌّ | colorant alimentaire | n | B1 | mulawwin ghidhāʾī | مُلَوِّنَاتٌ غِذَائِيَّةٌ | أَضَافَ الْحَلْوَانِيُّ مُلَوِّنًا غِذَائِيًّا أَحْمَرَ. | Le pâtissier a ajouté un colorant alimentaire rouge.
+ar:manger-boire:ashab-mushakkala | أَعْشَابٌ مُشَكَّلَةٌ | mélange d'herbes aromatiques (type herbes de Provence) | n | B1 | aʿshāb mushakkala | - | رَشَّتِ الطَّبَّاخَةُ أَعْشَابًا مُشَكَّلَةً عَلَى الدَّجَاجِ. | La cuisinière a saupoudré le poulet d'un mélange d'herbes.
+ar:manger-boire:tamatim-mafruma | طَمَاطِمُ مَفْرُومَةٌ | tomates concassées | n | B1 | ṭamāṭim mafrūma | - | تَحْتَاجُ الْوَصْفَةُ إِلَى طَمَاطِمَ مَفْرُومَةٍ. | La recette demande des tomates concassées.
+ar:manger-boire:salsat-at-tartar | صَلْصَةُ التَّارْتَارِ | sauce tartare | n | B1 | ṣalṣat at-tārtār | - | قُدِّمَ السَّمَكُ مَعَ صَلْصَةِ التَّارْتَارِ. | Le poisson a été servi avec de la sauce tartare.
+ar:manger-boire:salsat-an-nana | صَلْصَةُ النَّعْنَاعِ | sauce à la menthe | n | B1 | ṣalṣat an-naʿnāʿ | - | تُقَدَّمُ صَلْصَةُ النَّعْنَاعِ مَعَ لَحْمِ الْحَمَلِ. | La sauce à la menthe est servie avec l'agneau.
+ar:manger-boire:kakat-aruzz | كَعْكَةُ أَرُزٍّ | galette de riz | n | B1 | kaʿkat aruzz | - | أَكَلَتْ أُخْتِي كَعْكَةَ أَرُزٍّ خَفِيفَةً. | Ma sœur a mangé une galette de riz légère.
+ar:manger-boire:idan-al-khubz | عِيدَانُ الْخُبْزِ | gressins | n | B1 | ʿīdān al-khubz | - | وُضِعَتْ عِيدَانُ الْخُبْزِ عَلَى الْمَائِدَةِ. | Les gressins ont été posés sur la table.
+ar:manger-boire:qitat-khubz-muhammasa | قِطْعَةُ خُبْزٍ مُحَمَّصَةٌ | croûton | n | B1 | qiṭʿat khubz muḥammaṣa | - | وَضَعْنَا قِطْعَةَ خُبْزٍ مُحَمَّصَةً فِي الْحِسَاءِ. | Nous avons mis un croûton dans la soupe.
+ar:manger-boire:kaka-malfufa | كَعْكَةٌ مَلْفُوفَةٌ | gâteau roulé | n | B1 | kaʿka malfūfa | - | قَطَعَتِ الْأُمُّ الْكَعْكَةَ الْمَلْفُوفَةَ. | La mère a coupé le gâteau roulé.
+ar:manger-boire:hashwat-shatira | حَشْوَةُ شَطِيرَةٍ | garniture de sandwich | n | B1 | ḥashwat shaṭīra | حَشَوَاتُ شَطَائِرَ | حَشْوَةُ الشَّطِيرَةِ مِنَ الدَّجَاجِ وَالْخَسِّ. | La garniture du sandwich est faite de poulet et de laitue.
+ar:manger-boire:taam-yukal-bil-asabi | طَعَامٌ يُؤْكَلُ بِالْأَصَابِعِ | amuse-bouches, bouchées à manger avec les doigts | n | B1 | ṭaʿām yuʾkal bil-aṣābiʿ | - | قَدَّمَتِ الْحَفْلَةُ طَعَامًا يُؤْكَلُ بِالْأَصَابِعِ. | La fête a servi des bouchées à manger avec les doigts.
+ar:manger-boire:aghdhiya-sihhiyya | أَغْذِيَةٌ صِحِّيَّةٌ | aliments sains, produits diététiques | n | B1 | aghdhiya ṣiḥḥiyya | - | تَبِيعُ الْمَتَاجِرُ أَغْذِيَةً صِحِّيَّةً كَثِيرَةً. | Les magasins vendent beaucoup d'aliments sains.
+ar:manger-boire:bayd-min-dajaj-taliq | بَيْضٌ مِنْ دَجَاجٍ طَلِيقٍ | œufs de poules élevées en plein air | n | B1 | bayḍ min dajāj ṭalīq | - | يَشْتَرِي الْجَارُ بَيْضًا مِنْ دَجَاجٍ طَلِيقٍ. | Le voisin achète des œufs de poules élevées en plein air.
+ar:manger-boire:lahm-baqar-mafrum | لَحْمُ بَقَرٍ مَفْرُومٌ | bœuf haché | n | B1 | laḥm baqar mafrūm | - | اِشْتَرَى الطَّبَّاخُ لَحْمَ بَقَرٍ مَفْرُومًا. | Le cuisinier a acheté du bœuf haché.
+ar:manger-boire:fakhidh-hamal | فَخِذُ حَمَلٍ | gigot d'agneau | n | B1 | fakhidh ḥamal | أَفْخَاذُ حَمَلٍ | شَوَى الْجَزَّارُ فَخِذَ حَمَلٍ لِلضُّيُوفِ. | Le boucher a rôti un gigot d'agneau pour les invités.
+ar:manger-boire:kuftat-samak | كُفْتَةُ سَمَكٍ | croquette de poisson | n | B1 | kuftat samak | - | قَلَتِ الْأُمُّ كُفْتَةَ سَمَكٍ لِلْغَدَاءِ. | La mère a fait frire des croquettes de poisson pour le déjeuner.
+ar:manger-boire:jubn-qarish | جُبْنٌ قَرِيشٌ | fromage blanc granuleux | n | B1 | jubn qarīsh | - | أَضَفْتُ جُبْنًا قَرِيشًا إِلَى السَّلَطَةِ. | J'ai ajouté du fromage blanc à la salade.
+ar:manger-boire:kusa | كُوسَا | courgette | n | B1 | kūsā | - | طَبَخَتِ الْأُمُّ الْكُوسَا مَعَ الْأَرُزِّ. | La mère a cuisiné les courgettes avec du riz.
+ar:manger-boire:isqumri | إِسْقُمْرِيٌّ | maquereau | n | B1 | isqumrī | - | يُحِبُّ جَدِّي الْإِسْقُمْرِيَّ الْمَشْوِيَّ. | Mon grand-père aime le maquereau grillé.
+ar:manger-boire:khurshuf | خُرْشُوفٌ | artichaut | n | B1 | khurshūf | - | أَكَلْنَا الْخُرْشُوفَ مَسْلُوقًا مَعَ اللَّيْمُونِ. | Nous avons mangé l'artichaut bouilli avec du citron.
+ar:manger-boire:hilyawn | هِلْيَوْنٌ | asperge | n | B1 | hilyawn | - | يُقَدَّمُ الْهِلْيَوْنُ مَعَ الزُّبْدَةِ. | Les asperges sont servies avec du beurre.
+ar:manger-boire:salsat-ar-rayhan | صَلْصَةُ الرَّيْحَانِ | pesto, sauce au basilic | n | B1 | ṣalṣat ar-rayḥān | - | أَضَافَتِ الطَّبَّاخَةُ صَلْصَةَ الرَّيْحَانِ إِلَى الْمَعْكَرُونَةِ. | La cuisinière a ajouté du pesto aux pâtes.
+ar:manger-boire:salsat-al-afukadu | صَلْصَةُ الْأَفُوكَادُو | guacamole, sauce à l'avocat | n | B1 | ṣalṣat al-afūkādū | - | أَكَلْنَا الْخُبْزَ مَعَ صَلْصَةِ الْأَفُوكَادُو. | Nous avons mangé du pain avec du guacamole.
+ar:manger-boire:halwa-sulba | حَلْوَى صُلْبَةٌ | bonbons durs, berlingots | n | B1 | ḥalwā ṣulba | - | اِمْتَصَّ الطِّفْلُ حَلْوَى صُلْبَةً. | L'enfant a sucé un bonbon dur.
+ar:manger-boire:qishda-hamida | قِشْدَةٌ حَامِضَةٌ | crème aigre | n | B1 | qishda ḥāmiḍa | - | أُحِبُّ الْبَطَاطَا مَعَ قِشْدَةٍ حَامِضَةٍ. | J'aime les pommes de terre avec de la crème aigre.
+ar:manger-boire:qishda-dasima | قِشْدَةٌ دَسِمَةٌ | crème épaisse, crème entière | n | B1 | qishda dasima | - | وَضَعَتْ أُمِّي قِشْدَةً دَسِمَةً عَلَى الْحَلْوَى. | Ma mère a mis de la crème épaisse sur le dessert.
+ar:manger-boire:qishda-saila | قِشْدَةٌ سَائِلَةٌ | crème liquide | n | B1 | qishda sāʾila | - | أَضَافَ الطَّبَّاخُ قِشْدَةً سَائِلَةً إِلَى الْحِسَاءِ. | Le cuisinier a ajouté de la crème liquide à la soupe.
+ar:manger-boire:shatira-muhammasa | شَطِيرَةٌ مُحَمَّصَةٌ | sandwich grillé, toast garni | n | B1 | shaṭīra muḥammaṣa | شَطَائِرُ مُحَمَّصَةٌ | أَكَلْتُ شَطِيرَةً مُحَمَّصَةً بِالْجُبْنِ. | J'ai mangé un sandwich grillé au fromage.
+ar:manger-boire:laban-raib-muthallaj | لَبَنٌ رَائِبٌ مُثَلَّجٌ | yaourt glacé | n | B1 | laban rāʾib muthallaj | - | طَلَبْتُ لَبَنًا رَائِبًا مُثَلَّجًا بِالْفَرَاوِلَةِ. | J'ai commandé un yaourt glacé à la fraise.
+ar:manger-boire:sharaih-batata-makhbuza | شَرَائِحُ بَطَاطَا مَخْبُوزَةٌ | frites au four | n | B1 | sharāʾiḥ baṭāṭā makhbūza | - | تُفَضِّلُ أُخْتِي شَرَائِحَ الْبَطَاطَا الْمَخْبُوزَةَ. | Ma sœur préfère les frites au four.
+ar:manger-boire:sharihat-samak-al-qudd | شَرِيحَةُ سَمَكِ الْقُدِّ | filet de cabillaud | n | B1 | sharīḥat samak al-qudd | شَرَائِحُ سَمَكِ الْقُدِّ | اِشْتَرَيْتُ شَرِيحَةَ سَمَكِ الْقُدِّ مِنَ السُّوقِ. | J'ai acheté un filet de cabillaud au marché.
+ar:manger-boire:sharihat-tuna | شَرِيحَةُ تُونَةٍ | pavé de thon | n | B1 | sharīḥat tūna | شَرَائِحُ تُونَةٍ | شَوَى الطَّبَّاخُ شَرِيحَةَ تُونَةٍ عَلَى الْفَحْمِ. | Le cuisinier a grillé un pavé de thon sur le charbon.
+ar:manger-boire:khidmat-as-sayyarat | خِدْمَةُ السَّيَّارَاتِ | service au volant (restaurant) | n | B1 | khidmat as-sayyārāt | - | طَلَبْنَا الْغَدَاءَ مِنْ نَافِذَةِ خِدْمَةِ السَّيَّارَاتِ. | Nous avons commandé le déjeuner au guichet du service au volant.
+ar:manger-boire:anshuja | أَنْشُوجَةٌ | anchois | n | B1 | anshūja | أَنْشُوجَاتٌ | وَضَعَ الطَّبَّاخُ أَنْشُوجَةً عَلَى الْبِيتْزَا. | Le cuisinier a mis un anchois sur la pizza.
+ar:manger-boire:samak-as-sayf | سَمَكُ السَّيْفِ | espadon | n | B1 | samak as-sayf | - | سَمَكُ السَّيْفِ يَعِيشُ فِي الْبِحَارِ الدَّافِئَةِ. | L'espadon vit dans les mers chaudes.
+ar:manger-boire:kishmish-ahmar | كِشْمِشٌ أَحْمَرُ | groseille | n | B1 | kishmish aḥmar | - | زَيَّنَتِ الْمَرْأَةُ الْحَلْوَى بِالْكِشْمِشِ الْأَحْمَرِ. | La femme a décoré le dessert avec des groseilles.
+ar:manger-boire:bayda-masluqa-bi-la-qishr | بَيْضَةٌ مَسْلُوقَةٌ بِلَا قِشْرٍ | œuf poché | n | B1 | bayḍa maslūqa bi-lā qishr | بَيْضَاتٌ مَسْلُوقَةٌ بِلَا قِشْرٍ | أَكَلْتُ بَيْضَةً مَسْلُوقَةً بِلَا قِشْرٍ عَلَى الْخُبْزِ. | J'ai mangé un œuf poché sur du pain.
+ar:manger-boire:ruqaiq-at-turtila | رُقَائِقُ التُّورْتِيلَا | nachos, chips de tortilla | n | B1 | ruqāʾiq at-tūrtīlā | - | أَكَلْنَا رُقَائِقَ التُّورْتِيلَا مَعَ الصَّلْصَةِ. | Nous avons mangé des nachos avec de la sauce.
+ar:manger-boire:takhatta-wajba-al-futur | تَخَطَّى وَجْبَةَ الْفُطُورِ | sauter le petit-déjeuner | expr | B1 | takhaṭṭā wajba al-fuṭūr | - | تَخَطَّى الطَّالِبُ وَجْبَةَ الْفُطُورِ وَشَعَرَ بِالْجُوعِ. | L'étudiant a sauté le petit-déjeuner et a eu faim.
+ar:manger-boire:fihi-tam | فِيهِ طَعْمُ | avoir un goût de | expr | B1 | fīhi ṭaʿm | - | فِي هٰذَا الشَّايِ طَعْمُ النَّعْنَاعِ. | Ce thé a un goût de menthe.
 ar:frequence:jaa | جَاعَ | avoir faim | v | B2 | jāʿa | يَجُوعُ · جُوعٌ | جَاعَ الْوَلَدُ فَأَكَلَ خُبْزًا. | L'enfant a eu faim et a mangé du pain.
 ar:frequence:ibriq | إِبْرِيقٌ | théière, carafe, pichet | n | B2 | ibrīq | أَبَارِيقُ | صَبَّتْ أُمِّي الشَّايَ مِنَ الْإِبْرِيقِ. | Ma mère a versé le thé de la théière.
 ar:frequence:shabia | شَبِعَ | être rassasié | v | B2 | shabiʿa | يَشْبَعُ · شِبَعٌ | شَبِعَ الْوَلَدُ بَعْدَ الْعَشَاءِ. | Le garçon était rassasié après le dîner.
@@ -486,8 +625,67 @@ ar:manger-boire:taha-ala-nar-hadia | طَهَا عَلَى نَارٍ هَادِ
 ar:manger-boire:zayt-an-nakhil | زَيْتُ النَّخِيلِ | huile de palme | n | B2 | zayt an-nakhīl | - | يَدْخُلُ زَيْتُ النَّخِيلِ فِي صِنَاعَةِ كَثِيرٍ مِنَ الْأَطْعِمَةِ. | L'huile de palme entre dans la fabrication de beaucoup d'aliments.
 ar:manger-boire:tahana | طَحَنَ | moudre, broyer | v | B2 | ṭaḥana | يَطْحَنُ · طَحْنٌ | طَحَنَ الْفَلَّاحُ الْقَمْحَ. | Le paysan a moulu le blé.
 ar:manger-boire:mufrit-an-nudj | مُفْرِطُ النُّضْجِ | trop mûr, blet | adj | B2 | mufriṭ an-nuḍj | - | اِشْتَرَيْتُ مَوْزًا مُفْرِطَ النُّضْجِ. | J'ai acheté des bananes trop mûres.
+ar:manger-boire:ghani-bi-n-nakha | غَنِيٌّ بِالنَّكْهَةِ | riche en saveur, très savoureux | adj | B2 | ghanī bi-n-nakha | غَنِيَّةٌ بِالنَّكْهَةِ | هٰذَا الطَّبَقُ غَنِيٌّ بِالنَّكْهَةِ وَالتَّوَابِلِ. | Ce plat est très savoureux, plein d'épices.
+ar:manger-boire:muqabbilat-isbaniyya | مُقَبِّلَاتٌ إِسْبَانِيَّةٌ | tapas | n | B2 | muqabbilāt isbāniyya | - | تَذَوَّقْنَا مُقَبِّلَاتٍ إِسْبَانِيَّةً فِي الْمَطْعَمِ. | Nous avons goûté des tapas au restaurant.
+ar:manger-boire:mata-jua | مَاتَ جُوعًا | mourir de faim | expr | B2 | māta jūʿā | - | مَاتَ الرَّجُلُ جُوعًا فِي الصَّحْرَاءِ. | L'homme est mort de faim dans le désert.
+ar:manger-boire:muhibb-al-halwa | مُحِبُّ الْحَلْوَى | gourmand, qui aime les sucreries | expr | B2 | muḥibb al-ḥalwā | - | أَخِي مُحِبُّ الْحَلْوَى مُنْذُ الطُّفُولَةِ. | Mon frère aime les sucreries depuis l'enfance.
+ar:manger-boire:afrata-fi-al-akl | أَفْرَطَ فِي الْأَكْلِ | trop manger | expr | B2 | afraṭa fī al-akl | - | أَفْرَطَ الضُّيُوفُ فِي الْأَكْلِ فِي الْوَلِيمَةِ. | Les invités ont trop mangé au banquet.
+ar:manger-boire:zaid-an-nudj | زَائِدُ النُّضْجِ | trop cuit | adj | B2 | zāʾid an-nuḍj | - | كَانَ اللَّحْمُ زَائِدَ النُّضْجِ وَجَافًّا. | La viande était trop cuite et sèche.
+ar:manger-boire:qallaba-fi-al-miqlah | قَلَّبَ فِي الْمِقْلَاةِ | faire sauter à la poêle | expr | B2 | qallaba fī al-miqlāh | - | قَلَّبَ الطَّبَّاخُ الْخُضَارَ فِي الْمِقْلَاةِ بِسُرْعَةٍ. | Le cuisinier a fait sauter les légumes à la poêle rapidement.
+ar:manger-boire:asir-al-madgh | عَسِرُ الْمَضْغِ | difficile à mâcher, caoutchouteux | adj | B2 | ʿasir al-maḍgh | - | كَانَتِ الْقِطْعَةُ عَسِرَةَ الْمَضْغِ. | Le morceau était caoutchouteux.
+ar:manger-boire:misfah | مِصْفَاةٌ | passoire | n | B2 | miṣfāh | مَصَافٍ | صَفَّتِ الْأُمُّ الْمَكَرُونَةَ فِي الْمِصْفَاةِ. | La mère a égoutté les pâtes dans la passoire.
+ar:manger-boire:wajba-tasharukiyya | وَجْبَةٌ تَشَارُكِيَّةٌ | repas partagé | n | B2 | wajba tashārukiyya | وَجَبَاتٌ تَشَارُكِيَّةٌ | أَحْضَرَ كُلُّ جَارٍ طَبَقًا إِلَى الْوَجْبَةِ التَّشَارُكِيَّةِ. | Chaque voisin a apporté un plat au repas partagé.
+ar:manger-boire:jai-qalila | جَائِعٌ قَلِيلًا | qui a un petit creux | adj | B2 | jāʾiʿ qalīlā | - | أَنَا جَائِعٌ قَلِيلًا فَأَعْطِنِي تُفَّاحَةً. | J'ai un petit creux, donne-moi une pomme.
+ar:manger-boire:akala-bi-sharaha | أَكَلَ بِشَرَاهَةٍ | manger avec avidité, manger comme quatre | expr | B2 | akala bi-sharāha | - | أَكَلَ الْوَلَدُ بِشَرَاهَةٍ بَعْدَ الرِّيَاضَةِ. | Le garçon a mangé comme quatre après le sport.
+ar:manger-boire:akala-qalila | أَكَلَ قَلِيلًا | manger comme un moineau | expr | B2 | akala qalīlā | - | تَأْكُلُ جَدَّتِي قَلِيلًا مُنْذُ مَرِضَتْ. | Ma grand-mère mange très peu depuis qu'elle est malade.
+ar:manger-boire:kafiyin | كَافِيِينٌ | caféine | n | B2 | kāfiyīn | - | تَحْتَوِي الْقَهْوَةُ عَلَى كَافِيِينٍ كَثِيرٍ. | Le café contient beaucoup de caféine.
+ar:manger-boire:nabidh-at-tuffah | نَبِيذُ التُّفَّاحِ | cidre | n | B2 | nabīdh at-tuffāḥ | - | يُصْنَعُ نَبِيذُ التُّفَّاحِ فِي شَمَالِ فَرَنْسَا. | Le cidre se fabrique dans le nord de la France.
+ar:manger-boire:qahwa-bi-l-halib | قَهْوَةٌ بِالْحَلِيبِ | café au lait | n | B2 | qahwa bi-l-ḥalīb | - | طَلَبْتُ قَهْوَةً بِالْحَلِيبِ وَقِطْعَةَ كَعْكٍ. | J'ai commandé un café au lait et une part de gâteau.
+ar:manger-boire:matam-shabi | مَطْعَمٌ شَعْبِيٌّ | bistrot | n | B2 | maṭʿam shaʿbī | مَطَاعِمُ شَعْبِيَّةٌ | يَجْتَمِعُ الْعُمَّالُ فِي الْمَطْعَمِ الشَّعْبِيِّ لِلْغَدَاءِ. | Les ouvriers se retrouvent au bistrot pour déjeuner.
+ar:manger-boire:kis-baqaya-at-taam | كِيسُ بَقَايَا الطَّعَامِ | sac pour emporter les restes | n | B2 | kīs baqāyā aṭ-ṭaʿām | - | طَلَبْتُ كِيسَ بَقَايَا الطَّعَامِ لِآخُذَ الْبَاقِيَ. | J'ai demandé un sac pour emporter les restes.
+ar:manger-boire:matam-wa-maqha | مَطْعَمٌ وَمَقْهًى | brasserie | n | B2 | maṭʿam wa maqhā | - | اِلْتَقَيْنَا فِي مَطْعَمٍ وَمَقْهًى عِنْدَ الْمَحَطَّةِ. | Nous nous sommes retrouvés dans une brasserie près de la gare.
+ar:manger-boire:maduba | مَأْدُبَةٌ | festin, banquet | n | B2 | maʾduba | مَآدِبُ | أَقَامَ السُّلْطَانُ مَأْدُبَةً لِلضُّيُوفِ. | Le sultan a donné un festin pour les invités.
+ar:manger-boire:kinwa | كِينْوَا | quinoa | n | B2 | kīnwā | - | تَحْتَوِي الْكِينْوَا عَلَى بُرُوتِينَاتٍ كَثِيرَةٍ. | Le quinoa contient beaucoup de protéines.
+ar:manger-boire:qarus | قَارُوصٌ | bar, loup de mer | n | B2 | qārūṣ | - | شَوَيْنَا سَمَكَةَ قَارُوصٍ لِلْعَشَاءِ. | Nous avons grillé un bar pour le dîner.
+ar:manger-boire:jazar-abyad | جَزَرٌ أَبْيَضُ | panais | n | B2 | jazar abyaḍ | - | أَضَافَتْ أُمِّي الْجَزَرَ الْأَبْيَضَ إِلَى الْحِسَاءِ. | Ma mère a ajouté du panais à la soupe.
+ar:manger-boire:khubz-hindi | خُبْزٌ هِنْدِيٌّ | pain indien, chapati | n | B2 | khubz hindī | - | أَكَلْنَا الْخُبْزَ الْهِنْدِيَّ مَعَ الْعَدَسِ. | Nous avons mangé du pain indien avec des lentilles.
+ar:manger-boire:ghulutin | غُلُوتِينٌ | gluten | n | B2 | ghulūtīn | - | يَتَجَنَّبُ الْمَرِيضُ الْغُلُوتِينَ فِي طَعَامِهِ. | Le malade évite le gluten dans son alimentation.
+ar:manger-boire:karamil | كَرَامِيلُ | caramel | n | B2 | karāmīl | - | صَبَّتِ الْأُمُّ الْكَرَامِيلَ عَلَى الْحَلْوَى. | La mère a versé le caramel sur le dessert.
+ar:manger-boire:biskuwit-mumallah | بِسْكُوِيتٌ مُمَلَّحٌ | biscuit salé | n | B2 | biskuwīt mumallaḥ | - | أَكَلَ الْوَلَدُ بِسْكُوِيتًا مُمَلَّحًا مَعَ الْجُبْنِ. | Le garçon a mangé des biscuits salés avec du fromage.
+ar:manger-boire:kaka-saghira | كَعْكَةٌ صَغِيرَةٌ | petit gâteau, cupcake | n | B2 | kaʿka ṣaghīra | كَعْكَاتٌ صَغِيرَةٌ | خَبَزَتِ الْبِنْتُ كَعْكَاتٍ صَغِيرَةً لِلضُّيُوفِ. | La fille a préparé des petits gâteaux pour les invités.
+ar:manger-boire:mahall-atima-jahiza | مَحَلُّ أَطْعِمَةٍ جَاهِزَةٍ | traiteur, magasin de plats préparés | n | B2 | maḥall aṭʿima jāhiza | - | يَبِيعُ مَحَلُّ الْأَطْعِمَةِ الْجَاهِزَةِ أَطْبَاقًا لَذِيذَةً. | Le traiteur vend de délicieux plats.
+ar:manger-boire:fakihi | فَاكِهِيٌّ | fruité, aux saveurs de fruit | adj | B2 | fākihī | فَاكِهِيَّةٌ | لِهٰذَا الْعَصِيرِ طَعْمٌ فَاكِهِيٌّ. | Ce jus a un goût fruité.
+ar:manger-boire:kakat-al-jubn | كَعْكَةُ الْجُبْنِ | gâteau au fromage, cheesecake | n | B2 | kaʿkat al-jubn | كَعْكَاتُ الْجُبْنِ | تُحِبُّ أُخْتِي كَعْكَةَ الْجُبْنِ بِالتُّوتِ. | Ma sœur aime le gâteau au fromage aux fruits rouges.
+ar:manger-boire:sakhkhana-al-furn-musbaqan | سَخَّنَ الْفُرْنَ مُسْبَقًا | préchauffer le four | expr | B2 | sakhkhana al-furn musbaqan | - | سَخَّنَتِ الْأُمُّ الْفُرْنَ مُسْبَقًا قَبْلَ الْخَبْزِ. | La mère a préchauffé le four avant la cuisson.
+ar:manger-boire:khalit-sail | خَلِيطٌ سَائِلٌ | pâte liquide (à crêpes, à frire) | n | B2 | khalīṭ sāʾil | - | صَبَبْتُ الْخَلِيطَ السَّائِلَ فِي الْمِقْلَاةِ. | J'ai versé la pâte liquide dans la poêle.
+ar:manger-boire:murabba-al-burtuqal | مُرَبَّى الْبُرْتُقَالِ | confiture d'oranges | n | B2 | murabbā al-burtuqāl | - | يَأْكُلُ أَبِي الْخُبْزَ مَعَ مُرَبَّى الْبُرْتُقَالِ. | Mon père mange du pain avec de la confiture d'oranges.
+ar:manger-boire:fakihat-al-atifa | فَاكِهَةُ الْعَاطِفَةِ | fruit de la passion | n | B2 | fākihat al-ʿāṭifa | - | عَصِيرُ فَاكِهَةِ الْعَاطِفَةِ حَامِضٌ وَلَذِيذٌ. | Le jus de fruit de la passion est acidulé et délicieux.
+ar:manger-boire:kishmish-aswad | كِشْمِشٌ أَسْوَدُ | cassis | n | B2 | kishmish aswad | - | صَنَعَتْ جَدَّتِي مُرَبَّى مِنَ الْكِشْمِشِ الْأَسْوَدِ. | Ma grand-mère a fait de la confiture de cassis.
+ar:manger-boire:budhur-abbad-ash-shams | بُذُورُ عَبَّادِ الشَّمْسِ | graines de tournesol | n | B2 | budhūr ʿabbād ash-shams | - | يُحِبُّ جَدِّي أَكْلَ بُذُورِ عَبَّادِ الشَّمْسِ. | Mon grand-père aime manger des graines de tournesol.
+ar:manger-boire:nasha-adh-dhura | نَشَا الذُّرَةِ | fécule de maïs | n | B2 | nashā adh-dhura | - | أَضَافَتِ الطَّبَّاخَةُ نَشَا الذُّرَةِ إِلَى الصَّلْصَةِ. | La cuisinière a ajouté de la fécule de maïs à la sauce.
+ar:manger-boire:nana-fulfuli | نَعْنَاعٌ فُلْفُلِيٌّ | menthe poivrée | n | B2 | naʿnāʿ fulfulī | - | شَرِبْتُ شَايًا بِالنَّعْنَاعِ الْفُلْفُلِيِّ. | J'ai bu un thé à la menthe poivrée.
+ar:manger-boire:kakat-az-zanjabil | كَعْكَةُ الزَّنْجَبِيلِ | pain d'épices (au gingembre) | n | B2 | kaʿkat az-zanjabīl | كَعْكَاتُ الزَّنْجَبِيلِ | أَكَلَ الْأَطْفَالُ كَعْكَةَ الزَّنْجَبِيلِ فِي الشِّتَاءِ. | Les enfants ont mangé du pain d'épices en hiver.
+ar:manger-boire:rawand | رَاوَنْدٌ | rhubarbe | n | B2 | rāwand | - | طَبَخَتْ جَدَّتِي مُرَبَّى الرَّاوَنْدِ. | Ma grand-mère a fait de la confiture de rhubarbe.
+ar:manger-boire:raghif-al-lahm | رَغِيفُ اللَّحْمِ | pain de viande | n | B2 | raghīf al-laḥm | - | أَعَدَّتْ أُمِّي رَغِيفَ اللَّحْمِ لِلْعَشَاءِ. | Ma mère a préparé un pain de viande pour le dîner.
+ar:manger-boire:kas-muthallajat | كَأْسُ مُثَلَّجَاتٍ | coupe glacée | n | B2 | kaʾs muthallajāt | كُؤُوسُ مُثَلَّجَاتٍ | طَلَبَ الطِّفْلُ كَأْسَ مُثَلَّجَاتٍ بِالْفَرَاوِلَةِ. | L'enfant a demandé une coupe glacée à la fraise.
+ar:manger-boire:harisat-at-tamatim | هَرِيسَةُ الطَّمَاطِمِ | coulis de tomate | n | B2 | harīsat aṭ-ṭamāṭim | - | صَنَعْنَا الصَّلْصَةَ مِنْ هَرِيسَةِ الطَّمَاطِمِ. | Nous avons fait la sauce avec du coulis de tomate.
+ar:manger-boire:salsa-hulwa-hamida | صَلْصَةٌ حُلْوَةٌ حَامِضَةٌ | sauce aigre-douce | n | B2 | ṣalṣa ḥulwa ḥāmiḍa | صَلْصَاتٌ حُلْوَةٌ حَامِضَةٌ | يُقَدِّمُ الْمَطْعَمُ الدَّجَاجَ بِصَلْصَةٍ حُلْوَةٍ حَامِضَةٍ. | Le restaurant sert le poulet avec une sauce aigre-douce.
+ar:manger-boire:atima-jahiza | أَطْعِمَةٌ جَاهِزَةٌ | plats préparés, produits tout prêts | n | B2 | aṭʿima jāhiza | - | تُبَاعُ الْأَطْعِمَةُ الْجَاهِزَةُ فِي الْمَتَاجِرِ الْكَبِيرَةِ. | Les plats préparés se vendent dans les grandes surfaces.
+ar:manger-boire:ghidha-khariq | غِذَاءٌ خَارِقٌ | super-aliment | n | B2 | ghidhāʾ khāriq | أَغْذِيَةٌ خَارِقَةٌ | يُسَمُّونَ التَّمْرَ غِذَاءً خَارِقًا. | On appelle les dattes un super-aliment.
+ar:manger-boire:sharab-as-sukkar | شَرَابُ السُّكَّرِ | sirop de sucre | n | B2 | sharāb as-sukkar | - | صَبَّتِ الْجَدَّةُ شَرَابَ السُّكَّرِ عَلَى الْحَلْوَى. | La grand-mère a versé du sirop de sucre sur le dessert.
+ar:manger-boire:fatira-mahshuwwa | فَطِيرَةٌ مَحْشُوَّةٌ | chausson, tourte farcie | n | B2 | faṭīra maḥshuwwa | فَطَائِرُ مَحْشُوَّةٌ | أَكَلْتُ فَطِيرَةً مَحْشُوَّةً بِاللَّحْمِ. | J'ai mangé un chausson farci à la viande.
+ar:manger-boire:qurs-shawfan | قُرْصُ شَوْفَانٍ | galette d'avoine | n | B2 | qurṣ shawfān | أَقْرَاصُ شَوْفَانٍ | تَأْكُلُ أُخْتِي قُرْصَ شَوْفَانٍ فِي الصَّبَاحِ. | Ma sœur mange une galette d'avoine le matin.
+ar:manger-boire:khubz-al-hubub | خُبْزُ الْحُبُوبِ | pain aux céréales | n | B2 | khubz al-ḥubūb | - | اِشْتَرَى أَبِي خُبْزَ الْحُبُوبِ مِنَ الْمَخْبَزِ. | Mon père a acheté du pain aux céréales à la boulangerie.
+ar:manger-boire:lahm-yakhna | لَحْمُ يَخْنَةٍ | viande à ragoût, bœuf à braiser | n | B2 | laḥm yakhna | - | يَحْتَاجُ لَحْمُ الْيَخْنَةِ إِلَى سَاعَتَيْنِ مِنَ الطَّبْخِ. | La viande à ragoût demande deux heures de cuisson.
+ar:manger-boire:mashuq-al-kastard | مَسْحُوقُ الْكَسْتَرْدِ | crème anglaise en poudre | n | B2 | masḥūq al-kastard | - | اِشْتَرَتْ أُمِّي مَسْحُوقَ الْكَسْتَرْدِ لِلْحَلْوَى. | Ma mère a acheté de la crème anglaise en poudre pour le dessert.
+ar:manger-boire:khalit-at-tawabil | خَلِيطُ التَّوَابِلِ | mélange d'épices | n | B2 | khalīṭ at-tawābil | - | تَضَعُ جَدَّتِي خَلِيطَ التَّوَابِلِ فِي الْكَعْكِ. | Ma grand-mère met un mélange d'épices dans les gâteaux.
+ar:manger-boire:ful-as-suya | فُولُ الصُّويَا | graine de soja | n | B2 | fūl aṣ-ṣūyā | - | يُصْنَعُ هٰذَا الزَّيْتُ مِنْ فُولِ الصُّويَا. | Cette huile est fabriquée à partir de graines de soja.
+ar:manger-boire:lahim | لَحِيمٌ | charnu, de viande ; substantiel | adj | B2 | laḥīm | لَحِيمَةٌ | هٰذِهِ سَمَكَةٌ لَحِيمَةٌ وَلَذِيذَةٌ. | C'est un poisson charnu et délicieux.
+ar:manger-boire:mujaffaf-bi-sh-shams | مُجَفَّفٌ بِالشَّمْسِ | séché au soleil | adj | B2 | mujaffaf bi-sh-shams | مُجَفَّفَةٌ بِالشَّمْسِ | أَحْبَبْتُ الطَّمَاطِمَ الْمُجَفَّفَةَ بِالشَّمْسِ. | J'ai aimé les tomates séchées au soleil.
+ar:manger-boire:samn | سَمْنٌ | ghee, beurre clarifié | n | B2 | samn | - | طَبَخَتِ الْجَدَّةُ الْأُرْزَ بِالسَّمْنِ. | La grand-mère a cuisiné le riz au ghee.
+ar:manger-boire:labna | لَبْنَةٌ | labné (fromage frais de yaourt) | n | B2 | labna | - | نَأْكُلُ اللَّبْنَةَ مَعَ زَيْتِ الزَّيْتُونِ فِي الصَّبَاحِ. | Nous mangeons du labné avec de l'huile d'olive le matin.
 ar:frequence:shawa | شَوَى | griller | v | C1 | shawā | يَشْوِي · شَيٌّ | شَوَى الرَّجُلُ اللَّحْمَ عَلَى الْفَحْمِ. | L'homme a grillé la viande sur le charbon.
-ar:frequence:shahiyy | شَهِيٌّ | appétissant | adj | C1 | shahiyy | شَهِيَّةٌ | قَدَّمَتْ أُمِّي طَعَامًا شَهِيًّا لِلضُّيُوفِ. | Ma mère a servi un repas appétissant aux invités.
+ar:frequence:shahiyy | شَهِيٌّ | appétissant | adj | C1 | shahī | شَهِيَّةٌ | قَدَّمَتْ أُمِّي طَعَامًا شَهِيًّا لِلضُّيُوفِ. | Ma mère a servi un repas appétissant aux invités.
 ar:frequence:halawa | حَلَاوَةٌ | douceur | n | C1 | ḥalāwa | - | أُحِبُّ حَلَاوَةَ التَّمْرِ. | J'aime la douceur des dattes.
 ar:frequence:raghif | رَغِيفٌ | pain (miche) | n | C1 | raghīf | أَرْغِفَةٌ | اِشْتَرَيْتُ رَغِيفًا سَاخِنًا مِنَ الْفُرْنِ. | J'ai acheté un pain chaud au four.
 ar:frequence:tahin | طَحِينٌ | farine | n | C1 | ṭaḥīn | - | تَصْنَعُ الْجَدَّةُ الْخُبْزَ مِنَ الطَّحِينِ. | La grand-mère fait le pain avec de la farine.
@@ -506,7 +704,58 @@ ar:manger-boire:ajana | عَجَنَ | pétrir | v | C1 | ʿajana | يَعْجِ
 ar:manger-boire:ikhtamara | اِخْتَمَرَ | fermenter, lever (pâte) | v | C1 | ikhtamara | يَخْتَمِرُ · اِخْتِمَارٌ | اِخْتَمَرَ الْعَجِينُ بَعْدَ سَاعَتَيْنِ. | La pâte a levé au bout de deux heures.
 ar:manger-boire:hulami | هُلَامِيٌّ | gélatineux, mou | adj | C1 | hulāmī | هُلَامِيَّةٌ | قَوَامُ الْحَلْوَى هُلَامِيٌّ. | La consistance du dessert est gélatineuse.
 ar:manger-boire:mutakattil | مُتَكَتِّلٌ | grumeleux | adj | C1 | mutakattil | مُتَكَتِّلَةٌ | صَارَ الْحَسَاءُ مُتَكَتِّلًا. | La soupe est devenue grumeleuse.
+ar:manger-boire:taladhdhadha | تَلَذَّذَ | savourer, se délecter | v | C1 | taladhdhadha | يَتَلَذَّذُ · تَلَذُّذٌ | تَلَذَّذَ الضَّيْفُ بِطَعْمِ التَّمْرِ. | L'invité a savouré le goût des dattes.
+ar:manger-boire:naqaa-fi-at-tatbila | نَقَعَ فِي التَّتْبِيلَةِ | faire mariner | expr | C1 | naqaʿa fī at-tatbīla | - | نَقَعَ الطَّبَّاخُ الدَّجَاجَ فِي التَّتْبِيلَةِ لَيْلَةً كَامِلَةً. | Le cuisinier a fait mariner le poulet toute une nuit.
+ar:manger-boire:ghallafa-bi-s-sukkar | غَلَّفَ بِالسُّكَّرِ | glacer, napper | expr | C1 | ghallafa bi-s-sukkar | - | غَلَّفَ الْحَلْوَانِيُّ الْكَعْكَةَ بِالسُّكَّرِ. | Le pâtissier a glacé le gâteau.
+ar:manger-boire:khallala | خَلَّلَ | conserver au vinaigre, faire des pickles | v | C1 | khallala | يُخَلِّلُ · تَخْلِيلٌ | خَلَّلَتِ الْأُمُّ الْخِيَارَ فِي الْخَلِّ. | La mère a mis les concombres au vinaigre.
+ar:manger-boire:dhawwaq | ذَوَّاقٌ | gourmet, gastronome | adj | C1 | dhawwāq | ذَوَّاقَةٌ · ذَوَّاقُونَ | هُوَ رَجُلٌ ذَوَّاقٌ يَعْرِفُ أَجْوَدَ الْأَطْعِمَةِ. | C'est un gourmet qui connaît les meilleurs mets.
+ar:manger-boire:sana-al-intaj | سَنَةُ الْإِنْتَاجِ | millésime | n | C1 | sana al-intāj | - | تُكْتَبُ سَنَةُ الْإِنْتَاجِ عَلَى زُجَاجَةِ النَّبِيذِ. | Le millésime est écrit sur la bouteille de vin.
+ar:manger-boire:fatih-shahiyya | فَاتِحُ شَهِيَّةٍ | apéritif, amuse-bouche | n | C1 | fātiḥ shahiyya | فَوَاتِحُ شَهِيَّةٍ | قُدِّمَ التَّمْرُ فَاتِحَ شَهِيَّةٍ قَبْلَ الْعَشَاءِ. | On a servi des dattes en apéritif avant le dîner.
+ar:manger-boire:jawz-at-tib | جَوْزُ الطِّيبِ | noix de muscade | n | C1 | jawz aṭ-ṭīb | - | رَشَّتِ الطَّبَّاخَةُ جَوْزَ الطِّيبِ عَلَى الْحَسَاءِ. | La cuisinière a saupoudré la soupe de noix de muscade.
+ar:manger-boire:hana | حَانَةٌ | taverne, bar | n | C1 | ḥāna | حَانَاتٌ | كَانَتِ الْحَانَةُ مَلْجَأَ الْمُسَافِرِينَ قَدِيمًا. | La taverne était autrefois le refuge des voyageurs.
+ar:manger-boire:masara-nabidh | مَعْصَرَةُ نَبِيذٍ | pressoir à vin | n | C1 | maʿṣara nabīdh | - | زَارَ السُّيَّاحُ مَعْصَرَةَ نَبِيذٍ فِي الرِّيفِ. | Les touristes ont visité un pressoir à vin à la campagne.
+ar:manger-boire:matam-saghir | مَطْعَمٌ صَغِيرٌ | petit restaurant | n | C1 | maṭʿam ṣaghīr | مَطَاعِمُ صَغِيرَةٌ | تَعَشَّيْنَا فِي مَطْعَمٍ صَغِيرٍ قُرْبَ السُّوقِ. | Nous avons dîné dans un petit restaurant près du marché.
+ar:manger-boire:taqyim-an-nazafa-al-ghidhaiyya | تَقْيِيمُ النَّظَافَةِ الْغِذَائِيَّةِ | note d'hygiène alimentaire | n | C1 | taqyīm an-naẓāfa al-ghidhāʾiyya | - | يَظْهَرُ تَقْيِيمُ النَّظَافَةِ الْغِذَائِيَّةِ عَلَى بَابِ الْمَطْعَمِ. | La note d'hygiène alimentaire est affichée sur la porte du restaurant.
+ar:manger-boire:matam-luhum-mashwiyya | مَطْعَمُ لُحُومٍ مَشْوِيَّةٍ | restaurant de viandes grillées | n | C1 | maṭʿam luḥūm mashwiyya | - | نَأْكُلُ فِي مَطْعَمِ لُحُومٍ مَشْوِيَّةٍ كُلَّ يَوْمِ أَحَدٍ. | Nous mangeons dans un restaurant de viandes grillées chaque dimanche.
+ar:manger-boire:awlama | أَوْلَمَ | donner un banquet, recevoir avec faste | v | C1 | awlama | يُولِمُ · إِيلَامٌ | أَوْلَمَ الْعَرِيسُ لِأَصْدِقَائِهِ وَأَقَارِبِهِ. | Le marié a offert un banquet à ses amis et à ses proches.
+ar:manger-boire:shiba | شِبَعٌ | satiété | n | C1 | shibaʿ | - | أَحَسَّ الطِّفْلُ بِالشِّبَعِ بَعْدَ الْعَشَاءِ. | L'enfant s'est senti rassasié après le dîner.
+ar:manger-boire:matbakhi | مَطْبَخِيٌّ | culinaire, de cuisine | adj | C1 | maṭbakhī | مَطْبَخِيَّةٌ · مَطْبَخِيُّونَ | تَعَلَّمَتْ أُخْتِي مَهَارَاتٍ مَطْبَخِيَّةً كَثِيرَةً. | Ma sœur a appris de nombreuses compétences culinaires.
+ar:manger-boire:kurunb-mujaad | كُرُنْبٌ مُجَعَّدٌ | chou frisé, chou kale | n | C1 | kurunb mujaʿʿad | - | تُضِيفُ الطَّبَّاخَةُ الْكُرُنْبَ الْمُجَعَّدَ إِلَى السَّلَطَةِ. | La cuisinière ajoute du chou frisé à la salade.
+ar:manger-boire:tabakha-ala-nar-hadia | طَبَخَ عَلَى نَارٍ هَادِئَةٍ | mijoter, braiser | expr | C1 | ṭabakha ʿalā nār hādiʾa | - | طَبَخَتِ الْأُمُّ اللَّحْمَ عَلَى نَارٍ هَادِئَةٍ. | La mère a fait mijoter la viande à feu doux.
+ar:manger-boire:karmala | كَرْمَلَ | caraméliser | v | C1 | karmala | يُكَرْمِلُ · كَرْمَلَةٌ | كَرْمَلَ الطَّبَّاخُ السُّكَّرَ فِي الْمِقْلَاةِ. | Le cuisinier a caramélisé le sucre dans la poêle.
+ar:manger-boire:mutabbil | مُتَبِّلٌ | condiment, assaisonnement | n | C1 | mutabbil | مُتَبِّلَاتٌ | يُقَدِّمُ الْمَطْعَمُ مُتَبِّلَاتٍ كَثِيرَةً مَعَ الشِّوَاءِ. | Le restaurant sert de nombreux condiments avec les grillades.
+ar:manger-boire:lift-suwidi | لِفْتٌ سُوِيدِيٌّ | rutabaga | n | C1 | lift suwīdī | - | يُطْبَخُ اللِّفْتُ السُّوِيدِيُّ فِي الشِّتَاءِ. | On cuisine le rutabaga en hiver.
+ar:manger-boire:rashad | رَشَادٌ | cresson | n | C1 | rashād | - | تَحْتَوِي السَّلَطَةُ عَلَى الرَّشَادِ وَالْجَزَرِ. | La salade contient du cresson et des carottes.
+ar:manger-boire:safarjal | سَفَرْجَلٌ | coing | n | C1 | safarjal | - | صَنَعَتْ أُمِّي مُرَبَّى مِنَ السَّفَرْجَلِ. | Ma mère a fait de la confiture de coing.
+ar:manger-boire:juwafa | جُوَافَةٌ | goyave | n | C1 | juwāfa | جُوَافَاتٌ | عَصِيرُ الْجُوَافَةِ لَذِيذٌ فِي الصَّيْفِ. | Le jus de goyave est délicieux en été.
+ar:manger-boire:inab-ath-thalab | عِنَبُ الثَّعْلَبِ | groseille à maquereau | n | C1 | ʿinab ath-thaʿlab | - | يُؤْكَلُ عِنَبُ الثَّعْلَبِ طَازَجًا أَوْ مُرَبًّى. | La groseille à maquereau se mange fraîche ou en confiture.
+ar:manger-boire:makadamiya | مَكَادَامِيَا | noix de macadamia | n | C1 | makādāmiyā | - | الْمَكَادَامِيَا مِنْ أَغْلَى الْمُكَسَّرَاتِ. | La noix de macadamia est l'une des plus chères.
+ar:manger-boire:kama | كَمْأَةٌ | truffe (notamment la truffe du désert) | n | C1 | kamʾa | - | تُعْتَبَرُ الْكَمْأَةُ مِنْ أَغْلَى الْأَطْعِمَةِ. | La truffe est considérée comme l'un des aliments les plus chers.
+ar:manger-boire:masl-al-laban | مَصْلُ اللَّبَنِ | petit-lait, lactosérum | n | C1 | maṣl al-laban | - | يَسْتَعْمِلُ الرِّيَاضِيُّونَ مَسْحُوقَ مَصْلِ اللَّبَنِ. | Les sportifs utilisent de la poudre de lactosérum.
+ar:manger-boire:halwiyyat | حَلْوِيَّاتٌ | confiseries, sucreries | n | C1 | ḥalwiyyāt | - | يَبِيعُ هٰذَا الْمَحَلُّ حَلْوِيَّاتٍ شَرْقِيَّةً. | Ce magasin vend des confiseries orientales.
+ar:manger-boire:laban-makhid | لَبَنٌ مَخِيضٌ | babeurre, lait fermenté | n | C1 | laban makhīḍ | - | شَرِبَ الرَّجُلُ كَأْسًا مِنَ اللَّبَنِ الْمَخِيضِ. | L'homme a bu un verre de babeurre.
+ar:manger-boire:fulful-kayin | فُلْفُلُ كَايِينَ | piment de Cayenne | n | C1 | fulful kāyīn | - | أَضَفْتُ قَلِيلًا مِنْ فُلْفُلِ كَايِينَ إِلَى الْحِسَاءِ. | J'ai ajouté un peu de piment de Cayenne à la soupe.
+ar:manger-boire:kasafa | كَسَافَا | manioc | n | C1 | kasāfā | - | يَأْكُلُ كَثِيرٌ مِنَ النَّاسِ فِي أَفْرِيقِيَا الْكَسَافَا. | Beaucoup de gens en Afrique mangent du manioc.
+ar:manger-boire:hinta-sawda | حِنْطَةٌ سَوْدَاءُ | sarrasin | n | C1 | ḥinṭa sawdāʾ | - | تُصْنَعُ هٰذِهِ الْفَطِيرَةُ مِنْ دَقِيقِ الْحِنْطَةِ السَّوْدَاءِ. | Cette crêpe est faite de farine de sarrasin.
+ar:manger-boire:wasabi | وَاسَابِي | wasabi | n | C1 | wāsābī | - | يُقَدَّمُ الْوَاسَابِي مَعَ السُّوشِي الْيَابَانِيِّ. | Le wasabi est servi avec les sushis japonais.
+ar:manger-boire:jinsing | جِنْسِنْغٌ | ginseng | n | C1 | jinsing | - | شَرِبَ الْعَجُوزُ شَايَ الْجِنْسِنْغِ. | Le vieil homme a bu du thé au ginseng.
+ar:manger-boire:manzu-al-azm | مَنْزُوعُ الْعَظْمِ | désossé | adj | C1 | manzūʿ al-ʿaẓm | مَنْزُوعَةُ الْعَظْمِ | اِشْتَرَيْتُ دَجَاجًا مَنْزُوعَ الْعَظْمِ. | J'ai acheté du poulet désossé.
+ar:manger-boire:sadr-al-baqar | صَدْرُ الْبَقَرِ | poitrine de bœuf | n | C1 | ṣadr al-baqar | - | يُطْبَخُ صَدْرُ الْبَقَرِ سَاعَاتٍ طَوِيلَةً. | La poitrine de bœuf cuit pendant de longues heures.
+ar:manger-boire:bayd-as-samak | بَيْضُ السَّمَكِ | œufs de poisson | n | C1 | bayḍ as-samak | - | بَيْضُ السَّمَكِ غَنِيٌّ بِالْبُرُوتِينِ. | Les œufs de poisson sont riches en protéines.
+ar:manger-boire:shair-munabbat | شَعِيرٌ مُنَبَّتٌ | malt, orge germée | n | C1 | shaʿīr munabbat | - | يُصْنَعُ الْمَلْتُ مِنَ الشَّعِيرِ الْمُنَبَّتِ. | Le malt est fait d'orge germée.
+ar:manger-boire:aadda-bi-sura | أَعَدَّ بِسُرْعَةٍ | préparer en vitesse | expr | C1 | aʿadda bi surʿa | - | أَعَدَّتْ أُمِّي الْعَشَاءَ بِسُرْعَةٍ. | Ma mère a préparé le dîner en vitesse.
 ar:frequence:irtawa | اِرْتَوَى | s'abreuver | v | C2 | irtawā | يَرْتَوِي · اِرْتِوَاءٌ | اِرْتَوَتِ الْأَرْضُ مِنَ الْمَطَرِ. | La terre s'est abreuvée de pluie.
 ar:frequence:madagha | مَضَغَ | mâcher | v | C2 | maḍagha | يَمْضَغُ · مَضْغٌ | مَضَغَ الطِّفْلُ الْخُبْزَ بِبُطْءٍ. | L'enfant a mâché le pain lentement.
+ar:manger-boire:mamal-taqtir | مَعْمَلُ تَقْطِيرٍ | distillerie | n | C2 | maʿmal taqṭīr | مَعَامِلُ تَقْطِيرٍ | يُنْتِجُ مَعْمَلُ التَّقْطِيرِ مَاءَ الْوَرْدِ. | La distillerie produit de l'eau de rose.
+ar:manger-boire:ali-as-surat | عَالِي السُّعْرَاتِ | calorique, riche en calories | adj | C2 | ʿālī as-suʿrāt | عَالِيَةُ السُّعْرَاتِ | هٰذِهِ الْحَلْوَى عَالِيَةُ السُّعْرَاتِ. | Ce dessert est très calorique.
+ar:manger-boire:madda-mudafa | مَادَّةٌ مُضَافَةٌ | additif | n | C2 | mādda muḍāfa | مَوَادُّ مُضَافَةٌ | هٰذِهِ مَادَّةٌ مُضَافَةٌ إِلَى الطَّعَامِ. | C'est un additif ajouté à la nourriture.
+ar:manger-boire:dibs-as-sukkar | دِبْسُ السُّكَّرِ | mélasse | n | C2 | dibs as-sukkar | - | يُسْتَخْرَجُ دِبْسُ السُّكَّرِ مِنْ قَصَبِ السُّكَّرِ. | La mélasse est extraite de la canne à sucre.
+ar:manger-boire:ma-al-milh | مَاءُ الْمِلْحِ | saumure, eau salée | n | C2 | māʾ al-milḥ | - | وَضَعَتِ الْأُمُّ الزَّيْتُونَ فِي مَاءِ الْمِلْحِ. | La mère a mis les olives dans la saumure.
+ar:manger-boire:lahm-al-ayyil | لَحْمُ الْأَيِّلِ | venaison, viande de cerf | n | C2 | laḥm al-ayyil | - | يُقَدَّمُ لَحْمُ الْأَيِّلِ فِي بَعْضِ الْمَطَاعِمِ. | La viande de cerf est servie dans certains restaurants.
+ar:manger-boire:kakaw | كَاكَاوٌ | cacao | n | C2 | kākāw | - | تُصْنَعُ الشُّوكُولَاتَةُ مِنْ حُبُوبِ الْكَاكَاوِ. | Le chocolat est fait de fèves de cacao.
+ar:manger-boire:zanikh | زَنِخٌ | rance | adj | C2 | zanikh | زَنِخَةٌ | تُرِكَ الْجُبْنُ فِي الْحَرِّ فَصَارَ زَنِخًا. | Le fromage laissé à la chaleur est devenu rance.
+ar:manger-boire:minthul | مِنْثُولٌ | menthol | n | C2 | minthūl | - | يَحْتَوِي هٰذَا الْعِلْكُ عَلَى الْمِنْثُولِ. | Ce chewing-gum contient du menthol.
+ar:manger-boire:qulqas | قُلْقَاسٌ | taro | n | C2 | qulqās | - | يُطْبَخُ الْقُلْقَاسُ مَعَ السِّلْقِ فِي مِصْرَ. | Le taro est cuisiné avec des blettes en Égypte.
+ar:manger-boire:hisa-samaki | حِسَاءٌ سَمَكِيٌّ | soupe de poisson | n | C2 | ḥisāʾ samakī | - | قَدَّمَ الْمَطْعَمُ حِسَاءً سَمَكِيًّا سَاخِنًا. | Le restaurant a servi une soupe de poisson chaude.
 `,
 );

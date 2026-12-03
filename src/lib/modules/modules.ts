@@ -117,7 +117,7 @@ const ACCUEIL: DefModule = {
             titre: "Le Polyglotte",
             soustitre: "Apprendre les langues",
             marque: "Apprendre",
-            texte: "L'anglais et l'arabe, du niveau A1 au C2 : {mots} mots d'anglais et plus de 10 000 mots d'arabe vocalisés, révisés au bon moment, des histoires et des dictées, la grammaire et la conjugaison, et pour l'arabe l'alphabet, une méthode pour apprendre à lire, le tajwīd, les racines et les schèmes. Ta progression te suit sur tous tes appareils avec ton compte.",
+            texte: "L'anglais et l'arabe, du niveau A1 au C2 : {mots} mots d'anglais et près de 17 000 mots d'arabe vocalisés, révisés au bon moment, des histoires et des dictées, la grammaire et la conjugaison, et pour l'arabe l'alphabet, une méthode pour apprendre à lire, le tajwīd, les racines et les schèmes. Ta progression te suit sur tous tes appareils avec ton compte.",
           },
         },
         {

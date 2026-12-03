@@ -38,7 +38,7 @@ export const FETES = themeAr(
 فَرَحٌ | joie | n | A2 | faraḥ | أَفْرَاحٌ | الْفَرَحُ فِي وُجُوهِ الْأَطْفَالِ. | La joie est sur le visage des enfants.
 فَرِحَ | se réjouir | v | A2 | fariḥa | يَفْرَحُ · فَرَحٌ | فَرِحَ الْأَطْفَالُ بِالْعِيدِ. | Les enfants se sont réjouis de la fête.
 سَلَّمَ | saluer | v | A2 | sallama | يُسَلِّمُ · تَسْلِيمٌ | سَلَّمَ الْوَلَدُ عَلَى ضُيُوفِ أَبِيهِ. | Le garçon a salué les invités de son père.
-أُضْحِيَةٌ | bête sacrifiée pour l'Aïd | n | B1 | uḍḥiya | أَضَاحِيُّ | ذَبَحَ جَدِّي أُضْحِيَةً يَوْمَ الْعِيدِ. | Mon grand-père a sacrifié une bête le jour de l'Aïd.
+أُضْحِيَّةٌ | bête sacrifiée pour l'Aïd | n | B1 | uḍḥiyya | أَضَاحِيُّ | ذَبَحَ جَدِّي أُضْحِيَّةً يَوْمَ الْعِيدِ. | Mon grand-père a sacrifié une bête le jour de l'Aïd.
 سُحُورٌ | repas avant l'aube (en Ramadan) | n | B1 | suḥūr | - | نَأْكُلُ السُّحُورَ قَبْلَ الْفَجْرِ. | Nous prenons le suhoor avant l'aube.
 اِسْتَقْبَلَ | accueillir | v | B1 | istaqbala | يَسْتَقْبِلُ · اِسْتِقْبَالٌ | اِسْتَقْبَلَ الْأَبُ الضُّيُوفَ عِنْدَ الْبَابِ. | Le père a accueilli les invités à la porte.
 أَهْدَى | offrir (un cadeau) | v | B1 | ahdā | يُهْدِي · إِهْدَاءٌ | أَهْدَى الْجَارُ أَبِي كِتَابًا. | Le voisin a offert un livre à mon père.

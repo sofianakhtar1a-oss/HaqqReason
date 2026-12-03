@@ -1,0 +1,351 @@
+n	français	nature	niveau	thème anglais	anglais
+13861	de façon retentissante	adv	C2	adverbes	resoundingly
+13862	de façon hystérique	adv	C2	adverbes	hysterically
+13863	avec mépris	adv	C2	adverbes	contemptuously
+13864	tristement, d'un air abandonné	adv	C2	adverbes	forlornly
+13865	paradoxalement	adv	C2	adverbes	paradoxically
+13866	de façon alléchante	adv	C2	adverbes	tantalisingly
+13867	mot pour mot	adv	C2	adverbes	verbatim
+13868	redoutablement	adv	C2	adverbes	formidably
+13869	avec dérision	adv	C2	adverbes	derisively
+13870	péniblement	adv	C2	adverbes	arduously
+13872	tacitement	adv	C2	adverbes	tacitly
+13873	subrepticement	adv	C2	adverbes	surreptitiously
+13874	inexorablement	adv	C2	adverbes	inexorably
+13875	à flot	adv	C2	adverbes	afloat
+13879	chacun, par personne	adv	C2	adverbes	apiece
+13881	par voie de terre	adv	C2	adverbes	overland
+13882	arbitrairement	adv	C2	adverbes	arbitrarily
+13886	trois fois	adv	C2	adverbes	thrice
+13890	de là	adv	C2	adverbes	thence
+13894	sporadiquement	adv	C2	adverbes	sporadically
+13897	indifféremment	adv	C2	adverbes	interchangeably
+13899	comme à son habitude	adv	C2	adverbes	characteristically
+13900	haut la main ; commodément	adv	C2	adverbes	handily
+13901	inextricablement	adv	C2	adverbes	inextricably
+13903	au décuple	adv	C2	adverbes	tenfold
+13904	à nouveau	adv	C2	adverbes	afresh
+7630	chaton	n	A2	animaux	kitten
+7631	hamster	n	A2	animaux	hamster
+7657	panda	n	A2	animaux	panda
+7711	promener le chien	expr	A2	animaux	walk the dog
+7748	koala	n	A2	animaux	koala
+7754	poney	n	A2	animaux	pony
+7768	nourriture pour animaux	n	A2	animaux	pet food
+7647	cygne	n	B1	animaux	swan
+7658	gorille	n	B1	animaux	gorilla
+7668	corne	n	B1	animaux	horn
+7676	miauler	v	B1	animaux	miaow
+7710	laisse	n	B1	animaux	leash
+7712	rendez-vous chez le vétérinaire	n	B1	animaux	vet appointment
+7751	cochon d'Inde	n	B1	animaux	guinea pig
+7753	perruche	n	B1	animaux	budgie
+7756	dresser un chien	expr	B1	animaux	train a dog
+7769	litière	n	B1	animaux	litter box
+7771	safari	n	B1	animaux	safari
+7776	jaguar	n	B1	animaux	jaguar
+7779	lama	n	B1	animaux	llama
+7783	renne	n	B1	animaux	reindeer
+7785	sanglier	n	B1	animaux	wild boar
+7787	chimpanzé	n	B1	animaux	chimpanzee
+7794	limace	n	B1	animaux	slug
+7801	alligator	n	B1	animaux	alligator
+7818	propriétaire d'animal	n	B1	animaux	pet owner
+7925	suricate	n	B1	animaux	meerkat
+7940	coucou	n	B1	animaux	cuckoo
+7942	gerbille	n	B1	animaux	gerbil
+7945	carpe	n	B1	animaux	carp
+7962	caniche	n	B1	animaux	poodle
+7983	tigresse	n	B1	animaux	tigress
+7986	tarentule, mygale	n	B1	animaux	tarantula
+7672	crinière	n	B2	animaux	mane
+7675	ronronner	v	B2	animaux	purr
+7680	cancaner	v	B2	animaux	quack
+7685	couiner	v	B2	animaux	squeak
+7688	hiberner	v	B2	animaux	hibernate
+7689	migrer	v	B2	animaux	migrate
+7690	migration	n	B2	animaux	migration
+7699	errant	adj	B2	animaux	stray
+7723	rouge-gorge	n	B2	animaux	robin
+7732	loutre	n	B2	animaux	otter
+7734	taupe	n	B2	animaux	mole
+7740	antilope	n	B2	animaux	antelope
+7743	cobra	n	B2	animaux	cobra
+7744	python	n	B2	animaux	python
+7746	iguane	n	B2	animaux	iguana
+7757	renifler	v	B2	animaux	sniff
+7760	galoper	v	B2	animaux	gallop
+7770	soigneur de zoo	n	B2	animaux	zookeeper
+7781	biche	n	B2	animaux	doe
+7784	bison	n	B2	animaux	bison
+7786	grand singe	n	B2	animaux	ape
+7788	orang-outan	n	B2	animaux	orangutan
+7789	babouin	n	B2	animaux	baboon
+7791	furet	n	B2	animaux	ferret
+7802	triton	n	B2	animaux	newt
+7803	grand corbeau	n	B2	animaux	raven
+7821	beagle	n	B2	animaux	beagle
+7827	hareng	n	B2	animaux	herring
+7831	bouledogue	n	B2	animaux	bulldog
+7868	pélican	n	B2	animaux	pelican
+7882	bourdon	n	B2	animaux	bumblebee
+7918	bain d'oiseaux	n	B2	animaux	birdbath
+7919	nichoir	n	B2	animaux	nesting box
+7921	wallaby	n	B2	animaux	wallaby
+7922	ornithorynque	n	B2	animaux	platypus
+7923	tatou	n	B2	animaux	armadillo
+7927	phacochère	n	B2	animaux	warthog
+7928	lémurien	n	B2	animaux	lemur
+7929	yack	n	B2	animaux	yak
+7932	pinson	n	B2	animaux	finch
+7933	mésange bleue	n	B2	animaux	blue tit
+7938	macareux	n	B2	animaux	puffin
+7939	émeu	n	B2	animaux	emu
+7944	boa constricteur	n	B2	animaux	boa constrictor
+7947	marsouin	n	B2	animaux	porpoise
+7953	lévrier	n	B2	animaux	greyhound
+7957	carlin	n	B2	animaux	pug
+7958	mante religieuse	n	B2	animaux	praying mantis
+7970	golden retriever (chien)	n	B2	animaux	golden retriever
+7976	colley	n	B2	animaux	collie
+7978	anaconda	n	B2	animaux	anaconda
+7981	dard, aiguillon	n	B2	animaux	stinger
+7988	brochet	n	B2	animaux	pike
+7989	cloporte	n	B2	animaux	woodlouse
+7682	hennir	v	C1	animaux	neigh
+7683	bêler	v	C1	animaux	bleat
+7695	amphibien	n	C1	animaux	amphibian
+7697	herbivore	n	C1	animaux	herbivore
+7701	venimeux	adj	C1	animaux	venomous
+7702	nocturne	adj	C1	animaux	nocturnal
+7714	essaim	n	C1	animaux	swarm
+7719	têtard	n	C1	animaux	tadpole
+7726	pic (oiseau), pivert	n	C1	animaux	woodpecker
+7737	braconnier	n	C1	animaux	poacher
+7750	morse	n	C1	animaux	walrus
+7755	étalon	n	C1	animaux	stallion
+7766	bien-être animal	n	C1	animaux	animal welfare
+7807	martin-pêcheur	n	C1	animaux	kingfisher
+7823	alouette	n	C1	animaux	skylark
+7825	venin	n	C1	animaux	venom
+7832	coyote	n	C1	animaux	coyote
+7834	domestiquer	v	C1	animaux	to domesticate
+7835	domestication	n	C1	animaux	domestication
+7849	husky ; enroué	n	C1	animaux	husky
+7850	grizzly	n	C1	animaux	grizzly bear
+7852	anguille	n	C1	animaux	eel
+7853	puma	n	C1	animaux	puma
+7855	migrateur	adj	C1	animaux	migratory
+7859	primate	n	C1	animaux	primate
+7861	caille	n	C1	animaux	quail
+7862	débandade, ruée	n	C1	animaux	stampede
+7863	félin	adj	C1	animaux	feline
+7870	cannibale	n	C1	animaux	cannibal
+7871	plancton	n	C1	animaux	plankton
+7874	faisan	n	C1	animaux	pheasant
+7876	condor	n	C1	animaux	condor
+7881	raie pastenague	n	C1	animaux	stingray
+7883	gecko	n	C1	animaux	gecko
+7884	albatros	n	C1	animaux	albatross
+7886	porc-épic	n	C1	animaux	porcupine
+7889	écrevisse	n	C1	animaux	crayfish
+7894	fientes, crottes	n	C1	animaux	droppings
+7901	envergure	n	C1	animaux	wingspan
+7902	alpaga	n	C1	animaux	alpaca
+7905	mille-pattes	n	C1	animaux	centipede
+7907	chat tigré	n	C1	animaux	tabby
+7912	termite	n	C1	animaux	termite
+7920	hermine	n	C1	animaux	stoat
+7931	jeune cygne	n	C1	animaux	cygnet
+7934	freux (corbeau)	n	C1	animaux	rook
+7935	choucas	n	C1	animaux	jackdaw
+7936	geai	n	C1	animaux	jay
+7937	faucon crécerelle	n	C1	animaux	kestrel
+7941	lagopède, grouse	n	C1	animaux	grouse
+7943	vipère péliade	n	C1	animaux	adder
+7951	roucouler	v	C1	animaux	to coo
+7952	glapir, japper	v	C1	animaux	to yelp
+7955	vison	n	C1	animaux	mink
+7956	pouliche	n	C1	animaux	filly
+7960	gnou	n	C1	animaux	gnu
+7961	zoologique	adj	C1	animaux	zoological
+7967	se percher (pour dormir)	v	C1	animaux	to roost
+7972	impala	n	C1	animaux	impala
+7975	pur-sang	n	C1	animaux	thoroughbred
+7977	caribou	n	C1	animaux	caribou
+7979	bébé kangourou	n	C1	animaux	joey
+7982	jars	n	C1	animaux	gander
+7985	iule, mille-pattes	n	C1	animaux	millipede
+7671	carapace	n	C2	animaux	carapace
+7836	plumage	n	C2	animaux	plumage
+7838	asticot	n	C2	animaux	maggot
+7841	aviaire	adj	C2	animaux	avian
+7842	buse	n	C2	animaux	buzzard
+7843	ruminant	n	C2	animaux	ruminant
+7845	poisson-chat	n	C2	animaux	catfish
+7851	chasse à la baleine	n	C2	animaux	whaling
+7854	carcasse	n	C2	animaux	carcass
+7864	troglodyte mignon (oiseau)	n	C2	animaux	wren
+7867	équin, chevalin	adj	C2	animaux	equine
+7869	amphibie	adj	C2	animaux	amphibious
+7872	clapier	n	C2	animaux	hutch
+7873	oison	n	C2	animaux	gosling
+7877	gueule	n	C2	animaux	maw
+7880	renarde	n	C2	animaux	vixen
+7885	balbuzard	n	C2	animaux	osprey
+7887	oiseaux aquatiques	n	C2	animaux	waterfowl
+7890	ménagerie	n	C2	animaux	menagerie
+7892	ibis	n	C2	animaux	ibis
+7893	grive	n	C2	animaux	thrush
+7895	faucon pèlerin	n	C2	animaux	peregrine falcon
+7896	épagneul	n	C2	animaux	spaniel
+7899	colvert	n	C2	animaux	mallard
+7900	écailleux	adj	C2	animaux	scaly
+7904	gibbon	n	C2	animaux	gibbon
+7906	conque	n	C2	animaux	conch
+7909	bécasse	n	C2	animaux	woodcock
+7910	barracuda	n	C2	animaux	barracuda
+7913	bestiole	n	C2	animaux	critter
+7914	fauvette	n	C2	animaux	warbler
+7915	moucheron	n	C2	animaux	midge
+7916	salamandre	n	C2	animaux	salamander
+7959	bécassine	n	C2	animaux	snipe
+7963	murène	n	C2	animaux	moray eel
+7964	marlin	n	C2	animaux	marlin
+7966	vivaneau	n	C2	animaux	snapper
+7973	zibeline	n	C2	animaux	sable
+9339	fée	n	A1	arts	fairy
+9258	conte de fées	n	A2	arts	fairy tale
+9273	pinceau	n	A2	arts	paintbrush
+9315	saxophone	n	A2	arts	saxophone
+9328	marionnette	n	A2	arts	puppet
+9340	pop (musique)	n	A2	arts	pop
+9342	hip-hop	n	A2	arts	hip hop
+9343	rap	n	A2	arts	rap
+9575	cours de piano	n	A2	arts	piano lesson
+9581	guitare électrique	n	A2	arts	electric guitar
+9611	vedette de cinéma	n	A2	arts	film star
+9622	rock'n'roll	n	A2	arts	rock and roll
+9633	tourne-disque	n	A2	arts	record player
+9189	ballet	n	B1	arts	ballet
+9218	portrait	n	B1	arts	portrait
+9260	best-seller	n	B1	arts	bestseller
+9276	art urbain	n	B1	arts	street art
+9317	clarinette	n	B1	arts	clarinet
+9318	accordéon	n	B1	arts	accordion
+9345	humoriste, comique	n	B1	arts	comedian
+9349	jazz	n	B1	arts	jazz
+9352	raconter à nouveau	v	B1	arts	to retell
+9579	piano à queue	n	B1	arts	grand piano
+9580	guitare basse	n	B1	arts	bass guitar
+9582	guitare acoustique	n	B1	arts	acoustic guitar
+9588	ukulélé	n	B1	arts	ukulele
+9590	xylophone	n	B1	arts	xylophone
+9592	cornemuse	n	B1	arts	bagpipes
+9604	meilleurs succès, compilation	n	B1	arts	greatest hits
+9616	lecture de poèmes	n	B1	arts	poetry reading
+9624	basse	n	B1	arts	bass
+9626	claviériste	n	B1	arts	keyboard player
+9629	saxophoniste	n	B1	arts	saxophonist
+9213	sitcom	n	B2	arts	sitcom
+9233	illustrer	v	B2	arts	to illustrate
+9235	pastel	n	B2	arts	pastel
+9241	violoncelle	n	B2	arts	cello
+9243	billetterie	n	B2	arts	box office
+9272	acrylique	n	B2	arts	acrylic
+9302	narrateur	n	B2	arts	narrator
+9305	préface	n	B2	arts	preface
+9311	autobiographie	n	B2	arts	autobiography
+9319	ovation debout	n	B2	arts	standing ovation
+9348	jade	n	B2	arts	jade
+9351	phénix	n	B2	arts	phoenix
+9355	ballade	n	B2	arts	ballad
+9357	violoncelliste	n	B2	arts	cellist
+9359	nain	n	B2	arts	dwarf
+9365	reggae	n	B2	arts	reggae
+9368	show-business	n	B2	arts	showbiz
+9374	sculpture sur bois	n	B2	arts	woodcarving
+9376	duo	n	B2	arts	duo
+9378	vampire	n	B2	arts	vampire
+9379	vinyle	n	B2	arts	vinyl
+9380	remix	n	B2	arts	remix
+9383	rappeur	n	B2	arts	rapper
+9384	zombie	n	B2	arts	zombie
+9385	ninja	n	B2	arts	ninja
+9390	super-héros	n	B2	arts	superhero
+9391	chaîne stéréo	n	B2	arts	stereo
+9394	auteur-compositeur	n	B2	arts	songwriter
+9398	elfe, lutin	n	B2	arts	elf
+9399	cinéaste	n	B2	arts	filmmaker
+9402	tango	n	B2	arts	tango
+9404	divulgâcheur, révélation de l'intrigue	n	B2	arts	spoiler
+9406	licorne	n	B2	arts	unicorn
+9409	pays des merveilles	n	B2	arts	wonderland
+9411	autographe	n	B2	arts	autograph
+9467	loup-garou	n	B2	arts	werewolf
+9468	potion	n	B2	arts	potion
+9516	harmonica	n	B2	arts	harmonica
+9520	flamenco	n	B2	arts	flamenco
+9532	tuba	n	B2	arts	tuba
+9556	saxo	n	B2	arts	sax
+9572	scène ouverte	n	B2	arts	open mic night
+9587	métronome	n	B2	arts	metronome
+9593	contrebasse	n	B2	arts	double bass
+9594	cor (d'harmonie)	n	B2	arts	French horn
+9595	hautbois	n	B2	arts	oboe
+9597	flûte de Pan	n	B2	arts	panpipes
+9600	choriste	n	B2	arts	backing singer
+9602	groupe hommage	n	B2	arts	tribute band
+9603	premier album	n	B2	arts	debut album
+9607	répétition générale	n	B2	arts	dress rehearsal
+9613	remake, nouvelle version	n	B2	arts	remake
+9621	auteur de romans policiers	n	B2	arts	crime writer
+9625	chœurs	n	B2	arts	backing vocals
+9627	flûtiste	n	B2	arts	flautist
+9630	harpiste	n	B2	arts	harpist
+9631	clé de sol	n	B2	arts	treble clef
+9632	clé de fa	n	B2	arts	bass clef
+9186	mythologie	n	C1	arts	mythology
+9191	improviser	v	C1	arts	to improvise
+9212	superproduction, film à succès	n	C1	arts	blockbuster
+9214	master class	n	C1	arts	masterclass
+9216	éclectique	adj	C1	arts	eclectic
+9219	nature morte	n	C1	arts	still life
+9225	chorégraphie	n	C1	arts	choreography
+9226	chorégraphe	n	C1	arts	choreographer
+9228	soprano	n	C1	arts	soprano
+9234	fusain	n	C1	arts	charcoal
+9238	gratter les cordes	v	C1	arts	to strum
+9249	arabesque	n	C1	arts	arabesque
+9254	nasheed (chant)	n	C1	arts	nasheed
+9255	oud	n	C1	arts	oud
+9282	figuratif	adj	C1	arts	figurative
+9284	impressionnisme	n	C1	arts	impressionism
+9285	cubisme	n	C1	arts	cubism
+9287	romantisme	n	C1	arts	romanticism
+9288	baroque	adj	C1	arts	baroque
+9291	installation (artistique)	n	C1	arts	installation
+9292	art de la performance	n	C1	arts	performance art
+9293	art conceptuel	n	C1	arts	conceptual art
+9295	muse	n	C1	arts	muse
+9297	mécène	n	C1	arts	patron
+9300	épopée	n	C1	arts	epic
+9303	protagoniste	n	C1	arts	protagonist
+9304	antagoniste	n	C1	arts	antagonist
+9306	avant-propos	n	C1	arts	foreword
+9307	épilogue	n	C1	arts	epilogue
+9308	prologue	n	C1	arts	prologue
+9312	anthologie	n	C1	arts	anthology
+9313	concerto	n	C1	arts	concerto
+9331	esthétique	n	C1	arts	aesthetics
+9332	kitsch	adj	C1	arts	kitsch
+9333	cliché	n	C1	arts	cliché
+9334	parodie	n	C1	arts	parody
+9354	talent artistique	n	C1	arts	artistry
+9358	cornet (instrument)	n	C1	arts	cornet
+9360	essayiste	n	C1	arts	essayist
+9361	impressionniste	n	C1	arts	impressionist
+9362	maestro	n	C1	arts	maestro
+9363	orchestral	adj	C1	arts	orchestral
+9364	personnification	n	C1	arts	personification
+9366	répertoire	n	C1	arts	repertoire

@@ -1,0 +1,278 @@
+9901 | medias | تَزْيِيفٌ عَمِيقٌ | hypertrucage, vidéo truquée par intelligence artificielle | n | C1 | tazyīf ʿamīq | - | اِنْتَشَرَ تَزْيِيفٌ عَمِيقٌ لِلرَّئِيسِ عَلَى الْإِنْتَرْنِتِ. | Un hypertrucage du président s'est répandu sur Internet.
+9932 | medias | إِطَارٌ جَانِبِيٌّ | encadré, barre latérale | n | C1 | iṭār jānibī | - | يَظْهَرُ الْإِطَارُ الْجَانِبِيُّ عَلَى يَسَارِ الصَّفْحَةِ. | La barre latérale apparaît à gauche de la page.
+9936 | medias | سُهُولَةُ الِاسْتِخْدَامِ | facilité d'utilisation, ergonomie | n | C1 | suhūla al-istikhdām | - | تُمَيِّزُ سُهُولَةُ الِاسْتِخْدَامِ هٰذَا التَّطْبِيقَ. | La facilité d'utilisation distingue cette application.
+9945 | medias | مُوَالِفٌ | syntoniseur, tuner | n | C1 | muwālif | مُوَالِفَاتٌ | أَدَارَ الرَّجُلُ الْمُوَالِفَ حَتَّى سَمِعَ الْإِذَاعَةَ. | L'homme a tourné le syntoniseur jusqu'à entendre la radio.
+9774 | medias | صَحَافَةٌ رَخِيصَةٌ | presse de bas étage, presse de caniveau | n | C2 | ṣaḥāfa rakhīṣa | - | يَنْفِرُ الْقُرَّاءُ الْجَادُّونَ مِنَ الصَّحَافَةِ الرَّخِيصَةِ. | Les lecteurs sérieux fuient la presse de caniveau.
+9775 | medias | صَحَافَةٌ صَفْرَاءُ | presse à sensation, journalisme à sensation | n | C2 | ṣaḥāfa ṣafrāʾ | - | تَنْشُرُ الصَّحَافَةُ الصَّفْرَاءُ الْإِشَاعَاتِ لِتَبِيعَ أَكْثَرَ. | La presse à sensation publie des rumeurs pour vendre davantage.
+9777 | medias | تَشْهِيرٌ | diffamation, atteinte publique à la réputation | n | C2 | tashhīr | - | رَفَعَ الْوَزِيرُ دَعْوَى تَشْهِيرٍ عَلَى الْجَرِيدَةِ. | Le ministre a intenté une action en diffamation contre le journal.
+9778 | medias | اِفْتِرَاءٌ | calomnie | n | C2 | iftirāʾ | - | رَدَّ الْعَالِمُ عَلَى الِافْتِرَاءِ بِالْحُجَّةِ وَالْبُرْهَانِ. | Le savant a répondu à la calomnie par l'argument et la preuve.
+9814 | medias | نَبْذَةٌ تَعْرِيفِيَّةٌ | texte de présentation, quatrième de couverture | n | C2 | nabdha taʿrīfiyya | - | قَرَأْتُ النَّبْذَةَ التَّعْرِيفِيَّةَ قَبْلَ شِرَاءِ الرِّوَايَةِ. | J'ai lu le texte de présentation avant d'acheter le roman.
+9823 | medias | مُجَلَّدٌ | gros volume, tome, volume relié | n | C2 | mujallad | مُجَلَّدَاتٌ | يَقَعُ الْمُعْجَمُ فِي عَشَرَةِ مُجَلَّدَاتٍ ضَخْمَةٍ. | Le dictionnaire comprend dix gros volumes.
+9828 | medias | وَقْتُ الْبَثِّ | temps d'antenne | n | C2 | waqt al-bathth | - | تَطْلُبُ الْقَنَاةُ مَبْلَغًا كَبِيرًا مُقَابِلَ وَقْتِ الْبَثِّ. | La chaîne demande une grosse somme pour le temps d'antenne.
+9836 | medias | بَثٌّ مُتَزَامِنٌ | diffusion simultanée | n | C2 | bathth mutazāmin | - | تَمَّ الْبَثُّ الْمُتَزَامِنُ لِلْمُبَارَاةِ عَلَى قَنَاتَيْنِ. | Le match a été diffusé simultanément sur deux chaînes.
+9931 | medias | بَثٌّ تِلْفِزْيُونِيٌّ | émission télévisée, retransmission télévisée | n | C2 | bathth tilfizyūnī | - | شَاهَدَتِ الْأُسْرَةُ الْبَثَّ التِّلْفِزْيُونِيَّ لِلْحَفْلِ. | La famille a regardé la retransmission télévisée de la cérémonie.
+9939 | medias | حَاسُوبٌ مَرْكَزِيٌّ | ordinateur central | n | C2 | ḥāsūb markazī | - | يُدِيرُ الْحَاسُوبُ الْمَرْكَزِيُّ بَيَانَاتِ الْمَصْرِفِ كُلَّهَا. | L'ordinateur central gère toutes les données de la banque.
+9943 | medias | مُحَاكٍ | émulateur | n | C2 | muḥāk | مُحَاكِيَاتٌ | يُشَغِّلُ الْمُبَرْمِجُ التَّطْبِيقَ عَلَى مُحَاكٍ. | Le programmeur exécute l'application sur un émulateur.
+7324 | nature | مَطَرٌ خَفِيفٌ | pluie fine, pluie légère | n | A2 | maṭar khafīf | - | يَنْزِلُ مَطَرٌ خَفِيفٌ عَلَى الْمَدِينَةِ. | Une pluie fine tombe sur la ville.
+7325 | nature | رِيحٌ قَوِيَّةٌ | vent fort | n | A2 | rīḥ qawiyya | رِيَاحٌ قَوِيَّةٌ | هَبَّتْ رِيحٌ قَوِيَّةٌ فِي اللَّيْلِ. | Un vent fort a soufflé pendant la nuit.
+7293 | nature | إِعْصَارٌ قُمْعِيٌّ | tornade | n | B1 | iʿṣār qumʿī | أَعَاصِيرُ قُمْعِيَّةٌ | دَمَّرَ إِعْصَارٌ قُمْعِيٌّ عَدَدًا مِنَ الْبُيُوتِ. | Une tornade a détruit un certain nombre de maisons.
+7297 | nature | ضَبَابٌ خَفِيفٌ | brume | n | B1 | ḍabāb khafīf | - | يُغَطِّي ضَبَابٌ خَفِيفٌ الْوَادِيَ صَبَاحًا. | Une brume légère couvre la vallée le matin.
+7303 | nature | جَلِيدِيٌّ | verglacé, glacial | adj | B1 | jalīdī | جَلِيدِيَّةٌ | الطَّرِيقُ جَلِيدِيٌّ هٰذَا الصَّبَاحَ. | La route est verglacée ce matin.
+20002 | nature | اِبْتَلَّ بِالْمَطَرِ | se faire tremper par la pluie | expr | B1 | ibtalla bi-l-maṭar | - | اِبْتَلَّ الطُّلَّابُ بِالْمَطَرِ فِي طَرِيقِهِمْ إِلَى الْمَدْرَسَةِ. | Les élèves se sont fait tremper par la pluie en allant à l'école.
+7315 | nature | مُبْتَلٌّ | trempé, mouillé | adj | B1 | mubtall | مُبْتَلَّةٌ · مُبْتَلُّونَ | ثِيَابِي مُبْتَلَّةٌ مِنَ الْمَطَرِ. | Mes vêtements sont trempés par la pluie.
+7330 | nature | فَهْرَنْهَايْتُ | Fahrenheit | n | B1 | fahranhāyt | - | دَرَجَةُ الْحَرَارَةِ مِئَةُ فَهْرَنْهَايْتَ فِي الصَّيْفِ. | En été, il fait cent degrés Fahrenheit.
+7286 | nature | أَمْطَرَتِ السَّمَاءُ بِغَزَارَةٍ | il pleut à torrents, il pleut des cordes | expr | B2 | amṭarat as-samāʾ bi-ghazāra | - | أَمْطَرَتِ السَّمَاءُ بِغَزَارَةٍ فَأُلْغِيَتِ الرِّحْلَةُ. | Il a plu des cordes, alors la sortie a été annulée.
+7332 | nature | عَمُودٌ جَلِيدِيٌّ | glaçon suspendu, stalactite de glace | n | B2 | ʿamūd jalīdī | أَعْمِدَةٌ جَلِيدِيَّةٌ | يَتَدَلَّى عَمُودٌ جَلِيدِيٌّ مِنْ سَقْفِ الْبَيْتِ. | Un glaçon pend du toit de la maison.
+7333 | nature | طَبَقَةٌ جَلِيدِيَّةٌ | verglas, couche de glace | n | B2 | ṭabaqa jalīdiyya | - | غَطَّتِ الطَّبَقَةُ الْجَلِيدِيَّةُ الطَّرِيقَ فَانْزَلَقَتِ السَّيَّارَةُ. | Le verglas a recouvert la route et la voiture a dérapé.
+7334 | nature | عَاصِفَةٌ بَرَدِيَّةٌ | orage de grêle | n | B2 | ʿāṣifa baradiyya | عَوَاصِفُ بَرَدِيَّةٌ | أَتْلَفَتِ الْعَاصِفَةُ الْبَرَدِيَّةُ الْمَحَاصِيلَ. | L'orage de grêle a abîmé les récoltes.
+7336 | nature | دَوَّارَةُ الرِّيَاحِ | girouette | n | B2 | dawwāra ar-riyāḥ | - | تُشِيرُ دَوَّارَةُ الرِّيَاحِ إِلَى جِهَةِ الشَّمَالِ. | La girouette indique le nord.
+7347 | nature | مُؤَشِّرُ الْأَشِعَّةِ فَوْقَ الْبَنَفْسَجِيَّةِ | indice UV | n | B2 | muʾashshir al-ashiʿʿa fawq al-banafsajiyya | - | اِرْتَفَعَ مُؤَشِّرُ الْأَشِعَّةِ فَوْقَ الْبَنَفْسَجِيَّةِ فِي الظَّهِيرَةِ. | L'indice UV a augmenté à midi.
+7349 | nature | عَضَّةُ الصَّقِيعِ | gelure | n | B2 | ʿaḍḍa aṣ-ṣaqīʿ | - | أُصِيبَ الْمُتَسَلِّقُ بِعَضَّةِ الصَّقِيعِ فِي أَصَابِعِهِ. | L'alpiniste a eu des gelures aux doigts.
+7365 | nature | صَيْفٌ مُتَأَخِّرٌ | été indien, arrière-saison douce | n | B2 | ṣayf mutaʾakhkhir | - | نَتَمَتَّعُ بِصَيْفٍ مُتَأَخِّرٍ فِي أَوَاخِرِ الْخَرِيفِ. | Nous profitons d'un été indien à la fin de l'automne.
+7366 | nature | زَخَّاتٌ رَبِيعِيَّةٌ | giboulées de printemps, averses de printemps | n | B2 | zakhkhāt rabīʿiyya | - | تَنْزِلُ زَخَّاتٌ رَبِيعِيَّةٌ ثُمَّ تَظْهَرُ الشَّمْسُ. | Des giboulées tombent, puis le soleil paraît.
+7369 | nature | الْهُدُوءُ قَبْلَ الْعَاصِفَةِ | le calme avant la tempête | expr | B2 | al-hudūʾ qabl al-ʿāṣifa | - | كَانَ ذٰلِكَ الصَّمْتُ هُوَ الْهُدُوءَ قَبْلَ الْعَاصِفَةِ. | Ce silence était le calme avant la tempête.
+7398 | nature | فَتَرَاتٌ مُشْمِسَةٌ | éclaircies | n | B2 | fatarāt mushmisa | - | تَتَخَلَّلُ الْيَوْمَ فَتَرَاتٌ مُشْمِسَةٌ بَيْنَ الْغُيُومِ. | Des éclaircies percent entre les nuages aujourd'hui.
+7403 | nature | نَسِيمٌ عَلِيلٌ | brise légère, brise douce | n | B2 | nasīm ʿalīl | - | يَهُبُّ نَسِيمٌ عَلِيلٌ مِنَ الْبَحْرِ مَسَاءً. | Une brise douce souffle de la mer le soir.
+7290 | nature | ثَلْجٌ ذَائِبٌ | neige fondue | n | C1 | thalj dhāʾib | - | سَارَ النَّاسُ فِي الثَّلْجِ الذَّائِبِ بِحَذَرٍ. | Les gens marchaient avec prudence dans la neige fondue.
+7294 | nature | تَايْفُونٌ | typhon | n | C1 | tāyfūn | تَايْفُونَاتٌ | ضَرَبَ التَّايْفُونُ سَوَاحِلَ الْيَابَانِ. | Le typhon a frappé les côtes du Japon.
+7295 | nature | رِيَاحٌ مَوْسِمِيَّةٌ | mousson | n | C1 | riyāḥ mawsimiyya | - | تَجْلِبُ الرِّيَاحُ الْمَوْسِمِيَّةُ الْأَمْطَارَ إِلَى الْهِنْدِ. | La mousson apporte la pluie en Inde.
+7299 | nature | رَذَاذِيٌّ | bruineux | adj | C1 | radhādhī | رَذَاذِيَّةٌ | كَانَ الْجَوُّ رَذَاذِيًّا صَبَاحَ الْيَوْمِ. | Le temps était bruineux ce matin.
+7301 | nature | قَائِظٌ | torride, caniculaire | adj | C1 | qāʾiẓ | قَائِظَةٌ | كَانَ يَوْمًا قَائِظًا فِي الصَّحْرَاءِ. | C'était une journée torride dans le désert.
+7322 | nature | عَاصِفَةٌ جَلِيدِيَّةٌ | tempête de verglas | n | C1 | ʿāṣifa jalīdiyya | عَوَاصِفُ جَلِيدِيَّةٌ | قَطَعَتِ الْعَاصِفَةُ الْجَلِيدِيَّةُ الْكَهْرَبَاءَ عَنِ الْقَرْيَةِ. | La tempête de verglas a coupé l'électricité au village.
+7327 | nature | كَثِيبٌ ثَلْجِيٌّ | congère, amas de neige | n | C1 | kathīb thaljī | كُثْبَانٌ ثَلْجِيَّةٌ | سَدَّ كَثِيبٌ ثَلْجِيٌّ مَدْخَلَ الْقَرْيَةِ. | Une congère a bloqué l'entrée du village.
+7339 | nature | مِقْيَاسُ الْمَطَرِ | pluviomètre | n | C1 | miqyās al-maṭar | - | يَقِيسُ مِقْيَاسُ الْمَطَرِ كَمِّيَّةَ الْأَمْطَارِ. | Le pluviomètre mesure la quantité de pluie.
+7343 | nature | سَيْلِيٌّ | torrentiel | adj | C1 | saylī | سَيْلِيَّةٌ | هَطَلَتْ أَمْطَارٌ سَيْلِيَّةٌ عَلَى الْمِنْطَقَةِ. | Des pluies torrentielles se sont abattues sur la région.
+7346 | nature | بُرُودَةُ الرِّيحِ | refroidissement éolien | n | C1 | burūda ar-rīḥ | - | تَزِيدُ بُرُودَةُ الرِّيحِ إِحْسَاسَنَا بِالْبَرْدِ. | Le refroidissement éolien accroît notre sensation de froid.
+7351 | nature | عِلْمُ الْأَرْصَادِ الْجَوِّيَّةِ | météorologie | n | C1 | ʿilm al-arṣād al-jawwiyya | - | يَدْرُسُ أَخِي عِلْمَ الْأَرْصَادِ الْجَوِّيَّةِ فِي الْجَامِعَةِ. | Mon frère étudie la météorologie à l'université.
+7352 | nature | مَدٌّ عَاصِفِيٌّ | onde de tempête | n | C1 | madd ʿāṣifī | - | أَغْرَقَ الْمَدُّ الْعَاصِفِيُّ الْمَنَاطِقَ السَّاحِلِيَّةَ. | L'onde de tempête a submergé les zones côtières.
+7353 | nature | تَيَّارٌ نَفَّاثٌ | courant-jet | n | C1 | tayyār naffāth | تَيَّارَاتٌ نَفَّاثَةٌ | يَتَحَرَّكُ التَّيَّارُ النَّفَّاثُ عَلَى ارْتِفَاعٍ شَاهِقٍ. | Le courant-jet se déplace à une très haute altitude.
+7354 | nature | جَبْهَةٌ بَارِدَةٌ | front froid | n | C1 | jabha bārida | جَبَهَاتٌ بَارِدَةٌ | تَقْتَرِبُ جَبْهَةٌ بَارِدَةٌ مِنَ الشَّمَالِ. | Un front froid approche par le nord.
+7355 | nature | جَبْهَةٌ دَافِئَةٌ | front chaud | n | C1 | jabha dāfiʾa | جَبَهَاتٌ دَافِئَةٌ | تَجْلِبُ الْجَبْهَةُ الدَّافِئَةُ مَطَرًا خَفِيفًا. | Le front chaud apporte une pluie légère.
+7361 | nature | فَيَضَانٌ مُفَاجِئٌ | crue soudaine | n | C1 | fayaḍān mufājiʾ | - | جَرَفَ فَيَضَانٌ مُفَاجِئٌ السَّيَّارَاتِ فِي الْوَادِي. | Une crue soudaine a emporté les voitures dans la vallée.
+7363 | nature | هَبَّةٌ | bourrasque, coup de vent | n | C1 | habba | هَبَّاتٌ | اِنْقَلَبَتِ الْمِظَلَّةُ مِنْ هَبَّةِ رِيحٍ. | Le parasol s'est retourné sous une bourrasque.
+7367 | nature | هُدُوءٌ مُؤَقَّتٌ | accalmie, répit passager | n | C1 | hudūʾ muʾaqqat | - | جَاءَ هُدُوءٌ مُؤَقَّتٌ بَيْنَ هَبَّتَيْنِ مِنَ الرِّيحِ. | Une accalmie est venue entre deux rafales de vent.
+7371 | travail | غَارِقٌ فِي الْعَمَلِ | débordé de travail | expr | C1 | ghāriq fī al-ʿamal | - | أَنَا غَارِقٌ فِي الْعَمَلِ هٰذَا الْأُسْبُوعَ. | Je suis débordé de travail cette semaine.
+7373 | economie | تَجَاوَزَ الْأَزْمَةَ | surmonter la crise | expr | C1 | tajāwaza al-azma | - | تَجَاوَزَتِ الشَّرِكَةُ الْأَزْمَةَ بِفَضْلِ عُمَّالِهَا. | L'entreprise a surmonté la crise grâce à ses ouvriers.
+7374 | caractere | صَدِيقُ الرَّخَاءِ | ami des beaux jours | expr | C1 | ṣadīq ar-rakhāʾ | - | صَدِيقُ الرَّخَاءِ يَخْتَفِي عِنْدَ الشِّدَّةِ. | L'ami des beaux jours disparaît dans l'épreuve.
+7382 | nature | مُنَاخِيٌّ | climatique | adj | C1 | munākhī | مُنَاخِيَّةٌ | تُهَدِّدُ التَّغَيُّرَاتُ الْمُنَاخِيَّةُ مُدُنَنَا السَّاحِلِيَّةَ. | Les changements climatiques menacent nos villes côtières.
+7390 | nature | مُزِيلُ الْجَلِيدِ | dégivrant | n | C1 | muzīl al-jalīd | - | رَشَّ الْعَامِلُ مُزِيلَ الْجَلِيدِ عَلَى الزُّجَاجِ. | L'ouvrier a pulvérisé du dégivrant sur la vitre.
+7391 | nature | مُنْهَمِرٌ | battant, tombant à verse | adj | C1 | munhamir | مُنْهَمِرَةٌ | سِرْنَا تَحْتَ مَطَرٍ مُنْهَمِرٍ. | Nous marchions sous une pluie battante.
+7364 | nature | نَسْمَةٌ | zéphyr, souffle d'air léger | n | C2 | nasma | نَسَمَاتٌ | هَبَّتْ نَسْمَةٌ لَطِيفَةٌ فِي الْمَسَاءِ. | Un doux zéphyr a soufflé dans la soirée.
+7377 | nature | رَذَاذٌ كَثِيفٌ | bruine épaisse | n | C2 | radhādh kathīf | - | غَطَّى رَذَاذٌ كَثِيفٌ الشَّوَارِعَ. | Une bruine épaisse recouvrait les rues.
+7384 | nature | وُصُولٌ إِلَى الْيَابِسَةِ | arrivée sur la terre ferme (d'un cyclone) | n | C2 | wuṣūl ilā al-yābisa | - | أُعْلِنَ وُصُولُ الْإِعْصَارِ إِلَى الْيَابِسَةِ فَجْرًا. | L'arrivée de l'ouragan sur la terre ferme a été annoncée à l'aube.
+7388 | nature | مُوَاجِهٌ لِلرِّيحِ | au vent, exposé au vent | adj | C2 | muwājih li-r-rīḥ | - | بُنِيَ الْجِدَارُ فِي الْجَانِبِ الْمُوَاجِهِ لِلرِّيحِ. | Le mur a été construit du côté exposé au vent.
+7389 | nature | خَرِيفِيٌّ | automnal | adj | C2 | kharīfī | خَرِيفِيَّةٌ | الْجَوُّ الْيَوْمَ خَرِيفِيٌّ بِامْتِيَازٍ. | Le temps est aujourd'hui typiquement automnal.
+4618 | metiers | عَامِلُ الْكَهْرَبَاءِ | électricien | n | A2 | ʿāmil al-kahrabāʾ | - | جَاءَ عَامِلُ الْكَهْرَبَاءِ لِإِصْلَاحِ الْمِصْبَاحِ. | L'électricien est venu réparer l'ampoule.
+4621 | metiers | رَئِيسُ الطُّهَاةِ | chef cuisinier | n | A2 | raʾīs aṭ-ṭuhāh | - | يُشْرِفُ رَئِيسُ الطُّهَاةِ عَلَى الْمَطْبَخِ كُلِّهِ. | Le chef cuisinier supervise toute la cuisine.
+4822 | metiers | مِيكَانِيكِيُّ سَيَّارَاتٍ | mécanicien automobile | n | A2 | mīkānīkī sayyārāt | - | أَصْلَحَ مِيكَانِيكِيُّ السَّيَّارَاتِ الْمُحَرِّكَ فِي سَاعَتَيْنِ. | Le mécanicien automobile a réparé le moteur en deux heures.
+4839 | metiers | سَاعِيَةُ الْبَرِيدِ | factrice | n | A2 | sāʿiya al-barīd | - | سَلَّمَتْنِي سَاعِيَةُ الْبَرِيدِ الرِّسَالَةَ صَبَاحًا. | La factrice m'a remis la lettre ce matin.
+4662 | metiers | خَدَمَ الزَّبَائِنَ | servir les clients | expr | B1 | khadama az-zabāʾin | - | خَدَمَ النَّادِلُ الزَّبَائِنَ بِلُطْفٍ. | Le serveur a servi les clients avec amabilité.
+4666 | metiers | أَخِصَّائِيَّةُ تَجْمِيلٍ | esthéticienne | n | B1 | akhiṣṣāʾiyya tajmīl | - | ذَهَبَتْ أُخْتِي إِلَى أَخِصَّائِيَّةِ تَجْمِيلٍ. | Ma sœur est allée chez une esthéticienne.
+4716 | metiers | بَارِيسْتَا | barista | n | B1 | bārīstā | - | يُحَضِّرُ الْبَارِيسْتَا الْقَهْوَةَ بِإِتْقَانٍ. | Le barista prépare le café avec maîtrise.
+4717 | metiers | مُعِدُّ مَشْرُوبَاتٍ | barman, préparateur de boissons | n | B1 | muʿidd mashrūbāt | - | يَعْمَلُ مُعِدُّ الْمَشْرُوبَاتِ فِي مَقْهًى جَمِيلٍ. | Le barman travaille dans un joli café.
+4725 | metiers | فَنِّيُّ حَاسُوبٍ | technicien informatique | n | B1 | fanniyy ḥāsūb | - | اِسْتَدْعَتِ الشَّرِكَةُ فَنِّيَّ حَاسُوبٍ لِإِصْلَاحِ الشَّبَكَةِ. | L'entreprise a fait venir un technicien informatique pour réparer le réseau.
+4735 | metiers | مُرَبِّيَةُ أَطْفَالٍ | assistante maternelle, nounou | n | B1 | murabbiya aṭfāl | - | تَرَكَتِ الْأُمُّ طِفْلَهَا عِنْدَ مُرَبِّيَةِ أَطْفَالٍ. | La mère a laissé son enfant chez une assistante maternelle.
+4739 | metiers | بَائِعَةٌ | vendeuse | n | B1 | bāʾiʿa | بَائِعَاتٌ | تَعْمَلُ الْبَائِعَةُ فِي مَتْجَرِ الْمَلَابِسِ. | La vendeuse travaille dans le magasin de vêtements.
+4767 | metiers | خَبِيرُ مَكْيَاجٍ | maquilleur | n | B1 | khabīr makyāj | - | زَيَّنَ خَبِيرُ الْمَكْيَاجِ وَجْهَ الْعَرُوسِ. | Le maquilleur a embelli le visage de la mariée.
+4774 | metiers | رَسَّامٌ تَوْضِيحِيٌّ | illustrateur | n | B1 | rassām tawḍīḥī | - | رَسَمَ الرَّسَّامُ التَّوْضِيحِيُّ صُوَرَ الْكِتَابِ كُلَّهَا. | L'illustrateur a dessiné toutes les images du livre.
+4684 | metiers | مُهَنْدِسُ بَرْمَجِيَّاتٍ | ingénieur logiciel | n | B2 | muhandis barmajiyyāt | - | يَعْمَلُ مُهَنْدِسُ الْبَرْمَجِيَّاتِ عَلَى تَطْبِيقٍ جَدِيدٍ. | L'ingénieur logiciel travaille sur une nouvelle application.
+4690 | metiers | اِسْتِشَارِيٌّ | consultant, expert-conseil | n | B2 | istishārī | اِسْتِشَارِيُّونَ | طَلَبَتِ الشَّرِكَةُ رَأْيَ اِسْتِشَارِيٍّ مَاهِرٍ. | L'entreprise a demandé l'avis d'un consultant compétent.
+4700 | metiers | خَيَّاطَةٌ | couturière | n | B2 | khayyāṭa | خَيَّاطَاتٌ | خَاطَتِ الْخَيَّاطَةُ فُسْتَانًا جَمِيلًا لِلْعَرُوسِ. | La couturière a cousu une belle robe pour la mariée.
+4709 | metiers | مُدِيرُ حِسَابَاتِ التَّوَاصُلِ الِاجْتِمَاعِيِّ | gestionnaire de réseaux sociaux | n | B2 | mudīr ḥisābāt at-tawāṣul al-ijtimāʿī | - | وَظَّفَتِ الشَّرِكَةُ مُدِيرَ حِسَابَاتِ التَّوَاصُلِ الِاجْتِمَاعِيِّ. | L'entreprise a engagé un gestionnaire de réseaux sociaux.
+4766 | metiers | مُؤَدِّي الْمَشَاهِدِ الْخَطِرَةِ | cascadeur | n | B2 | muʾaddī al-mashāhid al-khaṭira | - | قَفَزَ مُؤَدِّي الْمَشَاهِدِ الْخَطِرَةِ مِنْ سَطْحِ الْمَبْنَى. | Le cascadeur a sauté du toit de l'immeuble.
+4768 | metiers | مُصَمِّمُ مَلَابِسَ مَسْرَحِيَّةٍ | costumier | n | B2 | muṣammim malābis masraḥiyya | - | يَخِيطُ مُصَمِّمُ الْمَلَابِسِ الْمَسْرَحِيَّةِ أَزْيَاءَ الْمُمَثِّلِينَ. | Le costumier confectionne les costumes des acteurs.
+4770 | metiers | كَاتِبُ سِينَارْيُو | scénariste | n | B2 | kātib sīnāryū | - | كَتَبَ كَاتِبُ السِّينَارْيُو حِوَارًا مُؤَثِّرًا. | Le scénariste a écrit un dialogue émouvant.
+4788 | metiers | مُشَغِّلٌ | opérateur, standardiste | n | B2 | mushaghghil | مُشَغِّلُونَ | أَجَابَ الْمُشَغِّلُ عَلَى الْمُكَالَمَةِ بِأَدَبٍ. | Le standardiste a répondu à l'appel poliment.
+4807 | metiers | وَرَقُ الصَّنْفَرَةِ | papier de verre | n | B2 | waraq aṣ-ṣanfara | - | اِسْتَعْمَلَ النَّجَّارُ وَرَقَ الصَّنْفَرَةِ لِتَنْعِيمِ الْخَشَبِ. | Le menuisier a utilisé du papier de verre pour lisser le bois.
+4810 | metiers | فُرْشَاةٌ أُسْطُوَانِيَّةٌ | rouleau à peinture | n | B2 | furshāh usṭuwāniyya | فُرَشٌ أُسْطُوَانِيَّةٌ | طَلَى الْعَامِلُ الْجِدَارَ بِفُرْشَاةٍ أُسْطُوَانِيَّةٍ. | L'ouvrier a peint le mur avec un rouleau.
+4845 | metiers | نَائِبُ رَئِيسِ الطُّهَاةِ | second de cuisine, sous-chef | n | B2 | nāʾib raʾīs aṭ-ṭuhāh | - | يَحُلُّ نَائِبُ رَئِيسِ الطُّهَاةِ مَحَلَّهُ عِنْدَ غِيَابِهِ. | Le sous-chef le remplace en son absence.
+4847 | metiers | عَامِلُ مَنْجَمِ فَحْمٍ | mineur de charbon | n | B2 | ʿāmil manjam faḥm | - | يَنْزِلُ عَامِلُ مَنْجَمِ الْفَحْمِ تَحْتَ الْأَرْضِ كُلَّ يَوْمٍ. | Le mineur de charbon descend sous terre chaque jour.
+4654 | metiers | كَاتِبُ الْعَدْلِ | notaire | n | C1 | kātib al-ʿadl | - | وَقَّعَ الْبَائِعُ عَقْدَ الْبَيْعِ أَمَامَ كَاتِبِ الْعَدْلِ. | Le vendeur a signé l'acte de vente devant le notaire.
+4655 | metiers | جَصَّاصٌ | plâtrier | n | C1 | jaṣṣāṣ | جَصَّاصُونَ | غَطَّى الْجَصَّاصُ الْحَائِطَ بِطَبَقَةٍ نَاعِمَةٍ. | Le plâtrier a recouvert le mur d'une couche lisse.
+4670 | metiers | عَامِلُ مِينَاءٍ | docker, ouvrier portuaire | n | C1 | ʿāmil mīnāʾ | - | يَشْحَنُ عَامِلُ الْمِينَاءِ الصَّنَادِيقَ عَلَى السَّفِينَةِ. | Le docker charge les caisses sur le navire.
+4679 | metiers | طَبِيبُ أَطْفَالٍ | pédiatre | n | C1 | ṭabīb aṭfāl | - | فَحَصَ طَبِيبُ الْأَطْفَالِ الرَّضِيعَ بِعِنَايَةٍ. | Le pédiatre a examiné le nourrisson avec soin.
+4680 | metiers | طَبِيبُ قَلْبٍ | cardiologue | n | C1 | ṭabīb qalb | - | نَصَحَنِي طَبِيبُ الْقَلْبِ بِالْمَشْيِ كُلَّ يَوْمٍ. | Le cardiologue m'a conseillé de marcher chaque jour.
+4682 | metiers | طَبِيبٌ نَفْسِيٌّ | psychiatre | n | C1 | ṭabīb nafsī | - | يُعَالِجُ الطَّبِيبُ النَّفْسِيُّ مَرْضَى الِاكْتِئَابِ. | Le psychiatre soigne les malades atteints de dépression.
+4685 | metiers | عَالِمُ بَيَانَاتٍ | data scientist, spécialiste des données | n | C1 | ʿālim bayānāt | - | يُحَلِّلُ عَالِمُ الْبَيَانَاتِ مَلَايِينَ السِّجِلَّاتِ. | Le data scientist analyse des millions d'enregistrements.
+4705 | metiers | عَامِلُ سُقُوفٍ | couvreur | n | C1 | ʿāmil suqūf | - | صَعِدَ عَامِلُ السُّقُوفِ إِلَى السَّطْحِ لِإِصْلَاحِهِ. | Le couvreur est monté sur le toit pour le réparer.
+4714 | metiers | تَدْرِيبٌ عَمَلِيٌّ | formation sur le terrain, formation pratique | n | C1 | tadrīb ʿamalī | - | يَتَلَقَّى الْمُوَظَّفُونَ الْجُدُدُ تَدْرِيبًا عَمَلِيًّا فِي الْمَصْنَعِ. | Les nouveaux employés reçoivent une formation sur le terrain à l'usine.
+4722 | metiers | رَسَّامٌ صِنَاعِيٌّ | dessinateur industriel | n | C1 | rassām ṣināʿī | - | أَعَدَّ الرَّسَّامُ الصِّنَاعِيُّ مُخَطَّطَاتِ الْآلَةِ. | Le dessinateur industriel a préparé les plans de la machine.
+4727 | metiers | مُمْسِكُ دَفَاتِرَ | teneur de livres, aide-comptable | n | C1 | mumsik dafātir | - | يُسَجِّلُ مُمْسِكُ الدَّفَاتِرِ الْفَوَاتِيرَ كُلَّ مَسَاءٍ. | L'aide-comptable enregistre les factures chaque soir.
+4729 | metiers | سِمْسَارُ تَأْمِينٍ | courtier en assurances | n | C1 | simsār taʾmīn | - | شَرَحَ سِمْسَارُ التَّأْمِينِ شُرُوطَ الْعَقْدِ لِلزَّبُونِ. | Le courtier en assurances a expliqué les conditions du contrat au client.
+4746 | metiers | مُجَلِّدُ كُتُبٍ | relieur | n | C1 | mujallid kutub | - | رَمَّمَ مُجَلِّدُ الْكُتُبِ الْمُصْحَفَ الْقَدِيمَ. | Le relieur a restauré l'ancien exemplaire du Coran.
+4748 | metiers | إِحْصَائِيٌّ | statisticien | n | C1 | iḥṣāʾī | إِحْصَائِيُّونَ | يَدْرُسُ الْإِحْصَائِيُّ نَتَائِجَ الِاسْتِطْلَاعِ. | Le statisticien étudie les résultats du sondage.
+4750 | metiers | فَنِّيُّ أَشِعَّةٍ | manipulateur radio | n | C1 | fanniyy ashiʿʿa | - | صَوَّرَ فَنِّيُّ الْأَشِعَّةِ صَدْرَ الْمَرِيضِ. | Le manipulateur radio a radiographié la poitrine du malade.
+4755 | metiers | طَبِيبُ تَخْدِيرٍ | anesthésiste | n | C1 | ṭabīb takhdīr | - | تَحَدَّثَ طَبِيبُ التَّخْدِيرِ مَعَ الْمَرِيضِ قَبْلَ الْعَمَلِيَّةِ. | L'anesthésiste a parlé au patient avant l'opération.
+4756 | metiers | طَبِيبُ نِسَاءٍ | gynécologue | n | C1 | ṭabīb nisāʾ | - | زَارَتِ الْحَامِلُ طَبِيبَ النِّسَاءِ كُلَّ شَهْرٍ. | La femme enceinte a consulté le gynécologue chaque mois.
+4758 | metiers | طَبِيبُ أَعْصَابٍ | neurologue | n | C1 | ṭabīb aʿṣāb | - | شَخَّصَ طَبِيبُ الْأَعْصَابِ سَبَبَ الصُّدَاعِ. | Le neurologue a diagnostiqué la cause des maux de tête.
+4759 | metiers | طَبِيبُ تَقْوِيمِ الْأَسْنَانِ | orthodontiste | n | C1 | ṭabīb taqwīm al-asnān | - | رَكَّبَ طَبِيبُ تَقْوِيمِ الْأَسْنَانِ جِهَازًا لِلْوَلَدِ. | L'orthodontiste a posé un appareil à l'enfant.
+4761 | metiers | مُعَالِجُ الْعِظَامِ | ostéopathe | n | C1 | muʿālij al-ʿiẓām | - | ذَهَبَ الرِّيَاضِيُّ إِلَى مُعَالِجِ الْعِظَامِ بَعْدَ الْإِصَابَةِ. | Le sportif est allé chez l'ostéopathe après sa blessure.
+4763 | metiers | أَخِصَّائِيُّ صِحَّةِ الْأَسْنَانِ | hygiéniste dentaire | n | C1 | akhiṣṣāʾī ṣiḥḥa al-asnān | - | نَظَّفَ أَخِصَّائِيُّ صِحَّةِ الْأَسْنَانِ أَسْنَانِي. | L'hygiéniste dentaire a nettoyé mes dents.
+4777 | metiers | مُصَمِّمُ تَجْرِبَةِ الْمُسْتَخْدِمِ | designer UX | n | C1 | muṣammim tajriba al-mustakhdim | - | يُحَسِّنُ مُصَمِّمُ تَجْرِبَةِ الْمُسْتَخْدِمِ شَكْلَ التَّطْبِيقِ. | Le designer UX améliore l'apparence de l'application.
+4779 | metiers | مُسَوِّقٌ رَقْمِيٌّ | spécialiste du marketing numérique | n | C1 | musawwiq raqmī | مُسَوِّقُونَ رَقْمِيُّونَ | يُعْلِنُ الْمُسَوِّقُ الرَّقْمِيُّ عَنِ الْمُنْتَجَاتِ عَلَى الْإِنْتَرْنِتِ. | Le spécialiste du marketing numérique annonce les produits sur Internet.
+4780 | metiers | أَخِصَّائِيُّ تَحْسِينِ مُحَرِّكَاتِ الْبَحْثِ | spécialiste du référencement | n | C1 | akhiṣṣāʾī taḥsīn muḥarrikāt al-baḥth | - | يَعْمَلُ أَخِصَّائِيُّ تَحْسِينِ مُحَرِّكَاتِ الْبَحْثِ عَلَى رَفْعِ تَرْتِيبِ الْمَوْقِعِ. | Le spécialiste du référencement travaille à améliorer le classement du site.
+4791 | metiers | أَرْدُوَازٌ | ardoise | n | C1 | arduwāz | - | سَقْفُ الْبَيْتِ مَصْنُوعٌ مِنَ الْأَرْدُوَازِ. | Le toit de la maison est fait d'ardoise.
+4793 | metiers | مُدَرِّبُ كِلَابٍ | maître-chien | n | C1 | mudarrib kilāb | - | يَقُودُ مُدَرِّبُ الْكِلَابِ كَلْبَ الشُّرْطَةِ فِي الْمَطَارِ. | Le maître-chien conduit le chien de police à l'aéroport.
+4803 | metiers | مِنْشَارٌ آلِيٌّ | tronçonneuse | n | C1 | minshār ālī | مَنَاشِيرُ آلِيَّةٌ | قَطَعَ الْحَطَّابُ الشَّجَرَةَ بِمِنْشَارٍ آلِيٍّ. | Le bûcheron a abattu l'arbre avec une tronçonneuse.
+4813 | metiers | مُرَكِّبٌ | installateur, monteur | n | C1 | murakkib | مُرَكِّبُونَ | جَاءَ الْمُرَكِّبُ لِتَرْكِيبِ جِهَازِ التَّدْفِئَةِ. | L'installateur est venu poser le chauffage.
+4824 | metiers | مُفَوَّضٌ | commissaire, délégué | n | C1 | mufawwaḍ | مُفَوَّضُونَ | عَيَّنَتِ الْحُكُومَةُ مُفَوَّضًا لِلشُّؤُونِ الْخَارِجِيَّةِ. | Le gouvernement a nommé un commissaire aux affaires étrangères.
+4827 | metiers | مُوَقِّفُ السَّيَّارَاتِ | voiturier | n | C1 | muwaqqif as-sayyārāt | - | أَعْطَيْتُ مُوَقِّفَ السَّيَّارَاتِ مِفْتَاحَ سَيَّارَتِي. | J'ai donné la clé de ma voiture au voiturier.
+4833 | metiers | مُشْرِفَةُ التَّمْرِيضِ | infirmière-chef, intendante | n | C1 | mushrifa at-tamrīḍ | - | تُوَزِّعُ مُشْرِفَةُ التَّمْرِيضِ الْمَهَامَّ عَلَى الْمُمَرِّضَاتِ. | L'infirmière-chef répartit les tâches entre les infirmières.
+4834 | metiers | عَامِلُ تَجْمِيعٍ | monteur, ajusteur | n | C1 | ʿāmil tajmīʿ | - | يَعْمَلُ عَامِلُ التَّجْمِيعِ فِي مَصْنَعِ السَّيَّارَاتِ. | Le monteur travaille dans l'usine d'automobiles.
+4842 | metiers | مُنْشِئٌ | constructeur, bâtisseur | n | C1 | munshiʾ | مُنْشِئُونَ | أَشْرَفَ الْمُنْشِئُ عَلَى بِنَاءِ الْجِسْرِ. | Le constructeur a supervisé la construction du pont.
+4658 | metiers | زَجَّاجٌ | vitrier | n | C2 | zajjāj | زَجَّاجُونَ | رَكَّبَ الزَّجَّاجُ النَّافِذَةَ الْمَكْسُورَةَ. | Le vitrier a posé la fenêtre cassée.
+4660 | metiers | رَسَّامُ خَرَائِطَ | cartographe | n | C2 | rassām kharāʾiṭ | - | رَسَمَ رَسَّامُ الْخَرَائِطِ حُدُودَ الْمِنْطَقَةِ بِدِقَّةٍ. | Le cartographe a dessiné les limites de la région avec précision.
+4794 | metiers | طِلَاءٌ أَسَاسِيٌّ | apprêt, peinture de base | n | C2 | ṭilāʾ asāsī | - | يُوضَعُ الطِّلَاءُ الْأَسَاسِيُّ قَبْلَ الصِّبْغِ. | On applique la sous-couche avant la peinture.
+4798 | metiers | فُنْدُقِيٌّ | hôtelier | n | C2 | funduqī | فُنْدُقِيُّونَ | يَسْتَقْبِلُ الْفُنْدُقِيُّ نُزَلَاءَهُ بِالتَّرْحِيبِ. | L'hôtelier accueille ses clients avec chaleur.
+4799 | metiers | أَعْمَالُ الْبِنَاءِ | travaux de maçonnerie, maçonnerie | n | C2 | aʿmāl al-bināʾ | - | تَتَطَلَّبُ أَعْمَالُ الْبِنَاءِ صَبْرًا وَدِقَّةً. | Les travaux de maçonnerie demandent patience et précision.
+4800 | metiers | خَشَبٌ صُلْبٌ | bois dur | n | C2 | khashab ṣulb | - | الْبَلُّوطُ خَشَبٌ صُلْبٌ يَدُومُ طَوِيلًا. | Le chêne est un bois dur qui dure longtemps.
+4801 | metiers | خَشَبٌ رَقَائِقِيٌّ | contreplaqué | n | C2 | khashab raqāʾiqī | - | صَنَعَ النَّجَّارُ الْخِزَانَةَ مِنَ الْخَشَبِ الرَّقَائِقِيِّ. | Le menuisier a fait l'armoire en contreplaqué.
+4812 | metiers | مَعْجُونٌ | mastic, pâte à reboucher | n | C2 | maʿjūn | مَعَاجِينُ | سَدَّ الْعَامِلُ الشُّقُوقَ بِالْمَعْجُونِ. | L'ouvrier a bouché les fentes avec du mastic.
+4816 | metiers | مُعَالِجٌ بِتَقْوِيمِ الْعَمُودِ الْفِقْرِيِّ | chiropracteur | n | C2 | muʿālij bi-taqwīm al-ʿamūd al-fiqrī | - | زَارَ الْمَرِيضُ مُعَالِجًا بِتَقْوِيمِ الْعَمُودِ الْفِقْرِيِّ. | Le patient a consulté un chiropracteur.
+4819 | metiers | تِقْنِيٌّ | technologue, technicien spécialisé | n | C2 | tiqnī | تِقْنِيُّونَ | أَصْلَحَ التِّقْنِيُّ الْجِهَازَ فِي الْمُخْتَبَرِ. | Le technologue a réparé l'appareil au laboratoire.
+4820 | metiers | طَبِيبُ أَوْرَامٍ | oncologue | n | C2 | ṭabīb awrām | - | وَصَفَ طَبِيبُ الْأَوْرَامِ عِلَاجًا جَدِيدًا. | L'oncologue a prescrit un nouveau traitement.
+4821 | metiers | عَامِلُ آلَاتٍ | machiniste, opérateur de machines | n | C2 | ʿāmil ālāt | - | يُشَغِّلُ عَامِلُ الْآلَاتِ الْمَاكِينَةَ الْكَبِيرَةَ. | L'opérateur fait fonctionner la grosse machine.
+4829 | metiers | مُدِيرُ مَكْتَبِ الْبَرِيدِ | receveur des postes | n | C2 | mudīr maktab al-barīd | - | يُشْرِفُ مُدِيرُ مَكْتَبِ الْبَرِيدِ عَلَى مُوَظَّفِيهِ. | Le receveur des postes supervise ses employés.
+4832 | metiers | خَادِمُ الْكَنِيسَةِ | sacristain, bedeau | n | C2 | khādim al-kanīsa | - | فَتَحَ خَادِمُ الْكَنِيسَةِ الْبَابَ صَبَاحًا. | Le sacristain a ouvert la porte le matin.
+15560 | liaison | سَهْوًا | par inadvertance, par mégarde | adv | C1 | sahwā | - | حَذَفَ الْمُوَظَّفُ الْمِلَفَّ سَهْوًا. | L'employé a supprimé le dossier par inadvertance.
+15562 | adjectifs | لَا يُقْهَرُ | invincible | adj | C1 | lā yuqhar | - | كَانَ الْجَيْشُ لَا يُقْهَرُ فِي نَظَرِ النَّاسِ. | Aux yeux des gens, l'armée était invincible.
+15462 | arts | مُجَسَّمٌ | effigie, figure sculptée | n | C2 | mujassam | مُجَسَّمَاتٌ | أَحْرَقَ الْمُتَظَاهِرُونَ مُجَسَّمًا لِلْمَلِكِ. | Les manifestants ont brûlé une effigie du roi.
+15465 | adjectifs | مُلَيِّنٌ | émollient, adoucissant | adj | C2 | mulayyin | مُلَيِّنَةٌ | دَهَنَ الطَّبِيبُ الْجِلْدَ بِمَرْهَمٍ مُلَيِّنٍ. | Le médecin a enduit la peau d'une pommade émolliente.
+15467 | adjectifs | سَرِيعُ الزَّوَالِ | fugace, évanescent | adj | C2 | sarīʿ az-zawāl | - | الْجَمَالُ سَرِيعُ الزَّوَالِ وَالْأَخْلَاقُ بَاقِيَةٌ. | La beauté est fugace, la bonne conduite demeure.
+15473 | emotions | حَمِيَّةٌ | ferveur, ardeur, zèle | n | C2 | ḥamiyya | - | دَافَعَ الشَّابُّ عَنْ رَأْيِهِ بِحَمِيَّةٍ. | Le jeune homme a défendu son opinion avec ferveur.
+15476 | verbes-plus | اِسْتَهَانَ بِ | bafouer, mépriser, faire peu de cas de | v | C2 | istahāna bi | يَسْتَهِينُ · اِسْتِهَانَةٌ | اِسْتَهَانَ الْمُجْرِمُ بِالْقَانُونِ وَبِالنَّاسِ. | Le criminel a bafoué la loi et les gens.
+15478 | verbes-plus | أَجَّجَ | attiser, fomenter | v | C2 | ajjaja | يُؤَجِّجُ · تَأْجِيجٌ | أَجَّجَ الْخَطِيبُ نَارَ الْفِتْنَةِ بَيْنَ النَّاسِ. | L'orateur a attisé le feu de la discorde entre les gens.
+15486 | caractere | سَلِيمُ الطَّوِيَّةِ | candide, sans malice | adj | C2 | salīm aṭ-ṭawiyya | - | الطِّفْلُ سَلِيمُ الطَّوِيَّةِ لَا يَعْرِفُ الْخِدَاعَ. | L'enfant, sans malice, ne connaît pas la tromperie.
+15488 | adjectifs | غَيْرُ قَابِلٍ لِلتَّغْيِيرِ | immuable, qui ne peut changer | adj | C2 | ghayr qābil lit-taghyīr | - | قَوَانِينُ الطَّبِيعَةِ غَيْرُ قَابِلَةٍ لِلتَّغْيِيرِ. | Les lois de la nature sont immuables.
+15489 | caractere | جَامِدُ الْمَلَامِحِ | impassible, au visage de marbre | adj | C2 | jāmid al-malāmiḥ | - | ظَلَّ الْقَاضِي جَامِدَ الْمَلَامِحِ أَثْنَاءَ الْجَلْسَةِ. | Le juge est resté impassible pendant l'audience.
+15491 | pensee | ثَاقِبٌ | pénétrant, incisif | adj | C2 | thāqib | ثَاقِبَةٌ | يَتَمَيَّزُ الْمُحَلِّلُ بِنَظْرَةٍ ثَاقِبَةٍ. | L'analyste se distingue par un regard pénétrant.
+15497 | langue | تَقْرِيعٌ | réprimande cinglante, invectives | n | C2 | taqrīʿ | - | تَلَقَّى الْمَسْؤُولُ تَقْرِيعًا شَدِيدًا مِنَ الصَّحَافَةِ. | Le responsable a essuyé une vive réprimande de la presse.
+15498 | adjectifs | مُتَأَصِّلٌ | invétéré, profondément enraciné | adj | C2 | mutaʾaṣṣil | مُتَأَصِّلَةٌ | الْكَسَلُ عَادَةٌ مُتَأَصِّلَةٌ فِي نَفْسِهِ. | La paresse est une habitude invétérée chez lui.
+15499 | caractere | قَلِيلُ الِاحْتِرَامِ | irrévérencieux, peu respectueux | adj | C2 | qalīl al-iḥtirām | - | كَانَ كَلَامُهُ قَلِيلَ الِاحْتِرَامِ لِلْكِبَارِ. | Ses propos étaient irrévérencieux envers les aînés.
+15500 | caractere | فَكِهٌ | jovial, facétieux | adj | C2 | fakih | فَكِهَةٌ · فَكِهُونَ | جَدِّي رَجُلٌ فَكِهٌ يُضْحِكُ الْجَمِيعَ. | Mon grand-père est un homme jovial qui fait rire tout le monde.
+15501 | emotions | كَثِيرُ الْبُكَاءِ | larmoyant, qui pleure beaucoup | adj | C2 | kathīr al-bukāʾ | - | كَانَ الطِّفْلُ كَثِيرَ الْبُكَاءِ فِي اللَّيْلِ. | L'enfant pleurait beaucoup la nuit.
+15502 | arts | هَجَا | satiriser, tourner en ridicule | v | C2 | hajā | يَهْجُو · هَجْوٌ | هَجَا الشَّاعِرُ الْحَاكِمَ فِي قَصِيدَتِهِ. | Le poète a tourné le gouverneur en ridicule dans son poème.
+15503 | caractere | مُتَهَتِّكٌ | libertin, dévergondé | adj | C2 | mutahattik | مُتَهَتِّكُونَ | عُرِفَ ذٰلِكَ الشَّاعِرُ بِحَيَاتِهِ الْمُتَهَتِّكَةِ. | Ce poète était connu pour sa vie libertine.
+15504 | caractere | مَاجِنٌ | licencieux, débauché | adj | C2 | mājin | مَاجِنَةٌ · مُجَّانٌ | حَذَّرَ الْوَاعِظُ مِنَ الْكَلَامِ الْمَاجِنِ. | Le prédicateur a mis en garde contre les propos licencieux.
+15508 | adjectifs | حَضِيضٌ | nadir, point le plus bas | n | C2 | ḥaḍīḍ | - | وَصَلَتِ الشَّرِكَةُ إِلَى الْحَضِيضِ بَعْدَ الْإِفْلَاسِ. | L'entreprise a touché le fond après la faillite.
+15511 | pensee | دَوَاءٌ لِكُلِّ دَاءٍ | panacée, remède universel | n | C2 | dawāʾ li-kull dāʾ | - | لَا يُوجَدُ دَوَاءٌ لِكُلِّ دَاءٍ. | Il n'existe pas de panacée.
+15516 | caractere | مُغْتَرٌّ | présomptueux, imbu de soi | adj | C2 | mughtarr | مُغْتَرَّةٌ · مُغْتَرُّونَ | لَا تَكُنْ مُغْتَرًّا بِعِلْمِكَ فَوْقَ الْحَدِّ. | Ne sois pas présomptueux au sujet de ton savoir.
+15523 | nature | وَحْلٌ | bourbier, boue épaisse | n | C2 | waḥl | أَوْحَالٌ | غَاصَتِ الْعَرَبَةُ فِي الْوَحْلِ. | La charrette s'est enfoncée dans le bourbier.
+15528 | adjectifs | مَصُونٌ | inviolable, protégé | adj | C2 | maṣūn | مَصُونَةٌ | حَقُّ الْإِنْسَانِ فِي الْحَيَاةِ مَصُونٌ فِي الشَّرِيعَةِ. | Le droit de l'homme à la vie est inviolable dans la loi.
+15529 | verbes-plus | أَشْبَعَ | rassasier, assouvir | v | C2 | ashbaʿa | يُشْبِعُ · إِشْبَاعٌ | أَشْبَعَ الطَّعَامُ جُوعَ الْمُسَافِرِينَ. | Le repas a assouvi la faim des voyageurs.
+15530 | travail | مَنْصِبٌ صُورِيٌّ | sinécure, poste sans charge réelle | n | C2 | manṣib ṣūrī | - | حَصَلَ قَرِيبُ الْوَزِيرِ عَلَى مَنْصِبٍ صُورِيٍّ. | Le proche du ministre a obtenu une sinécure.
+15535 | pensee | تَحَايُلٌ | subterfuge, ruse | n | C2 | taḥāyul | - | لَجَأَ التَّاجِرُ إِلَى التَّحَايُلِ لِيَتَهَرَّبَ مِنَ الضَّرِيبَةِ. | Le commerçant a recouru à un subterfuge pour échapper à l'impôt.
+15539 | caractere | هَيَّابٌ | timoré, craintif | adj | C2 | hayyāb | هَيَّابَةٌ · هَيَّابُونَ | كَانَ الْجُنْدِيُّ هَيَّابًا قَبْلَ الْمَعْرَكَةِ. | Le soldat était craintif avant la bataille.
+15544 | pensee | عَصِيٌّ عَلَى الْفَهْمِ | insondable, impénétrable | adj | C2 | ʿaṣiyy ʿalā al-fahm | - | بَقِيَ سِرُّ ذٰلِكَ الْحَادِثِ عَصِيًّا عَلَى الْفَهْمِ. | Le secret de cet accident est resté insondable.
+15545 | verbes-plus | اِغْتَصَبَ | usurper, s'emparer par la force | v | C2 | ightaṣaba | يَغْتَصِبُ · اِغْتِصَابٌ | اِغْتَصَبَ الْقَائِدُ الْعَرْشَ مِنْ أَخِيهِ. | Le chef a usurpé le trône de son frère.
+15547 | liaison | بِالنِّيَابَةِ | par procuration, à la place de | adv | C2 | bi-n-niyāba | - | وَقَّعَ الْوَكِيلُ الْعَقْدَ بِالنِّيَابَةِ عَنْ مُوَكِّلِهِ. | Le mandataire a signé le contrat par procuration pour son mandant.
+15548 | langue | كَلَامٌ لَاذِعٌ | propos venimeux, vitriol | n | C2 | kalām lādhiʿ | - | جَرَحَنِي كَلَامُهُ اللَّاذِعُ أَمَامَ الْجَمِيعِ. | Ses propos venimeux m'ont blessé devant tout le monde.
+15553 | verbes-plus | أَطْرَبَ | ravir, enchanter, griser | v | C2 | aṭraba | يُطْرِبُ · إِطْرَابٌ | أَطْرَبَ صَوْتُ الْمُنْشِدِ الْحَاضِرِينَ. | La voix du chanteur a enchanté les personnes présentes.
+15554 | adjectifs | غَيْرُ مَعْصُومٍ | faillible | adj | C2 | ghayr maʿṣūm | - | الْإِنْسَانُ غَيْرُ مَعْصُومٍ مِنَ الْخَطَأِ. | L'homme n'est pas à l'abri de l'erreur, il est faillible.
+15564 | langue | تَسْمِيَةٌ خَاطِئَةٌ | appellation impropre | n | C2 | tasmiya khāṭiʾa | - | هٰذِهِ تَسْمِيَةٌ خَاطِئَةٌ لَا تَصِفُ الْوَاقِعَ. | C'est une appellation impropre qui ne décrit pas la réalité.
+15566 | verbes-plus | هَدَّأَ | apaiser, pacifier, calmer | v | C2 | haddaʾa | يُهَدِّئُ · تَهْدِئَةٌ | هَدَّأَتِ الْأُمُّ طِفْلَهَا بِأُنْشُودَةٍ. | La mère a apaisé son enfant par une berceuse.
+15567 | verbes-plus | حَيَّرَ | rendre perplexe, déconcerter | v | C2 | ḥayyara | يُحَيِّرُ · تَحْيِيرٌ | حَيَّرَنِي السُّؤَالُ فَلَمْ أَعْرِفْ جَوَابًا. | La question m'a rendu perplexe et je n'ai pas su répondre.
+15570 | droit | إِمْهَالٌ | sursis, délai de grâce | n | C2 | imhāl | - | مَنَحَتِ الْمَحْكَمَةُ الْمُتَّهَمَ إِمْهَالًا أُسْبُوعًا. | Le tribunal a accordé un sursis d'une semaine à l'accusé.
+15572 | caractere | خُنُوعٌ | servilité, soumission humiliante | n | C2 | khunūʿ | - | رَفَضَ الشَّعْبُ الْخُنُوعَ لِلظَّالِمِ. | Le peuple a refusé la servilité devant l'oppresseur.
+15573 | caractere | تَعَصُّبٌ | fanatisme | n | C2 | taʿaṣṣub | - | يُفْسِدُ التَّعَصُّبُ الْعُقُولَ وَالْقُلُوبَ. | Le fanatisme corrompt les esprits et les cœurs.
+11591 | liaison | إِلَى أَعْلَى | en haut, vers le haut | adv | A1 | ilā aʿlā | - | نَظَرَ الطِّفْلُ إِلَى أَعْلَى. | L'enfant a regardé vers le haut.
+11593 | expressions | كَانَ يُمْكِنُ | pouvait, aurait pu | expr | A1 | kāna yumkin | - | كَانَ يُمْكِنُ أَنْ يَنْجَحَ لَوْ دَرَسَ أَكْثَرَ. | Il aurait pu réussir s'il avait plus étudié.
+11595 | verbes-plus | يَنْبَغِي | il faut, il convient de, devrait | v | A1 | yanbaghī | - | يَنْبَغِي أَنْ تَنَامَ مُبَكِّرًا. | Tu devrais te coucher tôt.
+11575 | liaison | نَفْسُكَ | toi-même (masc.) | pron | A2 | nafsuk | - | أَنْتَ نَفْسُكَ سَتَخْتَارُ الطَّرِيقَ. | Toi-même, tu choisiras le chemin.
+11577 | liaison | نَفْسُهَا | elle-même | pron | A2 | nafsuhā | - | هِيَ نَفْسُهَا كَتَبَتِ الرِّسَالَةَ. | C'est elle-même qui a écrit la lettre.
+11579 | liaison | أَنْفُسُنَا | nous-mêmes | pron | A2 | anfusunā | - | نَحْنُ أَنْفُسُنَا بَنَيْنَا هٰذَا الْبَيْتَ. | Nous avons nous-mêmes construit cette maison.
+11580 | liaison | أَنْفُسُكُمْ | vous-mêmes | pron | A2 | anfusukum | - | أَنْتُمْ أَنْفُسُكُمْ شَاهَدْتُمُ الْحَادِثَ. | Vous avez vous-mêmes vu l'accident.
+11581 | liaison | أَنْفُسُهُمْ | eux-mêmes, elles-mêmes | pron | A2 | anfusuhum | - | هُمْ أَنْفُسُهُمْ أَصْلَحُوا السَّيَّارَةَ. | Ce sont eux-mêmes qui ont réparé la voiture.
+11588 | expressions | كَمْ تَبْعُدُ | à quelle distance se trouve | expr | A2 | kam tabʿud | - | كَمْ تَبْعُدُ الْمَحَطَّةُ عَنْ هُنَا؟ | À quelle distance d'ici se trouve la gare ?
+11605 | expressions | يَا لَلْعَجَبِ | quelle merveille !, comme c'est étonnant ! | expr | A2 | yā lal-ʿajab | - | يَا لَلْعَجَبِ مَا أَجْمَلَ هٰذَا الْمَنْظَرَ! | Quelle merveille, que ce paysage est beau !
+11597 | expressions | حَرِيٌّ بِكَ أَنْ | tu ferais mieux de | expr | B1 | ḥarī bika an | - | حَرِيٌّ بِكَ أَنْ تَسْتَرِيحَ قَلِيلًا. | Tu ferais mieux de te reposer un peu.
+11610 | liaison | بِصَوْتٍ عَالٍ | à voix haute | adv | B1 | bi-ṣawt ʿāl | - | قَرَأَ الطَّالِبُ الدَّرْسَ بِصَوْتٍ عَالٍ. | L'élève a lu la leçon à voix haute.
+11622 | liaison | عَدَدٌ كَبِيرٌ مِنْ | un grand nombre de | det | B1 | ʿadad kabīr min | - | حَضَرَ عَدَدٌ كَبِيرٌ مِنَ النَّاسِ الْحَفْلَ. | Un grand nombre de personnes ont assisté à la fête.
+11623 | liaison | عَدَدٌ مُتَزَايِدٌ مِنْ | un nombre croissant de | det | B2 | ʿadad mutazāyid min | - | يَدْرُسُ الْعَرَبِيَّةَ عَدَدٌ مُتَزَايِدٌ مِنَ الطُّلَّابِ. | Un nombre croissant d'étudiants apprennent l'arabe.
+11624 | liaison | حِفْنَةٌ مِنْ | une poignée de | det | B2 | ḥifna min | - | لَمْ يَبْقَ إِلَّا حِفْنَةٌ مِنَ التَّمْرِ. | Il ne restait qu'une poignée de dattes.
+11626 | liaison | عَدَدٌ مِنْ | un certain nombre de | det | B2 | ʿadad min | - | اِنْضَمَّ عَدَدٌ مِنَ الْمُتَطَوِّعِينَ إِلَى الْفَرِيقِ. | Un certain nombre de volontaires ont rejoint l'équipe.
+11620 | expressions | وَمَا إِلَى ذٰلِكَ | et tout le reste, et cetera | expr | C1 | wa-mā ilā dhālik | - | اِشْتَرَيْتُ خُبْزًا وَحَلِيبًا وَمَا إِلَى ذٰلِكَ. | J'ai acheté du pain, du lait et le reste.
+11614 | liaison | عَلَى قِمَّةِ | au sommet de | prep | C2 | ʿalā qimma | - | بُنِيَ الْقَصْرُ عَلَى قِمَّةِ الْجَبَلِ. | Le château a été bâti au sommet de la montagne.
+11615 | liaison | فِي خِضَمِّ | au milieu de (tumulte, tourmente) | prep | C2 | fī khiḍamm | - | وَقَفَ الْقَائِدُ ثَابِتًا فِي خِضَمِّ الْمَعْرَكَةِ. | Le chef est resté ferme au milieu de la bataille.
+7411 | nature | شُرُوقُ الشَّمْسِ | lever du soleil | n | A2 | shurūq ash-shams | - | نَسْتَيْقِظُ قَبْلَ شُرُوقِ الشَّمْسِ لِنُصَلِّيَ الْفَجْرَ. | Nous nous réveillons avant le lever du soleil pour prier l'aube.
+7412 | nature | خَرَجَ فِي نُزْهَةٍ | aller se promener | expr | A2 | kharaja fī nuzha | - | خَرَجَتِ الْأُسْرَةُ فِي نُزْهَةٍ بَعْدَ الْعَصْرِ. | La famille est allée se promener dans l'après-midi.
+7409 | environnement | أَعَادَ التَّدْوِيرَ | recycler | expr | B1 | aʿāda at-tadwīr | - | أَعَادَتِ الْمَدِينَةُ تَدْوِيرَ نِصْفِ نُفَايَاتِهَا. | La ville a recyclé la moitié de ses déchets.
+7420 | nature | تُولِيبٌ | tulipe | n | B1 | tūlīb | - | زَرَعَ الْجَارُ التُّولِيبَ فِي الْحَدِيقَةِ. | Le voisin a planté des tulipes dans le jardin.
+7476 | nature | تَنُّوبٌ | sapin | n | B1 | tannūb | تَنَانِيبُ | يُزَيِّنُ النَّاسُ التَّنُّوبَ فِي بَعْضِ الْبِلَادِ. | Dans certains pays, on décore le sapin.
+7486 | nature | هِنْدِبَاءُ بَرِّيَّةٌ | pissenlit | n | B1 | hindibāʾ barriyya | - | تَنْبُتُ الْهِنْدِبَاءُ الْبَرِّيَّةُ فِي الْمُرُوجِ. | Les pissenlits poussent dans les prairies.
+7497 | nature | مَسَارٌ طَبِيعِيٌّ | sentier de découverte, sentier nature | n | B1 | masār ṭabīʿī | مَسَارَاتٌ طَبِيعِيَّةٌ | سَلَكْنَا مَسَارًا طَبِيعِيًّا عَبْرَ الْغَابَةِ. | Nous avons suivi un sentier de découverte à travers la forêt.
+7547 | nature | كَثِيرُ التِّلَالِ | vallonné | adj | B1 | kathīr at-tilāl | - | الْمِنْطَقَةُ كَثِيرَةُ التِّلَالِ وَالْأَوْدِيَةِ. | La région est vallonnée, pleine de collines et de vallées.
+7616 | nature | نِصْفُ الْقَمَرِ | demi-lune | n | B1 | niṣf al-qamar | - | ظَهَرَ نِصْفُ الْقَمَرِ فَوْقَ الْأُفُقِ. | La demi-lune est apparue au-dessus de l'horizon.
+7441 | sciences | مَادَّةٌ مَعْدِنِيَّةٌ | minéral, substance minérale | n | B2 | mādda maʿdiniyya | مَوَادُّ مَعْدِنِيَّةٌ | يَحْتَاجُ الْجِسْمُ إِلَى مَوَادَّ مَعْدِنِيَّةٍ كَالْكَالْسِيُومِ. | Le corps a besoin de minéraux comme le calcium.
+7459 | arts | رَسْمٌ صَخْرِيٌّ | peinture rupestre | n | B2 | rasm ṣakhrī | رُسُومٌ صَخْرِيَّةٌ | وَجَدَ الْعُلَمَاءُ رُسُومًا صَخْرِيَّةً فِي الْكَهْفِ. | Les savants ont trouvé des peintures rupestres dans la grotte.
+7471 | nature | قَيْقَبٌ | érable | n | B2 | qayqab | - | يَتَحَوَّلُ لَوْنُ الْقَيْقَبِ إِلَى الْأَحْمَرِ فِي الْخَرِيفِ. | La couleur de l'érable devient rouge en automne.
+7472 | nature | زَانٌ | hêtre | n | B2 | zān | - | ظَلَّلَتْ أَشْجَارُ الزَّانِ الطَّرِيقَ الطَّوِيلَ. | Les hêtres ont ombragé la longue route.
+7489 | nature | سَحْلَبٌ | orchidée | n | B2 | saḥlab | - | تَنْمُو أَزْهَارُ السَّحْلَبِ فِي الْمَنَاطِقِ الرَّطْبَةِ. | Les orchidées poussent dans les régions humides.
+7491 | nature | حَوْذَانٌ | bouton-d'or | n | B2 | ḥawdhān | - | تُزَيِّنُ أَزْهَارُ الْحَوْذَانِ الصَّفْرَاءُ الْمَرْجَ. | Les boutons-d'or jaunes ornent la prairie.
+7498 | nature | حُمَمٌ بُرْكَانِيَّةٌ | lave | n | B2 | ḥumam burkāniyya | - | تَدَفَّقَتِ الْحُمَمُ الْبُرْكَانِيَّةُ نَحْوَ الْقَرْيَةِ. | La lave s'est écoulée vers le village.
+7499 | nature | فُوَّهَةٌ بُرْكَانِيَّةٌ | cratère | n | B2 | fuwwaha burkāniyya | فُوَّهَاتٌ بُرْكَانِيَّةٌ | يَصْعَدُ السُّيَّاحُ إِلَى الْفُوَّهَةِ الْبُرْكَانِيَّةِ. | Les touristes montent jusqu'au cratère.
+7514 | nature | جِذْعٌ مَقْطُوعٌ | souche, tronc coupé | n | B2 | jidhʿ maqṭūʿ | - | جَلَسَ الْوَلَدُ عَلَى جِذْعٍ مَقْطُوعٍ يَسْتَرِيحُ. | Le garçon s'est assis sur une souche pour se reposer.
+7543 | nature | مُشَجَّرٌ | boisé, planté d'arbres | adj | B2 | mushajjar | مُشَجَّرَةٌ | الْمُنْحَدَرُ مُشَجَّرٌ بِالصَّنَوْبَرِ. | La pente est boisée de pins.
+7545 | nature | طُحْلُبِيٌّ | moussu, couvert de mousse | adj | B2 | ṭuḥlubī | طُحْلُبِيَّةٌ | الْحَجَرُ الطُّحْلُبِيُّ زَلِقٌ بَعْدَ الْمَطَرِ. | La pierre moussue est glissante après la pluie.
+7556 | nature | ثَارَ الْبُرْكَانُ | entrer en éruption (volcan) | expr | B2 | thāra al-burkān | - | ثَارَ الْبُرْكَانُ بَعْدَ سُكُونٍ طَوِيلٍ. | Le volcan est entré en éruption après un long repos.
+7567 | nature | تُسُونَامِي | tsunami | n | B2 | tusūnāmī | - | ضَرَبَ التُّسُونَامِي الشَّوَاطِئَ بَعْدَ الزِّلْزَالِ. | Le tsunami a frappé les plages après le séisme.
+7581 | nature | لَيْلَكٌ | lilas | n | B2 | laylak | - | يُزْهِرُ اللَّيْلَكُ فِي أَوَاخِرِ الرَّبِيعِ. | Le lilas fleurit à la fin du printemps.
+7582 | nature | صَبِرٌ | aloe vera, aloès | n | B2 | ṣabir | - | يُسْتَعْمَلُ الصَّبِرُ لِتَهْدِئَةِ الْجِلْدِ. | L'aloès sert à apaiser la peau.
+7611 | nature | كَالِيبْتُوسٌ | eucalyptus | n | B2 | kālībtūs | - | يَنْمُو الْكَالِيبْتُوسُ بِسُرْعَةٍ فِي الْأَرْضِ الدَّافِئَةِ. | L'eucalyptus pousse vite en terre chaude.
+7622 | nature | مَرْجٌ مُزْهِرٌ | prairie fleurie | n | B2 | marj muzhir | مُرُوجٌ مُزْهِرَةٌ | رَكَضَ الْأَطْفَالُ فِي الْمَرْجِ الْمُزْهِرِ. | Les enfants ont couru dans la prairie fleurie.
+7627 | nature | عَلَى ضَوْءِ الْقَمَرِ | au clair de lune | adv | B2 | ʿalā ḍawʾ al-qamar | - | مَشَيْنَا عَلَى ضَوْءِ الْقَمَرِ عَلَى الشَّاطِئِ. | Nous avons marché au clair de lune sur la plage.
+7433 | sciences | كَوْكَبَةٌ | constellation | n | C1 | kawkaba | كَوْكَبَاتٌ | تُشِيرُ الْكَوْكَبَةُ إِلَى الشَّمَالِ لَيْلًا. | La constellation indique le nord la nuit.
+7436 | nature | غِطَاءٌ نَبَاتِيٌّ | flore, couvert végétal | n | C1 | ghiṭāʾ nabātī | أَغْطِيَةٌ نَبَاتِيَّةٌ | يَتَمَيَّزُ الْغِطَاءُ النَّبَاتِيُّ فِي الْجَبَلِ بِالتَّنَوُّعِ. | La flore de la montagne se distingue par sa diversité.
+7439 | environnement | مَوْرِدٌ مُتَجَدِّدٌ | ressource renouvelable | n | C1 | mawrid mutajaddid | مَوَارِدُ مُتَجَدِّدَةٌ | الشَّمْسُ وَالرِّيحُ مَوْرِدَانِ مُتَجَدِّدَانِ لِلطَّاقَةِ. | Le soleil et le vent sont des ressources d'énergie renouvelables.
+7440 | environnement | حَامِي الطَّبِيعَةِ | défenseur de la nature | n | C1 | ḥāmī aṭ-ṭabīʿa | - | يُدَافِعُ حَامِي الطَّبِيعَةِ عَنِ الْغَابَاتِ. | Le défenseur de la nature protège les forêts.
+7452 | nature | نِيلُوفَرٌ | nénuphar | n | C1 | nīlūfar | - | يَطْفُو النِّيلُوفَرُ عَلَى سَطْحِ الْبُحَيْرَةِ. | Le nénuphar flotte à la surface du lac.
+7454 | nature | بَلُّوطَةٌ | gland | n | C1 | ballūṭa | بَلُّوطٌ | سَقَطَتِ الْبَلُّوطَةُ مِنَ الشَّجَرَةِ. | Le gland est tombé de l'arbre.
+7461 | nature | مُخْضَوْضِرٌ | luxuriant, verdoyant | adj | C1 | mukhḍawḍir | مُخْضَوْضِرَةٌ | الْوَادِي مُخْضَوْضِرٌ بَعْدَ أَمْطَارِ الرَّبِيعِ. | La vallée est luxuriante après les pluies du printemps.
+7465 | sciences | تَمْثِيلٌ ضَوْئِيٌّ | photosynthèse | n | C1 | tamthīl ḍawʾī | - | تُنْتِجُ النَّبَاتَاتُ غِذَاءَهَا بِالتَّمْثِيلِ الضَّوْئِيِّ. | Les plantes fabriquent leur nourriture par la photosynthèse.
+7480 | nature | أَجَمَةٌ | fourré, taillis | n | C1 | ajama | أَجَمٌ · آجَامٌ | اِخْتَبَأَ الْأَرْنَبُ فِي الْأَجَمَةِ. | Le lièvre s'est caché dans le fourré.
+7501 | nature | نَافُورَةٌ حَارَّةٌ | geyser | n | C1 | nāfūra ḥārra | نَوَافِيرُ حَارَّةٌ | تَنْدَفِعُ النَّافُورَةُ الْحَارَّةُ إِلَى الْأَعْلَى كُلَّ سَاعَةٍ. | Le geyser jaillit vers le haut chaque heure.
+7503 | nature | حَيْدٌ جَبَلِيٌّ | crête, arête montagneuse | n | C1 | ḥayd jabalī | حُيُودٌ جَبَلِيَّةٌ | مَشَى الْمُتَسَلِّقُونَ عَلَى الْحَيْدِ الْجَبَلِيِّ بِحَذَرٍ. | Les alpinistes ont marché prudemment sur la crête.
+7512 | nature | مِظَلَّةُ الْغَابَةِ | canopée | n | C1 | miẓalla al-ghāba | - | تَحْجُبُ مِظَلَّةُ الْغَابَةِ ضَوْءَ الشَّمْسِ عَنِ الْأَرْضِ. | La canopée cache la lumière du soleil au sol.
+7513 | nature | شَتْلَةٌ | plant, jeune arbre | n | C1 | shatla | شَتَلَاتٌ | غَرَسَ الْفَلَّاحُ شَتْلَةً صَغِيرَةً. | Le paysan a planté un petit plant.
+7515 | nature | خَشَبٌ مَجْرُوفٌ | bois flotté | n | C1 | khashab majrūf | - | جَمَعْنَا خَشَبًا مَجْرُوفًا مِنْ شَاطِئِ الْبَحْرِ. | Nous avons ramassé du bois flotté sur la plage.
+7519 | nature | سَبْخَةٌ | marais salé, sebkha | n | C1 | sabkha | سِبَاخٌ | تَعِيشُ الطُّيُورُ الْمُهَاجِرَةُ فِي السَّبْخَةِ. | Les oiseaux migrateurs vivent dans le marais salé.
+7522 | nature | تَعَرُّجٌ | méandre, sinuosité | n | C1 | taʿarruj | تَعَرُّجَاتٌ | يَزِيدُ التَّعَرُّجُ فِي مَجْرَى النَّهْرِ مِنْ طُولِهِ. | Les méandres du cours du fleuve allongent son tracé.
+7528 | sciences | تَلْقِيحٌ | pollinisation, fécondation | n | C1 | talqīḥ | - | تَقُومُ النَّحْلَةُ بِتَلْقِيحِ الْأَزْهَارِ. | L'abeille assure la pollinisation des fleurs.
+7534 | nature | مُتَسَاقِطُ الْأَوْرَاقِ | à feuilles caduques | adj | C1 | mutasāqiṭ al-awrāq | - | الْقَيْقَبُ شَجَرٌ مُتَسَاقِطُ الْأَوْرَاقِ فِي الْخَرِيفِ. | L'érable est un arbre à feuilles caduques en automne.
+7535 | nature | مُعَمَّرٌ | vivace, pérenne | adj | C1 | muʿammar | مُعَمَّرَةٌ | النَّبَاتُ الْمُعَمَّرُ يَعِيشُ سَنَوَاتٍ عَدِيدَةً. | La plante vivace vit de nombreuses années.
+7558 | nature | حِرَاجَةٌ | sylviculture | n | C1 | ḥirāja | - | تَهْتَمُّ الْحِرَاجَةُ بِزِرَاعَةِ الْغَابَاتِ وَحِمَايَتِهَا. | La sylviculture s'occupe de planter et de protéger les forêts.
+7565 | nature | لُوتُسٌ | lotus | n | C1 | lūtus | - | يَنْمُو اللُّوتُسُ فِي الْمِيَاهِ الرَّاكِدَةِ. | Le lotus pousse dans les eaux stagnantes.
+7568 | nature | إِكْلِيلٌ | guirlande, couronne de fleurs | n | C1 | iklīl | أَكَالِيلُ | وَضَعَتِ الْعَرُوسُ إِكْلِيلًا مِنَ الزَّهْرِ عَلَى رَأْسِهَا. | La mariée a posé une couronne de fleurs sur sa tête.
+7569 | nature | وَرَقُ الشَّجَرِ | feuillage | n | C1 | waraq ash-shajar | - | يَكْثُفُ وَرَقُ الشَّجَرِ فِي فَصْلِ الصَّيْفِ. | Le feuillage s'épaissit en été.
+7573 | nature | نُسْغٌ | sève | n | C1 | nusgh | - | يَصْعَدُ النُّسْغُ مِنَ الْجُذُورِ إِلَى الْأَوْرَاقِ. | La sève monte des racines jusqu'aux feuilles.
+7580 | nature | مُتَشَابِكُ النَّبَاتِ | envahi par la végétation | adj | C1 | mutashābik an-nabāt | - | وَجَدْنَا بُسْتَانًا مُتَشَابِكَ النَّبَاتِ بَعْدَ سَنَوَاتٍ مِنَ الْإِهْمَالِ. | Nous avons trouvé un verger envahi par la végétation après des années d'abandon.
+7586 | nature | نَبَاتٌ مُتَسَلِّقٌ | plante grimpante | n | C1 | nabāt mutasalliq | نَبَاتَاتٌ مُتَسَلِّقَةٌ | غَطَّى نَبَاتٌ مُتَسَلِّقٌ جِدَارَ الْبَيْتِ. | Une plante grimpante a couvert le mur de la maison.
+7587 | nature | قُرْصُ الْعَسَلِ | rayon de miel | n | C1 | qurṣ al-ʿasal | - | قَطَعَ النَّحَّالُ قُرْصَ الْعَسَلِ مِنَ الْخَلِيَّةِ. | L'apiculteur a coupé le rayon de miel de la ruche.
+7604 | sciences | يَخْضُورٌ | chlorophylle | n | C1 | yakhḍūr | - | يُعْطِي الْيَخْضُورُ الْأَوْرَاقَ لَوْنَهَا الْأَخْضَرَ. | La chlorophylle donne aux feuilles leur couleur verte.
+7610 | nature | أَزَالِيَا | azalée | n | C1 | azāliyā | - | تُزْهِرُ الْأَزَالِيَا بِأَلْوَانٍ زَاهِيَةٍ. | Les azalées fleurissent en couleurs vives.
+7612 | nature | أَكَاسِيَا | acacia | n | C1 | akāsiyā | - | ظَلَّلَتِ الْأَكَاسِيَا الْفِنَاءَ بِأَغْصَانِهَا. | L'acacia a ombragé la cour de ses branches.
+4831 | metiers | عَارِضَةُ أَزْيَاءٍ عَالَمِيَّةٌ | top-modèle | n | B2 | ʿāriḍa azyāʾ ʿālamiyya | - | تَظْهَرُ عَارِضَةُ أَزْيَاءٍ عَالَمِيَّةٌ عَلَى غِلَافِ الْمَجَلَّةِ. | Un top-modèle apparaît sur la couverture du magazine.
+7319 | nature | صَاحٍ | sans nuages, dégagé | adj | B2 | ṣāḥ | صَاحِيَةٌ | الْجَوُّ صَاحٍ وَالسَّمَاءُ زَرْقَاءُ. | Le temps est dégagé et le ciel est bleu.
+7345 | nature | مُعْتَدِلُ الْحَرَارَةِ | tempéré | adj | B2 | muʿtadil al-ḥarāra | - | الْمُنَاخُ هُنَا مُعْتَدِلُ الْحَرَارَةِ فِي الرَّبِيعِ. | Le climat ici est tempéré au printemps.
+7385 | nature | قَادِمٌ مِنَ الْغَرْبِ | d'ouest | adj | C1 | qādim min al-gharb | - | هَبَّتْ رِيحٌ قَادِمَةٌ مِنَ الْغَرْبِ. | Un vent d'ouest s'est levé.
+7387 | nature | قَادِمٌ مِنَ الشَّرْقِ | d'est | adj | C1 | qādim min ash-sharq | - | تَجْلِبُ الرِّيحُ الْقَادِمَةُ مِنَ الشَّرْقِ جَفَافًا. | Le vent d'est apporte la sécheresse.
+7386 | nature | اِعْتِدَالٌ فَلَكِيٌّ | équinoxe | n | C1 | iʿtidāl falakī | - | يَتَسَاوَى اللَّيْلُ وَالنَّهَارُ عِنْدَ الِاعْتِدَالِ الْفَلَكِيِّ. | La nuit et le jour sont égaux à l'équinoxe.
+7288 | nature | مَطَرٌ غَزِيرٌ | pluie abondante, forte averse | n | B2 | maṭar ghazīr | - | أَغْرَقَ مَطَرٌ غَزِيرٌ شَوَارِعَ الْمَدِينَةِ. | Une forte pluie a inondé les rues de la ville.
+7357 | nature | ضَغْطٌ جَوِّيٌّ مُرْتَفِعٌ | haute pression | n | B2 | ḍaghṭ jawwī murtafiʿ | - | يَدُلُّ الضَّغْطُ الْجَوِّيُّ الْمُرْتَفِعُ عَلَى طَقْسٍ صَافٍ. | Une haute pression annonce un temps clair.
+7380 | nature | أَرْصَادِيٌّ | météorologique | adj | C2 | arṣādī | أَرْصَادِيَّةٌ | أَصْدَرَ الْمَرْكَزُ الْأَرْصَادِيُّ تَحْذِيرًا مِنَ الْعَاصِفَةِ. | Le centre météorologique a émis une alerte à la tempête.
+9950 | medias | بَارِزٌ فِي وَسَائِلِ الْإِعْلَامِ | très médiatisé, en vue | adj | C1 | bāriz fī wasāʾil al-iʿlām | - | أَصْبَحَتِ الْقَضِيَّةُ بَارِزَةً فِي وَسَائِلِ الْإِعْلَامِ. | L'affaire est devenue très médiatisée.
+4651 | metiers | مُرْشِدٌ مِهْنِيٌّ | mentor | n | B2 | murshid mihnī | مُرْشِدُونَ مِهْنِيُّونَ | يَسْتَفِيدُ الْمُوَظَّفُ الْجَدِيدُ مِنْ خِبْرَةِ مُرْشِدٍ مِهْنِيٍّ. | Le nouvel employé profite de l'expérience d'un mentor.
+4815 | metiers | عَالِمُ لُغَوِيَّاتٍ | linguiste | n | C1 | ʿālim lughawiyyāt | - | يَدْرُسُ عَالِمُ اللُّغَوِيَّاتِ تَطَوُّرَ اللُّغَاتِ. | Le linguiste étudie l'évolution des langues.
+4841 | metiers | مُلَاحٌ جَوِّيٌّ | navigateur aérien, navigant | n | C1 | mulāḥ jawwī | مُلَاحُونَ جَوِّيُّونَ | دَرَّبَ الْمُلَاحُ الْجَوِّيُّ الْمُتَدَرِّبِينَ عَلَى الطَّيَرَانِ. | Le navigateur aérien a formé les stagiaires au vol.
+15472 | adjectifs | مُثْمِرٌ | fécond, fructueux | adj | C2 | muthmir | مُثْمِرَةٌ | كَانَ الْحِوَارُ بَيْنَهُمَا مُثْمِرًا. | Leur dialogue a été fécond.
+15494 | caractere | صَفِيقُ الْوَجْهِ | effronté, impudent | adj | C2 | ṣafīq al-wajh | - | كَانَ الْوَلَدُ صَفِيقَ الْوَجْهِ فِي جَوَابِهِ فَأَغْضَبَ الْجَمِيعَ. | Le garçon s'est montré effronté dans sa réponse et a mis tout le monde en colère.
+15510 | caractere | مَحْدُودُ الْفَهْمِ | obtus, à l'esprit lent | adj | C2 | maḥdūd al-fahm | - | لَا تُجَادِلْ رَجُلًا مَحْدُودَ الْفَهْمِ. | Ne discute pas avec un homme obtus.
+15513 | arts | قَصِيدَةُ مَدْحٍ | panégyrique, poème de louange | n | C2 | qaṣīda madḥ | - | أَنْشَدَ الشَّاعِرُ قَصِيدَةَ مَدْحٍ فِي الْأَمِيرِ. | Le poète a récité un panégyrique à la gloire de l'émir.
+15533 | emotions | دَهْشَةٌ | stupeur, ébahissement | n | C2 | dahsha | - | سَادَتِ الْقَاعَةَ دَهْشَةٌ حِينَ أُعْلِنَتِ النَّتِيجَةُ. | La stupeur a gagné la salle quand le résultat a été annoncé.
+15558 | adjectifs | خَادِعٌ | trompeur, illusoire | adj | C2 | khādiʿ | خَادِعَةٌ · خَادِعُونَ | الْغِنَى بِلَا عَمَلٍ أَمَلٌ خَادِعٌ. | La richesse sans travail est un espoir illusoire.
+15561 | caractere | لَا يَشْبَعُ | insatiable | adj | C2 | lā yashbaʿ | - | هُوَ طَمُوحٌ لَا يَشْبَعُ مِنَ الْمَعْرِفَةِ. | C'est un ambitieux insatiable de savoir.
+15563 | caractere | سَرِيعُ التَّقَلُّبِ | versatile, lunatique | adj | C2 | sarīʿ at-taqallub | - | مِزَاجُ هٰذَا الرَّجُلِ سَرِيعُ التَّقَلُّبِ. | L'humeur de cet homme est lunatique.
+7544 | nature | مُعْشَوْشِبٌ | herbeux, couvert d'herbe | adj | B1 | muʿshawshib | مُعْشَوْشِبَةٌ | رَعَتِ الْغَنَمُ فِي الْأَرْضِ الْمُعْشَوْشِبَةِ. | Les moutons ont brouté dans le terrain herbeux.
+7584 | nature | مِلْحِيٌّ | d'eau salée, salin | adj | B2 | milḥī | مِلْحِيَّةٌ | الْبُحَيْرَةُ الْمِلْحِيَّةُ لَا تَصْلُحُ لِلشُّرْبِ. | Le lac d'eau salée n'est pas potable.
+7505 | nature | وَهْدَةٌ | ravine, creux profond | n | C1 | wahda | وَهَدَاتٌ | سَقَطَ الْحَجَرُ فِي الْوَهْدَةِ الْعَمِيقَةِ. | La pierre est tombée dans la ravine profonde.
+7529 | sciences | أَبَّرَ | polliniser, féconder (un palmier) | v | C1 | abbara | يُؤَبِّرُ · تَأْبِيرٌ | أَبَّرَ الْفَلَّاحُ النَّخِيلَ فِي الرَّبِيعِ. | Le paysan a pollinisé les palmiers au printemps.

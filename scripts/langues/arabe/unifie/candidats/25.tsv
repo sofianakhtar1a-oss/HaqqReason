@@ -1,0 +1,351 @@
+n	français	nature	niveau	thème anglais	anglais
+15064	mettre en attente	expr	B2	expressions	put on hold
+15068	courir le risque	expr	B2	expressions	run the risk
+15070	valeur sûre	expr	B2	expressions	safe bet
+15071	sauver la situation	expr	B2	expressions	save the day
+15072	voir rouge	expr	B2	expressions	see red
+15077	sortir de la tête	expr	B2	expressions	slip your mind
+15079	avoir une chance	expr	B2	expressions	stand a chance
+15095	je touche du bois	expr	B2	expressions	touch wood
+15108	tout ce que vous voulez, et j'en passe	expr	B2	expressions	you name it
+15141	passer devant tout le monde, resquiller	expr	B2	expressions	to jump the queue
+15143	à mi-voix, entre ses dents	expr	B2	expressions	under your breath
+15149	ne pas saisir l'essentiel, être à côté de la plaque	expr	B2	expressions	to miss the point
+15160	phrase difficile à prononcer, virelangue	n	B2	expressions	tongue-twister
+15164	d'avant en arrière, de long en large	expr	B2	expressions	back and forth
+15165	petites choses, bricoles	expr	B2	expressions	bits and pieces
+15166	cinq sur cinq, très clairement	expr	B2	expressions	loud and clear
+15174	corps et âme	expr	B2	expressions	heart and soul
+15175	une question de vie ou de mort	expr	B2	expressions	a matter of life and death
+15176	purement et simplement	expr	B2	expressions	plain and simple
+15178	de fond en comble	expr	B2	expressions	from top to bottom
+15194	tu as perdu ta langue ?	expr	B2	expressions	cat got your tongue
+15195	il faut réfléchir avant d'agir	expr	B2	expressions	look before you leap
+15196	sous ton nez	expr	B2	expressions	under your nose
+15199	casser sa pipe	expr	B2	expressions	to kick the bucket
+15204	vieux comme le monde	expr	B2	expressions	as old as the hills
+15206	qui se ressemble s'assemble	expr	B2	expressions	birds of a feather flock together
+15208	la fortune sourit aux audacieux	expr	B2	expressions	fortune favours the bold
+15212	on ne change pas une formule qui marche	expr	B2	expressions	if it ain't broke, don't fix it
+15213	moins on en sait, mieux on se porte	expr	B2	expressions	ignorance is bliss
+15215	à plusieurs, le travail va plus vite	expr	B2	expressions	many hands make light work
+15216	nécessité est mère d'invention	expr	B2	expressions	necessity is the mother of invention
+15219	l'herbe est toujours plus verte ailleurs	expr	B2	expressions	the grass is always greener on the other side
+15221	on ne répare pas une faute par une autre	expr	B2	expressions	two wrongs don't make a right
+15222	on ne peut pas avoir le beurre et l'argent du beurre	expr	B2	expressions	you can't have your cake and eat it
+15223	ce n'est pas à un vieux singe qu'on apprend à faire la grimace	expr	B2	expressions	you can't teach an old dog new tricks
+15225	tout ce qui brille n'est pas or	expr	B2	expressions	all that glitters is not gold
+15226	il ne faut pas cracher dans la soupe	expr	B2	expressions	don't bite the hand that feeds you
+15231	qui ne risque rien n'a rien	expr	B2	expressions	nothing ventured, nothing gained
+15232	les vieilles habitudes ont la vie dure	expr	B2	expressions	old habits die hard
+15234	la plume est plus forte que l'épée	expr	B2	expressions	the pen is mightier than the sword
+15236	il n'y a pas de fumée sans feu	expr	B2	expressions	there's no smoke without fire
+15244	pas de chance	adj	B2	expressions	out of luck
+15247	en chuchotant, à voix basse	adv	B2	expressions	in a whisper
+15249	supposition au hasard	n	B2	expressions	wild guess
+15254	porte-bonheur	n	B2	expressions	good luck charm
+14446	vendre la mèche	expr	C1	expressions	let the cat out of the bag
+14449	serrer les dents	expr	C1	expressions	bite the bullet
+14454	un mal pour un bien	expr	C1	expressions	a blessing in disguise
+14461	travailler tard dans la nuit	expr	C1	expressions	burn the midnight oil
+14462	pleurer sur le lait renversé	expr	C1	expressions	cry over spilt milk
+14463	jeter de l'huile sur le feu	expr	C1	expressions	add fuel to the fire
+14465	suivre le mouvement	expr	C1	expressions	jump on the bandwagon
+14468	dans les bons et les mauvais moments, contre vents et marées	expr	C1	expressions	through thick and thin
+14470	règle empirique	expr	C1	expressions	rule of thumb
+14473	aller droit au but	expr	C1	expressions	cut to the chase
+14477	apprendre les ficelles	expr	C1	expressions	learn the ropes
+14481	ne pas prendre parti	expr	C1	expressions	sit on the fence
+14483	la partie émergée de l'iceberg	expr	C1	expressions	the tip of the iceberg
+14485	assumer les conséquences	expr	C1	expressions	face the music
+14490	à quoi penses-tu ?	expr	C1	expressions	a penny for your thoughts
+14492	à quelque chose malheur est bon	expr	C1	expressions	every cloud has a silver lining
+14505	une tempête dans un verre d'eau	expr	C1	expressions	a storm in a teacup
+14507	le sujet que tout le monde évite	expr	C1	expressions	the elephant in the room
+14508	enterrer la hache de guerre	expr	C1	expressions	bury the hatchet
+14511	sur-le-champ	expr	C1	expressions	at the drop of a hat
+14512	le meilleur des deux mondes	expr	C1	expressions	best of both worlds
+14517	quoi qu'il arrive	expr	C1	expressions	come rain or shine
+14519	fixer une limite	expr	C1	expressions	draw the line
+14522	éperdument (amoureux)	expr	C1	expressions	head over heels
+14523	juste à temps	expr	C1	expressions	in the nick of time
+14539	comprendre enfin	expr	C1	expressions	see the light
+14543	jeter l'éponge	expr	C1	expressions	throw in the towel
+14552	très loin de	expr	C1	expressions	a far cry from
+14553	à deux pas	expr	C1	expressions	a stone's throw
+14554	mettre le doigt dessus	expr	C1	expressions	hit the nail on the head
+14561	et encore moins	expr	C1	expressions	let alone
+14584	à la pelle	expr	C1	expressions	a dime a dozen
+14585	contre toute attente	expr	C1	expressions	against all odds
+14588	mener la danse	expr	C1	expressions	call the shots
+14589	revirement	expr	C1	expressions	change of heart
+14590	indifférence	expr	C1	expressions	cold shoulder
+14600	simple comme bonjour	expr	C1	expressions	plain sailing
+14601	une seconde nature	expr	C1	expressions	second nature
+14607	tiré par les cheveux	adj	C1	expressions	far-fetched
+14614	arriver à comprendre	expr	C1	expressions	to wrap your head around
+14615	aggraver les choses	expr	C1	expressions	to add insult to injury
+14616	se tromper de cible	expr	C1	expressions	barking up the wrong tree
+14618	chaque chose en son temps	expr	C1	expressions	cross that bridge when you come to it
+14619	crier au loup	expr	C1	expressions	to cry wolf
+14621	il ne faut pas vendre la peau de l'ours	expr	C1	expressions	don't count your chickens
+14622	accorder le bénéfice du doute	expr	C1	expressions	to give someone the benefit of the doubt
+14623	la précipitation est mauvaise conseillère	expr	C1	expressions	haste makes waste
+14625	il faut être deux pour se disputer	expr	C1	expressions	it takes two to tango
+14626	remuer ciel et terre	expr	C1	expressions	to leave no stone unturned
+14630	gâcher la fête à quelqu'un	expr	C1	expressions	to rain on someone's parade
+14634	sonner juste	expr	C1	expressions	to ring true
+14635	à ma connaissance	expr	C1	expressions	to the best of my knowledge
+14637	jusqu'à la saint-glinglin	expr	C1	expressions	until the cows come home
+14640	une petite tape sur les doigts	expr	C1	expressions	a slap on the wrist
+14641	la monnaie de sa pièce	expr	C1	expressions	a taste of your own medicine
+14644	entre le marteau et l'enclume	expr	C1	expressions	between a rock and a hard place
+14645	gros poisson dans une petite mare	expr	C1	expressions	big fish in a small pond
+14648	changer de discours	expr	C1	expressions	to change your tune
+14649	faire le pied de grue	expr	C1	expressions	to cool your heels
+14651	tomber dans l'oreille d'un sourd	expr	C1	expressions	to fall on deaf ears
+14652	se serrer la ceinture	expr	C1	expressions	to feel the pinch
+14655	battre froid	expr	C1	expressions	to give the cold shoulder
+14656	échouer lamentablement	expr	C1	expressions	to go down in flames
+14657	s'en donner à cœur joie	expr	C1	expressions	to have a field day
+14659	garder le secret	expr	C1	expressions	to keep it under your hat
+14661	perdre la main	expr	C1	expressions	to lose your touch
+14662	faire des vagues	expr	C1	expressions	to make waves
+14663	changer les règles du jeu	expr	C1	expressions	to move the goalposts
+14664	tuer dans l'œuf	expr	C1	expressions	to nip it in the bud
+14667	tiré d'affaire	expr	C1	expressions	out of the woods
+14669	se renvoyer la balle	expr	C1	expressions	to pass the buck
+14670	payer le prix fort	expr	C1	expressions	to pay through the nose
+14671	se faire l'avocat du diable	expr	C1	expressions	to play devil's advocate
+14676	montrer son vrai visage	expr	C1	expressions	to show your true colours
+14678	ne pas en démordre	expr	C1	expressions	to stick to your guns
+14680	prendre avec des pincettes	expr	C1	expressions	to take with a grain of salt
+14681	la meilleure invention du monde	expr	C1	expressions	the best thing since sliced bread
+14682	des signes avant-coureurs	expr	C1	expressions	the writing on the wall
+14683	régler les derniers détails	expr	C1	expressions	to tie up loose ends
+14687	forcer la main à quelqu'un	expr	C1	expressions	to twist someone's arm
+14688	marcher sur des œufs	expr	C1	expressions	to walk on eggshells
+14689	ne pas cacher ses sentiments	expr	C1	expressions	to wear your heart on your sleeve
+14694	rétrospectivement, avec le recul	expr	C1	expressions	in retrospect
+14696	hélas	expr	C1	expressions	alas
+14701	euphémisme	n	C1	expressions	understatement
+14702	être abandonné en cours de route	expr	C1	expressions	fall by the wayside
+14703	à l'unisson	expr	C1	expressions	in unison
+14704	bon mot, trait d'esprit	n	C1	expressions	quip
+14713	aller au fond de	expr	C1	expressions	get to the bottom of
+14715	faire une montagne de rien	expr	C1	expressions	make a mountain out of a molehill
+14718	être indulgent avec quelqu'un	expr	C1	expressions	cut someone some slack
+14719	sortir de ses gonds	expr	C1	expressions	fly off the handle
+14721	se faire discret	expr	C1	expressions	keep a low profile
+14722	perdre la face	expr	C1	expressions	lose face
+14723	sauver la face	expr	C1	expressions	save face
+14725	mettre fin, couper les vivres	expr	C1	expressions	pull the plug
+14727	gravé dans le marbre	expr	C1	expressions	set in stone
+14730	à huis clos	expr	C1	expressions	behind closed doors
+14732	faire chou blanc ; avoir un trou	expr	C1	expressions	draw a blank
+14733	concessions mutuelles	expr	C1	expressions	give and take
+14736	de long en large	expr	C1	expressions	to and fro
+14739	tirer quelqu'un d'affaire	expr	C1	expressions	let someone off the hook
+14741	on verra le moment venu	expr	C1	expressions	cross that bridge when we come to it
+14743	une pilule dure à avaler	expr	C1	expressions	a bitter pill to swallow
+14745	un sujet brûlant	expr	C1	expressions	a hot potato
+14746	chassez le naturel, il revient au galop	expr	C1	expressions	a leopard can't change its spots
+14747	à portée de main	expr	C1	expressions	at your fingertips
+14748	se mettre en quatre	expr	C1	expressions	bend over backwards
+14749	faire bouillir la marmite	expr	C1	expressions	bring home the bacon
+14750	couper les ponts	expr	C1	expressions	burn your bridges
+14752	appeler un chat un chat	expr	C1	expressions	call a spade a spade
+14753	n'y rien comprendre	expr	C1	expressions	can't make head nor tail of
+14754	jeter la première pierre	expr	C1	expressions	cast the first stone
+14755	atteindre un point critique	expr	C1	expressions	come to a head
+14757	être à double tranchant	expr	C1	expressions	cut both ways
+14759	ravaler ses paroles	expr	C1	expressions	eat your words
+14760	se mettre en place	expr	C1	expressions	fall into place
+14763	se reprendre en main	expr	C1	expressions	get your act together
+14765	démarrer sur les chapeaux de roue	expr	C1	expressions	hit the ground running
+14766	sans hésiter	expr	C1	expressions	in a heartbeat
+14769	passer l'éponge	expr	C1	expressions	let bygones be bygones
+14771	comme un poisson dans l'eau	expr	C1	expressions	like a duck to water
+14775	bricoles, babioles	expr	C1	expressions	odds and ends
+14776	solliciter les lumières de quelqu'un	expr	C1	expressions	pick someone's brain
+14778	joindre le geste à la parole	expr	C1	expressions	put your money where your mouth is
+14783	prendre quelque chose à cœur	expr	C1	expressions	take something to heart
+14785	jusqu'au bout des ongles	expr	C1	expressions	through and through
+14788	on récolte ce que l'on sème	expr	C1	expressions	what goes around comes around
+14790	tolérance zéro	expr	C1	expressions	zero tolerance
+14792	à la dernière minute	expr	C1	expressions	at the eleventh hour
+14793	en désaccord avec	expr	C1	expressions	at odds with
+14794	en rester là	expr	C1	expressions	call it quits
+14795	dissiper les malentendus	expr	C1	expressions	clear the air
+14796	maigre consolation	expr	C1	expressions	cold comfort
+14797	tout tracé, réglé d'avance	expr	C1	expressions	cut and dried
+14800	avant tout	expr	C1	expressions	first and foremost
+14802	dire ses quatre vérités	expr	C1	expressions	give someone a piece of your mind
+14803	se donner beaucoup de mal	expr	C1	expressions	go to great lengths
+14804	difficile à trouver	expr	C1	expressions	hard to come by
+14805	en plan	expr	C1	expressions	high and dry
+14806	noir sur blanc	expr	C1	expressions	in black and white
+14807	battre son plein	expr	C1	expressions	in full swing
+14808	garder son sérieux	expr	C1	expressions	keep a straight face
+14809	tenir à distance	expr	C1	expressions	keep at bay
+14813	faire partie intégrante de	expr	C1	expressions	part and parcel of
+14817	se répandre comme une traînée de poudre	expr	C1	expressions	spread like wildfire
+14818	prendre le taureau par les cornes	expr	C1	expressions	take the bull by the horns
+14820	à la lettre	expr	C1	expressions	to the letter
+14821	bel et bien	expr	C1	expressions	well and truly
+14823	dans les eaux de, approximativement	expr	C1	expressions	in the ballpark
+14825	comme sur des roulettes	expr	C1	expressions	like clockwork
+14831	un sac de nœuds, une boîte de Pandore	expr	C1	expressions	a can of worms
+14833	un acte de foi, un saut dans l'inconnu	expr	C1	expressions	a leap of faith
+14835	une recherche vaine, une chasse au dahu	expr	C1	expressions	a wild goose chase
+14840	être aigri, avoir un complexe	expr	C1	expressions	have a chip on your shoulder
+14841	agir prématurément	expr	C1	expressions	jump the gun
+14844	qui aboie beaucoup mais ne mord pas	expr	C1	expressions	all bark and no bite
+14845	changer sans cesse d'avis	expr	C1	expressions	chop and change
+14846	quoi qu'on fasse, on a tort	expr	C1	expressions	damned if you do, damned if you don't
+14848	rire le dernier	expr	C1	expressions	have the last laugh
+14849	faire la loi, imposer son autorité	expr	C1	expressions	lay down the law
+14851	au coude à coude	expr	C1	expressions	neck and neck
+14854	sur un coup de tête	expr	C1	expressions	on the spur of the moment
+14855	jouer les seconds rôles	expr	C1	expressions	play second fiddle
+14856	mettre les pieds dans le plat, faire une gaffe	expr	C1	expressions	put your foot in it
+14857	prompt, rapide à réagir	expr	C1	expressions	quick off the mark
+14861	les signes ne trompent pas, c'est la fin	expr	C1	expressions	the writing is on the wall
+14862	une pomme de discorde	expr	C1	expressions	a bone of contention
+14863	un petit bémol, un hic	expr	C1	expressions	a fly in the ointment
+14867	subir le plus gros	expr	C1	expressions	bear the brunt
+14868	un coup bas	expr	C1	expressions	below the belt
+14869	sec comme un os	expr	C1	expressions	bone dry
+14874	faire amende honorable, ravaler sa fierté	expr	C1	expressions	eat humble pie
+14877	se détraquer, partir en vrille	expr	C1	expressions	go haywire
+14880	sous les feux des projecteurs	expr	C1	expressions	in the limelight
+14885	des châteaux en Espagne	expr	C1	expressions	pie in the sky
+14887	soyez assuré, rassurez-vous	expr	C1	expressions	rest assured
+14889	flairer quelque chose de louche	expr	C1	expressions	smell a rat
+14892	battre le fer tant qu'il est chaud	expr	C1	expressions	strike while the iron is hot
+14893	la part du lion	expr	C1	expressions	the lion's share
+14894	un tiens vaut mieux que deux tu l'auras	expr	C1	expressions	a bird in the hand is worth two in the bush
+14895	un cran au-dessus	expr	C1	expressions	a cut above
+14896	une arme à double tranchant	expr	C1	expressions	a double-edged sword
+14898	un pied à l'étrier, un pied dans la place	expr	C1	expressions	a foot in the door
+14900	un travail fait par passion	expr	C1	expressions	a labour of love
+14902	avoir du bon et du mauvais	expr	C1	expressions	a mixed blessing
+14904	une seconde jeunesse, un nouveau souffle	expr	C1	expressions	a new lease of life
+14907	une coquette somme	expr	C1	expressions	a pretty penny
+14909	un diamant brut	expr	C1	expressions	a rough diamond
+14910	une personne fiable	expr	C1	expressions	a safe pair of hands
+14911	une réponse au hasard	expr	C1	expressions	a shot in the dark
+14912	un vrai bonheur à voir	expr	C1	expressions	a sight for sore eyes
+14913	une cible facile	expr	C1	expressions	a sitting duck
+14915	un sujet sensible	expr	C1	expressions	a sore point
+14917	un apprentissage difficile	expr	C1	expressions	a steep learning curve
+14918	une tâche difficile, beaucoup demander	expr	C1	expressions	a tall order
+14919	une épine dans le pied	expr	C1	expressions	a thorn in your side
+14922	une guerre des mots, une joute verbale	expr	C1	expressions	a war of words
+14923	une tout autre histoire	expr	C1	expressions	a whole new ball game
+14924	bien au-delà (de ce qui est demandé)	expr	C1	expressions	above and beyond
+14926	en avance sur son temps	expr	C1	expressions	ahead of the curve
+14927	complètement perdu	expr	C1	expressions	all at sea
+14930	un combat difficile	expr	C1	expressions	an uphill struggle
+14935	d'affilée ; à la rigueur	expr	C1	expressions	at a stretch
+14936	à bout de bras ; à distance	expr	C1	expressions	at arm's length
+14937	au pied de la lettre, pour argent comptant	expr	C1	expressions	at face value
+14938	à plein régime	expr	C1	expressions	at full stretch
+14941	aux aurores	expr	C1	expressions	at the crack of dawn
+14942	à la barre, aux commandes	expr	C1	expressions	at the helm
+14946	défier les pronostics	expr	C1	expressions	beat the odds
+14948	en dessous de la normale, pas en forme	expr	C1	expressions	below par
+14950	mordre la poussière ; rendre l'âme	expr	C1	expressions	bite the dust
+14953	pure souche, né et élevé	expr	C1	expressions	born and bred
+14955	cacher sous le tapis	expr	C1	expressions	brush under the carpet
+14956	au dire de tous	expr	C1	expressions	by all accounts
+14959	à pas de géant	expr	C1	expressions	by leaps and bounds
+14960	remettre en question	expr	C1	expressions	call into question
+14962	jeter le doute sur	expr	C1	expressions	cast doubt on
+14964	pris entre deux feux	expr	C1	expressions	caught in the crossfire
+14965	changer de propriétaire	expr	C1	expressions	change hands
+14966	table rase, ardoise vierge	expr	C1	expressions	clean slate
+14967	revenir au point de départ	expr	C1	expressions	come full circle
+14972	limiter les dégâts	expr	C1	expressions	cut your losses
+14973	farouchement opposé à	expr	C1	expressions	dead set against
+14974	s'entêter, ne pas céder	expr	C1	expressions	dig your heels in
+14978	en tout point, jusqu'au bout des ongles	expr	C1	expressions	every inch
+14979	tomber en disgrâce	expr	C1	expressions	fall from grace
+14980	attiser les tensions	expr	C1	expressions	fan the flames
+14982	à toute allure, frénétique	expr	C1	expressions	fast and furious
+14984	mener un combat perdu d'avance	expr	C1	expressions	fight a losing battle
+14986	trouver ses marques	expr	C1	expressions	find your feet
+14987	à fond ; catégoriquement	expr	C1	expressions	flat out
+14991	gagner du terrain	expr	C1	expressions	gain ground
+14994	aller à contre-courant, être contre nature	expr	C1	expressions	go against the grain
+14996	aller de succès en succès	expr	C1	expressions	go from strength to strength
+14997	dérailler, mal tourner	expr	C1	expressions	go off the rails
+14998	se donner du mal, se mettre en quatre	expr	C1	expressions	go out of your way
+14999	faire quelque chose machinalement	expr	C1	expressions	go through the motions
+15002	prendre son mal en patience	expr	C1	expressions	grin and bear it
+15005	ne tenir qu'à un fil	expr	C1	expressions	hang by a thread
+15007	avoir un avantage	expr	C1	expressions	have an edge
+15008	s'expliquer franchement	expr	C1	expressions	have it out
+15010	nettement supérieur à	expr	C1	expressions	head and shoulders above
+15013	faire la une	expr	C1	expressions	hit the headlines
+15014	garder la boutique, assurer la permanence	expr	C1	expressions	hold the fort
+15016	tout frais (sorti de l'imprimerie)	expr	C1	expressions	hot off the press
+15019	dans une routine, dans l'ornière	expr	C1	expressions	in a rut
+15021	selon toute vraisemblance	expr	C1	expressions	in all likelihood
+15025	dans la poche, gagné d'avance	expr	C1	expressions	in the bag
+15026	en disgrâce	expr	C1	expressions	in the doghouse
+15028	en devenir, en gestation	expr	C1	expressions	in the making
+15032	reste à savoir	expr	C1	expressions	it remains to be seen
+15033	suivre le rythme de	expr	C1	expressions	keep pace with
+15034	garder son sang-froid	expr	C1	expressions	keep your head
+15035	savoir à quoi s'en tenir	expr	C1	expressions	know the score
+15036	en rajouter, forcer la dose	expr	C1	expressions	lay it on thick
+15038	laisser beaucoup à désirer	expr	C1	expressions	leave a lot to be desired
+15040	vivre au jour le jour	expr	C1	expressions	live from hand to mouth
+15041	perdre son sang-froid, se dégonfler	expr	C1	expressions	lose your nerve
+15050	rien d'extraordinaire	expr	C1	expressions	nothing to write home about
+15051	avec un budget serré	expr	C1	expressions	on a shoestring
+15057	en décalage	expr	C1	expressions	out of step
+15058	ouvrir la voie	expr	C1	expressions	pave the way
+15059	trouver à redire à	expr	C1	expressions	pick holes in
+15061	à bout portant ; catégoriquement	expr	C1	expressions	point blank
+15063	faire bonne figure	expr	C1	expressions	put a brave face on
+15065	se creuser la tête	expr	C1	expressions	rack your brains
+15066	se montrer à la hauteur	expr	C1	expressions	rise to the occasion
+15069	se déchaîner, être livré à soi-même	expr	C1	expressions	run wild
+15073	rétablir la vérité	expr	C1	expressions	set the record straight
+15074	planter le décor	expr	C1	expressions	set the scene
+15075	régler un compte	expr	C1	expressions	settle a score
+15081	ne reculer devant rien	expr	C1	expressions	stop at nothing
+15082	de source sûre	expr	C1	expressions	straight from the horse's mouth
+15083	comprendre à demi-mot	expr	C1	expressions	take a hint
+15084	prendre courage	expr	C1	expressions	take heart
+15085	se donner de la peine	expr	C1	expressions	take pains
+15086	histoire à dormir debout	expr	C1	expressions	tall story
+15087	le cœur du problème	expr	C1	expressions	the crux of the matter
+15089	la situation s'est inversée	expr	C1	expressions	the tables have turned
+15091	faire pencher la balance	expr	C1	expressions	tip the balance
+15092	à l'excès	expr	C1	expressions	to a fault
+15093	jusqu'à la moelle, jusqu'au bout des ongles	expr	C1	expressions	to the core
+15094	bec et ongles	expr	C1	expressions	tooth and nail
+15096	renverser la situation	expr	C1	expressions	turn the tables
+15097	renverser la tendance	expr	C1	expressions	turn the tide
+15098	sous le feu des critiques	expr	C1	expressions	under fire
+15100	peine perdue	expr	C1	expressions	waste of breath
+15102	rabat-joie	expr	C1	expressions	wet blanket
+15103	à Rome, fais comme les Romains	expr	C1	expressions	when in Rome
+15105	qui vaut son pesant d'or	expr	C1	expressions	worth its weight in gold
+15106	se lever du pied gauche	expr	C1	expressions	get out of bed on the wrong side
+15107	année après année	expr	C1	expressions	year in, year out
+15110	à gogo, en abondance	adj	C1	expressions	galore
+15115	charabia	n	C1	expressions	gibberish
+15127	bon débarras	expr	C1	expressions	good riddance
+15131	dans l'œil de celui qui regarde	expr	C1	expressions	in the eye of the beholder
+15142	se donner du mal pour rien	expr	C1	expressions	to flog a dead horse
+15144	finir avant l'heure, battre la montre	expr	C1	expressions	to beat the clock
+15145	faute de grives, on mange des merles	expr	C1	expressions	beggars can't be choosers
+15146	s'y prendre juste, ne pas se laisser de marge	expr	C1	expressions	to cut it fine
+15147	payer la note	expr	C1	expressions	to foot the bill
+15148	ce n'est pas si fou qu'il y paraît	expr	C1	expressions	there's method in the madness
+15150	à la volée, en cours de route	expr	C1	expressions	on the fly
+15151	s'arrêter tant qu'on gagne	expr	C1	expressions	to quit while you're ahead

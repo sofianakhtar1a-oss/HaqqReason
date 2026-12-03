@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Les essentiels » (51 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Les essentiels » (53 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_ESSENTIELS = themeArUnifie(
@@ -38,7 +38,7 @@ ar:essentiels:naam | نَعَمْ | oui | det | A1 | naʿam | - | نَعَمْ،
 ar:essentiels:in-shaa-allah | إِنْ شَاءَ اللّٰهُ | si Dieu le veut | expr | A1 | in shāʾa allāh | - | سَنَلْتَقِي غَدًا إِنْ شَاءَ اللّٰهُ. | Nous nous verrons demain, si Dieu le veut.
 ar:essentiels:marhaban | مَرْحَبًا | bonjour, bienvenue | expr | A1 | marḥaban | - | مَرْحَبًا بِكَ فِي بَيْتِنَا! | Bienvenue chez nous !
 ar:essentiels:hasanan | حَسَنًا | d'accord, bien | adv | A1 | ḥasanan | - | حَسَنًا، سَأَذْهَبُ مَعَكَ. | D'accord, j'irai avec toi.
-ar:essentiels:al-hamd-lillah | الْحَمْدُ لِلّٰهِ | louange à Dieu | expr | A1 | al-ḥamd lillāh | - | أَنَا بِخَيْرٍ، وَالْحَمْدُ لِلّٰهِ. | Je vais bien, louange à Dieu.
+ar:essentiels:al-hamd-lillah | الْحَمْدُ لِلّٰهِ | louange à Dieu ; Dieu merci | expr | A1 | al-ḥamd lillāh | - | أَنَا بِخَيْرٍ، وَالْحَمْدُ لِلّٰهِ. | Je vais bien, louange à Dieu.
 ar:essentiels:shukran | شُكْرًا | merci | expr | A1 | shukran | - | شُكْرًا جَزِيلًا عَلَى هَدِيَّتِكَ. | Merci beaucoup pour ton cadeau.
 ar:essentiels:as-salam-alaykum | السَّلَامُ عَلَيْكُمْ | que la paix soit sur vous (bonjour) ; que la paix soit sur vous (salutation, à l'arrivée) | expr | A1 | as-salām ʿalaykum | - | السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ. | Que la paix et la miséricorde de Dieu soient sur vous.
 ar:essentiels:wa-alaykum-as-salam | وَعَلَيْكُمُ السَّلَامُ | et sur vous la paix (réponse) | expr | A1 | wa-ʿalaykum as-salām | - | قَالَ الْمُعَلِّمُ: وَعَلَيْكُمُ السَّلَامُ. | Le professeur a dit : et sur vous la paix.
@@ -51,6 +51,7 @@ ar:essentiels:afwan | عَفْوًا | pardon, de rien ; je vous en prie (répon
 ar:essentiels:maa-as-salama | مَعَ السَّلَامَةِ | au revoir | expr | A1 | maʿa as-salāma | - | مَعَ السَّلَامَةِ، أَرَاكَ غَدًا. | Au revoir, à demain.
 ar:essentiels:law-samahta | لَوْ سَمَحْتَ | s'il vous plaît, excusez-moi | expr | A1 | law samaḥta | - | لَوْ سَمَحْتَ، أَيْنَ الْمَسْجِدُ؟ | Excusez-moi, où est la mosquée ?
 ar:essentiels:kam-mina-l-waqt | كَمْ مِنَ الْوَقْتِ | combien de temps | expr | A1 | kam mina l-waqt | - | كَمْ مِنَ الْوَقْتِ يَلْزَمُكَ لِلْوُصُولِ؟ | Combien de temps te faut-il pour arriver ?
+ar:essentiels:laysa-sayyi | لَيْسَ سَيِّئًا | pas mal | expr | A1 | laysa sayyiʾ | - | هٰذَا الْمَطْعَمُ لَيْسَ سَيِّئًا. | Ce restaurant n'est pas mal.
 ar:essentiels:kull | كُلٌّ | chaque, tout | det | A2 | kull | - | أَذْهَبُ إِلَى الْمَسْجِدِ كُلَّ يَوْمٍ. | Je vais à la mosquée chaque jour.
 ar:essentiels:laysa | لَيْسَ | ne pas être | v | A2 | laysa | - | لَيْسَ الْبَابُ مَفْتُوحًا. | La porte n'est pas ouverte.
 ar:essentiels:lianna | لِأَنَّ | parce que | conj | A2 | liʾanna | - | أَنَامُ لِأَنَّنِي مُتْعَبٌ. | Je dors parce que je suis fatigué.
@@ -58,5 +59,6 @@ ar:essentiels:jazaka-allahu-khayran | جَزَاكَ اللّٰهُ خَيْرً
 ar:essentiels:ah | آهِ | aïe, ah | expr | A2 | āh | - | آهِ! أُصِبْتُ فِي إِصْبَعِي. | Aïe ! je me suis blessé au doigt.
 ar:essentiels:li-man | لِمَنْ | à qui ? | expr | A2 | li-man | - | لِمَنْ هٰذَا الْكِتَابُ؟ | À qui est ce livre ?
 ar:essentiels:kami-l-masafa | كَمِ الْمَسَافَةُ | quelle est la distance ? | expr | A2 | kami l-masāfa | - | كَمِ الْمَسَافَةُ بَيْنَ الْبَيْتِ وَالْمَدْرَسَةِ؟ | Quelle distance y a-t-il entre la maison et l'école ?
+ar:essentiels:la-jayyid-wa-la-sayyi | لَا جَيِّدٌ وَلَا سَيِّئٌ | couci-couça, moyen | expr | A2 | lā jayyid wa-lā sayyiʾ | - | كَيْفَ حَالُ الْعَمَلِ؟ لَا جَيِّدٌ وَلَا سَيِّئٌ. | Comment va le travail ? Couci-couça.
 `,
 );

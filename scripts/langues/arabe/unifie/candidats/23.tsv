@@ -1,0 +1,351 @@
+n	français	nature	niveau	thème anglais	anglais
+5401	annotation	n	C1	ecole	annotation
+5403	dictionnaire des synonymes	n	C1	ecole	thesaurus
+5406	police de caractères	n	C1	ecole	typeface
+5410	lisible	adj	C1	ecole	legible
+5414	trigonométrie	n	C1	ecole	trigonometry
+5415	jeu de mots	n	C1	ecole	wordplay
+5416	post-scriptum	n	C1	ecole	postscript
+5417	lisibilité	n	C1	ecole	readability
+5431	école privée prestigieuse (en Angleterre)	n	C1	ecole	public school
+5433	surveillant d'examen	n	C1	ecole	invigilator
+5445	instructif	adj	C1	ecole	instructive
+5466	étudiant de deuxième année (US)	n	C1	ecole	sophomore
+5472	mieux comprendre, se faire une idée de	expr	C1	ecole	to gain insight into
+5348	symposium, colloque	n	C2	ecole	symposium
+5351	monde universitaire	n	C2	ecole	academia
+5356	préparatoire	adj	C2	ecole	preparatory
+5358	sémantique	adj	C2	ecole	semantic
+5364	dénotation	n	C2	ecole	denotation
+5365	extrascolaire	adj	C2	ecole	extracurricular
+5367	connotation	n	C2	ecole	connotation
+5369	interrogatif	adj	C2	ecole	interrogative
+5370	polysyllabique	adj	C2	ecole	polysyllabic
+5371	colloque	n	C2	ecole	colloquium
+5372	corpus	n	C2	ecole	corpus
+5375	textuel	adj	C2	ecole	textual
+5380	condition préalable	n	C2	ecole	prerequisite
+5382	langue vernaculaire	n	C2	ecole	vernacular
+5384	institut universitaire technique (polytechnic)	n	C2	ecole	polytechnic
+5386	monographie	n	C2	ecole	monograph
+5391	pluridisciplinaire	adj	C2	ecole	multidisciplinary
+5402	inflexion, flexion	n	C2	ecole	inflection
+5408	réfléchi (verbe)	adj	C2	ecole	reflexive
+5409	syntaxique	adj	C2	ecole	syntactic
+5413	appellation	n	C2	ecole	appellation
+5419	maître d'école	n	C2	ecole	schoolmaster
+4908	compte bancaire	n	A2	economie	bank account
+4927	classe économique	n	A2	economie	economy class
+5139	gagner de l'argent	expr	A2	economie	to make money
+5103	relevé bancaire	n	B1	economie	bank statement
+5133	chiffres de vente	n	B1	economie	sales figures
+5140	faire des affaires	expr	B1	economie	to do business
+5141	faire une offre	expr	B1	economie	to make an offer
+5143	faire un bénéfice	expr	B1	economie	to make a profit
+5145	conclure un marché	expr	B1	economie	to make a deal
+5147	collecter des fonds	expr	B1	economie	to raise money
+5148	augmenter les prix	expr	B1	economie	to raise prices
+5151	pièce de dix cents (US)	n	B1	economie	dime
+5158	par chèque	adv	B1	economie	by cheque
+5160	petite monnaie	n	B1	economie	small change
+4850	PDG	n	B2	economie	CEO
+4865	campagne publicitaire	n	B2	economie	advertising campaign
+4887	contrôle qualité	n	B2	economie	quality control
+4889	image de marque	n	B2	economie	brand image
+4891	matières premières	n	B2	economie	raw materials
+4922	salaire minimum	n	B2	economie	minimum wage
+4941	libre marché	n	B2	economie	free market
+4943	croissance économique	n	B2	economie	economic growth
+4944	crise financière	n	B2	economie	financial crisis
+4964	bitcoin	n	B2	economie	bitcoin
+4983	budget annuel	n	B2	economie	annual budget
+5000	trader, opérateur de marché	n	B2	economie	trader
+5005	Wall Street	n	B2	economie	Wall Street
+5037	innovateur	n	B2	economie	innovator
+5040	expansion, extension	n	B2	economie	expansion
+5110	taxe d'habitation	n	B2	economie	council tax
+5126	exonéré d'impôt, hors taxes	adj	B2	economie	tax-free
+5128	sans risque	adj	B2	economie	risk-free
+5138	salon professionnel, foire commerciale	n	B2	economie	trade fair
+5144	être en déficit, perdre de l'argent	expr	B2	economie	to make a loss
+5146	faire les comptes	expr	B2	economie	to do the accounts
+5153	l'argent ouvre toutes les portes	expr	B2	economie	money talks
+5154	rien n'est gratuit en ce bas monde	expr	B2	economie	there's no such thing as a free lunch
+5155	répondre aux besoins de	expr	B2	economie	to meet the needs of
+4852	actionnaire	n	C1	economie	shareholder
+4854	chiffre d'affaires	n	C1	economie	turnover
+4856	frais généraux	n	C1	economie	overheads
+4857	trésorerie	n	C1	economie	cash flow
+4860	tenue des comptes	n	C1	economie	bookkeeping
+4862	audit, contrôle des comptes	n	C1	economie	audit
+4863	part de marché	n	C1	economie	market share
+4869	logistique	n	C1	economie	logistics
+4871	vente en gros	n	C1	economie	wholesale
+4874	rachat	n	C1	economie	takeover
+4875	filiale	n	C1	economie	subsidiary
+4877	licenciement économique	n	C1	economie	redundancy
+4880	PIB	n	C1	economie	GDP
+4882	ralentissement	n	C1	economie	downturn
+4888	sous-traiter	v	C1	economie	outsource
+4892	produit de base, matière première	n	C1	economie	commodity
+4893	privatiser	v	C1	economie	privatise
+4896	libre-échange	n	C1	economie	free trade
+4898	quota	n	C1	economie	quota
+4900	partie prenante	n	C1	economie	stakeholder
+4902	spéculation	n	C1	economie	speculation
+4903	bulle (spéculative)	n	C1	economie	bubble
+4904	austérité	n	C1	economie	austerity
+4911	découvert	n	C1	economie	overdraft
+4916	déficit budgétaire	n	C1	economie	budget deficit
+4917	fiscalité, imposition	n	C1	economie	taxation
+4926	atteindre le seuil de rentabilité	v	C1	economie	break even
+4933	population active	n	C1	economie	labour force
+4937	clientèle	n	C1	economie	customer base
+4945	déflation	n	C1	economie	deflation
+4948	dette nationale	n	C1	economie	national debt
+4950	excédent commercial	n	C1	economie	trade surplus
+4951	PNB	n	C1	economie	GNP
+4956	optimisation fiscale	n	C1	economie	tax avoidance
+4957	paradis fiscal	n	C1	economie	tax haven
+4959	droits de douane	n	C1	economie	customs duty
+4960	guerre commerciale	n	C1	economie	trade war
+4962	dévaluation	n	C1	economie	devaluation
+4965	chaîne de blocs	n	C1	economie	blockchain
+4967	entrepreneuriat	n	C1	economie	entrepreneurship
+4968	secteur primaire	n	C1	economie	primary sector
+4969	secteur secondaire	n	C1	economie	secondary sector
+4970	secteur tertiaire	n	C1	economie	tertiary sector
+4973	indice des prix	n	C1	economie	price index
+4974	relance (économique)	n	C1	economie	stimulus
+4975	renflouer	v	C1	economie	to bail out
+4977	politique budgétaire	n	C1	economie	fiscal policy
+4979	État-providence	n	C1	economie	welfare state
+4981	fonds de pension	n	C1	economie	pension fund
+4985	exercice financier	n	C1	economie	financial year
+4987	frais fixes	n	C1	economie	fixed costs
+4990	prêteur	n	C1	economie	lender
+4992	intérêts composés	n	C1	economie	compound interest
+4995	bulle immobilière	n	C1	economie	housing bubble
+4996	spéculateur	n	C1	economie	speculator
+4997	fonds spéculatif	n	C1	economie	hedge fund
+4999	agent de change	n	C1	economie	stockbroker
+5004	krach boursier	n	C1	economie	stock market crash
+5006	la City (Londres)	n	C1	economie	the City
+5007	riba (intérêt usuraire)	n	C1	economie	riba
+5008	microfinance	n	C1	economie	microfinance
+5009	microcrédit	n	C1	economie	microcredit
+5011	investisseur providentiel	n	C1	economie	business angel
+5012	introduction en Bourse	n	C1	economie	IPO
+5013	valeur de la marque	n	C1	economie	brand value
+5014	fonds de commerce ; bonne volonté	n	C1	economie	goodwill
+5015	propriété intellectuelle	n	C1	economie	intellectual property
+5016	droits d'auteur (redevances)	n	C1	economie	royalties
+5021	économie informelle	n	C1	economie	informal economy
+5023	blanchiment d'argent	n	C1	economie	money laundering
+5028	déréglementation	n	C1	economie	deregulation
+5039	réduire les effectifs	v	C1	economie	to downsize
+5041	industrialiser	v	C1	economie	to industrialise
+5042	mécaniser	v	C1	economie	to mechanise
+5043	art de la vente	n	C1	economie	salesmanship
+5044	inventaire, stock	n	C1	economie	inventory
+5049	fret	n	C1	economie	freight
+5050	automobile (industrie)	adj	C1	economie	automotive
+5051	trésorier	n	C1	economie	treasurer
+5052	automatisation	n	C1	economie	automation
+5059	assureur	n	C1	economie	insurer
+5064	concession (automobile)	n	C1	economie	dealership
+5065	entrepreneurial, d'entreprise	adj	C1	economie	entrepreneurial
+5068	cabinet de conseil	n	C1	economie	consultancy
+5077	tapis roulant	n	C1	economie	conveyor belt
+5084	accessibilité (financière)	n	C1	economie	affordability
+5085	budgétaire	adj	C1	economie	budgetary
+5088	exclusivité	n	C1	economie	exclusivity
+5090	troquer	v	C1	economie	to barter
+5105	virement permanent	n	C1	economie	standing order
+5113	chiffre approximatif	n	C1	economie	ballpark figure
+5114	payeur	n	C1	economie	payer
+5116	réticent au risque, frileux	adj	C1	economie	risk-averse
+5118	peso	n	C1	economie	peso
+5119	tranche d'imposition	n	C1	economie	tax bracket
+5122	code guichet (banque britannique)	n	C1	economie	sort code
+5124	sous-développé	adj	C1	economie	underdeveloped
+5149	sous-évaluer	v	C1	economie	to undervalue
+5150	payable, à payer	adj	C1	economie	payable
+5162	initiative audacieuse	n	C1	economie	bold move
+4901	capital-risque	n	C2	economie	venture capital
+4939	solvabilité	n	C2	economie	solvency
+4954	redressement judiciaire	n	C2	economie	receivership
+4976	assouplissement quantitatif	n	C2	economie	quantitative easing
+5002	marché haussier	n	C2	economie	bull market
+5003	marché baissier	n	C2	economie	bear market
+5019	relocalisation	n	C2	economie	reshoring
+5025	délit d'initié	n	C2	economie	insider trading
+5026	entente sur les prix	n	C2	economie	price fixing
+5027	antitrust, anticoncentration	adj	C2	economie	antitrust
+5029	la main invisible	expr	C2	economie	the invisible hand
+5030	laisser-faire	n	C2	economie	laissez-faire
+5032	mercantilisme	n	C2	economie	mercantilism
+5033	keynésien	adj	C2	economie	Keynesian
+5034	néolibéralisme	n	C2	economie	neoliberalism
+5035	décroissance	n	C2	economie	degrowth
+5055	consortium	n	C2	economie	consortium
+5060	volatilité	n	C2	economie	volatility
+5061	compétitivité	n	C2	economie	competitiveness
+5063	parrainage, clientèle	n	C2	economie	patronage
+5066	courtage	n	C2	economie	brokerage
+5067	dépréciation	n	C2	economie	depreciation
+5069	rentabilité	n	C2	economie	profitability
+5070	émoluments, rémunération	n	C2	economie	emolument
+5071	conglomérat	n	C2	economie	conglomerate
+5072	subventionner	v	C2	economie	to subsidise
+5073	rente	n	C2	economie	annuity
+5074	construction navale	n	C2	economie	shipbuilding
+5078	droit d'accise	n	C2	economie	excise duty
+5079	diversification	n	C2	economie	diversification
+5080	pêcherie, zone de pêche	n	C2	economie	fishery
+5083	insolvabilité	n	C2	economie	insolvency
+5086	vendre moins cher que ; saper	v	C2	economie	to undercut
+5091	aubaine, filon	n	C2	economie	bonanza
+5092	fiduciaire	adj	C2	economie	fiduciary
+5093	macroéconomique	adj	C2	economie	macroeconomic
+5094	séquestre, dépôt fiduciaire	n	C2	economie	escrow
+5096	inflationniste	adj	C2	economie	inflationary
+5097	protectionniste	adj	C2	economie	protectionist
+5098	arbitrage (financier)	n	C2	economie	arbitrage
+5099	actuariel	adj	C2	economie	actuarial
+5100	légère hausse	n	C2	economie	uptick
+5101	endettement	n	C2	economie	indebtedness
+5115	contrôleur financier	n	C2	economie	comptroller
+5117	téléscripteur ; bandeau d'informations	n	C2	economie	ticker
+5125	admissible, déductible	adj	C2	economie	allowable
+1300	avoir une conversation	expr	A2	emotions	to have a conversation
+1307	intéressé par, qui s'intéresse à	adj	A2	emotions	interested in
+1308	fâché contre, en colère contre	adj	A2	emotions	angry with
+1310	impatient de, tout excité à l'idée de	adj	A2	emotions	excited about
+1311	inquiet pour, inquiet au sujet de	adj	A2	emotions	worried about
+1313	content de, satisfait de	adj	A2	emotions	pleased with
+1063	soulagé	adj	B1	emotions	relieved
+1064	stressé	adj	B1	emotions	stressed
+1071	anxieux	adj	B1	emotions	anxious
+1085	excédé, qui en a marre	adj	B1	emotions	fed up
+1098	qui a le mal du pays	adj	B1	emotions	homesick
+1140	sauter de joie	expr	B1	emotions	to jump for joy
+1181	petit rire, gloussement	n	B1	emotions	chuckle
+1185	nervosité	n	B1	emotions	nervousness
+1294	sans stress	adj	B1	emotions	stress-free
+1295	faire un compliment à quelqu'un	expr	B1	emotions	to pay someone a compliment
+1302	perdre tout intérêt, se désintéresser	expr	B1	emotions	to lose interest
+1312	déçu par, déçu de	adj	B1	emotions	disappointed with
+1315	passionné de, passionné par	adj	B1	emotions	passionate about
+1318	se moquer de	expr	B1	emotions	make fun of
+1322	le temps guérit toutes les blessures	expr	B1	emotions	time heals all wounds
+1326	en paix	adj	B1	emotions	at peace
+1070	qui a le cœur brisé	adj	B2	emotions	heartbroken
+1072	avoir le moral à zéro	expr	B2	emotions	to feel down
+1073	aux anges	expr	B2	emotions	over the moon
+1083	irrité	adj	B2	emotions	irritated
+1099	nostalgique	adj	B2	emotions	nostalgic
+1109	anxiété	n	B2	emotions	anxiety
+1137	avoir le cafard	expr	B2	emotions	to feel blue
+1138	avoir le trac	expr	B2	emotions	to have butterflies in your stomach
+1139	mort de peur	expr	B2	emotions	scared stiff
+1145	réconfortant, touchant	adj	B2	emotions	heartwarming
+1182	hébétude (in a daze)	n	B2	emotions	daze
+1200	impulsion, pulsion	n	B2	emotions	impulse
+1298	être fier de, mettre un point d'honneur à	expr	B2	emotions	to take pride in
+1299	le prendre personnellement	expr	B2	emotions	to take it personally
+1305	prendre de l'assurance	expr	B2	emotions	to gain confidence
+1314	méfiant envers, qui se méfie de	adj	B2	emotions	suspicious of
+1320	vert de jalousie	expr	B2	emotions	green with envy
+1325	dans tous ses états	adj	B2	emotions	in a state
+1327	profondément ému	adj	B2	emotions	deeply moved
+1329	très apprécié	adj	B2	emotions	greatly appreciated
+1330	regretter profondément	expr	B2	emotions	to deeply regret
+1332	grands espoirs	n	B2	emotions	high hopes
+1334	perturbé, déboussolé	adj	B2	emotions	mixed-up
+1080	être en deuil	v	C1	emotions	grieve
+1103	à cran	expr	C1	emotions	on edge
+1116	exalté, aux anges	adj	C1	emotions	elated
+1123	plein de rancœur	adj	C1	emotions	resentful
+1124	vindicatif	adj	C1	emotions	vengeful
+1128	fureur	n	C1	emotions	fury
+1129	remords	n	C1	emotions	remorse
+1135	euphorie	n	C1	emotions	euphoria
+1143	se défouler, exprimer sa colère	v	C1	emotions	to vent
+1144	gorge serrée	expr	C1	emotions	lump in the throat
+1147	doux-amer	adj	C1	emotions	bittersweet
+1148	poignant	adj	C1	emotions	poignant
+1155	indigné	adj	C1	emotions	indignant
+1160	sidéré	adj	C1	emotions	dumbfounded
+1161	estomaqué	adj	C1	emotions	flabbergasted
+1168	angoisse, détresse	n	C1	emotions	anguish
+1169	supplice, douleur atroce	n	C1	emotions	agony
+1170	traumatisme	n	C1	emotions	trauma
+1171	détresse	n	C1	emotions	distress
+1172	tourmente, désarroi	n	C1	emotions	turmoil
+1176	apitoiement sur soi	n	C1	emotions	self-pity
+1177	doute de soi	n	C1	emotions	self-doubt
+1179	intelligence émotionnelle	n	C1	emotions	emotional intelligence
+1180	avoir la gorge nouée	v	C1	emotions	to choke up
+1186	réconforté, exalté	adj	C1	emotions	uplifted
+1187	se tourmenter, hésiter longuement	v	C1	emotions	to agonise
+1193	désillusionner	v	C1	emotions	to disillusion
+1201	redevable	adj	C1	emotions	indebted
+1208	ricanement, sourire méprisant	n	C1	emotions	sneer
+1209	captivé, envoûté	adj	C1	emotions	spellbound
+1210	dépit, malveillance	n	C1	emotions	spite
+1212	s'extasier sur	v	C1	emotions	to rave about
+1213	amertume	n	C1	emotions	bitterness
+1214	frénésie	n	C1	emotions	frenzy
+1217	traumatisant	adj	C1	emotions	traumatic
+1218	contrainte ; compulsion	n	C1	emotions	compulsion
+1219	claustrophobe	adj	C1	emotions	claustrophobic
+1221	consternation	n	C1	emotions	dismay
+1223	méprisant	adj	C1	emotions	scornful
+1225	exubérance	n	C1	emotions	exuberance
+1226	évoquer ses souvenirs	v	C1	emotions	to reminisce
+1229	consterner, horrifier	v	C1	emotions	to appal
+1243	sans voix	adj	C1	emotions	speechless
+1257	vendetta, querelle	n	C1	emotions	vendetta
+1259	pincement, serrement	n	C1	emotions	pang
+1261	appréhension	n	C1	emotions	apprehension
+1264	épanouissement, accomplissement	n	C1	emotions	fulfilment
+1265	infériorité	n	C1	emotions	inferiority
+1266	pessimisme	n	C1	emotions	pessimism
+1269	impuissance	n	C1	emotions	helplessness
+1277	bête noire	n	C1	emotions	pet peeve
+1280	réaction excessive	n	C1	emotions	overreaction
+1286	gratifiant	adj	C1	emotions	gratifying
+1288	devenir fou furieux	expr	C1	emotions	to go berserk
+1289	décontenancé, interloqué	adj	C1	emotions	taken aback
+1292	enchantement	n	C1	emotions	enchantment
+1316	absorbé par, plongé dans	adj	C1	emotions	absorbed in
+1317	avoir une haute opinion de	expr	C1	emotions	think highly of
+1319	conversation à cœur ouvert	n	C1	emotions	heart-to-heart
+1321	le malheur aime la compagnie	expr	C1	emotions	misery loves company
+1328	amèrement déçu	adj	C1	emotions	bitterly disappointed
+1149	déconfit, abattu	adj	C2	emotions	crestfallen
+1152	triste et délaissé	adj	C2	emotions	forlorn
+1159	atterré	adj	C2	emotions	aghast
+1166	fou amoureux	adj	C2	emotions	besotted
+1167	entiché	adj	C2	emotions	infatuated
+1173	allégresse	n	C2	emotions	elation
+1196	triomphant, exultant	adj	C2	emotions	exultant
+1215	inhibition	n	C2	emotions	inhibition
+1231	ruminer, broyer du noir	v	C2	emotions	to brood
+1232	euphorique	adj	C2	emotions	euphoric
+1233	lamentation	n	C2	emotions	lamentation
+1236	hystérique ; hilarant	adj	C2	emotions	hysterical
+1239	plein de remords	adj	C2	emotions	remorseful
+1242	apathie, indifférence	n	C2	emotions	apathy
+1247	agitation	n	C2	emotions	agitation
+1251	acrimonie, aigreur	n	C2	emotions	acrimony
+1252	antipathie	n	C2	emotions	antipathy
+1253	adulation	n	C2	emotions	adulation
+1254	animosité	n	C2	emotions	animosity
+1255	catharsis	n	C2	emotions	catharsis
+1267	dans un accès de dépit	expr	C2	emotions	in a fit of pique
+1270	affront	n	C2	emotions	affront
+1271	malaise	n	C2	emotions	malaise
+1273	effusion, déferlement	n	C2	emotions	outpouring
+1274	cathartique	adj	C2	emotions	cathartic

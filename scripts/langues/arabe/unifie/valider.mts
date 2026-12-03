@@ -5,7 +5,7 @@
  * Finit sur « N problème(s) » ; 0 problème : c'est bon.
  */
 import { formeArabe } from "../../../../src/lib/langues/arabe/ecriture";
-import { lireClasses, lireExistants, lireNouveaux, nfc } from "./controle";
+import { lireClasses, lireExistants, lireHomographes, lireNouveaux, nfc } from "./controle";
 
 const [quoi, num] = process.argv.slice(2);
 let problemes: string[] = [];
@@ -26,11 +26,12 @@ if (quoi === "classes") {
   const deja = new Map(lireExistants().map((e) => [e.ar, e]));
   const toutes = num ? lireNouveaux().mots : r.mots;
   const vus = new Map<string, string>();
+  const homographes = lireHomographes();
   for (const m of toutes) {
-    const e = deja.get(nfc(m.ar));
+    const e = homographes.has(`${nfc(m.ar)}|${m.nature}`) ? undefined : deja.get(nfc(m.ar));
     const ici = !seul || m.fichier === seul;
     if (e && ici) problemes.push(`${m.ou} : « ${m.ar} » est déjà dans le vocabulaire (${e.id}, « ${e.fr} »)`);
-    const cle = nfc(m.ar);
+    const cle = homographes.has(`${nfc(m.ar)}|${m.nature}`) ? `${nfc(m.ar)}|${m.nature}` : nfc(m.ar);
     if (vus.has(cle) && ici) problemes.push(`${m.ou} : « ${m.ar} » figure déjà (${vus.get(cle)})`);
     if (!vus.has(cle)) vus.set(cle, m.ou);
   }

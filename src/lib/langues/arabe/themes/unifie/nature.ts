@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Nature, campagne et météo » (359 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Nature, campagne et météo » (551 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_NATURE = themeArUnifie(
@@ -9,7 +9,7 @@ export const THEME_NATURE = themeArUnifie(
   `
 ar:nature:sama | سَمَاءٌ | ciel | n | A1 | samāʾ | سَمَاوَاتٌ | السَّمَاءُ صَافِيَةٌ الْيَوْمَ. | Le ciel est dégagé aujourd'hui.
 ar:frequence:miyah | مِيَاهٌ | eaux | n | A1 | miyāh | - | الْمِيَاهُ فِي الْبَحْرِ مَالِحَةٌ. | Les eaux de la mer sont salées.
-ar:frequence:ziraiyy | زِرَاعِيٌّ | agricole | adj | A1 | zirāʿiyy | زِرَاعِيَّةٌ | تَشْتَهِرُ الْمَنْطِقَةُ بِالْإِنْتَاجِ الزِّرَاعِيِّ. | La région est connue pour sa production agricole.
+ar:frequence:ziraiyy | زِرَاعِيٌّ | agricole | adj | A1 | zirāʿī | زِرَاعِيَّةٌ | تَشْتَهِرُ الْمَنْطِقَةُ بِالْإِنْتَاجِ الزِّرَاعِيِّ. | La région est connue pour sa production agricole.
 ar:nature:shams | شَمْسٌ | soleil | n | A1 | shams | شُمُوسٌ | تَطْلُعُ الشَّمْسُ مِنَ الشَّرْقِ. | Le soleil se lève à l'est.
 ar:nature:qamar | قَمَرٌ | lune | n | A1 | qamar | أَقْمَارٌ | الْقَمَرُ جَمِيلٌ اللَّيْلَةَ. | La lune est belle cette nuit.
 ar:nature:shajara | شَجَرَةٌ | arbre | n | A1 | shajara | أَشْجَارٌ | الطَّائِرُ عَلَى الشَّجَرَةِ. | L'oiseau est sur l'arbre.
@@ -50,7 +50,7 @@ ar:nature:nashra-at-taqs | نَشْرَةُ الطَّقْسِ | bulletin mété
 ar:nature:qatra-matar | قَطْرَةُ مَطَرٍ | goutte de pluie | n | A2 | qaṭra maṭar | قَطَرَاتُ مَطَرٍ | سَقَطَتْ قَطْرَةُ مَطَرٍ عَلَى وَجْهِي. | Une goutte de pluie est tombée sur mon visage.
 ar:nature:rajul-ath-thalj | رَجُلُ الثَّلْجِ | bonhomme de neige | n | A2 | rajul ath-thalj | - | صَنَعَ الْأَطْفَالُ رَجُلَ الثَّلْجِ فِي الْحَدِيقَةِ. | Les enfants ont fait un bonhomme de neige dans le jardin.
 ar:nature:kura-thalj | كُرَةُ ثَلْجٍ | boule de neige | n | A2 | kura thalj | كُرَاتُ ثَلْجٍ | رَمَى الْوَلَدُ كُرَةَ ثَلْجٍ عَلَى أَخِيهِ. | Le garçon a lancé une boule de neige sur son frère.
-ar:nature:tall | تَلٌّ | colline | n | A2 | tall | تِلَالٌ | نَسْكُنُ فِي بَيْتٍ عَلَى التَّلِّ. | Nous habitons dans une maison sur la colline.
+ar:nature:tall | تَلٌّ | colline ; butte, monticule | n | A2 | tall | تِلَالٌ | نَسْكُنُ فِي بَيْتٍ عَلَى التَّلِّ. | Nous habitons dans une maison sur la colline.
 ar:nature:nakhla | نَخْلَةٌ | palmier, palmier dattier | n | A2 | nakhla | نَخِيلٌ | تَنْمُو نَخْلَةٌ طَوِيلَةٌ أَمَامَ الْبَيْتِ. | Un grand palmier pousse devant la maison.
 ar:nature:badr | بَدْرٌ | pleine lune | n | A2 | badr | بُدُورٌ | يَكُونُ الْقَمَرُ بَدْرًا فِي مُنْتَصَفِ الشَّهْرِ. | La lune est pleine au milieu du mois.
 ar:nature:zuhur-barriyya | زُهُورٌ بَرِّيَّةٌ | fleurs sauvages | n | A2 | zuhūr barriyya | - | تَنْمُو الزُّهُورُ الْبَرِّيَّةُ فِي الرَّبِيعِ. | Les fleurs sauvages poussent au printemps.
@@ -69,6 +69,12 @@ ar:nature:fi-az-zill | فِي الظِّلِّ | à l'ombre | expr | A2 | fī a�
 ar:nature:taht-ash-shams | تَحْتَ الشَّمْسِ | au soleil | expr | A2 | taḥt ash-shams | - | لَا تَلْعَبْ تَحْتَ الشَّمْسِ فِي الظَّهِيرَةِ. | Ne joue pas au soleil à midi.
 ar:nature:taht-al-matar | تَحْتَ الْمَطَرِ | sous la pluie | expr | A2 | taḥt al-maṭar | - | مَشَيْنَا تَحْتَ الْمَطَرِ بِلَا مِظَلَّةٍ. | Nous avons marché sous la pluie sans parapluie.
 ar:nature:daw-ash-shams | ضَوْءُ الشَّمْسِ | lumière du soleil | n | A2 | ḍawʾ ash-shams | - | يَدْخُلُ ضَوْءُ الشَّمْسِ مِنَ النَّافِذَةِ. | La lumière du soleil entre par la fenêtre.
+ar:nature:hazira | حَظِيرَةٌ | enclos, étable, parc à bétail | n | A2 | ḥaẓīra | حَظَائِرُ | وَضَعَ الْفَلَّاحُ التِّبْنَ فِي الْحَظِيرَةِ. | Le paysan a mis la paille dans l'étable.
+ar:nature:qatafa-ath-thimar | قَطَفَ الثِّمَارَ | cueillir des fruits | expr | A2 | qaṭafa ath-thimār | - | قَطَفْنَا الثِّمَارَ مِنَ الْبُسْتَانِ. | Nous avons cueilli les fruits du verger.
+ar:nature:matar-khafif | مَطَرٌ خَفِيفٌ | pluie fine, pluie légère | n | A2 | maṭar khafīf | - | يَنْزِلُ مَطَرٌ خَفِيفٌ عَلَى الْمَدِينَةِ. | Une pluie fine tombe sur la ville.
+ar:nature:rih-qawiyya | رِيحٌ قَوِيَّةٌ | vent fort | n | A2 | rīḥ qawiyya | رِيَاحٌ قَوِيَّةٌ | هَبَّتْ رِيحٌ قَوِيَّةٌ فِي اللَّيْلِ. | Un vent fort a soufflé pendant la nuit.
+ar:nature:shuruq-ash-shams | شُرُوقُ الشَّمْسِ | lever du soleil | n | A2 | shurūq ash-shams | - | نَسْتَيْقِظُ قَبْلَ شُرُوقِ الشَّمْسِ لِنُصَلِّيَ الْفَجْرَ. | Nous nous réveillons avant le lever du soleil pour prier l'aube.
+ar:nature:kharaja-fi-nuzha | خَرَجَ فِي نُزْهَةٍ | aller se promener | expr | A2 | kharaja fī nuzha | - | خَرَجَتِ الْأُسْرَةُ فِي نُزْهَةٍ بَعْدَ الْعَصْرِ. | La famille est allée se promener dans l'après-midi.
 ar:nature:ashraqa | أَشْرَقَ | se lever (soleil), rayonner | v | B1 | ashraqa | يُشْرِقُ · إِشْرَاقٌ | أَشْرَقَتِ الشَّمْسُ فِي السَّادِسَةِ. | Le soleil s'est levé à six heures.
 ar:nature:qimma | قِمَّةٌ | sommet | n | B1 | qimma | قِمَمٌ | وَصَلْنَا إِلَى قِمَّةِ الْجَبَلِ. | Nous sommes arrivés au sommet de la montagne.
 ar:nature:harara | حَرَارَةٌ | chaleur, température | n | B1 | ḥarāra | - | دَرَجَةُ الْحَرَارَةِ مُرْتَفِعَةٌ. | La température est élevée.
@@ -80,7 +86,7 @@ ar:frequence:zalam | ظَلَامٌ | obscurité | n | B1 | ẓalām | - | خَ�
 ar:frequence:nabat | نَبَاتٌ | plante, végétation | n | B1 | nabāt | نَبَاتَاتٌ | يَحْتَاجُ النَّبَاتُ إِلَى الْمَاءِ وَالشَّمْسِ. | La plante a besoin d'eau et de soleil.
 ar:frequence:hariq | حَرِيقٌ | incendie | n | B1 | ḥarīq | حَرَائِقُ | أَطْفَأَ الرِّجَالُ الْحَرِيقَ. | Les hommes ont éteint l'incendie.
 ar:frequence:zilzal | زِلْزَالٌ | tremblement de terre | n | B1 | zilzāl | زَلَازِلُ | ضَرَبَ زِلْزَالٌ قَوِيٌّ الْمَدِينَةَ. | Un fort tremblement de terre a frappé la ville.
-ar:frequence:barriyy | بَرِّيٌّ | terrestre | adj | B1 | barriyy | بَرِّيَّةٌ | الطَّرِيقُ الْبَرِّيُّ إِلَى الْمَدِينَةِ طَوِيلٌ. | La route terrestre vers la ville est longue.
+ar:frequence:barriyy | بَرِّيٌّ | terrestre | adj | B1 | barrī | بَرِّيَّةٌ | الطَّرِيقُ الْبَرِّيُّ إِلَى الْمَدِينَةِ طَوِيلٌ. | La route terrestre vers la ville est longue.
 ar:frequence:barr | بَرٌّ | terre ferme, désert | n | B1 | barr | - | رَجَعَتِ السَّفِينَةُ إِلَى الْبَرِّ. | Le bateau est revenu sur la terre ferme.
 ar:frequence:khudra | خُضْرَةٌ | verdure | n | B1 | khuḍra | - | تُغَطِّي الْخُضْرَةُ التِّلَالَ فِي الرَّبِيعِ. | La verdure recouvre les collines au printemps.
 ar:frequence:mazraa | مَزْرَعَةٌ | ferme | n | B1 | mazraʿa | مَزَارِعُ | يَعِيشُ جَدِّي فِي مَزْرَعَةٍ كَبِيرَةٍ. | Mon grand-père vit dans une grande ferme.
@@ -156,7 +162,7 @@ ar:nature:ma-al-bahr | مَاءُ الْبَحْرِ | eau de mer | n | B1 | mā
 ar:nature:ash-shafaq-al-qutbi | الشَّفَقُ الْقُطْبِيُّ | aurores polaires, aurore boréale | n | B1 | ash-shafaq al-quṭbī | - | يَرَى الزُّوَّارُ الشَّفَقَ الْقُطْبِيَّ فِي اللَّيْلِ. | Les visiteurs voient l'aurore polaire la nuit.
 ar:nature:hariq-ghaba | حَرِيقُ غَابَةٍ | incendie de forêt | n | B1 | ḥarīq ghāba | حَرَائِقُ غَابَاتٍ | أَخْمَدَ رِجَالُ الْإِطْفَاءِ حَرِيقَ غَابَةٍ كَبِيرًا. | Les pompiers ont éteint un grand incendie de forêt.
 ar:nature:alaf | عَلَفٌ | fourrage, foin | n | B1 | ʿalaf | أَعْلَافٌ | يَأْكُلُ الْحِصَانُ الْعَلَفَ فِي الشِّتَاءِ. | Le cheval mange du fourrage en hiver.
-ar:nature:safh | سَفْحٌ | flanc de colline, versant | n | B1 | safḥ | سُفُوحٌ | تَنْتَشِرُ الْبُيُوتُ عَلَى سَفْحِ الْجَبَلِ. | Les maisons s'étendent sur le flanc de la montagne.
+ar:nature:safh | سَفْحٌ | flanc de colline, versant ; contreforts | n | B1 | safḥ | سُفُوحٌ | تَنْتَشِرُ الْبُيُوتُ عَلَى سَفْحِ الْجَبَلِ. | Les maisons s'étendent sur le flanc de la montagne.
 ar:nature:rifi | رِيفِيٌّ | rural, campagnard | adj | B1 | rīfī | رِيفِيَّةٌ · رِيفِيُّونَ | يُحِبُّ جَدِّي الْحَيَاةَ الرِّيفِيَّةَ. | Mon grand-père aime la vie rurale.
 ar:nature:araba-yad | عَرَبَةُ يَدٍ | brouette | n | B1 | ʿaraba yad | عَرَبَاتُ يَدٍ | يَنْقُلُ الْعَامِلُ التُّرَابَ فِي عَرَبَةِ يَدٍ. | L'ouvrier transporte la terre dans une brouette.
 ar:nature:hasa | حَصًى | gravier, cailloux, galets | n | B1 | ḥaṣā | - | يُغَطِّي الْحَصَى الطَّرِيقَ إِلَى الْمَزْرَعَةِ. | Le gravier recouvre le chemin vers la ferme.
@@ -186,8 +192,31 @@ ar:nature:hatala | هَطَلَ | tomber (pluie), pleuvoir | v | B1 | haṭala |
 ar:nature:tajammada | تَجَمَّدَ | geler, se figer | v | B1 | tajammada | يَتَجَمَّدُ · تَجَمُّدٌ | تَجَمَّدَ الْمَاءُ فِي الْبِرْكَةِ لَيْلًا. | L'eau de la mare a gelé la nuit.
 ar:nature:sunbula | سُنْبُلَةٌ | épi | n | B1 | sunbula | سَنَابِلُ | تَنْحَنِي السُّنْبُلَةُ الْمُمْتَلِئَةُ بِالْحَبِّ. | L'épi plein de grains se courbe.
 ar:nature:baqa | بَقَاءٌ | survie, fait de subsister | n | B1 | baqāʾ | - | تُحَارِبُ الْحَيَوَانَاتُ مِنْ أَجْلِ الْبَقَاءِ. | Les animaux luttent pour survivre.
+ar:nature:karm | كَرْمٌ | vignoble, vigne | n | B1 | karm | كُرُومٌ | يَمْلِكُ جَدِّي كَرْمًا كَبِيرًا. | Mon grand-père possède un grand vignoble.
+ar:nature:iqtalaa-al-ashab | اِقْتَلَعَ الْأَعْشَابَ | désherber, arracher les mauvaises herbes | expr | B1 | iqtalaʿa al-aʿshāb | - | اِقْتَلَعَ الْفَلَّاحُ الْأَعْشَابَ الضَّارَّةَ مِنَ الْحَقْلِ. | Le paysan a arraché les mauvaises herbes du champ.
+ar:nature:halaba-al-baqara | حَلَبَ الْبَقَرَةَ | traire une vache | expr | B1 | ḥalaba al-baqara | - | حَلَبَ الرَّاعِي الْبَقَرَةَ فِي الصَّبَاحِ. | Le berger a trait la vache le matin.
+ar:nature:saha-al-mazraa | سَاحَةُ الْمَزْرَعَةِ | cour de ferme | n | B1 | sāḥa al-mazraʿa | - | تَتَجَوَّلُ الدَّجَاجَاتُ فِي سَاحَةِ الْمَزْرَعَةِ. | Les poules se promènent dans la cour de la ferme.
+ar:nature:hazira-al-khanazir | حَظِيرَةُ الْخَنَازِيرِ | porcherie | n | B1 | ḥaẓīra al-khanāzīr | - | نَظَّفَ الْمُزَارِعُ حَظِيرَةَ الْخَنَازِيرِ. | Le fermier a nettoyé la porcherie.
+ar:nature:maqtura | مَقْطُورَةٌ | remorque | n | B1 | maqṭūra | مَقْطُورَاتٌ | جَرَّتِ الْجَرَّارَةُ مَقْطُورَةً مَلِيئَةً بِالْقَمْحِ. | Le tracteur a tiré une remorque pleine de blé.
+ar:nature:haya-rifiyya | حَيَاةٌ رِيفِيَّةٌ | vie à la campagne | n | B1 | ḥayā rīfiyya | - | تُعْجِبُنِي الْحَيَاةُ الرِّيفِيَّةُ الْهَادِئَةُ. | J'aime la vie tranquille à la campagne.
+ar:nature:qatf-ath-thimar | قَطْفُ الثِّمَارِ | cueillette des fruits | n | B1 | qaṭf ath-thimār | - | يَبْدَأُ قَطْفُ الثِّمَارِ فِي الْخَرِيفِ. | La cueillette des fruits commence en automne.
+ar:nature:ard-ziraiyya | أَرْضٌ زِرَاعِيَّةٌ | terre agricole | n | B1 | arḍ zirāʿiyya | أَرَاضٍ زِرَاعِيَّةٌ | تَمْتَدُّ الْأَرْضُ الزِّرَاعِيَّةُ حَوْلَ الْقَرْيَةِ. | La terre agricole s'étend autour du village.
+ar:nature:qitaf-at-tut | قِطَافُ التُّوتِ | cueillette de mûres, de baies | n | B1 | qiṭāf at-tūt | - | قَضَيْنَا الصَّبَاحَ فِي قِطَافِ التُّوتِ. | Nous avons passé la matinée à cueillir des baies.
+ar:nature:isar-qumi | إِعْصَارٌ قُمْعِيٌّ | tornade | n | B1 | iʿṣār qumʿī | أَعَاصِيرُ قُمْعِيَّةٌ | دَمَّرَ إِعْصَارٌ قُمْعِيٌّ عَدَدًا مِنَ الْبُيُوتِ. | Une tornade a détruit un certain nombre de maisons.
+ar:nature:dabab-khafif | ضَبَابٌ خَفِيفٌ | brume | n | B1 | ḍabāb khafīf | - | يُغَطِّي ضَبَابٌ خَفِيفٌ الْوَادِيَ صَبَاحًا. | Une brume légère couvre la vallée le matin.
+ar:nature:jalidi | جَلِيدِيٌّ | verglacé, glacial | adj | B1 | jalīdī | جَلِيدِيَّةٌ | الطَّرِيقُ جَلِيدِيٌّ هٰذَا الصَّبَاحَ. | La route est verglacée ce matin.
+ar:nature:ibtalla-bi-l-matar | اِبْتَلَّ بِالْمَطَرِ | se faire tremper par la pluie | expr | B1 | ibtalla bi-l-maṭar | - | اِبْتَلَّ الطُّلَّابُ بِالْمَطَرِ فِي طَرِيقِهِمْ إِلَى الْمَدْرَسَةِ. | Les élèves se sont fait tremper par la pluie en allant à l'école.
+ar:nature:mubtall | مُبْتَلٌّ | trempé, mouillé | adj | B1 | mubtall | مُبْتَلَّةٌ · مُبْتَلُّونَ | ثِيَابِي مُبْتَلَّةٌ مِنَ الْمَطَرِ. | Mes vêtements sont trempés par la pluie.
+ar:nature:fahranhayt | فَهْرَنْهَايْتُ | Fahrenheit | n | B1 | fahranhāyt | - | دَرَجَةُ الْحَرَارَةِ مِئَةُ فَهْرَنْهَايْتَ فِي الصَّيْفِ. | En été, il fait cent degrés Fahrenheit.
+ar:nature:tulib | تُولِيبٌ | tulipe | n | B1 | tūlīb | - | زَرَعَ الْجَارُ التُّولِيبَ فِي الْحَدِيقَةِ. | Le voisin a planté des tulipes dans le jardin.
+ar:nature:tannub | تَنُّوبٌ | sapin | n | B1 | tannūb | تَنَانِيبُ | يُزَيِّنُ النَّاسُ التَّنُّوبَ فِي بَعْضِ الْبِلَادِ. | Dans certains pays, on décore le sapin.
+ar:nature:hindiba-barriyya | هِنْدِبَاءُ بَرِّيَّةٌ | pissenlit | n | B1 | hindibāʾ barriyya | - | تَنْبُتُ الْهِنْدِبَاءُ الْبَرِّيَّةُ فِي الْمُرُوجِ. | Les pissenlits poussent dans les prairies.
+ar:nature:masar-tabii | مَسَارٌ طَبِيعِيٌّ | sentier de découverte, sentier nature | n | B1 | masār ṭabīʿī | مَسَارَاتٌ طَبِيعِيَّةٌ | سَلَكْنَا مَسَارًا طَبِيعِيًّا عَبْرَ الْغَابَةِ. | Nous avons suivi un sentier de découverte à travers la forêt.
+ar:nature:kathir-at-tilal | كَثِيرُ التِّلَالِ | vallonné | adj | B1 | kathīr at-tilāl | - | الْمِنْطَقَةُ كَثِيرَةُ التِّلَالِ وَالْأَوْدِيَةِ. | La région est vallonnée, pleine de collines et de vallées.
+ar:nature:nisf-al-qamar | نِصْفُ الْقَمَرِ | demi-lune | n | B1 | niṣf al-qamar | - | ظَهَرَ نِصْفُ الْقَمَرِ فَوْقَ الْأُفُقِ. | La demi-lune est apparue au-dessus de l'horizon.
+ar:nature:mushawshib | مُعْشَوْشِبٌ | herbeux, couvert d'herbe | adj | B1 | muʿshawshib | مُعْشَوْشِبَةٌ | رَعَتِ الْغَنَمُ فِي الْأَرْضِ الْمُعْشَوْشِبَةِ. | Les moutons ont brouté dans le terrain herbeux.
 ar:frequence:saqa-abreuver | سَقَى | abreuver, arroser | v | B2 | saqā | يَسْقِي · سَقْيٌ | سَقَى الْفَلَّاحُ الْأَشْجَارَ. | L'agriculteur a arrosé les arbres.
-ar:frequence:nabata | نَبَتَ | pousser (plante) | v | B2 | nabata | يَنْبُتُ · نَبَاتٌ | نَبَتَ الْعُشْبُ بَعْدَ الْمَطَرِ. | L'herbe a poussé après la pluie.
+ar:frequence:nabata | نَبَتَ | pousser (plante) ; germer | v | B2 | nabata | يَنْبُتُ · نَبَاتٌ | نَبَتَ الْعُشْبُ بَعْدَ الْمَطَرِ. | L'herbe a poussé après la pluie.
 ar:frequence:nabaa | نَبَعَ | jaillir | v | B2 | nabaʿa | يَنْبُعُ · نَبْعٌ | نَبَعَ الْمَاءُ مِنْ بَيْنِ الصُّخُورِ. | L'eau a jailli d'entre les rochers.
 ar:frequence:habba | هَبَّ | se lever, souffler (vent) | v | B2 | habba | يَهُبُّ · هُبُوبٌ | هَبَّتِ الرِّيحُ الْبَارِدَةُ مِنَ الشَّمَالِ. | Le vent froid a soufflé du nord.
 ar:frequence:mara | مَرْعًى | pâturage | n | B2 | marʿā | مَرَاعٍ | تَرْعَى الْأَغْنَامُ فِي الْمَرْعَى. | Les moutons paissent dans le pâturage.
@@ -223,7 +252,7 @@ ar:nature:mubid-al-ashab | مُبِيدُ الْأَعْشَابِ | désherbant
 ar:nature:abbad-ash-shams | عَبَّادُ الشَّمْسِ | tournesol | n | B2 | ʿabbād ash-shams | - | تَدُورُ زَهْرَةُ عَبَّادِ الشَّمْسِ مَعَ الشَّمْسِ. | La fleur de tournesol tourne avec le soleil.
 ar:nature:hadiqa-nabatiyya | حَدِيقَةٌ نَبَاتِيَّةٌ | jardin botanique | n | B2 | ḥadīqa nabātiyya | حَدَائِقُ نَبَاتِيَّةٌ | زَارَتِ الْمَدْرَسَةُ الْحَدِيقَةَ النَّبَاتِيَّةَ. | L'école a visité le jardin botanique.
 ar:nature:mawqi-khallab | مَوْقِعٌ خَلَّابٌ | site enchanteur, pittoresque | n | B2 | mawqiʿ khallāb | مَوَاقِعُ خَلَّابَةٌ | يَجْذِبُ الْمَوْقِعُ الْخَلَّابُ آلَافَ الزُّوَّارِ. | Ce site pittoresque attire des milliers de visiteurs.
-ar:nature:ukhdud | أُخْدُودٌ | sillon, fossé profond | n | B2 | ukhdūd | أَخَادِيدُ | حَفَرَ السَّيْلُ أُخْدُودًا عَمِيقًا فِي الْأَرْضِ. | Le torrent a creusé un sillon profond dans le sol.
+ar:nature:ukhdud | أُخْدُودٌ | sillon, fossé profond ; ravine | n | B2 | ukhdūd | أَخَادِيدُ | حَفَرَ السَّيْلُ أُخْدُودًا عَمِيقًا فِي الْأَرْضِ. | Le torrent a creusé un sillon profond dans le sol.
 ar:nature:mustanqa | مُسْتَنْقَعٌ | marais, marécage | n | B2 | mustanqaʿ | مُسْتَنْقَعَاتٌ | تَعِيشُ الضَّفَادِعُ فِي الْمُسْتَنْقَعِ. | Les grenouilles vivent dans le marais.
 ar:nature:daw-an-nujum | ضَوْءُ النُّجُومِ | lumière des étoiles | n | B2 | ḍawʾ an-nujūm | - | سِرْنَا لَيْلًا عَلَى ضَوْءِ النُّجُومِ. | Nous avons marché la nuit à la lumière des étoiles.
 ar:nature:asifa-thaljiyya | عَاصِفَةٌ ثَلْجِيَّةٌ | tempête de neige | n | B2 | ʿāṣifa thaljiyya | عَوَاصِفُ ثَلْجِيَّةٌ | مَنَعَتِ الْعَاصِفَةُ الثَّلْجِيَّةُ الطَّائِرَاتِ مِنَ الْإِقْلَاعِ. | La tempête de neige a empêché les avions de décoller.
@@ -233,7 +262,7 @@ ar:nature:nada | نَدًى | rosée | n | B2 | nadā | - | تَلْمَعُ ق�
 ar:nature:mawja-bard | مَوْجَةُ بَرْدٍ | vague de froid | n | B2 | mawja bard | مَوْجَاتُ بَرْدٍ | تُنْذِرُ الْأَرْصَادُ الْجَوِّيَّةُ بِمَوْجَةِ بَرْدٍ قَادِمَةٍ. | La météo annonce une vague de froid à venir.
 ar:nature:tasaqut | تَسَاقُطٌ | précipitations | n | B2 | tasāquṭ | - | يَزِيدُ التَّسَاقُطُ فِي فَصْلِ الشِّتَاءِ. | Les précipitations augmentent en hiver.
 ar:nature:habba-barad | حَبَّةُ بَرَدٍ | grêlon | n | B2 | ḥabba barad | حَبَّاتُ بَرَدٍ | ضَرَبَتْ حَبَّةُ بَرَدٍ زُجَاجَ النَّافِذَةِ. | Un grêlon a frappé la vitre de la fenêtre.
-ar:nature:mutaqallib | مُتَقَلِّبٌ | changeant, instable (temps) | adj | B2 | mutaqallib | مُتَقَلِّبَةٌ · مُتَقَلِّبُونَ | الطَّقْسُ مُتَقَلِّبٌ فِي الرَّبِيعِ. | Le temps est changeant au printemps.
+ar:nature:mutaqallib | مُتَقَلِّبٌ | changeant, instable (temps) ; versatile, lunatique | adj | B2 | mutaqallib | مُتَقَلِّبَةٌ · مُتَقَلِّبُونَ | الطَّقْسُ مُتَقَلِّبٌ فِي الرَّبِيعِ. | Le temps est changeant au printemps.
 ar:nature:mada-ar-ruya | مَدَى الرُّؤْيَةِ | visibilité | n | B2 | madā ar-ruʾya | - | قَلَّ مَدَى الرُّؤْيَةِ بِسَبَبِ الضَّبَابِ. | La visibilité a diminué à cause du brouillard.
 ar:nature:zawbaa | زَوْبَعَةٌ | tourbillon de vent, tempête | n | B2 | zawbaʿa | زَوَابِعُ | رَفَعَتِ الزَّوْبَعَةُ الْغُبَارَ إِلَى السَّمَاءِ. | Le tourbillon de vent a soulevé la poussière vers le ciel.
 ar:nature:yasamin | يَاسَمِينٌ | jasmin | n | B2 | yāsamīn | - | تَفُوحُ مِنَ الْحَدِيقَةِ رَائِحَةُ الْيَاسَمِينِ. | Le parfum du jasmin se dégage du jardin.
@@ -253,7 +282,7 @@ ar:nature:birsim | بِرْسِيمٌ | trèfle (d'Alexandrie) | n | B2 | birsī
 ar:nature:qurras | قُرَّاصٌ | ortie | n | B2 | qurrāṣ | - | لَسَعَنِي الْقُرَّاصُ فِي يَدِي. | L'ortie m'a piqué la main.
 ar:nature:yanbu-harr | يَنْبُوعٌ حَارٌّ | source chaude | n | B2 | yanbūʿ ḥārr | يَنَابِيعُ حَارَّةٌ | يَسْتَحِمُّ النَّاسُ فِي يَنْبُوعٍ حَارٍّ. | Les gens se baignent dans une source chaude.
 ar:nature:inhiyar-ardi | اِنْهِيَارٌ أَرْضِيٌّ | glissement de terrain | n | B2 | inhiyār arḍī | اِنْهِيَارَاتٌ أَرْضِيَّةٌ | سَدَّ اِنْهِيَارٌ أَرْضِيٌّ الطَّرِيقَ الْجَبَلِيَّ. | Un glissement de terrain a bloqué la route de montagne.
-ar:nature:dhabula | ذَبُلَ | se faner, se flétrir | v | B2 | dhabula | يَذْبُلُ · ذُبُولٌ | ذَبُلَتِ الْوَرْدَةُ لِأَنَّهَا بِلَا مَاءٍ. | La rose s'est fanée parce qu'elle n'a pas d'eau.
+ar:nature:dhabula | ذَبُلَ | se faner, se flétrir ; dépérir, languir | v | B2 | dhabula | يَذْبُلُ · ذُبُولٌ | ذَبُلَتِ الْوَرْدَةُ لِأَنَّهَا بِلَا مَاءٍ. | La rose s'est fanée parce qu'elle n'a pas d'eau.
 ar:nature:daim-al-khudra | دَائِمُ الْخُضْرَةِ | à feuilles persistantes | adj | B2 | dāʾim al-khuḍra | دَائِمَةُ الْخُضْرَةِ | الصَّنَوْبَرُ شَجَرٌ دَائِمُ الْخُضْرَةِ. | Le pin est un arbre à feuilles persistantes.
 ar:nature:muriq | مُورِقٌ | feuillu | adj | B2 | mūriq | مُورِقَةٌ | جَلَسْنَا تَحْتَ شَجَرَةٍ مُورِقَةٍ. | Nous nous sommes assis sous un arbre feuillu.
 ar:nature:shaik | شَائِكٌ | épineux | adj | B2 | shāʾik | شَائِكَةٌ | تَنْمُو نَبْتَةٌ شَائِكَةٌ عَلَى جَانِبِ الطَّرِيقِ. | Une plante épineuse pousse au bord de la route.
@@ -286,7 +315,7 @@ ar:nature:dawi-ar-rad | دَوِيُّ الرَّعْدِ | coup de tonnerre, gr
 ar:nature:ahwal-at-taqs | أَحْوَالُ الطَّقْسِ | conditions météorologiques | n | B2 | aḥwāl aṭ-ṭaqs | - | تَتَغَيَّرُ أَحْوَالُ الطَّقْسِ بِسُرْعَةٍ فِي الْجَبَلِ. | Les conditions météo changent vite en montagne.
 ar:nature:hubub-al-liqah | حُبُوبُ اللِّقَاحِ | pollen | n | B2 | ḥubūb al-liqāḥ | - | تَنْقُلُ النَّحْلَةُ حُبُوبَ اللِّقَاحِ بَيْنَ الْأَزْهَارِ. | L'abeille transporte le pollen d'une fleur à l'autre.
 ar:nature:naqsh-sakhri | نَقْشٌ صَخْرِيٌّ | gravure rupestre | n | B2 | naqsh ṣakhrī | نُقُوشٌ صَخْرِيَّةٌ | وَجَدَ الْعُلَمَاءُ نَقْشًا صَخْرِيًّا قَدِيمًا فِي الْكَهْفِ. | Les savants ont trouvé une ancienne gravure rupestre dans la grotte.
-ar:nature:marj | مَرْجٌ | prairie, pré | n | B2 | marj | مُرُوجٌ | تَرْعَى الْأَبْقَارُ فِي الْمَرْجِ الْأَخْضَرِ. | Les vaches paissent dans la prairie verte.
+ar:nature:marj | مَرْجٌ | prairie, pré ; pelouse | n | B2 | marj | مُرُوجٌ | تَرْعَى الْأَبْقَارُ فِي الْمَرْجِ الْأَخْضَرِ. | Les vaches paissent dans la prairie verte.
 ar:nature:bustan-zaytun | بُسْتَانُ زَيْتُونٍ | oliveraie | n | B2 | bustān zaytūn | بَسَاتِينُ زَيْتُونٍ | يَمْلِكُ جَدِّي بُسْتَانَ زَيْتُونٍ كَبِيرًا. | Mon grand-père possède une grande oliveraie.
 ar:nature:zariba | زَرِيبَةٌ | étable, enclos à bétail | n | B2 | zarība | زَرَائِبُ | تَنَامُ الْأَبْقَارُ فِي الزَّرِيبَةِ. | Les vaches dorment dans l'étable.
 ar:nature:shua-shams | شُعَاعُ شَمْسٍ | un rayon de soleil | n | B2 | shuʿāʿ shams | أَشِعَّةُ شَمْسٍ | دَخَلَ شُعَاعُ شَمْسٍ مِنَ النَّافِذَةِ. | Un rayon de soleil est entré par la fenêtre.
@@ -309,6 +338,45 @@ ar:nature:shadid-al-inhidar | شَدِيدُ الِانْحِدَارِ | raide,
 ar:nature:war | وَعْرٌ | accidenté, rude | adj | B2 | waʿr | وَعْرَةٌ | كَانَ الطَّرِيقُ إِلَى الْقَرْيَةِ وَعْرًا. | Le chemin du village était accidenté.
 ar:nature:lahab | لَهَبٌ | flamme | n | B2 | lahab | - | اِرْتَفَعَ اللَّهَبُ مِنَ الْمَوْقِدِ. | La flamme s'est élevée du foyer.
 ar:nature:wahaj | وَهَجٌ | ardeur, chaleur brûlante | n | B2 | wahaj | - | آذَانِي وَهَجُ الشَّمْسِ فِي الظَّهِيرَةِ. | L'ardeur du soleil m'a incommodé à midi.
+ar:nature:hazira-ad-dajaj | حَظِيرَةُ الدَّجَاجِ | poulailler | n | B2 | ḥaẓīra ad-dajāj | - | جَمَعَتِ الْفَتَاةُ الْبَيْضَ مِنْ حَظِيرَةِ الدَّجَاجِ. | La fille a ramassé les œufs du poulailler.
+ar:nature:jany-at-tamr | جَنْيُ التَّمْرِ | récolte des dattes | n | B2 | jany at-tamr | - | يَبْدَأُ جَنْيُ التَّمْرِ فِي الْخَرِيفِ. | La récolte des dattes commence en automne.
+ar:nature:kawma-tibn | كَوْمَةُ تِبْنٍ | meule de foin, tas de paille | n | B2 | kawma tibn | - | نَامَ الطِّفْلُ عَلَى كَوْمَةِ تِبْنٍ. | L'enfant s'est endormi sur une meule de paille.
+ar:nature:jawadar | جَاوَدَارٌ | seigle | n | B2 | jāwadār | - | يُصْنَعُ هٰذَا الْخُبْزُ مِنْ دَقِيقِ الْجَاوَدَارِ. | Ce pain est fait de farine de seigle.
+ar:nature:mara-mushtarak | مَرْعًى مُشْتَرَكٌ | pré communal, pâturage commun | n | B2 | marʿā mushtarak | مَرَاعٍ مُشْتَرَكَةٌ | تَرْعَى أَغْنَامُ الْقَرْيَةِ فِي الْمَرْعَى الْمُشْتَرَكِ. | Les moutons du village paissent dans le pâturage commun.
+ar:nature:mazraa-al-mawashi | مَزْرَعَةُ الْمَوَاشِي | ranch, ferme d'élevage | n | B2 | mazraʿa al-mawāshī | - | يَمْلِكُ عَمِّي مَزْرَعَةَ الْمَوَاشِي الْكَبِيرَةَ. | Mon oncle possède le grand ranch.
+ar:nature:amtarat-as-sama-bi-ghazara | أَمْطَرَتِ السَّمَاءُ بِغَزَارَةٍ | il pleut à torrents, il pleut des cordes | expr | B2 | amṭarat as-samāʾ bi-ghazāra | - | أَمْطَرَتِ السَّمَاءُ بِغَزَارَةٍ فَأُلْغِيَتِ الرِّحْلَةُ. | Il a plu des cordes, alors la sortie a été annulée.
+ar:nature:amud-jalidi | عَمُودٌ جَلِيدِيٌّ | glaçon suspendu, stalactite de glace | n | B2 | ʿamūd jalīdī | أَعْمِدَةٌ جَلِيدِيَّةٌ | يَتَدَلَّى عَمُودٌ جَلِيدِيٌّ مِنْ سَقْفِ الْبَيْتِ. | Un glaçon pend du toit de la maison.
+ar:nature:tabaqa-jalidiyya | طَبَقَةٌ جَلِيدِيَّةٌ | verglas, couche de glace | n | B2 | ṭabaqa jalīdiyya | - | غَطَّتِ الطَّبَقَةُ الْجَلِيدِيَّةُ الطَّرِيقَ فَانْزَلَقَتِ السَّيَّارَةُ. | Le verglas a recouvert la route et la voiture a dérapé.
+ar:nature:asifa-baradiyya | عَاصِفَةٌ بَرَدِيَّةٌ | orage de grêle | n | B2 | ʿāṣifa baradiyya | عَوَاصِفُ بَرَدِيَّةٌ | أَتْلَفَتِ الْعَاصِفَةُ الْبَرَدِيَّةُ الْمَحَاصِيلَ. | L'orage de grêle a abîmé les récoltes.
+ar:nature:dawwara-ar-riyah | دَوَّارَةُ الرِّيَاحِ | girouette | n | B2 | dawwāra ar-riyāḥ | - | تُشِيرُ دَوَّارَةُ الرِّيَاحِ إِلَى جِهَةِ الشَّمَالِ. | La girouette indique le nord.
+ar:nature:muashshir-al-ashia-fawq-al-banafsajiyya | مُؤَشِّرُ الْأَشِعَّةِ فَوْقَ الْبَنَفْسَجِيَّةِ | indice UV | n | B2 | muʾashshir al-ashiʿʿa fawq al-banafsajiyya | - | اِرْتَفَعَ مُؤَشِّرُ الْأَشِعَّةِ فَوْقَ الْبَنَفْسَجِيَّةِ فِي الظَّهِيرَةِ. | L'indice UV a augmenté à midi.
+ar:nature:adda-as-saqi | عَضَّةُ الصَّقِيعِ | gelure | n | B2 | ʿaḍḍa aṣ-ṣaqīʿ | - | أُصِيبَ الْمُتَسَلِّقُ بِعَضَّةِ الصَّقِيعِ فِي أَصَابِعِهِ. | L'alpiniste a eu des gelures aux doigts.
+ar:nature:sayf-mutaakhkhir | صَيْفٌ مُتَأَخِّرٌ | été indien, arrière-saison douce | n | B2 | ṣayf mutaʾakhkhir | - | نَتَمَتَّعُ بِصَيْفٍ مُتَأَخِّرٍ فِي أَوَاخِرِ الْخَرِيفِ. | Nous profitons d'un été indien à la fin de l'automne.
+ar:nature:zakhkhat-rabiiyya | زَخَّاتٌ رَبِيعِيَّةٌ | giboulées de printemps, averses de printemps | n | B2 | zakhkhāt rabīʿiyya | - | تَنْزِلُ زَخَّاتٌ رَبِيعِيَّةٌ ثُمَّ تَظْهَرُ الشَّمْسُ. | Des giboulées tombent, puis le soleil paraît.
+ar:nature:al-hudu-qabl-al-asifa | الْهُدُوءُ قَبْلَ الْعَاصِفَةِ | le calme avant la tempête | expr | B2 | al-hudūʾ qabl al-ʿāṣifa | - | كَانَ ذٰلِكَ الصَّمْتُ هُوَ الْهُدُوءَ قَبْلَ الْعَاصِفَةِ. | Ce silence était le calme avant la tempête.
+ar:nature:fatarat-mushmisa | فَتَرَاتٌ مُشْمِسَةٌ | éclaircies | n | B2 | fatarāt mushmisa | - | تَتَخَلَّلُ الْيَوْمَ فَتَرَاتٌ مُشْمِسَةٌ بَيْنَ الْغُيُومِ. | Des éclaircies percent entre les nuages aujourd'hui.
+ar:nature:nasim-alil | نَسِيمٌ عَلِيلٌ | brise légère, brise douce | n | B2 | nasīm ʿalīl | - | يَهُبُّ نَسِيمٌ عَلِيلٌ مِنَ الْبَحْرِ مَسَاءً. | Une brise douce souffle de la mer le soir.
+ar:nature:qayqab | قَيْقَبٌ | érable | n | B2 | qayqab | - | يَتَحَوَّلُ لَوْنُ الْقَيْقَبِ إِلَى الْأَحْمَرِ فِي الْخَرِيفِ. | La couleur de l'érable devient rouge en automne.
+ar:nature:zan | زَانٌ | hêtre | n | B2 | zān | - | ظَلَّلَتْ أَشْجَارُ الزَّانِ الطَّرِيقَ الطَّوِيلَ. | Les hêtres ont ombragé la longue route.
+ar:nature:sahlab | سَحْلَبٌ | orchidée | n | B2 | saḥlab | - | تَنْمُو أَزْهَارُ السَّحْلَبِ فِي الْمَنَاطِقِ الرَّطْبَةِ. | Les orchidées poussent dans les régions humides.
+ar:nature:hawdhan | حَوْذَانٌ | bouton-d'or | n | B2 | ḥawdhān | - | تُزَيِّنُ أَزْهَارُ الْحَوْذَانِ الصَّفْرَاءُ الْمَرْجَ. | Les boutons-d'or jaunes ornent la prairie.
+ar:nature:humam-burkaniyya | حُمَمٌ بُرْكَانِيَّةٌ | lave | n | B2 | ḥumam burkāniyya | - | تَدَفَّقَتِ الْحُمَمُ الْبُرْكَانِيَّةُ نَحْوَ الْقَرْيَةِ. | La lave s'est écoulée vers le village.
+ar:nature:fuwwaha-burkaniyya | فُوَّهَةٌ بُرْكَانِيَّةٌ | cratère | n | B2 | fuwwaha burkāniyya | فُوَّهَاتٌ بُرْكَانِيَّةٌ | يَصْعَدُ السُّيَّاحُ إِلَى الْفُوَّهَةِ الْبُرْكَانِيَّةِ. | Les touristes montent jusqu'au cratère.
+ar:nature:jidh-maqtu | جِذْعٌ مَقْطُوعٌ | souche, tronc coupé | n | B2 | jidhʿ maqṭūʿ | - | جَلَسَ الْوَلَدُ عَلَى جِذْعٍ مَقْطُوعٍ يَسْتَرِيحُ. | Le garçon s'est assis sur une souche pour se reposer.
+ar:nature:mushajjar | مُشَجَّرٌ | boisé, planté d'arbres | adj | B2 | mushajjar | مُشَجَّرَةٌ | الْمُنْحَدَرُ مُشَجَّرٌ بِالصَّنَوْبَرِ. | La pente est boisée de pins.
+ar:nature:tuhlubi | طُحْلُبِيٌّ | moussu, couvert de mousse | adj | B2 | ṭuḥlubī | طُحْلُبِيَّةٌ | الْحَجَرُ الطُّحْلُبِيُّ زَلِقٌ بَعْدَ الْمَطَرِ. | La pierre moussue est glissante après la pluie.
+ar:nature:thara-al-burkan | ثَارَ الْبُرْكَانُ | entrer en éruption (volcan) | expr | B2 | thāra al-burkān | - | ثَارَ الْبُرْكَانُ بَعْدَ سُكُونٍ طَوِيلٍ. | Le volcan est entré en éruption après un long repos.
+ar:nature:tusunami | تُسُونَامِي | tsunami | n | B2 | tusūnāmī | - | ضَرَبَ التُّسُونَامِي الشَّوَاطِئَ بَعْدَ الزِّلْزَالِ. | Le tsunami a frappé les plages après le séisme.
+ar:nature:laylak | لَيْلَكٌ | lilas | n | B2 | laylak | - | يُزْهِرُ اللَّيْلَكُ فِي أَوَاخِرِ الرَّبِيعِ. | Le lilas fleurit à la fin du printemps.
+ar:nature:sabir | صَبِرٌ | aloe vera, aloès | n | B2 | ṣabir | - | يُسْتَعْمَلُ الصَّبِرُ لِتَهْدِئَةِ الْجِلْدِ. | L'aloès sert à apaiser la peau.
+ar:nature:kalibtus | كَالِيبْتُوسٌ | eucalyptus | n | B2 | kālībtūs | - | يَنْمُو الْكَالِيبْتُوسُ بِسُرْعَةٍ فِي الْأَرْضِ الدَّافِئَةِ. | L'eucalyptus pousse vite en terre chaude.
+ar:nature:marj-muzhir | مَرْجٌ مُزْهِرٌ | prairie fleurie | n | B2 | marj muzhir | مُرُوجٌ مُزْهِرَةٌ | رَكَضَ الْأَطْفَالُ فِي الْمَرْجِ الْمُزْهِرِ. | Les enfants ont couru dans la prairie fleurie.
+ar:nature:ala-daw-al-qamar | عَلَى ضَوْءِ الْقَمَرِ | au clair de lune | adv | B2 | ʿalā ḍawʾ al-qamar | - | مَشَيْنَا عَلَى ضَوْءِ الْقَمَرِ عَلَى الشَّاطِئِ. | Nous avons marché au clair de lune sur la plage.
+ar:nature:sah | صَاحٍ | sans nuages, dégagé | adj | B2 | ṣāḥ | صَاحِيَةٌ | الْجَوُّ صَاحٍ وَالسَّمَاءُ زَرْقَاءُ. | Le temps est dégagé et le ciel est bleu.
+ar:nature:mutadil-al-harara | مُعْتَدِلُ الْحَرَارَةِ | tempéré | adj | B2 | muʿtadil al-ḥarāra | - | الْمُنَاخُ هُنَا مُعْتَدِلُ الْحَرَارَةِ فِي الرَّبِيعِ. | Le climat ici est tempéré au printemps.
+ar:nature:matar-ghazir | مَطَرٌ غَزِيرٌ | pluie abondante, forte averse | n | B2 | maṭar ghazīr | - | أَغْرَقَ مَطَرٌ غَزِيرٌ شَوَارِعَ الْمَدِينَةِ. | Une forte pluie a inondé les rues de la ville.
+ar:nature:daght-jawwi-murtafi | ضَغْطٌ جَوِّيٌّ مُرْتَفِعٌ | haute pression | n | B2 | ḍaghṭ jawwī murtafiʿ | - | يَدُلُّ الضَّغْطُ الْجَوِّيُّ الْمُرْتَفِعُ عَلَى طَقْسٍ صَافٍ. | Une haute pression annonce un temps clair.
+ar:nature:milhi | مِلْحِيٌّ | d'eau salée, salin | adj | B2 | milḥī | مِلْحِيَّةٌ | الْبُحَيْرَةُ الْمِلْحِيَّةُ لَا تَصْلُحُ لِلشُّرْبِ. | Le lac d'eau salée n'est pas potable.
 ar:frequence:yabisa | يَبِسَ | sécher | v | C1 | yabisa | يَيْبَسُ · يُبُوسَةٌ | يَبِسَتِ الْأَوْرَاقُ فِي الْخَرِيفِ. | Les feuilles ont séché en automne.
 ar:frequence:jana | جَنَى | cueillir, récolter | v | C1 | janā | يَجْنِي · جَنْيٌ | جَنَى الْفَلَّاحُ الثِّمَارَ فِي الْخَرِيفِ. | L'agriculteur a cueilli les fruits en automne.
 ar:frequence:qatafa | قَطَفَ | cueillir | v | C1 | qaṭafa | يَقْطِفُ · قَطْفٌ | قَطَفَ الْوَلَدُ وَرْدَةً مِنَ الْحَدِيقَةِ. | L'enfant a cueilli une rose du jardin.
@@ -353,18 +421,142 @@ ar:nature:dardar | دَرْدَارٌ | orme | n | C1 | dardār | - | يَنْم
 ar:nature:hajiz-ramli | حَاجِزٌ رَمْلِيٌّ | banc de sable | n | C1 | ḥājiz ramlī | حَوَاجِزُ رَمْلِيَّةٌ | جَنَحَتِ السَّفِينَةُ عَلَى حَاجِزٍ رَمْلِيٍّ. | Le navire s'est échoué sur un banc de sable.
 ar:nature:hajari | حَجَرِيٌّ | pierreux, de pierre | adj | C1 | ḥajarī | حَجَرِيَّةٌ | الْأَرْضُ حَجَرِيَّةٌ لَا تَصْلُحُ لِلزِّرَاعَةِ. | Le sol est pierreux et ne convient pas à l'agriculture.
 ar:nature:hala | هَالَةٌ | halo, auréole | n | C1 | hāla | هَالَاتٌ | رَأَيْنَا هَالَةً حَوْلَ الْقَمَرِ. | Nous avons vu un halo autour de la lune.
+ar:nature:mazraa-saghira | مَزْرَعَةٌ صَغِيرَةٌ | petite exploitation | n | C1 | mazraʿa ṣaghīra | مَزَارِعُ صَغِيرَةٌ | تَعِيشُ الْعَائِلَةُ مِنْ مَزْرَعَةٍ صَغِيرَةٍ. | La famille vit d'une petite exploitation.
+ar:nature:muzari-saghir | مُزَارِعٌ صَغِيرٌ | petit exploitant | n | C1 | muzāriʿ ṣaghīr | مُزَارِعُونَ صِغَارٌ | يَبِيعُ الْمُزَارِعُ الصَّغِيرُ مَحْصُولَهُ فِي السُّوقِ. | Le petit exploitant vend sa récolte au marché.
+ar:nature:zibl | زِبْلٌ | fumier | n | C1 | zibl | أَزْبَالٌ | وَضَعَ الْفَلَّاحُ الزِّبْلَ فِي الْحَقْلِ قَبْلَ الزِّرَاعَةِ. | Le paysan a mis du fumier dans le champ avant les semis.
+ar:nature:huzma-tibn | حُزْمَةُ تِبْنٍ | botte de foin, botte de paille | n | C1 | ḥuzma tibn | - | حَمَلَ الْفَلَّاحُ حُزْمَةَ تِبْنٍ عَلَى ظَهْرِهِ. | Le paysan a porté une botte de paille sur son dos.
+ar:nature:masha-bi-tathaqul | مَشَى بِتَثَاقُلٍ | marcher péniblement | expr | C1 | mashā bi-tathāqul | - | مَشَى الْمُسَافِرُ بِتَثَاقُلٍ فِي الطِّينِ. | Le voyageur a marché péniblement dans la boue.
+ar:nature:badhara | بَذَرَ | semer | v | C1 | badhara | يَبْذُرُ · بَذْرٌ | بَذَرَ الْفَلَّاحُ الْقَمْحَ فِي الْخَرِيفِ. | Le paysan a semé le blé en automne.
+ar:nature:taama | طَعَّمَ | greffer | v | C1 | ṭaʿʿama | يُطَعِّمُ · تَطْعِيمٌ | طَعَّمَ الْبُسْتَانِيُّ الشَّجَرَةَ بِغُصْنٍ جَدِيدٍ. | Le jardinier a greffé l'arbre avec une nouvelle branche.
+ar:nature:shair | شَعِيرٌ | orge | n | C1 | shaʿīr | - | يَزْرَعُ الْفَلَّاحُ الشَّعِيرَ وَالْقَمْحَ. | Le paysan cultive l'orge et le blé.
+ar:nature:muqawim-li-l-jafaf | مُقَاوِمٌ لِلْجَفَافِ | résistant à la sécheresse | adj | C1 | muqāwim li-l-jafāf | - | زَرَعْنَا نَبَاتًا مُقَاوِمًا لِلْجَفَافِ. | Nous avons planté une plante résistante à la sécheresse.
+ar:nature:tahuna-maiyya | طَاحُونَةٌ مَائِيَّةٌ | moulin à eau | n | C1 | ṭāḥūna māʾiyya | طَوَاحِينُ مَائِيَّةٌ | بَنَى الْقَرَوِيُّونَ طَاحُونَةً مَائِيَّةً عَلَى النَّهْرِ. | Les villageois ont construit un moulin à eau sur la rivière.
+ar:nature:makhzan-al-hubub | مَخْزَنُ الْحُبُوبِ | grenier à grain | n | C1 | makhzan al-ḥubūb | مَخَازِنُ الْحُبُوبِ | يُخَزِّنُ الْفَلَّاحُ الْقَمْحَ فِي مَخْزَنِ الْحُبُوبِ. | Le paysan stocke le blé dans le grenier à grain.
+ar:nature:nuzuh-rifi | نُزُوحٌ رِيفِيٌّ | exode rural | n | C1 | nuzūḥ rīfī | - | زَادَ النُّزُوحُ الرِّيفِيُّ نَحْوَ الْمُدُنِ. | L'exode rural vers les villes a augmenté.
+ar:nature:siyaha-rifiyya | سِيَاحَةٌ رِيفِيَّةٌ | agrotourisme, tourisme rural | n | C1 | siyāḥa rīfiyya | - | تَنْمُو السِّيَاحَةُ الرِّيفِيَّةُ فِي بِلَادِنَا. | Le tourisme rural se développe dans notre pays.
+ar:nature:tarbiya-mukaththafa | تَرْبِيَةٌ مُكَثَّفَةٌ | élevage intensif, élevage industriel | n | C1 | tarbiya mukaththafa | - | تُسَبِّبُ التَّرْبِيَةُ الْمُكَثَّفَةُ مَشَاكِلَ بِيئِيَّةً كَثِيرَةً. | L'élevage intensif provoque beaucoup de problèmes environnementaux.
+ar:nature:ziraa-mukaththafa | زِرَاعَةٌ مُكَثَّفَةٌ | agriculture intensive | n | C1 | zirāʿa mukaththafa | - | أَضَرَّتِ الزِّرَاعَةُ الْمُكَثَّفَةُ بِالتُّرْبَةِ. | L'agriculture intensive a abîmé le sol.
+ar:nature:dawra-ziraiyya | دَوْرَةٌ زِرَاعِيَّةٌ | rotation des cultures | n | C1 | dawra zirāʿiyya | دَوْرَاتٌ زِرَاعِيَّةٌ | تَحْفَظُ الدَّوْرَةُ الزِّرَاعِيَّةُ خُصُوبَةَ التُّرْبَةِ. | La rotation des cultures préserve la fertilité du sol.
+ar:nature:qinnab | قِنَّبٌ | chanvre | n | C1 | qinnab | - | تُصْنَعُ الْحِبَالُ مِنَ الْقِنَّبِ. | On fabrique les cordes avec du chanvre.
+ar:nature:riawi | رِعَوِيٌّ | pastoral, champêtre | adj | C1 | riʿawī | رِعَوِيَّةٌ · رِعَوِيُّونَ | يَعِيشُ سُكَّانُ الْجَبَلِ حَيَاةً رِعَوِيَّةً بَسِيطَةً. | Les habitants de la montagne mènent une vie pastorale simple.
+ar:nature:shamandar-sukkari | شَمَنْدَرٌ سُكَّرِيٌّ | betterave sucrière | n | C1 | shamandar sukkarī | - | يُسْتَخْرَجُ السُّكَّرُ مِنَ الشَّمَنْدَرِ السُّكَّرِيِّ. | On extrait le sucre de la betterave sucrière.
+ar:nature:rawth | رَوْثٌ | bouse, crottin | n | C1 | rawth | أَرْوَاثٌ | جَمَعَ الْفَلَّاحُ الرَّوْثَ لِيُسَمِّدَ الْأَرْضَ. | Le paysan a ramassé la bouse pour fumer la terre.
+ar:nature:jam-an-nabatat-al-barriyya | جَمْعُ النَّبَاتَاتِ الْبَرِّيَّةِ | cueillette sauvage | n | C1 | jamʿ an-nabātāt al-barriyya | - | يُحِبُّ جَدِّي جَمْعَ النَّبَاتَاتِ الْبَرِّيَّةِ فِي الرَّبِيعِ. | Mon grand-père aime cueillir des plantes sauvages au printemps.
+ar:nature:thalj-dhaib | ثَلْجٌ ذَائِبٌ | neige fondue | n | C1 | thalj dhāʾib | - | سَارَ النَّاسُ فِي الثَّلْجِ الذَّائِبِ بِحَذَرٍ. | Les gens marchaient avec prudence dans la neige fondue.
+ar:nature:tayfun | تَايْفُونٌ | typhon | n | C1 | tāyfūn | تَايْفُونَاتٌ | ضَرَبَ التَّايْفُونُ سَوَاحِلَ الْيَابَانِ. | Le typhon a frappé les côtes du Japon.
+ar:nature:riyah-mawsimiyya | رِيَاحٌ مَوْسِمِيَّةٌ | mousson | n | C1 | riyāḥ mawsimiyya | - | تَجْلِبُ الرِّيَاحُ الْمَوْسِمِيَّةُ الْأَمْطَارَ إِلَى الْهِنْدِ. | La mousson apporte la pluie en Inde.
+ar:nature:radhadhi | رَذَاذِيٌّ | bruineux | adj | C1 | radhādhī | رَذَاذِيَّةٌ | كَانَ الْجَوُّ رَذَاذِيًّا صَبَاحَ الْيَوْمِ. | Le temps était bruineux ce matin.
+ar:nature:qaiz | قَائِظٌ | torride, caniculaire | adj | C1 | qāʾiẓ | قَائِظَةٌ | كَانَ يَوْمًا قَائِظًا فِي الصَّحْرَاءِ. | C'était une journée torride dans le désert.
+ar:nature:asifa-jalidiyya | عَاصِفَةٌ جَلِيدِيَّةٌ | tempête de verglas | n | C1 | ʿāṣifa jalīdiyya | عَوَاصِفُ جَلِيدِيَّةٌ | قَطَعَتِ الْعَاصِفَةُ الْجَلِيدِيَّةُ الْكَهْرَبَاءَ عَنِ الْقَرْيَةِ. | La tempête de verglas a coupé l'électricité au village.
+ar:nature:kathib-thalji | كَثِيبٌ ثَلْجِيٌّ | congère, amas de neige | n | C1 | kathīb thaljī | كُثْبَانٌ ثَلْجِيَّةٌ | سَدَّ كَثِيبٌ ثَلْجِيٌّ مَدْخَلَ الْقَرْيَةِ. | Une congère a bloqué l'entrée du village.
+ar:nature:miqyas-al-matar | مِقْيَاسُ الْمَطَرِ | pluviomètre | n | C1 | miqyās al-maṭar | - | يَقِيسُ مِقْيَاسُ الْمَطَرِ كَمِّيَّةَ الْأَمْطَارِ. | Le pluviomètre mesure la quantité de pluie.
+ar:nature:sayli | سَيْلِيٌّ | torrentiel | adj | C1 | saylī | سَيْلِيَّةٌ | هَطَلَتْ أَمْطَارٌ سَيْلِيَّةٌ عَلَى الْمِنْطَقَةِ. | Des pluies torrentielles se sont abattues sur la région.
+ar:nature:buruda-ar-rih | بُرُودَةُ الرِّيحِ | refroidissement éolien | n | C1 | burūda ar-rīḥ | - | تَزِيدُ بُرُودَةُ الرِّيحِ إِحْسَاسَنَا بِالْبَرْدِ. | Le refroidissement éolien accroît notre sensation de froid.
+ar:nature:ilm-al-arsad-al-jawwiyya | عِلْمُ الْأَرْصَادِ الْجَوِّيَّةِ | météorologie | n | C1 | ʿilm al-arṣād al-jawwiyya | - | يَدْرُسُ أَخِي عِلْمَ الْأَرْصَادِ الْجَوِّيَّةِ فِي الْجَامِعَةِ. | Mon frère étudie la météorologie à l'université.
+ar:nature:madd-asifi | مَدٌّ عَاصِفِيٌّ | onde de tempête | n | C1 | madd ʿāṣifī | - | أَغْرَقَ الْمَدُّ الْعَاصِفِيُّ الْمَنَاطِقَ السَّاحِلِيَّةَ. | L'onde de tempête a submergé les zones côtières.
+ar:nature:tayyar-naffath | تَيَّارٌ نَفَّاثٌ | courant-jet | n | C1 | tayyār naffāth | تَيَّارَاتٌ نَفَّاثَةٌ | يَتَحَرَّكُ التَّيَّارُ النَّفَّاثُ عَلَى ارْتِفَاعٍ شَاهِقٍ. | Le courant-jet se déplace à une très haute altitude.
+ar:nature:jabha-barida | جَبْهَةٌ بَارِدَةٌ | front froid | n | C1 | jabha bārida | جَبَهَاتٌ بَارِدَةٌ | تَقْتَرِبُ جَبْهَةٌ بَارِدَةٌ مِنَ الشَّمَالِ. | Un front froid approche par le nord.
+ar:nature:jabha-dafia | جَبْهَةٌ دَافِئَةٌ | front chaud | n | C1 | jabha dāfiʾa | جَبَهَاتٌ دَافِئَةٌ | تَجْلِبُ الْجَبْهَةُ الدَّافِئَةُ مَطَرًا خَفِيفًا. | Le front chaud apporte une pluie légère.
+ar:nature:fayadan-mufaji | فَيَضَانٌ مُفَاجِئٌ | crue soudaine | n | C1 | fayaḍān mufājiʾ | - | جَرَفَ فَيَضَانٌ مُفَاجِئٌ السَّيَّارَاتِ فِي الْوَادِي. | Une crue soudaine a emporté les voitures dans la vallée.
+ar:nature:habba-2 | هَبَّةٌ | bourrasque, coup de vent | n | C1 | habba | هَبَّاتٌ | اِنْقَلَبَتِ الْمِظَلَّةُ مِنْ هَبَّةِ رِيحٍ. | Le parasol s'est retourné sous une bourrasque.
+ar:nature:hudu-muaqqat | هُدُوءٌ مُؤَقَّتٌ | accalmie, répit passager | n | C1 | hudūʾ muʾaqqat | - | جَاءَ هُدُوءٌ مُؤَقَّتٌ بَيْنَ هَبَّتَيْنِ مِنَ الرِّيحِ. | Une accalmie est venue entre deux rafales de vent.
+ar:nature:munakhi | مُنَاخِيٌّ | climatique | adj | C1 | munākhī | مُنَاخِيَّةٌ | تُهَدِّدُ التَّغَيُّرَاتُ الْمُنَاخِيَّةُ مُدُنَنَا السَّاحِلِيَّةَ. | Les changements climatiques menacent nos villes côtières.
+ar:nature:muzil-al-jalid | مُزِيلُ الْجَلِيدِ | dégivrant | n | C1 | muzīl al-jalīd | - | رَشَّ الْعَامِلُ مُزِيلَ الْجَلِيدِ عَلَى الزُّجَاجِ. | L'ouvrier a pulvérisé du dégivrant sur la vitre.
+ar:nature:munhamir | مُنْهَمِرٌ | battant, tombant à verse | adj | C1 | munhamir | مُنْهَمِرَةٌ | سِرْنَا تَحْتَ مَطَرٍ مُنْهَمِرٍ. | Nous marchions sous une pluie battante.
+ar:nature:ghita-nabati | غِطَاءٌ نَبَاتِيٌّ | flore, couvert végétal | n | C1 | ghiṭāʾ nabātī | أَغْطِيَةٌ نَبَاتِيَّةٌ | يَتَمَيَّزُ الْغِطَاءُ النَّبَاتِيُّ فِي الْجَبَلِ بِالتَّنَوُّعِ. | La flore de la montagne se distingue par sa diversité.
+ar:nature:nilufar | نِيلُوفَرٌ | nénuphar | n | C1 | nīlūfar | - | يَطْفُو النِّيلُوفَرُ عَلَى سَطْحِ الْبُحَيْرَةِ. | Le nénuphar flotte à la surface du lac.
+ar:nature:balluta | بَلُّوطَةٌ | gland | n | C1 | ballūṭa | بَلُّوطٌ | سَقَطَتِ الْبَلُّوطَةُ مِنَ الشَّجَرَةِ. | Le gland est tombé de l'arbre.
+ar:nature:mukhdawdir | مُخْضَوْضِرٌ | luxuriant, verdoyant | adj | C1 | mukhḍawḍir | مُخْضَوْضِرَةٌ | الْوَادِي مُخْضَوْضِرٌ بَعْدَ أَمْطَارِ الرَّبِيعِ. | La vallée est luxuriante après les pluies du printemps.
+ar:nature:ajama | أَجَمَةٌ | fourré, taillis | n | C1 | ajama | أَجَمٌ · آجَامٌ | اِخْتَبَأَ الْأَرْنَبُ فِي الْأَجَمَةِ. | Le lièvre s'est caché dans le fourré.
+ar:nature:nafura-harra | نَافُورَةٌ حَارَّةٌ | geyser | n | C1 | nāfūra ḥārra | نَوَافِيرُ حَارَّةٌ | تَنْدَفِعُ النَّافُورَةُ الْحَارَّةُ إِلَى الْأَعْلَى كُلَّ سَاعَةٍ. | Le geyser jaillit vers le haut chaque heure.
+ar:nature:hayd-jabali | حَيْدٌ جَبَلِيٌّ | crête, arête montagneuse | n | C1 | ḥayd jabalī | حُيُودٌ جَبَلِيَّةٌ | مَشَى الْمُتَسَلِّقُونَ عَلَى الْحَيْدِ الْجَبَلِيِّ بِحَذَرٍ. | Les alpinistes ont marché prudemment sur la crête.
+ar:nature:mizalla-al-ghaba | مِظَلَّةُ الْغَابَةِ | canopée | n | C1 | miẓalla al-ghāba | - | تَحْجُبُ مِظَلَّةُ الْغَابَةِ ضَوْءَ الشَّمْسِ عَنِ الْأَرْضِ. | La canopée cache la lumière du soleil au sol.
+ar:nature:shatla | شَتْلَةٌ | plant, jeune arbre | n | C1 | shatla | شَتَلَاتٌ | غَرَسَ الْفَلَّاحُ شَتْلَةً صَغِيرَةً. | Le paysan a planté un petit plant.
+ar:nature:khashab-majruf | خَشَبٌ مَجْرُوفٌ | bois flotté | n | C1 | khashab majrūf | - | جَمَعْنَا خَشَبًا مَجْرُوفًا مِنْ شَاطِئِ الْبَحْرِ. | Nous avons ramassé du bois flotté sur la plage.
+ar:nature:sabkha | سَبْخَةٌ | marais salé, sebkha | n | C1 | sabkha | سِبَاخٌ | تَعِيشُ الطُّيُورُ الْمُهَاجِرَةُ فِي السَّبْخَةِ. | Les oiseaux migrateurs vivent dans le marais salé.
+ar:nature:taarruj | تَعَرُّجٌ | méandre, sinuosité | n | C1 | taʿarruj | تَعَرُّجَاتٌ | يَزِيدُ التَّعَرُّجُ فِي مَجْرَى النَّهْرِ مِنْ طُولِهِ. | Les méandres du cours du fleuve allongent son tracé.
+ar:nature:mutasaqit-al-awraq | مُتَسَاقِطُ الْأَوْرَاقِ | à feuilles caduques | adj | C1 | mutasāqiṭ al-awrāq | - | الْقَيْقَبُ شَجَرٌ مُتَسَاقِطُ الْأَوْرَاقِ فِي الْخَرِيفِ. | L'érable est un arbre à feuilles caduques en automne.
+ar:nature:muammar | مُعَمَّرٌ | vivace, pérenne | adj | C1 | muʿammar | مُعَمَّرَةٌ | النَّبَاتُ الْمُعَمَّرُ يَعِيشُ سَنَوَاتٍ عَدِيدَةً. | La plante vivace vit de nombreuses années.
+ar:nature:hiraja | حِرَاجَةٌ | sylviculture | n | C1 | ḥirāja | - | تَهْتَمُّ الْحِرَاجَةُ بِزِرَاعَةِ الْغَابَاتِ وَحِمَايَتِهَا. | La sylviculture s'occupe de planter et de protéger les forêts.
+ar:nature:lutus | لُوتُسٌ | lotus | n | C1 | lūtus | - | يَنْمُو اللُّوتُسُ فِي الْمِيَاهِ الرَّاكِدَةِ. | Le lotus pousse dans les eaux stagnantes.
+ar:nature:iklil | إِكْلِيلٌ | guirlande, couronne de fleurs | n | C1 | iklīl | أَكَالِيلُ | وَضَعَتِ الْعَرُوسُ إِكْلِيلًا مِنَ الزَّهْرِ عَلَى رَأْسِهَا. | La mariée a posé une couronne de fleurs sur sa tête.
+ar:nature:waraq-ash-shajar | وَرَقُ الشَّجَرِ | feuillage | n | C1 | waraq ash-shajar | - | يَكْثُفُ وَرَقُ الشَّجَرِ فِي فَصْلِ الصَّيْفِ. | Le feuillage s'épaissit en été.
+ar:nature:nusgh | نُسْغٌ | sève | n | C1 | nusgh | - | يَصْعَدُ النُّسْغُ مِنَ الْجُذُورِ إِلَى الْأَوْرَاقِ. | La sève monte des racines jusqu'aux feuilles.
+ar:nature:mutashabik-an-nabat | مُتَشَابِكُ النَّبَاتِ | envahi par la végétation | adj | C1 | mutashābik an-nabāt | - | وَجَدْنَا بُسْتَانًا مُتَشَابِكَ النَّبَاتِ بَعْدَ سَنَوَاتٍ مِنَ الْإِهْمَالِ. | Nous avons trouvé un verger envahi par la végétation après des années d'abandon.
+ar:nature:nabat-mutasalliq | نَبَاتٌ مُتَسَلِّقٌ | plante grimpante | n | C1 | nabāt mutasalliq | نَبَاتَاتٌ مُتَسَلِّقَةٌ | غَطَّى نَبَاتٌ مُتَسَلِّقٌ جِدَارَ الْبَيْتِ. | Une plante grimpante a couvert le mur de la maison.
+ar:nature:qurs-al-asal | قُرْصُ الْعَسَلِ | rayon de miel | n | C1 | qurṣ al-ʿasal | - | قَطَعَ النَّحَّالُ قُرْصَ الْعَسَلِ مِنَ الْخَلِيَّةِ. | L'apiculteur a coupé le rayon de miel de la ruche.
+ar:nature:azaliya | أَزَالِيَا | azalée | n | C1 | azāliyā | - | تُزْهِرُ الْأَزَالِيَا بِأَلْوَانٍ زَاهِيَةٍ. | Les azalées fleurissent en couleurs vives.
+ar:nature:akasiya | أَكَاسِيَا | acacia | n | C1 | akāsiyā | - | ظَلَّلَتِ الْأَكَاسِيَا الْفِنَاءَ بِأَغْصَانِهَا. | L'acacia a ombragé la cour de ses branches.
+ar:nature:qadim-min-al-gharb | قَادِمٌ مِنَ الْغَرْبِ | d'ouest | adj | C1 | qādim min al-gharb | - | هَبَّتْ رِيحٌ قَادِمَةٌ مِنَ الْغَرْبِ. | Un vent d'ouest s'est levé.
+ar:nature:qadim-min-ash-sharq | قَادِمٌ مِنَ الشَّرْقِ | d'est | adj | C1 | qādim min ash-sharq | - | تَجْلِبُ الرِّيحُ الْقَادِمَةُ مِنَ الشَّرْقِ جَفَافًا. | Le vent d'est apporte la sécheresse.
+ar:nature:itidal-falaki | اِعْتِدَالٌ فَلَكِيٌّ | équinoxe | n | C1 | iʿtidāl falakī | - | يَتَسَاوَى اللَّيْلُ وَالنَّهَارُ عِنْدَ الِاعْتِدَالِ الْفَلَكِيِّ. | La nuit et le jour sont égaux à l'équinoxe.
+ar:nature:wahda | وَهْدَةٌ | ravine, creux profond | n | C1 | wahda | وَهَدَاتٌ | سَقَطَ الْحَجَرُ فِي الْوَهْدَةِ الْعَمِيقَةِ. | La pierre est tombée dans la ravine profonde.
+ar:nature:tajadhdhara | تَجَذَّرَ | s'enraciner, prendre racine | v | C1 | tajadhdhara | يَتَجَذَّرُ · تَجَذُّرٌ | تَجَذَّرَتِ الشَّجَرَةُ فِي الْأَرْضِ. | L'arbre a pris racine dans le sol.
+ar:nature:talalu | تَلَأْلُؤٌ | scintillement | n | C1 | talaʾluʾ | - | أَعْجَبَنِي تَلَأْلُؤُ النُّجُومِ فِي اللَّيْلِ. | J'ai aimé le scintillement des étoiles dans la nuit.
+ar:nature:wamid | وَمِيضٌ | lueur, éclat furtif | n | C1 | wamīḍ | - | رَأَيْنَا وَمِيضَ نَارٍ بَعِيدَةٍ. | Nous avons vu la lueur d'un feu lointain.
+ar:nature:manghruf | مَانْغْرُوفٌ | mangrove | n | C1 | mānghrūf | - | يَنْمُو الْمَانْغْرُوفُ فِي الْمِيَاهِ الْمَالِحَةِ عِنْدَ الشَّاطِئِ. | La mangrove pousse dans l'eau salée près du rivage.
+ar:nature:ghayr-mamsus | غَيْرُ مَمْسُوسٍ | intact, vierge | adj | C1 | ghayr mamsūs | - | بَقِيَتِ الْغَابَةُ غَيْرَ مَمْسُوسَةٍ لِقُرُونٍ. | La forêt est restée intacte pendant des siècles.
+ar:nature:inhiyar-jalidiyy | اِنْهِيَارٌ جَلِيدِيٌّ | avalanche | n | C1 | inhiyār jalīdī | اِنْهِيَارَاتٌ جَلِيدِيَّةٌ | دَفَنَ اِنْهِيَارٌ جَلِيدِيٌّ الْقَرْيَةَ الصَّغِيرَةَ. | Une avalanche a enseveli le petit village.
+ar:nature:birkat-as-sukhur | بِرْكَةُ الصُّخُورِ | flaque de marée | n | C1 | birkat aṣ-ṣukhūr | - | وَجَدَ الطِّفْلُ سَمَكَةً صَغِيرَةً فِي بِرْكَةِ الصُّخُورِ. | L'enfant a trouvé un petit poisson dans la flaque de marée.
 ar:frequence:rayhan | رَيْحَانٌ | basilic, plante odorante | n | C2 | rayḥān | رَيَاحِينُ | تَفُوحُ مِنَ الْحَدِيقَةِ رَائِحَةُ الرَّيْحَانِ. | Une odeur de basilic se dégage du jardin.
-ar:frequence:inhamara | اِنْهَمَرَ | tomber à verse | v | C2 | inhamara | يَنْهَمِرُ · اِنْهِمَارٌ | اِنْهَمَرَ الْمَطَرُ طَوَالَ اللَّيْلِ. | La pluie est tombée à verse toute la nuit.
+ar:frequence:inhamara | اِنْهَمَرَ | tomber à verse ; pleuvoir à verse | v | C2 | inhamara | يَنْهَمِرُ · اِنْهِمَارٌ | اِنْهَمَرَ الْمَطَرُ طَوَالَ اللَّيْلِ. | La pluie est tombée à verse toute la nuit.
 ar:frequence:qaht | قَحْطٌ | disette, famine | n | C2 | qaḥṭ | - | أَصَابَ الْقَحْطُ الْبِلَادَ سَنَوَاتٍ طَوِيلَةً. | La disette a frappé le pays pendant de longues années.
 ar:frequence:shafaq | شَفَقٌ | crépuscule | n | C2 | shafaq | - | ظَهَرَ الشَّفَقُ الْأَحْمَرُ بَعْدَ الْغُرُوبِ. | Le crépuscule rouge est apparu après le coucher du soleil.
 ar:frequence:hadir-grondement | هَدِيرٌ | grondement | n | C2 | hadīr | - | سَمِعْنَا هَدِيرَ الْمُحَرِّكَاتِ فِي السَّمَاءِ. | Nous avons entendu le grondement des moteurs dans le ciel.
 ar:frequence:miwal | مِعْوَلٌ | pioche | n | C2 | miʿwal | مَعَاوِلُ | حَفَرَ الْعُمَّالُ الْأَرْضَ بِالْمِعْوَلِ. | Les ouvriers ont creusé la terre avec la pioche.
 ar:frequence:mijrafa | مِجْرَفَةٌ | pelle | n | C2 | mijrafa | مَجَارِفُ | يَحْمِلُ الْفَلَّاحُ مِجْرَفَةً فِي يَدِهِ. | Le paysan porte une pelle à la main.
-ar:frequence:dawiyy | دَوِيٌّ | grondement, vacarme | n | C2 | dawiyy | - | سَمِعْنَا دَوِيَّ الرَّعْدِ فِي اللَّيْلِ. | Nous avons entendu le grondement du tonnerre dans la nuit.
+ar:frequence:dawiyy | دَوِيٌّ | grondement, vacarme | n | C2 | dawī | - | سَمِعْنَا دَوِيَّ الرَّعْدِ فِي اللَّيْلِ. | Nous avons entendu le grondement du tonnerre dans la nuit.
 ar:nature:barzakh | بَرْزَخٌ | isthme | n | C2 | barzakh | بَرَازِخُ | يَفْصِلُ الْبَرْزَخُ الضَّيِّقُ بَيْنَ بَحْرَيْنِ. | L'isthme étroit sépare deux mers.
 ar:nature:bastana | بَسْتَنَةٌ | horticulture, jardinage | n | C2 | bastana | - | تَهْتَمُّ الْبَسْتَنَةُ بِزِرَاعَةِ الْأَزْهَارِ وَالْأَشْجَارِ. | L'horticulture s'occupe de la culture des fleurs et des arbres.
 ar:nature:arar | عَرْعَرٌ | genévrier | n | C2 | ʿarʿar | - | يَنْمُو الْعَرْعَرُ فِي الْمُرْتَفَعَاتِ. | Le genévrier pousse en altitude.
 ar:nature:sahab-rukami | سَحَابٌ رُكَامِيٌّ | cumulus | n | C2 | saḥāb rukāmī | - | يَظْهَرُ السَّحَابُ الرُّكَامِيُّ فِي الْأَيَّامِ الْحَارَّةِ. | Les cumulus apparaissent par les jours chauds.
 ar:nature:rukam-sakhri | رُكَامٌ صَخْرِيٌّ | éboulis | n | C2 | rukām ṣakhrī | - | غَطَّى رُكَامٌ صَخْرِيٌّ سَفْحَ الْجَبَلِ بَعْدَ الزِّلْزَالِ. | Des éboulis ont recouvert le flanc de la montagne après le séisme.
+ar:nature:makhzan-at-tibn | مَخْزَنُ التِّبْنِ | grenier à foin, grange à paille | n | C2 | makhzan at-tibn | مَخَازِنُ التِّبْنِ | صَعِدَ الْوَلَدُ إِلَى مَخْزَنِ التِّبْنِ. | Le garçon est monté au grenier à foin.
+ar:nature:hasada | حَصَدَ | moissonner, récolter ; rafler (des prix, des voix) | v | C2 | ḥaṣada | يَحْصُدُ · حَصَادٌ | حَصَدَ الْفَلَّاحُونَ الْقَمْحَ فِي الصَّيْفِ. | Les paysans ont moissonné le blé en été.
+ar:nature:dasa-al-qamh | دَاسَ الْقَمْحَ | battre le blé | expr | C2 | dāsa al-qamḥ | - | دَاسَ الْفَلَّاحُونَ الْقَمْحَ فِي الْبَيْدَرِ. | Les paysans ont battu le blé sur l'aire.
+ar:nature:bur | بُورٌ | en jachère, en friche | adj | C2 | būr | - | تَرَكَ الْفَلَّاحُ الْأَرْضَ بُورًا سَنَةً كَامِلَةً. | Le paysan a laissé la terre en jachère toute une année.
+ar:nature:dhura-rafia | ذُرَةٌ رَفِيعَةٌ | sorgho | n | C2 | dhura rafīʿa | - | تُزْرَعُ الذُّرَةُ الرَّفِيعَةُ فِي الْمَنَاطِقِ الْجَافَّةِ. | Le sorgho est cultivé dans les régions sèches.
+ar:nature:fisfisa | فِصْفِصَةٌ | luzerne | n | C2 | fiṣfiṣa | - | يُطْعِمُ الرَّاعِي الْمَاشِيَةَ الْفِصْفِصَةَ. | Le berger donne de la luzerne au bétail.
+ar:nature:nasma | نَسْمَةٌ | zéphyr, souffle d'air léger | n | C2 | nasma | نَسَمَاتٌ | هَبَّتْ نَسْمَةٌ لَطِيفَةٌ فِي الْمَسَاءِ. | Un doux zéphyr a soufflé dans la soirée.
+ar:nature:radhadh-kathif | رَذَاذٌ كَثِيفٌ | bruine épaisse | n | C2 | radhādh kathīf | - | غَطَّى رَذَاذٌ كَثِيفٌ الشَّوَارِعَ. | Une bruine épaisse recouvrait les rues.
+ar:nature:wusul-ila-al-yabisa | وُصُولٌ إِلَى الْيَابِسَةِ | arrivée sur la terre ferme (d'un cyclone) | n | C2 | wuṣūl ilā al-yābisa | - | أُعْلِنَ وُصُولُ الْإِعْصَارِ إِلَى الْيَابِسَةِ فَجْرًا. | L'arrivée de l'ouragan sur la terre ferme a été annoncée à l'aube.
+ar:nature:muwajih-li-r-rih | مُوَاجِهٌ لِلرِّيحِ | au vent, exposé au vent | adj | C2 | muwājih li-r-rīḥ | - | بُنِيَ الْجِدَارُ فِي الْجَانِبِ الْمُوَاجِهِ لِلرِّيحِ. | Le mur a été construit du côté exposé au vent.
+ar:nature:kharifi | خَرِيفِيٌّ | automnal | adj | C2 | kharīfī | خَرِيفِيَّةٌ | الْجَوُّ الْيَوْمَ خَرِيفِيٌّ بِامْتِيَازٍ. | Le temps est aujourd'hui typiquement automnal.
+ar:nature:wahl | وَحْلٌ | bourbier, boue épaisse | n | C2 | waḥl | أَوْحَالٌ | غَاصَتِ الْعَرَبَةُ فِي الْوَحْلِ. | La charrette s'est enfoncée dans le bourbier.
+ar:nature:arsadi | أَرْصَادِيٌّ | météorologique | adj | C2 | arṣādī | أَرْصَادِيَّةٌ | أَصْدَرَ الْمَرْكَزُ الْأَرْصَادِيُّ تَحْذِيرًا مِنَ الْعَاصِفَةِ. | Le centre météorologique a émis une alerte à la tempête.
+ar:nature:ayka | أَيْكَةٌ | bosquet, bois touffu | n | C2 | ayka | أَيْكٌ | غَنَّى الْعُصْفُورُ فِي الْأَيْكَةِ. | L'oiseau a chanté dans le bosquet.
+ar:nature:jazira-marjaniyya | جَزِيرَةٌ مَرْجَانِيَّةٌ | atoll | n | C2 | jazīra marjāniyya | جُزُرٌ مَرْجَانِيَّةٌ | تَقَعُ الْجَزِيرَةُ الْمَرْجَانِيَّةُ وَسَطَ الْمُحِيطِ. | L'atoll se trouve au milieu de l'océan.
+ar:nature:inbat | إِنْبَاتٌ | germination | n | C2 | inbāt | - | يَحْتَاجُ إِنْبَاتُ الْبَذْرَةِ إِلَى الْمَاءِ وَالدِّفْءِ. | La germination de la graine demande de l'eau et de la chaleur.
+ar:nature:khadir | خَضِرٌ | verdoyant, vert et frais | adj | C2 | khaḍir | خَضِرَةٌ | مَشَيْنَا فِي وَادٍ خَضِرٍ. | Nous avons marché dans une vallée verdoyante.
+ar:nature:muhiti | مُحِيطِيٌّ | océanique | adj | C2 | muḥīṭī | مُحِيطِيَّةٌ | الْمُنَاخُ الْمُحِيطِيُّ رَطْبٌ وَمُعْتَدِلٌ. | Le climat océanique est humide et tempéré.
+ar:nature:sarw | سَرْوٌ | cyprès | n | C2 | sarw | - | يَقِفُ السَّرْوُ عَالِيًا فِي الْحَدِيقَةِ. | Le cyprès se dresse haut dans le jardin.
+ar:nature:maghnuliya | مَغْنُولِيَا | magnolia | n | C2 | maghnūliyā | - | تُزْهِرُ الْمَغْنُولِيَا فِي الرَّبِيعِ. | Le magnolia fleurit au printemps.
+ar:nature:zayzafun | زَيْزَفُونٌ | tilleul | n | C2 | zayzafūn | - | شَرِبَ الْجَدُّ كُوبًا مِنْ شَايِ الزَّيْزَفُونِ. | Le grand-père a bu une tasse d'infusion de tilleul.
+ar:nature:istizra-mai | اِسْتِزْرَاعٌ مَائِيٌّ | aquaculture | n | C2 | istizrāʿ māʾī | - | يُوَفِّرُ الِاسْتِزْرَاعُ الْمَائِيُّ كَثِيرًا مِنَ السَّمَكِ. | L'aquaculture fournit beaucoup de poisson.
+ar:nature:jummayz | جُمَّيْزٌ | sycomore (figuier) | n | C2 | jummayz | - | جَلَسَ الرَّجُلُ تَحْتَ شَجَرَةِ الْجُمَّيْزِ. | L'homme s'est assis sous un sycomore.
+ar:nature:ghita-udwi | غِطَاءٌ عُضْوِيٌّ | paillis | n | C2 | ghiṭāʾ ʿuḍwī | أَغْطِيَةٌ عُضْوِيَّةٌ | وَضَعَ الْمُزَارِعُ غِطَاءً عُضْوِيًّا حَوْلَ الشَّتْلَاتِ. | L'agriculteur a mis du paillis autour des plants.
+ar:nature:ushb-bahri | عُشْبٌ بَحْرِيٌّ | varech, algue marine | n | C2 | ʿushb baḥrī | أَعْشَابٌ بَحْرِيَّةٌ | يَطْفُو الْعُشْبُ الْبَحْرِيُّ عَلَى سَطْحِ الْمَاءِ. | Le varech flotte à la surface de l'eau.
+ar:nature:shukaran | شُوكَرَانٌ | ciguë | n | C2 | shūkarān | - | شَرِبَ سُقْرَاطُ سُمَّ الشُّوكَرَانِ. | Socrate a bu le poison de la ciguë.
+ar:nature:jut | جُوتٌ | jute | n | C2 | jūt | - | يُصْنَعُ الْحَبْلُ مِنْ أَلْيَافِ الْجُوتِ. | La corde est fabriquée à partir de fibres de jute.
+ar:nature:ghabi | غَابِيٌّ | sylvestre, de la forêt | adj | C2 | ghābī | غَابِيَّةٌ | سِرْنَا فِي طَرِيقٍ غَابِيٍّ هَادِئٍ. | Nous avons marché sur un chemin forestier tranquille.
+ar:nature:sarkhas | سَرْخَسٌ | fougère | n | C2 | sarkhas | سَرَاخِسُ | تَنْمُو السَّرَاخِسُ فِي الْأَمَاكِنِ الرَّطْبَةِ. | Les fougères poussent dans les endroits humides.
+ar:nature:ushna | أُشْنَةٌ | lichen | n | C2 | ushna | أُشَنٌ | تَنْمُو الْأُشْنَةُ عَلَى الصُّخُورِ الْقَدِيمَةِ. | Le lichen pousse sur les vieilles roches.
+ar:nature:khashab-al-ward | خَشَبُ الْوَرْدِ | palissandre | n | C2 | khashab al-ward | - | صُنِعَتِ الطَّاوِلَةُ مِنْ خَشَبِ الْوَرْدِ. | La table est faite en palissandre.
+ar:nature:nafha | نَفْحَةٌ | bouffée, souffle parfumé | n | C2 | nafḥa | نَفَحَاتٌ | هَبَّتْ نَفْحَةٌ مِنْ عِطْرِ الزُّهُورِ. | Une bouffée de parfum de fleurs a soufflé.
+ar:nature:kura-nariyya | كُرَةٌ نَارِيَّةٌ | boule de feu | n | C2 | kura nāriyya | كُرَاتٌ نَارِيَّةٌ | رَأَيْنَا كُرَةً نَارِيَّةً فِي السَّمَاءِ. | Nous avons vu une boule de feu dans le ciel.
+ar:nature:dafqa | دَفْقَةٌ | jet, giclée | n | C2 | dafqa | دَفَقَاتٌ | خَرَجَتْ دَفْقَةٌ مِنَ الْمَاءِ مِنَ الْأُنْبُوبِ. | Un jet d'eau est sorti du tuyau.
+ar:nature:sikwiya | سِيكْوِيَا | séquoia | n | C2 | sīkwiyā | - | تَعِيشُ السِّيكْوِيَا أَلْفَ عَامٍ أَوْ أَكْثَرَ. | Le séquoia vit mille ans ou plus.
+ar:nature:hadiqat-ashjar | حَدِيقَةُ أَشْجَارٍ | arboretum, jardin d'arbres | n | C2 | ḥadīqat ashjār | حَدَائِقُ أَشْجَارٍ | زُرْنَا حَدِيقَةَ أَشْجَارٍ فِيهَا أَنْوَاعٌ نَادِرَةٌ. | Nous avons visité un arboretum aux espèces rares.
+ar:nature:fusha-ghabiyya | فُسْحَةٌ غَابِيَّةٌ | clairière | n | C2 | fusḥa ghābiyya | فُسَحٌ غَابِيَّةٌ | أَشْعَلْنَا النَّارَ فِي فُسْحَةٍ غَابِيَّةٍ. | Nous avons allumé un feu dans une clairière.
+ar:nature:asifa-nariyya | عَاصِفَةٌ نَارِيَّةٌ | tempête de feu | n | C2 | ʿāṣifa nāriyya | عَوَاصِفُ نَارِيَّةٌ | سَبَّبَتِ الْعَاصِفَةُ النَّارِيَّةُ دَمَارًا كَبِيرًا. | La tempête de feu a causé de grandes destructions.
+ar:nature:tashjir | تَشْجِيرٌ | boisement, plantation d'arbres | n | C2 | tashjīr | - | نَفَّذَتِ الْوِزَارَةُ حَمْلَةَ تَشْجِيرٍ عَلَى سَفْحِ الْجَبَلِ. | Le ministère a mené une campagne de boisement sur le flanc de la montagne.
+ar:nature:mustanqa-khuthth | مُسْتَنْقَعُ خُثٍّ | tourbière | expr | C2 | mustanqaʿ khuthth | مُسْتَنْقَعَاتُ خُثٍّ | تَخْزُنُ مُسْتَنْقَعَاتُ الْخُثِّ كَمِّيَّاتٍ كَبِيرَةً مِنَ الْكَرْبُونِ. | Les tourbières stockent de grandes quantités de carbone.
+ar:nature:samad-hayawani-sail | سَمَادٌ حَيَوَانِيٌّ سَائِلٌ | lisier | expr | C2 | samād ḥayawānī sāʾil | - | يَنْشُرُ الْمُزَارِعُ السَّمَادَ الْحَيَوَانِيَّ السَّائِلَ فِي الْحَقْلِ. | L'agriculteur épand le lisier dans le champ.
+ar:nature:harq-al-qashsh | حَرْقُ الْقَشِّ | brûlage des chaumes | expr | C2 | ḥarq al-qashsh | - | يُلَوِّثُ حَرْقُ الْقَشِّ هَوَاءَ الْقُرَى. | Le brûlage des chaumes pollue l'air des villages.
+ar:nature:ziraat-al-qat-wa-al-harq | زِرَاعَةُ الْقَطْعِ وَالْحَرْقِ | culture sur brûlis | expr | C2 | zirāʿat al-qaṭʿ wa-al-ḥarq | - | تَقُومُ زِرَاعَةُ الْقَطْعِ وَالْحَرْقِ عَلَى إِحْرَاقِ الْغَابَةِ. | La culture sur brûlis consiste à brûler la forêt.
+ar:nature:ziraa-uhadiyya | زِرَاعَةٌ أُحَادِيَّةٌ | monoculture | expr | C2 | zirāʿa uḥādiyya | - | تُضْعِفُ الزِّرَاعَةُ الْأُحَادِيَّةُ التُّرْبَةَ مَعَ السَّنَوَاتِ. | La monoculture appauvrit le sol au fil des ans.
+ar:nature:khazzan-jawfi | خَزَّانٌ جَوْفِيٌّ | aquifère | expr | C2 | khazzān jawfī | خَزَّانَاتٌ جَوْفِيَّةٌ | يُغَذِّي الْخَزَّانُ الْجَوْفِيُّ آبَارَ الْقَرْيَةِ. | L'aquifère alimente les puits du village.
+ar:nature:istislah-al-aradi | اِسْتِصْلَاحُ الْأَرَاضِي | mise en valeur de terres, remise en culture de terres incultes | expr | C2 | istiṣlāḥ al-arāḍī | - | اِسْتِصْلَاحُ الْأَرَاضِي يَزِيدُ الْمِسَاحَةَ الزِّرَاعِيَّةَ. | La mise en valeur des terres augmente la surface cultivable.
+ar:nature:tajfif-al-aradi | تَجْفِيفُ الْأَرَاضِي | drainage, assèchement de terrains | expr | C2 | tajfīf al-arāḍī | - | تَمَّ تَجْفِيفُ الْأَرَاضِي الرَّطْبَةِ لِزِرَاعَتِهَا. | Les terrains humides ont été asséchés pour être cultivés.
 `,
 );

@@ -1,0 +1,214 @@
+9371 | arts | سُونِيتَةٌ | sonnet | n | C1 | sūnīta | سُونِيتَاتٌ | كَتَبَ الشَّاعِرُ سُونِيتَةً عَنِ الْبَحْرِ. | Le poète a écrit un sonnet sur la mer.
+9372 | arts | حَبْكَةٌ ثَانَوِيَّةٌ | intrigue secondaire | n | C1 | ḥabka thānawiyya | حَبَكَاتٌ ثَانَوِيَّةٌ | فِي الرِّوَايَةِ حَبْكَةٌ ثَانَوِيَّةٌ جَمِيلَةٌ. | Il y a dans le roman une belle intrigue secondaire.
+9381 | arts | كَهْرَمَانٌ | ambre (jaune) | n | C1 | kahramān | - | لَبِسَتِ الْمَرْأَةُ عِقْدًا مِنَ الْكَهْرَمَانِ. | La femme portait un collier d'ambre.
+9388 | arts | ثُلَاثِيَّةٌ | trilogie | n | C1 | thulāthiyya | ثُلَاثِيَّاتٌ | صَدَرَتِ الثُّلَاثِيَّةُ الْجَدِيدَةُ لِلْكَاتِبِ. | La nouvelle trilogie de l'écrivain est parue.
+9389 | arts | مُخْتَارَاتٌ | compilation, morceaux choisis | n | C1 | mukhtārāt | - | صَدَرَتْ مُخْتَارَاتٌ مِنْ أَجْمَلِ أَغَانِيهِ. | Une compilation de ses plus belles chansons est sortie.
+9401 | arts | زُمُرُّدٌ | émeraude | n | C1 | zumurrud | - | خَاتَمُهَا مِنْ زُمُرُّدٍ أَخْضَرَ. | Sa bague est en émeraude verte.
+9405 | arts | رُبَاعِيَّةٌ | quatuor | n | C1 | rubāʿiyya | رُبَاعِيَّاتٌ | عَزَفَتِ الرُّبَاعِيَّةُ مَقْطُوعَةً هَادِئَةً. | Le quatuor a joué un morceau calme.
+9419 | arts | يَاقُوتٌ أَزْرَقُ | saphir | n | C1 | yāqūt azraq | - | اِشْتَرَى الرَّجُلُ خَاتَمًا مِنَ الْيَاقُوتِ الْأَزْرَقِ. | L'homme a acheté une bague en saphir.
+9430 | arts | أُسْلُوبِيٌّ | stylistique | adj | C1 | uslūbī | أُسْلُوبِيَّةٌ · أُسْلُوبِيُّونَ | دَرَسَ الطَّالِبُ الْفُرُوقَ الْأُسْلُوبِيَّةَ بَيْنَ الْكَاتِبَيْنِ. | L'étudiant a étudié les différences stylistiques entre les deux auteurs.
+9431 | arts | مُتَذَوِّقٌ | connaisseur, amateur éclairé | n | C1 | mutadhawwiq | مُتَذَوِّقُونَ | هُوَ مُتَذَوِّقٌ لِلْفَنِّ الْإِسْلَامِيِّ. | C'est un connaisseur de l'art islamique.
+9433 | arts | دَفْتَرُ رَسْمٍ | carnet de croquis | n | C1 | daftar rasm | دَفَاتِرُ رَسْمٍ | رَسَمَتِ الْفَتَاةُ وَجْهَ أُمِّهَا فِي دَفْتَرِ الرَّسْمِ. | La fille a dessiné le visage de sa mère dans le carnet de croquis.
+9443 | arts | رَسْمُ الشَّخْصِيَّاتِ | caractérisation des personnages | n | C1 | rasm ash-shakhṣiyyāt | - | أَجَادَ الْكَاتِبُ رَسْمَ الشَّخْصِيَّاتِ فِي رِوَايَتِهِ. | L'auteur a excellé dans la caractérisation des personnages de son roman.
+9461 | arts | كُولَاجٌ | collage | n | C1 | kūlāj | - | صَنَعَتِ الطَّالِبَةُ كُولَاجًا مِنْ صُوَرٍ قَدِيمَةٍ. | L'élève a fait un collage avec de vieilles photos.
+9475 | arts | بَانْجُو | banjo | n | C1 | bānjū | - | يَعْزِفُ الْمُغَنِّي عَلَى الْبَانْجُو. | Le chanteur joue du banjo.
+9483 | arts | طُرْفَةٌ | anecdote amusante | n | C1 | ṭurfa | طُرَفٌ | حَكَى الْجَدُّ طُرْفَةً عَنْ شَبَابِهِ. | Le grand-père a raconté une anecdote sur sa jeunesse.
+9484 | arts | عَازِفُ الْبَاصِ | bassiste | n | C1 | ʿāzif al-bāṣ | - | عَازِفُ الْبَاصِ فِي الْفِرْقَةِ مَاهِرٌ جِدًّا. | Le bassiste du groupe est très habile.
+9488 | arts | كَارِيكَاتِيرٌ | caricature | n | C1 | kārīkātīr | كَارِيكَاتِيرَاتٌ | نَشَرَتِ الْجَرِيدَةُ كَارِيكَاتِيرًا عَنِ الْوَزِيرِ. | Le journal a publié une caricature du ministre.
+9500 | arts | اِسْمٌ مُسْتَعَارٌ | pseudonyme | n | C1 | ism mustaʿār | أَسْمَاءٌ مُسْتَعَارَةٌ | كَتَبَ الشَّاعِرُ بِاسْمٍ مُسْتَعَارٍ. | Le poète a écrit sous un pseudonyme.
+9492 | arts | تَأْلِيفُ الْأَغَانِي | composition de chansons | n | C1 | taʾlīf al-aghānī | - | تَعَلَّمَ الشَّابُّ تَأْلِيفَ الْأَغَانِي بِنَفْسِهِ. | Le jeune homme a appris seul à composer des chansons.
+9510 | arts | مِيلُودْرَامَا | mélodrame | n | C1 | mīlūdrāmā | - | شَاهَدْنَا مِيلُودْرَامَا حَزِينَةً. | Nous avons regardé un mélodrame triste.
+9511 | arts | أُحَادِيُّ اللَّوْنِ | monochrome | adj | C1 | uḥādī al-lawn | - | رَسَمَ الْفَنَّانُ لَوْحَةً أُحَادِيَّةَ اللَّوْنِ. | L'artiste a peint un tableau monochrome.
+9518 | arts | نَجْمُ الْحَفْلِ | tête d'affiche, vedette du concert | n | C1 | najm al-ḥafl | - | كَانَ الْمُغَنِّي الشَّهِيرُ نَجْمَ الْحَفْلِ. | Le célèbre chanteur était la tête d'affiche du concert.
+9527 | arts | تِمْثَالٌ صَغِيرٌ | figurine | n | C1 | timthāl ṣaghīr | تَمَاثِيلُ صَغِيرَةٌ | وَضَعَتِ الْمَرْأَةُ تِمْثَالًا صَغِيرًا عَلَى الرَّفِّ. | La femme a posé une figurine sur l'étagère.
+9537 | arts | مُرَكِّبٌ صَوْتِيٌّ | synthétiseur | n | C1 | murakkib ṣawtī | - | يَعْزِفُ أَخِي عَلَى مُرَكِّبٍ صَوْتِيٍّ. | Mon frère joue sur un synthétiseur.
+9538 | arts | كِتَابَةُ السِّينَارْيُو | écriture de scénario | n | C1 | kitāba as-sīnāryū | - | يَدْرُسُ أَخِي كِتَابَةَ السِّينَارْيُو فِي الْمَعْهَدِ. | Mon frère étudie l'écriture de scénario à l'institut.
+9545 | arts | مَنْدُولِينٌ | mandoline | n | C1 | mandūlīn | - | تَعْزِفُ الْفَتَاةُ عَلَى الْمَنْدُولِينِ كُلَّ مَسَاءٍ. | La fille joue de la mandoline chaque soir.
+9555 | arts | مَشْهَدٌ هَزْلِيٌّ | sketch, saynète comique | n | C1 | mashhad hazlī | مَشَاهِدُ هَزْلِيَّةٌ | قَدَّمَ التَّلَامِيذُ مَشْهَدًا هَزْلِيًّا فِي حَفْلِ الْمَدْرَسَةِ. | Les élèves ont présenté un sketch comique à la fête de l'école.
+9564 | arts | هَايْكُو | haïku | n | C1 | hāykū | - | الْهَايْكُو قَصِيدَةٌ يَابَانِيَّةٌ قَصِيرَةٌ. | Le haïku est un court poème japonais.
+9570 | arts | عَازِفٌ مُنْفَرِدٌ | soliste | n | C1 | ʿāzif munfarid | عَازِفُونَ مُنْفَرِدُونَ | وَقَفَ الْعَازِفُ الْمُنْفَرِدُ أَمَامَ الْجُمْهُورِ. | Le soliste s'est tenu devant le public.
+9576 | arts | بَارِيتُونٌ | baryton | n | C1 | bārītūn | - | يُغَنِّي الرَّجُلُ بِصَوْتِ بَارِيتُونٍ عَمِيقٍ. | L'homme chante d'une voix de baryton profonde.
+9583 | arts | رِيشَةُ الْعَزْفِ | médiator | n | C1 | rīsha al-ʿazf | - | عَزَفَ بِرِيشَةِ الْعَزْفِ عَلَى أَوْتَارِ الْعُودِ. | Il a joué avec un médiator sur les cordes de l'oud.
+9586 | arts | شَوْكَةٌ رَنَّانَةٌ | diapason | n | C1 | shawka rannāna | - | ضَبَطَ الْمُدَرِّسُ الْآلَةَ بِشَوْكَةٍ رَنَّانَةٍ. | Le professeur a accordé l'instrument avec un diapason.
+9596 | arts | بَاصُونٌ | basson | n | C1 | bāṣūn | - | تَعْزِفُ أُخْتِي عَلَى الْبَاصُونِ فِي الْمَعْهَدِ. | Ma sœur joue du basson à l'institut.
+9615 | arts | اِفْتِتَاحُ الْمَعْرِضِ | vernissage, ouverture d'une exposition | n | C1 | iftitāḥ al-maʿriḍ | - | حَضَرَ كَثِيرٌ مِنَ الْفَنَّانِينَ اِفْتِتَاحَ الْمَعْرِضِ. | Beaucoup d'artistes ont assisté au vernissage.
+9278 | arts | طِبَاعَةٌ حَجَرِيَّةٌ | lithographie | n | C2 | ṭibāʿa ḥajariyya | - | طَبَعَ الْفَنَّانُ لَوْحَتَهُ بِالطِّبَاعَةِ الْحَجَرِيَّةِ. | L'artiste a imprimé son tableau par lithographie.
+9336 | arts | تَمْثِيلٌ رَمْزِيٌّ | allégorie | n | C2 | tamthīl ramzī | - | الْقِصَّةُ كُلُّهَا تَمْثِيلٌ رَمْزِيٌّ لِلْحَيَاةِ. | Toute l'histoire est une allégorie de la vie.
+9369 | arts | حَدِيثُ النَّفْسِ | monologue, soliloque | n | C2 | ḥadīth an-nafs | - | قَالَ الْبَطَلُ فِي حَدِيثِ النَّفْسِ كَلِمَاتٍ حَزِينَةً. | Le héros a dit des mots tristes dans un monologue.
+9397 | arts | مَزْجُ الْأَنْوَاعِ | mélange des genres | n | C2 | mazj al-anwāʿ | - | تَقُومُ الْمُوسِيقَى الْحَدِيثَةُ عَلَى مَزْجِ الْأَنْوَاعِ. | La musique moderne repose sur le mélange des genres.
+9412 | arts | ظُهُورٌ خَاطِفٌ | courte apparition | n | C2 | ẓuhūr khāṭif | - | كَانَ لِلْمُمَثِّلِ الْكَبِيرِ ظُهُورٌ خَاطِفٌ فِي الْفِيلْمِ. | Le grand acteur a fait une courte apparition dans le film.
+9416 | arts | تَدْوِينٌ مُوسِيقِيٌّ | notation musicale | n | C2 | tadwīn mūsīqī | - | تَعَلَّمَ الطِّفْلُ التَّدْوِينَ الْمُوسِيقِيَّ فِي الْمَعْهَدِ. | L'enfant a appris la notation musicale à l'institut.
+9444 | arts | بَهْرَجٌ | clinquant, faste factice | n | C2 | bahraj | - | لَا يُعْجِبُنِي الْبَهْرَجُ فِي الْحَفَلَاتِ. | Je n'aime pas le clinquant dans les fêtes.
+9445 | arts | فَنُّ رَسْمِ الْوُجُوهِ | art du portrait | n | C2 | fann rasm al-wujūh | - | بَرَعَ الرَّسَّامُ فِي فَنِّ رَسْمِ الْوُجُوهِ. | Le peintre excellait dans l'art du portrait.
+9446 | arts | حَدَاثَةٌ | modernisme, modernité | n | C2 | ḥadātha | - | ظَهَرَتِ الْحَدَاثَةُ فِي الشِّعْرِ الْعَرَبِيِّ بَعْدَ الْحَرْبِ. | Le modernisme est apparu dans la poésie arabe après la guerre.
+9447 | arts | مَعْرِضٌ اِسْتِعَادِيٌّ | rétrospective | n | C2 | maʿriḍ istiʿādī | مَعَارِضُ اِسْتِعَادِيَّةٌ | أُقِيمَ مَعْرِضٌ اِسْتِعَادِيٌّ لِأَعْمَالِ الرَّسَّامِ. | Une rétrospective des œuvres du peintre a eu lieu.
+9451 | arts | فَاصِلٌ مُوسِيقِيٌّ | intermède musical | n | C2 | fāṣil mūsīqī | فَوَاصِلُ مُوسِيقِيَّةٌ | تَخَلَّلَ الْعَرْضَ فَاصِلٌ مُوسِيقِيٌّ قَصِيرٌ. | Un court intermède musical a ponctué le spectacle.
+9452 | arts | رَخِيمٌ | mélodieux, doux (voix) | adj | C2 | rakhīm | رَخِيمَةٌ | لَهَا صَوْتٌ رَخِيمٌ. | Elle a une voix douce et mélodieuse.
+9453 | arts | سُورِيَالِيٌّ | surréaliste | n | C2 | sūriyālī | سُورِيَالِيُّونَ | هٰذَا الرَّسَّامُ سُورِيَالِيٌّ مَعْرُوفٌ. | Ce peintre est un surréaliste connu.
+9455 | arts | أَعَادَ طَبْعَ | rééditer, réimprimer | expr | C2 | aʿāda ṭabʿa | - | أَعَادَتِ الدَّارُ طَبْعَ الْكِتَابِ. | La maison d'édition a réédité le livre.
+9456 | arts | عَازِفٌ بَارِعٌ | virtuose | n | C2 | ʿāzif bāriʿ | عَازِفُونَ بَارِعُونَ | هُوَ عَازِفٌ بَارِعٌ يُدْهِشُ الْجُمْهُورَ. | C'est un virtuose qui étonne le public.
+9458 | arts | اِرْتِجَالِيٌّ | d'improvisation, improvisé | adj | C2 | irtijālī | اِرْتِجَالِيَّةٌ · اِرْتِجَالِيُّونَ | أَلْقَى الشَّاعِرُ قَصِيدَةً اِرْتِجَالِيَّةً. | Le poète a récité un poème improvisé.
+9460 | arts | مُتَعَهِّدُ حَفَلَاتٍ | imprésario | n | C2 | mutaʿahhid ḥafalāt | - | وَقَّعَ الْمُغَنِّي عَقْدًا مَعَ مُتَعَهِّدِ حَفَلَاتٍ. | Le chanteur a signé un contrat avec un imprésario.
+9463 | arts | آبَنُوسٌ | ébène | n | C2 | ābanūs | - | صَنَعَ النَّجَّارُ صُنْدُوقًا مِنَ الْآبَنُوسِ. | Le menuisier a fabriqué un coffre en ébène.
+9465 | arts | مُونْتَاجٌ | montage (cinéma) | n | C2 | mūntāj | - | يَعْمَلُ أَخِي فِي مُونْتَاجِ الْأَفْلَامِ. | Mon frère travaille dans le montage des films.
+9470 | arts | قَصِيدَةٌ غِنَائِيَّةٌ | ode, poème lyrique | n | C2 | qaṣīda ghināʾiyya | قَصَائِدُ غِنَائِيَّةٌ | كَتَبَ الشَّاعِرُ قَصِيدَةً غِنَائِيَّةً لِلرَّبِيعِ. | Le poète a écrit une ode au printemps.
+9471 | arts | مُقَدِّمَةٌ مُوسِيقِيَّةٌ | prélude, introduction musicale | n | C2 | muqaddima mūsīqiyya | مُقَدِّمَاتٌ مُوسِيقِيَّةٌ | تَبْدَأُ الْأُغْنِيَةُ بِمُقَدِّمَةٍ مُوسِيقِيَّةٍ هَادِئَةٍ. | La chanson commence par un prélude musical calme.
+9473 | arts | مَزِيجٌ مِنَ الْأَلْحَانِ | pot-pourri, mélange de mélodies | n | C2 | mazīj min al-alḥān | - | عَزَفَتِ الْفِرْقَةُ مَزِيجًا مِنَ الْأَلْحَانِ الْقَدِيمَةِ. | Le groupe a joué un pot-pourri de vieilles mélodies.
+9478 | arts | لَحْنِيٌّ | mélodique | adj | C2 | laḥnī | لَحْنِيَّةٌ · لَحْنِيُّونَ | فِي هٰذِهِ الْمَقْطُوعَةِ جَمَالٌ لَحْنِيٌّ. | Ce morceau a une beauté mélodique.
+9495 | arts | مَرْثِيَّةٌ | élégie, chant funèbre | n | C2 | marthiyya | مَرَاثٍ | كَتَبَ الشَّاعِرُ مَرْثِيَّةً فِي صَدِيقِهِ. | Le poète a écrit une élégie pour son ami.
+9509 | arts | مَهْزَلَةٌ | mascarade, farce | n | C2 | mahzala | مَهَازِلُ | وَصَفُوا الْحَفْلَ بِأَنَّهُ مَهْزَلَةٌ. | Ils ont qualifié la fête de mascarade.
+9517 | arts | بَعْدَ الْوَفَاةِ | à titre posthume, après la mort | expr | C2 | baʿd al-wafā | - | نُشِرَتْ بَعْدَ الْوَفَاةِ أَشْعَارٌ كَثِيرَةٌ لِلشَّاعِرِ. | De nombreux poèmes du poète ont été publiés après sa mort.
+9523 | arts | عَازِفُ الْأُرْغُنِ | organiste | n | C2 | ʿāzif al-urghun | - | عَازِفُ الْأُرْغُنِ يَجْلِسُ أَمَامَ الْآلَةِ الْكَبِيرَةِ. | L'organiste est assis devant le grand instrument.
+9529 | arts | خُمَاسِيَّةٌ | quintette | n | C2 | khumāsiyya | خُمَاسِيَّاتٌ | عَزَفَتِ الْخُمَاسِيَّةُ مَقْطُوعَةً جَمِيلَةً. | Le quintette a joué un beau morceau.
+9535 | arts | عَرْضٌ نَهَارِيٌّ | séance de l'après-midi, matinée | n | C2 | ʿarḍ nahārī | عُرُوضٌ نَهَارِيَّةٌ | حَضَرْنَا الْعَرْضَ النَّهَارِيَّ لِلْمَسْرَحِيَّةِ. | Nous avons assisté à la séance de l'après-midi de la pièce.
+9536 | arts | مَعْنًى ضِمْنِيٌّ | sous-entendu, sens implicite | n | C2 | maʿnā ḍimnī | مَعَانٍ ضِمْنِيَّةٌ | لِلنَّصِّ مَعْنًى ضِمْنِيٌّ لَا يَرَاهُ الْجَمِيعُ. | Le texte a un sens implicite que tous ne voient pas.
+9551 | arts | مِسَلَّةٌ | obélisque | n | C2 | misalla | مِسَلَّاتٌ | تَقِفُ الْمِسَلَّةُ الْفِرْعَوْنِيَّةُ فِي سَاحَةِ الْمَدِينَةِ. | L'obélisque pharaonique se dresse sur la place de la ville.
+9554 | arts | مُؤَلَّفٌ مُوسِيقِيٌّ | œuvre musicale, opus | n | C2 | muʾallaf mūsīqī | مُؤَلَّفَاتٌ مُوسِيقِيَّةٌ | كَتَبَ الْمُلَحِّنُ مُؤَلَّفًا مُوسِيقِيًّا جَدِيدًا. | Le compositeur a écrit une nouvelle œuvre musicale.
+9562 | arts | هَزْلٌ | burlesque, farce | n | C2 | hazl | - | يُحِبُّ الْجُمْهُورُ الْهَزْلَ فِي الْمَسْرَحِ. | Le public aime le burlesque au théâtre.
+7991 | nature | حَظِيرَةٌ | enclos, étable, parc à bétail | n | A2 | ḥaẓīra | حَظَائِرُ | وَضَعَ الْفَلَّاحُ التِّبْنَ فِي الْحَظِيرَةِ. | Le paysan a mis la paille dans l'étable.
+8022 | animaux | خِنْزِيرٌ | cochon, porc | n | A2 | khinzīr | خَنَازِيرُ | ذَكَرَ الْقُرْآنُ لَحْمَ الْخِنْزِيرِ فِي الْمُحَرَّمَاتِ. | Le Coran mentionne la viande de porc parmi les interdits.
+8073 | nature | قَطَفَ الثِّمَارَ | cueillir des fruits | expr | A2 | qaṭafa ath-thimār | - | قَطَفْنَا الثِّمَارَ مِنَ الْبُسْتَانِ. | Nous avons cueilli les fruits du verger.
+8101 | maison | مِرَشَّةٌ | arrosoir | n | A2 | mirashsha | مِرَشَّاتٌ | سَقَتِ الْجَدَّةُ الْأَزْهَارَ بِالْمِرَشَّةِ. | La grand-mère a arrosé les fleurs avec l'arrosoir.
+7993 | nature | كَرْمٌ | vignoble, vigne | n | B1 | karm | كُرُومٌ | يَمْلِكُ جَدِّي كَرْمًا كَبِيرًا. | Mon grand-père possède un grand vignoble.
+8033 | nature | اِقْتَلَعَ الْأَعْشَابَ | désherber, arracher les mauvaises herbes | expr | B1 | iqtalaʿa al-aʿshāb | - | اِقْتَلَعَ الْفَلَّاحُ الْأَعْشَابَ الضَّارَّةَ مِنَ الْحَقْلِ. | Le paysan a arraché les mauvaises herbes du champ.
+8074 | nature | حَلَبَ الْبَقَرَةَ | traire une vache | expr | B1 | ḥalaba al-baqara | - | حَلَبَ الرَّاعِي الْبَقَرَةَ فِي الصَّبَاحِ. | Le berger a trait la vache le matin.
+8086 | nature | سَاحَةُ الْمَزْرَعَةِ | cour de ferme | n | B1 | sāḥa al-mazraʿa | - | تَتَجَوَّلُ الدَّجَاجَاتُ فِي سَاحَةِ الْمَزْرَعَةِ. | Les poules se promènent dans la cour de la ferme.
+8087 | nature | حَظِيرَةُ الْخَنَازِيرِ | porcherie | n | B1 | ḥaẓīra al-khanāzīr | - | نَظَّفَ الْمُزَارِعُ حَظِيرَةَ الْخَنَازِيرِ. | Le fermier a nettoyé la porcherie.
+8088 | nature | مَقْطُورَةٌ | remorque | n | B1 | maqṭūra | مَقْطُورَاتٌ | جَرَّتِ الْجَرَّارَةُ مَقْطُورَةً مَلِيئَةً بِالْقَمْحِ. | Le tracteur a tiré une remorque pleine de blé.
+8106 | nature | حَيَاةٌ رِيفِيَّةٌ | vie à la campagne | n | B1 | ḥayā rīfiyya | - | تُعْجِبُنِي الْحَيَاةُ الرِّيفِيَّةُ الْهَادِئَةُ. | J'aime la vie tranquille à la campagne.
+8113 | nature | قَطْفُ الثِّمَارِ | cueillette des fruits | n | B1 | qaṭf ath-thimār | - | يَبْدَأُ قَطْفُ الثِّمَارِ فِي الْخَرِيفِ. | La cueillette des fruits commence en automne.
+8139 | nature | أَرْضٌ زِرَاعِيَّةٌ | terre agricole | n | B1 | arḍ zirāʿiyya | أَرَاضٍ زِرَاعِيَّةٌ | تَمْتَدُّ الْأَرْضُ الزِّرَاعِيَّةُ حَوْلَ الْقَرْيَةِ. | La terre agricole s'étend autour du village.
+8166 | expressions | فِي مَكَانٍ نَاءٍ | au milieu de nulle part, dans un endroit isolé | expr | B1 | fī makān nāʾ | - | بَنَيْنَا بَيْتَنَا فِي مَكَانٍ نَاءٍ. | Nous avons construit notre maison au milieu de nulle part.
+8001 | nature | حَظِيرَةُ الدَّجَاجِ | poulailler | n | B2 | ḥaẓīra ad-dajāj | - | جَمَعَتِ الْفَتَاةُ الْبَيْضَ مِنْ حَظِيرَةِ الدَّجَاجِ. | La fille a ramassé les œufs du poulailler.
+8070 | nature | جَنْيُ التَّمْرِ | récolte des dattes | n | B2 | jany at-tamr | - | يَبْدَأُ جَنْيُ التَّمْرِ فِي الْخَرِيفِ. | La récolte des dattes commence en automne.
+8082 | nature | كَوْمَةُ تِبْنٍ | meule de foin, tas de paille | n | B2 | kawma tibn | - | نَامَ الطِّفْلُ عَلَى كَوْمَةِ تِبْنٍ. | L'enfant s'est endormi sur une meule de paille.
+8089 | nature | جَاوَدَارٌ | seigle | n | B2 | jāwadār | - | يُصْنَعُ هٰذَا الْخُبْزُ مِنْ دَقِيقِ الْجَاوَدَارِ. | Ce pain est fait de farine de seigle.
+8096 | metiers | رَاعِيَةٌ | bergère | n | B2 | rāʿiya | رَاعِيَاتٌ | تَقُودُ الرَّاعِيَةُ الْغَنَمَ إِلَى الْمَرْعَى. | La bergère mène les moutons au pâturage.
+8102 | nature | مَرْعًى مُشْتَرَكٌ | pré communal, pâturage commun | n | B2 | marʿā mushtarak | مَرَاعٍ مُشْتَرَكَةٌ | تَرْعَى أَغْنَامُ الْقَرْيَةِ فِي الْمَرْعَى الْمُشْتَرَكِ. | Les moutons du village paissent dans le pâturage commun.
+8104 | ville | بَلْدَةٌ | bourg, petite ville | n | B2 | balda | بَلْدَاتٌ | تَقَعُ الْبَلْدَةُ بَيْنَ الْجِبَالِ وَالنَّهْرِ. | Le bourg se trouve entre les montagnes et la rivière.
+8109 | maison | سَقْفٌ مِنَ الْقَشِّ | toit de chaume | n | B2 | saqf min al-qashsh | - | كَانَ لِلْكُوخِ سَقْفٌ مِنَ الْقَشِّ. | La chaumière avait un toit de chaume.
+8136 | metiers | صَيَّادٌ بِالسِّنَّارَةِ | pêcheur à la ligne | n | B2 | ṣayyād bi-s-sinnāra | - | جَلَسَ صَيَّادٌ بِالسِّنَّارَةِ عِنْدَ النَّهْرِ. | Un pêcheur à la ligne s'est assis au bord de la rivière.
+8143 | nature | مَزْرَعَةُ الْمَوَاشِي | ranch, ferme d'élevage | n | B2 | mazraʿa al-mawāshī | - | يَمْلِكُ عَمِّي مَزْرَعَةَ الْمَوَاشِي الْكَبِيرَةَ. | Mon oncle possède le grand ranch.
+8159 | ville | حَافَّةُ الطَّرِيقِ | bas-côté, bord de la route | n | B2 | ḥāffa aṭ-ṭarīq | - | أَوْقَفَ السَّائِقُ السَّيَّارَةَ عَلَى حَافَّةِ الطَّرِيقِ. | Le conducteur a arrêté la voiture sur le bas-côté.
+8006 | animaux | كَلْبُ الرَّاعِي | chien de berger | n | C1 | kalb ar-rāʿī | كِلَابُ الرَّاعِي | يَحْمِي كَلْبُ الرَّاعِي الْأَغْنَامَ مِنَ الذِّئَابِ. | Le chien de berger protège les moutons des loups.
+8009 | nature | مَزْرَعَةٌ صَغِيرَةٌ | petite exploitation | n | C1 | mazraʿa ṣaghīra | مَزَارِعُ صَغِيرَةٌ | تَعِيشُ الْعَائِلَةُ مِنْ مَزْرَعَةٍ صَغِيرَةٍ. | La famille vit d'une petite exploitation.
+8110 | nature | مُزَارِعٌ صَغِيرٌ | petit exploitant | n | C1 | muzāriʿ ṣaghīr | مُزَارِعُونَ صِغَارٌ | يَبِيعُ الْمُزَارِعُ الصَّغِيرُ مَحْصُولَهُ فِي السُّوقِ. | Le petit exploitant vend sa récolte au marché.
+8012 | nature | زِبْلٌ | fumier | n | C1 | zibl | أَزْبَالٌ | وَضَعَ الْفَلَّاحُ الزِّبْلَ فِي الْحَقْلِ قَبْلَ الزِّرَاعَةِ. | Le paysan a mis du fumier dans le champ avant les semis.
+8013 | nature | حُزْمَةُ تِبْنٍ | botte de foin, botte de paille | n | C1 | ḥuzma tibn | - | حَمَلَ الْفَلَّاحُ حُزْمَةَ تِبْنٍ عَلَى ظَهْرِهِ. | Le paysan a porté une botte de paille sur son dos.
+8023 | nature | مَشَى بِتَثَاقُلٍ | marcher péniblement | expr | C1 | mashā bi-tathāqul | - | مَشَى الْمُسَافِرُ بِتَثَاقُلٍ فِي الطِّينِ. | Le voyageur a marché péniblement dans la boue.
+8026 | nature | بَذَرَ | semer | v | C1 | badhara | يَبْذُرُ · بَذْرٌ | بَذَرَ الْفَلَّاحُ الْقَمْحَ فِي الْخَرِيفِ. | Le paysan a semé le blé en automne.
+8043 | nature | طَعَّمَ | greffer | v | C1 | ṭaʿʿama | يُطَعِّمُ · تَطْعِيمٌ | طَعَّمَ الْبُسْتَانِيُّ الشَّجَرَةَ بِغُصْنٍ جَدِيدٍ. | Le jardinier a greffé l'arbre avec une nouvelle branche.
+8047 | metiers | مُرَبِّي الْمَاشِيَةِ | éleveur | n | C1 | murabbī al-māshiya | - | بَاعَ مُرَبِّي الْمَاشِيَةِ بَقَرَتَيْنِ. | L'éleveur a vendu deux vaches.
+8057 | nature | شَعِيرٌ | orge | n | C1 | shaʿīr | - | يَزْرَعُ الْفَلَّاحُ الشَّعِيرَ وَالْقَمْحَ. | Le paysan cultive l'orge et le blé.
+8071 | nature | مُقَاوِمٌ لِلْجَفَافِ | résistant à la sécheresse | adj | C1 | muqāwim li-l-jafāf | - | زَرَعْنَا نَبَاتًا مُقَاوِمًا لِلْجَفَافِ. | Nous avons planté une plante résistante à la sécheresse.
+8083 | nature | طَاحُونَةٌ مَائِيَّةٌ | moulin à eau | n | C1 | ṭāḥūna māʾiyya | طَوَاحِينُ مَائِيَّةٌ | بَنَى الْقَرَوِيُّونَ طَاحُونَةً مَائِيَّةً عَلَى النَّهْرِ. | Les villageois ont construit un moulin à eau sur la rivière.
+8116 | nature | مَخْزَنُ الْحُبُوبِ | grenier à grain | n | C1 | makhzan al-ḥubūb | مَخَازِنُ الْحُبُوبِ | يُخَزِّنُ الْفَلَّاحُ الْقَمْحَ فِي مَخْزَنِ الْحُبُوبِ. | Le paysan stocke le blé dans le grenier à grain.
+8118 | nature | نُزُوحٌ رِيفِيٌّ | exode rural | n | C1 | nuzūḥ rīfī | - | زَادَ النُّزُوحُ الرِّيفِيُّ نَحْوَ الْمُدُنِ. | L'exode rural vers les villes a augmenté.
+8121 | nature | سِيَاحَةٌ رِيفِيَّةٌ | agrotourisme, tourisme rural | n | C1 | siyāḥa rīfiyya | - | تَنْمُو السِّيَاحَةُ الرِّيفِيَّةُ فِي بِلَادِنَا. | Le tourisme rural se développe dans notre pays.
+8126 | nature | تَرْبِيَةٌ مُكَثَّفَةٌ | élevage intensif, élevage industriel | n | C1 | tarbiya mukaththafa | - | تُسَبِّبُ التَّرْبِيَةُ الْمُكَثَّفَةُ مَشَاكِلَ بِيئِيَّةً كَثِيرَةً. | L'élevage intensif provoque beaucoup de problèmes environnementaux.
+8127 | nature | زِرَاعَةٌ مُكَثَّفَةٌ | agriculture intensive | n | C1 | zirāʿa mukaththafa | - | أَضَرَّتِ الزِّرَاعَةُ الْمُكَثَّفَةُ بِالتُّرْبَةِ. | L'agriculture intensive a abîmé le sol.
+8129 | nature | دَوْرَةٌ زِرَاعِيَّةٌ | rotation des cultures | n | C1 | dawra zirāʿiyya | دَوْرَاتٌ زِرَاعِيَّةٌ | تَحْفَظُ الدَّوْرَةُ الزِّرَاعِيَّةُ خُصُوبَةَ التُّرْبَةِ. | La rotation des cultures préserve la fertilité du sol.
+8134 | metiers | حَارِسُ الصَّيْدِ | garde-chasse | n | C1 | ḥāris aṣ-ṣayd | حُرَّاسُ الصَّيْدِ | مَنَعَ حَارِسُ الصَّيْدِ الصَّيَّادِينَ مِنَ الدُّخُولِ. | Le garde-chasse a empêché les chasseurs d'entrer.
+8141 | nature | قِنَّبٌ | chanvre | n | C1 | qinnab | - | تُصْنَعُ الْحِبَالُ مِنَ الْقِنَّبِ. | On fabrique les cordes avec du chanvre.
+8142 | nature | رِعَوِيٌّ | pastoral, champêtre | adj | C1 | riʿawī | رِعَوِيَّةٌ · رِعَوِيُّونَ | يَعِيشُ سُكَّانُ الْجَبَلِ حَيَاةً رِعَوِيَّةً بَسِيطَةً. | Les habitants de la montagne mènent une vie pastorale simple.
+8146 | animaux | عِجْلَةٌ | génisse | n | C1 | ʿijla | - | تَرْعَى الْعِجْلَةُ مَعَ الْأَبْقَارِ فِي الْمَرْعَى. | La génisse paît avec les vaches au pâturage.
+8017 | nature | مَخْزَنُ التِّبْنِ | grenier à foin, grange à paille | n | C2 | makhzan at-tibn | مَخَازِنُ التِّبْنِ | صَعِدَ الْوَلَدُ إِلَى مَخْزَنِ التِّبْنِ. | Le garçon est monté au grenier à foin.
+8027 | nature | حَصَدَ | moissonner, récolter | v | C2 | ḥaṣada | يَحْصُدُ · حَصَادٌ | حَصَدَ الْفَلَّاحُونَ الْقَمْحَ فِي الصَّيْفِ. | Les paysans ont moissonné le blé en été.
+8046 | nature | دَاسَ الْقَمْحَ | battre le blé | expr | C2 | dāsa al-qamḥ | - | دَاسَ الْفَلَّاحُونَ الْقَمْحَ فِي الْبَيْدَرِ. | Les paysans ont battu le blé sur l'aire.
+8130 | nature | بُورٌ | en jachère, en friche | adj | C2 | būr | - | تَرَكَ الْفَلَّاحُ الْأَرْضَ بُورًا سَنَةً كَامِلَةً. | Le paysan a laissé la terre en jachère toute une année.
+8154 | economie | مَنْشَرَةٌ | scierie | n | C2 | manshara | مَنَاشِرُ | يَعْمَلُ أَبِي فِي مَنْشَرَةِ الْخَشَبِ. | Mon père travaille dans une scierie.
+8155 | nature | ذُرَةٌ رَفِيعَةٌ | sorgho | n | C2 | dhura rafīʿa | - | تُزْرَعُ الذُّرَةُ الرَّفِيعَةُ فِي الْمَنَاطِقِ الْجَافَّةِ. | Le sorgho est cultivé dans les régions sèches.
+8156 | nature | فِصْفِصَةٌ | luzerne | n | C2 | fiṣfiṣa | - | يُطْعِمُ الرَّاعِي الْمَاشِيَةَ الْفِصْفِصَةَ. | Le berger donne de la luzerne au bétail.
+670 | caractere | قَلِيلُ الْأَدَبِ | impoli, mal élevé | adj | A2 | qalīl al-adab | - | لَا تَكُنْ قَلِيلَ الْأَدَبِ مَعَ ضُيُوفِكَ. | Ne sois pas impoli avec tes invités.
+1043 | caractere | لَطِيفٌ مَعَ | gentil avec | adj | A2 | laṭīf maʿa | - | كُنْ لَطِيفًا مَعَ جِيرَانِكَ. | Sois gentil avec tes voisins.
+675 | caractere | غَيْرُ أَمِينٍ | malhonnête | adj | B1 | ghayr amīn | - | هٰذَا التَّاجِرُ غَيْرُ أَمِينٍ فِي بَيْعِهِ. | Ce commerçant est malhonnête dans sa façon de vendre.
+682 | caractere | مُحَفَّزٌ | motivé, stimulé | adj | B1 | muḥaffaz | مُحَفَّزَةٌ · مُحَفَّزُونَ | الطَّالِبُ مُحَفَّزٌ لِلنَّجَاحِ. | L'étudiant est motivé pour réussir.
+1044 | caractere | فَظٌّ مَعَ | grossier avec, impoli envers | adj | B1 | faẓẓ maʿa | - | كَانَ الْبَائِعُ فَظًّا مَعَ الزَّبَائِنِ. | Le vendeur était grossier avec les clients.
+1047 | caractere | عَنِيدٌ كَالْبَغْلِ | têtu comme une mule | expr | B1 | ʿanīd ka-l-baghl | - | أَخِي عَنِيدٌ كَالْبَغْلِ لَا يُغَيِّرُ رَأْيَهُ. | Mon frère est têtu comme une mule, il ne change pas d'avis.
+720 | caractere | دُبْلُومَاسِيٌّ | diplomate, plein de tact | adj | B2 | dublūmāsī | دُبْلُومَاسِيَّةٌ · دُبْلُومَاسِيُّونَ | أَجَابَ الْوَزِيرُ بِأُسْلُوبٍ دُبْلُومَاسِيٍّ. | Le ministre a répondu avec diplomatie.
+736 | caractere | كَمَالِيٌّ | perfectionniste | n | B2 | kamālī | كَمَالِيَّةٌ · كَمَالِيُّونَ | أُسْتَاذُنَا كَمَالِيٌّ لَا يَرْضَى بِالْأَخْطَاءِ. | Notre professeur est perfectionniste, il n'accepte pas les erreurs.
+738 | caractere | مُلَازِمُ الْبَيْتِ | casanier, pantouflard | n | B2 | mulāzim al-bayt | - | جَارُنَا مُلَازِمُ الْبَيْتِ لَا يَخْرُجُ إِلَّا قَلِيلًا. | Notre voisin est casanier, il sort très peu.
+740 | caractere | سَهْرَانُ | qui veille tard, couche-tard | adj | B2 | sahrān | سَهْرَى | أَخِي سَهْرَانُ كُلَّ لَيْلَةٍ حَتَّى الْفَجْرِ. | Mon frère veille chaque nuit jusqu'à l'aube.
+741 | caractere | مُتَعَالِمٌ | je-sais-tout, faux savant | adj | B2 | mutaʿālim | مُتَعَالِمُونَ | لَا أُحِبُّ الشَّخْصَ الْمُتَعَالِمَ الَّذِي يُجَادِلُ فِي كُلِّ شَيْءٍ. | Je n'aime pas le je-sais-tout qui discute de tout.
+749 | caractere | غَيْرُ مَوْثُوقٍ بِهِ | peu fiable | adj | B2 | ghayr mawthūq bih | - | هٰذَا الْمَصْدَرُ غَيْرُ مَوْثُوقٍ بِهِ. | Cette source n'est pas fiable.
+761 | caractere | غَيْرُ مُتَعَاوِنٍ | peu serviable, peu coopératif | adj | B2 | ghayr mutaʿāwin | - | كَانَ الْمُوَظَّفُ غَيْرَ مُتَعَاوِنٍ مَعَنَا. | L'employé n'a pas été serviable avec nous.
+763 | caractere | سَهْلُ الرِّضَا | facile à contenter | adj | B2 | sahl ar-riḍā | - | جَدِّي سَهْلُ الرِّضَا يَفْرَحُ بِأَيِّ هَدِيَّةٍ. | Mon grand-père est facile à contenter, il se réjouit de n'importe quel cadeau.
+1045 | caractere | جَادٌّ فِي | sérieux dans, déterminé à | adj | B2 | jādd fī | - | هُوَ جَادٌّ فِي دِرَاسَتِهِ. | Il est sérieux dans ses études.
+1050 | caractere | كَانَ قُدْوَةً | donner l'exemple, être un modèle | expr | B2 | kāna qudwa | - | كَانَ الْأَبُ قُدْوَةً لِأَبْنَائِهِ. | Le père a donné l'exemple à ses enfants.
+691 | caractere | مُعْتَدِلُ الْمِزَاجِ | d'humeur égale | adj | C1 | muʿtadil al-mizāj | - | هُوَ رَجُلٌ مُعْتَدِلُ الْمِزَاجِ لَا يَغْضَبُ بِسُرْعَةٍ. | C'est un homme d'humeur égale qui ne se fâche pas vite.
+692 | caractere | حَسَنُ الطَّبْعِ | d'un bon naturel | adj | C1 | ḥasan aṭ-ṭabʿ | - | جَارُنَا حَسَنُ الطَّبْعِ يُحِبُّهُ الْجَمِيعُ. | Notre voisin est d'un bon naturel, tout le monde l'aime.
+704 | caractere | مُتَعَاطِفٌ | empathique, compatissant | adj | C1 | mutaʿāṭif | مُتَعَاطِفَةٌ · مُتَعَاطِفُونَ | الطَّبِيبَةُ مُتَعَاطِفَةٌ مَعَ مَرْضَاهَا. | La doctoresse est empathique avec ses patients.
+709 | caractere | سَرِيعُ التَّصْدِيقِ | crédule | adj | C1 | sarīʿ at-taṣdīq | - | كَانَ الْعَجُوزُ سَرِيعَ التَّصْدِيقِ فَخَدَعُوهُ. | Le vieil homme était crédule, alors ils l'ont trompé.
+710 | caractere | مُتَهَكِّمٌ | cynique, sarcastique | adj | C1 | mutahakkim | مُتَهَكِّمَةٌ · مُتَهَكِّمُونَ | كَانَ الْكَاتِبُ مُتَهَكِّمًا فِي كُلِّ مَقَالَاتِهِ. | L'écrivain était cynique dans tous ses articles.
+719 | caractere | قَلِيلُ اللَّبَاقَةِ | sans tact, maladroit | adj | C1 | qalīl al-labāqa | - | هُوَ قَلِيلُ اللَّبَاقَةِ فِي كَلَامِهِ مَعَ النَّاسِ. | Il manque de tact dans sa façon de parler aux gens.
+723 | caractere | رَابِطُ الْجَأْشِ | calme et posé, maître de soi | adj | C1 | rābiṭ al-jaʾsh | - | بَقِيَ الْقَائِدُ رَابِطَ الْجَأْشِ أَمَامَ الْخَطَرِ. | Le chef est resté calme et maître de lui face au danger.
+724 | caractere | رَزِينٌ | pondéré, posé | adj | C1 | razīn | رَزِينَةٌ · رَزِينُونَ | هُوَ رَجُلٌ رَزِينٌ لَا يَتَكَلَّمُ قَبْلَ أَنْ يُفَكِّرَ. | C'est un homme pondéré qui ne parle pas avant d'avoir réfléchi.
+729 | caractere | مُتَلَاعِبٌ | manipulateur | adj | C1 | mutalāʿib | مُتَلَاعِبَةٌ · مُتَلَاعِبُونَ | لَا تَثِقْ بِالشَّخْصِ الْمُتَلَاعِبِ بِمَشَاعِرِ الْآخَرِينَ. | Ne fais pas confiance à la personne qui joue avec les sentiments des autres.
+732 | caractere | لَبِقٌ | courtois, plein de tact | adj | C1 | labiq | لَبِقَةٌ · لَبِقُونَ | كَانَ الْمُوَظَّفُ لَبِقًا فِي حَدِيثِهِ مَعَ الزَّبَائِنِ. | L'employé était courtois dans sa conversation avec les clients.
+744 | caractere | مُتْقِنٌ | consciencieux, appliqué | adj | C1 | mutqin | مُتْقِنَةٌ · مُتْقِنُونَ | الْعَامِلُ الْمُتْقِنُ يُرَاجِعُ عَمَلَهُ دَائِمًا. | L'ouvrier consciencieux revérifie toujours son travail.
+751 | caractere | غَيْرُ مُحْتَرِمٍ | irrespectueux, sans égards | adj | C1 | ghayr muḥtarim | - | كَانَ الْوَلَدُ غَيْرَ مُحْتَرِمٍ لِمُعَلِّمِهِ. | Le garçon était irrespectueux envers son maître.
+756 | caractere | خَاضِعٌ | soumis | adj | C1 | khāḍiʿ | خَاضِعَةٌ · خَاضِعُونَ | كَانَ الْمُوَظَّفُ خَاضِعًا لِكُلِّ أَوَامِرِ مُدِيرِهِ. | L'employé était soumis à tous les ordres de son directeur.
+765 | caractere | غَيْرُ تَقْلِيدِيٍّ | non conformiste, original | adj | C1 | ghayr taqlīdī | - | لَهُ أُسْلُوبٌ غَيْرُ تَقْلِيدِيٍّ فِي الرَّسْمِ. | Il a un style non conformiste en peinture.
+767 | caractere | عَدِيمُ الضَّمِيرِ | sans scrupules | adj | C1 | ʿadīm aḍ-ḍamīr | - | اِسْتَغَلَّ تَاجِرٌ عَدِيمُ الضَّمِيرِ حَاجَةَ الْفُقَرَاءِ. | Un commerçant sans scrupules a exploité le besoin des pauvres.
+771 | caractere | حَدْسِيٌّ | intuitif | adj | C1 | ḥadsī | حَدْسِيَّةٌ · حَدْسِيُّونَ | لَهَا إِحْسَاسٌ حَدْسِيٌّ يَقُودُهَا إِلَى الْقَرَارِ الصَّحِيحِ. | Elle a un sens intuitif qui la mène à la bonne décision.
+772 | caractere | سَيِّئُ النِّيَّةِ | malveillant, malintentionné | adj | C1 | sayyiʾ an-niyya | - | كَانَ الْخَصْمُ سَيِّئَ النِّيَّةِ فِي كَلَامِهِ. | L'adversaire était malveillant dans ses paroles.
+776 | caractere | نَرْجِسِيٌّ | narcissique | adj | C1 | narjisī | نَرْجِسِيَّةٌ · نَرْجِسِيُّونَ | الشَّخْصُ النَّرْجِسِيُّ لَا يَرَى إِلَّا نَفْسَهُ. | La personne narcissique ne voit que soi-même.
+780 | caractere | جَلِدٌ | endurant, résistant | adj | C1 | jalid | جَلِدَةٌ · جَلِدُونَ | الْفَلَّاحُ جَلِدٌ عَلَى مَشَاقِّ الْعَمَلِ. | Le paysan est endurant face aux peines du travail.
+783 | caractere | رِوَاقِيٌّ | stoïque | adj | C1 | riwāqī | رِوَاقِيَّةٌ · رِوَاقِيُّونَ | تَحَمَّلَ الْأَلَمَ بِصَبْرٍ رِوَاقِيٍّ. | Il a supporté la douleur avec une patience stoïque.
+792 | caractere | مُتَحَفِّظٌ | distant, réservé | adj | C1 | mutaḥaffiẓ | مُتَحَفِّظَةٌ · مُتَحَفِّظُونَ | هُوَ مُتَحَفِّظٌ فِي عَلَاقَاتِهِ مَعَ زُمَلَائِهِ. | Il est distant dans ses relations avec ses collègues.
+803 | caractere | عَطْفٌ | bienveillance, tendresse | n | C1 | ʿaṭf | - | يُعَامِلُ الْمُدِيرُ مُوَظَّفِيهِ بِعَطْفٍ. | Le directeur traite ses employés avec bienveillance.
+811 | caractere | وَسْوَاسِيٌّ | obsessionnel, scrupuleux à l'excès | adj | C1 | waswāsī | وَسْوَاسِيَّةٌ · وَسْوَاسِيُّونَ | هُوَ وَسْوَاسِيٌّ فِي نَظَافَةِ يَدَيْهِ. | Il est obsessionnel quant à la propreté de ses mains.
+818 | caractere | حَدِيدِيٌّ | de fer, inflexible | adj | C1 | ḥadīdī | حَدِيدِيَّةٌ · حَدِيدِيُّونَ | لِلْقَائِدِ إِرَادَةٌ حَدِيدِيَّةٌ لَا تَنْكَسِرُ. | Le chef a une volonté de fer qui ne se brise pas.
+821 | caractere | عُنْفُوَانٌ | vigueur, fougue | n | C1 | ʿunfuwān | - | ذَهَبَ عُنْفُوَانُ الشَّبَابِ وَبَقِيَتِ الْحِكْمَةُ. | La fougue de la jeunesse est partie et la sagesse est restée.
+823 | caractere | ذِهْنِيَّةٌ | état d'esprit, mentalité | n | C1 | dhihniyya | ذِهْنِيَّاتٌ | تَحْتَاجُ إِلَى ذِهْنِيَّةٍ إِيجَابِيَّةٍ لِتَنْجَحَ. | Tu as besoin d'un état d'esprit positif pour réussir.
+824 | caractere | عَقْلِيَّةٌ | mentalité | n | C1 | ʿaqliyya | عَقْلِيَّاتٌ | تَغَيَّرَتِ الْعَقْلِيَّةُ السَّائِدَةُ فِي الْمُجْتَمَعِ. | La mentalité dominante a changé dans la société.
+827 | caractere | غَيْرُ كُفْءٍ | incompétent | adj | C1 | ghayr kufʾ | - | الْمُوَظَّفُ غَيْرُ كُفْءٍ لِهٰذَا الْعَمَلِ. | L'employé est incompétent pour ce travail.
+830 | caractere | هَمَجِيٌّ | brute, barbare | n | C1 | hamajī | هَمَجِيَّةٌ · هَمَجِيُّونَ | تَصَرَّفَ الرَّجُلُ كَهَمَجِيٍّ مَعَ جِيرَانِهِ. | L'homme s'est comporté comme une brute avec ses voisins.
+831 | caractere | صَاحِبُ رُؤْيَةٍ | visionnaire | n | C1 | ṣāḥib ruʾya | أَصْحَابُ رُؤْيَةٍ | كَانَ الْمُهَنْدِسُ صَاحِبَ رُؤْيَةٍ بَعِيدَةٍ. | L'ingénieur était un visionnaire.
+833 | caractere | يَقَظَةٌ ذِهْنِيَّةٌ | pleine conscience | n | C1 | yaqaẓa dhihniyya | - | تُعَلِّمُنَا الْيَقَظَةُ الذِّهْنِيَّةُ أَنْ نَعِيشَ اللَّحْظَةَ. | La pleine conscience nous apprend à vivre l'instant.
+838 | caractere | فَرَادَةٌ | individualité, singularité | n | C1 | farāda | - | تَظْهَرُ فَرَادَةُ الْفَنَّانِ فِي أُسْلُوبِهِ. | La singularité de l'artiste apparaît dans son style.
+846 | caractere | عَدِيمُ الْإِحْسَاسِ | insensible | adj | C1 | ʿadīm al-iḥsās | - | كَانَ الرَّجُلُ عَدِيمَ الْإِحْسَاسِ بِآلَامِ غَيْرِهِ. | L'homme était insensible aux souffrances des autres.
+853 | caractere | تَعَدُّدُ الْمَوَاهِبِ | polyvalence, talents multiples | n | C1 | taʿaddud al-mawāhib | - | يُعْرَفُ الْفَنَّانُ بِتَعَدُّدِ مَوَاهِبِهِ. | L'artiste est connu pour la diversité de ses talents.
+855 | caractere | مُبَادِرٌ | entreprenant, qui prend l'initiative | adj | C1 | mubādir | مُبَادِرَةٌ · مُبَادِرُونَ | هِيَ فَتَاةٌ مُبَادِرَةٌ تَبْدَأُ الْمَشَارِيعَ بِنَفْسِهَا. | C'est une fille entreprenante qui lance elle-même des projets.
+857 | caractere | ثَابِتُ الْعَزِيمَةِ | ferme dans sa résolution, sans se décourager | adj | C1 | thābit al-ʿazīma | - | مَضَى ثَابِتَ الْعَزِيمَةِ رَغْمَ الصُّعُوبَاتِ. | Il a continué, ferme dans sa résolution, malgré les difficultés.
+890 | caractere | جَاذِبِيَّةٌ شَخْصِيَّةٌ | charisme | n | C1 | jādhibiyya shakhṣiyya | - | لِلْمُحَاضِرِ جَاذِبِيَّةٌ شَخْصِيَّةٌ تَشُدُّ الْجُمْهُورَ. | Le conférencier a un charisme qui captive le public.
+892 | caractere | سُلُوكِيٌّ | comportemental | adj | C1 | sulūkī | سُلُوكِيَّةٌ · سُلُوكِيُّونَ | دَرَسَ الطَّبِيبُ الْمَشَاكِلَ السُّلُوكِيَّةَ عِنْدَ الْأَطْفَالِ. | Le médecin a étudié les troubles du comportement chez les enfants.
+905 | caractere | مَهْوُوسٌ | maniaque, obsédé | n | C1 | mahwūs | مَهْوُوسُونَ | ظَلَّ الْمَهْوُوسُ يُنَظِّفُ الْبَيْتَ طَوَالَ اللَّيْلِ. | Le maniaque a nettoyé la maison toute la nuit.
+962 | caractere | بُعْدُ النَّظَرِ | prévoyance, clairvoyance | n | C1 | buʿd an-naẓar | - | يَتَمَيَّزُ الْقَائِدُ الْحَكِيمُ بِبُعْدِ النَّظَرِ. | Le chef sage se distingue par sa clairvoyance.
+966 | caractere | سَرِيعُ التَّأَثُّرِ | susceptible, qui se vexe vite | adj | C1 | sarīʿ at-taʾaththur | - | هِيَ سَرِيعَةُ التَّأَثُّرِ تَبْكِي مِنْ كَلِمَةٍ. | Elle est susceptible et pleure pour un mot.
+967 | caractere | اِنْعِزَالِيٌّ | asocial, peu sociable | adj | C1 | inʿizālī | اِنْعِزَالِيَّةٌ · اِنْعِزَالِيُّونَ | لَيْسَ أَخِي اِنْعِزَالِيًّا لٰكِنَّهُ يُحِبُّ الْهُدُوءَ. | Mon frère n'est pas asocial, mais il aime le calme.
+975 | caractere | اِنْتِهَازِيٌّ | opportuniste | adj | C1 | intihāzī | اِنْتِهَازِيَّةٌ · اِنْتِهَازِيُّونَ | لَا يَثِقُ النَّاسُ بِالسِّيَاسِيِّ الِانْتِهَازِيِّ. | Les gens ne font pas confiance au politicien opportuniste.
+978 | caractere | رِضًا عَنِ النَّفْسِ | autosatisfaction, suffisance | n | C1 | riḍā ʿan an-nafs | - | يَمْنَعُ الرِّضَا عَنِ النَّفْسِ صَاحِبَهُ مِنَ التَّطَوُّرِ. | L'autosatisfaction empêche celui qui l'éprouve de progresser.
+979 | caractere | مُسْتَخِفٌّ | dédaigneux, qui prend à la légère | adj | C1 | mustakhiff | مُسْتَخِفَّةٌ · مُسْتَخِفُّونَ | كَانَ الْمُدِيرُ مُسْتَخِفًّا بِآرَاءِ الْمُوَظَّفِينَ. | Le directeur méprisait les avis des employés.
+981 | caractere | نَرْجِسِيَّةٌ | narcissisme | n | C1 | narjisiyya | - | تَجْعَلُ النَّرْجِسِيَّةُ الْإِنْسَانَ لَا يَرَى غَيْرَ نَفْسِهِ. | Le narcissisme fait que l'on ne voit que soi.
+984 | caractere | خَفِيفُ الظِّلِّ | sympathique, agréable | adj | C1 | khafīf aẓ-ẓill | - | زَمِيلِي خَفِيفُ الظِّلِّ يُحِبُّهُ الْجَمِيعُ. | Mon collègue est sympathique, tout le monde l'aime.
+987 | caractere | مُنْتَعِشٌ | guilleret, plein d'entrain | adj | C1 | muntaʿish | مُنْتَعِشَةٌ · مُنْتَعِشُونَ | رَأَيْتُ جَارَتَنَا مُنْتَعِشَةً صَبَاحًا. | J'ai vu notre voisine pleine d'entrain ce matin.
+988 | caractere | حَمَاقَةٌ | idiotie, sottise | n | C1 | ḥamāqa | - | اِعْتَرَفَ الرَّجُلُ بِحَمَاقَتِهِ بَعْدَ فَوَاتِ الْأَوَانِ. | L'homme a reconnu sa sottise, mais trop tard.
+993 | caractere | جَدَلِيٌّ | ergoteur, qui aime discuter | adj | C1 | jadalī | جَدَلِيَّةٌ · جَدَلِيُّونَ | هُوَ جَدَلِيٌّ يُجَادِلُ فِي كُلِّ صَغِيرَةٍ وَكَبِيرَةٍ. | Il aime ergoter, il discute de tout.
+1001 | caractere | قُدْرَةٌ عَلَى التَّكَيُّفِ | adaptabilité | n | C1 | qudra ʿalā at-takayyuf | - | نَجَاحُ الْمُهَاجِرِ يَعْتَمِدُ عَلَى قُدْرَتِهِ عَلَى التَّكَيُّفِ. | La réussite de l'émigré dépend de sa capacité d'adaptation.
+1011 | caractere | غَيْرُ جَدِيرٍ بِالثِّقَةِ | indigne de confiance | adj | C1 | ghayr jadīr bi-th-thiqa | - | هٰذَا الرَّجُلُ غَيْرُ جَدِيرٍ بِالثِّقَةِ. | Cet homme n'est pas digne de confiance.
+1037 | caractere | حَسَنُ النِّيَّةِ | bien intentionné | adj | C1 | ḥasan an-niyya | - | كَانَ حَسَنَ النِّيَّةِ لٰكِنَّهُ أَخْطَأَ. | Il était bien intentionné, mais il s'est trompé.
+1038 | caractere | سَرِيعُ الْبَدِيهَةِ | vif d'esprit | adj | C1 | sarīʿ al-badīha | - | كَانَ الطِّفْلُ سَرِيعَ الْبَدِيهَةِ فِي أَجْوِبَتِهِ. | L'enfant était vif d'esprit dans ses réponses.
+1041 | caractere | صَلْبُ الْعُودِ | qui a la peau dure, robuste | adj | C1 | ṣalb al-ʿūd | - | كَانَ الرَّجُلُ صَلْبَ الْعُودِ لَا تَكْسِرُهُ الْمَصَائِبُ. | L'homme avait la peau dure, les malheurs ne le brisaient pas.
+1052 | caractere | جَهَرَ بِرَأْيِهِ | dire ce qu'on pense | expr | C1 | jahara bi-raʾyihi | - | جَهَرَ الطَّالِبُ بِرَأْيِهِ أَمَامَ الْجَمِيعِ. | L'étudiant a dit ce qu'il pensait devant tout le monde.
+1053 | caractere | مُؤَيِّدٌ مُتَحَمِّسٌ | fervent partisan | n | C1 | muʾayyid mutaḥammis | مُؤَيِّدُونَ مُتَحَمِّسُونَ | هُوَ مُؤَيِّدٌ مُتَحَمِّسٌ لِفِكْرَةِ التَّعْلِيمِ الْمَجَّانِيِّ. | C'est un fervent partisan de l'idée d'un enseignement gratuit.
+1055 | caractere | مُتَعَنِّتٌ | entêté, intransigeant | adj | C1 | mutaʿannit | مُتَعَنِّتَةٌ · مُتَعَنِّتُونَ | كَانَ الْمُفَاوِضُ مُتَعَنِّتًا وَرَفَضَ كُلَّ الْحُلُولِ. | Le négociateur était entêté et a refusé toutes les solutions.
+1056 | caractere | مُتَّفِقُ الرَّأْيِ | qui partage les mêmes idées | adj | C1 | muttafiq ar-raʾy | - | هُوَ مُتَّفِقُ الرَّأْيِ مَعِي فِي هٰذِهِ الْمَسْأَلَةِ. | Il partage mon avis sur cette question.
+1058 | caractere | فَصِيحُ اللِّسَانِ | qui s'exprime bien, éloquent | adj | C1 | faṣīḥ al-lisān | - | كَانَ الْخَطِيبُ فَصِيحَ اللِّسَانِ. | L'orateur s'exprimait avec éloquence.
+784 | caractere | بَارِدُ الْأَعْصَابِ | flegmatique, impassible | adj | C2 | bārid al-aʿṣāb | - | كَانَ الْحَارِسُ بَارِدَ الْأَعْصَابِ أَمَامَ الْمَوْقِفِ. | Le gardien est resté flegmatique face à la situation.
+798 | caractere | عَلَّامَةٌ | érudit, grand savant | n | C2 | ʿallāma | عَلَّامَاتٌ | كَانَ عَلَّامَةُ الْمَدِينَةِ يَعْرِفُ كُلَّ الْكُتُبِ. | L'érudit de la ville connaissait tous les livres.
+836 | caractere | ذُكُورَةٌ | masculinité | n | C2 | dhukūra | - | تَخْتَلِفُ مَفَاهِيمُ الذُّكُورَةِ بَيْنَ الثَّقَافَاتِ. | Les conceptions de la masculinité diffèrent d'une culture à l'autre.
+861 | caractere | عُدْوَانِيَّةٌ | agressivité, hostilité | n | C2 | ʿudwāniyya | - | ظَهَرَتْ عُدْوَانِيَّةُ الطِّفْلِ فِي سُلُوكِهِ مَعَ زُمَلَائِهِ. | L'agressivité de l'enfant s'est montrée dans son comportement avec ses camarades.
+864 | caractere | مُتَزَمِّتٌ | rigoriste, puritain ; guindé, collet monté | adj | C2 | mutazammit | مُتَزَمِّتَةٌ · مُتَزَمِّتُونَ | نَشَأَ فِي أُسْرَةٍ مُتَزَمِّتَةٍ. | Il a grandi dans une famille rigoriste.
+9427 | arts | مَشْهَدٌ اِسْتِرْجَاعِيٌّ | retour en arrière, flash-back | n | C1 | mashhad istirjāʿī | مَشَاهِدُ اِسْتِرْجَاعِيَّةٌ | يَبْدَأُ الْفِيلْمُ بِمَشْهَدٍ اِسْتِرْجَاعِيٍّ عَنْ طُفُولَةِ الْبَطَلِ. | Le film commence par un flash-back sur l'enfance du héros.
+9457 | arts | مَهَارَةٌ فَائِقَةٌ | virtuosité, maîtrise exceptionnelle | n | C2 | mahāra fāʾiqa | - | أَدْهَشَتْنَا مَهَارَةُ الْعَازِفِ الْفَائِقَةُ. | La virtuosité du musicien nous a étonnés.
+9407 | arts | فِيُولَا | alto (instrument) | n | C1 | fiyūlā | - | تَعْزِفُ الطَّالِبَةُ عَلَى الْفِيُولَا فِي الْمَعْهَدِ. | L'élève joue de l'alto à l'institut.
+9479 | arts | رَفِيقُ الْبَطَلِ | acolyte, faire-valoir | n | C1 | rafīq al-baṭal | رُفَقَاءُ الْبَطَلِ | كَانَ الْمُهَرِّجُ رَفِيقَ الْبَطَلِ فِي الْمَسْرَحِيَّةِ. | Le clown était l'acolyte du héros dans la pièce.
+9464 | arts | مُتَنَاغِمٌ | harmonique, harmonieux | adj | C2 | mutanāghim | مُتَنَاغِمَةٌ · مُتَنَاغِمُونَ | عَزَفَتِ الْفِرْقَةُ أَنْغَامًا مُتَنَاغِمَةً. | Le groupe a joué des airs harmonieux.
+9496 | arts | شِعْرٌ رَكِيكٌ | vers de mirliton, poésie médiocre | n | C2 | shiʿr rakīk | - | قَرَأْنَا شِعْرًا رَكِيكًا لَا يَسْتَحِقُّ النَّشْرَ. | Nous avons lu des vers de mirliton qui ne méritent pas la publication.
+9506 | arts | مَا بَعْدَ الْحَدَاثَةِ | postmoderne | expr | C2 | mā baʿd al-ḥadātha | - | تَحَدَّثَ الْأُسْتَاذُ عَنْ فَنِّ مَا بَعْدَ الْحَدَاثَةِ. | Le professeur a parlé de l'art postmoderne.
+9526 | arts | حُورِيَّةٌ | nymphe | n | C2 | ḥūriyya | حُورِيَّاتٌ | تَقُولُ الْأُسْطُورَةُ إِنَّ حُورِيَّةً تَسْكُنُ الْبُحَيْرَةَ. | La légende dit qu'une nymphe habite le lac.
+8094 | animaux | خِنْزِيرٌ صَغِيرٌ | porcelet | n | B1 | khinzīr ṣaghīr | خَنَازِيرُ صَغِيرَةٌ | رَأَى الطِّفْلُ خِنْزِيرًا صَغِيرًا فِي الْمَزْرَعَةِ. | L'enfant a vu un porcelet à la ferme.
+8091 | nature | شَمَنْدَرٌ سُكَّرِيٌّ | betterave sucrière | n | C1 | shamandar sukkarī | - | يُسْتَخْرَجُ السُّكَّرُ مِنَ الشَّمَنْدَرِ السُّكَّرِيِّ. | On extrait le sucre de la betterave sucrière.
+8115 | nature | رَوْثٌ | bouse, crottin | n | C1 | rawth | أَرْوَاثٌ | جَمَعَ الْفَلَّاحُ الرَّوْثَ لِيُسَمِّدَ الْأَرْضَ. | Le paysan a ramassé la bouse pour fumer la terre.
+8105 | adjectifs | فِرْدَوْسِيٌّ | idyllique, paradisiaque | adj | C1 | firdawsī | فِرْدَوْسِيَّةٌ · فِرْدَوْسِيُّونَ | عِشْنَا فِي قَرْيَةٍ فِرْدَوْسِيَّةٍ بَيْنَ الْجِبَالِ. | Nous avons vécu dans un village idyllique entre les montagnes.

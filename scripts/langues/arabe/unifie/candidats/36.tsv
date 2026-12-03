@@ -1,0 +1,351 @@
+n	français	nature	niveau	thème anglais	anglais
+11324	casque de chantier	n	B2	securite	hard hat
+11325	gilet fluorescent	n	B2	securite	high-visibility vest
+11328	vidéosurveillance	n	B2	securite	CCTV
+11331	arnaque	n	B2	securite	scam
+11350	coussin gonflable	n	B2	securite	airbag
+11351	veste réfléchissante	n	B2	securite	reflective jacket
+11356	analyse antivirus	n	B2	securite	virus scan
+11357	trousse d'urgence	n	B2	securite	emergency kit
+11367	videur	n	B2	securite	bouncer
+11371	pirater	v	B2	securite	to hack
+11377	secours en montagne	n	B2	securite	mountain rescue
+11383	alerte à la bombe	n	B2	securite	bomb scare
+11407	hygiène et sécurité	n	B2	securite	health and safety
+11413	chien renifleur	n	B2	securite	sniffer dog
+11418	bombardier ; poseur de bombe	n	B2	securite	bomber
+11419	cambrioler	v	B2	securite	to burgle
+11425	naval	adj	B2	securite	naval
+11526	éclairage à détecteur	n	B2	securite	security light
+11529	rehausseur	n	B2	securite	booster seat
+11556	se mettre à l'abri	expr	B2	securite	to take cover
+11557	prendre quelqu'un en otage	expr	B2	securite	to take someone hostage
+11561	interdit d'accès	adj	B2	securite	off limits
+11293	cambriolage	n	C1	securite	burglary
+11295	verrouiller	v	C1	securite	to bolt
+11299	guetteur, vigie	n	C1	securite	lookout
+11301	moyen de dissuasion, force de dissuasion	n	C1	securite	deterrent
+11310	sentinelle	n	C1	securite	sentry
+11316	avalanche	n	C1	securite	avalanche
+11333	hameçonnage	n	C1	securite	phishing
+11336	premier intervenant	n	C1	securite	first responder
+11338	réanimation cardio-pulmonaire	n	C1	securite	CPR
+11339	défibrillateur	n	C1	securite	defibrillator
+11340	position latérale de sécurité	n	C1	securite	recovery position
+11342	inflammable	adj	C1	securite	flammable
+11344	sécurité enfant	adj	C1	securite	childproof
+11354	double authentification	n	C1	securite	two-factor authentication
+11355	fuite de données	n	C1	securite	data breach
+11366	pyromane, incendiaire	n	C1	securite	arsonist
+11369	chambre forte	n	C1	securite	vault
+11375	recherche et sauvetage	n	C1	securite	search and rescue
+11388	loi martiale	n	C1	securite	martial law
+11393	bilan des morts	n	C1	securite	death toll
+11398	pièce sécurisée	n	C1	securite	panic room
+11414	police scientifique	n	C1	securite	forensics
+11427	étrangler	v	C1	securite	to strangle
+11430	amiral	n	C1	securite	admiral
+11432	infanterie	n	C1	securite	infantry
+11434	régiment	n	C1	securite	regiment
+11436	déploiement	n	C1	securite	deployment
+11437	brigade	n	C1	securite	brigade
+11439	maréchal ; marshal	n	C1	securite	marshal
+11440	bataillon	n	C1	securite	battalion
+11442	agent de police	n	C1	securite	constable
+11445	convoi	n	C1	securite	convoy
+11448	périmètre	n	C1	securite	perimeter
+11452	sabotage	n	C1	securite	sabotage
+11453	dynamite	n	C1	securite	dynamite
+11457	bagarre	n	C1	securite	brawl
+11462	espionnage	n	C1	securite	espionage
+11464	harceleur	n	C1	securite	stalker
+11466	revolver	n	C1	securite	revolver
+11470	bandit	n	C1	securite	bandit
+11477	élève officier	n	C1	securite	cadet
+11478	arme de poing	n	C1	securite	handgun
+11482	commando	n	C1	securite	commando
+11491	sous la menace d'une arme	expr	C1	securite	at gunpoint
+11494	machette	n	C1	securite	machete
+11497	altercation	n	C1	securite	altercation
+11498	faire passer en contrebande	v	C1	securite	to smuggle
+11500	barricade	n	C1	securite	barricade
+11504	cachette, repaire	n	C1	securite	hideout
+11507	barrage routier	n	C1	securite	roadblock
+11510	lutte contre l'incendie	n	C1	securite	firefighting
+11520	base aérienne	n	C1	securite	airbase
+11531	lanceur, lance-roquettes	n	C1	securite	launcher
+11532	tirs croisés	n	C1	securite	crossfire
+11533	siège éjectable	n	C1	securite	ejection seat
+11543	garde à vue	n	C1	securite	police custody
+11544	cordon de police	n	C1	securite	police cordon
+11546	en patrouille (à pied)	expr	C1	securite	on the beat
+11549	bouclier antiémeute	n	C1	securite	riot shield
+11551	balle en caoutchouc	n	C1	securite	rubber bullet
+11560	en liberté (et dangereux)	adj	C1	securite	on the loose
+11563	fait de l'échapper belle	n	C1	securite	narrow escape
+11565	représenter une menace	expr	C1	securite	to pose a threat
+11450	garnison	n	C2	securite	garrison
+11455	représailles	n	C2	securite	retaliation
+11465	torpille	n	C2	securite	torpedo
+11467	déchaînement de violence	n	C2	securite	rampage
+11469	avant-poste	n	C2	securite	outpost
+11471	armement	n	C2	securite	weaponry
+11474	mercenaire	n	C2	securite	mercenary
+11475	vandaliser	v	C2	securite	to vandalise
+11476	arsenal	n	C2	securite	armoury
+11479	blindé	adj	C2	securite	armoured
+11483	artilleur	n	C2	securite	gunner
+11485	justicier	n	C2	securite	vigilante
+11487	puissance de feu	n	C2	securite	firepower
+11488	mutinerie	n	C2	securite	mutiny
+11492	paramilitaire	adj	C2	securite	paramilitary
+11495	éclats d'obus	n	C2	securite	shrapnel
+11501	étui (de revolver)	n	C2	securite	holster
+11502	détonation	n	C2	securite	detonation
+11503	incendiaire	adj	C2	securite	incendiary
+11508	campement	n	C2	securite	encampment
+11509	incursion	n	C2	securite	incursion
+11511	homme de main, sbire	n	C2	securite	henchman
+11512	appel de détresse	n	C2	securite	mayday
+11515	tireur d'élite	n	C2	securite	marksman
+11516	pont aérien	n	C2	securite	airlift
+11517	périscope	n	C2	securite	periscope
+11518	de représailles	adj	C2	securite	retaliatory
+11519	napalm	n	C2	securite	napalm
+11522	strangulation	n	C2	securite	strangulation
+10717	voter pour	v	A2	societe	vote for
+10972	formulaire d'inscription	n	A2	societe	registration form
+10984	Halloween	n	A2	societe	Halloween
+10698	assistant social	n	B1	societe	social worker
+10726	parti politique	n	B1	societe	political party
+10983	Thanksgiving, fête de l'Action de grâce (US)	n	B1	societe	Thanksgiving
+10985	fête de l'Indépendance (US, 4 juillet)	n	B1	societe	Independence Day
+10988	signer une pétition	expr	B1	societe	to sign a petition
+10993	en public	adv	B1	societe	in public
+10994	en privé	adv	B1	societe	in private
+10659	réglementation	n	B2	societe	regulation
+10666	civique	adj	B2	societe	civic
+10668	immigration	n	B2	societe	immigration
+10672	discriminer	v	B2	societe	to discriminate
+10691	liberté de culte	n	B2	societe	freedom of religion
+10693	préjugé	n	B2	societe	prejudice
+10701	égalité des sexes	n	B2	societe	gender equality
+10729	sexisme	n	B2	societe	sexism
+10732	minorité ethnique	n	B2	societe	ethnic minority
+10745	féministe	n	B2	societe	feminist
+10748	LGBT	adj	B2	societe	LGBT
+10765	banque alimentaire	n	B2	societe	food bank
+10793	chancelier	n	B2	societe	chancellor
+10797	patriote	n	B2	societe	patriot
+10949	Chambre des communes	n	B2	societe	House of Commons
+10958	démocrate	n	B2	societe	democrat
+10978	parti écologiste	n	B2	societe	Green Party
+10980	rendre hommage à	expr	B2	societe	to pay tribute to
+10981	gagner des voix	expr	B2	societe	to win votes
+10982	sensibiliser	expr	B2	societe	to raise awareness
+10986	liberté religieuse	n	B2	societe	religious freedom
+10987	organiser une élection	expr	B2	societe	to hold an election
+10989	lancer une campagne	expr	B2	societe	to launch a campaign
+10991	procéder à un vote	expr	B2	societe	to take a vote
+10995	grande majorité	n	B2	societe	vast majority
+10996	rôle clé	n	B2	societe	key role
+10997	réaliser une enquête	expr	B2	societe	to conduct a survey
+10998	avoir un impact sur	expr	B2	societe	to have an impact on
+11000	apporter sa contribution	expr	B2	societe	to make a contribution
+10656	coalition	n	C1	societe	coalition
+10664	aide sociale, protection sociale	n	C1	societe	welfare
+10665	subvention	n	C1	societe	subsidy
+10667	diplomatie	n	C1	societe	diplomacy
+10681	se présenter à une élection	expr	C1	societe	to run for office
+10682	veto	n	C1	societe	veto
+10692	laïcité	n	C1	societe	secularism
+10695	islamophobie	n	C1	societe	Islamophobia
+10697	sans-abrisme	n	C1	societe	homelessness
+10711	défavorisé	adj	C1	societe	underprivileged
+10715	dignité humaine	n	C1	societe	human dignity
+10720	cohésion sociale	n	C1	societe	social cohesion
+10725	société civile	n	C1	societe	civil society
+10730	intolérance	n	C1	societe	intolerance
+10735	militantisme	n	C1	societe	activism
+10736	mobilité sociale, ascenseur social	n	C1	societe	social mobility
+10740	vieillissement de la population	n	C1	societe	ageing population
+10744	féminisme	n	C1	societe	feminism
+10749	mariage homosexuel	n	C1	societe	same-sex marriage
+10750	avortement, IVG	n	C1	societe	abortion
+10751	euthanasie	n	C1	societe	euthanasia
+10752	peine capitale	n	C1	societe	capital punishment
+10753	populisme	n	C1	societe	populism
+10754	radicalisation	n	C1	societe	radicalisation
+10755	tabou	n	C1	societe	taboo
+10759	bien commun	n	C1	societe	common good
+10760	intérêt général	n	C1	societe	public interest
+10767	revenu minimum	n	C1	societe	minimum income
+10768	revenu universel	n	C1	societe	universal basic income
+10769	réforme des retraites	n	C1	societe	pension reform
+10771	assimilation	n	C1	societe	assimilation
+10772	creuset (culturel)	n	C1	societe	melting pot
+10774	antisémitisme	n	C1	societe	antisemitism
+10775	crime de haine	n	C1	societe	hate crime
+10777	contrôle au faciès	n	C1	societe	racial profiling
+10778	discrimination positive (US)	n	C1	societe	affirmative action
+10782	transparence	n	C1	societe	transparency
+10783	devoir civique	n	C1	societe	civic duty
+10784	fonction de juré	n	C1	societe	jury service
+10796	législatif	adj	C1	societe	legislative
+10799	homme d'État	n	C1	societe	statesman
+10802	gouvernance	n	C1	societe	governance
+10807	idéologique	adj	C1	societe	ideological
+10808	appartenance ethnique	n	C1	societe	ethnicity
+10809	bilatéral	adj	C1	societe	bilateral
+10814	électorat	n	C1	societe	electorate
+10818	sexiste	adj	C1	societe	sexist
+10820	consul	n	C1	societe	consul
+10827	anarchie	n	C1	societe	anarchy
+10829	discriminatoire	adj	C1	societe	discriminatory
+10841	conformité, conformisme	n	C1	societe	conformity
+10844	faction	n	C1	societe	faction
+10848	démographique	adj	C1	societe	demographic
+10883	centriste	adj	C1	societe	centrist
+10886	géopolitique	adj	C1	societe	geopolitical
+10887	maintien de la paix	n	C1	societe	peacekeeping
+10889	séparatiste	n	C1	societe	separatist
+10891	lobbyiste	n	C1	societe	lobbyist
+10895	bienfaiteur	n	C1	societe	benefactor
+10896	répressif	adj	C1	societe	repressive
+10898	pacifiste	n	C1	societe	pacifist
+10901	non violent	adj	C1	societe	non-violent
+10903	xénophobe	adj	C1	societe	xenophobic
+10910	tyrannique	adj	C1	societe	tyrannical
+10912	réformiste	adj	C1	societe	reformist
+10947	parlement sans majorité	n	C1	societe	hung parliament
+10948	simple député	n	C1	societe	backbencher
+10950	groupe de réflexion	n	C1	societe	think tank
+10951	élection partielle	n	C1	societe	by-election
+10953	électeur indécis	n	C1	societe	floating voter
+10959	investiture, inauguration	n	C1	societe	inauguration
+10960	préfecture	n	C1	societe	prefecture
+10965	réhabiliter, réinsérer	v	C1	societe	to rehabilitate
+10973	dissuasion	n	C1	societe	deterrence
+10979	présenter ses condoléances, rendre un dernier hommage	expr	C1	societe	to pay your respects
+10990	prendre la parole	expr	C1	societe	to take the floor
+10992	entrer en fonction	expr	C1	societe	to take office
+10722	privé de ses droits	adj	C2	societe	disenfranchised
+10724	polarisation	n	C2	societe	polarisation
+10747	patriarcat	n	C2	societe	patriarchy
+10757	incivilité	n	C2	societe	incivility
+10758	contrat social	n	C2	societe	social contract
+10779	méritocratie	n	C2	societe	meritocracy
+10780	népotisme	n	C2	societe	nepotism
+10781	copinage	n	C2	societe	cronyism
+10810	circonscription	n	C2	societe	constituency
+10811	stigmatisation, opprobre	n	C2	societe	stigma
+10815	suprématie	n	C2	societe	supremacy
+10819	caste	n	C2	societe	caste
+10821	destitution	n	C2	societe	impeachment
+10823	libertarien	n	C2	societe	libertarian
+10824	purge, épuration	n	C2	societe	purge
+10828	libéralisme	n	C2	societe	liberalism
+10831	secrétariat	n	C2	societe	secretariat
+10832	conservatisme	n	C2	societe	conservatism
+10833	pluralité ; majorité relative	n	C2	societe	plurality
+10837	bipartite, des deux partis	adj	C2	societe	bipartisan
+10838	légalité	n	C2	societe	legality
+10839	populiste	adj	C2	societe	populist
+10840	anarchiste	n	C2	societe	anarchist
+10845	paternaliste	adj	C2	societe	paternalistic
+10849	socialisation	n	C2	societe	socialisation
+10850	individualisme	n	C2	societe	individualism
+10851	centralisé	adj	C2	societe	centralised
+10852	de réglementation	adj	C2	societe	regulatory
+10853	égalitaire	adj	C2	societe	egalitarian
+10854	décentraliser	v	C2	societe	to decentralise
+10856	philanthropie	n	C2	societe	philanthropy
+10857	philanthrope	n	C2	societe	philanthropist
+10859	dissension	n	C2	societe	dissension
+10862	ploutocrate	n	C2	societe	plutocrat
+10863	unilatéral	adj	C2	societe	unilateral
+10864	homophobie	n	C2	societe	homophobia
+10865	junte	n	C2	societe	junta
+10866	socio-économique	adj	C2	societe	socio-economic
+10867	consulaire	adj	C2	societe	consular
+10869	générationnel	adj	C2	societe	generational
+10871	sectaire, confessionnel	adj	C2	societe	sectarian
+10872	patriarcal	adj	C2	societe	patriarchal
+10874	réactionnaire	adj	C2	societe	reactionary
+10875	totalitaire	adj	C2	societe	totalitarian
+10876	misogynie	n	C2	societe	misogyny
+10877	petite noblesse	n	C2	societe	gentry
+10879	démagogue	n	C2	societe	demagogue
+10880	abdiquer	v	C2	societe	to abdicate
+10881	despote	n	C2	societe	despot
+10884	insurrection	n	C2	societe	insurrection
+10890	participatif	adj	C2	societe	participatory
+10892	multilatéral	adj	C2	societe	multilateral
+10893	séance plénière	n	C2	societe	plenary session
+10897	statut d'État	n	C2	societe	statehood
+10900	décentralisation, dévolution	n	C2	societe	devolution
+10902	rapatriement	n	C2	societe	repatriation
+10904	cabale, clique	n	C2	societe	cabal
+10905	réciprocité	n	C2	societe	reciprocity
+10908	loyaliste	n	C2	societe	loyalist
+10909	subversion	n	C2	societe	subversion
+10911	poste de gouverneur	n	C2	societe	governorship
+10913	défection	n	C2	societe	defection
+10917	autocratique	adj	C2	societe	autocratic
+10919	endoctrinement	n	C2	societe	indoctrination
+10920	misogyne	n	C2	societe	misogynist
+10922	obstruction parlementaire	n	C2	societe	filibuster
+10923	radicalisme	n	C2	societe	radicalism
+10924	mondain	n	C2	societe	socialite
+10928	interculturel	adj	C2	societe	intercultural
+10929	esprit partisan	n	C2	societe	partisanship
+10931	oligarchie	n	C2	societe	oligarchy
+10932	apatride	adj	C2	societe	stateless
+10933	émissaire	n	C2	societe	emissary
+10934	respectabilité	n	C2	societe	respectability
+10936	sous-secrétaire	n	C2	societe	undersecretary
+10937	figure symbolique, prête-nom	n	C2	societe	figurehead
+10938	prolétaire	adj	C2	societe	proletarian
+10939	militarisme	n	C2	societe	militarism
+10940	indigent	n	C2	societe	pauper
+10941	apolitique	adj	C2	societe	apolitical
+10942	permissif	adj	C2	societe	permissive
+10943	plébiscite	n	C2	societe	plebiscite
+10944	stratification	n	C2	societe	stratification
+10945	traditionaliste	n	C2	societe	traditionalist
+10946	tripartite	adj	C2	societe	tripartite
+10961	plénier	adj	C2	societe	plenary
+10962	unitaire	adj	C2	societe	unitary
+10963	populace, cohue	n	C2	societe	rabble
+10964	cannibalisme	n	C2	societe	cannibalism
+10966	autoritarisme	n	C2	societe	authoritarianism
+10974	sénatorial	adj	C2	societe	senatorial
+10975	prolétariat	n	C2	societe	proletariat
+10977	fédéralisme	n	C2	societe	federalism
+15298	thème	n	B1	soutenu	theme
+15256	impact	n	B2	soutenu	impact
+15257	potentiel	n	B2	soutenu	potential
+15266	dimension	n	B2	soutenu	dimension
+15451	sur la base de	prep	B2	soutenu	on the basis of
+15455	en présence de	prep	B2	soutenu	in the presence of
+15261	d'entreprise	adj	C1	soutenu	corporate
+15267	mécanisme	n	C1	soutenu	mechanism
+15271	loger ; répondre aux besoins de	v	C1	soutenu	to accommodate
+15273	arbitraire	adj	C1	soutenu	arbitrary
+15276	différencier	v	C1	soutenu	to differentiate
+15277	empirique	adj	C1	soutenu	empirical
+15278	fluctuer	v	C1	soutenu	to fluctuate
+15280	hiérarchie	n	C1	soutenu	hierarchy
+15281	idéologie	n	C1	soutenu	ideology
+15283	inhérent	adj	C1	soutenu	inherent
+15287	servir de médiateur	v	C1	soutenu	to mediate
+15289	plausible	adj	C1	soutenu	plausible
+15293	affiner, raffiner	v	C1	soutenu	to refine
+15294	réticence	n	C1	soutenu	reluctance
+15295	subordonné	n	C1	soutenu	subordinate
+15297	mettre fin à, résilier	v	C1	soutenu	to terminate
+15299	transition	n	C1	soutenu	transition
+15356	pragmatique	adj	C1	soutenu	pragmatic
+15358	ambiguïté	n	C1	soutenu	ambiguity
+15359	cohérence	n	C1	soutenu	coherence
+15360	aboutissement, point culminant	n	C1	soutenu	culmination

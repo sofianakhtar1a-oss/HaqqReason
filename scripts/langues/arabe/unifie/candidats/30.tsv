@@ -1,0 +1,351 @@
+n	français	nature	niveau	thème anglais	anglais
+9901	hypertrucage, deepfake	n	C1	medias	deepfake
+9932	encadré ; barre latérale	n	C1	medias	sidebar
+9936	facilité d'utilisation, ergonomie	n	C1	medias	usability
+9942	communicant	n	C1	medias	communicator
+9945	tuner, syntoniseur ; accordeur	n	C1	medias	tuner
+9950	très médiatisé, en vue	adj	C1	medias	high-profile
+9774	presse de caniveau	n	C2	medias	gutter press
+9775	journalisme à sensation	n	C2	medias	yellow journalism
+9777	diffamation (écrite)	n	C2	medias	libel
+9778	calomnie	n	C2	medias	slander
+9814	texte de présentation, quatrième de couverture	n	C2	medias	blurb
+9819	journalistique	adj	C2	medias	journalistic
+9823	gros volume	n	C2	medias	tome
+9828	temps d'antenne	n	C2	medias	airtime
+9836	syndication, diffusion simultanée	n	C2	medias	syndication
+9931	émission télévisée	n	C2	medias	telecast
+9937	épisodique ; en épisodes	adj	C2	medias	episodic
+9939	ordinateur central	n	C2	medias	mainframe
+9940	analyser (grammaticalement, informatiquement)	v	C2	medias	to parse
+9943	émulateur	n	C2	medias	emulator
+7324	pluie fine	n	A2	meteo	light rain
+7325	vent fort	n	A2	meteo	strong wind
+7285	pleuvoir à verse	v	B1	meteo	to pour
+7293	tornade	n	B1	meteo	tornado
+7297	brume	n	B1	meteo	mist
+7303	verglacé	adj	B1	meteo	icy
+20002	se faire tremper	expr	B1	meteo	get soaked
+7315	trempé	adj	B1	meteo	soaked
+7330	Fahrenheit	n	B1	meteo	Fahrenheit
+7286	il pleut des cordes	expr	B2	meteo	it's raining cats and dogs
+7288	trombe d'eau	n	B2	meteo	downpour
+7319	sans nuages	adj	B2	meteo	cloudless
+7332	stalactite de glace	n	B2	meteo	icicle
+7333	verglas	n	B2	meteo	black ice
+7334	orage de grêle	n	B2	meteo	hailstorm
+7336	girouette	n	B2	meteo	weather vane
+7345	tempéré	adj	B2	meteo	temperate
+7347	indice UV	n	B2	meteo	UV index
+7349	gelure	n	B2	meteo	frostbite
+7357	haute pression	n	B2	meteo	high pressure
+7365	été indien	n	B2	meteo	Indian summer
+7366	giboulées de mars	n	B2	meteo	April showers
+7369	le calme avant la tempête	expr	B2	meteo	the calm before the storm
+7398	éclaircies	n	B2	meteo	sunny spells
+7403	brise légère	n	B2	meteo	gentle breeze
+7290	neige fondue	n	C1	meteo	sleet
+7294	typhon	n	C1	meteo	typhoon
+7295	mousson	n	C1	meteo	monsoon
+7299	bruineux	adj	C1	meteo	drizzly
+7301	torride	adj	C1	meteo	scorching
+7322	tempête de verglas	n	C1	meteo	ice storm
+7327	congère	n	C1	meteo	snowdrift
+7339	pluviomètre	n	C1	meteo	rain gauge
+7340	mêlé de neige fondue	adj	C1	meteo	sleety
+7343	torrentiel	adj	C1	meteo	torrential
+7344	desséché	adj	C1	meteo	parched
+7346	refroidissement éolien	n	C1	meteo	wind chill
+7351	météorologie	n	C1	meteo	meteorology
+7352	onde de tempête	n	C1	meteo	storm surge
+7353	courant-jet	n	C1	meteo	jet stream
+7354	front froid	n	C1	meteo	cold front
+7355	front chaud	n	C1	meteo	warm front
+7361	crue soudaine	n	C1	meteo	flash flood
+7363	bourrasque	n	C1	meteo	squall
+7367	accalmie	n	C1	meteo	lull
+7370	voler la vedette à quelqu'un	expr	C1	meteo	to steal someone's thunder
+7371	débordé	expr	C1	meteo	snowed under
+7373	surmonter la crise	expr	C1	meteo	to weather the storm
+7374	ami des beaux jours	expr	C1	meteo	fair-weather friend
+7382	climatique	adj	C1	meteo	climatic
+7385	d'ouest	adj	C1	meteo	westerly
+7386	équinoxe	n	C1	meteo	equinox
+7387	d'est	adj	C1	meteo	easterly
+7390	dégivrant	n	C1	meteo	de-icer
+7391	(pluie) battante	adj	C1	meteo	lashing
+7364	zéphyr, brise légère	n	C2	meteo	zephyr
+7377	bruine épaisse	n	C2	meteo	mizzle
+7380	météorologique	adj	C2	meteo	meteorological
+7384	arrivée sur les côtes (d'un cyclone)	n	C2	meteo	landfall
+7388	au vent	adj	C2	meteo	windward
+7389	automnal	adj	C2	meteo	autumnal
+7393	jour blanc, tempête de neige aveuglante	n	C2	meteo	whiteout
+4618	électricien	n	A2	metiers	electrician
+4621	chef cuisinier	n	A2	metiers	chef
+4731	chauffeur routier (US)	n	A2	metiers	truck driver
+4822	mécanicien automobile	n	A2	metiers	car mechanic
+4839	factrice	n	A2	metiers	postwoman
+4652	stagiaire en formation	n	B1	metiers	trainee
+4662	servir les clients	expr	B1	metiers	to serve customers
+4666	esthéticienne	n	B1	metiers	beautician
+4683	développeur web	n	B1	metiers	web developer
+4716	barista	n	B1	metiers	barista
+4717	barman	n	B1	metiers	bartender
+4720	peintre décorateur	n	B1	metiers	decorator
+4725	technicien informatique	n	B1	metiers	IT technician
+4735	assistante maternelle	n	B1	metiers	childminder
+4739	vendeuse, commerciale	n	B1	metiers	saleswoman
+4767	maquilleur	n	B1	metiers	make-up artist
+4774	illustrateur	n	B1	metiers	illustrator
+4776	concepteur de jeux vidéo	n	B1	metiers	game designer
+4836	cordonnerie	n	B1	metiers	shoe repair
+4647	homme politique, femme politique	n	B2	metiers	politician
+4651	mentor	n	B2	metiers	mentor
+4684	ingénieur logiciel	n	B2	metiers	software engineer
+4690	consultant	n	B2	metiers	consultant
+4700	couturière	n	B2	metiers	dressmaker
+4709	community manager	n	B2	metiers	social media manager
+4741	responsable RH	n	B2	metiers	HR manager
+4766	cascadeur	n	B2	metiers	stuntman
+4768	costumier	n	B2	metiers	costume designer
+4770	scénariste	n	B2	metiers	screenwriter
+4778	animateur de communauté	n	B2	metiers	community manager
+4788	opérateur, standardiste	n	B2	metiers	operator
+4806	clé (à molette, plate)	n	B2	metiers	spanner
+4807	papier de verre	n	B2	metiers	sandpaper
+4810	rouleau à peinture	n	B2	metiers	paint roller
+4831	top-modèle	n	B2	metiers	supermodel
+4845	second de cuisine, sous-chef	n	B2	metiers	sous-chef
+4847	mineur de charbon	n	B2	metiers	coal miner
+4654	notaire	n	C1	metiers	notary
+4655	plâtrier	n	C1	metiers	plasterer
+4664	être d'astreinte	expr	C1	metiers	to be on call
+4670	docker	n	C1	metiers	dock worker
+4679	pédiatre	n	C1	metiers	paediatrician
+4680	cardiologue	n	C1	metiers	cardiologist
+4682	psychiatre	n	C1	metiers	psychiatrist
+4685	data scientist	n	C1	metiers	data scientist
+4705	couvreur	n	C1	metiers	roofer
+4713	vocation	n	C1	metiers	vocation
+4714	formation sur le terrain	n	C1	metiers	on-the-job training
+4722	dessinateur industriel	n	C1	metiers	draughtsman
+4727	aide-comptable	n	C1	metiers	bookkeeper
+4729	courtier en assurances	n	C1	metiers	insurance broker
+4746	relieur	n	C1	metiers	bookbinder
+4748	statisticien	n	C1	metiers	statistician
+4750	manipulateur radio	n	C1	metiers	radiographer
+4755	anesthésiste	n	C1	metiers	anaesthetist
+4756	gynécologue	n	C1	metiers	gynaecologist
+4758	neurologue	n	C1	metiers	neurologist
+4759	orthodontiste	n	C1	metiers	orthodontist
+4761	ostéopathe	n	C1	metiers	osteopath
+4763	hygiéniste dentaire	n	C1	metiers	dental hygienist
+4772	prête-plume	n	C1	metiers	ghostwriter
+4777	designer UX	n	C1	metiers	UX designer
+4779	spécialiste du marketing numérique	n	C1	metiers	digital marketer
+4780	spécialiste du référencement	n	C1	metiers	SEO specialist
+4791	ardoise	n	C1	metiers	slate
+4793	maître-chien ; manutentionnaire	n	C1	metiers	handler
+4803	tronçonneuse	n	C1	metiers	chainsaw
+4813	installateur	n	C1	metiers	installer
+4815	linguiste	n	C1	metiers	linguist
+4824	commissaire, haut fonctionnaire	n	C1	metiers	commissioner
+4827	valet ; voiturier	n	C1	metiers	valet
+4828	commissaire-priseur	n	C1	metiers	auctioneer
+4833	infirmière-chef, intendante	n	C1	metiers	matron
+4834	monteur, ajusteur	n	C1	metiers	fitter
+4837	centre de tri (postal)	n	C1	metiers	sorting office
+4841	aviateur	n	C1	metiers	aviator
+4842	constructeur	n	C1	metiers	constructor
+4658	vitrier	n	C2	metiers	glazier
+4660	cartographe	n	C2	metiers	cartographer
+4794	apprêt, sous-couche ; abécédaire	n	C2	metiers	primer
+4798	hôtelier	n	C2	metiers	hotelier
+4799	maçonnerie	n	C2	metiers	masonry
+4800	bois dur	n	C2	metiers	hardwood
+4801	contreplaqué	n	C2	metiers	plywood
+4812	mastic	n	C2	metiers	putty
+4816	chiropracteur	n	C2	metiers	chiropractor
+4817	archiviste	n	C2	metiers	archivist
+4819	technologue	n	C2	metiers	technologist
+4820	oncologue	n	C2	metiers	oncologist
+4821	machiniste, opérateur	n	C2	metiers	machinist
+4829	receveur des postes	n	C2	metiers	postmaster
+4830	aumônier (militaire)	n	C2	metiers	padre
+4832	sacristain, bedeau	n	C2	metiers	sexton
+15551	décadent	adj	C1	mot-juste	decadent
+15555	flamboyant, extravagant	adj	C1	mot-juste	flamboyant
+15559	invraisemblable	adj	C1	mot-juste	implausible
+15560	par inadvertance	adv	C1	mot-juste	inadvertently
+15562	invincible	adj	C1	mot-juste	invincible
+15462	effigie	n	C2	mot-juste	effigy
+15465	émollient ; apaisant	adj	C2	mot-juste	emollient
+15466	épicurien, gourmet	n	C2	mot-juste	epicure
+15467	évanescent, fugace	adj	C2	mot-juste	evanescent
+15472	fécond	adj	C2	mot-juste	fecund
+15473	ferveur	n	C2	mot-juste	fervour
+15476	bafouer, se moquer de	v	C2	mot-juste	to flout
+15478	fomenter	v	C2	mot-juste	to foment
+15482	gargantuesque, colossal	adj	C2	mot-juste	gargantuan
+15486	candide, sans malice	adj	C2	mot-juste	guileless
+15488	immuable	adj	C2	mot-juste	immutable
+15489	impassible	adj	C2	mot-juste	impassive
+15491	incisif, pénétrant	adj	C2	mot-juste	incisive
+15493	insinuer	v	C2	mot-juste	to insinuate
+15494	insolent	adj	C2	mot-juste	insolent
+15497	invectives	n	C2	mot-juste	invective
+15498	invétéré	adj	C2	mot-juste	inveterate
+15499	irrévérencieux	adj	C2	mot-juste	irreverent
+15500	jovial, badin	adj	C2	mot-juste	jocular
+15501	larmoyant	adj	C2	mot-juste	lachrymose
+15502	tourner en ridicule, satiriser	v	C2	mot-juste	to lampoon
+15503	libertin	n	C2	mot-juste	libertine
+15504	licencieux, débauché	adj	C2	mot-juste	licentious
+15508	nadir, point le plus bas	n	C2	mot-juste	nadir
+15510	obtus, borné	adj	C2	mot-juste	obtuse
+15511	panacée	n	C2	mot-juste	panacea
+15513	panégyrique	n	C2	mot-juste	panegyric
+15516	présomptueux	adj	C2	mot-juste	presumptuous
+15518	tergiverser, biaiser	v	C2	mot-juste	to prevaricate
+15523	bourbier	n	C2	mot-juste	quagmire
+15524	au repos, inactif	adj	C2	mot-juste	quiescent
+15525	par excellence, typique	adj	C2	mot-juste	quintessential
+15527	paillard, grivois	adj	C2	mot-juste	ribald
+15528	sacro-saint	adj	C2	mot-juste	sacrosanct
+15529	rassasier, assouvir	v	C2	mot-juste	to satiate
+15530	sinécure	n	C2	mot-juste	sinecure
+15532	sordide	adj	C2	mot-juste	sordid
+15533	stupeur, hébétude	n	C2	mot-juste	stupor
+15534	subjuguer, assujettir	v	C2	mot-juste	to subjugate
+15535	subterfuge	n	C2	mot-juste	subterfuge
+15539	timoré, craintif	adj	C2	mot-juste	timorous
+15544	insondable, impénétrable	adj	C2	mot-juste	unfathomable
+15545	usurper	v	C2	mot-juste	to usurp
+15547	par procuration	adj	C2	mot-juste	vicarious
+15548	vitriol, venin	n	C2	mot-juste	vitriol
+15553	exalter, griser	v	C2	mot-juste	to exhilarate
+15554	faillible	adj	C2	mot-juste	fallible
+15556	grandiose	adj	C2	mot-juste	grandiose
+15557	hétérogène	adj	C2	mot-juste	heterogeneous
+15558	illusoire	adj	C2	mot-juste	illusory
+15561	insatiable	adj	C2	mot-juste	insatiable
+15563	versatile, lunatique	adj	C2	mot-juste	mercurial
+15564	appellation impropre	n	C2	mot-juste	misnomer
+15566	pacifier, apaiser	v	C2	mot-juste	to pacify
+15567	rendre perplexe	v	C2	mot-juste	to perplex
+15570	sursis, répit	n	C2	mot-juste	reprieve
+15572	servilité	n	C2	mot-juste	servility
+15573	fanatisme	n	C2	mot-juste	zealotry
+11566	mon, ma, mes	det	A1	mots-outils	my
+11567	notre, nos	det	A1	mots-outils	our
+11568	leur, leurs	det	A1	mots-outils	their
+11569	le mien, la mienne	pron	A1	mots-outils	mine
+11570	le tien, le vôtre	pron	A1	mots-outils	yours
+11582	le, la, les	det	A1	mots-outils	the
+11589	quel âge	expr	A1	mots-outils	how old
+11591	en haut de, vers le haut	prep	A1	mots-outils	up
+11593	pourrait ; pouvait	v	A1	mots-outils	could
+11595	devrait (conseil)	v	A1	mots-outils	should
+11599	l'un l'autre, se (réciproque)	pron	A1	mots-outils	each other
+11571	le sien, la sienne (à elle)	pron	A2	mots-outils	hers
+11575	toi-même, vous-même	pron	A2	mots-outils	yourself
+11577	elle-même	pron	A2	mots-outils	herself
+11579	nous-mêmes	pron	A2	mots-outils	ourselves
+11580	vous-mêmes	pron	A2	mots-outils	yourselves
+11581	eux-mêmes, elles-mêmes	pron	A2	mots-outils	themselves
+11588	à quelle distance	expr	A2	mots-outils	how far
+11590	hors de, sorti de	prep	A2	mots-outils	out of
+11605	waouh, ouah	expr	A2	mots-outils	wow
+11606	oups	expr	A2	mots-outils	oops
+11597	ferait mieux de	expr	B1	mots-outils	had better
+11603	ni... ni	conj	B1	mots-outils	neither ... nor
+11610	à voix haute	adv	B1	mots-outils	aloud
+11622	un grand nombre de	det	B1	mots-outils	a large number of
+11611	de quelque façon que	expr	B2	mots-outils	whichever way
+11619	idem	adv	B2	mots-outils	ditto
+11623	un nombre croissant de	det	B2	mots-outils	a growing number of
+11624	une poignée de	det	B2	mots-outils	a handful of
+11626	un certain nombre de	det	B2	mots-outils	a number of
+11620	et tout le reste, et cetera	n	C1	mots-outils	whatnot
+11614	au sommet de	prep	C2	mots-outils	atop
+11615	au milieu de	prep	C2	mots-outils	amidst
+11616	indépendamment de	prep	C2	mots-outils	irrespective of
+7411	lever du soleil	n	A2	nature	sunrise
+7412	aller se promener	expr	A2	nature	to go for a walk
+7407	sauvage	adj	B1	nature	wild
+7409	recycler	v	B1	nature	to recycle
+7420	tulipe	n	B1	nature	tulip
+7431	croissant de lune	n	B1	nature	crescent moon
+7476	sapin	n	B1	nature	fir
+7485	coquelicot	n	B1	nature	poppy
+7486	pissenlit	n	B1	nature	dandelion
+7497	sentier de découverte	n	B1	nature	nature trail
+7544	herbeux	adj	B1	nature	grassy
+7547	vallonné	adj	B1	nature	hilly
+7616	demi-lune	n	B1	nature	half moon
+7441	minéral	n	B2	nature	mineral
+7459	peinture rupestre	n	B2	nature	cave painting
+7469	bouleau	n	B2	nature	birch
+7471	érable	n	B2	nature	maple
+7472	hêtre	n	B2	nature	beech
+7489	orchidée	n	B2	nature	orchid
+7490	jacinthe des bois	n	B2	nature	bluebell
+7491	bouton-d'or	n	B2	nature	buttercup
+7493	bruyère	n	B2	nature	heather
+7494	chardon	n	B2	nature	thistle
+7498	lave	n	B2	nature	lava
+7499	cratère	n	B2	nature	crater
+7514	souche	n	B2	nature	stump
+7543	boisé	adj	B2	nature	wooded
+7545	moussu	adj	B2	nature	mossy
+7554	palourde	n	B2	nature	clam
+7556	entrer en éruption ; éclater	v	B2	nature	to erupt
+7567	tsunami	n	B2	nature	tsunami
+7581	lilas	n	B2	nature	lilac
+7582	aloe vera	n	B2	nature	aloe vera
+7584	d'eau de mer, d'eau salée	adj	B2	nature	saltwater
+7597	bonsaï	n	B2	nature	bonsai
+7611	eucalyptus	n	B2	nature	eucalyptus
+7622	prairie fleurie	n	B2	nature	wildflower meadow
+7627	au clair de lune	adv	B2	nature	by moonlight
+7433	constellation	n	C1	nature	constellation
+7436	flore	n	C1	nature	flora
+7439	ressource renouvelable	n	C1	nature	renewable resource
+7440	défenseur de la nature	n	C1	nature	conservationist
+7452	nénuphar	n	C1	nature	waterlily
+7454	gland	n	C1	nature	acorn
+7461	luxuriant	adj	C1	nature	lush
+7465	photosynthèse	n	C1	nature	photosynthesis
+7474	frêne	n	C1	nature	ash tree
+7477	if	n	C1	nature	yew
+7480	sous-bois, broussailles	n	C1	nature	undergrowth
+7501	geyser	n	C1	nature	geyser
+7503	crête, arête	n	C1	nature	ridge
+7504	contreforts	n	C1	nature	foothills
+7505	ravine	n	C1	nature	gully
+7512	canopée	n	C1	nature	canopy
+7513	jeune arbre	n	C1	nature	sapling
+7515	bois flotté	n	C1	nature	driftwood
+7519	marais salé, pré salé	n	C1	nature	salt marsh
+7522	méandre	n	C1	nature	meander
+7528	pollinisation	n	C1	nature	pollination
+7529	polliniser	v	C1	nature	to pollinate
+7531	germer	v	C1	nature	to germinate
+7534	à feuilles caduques	adj	C1	nature	deciduous
+7535	vivace	adj	C1	nature	perennial
+7558	sylviculture	n	C1	nature	forestry
+7564	aquatique	adj	C1	nature	aquatic
+7565	lotus	n	C1	nature	lotus
+7566	d'eau douce	adj	C1	nature	freshwater
+7568	guirlande, couronne de fleurs	n	C1	nature	garland
+7569	feuillage	n	C1	nature	foliage
+7573	sève	n	C1	nature	sap
+7580	envahi par la végétation	adj	C1	nature	overgrown
+7586	plante grimpante	n	C1	nature	creeper
+7587	rayon de miel	n	C1	nature	honeycomb
+7595	gui	n	C1	nature	mistletoe
+7603	hibiscus	n	C1	nature	hibiscus
+7604	chlorophylle	n	C1	nature	chlorophyll
+7610	azalée	n	C1	nature	azalea
+7612	acacia	n	C1	nature	acacia

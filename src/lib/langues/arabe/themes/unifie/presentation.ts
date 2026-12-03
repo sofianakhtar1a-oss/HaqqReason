@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Se présenter » (99 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Se présenter » (114 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_PRESENTATION = themeArUnifie(
@@ -29,7 +29,7 @@ ar:frequence:huma | هُمَا | eux deux, elles deux | pron | A1 | humā | - | 
 ar:presentation:sakana | سَكَنَ | habiter | v | A1 | sakana | يَسْكُنُ · سُكْنَى | سَكَنَ جَدِّي فِي قَرْيَةٍ. | Mon grand-père a habité dans un village.
 ar:presentation:muallim | مُعَلِّمٌ | enseignant, instituteur ; maître | n | A1 | muʿallim | مُعَلِّمُونَ | هُوَ مُعَلِّمٌ فِي مَدْرَسَةٍ قَرِيبَةٍ. | Il est enseignant dans une école proche.
 ar:presentation:tabib | طَبِيبٌ | médecin | n | A1 | ṭabīb | أَطِبَّاءُ | أَبِي طَبِيبٌ فِي الْمُسْتَشْفَى. | Mon père est médecin à l'hôpital.
-ar:presentation:umr | عُمْرٌ | âge, vie | n | A1 | ʿumr | أَعْمَارٌ | كَمْ عُمْرُكَ؟ | Quel âge as-tu ?
+ar:presentation:umr | عُمْرٌ | âge, vie ; durée de vie (d'un objet) | n | A1 | ʿumr | أَعْمَارٌ | كَمْ عُمْرُكَ؟ | Quel âge as-tu ?
 ar:presentation:hatif | هَاتِفٌ | téléphone | n | A1 | hātif | هَوَاتِفُ | أَيْنَ هَاتِفُكَ؟ | Où est ton téléphone ?
 ar:presentation:unwan | عُنْوَانٌ | adresse ; titre | n | A1 | ʿunwān | عَنَاوِينُ | مَا عُنْوَانُكَ؟ | Quelle est ton adresse ?
 ar:presentation:arabiyya | عَرَبِيَّةٌ | l'arabe (langue) | n | A1 | ʿarabiyya | - | أَدْرُسُ الْعَرَبِيَّةَ فِي الْمَسَاءِ. | J'étudie l'arabe le soir.
@@ -49,13 +49,15 @@ ar:presentation:isbaniyya | إِسْبَانِيَّةٌ | l'espagnol (langue) |
 ar:presentation:almaniyya | أَلْمَانِيَّةٌ | l'allemand (langue) | n | A1 | almāniyya | - | تَتَكَلَّمُ جَارَتُنَا الْأَلْمَانِيَّةَ جَيِّدًا. | Notre voisine parle bien l'allemand.
 ar:presentation:amriki | أَمْرِيكِيٌّ | américain | adj | A1 | amrīkī | أَمْرِيكِيَّةٌ · أَمْرِيكِيُّونَ | زَمِيلِي فِي الْعَمَلِ أَمْرِيكِيٌّ. | Mon collègue de travail est américain.
 ar:presentation:itali | إِيطَالِيٌّ | italien | adj | A1 | īṭālī | إِيطَالِيَّةٌ · إِيطَالِيُّونَ | أُحِبُّ الطَّعَامَ الْإِيطَالِيَّ. | J'aime la cuisine italienne.
+ar:presentation:jaa-min | جَاءَ مِنْ | venir de, être originaire de | expr | A1 | jāʾa min | - | جَاءَ هٰذَا الطَّالِبُ مِنَ الْمَغْرِبِ. | Cet étudiant vient du Maroc.
+ar:presentation:qaddama-nafsah | قَدَّمَ نَفْسَهُ | se présenter | expr | A1 | qaddama nafsah | - | قَدَّمَ الطَّالِبُ الْجَدِيدُ نَفْسَهُ لِلْأَسَاتِذَةِ. | Le nouvel élève s'est présenté aux professeurs.
 ar:presentation:asha | عَاشَ | vivre | v | A2 | ʿāsha | يَعِيشُ · عَيْشٌ | عَاشَ أَبِي فِي بَارِيسَ سَنَوَاتٍ طَوِيلَةً. | Mon père a vécu à Paris de longues années.
 ar:presentation:wulida | وُلِدَ | naître | v | A2 | wulida | يُولَدُ · وِلَادَةٌ | وُلِدْتُ فِي الْمَغْرِبِ. | Je suis né au Maroc.
 ar:presentation:asl | أَصْلٌ | origine | n | A2 | aṣl | أُصُولٌ | أَصْلُهُ مِنْ تُونُسَ. | Il est originaire de Tunisie.
 ar:presentation:watan | وَطَنٌ | patrie ; pays natal | n | A2 | waṭan | أَوْطَانٌ | أُحِبُّ وَطَنِي. | J'aime ma patrie.
 ar:presentation:laqab | لَقَبٌ | nom de famille | n | A2 | laqab | أَلْقَابٌ | مَا لَقَبُكَ؟ | Quel est ton nom de famille ?
 ar:presentation:mihna | مِهْنَةٌ | profession, métier | n | A2 | mihna | مِهَنٌ | مَا مِهْنَتُكَ؟ | Quelle est ta profession ?
-ar:presentation:mutazawwij | مُتَزَوِّجٌ | marié | adj | A2 | mutazawwij | مُتَزَوِّجَةٌ · مُتَزَوِّجُونَ | أَخِي مُتَزَوِّجٌ. | Mon frère est marié.
+ar:presentation:mutazawwij | مُتَزَوِّجٌ | marié ; marié à | adj | A2 | mutazawwij | مُتَزَوِّجَةٌ · مُتَزَوِّجُونَ | أَخِي مُتَزَوِّجٌ. | Mon frère est marié.
 ar:presentation:jinsiyya | جِنْسِيَّةٌ | nationalité | n | A2 | jinsiyya | جِنْسِيَّاتٌ | مَا جِنْسِيَّتُكَ؟ | Quelle est ta nationalité ?
 ar:presentation:mawlid | مَوْلِدٌ | lieu ou date de naissance | n | A2 | mawlid | مَوَالِدُ | مَوْلِدِي فِي وَهْرَانَ. | Mon lieu de naissance est Oran.
 ar:presentation:azab | أَعْزَبُ | célibataire | adj | A2 | aʿzab | عَزْبَاءُ · عُزَّابٌ | هُوَ شَابٌّ أَعْزَبُ. | C'est un jeune homme célibataire.
@@ -100,11 +102,24 @@ ar:presentation:indunisi | إِنْدُونِيسِيٌّ | indonésien | adj | 
 ar:presentation:malizi | مَالِيزِيٌّ | malaisien | adj | B1 | mālīzī | مَالِيزِيَّةٌ · مَالِيزِيُّونَ | زُرْتُ سُوقًا مَالِيزِيًّا قَدِيمًا. | J'ai visité un vieux marché malaisien.
 ar:presentation:suudi | سُعُودِيٌّ | saoudien | adj | B1 | suʿūdī | سُعُودِيَّةٌ · سُعُودِيُّونَ | التَّمْرُ السُّعُودِيُّ لَذِيذٌ. | Les dattes saoudiennes sont délicieuses.
 ar:presentation:filastini | فِلَسْطِينِيٌّ | palestinien | adj | B1 | filasṭīnī | فِلَسْطِينِيَّةٌ · فِلَسْطِينِيُّونَ | الزَّيْتُونُ الْفِلَسْطِينِيُّ مَعْرُوفٌ بِجَوْدَتِهِ. | L'olive palestinienne est connue pour sa qualité.
+ar:presentation:takallama-bi-talaqa | تَكَلَّمَ بِطَلَاقَةٍ | parler couramment | expr | B1 | takallama bi-ṭalāqa | - | تَكَلَّمَ الْأُسْتَاذُ بِطَلَاقَةٍ بِثَلَاثِ لُغَاتٍ. | Le professeur parlait couramment trois langues.
+ar:presentation:ism-awsat | اِسْمٌ أَوْسَطُ | deuxième prénom | expr | B1 | ism awsaṭ | - | أَكْتُبُ اِسْمِي الْأَوْسَطَ فِي الِاسْتِمَارَةِ. | J'écris mon deuxième prénom dans le formulaire.
+ar:presentation:hadaf-fi-al-hayah | هَدَفٌ فِي الْحَيَاةِ | but dans la vie | expr | B1 | hadaf fī al-ḥayāh | - | أَنْ أَصِيرَ طَبِيبًا هُوَ هَدَفِي فِي الْحَيَاةِ. | Devenir médecin est mon but dans la vie.
+ar:presentation:fi-al-ishrinat-min-umrih | فِي الْعِشْرِينَاتِ مِنْ عُمْرِهِ | dans la vingtaine | expr | B1 | fī al-ʿishrīnāt min ʿumrih | - | هُوَ شَابٌّ فِي الْعِشْرِينَاتِ مِنْ عُمْرِهِ. | C'est un jeune homme dans la vingtaine.
+ar:presentation:fi-ath-thalathinat-min-umriha | فِي الثَّلَاثِينَاتِ مِنْ عُمْرِهَا | dans la trentaine | expr | B1 | fī ath-thalāthīnāt min ʿumrihā | - | مُدَرِّسَتُنَا فِي الثَّلَاثِينَاتِ مِنْ عُمْرِهَا. | Notre professeure est dans la trentaine.
+ar:presentation:qabbala-ala-al-khaddayn | قَبَّلَ عَلَى الْخَدَّيْنِ | faire la bise | expr | B1 | qabbala ʿalā al-khaddayn | - | قَبَّلَتِ الْجَدَّةُ حَفِيدَهَا عَلَى الْخَدَّيْنِ. | La grand-mère a fait la bise à son petit-fils.
+ar:presentation:lukna-thaqila | لُكْنَةٌ ثَقِيلَةٌ | fort accent | expr | B1 | lukna thaqīla | - | تَكَلَّمَ الزَّائِرُ بِلُكْنَةٍ ثَقِيلَةٍ. | Le visiteur parlait avec un fort accent.
+ar:presentation:kana-milkan-li | كَانَ مِلْكًا لِ | appartenir à (être la propriété de) | expr | B1 | kāna milkan li | - | كَانَ هٰذَا الْبَيْتُ مِلْكًا لِجَدِّي. | Cette maison appartenait à mon grand-père.
 ar:frequence:antunna | أَنْتُنَّ | vous (pluriel féminin) | pron | B2 | antunna | - | أَنْتُنَّ مَدْعُوَّاتٌ إِلَى الْحَفْلِ. | Vous êtes invitées à la fête.
 ar:presentation:fia-umriyya | فِئَةٌ عُمْرِيَّةٌ | tranche d'âge | n | B2 | fiʾa ʿumriyya | فِئَاتٌ عُمْرِيَّةٌ | هٰذَا الْكِتَابُ لِلْفِئَةِ الْعُمْرِيَّةِ الصَّغِيرَةِ. | Ce livre s'adresse à la tranche d'âge des petits.
 ar:presentation:hala-ijtimaiyya | حَالَةٌ اِجْتِمَاعِيَّةٌ | situation de famille | n | B2 | ḥāla ijtimāʿiyya | - | مَا حَالَتُكَ الِاجْتِمَاعِيَّةُ؟ | Quelle est ta situation familiale ?
 ar:presentation:ibriyya | عِبْرِيَّةٌ | l'hébreu (langue) | n | B2 | ʿibriyya | - | كُتِبَتِ التَّوْرَاةُ بِالْعِبْرِيَّةِ. | La Torah a été écrite en hébreu.
 ar:presentation:farisi | فَارِسِيٌّ | persan | adj | B2 | fārisī | فَارِسِيَّةٌ · فُرْسٌ | كَتَبَ الشَّاعِرُ الْفَارِسِيُّ قَصَائِدَ جَمِيلَةً. | Le poète persan a écrit de beaux poèmes.
 ar:presentation:amazighi | أَمَازِيغِيٌّ | berbère, amazigh | adj | B2 | amāzīghī | أَمَازِيغِيَّةٌ · أَمَازِيغُ | يَتَكَلَّمُ جَدِّي اللُّغَةَ الْأَمَازِيغِيَّةَ. | Mon grand-père parle la langue berbère.
+ar:presentation:mukhataba-bi-la-alqab | مُخَاطَبَةٌ بِلَا أَلْقَابٍ | appel par le prénom, sans titres | expr | B2 | mukhāṭaba bi-lā alqāb | - | بَيْنَ الزُّمَلَاءِ مُخَاطَبَةٌ بِلَا أَلْقَابٍ. | Entre collègues, on s'appelle par le prénom.
+ar:presentation:mutaallim-dhati | مُتَعَلِّمٌ ذَاتِيٌّ | autodidacte | adj | C1 | mutaʿallim dhātī | مُتَعَلِّمَةٌ ذَاتِيَّةٌ · مُتَعَلِّمُونَ ذَاتِيُّونَ | جَدِّي مُتَعَلِّمٌ ذَاتِيٌّ تَعَلَّمَ الْقِرَاءَةَ وَحْدَهُ. | Mon grand-père est autodidacte : il a appris à lire seul.
+ar:presentation:jinsiyya-muzdawija | جِنْسِيَّةٌ مُزْدَوَجَةٌ | double nationalité | expr | C1 | jinsiyya muzdawija | - | يَحْمِلُ هٰذَا اللَّاعِبُ جِنْسِيَّةً مُزْدَوَجَةً. | Ce joueur a la double nationalité.
+ar:presentation:sighat-al-mukhataba | صِيغَةُ الْمُخَاطَبَةِ | formule d'appel, forme d'adresse | expr | C1 | ṣīghat al-mukhāṭaba | - | تَخْتَلِفُ صِيغَةُ الْمُخَاطَبَةِ بَيْنَ الرِّسَالَةِ الرَّسْمِيَّةِ وَالرِّسَالَةِ الْعَادِيَّةِ. | La formule d'appel diffère entre une lettre officielle et une lettre ordinaire.
+ar:presentation:sami | سَمِيٌّ | homonyme (personne de même nom) | n | C2 | samī | - | أَنَا سَمِيُّ جَدِّي. | Je porte le même nom que mon grand-père.
 `,
 );

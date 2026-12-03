@@ -1,0 +1,2 @@
+# Vrais homographes admis comme mots nouveaux : « mot arabe vocalisé | code de nature du mot nouveau ».
+# Même écriture qu'un mot du site, mais un autre mot (autre nature, autre sens).

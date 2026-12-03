@@ -1,0 +1,351 @@
+n	français	nature	niveau	thème anglais	anglais
+7625	prendre racine	expr	C1	nature	to take root
+7508	clairière	n	C2	nature	glade
+7511	bosquet	n	C2	nature	copse
+7518	vasière	n	C2	nature	mudflat
+7520	atoll	n	C2	nature	atoll
+7530	germination	n	C2	nature	germination
+7537	verdoyant	adj	C2	nature	verdant
+7570	océanique	adj	C2	nature	oceanic
+7571	épicéa	n	C2	nature	spruce
+7574	acajou	n	C2	nature	mahogany
+7575	cyprès	n	C2	nature	cypress
+7576	séquoia	n	C2	nature	redwood
+7577	magnolia	n	C2	nature	magnolia
+7578	tilleul	n	C2	nature	linden
+7583	aquaculture	n	C2	nature	aquaculture
+7588	sycomore	n	C2	nature	sycamore
+7589	tempête de feu ; tollé	n	C2	nature	firestorm
+7590	primevère	n	C2	nature	primrose
+7591	paillis	n	C2	nature	mulch
+7592	varech	n	C2	nature	kelp
+7593	ciguë	n	C2	nature	hemlock
+7594	aster	n	C2	nature	aster
+7596	arboretum	n	C2	nature	arboretum
+7598	herbacé	adj	C2	nature	herbaceous
+7599	jute	n	C2	nature	jute
+7600	sylvestre	adj	C2	nature	sylvan
+7601	fougère	n	C2	nature	bracken
+7602	lichen	n	C2	nature	lichen
+7608	noyer blanc d'Amérique	n	C2	nature	hickory
+7613	spore	n	C2	nature	spore
+7619	palissandre	n	C2	nature	rosewood
+7621	aulne	n	C2	nature	alder
+11628	ajout ; addition	n	A2	noms	addition
+11629	inconvénient, désavantage	n	A2	noms	disadvantage
+11640	superstar	n	A2	noms	superstar
+11634	commodité, praticité	n	B1	noms	convenience
+11636	amusement	n	B1	noms	amusement
+11638	bric-à-brac, camelote	n	B1	noms	junk
+11641	président (d'une réunion, d'une société)	n	B1	noms	chairman
+11646	charme	n	B1	noms	charm
+11663	triomphe	n	B1	noms	triumph
+11666	attrait, charme	n	B2	noms	attractiveness
+11667	disponibilité	n	B2	noms	availability
+11669	gros morceau	n	B2	noms	chunk
+11672	complexité	n	B2	noms	complexity
+11674	exactitude, justesse	n	B2	noms	correctness
+11675	désapprobation	n	B2	noms	disapproval
+11683	éblouissement ; regard furieux	n	B2	noms	glare
+11684	directive, ligne directrice	n	B2	noms	guideline
+11685	tas	n	B2	noms	heap
+11686	hésitation	n	B2	noms	hesitation
+11694	murmure	n	B2	noms	murmur
+11695	nouveauté	n	B2	noms	novelty
+11704	cliquetis ; hochet	n	B2	noms	rattle
+11715	moment choisi, minutage	n	B2	noms	timing
+11718	variation	n	B2	noms	variation
+11719	épave	n	B2	noms	wreck
+11774	paillettes ; scintillement	n	B2	noms	glitter
+11797	bip	n	B2	noms	beep
+11972	pépite ; nugget	n	B2	noms	nugget
+12035	zigzag	n	B2	noms	zigzag
+11678	duplication, double emploi	n	C1	noms	duplication
+11691	idée fausse	n	C1	noms	misconception
+11697	chevauchement	n	C1	noms	overlap
+11700	aspect pratique	n	C1	noms	practicality
+11702	proximité	n	C1	noms	proximity
+11707	affaissement	n	C1	noms	sag
+11709	simplification	n	C1	noms	simplification
+11711	enjeu ; piquet	n	C1	noms	stake
+11714	subdivision	n	C1	noms	subdivision
+11716	coup sec, traction	n	C1	noms	tug
+11717	scintillement, pétillement	n	C1	noms	twinkle
+11727	ampleur, magnitude	n	C1	noms	magnitude
+11734	progression	n	C1	noms	progression
+11735	activation	n	C1	noms	activation
+11737	cran, encoche	n	C1	noms	notch
+11738	variante	n	C1	noms	variant
+11741	pertinence	n	C1	noms	relevance
+11748	instabilité	n	C1	noms	instability
+11750	effervescence, agitation	n	C1	noms	hustle
+11754	validation	n	C1	noms	validation
+11756	moment critique ; craquement	n	C1	noms	crunch
+11762	blague ; bâillon	n	C1	noms	gag
+11765	brutalité	n	C1	noms	brutality
+11767	compatibilité	n	C1	noms	compatibility
+11770	toile de fond	n	C1	noms	backdrop
+11775	virée, frénésie	n	C1	noms	spree
+11778	mauvais usage, abus	n	C1	noms	misuse
+11779	lieu où se trouve quelqu'un	n	C1	noms	whereabouts
+11783	premier plan	n	C1	noms	forefront
+11784	initiation	n	C1	noms	initiation
+11791	expiration	n	C1	noms	expiration
+11800	grabuge, pagaille	n	C1	noms	mayhem
+11816	débordement, trop-plein	n	C1	noms	overflow
+11819	bave ; substance gluante	n	C1	noms	slime
+11823	répit	n	C1	noms	respite
+11824	pagaille, fiasco	n	C1	noms	shambles
+11825	bouleversement	n	C1	noms	upheaval
+11826	simplicité	n	C1	noms	simplicity
+11831	stratagème	n	C1	noms	ploy
+11833	examen minutieux	n	C1	noms	scrutiny
+11835	flatterie	n	C1	noms	flattery
+11836	formalité	n	C1	noms	formality
+11837	quête	n	C1	noms	quest
+11839	spécification, cahier des charges	n	C1	noms	specification
+11841	manque d'air ; caractère guindé	n	C1	noms	stuffiness
+11842	vacillement, lueur	n	C1	noms	flicker
+11844	pitreries, singeries	n	C1	noms	antics
+11845	détriment	n	C1	noms	detriment
+11848	renommée	n	C1	noms	renown
+11849	crédibilité	n	C1	noms	credibility
+11851	manœuvre	n	C1	noms	manoeuvre
+11876	tactique	n	C1	noms	tactic
+11905	dévastation	n	C1	noms	devastation
+11914	fiasco	n	C1	noms	fiasco
+11931	dessous	n	C1	noms	underside
+11936	teinte, nuance	n	C1	noms	tint
+11942	agrandissement	n	C1	noms	enlargement
+11975	coup de chance	n	C1	noms	fluke
+11977	bévue, gaffe	n	C1	noms	blunder
+11979	exhaustivité, complétude	n	C1	noms	completeness
+11980	inaction	n	C1	noms	inaction
+11987	subtilité	n	C1	noms	subtlety
+11991	réactivité	n	C1	noms	responsiveness
+11992	satiété ; plénitude, ampleur	n	C1	noms	fullness
+11993	report, ajournement	n	C1	noms	postponement
+11994	régularité	n	C1	noms	regularity
+11999	ambiance	n	C1	noms	ambience
+12002	normalité	n	C1	noms	normality
+12003	splendeur	n	C1	noms	splendour
+12006	étrangeté, bizarrerie	n	C1	noms	weirdness
+12014	bruit sourd	n	C1	noms	thud
+12015	ajout de dernière minute	n	C1	noms	afterthought
+12030	rapidité, vivacité	n	C1	noms	quickness
+12038	imperfection	n	C1	noms	imperfection
+12043	rugosité ; brutalité	n	C1	noms	roughness
+12050	inexactitude	n	C1	noms	inaccuracy
+11739	désignation, appellation	n	C2	noms	designation
+11752	totalité	n	C2	noms	entirety
+11755	réaction hostile, levée de boucliers	n	C2	noms	backlash
+11764	affinité	n	C2	noms	affinity
+11780	discrétion, furtivité	n	C2	noms	stealth
+11782	enrichissement	n	C2	noms	enrichment
+11786	régression	n	C2	noms	regression
+11788	différenciation	n	C2	noms	differentiation
+11790	commencement ; remise des diplômes	n	C2	noms	commencement
+11794	convergence	n	C2	noms	convergence
+11799	clé de voûte	n	C2	noms	keystone
+11801	imposture, simulacre	n	C2	noms	sham
+11803	faisabilité	n	C2	noms	feasibility
+11805	précurseur, signe avant-coureur	n	C2	noms	precursor
+11806	viabilité	n	C2	noms	viability
+11808	continuum	n	C2	noms	continuum
+11810	parité	n	C2	noms	parity
+11814	péril	n	C2	noms	peril
+11820	variabilité	n	C2	noms	variability
+11821	attribution	n	C2	noms	attribution
+11829	menus détails	n	C2	noms	minutiae
+11846	fragmentation, morcellement	n	C2	noms	fragmentation
+11853	présence physique	n	C2	noms	physicality
+11855	fac-similé	n	C2	noms	facsimile
+11856	prédilection	n	C2	noms	predilection
+11857	justification, réhabilitation	n	C2	noms	vindication
+11858	férocité	n	C2	noms	ferocity
+11859	dénonciation	n	C2	noms	denunciation
+11860	réquisition	n	C2	noms	requisition
+11861	imposition ; abus	n	C2	noms	imposition
+11862	provocation	n	C2	noms	provocation
+11863	liasse ; gerbe	n	C2	noms	sheaf
+11864	prolifération	n	C2	noms	proliferation
+11865	cajolerie, flatterie	n	C2	noms	blandishment
+11867	grief, doléance	n	C2	noms	grievance
+11868	résidu	n	C2	noms	residue
+11869	dispersion	n	C2	noms	dispersal
+11870	omniprésence	n	C2	noms	pervasiveness
+11871	notoriété (souvent négative)	n	C2	noms	notoriety
+11873	champ de mines ; terrain miné	n	C2	noms	minefield
+11874	cristallisation	n	C2	noms	crystallisation
+11878	babiole, colifichet	n	C2	noms	bauble
+11880	fluctuation	n	C2	noms	fluctuation
+11883	anonymat	n	C2	noms	anonymity
+11884	médiocrité	n	C2	noms	mediocrity
+11885	opacité	n	C2	noms	opacity
+11886	piédestal	n	C2	noms	pedestal
+11887	objets éphémères	n	C2	noms	ephemera
+11888	opulence	n	C2	noms	opulence
+11889	édification	n	C2	noms	edification
+11892	conciliation	n	C2	noms	conciliation
+11893	idée préconçue	n	C2	noms	preconception
+11895	aberration	n	C2	noms	aberration
+11896	bannissement	n	C2	noms	banishment
+11899	quelques notions	n	C2	noms	smattering
+11902	bagatelle ; diplomate (dessert)	n	C2	noms	trifle
+11903	légion, multitude	n	C2	noms	legion
+11904	incongruité	n	C2	noms	incongruity
+11906	ennemi juré, némésis	n	C2	noms	nemesis
+11909	approximation	n	C2	noms	approximation
+11910	état de préparation	n	C2	noms	preparedness
+11912	résurgence, renouveau	n	C2	noms	resurgence
+11913	carnage	n	C2	noms	carnage
+11916	effusion de sang	n	C2	noms	bloodshed
+11918	cohésion	n	C2	noms	cohesion
+11920	élément remarquable	n	C2	noms	standout
+11921	coercition, contrainte	n	C2	noms	coercion
+11922	prétexte	n	C2	noms	pretext
+11925	orbe, globe	n	C2	noms	orb
+11929	point fort	n	C2	noms	forte
+11930	pléthore	n	C2	noms	plethora
+11932	anéantissement	n	C2	noms	annihilation
+11933	présomption	n	C2	noms	presumption
+11934	spécificité	n	C2	noms	specificity
+11935	synergie	n	C2	noms	synergy
+11937	bouffée, relent	n	C2	noms	whiff
+11938	calibre ; envergure	n	C2	noms	calibre
+11939	débâcle, fiasco	n	C2	noms	debacle
+11945	multiplicateur	n	C2	noms	multiplier
+11946	assaut, déferlement	n	C2	noms	onslaught
+11947	réapparition, récurrence	n	C2	noms	recurrence
+11949	truc, astuce publicitaire	n	C2	noms	gimmick
+11950	travail préparatoire	n	C2	noms	groundwork
+11951	fléau	n	C2	noms	scourge
+11952	tangente ; digression	n	C2	noms	tangent
+11953	facette	n	C2	noms	facet
+11954	boule de feu	n	C2	noms	fireball
+11956	empressement	n	C2	noms	alacrity
+11957	cacophonie	n	C2	noms	cacophony
+11961	dissonance	n	C2	noms	dissonance
+11962	harangue	n	C2	noms	harangue
+11963	heureux hasard	n	C2	noms	serendipity
+11964	tirade	n	C2	noms	tirade
+11966	anathème ; abomination	n	C2	noms	anathema
+11967	antagonisme	n	C2	noms	antagonism
+11969	mastodonte	n	C2	noms	behemoth
+11971	convivialité	n	C2	noms	conviviality
+11976	porte-malheur, mauvais sort	n	C2	noms	jinx
+11981	contrepoint	n	C2	noms	counterpoint
+11996	attirail	n	C2	noms	paraphernalia
+11997	filigrane	n	C2	noms	watermark
+11998	juxtaposition	n	C2	noms	juxtaposition
+12004	dissimulation	n	C2	noms	concealment
+12005	effacement	n	C2	noms	erasure
+12007	applicabilité	n	C2	noms	applicability
+12011	inéluctabilité	n	C2	noms	inevitability
+12013	portabilité	n	C2	noms	portability
+12016	asymétrie	n	C2	noms	asymmetry
+12019	litanie	n	C2	noms	litany
+12020	primauté	n	C2	noms	primacy
+12021	chahut, grabuge	n	C2	noms	ruckus
+12023	perversion, déformation	n	C2	noms	perversion
+12024	infamie	n	C2	noms	infamy
+12025	salve	n	C2	noms	salvo
+12026	adéquation, suffisance	n	C2	noms	adequacy
+12027	prévisibilité	n	C2	noms	predictability
+12028	jet ; sursaut	n	C2	noms	spurt
+12029	interconnexion	n	C2	noms	interconnection
+12031	robustesse	n	C2	noms	robustness
+12032	nuance, pointe	n	C2	noms	tinge
+12034	espace réservé, substitut	n	C2	noms	placeholder
+12036	dynamisme	n	C2	noms	dynamism
+12037	surabondance	n	C2	noms	glut
+12039	implosion	n	C2	noms	implosion
+12040	intensification	n	C2	noms	intensification
+12042	modalité	n	C2	noms	modality
+12045	multiplicité	n	C2	noms	multiplicity
+12046	insuffisance	n	C2	noms	inadequacy
+12047	magnificence	n	C2	noms	magnificence
+12051	ton monocorde	n	C2	noms	monotone
+12054	hétérogénéité	n	C2	noms	heterogeneity
+12055	immédiateté	n	C2	noms	immediacy
+12056	poil (de brosse)	n	C2	noms	bristle
+12057	pays des rêves	n	C2	noms	dreamland
+12058	inconvenance	n	C2	noms	impropriety
+12059	incompatibilité	n	C2	noms	incompatibility
+3020	qui a faim	adj	A1	nourriture	hungry
+3021	qui a soif	adj	A1	nourriture	thirsty
+3029	dessert	n	A1	nourriture	dessert
+3083	bonbons	n	A1	nourriture	sweets
+3026	commander	v	A2	nourriture	to order
+3101	boîte de conserve	n	A2	nourriture	tin
+3124	œufs brouillés	n	A2	nourriture	scrambled eggs
+3141	pamplemousse	n	A2	nourriture	grapefruit
+3143	clémentine	n	A2	nourriture	clementine
+3151	maïs doux	n	A2	nourriture	sweetcorn
+3169	beignet	n	A2	nourriture	doughnut
+3181	bagel	n	A2	nourriture	bagel
+3186	muesli	n	A2	nourriture	muesli
+3202	jambon	n	A2	nourriture	ham
+3335	compote de pommes	n	A2	nourriture	apple sauce
+3350	petit pain	n	A2	nourriture	bread roll
+3360	glace à l'eau, sucette glacée	n	A2	nourriture	ice lolly
+3362	bâtonnets de poisson pané	n	A2	nourriture	fish fingers
+3363	poisson-frites	n	A2	nourriture	fish and chips
+3364	croquette de poulet	n	A2	nourriture	chicken nugget
+3366	pomme de terre au four (en robe des champs)	n	A2	nourriture	jacket potato
+3373	toast au fromage fondu	n	A2	nourriture	cheese on toast
+3377	club-sandwich	n	A2	nourriture	club sandwich
+3418	pain de mie en tranches	n	A2	nourriture	sliced bread
+3426	quiche	n	A2	nourriture	quiche
+3428	sucette	n	A2	nourriture	lollipop
+3435	haricots blancs à la sauce tomate	n	A2	nourriture	baked beans
+3444	steak haché (en burger)	n	A2	nourriture	beefburger
+3459	cheeseburger	n	A2	nourriture	cheeseburger
+3034	une pincée de	expr	B1	nourriture	a pinch of
+3057	courgette	n	B1	nourriture	courgette
+3092	halal	adj	B1	nourriture	halal
+3108	plat à four	n	B1	nourriture	oven dish
+3109	cuire à la vapeur	v	B1	nourriture	steam
+3114	framboise	n	B1	nourriture	raspberry
+3131	cabillaud, morue	n	B1	nourriture	cod
+3132	maquereau	n	B1	nourriture	mackerel
+3133	truite	n	B1	nourriture	trout
+3152	artichaut	n	B1	nourriture	artichoke
+3153	asperges	n	B1	nourriture	asparagus
+3179	raviole, boulette de pâte	n	B1	nourriture	dumpling
+3185	granola	n	B1	nourriture	granola
+3197	galette de pain	n	B1	nourriture	flatbread
+3206	bacon, lard	n	B1	nourriture	bacon
+3210	porc (viande)	n	B1	nourriture	pork
+3301	margarine	n	B1	nourriture	margarine
+3322	colorant alimentaire	n	B1	nourriture	food colouring
+3323	herbes de Provence, mélange d'herbes	n	B1	nourriture	mixed herbs
+3327	tomates concassées	n	B1	nourriture	chopped tomatoes
+3330	pesto	n	B1	nourriture	pesto
+3333	sauce tartare	n	B1	nourriture	tartare sauce
+3334	sauce à la menthe	n	B1	nourriture	mint sauce
+3343	guacamole	n	B1	nourriture	guacamole
+3344	galette de riz	n	B1	nourriture	rice cake
+3345	gressin	n	B1	nourriture	breadstick
+3346	croûton	n	B1	nourriture	crouton
+3348	pain de seigle	n	B1	nourriture	rye bread
+3352	viennoiserie danoise	n	B1	nourriture	Danish pastry
+3354	cake aux fruits confits	n	B1	nourriture	fruit cake
+3356	gâteau roulé	n	B1	nourriture	Swiss roll
+3361	esquimau	n	B1	nourriture	choc ice
+3369	quartiers de pommes de terre au four	n	B1	nourriture	potato wedges
+3371	hachis Parmentier (à l'agneau)	n	B1	nourriture	shepherd's pie
+3372	haricots blancs à la tomate sur pain grillé	n	B1	nourriture	beans on toast
+3374	bonbons durs, berlingots	n	B1	nourriture	boiled sweets
+3376	garniture de sandwich	n	B1	nourriture	sandwich filling
+3378	rôti du dimanche	n	B1	nourriture	Sunday roast
+3384	amuse-bouches, bouchées à manger avec les doigts	n	B1	nourriture	finger food
+3385	aliments diététiques, produits bio	n	B1	nourriture	health food
+3388	œufs de poules élevées en plein air	n	B1	nourriture	free-range eggs
+3392	pilon (de volaille)	n	B1	nourriture	drumstick
+3393	bœuf haché	n	B1	nourriture	beef mince
+3396	gigot d'agneau	n	B1	nourriture	leg of lamb
+3398	croquette de poisson	n	B1	nourriture	fish cake
+3399	cocktail de crevettes	n	B1	nourriture	prawn cocktail
+3401	farine à levure incorporée	n	B1	nourriture	self-raising flour
+3410	fromage blanc granuleux	n	B1	nourriture	cottage cheese

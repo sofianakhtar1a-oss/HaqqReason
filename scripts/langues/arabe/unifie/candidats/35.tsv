@@ -1,0 +1,351 @@
+n	français	nature	niveau	thème anglais	anglais
+5644	de pointe, high-tech	adj	B2	sciences	high-tech
+5657	transistor	n	B2	sciences	transistor
+5662	configuration, installation	n	B2	sciences	setup
+5932	papier de tournesol	n	B2	sciences	litmus paper
+5939	non-métal	n	B2	sciences	non-metal
+5974	dynamo	n	B2	sciences	dynamo
+5976	supersonique	adj	B2	sciences	supersonic
+5988	hologramme	n	B2	sciences	hologram
+6014	éclipse de lune	n	B2	sciences	lunar eclipse
+6015	éclipse de soleil	n	B2	sciences	solar eclipse
+5477	génome	n	C1	sciences	genome
+5488	déboguer	v	C1	sciences	to debug
+5489	chiffrer	v	C1	sciences	to encrypt
+5490	simuler	v	C1	sciences	to simulate
+5512	cellule souche	n	C1	sciences	stem cell
+5516	percée, avancée	n	C1	sciences	breakthrough
+5529	robotique	n	C1	sciences	robotics
+5530	apprentissage automatique	n	C1	sciences	machine learning
+5548	neurosciences	n	C1	sciences	neuroscience
+5555	boîte de Petri	n	C1	sciences	petri dish
+5561	généticien	n	C1	sciences	geneticist
+5562	botanique	n	C1	sciences	botany
+5564	zoologie	n	C1	sciences	zoology
+5565	zoologiste	n	C1	sciences	zoologist
+5567	champ magnétique	n	C1	sciences	magnetic field
+5568	proton	n	C1	sciences	proton
+5569	neutron	n	C1	sciences	neutron
+5570	noyau	n	C1	sciences	nucleus
+5571	sélection naturelle	n	C1	sciences	natural selection
+5573	enzyme	n	C1	sciences	enzyme
+5575	mutation	n	C1	sciences	mutation
+5580	oxydation	n	C1	sciences	oxidation
+5584	longueur d'onde	n	C1	sciences	wavelength
+5588	optique	n	C1	sciences	optics
+5589	physique quantique	n	C1	sciences	quantum physics
+5596	supernova	n	C1	sciences	supernova
+5597	nébuleuse	n	C1	sciences	nebula
+5604	biotechnologie	n	C1	sciences	biotechnology
+5605	génie génétique	n	C1	sciences	genetic engineering
+5607	jeu de données	n	C1	sciences	data set
+5610	théorème	n	C1	sciences	theorem
+5613	lauréat	n	C1	sciences	laureate
+5615	sciences appliquées	n	C1	sciences	applied science
+5616	science fondamentale	n	C1	sciences	pure science
+5620	sciences de la Terre	n	C1	sciences	earth sciences
+5636	compression	n	C1	sciences	compression
+5639	décomposition	n	C1	sciences	decomposition
+5641	fonctionnalité	n	C1	sciences	functionality
+5642	gravitation	n	C1	sciences	gravitation
+5646	inerte	adj	C1	sciences	inert
+5652	prédictif	adj	C1	sciences	predictive
+5653	quantifier	v	C1	sciences	to quantify
+5655	radium	n	C1	sciences	radium
+5656	solvant	n	C1	sciences	solvent
+5660	valve, soupape	n	C1	sciences	valve
+5663	thermique	adj	C1	sciences	thermal
+5664	platine	n	C1	sciences	platinum
+5666	vecteur	n	C1	sciences	vector
+5669	plasma	n	C1	sciences	plasma
+5670	composite	adj	C1	sciences	composite
+5673	sodium	n	C1	sciences	sodium
+5678	extraction	n	C1	sciences	extraction
+5680	lunaire	adj	C1	sciences	lunar
+5681	neuronal	adj	C1	sciences	neural
+5683	aérospatiale (industrie)	n	C1	sciences	aerospace
+5684	quantitatif	adj	C1	sciences	quantitative
+5685	hydraulique	adj	C1	sciences	hydraulic
+5687	infrarouge	adj	C1	sciences	infrared
+5689	absorption	n	C1	sciences	absorption
+5692	zinc	n	C1	sciences	zinc
+5693	mutant	n	C1	sciences	mutant
+5695	traceur, outil de suivi	n	C1	sciences	tracker
+5696	bande passante	n	C1	sciences	bandwidth
+5698	alliage	n	C1	sciences	alloy
+5702	connectivité	n	C1	sciences	connectivity
+5703	lithium	n	C1	sciences	lithium
+5705	titane	n	C1	sciences	titanium
+5709	astronomique	adj	C1	sciences	astronomical
+5713	logiciel malveillant	n	C1	sciences	malware
+5720	expérimentation	n	C1	sciences	experimentation
+5723	soluble	adj	C1	sciences	soluble
+5725	accélérateur	n	C1	sciences	accelerator
+5727	convertisseur	n	C1	sciences	converter
+5741	pendule, balancier	n	C1	sciences	pendulum
+5742	disséquer	v	C1	sciences	to dissect
+5745	anthropologie	n	C1	sciences	anthropology
+5746	anthropologue	n	C1	sciences	anthropologist
+5752	automatiser	v	C1	sciences	to automate
+5776	embryon	n	C1	sciences	embryo
+5802	suppression	n	C1	sciences	deletion
+5819	inertie	n	C1	sciences	inertia
+5820	neurone	n	C1	sciences	neuron
+5823	naturaliste	n	C1	sciences	naturalist
+5828	corrosif	adj	C1	sciences	corrosive
+5830	aéronautique	n	C1	sciences	aeronautics
+5833	personne interrogée	n	C1	sciences	respondent
+5835	flux d'air	n	C1	sciences	airflow
+5843	polygone	n	C1	sciences	polygon
+5844	sous-produit	n	C1	sciences	by-product
+5846	métamorphose	n	C1	sciences	metamorphosis
+5848	concave	adj	C1	sciences	concave
+5853	travail de terrain	n	C1	sciences	fieldwork
+5861	encoder, coder	v	C1	sciences	to encode
+5863	quotient	n	C1	sciences	quotient
+5864	semé	adj	C1	sciences	sown
+5872	microprocesseur	n	C1	sciences	microprocessor
+5878	radioactivité	n	C1	sciences	radioactivity
+5891	hexagone	n	C1	sciences	hexagon
+5919	mitochondrie	n	C1	sciences	mitochondrion
+5921	cytoplasme	n	C1	sciences	cytoplasm
+5924	étamine	n	C1	sciences	stamen
+5927	marsupial	n	C1	sciences	marsupial
+5929	symbiose	n	C1	sciences	symbiosis
+5930	décomposeur	n	C1	sciences	decomposer
+5933	réactif	n	C1	sciences	reactant
+5935	isotope	n	C1	sciences	isotope
+5937	liaison covalente	n	C1	sciences	covalent bond
+5938	liaison ionique	n	C1	sciences	ionic bond
+5940	joule	n	C1	sciences	joule
+5941	newton	n	C1	sciences	newton
+5944	électroaimant	n	C1	sciences	electromagnet
+5948	demi-vie, période radioactive	n	C1	sciences	half-life
+5953	rotatif	adj	C1	sciences	rotary
+5954	biomédical	adj	C1	sciences	biomedical
+5957	rotor	n	C1	sciences	rotor
+5958	chlorure	n	C1	sciences	chloride
+5959	directionnel	adj	C1	sciences	directional
+5960	charge utile	n	C1	sciences	payload
+5971	sélecteur	n	C1	sciences	selector
+5975	cyclique	adj	C1	sciences	cyclic
+5983	peroxyde ; eau oxygénée	n	C1	sciences	peroxide
+5990	humanoïde	adj	C1	sciences	humanoid
+5993	sous-groupe	n	C1	sciences	subgroup
+5996	hertz	n	C1	sciences	hertz
+6018	(se) solidifier	v	C1	sciences	to solidify
+6020	astrophysique	n	C1	sciences	astrophysics
+6026	bionique	adj	C1	sciences	bionic
+5549	quantique	adj	C2	sciences	quantum
+5679	récepteur	n	C2	sciences	receptor
+5691	résonance	n	C2	sciences	resonance
+5694	polymère	n	C2	sciences	polymer
+5699	orbital	adj	C2	sciences	orbital
+5700	électromagnétique	adj	C2	sciences	electromagnetic
+5706	semi-conducteur	n	C2	sciences	semiconductor
+5707	sous-ensemble	n	C2	sciences	subset
+5714	balistique	adj	C2	sciences	ballistic
+5715	corrosion	n	C2	sciences	corrosion
+5716	formulation	n	C2	sciences	formulation
+5722	propulsion	n	C2	sciences	propulsion
+5728	éther	n	C2	sciences	ether
+5729	latex	n	C2	sciences	latex
+5731	coefficient	n	C2	sciences	coefficient
+5732	nombre entier	n	C2	sciences	integer
+5733	compresseur	n	C2	sciences	compressor
+5734	cobalt	n	C2	sciences	cobalt
+5735	compilateur	n	C2	sciences	compiler
+5736	pigment	n	C2	sciences	pigment
+5737	poreux	adj	C2	sciences	porous
+5738	saturation	n	C2	sciences	saturation
+5739	métadonnées	n	C2	sciences	metadata
+5748	numérisation	n	C2	sciences	digitisation
+5749	locomotion	n	C2	sciences	locomotion
+5750	émettre une hypothèse	v	C2	sciences	to hypothesise
+5751	stratosphère	n	C2	sciences	stratosphere
+5753	anthropologique	adj	C2	sciences	anthropological
+5754	distiller	v	C2	sciences	to distil
+5755	distillation	n	C2	sciences	distillation
+5756	méthodologie	n	C2	sciences	methodology
+5757	méthodologique	adj	C2	sciences	methodological
+5758	corrélation	n	C2	sciences	correlation
+5759	électrode	n	C2	sciences	electrode
+5760	cosmique	adj	C2	sciences	cosmic
+5761	qualitatif	adj	C2	sciences	qualitative
+5762	informatiser	v	C2	sciences	to computerise
+5764	vestigial, résiduel	adj	C2	sciences	vestigial
+5765	gravitationnel	adj	C2	sciences	gravitational
+5766	sulfurique	adj	C2	sciences	sulphuric
+5769	vortex, tourbillon	n	C2	sciences	vortex
+5770	collisionneur	n	C2	sciences	collider
+5771	télescopique	adj	C2	sciences	telescopic
+5772	élasticité	n	C2	sciences	elasticity
+5773	graphite	n	C2	sciences	graphite
+5774	étalonnage	n	C2	sciences	calibration
+5775	cognition	n	C2	sciences	cognition
+5777	interstellaire	adj	C2	sciences	interstellar
+5778	exponentiel	adj	C2	sciences	exponential
+5781	photon	n	C2	sciences	photon
+5782	filtration	n	C2	sciences	filtration
+5783	latence	n	C2	sciences	latency
+5784	fermentation	n	C2	sciences	fermentation
+5787	modulation	n	C2	sciences	modulation
+5789	amplitude	n	C2	sciences	amplitude
+5790	analogique	adj	C2	sciences	analogue
+5791	entropie	n	C2	sciences	entropy
+5792	hélice, spirale	n	C2	sciences	helix
+5793	sociologique	adj	C2	sciences	sociological
+5794	alcalin	adj	C2	sciences	alkaline
+5795	fluorure ; fluor (dentifrice)	n	C2	sciences	fluoride
+5797	phosphore	n	C2	sciences	phosphorus
+5798	cyanure	n	C2	sciences	cyanide
+5799	fluorescence	n	C2	sciences	fluorescence
+5801	arsenic	n	C2	sciences	arsenic
+5804	micrologiciel	n	C2	sciences	firmware
+5805	inorganique	adj	C2	sciences	inorganic
+5806	convection	n	C2	sciences	convection
+5808	biochimique	adj	C2	sciences	biochemical
+5809	nomenclature	n	C2	sciences	nomenclature
+5810	acidité	n	C2	sciences	acidity
+5811	aérodynamique	adj	C2	sciences	aerodynamic
+5812	algébrique	adj	C2	sciences	algebraic
+5814	cosmologie	n	C2	sciences	cosmology
+5817	catalytique	adj	C2	sciences	catalytic
+5821	singularité	n	C2	sciences	singularity
+5822	aqueux	adj	C2	sciences	aqueous
+5824	d'observation	adj	C2	sciences	observational
+5825	astral	adj	C2	sciences	astral
+5826	viscosité	n	C2	sciences	viscosity
+5827	schématique	adj	C2	sciences	schematic
+5829	pneumatique	adj	C2	sciences	pneumatic
+5834	ultrasonique	adj	C2	sciences	ultrasonic
+5836	taxonomie, classification	n	C2	sciences	taxonomy
+5837	cellulose	n	C2	sciences	cellulose
+5838	dilution	n	C2	sciences	dilution
+5842	quark	n	C2	sciences	quark
+5845	cathode	n	C2	sciences	cathode
+5847	basalte	n	C2	sciences	basalt
+5850	eugénisme	n	C2	sciences	eugenics
+5851	formaldéhyde	n	C2	sciences	formaldehyde
+5852	fractale	n	C2	sciences	fractal
+5855	oscillation	n	C2	sciences	oscillation
+5856	plasticité	n	C2	sciences	plasticity
+5857	salinité	n	C2	sciences	salinity
+5858	solubilité	n	C2	sciences	solubility
+5859	résistance à la traction	n	C2	sciences	tensile strength
+5860	flottabilité ; dynamisme	n	C2	sciences	buoyancy
+5862	obsidienne	n	C2	sciences	obsidian
+5865	métallurgie	n	C2	sciences	metallurgy
+5868	gypse	n	C2	sciences	gypsum
+5869	grossissement	n	C2	sciences	magnification
+5870	symbiotique	adj	C2	sciences	symbiotic
+5871	concentrique	adj	C2	sciences	concentric
+5873	perméabilité	n	C2	sciences	permeability
+5874	propergol, gaz propulseur	n	C2	sciences	propellant
+5876	cryptographie	n	C2	sciences	cryptography
+5879	luminosité	n	C2	sciences	luminosity
+5880	caractère aléatoire	n	C2	sciences	randomness
+5881	biosphère	n	C2	sciences	biosphere
+5882	émulsion	n	C2	sciences	emulsion
+5883	superstructure	n	C2	sciences	superstructure
+5885	océanographie	n	C2	sciences	oceanography
+5887	condenseur, condensateur	n	C2	sciences	condenser
+5888	valeur aberrante ; cas à part	n	C2	sciences	outlier
+5889	parallaxe	n	C2	sciences	parallax
+5890	torsion	n	C2	sciences	torsion
+5892	neutrino	n	C2	sciences	neutrino
+5893	quantification	n	C2	sciences	quantification
+5894	hydrologie	n	C2	sciences	hydrology
+5896	neurotransmetteur	n	C2	sciences	neurotransmitter
+5897	ethnographie	n	C2	sciences	ethnography
+5898	interplanétaire	adj	C2	sciences	interplanetary
+5899	avionique	n	C2	sciences	avionics
+5901	entomologie	n	C2	sciences	entomology
+5904	cosmologique	adj	C2	sciences	cosmological
+5905	acétone	n	C2	sciences	acetone
+5906	étalonner, calibrer	v	C2	sciences	to calibrate
+5907	chloroforme	n	C2	sciences	chloroform
+5908	ferreux	adj	C2	sciences	ferrous
+5909	osmose	n	C2	sciences	osmosis
+5910	parabolique	adj	C2	sciences	parabolic
+5912	cryogénique	adj	C2	sciences	cryogenic
+5913	transgénique	adj	C2	sciences	transgenic
+5914	point d'appui, pivot	n	C2	sciences	fulcrum
+5915	perméable	adj	C2	sciences	permeable
+5916	vol spatial	n	C2	sciences	spaceflight
+5918	minéralogie	n	C2	sciences	mineralogy
+5922	ribosome	n	C2	sciences	ribosome
+5925	sépale	n	C2	sciences	sepal
+5931	soluté	n	C2	sciences	solute
+5936	valence	n	C2	sciences	valency
+5952	substrat	n	C2	sciences	substrate
+5955	instrumentation	n	C2	sciences	instrumentation
+5956	radial	adj	C2	sciences	radial
+5961	spectroscopie	n	C2	sciences	spectroscopy
+5962	transversal	adj	C2	sciences	transverse
+5963	silice	n	C2	sciences	silica
+5965	tubulaire	adj	C2	sciences	tubular
+5966	segmentation	n	C2	sciences	segmentation
+5967	de rotation, rotatif	adj	C2	sciences	rotational
+5968	sommet (d'un angle, d'une figure)	n	C2	sciences	vertex
+5969	topologie	n	C2	sciences	topology
+5972	palladium	n	C2	sciences	palladium
+5973	condensateur	n	C2	sciences	capacitor
+5977	morphologique	adj	C2	sciences	morphological
+5978	impédance	n	C2	sciences	impedance
+5979	axial	adj	C2	sciences	axial
+5980	acétate	n	C2	sciences	acetate
+5981	conductivité	n	C2	sciences	conductivity
+5982	chrome	n	C2	sciences	chromium
+5984	tungstène	n	C2	sciences	tungsten
+5985	amplification	n	C2	sciences	amplification
+5986	polynôme	n	C2	sciences	polynomial
+5987	manganèse	n	C2	sciences	manganese
+5989	thermodynamique	n	C2	sciences	thermodynamics
+5992	centile	n	C2	sciences	percentile
+5994	transpondeur	n	C2	sciences	transponder
+5995	maximal	adj	C2	sciences	maximal
+5997	ester	n	C2	sciences	ester
+5998	diode	n	C2	sciences	diode
+5999	phénotype	n	C2	sciences	phenotype
+6000	holographique	adj	C2	sciences	holographic
+6001	diffraction	n	C2	sciences	diffraction
+6002	magnéto	n	C2	sciences	magneto
+6003	tenseur	n	C2	sciences	tensor
+6004	invariant	adj	C2	sciences	invariant
+6006	gélose, agar-agar	n	C2	sciences	agar
+6007	ohm	n	C2	sciences	ohm
+6008	granuleux, granulaire	adj	C2	sciences	granular
+6009	télémétrie	n	C2	sciences	telemetry
+6010	synchrone	adj	C2	sciences	synchronous
+6011	gestation	n	C2	sciences	gestation
+6019	maturation	n	C2	sciences	maturation
+6021	méthanol	n	C2	sciences	methanol
+6022	conduction	n	C2	sciences	conduction
+6023	polyéthylène	n	C2	sciences	polyethylene
+6024	centrifuge	adj	C2	sciences	centrifugal
+6025	anaérobie	adj	C2	sciences	anaerobic
+6027	électrostatique	adj	C2	sciences	electrostatic
+6028	sélénium	n	C2	sciences	selenium
+6029	asexué	adj	C2	sciences	asexual
+11327	mot de passe	n	A2	securite	password
+11352	fermer la porte à clé	expr	A2	securite	lock the door
+11363	appeler la police	expr	A2	securite	to call the police
+11380	sol glissant	n	A2	securite	wet floor
+11290	issue de secours	n	B1	securite	emergency exit
+11304	déverrouillé	adj	B1	securite	unlocked
+11309	maître nageur sauveteur	n	B1	securite	lifeguard
+11334	signaler un crime	expr	B1	securite	report a crime
+11335	appel d'urgence	n	B1	securite	emergency call
+11349	siège auto	n	B1	securite	child seat
+11353	code de sécurité	n	B1	securite	security code
+11362	flic	n	B1	securite	cop
+11368	caméra de surveillance	n	B1	securite	security camera
+11378	panneau d'avertissement	n	B1	securite	warning sign
+11379	attention à la marche	expr	B1	securite	mind the gap
+11417	shérif	n	B1	securite	sheriff
+11541	fourgon de police	n	B1	securite	police van
+11555	mettre le feu à	expr	B1	securite	to set fire to
+11294	cambrioleur	n	B2	securite	burglar
+11296	alerter	v	B2	securite	to alert
+11305	patrouiller	v	B2	securite	to patrol

@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Les métiers » (200 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Les métiers » (289 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_METIERS = themeArUnifie(
@@ -37,11 +37,15 @@ ar:metiers:tabbakh | طَبَّاخٌ | cuisinier | n | A2 | ṭabbākh | طَب
 ar:metiers:mikaniki | مِيكَانِيكِيٌّ | mécanicien | n | A2 | mīkānīkī | مِيكَانِيكِيُّونَ | أَصْلَحَ الْمِيكَانِيكِيُّ مُحَرِّكَ السَّيَّارَةِ. | Le mécanicien a réparé le moteur de la voiture.
 ar:metiers:nadila | نَادِلَةٌ | serveuse | n | A2 | nādila | نَادِلَاتٌ | النَّادِلَةُ تَحْمِلُ الصُّحُونَ بِحَذَرٍ. | La serveuse porte les assiettes avec précaution.
 ar:metiers:jazzar | جَزَّارٌ | boucher | n | A2 | jazzār | جَزَّارُونَ | اِشْتَرَيْتُ اللَّحْمَ مِنْ عِنْدِ الْجَزَّارِ. | J'ai acheté la viande chez le boucher.
+ar:metiers:amil-al-kahraba | عَامِلُ الْكَهْرَبَاءِ | électricien | n | A2 | ʿāmil al-kahrabāʾ | - | جَاءَ عَامِلُ الْكَهْرَبَاءِ لِإِصْلَاحِ الْمِصْبَاحِ. | L'électricien est venu réparer l'ampoule.
+ar:metiers:rais-at-tuhah | رَئِيسُ الطُّهَاةِ | chef cuisinier | n | A2 | raʾīs aṭ-ṭuhāh | - | يُشْرِفُ رَئِيسُ الطُّهَاةِ عَلَى الْمَطْبَخِ كُلِّهِ. | Le chef cuisinier supervise toute la cuisine.
+ar:metiers:mikaniki-sayyarat | مِيكَانِيكِيُّ سَيَّارَاتٍ | mécanicien automobile | n | A2 | mīkānīkī sayyārāt | - | أَصْلَحَ مِيكَانِيكِيُّ السَّيَّارَاتِ الْمُحَرِّكَ فِي سَاعَتَيْنِ. | Le mécanicien automobile a réparé le moteur en deux heures.
+ar:metiers:saiya-al-barid | سَاعِيَةُ الْبَرِيدِ | factrice | n | A2 | sāʿiya al-barīd | - | سَلَّمَتْنِي سَاعِيَةُ الْبَرِيدِ الرِّسَالَةَ صَبَاحًا. | La factrice m'a remis la lettre ce matin.
 ar:frequence:hirfa | حِرْفَةٌ | métier artisanal | n | B1 | ḥirfa | حِرَفٌ | تَعَلَّمَ الْوَلَدُ حِرْفَةَ النِّجَارَةِ مِنْ أَبِيهِ. | Le garçon a appris le métier de menuisier auprès de son père.
 ar:travail:muhasib | مُحَاسِبٌ | comptable | n | B1 | muḥāsib | مُحَاسِبُونَ | الْمُحَاسِبُ يَكْتُبُ الْحِسَابَاتِ. | Le comptable tient les comptes.
 ar:travail:saydali | صَيْدَلِيٌّ | pharmacien | n | B1 | ṣaydalī | صَيَادِلَةٌ | الصَّيْدَلِيُّ يُقَدِّمُ الدَّوَاءَ لِلْمَرِيضِ. | Le pharmacien donne le médicament au malade.
 ar:travail:banna | بَنَّاءٌ | maçon | n | B1 | bannāʾ | بَنَّاؤُونَ | الْبَنَّاءُ يَبْنِي بَيْتًا. | Le maçon construit une maison.
-ar:frequence:muhallil | مُحَلِّلٌ | analyste | n | B1 | muḥallil | مُحَلِّلُونَ | يَعْمَلُ أَخِي مُحَلِّلًا مَالِيًّا فِي مَصْرِفٍ. | Mon frère travaille comme analyste financier dans une banque.
+ar:frequence:muhallil | مُحَلِّلٌ | analyste ; décomposeur (en écologie) | n | B1 | muḥallil | مُحَلِّلُونَ | يَعْمَلُ أَخِي مُحَلِّلًا مَالِيًّا فِي مَصْرِفٍ. | Mon frère travaille comme analyste financier dans une banque.
 ar:travail:najjar | نَجَّارٌ | menuisier, charpentier | n | B1 | najjār | نَجَّارُونَ | النَّجَّارُ يَصْنَعُ بَابًا خَشَبِيًّا. | Le menuisier fabrique une porte en bois.
 ar:travail:khabbaz | خَبَّازٌ | boulanger | n | B1 | khabbāz | خَبَّازُونَ | الْخَبَّازُ يَبْدَأُ عَمَلَهُ فَجْرًا. | Le boulanger commence son travail à l'aube.
 ar:metiers:qabila | قَابِلَةٌ | sage-femme | n | B1 | qābila | قَوَابِلُ | سَاعَدَتِ الْقَابِلَةُ الْأُمَّ عِنْدَ الْوِلَادَةِ. | La sage-femme a aidé la mère pendant l'accouchement.
@@ -86,6 +90,15 @@ ar:metiers:amil-tawsil | عَامِلُ تَوْصِيلٍ | livreur | n | B1 | 
 ar:metiers:rais-an-nudul | رَئِيسُ النُّدُلِ | maître d'hôtel | n | B1 | raʾīs an-nudul | رُؤَسَاءُ النُّدُلِ | اِسْتَقْبَلَنَا رَئِيسُ النُّدُلِ عِنْدَ بَابِ الْمَطْعَمِ. | Le maître d'hôtel nous a accueillis à la porte du restaurant.
 ar:metiers:naqid-taam | نَاقِدُ طَعَامٍ | critique gastronomique | n | B1 | nāqid ṭaʿām | نُقَّادُ طَعَامٍ | كَتَبَ نَاقِدُ الطَّعَامِ عَنِ الْمَطْعَمِ الْجَدِيدِ. | Le critique gastronomique a écrit sur le nouveau restaurant.
 ar:metiers:hattab | حَطَّابٌ | bûcheron | n | B1 | ḥaṭṭāb | حَطَّابُونَ | قَطَعَ الْحَطَّابُ الشَّجَرَةَ بِفَأْسِهِ. | Le bûcheron a coupé l'arbre avec sa hache.
+ar:metiers:khadama-az-zabain | خَدَمَ الزَّبَائِنَ | servir les clients | expr | B1 | khadama az-zabāʾin | - | خَدَمَ النَّادِلُ الزَّبَائِنَ بِلُطْفٍ. | Le serveur a servi les clients avec amabilité.
+ar:metiers:akhissaiyya-tajmil | أَخِصَّائِيَّةُ تَجْمِيلٍ | esthéticienne | n | B1 | akhiṣṣāʾiyya tajmīl | - | ذَهَبَتْ أُخْتِي إِلَى أَخِصَّائِيَّةِ تَجْمِيلٍ. | Ma sœur est allée chez une esthéticienne.
+ar:metiers:barista | بَارِيسْتَا | barista | n | B1 | bārīstā | - | يُحَضِّرُ الْبَارِيسْتَا الْقَهْوَةَ بِإِتْقَانٍ. | Le barista prépare le café avec maîtrise.
+ar:metiers:muidd-mashrubat | مُعِدُّ مَشْرُوبَاتٍ | barman, préparateur de boissons | n | B1 | muʿidd mashrūbāt | - | يَعْمَلُ مُعِدُّ الْمَشْرُوبَاتِ فِي مَقْهًى جَمِيلٍ. | Le barman travaille dans un joli café.
+ar:metiers:fanniyy-hasub | فَنِّيُّ حَاسُوبٍ | technicien informatique | n | B1 | fannī ḥāsūb | - | اِسْتَدْعَتِ الشَّرِكَةُ فَنِّيَّ حَاسُوبٍ لِإِصْلَاحِ الشَّبَكَةِ. | L'entreprise a fait venir un technicien informatique pour réparer le réseau.
+ar:metiers:murabbiya-atfal | مُرَبِّيَةُ أَطْفَالٍ | assistante maternelle, nounou | n | B1 | murabbiya aṭfāl | - | تَرَكَتِ الْأُمُّ طِفْلَهَا عِنْدَ مُرَبِّيَةِ أَطْفَالٍ. | La mère a laissé son enfant chez une assistante maternelle.
+ar:metiers:baia | بَائِعَةٌ | vendeuse | n | B1 | bāʾiʿa | بَائِعَاتٌ | تَعْمَلُ الْبَائِعَةُ فِي مَتْجَرِ الْمَلَابِسِ. | La vendeuse travaille dans le magasin de vêtements.
+ar:metiers:khabir-makyaj | خَبِيرُ مَكْيَاجٍ | maquilleur | n | B1 | khabīr makyāj | - | زَيَّنَ خَبِيرُ الْمَكْيَاجِ وَجْهَ الْعَرُوسِ. | Le maquilleur a embelli le visage de la mariée.
+ar:metiers:rassam-tawdihi | رَسَّامٌ تَوْضِيحِيٌّ | illustrateur | n | B1 | rassām tawḍīḥī | - | رَسَمَ الرَّسَّامُ التَّوْضِيحِيُّ صُوَرَ الْكِتَابِ كُلَّهَا. | L'illustrateur a dessiné toutes les images du livre.
 ar:frequence:hirafi | حِرَفِيٌّ | artisanal ; artisan | n | B2 | ḥirafī | حِرَفِيُّونَ | يَصْنَعُ الْحِرَفِيُّ أَوَانِيَ مِنَ الطِّينِ. | L'artisan fabrique des récipients en argile.
 ar:frequence:zamila | زَمِيلَةٌ | collègue (féminin) | n | B2 | zamīla | زَمِيلَاتٌ | تُسَاعِدُنِي زَمِيلَتِي فِي الْعَمَلِ. | Ma collègue m'aide au travail.
 ar:frequence:khadim | خَادِمٌ | serviteur | n | B2 | khādim | خَدَمٌ · خُدَّامٌ | يَفْتَحُ الْخَادِمُ الْبَابَ لِلضُّيُوفِ. | Le serviteur ouvre la porte aux invités.
@@ -106,7 +119,7 @@ ar:metiers:wakil-sayyarat | وَكِيلُ سَيَّارَاتٍ | concessionna
 ar:metiers:jarrafa | جَرَّافَةٌ | bulldozer, pelleteuse | n | B2 | jarrāfa | جَرَّافَاتٌ | هَدَمَتِ الْجَرَّافَةُ الْبِنَاءَ الْقَدِيمَ. | Le bulldozer a démoli le vieux bâtiment.
 ar:metiers:sunduq-al-adawat | صُنْدُوقُ الْأَدَوَاتِ | boîte à outils | n | B2 | ṣundūq al-adawāt | صَنَادِيقُ الْأَدَوَاتِ | أَحْضَرَ السَّبَّاكُ صُنْدُوقَ الْأَدَوَاتِ. | Le plombier a apporté la boîte à outils.
 ar:metiers:saati | سَاعَاتِيٌّ | horloger | n | B2 | sāʿātī | سَاعَاتِيُّونَ | أَصْلَحَ السَّاعَاتِيُّ سَاعَةَ جَدِّي. | L'horloger a réparé la montre de mon grand-père.
-ar:metiers:muharrir | مُحَرِّرٌ | rédacteur, éditeur | n | B2 | muḥarrir | مُحَرِّرُونَ | رَاجَعَ الْمُحَرِّرُ الْمَقَالَ قَبْلَ نَشْرِهِ. | Le rédacteur a relu l'article avant sa publication.
+ar:metiers:muharrir | مُحَرِّرٌ | rédacteur, éditeur ; libérateur | n | B2 | muḥarrir | مُحَرِّرُونَ | رَاجَعَ الْمُحَرِّرُ الْمَقَالَ قَبْلَ نَشْرِهِ. | Le rédacteur a relu l'article avant sa publication.
 ar:metiers:mithqab | مِثْقَابٌ | perceuse | n | B2 | mithqāb | مَثَاقِبُ | ثَقَبَ النَّجَّارُ الْخَشَبَ بِمِثْقَابٍ كَهْرَبَائِيٍّ. | Le menuisier a percé le bois avec une perceuse électrique.
 ar:metiers:amin-sirr | أَمِينُ سِرٍّ | secrétaire (de direction) | n | B2 | amīn sirr | أُمَنَاءُ سِرٍّ | يَكْتُبُ أَمِينُ السِّرِّ مَحْضَرَ الِاجْتِمَاعِ. | Le secrétaire rédige le compte rendu de la réunion.
 ar:metiers:simsar | سِمْسَارٌ | courtier, agent immobilier | n | B2 | simsār | سَمَاسِرَةٌ | اِشْتَرَيْنَا الشَّقَّةَ عَنْ طَرِيقِ سِمْسَارٍ. | Nous avons acheté l'appartement par un agent immobilier.
@@ -174,6 +187,26 @@ ar:metiers:amil-zirai | عَامِلٌ زِرَاعِيٌّ | ouvrier agricole |
 ar:metiers:khabir-al-arsad | خَبِيرُ الْأَرْصَادِ | météorologue | n | B2 | khabīr al-arṣād | خُبَرَاءُ الْأَرْصَادِ | قَالَ خَبِيرُ الْأَرْصَادِ إِنَّ الثَّلْجَ سَيَسْقُطُ. | Le météorologue a dit que la neige allait tomber.
 ar:metiers:sayyad-samak | صَيَّادُ سَمَكٍ | pêcheur | n | B2 | ṣayyād samak | صَيَّادُو سَمَكٍ | جَلَسَ صَيَّادُ سَمَكٍ عَلَى الصَّخْرَةِ. | Un pêcheur s'est assis sur le rocher.
 ar:metiers:qatif-ath-thimar | قَاطِفُ الثِّمَارِ | cueilleur de fruits | n | B2 | qāṭif ath-thimār | قَاطِفُو الثِّمَارِ | يَعْمَلُ قَاطِفُ الثِّمَارِ مِنَ الصَّبَاحِ حَتَّى الْمَسَاءِ. | Le cueilleur de fruits travaille du matin au soir.
+ar:metiers:haris-hadiqa-al-hayawan | حَارِسُ حَدِيقَةِ الْحَيَوَانِ | soigneur de zoo | n | B2 | ḥāris ḥadīqa al-ḥayawān | حُرَّاسُ حَدِيقَةِ الْحَيَوَانِ | يُطْعِمُ حَارِسُ حَدِيقَةِ الْحَيَوَانِ الْقُرُودَ صَبَاحًا. | Le soigneur du zoo nourrit les singes le matin.
+ar:metiers:raiya | رَاعِيَةٌ | bergère | n | B2 | rāʿiya | رَاعِيَاتٌ | تَقُودُ الرَّاعِيَةُ الْغَنَمَ إِلَى الْمَرْعَى. | La bergère mène les moutons au pâturage.
+ar:metiers:sayyad-bi-s-sinnara | صَيَّادٌ بِالسِّنَّارَةِ | pêcheur à la ligne | n | B2 | ṣayyād bi-s-sinnāra | - | جَلَسَ صَيَّادٌ بِالسِّنَّارَةِ عِنْدَ النَّهْرِ. | Un pêcheur à la ligne s'est assis au bord de la rivière.
+ar:metiers:rais-tanfidhi | رَئِيسٌ تَنْفِيذِيٌّ | PDG, directeur général | n | B2 | raʾīs tanfīdhī | رُؤَسَاءُ تَنْفِيذِيُّونَ | أَعْلَنَ الرَّئِيسُ التَّنْفِيذِيُّ لِلشَّرِكَةِ عَنْ خُطَّةٍ جَدِيدَةٍ. | Le PDG de l'entreprise a annoncé un nouveau plan.
+ar:metiers:mutadawil-ashum | مُتَدَاوِلُ أَسْهُمٍ | trader, opérateur de marché | n | B2 | mutadāwil ashum | مُتَدَاوِلُو أَسْهُمٍ | يُتَابِعُ مُتَدَاوِلُ الْأَسْهُمِ الْأَسْعَارَ طَوَالَ الْيَوْمِ. | Le trader suit les cours toute la journée.
+ar:metiers:mushrif-shababi | مُشْرِفٌ شَبَابِيٌّ | animateur jeunesse | n | B2 | mushrif shabābī | مُشْرِفُونَ شَبَابِيُّونَ | يُنَظِّمُ الْمُشْرِفُ الشَّبَابِيُّ أَنْشِطَةً لِلْمُرَاهِقِينَ. | L'animateur jeunesse organise des activités pour les adolescents.
+ar:metiers:muhandis-barmajiyyat | مُهَنْدِسُ بَرْمَجِيَّاتٍ | ingénieur logiciel | n | B2 | muhandis barmajiyyāt | - | يَعْمَلُ مُهَنْدِسُ الْبَرْمَجِيَّاتِ عَلَى تَطْبِيقٍ جَدِيدٍ. | L'ingénieur logiciel travaille sur une nouvelle application.
+ar:metiers:istishari | اِسْتِشَارِيٌّ | consultant, expert-conseil ; consultatif | n | B2 | istishārī | اِسْتِشَارِيُّونَ | طَلَبَتِ الشَّرِكَةُ رَأْيَ اِسْتِشَارِيٍّ مَاهِرٍ. | L'entreprise a demandé l'avis d'un consultant compétent.
+ar:metiers:khayyata | خَيَّاطَةٌ | couturière | n | B2 | khayyāṭa | خَيَّاطَاتٌ | خَاطَتِ الْخَيَّاطَةُ فُسْتَانًا جَمِيلًا لِلْعَرُوسِ. | La couturière a cousu une belle robe pour la mariée.
+ar:metiers:mudir-hisabat-at-tawasul-al-ijtimai | مُدِيرُ حِسَابَاتِ التَّوَاصُلِ الِاجْتِمَاعِيِّ | gestionnaire de réseaux sociaux | n | B2 | mudīr ḥisābāt at-tawāṣul al-ijtimāʿī | - | وَظَّفَتِ الشَّرِكَةُ مُدِيرَ حِسَابَاتِ التَّوَاصُلِ الِاجْتِمَاعِيِّ. | L'entreprise a engagé un gestionnaire de réseaux sociaux.
+ar:metiers:muaddi-al-mashahid-al-khatira | مُؤَدِّي الْمَشَاهِدِ الْخَطِرَةِ | cascadeur | n | B2 | muʾaddī al-mashāhid al-khaṭira | - | قَفَزَ مُؤَدِّي الْمَشَاهِدِ الْخَطِرَةِ مِنْ سَطْحِ الْمَبْنَى. | Le cascadeur a sauté du toit de l'immeuble.
+ar:metiers:musammim-malabis-masrahiyya | مُصَمِّمُ مَلَابِسَ مَسْرَحِيَّةٍ | costumier | n | B2 | muṣammim malābis masraḥiyya | - | يَخِيطُ مُصَمِّمُ الْمَلَابِسِ الْمَسْرَحِيَّةِ أَزْيَاءَ الْمُمَثِّلِينَ. | Le costumier confectionne les costumes des acteurs.
+ar:metiers:katib-sinaryu | كَاتِبُ سِينَارْيُو | scénariste | n | B2 | kātib sīnāryū | - | كَتَبَ كَاتِبُ السِّينَارْيُو حِوَارًا مُؤَثِّرًا. | Le scénariste a écrit un dialogue émouvant.
+ar:metiers:mushaghghil | مُشَغِّلٌ | opérateur, standardiste | n | B2 | mushaghghil | مُشَغِّلُونَ | أَجَابَ الْمُشَغِّلُ عَلَى الْمُكَالَمَةِ بِأَدَبٍ. | Le standardiste a répondu à l'appel poliment.
+ar:metiers:waraq-as-sanfara | وَرَقُ الصَّنْفَرَةِ | papier de verre | n | B2 | waraq aṣ-ṣanfara | - | اِسْتَعْمَلَ النَّجَّارُ وَرَقَ الصَّنْفَرَةِ لِتَنْعِيمِ الْخَشَبِ. | Le menuisier a utilisé du papier de verre pour lisser le bois.
+ar:metiers:furshah-ustuwaniyya | فُرْشَاةٌ أُسْطُوَانِيَّةٌ | rouleau à peinture | n | B2 | furshāh usṭuwāniyya | فُرَشٌ أُسْطُوَانِيَّةٌ | طَلَى الْعَامِلُ الْجِدَارَ بِفُرْشَاةٍ أُسْطُوَانِيَّةٍ. | L'ouvrier a peint le mur avec un rouleau.
+ar:metiers:naib-rais-at-tuhah | نَائِبُ رَئِيسِ الطُّهَاةِ | second de cuisine, sous-chef | n | B2 | nāʾib raʾīs aṭ-ṭuhāh | - | يَحُلُّ نَائِبُ رَئِيسِ الطُّهَاةِ مَحَلَّهُ عِنْدَ غِيَابِهِ. | Le sous-chef le remplace en son absence.
+ar:metiers:amil-manjam-fahm | عَامِلُ مَنْجَمِ فَحْمٍ | mineur de charbon | n | B2 | ʿāmil manjam faḥm | - | يَنْزِلُ عَامِلُ مَنْجَمِ الْفَحْمِ تَحْتَ الْأَرْضِ كُلَّ يَوْمٍ. | Le mineur de charbon descend sous terre chaque jour.
+ar:metiers:arida-azya-alamiyya | عَارِضَةُ أَزْيَاءٍ عَالَمِيَّةٌ | top-modèle | n | B2 | ʿāriḍa azyāʾ ʿālamiyya | - | تَظْهَرُ عَارِضَةُ أَزْيَاءٍ عَالَمِيَّةٌ عَلَى غِلَافِ الْمَجَلَّةِ. | Un top-modèle apparaît sur la couverture du magazine.
+ar:metiers:murshid-mihni | مُرْشِدٌ مِهْنِيٌّ | mentor | n | B2 | murshid mihnī | مُرْشِدُونَ مِهْنِيُّونَ | يَسْتَفِيدُ الْمُوَظَّفُ الْجَدِيدُ مِنْ خِبْرَةِ مُرْشِدٍ مِهْنِيٍّ. | Le nouvel employé profite de l'expérience d'un mentor.
 ar:frequence:rai-berger | رَاعٍ | berger, gardien | n | C1 | rāʿī | رُعَاةٌ | يَسُوقُ الرَّاعِي غَنَمَهُ إِلَى الْمَرْعَى. | Le berger mène son troupeau au pâturage.
 ar:frequence:mitraqa | مِطْرَقَةٌ | marteau | n | C1 | miṭraqa | مَطَارِقُ | يَضْرِبُ النَّجَّارُ الْمِسْمَارَ بِالْمِطْرَقَةِ. | Le menuisier frappe le clou avec le marteau.
 ar:frequence:mismar | مِسْمَارٌ | clou | n | C1 | mismār | مَسَامِيرُ | دَقَّ الْعَامِلُ مِسْمَارًا فِي الْخَشَبِ. | L'ouvrier a enfoncé un clou dans le bois.
@@ -184,7 +217,7 @@ ar:frequence:bawwab | بَوَّابٌ | portier | n | C1 | bawwāb | بَوَّ
 ar:frequence:nasikh | نَاسِخٌ | copiste | n | C1 | nāsikh | نُسَّاخٌ | نَسَخَ النَّاسِخُ الْكِتَابَ بِيَدِهِ. | Le copiste a copié le livre à la main.
 ar:metiers:rafia-shawkiyya | رَافِعَةٌ شَوْكِيَّةٌ | chariot élévateur | n | C1 | rāfiʿa shawkiyya | رَافِعَاتٌ شَوْكِيَّةٌ | يَنْقُلُ السَّائِقُ الصَّنَادِيقَ بِرَافِعَةٍ شَوْكِيَّةٍ. | Le conducteur déplace les caisses avec un chariot élévateur.
 ar:metiers:musawwiq | مُسَوِّقٌ | spécialiste du marketing | n | C1 | musawwiq | مُسَوِّقُونَ | يَعْمَلُ أَخِي مُسَوِّقًا فِي شَرِكَةِ سَيَّارَاتٍ. | Mon frère travaille comme spécialiste du marketing dans une entreprise automobile.
-ar:metiers:mudaqqiq | مُدَقِّقٌ | auditeur, vérificateur | n | C1 | mudaqqiq | مُدَقِّقُونَ | رَاجَعَ مُدَقِّقُ الْحِسَابَاتِ الْمِيزَانِيَّةَ. | L'auditeur a revu le bilan.
+ar:metiers:mudaqqiq | مُدَقِّقٌ | auditeur, vérificateur ; méticuleux, minutieux | n | C1 | mudaqqiq | مُدَقِّقُونَ | رَاجَعَ مُدَقِّقُ الْحِسَابَاتِ الْمِيزَانِيَّةَ. | L'auditeur a revu le bilan.
 ar:metiers:munajjid | مُنَجِّدٌ | tapissier | n | C1 | munajjid | مُنَجِّدُونَ | أَصْلَحَ الْمُنَجِّدُ الْأَرِيكَةَ الْقَدِيمَةَ. | Le tapissier a réparé le vieux canapé.
 ar:metiers:alim-athar | عَالِمُ آثَارٍ | archéologue | n | C1 | ʿālim āthār | عُلَمَاءُ آثَارٍ | اِكْتَشَفَ عَالِمُ الْآثَارِ مَدِينَةً قَدِيمَةً. | L'archéologue a découvert une ancienne cité.
 ar:metiers:rais-tahrir | رَئِيسُ تَحْرِيرٍ | rédacteur en chef | n | C1 | raʾīs taḥrīr | رُؤَسَاءُ تَحْرِيرٍ | قَرَأَ رَئِيسُ التَّحْرِيرِ الْمَقَالَ قَبْلَ نَشْرِهِ. | Le rédacteur en chef a lu l'article avant sa publication.
@@ -201,11 +234,67 @@ ar:metiers:markaz-farz-al-barid | مَرْكَزُ فَرْزِ الْبَرِي
 ar:metiers:mutaahhid-janaiz | مُتَعَهِّدُ جَنَائِزَ | entrepreneur de pompes funèbres | n | C1 | mutaʿahhid janāʾiz | مُتَعَهِّدُو جَنَائِزَ | اِتَّصَلَتِ الْعَائِلَةُ بِمُتَعَهِّدِ الْجَنَائِزِ. | La famille a contacté l'entrepreneur de pompes funèbres.
 ar:metiers:muballit | مُبَلِّطٌ | carreleur | n | C1 | muballiṭ | مُبَلِّطُونَ | يُرَكِّبُ الْمُبَلِّطُ الْبَلَاطَ فِي الْحَمَّامِ. | Le carreleur pose le carrelage dans la salle de bains.
 ar:metiers:akhissai-qadam | أَخِصَّائِيُّ قَدَمٍ | podologue | n | C1 | akhiṣṣāʾī qadam | أَخِصَّائِيُّو قَدَمٍ | عَالَجَ أَخِصَّائِيُّ الْقَدَمِ أَلَمَ كَعْبِي. | Le podologue a soigné la douleur de mon talon.
+ar:metiers:bai-al-khudar-wa-l-fawakih | بَائِعُ الْخُضَارِ وَالْفَوَاكِهِ | marchand de fruits et légumes | n | C1 | bāʾiʿ al-khuḍār wa-l-fawākih | بَاعَةُ الْخُضَارِ وَالْفَوَاكِهِ | اِشْتَرَيْتُ الْبَصَلَ مِنْ بَائِعِ الْخُضَارِ وَالْفَوَاكِهِ. | J'ai acheté des oignons chez le marchand de fruits et légumes.
+ar:metiers:murabbi-al-mashiya | مُرَبِّي الْمَاشِيَةِ | éleveur | n | C1 | murabbī al-māshiya | - | بَاعَ مُرَبِّي الْمَاشِيَةِ بَقَرَتَيْنِ. | L'éleveur a vendu deux vaches.
+ar:metiers:haris-as-sayd | حَارِسُ الصَّيْدِ | garde-chasse | n | C1 | ḥāris aṣ-ṣayd | حُرَّاسُ الصَّيْدِ | مَنَعَ حَارِسُ الصَّيْدِ الصَّيَّادِينَ مِنَ الدُّخُولِ. | Le garde-chasse a empêché les chasseurs d'entrer.
+ar:metiers:simsar-al-bursa | سِمْسَارُ الْبُورْصَةِ | agent de change | n | C1 | simsār al-būrṣa | سَمَاسِرَةُ الْبُورْصَةِ | اِتَّصَلَ بِسِمْسَارِ الْبُورْصَةِ لِيَشْتَرِيَ أَسْهُمًا. | Il a appelé l'agent de change pour acheter des actions.
+ar:metiers:khabir-an-nabidh | خَبِيرُ النَّبِيذِ | sommelier | n | C1 | khabīr an-nabīdh | - | اِسْتَشَارَ الزَّبُونُ خَبِيرَ النَّبِيذِ فِي الْفُنْدُقِ. | Le client a consulté le sommelier de l'hôtel.
+ar:metiers:katib-al-adl | كَاتِبُ الْعَدْلِ | notaire | n | C1 | kātib al-ʿadl | - | وَقَّعَ الْبَائِعُ عَقْدَ الْبَيْعِ أَمَامَ كَاتِبِ الْعَدْلِ. | Le vendeur a signé l'acte de vente devant le notaire.
+ar:metiers:jassas | جَصَّاصٌ | plâtrier | n | C1 | jaṣṣāṣ | جَصَّاصُونَ | غَطَّى الْجَصَّاصُ الْحَائِطَ بِطَبَقَةٍ نَاعِمَةٍ. | Le plâtrier a recouvert le mur d'une couche lisse.
+ar:metiers:amil-mina | عَامِلُ مِينَاءٍ | docker, ouvrier portuaire | n | C1 | ʿāmil mīnāʾ | - | يَشْحَنُ عَامِلُ الْمِينَاءِ الصَّنَادِيقَ عَلَى السَّفِينَةِ. | Le docker charge les caisses sur le navire.
+ar:metiers:tabib-atfal | طَبِيبُ أَطْفَالٍ | pédiatre | n | C1 | ṭabīb aṭfāl | - | فَحَصَ طَبِيبُ الْأَطْفَالِ الرَّضِيعَ بِعِنَايَةٍ. | Le pédiatre a examiné le nourrisson avec soin.
+ar:metiers:tabib-qalb | طَبِيبُ قَلْبٍ | cardiologue | n | C1 | ṭabīb qalb | - | نَصَحَنِي طَبِيبُ الْقَلْبِ بِالْمَشْيِ كُلَّ يَوْمٍ. | Le cardiologue m'a conseillé de marcher chaque jour.
+ar:metiers:tabib-nafsi | طَبِيبٌ نَفْسِيٌّ | psychiatre | n | C1 | ṭabīb nafsī | - | يُعَالِجُ الطَّبِيبُ النَّفْسِيُّ مَرْضَى الِاكْتِئَابِ. | Le psychiatre soigne les malades atteints de dépression.
+ar:metiers:alim-bayanat | عَالِمُ بَيَانَاتٍ | data scientist, spécialiste des données | n | C1 | ʿālim bayānāt | - | يُحَلِّلُ عَالِمُ الْبَيَانَاتِ مَلَايِينَ السِّجِلَّاتِ. | Le data scientist analyse des millions d'enregistrements.
+ar:metiers:amil-suquf | عَامِلُ سُقُوفٍ | couvreur | n | C1 | ʿāmil suqūf | - | صَعِدَ عَامِلُ السُّقُوفِ إِلَى السَّطْحِ لِإِصْلَاحِهِ. | Le couvreur est monté sur le toit pour le réparer.
+ar:metiers:tadrib-amali | تَدْرِيبٌ عَمَلِيٌّ | formation sur le terrain, formation pratique | n | C1 | tadrīb ʿamalī | - | يَتَلَقَّى الْمُوَظَّفُونَ الْجُدُدُ تَدْرِيبًا عَمَلِيًّا فِي الْمَصْنَعِ. | Les nouveaux employés reçoivent une formation sur le terrain à l'usine.
+ar:metiers:rassam-sinai | رَسَّامٌ صِنَاعِيٌّ | dessinateur industriel | n | C1 | rassām ṣināʿī | - | أَعَدَّ الرَّسَّامُ الصِّنَاعِيُّ مُخَطَّطَاتِ الْآلَةِ. | Le dessinateur industriel a préparé les plans de la machine.
+ar:metiers:mumsik-dafatir | مُمْسِكُ دَفَاتِرَ | teneur de livres, aide-comptable | n | C1 | mumsik dafātir | - | يُسَجِّلُ مُمْسِكُ الدَّفَاتِرِ الْفَوَاتِيرَ كُلَّ مَسَاءٍ. | L'aide-comptable enregistre les factures chaque soir.
+ar:metiers:simsar-tamin | سِمْسَارُ تَأْمِينٍ | courtier en assurances | n | C1 | simsār taʾmīn | - | شَرَحَ سِمْسَارُ التَّأْمِينِ شُرُوطَ الْعَقْدِ لِلزَّبُونِ. | Le courtier en assurances a expliqué les conditions du contrat au client.
+ar:metiers:mujallid-kutub | مُجَلِّدُ كُتُبٍ | relieur | n | C1 | mujallid kutub | - | رَمَّمَ مُجَلِّدُ الْكُتُبِ الْمُصْحَفَ الْقَدِيمَ. | Le relieur a restauré l'ancien exemplaire du Coran.
+ar:metiers:ihsai | إِحْصَائِيٌّ | statisticien | n | C1 | iḥṣāʾī | إِحْصَائِيُّونَ | يَدْرُسُ الْإِحْصَائِيُّ نَتَائِجَ الِاسْتِطْلَاعِ. | Le statisticien étudie les résultats du sondage.
+ar:metiers:fanniyy-ashia | فَنِّيُّ أَشِعَّةٍ | manipulateur radio | n | C1 | fannī ashiʿʿa | - | صَوَّرَ فَنِّيُّ الْأَشِعَّةِ صَدْرَ الْمَرِيضِ. | Le manipulateur radio a radiographié la poitrine du malade.
+ar:metiers:tabib-takhdir | طَبِيبُ تَخْدِيرٍ | anesthésiste | n | C1 | ṭabīb takhdīr | - | تَحَدَّثَ طَبِيبُ التَّخْدِيرِ مَعَ الْمَرِيضِ قَبْلَ الْعَمَلِيَّةِ. | L'anesthésiste a parlé au patient avant l'opération.
+ar:metiers:tabib-nisa | طَبِيبُ نِسَاءٍ | gynécologue | n | C1 | ṭabīb nisāʾ | - | زَارَتِ الْحَامِلُ طَبِيبَ النِّسَاءِ كُلَّ شَهْرٍ. | La femme enceinte a consulté le gynécologue chaque mois.
+ar:metiers:tabib-asab | طَبِيبُ أَعْصَابٍ | neurologue | n | C1 | ṭabīb aʿṣāb | - | شَخَّصَ طَبِيبُ الْأَعْصَابِ سَبَبَ الصُّدَاعِ. | Le neurologue a diagnostiqué la cause des maux de tête.
+ar:metiers:tabib-taqwim-al-asnan | طَبِيبُ تَقْوِيمِ الْأَسْنَانِ | orthodontiste | n | C1 | ṭabīb taqwīm al-asnān | - | رَكَّبَ طَبِيبُ تَقْوِيمِ الْأَسْنَانِ جِهَازًا لِلْوَلَدِ. | L'orthodontiste a posé un appareil à l'enfant.
+ar:metiers:mualij-al-izam | مُعَالِجُ الْعِظَامِ | ostéopathe | n | C1 | muʿālij al-ʿiẓām | - | ذَهَبَ الرِّيَاضِيُّ إِلَى مُعَالِجِ الْعِظَامِ بَعْدَ الْإِصَابَةِ. | Le sportif est allé chez l'ostéopathe après sa blessure.
+ar:metiers:akhissai-sihha-al-asnan | أَخِصَّائِيُّ صِحَّةِ الْأَسْنَانِ | hygiéniste dentaire | n | C1 | akhiṣṣāʾī ṣiḥḥa al-asnān | - | نَظَّفَ أَخِصَّائِيُّ صِحَّةِ الْأَسْنَانِ أَسْنَانِي. | L'hygiéniste dentaire a nettoyé mes dents.
+ar:metiers:musammim-tajriba-al-mustakhdim | مُصَمِّمُ تَجْرِبَةِ الْمُسْتَخْدِمِ | designer UX | n | C1 | muṣammim tajriba al-mustakhdim | - | يُحَسِّنُ مُصَمِّمُ تَجْرِبَةِ الْمُسْتَخْدِمِ شَكْلَ التَّطْبِيقِ. | Le designer UX améliore l'apparence de l'application.
+ar:metiers:musawwiq-raqmi | مُسَوِّقٌ رَقْمِيٌّ | spécialiste du marketing numérique | n | C1 | musawwiq raqmī | مُسَوِّقُونَ رَقْمِيُّونَ | يُعْلِنُ الْمُسَوِّقُ الرَّقْمِيُّ عَنِ الْمُنْتَجَاتِ عَلَى الْإِنْتَرْنِتِ. | Le spécialiste du marketing numérique annonce les produits sur Internet.
+ar:metiers:akhissai-tahsin-muharrikat-al-bahth | أَخِصَّائِيُّ تَحْسِينِ مُحَرِّكَاتِ الْبَحْثِ | spécialiste du référencement | n | C1 | akhiṣṣāʾī taḥsīn muḥarrikāt al-baḥth | - | يَعْمَلُ أَخِصَّائِيُّ تَحْسِينِ مُحَرِّكَاتِ الْبَحْثِ عَلَى رَفْعِ تَرْتِيبِ الْمَوْقِعِ. | Le spécialiste du référencement travaille à améliorer le classement du site.
+ar:metiers:arduwaz | أَرْدُوَازٌ | ardoise | n | C1 | arduwāz | - | سَقْفُ الْبَيْتِ مَصْنُوعٌ مِنَ الْأَرْدُوَازِ. | Le toit de la maison est fait d'ardoise.
+ar:metiers:mudarrib-kilab | مُدَرِّبُ كِلَابٍ | maître-chien | n | C1 | mudarrib kilāb | - | يَقُودُ مُدَرِّبُ الْكِلَابِ كَلْبَ الشُّرْطَةِ فِي الْمَطَارِ. | Le maître-chien conduit le chien de police à l'aéroport.
+ar:metiers:minshar-ali | مِنْشَارٌ آلِيٌّ | tronçonneuse | n | C1 | minshār ālī | مَنَاشِيرُ آلِيَّةٌ | قَطَعَ الْحَطَّابُ الشَّجَرَةَ بِمِنْشَارٍ آلِيٍّ. | Le bûcheron a abattu l'arbre avec une tronçonneuse.
+ar:metiers:murakkib | مُرَكِّبٌ | installateur, monteur | n | C1 | murakkib | مُرَكِّبُونَ | جَاءَ الْمُرَكِّبُ لِتَرْكِيبِ جِهَازِ التَّدْفِئَةِ. | L'installateur est venu poser le chauffage.
+ar:metiers:mufawwad | مُفَوَّضٌ | commissaire, délégué | n | C1 | mufawwaḍ | مُفَوَّضُونَ | عَيَّنَتِ الْحُكُومَةُ مُفَوَّضًا لِلشُّؤُونِ الْخَارِجِيَّةِ. | Le gouvernement a nommé un commissaire aux affaires étrangères.
+ar:metiers:muwaqqif-as-sayyarat | مُوَقِّفُ السَّيَّارَاتِ | voiturier | n | C1 | muwaqqif as-sayyārāt | - | أَعْطَيْتُ مُوَقِّفَ السَّيَّارَاتِ مِفْتَاحَ سَيَّارَتِي. | J'ai donné la clé de ma voiture au voiturier.
+ar:metiers:mushrifa-at-tamrid | مُشْرِفَةُ التَّمْرِيضِ | infirmière-chef, intendante | n | C1 | mushrifa at-tamrīḍ | - | تُوَزِّعُ مُشْرِفَةُ التَّمْرِيضِ الْمَهَامَّ عَلَى الْمُمَرِّضَاتِ. | L'infirmière-chef répartit les tâches entre les infirmières.
+ar:metiers:amil-tajmi | عَامِلُ تَجْمِيعٍ | monteur, ajusteur | n | C1 | ʿāmil tajmīʿ | - | يَعْمَلُ عَامِلُ التَّجْمِيعِ فِي مَصْنَعِ السَّيَّارَاتِ. | Le monteur travaille dans l'usine d'automobiles.
+ar:metiers:munshi | مُنْشِئٌ | constructeur, bâtisseur | n | C1 | munshiʾ | مُنْشِئُونَ | أَشْرَفَ الْمُنْشِئُ عَلَى بِنَاءِ الْجِسْرِ. | Le constructeur a supervisé la construction du pont.
+ar:metiers:alim-lughawiyyat | عَالِمُ لُغَوِيَّاتٍ | linguiste | n | C1 | ʿālim lughawiyyāt | - | يَدْرُسُ عَالِمُ اللُّغَوِيَّاتِ تَطَوُّرَ اللُّغَاتِ. | Le linguiste étudie l'évolution des langues.
+ar:metiers:mulah-jawwi | مُلَاحٌ جَوِّيٌّ | navigateur aérien, navigant | n | C1 | mulāḥ jawwī | مُلَاحُونَ جَوِّيُّونَ | دَرَّبَ الْمُلَاحُ الْجَوِّيُّ الْمُتَدَرِّبِينَ عَلَى الطَّيَرَانِ. | Le navigateur aérien a formé les stagiaires au vol.
 ar:frequence:minshar | مِنْشَارٌ | scie | n | C2 | minshār | مَنَاشِيرُ | يَقْطَعُ النَّجَّارُ الْخَشَبَ بِالْمِنْشَارِ. | Le menuisier coupe le bois avec la scie.
 ar:frequence:fas | فَأْسٌ | hache | n | C2 | faʾs | فُؤُوسٌ | يَشُقُّ الْحَطَّابُ الْجِذْعَ بِالْفَأْسِ. | Le bûcheron fend le tronc avec la hache.
 ar:metiers:mumaris | مُمَارِسٌ | praticien | n | C2 | mumāris | مُمَارِسُونَ | يَحْتَاجُ الْمَرِيضُ إِلَى مُمَارِسٍ ذِي خِبْرَةٍ. | Le malade a besoin d'un praticien expérimenté.
 ar:metiers:jarrah-asab | جَرَّاحُ أَعْصَابٍ | neurochirurgien | n | C2 | jarrāḥ aʿṣāb | جَرَّاحُو أَعْصَابٍ | يَعْمَلُ جَرَّاحُ الْأَعْصَابِ سَاعَاتٍ طَوِيلَةً فِي الْعَمَلِيَّةِ. | Le neurochirurgien opère de longues heures.
 ar:metiers:nahhat-hajar | نَحَّاتُ حَجَرٍ | tailleur de pierre | n | C2 | naḥḥāt ḥajar | نَحَّاتُو حَجَرٍ | يُشَكِّلُ نَحَّاتُ الْحَجَرِ الصَّخْرَةَ بِإِزْمِيلٍ. | Le tailleur de pierre façonne le rocher avec un ciseau.
 ar:metiers:khabir-iktuwari | خَبِيرٌ اِكْتُوَارِيٌّ | actuaire | n | C2 | khabīr iktuwārī | خُبَرَاءُ اِكْتُوَارِيُّونَ | يَحْسُبُ الْخَبِيرُ الِاكْتُوَارِيُّ مَخَاطِرَ التَّأْمِينِ. | L'actuaire calcule les risques de l'assurance.
+ar:metiers:muraqib-mali | مُرَاقِبٌ مَالِيٌّ | contrôleur financier | n | C2 | murāqib mālī | مُرَاقِبُونَ مَالِيُّونَ | يُرَاجِعُ الْمُرَاقِبُ الْمَالِيُّ حِسَابَاتِ الْمُؤَسَّسَةِ. | Le contrôleur financier vérifie les comptes de l'établissement.
+ar:metiers:zajjaj | زَجَّاجٌ | vitrier | n | C2 | zajjāj | زَجَّاجُونَ | رَكَّبَ الزَّجَّاجُ النَّافِذَةَ الْمَكْسُورَةَ. | Le vitrier a posé la fenêtre cassée.
+ar:metiers:rassam-kharait | رَسَّامُ خَرَائِطَ | cartographe | n | C2 | rassām kharāʾiṭ | - | رَسَمَ رَسَّامُ الْخَرَائِطِ حُدُودَ الْمِنْطَقَةِ بِدِقَّةٍ. | Le cartographe a dessiné les limites de la région avec précision.
+ar:metiers:tila-asasi | طِلَاءٌ أَسَاسِيٌّ | apprêt, peinture de base | n | C2 | ṭilāʾ asāsī | - | يُوضَعُ الطِّلَاءُ الْأَسَاسِيُّ قَبْلَ الصِّبْغِ. | On applique la sous-couche avant la peinture.
+ar:metiers:funduqi | فُنْدُقِيٌّ | hôtelier | n | C2 | funduqī | فُنْدُقِيُّونَ | يَسْتَقْبِلُ الْفُنْدُقِيُّ نُزَلَاءَهُ بِالتَّرْحِيبِ. | L'hôtelier accueille ses clients avec chaleur.
+ar:metiers:amal-al-bina | أَعْمَالُ الْبِنَاءِ | travaux de maçonnerie, maçonnerie | n | C2 | aʿmāl al-bināʾ | - | تَتَطَلَّبُ أَعْمَالُ الْبِنَاءِ صَبْرًا وَدِقَّةً. | Les travaux de maçonnerie demandent patience et précision.
+ar:metiers:khashab-sulb | خَشَبٌ صُلْبٌ | bois dur | n | C2 | khashab ṣulb | - | الْبَلُّوطُ خَشَبٌ صُلْبٌ يَدُومُ طَوِيلًا. | Le chêne est un bois dur qui dure longtemps.
+ar:metiers:khashab-raqaiqi | خَشَبٌ رَقَائِقِيٌّ | contreplaqué | n | C2 | khashab raqāʾiqī | - | صَنَعَ النَّجَّارُ الْخِزَانَةَ مِنَ الْخَشَبِ الرَّقَائِقِيِّ. | Le menuisier a fait l'armoire en contreplaqué.
+ar:metiers:majun | مَعْجُونٌ | mastic, pâte à reboucher | n | C2 | maʿjūn | مَعَاجِينُ | سَدَّ الْعَامِلُ الشُّقُوقَ بِالْمَعْجُونِ. | L'ouvrier a bouché les fentes avec du mastic.
+ar:metiers:mualij-bi-taqwim-al-amud-al-fiqri | مُعَالِجٌ بِتَقْوِيمِ الْعَمُودِ الْفِقْرِيِّ | chiropracteur | n | C2 | muʿālij bi-taqwīm al-ʿamūd al-fiqrī | - | زَارَ الْمَرِيضُ مُعَالِجًا بِتَقْوِيمِ الْعَمُودِ الْفِقْرِيِّ. | Le patient a consulté un chiropracteur.
+ar:metiers:tiqni | تِقْنِيٌّ | technologue, technicien spécialisé | n | C2 | tiqnī | تِقْنِيُّونَ | أَصْلَحَ التِّقْنِيُّ الْجِهَازَ فِي الْمُخْتَبَرِ. | Le technologue a réparé l'appareil au laboratoire.
+ar:metiers:tabib-awram | طَبِيبُ أَوْرَامٍ | oncologue | n | C2 | ṭabīb awrām | - | وَصَفَ طَبِيبُ الْأَوْرَامِ عِلَاجًا جَدِيدًا. | L'oncologue a prescrit un nouveau traitement.
+ar:metiers:amil-alat | عَامِلُ آلَاتٍ | machiniste, opérateur de machines | n | C2 | ʿāmil ālāt | - | يُشَغِّلُ عَامِلُ الْآلَاتِ الْمَاكِينَةَ الْكَبِيرَةَ. | L'opérateur fait fonctionner la grosse machine.
+ar:metiers:mudir-maktab-al-barid | مُدِيرُ مَكْتَبِ الْبَرِيدِ | receveur des postes | n | C2 | mudīr maktab al-barīd | - | يُشْرِفُ مُدِيرُ مَكْتَبِ الْبَرِيدِ عَلَى مُوَظَّفِيهِ. | Le receveur des postes supervise ses employés.
+ar:metiers:khadim-al-kanisa | خَادِمُ الْكَنِيسَةِ | sacristain, bedeau | n | C2 | khādim al-kanīsa | - | فَتَحَ خَادِمُ الْكَنِيسَةِ الْبَابَ صَبَاحًا. | Le sacristain a ouvert la porte le matin.
+ar:metiers:saqqar | صَقَّارٌ | fauconnier | n | C2 | ṣaqqār | صَقَّارُونَ | دَرَّبَ الصَّقَّارُ الصَّقْرَ عَلَى الصَّيْدِ. | Le fauconnier a dressé le faucon à la chasse.
 `,
 );

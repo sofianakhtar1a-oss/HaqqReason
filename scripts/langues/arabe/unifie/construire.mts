@@ -12,11 +12,11 @@
  *
  * Dans chaque thème, les mots vont du A1 au C2 ; à niveau égal, les plus fréquents d'abord.
  */
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { ANCIENNES_BANDES_AR, ANCIENS_THEMES_AR } from "../../../../src/lib/langues/arabe/themes/anciens";
 import { slugArabe } from "../../../../src/lib/langues/arabe/themes/outil";
 import { NIVEAUX, type Entree, type Nature } from "../../../../src/lib/langues/types";
-import { lireClasses, lireExistants, lireNouveaux, nfc } from "./controle";
+import { fichiers, lireClasses, lireExistants, lireHomographes, lireNouveaux, nfc } from "./controle";
 import { THEMES_UNIFIES } from "./themes";
 
 const SORTIE = "src/lib/langues/arabe/themes/unifie";
@@ -91,8 +91,9 @@ const pris = new Set(anciens.keys());
 const ecritures = new Set([...anciens.values()].map((m) => nfc(m.en)));
 const tous: Mot[] = [...anciens.values()];
 let doublons = 0;
+const homographes = lireHomographes();
 for (const n of nouveaux) {
-  if (ecritures.has(nfc(n.ar))) {
+  if (ecritures.has(nfc(n.ar)) && !homographes.has(`${nfc(n.ar)}|${n.nature}`)) {
     doublons++;
     continue;
   }
@@ -102,6 +103,40 @@ for (const n of nouveaux) {
   for (let k = 2; pris.has(id); k++) id = `${base}-${k}`;
   pris.add(id);
   tous.push({ id, en: n.ar, fr: n.fr, nature: NATURES[n.nature], niveau: n.niveau as Entree["niveau"], api: n.translit, exEn: n.exAr, exFr: n.exFr, ...(n.formes && n.formes !== "-" ? { formes: n.formes } : {}), theme: n.theme, rang: Number.MAX_SAFE_INTEGER, ordre: ordre++ });
+}
+
+/*
+ * Les sens ajoutés (sens-ajoutes.txt et sens/NN.txt, « mot arabe vocalisé | sens », ou « mot | sens | thème » pour choisir
+ * la fiche) : un sens français du parcours d'anglais que porte déjà un mot arabe du site (هُدْنَةٌ « trêve »
+ * est aussi « armistice »). On l'ajoute à une seule fiche du mot, la première dans l'ordre d'affichage hors
+ * « langue » et « coran », plutôt que d'en créer une seconde ; les homographes restent ainsi distincts.
+ */
+{
+  const fichiersSens = [`${import.meta.dirname}/sens-ajoutes.txt`, ...fichiers("sens").map((f) => `${import.meta.dirname}/sens/${f}`)].filter((f) => existsSync(f));
+  const rangTheme = new Map(THEMES_UNIFIES.map((t, i) => [t.id, i]));
+  const technique = (m: Mot) => (m.theme === "langue" || m.theme === "coran" ? 1 : 0);
+  const parMot = new Map<string, Mot[]>();
+  for (const m of tous) parMot.set(nfc(m.en), [...(parMot.get(nfc(m.en)) ?? []), m]);
+  for (const liste of parMot.values())
+    liste.sort((a, b) => technique(a) - technique(b) || rangTheme.get(a.theme)! - rangTheme.get(b.theme)! || NIVEAUX.indexOf(a.niveau) - NIVEAUX.indexOf(b.niveau) || a.rang - b.rang || a.ordre - b.ordre);
+  const normal = (x: string) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+  const inconnus: string[] = [];
+  let ajoutes = 0;
+  for (const brut of fichiersSens.flatMap((f) => readFileSync(f, "utf8").split("\n"))) {
+    const l = brut.trim();
+    if (!l || l.startsWith("#")) continue;
+    const [ar, ajout, theme] = l.split("|").map((x) => x.trim());
+    const cibles = (parMot.get(nfc(ar)) ?? []).filter((m) => !theme || m.theme === theme);
+    if (!cibles.length || !ajout) {
+      inconnus.push(`${ar}${theme ? ` (${theme})` : ""}`);
+      continue;
+    }
+    if (cibles.some((m) => m.fr.split(/[;,]/).some((x) => normal(x) === normal(ajout)))) continue;
+    cibles[0].fr = `${cibles[0].fr} ; ${ajout}`;
+    ajoutes++;
+  }
+  if (inconnus.length) throw new Error(`Sens ajoutés : mot(s) introuvable(s) : ${inconnus.join(", ")}`);
+  console.log(`Sens ajoutés à des mots existants : ${ajoutes}`);
 }
 
 /*
@@ -153,8 +188,11 @@ const champ = (s: string | undefined, quoi: string, id: string) => {
   if (x.includes("|") || x.includes("`") || x.includes("${")) throw new Error(`${id} : ${quoi} contient un caractère interdit : ${x}`);
   return x;
 };
+// La nisba à la pause s'écrit « -ī » partout (ʿarabī, yawmī), comme dans la plupart des fiches ; quelques
+// lots écrivaient « -iyy ».
+const pause = (api: string) => api.replace(/iyy(?!\p{L})/gu, "ī");
 const ligne = (m: Mot) =>
-  [m.id, champ(m.en, "arabe", m.id), champ(m.fr, "français", m.id), CODES[m.nature], m.niveau, champ(m.api, "translittération", m.id), champ(m.formes ?? "-", "formes", m.id) || "-", champ(m.exEn, "exemple", m.id), champ(m.exFr, "exemple français", m.id)].join(" | ");
+  [m.id, champ(m.en, "arabe", m.id), champ(m.fr, "français", m.id), CODES[m.nature], m.niveau, champ(pause(m.api), "translittération", m.id), champ(m.formes ?? "-", "formes", m.id) || "-", champ(m.exEn, "exemple", m.id), champ(m.exFr, "exemple français", m.id)].join(" | ");
 
 mkdirSync(SORTIE, { recursive: true });
 const nomVar = (id: string) => `THEME_${id.toUpperCase().replace(/-/g, "_")}`;

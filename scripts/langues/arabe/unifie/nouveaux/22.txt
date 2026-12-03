@@ -1,0 +1,212 @@
+290 | fetes | عَقَدَ الْقِرَانَ | se marier, conclure le mariage | expr | B2 | ʿaqad al-qirān | - | عَقَدَ الشَّابَّانِ الْقِرَانَ أَمْسِ. | Les deux jeunes gens ont conclu leur mariage hier.
+303 | emotions | حُبُّ الطُّفُولَةِ | amour d'enfance | n | B2 | ḥubb aṭ-ṭufūla | - | لَا يَنْسَى الْإِنْسَانُ حُبَّ الطُّفُولَةِ. | On n'oublie pas son amour d'enfance.
+340 | famille | عَشِيقَةٌ | maîtresse, amante | n | B2 | ʿashīqa | عَشِيقَاتٌ | ذُكِرَتْ عَشِيقَةُ الْمَلِكِ فِي الرِّوَايَةِ. | La maîtresse du roi est mentionnée dans le roman.
+344 | fetes | الْيُوبِيلُ الذَّهَبِيُّ | noces d'or, jubilé d'or | n | B2 | al-yūbīl adh-dhahabī | - | اِحْتَفَلَ الْجَدُّ وَالْجَدَّةُ بِالْيُوبِيلِ الذَّهَبِيِّ. | Grand-père et grand-mère ont fêté leurs noces d'or.
+345 | fetes | الْيُوبِيلُ الْفِضِّيُّ | noces d'argent, jubilé d'argent | n | B2 | al-yūbīl al-fiḍḍī | - | يُقِيمُ أَبِي حَفْلًا لِلْيُوبِيلِ الْفِضِّيِّ. | Mon père organise une fête pour les noces d'argent.
+348 | fetes | وَصِيفٌ | garçon d'honneur, page | n | B2 | waṣīf | وُصَفَاءُ | سَارَ الْوَصِيفُ أَمَامَ الْعَرِيسِ. | Le garçon d'honneur a marché devant le marié.
+350 | expressions | لَهُ الْكَلِمَةُ الْأَخِيرَةُ | avoir le dernier mot | expr | B2 | lah al-kalima al-akhīra | - | فِي الْبَيْتِ لِلْأُمِّ الْكَلِمَةُ الْأَخِيرَةُ. | À la maison, c'est la mère qui a le dernier mot.
+356 | expressions | أَرْسَلَ قُبْلَةً | envoyer un baiser | expr | B2 | arsal qubla | - | أَرْسَلَتِ الطِّفْلَةُ قُبْلَةً إِلَى أُمِّهَا. | La fillette a envoyé un baiser à sa mère.
+207 | emotions | ضَغِينَةٌ | rancœur, haine rentrée | n | C1 | ḍaghīna | ضَغَائِنُ | لَا تَحْمِلْ ضَغِينَةً فِي قَلْبِكَ. | Ne garde pas de rancœur dans ton cœur.
+212 | famille | أَرْمَلٌ | veuf | n | C1 | armal | أَرْمَلَةٌ · أَرَامِلُ | بَقِيَ الرَّجُلُ أَرْمَلَ بَعْدَ وَفَاةِ زَوْجَتِهِ. | L'homme est resté veuf après la mort de son épouse.
+214 | emotions | تَغَزَّلَ بِ | courtiser, tenir des propos galants à | v | C1 | taghazzala bi | يَتَغَزَّلُ · تَغَزُّلٌ | تَغَزَّلَ الشَّاعِرُ بِحَبِيبَتِهِ فِي قَصِيدَةٍ. | Le poète a courtisé sa bien-aimée dans un poème.
+224 | fetes | وَصِيفَةٌ | demoiselle d'honneur | n | C1 | waṣīfa | وَصَائِفُ | وَقَفَتِ الْوَصِيفَةُ بِجَانِبِ الْعَرُوسِ. | La demoiselle d'honneur s'est tenue à côté de la mariée.
+228 | emotions | حَقَدَ عَلَى | en vouloir à, garder rancune à | v | C1 | ḥaqada ʿalā | يَحْقِدُ · حِقْدٌ | حَقَدَ الرَّجُلُ عَلَى جَارِهِ. | L'homme en voulait à son voisin.
+231 | travail | أَعْطَى الْأَوْلَوِيَّةَ لِ | donner la priorité à | expr | C1 | aʿṭā al-awlawiyya l | - | أَعْطَى الْمُدِيرُ الْأَوْلَوِيَّةَ لِلْعُمَّالِ. | Le directeur a donné la priorité aux ouvriers.
+232 | emotions | تَوْأَمُ الرُّوحِ | âme sœur | n | C1 | tawʾam ar-rūḥ | - | وَجَدَ الشَّابُّ تَوْأَمَ رُوحِهِ. | Le jeune homme a trouvé son âme sœur.
+245 | emotions | تَغَزُّلٌ | propos galants, flirt | n | C1 | taghazzul | - | كَثُرَ التَّغَزُّلُ فِي شِعْرِ الْأَقْدَمِينَ. | Les propos galants abondent dans la poésie des anciens.
+270 | emotions | مُتَيَّمٌ | épris, languissant d'amour | adj | C1 | mutayyam | مُتَيَّمَةٌ · مُتَيَّمُونَ | كَانَ الشَّاعِرُ مُتَيَّمًا بِحُبِّهَا. | Le poète languissait d'amour pour elle.
+304 | emotions | حُبٌّ مِنْ طَرَفٍ وَاحِدٍ | amour non partagé | n | C1 | ḥubb min ṭaraf wāḥid | - | عَانَى الشَّابُّ مِنْ حُبٍّ مِنْ طَرَفٍ وَاحِدٍ. | Le jeune homme souffrait d'un amour non partagé.
+305 | famille | خَاطِبٌ | prétendant | n | C1 | khāṭib | خُطَّابٌ | جَاءَ خَاطِبٌ إِلَى بَيْتِ الْفَتَاةِ. | Un prétendant est venu chez la jeune fille.
+313 | sante | عِلَاجٌ زَوْجِيٌّ | thérapie de couple | n | C1 | ʿilāj zawjī | - | طَلَبَ الزَّوْجَانِ عِلَاجًا زَوْجِيًّا. | Les époux ont demandé une thérapie de couple.
+329 | fetes | زَفَّ الْعَرُوسَ | conduire la mariée chez son époux | expr | C1 | zaff al-ʿarūs | - | زَفَّ الْأَقَارِبُ الْعَرُوسَ بِالْأَغَانِي. | Les proches ont conduit la mariée en chantant.
+354 | emotions | حُبٌّ قَدِيمٌ | ancien amour | n | C1 | ḥubb qadīm | - | عَادَ إِلَيْهِ حُبٌّ قَدِيمٌ. | Un ancien amour lui est revenu.
+355 | emotions | حُبُّ الصِّبَا | amour de jeunesse | n | C1 | ḥubb aṣ-ṣibā | - | لَا يُنْسَى حُبُّ الصِّبَا. | On n'oublie pas l'amour de jeunesse.
+233 | emotions | ذَابَ شَوْقًا | se consumer de désir, dépérir d'amour | expr | C2 | dhāb shawqā | - | ذَابَ الْعَاشِقُ شَوْقًا إِلَى حَبِيبَتِهِ. | L'amoureux se consumait de désir pour sa bien-aimée.
+330 | emotions | أَفْلَاطُونِيٌّ | platonique | adj | C2 | aflāṭūnī | أَفْلَاطُونِيَّةٌ · أَفْلَاطُونِيُّونَ | كَانَ حُبُّهُمَا أَفْلَاطُونِيًّا. | Leur amour était platonique.
+333 | caractere | مُنْحَلٌّ | dissolu, aux mœurs relâchées | adj | C2 | munḥall | مُنْحَلَّةٌ · مُنْحَلُّونَ | حَذَّرَ الْوَاعِظُ مِنَ السُّلُوكِ الْمُنْحَلِّ. | Le prédicateur a mis en garde contre la conduite dissolue.
+335 | emotions | وَلَعٌ | engouement, passion | n | C2 | walaʿ | - | لَهُ وَلَعٌ شَدِيدٌ بِالْقِرَاءَةِ. | Il a une passion vive pour la lecture.
+337 | famille | خَارِجَ إِطَارِ الزَّوَاجِ | hors mariage | expr | C2 | khārij iṭār az-zawāj | - | يَمْنَعُ الْإِسْلَامُ الْعَلَاقَةَ خَارِجَ إِطَارِ الزَّوَاجِ. | L'islam interdit la relation hors mariage.
+338 | emotions | حِسِّيَّةٌ | sensualité | n | C2 | ḥissiyya | - | تَظْهَرُ الْحِسِّيَّةُ فِي هٰذِهِ اللَّوْحَةِ. | La sensualité apparaît dans ce tableau.
+339 | caractere | مُتَغَزِّلٌ | galant, qui courtise | adj | C2 | mutaghazzil | مُتَغَزِّلَةٌ · مُتَغَزِّلُونَ | كَانَ الشَّابُّ مُتَغَزِّلًا بِالْفَتَيَاتِ. | Le jeune homme courtisait les jeunes filles.
+343 | emotions | عَلَاقَةٌ غَرَامِيَّةٌ | liaison amoureuse | n | C2 | ʿalāqa gharāmiyya | عَلَاقَاتٌ غَرَامِيَّةٌ | رَوَتِ الرِّوَايَةُ عَلَاقَةً غَرَامِيَّةً. | Le roman a raconté une liaison amoureuse.
+11284 | droit | خَلْفَ الْقُضْبَانِ | derrière les barreaux, en prison | adv | A2 | khalf al-quḍbān | - | يَقْضِي اللِّصُّ سَنَتَيْنِ خَلْفَ الْقُضْبَانِ. | Le voleur passe deux ans derrière les barreaux.
+11011 | droit | قَتْلٌ | meurtre, assassinat | n | B1 | qatl | - | أُدِينَ الرَّجُلُ بِجَرِيمَةِ قَتْلٍ. | L'homme a été condamné pour meurtre.
+11237 | droit | سَطْوٌ عَلَى مَصْرِفٍ | braquage de banque | n | B1 | saṭw ʿalā maṣrif | - | قَبَضَتِ الشُّرْطَةُ عَلَى مُنَفِّذِي السَّطْوِ عَلَى مَصْرِفٍ. | La police a arrêté les auteurs du braquage de banque.
+11274 | droit | خَرَقَ الْقَانُونَ | enfreindre la loi | expr | B1 | kharaq al-qānūn | - | مَنْ خَرَقَ الْقَانُونَ يُعَاقَبُ. | Celui qui enfreint la loi est puni.
+11275 | droit | خَالَفَ النِّظَامَ | enfreindre le règlement | expr | B1 | khālaf an-niẓām | - | خَالَفَ الطَّالِبُ النِّظَامَ الدَّاخِلِيَّ. | L'étudiant a enfreint le règlement intérieur.
+11276 | droit | دَفَعَ غَرَامَةً | payer une amende | expr | B1 | dafaʿ gharāma | - | دَفَعَ السَّائِقُ غَرَامَةً كَبِيرَةً. | Le conducteur a payé une lourde amende.
+11286 | droit | مَقْبُوضٌ عَلَيْهِ | arrêté, en état d'arrestation | adj | B1 | maqbūḍ ʿalayh | مَقْبُوضٌ عَلَيْهَا · مَقْبُوضٌ عَلَيْهِمْ | أَصْبَحَ الْمُتَّهَمُ مَقْبُوضًا عَلَيْهِ. | Le suspect est maintenant en état d'arrestation.
+11027 | droit | بَصْمَةُ الْإِصْبَعِ | empreinte digitale | n | B2 | baṣma al-iṣbaʿ | بَصَمَاتُ الْأَصَابِعِ | وَجَدَ الْمُحَقِّقُ بَصْمَةَ الْإِصْبَعِ عَلَى الْبَابِ. | L'enquêteur a trouvé l'empreinte digitale sur la porte.
+11029 | droit | صَفَدٌ | menottes, entrave | n | B2 | ṣafad | أَصْفَادٌ | وَضَعَ الشُّرْطِيُّ الْأَصْفَادَ فِي يَدَيِ اللِّصِّ. | Le policier a mis les menottes aux poignets du voleur.
+11032 | droit | نِظَامٌ قَضَائِيٌّ | système judiciaire | n | B2 | niẓām qaḍāʾī | أَنْظِمَةٌ قَضَائِيَّةٌ | يَحْتَاجُ النِّظَامُ الْقَضَائِيُّ إِلَى إِصْلَاحٍ. | Le système judiciaire a besoin d'une réforme.
+11057 | droit | نِظَامٌ قَانُونِيٌّ | système juridique | n | B2 | niẓām qānūnī | أَنْظِمَةٌ قَانُونِيَّةٌ | لِكُلِّ بَلَدٍ نِظَامٌ قَانُونِيٌّ خَاصٌّ. | Chaque pays a son propre système juridique.
+11124 | droit | خَوَّلَ | habiliter, donner droit à | v | B2 | khawwala | يُخَوِّلُ · تَخْوِيلٌ | خَوَّلَ الْقَانُونُ الشَّرِكَةَ حَقَّ التَّصَرُّفِ. | La loi a donné à la société le droit d'agir.
+11044 | droit | اِسْتِرْدَادُ مَبْلَغِ الضَّمَانِ | restitution de la caution | n | B2 | istirdād mablagh aḍ-ḍamān | - | طَلَبَ الْمُسْتَأْجِرُ اِسْتِرْدَادَ مَبْلَغِ الضَّمَانِ. | Le locataire a demandé la restitution de la caution.
+11052 | droit | عُقُوبَةُ الْإِعْدَامِ | peine de mort | n | B2 | ʿuqūba al-iʿdām | - | أَلْغَتْ بَعْضُ الدُّوَلِ عُقُوبَةَ الْإِعْدَامِ. | Certains pays ont aboli la peine de mort.
+11069 | droit | مُخَالَفَةُ السُّرْعَةِ | amende ou infraction pour excès de vitesse | n | B2 | mukhālafa as-surʿa | - | دَفَعَ أَخِي غَرَامَةَ مُخَالَفَةِ السُّرْعَةِ. | Mon frère a payé l'amende pour excès de vitesse.
+11091 | droit | اِتِّجَارٌ بِالْمُخَدِّرَاتِ | trafic de drogue | n | B2 | ittijār bil-mukhaddirāt | - | يُعَاقِبُ الْقَانُونُ عَلَى الِاتِّجَارِ بِالْمُخَدِّرَاتِ. | La loi punit le trafic de drogue.
+11128 | droit | غَيْرُ مُصَرَّحٍ بِهِ | non autorisé | adj | B2 | ghayr muṣarraḥ bih | - | الدُّخُولُ إِلَى هٰذَا الْمَكَانِ غَيْرُ مُصَرَّحٍ بِهِ. | L'entrée dans ce lieu n'est pas autorisée.
+11211 | droit | فِرَارٌ مِنْ مَكَانِ الْحَادِثِ | délit de fuite | n | B2 | firār min makān al-ḥādith | - | اُتُّهِمَ السَّائِقُ بِالْفِرَارِ مِنْ مَكَانِ الْحَادِثِ. | Le conducteur a été accusé de délit de fuite.
+11212 | droit | قِيَادَةٌ فِي حَالَةِ سُكْرٍ | conduite en état d'ivresse | n | B2 | qiyāda fī ḥāla sukr | - | تُعَدُّ الْقِيَادَةُ فِي حَالَةِ سُكْرٍ جَرِيمَةً. | La conduite en état d'ivresse est un délit.
+11214 | droit | نُقْطَةُ مُخَالَفَةٍ | point de pénalité (sur le permis) | n | B2 | nuqṭa mukhālafa | نِقَاطُ مُخَالَفَةٍ | خَسِرَ السَّائِقُ ثَلَاثَ نِقَاطِ مُخَالَفَةٍ. | Le conducteur a perdu trois points de pénalité.
+11219 | droit | اِخْتِطَافُ طَائِرَةٍ | détournement d'avion | n | B2 | ikhtiṭāf ṭāʾira | - | حَدَثَ اِخْتِطَافُ طَائِرَةٍ قَبْلَ سَنَوَاتٍ. | Un détournement d'avion a eu lieu il y a des années.
+11240 | droit | جَرِيمَةُ الشَّارِعِ | délinquance de rue | n | B2 | jarīma ash-shāriʿ | جَرَائِمُ الشَّارِعِ | تَزْدَادُ جَرِيمَةُ الشَّارِعِ فِي بَعْضِ الْأَحْيَاءِ. | La délinquance de rue augmente dans certains quartiers.
+11248 | droit | مُشْتَبَهٌ بِهِ رَئِيسِيٌّ | suspect numéro un | n | B2 | mushtabah bih raʾīsī | - | أُلْقِيَ الْقَبْضُ عَلَى الْمُشْتَبَهِ بِهِ الرَّئِيسِيِّ. | Le suspect numéro un a été arrêté.
+11250 | droit | صُورَةُ الْمَوْقُوفِ | photo d'identité judiciaire | n | B2 | ṣūra al-mawqūf | - | نَشَرَتِ الشُّرْطَةُ صُورَةَ الْمَوْقُوفِ. | La police a publié la photo d'identité judiciaire du suspect.
+11278 | droit | أَقَرَّ قَانُونًا | voter une loi, adopter une loi | expr | B2 | aqarr qānūnā | - | أَقَرَّ الْبَرْلَمَانُ قَانُونًا جَدِيدًا. | Le parlement a voté une nouvelle loi.
+11003 | droit | وَكِيلُ النِّيَابَةِ | procureur, substitut du procureur | n | C1 | wakīl an-niyāba | وُكَلَاءُ النِّيَابَةِ | طَلَبَ وَكِيلُ النِّيَابَةِ عُقُوبَةً مُشَدَّدَةً. | Le procureur a requis une peine sévère.
+11005 | droit | بَرَّأَ | acquitter, innocenter | v | C1 | barraʾa | يُبَرِّئُ · تَبْرِئَةٌ | بَرَّأَ الْقَاضِي الْمُتَّهَمَ. | Le juge a acquitté l'accusé.
+11009 | droit | تَعْوِيضٌ مَالِيٌّ | dommages et intérêts | n | C1 | taʿwīḍ mālī | - | حَكَمَتِ الْمَحْكَمَةُ لَهُ بِتَعْوِيضٍ مَالِيٍّ. | Le tribunal lui a accordé des dommages et intérêts.
+11018 | droit | قَانُونُ الْعُقُودِ | droit des contrats | n | C1 | qānūn al-ʿuqūd | - | دَرَسَ الطَّالِبُ قَانُونَ الْعُقُودِ. | L'étudiant a étudié le droit des contrats.
+11022 | droit | بَرَاءَةُ اِخْتِرَاعٍ | brevet d'invention | n | C1 | barāʾa ikhtirāʿ | بَرَاءَاتُ اِخْتِرَاعٍ | سَجَّلَ الْمُهَنْدِسُ بَرَاءَةَ اِخْتِرَاعٍ. | L'ingénieur a déposé un brevet d'invention.
+11028 | droit | حُجَّةُ غِيَابٍ | alibi | n | C1 | ḥujja ghiyāb | - | قَدَّمَ الْمُتَّهَمُ حُجَّةَ غِيَابٍ. | L'accusé a présenté un alibi.
+11031 | droit | مُحْتَرِمٌ لِلْقَانُونِ | respectueux des lois | adj | C1 | muḥtarim lil-qānūn | مُحْتَرِمَةٌ لِلْقَانُونِ · مُحْتَرِمُونَ لِلْقَانُونِ | الْمُوَاطِنُ الصَّالِحُ مُحْتَرِمٌ لِلْقَانُونِ. | Le bon citoyen respecte les lois.
+11033 | droit | مُشَرِّعٌ | législateur | n | C1 | musharriʿ | مُشَرِّعُونَ | عَلَى الْمُشَرِّعِ أَنْ يَحْمِيَ الْحُقُوقَ. | Le législateur doit protéger les droits.
+11034 | droit | ثَغْرَةٌ قَانُونِيَّةٌ | faille juridique | n | C1 | thaghra qānūniyya | ثَغَرَاتٌ قَانُونِيَّةٌ | اِسْتَغَلَّ الْمُحَامِي ثَغْرَةً قَانُونِيَّةً. | L'avocat a exploité une faille juridique.
+11035 | droit | إِهْمَالٌ | négligence | n | C1 | ihmāl | - | وَقَعَ الْحَادِثُ بِسَبَبِ إِهْمَالِ السَّائِقِ. | L'accident est dû à la négligence du conducteur.
+11039 | droit | رَدَّ الدَّعْوَى | rejeter une affaire, prononcer un non-lieu | expr | C1 | radd ad-daʿwā | - | رَدَّتِ الْمَحْكَمَةُ الدَّعْوَى لِنَقْصِ الْأَدِلَّةِ. | Le tribunal a rejeté l'affaire faute de preuves.
+11040 | droit | تَسْوِيَةٌ وُدِّيَّةٌ | règlement à l'amiable | n | C1 | taswiya wuddiyya | - | اِتَّفَقَ الطَّرَفَانِ عَلَى تَسْوِيَةٍ وُدِّيَّةٍ. | Les deux parties se sont mises d'accord sur un règlement à l'amiable.
+11042 | droit | مُحْضِرٌ قَضَائِيٌّ | huissier de justice | n | C1 | muḥḍir qaḍāʾī | مُحْضِرُونَ قَضَائِيُّونَ | سَلَّمَ الْمُحْضِرُ الْقَضَائِيُّ الْإِنْذَارَ. | L'huissier a remis la sommation.
+11045 | droit | إِفَادَةٌ | déposition, déclaration (d'un témoin) | n | C1 | ifāda | إِفَادَاتٌ | سَجَّلَ الْمُحَقِّقُ إِفَادَةَ الشَّاهِدِ. | L'enquêteur a enregistré la déposition du témoin.
+11048 | droit | جَانٍ | délinquant, auteur d'un délit | n | C1 | jān | جُنَاةٌ | قَبَضَتِ الشُّرْطَةُ عَلَى الْجَانِي. | La police a arrêté le délinquant.
+11050 | droit | فَتْرَةُ الْمُرَاقَبَةِ | mise à l'épreuve (probation) | n | C1 | fatra al-murāqaba | - | قَضَى الشَّابُّ فَتْرَةَ الْمُرَاقَبَةِ دُونَ مُشْكِلَاتٍ. | Le jeune a purgé sa mise à l'épreuve sans problème.
+11051 | droit | سَجْنٌ مُؤَبَّدٌ | prison à perpétuité | n | C1 | sajn muʾabbad | - | حُكِمَ عَلَيْهِ بِالسَّجْنِ الْمُؤَبَّدِ. | Il a été condamné à la prison à perpétuité.
+11054 | droit | جَرِيمَةٌ سَيْبَرَانِيَّةٌ | cybercriminalité | n | C1 | jarīma saybarāniyya | جَرَائِمُ سَيْبَرَانِيَّةٌ | تَزْدَادُ الْجَرَائِمُ السَّيْبَرَانِيَّةُ كُلَّ عَامٍ. | La cybercriminalité augmente chaque année.
+11058 | droit | قَانُونٌ جِنَائِيٌّ | droit pénal | n | C1 | qānūn jināʾī | - | يُحَدِّدُ الْقَانُونُ الْجِنَائِيُّ الْعُقُوبَاتِ. | Le droit pénal fixe les peines.
+11060 | droit | الشَّرِيعَةُ الْإِسْلَامِيَّةُ | la loi islamique, charia | n | C1 | ash-sharīʿa al-islāmiyya | - | تَسْتَمِدُّ أَحْكَامُ الْأُسْرَةِ مِنَ الشَّرِيعَةِ الْإِسْلَامِيَّةِ. | Le droit de la famille puise dans la loi islamique.
+11064 | droit | مَحْكَمَةٌ عُلْيَا | cour suprême | n | C1 | maḥkama ʿulyā | مَحَاكِمُ عُلْيَا | صَدَرَ الْقَرَارُ عَنْ مَحْكَمَةٍ عُلْيَا. | La décision a été rendue par une cour suprême.
+11115 | droit | مَحْكَمَةُ الْعَدْلِ الْعُلْيَا | haute cour de justice | n | C1 | maḥkama al-ʿadl al-ʿulyā | - | رُفِعَتِ الْقَضِيَّةُ إِلَى مَحْكَمَةِ الْعَدْلِ الْعُلْيَا. | L'affaire a été portée devant la haute cour de justice.
+11070 | droit | مُحَاكَمَةٌ عَادِلَةٌ | procès équitable | n | C1 | muḥākama ʿādila | مُحَاكَمَاتٌ عَادِلَةٌ | لِكُلِّ مُتَّهَمٍ حَقٌّ فِي مُحَاكَمَةٍ عَادِلَةٍ. | Tout accusé a droit à un procès équitable.
+11078 | droit | تَحْتَ الْقَسَمِ | sous serment | expr | C1 | taḥt al-qasam | - | أَدْلَى الشَّاهِدُ بِشَهَادَتِهِ تَحْتَ الْقَسَمِ. | Le témoin a déposé sous serment.
+11083 | droit | سَجْنٌ | emprisonnement (action de mettre en prison) | n | C1 | sajn | - | عُقُوبَةُ السَّرِقَةِ السَّجْنُ سَنَةً. | La peine pour le vol est un an d'emprisonnement.
+11084 | droit | مُفْرَجٌ عَنْهُ بِكَفَالَةٍ | libéré sous caution | adj | C1 | mufraj ʿanh bikafāla | - | خَرَجَ الْمُتَّهَمُ مُفْرَجًا عَنْهُ بِكَفَالَةٍ. | L'accusé est sorti libéré sous caution.
+11094 | droit | إِخْلَالٌ بِالْعَقْدِ | rupture de contrat | n | C1 | ikhlāl bil-ʿaqd | - | طَالَبَ الْعَمِيلُ بِتَعْوِيضٍ عَنِ الْإِخْلَالِ بِالْعَقْدِ. | Le client a réclamé une indemnité pour rupture de contrat.
+11100 | droit | أَنْكَرَ التُّهْمَةَ | plaider non coupable, nier l'accusation | expr | C1 | ankar at-tuhma | - | أَنْكَرَ الْمُتَّهَمُ التُّهْمَةَ أَمَامَ الْقَاضِي. | L'accusé a nié l'accusation devant le juge.
+11110 | droit | سَنَدُ مِلْكِيَّةٍ | titre de propriété | n | C1 | sanad milkiyya | سَنَدَاتُ مِلْكِيَّةٍ | يَحْتَفِظُ الْمَالِكُ بِسَنَدِ مِلْكِيَّةٍ لِلْأَرْضِ. | Le propriétaire garde un titre de propriété du terrain.
+11137 | droit | اِحْتِيَالِيٌّ | frauduleux | adj | C1 | iḥtiyālī | اِحْتِيَالِيَّةٌ · اِحْتِيَالِيُّونَ | فَتَحَتِ الشُّرْطَةُ تَحْقِيقًا فِي عَمَلِيَّةٍ اِحْتِيَالِيَّةٍ. | La police a ouvert une enquête sur une opération frauduleuse.
+11142 | droit | سِرِّيَّةٌ | confidentialité | n | C1 | sirriyya | - | يَحْفَظُ الطَّبِيبُ سِرِّيَّةَ الْمَعْلُومَاتِ. | Le médecin respecte la confidentialité des informations.
+11159 | droit | شَاهِدُ عِيَانٍ | témoin oculaire | n | C1 | shāhid ʿiyān | شُهُودُ عِيَانٍ | رَوَى شَاهِدُ عِيَانٍ مَا حَدَثَ. | Un témoin oculaire a raconté ce qui s'est passé.
+11173 | droit | دَخَلَ دُونَ إِذْنٍ | entrer sans autorisation | expr | C1 | dakhal dūn idhn | - | دَخَلَ الرَّجُلُ دُونَ إِذْنٍ إِلَى الْحَدِيقَةِ. | L'homme est entré dans le jardin sans autorisation.
+11185 | droit | صَادَرَ | confisquer | v | C1 | ṣādara | يُصَادِرُ · مُصَادَرَةٌ | صَادَرَتِ الشُّرْطَةُ الْبَضَائِعَ الْمُهَرَّبَةَ. | La police a confisqué les marchandises de contrebande.
+11190 | droit | غَيْرُ مُبَلَّغٍ عَنْهُ | non signalé | adj | C1 | ghayr muballagh ʿanh | - | بَقِيَ الْحَادِثُ غَيْرَ مُبَلَّغٍ عَنْهُ. | L'incident est resté non signalé.
+11202 | droit | رَجُلُ عِصَابَةٍ | gangster, membre d'un gang | n | C1 | rajul ʿiṣāba | رِجَالُ عِصَابَةٍ | قَتَلَ رَجُلُ عِصَابَةٍ شَاهِدًا. | Un gangster a tué un témoin.
+11215 | droit | بِمَا لَا يَدَعُ مَجَالًا لِلشَّكِّ | au-delà de tout doute raisonnable | expr | C1 | bimā lā yadaʿ majālā lish-shakk | - | أَثْبَتَتِ النِّيَابَةُ التُّهْمَةَ بِمَا لَا يَدَعُ مَجَالًا لِلشَّكِّ. | Le parquet a prouvé l'accusation au-delà de tout doute raisonnable.
+11216 | droit | مَحْكَمَةُ الدَّعَاوَى الصَّغِيرَةِ | tribunal des petits litiges | n | C1 | maḥkama ad-daʿāwā aṣ-ṣaghīra | - | رَفَعَ التَّاجِرُ قَضِيَّتَهُ إِلَى مَحْكَمَةِ الدَّعَاوَى الصَّغِيرَةِ. | Le commerçant a porté son affaire devant le tribunal des petits litiges.
+11220 | droit | اِنْتِهَاكُ حُقُوقِ الْمُؤَلِّفِ | violation du droit d'auteur | n | C1 | intihāk ḥuqūq al-muʾallif | - | يُعَاقِبُ الْقَانُونُ عَلَى اِنْتِهَاكِ حُقُوقِ الْمُؤَلِّفِ. | La loi punit la violation du droit d'auteur.
+11221 | droit | نِزَاعٌ عَلَى الْحَضَانَةِ | bataille pour la garde des enfants | n | C1 | nizāʿ ʿalā al-ḥaḍāna | - | اِنْتَهَى النِّزَاعُ عَلَى الْحَضَانَةِ فِي الْمَحْكَمَةِ. | La bataille pour la garde s'est terminée au tribunal.
+11222 | droit | اِتِّفَاقُ الطَّلَاقِ | accord de divorce | n | C1 | ittifāq aṭ-ṭalāq | - | وَقَّعَ الزَّوْجَانِ اِتِّفَاقَ الطَّلَاقِ. | Les époux ont signé l'accord de divorce.
+11224 | droit | إِنْفَاذُ الْقَانُونِ | application de la loi, forces de l'ordre | n | C1 | infādh al-qānūn | - | تَتَوَلَّى الشُّرْطَةُ مُهِمَّةَ إِنْفَاذِ الْقَانُونِ. | La police assure l'application de la loi.
+11227 | droit | عِلْمُ الْجَرِيمَةِ | criminologie | n | C1 | ʿilm al-jarīma | - | يَدْرُسُ الطَّالِبُ عِلْمَ الْجَرِيمَةِ. | L'étudiant étudie la criminologie.
+11232 | droit | نِظَامُ الْبِنَاءِ | règlement de construction | n | C1 | niẓām al-binā | أَنْظِمَةُ الْبِنَاءِ | يُرَاعِي الْمُقَاوِلُ نِظَامَ الْبِنَاءِ. | L'entrepreneur respecte le règlement de construction.
+11239 | droit | جَرِيمَةُ طَعْنٍ | délit à l'arme blanche | n | C1 | jarīma ṭaʿn | جَرَائِمُ طَعْنٍ | اِرْتَفَعَ عَدَدُ جَرَائِمِ الطَّعْنِ فِي الْمَدِينَةِ. | Le nombre de délits à l'arme blanche a augmenté dans la ville.
+11241 | droit | جَرِيمَةٌ صَغِيرَةٌ | petite délinquance | n | C1 | jarīma ṣaghīra | جَرَائِمُ صَغِيرَةٌ | اِرْتَكَبَ الْفَتَى جَرِيمَةً صَغِيرَةً. | Le garçon a commis un petit délit.
+11245 | droit | اِحْتِيَالٌ عَلَى التَّأْمِينِ | fraude à l'assurance | n | C1 | iḥtiyāl ʿalā at-taʾmīn | - | كَشَفَتِ الشَّرِكَةُ اِحْتِيَالًا عَلَى التَّأْمِينِ. | La compagnie a découvert une fraude à l'assurance.
+11252 | droit | سِوَارٌ إِلِكْتُرُونِيٌّ | bracelet électronique | n | C1 | siwār iliktrūnī | أَسْوِرَةٌ إِلِكْتُرُونِيَّةٌ | يَلْبَسُ الْمُفْرَجُ عَنْهُ سِوَارًا إِلِكْتُرُونِيًّا. | Le libéré porte un bracelet électronique.
+11253 | droit | حُكْمٌ مَعَ وَقْفِ التَّنْفِيذِ | peine avec sursis | n | C1 | ḥukm maʿ waqf at-tanfīdh | - | صَدَرَ بِحَقِّهِ حُكْمٌ مَعَ وَقْفِ التَّنْفِيذِ. | Une peine avec sursis a été prononcée contre lui.
+11259 | droit | مُرَاقِبُ السُّلُوكِ | agent de probation | n | C1 | murāqib as-sulūk | - | قَابَلَ الشَّابُّ مُرَاقِبَ السُّلُوكِ كُلَّ أُسْبُوعٍ. | Le jeune rencontrait l'agent de probation chaque semaine.
+11262 | droit | مِنَصَّةُ الشُّهُودِ | barre des témoins | n | C1 | minaṣṣa ash-shuhūd | - | صَعِدَ الشَّاهِدُ إِلَى مِنَصَّةِ الشُّهُودِ. | Le témoin est monté à la barre.
+11265 | droit | مُرَافَعَةٌ خِتَامِيَّةٌ | plaidoirie finale | n | C1 | murāfaʿa khitāmiyya | - | أَلْقَى الْمُحَامِي مُرَافَعَةً خِتَامِيَّةً مُؤَثِّرَةً. | L'avocat a prononcé une plaidoirie finale émouvante.
+11266 | droit | نُطْقٌ بِالْحُكْمِ | prononcé de la peine ou du jugement | n | C1 | nuṭq bil-ḥukm | - | حَضَرَ الْجُمْهُورُ جَلْسَةَ النُّطْقِ بِالْحُكْمِ. | Le public a assisté à l'audience du prononcé du jugement.
+11267 | droit | اِعْتِقَالٌ تَعَسُّفِيٌّ | arrestation abusive | n | C1 | iʿtiqāl taʿassufī | - | أَدَانَتِ الْمُنَظَّمَةُ الِاعْتِقَالَ التَّعَسُّفِيَّ. | L'organisation a condamné l'arrestation abusive.
+11269 | droit | طَلَبُ تَعْوِيضٍ | demande d'indemnisation | n | C1 | ṭalab taʿwīḍ | طَلَبَاتُ تَعْوِيضٍ | قَدَّمَ الْمُتَضَرِّرُ طَلَبَ تَعْوِيضٍ. | La victime a déposé une demande d'indemnisation.
+11270 | droit | أَمْرُ حِمَايَةٍ | ordonnance d'éloignement | n | C1 | amr ḥimāya | - | أَصْدَرَ الْقَاضِي أَمْرَ حِمَايَةٍ لِلْمَرْأَةِ. | Le juge a émis une ordonnance d'éloignement pour la femme.
+11273 | droit | قَضَى عُقُوبَةَ السِّجْنِ | purger sa peine de prison, faire de la prison | expr | C1 | qaḍā ʿuqūba as-sijn | - | قَضَى الرَّجُلُ عُقُوبَةَ السِّجْنِ كَامِلَةً. | L'homme a purgé toute sa peine de prison.
+11282 | droit | أَدَّى الْيَمِينَ | prêter serment | expr | C1 | addā al-yamīn | - | أَدَّى الشَّاهِدُ الْيَمِينَ قَبْلَ الشَّهَادَةِ. | Le témoin a prêté serment avant de témoigner.
+11071 | droit | قَرِينَةُ الْبَرَاءَةِ | présomption d'innocence | n | C2 | qarīna al-barāʾa | - | تَقُومُ الْعَدَالَةُ عَلَى قَرِينَةِ الْبَرَاءَةِ. | La justice repose sur la présomption d'innocence.
+11072 | droit | لَائِحَةُ اِتِّهَامٍ | acte d'accusation, mise en accusation | n | C2 | lāʾiḥa ittihām | لَوَائِحُ اِتِّهَامٍ | قَدَّمَتِ النِّيَابَةُ لَائِحَةَ اِتِّهَامٍ. | Le parquet a présenté un acte d'accusation.
+11073 | droit | شَهَادَةُ زُورٍ | faux témoignage, parjure | n | C2 | shahāda zūr | - | شَهَادَةُ الزُّورِ مِنَ الْكَبَائِرِ. | Le faux témoignage est un des grands péchés.
+11085 | droit | حَبْسٌ اِحْتِيَاطِيٌّ | détention provisoire | n | C2 | ḥabs iḥtiyāṭī | - | أَمَرَ الْقَاضِي بِحَبْسٍ اِحْتِيَاطِيٍّ. | Le juge a ordonné la détention provisoire.
+11147 | droit | حَبْسٌ | détention, incarcération | n | C2 | ḥabs | - | حَبْسُ الْمَدِينِ جَائِزٌ فِي بَعْضِ الْحَالَاتِ. | L'incarcération du débiteur est permise dans certains cas.
+11093 | droit | اِزْدِرَاءُ الْمَحْكَمَةِ | outrage au tribunal | n | C2 | izdirāʾ al-maḥkama | - | حُوكِمَ الرَّجُلُ بِتُهْمَةِ اِزْدِرَاءِ الْمَحْكَمَةِ. | L'homme a été jugé pour outrage au tribunal.
+11096 | droit | خَطَأٌ قَضَائِيٌّ | erreur judiciaire | n | C2 | khaṭaʾ qaḍāʾī | أَخْطَاءٌ قَضَائِيَّةٌ | سُجِنَ الرَّجُلُ بِسَبَبِ خَطَأٍ قَضَائِيٍّ. | L'homme a été emprisonné à cause d'une erreur judiciaire.
+11101 | droit | مُنَاقَشَةُ الشَّاهِدِ | contre-interrogatoire | n | C2 | munāqasha ash-shāhid | - | بَدَأَ الْمُحَامِي مُنَاقَشَةَ الشَّاهِدِ. | L'avocat a commencé le contre-interrogatoire du témoin.
+11102 | droit | نَاقَشَ الشَّاهِدَ | contre-interroger le témoin | expr | C2 | nāqash ash-shāhid | - | نَاقَشَ الْمُحَامِي الشَّاهِدَ طَوِيلًا. | L'avocat a longuement contre-interrogé le témoin.
+11107 | droit | إِقْرَارٌ مَشْفُوعٌ بِالْيَمِينِ | déclaration sous serment | n | C2 | iqrār mashfūʿ bil-yamīn | - | وَقَّعَ الشَّاهِدُ إِقْرَارًا مَشْفُوعًا بِالْيَمِينِ. | Le témoin a signé une déclaration sous serment.
+11108 | droit | تَحْقِيقٌ فِي سَبَبِ الْوَفَاةِ | enquête judiciaire sur un décès | n | C2 | taḥqīq fī sabab al-wafā | - | فُتِحَ تَحْقِيقٌ فِي سَبَبِ الْوَفَاةِ. | Une enquête sur la cause du décès a été ouverte.
+11109 | droit | طَبِيبٌ شَرْعِيٌّ | médecin légiste | n | C2 | ṭabīb sharʿī | أَطِبَّاءُ شَرْعِيُّونَ | فَحَصَ الطَّبِيبُ الشَّرْعِيُّ الْجُثَّةَ. | Le médecin légiste a examiné le corps.
+11117 | droit | سُلْطَةٌ تَشْرِيعِيَّةٌ | pouvoir législatif, corps législatif | n | C2 | sulṭa tashrīʿiyya | - | يَتَوَلَّى الْبَرْلَمَانُ السُّلْطَةَ التَّشْرِيعِيَّةَ. | Le parlement exerce le pouvoir législatif.
+11134 | droit | بَاطِلٌ وَلَاغٍ | nul et non avenu | expr | C2 | bāṭil wa-lāgh | - | أَصْبَحَ الْعَقْدُ بَاطِلًا وَلَاغِيًا. | Le contrat est devenu nul et non avenu.
+11135 | droit | سُوءُ السُّلُوكِ | faute professionnelle, inconduite | n | C2 | sūʾ as-sulūk | - | فُصِلَ الْمُوَظَّفُ بِسَبَبِ سُوءِ السُّلُوكِ. | L'employé a été renvoyé pour inconduite.
+11136 | droit | غَيْرُ دُسْتُورِيٍّ | anticonstitutionnel | adj | C2 | ghayr dustūrī | - | رَأَتِ الْمَحْكَمَةُ أَنَّ الْقَانُونَ غَيْرُ دُسْتُورِيٍّ. | Le tribunal a jugé la loi anticonstitutionnelle.
+11140 | droit | تَنَازُلٌ | renonciation, désistement | n | C2 | tanāzul | تَنَازُلَاتٌ | وَقَّعَ الْوَارِثُ تَنَازُلًا عَنْ حَقِّهِ. | L'héritier a signé une renonciation à son droit.
+11144 | droit | إِصْلَاحِيٌّ | pénitentiaire, correctionnel | adj | C2 | iṣlāḥī | إِصْلَاحِيَّةٌ · إِصْلَاحِيُّونَ | نُقِلَ الْفَتَى إِلَى مُؤَسَّسَةٍ إِصْلَاحِيَّةٍ. | Le garçon a été transféré dans un établissement correctionnel.
+11150 | droit | مُخْبِرٌ | informateur, indicateur | n | C2 | mukhbir | مُخْبِرُونَ | سَاعَدَ الْمُخْبِرُ الشُّرْطَةَ. | L'informateur a aidé la police.
+11151 | droit | مُسْتَفِيدٌ | bénéficiaire | n | C2 | mustafīd | مُسْتَفِيدُونَ | الْمُسْتَفِيدُ مِنَ الْوَصِيَّةِ هُوَ الِابْنُ. | Le bénéficiaire du testament est le fils.
+11153 | droit | اِسْتِجْوَابٌ | interrogatoire | n | C2 | istijwāb | - | دَامَ الِاسْتِجْوَابُ سَاعَاتٍ. | L'interrogatoire a duré des heures.
+11156 | droit | عِقَابِيٌّ | punitif | adj | C2 | ʿiqābī | عِقَابِيَّةٌ · عِقَابِيُّونَ | اِتَّخَذَتِ الدَّوْلَةُ إِجْرَاءَاتٍ عِقَابِيَّةً. | L'État a pris des mesures punitives.
+11160 | droit | تَسْلِيمُ الْمُجْرِمِينَ | extradition | n | C2 | taslīm al-mujrimīn | - | لَا تُوجَدُ اِتِّفَاقِيَّةُ تَسْلِيمِ الْمُجْرِمِينَ بَيْنَهُمَا. | Il n'existe pas d'accord d'extradition entre eux.
+11164 | droit | إِفْلَاتٌ مِنَ الْعِقَابِ | impunité | n | C2 | iflāt min al-ʿiqāb | - | يُشَجِّعُ الْإِفْلَاتُ مِنَ الْعِقَابِ عَلَى الْجَرِيمَةِ. | L'impunité encourage le crime.
+11172 | droit | تَصْدِيقٌ | ratification, approbation | n | C2 | taṣdīq | - | يَحْتَاجُ الِاتِّفَاقُ إِلَى تَصْدِيقِ الْبَرْلَمَانِ. | L'accord requiert la ratification du parlement.
+11176 | droit | مُهْلَةٌ | délai, sursis, moratoire | n | C2 | muhla | مُهَلٌ | مَنَحَتِ الْمَحْكَمَةُ الْمَدِينَ مُهْلَةً. | Le tribunal a accordé un délai au débiteur.
+11178 | droit | شَهَادَةٌ سَمَاعِيَّةٌ | ouï-dire | n | C2 | shahāda samāʿiyya | - | لَا تُقْبَلُ الشَّهَادَةُ السَّمَاعِيَّةُ أَمَامَ الْقَضَاءِ. | Le ouï-dire n'est pas recevable devant la justice.
+11179 | droit | عِصْيَانٌ | rébellion, sédition | n | C2 | ʿiṣyān | - | قَمَعَتِ الدَّوْلَةُ الْعِصْيَانَ الْمُسَلَّحَ. | L'État a réprimé la rébellion armée.
+11181 | droit | مُرَخَّصٌ لَهُ | titulaire d'une licence | n | C2 | murakhkhaṣ lah | - | الْمُرَخَّصُ لَهُ مُلْزَمٌ بِالشُّرُوطِ. | Le titulaire de la licence est tenu aux conditions.
+11183 | droit | وَاجِبُ النَّفَاذِ | exécutoire | adj | C2 | wājib an-nafādh | - | أَصْبَحَ الْحُكْمُ وَاجِبَ النَّفَاذِ. | Le jugement est devenu exécutoire.
+11184 | droit | فِيمَا يَلِي | ci-après | adv | C2 | fīmā yalī | - | نَذْكُرُ فِيمَا يَلِي الشُّرُوطَ. | Nous énonçons ci-après les conditions.
+11187 | droit | رَجْعِيُّ الْأَثَرِ | rétroactif | adj | C2 | rajʿī al-athar | - | هٰذَا قَانُونٌ رَجْعِيُّ الْأَثَرِ. | C'est une loi rétroactive.
+11188 | droit | مُوَقِّعٌ | signataire | n | C2 | muwaqqiʿ | مُوَقِّعُونَ | الْمُوَقِّعُ عَلَى الْعَقْدِ هُوَ الْمُدِيرُ. | Le signataire du contrat est le directeur.
+11191 | droit | تَعْوِيضِيٌّ | compensatoire | adj | C2 | taʿwīḍī | تَعْوِيضِيَّةٌ · تَعْوِيضِيُّونَ | دَفَعَتِ الشَّرِكَةُ مَبْلَغًا تَعْوِيضِيًّا. | La société a versé une somme compensatoire.
+11195 | droit | تَشْهِيرِيٌّ | diffamatoire | adj | C2 | tashhīrī | تَشْهِيرِيَّةٌ · تَشْهِيرِيُّونَ | نَشَرَ الصَّحَفِيُّ مَقَالًا تَشْهِيرِيًّا. | Le journaliste a publié un article diffamatoire.
+11196 | droit | تَعَدٍّ | empiétement, atteinte (aux droits d'autrui) | n | C2 | taʿadd | - | شَكَا الْجَارُ مِنَ التَّعَدِّي عَلَى أَرْضِهِ. | Le voisin s'est plaint de l'empiétement sur son terrain.
+11197 | droit | مُلْتَمِسٌ | requérant, pétitionnaire | n | C2 | multamis | مُلْتَمِسُونَ | قَدَّمَ الْمُلْتَمِسُ طَلَبَهُ إِلَى الْمَحْكَمَةِ. | Le requérant a déposé sa demande au tribunal.
+11203 | droit | عَيْبٌ شَكْلِيٌّ | vice de forme, détail technique | n | C2 | ʿayb shaklī | عُيُوبٌ شَكْلِيَّةٌ | أُلْغِيَ الْحُكْمُ بِسَبَبِ عَيْبٍ شَكْلِيٍّ. | Le jugement a été annulé pour vice de forme.
+20003 | droit | مُسْتَأْنِفٌ | appelant | n | C2 | mustaʾnif | مُسْتَأْنِفُونَ | قَدَّمَ الْمُسْتَأْنِفُ مُذَكِّرَةً جَدِيدَةً. | L'appelant a présenté un nouveau mémoire.
+11208 | droit | مُتَآمِرٌ | conspirateur | n | C2 | mutaʾāmir | مُتَآمِرُونَ | اِعْتَقَلَتِ الشُّرْطَةُ الْمُتَآمِرِينَ. | La police a arrêté les conspirateurs.
+11209 | droit | جِهَازُ كَشْفِ الْكَذِبِ | détecteur de mensonges | n | C2 | jihāz kashf al-kadhib | - | خَضَعَ الْمُشْتَبَهُ بِهِ لِجِهَازِ كَشْفِ الْكَذِبِ. | Le suspect a passé le détecteur de mensonges.
+11231 | droit | دُسْتُورِيَّةٌ | constitutionnalité | n | C2 | dustūriyya | - | فَحَصَتِ الْمَحْكَمَةُ دُسْتُورِيَّةَ الْقَانُونِ. | Le tribunal a examiné la constitutionnalité de la loi.
+11258 | droit | لَجْنَةُ الْإِفْرَاجِ الْمَشْرُوطِ | commission des libérations conditionnelles | n | C2 | lajna al-ifrāj al-mashrūṭ | - | تَدْرُسُ لَجْنَةُ الْإِفْرَاجِ الْمَشْرُوطِ الْمِلَفَّاتِ. | La commission des libérations conditionnelles étudie les dossiers.
+5237 | ecole | رَفَعَ يَدَهُ | lever la main | expr | A1 | rafaʿ yadah | - | رَفَعَ التِّلْمِيذُ يَدَهُ لِيَسْأَلَ. | L'élève a levé la main pour poser une question.
+5455 | ecole | أَنْجَزَ الْوَاجِبَ | faire ses devoirs | expr | A1 | anjaz al-wājib | - | أَنْجَزَتِ الْبِنْتُ الْوَاجِبَ مَسَاءً. | La fille a fait ses devoirs le soir.
+5460 | ecole | هَلْ يُمْكِنُكَ أَنْ تُعِيدَ | pourriez-vous répéter ? | expr | A1 | hal yumkinuk an tuʿīd | - | هَلْ يُمْكِنُكَ أَنْ تُعِيدَ مِنْ فَضْلِكَ؟ | Pourriez-vous répéter, s'il vous plaît ?
+5463 | ecole | هَلْ يُمْكِنُكَ أَنْ تَتَكَلَّمَ بِبُطْءٍ | pourriez-vous parler plus lentement ? | expr | A1 | hal yumkinuk an tatakallam bibuṭʾ | - | هَلْ يُمْكِنُكَ أَنْ تَتَكَلَّمَ بِبُطْءٍ؟ | Pourriez-vous parler lentement ?
+5464 | ecole | مَا مَعْنَى هٰذَا | qu'est-ce que ça veut dire ? | expr | A1 | mā maʿnā hādhā | - | مَا مَعْنَى هٰذَا يَا أُسْتَاذُ؟ | Que veut dire cela, monsieur ?
+5467 | ecole | فِي الْمَدْرَسَةِ | à l'école | adv | A1 | fī al-madrasa | - | يَلْعَبُ الْأَطْفَالُ فِي الْمَدْرَسَةِ. | Les enfants jouent à l'école.
+5183 | ecole | حِصَّةُ الرَّسْمِ | cours d'arts plastiques | n | A2 | ḥiṣṣa ar-rasm | - | أُحِبُّ حِصَّةَ الرَّسْمِ. | J'aime le cours d'arts plastiques.
+5225 | ecole | قَلَمُ صَمْغٍ | bâton de colle | n | A2 | qalam ṣamgh | أَقْلَامُ صَمْغٍ | اِشْتَرَيْتُ قَلَمَ صَمْغٍ لِلْمَدْرَسَةِ. | J'ai acheté un bâton de colle pour l'école.
+5257 | ecole | يَوْمٌ رِيَاضِيٌّ | journée sportive | n | A2 | yawm riyāḍī | - | يُقَامُ الْيَوْمُ الرِّيَاضِيُّ فِي الرَّبِيعِ. | La journée sportive a lieu au printemps.
+5260 | ecole | وَجْبَةٌ مَدْرَسِيَّةٌ | repas de la cantine | n | A2 | wajba madrasiyya | وَجَبَاتٌ مَدْرَسِيَّةٌ | تَكُونُ الْوَجْبَةُ الْمَدْرَسِيَّةُ سَاخِنَةً. | Le repas de la cantine est chaud.
+5261 | ecole | وَجْبَةٌ مَحْمُولَةٌ | panier-repas | n | A2 | wajba maḥmūla | وَجَبَاتٌ مَحْمُولَةٌ | أَخَذَ الْوَلَدُ وَجْبَةً مَحْمُولَةً إِلَى الْمَدْرَسَةِ. | Le garçon a emporté un panier-repas à l'école.
+5262 | ecole | مُخْتَبَرُ الْعُلُومِ | laboratoire de sciences | n | A2 | mukhtabar al-ʿulūm | - | نَعْمَلُ فِي مُخْتَبَرِ الْعُلُومِ. | Nous travaillons au laboratoire de sciences.
+5294 | ecole | عَمَلٌ مَدْرَسِيٌّ | travail scolaire | n | A2 | ʿamal madrasī | - | يَكْتُبُ الطِّفْلُ عَمَلَهُ الْمَدْرَسِيَّ. | L'enfant écrit son travail scolaire.
+5456 | ecole | اِلْتَحَقَ بِدَوْرَةٍ | suivre une formation | expr | A2 | iltaḥaq bidawra | - | اِلْتَحَقَ أَبِي بِدَوْرَةٍ فِي الْحَاسُوبِ. | Mon père suit une formation en informatique.
+5459 | ecole | أَدَّى اِمْتِحَانًا | passer un examen | expr | A2 | addā imtiḥānā | - | أَدَّى الطُّلَّابُ اِمْتِحَانًا صَعْبًا. | Les étudiants ont passé un examen difficile.
+5468 | ecole | بِقَلَمِ الرَّصَاصِ | au crayon | adv | A2 | biqalam ar-raṣāṣ | - | اُكْتُبْ بِقَلَمِ الرَّصَاصِ. | Écris au crayon.
+5166 | ecole | دَوَّنَ مُلَاحَظَاتٍ | prendre des notes | expr | B1 | dawwan mulāḥaẓāt | - | دَوَّنَ الطَّالِبُ مُلَاحَظَاتٍ أَثْنَاءَ الدَّرْسِ. | L'étudiant a pris des notes pendant le cours.
+5167 | langue | مُفْرَدَاتٌ | vocabulaire | n | B1 | mufradāt | - | أَحْفَظُ مُفْرَدَاتٍ جَدِيدَةً كُلَّ يَوْمٍ. | J'apprends de nouveaux mots chaque jour.
+5218 | ecole | مُسَاعِدُ مُعَلِّمٍ | assistant d'éducation | n | B1 | musāʿid muʿallim | مُسَاعِدُو مُعَلِّمِينَ | يُسَاعِدُ مُسَاعِدُ الْمُعَلِّمِ التَّلَامِيذَ. | L'assistant d'éducation aide les élèves.
+5238 | ecole | تَرْبِيَةٌ دِينِيَّةٌ | enseignement religieux | n | B1 | tarbiya dīniyya | - | نَدْرُسُ التَّرْبِيَةَ الدِّينِيَّةَ يَوْمَ الْأَحَدِ. | Nous avons l'enseignement religieux le dimanche.
+5313 | ecole | أَعَادَ الْكِتَابَةَ | réécrire | expr | B1 | aʿād al-kitāba | - | أَعَادَ الطَّالِبُ الْكِتَابَةَ بِخَطٍّ وَاضِحٍ. | L'étudiant a réécrit d'une écriture claire.
+5405 | ecole | دَفْتَرُ مُلَاحَظَاتٍ | bloc-notes | n | B1 | daftar mulāḥaẓāt | دَفَاتِرُ مُلَاحَظَاتٍ | أَحْمِلُ دَفْتَرَ مُلَاحَظَاتٍ صَغِيرًا. | Je porte un petit bloc-notes.
+5420 | ecole | سَجَّلَ الْحُضُورَ | faire l'appel | expr | B1 | sajjal al-ḥuḍūr | - | سَجَّلَ الْمُعَلِّمُ الْحُضُورَ فِي أَوَّلِ الْحِصَّةِ. | Le professeur a fait l'appel au début du cours.
+5453 | ecole | قَاعَةُ الطَّعَامِ | réfectoire | n | B1 | qāʿa aṭ-ṭaʿām | - | يَأْكُلُ التَّلَامِيذُ فِي قَاعَةِ الطَّعَامِ. | Les élèves mangent au réfectoire.
+5471 | ecole | بَذَلَ جُهْدًا كَبِيرًا | faire de gros efforts | expr | B1 | badhal juhdā kabīrā | - | بَذَلَ التِّلْمِيذُ جُهْدًا كَبِيرًا لِلنَّجَاحِ. | L'élève a fait de gros efforts pour réussir.
+5197 | ecole | أَعْمَالُ السَّنَةِ | travaux notés de l'année, contrôle continu | n | B2 | aʿmāl as-sana | - | تُحْسَبُ أَعْمَالُ السَّنَةِ فِي الْعَلَامَةِ النِّهَائِيَّةِ. | Le contrôle continu compte dans la note finale.
+5236 | ecole | اِمْتِحَانُ الدَّوْرِ الثَّانِي | session de rattrapage | n | B2 | imtiḥān ad-dawr ath-thānī | - | رَسَبَ فِي الصَّيْفِ فَأَدَّى اِمْتِحَانَ الدَّوْرِ الثَّانِي. | Il a échoué en été et a passé la session de rattrapage.
+5242 | ecole | خُطَّةُ الدَّرْسِ | fiche de préparation (plan de cours) | n | B2 | khuṭṭa ad-dars | خُطَطُ الدَّرْسِ | كَتَبَ الْمُعَلِّمُ خُطَّةَ الدَّرْسِ قَبْلَ الْحِصَّةِ. | Le professeur a rédigé sa fiche de préparation avant le cours.
+5243 | ecole | طَالِبٌ جَامِعِيٌّ | étudiant de licence, étudiant universitaire | n | B2 | ṭālib jāmiʿī | طُلَّابٌ جَامِعِيُّونَ | هُوَ طَالِبٌ جَامِعِيٌّ فِي سَنَتِهِ الثَّانِيَةِ. | Il est étudiant à l'université, en deuxième année.
+5244 | ecole | طَالِبُ دِرَاسَاتٍ عُلْيَا | étudiant de troisième cycle | n | C1 | ṭālib dirāsāt ʿulyā | طُلَّابُ دِرَاسَاتٍ عُلْيَا | يُعِدُّ طَالِبُ الدِّرَاسَاتِ الْعُلْيَا بَحْثًا. | L'étudiant de troisième cycle prépare une recherche.
+5270 | ecole | تَعْلِيمٌ مَنْزِلِيٌّ | instruction à la maison | n | B2 | taʿlīm manzilī | - | اِخْتَارَتِ الْأُسْرَةُ التَّعْلِيمَ الْمَنْزِلِيَّ. | La famille a choisi l'instruction à la maison.
+5285 | ecole | تَغَيَّبَ عَنِ الْمَدْرَسَةِ | faire l'école buissonnière | expr | B2 | taghayyab ʿan al-madrasa | - | تَغَيَّبَ الْوَلَدُ عَنِ الْمَدْرَسَةِ بِلَا عُذْرٍ. | Le garçon a séché l'école sans excuse.
+5326 | langue | الْمُتَكَلِّمُ | première personne (celui qui parle) | n | B2 | al-mutakallim | - | ضَمِيرُ الْمُتَكَلِّمِ هُوَ «أَنَا». | Le pronom de la première personne est « moi ».
+5327 | langue | الْمُخَاطَبُ | deuxième personne (celui à qui l'on parle) | n | B2 | al-mukhāṭab | - | ضَمِيرُ الْمُخَاطَبِ هُوَ «أَنْتَ». | Le pronom de la deuxième personne est « toi ».
+5328 | langue | الْغَائِبُ | troisième personne (celui dont on parle) | n | B2 | al-ghāʾib | - | ضَمِيرُ الْغَائِبِ هُوَ «هُوَ». | Le pronom de la troisième personne est « lui ».
+5338 | ecole | خَرْبَشَةٌ | gribouillage | n | B2 | kharbasha | خَرْبَشَاتٌ | مَلَأَ الطِّفْلُ الْوَرَقَةَ بِالْخَرْبَشَةِ. | L'enfant a rempli la feuille de gribouillis.
+5339 | langue | شَرْطَةٌ مَائِلَةٌ | barre oblique | n | B2 | sharṭa māʾila | - | اُكْتُبْ شَرْطَةً مَائِلَةً بَيْنَ الْكَلِمَتَيْنِ. | Écris une barre oblique entre les deux mots.
+5447 | ecole | مَدَى الِانْتِبَاهِ | capacité de concentration | n | B2 | mada al-intibāh | - | مَدَى الِانْتِبَاهِ عِنْدَ الطِّفْلِ قَصِيرٌ. | La capacité de concentration de l'enfant est courte.
+5458 | ecole | أَجْرَى الْحِسَابَ | faire le calcul | expr | B2 | ajrā al-ḥisāb | - | أَجْرَى التِّلْمِيذُ الْحِسَابَ بِسُرْعَةٍ. | L'élève a fait le calcul rapidement.
+5192 | ecole | دُكْتُورَاهٌ | doctorat | n | C1 | duktūrāh | - | حَصَلَ الْبَاحِثُ عَلَى دُكْتُورَاهٍ فِي الْفِيزْيَاءِ. | Le chercheur a obtenu un doctorat en physique.
+5198 | ecole | تَلْقِينٌ | apprentissage par cœur imposé, inculcation | n | C1 | talqīn | - | يَعْتَمِدُ هٰذَا التَّعْلِيمُ عَلَى التَّلْقِينِ. | Cet enseignement repose sur l'apprentissage par cœur.
+5199 | ecole | مَحْوُ الْأُمِّيَّةِ | alphabétisation | n | C1 | maḥw al-ummiyya | - | تَدْعَمُ الدَّوْلَةُ بَرَامِجَ مَحْوِ الْأُمِّيَّةِ. | L'État soutient les programmes d'alphabétisation.
+5269 | ecole | أُمِّيَّةٌ | analphabétisme, illettrisme | n | C1 | ummiyya | - | تَنْتَشِرُ الْأُمِّيَّةُ فِي بَعْضِ الْقُرَى. | L'analphabétisme est répandu dans certains villages.
+5250 | ecole | خِرِّيجٌ | diplômé, ancien élève | n | C1 | khirrīj | خِرِّيجُونَ | الْتَقَى الْخِرِّيجُونَ فِي الْجَامِعَةِ. | Les anciens élèves se sont retrouvés à l'université.
+5330 | ecole | مُشْرِفُ الدَّاخِلِيَّةِ | surveillant d'internat | n | C1 | mushrif ad-dākhiliyya | - | يُرَاقِبُ مُشْرِفُ الدَّاخِلِيَّةِ الطُّلَّابَ لَيْلًا. | Le surveillant d'internat surveille les élèves la nuit.
+5334 | langue | مُتَعَدٍّ | transitif (verbe qui a un complément d'objet) | adj | C1 | mutaʿadd | - | الْفِعْلُ «كَتَبَ» فِعْلٌ مُتَعَدٍّ. | Le verbe « écrire » est un verbe transitif.
+5345 | ecole | تَأْدِيبِيٌّ | disciplinaire | adj | C1 | taʾdībī | تَأْدِيبِيَّةٌ · تَأْدِيبِيُّونَ | عُقِدَ مَجْلِسٌ تَأْدِيبِيٌّ لِلطَّالِبِ. | Un conseil de discipline a été réuni pour l'étudiant.
+5346 | langue | عِلْمُ الْمُصْطَلَحِ | terminologie | n | C1 | ʿilm al-muṣṭalaḥ | - | يَهْتَمُّ عِلْمُ الْمُصْطَلَحِ بِالْمَصْطَلَحَاتِ الْعِلْمِيَّةِ. | La terminologie s'occupe des termes scientifiques.
+5354 | ecole | تَمْهِيدِيٌّ | d'introduction, préparatoire | adj | C1 | tamhīdī | تَمْهِيدِيَّةٌ · تَمْهِيدِيُّونَ | اِلْتَحَقَ بِدَوْرَةٍ تَمْهِيدِيَّةٍ. | Il s'est inscrit à un cours d'introduction.
+5361 | langue | شَرْطِيٌّ | conditionnel | adj | C1 | sharṭī | شَرْطِيَّةٌ · شَرْطِيُّونَ | «إِنْ» أَدَاةٌ شَرْطِيَّةٌ. | « Si » est une particule conditionnelle.
+5381 | ecole | سَرِقَةٌ أَدَبِيَّةٌ | plagiat | n | C1 | sariqa adabiyya | سَرِقَاتٌ أَدَبِيَّةٌ | اُتُّهِمَ الْكَاتِبُ بِسَرِقَةٍ أَدَبِيَّةٍ. | L'écrivain a été accusé de plagiat.
+5390 | ecole | أَعَادَ الصِّيَاغَةَ | paraphraser, reformuler | expr | C1 | aʿād aṣ-ṣiyāgha | - | أَعَادَ الطَّالِبُ الصِّيَاغَةَ بِأُسْلُوبِهِ. | L'étudiant a reformulé avec son propre style.
+5393 | ecole | مُتَعَدِّدُ اللُّغَاتِ | multilingue | adj | C1 | mutaʿaddid al-lughāt | مُتَعَدِّدَةُ اللُّغَاتِ | الْمَغْرِبُ بَلَدٌ مُتَعَدِّدُ اللُّغَاتِ. | Le Maroc est un pays multilingue.
+5395 | langue | اِشْتِقَاقٌ | dérivation, étymologie | n | C1 | ishtiqāq | - | يَدْرُسُ عِلْمُ الِاشْتِقَاقِ أَصْلَ الْكَلِمَاتِ. | La science de la dérivation étudie l'origine des mots.
+5399 | ecole | خَطٌّ مُتَّصِلٌ | écriture cursive | n | C1 | khaṭṭ muttaṣil | - | يَكْتُبُ الْأَطْفَالُ بِخَطٍّ مُتَّصِلٍ. | Les enfants écrivent en écriture cursive.

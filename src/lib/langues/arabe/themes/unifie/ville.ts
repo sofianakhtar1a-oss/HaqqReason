@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « La ville » (175 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « La ville » (239 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_VILLE = themeArUnifie(
@@ -21,6 +21,7 @@ ar:ville:yasar | يَسَارٌ | gauche | n | A1 | yasār | - | اِنْعَط�
 ar:ville:masjid | مَسْجِدٌ | mosquée | n | A1 | masjid | مَسَاجِدُ | نُصَلِّي فِي الْمَسْجِدِ يَوْمَ الْجُمُعَةِ. | Nous prions à la mosquée le vendredi.
 ar:ville:mawqif-al-hafila | مَوْقِفُ الْحَافِلَةِ | arrêt de bus | n | A1 | mawqif al-ḥāfila | مَوَاقِفُ الْحَافِلَاتِ | مَوْقِفُ الْحَافِلَةِ قَرِيبٌ مِنْ بَيْتِي. | L'arrêt de bus est près de chez moi.
 ar:ville:maqha | مَقْهًى | café (lieu) | n | A1 | maqhā | مَقَاهٍ | نَجْلِسُ فِي الْمَقْهَى بَعْدَ الدَّرْسِ. | Nous nous asseyons au café après le cours.
+ar:ville:inatafa-yaminan | اِنْعَطَفَ يَمِينًا | tourner à droite | expr | A1 | inʿaṭafa yamīnan | - | اِنْعَطَفَ السَّائِقُ يَمِينًا عِنْدَ الْإِشَارَةِ. | Le conducteur a tourné à droite au feu.
 ar:ville:amama | أَمَامَ | devant | prep | A2 | amāma | - | تَقِفُ السَّيَّارَةُ أَمَامَ الْبَيْتِ. | La voiture est arrêtée devant la maison.
 ar:ville:wasala | وَصَلَ | arriver | v | A2 | waṣala | يَصِلُ · وُصُولٌ | وَصَلَ أَخِي إِلَى الْمَدِينَةِ أَمْسِ. | Mon frère est arrivé en ville hier.
 ar:ville:khalfa | خَلْفَ | derrière | prep | A2 | khalfa | - | الْحَدِيقَةُ خَلْفَ الْمَسْجِدِ. | Le jardin est derrière la mosquée.
@@ -74,12 +75,17 @@ ar:ville:ittijah-wahid | اِتِّجَاهٌ وَاحِدٌ | sens unique | n |
 ar:ville:maktaba-amma | مَكْتَبَةٌ عَامَّةٌ | bibliothèque publique | n | A2 | maktaba ʿāmma | مَكْتَبَاتٌ عَامَّةٌ | نَقْرَأُ الْكُتُبَ فِي الْمَكْتَبَةِ الْعَامَّةِ. | Nous lisons des livres à la bibliothèque publique.
 ar:ville:hadiqat-al-hayawanat | حَدِيقَةُ الْحَيَوَانَاتِ | zoo | n | A2 | ḥadīqat al-ḥayawānāt | - | زُرْنَا حَدِيقَةَ الْحَيَوَانَاتِ يَوْمَ الْأَحَدِ. | Nous avons visité le zoo dimanche.
 ar:ville:alamat-al-murur | عَلَامَةُ الْمُرُورِ | panneau de signalisation | n | A2 | ʿalāmat al-murūr | عَلَامَاتُ الْمُرُورِ | تَعَلَّمَ الْأَطْفَالُ عَلَامَاتِ الْمُرُورِ فِي الْمَدْرَسَةِ. | Les enfants ont appris les panneaux de signalisation à l'école.
+ar:ville:makan-wuquf | مَكَانُ وُقُوفٍ | place de parking | n | A2 | makān wuqūf | أَمَاكِنُ وُقُوفٍ | وَجَدْتُ مَكَانَ وُقُوفٍ قُرْبَ الْمَسْجِدِ. | J'ai trouvé une place de parking près de la mosquée.
+ar:ville:matjar-al-hayawanat-al-alifa | مَتْجَرُ الْحَيَوَانَاتِ الْأَلِيفَةِ | animalerie | n | A2 | matjar al-ḥayawānāt al-alīfa | - | اِشْتَرَى الْوَلَدُ سَمَكَةً مِنْ مَتْجَرِ الْحَيَوَانَاتِ الْأَلِيفَةِ. | Le garçon a acheté un poisson à l'animalerie.
+ar:ville:marra-amama | مَرَّ أَمَامَ | passer devant | expr | A2 | marra amāma | - | مَرَّتِ الْحَافِلَةُ أَمَامَ الْمَدْرَسَةِ. | Le bus est passé devant l'école.
+ar:ville:kabina-al-hatif | كَابِينَةُ الْهَاتِفِ | cabine téléphonique | n | A2 | kābīna al-hātif | كَابِينَاتُ الْهَاتِفِ | دَخَلَ الرَّجُلُ كَابِينَةَ الْهَاتِفِ لِيَتَّصِلَ بِأَهْلِهِ. | L'homme est entré dans la cabine téléphonique pour appeler sa famille.
+ar:ville:inda-zawiya-ash-shari | عِنْدَ زَاوِيَةِ الشَّارِعِ | au coin de la rue | expr | A2 | ʿinda zāwiya ash-shāriʿ | - | الْمَخْبَزُ عِنْدَ زَاوِيَةِ الشَّارِعِ. | La boulangerie est au coin de la rue.
 ar:ville:mawqif | مَوْقِفٌ | arrêt, parking | n | B1 | mawqif | مَوَاقِفُ | أَيْنَ مَوْقِفُ الْحَافِلَةِ؟ | Où est l'arrêt du bus ?
 ar:ville:ishara | إِشَارَةٌ | signal, feu de signalisation | n | B1 | ishāra | إِشَارَاتٌ | تَوَقَّفَتِ السَّيَّارَةُ عِنْدَ الْإِشَارَةِ الْحَمْرَاءِ. | La voiture s'est arrêtée au feu rouge.
 ar:ville:abara | عَبَرَ | traverser | v | B1 | ʿabara | يَعْبُرُ · عُبُورٌ | عَبَرَ الطِّفْلُ الشَّارِعَ مَعَ أَبِيهِ. | L'enfant a traversé la rue avec son père.
 ar:frequence:burj | بُرْجٌ | tour | n | B1 | burj | أَبْرَاجٌ | صَعِدْنَا إِلَى أَعْلَى الْبُرْجِ. | Nous sommes montés en haut de la tour.
 ar:ville:masrif | مَصْرِفٌ | banque | n | B1 | maṣrif | مَصَارِفُ | الْمَصْرِفُ مُغْلَقٌ يَوْمَ الْأَحَدِ. | La banque est fermée le dimanche.
-ar:ville:maydan | مَيْدَانٌ | place (publique) | n | B1 | maydān | مَيَادِينُ | يَجْتَمِعُ النَّاسُ فِي الْمَيْدَانِ. | Les gens se rassemblent sur la place.
+ar:ville:maydan | مَيْدَانٌ | place (publique) ; grande place | n | B1 | maydān | مَيَادِينُ | يَجْتَمِعُ النَّاسُ فِي الْمَيْدَانِ. | Les gens se rassemblent sur la place.
 ar:frequence:muqim | مُقِيمٌ | résident | n | B1 | muqīm | مُقِيمُونَ | الْمُقِيمُ فِي هٰذِهِ الْمَدِينَةِ يَدْفَعُ ضَرِيبَةً. | Le résident de cette ville paie un impôt.
 ar:ville:rasif | رَصِيفٌ | trottoir, quai | n | B1 | raṣīf | أَرْصِفَةٌ | يَمْشِي الرَّجُلُ عَلَى الرَّصِيفِ. | L'homme marche sur le trottoir.
 ar:ville:ziham | زِحَامٌ | embouteillage, foule | n | B1 | ziḥām | - | فِي الْمَدِينَةِ زِحَامٌ كَثِيرٌ صَبَاحًا. | Il y a beaucoup d'embouteillages en ville le matin.
@@ -136,6 +142,19 @@ ar:ville:bawwaba-dawwara | بَوَّابَةٌ دَوَّارَةٌ | tournique
 ar:ville:mabna-makatib | مَبْنَى مَكَاتِبَ | immeuble de bureaux | n | B1 | mabnā makātib | مَبَانِي مَكَاتِبَ | يَعْمَلُ أَبِي فِي مَبْنَى مَكَاتِبَ كَبِيرٍ. | Mon père travaille dans un grand immeuble de bureaux.
 ar:ville:inarat-ash-shawari | إِنَارَةُ الشَّوَارِعِ | éclairage public | n | B1 | inārat ash-shawāriʿ | - | تَعَطَّلَتْ إِنَارَةُ الشَّوَارِعِ فِي الْحَيِّ. | L'éclairage public est tombé en panne dans le quartier.
 ar:ville:burj-as-saa | بُرْجُ السَّاعَةِ | tour de l'horloge | n | B1 | burj as-sāʿa | - | نَلْتَقِي تَحْتَ بُرْجِ السَّاعَةِ. | Nous nous retrouvons sous la tour de l'horloge.
+ar:ville:wafid-jadid | وَافِدٌ جَدِيدٌ | nouveau venu | n | B1 | wāfid jadīd | - | رَحَّبَ الْجِيرَانُ بِالْوَافِدِ الْجَدِيدِ. | Les voisins ont souhaité la bienvenue au nouveau venu.
+ar:ville:ibn-al-hayy | اِبْنُ الْحَيِّ | habitant du coin, enfant du quartier | n | B1 | ibn al-ḥayy | أَبْنَاءُ الْحَيِّ | هُوَ اِبْنُ الْحَيِّ وَيَعْرِفُ كُلَّ الْأَزِقَّةِ. | C'est un enfant du quartier et il connaît toutes les ruelles.
+ar:ville:maghsala-dhatiyyat-al-khidma | مَغْسَلَةٌ ذَاتِيَّةُ الْخِدْمَةِ | laverie automatique | n | B1 | maghsala dhātiyyat al-khidma | - | غَسَلْتُ مَلَابِسِي فِي مَغْسَلَةٍ ذَاتِيَّةِ الْخِدْمَةِ. | J'ai lavé mes vêtements dans une laverie automatique.
+ar:ville:markaz-tajmil | مَرْكَزُ تَجْمِيلٍ | institut de beauté | n | B1 | markaz tajmīl | - | ذَهَبَتِ الْعَرُوسُ إِلَى مَرْكَزِ تَجْمِيلٍ قَبْلَ الْحَفْلِ. | La mariée est allée dans un institut de beauté avant la fête.
+ar:ville:salun-azafir | صَالُونُ أَظَافِرَ | bar à ongles | n | B1 | ṣālūn aẓāfir | - | اِفْتَتَحَتْ سَيِّدَةٌ صَالُونَ أَظَافِرَ جَدِيدًا. | Une dame a ouvert un nouveau bar à ongles.
+ar:ville:fi-al-bayt-al-mujawir | فِي الْبَيْتِ الْمُجَاوِرِ | à côté, chez le voisin | expr | B1 | fī al-bayt al-mujāwir | - | يَسْكُنُ صَدِيقِي فِي الْبَيْتِ الْمُجَاوِرِ. | Mon ami habite à côté, chez le voisin.
+ar:ville:qarib-jiddan | قَرِيبٌ جِدًّا | tout près | expr | B1 | qarīb jiddan | - | بَيْتُنَا قَرِيبٌ جِدًّا مِنَ الْمَسْجِدِ. | Notre maison est tout près de la mosquée.
+ar:ville:wuquf | وُقُوفٌ | stationnement | n | B1 | wuqūf | - | يُمْنَعُ وُقُوفُ السَّيَّارَاتِ أَمَامَ الْمَدْرَسَةِ. | Le stationnement des voitures est interdit devant l'école.
+ar:ville:mirhad-an-nisa | مِرْحَاضُ النِّسَاءِ | toilettes pour dames | n | B1 | mirḥāḍ an-nisāʾ | مَرَاحِيضُ النِّسَاءِ | اِتَّجَهَتِ الْمَرْأَةُ إِلَى مِرْحَاضِ النِّسَاءِ. | La femme s'est dirigée vers les toilettes pour dames.
+ar:ville:mirhad-ar-rijal | مِرْحَاضُ الرِّجَالِ | toilettes pour hommes | n | B1 | mirḥāḍ ar-rijāl | مَرَاحِيضُ الرِّجَالِ | مِرْحَاضُ الرِّجَالِ فِي نِهَايَةِ الْمَمَرِّ. | Les toilettes pour hommes sont au bout du couloir.
+ar:ville:mirhad-li-dhawi-al-iaqa | مِرْحَاضٌ لِذَوِي الْإِعَاقَةِ | toilettes pour personnes handicapées | n | B1 | mirḥāḍ li dhawī al-iʿāqa | مَرَاحِيضُ لِذَوِي الْإِعَاقَةِ | فِي الْمَحَطَّةِ مِرْحَاضٌ لِذَوِي الْإِعَاقَةِ. | Il y a dans la gare des toilettes pour personnes handicapées.
+ar:ville:mawqif-mukhassas-li-dhawi-al-iaqa | مَوْقِفٌ مُخَصَّصٌ لِذَوِي الْإِعَاقَةِ | stationnement réservé aux personnes handicapées | n | B1 | mawqif mukhaṣṣaṣ li dhawī al-iʿāqa | - | أَوْقَفَ السَّائِقُ سَيَّارَتَهُ فِي مَوْقِفٍ مُخَصَّصٍ لِذَوِي الْإِعَاقَةِ. | Le conducteur a garé sa voiture sur une place réservée aux personnes handicapées.
+ar:ville:mawqif-mughatta | مَوْقِفٌ مُغَطًّى | parking couvert | n | B1 | mawqif mughaṭṭā | مَوَاقِفُ مُغَطَّاةٌ | تَرَكْتُ السَّيَّارَةَ فِي مَوْقِفٍ مُغَطًّى. | J'ai laissé la voiture dans un parking couvert.
 ar:frequence:maqbara | مَقْبَرَةٌ | cimetière | n | B2 | maqbara | مَقَابِرُ | تَقَعُ الْمَقْبَرَةُ خَارِجَ الْقَرْيَةِ. | Le cimetière se trouve hors du village.
 ar:frequence:muzdahim | مُزْدَحِمٌ | bondé, encombré | adj | B2 | muzdaḥim | مُزْدَحِمَةٌ · مُزْدَحِمُونَ | الشَّارِعُ مُزْدَحِمٌ الْيَوْمَ. | La rue est bondée aujourd'hui.
 ar:frequence:marab | مَرْآبٌ | garage | n | B2 | marʾab | مَرَائِبُ | أَوْقَفَ الْأَبُ السَّيَّارَةَ فِي الْمَرْآبِ. | Le père a garé la voiture dans le garage.
@@ -145,7 +164,7 @@ ar:frequence:hadm | هَدْمٌ | démolition | n | B2 | hadm | - | بَدَأ�
 ar:frequence:buqa | بُقْعَةٌ | tache, endroit | n | B2 | buqʿa | بُقَعٌ | ظَهَرَتْ بُقْعَةٌ سَوْدَاءُ عَلَى الْقَمِيصِ. | Une tache noire est apparue sur la chemise.
 ar:frequence:hufra | حُفْرَةٌ | fosse, trou | n | B2 | ḥufra | حُفَرٌ | سَقَطَ الْوَلَدُ فِي حُفْرَةٍ عَمِيقَةٍ. | L'enfant est tombé dans un trou profond.
 ar:frequence:amud | عَمُودٌ | pilier, colonne | n | B2 | ʿamūd | أَعْمِدَةٌ | يَرْتَكِزُ السَّقْفُ عَلَى عَمُودٍ كَبِيرٍ. | Le toit repose sur un grand pilier.
-ar:ville:malam | مَعْلَمٌ | monument, point de repère | n | B2 | maʿlam | مَعَالِمُ | الْمَسْجِدُ الْكَبِيرُ مَعْلَمٌ مَشْهُورٌ فِي الْمَدِينَةِ. | La grande mosquée est un monument célèbre de la ville.
+ar:ville:malam | مَعْلَمٌ | monument, point de repère ; jalon | n | B2 | maʿlam | مَعَالِمُ | الْمَسْجِدُ الْكَبِيرُ مَعْلَمٌ مَشْهُورٌ فِي الْمَدِينَةِ. | La grande mosquée est un monument célèbre de la ville.
 ar:ville:mintaqa-sinaiyya | مِنْطَقَةٌ صِنَاعِيَّةٌ | zone industrielle | n | B2 | minṭaqa ṣināʿiyya | مَنَاطِقُ صِنَاعِيَّةٌ | تَقَعُ الْمَصَانِعُ فِي الْمِنْطَقَةِ الصِّنَاعِيَّةِ. | Les usines se trouvent dans la zone industrielle.
 ar:ville:mujamma-sakani | مُجَمَّعٌ سَكَنِيٌّ | lotissement, ensemble résidentiel | n | B2 | mujammaʿ sakanī | مُجَمَّعَاتٌ سَكَنِيَّةٌ | يَضُمُّ الْمُجَمَّعُ السَّكَنِيُّ مَدْرَسَةً وَحَدِيقَةً. | L'ensemble résidentiel comprend une école et un jardin.
 ar:ville:jisr-al-mushah | جِسْرُ الْمُشَاةِ | passerelle pour piétons | n | B2 | jisr al-mushāh | - | يَعْبُرُ التَّلَامِيذُ الطَّرِيقَ عَلَى جِسْرِ الْمُشَاةِ. | Les élèves traversent la route sur la passerelle piétonne.
@@ -160,7 +179,7 @@ ar:ville:muftaraq | مُفْتَرَقٌ | carrefour, intersection | n | B2 | mu
 ar:ville:rasafa | رَصَفَ | paver, daller | v | B2 | raṣafa | يَرْصُفُ · رَصْفٌ | رَصَفَ الْعُمَّالُ الشَّارِعَ بِالْحِجَارَةِ. | Les ouvriers ont pavé la rue avec des pierres.
 ar:ville:munhadar | مُنْحَدَرٌ | rampe, pente | n | B2 | munḥadar | مُنْحَدَرَاتٌ | بُنِيَ مُنْحَدَرٌ لِلْكَرَاسِي الْمُتَحَرِّكَةِ. | On a construit une rampe pour les fauteuils roulants.
 ar:ville:bab-dawwar | بَابٌ دَوَّارٌ | porte à tambour | n | B2 | bāb dawwār | أَبْوَابٌ دَوَّارَةٌ | يَدْخُلُ الزَّبَائِنُ مِنَ الْبَابِ الدَّوَّارِ. | Les clients entrent par la porte à tambour.
-ar:ville:hadari | حَضَرِيٌّ | urbain | adj | B2 | ḥaḍarī | حَضَرِيَّةٌ · حَضَرِيُّونَ | يَزْدَادُ سُكَّانُ الْمَنَاطِقِ الْحَضَرِيَّةِ كُلَّ سَنَةٍ. | La population des zones urbaines augmente chaque année.
+ar:ville:hadari | حَضَرِيٌّ | urbain ; citadin | adj | B2 | ḥaḍarī | حَضَرِيَّةٌ · حَضَرِيُّونَ | يَزْدَادُ سُكَّانُ الْمَنَاطِقِ الْحَضَرِيَّةِ كُلَّ سَنَةٍ. | La population des zones urbaines augmente chaque année.
 ar:ville:siqala | سِقَالَةٌ | échafaudage | n | B2 | siqāla | سِقَالَاتٌ | وَقَفَ الْعُمَّالُ عَلَى السِّقَالَةِ لِيَدْهَنُوا الْجِدَارَ. | Les ouvriers se sont tenus sur l'échafaudage pour peindre le mur.
 ar:ville:hayy-ashwai | حَيٌّ عَشْوَائِيٌّ | quartier insalubre, bidonville | n | B2 | ḥayy ʿashwāʾī | أَحْيَاءٌ عَشْوَائِيَّةٌ | يَفْتَقِرُ الْحَيُّ الْعَشْوَائِيُّ إِلَى الْمَاءِ وَالْكَهْرَبَاءِ. | Le bidonville manque d'eau et d'électricité.
 ar:ville:janib-at-tariq | جَانِبُ الطَّرِيقِ | bord de la route | n | B2 | jānib aṭ-ṭarīq | - | وَقَفَ السَّائِقُ عَلَى جَانِبِ الطَّرِيقِ. | Le conducteur s'est arrêté au bord de la route.
@@ -170,6 +189,23 @@ ar:ville:muraqib-al-mawaqif | مُرَاقِبُ الْمَوَاقِفِ | cont
 ar:ville:darrajat-mushtaraka | دَرَّاجَاتٌ مُشْتَرَكَةٌ | vélos en libre-service | n | B2 | darrājāt mushtaraka | - | تُوَفِّرُ الْمَدِينَةُ دَرَّاجَاتٍ مُشْتَرَكَةً لِلسُّكَّانِ. | La ville met des vélos en libre-service à disposition des habitants.
 ar:ville:sadda-at-tariq | سَدَّ الطَّرِيقَ | bloquer, barrer la route | expr | B2 | sadda aṭ-ṭarīq | - | سَدَّتِ الشَّاحِنَةُ الطَّرِيقَ. | Le camion a barré la route.
 ar:ville:malja | مَلْجَأٌ | abri, asile | n | B2 | malja | مَلَاجِئُ | اِخْتَبَأَ النَّاسُ فِي الْمَلْجَأِ أَثْنَاءَ الْغَارَةِ. | Les gens se sont cachés dans l'abri pendant le raid.
+ar:ville:balda | بَلْدَةٌ | bourg, petite ville | n | B2 | balda | بَلْدَاتٌ | تَقَعُ الْبَلْدَةُ بَيْنَ الْجِبَالِ وَالنَّهْرِ. | Le bourg se trouve entre les montagnes et la rivière.
+ar:ville:haffa-at-tariq | حَافَّةُ الطَّرِيقِ | bas-côté, bord de la route | n | B2 | ḥāffa aṭ-ṭarīq | - | أَوْقَفَ السَّائِقُ السَّيَّارَةَ عَلَى حَافَّةِ الطَّرِيقِ. | Le conducteur a arrêté la voiture sur le bas-côté.
+ar:ville:saha-amma | سَاحَةٌ عَامَّةٌ | place publique | n | B2 | sāḥa ʿāmma | سَاحَاتٌ عَامَّةٌ | اِجْتَمَعَ النَّاسُ فِي سَاحَةٍ عَامَّةٍ وَسَطَ الْمَدِينَةِ. | Les gens se sont réunis sur une place publique au centre-ville.
+ar:ville:wajiha-bahriyya | وَاجِهَةٌ بَحْرِيَّةٌ | bord de l'eau, front de mer | n | B2 | wājiha baḥriyya | وَاجِهَاتٌ بَحْرِيَّةٌ | نَتَمَشَّى كُلَّ مَسَاءٍ عَلَى الْوَاجِهَةِ الْبَحْرِيَّةِ. | Nous nous promenons chaque soir sur le front de mer.
+ar:ville:hufra-fi-at-tariq | حُفْرَةٌ فِي الطَّرِيقِ | nid-de-poule | n | B2 | ḥufra fī aṭ-ṭarīq | حُفَرٌ فِي الطَّرِيقِ | وَقَعَتِ السَّيَّارَةُ فِي حُفْرَةٍ فِي الطَّرِيقِ. | La voiture est tombée dans un nid-de-poule.
+ar:ville:sakin-jazira | سَاكِنُ جَزِيرَةٍ | insulaire, îlien | n | B2 | sākin jazīra | سُكَّانُ جَزِيرَةٍ | سَاكِنُ الْجَزِيرَةِ يَصْطَادُ السَّمَكَ كُلَّ يَوْمٍ. | L'îlien pêche du poisson chaque jour.
+ar:ville:saiq-sayyara | سَائِقُ سَيَّارَةٍ | automobiliste | n | B2 | sāʾiq sayyāra | سَائِقُو سَيَّارَاتٍ | أَوْقَفَ الشُّرْطِيُّ سَائِقَ سَيَّارَةٍ مُسْرِعًا. | L'agent a arrêté un automobiliste qui roulait vite.
+ar:ville:tawsil-al-atfal-ila-al-madrasa | تَوْصِيلُ الْأَطْفَالِ إِلَى الْمَدْرَسَةِ | trajet pour emmener les enfants à l'école | n | B2 | tawṣīl al-aṭfāl ilā al-madrasa | - | تَوْصِيلُ الْأَطْفَالِ إِلَى الْمَدْرَسَةِ يَأْخُذُ نِصْفَ سَاعَةٍ. | Emmener les enfants à l'école prend une demi-heure.
+ar:ville:sahl-al-wusul-mashyan | سَهْلُ الْوُصُولِ مَشْيًا | accessible à pied | expr | B2 | sahl al-wuṣūl mashyan | - | الْمَتْحَفُ سَهْلُ الْوُصُولِ مَشْيًا مِنَ الْمَحَطَّةِ. | Le musée est accessible à pied depuis la gare.
+ar:ville:manzil-mutalasiq | مَنْزِلٌ مُتَلَاصِقٌ | maison de ville, maison mitoyenne | n | B2 | manzil mutalāṣiq | مَنَازِلُ مُتَلَاصِقَةٌ | يَسْكُنُ أَخِي فِي مَنْزِلٍ مُتَلَاصِقٍ وَسَطَ الْمَدِينَةِ. | Mon frère habite une maison mitoyenne au centre-ville.
+ar:ville:nafaq-al-mushat | نَفَقُ الْمُشَاةِ | passage souterrain | n | B2 | nafaq al-mushāt | أَنْفَاقُ الْمُشَاةِ | اِجْتَازَ الطُّلَّابُ الشَّارِعَ مِنْ خِلَالِ نَفَقِ الْمُشَاةِ. | Les élèves ont traversé la rue par le passage souterrain.
+ar:ville:binaya-shahiqa | بِنَايَةٌ شَاهِقَةٌ | immeuble de grande hauteur | n | B2 | bināya shāhiqa | بِنَايَاتٌ شَاهِقَةٌ | تَرْتَفِعُ بِنَايَةٌ شَاهِقَةٌ فِي وَسَطِ الْمَدِينَةِ. | Un immeuble très haut s'élève au centre de la ville.
+ar:ville:majma-sakaniyy-shabiyy | مَجْمَعٌ سَكَنِيٌّ شَعْبِيٌّ | cité HLM, ensemble de logements sociaux | n | B2 | majmaʿ sakanī shaʿbī | مَجَامِعُ سَكَنِيَّةٌ شَعْبِيَّةٌ | يَعِيشُ فِي هٰذَا الْمَجْمَعِ السَّكَنِيِّ الشَّعْبِيِّ آلَافُ الْأُسَرِ. | Des milliers de familles vivent dans cette cité HLM.
+ar:ville:madina-jadida | مَدِينَةٌ جَدِيدَةٌ | ville nouvelle | n | B2 | madīna jadīda | مُدُنٌ جَدِيدَةٌ | بَنَتِ الدَّوْلَةُ مَدِينَةً جَدِيدَةً قُرْبَ الْعَاصِمَةِ. | L'État a construit une ville nouvelle près de la capitale.
+ar:ville:mahall-washm | مَحَلُّ وَشْمٍ | salon de tatouage | n | B2 | maḥall washm | مَحَلَّاتُ وَشْمٍ | مَرَّ الرَّجُلُ بِمَحَلِّ وَشْمٍ فِي الشَّارِعِ. | L'homme est passé devant un salon de tatouage dans la rue.
+ar:ville:kathif-al-umran | كَثِيفُ الْعُمْرَانِ | urbanisé, densément construit | adj | B2 | kathīf al-ʿumrān | - | هٰذَا الْحَيُّ كَثِيفُ الْعُمْرَانِ. | Ce quartier est densément construit.
+ar:ville:ghita-balua | غِطَاءُ بَالُوعَةٍ | plaque d'égout | n | B2 | ghiṭāʾ bālūʿa | أَغْطِيَةُ بَالُوعَاتٍ | سَقَطَ الْوَلَدُ لِأَنَّ غِطَاءَ بَالُوعَةٍ كَانَ مَكْسُورًا. | Le garçon est tombé car une plaque d'égout était cassée.
 ar:frequence:hutam | حُطَامٌ | débris | n | C1 | ḥuṭām | - | تَنَاثَرَ حُطَامُ السَّفِينَةِ عَلَى الشَّاطِئِ. | Les débris du bateau se sont éparpillés sur la plage.
 ar:frequence:dajja | ضَجَّةٌ | tapage | n | C1 | ḍajja | ضَجَّاتٌ | سَمِعْنَا ضَجَّةً فِي الشَّارِعِ. | Nous avons entendu du tapage dans la rue.
 ar:frequence:dajij | ضَجِيجٌ | bruit, vacarme | n | C1 | ḍajīj | - | لَا أَسْتَطِيعُ النَّوْمَ بِسَبَبِ ضَجِيجِ السَّيَّارَاتِ. | Je ne peux pas dormir à cause du vacarme des voitures.
@@ -181,6 +217,34 @@ ar:ville:hammam-umumi | حَمَّامٌ عُمُومِيٌّ | bains publics, h
 ar:ville:tariq-thunai-al-ittijah | طَرِيقٌ ثُنَائِيُّ الِاتِّجَاهِ | route à double sens | n | C1 | ṭarīq thunāʾī al-ittijāh | - | وَسَّعَتِ الْبَلَدِيَّةُ طَرِيقًا ثُنَائِيَّ الِاتِّجَاهِ. | La mairie a élargi une route à double sens.
 ar:ville:hajar-ar-rasif | حَجَرُ الرَّصِيفِ | bordure de trottoir | n | C1 | ḥajar ar-raṣīf | - | تَعَثَّرَ الرَّجُلُ بِحَجَرِ الرَّصِيفِ. | L'homme a trébuché sur la bordure du trottoir.
 ar:ville:diama | دِعَامَةٌ | étai, support, pilier | n | C1 | diʿāma | دَعَائِمُ | تَحْمِلُ الدَّعَائِمُ سَقْفَ الْمَسْجِدِ. | Les piliers soutiennent le toit de la mosquée.
+ar:ville:bahw | بَهْوٌ | grand hall, vaste salle d'entrée | n | C1 | bahw | أَبْهَاءٌ | اِنْتَظَرْنَا الْقِطَارَ فِي الْبَهْوِ الْكَبِيرِ. | Nous avons attendu le train dans le grand hall.
+ar:ville:makan-wujud | مَكَانُ وُجُودٍ | lieu où se trouve quelqu'un | n | C1 | makān wujūd | أَمَاكِنُ وُجُودٍ | سَأَلَتِ الشُّرْطَةُ عَنْ مَكَانِ وُجُودِ الرَّجُلِ. | La police s'est renseignée sur l'endroit où se trouvait l'homme.
+ar:ville:qurb | قُرْبٌ | proximité | n | C1 | qurb | - | أُحِبُّ السَّكَنَ بِالْقُرْبِ مِنَ الْمَسْجِدِ. | J'aime habiter à proximité de la mosquée.
+ar:ville:ahya-muhammasha | أَحْيَاءٌ مُهَمَّشَةٌ | quartiers défavorisés | n | C1 | aḥyāʾ muhammasha | - | تَحْتَاجُ الْأَحْيَاءُ الْمُهَمَّشَةُ إِلَى خِدْمَاتٍ أَفْضَلَ. | Les quartiers défavorisés ont besoin de meilleurs services.
+ar:ville:zahf-umraniyy | زَحْفٌ عُمْرَانِيٌّ | étalement urbain | n | C1 | zaḥf ʿumrānī | - | الزَّحْفُ الْعُمْرَانِيُّ يَلْتَهِمُ الْأَرَاضِيَ الزِّرَاعِيَّةَ. | L'étalement urbain dévore les terres agricoles.
+ar:ville:iktizaz | اِكْتِظَاظٌ | surpeuplement, surcharge | n | C1 | iktiẓāẓ | - | يُعَانِي الْحَيُّ مِنَ الِاكْتِظَاظِ. | Le quartier souffre du surpeuplement.
+ar:ville:hafil-bi-al-haraka | حَافِلٌ بِالْحَرَكَةِ | animé, grouillant | adj | C1 | ḥāfil bi al-ḥaraka | - | السُّوقُ حَافِلٌ بِالْحَرَكَةِ فِي الصَّبَاحِ. | Le marché est animé le matin.
+ar:ville:ghitu | غِيتُو | ghetto | n | C1 | ghītū | غِيتُوَاتٌ | عَاشَ السُّكَّانُ فِي غِيتُو مُغْلَقٍ. | Les habitants vivaient dans un ghetto fermé.
+ar:ville:jisr-ulwiyy | جِسْرٌ عُلْوِيٌّ | pont routier, passage surélevé | n | C1 | jisr ʿulwī | جُسُورٌ عُلْوِيَّةٌ | بَنَتِ الْبَلَدِيَّةُ جِسْرًا عُلْوِيًّا لِتَخْفِيفِ الزِّحَامِ. | La mairie a construit un pont routier pour réduire les embouteillages.
+ar:ville:mabar-ulwiyy | مَعْبَرٌ عُلْوِيٌّ | passerelle, passage supérieur (pour piétons) | n | C1 | maʿbar ʿulwī | مَعَابِرُ عُلْوِيَّةٌ | عَبَرَ الْمُشَاةُ الطَّرِيقَ عَلَى مَعْبَرٍ عُلْوِيٍّ. | Les piétons ont traversé la route par un passage supérieur.
+ar:ville:mamsha-khashabiyy | مَمْشًى خَشَبِيٌّ | promenade en planches | n | C1 | mamshā khashabī | مَمَاشٍ خَشَبِيَّةٌ | تَمَشَّى الزُّوَّارُ عَلَى الْمَمْشَى الْخَشَبِيِّ قُرْبَ الْبَحْرِ. | Les visiteurs se sont promenés sur la promenade en planches près de la mer.
+ar:ville:madina-kubra | مَدِينَةٌ كُبْرَى | métropole, grande ville | n | C1 | madīna kubrā | مُدُنٌ كُبْرَى | اِنْتَقَلَتِ الْأُسْرَةُ إِلَى مَدِينَةٍ كُبْرَى. | La famille a déménagé dans une grande ville.
+ar:ville:dahiya-baida | ضَاحِيَةٌ بَعِيدَةٌ | grande banlieue | n | C1 | ḍāḥiya baʿīda | ضَوَاحٍ بَعِيدَةٌ | يَسْكُنُ الْمُوَظَّفُ فِي ضَاحِيَةٍ بَعِيدَةٍ عَنِ الْمَدِينَةِ. | L'employé habite en grande banlieue, loin de la ville.
+ar:ville:dahiya-sakaniyya | ضَاحِيَةٌ سَكَنِيَّةٌ | ville-dortoir, cité-dortoir | n | C1 | ḍāḥiya sakaniyya | ضَوَاحٍ سَكَنِيَّةٌ | هٰذِهِ ضَاحِيَةٌ سَكَنِيَّةٌ لَا يَعْمَلُ فِيهَا أَحَدٌ. | C'est une ville-dortoir où personne ne travaille.
+ar:ville:sarf-al-miyah | صَرْفُ الْمِيَاهِ | drainage, évacuation des eaux | n | C1 | ṣarf al-miyāh | - | تَحْتَاجُ الْمَدِينَةُ إِلَى نِظَامٍ جَدِيدٍ لِصَرْفِ الْمِيَاهِ. | La ville a besoin d'un nouveau système d'évacuation des eaux.
+ar:ville:qadim-min-al-ittijah-al-muakis | قَادِمٌ مِنَ الِاتِّجَاهِ الْمُعَاكِسِ | qui arrive en sens inverse | adj | C1 | qādim min al-ittijāh al-muʿākis | - | تَوَقَّفَتِ السَّيَّارَةُ الْقَادِمَةُ مِنَ الِاتِّجَاهِ الْمُعَاكِسِ. | La voiture arrivant en sens inverse s'est arrêtée.
+ar:ville:tariq-rubaiyy-al-masarat | طَرِيقٌ رُبَاعِيُّ الْمَسَارَاتِ | route à quatre voies | n | C1 | ṭarīq rubāʿī al-masārāt | طُرُقٌ رُبَاعِيَّةُ الْمَسَارَاتِ | شَقَّتِ الدَّوْلَةُ طَرِيقًا رُبَاعِيَّ الْمَسَارَاتِ بَيْنَ الْمَدِينَتَيْنِ. | L'État a tracé une route à quatre voies entre les deux villes.
+ar:ville:tafashshat-fihi-al-jarima | تَفَشَّتْ فِيهِ الْجَرِيمَةُ | gangrené par la criminalité | expr | C1 | tafashshat fīhi al-jarīma | - | حَيٌّ تَفَشَّتْ فِيهِ الْجَرِيمَةُ يَحْتَاجُ إِلَى حَلٍّ. | Un quartier gangrené par la criminalité a besoin d'une solution.
+ar:ville:mujamma-sakaniyy-mughlaq | مُجَمَّعٌ سَكَنِيٌّ مُغْلَقٌ | résidence fermée, sécurisée | n | C1 | mujammaʿ sakanī mughlaq | مُجَمَّعَاتٌ سَكَنِيَّةٌ مُغْلَقَةٌ | اِشْتَرَتِ الْأُسْرَةُ شَقَّةً فِي مُجَمَّعٍ سَكَنِيٍّ مُغْلَقٍ. | La famille a acheté un appartement dans une résidence fermée.
 ar:frequence:zuqaq | زُقَاقٌ | ruelle | n | C2 | zuqāq | أَزِقَّةٌ | لَعِبَ الْأَوْلَادُ فِي الزُّقَاقِ الضَّيِّقِ. | Les enfants ont joué dans la ruelle étroite.
+ar:ville:mahalla | مَحَلَّةٌ | localité, quartier | n | C2 | maḥalla | مَحَلَّاتٌ | تَسْكُنُ الْعَائِلَةُ فِي مَحَلَّةٍ هَادِئَةٍ. | La famille habite dans une localité tranquille.
+ar:ville:taqsim-al-manatiq | تَقْسِيمُ الْمَنَاطِقِ | zonage | n | C2 | taqsīm al-manāṭiq | - | يُنَظِّمُ تَقْسِيمُ الْمَنَاطِقِ اسْتِعْمَالَ الْأَرَاضِي فِي الْمَدِينَةِ. | Le zonage règle l'usage des terrains dans la ville.
+ar:ville:tajammu-sukkaniyy | تَجَمُّعٌ سُكَّانِيٌّ | agglomération | n | C2 | tajammuʿ sukkānī | تَجَمُّعَاتٌ سُكَّانِيَّةٌ | يَنْمُو التَّجَمُّعُ السُّكَّانِيُّ حَوْلَ الْمِينَاءِ. | L'agglomération grandit autour du port.
+ar:ville:qaria-at-tariq | قَارِعَةُ الطَّرِيقِ | chaussée, bord de la route | n | C2 | qāriʿa aṭ-ṭarīq | - | جَلَسَ الشَّيْخُ عَلَى قَارِعَةِ الطَّرِيقِ يَنْتَظِرُ الْحَافِلَةَ. | Le vieil homme s'est assis au bord de la route pour attendre le bus.
+ar:ville:sarh | صَرْحٌ | édifice imposant | n | C2 | ṣarḥ | صُرُوحٌ | شَيَّدَ الْمَلِكُ صَرْحًا عَظِيمًا فِي الْعَاصِمَةِ. | Le roi a bâti un édifice grandiose dans la capitale.
+ar:ville:isharat-mururiyya | إِشَارَاتٌ مُرُورِيَّةٌ | signalisation | n | C2 | ishārāt murūriyya | - | تَحْتَاجُ الطَّرِيقُ إِلَى إِشَارَاتٍ مُرُورِيَّةٍ وَاضِحَةٍ. | La route a besoin d'une signalisation claire.
+ar:ville:nihaya-al-khatt | نِهَايَةُ الْخَطِّ | terminus | n | C2 | nihāya al-khaṭṭ | - | نَزَلَ الرُّكَّابُ عِنْدَ نِهَايَةِ الْخَطِّ. | Les voyageurs sont descendus au terminus.
+ar:ville:shabaka-as-sarf-as-sihhiyy | شَبَكَةُ الصَّرْفِ الصِّحِّيِّ | réseau d'égouts | n | C2 | shabaka aṣ-ṣarf aṣ-ṣiḥḥī | شَبَكَاتُ الصَّرْفِ الصِّحِّيِّ | تَمْتَدُّ شَبَكَةُ الصَّرْفِ الصِّحِّيِّ تَحْتَ الْمَدِينَةِ. | Le réseau d'égouts s'étend sous la ville.
+ar:ville:qantara | قَنْطَرَةٌ | viaduc, pont à arches | n | C2 | qanṭara | قَنَاطِرُ | عَبَرَ الْقِطَارُ الْقَنْطَرَةَ فَوْقَ الْوَادِي. | Le train a franchi le viaduc au-dessus de la vallée.
 `,
 );

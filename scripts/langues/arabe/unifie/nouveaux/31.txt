@@ -1,0 +1,265 @@
+7625 | nature | تَجَذَّرَ | s'enraciner, prendre racine | v | C1 | tajadhdhara | يَتَجَذَّرُ · تَجَذُّرٌ | تَجَذَّرَتِ الشَّجَرَةُ فِي الْأَرْضِ. | L'arbre a pris racine dans le sol.
+7511 | nature | أَيْكَةٌ | bosquet, bois touffu | n | C2 | ayka | أَيْكٌ | غَنَّى الْعُصْفُورُ فِي الْأَيْكَةِ. | L'oiseau a chanté dans le bosquet.
+7520 | nature | جَزِيرَةٌ مَرْجَانِيَّةٌ | atoll | n | C2 | jazīra marjāniyya | جُزُرٌ مَرْجَانِيَّةٌ | تَقَعُ الْجَزِيرَةُ الْمَرْجَانِيَّةُ وَسَطَ الْمُحِيطِ. | L'atoll se trouve au milieu de l'océan.
+7530 | nature | إِنْبَاتٌ | germination | n | C2 | inbāt | - | يَحْتَاجُ إِنْبَاتُ الْبَذْرَةِ إِلَى الْمَاءِ وَالدِّفْءِ. | La germination de la graine demande de l'eau et de la chaleur.
+7537 | nature | خَضِرٌ | verdoyant, vert et frais | adj | C2 | khaḍir | خَضِرَةٌ | مَشَيْنَا فِي وَادٍ خَضِرٍ. | Nous avons marché dans une vallée verdoyante.
+7570 | nature | مُحِيطِيٌّ | océanique | adj | C2 | muḥīṭī | مُحِيطِيَّةٌ | الْمُنَاخُ الْمُحِيطِيُّ رَطْبٌ وَمُعْتَدِلٌ. | Le climat océanique est humide et tempéré.
+7575 | nature | سَرْوٌ | cyprès | n | C2 | sarw | - | يَقِفُ السَّرْوُ عَالِيًا فِي الْحَدِيقَةِ. | Le cyprès se dresse haut dans le jardin.
+7577 | nature | مَغْنُولِيَا | magnolia | n | C2 | maghnūliyā | - | تُزْهِرُ الْمَغْنُولِيَا فِي الرَّبِيعِ. | Le magnolia fleurit au printemps.
+7578 | nature | زَيْزَفُونٌ | tilleul | n | C2 | zayzafūn | - | شَرِبَ الْجَدُّ كُوبًا مِنْ شَايِ الزَّيْزَفُونِ. | Le grand-père a bu une tasse d'infusion de tilleul.
+7583 | nature | اِسْتِزْرَاعٌ مَائِيٌّ | aquaculture | n | C2 | istizrāʿ māʾī | - | يُوَفِّرُ الِاسْتِزْرَاعُ الْمَائِيُّ كَثِيرًا مِنَ السَّمَكِ. | L'aquaculture fournit beaucoup de poisson.
+7588 | nature | جُمَّيْزٌ | sycomore (figuier) | n | C2 | jummayz | - | جَلَسَ الرَّجُلُ تَحْتَ شَجَرَةِ الْجُمَّيْزِ. | L'homme s'est assis sous un sycomore.
+7591 | nature | غِطَاءٌ عُضْوِيٌّ | paillis | n | C2 | ghiṭāʾ ʿuḍwī | أَغْطِيَةٌ عُضْوِيَّةٌ | وَضَعَ الْمُزَارِعُ غِطَاءً عُضْوِيًّا حَوْلَ الشَّتْلَاتِ. | L'agriculteur a mis du paillis autour des plants.
+7592 | nature | عُشْبٌ بَحْرِيٌّ | varech, algue marine | n | C2 | ʿushb baḥrī | أَعْشَابٌ بَحْرِيَّةٌ | يَطْفُو الْعُشْبُ الْبَحْرِيُّ عَلَى سَطْحِ الْمَاءِ. | Le varech flotte à la surface de l'eau.
+7593 | nature | شُوكَرَانٌ | ciguë | n | C2 | shūkarān | - | شَرِبَ سُقْرَاطُ سُمَّ الشُّوكَرَانِ. | Socrate a bu le poison de la ciguë.
+7599 | nature | جُوتٌ | jute | n | C2 | jūt | - | يُصْنَعُ الْحَبْلُ مِنْ أَلْيَافِ الْجُوتِ. | La corde est fabriquée à partir de fibres de jute.
+7600 | nature | غَابِيٌّ | sylvestre, de la forêt | adj | C2 | ghābī | غَابِيَّةٌ | سِرْنَا فِي طَرِيقٍ غَابِيٍّ هَادِئٍ. | Nous avons marché sur un chemin forestier tranquille.
+7601 | nature | سَرْخَسٌ | fougère | n | C2 | sarkhas | سَرَاخِسُ | تَنْمُو السَّرَاخِسُ فِي الْأَمَاكِنِ الرَّطْبَةِ. | Les fougères poussent dans les endroits humides.
+7602 | nature | أُشْنَةٌ | lichen | n | C2 | ushna | أُشَنٌ | تَنْمُو الْأُشْنَةُ عَلَى الصُّخُورِ الْقَدِيمَةِ. | Le lichen pousse sur les vieilles roches.
+7613 | sciences | بُوغٌ | spore | n | C2 | būgh | أَبْوَاغٌ | تَنْشُرُ الْفُطْرِيَّاتُ أَبْوَاغَهَا فِي الْهَوَاءِ. | Les champignons répandent leurs spores dans l'air.
+7619 | nature | خَشَبُ الْوَرْدِ | palissandre | n | C2 | khashab al-ward | - | صُنِعَتِ الطَّاوِلَةُ مِنْ خَشَبِ الْوَرْدِ. | La table est faite en palissandre.
+11638 | maison | خُرْدَةٌ | bric-à-brac, ferraille | n | B1 | khurda | خُرَدٌ | بَاعَ التَّاجِرُ الْخُرْدَةَ فِي السُّوقِ. | Le commerçant a vendu la ferraille au marché.
+11663 | emotions | ظَفَرٌ | triomphe | n | B1 | ẓafar | - | عَادَ الْجَيْشُ مِنَ الْمَعْرَكَةِ بِظَفَرٍ عَظِيمٍ. | L'armée est revenue du combat avec un grand triomphe.
+11667 | pensee | تَوَفُّرٌ | disponibilité | n | B2 | tawaffur | - | يَرْتَبِطُ النَّجَاحُ بِتَوَفُّرِ الْمَالِ. | Le succès est lié à la disponibilité de l'argent.
+11684 | travail | خَطٌّ تَوْجِيهِيٌّ | directive, ligne directrice | n | B2 | khaṭṭ tawjīhī | خُطُوطٌ تَوْجِيهِيَّةٌ | اِتَّبَعَ الْمُدِيرُ الْخُطُوطَ التَّوْجِيهِيَّةَ لِلشَّرِكَةِ. | Le directeur a suivi les lignes directrices de l'entreprise.
+11685 | maison | كَوْمَةٌ | tas, monceau | n | B2 | kawma | أَكْوَامٌ | رَأَيْتُ كَوْمَةً مِنَ الرَّمْلِ أَمَامَ الْبَيْتِ. | J'ai vu un tas de sable devant la maison.
+11694 | corps | هَمْهَمَةٌ | murmure, marmonnement | n | B2 | hamhama | هَمْهَمَاتٌ | سَمِعْنَا هَمْهَمَةً خَافِتَةً فِي الْغُرْفَةِ. | Nous avons entendu un murmure faible dans la pièce.
+11695 | pensee | جِدَّةٌ | nouveauté | n | B2 | jidda | - | أَعْجَبَتْنِي جِدَّةُ الْفِكْرَةِ. | La nouveauté de l'idée m'a plu.
+11704 | maison | خَشْخَشَةٌ | cliquetis, bruissement | n | B2 | khashkhasha | خَشْخَشَاتٌ | سَمِعْتُ خَشْخَشَةَ الْمَفَاتِيحِ فِي الظَّلَامِ. | J'ai entendu le cliquetis des clés dans l'obscurité.
+11972 | achats | تِبْرٌ | pépite d'or, or brut | n | B2 | tibr | - | عَثَرَ الرَّجُلُ عَلَى قِطْعَةٍ مِنَ التِّبْرِ. | L'homme a trouvé un morceau d'or brut.
+12035 | couleurs | خَطٌّ مُتَعَرِّجٌ | zigzag, ligne brisée | n | B2 | khaṭṭ mutaʿarrij | خُطُوطٌ مُتَعَرِّجَةٌ | رَسَمَ الطِّفْلُ خَطًّا مُتَعَرِّجًا عَلَى الْوَرَقَةِ. | L'enfant a dessiné un zigzag sur la feuille.
+11691 | pensee | مَفْهُومٌ خَاطِئٌ | idée fausse | n | C1 | mafhūm khāṭiʾ | مَفَاهِيمُ خَاطِئَةٌ | هٰذَا مَفْهُومٌ خَاطِئٌ عَنِ الْإِسْلَامِ. | C'est une idée fausse sur l'islam.
+11697 | pensee | تَدَاخُلٌ | chevauchement | n | C1 | tadākhul | - | هُنَاكَ تَدَاخُلٌ بَيْنَ الْمَوْضُوعَيْنِ. | Il y a un chevauchement entre les deux sujets.
+11700 | travail | جَانِبٌ عَمَلِيٌّ | aspect pratique | n | C1 | jānib ʿamalī | جَوَانِبُ عَمَلِيَّةٌ | دَرَسْنَا الْجَانِبَ الْعَمَلِيَّ لِلْمَشْرُوعِ. | Nous avons étudié l'aspect pratique du projet.
+11707 | maison | تَهَدُّلٌ | affaissement, relâchement | n | C1 | tahaddul | - | ظَهَرَ تَهَدُّلٌ فِي سَقْفِ الْغُرْفَةِ. | Un affaissement est apparu dans le plafond de la pièce.
+11709 | pensee | تَبْسِيطٌ | simplification | n | C1 | tabsīṭ | - | طَلَبَ الطُّلَّابُ تَبْسِيطَ الدَّرْسِ. | Les élèves ont demandé la simplification de la leçon.
+11714 | travail | قِسْمٌ فَرْعِيٌّ | subdivision, sous-section | n | C1 | qism farʿī | أَقْسَامٌ فَرْعِيَّةٌ | يَنْقَسِمُ الْفَصْلُ إِلَى أَقْسَامٍ فَرْعِيَّةٍ. | Le chapitre se divise en sous-sections.
+11716 | corps | جَذْبَةٌ | coup sec, traction | n | C1 | jadhba | جَذَبَاتٌ | جَذَبَ الصَّيَّادُ الْخَيْطَ جَذْبَةً قَوِيَّةً. | Le pêcheur a tiré la ligne d'un coup sec.
+11717 | nature | تَلَأْلُؤٌ | scintillement | n | C1 | talaʾluʾ | - | أَعْجَبَنِي تَلَأْلُؤُ النُّجُومِ فِي اللَّيْلِ. | J'ai aimé le scintillement des étoiles dans la nuit.
+11734 | pensee | تَدَرُّجٌ | progression graduelle | n | C1 | tadarruj | - | يَتِمُّ التَّعَلُّمُ بِالتَّدَرُّجِ. | L'apprentissage se fait par progression graduelle.
+11735 | sciences | تَفْعِيلٌ | activation | n | C1 | tafʿīl | - | تَمَّ تَفْعِيلُ الْحِسَابِ الْجَدِيدِ. | L'activation du nouveau compte a été faite.
+11737 | maison | حَزٌّ | cran, encoche | n | C1 | ḥazz | حُزُوزٌ | قَطَعَ النَّجَّارُ حَزًّا فِي الْخَشَبِ. | Le menuisier a taillé une encoche dans le bois.
+11738 | pensee | صِيغَةٌ بَدِيلَةٌ | variante, version alternative | n | C1 | ṣīgha badīla | صِيَغٌ بَدِيلَةٌ | لِهٰذِهِ الْكَلِمَةِ صِيغَةٌ بَدِيلَةٌ فِي الْكِتَابِ. | Ce mot a une variante dans le livre.
+11741 | pensee | مُلَاءَمَةٌ | pertinence, adéquation | n | C1 | mulāʾama | - | نَاقَشَ الْبَاحِثُونَ مُلَاءَمَةَ الدِّرَاسَةِ. | Les chercheurs ont discuté de la pertinence de l'étude.
+11748 | societe | عَدَمُ الِاسْتِقْرَارِ | instabilité | n | C1 | ʿadam al-istiqrār | - | يُعَانِي الْبَلَدُ مِنْ عَدَمِ الِاسْتِقْرَارِ السِّيَاسِيِّ. | Le pays souffre d'instabilité politique.
+11750 | emotions | صَخَبٌ | vacarme, tumulte | n | C1 | ṣakhab | - | أَحَبَّ الْوَلَدُ صَخَبَ السُّوقِ. | Le garçon aimait le vacarme du marché.
+11754 | droit | مُصَادَقَةٌ | validation, ratification | n | C1 | muṣādaqa | - | تَمَّتِ الْمُصَادَقَةُ عَلَى الْعَقْدِ أَمْسِ. | La validation du contrat a eu lieu hier.
+11756 | temps | لَحْظَةٌ حَاسِمَةٌ | moment critique, instant décisif | n | C1 | laḥẓa ḥāsima | لَحَظَاتٌ حَاسِمَةٌ | جَاءَتِ اللَّحْظَةُ الْحَاسِمَةُ فِي الْمُبَارَاةِ. | Le moment décisif est arrivé dans le match.
+11767 | sciences | تَوَافُقٌ | compatibilité, accord | n | C1 | tawāfuq | - | يَجِبُ فَحْصُ تَوَافُقِ الْبَرْنَامَجِ مَعَ الْجِهَازِ. | Il faut vérifier la compatibilité du logiciel avec l'appareil.
+11778 | societe | سُوءُ اسْتِخْدَامٍ | mauvais usage, abus | n | C1 | sūʾ istikhdām | - | حَذَّرَ الْمُهَنْدِسُ مِنْ سُوءِ اسْتِخْدَامِ الْآلَةِ. | L'ingénieur a mis en garde contre le mauvais usage de la machine.
+11779 | ville | مَكَانُ وُجُودٍ | lieu où se trouve quelqu'un | n | C1 | makān wujūd | أَمَاكِنُ وُجُودٍ | سَأَلَتِ الشُّرْطَةُ عَنْ مَكَانِ وُجُودِ الرَّجُلِ. | La police s'est renseignée sur l'endroit où se trouvait l'homme.
+11783 | societe | صَدَارَةٌ | premier rang, tête (d'un classement) | n | C1 | ṣadāra | - | يَقِفُ الْفَرِيقُ فِي صَدَارَةِ التَّرْتِيبِ. | L'équipe est en tête du classement.
+11791 | temps | اِنْقِضَاءٌ | expiration, écoulement | n | C1 | inqiḍāʾ | - | اِنْتَظَرْنَا انْقِضَاءَ الْمُهْلَةِ. | Nous avons attendu l'expiration du délai.
+11800 | societe | هَرْجٌ | grabuge, tumulte | n | C1 | harj | - | عَمَّ الْهَرْجُ السُّوقَ بَعْدَ الْحَادِثِ. | Le tumulte a gagné le marché après l'accident.
+11819 | sciences | مَادَّةٌ لَزِجَةٌ | substance gluante | n | C1 | mādda lazija | مَوَادُّ لَزِجَةٌ | لَمَسْتُ مَادَّةً لَزِجَةً عَلَى الطَّاوِلَةِ. | J'ai touché une substance gluante sur la table.
+11824 | societe | تَخَبُّطٌ | pagaille, désordre | n | C1 | takhabbuṭ | - | يَسُودُ التَّخَبُّطُ فِي إِدَارَةِ الشَّرِكَةِ. | La pagaille règne dans la gestion de l'entreprise.
+11825 | societe | هِزَّةٌ | bouleversement, secousse | n | C1 | hizza | هِزَّاتٌ | أَحْدَثَتِ الْحَرْبُ هِزَّةً فِي الْمُجْتَمَعِ. | La guerre a provoqué un bouleversement dans la société.
+11826 | caractere | بَسَاطَةٌ | simplicité | n | C1 | basāṭa | - | أَحْبَبْتُ بَسَاطَةَ الْقَرْيَةِ وَأَهْلِهَا. | J'ai aimé la simplicité du village et de ses habitants.
+11831 | societe | مَكِيدَةٌ | stratagème, ruse | n | C1 | makīda | مَكَائِدُ | دَبَّرَ الْعَدُوُّ مَكِيدَةً لِلْجَيْشِ. | L'ennemi a monté un stratagème contre l'armée.
+11833 | pensee | تَمْحِيصٌ | examen minutieux | n | C1 | tamḥīṣ | - | يَحْتَاجُ الْخَبَرُ إِلَى تَمْحِيصٍ قَبْلَ نَشْرِهِ. | La nouvelle demande un examen minutieux avant sa publication.
+11835 | caractere | تَمَلُّقٌ | flatterie | n | C1 | tamalluq | - | يَكْرَهُ الْمُدِيرُ التَّمَلُّقَ. | Le directeur déteste la flatterie.
+11836 | droit | شَكْلِيَّةٌ | formalité | n | C1 | shakliyya | شَكْلِيَّاتٌ | أَنْهَيْتُ جَمِيعَ الشَّكْلِيَّاتِ الْإِدَارِيَّةِ. | J'ai terminé toutes les formalités administratives.
+11839 | sciences | مُوَاصَفَةٌ | spécification, cahier des charges | n | C1 | muwāṣafa | مُوَاصَفَاتٌ | تُطَابِقُ السَّيَّارَةُ الْمُوَاصَفَاتِ الْمَطْلُوبَةَ. | La voiture répond aux spécifications demandées.
+11842 | nature | وَمِيضٌ | lueur, éclat furtif | n | C1 | wamīḍ | - | رَأَيْنَا وَمِيضَ نَارٍ بَعِيدَةٍ. | Nous avons vu la lueur d'un feu lointain.
+11845 | liaison | عَلَى حِسَابِ | au détriment de, aux dépens de | expr | C1 | ʿalā ḥisāb | - | لَا تَنْجَحْ عَلَى حِسَابِ غَيْرِكَ. | Ne réussis pas aux dépens des autres.
+11848 | societe | صِيتٌ | renommée, réputation | n | C1 | ṣīt | - | ذَاعَ صِيتُ الْعَالِمِ فِي الْبِلَادِ. | La renommée du savant s'est répandue dans le pays.
+11849 | pensee | مِصْدَاقِيَّةٌ | crédibilité | n | C1 | miṣdāqiyya | - | فَقَدَ الْمُرَشَّحُ مِصْدَاقِيَّتَهُ أَمَامَ النَّاسِ. | Le candidat a perdu sa crédibilité aux yeux des gens.
+11851 | societe | مُنَاوَرَةٌ | manœuvre | n | C1 | munāwara | مُنَاوَرَاتٌ | أَجْرَى الْجَيْشُ مُنَاوَرَاتٍ قُرْبَ الْحُدُودِ. | L'armée a mené des manœuvres près de la frontière.
+11876 | pensee | تَكْتِيكٌ | tactique | n | C1 | taktīk | تَكْتِيكَاتٌ | غَيَّرَ الْمُدَرِّبُ التَّكْتِيكَ فِي الشَّوْطِ الثَّانِي. | L'entraîneur a changé de tactique en deuxième mi-temps.
+11914 | pensee | فَشَلٌ ذَرِيعٌ | fiasco, échec total | n | C1 | fashal dharīʿ | - | كَانَ الْمَشْرُوعُ فَشَلًا ذَرِيعًا. | Le projet a été un fiasco.
+11931 | maison | جَانِبٌ سُفْلِيٌّ | dessous, face inférieure | n | C1 | jānib suflī | جَوَانِبُ سُفْلِيَّةٌ | يَحْمِلُ الْجَانِبُ السُّفْلِيُّ لِلصُّنْدُوقِ رَقْمًا. | Le dessous de la caisse porte un numéro.
+11975 | pensee | ضَرْبَةُ حَظٍّ | coup de chance | n | C1 | ḍarbat ḥaẓẓ | ضَرَبَاتُ حَظٍّ | كَانَ نَجَاحُهُ ضَرْبَةَ حَظٍّ. | Son succès a été un coup de chance.
+11977 | caractere | هَفْوَةٌ | bévue, gaffe | n | C1 | hafwa | هَفَوَاتٌ | اِرْتَكَبَ الْوَزِيرُ هَفْوَةً أَمَامَ الصَّحَافَةِ. | Le ministre a commis une bévue devant la presse.
+11980 | caractere | تَقَاعُسٌ | inaction, inertie | n | C1 | taqāʿus | - | لَامَ النَّاسُ الْحُكُومَةَ عَلَى تَقَاعُسِهَا. | Les gens ont reproché son inaction au gouvernement.
+11991 | pensee | سُرْعَةُ الِاسْتِجَابَةِ | réactivité | n | C1 | surʿat al-istijāba | - | تَمْتَازُ الْفِرْقَةُ بِسُرْعَةِ الِاسْتِجَابَةِ. | L'équipe se distingue par sa réactivité.
+11992 | manger-boire | شِبَعٌ | satiété | n | C1 | shibaʿ | - | أَحَسَّ الطِّفْلُ بِالشِّبَعِ بَعْدَ الْعَشَاءِ. | L'enfant s'est senti rassasié après le dîner.
+11993 | travail | تَأْجِيلٌ | report, ajournement | n | C1 | taʾjīl | - | أَعْلَنَتِ الْمَدْرَسَةُ تَأْجِيلَ الِامْتِحَانِ. | L'école a annoncé le report de l'examen.
+11994 | pensee | اِنْتِظَامٌ | régularité | n | C1 | intiẓām | - | يَحْتَاجُ الرِّيَاضِيُّ إِلَى انْتِظَامٍ فِي التَّدْرِيبِ. | Le sportif a besoin de régularité dans l'entraînement.
+11999 | pensee | أَجْوَاءٌ | ambiance, atmosphère | n | C1 | ajwāʾ | - | أَعْجَبَتْنِي الْأَجْوَاءُ الْهَادِئَةُ فِي الْمَقْهَى. | L'ambiance calme du café m'a plu.
+12002 | pensee | حَالَةٌ طَبِيعِيَّةٌ | normalité, état normal | n | C1 | ḥāla ṭabīʿiyya | حَالَاتٌ طَبِيعِيَّةٌ | عَادَتِ الْحَيَاةُ إِلَى حَالَتِهَا الطَّبِيعِيَّةِ. | La vie est revenue à la normale.
+12003 | arts | بَهَاءٌ | splendeur | n | C1 | bahāʾ | - | أَدْهَشَنَا بَهَاءُ الْقَصْرِ. | La splendeur du palais nous a émerveillés.
+12006 | pensee | غَرَابَةٌ | étrangeté, bizarrerie | n | C1 | gharāba | - | أَدْهَشَتْنِي غَرَابَةُ الْمَوْقِفِ. | L'étrangeté de la situation m'a étonné.
+12014 | maison | صَوْتٌ مَكْتُومٌ | bruit sourd | n | C1 | ṣawt maktūm | أَصْوَاتٌ مَكْتُومَةٌ | سَمِعْنَا صَوْتًا مَكْتُومًا فِي الْمَطْبَخِ. | Nous avons entendu un bruit sourd dans la cuisine.
+12015 | pensee | إِضَافَةٌ لَاحِقَةٌ | ajout après coup | n | C1 | iḍāfa lāḥiqa | إِضَافَاتٌ لَاحِقَةٌ | كَانَتِ الْفِقْرَةُ إِضَافَةً لَاحِقَةً إِلَى الْمَقَالِ. | Le paragraphe était un ajout fait après coup à l'article.
+12038 | caractere | نَقِيصَةٌ | imperfection, défaut | n | C1 | naqīṣa | نَقَائِصُ | لَا يَخْلُو إِنْسَانٌ مِنْ نَقَائِصَ. | Aucun homme n'est exempt d'imperfections.
+12043 | corps | خُشُونَةٌ | rugosité, rudesse | n | C1 | khushūna | - | أَحْسَسْتُ بِخُشُونَةِ الْحَجَرِ تَحْتَ يَدِي. | J'ai senti la rugosité de la pierre sous ma main.
+12050 | pensee | عَدَمُ دِقَّةٍ | inexactitude | n | C1 | ʿadam diqqa | - | لَاحَظَ الْمُحَرِّرُ عَدَمَ دِقَّةٍ فِي الْأَرْقَامِ. | Le rédacteur a remarqué une inexactitude dans les chiffres.
+11936 | couleurs | مَسْحَةٌ | teinte légère, touche de couleur | n | C1 | masḥa | - | فِي لَوْنِ الْجِدَارِ مَسْحَةٌ مِنَ الْخُضْرَةِ. | Il y a une teinte de vert dans la couleur du mur.
+11755 | societe | رَدُّ فِعْلٍ غَاضِبٌ | réaction hostile, levée de boucliers | n | C2 | radd fiʿl ghāḍib | رُدُودُ فِعْلٍ غَاضِبَةٌ | أَثَارَ الْقَرَارُ رَدَّ فِعْلٍ غَاضِبًا فِي الشَّارِعِ. | La décision a provoqué une levée de boucliers dans la rue.
+11764 | emotions | أُلْفَةٌ | familiarité, intimité cordiale | n | C2 | ulfa | - | بَيْنَ الصَّدِيقَيْنِ أُلْفَةٌ كَبِيرَةٌ. | Il y a une grande familiarité entre les deux amis.
+11780 | caractere | تَكَتُّمٌ | discrétion, réserve | n | C2 | takattum | - | تَصَرَّفَ الْجَاسُوسُ بِتَكَتُّمٍ شَدِيدٍ. | L'espion a agi avec une grande discrétion.
+11782 | economie | إِثْرَاءٌ | enrichissement | n | C2 | ithrāʾ | - | يَسْعَى الْمُعَلِّمُ إِلَى إِثْرَاءِ مَعْلُومَاتِ الطُّلَّابِ. | L'enseignant cherche à enrichir les connaissances des élèves.
+11786 | pensee | تَرَاجُعٌ | régression, recul | n | C2 | tarājuʿ | - | سُجِّلَ تَرَاجُعٌ فِي مُسْتَوَى الطُّلَّابِ. | On a enregistré une régression du niveau des élèves.
+11788 | pensee | تَمَايُزٌ | différenciation | n | C2 | tamāyuz | - | يَظْهَرُ التَّمَايُزُ بَيْنَ اللُّغَتَيْنِ فِي النُّطْقِ. | La différenciation entre les deux langues apparaît dans la prononciation.
+11790 | ecole | حَفْلُ تَخَرُّجٍ | remise des diplômes | n | C2 | ḥafl takharruj | حَفَلَاتُ تَخَرُّجٍ | حَضَرَ الْأَهْلُ حَفْلَ التَّخَرُّجِ. | Les parents ont assisté à la cérémonie de remise des diplômes.
+11794 | pensee | تَقَارُبٌ | convergence, rapprochement | n | C2 | taqārub | - | حَصَلَ تَقَارُبٌ فِي وِجْهَاتِ النَّظَرِ بَيْنَ الطَّرَفَيْنِ. | Il y a eu une convergence de vues entre les deux parties.
+11801 | pensee | زَيْفٌ | fausseté, tromperie | n | C2 | zayf | - | كَشَفَ الصَّحَفِيُّ زَيْفَ هٰذِهِ الْحَكَايَةِ. | Le journaliste a révélé la fausseté de cette histoire.
+11803 | economie | جَدْوَى | utilité, intérêt, profit | n | C2 | jadwā | - | قَدَّمَتِ الشَّرِكَةُ دِرَاسَةَ جَدْوَى الْمَشْرُوعِ. | L'entreprise a présenté l'étude de faisabilité du projet.
+11805 | pensee | بَادِرَةٌ | signe avant-coureur | n | C2 | bādira | بَوَادِرُ | ظَهَرَتْ بَوَادِرُ الْأَزْمَةِ فِي الْأَسْوَاقِ. | Les signes avant-coureurs de la crise sont apparus sur les marchés.
+11806 | economie | قَابِلِيَّةُ الِاسْتِمْرَارِ | viabilité | n | C2 | qābiliyyat al-istimrār | - | دَرَسْنَا قَابِلِيَّةَ الِاسْتِمْرَارِ لِلْمَشْرُوعِ. | Nous avons étudié la viabilité du projet.
+11808 | pensee | اِسْتِمْرَارِيَّةٌ | continuité | n | C2 | istimrāriyya | - | تَضْمَنُ الْعَادَةُ اسْتِمْرَارِيَّةَ التَّعَلُّمِ. | L'habitude assure la continuité de l'apprentissage.
+11814 | pensee | مَهْلَكَةٌ | lieu périlleux, danger mortel | n | C2 | mahlaka | مَهَالِكُ | سَلَكَ الْمُسَافِرُ طَرِيقًا فِيهِ مَهَالِكُ. | Le voyageur a pris un chemin plein de périls.
+11821 | droit | عَزْوٌ | attribution (à une source) | n | C2 | ʿazw | - | يَجِبُ عَزْوُ كُلِّ اقْتِبَاسٍ إِلَى صَاحِبِهِ. | Il faut attribuer chaque citation à son auteur.
+11829 | pensee | دَقَائِقُ الْأُمُورِ | menus détails | n | C2 | daqāʾiq al-umūr | - | يَهْتَمُّ الْمُهَنْدِسُ بِدَقَائِقِ الْأُمُورِ. | L'ingénieur s'intéresse aux menus détails.
+11846 | pensee | تَفَتُّتٌ | effritement, émiettement | n | C2 | tafattut | - | يُؤَدِّي الْجَفَافُ إِلَى تَفَتُّتِ التُّرْبَةِ. | La sécheresse entraîne l'émiettement du sol.
+11853 | corps | حُضُورٌ جَسَدِيٌّ | présence physique | n | C2 | ḥuḍūr jasadī | - | يَتَطَلَّبُ الْعَمَلُ حُضُورًا جَسَدِيًّا فِي الْمَكْتَبِ. | Le travail exige une présence physique au bureau.
+11855 | medias | نُسْخَةٌ طِبْقَ الْأَصْلِ | fac-similé, copie conforme | n | C2 | nuskha ṭibq al-aṣl | نُسَخٌ طِبْقَ الْأَصْلِ | أَهْدَى الْمَتْحَفُ نُسْخَةً طِبْقَ الْأَصْلِ مِنَ الْمَخْطُوطِ. | Le musée a offert un fac-similé du manuscrit.
+11857 | droit | رَدُّ اعْتِبَارٍ | réhabilitation (d'une personne), rétablissement de l'honneur | n | C2 | radd iʿtibār | - | طَلَبَ الرَّجُلُ رَدَّ اعْتِبَارٍ بَعْدَ الْبَرَاءَةِ. | L'homme a demandé sa réhabilitation après l'acquittement.
+11858 | caractere | شَرَاسَةٌ | férocité | n | C2 | sharāsa | - | هَاجَمَ الْأَسَدُ بِشَرَاسَةٍ. | Le lion a attaqué avec férocité.
+11859 | societe | تَنْدِيدٌ | condamnation publique, dénonciation | n | C2 | tandīd | - | صَدَرَ تَنْدِيدٌ وَاسِعٌ بِالْهُجُومِ. | Une large condamnation de l'attaque s'est fait entendre.
+11862 | caractere | اِسْتِفْزَازٌ | provocation | n | C2 | istifzāz | - | لَا تَرُدَّ عَلَى اسْتِفْزَازِ الْآخَرِينَ. | Ne réponds pas à la provocation des autres.
+11864 | sciences | تَكَاثُرٌ | prolifération | n | C2 | takāthur | - | يُسَبِّبُ الْمَاءُ الرَّاكِدُ تَكَاثُرَ الْبَعُوضِ. | L'eau stagnante provoque la prolifération des moustiques.
+11865 | caractere | مُدَاهَنَةٌ | complaisance, flatterie hypocrite | n | C2 | mudāhana | - | كَرِهَ الْخَلِيفَةُ مُدَاهَنَةَ الْوُزَرَاءِ. | Le calife détestait la complaisance hypocrite des ministres.
+11867 | droit | تَظَلُّمٌ | doléance, plainte contre une injustice | n | C2 | taẓallum | تَظَلُّمَاتٌ | قَدَّمَ الْأَهَالِي تَظَلُّمًا إِلَى الْوَالِي. | Les habitants ont présenté une doléance au gouverneur.
+11869 | pensee | تَشَتُّتٌ | dispersion | n | C2 | tashattut | - | شَكَا الطَّالِبُ مِنْ تَشَتُّتِ الذِّهْنِ. | L'étudiant s'est plaint de la dispersion de l'esprit.
+11871 | societe | شُهْرَةٌ سَيِّئَةٌ | notoriété négative, mauvaise réputation | n | C2 | shuhra sayyiʾa | - | نَالَ الْمُجْرِمُ شُهْرَةً سَيِّئَةً فِي الْمَدِينَةِ. | Le criminel s'est fait une mauvaise réputation dans la ville.
+11873 | droit | حَقْلُ أَلْغَامٍ | champ de mines | n | C2 | ḥaql alghām | حُقُولُ أَلْغَامٍ | عَبَرَ الْجُنُودُ حَقْلَ أَلْغَامٍ بِحَذَرٍ. | Les soldats ont traversé un champ de mines avec prudence.
+11874 | pensee | تَبَلْوُرٌ | cristallisation | n | C2 | tabalwur | - | شَهِدَ الْمُجْتَمَعُ تَبَلْوُرَ فِكْرَةٍ جَدِيدَةٍ. | La société a vu la cristallisation d'une idée nouvelle.
+11878 | achats | حِلْيَةٌ رَخِيصَةٌ | babiole, bijou de pacotille | n | C2 | ḥilya rakhīṣa | حُلًى رَخِيصَةٌ | اشْتَرَتِ الْبِنْتُ حِلْيَةً رَخِيصَةً مِنَ السُّوقِ. | La fille a acheté une babiole au marché.
+11880 | pensee | تَذَبْذُبٌ | fluctuation | n | C2 | tadhabdhub | تَذَبْذُبَاتٌ | يَشْكُو التُّجَّارُ مِنْ تَذَبْذُبِ الْأَسْعَارِ. | Les commerçants se plaignent de la fluctuation des prix.
+11883 | pensee | مَجْهُولِيَّةٌ | anonymat | n | C2 | majhūliyya | - | طَلَبَ الشَّاهِدُ الْحِفَاظَ عَلَى مَجْهُولِيَّتِهِ. | Le témoin a demandé que son anonymat soit préservé.
+11884 | pensee | رَدَاءَةٌ | médiocrité, mauvaise qualité | n | C2 | radāʾa | - | اشْتَكَى الزَّبُونُ مِنْ رَدَاءَةِ الْبِضَاعَةِ. | Le client s'est plaint de la médiocrité de la marchandise.
+11885 | sciences | عَتَامَةٌ | opacité | n | C2 | ʿatāma | - | تَزِيدُ عَتَامَةُ الزُّجَاجِ مَعَ الْغُبَارِ. | L'opacité du verre augmente avec la poussière.
+11886 | arts | قَاعِدَةُ تِمْثَالٍ | piédestal | n | C2 | qāʿidat timthāl | قَوَاعِدُ تَمَاثِيلَ | نُقِشَ اسْمُ النَّحَّاتِ عَلَى قَاعِدَةِ التِّمْثَالِ. | Le nom du sculpteur est gravé sur le piédestal de la statue.
+11888 | economie | بَذَخٌ | opulence, faste | n | C2 | badhakh | - | عَاشَ الْأَمِيرُ فِي بَذَخٍ وَتَرَفٍ. | Le prince vivait dans l'opulence et le luxe.
+11889 | pensee | تَهْذِيبٌ | perfectionnement moral, éducation du caractère ; raffinement | n | C2 | tahdhīb | - | تَهْذِيبُ النَّفْسِ هَدَفُ التَّرْبِيَةِ. | Le perfectionnement moral de l'âme est le but de l'éducation.
+11893 | pensee | فِكْرَةٌ مُسْبَقَةٌ | idée préconçue | n | C2 | fikra musbaqa | أَفْكَارٌ مُسْبَقَةٌ | لَا تَحْكُمْ بِفِكْرَةٍ مُسْبَقَةٍ. | Ne juge pas avec une idée préconçue.
+11895 | pensee | شُذُوذٌ | anomalie, aberration | n | C2 | shudhūdh | - | لَاحَظَ الْعَالِمُ شُذُوذًا فِي النَّتَائِجِ. | Le savant a remarqué une aberration dans les résultats.
+11896 | droit | إِبْعَادٌ | bannissement, expulsion | n | C2 | ibʿād | - | حَكَمَ الْقَاضِي عَلَى الرَّجُلِ بِالْإِبْعَادِ. | Le juge a condamné l'homme au bannissement.
+11899 | ecole | إِلْمَامٌ سَطْحِيٌّ | quelques notions, connaissance superficielle | n | C2 | ilmām saṭḥī | - | لِي إِلْمَامٌ سَطْحِيٌّ بِاللُّغَةِ الْفَارِسِيَّةِ. | J'ai quelques notions de la langue persane.
+11902 | pensee | تَفَاهَةٌ | bagatelle, futilité | n | C2 | tafāha | تَفَاهَاتٌ | لَا تَغْضَبْ مِنْ تَفَاهَةٍ. | Ne te mets pas en colère pour une bagatelle.
+11904 | pensee | تَنَافُرٌ | incongruité, discordance | n | C2 | tanāfur | - | لَاحَظْنَا تَنَافُرًا بَيْنَ الْأَلْوَانِ. | Nous avons remarqué une discordance entre les couleurs.
+11906 | caractere | عَدُوٌّ لَدُودٌ | ennemi juré, adversaire acharné | n | C2 | ʿaduww ladūd | أَعْدَاءٌ أَلِدَّاءُ | كَانَ الْجَارُ عَدُوًّا لَدُودًا لِأَبِي. | Le voisin était l'ennemi juré de mon père.
+11909 | nombres | تَقْرِيبٌ | approximation | n | C2 | taqrīb | تَقْرِيبَاتٌ | اِكْتَفَى الْعَالِمُ بِتَقْرِيبٍ لِلنَّتِيجَةِ. | Le savant s'est contenté d'une approximation du résultat.
+11910 | societe | جَاهِزِيَّةٌ | état de préparation | n | C2 | jāhiziyya | - | رَفَعَ الْجَيْشُ جَاهِزِيَّتَهُ لِلدِّفَاعِ. | L'armée a élevé son état de préparation pour la défense.
+11913 | societe | مَذْبَحَةٌ | carnage, boucherie | n | C2 | madhbaḥa | مَذَابِحُ | شَهِدَتِ الْقَرْيَةُ مَذْبَحَةً مُرَوِّعَةً. | Le village a connu un carnage effroyable.
+11916 | societe | سَفْكُ الدِّمَاءِ | effusion de sang | n | C2 | safk ad-dimāʾ | - | حَرَّمَ الْإِسْلَامُ سَفْكَ الدِّمَاءِ بِغَيْرِ حَقٍّ. | L'islam a interdit l'effusion de sang sans droit.
+11918 | societe | تَمَاسُكٌ | cohésion, solidité | n | C2 | tamāsuk | - | يَقْوَى تَمَاسُكُ الْأُسْرَةِ بِالْمَحَبَّةِ. | La cohésion de la famille se renforce par l'affection.
+11920 | travail | عُنْصُرٌ بَارِزٌ | élément remarquable | n | C2 | ʿunṣur bāriz | عَنَاصِرُ بَارِزَةٌ | كَانَ اللَّاعِبُ الشَّابُّ عُنْصُرًا بَارِزًا فِي الْفَرِيقِ. | Le jeune joueur était un élément remarquable de l'équipe.
+11921 | droit | إِكْرَاهٌ | coercition, contrainte | n | C2 | ikrāh | - | رَفَضَ الشَّاهِدُ الْإِكْرَاهَ عَلَى الشَّهَادَةِ. | Le témoin a refusé la contrainte de témoigner.
+11922 | pensee | ذَرِيعَةٌ | prétexte | n | C2 | dharīʿa | ذَرَائِعُ | اتَّخَذَ الْمُوَظَّفُ الْمَرَضَ ذَرِيعَةً لِلتَّغَيُّبِ. | L'employé a pris la maladie comme prétexte pour s'absenter.
+11925 | sciences | جِرْمٌ كُرَوِيٌّ | corps sphérique, orbe | n | C2 | jirm kurawī | أَجْرَامٌ كُرَوِيَّةٌ | تَدُورُ الْأَجْرَامُ الْكُرَوِيَّةُ حَوْلَ الشَّمْسِ. | Les corps sphériques tournent autour du soleil.
+11929 | caractere | نُقْطَةُ قُوَّةٍ | point fort | n | C2 | nuqṭat quwwa | نِقَاطُ قُوَّةٍ | الصَّبْرُ نُقْطَةُ قُوَّةٍ عِنْدَ أَخِي. | La patience est un point fort chez mon frère.
+11930 | pensee | وَفْرَةٌ | abondance, profusion | n | C2 | wafra | - | تُسَبِّبُ وَفْرَةُ الْمَحْصُولِ انْخِفَاضَ الْأَسْعَارِ. | L'abondance de la récolte fait baisser les prix.
+11933 | pensee | اِفْتِرَاضٌ | supposition, hypothèse | n | C2 | iftirāḍ | اِفْتِرَاضَاتٌ | بَنَى الْعَالِمُ بَحْثَهُ عَلَى افْتِرَاضٍ خَاطِئٍ. | Le savant a bâti sa recherche sur une supposition erronée.
+11935 | travail | تَآزُرٌ | synergie | n | C2 | taʾāzur | - | نَجَحَ الْفَرِيقُ بِفَضْلِ التَّآزُرِ بَيْنَ أَعْضَائِهِ. | L'équipe a réussi grâce à la synergie entre ses membres.
+11937 | nature | نَفْحَةٌ | bouffée, souffle parfumé | n | C2 | nafḥa | نَفَحَاتٌ | هَبَّتْ نَفْحَةٌ مِنْ عِطْرِ الزُّهُورِ. | Une bouffée de parfum de fleurs a soufflé.
+11938 | pensee | عِيَارٌ | calibre, titre (d'un métal) | n | C2 | ʿiyār | أَعْيِرَةٌ | رَصَاصَةٌ مِنْ عِيَارٍ كَبِيرٍ أَصَابَتِ الْجِدَارَ. | Une balle de gros calibre a touché le mur.
+11939 | societe | هَزِيمَةٌ سَاحِقَةٌ | débâcle, défaite écrasante | n | C2 | hazīma sāḥiqa | هَزَائِمُ سَاحِقَةٌ | مُنِيَ الْفَرِيقُ بِهَزِيمَةٍ سَاحِقَةٍ. | L'équipe a subi une défaite écrasante.
+11946 | societe | هَجْمَةٌ | assaut, déferlement | n | C2 | hajma | هَجَمَاتٌ | تَعَرَّضَتِ الْقَلْعَةُ لِهَجْمَةٍ شَرِسَةٍ. | La forteresse a subi un assaut féroce.
+11947 | pensee | تَكَرُّرٌ | réapparition, récurrence | n | C2 | takarrur | - | يُقْلِقُنِي تَكَرُّرُ هٰذَا الْخَطَإِ. | La récurrence de cette erreur m'inquiète.
+11949 | medias | حِيلَةٌ دِعَائِيَّةٌ | coup de pub, stratagème publicitaire | n | C2 | ḥīla diʿāʾiyya | حِيَلٌ دِعَائِيَّةٌ | كَانَ الْإِعْلَانُ حِيلَةً دِعَائِيَّةً. | L'annonce n'était qu'un coup de pub.
+11950 | travail | عَمَلٌ تَمْهِيدِيٌّ | travail préparatoire | n | C2 | ʿamal tamhīdī | أَعْمَالٌ تَمْهِيدِيَّةٌ | بَدَأَ الْعُمَّالُ الْأَعْمَالَ التَّمْهِيدِيَّةَ لِلْبِنَاءِ. | Les ouvriers ont commencé les travaux préparatoires de la construction.
+11951 | societe | آفَةٌ | fléau | n | C2 | āfa | آفَاتٌ | الْفَقْرُ آفَةٌ تَضُرُّ الْمُجْتَمَعَ. | La pauvreté est un fléau qui nuit à la société.
+11952 | sciences | مُمَاسٌّ | tangente | n | C2 | mumāss | مُمَاسَّاتٌ | رَسَمَ الطَّالِبُ مُمَاسًّا لِلدَّائِرَةِ. | L'élève a tracé une tangente au cercle.
+11954 | nature | كُرَةٌ نَارِيَّةٌ | boule de feu | n | C2 | kura nāriyya | كُرَاتٌ نَارِيَّةٌ | رَأَيْنَا كُرَةً نَارِيَّةً فِي السَّمَاءِ. | Nous avons vu une boule de feu dans le ciel.
+11956 | emotions | تَلَهُّفٌ | empressement, impatience avide | n | C2 | talahhuf | - | اِنْتَظَرَ الطِّفْلُ هَدِيَّتَهُ بِتَلَهُّفٍ. | L'enfant a attendu son cadeau avec empressement.
+11957 | maison | جَلَبَةٌ | vacarme, cacophonie | n | C2 | jalaba | - | أَزْعَجَتْنَا الْجَلَبَةُ فِي الشَّارِعِ. | Le vacarme de la rue nous a dérangés.
+11961 | arts | نَشَازٌ | dissonance, fausse note | n | C2 | nashāz | - | أَزْعَجَنَا النَّشَازُ فِي صَوْتِ الْمُغَنِّي. | La fausse note dans la voix du chanteur nous a gênés.
+11962 | societe | خُطْبَةٌ حَمَاسِيَّةٌ | harangue, discours enflammé | n | C2 | khuṭba ḥamāsiyya | خُطَبٌ حَمَاسِيَّةٌ | أَلْقَى الْقَائِدُ خُطْبَةً حَمَاسِيَّةً عَلَى الْجُنُودِ. | Le chef a prononcé un discours enflammé devant les soldats.
+11964 | langue | سَيْلٌ مِنَ الْكَلَامِ | tirade, flot de paroles | n | C2 | sayl min al-kalām | - | اِنْهَالَ عَلَيْنَا سَيْلٌ مِنَ الْكَلَامِ. | Un flot de paroles s'est déversé sur nous.
+11967 | pensee | تَضَادٌّ | opposition, contraste, antagonisme | n | C2 | taḍādd | - | ظَهَرَ التَّضَادُّ بَيْنَ الرَّأْيَيْنِ. | L'opposition entre les deux avis est apparue.
+11971 | caractere | أُنْسٌ | convivialité, intimité agréable | n | C2 | uns | - | وَجَدْنَا فِي بَيْتِهِمْ أُنْسًا وَدِفْئًا. | Nous avons trouvé chez eux de la convivialité et de la chaleur.
+11976 | pensee | نَحْسٌ | malchance, mauvais augure | n | C2 | naḥs | - | يَعْتَقِدُ بَعْضُ النَّاسِ بِالنَّحْسِ وَلَا أَصْلَ لَهُ. | Certains croient à la malchance, mais elle n'a aucun fondement.
+11996 | maison | عُدَّةٌ | attirail, équipement | n | C2 | ʿudda | عُدَدٌ | حَمَلَ الصَّيَّادُ عُدَّةَ الْقَنْصِ عَلَى كَتِفِهِ. | Le chasseur portait son attirail de chasse sur l'épaule.
+11997 | medias | عَلَامَةٌ مَائِيَّةٌ | filigrane | n | C2 | ʿalāma māʾiyya | عَلَامَاتٌ مَائِيَّةٌ | تَحْمِلُ الْوَرَقَةُ النَّقْدِيَّةُ عَلَامَةً مَائِيَّةً. | Le billet porte un filigrane.
+11998 | pensee | تَجَاوُرٌ | juxtaposition, voisinage | n | C2 | tajāwur | - | يُدْهِشُنِي التَّجَاوُرُ بَيْنَ الْقَدِيمِ وَالْحَدِيثِ. | La juxtaposition de l'ancien et du moderne m'étonne.
+12004 | pensee | إِخْفَاءٌ | dissimulation | n | C2 | ikhfāʾ | - | حَاوَلَ الرَّجُلُ إِخْفَاءَ الْحَقِيقَةِ. | L'homme a tenté de dissimuler la vérité.
+12005 | pensee | مَحْوٌ | effacement | n | C2 | maḥw | - | أَمَرَ الْمُدِيرُ بِمَحْوِ الْأَخْطَاءِ مِنَ السِّجِلِّ. | Le directeur a ordonné l'effacement des erreurs du registre.
+12007 | pensee | قَابِلِيَّةُ التَّطْبِيقِ | applicabilité | n | C2 | qābiliyyat at-taṭbīq | - | نَاقَشَ الْخُبَرَاءُ قَابِلِيَّةَ التَّطْبِيقِ لِلْقَانُونِ. | Les experts ont discuté de l'applicabilité de la loi.
+12013 | sciences | قَابِلِيَّةُ النَّقْلِ | portabilité | n | C2 | qābiliyyat an-naql | - | تَمْتَازُ الْآلَةُ بِقَابِلِيَّةِ النَّقْلِ. | La machine se distingue par sa portabilité.
+12016 | sciences | عَدَمُ تَمَاثُلٍ | asymétrie | n | C2 | ʿadam tamāthul | - | يَظْهَرُ عَدَمُ تَمَاثُلٍ فِي شَكْلِ الْوَرَقَةِ. | Une asymétrie apparaît dans la forme de la feuille.
+12019 | langue | قَائِمَةٌ طَوِيلَةٌ | litanie, longue énumération | n | C2 | qāʾima ṭawīla | قَوَائِمُ طَوِيلَةٌ | قَدَّمَ الطَّالِبُ قَائِمَةً طَوِيلَةً مِنَ الْأَعْذَارِ. | L'élève a présenté une litanie d'excuses.
+12020 | pensee | أَفْضَلِيَّةٌ | primauté, priorité | n | C2 | afḍaliyya | - | لِلْعِلْمِ أَفْضَلِيَّةٌ عَلَى الْمَالِ. | Le savoir a la primauté sur l'argent.
+12024 | caractere | عَارٌ | infamie, déshonneur | n | C2 | ʿār | - | الْكَذِبُ عَارٌ عَلَى صَاحِبِهِ. | Le mensonge est une infamie pour son auteur.
+12026 | pensee | كِفَايَةٌ | caractère suffisant, quantité suffisante | n | C2 | kifāya | - | لَا شَكَّ فِي كِفَايَةِ هٰذَا الْمَبْلَغِ لِلسَّفَرِ. | Il n'y a aucun doute que cette somme suffit pour le voyage.
+12027 | pensee | قَابِلِيَّةُ التَّنَبُّؤِ | prévisibilité | n | C2 | qābiliyyat at-tanabbuʾ | - | تَقِلُّ قَابِلِيَّةُ التَّنَبُّؤِ بِالطَّقْسِ فِي الْجِبَالِ. | La prévisibilité du temps diminue en montagne.
+12028 | nature | دَفْقَةٌ | jet, giclée | n | C2 | dafqa | دَفَقَاتٌ | خَرَجَتْ دَفْقَةٌ مِنَ الْمَاءِ مِنَ الْأُنْبُوبِ. | Un jet d'eau est sorti du tuyau.
+12029 | sciences | تَرَابُطٌ | interconnexion, interdépendance | n | C2 | tarābuṭ | - | يَظْهَرُ التَّرَابُطُ بَيْنَ الْعُلُومِ. | L'interconnexion entre les sciences apparaît.
+12031 | pensee | مَتَانَةٌ | robustesse, solidité | n | C2 | matāna | - | تَمْتَازُ الْجُدْرَانُ الْقَدِيمَةُ بِمَتَانَتِهَا. | Les vieux murs se distinguent par leur robustesse.
+12032 | couleurs | لَمْسَةٌ | nuance, pointe | n | C2 | lamsa | لَمَسَاتٌ | أَضَافَتْ لَمْسَةً مِنَ الْحُزْنِ إِلَى كَلَامِهَا. | Elle a ajouté une pointe de tristesse à ses paroles.
+12034 | sciences | بَدِيلٌ مُؤَقَّتٌ | substitut provisoire, remplaçant temporaire | n | C2 | badīl muʾaqqat | بَدَائِلُ مُؤَقَّتَةٌ | وَضَعْنَا بَدِيلًا مُؤَقَّتًا مَكَانَ الصُّورَةِ. | Nous avons mis un substitut provisoire à la place de la photo.
+12036 | caractere | دِينَامِيَّةٌ | dynamisme | n | C2 | dīnāmiyya | - | أَعْجَبَتْنَا دِينَامِيَّةُ الْمُدِيرِ الْجَدِيدِ. | Le dynamisme du nouveau directeur nous a plu.
+12037 | economie | تُخْمَةٌ | indigestion ; saturation, surabondance | n | C2 | tukhma | تُخَمٌ | أُصِيبَتِ السُّوقُ بِتُخْمَةٍ مِنَ السِّلَعِ. | Le marché est saturé de marchandises.
+12039 | sciences | اِنْفِجَارٌ دَاخِلِيٌّ | implosion | n | C2 | infijār dākhilī | - | حَدَثَ انْفِجَارٌ دَاخِلِيٌّ فِي الْمَبْنَى الْقَدِيمِ. | Une implosion s'est produite dans le vieux bâtiment.
+12040 | pensee | تَكْثِيفٌ | intensification, condensation | n | C2 | takthīf | - | طَلَبَتِ الْإِدَارَةُ تَكْثِيفَ الْجُهُودِ. | La direction a demandé l'intensification des efforts.
+12045 | pensee | تَعَدُّدٌ | multiplicité, pluralité | n | C2 | taʿaddud | - | يَدُلُّ تَعَدُّدُ الْأَصْوَاتِ عَلَى غِنَى الْحِوَارِ. | La multiplicité des voix montre la richesse du dialogue.
+12046 | pensee | قُصُورٌ | insuffisance, défaillance | n | C2 | quṣūr | - | شَكَا الْمَرِيضُ مِنْ قُصُورٍ فِي الْخِدْمَةِ. | Le malade s'est plaint d'une insuffisance du service.
+12047 | arts | فَخَامَةٌ | magnificence | n | C2 | fakhāma | - | أَدْهَشَتْنِي فَخَامَةُ الْقَصْرِ. | La magnificence du palais m'a stupéfait.
+12051 | arts | نَبْرَةٌ رَتِيبَةٌ | ton monocorde | n | C2 | nabra ratība | نَبَرَاتٌ رَتِيبَةٌ | تَكَلَّمَ الْمُحَاضِرُ بِنَبْرَةٍ رَتِيبَةٍ. | Le conférencier parlait d'un ton monocorde.
+12054 | sciences | عَدَمُ تَجَانُسٍ | hétérogénéité | n | C2 | ʿadam tajānus | - | لَاحَظَ الْبَاحِثُ عَدَمَ تَجَانُسٍ فِي الْعَيِّنَةِ. | Le chercheur a remarqué une hétérogénéité dans l'échantillon.
+12055 | pensee | فَوْرِيَّةٌ | immédiateté, instantanéité | n | C2 | fawriyya | - | تَتَمَيَّزُ الرَّسَائِلُ الْحَدِيثَةُ بِفَوْرِيَّتِهَا. | Les messages modernes se distinguent par leur immédiateté.
+12056 | corps | شَعْرَةٌ خَشِنَةٌ | poil raide, soie (de brosse) | n | C2 | shaʿra khashina | شَعَرَاتٌ خَشِنَةٌ | فِي الْفُرْشَاةِ شَعَرَاتٌ خَشِنَةٌ. | La brosse a des poils raides.
+12057 | loisirs | عَالَمُ الْأَحْلَامِ | pays des rêves | n | C2 | ʿālam al-aḥlām | - | غَرِقَ الطِّفْلُ فِي عَالَمِ الْأَحْلَامِ. | L'enfant s'est plongé dans le pays des rêves.
+12058 | caractere | سُوءُ أَدَبٍ | inconvenance, impolitesse | n | C2 | sūʾ adab | - | عُدَّ كَلَامُهُ سُوءَ أَدَبٍ. | Ses paroles furent jugées inconvenantes.
+12059 | pensee | عَدَمُ تَوَافُقٍ | incompatibilité | n | C2 | ʿadam tawāfuq | - | ظَهَرَ عَدَمُ تَوَافُقٍ بَيْنَ الزَّوْجَيْنِ. | Une incompatibilité est apparue entre les époux.
+3029 | manger-boire | تَحْلِيَةٌ | dessert | n | A1 | taḥliya | تَحْلِيَاتٌ | قَدَّمَتْ أُمِّي تَحْلِيَةً لَذِيذَةً بَعْدَ الْعَشَاءِ. | Ma mère a servi un délicieux dessert après le dîner.
+3101 | manger-boire | عُلْبَةٌ مَعْدِنِيَّةٌ | boîte de conserve | n | A2 | ʿulba maʿdiniyya | عُلَبٌ مَعْدِنِيَّةٌ | فَتَحَ الْأَبُ عُلْبَةً مَعْدِنِيَّةً مِنَ الذُّرَةِ. | Le père a ouvert une boîte de conserve de maïs.
+3124 | manger-boire | بَيْضٌ مَخْفُوقٌ | œufs brouillés, œufs battus | n | A2 | bayḍ makhfūq | - | أُحِبُّ الْبَيْضَ الْمَخْفُوقَ فِي الصَّبَاحِ. | J'aime les œufs brouillés le matin.
+3151 | manger-boire | ذُرَةٌ حُلْوَةٌ | maïs doux | n | A2 | dhura ḥulwa | - | أَكَلَتِ الْبِنْتُ ذُرَةً حُلْوَةً مَعَ السَّلَطَةِ. | La fille a mangé du maïs doux avec la salade.
+3169 | manger-boire | فَطِيرَةٌ مَقْلِيَّةٌ | beignet | n | A2 | faṭīra maqliyya | فَطَائِرُ مَقْلِيَّةٌ | اِشْتَرَى الْوَلَدُ فَطِيرَةً مَقْلِيَّةً مِنَ الْمَخْبَزِ. | Le garçon a acheté un beignet à la boulangerie.
+3335 | manger-boire | هَرِيسَةُ التُّفَّاحِ | compote de pommes | n | A2 | harīsat at-tuffāḥ | - | يُحِبُّ الصَّغِيرُ هَرِيسَةَ التُّفَّاحِ. | Le petit aime la compote de pommes.
+3350 | manger-boire | رَغِيفٌ صَغِيرٌ | petit pain | n | A2 | raghīf ṣaghīr | أَرْغِفَةٌ صَغِيرَةٌ | أَكَلْتُ رَغِيفًا صَغِيرًا مَعَ الْجُبْنِ. | J'ai mangé un petit pain avec du fromage.
+3362 | manger-boire | أَصَابِعُ السَّمَكِ | bâtonnets de poisson pané | n | A2 | aṣābiʿ as-samak | - | يُقَدِّمُ الْمَطْعَمُ أَصَابِعَ السَّمَكِ لِلْأَطْفَالِ. | Le restaurant sert des bâtonnets de poisson aux enfants.
+3364 | manger-boire | قِطَعُ دَجَاجٍ مُقَرْمَشَةٌ | morceaux de poulet croustillants, nuggets | n | A2 | qiṭaʿ dajāj muqarmasha | - | طَلَبَ الْوَلَدُ قِطَعَ دَجَاجٍ مُقَرْمَشَةً. | Le garçon a commandé des morceaux de poulet croustillants.
+3373 | manger-boire | خُبْزٌ مُحَمَّصٌ بِالْجُبْنِ | toast au fromage | n | A2 | khubz muḥammaṣ bil-jubn | - | تَنَاوَلَتِ الْبِنْتُ خُبْزًا مُحَمَّصًا بِالْجُبْنِ. | La fille a pris un toast au fromage.
+3418 | manger-boire | خُبْزٌ مُقَطَّعٌ | pain de mie en tranches | n | A2 | khubz muqaṭṭaʿ | - | اِشْتَرَيْتُ خُبْزًا مُقَطَّعًا لِلْإِفْطَارِ. | J'ai acheté du pain en tranches pour le petit-déjeuner.
+3426 | manger-boire | فَطِيرَةٌ مَالِحَةٌ | tarte salée, quiche | n | A2 | faṭīra māliḥa | فَطَائِرُ مَالِحَةٌ | صَنَعَتِ الْجَدَّةُ فَطِيرَةً مَالِحَةً بِالْجُبْنِ. | La grand-mère a fait une quiche au fromage.
+3428 | manger-boire | مَصَّاصَةُ حَلْوَى | sucette | n | A2 | maṣṣāṣat ḥalwā | مَصَّاصَاتُ حَلْوَى | أَعْطَى الْبَائِعُ الطِّفْلَ مَصَّاصَةَ حَلْوَى. | Le vendeur a donné une sucette à l'enfant.
+3435 | manger-boire | فَاصُولْيَا بِصَلْصَةِ الطَّمَاطِمِ | haricots blancs à la sauce tomate | n | A2 | fāṣūliyā bi-ṣalṣat aṭ-ṭamāṭim | - | تَأْكُلُ الْعَائِلَةُ فَاصُولْيَا بِصَلْصَةِ الطَّمَاطِمِ. | La famille mange des haricots blancs à la sauce tomate.
+3444 | manger-boire | شَرِيحَةُ لَحْمٍ مَفْرُومٍ | steak haché | n | A2 | sharīḥat laḥm mafrūm | شَرَائِحُ لَحْمٍ مَفْرُومٍ | شَوَى الطَّبَّاخُ شَرِيحَةَ لَحْمٍ مَفْرُومٍ. | Le cuisinier a grillé un steak haché.
+3034 | manger-boire | رَشَّةٌ | pincée, pointe saupoudrée | n | B1 | rashsha | رَشَّاتٌ | أَضَفْتُ رَشَّةً مِنَ الْمِلْحِ إِلَى الْحِسَاءِ. | J'ai ajouté une pincée de sel à la soupe.
+3108 | manger-boire | طَبَقُ فُرْنٍ | plat à four | n | B1 | ṭabaq furn | أَطْبَاقُ فُرْنٍ | وَضَعَتِ الْأُمُّ الدَّجَاجَ فِي طَبَقِ الْفُرْنِ. | La mère a mis le poulet dans le plat à four.
+3109 | manger-boire | طَهَا بِالْبُخَارِ | cuire à la vapeur | expr | B1 | ṭahā bil-bukhār | - | طَهَتِ الْأُمُّ الْخُضْرَوَاتِ بِالْبُخَارِ. | La mère a cuit les légumes à la vapeur.
+3114 | manger-boire | تُوتُ الْعُلَّيْقِ | framboise | n | B1 | tūt al-ʿullayq | - | أَضَافَتْ تُوتَ الْعُلَّيْقِ إِلَى الْحَلْوَى. | Elle a ajouté des framboises au dessert.
+3131 | manger-boire | سَمَكُ الْقُدِّ | cabillaud, morue | n | B1 | samak al-qudd | - | طَبَخَتِ الْجَدَّةُ سَمَكَ الْقُدِّ مَعَ الْأَرُزِّ. | La grand-mère a cuisiné du cabillaud avec du riz.
+3133 | manger-boire | سَلْمُونٌ مُرَقَّطٌ | truite | n | B1 | salmūn muraqqaṭ | - | صَادَ الْأَبُ سَلْمُونًا مُرَقَّطًا فِي النَّهْرِ. | Le père a pêché une truite dans la rivière.
+3197 | manger-boire | خُبْزٌ مُسَطَّحٌ | galette de pain | n | B1 | khubz musaṭṭaḥ | - | نَأْكُلُ الْخُبْزَ الْمُسَطَّحَ مَعَ الْحُمُّصِ. | Nous mangeons la galette de pain avec du houmous.
+3206 | manger-boire | لَحْمُ خِنْزِيرٍ مُقَدَّدٌ | lard fumé, bacon | n | B1 | laḥm khinzīr muqaddad | - | لَا يَأْكُلُ الْمُسْلِمُ لَحْمَ خِنْزِيرٍ مُقَدَّدًا. | Le musulman ne mange pas de lard.
+3301 | manger-boire | سَمْنٌ نَبَاتِيٌّ | margarine | n | B1 | samn nabātī | - | تَسْتَعْمِلُ أُمِّي السَّمْنَ النَّبَاتِيَّ فِي الْحَلْوَى. | Ma mère utilise de la margarine dans les gâteaux.
+3322 | manger-boire | مُلَوِّنٌ غِذَائِيٌّ | colorant alimentaire | n | B1 | mulawwin ghidhāʾī | مُلَوِّنَاتٌ غِذَائِيَّةٌ | أَضَافَ الْحَلْوَانِيُّ مُلَوِّنًا غِذَائِيًّا أَحْمَرَ. | Le pâtissier a ajouté un colorant alimentaire rouge.
+3323 | manger-boire | أَعْشَابٌ مُشَكَّلَةٌ | mélange d'herbes aromatiques (type herbes de Provence) | n | B1 | aʿshāb mushakkala | - | رَشَّتِ الطَّبَّاخَةُ أَعْشَابًا مُشَكَّلَةً عَلَى الدَّجَاجِ. | La cuisinière a saupoudré le poulet d'un mélange d'herbes.
+3327 | manger-boire | طَمَاطِمُ مَفْرُومَةٌ | tomates concassées | n | B1 | ṭamāṭim mafrūma | - | تَحْتَاجُ الْوَصْفَةُ إِلَى طَمَاطِمَ مَفْرُومَةٍ. | La recette demande des tomates concassées.
+3333 | manger-boire | صَلْصَةُ التَّارْتَارِ | sauce tartare | n | B1 | ṣalṣat at-tārtār | - | قُدِّمَ السَّمَكُ مَعَ صَلْصَةِ التَّارْتَارِ. | Le poisson a été servi avec de la sauce tartare.
+3334 | manger-boire | صَلْصَةُ النَّعْنَاعِ | sauce à la menthe | n | B1 | ṣalṣat an-naʿnāʿ | - | تُقَدَّمُ صَلْصَةُ النَّعْنَاعِ مَعَ لَحْمِ الْحَمَلِ. | La sauce à la menthe est servie avec l'agneau.
+3344 | manger-boire | كَعْكَةُ أَرُزٍّ | galette de riz | n | B1 | kaʿkat aruzz | - | أَكَلَتْ أُخْتِي كَعْكَةَ أَرُزٍّ خَفِيفَةً. | Ma sœur a mangé une galette de riz légère.
+3345 | manger-boire | عِيدَانُ الْخُبْزِ | gressins | n | B1 | ʿīdān al-khubz | - | وُضِعَتْ عِيدَانُ الْخُبْزِ عَلَى الْمَائِدَةِ. | Les gressins ont été posés sur la table.
+3346 | manger-boire | قِطْعَةُ خُبْزٍ مُحَمَّصَةٌ | croûton | n | B1 | qiṭʿat khubz muḥammaṣa | - | وَضَعْنَا قِطْعَةَ خُبْزٍ مُحَمَّصَةً فِي الْحِسَاءِ. | Nous avons mis un croûton dans la soupe.
+3356 | manger-boire | كَعْكَةٌ مَلْفُوفَةٌ | gâteau roulé | n | B1 | kaʿka malfūfa | - | قَطَعَتِ الْأُمُّ الْكَعْكَةَ الْمَلْفُوفَةَ. | La mère a coupé le gâteau roulé.
+3376 | manger-boire | حَشْوَةُ شَطِيرَةٍ | garniture de sandwich | n | B1 | ḥashwat shaṭīra | حَشَوَاتُ شَطَائِرَ | حَشْوَةُ الشَّطِيرَةِ مِنَ الدَّجَاجِ وَالْخَسِّ. | La garniture du sandwich est faite de poulet et de laitue.
+3384 | manger-boire | طَعَامٌ يُؤْكَلُ بِالْأَصَابِعِ | amuse-bouches, bouchées à manger avec les doigts | n | B1 | ṭaʿām yuʾkal bil-aṣābiʿ | - | قَدَّمَتِ الْحَفْلَةُ طَعَامًا يُؤْكَلُ بِالْأَصَابِعِ. | La fête a servi des bouchées à manger avec les doigts.
+3385 | manger-boire | أَغْذِيَةٌ صِحِّيَّةٌ | aliments sains, produits diététiques | n | B1 | aghdhiya ṣiḥḥiyya | - | تَبِيعُ الْمَتَاجِرُ أَغْذِيَةً صِحِّيَّةً كَثِيرَةً. | Les magasins vendent beaucoup d'aliments sains.
+3388 | manger-boire | بَيْضٌ مِنْ دَجَاجٍ طَلِيقٍ | œufs de poules élevées en plein air | n | B1 | bayḍ min dajāj ṭalīq | - | يَشْتَرِي الْجَارُ بَيْضًا مِنْ دَجَاجٍ طَلِيقٍ. | Le voisin achète des œufs de poules élevées en plein air.
+3393 | manger-boire | لَحْمُ بَقَرٍ مَفْرُومٌ | bœuf haché | n | B1 | laḥm baqar mafrūm | - | اِشْتَرَى الطَّبَّاخُ لَحْمَ بَقَرٍ مَفْرُومًا. | Le cuisinier a acheté du bœuf haché.
+3396 | manger-boire | فَخِذُ حَمَلٍ | gigot d'agneau | n | B1 | fakhidh ḥamal | أَفْخَاذُ حَمَلٍ | شَوَى الْجَزَّارُ فَخِذَ حَمَلٍ لِلضُّيُوفِ. | Le boucher a rôti un gigot d'agneau pour les invités.
+3398 | manger-boire | كُفْتَةُ سَمَكٍ | croquette de poisson | n | B1 | kuftat samak | - | قَلَتِ الْأُمُّ كُفْتَةَ سَمَكٍ لِلْغَدَاءِ. | La mère a fait frire des croquettes de poisson pour le déjeuner.
+3410 | manger-boire | جُبْنٌ قَرِيشٌ | fromage blanc granuleux | n | B1 | jubn qarīsh | - | أَضَفْتُ جُبْنًا قَرِيشًا إِلَى السَّلَطَةِ. | J'ai ajouté du fromage blanc à la salade.
+7576 | nature | سِيكْوِيَا | séquoia | n | C2 | sīkwiyā | - | تَعِيشُ السِّيكْوِيَا أَلْفَ عَامٍ أَوْ أَكْثَرَ. | Le séquoia vit mille ans ou plus.
+7596 | nature | حَدِيقَةُ أَشْجَارٍ | arboretum, jardin d'arbres | n | C2 | ḥadīqat ashjār | حَدَائِقُ أَشْجَارٍ | زُرْنَا حَدِيقَةَ أَشْجَارٍ فِيهَا أَنْوَاعٌ نَادِرَةٌ. | Nous avons visité un arboretum aux espèces rares.
+3057 | manger-boire | كُوسَا | courgette | n | B1 | kūsā | - | طَبَخَتِ الْأُمُّ الْكُوسَا مَعَ الْأَرُزِّ. | La mère a cuisiné les courgettes avec du riz.
+3132 | manger-boire | إِسْقُمْرِيٌّ | maquereau | n | B1 | isqumrī | - | يُحِبُّ جَدِّي الْإِسْقُمْرِيَّ الْمَشْوِيَّ. | Mon grand-père aime le maquereau grillé.
+3152 | manger-boire | خُرْشُوفٌ | artichaut | n | B1 | khurshūf | - | أَكَلْنَا الْخُرْشُوفَ مَسْلُوقًا مَعَ اللَّيْمُونِ. | Nous avons mangé l'artichaut bouilli avec du citron.
+3153 | manger-boire | هِلْيَوْنٌ | asperge | n | B1 | hilyawn | - | يُقَدَّمُ الْهِلْيَوْنُ مَعَ الزُّبْدَةِ. | Les asperges sont servies avec du beurre.
+11629 | pensee | مَحْذُورٌ | inconvénient, danger à éviter | n | B1 | maḥdhūr | مَحَاذِيرُ | لِهٰذَا الْحَلِّ مَحْذُورٌ وَاحِدٌ. | Cette solution a un seul inconvénient.
+11669 | maison | قِطْعَةٌ كَبِيرَةٌ | gros morceau | n | B2 | qiṭʿa kabīra | قِطَعٌ كَبِيرَةٌ | قَطَعَ الْجَزَّارُ قِطْعَةً كَبِيرَةً مِنَ اللَّحْمِ. | Le boucher a coupé un gros morceau de viande.
+11797 | medias | صَفِيرٌ | bip, sifflement | n | B2 | ṣafīr | - | سَمِعْنَا صَفِيرًا قَصِيرًا مِنَ الْجِهَازِ. | Nous avons entendu un bip bref de l'appareil.
+11823 | sante | مُتَنَفَّسٌ | répit, bouffée d'air | n | C1 | mutanaffas | مُتَنَفَّسَاتٌ | وَجَدَ الْعَامِلُ مُتَنَفَّسًا بَعْدَ أَسْبُوعٍ مُتْعِبٍ. | L'ouvrier a trouvé un répit après une semaine épuisante.
+11841 | maison | اِخْتِنَاقٌ | manque d'air, étouffement | n | C1 | ikhtināq | - | شَعَرْنَا بِالِاخْتِنَاقِ فِي الْغُرْفَةِ الْمُغْلَقَةِ. | Nous avons senti le manque d'air dans la pièce fermée.
+11752 | pensee | مَجْمُوعٌ | totalité, somme, ensemble | n | C2 | majmūʿ | مَجَامِيعُ | مَجْمُوعُ الْأَرْبَاحِ كَبِيرٌ هٰذَا الْعَامَ. | Le total des bénéfices est important cette année.
+11674 | pensee | صَوَابٌ | exactitude, justesse | n | B2 | ṣawāb | - | أَكَّدَ الْمُعَلِّمُ صَوَابَ إِجَابَتِي. | Le professeur a confirmé la justesse de ma réponse.
+11702 | ville | قُرْبٌ | proximité | n | C1 | qurb | - | أُحِبُّ السَّكَنَ بِالْقُرْبِ مِنَ الْمَسْجِدِ. | J'aime habiter à proximité de la mosquée.
+11727 | pensee | ضَخَامَةٌ | ampleur, énormité | n | C1 | ḍakhāma | - | فُوجِئَ النَّاسُ بِضَخَامَةِ الْخَسَائِرِ. | Les gens ont été surpris par l'ampleur des pertes.
+11868 | sciences | رَاسِبٌ | résidu, dépôt | n | C2 | rāsib | رَوَاسِبُ | بَقِيَ رَاسِبٌ فِي قَاعِ الْكَأْسِ. | Un dépôt est resté au fond du verre.
+11892 | societe | تَوْفِيقٌ | conciliation, mise en accord ; réussite accordée par Dieu | n | C2 | tawfīq | - | سَعَى الْوَسِيطُ إِلَى التَّوْفِيقِ بَيْنَ الْخَصْمَيْنِ. | Le médiateur a cherché la conciliation entre les deux adversaires.
+11837 | pensee | مَسْعًى | quête, démarche | n | C1 | masʿā | مَسَاعٍ | كَانَ مَسْعَى الْعَالِمِ فِي طَلَبِ الْحَقِّ طَوِيلًا. | La quête du savant à la recherche de la vérité fut longue.
+11963 | pensee | مُصَادَفَةٌ سَعِيدَةٌ | heureux hasard | n | C2 | muṣādafa saʿīda | مُصَادَفَاتٌ سَعِيدَةٌ | كَانَ لِقَاؤُنَا مُصَادَفَةً سَعِيدَةً. | Notre rencontre fut un heureux hasard.
+11683 | emotions | نَظْرَةٌ غَاضِبَةٌ | regard furieux | n | B2 | naẓra ghāḍiba | نَظَرَاتٌ غَاضِبَةٌ | رَمَقَنِي الْأُسْتَاذُ بِنَظْرَةٍ غَاضِبَةٍ. | Le professeur m'a jeté un regard furieux.
+12030 | caractere | سُرْعَةُ الْبَدِيهَةِ | vivacité d'esprit | n | C1 | surʿat al-badīha | - | تَمَيَّزَ الطِّفْلُ بِسُرْعَةِ الْبَدِيهَةِ. | L'enfant se distinguait par sa vivacité d'esprit.
+3083 | manger-boire | سُكَّرِيَّاتٌ | sucreries, bonbons | n | A2 | sukkariyyāt | - | لَا يَنْبَغِي لِلْأَطْفَالِ الْإِكْثَارُ مِنَ السُّكَّرِيَّاتِ. | Les enfants ne devraient pas abuser des sucreries.
+3363 | manger-boire | سَمَكٌ وَبَطَاطَا مَقْلِيَّةٌ | poisson-frites | n | A2 | samak wa-baṭāṭā maqliyya | - | يُقَدِّمُ الْمَطْعَمُ سَمَكًا وَبَطَاطَا مَقْلِيَّةً. | Le restaurant sert du poisson-frites.
+3459 | manger-boire | هَمْبُرْغَرٌ بِالْجُبْنِ | cheeseburger | n | A2 | hamburghar bil-jubn | - | طَلَبَ الشَّابُّ هَمْبُرْغَرًا بِالْجُبْنِ. | Le jeune homme a commandé un cheeseburger.
+3330 | manger-boire | صَلْصَةُ الرَّيْحَانِ | pesto, sauce au basilic | n | B1 | ṣalṣat ar-rayḥān | - | أَضَافَتِ الطَّبَّاخَةُ صَلْصَةَ الرَّيْحَانِ إِلَى الْمَعْكَرُونَةِ. | La cuisinière a ajouté du pesto aux pâtes.
+3343 | manger-boire | صَلْصَةُ الْأَفُوكَادُو | guacamole, sauce à l'avocat | n | B1 | ṣalṣat al-afūkādū | - | أَكَلْنَا الْخُبْزَ مَعَ صَلْصَةِ الْأَفُوكَادُو. | Nous avons mangé du pain avec du guacamole.
+3374 | manger-boire | حَلْوَى صُلْبَةٌ | bonbons durs, berlingots | n | B1 | ḥalwā ṣulba | - | اِمْتَصَّ الطِّفْلُ حَلْوَى صُلْبَةً. | L'enfant a sucé un bonbon dur.
+7508 | nature | فُسْحَةٌ غَابِيَّةٌ | clairière | n | C2 | fusḥa ghābiyya | فُسَحٌ غَابِيَّةٌ | أَشْعَلْنَا النَّارَ فِي فُسْحَةٍ غَابِيَّةٍ. | Nous avons allumé un feu dans une clairière.
+7589 | nature | عَاصِفَةٌ نَارِيَّةٌ | tempête de feu | n | C2 | ʿāṣifa nāriyya | عَوَاصِفُ نَارِيَّةٌ | سَبَّبَتِ الْعَاصِفَةُ النَّارِيَّةُ دَمَارًا كَبِيرًا. | La tempête de feu a causé de grandes destructions.

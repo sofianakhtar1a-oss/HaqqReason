@@ -1,0 +1,351 @@
+n	français	nature	niveau	thème anglais	anglais
+9371	sonnet	n	C1	arts	sonnet
+9372	intrigue secondaire	n	C1	arts	subplot
+9381	ambre	n	C1	arts	amber
+9386	saga	n	C1	arts	saga
+9388	trilogie	n	C1	arts	trilogy
+9389	compilation	n	C1	arts	compilation
+9401	émeraude	n	C1	arts	emerald
+9405	quatuor	n	C1	arts	quartet
+9407	alto (instrument)	n	C1	arts	viola
+9417	gong	n	C1	arts	gong
+9419	saphir	n	C1	arts	sapphire
+9420	diva	n	C1	arts	diva
+9422	biographique	adj	C1	arts	biographical
+9424	valse	n	C1	arts	waltz
+9425	percussions	n	C1	arts	percussion
+9426	satirique	adj	C1	arts	satirical
+9427	retour en arrière, flash-back	n	C1	arts	flashback
+9428	culminant	adj	C1	arts	climactic
+9430	stylistique	adj	C1	arts	stylistic
+9431	connaisseur	n	C1	arts	connoisseur
+9433	carnet de croquis	n	C1	arts	sketchbook
+9434	mythologique	adj	C1	arts	mythological
+9439	acoustique	adj	C1	arts	acoustic
+9443	caractérisation (des personnages)	n	C1	arts	characterisation
+9461	collage	n	C1	arts	collage
+9462	émail	n	C1	arts	enamel
+9475	banjo	n	C1	arts	banjo
+9479	acolyte, faire-valoir	n	C1	arts	sidekick
+9481	cyborg	n	C1	arts	cyborg
+9483	anecdote	n	C1	arts	anecdote
+9484	bassiste	n	C1	arts	bassist
+9485	gnome, nain de jardin	n	C1	arts	gnome
+9488	caricature	n	C1	arts	caricature
+9491	préquelle	n	C1	arts	prequel
+9492	composition de chansons	n	C1	arts	songwriting
+9497	autobiographique	adj	C1	arts	autobiographical
+9500	pseudonyme	n	C1	arts	pseudonym
+9510	mélodrame	n	C1	arts	melodrama
+9511	monochrome, en noir et blanc	adj	C1	arts	monochrome
+9513	magenta	adj	C1	arts	magenta
+9518	tête d'affiche	n	C1	arts	headliner
+9527	figurine	n	C1	arts	figurine
+9530	pochoir	n	C1	arts	stencil
+9537	synthétiseur	n	C1	arts	synthesiser
+9538	écriture de scénario	n	C1	arts	screenwriting
+9543	geisha	n	C1	arts	geisha
+9545	mandoline	n	C1	arts	mandolin
+9548	comique tarte à la crème, burlesque	n	C1	arts	slapstick
+9555	sketch, parodie	n	C1	arts	skit
+9558	sonate	n	C1	arts	sonata
+9564	haïku	n	C1	arts	haiku
+9565	limerick (petit poème humoristique)	n	C1	arts	limerick
+9566	piccolo	n	C1	arts	piccolo
+9567	typographie	n	C1	arts	typography
+9570	soliste	n	C1	arts	soloist
+9576	baryton	n	C1	arts	baritone
+9583	médiator	n	C1	arts	plectrum
+9586	diapason	n	C1	arts	tuning fork
+9596	basson	n	C1	arts	bassoon
+9598	fosse d'orchestre	n	C1	arts	orchestra pit
+9615	vernissage	n	C1	arts	private view
+9634	star déchue, gloire passée	n	C1	arts	has-been
+9215	avant-garde	adj	C2	arts	avant-garde
+9221	gravure à l'eau-forte	n	C2	arts	etching
+9278	lithographie	n	C2	arts	lithograph
+9336	allégorie	n	C2	arts	allegory
+9369	monologue	n	C2	arts	soliloquy
+9397	croisement, mélange des genres	n	C2	arts	crossover
+9403	odyssée	n	C2	arts	odyssey
+9412	courte apparition	n	C2	arts	cameo
+9416	notation	n	C2	arts	notation
+9421	ténor ; teneur	n	C2	arts	tenor
+9423	comique	adj	C2	arts	comedic
+9435	saccadé, staccato	adj	C2	arts	staccato
+9436	pathos, pathétique	n	C2	arts	pathos
+9444	clinquant, paillettes	n	C2	arts	glitz
+9445	art du portrait	n	C2	arts	portraiture
+9446	modernisme	n	C2	arts	modernism
+9447	rétrospective	n	C2	arts	retrospective
+9451	intermède	n	C2	arts	interlude
+9452	mélodieux	adj	C2	arts	melodious
+9453	surréaliste	n	C2	arts	surrealist
+9455	rééditer	v	C2	arts	to reissue
+9456	virtuose	n	C2	arts	virtuoso
+9457	virtuosité	n	C2	arts	virtuosity
+9458	d'improvisation	adj	C2	arts	improvisational
+9459	allégorique	adj	C2	arts	allegorical
+9460	imprésario	n	C2	arts	impresario
+9463	ébène	n	C2	arts	ebony
+9464	harmonique	adj	C2	arts	harmonic
+9465	montage	n	C2	arts	montage
+9466	aigus ; triple	n	C2	arts	treble
+9470	ode	n	C2	arts	ode
+9471	prélude	n	C2	arts	prelude
+9473	pot-pourri	n	C2	arts	medley
+9477	cabaret	n	C2	arts	cabaret
+9478	mélodique	adj	C2	arts	melodic
+9480	choral	adj	C2	arts	choral
+9486	opale	n	C2	arts	opal
+9487	polka	n	C2	arts	polka
+9489	dystopique	adj	C2	arts	dystopian
+9490	philharmonique	adj	C2	arts	philharmonic
+9493	samba	n	C2	arts	samba
+9495	chant funèbre	n	C2	arts	dirge
+9496	vers de mirliton	n	C2	arts	doggerel
+9501	trope, lieu commun	n	C2	arts	trope
+9503	tonal	adj	C2	arts	tonal
+9504	basilique	n	C2	arts	basilica
+9505	octave	n	C2	arts	octave
+9506	postmoderne	adj	C2	arts	postmodern
+9507	nef	n	C2	arts	nave
+9508	requiem	n	C2	arts	requiem
+9509	mascarade	n	C2	arts	masquerade
+9512	discographie	n	C2	arts	discography
+9514	monogramme	n	C2	arts	monogram
+9515	mythique	adj	C2	arts	mythic
+9517	posthume	adj	C2	arts	posthumous
+9519	sérénade	n	C2	arts	serenade
+9522	clairon	n	C2	arts	bugle
+9523	organiste	n	C2	arts	organist
+9525	iconographie	n	C2	arts	iconography
+9526	nymphe	n	C2	arts	nymph
+9528	pagode	n	C2	arts	pagoda
+9529	quintette	n	C2	arts	quintet
+9533	crescendo	n	C2	arts	crescendo
+9535	matinée (séance de l'après-midi)	n	C2	arts	matinee
+9536	sous-entendu, message implicite	n	C2	arts	subtext
+9539	centaure	n	C2	arts	centaur
+9541	néoclassique	adj	C2	arts	neoclassical
+9544	mandala	n	C2	arts	mandala
+9546	rotonde	n	C2	arts	rotunda
+9547	sépia	adj	C2	arts	sepia
+9550	homme de spectacle, bateleur	n	C2	arts	showman
+9551	obélisque	n	C2	arts	obelisk
+9553	triade ; accord parfait	n	C2	arts	triad
+9554	opus, œuvre	n	C2	arts	opus
+9559	folio, feuillet	n	C2	arts	folio
+9561	échantillonneur ; canevas brodé	n	C2	arts	sampler
+9562	burlesque	n	C2	arts	burlesque
+9568	rhapsodie	n	C2	arts	rhapsody
+9569	coloration	n	C2	arts	coloration
+9577	chromatique	adj	C2	arts	chromatic
+7991	grange	n	A2	campagne	barn
+8022	cochon	n	A2	campagne	pig
+8032	aller chercher	v	A2	campagne	to fetch
+8073	cueillir des fruits	expr	A2	campagne	pick fruit
+8101	arrosoir	n	A2	campagne	watering can
+7993	vignoble	n	B1	campagne	vineyard
+8024	ratisser	v	B1	campagne	to rake
+8033	désherber	v	B1	campagne	to weed
+8074	traire une vache	expr	B1	campagne	milk a cow
+8086	cour de ferme	n	B1	campagne	farmyard
+8087	porcherie	n	B1	campagne	pigsty
+8088	remorque	n	B1	campagne	trailer
+8094	porcelet	n	B1	campagne	piglet
+8106	vie à la campagne	n	B1	campagne	country life
+8113	cueillette des fruits	n	B1	campagne	fruit picking
+8123	marché de producteurs	n	B1	campagne	farmers' market
+8139	terres agricoles	n	B1	campagne	farmland
+8166	au milieu de nulle part	adv	B1	campagne	in the middle of nowhere
+8001	poulailler	n	B2	campagne	chicken coop
+8010	jardin ouvrier	n	B2	campagne	allotment
+8034	rustique	adj	B2	campagne	rustic
+8040	blaireau	n	B2	campagne	badger
+8055	moissonneuse-batteuse	n	B2	campagne	combine harvester
+8070	récolte des dattes	n	B2	campagne	date harvest
+8082	meule de foin	n	B2	campagne	haystack
+8089	seigle	n	B2	campagne	rye
+8095	jeune coq	n	B2	campagne	cockerel
+8096	bergère	n	B2	campagne	shepherdess
+8102	pré communal	n	B2	campagne	village green
+8104	bourg, ville de marché	n	B2	campagne	market town
+8108	chaumière	n	B2	campagne	thatched cottage
+8109	toit de chaume	n	B2	campagne	thatched roof
+8114	vendanges	n	B2	campagne	grape harvest
+8124	élevé en plein air	adj	B2	campagne	free-range
+8136	pêcheur à la ligne	n	B2	campagne	angler
+8143	ranch	n	B2	campagne	ranch
+8159	bas-côté, accotement	n	B2	campagne	verge
+7995	échalier	n	C1	campagne	stile
+7998	hameau	n	C1	campagne	hamlet
+8006	chien de berger	n	C1	campagne	sheepdog
+8009	petite exploitation	n	C1	campagne	smallholding
+8012	fumier	n	C1	campagne	manure
+8013	botte de foin	n	C1	campagne	bale
+8023	marcher péniblement	v	C1	campagne	trudge
+8026	semer	v	C1	campagne	to sow
+8031	irriguer	v	C1	campagne	to irrigate
+8043	greffer	v	C1	campagne	to graft
+8047	éleveur	n	C1	campagne	rancher
+8054	fourche	n	C1	campagne	pitchfork
+8057	orge	n	C1	campagne	barley
+8071	résistant à la sécheresse	adj	C1	campagne	drought-resistant
+8083	moulin à eau	n	C1	campagne	watermill
+8090	colza	n	C1	campagne	rapeseed
+8091	betterave sucrière	n	C1	campagne	sugar beet
+8105	idyllique	adj	C1	campagne	idyllic
+8110	petit exploitant	n	C1	campagne	smallholder
+8115	bouse, fumier	n	C1	campagne	dung
+8116	grenier à grain	n	C1	campagne	granary
+8118	exode rural	n	C1	campagne	rural exodus
+8121	agrotourisme	n	C1	campagne	agritourism
+8125	poule de batterie	n	C1	campagne	battery hen
+8126	élevage industriel	n	C1	campagne	factory farming
+8127	agriculture intensive	n	C1	campagne	intensive farming
+8129	rotation des cultures	n	C1	campagne	crop rotation
+8131	politique agricole commune	n	C1	campagne	common agricultural policy
+8133	braconnage	n	C1	campagne	poaching
+8134	garde-chasse	n	C1	campagne	gamekeeper
+8135	chasse au renard	n	C1	campagne	fox hunting
+8141	chanvre	n	C1	campagne	hemp
+8142	pastoral, champêtre	adj	C1	campagne	pastoral
+8146	génisse	n	C1	campagne	heifer
+8017	grenier à foin	n	C2	campagne	hayloft
+8027	moissonner	v	C2	campagne	to reap
+8035	bucolique	adj	C2	campagne	bucolic
+8046	battre le blé	v	C2	campagne	to thresh
+8049	petit vallon	n	C2	campagne	dell
+8119	dépeuplement	n	C2	campagne	depopulation
+8130	en jachère	adj	C2	campagne	fallow
+8148	agraire	adj	C2	campagne	agrarian
+8154	scierie	n	C2	campagne	sawmill
+8155	sorgho	n	C2	campagne	sorghum
+8156	luzerne	n	C2	campagne	alfalfa
+8157	potasse	n	C2	campagne	potash
+8158	hacienda	n	C2	campagne	hacienda
+8160	horticole	adj	C2	campagne	horticultural
+8164	herse	n	C2	campagne	harrow
+670	impoli	adj	A2	caractere	rude
+1043	gentil avec	adj	A2	caractere	kind to
+675	malhonnête	adj	B1	caractere	dishonest
+682	motivé	adj	B1	caractere	motivated
+684	aventureux	adj	B1	caractere	adventurous
+695	émotif	adj	B1	caractere	emotional
+1044	impoli envers, grossier avec	adj	B1	caractere	rude to
+1047	têtu comme une mule	expr	B1	caractere	as stubborn as a mule
+1049	la patience est une vertu	expr	B1	caractere	patience is a virtue
+673	prévenant	adj	B2	caractere	considerate
+690	soupe au lait	adj	B2	caractere	short-tempered
+720	diplomate	adj	B2	caractere	diplomatic
+726	indécis	adj	B2	caractere	indecisive
+736	perfectionniste	n	B2	caractere	perfectionist
+738	pantouflard	n	B2	caractere	couch potato
+739	lève-tôt	n	B2	caractere	early bird
+740	couche-tard	n	B2	caractere	night owl
+741	je-sais-tout	n	B2	caractere	know-it-all
+749	peu fiable	adj	B2	caractere	unreliable
+761	peu serviable	adj	B2	caractere	unhelpful
+763	facile à contenter	expr	B2	caractere	easy to please
+802	bonne volonté, empressement	n	B2	caractere	willingness
+804	communicatif	adj	B2	caractere	communicative
+965	superstitieux	adj	B2	caractere	superstitious
+1036	qui a beaucoup voyagé	adj	B2	caractere	well-travelled
+1045	sérieux dans, déterminé à	adj	B2	caractere	serious about
+1050	donner l'exemple	expr	B2	caractere	to set an example
+687	large d'esprit	adj	C1	caractere	broad-minded
+691	d'humeur égale	adj	C1	caractere	even-tempered
+692	d'un bon naturel	adj	C1	caractere	good-natured
+693	idéaliste	adj	C1	caractere	idealistic
+704	empathique	adj	C1	caractere	empathetic
+709	crédule	adj	C1	caractere	gullible
+710	cynique	adj	C1	caractere	cynical
+719	sans tact	adj	C1	caractere	tactless
+723	calme et posé	expr	C1	caractere	calm and collected
+724	pondéré	adj	C1	caractere	level-headed
+729	manipulateur	adj	C1	caractere	manipulative
+732	courtois	adj	C1	caractere	courteous
+734	cancanier, qui aime les commérages	adj	C1	caractere	gossipy
+744	consciencieux	adj	C1	caractere	conscientious
+751	irrespectueux, sans égards	adj	C1	caractere	inconsiderate
+752	intolérant	adj	C1	caractere	intolerant
+756	soumis	adj	C1	caractere	submissive
+759	radin	adj	C1	caractere	tight-fisted
+765	non conformiste	adj	C1	caractere	unconventional
+767	sans scrupules	adj	C1	caractere	unscrupulous
+769	retors, sournois	adj	C1	caractere	devious
+771	intuitif	adj	C1	caractere	intuitive
+772	malveillant	adj	C1	caractere	malicious
+774	égocentrique	adj	C1	caractere	self-centred
+776	narcissique	adj	C1	caractere	narcissistic
+780	résilient, endurant	adj	C1	caractere	resilient
+781	tenace	adj	C1	caractere	tenacious
+783	stoïque	adj	C1	caractere	stoic
+785	mélancolique	adj	C1	caractere	melancholic
+787	lunatique, capricieux	adj	C1	caractere	temperamental
+789	inconstant, versatile	adj	C1	caractere	fickle
+792	distant	adj	C1	caractere	aloof
+803	bienveillance	n	C1	caractere	benevolence
+809	fainéant	n	C1	caractere	layabout
+811	obsessionnel	adj	C1	caractere	obsessive
+813	pédant	adj	C1	caractere	pedantic
+818	d'acier, inflexible	adj	C1	caractere	steely
+821	vigueur	n	C1	caractere	vigour
+823	état d'esprit, mentalité	n	C1	caractere	mindset
+824	mentalité	n	C1	caractere	mentality
+827	incompétent	adj	C1	caractere	incompetent
+830	brute	n	C1	caractere	brute
+831	visionnaire	n	C1	caractere	visionary
+833	pleine conscience	n	C1	caractere	mindfulness
+838	individualité	n	C1	caractere	individuality
+841	souillon, flemmard	n	C1	caractere	slob
+846	insensible, indélicat	adj	C1	caractere	insensitive
+847	bouffon, pitre	n	C1	caractere	buffoon
+849	cynisme	n	C1	caractere	cynicism
+853	polyvalence	n	C1	caractere	versatility
+855	entreprenant	adj	C1	caractere	enterprising
+857	sans se laisser décourager	adj	C1	caractere	undaunted
+890	charisme	n	C1	caractere	charisma
+892	comportemental	adj	C1	caractere	behavioural
+898	macho	adj	C1	caractere	macho
+905	maniaque, fou furieux	n	C1	caractere	maniac
+962	prévoyance, clairvoyance	n	C1	caractere	foresight
+966	susceptible	adj	C1	caractere	touchy
+967	antisocial ; peu sociable	adj	C1	caractere	antisocial
+968	lâcheté	n	C1	caractere	cowardice
+971	prudence	n	C1	caractere	prudence
+975	opportuniste	adj	C1	caractere	opportunistic
+978	autosatisfaction, suffisance	n	C1	caractere	complacency
+979	dédaigneux	adj	C1	caractere	dismissive
+980	insistant	adj	C1	caractere	insistent
+981	narcissisme	n	C1	caractere	narcissism
+982	évasif	adj	C1	caractere	evasive
+984	sympathique	adj	C1	caractere	likeable
+985	snob	n	C1	caractere	snob
+987	guilleret, plein d'entrain	adj	C1	caractere	perky
+988	idiotie	n	C1	caractere	idiocy
+993	ergoteur, qui aime contredire	adj	C1	caractere	argumentative
+1001	adaptabilité	n	C1	caractere	adaptability
+1011	indigne de confiance	adj	C1	caractere	untrustworthy
+1037	bien intentionné	adj	C1	caractere	well-meaning
+1038	vif d'esprit	adj	C1	caractere	quick-witted
+1040	impétueux, tête brûlée	adj	C1	caractere	hot-headed
+1041	qui a la peau dure, insensible aux critiques	adj	C1	caractere	thick-skinned
+1048	les gens discrets cachent souvent une grande profondeur	expr	C1	caractere	still waters run deep
+1052	dire ce qu'on pense	expr	C1	caractere	to speak your mind
+1053	fervent partisan	n	C1	caractere	firm believer
+1055	entêté, buté	adj	C1	caractere	pig-headed
+1056	qui partage les mêmes idées	adj	C1	caractere	like-minded
+1058	qui s'exprime bien	adj	C1	caractere	well-spoken
+707	bienveillant	adj	C2	caractere	benevolent
+743	inébranlable	adj	C2	caractere	steadfast
+784	flegmatique	adj	C2	caractere	phlegmatic
+788	capricieux	adj	C2	caractere	capricious
+794	cordial, jovial	adj	C2	caractere	genial
+798	érudit	adj	C2	caractere	erudite
+836	masculinité	n	C2	caractere	masculinity
+856	insubordination	n	C2	caractere	insubordination
+861	agressivité, belligérance	n	C2	caractere	belligerence
+862	reclus, ermite	n	C2	caractere	recluse
+864	puritain	adj	C2	caractere	puritanical

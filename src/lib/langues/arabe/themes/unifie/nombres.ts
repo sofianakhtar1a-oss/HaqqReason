@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Nombres et mesures » (119 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Nombres et mesures » (132 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_NOMBRES = themeArUnifie(
@@ -23,7 +23,7 @@ ar:nombres:mia | مِائَةٌ | cent | det | A1 | miʾa | مِئَاتٌ | ك�
 ar:nombres:alf | أَلْفٌ | mille | det | A1 | alf | آلَافٌ | فِي الْمَدِينَةِ أَلْفُ مَسْجِدٍ. | Il y a mille mosquées dans la ville.
 ar:frequence:juz | جُزْءٌ | partie | n | A1 | juzʾ | أَجْزَاءٌ | قَرَأْتُ جُزْءًا مِنَ الْكِتَابِ. | J'ai lu une partie du livre.
 ar:frequence:majmua | مَجْمُوعَةٌ | groupe, ensemble | n | A1 | majmūʿa | مَجْمُوعَاتٌ | جَاءَتْ مَجْمُوعَةٌ مِنَ الطُّلَّابِ إِلَى الْمَكْتَبَةِ. | Un groupe d'étudiants est venu à la bibliothèque.
-ar:frequence:irtifa | اِرْتِفَاعٌ | hauteur, hausse | n | A1 | irtifāʿ | - | اِرْتِفَاعُ الْجَبَلِ أَلْفَا مِتْرٍ. | La hauteur de la montagne est de deux mille mètres.
+ar:frequence:irtifa | اِرْتِفَاعٌ | hauteur, hausse ; altitude | n | A1 | irtifāʿ | - | اِرْتِفَاعُ الْجَبَلِ أَلْفَا مِتْرٍ. | La hauteur de la montagne est de deux mille mètres.
 ar:frequence:nisba | نِسْبَةٌ | proportion, pourcentage | n | A1 | nisba | نِسَبٌ | نِسْبَةُ النَّجَاحِ هٰذِهِ السَّنَةَ عَالِيَةٌ. | Le taux de réussite est élevé cette année.
 ar:frequence:ziyada | زِيَادَةٌ | augmentation | n | A1 | ziyāda | زِيَادَاتٌ | طَلَبَ الْعُمَّالُ زِيَادَةً فِي الْأُجُورِ. | Les ouvriers ont demandé une augmentation des salaires.
 ar:nombres:rabi | رَابِعٌ | quatrième | adj | A1 | rābiʿ | رَابِعَةٌ | هٰذَا هُوَ الدَّرْسُ الرَّابِعُ. | C'est la quatrième leçon.
@@ -43,6 +43,8 @@ ar:nombres:santimitr | سَنْتِيمِتْرٌ | centimètre | n | A1 | sant�
 ar:nombres:kilumitr | كِيلُومِتْرٌ | kilomètre | n | A1 | kīlūmitr | كِيلُومِتْرَاتٌ | تَبْعُدُ الْمَدْرَسَةُ عَنْ بَيْتِنَا كِيلُومِتْرًا وَاحِدًا. | L'école est à un kilomètre de chez nous.
 ar:nombres:kilu | كِيلُو | kilo | n | A1 | kīlū | - | اِشْتَرَيْتُ كِيلُو مِنَ التُّفَّاحِ. | J'ai acheté un kilo de pommes.
 ar:nombres:qita | قِطْعَةٌ | morceau, pièce | n | A1 | qiṭʿa | قِطَعٌ | أَكَلَ الْوَلَدُ قِطْعَةً مِنَ الْخُبْزِ. | Le garçon a mangé un morceau de pain.
+ar:nombres:akthar-min | أَكْثَرُ مِنْ | plus de, plus que | expr | A1 | akthar min | - | فِي الْمَدْرَسَةِ أَكْثَرُ مِنْ مِائَةِ طَالِبٍ. | Il y a plus de cent élèves dans l'école.
+ar:nombres:aqall-min | أَقَلُّ مِنْ | moins de, moins que | expr | A1 | aqall min | - | فِي الْفَصْلِ أَقَلُّ مِنْ عِشْرِينَ طَالِبًا. | Il y a moins de vingt élèves dans la classe.
 ar:nombres:jamaa | جَمَعَ | additionner, rassembler | v | A2 | jamaʿa | يَجْمَعُ · جَمْعٌ | جَمَعَ الْوَلَدُ الْعَدَدَيْنِ. | Le garçon a additionné les deux nombres.
 ar:nombres:milyun | مِلْيُونٌ | million | n | A2 | milyūn | مَلَايِينُ | يَسْكُنُ فِي الْمَدِينَةِ مِلْيُونُ شَخْصٍ. | Un million de personnes vivent dans la ville.
 ar:nombres:akhir | أَخِيرٌ | dernier | adj | A2 | akhīr | أَخِيرَةٌ · أَخِيرُونَ | هٰذَا هُوَ الدَّرْسُ الْأَخِيرُ. | C'est la dernière leçon.
@@ -88,16 +90,19 @@ ar:nombres:kilumitr-fi-s-saa | كِيلُومِتْرٌ فِي السَّاعَ�
 ar:nombres:hadiya-ashar | حَادِيَ عَشَرَ | onzième | adj | A2 | ḥādiya ʿashar | - | هٰذَا هُوَ الْبَابُ الْحَادِيَ عَشَرَ مِنَ الْكِتَابِ. | C'est le onzième chapitre du livre.
 ar:nombres:thaniya-ashar | ثَانِيَ عَشَرَ | douzième | adj | A2 | thāniya ʿashar | - | الشَّهْرُ الثَّانِيَ عَشَرَ هُوَ دِيسَمْبَرُ. | Le douzième mois est décembre.
 ar:nombres:jadwal-ad-darb | جَدْوَلُ الضَّرْبِ | table de multiplication | n | A2 | jadwal aḍ-ḍarb | - | حَفِظْتُ جَدْوَلَ الضَّرْبِ كُلَّهُ. | J'ai appris toute la table de multiplication.
+ar:nombres:bi-al-mia | بِالْمِائَةِ | pour cent | expr | A2 | bi al-miʾa | - | نَجَحَ تِسْعُونَ بِالْمِائَةِ مِنَ الطُّلَّابِ. | Quatre-vingt-dix pour cent des élèves ont réussi.
+ar:nombres:al-ishrun | الْعِشْرُونَ | vingtième | adj | A2 | al-ʿishrūn | - | هٰذَا هُوَ الْيَوْمُ الْعِشْرُونَ مِنَ الشَّهْرِ. | C'est le vingtième jour du mois.
+ar:nombres:ath-thalathun | الثَّلَاثُونَ | trentième | adj | A2 | ath-thalāthūn | - | هٰذَا هُوَ الْيَوْمُ الثَّلَاثُونَ مِنَ الرِّحْلَةِ. | C'est le trentième jour du voyage.
 ar:nombres:milyar | مِلْيَارٌ | milliard | n | B1 | milyār | مِلْيَارَاتٌ | عَدَدُ الْمُسْلِمِينَ أَكْثَرُ مِنْ مِلْيَارٍ. | Le nombre des musulmans dépasse le milliard.
 ar:frequence:khums | خُمْسٌ | cinquième | n | B1 | khums | أَخْمَاسٌ | أَكَلْتُ خُمْسَ الْكَعْكَةِ. | J'ai mangé un cinquième du gâteau.
 ar:frequence:daafa | ضَاعَفَ | doubler, multiplier | v | B1 | ḍāʿafa | يُضَاعِفُ · مُضَاعَفَةٌ | ضَاعَفَ الْعَامِلُ جُهْدَهُ لِيَنْجَحَ. | L'ouvrier a redoublé son effort pour réussir.
-ar:frequence:wazana | وَازَنَ | équilibrer, comparer | v | B1 | wāzana | يُوَازِنُ · مُوَازَنَةٌ | وَازَنَ الطَّالِبُ بَيْنَ الرَّأْيَيْنِ. | L'étudiant a comparé les deux opinions.
+ar:frequence:wazana | وَازَنَ | équilibrer, comparer ; contrebalancer | v | B1 | wāzana | يُوَازِنُ · مُوَازَنَةٌ | وَازَنَ الطَّالِبُ بَيْنَ الرَّأْيَيْنِ. | L'étudiant a comparé les deux opinions.
 ar:frequence:wazana-peser | وَزَنَ | peser | v | B1 | wazana | يَزِنُ · وَزْنٌ | وَزَنَ الْبَائِعُ الْفَاكِهَةَ أَمَامَ الزَّبُونِ. | Le vendeur a pesé les fruits devant le client.
 ar:nombres:kasr | كَسْرٌ | fraction | n | B1 | kasr | كُسُورٌ | النِّصْفُ كَسْرٌ بَسِيطٌ. | La moitié est une fraction simple.
 ar:frequence:mudaaf | مُضَاعَفٌ | doublé, multiplié | adj | B1 | muḍāʿaf | مُضَاعَفَةٌ · مُضَاعَفُونَ | بَذَلَ الْفَرِيقُ جُهْدًا مُضَاعَفًا. | L'équipe a fourni un effort redoublé.
 ar:frequence:tadaafa | تَضَاعَفَ | doubler, se multiplier | v | B1 | taḍāʿafa | يَتَضَاعَفُ · تَضَاعُفٌ | تَضَاعَفَتْ أَسْعَارُ الْخُبْزِ فِي سَنَةٍ وَاحِدَةٍ. | Les prix du pain ont doublé en une seule année.
 ar:frequence:miqyas | مِقْيَاسٌ | instrument de mesure, échelle | n | B1 | miqyās | مَقَايِيسُ | نَسْتَعْمِلُ مِقْيَاسًا لِقِيَاسِ الْحَرَارَةِ. | Nous utilisons un instrument pour mesurer la chaleur.
-ar:frequence:baqiyya | بَقِيَّةٌ | reste | n | B1 | baqiyya | بَقَايَا | أَكَلْنَا الطَّعَامَ وَتَرَكْنَا بَقِيَّةَ الْخُبْزِ. | Nous avons mangé le repas et laissé le reste du pain.
+ar:frequence:baqiyya | بَقِيَّةٌ | reste ; résidu | n | B1 | baqiyya | بَقَايَا | أَكَلْنَا الطَّعَامَ وَتَرَكْنَا بَقِيَّةَ الْخُبْزِ. | Nous avons mangé le repas et laissé le reste du pain.
 ar:nombres:adad-kabir | عَدَدٌ كَبِيرٌ | grand nombre | n | B1 | ʿadad kabīr | - | حَضَرَ عَدَدٌ كَبِيرٌ مِنَ النَّاسِ. | Un grand nombre de gens sont venus.
 ar:nombres:nisba-miawiyya | نِسْبَةٌ مِئَوِيَّةٌ | pourcentage | n | B1 | nisba miʾawiyya | نِسَبٌ مِئَوِيَّةٌ | تَبْلُغُ النِّسْبَةُ الْمِئَوِيَّةُ لِلنَّاجِحِينَ فِي صَفِّنَا تِسْعِينَ فِي الْمِئَةِ. | Le pourcentage de réussite dans notre classe atteint quatre-vingt-dix pour cent.
 ar:nombres:tunn | طُنٌّ | tonne | n | B1 | ṭunn | أَطْنَانٌ | تَحْمِلُ الشَّاحِنَةُ عَشَرَةَ أَطْنَانٍ. | Le camion transporte dix tonnes.
@@ -111,20 +116,28 @@ ar:nombres:thamina-ashar | ثَامِنَ عَشَرَ | dix-huitième | adj | B
 ar:nombres:tasia-ashar | تَاسِعَ عَشَرَ | dix-neuvième | adj | B1 | tāsiʿa ʿashar | - | كُتِبَتِ الرِّوَايَةُ فِي الْقَرْنِ التَّاسِعَ عَشَرَ. | Le roman a été écrit au dix-neuvième siècle.
 ar:nombres:minqala | مِنْقَلَةٌ | rapporteur (géométrie) | n | B1 | minqala | مَنَاقِلُ | نَقِيسُ الزَّاوِيَةَ بِالْمِنْقَلَةِ. | Nous mesurons l'angle avec le rapporteur.
 ar:nombres:tarh | طَرْحٌ | soustraction | n | B1 | ṭarḥ | - | الطَّرْحُ عَكْسُ الْجَمْعِ. | La soustraction est le contraire de l'addition.
+ar:nombres:maqsum-ala | مَقْسُومٌ عَلَى | divisé par | adj | B1 | maqsūm ʿalā | - | عَشَرَةٌ مَقْسُومَةٌ عَلَى اثْنَيْنِ تُسَاوِي خَمْسَةً. | Dix divisé par deux égale cinq.
+ar:nombres:mil-fi-as-saa | مِيلٌ فِي السَّاعَةِ | mile à l'heure | n | B1 | mīl fī as-sāʿa | - | تَسِيرُ السَّيَّارَةُ بِسُرْعَةِ خَمْسِينَ مِيلًا فِي السَّاعَةِ. | La voiture roule à cinquante miles à l'heure.
 ar:nombres:dif | ضِعْفٌ | double | n | B2 | ḍiʿf | أَضْعَافٌ | هٰذَا الْعَدَدُ ضِعْفُ ذٰلِكَ. | Ce nombre est le double de celui-là.
 ar:frequence:qatra | قَطْرَةٌ | goutte | n | B2 | qaṭra | قَطَرَاتٌ | سَقَطَتْ قَطْرَةُ مَاءٍ عَلَى الْوَرَقَةِ. | Une goutte d'eau est tombée sur la feuille.
 ar:nombres:hafna | حَفْنَةٌ | poignée | n | B2 | ḥafna | حَفَنَاتٌ | أَخَذَ حَفْنَةً مِنَ التَّمْرِ. | Il a pris une poignée de dattes.
 ar:nombres:adad-mutazayid | عَدَدٌ مُتَزَايِدٌ | nombre croissant | n | B2 | ʿadad mutazāyid | - | هُنَاكَ عَدَدٌ مُتَزَايِدٌ مِنَ الطُّلَّابِ فِي الْجَامِعَةِ. | Il y a un nombre croissant d'étudiants à l'université.
 ar:nombres:qadr-kabir | قَدْرٌ كَبِيرٌ | grande quantité, grande part | n | B2 | qadr kabīr | - | يَحْتَاجُ الْعَمَلُ إِلَى قَدْرٍ كَبِيرٍ مِنَ الصَّبْرِ. | Ce travail demande beaucoup de patience.
-ar:nombres:ashriyy | عَشْرِيٌّ | décimal | adj | B2 | ʿashriyy | عَشْرِيَّةٌ | نَكْتُبُ الْعَدَدَ الْعَشْرِيَّ بَعْدَ الْفَاصِلَةِ. | Nous écrivons le nombre décimal après la virgule.
+ar:nombres:ashriyy | عَشْرِيٌّ | décimal | adj | B2 | ʿashrī | عَشْرِيَّةٌ | نَكْتُبُ الْعَدَدَ الْعَشْرِيَّ بَعْدَ الْفَاصِلَةِ. | Nous écrivons le nombre décimal après la virgule.
 ar:nombres:sharit-qiyas | شَرِيطُ قِيَاسٍ | mètre ruban | n | B2 | sharīṭ qiyās | - | قَاسَ الْخَيَّاطُ الْقُمَاشَ بِشَرِيطِ الْقِيَاسِ. | Le tailleur a mesuré le tissu avec le mètre ruban.
 ar:nombres:unsa | أُونْصَةٌ | once | n | B2 | ūnṣa | أُونْصَاتٌ | يَزِنُ هٰذَا الْخَاتَمُ أُونْصَةً وَاحِدَةً. | Cette bague pèse une once.
 ar:nombres:jalun | جَالُونٌ | gallon | n | B2 | jālūn | جَالُونَاتٌ | يَسَعُ الْخَزَّانُ عِدَّةَ جَالُونَاتٍ. | Le réservoir contient plusieurs gallons.
 ar:nombres:hiktar | هِكْتَارٌ | hectare | n | B2 | hiktār | هِكْتَارَاتٌ | يَزْرَعُ الْفَلَّاحُ الْقَمْحَ فِي عَشَرَةِ هِكْتَارَاتٍ. | L'agriculteur cultive le blé sur dix hectares.
 ar:nombres:daraja-miawiyya | دَرَجَةٌ مِئَوِيَّةٌ | degré Celsius | n | B2 | daraja miʾawiyya | دَرَجَاتٌ مِئَوِيَّةٌ | بَلَغَتْ حَرَارَةُ الْجَوِّ أَرْبَعِينَ دَرَجَةً مِئَوِيَّةً. | La température a atteint quarante degrés Celsius.
-ar:nombres:mitriyy | مِتْرِيٌّ | métrique | adj | B2 | mitriyy | مِتْرِيَّةٌ | يَسْتَعْمِلُ مُعْظَمُ الْعَالَمِ النِّظَامَ الْمِتْرِيَّ. | La plus grande partie du monde utilise le système métrique.
+ar:nombres:mitriyy | مِتْرِيٌّ | métrique | adj | B2 | mitrī | مِتْرِيَّةٌ | يَسْتَعْمِلُ مُعْظَمُ الْعَالَمِ النِّظَامَ الْمِتْرِيَّ. | La plus grande partie du monde utilise le système métrique.
 ar:nombres:sumk | سُمْكٌ | épaisseur | n | B2 | sumk | - | سُمْكُ الْجِدَارِ نِصْفُ مِتْرٍ. | L'épaisseur du mur est d'un demi-mètre.
-ar:nombres:add-tanazuliyy | عَدٌّ تَنَازُلِيٌّ | compte à rebours | n | B2 | ʿadd tanāzuliyy | - | بَدَأَ الْعَدُّ التَّنَازُلِيُّ لِإِطْلَاقِ الصَّارُوخِ. | Le compte à rebours pour le lancement de la fusée a commencé.
+ar:nombres:add-tanazuliyy | عَدٌّ تَنَازُلِيٌّ | compte à rebours | n | B2 | ʿadd tanāzulī | - | بَدَأَ الْعَدُّ التَّنَازُلِيُّ لِإِطْلَاقِ الصَّارُوخِ. | Le compte à rebours pour le lancement de la fusée a commencé.
 ar:nombres:darb | ضَرْبٌ | multiplication | n | B2 | ḍarb | - | تَعَلَّمَ التَّلَامِيذُ جَدْوَلَ الضَّرْبِ. | Les élèves ont appris la table de multiplication.
+ar:nombres:tirilyun | تِرِلْيُونٌ | mille milliards (billion anglais) | n | B2 | tirilyūn | تِرِلْيُونَاتٌ | يَبْلُغُ الدَّيْنُ تِرِلْيُونَ دُولَارٍ. | La dette atteint mille milliards de dollars.
+ar:nombres:faqada-al-add | فَقَدَ الْعَدَّ | perdre le compte | expr | B2 | faqada al-ʿadd | - | فَقَدْتُ الْعَدَّ مِنْ كَثْرَةِ الْأَرْقَامِ. | J'ai perdu le compte à cause du nombre de chiffres.
+ar:nombres:qutr | قُطْرٌ | diamètre | n | C1 | quṭr | أَقْطَارٌ | قُطْرُ الدَّائِرَةِ عَشَرَةُ سَنْتِيمِتْرَاتٍ. | Le diamètre du cercle est de dix centimètres.
+ar:nombres:taqrib | تَقْرِيبٌ | approximation | n | C2 | taqrīb | تَقْرِيبَاتٌ | اِكْتَفَى الْعَالِمُ بِتَقْرِيبٍ لِلنَّتِيجَةِ. | Le savant s'est contenté d'une approximation du résultat.
+ar:nombres:muhit-ad-daira | مُحِيطُ الدَّائِرَةِ | circonférence | n | C2 | muḥīṭ ad-dāʾira | - | مُحِيطُ الدَّائِرَةِ أَطْوَلُ مِنْ قُطْرِهَا. | La circonférence du cercle est plus longue que son diamètre.
+ar:nombres:mudd | مُدٌّ | mudd (ancienne mesure de capacité, environ trois quarts de litre) | n | C2 | mudd | أَمْدَادٌ | كَالَ الْبَائِعُ مُدًّا مِنَ الْقَمْحِ. | Le vendeur a mesuré un mudd de blé.
 `,
 );

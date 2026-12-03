@@ -1,0 +1,256 @@
+867 | caractere | عَفْوِيَّةٌ | spontanéité | n | C2 | ʿafwiyya | - | أُحِبُّ عَفْوِيَّةَ الْأَطْفَالِ فِي الْكَلَامِ. | J'aime la spontanéité des enfants quand ils parlent.
+868 | caractere | تَهْرِيجٌ | bouffonnerie, pitrerie | n | C2 | tahrīj | - | مَلَّ الْجُمْهُورُ مِنْ تَهْرِيجِ الْمُمَثِّلِ. | Le public s'est lassé des bouffonneries de l'acteur.
+873 | caractere | جُودٌ | munificence, grande générosité | n | C2 | jūd | - | اِشْتُهِرَ الْأَمِيرُ بِجُودِهِ عَلَى الْفُقَرَاءِ. | L'émir était réputé pour sa munificence envers les pauvres.
+874 | caractere | مُسْتَهْتِرٌ | nonchalant, désinvolte | adj | C2 | mustahtir | مُسْتَهْتِرَةٌ · مُسْتَهْتِرُونَ | هُوَ شَابٌّ مُسْتَهْتِرٌ لَا يُبَالِي بِدُرُوسِهِ. | C'est un jeune désinvolte qui ne se soucie pas de ses cours.
+877 | caractere | اِنْحِلَالٌ خُلُقِيٌّ | dépravation, décadence des mœurs | n | C2 | inḥilāl khuluqī | - | حَذَّرَ الْعُلَمَاءُ مِنَ الِانْحِلَالِ الْخُلُقِيِّ. | Les savants ont mis en garde contre la décadence des mœurs.
+880 | caractere | تَرَفُّعٌ | snobisme, dédain hautain | n | C2 | taraffuʿ | - | اِشْتَكَى النَّاسُ مِنْ تَرَفُّعِ الْمَسْؤُولِ. | Les gens se sont plaints de la hauteur du responsable.
+884 | caractere | مُتَبَاهٍ | m'as-tu-vu, qui fait étalage | adj | C2 | mutabāhin | مُتَبَاهِيَةٌ · مُتَبَاهُونَ | لَا يُحِبُّ النَّاسُ الرَّجُلَ الْمُتَبَاهِيَ. | Les gens n'aiment pas l'homme qui fait étalage de lui-même.
+888 | caractere | صَمُوتٌ | taciturne | adj | C2 | ṣamūt | - | كَانَ جَدِّي رَجُلًا صَمُوتًا. | Mon grand-père était un homme taciturne.
+894 | caractere | قَهْرِيٌّ | compulsif | adj | C2 | qahrī | - | يُعَانِي الْمَرِيضُ مِنْ وَسْوَاسٍ قَهْرِيٍّ. | Le malade souffre d'une obsession compulsive.
+900 | caractere | مُتَأَنِّقٌ | dandy, élégant recherché | adj | C2 | mutaʾanniq | مُتَأَنِّقَةٌ · مُتَأَنِّقُونَ | كَانَ الْأَمِيرُ شَابًّا مُتَأَنِّقًا فِي لِبَاسِهِ. | L'émir était un jeune homme recherché dans sa tenue.
+908 | caractere | رَهَافَةُ الْحِسِّ | sensibilité, délicatesse de sentiment | n | C2 | rahāfat al-ḥiss | - | تَظْهَرُ رَهَافَةُ الْحِسِّ فِي شِعْرِهِ. | La délicatesse de sentiment se voit dans sa poésie.
+910 | caractere | سَادِيٌّ | sadique | adj | C2 | sādī | سَادِيَّةٌ · سَادِيُّونَ | كَانَ الْحَاكِمُ رَجُلًا سَادِيًّا. | Le gouverneur était un homme sadique.
+912 | caractere | مُتَرَوٍّ | circonspect, réfléchi | adj | C2 | mutarawwin | مُتَرَوِّيَةٌ · مُتَرَوُّونَ | الْقَاضِي رَجُلٌ مُتَرَوٍّ لَا يَحْكُمُ بِسُرْعَةٍ. | Le juge est un homme circonspect qui ne tranche pas vite.
+913 | caractere | لِيَاقَةٌ | bienséance, savoir-vivre | n | C2 | liyāqa | - | تَقْتَضِي اللِّيَاقَةُ أَنْ نَشْكُرَ الْمُضِيفَ. | La bienséance veut que nous remercions l'hôte.
+914 | caractere | إِجْلَالٌ | déférence, grand respect | n | C2 | ijlāl | - | وَقَفَ الطُّلَّابُ إِجْلَالًا لِلْمُعَلِّمِ. | Les élèves se sont levés par déférence pour le maître.
+915 | caractere | دُغْمَائِيٌّ | dogmatique | adj | C2 | dughmāʾī | دُغْمَائِيَّةٌ · دُغْمَائِيُّونَ | يَرْفُضُ الْمُفَكِّرُ الدُّغْمَائِيُّ كُلَّ نِقَاشٍ. | Le penseur dogmatique refuse toute discussion.
+917 | caractere | وَقَاحَةٌ | effronterie, insolence | n | C2 | waqāḥa | - | أَدْهَشَتْنِي وَقَاحَتُهُ فِي الْكَلَامِ. | Son effronterie dans ses paroles m'a stupéfait.
+920 | caractere | مُحَطِّمُ الْأَصْنَامِ | iconoclaste, briseur d'idoles | n | C2 | muḥaṭṭim al-aṣnām | مُحَطِّمُو الْأَصْنَامِ | كَانَ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ مُحَطِّمَ الْأَصْنَامِ. | Abraham, paix sur lui, fut le briseur d'idoles.
+923 | caractere | عَصِيٌّ عَلَى الْإِصْلَاحِ | incorrigible | adj | C2 | ʿaṣiyy ʿalā al-iṣlāḥ | - | ظَلَّ الْمُجْرِمُ عَصِيًّا عَلَى الْإِصْلَاحِ. | Le criminel est resté incorrigible.
+924 | caractere | دَؤُوبٌ | infatigable, assidu | adj | C2 | daʾūb | دَؤُوبَةٌ · دَؤُوبُونَ | هِيَ مُعَلِّمَةٌ دَؤُوبَةٌ لَا تَتْعَبُ. | C'est une maîtresse infatigable qui ne se lasse pas.
+926 | caractere | مُقْتَضَبٌ | laconique, concis | adj | C2 | muqtaḍab | مُقْتَضَبَةٌ · مُقْتَضَبُونَ | كَانَ جَوَابُهُ مُقْتَضَبًا. | Sa réponse fut laconique.
+927 | caractere | مِهْذَارٌ | loquace, bavard | adj | C2 | mihdhār | مَهَاذِيرُ | جَارُنَا رَجُلٌ مِهْذَارٌ لَا يَسْكُتُ. | Notre voisin est un homme loquace qui ne se tait pas.
+928 | caractere | كَارِهُ النَّاسِ | misanthrope | n | C2 | kārih an-nās | - | كَانَ الْعَجُوزُ كَارِهَ النَّاسِ. | Le vieillard était un misanthrope.
+930 | caractere | مُتَذَلِّلٌ | obséquieux, rampant | adj | C2 | mutadhallil | مُتَذَلِّلَةٌ · مُتَذَلِّلُونَ | يَتَصَرَّفُ الْمُوَظَّفُ بِطَرِيقَةٍ مُتَذَلِّلَةٍ أَمَامَ مُدِيرِهِ. | L'employé se conduit de façon obséquieuse devant son directeur.
+939 | caractere | نَكِدٌ | grincheux, geignard | adj | C2 | nakid | نَكِدَةٌ · نَكِدُونَ | هُوَ رَجُلٌ نَكِدٌ لَا يَرْضَى بِشَيْءٍ. | C'est un homme grincheux qui n'est content de rien.
+943 | caractere | فَطِنٌ | sagace, perspicace | adj | C2 | faṭin | فَطِنَةٌ · فَطِنُونَ | هُوَ تَاجِرٌ فَطِنٌ يَعْرِفُ السُّوقَ جَيِّدًا. | C'est un commerçant sagace qui connaît bien le marché.
+945 | caractere | خَانِعٌ | servile, soumis | adj | C2 | khāniʿ | خَانِعَةٌ · خَانِعُونَ | لَا يُحِبُّ الْأَحْرَارُ الْمَوْقِفَ الْخَانِعَ. | Les hommes libres n'aiment pas l'attitude servile.
+949 | caractere | مَعْسُولُ الْكَلَامِ | mielleux, doucereux | adj | C2 | maʿsūl al-kalām | - | اِحْذَرْ مِنَ الرَّجُلِ مَعْسُولِ الْكَلَامِ. | Méfie-toi de l'homme au langage mielleux.
+951 | caractere | مُتَقَشِّفٌ | sobre, frugal | adj | C2 | mutaqashshif | مُتَقَشِّفَةٌ · مُتَقَشِّفُونَ | عَاشَ الزَّاهِدُ حَيَاةً مُتَقَشِّفَةً. | L'ascète a mené une vie frugale.
+957 | caractere | سَلِيطٌ | acariâtre, à la langue acerbe | adj | C2 | salīṭ | سَلِيطَةٌ | هِيَ اِمْرَأَةٌ سَلِيطَةٌ تَصْرُخُ عَلَى الْجَمِيعِ. | C'est une femme acariâtre qui crie sur tout le monde.
+958 | caractere | دَجَّالٌ | charlatan, imposteur | n | C2 | dajjāl | دَجَّالُونَ | خَدَعَ الدَّجَّالُ النَّاسَ بِوُعُودٍ كَاذِبَةٍ. | Le charlatan a trompé les gens par de fausses promesses.
+961 | caractere | اِزْدِوَاجِيَّةٌ | duplicité, double jeu | n | C2 | izdiwājiyya | - | كَشَفَ النَّاسُ اِزْدِوَاجِيَّةَ السِّيَاسِيِّ. | Les gens ont découvert le double jeu de l'homme politique.
+963 | caractere | خُيَلَاءُ | air fanfaron, fierté arrogante | n | C2 | khuyalāʾ | - | يَمْشِي الْمُتَكَبِّرُ بِخُيَلَاءَ بَيْنَ النَّاسِ. | L'orgueilleux marche d'un air arrogant parmi les gens.
+994 | caractere | حَاذِقٌ | avisé, habile | adj | C2 | ḥādhiq | حَاذِقَةٌ · حَاذِقُونَ | كَانَ التَّاجِرُ حَاذِقًا فِي الْبَيْعِ وَالشِّرَاءِ. | Le commerçant était avisé dans la vente et l'achat.
+999 | caractere | وَحْشِيَّةٌ | sauvagerie, barbarie | n | C2 | waḥshiyya | - | أَدَانَ الْعَالَمُ وَحْشِيَّةَ الْحَرْبِ. | Le monde a condamné la sauvagerie de la guerre.
+1003 | caractere | دَمَوِيٌّ | sanguinaire, sanglant | adj | C2 | damawī | دَمَوِيَّةٌ · دَمَوِيُّونَ | حَكَمَ الطَّاغِيَةُ الْبِلَادَ بِأُسْلُوبٍ دَمَوِيٍّ. | Le tyran a gouverné le pays de façon sanguinaire.
+1005 | caractere | كَالِحٌ | revêche, renfrogné | adj | C2 | kāliḥ | كَالِحَةٌ | كَانَ وَجْهُ الْحَارِسِ كَالِحًا. | Le visage du gardien était renfrogné.
+1007 | caractere | حَدِيثُ النِّعْمَةِ | parvenu, nouveau riche | n | C2 | ḥadīth an-niʿma | - | يَتَبَاهَى حَدِيثُ النِّعْمَةِ بِسَيَّارَتِهِ. | Le parvenu fait étalage de sa voiture.
+1013 | caractere | مُنْتَحِلٌ | imposteur, usurpateur | n | C2 | muntaḥil | مُنْتَحِلُونَ | قَبَضَتِ الشُّرْطَةُ عَلَى الْمُنْتَحِلِ. | La police a arrêté l'imposteur.
+1015 | caractere | لَا غُبَارَ عَلَيْهِ | irréprochable | expr | C2 | lā ghubāra ʿalayh | - | سُلُوكُهُ لَا غُبَارَ عَلَيْهِ. | Sa conduite est irréprochable.
+1016 | caractere | تَبَجُّحٌ | bravade, fanfaronnade | n | C2 | tabajjuḥ | - | كَانَ كَلَامُهُ تَبَجُّحًا لَا أَكْثَرَ. | Ses paroles n'étaient que fanfaronnade.
+1018 | caractere | مَخْبُولٌ | toqué, détraqué | adj | C2 | makhbūl | مَخْبُولَةٌ · مَخَابِيلُ | ظَنَّ النَّاسُ أَنَّ الرَّجُلَ مَخْبُولٌ. | Les gens ont cru que l'homme était toqué.
+1020 | caractere | لَا يُطَاقُ | insupportable | expr | C2 | lā yuṭāq | - | هٰذَا الْحَرُّ لَا يُطَاقُ. | Cette chaleur est insupportable.
+1023 | caractere | مُمَاطِلٌ | qui tergiverse, qui tarde à payer | adj | C2 | mumāṭil | مُمَاطِلَةٌ · مُمَاطِلُونَ | لَا يُحِبُّ التُّجَّارُ الْمَدِينَ الْمُمَاطِلَ. | Les commerçants n'aiment pas le débiteur qui traîne à payer.
+1024 | caractere | فُجُورٌ | débauche, dépravation | n | C2 | fujūr | - | نَهَى الْإِسْلَامُ عَنِ الْفُجُورِ. | L'islam a interdit la débauche.
+1026 | caractere | وَغْدٌ | canaille, crapule | n | C2 | waghd | أَوْغَادٌ | الْوَغْدُ يَخُونُ أَصْدِقَاءَهُ. | La canaille trahit ses amis.
+1029 | caractere | أَهْوَجُ | écervelé, irréfléchi | adj | C2 | ahwaj | هَوْجَاءُ · هُوجٌ | قَادَ الشَّابُّ الْأَهْوَجُ سَيَّارَتَهُ بِسُرْعَةٍ. | Le jeune écervelé a conduit sa voiture à toute vitesse.
+1030 | caractere | صَفَاقَةٌ | culot, impudence | n | C2 | ṣafāqa | - | أَدْهَشَتْنِي صَفَاقَةُ الرَّجُلِ. | Le culot de cet homme m'a stupéfait.
+1033 | adjectifs | اِحْتِرَازِيٌّ | de prudence, préventif | adj | C2 | iḥtirāzī | اِحْتِرَازِيَّةٌ | اِتَّخَذَتِ الْمَدْرَسَةُ إِجْرَاءً اِحْتِرَازِيًّا. | L'école a pris une mesure de précaution.
+4024 | voyage | اِسْتَأْجَرَ سَيَّارَةً | louer une voiture | expr | A2 | istaʾjara sayyāra | - | اِسْتَأْجَرْنَا سَيَّارَةً لِلسَّفَرِ. | Nous avons loué une voiture pour le voyage.
+3970 | achats | بَذَّرَ الْمَالَ | gaspiller de l'argent | expr | B1 | badhdhara al-māl | - | بَذَّرَ الشَّابُّ الْمَالَ عَلَى أَشْيَاءَ لَا فَائِدَةَ مِنْهَا. | Le jeune homme a gaspillé son argent en choses inutiles.
+3980 | achats | تَحَمَّلَ كُلْفَةَ | se permettre (supporter le coût de) | expr | B1 | taḥammala kulfa | - | لَا أَسْتَطِيعُ أَنْ أَتَحَمَّلَ كُلْفَةَ سَيَّارَةٍ جَدِيدَةٍ. | Je ne peux pas me permettre une voiture neuve.
+4002 | achats | بِطَاقَةُ خَصْمٍ | carte de débit | n | B1 | biṭāqat khaṣm | بِطَاقَاتُ خَصْمٍ | دَفَعْتُ ثَمَنَ الْكِتَابِ بِبِطَاقَةِ خَصْمٍ. | J'ai payé le livre avec une carte de débit.
+4112 | achats | الرَّغَبَاتُ وَالْحَاجَاتُ | envies et besoins | expr | B1 | ar-raghabāt wa-l-ḥājāt | - | يَجِبُ أَنْ نُفَرِّقَ بَيْنَ الرَّغَبَاتِ وَالْحَاجَاتِ. | Il faut distinguer entre les envies et les besoins.
+4130 | achats | الْقَلِيلُ مَعَ الْقَلِيلِ كَثِيرٌ | chaque petit geste compte (petit à petit, les économies s'accumulent) | expr | B1 | al-qalīl maʿa al-qalīl kathīr | - | اِدَّخِرْ كُلَّ يَوْمٍ شَيْئًا، فَالْقَلِيلُ مَعَ الْقَلِيلِ كَثِيرٌ. | Mets de côté un peu chaque jour : petit à petit, cela fait beaucoup.
+3964 | achats | قَرْضٌ عَقَارِيٌّ | prêt immobilier | n | B2 | qarḍ ʿaqārī | قُرُوضٌ عَقَارِيَّةٌ | أَخَذَ أَبِي قَرْضًا عَقَارِيًّا لِشِرَاءِ شَقَّةٍ. | Mon père a pris un prêt immobilier pour acheter un appartement.
+3971 | achats | أَفْرَطَ فِي الْإِنْفَاقِ | dépenser trop | expr | B2 | afraṭa fī al-infāq | - | أَفْرَطَ فِي الْإِنْفَاقِ فَلَمْ يَبْقَ لَهُ شَيْءٌ. | Il a dépensé trop et il ne lui est rien resté.
+3978 | achats | لَا يُقَدَّرُ بِثَمَنٍ | inestimable | expr | B2 | lā yuqaddar bi-thaman | - | صِحَّتُكَ كَنْزٌ لَا يُقَدَّرُ بِثَمَنٍ. | Ta santé est un trésor inestimable.
+4045 | achats | صُنْدُوقُ الِاشْتِرَاكِ | box d'abonnement | n | B2 | ṣundūq al-ishtirāk | صَنَادِيقُ الِاشْتِرَاكِ | يَصِلُنِي صُنْدُوقُ الِاشْتِرَاكِ فِي أَوَّلِ كُلِّ شَهْرٍ. | Ma box d'abonnement m'arrive au début de chaque mois.
+4052 | achats | اِشْتَرِ الْآنَ وَادْفَعْ لَاحِقًا | achetez maintenant, payez plus tard | expr | B2 | ishtari al-ān wa-dfaʿ lāḥiqan | - | يُعْلِنُ الْمَتْجَرُ: اِشْتَرِ الْآنَ وَادْفَعْ لَاحِقًا. | Le magasin annonce : achetez maintenant, payez plus tard.
+4068 | achats | سِيَاسَةُ الِاسْتِرْدَادِ | politique de remboursement | n | B2 | siyāsat al-istirdād | - | قَرَأْتُ سِيَاسَةَ الِاسْتِرْدَادِ قَبْلَ الشِّرَاءِ. | J'ai lu la politique de remboursement avant d'acheter.
+4069 | achats | الْخَطُّ الصَّغِيرُ | petits caractères | n | B2 | al-khaṭṭ aṣ-ṣaghīr | - | اِقْرَأِ الْخَطَّ الصَّغِيرَ فِي الْعَقْدِ. | Lis les petits caractères du contrat.
+4083 | achats | جَمْعُ الْقَسَائِمِ | chasse aux coupons | n | B2 | jamʿ al-qasāʾim | - | تُحِبُّ أُمِّي جَمْعَ الْقَسَائِمِ لِتُوَفِّرَ الْمَالَ. | Ma mère aime collecter les bons de réduction pour économiser.
+3975 | achats | فَرَضَ فَائِدَةً | facturer des intérêts | expr | C1 | faraḍa fāʾida | - | يَفْرِضُ الْمَصْرِفُ فَائِدَةً عَلَى الْقَرْضِ. | La banque facture des intérêts sur le prêt.
+3984 | achats | دَائِنٌ | créancier | n | C1 | dāʾin | دَائِنُونَ | طَلَبَ الدَّائِنُ حَقَّهُ مِنَ الْمَدِينِ. | Le créancier a réclamé son dû au débiteur.
+3987 | achats | اِسْتِرْدَادٌ جُزْئِيٌّ | remboursement partiel | n | C1 | istirdād juzʾī | - | حَصَلْتُ عَلَى اِسْتِرْدَادٍ جُزْئِيٍّ مِنْ ثَمَنِ التَّذْكِرَةِ. | J'ai obtenu un remboursement partiel du prix du billet.
+3990 | economie | نَقْدِيٌّ | monétaire, en espèces | adj | C1 | naqdī | نَقْدِيَّةٌ | يُحَدِّدُ الْبَنْكُ الْمَرْكَزِيُّ السِّيَاسَةَ النَّقْدِيَّةَ. | La banque centrale fixe la politique monétaire.
+3994 | economie | قُدْرَةٌ شِرَائِيَّةٌ | pouvoir d'achat | n | C1 | qudra shirāʾiyya | - | اِنْخَفَضَتِ الْقُدْرَةُ الشِّرَائِيَّةُ لِلْأُسَرِ. | Le pouvoir d'achat des ménages a baissé.
+4006 | achats | قَابِلٌ لِإِعَادَةِ التَّعْبِئَةِ | rechargeable, qu'on peut remplir de nouveau | adj | C1 | qābil li-iʿādat at-taʿbiʾa | قَابِلَةٌ لِإِعَادَةِ التَّعْبِئَةِ | أَشْتَرِي زُجَاجَةً قَابِلَةً لِإِعَادَةِ التَّعْبِئَةِ. | J'achète une bouteille rechargeable.
+4007 | achats | اِكْتَنَزَ | accumuler, thésauriser | v | C1 | iktanaza | يَكْتَنِزُ · اِكْتِنَازٌ | اِكْتَنَزَ الْبَخِيلُ الْأَمْوَالَ وَلَمْ يُنْفِقْهَا. | L'avare a accumulé les richesses sans les dépenser.
+4015 | achats | اِسْتِهْلَاكٌ جَمَاهِيرِيٌّ | consommation de masse | n | C1 | istihlāk jamāhīrī | - | يُشَجِّعُ الْإِعْلَانُ عَلَى الِاسْتِهْلَاكِ الْجَمَاهِيرِيِّ. | La publicité encourage la consommation de masse.
+4016 | achats | مَحَلِّيُّ الْمَصْدَرِ | d'origine locale | adj | C1 | maḥallī al-maṣdar | - | أَشْتَرِي خُضَرًا مَحَلِّيَّةَ الْمَصْدَرِ. | J'achète des légumes d'origine locale.
+4026 | achats | سِعْرُ التَّكْلِفَةِ | prix coûtant | n | C1 | siʿr at-taklifa | - | بَاعَ التَّاجِرُ السِّلْعَةَ بِسِعْرِ التَّكْلِفَةِ. | Le commerçant a vendu la marchandise au prix coûtant.
+4031 | achats | مُقَلَّدٌ | contrefait, imité | adj | C1 | muqallad | مُقَلَّدَةٌ | اِشْتَرَى حَقِيبَةً مُقَلَّدَةً دُونَ أَنْ يَعْلَمَ. | Il a acheté un sac contrefait sans le savoir.
+4033 | achats | مَقْهَى الْإِصْلَاحِ | café réparation | n | C1 | maqhā al-iṣlāḥ | - | أَصْلَحْنَا الْمِصْبَاحَ فِي مَقْهَى الْإِصْلَاحِ. | Nous avons réparé la lampe au café réparation.
+4035 | achats | وَلَاءٌ لِلْعَلَامَةِ التِّجَارِيَّةِ | fidélité à la marque | n | C1 | walāʾ li-l-ʿalāma at-tijāriyya | - | يَزِيدُ الْوَلَاءُ لِلْعَلَامَةِ التِّجَارِيَّةِ مَبِيعَاتِ الشَّرِكَةِ. | La fidélité à la marque augmente les ventes de l'entreprise.
+4038 | achats | مَجْمُوعَةٌ بُؤْرِيَّةٌ | groupe de discussion | n | C1 | majmūʿa buʾriyya | مَجْمُوعَاتٌ بُؤْرِيَّةٌ | سَأَلَتِ الشَّرِكَةُ مَجْمُوعَةً بُؤْرِيَّةً عَنْ رَأْيِهَا. | L'entreprise a interrogé un groupe de discussion sur son avis.
+4039 | achats | مَوْضَةٌ عَابِرَةٌ | mode passagère, engouement | n | C1 | mawḍa ʿābira | مَوْضَاتٌ عَابِرَةٌ | هٰذِهِ مَوْضَةٌ عَابِرَةٌ وَسَتَنْتَهِي قَرِيبًا. | C'est une mode passagère qui va bientôt finir.
+4040 | achats | رَمْزُ الْمَكَانَةِ | symbole de statut social, signe extérieur de richesse | n | C1 | ramz al-makāna | - | تُعَدُّ السَّاعَةُ الْغَالِيَةُ رَمْزَ الْمَكَانَةِ عِنْدَ بَعْضِ النَّاسِ. | La montre chère est un signe de statut pour certaines personnes.
+4050 | achats | اِئْتِمَانٌ اِسْتِهْلَاكِيٌّ | crédit à la consommation | n | C1 | iʾtimān istihlākī | - | يُسَاعِدُ الِائْتِمَانُ الِاسْتِهْلَاكِيُّ الْأُسَرَ عَلَى شِرَاءِ الْأَثَاثِ. | Le crédit à la consommation aide les familles à acheter des meubles.
+4051 | achats | دَرَجَةٌ اِئْتِمَانِيَّةٌ | cote de crédit | n | C1 | daraja iʾtimāniyya | - | تَزِيدُ الدَّرَجَةُ الِائْتِمَانِيَّةُ الْجَيِّدَةُ فُرْصَةَ الْحُصُولِ عَلَى قَرْضٍ. | Une bonne cote de crédit augmente les chances d'obtenir un prêt.
+4054 | achats | عِلَاجٌ بِالتَّسَوُّقِ | thérapie par le shopping | n | C1 | ʿilāj bi-t-tasawwuq | - | يَلْجَأُ بَعْضُ النَّاسِ إِلَى الْعِلَاجِ بِالتَّسَوُّقِ عِنْدَ الْحُزْنِ. | Certains recourent à la thérapie par le shopping quand ils sont tristes.
+4057 | achats | اِسْتِهْلَاكٌ أَخْلَاقِيٌّ | consommation éthique | n | C1 | istihlāk akhlāqī | - | يَدْعُو النَّاشِطُونَ إِلَى الِاسْتِهْلَاكِ الْأَخْلَاقِيِّ. | Les militants appellent à une consommation éthique.
+4059 | achats | سِلْسِلَةُ إِمْدَادٍ قَصِيرَةٌ | circuit court | n | C1 | silsilat imdād qaṣīra | - | يَبِيعُ الْمُزَارِعُ مُنْتَجَاتِهِ فِي سِلْسِلَةِ إِمْدَادٍ قَصِيرَةٍ. | L'agriculteur vend ses produits en circuit court.
+4061 | achats | بِطَاقَةٌ كَرْبُونِيَّةٌ | étiquette carbone | n | C1 | biṭāqa karbūniyya | بِطَاقَاتٌ كَرْبُونِيَّةٌ | تُبَيِّنُ الْبِطَاقَةُ الْكَرْبُونِيَّةُ أَثَرَ الْمُنْتَجِ فِي الْبِيئَةِ. | L'étiquette carbone indique l'effet du produit sur l'environnement.
+4062 | achats | إِفْرَاطٌ فِي التَّغْلِيفِ | suremballage | n | C1 | ifrāṭ fī at-taghlīf | - | يَشْتَكِي الْمُسْتَهْلِكُونَ مِنَ الْإِفْرَاطِ فِي التَّغْلِيفِ. | Les consommateurs se plaignent du suremballage.
+4064 | droit | هَيْئَةُ الرَّقَابَةِ | organisme de contrôle | n | C1 | hayʾat ar-raqāba | - | تُرَاقِبُ هَيْئَةُ الرَّقَابَةِ جَوْدَةَ الْمُنْتَجَاتِ. | L'organisme de contrôle surveille la qualité des produits.
+4066 | achats | سَحْبُ الْمُنْتَجِ | rappel de produit | n | C1 | saḥb al-muntaj | - | أَعْلَنَتِ الشَّرِكَةُ سَحْبَ الْمُنْتَجِ مِنَ الْأَسْوَاقِ. | L'entreprise a annoncé le rappel du produit.
+4073 | droit | دَعْوَى جَمَاعِيَّةٌ | action collective | n | C1 | daʿwā jamāʿiyya | دَعَاوَى جَمَاعِيَّةٌ | رَفَعَ الْمُسْتَهْلِكُونَ دَعْوَى جَمَاعِيَّةً ضِدَّ الشَّرِكَةِ. | Les consommateurs ont intenté une action collective contre l'entreprise.
+4079 | economie | هَامِشُ الرِّبْحِ | marge bénéficiaire | n | C1 | hāmish ar-ribḥ | - | يُحَدِّدُ التَّاجِرُ هَامِشَ الرِّبْحِ. | Le commerçant fixe sa marge bénéficiaire.
+4089 | achats | تَتَبُّعٌ عَبْرَ الشَّبَكَةِ | pistage en ligne | n | C1 | tatabbuʿ ʿabra ash-shabaka | - | يَرْفُضُ كَثِيرُونَ التَّتَبُّعَ عَبْرَ الشَّبَكَةِ. | Beaucoup refusent le pistage en ligne.
+4091 | achats | شَحْنٌ مُبَاشِرٌ | livraison directe (dropshipping) | n | C1 | shaḥn mubāshir | - | يَعْتَمِدُ الْمَتْجَرُ عَلَى الشَّحْنِ الْمُبَاشِرِ مِنَ الْمُورِّدِ. | La boutique repose sur la livraison directe depuis le fournisseur.
+4092 | achats | تَوْصِيلُ الْمَرْحَلَةِ الْأَخِيرَةِ | livraison du dernier kilomètre | n | C1 | tawṣīl al-marḥala al-akhīra | - | يُكَلِّفُ تَوْصِيلُ الْمَرْحَلَةِ الْأَخِيرَةِ مَالًا كَثِيرًا. | La livraison du dernier kilomètre coûte beaucoup d'argent.
+4096 | achats | مَوْضَةٌ مُسْتَدَامَةٌ | mode durable | n | C1 | mawḍa mustadāma | - | تُشَجِّعُ الْمَوْضَةُ الْمُسْتَدَامَةُ عَلَى شِرَاءِ مَلَابِسَ أَقَلَّ. | La mode durable encourage à acheter moins de vêtements.
+4097 | achats | وَرْشَةُ اِسْتِغْلَالٍ | atelier de misère | n | C1 | warshat istighlāl | - | يَعْمَلُ الْعُمَّالُ فِي وَرْشَةِ اِسْتِغْلَالٍ بِأُجُورٍ زَهِيدَةٍ. | Les ouvriers travaillent dans un atelier de misère pour des salaires dérisoires.
+4102 | economie | تَعْهِيدٌ | externalisation, sous-traitance | n | C1 | taʿhīd | - | لَجَأَتِ الشَّرِكَةُ إِلَى التَّعْهِيدِ لِتَخْفِيضِ التَّكَالِيفِ. | L'entreprise a recouru à l'externalisation pour réduire les coûts.
+4104 | economie | كَارْتِلٌ | cartel | n | C1 | kārtil | كَارْتِلَاتٌ | يَتَّفِقُ الْكَارْتِلُ عَلَى رَفْعِ الْأَسْعَارِ. | Le cartel s'entend pour relever les prix.
+4107 | economie | ثِقَةُ الْمُسْتَهْلِكِ | confiance des consommateurs | n | C1 | thiqat al-mustahlik | - | اِرْتَفَعَتْ ثِقَةُ الْمُسْتَهْلِكِ هٰذَا الشَّهْرَ. | La confiance des consommateurs a augmenté ce mois-ci.
+4108 | economie | الدَّخْلُ الْمُتَاحُ | revenu disponible | n | C1 | ad-dakhl al-mutāḥ | - | يَنْخَفِضُ الدَّخْلُ الْمُتَاحُ عِنْدَمَا تَرْتَفِعُ الْأَسْعَارُ. | Le revenu disponible baisse quand les prix montent.
+4124 | economie | مُدَّخِرٌ | épargnant | n | C1 | muddakhir | مُدَّخِرُونَ | يُفَضِّلُ الْمُدَّخِرُ وَضْعَ مَالِهِ فِي حِسَابٍ آمِنٍ. | L'épargnant préfère placer son argent sur un compte sûr.
+4128 | achats | كَثِيرُ الْإِنْفَاقِ | gros dépensier | adj | C1 | kathīr al-infāq | - | هُوَ كَثِيرُ الْإِنْفَاقِ عَلَى الْمَلَابِسِ. | Il dépense beaucoup en vêtements.
+3999 | economie | دَفْتَرُ الْأُسْتَاذِ | registre comptable, grand livre | n | C2 | daftar al-ustādh | دَفَاتِرُ الْأُسْتَاذِ | سَجَّلَ الْمُحَاسِبُ الْمَبْلَغَ فِي دَفْتَرِ الْأُسْتَاذِ. | Le comptable a inscrit la somme dans le grand livre.
+4032 | economie | تَقَادُمٌ مُخَطَّطٌ | obsolescence programmée | n | C2 | taqādum mukhaṭṭaṭ | - | تَتَّهِمُ الْجَمْعِيَّةُ الشَّرِكَاتِ بِالتَّقَادُمِ الْمُخَطَّطِ. | L'association accuse les entreprises d'obsolescence programmée.
+4065 | droit | إِدَارَةُ قَمْعِ الْغِشِّ | répression des fraudes | n | C2 | idārat qamʿ al-ghishsh | - | فَتَّشَتْ إِدَارَةُ قَمْعِ الْغِشِّ الْأَسْوَاقَ. | La répression des fraudes a inspecté les marchés.
+4080 | achats | سِلْعَةٌ جَاذِبَةٌ | produit d'appel | n | C2 | silʿa jādhiba | سِلَعٌ جَاذِبَةٌ | تَبِيعُ الْمَتَاجِرُ سِلْعَةً جَاذِبَةً بِسِعْرٍ مُنْخَفِضٍ. | Les magasins vendent un produit d'appel à bas prix.
+4106 | economie | قِيمَةُ الْمُسَاهِمِينَ | valeur actionnariale | n | C2 | qīmat al-musāhimīn | - | تَهْدِفُ الشَّرِكَةُ إِلَى رَفْعِ قِيمَةِ الْمُسَاهِمِينَ. | L'entreprise vise à augmenter la valeur actionnariale.
+4113 | achats | مُجَارَاةُ الْجِيرَانِ | vouloir faire comme les voisins | n | C2 | mujārāt al-jīrān | - | يُنْفِقُ كَثِيرُونَ أَكْثَرَ مِنْ طَاقَتِهِمْ لِمُجَارَاةِ الْجِيرَانِ. | Beaucoup dépensent au-delà de leurs moyens pour faire comme les voisins.
+4114 | achats | اِسْتِهْلَاكٌ تَفَاخُرِيٌّ | consommation ostentatoire | n | C2 | istihlāk tafākhurī | - | يَنْتَقِدُ الْكَاتِبُ الِاسْتِهْلَاكَ التَّفَاخُرِيَّ. | L'auteur critique la consommation ostentatoire.
+4125 | achats | مُعْدِمٌ | impécunieux, désargenté | adj | C2 | muʿdim | مُعْدِمَةٌ · مُعْدِمُونَ | كَانَ الشَّاعِرُ مُعْدِمًا لَا يَمْلِكُ شَيْئًا. | Le poète était désargenté et ne possédait rien.
+1427 | corps | شَعْرٌ رَمَادِيٌّ | cheveux gris | n | A2 | shaʿr ramādī | - | ظَهَرَ شَعْرٌ رَمَادِيٌّ فِي رَأْسِ جَدِّي. | Des cheveux gris sont apparus sur la tête de mon grand-père.
+1448 | corps | إِبْهَامُ الْقَدَمِ | gros orteil | n | A2 | ibhām al-qadam | - | اِصْطَدَمَ إِبْهَامُ قَدَمِي بِالْحَجَرِ. | Mon gros orteil a heurté la pierre.
+1456 | corps | هَزَّ رَأْسَهُ | secouer la tête | expr | A2 | hazza raʾsahu | - | هَزَّ الْوَلَدُ رَأْسَهُ رَافِضًا. | Le garçon a secoué la tête en signe de refus.
+1584 | corps | جِلْدٌ جَافٌّ | peau sèche | n | A2 | jild jāff | - | أَضَعُ مُرَطِّبًا عَلَى جِلْدِي الْجَافِّ. | Je mets de la crème hydratante sur ma peau sèche.
+1353 | corps | طَرَفَ | cligner des yeux | v | B1 | ṭarafa | يَطْرِفُ · طَرْفٌ | طَرَفَتْ عَيْنُهَا مِنَ الضَّوْءِ. | Son œil a cligné à cause de la lumière.
+1367 | corps | زَائِدُ الْوَزْنِ | en surpoids | adj | B1 | zāʾid al-wazn | - | يَقُولُ الطَّبِيبُ إِنَّنِي زَائِدُ الْوَزْنِ. | Le médecin dit que je suis en surpoids.
+1424 | corps | مَحْرُوقٌ بِالشَّمْسِ | brûlé par le soleil | adj | B1 | maḥrūq bi-ash-shams | - | رَجَعَ مِنَ الشَّاطِئِ وَجِلْدُهُ مَحْرُوقٌ بِالشَّمْسِ. | Il est revenu de la plage la peau brûlée par le soleil.
+1449 | corps | ظُفْرُ الْقَدَمِ | ongle de pied | n | B1 | ẓufr al-qadam | أَظْفَارُ الْقَدَمِ | كَسَرْتُ ظُفْرَ قَدَمِي أَمْسِ. | Je me suis cassé l'ongle de pied hier.
+1477 | corps | الْعَضَلَةُ ذَاتُ الرَّأْسَيْنِ | biceps | n | B1 | al-ʿaḍala dhāt ar-raʾsayn | - | يُمَرِّنُ الرِّيَاضِيُّ الْعَضَلَةَ ذَاتَ الرَّأْسَيْنِ. | Le sportif entraîne son biceps.
+1479 | corps | عَضَلَاتُ الْبَطْنِ | abdos | n | B1 | ʿaḍalāt al-baṭn | - | تُقَوِّي هٰذِهِ التَّمَارِينُ عَضَلَاتِ الْبَطْنِ. | Ces exercices renforcent les abdominaux.
+1494 | corps | كَعْكَةُ الشَّعْرِ | chignon | n | B1 | kaʿkat ash-shaʿr | - | رَبَطَتِ الْمُعَلِّمَةُ شَعْرَهَا عَلَى شَكْلِ كَعْكَةٍ. | La maîtresse a attaché ses cheveux en chignon.
+1585 | corps | بَشَرَةٌ حَسَّاسَةٌ | peau sensible | n | B1 | bashara ḥassāsa | - | بَشَرَةُ الطِّفْلِ حَسَّاسَةٌ جِدًّا. | La peau de l'enfant est très sensible.
+1590 | corps | أَزْرَقُ الْعَيْنَيْنِ | aux yeux bleus | adj | B1 | azraq al-ʿaynayn | - | هُوَ وَلَدٌ أَزْرَقُ الْعَيْنَيْنِ. | C'est un garçon aux yeux bleus.
+1593 | corps | وَضَعَ رِجْلًا عَلَى رِجْلٍ | croiser les jambes | expr | B1 | waḍaʿa rijlan ʿalā rijl | - | وَضَعَ الْمُدِيرُ رِجْلًا عَلَى رِجْلٍ وَجَلَسَ. | Le directeur a croisé les jambes et s'est assis.
+1350 | corps | عَضَلَةُ السَّاقِ | mollet | n | B2 | ʿaḍalat as-sāq | - | أَشْعُرُ بِأَلَمٍ فِي عَضَلَةِ السَّاقِ بَعْدَ الْجَرْيِ. | J'ai mal au mollet après la course.
+1355 | corps | هَزَّ كَتِفَيْهِ | hausser les épaules | expr | B2 | hazza katifayhi | - | هَزَّ كَتِفَيْهِ وَلَمْ يُجِبْ. | Il a haussé les épaules sans répondre.
+1359 | corps | مَسَّدَ | caresser | v | B2 | massada | يُمَسِّدُ · تَمْسِيدٌ | مَسَّدَتِ الْأُمُّ شَعْرَ طِفْلِهَا. | La mère a caressé les cheveux de son enfant.
+1369 | corps | قَوِيُّ الْبُنْيَةِ | bien bâti, robuste | adj | B2 | qawiyy al-bunya | - | هُوَ شَابٌّ قَوِيُّ الْبُنْيَةِ. | C'est un jeune homme bien bâti.
+1372 | corps | هَضْمٌ | digestion | n | B2 | haḍm | - | يُسَاعِدُ الْمَشْيُ بَعْدَ الْأَكْلِ عَلَى الْهَضْمِ. | Marcher après le repas aide la digestion.
+1401 | corps | أَقْعَى | s'accroupir | v | B2 | aqʿā | يُقْعِي · إِقْعَاءٌ | أَقْعَى الصَّيَّادُ خَلْفَ الصَّخْرَةِ. | Le chasseur s'est accroupi derrière le rocher.
+1410 | corps | مُسَبِّبٌ لِلْحَكَّةِ | qui gratte, qui démange | adj | B2 | musabbib li-l-ḥakka | - | هٰذَا الصُّوفُ مُسَبِّبٌ لِلْحَكَّةِ. | Cette laine gratte.
+1430 | corps | دَاكِنُ الْبَشَرَةِ | à la peau foncée | adj | B2 | dākin al-bashara | - | هُوَ رَجُلٌ دَاكِنُ الْبَشَرَةِ. | C'est un homme à la peau foncée.
+1431 | corps | فَاتِحُ الْبَشَرَةِ | à la peau claire | adj | B2 | fātiḥ al-bashara | - | هِيَ فَتَاةٌ فَاتِحَةُ الْبَشَرَةِ. | C'est une fille à la peau claire.
+1433 | corps | مُعَدَّلُ ضَرَبَاتِ الْقَلْبِ | fréquence cardiaque | n | B2 | muʿaddal ḍarabāt al-qalb | - | يَقِيسُ الطَّبِيبُ مُعَدَّلَ ضَرَبَاتِ الْقَلْبِ. | Le médecin mesure la fréquence cardiaque.
+1446 | corps | رَضَفَةٌ | rotule | n | B2 | raḍafa | رَضَفَاتٌ | كُسِرَتْ رَضَفَةُ اللَّاعِبِ. | La rotule du joueur s'est brisée.
+1447 | corps | قَصَبَةُ السَّاقِ | tibia | n | B2 | qaṣabat as-sāq | - | أَصَابَتِ الْكُرَةُ قَصَبَةَ سَاقِهِ. | Le ballon l'a touché au tibia.
+1457 | corps | اِبْتَسَمَ اِبْتِسَامَةً عَرِيضَةً | sourire largement | expr | B2 | ibtasama ibtisāma ʿarīḍa | - | اِبْتَسَمَ الْفَائِزُ اِبْتِسَامَةً عَرِيضَةً. | Le gagnant a souri largement.
+1489 | corps | لِحْيَةٌ خَفِيفَةٌ | barbe naissante, barbe de quelques jours | n | B2 | liḥya khafīfa | - | ظَهَرَتْ عَلَى وَجْهِهِ لِحْيَةٌ خَفِيفَةٌ. | Une barbe naissante est apparue sur son visage.
+1490 | corps | صَلْعَةٌ | zone dégarnie, calvitie partielle | n | B2 | ṣalʿa | صَلْعَاتٌ | ظَهَرَتْ صَلْعَةٌ فِي مُقَدِّمَةِ رَأْسِهِ. | Une zone dégarnie est apparue à l'avant de sa tête.
+1497 | corps | مَجْرَى الدَّمِ | circulation sanguine, flux sanguin | n | B2 | majrā ad-dam | - | يَنْتَقِلُ الدَّوَاءُ فِي مَجْرَى الدَّمِ. | Le médicament circule dans le sang.
+1508 | corps | أَسْوَدُ الشَّعْرِ | brun, aux cheveux noirs | adj | B2 | aswad ash-shaʿr | سَوْدَاءُ الشَّعْرِ | الْوَلَدُ أَسْوَدُ الشَّعْرِ. | Le garçon a les cheveux noirs.
+1520 | corps | أَحْمَرُ الشَّعْرِ | roux | adj | B2 | aḥmar ash-shaʿr | - | فِي صَفِّنَا وَلَدٌ أَحْمَرُ الشَّعْرِ. | Dans notre classe, il y a un garçon roux.
+1591 | corps | قَلَّبَ عَيْنَيْهِ | lever les yeux au ciel | expr | B2 | qallaba ʿaynayhi | - | قَلَّبَتِ الْبِنْتُ عَيْنَيْهَا ضَجَرًا. | La fille a levé les yeux au ciel d'agacement.
+1592 | corps | عَقَدَ ذِرَاعَيْهِ | croiser les bras | expr | B2 | ʿaqada dhirāʿayhi | - | عَقَدَ الْحَارِسُ ذِرَاعَيْهِ عَلَى صَدْرِهِ. | Le gardien a croisé les bras sur sa poitrine.
+1370 | corps | ضَئِيلُ الْجِسْمِ | menu, frêle | adj | C1 | ḍaʾīl al-jism | - | هِيَ فَتَاةٌ ضَئِيلَةُ الْجِسْمِ. | C'est une fille menue.
+1373 | corps | لُعَابٌ | salive | n | C1 | luʿāb | - | يَسِيلُ لُعَابُ الطِّفْلِ أَثْنَاءَ النَّوْمِ. | L'enfant bave pendant son sommeil.
+1376 | corps | مَثَانَةٌ | vessie | n | C1 | mathāna | مَثَانَاتٌ | يَشْعُرُ الْمَرِيضُ بِأَلَمٍ فِي الْمَثَانَةِ. | Le malade ressent une douleur à la vessie.
+1383 | corps | حَدَقَةٌ | pupille (de l'œil) | n | C1 | ḥadaqa | حَدَقٌ | تَتَّسِعُ حَدَقَةُ الْعَيْنِ فِي الظَّلَامِ. | La pupille de l'œil se dilate dans l'obscurité.
+1384 | corps | طَبْلَةُ الْأُذُنِ | tympan | n | C1 | ṭablat al-udhn | - | اِنْثَقَبَتْ طَبْلَةُ أُذُنِهِ. | Son tympan s'est perforé.
+1389 | corps | مَفْصِلُ الْإِصْبَعِ | jointure, articulation du doigt | n | C1 | mafṣil al-iṣbaʿ | مَفَاصِلُ الْأَصَابِعِ | يُؤْلِمُنِي مَفْصِلُ إِصْبَعِي. | L'articulation de mon doigt me fait mal.
+1392 | corps | سُرَّةٌ | nombril | n | C1 | surra | سُرَرٌ | تَقَعُ السُّرَّةُ فِي وَسَطِ الْبَطْنِ. | Le nombril est au milieu du ventre.
+1402 | corps | تَرَنَّحَ | tituber | v | C1 | tarannaḥa | يَتَرَنَّحُ · تَرَنُّحٌ | تَرَنَّحَ الْجَرِيحُ ثُمَّ سَقَطَ. | Le blessé a titubé puis il est tombé.
+1404 | corps | كَشَّرَ | grimacer | v | C1 | kashshara | يُكَشِّرُ · تَكْشِيرٌ | كَشَّرَ الْمَرِيضُ مِنَ الْأَلَمِ. | Le malade a grimacé de douleur.
+1405 | corps | ضَيَّقَ عَيْنَيْهِ | plisser les yeux | expr | C1 | ḍayyaqa ʿaynayhi | - | ضَيَّقَ عَيْنَيْهِ لِيَرَى اللَّوْحَةَ. | Il a plissé les yeux pour voir le panneau.
+1414 | corps | عِلْمُ التَّشْرِيحِ | anatomie | n | C1 | ʿilm at-tashrīḥ | - | دَرَسَ الطَّالِبُ عِلْمَ التَّشْرِيحِ فِي الْجَامِعَةِ. | L'étudiant a étudié l'anatomie à l'université.
+1417 | corps | مُقْلَةٌ | globe oculaire | n | C1 | muqla | مُقَلٌ | تَحْمِي الْأَجْفَانُ مُقْلَةَ الْعَيْنِ. | Les paupières protègent le globe oculaire.
+1432 | corps | عَرِيضُ الْمَنْكِبَيْنِ | aux larges épaules | adj | C1 | ʿarīḍ al-mankibayn | - | هُوَ رَجُلٌ عَرِيضُ الْمَنْكِبَيْنِ. | C'est un homme aux larges épaules.
+1439 | corps | قَفًا | nuque | n | C1 | qafā | أَقْفِيَةٌ | وَضَعَ يَدَهُ عَلَى قَفَاهُ. | Il a posé la main sur sa nuque.
+1452 | corps | غُضْرُوفٌ | cartilage | n | C1 | ghuḍrūf | غَضَارِيفُ | فِي الْأُذُنِ غُضْرُوفٌ مَرِنٌ. | L'oreille contient un cartilage souple.
+1455 | corps | نُخَاعُ الْعَظْمِ | moelle osseuse | n | C1 | nukhāʿ al-ʿaẓm | - | يُنْتِجُ نُخَاعُ الْعَظْمِ خَلَايَا الدَّمِ. | La moelle osseuse fabrique les cellules du sang.
+1459 | corps | مُكْتَنِزٌ | trapu, râblé | adj | C1 | muktaniz | مُكْتَنِزَةٌ · مُكْتَنِزُونَ | هُوَ لَاعِبٌ قَصِيرٌ مُكْتَنِزٌ. | C'est un joueur petit et trapu.
+1466 | corps | قَرْنِيَّةٌ | cornée | n | C1 | qarniyya | قَرْنِيَّاتٌ | أُجْرِيَتْ لَهُ عَمَلِيَّةُ زَرْعِ قَرْنِيَّةٍ. | On lui a fait une greffe de cornée.
+1469 | corps | حِجَابٌ حَاجِزٌ | diaphragme | n | C1 | ḥijāb ḥājiz | - | يُسَاعِدُ الْحِجَابُ الْحَاجِزُ عَلَى التَّنَفُّسِ. | Le diaphragme aide à respirer.
+1470 | corps | غُدَّةٌ دَرَقِيَّةٌ | thyroïde | n | C1 | ghudda daraqiyya | غُدَدٌ دَرَقِيَّةٌ | تُنَظِّمُ الْغُدَّةُ الدَّرَقِيَّةُ نَشَاطَ الْجِسْمِ. | La thyroïde régule l'activité du corps.
+1472 | corps | مَرَارَةٌ | vésicule biliaire | n | C1 | marāra | مَرَارَاتٌ | أُجْرِيَتْ لَهُ عَمَلِيَّةٌ لِاسْتِئْصَالِ الْمَرَارَةِ. | On l'a opéré pour retirer la vésicule biliaire.
+1474 | corps | عَظْمُ الْقَصِّ | sternum | n | C1 | ʿaẓm al-qaṣṣ | - | يَحْمِي عَظْمُ الْقَصِّ الْقَلْبَ وَالرِّئَتَيْنِ. | Le sternum protège le cœur et les poumons.
+1476 | corps | وَتَرٌ عُرْقُوبِيٌّ | tendon d'Achille | n | C1 | watar ʿurqūbī | أَوْتَارٌ عُرْقُوبِيَّةٌ | اِلْتَهَبَ الْوَتَرُ الْعُرْقُوبِيُّ عِنْدَ الْعَدَّاءِ. | Le tendon d'Achille du coureur s'est enflammé.
+1481 | corps | ضِرْسٌ | molaire | n | C1 | ḍirs | أَضْرَاسٌ | أَشْعُرُ بِأَلَمٍ فِي ضِرْسِي. | J'ai mal à une molaire.
+1491 | corps | مَنْبِتُ الشَّعْرِ | naissance des cheveux | n | C1 | manbit ash-shaʿr | - | يَبْدَأُ مَنْبِتُ الشَّعْرِ فَوْقَ الْجَبِينِ. | La naissance des cheveux commence au-dessus du front.
+1492 | corps | جَلَحٌ | front qui se dégarnit | n | C1 | jalaḥ | - | بَدَأَ الْجَلَحُ يَظْهَرُ فِي جَبِينِهِ. | Son front a commencé à se dégarnir.
+1499 | corps | تَعَرُّقٌ | transpiration | n | C1 | taʿarruq | - | يَزِيدُ التَّعَرُّقُ فِي الصَّيْفِ. | La transpiration augmente en été.
+1501 | corps | شَوْكِيٌّ | spinal, de la moelle épinière | adj | C1 | shawkī | شَوْكِيَّةٌ | الْحَبْلُ الشَّوْكِيُّ يَمُرُّ دَاخِلَ الْعَمُودِ الْفَقْرِيِّ. | La moelle épinière passe à l'intérieur de la colonne vertébrale.
+1505 | corps | أَنْفِيٌّ | nasal | adj | C1 | anfī | أَنْفِيَّةٌ | يَمْتَلِئُ التَّجْوِيفُ الْأَنْفِيُّ بِالْمُخَاطِ عِنْدَ الزُّكَامِ. | La cavité nasale se remplit de mucus quand on est enrhumé.
+1506 | corps | هَضْمِيٌّ | digestif | adj | C1 | haḍmī | هَضْمِيَّةٌ | الْجِهَازُ الْهَضْمِيُّ يُحَوِّلُ الطَّعَامَ إِلَى طَاقَةٍ. | L'appareil digestif transforme la nourriture en énergie.
+1515 | corps | تَسَوُّسٌ | carie | n | C1 | tasawwus | - | يَمْنَعُ تَنْظِيفُ الْأَسْنَانِ التَّسَوُّسَ. | Se brosser les dents évite la carie.
+1524 | corps | تَيَبُّسٌ | raideur | n | C1 | tayabbus | - | أَشْعُرُ بِتَيَبُّسٍ فِي ظَهْرِي. | Je sens une raideur dans le dos.
+1528 | corps | مُنْتَفِخٌ | bouffi, gonflé | adj | C1 | muntafikh | مُنْتَفِخَةٌ · مُنْتَفِخُونَ | وَجْهُهَا مُنْتَفِخٌ بَعْدَ الْبُكَاءِ. | Son visage est bouffi après avoir pleuré.
+1536 | corps | مَبِيضٌ | ovaire | n | C1 | mabīḍ | مَبَايِضُ | يُنْتِجُ الْمَبِيضُ الْبُوَيْضَاتِ. | L'ovaire produit les ovules.
+1546 | corps | مَفْتُولُ الْعَضَلَاتِ | costaud, musclé | adj | C1 | maftūl al-ʿaḍalāt | - | هُوَ حَارِسٌ مَفْتُولُ الْعَضَلَاتِ. | C'est un gardien costaud.
+1556 | corps | صَفِيحَةٌ دَمَوِيَّةٌ | plaquette (sanguine) | n | C1 | ṣafīḥa damawiyya | صَفَائِحُ دَمَوِيَّةٌ | تُسَاعِدُ الصَّفِيحَةُ الدَّمَوِيَّةُ عَلَى تَجَلُّطِ الدَّمِ. | Les plaquettes aident le sang à coaguler.
+1559 | corps | عَظْمُ الْفَخِذِ | fémur | n | C1 | ʿaẓm al-fakhidh | - | عَظْمُ الْفَخِذِ أَطْوَلُ عَظْمٍ فِي الْجِسْمِ. | Le fémur est le plus long os du corps.
+1560 | corps | شَظِيَّةٌ | péroné | n | C1 | shaẓiyya | شَظَايَا | كُسِرَتِ الشَّظِيَّةُ فِي سَاقِهِ. | Le péroné de sa jambe s'est cassé.
+1563 | corps | جِذْعُ الدِّمَاغِ | tronc cérébral | n | C1 | jidhʿ ad-dimāgh | - | يَتَحَكَّمُ جِذْعُ الدِّمَاغِ فِي التَّنَفُّسِ. | Le tronc cérébral commande la respiration.
+1564 | corps | مُخَيْخٌ | cervelet | n | C1 | mukhaykh | - | يَتَحَكَّمُ الْمُخَيْخُ فِي تَوَازُنِ الْجِسْمِ. | Le cervelet contrôle l'équilibre du corps.
+1577 | corps | عَضَلَةُ الصَّدْرِ | muscle pectoral | n | C1 | ʿaḍalat aṣ-ṣadr | عَضَلَاتُ الصَّدْرِ | يُقَوِّي هٰذَا التَّمْرِينُ عَضَلَةَ الصَّدْرِ. | Cet exercice renforce le muscle pectoral.
+1586 | corps | تَصَبَّبَ عَرَقًا | ruisseler de sueur | expr | C1 | taṣabbaba ʿaraqan | - | تَصَبَّبَ الْعَامِلُ عَرَقًا تَحْتَ الشَّمْسِ. | L'ouvrier ruisselait de sueur sous le soleil.
+1595 | corps | فَرْقَعَ أَصَابِعَهُ | faire craquer ses doigts | expr | C1 | farqaʿa aṣābiʿahu | - | فَرْقَعَ الطَّالِبُ أَصَابِعَهُ أَثْنَاءَ الِامْتِحَانِ. | L'étudiant a fait craquer ses doigts pendant l'examen.
+1406 | corps | زَمَّ شَفَتَيْهِ | faire la moue, pincer les lèvres | expr | C2 | zamma shafatayhi | - | زَمَّتِ الطِّفْلَةُ شَفَتَيْهَا غَاضِبَةً. | La petite fille a fait la moue, fâchée.
+1468 | corps | مَرِيءٌ | œsophage | n | C2 | marīʾ | - | يَنْقُلُ الْمَرِيءُ الطَّعَامَ إِلَى الْمَعِدَةِ. | L'œsophage conduit les aliments à l'estomac.
+1502 | corps | قِشْرَةٌ دِمَاغِيَّةٌ | cortex | n | C2 | qishra dimāghiyya | - | تَتَحَكَّمُ الْقِشْرَةُ الدِّمَاغِيَّةُ فِي التَّفْكِيرِ. | Le cortex cérébral commande la pensée.
+1509 | corps | هَيْكَلِيٌّ | squelettique | adj | C2 | haykalī | هَيْكَلِيَّةٌ | تَدْعَمُ الْعَضَلَةُ الْهَيْكَلِيَّةُ حَرَكَةَ الْجِسْمِ. | Le muscle squelettique soutient le mouvement du corps.
+1510 | corps | حَوْضِيٌّ | pelvien | adj | C2 | ḥawḍī | حَوْضِيَّةٌ | أَصَابَهُ كَسْرٌ فِي الْعَظْمِ الْحَوْضِيِّ. | Il a eu une fracture de l'os pelvien.
+1516 | corps | مَعِدِيٌّ | gastrique | adj | C2 | maʿidī | مَعِدِيَّةٌ | يُفْرِزُ الْجِدَارُ الْمَعِدِيُّ عُصَارَةً حَمْضِيَّةً. | La paroi gastrique sécrète un suc acide.
+1518 | corps | جَيْبٌ أَنْفِيٌّ | sinus | n | C2 | jayb anfī | جُيُوبٌ أَنْفِيَّةٌ | اِلْتَهَبَ الْجَيْبُ الْأَنْفِيُّ عِنْدَ الطِّفْلِ. | Le sinus de l'enfant s'est enflammé.
+1519 | corps | شِرْيَانِيٌّ | artériel | adj | C2 | shiryānī | شِرْيَانِيَّةٌ | قَاسَ الطَّبِيبُ الضَّغْطَ الشِّرْيَانِيَّ. | Le médecin a mesuré la tension artérielle.
+1521 | corps | تَشْرِيحِيٌّ | anatomique | adj | C2 | tashrīḥī | تَشْرِيحِيَّةٌ | رَسَمَ الطَّالِبُ مُخَطَّطًا تَشْرِيحِيًّا لِلْقَلْبِ. | L'étudiant a dessiné un schéma anatomique du cœur.
+1522 | corps | عُصَارَةٌ صَفْرَاوِيَّةٌ | bile | n | C2 | ʿuṣāra ṣafrāwiyya | - | تُفْرِزُ الْكَبِدُ الْعُصَارَةَ الصَّفْرَاوِيَّةَ. | Le foie sécrète la bile.
+1525 | corps | مَجْرًى هَوَائِيٌّ | voie aérienne, voies respiratoires | n | C2 | majrā hawāʾī | مَجَارٍ هَوَائِيَّةٌ | اِنْسَدَّ الْمَجْرَى الْهَوَائِيُّ بِقِطْعَةِ طَعَامٍ. | Les voies respiratoires se sont bouchées avec un morceau de nourriture.
+1526 | corps | ضَخْمُ الْجُثَّةِ | corpulent | adj | C2 | ḍakhm al-juththa | - | هُوَ رَجُلٌ ضَخْمُ الْجُثَّةِ. | C'est un homme corpulent.
+1529 | corps | إِفْرَازٌ | sécrétion | n | C2 | ifrāz | إِفْرَازَاتٌ | تَقُومُ الْغُدَدُ بِإِفْرَازِ الْهُرْمُونَاتِ. | Les glandes sécrètent les hormones.
+1531 | corps | شَمِّيٌّ | olfactif | adj | C2 | shammī | شَمِّيَّةٌ | الْعَصَبُ الشَّمِّيُّ يَنْقُلُ الرَّوَائِحَ إِلَى الدِّمَاغِ. | Le nerf olfactif transmet les odeurs au cerveau.
+1534 | corps | شَاحِبُ الْوَجْهِ | au visage pâle, blême | adj | C2 | shāḥib al-wajh | - | خَرَجَ الْمَرِيضُ مِنَ الْمُسْتَشْفَى شَاحِبَ الْوَجْهِ. | Le malade est sorti de l'hôpital le visage blême.
+1535 | corps | عَيْنِيٌّ | oculaire, de l'œil | adj | C2 | ʿaynī | عَيْنِيَّةٌ | أُصِيبَ بِالْتِهَابٍ عَيْنِيٍّ. | Il a eu une inflammation oculaire.
+1539 | corps | أَبْهَرُ | aorte | n | C2 | abhar | - | يَخْرُجُ الدَّمُ مِنَ الْقَلْبِ عَبْرَ الْأَبْهَرِ. | Le sang sort du cœur par l'aorte.
+1541 | corps | وِعَاءٌ شَعْرِيٌّ | capillaire (vaisseau) | n | C2 | wiʿāʾ shaʿrī | أَوْعِيَةٌ شَعْرِيَّةٌ | يَنْتَقِلُ الْأُكْسُجِينُ مِنَ الْوِعَاءِ الشَّعْرِيِّ إِلَى الْخَلَايَا. | L'oxygène passe du capillaire aux cellules.
+1543 | corps | جِهَازٌ دَوَرَانِيٌّ | système circulatoire | n | C2 | jihāz dawarānī | - | يَنْقُلُ الْجِهَازُ الدَّوَرَانِيُّ الدَّمَ فِي الْجِسْمِ. | Le système circulatoire fait circuler le sang dans le corps.
+1544 | corps | تَصَبُّغٌ | pigmentation | n | C2 | taṣabbugh | - | يَزِيدُ التَّصَبُّغُ فِي الْجِلْدِ بَعْدَ التَّعَرُّضِ لِلشَّمْسِ. | La pigmentation de la peau augmente après l'exposition au soleil.
+1545 | corps | مِيلَانِينٌ | mélanine | n | C2 | mīlānīn | - | يُعْطِي الْمِيلَانِينُ الْجِلْدَ لَوْنَهُ. | La mélanine donne sa couleur à la peau.
+1547 | corps | جِهَازٌ لِمْفَاوِيٌّ | système lymphatique | n | C2 | jihāz limfāwī | - | يَحْمِي الْجِهَازُ اللِّمْفَاوِيُّ الْجِسْمَ مِنَ الْأَمْرَاضِ. | Le système lymphatique protège le corps des maladies.
+1550 | corps | بَصِيلَةُ الشَّعْرِ | follicule pileux | n | C2 | baṣīlat ash-shaʿr | بَصِيلَاتُ الشَّعْرِ | يَنْمُو الشَّعْرُ مِنْ بَصِيلَةِ الشَّعْرِ. | Le cheveu pousse à partir du follicule pileux.
+1551 | corps | وَرِيدٌ وَدَجِيٌّ | jugulaire | n | C2 | warīd wadajī | أَوْرِدَةٌ وَدَجِيَّةٌ | يَمُرُّ الْوَرِيدُ الْوَدَجِيُّ فِي الْعُنُقِ. | La veine jugulaire passe dans le cou.
+1552 | corps | غُضْرُوفٌ هِلَالِيٌّ | ménisque | n | C2 | ghuḍrūf hilālī | غَضَارِيفُ هِلَالِيَّةٌ | أُصِيبَ اللَّاعِبُ فِي الْغُضْرُوفِ الْهِلَالِيِّ لِلرُّكْبَةِ. | Le joueur a eu une lésion du ménisque du genou.
+1554 | corps | مَشْبَكٌ عَصَبِيٌّ | synapse | n | C2 | mashbak ʿaṣabī | مَشَابِكُ عَصَبِيَّةٌ | تَنْتَقِلُ الْإِشَارَةُ بَيْنَ الْخَلَايَا عَبْرَ الْمَشْبَكِ الْعَصَبِيِّ. | Le signal passe entre les cellules par la synapse.
+1565 | corps | ظَهْرِيٌّ | dorsal | adj | C2 | ẓahrī | ظَهْرِيَّةٌ | تُوجَدُ الزَّعْنِفَةُ الظَّهْرِيَّةُ عَلَى ظَهْرِ السَّمَكَةِ. | La nageoire dorsale se trouve sur le dos du poisson.
+1566 | corps | عُنُقِيٌّ | cervical | adj | C2 | ʿunuqī | عُنُقِيَّةٌ | أُصِيبَ بِأَلَمٍ فِي الْفَقَرَاتِ الْعُنُقِيَّةِ. | Il a eu mal aux vertèbres cervicales.
+1568 | corps | لِمْفٌ | lymphe | n | C2 | limf | - | يَجْرِي اللِّمْفُ فِي أَوْعِيَةٍ خَاصَّةٍ. | La lymphe circule dans des vaisseaux particuliers.
+1570 | corps | شَبَكِيٌّ | rétinien | adj | C2 | shabakī | شَبَكِيَّةٌ | يُسَبِّبُ الِانْفِصَالُ الشَّبَكِيُّ فُقْدَانَ الْبَصَرِ. | Le décollement rétinien provoque la perte de la vue.
+1573 | corps | قِشْرِيٌّ | cortical | adj | C2 | qishrī | قِشْرِيَّةٌ | تَشْمَلُ الْمَنَاطِقُ الْقِشْرِيَّةُ مَرَاكِزَ الْكَلَامِ. | Les zones corticales comprennent les centres de la parole.
+1574 | corps | صَدْرِيٌّ | thoracique | adj | C2 | ṣadrī | صَدْرِيَّةٌ | يَتَّصِلُ الْعَمُودُ الْفَقْرِيُّ الصَّدْرِيُّ بِالْأَضْلَاعِ. | La colonne thoracique est reliée aux côtes.
+1576 | corps | غُدَّةٌ كُظْرِيَّةٌ | glande surrénale | n | C2 | ghudda kuẓriyya | غُدَدٌ كُظْرِيَّةٌ | تُفْرِزُ الْغُدَّةُ الْكُظْرِيَّةُ هُرْمُونَاتٍ. | La glande surrénale sécrète des hormones.
+1579 | corps | نَسِيجٌ ضَامٌّ | tissu conjonctif | n | C2 | nasīj ḍāmm | أَنْسِجَةٌ ضَامَّةٌ | يَرْبِطُ النَّسِيجُ الضَّامُّ أَجْزَاءَ الْجِسْمِ. | Le tissu conjonctif relie les parties du corps.
+1580 | corps | قِحْفِيٌّ | crânien | adj | C2 | qiḥfī | قِحْفِيَّةٌ | أُصِيبَ الرَّجُلُ بِكَسْرٍ قِحْفِيٍّ. | L'homme a eu une fracture crânienne.
+1583 | corps | حَاجِزٌ أَنْفِيٌّ | cloison nasale | n | C2 | ḥājiz anfī | - | اِنْحَرَفَ الْحَاجِزُ الْأَنْفِيُّ بَعْدَ الْحَادِثِ. | La cloison nasale a dévié après l'accident.
+199 | famille | حَضَنَ | serrer dans ses bras, câliner | v | A2 | ḥaḍana | يَحْضُنُ · حَضْنٌ | حَضَنَتِ الْأُمُّ طِفْلَهَا. | La mère a serré son enfant dans ses bras.
+216 | famille | وَقَعَ فِي الْحُبِّ | tomber amoureux | expr | A2 | waqaʿa fī al-ḥubb | - | وَقَعَ الشَّابُّ فِي الْحُبِّ مِنَ النَّظْرَةِ الْأُولَى. | Le jeune homme est tombé amoureux au premier regard.
+218 | famille | اِنْسَجَمَ مَعَ | bien s'entendre avec | expr | A2 | insajama maʿa | - | اِنْسَجَمَتْ هِنْدٌ مَعَ زَوْجِهَا. | Hind s'entend bien avec son mari.
+222 | famille | أَمْسَكَ بِيَدِ | se tenir la main, tenir par la main | expr | A2 | amsaka bi-yad | - | أَمْسَكَ الْوَلَدُ بِيَدِ جَدِّهِ فِي الطَّرِيقِ. | Le garçon a tenu son grand-père par la main dans la rue.
+249 | famille | زَوْجَانِ | mari et femme, les époux | n | A2 | zawjān | - | الزَّوْجَانِ يَسْكُنَانِ فِي بَيْتٍ صَغِيرٍ. | Les époux habitent une petite maison.
+308 | fetes | عِيدُ الْحُبِّ | Saint-Valentin | n | A2 | ʿīd al-ḥubb | - | يَحْتَفِلُ بَعْضُ النَّاسِ بِعِيدِ الْحُبِّ. | Certaines personnes fêtent la Saint-Valentin.
+320 | fetes | ضَيْفُ الْعُرْسِ | invité au mariage | n | A2 | ḍayf al-ʿurs | ضُيُوفُ الْعُرْسِ | اِسْتَقْبَلَ الْعَرِيسُ ضُيُوفَ الْعُرْسِ. | Le marié a accueilli les invités au mariage.
+321 | fetes | دَعْوَةُ الزَّفَافِ | faire-part de mariage | n | A2 | daʿwat az-zafāf | - | وَصَلَتْنِي دَعْوَةُ الزَّفَافِ بِالْبَرِيدِ. | Le faire-part de mariage m'est arrivé par la poste.
+327 | fetes | قُصَاصَاتٌ مُلَوَّنَةٌ | confettis | n | A2 | quṣāṣāt mulawwana | - | نَثَرَ الْأَطْفَالُ قُصَاصَاتٍ مُلَوَّنَةً. | Les enfants ont lancé des confettis.
+328 | fetes | رَقْصَةٌ أُولَى | première danse | n | A2 | raqṣa ūlā | - | بَدَأَ الْعَرُوسَانِ الرَّقْصَةَ الْأُولَى. | Les mariés ont ouvert la première danse.
+286 | famille | تَطْبِيقُ التَّعَارُفِ | application de rencontre | n | B1 | taṭbīq at-taʿāruf | تَطْبِيقَاتُ التَّعَارُفِ | حَذَفَتْ هِنْدٌ تَطْبِيقَ التَّعَارُفِ مِنْ هَاتِفِهَا. | Hind a supprimé l'application de rencontre de son téléphone.
+287 | famille | تَعَارُفٌ عَبْرَ الْإِنْتَرْنِتِ | rencontres en ligne | n | B1 | taʿāruf ʿabra al-intirnit | - | يَنْتَشِرُ التَّعَارُفُ عَبْرَ الْإِنْتَرْنِتِ بَيْنَ الشَّبَابِ. | Les rencontres en ligne se répandent chez les jeunes.
+289 | famille | حَبِيبٌ سَابِقٌ | ex (petit ami) | n | B1 | ḥabīb sābiq | أَحِبَّاءُ سَابِقُونَ | لَمْ تَتَكَلَّمْ مَعَ حَبِيبِهَا السَّابِقِ مُنْذُ سَنَةٍ. | Elle n'a pas parlé à son ex depuis un an.
+297 | famille | اِنْتَقَلَ لِلسَّكَنِ مَعَ | emménager avec | expr | B1 | intaqala li-s-sakan maʿa | - | اِنْتَقَلَتْ أُخْتِي لِلسَّكَنِ مَعَ زَوْجِهَا فِي شَقَّةٍ جَدِيدَةٍ. | Ma sœur a emménagé avec son mari dans un nouvel appartement.
+301 | famille | سَعِيدٌ فِي زَوَاجِهِ | heureux en ménage | adj | B1 | saʿīd fī zawājihi | - | هُوَ رَجُلٌ سَعِيدٌ فِي زَوَاجِهِ. | C'est un homme heureux en ménage.
+307 | famille | مُعْجَبٌ سِرِّيٌّ | admirateur secret | n | B1 | muʿjab sirrī | مُعْجَبُونَ سِرِّيُّونَ | وَصَلَتْهَا رِسَالَةٌ مِنْ مُعْجَبٍ سِرِّيٍّ. | Elle a reçu une lettre d'un admirateur secret.
+310 | famille | عَشَاءٌ عَلَى ضَوْءِ الشُّمُوعِ | dîner aux chandelles | n | B1 | ʿashāʾ ʿalā ḍawʾ ash-shumūʿ | - | دَعَا زَوْجَتَهُ إِلَى عَشَاءٍ عَلَى ضَوْءِ الشُّمُوعِ. | Il a invité sa femme à un dîner aux chandelles.
+311 | fetes | هَدِيَّةُ ذِكْرَى الزَّوَاجِ | cadeau d'anniversaire de mariage | n | B1 | hadiyyat dhikrā az-zawāj | - | اِشْتَرَى لِزَوْجَتِهِ هَدِيَّةَ ذِكْرَى الزَّوَاجِ. | Il a acheté à sa femme un cadeau d'anniversaire de mariage.
+317 | fetes | مُنَظِّمُ حَفَلَاتِ الزَّفَافِ | organisateur de mariage | n | B1 | munaẓẓim ḥafalāt az-zafāf | مُنَظِّمُو حَفَلَاتِ الزَّفَافِ | اِسْتَعَانَتِ الْأُسْرَةُ بِمُنَظِّمِ حَفَلَاتِ الزَّفَافِ. | La famille a fait appel à un organisateur de mariage.
+322 | fetes | اِحْجِزُوا الْمَوْعِدَ | réservez la date | expr | B1 | iḥjizū al-mawʿid | - | اِحْجِزُوا الْمَوْعِدَ، فَزَفَافُنَا فِي الصَّيْفِ. | Réservez la date : notre mariage a lieu en été.
+323 | fetes | يُرْجَى الرَّدُّ | répondez s'il vous plaît | expr | B1 | yurjā ar-radd | - | يُرْجَى الرَّدُّ قَبْلَ نِهَايَةِ الشَّهْرِ. | Veuillez répondre avant la fin du mois.
+194 | famille | شَرِيكٌ سَابِقٌ | ex-partenaire | n | B2 | sharīk sābiq | شُرَكَاءُ سَابِقُونَ | لَا تَتَحَدَّثْ عَنْ شَرِيكِكَ السَّابِقِ أَمَامَ زَوْجَتِكَ. | Ne parle pas de ton ex-partenaire devant ta femme.
+201 | famille | تَوَصَّلَ إِلَى حَلٍّ وَسَطٍ | faire des compromis, trouver un terrain d'entente | expr | B2 | tawaṣṣala ilā ḥall wasaṭ | - | تَوَصَّلَ الزَّوْجَانِ إِلَى حَلٍّ وَسَطٍ. | Les époux ont trouvé un terrain d'entente.
+204 | famille | حَمِيمِيَّةٌ | intimité | n | B2 | ḥamīmiyya | - | تَقُومُ الصَّدَاقَةُ عَلَى الثِّقَةِ وَالْحَمِيمِيَّةِ. | L'amitié repose sur la confiance et l'intimité.
+208 | famille | تَجَهَّمَ | bouder, faire la tête | v | B2 | tajahhama | يَتَجَهَّمُ · تَجَهُّمٌ | تَجَهَّمَ الْوَلَدُ لِأَنَّهُ لَمْ يَحْصُلْ عَلَى الْهَدِيَّةِ. | Le garçon a boudé parce qu'il n'a pas eu le cadeau.
+217 | famille | كَسَرَ قَلْبَهُ | briser le cœur | expr | B2 | kasara qalbahu | - | كَسَرَ الْخَبَرُ قَلْبَ أُمِّهِ. | La nouvelle a brisé le cœur de sa mère.
+229 | famille | أَلَحَّ عَلَى | insister auprès de, presser | v | B2 | alaḥḥa ʿalā | يُلِحُّ · إِلْحَاحٌ | أَلَحَّتِ الْأُمُّ عَلَى اِبْنِهَا لِيَتَنَاوَلَ دَوَاءَهُ. | La mère a insisté auprès de son fils pour qu'il prenne son médicament.
+235 | famille | عَلَاقَةٌ مُحَرَّمَةٌ | liaison (interdite) | n | B2 | ʿalāqa muḥarrama | عَلَاقَاتٌ مُحَرَّمَةٌ | يَنْهَى الْإِسْلَامُ عَنِ الْعَلَاقَةِ الْمُحَرَّمَةِ. | L'islam interdit les liaisons illicites.
+236 | famille | خِيَانَةٌ زَوْجِيَّةٌ | infidélité conjugale | n | B2 | khiyāna zawjiyya | - | كَانَتِ الْخِيَانَةُ الزَّوْجِيَّةُ سَبَبَ الطَّلَاقِ. | L'infidélité conjugale fut la cause du divorce.
+237 | famille | عَشِيقٌ | amant | n | B2 | ʿashīq | عُشَّاقٌ | ذَكَرَ الشَّاعِرُ عَشِيقَهُ فِي الْقَصِيدَةِ. | Le poète a évoqué son amant dans le poème.
+239 | famille | تَمَلُّكِيٌّ | possessif | adj | B2 | tamallukī | تَمَلُّكِيَّةٌ | يَتَصَرَّفُ الزَّوْجُ التَّمَلُّكِيُّ بِغَيْرَةٍ شَدِيدَةٍ. | Le mari possessif se comporte avec une jalousie extrême.
+262 | famille | عَلَاقَةٌ عَنْ بُعْدٍ | relation à distance | n | B2 | ʿalāqa ʿan buʿd | - | تَحْتَاجُ الْعَلَاقَةُ عَنْ بُعْدٍ إِلَى صَبْرٍ كَبِيرٍ. | Une relation à distance demande beaucoup de patience.
+264 | famille | زَوَاجٌ مُرَتَّبٌ | mariage arrangé | n | B2 | zawāj murattab | - | تَمَّ الزَّوَاجُ الْمُرَتَّبُ بِمُوَافَقَةِ الْعَرُوسَيْنِ. | Le mariage arrangé s'est fait avec l'accord des deux mariés.
+266 | famille | تَزَوَّجَ ثَانِيَةً | se remarier | expr | B2 | tazawwaja thāniyatan | - | تَزَوَّجَ الرَّجُلُ ثَانِيَةً بَعْدَ وَفَاةِ زَوْجَتِهِ. | L'homme s'est remarié après la mort de sa femme.

@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Langue et grammaire » (150 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Langue et grammaire » (191 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_LANGUE = themeArUnifie(
@@ -20,8 +20,8 @@ ar:frequence:tarjama | تَرْجَمَ | traduire | v | A2 | tarjama | يُتَ
 ar:frequence:khitab | خِطَابٌ | discours, lettre | n | A2 | khiṭāb | خِطَابَاتٌ | أَلْقَى الرَّئِيسُ خِطَابًا مُهِمًّا. | Le président a prononcé un discours important.
 ar:frequence:uslub | أُسْلُوبٌ | style, manière | n | A2 | uslūb | أَسَالِيبُ | أُسْلُوبُ الْكَاتِبِ سَهْلٌ وَجَمِيلٌ. | Le style de l'écrivain est simple et beau.
 ar:langue:qaida | قَاعِدَةٌ | règle | n | A2 | qāʿida | قَوَاعِدُ | هٰذِهِ قَاعِدَةٌ سَهْلَةٌ. | C'est une règle facile.
-ar:frequence:lughawiyy | لُغَوِيٌّ | linguistique | adj | A2 | lughawiyy | لُغَوِيَّةٌ | يَدْرُسُ الطَّالِبُ الْعُلُومَ اللُّغَوِيَّةَ. | L'étudiant étudie les sciences linguistiques.
-ar:langue:jumla | جُمْلَةٌ | phrase | n | A2 | jumla | جُمَلٌ | كَتَبَ الطَّالِبُ جُمْلَةً قَصِيرَةً. | L'élève a écrit une courte phrase.
+ar:frequence:lughawiyy | لُغَوِيٌّ | linguistique | adj | A2 | lughawī | لُغَوِيَّةٌ | يَدْرُسُ الطَّالِبُ الْعُلُومَ اللُّغَوِيَّةَ. | L'étudiant étudie les sciences linguistiques.
+ar:langue:jumla | جُمْلَةٌ | phrase ; totalité | n | A2 | jumla | جُمَلٌ | كَتَبَ الطَّالِبُ جُمْلَةً قَصِيرَةً. | L'élève a écrit une courte phrase.
 ar:langue:harf | حَرْفٌ | lettre ; particule (mot-outil sans sens propre) | n | A2 | ḥarf | حُرُوفٌ | الْأَلِفُ حَرْفٌ مِنْ حُرُوفِ الْهِجَاءِ. | L'alif est une lettre de l'alphabet.
 ar:frequence:madmun | مَضْمُونٌ | contenu | n | A2 | maḍmūn | مَضَامِينُ | مَضْمُونُ الرِّسَالَةِ سِرِّيٌّ. | Le contenu de la lettre est secret.
 ar:frequence:mustalah | مُصْطَلَحٌ | terme, expression technique | n | A2 | muṣṭalaḥ | مُصْطَلَحَاتٌ | هٰذَا مُصْطَلَحٌ عِلْمِيٌّ جَدِيدٌ. | C'est un nouveau terme scientifique.
@@ -47,7 +47,7 @@ ar:langue:al-ahruf-al-ula | الْأَحْرُفُ الْأُولَى | initiale
 ar:langue:ahruf-kabira | أَحْرُفٌ كَبِيرَةٌ | majuscules | n | A2 | aḥruf kabīra | - | اُكْتُبِ اسْمَكَ بِأَحْرُفٍ كَبِيرَةٍ. | Écris ton nom en majuscules.
 ar:langue:satr | سَطْرٌ | ligne (d'écriture) | n | A2 | saṭr | سُطُورٌ | اُكْتُبْ سَطْرًا وَاحِدًا عَنْ بَيْتِكَ. | Écris une seule ligne sur ta maison.
 ar:langue:khabar | خَبَرٌ | prédicat de la phrase nominale ; nouvelle | n | B1 | khabar | أَخْبَارٌ | الْخَبَرُ يُتِمُّ مَعْنَى الْمُبْتَدَأِ. | Le prédicat complète le sens du sujet.
-ar:langue:idafa | إِضَافَةٌ | annexion (lien entre deux noms, comme « livre de l'élève ») | n | B1 | iḍāfa | - | الْإِضَافَةُ تَرْبِطُ بَيْنَ اِسْمَيْنِ. | L'annexion relie deux noms.
+ar:langue:idafa | إِضَافَةٌ | annexion (lien entre deux noms, comme « livre de l'élève ») ; ajout, addition | n | B1 | iḍāfa | - | الْإِضَافَةُ تَرْبِطُ بَيْنَ اِسْمَيْنِ. | L'annexion relie deux noms.
 ar:langue:sifa | صِفَةٌ | adjectif qualificatif ; qualité | n | B1 | ṣifa | صِفَاتٌ | الصِّفَةُ تُوَافِقُ مَا قَبْلَهَا فِي الْجِنْسِ وَالْعَدَدِ. | L'adjectif s'accorde avec ce qui le précède en genre et en nombre.
 ar:langue:fail | فَاعِلٌ | sujet du verbe (celui qui fait l'action) | n | B1 | fāʿil | - | مَنْ فَعَلَ الْفِعْلَ فَهُوَ الْفَاعِلُ. | Celui qui accomplit l'action est le sujet du verbe.
 ar:langue:nahw | نَحْوٌ | grammaire (syntaxe) | n | B1 | naḥw | - | نَدْرُسُ النَّحْوَ كُلَّ يَوْمٍ. | Nous étudions la grammaire chaque jour.
@@ -66,8 +66,8 @@ ar:frequence:sard | سَرْدٌ | narration | n | B1 | sard | - | يُعْجِ�
 ar:frequence:mufassal | مُفَصَّلٌ | détaillé | adj | B1 | mufaṣṣal | مُفَصَّلَةٌ · مُفَصَّلُونَ | كَتَبَ الْمُحَاسِبُ تَقْرِيرًا مُفَصَّلًا. | Le comptable a rédigé un rapport détaillé.
 ar:frequence:khatima | خَاتِمَةٌ | conclusion | n | B1 | khātima | خَوَاتِمُ | اِقْرَأْ خَاتِمَةَ الْكِتَابِ. | Lis la conclusion du livre.
 ar:frequence:dalala | دَلَالَةٌ | signification, indication | n | B1 | dalāla | دَلَالَاتٌ | مَا دَلَالَةُ هٰذِهِ الْكَلِمَةِ؟ | Quelle est la signification de ce mot ?
-ar:frequence:kayfiyya | كَيْفِيَّةٌ | manière, qualité | n | B1 | kayfiyya | كَيْفِيَّاتٌ | شَرَحَ الْمُعَلِّمُ كَيْفِيَّةَ الْوُضُوءِ. | Le maître a expliqué la manière de faire les ablutions.
-ar:frequence:tarkib | تَرْكِيبٌ | composition, structure | n | B1 | tarkīb | تَرَاكِيبُ | دَرَسْنَا تَرْكِيبَ الْجُمْلَةِ الْعَرَبِيَّةِ. | Nous avons étudié la structure de la phrase arabe.
+ar:frequence:kayfiyya | كَيْفِيَّةٌ | manière, qualité ; modalité | n | B1 | kayfiyya | كَيْفِيَّاتٌ | شَرَحَ الْمُعَلِّمُ كَيْفِيَّةَ الْوُضُوءِ. | Le maître a expliqué la manière de faire les ablutions.
+ar:frequence:tarkib | تَرْكِيبٌ | composition, structure ; synthèse (chimique) | n | B1 | tarkīb | تَرَاكِيبُ | دَرَسْنَا تَرْكِيبَ الْجُمْلَةِ الْعَرَبِيَّةِ. | Nous avons étudié la structure de la phrase arabe.
 ar:frequence:sigha | صِيغَةٌ | forme, formule | n | B1 | ṣīgha | صِيَغٌ | كَتَبَ الْمُعَلِّمُ صِيغَةَ الْفِعْلِ عَلَى السَّبُّورَةِ. | Le professeur a écrit la forme du verbe au tableau.
 ar:frequence:nida | نِدَاءٌ | appel | n | B1 | nidāʾ | نِدَاءَاتٌ | سَمِعْنَا نِدَاءَ الْمُؤَذِّنِ لِلصَّلَاةِ. | Nous avons entendu l'appel du muezzin à la prière.
 ar:langue:hamza | هَمْزَةٌ | hamza (coup de glotte) | n | B1 | hamza | هَمَزَاتٌ | تُكْتَبُ الْهَمْزَةُ عَلَى الْأَلِفِ أَوْ تَحْتَهُ. | La hamza s'écrit sur l'alif ou sous lui.
@@ -108,6 +108,8 @@ ar:langue:lahiqa | لَاحِقَةٌ | suffixe | n | B1 | lāḥiqa | لَوَ�
 ar:langue:alamat-al-istifham | عَلَامَةُ الِاسْتِفْهَامِ | point d'interrogation | n | B1 | ʿalāmat al-istifhām | - | تَأْتِي عَلَامَةُ الِاسْتِفْهَامِ فِي آخِرِ السُّؤَالِ. | Le point d'interrogation vient à la fin de la question.
 ar:langue:adat-at-tarif | أَدَاةُ التَّعْرِيفِ | article défini | n | B1 | adāt at-taʿrīf | - | الْأَلِفُ وَاللَّامُ هُمَا أَدَاةُ التَّعْرِيفِ فِي الْعَرَبِيَّةِ. | L'alif et le lām forment l'article défini en arabe.
 ar:langue:fil-amr | فِعْلُ أَمْرٍ | impératif | n | B1 | fiʿl amr | أَفْعَالُ أَمْرٍ | اُكْتُبْ وَاقْرَأْ فِعْلَا أَمْرٍ. | « Écris » et « lis » sont des verbes à l'impératif.
+ar:langue:mufradat | مُفْرَدَاتٌ | vocabulaire | n | B1 | mufradāt | - | أَحْفَظُ مُفْرَدَاتٍ جَدِيدَةً كُلَّ يَوْمٍ. | J'apprends de nouveaux mots chaque jour.
+ar:langue:sual-sari | سُؤَالٌ سَرِيعٌ | petite question, question rapide | n | B1 | suʾāl sarīʿ | أَسْئِلَةٌ سَرِيعَةٌ | عِنْدِي سُؤَالٌ سَرِيعٌ. | J'ai une petite question.
 ar:pensee:mana | مَعْنًى | sens, signification | n | B2 | maʿnā | مَعَانٍ | مَا مَعْنَى هٰذِهِ الْكَلِمَةِ؟ | Quel est le sens de ce mot ?
 ar:frequence:abjadiyya | أَبْجَدِيَّةٌ | alphabet | n | B2 | abjadiyya | أَبْجَدِيَّاتٌ | الْأَبْجَدِيَّةُ الْعَرَبِيَّةُ فِيهَا ثَمَانٍ وَعِشْرُونَ حَرْفًا. | L'alphabet arabe compte vingt-huit lettres.
 ar:frequence:muradif | مُرَادِفٌ | synonyme | n | B2 | murādif | مُرَادِفَاتٌ | ذَكَرَ الْمُعَلِّمُ مُرَادِفًا لِكَلِمَةِ جَمِيلٍ. | Le professeur a cité un synonyme du mot beau.
@@ -135,6 +137,12 @@ ar:langue:nuqtatan-rasiyyatan | نُقْطَتَانِ رَأْسِيَّتَا�
 ar:langue:sharta | شَرْطَةٌ | trait d'union, tiret | n | B2 | sharṭa | شَرَطَاتٌ | كَتَبَ الْمُعَلِّمُ شَرْطَةً بَيْنَ الْكَلِمَتَيْنِ. | Le professeur a écrit un trait d'union entre les deux mots.
 ar:langue:khatt-mail | خَطٌّ مَائِلٌ | italique | n | B2 | khaṭṭ māʾil | - | كُتِبَ الْعُنْوَانُ بِخَطٍّ مَائِلٍ. | Le titre est écrit en italique.
 ar:langue:istithna | اِسْتِثْنَاءٌ | exception | n | B2 | istithnāʾ | اِسْتِثْنَاءَاتٌ | لِكُلِّ قَاعِدَةٍ اسْتِثْنَاءٌ. | Chaque règle a son exception.
+ar:langue:al-mutakallim | الْمُتَكَلِّمُ | première personne (celui qui parle) | n | B2 | al-mutakallim | - | ضَمِيرُ الْمُتَكَلِّمِ هُوَ «أَنَا». | Le pronom de la première personne est « moi ».
+ar:langue:al-mukhatab | الْمُخَاطَبُ | deuxième personne (celui à qui l'on parle) | n | B2 | al-mukhāṭab | - | ضَمِيرُ الْمُخَاطَبِ هُوَ «أَنْتَ». | Le pronom de la deuxième personne est « toi ».
+ar:langue:al-ghaib | الْغَائِبُ | troisième personne (celui dont on parle) | n | B2 | al-ghāʾib | - | ضَمِيرُ الْغَائِبِ هُوَ «هُوَ». | Le pronom de la troisième personne est « lui ».
+ar:langue:sharta-maila | شَرْطَةٌ مَائِلَةٌ | barre oblique | n | B2 | sharṭa māʾila | - | اُكْتُبْ شَرْطَةً مَائِلَةً بَيْنَ الْكَلِمَتَيْنِ. | Écris une barre oblique entre les deux mots.
+ar:langue:al-urdiyya | الْأُرْدِيَّةُ | ourdou | n | B2 | al-urdiyya | - | يَتَكَلَّمُ كَثِيرٌ مِنَ النَّاسِ فِي بَاكِسْتَانَ الْأُرْدِيَّةَ. | Beaucoup de gens parlent l'ourdou au Pakistan.
+ar:langue:ratana | رَطَانَةٌ | jargon | n | B2 | raṭāna | - | لَا أَفْهَمُ الرَّطَانَةَ الَّتِي يَسْتَعْمِلُهَا الْأَطِبَّاءُ. | Je ne comprends pas le jargon des médecins.
 ar:frequence:iqtabasa | اِقْتَبَسَ | citer, emprunter | v | C1 | iqtabasa | يَقْتَبِسُ · اِقْتِبَاسٌ | اِقْتَبَسَ الْكَاتِبُ جُمْلَةً مِنْ كِتَابٍ قَدِيمٍ. | L'auteur a cité une phrase d'un vieux livre.
 ar:frequence:istiara | اِسْتِعَارَةٌ | métaphore | n | C1 | istiʿāra | اِسْتِعَارَاتٌ | فِي الْقَصِيدَةِ اسْتِعَارَةٌ جَمِيلَةٌ. | Il y a une belle métaphore dans le poème.
 ar:frequence:majaz | مَجَازٌ | sens figuré | n | C1 | majāz | - | هٰذَا اللَّفْظُ مَجَازٌ وَلَيْسَ حَقِيقَةً. | Ce mot est employé au sens figuré et non au sens propre.
@@ -148,14 +156,47 @@ ar:langue:jinas | جِنَاسٌ | paronomase (mots de sonorités voisines) | n 
 ar:langue:inghimas | اِنْغِمَاسٌ | immersion | n | C1 | inghimās | - | الِانْغِمَاسُ فِي اللُّغَةِ يُسَرِّعُ التَّعَلُّمَ. | L'immersion dans la langue accélère l'apprentissage.
 ar:langue:tanghim | تَنْغِيمٌ | intonation | n | C1 | tanghīm | - | يَتَغَيَّرُ مَعْنَى الْجُمْلَةِ بِتَغَيُّرِ التَّنْغِيمِ. | Le sens de la phrase change avec l'intonation.
 ar:langue:siyaqi | سِيَاقِيٌّ | contextuel | adj | C1 | siyāqī | سِيَاقِيَّةٌ | لِلْكَلِمَةِ مَعْنًى سِيَاقِيٌّ يَتَغَيَّرُ مِنْ جُمْلَةٍ إِلَى أُخْرَى. | Le mot a un sens contextuel qui change d'une phrase à l'autre.
+ar:langue:ithbati | إِثْبَاتِيٌّ | affirmatif | adj | C1 | ithbātī | إِثْبَاتِيَّةٌ | هٰذِهِ جُمْلَةٌ إِثْبَاتِيَّةٌ وَلَيْسَتْ مَنْفِيَّةً. | C'est une phrase affirmative et non négative.
+ar:langue:mutaadd | مُتَعَدٍّ | transitif (verbe qui a un complément d'objet) | adj | C1 | mutaʿadd | - | الْفِعْلُ «كَتَبَ» فِعْلٌ مُتَعَدٍّ. | Le verbe « écrire » est un verbe transitif.
+ar:langue:ilm-al-mustalah | عِلْمُ الْمُصْطَلَحِ | terminologie | n | C1 | ʿilm al-muṣṭalaḥ | - | يَهْتَمُّ عِلْمُ الْمُصْطَلَحِ بِالْمَصْطَلَحَاتِ الْعِلْمِيَّةِ. | La terminologie s'occupe des termes scientifiques.
+ar:langue:sharti | شَرْطِيٌّ | conditionnel | adj | C1 | sharṭī | شَرْطِيَّةٌ · شَرْطِيُّونَ | «إِنْ» أَدَاةٌ شَرْطِيَّةٌ. | « Si » est une particule conditionnelle.
+ar:langue:ishtiqaq | اِشْتِقَاقٌ | dérivation, étymologie | n | C1 | ishtiqāq | - | يَدْرُسُ عِلْمُ الِاشْتِقَاقِ أَصْلَ الْكَلِمَاتِ. | La science de la dérivation étudie l'origine des mots.
+ar:langue:mujam-al-muradifat | مُعْجَمُ الْمُرَادِفَاتِ | dictionnaire des synonymes | n | C1 | muʿjam al-murādifāt | - | أَسْتَعِينُ بِمُعْجَمِ الْمُرَادِفَاتِ عِنْدَ الْكِتَابَةِ. | Je me sers du dictionnaire des synonymes quand j'écris.
+ar:langue:talaub-bi-l-alfaz | تَلَاعُبٌ بِالْأَلْفَاظِ | jeu de mots | n | C1 | talāʿub bi-l-alfāẓ | - | أَضْحَكَنَا الشَّاعِرُ بِتَلَاعُبٍ لَطِيفٍ بِالْأَلْفَاظِ. | Le poète nous a fait rire par un joli jeu de mots.
+ar:langue:maqruiyya | مَقْرُوئِيَّةٌ | lisibilité | n | C1 | maqrūʾiyya | - | تَتَوَقَّفُ مَقْرُوئِيَّةُ النَّصِّ عَلَى وُضُوحِ خَطِّهِ. | La lisibilité du texte dépend de la clarté de son écriture.
+ar:langue:tadhyil | تَذْيِيلٌ | post-scriptum, ajout en fin de texte | n | C1 | tadhyīl | تَذْيِيلَاتٌ | أَضَافَ الْكَاتِبُ تَذْيِيلًا قَصِيرًا إِلَى الرِّسَالَةِ. | L'auteur a ajouté un court post-scriptum à la lettre.
+ar:langue:taltif | تَلْطِيفٌ | euphémisme, atténuation | n | C1 | talṭīf | - | قَوْلُهُ إِنَّ الْوَضْعَ صَعْبٌ تَلْطِيفٌ لِلْحَقِيقَةِ. | Dire que la situation est difficile est un euphémisme.
+ar:langue:nukta-baria | نُكْتَةٌ بَارِعَةٌ | bon mot, trait d'esprit | n | C1 | nukta bāriʿa | - | أَضْحَكَنَا الْمُحَاضِرُ بِنُكْتَةٍ بَارِعَةٍ. | Le conférencier nous a fait rire par un trait d'esprit.
+ar:langue:al-aramiyya | الْآرَامِيَّةُ | araméen | n | C1 | al-ārāmiyya | - | الْآرَامِيَّةُ لُغَةٌ سَامِيَّةٌ قَدِيمَةٌ. | L'araméen est une ancienne langue sémitique.
 ar:frequence:kinaya | كِنَايَةٌ | métonymie, allusion | n | C2 | kināya | كِنَايَاتٌ | هٰذِهِ الْعِبَارَةُ كِنَايَةٌ عَنِ الْكَرَمِ. | Cette expression est une allusion à la générosité.
 ar:frequence:saj | سَجْعٌ | prose rimée | n | C2 | sajʿ | - | كَلَامُ الْخَطِيبِ مَلِيءٌ بِالسَّجْعِ. | Le discours de l'orateur est plein de prose rimée.
 ar:frequence:rakik | رَكِيكٌ | faible, maladroit | adj | C2 | rakīk | رَكِيكَةٌ | عِبَارَاتُهُ رَكِيكَةٌ وَأَخْطَاؤُهُ كَثِيرَةٌ. | Ses phrases sont maladroites et ses fautes nombreuses.
-ar:frequence:ayiyy | عَيِيٌّ | maladroit à parler | adj | C2 | ʿayiyy | عَيِيَّةٌ · أَعِيَاءُ | الْخَطِيبُ لَيْسَ عَيِيًّا فَهُوَ يَتَكَلَّمُ بِطَلَاقَةٍ. | L'orateur n'est pas maladroit à parler : il s'exprime avec aisance.
+ar:frequence:ayiyy | عَيِيٌّ | maladroit à parler | adj | C2 | ʿayī | عَيِيَّةٌ · أَعِيَاءُ | الْخَطِيبُ لَيْسَ عَيِيًّا فَهُوَ يَتَكَلَّمُ بِطَلَاقَةٍ. | L'orateur n'est pas maladroit à parler : il s'exprime avec aisance.
 ar:langue:nat | نَعْتٌ | épithète, adjectif qualificatif | n | C2 | naʿt | نُعُوتٌ | تُسَمَّى الصِّفَةُ بَعْدَ الِاسْمِ نَعْتًا. | L'adjectif placé après le nom s'appelle une épithète.
 ar:langue:istilahi | اِصْطِلَاحِيٌّ | conventionnel, idiomatique | adj | C2 | iṣṭilāḥī | اِصْطِلَاحِيَّةٌ | هٰذَا مَعْنًى اِصْطِلَاحِيٌّ لَا حَرْفِيٌّ. | C'est un sens conventionnel et non un sens littéral.
 ar:langue:mushtaqq | مُشْتَقٌّ | dérivé | n | C2 | mushtaqq | مُشْتَقَّاتٌ | اِسْمُ الْفَاعِلِ مِنَ الْمُشْتَقَّاتِ. | Le participe actif fait partie des dérivés.
 ar:langue:idraj | إِدْرَاجٌ | insertion, inscription | n | C2 | idrāj | - | تَمَّ إِدْرَاجُ الْكَلِمَةِ الْجَدِيدَةِ فِي الْمُعْجَمِ. | Le nouveau mot a été inséré dans le dictionnaire.
 ar:langue:salasa | سَلَاسَةٌ | fluidité, aisance | n | C2 | salāsa | - | يَتَمَيَّزُ أُسْلُوبُهُ بِالسَّلَاسَةِ. | Son style se distingue par sa fluidité.
+ar:langue:dalali | دَلَالِيٌّ | sémantique | adj | C2 | dalālī | دَلَالِيَّةٌ · دَلَالِيُّونَ | يَدْرُسُ الْبَاحِثُ التَّغَيُّرَ الدَّلَالِيَّ لِلْكَلِمَاتِ. | Le chercheur étudie l'évolution sémantique des mots.
+ar:langue:dalala-mujamiyya | دَلَالَةٌ مُعْجَمِيَّةٌ | dénotation, sens du dictionnaire | n | C2 | dalāla muʿjamiyya | دَلَالَاتٌ مُعْجَمِيَّةٌ | لِلْكَلِمَةِ دَلَالَةٌ مُعْجَمِيَّةٌ وَدَلَالَةٌ إِيحَائِيَّةٌ. | Le mot a une dénotation et une connotation.
+ar:langue:dalala-ihaiyya | دَلَالَةٌ إِيحَائِيَّةٌ | connotation | n | C2 | dalāla īḥāʾiyya | دَلَالَاتٌ إِيحَائِيَّةٌ | تَحْمِلُ هٰذِهِ الْكَلِمَةُ دَلَالَةً إِيحَائِيَّةً سَلْبِيَّةً. | Ce mot porte une connotation négative.
+ar:langue:istifhami | اِسْتِفْهَامِيٌّ | interrogatif | adj | C2 | istifhāmī | اِسْتِفْهَامِيَّةٌ · اِسْتِفْهَامِيُّونَ | تَبْدَأُ الْجُمْلَةُ الِاسْتِفْهَامِيَّةُ بِأَدَاةٍ. | La phrase interrogative commence par un mot interrogatif.
+ar:langue:mutaaddid-al-maqati | مُتَعَدِّدُ الْمَقَاطِعِ | polysyllabique | adj | C2 | mutaʿaddid al-maqāṭiʿ | مُتَعَدِّدَةُ الْمَقَاطِعِ | يَتَعَلَّمُ الطِّفْلُ نُطْقَ الْكَلِمَةِ الْمُتَعَدِّدَةِ الْمَقَاطِعِ. | L'enfant apprend à prononcer le mot polysyllabique.
+ar:langue:mudawwana-lughawiyya | مُدَوَّنَةٌ لُغَوِيَّةٌ | corpus (de textes) | n | C2 | mudawwana lughawiyya | مُدَوَّنَاتٌ لُغَوِيَّةٌ | يَبْنِي الْبَاحِثُونَ مُدَوَّنَةً لُغَوِيَّةً ضَخْمَةً. | Les chercheurs construisent un énorme corpus linguistique.
+ar:langue:nassi | نَصِّيٌّ | textuel | adj | C2 | naṣṣī | نَصِّيَّةٌ · نَصِّيُّونَ | أَجْرَى الطَّالِبُ تَحْلِيلًا نَصِّيًّا لِلْقَصِيدَةِ. | L'étudiant a fait une analyse textuelle du poème.
+ar:langue:lugha-mahalliyya | لُغَةٌ مَحَلِّيَّةٌ | langue vernaculaire, langue locale | n | C2 | lugha maḥalliyya | لُغَاتٌ مَحَلِّيَّةٌ | يَتَحَدَّثُ أَهْلُ الْقَرْيَةِ لُغَةً مَحَلِّيَّةً فِي الْبَيْتِ. | Les villageois parlent une langue vernaculaire à la maison.
+ar:langue:tasrif | تَصْرِيفٌ | flexion (conjugaison, déclinaison), inflexion | n | C2 | taṣrīf | تَصْرِيفَاتٌ | يَتَعَلَّمُ الطُّلَّابُ تَصْرِيفَ الْأَفْعَالِ فِي الْعَرَبِيَّةِ. | Les élèves apprennent la flexion des verbes en arabe.
+ar:langue:fil-mutawi | فِعْلٌ مُطَاوِعٌ | verbe réfléchi (moyen), verbe exprimant l'effet de l'action | n | C2 | fiʿl muṭāwiʿ | أَفْعَالٌ مُطَاوِعَةٌ | اِنْكَسَرَ فِعْلٌ مُطَاوِعٌ لِلْفِعْلِ كَسَرَ. | Inkasara est le verbe réfléchi de kasara.
+ar:langue:maqula | مَقُولَةٌ | maxime, citation | n | C2 | maqūla | مَقُولَاتٌ | كَتَبَ الطَّالِبُ مَقُولَةً مَشْهُورَةً عَلَى السَّبُّورَةِ. | L'élève a écrit une maxime célèbre au tableau.
+ar:langue:tarid | تَعْرِيضٌ | insinuation, sous-entendu | n | C2 | taʿrīḍ | - | فَهِمْتُ التَّعْرِيضَ فِي كَلَامِهِ. | J'ai compris l'insinuation dans ses paroles.
+ar:langue:taltifi | تَلْطِيفِيٌّ | euphémique | adj | C2 | talṭīfī | تَلْطِيفِيَّةٌ · تَلْطِيفِيُّونَ | قَالَ الْوَزِيرُ تَعْبِيرًا تَلْطِيفِيًّا عَنِ الْأَزْمَةِ. | Le ministre a employé une expression euphémique pour parler de la crise.
+ar:langue:qawl-mathur | قَوْلٌ مَأْثُورٌ | adage, dicton transmis | n | C2 | qawl maʾthūr | أَقْوَالٌ مَأْثُورَةٌ | يَحْفَظُ جَدِّي أَقْوَالًا مَأْثُورَةً كَثِيرَةً. | Mon grand-père connaît par cœur beaucoup d'adages.
+ar:langue:taqri | تَقْرِيعٌ | réprimande cinglante, invectives | n | C2 | taqrīʿ | - | تَلَقَّى الْمَسْؤُولُ تَقْرِيعًا شَدِيدًا مِنَ الصَّحَافَةِ. | Le responsable a essuyé une vive réprimande de la presse.
+ar:langue:kalam-ladhi | كَلَامٌ لَاذِعٌ | propos venimeux, vitriol | n | C2 | kalām lādhiʿ | - | جَرَحَنِي كَلَامُهُ اللَّاذِعُ أَمَامَ الْجَمِيعِ. | Ses propos venimeux m'ont blessé devant tout le monde.
+ar:langue:tasmiya-khatia | تَسْمِيَةٌ خَاطِئَةٌ | appellation impropre | n | C2 | tasmiya khāṭiʾa | - | هٰذِهِ تَسْمِيَةٌ خَاطِئَةٌ لَا تَصِفُ الْوَاقِعَ. | C'est une appellation impropre qui ne décrit pas la réalité.
+ar:langue:sayl-min-al-kalam | سَيْلٌ مِنَ الْكَلَامِ | tirade, flot de paroles | n | C2 | sayl min al-kalām | - | اِنْهَالَ عَلَيْنَا سَيْلٌ مِنَ الْكَلَامِ. | Un flot de paroles s'est déversé sur nous.
+ar:langue:qaima-tawila | قَائِمَةٌ طَوِيلَةٌ | litanie, longue énumération | n | C2 | qāʾima ṭawīla | قَوَائِمُ طَوِيلَةٌ | قَدَّمَ الطَّالِبُ قَائِمَةً طَوِيلَةً مِنَ الْأَعْذَارِ. | L'élève a présenté une litanie d'excuses.
+ar:langue:ijaz | إِيجَازٌ | brièveté, concision | n | C2 | ījāz | - | يُعْجِبُنِي إِيجَازُ أُسْلُوبِهِ. | J'aime la concision de son style.
+ar:langue:tibaq | طِبَاقٌ | antithèse, opposition (figure de rhétorique) | n | C2 | ṭibāq | - | فِي الْآيَةِ طِبَاقٌ بَيْنَ اللَّيْلِ وَالنَّهَارِ. | Il y a dans le verset une antithèse entre la nuit et le jour.
 `,
 );

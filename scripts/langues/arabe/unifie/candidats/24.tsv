@@ -1,0 +1,351 @@
+n	français	nature	niveau	thème anglais	anglais
+1275	sentimentalisme	n	C2	emotions	sentimentality
+1276	ambivalence	n	C2	emotions	ambivalence
+1281	se mettre à pleurer (pour attendrir)	expr	C2	emotions	turn on the waterworks
+1283	irritabilité	n	C2	emotions	irritability
+1284	hilarité	n	C2	emotions	hilarity
+8405	radiateur	n	A2	energie	radiator
+8406	brancher	expr	A2	energie	to plug in
+8428	chaudière	n	B1	energie	boiler
+8432	solaire	adj	B1	energie	solar
+8439	gaspiller de l'énergie	expr	B1	energie	to waste energy
+8444	ampoule LED	n	B1	energie	LED bulb
+8461	batterie externe	n	B1	energie	power bank
+8511	LED, diode	n	B1	energie	LED
+8469	basse consommation	adj	B2	energie	low-energy
+8480	énergie renouvelable	n	B2	energie	renewable energy
+8488	panne de courant (US)	n	B2	energie	power outage
+8493	kilowattheure	n	B2	energie	kilowatt-hour
+8497	boîte à fusibles	n	B2	energie	fuse box
+8523	véhicule électrique	n	B2	energie	electric vehicle
+8524	kilométrage	n	B2	energie	mileage
+8525	chevaux (puissance)	n	B2	energie	horsepower
+8531	heures creuses	adj	B2	energie	off-peak
+8395	hydroélectrique	adj	C1	energie	hydroelectric
+8396	géothermique	adj	C1	energie	geothermal
+8397	biomasse	n	C1	energie	biomass
+8410	kilowatt	n	C1	energie	kilowatt
+8413	sans carbone	adj	C1	energie	carbon-free
+8414	hydrogène	n	C1	energie	hydrogen
+8416	marémoteur	adj	C1	energie	tidal
+8419	turbine	n	C1	energie	turbine
+8422	veille	n	C1	energie	standby
+8426	pompe à chaleur	n	C1	energie	heat pump
+8442	rationner	v	C1	energie	to ration
+8447	réacteur nucléaire	n	C1	energie	nuclear reactor
+8448	uranium	n	C1	energie	uranium
+8449	déchets radioactifs	n	C1	energie	radioactive waste
+8456	hydroélectricité	n	C1	energie	hydropower
+8457	transition énergétique	n	C1	energie	energy transition
+8467	autonome	adj	C1	energie	self-sufficient
+8468	hors réseau	adj	C1	energie	off-grid
+8476	réacteur	n	C1	energie	reactor
+8477	biogaz	n	C1	energie	biogas
+8479	énergie houlomotrice	n	C1	energie	wave power
+8483	fracturation hydraulique	n	C1	energie	fracking
+8489	réseau électrique national	n	C1	energie	national grid
+8495	courant alternatif	n	C1	energie	alternating current
+8502	boudin de porte	n	C1	energie	draught excluder
+8514	indépendance énergétique	n	C1	energie	energy independence
+8515	sécurité énergétique	n	C1	energie	energy security
+8519	retombées (radioactives)	n	C1	energie	fallout
+8521	stockage de l'énergie	n	C1	energie	energy storage
+8526	combustion	n	C1	energie	combustion
+8527	électricité statique	n	C1	energie	static
+8529	électrocuter	v	C1	energie	to electrocute
+8534	énergie cinétique	n	C1	energie	kinetic energy
+8535	énergie potentielle	n	C1	energie	potential energy
+8539	pétrole lampant, paraffine	n	C1	energie	paraffin
+8540	kérosène	n	C1	energie	kerosene
+8542	précarité énergétique	n	C1	energie	energy poverty
+8543	énergivore	adj	C1	energie	power-hungry
+8556	gisement de gaz	n	C1	energie	gas field
+8453	gaz de schiste	n	C2	energie	shale gas
+8490	réseau intelligent	n	C2	energie	smart grid
+8513	décarbonation	n	C2	energie	decarbonisation
+8516	plutonium	n	C2	energie	plutonium
+8520	démantèlement	n	C2	energie	decommissioning
+8532	photovoltaïque	adj	C2	energie	photovoltaic
+8533	onduleur	n	C2	energie	inverter
+8545	éthanol	n	C2	energie	ethanol
+8546	hydrocarbure	n	C2	energie	hydrocarbon
+8548	tonnage	n	C2	energie	tonnage
+8549	dessalement	n	C2	energie	desalination
+8550	octane	n	C2	energie	octane
+15190	pourquoi pas	expr	A1	expressions	why not
+15192	c'est une bonne idée	expr	A1	expressions	that's a good idea
+15193	allons-y, on y va	expr	A1	expressions	let's go
+14472	par cœur	expr	A2	expressions	by heart
+14496	le temps passe vite	expr	A2	expressions	time flies
+14516	changer d'avis	expr	A2	expressions	change your mind
+14518	faire de son mieux	expr	A2	expressions	do your best
+14536	faire attention à	expr	A2	expressions	pay attention to
+14541	participer à	expr	A2	expressions	take part in
+14545	c'est à toi de voir	expr	A2	expressions	up to you
+14563	peu importe	expr	A2	expressions	never mind
+14564	pas question	expr	A2	expressions	no way
+14565	pas de souci	expr	A2	expressions	no worries
+14566	en route	expr	A2	expressions	on the way
+14568	prends ton temps	expr	A2	expressions	take your time
+14569	c'est la vie	expr	A2	expressions	that's life
+14570	quel dommage	expr	A2	expressions	what a pity
+14692	ouais	adv	A2	expressions	yeah
+14782	pas à pas	expr	A2	expressions	step by step
+15009	n'avoir aucune idée	expr	A2	expressions	have no idea
+15184	ça dépend	expr	A2	expressions	it depends
+15185	je crois, je pense que oui	expr	A2	expressions	I think so
+15186	je ne crois pas	expr	A2	expressions	I don't think so
+15187	j'espère bien	expr	A2	expressions	I hope so
+15188	j'espère que non	expr	A2	expressions	I hope not
+15191	ça me va, ça marche	expr	A2	expressions	sounds good
+15203	une pomme par jour éloigne le médecin	expr	A2	expressions	an apple a day keeps the doctor away
+15214	le rire est le meilleur des remèdes	expr	A2	expressions	laughter is the best medicine
+15237	par accident, sans le faire exprès	adv	A2	expressions	by accident
+15240	en commun	adv	A2	expressions	in common
+15243	en difficulté ; qui a des ennuis	adj	A2	expressions	in trouble
+15246	à la main	adv	A2	expressions	by hand
+15253	malchance	n	A2	expressions	bad luck
+14442	briser la glace	expr	B1	expressions	break the ice
+14455	mieux vaut tard que jamais	expr	B1	expressions	better late than never
+14467	rappeler quelque chose	expr	B1	expressions	ring a bell
+14494	c'est en forgeant qu'on devient forgeron	expr	B1	expressions	practice makes perfect
+14495	plus facile à dire qu'à faire	expr	B1	expressions	easier said than done
+14498	l'argent ne tombe pas du ciel	expr	B1	expressions	money doesn't grow on trees
+14499	mieux vaut prévenir que guérir	expr	B1	expressions	better safe than sorry
+14501	deux avis valent mieux qu'un	expr	B1	expressions	two heads are better than one
+14521	donner un coup de main	expr	B1	expressions	give someone a hand
+14525	perdre le contact	expr	B1	expressions	lose touch
+14527	occupe-toi de tes affaires	expr	B1	expressions	mind your own business
+14528	pas étonnant	expr	B1	expressions	no wonder
+14542	plus on est de fous, plus on rit	expr	B1	expressions	the more, the merrier
+14544	sous pression	expr	B1	expressions	under pressure
+14549	tout à coup	expr	B1	expressions	all of a sudden
+14550	à première vue, au premier regard	expr	B1	expressions	at first sight
+14559	une grosse affaire, quelque chose d'important	expr	B1	expressions	a big deal
+14562	avoir du sens	expr	B1	expressions	make sense
+14567	jusqu'à présent	expr	B1	expressions	so far
+14571	on ne sait jamais	expr	B1	expressions	you never know
+14573	en attendant	expr	B1	expressions	in the meantime
+14576	de temps à autre	expr	B1	expressions	now and then
+14579	çà et là	expr	B1	expressions	here and there
+14581	calme et tranquillité	expr	B1	expressions	peace and quiet
+14582	avantages et inconvénients	expr	B1	expressions	pros and cons
+14593	croisons les doigts	expr	B1	expressions	fingers crossed
+14594	tenter le coup	expr	B1	expressions	give it a try
+14596	marché conclu	expr	B1	expressions	it's a deal
+14597	continue comme ça	expr	B1	expressions	keep it up
+14598	rien de grave	expr	B1	expressions	no big deal
+14628	pas grave, pas une affaire	expr	B1	expressions	not a big deal
+14693	face à face, en personne	expr	B1	expressions	face to face
+14756	croiser les doigts	expr	B1	expressions	keep your fingers crossed
+14767	le monde est petit	expr	B1	expressions	it's a small world
+14787	perte de temps	expr	B1	expressions	waste of time
+14810	petit à petit	expr	B1	expressions	little by little
+14843	attendre de voir	expr	B1	expressions	wait and see
+14850	ça fait longtemps !	expr	B1	expressions	long time no see
+14883	voir le bon côté des choses	expr	B1	expressions	look on the bright side
+14925	comme prévu	expr	B1	expressions	according to plan
+14983	se sentir chez soi	expr	B1	expressions	feel at home
+15076	côte à côte	expr	B1	expressions	side by side
+15090	on n'est jamais si bien que chez soi	expr	B1	expressions	there's no place like home
+15172	lentement mais sûrement	expr	B1	expressions	slowly but surely
+15177	ceci et cela, un peu de tout	expr	B1	expressions	this and that
+15179	de la tête aux pieds	expr	B1	expressions	from head to toe
+15180	du début à la fin	expr	B1	expressions	from start to finish
+15189	je crains que non, malheureusement non	expr	B1	expressions	I'm afraid not
+15201	serrés comme des sardines	expr	B1	expressions	packed like sardines
+15202	une image vaut mille mots	expr	B1	expressions	a picture is worth a thousand words
+15205	silencieux comme une souris	expr	B1	expressions	as quiet as a mouse
+15209	les grands esprits se rencontrent	expr	B1	expressions	great minds think alike
+15210	on est chez soi là où sont ceux qu'on aime	expr	B1	expressions	home is where the heart is
+15211	l'honnêteté paie toujours	expr	B1	expressions	honesty is the best policy
+15218	Paris ne s'est pas fait en un jour	expr	B1	expressions	Rome wasn't built in a day
+15224	toutes les bonnes choses ont une fin	expr	B1	expressions	all good things must come to an end
+15227	il ne faut pas remettre au lendemain ce qu'on peut faire le jour même	expr	B1	expressions	don't put off until tomorrow what you can do today
+15228	premier arrivé, premier servi	expr	B1	expressions	first come, first served
+15229	tout vient à point à qui sait attendre	expr	B1	expressions	good things come to those who wait
+15238	en personne	adv	B1	expressions	in person
+15239	hors de contrôle	adj	B1	expressions	out of control
+15242	dans le passage, qui gêne	adv	B1	expressions	in the way
+14443	patraque	expr	B2	expressions	under the weather
+14444	coûter les yeux de la tête	expr	B2	expressions	cost an arm and a leg
+14445	tous les trente-six du mois	expr	B2	expressions	once in a blue moon
+14447	la balle est dans ton camp	expr	B2	expressions	the ball is in your court
+14448	tourner autour du pot	expr	B2	expressions	beat around the bush
+14450	s'arrêter là (pour aujourd'hui)	expr	B2	expressions	call it a day
+14452	avoir la frousse, se dégonfler	expr	B2	expressions	get cold feet
+14453	faire d'une pierre deux coups	expr	B2	expressions	kill two birds with one stone
+14456	sur la même longueur d'onde	expr	B2	expressions	on the same page
+14457	quand les poules auront des dents	expr	B2	expressions	when pigs fly
+14458	faire marcher quelqu'un	expr	B2	expressions	pull someone's leg
+14459	une goutte d'eau dans la mer	expr	B2	expressions	a drop in the ocean
+14460	la goutte d'eau qui fait déborder le vase	expr	B2	expressions	the last straw
+14466	rater le coche	expr	B2	expressions	miss the boat
+14471	retour à la case départ	expr	B2	expressions	back to square one
+14474	prendre le coup de main	expr	B2	expressions	get the hang of
+14475	prendre la route	expr	B2	expressions	hit the road
+14476	garde le moral	expr	B2	expressions	keep your chin up
+14478	pour faire court	expr	B2	expressions	to cut a long story short
+14479	on n'a rien sans rien	expr	B2	expressions	no pain, no gain
+14482	quand on parle du loup	expr	B2	expressions	speak of the devil
+14484	à partir de zéro	expr	B2	expressions	from scratch
+14486	échapper à tout contrôle	expr	B2	expressions	get out of hand
+14487	tiens bon	expr	B2	expressions	hang in there
+14488	ce n'est pas sorcier	expr	B2	expressions	it's not rocket science
+14489	merde ! (bonne chance)	expr	B2	expressions	break a leg
+14491	les actes valent mieux que les paroles	expr	B2	expressions	actions speak louder than words
+14493	l'habit ne fait pas le moine	expr	B2	expressions	don't judge a book by its cover
+14497	l'avenir appartient à ceux qui se lèvent tôt	expr	B2	expressions	the early bird catches the worm
+14500	loin des yeux, loin du cœur	expr	B2	expressions	out of sight, out of mind
+14502	quand on veut, on peut	expr	B2	expressions	where there's a will, there's a way
+14503	en un mot, en bref	expr	B2	expressions	in a nutshell
+14504	sur le bout de la langue	expr	B2	expressions	on the tip of my tongue
+14506	mettre tous ses œufs dans le même panier	expr	B2	expressions	put all your eggs in one basket
+14509	lancer les choses	expr	B2	expressions	get the ball rolling
+14510	tout ouïe	expr	B2	expressions	all ears
+14515	attirer l'attention de quelqu'un	expr	B2	expressions	catch someone's eye
+14520	taper sur les nerfs de quelqu'un	expr	B2	expressions	get on someone's nerves
+14526	faire des histoires	expr	B2	expressions	make a fuss
+14529	pas mon truc	expr	B2	expressions	not my cup of tea
+14533	à la réflexion	expr	B2	expressions	on second thoughts
+14537	se ressaisir	expr	B2	expressions	pull yourself together
+14538	lire entre les lignes	expr	B2	expressions	read between the lines
+14540	considérer comme acquis	expr	B2	expressions	take for granted
+14546	bouche-à-oreille	expr	B2	expressions	word of mouth
+14547	une question de temps	expr	B2	expressions	a matter of time
+14548	contre la montre	expr	B2	expressions	against the clock
+14551	par précaution	expr	B2	expressions	be on the safe side
+14558	la cerise sur le gâteau	expr	B2	expressions	the icing on the cake
+14560	je m'en fiche complètement	expr	B2	expressions	I couldn't care less
+14577	une fois pour toutes	expr	B2	expressions	once and for all
+14578	tout bien considéré	expr	B2	expressions	all in all
+14580	en avoir par-dessus la tête	expr	B2	expressions	sick and tired
+14583	une bouffée d'air frais	expr	B2	expressions	a breath of fresh air
+14587	de nouveau sur les rails	expr	B2	expressions	back on track
+14591	arrête ça	expr	B2	expressions	cut it out
+14592	en pure perte	expr	B2	expressions	down the drain
+14595	dans l'ignorance	expr	B2	expressions	in the dark
+14599	hors de question	expr	B2	expressions	out of the question
+14602	la nuit porte conseil	expr	B2	expressions	sleep on it
+14603	c'est à prendre ou à laisser	expr	B2	expressions	take it or leave it
+14611	reprendre à zéro	expr	B2	expressions	go back to the drawing board
+14612	fermer les yeux	expr	B2	expressions	to turn a blind eye
+14620	la curiosité est un vilain défaut	expr	B2	expressions	curiosity killed the cat
+14624	dans le feu de l'action	expr	B2	expressions	in the heat of the moment
+14631	garder une poire pour la soif	expr	B2	expressions	to save for a rainy day
+14632	voler la vedette	expr	B2	expressions	to steal the show
+14633	faire sa part	expr	B2	expressions	to pull your weight
+14636	au noir, sous le manteau	expr	B2	expressions	under the table
+14639	comme un poisson hors de l'eau	expr	B2	expressions	a fish out of water
+14642	œil pour œil	expr	B2	expressions	an eye for an eye
+14643	dans le dos de quelqu'un	expr	B2	expressions	behind someone's back
+14646	par le bouche-à-oreille	expr	B2	expressions	by word of mouth
+14647	pris la main dans le sac	expr	B2	expressions	caught red-handed
+14650	rendre quelqu'un fou	expr	B2	expressions	to drive someone up the wall
+14654	prendre plaisir à	expr	B2	expressions	to get a kick out of
+14658	dans la même galère	expr	B2	expressions	in the same boat
+14660	connaître les ficelles	expr	B2	expressions	to know the ropes
+14665	sans conditions	expr	B2	expressions	no strings attached
+14666	sur la corde raide	expr	B2	expressions	on thin ice
+14668	il faudra me passer sur le corps	expr	B2	expressions	over my dead body
+14672	faire jouer ses relations	expr	B2	expressions	to pull strings
+14673	taper du poing sur la table	expr	B2	expressions	to put your foot down
+14675	s'essouffler	expr	B2	expressions	to run out of steam
+14677	partir de zéro	expr	B2	expressions	to start from scratch
+14679	se jeter à l'eau	expr	B2	expressions	to take the plunge
+14691	je n'en sais pas plus que toi	expr	B2	expressions	your guess is as good as mine
+14695	inutile de dire que	expr	B2	expressions	needless to say
+14714	tirer des conclusions hâtives	expr	B2	expressions	jump to conclusions
+14716	sortir des sentiers battus	expr	B2	expressions	think outside the box
+14717	prendre quelqu'un la main dans le sac	expr	B2	expressions	catch someone red-handed
+14726	faire le rapprochement	expr	B2	expressions	put two and two together
+14728	garder à l'esprit	expr	B2	expressions	bear in mind
+14734	ne pas prendre de risques	expr	B2	expressions	play it safe
+14737	hauts et bas	expr	B2	expressions	ups and downs
+14738	sans faute	expr	B2	expressions	without fail
+14740	tu l'as dit, c'est bien vrai	expr	B2	expressions	you can say that again
+14742	pleuvoir des cordes	expr	B2	expressions	rain cats and dogs
+14744	l'avoir échappé belle	expr	B2	expressions	a close call
+14758	faire l'affaire	expr	B2	expressions	do the trick
+14761	suivre les traces de quelqu'un	expr	B2	expressions	follow in someone's footsteps
+14762	pour de bon	expr	B2	expressions	for good
+14764	manger un morceau	expr	B2	expressions	grab a bite
+14768	tenir parole	expr	B2	expressions	keep your word
+14770	le bout du tunnel	expr	B2	expressions	light at the end of the tunnel
+14772	on apprend à tout âge	expr	B2	expressions	live and learn
+14773	perdre la notion du temps	expr	B2	expressions	lose track of time
+14774	doux à mes oreilles	expr	B2	expressions	music to my ears
+14777	respecter les règles	expr	B2	expressions	play by the rules
+14779	bref et concis	expr	B2	expressions	short and sweet
+14780	lapsus	expr	B2	expressions	slip of the tongue
+14786	vice versa	expr	B2	expressions	vice versa
+14789	travailler comme un forçat	expr	B2	expressions	work like a dog
+14791	sage comme une image	expr	B2	expressions	as good as gold
+14798	au fond (de soi)	expr	B2	expressions	deep down
+14801	pour le moment	expr	B2	expressions	for the time being
+14811	profiter au maximum de	expr	B2	expressions	make the most of
+14814	moments privilégiés	expr	B2	expressions	quality time
+14826	hourra	expr	B2	expressions	hooray
+14832	un dernier recours	expr	B2	expressions	a last resort
+14834	un pari risqué, une faible chance	expr	B2	expressions	a long shot
+14836	à tout prix	expr	B2	expressions	at all costs
+14838	se retenir de parler, tenir sa langue	expr	B2	expressions	bite your tongue
+14839	annoncer la nouvelle	expr	B2	expressions	break the news
+14842	pour ne rien arranger	expr	B2	expressions	to make matters worse
+14852	offert par la maison	expr	B2	expressions	on the house
+14853	en voie de guérison	expr	B2	expressions	on the mend
+14864	un pieux mensonge	expr	B2	expressions	a white lie
+14870	venir à l'esprit	expr	B2	expressions	cross your mind
+14873	écrire un petit mot	expr	B2	expressions	drop a line
+14876	se faire virer	expr	B2	expressions	get the sack
+14878	sois sympa, aie pitié	expr	B2	expressions	have a heart
+14879	de bonne foi	expr	B2	expressions	in good faith
+14881	il va sans dire	expr	B2	expressions	it goes without saying
+14884	faire une scène, faire un esclandre	expr	B2	expressions	make a scene
+14886	jouer avec le feu	expr	B2	expressions	play with fire
+14890	voler de ses propres ailes	expr	B2	expressions	stand on your own two feet
+14891	dernier cri, de pointe	expr	B2	expressions	state of the art
+14899	une occasion en or	expr	B2	expressions	a golden opportunity
+14903	un mal nécessaire	expr	B2	expressions	a necessary evil
+14905	un cas unique, un événement isolé	expr	B2	expressions	a one-off
+14906	un point de non-retour	expr	B2	expressions	a point of no return
+14908	la recette d'une catastrophe	expr	B2	expressions	a recipe for disaster
+14914	une petite fortune	expr	B2	expressions	a small fortune
+14916	un coup de poignard dans le dos	expr	B2	expressions	a stab in the back
+14920	une aggravation	expr	B2	expressions	a turn for the worse
+14921	un cercle vicieux	expr	B2	expressions	a vicious circle
+14929	un livre ouvert	expr	B2	expressions	an open book
+14933	à vol d'oiseau	expr	B2	expressions	as the crow flies
+14934	d'un coup d'œil	expr	B2	expressions	at a glance
+14939	au dernier moment, à bref délai	expr	B2	expressions	at short notice
+14940	en jeu	expr	B2	expressions	at stake
+14943	à la merci de	expr	B2	expressions	at the mercy of
+14945	retour aux fondamentaux	expr	B2	expressions	back to basics
+14949	hors de doute	expr	B2	expressions	beyond doubt
+14954	plein jour	expr	B2	expressions	broad daylight
+14963	reprendre son souffle	expr	B2	expressions	catch your breath
+14970	terrain d'entente	expr	B2	expressions	common ground
+14976	traîner les pieds	expr	B2	expressions	drag your feet
+14977	ce qui vient facilement repart facilement	expr	B2	expressions	easy come, easy go
+14985	combler le vide	expr	B2	expressions	fill the gap
+14992	passer aux choses sérieuses	expr	B2	expressions	get down to business
+14993	partir du mauvais pied	expr	B2	expressions	get off on the wrong foot
+15000	règle d'or	expr	B2	expressions	golden rule
+15006	avoir son mot à dire	expr	B2	expressions	have a say
+15011	cœur d'or	expr	B2	expressions	heart of gold
+15012	grand temps	expr	B2	expressions	high time
+15017	en un éclair	expr	B2	expressions	in a flash
+15023	d'excellente humeur	expr	B2	expressions	in high spirits
+15024	d'un seul coup, en une fois	expr	B2	expressions	in one go
+15027	en chair et en os	expr	B2	expressions	in the flesh
+15030	dans le rouge, à découvert	expr	B2	expressions	in the red
+15037	apprendre à ses dépens	expr	B2	expressions	learn the hard way
+15045	couper la poire en deux, faire un compromis	expr	B2	expressions	meet halfway
+15046	le plus souvent	expr	B2	expressions	more often than not
+15047	presque rien	expr	B2	expressions	next to nothing
+15049	sans parler de	expr	B2	expressions	not to mention
+15052	par intermittence	expr	B2	expressions	on and off
+15053	en bons termes	expr	B2	expressions	on good terms
+15055	hors de portée	expr	B2	expressions	out of reach
+15060	jouer le jeu	expr	B2	expressions	play the game
+15062	pousser le bouchon, tenter le diable	expr	B2	expressions	push your luck

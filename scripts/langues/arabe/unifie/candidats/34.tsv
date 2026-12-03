@@ -1,0 +1,351 @@
+n	français	nature	niveau	thème anglais	anglais
+2157	liste de choses à faire	n	B1	quotidien	to-do list
+2173	prière quotidienne	n	B1	quotidien	daily prayer
+2174	routine du matin	n	B1	quotidien	morning routine
+2175	routine du soir	n	B1	quotidien	evening routine
+2197	personne du matin	n	B1	quotidien	morning person
+2223	tondre la pelouse	expr	B1	quotidien	to mow the lawn
+2224	faire couler un bain	expr	B1	quotidien	to run a bath
+2225	sauter le petit-déjeuner	expr	B1	quotidien	to skip breakfast
+2227	faire un cauchemar	expr	B1	quotidien	to have a nightmare
+2159	somnoler ; rappel d'alarme	v	B2	quotidien	snooze
+2218	trajet pour emmener les enfants à l'école	n	B2	quotidien	school run
+2229	bien réveillé	adj	B2	quotidien	wide awake
+2233	personne au sommeil lourd	n	B2	quotidien	heavy sleeper
+2234	personne au sommeil léger	n	B2	quotidien	light sleeper
+2217	embout, buse	n	C2	quotidien	nozzle
+1606	bien dormir	expr	A1	sante	to sleep well
+1660	se laver les mains	expr	A1	sante	wash your hands
+1600	aller mieux	expr	A2	sante	to feel better
+1603	faire de l'exercice	v	A2	sante	to exercise
+1612	bon rétablissement	expr	A2	sante	get well soon
+1621	pansement adhésif	n	A2	sante	plaster
+1655	avoir mal au cœur	expr	A2	sante	feel sick
+1674	jambe cassée	n	A2	sante	broken leg
+1686	alcool	n	A2	sante	alcohol
+2009	piqûre d'insecte	n	A2	sante	insect bite
+2093	prendre des médicaments	expr	A2	sante	to take medicine
+2094	avoir mal à la tête	expr	A2	sante	to have a headache
+2103	à l'hôpital	adv	A2	sante	in hospital
+1623	antidouleur	n	B1	sante	painkiller
+1627	infection	n	B1	sante	infection
+1649	alimentation équilibrée	n	B1	sante	balanced diet
+1654	se remettre de	v	B1	sante	recover from
+1670	allergique	adj	B1	sante	allergic
+1680	certificat d'arrêt de travail	n	B1	sante	sick note
+1683	prendre du poids	expr	B1	sante	to put on weight
+1703	ibuprofène	n	B1	sante	ibuprofen
+1718	passer le fil dentaire	v	B1	sante	to floss
+2015	souffrant, patraque	adj	B1	sante	poorly
+2063	maison de retraite médicalisée	n	B1	sante	nursing home
+2070	réaction allergique	n	B1	sante	allergic reaction
+2077	douleur thoracique	n	B1	sante	chest pain
+2086	œil au beurre noir	n	B1	sante	black eye
+2096	se faire opérer	expr	B1	sante	to have an operation
+2102	hors de danger	adj	B1	sante	out of danger
+2106	annuler un rendez-vous	expr	B1	sante	to cancel an appointment
+2111	torticolis	n	B1	sante	stiff neck
+2112	se tordre la cheville	expr	B1	sante	to twist your ankle
+2113	gravement malade	adj	B1	sante	seriously ill
+1610	être en arrêt maladie	expr	B2	sante	to be on sick leave
+1636	entorse de la cheville	n	B2	sante	sprained ankle
+1645	thérapie	n	B2	sante	therapy
+1648	formation aux premiers secours	n	B2	sante	first-aid course
+1665	appareil auditif	n	B2	sante	hearing aid
+1682	trop maigre, en sous-poids	adj	B2	sante	underweight
+1690	déshydratation	n	B2	sante	dehydration
+1691	déshydraté	adj	B2	sante	dehydrated
+1697	maladie d'Alzheimer	n	B2	sante	Alzheimer's
+1705	IRM	n	B2	sante	MRI
+1706	échographie	n	B2	sante	ultrasound
+1707	donneur d'organes	n	B2	sante	organ donor
+1713	espérance de vie	n	B2	sante	life expectancy
+1721	carence	n	B2	sante	deficiency
+1722	VIH	n	B2	sante	HIV
+1731	alcoolisme	n	B2	sante	alcoholism
+1732	antibactérien	adj	B2	sante	antibacterial
+1735	dentaire	adj	B2	sante	dental
+1738	hospitaliser	v	B2	sante	to hospitalise
+1739	incurable	adj	B2	sante	incurable
+1741	infecté	adj	B2	sante	infected
+1748	prescrire	v	B2	sante	to prescribe
+1775	cigare	n	B2	sante	cigar
+1862	coronavirus	n	B2	sante	coronavirus
+1917	(s')hydrater	v	B2	sante	to hydrate
+2018	somnambule	n	B2	sante	sleepwalker
+2020	maladie des gencives	n	B2	sante	gum disease
+2047	formulaire de consentement	n	B2	sante	consent form
+2065	infirmière à domicile	n	B2	sante	district nurse
+2068	table d'opération	n	B2	sante	operating table
+2069	salle de réveil	n	B2	sante	recovery room
+2072	dépression nerveuse	n	B2	sante	nervous breakdown
+2074	mémoire à court terme	n	B2	sante	short-term memory
+2079	nausées matinales	n	B2	sante	morning sickness
+2080	mal des transports	n	B2	sante	motion sickness
+2081	mal des montagnes	n	B2	sante	altitude sickness
+2083	soulagement de la douleur, antalgique	n	B2	sante	pain relief
+2084	bouffée de chaleur	n	B2	sante	hot flush
+2085	sueurs froides	n	B2	sante	cold sweat
+2088	qui met la vie en danger, potentiellement mortel	adj	B2	sante	life-threatening
+2089	indolore, sans douleur	adj	B2	sante	pain-free
+2090	sans rendez-vous ; (placard) dans lequel on peut entrer	adj	B2	sante	walk-in
+2100	avoir de la fièvre	expr	B2	sante	to run a temperature
+2104	en état de choc	adj	B2	sante	in shock
+2116	douleur sourde	n	B2	sante	dull pain
+2117	gros fumeur	n	B2	sante	heavy smoker
+1653	soins intensifs	n	C1	sante	intensive care
+1658	obésité	n	C1	sante	obesity
+1669	nigelle	n	C1	sante	black seed
+1698	infectieux	adj	C1	sante	infectious
+1699	immunisé	adj	C1	sante	immune
+1711	placebo	n	C1	sante	placebo
+1712	essai clinique	n	C1	sante	clinical trial
+1714	mortalité	n	C1	sante	mortality
+1716	dévitalisation	n	C1	sante	root canal
+1737	centre de soins palliatifs	n	C1	sante	hospice
+1744	patient externe	n	C1	sante	outpatient
+1749	respiratoire	adj	C1	sante	respiratory
+1751	tuberculose	n	C1	sante	tuberculosis
+1752	typhoïde	n	C1	sante	typhoid
+1755	autisme	n	C1	sante	autism
+1756	pharmaceutique	adj	C1	sante	pharmaceutical
+1758	urine	n	C1	sante	urine
+1759	diagnostique	adj	C1	sante	diagnostic
+1761	reproducteur	adj	C1	sante	reproductive
+1762	métabolisme	n	C1	sante	metabolism
+1764	sérum	n	C1	sante	serum
+1765	bactérien	adj	C1	sante	bacterial
+1766	paranoïaque	adj	C1	sante	paranoid
+1768	invasif	adj	C1	sante	invasive
+1769	cardiovasculaire	adj	C1	sante	cardiovascular
+1771	obèse	adj	C1	sante	obese
+1772	bipolaire	adj	C1	sante	bipolar
+1774	autopsie	n	C1	sante	autopsy
+1777	commotion cérébrale	n	C1	sante	concussion
+1780	longévité	n	C1	sante	longevity
+1782	médicinal	adj	C1	sante	medicinal
+1784	nicotine	n	C1	sante	nicotine
+1788	implant	n	C1	sante	implant
+1791	contraction	n	C1	sante	contraction
+1792	épilepsie	n	C1	sante	epilepsy
+1799	tonique, fortifiant	n	C1	sante	tonic
+1805	psychiatrique	adj	C1	sante	psychiatric
+1807	claustrophobie	n	C1	sante	claustrophobia
+1808	dispensaire	n	C1	sante	dispensary
+1810	sédentaire	adj	C1	sante	sedentary
+1813	léthargique, amorphe	adj	C1	sante	lethargic
+1814	administrer un sédatif	v	C1	sante	to sedate
+1818	incision	n	C1	sante	incision
+1839	stéroïde	n	C1	sante	steroid
+1842	psychopathe	n	C1	sante	psychopath
+1847	cure de désintoxication	n	C1	sante	detox
+1849	drogué ; accro	n	C1	sante	junkie
+1855	hypnose	n	C1	sante	hypnosis
+1857	malnutrition	n	C1	sante	malnutrition
+1872	hydratation	n	C1	sante	hydration
+1875	contraception	n	C1	sante	contraception
+1877	non assuré	adj	C1	sante	uninsured
+1882	période d'incubation	n	C1	sante	incubation period
+1884	évitable	adj	C1	sante	preventable
+1885	couveuse, incubateur	n	C1	sante	incubator
+1888	kyste	n	C1	sante	cyst
+1889	éradication	n	C1	sante	eradication
+1891	ivresse ; intoxication	n	C1	sante	intoxication
+1894	contraceptif	n	C1	sante	contraceptive
+1896	soins palliatifs	n	C1	sante	palliative care
+1898	fiole	n	C1	sante	vial
+1900	salmonelle	n	C1	sante	salmonella
+1905	radiothérapie	n	C1	sante	radiotherapy
+1906	cardiologie	n	C1	sante	cardiology
+1909	nauséeux	adj	C1	sante	nauseous
+1911	trimestre (de grossesse)	n	C1	sante	trimester
+1914	acupuncture	n	C1	sante	acupuncture
+1918	maladif	adj	C1	sante	sickly
+1919	ulcère à l'estomac	n	C1	sante	stomach ulcer
+1921	abus, usage excessif	n	C1	sante	overuse
+1922	pus	n	C1	sante	pus
+1923	stimulateur cardiaque	n	C1	sante	pacemaker
+1924	respirateur artificiel	n	C1	sante	ventilator
+1931	bégayer	v	C1	sante	to stutter
+1933	antidépresseur	n	C1	sante	antidepressant
+1938	épileptique	adj	C1	sante	epileptic
+1945	anomalie	n	C1	sante	abnormality
+1950	qui sauve des vies	adj	C1	sante	lifesaving
+1951	engourdissement	n	C1	sante	numbness
+1957	entaille, balafre	n	C1	sante	gash
+1958	brûlures d'estomac	n	C1	sante	heartburn
+1961	tétanos	n	C1	sante	tetanus
+1963	soignable	adj	C1	sante	treatable
+1967	pédiatrique	adj	C1	sante	paediatric
+1981	crise de la quarantaine	n	C1	sante	midlife crisis
+1987	mal nourri, dénutri	adj	C1	sante	malnourished
+1992	croûte	n	C1	sante	scab
+2000	verrue	n	C1	sante	wart
+2002	hyperactif	adj	C1	sante	hyperactive
+2014	patient hospitalisé	n	C1	sante	inpatient
+2023	métabolique	adj	C1	sante	metabolic
+2027	huile de ricin	n	C1	sante	castor oil
+2028	prénatal	adj	C1	sante	prenatal
+2029	ménopause	n	C1	sante	menopause
+2030	médecin légiste ; pathologiste	n	C1	sante	pathologist
+2033	lancinant	adj	C1	sante	throbbing
+2036	coup du lapin	n	C1	sante	whiplash
+2044	zézaiement, cheveu sur la langue	n	C1	sante	lisp
+2045	lèpre	n	C1	sante	leprosy
+2046	hernie	n	C1	sante	hernia
+2049	acide lactique	n	C1	sante	lactic acid
+2050	sénile	adj	C1	sante	senile
+2053	hypothermie	n	C1	sante	hypothermia
+2055	cataracte	n	C1	sante	cataract
+2064	infirmière puéricultrice (à domicile)	n	C1	sante	health visitor
+2078	douleurs de croissance ; difficultés de démarrage	n	C1	sante	growing pains
+2098	en pleine forme	expr	C1	sante	as right as rain
+2099	du jour au lendemain (arrêter le tabac, une drogue)	expr	C1	sante	cold turkey
+2101	faire des ravages, laisser des traces	expr	C1	sante	to take its toll
+1776	pathologie	n	C2	sante	pathology
+1779	schizophrénie	n	C2	sante	schizophrenia
+1781	neurologique	adj	C2	sante	neurological
+1785	délirant	adj	C2	sante	delusional
+1787	pulmonaire	adj	C2	sante	pulmonary
+1789	confinement, endiguement	n	C2	sante	containment
+1794	rénal	adj	C2	sante	renal
+1795	psychotique	adj	C2	sante	psychotic
+1796	paranoïa	n	C2	sante	paranoia
+1797	coronaire	adj	C2	sante	coronary
+1798	dentisterie	n	C2	sante	dentistry
+1800	dopamine	n	C2	sante	dopamine
+1801	endémique	adj	C2	sante	endemic
+1803	oncologie	n	C2	sante	oncology
+1804	pathologique	adj	C2	sante	pathological
+1816	symptomatique	adj	C2	sante	symptomatic
+1817	réparateur, fortifiant	adj	C2	sante	restorative
+1820	physiologique	adj	C2	sante	physiological
+1821	antidote	n	C2	sante	antidote
+1822	rétablissement	n	C2	sante	recuperation
+1823	stérilité	n	C2	sante	sterility
+1824	réanimer	v	C2	sante	to resuscitate
+1825	réanimation	n	C2	sante	resuscitation
+1826	hystérie	n	C2	sante	hysteria
+1827	laryngite	n	C2	sante	laryngitis
+1828	dépressif	adj	C2	sante	depressive
+1829	hypnothérapie	n	C2	sante	hypnotherapy
+1830	amnésie	n	C2	sante	amnesia
+1831	infirmerie	n	C2	sante	infirmary
+1832	hormonal	adj	C2	sante	hormonal
+1833	malin (tumeur)	adj	C2	sante	malignant
+1836	opioïde	n	C2	sante	opioid
+1837	pronostic	n	C2	sante	prognosis
+1838	salin	adj	C2	sante	saline
+1840	guérisseur	n	C2	sante	healer
+1841	intestinal	adj	C2	sante	intestinal
+1844	fongique	adj	C2	sante	fungal
+1845	épidémiologie	n	C2	sante	epidemiology
+1846	choléra	n	C2	sante	cholera
+1848	dialyse	n	C2	sante	dialysis
+1853	baume	n	C2	sante	balm
+1854	collagène	n	C2	sante	collagen
+1856	psychothérapie	n	C2	sante	psychotherapy
+1860	neurologie	n	C2	sante	neurology
+1861	transplantation	n	C2	sante	transplantation
+1863	prothétique	adj	C2	sante	prosthetic
+1864	antigène	n	C2	sante	antigen
+1867	tic	n	C2	sante	tic
+1868	méningite	n	C2	sante	meningitis
+1870	radiologie	n	C2	sante	radiology
+1871	sobriété	n	C2	sante	sobriety
+1873	mélanome	n	C2	sante	melanoma
+1876	atrophie	n	C2	sante	atrophy
+1878	auto-immun	adj	C2	sante	autoimmune
+1879	agent pathogène	n	C2	sante	pathogen
+1887	toxicologie	n	C2	sante	toxicology
+1892	néonatal	adj	C2	sante	neonatal
+1895	immunologie	n	C2	sante	immunology
+1899	placenta	n	C2	sante	placenta
+1901	anévrisme	n	C2	sante	aneurysm
+1902	lésion	n	C2	sante	lesion
+1904	psychanalyse	n	C2	sante	psychoanalysis
+1908	électrolyte	n	C2	sante	electrolyte
+1910	sociopathe	n	C2	sante	sociopath
+1912	endocrinien	adj	C2	sante	endocrine
+1913	albinos	n	C2	sante	albino
+1915	polyarthrite rhumatoïde	n	C2	sante	rheumatoid arthritis
+1916	cortisol	n	C2	sante	cortisol
+1920	amputation	n	C2	sante	amputation
+1925	délire	n	C2	sante	delirium
+1926	pathogène	adj	C2	sante	pathogenic
+1927	gériatrique	adj	C2	sante	geriatric
+1928	morbidité	n	C2	sante	morbidity
+1930	sédation	n	C2	sante	sedation
+1932	orthopédique	adj	C2	sante	orthopaedic
+1934	dengue	n	C2	sante	dengue fever
+1935	dermatologie	n	C2	sante	dermatology
+1940	nécrose	n	C2	sante	necrosis
+1941	écorchure, abrasion	n	C2	sante	abrasion
+1942	dermatite	n	C2	sante	dermatitis
+1946	asymptomatique	adj	C2	sante	asymptomatic
+1952	opiacé	n	C2	sante	opiate
+1953	psoriasis	n	C2	sante	psoriasis
+1954	triage (des patients)	n	C2	sante	triage
+1955	cirrhose	n	C2	sante	cirrhosis
+1956	dilatation	n	C2	sante	dilation
+1959	homéopathie	n	C2	sante	homeopathy
+1960	métastase	n	C2	sante	metastasis
+1962	thrombose	n	C2	sante	thrombosis
+1964	dissociation	n	C2	sante	dissociation
+1965	lactation	n	C2	sante	lactation
+1968	antiviral	adj	C2	sante	antiviral
+1969	difformité, malformation	n	C2	sante	deformity
+1970	psychotrope	adj	C2	sante	psychoactive
+1972	sous-cutané	adj	C2	sante	subcutaneous
+1975	prédisposition	n	C2	sante	predisposition
+1976	stent	n	C2	sante	stent
+1977	abcès	n	C2	sante	abscess
+1978	acuité	n	C2	sante	acuity
+1979	comateux	adj	C2	sante	comatose
+1980	gestationnel	adj	C2	sante	gestational
+1983	sanatorium	n	C2	sante	sanatorium
+1984	urologie	n	C2	sante	urology
+1988	prothèse	n	C2	sante	prosthesis
+1989	suffocation, asphyxie	n	C2	sante	suffocation
+1990	lépreux	n	C2	sante	leper
+1991	rajeunissement	n	C2	sante	rejuvenation
+1993	athérosclérose	n	C2	sante	atherosclerosis
+1994	encéphalite	n	C2	sante	encephalitis
+1995	ligature	n	C2	sante	ligature
+1996	angine de poitrine	n	C2	sante	angina
+1997	embolie	n	C2	sante	embolism
+1999	insémination	n	C2	sante	insemination
+2003	leucémie	n	C2	sante	leukaemia
+2004	arthrose	n	C2	sante	osteoarthritis
+2024	sclérose	n	C2	sante	sclerosis
+2025	lipide	n	C2	sante	lipid
+2031	carcinome	n	C2	sante	carcinoma
+2034	lancette	n	C2	sante	lancet
+2035	mucoviscidose	n	C2	sante	cystic fibrosis
+2037	hépatique	adj	C2	sante	hepatic
+2039	septicémie	n	C2	sante	sepsis
+2040	progestérone	n	C2	sante	progesterone
+2042	implantation	n	C2	sante	implantation
+2043	glaucome	n	C2	sante	glaucoma
+2048	rythme circadien	n	C2	sante	circadian rhythm
+2051	ostéoporose	n	C2	sante	osteoporosis
+2054	clinicien	n	C2	sante	clinician
+5524	cliquer	v	A2	sciences	click
+5525	taper (au clavier)	v	A2	sciences	type
+5506	mettre à jour	v	B1	sciences	to update
+5602	IA (intelligence artificielle)	n	B1	sciences	AI
+5612	prix Nobel	n	B1	sciences	Nobel Prize
+5626	labo	n	B1	sciences	lab
+5629	technologique	adj	B1	sciences	technological
+5816	Bluetooth	n	B1	sciences	Bluetooth
+5486	bug, défaillance	n	B2	sciences	glitch
+5487	calculer	v	B2	sciences	to compute
+5495	circuit	n	B2	sciences	circuit
+5499	interface	n	B2	sciences	interface
+5505	coder	v	B2	sciences	to code
+5526	redémarrer	v	B2	sciences	reboot
+5560	géologue	n	B2	sciences	geologist
+5614	méthode par tâtonnements	expr	B2	sciences	trial and error
+5627	reproduire, se reproduire	v	B2	sciences	to reproduce
+5631	ammoniaque	n	B2	sciences	ammonia
+5635	classification	n	B2	sciences	classification

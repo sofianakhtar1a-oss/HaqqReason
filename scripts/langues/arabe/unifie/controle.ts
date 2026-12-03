@@ -26,6 +26,25 @@ const unPeu = (s: string) => (s.length > 90 ? `${s.slice(0, 90)}…` : s);
 export type Existant = { id: string; ar: string; fr: string; nature: string; niveau: string; theme: string; rang: string; nu: string };
 export type Nouveau = { n: string; theme: string; ar: string; fr: string; nature: string; niveau: string; translit: string; formes: string; exAr: string; exFr: string; ou: string; fichier: string };
 
+/**
+ * Les vrais homographes admis comme mots nouveaux (homographes.txt, « mot arabe vocalisé | nature ») :
+ * même écriture qu'un mot du site mais autre mot (le verbe حَسَبَ « calculer », la préposition حَسَبَ
+ * « selon »), plus homographes/NN.txt, une liste par lot. Clé : écriture NFC + « | » + code de nature du mot nouveau.
+ */
+export function lireHomographes(): Set<string> {
+  const listes = [`${DOSSIER}/homographes.txt`, ...fichiers("homographes").map((f) => `${DOSSIER}/homographes/${f}`)].filter((f) => existsSync(f));
+  return new Set(
+    listes
+      .flatMap((f) => readFileSync(f, "utf8").split("\n"))
+      .map((l) => l.trim())
+      .filter((l) => l && !l.startsWith("#"))
+      .map((l) => {
+        const [ar, nature] = l.split("|").map((x) => x.trim());
+        return `${nfc(ar)}|${nature}`;
+      }),
+  );
+}
+
 export function lireExistants(): Existant[] {
   return readFileSync(`${DOSSIER}/existants.tsv`, "utf8")
     .trim()

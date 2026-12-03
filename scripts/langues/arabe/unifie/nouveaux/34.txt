@@ -1,0 +1,314 @@
+2157 | maison | قَائِمَةُ الْمُهِمَّاتِ | liste de choses à faire | n | B1 | qāʾima al-muhimmāt | قَوَائِمُ الْمُهِمَّاتِ | كَتَبْتُ قَائِمَةَ الْمُهِمَّاتِ لِهٰذَا الْيَوْمِ. | J'ai écrit la liste des choses à faire pour aujourd'hui.
+2173 | religion | صَلَاةٌ يَوْمِيَّةٌ | prière quotidienne | n | B1 | ṣalāt yawmiyya | صَلَوَاتٌ يَوْمِيَّةٌ | الصَّلَاةُ الْيَوْمِيَّةُ تُقَرِّبُ الْعَبْدَ مِنْ رَبِّهِ. | La prière quotidienne rapproche le serviteur de son Seigneur.
+2174 | maison | رُوتِينٌ صَبَاحِيٌّ | routine du matin | n | B1 | rūtīn ṣabāḥiyy | - | يَبْدَأُ رُوتِينِي الصَّبَاحِيُّ بِكُوبِ شَايٍ. | Ma routine du matin commence par une tasse de thé.
+2175 | maison | رُوتِينٌ مَسَائِيٌّ | routine du soir | n | B1 | rūtīn masāʾiyy | - | رُوتِينُنَا الْمَسَائِيُّ هَادِئٌ وَجَمِيلٌ. | Notre routine du soir est calme et agréable.
+2223 | maison | جَزَّ عُشْبَ الْحَدِيقَةِ | tondre la pelouse | expr | B1 | jazza ʿushb al-ḥadīqa | - | جَزَّ أَبِي عُشْبَ الْحَدِيقَةِ صَبَاحَ الْأَحَدِ. | Mon père a tondu la pelouse dimanche matin.
+2224 | maison | مَلَأَ حَوْضَ الِاسْتِحْمَامِ | faire couler un bain, remplir la baignoire | expr | B1 | malaʾa ḥawḍ al-istiḥmām | - | مَلَأَتْ أُمِّي حَوْضَ الِاسْتِحْمَامِ بِمَاءٍ دَافِئٍ. | Ma mère a rempli la baignoire d'eau tiède.
+2225 | manger-boire | تَخَطَّى وَجْبَةَ الْفُطُورِ | sauter le petit-déjeuner | expr | B1 | takhaṭṭā wajba al-fuṭūr | - | تَخَطَّى الطَّالِبُ وَجْبَةَ الْفُطُورِ وَشَعَرَ بِالْجُوعِ. | L'étudiant a sauté le petit-déjeuner et a eu faim.
+2227 | emotions | رَأَى كَابُوسًا | faire un cauchemar | expr | B1 | raʾā kābūs | - | رَأَى الطِّفْلُ كَابُوسًا فَبَكَى. | L'enfant a fait un cauchemar et il a pleuré.
+2159 | maison | أَجَّلَ الْمُنَبِّهَ | repousser l'alarme du réveil | expr | B2 | ajjala al-munabbih | - | أَجَّلْتُ الْمُنَبِّهَ خَمْسَ دَقَائِقَ وَنِمْتُ. | J'ai repoussé le réveil de cinq minutes et j'ai dormi.
+2218 | ville | تَوْصِيلُ الْأَطْفَالِ إِلَى الْمَدْرَسَةِ | trajet pour emmener les enfants à l'école | n | B2 | tawṣīl al-aṭfāl ilā al-madrasa | - | تَوْصِيلُ الْأَطْفَالِ إِلَى الْمَدْرَسَةِ يَأْخُذُ نِصْفَ سَاعَةٍ. | Emmener les enfants à l'école prend une demi-heure.
+2229 | adjectifs | يَقْظَانُ | bien réveillé, éveillé | adj | B2 | yaqẓān | يَقْظَى · أَيْقَاظٌ | كُنْتُ يَقْظَانَ طَوَالَ اللَّيْلِ. | J'étais éveillé toute la nuit.
+1606 | sante | نَامَ جَيِّدًا | bien dormir | expr | A1 | nāma jayyidan | - | نَامَ الطِّفْلُ جَيِّدًا فِي اللَّيْلِ. | L'enfant a bien dormi pendant la nuit.
+1660 | sante | غَسَلَ يَدَيْهِ | se laver les mains | expr | A1 | ghasala yadayh | - | يَغْسِلُ الطِّفْلُ يَدَيْهِ قَبْلَ الطَّعَامِ. | L'enfant se lave les mains avant le repas.
+1600 | sante | شَعَرَ بِتَحَسُّنٍ | aller mieux, se sentir mieux | expr | A2 | shaʿara bi taḥassun | - | شَعَرَ الْمَرِيضُ بِتَحَسُّنٍ بَعْدَ يَوْمَيْنِ. | Le malade s'est senti mieux au bout de deux jours.
+1603 | sante | مَارَسَ الرِّيَاضَةَ | faire de l'exercice, faire du sport | expr | A2 | mārasa ar-riyāḍa | - | يُمَارِسُ أَخِي الرِّيَاضَةَ كُلَّ صَبَاحٍ. | Mon frère fait du sport chaque matin.
+1612 | expressions | شِفَاءً عَاجِلًا | bon rétablissement, prompt rétablissement | expr | A2 | shifāʾan ʿājilan | - | قَالَ لَهُ صَدِيقُهُ: شِفَاءً عَاجِلًا. | Son ami lui a dit : prompt rétablissement.
+1621 | sante | ضِمَادٌ لَاصِقٌ | pansement adhésif | n | A2 | ḍimād lāṣiq | ضِمَادَاتٌ لَاصِقَةٌ | وَضَعَتِ الْمُمَرِّضَةُ ضِمَادًا لَاصِقًا عَلَى الْجُرْحِ. | L'infirmière a mis un pansement adhésif sur la plaie.
+1655 | sante | شَعَرَ بِالْغَثَيَانِ | avoir mal au cœur, avoir la nausée | expr | A2 | shaʿara bi al-ghathayān | - | شَعَرْتُ بِالْغَثَيَانِ فِي السَّيَّارَةِ. | J'ai eu mal au cœur dans la voiture.
+1674 | sante | رِجْلٌ مَكْسُورَةٌ | jambe cassée | n | A2 | rijl maksūra | - | وَضَعَ الطَّبِيبُ جَبِيرَةً عَلَى الرِّجْلِ الْمَكْسُورَةِ. | Le médecin a mis un plâtre sur la jambe cassée.
+1686 | sante | كُحُولٌ | alcool | n | A2 | kuḥūl | - | الْكُحُولُ مُحَرَّمٌ فِي الْإِسْلَامِ. | L'alcool est interdit en islam.
+2094 | sante | أُصِيبَ بِصُدَاعٍ | avoir mal à la tête, être pris de maux de tête | expr | A2 | uṣība bi ṣudāʿ | - | أُصِيبَ الْوَلَدُ بِصُدَاعٍ شَدِيدٍ. | Le garçon a eu un violent mal de tête.
+2103 | sante | رَقَدَ فِي الْمُسْتَشْفَى | être hospitalisé, être à l'hôpital | expr | A2 | raqada fī al-mustashfā | - | رَقَدَ أَبِي فِي الْمُسْتَشْفَى يَوْمَيْنِ. | Mon père a été hospitalisé deux jours.
+1623 | sante | مُسَكِّنُ الْأَلَمِ | antidouleur | n | B1 | musakkin al-alam | مُسَكِّنَاتُ الْأَلَمِ | أَخَذَ الْمَرِيضُ مُسَكِّنَ الْأَلَمِ قَبْلَ النَّوْمِ. | Le malade a pris un antidouleur avant de dormir.
+1649 | sante | غِذَاءٌ مُتَوَازِنٌ | alimentation équilibrée | n | B1 | ghidhāʾ mutawāzin | - | الْغِذَاءُ الْمُتَوَازِنُ يَحْمِي الْجِسْمَ مِنَ الْأَمْرَاضِ. | Une alimentation équilibrée protège le corps des maladies.
+1654 | sante | بَرِئَ مِنْ | guérir de, se remettre de | v | B1 | bariʾa min | يَبْرَأُ · بُرْءٌ | بَرِئَ الْمَرِيضُ مِنَ الْحُمَّى بَعْدَ أُسْبُوعٍ. | Le malade s'est remis de la fièvre au bout d'une semaine.
+1670 | sante | مُصَابٌ بِحَسَاسِيَّةٍ | allergique, atteint d'une allergie | adj | B1 | muṣāb bi ḥasāsiyya | - | اِبْنِي مُصَابٌ بِحَسَاسِيَّةٍ مِنَ الْغُبَارِ. | Mon fils est allergique à la poussière.
+1680 | sante | شَهَادَةٌ مَرَضِيَّةٌ | certificat d'arrêt de travail, certificat médical | n | B1 | shahāda maraḍiyya | شَهَادَاتٌ مَرَضِيَّةٌ | قَدَّمَ الْمُوَظَّفُ شَهَادَةً مَرَضِيَّةً إِلَى الْإِدَارَةِ. | L'employé a remis un certificat d'arrêt maladie à l'administration.
+1683 | sante | زَادَ وَزْنُهُ | prendre du poids | expr | B1 | zāda waznuh | - | زَادَ وَزْنُهُ كَثِيرًا بَعْدَ الشِّتَاءِ. | Il a beaucoup pris de poids après l'hiver.
+1703 | sante | إِيبُوبْرُوفِينٌ | ibuprofène | n | B1 | ībūbrūfīn | - | يَأْخُذُ الْمَرِيضُ إِيبُوبْرُوفِينًا لِتَخْفِيفِ الْأَلَمِ. | Le malade prend de l'ibuprofène pour calmer la douleur.
+1718 | sante | نَظَّفَ أَسْنَانَهُ بِالْخَيْطِ | passer le fil dentaire | expr | B1 | naẓẓafa asnānah bi al-khayṭ | - | نَظَّفْتُ أَسْنَانِي بِالْخَيْطِ قَبْلَ النَّوْمِ. | J'ai passé le fil dentaire avant de dormir.
+2015 | sante | عَلِيلٌ | souffrant, patraque | adj | B1 | ʿalīl | عَلِيلَةٌ | الْوَلَدُ عَلِيلٌ، فَبَقِيَ فِي الْفِرَاشِ. | Le garçon est souffrant, alors il est resté au lit.
+2063 | sante | دَارُ رِعَايَةِ الْمُسِنِّينَ | maison de retraite médicalisée | n | B1 | dār riʿāyat al-musinnīn | دُورُ رِعَايَةِ الْمُسِنِّينَ | تُقِيمُ جَدَّتُهُ فِي دَارِ رِعَايَةِ الْمُسِنِّينَ. | Sa grand-mère vit dans une maison de retraite médicalisée.
+2070 | sante | رَدُّ فِعْلٍ تَحَسُّسِيٌّ | réaction allergique | n | B1 | radd fiʿl taḥassusiyy | - | ظَهَرَ عَلَيْهِ رَدُّ فِعْلٍ تَحَسُّسِيٌّ بَعْدَ تَنَاوُلِ الْمُكَسَّرَاتِ. | Il a eu une réaction allergique après avoir mangé des fruits à coque.
+2077 | sante | أَلَمٌ فِي الصَّدْرِ | douleur thoracique, douleur à la poitrine | n | B1 | alam fī aṣ-ṣadr | - | شَكَا الرَّجُلُ مِنْ أَلَمٍ فِي الصَّدْرِ. | L'homme s'est plaint d'une douleur à la poitrine.
+2086 | sante | كَدْمَةٌ فِي الْعَيْنِ | œil au beurre noir | n | B1 | kadma fī al-ʿayn | - | أُصِيبَ الْوَلَدُ بِكَدْمَةٍ فِي الْعَيْنِ أَثْنَاءَ اللَّعِبِ. | Le garçon a eu un œil au beurre noir en jouant.
+2096 | sante | خَضَعَ لِعَمَلِيَّةٍ جِرَاحِيَّةٍ | se faire opérer, subir une opération | expr | B1 | khaḍaʿa li ʿamaliyya jirāḥiyya | - | خَضَعَ جَدِّي لِعَمَلِيَّةٍ جِرَاحِيَّةٍ فِي الْقَلْبِ. | Mon grand-père a subi une opération chirurgicale au cœur.
+2102 | sante | خَارِجَ دَائِرَةِ الْخَطَرِ | hors de danger | expr | B1 | khārij dāʾirat al-khaṭar | - | قَالَ الطَّبِيبُ إِنَّ الْمَرِيضَ خَارِجَ دَائِرَةِ الْخَطَرِ. | Le médecin a dit que le malade est hors de danger.
+2111 | sante | تَيَبُّسُ الرَّقَبَةِ | torticolis | n | B1 | tayabbus ar-raqaba | - | أَصَابَنِي تَيَبُّسُ الرَّقَبَةِ بَعْدَ النَّوْمِ. | J'ai eu un torticolis après avoir dormi.
+2112 | sante | اِلْتَوَى كَاحِلُهُ | se tordre la cheville | expr | B1 | iltawā kāḥiluh | - | اِلْتَوَى كَاحِلُ اللَّاعِبِ أَثْنَاءَ الْمُبَارَاةِ. | La cheville du joueur s'est tordue pendant le match.
+2113 | sante | مَرِيضٌ جِدًّا | gravement malade | adj | B1 | marīḍ jiddan | - | أَصْبَحَ الرَّجُلُ مَرِيضًا جِدًّا بَعْدَ الْعَمَلِيَّةِ. | L'homme est devenu gravement malade après l'opération.
+1636 | sante | اِلْتِوَاءُ الْكَاحِلِ | entorse de la cheville | n | B2 | iltiwāʾ al-kāḥil | - | يَحْتَاجُ اِلْتِوَاءُ الْكَاحِلِ إِلَى رَاحَةٍ. | Une entorse de la cheville demande du repos.
+1645 | sante | مُعَالَجَةٌ | thérapie, traitement (action de soigner) | n | B2 | muʿālaja | - | تَبْدَأُ مُعَالَجَةُ الْمَرِيضِ بِالْفَحْصِ. | Le traitement du malade commence par l'examen.
+1648 | sante | دَوْرَةُ الْإِسْعَافَاتِ الْأَوَّلِيَّةِ | formation aux premiers secours | n | B2 | dawra al-isʿāfāt al-awwaliyya | - | حَضَرَتِ الْمُعَلِّمَةُ دَوْرَةَ الْإِسْعَافَاتِ الْأَوَّلِيَّةِ. | L'enseignante a suivi la formation aux premiers secours.
+1665 | sante | مُعِينٌ سَمْعِيٌّ | appareil auditif | n | B2 | muʿīn samʿiyy | مُعِينَاتٌ سَمْعِيَّةٌ | يَلْبَسُ جَدِّي مُعِينًا سَمْعِيًّا فِي أُذُنِهِ. | Mon grand-père porte un appareil auditif à l'oreille.
+1682 | sante | نَاقِصُ الْوَزْنِ | trop maigre, en sous-poids | adj | B2 | nāqiṣ al-wazn | - | قَالَ الطَّبِيبُ إِنَّ الطِّفْلَ نَاقِصُ الْوَزْنِ. | Le médecin a dit que l'enfant est en sous-poids.
+1690 | sante | جَفَافُ الْجِسْمِ | déshydratation | n | B2 | jafāf al-jism | - | يُسَبِّبُ الْإِسْهَالُ جَفَافَ الْجِسْمِ. | La diarrhée provoque une déshydratation.
+1691 | sante | مُصَابٌ بِالْجَفَافِ | déshydraté | adj | B2 | muṣāb bi al-jafāf | - | كَانَ الْمُسَافِرُ مُصَابًا بِالْجَفَافِ بَعْدَ الصَّحْرَاءِ. | Le voyageur était déshydraté après le désert.
+1697 | sante | مَرَضُ الزَّهَايْمَرِ | maladie d'Alzheimer | n | B2 | maraḍ az-zahāymar | - | يُصِيبُ مَرَضُ الزَّهَايْمَرِ كِبَارَ السِّنِّ. | La maladie d'Alzheimer touche les personnes âgées.
+1705 | sante | تَصْوِيرٌ بِالرَّنِينِ الْمَغْنَاطِيسِيِّ | IRM, imagerie par résonance magnétique | n | B2 | taṣwīr bi ar-ranīn al-maghnāṭīsiyy | - | طَلَبَ الطَّبِيبُ تَصْوِيرًا بِالرَّنِينِ الْمَغْنَاطِيسِيِّ لِلدِّمَاغِ. | Le médecin a demandé une IRM du cerveau.
+1706 | sante | تَصْوِيرٌ بِالْمَوْجَاتِ فَوْقَ الصَّوْتِيَّةِ | échographie | n | B2 | taṣwīr bi al-mawjāt fawq aṣ-ṣawtiyya | - | ظَهَرَ الْجَنِينُ فِي التَّصْوِيرِ بِالْمَوْجَاتِ فَوْقَ الصَّوْتِيَّةِ. | Le fœtus est apparu à l'échographie.
+1707 | sante | مُتَبَرِّعٌ بِالْأَعْضَاءِ | donneur d'organes | n | B2 | mutabarriʿ bi al-aʿḍāʾ | مُتَبَرِّعُونَ بِالْأَعْضَاءِ | أَصْبَحَ أَخِي مُتَبَرِّعًا بِالْأَعْضَاءِ. | Mon frère est devenu donneur d'organes.
+1713 | sante | مُتَوَسِّطُ الْعُمْرِ الْمُتَوَقَّعِ | espérance de vie | n | B2 | mutawassiṭ al-ʿumr al-mutawaqqaʿ | - | اِرْتَفَعَ مُتَوَسِّطُ الْعُمْرِ الْمُتَوَقَّعِ فِي بَلَدِنَا. | L'espérance de vie a augmenté dans notre pays.
+1721 | sante | نَقْصٌ غِذَائِيٌّ | carence alimentaire | n | B2 | naqṣ ghidhāʾiyy | - | يُسَبِّبُ النَّقْصُ الْغِذَائِيُّ ضَعْفًا فِي الْجِسْمِ. | La carence alimentaire cause une faiblesse du corps.
+1722 | sante | فَيْرُوسُ نَقْصِ الْمَنَاعَةِ الْبَشَرِيَّةِ | VIH, virus de l'immunodéficience humaine | n | B2 | fayrūs naqṣ al-manāʿa al-bashariyya | - | يُضْعِفُ فَيْرُوسُ نَقْصِ الْمَنَاعَةِ الْبَشَرِيَّةِ جِهَازَ الْمَنَاعَةِ. | Le VIH affaiblit le système immunitaire.
+1731 | sante | إِدْمَانُ الْكُحُولِ | alcoolisme | n | B2 | idmān al-kuḥūl | - | يُدَمِّرُ إِدْمَانُ الْكُحُولِ الْكَبِدَ وَالْأُسْرَةَ. | L'alcoolisme détruit le foie et la famille.
+1732 | sante | مُضَادٌّ لِلْجَرَاثِيمِ | antibactérien | adj | B2 | muḍādd li al-jarāthīm | - | هٰذَا صَابُونٌ مُضَادٌّ لِلْجَرَاثِيمِ. | C'est un savon antibactérien.
+1735 | sante | خَاصٌّ بِالْأَسْنَانِ | dentaire, relatif aux dents | adj | B2 | khāṣṣ bi al-asnān | - | هٰذَا مَعْجُونٌ خَاصٌّ بِالْأَسْنَانِ الْحَسَّاسَةِ. | C'est une pâte dentifrice pour les dents sensibles.
+1738 | sante | أَدْخَلَ إِلَى الْمُسْتَشْفَى | hospitaliser | expr | B2 | adkhala ilā al-mustashfā | - | أَدْخَلَ الطَّبِيبُ الْمَرِيضَ إِلَى الْمُسْتَشْفَى فَوْرًا. | Le médecin a hospitalisé le malade immédiatement.
+1739 | sante | مُسْتَعْصٍ | incurable, rebelle au traitement | adj | B2 | mustaʿṣī | مُسْتَعْصِيَةٌ | أُصِيبَ بِمَرَضٍ مُسْتَعْصٍ. | Il a été atteint d'une maladie incurable.
+1741 | sante | مُصَابٌ بِعَدْوَى | infecté, atteint d'une infection | adj | B2 | muṣāb bi ʿadwā | - | الْجُرْحُ مُصَابٌ بِعَدْوَى جُرْثُومِيَّةٍ. | La plaie est infectée par des bactéries.
+1748 | sante | وَصَفَ دَوَاءً | prescrire un médicament, prescrire | expr | B2 | waṣafa dawāʾ | - | وَصَفَ الطَّبِيبُ لِلْمَرِيضِ دَوَاءً جَدِيدًا. | Le médecin a prescrit un nouveau médicament au malade.
+1775 | sante | سِيجَارٌ | cigare | n | B2 | sījār | - | يُدَخِّنُ الرَّجُلُ سِيجَارًا بَعْدَ الْعَشَاءِ. | L'homme fume un cigare après le dîner.
+
+1862 | sante | فَيْرُوسُ كُورُونَا | coronavirus | n | B2 | fayrūs kūrūnā | - | اِنْتَشَرَ فَيْرُوسُ كُورُونَا فِي الْعَالَمِ كُلِّهِ. | Le coronavirus s'est répandu dans le monde entier.
+1917 | sante | رَطَّبَ | hydrater, humidifier | v | B2 | raṭṭaba | يُرَطِّبُ · تَرْطِيبٌ | رَطَّبَتِ الْمَرْأَةُ بَشَرَتَهَا بِكَرِيمٍ. | La femme a hydraté sa peau avec une crème.
+2018 | sante | مَاشٍ فِي نَوْمِهِ | somnambule | n | B2 | māshī fī nawmih | - | أَخِي مَاشٍ فِي نَوْمِهِ، فَنُغْلِقُ الْبَابَ لَيْلًا. | Mon frère est somnambule, alors nous fermons la porte la nuit.
+2020 | sante | مَرَضُ اللِّثَةِ | maladie des gencives | n | B2 | maraḍ al-litha | - | يُسَبِّبُ التَّدْخِينُ مَرَضَ اللِّثَةِ. | Le tabac provoque la maladie des gencives.
+2047 | sante | اِسْتِمَارَةُ مُوَافَقَةٍ | formulaire de consentement | n | B2 | istimārat muwāfaqa | - | وَقَّعَ الْمَرِيضُ اِسْتِمَارَةَ مُوَافَقَةٍ قَبْلَ الْعَمَلِيَّةِ. | Le malade a signé le formulaire de consentement avant l'opération.
+2065 | sante | مُمَرِّضَةٌ مَنْزِلِيَّةٌ | infirmière à domicile | n | B2 | mumarriḍa manziliyya | مُمَرِّضَاتٌ مَنْزِلِيَّاتٌ | تَزُورُ جَدِّي مُمَرِّضَةٌ مَنْزِلِيَّةٌ كُلَّ صَبَاحٍ. | Une infirmière à domicile rend visite à mon grand-père chaque matin.
+2068 | sante | مِنْضَدَةُ الْعَمَلِيَّاتِ | table d'opération | n | B2 | minḍadat al-ʿamaliyyāt | - | وُضِعَ الْمَرِيضُ عَلَى مِنْضَدَةِ الْعَمَلِيَّاتِ. | Le malade a été allongé sur la table d'opération.
+2069 | sante | غُرْفَةُ الْإِفَاقَةِ | salle de réveil | n | B2 | ghurfat al-ifāqa | - | نُقِلَ الْمَرِيضُ إِلَى غُرْفَةِ الْإِفَاقَةِ بَعْدَ الْعَمَلِيَّةِ. | Le malade a été transporté en salle de réveil après l'opération.
+2072 | sante | اِنْهِيَارٌ عَصَبِيٌّ | dépression nerveuse, crise de nerfs | n | B2 | inhiyār ʿaṣabiyy | - | أُصِيبَتْ بِانْهِيَارٍ عَصَبِيٍّ بَعْدَ الْخَبَرِ. | Elle a fait une dépression nerveuse après la nouvelle.
+2074 | sante | ذَاكِرَةٌ قَصِيرَةُ الْمَدَى | mémoire à court terme | n | B2 | dhākira qaṣīrat al-madā | - | الذَّاكِرَةُ قَصِيرَةُ الْمَدَى تَحْفَظُ الْمَعْلُومَاتِ لِثَوَانٍ. | La mémoire à court terme retient les informations quelques secondes.
+2079 | sante | غَثَيَانُ الصَّبَاحِ | nausées matinales | n | B2 | ghathayān aṣ-ṣabāḥ | - | تَشْكُو الْحَامِلُ مِنْ غَثَيَانِ الصَّبَاحِ. | La femme enceinte se plaint de nausées matinales.
+2080 | sante | دُوَارُ الْحَرَكَةِ | mal des transports | n | B2 | duwār al-ḥaraka | - | يُصِيبُنِي دُوَارُ الْحَرَكَةِ فِي السَّيَّارَةِ. | J'ai le mal des transports en voiture.
+2081 | sante | دُوَارُ الْمُرْتَفَعَاتِ | mal des montagnes, mal d'altitude | n | B2 | duwār al-murtafaʿāt | - | أَصَابَ دُوَارُ الْمُرْتَفَعَاتِ الْمُتَسَلِّقَ. | Le mal des montagnes a frappé l'alpiniste.
+2083 | sante | تَسْكِينُ الْأَلَمِ | soulagement de la douleur | n | B2 | taskīn al-alam | - | يُسَاعِدُ هٰذَا الدَّوَاءُ عَلَى تَسْكِينِ الْأَلَمِ. | Ce médicament aide à soulager la douleur.
+2084 | sante | هَبَّةُ حَرٍّ | bouffée de chaleur | n | B2 | habbat ḥarr | هَبَّاتُ حَرٍّ | شَعَرَتِ الْمَرْأَةُ بِهَبَّةِ حَرٍّ فَجْأَةً. | La femme a ressenti soudain une bouffée de chaleur.
+2085 | sante | عَرَقٌ بَارِدٌ | sueurs froides | n | B2 | ʿaraq bārid | - | سَالَ عَرَقٌ بَارِدٌ عَلَى جَبِينِهِ. | Des sueurs froides ont coulé sur son front.
+2088 | sante | مُهَدِّدٌ لِلْحَيَاةِ | qui met la vie en danger, potentiellement mortel | adj | B2 | muhaddid li al-ḥayā | - | إِصَابَتُهُ خَطِيرَةٌ وَمُهَدِّدَةٌ لِلْحَيَاةِ. | Sa blessure est grave et met sa vie en danger.
+2089 | sante | غَيْرُ مُؤْلِمٍ | indolore, sans douleur | adj | B2 | ghayr muʾlim | - | التَّطْعِيمُ غَيْرُ مُؤْلِمٍ لِلْأَطْفَالِ. | La vaccination est indolore pour les enfants.
+2090 | sante | بِلَا مَوْعِدٍ | sans rendez-vous | adv | B2 | bi lā mawʿid | - | يَسْتَقْبِلُ الطَّبِيبُ الْمَرْضَى بِلَا مَوْعِدٍ. | Le médecin reçoit les malades sans rendez-vous.
+2100 | sante | اِرْتَفَعَتْ حَرَارَتُهُ | avoir de la fièvre, voir sa température monter | expr | B2 | irtafaʿat ḥarāratuh | - | اِرْتَفَعَتْ حَرَارَةُ الطِّفْلِ لَيْلًا. | L'enfant a eu de la fièvre dans la nuit.
+2104 | sante | فِي حَالَةِ صَدْمَةٍ | en état de choc | expr | B2 | fī ḥālat ṣadma | - | كَانَ السَّائِقُ فِي حَالَةِ صَدْمَةٍ بَعْدَ الْحَادِثِ. | Le conducteur était en état de choc après l'accident.
+2116 | sante | أَلَمٌ مُبْهَمٌ | douleur sourde, douleur diffuse | n | B2 | alam mubham | - | أَشْعُرُ بِأَلَمٍ مُبْهَمٍ فِي ظَهْرِي. | Je ressens une douleur sourde dans le dos.
+2117 | sante | مُدَخِّنٌ شَرِهٌ | gros fumeur | n | B2 | mudakhkhin sharih | - | أَصْبَحَ عَمِّي مُدَخِّنًا شَرِهًا. | Mon oncle est devenu un gros fumeur.
+1653 | sante | عِنَايَةٌ مُرَكَّزَةٌ | soins intensifs | n | C1 | ʿināya murakkaza | - | نُقِلَ الْمَرِيضُ إِلَى قِسْمِ الْعِنَايَةِ الْمُرَكَّزَةِ. | Le malade a été transféré au service de soins intensifs.
+1658 | sante | بَدَانَةٌ | obésité | n | C1 | badāna | - | تَزِيدُ الْبَدَانَةُ خَطَرَ السُّكَّرِيِّ. | L'obésité augmente le risque de diabète.
+1669 | sante | حَبَّةُ الْبَرَكَةِ | nigelle | n | C1 | ḥabbat al-baraka | - | يَسْتَعْمِلُ النَّاسُ حَبَّةَ الْبَرَكَةِ لِلتَّدَاوِي. | Les gens utilisent la nigelle pour se soigner.
+1699 | sante | مُحَصَّنٌ | immunisé, vacciné | adj | C1 | muḥaṣṣan | مُحَصَّنَةٌ | الطِّفْلُ مُحَصَّنٌ ضِدَّ الْحَصْبَةِ. | L'enfant est immunisé contre la rougeole.
+1711 | sante | دَوَاءٌ وَهْمِيٌّ | placebo | n | C1 | dawāʾ wahmiyy | أَدْوِيَةٌ وَهْمِيَّةٌ | أَعْطَوْا نِصْفَ الْمَرْضَى دَوَاءً وَهْمِيًّا. | Ils ont donné un placebo à la moitié des malades.
+1712 | sante | تَجْرِبَةٌ سَرِيرِيَّةٌ | essai clinique | n | C1 | tajriba sarīriyya | تَجَارِبُ سَرِيرِيَّةٌ | يَخْضَعُ الدَّوَاءُ الْجَدِيدُ لِتَجْرِبَةٍ سَرِيرِيَّةٍ. | Le nouveau médicament fait l'objet d'un essai clinique.
+1716 | sante | عِلَاجُ الْجَذْرِ | dévitalisation, soin de la racine dentaire | n | C1 | ʿilāj al-jadhr | - | يَحْتَاجُ هٰذَا الضِّرْسُ إِلَى عِلَاجِ الْجَذْرِ. | Cette molaire a besoin d'une dévitalisation.
+1737 | sante | مَرْكَزُ رِعَايَةٍ تَلْطِيفِيَّةٍ | centre de soins palliatifs | n | C1 | markaz riʿāya talṭīfiyya | مَرَاكِزُ رِعَايَةٍ تَلْطِيفِيَّةٍ | يَعِيشُ الْمَرِيضُ الْمُسِنُّ فِي مَرْكَزِ رِعَايَةٍ تَلْطِيفِيَّةٍ. | Le vieux malade vit dans un centre de soins palliatifs.
+1744 | sante | مَرِيضٌ خَارِجِيٌّ | patient externe | n | C1 | marīḍ khārijiyy | مَرْضَى خَارِجِيُّونَ | الْمَرِيضُ الْخَارِجِيُّ لَا يَبِيتُ فِي الْمُسْتَشْفَى. | Le patient externe ne passe pas la nuit à l'hôpital.
+1749 | sante | تَنَفُّسِيٌّ | respiratoire | adj | C1 | tanaffusiyy | تَنَفُّسِيَّةٌ | يُصِيبُ الزُّكَامُ الْجِهَازَ التَّنَفُّسِيَّ. | Le rhume touche l'appareil respiratoire.
+1751 | sante | سُلٌّ | tuberculose | n | C1 | sull | - | السُّلُّ مَرَضٌ مُعْدٍ يُصِيبُ الرِّئَتَيْنِ. | La tuberculose est une maladie contagieuse qui touche les poumons.
+1752 | sante | حُمَّى التِّيفُوئِيدِ | typhoïde, fièvre typhoïde | n | C1 | ḥummā at-tīfūʾīd | - | اِنْتَشَرَتْ حُمَّى التِّيفُوئِيدِ بَعْدَ الْفَيَضَانِ. | La typhoïde s'est répandue après l'inondation.
+1755 | sante | تَوَحُّدٌ | autisme | n | C1 | tawaḥḥud | - | يُعَانِي الطِّفْلُ مِنَ التَّوَحُّدِ. | L'enfant est atteint d'autisme.
+1756 | sante | صَيْدَلَانِيٌّ | pharmaceutique | adj | C1 | ṣaydalāniyy | صَيْدَلَانِيَّةٌ | تَبِيعُ هٰذِهِ الشَّرِكَةُ مُنْتَجَاتٍ صَيْدَلَانِيَّةً. | Cette société vend des produits pharmaceutiques.
+1758 | sante | بَوْلٌ | urine | n | C1 | bawl | - | فَحَصَ الطَّبِيبُ عَيِّنَةً مِنَ الْبَوْلِ. | Le médecin a examiné un échantillon d'urine.
+1761 | sante | تَنَاسُلِيٌّ | reproducteur | adj | C1 | tanāsuliyy | تَنَاسُلِيَّةٌ | تَخْتَلِفُ الْأَعْضَاءُ التَّنَاسُلِيَّةُ بَيْنَ الْحَيَوَانَاتِ. | Les organes reproducteurs diffèrent d'un animal à l'autre.
+1762 | sante | اِسْتِقْلَابٌ | métabolisme | n | C1 | istiqlāb | - | الرِّيَاضَةُ تُنَشِّطُ الِاسْتِقْلَابَ فِي الْجِسْمِ. | Le sport stimule le métabolisme du corps.
+1764 | sante | مَصْلٌ | sérum | n | C1 | maṣl | أَمْصَالٌ | أُعْطِيَ الْمَرِيضُ مَصْلًا فِي الْوَرِيدِ. | On a administré un sérum au malade par voie intraveineuse.
+1765 | sante | بَكْتِيرِيٌّ | bactérien | adj | C1 | baktīriyy | بَكْتِيرِيَّةٌ | أَصَابَهُ اِلْتِهَابٌ بَكْتِيرِيٌّ فِي الْحَلْقِ. | Il a eu une infection bactérienne à la gorge.
+1766 | sante | بَارَانُوِيٌّ | paranoïaque | adj | C1 | bārānuwiyy | بَارَانُوِيَّةٌ | صَارَ الرَّجُلُ بَارَانُوِيًّا يَشُكُّ فِي الْجَمِيعِ. | L'homme est devenu paranoïaque et se méfie de tout le monde.
+1768 | sante | تَدَخُّلِيٌّ | invasif (médecine), qui nécessite une intervention | adj | C1 | tadakhkhuliyy | تَدَخُّلِيَّةٌ | أَجْرَى الطَّبِيبُ فَحْصًا تَدَخُّلِيًّا لِلْمَعِدَةِ. | Le médecin a pratiqué un examen invasif de l'estomac.
+1769 | sante | قَلْبِيٌّ وِعَائِيٌّ | cardiovasculaire | adj | C1 | qalbiyy wiʿāʾiyy | - | تُسَبِّبُ السِّمْنَةُ أَمْرَاضًا قَلْبِيَّةً وِعَائِيَّةً. | L'obésité provoque des maladies cardiovasculaires.
+1771 | sante | بَدِينٌ | obèse, très gros | adj | C1 | badīn | بَدِينَةٌ | الرَّجُلُ الْبَدِينُ يَحْتَاجُ إِلَى حِمْيَةٍ. | L'homme obèse a besoin d'un régime.
+1772 | sante | ثُنَائِيُّ الْقُطْبِ | bipolaire | adj | C1 | thunāʾiyy al-quṭb | - | يُعَالِجُ الطَّبِيبُ مَرِيضًا مُصَابًا بِاضْطِرَابٍ ثُنَائِيِّ الْقُطْبِ. | Le médecin soigne un malade atteint de trouble bipolaire.
+1774 | sante | تَشْرِيحُ الْجُثَّةِ | autopsie | n | C1 | tashrīḥ al-juththa | - | أَمَرَ الْقَاضِي بِتَشْرِيحِ الْجُثَّةِ لِمَعْرِفَةِ سَبَبِ الْوَفَاةِ. | Le juge a ordonné une autopsie pour connaître la cause du décès.
+1777 | sante | اِرْتِجَاجٌ فِي الدِّمَاغِ | commotion cérébrale | n | C1 | irtijāj fī ad-dimāgh | - | أُصِيبَ اللَّاعِبُ بِارْتِجَاجٍ فِي الدِّمَاغِ. | Le joueur a eu une commotion cérébrale.
+1780 | sante | طُولُ الْعُمْرِ | longévité | n | C1 | ṭūl al-ʿumr | - | الرِّيَاضَةُ تُسَاعِدُ عَلَى طُولِ الْعُمْرِ. | Le sport favorise la longévité.
+1782 | sante | دَوَائِيٌّ | médicinal | adj | C1 | dawāʾiyy | دَوَائِيَّةٌ | لِهٰذِهِ الْأَعْشَابِ خَوَاصُّ دَوَائِيَّةٌ. | Ces herbes ont des propriétés médicinales.
+1784 | sante | نِيكُوتِينٌ | nicotine | n | C1 | nīkūtīn | - | يُوجَدُ النِّيكُوتِينُ فِي التَّبْغِ. | La nicotine se trouve dans le tabac.
+1788 | sante | غَرْسَةٌ | implant | n | C1 | gharsa | غَرْسَاتٌ | وَضَعَ الطَّبِيبُ غَرْسَةً فِي السِّنِّ. | Le dentiste a posé un implant dans la dent.
+1791 | sante | اِنْقِبَاضٌ | contraction (musculaire) | n | C1 | inqibāḍ | اِنْقِبَاضَاتٌ | يَحْدُثُ اِنْقِبَاضُ الْعَضَلَةِ عِنْدَ الْحَرَكَةِ. | La contraction du muscle se produit quand on bouge.
+1792 | sante | صَرَعٌ | épilepsie | n | C1 | ṣaraʿ | - | يُعَانِي الطِّفْلُ مِنَ الصَّرَعِ. | L'enfant souffre d'épilepsie.
+1799 | sante | مُقَوٍّ | tonique, fortifiant | n | C1 | muqawwī | مُقَوِّيَاتٌ | شَرِبَ الْعَجُوزُ مُقَوِّيًا بَعْدَ مَرَضِهِ. | Le vieil homme a pris un fortifiant après sa maladie.
+1805 | sante | نَفْسَانِيٌّ | psychiatrique, psychique | adj | C1 | nafsāniyy | نَفْسَانِيَّةٌ | دَخَلَ الْمَرِيضُ مُسْتَشْفًى نَفْسَانِيًّا. | Le malade est entré dans un hôpital psychiatrique.
+1807 | sante | رُهَابُ الْأَمَاكِنِ الْمُغْلَقَةِ | claustrophobie | n | C1 | ruhāb al-amākin al-mughlaqa | - | يَتَجَنَّبُ الْمِصْعَدَ بِسَبَبِ رُهَابِ الْأَمَاكِنِ الْمُغْلَقَةِ. | Il évite l'ascenseur à cause de sa claustrophobie.
+1808 | sante | مُسْتَوْصَفٌ | dispensaire | n | C1 | mustawṣaf | مُسْتَوْصَفَاتٌ | ذَهَبْتُ إِلَى الْمُسْتَوْصَفِ لِفَحْصِ الْأَطْفَالِ. | Je suis allé au dispensaire pour faire examiner les enfants.
+1810 | sante | قَلِيلُ الْحَرَكَةِ | sédentaire, peu actif | adj | C1 | qalīl al-ḥaraka | - | نَمَطُ الْحَيَاةِ قَلِيلُ الْحَرَكَةِ يُضِرُّ بِالْجِسْمِ. | Un mode de vie sédentaire nuit au corps.
+1814 | sante | أَعْطَى مُهَدِّئًا | administrer un sédatif | expr | C1 | aʿṭā muhaddiʾ | - | أَعْطَى الطَّبِيبُ الْمَرِيضَ مُهَدِّئًا لِيَنَامَ. | Le médecin a donné un sédatif au malade pour qu'il dorme.
+1818 | sante | شَقٌّ جِرَاحِيٌّ | incision (chirurgicale) | n | C1 | shaqq jirāḥiyy | شُقُوقٌ جِرَاحِيَّةٌ | أَجْرَى الْجَرَّاحُ شَقًّا جِرَاحِيًّا صَغِيرًا فِي الْبَطْنِ. | Le chirurgien a pratiqué une petite incision dans le ventre.
+
+1842 | sante | سَيْكُوبَاتِيٌّ | psychopathe | n | C1 | saykūbātiyy | سَيْكُوبَاتِيُّونَ | الْمُجْرِمُ سَيْكُوبَاتِيٌّ لَا يَشْعُرُ بِالنَّدَمِ. | Le criminel est un psychopathe qui ne ressent aucun remords.
+1847 | sante | إِزَالَةُ السُّمُومِ | cure de désintoxication, désintoxication | n | C1 | izālat as-sumūm | - | دَخَلَ الْمُدْمِنُ مَرْكَزًا لِإِزَالَةِ السُّمُومِ. | Le toxicomane est entré dans un centre de désintoxication.
+1849 | sante | مُدْمِنُ مُخَدِّرَاتٍ | drogué, toxicomane | n | C1 | mudmin mukhaddirāt | مُدْمِنُو مُخَدِّرَاتٍ | عَالَجَ الطَّبِيبُ مُدْمِنَ مُخَدِّرَاتٍ فِي الْمَرْكَزِ. | Le médecin a soigné un toxicomane au centre.
+1855 | sante | تَنْوِيمٌ مَغْنَاطِيسِيٌّ | hypnose | n | C1 | tanwīm maghnāṭīsiyy | - | يُعَالِجُ بَعْضُ الْأَطِبَّاءِ الْقَلَقَ بِالتَّنْوِيمِ الْمَغْنَاطِيسِيِّ. | Certains médecins soignent l'anxiété par l'hypnose.
+1857 | sante | سُوءُ التَّغْذِيَةِ | malnutrition | n | C1 | sūʾ at-taghdhiya | - | يُعَانِي أَطْفَالٌ كَثِيرُونَ مِنْ سُوءِ التَّغْذِيَةِ. | Beaucoup d'enfants souffrent de malnutrition.
+1987 | sante | مُصَابٌ بِسُوءِ التَّغْذِيَةِ | mal nourri, dénutri | adj | C1 | muṣāb bi sūʾ at-taghdhiya | - | كَانَ الطِّفْلُ مُصَابًا بِسُوءِ التَّغْذِيَةِ. | L'enfant était mal nourri.
+1872 | sante | تَرْطِيبٌ | hydratation | n | C1 | tarṭīb | - | يُسَاعِدُ شُرْبُ الْمَاءِ عَلَى تَرْطِيبِ الْجِسْمِ. | Boire de l'eau aide à hydrater le corps.
+1875 | sante | مَنْعُ الْحَمْلِ | contraception | n | C1 | manʿ al-ḥaml | - | يَشْرَحُ الطَّبِيبُ طُرُقَ مَنْعِ الْحَمْلِ لِلزَّوْجَيْنِ. | Le médecin explique aux époux les méthodes de contraception.
+1894 | sante | مَانِعُ الْحَمْلِ | contraceptif | n | C1 | māniʿ al-ḥaml | مَوَانِعُ الْحَمْلِ | وَصَفَ الطَّبِيبُ لِلزَّوْجَةِ مَانِعَ الْحَمْلِ. | Le médecin a prescrit un contraceptif à l'épouse.
+1877 | sante | غَيْرُ مُؤَمَّنٍ عَلَيْهِ | non assuré, sans assurance | adj | C1 | ghayr muʾamman ʿalayh | - | دَفَعَ الْمَرِيضُ غَيْرُ الْمُؤَمَّنِ عَلَيْهِ ثَمَنَ الْعِلَاجِ كَامِلًا. | Le malade non assuré a payé le traitement en entier.
+1882 | sante | فَتْرَةُ الْحَضَانَةِ | période d'incubation | n | C1 | fatrat al-ḥaḍāna | - | فَتْرَةُ الْحَضَانَةِ لِهٰذَا الْمَرَضِ أُسْبُوعَانِ. | La période d'incubation de cette maladie est de deux semaines.
+1884 | sante | يُمْكِنُ تَجَنُّبُهُ | évitable | adj | C1 | yumkin tajannubuh | - | هٰذَا الْمَرَضُ يُمْكِنُ تَجَنُّبُهُ بِالنَّظَافَةِ. | Cette maladie peut être évitée par l'hygiène.
+1885 | sante | حَاضِنَةٌ | couveuse, incubateur | n | C1 | ḥāḍina | حَوَاضِنُ | وُضِعَ الطِّفْلُ الْخَدِيجُ فِي حَاضِنَةٍ. | Le bébé prématuré a été mis en couveuse.
+1888 | sante | كِيسَةٌ | kyste | n | C1 | kīsa | كِيسَاتٌ | ظَهَرَتْ كِيسَةٌ فِي الْكُلْيَةِ. | Un kyste est apparu dans le rein.
+1889 | sante | اِسْتِئْصَالٌ | éradication, ablation | n | C1 | istiʾṣāl | - | نَجَحَتِ الدُّوَلُ فِي اِسْتِئْصَالِ شَلَلِ الْأَطْفَالِ. | Les pays ont réussi à éradiquer la polio.
+1891 | sante | تَسَمُّمٌ | intoxication, empoisonnement | n | C1 | tasammum | - | أُصِيبَ الطِّفْلُ بِتَسَمُّمٍ بَعْدَ شُرْبِ الدَّوَاءِ. | L'enfant a été intoxiqué après avoir bu le médicament.
+1900 | sante | سَالْمُونِيلَا | salmonelle | n | C1 | sālmūnīlā | - | تُسَبِّبُ السَّالْمُونِيلَا تَسَمُّمًا غِذَائِيًّا. | La salmonelle provoque une intoxication alimentaire.
+1905 | sante | عِلَاجٌ إِشْعَاعِيٌّ | radiothérapie | n | C1 | ʿilāj ishʿāʿiyy | - | يَخْضَعُ الْمَرِيضُ لِعِلَاجٍ إِشْعَاعِيٍّ ضِدَّ السَّرَطَانِ. | Le malade suit une radiothérapie contre le cancer.
+1906 | sante | طِبُّ الْقَلْبِ | cardiologie | n | C1 | ṭibb al-qalb | - | يَعْمَلُ أَخِي فِي قِسْمِ طِبِّ الْقَلْبِ. | Mon frère travaille au service de cardiologie.
+1909 | sante | مُصَابٌ بِالْغَثَيَانِ | nauséeux, qui a la nausée | adj | C1 | muṣāb bi al-ghathayān | - | كَانَ الرَّاكِبُ مُصَابًا بِالْغَثَيَانِ طَوَالَ الرِّحْلَةِ. | Le passager avait la nausée pendant tout le voyage.
+1911 | sante | ثُلُثُ الْحَمْلِ | trimestre (de grossesse) | n | C1 | thuluth al-ḥaml | أَثْلَاثُ الْحَمْلِ | تَشْعُرُ الْمَرْأَةُ بِالتَّعَبِ فِي ثُلُثِ الْحَمْلِ الْأَوَّلِ. | La femme se sent fatiguée au premier trimestre de la grossesse.
+1914 | sante | وَخْزٌ بِالْإِبَرِ | acupuncture | n | C1 | wakhz bi al-ibar | - | يُجَرِّبُ بَعْضُ النَّاسِ الْوَخْزَ بِالْإِبَرِ لِتَخْفِيفِ الْأَلَمِ. | Certains essaient l'acupuncture pour atténuer la douleur.
+1918 | sante | كَثِيرُ الْمَرَضِ | maladif, souvent malade | adj | C1 | kathīr al-maraḍ | - | كَانَ طِفْلًا كَثِيرَ الْمَرَضِ. | C'était un enfant maladif.
+1919 | sante | قُرْحَةُ الْمَعِدَةِ | ulcère à l'estomac | n | C1 | qurḥat al-maʿida | قُرَحُ الْمَعِدَةِ | أَصَابَتْهُ قُرْحَةُ الْمَعِدَةِ بَعْدَ سَنَوَاتٍ مِنَ الْقَلَقِ. | Il a eu un ulcère à l'estomac après des années d'anxiété.
+1921 | sante | إِفْرَاطٌ فِي الِاسْتِعْمَالِ | abus, usage excessif | n | C1 | ifrāṭ fī al-istiʿmāl | - | يُتْعِبُ الْإِفْرَاطُ فِي الِاسْتِعْمَالِ الْعَيْنَيْنِ. | L'usage excessif fatigue les yeux.
+1922 | sante | قَيْحٌ | pus | n | C1 | qayḥ | - | خَرَجَ الْقَيْحُ مِنَ الْجُرْحِ. | Du pus est sorti de la plaie.
+1923 | sante | مُنَظِّمُ ضَرَبَاتِ الْقَلْبِ | stimulateur cardiaque | n | C1 | munaẓẓim ḍarabāt al-qalb | - | زَرَعَ الْجَرَّاحُ مُنَظِّمَ ضَرَبَاتِ الْقَلْبِ فِي صَدْرِ الْمَرِيضِ. | Le chirurgien a posé un stimulateur cardiaque dans la poitrine du malade.
+1924 | sante | جِهَازُ التَّنَفُّسِ الِاصْطِنَاعِيِّ | respirateur artificiel | n | C1 | jihāz at-tanaffus al-iṣṭināʿiyy | - | وُضِعَ الْمَرِيضُ عَلَى جِهَازِ التَّنَفُّسِ الِاصْطِنَاعِيِّ. | Le malade a été mis sous respirateur artificiel.
+1931 | sante | تَلَعْثَمَ | bégayer, balbutier | v | C1 | talaʿthama | يَتَلَعْثَمُ · تَلَعْثُمٌ | تَلَعْثَمَ الطِّفْلُ حِينَ خَافَ. | L'enfant a bégayé quand il a eu peur.
+1933 | sante | مُضَادُّ الِاكْتِئَابِ | antidépresseur | n | C1 | muḍādd al-iktiʾāb | مُضَادَّاتُ الِاكْتِئَابِ | يَأْخُذُ مُضَادَّ الِاكْتِئَابِ كُلَّ صَبَاحٍ. | Il prend un antidépresseur chaque matin.
+1938 | sante | مَصْرُوعٌ | épileptique | adj | C1 | maṣrūʿ | مَصْرُوعَةٌ · مَصْرُوعُونَ | عَالَجَ الطَّبِيبُ شَابًّا مَصْرُوعًا. | Le médecin a soigné un jeune homme épileptique.
+1945 | sante | خَلَلٌ | anomalie, dysfonctionnement | n | C1 | khalal | اِخْتِلَالَاتٌ | أَظْهَرَ الْفَحْصُ خَلَلًا فِي وَظَائِفِ الْكُلْيَةِ. | L'examen a montré une anomalie du fonctionnement du rein.
+1950 | sante | مُنْقِذٌ لِلْحَيَاةِ | qui sauve des vies | adj | C1 | munqidh li al-ḥayā | - | قَدَّمَ الْمُسْعِفُ إِسْعَافًا مُنْقِذًا لِلْحَيَاةِ. | Le secouriste a donné des soins qui sauvent la vie.
+1951 | sante | خَدَرٌ | engourdissement | n | C1 | khadar | - | أَشْعُرُ بِخَدَرٍ فِي أَصَابِعِي. | Je ressens un engourdissement dans les doigts.
+1957 | sante | جُرْحٌ غَائِرٌ | entaille profonde, balafre | n | C1 | jurḥ ghāʾir | جُرُوحٌ غَائِرَةٌ | أُصِيبَ الرَّجُلُ بِجُرْحٍ غَائِرٍ فِي سَاقِهِ. | L'homme a eu une entaille profonde à la jambe.
+1958 | sante | حُرْقَةُ الْمَعِدَةِ | brûlures d'estomac | n | C1 | ḥurqat al-maʿida | - | أُعَانِي مِنْ حُرْقَةِ الْمَعِدَةِ بَعْدَ الْأَكْلِ. | Je souffre de brûlures d'estomac après les repas.
+1961 | sante | كُزَازٌ | tétanos | n | C1 | kuzāz | - | يَحْمِي اللِّقَاحُ مِنَ الْكُزَازِ. | Le vaccin protège du tétanos.
+1963 | sante | قَابِلٌ لِلْعِلَاجِ | soignable, curable | adj | C1 | qābil li al-ʿilāj | قَابِلَةٌ لِلْعِلَاجِ | هٰذَا الْمَرَضُ قَابِلٌ لِلْعِلَاجِ. | Cette maladie est soignable.
+1967 | sante | خَاصٌّ بِالْأَطْفَالِ | pédiatrique, pour enfants | adj | C1 | khāṣṣ bi al-aṭfāl | - | هٰذَا الدَّوَاءُ خَاصٌّ بِالْأَطْفَالِ. | Ce médicament est destiné aux enfants.
+1981 | sante | أَزْمَةُ مُنْتَصَفِ الْعُمْرِ | crise de la quarantaine | n | C1 | azmat muntaṣaf al-ʿumr | - | يَمُرُّ بَعْضُ الرِّجَالِ بِأَزْمَةِ مُنْتَصَفِ الْعُمْرِ. | Certains hommes traversent une crise de la quarantaine.
+1992 | sante | قِشْرَةُ الْجُرْحِ | croûte (d'une plaie) | n | C1 | qishrat al-jurḥ | - | قِشْرَةُ الْجُرْحِ تَحْمِيهِ حَتَّى يَلْتَئِمَ. | La croûte protège la plaie jusqu'à sa cicatrisation.
+2000 | sante | ثُؤْلُولٌ | verrue | n | C1 | thuʾlūl | ثَآلِيلُ | ظَهَرَ ثُؤْلُولٌ فِي يَدِ الطِّفْلِ. | Une verrue est apparue sur la main de l'enfant.
+2002 | sante | مُفْرِطُ الْحَرَكَةِ | hyperactif | adj | C1 | mufriṭ al-ḥaraka | - | الطِّفْلُ مُفْرِطُ الْحَرَكَةِ لَا يَجْلِسُ. | L'enfant est hyperactif et ne reste pas assis.
+2014 | sante | مَرِيضٌ مُقِيمٌ | patient hospitalisé | n | C1 | marīḍ muqīm | مَرْضَى مُقِيمُونَ | يَبِيتُ الْمَرِيضُ الْمُقِيمُ فِي الْمُسْتَشْفَى لَيَالِيَ. | Le patient hospitalisé passe plusieurs nuits à l'hôpital.
+2023 | sante | اِسْتِقْلَابِيٌّ | métabolique | adj | C1 | istiqlābiyy | اِسْتِقْلَابِيَّةٌ | السُّكَّرِيُّ مَرَضٌ اِسْتِقْلَابِيٌّ. | Le diabète est une maladie métabolique.
+2027 | sante | زَيْتُ الْخِرْوَعِ | huile de ricin | n | C1 | zayt al-khirwaʿ | - | يَسْتَعْمِلُ النَّاسُ زَيْتَ الْخِرْوَعِ لِتَقْوِيَةِ الشَّعْرِ. | Les gens utilisent l'huile de ricin pour fortifier les cheveux.
+2028 | sante | مَا قَبْلَ الْوِلَادَةِ | prénatal | adj | C1 | mā qabl al-wilāda | - | تَحْضُرُ الْحَامِلُ فُحُوصَ مَا قَبْلَ الْوِلَادَةِ. | La femme enceinte passe les examens prénataux.
+2029 | sante | سِنُّ الْيَأْسِ | ménopause | n | C1 | sinn al-yaʾs | - | تَدْخُلُ الْمَرْأَةُ سِنَّ الْيَأْسِ بَعْدَ الْخَمْسِينَ. | La femme entre dans la ménopause après cinquante ans.
+2033 | sante | نَابِضٌ | pulsatile, qui bat | adj | C1 | nābiḍ | نَابِضَةٌ | أَشْعُرُ بِأَلَمٍ نَابِضٍ فِي رَأْسِي. | Je ressens une douleur pulsatile à la tête.
+2045 | sante | جُذَامٌ | lèpre | n | C1 | judhām | - | الْجُذَامُ مَرَضٌ جِلْدِيٌّ مُزْمِنٌ. | La lèpre est une maladie chronique de la peau.
+2046 | sante | فَتْقٌ | hernie | n | C1 | fatq | فُتُوقٌ | أُجْرِيَتْ لَهُ عَمَلِيَّةٌ لِعِلَاجِ الْفَتْقِ. | Il a été opéré pour soigner une hernie.
+2049 | sante | حَمْضٌ لَبَنِيٌّ | acide lactique | n | C1 | ḥamḍ labaniyy | - | يَتَجَمَّعُ الْحَمْضُ اللَّبَنِيُّ فِي الْعَضَلَاتِ بَعْدَ الْجَرْيِ. | L'acide lactique s'accumule dans les muscles après la course.
+2050 | sante | خَرِفٌ | sénile | adj | C1 | kharif | خَرِفَةٌ | صَارَ الْعَجُوزُ خَرِفًا. | Le vieillard est devenu sénile.
+2053 | sante | اِنْخِفَاضُ حَرَارَةِ الْجِسْمِ | hypothermie | n | C1 | inkhifāḍ ḥarārat al-jism | - | مَاتَ الْمُتَسَلِّقُ بِسَبَبِ اِنْخِفَاضِ حَرَارَةِ الْجِسْمِ. | L'alpiniste est mort d'hypothermie.
+2055 | sante | مَاءٌ أَبْيَضُ | cataracte | n | C1 | māʾ abyaḍ | - | أُجْرِيَتْ لِجَدِّي عَمَلِيَّةُ الْمَاءِ الْأَبْيَضِ. | Mon grand-père a été opéré de la cataracte.
+2064 | sante | مُمَرِّضَةُ رِعَايَةِ الطُّفُولَةِ | infirmière puéricultrice | n | C1 | mumarriḍat riʿāyat aṭ-ṭufūla | - | سَأَلْتُ مُمَرِّضَةَ رِعَايَةِ الطُّفُولَةِ عَنْ نَوْمِ الرَّضِيعِ. | J'ai interrogé l'infirmière puéricultrice sur le sommeil du nourrisson.
+2078 | sante | آلَامُ النُّمُوِّ | douleurs de croissance | n | C1 | ālām an-numuww | - | يَشْكُو الْوَلَدُ مِنْ آلَامِ النُّمُوِّ فِي سَاقَيْهِ. | Le garçon se plaint de douleurs de croissance aux jambes.
+2098 | sante | فِي أَتَمِّ الصِّحَّةِ | en pleine forme, en parfaite santé | expr | C1 | fī atamm aṣ-ṣiḥḥa | - | بَعْدَ الْعَمَلِيَّةِ عَادَ جَدِّي فِي أَتَمِّ الصِّحَّةِ. | Après l'opération, mon grand-père est revenu en pleine forme.
+2101 | sante | فَعَلَ فِعْلَهُ | faire des ravages, laisser des traces | expr | C1 | faʿala fiʿlah | - | فَعَلَ السَّهَرُ فِعْلَهُ فِي صِحَّتِهِ. | Les veillées ont fait des ravages dans sa santé.
+
+1776 | sante | عِلْمُ الْأَمْرَاضِ | pathologie, science des maladies | n | C2 | ʿilm al-amrāḍ | - | يَدْرُسُ الطَّالِبُ عِلْمَ الْأَمْرَاضِ فِي كُلِّيَّةِ الطِّبِّ. | L'étudiant étudie la pathologie à la faculté de médecine.
+1779 | sante | فُصَامٌ | schizophrénie | n | C2 | fuṣām | - | يُعَالِجُ الطَّبِيبُ مَرِيضًا يُعَانِي مِنَ الْفُصَامِ. | Le médecin soigne un malade atteint de schizophrénie.
+1781 | sante | مُتَعَلِّقٌ بِالْجِهَازِ الْعَصَبِيِّ | neurologique | adj | C2 | mutaʿalliq bi al-jihāz al-ʿaṣabiyy | - | هٰذَا اضْطِرَابٌ مُتَعَلِّقٌ بِالْجِهَازِ الْعَصَبِيِّ. | C'est un trouble neurologique.
+1785 | sante | هَذَيَانِيٌّ | délirant | adj | C2 | hadhayāniyy | هَذَيَانِيَّةٌ | أَصْبَحَ كَلَامُ الْمَرِيضِ هَذَيَانِيًّا مِنْ شِدَّةِ الْحُمَّى. | Le discours du malade est devenu délirant à cause de la forte fièvre.
+1787 | sante | رِئَوِيٌّ | pulmonaire | adj | C2 | riʾawiyy | رِئَوِيَّةٌ | يَشْكُو الْمَرِيضُ مِنْ مَرَضٍ رِئَوِيٍّ مُزْمِنٍ. | Le malade souffre d'une maladie pulmonaire chronique.
+1789 | sante | اِحْتِوَاءٌ | confinement, endiguement | n | C2 | iḥtiwāʾ | - | نَجَحَتِ الْحُكُومَةُ فِي اِحْتِوَاءِ الْوَبَاءِ. | Le gouvernement a réussi à endiguer l'épidémie.
+1794 | sante | كُلَوِيٌّ | rénal | adj | C2 | kulawiyy | كُلَوِيَّةٌ | أُصِيبَ الرَّجُلُ بِفَشَلٍ كُلَوِيٍّ. | L'homme a eu une insuffisance rénale.
+1795 | sante | ذُهَانِيٌّ | psychotique | adj | C2 | dhuhāniyy | ذُهَانِيَّةٌ | عَانَى الْمَرِيضُ مِنْ نَوْبَةٍ ذُهَانِيَّةٍ. | Le malade a eu un épisode psychotique.
+1796 | sante | بَارَانُويَا | paranoïa | n | C2 | bārānūyā | - | تَجْعَلُ الْبَارَانُويَا الْمَرِيضَ يَشُكُّ فِي أَقْرَبِ النَّاسِ. | La paranoïa fait douter le malade de ses plus proches.
+1797 | sante | إِكْلِيلِيٌّ | coronaire | adj | C2 | iklīliyy | إِكْلِيلِيَّةٌ | يُغَذِّي الشِّرْيَانُ الْإِكْلِيلِيُّ عَضَلَةَ الْقَلْبِ. | L'artère coronaire nourrit le muscle cardiaque.
+1798 | sante | طِبُّ الْأَسْنَانِ | dentisterie, médecine dentaire | n | C2 | ṭibb al-asnān | - | تَخَرَّجَتْ أُخْتِي فِي كُلِّيَّةِ طِبِّ الْأَسْنَانِ. | Ma sœur est diplômée de la faculté de dentisterie.
+1800 | sante | دُوبَامِينٌ | dopamine | n | C2 | dūbāmīn | - | يُفْرِزُ الدِّمَاغُ الدُّوبَامِينَ عِنْدَ الشُّعُورِ بِالسَّعَادَةِ. | Le cerveau sécrète de la dopamine quand on est heureux.
+1801 | sante | مُتَوَطِّنٌ | endémique | adj | C2 | mutawaṭṭin | مُتَوَطِّنَةٌ | الْمَلَارِيَا مَرَضٌ مُتَوَطِّنٌ فِي بَعْضِ الْمَنَاطِقِ. | Le paludisme est une maladie endémique dans certaines régions.
+1803 | sante | عِلْمُ الْأَوْرَامِ | oncologie | n | C2 | ʿilm al-awrām | - | يَعْمَلُ الدُّكْتُورُ فِي قِسْمِ عِلْمِ الْأَوْرَامِ. | Le docteur travaille au service d'oncologie.
+1820 | sante | فِسْيُولُوجِيٌّ | physiologique | adj | C2 | fisyūlūjiyy | فِسْيُولُوجِيَّةٌ | التَّعَبُ بَعْدَ الْجَرْيِ أَمْرٌ فِسْيُولُوجِيٌّ. | La fatigue après la course est un phénomène physiologique.
+1821 | sante | تِرْيَاقٌ | antidote | n | C2 | tiryāq | تَرَايِيقُ | أَعْطَاهُ الطَّبِيبُ تِرْيَاقًا ضِدَّ سُمِّ الْأَفْعَى. | Le médecin lui a donné un antidote contre le venin du serpent.
+1822 | sante | اِسْتِرْدَادُ الْعَافِيَةِ | rétablissement, recouvrement de la santé | n | C2 | istirdād al-ʿāfiya | - | يَحْتَاجُ اِسْتِرْدَادُ الْعَافِيَةِ إِلَى الصَّبْرِ وَالرَّاحَةِ. | Se rétablir demande de la patience et du repos.
+1823 | sante | عُقْمٌ | stérilité | n | C2 | ʿuqm | - | يُعَالِجُ الطَّبِيبُ حَالَاتِ الْعُقْمِ عِنْدَ الْأَزْوَاجِ. | Le médecin soigne les cas de stérilité chez les couples.
+1825 | sante | إِنْعَاشٌ | réanimation | n | C2 | inʿāsh | - | يَرْقُدُ الْمَرِيضُ فِي قِسْمِ الْإِنْعَاشِ. | Le malade est dans le service de réanimation.
+1826 | sante | هِسْتِيرِيَا | hystérie | n | C2 | histīriyā | - | أُصِيبَتِ الْمَرْأَةُ بِنَوْبَةِ هِسْتِيرِيَا بَعْدَ الصَّدْمَةِ. | La femme a eu une crise d'hystérie après le choc.
+1827 | sante | اِلْتِهَابُ الْحَنْجَرَةِ | laryngite | n | C2 | iltihāb al-ḥanjara | - | سَبَّبَ الْبَرْدُ اِلْتِهَابَ الْحَنْجَرَةِ وَبُحَّةَ الصَّوْتِ. | Le froid a causé une laryngite et un enrouement.
+1829 | sante | عِلَاجٌ بِالتَّنْوِيمِ الْمَغْنَاطِيسِيِّ | hypnothérapie | n | C2 | ʿilāj bi at-tanwīm al-maghnāṭīsiyy | - | جَرَّبَ الْمُدَخِّنُ عِلَاجًا بِالتَّنْوِيمِ الْمَغْنَاطِيسِيِّ لِيُقْلِعَ عَنِ التَّدْخِينِ. | Le fumeur a essayé l'hypnothérapie pour arrêter de fumer.
+1831 | sante | عِيَادَةُ الْمَدْرَسَةِ | infirmerie (de l'école) | n | C2 | ʿiyādat al-madrasa | - | ذَهَبَتِ التِّلْمِيذَةُ إِلَى عِيَادَةِ الْمَدْرَسَةِ. | L'élève est allée à l'infirmerie de l'école.
+1832 | sante | هُرْمُونِيٌّ | hormonal | adj | C2 | hurmūniyy | هُرْمُونِيَّةٌ | يُسَبِّبُ الِاخْتِلَالُ الْهُرْمُونِيُّ تَعَبًا شَدِيدًا. | Le déséquilibre hormonal provoque une forte fatigue.
+1833 | sante | وَرَمٌ خَبِيثٌ | tumeur maligne | n | C2 | waram khabīth | أَوْرَامٌ خَبِيثَةٌ | أَظْهَرَ التَّحْلِيلُ وَرَمًا خَبِيثًا فِي الْكَبِدِ. | L'analyse a révélé une tumeur maligne dans le foie.
+1836 | sante | مُسَكِّنٌ أَفْيُونِيٌّ | opioïde | n | C2 | musakkin afyūniyy | مُسَكِّنَاتٌ أَفْيُونِيَّةٌ | لَا يُعْطَى الْمُسَكِّنُ الْأَفْيُونِيُّ إِلَّا بِوَصْفَةٍ. | L'opioïde ne se donne que sur ordonnance.
+1837 | sante | إِنْذَارٌ طِبِّيٌّ | pronostic | n | C2 | indhār ṭibbiyy | - | قَالَ الطَّبِيبُ إِنَّ الْإِنْذَارَ الطِّبِّيَّ جَيِّدٌ. | Le médecin a dit que le pronostic est bon.
+1840 | sante | مُدَاوٍ | guérisseur | n | C2 | mudāwī | مُدَاوُونَ | ذَهَبَ الْفَلَّاحُ إِلَى مُدَاوٍ شَعْبِيٍّ. | Le paysan est allé voir un guérisseur traditionnel.
+1841 | sante | مِعَوِيٌّ | intestinal | adj | C2 | miʿawiyy | مِعَوِيَّةٌ | أُصِيبَ الطِّفْلُ بِاِلْتِهَابٍ مِعَوِيٍّ. | L'enfant a eu une infection intestinale.
+1844 | sante | فُطْرِيٌّ | fongique | adj | C2 | fuṭriyy | فُطْرِيَّةٌ | عَالَجَ الطَّبِيبُ عَدْوَى فُطْرِيَّةً فِي الْقَدَمِ. | Le médecin a soigné une infection fongique au pied.
+1845 | sante | عِلْمُ الْأَوْبِئَةِ | épidémiologie | n | C2 | ʿilm al-awbiʾa | - | يَدْرُسُ عِلْمُ الْأَوْبِئَةِ اِنْتِشَارَ الْأَمْرَاضِ. | L'épidémiologie étudie la propagation des maladies.
+1846 | sante | كُولِيرَا | choléra | n | C2 | kūlīrā | - | اِنْتَشَرَتِ الْكُولِيرَا بَيْنَ سُكَّانِ الْمُخَيَّمِ. | Le choléra s'est répandu parmi les habitants du camp.
+1848 | sante | غَسِيلُ الْكُلَى | dialyse | n | C2 | ghasīl al-kulā | - | يَذْهَبُ الْمَرِيضُ إِلَى غَسِيلِ الْكُلَى ثَلَاثَ مَرَّاتٍ فِي الْأُسْبُوعِ. | Le malade va à la dialyse trois fois par semaine.
+1853 | sante | بَلْسَمٌ | baume | n | C2 | balsam | بَلَاسِمُ | دَهَنَ الرَّجُلُ جُرْحَهُ بِبَلْسَمٍ. | L'homme a enduit sa plaie de baume.
+1854 | sante | كُولَاجِينٌ | collagène | n | C2 | kūlājīn | - | يَحْفَظُ الْكُولَاجِينُ شَبَابَ الْبَشَرَةِ. | Le collagène préserve la jeunesse de la peau.
+1856 | sante | عِلَاجٌ نَفْسِيٌّ | psychothérapie | n | C2 | ʿilāj nafsiyy | - | بَدَأَتِ الْمَرْأَةُ عِلَاجًا نَفْسِيًّا بَعْدَ وَفَاةِ أَبِيهَا. | La femme a commencé une psychothérapie après la mort de son père.
+1860 | sante | طِبُّ الْأَعْصَابِ | neurologie | n | C2 | ṭibb al-aʿṣāb | - | يَعْمَلُ الطَّبِيبُ فِي قِسْمِ طِبِّ الْأَعْصَابِ. | Le médecin travaille au service de neurologie.
+1861 | sante | زِرَاعَةُ الْأَعْضَاءِ | transplantation d'organes | n | C2 | zirāʿat al-aʿḍāʾ | - | أُجْرِيَتْ لَهُ عَمَلِيَّةُ زِرَاعَةِ الْأَعْضَاءِ بِنَجَاحٍ. | Sa transplantation d'organes a été réussie.
+1863 | sante | اِصْطِنَاعِيٌّ | artificiel, prosthétique | adj | C2 | iṣṭināʿiyy | اِصْطِنَاعِيَّةٌ | رَكَّبَ الطَّبِيبُ لَهُ طَرَفًا اِصْطِنَاعِيًّا. | Le médecin lui a posé un membre artificiel.
+1864 | sante | مُوَلِّدُ الضِّدِّ | antigène | n | C2 | muwallid aḍ-ḍidd | مُوَلِّدَاتُ الضِّدِّ | يُحَفِّزُ مُوَلِّدُ الضِّدِّ جِهَازَ الْمَنَاعَةِ. | L'antigène stimule le système immunitaire.
+1867 | sante | اِخْتِلَاجٌ | tic, spasme nerveux | n | C2 | ikhtilāj | - | يُصِيبُ الِاخْتِلَاجُ عَيْنَ الطِّفْلِ كُلَّمَا قَلِقَ. | Un tic touche l'œil de l'enfant chaque fois qu'il s'inquiète.
+1868 | sante | اِلْتِهَابُ السَّحَايَا | méningite | n | C2 | iltihāb as-saḥāyā | - | اِلْتِهَابُ السَّحَايَا مَرَضٌ خَطِيرٌ يُصِيبُ الْأَطْفَالَ. | La méningite est une maladie grave qui touche les enfants.
+1870 | sante | عِلْمُ الْأَشِعَّةِ | radiologie | n | C2 | ʿilm al-ashiʿʿa | - | تَخَصَّصَ أَخِي فِي عِلْمِ الْأَشِعَّةِ. | Mon frère s'est spécialisé en radiologie.
+1871 | sante | صَحْوٌ | sobriété, lucidité | n | C2 | ṣaḥw | - | عَادَ الرَّجُلُ إِلَى الصَّحْوِ بَعْدَ سَاعَاتٍ. | L'homme a retrouvé ses esprits au bout de quelques heures.
+1873 | sante | وَرَمٌ مِيلَانِينِيٌّ | mélanome | n | C2 | waram mīlāniniyy | - | يَنْشَأُ الْوَرَمُ الْمِيلَانِينِيُّ مِنْ خَلَايَا الْجِلْدِ. | Le mélanome naît des cellules de la peau.
+1876 | sante | ضُمُورٌ | atrophie | n | C2 | ḍumūr | - | أُصِيبَتِ الْعَضَلَةُ بِالضُّمُورِ بَعْدَ شَهْرَيْنِ فِي الْجَبِيرَةِ. | Le muscle s'est atrophié après deux mois dans le plâtre.
+1878 | sante | ذَاتِيُّ الْمَنَاعَةِ | auto-immun | adj | C2 | dhātiyy al-manāʿa | - | هٰذَا مَرَضٌ ذَاتِيُّ الْمَنَاعَةِ يُصِيبُ الْمَفَاصِلَ. | C'est une maladie auto-immune qui touche les articulations.
+1879 | sante | عَامِلٌ مُمْرِضٌ | agent pathogène | n | C2 | ʿāmil mumriḍ | عَوَامِلُ مُمْرِضَةٌ | يَقْضِي التَّعْقِيمُ عَلَى كُلِّ عَامِلٍ مُمْرِضٍ. | La stérilisation détruit tout agent pathogène.
+1887 | sante | عِلْمُ السُّمُومِ | toxicologie | n | C2 | ʿilm as-sumūm | - | يَعْمَلُ الْعَالِمُ فِي مُخْتَبَرِ عِلْمِ السُّمُومِ. | Le savant travaille dans un laboratoire de toxicologie.
+1892 | sante | حَدِيثُ الْوِلَادَةِ | nouveau-né, néonatal | adj | C2 | ḥadīth al-wilāda | حَدِيثُو الْوِلَادَةِ | الطِّفْلُ حَدِيثُ الْوِلَادَةِ يَنَامُ كَثِيرًا. | Le nouveau-né dort beaucoup.
+1895 | sante | عِلْمُ الْمَنَاعَةِ | immunologie | n | C2 | ʿilm al-manāʿa | - | يَدْرُسُ عِلْمُ الْمَنَاعَةِ دِفَاعَ الْجِسْمِ ضِدَّ الْأَمْرَاضِ. | L'immunologie étudie la défense du corps contre les maladies.
+1899 | sante | مَشِيمَةٌ | placenta | n | C2 | mashīma | مَشِيمَاتٌ | تُغَذِّي الْمَشِيمَةُ الْجَنِينَ فِي بَطْنِ أُمِّهِ. | Le placenta nourrit le fœtus dans le ventre de sa mère.
+1901 | sante | أُمُّ الدَّمِ | anévrisme | n | C2 | umm ad-dam | - | اِنْفَجَرَتْ أُمُّ الدَّمِ فِي شِرْيَانِ الدِّمَاغِ. | Un anévrisme a éclaté dans une artère du cerveau.
+1904 | sante | تَحْلِيلٌ نَفْسِيٌّ | psychanalyse | n | C2 | taḥlīl nafsiyy | - | اِهْتَمَّ الْأَطِبَّاءُ بِالتَّحْلِيلِ النَّفْسِيِّ لِفَهْمِ الْأَحْلَامِ. | Les médecins se sont intéressés à la psychanalyse pour comprendre les rêves.
+
+1910 | sante | مُعَادٍ لِلْمُجْتَمَعِ | sociopathe, antisocial | adj | C2 | muʿādī li al-mujtamaʿ | - | وَصَفَ الطَّبِيبُ الْمُجْرِمَ بِأَنَّهُ مُعَادٍ لِلْمُجْتَمَعِ. | Le médecin a décrit le criminel comme sociopathe.
+1912 | sante | غُدَّةٌ صَمَّاءُ | glande endocrine | n | C2 | ghudda ṣammāʾ | غُدَدٌ صَمَّاءُ | تُفْرِزُ الْغُدَّةُ الصَّمَّاءُ هُرْمُونَاتِهَا فِي الدَّمِ. | La glande endocrine sécrète ses hormones dans le sang.
+1913 | sante | أَلْبِينُو | albinos | n | C2 | albīnū | - | وُلِدَ الطِّفْلُ أَلْبِينُو بِبَشَرَةٍ بَيْضَاءَ جِدًّا. | L'enfant est né albinos, avec une peau très blanche.
+1915 | sante | اِلْتِهَابُ الْمَفَاصِلِ الرُّومَاتُوئِيدِيُّ | polyarthrite rhumatoïde | n | C2 | iltihāb al-mafāṣil ar-rūmātūʾīdiyy | - | يُسَبِّبُ اِلْتِهَابُ الْمَفَاصِلِ الرُّومَاتُوئِيدِيُّ آلَامًا شَدِيدَةً فِي الْيَدَيْنِ. | La polyarthrite rhumatoïde cause de fortes douleurs aux mains.
+1916 | sante | كُورْتِيزُولٌ | cortisol | n | C2 | kūrtīzūl | - | يَرْتَفِعُ الْكُورْتِيزُولُ فِي الدَّمِ عِنْدَ التَّوَتُّرِ. | Le cortisol augmente dans le sang en cas de stress.
+1920 | sante | بَتْرٌ | amputation | n | C2 | batr | - | أَجْرَى الْجَرَّاحُ بَتْرَ السَّاقِ لِإِنْقَاذِ الْمَرِيضِ. | Le chirurgien a amputé la jambe pour sauver le malade.
+1925 | sante | هَذَيَانٌ | délire, délire fébrile | n | C2 | hadhayān | - | أَصَابَهُ هَذَيَانٌ مِنْ شِدَّةِ الْحُمَّى. | Un délire l'a pris à cause de la forte fièvre.
+1926 | sante | مُمْرِضٌ | pathogène | adj | C2 | mumriḍ | مُمْرِضَةٌ | الْجُرْثُومَةُ الْمُمْرِضَةُ تَدْخُلُ الْجِسْمَ مِنَ الْجُرْحِ. | Le germe pathogène entre dans le corps par la plaie.
+1927 | sante | خَاصٌّ بِكِبَارِ السِّنِّ | gériatrique, destiné aux personnes âgées | adj | C2 | khāṣṣ bi kibār as-sinn | - | هٰذَا قِسْمٌ خَاصٌّ بِكِبَارِ السِّنِّ. | C'est un service destiné aux personnes âgées.
+1928 | sante | مُعَدَّلُ الْإِصَابَةِ بِالْأَمْرَاضِ | morbidité, taux de morbidité | n | C2 | muʿaddal al-iṣāba bi al-amrāḍ | - | اِرْتَفَعَ مُعَدَّلُ الْإِصَابَةِ بِالْأَمْرَاضِ فِي الشِّتَاءِ. | Le taux de morbidité a augmenté en hiver.
+1930 | sante | تَهْدِئَةٌ | sédation, apaisement | n | C2 | tahdiʾa | - | يَحْتَاجُ الْمَرِيضُ إِلَى تَهْدِئَةٍ قَبْلَ الْعَمَلِيَّةِ. | Le malade a besoin d'une sédation avant l'opération.
+1932 | sante | جِرَاحَةُ الْعِظَامِ | chirurgie orthopédique | n | C2 | jirāḥat al-ʿiẓām | - | يَعْمَلُ عَمِّي طَبِيبًا فِي جِرَاحَةِ الْعِظَامِ. | Mon oncle est médecin en chirurgie orthopédique.
+1934 | sante | حُمَّى الضَّنْكِ | dengue | n | C2 | ḥummā aḍ-ḍank | - | تَنْقُلُ الْبَعُوضَةُ حُمَّى الضَّنْكِ إِلَى الْإِنْسَانِ. | Le moustique transmet la dengue à l'homme.
+1935 | sante | طِبُّ الْجِلْدِ | dermatologie | n | C2 | ṭibb al-jild | - | تَزُورُ الْفَتَاةُ عِيَادَةَ طِبِّ الْجِلْدِ بِسَبَبِ الْحُبُوبِ. | La jeune fille consulte en dermatologie à cause des boutons.
+1940 | sante | نَخْرٌ | nécrose | n | C2 | nakhr | - | سَبَّبَ اِنْقِطَاعُ الدَّمِ نَخْرَ الْعُضْوِ. | L'arrêt du sang a provoqué la nécrose de l'organe.
+1941 | sante | خَدْشٌ | écorchure, égratignure | n | C2 | khadsh | خُدُوشٌ | أُصِيبَ الْوَلَدُ بِخَدْشٍ فِي رُكْبَتِهِ. | Le garçon s'est fait une écorchure au genou.
+1942 | sante | اِلْتِهَابُ الْجِلْدِ | dermatite | n | C2 | iltihāb al-jild | - | سَبَّبَ الصَّابُونُ الْقَوِيُّ اِلْتِهَابَ الْجِلْدِ. | Le savon fort a causé une dermatite.
+1946 | sante | بِلَا أَعْرَاضٍ | asymptomatique | adj | C2 | bi lā aʿrāḍ | - | كَانَتِ الْإِصَابَةُ بِلَا أَعْرَاضٍ. | L'infection était asymptomatique.
+1952 | sante | أَفْيُونِيٌّ | opiacé | n | C2 | afyūniyy | أَفْيُونِيَّاتٌ | يُصْنَعُ الْمُخَدِّرُ الْأَفْيُونِيُّ مِنْ نَبَاتِ الْخَشْخَاشِ. | Le stupéfiant opiacé est fabriqué à partir du pavot.
+1953 | sante | صَدَفِيَّةٌ | psoriasis | n | C2 | ṣadafiyya | - | تُصِيبُ الصَّدَفِيَّةُ الْجِلْدَ بِبُقَعٍ حَمْرَاءَ. | Le psoriasis couvre la peau de plaques rouges.
+1954 | sante | فَرْزُ الْمَرْضَى | triage (des patients) | n | C2 | farz al-marḍā | - | يَبْدَأُ الطَّبِيبُ بِفَرْزِ الْمَرْضَى عِنْدَ وُصُولِهِمْ. | Le médecin commence par trier les patients à leur arrivée.
+1955 | sante | تَلَيُّفُ الْكَبِدِ | cirrhose | n | C2 | talayyuf al-kabid | - | يُسَبِّبُ الْإِفْرَاطُ فِي شُرْبِ الْخَمْرِ تَلَيُّفَ الْكَبِدِ. | L'abus de vin provoque une cirrhose du foie.
+1956 | sante | اِتِّسَاعٌ | dilatation, élargissement | n | C2 | ittisāʿ | - | يَظْهَرُ اِتِّسَاعُ حَدَقَةِ الْعَيْنِ فِي الظَّلَامِ. | La dilatation de la pupille apparaît dans l'obscurité.
+1959 | sante | مُعَالَجَةٌ مِثْلِيَّةٌ | homéopathie | n | C2 | muʿālaja mithliyya | - | تُفَضِّلُ جَدَّتِي الْمُعَالَجَةَ الْمِثْلِيَّةَ. | Ma grand-mère préfère l'homéopathie.
+1960 | sante | اِنْتِقَالٌ سَرَطَانِيٌّ | métastase | n | C2 | intiqāl saraṭāniyy | - | ظَهَرَ اِنْتِقَالٌ سَرَطَانِيٌّ إِلَى الرِّئَةِ. | Une métastase est apparue dans le poumon.
+1962 | sante | جَلْطَةٌ | thrombose, caillot de sang | n | C2 | jalṭa | جَلْطَاتٌ | أُصِيبَ الرَّجُلُ بِجَلْطَةٍ فِي سَاقِهِ. | L'homme a eu une thrombose à la jambe.
+1964 | sante | تَفَكُّكٌ | dissociation, désintégration | n | C2 | tafakkuk | - | يُعَانِي الْمَرِيضُ مِنْ تَفَكُّكٍ فِي الشَّخْصِيَّةِ. | Le malade souffre d'une dissociation de la personnalité.
+1965 | sante | إِدْرَارُ اللَّبَنِ | lactation | n | C2 | idrār al-laban | - | يَزِيدُ شُرْبُ الْمَاءِ مِنْ إِدْرَارِ اللَّبَنِ. | Boire de l'eau augmente la lactation.
+1968 | sante | مُضَادٌّ لِلْفَيْرُوسَاتِ | antiviral | n | C2 | muḍādd li al-fayrūsāt | مُضَادَّاتٌ لِلْفَيْرُوسَاتِ | وَصَفَ الطَّبِيبُ مُضَادًّا لِلْفَيْرُوسَاتِ. | Le médecin a prescrit un antiviral.
+1969 | sante | تَشَوُّهٌ | difformité, malformation | n | C2 | tashawwuh | تَشَوُّهَاتٌ | وُلِدَ الطِّفْلُ بِتَشَوُّهٍ فِي قَدَمِهِ. | L'enfant est né avec une malformation du pied.
+1970 | sante | مُؤَثِّرٌ عَقْلِيٌّ | psychotrope | n | C2 | muʾaththir ʿaqliyy | مُؤَثِّرَاتٌ عَقْلِيَّةٌ | يَمْنَعُ الْقَانُونُ بَيْعَ الْمُؤَثِّرَاتِ الْعَقْلِيَّةِ بِلَا وَصْفَةٍ. | La loi interdit la vente de psychotropes sans ordonnance.
+1972 | sante | تَحْتَ الْجِلْدِ | sous-cutané, sous la peau | adv | C2 | taḥt al-jild | - | حَقَنَ الطَّبِيبُ الدَّوَاءَ تَحْتَ الْجِلْدِ. | Le médecin a injecté le médicament sous la peau.
+1975 | sante | اِسْتِعْدَادٌ وِرَاثِيٌّ | prédisposition génétique | n | C2 | istiʿdād wirāthiyy | - | لِلسُّكَّرِيِّ اِسْتِعْدَادٌ وِرَاثِيٌّ فِي بَعْضِ الْأُسَرِ. | Le diabète a une prédisposition génétique dans certaines familles.
+1976 | sante | دُعَامَةٌ | stent | n | C2 | duʿāma | دُعَامَاتٌ | وَضَعَ الطَّبِيبُ دُعَامَةً فِي شِرْيَانِ الْقَلْبِ. | Le médecin a posé un stent dans l'artère du cœur.
+1977 | sante | خُرَّاجٌ | abcès | n | C2 | khurrāj | خَرَارِيجُ | ظَهَرَ خُرَّاجٌ فِي لِثَتِهِ. | Un abcès est apparu sur sa gencive.
+1978 | sante | حِدَّةُ الْبَصَرِ | acuité visuelle | n | C2 | ḥiddat al-baṣar | - | يَفْحَصُ الطَّبِيبُ حِدَّةَ الْبَصَرِ عِنْدَ الطِّفْلِ. | Le médecin vérifie l'acuité visuelle de l'enfant.
+1979 | sante | فِي غَيْبُوبَةٍ | comateux, dans le coma | expr | C2 | fī ghaybūba | - | ظَلَّ الْمَرِيضُ فِي غَيْبُوبَةٍ ثَلَاثَةَ أَيَّامٍ. | Le malade est resté dans le coma trois jours.
+1980 | sante | حَمْلِيٌّ | gestationnel | adj | C2 | ḥamliyy | حَمْلِيَّةٌ | أُصِيبَتِ الْمَرْأَةُ بِالسُّكَّرِيِّ الْحَمْلِيِّ. | La femme a eu un diabète gestationnel.
+1983 | sante | مَصَحٌّ | sanatorium | n | C2 | maṣaḥḥ | مَصَحَّاتٌ | عَالَجُوا الْمَرْضَى فِي مَصَحٍّ جَبَلِيٍّ. | On soignait les malades dans un sanatorium de montagne.
+1984 | sante | طِبُّ الْمَسَالِكِ الْبَوْلِيَّةِ | urologie | n | C2 | ṭibb al-masālik al-bawliyya | - | يَعْمَلُ الدُّكْتُورُ فِي قِسْمِ طِبِّ الْمَسَالِكِ الْبَوْلِيَّةِ. | Le docteur travaille en urologie.
+1988 | sante | طَرَفٌ اِصْطِنَاعِيٌّ | prothèse (membre artificiel) | n | C2 | ṭaraf iṣṭināʿiyy | أَطْرَافٌ اِصْطِنَاعِيَّةٌ | يَمْشِي الْجُنْدِيُّ بِطَرَفٍ اِصْطِنَاعِيٍّ بَعْدَ الْحَادِثِ. | Le soldat marche avec une prothèse après l'accident.
+1990 | sante | مَجْذُومٌ | lépreux | n | C2 | majdhūm | مَجْذُومُونَ | كَانَ الْمَجْذُومُونَ يُعْزَلُونَ فِي الْمَاضِي. | Autrefois, on isolait les lépreux.
+1991 | sante | تَجْدِيدُ الشَّبَابِ | rajeunissement | n | C2 | tajdīd ash-shabāb | - | يَبْحَثُ النَّاسُ عَنْ سِرِّ تَجْدِيدِ الشَّبَابِ. | Les gens cherchent le secret du rajeunissement.
+1994 | sante | اِلْتِهَابُ الدِّمَاغِ | encéphalite | n | C2 | iltihāb ad-dimāgh | - | سَبَّبَ الْفَيْرُوسُ اِلْتِهَابَ الدِّمَاغِ عِنْدَ الطِّفْلِ. | Le virus a causé une encéphalite chez l'enfant.
+1995 | sante | رَبْطُ الشِّرْيَانِ | ligature (d'une artère) | n | C2 | rabṭ ash-shiryān | - | أَجْرَى الْجَرَّاحُ رَبْطَ الشِّرْيَانِ لِإِيقَافِ النَّزِيفِ. | Le chirurgien a lié l'artère pour arrêter l'hémorragie.
+1996 | sante | ذَبْحَةٌ صَدْرِيَّةٌ | angine de poitrine | n | C2 | dhabḥa ṣadriyya | ذَبَحَاتٌ صَدْرِيَّةٌ | أُصِيبَ الْعَجُوزُ بِذَبْحَةٍ صَدْرِيَّةٍ عِنْدَ صُعُودِ السُّلَّمِ. | Le vieillard a eu une angine de poitrine en montant l'escalier.
+1997 | sante | اِنْصِمَامٌ | embolie | n | C2 | inṣimām | - | حَدَثَ اِنْصِمَامٌ فِي رِئَةِ الْمَرِيضِ. | Une embolie s'est produite dans le poumon du malade.
+1999 | sante | تَلْقِيحٌ اِصْطِنَاعِيٌّ | insémination artificielle | n | C2 | talqīḥ iṣṭināʿiyy | - | أَجْرَى الطَّبِيبُ تَلْقِيحًا اِصْطِنَاعِيًّا لِلزَّوْجَةِ. | Le médecin a pratiqué une insémination artificielle sur l'épouse.
+2003 | sante | اِبْيِضَاضُ الدَّمِ | leucémie | n | C2 | ibyiḍāḍ ad-dam | - | يُعَالَجُ اِبْيِضَاضُ الدَّمِ بِالْعِلَاجِ الْكِيمْيَائِيِّ. | La leucémie se soigne par la chimiothérapie.
+2004 | sante | تَآكُلُ الْمَفَاصِلِ | arthrose | n | C2 | taʾākul al-mafāṣil | - | يُصِيبُ تَآكُلُ الْمَفَاصِلِ كِبَارَ السِّنِّ. | L'arthrose touche les personnes âgées.
+2024 | sante | تَصَلُّبٌ | sclérose, durcissement | n | C2 | taṣallub | - | يُسَبِّبُ التَّصَلُّبُ ضَعْفًا فِي الْحَرَكَةِ. | La sclérose provoque une faiblesse des mouvements.
+2025 | sante | دُهْنٌ | lipide, matière grasse | n | C2 | duhn | دُهُونٌ | يَحْتَاجُ الْجِسْمُ إِلَى قَلِيلٍ مِنَ الدُّهْنِ. | Le corps a besoin d'un peu de lipides.
+2031 | sante | سَرَطَانَةٌ | carcinome | n | C2 | saraṭāna | سَرَطَانَاتٌ | أَظْهَرَتِ الْخَزْعَةُ سَرَطَانَةً فِي الْجِلْدِ. | La biopsie a révélé un carcinome de la peau.
+2035 | sante | تَلَيُّفٌ كِيسِيٌّ | mucoviscidose | n | C2 | talayyuf kīsiyy | - | يُصِيبُ التَّلَيُّفُ الْكِيسِيُّ رِئَتَيِ الطِّفْلِ. | La mucoviscidose atteint les poumons de l'enfant.
+2037 | sante | كَبِدِيٌّ | hépatique | adj | C2 | kabidiyy | كَبِدِيَّةٌ | يُعَانِي الرَّجُلُ مِنْ مَرَضٍ كَبِدِيٍّ. | L'homme souffre d'une maladie du foie.
+2039 | sante | تَعَفُّنُ الدَّمِ | septicémie | n | C2 | taʿaffun ad-dam | - | تَعَفُّنُ الدَّمِ حَالَةٌ خَطِيرَةٌ تَحْتَاجُ إِلَى عِلَاجٍ سَرِيعٍ. | La septicémie est un état grave qui exige un traitement rapide.
+2040 | sante | بُرُوجِسْتِيرُونٌ | progestérone | n | C2 | burūjistīrūn | - | يُفْرِزُ الْجِسْمُ الْبُرُوجِسْتِيرُونَ أَثْنَاءَ الْحَمْلِ. | Le corps sécrète de la progestérone pendant la grossesse.
+2042 | sante | اِنْغِرَاسٌ | implantation (de l'embryon) | n | C2 | inghirās | - | يَحْدُثُ اِنْغِرَاسُ الْجَنِينِ فِي جِدَارِ الرَّحِمِ. | L'implantation de l'embryon se fait dans la paroi de l'utérus.
+2043 | sante | مَاءٌ أَزْرَقُ | glaucome | n | C2 | māʾ azraq | - | يُهَدِّدُ الْمَاءُ الْأَزْرَقُ بَصَرَ الْمُسِنِّينَ. | Le glaucome menace la vue des personnes âgées.
+2048 | sante | إِيقَاعٌ يَوْمِيٌّ | rythme circadien | n | C2 | īqāʿ yawmiyy | - | يَضْطَرِبُ الْإِيقَاعُ الْيَوْمِيُّ عِنْدَ السَّفَرِ الطَّوِيلِ. | Le rythme circadien se dérègle lors d'un long voyage.
+2051 | sante | هَشَاشَةُ الْعِظَامِ | ostéoporose | n | C2 | hashāshat al-ʿiẓām | - | تَزْدَادُ هَشَاشَةُ الْعِظَامِ بَعْدَ سِنِّ الْيَأْسِ. | L'ostéoporose augmente après la ménopause.
+2054 | sante | طَبِيبٌ مُمَارِسٌ | clinicien, médecin praticien | n | C2 | ṭabīb mumāris | أَطِبَّاءُ مُمَارِسُونَ | يَعْمَلُ الطَّبِيبُ الْمُمَارِسُ مَعَ الْمَرْضَى كُلَّ يَوْمٍ. | Le clinicien travaille chaque jour avec les malades.
+5524 | sciences | نَقَرَ عَلَى | cliquer sur | v | A2 | naqara ʿalā | يَنْقُرُ · نَقْرٌ | نَقَرْتُ عَلَى الرَّابِطِ لِفَتْحِ الصَّفْحَةِ. | J'ai cliqué sur le lien pour ouvrir la page.
+5525 | sciences | كَتَبَ عَلَى لَوْحَةِ الْمَفَاتِيحِ | taper (au clavier) | expr | A2 | kataba ʿalā lawḥat al-mafātīḥ | - | يَكْتُبُ الْمُوَظَّفُ عَلَى لَوْحَةِ الْمَفَاتِيحِ بِسُرْعَةٍ. | L'employé tape vite au clavier.
+5612 | sciences | جَائِزَةُ نُوبِلَ | prix Nobel | n | B1 | jāʾizat nūbil | جَوَائِزُ نُوبِلَ | حَصَلَ الْعَالِمُ عَلَى جَائِزَةِ نُوبِلَ فِي الْفِيزْيَاءِ. | Le savant a reçu le prix Nobel de physique.
+5629 | sciences | تِكْنُولُوجِيٌّ | technologique | adj | B1 | tiknūlūjiyy | تِكْنُولُوجِيَّةٌ | يَعِيشُ الْعَالَمُ ثَوْرَةً تِكْنُولُوجِيَّةً كَبِيرَةً. | Le monde vit une grande révolution technologique.
+5816 | sciences | بُلُوتُوثُ | Bluetooth | n | B1 | bulūtūth | - | وَصَلْتُ السَّمَّاعَةَ بِالْهَاتِفِ عَبْرَ بُلُوتُوثَ. | J'ai connecté les écouteurs au téléphone par Bluetooth.
+5487 | sciences | أَجْرَى حِسَابًا | calculer, faire un calcul | expr | B2 | ajrā ḥisāb | - | أَجْرَى الْمُهَنْدِسُ حِسَابًا دَقِيقًا لِمِسَاحَةِ الْأَرْضِ. | L'ingénieur a fait un calcul précis de la superficie du terrain.
+5495 | sciences | دَائِرَةٌ كَهْرَبَائِيَّةٌ | circuit électrique | n | B2 | dāʾira kahrabāʾiyya | دَوَائِرُ كَهْرَبَائِيَّةٌ | أَصْلَحَ الْفَنِّيُّ الدَّائِرَةَ الْكَهْرَبَائِيَّةَ. | Le technicien a réparé le circuit électrique.
+5499 | sciences | وَاجِهَةُ الْمُسْتَخْدِمِ | interface (utilisateur) | n | B2 | wājihat al-mustakhdim | - | تَتَمَيَّزُ هٰذِهِ الْبَرْمَجِيَّةُ بِوَاجِهَةِ مُسْتَخْدِمٍ سَهْلَةٍ. | Ce logiciel se distingue par une interface simple.
+5526 | sciences | أَعَادَ تَشْغِيلَ الْجِهَازِ | redémarrer (l'appareil) | expr | B2 | aʿāda tashghīl al-jihāz | - | أَعَدْتُ تَشْغِيلَ الْجِهَازِ لِحَلِّ الْمُشْكِلَةِ. | J'ai redémarré l'appareil pour régler le problème.
+5627 | sciences | أَعَادَ إِنْتَاجَ | reproduire (refaire à l'identique) | v | B2 | aʿāda intāja | - | أَعَادَ الْبَاحِثُونَ إِنْتَاجَ نَتِيجَةِ التَّجْرِبَةِ. | Les chercheurs ont reproduit le résultat de l'expérience.
+5631 | sciences | أَمُونِيَا | ammoniaque, ammoniac | n | B2 | amūniyā | - | رَائِحَةُ الْأَمُونِيَا قَوِيَّةٌ وَمُزْعِجَةٌ. | L'odeur de l'ammoniaque est forte et désagréable.
