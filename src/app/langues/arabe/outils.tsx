@@ -60,6 +60,10 @@ const ESSAIS_VOIX = [
   { ar: "بِ", lu: "bi" },
   { ar: "كِتَابٌ", lu: "kitābun" },
   { ar: "فِي الْبَيْتِ", lu: "fī l-bayti" },
+  // Le qāf, au fond de la gorge, n'est pas le kāf ; le rāʾ est roulé, jamais le « r » français.
+  { ar: "قَلْبٌ", lu: "qalbun (q profond)" },
+  { ar: "كَلْبٌ", lu: "kalbun (k)" },
+  { ar: "رَبِيعٌ", lu: "rabīʿun (r roulé)" },
 ];
 
 const nomVoix = (v: SpeechSynthesisVoice | null) => (v ? `${v.name.replace(/\s*\((?:Natural|Neural)\)/i, "").replace(/^Microsoft\s+|^Google\s+/i, "")} (${v.lang})` : "aucune");
@@ -81,8 +85,9 @@ export function ReglageVoix() {
         La voix arabe : <strong>{nomVoix(actuelle)}</strong>
       </summary>
       <p>
-        Écoute ces mots : la kasra doit sonner « i » (bi), et le tanwīn « in », « un » (waladin, kitābun). Si une voix dit « waladen »,
-        choisis-en une autre ci-dessous : l&apos;appareil s&apos;en souviendra.
+        Écoute ces mots : la kasra doit sonner « i » (bi), et le tanwīn « in », « un » (waladin, kitābun). Le qāf de qalbun doit
+        sortir du fond de la gorge, bien différent du kāf de kalbun, et le rāʾ doit être roulé. Si une voix dit « waladen », confond
+        qalb et kalb ou fait un « r » français, choisis-en une autre ci-dessous : l&apos;appareil s&apos;en souviendra.
       </p>
       <div className="ar-reglage-voix-essais">
         {ESSAIS_VOIX.map((e) => (

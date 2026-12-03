@@ -172,6 +172,22 @@ function motPause(mot: string, garderFatha = false): string {
   return texteDe(g);
 }
 
+/**
+ * Une lettre seule (une syllabe : قَ، رِ، بُ, ou une lettre sans voyelle : بْ). Les voix lisent une lettre
+ * isolée comme un sigle, par son nom (« qāf », « rāʾ »), ou laissent tomber sa voyelle à la fin de la
+ * phrase. On la dit donc comme les maîtres de la récitation : la voyelle tenue par un hāʾ de pause
+ * (هَاءُ السَّكْتِ : قَ → قَهْ « qa(h) »), et la lettre sans voyelle après une hamza (بْ → أَبْ « ab »),
+ * la façon traditionnelle d'entendre une lettre seule, d'où elle sort.
+ */
+function lettreSeule(mot: string): string | null {
+  const g = enGrappes(mot);
+  if (g.length !== 1 || !estLettre(g[0].l) || !g[0].m) return null;
+  const { l, m } = g[0];
+  if (/[\u064E-\u0650]/.test(m)) return m.includes(CHADDA) ? `أَ${l}${m}هْ` : `${l}${m}هْ`;
+  if (m.includes(SOUKOUN) || m.includes(CHADDA)) return `أَ${l}${m.includes(SOUKOUN) ? m : m + SOUKOUN}`;
+  return null;
+}
+
 /** Le texte tel que la voix doit le lire, pour qu'elle dise l'arabe littéraire écrit, et rien d'autre. */
 export function versLaVoix(texte: string, facon: FaconDeLire): string {
   const morceaux = texte.split(/(\s+)/);
@@ -190,6 +206,8 @@ export function versLaVoix(texte: string, facon: FaconDeLire): string {
       if (!estMot(m)) return m;
       const ponct = (m.match(/[^\u0600-\u06FF\u0750-\u077F]+$/) ?? [""])[0];
       const coeur = m.slice(0, m.length - ponct.length);
+      const seule = lettreSeule(coeur);
+      if (seule) return seule + ponct;
       if (facon === "pause") return motPause(coeur, true) + ponct;
       return (facon === "phrase" && derniers.has(i) ? motPause(coeur) : motComplet(coeur)) + ponct;
     })
