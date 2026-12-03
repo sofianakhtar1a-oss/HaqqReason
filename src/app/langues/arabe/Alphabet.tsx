@@ -10,6 +10,7 @@ import {
   lettreDe,
   LETTRES,
   MAKHARIJ,
+  nomCite,
   PAIRES,
   PARCOURS_ALPHABET,
   REGIONS,
@@ -210,7 +211,6 @@ function FicheLettre({ lettre, onOuvrir }: { lettre: Lettre; onOuvrir: Ouvrir })
   const avant = LETTRES[rang - 1];
   const apres = LETTRES[rang + 1];
   const paires = PAIRES.filter((p) => p.lettres.includes(lettre.id));
-  const c = lettre.translit.split(" ")[0];
 
   return (
     <article className="ar-fiche" aria-labelledby="titre-lettre">
@@ -224,17 +224,16 @@ function FicheLettre({ lettre, onOuvrir }: { lettre: Lettre; onOuvrir: Ouvrir })
           <h2 id="titre-lettre" className="lg-titre">
             {lettre.nomLatin}{" "}
             <span lang="ar" dir="rtl" className="ar-fiche-nom">
-              {lettre.nom}
+              {nomCite(lettre)}
             </span>
           </h2>
           <p className="ar-fiche-son">
             Son : <strong>{lettre.translit}</strong> · <span className="ar-api">/{lettre.api}/</span>
           </p>
           <p className="ar-fiche-comme">{lettre.commeEn}</p>
+          {/* La lettre seule, rien d'autre : son nom, dit comme en arabe littéraire (qāf, alif, hamza). */}
           <div className="ar-ecoutes">
-            <Ecouter texte={lettre.nom} libelle="Son nom" />
-            {lettre.id !== "alif" && lettre.id !== "hamza" && <Ecouter texte={`${lettre.lettre}َ ${lettre.lettre}ِ ${lettre.lettre}ُ`} libelle={`${c}a, ${c}i, ${c}u`} />}
-            {lettre.id !== "alif" && lettre.id !== "hamza" && <Ecouter texte={`أَ${lettre.lettre}ْ`} libelle={`a${c} (soukoun)`} />}
+            <Ecouter texte={lettre.nom} libelle={`Écouter la lettre : ${lettre.nomLatin}`} lecture="pause" />
           </div>
         </div>
       </header>
@@ -370,7 +369,7 @@ function FicheSigne({ id, onOuvrir }: { id: string; onOuvrir: Ouvrir }) {
             Son : <strong>{s.son}</strong>
           </p>
           <div className="ar-ecoutes">
-            <Ecouter texte={s.montre} libelle="Écouter" />
+            <Ecouter texte={s.montre} libelle="Écouter" lecture="complet" />
           </div>
         </div>
       </header>

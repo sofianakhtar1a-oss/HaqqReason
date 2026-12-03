@@ -1,8 +1,8 @@
 "use client";
 
-import { Volume2 } from "lucide-react";
+import { Check, Volume2 } from "lucide-react";
 import { useState, useSyncExternalStore } from "react";
-import { parler, voixDisponible, voixPour } from "@/lib/langues/voix";
+import { type FaconDeLire, parler, retenirVoixArabe, voixArabeActuelle, voixArabes, voixDisponible, voixPour } from "@/lib/langues/voix";
 
 /* Petites pièces communes de la maison de l'arabe : écouter, colorer une lettre dans un mot. */
 
@@ -21,8 +21,11 @@ export function useVoixArabe(): boolean {
   );
 }
 
-/** Le bouton « écouter » d'un texte arabe (lu lentement). */
-export function Ecouter({ texte, libelle, petit = false, lent = false }: { texte: string; libelle?: string; petit?: boolean; lent?: boolean }) {
+/**
+ * Le bouton « écouter » d'un texte arabe (lu lentement). Un mot seul se dit comme on le cite (à la
+ * pause), une phrase en entier ; « complet » fait entendre chaque voyelle écrite, tanwīn compris.
+ */
+export function Ecouter({ texte, libelle, petit = false, lent = false, lecture }: { texte: string; libelle?: string; petit?: boolean; lent?: boolean; lecture?: FaconDeLire }) {
   const [joue, setJoue] = useState(false);
   return (
     <button
@@ -33,7 +36,7 @@ export function Ecouter({ texte, libelle, petit = false, lent = false }: { texte
       aria-label={libelle ? `Écouter : ${libelle}` : `Écouter ${texte}`}
       onClick={() => {
         setJoue(true);
-        void parler(texte, lent ? 0.6 : 0.8, "ar").finally(() => setJoue(false));
+        void parler(texte, lent ? 0.6 : 0.8, "ar", { lecture }).finally(() => setJoue(false));
       }}
     >
       <Volume2 className={petit ? "size-4" : "size-5"} aria-hidden="true" />
@@ -42,10 +45,84 @@ export function Ecouter({ texte, libelle, petit = false, lent = false }: { texte
   );
 }
 
-/** Le message quand l'appareil n'a pas de voix arabe : comment l'installer. */
+/** Les noms des voix arabes de l'appareil (pour se redessiner quand la liste arrive). */
+function useNomsVoixArabes(): string {
+  return useSyncExternalStore(
+    sAbonner,
+    () => voixArabes().map((v) => v.voiceURI).join("|"),
+    () => "",
+  );
+}
+
+/** Des mots pour juger une voix : la kasra et le tanwīn doivent sonner « i » et « in ». */
+const ESSAIS_VOIX = [
+  { ar: "وَلَدٍ", lu: "waladin" },
+  { ar: "بِ", lu: "bi" },
+  { ar: "كِتَابٌ", lu: "kitābun" },
+  { ar: "فِي الْبَيْتِ", lu: "fī l-bayti" },
+];
+
+const nomVoix = (v: SpeechSynthesisVoice | null) => (v ? `${v.name.replace(/\s*\((?:Natural|Neural)\)/i, "").replace(/^Microsoft\s+|^Google\s+/i, "")} (${v.lang})` : "aucune");
+
+/**
+ * La voix arabe : l'appareil en a souvent plusieurs, qui ne lisent pas toutes la fuṣḥā aussi bien.
+ * On choisit d'abord celle d'Arabie ou du Golfe ; l'élève peut en essayer une autre et la garder.
+ */
+export function ReglageVoix() {
+  const cle = useNomsVoixArabes();
+  const [, redessiner] = useState(0);
+  const liste = cle ? voixArabes() : [];
+  const actuelle = cle ? voixArabeActuelle() : null;
+  if (!liste.length) return null;
+  return (
+    <details className="ar-reglage-voix">
+      <summary>
+        <Volume2 className="size-4" aria-hidden="true" />
+        La voix arabe : <strong>{nomVoix(actuelle)}</strong>
+      </summary>
+      <p>
+        Écoute ces mots : la kasra doit sonner « i » (bi), et le tanwīn « in », « un » (waladin, kitābun). Si une voix dit « waladen »,
+        choisis-en une autre ci-dessous : l&apos;appareil s&apos;en souviendra.
+      </p>
+      <div className="ar-reglage-voix-essais">
+        {ESSAIS_VOIX.map((e) => (
+          <button key={e.ar} type="button" className="ar-ecouter" data-petit onClick={() => void parler(e.ar, 0.75, "ar", { lecture: "complet" })}>
+            <span lang="ar" dir="rtl">
+              {e.ar}
+            </span>
+            <small>{e.lu}</small>
+          </button>
+        ))}
+      </div>
+      {liste.length > 1 && (
+        <ul className="ar-reglage-voix-liste" role="radiogroup" aria-label="Choisir la voix arabe">
+          {liste.map((v) => (
+            <li key={v.voiceURI}>
+              <button
+                type="button"
+                role="radio"
+                aria-checked={v.voiceURI === actuelle?.voiceURI}
+                onClick={() => {
+                  retenirVoixArabe(v.voiceURI);
+                  redessiner((x) => x + 1);
+                  void parler("وَلَدٍ", 0.75, "ar", { lecture: "complet" });
+                }}
+              >
+                {v.voiceURI === actuelle?.voiceURI && <Check className="size-4" aria-hidden="true" />}
+                {nomVoix(v)}
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+    </details>
+  );
+}
+
+/** Le message quand l'appareil n'a pas de voix arabe : comment l'installer (sinon, le choix de la voix). */
 export function SansVoixArabe() {
   const voix = useVoixArabe();
-  if (voix) return null;
+  if (voix) return <ReglageVoix />;
   return (
     <details className="ar-sans-voix">
       <summary>Ton appareil n&apos;a pas encore de voix arabe : les boutons d&apos;écoute resteront muets. Comment l&apos;ajouter ?</summary>

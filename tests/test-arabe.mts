@@ -8,6 +8,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { carteLettre, formes, LETTRES, PAIRES, PARCOURS_ALPHABET, SIGNES } from "../src/lib/langues/arabe/alphabet";
 import { GESTES } from "../src/lib/langues/arabe/articulation";
 import { apocopeSepare, conjuguer, ecrite, idVerbe, PERSONNES, tempsDe, VERBES } from "../src/lib/langues/arabe/conjugaison";
+import { versLaVoix } from "../src/lib/langues/voix";
 import { formeArabe, motsMalVocalises, soukounsQuiSeSuivent, verifierArabe } from "../src/lib/langues/arabe/ecriture";
 import { THEMES_AR, TOUTES_LES_ENTREES_AR } from "../src/lib/langues/arabe/themes/index";
 import { idMot } from "../src/lib/langues/dictionnaire";
@@ -252,6 +253,29 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
         n++;
       }
   ok(`conjugueur : ${VERBES.length} verbes, ${n} formes vocalisées, les formes faibles justes`);
+}
+
+/* ---------- Ce que lit la voix : l'arabe littéraire écrit, lettre pour lettre ---------- */
+{
+  const cas: [string, "complet" | "pause" | "phrase", string][] = [
+    // Le tanwīn s'entend : « waladin », pas « waladen » ni « walad ».
+    ["وَلَدٍ", "complet", "وَلَدِنْ"],
+    ["كِتَابٌ", "complet", "كِتَابُنْ"],
+    ["كِتَابًا", "complet", "كِتَابَنْ"],
+    ["هُدًى", "complet", "هُدَنْ"],
+    ["مَدْرَسَةً", "complet", "مَدْرَسَةَنْ"],
+    // Le mot cité seul, comme dans un dictionnaire.
+    ["وَلَدٌ", "pause", "وَلَدْ"],
+    ["كِتَابًا", "pause", "كِتَابَا"],
+    ["مَدْرَسَةٌ", "pause", "مَدْرَسَهْ"],
+    ["قَافٌ", "pause", "قَافْ"],
+    ["كَتَبَ", "pause", "كَتَبَ"],
+    // La phrase : en entier, le dernier mot à la pause.
+    ["ذَهَبَ الْوَلَدُ إِلَى الْمَدْرَسَةِ.", "phrase", "ذَهَبَ الْوَلَدُ إِلَى الْمَدْرَسَهْ."],
+    ["هٰذَا كِتَابٌ جَمِيلٌ.", "phrase", "هٰذَا كِتَابُنْ جَمِيلْ."],
+  ];
+  for (const [texte, facon, attendu] of cas) assert.equal(versLaVoix(texte, facon), attendu.normalize("NFC"), `${facon} : ${texte}`);
+  ok("voix : le tanwīn et la kasra se disent en toutes lettres ; le mot cité seul se dit à la pause");
 }
 
 /* ---------- Dictées et histoires ---------- */

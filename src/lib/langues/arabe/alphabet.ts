@@ -132,7 +132,7 @@ export const LETTRES: Lettre[] = [
     sifat: ["jahr", "rakhawa", "istifal", "infitah"],
     commeEn: "Le « a » long de « pâte », tenu deux temps.",
     geste: ["Ouvre la bouche, la langue posée à plat.", "Laisse l'air sortir sans rien toucher, en faisant vibrer la gorge.", "Tiens le son deux temps : بَا se dit « bâ », pas « ba »."],
-    conseil: "Le alif ne se prononce jamais seul : il allonge la fatha de la lettre qui le précède. En début de mot, il porte une hamza (أَ، إِ) ou sert d'alif de liaison, muet quand on enchaîne (بِسْمِ).",
+    conseil: "Le alif ne se prononce jamais seul : il allonge la fatha de la lettre qui le précède. En début de mot, il porte une hamza (أَ، إِ) ou sert d'alif de liaison, muet quand on enchaîne (فِي الْبَيْتِ se dit « fil-bayti »).",
     exemples: [
       { ar: "بَابٌ", translit: "bāb", fr: "porte" },
       { ar: "نَارٌ", translit: "nār", fr: "feu" },
@@ -213,7 +213,7 @@ export const LETTRES: Lettre[] = [
     makhraj: "langue-milieu",
     sifat: ["jahr", "shidda", "istifal", "infitah", "qalqala"],
     commeEn: "Le « dj » de « djinn ».",
-    geste: ["Colle le milieu de la langue contre le palais dur.", "Fais vibrer la gorge.", "Décolle en laissant frotter : « dj »."],
+    geste: ["Colle le milieu de la langue contre le palais dur.", "Fais vibrer la gorge.", "Décolle d'un coup : un « dj » bref et net, sans glisser vers un « j » mou."],
     conseil: "Dans la récitation et l'arabe littéraire soigné, c'est « dj ». Ne le prononce pas « g » (comme en Égypte) ni « j » mou. Avec un soukoun, il rebondit (qalqala).",
     exemples: [
       { ar: "جَبَلٌ", translit: "jabal", fr: "montagne" },
@@ -708,7 +708,7 @@ export const LETTRES: Lettre[] = [
     solaire: false,
     makhraj: "gorge-fond",
     sifat: ["jahr", "shidda", "istifal", "infitah"],
-    commeEn: "Le petit arrêt entre les deux « a » de « Kafa'a », ou au début de « Oh ! » prononcé net.",
+    commeEn: "Le petit arrêt de la gorge dans « oh ! oh ! », ou au début de « Ah ! » dit d'un coup sec.",
     geste: ["Ferme net les cordes vocales, tout au fond de la gorge.", "Arrête l'air un instant.", "Relâche d'un coup sur la voyelle."],
     conseil: "Ce n'est pas une voyelle mais une vraie consonne, qui s'écrit sur un support : أ إ (alif), ؤ (wāw), ئ (yāʾ sans points), ou seule (ء). Ne l'oublie pas en milieu de mot : سَأَلَ (demander) n'est pas سَعَلَ (tousser).",
     exemples: [
@@ -726,6 +726,9 @@ export const lettreDe = (id: string) => LETTRES.find((l) => l.id === id);
 
 const TATWIL = "ـ";
 /** Les quatre formes d'une lettre, dessinées avec le trait d'union arabe (tatwīl). */
+/** Le nom de la lettre tel qu'on le cite, sans tanwīn (قَاف, أَلِف, هَمْزَة) : la voix le dit à la pause. */
+export const nomCite = (l: Pick<Lettre, "nom">) => l.nom.normalize("NFC").replace(/[\u064B-\u064D]$/, "");
+
 export function formes(l: Pick<Lettre, "lettre" | "lieeApres" | "id">): { isolee: string; debut: string; milieu: string; fin: string } {
   // La hamza seule ne se lie à rien : une seule forme.
   if (l.id === "hamza") return { isolee: l.lettre, debut: l.lettre, milieu: l.lettre, fin: l.lettre };

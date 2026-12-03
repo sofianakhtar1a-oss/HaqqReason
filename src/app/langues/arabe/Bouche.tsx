@@ -177,7 +177,8 @@ export function useSonEtGeste() {
   const prononcer = useCallback((texte: string, lent = false) => {
     const n = ++compteur.current;
     setJouer(n);
-    if (voixDisponible()) void parler(texte, lent ? 0.45 : 0.8, "ar", { auDebut: () => setSon({ jouer: n, t: performance.now() }) });
+    // La syllabe se dit telle qu'elle est écrite (قِ « qi » : la kasra ne tombe pas).
+    if (voixDisponible()) void parler(texte, lent ? 0.45 : 0.8, "ar", { lecture: "complet", auDebut: () => setSon({ jouer: n, t: performance.now() }) });
   }, []);
   /** Le geste seul, sans la voix. */
   const montrer = useCallback(() => setJouer(++compteur.current), []);

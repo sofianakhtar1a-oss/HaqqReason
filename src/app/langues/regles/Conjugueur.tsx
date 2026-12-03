@@ -159,7 +159,7 @@ export function PageConjugueur({ onRetour }: { onRetour: () => void }) {
                     <span data-code="t">{f.terminaison}</span>
                   </span>
                   <span className="ar-conj-fr">{p.fr}</span>
-                  <Ecouter texte={texte} libelle={undefined} petit />
+                  <Ecouter texte={texte} libelle={undefined} petit lecture="complet" />
                 </li>
               );
             })}

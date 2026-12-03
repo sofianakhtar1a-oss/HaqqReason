@@ -36,7 +36,8 @@ function hasardDe(graine: number) {
   };
 }
 
-const lire = (texte: string, lent = false, auDebut?: () => void) => (voixDisponible() ? parler(texte, lent ? 0.5 : 0.75, "ar", { auDebut }) : Promise.resolve());
+/** La voix lit chaque voyelle écrite, tanwīn compris (وَلَدٍ « waladin ») ; à l'étape de la pause, le dernier mot se dit à la pause. */
+const lire = (texte: string, lent = false, auDebut?: () => void, pause = false) => (voixDisponible() ? parler(texte, lent ? 0.5 : 0.75, "ar", { auDebut, lecture: pause ? "phrase" : "complet" }) : Promise.resolve());
 
 /* ---------- Un mot lu syllabe par syllabe ---------- */
 

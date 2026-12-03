@@ -18,9 +18,12 @@ const VOYELLES: { cle: keyof typeof RELACHE; nom: string; signe: string }[] = [
   { cle: "u", nom: "avec damma", signe: "ُ" },
 ];
 
-/** Ce que dit la voix pour une lettre : la lettre et sa voyelle (بَ، بِ، بُ), ou la voyelle longue seule. */
+/**
+ * Ce que dit la voix pour une lettre : la lettre et sa voyelle (بَ، بِ، بُ). L'alif ne se prononce pas
+ * seul (il allonge la voyelle d'avant) : on dit son nom, et rien d'autre (jamais « آ », qui ajoute une hamza).
+ */
 export function syllabe(l: Pick<Lettre, "id" | "lettre">, voyelle: keyof typeof RELACHE | null): string {
-  if (l.id === "alif") return "آ";
+  if (l.id === "alif") return "أَلِفْ";
   if (l.id === "hamza") return voyelle === "i" ? "إِ" : voyelle === "u" ? "أُ" : "أَ";
   return `${l.lettre}${voyelle === "i" ? "ِ" : voyelle === "u" ? "ُ" : "َ"}`;
 }

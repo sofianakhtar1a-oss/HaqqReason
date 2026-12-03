@@ -262,7 +262,7 @@ function PageRacine({ racine, onOuvrir }: { racine: string; onOuvrir: Ouvrir }) 
               <SchemeColore s={scheme} /> <span>{note}</span>
             </span>
             <span className="cp-membre-ecouter">
-              <Ecouter texte={ar} petit />
+              <Ecouter texte={ar} petit lecture="complet" />
             </span>
           </li>
         ))}
