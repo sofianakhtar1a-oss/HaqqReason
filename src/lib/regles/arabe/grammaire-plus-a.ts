@@ -127,6 +127,47 @@ export const AR_GRAMMAIRE_PLUS_A: Ajout[] = [
       },
     },
   },
+  {
+    apres: "ar-genre",
+    lecon: {
+      id: "ar-ism-fil-harf",
+      niveau: "A1",
+      titre: "Trois tiroirs pour tous les mots",
+      notion: "Nom, verbe, particule (اِسْمٌ, فِعْلٌ, حَرْفٌ) et les signes qui les font reconnaître",
+      heros: "🗄️",
+      declic: {
+        scene: "🗄️ 🏷️ ⏳ 🔗",
+        image: "Tout mot arabe se range dans l'un de trois tiroirs : le nom, qui désigne un être ou une chose ; le verbe, qui raconte une action dans le temps ; la particule, un petit lien qui ne dit rien toute seule.",
+        sens: "اِسْمٌ (le nom) désigne quelqu'un ou quelque chose : كِتَابٌ, بَيْتٌ, مُحَمَّدٌ. فِعْلٌ (le verbe) dit une action située dans le temps : كَتَبَ, يَكْتُبُ. حَرْفٌ (la particule) est un petit mot-outil — فِي, مِنْ, هَلْ, وَ — qui n'a de sens qu'avec un autre mot. Pour classer un mot, on ne devine pas : on cherche son signe de reconnaissance, devant ou après lui.",
+      },
+      demo: {
+        legende: { n: "le nom (اِسْمٌ)", v: "le verbe (فِعْلٌ)", k: "la particule (حَرْفٌ)", a: "le signe qui fait reconnaître le verbe", d: "l'article الْـ, signe du nom" },
+        etapes: [
+          { p: "[v:ذَهَبَ] [n:مُحَمَّدٌ] [k:إِلَى] [d:الْ][n:مَسْجِدِ].", n: "Muḥammad est allé à la mosquée. Les trois familles dans une seule phrase : ذَهَبَ est un verbe, مُحَمَّدٌ et الْمَسْجِدِ sont des noms, إِلَى est une particule." },
+          { p: "[d:الْ][n:كِتَابُ] · [n:كِتَابٌ] · [k:فِي] [n:بَيْتٍ].", n: "Trois signes du nom : l'article الْـ au début (الْكِتَابُ), le tanwîn à la fin (كِتَابٌ), une préposition devant (فِي بَيْتٍ : le mot qui suit فِي est un nom). Un seul de ces signes suffit." },
+          { p: "[a:قَدْ] [v:نَجَحَ] · [a:سَ][v:يَنْجَحُ] · [a:سَوْفَ] [v:يَنْجَحُ] · [a:لَمْ] [v:يَنْجَحْ].", n: "Quatre signes du verbe, placés devant lui : قَدْ (déjà, vraiment), سَـ et سَوْفَ (le futur), لَمْ (la négation du passé). Ce sont eux-mêmes de petites particules, qui n'entrent que devant un verbe." },
+          { p: "[v:جَلَسَ][a:تْ] [n:فَاطِمَةُ] · [n:مَدْرَسَةٌ].", n: "Après le verbe, le signe est le tâ' muet du féminin (تَاءُ التَّأْنِيثِ السَّاكِنَةُ) : un ت avec un soukoun, qui dit qu'une femme agit. Ne le confonds pas avec la ة de مَدْرَسَةٌ : celle-ci termine un nom, et porte un tanwîn." },
+          { p: "[k:هَلْ] [v:نَجَحَ] [n:أَخُوكَ]؟", n: "Ton frère a-t-il réussi ? هَلْ est une particule : seule, elle ne dit rien ; il lui faut la phrase qu'elle introduit. Elle n'a ni les signes du nom (pas d'article, pas de tanwîn), ni ceux du verbe." },
+          { p: "[a:قَدْ] [v:أَفْلَحَ] [d:الْ][n:مُؤْمِنُونَ].", n: "Coran 23:1 : les croyants ont assurément réussi. قَدْ est le signe qui annonce le verbe أَفْلَحَ ; الْمُؤْمِنُونَ, avec l'article, est un nom." },
+          { p: "[a:لَمْ] [v:يَلِدْ] وَ[a:لَمْ] [v:يُولَدْ].", n: "Coran 112:3 : Il n'a pas engendré et n'a pas été engendré. Deux fois لَمْ, deux fois un verbe juste derrière : le signe et le verbe vont ensemble." },
+        ],
+      },
+      defi: [
+        { q: "Combien y a-t-il de sortes de mots en arabe ?", o: ["trois : nom, verbe, particule", "deux : nom et verbe", "quatre : nom, verbe, adjectif, particule"], i: "L'adjectif est un nom qui décrit.", e: "Trois sortes : اِسْمٌ (nom), فِعْلٌ (verbe), حَرْفٌ (particule). L'adjectif et le pronom comptent parmi les noms." },
+        { q: "Quel mot est un nom ?", o: ["بَيْتٌ", "فِي", "لَمْ"], i: "Cherche le tanwîn à la fin.", e: "بَيْتٌ porte un tanwîn : c'est un nom. فِي et لَمْ sont des particules." },
+        { q: "Dans « سَيَكْتُبُ أَخِي », quel signe montre que يَكْتُبُ est un verbe ?", o: ["le سَـ placé devant lui", "l'article الْـ", "le tanwîn à la fin"], i: "Pense au futur.", e: "سَـ annonce un verbe à l'inaccompli. Un nom, lui, aurait l'article ou le tanwîn." },
+        { q: "Touche le verbe.", p: "*كَتَبَتْ فَاطِمَةُ رِسَالَةً", i: "Cherche le ت muet, avec un soukoun, à la fin d'un mot.", e: "كَتَبَتْ : verbe, reconnu au tâ' muet du féminin. فَاطِمَةُ et رِسَالَةً sont des noms." },
+        { q: "Dans « فِي الْبَيْتِ », quelle sorte de mot est فِي ?", o: ["une particule", "un nom", "un verbe"], i: "Elle n'a de sens qu'avec le mot qui la suit.", e: "فِي est une particule (حَرْفٌ) : seule, elle ne désigne rien et n'exprime aucune action." },
+        { q: "Écris le mot arabe qui veut dire « nom » (la première famille de mots).", r: ["اِسْمٌ", "اسم", "إِسْمٌ"], i: "Il commence par un alif de liaison, sans tête de hamza.", e: "اِسْمٌ : le nom ; فِعْلٌ : le verbe ; حَرْفٌ : la particule." },
+        { q: "Dans « قَدْ أَفْلَحَ الْمُؤْمِنُونَ », quel mot est le verbe ?", o: ["أَفْلَحَ", "قَدْ", "الْمُؤْمِنُونَ"], i: "Le verbe est celui que قَدْ précède.", e: "قَدْ est le signe ; le verbe est أَفْلَحَ (il a réussi)." },
+      ],
+      secret: {
+        titre: "Cherche le signe, pas le sens",
+        texte: "Pour classer un mot, ne te fie pas à ce qu'il « veut dire » : cherche son signe. L'article, le tanwîn ou une préposition devant : c'est un nom. قَدْ, سَـ, سَوْفَ ou لَمْ devant, ou un tâ' muet à la fin (كَتَبَتْ) : c'est un verbe. Aucun de ces signes, et un sens qui n'existe qu'avec un autre mot : c'est une particule.",
+        formule: "اِسْمٌ : الْـ · تَنْوِينٌ · حَرْفُ جَرٍّ قَبْلَهُ — فِعْلٌ : قَدْ · سَ · سَوْفَ · لَمْ قَبْلَهُ · تَاءٌ سَاكِنَةٌ بَعْدَهُ",
+      },
+    },
+  },
 
   /* ===================== A2 ===================== */
   {

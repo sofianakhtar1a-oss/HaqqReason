@@ -278,4 +278,187 @@ export const COURS: Record<string, Cours> = {
     ],
     retenir: "أَمَّا… فَـ (quant à), لَمَّا + accompli (quand), إِذْ (alors que), فَإِذَا + nominatif (et voilà), بَيْنَمَا (pendant que).",
   },
+
+  "ar-quatre-etats": {
+    regle:
+      "Un mot variable de l'arabe se présente toujours dans l'un de quatre états, selon la fonction qu'il remplit. Le rafʿ (رَفْعٌ, nominatif) est l'état du sujet et de l'attribut ; le naṣb (نَصْبٌ, accusatif) celui du complément ; le jarr (جَرٌّ, génitif) celui du nom après une préposition ou en annexion (d'autres livres disent خَفْضٌ : c'est le même état) ; le jazm (جَزْمٌ, apocopé) celui du verbe à l'inaccompli après لَمْ ou la lâm de l'ordre. Le nom connaît le rafʿ, le naṣb et le jarr ; le verbe, le rafʿ, le naṣb et le jazm. Chaque état se reconnaît à des marques : 4 pour le rafʿ (la damma, le wâw, l'alif, le nûn), 5 pour le naṣb (la fatha, l'alif, la kasra, le yâ', la chute du nûn), 3 pour le jarr (la kasra, le yâ', la fatha) et 2 ou 3 pour le jazm (le soukoun, la chute du nûn, et, selon les livres, la chute de la lettre faible). Cette fiche réunit ce que trois leçons ont vu chacune de leur côté : « L'étiquette au bout du mot » (les trois cas du nom), « Le passé qu'on efface » (le jazm après لَمْ) et « Le feu tricolore du verbe » (les trois modes).",
+    forme: [
+      { nom: "Rafʿ : 4 marques", modele: "la damma (ـُ), le wâw (ـُونَ), l'alif (ـَانِ), le nûn des cinq verbes", exemple: "[s:الْوَلَدُ] · [s:الْمُسْلِمُونَ] · [s:الْمُسْلِمَانِ] · [s:يَكْتُبُونَ]" },
+      { nom: "Naṣb : 5 marques", modele: "la fatha, l'alif (cinq noms), la kasra (pluriel féminin sain), le yâ' (duel, pluriel masculin sain), la chute du nûn (cinq verbes)", exemple: "[c:الْوَلَدَ] · [c:أَبَاكَ] · [c:الْمُسْلِمَاتِ] · [c:الْمُسْلِمِينَ] · لَنْ [c:تَكْتُبُوا]" },
+      { nom: "Jarr : 3 marques", modele: "la kasra, le yâ' (duel, pluriel masculin sain, cinq noms), la fatha (diptotes)", exemple: "[n:الْوَلَدِ] · [n:الْمُسْلِمِينَ] · [n:إِبْرَاهِيمَ]" },
+      { nom: "Jazm : 2 ou 3 marques", modele: "le soukoun, la chute du nûn (cinq verbes), la chute de la lettre faible", exemple: "[v:يَكْتُبْ] · [v:تَكْتُبُوا] · [v:يَخْشَ]" },
+    ],
+    usages: [
+      { quand: "Rafʿ : un sujet à la damma (Coran 1:2)", en: "[s:الْحَمْدُ] لِلّٰهِ رَبِّ الْعَالَمِينَ.", fr: "Louange à Dieu, Seigneur des mondes. الْحَمْدُ est au rafʿ, avec la damma." },
+      { quand: "Rafʿ : un sujet au wâw (Coran 23:1)", en: "قَدْ أَفْلَحَ [s:الْمُؤْمِنُونَ].", fr: "Les croyants ont assurément réussi. Pluriel masculin sain : le wâw marque le rafʿ." },
+      { quand: "Naṣb : fatha et yâ' (Coran 2:195)", en: "إِنَّ [c:اللّٰهَ] يُحِبُّ [c:الْمُحْسِنِينَ].", fr: "Dieu aime ceux qui font le bien. Deux marques du naṣb dans une seule phrase." },
+      { quand: "Naṣb du verbe : la chute du nûn (Coran 3:92)", en: "لَنْ [c:تَنَالُوا] الْبِرَّ.", fr: "Vous n'atteindrez pas la piété. لَنْ met le verbe au naṣb : le nûn de تَنَالُونَ tombe." },
+      { quand: "Jarr : kasra et yâ' (Coran 2:34)", en: "وَكَانَ مِنَ [n:الْكَافِرِينَ].", fr: "Et il fut parmi les mécréants. Après مِنَ, le pluriel masculin sain prend le yâ'." },
+      { quand: "Jarr d'un diptote : la fatha (Coran 37:109)", en: "سَلَامٌ عَلَى [n:إِبْرَاهِيمَ].", fr: "Paix sur Ibrahim. Un diptote n'a pas de kasra : la fatha marque son jarr." },
+      { quand: "Jazm : le soukoun (Coran 112:3)", en: "[k:لَمْ] [v:يَلِدْ] وَلَمْ يُولَدْ.", fr: "Il n'a pas engendré, et n'a pas été engendré. Le verbe porte le soukoun." },
+      { quand: "Jazm et naṣb ensemble (Coran 2:24)", en: "فَإِنْ [k:لَمْ] [v:تَفْعَلُوا] وَ[k:لَنْ] [c:تَفْعَلُوا].", fr: "Si vous ne le faites pas — et vous ne le ferez jamais. Même forme, deux états : jazm après لَمْ, naṣb après لَنْ." },
+    ],
+    francais:
+      "Le français ne marque presque plus la fonction sur le mot : on la lit à la place dans la phrase, sauf pour les pronoms (il, le, lui). L'arabe écrit la fonction à la fin du mot, un peu comme le latin ou l'allemand. Autre différence : la même terminaison n'a pas le même rôle selon le type de mot. Un nûn final peut marquer le rafʿ (تَعْلَمُونَ) ou rien du tout ; sa chute peut marquer le naṣb ou le jazm. Il faut donc regarder à la fois le type du mot et le mot qui le précède.",
+    pieges: [
+      { faux: "سَلَامٌ عَلَى [x:إِبْرَاهِيمِ]", juste: "سَلَامٌ عَلَى [n:إِبْرَاهِيمَ]", pourquoi: "إِبْرَاهِيمَ est un diptote : au jarr, il prend la fatha, pas la kasra." },
+      { faux: "لَنْ [x:تَنَالُونَ] الْبِرَّ", juste: "لَنْ [c:تَنَالُوا] الْبِرَّ", pourquoi: "Après لَنْ, les cinq verbes sont au naṣb : le nûn tombe." },
+      { faux: "رَأَيْتُ [x:الْمُسْلِمُونَ]", juste: "رَأَيْتُ [c:الْمُسْلِمِينَ]", pourquoi: "الْمُسْلِمِينَ est le complément du verbe : il est au naṣb, donc le pluriel masculin sain prend le yâ', pas le wâw du rafʿ." },
+      { faux: "[x:لَمْ] يَكْتُبُ", juste: "[k:لَمْ] [v:يَكْتُبْ]", pourquoi: "لَمْ met le verbe au jazm : le soukoun remplace la damma." },
+    ],
+    retenir: "Rafʿ : la damma, le wâw, l'alif, le nûn (4). Naṣb : la fatha, l'alif, la kasra, le yâ', la chute du nûn (5). Jarr (ou khafḍ) : la kasra, le yâ', la fatha (3). Jazm : le soukoun, la chute du nûn, la chute de la lettre faible (2 ou 3).",
+  },
+
+  "ar-prepositions-ma": {
+    regle:
+      "Les prépositions sont souvent suivies de مَا (« ce que, ce qui », ou « le fait que ») ou de مَنْ (« celui qui, ceux qui »). L'écriture les soude alors à ce petit mot. Deux prépositions finissent par un nûn : مِنْ et عَنْ. Ce nûn n'a pas de voyelle, et il rencontre un mīm : on les prononce comme un seul mīm tenu, et l'écriture suit la prononciation. Le nûn s'assimile donc au mīm, qui prend une chadda : مِنْ + مَا = مِمَّا, عَنْ + مَا = عَمَّا, مِنْ + مَنْ = مِمَّنْ, عَنْ + مَنْ = عَمَّنْ. Avec فِي, بِـ et لِـ, il n'y a rien à fondre : فِيمَا, بِمَا, لِمَا (« dans ce que », « par ce que, à cause de ce que », « à ce que, pour ce que »). Enfin, quand مَا est interrogatif, il perd son alif après la préposition : عَمَّ (« sur quoi ? »), مِمَّ (« de quoi ? »), بِمَ (« avec quoi ? »), فِيمَ (« en quoi ? »), لِمَ (« pourquoi ? »).",
+    forme: [
+      { nom: "Fusion avec chadda : مِنْ", modele: "مِنْ + مَا = مِمَّا · مِنْ + مَنْ = مِمَّنْ", exemple: "[k:مِمَّا] · [k:مِمَّنْ]" },
+      { nom: "Fusion avec chadda : عَنْ", modele: "عَنْ + مَا = عَمَّا · عَنْ + مَنْ = عَمَّنْ", exemple: "[k:عَمَّا] · [k:عَمَّنْ]" },
+      { nom: "Simple soudure", modele: "فِي / بِـ / لِـ + مَا = فِيمَا / بِمَا / لِمَا", exemple: "[k:فِيمَا] · [k:بِمَا] · [k:لِمَا]" },
+      { nom: "مَا interrogatif : l'alif tombe", modele: "préposition + مَ : عَمَّ, مِمَّ, بِمَ, فِيمَ, لِمَ", exemple: "[k:عَمَّ] · [k:مِمَّ] · [k:بِمَ] · [k:فِيمَ] · [k:لِمَ]" },
+    ],
+    usages: [
+      { quand: "« De ce que » : مِمَّا (Coran 2:3)", en: "وَ[k:مِمَّا] رَزَقْنَاهُمْ يُنْفِقُونَ.", fr: "Et de ce que Nous leur avons accordé, ils dépensent." },
+      { quand: "« De celui qui » : مِمَّنْ (Coran 2:140)", en: "وَمَنْ أَظْلَمُ [k:مِمَّنْ] كَتَمَ شَهَادَةً.", fr: "Et qui est plus injuste que celui qui a caché un témoignage ?" },
+      { quand: "« Au-dessus de ce que » : عَمَّا (Coran 23:91)", en: "سُبْحَانَ اللّٰهِ [k:عَمَّا] يَصِفُونَ.", fr: "Gloire à Dieu, au-dessus de ce qu'ils décrivent." },
+      { quand: "« Dans ce que » : فِيمَا (Coran 2:213)", en: "لِيَحْكُمَ بَيْنَ النَّاسِ [k:فِيمَا] اخْتَلَفُوا فِيهِ.", fr: "Pour juger entre les gens dans ce sur quoi ils divergeaient." },
+      { quand: "« À cause de ce que » : بِمَا (Coran 2:10)", en: "وَلَهُمْ عَذَابٌ أَلِيمٌ [k:بِمَا] كَانُوا يَكْذِبُونَ.", fr: "Et ils auront un châtiment douloureux pour avoir menti." },
+      { quand: "« Ce qui est devant » : لِمَا (Coran 3:3)", en: "مُصَدِّقًا [k:لِمَا] بَيْنَ يَدَيْهِ.", fr: "Confirmant ce qui l'a précédé." },
+      { quand: "Dans une question : عَمَّ (Coran 78:1)", en: "[k:عَمَّ] يَتَسَاءَلُونَ.", fr: "Sur quoi s'interrogent-ils ?" },
+      { quand: "Dans une question : لِمَ (Coran 61:2)", en: "[k:لِمَ] تَقُولُونَ مَا لَا تَفْعَلُونَ.", fr: "Pourquoi dites-vous ce que vous ne faites pas ?" },
+    ],
+    francais:
+      "Le français a lui aussi des mots soudés, mais seulement pour les articles : « de + le » donne « du », « à + les » donne « aux ». L'arabe fait la même chose, par souci de prononciation, avec مَا et مَنْ. Autre point commun : « de quoi ? » et « de ce que » se disent différemment en français (« de quoi » / « ce dont »), comme l'arabe distingue مِمَّ et مِمَّا. Le piège, pour toi : voir deux mots là où l'arabe n'en écrit qu'un. Dans quelques mots du muṣḥaf, la graphie reste séparée (مِن مَّا en 4:25 et 30:28) : c'est une particularité de l'écriture du Coran, pas la règle de l'orthographe courante.",
+    pieges: [
+      { faux: "سُبْحَانَ اللّٰهِ [x:عَنَّا] يَصِفُونَ", juste: "سُبْحَانَ اللّٰهِ [k:عَمَّا] يَصِفُونَ", pourquoi: "عَنَّا est عَنْ + نَا (« de nous »). Pour « de ce que », il faut عَنْ + مَا = عَمَّا." },
+      { faux: "[x:لِمَا] تَقُولُونَ مَا لَا تَفْعَلُونَ؟", juste: "[k:لِمَ] تَقُولُونَ مَا لَا تَفْعَلُونَ؟", pourquoi: "Pour demander « pourquoi ? », مَا interrogatif perd son alif : لِمَ. لِمَا, avec alif, veut dire « à ce que, pour ce que »." },
+      { faux: "[x:عَمَّا] يَتَسَاءَلُونَ؟", juste: "[k:عَمَّ] يَتَسَاءَلُونَ؟", pourquoi: "« Sur quoi s'interrogent-ils ? » est une question : l'alif du مَا interrogatif tombe, d'où عَمَّ." },
+      { faux: "وَمَنْ أَظْلَمُ [x:مِمَّا] كَتَمَ شَهَادَةً؟", juste: "وَمَنْ أَظْلَمُ [k:مِمَّنْ] كَتَمَ شَهَادَةً؟", pourquoi: "Il s'agit d'une personne (« celui qui ») : مَنْ, donc مِمَّنْ. مِمَّا parlerait d'une chose." },
+    ],
+    retenir: "مِنْ et عَنْ + مَا ou مَنْ : le nûn se fond dans le mīm (مِمَّا, عَمَّا, مِمَّنْ). فِي, بِـ, لِـ + مَا : simple soudure. Dans une question, مَا perd son alif : عَمَّ, مِمَّ, لِمَ.",
+  },
+
+  "ar-dhu-ulu-ahl": {
+    regle:
+      "Six mots disent « celui qui possède » ou « les gens de » et ne s'emploient jamais sans leur complément : c'est une annexion (إِضَافَةٌ), et le nom qui suit est au génitif. ذُو (masculin) et ذَاتُ (féminin) veulent dire « possesseur de, doté de » : رَجُلٌ ذُو مَالٍ, امْرَأَةٌ ذَاتُ عِلْمٍ. ذُو se décline comme les cinq noms (ذُو au rafʿ, ذَا au naṣb, ذِي au jarr), alors que ذَاتُ prend les voyelles d'un nom ordinaire. Au duel : ذَوَا au rafʿ, ذَوَيْ au naṣb et au jarr. Pour le pluriel, l'arabe emploie des mots sans singulier propre : أُولُو (rafʿ) et أُولِي (naṣb, jarr) pour le masculin, أُولَاتُ pour le féminin ; leur singulier de sens est ذُو et ذَاتُ. Enfin أَهْلٌ (« gens de, famille de ») et آلٌ (« maison, famille de ») sont de vrais noms qui prennent tous les états, mais qui appellent toujours leur complément au génitif : أَهْلُ الْكِتَابِ, آلُ فِرْعَوْنَ. Enfin ذُو et أُولُو ne s'annexent jamais à un pronom suffixe : il leur faut un nom.",
+    forme: [
+      { nom: "ذُو : trois fins, comme les cinq noms", modele: "ذُو (rafʿ) · ذَا (naṣb) · ذِي (jarr) + nom au génitif", exemple: "[k:ذُو] [c:مَالٍ] · [k:ذَا] [c:مَالٍ] · [k:ذِي] [c:مَالٍ]" },
+      { nom: "Le féminin ذَاتُ", modele: "ذَاتُ · ذَاتَ · ذَاتِ + nom au génitif", exemple: "[k:ذَاتُ] [c:عِلْمٍ] · [k:ذَاتِ] [c:الصُّدُورِ]" },
+      { nom: "Le duel ذَوَا", modele: "ذَوَا (rafʿ) · ذَوَيْ (naṣb, jarr) + génitif, sans le nûn", exemple: "[k:ذَوَا] [c:عَدْلٍ] · [k:ذَوَيْ] [c:عَدْلٍ]" },
+      { nom: "Le pluriel masculin", modele: "أُولُو (rafʿ) · أُولِي (naṣb, jarr) + génitif", exemple: "[k:أُولُو] [c:الْأَلْبَابِ] · [k:أُولِي] [c:الْأَلْبَابِ]" },
+      { nom: "Le pluriel féminin", modele: "أُولَاتُ (rafʿ) + génitif", exemple: "[k:أُولَاتُ] [c:الْأَحْمَالِ]" },
+      { nom: "Deux vrais noms", modele: "أَهْلٌ · آلٌ + nom au génitif", exemple: "[k:أَهْلُ] [c:الْكِتَابِ] · [k:آلُ] [c:فِرْعَوْنَ]" },
+    ],
+    usages: [
+      { quand: "ذُو : « plein de » (Coran 55:27)", en: "وَيَبْقَى وَجْهُ رَبِّكَ [k:ذُو] [c:الْجَلَالِ] وَالْإِكْرَامِ.", fr: "Et la Face de ton Seigneur, pleine de majesté et de générosité, demeurera." },
+      { quand: "ذُو avec un nom commun", en: "[k:ذُو] [c:الْفَضْلِ] الْعَظِيمِ.", fr: "Le possesseur de la grâce immense (Coran 2:105)." },
+      { quand: "ذَا au naṣb (Coran 17:26)", en: "وَآتِ [k:ذَا] [c:الْقُرْبَى] حَقَّهُ.", fr: "Et donne au proche parent son droit." },
+      { quand: "ذَاتُ au féminin (Coran 3:119)", en: "إِنَّ اللّٰهَ عَلِيمٌ بِ[k:ذَاتِ] [c:الصُّدُورِ].", fr: "Dieu sait ce que recèlent les poitrines." },
+      { quand: "Le duel (Coran 5:106)", en: "اثْنَانِ [k:ذَوَا] [c:عَدْلٍ] مِنْكُمْ.", fr: "Deux hommes intègres parmi vous." },
+      { quand: "Le pluriel masculin au rafʿ (Coran 13:19)", en: "إِنَّمَا يَتَذَكَّرُ [k:أُولُو] [c:الْأَلْبَابِ].", fr: "Seuls réfléchissent les gens doués d'intelligence." },
+      { quand: "Le pluriel masculin au jarr (Coran 3:190)", en: "لَآيَاتٍ لِ[k:أُولِي] [c:الْأَلْبَابِ].", fr: "Des signes pour les gens doués d'intelligence." },
+      { quand: "Le pluriel féminin (Coran 65:4)", en: "وَ[k:أُولَاتُ] [c:الْأَحْمَالِ] أَجَلُهُنَّ أَنْ يَضَعْنَ حَمْلَهُنَّ.", fr: "Et celles qui sont enceintes ont pour terme de mettre au monde leur charge." },
+      { quand: "أَهْلٌ et آلٌ (Coran 3:64 et 2:49)", en: "يَا [k:أَهْلَ] [c:الْكِتَابِ] · مِنْ [k:آلِ] [c:فِرْعَوْنَ].", fr: "Ô gens du Livre · de la famille de Pharaon." },
+    ],
+    francais:
+      "Le français rend ces mots par « possesseur de », « doté de », « plein de », « les gens de », « la famille de », ou par un adjectif (« riche », « savant »). L'arabe garde la construction : un mot de possession, suivi de ce qu'on possède. Autre différence : ذُو est un nom d'annexion et non un adjectif, donc il s'accorde avec le mot qu'il qualifie et change de fin comme lui (ذُو, ذَا, ذِي) ; en français « plein de » reste invariable.",
+    pieges: [
+      { faux: "وَآتِ [x:ذُو] الْقُرْبَى حَقَّهُ", juste: "وَآتِ [k:ذَا] الْقُرْبَى حَقَّهُ", pourquoi: "ذُو est complément d'un verbe : il est au naṣb, donc ذَا, avec l'alif." },
+      { faux: "لَآيَاتٍ لِ[x:أُولُو] الْأَلْبَابِ", juste: "لَآيَاتٍ لِ[k:أُولِي] الْأَلْبَابِ", pourquoi: "Après la préposition لِـ, le mot est au jarr : أُولُو devient أُولِي." },
+      { faux: "رَجُلٌ ذُو [x:مَالٌ]", juste: "رَجُلٌ ذُو [c:مَالٍ]", pourquoi: "Le complément d'une annexion est toujours au génitif : مَالٍ." },
+      { faux: "امْرَأَةٌ [x:ذُو] عِلْمٍ", juste: "امْرَأَةٌ [k:ذَاتُ] عِلْمٍ", pourquoi: "Pour une femme, on emploie le féminin ذَاتُ, pas ذُو." },
+    ],
+    retenir: "ذُو / ذَا / ذِي (masculin), ذَاتُ (féminin), ذَوَا (duel), أُولُو / أُولِي (pluriel masculin), أُولَاتُ (pluriel féminin) ; avec أَهْلٌ et آلٌ, toujours un complément au génitif.",
+  },
+
+  "ar-lam-insistance": {
+    regle:
+      "Le lām d'insistance (لَامُ التَّوْكِيدِ) est un لَـ à fatha, collé à un mot, qui renforce l'énoncé : « certes, vraiment, assurément ». Il a quatre emplois. D'abord, devant le sujet d'une phrase nominale (لَامُ الِابْتِدَاءِ) : لَأَنْتُمْ أَشَدُّ رَهْبَةً. Ensuite, sur l'attribut de إِنَّ : إِنَّ رَبِّي لَسَمِيعُ الدُّعَاءِ. Comme deux mots d'insistance ne se touchent pas, le lām ne se met pas sur إِنَّ mais « glisse » sur l'attribut ; si l'attribut est un complément placé en tête, il passe sur le nom qui suit : إِنَّ فِي ذٰلِكَ لَآيَةً. Puis, dans لَقَدْ, devant un verbe à l'accompli : « assurément déjà ». Enfin, dans la réponse à un serment, devant un verbe à l'inaccompli qui se termine par le nûn d'insistance : وَتَاللّٰهِ لَأَكِيدَنَّ أَصْنَامَكُمْ. Cette fiche complète « Le marteau et la plume » (le nûn d'insistance) et « La main levée » (le serment).",
+    forme: [
+      { nom: "Devant le sujet", modele: "لَـ + sujet + attribut", exemple: "[k:لَ][s:أَنْتُمْ] [j:أَشَدُّ] رَهْبَةً" },
+      { nom: "Sur l'attribut de إِنَّ", modele: "إِنَّ + sujet + لَـ + attribut", exemple: "[a:إِنَّ] رَبِّي [k:لَ][j:سَمِيعُ] الدُّعَاءِ" },
+      { nom: "Sur le sujet retardé de إِنَّ", modele: "إِنَّ + complément en tête + لَـ + nom", exemple: "[a:إِنَّ] فِي ذٰلِكَ [k:لَ][s:آيَةً]" },
+      { nom: "لَقَدْ + accompli", modele: "لَـ + قَدْ + accompli", exemple: "[k:لَ][a:قَدْ] [v:خَلَقْنَا]" },
+      { nom: "Lām et nûn qui enserrent le verbe", modele: "لَـ + inaccompli + نَّ", exemple: "[k:لَ][v:أَكِيدَ][t:نَّ] · [k:لَ][v:أَقْعُدَ][t:نَّ]" },
+    ],
+    usages: [
+      { quand: "Devant le sujet (Coran 59:13)", en: "[k:لَ][s:أَنْتُمْ] [j:أَشَدُّ] رَهْبَةً فِي صُدُورِهِمْ.", fr: "Ils vous craignent, dans leurs cœurs, plus qu'ils ne craignent Dieu." },
+      { quand: "Devant le sujet, avec un nom propre (Coran 12:8)", en: "[k:لَ][s:يُوسُفُ] وَأَخُوهُ [j:أَحَبُّ] إِلَى أَبِينَا مِنَّا.", fr: "Yūsuf et son frère sont bien plus aimés de notre père que nous." },
+      { quand: "Sur l'attribut de إِنَّ (Coran 14:39)", en: "[a:إِنَّ] رَبِّي [k:لَ][j:سَمِيعُ] الدُّعَاءِ.", fr: "Mon Seigneur entend vraiment les invocations." },
+      { quand: "Sur l'attribut de إِنَّ (Coran 16:18)", en: "[a:إِنَّ] اللّٰهَ [k:لَ][j:غَفُورٌ] رَحِيمٌ.", fr: "Dieu est certes Pardonneur, Miséricordieux." },
+      { quand: "Sur le sujet retardé (Coran 16:11)", en: "[a:إِنَّ] فِي ذٰلِكَ [k:لَ][s:آيَةً] لِقَوْمٍ يَتَفَكَّرُونَ.", fr: "Il y a en cela un signe pour des gens qui réfléchissent." },
+      { quand: "Dans لَقَدْ (Coran 95:4)", en: "[k:لَ][a:قَدْ] [v:خَلَقْنَا] الْإِنْسَانَ فِي أَحْسَنِ تَقْوِيمٍ.", fr: "Nous avons assurément créé l'homme dans la plus belle forme." },
+      { quand: "Avec le nûn d'insistance, dans un serment (Coran 21:57)", en: "وَتَاللّٰهِ [k:لَ][v:أَكِيدَ][t:نَّ] أَصْنَامَكُمْ.", fr: "Par Dieu, je ruserai assurément contre vos idoles." },
+      { quand: "Avec le nûn d'insistance (Coran 7:18)", en: "[k:لَ][v:أَمْلَأَ][t:نَّ] جَهَنَّمَ مِنْكُمْ أَجْمَعِينَ.", fr: "Je remplirai assurément la Géhenne de vous tous." },
+    ],
+    francais:
+      "Le français insiste avec des adverbes : « certes », « vraiment », « bel et bien », « assurément », ou avec la mise en relief (« c'est bien vous qui… »). L'arabe n'a pas besoin d'un mot de plus : il colle une seule lettre. Le lām d'insistance ne se traduit donc pas toujours par un mot ; c'est souvent le ton de la phrase qui change. Attention à l'écrit : il ressemble à d'autres لـ, qu'il ne faut pas confondre avec lui.",
+    pieges: [
+      { faux: "[x:لَإِنَّ] رَبِّي سَمِيعُ الدُّعَاءِ", juste: "إِنَّ رَبِّي [k:لَ]سَمِيعُ الدُّعَاءِ", pourquoi: "Le lām ne se met pas sur إِنَّ : il passe sur l'attribut, سَمِيعُ." },
+      { faux: "إِنَّ [x:لَفِي] ذٰلِكَ آيَةً", juste: "إِنَّ فِي ذٰلِكَ [k:لَ]آيَةً", pourquoi: "فِي ذٰلِكَ est un attribut placé en tête : le lām se pose sur le nom qui le suit, آيَةً." },
+      { faux: "وَتَاللّٰهِ [x:لَأَكِيدَ] أَصْنَامَكُمْ", juste: "وَتَاللّٰهِ [k:لَ]أَكِيدَ[t:نَّ] أَصْنَامَكُمْ", pourquoi: "Dans la réponse à un serment, un verbe à l'inaccompli à sens futur prend le lām et le nûn d'insistance ensemble." },
+      { faux: "[x:لِقَدْ] خَلَقْنَا الْإِنْسَانَ", juste: "[k:لَقَدْ] خَلَقْنَا الْإِنْسَانَ", pourquoi: "Le lām d'insistance a toujours la fatha ; avec la kasra, ce serait un autre لِـ." },
+    ],
+    retenir: "Un لَـ à fatha qui ne veut dire ni « à » ni « pour que » = « certes » : devant le sujet, sur l'attribut de إِنَّ, dans لَقَدْ, ou au début d'un verbe qui finit par نَّ.",
+  },
+
+  "ar-kalla-ayyana-anna": {
+    regle:
+      "Trois mots invariables, familiers du Coran. كَلَّا est une particule de réfutation (حَرْفُ رَدْعٍ) : elle rejette avec force ce qui vient d'être dit ou pensé, « non, jamais, pas du tout ». Elle n'a aucun effet sur la phrase qui la suit, qui commence souvent par إِنَّ ou par سَوْفَ. أَيَّانَ est un adverbe interrogatif de temps : « quand ? ». Il est réservé aux échéances lointaines et solennelles ; dans le Coran, on ne le trouve que pour l'Heure, la Résurrection et le Jugement. Il peut être suivi d'un nom au rafʿ (أَيَّانَ مُرْسَاهَا) ou d'un verbe (أَيَّانَ يُبْعَثُونَ). Pour une date ordinaire, on dit مَتَى. أَنَّى est un mot interrogatif qui veut dire selon le contexte « comment ? » (comme كَيْفَ : أَنَّى يَكُونُ لِي وَلَدٌ) ou « d'où ? » (comme مِنْ أَيْنَ : أَنَّى لَكِ هٰذَا). Il s'écrit avec un alif maqsûra, ce qui le distingue de أَنَّ (« que »).",
+    forme: [
+      { nom: "كَلَّا : la réfutation", modele: "كَلَّا + phrase (souvent إِنَّ… ou سَوْفَ…)", exemple: "[k:كَلَّا] [a:سَوْفَ] تَعْلَمُونَ" },
+      { nom: "أَيَّانَ + nom au rafʿ", modele: "أَيَّانَ + sujet", exemple: "[a:أَيَّانَ] [s:يَوْمُ] الدِّينِ" },
+      { nom: "أَيَّانَ + verbe", modele: "أَيَّانَ + inaccompli", exemple: "[a:أَيَّانَ] [v:يُبْعَثُونَ]" },
+      { nom: "أَنَّى : comment ?", modele: "أَنَّى + inaccompli", exemple: "[a:أَنَّى] [v:يَكُونُ] لِي وَلَدٌ" },
+      { nom: "أَنَّى : d'où ?", modele: "أَنَّى + لِـ + pronom + ceci", exemple: "[a:أَنَّى] لَكِ هٰذَا" },
+    ],
+    usages: [
+      { quand: "Rejeter une crainte (Coran 26:62)", en: "قَالَ [k:كَلَّا] إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ.", fr: "Il dit : Non ! Mon Seigneur est avec moi, Il me guidera." },
+      { quand: "Avertir avec force (Coran 102:3-4)", en: "[k:كَلَّا] سَوْفَ تَعْلَمُونَ ثُمَّ [k:كَلَّا] سَوْفَ تَعْلَمُونَ.", fr: "Non ! Vous saurez bientôt. Puis non ! Vous saurez bientôt." },
+      { quand: "Demander la date de l'Heure (Coran 79:42)", en: "يَسْأَلُونَكَ عَنِ السَّاعَةِ [a:أَيَّانَ] [s:مُرْسَاهَا].", fr: "Ils t'interrogent sur l'Heure : à quand son avènement ?" },
+      { quand: "Demander la date du Jugement (Coran 51:12)", en: "يَسْأَلُونَ [a:أَيَّانَ] [s:يَوْمُ] الدِّينِ.", fr: "Ils demandent : quand sera le jour du jugement ?" },
+      { quand: "أَيَّانَ devant un verbe (Coran 16:21)", en: "وَمَا يَشْعُرُونَ [a:أَيَّانَ] [v:يُبْعَثُونَ].", fr: "Et ils ne savent pas quand ils seront ressuscités." },
+      { quand: "« Comment ? » (Coran 3:47)", en: "قَالَتْ رَبِّ [a:أَنَّى] [v:يَكُونُ] لِي وَلَدٌ.", fr: "Elle dit : Mon Seigneur, comment aurais-je un enfant ?" },
+      { quand: "« D'où ? » (Coran 3:37)", en: "يَا مَرْيَمُ [a:أَنَّى] لَكِ هٰذَا.", fr: "Ô Marie, d'où te vient ceci ?" },
+      { quand: "« Comment ? » devant un verbe (Coran 2:259)", en: "قَالَ [a:أَنَّى] [v:يُحْيِي] هٰذِهِ اللّٰهُ بَعْدَ مَوْتِهَا.", fr: "Il dit : comment Dieu redonnera-t-Il vie à celle-ci après sa mort ?" },
+    ],
+    francais:
+      "Le français a des équivalents pour chacun : « non, jamais de la vie ! » (كَلَّا), « à quand… ? » (أَيَّانَ), « comment… ? » et « d'où… ? » (أَنَّى). La différence est que l'arabe en fait des mots figés : ni conjugaison, ni accord, ni voyelle finale qui change. Et un même mot, أَنَّى, couvre deux de nos questions : c'est le sens qui choisit. Garde aussi à l'esprit que كَلَّا a une couleur forte : ce n'est pas un « non » poli, c'est un rejet net.",
+    pieges: [
+      { faux: "[x:كُلًّا] إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ", juste: "[k:كَلَّا] إِنَّ مَعِيَ رَبِّي سَيَهْدِينِ", pourquoi: "كُلًّا (« tout, chacun ») et كَلَّا (« non ! ») s'écrivent pareil sans voyelles, mais n'ont rien en commun. Ici on réfute." },
+      { faux: "يَسْأَلُونَ [x:أَيْنَ] يَوْمُ الدِّينِ", juste: "يَسْأَلُونَ [a:أَيَّانَ] يَوْمُ الدِّينِ", pourquoi: "أَيْنَ demande un lieu. Pour la date de l'Heure ou du Jugement, on emploie أَيَّانَ." },
+      { faux: "قَالَتْ رَبِّ [x:أَنَّ] يَكُونُ لِي وَلَدٌ", juste: "قَالَتْ رَبِّ [a:أَنَّى] يَكُونُ لِي وَلَدٌ", pourquoi: "أَنَّ (« que ») n'est pas un mot interrogatif ; pour « comment ? », il faut أَنَّى, avec l'alif maqsûra." },
+      { faux: "يَا مَرْيَمُ [x:أَيَّانَ] لَكِ هٰذَا", juste: "يَا مَرْيَمُ [a:أَنَّى] لَكِ هٰذَا", pourquoi: "أَيَّانَ ne parle que du temps. Pour « d'où te vient ceci ? », on dit أَنَّى." },
+    ],
+    retenir: "كَلَّا : « non, jamais ! » ; أَيَّانَ : « quand ? » d'une grande échéance (l'Heure) ; أَنَّى : « comment ? » ou « d'où ? », avec un alif maqsûra.",
+  },
+
+  "ar-intensite-noms-divins": {
+    regle:
+      "À partir de la racine d'un verbe, l'arabe fabrique des noms qui disent plus que le participe actif. Le participe actif (غَافِرٌ) dit « celui qui pardonne » ; les moules d'intensité (صِيَغُ الْمُبَالَغَةِ) disent « celui qui pardonne abondamment, sans cesse ». Trois moules reviennent sans cesse dans les noms de Dieu : فَعُولٌ (un wāw long avant la dernière lettre : غَفُورٌ, شَكُورٌ), فَعِيلٌ (un yâ' long : رَحِيمٌ, عَلِيمٌ, سَمِيعٌ) et فَعَّالٌ (une chadda sur la lettre du milieu : تَوَّابٌ, غَفَّارٌ, رَزَّاقٌ). En gros, فَعَّالٌ insiste sur la répétition, فَعُولٌ sur l'ampleur, فَعِيلٌ sur une qualité installée. Pour Dieu, ces noms disent une perfection sans limite. Pour les hommes, les mêmes moules existent : ظَلُومٌ, كَفَّارٌ. Prudence avec فَعِيلٌ, qui a aussi un sens passif (قَتِيلٌ, « tué ») : c'est la racine et le sens qui décident. Pour l'adjectif de la qualité installée, voir aussi « Le portrait qui ne bouge pas ».",
+    forme: [
+      { nom: "Moule فَعُولٌ", modele: "ف ع و ل : wāw long avant la dernière lettre", exemple: "[r:غَ][r:فُ][p:و][r:رٌ] · [r:شَ][r:كُ][p:و][r:رٌ]" },
+      { nom: "Moule فَعِيلٌ", modele: "ف ع ي ل : yâ' long avant la dernière lettre", exemple: "[r:رَ][r:حِ][p:ي][r:مٌ] · [r:عَ][r:لِ][p:ي][r:مٌ]" },
+      { nom: "Moule فَعَّالٌ", modele: "ف ع ّ ا ل : chadda sur la lettre du milieu, alif long", exemple: "[r:تَ][r:وَّ][p:ا][r:بٌ] · [r:غَ][r:فَّ][p:ا][r:رٌ]" },
+    ],
+    usages: [
+      { quand: "Deux noms sur فَعُولٌ (Coran 35:34)", en: "إِنَّ رَبَّنَا لَ[n:غَفُورٌ] [n:شَكُورٌ].", fr: "Notre Seigneur est vraiment Très-Pardonneur, Très-Reconnaissant." },
+      { quand: "Deux noms sur فَعِيلٌ (Coran 2:137)", en: "وَهُوَ [n:السَّمِيعُ] [n:الْعَلِيمُ].", fr: "Et Il est Celui qui entend tout, Celui qui sait tout." },
+      { quand: "Un nom sur فَعِيلٌ, un sur فَعُولٌ (Coran 34:2)", en: "وَهُوَ [n:الرَّحِيمُ] [n:الْغَفُورُ].", fr: "Et Il est le Miséricordieux, le Pardonneur." },
+      { quand: "Un nom sur فَعَّالٌ (Coran 4:16)", en: "إِنَّ اللّٰهَ كَانَ [n:تَوَّابًا] رَحِيمًا.", fr: "Dieu est Celui qui accueille sans cesse le repentir, Miséricordieux." },
+      { quand: "Un autre nom sur فَعَّالٌ (Coran 71:10)", en: "إِنَّهُ كَانَ [n:غَفَّارًا].", fr: "Il est Grand-Pardonneur." },
+      { quand: "Le Pourvoyeur (Coran 51:58)", en: "إِنَّ اللّٰهَ هُوَ [n:الرَّزَّاقُ] ذُو الْقُوَّةِ الْمَتِينُ.", fr: "Dieu est le grand Pourvoyeur, le Détenteur de la force, l'Inébranlable." },
+      { quand: "Le même moule pour les hommes (Coran 14:34)", en: "إِنَّ الْإِنْسَانَ لَ[n:ظَلُومٌ] [n:كَفَّارٌ].", fr: "L'homme est vraiment très injuste et très ingrat." },
+      { quand: "Une négation avec un intensif (Coran 41:46)", en: "وَمَا رَبُّكَ بِ[n:ظَلَّامٍ] لِلْعَبِيدِ.", fr: "Ton Seigneur n'est nullement injuste envers les serviteurs." },
+    ],
+    francais:
+      "Le français monte le volume avec des adverbes (« très », « infiniment », « sans cesse ») ou des préfixes (« archi- », « tout- » : « le Tout-Puissant », « le Très-Miséricordieux »). L'arabe change la forme du mot lui-même, à partir de la racine. D'où la difficulté de traduire : « Pardonneur », « Très-Pardonneur » et « Grand-Pardonneur » rendent à peine غَافِرٌ, غَفُورٌ et غَفَّارٌ. L'avantage, pour toi : retrouver la racine suffit à comprendre le nom.",
+    pieges: [
+      { faux: "إِنَّ اللّٰهَ كَانَ [x:تَائِبًا] رَحِيمًا", juste: "إِنَّ اللّٰهَ كَانَ [n:تَوَّابًا] رَحِيمًا", pourquoi: "تَائِبٌ (participe actif) dit « celui qui se repent », l'homme qui revient vers Dieu. Le nom de Dieu qui accueille le repentir sans cesse est تَوَّابٌ (فَعَّالٌ)." },
+      { faux: "إِنَّ رَبَّنَا لَ[x:غَفُورًا] شَكُورٌ", juste: "إِنَّ رَبَّنَا لَ[n:غَفُورٌ] شَكُورٌ", pourquoi: "L'attribut de إِنَّ, même précédé du lām, reste au rafʿ : غَفُورٌ avec le tanwîn de la damma." },
+      { faux: "إِنَّ رَبِّي [x:غَفُّورٌ]", juste: "إِنَّ رَبِّي [n:غَفُورٌ]", pourquoi: "غَفُورٌ (فَعُولٌ) a un wāw long et pas de chadda. La chadda est la marque du moule فَعَّالٌ : غَفَّارٌ." },
+    ],
+    retenir: "Un wāw long (فَعُولٌ : غَفُورٌ, شَكُورٌ), un yâ' long (فَعِيلٌ : رَحِيمٌ, عَلِيمٌ) ou une chadda (فَعَّالٌ : تَوَّابٌ, غَفَّارٌ) : le nom dit l'action en plus fort, à partir de la racine du verbe.",
+  },
 };

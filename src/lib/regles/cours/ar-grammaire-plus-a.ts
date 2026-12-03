@@ -221,4 +221,32 @@ export const COURS: Record<string, Cours> = {
     ],
     retenir: "ة devient ت devant un pronom ; ى devient ا dans un nom et يْ dans une préposition ; ي ne change pas.",
   },
+
+  "ar-ism-fil-harf": {
+    regle:
+      "Tout mot arabe appartient à l'une de trois familles. Le nom (اِسْمٌ) désigne un être, une chose ou une idée : رَجُلٌ, بَيْتٌ, عِلْمٌ ; l'adjectif et le pronom comptent eux aussi parmi les noms. Le verbe (فِعْلٌ) dit une action ou un état situé dans le temps : كَتَبَ, يَكْتُبُ, اُكْتُبْ. La particule (حَرْفٌ) est un petit mot-outil qui n'a de sens qu'avec un autre mot : فِي, مِنْ, هَلْ, لَمْ, وَ. Plutôt que de deviner d'après le sens, on reconnaît chaque famille à des signes. Le nom accepte l'article الْـ, le tanwîn, ou une préposition devant lui (فِي, مِنْ, عَلَى, بِـ, لِـ…). Le verbe accepte قَدْ, سَـ, سَوْفَ ou لَمْ devant lui, ou le tâ' muet du féminin (تَاءُ التَّأْنِيثِ السَّاكِنَةُ) après lui : كَتَبَتْ. La particule n'a aucun de ces signes.",
+    forme: [
+      { nom: "Signes du nom", modele: "l'article الْـ au début · le tanwîn à la fin · une préposition devant", exemple: "[d:الْ][n:كِتَابُ] · [n:كِتَابٌ] · [k:فِي] [n:بَيْتٍ]" },
+      { nom: "Signes du verbe, devant lui", modele: "قَدْ · سَـ · سَوْفَ · لَمْ, puis le verbe", exemple: "[a:قَدْ] [v:أَفْلَحَ] · [a:سَ][v:يَذْهَبُ] · [a:سَوْفَ] [v:يَذْهَبُ] · [a:لَمْ] [v:يَذْهَبْ]" },
+      { nom: "Signe du verbe, après lui", modele: "le verbe + تْ (tâ' muet du féminin)", exemple: "[v:كَتَبَ][a:تْ] · [v:ذَهَبَ][a:تْ]" },
+      { nom: "La particule", modele: "ni article, ni tanwîn, ni signe du verbe ; sens seulement avec un autre mot", exemple: "[k:هَلْ] · [k:مِنْ] · [k:وَ] · [k:لَا]" },
+    ],
+    usages: [
+      { quand: "Un nom se reconnaît à l'article ou au tanwîn", en: "[d:الْ][n:بَابُ] [n:كَبِيرٌ].", fr: "La porte est grande. Les deux mots sont des noms : l'un a l'article, l'autre un tanwîn." },
+      { quand: "Un nom se reconnaît aussi à la préposition qui le précède", en: "[k:مِنَ] [d:الْ][n:بَيْتِ] [k:إِلَى] [d:الْ][n:مَسْجِدِ].", fr: "De la maison à la mosquée : deux prépositions, chacune suivie d'un nom." },
+      { quand: "Un verbe se reconnaît à سَـ, سَوْفَ, قَدْ ou لَمْ", en: "[a:سَ][v:أَكْتُبُ] [d:ال][n:دَّرْسَ].", fr: "J'écrirai la leçon. سَـ devant أَكْتُبُ montre que c'est un verbe." },
+      { quand: "Un verbe se reconnaît au tâ' muet du féminin", en: "[v:جَلَسَ][a:تْ] [n:فَاطِمَةُ].", fr: "Fāṭima s'est assise. Le ت avec soukoun, à la fin de جَلَسَتْ, est le signe du verbe." },
+      { quand: "Une particule ne dit rien sans un autre mot", en: "[k:هَلْ] [v:نَجَحَ] [n:أَخُوكَ]؟", fr: "Ton frère a-t-il réussi ? هَلْ ne signifie quelque chose que dans la phrase qu'elle ouvre." },
+      { quand: "Dans le Coran (23:1)", en: "[a:قَدْ] [v:أَفْلَحَ] [d:الْ][n:مُؤْمِنُونَ].", fr: "Les croyants ont assurément réussi. Un signe du verbe, un verbe, un nom." },
+      { quand: "Dans le Coran (112:3)", en: "[a:لَمْ] [v:يَلِدْ] وَ[a:لَمْ] [v:يُولَدْ].", fr: "Il n'a pas engendré et n'a pas été engendré. Deux fois لَمْ, qui annonce un verbe." },
+    ],
+    francais:
+      "Le français range lui aussi les mots en familles (nom, adjectif, verbe, adverbe, préposition…), mais la grammaire arabe n'en garde que trois. L'adjectif, le pronom et la plupart des adverbes tombent dans la famille du nom ; les prépositions, les conjonctions et les négations sont des particules. Autre différence : en français, on reconnaît un verbe à sa conjugaison ; ici, on le reconnaît à des signes écrits sur le mot ou juste à côté. Cherche toujours le signe avant de te demander le sens.",
+    pieges: [
+      { faux: "[x:سَوْفَ] [x:ذَهَبَ] مُحَمَّدٌ", juste: "[a:سَوْفَ] [v:يَذْهَبُ] مُحَمَّدٌ", pourquoi: "سَوْفَ annonce le futur : elle se met devant un verbe à l'inaccompli, jamais devant un verbe du passé." },
+      { faux: "[x:ذَهَبَ] فَاطِمَةُ إِلَى الْمَدْرَسَةِ", juste: "[v:ذَهَبَ][a:تْ] فَاطِمَةُ إِلَى الْمَدْرَسَةِ", pourquoi: "Quand c'est une femme qui agit, le verbe porte le tâ' muet du féminin : ذَهَبَتْ." },
+      { faux: "فِي [x:بَيْتٌ]", juste: "فِي [n:بَيْتٍ]", pourquoi: "Un nom précédé d'une préposition est au génitif : on termine par la kasra ou le tanwîn de la kasra." },
+    ],
+    retenir: "Nom : l'article, le tanwîn ou une préposition devant ; verbe : قَدْ, سَـ, سَوْفَ, لَمْ devant, ou le tâ' muet après ; particule : aucun de ces signes, et pas de sens sans un autre mot.",
+  },
 };
