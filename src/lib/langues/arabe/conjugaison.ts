@@ -66,7 +66,7 @@ function prefixe(p: Personne): string {
 /* ---------- Les verbes ---------- */
 
 export type Famille = "sain" | "derive" | "quadri" | "hamze" | "assimile" | "creux" | "defectueux" | "sourd" | "doublement" | "derive-faible";
-export type Forme = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 10;
+export type Forme = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10;
 
 export type Verbe = {
   /** Les lettres de la racine : trois, ou quatre pour un quadrilitère. */
@@ -114,6 +114,7 @@ export const FORMES: Record<Forme, { moule: string; idee: string }> = {
   6: { moule: "تَفَاعَلَ", idee: "Faire ensemble, l'un l'autre (تَعَاوَنَ coopérer)." },
   7: { moule: "اِنْفَعَلَ", idee: "Se faire, subir l'action (اِنْكَسَرَ se briser)." },
   8: { moule: "اِفْتَعَلَ", idee: "Faire pour soi, avec effort (اِجْتَمَعَ se réunir, اِنْتَظَرَ attendre)." },
+  9: { moule: "اِفْعَلَّ", idee: "Prendre une couleur ou un défaut, devenir (اِحْمَرَّ rougir, اِسْوَدَّ noircir). Les deux dernières lettres se fondent comme celles d'un verbe sourd, et on ne l'emploie que pour les couleurs et les défauts du corps." },
   10: { moule: "اِسْتَفْعَلَ", idee: "Demander, chercher à obtenir, considérer comme (اِسْتَخْدَمَ utiliser, اِسْتَقْبَلَ accueillir)." },
 };
 
@@ -269,6 +270,39 @@ export const VERBES: Verbe[] = [
   v("وصل", 8, "derive-faible", "contacter, se mettre en relation", { note: "Le و de la racine se fond dans le ت de la forme VIII : اِوْتَصَلَ devient اِتَّصَلَ." }),
   v("وفق", 8, "derive-faible", "se mettre d'accord"),
   v("أخذ", 8, "derive-faible", "prendre, adopter (une décision)", { transitif: true, note: "Le أ de أَخَذَ se fond dans le ت de la forme VIII, comme un و : اِتَّخَذَ." }),
+  // Les verbes les plus fréquents du Coran
+  v("كفر", 1, "sain", "ne pas croire, être ingrat", { passe: "a", present: "u" }),
+  v("جعل", 1, "sain", "faire, établir, placer", { passe: "a", present: "a", transitif: true }),
+  v("صبر", 1, "sain", "patienter, endurer", { passe: "a", present: "i" }),
+  v("خلق", 1, "sain", "créer", { passe: "a", present: "u", transitif: true }),
+  v("كذب", 2, "derive", "traiter de menteur, démentir", { transitif: true }),
+  v("ذكر", 1, "sain", "mentionner, se rappeler", { passe: "a", present: "u", transitif: true }),
+  v("رحم", 1, "sain", "faire miséricorde", { passe: "i", present: "a", transitif: true }),
+  v("عبد", 1, "sain", "adorer, servir", { passe: "a", present: "u", transitif: true }),
+  v("صلح", 1, "sain", "être bon, être vertueux", { passe: "a", present: "u" }),
+  v("رزق", 1, "sain", "pourvoir, accorder en subsistance", { passe: "a", present: "u", transitif: true }),
+  v("عقل", 1, "sain", "comprendre, user de sa raison", { passe: "a", present: "i", transitif: true }),
+  v("حمل", 1, "sain", "porter, charger", { passe: "a", present: "i", transitif: true }),
+  v("قتل", 1, "sain", "tuer", { passe: "a", present: "u", transitif: true }),
+  v("نصر", 1, "sain", "secourir, donner la victoire", { passe: "a", present: "u", transitif: true }),
+  v("صدق", 1, "sain", "dire vrai, être sincère", { passe: "a", present: "u" }),
+  v("حكم", 1, "sain", "juger, décider", { passe: "a", present: "u", transitif: true }),
+  v("قدر", 1, "sain", "pouvoir, avoir la capacité", { passe: "a", present: "i" }),
+  v("نزل", 4, "derive", "faire descendre, révéler", { transitif: true, note: "Au passif, la révélation s'énonce أُنْزِلَ (« a été révélé »), très fréquent dans le Coran." }),
+  v("خرج", 4, "derive", "faire sortir", { transitif: true }),
+  v("شرك", 4, "derive", "associer (à Dieu)", { transitif: true, note: "Le sens coranique est d'associer d'autres êtres à اللّٰه : أَشْرَكَ بِاللّٰهِ." }),
+  v("تبع", 8, "derive", "suivre", { transitif: true, note: "Le ت de la racine et celui de la forme VIII se fondent : اِتَّبَعَ." }),
+  v("هدي", 1, "defectueux", "guider", { finale: "ay", present: "i", transitif: true }),
+  v("جزي", 1, "defectueux", "rétribuer, récompenser", { finale: "ay", present: "i", transitif: true }),
+  v("حيي", 1, "defectueux", "vivre", { finale: "iy", present: "a", note: "Deux yāʾ à la fin de la racine : l'accompli garde les deux (حَيِيَ, حَيِيتُ) ; l'inaccompli est يَحْيَا, l'apocopé لَمْ يَحْيَ, et le pluriel masculin de l'accompli حَيُوا." }),
+  v("ضلل", 1, "sourd", "s'égarer", { passe: "a", present: "i", note: "L'apocopé a deux formes : لَمْ يَضِلَّ (fusion) et لَمْ يَضْلِلْ (lettres séparées). L'accompli ضَلَلْتُ est la forme du Coran." }),
+  v("موت", 1, "creux", "mourir", { passe: "u", present: "u", note: "Dans la lecture de Ḥafṣ, le Coran dit le plus souvent مِتُّ, مِتَّ et مِتْنَا (avec une kasra), et garde مُتُّمْ à quelques endroits ; مُتُّ est la forme régulière que donne ce tableau." }),
+  v("وقي", 8, "derive-faible", "craindre (Dieu), se prémunir", { finale: "ay", transitif: true, note: "Assimilé et défectueux : le و de وَقَى se fond dans le ت de la forme VIII (اِتَّقَى), et la fin suit يَرْمِي : يَتَّقِي, لَمْ يَتَّقِ, اِتَّقِ, اِتَّقُوا." }),
+  v("ولي", 5, "derive-faible", "se détourner, tourner le dos ; prendre pour allié", { note: "Assimilé et défectueux, sur le moule de la forme V : تَوَلَّى, يَتَوَلَّى, تَوَلَّوْا, لَا تَتَوَلَّوْا." }),
+  // La forme IX : les couleurs et les défauts du corps
+  v("حمر", 9, "derive", "devenir rouge, rougir"),
+  v("سود", 9, "derive", "devenir noir, noircir", { note: "Le و de la racine reste une vraie consonne : اِسْوَدَّ, يَسْوَدُّ." }),
+  v("بيض", 9, "derive", "devenir blanc, blanchir", { note: "Le ي de la racine reste une vraie consonne : اِبْيَضَّ, يَبْيَضُّ." }),
 ];
 
 /** L'identifiant d'un verbe (sa racine et sa forme). */
@@ -293,6 +327,8 @@ const FORMES_FUSION: Forme[] = [1, 4, 7, 8, 10];
 export function genreDe(x: Verbe): Genre {
   const r = racineDe(x);
   if (r.length === 4) return "sain";
+  // La forme IX (اِحْمَرَّ) double sa dernière lettre : elle se conjugue comme un sourd.
+  if (x.forme === 9) return "sourd";
   const [, a, l] = r;
   if (estFaible(l)) return "defectueux";
   if (estFaible(a) && FORMES_FUSION.includes(x.forme)) return "creux";
@@ -349,6 +385,8 @@ function radicalAccompli(x: Verbe, passif = false): string {
       return "ا" + I + "ن" + S + f + A + a + A + l;
     case 8:
       return passif ? "ا" + U + huitieme(r) + U + a + I + l : "ا" + I + huitieme(r) + A + a + A + l;
+    case 9:
+      return "ا" + I + f + S + a + A + l + A + l;
     case 10:
       return passif ? "ا" + U + "س" + S + "ت" + U + f + S + a + I + l : "ا" + I + "س" + S + "ت" + A + f + S + a + A + l;
   }
@@ -380,6 +418,8 @@ function radicalInaccompli(x: Verbe, passif = false): { radical: string; voyelle
       return { radical: "ن" + S + f + A + a + (passif ? A : I) + l, voyellePrefixe: pv };
     case 8:
       return { radical: huitieme(r) + A + a + (passif ? A : I) + l, voyellePrefixe: pv };
+    case 9:
+      return { radical: f + S + a + A + l + I + l, voyellePrefixe: pv };
     case 10:
       return { radical: "س" + S + "ت" + A + f + S + a + (passif ? A : I) + l, voyellePrefixe: pv };
   }
@@ -449,6 +489,7 @@ function appuiImperatif(x: Verbe): string {
       return "أَ";
     case 7:
     case 8:
+    case 9:
     case 10:
       return "اِ";
     default:
@@ -608,7 +649,9 @@ function defectueux(x: Verbe, temps: Temps, p: Personne): Morceaux {
     else f = M(pre, tige + I, "ينَ");
   } else {
     // يَنْسَى
-    if (c === "sing") f = mode === "apocope" ? M(pre, tige + A, "") : M(pre, tige + A, "ى");
+    // حَيِيَ : deux yāʾ de suite, la fin s'écrit avec un alif (يَحْيَا), non يَحْيَى.
+    const alif = x.forme === 1 && r[1] === "ي" && r[2] === "ي" ? "ا" : "ى";
+    if (c === "sing") f = mode === "apocope" ? M(pre, tige + A, "") : M(pre, tige + A, alif);
     else if (c === "2fs") f = M(pre, tige + A, mode === "indicatif" ? "يْنَ" : "يْ");
     else if (c === "duel") f = M(pre, tige + A, mode === "indicatif" ? "يَانِ" : "يَا");
     else if (c === "mp") f = M(pre, tige + A, mode === "indicatif" ? "وْنَ" : "وْا");
