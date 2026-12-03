@@ -124,7 +124,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "alif",
     lettre: "ا",
-    nom: "أَلِفٌ",
+    nom: "أَلِفْ",
     nomLatin: "alif",
     translit: "ā",
     api: "aː",
@@ -144,7 +144,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "ba",
     lettre: "ب",
-    nom: "بَاءٌ",
+    nom: "بَاءْ",
     nomLatin: "bāʾ",
     translit: "b",
     api: "b",
@@ -164,7 +164,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "ta",
     lettre: "ت",
-    nom: "تَاءٌ",
+    nom: "تَاءْ",
     nomLatin: "tāʾ",
     translit: "t",
     api: "t",
@@ -185,7 +185,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "tha",
     lettre: "ث",
-    nom: "ثَاءٌ",
+    nom: "ثَاءْ",
     nomLatin: "thāʾ",
     translit: "th",
     api: "θ",
@@ -206,7 +206,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "jim",
     lettre: "ج",
-    nom: "جِيمٌ",
+    nom: "جِيمْ",
     nomLatin: "jīm",
     translit: "j",
     api: "d͡ʒ",
@@ -226,7 +226,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "hha",
     lettre: "ح",
-    nom: "حَاءٌ",
+    nom: "حَاءْ",
     nomLatin: "ḥāʾ",
     translit: "ḥ",
     api: "ħ",
@@ -247,7 +247,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "kha",
     lettre: "خ",
-    nom: "خَاءٌ",
+    nom: "خَاءْ",
     nomLatin: "khāʾ",
     translit: "kh",
     api: "x",
@@ -268,7 +268,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "dal",
     lettre: "د",
-    nom: "دَالٌ",
+    nom: "دَالْ",
     nomLatin: "dāl",
     translit: "d",
     api: "d",
@@ -289,7 +289,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "dhal",
     lettre: "ذ",
-    nom: "ذَالٌ",
+    nom: "ذَالْ",
     nomLatin: "dhāl",
     translit: "dh",
     api: "ð",
@@ -310,7 +310,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "ra",
     lettre: "ر",
-    nom: "رَاءٌ",
+    nom: "رَاءْ",
     nomLatin: "rāʾ",
     translit: "r",
     api: "r",
@@ -331,7 +331,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "zay",
     lettre: "ز",
-    nom: "زَايٌ",
+    nom: "زَايْ",
     nomLatin: "zāy",
     translit: "z",
     api: "z",
@@ -352,7 +352,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "sin",
     lettre: "س",
-    nom: "سِينٌ",
+    nom: "سِينْ",
     nomLatin: "sīn",
     translit: "s",
     api: "s",
@@ -373,7 +373,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "shin",
     lettre: "ش",
-    nom: "شِينٌ",
+    nom: "شِينْ",
     nomLatin: "shīn",
     translit: "sh",
     api: "ʃ",
@@ -393,7 +393,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "sad",
     lettre: "ص",
-    nom: "صَادٌ",
+    nom: "صَادْ",
     nomLatin: "ṣād",
     translit: "ṣ",
     api: "sˤ",
@@ -414,7 +414,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "dad",
     lettre: "ض",
-    nom: "ضَادٌ",
+    nom: "ضَادْ",
     nomLatin: "ḍād",
     translit: "ḍ",
     api: "dˤ",
@@ -435,7 +435,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "tta",
     lettre: "ط",
-    nom: "طَاءٌ",
+    nom: "طَاءْ",
     nomLatin: "ṭāʾ",
     translit: "ṭ",
     api: "tˤ",
@@ -456,7 +456,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "dha",
     lettre: "ظ",
-    nom: "ظَاءٌ",
+    nom: "ظَاءْ",
     nomLatin: "ẓāʾ",
     translit: "ẓ",
     api: "ðˤ",
@@ -477,7 +477,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "ayn",
     lettre: "ع",
-    nom: "عَيْنٌ",
+    nom: "عَيْنْ",
     nomLatin: "ʿayn",
     translit: "ʿ",
     api: "ʕ",
@@ -498,7 +498,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "ghayn",
     lettre: "غ",
-    nom: "غَيْنٌ",
+    nom: "غَيْنْ",
     nomLatin: "ghayn",
     translit: "gh",
     api: "ɣ",
@@ -519,7 +519,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "fa",
     lettre: "ف",
-    nom: "فَاءٌ",
+    nom: "فَاءْ",
     nomLatin: "fāʾ",
     translit: "f",
     api: "f",
@@ -539,7 +539,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "qaf",
     lettre: "ق",
-    nom: "قَافٌ",
+    nom: "قَافْ",
     nomLatin: "qāf",
     translit: "q",
     api: "q",
@@ -560,7 +560,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "kaf",
     lettre: "ك",
-    nom: "كَافٌ",
+    nom: "كَافْ",
     nomLatin: "kāf",
     translit: "k",
     api: "k",
@@ -581,7 +581,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "lam",
     lettre: "ل",
-    nom: "لَامٌ",
+    nom: "لَامْ",
     nomLatin: "lām",
     translit: "l",
     api: "l",
@@ -601,7 +601,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "mim",
     lettre: "م",
-    nom: "مِيمٌ",
+    nom: "مِيمْ",
     nomLatin: "mīm",
     translit: "m",
     api: "m",
@@ -621,7 +621,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "nun",
     lettre: "ن",
-    nom: "نُونٌ",
+    nom: "نُونْ",
     nomLatin: "nūn",
     translit: "n",
     api: "n",
@@ -641,7 +641,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "ha",
     lettre: "ه",
-    nom: "هَاءٌ",
+    nom: "هَاءْ",
     nomLatin: "hāʾ",
     translit: "h",
     api: "h",
@@ -662,7 +662,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "waw",
     lettre: "و",
-    nom: "وَاوٌ",
+    nom: "وَاوْ",
     nomLatin: "wāw",
     translit: "w / ū",
     api: "w, uː",
@@ -682,7 +682,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "ya",
     lettre: "ي",
-    nom: "يَاءٌ",
+    nom: "يَاءْ",
     nomLatin: "yāʾ",
     translit: "y / ī",
     api: "j, iː",
@@ -702,7 +702,7 @@ export const LETTRES: Lettre[] = [
   {
     id: "hamza",
     lettre: "ء",
-    nom: "هَمْزَةٌ",
+    nom: "هَمْزَة",
     nomLatin: "hamza",
     translit: "ʾ",
     api: "ʔ",

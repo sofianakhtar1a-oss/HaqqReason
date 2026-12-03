@@ -8,7 +8,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { carteLettre, formes, LETTRES, PAIRES, PARCOURS_ALPHABET, SIGNES } from "../src/lib/langues/arabe/alphabet";
 import { GESTES } from "../src/lib/langues/arabe/articulation";
 import { apocopeSepare, conjuguer, ecrite, idVerbe, PERSONNES, tempsDe, VERBES } from "../src/lib/langues/arabe/conjugaison";
-import { versLaVoix } from "../src/lib/langues/voix";
+import { ecritureUsuelle, versLaVoix } from "../src/lib/langues/voix";
 import { formeArabe, motsMalVocalises, soukounsQuiSeSuivent, verifierArabe } from "../src/lib/langues/arabe/ecriture";
 import { BANDES_AR, THEMES_AR, TOUTES_LES_ENTREES_AR } from "../src/lib/langues/arabe/themes/index";
 import { ANCIENNES_ENTREES_AR } from "../src/lib/langues/arabe/themes/anciens";
@@ -326,7 +326,7 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
     ["كَتَبَ", "pause", "كَتَبَ"],
     // La phrase : en entier, le dernier mot à la pause.
     ["ذَهَبَ الْوَلَدُ إِلَى الْمَدْرَسَةِ.", "phrase", "ذَهَبَ الْوَلَدُ إِلَى الْمَدْرَسَهْ."],
-    ["هٰذَا كِتَابٌ جَمِيلٌ.", "phrase", "هٰذَا كِتَابُنْ جَمِيلْ."],
+    ["هٰذَا كِتَابٌ جَمِيلٌ.", "phrase", "هَاذَا كِتَابُنْ جَمِيلْ."],
     // Une lettre seule ne se lit ni par son nom ni sans sa voyelle : قَ « qa(h) », رِ « ri(h) », بْ « ab ».
     ["قَ", "complet", "قَهْ"],
     ["قِ", "pause", "قِهْ"],
@@ -335,8 +335,44 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
     ["بَّ", "complet", "أَبَّهْ"],
     ["بَ تَ ثَ", "complet", "بَهْ تَهْ ثَهْ"],
   ];
-  for (const [texte, facon, attendu] of cas) assert.equal(versLaVoix(texte, facon), attendu.normalize("NFC"), `${facon} : ${texte}`);
+  for (const [texte, facon, attendu] of cas) assert.equal(versLaVoix(texte, facon).normalize("NFC"), attendu.normalize("NFC"), `${facon} : ${texte}`);
   ok("voix : le tanwīn et la kasra se disent en toutes lettres ; le mot cité seul se dit à la pause ; une lettre seule se dit avec sa voyelle");
+
+  // L'écriture que les voix savent lire : le petit alif écrit en toutes lettres, le nom d'Allah dans sa
+  // graphie courante, les signes du muṣḥaf ramenés à ce qui se prononce, l'alif de liaison muet au milieu.
+  const usuels: [string, string][] = [
+    ["هٰذَا", "هَاذَا"],
+    ["الرَّحْمٰنُ", "الرَّحْمَانُ"],
+    ["ذٰلِكَ", "ذَالِكَ"],
+    ["لٰكِنْ", "لَاكِنْ"],
+    ["عَلَىٰ", "عَلَى"],
+    ["اللّٰهُ", "اللَّهُ"],
+    ["لِلّٰهِ", "لِلَّهِ"],
+    ["بِاللّٰهِ", "بِاللَّهِ"],
+    ["اللّٰهُمَّ", "اللَّهُمَّ"],
+    ["اللَّهَبُ", "اللَّهَبُ"],
+    ["ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ", "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ"],
+    ["ٱهْدِنَا ٱلصِّرَٰطَ", "اِهْدِنَا الصِّرَاطَ"],
+    ["ٱدْخُلُوا", "اُدْخُلُوا"],
+    ["وَأَقِيمُوا۟ ٱلصَّلَوٰةَ", "وَأَقِيمُوا الصَّلَاةَ"],
+    ["مِنۢ بَعْدِ", "مِمْ بَعْدِ"],
+    ["سَمِيعٌۢ بَصِيرٌ", "سَمِيعُمْ بَصِيرٌ"],
+    ["بِهِۦ", "بِهِي"],
+    ["ٱلْـَٰٔنَ", "الْأَانَ"],
+    ["أَنَا۠", "أَنَا"],
+    ["مَا اِسْمُكَ؟ اِسْمِي سَعِيدٌ.", "مَا اسْمُكَ؟ اِسْمِي سَعِيدٌ."],
+    ["الْشَّمْسُ", "الشَّمْسُ"],
+    ["الْتَفَتَ", "اِلْتَفَتَ"],
+    ["اسْتَمَعَ", "اِسْتَمَعَ"],
+    ["اكْتُبْ", "اُكْتُبْ"],
+    ["الْقَمَرُ", "الْقَمَرُ"],
+    ["التَّاجِرُ", "التَّاجِرُ"],
+    ["ثُمَّ الْتَفَتَ", "ثُمَّ الْتَفَتَ"],
+  ];
+  for (const [texte, attendu] of usuels) assert.equal(ecritureUsuelle(texte).normalize("NFC"), attendu.normalize("NFC"), texte);
+  // La chadda avant la voyelle, dans l'ordre où l'on tape l'arabe.
+  assert.equal(versLaVoix("رَبِّ", "complet"), "ر\u064Eب\u0651\u0650");
+  ok("voix : le petit alif, le nom d'Allah, les signes du muṣḥaf, l'alif de liaison et l'article ramenés à ce qui se prononce ; la chadda avant la voyelle");
 }
 
 /* ---------- Dictées et histoires ---------- */

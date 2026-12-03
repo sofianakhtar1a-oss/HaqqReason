@@ -188,8 +188,133 @@ function lettreSeule(mot: string): string | null {
   return null;
 }
 
+/* ---------- L'écriture que toutes les voix savent lire ---------- */
+
+const MARQUE_LARGE = /[\u064B-\u065F\u0670\u06D6-\u06ED\u08D3-\u08FF]/;
+const VOYELLE_BREVE = /[\u064E-\u0650]/;
+/** Une fin de phrase ou une virgule : la voix s'y arrête, le mot suivant repart comme au début. */
+const ARRET = /[.؟!؛:?…،,]["»)]*$/;
+
+function grappesLarges(mot: string): Grappe[] {
+  const g: Grappe[] = [];
+  for (const c of mot) {
+    if (MARQUE_LARGE.test(c) && g.length) g[g.length - 1].m += c;
+    else g.push({ l: c, m: "" });
+  }
+  return g;
+}
+
+/**
+ * Un mot ramené à l'écriture usuelle, sans rien changer à ce qui se prononce. Les voix ne connaissent
+ * ni le petit alif suscrit (هٰذَا lu « hadhā », الرَّحْمٰنُ lu « raḥmanu »), ni les signes du muṣḥaf :
+ * on les écrit comme ils se disent (هَاذَا, الرَّحْمَانُ), et le nom d'Allah dans sa graphie courante (اللَّهُ).
+ * `debut` : le mot ouvre ce qui est dit (ou suit un arrêt) ; l'alif de liaison y garde sa voyelle, et la
+ * perd au milieu d'une phrase (« fī smi » et non « fī ismi »).
+ */
+function motUsuel(mot: string, debut: boolean): string {
+  const tete = (mot.match(/^[^\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]+/) ?? [""])[0];
+  const queue = (mot.slice(tete.length).match(/[^\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]+$/) ?? [""])[0];
+  let g = grappesLarges(mot.slice(tete.length, mot.length - queue.length));
+  // Le petit zéro rond (۟) : la lettre ne se prononce pas. L'alif muet reste écrit, comme dans l'écriture
+  // courante (قَالُوا, مِائَةٌ) ; un wāw ou un yāʾ muet s'efface (أُو۟لَٰٓئِكَ « ulāʾika »). Le zéro allongé (۠) :
+  // la lettre ne se dit qu'à la pause.
+  g = g
+    .filter((x) => !x.m.includes("\u06DF") || x.l === "ا")
+    .map((x) => ({ l: x.l, m: x.m.replace(/[\u06DF\u06E0]/g, "") }));
+  // Le trait d'allongement (ـ) n'est qu'un trait ; il porte parfois la hamza (ٱلْـَٰٔنَ) ou le petit alif.
+  g = g.flatMap((x) => {
+    if (x.l !== "\u0640") return [x];
+    if (x.m.includes("\u0654")) return [{ l: "أ", m: x.m.replace("\u0654", "") }];
+    return x.m.includes("\u0670") ? [{ l: "ا", m: "" }] : [];
+  });
+  // Le petit mīm du muṣḥaf (ۢ ۭ) : l'iqlāb, le nūn ou le tanwīn se dit « m » devant le bā'.
+  for (let i = 0; i < g.length; i++) {
+    const x = g[i];
+    if (!/[\u06E2\u06ED]/.test(x.m)) continue;
+    const m = x.m.replace(/[\u06E2\u06ED]/g, "");
+    const t = [...m].find((c) => c in TANWIN_VERS_VOYELLE);
+    if (x.l === "ن") g[i] = { l: "م", m: m.includes(SOUKOUN) ? m : m + SOUKOUN };
+    else if (t) {
+      g[i] = { l: x.l, m: m.replace(t, TANWIN_VERS_VOYELLE[t]) };
+      g.splice(i + 1, 0, { l: "م", m: SOUKOUN });
+      i++;
+    } else g[i] = { l: x.l, m };
+  }
+  // Le nom d'Allah (اللّٰهُ, لِلّٰهِ, بِاللّٰهِ, تَاللّٰهِ, اللّٰهُمَّ) : le lām d'avant le hā' porte chadda et fatha.
+  const squelette = g.map((x) => x.l).join("");
+  if (/^[وف]?[بتل]?[اٱ]?لله(?:م)?$/.test(squelette)) {
+    const h = squelette.lastIndexOf("ه");
+    if (h > 0 && g[h - 1].l === "ل") g[h - 1] = { l: "ل", m: CHADDA + "\u064E" };
+  }
+  // Le petit alif suscrit : un « ā » écrit en toutes lettres (sur ى ou ا il est déjà là ; الصَّلَوٰةَ : le wāw ne se dit pas).
+  for (let i = 0; i < g.length; i++) {
+    const x = g[i];
+    if (!x.m.includes("\u0670")) continue;
+    const m = x.m.replace(/\u0670/g, "");
+    if (x.l === "ا" || x.l === "ى") g[i] = { l: x.l, m };
+    else if (x.l === "و" && !VOYELLE_BREVE.test(m)) g[i] = { l: "ا", m: "" };
+    else {
+      g[i] = { l: x.l, m: VOYELLE_BREVE.test(m) ? m : m + "\u064E" };
+      g.splice(i + 1, 0, { l: "ا", m: "" });
+      i++;
+    }
+  }
+  // L'alif de liaison : muet dans le mot (وَٱلْعَصْرِ, بِاسْمِ) ; au début, il se dit seulement si l'on commence là.
+  // Écrit sans voyelle au début (اسْتَمَعَ, الْتَفَتَ), il reçoit la sienne : « i », ou « u » si la troisième
+  // lettre porte une damma (اُكْتُبْ) ; sans quoi une voix lirait الْتَفَتَ comme l'article (« al-tafata »).
+  // L'article reste tel quel : son lām est sans voyelle devant une lettre lunaire, la solaire suivante est chaddée.
+  const voyelleDeLiaison = () => (g[2]?.m.includes("\u064F") ? "\u064F" : "\u0650");
+  const article = g[1]?.l === "ل" && (g[1].m === "" || g[1].m === SOUKOUN) && !(g[1].m === SOUKOUN && "تثدذرزسشصضطظلن".includes(g[2]?.l ?? "") && !g[2].m.includes(CHADDA));
+  g = g.map((x, i) => {
+    if (i > 0 && x.l === "\u0671") return { l: "ا", m: "" };
+    if (i !== 0 || (x.l !== "\u0671" && x.l !== "ا")) return x;
+    if (!debut) return VOYELLE_BREVE.test(x.m) && !x.m.includes(CHADDA) ? { l: "ا", m: "" } : { l: "ا", m: x.m };
+    if (x.m || article || !g[1] || !g[1].m.includes(SOUKOUN)) return { l: "ا", m: x.m };
+    return { l: "ا", m: voyelleDeLiaison() };
+  });
+  // Le lām de l'article devant une lettre solaire chaddée ne se prononce pas (الْشَّمْسُ → الشَّمْسُ).
+  for (let i = 0; i + 1 < g.length; i++)
+    if (g[i].l === "ل" && g[i].m === SOUKOUN && g[i + 1].m.includes(CHADDA) && "تثدذرزسشصضطظلن".includes(g[i + 1].l) && /[اٱل]/.test(g[i - 1]?.l ?? ""))
+      g[i] = { l: "ل", m: "" };
+  return tete + texteDe(g) + queue;
+}
+
+/** Tout un texte ramené à l'écriture usuelle (voir motUsuel). */
+export function ecritureUsuelle(texte: string): string {
+  const t = texte
+    .normalize("NFC")
+    .replace(/[\u200C-\u200F\uFEFF]/g, "")
+    .replace(/\u08F0/g, "\u064B")
+    .replace(/\u08F1/g, "\u064C")
+    .replace(/\u08F2/g, "\u064D")
+    .replace(/[\u06D6-\u06DE\u06E3\u06E4\u06E8-\u06EC\u0653\u0656-\u065F]/g, "")
+    .replace(/\u06E1/g, SOUKOUN)
+    .replace(/[\u06E5]/g, "و")
+    .replace(/[\u06E6\u06E7]/g, "ي");
+  let debut = true;
+  return t
+    .split(/(\s+)/)
+    .map((m) => {
+      if (!/[\u0621-\u064A\u0671]/.test(m)) {
+        if (/\S/.test(m) && ARRET.test(m)) debut = true;
+        return m;
+      }
+      const r = motUsuel(m, debut);
+      debut = ARRET.test(m);
+      return r;
+    })
+    .join("");
+}
+
+/** La chadda avant la voyelle, dans l'ordre où l'on tape l'arabe (et où les voix l'attendent). */
+const chaddaDabord = (s: string) => s.replace(/([\u064B-\u0650\u0652]+)\u0651/g, "\u0651$1");
+
 /** Le texte tel que la voix doit le lire, pour qu'elle dise l'arabe littéraire écrit, et rien d'autre. */
 export function versLaVoix(texte: string, facon: FaconDeLire): string {
+  return chaddaDabord(lireSelon(ecritureUsuelle(texte), facon));
+}
+
+function lireSelon(texte: string, facon: FaconDeLire): string {
   const morceaux = texte.split(/(\s+)/);
   const estMot = (m: string) => [...m].some(estLettre);
   // Les mots qui finissent une phrase (devant . ؟ ! ؛ : ou à la toute fin).
@@ -242,8 +367,9 @@ export function parler(texte: string, vitesse = 0.95, langue?: string, options?:
   const code = langue ?? (ARABE.test(texte) ? "ar" : "en");
   const s = window.speechSynthesis;
   s.cancel();
-  // L'arabe : un mot seul se dit à la pause (comme on le cite), une phrase en entier jusqu'à sa fin.
-  const dit = code === "ar" ? versLaVoix(texte, options?.lecture ?? (texte.trim().split(/\s+/).length > 1 ? "phrase" : "pause")) : texte;
+  // L'arabe : dit tel qu'il est écrit, chaque voyelle et chaque tanwīn compris (كِتَابٌ « kitābun »), pour
+  // que l'oreille entende exactement ce que l'œil lit ; la pause seulement quand on la demande.
+  const dit = code === "ar" ? versLaVoix(texte, options?.lecture ?? "complet") : texte;
   return new Promise((resolve) => {
     const u = new SpeechSynthesisUtterance(dit);
     const v = choisir(code);
