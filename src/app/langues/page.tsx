@@ -66,7 +66,7 @@ export default async function ChoixDeLaLangue() {
             </span>
             <span className="lp-nom">L&apos;arabe</span>
             <span className="lp-detail">
-              L&apos;alphabet lettre par lettre, la bouche en coupe pour prononcer chaque son comme un natif, puis {TOUTES_LES_ENTREES_AR.length.toLocaleString("fr-FR")} mots avec leurs harakat en {THEMES_AR.length} thèmes, la conjugaison, la grammaire, {HISTOIRES_AR.length} histoires vocalisées et des dictées.
+              L&apos;alphabet lettre par lettre, la bouche en coupe pour prononcer chaque son comme un natif, une méthode pour apprendre à lire, puis {TOUTES_LES_ENTREES_AR.length.toLocaleString("fr-FR")} mots avec leurs harakat en {THEMES_AR.length} thèmes et du plus courant au plus rare, la conjugaison, la grammaire, les racines et les schèmes, {HISTOIRES_AR.length} histoires vocalisées et des dictées.
             </span>
             <span className="lp-entrer">Entrer</span>
           </a>
