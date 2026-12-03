@@ -165,19 +165,20 @@ export const squelette = (ar: string) => grappes(ar).map((g) => g.lettre).join("
 /** Les lettres d'un mot, détachées (formes isolées), dans l'ordre. */
 export const lettresDuMot = (ar: string) => grappes(ar).map((g) => g.lettre);
 
-const ZWJ = "‍";
+const TATWIL = "ـ";
 const lieeApres = (glyphe: string) => parGlyphe(glyphe)?.lieeApres ?? false;
 const ecrire = (g: Grappe[]) => g.map((x) => x.lettre + x.signes).join("");
 
 /**
  * Les `k` premières lettres du mot, liées comme dans le mot entier : si la dernière se lie à la suivante,
- * un joint (zéro-width joiner) lui garde sa forme du début ou du milieu. Complet, le mot s'écrit tel quel.
+ * un trait de liaison (tatwīl ـ) lui garde sa forme du début ou du milieu et montre que le mot continue
+ * (le joint invisible, U+200D, n'est pas suivi par tous les navigateurs). Complet, le mot s'écrit tel quel.
  */
 export function prefixeLie(ar: string, k: number): string {
   const g = grappes(ar);
   if (k >= g.length) return ecrire(g);
   if (k <= 0) return "";
-  return ecrire(g.slice(0, k)) + (lieeApres(g[k - 1].lettre) ? ZWJ : "");
+  return ecrire(g.slice(0, k)) + (lieeApres(g[k - 1].lettre) ? TATWIL : "");
 }
 
 /* ---------- 3. Lettres détachées → mot lié ---------- */

@@ -389,7 +389,7 @@ function EcrireLie({ graine, onNouvelle }: Props) {
         Écris le mot « {q.mot.fr} » : touche ses lettres dans l&apos;ordre, de droite à gauche.
       </p>
       <Ecouter texte={q.mot.ar} libelle="Écouter le mot" />
-      <p className="ar-jeux-mot" lang="ar" dir="rtl" data-fini={termine || undefined} aria-label={prises.length ? `Mot en cours : ${prefixeLie(q.mot.ar, prises.length).replace("‍", "")}` : "Le mot est encore vide"}>
+      <p className="ar-jeux-mot" lang="ar" dir="rtl" data-fini={termine || undefined} aria-label={prises.length ? `Mot en cours : ${prefixeLie(q.mot.ar, prises.length).replace("ـ", "")}` : "Le mot est encore vide"}>
         {prises.length ? prefixeLie(q.mot.ar, prises.length) : <span className="ar-jeux-mot-vide" aria-hidden="true">···</span>}
       </p>
       <div className="ar-jeux-tuiles" dir="rtl">
