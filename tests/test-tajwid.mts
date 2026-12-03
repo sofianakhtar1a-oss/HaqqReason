@@ -6,6 +6,10 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { analyser, desaccord, lireVerset, prononcer, REGLES, type IdRegle, type Marque, type Verset } from "../src/lib/langues/arabe/tajwid/moteur";
+import banque from "../src/lib/langues/arabe/tajwid/banque.json";
+import { bonneReponse, expliquer, seance, type BanqueTajwid } from "../src/lib/langues/arabe/tajwid/exercices";
+import { LECONS_TAJWID } from "../src/lib/langues/arabe/tajwid/lecons";
+import { evaluerArabe } from "../src/lib/langues/arabe/juger";
 
 const ok = (nom: string) => console.log(`OK ${nom}`);
 
@@ -163,4 +167,39 @@ const absent = (v: Verset, mot: number, regle: IdRegle) => assert.ok(!surMot(v, 
   const irji = [...versets.values()].find((v) => v.textes[0] === "ٱرْجِعُوٓا۟")!;
   contient(irji, 0, "ra-lourd");
   ok("le rāʾ : lourd ou léger selon sa voyelle, celle d'avant, et à l'arrêt");
+}
+
+/* ---------- Les leçons, la banque d'exemples et les points ---------- */
+{
+  const b = banque as unknown as BanqueTajwid;
+  assert.equal(LECONS_TAJWID.length, 23);
+  assert.ok(b.exemples.length > 1500);
+  for (const id of Object.keys(REGLES) as IdRegle[]) {
+    assert.ok(b.exemples.some((e) => e.r === id), `aucun exemple pour ${id}`);
+    assert.ok(LECONS_TAJWID.some((l) => l.regles.includes(id) || l.blocs.some((x) => x.sorte === "exemples" && x.regle === id)), `aucune leçon pour ${id}`);
+  }
+  for (const e of b.exemples) assert.ok(expliquer(e).length > 20, `explication vide : ${e.r}`);
+  const ids = new Set<string>();
+  for (const l of LECONS_TAJWID) {
+    assert.ok(!ids.has(l.id), l.id);
+    ids.add(l.id);
+    for (const q of l.questions) assert.ok(q.bonne >= 0 && q.bonne < q.options.length && new Set(q.options).size === q.options.length, `${l.id} : ${q.q}`);
+    for (const r of l.regles) assert.ok(r in REGLES, `${l.id} : ${r}`);
+    const qs = seance(l, b, () => 0.42);
+    assert.ok(qs.length >= Math.min(10, l.questions.length) && qs.length <= 10, `${l.id} : ${qs.length} questions`);
+    for (const q of qs) if ("bonne" in q) assert.ok(q.options.includes(q.bonne), `${l.id} : la bonne réponse manque aux choix`);
+  }
+  // Le serveur juge comme le navigateur.
+  const n = b.exemples.findIndex((e) => e.r === "iqlab");
+  assert.deepEqual(evaluerArabe({ mot: `ar:tajwid:regle:${n}`, exercice: "tajwid", reponse: REGLES.iqlab.nom }), { mot: `ar:tajwid:regle:${n}`, resultat: "juste", base: 10 });
+  assert.equal(evaluerArabe({ mot: `ar:tajwid:regle:${n}`, exercice: "tajwid", reponse: REGLES.ikhfa.nom })?.resultat, "faux");
+  assert.equal(evaluerArabe({ mot: `ar:tajwid:temps:${n}`, exercice: "tajwid", reponse: bonneReponse("temps", b.exemples[n]) })?.resultat, "juste");
+  assert.equal(evaluerArabe({ mot: "ar:tajwid:regle:999999", exercice: "tajwid", reponse: "x" }), null);
+  assert.equal(evaluerArabe({ mot: "ar:tajwid:q:nun:0", exercice: "tajwid", reponse: "15" })?.resultat, "juste");
+  assert.equal(evaluerArabe({ mot: "ar:tajwid:lis:3", exercice: "tajwid", resultat: "juste" })?.base, 4);
+  assert.equal(evaluerArabe({ mot: "ar:lecture:fatha:كَتَبَ", exercice: "lecture", reponse: "kataba" })?.resultat, "juste");
+  assert.equal(evaluerArabe({ mot: "ar:lecture:fatha:كَتَبَ", exercice: "lecture", reponse: "kitaba" })?.resultat, "faux");
+  assert.equal(evaluerArabe({ mot: "ar:lecture:inconnue:كَتَبَ", exercice: "lecture", reponse: "kataba" }), null);
+  assert.equal(evaluerArabe({ mot: "ar:lecture:fatha:<script>", exercice: "lecture", reponse: "x" }), null);
+  ok(`${LECONS_TAJWID.length} leçons, ${b.exemples.length} exemples expliqués, des séances de dix questions ; le serveur juge les réponses avec ses données`);
 }

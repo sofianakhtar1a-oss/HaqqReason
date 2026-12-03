@@ -18,7 +18,7 @@ import type { Element } from "./types";
 import { type Resultat, verifier } from "./verification";
 
 /** Points de base : plus l'exercice demande de rappel (et non de reconnaissance), plus il rapporte. */
-export const BASES = { qcm: 10, ecoute: 12, trou: 12, ecriture: 15, paires: 5, carte: 4 } as const;
+export const BASES = { qcm: 10, ecoute: 12, trou: 12, ecriture: 15, paires: 5, carte: 4, lecture: 8, tajwid: 10 } as const;
 export type ExercicePoints = keyof typeof BASES;
 export const EXERCICES = Object.keys(BASES) as ExercicePoints[];
 
@@ -118,6 +118,10 @@ export function evaluer(r: ReponseEnvoyee, el: Element | undefined): { mot: stri
       if (!r.resultat) return null;
       resultat = r.resultat;
       break;
+    case "lecture":
+    case "tajwid":
+      // Ni des mots de thème : la lecture et le tajwīd de l'arabe se jugent à part (arabe/juger.ts).
+      return null;
   }
   return { mot: el.id, resultat, base: BASES[r.exercice] };
 }

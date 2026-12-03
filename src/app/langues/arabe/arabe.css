@@ -2640,3 +2640,322 @@
   border-color: color-mix(in srgb, var(--emeraude) 60%, var(--trait));
   background: color-mix(in srgb, var(--emeraude) 10%, transparent);
 }
+
+/* =====================================================================
+   Le tajwīd : chaque règle a sa couleur, comme dans les muṣḥafs de tajwīd ;
+   les passages du Coran, les cartes, les temps, l'entraînement.
+   ===================================================================== */
+.lg[data-langue="ar"] {
+  --tj-ghunna: #4fd69c;
+  --tj-muet: #8d94a3;
+  --tj-madd2: #e9b26a;
+  --tj-madd45: #ff7a59;
+  --tj-madd6: #ff5577;
+  --tj-madd246: #c98bff;
+  --tj-qalqala: #6fb6ff;
+  --tj-lourd: #97a6ff;
+  --tj-leger: #6fdfe6;
+  --tj-izhar: #f2d36b;
+}
+[data-theme="light"] .lg[data-langue="ar"] {
+  --tj-ghunna: #0c7a4f;
+  --tj-muet: #747a87;
+  --tj-madd2: #9a5a0c;
+  --tj-madd45: #c0391b;
+  --tj-madd6: #a3123a;
+  --tj-madd246: #7a2bb0;
+  --tj-qalqala: #1b5fae;
+  --tj-lourd: #2f3fb0;
+  --tj-leger: #0e7c86;
+  --tj-izhar: #7d5b00;
+}
+[data-tj="ghunna"] { --tj: var(--tj-ghunna); }
+[data-tj="muet"] { --tj: var(--tj-muet); }
+[data-tj="madd2"] { --tj: var(--tj-madd2); }
+[data-tj="madd45"] { --tj: var(--tj-madd45); }
+[data-tj="madd6"] { --tj: var(--tj-madd6); }
+[data-tj="madd246"] { --tj: var(--tj-madd246); }
+[data-tj="qalqala"] { --tj: var(--tj-qalqala); }
+[data-tj="lourd"] { --tj: var(--tj-lourd); }
+[data-tj="leger"] { --tj: var(--tj-leger); }
+[data-tj="izhar"] { --tj: var(--tj-izhar); }
+
+.ar-lec[data-couleur="ambre"],
+.ar-lec-chemin li[data-couleur="ambre"],
+.ar-lec-continuer[data-couleur="ambre"] {
+  --c: var(--or);
+}
+.ar-lec[data-couleur="pourpre"],
+.ar-lec-chemin li[data-couleur="pourpre"],
+.ar-lec-continuer[data-couleur="pourpre"] {
+  --c: var(--amethyste);
+}
+.ar-lec[data-couleur="ardoise"],
+.ar-lec-chemin li[data-couleur="ardoise"],
+.ar-lec-continuer[data-couleur="ardoise"] {
+  --c: var(--tj-lourd);
+}
+
+/* Les signes arabes des pastilles (lettres, ﷲ, ۞). */
+.tj-signe {
+  font-family: var(--ar-titre);
+  line-height: 1;
+}
+/* L'arabe au milieu d'une phrase française. */
+.tj-ar {
+  font-family: var(--ar-texte);
+  font-size: 1.12em;
+  unicode-bidi: isolate;
+}
+
+/* Un passage du Coran. */
+.tj-passage {
+  font-family: var(--ar-titre);
+  font-size: 1.75rem;
+  line-height: 2.3;
+  text-align: center;
+  color: var(--encre);
+  margin: 0.2rem 0;
+  word-spacing: 0.08em;
+}
+.tj-passage[data-taille="grand"] {
+  font-size: 2.15rem;
+}
+.tj-passage [data-tj] {
+  color: var(--tj);
+}
+.tj-passage [data-tj="muet"] {
+  opacity: 0.72;
+}
+.tj-passage [data-cible] {
+  border-radius: 0.3em;
+  background: color-mix(in srgb, var(--tj, var(--or)) 20%, transparent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--tj, var(--or)) 60%, transparent);
+}
+
+.tj-exemples {
+  display: grid;
+  gap: 0.75rem;
+}
+.tj-exemple {
+  margin: 0;
+  padding: 0.65rem 0.9rem 0.85rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+}
+.tj-exemple figcaption {
+  display: grid;
+  gap: 0.3rem;
+  justify-items: center;
+  text-align: center;
+}
+.tj-prononce {
+  font-style: italic;
+  color: var(--encre);
+  font-size: 1rem;
+}
+.tj-prononce-grand {
+  font-size: 1.12rem;
+  text-align: center;
+}
+.tj-ref {
+  font-size: 0.78rem;
+  color: var(--encre-douce);
+}
+.tj-ref-q {
+  text-align: center;
+  margin-top: -0.3rem;
+}
+.tj-pourquoi {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--encre-douce);
+}
+.tj-titre-ar {
+  font-family: var(--ar-titre);
+  font-weight: 400;
+  font-size: 0.95em;
+  color: var(--encre-douce);
+  margin-inline-start: 0.35rem;
+}
+.tj-attente {
+  color: var(--encre-douce);
+  font-size: 0.9rem;
+}
+
+/* Les règles d'un passage. */
+.tj-regles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.35rem 0.5rem;
+  margin: 0.3rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.tj-regles li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--tj) 45%, var(--trait));
+  font-size: 0.8rem;
+}
+.tj-pastille {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--tj);
+  flex-shrink: 0;
+}
+.tj-temps-texte {
+  color: var(--encre-douce);
+}
+
+/* Les cartes et les lettres. */
+.tj-cartes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.7rem;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.tj-carte {
+  display: grid;
+  gap: 0.3rem;
+  align-content: start;
+  padding: 0.8rem 0.95rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  border-inline-start: 4px solid var(--tj, var(--c, var(--or)));
+  background: var(--surface);
+}
+.tj-carte strong {
+  font-family: var(--font-display);
+}
+.tj-carte-ar {
+  font-family: var(--ar-titre);
+  font-size: 1.45rem;
+  line-height: 1.9;
+  color: var(--tj, var(--encre));
+}
+.tj-carte-temps {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--tj, var(--c, var(--or)));
+}
+.tj-carte-texte {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--encre-douce);
+}
+.tj-lettres {
+  font-family: var(--ar-titre);
+  font-size: 2.3rem;
+  line-height: 1.8;
+  text-align: center;
+  word-spacing: 0.35em;
+  color: var(--tj, var(--c, var(--encre)));
+  margin: 0.2rem 0;
+}
+
+/* Les temps : six cases, remplies au rythme de la récitation. */
+.tj-barre {
+  display: inline-flex;
+  gap: 0.25rem;
+  direction: ltr;
+}
+.tj-barre span {
+  width: 1.5rem;
+  height: 0.75rem;
+  border-radius: 0.3rem;
+  border: 1px dashed var(--trait);
+  opacity: 0.35;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+.tj-barre span[data-dedans] {
+  opacity: 1;
+  border-style: solid;
+  border-color: color-mix(in srgb, var(--tj, var(--c, var(--or))) 55%, var(--trait));
+}
+.tj-barre span[data-plein] {
+  background: var(--tj, var(--c, var(--or)));
+}
+.tj-demo-temps {
+  display: grid;
+  gap: 0.8rem;
+  justify-items: center;
+  margin-top: 0.6rem;
+}
+.tj-demo-temps .tj-barre span {
+  width: 2.3rem;
+  height: 1.1rem;
+}
+.tj-demo-boutons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45rem;
+}
+.tj-demo-boutons .ar-bascule span {
+  color: var(--encre-douce);
+  font-size: 0.8rem;
+}
+.tj-duree {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: 0.3rem 0 0;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.tj-conseil {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  padding: 0.75rem 0.95rem;
+  border-radius: 1rem;
+  border: 1px solid color-mix(in srgb, var(--or) 35%, var(--trait));
+  background: color-mix(in srgb, var(--or) 8%, transparent);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+.tj-source {
+  font-size: 0.78rem;
+  color: var(--encre-douce);
+  margin: 1.2rem 0;
+}
+.tj-options {
+  grid-template-columns: 1fr;
+}
+.tj-correction .ar-texte {
+  text-align: left;
+}
+
+/* La bannière du tajwīd, sur l'accueil de l'alphabet. */
+.tj-banniere {
+  border-color: color-mix(in srgb, var(--tj-ghunna) 45%, var(--trait));
+  background:
+    radial-gradient(120% 140% at 0% 0%, color-mix(in srgb, var(--tj-ghunna) 14%, transparent), transparent 55%),
+    radial-gradient(120% 140% at 100% 100%, color-mix(in srgb, var(--tj-madd6) 14%, transparent), transparent 55%),
+    var(--surface);
+}
+.tj-banniere-mot [data-tj] {
+  color: var(--tj);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tj-barre span {
+    transition: none;
+  }
+}
+/* Une courte suite de lettres arabes ne se coupe pas en fin de ligne (« ي ن م و »). */
+.tj-ar-court {
+  white-space: nowrap;
+}

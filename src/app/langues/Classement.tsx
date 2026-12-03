@@ -229,6 +229,9 @@ export function Classement() {
                   .join(", ")}
                 .
               </li>
+              <li>
+                En arabe : {BASES.lecture} points par mot bien lu dans « Apprendre à lire », {BASES.tajwid} par règle de tajwīd reconnue, {BASES.carte} quand tu vérifies toi-même ta lecture.
+              </li>
               <li>Une petite faute (« presque ») : la moitié des points, et la série continue. Une erreur : 0 point, jamais de malus, mais la série repart de zéro.</li>
               <li>Chaque jour d&apos;affilée : la première bonne réponse du jour rapporte 5 points par jour de suite (50 au plus).</li>
               <li>

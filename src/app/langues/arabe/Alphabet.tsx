@@ -26,6 +26,8 @@ import { ETAPES_LECTURE, etapeLecture } from "@/lib/langues/arabe/lecture";
 import { EtapeLectureVue, ParcoursLecture } from "./Lecture";
 import { description, Prononciation, syllabe } from "./Prononciation";
 import { QuizAlphabet } from "./QuizAlphabet";
+import { LeconTajwidVue, ParcoursTajwid } from "./Tajwid";
+import { leconTajwid, LECONS_TAJWID } from "@/lib/langues/arabe/tajwid/lecons";
 import "./arabe.css";
 
 /*
@@ -33,7 +35,7 @@ import "./arabe.css";
  * formes, son, bouche en coupe, caractéristiques, mots), les signes (harakat), la bouche en coupe
  * pour tous les sons, les paires qui trompent l'oreille et le quiz.
  * Adresses : #alphabet, #alphabet/lettre/<id>, #alphabet/signe/<id>, #alphabet/etape/<n>,
- * #alphabet/quiz, #alphabet/paires, #alphabet/bouche.
+ * #alphabet/quiz, #alphabet/paires, #alphabet/bouche, #alphabet/lire[/<étape>], #alphabet/tajwid[/<leçon>].
  */
 
 type Ouvrir = (id: string | null) => void;
@@ -61,6 +63,9 @@ export function Alphabet({ detail, onOuvrir }: { detail: string | null; onOuvrir
   if (genre === "quiz") return <PageQuiz onOuvrir={onOuvrir} />;
   if (genre === "paires") return <PagePaires onOuvrir={onOuvrir} />;
   if (genre === "bouche") return <Explorateur onOuvrir={onOuvrir} />;
+  // Le tajwīd : le parcours (« tajwid ») et chacune de ses leçons (« tajwid/nun »).
+  if (genre === "tajwid" && id && leconTajwid(id)) return <LeconTajwidVue key={id} id={id} onOuvrir={onOuvrir} />;
+  if (genre === "tajwid") return <ParcoursTajwid onOuvrir={onOuvrir} />;
   // Apprendre à lire : le parcours (« lire ») et chacune de ses étapes (« lire/fatha »).
   if (genre === "lire" && id && etapeLecture(id)) return <EtapeLectureVue key={id} id={id} onOuvrir={onOuvrir} />;
   if (genre === "lire") return <ParcoursLecture onOuvrir={onOuvrir} />;
@@ -104,6 +109,24 @@ function AccueilAlphabet({ onOuvrir }: { onOuvrir: Ouvrir }) {
           <strong>Apprendre à lire</strong>
           <span>
             {ETAPES_LECTURE.length} étapes, de la première syllabe à la lecture sans voyelles : les harakat, le soukoun, la chadda, le tanwīn, l&apos;article, la hamza…
+          </span>
+        </span>
+        <ArrowRight className="size-5 shrink-0" aria-hidden="true" />
+      </button>
+
+      <button type="button" className="ar-lec-banniere tj-banniere" onClick={() => onOuvrir("tajwid")}>
+        <span className="ar-lec-banniere-mot tj-banniere-mot" lang="ar" dir="rtl" aria-hidden="true">
+          <span data-tj="muet">ٱل</span>
+          <span>ضَّ</span>
+          <span data-tj="madd6">آ</span>
+          <span>لِّ</span>
+          <span data-tj="madd246">ي</span>
+          <span>نَ</span>
+        </span>
+        <span>
+          <strong>Le tajwīd</strong>
+          <span>
+            {LECONS_TAJWID.length} leçons pour réciter le Coran dans la lecture de Ḥafṣ : nūn et mīm sākin, ghunna, allongements en temps, qalqala, rāʾ, arrêt… sur des versets en couleur, avec des exercices corrigés.
           </span>
         </span>
         <ArrowRight className="size-5 shrink-0" aria-hidden="true" />

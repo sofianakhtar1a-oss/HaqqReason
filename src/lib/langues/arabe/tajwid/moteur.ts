@@ -401,15 +401,18 @@ export function analyser(v: Verset): Marque[] {
 
       // Le rāʾ.
       if (g.l === "ر" && prononcee(v, w, i)) {
-        const r = raLourd(v, w, i, arretSakin);
-        if (r !== null) marques.push({ regle: r ? "ra-lourd" : "ra-leger", mot: w, de: i, a: i });
+        const [r, raison] = raLourd(v, w, i, arretSakin);
+        if (r !== null) marques.push({ regle: r ? "ra-lourd" : "ra-leger", mot: w, de: i, a: i, note: raison });
       }
     });
 
     // Le lām du nom d'Allah.
     if (estAllah(mot)) {
       const iLam = mot.findIndex((x, j) => x.l === "ل" && x.m.includes(CHADDA) && mot[j + 1]?.l === "ه");
-      if (iLam > 0) marques.push({ regle: lamAllahLourd(v, w, iLam) ? "allah-lourd" : "allah-leger", mot: w, de: iLam, a: iLam, avant: w > 0 && mot[0].l === ALIF_WASL });
+      if (iLam > 0) {
+        const [lourd, raison] = lamAllah(v, w, iLam);
+        marques.push({ regle: lourd ? "allah-lourd" : "allah-leger", mot: w, de: iLam, a: iLam, avant: w > 0 && mot[0].l === ALIF_WASL, note: raison });
+      }
     }
   });
   return marques;
@@ -506,61 +509,80 @@ function allongement(v: Verset, w: number, i: number): Marque | null {
  * - À l'arrêt : un yāʾ sākin avant le rend léger (خَيْرٌ, قَدِيرٌ) ; sinon, comme un rāʾ sākin, en passant
  *   par-dessus une lettre sākina.
  */
-function raLourd(v: Verset, w: number, i: number, arret: boolean): boolean | null {
+function raLourd(v: Verset, w: number, i: number, arret: boolean): [boolean | null, RaisonRa] {
   const mot = v.mots[w];
   const g = mot[i];
-  if (g.m.includes(IMALA)) return false;
+  if (g.m.includes(IMALA)) return [false, "imala"];
   const vv = voyelle(g);
   if (!arret) {
-    if (vv === "a" || vv === "u" || vv === "an" || vv === "un") return true;
-    if (vv === "i" || vv === "in") return false;
+    if (vv === "a" || vv === "an") return [true, "voyelle-a"];
+    if (vv === "u" || vv === "un") return [true, "voyelle-u"];
+    if (vv === "i" || vv === "in") return [false, "voyelle-i"];
   }
   let k = i - 1;
+  let pardessus = false;
   if (arret) {
-    if (k >= 0 && ((mot[k].l === "ي" || mot[k].l === "ى") && (mot[k].m.includes(SOUKOUN) || prolongation(mot, k) === "i"))) return false;
+    if (k >= 0 && (mot[k].l === "ي" || mot[k].l === "ى") && (mot[k].m.includes(SOUKOUN) || prolongation(mot, k) === "i")) return [false, "arret-ya"];
     const p = prolongation(mot, k);
-    if (p === "a" || p === "u" || alifSuscrit(mot[k])) return true;
-    if (p === "i") return false;
+    if (p === "a" || alifSuscrit(mot[k])) return [true, "arret-long-a"];
+    if (p === "u") return [true, "arret-long-u"];
     if (mot[k]?.m.includes(SOUKOUN)) {
       // مِصْرَ, ٱلْقِطْرِ : une lettre lourde sākina entre la kasra et le rāʾ ; les deux lectures sont permises.
-      if (LETTRES_ISTILA.has(mot[k].l) && voyelle(mot[k - 1]) === "i") return null;
+      if (LETTRES_ISTILA.has(mot[k].l) && voyelle(mot[k - 1]) === "i") return [null, "deux"];
       k--;
+      pardessus = true;
     }
   }
   const avant = mot[k];
-  if (!avant) return null;
-  if (avant.l === ALIF_WASL) return true;
+  if (!avant) return [null, "deux"];
+  if (avant.l === ALIF_WASL) return [true, "wasl"];
   const va = voyelle(avant);
-  if (va === "a" || va === "u") return true;
+  const sakin = arret ? (pardessus ? "arret-sakin" : "arret") : "sakin";
+  if (va === "a") return [true, `${sakin}-a` as RaisonRa];
+  if (va === "u") return [true, `${sakin}-u` as RaisonRa];
   if (va === "i") {
     const apres = mot[i + 1];
-    if (!arret && apres && LETTRES_ISTILA.has(apres.l)) return voyelle(apres) === "i" || voyelle(apres) === "in" ? null : true;
-    return false;
+    if (!arret && apres && LETTRES_ISTILA.has(apres.l)) return voyelle(apres) === "i" || voyelle(apres) === "in" ? [null, "deux"] : [true, "istila"];
+    return [false, `${sakin}-i` as RaisonRa];
   }
-  return null;
+  return [null, "deux"];
 }
 
-/** Le lām d'Allah est lourd après une fatha ou une damma (et au début), léger après une kasra. */
-function lamAllahLourd(v: Verset, w: number, iLam: number): boolean {
+/** Pourquoi le rāʾ est lourd ou léger (pour l'expliquer à l'élève). */
+export type RaisonRa =
+  | "imala"
+  | "voyelle-a"
+  | "voyelle-u"
+  | "voyelle-i"
+  | "arret-ya"
+  | "arret-long-a"
+  | "arret-long-u"
+  | "wasl"
+  | "istila"
+  | "deux"
+  | `${"sakin" | "arret" | "arret-sakin"}-${"a" | "u" | "i"}`;
+
+/** Le lām d'Allah est lourd après une fatha ou une damma (et au début), léger après une kasra ; et ce qui décide. */
+function lamAllah(v: Verset, w: number, iLam: number): [boolean, string] {
   const mot = v.mots[w];
   for (let k = iLam - 1; k >= 0; k--) {
     const g = mot[k];
     if (g.l === ALIF_WASL || (g.l === "ل" && !g.m)) continue;
     const p = prolongation(mot, k);
-    if (p) return p !== "i";
+    if (p) return [p !== "i", `long-${p}`];
     const vv = voyelle(g);
-    if (vv) return vv !== "i";
+    if (vv) return [vv !== "i", vv];
   }
-  if (w === 0) return true;
+  if (w === 0) return [true, "debut"];
   const prec = v.mots[w - 1];
   const k = derniereEnLiaison(prec);
   const d = prec[k];
   // Le tanwīn devant l'alif de liaison se dit avec une kasra : le lām est alors léger.
-  if (tanwin(d)) return false;
+  if (tanwin(d)) return [false, "tanwin"];
   const p = prolongation(prec, k);
-  if (p) return p !== "i";
+  if (p) return [p !== "i", `long-${p}`];
   const vv = voyelle(d);
-  return vv !== "i";
+  return [vv !== "i", vv || "a"];
 }
 
 /* ---------- Ce que dit chaque règle ---------- */

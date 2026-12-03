@@ -5,6 +5,7 @@ import { resoudre } from "@/lib/modules/modules";
 import { dbAdmin } from "@/lib/supabase";
 import { elementDEntree } from "./dictionnaire";
 import { avatarSur, evaluer, nomPublic, type ReponseEnvoyee } from "./points";
+import { evaluerArabe } from "./arabe/juger";
 import { TOUTES_LES_ENTREES_AR } from "./arabe/themes/index";
 import { TOUTES_LES_ENTREES } from "./themes/index";
 import type { Element } from "./types";
@@ -70,7 +71,7 @@ const cleDe = (id: string) => createHash("sha256").update(`classement:${id}`).di
 /** Juge les réponses, puis les fait compter par la base. */
 export async function enregistrerReponses(compte: string, reponses: ReponseEnvoyee[]): Promise<EtatPoints | Erreur> {
   const mots = await motsConnus();
-  const jugees = reponses.map((r) => evaluer(r, mots.get(r.mot))).filter((x): x is NonNullable<typeof x> => x !== null);
+  const jugees = reponses.map((r) => (r.exercice === "lecture" || r.exercice === "tajwid" ? evaluerArabe(r) : evaluer(r, mots.get(r.mot)))).filter((x): x is NonNullable<typeof x> => x !== null);
   if (!jugees.length) return { erreur: "aucune" };
   try {
     const { data, error } = await dbAdmin().rpc("vocabulaire_repondre", { p_utilisateur: compte, p_reponses: jugees });
