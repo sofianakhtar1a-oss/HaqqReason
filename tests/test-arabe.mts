@@ -10,7 +10,9 @@ import { GESTES } from "../src/lib/langues/arabe/articulation";
 import { apocopeSepare, conjuguer, ecrite, idVerbe, PERSONNES, tempsDe, VERBES } from "../src/lib/langues/arabe/conjugaison";
 import { versLaVoix } from "../src/lib/langues/voix";
 import { formeArabe, motsMalVocalises, soukounsQuiSeSuivent, verifierArabe } from "../src/lib/langues/arabe/ecriture";
-import { THEMES_AR, TOUTES_LES_ENTREES_AR } from "../src/lib/langues/arabe/themes/index";
+import { BANDES_AR, THEMES_AR, TOUTES_LES_ENTREES_AR } from "../src/lib/langues/arabe/themes/index";
+import { ANCIENNES_ENTREES_AR } from "../src/lib/langues/arabe/themes/anciens";
+import { NIVEAUX } from "../src/lib/langues/types";
 import { idMot } from "../src/lib/langues/dictionnaire";
 import { HISTOIRES_AR, histoiresDe, ficheHistoire, HISTOIRES } from "../src/lib/langues/histoires/catalogue";
 import { langueDeId } from "../src/lib/langues/langue";
@@ -25,8 +27,30 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
 
 /* ---------- Vocabulaire ---------- */
 {
-  assert.equal(THEMES_AR.length, 36);
-  assert.ok(TOUTES_LES_ENTREES_AR.length >= 1600, `${TOUTES_LES_ENTREES_AR.length} mots`);
+  assert.equal(THEMES_AR.length, 42);
+  assert.ok(TOUTES_LES_ENTREES_AR.length >= 10000, `${TOUTES_LES_ENTREES_AR.length} mots`);
+  // Une seule section : plus de liste à part, et chaque mot déjà là garde son identifiant (ses progrès).
+  assert.equal(BANDES_AR.length, 0);
+  const presents = new Set(TOUTES_LES_ENTREES_AR.map((e) => e.id));
+  // Seules les fiches en double (le même mot dans plusieurs anciens thèmes) ont été réunies : le mot reste.
+  const ecritures = new Set(TOUTES_LES_ENTREES_AR.map((e) => e.en.normalize("NFC")));
+  const perdus = ANCIENNES_ENTREES_AR.filter((e) => !presents.has(e.id));
+  assert.ok(perdus.length < 300, `${perdus.length} fiches réunies`);
+  for (const e of perdus) assert.ok(ecritures.has(e.en.normalize("NFC")), `mot perdu : ${e.en} (${e.id})`);
+  // Dans chaque thème, du A1 au C2.
+  for (const t of THEMES_AR) {
+    const rangs = t.entrees.map((e) => NIVEAUX.indexOf(e.niveau));
+    assert.ok(rangs.every((r, i) => i === 0 || r >= rangs[i - 1]), `${t.id} : niveaux dans le désordre`);
+  }
+  // Un même mot (même écriture, même premier sens) ne figure qu'une fois, hors des thèmes « langue » et « coran ».
+  const premierSens = (fr: string) => fr.split(/[,;(]/)[0].trim().toLowerCase();
+  const vus = new Map<string, string>();
+  for (const t of THEMES_AR.filter((x) => x.id !== "langue" && x.id !== "coran"))
+    for (const e of t.entrees) {
+      const cle = `${e.en.normalize("NFC")}|${premierSens(e.fr)}`;
+      assert.ok(!vus.has(cle), `mot en double : ${e.en} « ${e.fr} » (${e.id} et ${vus.get(cle)})`);
+      vus.set(cle, e.id);
+    }
   const ids = new Set<string>();
   for (const e of TOUTES_LES_ENTREES_AR) {
     assert.ok(e.id.startsWith("ar:"), e.id);

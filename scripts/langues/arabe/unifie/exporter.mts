@@ -10,7 +10,7 @@
  */
 import { mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { formeArabe } from "../../../../src/lib/langues/arabe/ecriture";
-import { BANDES_AR, THEMES_AR, TOUTES_LES_ENTREES_AR } from "../../../../src/lib/langues/arabe/themes/index";
+import { ANCIENNES_BANDES_AR as BANDES_AR, ANCIENNES_ENTREES_AR as TOUTES_LES_ENTREES_AR, ANCIENS_THEMES_AR as THEMES_AR } from "../../../../src/lib/langues/arabe/themes/anciens";
 import { THEMES } from "../../../../src/lib/langues/themes/index";
 import type { Entree } from "../../../../src/lib/langues/types";
 

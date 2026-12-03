@@ -101,3 +101,27 @@ export function bandesFrequence(lignes: string, existants: Map<string, Entree>, 
   }
   return bandes;
 }
+
+/**
+ * Un thème du vocabulaire unifié : chaque ligne commence par l'identifiant du mot (celui qu'il avait
+ * déjà, pour garder les progrès des élèves), puis le format des thèmes :
+ *   identifiant | arabe | français | nature | niveau | translittération | formes | exemple arabe | exemple français
+ */
+export function themeArUnifie(id: string, nom: string, description: string, icone: string, lignes: string): Theme {
+  const entrees: Entree[] = lignes
+    .trim()
+    .split("\n")
+    .map((l) => l.trim())
+    .filter(Boolean)
+    .map((l, i) => {
+      const [ident, ar, fr, nature, niveau, translit, formes, exAr, exFr] = l.split("|").map((x) => x.trim());
+      if (!ident?.startsWith("ar:") || !exFr || !NATURES[nature] || !NIVEAUX.includes(niveau as Niveau)) throw new Error(`Thème arabe ${id}, ligne ${i + 1} mal formée : ${l}`);
+      return { id: ident, en: ar, fr, nature: NATURES[nature], niveau: niveau as Niveau, api: translit, exEn: exAr, exFr, ...(formes && formes !== "-" ? { formes } : {}) };
+    });
+  const vus = new Set<string>();
+  for (const e of entrees) {
+    if (vus.has(e.id)) throw new Error(`Thème arabe ${id} : l'identifiant ${e.id} figure deux fois.`);
+    vus.add(e.id);
+  }
+  return { id, nom, description, icone, entrees };
+}

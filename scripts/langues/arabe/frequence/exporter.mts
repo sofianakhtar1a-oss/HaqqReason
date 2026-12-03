@@ -4,7 +4,7 @@
  *   npx tsx scripts/langues/arabe/frequence/exporter.mts
  */
 import { writeFileSync } from "node:fs";
-import { THEMES_AR } from "../../../../src/lib/langues/arabe/themes/index";
+import { ANCIENS_THEMES_AR as THEMES_AR } from "../../../../src/lib/langues/arabe/themes/anciens";
 
 const lignes = ["id\tarabe\tfrançais\tnature\tniveau"];
 for (const t of THEMES_AR) for (const e of t.entrees) lignes.push([e.id, e.en, e.fr, e.nature, e.niveau].join("\t"));
