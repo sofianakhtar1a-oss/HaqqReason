@@ -30,8 +30,10 @@ l'arabe et que l'arabe traduit bien le français ; corriger chaque erreur. Pour 
   `40.txt` à `54.txt` (89 corrections), puis `55.txt` : les doutes des relecteurs tranchés (50 corrections,
   dont la translittération qui sépare d'un trait un hāʾ après s, k, t, d : tas-hīl, nak-ha, comme le fait
   désormais `translitMot`).
-- [x] Les autres mots du module (5) : alphabet, lecture, jeux, conjugueur, prononcer, et les 2 842 mots
-  des racines de « Comprendre ».
+- [x] Les autres mots du module (5) : alphabet, lecture, jeux, conjugueur, prononcer, les 2 842 mots
+  des racines et les 1 807 mots analysés des 30 textes de « Comprendre » ; dans les 22 histoires, les
+  30 707 mots glosés comparés à leur forme de dictionnaire et aux homographes (une glose rangée par
+  squelette pouvait passer à un mot qui s'écrit pareil : ظَهَرَ « il apparut » glosé « le dos »).
 - [ ] Vérifications et mise en ligne (10).
 
 ## Journal
@@ -45,7 +47,10 @@ l'arabe et que l'arabe traduit bien le français ; corriger chaque erreur. Pour 
 - 4 déc. 00 h 25 — Seconde vérification des harakat : l'alif de liaison écrit comme il se dit dans
   414 fiches, 9 histoires, 5 textes de « Comprendre » et 25 exemples de grammaire ; la voix enchaîne le
   tanwīn ; mots d'emprunt avec hamza. Plan repondéré (une seconde lecture du sens ajoutée) : 80 %.
-- 4 déc. 00 h 45 — Seconde lecture du sens par la traduction inverse (15 relecteurs, 17 107 fiches) :
+- 4 déc. 00 h 32 — Seconde lecture du sens par la traduction inverse (15 relecteurs, 17 107 fiches) :
   89 corrections, presque toutes des sens courants qui manquaient ou des natures ; quelques mots arabes
   faux (مَلَّاحٌ جَوِّيٌّ, خِيَارٌ, حَلْقَةٌ, طَاقِمٌ). Doutes tranchés (lot 55) ; شَهِيدٌ « témoin ; martyr » dans
   les racines. 90 %.
+- 4 déc. 00 h 48 — Histoires : 36 gloses corrigées (homographes : ظَهَرَ, صَنَعْتُ, عَمَلٍ, إِذْنٍ, ذَهَبٌ,
+  نَفَسٌ…) et 3 mots mal vocalisés (مِقْدَارٍ, مُلَاحَظَاتِهَا, حُفْرَةٌ). « Comprendre » : 8 corrections
+  (racines, sens, notes, une traduction). 92 %.

@@ -1978,7 +1978,15 @@
      },
      {
       "ar": "تَخَيَّلَتْ وَجْهَهُ حِينَ يَرَى اللَّوْحَةَ مُكْتَمِلَةً قَبْلَ مَوْعِدِهَا، وَلَمْ تَتَخَيَّلْ، فِي تِلْكَ اللَّحْظَةِ، وَجْهَهُ بَعْدَ ذَلِكَ بِقَلِيلٍ.",
-      "fr": "Elle imagina son visage quand il verrait le panneau terminé avant l'échéance, et n'imagina pas, à cet instant, son visage un peu après."
+      "fr": "Elle imagina son visage quand il verrait le panneau terminé avant l'échéance, et n'imagina pas, à cet instant, son visage un peu après.",
+      "g": {
+       "يرى": [
+        "il voit",
+        "رَأَى",
+        "v",
+        "voir"
+       ]
+      }
      },
      {
       "ar": "فِي الصَّبَاحِ حَمَلَتِ اللَّوْحَ الرَّقْمِيَّ إِلَى الْمَشْغَلِ بِيَدَيْنِ تَرْتَجِفَانِ مِنْ حَمَاسَةٍ، وَأَدَارَتْهُ نَحْوَهُ: «انْظُرْ يَا مُعَلِّمُ، أَلِفٌ لَا عَيْبَ فِيهَا.»",
@@ -2024,7 +2032,15 @@
     [
      {
       "ar": "لَمْ يَرْتَفِعْ صَوْتُهُ، لَكِنَّ الْمَشْغَلَ كُلَّهُ سَمِعَهُ: «وَأَنْتِ تَخَافِينَ، وَخَوْفُكِ هُوَ الَّذِي يُسَمِّي نَفْسَهُ سُرْعَةً. تُرِيدِينَ الْوُصُولَ إِلَى آخِرِ اللَّوْحَةِ لِأَنَّكِ لَا تُطِيقِينَ الْبَقَاءَ فِي أَوَّلِ حَرْفٍ.»",
-      "fr": "Sa voix ne s'éleva pas, mais l'atelier tout entier l'entendit : « Et toi, tu as peur, et ta peur est ce qui s'appelle vitesse. Tu veux atteindre le bout du panneau parce que tu ne supportes pas de rester dans la première lettre. »"
+      "fr": "Sa voix ne s'éleva pas, mais l'atelier tout entier l'entendit : « Et toi, tu as peur, et ta peur est ce qui s'appelle vitesse. Tu veux atteindre le bout du panneau parce que tu ne supportes pas de rester dans la première lettre. »",
+      "g": {
+       "آخر": [
+        "le bout",
+        "آخِرٌ",
+        "n",
+        "fin, bout"
+       ]
+      }
      },
      {
       "ar": "«اُخْرُجِي.» قَالَ كَلِمَةً وَاحِدَةً، وَأَضَافَ حِينَ رَآهَا تَنْهَضُ: «وَالْبَابُ قَصِيرٌ، فَاحْنِي رَأْسَكِ.»",
@@ -2032,7 +2048,15 @@
      },
      {
       "ar": "فَانْحَنَتْ، رَغْمَ غَضَبِهَا، لِأَنَّ جَسَدَهَا كَانَ قَدْ تَعَلَّمَ شَيْئًا لَمْ يَتَعَلَّمْهُ عَقْلُهَا بَعْدُ.",
-      "fr": "Elle se baissa, malgré sa colère, car son corps avait déjà appris ce que son esprit n'avait pas encore appris."
+      "fr": "Elle se baissa, malgré sa colère, car son corps avait déjà appris ce que son esprit n'avait pas encore appris.",
+      "g": {
+       "تعلم": [
+        "il avait appris",
+        "تَعَلَّمَ",
+        "v",
+        "apprendre"
+       ]
+      }
      },
      {
       "ar": "وَخَرَجَتْ إِلَى الزُّقَاقِ حَيْثُ كَانَ الظُّهْرُ يَغْلِي، وَلَمْ تَلْتَفِتْ إِلَى الْوَرَاءِ، وَلَمْ تَسْمَعْ خَلْفَهَا سُقُوطَ قَلَمٍ عَلَى الْبَلَاطِ.",
@@ -2070,11 +2094,27 @@
      },
      {
       "ar": "فَوَجَدَتْهَا صَحِيحَةً كَمَا قَالَ، وَبَارِدَةً كَمَا لَمْ يَقُلْ.",
-      "fr": "Elle le trouva juste, comme il l'avait dit, et froid, comme il ne l'avait pas dit."
+      "fr": "Elle le trouva juste, comme il l'avait dit, et froid, comme il ne l'avait pas dit.",
+      "g": {
+       "فوجدتها": [
+        "et elle la trouva",
+        "وَجَدَ",
+        "v",
+        "trouver"
+       ]
+      }
      },
      {
       "ar": "وَفِي الْأَسَابِيعِ التَّالِيَةِ كَانَتْ تَجِدُ نَفْسَهَا تَرْسُمُ الْأَلِفَ بِإِصْبَعِهَا عَلَى زُجَاجِ الْحَافِلَةِ الْمُغَبَّشِ، وَعَلَى غِلَافِ دَفْتَرِهَا، وَعَلَى ظَهْرِ يَدِهَا فِي قَاعَةِ الْمُحَاضَرَاتِ.",
-      "fr": "Les semaines suivantes, elle se surprenait à dessiner l'alif du doigt sur la vitre embuée de l'autobus, sur la couverture de son carnet, sur le dos de sa main dans l'amphithéâtre."
+      "fr": "Les semaines suivantes, elle se surprenait à dessiner l'alif du doigt sur la vitre embuée de l'autobus, sur la couverture de son carnet, sur le dos de sa main dans l'amphithéâtre.",
+      "g": {
+       "ظهر": [
+        "le dos de",
+        "ظَهْرٌ",
+        "n",
+        "dos"
+       ]
+      }
      },
      {
       "ar": "وَفِي لَيْلَةٍ بَارِدَةٍ أَشْعَلَتْ شَمْعَةً، وَأَمْسَكَتْ صَحْنًا فَوْقَ لَهَبِهَا حَتَّى اسْوَدَّ بَاطِنُهُ، ثُمَّ جَلَسَتْ تَصْنَعُ حِبْرًا فِي غُرْفَتِهَا بِمَاءِ كُوبٍ وَبَقِيَّةِ صَمْغٍ قَدِيمٍ وَجَدَتْهَا فِي دُرْجِ الْمَكْتَبِ.",

@@ -2066,6 +2066,12 @@
         "حَمَلَ",
         "v",
         "porter"
+       ],
+       "ومن": [
+        "et celui qui",
+        "مَنْ",
+        "p",
+        "qui, celui qui"
        ]
       }
      }
@@ -2073,7 +2079,15 @@
     [
      {
       "ar": "وَبَعْدَ أُسْبُوعٍ أَصْلَحَ الْعُمَّالُ الْأُنْبُوبَ وَرَدَمُوا الْحُفْرَةَ، وَنَقَلَ الْمُحْتَسِبُ الدِّبَاغَةَ بَعِيدًا عَنْ مَجْرَى الْمَاءِ، وَأَمَرَ النَّاظِرُ بِدَفْتَرٍ جَدِيدٍ تُسَجَّلُ فِيهِ كُلُّ حُمَّى تَظْهَرُ مَعَ الْحَيِّ وَالْيَوْمِ وَمَاءِ الشُّرْبِ، وَجَعَلَ هِنْدًا مُسْؤُولَةً عَنْهُ.",
-      "fr": "Une semaine plus tard, les ouvriers réparèrent la conduite et comblèrent la fosse, l'inspecteur fit déplacer les tanneries loin du cours de l'eau, et le directeur ordonna un nouveau registre où l'on consignerait chaque fièvre apparue, avec le quartier, le jour et l'eau bue ; il en confia la charge à Hind."
+      "fr": "Une semaine plus tard, les ouvriers réparèrent la conduite et comblèrent la fosse, l'inspecteur fit déplacer les tanneries loin du cours de l'eau, et le directeur ordonna un nouveau registre où l'on consignerait chaque fièvre apparue, avec le quartier, le jour et l'eau bue ; il en confia la charge à Hind.",
+      "g": {
+       "مسؤولة": [
+        "responsable",
+        "مَسْؤُولٌ",
+        "a",
+        "responsable"
+       ]
+      }
      },
      {
       "ar": "وَذَاتَ صَبَاحٍ سَمِعَتْ هِنْدٌ، وَهِيَ تَعْبُرُ الْفِنَاءَ بِسَلَّتِهَا، تِلْمِيذًا جَدِيدًا يَقُولُ لِزَمِيلِهِ: «الْحُمَّى مِنْ فَسَادِ الْهَوَاءِ، لِأَنَّ الْحَكِيمَ قَالَ ذَلِكَ!»",

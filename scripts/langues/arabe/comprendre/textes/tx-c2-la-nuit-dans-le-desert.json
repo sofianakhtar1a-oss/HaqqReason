@@ -345,7 +345,7 @@
     },
     {
       "ar": "وَمَا أَشَدَّ سُكُونَ الرِّمَالِ حِينَ يُنِيرُهَا الْقَمَرُ، فَتَبْدُو كَبَحْرٍ سَاكِنٍ مِنَ الْفِضَّةِ.",
-      "fr": "Quel calme que celui des sables quand la lune les éclaire : ils ressemblent à une mer tranquille d'argent !",
+      "fr": "Que le calme des sables est profond quand la lune les éclaire : ils ressemblent à une mer tranquille d'argent !",
       "mots": [
         {
           "ar": "وَمَا",
@@ -510,16 +510,16 @@
         },
         {
           "ar": "بِقُلُوبٍ",
-          "fr": "le cœur",
+          "fr": "avec des cœurs",
           "role": "majrour",
           "racine": "قلب",
           "note": "génitif : pluriel brisé de قَلْب"
         },
         {
           "ar": "مُطْمَئِنَّةٍ",
-          "fr": "apaisé",
+          "fr": "apaisés",
           "role": "na3t",
-          "racine": "طمن",
+          "racine": "طمأن",
           "note": "nom d'agent d'une racine à quatre lettres, génitif"
         }
       ],
@@ -575,7 +575,7 @@
           "ar": "وَطُمَأْنِينَةٍ",
           "fr": "et sérénité",
           "role": "moudaf-ilayh",
-          "racine": "طمن",
+          "racine": "طمأن",
           "note": "génitif coordonné"
         },
         {

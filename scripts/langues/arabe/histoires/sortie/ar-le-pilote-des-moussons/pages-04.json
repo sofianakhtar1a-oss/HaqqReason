@@ -1360,7 +1360,15 @@
      },
      {
       "ar": "تَمَسَّكَ رَاشِدٌ بِحَبْلٍ وَهُوَ يَرَى الْمَرْكَبَ يَرْتَفِعُ ثُمَّ يَهْوِي كَأَنَّهُ وَرَقَةٌ.",
-      "fr": "Rachid s'agrippa à une corde, voyant le navire monter puis retomber comme une feuille."
+      "fr": "Rachid s'agrippa à une corde, voyant le navire monter puis retomber comme une feuille.",
+      "g": {
+       "تمسك": [
+        "il s'agrippa à",
+        "تَمَسَّكَ",
+        "v",
+        "s'agripper, s'accrocher"
+       ]
+      }
      },
      {
       "ar": "وَفَجْأَةً سَمِعَ صَوْتَ تَكَسُّرٍ رَهِيبٍ: انْفَكَّ الْحَبْلُ الَّذِي يُمْسِكُ الْخَشَبَةَ الطَّوِيلَةَ الَّتِي تَحْمِلُ الْقِلْعَ، فَهَوَتْ نَحْوَ السَّطْحِ.",
@@ -1388,7 +1396,15 @@
      },
      {
       "ar": "وَفِي تِلْكَ اللَّحْظَةِ، ظَهَرَ يُوسُفُ حَامِلًا صُنْدُوقَهُ الْغَامِضَ، وَقَالَ بِحَزْمٍ لَمْ يَعْرِفْهُ أَحَدٌ فِيهِ: «ضَعُوهُ هُنَا. أَنَا طَبِيبٌ.»",
-      "fr": "À cet instant, Youssouf apparut, portant son coffre mystérieux, et dit avec une fermeté que personne ne lui connaissait : « Posez-le ici. Je suis médecin. »"
+      "fr": "À cet instant, Youssouf apparut, portant son coffre mystérieux, et dit avec une fermeté que personne ne lui connaissait : « Posez-le ici. Je suis médecin. »",
+      "g": {
+       "ظهر": [
+        "il apparut",
+        "ظَهَرَ",
+        "v",
+        "apparaître"
+       ]
+      }
      }
     ]
    ]

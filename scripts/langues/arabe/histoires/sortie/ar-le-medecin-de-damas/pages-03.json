@@ -1712,7 +1712,15 @@
      },
      {
       "ar": "قَالَتْ هِنْدٌ: «الْخُبْزُ. اشْتَرَتْ تِسْعَ عَشْرَةَ أُسْرَةً مِنْ بَيْنِهَا خُبْزَهَا مِنْ فُرْنِ ابْنِ الْحَدَّادِ، وَقَدْ سَمِعْتُ جَارَةً تَقُولُ إِنَّ الدَّقِيقَ فَسَدَ».",
-      "fr": "Hind dit : « Le pain. Dix-neuf d'entre elles ont acheté leur pain au four du fils du forgeron, et j'ai entendu une voisine dire que la farine était gâtée. »"
+      "fr": "Hind dit : « Le pain. Dix-neuf d'entre elles ont acheté leur pain au four du fils du forgeron, et j'ai entendu une voisine dire que la farine était gâtée. »",
+      "g": {
+       "عشرة": [
+        "(complète « dix-neuf »)",
+        "عَشَرَةٌ",
+        "n",
+        "dix"
+       ]
+      }
      },
      {
       "ar": "قَالَ يُوسُفُ: «تِسْعَ عَشْرَةَ مِنْ سَبْعٍ وَعِشْرِينَ. إِنَّهُ لَمُغْرٍ جِدًّا. وَلَكِنْ كَمْ أُسْرَةً سَلِيمَةً اشْتَرَتْ مِنْ هَذَا الْفُرْنِ؟ إِنْ كَانَتْ كُلُّهَا اشْتَرَتْ، فَالْخُبْزُ لَا يُفَسِّرُ شَيْئًا».",
@@ -1723,6 +1731,12 @@
         "شَيْءٌ",
         "n",
         "chose"
+       ],
+       "عشرة": [
+        "(complète « dix-neuf »)",
+        "عَشَرَةٌ",
+        "n",
+        "dix"
        ]
       }
      }

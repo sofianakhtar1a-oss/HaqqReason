@@ -1789,7 +1789,15 @@
     [
      {
       "ar": "فِي صَبَاحِ الْيَوْمِ الْمَوْعُودِ، وَقَبْلَ أَذَانِ الْفَجْرِ بِسَاعَةٍ، فَتَحَ الْمُعَلِّمُ دُرْجًا لَمْ تَرَهُ كَنْزَةُ مَفْتُوحًا قَطُّ، وَأَخْرَجَ مِنْهُ قَصَبَةً مَلْفُوفَةً فِي قِطْعَةِ حَرِيرٍ.",
-      "fr": "Le matin promis, une heure avant l'appel de l'aube, le maître ouvrit un tiroir que Kenza n'avait jamais vu ouvert et en sortit un roseau enveloppé dans un morceau de soie."
+      "fr": "Le matin promis, une heure avant l'appel de l'aube, le maître ouvrit un tiroir que Kenza n'avait jamais vu ouvert et en sortit un roseau enveloppé dans un morceau de soie.",
+      "g": {
+       "فتح": [
+        "il ouvrit",
+        "فَتَحَ",
+        "v",
+        "ouvrir"
+       ]
+      }
      },
      {
       "ar": "قَالَ: «هَذَا قَلَمُكِ الْعَاشِرُ، الَّذِي لَمْ يَنْكَسِرْ؛ حَفِظْتُهُ يَوْمَئِذٍ دُونَ أَنْ أَعْرِفَ لِمَاذَا، وَالْآنَ أَعْرِفُ.»",
@@ -1869,7 +1877,15 @@
      },
      {
       "ar": "وَاسْتَغْرَقَتِ الْكَلِمَاتُ الْبَاقِيَةُ ثَلَاثَةَ صَبَاحَاتٍ، تَكْتُبُ فِي كُلٍّ مِنْهَا مَا يَحْتَمِلُهُ نَفَسٌ وَاحِدٌ وَتَتْرُكُ الْبَاقِيَ لِلْغَدِ.",
-      "fr": "Les mots restants prirent trois matins, et chaque matin elle écrivait ce que supportait un seul souffle et laissait le reste au lendemain."
+      "fr": "Les mots restants prirent trois matins, et chaque matin elle écrivait ce que supportait un seul souffle et laissait le reste au lendemain.",
+      "g": {
+       "نفس": [
+        "souffle",
+        "نَفَسٌ",
+        "n",
+        "souffle, respiration"
+       ]
+      }
      },
      {
       "ar": "وَفِي مَسَاءِ الْيَوْمِ الثَّالِثِ، حِينَ رَفَعَتْ قَلَمَهَا عَنْ طَرَفِ الْكَافِ الْأَخِيرِ، لَمْ يَتَكَلَّمْ أَحَدٌ؛ كَانَ الضَّوْءُ الْمُسْتَطِيلُ قَدْ زَحَفَ عَنِ الْأَرْضِ إِلَى الْجِدَارِ.",
@@ -1911,7 +1927,15 @@
      },
      {
       "ar": "سَأَلَتِ الطِّفْلَةُ: «لِمَاذَا هَذِهِ مَائِلَةٌ يَا أَبِي؟» فَأَجَابَ بَعْدَ تَفْكِيرٍ: «لَعَلَّهَا تَسْتَنِدُ إِلَى مَا قَبْلَهَا.»",
-      "fr": "La fillette demanda : « Pourquoi celle-ci est-elle penchée, papa ? » Il répondit après réflexion : « Peut-être qu'elle s'appuie sur ce qui la précède. »"
+      "fr": "La fillette demanda : « Pourquoi celle-ci est-elle penchée, papa ? » Il répondit après réflexion : « Peut-être qu'elle s'appuie sur ce qui la précède. »",
+      "g": {
+       "قبلها": [
+        "ce qui la précède",
+        "قَبْلَ",
+        "r",
+        "avant"
+       ]
+      }
      },
      {
       "ar": "رَأَتْ كَنْزَةُ الْمُعَلِّمَ يُغْمِضُ عَيْنَيْهِ وَيُحَرِّكُ شَفَتَيْهِ بِلَا صَوْتٍ، وَلَمْ تَسْأَلْهُ مَاذَا قَالَ.",

@@ -1534,7 +1534,15 @@
      },
      {
       "ar": "نَظَرَ حَمْدَانُ إِلَى الشَّابِّ مِنْ رَأْسِهِ إِلَى قَدَمَيْهِ، ثُمَّ سَأَلَ: «هَلْ يَعْرِفُ شَيْئًا عَنِ الْمَرَاكِبِ؟»",
-      "fr": "Hamdan regarda le jeune homme de la tête aux pieds, puis demanda : « Connaît-il quelque chose aux navires ? »"
+      "fr": "Hamdan regarda le jeune homme de la tête aux pieds, puis demanda : « Connaît-il quelque chose aux navires ? »",
+      "g": {
+       "يعرف": [
+        "connaît-il",
+        "عَرَفَ",
+        "v",
+        "connaître, savoir"
+       ]
+      }
      },
      {
       "ar": "فَأَجَابَ مَنْصُورٌ: «أَبُوهُ هُوَ الَّذِي خَاطَ نِصْفَ سُفُنِ هَذَا الْمِينَاءِ.»",

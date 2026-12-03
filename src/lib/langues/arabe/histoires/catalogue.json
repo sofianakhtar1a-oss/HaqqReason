@@ -70,7 +70,7 @@
   "minutes": 23,
   "chapitres": 14,
   "longue": true,
-  "version": "200a84ef32"
+  "version": "f320b5f04b"
  },
  {
   "id": "ar-la-lettre-de-grand-pere",
@@ -84,7 +84,7 @@
   "mots": 622,
   "minutes": 14,
   "chapitres": 9,
-  "version": "316eeecf8a"
+  "version": "d8a270dbc2"
  },
  {
   "id": "ar-le-marche-du-vendredi",
@@ -113,7 +113,7 @@
   "minutes": 25,
   "chapitres": 12,
   "longue": true,
-  "version": "fea13ef02a"
+  "version": "773779a4fe"
  },
  {
   "id": "ar-la-boulangerie-de-la-rue-des-fleurs",
@@ -127,7 +127,7 @@
   "mots": 975,
   "minutes": 18,
   "chapitres": 10,
-  "version": "9fd0057f8f"
+  "version": "502502d20d"
  },
  {
   "id": "ar-le-carnet-de-recettes",
@@ -156,7 +156,7 @@
   "mots": 933,
   "minutes": 17,
   "chapitres": 10,
-  "version": "1ae8419f61"
+  "version": "b4c9f6c981"
  },
  {
   "id": "ar-les-jeunes-inventeurs",
@@ -171,7 +171,7 @@
   "minutes": 30,
   "chapitres": 16,
   "longue": true,
-  "version": "8bee1aa0fb"
+  "version": "716f629bad"
  },
  {
   "id": "ar-l-observatoire-de-samarcande",
@@ -229,7 +229,7 @@
   "minutes": 30,
   "chapitres": 10,
   "longue": true,
-  "version": "e69e0b4e45"
+  "version": "3600e74787"
  },
  {
   "id": "ar-l-interprete-de-cordoue",
@@ -273,7 +273,7 @@
   "minutes": 34,
   "chapitres": 18,
   "longue": true,
-  "version": "f2533eec80"
+  "version": "9e2bfc8bcc"
  },
  {
   "id": "ar-l-encre-et-le-temps",
@@ -288,7 +288,7 @@
   "minutes": 35,
   "chapitres": 18,
   "longue": true,
-  "version": "fc00cabc61"
+  "version": "471a4eeb59"
  },
  {
   "id": "ar-la-derniere-caravane",
@@ -303,7 +303,7 @@
   "minutes": 28,
   "chapitres": 18,
   "longue": true,
-  "version": "0ae49f8a70"
+  "version": "3d0a80ccdd"
  },
  {
   "id": "ar-la-maison-aux-moucharabiehs",

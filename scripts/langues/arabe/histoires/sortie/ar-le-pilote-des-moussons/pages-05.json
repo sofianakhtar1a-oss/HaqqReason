@@ -1597,11 +1597,27 @@
     [
      {
       "ar": "وَبَعْدَ سَاعَاتٍ طَوِيلَةٍ لَا يُعْرَفُ عَدَدُهَا، بَدَأَتِ الرِّيحُ تَضْعُفُ.",
-      "fr": "Après de longues heures, dont on ne savait plus le nombre, le vent commença à faiblir."
+      "fr": "Après de longues heures, dont on ne savait plus le nombre, le vent commença à faiblir.",
+      "g": {
+       "يعرف": [
+        "est connu",
+        "عَرَفَ",
+        "v",
+        "connaître, savoir"
+       ]
+      }
      },
      {
       "ar": "تَمَزَّقَتِ الْغُيُومُ مِثْلَ ثَوْبٍ قَدِيمٍ، وَظَهَرَ فِي فَجْوَةٍ بَيْنَ السُّحُبِ نَجْمٌ صَغِيرٌ، ثُمَّ نَجْمٌ آخَرُ.",
-      "fr": "Les nuages se déchirèrent comme un vieux vêtement, et dans une trouée entre eux apparut une petite étoile, puis une autre."
+      "fr": "Les nuages se déchirèrent comme un vieux vêtement, et dans une trouée entre eux apparut une petite étoile, puis une autre.",
+      "g": {
+       "آخر": [
+        "autre",
+        "آخَرُ",
+        "a",
+        "autre"
+       ]
+      }
      },
      {
       "ar": "لَمْ يَكُنْ رَاشِدٌ بِحَاجَةٍ إِلَى النَّظَرِ مَرَّتَيْنِ: كَانَ ذَلِكَ نَجْمَ الْقُطْبِ، قَرِيبًا مِنَ الْأُفُقِ، ثَابِتًا فِي مَكَانِهِ كَصَدِيقٍ قَدِيمٍ.",
@@ -1617,7 +1633,15 @@
      },
      {
       "ar": "قَالَ رَاشِدٌ بِصَوْتٍ ثَابِتٍ لَمْ يَعْرِفْهُ مِنْ قَبْلُ: «يَجِبُ أَنْ نَتَّجِهَ نَحْوَ الشَّمَالِ الشَّرْقِيِّ.»",
-      "fr": "Rachid dit d'une voix ferme qu'il ne se connaissait pas : « Nous devons faire route vers le nord-est. »"
+      "fr": "Rachid dit d'une voix ferme qu'il ne se connaissait pas : « Nous devons faire route vers le nord-est. »",
+      "g": {
+       "قبل": [
+        "auparavant",
+        "قَبْلُ",
+        "d",
+        "avant, auparavant"
+       ]
+      }
      },
      {
       "ar": "أَدَارَ الْبَحَّارَةُ الْقِلْعَ الصَّغِيرَ الَّذِي نَجَا مِنَ الْعَاصِفَةِ، وَاتَّجَهَ الْمَرْكَبُ بِبُطْءٍ نَحْوَ الشَّرْقِ.",
@@ -1643,7 +1667,15 @@
     [
      {
       "ar": "فِي الظَّهِيرَةِ، ظَهَرَ خَطٌّ أَزْرَقُ طَوِيلٌ عَلَى الْأُفُقِ: جِبَالُ مَلَيْبَارَ، تَكْسُوهَا الْغَابَاتُ.",
-      "fr": "À midi, une longue ligne bleue apparut à l'horizon : les montagnes du Malabar, couvertes de forêts."
+      "fr": "À midi, une longue ligne bleue apparut à l'horizon : les montagnes du Malabar, couvertes de forêts.",
+      "g": {
+       "ظهر": [
+        "il apparut",
+        "ظَهَرَ",
+        "v",
+        "apparaître"
+       ]
+      }
      },
      {
       "ar": "وَفِي الْمَسَاءِ، دَخَلَتِ «الْمَيْمُونَةُ» مِينَاءَ قَالِيقُوطَ، مُنْهَكَةً وَمَكْسُورَةَ الْقِلْعِ، وَلَكِنَّهَا سَالِمَةٌ.",
@@ -1651,7 +1683,15 @@
      },
      {
       "ar": "تَجَمَّعَ النَّاسُ عَلَى الرَّصِيفِ: تُجَّارٌ مِنْ بِلَادِ الْعَرَبِ وَفَارِسَ، وَأَهْلُ الْبَلَدِ بِأَثْوَابِهِمُ الْمُلَوَّنَةِ، وَعُمَّالٌ يَحْمِلُونَ أَكْيَاسًا لَا حَصْرَ لَهَا.",
-      "fr": "Les gens se rassemblèrent sur le quai : des marchands venus d'Arabie et de Perse, les habitants de la ville dans leurs vêtements colorés, et des porteurs chargés de sacs sans nombre."
+      "fr": "Les gens se rassemblèrent sur le quai : des marchands venus d'Arabie et de Perse, les habitants de la ville dans leurs vêtements colorés, et des porteurs chargés de sacs sans nombre.",
+      "g": {
+       "يحملون": [
+        "portent",
+        "حَمَلَ",
+        "v",
+        "porter"
+       ]
+      }
      },
      {
       "ar": "وَحِينَ لَمَسَ الْمَرْكَبُ الرَّصِيفَ، فَتَحَ مَنْصُورٌ عَيْنَيْهِ وَسَأَلَ بِصَوْتٍ ضَعِيفٍ: «أَيْنَ نَحْنُ؟»",

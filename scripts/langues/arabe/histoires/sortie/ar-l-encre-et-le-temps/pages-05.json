@@ -1904,7 +1904,15 @@
     [
      {
       "ar": "«وَيَدُهُ الْيُمْنَى لَمْ تَعُدْ تُمْسِكُ الْقَلَمَ؛ جَرَّبْتُ أَنَا بِنَفْسِي أَنْ أَضَعَهُ بَيْنَ أَصَابِعِهِ فَسَقَطَ.»",
-      "fr": "« Et sa main droite ne tient plus le calame ; j'ai essayé moi-même de le mettre entre ses doigts, et il est tombé. »"
+      "fr": "« Et sa main droite ne tient plus le calame ; j'ai essayé moi-même de le mettre entre ses doigts, et il est tombé. »",
+      "g": {
+       "تعد": [
+        "ne … plus",
+        "عَادَ",
+        "v",
+        "revenir"
+       ]
+      }
      },
      {
       "ar": "تَرَكَتِ الْمُجَسَّمَ عَلَى الطَّاوِلَةِ وَلَمْ تَعْتَذِرْ إِلَّا بِنَظْرَةٍ إِلَى أُسْتَاذِهَا الْعَجُوزِ، الَّذِي أَوْمَأَ بِرَأْسِهِ كَمَنْ فَهِمَ كُلَّ شَيْءٍ.",
@@ -1920,7 +1928,15 @@
      },
      {
       "ar": "دَخَلَتْ بِلَا إِذْنٍ، فَوَجَدَتِ الْمَشْغَلَ مُظْلِمًا إِلَّا مِنْ مِصْبَاحٍ صَغِيرٍ، وَالْمُعَلِّمَ جَالِسًا إِلَى الطَّاوِلَةِ الْكُبْرَى، وَظَهْرُهُ إِلَى الْبَابِ.",
-      "fr": "Elle entra sans permission et trouva l'atelier dans l'obscurité, hormis une petite lampe, et le maître assis à la grande table, le dos tourné à la porte."
+      "fr": "Elle entra sans permission et trouva l'atelier dans l'obscurité, hormis une petite lampe, et le maître assis à la grande table, le dos tourné à la porte.",
+      "g": {
+       "إذن": [
+        "permission",
+        "إِذْنٌ",
+        "n",
+        "permission"
+       ]
+      }
      },
      {
       "ar": "لَمْ يَلْتَفِتْ. قَالَ: «غِبْتِ تِسْعَةً وَعِشْرِينَ يَوْمًا، وَقَدْ عَدَدْتُهَا كَمَا أَعُدُّ صَبَاحَاتِي.»",
@@ -1944,11 +1960,27 @@
      },
      {
       "ar": "وَقَبْلَ أَنْ تَجِدَ كَلِمَةً قَالَتْ: «صَنَعْتُ حِبْرًا فِي غُرْفَتِي، فَخَرَجَ رَمَادِيًّا، وَلَمْ أَرْمِهِ.»",
-      "fr": "Et avant d'avoir trouvé un mot, elle dit : « J'ai fait de l'encre dans ma chambre, elle est sortie grise, et je ne l'ai pas jetée. »"
+      "fr": "Et avant d'avoir trouvé un mot, elle dit : « J'ai fait de l'encre dans ma chambre, elle est sortie grise, et je ne l'ai pas jetée. »",
+      "g": {
+       "صنعت": [
+        "j'ai fait",
+        "صَنَعَ",
+        "v",
+        "fabriquer"
+       ]
+      }
      },
      {
       "ar": "سَكَتَ هُنَيْهَةً، ثُمَّ أَشَارَ إِلَى سَلَّةِ الْوَرَقِ الْمُمْتَلِئَةِ عِنْدَ قَدَمَيْهِ: «وَأَنَا حَاوَلْتُ كُلَّ لَيْلَةٍ مُنْذُ رَحَلْتِ، وَهَذَا مَا خَرَجَ مِنْ يَدِي.»",
-      "fr": "Il se tut un instant, puis désigna le panier de papiers plein à ses pieds : « Et moi, j'ai essayé chaque nuit depuis ton départ, et voilà ce qui est sorti de ma main. »"
+      "fr": "Il se tut un instant, puis désigna le panier de papiers plein à ses pieds : « Et moi, j'ai essayé chaque nuit depuis ton départ, et voilà ce qui est sorti de ma main. »",
+      "g": {
+       "حاولت": [
+        "j'ai essayé",
+        "حَاوَلَ",
+        "v",
+        "tenter"
+       ]
+      }
      },
      {
       "ar": "ثُمَّ قَالَ: «كُنْتِ مُخْطِئَةً فِي نِصْفِ مَا قُلْتِ، وَكُنْتُ مُخْطِئًا فِي نِصْفِ مَا قُلْتُ؛ وَالنِّصْفَانِ الصَّحِيحَانِ يَكْفِيَانِ لِنَبْدَأَ.»",
