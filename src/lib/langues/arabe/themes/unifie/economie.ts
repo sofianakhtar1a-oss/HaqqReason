@@ -41,7 +41,7 @@ ar:frequence:mawrid | مَوْرِدٌ | ressource, point d'eau | n | A2 | mawri
 ar:frequence:manfaa | مَنْفَعَةٌ | utilité, avantage | n | A2 | manfaʿa | مَنَافِعُ | فِي هٰذَا الْعَمَلِ مَنْفَعَةٌ لِلنَّاسِ. | Ce travail est utile aux gens.
 ar:frequence:naqd | نَقْدٌ | critique, espèces | n | A2 | naqd | نُقُودٌ | قَبِلَ الْأُسْتَاذُ النَّقْدَ بِصَدْرٍ رَحْبٍ. | Le professeur a accepté la critique avec sérénité.
 ar:frequence:far | فَرْعٌ | branche, section, succursale | n | A2 | farʿ | فُرُوعٌ | لِلشَّرِكَةِ فَرْعٌ جَدِيدٌ فِي مَدِينَتِنَا. | L'entreprise a une nouvelle succursale dans notre ville.
-ar:frequence:wizariyy | وِزَارِيٌّ | ministériel | adj | A2 | wizārī | وِزَارِيَّةٌ · وِزَارِيُّونَ | عُقِدَ اِجْتِمَاعٌ وِزَارِيٌّ فِي الْعَاصِمَةِ. | Une réunion ministérielle s'est tenue dans la capitale.
+ar:frequence:wizariyy | وِزَارِيٌّ | ministériel | adj | A2 | wizārī | وِزَارِيَّةٌ | عُقِدَ اِجْتِمَاعٌ وِزَارِيٌّ فِي الْعَاصِمَةِ. | Une réunion ministérielle s'est tenue dans la capitale.
 ar:frequence:numuw | نُمُوٌّ | croissance | n | A2 | numūw | - | يَحْتَاجُ النَّبَاتُ إِلَى الْمَاءِ لِلنُّمُوِّ. | La plante a besoin d'eau pour sa croissance.
 ar:frequence:istiratijiyya | اِسْتِرَاتِيجِيَّةٌ | stratégie | n | A2 | istirātījiyya | اِسْتِرَاتِيجِيَّاتٌ | وَضَعَتِ الْحُكُومَةُ اِسْتِرَاتِيجِيَّةً جَدِيدَةً. | Le gouvernement a élaboré une nouvelle stratégie.
 ar:economie:sarraf-ali | صَرَّافٌ آلِيٌّ | distributeur de billets | n | A2 | ṣarrāf ālī | صَرَّافَاتٌ آلِيَّةٌ | سَحَبْتُ بَعْضَ الْمَالِ مِنَ الصَّرَّافِ الْآلِيِّ. | J'ai retiré de l'argent au distributeur de billets.
@@ -121,7 +121,7 @@ ar:economie:aqada-safqa | عَقَدَ صَفْقَةً | conclure un marché, c
 ar:economie:jamaa-at-tabarruat | جَمَعَ التَّبَرُّعَاتِ | collecter des fonds, collecter des dons | expr | B1 | jamaʿa at-tabarruʿāt | - | جَمَعَ الْمُتَطَوِّعُونَ التَّبَرُّعَاتِ لِبِنَاءِ مَدْرَسَةٍ. | Les bénévoles ont collecté des dons pour construire une école.
 ar:economie:rafaa-al-asar | رَفَعَ الْأَسْعَارَ | augmenter les prix | expr | B1 | rafaʿa al-asʿār | - | رَفَعَتِ الْمَتَاجِرُ الْأَسْعَارَ هٰذَا الشَّهْرَ. | Les magasins ont augmenté les prix ce mois-ci.
 ar:economie:sahib-milyarat | صَاحِبُ مِلْيَارَاتٍ | milliardaire | n | B1 | ṣāḥib milyārāt | - | هُوَ صَاحِبُ مِلْيَارَاتٍ لٰكِنَّهُ يَعِيشُ بِبَسَاطَةٍ. | C'est un milliardaire, mais il vit simplement.
-ar:economie:azma | أَزْمَةٌ | crise | n | B2 | azma | أَزَمَاتٌ | تَمُرُّ الْبِلَادُ بِأَزْمَةٍ اقْتِصَادِيَّةٍ. | Le pays traverse une crise économique.
+ar:economie:azma | أَزْمَةٌ | crise | n | B2 | azma | أَزَمَاتٌ | تَمُرُّ الْبِلَادُ بِأَزْمَةٍ اِقْتِصَادِيَّةٍ. | Le pays traverse une crise économique.
 ar:economie:tanmiya | تَنْمِيَةٌ | développement | n | B2 | tanmiya | - | تُحَقِّقُ التَّنْمِيَةُ حَيَاةً أَفْضَلَ. | Le développement apporte une vie meilleure.
 ar:economie:dariba | ضَرِيبَةٌ | impôt, taxe | n | B2 | ḍarība | ضَرَائِبُ | تَفْرِضُ الدَّوْلَةُ ضَرِيبَةً عَلَى الدَّخْلِ. | L'État impose une taxe sur le revenu.
 ar:economie:inkhafada | اِنْخَفَضَ | baisser, diminuer | v | B2 | inkhafaḍa | يَنْخَفِضُ · اِنْخِفَاضٌ | اِنْخَفَضَتِ الْأَسْعَارُ بَعْدَ الْمَوْسِمِ. | Les prix ont baissé après la saison.
@@ -153,7 +153,7 @@ ar:economie:khaffada-at-takalif | خَفَّضَ التَّكَالِيفَ | r�
 ar:economie:itiman | اِئْتِمَانٌ | crédit (bancaire) | n | B2 | iʾtimān | - | يَمْنَحُ الْبَنْكُ اِئْتِمَانًا لِلشَّرِكَاتِ. | La banque accorde du crédit aux entreprises.
 ar:economie:at-tijara-al-adila | التِّجَارَةُ الْعَادِلَةُ | commerce équitable | n | B2 | at-tijāra al-ʿādila | - | نَدْعَمُ التِّجَارَةَ الْعَادِلَةَ بِشِرَاءِ الْقَهْوَةِ مِنَ الْمُزَارِعِينَ. | Nous soutenons le commerce équitable en achetant le café aux agriculteurs.
 ar:economie:daribat-al-mabiat | ضَرِيبَةُ الْمَبِيعَاتِ | taxe sur les ventes | n | B2 | ḍarībat al-mabīʿāt | - | تُضَافُ ضَرِيبَةُ الْمَبِيعَاتِ عِنْدَ الدَّفْعِ. | La taxe sur les ventes s'ajoute au moment du paiement.
-ar:economie:at-tijara-al-iliktruniyya | التِّجَارَةُ الْإِلِكْتْرُونِيَّةُ | commerce électronique | n | B2 | at-tijāra al-iliktrūniyya | - | نَمَتِ التِّجَارَةُ الْإِلِكْتْرُونِيَّةُ بِسُرْعَةٍ. | Le commerce électronique s'est développé rapidement.
+ar:economie:at-tijara-al-iliktruniyya | التِّجَارَةُ الْإِلِكْتُرُونِيَّةُ | commerce électronique | n | B2 | at-tijāra al-ilikturūniyya | - | نَمَتِ التِّجَارَةُ الْإِلِكْتُرُونِيَّةُ بِسُرْعَةٍ. | Le commerce électronique s'est développé rapidement.
 ar:economie:khatt-at-tajmi | خَطُّ التَّجْمِيعِ | chaîne de montage | n | B2 | khaṭṭ at-tajmīʿ | خُطُوطُ التَّجْمِيعِ | يَعْمَلُ الْعُمَّالُ عَلَى خَطِّ التَّجْمِيعِ. | Les ouvriers travaillent sur la chaîne de montage.
 ar:economie:ash-sharikat-al-kubra | الشَّرِكَاتُ الْكُبْرَى | grandes entreprises | n | B2 | ash-sharikāt al-kubrā | - | تُنَافِسُ الشَّرِكَاتُ الْكُبْرَى الْمَتَاجِرَ الصَّغِيرَةَ. | Les grandes entreprises concurrencent les petits commerces.
 ar:economie:mudam | مُعْدَمٌ | démuni, sans le sou ; indigent | adj | B2 | muʿdam | مُعْدَمَةٌ · مُعْدَمُونَ | سَاعَدْنَا رَجُلًا مُعْدَمًا فِي الشَّارِعِ. | Nous avons aidé un homme démuni dans la rue.
@@ -202,7 +202,7 @@ ar:economie:intiash | اِنْتِعَاشٌ | reprise, redressement | n | B2 | 
 ar:economie:awlama | عَوْلَمَةٌ | mondialisation | n | B2 | ʿawlama | - | قَرَّبَتِ الْعَوْلَمَةُ بَيْنَ الْأَسْوَاقِ. | La mondialisation a rapproché les marchés.
 ar:economie:ijmali | إِجْمَالِيٌّ | total, brut | adj | B2 | ijmālī | إِجْمَالِيَّةٌ | الْمَبْلَغُ الْإِجْمَالِيُّ أَلْفُ دِينَارٍ. | Le montant total est de mille dinars.
 ar:economie:nam | نَامٍ | en développement | adj | B2 | nām | نَامِيَةٌ | تَسْعَى الدُّوَلُ النَّامِيَةُ إِلَى تَطْوِيرِ اِقْتِصَادِهَا. | Les pays en développement cherchent à développer leur économie.
-ar:economie:muzawwid | مُزَوِّدٌ | fournisseur (de services), prestataire | n | B2 | muzawwid | مُزَوِّدُونَ | اِتَّصَلْتُ بِمُزَوِّدِ خِدْمَةِ الْإِنْتِرْنِتِ. | J'ai appelé mon fournisseur d'accès à internet.
+ar:economie:muzawwid | مُزَوِّدٌ | fournisseur (de services), prestataire | n | B2 | muzawwid | مُزَوِّدُونَ | اِتَّصَلْتُ بِمُزَوِّدِ خِدْمَةِ الْإِنْتَرْنِتِ. | J'ai appelé mon fournisseur d'accès à internet.
 ar:economie:saqf-al-itiman | سَقْفُ الِائْتِمَانِ | plafond de crédit | n | B2 | saqf al-iʾtimān | - | بَلَغَ الزَّبُونُ سَقْفَ الِائْتِمَانِ الْمُحَدَّدَ. | Le client a atteint son plafond de crédit.
 ar:economie:taqdir-taqribi | تَقْدِيرٌ تَقْرِيبِيٌّ | estimation approximative | n | B2 | taqdīr taqrībī | - | هٰذَا مُجَرَّدُ تَقْدِيرٍ تَقْرِيبِيٍّ لِلتَّكْلِفَةِ. | Ce n'est qu'une estimation approximative du coût.
 ar:economie:takalif-at-tashghil | تَكَالِيفُ التَّشْغِيلِ | frais de fonctionnement | n | B2 | takālīf at-tashghīl | - | تَرْتَفِعُ تَكَالِيفُ التَّشْغِيلِ فِي الشِّتَاءِ. | Les frais de fonctionnement augmentent en hiver.
@@ -225,7 +225,7 @@ ar:economie:surat-al-alama-at-tijariyya | صُورَةُ الْعَلَامَة�
 ar:economie:madda-awwaliyya | مَادَّةٌ أَوَّلِيَّةٌ | matière première | n | B2 | mādda awwaliyya | مَوَادُّ أَوَّلِيَّةٌ | تَشْتَرِي الْمَصَانِعُ الْمَوَادَّ الْأَوَّلِيَّةَ بِأَسْعَارٍ مُنَاسِبَةٍ. | Les usines achètent les matières premières à des prix convenables.
 ar:economie:hadd-adna-lil-ujur | حَدٌّ أَدْنَى لِلْأُجُورِ | salaire minimum | n | B2 | ḥadd adnā lil-ujūr | - | رَفَعَتِ الْحُكُومَةُ الْحَدَّ الْأَدْنَى لِلْأُجُورِ. | Le gouvernement a relevé le salaire minimum.
 ar:economie:suq-hurr | سُوقٌ حُرٌّ | libre marché | n | B2 | sūq ḥurr | أَسْوَاقٌ حُرَّةٌ | يَقُومُ اقْتِصَادُ السُّوقِ الْحُرِّ عَلَى الْمُنَافَسَةِ. | L'économie de libre marché repose sur la concurrence.
-ar:economie:numuw-iqtisadi | نُمُوٌّ اقْتِصَادِيٌّ | croissance économique | n | B2 | numūw iqtiṣādī | - | يَسْعَى الْبَلَدُ إِلَى نُمُوٍّ اقْتِصَادِيٍّ مُسْتَمِرٍّ. | Le pays vise une croissance économique durable.
+ar:economie:numuw-iqtisadi | نُمُوٌّ اقْتِصَادِيٌّ | croissance économique | n | B2 | numuww iqtiṣādī | - | يَسْعَى الْبَلَدُ إِلَى نُمُوٍّ اقْتِصَادِيٍّ مُسْتَمِرٍّ. | Le pays vise une croissance économique durable.
 ar:economie:azma-maliyya | أَزْمَةٌ مَالِيَّةٌ | crise financière | n | B2 | azma māliyya | أَزَمَاتٌ مَالِيَّةٌ | أَثَّرَتِ الْأَزْمَةُ الْمَالِيَّةُ فِي اقْتِصَادِ الْعَالَمِ. | La crise financière a touché l'économie mondiale.
 ar:economie:mizaniyya-sanawiyya | مِيزَانِيَّةٌ سَنَوِيَّةٌ | budget annuel | n | B2 | mīzāniyya sanawiyya | مِيزَانِيَّاتٌ سَنَوِيَّةٌ | أَقَرَّ الْبَرْلَمَانُ الْمِيزَانِيَّةَ السَّنَوِيَّةَ. | Le parlement a approuvé le budget annuel.
 ar:economie:tawassu | تَوَسُّعٌ | expansion, extension | n | B2 | tawassuʿ | تَوَسُّعَاتٌ | تَسْعَى الشَّرِكَةُ إِلَى التَّوَسُّعِ فِي أَسْوَاقٍ جَدِيدَةٍ. | L'entreprise cherche à s'étendre sur de nouveaux marchés.
@@ -233,12 +233,12 @@ ar:economie:daribat-as-sakan | ضَرِيبَةُ السَّكَنِ | taxe d'ha
 ar:economie:mufa-min-ad-daraib | مُعْفًى مِنَ الضَّرَائِبِ | exonéré d'impôt, hors taxes | adj | B2 | muʿfā min aḍ-ḍarāʾib | - | هٰذَا الْمُنْتَجُ مُعْفًى مِنَ الضَّرَائِبِ. | Ce produit est exonéré d'impôt.
 ar:economie:khalin-min-al-makhatir | خَالٍ مِنَ الْمَخَاطِرِ | sans risque | adj | B2 | khālin min al-makhāṭir | - | لَا يُوجَدُ اسْتِثْمَارٌ خَالٍ مِنَ الْمَخَاطِرِ تَمَامًا. | Il n'existe aucun placement totalement sans risque.
 ar:economie:marid-tijari | مَعْرِضٌ تِجَارِيٌّ | salon professionnel, foire commerciale | n | B2 | maʿriḍ tijārī | مَعَارِضُ تِجَارِيَّةٌ | زُرْنَا الْمَعْرِضَ التِّجَارِيَّ فِي الْمَدِينَةِ. | Nous avons visité la foire commerciale de la ville.
-ar:economie:takabbada-khasair | تَكَبَّدَ خَسَائِرَ | être en déficit, subir des pertes | expr | B2 | takabbada khasāʾir | - | تَكَبَّدَتِ الشَّرِكَةُ خَسَائِرَ كَبِيرَةً هٰذِهِ السَّنَةَ. | L'entreprise a subi de lourdes pertes cette année.
+ar:economie:takabbada-khasair | تَكَبَّدَ خَسَائِرَ | subir des pertes, essuyer des pertes | expr | B2 | takabbada khasāʾir | - | تَكَبَّدَتِ الشَّرِكَةُ خَسَائِرَ كَبِيرَةً هٰذِهِ السَّنَةَ. | L'entreprise a subi de lourdes pertes cette année.
 ar:economie:aadda-al-hisabat | أَعَدَّ الْحِسَابَاتِ | faire les comptes | expr | B2 | aʿadda al-ḥisābāt | - | أَعَدَّ الْمُحَاسِبُ الْحِسَابَاتِ فِي نِهَايَةِ الشَّهْرِ. | Le comptable a fait les comptes à la fin du mois.
 ar:economie:labba-ihtiyajat | لَبَّى احْتِيَاجَاتِ | répondre aux besoins de | expr | B2 | labbā iḥtiyājāt | - | تُلَبِّي الْمَدْرَسَةُ احْتِيَاجَاتِ الطُّلَّابِ. | L'école répond aux besoins des élèves.
 ar:economie:munafasa | مُنَافَسَةٌ | concurrence ; rivalité, compétition | n | C1 | munāfasa | - | الْمُنَافَسَةُ تُخَفِّضُ الْأَسْعَارَ. | La concurrence fait baisser les prix.
 ar:economie:tadakhkhum | تَضَخُّمٌ | inflation | n | C1 | taḍakhkhum | - | يَرْفَعُ التَّضَخُّمُ أَسْعَارَ الْغِذَاءِ. | L'inflation fait monter les prix de la nourriture.
-ar:frequence:asrafa | أَسْرَفَ | gaspiller, excéder | v | C1 | asrafa | يُسْرِفُ · إِسْرَافٌ | لَا تُسْرِفْ فِي اسْتِعْمَالِ الْمَاءِ. | Ne gaspille pas l'eau (n'en use pas avec excès).
+ar:frequence:asrafa | أَسْرَفَ | gaspiller, être excessif | v | C1 | asrafa | يُسْرِفُ · إِسْرَافٌ | لَا تُسْرِفْ فِي اسْتِعْمَالِ الْمَاءِ. | Ne gaspille pas l'eau (n'en use pas avec excès).
 ar:frequence:aflasa | أَفْلَسَ | faire faillite | v | C1 | aflasa | يُفْلِسُ · إِفْلَاسٌ | أَفْلَسَ التَّاجِرُ بَعْدَ سَنَتَيْنِ. | Le commerçant a fait faillite au bout de deux ans.
 ar:frequence:awdaa | أَوْدَعَ | déposer, confier | v | C1 | awdaʿa | يُودِعُ · إِيدَاعٌ | أَوْدَعَ الرَّجُلُ مَالَهُ فِي الْمَصْرِفِ. | L'homme a déposé son argent à la banque.
 ar:frequence:ihtakara | اِحْتَكَرَ | monopoliser | v | C1 | iḥtakara | يَحْتَكِرُ · اِحْتِكَارٌ | اِحْتَكَرَ التَّاجِرُ الْقَمْحَ فِي السُّوقِ. | Le commerçant a monopolisé le blé sur le marché.
@@ -249,7 +249,7 @@ ar:frequence:kasad | كَسَادٌ | marasme, mévente | n | C1 | kasād | - | 
 ar:economie:tajzia | تَجْزِئَةٌ | vente au détail ; segmentation | n | C1 | tajziʾa | - | يَعْمَلُ أَخِي فِي تِجَارَةِ التَّجْزِئَةِ. | Mon frère travaille dans le commerce de détail.
 ar:economie:arbah-muwazzaa | أَرْبَاحٌ مُوَزَّعَةٌ | dividendes | n | C1 | arbāḥ muwazzaʿa | - | تَدْفَعُ الشَّرِكَةُ أَرْبَاحًا مُوَزَّعَةً لِلْمُسَاهِمِينَ. | L'entreprise verse des dividendes aux actionnaires.
 ar:economie:takhallafa-ani-as-sadad | تَخَلَّفَ عَنِ السَّدَادِ | faire défaut, ne pas rembourser | expr | C1 | takhallafa ʿani as-sadād | - | تَخَلَّفَ الْمَدِينُ عَنِ السَّدَادِ. | Le débiteur n'a pas remboursé.
-ar:economie:daribi | ضَرِيبِيٌّ | fiscal | adj | C1 | ḍarībī | ضَرِيبِيَّةٌ · ضَرِيبِيُّونَ | أَعْلَنَتِ الدَّوْلَةُ إِصْلَاحًا ضَرِيبِيًّا. | L'État a annoncé une réforme fiscale.
+ar:economie:daribi | ضَرِيبِيٌّ | fiscal | adj | C1 | ḍarībī | ضَرِيبِيَّةٌ | أَعْلَنَتِ الدَّوْلَةُ إِصْلَاحًا ضَرِيبِيًّا. | L'État a annoncé une réforme fiscale.
 ar:economie:harb-al-asar | حَرْبُ الْأَسْعَارِ | guerre des prix | n | C1 | ḥarb al-asʿār | - | اِشْتَعَلَتْ حَرْبُ الْأَسْعَارِ بَيْنَ الْمَتَاجِرِ. | Une guerre des prix a éclaté entre les magasins.
 ar:economie:al-iqtisad-at-tasharuki | الِاقْتِصَادُ التَّشَارُكِيُّ | économie collaborative | n | C1 | al-iqtiṣād at-tashārukī | - | يَعْتَمِدُ الِاقْتِصَادُ التَّشَارُكِيُّ عَلَى تَبَادُلِ الْخِدْمَاتِ. | L'économie collaborative repose sur l'échange de services.
 ar:economie:taqlis-an-nafaqat | تَقْلِيصُ النَّفَقَاتِ | réduction des dépenses, coupes budgétaires | n | C1 | taqlīṣ an-nafaqāt | - | قَرَّرَتِ الْحُكُومَةُ تَقْلِيصَ النَّفَقَاتِ. | Le gouvernement a décidé de réduire les dépenses.
@@ -257,7 +257,7 @@ ar:economie:silsilat-at-tawrid | سِلْسِلَةُ التَّوْرِيدِ |
 ar:economie:qist-at-tamin | قِسْطُ التَّأْمِينِ | prime d'assurance | n | C1 | qisṭ at-taʾmīn | أَقْسَاطُ التَّأْمِينِ | اِرْتَفَعَ قِسْطُ التَّأْمِينِ هٰذِهِ السَّنَةَ. | La prime d'assurance a augmenté cette année.
 ar:economie:kutlat-al-ujur | كُتْلَةُ الْأُجُورِ | masse salariale | n | C1 | kutlat al-ujūr | - | اِرْتَفَعَتْ كُتْلَةُ الْأُجُورِ فِي الشَّرِكَةِ. | La masse salariale de l'entreprise a augmenté.
 ar:economie:taawuniyya | تَعَاوُنِيَّةٌ | coopérative | n | C1 | taʿāwuniyya | تَعَاوُنِيَّاتٌ | تَبِيعُ التَّعَاوُنِيَّةُ مَحَاصِيلَ الْفَلَّاحِينَ. | La coopérative vend les récoltes des paysans.
-ar:economie:tarakum | تَرَاكُمٌ | accumulation | n | C1 | tarākum | تَرَاكُمَاتٌ | يَتَسَبَّبُ تَرَاكُمُ النُّفَايَاتِ فِي الْأَمْرَاضِ. | L'accumulation des déchets provoque des maladies.
+ar:economie:tarakum | تَرَاكُمٌ | accumulation | n | C1 | tarākum | - | يَتَسَبَّبُ تَرَاكُمُ النُّفَايَاتِ فِي الْأَمْرَاضِ. | L'accumulation des déchets provoque des maladies.
 ar:economie:istibdal | اِسْتِبْدَالٌ | remplacement, substitution, échange | n | C1 | istibdāl | - | يُمْكِنُكَ اسْتِبْدَالُ الْمُنْتَجِ خِلَالَ أُسْبُوعٍ. | Tu peux échanger le produit dans la semaine.
 ar:economie:taattul | تَعَطُّلٌ | arrêt, perturbation, panne | n | C1 | taʿaṭṭul | - | سَبَّبَ تَعَطُّلُ الْقِطَارَاتِ زِحَامًا كَبِيرًا. | L'arrêt des trains a provoqué une grande cohue.
 ar:economie:khatm | خَتْمٌ | tampon, cachet | n | C1 | khatm | أَخْتَامٌ | وَضَعَ الْمُوَظَّفُ الْخَتْمَ عَلَى الْوَرَقَةِ. | L'employé a mis le tampon sur le document.
@@ -419,7 +419,7 @@ ar:economie:siyasat-adam-at-tadakhkhul | سِيَاسَةُ عَدَمِ الت�
 ar:economie:madhhab-tijari | مَذْهَبٌ تِجَارِيٌّ | mercantilisme | n | C2 | madhhab tijārī | - | دَعَا الْمَذْهَبُ التِّجَارِيُّ إِلَى زِيَادَةِ الصَّادِرَاتِ. | Le mercantilisme prônait d'augmenter les exportations.
 ar:economie:kinzi | كِينْزِيٌّ | keynésien | adj | C2 | kīnzī | كِينْزِيَّةٌ · كِينْزِيُّونَ | يَرَى الِاقْتِصَادُ الْكِينْزِيُّ أَنَّ الدَّوْلَةَ تُنْعِشُ الطَّلَبَ. | L'économie keynésienne estime que l'État relance la demande.
 ar:economie:libraliyya-jadida | لِيبْرَالِيَّةٌ جَدِيدَةٌ | néolibéralisme | n | C2 | lībrāliyya jadīda | - | يَنْتَقِدُ كَثِيرُونَ اللِّيبْرَالِيَّةَ الْجَدِيدَةَ. | Beaucoup de gens critiquent le néolibéralisme.
-ar:economie:taraju-an-numuw | تَرَاجُعُ النُّمُوِّ | décroissance, recul de la croissance | n | C2 | tarājuʿ an-numūw | - | دَعَا الْبَاحِثُ إِلَى تَرَاجُعِ النُّمُوِّ حِمَايَةً لِلْبِيئَةِ. | Le chercheur a appelé à la décroissance pour protéger l'environnement.
+ar:economie:taraju-an-numuw | تَرَاجُعُ النُّمُوِّ | décroissance, recul de la croissance | n | C2 | tarājuʿ an-numuww | - | دَعَا الْبَاحِثُ إِلَى تَرَاجُعِ النُّمُوِّ حِمَايَةً لِلْبِيئَةِ. | Le chercheur a appelé à la décroissance pour protéger l'environnement.
 ar:economie:itilaf-sharikat | اِئْتِلَافُ شَرِكَاتٍ | consortium | n | C2 | iʾtilāf sharikāt | اِئْتِلَافَاتُ شَرِكَاتٍ | بَنَى اِئْتِلَافُ شَرِكَاتٍ الْجِسْرَ الْجَدِيدَ. | Un consortium d'entreprises a construit le nouveau pont.
 ar:economie:taqallub | تَقَلُّبٌ | volatilité, variation brusque | n | C2 | taqallub | تَقَلُّبَاتٌ | يَخَافُ الْمُسْتَثْمِرُونَ مِنْ تَقَلُّبِ الْأَسْوَاقِ. | Les investisseurs redoutent la volatilité des marchés.
 ar:economie:tanafusiyya | تَنَافُسِيَّةٌ | compétitivité | n | C2 | tanāfusiyya | - | تَعْمَلُ الشَّرِكَةُ عَلَى رَفْعِ تَنَافُسِيَّتِهَا. | L'entreprise s'emploie à accroître sa compétitivité.
@@ -428,19 +428,19 @@ ar:economie:inkhifad-al-qima | اِنْخِفَاضُ الْقِيمَةِ | dé
 ar:economie:ribhiyya | رِبْحِيَّةٌ | rentabilité | n | C2 | ribḥiyya | - | تُدْرَسُ رِبْحِيَّةُ الْمَشْرُوعِ قَبْلَ الِاسْتِثْمَارِ. | On étudie la rentabilité du projet avant d'investir.
 ar:economie:takattul-iqtisadi | تَكَتُّلٌ اقْتِصَادِيٌّ | conglomérat, grand groupe | n | C2 | takattul iqtiṣādī | تَكَتُّلَاتٌ اقْتِصَادِيَّةٌ | يَضُمُّ التَّكَتُّلُ الِاقْتِصَادِيُّ شَرِكَاتٍ فِي مَجَالَاتٍ كَثِيرَةٍ. | Le conglomérat regroupe des entreprises dans de nombreux domaines.
 ar:economie:ray | رَيْعٌ | rente, revenu régulier | n | C2 | rayʿ | أَرْيَاعٌ | يَعِيشُ الرَّجُلُ مِنْ رَيْعِ أَرْضِهِ. | L'homme vit de la rente de sa terre.
-ar:economie:bina-as-sufun | بِنَاءُ السُّفُنِ | construction navale | n | C2 | binā as-sufun | - | تَشْتَهِرُ الْمَدِينَةُ بِبِنَاءِ السُّفُنِ. | La ville est réputée pour la construction navale.
+ar:economie:bina-as-sufun | بِنَاءُ السُّفُنِ | construction navale | n | C2 | bināʾ as-sufun | - | تَشْتَهِرُ الْمَدِينَةُ بِبِنَاءِ السُّفُنِ. | La ville est réputée pour la construction navale.
 ar:economie:dariba-intiqaiyya | ضَرِيبَةٌ انْتِقَائِيَّةٌ | droit d'accise | n | C2 | ḍarība intiqāʾiyya | ضَرَائِبُ انْتِقَائِيَّةٌ | فَرَضَتِ الدَّوْلَةُ ضَرِيبَةً انْتِقَائِيَّةً عَلَى التَّبْغِ. | L'État a imposé un droit d'accise sur le tabac.
 ar:economie:tanwi | تَنْوِيعٌ | diversification | n | C2 | tanwīʿ | - | تَسْعَى الدَّوْلَةُ إِلَى تَنْوِيعِ مَصَادِرِ الدَّخْلِ. | L'État cherche à diversifier ses sources de revenus.
 ar:economie:masyad | مَصْيَدٌ | pêcherie, zone de pêche | n | C2 | maṣyad | مَصَايِدُ | تَعْتَمِدُ الْقَرْيَةُ عَلَى مَصَايِدِ الْأَسْمَاكِ. | Le village dépend de ses zones de pêche.
 ar:economie:isar | إِعْسَارٌ | insolvabilité | n | C2 | iʿsār | - | أَعْلَنَتِ الشَّرِكَةُ إِعْسَارَهَا. | L'entreprise a déclaré son insolvabilité.
 ar:economie:fursa-dhahabiyya | فُرْصَةٌ ذَهَبِيَّةٌ | aubaine, occasion en or | n | C2 | furṣa dhahabiyya | فُرَصٌ ذَهَبِيَّةٌ | كَانَ ظُهُورُ النَّفْطِ فُرْصَةً ذَهَبِيَّةً لِلْبَلَدِ. | La découverte du pétrole a été une aubaine pour le pays.
-ar:economie:itimani | اِئْتِمَانِيٌّ | fiduciaire, de confiance | adj | C2 | iʾtimānī | اِئْتِمَانِيَّةٌ · اِئْتِمَانِيُّونَ | يَتَحَمَّلُ الْوَكِيلُ مَسْؤُولِيَّةً اِئْتِمَانِيَّةً تُجَاهَ مُوَكِّلِهِ. | Le mandataire assume une responsabilité fiduciaire envers son mandant.
+ar:economie:itimani | اِئْتِمَانِيٌّ | fiduciaire, de confiance | adj | C2 | iʾtimānī | اِئْتِمَانِيَّةٌ | يَتَحَمَّلُ الْوَكِيلُ مَسْؤُولِيَّةً اِئْتِمَانِيَّةً تُجَاهَ مُوَكِّلِهِ. | Le mandataire assume une responsabilité fiduciaire envers son mandant.
 ar:economie:iqtisad-kulli | اِقْتِصَادٌ كُلِّيٌّ | macroéconomie | n | C2 | iqtiṣād kullī | - | يَدْرُسُ الِاقْتِصَادُ الْكُلِّيُّ نُمُوَّ الدَّوْلَةِ وَالْبَطَالَةَ. | La macroéconomie étudie la croissance et le chômage d'un pays.
 ar:economie:hisab-daman | حِسَابُ ضَمَانٍ | séquestre, compte de dépôt fiduciaire | n | C2 | ḥisāb ḍamān | - | وُضِعَ الْمَبْلَغُ فِي حِسَابِ ضَمَانٍ حَتَّى تَسْلِيمِ الْبَيْتِ. | La somme a été placée sous séquestre jusqu'à la remise de la maison.
-ar:economie:tadakhkhumi | تَضَخُّمِيٌّ | inflationniste | adj | C2 | taḍakhkhumī | تَضَخُّمِيَّةٌ · تَضَخُّمِيُّونَ | تَسَبَّبَتِ السِّيَاسَةُ فِي ضُغُوطٍ تَضَخُّمِيَّةٍ. | Cette politique a provoqué des pressions inflationnistes.
+ar:economie:tadakhkhumi | تَضَخُّمِيٌّ | inflationniste | adj | C2 | taḍakhkhumī | تَضَخُّمِيَّةٌ | تَسَبَّبَتِ السِّيَاسَةُ فِي ضُغُوطٍ تَضَخُّمِيَّةٍ. | Cette politique a provoqué des pressions inflationnistes.
 ar:economie:himai | حِمَائِيٌّ | protectionniste | adj | C2 | ḥimāʾī | حِمَائِيَّةٌ · حِمَائِيُّونَ | اِتَّبَعَتِ الدَّوْلَةُ سِيَاسَةً حِمَائِيَّةً لِدَعْمِ صِنَاعَتِهَا. | L'État a suivi une politique protectionniste pour soutenir son industrie.
 ar:economie:murajaha | مُرَاجَحَةٌ | arbitrage (financier) | n | C2 | murājaḥa | - | يَرْبَحُ الْمُتَدَاوِلُ مِنَ الْمُرَاجَحَةِ بَيْنَ سُوقَيْنِ. | Le trader gagne de l'arbitrage entre deux marchés.
-ar:economie:iktuwari | اِكْتُوَارِيٌّ | actuariel | adj | C2 | iktuwārī | اِكْتُوَارِيَّةٌ · اِكْتُوَارِيُّونَ | تَعْتَمِدُ شَرِكَةُ التَّأْمِينِ عَلَى حِسَابَاتٍ اِكْتُوَارِيَّةٍ. | La compagnie d'assurance s'appuie sur des calculs actuariels.
+ar:economie:iktuwari | اِكْتُوَارِيٌّ | actuariel | adj | C2 | iktuwārī | اِكْتُوَارِيَّةٌ | تَعْتَمِدُ شَرِكَةُ التَّأْمِينِ عَلَى حِسَابَاتٍ اِكْتُوَارِيَّةٍ. | La compagnie d'assurance s'appuie sur des calculs actuariels.
 ar:economie:irtifa-tafif | اِرْتِفَاعٌ طَفِيفٌ | légère hausse | n | C2 | irtifāʿ ṭafīf | - | سَجَّلَتِ الْأَسْعَارُ اِرْتِفَاعًا طَفِيفًا هٰذَا الْأُسْبُوعَ. | Les prix ont enregistré une légère hausse cette semaine.
 ar:economie:madyuniyya | مَدْيُونِيَّةٌ | endettement | n | C2 | madyūniyya | - | تَرْتَفِعُ مَدْيُونِيَّةُ الْأُسَرِ كُلَّ سَنَةٍ. | L'endettement des ménages augmente chaque année.
 ar:economie:qabil-lil-khasm | قَابِلٌ لِلْخَصْمِ | déductible, admissible | adj | C2 | qābil lil-khaṣm | قَابِلَةٌ لِلْخَصْمِ | الْمَصَارِيفُ الطِّبِّيَّةُ قَابِلَةٌ لِلْخَصْمِ مِنَ الضَّرِيبَةِ. | Les frais médicaux sont déductibles de l'impôt.

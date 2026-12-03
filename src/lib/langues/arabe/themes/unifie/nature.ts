@@ -73,7 +73,7 @@ ar:nature:hazira | حَظِيرَةٌ | enclos, étable, parc à bétail | n | A
 ar:nature:qatafa-ath-thimar | قَطَفَ الثِّمَارَ | cueillir des fruits | expr | A2 | qaṭafa ath-thimār | - | قَطَفْنَا الثِّمَارَ مِنَ الْبُسْتَانِ. | Nous avons cueilli les fruits du verger.
 ar:nature:matar-khafif | مَطَرٌ خَفِيفٌ | pluie fine, pluie légère | n | A2 | maṭar khafīf | - | يَنْزِلُ مَطَرٌ خَفِيفٌ عَلَى الْمَدِينَةِ. | Une pluie fine tombe sur la ville.
 ar:nature:rih-qawiyya | رِيحٌ قَوِيَّةٌ | vent fort | n | A2 | rīḥ qawiyya | رِيَاحٌ قَوِيَّةٌ | هَبَّتْ رِيحٌ قَوِيَّةٌ فِي اللَّيْلِ. | Un vent fort a soufflé pendant la nuit.
-ar:nature:shuruq-ash-shams | شُرُوقُ الشَّمْسِ | lever du soleil | n | A2 | shurūq ash-shams | - | نَسْتَيْقِظُ قَبْلَ شُرُوقِ الشَّمْسِ لِنُصَلِّيَ الْفَجْرَ. | Nous nous réveillons avant le lever du soleil pour prier l'aube.
+ar:nature:shuruq-ash-shams | شُرُوقُ الشَّمْسِ | lever du soleil | n | A2 | shurūq ash-shams | - | نَسْتَيْقِظُ قَبْلَ شُرُوقِ الشَّمْسِ لِنُصَلِّيَ الْفَجْرَ. | Nous nous réveillons avant le lever du soleil pour accomplir la prière de l'aube.
 ar:nature:kharaja-fi-nuzha | خَرَجَ فِي نُزْهَةٍ | aller se promener | expr | A2 | kharaja fī nuzha | - | خَرَجَتِ الْأُسْرَةُ فِي نُزْهَةٍ بَعْدَ الْعَصْرِ. | La famille est allée se promener dans l'après-midi.
 ar:nature:tayr | طَيْرٌ | oiseaux (collectif), oiseau | n | A2 | ṭayr | طُيُورٌ | الطَّيْرُ يَطِيرُ فِي السَّمَاءِ. | L'oiseau vole dans le ciel.
 ar:nature:ashraqa | أَشْرَقَ | se lever (soleil), rayonner | v | B1 | ashraqa | يُشْرِقُ · إِشْرَاقٌ | أَشْرَقَتِ الشَّمْسُ فِي السَّادِسَةِ. | Le soleil s'est levé à six heures.
@@ -109,8 +109,8 @@ ar:frequence:ghamara | غَمَرَ | inonder, submerger | v | B1 | ghamara | ي
 ar:nature:sakhra | صَخْرَةٌ | rocher | n | B1 | ṣakhra | صُخُورٌ | جَلَسْنَا عَلَى صَخْرَةٍ كَبِيرَةٍ. | Nous nous sommes assis sur un gros rocher.
 ar:nature:gharaba | غَرَبَ | se coucher (soleil) | v | B1 | gharaba | يَغْرُبُ · غُرُوبٌ | غَرَبَتِ الشَّمْسُ وَظَهَرَ الْقَمَرُ. | Le soleil s'est couché et la lune est apparue.
 ar:frequence:ufuq | أُفُقٌ | horizon | n | B1 | ufuq | آفَاقٌ | غَابَتِ الشَّمْسُ خَلْفَ الْأُفُقِ. | Le soleil s'est couché derrière l'horizon.
-ar:frequence:sakhin | سَاخِنٌ | chaud, brûlant | adj | B1 | sākhin | سَاخِنَةٌ · سَاخِنُونَ | يَشْرَبُ جَدِّي الشَّايَ سَاخِنًا. | Mon grand-père boit le thé chaud.
-ar:frequence:jaff | جَافٌّ | sec | adj | B1 | jāff | جَافَّةٌ · جَافُّونَ | الْهَوَاءُ جَافٌّ فِي الصَّحْرَاءِ. | L'air est sec dans le désert.
+ar:frequence:sakhin | سَاخِنٌ | chaud, brûlant | adj | B1 | sākhin | سَاخِنَةٌ | يَشْرَبُ جَدِّي الشَّايَ سَاخِنًا. | Mon grand-père boit le thé chaud.
+ar:frequence:jaff | جَافٌّ | sec | adj | B1 | jāff | جَافَّةٌ | الْهَوَاءُ جَافٌّ فِي الصَّحْرَاءِ. | L'air est sec dans le désert.
 ar:nature:mushmis | مُشْمِسٌ | ensoleillé | adj | B1 | mushmis | مُشْمِسَةٌ | الْيَوْمُ مُشْمِسٌ وَجَمِيلٌ. | La journée est ensoleillée et belle.
 ar:nature:mumtir | مُمْطِرٌ | pluvieux | adj | B1 | mumṭir | مُمْطِرَةٌ | الْجَوُّ مُمْطِرٌ هٰذَا الصَّبَاحَ. | Le temps est pluvieux ce matin.
 ar:nature:ghaim | غَائِمٌ | nuageux | adj | B1 | ghāʾim | غَائِمَةٌ | الْجَوُّ غَائِمٌ هٰذَا الْمَسَاءَ. | Le temps est nuageux ce soir.
@@ -231,7 +231,7 @@ ar:frequence:zahr | زَهْرٌ | fleurs | n | B2 | zahr | - | تَفَتَّح
 ar:frequence:fayadan | فَيَضَانٌ | inondation | n | B2 | fayaḍān | فَيَضَانَاتٌ | غَمَرَ الْفَيَضَانُ الْقُرَى الْمُجَاوِرَةَ لِلنَّهْرِ. | L'inondation a submergé les villages voisins du fleuve.
 ar:frequence:jafaf | جَفَافٌ | sécheresse | n | B2 | jafāf | - | سَبَّبَ الْجَفَافُ خَسَائِرَ كَبِيرَةً لِلْفَلَّاحِينَ. | La sécheresse a causé de grosses pertes aux paysans.
 ar:frequence:isar | إِعْصَارٌ | cyclone, ouragan | n | B2 | iʿṣār | أَعَاصِيرُ | ضَرَبَ إِعْصَارٌ قَوِيٌّ السَّوَاحِلَ. | Un puissant cyclone a frappé les côtes.
-ar:frequence:zulma | ظُلْمَةٌ | ténèbres | n | B2 | ẓulma | ظُلُمَاتٌ | أَضَاءَ الْمِصْبَاحُ ظُلْمَةَ الْغُرْفَةِ. | La lampe a éclairé l'obscurité de la pièce.
+ar:frequence:zulma | ظُلْمَةٌ | obscurité, ténèbres | n | B2 | ẓulma | ظُلُمَاتٌ | أَضَاءَ الْمِصْبَاحُ ظُلْمَةَ الْغُرْفَةِ. | La lampe a éclairé l'obscurité de la pièce.
 ar:frequence:ghurub | غُرُوبٌ | coucher (du soleil) | n | B2 | ghurūb | - | نَصُومُ مِنَ الْفَجْرِ إِلَى غُرُوبِ الشَّمْسِ. | Nous jeûnons de l'aube au coucher du soleil.
 ar:frequence:shuruq | شُرُوقٌ | lever (du soleil) | n | B2 | shurūq | - | نَسْتَيْقِظُ قَبْلَ شُرُوقِ الشَّمْسِ. | Nous nous réveillons avant le lever du soleil.
 ar:frequence:hasad | حَصَادٌ | moisson, récolte | n | B2 | ḥaṣād | - | يَبْدَأُ الْحَصَادُ فِي الصَّيْفِ. | La moisson commence en été.
@@ -320,7 +320,7 @@ ar:nature:naqsh-sakhri | نَقْشٌ صَخْرِيٌّ | gravure rupestre | n 
 ar:nature:marj | مَرْجٌ | prairie, pré ; pelouse | n | B2 | marj | مُرُوجٌ | تَرْعَى الْأَبْقَارُ فِي الْمَرْجِ الْأَخْضَرِ. | Les vaches paissent dans la prairie verte.
 ar:nature:bustan-zaytun | بُسْتَانُ زَيْتُونٍ | oliveraie | n | B2 | bustān zaytūn | بَسَاتِينُ زَيْتُونٍ | يَمْلِكُ جَدِّي بُسْتَانَ زَيْتُونٍ كَبِيرًا. | Mon grand-père possède une grande oliveraie.
 ar:nature:zariba | زَرِيبَةٌ | étable, enclos à bétail | n | B2 | zarība | زَرَائِبُ | تَنَامُ الْأَبْقَارُ فِي الزَّرِيبَةِ. | Les vaches dorment dans l'étable.
-ar:nature:shua-shams | شُعَاعُ شَمْسٍ | un rayon de soleil | n | B2 | shuʿāʿ shams | أَشِعَّةُ شَمْسٍ | دَخَلَ شُعَاعُ شَمْسٍ مِنَ النَّافِذَةِ. | Un rayon de soleil est entré par la fenêtre.
+ar:nature:shua-shams | شُعَاعُ شَمْسٍ | rayon de soleil | n | B2 | shuʿāʿ shams | أَشِعَّةُ شَمْسٍ | دَخَلَ شُعَاعُ شَمْسٍ مِنَ النَّافِذَةِ. | Un rayon de soleil est entré par la fenêtre.
 ar:nature:saq | سَاقٌ | tige (de plante), jambe | n | B2 | sāq | سِيقَانٌ | سَاقُ الْوَرْدَةِ طَوِيلَةٌ وَرَفِيعَةٌ. | La tige de la rose est longue et fine.
 ar:nature:masna-alban | مَصْنَعُ أَلْبَانٍ | laiterie | n | B2 | maṣnaʿ albān | مَصَانِعُ أَلْبَانٍ | يَعْمَلُ أَبِي فِي مَصْنَعِ أَلْبَانٍ. | Mon père travaille dans une laiterie.
 ar:nature:kuma-qashsh | كُومَةُ قَشٍّ | meule de paille, tas de paille | n | B2 | kūma qashsh | كُومَاتُ قَشٍّ | اِخْتَبَأَ الْقِطُّ خَلْفَ كُومَةِ قَشٍّ. | Le chat s'est caché derrière une meule de paille.
@@ -342,7 +342,7 @@ ar:nature:lahab | لَهَبٌ | flamme | n | B2 | lahab | - | اِرْتَفَ�
 ar:nature:wahaj | وَهَجٌ | ardeur, chaleur brûlante | n | B2 | wahaj | - | آذَانِي وَهَجُ الشَّمْسِ فِي الظَّهِيرَةِ. | L'ardeur du soleil m'a incommodé à midi.
 ar:nature:hazira-ad-dajaj | حَظِيرَةُ الدَّجَاجِ | poulailler | n | B2 | ḥaẓīra ad-dajāj | - | جَمَعَتِ الْفَتَاةُ الْبَيْضَ مِنْ حَظِيرَةِ الدَّجَاجِ. | La fille a ramassé les œufs du poulailler.
 ar:nature:jany-at-tamr | جَنْيُ التَّمْرِ | récolte des dattes | n | B2 | jany at-tamr | - | يَبْدَأُ جَنْيُ التَّمْرِ فِي الْخَرِيفِ. | La récolte des dattes commence en automne.
-ar:nature:kawma-tibn | كَوْمَةُ تِبْنٍ | meule de foin, tas de paille | n | B2 | kawma tibn | - | نَامَ الطِّفْلُ عَلَى كَوْمَةِ تِبْنٍ. | L'enfant s'est endormi sur une meule de paille.
+ar:nature:kawma-tibn | كَوْمَةُ تِبْنٍ | tas de paille, meule de paille | n | B2 | kawma tibn | - | نَامَ الطِّفْلُ عَلَى كَوْمَةِ تِبْنٍ. | L'enfant s'est endormi sur une meule de paille.
 ar:nature:jawadar | جَاوَدَارٌ | seigle | n | B2 | jāwadār | - | يُصْنَعُ هٰذَا الْخُبْزُ مِنْ دَقِيقِ الْجَاوَدَارِ. | Ce pain est fait de farine de seigle.
 ar:nature:mara-mushtarak | مَرْعًى مُشْتَرَكٌ | pré communal, pâturage commun | n | B2 | marʿā mushtarak | مَرَاعٍ مُشْتَرَكَةٌ | تَرْعَى أَغْنَامُ الْقَرْيَةِ فِي الْمَرْعَى الْمُشْتَرَكِ. | Les moutons du village paissent dans le pâturage commun.
 ar:nature:mazraa-al-mawashi | مَزْرَعَةُ الْمَوَاشِي | ranch, ferme d'élevage | n | B2 | mazraʿa al-mawāshī | - | يَمْلِكُ عَمِّي مَزْرَعَةَ الْمَوَاشِي الْكَبِيرَةَ. | Mon oncle possède le grand ranch.
@@ -440,7 +440,7 @@ ar:nature:tarbiya-mukaththafa | تَرْبِيَةٌ مُكَثَّفَةٌ | é
 ar:nature:ziraa-mukaththafa | زِرَاعَةٌ مُكَثَّفَةٌ | agriculture intensive | n | C1 | zirāʿa mukaththafa | - | أَضَرَّتِ الزِّرَاعَةُ الْمُكَثَّفَةُ بِالتُّرْبَةِ. | L'agriculture intensive a abîmé le sol.
 ar:nature:dawra-ziraiyya | دَوْرَةٌ زِرَاعِيَّةٌ | rotation des cultures | n | C1 | dawra zirāʿiyya | دَوْرَاتٌ زِرَاعِيَّةٌ | تَحْفَظُ الدَّوْرَةُ الزِّرَاعِيَّةُ خُصُوبَةَ التُّرْبَةِ. | La rotation des cultures préserve la fertilité du sol.
 ar:nature:qinnab | قِنَّبٌ | chanvre | n | C1 | qinnab | - | تُصْنَعُ الْحِبَالُ مِنَ الْقِنَّبِ. | On fabrique les cordes avec du chanvre.
-ar:nature:riawi | رِعَوِيٌّ | pastoral, champêtre | adj | C1 | riʿawī | رِعَوِيَّةٌ · رِعَوِيُّونَ | يَعِيشُ سُكَّانُ الْجَبَلِ حَيَاةً رِعَوِيَّةً بَسِيطَةً. | Les habitants de la montagne mènent une vie pastorale simple.
+ar:nature:riawi | رِعَوِيٌّ | pastoral, champêtre | adj | C1 | riʿawī | رِعَوِيَّةٌ | يَعِيشُ سُكَّانُ الْجَبَلِ حَيَاةً رِعَوِيَّةً بَسِيطَةً. | Les habitants de la montagne mènent une vie pastorale simple.
 ar:nature:shamandar-sukkari | شَمَنْدَرٌ سُكَّرِيٌّ | betterave sucrière | n | C1 | shamandar sukkarī | - | يُسْتَخْرَجُ السُّكَّرُ مِنَ الشَّمَنْدَرِ السُّكَّرِيِّ. | On extrait le sucre de la betterave sucrière.
 ar:nature:rawth | رَوْثٌ | bouse, crottin | n | C1 | rawth | أَرْوَاثٌ | جَمَعَ الْفَلَّاحُ الرَّوْثَ لِيُسَمِّدَ الْأَرْضَ. | Le paysan a ramassé la bouse pour fumer la terre.
 ar:nature:jam-an-nabatat-al-barriyya | جَمْعُ النَّبَاتَاتِ الْبَرِّيَّةِ | cueillette sauvage | n | C1 | jamʿ an-nabātāt al-barriyya | - | يُحِبُّ جَدِّي جَمْعَ النَّبَاتَاتِ الْبَرِّيَّةِ فِي الرَّبِيعِ. | Mon grand-père aime cueillir des plantes sauvages au printemps.
@@ -465,7 +465,7 @@ ar:nature:hudu-muaqqat | هُدُوءٌ مُؤَقَّتٌ | accalmie, répit pa
 ar:nature:munakhi | مُنَاخِيٌّ | climatique | adj | C1 | munākhī | مُنَاخِيَّةٌ | تُهَدِّدُ التَّغَيُّرَاتُ الْمُنَاخِيَّةُ مُدُنَنَا السَّاحِلِيَّةَ. | Les changements climatiques menacent nos villes côtières.
 ar:nature:muzil-al-jalid | مُزِيلُ الْجَلِيدِ | dégivrant | n | C1 | muzīl al-jalīd | - | رَشَّ الْعَامِلُ مُزِيلَ الْجَلِيدِ عَلَى الزُّجَاجِ. | L'ouvrier a pulvérisé du dégivrant sur la vitre.
 ar:nature:munhamir | مُنْهَمِرٌ | battant, tombant à verse | adj | C1 | munhamir | مُنْهَمِرَةٌ | سِرْنَا تَحْتَ مَطَرٍ مُنْهَمِرٍ. | Nous marchions sous une pluie battante.
-ar:nature:ghita-nabati | غِطَاءٌ نَبَاتِيٌّ | flore, couvert végétal | n | C1 | ghiṭāʾ nabātī | أَغْطِيَةٌ نَبَاتِيَّةٌ | يَتَمَيَّزُ الْغِطَاءُ النَّبَاتِيُّ فِي الْجَبَلِ بِالتَّنَوُّعِ. | La flore de la montagne se distingue par sa diversité.
+ar:nature:ghita-nabati | غِطَاءٌ نَبَاتِيٌّ | couvert végétal, végétation | n | C1 | ghiṭāʾ nabātī | أَغْطِيَةٌ نَبَاتِيَّةٌ | يَتَمَيَّزُ الْغِطَاءُ النَّبَاتِيُّ فِي الْجَبَلِ بِالتَّنَوُّعِ. | La végétation de la montagne se distingue par sa diversité.
 ar:nature:nilufar | نِيلُوفَرٌ | nénuphar | n | C1 | nīlūfar | - | يَطْفُو النِّيلُوفَرُ عَلَى سَطْحِ الْبُحَيْرَةِ. | Le nénuphar flotte à la surface du lac.
 ar:nature:balluta | بَلُّوطَةٌ | gland | n | C1 | ballūṭa | بَلُّوطٌ | سَقَطَتِ الْبَلُّوطَةُ مِنَ الشَّجَرَةِ. | Le gland est tombé de l'arbre.
 ar:nature:mukhdawdir | مُخْضَوْضِرٌ | luxuriant, verdoyant | adj | C1 | mukhḍawḍir | مُخْضَوْضِرَةٌ | الْوَادِي مُخْضَوْضِرٌ بَعْدَ أَمْطَارِ الرَّبِيعِ. | La vallée est luxuriante après les pluies du printemps.
@@ -477,7 +477,7 @@ ar:nature:shatla | شَتْلَةٌ | plant, jeune arbre | n | C1 | shatla | ش�
 ar:nature:khashab-majruf | خَشَبٌ مَجْرُوفٌ | bois flotté | n | C1 | khashab majrūf | - | جَمَعْنَا خَشَبًا مَجْرُوفًا مِنْ شَاطِئِ الْبَحْرِ. | Nous avons ramassé du bois flotté sur la plage.
 ar:nature:sabkha | سَبْخَةٌ | marais salé, sebkha | n | C1 | sabkha | سِبَاخٌ | تَعِيشُ الطُّيُورُ الْمُهَاجِرَةُ فِي السَّبْخَةِ. | Les oiseaux migrateurs vivent dans le marais salé.
 ar:nature:taarruj | تَعَرُّجٌ | méandre, sinuosité | n | C1 | taʿarruj | تَعَرُّجَاتٌ | يَزِيدُ التَّعَرُّجُ فِي مَجْرَى النَّهْرِ مِنْ طُولِهِ. | Les méandres du cours du fleuve allongent son tracé.
-ar:nature:mutasaqit-al-awraq | مُتَسَاقِطُ الْأَوْرَاقِ | à feuilles caduques | adj | C1 | mutasāqiṭ al-awrāq | - | الْقَيْقَبُ شَجَرٌ مُتَسَاقِطُ الْأَوْرَاقِ فِي الْخَرِيفِ. | L'érable est un arbre à feuilles caduques en automne.
+ar:nature:mutasaqit-al-awraq | مُتَسَاقِطُ الْأَوْرَاقِ | à feuilles caduques | adj | C1 | mutasāqiṭ al-awrāq | - | الْقَيْقَبُ شَجَرٌ مُتَسَاقِطُ الْأَوْرَاقِ فِي الْخَرِيفِ. | L'érable est un arbre dont les feuilles tombent en automne.
 ar:nature:muammar | مُعَمَّرٌ | vivace, pérenne | adj | C1 | muʿammar | مُعَمَّرَةٌ | النَّبَاتُ الْمُعَمَّرُ يَعِيشُ سَنَوَاتٍ عَدِيدَةً. | La plante vivace vit de nombreuses années.
 ar:nature:hiraja | حِرَاجَةٌ | sylviculture | n | C1 | ḥirāja | - | تَهْتَمُّ الْحِرَاجَةُ بِزِرَاعَةِ الْغَابَاتِ وَحِمَايَتِهَا. | La sylviculture s'occupe de planter et de protéger les forêts.
 ar:nature:lutus | لُوتُسٌ | lotus | n | C1 | lūtus | - | يَنْمُو اللُّوتُسُ فِي الْمِيَاهِ الرَّاكِدَةِ. | Le lotus pousse dans les eaux stagnantes.
@@ -489,8 +489,8 @@ ar:nature:nabat-mutasalliq | نَبَاتٌ مُتَسَلِّقٌ | plante grim
 ar:nature:qurs-al-asal | قُرْصُ الْعَسَلِ | rayon de miel | n | C1 | qurṣ al-ʿasal | - | قَطَعَ النَّحَّالُ قُرْصَ الْعَسَلِ مِنَ الْخَلِيَّةِ. | L'apiculteur a coupé le rayon de miel de la ruche.
 ar:nature:azaliya | أَزَالِيَا | azalée | n | C1 | azāliyā | - | تُزْهِرُ الْأَزَالِيَا بِأَلْوَانٍ زَاهِيَةٍ. | Les azalées fleurissent en couleurs vives.
 ar:nature:akasiya | أَكَاسِيَا | acacia | n | C1 | akāsiyā | - | ظَلَّلَتِ الْأَكَاسِيَا الْفِنَاءَ بِأَغْصَانِهَا. | L'acacia a ombragé la cour de ses branches.
-ar:nature:qadim-min-al-gharb | قَادِمٌ مِنَ الْغَرْبِ | d'ouest | adj | C1 | qādim min al-gharb | - | هَبَّتْ رِيحٌ قَادِمَةٌ مِنَ الْغَرْبِ. | Un vent d'ouest s'est levé.
-ar:nature:qadim-min-ash-sharq | قَادِمٌ مِنَ الشَّرْقِ | d'est | adj | C1 | qādim min ash-sharq | - | تَجْلِبُ الرِّيحُ الْقَادِمَةُ مِنَ الشَّرْقِ جَفَافًا. | Le vent d'est apporte la sécheresse.
+ar:nature:qadim-min-al-gharb | قَادِمٌ مِنَ الْغَرْبِ | venant de l'ouest, d'ouest | adj | C1 | qādim min al-gharb | - | هَبَّتْ رِيحٌ قَادِمَةٌ مِنَ الْغَرْبِ. | Un vent d'ouest s'est levé.
+ar:nature:qadim-min-ash-sharq | قَادِمٌ مِنَ الشَّرْقِ | venant de l'est, d'est | adj | C1 | qādim min ash-sharq | - | تَجْلِبُ الرِّيحُ الْقَادِمَةُ مِنَ الشَّرْقِ جَفَافًا. | Le vent d'est apporte la sécheresse.
 ar:nature:itidal-falaki | اِعْتِدَالٌ فَلَكِيٌّ | équinoxe | n | C1 | iʿtidāl falakī | - | يَتَسَاوَى اللَّيْلُ وَالنَّهَارُ عِنْدَ الِاعْتِدَالِ الْفَلَكِيِّ. | La nuit et le jour sont égaux à l'équinoxe.
 ar:nature:wahda | وَهْدَةٌ | ravine, creux profond | n | C1 | wahda | وَهَدَاتٌ | سَقَطَ الْحَجَرُ فِي الْوَهْدَةِ الْعَمِيقَةِ. | La pierre est tombée dans la ravine profonde.
 ar:nature:tajadhdhara | تَجَذَّرَ | s'enraciner, prendre racine | v | C1 | tajadhdhara | يَتَجَذَّرُ · تَجَذُّرٌ | تَجَذَّرَتِ الشَّجَرَةُ فِي الْأَرْضِ. | L'arbre a pris racine dans le sol.
@@ -514,7 +514,7 @@ ar:nature:bastana | بَسْتَنَةٌ | horticulture, jardinage | n | C2 | ba
 ar:nature:arar | عَرْعَرٌ | genévrier | n | C2 | ʿarʿar | - | يَنْمُو الْعَرْعَرُ فِي الْمُرْتَفَعَاتِ. | Le genévrier pousse en altitude.
 ar:nature:sahab-rukami | سَحَابٌ رُكَامِيٌّ | cumulus | n | C2 | saḥāb rukāmī | - | يَظْهَرُ السَّحَابُ الرُّكَامِيُّ فِي الْأَيَّامِ الْحَارَّةِ. | Les cumulus apparaissent par les jours chauds.
 ar:nature:rukam-sakhri | رُكَامٌ صَخْرِيٌّ | éboulis | n | C2 | rukām ṣakhrī | - | غَطَّى رُكَامٌ صَخْرِيٌّ سَفْحَ الْجَبَلِ بَعْدَ الزِّلْزَالِ. | Des éboulis ont recouvert le flanc de la montagne après le séisme.
-ar:nature:makhzan-at-tibn | مَخْزَنُ التِّبْنِ | grenier à foin, grange à paille | n | C2 | makhzan at-tibn | مَخَازِنُ التِّبْنِ | صَعِدَ الْوَلَدُ إِلَى مَخْزَنِ التِّبْنِ. | Le garçon est monté au grenier à foin.
+ar:nature:makhzan-at-tibn | مَخْزَنُ التِّبْنِ | grenier à paille, grange à paille | n | C2 | makhzan at-tibn | مَخَازِنُ التِّبْنِ | صَعِدَ الْوَلَدُ إِلَى مَخْزَنِ التِّبْنِ. | Le garçon est monté au grenier à paille.
 ar:nature:hasada | حَصَدَ | moissonner, récolter ; rafler (des prix, des voix) | v | C2 | ḥaṣada | يَحْصُدُ · حَصَادٌ | حَصَدَ الْفَلَّاحُونَ الْقَمْحَ فِي الصَّيْفِ. | Les paysans ont moissonné le blé en été.
 ar:nature:dasa-al-qamh | دَاسَ الْقَمْحَ | battre le blé | expr | C2 | dāsa al-qamḥ | - | دَاسَ الْفَلَّاحُونَ الْقَمْحَ فِي الْبَيْدَرِ. | Les paysans ont battu le blé sur l'aire.
 ar:nature:bur | بُورٌ | en jachère, en friche | adj | C2 | būr | - | تَرَكَ الْفَلَّاحُ الْأَرْضَ بُورًا سَنَةً كَامِلَةً. | Le paysan a laissé la terre en jachère toute une année.

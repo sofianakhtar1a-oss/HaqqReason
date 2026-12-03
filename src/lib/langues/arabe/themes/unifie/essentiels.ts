@@ -7,12 +7,12 @@ export const THEME_ESSENTIELS = themeArUnifie(
   "Salutations, politesse, oui et non, mots pour interroger et premiers mots-outils pour bâtir ses phrases.",
   "Sparkles",
   `
-ar:essentiels:fi | فِي | dans, à ; en, à | prep | A1 | fī | - | الْكِتَابُ فِي الْحَقِيبَةِ. | Le livre est dans le cartable.
+ar:essentiels:fi | فِي | dans, en, à (lieu) | prep | A1 | fī | - | الْكِتَابُ فِي الْحَقِيبَةِ. | Le livre est dans le cartable.
 ar:essentiels:min | مِنْ | de, depuis | prep | A1 | min | - | أَنَا مِنَ الْمَغْرِبِ. | Je viens du Maroc.
 ar:essentiels:ala | عَلَى | sur ; à (la charge de) | prep | A1 | ʿalā | - | الْكِتَابُ عَلَى الْمَكْتَبِ. | Le livre est sur le bureau.
-ar:essentiels:ila | إِلَى | vers, à ; à, jusqu'à | prep | A1 | ilā | - | ذَهَبْتُ إِلَى السُّوقِ. | Je suis allé au marché.
-ar:essentiels:la | لَا | non, ne pas ; ne... pas | det | A1 | lā | - | لَا، لَا أُرِيدُ قَهْوَةً. | Non, je ne veux pas de café.
-ar:essentiels:ma | مَا | quoi, quel | pron | A1 | mā | - | مَا اسْمُكَ؟ | Quel est ton nom ?
+ar:essentiels:ila | إِلَى | vers, à, jusqu'à | prep | A1 | ilā | - | ذَهَبْتُ إِلَى السُّوقِ. | Je suis allé au marché.
+ar:essentiels:la | لَا | non ; ne... pas | det | A1 | lā | - | لَا، لَا أُرِيدُ قَهْوَةً. | Non, je ne veux pas de café.
+ar:essentiels:ma | مَا | que, quoi (interrogatif) | pron | A1 | mā | - | مَا اسْمُكَ؟ | Quel est ton nom ?
 ar:essentiels:hadha | هٰذَا | ceci, ce (masculin) | pron | A1 | hādhā | - | هٰذَا كِتَابٌ جَدِيدٌ. | C'est un nouveau livre.
 ar:essentiels:maa | مَعَ | avec | prep | A1 | maʿa | - | أَذْهَبُ مَعَ أَخِي. | Je vais avec mon frère.
 ar:essentiels:aw | أَوْ | ou | conj | A1 | aw | - | أَتُرِيدُ شَايًا أَوْ قَهْوَةً؟ | Veux-tu du thé ou du café ?
@@ -40,7 +40,7 @@ ar:essentiels:marhaban | مَرْحَبًا | bonjour, bienvenue | expr | A1 | m
 ar:essentiels:hasanan | حَسَنًا | d'accord, bien | adv | A1 | ḥasanan | - | حَسَنًا، سَأَذْهَبُ مَعَكَ. | D'accord, j'irai avec toi.
 ar:essentiels:al-hamd-lillah | الْحَمْدُ لِلّٰهِ | louange à Dieu ; Dieu merci | expr | A1 | al-ḥamd lillāh | - | أَنَا بِخَيْرٍ، وَالْحَمْدُ لِلّٰهِ. | Je vais bien, louange à Dieu.
 ar:essentiels:shukran | شُكْرًا | merci | expr | A1 | shukran | - | شُكْرًا جَزِيلًا عَلَى هَدِيَّتِكَ. | Merci beaucoup pour ton cadeau.
-ar:essentiels:as-salam-alaykum | السَّلَامُ عَلَيْكُمْ | que la paix soit sur vous (bonjour) ; que la paix soit sur vous (salutation, à l'arrivée) | expr | A1 | as-salām ʿalaykum | - | السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ. | Que la paix et la miséricorde de Dieu soient sur vous.
+ar:essentiels:as-salam-alaykum | السَّلَامُ عَلَيْكُمْ | que la paix soit sur vous (salutation) | expr | A1 | as-salām ʿalaykum | - | السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ. | Que la paix et la miséricorde de Dieu soient sur vous.
 ar:essentiels:wa-alaykum-as-salam | وَعَلَيْكُمُ السَّلَامُ | et sur vous la paix (réponse) | expr | A1 | wa-ʿalaykum as-salām | - | قَالَ الْمُعَلِّمُ: وَعَلَيْكُمُ السَّلَامُ. | Le professeur a dit : et sur vous la paix.
 ar:essentiels:ahlan-wa-sahlan | أَهْلًا وَسَهْلًا | bienvenue | expr | A1 | ahlan wa sahlan | - | أَهْلًا وَسَهْلًا بِالضُّيُوفِ! | Bienvenue aux invités !
 ar:essentiels:sabah-al-khayr | صَبَاحُ الْخَيْرِ | bonjour (le matin) | expr | A1 | ṣabāḥ al-khayr | - | صَبَاحُ الْخَيْرِ يَا أُسْتَاذُ! | Bonjour, monsieur le professeur !

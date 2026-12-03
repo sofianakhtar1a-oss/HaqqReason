@@ -8,14 +8,14 @@ export const THEME_SCIENCES = themeArUnifie(
   "Lightbulb",
   `
 ar:frequence:tahlil | تَحْلِيلٌ | analyse | n | A1 | taḥlīl | تَحَالِيلُ | طَلَبَ الطَّبِيبُ تَحْلِيلَ الدَّمِ. | Le médecin a demandé une analyse de sang.
-ar:frequence:nazari | نَظَرِيٌّ | théorique | adj | A1 | naẓarī | نَظَرِيَّةٌ · نَظَرِيُّونَ | دَرَسْنَا الْجُزْءَ النَّظَرِيَّ قَبْلَ التَّطْبِيقِ. | Nous avons étudié la partie théorique avant la pratique.
+ar:frequence:nazari | نَظَرِيٌّ | théorique | adj | A1 | naẓarī | نَظَرِيَّةٌ | دَرَسْنَا الْجُزْءَ النَّظَرِيَّ قَبْلَ التَّطْبِيقِ. | Nous avons étudié la partie théorique avant la pratique.
 ar:frequence:handasa | هَنْدَسَةٌ | ingénierie, géométrie | n | A2 | handasa | - | دَرَسَ أَخِي الْهَنْدَسَةَ الْمَدَنِيَّةَ. | Mon frère a étudié le génie civil.
 ar:frequence:sail | سَائِلٌ | liquide | n | A2 | sāʾil | سَوَائِلُ | الْمَاءُ سَائِلٌ لَا لَوْنَ لَهُ. | L'eau est un liquide sans couleur.
 ar:frequence:daght | ضَغْطٌ | pression, tension | n | A2 | ḍaghṭ | ضُغُوطٌ | ضَغْطُ الدَّمِ عِنْدَ جَدِّي مُرْتَفِعٌ. | La tension de mon grand-père est élevée.
 ar:frequence:tasnif | تَصْنِيفٌ | classement | n | A2 | taṣnīf | تَصْنِيفَاتٌ | تَصْنِيفُ الْكُتُبِ فِي الْمَكْتَبَةِ سَهْلٌ. | Le classement des livres à la bibliothèque est facile.
 ar:frequence:ihsa | إِحْصَاءٌ | statistique, recensement | n | A2 | iḥṣāʾ | إِحْصَاءَاتٌ | يَنْشُرُ الْمَرْكَزُ إِحْصَاءً جَدِيدًا كُلَّ سَنَةٍ. | Le centre publie une nouvelle statistique chaque année.
-ar:frequence:ali | آلِيٌّ | automatique, mécanique | adj | A2 | ālī | آلِيَّةٌ · آلِيُّونَ | يَعْمَلُ هٰذَا الْبَابُ بِشَكْلٍ آلِيٍّ. | Cette porte fonctionne de façon automatique.
-ar:frequence:taqni | تَقْنِيٌّ | technique | adj | A2 | taqnī | تَقْنِيَّةٌ · تَقْنِيُّونَ | قَدَّمَ الْمُهَنْدِسُ شَرْحًا تَقْنِيًّا لِلْمَشْرُوعِ. | L'ingénieur a présenté une explication technique du projet.
+ar:frequence:ali | آلِيٌّ | automatique, mécanique | adj | A2 | ālī | آلِيَّةٌ | يَعْمَلُ هٰذَا الْبَابُ بِشَكْلٍ آلِيٍّ. | Cette porte fonctionne de façon automatique.
+ar:frequence:taqni | تَقْنِيٌّ | technique | adj | A2 | taqnī | تَقْنِيَّةٌ | قَدَّمَ الْمُهَنْدِسُ شَرْحًا تَقْنِيًّا لِلْمَشْرُوعِ. | L'ingénieur a présenté une explication technique du projet.
 ar:frequence:bahith | بَاحِثٌ | chercheur | n | A2 | bāḥith | بَاحِثُونَ | يَعْمَلُ الْبَاحِثُ فِي مَخْبَرِ الْجَامِعَةِ. | Le chercheur travaille dans le laboratoire de l'université.
 ar:frequence:zahira | ظَاهِرَةٌ | phénomène | n | A2 | ẓāhira | ظَوَاهِرُ | الْجَفَافُ ظَاهِرَةٌ طَبِيعِيَّةٌ. | La sécheresse est un phénomène naturel.
 ar:sciences:hasub-mahmul | حَاسُوبٌ مَحْمُولٌ | ordinateur portable | n | A2 | ḥāsūb maḥmūl | حَوَاسِيبُ مَحْمُولَةٌ | أَحْمِلُ حَاسُوبِي الْمَحْمُولَ إِلَى الْجَامِعَةِ. | J'emporte mon ordinateur portable à l'université.
@@ -30,11 +30,11 @@ ar:sciences:bahatha | بَحَثَ | chercher, faire des recherches | v | B1 | b
 ar:sciences:natija | نَتِيجَةٌ | résultat, conséquence | n | B1 | natīja | نَتَائِجُ | كَانَتْ نَتِيجَةُ التَّجْرِبَةِ دَقِيقَةً. | Le résultat de l'expérience était précis.
 ar:sciences:tajriba | تَجْرِبَةٌ | expérience, essai | n | B1 | tajriba | تَجَارِبُ | أَجْرَى الْعَالِمُ تَجْرِبَةً فِي الْمُخْتَبَرِ. | Le savant a mené une expérience au laboratoire.
 ar:sciences:marifa | مَعْرِفَةٌ | connaissance | n | B1 | maʿrifa | - | الْمَعْرِفَةُ تَزِيدُ بِالْقِرَاءَةِ. | La connaissance s'accroît par la lecture.
-ar:sciences:ilmi | عِلْمِيٌّ | scientifique | adj | B1 | ʿilmī | عِلْمِيَّةٌ · عِلْمِيُّونَ | قَرَأْتُ كِتَابًا عِلْمِيًّا مُمْتِعًا. | J'ai lu un livre scientifique passionnant.
+ar:sciences:ilmi | عِلْمِيٌّ | scientifique | adj | B1 | ʿilmī | عِلْمِيَّةٌ | قَرَأْتُ كِتَابًا عِلْمِيًّا مُمْتِعًا. | J'ai lu un livre scientifique passionnant.
 ar:sciences:taqa | طَاقَةٌ | énergie | n | B1 | ṭāqa | طَاقَاتٌ | تُعْطِينَا الشَّمْسُ طَاقَةً كَبِيرَةً. | Le soleil nous donne une grande énergie.
 ar:sciences:daw | ضَوْءٌ | lumière | n | B1 | ḍawʾ | أَضْوَاءٌ | سُرْعَةُ الضَّوْءِ كَبِيرَةٌ جِدًّا. | La vitesse de la lumière est très grande.
 ar:sciences:fizya | فِيزْيَاءُ | physique | n | B1 | fīzyāʾ | - | تُدَرِّسُ الْمُعَلِّمَةُ الْفِيزْيَاءَ. | L'enseignante enseigne la physique.
-ar:sciences:kimiya | كِيمْيَاءُ | chimie | n | B1 | kīmiyāʾ | - | الْكِيمْيَاءُ عِلْمٌ مُمْتِعٌ. | La chimie est une science passionnante.
+ar:sciences:kimiya | كِيمْيَاءُ | chimie | n | B1 | kīmyāʾ | - | الْكِيمْيَاءُ عِلْمٌ مُمْتِعٌ. | La chimie est une science passionnante.
 ar:sciences:kahraba | كَهْرَبَاءُ | électricité | n | B1 | kahrabāʾ | - | اِنْقَطَعَتِ الْكَهْرَبَاءُ لَيْلًا. | Le courant a été coupé la nuit.
 ar:sciences:ala | آلَةٌ | machine, appareil | n | B1 | āla | آلَاتٌ | تَعْمَلُ هٰذِهِ الْآلَةُ بِالْكَهْرَبَاءِ. | Cette machine fonctionne à l'électricité.
 ar:sciences:kawkab | كَوْكَبٌ | planète | n | B1 | kawkab | كَوَاكِبُ | الْأَرْضُ كَوْكَبٌ يَدُورُ حَوْلَ الشَّمْسِ. | La Terre est une planète qui tourne autour du soleil.
@@ -72,7 +72,7 @@ ar:sciences:darb-at-tabbana | دَرْبُ التَّبَّانَةِ | Voie lac
 ar:sciences:makkuk-fadai | مَكُّوكٌ فَضَائِيٌّ | navette spatiale | n | B1 | makkūk faḍāʾī | مَكُّوكَاتٌ فَضَائِيَّةٌ | أَقْلَعَ الْمَكُّوكُ الْفَضَائِيُّ مِنَ الْقَاعِدَةِ. | La navette spatiale a décollé de la base.
 ar:sciences:marid-ilmi | مَعْرِضٌ عِلْمِيٌّ | salon des sciences, exposition scientifique | n | B1 | maʿriḍ ʿilmī | مَعَارِضُ عِلْمِيَّةٌ | شَارَكَتْ مَدْرَسَتُنَا فِي مَعْرِضٍ عِلْمِيٍّ. | Notre école a participé à un salon des sciences.
 ar:sciences:rasm-takhtiti | رَسْمٌ تَخْطِيطِيٌّ | schéma | n | B1 | rasm takhṭīṭī | رُسُومٌ تَخْطِيطِيَّةٌ | رَسَمَ الْمُعَلِّمُ رَسْمًا تَخْطِيطِيًّا لِلْخَلِيَّةِ. | Le professeur a dessiné un schéma de la cellule.
-ar:sciences:diyud | دِيُودٌ | diode, LED | n | B1 | diyūd | دِيُودَاتٌ | يُضِيءُ الدِّيُودُ الصَّغِيرُ عِنْدَ مُرُورِ التَّيَّارِ. | La petite diode s'allume quand le courant passe.
+ar:sciences:diyud | دِيُودٌ | diode | n | B1 | diyūd | دِيُودَاتٌ | يُضِيءُ الدِّيُودُ الصَّغِيرُ عِنْدَ مُرُورِ التَّيَّارِ. | La petite diode s'allume quand le courant passe.
 ar:sciences:jaizat-nubil | جَائِزَةُ نُوبِلَ | prix Nobel | n | B1 | jāʾizat nūbil | جَوَائِزُ نُوبِلَ | حَصَلَ الْعَالِمُ عَلَى جَائِزَةِ نُوبِلَ فِي الْفِيزْيَاءِ. | Le savant a reçu le prix Nobel de physique.
 ar:sciences:tiknulujiyy | تِكْنُولُوجِيٌّ | technologique | adj | B1 | tiknūlūjī | تِكْنُولُوجِيَّةٌ | يَعِيشُ الْعَالَمُ ثَوْرَةً تِكْنُولُوجِيَّةً كَبِيرَةً. | Le monde vit une grande révolution technologique.
 ar:sciences:bulututh | بُلُوتُوثُ | Bluetooth | n | B1 | bulūtūth | - | وَصَلْتُ السَّمَّاعَةَ بِالْهَاتِفِ عَبْرَ بُلُوتُوثَ. | J'ai connecté les écouteurs au téléphone par Bluetooth.
@@ -94,7 +94,7 @@ ar:sciences:liqah | لِقَاحٌ | vaccin | n | B2 | liqāḥ | - | يَحْم
 ar:sciences:jadhibiyya | جَاذِبِيَّةٌ | gravité, attraction ; charme, attrait ; gravitation | n | B2 | jādhibiyya | - | تَجْذِبُ الْجَاذِبِيَّةُ الْأَشْيَاءَ إِلَى الْأَرْضِ. | La gravité attire les objets vers la Terre.
 ar:frequence:muadala | مُعَادَلَةٌ | équation | n | B2 | muʿādala | مُعَادَلَاتٌ | حَلَّ التِّلْمِيذُ الْمُعَادَلَةَ عَلَى السَّبُّورَةِ. | L'élève a résolu l'équation au tableau.
 ar:frequence:shua | شُعَاعٌ | rayon | n | B2 | shuʿāʿ | أَشِعَّةٌ | دَخَلَ شُعَاعُ الشَّمْسِ مِنَ النَّافِذَةِ. | Un rayon de soleil est entré par la fenêtre.
-ar:frequence:madar | مَدَارٌ | orbite, axe | n | B2 | madār | مَدَارَاتٌ | تَدُورُ الْأَرْضُ فِي مَدَارِهَا حَوْلَ الشَّمْسِ. | La Terre tourne sur son orbite autour du soleil.
+ar:frequence:madar | مَدَارٌ | orbite, tropique | n | B2 | madār | مَدَارَاتٌ | تَدُورُ الْأَرْضُ فِي مَدَارِهَا حَوْلَ الشَّمْسِ. | La Terre tourne sur son orbite autour du soleil.
 ar:frequence:haykal | هَيْكَلٌ | structure, squelette | n | B2 | haykal | هَيَاكِلُ | هَيْكَلُ الْبِنَاءِ مِنَ الْحَدِيدِ. | La structure du bâtiment est en fer.
 ar:frequence:muktashif | مُكْتَشِفٌ | découvreur | n | B2 | muktashif | مُكْتَشِفُونَ | كَانَ الْمُكْتَشِفُ أَوَّلَ مَنْ رَأَى الْجَزِيرَةَ. | Le découvreur fut le premier à voir l'île.
 ar:frequence:mukhtari | مُخْتَرِعٌ | inventeur | n | B2 | mukhtariʿ | مُخْتَرِعُونَ | صَنَعَ الْمُخْتَرِعُ آلَةً جَدِيدَةً. | L'inventeur a fabriqué une nouvelle machine.
@@ -159,8 +159,8 @@ ar:sciences:aluminyum | أَلُومِنْيُومٌ | aluminium | n | B2 | alū
 ar:sciences:nuskha-ihtiyatiyya | نُسْخَةٌ احْتِيَاطِيَّةٌ | sauvegarde | n | B2 | nuskha iḥtiyāṭiyya | نُسَخٌ احْتِيَاطِيَّةٌ | اِحْتَفَظْتُ بِنُسْخَةٍ احْتِيَاطِيَّةٍ مِنَ الْمِلَفَّاتِ. | J'ai gardé une sauvegarde des fichiers.
 ar:sciences:mufaddala | مُفَضَّلَةٌ | favoris, marque-page | n | B2 | mufaḍḍala | - | أَضَفْتُ الْمَوْقِعَ إِلَى الْمُفَضَّلَةِ. | J'ai ajouté le site aux favoris.
 ar:sciences:muashshir-al-fara | مُؤَشِّرُ الْفَأْرَةِ | curseur | n | B2 | muʾashshir al-faʾra | مُؤَشِّرَاتُ الْفَأْرَةِ | تَحَرَّكَ مُؤَشِّرُ الْفَأْرَةِ إِلَى الزَّاوِيَةِ. | Le curseur de la souris s'est déplacé vers le coin.
-ar:sciences:fada-iliktruni | فَضَاءٌ إِلِكْتُرُونِيٌّ | cyberespace | n | B2 | faḍāʾ iliktrūnī | - | يَقْضِي الشَّبَابُ وَقْتًا طَوِيلًا فِي الْفَضَاءِ الْإِلِكْتُرُونِيِّ. | Les jeunes passent beaucoup de temps dans le cyberespace.
-ar:sciences:iliktruni | إِلِكْتُرُونِيٌّ | électronique | adj | B2 | iliktrūnī | إِلِكْتُرُونِيَّةٌ | أَدْفَعُ الْفَوَاتِيرَ بِطَرِيقَةٍ إِلِكْتُرُونِيَّةٍ. | Je paie les factures par voie électronique.
+ar:sciences:fada-iliktruni | فَضَاءٌ إِلِكْتُرُونِيٌّ | cyberespace | n | B2 | faḍāʾ ilikturūnī | - | يَقْضِي الشَّبَابُ وَقْتًا طَوِيلًا فِي الْفَضَاءِ الْإِلِكْتُرُونِيِّ. | Les jeunes passent beaucoup de temps dans le cyberespace.
+ar:sciences:iliktruni | إِلِكْتُرُونِيٌّ | électronique | adj | B2 | ilikturūnī | إِلِكْتُرُونِيَّةٌ | أَدْفَعُ الْفَوَاتِيرَ بِطَرِيقَةٍ إِلِكْتُرُونِيَّةٍ. | Je paie les factures par voie électronique.
 ar:sciences:qurs-sulb | قُرْصٌ صُلْبٌ | disque dur | n | B2 | qurṣ ṣulb | أَقْرَاصٌ صُلْبَةٌ | تَعَطَّلَ الْقُرْصُ الصُّلْبُ فَضَاعَتِ الْمِلَفَّاتُ. | Le disque dur est tombé en panne et les fichiers ont été perdus.
 ar:sciences:hajin | هَجِينٌ | hybride | adj | B2 | hajīn | هَجِينَةٌ · هُجُنٌ | اِشْتَرَى أَبِي سَيَّارَةً هَجِينَةً. | Mon père a acheté une voiture hybride.
 ar:sciences:tafauli | تَفَاعُلِيٌّ | interactif | adj | B2 | tafāʿulī | تَفَاعُلِيَّةٌ | يَتَعَلَّمُ الْأَطْفَالُ بِاللَّوْحِ التَّفَاعُلِيِّ. | Les enfants apprennent avec le tableau interactif.
@@ -173,7 +173,7 @@ ar:sciences:muwajjih | مُوَجِّهٌ | routeur ; mentor | n | B2 | muwajjih
 ar:sciences:tasjil-dukhul | تَسْجِيلُ دُخُولٍ | connexion, ouverture de session | n | B2 | tasjīl dukhūl | - | يَتَطَلَّبُ الْمَوْقِعُ تَسْجِيلَ دُخُولٍ أَوَّلًا. | Le site exige d'abord une connexion.
 ar:sciences:kalima-miftahiyya | كَلِمَةٌ مِفْتَاحِيَّةٌ | mot-clé | n | B2 | kalima miftāḥiyya | كَلِمَاتٌ مِفْتَاحِيَّةٌ | اُكْتُبْ كَلِمَةً مِفْتَاحِيَّةً فِي الْبَحْثِ. | Écris un mot-clé dans la recherche.
 ar:sciences:shasha-lamsiyya | شَاشَةٌ لَمْسِيَّةٌ | écran tactile | n | B2 | shāsha lamsiyya | شَاشَاتٌ لَمْسِيَّةٌ | شَاشَةُ هَاتِفِي لَمْسِيَّةٌ وَحَسَّاسَةٌ. | L'écran de mon téléphone est tactile et sensible.
-ar:sciences:shariha-iliktruniyya | شَرِيحَةٌ إِلِكْتُرُونِيَّةٌ | puce électronique | n | B2 | sharīḥa iliktrūniyya | شَرَائِحُ إِلِكْتُرُونِيَّةٌ | تَحْتَوِي الْبِطَاقَةُ عَلَى شَرِيحَةٍ إِلِكْتُرُونِيَّةٍ صَغِيرَةٍ. | La carte contient une petite puce électronique.
+ar:sciences:shariha-iliktruniyya | شَرِيحَةٌ إِلِكْتُرُونِيَّةٌ | puce électronique | n | B2 | sharīḥa ilikturūniyya | شَرَائِحُ إِلِكْتُرُونِيَّةٌ | تَحْتَوِي الْبِطَاقَةُ عَلَى شَرِيحَةٍ إِلِكْتُرُونِيَّةٍ صَغِيرَةٍ. | La carte contient une petite puce électronique.
 ar:sciences:ghisha-khalawi | غِشَاءٌ خَلَوِيٌّ | membrane cellulaire | n | B2 | ghishāʾ khalawī | أَغْشِيَةٌ خَلَوِيَّةٌ | يُحِيطُ الْغِشَاءُ الْخَلَوِيُّ بِالْخَلِيَّةِ. | La membrane cellulaire entoure la cellule.
 ar:sciences:jihaz-tanasuli | جِهَازٌ تَنَاسُلِيٌّ | appareil reproducteur | n | B2 | jihāz tanāsulī | أَجْهِزَةٌ تَنَاسُلِيَّةٌ | دَرَسْنَا الْجِهَازَ التَّنَاسُلِيَّ فِي دَرْسِ الْأَحْيَاءِ. | Nous avons étudié l'appareil reproducteur en cours de biologie.
 ar:sciences:lafaqari | لَافَقَارِيٌّ | invertébré | n | B2 | lāfaqārī | لَافَقَارِيَّاتٌ | الْأُخْطُبُوطُ حَيَوَانٌ لَافَقَارِيٌّ. | La pieuvre est un animal invertébré.
@@ -200,7 +200,7 @@ ar:sciences:aada-intaja | أَعَادَ إِنْتَاجَ | reproduire (refair
 ar:sciences:amuniya | أَمُونِيَا | ammoniaque, ammoniac | n | B2 | amūniyā | - | رَائِحَةُ الْأَمُونِيَا قَوِيَّةٌ وَمُزْعِجَةٌ. | L'odeur de l'ammoniaque est forte et désagréable.
 ar:sciences:ali-at-tiqniyya | عَالِي التِّقْنِيَّةِ | de pointe, high-tech | adj | B2 | ʿālī at-tiqniyya | عَالِيَةُ التِّقْنِيَّةِ | تَسْتَخْدِمُ الشَّرِكَةُ أَجْهِزَةً عَالِيَةَ التِّقْنِيَّةِ. | L'entreprise utilise des appareils de pointe.
 ar:sciences:tiranzistur | تِرَانْزِسْتُورٌ | transistor | n | B2 | tirānzistūr | تِرَانْزِسْتُورَاتٌ | يَحْتَوِي الْحَاسُوبُ عَلَى مَلَايِينِ التِّرَانْزِسْتُورَاتِ. | L'ordinateur contient des millions de transistors.
-ar:sciences:tahyia | تَهْيِئَةٌ | configuration, paramétrage | n | B2 | tahyiʾa | تَهْيِئَاتٌ | تَحْتَاجُ تَهْيِئَةُ الْجِهَازِ إِلَى بَعْضِ الْوَقْتِ. | La configuration de l'appareil demande un peu de temps.
+ar:sciences:tahyia | تَهْيِئَةٌ | préparation, initialisation, configuration | n | B2 | tahyiʾa | تَهْيِئَاتٌ | تَحْتَاجُ تَهْيِئَةُ الْجِهَازِ إِلَى بَعْضِ الْوَقْتِ. | La configuration de l'appareil demande un peu de temps.
 ar:sciences:waraq-abbad-ash-shams | وَرَقُ عَبَّادِ الشَّمْسِ | papier de tournesol | n | B2 | waraq ʿabbād ash-shams | - | تَغَيَّرَ لَوْنُ وَرَقِ عَبَّادِ الشَّمْسِ فِي الْحَمْضِ. | La couleur du papier de tournesol a changé dans l'acide.
 ar:sciences:lafilizz | لَافِلِزٌّ | non-métal | n | B2 | lāfilizz | لَافِلِزَّاتٌ | الْأُكْسِجِينُ لَافِلِزٌّ غَازِيٌّ. | L'oxygène est un non-métal gazeux.
 ar:sciences:dinamu | دِينَامُو | dynamo | n | B2 | dīnāmū | دِينَامُوَاتٌ | يُوَلِّدُ الدِّينَامُو الْكَهْرَبَاءَ مِنَ الْحَرَكَةِ. | La dynamo produit de l'électricité à partir du mouvement.
@@ -221,7 +221,7 @@ ar:sciences:tanqib-al-bayanat | تَنْقِيبُ الْبَيَانَاتِ | 
 ar:sciences:muwallid | مُوَلِّدٌ | générateur, alternateur | n | C1 | muwallid | مُوَلِّدَاتٌ | يُنْتِجُ الْمُوَلِّدُ الْكَهْرَبَاءَ. | Le générateur produit de l'électricité.
 ar:sciences:markaz-bayanat | مَرْكَزُ بَيَانَاتٍ | centre de données | n | C1 | markaz bayānāt | مَرَاكِزُ بَيَانَاتٍ | تُخَزِّنُ الشَّرِكَةُ مَلَفَّاتِهَا فِي مَرْكَزِ بَيَانَاتٍ. | L'entreprise stocke ses fichiers dans un centre de données.
 ar:sciences:kashf | كَشْفٌ | détection, découverte | n | C1 | kashf | كُشُوفٌ | سَاعَدَ الْكَشْفُ الْمُبَكِّرُ عَلَى إِنْقَاذِ الْمَرِيضِ. | La détection précoce a aidé à sauver le malade.
-ar:sciences:iliktrun | إِلِكْتُرُونٌ | électron | n | C1 | iliktrūn | إِلِكْتُرُونَاتٌ | يَدُورُ الْإِلِكْتُرُونُ حَوْلَ النَّوَاةِ. | L'électron tourne autour du noyau.
+ar:sciences:iliktrun | إِلِكْتُرُونٌ | électron | n | C1 | ilikturūn | إِلِكْتُرُونَاتٌ | يَدُورُ الْإِلِكْتُرُونُ حَوْلَ النَّوَاةِ. | L'électron tourne autour du noyau.
 ar:sciences:amn-saybarani | أَمْنٌ سَيْبَرَانِيٌّ | cybersécurité | n | C1 | amn saybarānī | - | تَهْتَمُّ الْمُؤَسَّسَاتُ بِالْأَمْنِ السَّيْبَرَانِيِّ. | Les institutions se soucient de la cybersécurité.
 ar:sciences:ihtikak | اِحْتِكَاكٌ | frottement, friction | n | C1 | iḥtikāk | - | يُقَلِّلُ الزَّيْتُ الِاحْتِكَاكَ بَيْنَ الْقِطَعِ. | L'huile réduit le frottement entre les pièces.
 ar:sciences:majmua-dabita | مَجْمُوعَةٌ ضَابِطَةٌ | groupe témoin | n | C1 | majmūʿa ḍābiṭa | مَجْمُوعَاتٌ ضَابِطَةٌ | قَارَنَ الْبَاحِثُ بَيْنَ الْمَجْمُوعَةِ الضَّابِطَةِ وَالْمَجْمُوعَةِ التَّجْرِيبِيَّةِ. | Le chercheur a comparé le groupe témoin au groupe expérimental.
@@ -250,7 +250,7 @@ ar:sciences:kalsiyum | كَالْسِيُومٌ | calcium | n | C1 | kālsiyūm 
 ar:sciences:butasiyum | بُوتَاسِيُومٌ | potassium | n | C1 | būtāsiyūm | - | تَحْتَوِي الْمَوْزَةُ عَلَى الْبُوتَاسِيُومِ. | La banane contient du potassium.
 ar:sciences:nikil | نِيكِلٌ | nickel | n | C1 | nīkil | - | صُنِعَتِ الْعُمْلَةُ مِنَ النِّيكِلِ. | La pièce est faite de nickel.
 ar:sciences:kulur | كُلُورٌ | chlore | n | C1 | kulūr | - | يُضَافُ الْكُلُورُ إِلَى مَاءِ الْمَسْبَحِ. | On ajoute du chlore à l'eau de la piscine.
-ar:sciences:muwassil | مُوَصِّلٌ | connecteur, conducteur | n | C1 | muwaṣṣil | مُوَصِّلَاتٌ | النُّحَاسُ مُوَصِّلٌ جَيِّدٌ لِلْكَهْرَبَاءِ. | Le cuivre est un bon conducteur d'électricité.
+ar:sciences:muwassil | مُوَصِّلٌ | conducteur, connecteur | n | C1 | muwaṣṣil | مُوَصِّلَاتٌ | النُّحَاسُ مُوَصِّلٌ جَيِّدٌ لِلْكَهْرَبَاءِ. | Le cuivre est un bon conducteur d'électricité.
 ar:sciences:ulum-al-hayah | عُلُومُ الْحَيَاةِ | sciences de la vie | n | C1 | ʿulūm al-ḥayāh | - | تَجْمَعُ عُلُومُ الْحَيَاةِ الْأَحْيَاءَ وَالطِّبَّ. | Les sciences de la vie réunissent la biologie et la médecine.
 ar:sciences:hajm-ayyina | حَجْمُ عَيِّنَةٍ | taille de l'échantillon | n | C1 | ḥajm ʿayyina | - | كُلَّمَا كَبُرَ حَجْمُ الْعَيِّنَةِ زَادَتْ دِقَّةُ النَّتَائِجِ. | Plus l'échantillon est grand, plus les résultats sont précis.
 ar:sciences:tiqniyyat-an-nanu | تِقْنِيَّةُ النَّانُو | nanotechnologie | n | C1 | tiqniyyat an-nānū | - | تُسْتَخْدَمُ تِقْنِيَّةُ النَّانُو فِي الطِّبِّ. | La nanotechnologie est utilisée en médecine.
@@ -294,7 +294,7 @@ ar:sciences:asbastus | أَسْبَسْتُوسٌ | amiante | n | C1 | asbastūs
 ar:sciences:nitrat | نِتْرَاتٌ | nitrate | n | C1 | nitrāt | - | تُلَوِّثُ النِّتْرَاتُ الْمِيَاهَ الْجَوْفِيَّةَ. | Les nitrates polluent les eaux souterraines.
 ar:sciences:fusfat | فُوسْفَاتٌ | phosphate | n | C1 | fūsfāt | - | يُسْتَخْرَجُ الْفُوسْفَاتُ مِنْ مَنَاجِمِ الْمَغْرِبِ. | Le phosphate est extrait des mines du Maroc.
 ar:sciences:jinum | جِينُومٌ | génome | n | C1 | jīnūm | جِينُومَاتٌ | فَكَّ الْعُلَمَاءُ شِفْرَةَ الْجِينُومِ الْبَشَرِيِّ. | Les scientifiques ont déchiffré le code du génome humain.
-ar:sciences:naqqaha | نَقَّحَ | réviser, corriger (un texte, un programme) ; retoucher, réviser (un texte) | v | C1 | naqqaḥa | يُنَقِّحُ · تَنْقِيحٌ | نَقَّحَ الْمُبَرْمِجُ الشِّفْرَةَ حَتَّى اخْتَفَتِ الْأَخْطَاءُ. | Le programmeur a corrigé le code jusqu'à ce que les erreurs disparaissent.
+ar:sciences:naqqaha | نَقَّحَ | réviser, corriger (un texte, un programme) ; retoucher | v | C1 | naqqaḥa | يُنَقِّحُ · تَنْقِيحٌ | نَقَّحَ الْمُبَرْمِجُ الشِّفْرَةَ حَتَّى اخْتَفَتِ الْأَخْطَاءُ. | Le programmeur a corrigé le code jusqu'à ce que les erreurs disparaissent.
 ar:sciences:shaffara | شَفَّرَ | chiffrer, crypter | v | C1 | shaffara | يُشَفِّرُ · تَشْفِيرٌ | شَفَّرَ الْبَرْنَامَجُ الرِّسَالَةَ قَبْلَ إِرْسَالِهَا. | Le programme a chiffré le message avant de l'envoyer.
 ar:sciences:khaliyya-jidhiyya | خَلِيَّةٌ جِذْعِيَّةٌ | cellule souche | n | C1 | khaliyya jidhʿiyya | خَلَايَا جِذْعِيَّةٌ | تُسْتَعْمَلُ الْخَلِيَّةُ الْجِذْعِيَّةُ فِي عِلَاجِ بَعْضِ الْأَمْرَاضِ. | La cellule souche est utilisée dans le traitement de certaines maladies.
 ar:sciences:tafra-ilmiyya | طَفْرَةٌ عِلْمِيَّةٌ | percée, avancée scientifique | n | C1 | ṭafra ʿilmiyya | طَفَرَاتٌ عِلْمِيَّةٌ | حَقَّقَ الْأَطِبَّاءُ طَفْرَةً عِلْمِيَّةً فِي عِلَاجِ السَّرَطَانِ. | Les médecins ont réalisé une percée scientifique dans le traitement du cancer.
@@ -346,10 +346,10 @@ ar:sciences:haydurulikiyy | هَيْدُرُولِيكِيٌّ | hydraulique | a
 ar:sciences:ashia-taht-al-hamra | أَشِعَّةٌ تَحْتَ الْحَمْرَاءِ | rayons infrarouges, infrarouge | n | C1 | ashiʿʿa taḥt al-ḥamrāʾ | - | تَلْتَقِطُ الْكَامِيرَا الْأَشِعَّةَ تَحْتَ الْحَمْرَاءِ فِي الظَّلَامِ. | La caméra capte les rayons infrarouges dans l'obscurité.
 ar:sciences:imtisas | اِمْتِصَاصٌ | absorption | n | C1 | imtiṣāṣ | - | تَقُومُ الْجُذُورُ بِامْتِصَاصِ الْمَاءِ مِنَ التُّرْبَةِ. | Les racines absorbent l'eau du sol.
 ar:sciences:kharsin | خَارْصِينٌ | zinc | n | C1 | khārṣīn | - | يُسْتَعْمَلُ الْخَارْصِينُ لِحِمَايَةِ الْحَدِيدِ مِنَ الصَّدَأِ. | Le zinc sert à protéger le fer de la rouille.
-ar:sciences:mutataffir | مُتَطَفِّرٌ | mutant | n | C1 | mutaṭaffir | مُتَطَفِّرُونَ | ظَهَرَتْ فِي الْمُخْتَبَرِ ذُبَابَةٌ مُتَطَفِّرَةٌ. | Une mouche mutante est apparue au laboratoire.
+ar:sciences:mutataffir | مُتَطَفِّرٌ | mutant | n | C1 | mutaṭaffir | مُتَطَفِّرَاتٌ | ظَهَرَتْ فِي الْمُخْتَبَرِ ذُبَابَةٌ مُتَطَفِّرَةٌ. | Une mouche mutante est apparue au laboratoire.
 ar:sciences:ard-an-nitaq | عَرْضُ النِّطَاقِ | bande passante | n | C1 | ʿarḍ an-niṭāq | - | يَحْتَاجُ الْبَثُّ الْمُبَاشِرُ إِلَى عَرْضِ نِطَاقٍ كَبِيرٍ. | La diffusion en direct nécessite une grande bande passante.
 ar:sciences:ittisaliyya | اِتِّصَالِيَّةٌ | connectivité | n | C1 | ittiṣāliyya | - | تَحْتَاجُ الْقُرَى الْبَعِيدَةُ إِلَى اتِّصَالِيَّةٍ أَفْضَلَ. | Les villages éloignés ont besoin d'une meilleure connectivité.
-ar:sciences:lithyum | لِيثْيُومٌ | lithium | n | C1 | lithyūm | - | تُصْنَعُ بَطَّارِيَّاتُ الْهَوَاتِفِ مِنَ اللِّيثْيُومِ. | Les batteries des téléphones sont fabriquées à partir de lithium.
+ar:sciences:lithyum | لِيثْيُومٌ | lithium | n | C1 | līthyūm | - | تُصْنَعُ بَطَّارِيَّاتُ الْهَوَاتِفِ مِنَ اللِّيثْيُومِ. | Les batteries des téléphones sont fabriquées à partir de lithium.
 ar:sciences:titaniyum | تِيتَانِيُومٌ | titane | n | C1 | tītāniyūm | - | خَاتَمُ التِّيتَانِيُومِ خَفِيفٌ وَقَوِيٌّ. | La bague en titane est légère et solide.
 ar:sciences:falakiyy | فَلَكِيٌّ | astronomique | adj | C1 | falakī | فَلَكِيَّةٌ | بَلَغَ ثَمَنُ السَّيَّارَةِ رَقَمًا فَلَكِيًّا. | Le prix de la voiture a atteint un chiffre astronomique.
 ar:sciences:barnamaj-khabith | بَرْنَامَجٌ خَبِيثٌ | logiciel malveillant | n | C1 | barnāmaj khabīth | بَرَامِجُ خَبِيثَةٌ | سَرَقَ الْبَرْنَامَجُ الْخَبِيثُ كَلِمَاتِ الْمُرُورِ. | Le logiciel malveillant a volé les mots de passe.
@@ -420,16 +420,16 @@ ar:sciences:murajaat-aqran | مُرَاجَعَةُ أَقْرَانٍ | évalua
 ar:sciences:sunar | سُونَارٌ | sonar | n | C2 | sūnār | - | تَسْتَخْدِمُ الْغَوَّاصَةُ السُّونَارَ لِرَصْدِ الْأَعْمَاقِ. | Le sous-marin utilise le sonar pour sonder les profondeurs.
 ar:sciences:fatil | فَتِيلٌ | filament, mèche | n | C2 | fatīl | فَتَائِلُ | يُضِيءُ الْفَتِيلُ الْمَعْدِنِيُّ دَاخِلَ الْمِصْبَاحِ الْقَدِيمِ. | Le filament métallique éclaire l'intérieur de la vieille ampoule.
 ar:sciences:qutbiyya | قُطْبِيَّةٌ | polarité | n | C2 | quṭbiyya | - | تَخْتَلِفُ قُطْبِيَّةُ الْمِغْنَاطِيسِ بَيْنَ طَرَفَيْهِ. | La polarité de l'aimant diffère entre ses deux extrémités.
-ar:sciences:mutawahhij | مُتَوَهِّجٌ | incandescent | adj | C2 | mutawahhij | مُتَوَهِّجَةٌ · مُتَوَهِّجُونَ | أَخْرَجَ الْحَدَّادُ قِطْعَةَ حَدِيدٍ مُتَوَهِّجَةً. | Le forgeron a sorti un morceau de fer incandescent.
+ar:sciences:mutawahhij | مُتَوَهِّجٌ | incandescent | adj | C2 | mutawahhij | مُتَوَهِّجَةٌ | أَخْرَجَ الْحَدَّادُ قِطْعَةَ حَدِيدٍ مُتَوَهِّجَةً. | Le forgeron a sorti un morceau de fer incandescent.
 ar:sciences:ghayr-qabil-li-dh-dhawaban | غَيْرُ قَابِلٍ لِلذَّوَبَانِ | insoluble | adj | C2 | ghayr qābil li-dh-dhawabān | غَيْرُ قَابِلَةٍ لِلذَّوَبَانِ | الزَّيْتُ غَيْرُ قَابِلٍ لِلذَّوَبَانِ فِي الْمَاءِ. | L'huile est insoluble dans l'eau.
 ar:sciences:mudhab | مُذَابٌ | dissous, fondu | adj | C2 | mudhāb | مُذَابَةٌ | السُّكَّرُ مُذَابٌ فِي الشَّايِ. | Le sucre est dissous dans le thé.
 ar:sciences:bulutunyum | بُلُوتُونْيُومٌ | plutonium | n | C2 | bulūtūnyūm | - | يَتَكَوَّنُ الْبُلُوتُونْيُومُ دَاخِلَ الْمُفَاعِلَاتِ النَّوَوِيَّةِ. | Le plutonium se forme à l'intérieur des réacteurs nucléaires.
 ar:sciences:ithanul | إِيثَانُولٌ | éthanol | n | C2 | īthānūl | - | يُضَافُ الْإِيثَانُولُ إِلَى بَعْضِ أَنْوَاعِ الْوَقُودِ. | On ajoute de l'éthanol à certains carburants.
 ar:sciences:hidrukarbun | هِيدْرُوكَرْبُونٌ | hydrocarbure | n | C2 | hīdrūkarbūn | هِيدْرُوكَرْبُونَاتٌ | يَتَكَوَّنُ النَّفْطُ مِنْ هِيدْرُوكَرْبُونَاتٍ كَثِيرَةٍ. | Le pétrole est composé de nombreux hydrocarbures.
-ar:sciences:uktan | أُوكْتَانٌ | octane | n | C2 | uktān | - | يَرْتَفِعُ رَقْمُ الْأُوكْتَانِ فِي الْبَنْزِينِ الْجَيِّدِ. | L'indice d'octane est élevé dans une bonne essence.
+ar:sciences:uktan | أُوكْتَانٌ | octane | n | C2 | ūktān | - | يَرْتَفِعُ رَقْمُ الْأُوكْتَانِ فِي الْبَنْزِينِ الْجَيِّدِ. | L'indice d'octane est élevé dans une bonne essence.
 ar:sciences:rasm-al-kharait | رَسْمُ الْخَرَائِطِ | cartographie | n | C2 | rasm al-kharāʾiṭ | - | بَرَعَ الْعَرَبُ فِي رَسْمِ الْخَرَائِطِ. | Les Arabes ont excellé dans la cartographie.
 ar:sciences:bugh | بُوغٌ | spore | n | C2 | būgh | أَبْوَاغٌ | تَنْشُرُ الْفُطْرِيَّاتُ أَبْوَاغَهَا فِي الْهَوَاءِ. | Les champignons répandent leurs spores dans l'air.
-ar:sciences:takathur | تَكَاثُرٌ | prolifération | n | C2 | takāthur | - | يُسَبِّبُ الْمَاءُ الرَّاكِدُ تَكَاثُرَ الْبَعُوضِ. | L'eau stagnante provoque la prolifération des moustiques.
+ar:sciences:takathur | تَكَاثُرٌ | prolifération, multiplication, reproduction | n | C2 | takāthur | - | يُسَبِّبُ الْمَاءُ الرَّاكِدُ تَكَاثُرَ الْبَعُوضِ. | L'eau stagnante provoque la prolifération des moustiques.
 ar:sciences:atama | عَتَامَةٌ | opacité | n | C2 | ʿatāma | - | تَزِيدُ عَتَامَةُ الزُّجَاجِ مَعَ الْغُبَارِ. | L'opacité du verre augmente avec la poussière.
 ar:sciences:jirm-kurawi | جِرْمٌ كُرَوِيٌّ | corps sphérique, orbe | n | C2 | jirm kurawī | أَجْرَامٌ كُرَوِيَّةٌ | تَدُورُ الْأَجْرَامُ الْكُرَوِيَّةُ حَوْلَ الشَّمْسِ. | Les corps sphériques tournent autour du soleil.
 ar:sciences:mumass | مُمَاسٌّ | tangente | n | C2 | mumāss | مُمَاسَّاتٌ | رَسَمَ الطَّالِبُ مُمَاسًّا لِلدَّائِرَةِ. | L'élève a tracé une tangente au cercle.
@@ -444,17 +444,17 @@ ar:sciences:furuktuz | فُرُكْتُوزٌ | fructose | n | C2 | furuktūz | 
 ar:sciences:sukruz | سُكْرُوزٌ | saccharose | n | C2 | sukrūz | - | السُّكْرُوزُ هُوَ السُّكَّرُ الْعَادِيُّ. | Le saccharose est le sucre ordinaire.
 ar:sciences:takhatur | تَخَاطُرٌ | télépathie | n | C2 | takhāṭur | - | لَا يُثْبِتُ الْعِلْمُ وُجُودَ التَّخَاطُرِ بَيْنَ النَّاسِ. | La science ne prouve pas l'existence de la télépathie entre les gens.
 ar:sciences:tahammud | تَحَمُّضٌ | acidification | n | C2 | taḥammuḍ | - | يَزِيدُ تَحَمُّضُ التُّرْبَةِ مِنْ صُعُوبَةِ الزِّرَاعَةِ. | L'acidification du sol rend la culture plus difficile.
-ar:sciences:batrukimawi | بَتْرُوكِيمَاوِيٌّ | pétrochimique | adj | C2 | batrūkīmāwī | بَتْرُوكِيمَاوِيَّةٌ · بَتْرُوكِيمَاوِيُّونَ | تَنْتُجُ الْمَوَادُّ الْبَتْرُوكِيمَاوِيَّةُ مِنَ النَّفْطِ. | Les produits pétrochimiques sont issus du pétrole.
+ar:sciences:batrukimawi | بَتْرُوكِيمَاوِيٌّ | pétrochimique | adj | C2 | batrūkīmāwī | بَتْرُوكِيمَاوِيَّةٌ | تَنْتُجُ الْمَوَادُّ الْبَتْرُوكِيمَاوِيَّةُ مِنَ النَّفْطِ. | Les produits pétrochimiques sont issus du pétrole.
 ar:sciences:summiyya | سُمِّيَّةٌ | toxicité | n | C2 | summiyya | - | أَثْبَتَتِ التَّجَارِبُ سُمِّيَّةَ هٰذِهِ الْمَادَّةِ. | Les expériences ont prouvé la toxicité de cette substance.
 ar:sciences:mustaqbil | مُسْتَقْبِلٌ | récepteur | n | C2 | mustaqbil | مُسْتَقْبِلَاتٌ | تَرْتَبِطُ الْأَدْوِيَةُ بِمُسْتَقْبِلَاتٍ خَاصَّةٍ فِي الْخَلَايَا. | Les médicaments se lient à des récepteurs particuliers dans les cellules.
-ar:sciences:ranin | رَنِينٌ | résonance | n | C2 | ranīn | - | كَسَرَ رَنِينُ صَوْتِ الْمُغَنِّيَةِ الْكَأْسَ. | La résonance de la voix de la chanteuse a brisé le verre.
+ar:sciences:ranin | رَنِينٌ | résonance, tintement | n | C2 | ranīn | - | كَسَرَ رَنِينُ صَوْتِ الْمُغَنِّيَةِ الْكَأْسَ. | La résonance de la voix de la chanteuse a brisé le verre.
 ar:sciences:bulimir | بُولِيمِرٌ | polymère | n | C2 | būlīmir | بُولِيمِرَاتٌ | الْبَلَاسْتِيكُ نَوْعٌ مِنَ الْبُولِيمِرَاتِ. | Le plastique est un type de polymère.
 ar:sciences:kahrumaghnatisiyy | كَهْرُومَغْنَاطِيسِيٌّ | électromagnétique | adj | C2 | kahrūmaghnāṭīsī | كَهْرُومَغْنَاطِيسِيَّةٌ | يَنْتَقِلُ الضَّوْءُ عَلَى شَكْلِ مَوْجَةٍ كَهْرُومَغْنَاطِيسِيَّةٍ. | La lumière se propage sous forme d'onde électromagnétique.
 ar:sciences:shibh-muwassil | شِبْهُ مُوَصِّلٍ | semi-conducteur | n | C2 | shibh muwaṣṣil | أَشْبَاهُ مُوَصِّلَاتٍ | السِّيلِيكُونُ مِنْ أَشْهَرِ أَشْبَاهِ الْمُوَصِّلَاتِ. | Le silicium est l'un des semi-conducteurs les plus connus.
 ar:sciences:majmua-juziyya | مَجْمُوعَةٌ جُزْئِيَّةٌ | sous-ensemble | n | C2 | majmūʿa juzʾiyya | مَجْمُوعَاتٌ جُزْئِيَّةٌ | الْأَعْدَادُ الزَّوْجِيَّةُ مَجْمُوعَةٌ جُزْئِيَّةٌ مِنَ الْأَعْدَادِ الصَّحِيحَةِ. | Les nombres pairs sont un sous-ensemble des nombres entiers.
 ar:sciences:balistiyy | بَالِسْتِيٌّ | balistique | adj | C2 | bālistī | بَالِسْتِيَّةٌ | أُطْلِقَ صَارُوخٌ بَالِسْتِيٌّ فِي التَّجْرِبَةِ. | Un missile balistique a été lancé pendant l'essai.
 ar:sciences:taakul | تَآكُلٌ | corrosion, érosion | n | C2 | taʾākul | - | يُسَبِّبُ مَاءُ الْبَحْرِ تَآكُلَ الْمَعَادِنِ. | L'eau de mer provoque la corrosion des métaux.
-ar:sciences:siyagha | صِيَاغَةٌ | formulation | n | C2 | ṣiyāgha | - | تَحْتَاجُ صِيَاغَةُ الدَّوَاءِ إِلَى دِقَّةٍ كَبِيرَةٍ. | La formulation du médicament demande une grande précision.
+ar:sciences:siyagha | صِيَاغَةٌ | formulation, rédaction | n | C2 | ṣiyāgha | - | تَحْتَاجُ صِيَاغَةُ الدَّوَاءِ إِلَى دِقَّةٍ كَبِيرَةٍ. | La formulation du médicament demande une grande précision.
 ar:sciences:ithar | إِيثَرٌ | éther | n | C2 | īthar | إِيثَرَاتٌ | كَانَ الْأَطِبَّاءُ يَسْتَعْمِلُونَ الْإِيثَرَ فِي التَّخْدِيرِ قَدِيمًا. | Les médecins utilisaient autrefois l'éther pour l'anesthésie.
 ar:sciences:latiks | لَاتِكْسٌ | latex | n | C2 | lātiks | - | يُسْتَخْرَجُ اللَّاتِكْسُ مِنْ شَجَرَةِ الْمَطَّاطِ. | Le latex est extrait de l'hévéa.
 ar:sciences:muamil | مُعَامِلٌ | coefficient | n | C2 | muʿāmil | مُعَامِلَاتٌ | مُعَامِلُ الْمُتَغَيِّرِ فِي الْمُعَادَلَةِ هُوَ ثَلَاثَةٌ. | Le coefficient de la variable dans l'équation est trois.
@@ -508,7 +508,7 @@ ar:sciences:irudinamikiyy | إِيرُودِينَامِيكِيٌّ | aérodyna
 ar:sciences:ilm-al-kawniyyat | عِلْمُ الْكَوْنِيَّاتِ | cosmologie | n | C2 | ʿilm al-kawniyyāt | - | يَدْرُسُ عِلْمُ الْكَوْنِيَّاتِ نَشْأَةَ الْكَوْنِ وَتَطَوُّرَهُ. | La cosmologie étudie l'origine et l'évolution de l'univers.
 ar:sciences:hafziyy | حَفْزِيٌّ | catalytique | adj | C2 | ḥafzī | حَفْزِيَّةٌ | يُنَقِّي الْمُحَوِّلُ الْحَفْزِيُّ غَازَاتِ عَادِمِ السَّيَّارَةِ. | Le pot catalytique purifie les gaz d'échappement de la voiture.
 ar:sciences:rasdiyy | رَصْدِيٌّ | d'observation | adj | C2 | raṣdī | رَصْدِيَّةٌ | يَقُومُ عِلْمُ الْفَلَكِ عَلَى الْبَيَانَاتِ الرَّصْدِيَّةِ. | L'astronomie repose sur des données d'observation.
-ar:sciences:najmiyy | نَجْمِيٌّ | astral, stellaire | adj | C2 | najmī | نَجْمِيَّةٌ | يَدْرُسُ الْفَلَكِيُّونَ الْأَجْرَامَ النَّجْمِيَّةَ فِي الْمَجَرَّةِ. | Les astronomes étudient les corps stellaires de la galaxie.
+ar:sciences:najmiyy | نَجْمِيٌّ | stellaire, astral | adj | C2 | najmī | نَجْمِيَّةٌ | يَدْرُسُ الْفَلَكِيُّونَ الْأَجْرَامَ النَّجْمِيَّةَ فِي الْمَجَرَّةِ. | Les astronomes étudient les corps stellaires de la galaxie.
 ar:sciences:luzuja | لُزُوجَةٌ | viscosité | n | C2 | luzūja | - | لُزُوجَةُ الْعَسَلِ أَكْبَرُ مِنْ لُزُوجَةِ الْمَاءِ. | La viscosité du miel est plus grande que celle de l'eau.
 ar:sciences:takhtitiyy | تَخْطِيطِيٌّ | schématique | adj | C2 | takhṭīṭī | تَخْطِيطِيَّةٌ | رَسَمَ الْمُعَلِّمُ رَسْمًا تَخْطِيطِيًّا لِلدَّارَةِ الْكَهْرَبَائِيَّةِ. | Le professeur a dessiné un schéma du circuit électrique.
 ar:sciences:fawq-sawtiyy | فَوْقَ صَوْتِيٌّ | ultrasonique | adj | C2 | fawq ṣawtī | فَوْقَ صَوْتِيَّةٌ | يَسْتَخْدِمُ الطَّبِيبُ مَوْجَاتٍ فَوْقَ صَوْتِيَّةٍ لِفَحْصِ الْجَنِينِ. | Le médecin utilise des ondes ultrasoniques pour examiner le fœtus.
@@ -563,7 +563,7 @@ ar:sciences:ribusum | رِيبُوسُومٌ | ribosome | n | C2 | rībūsūm | 
 ar:sciences:waraqa-kasiyya | وَرَقَةٌ كَأْسِيَّةٌ | sépale | n | C2 | waraqa kaʾsiyya | أَوْرَاقٌ كَأْسِيَّةٌ | تَحْمِي الْوَرَقَةُ الْكَأْسِيَّةُ بُرْعُمَ الزَّهْرَةِ. | Le sépale protège le bouton de la fleur.
 ar:sciences:mudhab-2 | مُذَابٌ | soluté, substance dissoute | n | C2 | mudhāb | مُذَابَاتٌ | يُسَمَّى السُّكَّرُ فِي الشَّايِ مُذَابًا. | Le sucre dans le thé s'appelle le soluté.
 ar:sciences:shuaiyy | شُعَاعِيٌّ | radial | adj | C2 | shuʿāʿī | شُعَاعِيَّةٌ | لِلنَّجْمَةِ الْبَحْرِيَّةِ تَنَاظُرٌ شُعَاعِيٌّ. | L'étoile de mer a une symétrie radiale.
-ar:sciences:tahlil-tayfiyy | تَحْلِيلٌ طَيْفِيٌّ | spectroscopie, analyse spectrale | n | C2 | taḥlīl ṭayfī | - | يَكْشِفُ التَّحْلِيلُ الطَّيْفِيُّ عَنْ تَرْكِيبِ النُّجُومِ. | La spectroscopie révèle la composition des étoiles.
+ar:sciences:tahlil-tayfiyy | تَحْلِيلٌ طَيْفِيٌّ | analyse spectrale, spectroscopie | n | C2 | taḥlīl ṭayfī | - | يَكْشِفُ التَّحْلِيلُ الطَّيْفِيُّ عَنْ تَرْكِيبِ النُّجُومِ. | La spectroscopie révèle la composition des étoiles.
 ar:sciences:ardiyy | عَرْضِيٌّ | transversal, transverse | adj | C2 | ʿarḍī | عَرْضِيَّةٌ | الْمَوْجَةُ الضَّوْئِيَّةُ مَوْجَةٌ عَرْضِيَّةٌ. | L'onde lumineuse est une onde transversale.
 ar:sciences:silika | سِيلِيكَا | silice | n | C2 | sīlīkā | - | يُصْنَعُ الزُّجَاجُ مِنَ السِّيلِيكَا. | Le verre est fabriqué à partir de silice.
 ar:sciences:unbubiyy | أُنْبُوبِيٌّ | tubulaire | adj | C2 | unbūbī | أُنْبُوبِيَّةٌ | تَقُومُ الْمِظَلَّةُ عَلَى هَيْكَلٍ أُنْبُوبِيٍّ مِنَ الْحَدِيدِ. | Le parasol repose sur une structure tubulaire en fer.

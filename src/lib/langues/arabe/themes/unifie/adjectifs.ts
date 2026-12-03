@@ -21,8 +21,8 @@ ar:loisirs:sari | سَرِيعٌ | rapide | adj | A1 | sarīʿ | سَرِيعَ�
 ar:loisirs:qawi | قَوِيٌّ | fort | adj | A1 | qawī | قَوِيَّةٌ · أَقْوِيَاءُ | هُوَ رَجُلٌ قَوِيٌّ. | C'est un homme fort.
 ar:frequence:shadid | شَدِيدٌ | intense, violent, fort | adj | A1 | shadīd | شَدِيدَةٌ · أَشِدَّاءُ | هُنَاكَ بَرْدٌ شَدِيدٌ فِي الشِّتَاءِ. | Il y a un froid intense en hiver.
 ar:frequence:mawjud | مَوْجُودٌ | présent, existant | adj | A1 | mawjūd | مَوْجُودَةٌ · مَوْجُودُونَ | الْمُدِيرُ مَوْجُودٌ فِي مَكْتَبِهِ. | Le directeur est présent dans son bureau.
-ar:frequence:mumkin | مُمْكِنٌ | possible | adj | A1 | mumkin | مُمْكِنَةٌ · مُمْكِنُونَ | هَلْ مِنَ الْمُمْكِنِ أَنْ أَدْخُلَ؟ | Est-il possible que j'entre ?
-ar:frequence:daruri | ضَرُورِيٌّ | nécessaire | adj | A1 | ḍarūrī | ضَرُورِيَّةٌ · ضَرُورِيُّونَ | الْمَاءُ ضَرُورِيٌّ لِلْحَيَاةِ. | L'eau est nécessaire à la vie.
+ar:frequence:mumkin | مُمْكِنٌ | possible | adj | A1 | mumkin | مُمْكِنَةٌ | هَلْ مِنَ الْمُمْكِنِ أَنْ أَدْخُلَ؟ | Est-il possible que j'entre ?
+ar:frequence:daruri | ضَرُورِيٌّ | nécessaire | adj | A1 | ḍarūrī | ضَرُورِيَّةٌ | الْمَاءُ ضَرُورِيٌّ لِلْحَيَاةِ. | L'eau est nécessaire à la vie.
 ar:frequence:mukhtalif | مُخْتَلِفٌ | différent | adj | A1 | mukhtalif | مُخْتَلِفَةٌ · مُخْتَلِفُونَ | النَّاسُ مُخْتَلِفُونَ فِي طِبَاعِهِمْ. | Les gens sont différents par leur caractère.
 ar:frequence:afdal | أَفْضَلُ | meilleur, préférable | adj | A1 | afḍal | فُضْلَى · أَفَاضِلُ | هٰذَا أَفْضَلُ كِتَابٍ قَرَأْتُهُ. | C'est le meilleur livre que j'aie lu.
 ar:frequence:ahamm | أَهَمُّ | plus important | adj | A1 | ahamm | - | الصِّحَّةُ أَهَمُّ مِنَ الْمَالِ. | La santé est plus importante que l'argent.
@@ -30,15 +30,15 @@ ar:frequence:hadith-recent | حَدِيثٌ | récent, moderne | adj | A1 | ḥa
 ar:frequence:sabiq | سَابِقٌ | précédent, ancien | adj | A1 | sābiq | سَابِقَةٌ | هُوَ وَزِيرٌ سَابِقٌ. | C'est un ancien ministre.
 ar:frequence:haliyy | حَالِيٌّ | actuel | adj | A1 | ḥālī | حَالِيَّةٌ | الْوَضْعُ الْحَالِيُّ صَعْبٌ. | La situation actuelle est difficile.
 ar:frequence:ala | أَعْلَى | supérieur, plus haut | adj | A1 | aʿlā | عُلْيَا | اِصْعَدْ إِلَى الطَّابِقِ الْأَعْلَى. | Monte à l'étage supérieur.
-ar:frequence:ijabi | إِيجَابِيٌّ | positif | adj | A1 | ījābī | إِيجَابِيَّةٌ · إِيجَابِيُّونَ | كَانَ رَدُّ الْفِعْلِ إِيجَابِيًّا. | La réaction a été positive.
-ar:frequence:mubashir | مُبَاشِرٌ | direct | adj | A1 | mubāshir | مُبَاشِرَةٌ · مُبَاشِرُونَ | هُنَاكَ طَرِيقٌ مُبَاشِرٌ إِلَى الْمَدِينَةِ. | Il y a une route directe vers la ville.
-ar:frequence:mushtarak | مُشْتَرَكٌ | commun, partagé | adj | A1 | mushtarak | مُشْتَرَكَةٌ · مُشْتَرَكُونَ | لَنَا هَدَفٌ مُشْتَرَكٌ فِي الْحَيَاةِ. | Nous avons un but commun dans la vie.
+ar:frequence:ijabi | إِيجَابِيٌّ | positif | adj | A1 | ījābī | إِيجَابِيَّةٌ | كَانَ رَدُّ الْفِعْلِ إِيجَابِيًّا. | La réaction a été positive.
+ar:frequence:mubashir | مُبَاشِرٌ | direct | adj | A1 | mubāshir | مُبَاشِرَةٌ | هُنَاكَ طَرِيقٌ مُبَاشِرٌ إِلَى الْمَدِينَةِ. | Il y a une route directe vers la ville.
+ar:frequence:mushtarak | مُشْتَرَكٌ | commun, partagé | adj | A1 | mushtarak | مُشْتَرَكَةٌ | لَنَا هَدَفٌ مُشْتَرَكٌ فِي الْحَيَاةِ. | Nous avons un but commun dans la vie.
 ar:frequence:muttahid | مُتَّحِدٌ | uni | adj | A1 | muttaḥid | مُتَّحِدَةٌ · مُتَّحِدُونَ | كُنَّا مُتَّحِدِينَ فِي الشِّدَّةِ. | Nous étions unis dans l'épreuve.
 ar:frequence:murtabit | مُرْتَبِطٌ | lié | adj | A1 | murtabiṭ | مُرْتَبِطَةٌ · مُرْتَبِطُونَ | عَمَلِي مُرْتَبِطٌ بِالسَّفَرِ. | Mon travail est lié aux voyages.
-ar:frequence:murtafi | مُرْتَفِعٌ | élevé, haut | adj | A1 | murtafiʿ | مُرْتَفِعَةٌ · مُرْتَفِعُونَ | الْجَبَلُ مُرْتَفِعٌ جِدًّا. | La montagne est très haute.
-ar:frequence:mutatawwir | مُتَطَوِّرٌ | développé, avancé | adj | A1 | mutaṭawwir | مُتَطَوِّرَةٌ · مُتَطَوِّرُونَ | هٰذَا الْجِهَازُ مُتَطَوِّرٌ جِدًّا. | Cet appareil est très perfectionné.
-ar:frequence:mutaalliq | مُتَعَلِّقٌ | relatif à, lié à | adj | A1 | mutaʿalliq | مُتَعَلِّقَةٌ · مُتَعَلِّقُونَ | سُؤَالِي مُتَعَلِّقٌ بِالْوَاجِبِ. | Ma question est relative au devoir.
-ar:frequence:muhaddad | مُحَدَّدٌ | déterminé, précis | adj | A1 | muḥaddad | مُحَدَّدَةٌ · مُحَدَّدُونَ | لِكُلِّ عَمَلٍ وَقْتٌ مُحَدَّدٌ. | Chaque travail a un temps déterminé.
+ar:frequence:murtafi | مُرْتَفِعٌ | élevé, haut | adj | A1 | murtafiʿ | مُرْتَفِعَةٌ | الْجَبَلُ مُرْتَفِعٌ جِدًّا. | La montagne est très haute.
+ar:frequence:mutatawwir | مُتَطَوِّرٌ | développé, avancé | adj | A1 | mutaṭawwir | مُتَطَوِّرَةٌ | هٰذَا الْجِهَازُ مُتَطَوِّرٌ جِدًّا. | Cet appareil est très perfectionné.
+ar:frequence:mutaalliq | مُتَعَلِّقٌ | relatif à, lié à | adj | A1 | mutaʿalliq | مُتَعَلِّقَةٌ | سُؤَالِي مُتَعَلِّقٌ بِالْوَاجِبِ. | Ma question est relative au devoir.
+ar:frequence:muhaddad | مُحَدَّدٌ | déterminé, précis | adj | A1 | muḥaddad | مُحَدَّدَةٌ | لِكُلِّ عَمَلٍ وَقْتٌ مُحَدَّدٌ. | Chaque travail a un temps déterminé.
 ar:frequence:mustahil | مُسْتَحِيلٌ | impossible | adj | A1 | mustaḥīl | مُسْتَحِيلَةٌ | هٰذَا الْعَمَلُ مُسْتَحِيلٌ فِي يَوْمٍ وَاحِدٍ. | Ce travail est impossible en un seul jour.
 ar:frequence:mumayyaz | مُمَيَّزٌ | distingué, remarquable | adj | A1 | mumayyaz | مُمَيَّزَةٌ · مُمَيَّزُونَ | قَدَّمَ الطَّالِبُ عَرْضًا مُمَيَّزًا. | L'élève a présenté un exposé remarquable.
 ar:frequence:aqall | أَقَلُّ | moins, moindre | adj | A1 | aqall | - | النَّتِيجَةُ أَقَلُّ مِمَّا تَوَقَّعْنَا. | Le résultat est moindre que ce que nous attendions.
@@ -50,28 +50,28 @@ ar:adjectifs:nazif | نَظِيفٌ | propre | adj | A1 | naẓīf | نَظِي�
 ar:adjectifs:akbar | أَكْبَرُ | plus grand, plus âgé | adj | A1 | akbar | كُبْرَى · أَكَابِرُ | أَخِي أَكْبَرُ مِنِّي بِسَنَتَيْنِ. | Mon frère est plus âgé que moi de deux ans.
 ar:adjectifs:asghar | أَصْغَرُ | plus petit, plus jeune | adj | A1 | aṣghar | صُغْرَى · أَصَاغِرُ | أُخْتِي أَصْغَرُ مِنِّي. | Ma sœur est plus jeune que moi.
 ar:adjectifs:muthir-li-l-ihtimam | مُثِيرٌ لِلِاهْتِمَامِ | intéressant | adj | A1 | muthīr li-l-ihtimām | - | هٰذَا كِتَابٌ مُثِيرٌ لِلِاهْتِمَامِ. | C'est un livre intéressant.
-ar:travail:muhimm | مُهِمٌّ | important | adj | A2 | muhimm | مُهِمَّةٌ · مُهِمُّونَ | هٰذَا عَمَلٌ مُهِمٌّ جِدًّا. | C'est un travail très important.
+ar:travail:muhimm | مُهِمٌّ | important | adj | A2 | muhimm | مُهِمَّةٌ | هٰذَا عَمَلٌ مُهِمٌّ جِدًّا. | C'est un travail très important.
 ar:loisirs:bati | بَطِيءٌ | lent | adj | A2 | baṭīʾ | بَطِيئَةٌ · بِطَاءٌ | هٰذَا اللَّاعِبُ بَطِيءٌ. | Ce joueur est lent.
 ar:adjectifs:ghaniyy | غَنِيٌّ | riche | adj | A2 | ghanī | غَنِيَّةٌ · أَغْنِيَاءُ | هُوَ رَجُلٌ غَنِيٌّ. | C'est un homme riche.
 ar:adjectifs:faqir | فَقِيرٌ | pauvre | adj | A2 | faqīr | فَقِيرَةٌ · فُقَرَاءُ | سَاعَدَ الرَّجُلُ جَارَهُ الْفَقِيرَ. | L'homme a aidé son voisin pauvre.
 ar:adjectifs:daif | ضَعِيفٌ | faible | adj | A2 | ḍaʿīf | ضَعِيفَةٌ · ضُعَفَاءُ | الطِّفْلُ ضَعِيفٌ بَعْدَ الْمَرَضِ. | L'enfant est faible après la maladie.
 ar:frequence:hurr | حُرٌّ | libre | adj | A2 | ḥurr | حُرَّةٌ · أَحْرَارٌ | الطَّائِرُ حُرٌّ فِي السَّمَاءِ. | L'oiseau est libre dans le ciel.
 ar:frequence:hadir | حَاضِرٌ | présent | adj | A2 | ḥāḍir | - | نَعِيشُ فِي الْحَاضِرِ وَنَتَعَلَّمُ مِنَ الْمَاضِي. | Nous vivons dans le présent et nous apprenons du passé.
-ar:frequence:shakhsi | شَخْصِيٌّ | personnel | adj | A2 | shakhṣī | شَخْصِيَّةٌ · شَخْصِيُّونَ | هٰذَا رَأْيِي الشَّخْصِيُّ. | C'est mon opinion personnelle.
+ar:frequence:shakhsi | شَخْصِيٌّ | personnel | adj | A2 | shakhṣī | شَخْصِيَّةٌ | هٰذَا رَأْيِي الشَّخْصِيُّ. | C'est mon opinion personnelle.
 ar:frequence:mahalli | مَحَلِّيٌّ | local | adj | A2 | maḥallī | مَحَلِّيَّةٌ | أُفَضِّلُ الْمُنْتَجَاتِ الْمَحَلِّيَّةَ. | Je préfère les produits locaux.
 ar:frequence:khariji | خَارِجِيٌّ | extérieur, externe | adj | A2 | khārijī | خَارِجِيَّةٌ | تَرَكْتُ الْبَابَ الْخَارِجِيَّ مَفْتُوحًا. | J'ai laissé la porte extérieure ouverte.
 ar:frequence:dakhili | دَاخِلِيٌّ | intérieur, interne | adj | A2 | dākhilī | دَاخِلِيَّةٌ | هٰذِهِ غُرْفَةٌ دَاخِلِيَّةٌ بِلَا نَافِذَةٍ. | C'est une pièce intérieure sans fenêtre.
 ar:frequence:tabii | طَبِيعِيٌّ | naturel, normal | adj | A2 | ṭabīʿī | طَبِيعِيَّةٌ | مِنَ الطَّبِيعِيِّ أَنْ يَخَافَ الطِّفْلُ. | Il est normal que l'enfant ait peur.
-ar:frequence:haqiqi | حَقِيقِيٌّ | réel, véritable | adj | A2 | ḥaqīqī | حَقِيقِيَّةٌ · حَقِيقِيُّونَ | الصِّدْقُ صِفَةُ الصَّدِيقِ الْحَقِيقِيِّ. | La sincérité est la qualité du véritable ami.
+ar:frequence:haqiqi | حَقِيقِيٌّ | réel, véritable | adj | A2 | ḥaqīqī | حَقِيقِيَّةٌ | الصِّدْقُ صِفَةُ الصَّدِيقِ الْحَقِيقِيِّ. | La sincérité est la qualité du véritable ami.
 ar:frequence:asasi | أَسَاسِيٌّ | fondamental, essentiel | adj | A2 | asāsī | أَسَاسِيَّةٌ | الْمَاءُ حَاجَةٌ أَسَاسِيَّةٌ لِلْجَمِيعِ. | L'eau est un besoin fondamental pour tous.
 ar:frequence:raisi | رَئِيسِيٌّ | principal | adj | A2 | raʾīsī | رَئِيسِيَّةٌ | يَقَعُ الْمَتْجَرُ فِي الشَّارِعِ الرَّئِيسِيِّ. | Le magasin se trouve dans la rue principale.
-ar:frequence:muayyan | مُعَيَّنٌ | déterminé, précis, nommé ; personne nommée | adj | A2 | muʿayyan | مُعَيَّنَةٌ · مُعَيَّنُونَ | لِكُلِّ عَمَلٍ وَقْتٌ مُعَيَّنٌ. | Chaque travail a un moment déterminé.
-ar:frequence:mutaaddid | مُتَعَدِّدٌ | multiple, nombreux | adj | A2 | mutaʿaddid | مُتَعَدِّدَةٌ · مُتَعَدِّدُونَ | لِهٰذِهِ الْكَلِمَةِ مَعَانٍ مُتَعَدِّدَةٌ. | Ce mot a plusieurs sens.
+ar:frequence:muayyan | مُعَيَّنٌ | déterminé, précis ; nommé, désigné | adj | A2 | muʿayyan | مُعَيَّنَةٌ | لِكُلِّ عَمَلٍ وَقْتٌ مُعَيَّنٌ. | Chaque travail a un moment déterminé.
+ar:frequence:mutaaddid | مُتَعَدِّدٌ | multiple, nombreux | adj | A2 | mutaʿaddid | مُتَعَدِّدَةٌ | لِهٰذِهِ الْكَلِمَةِ مَعَانٍ مُتَعَدِّدَةٌ. | Ce mot a plusieurs sens.
 ar:frequence:mustaqill | مُسْتَقِلٌّ | indépendant | adj | A2 | mustaqill | مُسْتَقِلَّةٌ · مُسْتَقِلُّونَ | أُرِيدُ أَنْ أَعِيشَ حَيَاةً مُسْتَقِلَّةً. | Je veux vivre une vie indépendante.
-ar:frequence:munasib | مُنَاسِبٌ | convenable, approprié | adj | A2 | munāsib | مُنَاسِبَةٌ · مُنَاسِبُونَ | هٰذَا الْوَقْتُ مُنَاسِبٌ لِلزِّيَارَةِ. | Ce moment est approprié pour la visite.
+ar:frequence:munasib | مُنَاسِبٌ | convenable, approprié | adj | A2 | munāsib | مُنَاسِبَةٌ | هٰذَا الْوَقْتُ مُنَاسِبٌ لِلزِّيَارَةِ. | Ce moment est approprié pour la visite.
 ar:frequence:mashhur | مَشْهُورٌ | célèbre | adj | A2 | mashhūr | مَشْهُورَةٌ · مَشْهُورُونَ | هٰذِهِ الْمَدِينَةُ مَشْهُورَةٌ بِمَسَاجِدِهَا. | Cette ville est célèbre pour ses mosquées.
 ar:frequence:maruf | مَعْرُوفٌ | connu | adj | A2 | maʿrūf | مَعْرُوفَةٌ · مَعْرُوفُونَ | هُوَ طَبِيبٌ مَعْرُوفٌ فِي الْقَرْيَةِ. | C'est un médecin connu dans le village.
-ar:frequence:matlub | مَطْلُوبٌ | demandé, requis | adj | A2 | maṭlūb | مَطْلُوبَةٌ · مَطْلُوبُونَ | الْمَبْلَغُ الْمَطْلُوبُ كَبِيرٌ. | La somme demandée est grande.
+ar:frequence:matlub | مَطْلُوبٌ | demandé, requis | adj | A2 | maṭlūb | مَطْلُوبَةٌ | الْمَبْلَغُ الْمَطْلُوبُ كَبِيرٌ. | La somme demandée est grande.
 ar:frequence:ahsan | أَحْسَنُ | meilleur, plus beau | adj | A2 | aḥsan | حُسْنَى · أَحَاسِنُ | هِيَ أَحْسَنُ بَنَاتِ الْقَرْيَةِ. | Elle est la plus belle fille du village.
 ar:frequence:aswa | أَسْوَأُ | pire | adj | A2 | aswaʾ | - | هٰذَا أَسْوَأُ يَوْمٍ فِي حَيَاتِي. | C'est le pire jour de ma vie.
 ar:frequence:gharib | غَرِيبٌ | étrange, étranger | adj | A2 | gharīb | غَرِيبَةٌ · غُرَبَاءُ | هٰذَا صَوْتٌ غَرِيبٌ. | C'est un bruit étrange.
@@ -97,7 +97,7 @@ ar:frequence:bahriyy | بَحْرِيٌّ | maritime ; naval | adj | A2 | baḥr
 ar:frequence:jawwiyy | جَوِّيٌّ | aérien | adj | A2 | jawwī | جَوِّيَّةٌ | الرِّحْلَةُ الْجَوِّيَّةُ تَسْتَغْرِقُ سَاعَتَيْنِ. | Le vol dure deux heures.
 ar:frequence:maddiyy | مَادِّيٌّ | matériel | adj | A2 | māddī | مَادِّيَّةٌ | السَّعَادَةُ لَيْسَتْ فِي الْأَشْيَاءِ الْمَادِّيَّةِ فَقَطْ. | Le bonheur ne tient pas seulement aux choses matérielles.
 ar:frequence:amin | آمِنٌ | sûr, en sécurité | adj | A2 | āmin | آمِنَةٌ · آمِنُونَ | هٰذَا الْحَيُّ آمِنٌ لِلْأَطْفَالِ. | Ce quartier est sûr pour les enfants.
-ar:frequence:mufid | مُفِيدٌ | utile | adj | A2 | mufīd | مُفِيدَةٌ · مُفِيدُونَ | كَانَتِ الْمُحَاضَرَةُ مُفِيدَةً. | La conférence était utile.
+ar:frequence:mufid | مُفِيدٌ | utile | adj | A2 | mufīd | مُفِيدَةٌ | كَانَتِ الْمُحَاضَرَةُ مُفِيدَةً. | La conférence était utile.
 ar:frequence:mumtaz | مُمْتَازٌ | excellent | adj | A2 | mumtāz | مُمْتَازَةٌ · مُمْتَازُونَ | حَصَلَ الطَّالِبُ عَلَى نَتِيجَةٍ مُمْتَازَةٍ. | L'étudiant a obtenu un excellent résultat.
 ar:frequence:rai | رَائِعٌ | magnifique, merveilleux ; génial | adj | A2 | rāʾiʿ | رَائِعَةٌ · رَائِعُونَ | مَنْظَرُ الْجَبَلِ رَائِعٌ. | Le paysage de la montagne est magnifique.
 ar:frequence:wai | وَاعٍ | conscient | adj | A2 | wāʿī | وَاعِيَةٌ · وَاعُونَ | الطَّالِبُ وَاعٍ بِمَسْؤُولِيَّتِهِ. | L'étudiant est conscient de sa responsabilité.
@@ -106,45 +106,45 @@ ar:adjectifs:amiq | عَمِيقٌ | profond | adj | A2 | ʿamīq | عَمِيق
 ar:frequence:awsat | أَوْسَطُ | moyen, du milieu | adj | A2 | awsaṭ | وُسْطَى · أَوَاسِطُ | يَدْرُسُ الْأَخُ الْأَوْسَطُ فِي الْجَامِعَةِ. | Le frère du milieu étudie à l'université.
 ar:frequence:adna | أَدْنَى | inférieur, minimum | adj | A2 | adnā | دُنْيَا | الْحَدُّ الْأَدْنَى لِلْأُجُورِ مُرْتَفِعٌ. | Le salaire minimum est élevé.
 ar:frequence:aqsa | أَقْصَى | extrême, maximum | adj | A2 | aqṣā | قُصْوَى | بَلَغَ الْمُتَسَابِقُ أَقْصَى سُرْعَتِهِ. | Le coureur a atteint sa vitesse maximale.
-ar:frequence:salbi | سَلْبِيٌّ | négatif | adj | A2 | salbī | سَلْبِيَّةٌ · سَلْبِيُّونَ | لِلتَّدْخِينِ آثَارٌ سَلْبِيَّةٌ عَلَى الصِّحَّةِ. | Le tabac a des effets négatifs sur la santé.
+ar:frequence:salbi | سَلْبِيٌّ | négatif | adj | A2 | salbī | سَلْبِيَّةٌ | لِلتَّدْخِينِ آثَارٌ سَلْبِيَّةٌ عَلَى الصِّحَّةِ. | Le tabac a des effets négatifs sur la santé.
 ar:frequence:amali | عَمَلِيٌّ | pratique ; pragmatique | adj | A2 | ʿamalī | عَمَلِيَّةٌ · عَمَلِيُّونَ | أُحِبُّ الْحُلُولَ الْعَمَلِيَّةَ لِلْمَشَاكِلِ. | J'aime les solutions pratiques aux problèmes.
 ar:frequence:waqii | وَاقِعِيٌّ | réaliste | adj | A2 | wāqiʿī | وَاقِعِيَّةٌ · وَاقِعِيُّونَ | كَانَ الْمُدِيرُ وَاقِعِيًّا فِي خُطَّتِهِ. | Le directeur a été réaliste dans son plan.
-ar:frequence:mutawaqqa | مُتَوَقَّعٌ | attendu, prévu | adj | A2 | mutawaqqaʿ | مُتَوَقَّعَةٌ · مُتَوَقَّعُونَ | كَانَتِ النَّتِيجَةُ مُتَوَقَّعَةً مِنْ قَبْلُ. | Le résultat était attendu d'avance.
+ar:frequence:mutawaqqa | مُتَوَقَّعٌ | attendu, prévu | adj | A2 | mutawaqqaʿ | مُتَوَقَّعَةٌ | كَانَتِ النَّتِيجَةُ مُتَوَقَّعَةً مِنْ قَبْلُ. | Le résultat était attendu d'avance.
 ar:frequence:mutabadal | مُتَبَادَلٌ | réciproque | adj | A2 | mutabādal | مُتَبَادَلَةٌ | بَيْنَ الْبَلَدَيْنِ اِحْتِرَامٌ مُتَبَادَلٌ. | Il y a un respect réciproque entre les deux pays.
-ar:frequence:mutanawwi | مُتَنَوِّعٌ | varié | adj | A2 | mutanawwiʿ | مُتَنَوِّعَةٌ · مُتَنَوِّعُونَ | يَبِيعُ السُّوقُ بَضَائِعَ مُتَنَوِّعَةً. | Le marché vend des marchandises variées.
-ar:frequence:mutazayid | مُتَزَايِدٌ | croissant | adj | A2 | mutazāyid | مُتَزَايِدَةٌ · مُتَزَايِدُونَ | يَشْعُرُ النَّاسُ بِقَلَقٍ مُتَزَايِدٍ مِنَ الْغَلَاءِ. | Les gens ressentent une inquiétude croissante face à la cherté.
-ar:frequence:muttasil | مُتَّصِلٌ | relié, continu | adj | A2 | muttaṣil | مُتَّصِلَةٌ · مُتَّصِلُونَ | هٰذَا الطَّرِيقُ مُتَّصِلٌ بِالْمَدِينَةِ الْكَبِيرَةِ. | Cette route est reliée à la grande ville.
+ar:frequence:mutanawwi | مُتَنَوِّعٌ | varié | adj | A2 | mutanawwiʿ | مُتَنَوِّعَةٌ | يَبِيعُ السُّوقُ بَضَائِعَ مُتَنَوِّعَةً. | Le marché vend des marchandises variées.
+ar:frequence:mutazayid | مُتَزَايِدٌ | croissant | adj | A2 | mutazāyid | مُتَزَايِدَةٌ | يَشْعُرُ النَّاسُ بِقَلَقٍ مُتَزَايِدٍ مِنَ الْغَلَاءِ. | Les gens ressentent une inquiétude croissante face à la cherté.
+ar:frequence:muttasil | مُتَّصِلٌ | relié, continu | adj | A2 | muttaṣil | مُتَّصِلَةٌ | هٰذَا الطَّرِيقُ مُتَّصِلٌ بِالْمَدِينَةِ الْكَبِيرَةِ. | Cette route est reliée à la grande ville.
 ar:frequence:muttafiq | مُتَّفِقٌ | d'accord | adj | A2 | muttafiq | مُتَّفِقَةٌ · مُتَّفِقُونَ | نَحْنُ مُتَّفِقُونَ عَلَى الْمَوْعِدِ. | Nous sommes d'accord sur le rendez-vous.
 ar:frequence:mukhtass | مُخْتَصٌّ | spécialiste, compétent (en la matière) | adj | A2 | mukhtaṣṣ | مُخْتَصَّةٌ · مُخْتَصُّونَ | اِسْأَلِ الطَّبِيبَ الْمُخْتَصَّ. | Demande au médecin spécialiste.
 ar:frequence:mustaidd | مُسْتَعِدٌّ | prêt, disposé | adj | A2 | mustaʿidd | مُسْتَعِدَّةٌ · مُسْتَعِدُّونَ | أَنَا مُسْتَعِدٌّ لِلسَّفَرِ غَدًا. | Je suis prêt à voyager demain.
 ar:frequence:muntazir | مُنْتَظِرٌ | qui attend | adj | A2 | muntaẓir | مُنْتَظِرَةٌ · مُنْتَظِرُونَ | كَانَ الْأَطْفَالُ مُنْتَظِرِينَ أَبَاهُمْ عِنْدَ الْبَابِ. | Les enfants attendaient leur père à la porte.
-ar:frequence:munkhafid | مُنْخَفِضٌ | bas, faible | adj | A2 | munkhafiḍ | مُنْخَفِضَةٌ · مُنْخَفِضُونَ | الْأَسْعَارُ مُنْخَفِضَةٌ فِي هٰذَا السُّوقِ. | Les prix sont bas dans ce marché.
-ar:frequence:muntashir | مُنْتَشِرٌ | répandu | adj | A2 | muntashir | مُنْتَشِرَةٌ · مُنْتَشِرُونَ | هٰذِهِ الْعَادَةُ مُنْتَشِرَةٌ فِي الْقُرَى. | Cette habitude est répandue dans les villages.
-ar:frequence:muqtarah | مُقْتَرَحٌ | proposé | adj | A2 | muqtaraḥ | مُقْتَرَحَةٌ · مُقْتَرَحُونَ | الْحَلُّ الْمُقْتَرَحُ سَهْلٌ وَمُفِيدٌ. | La solution proposée est simple et utile.
+ar:frequence:munkhafid | مُنْخَفِضٌ | bas, faible | adj | A2 | munkhafiḍ | مُنْخَفِضَةٌ | الْأَسْعَارُ مُنْخَفِضَةٌ فِي هٰذَا السُّوقِ. | Les prix sont bas dans ce marché.
+ar:frequence:muntashir | مُنْتَشِرٌ | répandu | adj | A2 | muntashir | مُنْتَشِرَةٌ | هٰذِهِ الْعَادَةُ مُنْتَشِرَةٌ فِي الْقُرَى. | Cette habitude est répandue dans les villages.
+ar:frequence:muqtarah | مُقْتَرَحٌ | proposé | adj | A2 | muqtaraḥ | مُقْتَرَحَةٌ | الْحَلُّ الْمُقْتَرَحُ سَهْلٌ وَمُفِيدٌ. | La solution proposée est simple et utile.
 ar:frequence:multazim | مُلْتَزِمٌ | engagé, respectueux | adj | A2 | multazim | مُلْتَزِمَةٌ · مُلْتَزِمُونَ | هُوَ طَالِبٌ مُلْتَزِمٌ بِالْمَوَاعِيدِ. | C'est un étudiant respectueux des horaires.
 ar:frequence:mutaakkid | مُتَأَكِّدٌ | sûr, certain | adj | A2 | mutaʾakkid | مُتَأَكِّدَةٌ · مُتَأَكِّدُونَ | هَلْ أَنْتَ مُتَأَكِّدٌ مِنْ ذٰلِكَ؟ | Es-tu sûr de cela ?
-ar:frequence:mutaghayyir | مُتَغَيِّرٌ | variable | adj | A2 | mutaghayyir | مُتَغَيِّرَةٌ · مُتَغَيِّرُونَ | الطَّقْسُ مُتَغَيِّرٌ فِي الْخَرِيفِ. | Le temps est variable en automne.
-ar:frequence:mutawaffir | مُتَوَفِّرٌ | disponible | adj | A2 | mutawaffir | مُتَوَفِّرَةٌ · مُتَوَفِّرُونَ | هٰذَا الْكِتَابُ مُتَوَفِّرٌ فِي الْمَكْتَبَةِ. | Ce livre est disponible à la bibliothèque.
+ar:frequence:mutaghayyir | مُتَغَيِّرٌ | variable | adj | A2 | mutaghayyir | مُتَغَيِّرَةٌ | الطَّقْسُ مُتَغَيِّرٌ فِي الْخَرِيفِ. | Le temps est variable en automne.
+ar:frequence:mutawaffir | مُتَوَفِّرٌ | disponible | adj | A2 | mutawaffir | مُتَوَفِّرَةٌ | هٰذَا الْكِتَابُ مُتَوَفِّرٌ فِي الْمَكْتَبَةِ. | Ce livre est disponible à la bibliothèque.
 ar:frequence:muhtaj | مُحْتَاجٌ | nécessiteux, qui a besoin | adj | A2 | muḥtāj | مُحْتَاجَةٌ · مُحْتَاجُونَ | نُسَاعِدُ الْمُحْتَاجِينَ فِي رَمَضَانَ. | Nous aidons les nécessiteux pendant le Ramadan.
-ar:frequence:murakkab | مُرَكَّبٌ | composé, complexe ; composite (matériau) | adj | A2 | murakkab | مُرَكَّبَةٌ · مُرَكَّبُونَ | هٰذَا الْمَوْضُوعُ مُرَكَّبٌ وَيَحْتَاجُ إِلَى شَرْحٍ. | Ce sujet est complexe et demande des explications.
+ar:frequence:murakkab | مُرَكَّبٌ | composé, complexe ; composite (matériau) | adj | A2 | murakkab | مُرَكَّبَةٌ | هٰذَا الْمَوْضُوعُ مُرَكَّبٌ وَيَحْتَاجُ إِلَى شَرْحٍ. | Ce sujet est complexe et demande des explications.
 ar:frequence:musaid | مُسَاعِدٌ | assistant, auxiliaire | adj | A2 | musāʿid | مُسَاعِدَةٌ · مُسَاعِدُونَ | هٰذَا الْأُسْتَاذُ الْمُسَاعِدُ يُدَرِّسُ فِي الْجَامِعَةِ. | Ce professeur assistant enseigne à l'université.
 ar:frequence:musajjal | مُسَجَّلٌ | enregistré, inscrit | adj | A2 | musajjal | مُسَجَّلَةٌ · مُسَجَّلُونَ | اِسْمِي مُسَجَّلٌ فِي الْقَائِمَةِ. | Mon nom est inscrit sur la liste.
-ar:frequence:mutawwar | مُطَوَّرٌ | amélioré, développé | adj | A2 | muṭawwar | مُطَوَّرَةٌ · مُطَوَّرُونَ | صَدَرَتْ نُسْخَةٌ مُطَوَّرَةٌ مِنَ الْبَرْنَامَجِ. | Une version améliorée du programme est sortie.
-ar:frequence:muaqqad | مُعَقَّدٌ | compliqué | adj | A2 | muʿaqqad | مُعَقَّدَةٌ · مُعَقَّدُونَ | الْمَسْأَلَةُ مُعَقَّدَةٌ وَلَيْسَ لَهَا حَلٌّ سَرِيعٌ. | Le problème est compliqué et n'a pas de solution rapide.
-ar:frequence:mufaddal | مُفَضَّلٌ | préféré | adj | A2 | mufaḍḍal | مُفَضَّلَةٌ · مُفَضَّلُونَ | الشَّايُ مَشْرُوبِي الْمُفَضَّلُ. | Le thé est ma boisson préférée.
-ar:frequence:mukaththaf | مُكَثَّفٌ | intensif | adj | A2 | mukaththaf | مُكَثَّفَةٌ · مُكَثَّفُونَ | يَحْضُرُ الطُّلَّابُ دَوْرَةً مُكَثَّفَةً فِي اللُّغَةِ. | Les étudiants suivent un stage intensif de langue.
+ar:frequence:mutawwar | مُطَوَّرٌ | amélioré, développé | adj | A2 | muṭawwar | مُطَوَّرَةٌ | صَدَرَتْ نُسْخَةٌ مُطَوَّرَةٌ مِنَ الْبَرْنَامَجِ. | Une version améliorée du programme est sortie.
+ar:frequence:muaqqad | مُعَقَّدٌ | compliqué | adj | A2 | muʿaqqad | مُعَقَّدَةٌ | الْمَسْأَلَةُ مُعَقَّدَةٌ وَلَيْسَ لَهَا حَلٌّ سَرِيعٌ. | Le problème est compliqué et n'a pas de solution rapide.
+ar:frequence:mufaddal | مُفَضَّلٌ | préféré | adj | A2 | mufaḍḍal | مُفَضَّلَةٌ | الشَّايُ مَشْرُوبِي الْمُفَضَّلُ. | Le thé est ma boisson préférée.
+ar:frequence:mukaththaf | مُكَثَّفٌ | intensif | adj | A2 | mukaththaf | مُكَثَّفَةٌ | يَحْضُرُ الطُّلَّابُ دَوْرَةً مُكَثَّفَةً فِي اللُّغَةِ. | Les étudiants suivent un stage intensif de langue.
 ar:frequence:mukallaf | مُكَلَّفٌ | chargé de ; responsable de ses actes (en droit musulman) | adj | A2 | mukallaf | مُكَلَّفَةٌ · مُكَلَّفُونَ | هُوَ مُكَلَّفٌ بِمُتَابَعَةِ الْمَشْرُوعِ. | Il est chargé du suivi du projet.
 ar:frequence:munazzam | مُنَظَّمٌ | organisé | adj | A2 | munaẓẓam | مُنَظَّمَةٌ · مُنَظَّمُونَ | حَيَاتُهُ مُنَظَّمَةٌ جِدًّا. | Sa vie est très organisée.
 ar:frequence:muhtamm | مُهْتَمٌّ | intéressé | adj | A2 | muhtamm | مُهْتَمَّةٌ · مُهْتَمُّونَ | أَنَا مُهْتَمٌّ بِالتَّارِيخِ. | Je m'intéresse à l'histoire.
 ar:frequence:muwafiq | مُوَافِقٌ | d'accord, conforme | adj | A2 | muwāfiq | مُوَافِقَةٌ · مُوَافِقُونَ | أَنَا مُوَافِقٌ عَلَى رَأْيِكَ. | Je suis d'accord avec ton avis.
-ar:frequence:muaththir | مُؤَثِّرٌ | influent, émouvant | adj | A2 | muʾaththir | مُؤَثِّرَةٌ · مُؤَثِّرُونَ | كَانَتْ خُطْبَتُهُ مُؤَثِّرَةً جِدًّا. | Son sermon était très émouvant.
+ar:frequence:muaththir | مُؤَثِّرٌ | influent, émouvant | adj | A2 | muʾaththir | مُؤَثِّرَةٌ | كَانَتْ خُطْبَتُهُ مُؤَثِّرَةً جِدًّا. | Son sermon était très émouvant.
 ar:adjectifs:qabih | قَبِيحٌ | laid | adj | A2 | qabīḥ | قَبِيحَةٌ · قِبَاحٌ | رَأَيْتُ مَنْظَرًا قَبِيحًا. | J'ai vu un spectacle laid.
 ar:adjectifs:alin | عَالٍ | haut, élevé | adj | A2 | ʿālin | عَالِيَةٌ | الْجَبَلُ عَالٍ. | La montagne est haute.
 ar:frequence:bariz | بَارِزٌ | saillant, éminent | adj | A2 | bāriz | بَارِزَةٌ · بَارِزُونَ | كَانَ لِلْمُعَلِّمِ دَوْرٌ بَارِزٌ فِي نَجَاحِ الطُّلَّابِ. | L'enseignant a joué un rôle éminent dans la réussite des étudiants.
 ar:frequence:daqiq | دَقِيقٌ | précis, fin | adj | A2 | daqīq | دَقِيقَةٌ | أَعْطَانِي الطَّبِيبُ وَصْفًا دَقِيقًا لِلْمَرَضِ. | Le médecin m'a donné une description précise de la maladie.
-ar:frequence:shamil | شَامِلٌ | global, complet | adj | A2 | shāmil | شَامِلَةٌ · شَامِلُونَ | أَعَدَّ الْمُهَنْدِسُ تَقْرِيرًا شَامِلًا عَنِ الْمَشْرُوعِ. | L'ingénieur a préparé un rapport complet sur le projet.
+ar:frequence:shamil | شَامِلٌ | global, complet | adj | A2 | shāmil | شَامِلَةٌ | أَعَدَّ الْمُهَنْدِسُ تَقْرِيرًا شَامِلًا عَنِ الْمَشْرُوعِ. | L'ingénieur a préparé un rapport complet sur le projet.
 ar:frequence:dakhm | ضَخْمٌ | énorme, volumineux | adj | A2 | ḍakhm | ضَخْمَةٌ · ضِخَامٌ | بَنَتِ الشَّرِكَةُ مَصْنَعًا ضَخْمًا. | L'entreprise a construit une usine énorme.
-ar:frequence:hasan | حَسَنٌ | bon, hasan (hadith de bonne authenticité) | adj | A2 | ḥasan | حَسَنَةٌ · حِسَانٌ | هٰذَا حَدِيثٌ حَسَنٌ. | C'est un hadith hasan.
+ar:frequence:hasan | حَسَنٌ | bon, beau ; hasan (hadith de rang « bon ») | adj | A2 | ḥasan | حَسَنَةٌ · حِسَانٌ | هٰذَا حَدِيثٌ حَسَنٌ. | C'est un hadith hasan.
 ar:adjectifs:farigh | فَارِغٌ | vide | adj | A2 | fārigh | فَارِغَةٌ | الْكُوبُ فَارِغٌ. | Le verre est vide.
 ar:adjectifs:dhakiyy | ذَكِيٌّ | intelligent | adj | A2 | dhakī | ذَكِيَّةٌ · أَذْكِيَاءُ | هٰذِهِ طَالِبَةٌ ذَكِيَّةٌ. | C'est une étudiante intelligente.
 ar:travail:mashghul | مَشْغُولٌ | occupé | adj | A2 | mashghūl | مَشْغُولَةٌ · مَشْغُولُونَ | الْمُدِيرُ مَشْغُولٌ الْيَوْمَ. | Le directeur est occupé aujourd'hui.
@@ -152,11 +152,11 @@ ar:adjectifs:khati | خَاطِئٌ | faux, erroné | adj | A2 | khāṭiʾ | خ
 ar:adjectifs:qadhir | قَذِرٌ | sale ; sordide | adj | A2 | qadhir | قَذِرَةٌ | ثَوْبُ الطِّفْلِ قَذِرٌ. | Le vêtement de l'enfant est sale.
 ar:adjectifs:nasan | نَعْسَانُ | somnolent, qui a sommeil | adj | A2 | naʿsān | نَعْسَى · نَعَاسَى | الطِّفْلُ نَعْسَانُ بَعْدَ الْغَدَاءِ. | L'enfant a sommeil après le déjeuner.
 ar:adjectifs:basit | بَسِيطٌ | simple | adj | A2 | basīṭ | بَسِيطَةٌ · بُسَطَاءُ | هٰذَا تَمْرِينٌ بَسِيطٌ. | C'est un exercice simple.
-ar:adjectifs:fazi | فَظِيعٌ | affreux | adj | A2 | faẓīʿ | فَظِيعَةٌ · فَظِيعُونَ | كَانَ الْحَادِثُ فَظِيعًا. | L'accident était affreux.
+ar:adjectifs:fazi | فَظِيعٌ | affreux | adj | A2 | faẓīʿ | فَظِيعَةٌ | كَانَ الْحَادِثُ فَظِيعًا. | L'accident était affreux.
 ar:adjectifs:mahzuz | مَحْظُوظٌ | chanceux | adj | A2 | maḥẓūẓ | مَحْظُوظَةٌ · مَحْظُوظُونَ | أَنْتَ مَحْظُوظٌ لِأَنَّكَ نَجَحْتَ. | Tu as de la chance d'avoir réussi.
 ar:adjectifs:dai | ضَائِعٌ | perdu | adj | A2 | ḍāʾiʿ | ضَائِعَةٌ · ضَائِعُونَ | وَجَدْتُ الطِّفْلَ الضَّائِعَ فِي السُّوقِ. | J'ai trouvé l'enfant perdu au marché.
 ar:adjectifs:la-yusaddaq | لَا يُصَدَّقُ | incroyable | expr | A2 | lā yuṣaddaq | - | مَا حَدَثَ أَمْسِ أَمْرٌ لَا يُصَدَّقُ. | Ce qui s'est passé hier est incroyable.
-ar:adjectifs:murib-2 | مُرْعِبٌ | terrifiant, horrible | adj | A2 | murʿib | مُرْعِبَةٌ · مُرْعِبُونَ | شَاهَدْتُ مَنْظَرًا مُرْعِبًا. | J'ai vu un spectacle terrifiant.
+ar:adjectifs:murib-2 | مُرْعِبٌ | terrifiant, horrible | adj | A2 | murʿib | مُرْعِبَةٌ | شَاهَدْتُ مَنْظَرًا مُرْعِبًا. | J'ai vu un spectacle terrifiant.
 ar:adjectifs:mafqud | مَفْقُودٌ | disparu, manquant | adj | A2 | mafqūd | مَفْقُودَةٌ · مَفْقُودُونَ | كَانَ الْكِتَابُ مَفْقُودًا مِنَ الْمَكْتَبَةِ. | Le livre manquait à la bibliothèque.
 ar:adjectifs:la-yunsa | لَا يُنْسَى | inoubliable | adj | A2 | lā yunsā | - | كَانَتْ رِحْلَتُنَا تَجْرِبَةً لَا تُنْسَى. | Notre voyage a été une expérience inoubliable.
 ar:adjectifs:khashabi | خَشَبِيٌّ | en bois | adj | A2 | khashabī | خَشَبِيَّةٌ | جَلَسَ الطِّفْلُ عَلَى كُرْسِيٍّ خَشَبِيٍّ. | L'enfant s'est assis sur une chaise en bois.
@@ -168,10 +168,10 @@ ar:adjectifs:malan | مَلْآنُ | plein, rempli | adj | A2 | malʾān | مَ
 ar:travail:najih | نَاجِحٌ | réussi, prospère | adj | B1 | nājiḥ | نَاجِحَةٌ · نَاجِحُونَ | هُوَ تَاجِرٌ نَاجِحٌ. | C'est un commerçant prospère.
 ar:adjectifs:ghabiyy | غَبِيٌّ | bête, peu intelligent | adj | B1 | ghabī | غَبِيَّةٌ · أَغْبِيَاءُ | لَيْسَ الْوَلَدُ غَبِيًّا. | Le garçon n'est pas bête.
 ar:frequence:mutawassit | مُتَوَسِّطٌ | moyen, intermédiaire | adj | B1 | mutawassiṭ | مُتَوَسِّطَةٌ · مُتَوَسِّطُونَ | هُوَ طَالِبٌ ذُو مُسْتَوًى مُتَوَسِّطٍ. | C'est un étudiant de niveau moyen.
-ar:frequence:maqbul | مَقْبُولٌ | acceptable, accepté | adj | B1 | maqbūl | مَقْبُولَةٌ · مَقْبُولُونَ | هٰذَا الْعُذْرُ غَيْرُ مَقْبُولٍ. | Cette excuse n'est pas acceptable.
-ar:frequence:ajib | عَجِيبٌ | étonnant, merveilleux | adj | B1 | ʿajīb | عَجِيبَةٌ · - | رَأَيْتُ مَنْظَرًا عَجِيبًا. | J'ai vu un spectacle étonnant.
+ar:frequence:maqbul | مَقْبُولٌ | acceptable, accepté | adj | B1 | maqbūl | مَقْبُولَةٌ | هٰذَا الْعُذْرُ غَيْرُ مَقْبُولٍ. | Cette excuse n'est pas acceptable.
+ar:frequence:ajib | عَجِيبٌ | étonnant, merveilleux | adj | B1 | ʿajīb | عَجِيبَةٌ | رَأَيْتُ مَنْظَرًا عَجِيبًا. | J'ai vu un spectacle étonnant.
 ar:frequence:tayyib | طَيِّبٌ | bon, agréable | adj | B1 | ṭayyib | طَيِّبَةٌ · طَيِّبُونَ | هٰذَا طَعَامٌ طَيِّبٌ. | C'est une bonne nourriture.
-ar:frequence:murih | مُرِيحٌ | reposant, confortable | adj | B1 | murīḥ | مُرِيحَةٌ · مُرِيحُونَ | هٰذَا الْكُرْسِيُّ مُرِيحٌ. | Cette chaise est confortable.
+ar:frequence:murih | مُرِيحٌ | reposant, confortable | adj | B1 | murīḥ | مُرِيحَةٌ | هٰذَا الْكُرْسِيُّ مُرِيحٌ. | Cette chaise est confortable.
 ar:frequence:mafhum | مَفْهُومٌ | compréhensible | adj | B1 | mafhūm | مَفْهُومَةٌ | كَلَامُ الْمُعَلِّمِ مَفْهُومٌ. | Les paroles du professeur sont compréhensibles.
 ar:frequence:muakkad | مُؤَكَّدٌ | certain, confirmé | adj | B1 | muʾakkad | مُؤَكَّدَةٌ | الْخَبَرُ مُؤَكَّدٌ مِنْ مَصَادِرَ كَثِيرَةٍ. | La nouvelle est confirmée par de nombreuses sources.
 ar:frequence:muhtamal | مُحْتَمَلٌ | probable | adj | B1 | muḥtamal | مُحْتَمَلَةٌ | مِنَ الْمُحْتَمَلِ أَنْ تُمْطِرَ غَدًا. | Il est probable qu'il pleuve demain.
@@ -194,63 +194,63 @@ ar:frequence:malum | مَعْلُومٌ | connu, su | adj | B1 | maʿlūm | مَ
 ar:frequence:majhul | مَجْهُولٌ | inconnu | adj | B1 | majhūl | مَجْهُولَةٌ | هٰذَا الرَّجُلُ مَجْهُولٌ عِنْدَنَا. | Cet homme nous est inconnu.
 ar:frequence:maqsud | مَقْصُودٌ | voulu, intentionnel | adj | B1 | maqṣūd | مَقْصُودَةٌ | كَانَ الْخَطَأُ مَقْصُودًا. | L'erreur était voulue.
 ar:frequence:aqliyy | عَقْلِيٌّ | mental, rationnel | adj | B1 | ʿaqlī | عَقْلِيَّةٌ | الْقِرَاءَةُ تُنَمِّي الْقُدْرَةَ الْعَقْلِيَّةَ. | La lecture développe la capacité mentale.
-ar:frequence:muzij | مُزْعِجٌ | gênant, dérangeant | adj | B1 | muzʿij | مُزْعِجَةٌ · مُزْعِجُونَ | صَوْتُ الْجِيرَانِ مُزْعِجٌ اللَّيْلَةَ. | Le bruit des voisins est dérangeant ce soir.
-ar:frequence:mushriq | مُشْرِقٌ | lumineux, radieux | adj | B1 | mushriq | مُشْرِقَةٌ · مُشْرِقُونَ | الْجَوُّ مُشْرِقٌ هٰذَا الصَّبَاحَ. | Le temps est radieux ce matin.
-ar:frequence:muzlim | مُظْلِمٌ | sombre | adj | B1 | muẓlim | مُظْلِمَةٌ · مُظْلِمُونَ | كَانَتِ الْغُرْفَةُ مُظْلِمَةً. | La pièce était sombre.
+ar:frequence:muzij | مُزْعِجٌ | gênant, dérangeant | adj | B1 | muzʿij | مُزْعِجَةٌ | صَوْتُ الْجِيرَانِ مُزْعِجٌ اللَّيْلَةَ. | Le bruit des voisins est dérangeant ce soir.
+ar:frequence:mushriq | مُشْرِقٌ | lumineux, radieux | adj | B1 | mushriq | مُشْرِقَةٌ | الْجَوُّ مُشْرِقٌ هٰذَا الصَّبَاحَ. | Le temps est radieux ce matin.
+ar:frequence:muzlim | مُظْلِمٌ | sombre | adj | B1 | muẓlim | مُظْلِمَةٌ | كَانَتِ الْغُرْفَةُ مُظْلِمَةً. | La pièce était sombre.
 ar:frequence:mudarrab | مُدَرَّبٌ | entraîné, qualifié | adj | B1 | mudarrab | مُدَرَّبَةٌ · مُدَرَّبُونَ | هُوَ طَبِيبٌ مُدَرَّبٌ. | C'est un médecin qualifié.
 ar:frequence:mubdi | مُبْدِعٌ | créatif | adj | B1 | mubdiʿ | مُبْدِعَةٌ · مُبْدِعُونَ | هٰذَا الرَّسَّامُ مُبْدِعٌ جِدًّا. | Ce peintre est très créatif.
 ar:frequence:fashil | فَاشِلٌ | raté, qui échoue | adj | B1 | fāshil | فَاشِلَةٌ · فَاشِلُونَ | كَانَ الْمَشْرُوعُ فَاشِلًا. | Le projet était un échec.
 ar:frequence:wasatiyy | وَسَطِيٌّ | modéré, médian ; centriste | adj | B1 | wasaṭī | وَسَطِيَّةٌ | الْإِسْلَامُ دِينٌ وَسَطِيٌّ. | L'islam est une religion du juste milieu.
-ar:frequence:ijbari | إِجْبَارِيٌّ | obligatoire | adj | B1 | ijbārī | إِجْبَارِيَّةٌ · إِجْبَارِيُّونَ | التَّعْلِيمُ إِجْبَارِيٌّ لِلْأَطْفَالِ. | L'enseignement est obligatoire pour les enfants.
-ar:frequence:ikhtiyari | اِخْتِيَارِيٌّ | facultatif | adj | B1 | ikhtiyārī | اِخْتِيَارِيَّةٌ · اِخْتِيَارِيُّونَ | الْحُضُورُ اِخْتِيَارِيٌّ فِي هٰذَا الدَّرْسِ. | La présence est facultative dans ce cours.
-ar:frequence:tilqai | تِلْقَائِيٌّ | spontané, automatique | adj | B1 | tilqāʾī | تِلْقَائِيَّةٌ · تِلْقَائِيُّونَ | كَانَ جَوَابُهُ تِلْقَائِيًّا وَصَادِقًا. | Sa réponse a été spontanée et sincère.
-ar:frequence:yadawi | يَدَوِيٌّ | manuel | adj | B1 | yadawī | يَدَوِيَّةٌ · يَدَوِيُّونَ | تَبِيعُ الْمَرْأَةُ أَعْمَالًا يَدَوِيَّةً فِي السُّوقِ. | La femme vend des travaux manuels au marché.
-ar:frequence:wirathi | وِرَاثِيٌّ | héréditaire, génétique | adj | B1 | wirāthī | وِرَاثِيَّةٌ · وِرَاثِيُّونَ | هٰذَا الْمَرَضُ وِرَاثِيٌّ فِي الْأُسْرَةِ. | Cette maladie est héréditaire dans la famille.
-ar:frequence:mithali | مِثَالِيٌّ | idéal | adj | B1 | mithālī | مِثَالِيَّةٌ · مِثَالِيُّونَ | لَا يُوجَدُ مُجْتَمَعٌ مِثَالِيٌّ فِي الدُّنْيَا. | Il n'existe pas de société idéale en ce monde.
-ar:frequence:khayali | خَيَالِيٌّ | imaginaire | adj | B1 | khayālī | خَيَالِيَّةٌ · خَيَالِيُّونَ | قَرَأَ الطِّفْلُ قِصَّةً خَيَالِيَّةً عَنِ التِّنِّينِ. | L'enfant a lu une histoire imaginaire sur le dragon.
-ar:frequence:shafahi | شَفَهِيٌّ | oral | adj | B1 | shafahī | شَفَهِيَّةٌ · شَفَهِيُّونَ | كَانَ جَوَابُ الطَّالِبِ شَفَهِيًّا لَا كِتَابِيًّا. | La réponse de l'élève a été orale et non écrite.
-ar:frequence:kitabi | كِتَابِيٌّ | écrit | adj | B1 | kitābī | كِتَابِيَّةٌ · كِتَابِيُّونَ | قَدَّمَ الطَّالِبُ طَلَبًا كِتَابِيًّا إِلَى الْإِدَارَةِ. | L'étudiant a présenté une demande écrite à l'administration.
-ar:frequence:muwazin | مُوَازٍ | parallèle | adj | B1 | muwāzin | مُوَازِيَةٌ · مُوَازُونَ | الشَّارِعُ مُوَازٍ لِلنَّهْرِ. | La rue est parallèle au fleuve.
-ar:frequence:mutawazin | مُتَوَازِنٌ | équilibré | adj | B1 | mutawāzin | مُتَوَازِنَةٌ · مُتَوَازِنُونَ | الْغِذَاءُ الْمُتَوَازِنُ مُفِيدٌ لِلصِّحَّةِ. | Une alimentation équilibrée est bonne pour la santé.
-ar:frequence:mutashabih | مُتَشَابِهٌ | semblable | adj | B1 | mutashābih | مُتَشَابِهَةٌ · مُتَشَابِهُونَ | الْأَخَوَانِ مُتَشَابِهَانِ فِي الشَّكْلِ. | Les deux frères sont semblables d'aspect.
+ar:frequence:ijbari | إِجْبَارِيٌّ | obligatoire | adj | B1 | ijbārī | إِجْبَارِيَّةٌ | التَّعْلِيمُ إِجْبَارِيٌّ لِلْأَطْفَالِ. | L'enseignement est obligatoire pour les enfants.
+ar:frequence:ikhtiyari | اِخْتِيَارِيٌّ | facultatif | adj | B1 | ikhtiyārī | اِخْتِيَارِيَّةٌ | الْحُضُورُ اِخْتِيَارِيٌّ فِي هٰذَا الدَّرْسِ. | La présence est facultative dans ce cours.
+ar:frequence:tilqai | تِلْقَائِيٌّ | spontané, automatique | adj | B1 | tilqāʾī | تِلْقَائِيَّةٌ | كَانَ جَوَابُهُ تِلْقَائِيًّا وَصَادِقًا. | Sa réponse a été spontanée et sincère.
+ar:frequence:yadawi | يَدَوِيٌّ | manuel | adj | B1 | yadawī | يَدَوِيَّةٌ | تَبِيعُ الْمَرْأَةُ أَعْمَالًا يَدَوِيَّةً فِي السُّوقِ. | La femme vend des travaux manuels au marché.
+ar:frequence:wirathi | وِرَاثِيٌّ | héréditaire, génétique | adj | B1 | wirāthī | وِرَاثِيَّةٌ | هٰذَا الْمَرَضُ وِرَاثِيٌّ فِي الْأُسْرَةِ. | Cette maladie est héréditaire dans la famille.
+ar:frequence:mithali | مِثَالِيٌّ | idéal | adj | B1 | mithālī | مِثَالِيَّةٌ | لَا يُوجَدُ مُجْتَمَعٌ مِثَالِيٌّ فِي الدُّنْيَا. | Il n'existe pas de société idéale en ce monde.
+ar:frequence:khayali | خَيَالِيٌّ | imaginaire | adj | B1 | khayālī | خَيَالِيَّةٌ | قَرَأَ الطِّفْلُ قِصَّةً خَيَالِيَّةً عَنِ التِّنِّينِ. | L'enfant a lu une histoire imaginaire sur le dragon.
+ar:frequence:shafahi | شَفَهِيٌّ | oral | adj | B1 | shafahī | شَفَهِيَّةٌ | كَانَ جَوَابُ الطَّالِبِ شَفَهِيًّا لَا كِتَابِيًّا. | La réponse de l'élève a été orale et non écrite.
+ar:frequence:kitabi | كِتَابِيٌّ | écrit | adj | B1 | kitābī | كِتَابِيَّةٌ | قَدَّمَ الطَّالِبُ طَلَبًا كِتَابِيًّا إِلَى الْإِدَارَةِ. | L'étudiant a présenté une demande écrite à l'administration.
+ar:frequence:muwazin | مُوَازٍ | parallèle | adj | B1 | muwāzin | مُوَازِيَةٌ | الشَّارِعُ مُوَازٍ لِلنَّهْرِ. | La rue est parallèle au fleuve.
+ar:frequence:mutawazin | مُتَوَازِنٌ | équilibré | adj | B1 | mutawāzin | مُتَوَازِنَةٌ | الْغِذَاءُ الْمُتَوَازِنُ مُفِيدٌ لِلصِّحَّةِ. | Une alimentation équilibrée est bonne pour la santé.
+ar:frequence:mutashabih | مُتَشَابِهٌ | semblable | adj | B1 | mutashābih | مُتَشَابِهَةٌ | الْأَخَوَانِ مُتَشَابِهَانِ فِي الشَّكْلِ. | Les deux frères sont semblables d'aspect.
 ar:frequence:muhayid | مُحَايِدٌ | neutre | adj | B1 | muḥāyid | مُحَايِدَةٌ · مُحَايِدُونَ | بَقِيَ الْقَاضِي مُحَايِدًا فِي الْقَضِيَّةِ. | Le juge est resté neutre dans l'affaire.
 ar:frequence:muhafiz | مُحَافِظٌ | conservateur, gouverneur | adj | B1 | muḥāfiẓ | مُحَافِظَةٌ · مُحَافِظُونَ | تَسْكُنُ عَائِلَتِي فِي حَيٍّ مُحَافِظٍ. | Ma famille habite un quartier conservateur.
 ar:frequence:mutaharrir | مُتَحَرِّرٌ | libéral, libéré | adj | B1 | mutaḥarrir | مُتَحَرِّرَةٌ · مُتَحَرِّرُونَ | يَدْعُو الْكَاتِبُ إِلَى فِكْرٍ مُتَحَرِّرٍ. | L'auteur appelle à une pensée libérée.
-ar:frequence:mutaqarib | مُتَقَارِبٌ | proche, rapproché | adj | B1 | mutaqārib | مُتَقَارِبَةٌ · مُتَقَارِبُونَ | بَيْتُ جَدِّي وَبَيْتُنَا مُتَقَارِبَانِ. | La maison de mon grand-père et la nôtre sont proches l'une de l'autre.
-ar:frequence:mutasaid | مُتَصَاعِدٌ | croissant, en hausse | adj | B1 | mutaṣāʿid | مُتَصَاعِدَةٌ · مُتَصَاعِدُونَ | الْأَسْعَارُ مُتَصَاعِدَةٌ مُنْذُ شَهْرَيْنِ. | Les prix sont en hausse depuis deux mois.
+ar:frequence:mutaqarib | مُتَقَارِبٌ | proche, rapproché | adj | B1 | mutaqārib | مُتَقَارِبَةٌ | بَيْتُ جَدِّي وَبَيْتُنَا مُتَقَارِبَانِ. | La maison de mon grand-père et la nôtre sont proches l'une de l'autre.
+ar:frequence:mutasaid | مُتَصَاعِدٌ | croissant, en hausse | adj | B1 | mutaṣāʿid | مُتَصَاعِدَةٌ | الْأَسْعَارُ مُتَصَاعِدَةٌ مُنْذُ شَهْرَيْنِ. | Les prix sont en hausse depuis deux mois.
 ar:frequence:mutawattir | مُتَوَتِّرٌ | tendu | adj | B1 | mutawattir | مُتَوَتِّرَةٌ · مُتَوَتِّرُونَ | الْجَوُّ مُتَوَتِّرٌ بَيْنَ الْفَرِيقَيْنِ. | L'atmosphère est tendue entre les deux équipes.
-ar:frequence:murattab | مُرَتَّبٌ | rangé, ordonné | adj | B1 | murattab | مُرَتَّبَةٌ · مُرَتَّبُونَ | غُرْفَتُهَا مُرَتَّبَةٌ دَائِمًا. | Sa chambre est toujours rangée.
-ar:frequence:musallam | مُسَلَّمٌ | admis, remis | adj | B1 | musallam | مُسَلَّمَةٌ · مُسَلَّمُونَ | الْأَمْرُ مُسَلَّمٌ بِهِ عِنْدَ الْجَمِيعِ. | Cette chose est admise par tout le monde.
-ar:frequence:mustana | مُصْطَنَعٌ | artificiel | adj | B1 | muṣṭanaʿ | مُصْطَنَعَةٌ · مُصْطَنَعُونَ | اِبْتِسَامَتُهُ مُصْطَنَعَةٌ وَلَيْسَتْ حَقِيقِيَّةً. | Son sourire est artificiel et non sincère.
-ar:frequence:mutabiq | مُطَابِقٌ | conforme | adj | B1 | muṭābiq | مُطَابِقَةٌ · مُطَابِقُونَ | هٰذِهِ النُّسْخَةُ مُطَابِقَةٌ لِلْأَصْلِ. | Cette copie est conforme à l'original.
-ar:frequence:muqni | مُقْنِعٌ | convaincant | adj | B1 | muqniʿ | مُقْنِعَةٌ · مُقْنِعُونَ | كَانَ جَوَابُهُ مُقْنِعًا. | Sa réponse était convaincante.
-ar:frequence:mulihh | مُلِحٌّ | pressant, urgent | adj | B1 | muliḥḥ | مُلِحَّةٌ · مُلِحُّونَ | عِنْدِي حَاجَةٌ مُلِحَّةٌ إِلَى الْمَاءِ. | J'ai un besoin pressant d'eau.
-ar:frequence:muwahhad | مُوَحَّدٌ | unifié | adj | B1 | muwaḥḥad | مُوَحَّدَةٌ · مُوَحَّدُونَ | لِلطُّلَّابِ زِيٌّ مُوَحَّدٌ فِي الْمَدْرَسَةِ. | Les élèves portent un uniforme unifié à l'école.
+ar:frequence:murattab | مُرَتَّبٌ | rangé, ordonné | adj | B1 | murattab | مُرَتَّبَةٌ | غُرْفَتُهَا مُرَتَّبَةٌ دَائِمًا. | Sa chambre est toujours rangée.
+ar:frequence:musallam | مُسَلَّمٌ | admis, remis | adj | B1 | musallam | مُسَلَّمَةٌ | الْأَمْرُ مُسَلَّمٌ بِهِ عِنْدَ الْجَمِيعِ. | Cette chose est admise par tout le monde.
+ar:frequence:mustana | مُصْطَنَعٌ | artificiel | adj | B1 | muṣṭanaʿ | مُصْطَنَعَةٌ | اِبْتِسَامَتُهُ مُصْطَنَعَةٌ وَلَيْسَتْ حَقِيقِيَّةً. | Son sourire est artificiel et non sincère.
+ar:frequence:mutabiq | مُطَابِقٌ | conforme | adj | B1 | muṭābiq | مُطَابِقَةٌ | هٰذِهِ النُّسْخَةُ مُطَابِقَةٌ لِلْأَصْلِ. | Cette copie est conforme à l'original.
+ar:frequence:muqni | مُقْنِعٌ | convaincant | adj | B1 | muqniʿ | مُقْنِعَةٌ | كَانَ جَوَابُهُ مُقْنِعًا. | Sa réponse était convaincante.
+ar:frequence:mulihh | مُلِحٌّ | pressant, urgent | adj | B1 | muliḥḥ | مُلِحَّةٌ | عِنْدِي حَاجَةٌ مُلِحَّةٌ إِلَى الْمَاءِ. | J'ai un besoin pressant d'eau.
+ar:frequence:muwahhad | مُوَحَّدٌ | unifié | adj | B1 | muwaḥḥad | مُوَحَّدَةٌ | لِلطُّلَّابِ زِيٌّ مُوَحَّدٌ فِي الْمَدْرَسَةِ. | Les élèves portent un uniforme unifié à l'école.
 ar:frequence:hadd-aigu | حَادٌّ | aigu, vif, tranchant | adj | B1 | ḥādd | حَادَّةٌ · حِدَادٌ | السِّكِّينُ حَادَّةٌ فَاحْذَرْ. | Le couteau est tranchant, fais attention.
-ar:frequence:hasim | حَاسِمٌ | décisif | adj | B1 | ḥāsim | حَاسِمَةٌ · حَاسِمُونَ | كَانَ الْهَدَفُ الْأَخِيرُ حَاسِمًا فِي الْمُبَارَاةِ. | Le dernier but a été décisif dans le match.
-ar:frequence:hayawiyy | حَيَوِيٌّ | vital, dynamique | adj | B1 | ḥayawī | حَيَوِيَّةٌ · حَيَوِيُّونَ | الْمَاءُ عُنْصُرٌ حَيَوِيٌّ لِلْإِنْسَانِ. | L'eau est un élément vital pour l'homme.
+ar:frequence:hasim | حَاسِمٌ | décisif | adj | B1 | ḥāsim | حَاسِمَةٌ | كَانَ الْهَدَفُ الْأَخِيرُ حَاسِمًا فِي الْمُبَارَاةِ. | Le dernier but a été décisif dans le match.
+ar:frequence:hayawiyy | حَيَوِيٌّ | vital, dynamique | adj | B1 | ḥayawī | حَيَوِيَّةٌ | الْمَاءُ عُنْصُرٌ حَيَوِيٌّ لِلْإِنْسَانِ. | L'eau est un élément vital pour l'homme.
 ar:frequence:asil | أَصِيلٌ | authentique, originel | adj | B1 | aṣīl | أَصِيلَةٌ · أُصَلَاءُ | هٰذِهِ لَوْحَةٌ أَصِيلَةٌ لَيْسَتْ نُسْخَةً. | C'est un tableau authentique, pas une copie.
-ar:frequence:tamm | تَامٌّ | complet, parfait | adj | B1 | tāmm | تَامَّةٌ · تَامُّونَ | أَنَا عَلَى ثِقَةٍ تَامَّةٍ بِأَخِي. | J'ai une confiance totale en mon frère.
-ar:frequence:thabit | ثَابِتٌ | stable, constant ; invariant | adj | B1 | thābit | ثَابِتَةٌ · ثَابِتُونَ | بَقِيَ سِعْرُ الْخُبْزِ ثَابِتًا طُولَ السَّنَةِ. | Le prix du pain est resté stable toute l'année.
+ar:frequence:tamm | تَامٌّ | complet, parfait | adj | B1 | tāmm | تَامَّةٌ | أَنَا عَلَى ثِقَةٍ تَامَّةٍ بِأَخِي. | J'ai une confiance totale en mon frère.
+ar:frequence:thabit | ثَابِتٌ | stable, constant ; invariant | adj | B1 | thābit | ثَابِتَةٌ | بَقِيَ سِعْرُ الْخُبْزِ ثَابِتًا طُولَ السَّنَةِ. | Le prix du pain est resté stable toute l'année.
 ar:frequence:jawhari | جَوْهَرِيٌّ | essentiel ; fondamental, substantiel | adj | B1 | jawharī | جَوْهَرِيَّةٌ | هُنَاكَ فَرْقٌ جَوْهَرِيٌّ بَيْنَ الْأَمْرَيْنِ. | Il y a une différence essentielle entre les deux choses.
 ar:frequence:hassas | حَسَّاسٌ | sensible | adj | B1 | ḥassās | حَسَّاسَةٌ · حَسَّاسُونَ | جِلْدُ الطِّفْلِ حَسَّاسٌ جِدًّا. | La peau de l'enfant est très sensible.
 ar:frequence:rafi | رَفِيعٌ | élevé, noble, fin | adj | B1 | rafīʿ | رَفِيعَةٌ · رِفَاعٌ | يَشْغَلُ مَنْصِبًا رَفِيعًا فِي الدَّوْلَةِ. | Il occupe un poste élevé dans l'État.
-ar:frequence:zaid | زَائِدٌ | excédentaire, en plus | adj | B1 | zāʾid | زَائِدَةٌ · زَائِدُونَ | عِنْدِي قَلَمٌ زَائِدٌ يَا صَدِيقِي. | J'ai un stylo en trop, mon ami.
+ar:frequence:zaid | زَائِدٌ | excédentaire, en plus | adj | B1 | zāʾid | زَائِدَةٌ | عِنْدِي قَلَمٌ زَائِدٌ يَا صَدِيقِي. | J'ai un stylo en trop, mon ami.
 ar:frequence:shahir | شَهِيرٌ | célèbre | adj | B1 | shahīr | شَهِيرَةٌ · شُهَرَاءُ | زُرْنَا مَسْجِدًا شَهِيرًا فِي الْمَدِينَةِ. | Nous avons visité une célèbre mosquée de la ville.
-ar:frequence:safin | صَافٍ | pur, limpide | adj | B1 | ṣāfin | صَافِيَةٌ · صَافُونَ | شَرِبْنَا مَاءً صَافِيًا مِنَ النَّبْعِ. | Nous avons bu une eau limpide de la source.
+ar:frequence:safin | صَافٍ | pur, limpide | adj | B1 | ṣāfin | صَافِيَةٌ | شَرِبْنَا مَاءً صَافِيًا مِنَ النَّبْعِ. | Nous avons bu une eau limpide de la source.
 ar:frequence:sarih | صَرِيحٌ | franc, explicite | adj | B1 | ṣarīḥ | صَرِيحَةٌ · صُرَحَاءُ | أُحِبُّ الرَّجُلَ الصَّرِيحَ فِي كَلَامِهِ. | J'aime l'homme franc dans ses paroles.
 ar:frequence:ajiz | عَاجِزٌ | incapable, impuissant | adj | B1 | ʿājiz | عَاجِزَةٌ · عَاجِزُونَ | أَنَا عَاجِزٌ عَنْ حَمْلِ هٰذَا الصُّنْدُوقِ. | Je suis incapable de porter cette caisse.
 ar:frequence:ajil | عَاجِلٌ | urgent | adj | B1 | ʿājil | عَاجِلَةٌ | وَصَلَنِي خَبَرٌ عَاجِلٌ مِنَ الْمُسْتَشْفَى. | Une nouvelle urgente m'est parvenue de l'hôpital.
 ar:frequence:atifi | عَاطِفِيٌّ | sentimental, affectif | adj | B1 | ʿāṭifī | عَاطِفِيَّةٌ · عَاطِفِيُّونَ | هُوَ رَجُلٌ عَاطِفِيٌّ يَبْكِي بِسُرْعَةٍ. | C'est un homme sensible qui pleure vite.
-ar:frequence:ashwai | عَشْوَائِيٌّ | aléatoire, désordonné | adj | B1 | ʿashwāʾī | عَشْوَائِيَّةٌ · عَشْوَائِيُّونَ | اِخْتَارَ الْحَاسُوبُ رَقْمًا عَشْوَائِيًّا. | L'ordinateur a choisi un nombre aléatoire.
+ar:frequence:ashwai | عَشْوَائِيٌّ | aléatoire, désordonné | adj | B1 | ʿashwāʾī | عَشْوَائِيَّةٌ | اِخْتَارَ الْحَاسُوبُ رَقْمًا عَشْوَائِيًّا. | L'ordinateur a choisi un nombre aléatoire.
 ar:frequence:asabi | عَصَبِيٌّ | nerveux ; neuronal | adj | B1 | ʿaṣabī | عَصَبِيَّةٌ · عَصَبِيُّونَ | يَصِيرُ أَخِي عَصَبِيًّا عِنْدَ الْغَضَبِ. | Mon frère devient nerveux quand il se met en colère.
 ar:frequence:anif-violent | عَنِيفٌ | violent | adj | B1 | ʿanīf | عَنِيفَةٌ · عَنِيفُونَ | وَقَعَ زِلْزَالٌ عَنِيفٌ لَيْلًا. | Un séisme violent a eu lieu la nuit.
-ar:frequence:ghamid | غَامِضٌ | obscur, ambigu | adj | B1 | ghāmiḍ | غَامِضَةٌ · غَامِضُونَ | كَانَ جَوَابُهُ غَامِضًا لَا يُفْهَمُ. | Sa réponse était obscure, on ne la comprenait pas.
-ar:frequence:naqis | نَاقِصٌ | incomplet, défectueux | adj | B1 | nāqiṣ | نَاقِصَةٌ · نَاقِصُونَ | هٰذِهِ الْقَائِمَةُ نَاقِصَةٌ. | Cette liste est incomplète.
-ar:frequence:darr | ضَارٌّ | nuisible | adj | B1 | ḍārr | ضَارَّةٌ · ضَارُّونَ | التَّدْخِينُ ضَارٌّ بِالصِّحَّةِ. | Fumer nuit à la santé.
-ar:frequence:nafi | نَافِعٌ | utile | adj | B1 | nāfiʿ | نَافِعَةٌ · نَافِعُونَ | هٰذَا كِتَابٌ نَافِعٌ لِلطُّلَّابِ. | C'est un livre utile pour les étudiants.
-ar:frequence:naim | نَاعِمٌ | doux, souple | adj | B1 | nāʿim | نَاعِمَةٌ · نَاعِمُونَ | قُمَاشُ هٰذَا الثَّوْبِ نَاعِمٌ. | Le tissu de cette robe est doux.
-ar:frequence:mutaharrik | مُتَحَرِّكٌ | mobile | adj | B1 | mutaḥarrik | مُتَحَرِّكَةٌ · مُتَحَرِّكُونَ | هٰذَا هَاتِفٌ مُتَحَرِّكٌ. | C'est un téléphone mobile.
+ar:frequence:ghamid | غَامِضٌ | obscur, ambigu | adj | B1 | ghāmiḍ | غَامِضَةٌ | كَانَ جَوَابُهُ غَامِضًا لَا يُفْهَمُ. | Sa réponse était obscure, on ne la comprenait pas.
+ar:frequence:naqis | نَاقِصٌ | incomplet, défectueux | adj | B1 | nāqiṣ | نَاقِصَةٌ | هٰذِهِ الْقَائِمَةُ نَاقِصَةٌ. | Cette liste est incomplète.
+ar:frequence:darr | ضَارٌّ | nuisible | adj | B1 | ḍārr | ضَارَّةٌ | التَّدْخِينُ ضَارٌّ بِالصِّحَّةِ. | Fumer nuit à la santé.
+ar:frequence:nafi | نَافِعٌ | utile | adj | B1 | nāfiʿ | نَافِعَةٌ | هٰذَا كِتَابٌ نَافِعٌ لِلطُّلَّابِ. | C'est un livre utile pour les étudiants.
+ar:frequence:naim | نَاعِمٌ | doux, souple | adj | B1 | nāʿim | نَاعِمَةٌ | قُمَاشُ هٰذَا الثَّوْبِ نَاعِمٌ. | Le tissu de cette robe est doux.
+ar:frequence:mutaharrik | مُتَحَرِّكٌ | mobile | adj | B1 | mutaḥarrik | مُتَحَرِّكَةٌ · مُتَحَرِّكُونَ | لِهٰذِهِ الْآلَةِ أَجْزَاءٌ مُتَحَرِّكَةٌ. | Cette machine a des pièces mobiles.
 ar:frequence:muntazim | مُنْتَظِمٌ | régulier | adj | B1 | muntaẓim | مُنْتَظِمَةٌ · مُنْتَظِمُونَ | يُمَارِسُ أَخِي الرِّيَاضَةَ بِشَكْلٍ مُنْتَظِمٍ. | Mon frère pratique le sport de façon régulière.
 ar:frequence:murtah | مُرْتَاحٌ | à l'aise, reposé | adj | B1 | murtāḥ | مُرْتَاحَةٌ · مُرْتَاحُونَ | أَنَا مُرْتَاحٌ فِي بَيْتِي الْجَدِيدِ. | Je suis à l'aise dans ma nouvelle maison.
 ar:frequence:ghaib | غَائِبٌ | absent | adj | B1 | ghāʾib | غَائِبَةٌ · غَائِبُونَ | كَانَ التِّلْمِيذُ غَائِبًا أَمْسِ. | L'élève était absent hier.
@@ -543,7 +543,7 @@ ar:frequence:tarif-amusant | طَرِيفٌ | amusant, original | adj | C1 | ṭ
 ar:frequence:tariyy | طَرِيٌّ | frais, tendre | adj | C1 | ṭarī | طَرِيَّةٌ | اِشْتَرَيْتُ خُبْزًا طَرِيًّا مِنَ الْفُرْنِ. | J'ai acheté du pain frais au four.
 ar:frequence:tafif | طَفِيفٌ | léger, minime | adj | C1 | ṭafīf | طَفِيفَةٌ | حَدَثَ تَغَيُّرٌ طَفِيفٌ فِي دَرَجَةِ الْحَرَارَةِ. | Il y a eu un léger changement de température.
 ar:frequence:taliq | طَلِيقٌ | libre, délié ; en liberté (se dit d'un criminel) | adj | C1 | ṭalīq | طَلِيقَةٌ · طُلَقَاءُ | أُطْلِقَ سَرَاحُ الْأَسِيرِ فَعَادَ طَلِيقًا. | Le prisonnier a été libéré et est revenu libre.
-ar:frequence:amir-prospere | عَامِرٌ | prospère, peuplé | adj | C1 | ʿāmir | عَامِرَةٌ · عَامِرُونَ | كَانَتِ الْقَرْيَةُ عَامِرَةً بِالنَّاسِ. | Le village était peuplé de monde.
+ar:frequence:amir-prospere | عَامِرٌ | prospère, peuplé | adj | C1 | ʿāmir | عَامِرَةٌ · عَامِرُونَ | كَانَتِ الْقَرْيَةُ عَامِرَةً بِالنَّاسِ. | Le village était plein de monde.
 ar:frequence:atiq | عَتِيقٌ | ancien, antique | adj | C1 | ʿatīq | عَتِيقَةٌ | يَجْمَعُ أَبِي أَثَاثًا عَتِيقًا. | Mon père collectionne des meubles anciens.
 ar:frequence:adim | عَدِيمٌ | dépourvu de | adj | C1 | ʿadīm | عَدِيمَةٌ · عُدَمَاءُ | هُوَ عَدِيمُ الْخِبْرَةِ فِي هٰذَا الْمَجَالِ. | Il est dépourvu d'expérience dans ce domaine.
 ar:frequence:adhb | عَذْبٌ | doux, agréable (eau, voix) ; d'eau douce | adj | C1 | ʿadhb | عَذْبَةٌ · عِذَابٌ | شَرِبَ الْمُسَافِرُ مَاءً عَذْبًا. | Le voyageur a bu de l'eau douce.
@@ -692,7 +692,7 @@ ar:adjectifs:fakhm | فَخْمٌ | de luxe, somptueux | adj | C1 | fakhm | فَ
 ar:adjectifs:mubakkir | مُبَكِّرٌ | prématuré, précoce | adj | C1 | mubakkir | مُبَكِّرَةٌ | كَانَ الْحُكْمُ مُبَكِّرًا. | Le jugement était prématuré.
 ar:adjectifs:hail | هَائِلٌ | monumental, immense | adj | C1 | hāʾil | هَائِلَةٌ · هَائِلُونَ | بَذَلَ الْبَاحِثُ جُهْدًا هَائِلًا. | Le chercheur a fourni un effort monumental.
 ar:adjectifs:wahshi | وَحْشِيٌّ | monstrueux, sauvage, barbare ; sauvage (non domestiqué) | adj | C1 | waḥshī | وَحْشِيَّةٌ · وَحْشِيُّونَ | اِرْتَكَبُوا فِعْلًا وَحْشِيًّا. | Ils ont commis un acte monstrueux.
-ar:adjectifs:qadim-jiddan | قَدِيمٌ جِدًّا | archaïque, très ancien | adj | C1 | qadīm jiddan | قَدِيمَةٌ جِدًّا | هٰذِهِ الْكَلِمَةُ قَدِيمَةٌ جِدًّا. | Ce mot est archaïque.
+ar:adjectifs:qadim-jiddan | قَدِيمٌ جِدًّا | très ancien, archaïque | adj | C1 | qadīm jiddan | قَدِيمَةٌ جِدًّا | هٰذِهِ الْكَلِمَةُ قَدِيمَةٌ جِدًّا. | Ce mot est très ancien.
 ar:adjectifs:mutaawwid | مُتَعَوِّدٌ | habitué, accoutumé | adj | C1 | mutaʿawwid | مُتَعَوِّدَةٌ · مُتَعَوِّدُونَ | أَنَا مُتَعَوِّدٌ عَلَى السَّهَرِ. | Je suis habitué à veiller tard.
 ar:adjectifs:dhu-imtiyaz | ذُو اِمْتِيَازٍ | privilégié | adj | C1 | dhū imtiyāz | ذَاتُ اِمْتِيَازٍ · ذَوُو اِمْتِيَازٍ | هُوَ ذُو اِمْتِيَازٍ فِي الشَّرِكَةِ. | Il a un statut privilégié dans l'entreprise.
 ar:adjectifs:ratib-2 | رَطِبٌ | moite, humide | adj | C1 | raṭib | رَطِبَةٌ · رَطِبُونَ | كَانَتْ يَدُهُ رَطِبَةً. | Sa main était moite.
@@ -866,7 +866,7 @@ ar:adjectifs:fatir | فَاتِرٌ | alangui, mou ; tiède | adj | C2 | fātir 
 ar:adjectifs:wabil | وَبِيلٌ | pernicieux, funeste | adj | C2 | wabīl | وَبِيلَةٌ | لِلْإِدْمَانِ أَثَرٌ وَبِيلٌ عَلَى الصِّحَّةِ. | La dépendance a un effet pernicieux sur la santé.
 ar:adjectifs:hadd-as-sawt | حَادُّ الصَّوْتِ | strident, perçant | adj | C2 | ḥādd aṣ-ṣawt | حَادَّةُ الصَّوْتِ | صَوْتُ الصَّافِرَةِ حَادٌّ جِدًّا. | Le son du sifflet est très strident.
 ar:adjectifs:la-yumkin-ad-difa-anh | لَا يُمْكِنُ الدِّفَاعُ عَنْهُ | intenable, indéfendable | adj | C2 | lā yumkin ad-difāʿ ʿanh | - | مَوْقِفُهُ لَا يُمْكِنُ الدِّفَاعُ عَنْهُ. | Sa position est indéfendable.
-ar:adjectifs:mushib | مُسْهِبٌ | prolixe, verbeux | adj | C2 | mushib | مُسْهِبَةٌ | كَانَ خِطَابُهُ مُسْهِبًا مُمِلًّا. | Son discours était prolixe et ennuyeux.
+ar:adjectifs:mushib | مُسْهِبٌ | prolixe, verbeux | adj | C2 | mus-hib | مُسْهِبَةٌ | كَانَ خِطَابُهُ مُسْهِبًا مُمِلًّا. | Son discours était prolixe et ennuyeux.
 ar:adjectifs:fattak | فَتَّاكٌ | virulent, meurtrier | adj | C2 | fattāk | فَتَّاكَةٌ | اِنْتَشَرَ فَيْرُوسٌ فَتَّاكٌ فِي الْمَدِينَةِ. | Un virus virulent s'est répandu dans la ville.
 ar:adjectifs:manhul | مَنْحُولٌ | apocryphe, faussement attribué | adj | C2 | manḥūl | مَنْحُولَةٌ | هٰذَا الْبَيْتُ مَنْحُولٌ نُسِبَ إِلَى الْمُتَنَبِّي زُورًا. | Ce vers est apocryphe, attribué à tort à al-Moutanabbi.
 ar:adjectifs:mufrit-al-halawa | مُفْرِطُ الْحَلَاوَةِ | écœurant (trop sucré) | adj | C2 | mufriṭ al-ḥalāwa | مُفْرِطَةُ الْحَلَاوَةِ | كَانَتِ الْحَلْوَى مُفْرِطَةَ الْحَلَاوَةِ. | Le dessert était écœurant de sucre.
@@ -877,12 +877,12 @@ ar:adjectifs:raji | رَجْعِيٌّ | rétrograde, réactionnaire | adj | C2 
 ar:adjectifs:muarqil | مُعَرْقِلٌ | qui fait obstruction | adj | C2 | muʿarqil | مُعَرْقِلَةٌ | اِتَّهَمُوهُ بِمَوْقِفٍ مُعَرْقِلٍ لِلْمُفَاوَضَاتِ. | Ils l'ont accusé d'une attitude qui fait obstruction aux négociations.
 ar:adjectifs:muftarad | مُفْتَرَضٌ | putatif, présumé, supposé | adj | C2 | muftaraḍ | مُفْتَرَضَةٌ | اِعْتَقَلَتِ الشُّرْطَةُ الْمُجْرِمَ الْمُفْتَرَضَ. | La police a arrêté le criminel présumé.
 ar:adjectifs:tahdhiri | تَحْذِيرِيٌّ | d'avertissement, de mise en garde (récit, leçon) | adj | C2 | taḥdhīrī | تَحْذِيرِيَّةٌ | قَرَأْنَا قِصَّةً تَحْذِيرِيَّةً عَنِ الطَّمَعِ. | Nous avons lu un récit de mise en garde sur la cupidité.
-ar:adjectifs:ghayr-munhaz | غَيْرُ مُنْحَازٍ | impartial | adj | C2 | ghayr munḥāz | - | كَانَ الْحَكَمُ غَيْرَ مُنْحَازٍ لِأَحَدٍ. | L'arbitre n'était partial envers personne.
+ar:adjectifs:ghayr-munhaz | غَيْرُ مُنْحَازٍ | impartial | adj | C2 | ghayr munḥāz | - | كَانَ الْحَكَمُ غَيْرَ مُنْحَازٍ لِأَحَدٍ. | L'arbitre ne prenait parti pour personne.
 ar:adjectifs:qayda-l-idad | قَيْدَ الْإِعْدَادِ | en préparation, en cours | expr | C2 | qayda l-iʿdād | - | الْمَشْرُوعُ الْجَدِيدُ قَيْدَ الْإِعْدَادِ. | Le nouveau projet est en préparation.
 ar:adjectifs:amiri | أَمِيرِيٌّ | princier | adj | C2 | amīrī | أَمِيرِيَّةٌ | عَاشَ فِي قَصْرٍ أَمِيرِيٍّ. | Il a vécu dans un palais princier.
 ar:adjectifs:qabil-li-t-tamyiz | قَابِلٌ لِلتَّمْيِيزِ | distinguable | adj | C2 | qābil li-t-tamyīz | قَابِلَةٌ لِلتَّمْيِيزِ | الْخَطَّانِ قَابِلَانِ لِلتَّمْيِيزِ بِسُهُولَةٍ. | Les deux écritures se distinguent facilement.
 ar:adjectifs:la-yuqas | لَا يُقَاسُ | incommensurable | adj | C2 | lā yuqās | - | لِلْأُمِّ فَضْلٌ لَا يُقَاسُ. | Le mérite de la mère est incommensurable.
-ar:adjectifs:hasan-al-manzar | حَسَنُ الْمَنْظَرِ | joli, de belle apparence | adj | C2 | ḥasan al-manẓar | حَسَنَةُ الْمَنْظَرِ | رَأَيْتُ طِفْلَةً حَسَنَةَ الْمَنْظَرِ. | J'ai vu une petite fille jolie.
+ar:adjectifs:hasan-al-manzar | حَسَنُ الْمَنْظَرِ | joli, de belle apparence | adj | C2 | ḥasan al-manẓar | حَسَنَةُ الْمَنْظَرِ | رَأَيْتُ طِفْلَةً حَسَنَةَ الْمَنْظَرِ. | J'ai vu une jolie petite fille.
 ar:adjectifs:la-shuuri | لَا شُعُورِيٌّ | subliminal, inconscient | adj | C2 | lā shuʿūrī | لَا شُعُورِيَّةٌ | تَحْمِلُ بَعْضُ الْإِعْلَانَاتِ رَسَائِلَ لَا شُعُورِيَّةً. | Certaines publicités portent des messages subliminaux.
 ar:adjectifs:ghabir | غَابِرٌ | révolu, d'antan | adj | C2 | ghābir | غَابِرَةٌ | نَتَذَكَّرُ الْأَيَّامَ الْغَابِرَةَ. | Nous nous souvenons des jours d'antan.
 ar:adjectifs:mujazza | مُجَزَّأٌ | fragmentaire, fragmenté | adj | C2 | mujazzaʾ | مُجَزَّأَةٌ | وَصَلَتْنَا مَعْلُومَاتٌ مُجَزَّأَةٌ. | Des informations fragmentaires nous sont parvenues.
@@ -934,7 +934,7 @@ ar:adjectifs:mufrit-al-atifiyya | مُفْرِطُ الْعَاطِفِيَّة�
 ar:adjectifs:jazim | جَازِمٌ | catégorique, péremptoire, ferme | adj | C2 | jāzim | جَازِمَةٌ | كَانَ جَوَابُهُ جَازِمًا لَا يَقْبَلُ النِّقَاشَ. | Sa réponse était péremptoire et n'admettait pas la discussion.
 ar:adjectifs:jahwariyy | جَهْوَرِيٌّ | tonitruant, de stentor (voix) | adj | C2 | jahwarī | جَهْوَرِيَّةٌ | كَانَ لِلْخَطِيبِ صَوْتٌ جَهْوَرِيٌّ. | L'orateur avait une voix de stentor.
 ar:adjectifs:mughrid | مُغْرِضٌ | tendancieux, partial, malveillant | adj | C2 | mughriḍ | مُغْرِضَةٌ | نَشَرَتِ الصَّحِيفَةُ تَقْرِيرًا مُغْرِضًا. | Le journal a publié un rapport tendancieux.
-ar:adjectifs:jadir-bi-ath-thana | جَدِيرٌ بِالثَّنَاءِ | méritoire, digne d'éloge | adj | C2 | jadīr bi ath-thanāʾ | - | بَذَلَ الْمُتَطَوِّعُونَ جُهْدًا جَدِيرًا بِالثَّنَاءِ. | Les bénévoles ont fourni un effort méritoire.
+ar:adjectifs:jadir-bi-ath-thana | جَدِيرٌ بِالثَّنَاءِ | méritoire, digne d'éloge | adj | C2 | jadīr bi-th-thanāʾ | - | بَذَلَ الْمُتَطَوِّعُونَ جُهْدًا جَدِيرًا بِالثَّنَاءِ. | Les bénévoles ont fourni un effort méritoire.
 ar:adjectifs:ishrafiyy | إِشْرَافِيٌّ | de surveillance, d'encadrement | adj | C2 | ishrāfī | إِشْرَافِيَّةٌ | يَشْغَلُ مَنْصِبًا إِشْرَافِيًّا فِي الْمَصْنَعِ. | Il occupe un poste d'encadrement à l'usine.
 `,
 );

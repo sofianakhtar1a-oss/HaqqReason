@@ -59,7 +59,7 @@ ar:animaux:bitriq | بِطْرِيقٌ | manchot, pingouin | n | A2 | biṭrīq 
 ar:animaux:buma | بُومَةٌ | hibou, chouette | n | A2 | būma | بُومٌ | تَصْطَادُ الْبُومَةُ فِي اللَّيْلِ. | La chouette chasse la nuit.
 ar:animaux:halazun | حَلَزُونٌ | escargot | n | A2 | ḥalazūn | حَلَزُونَاتٌ | يَمْشِي الْحَلَزُونُ بِبُطْءٍ شَدِيدٍ. | L'escargot avance très lentement.
 ar:animaux:dhayl | ذَيْلٌ | queue | n | A2 | dhayl | أَذْيَالٌ | يُحَرِّكُ الْكَلْبُ ذَيْلَهُ فَرَحًا. | Le chien remue la queue de joie.
-ar:animaux:nabaha | نَبَحَ | aboyer | v | A2 | nabaḥa | يَنْبَحُ · نُبَاحٌ | نَبَحَ الْكَلْبُ عَلَى الْغَرِيبِ. | Le chien a aboyé sur l'étranger.
+ar:animaux:nabaha | نَبَحَ | aboyer | v | A2 | nabaḥa | يَنْبَحُ · نُبَاحٌ | نَبَحَ الْكَلْبُ عَلَى الْغَرِيبِ. | Le chien a aboyé contre l'étranger.
 ar:animaux:qafas | قَفَصٌ | cage | n | A2 | qafaṣ | أَقْفَاصٌ | الطَّائِرُ دَاخِلَ الْقَفَصِ. | L'oiseau est à l'intérieur de la cage.
 ar:animaux:dubb-qutbi | دُبٌّ قُطْبِيٌّ | ours polaire | n | A2 | dubb quṭbī | - | يَعِيشُ الدُّبُّ الْقُطْبِيُّ فِي الثَّلْجِ. | L'ours polaire vit dans la neige.
 ar:animaux:dinasur | دِينَاصُورٌ | dinosaure | n | A2 | dīnāṣūr | دِينَاصُورَاتٌ | عَاشَ الدِّينَاصُورُ قَبْلَ مَلَايِينِ السِّنِينَ. | Le dinosaure a vécu il y a des millions d'années.
@@ -174,7 +174,7 @@ ar:animaux:kabsh | كَبْشٌ | bélier, mouton (mâle) | n | B2 | kabsh | ك�
 ar:animaux:fahd | فَهْدٌ | guépard | n | B2 | fahd | فُهُودٌ | الْفَهْدُ أَسْرَعُ حَيَوَانٍ بَرِّيٍّ. | Le guépard est l'animal sauvage le plus rapide.
 ar:animaux:naama | نَعَامَةٌ | autruche | n | B2 | naʿāma | نَعَامٌ | لَا تَطِيرُ النَّعَامَةُ لٰكِنَّهَا تَجْرِي بِسُرْعَةٍ. | L'autruche ne vole pas mais elle court vite.
 ar:animaux:baghl | بَغْلٌ | mulet, mule | n | B2 | baghl | بِغَالٌ | يَحْمِلُ الْبَغْلُ أَثْقَالًا ثَقِيلَةً عَلَى ظَهْرِهِ. | Le mulet porte de lourdes charges sur son dos.
-ar:animaux:zinifa | زِعْنِفَةٌ | nageoire | n | B2 | zinʿifa | زَعَانِفُ | تُحَرِّكُ السَّمَكَةُ زِعْنِفَتَهَا لِتَسْبَحَ. | Le poisson remue sa nageoire pour nager.
+ar:animaux:zinifa | زِعْنِفَةٌ | nageoire | n | B2 | ziʿnifa | زَعَانِفُ | تُحَرِّكُ السَّمَكَةُ زِعْنِفَتَهَا لِتَسْبَحَ. | Le poisson remue sa nageoire pour nager.
 ar:animaux:zamjara | زَمْجَرَ | grogner, gronder | v | B2 | zamjara | يُزَمْجِرُ · زَمْجَرَةٌ | زَمْجَرَ الْكَلْبُ فِي وَجْهِ الْغَرِيبِ. | Le chien a grogné face à l'étranger.
 ar:animaux:fahha | فَحَّ | siffler (serpent) | v | B2 | faḥḥa | يَفِحُّ · فَحِيحٌ | فَحَّتِ الْأَفْعَى حِينَ اقْتَرَبْنَا. | La vipère a sifflé quand nous nous sommes approchés.
 ar:animaux:tafaqqasa | تَفَقَّسَ | éclore | v | B2 | tafaqqasa | يَتَفَقَّسُ · تَفَقُّسٌ | تَفَقَّسَتِ الْبَيْضَةُ وَخَرَجَ فَرُّوجٌ صَغِيرٌ. | L'œuf a éclos et un petit poussin en est sorti.
@@ -187,7 +187,7 @@ ar:animaux:sirb-asmak | سِرْبُ أَسْمَاكٍ | banc de poissons | n |
 ar:animaux:shibl | شِبْلٌ | lionceau, petit d'un fauve | n | B2 | shibl | أَشْبَالٌ | يَتَعَلَّمُ الشِّبْلُ الصَّيْدَ مِنْ أُمِّهِ. | Le lionceau apprend la chasse auprès de sa mère.
 ar:animaux:tawus | طَاوُوسٌ | paon | n | B2 | ṭāwūs | طَوَاوِيسُ | نَشَرَ الطَّاوُوسُ ذَيْلَهُ الْجَمِيلَ. | Le paon a déployé sa belle queue.
 ar:animaux:habbar | حَبَّارٌ | calmar | n | B2 | ḥabbār | حَبَّارَاتٌ | يَنْفُثُ الْحَبَّارُ حِبْرًا أَسْوَدَ. | Le calmar projette une encre noire.
-ar:animaux:mahara | مَحَارَةٌ | huître, coquillage bivalve ; coquillage (palourde) | n | B2 | maḥāra | مَحَارٌ | تُخَبِّئُ الْمَحَارَةُ لُؤْلُؤَةً دَاخِلَهَا. | Le coquillage cache une perle à l'intérieur.
+ar:animaux:mahara | مَحَارَةٌ | huître, coquillage bivalve | n | B2 | maḥāra | مَحَارٌ | تُخَبِّئُ الْمَحَارَةُ لُؤْلُؤَةً دَاخِلَهَا. | Le coquillage cache une perle à l'intérieur.
 ar:animaux:hisan-al-bahr | حِصَانُ الْبَحْرِ | hippocampe | n | B2 | ḥiṣān al-baḥr | - | حِصَانُ الْبَحْرِ سَمَكَةٌ صَغِيرَةٌ غَرِيبَةُ الشَّكْلِ. | L'hippocampe est un petit poisson à la forme étrange.
 ar:animaux:qundus | قُنْدُسٌ | castor | n | B2 | qundus | قَنَادِسُ | يَبْنِي الْقُنْدُسُ سَدًّا مِنَ الْأَغْصَانِ. | Le castor construit un barrage de branches.
 ar:animaux:alam-al-hayawan | عَالَمُ الْحَيَوَانِ | règne animal, monde animal | n | B2 | ʿālam al-ḥayawān | - | نُشَاهِدُ فِيلْمًا عَنْ عَالَمِ الْحَيَوَانِ. | Nous regardons un film sur le monde animal.
@@ -230,12 +230,12 @@ ar:animaux:sarrar-al-layl | صَرَّارُ اللَّيْلِ | grillon | n | 
 ar:animaux:tays | تَيْسٌ | bouc | n | B2 | tays | تُيُوسٌ | نَطَحَ التَّيْسُ السُّورَ بِقَرْنَيْهِ. | Le bouc a donné des coups de cornes dans la clôture.
 ar:animaux:milaf | مِعْلَفٌ | mangeoire, auge | n | B2 | miʿlaf | مَعَالِفُ | وَضَعَ الْفَلَّاحُ التِّبْنَ فِي الْمِعْلَفِ. | Le paysan a mis la paille dans la mangeoire.
 ar:animaux:libda | لِبْدَةٌ | crinière (du lion) | n | B2 | libda | لِبَدٌ | لِبْدَةُ الْأَسَدِ طَوِيلَةٌ وَكَثِيفَةٌ. | La crinière du lion est longue et épaisse.
-ar:animaux:kharkhara | خَرْخَرَ | ronronner | v | B2 | kharkhara | يُخَرْخِرُ · خَرْخَرَةٌ | خَرْخَرَتِ الْقِطَّةُ عَلَى رُكْبَتَيَّ. | Le chat a ronronné sur mes genoux.
+ar:animaux:kharkhara | خَرْخَرَ | ronronner | v | B2 | kharkhara | يُخَرْخِرُ · خَرْخَرَةٌ | خَرْخَرَتِ الْقِطَّةُ عَلَى رُكْبَتَيَّ. | La chatte a ronronné sur mes genoux.
 ar:animaux:dakhala-fi-subat-shitwiyy | دَخَلَ فِي سُبَاتٍ شِتْوِيٍّ | hiberner | expr | B2 | dakhala fī subāt shitwī | - | دَخَلَ الدُّبُّ فِي سُبَاتٍ شِتْوِيٍّ مَعَ أَوَّلِ الْبَرْدِ. | L'ours a hiberné dès les premiers froids.
 ar:animaux:qudaa | قُضَاعَةٌ | loutre | n | B2 | quḍāʿa | قُضَاعَاتٌ | تَسْبَحُ الْقُضَاعَةُ فِي النَّهْرِ بِمَهَارَةٍ. | La loutre nage habilement dans la rivière.
-ar:animaux:zaby | ظَبْيٌ | antilope, gazelle | n | B2 | ẓaby | ظِبَاءٌ | رَكَضَ الظَّبْيُ فِي السَّهْلِ هَارِبًا. | L'antilope a couru dans la plaine en fuyant.
+ar:animaux:zaby | ظَبْيٌ | gazelle, antilope | n | B2 | ẓaby | ظِبَاءٌ | رَكَضَ الظَّبْيُ فِي السَّهْلِ هَارِبًا. | La gazelle a couru dans la plaine en fuyant.
 ar:animaux:kubra | كُوبْرَا | cobra | n | B2 | kūbrā | - | رَفَعَتِ الْكُوبْرَا رَأْسَهَا فَجْأَةً. | Le cobra a soudain levé la tête.
-ar:animaux:zabya | ظَبْيَةٌ | biche, gazelle femelle | n | B2 | ẓabya | ظَبْيَاتٌ | شَرِبَتِ الظَّبْيَةُ مِنَ الْعَيْنِ. | La biche a bu à la source.
+ar:animaux:zabya | ظَبْيَةٌ | gazelle femelle | n | B2 | ẓabya | ظَبْيَاتٌ | شَرِبَتِ الظَّبْيَةُ مِنَ الْعَيْنِ. | La gazelle a bu à la source.
 ar:animaux:bisun | بِيسُونٌ | bison | n | B2 | bīsūn | - | يَرْعَى الْبِيسُونُ فِي السُّهُولِ الْوَاسِعَةِ. | Le bison broute dans les vastes plaines.
 ar:animaux:insan-al-ghab | إِنْسَانُ الْغَابِ | orang-outan | n | B2 | insān al-ghāb | - | يَعِيشُ إِنْسَانُ الْغَابِ فِي غَابَاتِ إِنْدُونِيسِيَا. | L'orang-outan vit dans les forêts d'Indonésie.
 ar:animaux:baja | بَجَعٌ | pélican | n | B2 | bajaʿ | - | يَصْطَادُ الْبَجَعُ السَّمَكَ مِنَ الْمَاءِ. | Le pélican attrape des poissons dans l'eau.
@@ -247,7 +247,7 @@ ar:animaux:limur | لِيمُورٌ | lémurien | n | B2 | līmūr | لِيمُ�
 ar:animaux:khinzir-al-bahr | خِنْزِيرُ الْبَحْرِ | marsouin | n | B2 | khinzīr al-baḥr | خَنَازِيرُ الْبَحْرِ | يَقْفِزُ خِنْزِيرُ الْبَحْرِ فَوْقَ الْأَمْوَاجِ. | Le marsouin saute au-dessus des vagues.
 ar:animaux:kalb-saluqi | كَلْبٌ سَلُوقِيٌّ | lévrier | n | B2 | kalb salūqī | كِلَابٌ سَلُوقِيَّةٌ | يَرْكُضُ الْكَلْبُ السَّلُوقِيُّ بِسُرْعَةٍ كَبِيرَةٍ. | Le lévrier court très vite.
 ar:animaux:faras-an-nabi | فَرَسُ النَّبِيِّ | mante religieuse | n | B2 | faras an-nabī | - | وَقَفَتْ فَرَسُ النَّبِيِّ سَاكِنَةً عَلَى الْغُصْنِ. | La mante religieuse est restée immobile sur la branche.
-ar:animaux:anakunda | أَنَاكُونْدَا | anaconda | n | B2 | anākundā | - | تَعِيشُ الْأَنَاكُونْدَا قُرْبَ الْأَنْهَارِ. | L'anaconda vit près des fleuves.
+ar:animaux:anakunda | أَنَاكُونْدَا | anaconda | n | B2 | anākūndā | - | تَعِيشُ الْأَنَاكُونْدَا قُرْبَ الْأَنْهَارِ. | L'anaconda vit près des fleuves.
 ar:animaux:abu-al-hinna | أَبُو الْحِنَّاءِ | rouge-gorge | n | B2 | abū al-ḥinnāʾ | - | يَقِفُ أَبُو الْحِنَّاءِ عَلَى الْغُصْنِ. | Le rouge-gorge se tient sur la branche.
 ar:frequence:dik | دِيكٌ | coq | n | C1 | dīk | دُيُوكٌ · دِيَكَةٌ | يَصِيحُ الدِّيكُ عِنْدَ الْفَجْرِ. | Le coq chante à l'aube.
 ar:frequence:zimam | زِمَامٌ | bride, rênes | n | C1 | zimām | أَزِمَّةٌ | أَمْسَكَ الرَّاعِي بِزِمَامِ الْجَمَلِ. | Le berger a tenu la bride du chameau.
@@ -280,7 +280,7 @@ ar:animaux:naqqar-al-khashab | نَقَّارُ الْخَشَبِ | pic (oiseau
 ar:animaux:said-jair | صَائِدٌ جَائِرٌ | braconnier | n | C1 | ṣāʾid jāʾir | صَائِدُونَ جَائِرُونَ | قَبَضَتِ الشُّرْطَةُ عَلَى صَائِدٍ جَائِرٍ. | La police a arrêté un braconnier.
 ar:animaux:fil-al-bahr | فِيلُ الْبَحْرِ | morse | n | C1 | fīl al-baḥr | - | يَعِيشُ فِيلُ الْبَحْرِ فِي الْمِيَاهِ الْبَارِدَةِ. | Le morse vit dans les eaux froides.
 ar:animaux:fahl | فَحْلٌ | étalon, mâle reproducteur | n | C1 | faḥl | فُحُولٌ | رَبَطَ الْمُرَبِّي الْفَحْلَ فِي الْإِصْطَبْلِ. | L'éleveur a attaché l'étalon dans l'écurie.
-ar:animaux:rifq-bi-l-hayawan | رِفْقٌ بِالْحَيَوَانِ | bien-être animal, bonté envers les animaux | n | C1 | rifq bi-l-ḥayawān | - | يَدْعُو الْإِسْلَامُ إِلَى الرِّفْقِ بِالْحَيَوَانِ. | L'islam appelle à la bonté envers les animaux.
+ar:animaux:rifq-bi-l-hayawan | رِفْقٌ بِالْحَيَوَانِ | bonté envers les animaux, bienveillance envers l'animal | n | C1 | rifq bi-l-ḥayawān | - | يَدْعُو الْإِسْلَامُ إِلَى الرِّفْقِ بِالْحَيَوَانِ. | L'islam appelle à la bonté envers les animaux.
 ar:animaux:qubbara | قُبَّرَةٌ | alouette | n | C1 | qubbara | قُبَّرَاتٌ | تُغَنِّي الْقُبَّرَةُ عِنْدَ الْفَجْرِ. | L'alouette chante à l'aube.
 ar:animaux:summ | سُمٌّ | poison, venin | n | C1 | summ | سُمُومٌ | فِي لَدْغَةِ الْأَفْعَى سُمٌّ قَاتِلٌ. | La morsure de la vipère contient un venin mortel.
 ar:animaux:dajjana | دَجَّنَ | domestiquer | v | C1 | dajjana | يُدَجِّنُ · تَدْجِينٌ | دَجَّنَ الْإِنْسَانُ الْأَغْنَامَ مُنْذُ قُرُونٍ. | L'homme a domestiqué les moutons il y a des siècles.
@@ -300,7 +300,7 @@ ar:animaux:hayawaniyy | حَيَوَانِيٌّ | zoologique, animalier | adj |
 ar:animaux:jathama | جَثَمَ | se percher, se tapir | v | C1 | jathama | يَجْثِمُ · جُثُومٌ | جَثَمَ الطَّائِرُ عَلَى الْغُصْنِ لِيَنَامَ. | L'oiseau s'est perché sur la branche pour dormir.
 ar:animaux:hisan-asil | حِصَانٌ أَصِيلٌ | pur-sang | n | C1 | ḥiṣān aṣīl | أَحْصِنَةٌ أَصِيلَةٌ | فَازَ الْحِصَانُ الْأَصِيلُ فِي السِّبَاقِ. | Le pur-sang a gagné la course.
 ar:animaux:dhakar-al-iwazz | ذَكَرُ الْإِوَزِّ | jars | n | C1 | dhakar al-iwazz | ذُكُورُ الْإِوَزِّ | يَحْرُسُ ذَكَرُ الْإِوَزِّ الْمَزْرَعَةَ. | Le jars garde la ferme.
-ar:animaux:kundur | كُونْدُورٌ | condor | n | C1 | kundūr | كُونْدُورَاتٌ | يَطِيرُ الْكُونْدُورُ فَوْقَ الْجِبَالِ الْعَالِيَةِ. | Le condor vole au-dessus des hautes montagnes.
+ar:animaux:kundur | كُونْدُورٌ | condor | n | C1 | kūndūr | كُونْدُورَاتٌ | يَطِيرُ الْكُونْدُورُ فَوْقَ الْجِبَالِ الْعَالِيَةِ. | Le condor vole au-dessus des hautes montagnes.
 ar:animaux:albaka | أَلْبَاكَا | alpaga | n | C1 | albākā | - | يَعِيشُ الْأَلْبَاكَا فِي جِبَالِ أَمْرِيكَا الْجَنُوبِيَّةِ. | L'alpaga vit dans les montagnes d'Amérique du Sud.
 ar:animaux:wazagha | وَزَغَةٌ | gecko | n | C1 | wazagha | وَزَغٌ | زَحَفَتِ الْوَزَغَةُ عَلَى الْجِدَارِ. | Le gecko a rampé sur le mur.
 ar:animaux:kalb-ar-rai | كَلْبُ الرَّاعِي | chien de berger | n | C1 | kalb ar-rāʿī | كِلَابُ الرَّاعِي | يَحْمِي كَلْبُ الرَّاعِي الْأَغْنَامَ مِنَ الذِّئَابِ. | Le chien de berger protège les moutons des loups.

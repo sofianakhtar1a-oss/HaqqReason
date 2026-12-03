@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Transports, voyages et vacances » (530 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Transports, voyages et vacances » (529 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_VOYAGE = themeArUnifie(
@@ -42,7 +42,7 @@ ar:voyage:mawid | مَوْعِدٌ | rendez-vous, horaire | n | A2 | mawʿid | �
 ar:frequence:mina | مِينَاءٌ | port | n | A2 | mīnāʾ | مَوَانِئُ | وَصَلَتِ السَّفِينَةُ إِلَى الْمِينَاءِ. | Le navire est arrivé au port.
 ar:voyage:musafir | مُسَافِرٌ | voyageur | n | A2 | musāfir | مُسَافِرُونَ | يَنْتَظِرُ الْمُسَافِرُونَ فِي الْقَاعَةِ. | Les voyageurs attendent dans la salle.
 ar:frequence:zair | زَائِرٌ | visiteur | n | A2 | zāʾir | زُوَّارٌ | اِسْتَقْبَلَ الْوَلَدُ الزَّائِرَ عِنْدَ الْبَابِ. | Le garçon a accueilli le visiteur à la porte.
-ar:frequence:intiqal | اِنْتِقَالٌ | déplacement, passage | n | A2 | intiqāl | - | كَانَ اِنْتِقَالُنَا إِلَى الْمَدِينَةِ سَهْلًا. | Notre déménagement vers la ville a été facile.
+ar:frequence:intiqal | اِنْتِقَالٌ | déplacement, passage ; déménagement | n | A2 | intiqāl | - | كَانَ اِنْتِقَالُنَا إِلَى الْمَدِينَةِ سَهْلًا. | Notre déménagement vers la ville a été facile.
 ar:voyage:jawaz-as-safar | جَوَازُ السَّفَرِ | passeport | expr | A2 | jawāz as-safar | جَوَازَاتُ السَّفَرِ | نَسِيتُ جَوَازَ السَّفَرِ فِي الْفُنْدُقِ. | J'ai oublié le passeport à l'hôtel.
 ar:voyage:hajz | حَجْزٌ | réservation | n | A2 | ḥajz | حُجُوزَاتٌ | أُرِيدُ تَأْكِيدَ الْحَجْزِ. | Je veux confirmer la réservation.
 ar:voyage:mathaf | مَتْحَفٌ | musée | n | A2 | matḥaf | مَتَاحِفُ | فِي الْمَتْحَفِ آثَارٌ قَدِيمَةٌ. | Il y a des vestiges anciens au musée.
@@ -164,7 +164,7 @@ ar:voyage:saih | سَائِحٌ | touriste | n | B1 | sāʾiḥ | سُيَّاح
 ar:voyage:habata | هَبَطَ | atterrir, descendre | v | B1 | habaṭa | يَهْبِطُ · هُبُوطٌ | هَبَطَتِ الطَّائِرَةُ فِي الْمَطَارِ. | L'avion a atterri à l'aéroport.
 ar:voyage:mutib | مُتْعِبٌ | fatigant | adj | B1 | mutʿib | مُتْعِبَةٌ · مُتْعِبُونَ | كَانَتِ الرِّحْلَةُ مُتْعِبَةً. | Le voyage était fatigant.
 ar:voyage:aqlaa | أَقْلَعَ | décoller | v | B1 | aqlaʿa | يُقْلِعُ · إِقْلَاعٌ | أَقْلَعَتِ الطَّائِرَةُ فِي الْمَوْعِدِ. | L'avion a décollé à l'heure.
-ar:frequence:markab | مَرْكَبٌ | navire, véhicule | n | B1 | markab | مَرَاكِبُ | رَكِبَ الصَّيَّادُ مَرْكَبًا صَغِيرًا إِلَى الْبَحْرِ. | Le pêcheur est monté sur un petit bateau pour aller en mer.
+ar:frequence:markab | مَرْكَبٌ | bateau, embarcation, navire | n | B1 | markab | مَرَاكِبُ | رَكِبَ الصَّيَّادُ مَرْكَبًا صَغِيرًا إِلَى الْبَحْرِ. | Le pêcheur est monté sur un petit bateau pour aller en mer.
 ar:frequence:istidam | اِصْطِدَامٌ | collision | n | B1 | iṣṭidām | اِصْطِدَامَاتٌ | وَقَعَ اِصْطِدَامٌ بَيْنَ سَيَّارَتَيْنِ. | Une collision a eu lieu entre deux voitures.
 ar:frequence:ajala | عَجَلَةٌ | roue, hâte | n | B1 | ʿajala | عَجَلَاتٌ | ثُقِبَتِ الْعَجَلَةُ الْأَمَامِيَّةُ لِلدَّرَّاجَةِ. | La roue avant du vélo a été crevée.
 ar:frequence:shahina | شَاحِنَةٌ | camion | n | B1 | shāḥina | شَاحِنَاتٌ | تَنْقُلُ الشَّاحِنَةُ الْبَضَائِعَ إِلَى الْمِينَاءِ. | Le camion transporte les marchandises jusqu'au port.
@@ -207,10 +207,10 @@ ar:voyage:daf-rubai | دَفْعٌ رُبَاعِيٌّ | quatre-quatre, tractio
 ar:voyage:tajribat-qiyada | تَجْرِبَةُ قِيَادَةٍ | essai sur route | n | B1 | tajribat qiyāda | - | قُمْتُ بِتَجْرِبَةِ قِيَادَةٍ قَبْلَ الشِّرَاءِ. | J'ai fait un essai sur route avant l'achat.
 ar:voyage:lawhat-at-tarqim | لَوْحَةُ التَّرْقِيمِ | plaque d'immatriculation | n | B1 | lawḥat at-tarqīm | - | كَتَبْتُ رَقْمَ لَوْحَةِ التَّرْقِيمِ. | J'ai noté le numéro de la plaque d'immatriculation.
 ar:voyage:mikbah-al-yad | مِكْبَحُ الْيَدِ | frein à main | n | B1 | mikbaḥ al-yad | - | شَدَّ السَّائِقُ مِكْبَحَ الْيَدِ. | Le conducteur a serré le frein à main.
-ar:voyage:itar-ihtiyati | إِطَارٌ اِحْتِيَاطِيٌّ | roue de secours | n | B1 | iṭār iḥtiyāṭī | إِطَارَاتٌ اِحْتِيَاطِيَّةٌ | غَيَّرْنَا الْإِطَارَ بِإِطَارٍ اِحْتِيَاطِيٍّ. | Nous avons remplacé le pneu par une roue de secours.
+ar:voyage:itar-ihtiyati | إِطَارٌ اِحْتِيَاطِيٌّ | roue de secours, pneu de secours | n | B1 | iṭār iḥtiyāṭī | إِطَارَاتٌ اِحْتِيَاطِيَّةٌ | غَيَّرْنَا الْإِطَارَ بِإِطَارٍ اِحْتِيَاطِيٍّ. | Nous avons remplacé le pneu par une roue de secours.
 ar:voyage:midakhkha | مِضَخَّةٌ | pompe | n | B1 | miḍakhkha | مَضَخَّاتٌ | تَعْمَلُ مِضَخَّةُ الْوَقُودِ فِي الْمَحَطَّةِ. | La pompe à carburant fonctionne à la station.
 ar:voyage:matabb | مَطَبٌّ | ralentisseur, trou d'air | n | B1 | maṭabb | مَطَبَّاتٌ | خَفَّفَ السَّائِقُ سُرْعَتَهُ قَبْلَ الْمَطَبِّ. | Le conducteur a ralenti avant le ralentisseur.
-ar:voyage:miraa-khalfiyya | مِرْآةٌ خَلْفِيَّةٌ | rétroviseur | n | B1 | mirʾāa khalfiyya | مَرَايَا خَلْفِيَّةٌ | نَظَرَ السَّائِقُ فِي الْمِرْآةِ الْخَلْفِيَّةِ. | Le conducteur a regardé dans le rétroviseur.
+ar:voyage:miraa-khalfiyya | مِرْآةٌ خَلْفِيَّةٌ | rétroviseur | n | B1 | mirʾāh khalfiyya | مَرَايَا خَلْفِيَّةٌ | نَظَرَ السَّائِقُ فِي الْمِرْآةِ الْخَلْفِيَّةِ. | Le conducteur a regardé dans le rétroviseur.
 ar:voyage:afsaha | أَفْسَحَ | faire place, céder le passage | v | B1 | afsaḥa | يُفْسِحُ · إِفْسَاحٌ | أَفْسَحَ لِي الشَّابُّ مَكَانًا فِي الْحَافِلَةِ. | Le jeune homme m'a fait une place dans le bus.
 ar:voyage:burj-al-muraqaba | بُرْجُ الْمُرَاقَبَةِ | tour de contrôle | n | B1 | burj al-murāqaba | - | يُوَجِّهُ بُرْجُ الْمُرَاقَبَةِ الطَّائِرَاتِ. | La tour de contrôle guide les avions.
 ar:voyage:faiq-as-sura | فَائِقُ السُّرْعَةِ | à très grande vitesse | adj | B1 | fāʾiq as-surʿa | - | سَافَرْنَا فِي قِطَارٍ فَائِقِ السُّرْعَةِ. | Nous avons voyagé dans un train à grande vitesse.
@@ -244,7 +244,7 @@ ar:voyage:hizam-an-nuqud | حِزَامُ النُّقُودِ | ceinture porte-
 ar:voyage:hamil-ad-darrajat | حَامِلُ الدَّرَّاجَاتِ | porte-vélos | n | B1 | ḥāmil ad-darrājāt | - | رَكَّبَ أَبِي حَامِلَ الدَّرَّاجَاتِ عَلَى السَّيَّارَةِ. | Mon père a monté le porte-vélos sur la voiture.
 ar:voyage:bitaqat-al-miftah | بِطَاقَةُ الْمِفْتَاحِ | carte-clé | n | B1 | biṭāqat al-miftāḥ | - | فَتَحْتُ الْغُرْفَةَ بِبِطَاقَةِ الْمِفْتَاحِ. | J'ai ouvert la chambre avec la carte-clé.
 ar:voyage:sarir-at-tashammus | سَرِيرُ التَّشَمُّسِ | transat, bain de soleil | n | B1 | sarīr at-tashammus | - | اِسْتَلْقَيْنَا عَلَى سَرِيرِ التَّشَمُّسِ. | Nous nous sommes allongés sur le transat.
-ar:voyage:kursi-ash-shati | كُرْسِيُّ الشَّاطِئِ | chaise longue de plage | n | B1 | kursī ash-shāṭiʾ | كَرَاسِي الشَّاطِئِ | جَلَسَ جَدِّي عَلَى كُرْسِيِّ الشَّاطِئِ. | Mon grand-père s'est assis sur la chaise de plage.
+ar:voyage:kursi-ash-shati | كُرْسِيُّ الشَّاطِئِ | chaise de plage | n | B1 | kursī ash-shāṭiʾ | كَرَاسِي الشَّاطِئِ | جَلَسَ جَدِّي عَلَى كُرْسِيِّ الشَّاطِئِ. | Mon grand-père s'est assis sur la chaise de plage.
 ar:voyage:maqsid-siyahi | مَقْصِدٌ سِيَاحِيٌّ | destination touristique | n | B1 | maqṣid siyāḥī | مَقَاصِدُ سِيَاحِيَّةٌ | مَرَّاكِشُ مَقْصِدٌ سِيَاحِيٌّ مَشْهُورٌ. | Marrakech est une destination touristique célèbre.
 ar:voyage:bitaqat-takhfid | بِطَاقَةُ تَخْفِيضٍ | carte de réduction | n | B1 | biṭāqat takhfīḍ | - | تُعْطِي بِطَاقَةُ التَّخْفِيضِ سِعْرًا أَقَلَّ لِلْقِطَارِ. | La carte de réduction donne un prix plus bas pour le train.
 ar:voyage:dalil-al-muhadatha | دَلِيلُ الْمُحَادَثَةِ | guide de conversation | n | B1 | dalīl al-muḥādatha | - | اِشْتَرَيْتُ دَلِيلَ الْمُحَادَثَةِ قَبْلَ السَّفَرِ إِلَى تُرْكِيَا. | J'ai acheté un guide de conversation avant de partir en Turquie.
@@ -329,7 +329,6 @@ ar:voyage:massaha | مَسَّاحَةٌ | essuie-glace | n | B1 | massāḥa | 
 ar:voyage:sayyara-bi-naqil-haraka-yadawiyy | سَيَّارَةٌ بِنَاقِلِ حَرَكَةٍ يَدَوِيٍّ | voiture à boîte manuelle | n | B1 | sayyāra bi nāqil ḥaraka yadawī | سَيَّارَاتٌ بِنَاقِلِ حَرَكَةٍ يَدَوِيٍّ | يُفَضِّلُ أَبِي سَيَّارَةً بِنَاقِلِ حَرَكَةٍ يَدَوِيٍّ. | Mon père préfère une voiture à boîte manuelle.
 ar:voyage:midakhkha-al-waqud | مِضَخَّةُ الْوَقُودِ | pompe à essence | n | B1 | miḍakhkha al-waqūd | مِضَخَّاتُ الْوَقُودِ | وَقَفَتِ السَّيَّارَةُ عِنْدَ مِضَخَّةِ الْوَقُودِ. | La voiture s'est arrêtée à la pompe à essence.
 ar:voyage:mahatta-istiraha | مَحَطَّةُ اسْتِرَاحَةٍ | aire de service | n | B1 | maḥaṭṭa istirāḥa | مَحَطَّاتُ اسْتِرَاحَةٍ | تَوَقَّفْنَا فِي مَحَطَّةِ اسْتِرَاحَةٍ عَلَى الطَّرِيقِ السَّرِيعِ. | Nous nous sommes arrêtés à une aire de service sur l'autoroute.
-ar:voyage:itar-ihtiyatiyy | إِطَارٌ احْتِيَاطِيٌّ | pneu de secours | n | B1 | iṭār iḥtiyāṭī | إِطَارَاتٌ احْتِيَاطِيَّةٌ | وَضَعَ السَّائِقُ الْإِطَارَ الِاحْتِيَاطِيَّ مَكَانَ الْمَثْقُوبِ. | Le conducteur a mis le pneu de secours à la place du pneu crevé.
 ar:voyage:sharika-tayaran-munkhafida-at-taklifa | شَرِكَةُ طَيَرَانٍ مُنْخَفِضَةُ التَّكْلِفَةِ | compagnie aérienne à bas prix | n | B1 | sharika ṭayarān munkhafiḍa at-taklifa | - | سَافَرْنَا بِشَرِكَةِ طَيَرَانٍ مُنْخَفِضَةِ التَّكْلِفَةِ. | Nous avons voyagé avec une compagnie aérienne à bas prix.
 ar:voyage:salaka-tariqan-mukhtasaran | سَلَكَ طَرِيقًا مُخْتَصَرًا | prendre un raccourci | expr | B1 | salaka ṭarīqan mukhtaṣaran | - | سَلَكَ السَّائِقُ طَرِيقًا مُخْتَصَرًا لِيَصِلَ بِسُرْعَةٍ. | Le conducteur a pris un raccourci pour arriver vite.
 ar:voyage:ittakhadha-tariqan-atwala | اِتَّخَذَ طَرِيقًا أَطْوَلَ | faire un détour | expr | B1 | ittakhadha ṭarīqan aṭwala | - | اِتَّخَذْنَا طَرِيقًا أَطْوَلَ لِتَجَنُّبِ الزِّحَامِ. | Nous avons fait un détour pour éviter les embouteillages.
@@ -341,13 +340,13 @@ ar:frequence:qunsuliyya | قُنْصُلِيَّةٌ | consulat | n | B2 | qun�
 ar:frequence:jumruk | جُمْرُكٌ | douane | n | B2 | jumruk | جَمَارِكُ | دَفَعَ التَّاجِرُ رَسْمَ الْجُمْرُكِ عَلَى الْبَضَائِعِ. | Le commerçant a payé les droits de douane sur les marchandises.
 ar:frequence:saha-voyager | سَاحَ | voyager, parcourir ; faire du tourisme | v | B2 | sāḥa | يَسِيحُ · سِيَاحَةٌ | سَاحَ الشَّابُّ فِي بِلَادٍ كَثِيرَةٍ. | Le jeune homme a parcouru de nombreux pays.
 ar:frequence:darraja-nariyya | دَرَّاجَةٌ نَارِيَّةٌ | moto | n | B2 | darrāja nāriyya | دَرَّاجَاتٌ نَارِيَّةٌ | يَرْكَبُ الشَّابُّ دَرَّاجَةً نَارِيَّةً سَرِيعَةً. | Le jeune homme conduit une moto rapide.
-ar:frequence:qarib | قَارِبٌ | barque | n | B2 | qārib | قَوَارِبُ | رَكِبَ الصَّيَّادُ قَارِبًا صَغِيرًا. | Le pêcheur est monté dans une petite barque.
+ar:frequence:qarib | قَارِبٌ | barque, bateau | n | B2 | qārib | قَوَارِبُ | رَكِبَ الصَّيَّادُ قَارِبًا صَغِيرًا. | Le pêcheur est monté dans une petite barque.
 ar:frequence:ghawwasa | غَوَّاصَةٌ | sous-marin ; submersible | n | B2 | ghawwāṣa | غَوَّاصَاتٌ | ظَهَرَتِ الْغَوَّاصَةُ فَجْأَةً قُرْبَ السَّاحِلِ. | Le sous-marin est apparu soudain près de la côte.
 ar:frequence:mughamir | مُغَامِرٌ | aventurier | n | B2 | mughāmir | مُغَامِرُونَ | الْمُغَامِرُ يُحِبُّ السَّفَرَ إِلَى أَمَاكِنَ بَعِيدَةٍ. | L'aventurier aime voyager vers des endroits lointains.
 ar:frequence:qafila | قَافِلَةٌ | caravane ; convoi | n | B2 | qāfila | قَوَافِلُ | سَارَتِ الْقَافِلَةُ فِي الصَّحْرَاءِ لَيْلًا. | La caravane a marché la nuit dans le désert.
 ar:frequence:tanaqqala | تَنَقَّلَ | se déplacer | v | B2 | tanaqqala | يَتَنَقَّلُ · تَنَقُّلٌ | يَتَنَقَّلُ الرُّعَاةُ بَيْنَ الْجِبَالِ وَالْوِدْيَانِ. | Les bergers se déplacent entre les montagnes et les vallées.
 ar:frequence:ustul | أُسْطُولٌ | flotte | n | B2 | usṭūl | أَسَاطِيلُ | أَبْحَرَ الْأُسْطُولُ مِنَ الْمِينَاءِ فَجْرًا. | La flotte a appareillé du port à l'aube.
-ar:frequence:rukub | رُكُوبٌ | action de monter | n | B2 | rukūb | - | يُمْنَعُ رُكُوبُ الدَّرَّاجَةِ فِي الْحَدِيقَةِ. | Il est interdit de monter à vélo dans le jardin.
+ar:frequence:rukub | رُكُوبٌ | fait de monter (à vélo, à cheval, dans un véhicule) | n | B2 | rukūb | - | يُمْنَعُ رُكُوبُ الدَّرَّاجَةِ فِي الْحَدِيقَةِ. | Il est interdit de faire du vélo dans le jardin.
 ar:voyage:saiq-mutadarrib | سَائِقٌ مُتَدَرِّبٌ | apprenti conducteur | n | B2 | sāʾiq mutadarrib | سَائِقُونَ مُتَدَرِّبُونَ | يَقُودُ السَّائِقُ الْمُتَدَرِّبُ بِبُطْءٍ. | L'apprenti conducteur roule lentement.
 ar:voyage:nuzul | نُزُلٌ | auberge, hôtellerie | n | B2 | nuzul | - | بِتْنَا لَيْلَةً فِي نُزُلٍ صَغِيرٍ. | Nous avons passé une nuit dans une petite auberge.
 ar:voyage:khatt-as-sayr | خَطُّ السَّيْرِ | itinéraire | n | B2 | khaṭṭ as-sayr | خُطُوطُ السَّيْرِ | رَسَمْنَا خَطَّ السَّيْرِ عَلَى الْخَرِيطَةِ. | Nous avons tracé l'itinéraire sur la carte.
@@ -355,11 +354,11 @@ ar:voyage:madraj | مَدْرَجٌ | piste d'atterrissage, gradins | n | B2 | m
 ar:voyage:tamin-as-safar | تَأْمِينُ السَّفَرِ | assurance voyage | n | B2 | taʾmīn as-safar | - | اِشْتَرَيْتُ تَأْمِينَ السَّفَرِ قَبْلَ الرِّحْلَةِ. | J'ai pris une assurance voyage avant le départ.
 ar:voyage:amtia-zaida | أَمْتِعَةٌ زَائِدَةٌ | excédent de bagages | n | B2 | amtiʿa zāʾida | - | دَفَعْنَا رُسُومًا عَنِ الْأَمْتِعَةِ الزَّائِدَةِ. | Nous avons payé des frais pour l'excédent de bagages.
 ar:voyage:milaha | مِلَاحَةٌ | navigation | n | B2 | milāḥa | - | تَطَوَّرَتْ عُلُومُ الْمِلَاحَةِ عِنْدَ الْعَرَبِ. | Les sciences de la navigation se sont développées chez les Arabes.
-ar:voyage:siyahi | سِيَاحِيٌّ | touristique | adj | B2 | siyāḥī | سِيَاحِيَّةٌ · سِيَاحِيُّونَ | هٰذِهِ الْمَدِينَةُ سِيَاحِيَّةٌ جِدًّا. | Cette ville est très touristique.
+ar:voyage:siyahi | سِيَاحِيٌّ | touristique | adj | B2 | siyāḥī | سِيَاحِيَّةٌ | هٰذِهِ الْمَدِينَةُ سِيَاحِيَّةٌ جِدًّا. | Cette ville est très touristique.
 ar:voyage:tawaqquf | تَوَقُّفٌ | escale, arrêt | n | B2 | tawaqquf | تَوَقُّفَاتٌ | فِي رِحْلَتِنَا تَوَقُّفٌ قَصِيرٌ فِي دُبَيٍّ. | Notre vol comporte une courte escale à Dubaï.
 ar:voyage:mutaalliqat | مُتَعَلِّقَاتٌ | affaires, effets personnels | n | B2 | mutaʿalliqāt | - | لَا تَنْسَ مُتَعَلِّقَاتِكَ الشَّخْصِيَّةَ. | N'oublie pas tes affaires personnelles.
 ar:voyage:musaddim | مُصَدِّمٌ | pare-chocs | n | B2 | muṣaddim | مُصَدِّمَاتٌ | اِنْكَسَرَ الْمُصَدِّمُ الْأَمَامِيُّ لِلسَّيَّارَةِ. | Le pare-chocs avant de la voiture s'est cassé.
-ar:voyage:baid-al-mada | بَعِيدُ الْمَدَى | de longue distance, de longue portée ; de grande portée, aux conséquences lointaines | adj | B2 | baʿīd al-madā | - | سَافَرْنَا فِي قِطَارٍ بَعِيدِ الْمَدَى. | Nous avons voyagé dans un train de longue distance.
+ar:voyage:baid-al-mada | بَعِيدُ الْمَدَى | de longue distance, de longue portée ; aux conséquences lointaines | adj | B2 | baʿīd al-madā | - | سَافَرْنَا فِي قِطَارٍ بَعِيدِ الْمَدَى. | Nous avons voyagé dans un train de longue distance.
 ar:voyage:dawwasa | دَوَّاسَةٌ | pédale | n | B2 | dawwāsa | دَوَّاسَاتٌ | ضَغَطْتُ عَلَى دَوَّاسَةِ الْوَقُودِ. | J'ai appuyé sur la pédale d'accélérateur.
 ar:voyage:gharaq | غَرَقٌ | noyade, naufrage | n | B2 | gharaq | - | نَجَا الرَّجُلُ مِنَ الْغَرَقِ. | L'homme a échappé à la noyade.
 ar:voyage:shahna | شَحْنَةٌ | cargaison, chargement | n | B2 | shaḥna | شَحَنَاتٌ | وَصَلَتِ الشَّحْنَةُ إِلَى الْمِينَاءِ. | La cargaison est arrivée au port.
@@ -398,7 +397,7 @@ ar:voyage:daribat-as-sayyara | ضَرِيبَةُ السَّيَّارَةِ | t
 ar:voyage:madkhal-at-tariq-as-sari | مَدْخَلُ الطَّرِيقِ السَّرِيعِ | bretelle d'accès | n | B2 | madkhal aṭ-ṭarīq as-sarīʿ | - | اِسْتَخْدَمْنَا مَدْخَلَ الطَّرِيقِ السَّرِيعِ بَعْدَ الْجِسْرِ. | Nous avons pris la bretelle d'accès à l'autoroute après le pont.
 ar:voyage:bawwabat-at-tadhakir | بَوَّابَةُ التَّذَاكِرِ | portillon d'accès | n | B2 | bawwābat at-tadhākir | - | مَرَّرْتُ التَّذْكِرَةَ عَلَى بَوَّابَةِ التَّذَاكِرِ. | J'ai passé mon billet au portillon d'accès.
 ar:voyage:tariq-dhu-rusum | طَرِيقٌ ذُو رُسُومٍ | route à péage | n | B2 | ṭarīq dhū rusūm | طُرُقٌ ذَاتُ رُسُومٍ | سَلَكْنَا طَرِيقًا ذَا رُسُومٍ لِنَصِلَ مُبَكِّرًا. | Nous avons pris une route à péage pour arriver plus tôt.
-ar:voyage:miftah-an-bud | مِفْتَاحٌ عَنْ بُعْدٍ | télécommande de clé | n | B2 | miftāḥ ʿan buʿd | - | فَتَحْتُ السَّيَّارَةَ بِمِفْتَاحٍ عَنْ بُعْدٍ. | J'ai ouvert la voiture avec une clé à distance.
+ar:voyage:miftah-an-bud | مِفْتَاحٌ عَنْ بُعْدٍ | clé à distance, clé télécommandée | n | B2 | miftāḥ ʿan buʿd | - | فَتَحْتُ السَّيَّارَةَ بِمِفْتَاحٍ عَنْ بُعْدٍ. | J'ai ouvert la voiture avec une clé à distance.
 ar:voyage:hajiz-waq | حَاجِزٌ وَاقٍ | glissière de sécurité | n | B2 | ḥājiz wāq | - | رَكَّبُوا حَاجِزًا وَاقِيًا عَلَى جَانِبِ الطَّرِيقِ. | Ils ont installé une glissière de sécurité au bord de la route.
 ar:voyage:kamira-as-sayyara | كَامِيرَا السَّيَّارَةِ | caméra embarquée | n | B2 | kāmīrā as-sayyāra | - | سَجَّلَتْ كَامِيرَا السَّيَّارَةِ الْحَادِثَ. | La caméra embarquée a enregistré l'accident.
 ar:voyage:dhira-al-mikbah | ذِرَاعُ الْمِكْبَحِ | levier de frein | n | B2 | dhirāʿ al-mikbaḥ | - | شَدَدْتُ ذِرَاعَ الْمِكْبَحِ بِقُوَّةٍ. | J'ai tiré fort sur le levier de frein.
@@ -519,7 +518,7 @@ ar:frequence:mijdaf | مِجْدَافٌ | rame | n | C2 | mijdāf | مَجَا�
 ar:frequence:awwama | عَوَّامَةٌ | bouée | n | C2 | ʿawwāma | عَوَّامَاتٌ | رَأَيْنَا عَوَّامَةً حَمْرَاءَ فِي الْبَحْرِ. | Nous avons vu une bouée rouge dans la mer.
 ar:voyage:abir-lil-qarrat | عَابِرٌ لِلْقَارَّاتِ | transcontinental ; intercontinental | adj | C2 | ʿābir lil-qārrāt | - | نُشَاهِدُ قِطَارًا عَابِرًا لِلْقَارَّاتِ. | Nous regardons un train transcontinental.
 ar:voyage:tafa | طَافَ | faire le tour de, parcourir | v | C2 | ṭāfa | يَطُوفُ · طَوَافٌ | طَافَ الرَّحَّالَةُ حَوْلَ الْعَالَمِ. | Le voyageur a fait le tour du monde.
-ar:voyage:shaghaf-bi-as-safar | شَغَفٌ بِالسَّفَرِ | envie de voyager | n | C2 | shaghaf bi as-safar | - | حَمَلَهُ شَغَفٌ بِالسَّفَرِ إِلَى بُلْدَانٍ بَعِيدَةٍ. | Son goût du voyage l'a mené vers des pays lointains.
+ar:voyage:shaghaf-bi-as-safar | شَغَفٌ بِالسَّفَرِ | passion du voyage, goût du voyage | n | C2 | shaghaf bi as-safar | - | حَمَلَهُ شَغَفٌ بِالسَّفَرِ إِلَى بُلْدَانٍ بَعِيدَةٍ. | Son goût du voyage l'a mené vers des pays lointains.
 ar:voyage:siyaha-insaniyya | سِيَاحَةٌ إِنْسَانِيَّةٌ | tourisme humanitaire | n | C2 | siyāḥa insāniyya | - | تَجْمَعُ السِّيَاحَةُ الْإِنْسَانِيَّةُ بَيْنَ السَّفَرِ وَمُسَاعَدَةِ النَّاسِ. | Le tourisme humanitaire allie voyage et aide aux gens.
 ar:voyage:mihwar | مِحْوَرٌ | essieu, axe | n | C2 | miḥwar | مَحَاوِرُ | كُسِرَ مِحْوَرُ الْعَرَبَةِ فِي الطَّرِيقِ. | L'essieu de la charrette s'est cassé en chemin.
 ar:voyage:tayyar-aliyy | طَيَّارٌ آلِيٌّ | pilote automatique | n | C2 | ṭayyār ālī | - | شَغَّلَ الْقَائِدُ الطَّيَّارَ الْآلِيَّ فِي الْمَسَافَاتِ الطَّوِيلَةِ. | Le commandant a mis le pilote automatique sur les longues distances.

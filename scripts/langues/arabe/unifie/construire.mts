@@ -182,6 +182,47 @@ for (const m of [...tous].sort((a, b) => ordreTheme.get(a.theme)! - ordreTheme.g
   } else gardes.set(nfc(m.en), [...memes, m]);
 }
 
+/*
+ * Les corrections de la relecture du sens (corrections/NN.txt), appliquées en dernier sur la fiche finale,
+ * ancienne ou nouvelle : « id | champ | valeur », champ parmi ar, fr, nature, niveau, api, formes, exAr,
+ * exFr ; « id | retirer | raison » pour une fiche fausse qu'on ne peut pas réparer. Une ligne « # … »
+ * explique la correction qui la suit.
+ */
+{
+  const parId = new Map(tous.map((m) => [m.id, m]));
+  const inconnus: string[] = [];
+  for (const f of fichiers("corrections"))
+    for (const brut of readFileSync(`${import.meta.dirname}/corrections/${f}`, "utf8").split("\n")) {
+      const l = brut.trim();
+      if (!l || l.startsWith("#")) continue;
+      const [id, quoi, valeur = ""] = l.split("|").map((x) => x.trim());
+      const m = parId.get(id);
+      if (!m) {
+        inconnus.push(`${f} : ${id}`);
+        continue;
+      }
+      if (quoi === "ar") m.en = valeur.normalize("NFC");
+      else if (quoi === "fr") m.fr = valeur;
+      else if (quoi === "nature") {
+        if (!NATURES[valeur]) throw new Error(`corrections/${f} : nature inconnue « ${valeur} » (${id})`);
+        m.nature = NATURES[valeur];
+      } else if (quoi === "niveau") {
+        if (!NIVEAUX.includes(valeur as Entree["niveau"])) throw new Error(`corrections/${f} : niveau inconnu « ${valeur} » (${id})`);
+        m.niveau = valeur as Entree["niveau"];
+      } else if (quoi === "api") m.api = valeur;
+      else if (quoi === "formes") {
+        if (!valeur || valeur === "-") delete m.formes;
+        else m.formes = valeur.normalize("NFC");
+      } else if (quoi === "exAr") m.exEn = valeur.normalize("NFC");
+      else if (quoi === "exFr") m.exFr = valeur;
+      else if (quoi === "retirer") {
+        tous.splice(tous.indexOf(m), 1);
+        parId.delete(id);
+      } else throw new Error(`corrections/${f} : champ inconnu « ${quoi} » (${id})`);
+    }
+  if (inconnus.length) throw new Error(`Corrections : fiche(s) introuvable(s) : ${inconnus.join(", ")}`);
+}
+
 // Une ligne par mot ; aucun champ ne doit contenir le séparateur.
 const champ = (s: string | undefined, quoi: string, id: string) => {
   const x = (s ?? "").replace(/\s+/g, " ").trim();

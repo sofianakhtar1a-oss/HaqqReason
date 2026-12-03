@@ -41,7 +41,7 @@ ar:langue:muannath | مُؤَنَّثٌ | féminin | n | A2 | muʾannath | - | �
 ar:langue:damma | ضَمَّةٌ | damma (voyelle brève « ou », petit wāw au-dessus de la lettre) | n | A2 | ḍamma | ضَمَّاتٌ | الضَّمَّةُ تُشْبِهُ وَاوًا صَغِيرَةً فَوْقَ الْحَرْفِ. | La damma ressemble à un petit wāw au-dessus de la lettre.
 ar:langue:kasra | كَسْرَةٌ | kasra (voyelle brève « i », tracée sous la lettre) | n | A2 | kasra | كَسَرَاتٌ | الْكَسْرَةُ تُكْتَبُ تَحْتَ الْحَرْفِ. | La kasra s'écrit sous la lettre.
 ar:langue:ism | اِسْمٌ | nom (classe de mots qui désigne un être, une chose ou une idée) | n | A2 | ism | أَسْمَاءٌ | الْوَلَدُ وَالْبَيْتُ اِسْمَانِ. | Le garçon et la maison sont des noms.
-ar:langue:haraka | حَرَكَةٌ | voyelle brève (fatha, damma ou kasra) | n | A2 | haraka | حَرَكَاتٌ | الْفَتْحَةُ وَالضَّمَّةُ وَالْكَسْرَةُ حَرَكَاتٌ. | La fatha, la damma et la kasra sont des voyelles brèves.
+ar:langue:haraka | حَرَكَةٌ | voyelle brève (fatha, damma ou kasra) | n | A2 | ḥaraka | حَرَكَاتٌ | الْفَتْحَةُ وَالضَّمَّةُ وَالْكَسْرَةُ حَرَكَاتٌ. | La fatha, la damma et la kasra sont des voyelles brèves.
 ar:langue:amr | أَمْرٌ | impératif ; ordre | n | A2 | amr | أَوَامِرُ | فِعْلُ الْأَمْرِ يَطْلُبُ حُدُوثَ شَيْءٍ. | Le verbe à l'impératif demande qu'une chose se fasse.
 ar:langue:al-ahruf-al-ula | الْأَحْرُفُ الْأُولَى | initiales | n | A2 | al-aḥruf al-ūlā | - | كَتَبَ الْأَحْرُفَ الْأُولَى مِنِ اسْمِهِ. | Il a écrit les initiales de son nom.
 ar:langue:ahruf-kabira | أَحْرُفٌ كَبِيرَةٌ | majuscules | n | A2 | aḥruf kabīra | - | اُكْتُبِ اسْمَكَ بِأَحْرُفٍ كَبِيرَةٍ. | Écris ton nom en majuscules.
@@ -63,7 +63,7 @@ ar:frequence:lahja | لَهْجَةٌ | dialecte | n | B1 | lahja | لَهَجَ
 ar:frequence:mufrada | مُفْرَدَةٌ | terme, mot isolé | n | B1 | mufrada | مُفْرَدَاتٌ | تَعَلَّمْتُ مُفْرَدَةً جَدِيدَةً الْيَوْمَ. | J'ai appris un mot nouveau aujourd'hui.
 ar:frequence:tashbih | تَشْبِيهٌ | comparaison | n | B1 | tashbīh | تَشْبِيهَاتٌ | اِسْتَعْمَلَ الشَّاعِرُ تَشْبِيهًا جَمِيلًا لِلْقَمَرِ. | Le poète a employé une belle comparaison pour la lune.
 ar:frequence:sard | سَرْدٌ | narration | n | B1 | sard | - | يُعْجِبُنِي سَرْدُ الْجَدِّ لِلْقِصَصِ الْقَدِيمَةِ. | J'aime la manière dont le grand-père raconte les vieilles histoires.
-ar:frequence:mufassal | مُفَصَّلٌ | détaillé | adj | B1 | mufaṣṣal | مُفَصَّلَةٌ · مُفَصَّلُونَ | كَتَبَ الْمُحَاسِبُ تَقْرِيرًا مُفَصَّلًا. | Le comptable a rédigé un rapport détaillé.
+ar:frequence:mufassal | مُفَصَّلٌ | détaillé | adj | B1 | mufaṣṣal | مُفَصَّلَةٌ | كَتَبَ الْمُحَاسِبُ تَقْرِيرًا مُفَصَّلًا. | Le comptable a rédigé un rapport détaillé.
 ar:frequence:khatima | خَاتِمَةٌ | conclusion | n | B1 | khātima | خَوَاتِمُ | اِقْرَأْ خَاتِمَةَ الْكِتَابِ. | Lis la conclusion du livre.
 ar:frequence:dalala | دَلَالَةٌ | signification, indication | n | B1 | dalāla | دَلَالَاتٌ | مَا دَلَالَةُ هٰذِهِ الْكَلِمَةِ؟ | Quelle est la signification de ce mot ?
 ar:frequence:kayfiyya | كَيْفِيَّةٌ | manière, qualité ; modalité | n | B1 | kayfiyya | كَيْفِيَّاتٌ | شَرَحَ الْمُعَلِّمُ كَيْفِيَّةَ الْوُضُوءِ. | Le maître a expliqué la manière de faire les ablutions.
@@ -159,7 +159,7 @@ ar:langue:siyaqi | سِيَاقِيٌّ | contextuel | adj | C1 | siyāqī | س�
 ar:langue:ithbati | إِثْبَاتِيٌّ | affirmatif | adj | C1 | ithbātī | إِثْبَاتِيَّةٌ | هٰذِهِ جُمْلَةٌ إِثْبَاتِيَّةٌ وَلَيْسَتْ مَنْفِيَّةً. | C'est une phrase affirmative et non négative.
 ar:langue:mutaadd | مُتَعَدٍّ | transitif (verbe qui a un complément d'objet) | adj | C1 | mutaʿadd | - | الْفِعْلُ «كَتَبَ» فِعْلٌ مُتَعَدٍّ. | Le verbe « écrire » est un verbe transitif.
 ar:langue:ilm-al-mustalah | عِلْمُ الْمُصْطَلَحِ | terminologie | n | C1 | ʿilm al-muṣṭalaḥ | - | يَهْتَمُّ عِلْمُ الْمُصْطَلَحِ بِالْمَصْطَلَحَاتِ الْعِلْمِيَّةِ. | La terminologie s'occupe des termes scientifiques.
-ar:langue:sharti | شَرْطِيٌّ | conditionnel | adj | C1 | sharṭī | شَرْطِيَّةٌ · شَرْطِيُّونَ | «إِنْ» أَدَاةٌ شَرْطِيَّةٌ. | « Si » est une particule conditionnelle.
+ar:langue:sharti | شَرْطِيٌّ | conditionnel | adj | C1 | sharṭī | شَرْطِيَّةٌ | «إِنْ» أَدَاةٌ شَرْطِيَّةٌ. | « Si » est une particule conditionnelle.
 ar:langue:ishtiqaq | اِشْتِقَاقٌ | dérivation, étymologie | n | C1 | ishtiqāq | - | يَدْرُسُ عِلْمُ الِاشْتِقَاقِ أَصْلَ الْكَلِمَاتِ. | La science de la dérivation étudie l'origine des mots.
 ar:langue:mujam-al-muradifat | مُعْجَمُ الْمُرَادِفَاتِ | dictionnaire des synonymes | n | C1 | muʿjam al-murādifāt | - | أَسْتَعِينُ بِمُعْجَمِ الْمُرَادِفَاتِ عِنْدَ الْكِتَابَةِ. | Je me sers du dictionnaire des synonymes quand j'écris.
 ar:langue:talaub-bi-l-alfaz | تَلَاعُبٌ بِالْأَلْفَاظِ | jeu de mots | n | C1 | talāʿub bi-l-alfāẓ | - | أَضْحَكَنَا الشَّاعِرُ بِتَلَاعُبٍ لَطِيفٍ بِالْأَلْفَاظِ. | Le poète nous a fait rire par un joli jeu de mots.
@@ -168,7 +168,7 @@ ar:langue:tadhyil | تَذْيِيلٌ | post-scriptum, ajout en fin de texte | 
 ar:langue:taltif | تَلْطِيفٌ | euphémisme, atténuation | n | C1 | talṭīf | - | قَوْلُهُ إِنَّ الْوَضْعَ صَعْبٌ تَلْطِيفٌ لِلْحَقِيقَةِ. | Dire que la situation est difficile est un euphémisme.
 ar:langue:nukta-baria | نُكْتَةٌ بَارِعَةٌ | bon mot, trait d'esprit | n | C1 | nukta bāriʿa | - | أَضْحَكَنَا الْمُحَاضِرُ بِنُكْتَةٍ بَارِعَةٍ. | Le conférencier nous a fait rire par un trait d'esprit.
 ar:langue:al-aramiyya | الْآرَامِيَّةُ | araméen | n | C1 | al-ārāmiyya | - | الْآرَامِيَّةُ لُغَةٌ سَامِيَّةٌ قَدِيمَةٌ. | L'araméen est une ancienne langue sémitique.
-ar:frequence:kinaya | كِنَايَةٌ | métonymie, allusion | n | C2 | kināya | كِنَايَاتٌ | هٰذِهِ الْعِبَارَةُ كِنَايَةٌ عَنِ الْكَرَمِ. | Cette expression est une allusion à la générosité.
+ar:frequence:kinaya | كِنَايَةٌ | métonymie, allusion | n | C2 | kināya | كِنَايَاتٌ | هٰذِهِ الْعِبَارَةُ كِنَايَةٌ عَنِ الْكَرَمِ. | Cette expression est une façon imagée d'évoquer la générosité.
 ar:frequence:saj | سَجْعٌ | prose rimée | n | C2 | sajʿ | - | كَلَامُ الْخَطِيبِ مَلِيءٌ بِالسَّجْعِ. | Le discours de l'orateur est plein de prose rimée.
 ar:frequence:rakik | رَكِيكٌ | faible, maladroit | adj | C2 | rakīk | رَكِيكَةٌ | عِبَارَاتُهُ رَكِيكَةٌ وَأَخْطَاؤُهُ كَثِيرَةٌ. | Ses phrases sont maladroites et ses fautes nombreuses.
 ar:frequence:ayiyy | عَيِيٌّ | maladroit à parler | adj | C2 | ʿayī | عَيِيَّةٌ · أَعِيَاءُ | الْخَطِيبُ لَيْسَ عَيِيًّا فَهُوَ يَتَكَلَّمُ بِطَلَاقَةٍ. | L'orateur n'est pas maladroit à parler : il s'exprime avec aisance.
@@ -177,19 +177,19 @@ ar:langue:istilahi | اِصْطِلَاحِيٌّ | conventionnel, idiomatique |
 ar:langue:mushtaqq | مُشْتَقٌّ | dérivé | n | C2 | mushtaqq | مُشْتَقَّاتٌ | اِسْمُ الْفَاعِلِ مِنَ الْمُشْتَقَّاتِ. | Le participe actif fait partie des dérivés.
 ar:langue:idraj | إِدْرَاجٌ | insertion, inscription | n | C2 | idrāj | - | تَمَّ إِدْرَاجُ الْكَلِمَةِ الْجَدِيدَةِ فِي الْمُعْجَمِ. | Le nouveau mot a été inséré dans le dictionnaire.
 ar:langue:salasa | سَلَاسَةٌ | fluidité, aisance | n | C2 | salāsa | - | يَتَمَيَّزُ أُسْلُوبُهُ بِالسَّلَاسَةِ. | Son style se distingue par sa fluidité.
-ar:langue:dalali | دَلَالِيٌّ | sémantique | adj | C2 | dalālī | دَلَالِيَّةٌ · دَلَالِيُّونَ | يَدْرُسُ الْبَاحِثُ التَّغَيُّرَ الدَّلَالِيَّ لِلْكَلِمَاتِ. | Le chercheur étudie l'évolution sémantique des mots.
+ar:langue:dalali | دَلَالِيٌّ | sémantique | adj | C2 | dalālī | دَلَالِيَّةٌ | يَدْرُسُ الْبَاحِثُ التَّغَيُّرَ الدَّلَالِيَّ لِلْكَلِمَاتِ. | Le chercheur étudie l'évolution sémantique des mots.
 ar:langue:dalala-mujamiyya | دَلَالَةٌ مُعْجَمِيَّةٌ | dénotation, sens du dictionnaire | n | C2 | dalāla muʿjamiyya | دَلَالَاتٌ مُعْجَمِيَّةٌ | لِلْكَلِمَةِ دَلَالَةٌ مُعْجَمِيَّةٌ وَدَلَالَةٌ إِيحَائِيَّةٌ. | Le mot a une dénotation et une connotation.
 ar:langue:dalala-ihaiyya | دَلَالَةٌ إِيحَائِيَّةٌ | connotation | n | C2 | dalāla īḥāʾiyya | دَلَالَاتٌ إِيحَائِيَّةٌ | تَحْمِلُ هٰذِهِ الْكَلِمَةُ دَلَالَةً إِيحَائِيَّةً سَلْبِيَّةً. | Ce mot porte une connotation négative.
-ar:langue:istifhami | اِسْتِفْهَامِيٌّ | interrogatif | adj | C2 | istifhāmī | اِسْتِفْهَامِيَّةٌ · اِسْتِفْهَامِيُّونَ | تَبْدَأُ الْجُمْلَةُ الِاسْتِفْهَامِيَّةُ بِأَدَاةٍ. | La phrase interrogative commence par un mot interrogatif.
+ar:langue:istifhami | اِسْتِفْهَامِيٌّ | interrogatif | adj | C2 | istifhāmī | اِسْتِفْهَامِيَّةٌ | تَبْدَأُ الْجُمْلَةُ الِاسْتِفْهَامِيَّةُ بِأَدَاةٍ. | La phrase interrogative commence par un mot interrogatif.
 ar:langue:mutaaddid-al-maqati | مُتَعَدِّدُ الْمَقَاطِعِ | polysyllabique | adj | C2 | mutaʿaddid al-maqāṭiʿ | مُتَعَدِّدَةُ الْمَقَاطِعِ | يَتَعَلَّمُ الطِّفْلُ نُطْقَ الْكَلِمَةِ الْمُتَعَدِّدَةِ الْمَقَاطِعِ. | L'enfant apprend à prononcer le mot polysyllabique.
 ar:langue:mudawwana-lughawiyya | مُدَوَّنَةٌ لُغَوِيَّةٌ | corpus (de textes) | n | C2 | mudawwana lughawiyya | مُدَوَّنَاتٌ لُغَوِيَّةٌ | يَبْنِي الْبَاحِثُونَ مُدَوَّنَةً لُغَوِيَّةً ضَخْمَةً. | Les chercheurs construisent un énorme corpus linguistique.
-ar:langue:nassi | نَصِّيٌّ | textuel | adj | C2 | naṣṣī | نَصِّيَّةٌ · نَصِّيُّونَ | أَجْرَى الطَّالِبُ تَحْلِيلًا نَصِّيًّا لِلْقَصِيدَةِ. | L'étudiant a fait une analyse textuelle du poème.
+ar:langue:nassi | نَصِّيٌّ | textuel | adj | C2 | naṣṣī | نَصِّيَّةٌ | أَجْرَى الطَّالِبُ تَحْلِيلًا نَصِّيًّا لِلْقَصِيدَةِ. | L'étudiant a fait une analyse textuelle du poème.
 ar:langue:lugha-mahalliyya | لُغَةٌ مَحَلِّيَّةٌ | langue vernaculaire, langue locale | n | C2 | lugha maḥalliyya | لُغَاتٌ مَحَلِّيَّةٌ | يَتَحَدَّثُ أَهْلُ الْقَرْيَةِ لُغَةً مَحَلِّيَّةً فِي الْبَيْتِ. | Les villageois parlent une langue vernaculaire à la maison.
 ar:langue:tasrif | تَصْرِيفٌ | flexion (conjugaison, déclinaison), inflexion | n | C2 | taṣrīf | تَصْرِيفَاتٌ | يَتَعَلَّمُ الطُّلَّابُ تَصْرِيفَ الْأَفْعَالِ فِي الْعَرَبِيَّةِ. | Les élèves apprennent la flexion des verbes en arabe.
-ar:langue:fil-mutawi | فِعْلٌ مُطَاوِعٌ | verbe réfléchi (moyen), verbe exprimant l'effet de l'action | n | C2 | fiʿl muṭāwiʿ | أَفْعَالٌ مُطَاوِعَةٌ | اِنْكَسَرَ فِعْلٌ مُطَاوِعٌ لِلْفِعْلِ كَسَرَ. | Inkasara est le verbe réfléchi de kasara.
+ar:langue:fil-mutawi | فِعْلٌ مُطَاوِعٌ | verbe moyen (qui exprime l'effet de l'action) | n | C2 | fiʿl muṭāwiʿ | أَفْعَالٌ مُطَاوِعَةٌ | اِنْكَسَرَ فِعْلٌ مُطَاوِعٌ لِلْفِعْلِ كَسَرَ. | Inkasara (se briser) est le verbe moyen correspondant à kasara (briser).
 ar:langue:maqula | مَقُولَةٌ | maxime, citation | n | C2 | maqūla | مَقُولَاتٌ | كَتَبَ الطَّالِبُ مَقُولَةً مَشْهُورَةً عَلَى السَّبُّورَةِ. | L'élève a écrit une maxime célèbre au tableau.
 ar:langue:tarid | تَعْرِيضٌ | insinuation, sous-entendu | n | C2 | taʿrīḍ | - | فَهِمْتُ التَّعْرِيضَ فِي كَلَامِهِ. | J'ai compris l'insinuation dans ses paroles.
-ar:langue:taltifi | تَلْطِيفِيٌّ | euphémique | adj | C2 | talṭīfī | تَلْطِيفِيَّةٌ · تَلْطِيفِيُّونَ | قَالَ الْوَزِيرُ تَعْبِيرًا تَلْطِيفِيًّا عَنِ الْأَزْمَةِ. | Le ministre a employé une expression euphémique pour parler de la crise.
+ar:langue:taltifi | تَلْطِيفِيٌّ | euphémique | adj | C2 | talṭīfī | تَلْطِيفِيَّةٌ | قَالَ الْوَزِيرُ تَعْبِيرًا تَلْطِيفِيًّا عَنِ الْأَزْمَةِ. | Le ministre a employé une expression euphémique pour parler de la crise.
 ar:langue:qawl-mathur | قَوْلٌ مَأْثُورٌ | adage, dicton transmis | n | C2 | qawl maʾthūr | أَقْوَالٌ مَأْثُورَةٌ | يَحْفَظُ جَدِّي أَقْوَالًا مَأْثُورَةً كَثِيرَةً. | Mon grand-père connaît par cœur beaucoup d'adages.
 ar:langue:taqri | تَقْرِيعٌ | réprimande cinglante, invectives | n | C2 | taqrīʿ | - | تَلَقَّى الْمَسْؤُولُ تَقْرِيعًا شَدِيدًا مِنَ الصَّحَافَةِ. | Le responsable a essuyé une vive réprimande de la presse.
 ar:langue:kalam-ladhi | كَلَامٌ لَاذِعٌ | propos venimeux, vitriol | n | C2 | kalām lādhiʿ | - | جَرَحَنِي كَلَامُهُ اللَّاذِعُ أَمَامَ الْجَمِيعِ. | Ses propos venimeux m'ont blessé devant tout le monde.

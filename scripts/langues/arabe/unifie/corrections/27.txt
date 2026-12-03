@@ -1,0 +1,16 @@
+# ضَبَطَ : arrêter ; « sur le fait » n'est pas dans la phrase arabe
+ar:frequence:dabata | exFr | La police a arrêté le voleur hier.
+# le second sens « garder secret » est bancal
+ar:verbes:katama-as-sirr | fr | garder un secret, taire un secret
+# pronom : Dieu accorde Ses biens (cohérence avec « Il veut »)
+ar:frequence:razaqa | exFr | Dieu accorde Ses biens à qui Il veut.
+# adjectif de choses : pas de pluriel humain en -ūna
+ar:vetements:wasi | formes | وَاسِعَةٌ
+ar:vetements:raij | formes | رَائِجَةٌ
+ar:vetements:bal | formes | بَالِيَةٌ
+ar:vetements:mutanasiq | formes | مُتَنَاسِقَةٌ
+ar:vetements:munaqqash | formes | مُنَقَّشَةٌ
+# فُرْشَاةُ : la tāʾ marbūṭa en annexion se translittère « -āt », pas « -ā »
+ar:vetements:fursha-ash-shar | api | furshāt ash-shaʿr
+# « أَبِي مُوسَى » se lirait comme un nom propre (Abū Mūsā) : on déplace le complément
+ar:vetements:musa-hilaqa | exAr | يَسْتَعْمِلُ أَبِي كُلَّ صَبَاحٍ مُوسَى حِلَاقَةٍ.

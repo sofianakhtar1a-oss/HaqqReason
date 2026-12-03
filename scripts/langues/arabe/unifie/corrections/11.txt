@@ -1,0 +1,39 @@
+# Translittération alignée sur les harakat : الْإِنْتَرْنِتِ se lit « intarnit » (fatha sous le tāʾ)
+ar:famille:taaruf-abra-al-intirnit | api | taʿāruf ʿabra al-intarnit
+# رُزِقَ est un passif : « être gratifié d'un enfant » ; le français ne répétait « avoir » que par calque
+ar:famille:ruziqa-bi-tifl | fr | être gratifié d'un enfant ; avoir un bébé
+ar:famille:ruziqa-bi-tifl | exFr | Le couple a été gratifié d'un bel enfant.
+# خَطِيبٌ : le sens courant en arabe littéraire est l'orateur, le prédicateur ; « fiancé » vient ensuite
+ar:frequence:khatib | fr | orateur, prédicateur (du vendredi) ; fiancé
+ar:frequence:khatib | exFr | Le prédicateur prononce le sermon le vendredi.
+# اِقْتَرَنَ بِـ : le sens usuel est « être associé à, aller de pair avec », puis « s'unir, se marier »
+ar:frequence:iqtarana | fr | être associé (à), aller de pair (avec) ; s'unir, se marier
+# Calque : l'adolescence ne « traverse » pas les changements
+ar:frequence:murahaqa | exFr | L'adolescence s'accompagne de nombreux changements.
+# Formulation française naturelle
+ar:famille:tawassala-ila-hall-wasat | fr | trouver un compromis, un terrain d'entente
+# بَعْدَ الْعَمَلِ signifie « après le travail » ; la traduction disait « après avoir trouvé du travail »
+ar:famille:istaqalla-an-usratih | exAr | اِسْتَقَلَّ الشَّابُّ عَنْ أُسْرَتِهِ بَعْدَ حُصُولِهِ عَلَى عَمَلٍ.
+# Orthographe de ʿaqīqa harmonisée avec la translittération du site
+ar:fetes:aqiqa | exFr | La famille sacrifie une ʿaqīqa après la naissance de l'enfant.
+# L'alif de liaison d'اِسْتِقْبَال doit porter sa kasra, sinon la voix lit « stiqbāl »
+ar:fetes:hafl-istiqbal-al-mawlud | ar | حَفْلُ اِسْتِقْبَالِ الْمَوْلُودِ
+ar:fetes:hafl-istiqbal-al-mawlud | exAr | أَقَامَتِ الصَّدِيقَاتُ حَفْلَ اِسْتِقْبَالِ الْمَوْلُودِ.
+# Alif de liaison d'اِسْم sans kasra dans l'exemple
+ar:famille:mutabannan | exAr | الْوَلَدُ الْمُتَبَنَّى يَحْمِلُ اِسْمَ أُسْرَتِهِ الْجَدِيدَةِ.
+ar:famille:shahid-al-qabr | exAr | كُتِبَ اِسْمُ الْمَيِّتِ عَلَى شَاهِدِ الْقَبْرِ.
+# Alif de liaison d'اِبْن sans kasra dans l'exemple
+ar:famille:walid-mufrit-fi-al-himaya | exAr | يَخَافُ الْوَالِدُ الْمُفْرِطُ فِي الْحِمَايَةِ عَلَى اِبْنِهِ.
+ar:famille:ibna | exAr | وَمَرْيَمَ اِبْنَتَ عِمْرَانَ.
+# أُورُبَّا commence par ʾū (ḍamma + wāw), non « u »
+ar:geographie:urubba | api | ūrubbā
+# مَالِيزِيَا : yā' long après le lām
+ar:geographie:maliziya | api | mālīziyā
+# Le premier sens de وَقَعَ est « tomber, se produire » ; « être situé » vient ensuite
+ar:geographie:waqaa | fr | tomber, avoir lieu ; se trouver, être situé
+# Doublon dans le français (« forêt tropicale » répété)
+ar:geographie:ghaba-matira | fr | forêt pluviale, forêt tropicale humide
+# L'exemple utilisait une autre graphie que les fiches Angleterre et Irlande
+ar:geographie:al-juzur-al-baritaniyya | exAr | تَضُمُّ الْجُزُرُ الْبَرِيطَانِيَّةُ إِنْجِلْتَرَا وَأَيْرْلَنْدَا.
+# الصَّحْرَاءُ الْكُبْرَى = le Sahara (« Grand Sahara » est redondant)
+ar:geographie:madar-as-saratan | exFr | Le tropique du Cancer traverse le Sahara.

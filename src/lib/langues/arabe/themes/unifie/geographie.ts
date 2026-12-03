@@ -29,7 +29,7 @@ ar:frequence:janubi | جَنُوبِيٌّ | du sud | adj | A2 | janūbī | جَ
 ar:geographie:qarra | قَارَّةٌ | continent | n | A2 | qārra | قَارَّاتٌ | إِفْرِيقِيَا قَارَّةٌ كَبِيرَةٌ. | L'Afrique est un grand continent.
 ar:geographie:ifriqiya | إِفْرِيقِيَا | Afrique | n | A2 | ifrīqiyā | - | الْمَغْرِبُ فِي شَمَالِ إِفْرِيقِيَا. | Le Maroc est dans le nord de l'Afrique.
 ar:geographie:asiya | آسِيَا | Asie | n | A2 | āsiyā | - | تَقَعُ تُرْكِيَا بَيْنَ آسِيَا وَأُورُبَّا. | La Turquie est située entre l'Asie et l'Europe.
-ar:geographie:urubba | أُورُبَّا | Europe | n | A2 | urubbā | - | تَضُمُّ أُورُبَّا بُلْدَانًا كَثِيرَةً. | L'Europe compte de nombreux pays.
+ar:geographie:urubba | أُورُبَّا | Europe | n | A2 | ūrubbā | - | تَضُمُّ أُورُبَّا بُلْدَانًا كَثِيرَةً. | L'Europe compte de nombreux pays.
 ar:geographie:misr | مِصْرُ | Égypte | n | A2 | miṣr | - | يَجْرِي نَهْرُ النِّيلِ فِي مِصْرَ. | Le Nil coule en Égypte.
 ar:geographie:faransa | فَرَنْسَا | France | n | A2 | faransā | - | تَقَعُ فَرَنْسَا فِي غَرْبِ أُورُبَّا. | La France est située dans l'ouest de l'Europe.
 ar:geographie:adghal | أَدْغَالٌ | jungle | n | A2 | adghāl | - | يَعِيشُ النَّمِرُ فِي أَدْغَالِ آسِيَا. | Le tigre vit dans les jungles d'Asie.
@@ -90,7 +90,7 @@ ar:geographie:kathib-ramli | كَثِيبٌ رَمْلِيٌّ | dune de sable |
 ar:geographie:al-quds | الْقُدْسُ | Jérusalem | n | A2 | al-quds | - | الْقُدْسُ مَدِينَةٌ مُقَدَّسَةٌ عِنْدَ الْمُسْلِمِينَ. | Jérusalem est une ville sainte pour les musulmans.
 ar:geographie:ghana | غَانَا | Ghana | n | A2 | ghānā | - | هُوَ مِنْ غَانَا. | Il est du Ghana.
 ar:geographie:mintaqa | مِنْطَقَةٌ | région, zone | n | B1 | minṭaqa | مَنَاطِقُ | هٰذِهِ الْمِنْطَقَةُ جَبَلِيَّةٌ. | Cette région est montagneuse.
-ar:geographie:waqaa | وَقَعَ | se trouver, être situé ; tomber, avoir lieu | v | B1 | waqaʿa | يَقَعُ · وُقُوعٌ | تَقَعُ الْمَدِينَةُ عَلَى الْبَحْرِ. | La ville est située au bord de la mer.
+ar:geographie:waqaa | وَقَعَ | tomber, avoir lieu ; se trouver, être situé | v | B1 | waqaʿa | يَقَعُ · وُقُوعٌ | تَقَعُ الْمَدِينَةُ عَلَى الْبَحْرِ. | La ville est située au bord de la mer.
 ar:geographie:sukkan | سُكَّانٌ | habitants, population | n | B1 | sukkān | - | يَزِيدُ عَدَدُ السُّكَّانِ كُلَّ سَنَةٍ. | Le nombre d'habitants augmente chaque année.
 ar:geographie:muhit | مُحِيطٌ | océan ; périmètre | n | B1 | muḥīṭ | مُحِيطَاتٌ | يَقَعُ الْمَغْرِبُ عَلَى الْمُحِيطِ الْأَطْلَسِيِّ. | Le Maroc donne sur l'océan Atlantique.
 ar:nature:jazira | جَزِيرَةٌ | île | n | B1 | jazīra | جُزُرٌ | نَسْكُنُ فِي جَزِيرَةٍ صَغِيرَةٍ. | Nous habitons sur une petite île.
@@ -113,7 +113,7 @@ ar:geographie:atlas | أَطْلَسٌ | atlas | n | B1 | aṭlas | أَطَال
 ar:geographie:kura-ardiyya | كُرَةٌ أَرْضِيَّةٌ | globe terrestre | n | B1 | kura arḍiyya | كُرَاتٌ أَرْضِيَّةٌ | أَدَارَتِ الْمُعَلِّمَةُ الْكُرَةَ الْأَرْضِيَّةَ أَمَامَ التَّلَامِيذِ. | L'institutrice a fait tourner le globe devant les élèves.
 ar:geographie:qutb | قُطْبٌ | pôle | n | B1 | quṭb | أَقْطَابٌ | لِكُلِّ مَغْنَاطِيسٍ قُطْبَانِ مُخْتَلِفَانِ. | Chaque aimant a deux pôles différents.
 ar:geographie:silsila-jabaliyya | سِلْسِلَةٌ جَبَلِيَّةٌ | chaîne de montagnes | n | B1 | silsila jabaliyya | سَلَاسِلُ جَبَلِيَّةٌ | تَمْتَدُّ سِلْسِلَةٌ جَبَلِيَّةٌ طَوِيلَةٌ شَمَالَ الْبِلَادِ. | Une longue chaîne de montagnes s'étend au nord du pays.
-ar:geographie:ghaba-matira | غَابَةٌ مَطِيرَةٌ | forêt pluviale, forêt tropicale humide ; forêt tropicale | n | B1 | ghāba maṭīra | غَابَاتٌ مَطِيرَةٌ | تَنْمُو أَشْجَارٌ ضَخْمَةٌ فِي الْغَابَةِ الْمَطِيرَةِ. | De grands arbres poussent dans la forêt tropicale.
+ar:geographie:ghaba-matira | غَابَةٌ مَطِيرَةٌ | forêt pluviale, forêt tropicale humide | n | B1 | ghāba maṭīra | غَابَاتٌ مَطِيرَةٌ | تَنْمُو أَشْجَارٌ ضَخْمَةٌ فِي الْغَابَةِ الْمَطِيرَةِ. | De grands arbres poussent dans la forêt tropicale.
 ar:geographie:madari | مَدَارِيٌّ | tropical ; orbital | adj | B1 | madārī | مَدَارِيَّةٌ | أُحِبُّ الْفَوَاكِهَ الْمَدَارِيَّةَ. | J'aime les fruits tropicaux.
 ar:geographie:mintaqa-zamaniyya | مِنْطَقَةٌ زَمَنِيَّةٌ | fuseau horaire | n | B1 | minṭaqa zamaniyya | مَنَاطِقُ زَمَنِيَّةٌ | تَخْتَلِفُ السَّاعَةُ مِنْ مِنْطَقَةٍ زَمَنِيَّةٍ إِلَى أُخْرَى. | L'heure change d'un fuseau horaire à l'autre.
 ar:geographie:lugha-rasmiyya | لُغَةٌ رَسْمِيَّةٌ | langue officielle | n | B1 | lugha rasmiyya | لُغَاتٌ رَسْمِيَّةٌ | الْعَرَبِيَّةُ لُغَةٌ رَسْمِيَّةٌ فِي دُوَلٍ كَثِيرَةٍ. | L'arabe est une langue officielle dans de nombreux pays.
@@ -128,7 +128,7 @@ ar:geographie:al-qarra-al-qutbiyya-al-janubiyya | الْقَارَّةُ الْ�
 ar:geographie:waylz | وَيْلْزُ | pays de Galles | n | B1 | waylz | - | وَيْلْزُ جُزْءٌ مِنَ الْمَمْلَكَةِ الْمُتَّحِدَةِ. | Le pays de Galles fait partie du Royaume-Uni.
 ar:geographie:as-sinighal | السِّنِغَالُ | Sénégal | n | B1 | as-sinighāl | - | دَاكَارُ عَاصِمَةُ السِّنِغَالِ. | Dakar est la capitale du Sénégal.
 ar:geographie:al-urdunn | الْأُرْدُنُّ | Jordanie | n | B1 | al-urdunn | - | عَمَّانُ هِيَ عَاصِمَةُ الْأُرْدُنِّ. | Amman est la capitale de la Jordanie.
-ar:geographie:maliziya | مَالِيزِيَا | Malaisie | n | B1 | māliziyā | - | مَالِيزِيَا بَلَدٌ مُسْلِمٌ فِي جَنُوبِ شَرْقِ آسِيَا. | La Malaisie est un pays musulman d'Asie du Sud-Est.
+ar:geographie:maliziya | مَالِيزِيَا | Malaisie | n | B1 | mālīziyā | - | مَالِيزِيَا بَلَدٌ مُسْلِمٌ فِي جَنُوبِ شَرْقِ آسِيَا. | La Malaisie est un pays musulman d'Asie du Sud-Est.
 ar:geographie:mali | مَالِي | Mali | n | B1 | mālī | - | مَالِي بَلَدٌ غَيْرُ سَاحِلِيٍّ فِي غَرْبِ إِفْرِيقِيَا. | Le Mali est un pays sans accès à la mer, en Afrique de l'Ouest.
 ar:geographie:janub-ifriqiya | جَنُوبُ إِفْرِيقِيَا | Afrique du Sud | n | B1 | janūb ifrīqiyā | - | تَقَعُ جَنُوبُ إِفْرِيقِيَا فِي أَقْصَى جَنُوبِ الْقَارَّةِ. | L'Afrique du Sud est située à l'extrême sud du continent.
 ar:geographie:as-sahra-al-kubra | الصَّحْرَاءُ الْكُبْرَى | Sahara | n | B1 | aṣ-ṣaḥrāʾ al-kubrā | - | الصَّحْرَاءُ الْكُبْرَى أَكْبَرُ صَحْرَاءَ حَارَّةٍ فِي الْعَالَمِ. | Le Sahara est le plus grand désert chaud du monde.
@@ -202,7 +202,7 @@ ar:geographie:asiya-al-wusta | آسِيَا الْوُسْطَى | Asie centrale
 ar:geographie:al-balqan | الْبَلْقَانُ | les Balkans | n | B2 | al-balqān | - | تَقَعُ أَلْبَانِيَا فِي مِنْطَقَةِ الْبَلْقَانِ. | L'Albanie se trouve dans la région des Balkans.
 ar:geographie:bilad-ar-rafidayn | بِلَادُ الرَّافِدَيْنِ | Mésopotamie | n | B2 | bilād ar-rāfidayn | - | نَشَأَتْ حَضَارَاتٌ قَدِيمَةٌ فِي بِلَادِ الرَّافِدَيْنِ. | De anciennes civilisations sont nées en Mésopotamie.
 ar:geographie:shibh-al-jazira-al-ibiriyya | شِبْهُ الْجَزِيرَةِ الْإِيبِيرِيَّةِ | péninsule Ibérique | n | B2 | shibh al-jazīra al-ībīriyya | - | تَقَعُ إِسْبَانِيَا وَالْبُرْتُغَالُ فِي شِبْهِ الْجَزِيرَةِ الْإِيبِيرِيَّةِ. | L'Espagne et le Portugal se trouvent dans la péninsule Ibérique.
-ar:geographie:al-juzur-al-baritaniyya | الْجُزُرُ الْبَرِيطَانِيَّةُ | îles Britanniques | n | B2 | al-juzur al-barīṭāniyya | - | تَضُمُّ الْجُزُرُ الْبَرِيطَانِيَّةُ إِنْجِلْتِرَا وَإِيرْلَنْدَا. | Les îles Britanniques comprennent l'Angleterre et l'Irlande.
+ar:geographie:al-juzur-al-baritaniyya | الْجُزُرُ الْبَرِيطَانِيَّةُ | îles Britanniques | n | B2 | al-juzur al-barīṭāniyya | - | تَضُمُّ الْجُزُرُ الْبَرِيطَانِيَّةُ إِنْجِلْتَرَا وَأَيْرْلَنْدَا. | Les îles Britanniques comprennent l'Angleterre et l'Irlande.
 ar:geographie:tawqit-alami | تَوْقِيتٌ عَالَمِيٌّ | heure universelle (GMT) | n | B2 | tawqīt ʿālamī | - | ضَبَطَ الْعُلَمَاءُ السَّاعَاتِ عَلَى التَّوْقِيتِ الْعَالَمِيِّ. | Les scientifiques ont réglé les horloges sur l'heure universelle.
 ar:geographie:shati-buhayra | شَاطِئُ بُحَيْرَةٍ | rive d'un lac, bord du lac | n | B2 | shāṭiʾ buḥayra | - | جَلَسْنَا عَلَى شَاطِئِ بُحَيْرَةٍ هَادِئَةٍ. | Nous nous sommes assis au bord d'un lac paisible.
 ar:geographie:mawja-atiya | مَوْجَةٌ عَاتِيَةٌ | vague géante, vague déferlante | n | B2 | mawja ʿātiya | مَوْجَاتٌ عَاتِيَةٌ | ضَرَبَتْ مَوْجَةٌ عَاتِيَةٌ سَاحِلَ الْمَدِينَةِ. | Une vague géante a frappé la côte de la ville.
@@ -211,7 +211,7 @@ ar:frequence:haram-pyramide | هَرَمٌ | pyramide, vieillesse | n | C1 | har
 ar:geographie:nisf-al-kura | نِصْفُ الْكُرَةِ | hémisphère | n | C1 | niṣf al-kura | - | يَقَعُ هٰذَا الْبَلَدُ فِي نِصْفِ الْكُرَةِ الشَّمَالِيِّ. | Ce pays se trouve dans l'hémisphère nord.
 ar:geographie:kathif-as-sukkan | كَثِيفُ السُّكَّانِ | densément peuplé | adj | C1 | kathīf as-sukkān | كَثِيفَةُ السُّكَّانِ | هٰذِهِ الْمِنْطَقَةُ كَثِيفَةُ السُّكَّانِ. | Cette région est densément peuplée.
 ar:geographie:dawla-uzma | دَوْلَةٌ عُظْمَى | superpuissance | n | C1 | dawla ʿuẓmā | دُوَلٌ عُظْمَى | تَمْلِكُ الدَّوْلَةُ الْعُظْمَى أَقْوَى جَيْشٍ. | La superpuissance possède l'armée la plus forte.
-ar:geographie:madar-as-saratan | مَدَارُ السَّرَطَانِ | tropique du Cancer | n | C1 | madār as-saraṭān | - | يَمُرُّ مَدَارُ السَّرَطَانِ بِالصَّحْرَاءِ الْكُبْرَى. | Le tropique du Cancer traverse le Grand Sahara.
+ar:geographie:madar-as-saratan | مَدَارُ السَّرَطَانِ | tropique du Cancer | n | C1 | madār as-saraṭān | - | يَمُرُّ مَدَارُ السَّرَطَانِ بِالصَّحْرَاءِ الْكُبْرَى. | Le tropique du Cancer traverse le Sahara.
 ar:geographie:riyah-tijariyya | رِيَاحٌ تِجَارِيَّةٌ | alizés | n | C1 | riyāḥ tijāriyya | - | تُسَاعِدُ الرِّيَاحُ التِّجَارِيَّةُ السُّفُنَ الشِّرَاعِيَّةَ. | Les alizés aident les voiliers.
 ar:geographie:sad | صَدْعٌ | faille, fissure | n | C1 | ṣadʿ | صُدُوعٌ | يَمْتَدُّ صَدْعٌ عَمِيقٌ فِي الصَّخْرِ. | Une faille profonde s'étend dans la roche.
 ar:geographie:jaranit | جَرَانِيتٌ | granit | n | C1 | jarānīt | - | بُنِيَ الْجِدَارُ مِنَ الْجَرَانِيتِ. | Le mur a été construit en granit.

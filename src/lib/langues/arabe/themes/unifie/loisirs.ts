@@ -67,7 +67,7 @@ ar:loisirs:tayyara-taira-waraqiyya | طَيَّرَ طَائِرَةً وَرَ�
 ar:loisirs:qubbaa-hafla | قُبَّعَةُ حَفْلَةٍ | chapeau de fête | n | A2 | qubbaʿa ḥafla | قُبَّعَاتُ حَفْلَةٍ | لَبِسَ الطِّفْلُ قُبَّعَةَ الْحَفْلَةِ. | L'enfant a mis le chapeau de fête.
 ar:loisirs:bitaqa-shukr | بِطَاقَةُ شُكْرٍ | carte de remerciement | n | A2 | biṭāqa shukr | بِطَاقَاتُ شُكْرٍ | كَتَبْتُ بِطَاقَةَ شُكْرٍ لِجَارَتِنَا. | J'ai écrit une carte de remerciement à notre voisine.
 ar:loisirs:ulba-hadiyya | عُلْبَةُ هَدِيَّةٍ | boîte cadeau | n | A2 | ʿulba hadiyya | عُلَبُ هَدَايَا | فَتَحَتِ الْبِنْتُ عُلْبَةَ الْهَدِيَّةِ. | La fillette a ouvert la boîte cadeau.
-ar:loisirs:sirk | سِيرْكٌ | cirque | n | A2 | sirk | - | ضَحِكَ الْأَطْفَالُ كَثِيرًا فِي السِّيرْكِ. | Les enfants ont beaucoup ri au cirque.
+ar:loisirs:sirk | سِيرْكٌ | cirque | n | A2 | sīrk | - | ضَحِكَ الْأَطْفَالُ كَثِيرًا فِي السِّيرْكِ. | Les enfants ont beaucoup ri au cirque.
 ar:loisirs:album | أَلْبُومٌ | album | n | A2 | albūm | أَلْبُومَاتٌ | نَنْظُرُ إِلَى أَلْبُومِ الصُّوَرِ الْقَدِيمِ. | Nous regardons le vieil album de photos.
 ar:loisirs:madinat-malahi | مَدِينَةُ مَلَاهٍ | parc à thème, parc d'attractions | n | A2 | madīnat malāhī | - | ذَهَبْنَا إِلَى مَدِينَةِ مَلَاهٍ فِي الْعُطْلَةِ. | Nous sommes allés dans un parc d'attractions pendant les vacances.
 ar:loisirs:mintaqat-nuzha | مِنْطَقَةُ نُزْهَةٍ | aire de pique-nique | n | A2 | minṭaqat nuzha | - | جَلَسَتِ الْعَائِلَةُ فِي مِنْطَقَةِ نُزْهَةٍ قُرْبَ النَّهْرِ. | La famille s'est installée dans une aire de pique-nique près de la rivière.
@@ -154,7 +154,7 @@ ar:loisirs:suduku | سُودُوكُو | sudoku | n | B1 | sūdūkū | - | يَ�
 ar:loisirs:madina-al-malahi | مَدِينَةُ الْمَلَاهِي | parc d'attractions, fête foraine | n | B1 | madīna al-malāhī | - | أَخَذَنَا أَبِي إِلَى مَدِينَةِ الْمَلَاهِي. | Notre père nous a emmenés au parc d'attractions.
 ar:loisirs:ghurfa-al-hurub | غُرْفَةُ الْهُرُوبِ | escape game | n | B1 | ghurfa al-hurūb | - | حَلَلْنَا الْأَلْغَازَ فِي غُرْفَةِ الْهُرُوبِ. | Nous avons résolu les énigmes dans l'escape game.
 ar:loisirs:duminu | دُومِينُو | dominos | n | B1 | dūmīnū | - | لَعِبَ الْجَدُّ الدُّومِينُو مَعَ أَحْفَادِهِ. | Le grand-père a joué aux dominos avec ses petits-enfants.
-ar:loisirs:umsiyya-al-musabaqat | أُمْسِيَةُ الْمُسَابَقَاتِ | soirée quiz | n | B1 | umsiyya al-musābaqāt | - | حَضَرْنَا أُمْسِيَةَ الْمُسَابَقَاتِ فِي الْمَدْرَسَةِ. | Nous avons assisté à la soirée quiz à l'école.
+ar:loisirs:umsiyya-al-musabaqat | أُمْسِيَّةُ الْمُسَابَقَاتِ | soirée quiz | n | B1 | umsiyya al-musābaqāt | - | حَضَرْنَا أُمْسِيَّةَ الْمُسَابَقَاتِ فِي الْمَدْرَسَةِ. | Nous avons assisté à la soirée quiz à l'école.
 ar:loisirs:nard | نَرْدٌ | backgammon, jacquet | n | B1 | nard | - | يَلْعَبُ الرِّجَالُ النَّرْدَ فِي الْمَقْهَى. | Les hommes jouent au backgammon au café.
 ar:loisirs:nadi-al-qiraa | نَادِي الْقِرَاءَةِ | cercle de lecture | n | B1 | nādī al-qirāʾa | نَوَادِي الْقِرَاءَةِ | تَنْضَمُّ أُمِّي إِلَى نَادِي الْقِرَاءَةِ. | Ma mère rejoint un cercle de lecture.
 ar:loisirs:sala-al-alab | صَالَةُ الْأَلْعَابِ | salle de jeux d'arcade | n | B1 | ṣāla al-alʿāb | - | يَذْهَبُ الْأَوْلَادُ إِلَى صَالَةِ الْأَلْعَابِ. | Les garçons vont à la salle de jeux.
@@ -162,7 +162,7 @@ ar:loisirs:talaub-bil-kurat | تَلَاعُبٌ بِالْكُرَاتِ | jong
 ar:loisirs:jami-at-tuhaf | جَامِعُ التُّحَفِ | collectionneur | n | B1 | jāmiʿ at-tuḥaf | جَامِعُو التُّحَفِ | زَارَنَا جَامِعُ التُّحَفِ الْقَدِيمَةِ. | Le collectionneur d'objets anciens nous a rendu visite.
 ar:loisirs:yanasib | يَانَصِيبٌ | loterie | n | B1 | yānaṣīb | - | بَاعَ الرَّجُلُ تَذَاكِرَ الْيَانَصِيبِ. | L'homme a vendu des billets de loterie.
 ar:loisirs:ramz-al-ghishsh | رَمْزُ الْغِشِّ | code de triche | n | B1 | ramz al-ghishsh | رُمُوزُ الْغِشِّ | اِسْتَعْمَلَ اللَّاعِبُ رَمْزَ الْغِشِّ فِي اللُّعْبَةِ. | Le joueur a utilisé un code de triche dans le jeu.
-ar:loisirs:tadhkira-sahb | تَذْكَرَةُ سَحْبٍ | billet de tombola | n | B1 | tadhkira saḥb | تَذَاكِرُ سَحْبٍ | اِشْتَرَيْتُ تَذْكَرَةَ سَحْبٍ لِلْمَدْرَسَةِ. | J'ai acheté un billet de tombola pour l'école.
+ar:loisirs:tadhkira-sahb | تَذْكِرَةُ سَحْبٍ | billet de tombola | n | B1 | tadhkira saḥb | تَذَاكِرُ سَحْبٍ | اِشْتَرَيْتُ تَذْكِرَةَ سَحْبٍ لِلْمَدْرَسَةِ. | J'ai acheté un billet de tombola pour l'école.
 ar:loisirs:sullam-ufuqi | سُلَّمٌ أُفُقِيٌّ | échelle horizontale (jeu) | n | B1 | sullam ufuqī | - | تَعَلَّقَ الْوَلَدُ بِالسُّلَّمِ الْأُفُقِيِّ. | Le garçon s'est suspendu à l'échelle horizontale.
 ar:loisirs:mawid-laib | مَوْعِدُ لَعِبٍ | après-midi de jeu entre enfants | n | B1 | mawʿid laʿib | مَوَاعِيدُ لَعِبٍ | عِنْدَنَا مَوْعِدُ لَعِبٍ مَعَ ابْنِ الْجَارِ. | Nous avons un après-midi de jeu avec le fils du voisin.
 ar:loisirs:dawwana-yawmiyyatih | دَوَّنَ يَوْمِيَّاتِهِ | tenir un journal | expr | B1 | dawwana yawmiyyātih | - | دَوَّنَتْ جَدَّتِي يَوْمِيَّاتِهَا كُلَّ لَيْلَةٍ. | Ma grand-mère tenait son journal chaque nuit.
@@ -193,13 +193,13 @@ ar:loisirs:ashghal-al-khashab | أَشْغَالُ الْخَشَبِ | travail 
 ar:loisirs:ghatsa | غَطْسَةٌ | plongeon, baignade rapide | n | B2 | ghaṭsa | غَطْسَاتٌ | أَخَذَ الْوَلَدُ غَطْسَةً سَرِيعَةً فِي الْبَحْرِ. | Le garçon a piqué une tête rapide dans la mer.
 ar:loisirs:ibra-hiyaka | إِبْرَةُ حِيَاكَةٍ | aiguille à tricoter | n | B2 | ibra ḥiyāka | إِبَرُ حِيَاكَةٍ | تُمْسِكُ جَدَّتِي إِبْرَةَ الْحِيَاكَةِ بِيَدَيْهَا. | Ma grand-mère tient l'aiguille à tricoter dans ses mains.
 ar:loisirs:mutanazzih | مُتَنَزِّهٌ | promeneur, randonneur | n | B2 | mutanazzih | مُتَنَزِّهُونَ | اِمْتَلَأَ الطَّرِيقُ بِالْمُتَنَزِّهِينَ. | Le chemin s'est rempli de promeneurs.
-ar:loisirs:jam-umlat | جَمْعُ عُمْلَاتٍ | collection de pièces de monnaie | n | B2 | jamʿ ʿumlāt | - | يُحِبُّ جَدِّي جَمْعَ الْعُمْلَاتِ الْقَدِيمَةِ. | Mon grand-père aime collectionner les anciennes pièces de monnaie.
+ar:loisirs:jam-umlat | جَمْعُ عُمْلَاتٍ | numismatique, collection de monnaies | n | B2 | jamʿ ʿumlāt | - | يُحِبُّ جَدِّي جَمْعَ الْعُمْلَاتِ الْقَدِيمَةِ. | Mon grand-père aime collectionner les anciennes monnaies.
 ar:loisirs:tasliya | تَسْلِيَةٌ | distraction, passe-temps | n | B2 | tasliya | تَسْلِيَاتٌ | الْقِرَاءَةُ تَسْلِيَةٌ مُفِيدَةٌ. | La lecture est une distraction utile.
 ar:loisirs:sada-as-samak-bis-sinnara | صَادَ السَّمَكَ بِالسِّنَّارَةِ | pêcher à la ligne | expr | B2 | ṣāda as-samak bis-sinnāra | - | صَادَ أَبِي السَّمَكَ بِالسِّنَّارَةِ عِنْدَ النَّهْرِ. | Mon père a pêché à la ligne près de la rivière.
 ar:loisirs:talaaba-bil-kurat | تَلَاعَبَ بِالْكُرَاتِ | jongler | expr | B2 | talāʿaba bil-kurāt | - | تَلَاعَبَ الْمُهَرِّجُ بِالْكُرَاتِ أَمَامَ الْأَطْفَالِ. | Le clown a jonglé avec les balles devant les enfants.
 ar:loisirs:khata-yadawiyyan | خَاطَ يَدَوِيًّا | coudre à la main | expr | B2 | khāṭa yadawiyyan | - | خَاطَتِ الْأُمُّ الْقَمِيصَ يَدَوِيًّا. | La mère a cousu la chemise à la main.
 ar:loisirs:kharbasha | خَرْبَشَ | griffonner | v | B2 | kharbasha | يُخَرْبِشُ · خَرْبَشَةٌ | خَرْبَشَ الطِّفْلُ عَلَى الْوَرَقَةِ. | L'enfant a griffonné sur la feuille.
-ar:loisirs:jam-al-umulat | جَمْعُ الْعُمُلَاتِ | collection de pièces de monnaie | n | B2 | jamʿ al-ʿumulāt | - | يُحِبُّ جَدِّي جَمْعَ الْعُمُلَاتِ الْقَدِيمَةِ. | Mon grand-père aime collectionner les anciennes pièces.
+ar:loisirs:jam-al-umulat | جَمْعُ الْعُمُلَاتِ | numismatique, collection de monnaies | n | B2 | jamʿ al-ʿumulāt | - | يُحِبُّ جَدِّي جَمْعَ الْعُمُلَاتِ الْقَدِيمَةِ. | Mon grand-père aime collectionner les anciennes monnaies.
 ar:loisirs:tadwin-al-yawmiyyat | تَدْوِينُ الْيَوْمِيَّاتِ | tenue d'un journal | n | B2 | tadwīn al-yawmiyyāt | - | يُسَاعِدُنِي تَدْوِينُ الْيَوْمِيَّاتِ عَلَى التَّفْكِيرِ. | Tenir un journal m'aide à réfléchir.
 ar:loisirs:kashf-al-maadin | كَشْفُ الْمَعَادِنِ | détection de métaux | n | B2 | kashf al-maʿādin | - | يُحِبُّ الرَّجُلُ كَشْفَ الْمَعَادِنِ عَلَى الشَّاطِئِ. | L'homme aime la détection de métaux sur la plage.
 ar:loisirs:qimar | قِمَارٌ | jeux d'argent | n | B2 | qimār | - | حَرَّمَ الْإِسْلَامُ الْقِمَارَ. | L'islam a interdit les jeux d'argent.
@@ -211,7 +211,7 @@ ar:loisirs:ghatasa-ghatsa | غَطَسَ غَطْسَةً | faire trempette, piq
 ar:loisirs:haka-bis-sinnara | حَاكَ بِالسِّنَّارَةِ | faire du crochet | expr | B2 | ḥāka bis-sinnāra | - | تَحُوكُ أُمِّي بِالسِّنَّارَةِ غِطَاءً لِلسَّرِيرِ. | Ma mère fait au crochet un couvre-lit.
 ar:loisirs:urjuha-at-tawazun | أُرْجُوحَةُ التَّوَازُنِ | tapecul, bascule | n | B2 | urjūḥa at-tawāzun | - | يَلْعَبُ الطِّفْلَانِ عَلَى أُرْجُوحَةِ التَّوَازُنِ. | Les deux enfants jouent sur la bascule.
 ar:loisirs:malab-dakhili-mubattan | مَلْعَبٌ دَاخِلِيٌّ مُبَطَّنٌ | aire de jeux intérieure rembourrée | n | B2 | malʿab dākhilī mubaṭṭan | - | يَزْحَفُ الرُّضَّعُ فِي الْمَلْعَبِ الدَّاخِلِيِّ الْمُبَطَّنِ. | Les bébés rampent dans l'aire de jeux rembourrée.
-ar:frequence:fusha | فُسْحَةٌ | espace, pause | n | C1 | fusḥa | فُسَحٌ | لَعِبَ التَّلَامِيذُ فِي فُسْحَةِ الْمَدْرَسَةِ. | Les élèves ont joué pendant la récréation.
+ar:frequence:fusha | فُسْحَةٌ | récréation, pause ; espace libre | n | C1 | fusḥa | فُسَحٌ | لَعِبَ التَّلَامِيذُ فِي فُسْحَةِ الْمَدْرَسَةِ. | Les élèves ont joué pendant la récréation.
 ar:frequence:lughz | لُغْزٌ | énigme | n | C1 | lughz | أَلْغَازٌ | حَلَّ الْوَلَدُ اللُّغْزَ بِسُرْعَةٍ. | L'enfant a résolu l'énigme rapidement.
 ar:loisirs:mutafarrij | مُتَفَرِّجٌ | spectateur, badaud | n | C1 | mutafarrij | مُتَفَرِّجُونَ | وَقَفَ الْمُتَفَرِّجُونَ حَوْلَ الْحَادِثِ. | Les badauds se sont rassemblés autour de l'accident.
 ar:loisirs:hamil-thulathi | حَامِلٌ ثُلَاثِيٌّ | trépied | n | C1 | ḥāmil thulāthī | حَوَامِلُ ثُلَاثِيَّةٌ | وَضَعَ الْمُصَوِّرُ الْكَامِيرَا عَلَى حَامِلٍ ثُلَاثِيٍّ. | Le photographe a posé la caméra sur un trépied.

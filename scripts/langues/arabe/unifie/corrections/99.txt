@@ -1,0 +1,49 @@
+# Harmonisation : الْإِنْتَرْنِت (intarnit), إِلِكْتُرُون / إِلِكْتُرُونِيّ (ilikturūn, ilikturūnī).
+ar:achats:masrif-ilikturuni | ar | مَصْرِفٌ إِلِكْتُرُونِيٌّ
+ar:achats:masrif-ilikturuni | exAr | أَفْتَحُ حِسَابِي فِي مَصْرِفٍ إِلِكْتُرُونِيٍّ.
+ar:achats:masrif-ilikturuni | api | maṣrif ilikturūnī
+ar:droit:siwar-iliktruni | ar | سِوَارٌ إِلِكْتُرُونِيٌّ
+ar:droit:siwar-iliktruni | formes | أَسْوِرَةٌ إِلِكْتُرُونِيَّةٌ
+ar:droit:siwar-iliktruni | exAr | يَلْبَسُ الْمُفْرَجُ عَنْهُ سِوَارًا إِلِكْتُرُونِيًّا.
+ar:droit:siwar-iliktruni | api | siwār ilikturūnī
+ar:ecole:dawra-abra-al-intirnit | ar | دَوْرَةٌ عَبْرَ الْإِنْتَرْنِتِ
+ar:ecole:dawra-abra-al-intirnit | exAr | أَتَعَلَّمُ الْعَرَبِيَّةَ فِي دَوْرَةٍ عَبْرَ الْإِنْتَرْنِتِ.
+ar:ecole:dawra-abra-al-intirnit | api | dawra ʿabra al-intarnit
+ar:economie:muzawwid | exAr | اِتَّصَلْتُ بِمُزَوِّدِ خِدْمَةِ الْإِنْتَرْنِتِ.
+ar:medias:tafaqqud-al-barid-al-iliktruni | ar | تَفَقُّدُ الْبَرِيدِ الْإِلِكْتُرُونِيِّ
+ar:medias:tafaqqud-al-barid-al-iliktruni | exAr | أَبْدَأُ يَوْمِي بِتَفَقُّدِ الْبَرِيدِ الْإِلِكْتُرُونِيِّ.
+ar:medias:tafaqqud-al-barid-al-iliktruni | api | tafaqqud al-barīd al-ilikturūnī
+ar:medias:tasaffaha-al-intirnit | ar | تَصَفَّحَ الْإِنْتَرْنِتَ
+ar:medias:tasaffaha-al-intirnit | exAr | تَصَفَّحَ الْوَلَدُ الْإِنْتَرْنِتَ بَعْدَ الدَّرْسِ.
+ar:medias:tasaffaha-al-intirnit | api | taṣaffaḥa al-intarnit
+ar:medias:al-intarnit | ar | الْإِنْتَرْنِتُ
+ar:medias:al-intarnit | exAr | أَبْحَثُ عَنْ مَعْلُومَاتٍ عَلَى الْإِنْتَرْنِتِ.
+ar:medias:al-intarnit | api | al-intarnit
+ar:medias:ghayr-muttasil-bil-intarnit | ar | غَيْرُ مُتَّصِلٍ بِالْإِنْتَرْنِتِ
+ar:medias:ghayr-muttasil-bil-intarnit | formes | غَيْرُ مُتَّصِلَةٍ بِالْإِنْتَرْنِتِ
+ar:medias:ghayr-muttasil-bil-intarnit | exAr | أَصْبَحَ الْحَاسُوبُ غَيْرَ مُتَّصِلٍ بِالْإِنْتَرْنِتِ.
+ar:medias:ghayr-muttasil-bil-intarnit | api | ghayr muttaṣil bil-intarnit
+ar:medias:nadwa-abra-al-intirnit | ar | نَدْوَةٌ عَبْرَ الْإِنْتَرْنِتِ
+ar:medias:nadwa-abra-al-intirnit | exAr | حَضَرْتُ نَدْوَةً عَبْرَ الْإِنْتَرْنِتِ عَنِ الصِّحَّةِ.
+ar:medias:nadwa-abra-al-intirnit | api | nadwa ʿabra al-intarnit
+ar:sciences:fada-iliktruni | ar | فَضَاءٌ إِلِكْتُرُونِيٌّ
+ar:sciences:fada-iliktruni | exAr | يَقْضِي الشَّبَابُ وَقْتًا طَوِيلًا فِي الْفَضَاءِ الْإِلِكْتُرُونِيِّ.
+ar:sciences:fada-iliktruni | api | faḍāʾ ilikturūnī
+ar:sciences:iliktruni | ar | إِلِكْتُرُونِيٌّ
+ar:sciences:iliktruni | exAr | أَدْفَعُ الْفَوَاتِيرَ بِطَرِيقَةٍ إِلِكْتُرُونِيَّةٍ.
+ar:sciences:iliktruni | api | ilikturūnī
+ar:sciences:shariha-iliktruniyya | ar | شَرِيحَةٌ إِلِكْتُرُونِيَّةٌ
+ar:sciences:shariha-iliktruniyya | exAr | تَحْتَوِي الْبِطَاقَةُ عَلَى شَرِيحَةٍ إِلِكْتُرُونِيَّةٍ صَغِيرَةٍ.
+ar:sciences:shariha-iliktruniyya | api | sharīḥa ilikturūniyya
+ar:sciences:iliktrun | ar | إِلِكْتُرُونٌ
+ar:sciences:iliktrun | exAr | يَدُورُ الْإِلِكْتُرُونُ حَوْلَ النَّوَاةِ.
+ar:sciences:iliktrun | api | ilikturūn
+ar:verbes-plus:ahdatha-thawra | exAr | أَحْدَثَ الْإِنْتَرْنِتُ ثَوْرَةً فِي التَّوَاصُلِ.
+# Doublons nés des corrections : même mot, même sens, dans le même thème. On garde une fiche et on y réunit les sens.
+ar:caractere:diblumasi | fr | diplomatique, diplomate, plein de tact
+ar:caractere:dublumasi | retirer | même mot que ar:caractere:diblumasi (دِبْلُومَاسِيٌّ), sens réunis
+ar:voyage:itar-ihtiyati | fr | roue de secours, pneu de secours
+ar:voyage:itar-ihtiyatiyy | retirer | même mot que ar:voyage:itar-ihtiyati (إِطَارٌ اِحْتِيَاطِيٌّ), sens réunis
+# طَوَالَ (vocalisation classique) et طِوَالَ (vocalisation courante) : les deux fiches restent, on dit laquelle est laquelle.
+ar:temps:tawala-al-yawm | fr | toute la journée (vocalisation classique)
+ar:temps:tiwala-l-yawm | fr | toute la journée (vocalisation courante)

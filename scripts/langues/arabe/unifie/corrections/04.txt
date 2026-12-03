@@ -1,0 +1,19 @@
+# يَشْب est le jaspe ; le jade se dit يَشْم
+ar:arts:yashb | fr | jaspe
+ar:arts:yashb | exFr | Le bijoutier a fabriqué une bague en jaspe.
+# سُخْرِيَّة prend une chadda sur le yāʾ (sukhriyya)
+ar:frequence:sukhriyya | ar | سُخْرِيَّةٌ
+ar:frequence:sukhriyya | exAr | سَمِعْتُ سُخْرِيَّةً فِي كَلَامِهِ.
+# عِزَّة : sens premier dignité, fierté
+ar:frequence:izza | fr | dignité, fierté, puissance
+ar:frequence:izza | exFr | La dignité du croyant est dans sa foi.
+# دِبْلُومَاسِيٌّ : voyelle initiale kasra (comme la fiche voisine)
+ar:caractere:dublumasi | ar | دِبْلُومَاسِيٌّ
+ar:caractere:dublumasi | api | diblūmāsī
+ar:caractere:dublumasi | exAr | أَجَابَ الْوَزِيرُ بِأُسْلُوبٍ دِبْلُومَاسِيٍّ.
+# adjectifs de choses : pas de pluriel humain en -ūna
+ar:arts:iqai | formes | إِيقَاعِيَّةٌ
+ar:arts:uslubi | formes | أُسْلُوبِيَّةٌ
+ar:arts:irtijali | formes | اِرْتِجَالِيَّةٌ
+ar:arts:lahni | formes | لَحْنِيَّةٌ
+ar:arts:mutanaghim | formes | مُتَنَاغِمَةٌ

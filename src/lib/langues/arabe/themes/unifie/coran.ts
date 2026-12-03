@@ -66,9 +66,9 @@ ar:coran:yawmaidhin | يَوْمَئِذٍ | ce jour-là | adv | B1 | yawmaʾidh
 ar:coran:mubin | مُبِينٌ | clair, évident | adj | B1 | mubīn | - | بِلِسَانٍ عَرَبِيٍّ مُبِينٍ. | en une langue arabe claire (Coran 26:195).
 ar:coran:ithm | إِثْمٌ | péché, faute grave | n | B1 | ithm | آثَامٌ | أَخَذَتْهُ الْعِزَّةُ بِالْإِثْمِ. | l'orgueil le pousse au péché (Coran 2:206).
 ar:coran:taqwa | تَقْوَى | piété, crainte révérencielle de Dieu | n | B2 | taqwā | - | يَجْمَعُ الرَّجُلُ الصَّالِحُ بَيْنَ التَّقْوَى وَالْعِلْمِ. | L'homme vertueux allie la piété et le savoir.
-ar:coran:sirat | صِرَاطٌ | chemin droit, voie | n | B2 | ṣirāṭ | - | سَارَ الرَّجُلُ عَلَى صِرَاطٍ مُسْتَقِيمٍ. | L'homme a marché sur un chemin droit.
+ar:coran:sirat | صِرَاطٌ | chemin, voie | n | B2 | ṣirāṭ | - | سَارَ الرَّجُلُ عَلَى صِرَاطٍ مُسْتَقِيمٍ. | L'homme a marché sur un chemin droit.
 ar:coran:ittaqa | اِتَّقَى | craindre Dieu, se prémunir | v | B2 | ittaqā | يَتَّقِي · اِتِّقَاءٌ | اِتَّقَى التَّاجِرُ اللّٰهَ فِي بَيْعِهِ. | Le commerçant a craint Dieu dans ses ventes.
-ar:frequence:bas | بَأْسٌ | vaillance, rigueur ; violence | n | B2 | baʾs | - | لَا بَأْسَ، سَتَشْفَى قَرِيبًا. | Ce n'est pas grave, tu guériras bientôt.
+ar:frequence:bas | بَأْسٌ | force, rigueur, violence (au combat) ; mal (« lā baʾs » : ce n'est pas grave) | n | B2 | baʾs | - | لَا بَأْسَ، سَتَشْفَى قَرِيبًا. | Ce n'est pas grave, tu guériras bientôt.
 ar:frequence:bushra | بُشْرَى | bonne nouvelle | n | B2 | bushrā | بَشَائِرُ | وَصَلَتْنَا بُشْرَى سَارَّةٌ مِنَ الْبَيْتِ. | Une heureuse nouvelle nous est parvenue de la maison.
 ar:frequence:bala-epreuve | بَلَاءٌ | épreuve, calamité | n | B2 | balāʾ | - | يَصْبِرُ الْمُؤْمِنُ عِنْدَ الْبَلَاءِ. | Le croyant patiente dans l'épreuve.
 ar:frequence:rushd | رُشْدٌ | droiture, discernement | n | B2 | rushd | - | بَلَغَ الشَّابُّ سِنَّ الرُّشْدِ. | Le jeune homme a atteint l'âge de raison.
@@ -93,7 +93,7 @@ ar:coran:jahim | جَحِيمٌ | enfer, brasier | n | B2 | jaḥīm | - | لَ�
 ar:coran:junah | جُنَاحٌ | faute, blâme (« il n'y a pas de mal à… ») | n | B2 | junāḥ | - | لَيْسَ عَلَيْكُمْ جُنَاحٌ. | Il n'y a pas de blâme sur vous (Coran 24:29).
 ar:coran:makara | مَكَرَ | comploter, user de ruse | v | B2 | makara | يَمْكُرُ · مَكْرٌ | وَقَدْ مَكَرَ الَّذِينَ مِنْ قَبْلِهِمْ. | Ceux d'avant eux ont déjà comploté (Coran 13:42).
 ar:coran:gharra | غَرَّ | tromper, leurrer | v | B2 | gharra | يَغُرُّ · غُرُورٌ | فَلَا تَغُرَّنَّكُمُ الْحَيَاةُ الدُّنْيَا. | Que la vie d'ici-bas ne vous trompe donc pas (Coran 35:5) !
-ar:coran:bagha | بَغَى | vouloir, rechercher ; se rebeller | v | B2 | baghā | يَبْغِي · بَغْيٌ | لَا يَبْغُونَ عَنْهَا حِوَلًا. | Ils ne voudront pas en être déplacés (Coran 18:108).
+ar:coran:bagha | بَغَى | vouloir, rechercher ; se rebeller | v | B2 | baghā | يَبْغِي · بَغْيٌ | لَا يَبْغُونَ عَنْهَا حِوَلًا. | Ils ne souhaiteront pas en changer (Coran 18:108).
 ar:frequence:furqan | فُرْقَانٌ | critère de discernement | n | C1 | furqān | - | الْفُرْقَانُ اِسْمٌ مِنْ أَسْمَاءِ الْقُرْآنِ. | Al-Furqān est l'un des noms du Coran.
 ar:frequence:kayd | كَيْدٌ | ruse, machination | n | C1 | kayd | كُيُودٌ | كَيْدُ الشَّيْطَانِ ضَعِيفٌ. | La ruse de Satan est faible.
 ar:frequence:malakut | مَلَكُوتٌ | royaume (céleste) | n | C1 | malakūt | - | تَأَمَّلَ فِي مَلَكُوتِ السَّمَاوَاتِ وَالْأَرْضِ. | Il a médité sur le royaume des cieux et de la terre.

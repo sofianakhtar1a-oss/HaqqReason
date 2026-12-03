@@ -1,0 +1,22 @@
+# زَخْمٌ (élan) se prononce avec soukoun sur le khāʾ : zakhm, non zakham
+ar:expressions:faqada-zakhamah | ar | فَقَدَ زَخْمَهُ
+ar:expressions:faqada-zakhamah | api | faqada zakhmah
+ar:expressions:faqada-zakhamah | exAr | فَقَدَ الْمَشْرُوعُ زَخْمَهُ بَعْدَ سَنَتَيْنِ.
+# دَم s'écrit avec un seul m : dam (pas damm)
+ar:expressions:ad-damm-la-yasir-ma | api | ad-dam lā yaṣīr māʾ
+# traduction d'exemple plus naturelle
+ar:expressions:zada-at-tin-billa | exFr | La pluie est tombée et a encore aggravé les choses.
+# « sois sympa » est trop familier et infidèle ; اِرْحَمْنِي = aie pitié de moi, laisse-moi souffler
+ar:expressions:irhamni | fr | aie pitié de moi, laisse-moi souffler
+ar:expressions:irhamni | exFr | Laisse-moi souffler, je ne peux pas finir le travail aujourd'hui.
+# ذَهَابًا وَإِيَابًا = allers et retours (« d'avant en arrière » est faux)
+ar:expressions:dhahaban-wa-iyaban | fr | allers et retours, de long en large
+# l'arabe dit « après des années » (سَنَوَاتٍ), pas « quelques »
+ar:expressions:injalat-lah-al-haqiqa | exFr | Au bout de plusieurs années, il a enfin compris la vérité.
+# sens principal : prendre au sérieux (عَلَى مَحْمَلِ الْجِدِّ)
+ar:expressions:akhadha-h-ala-mahmal-al-jidd | fr | prendre au sérieux, prendre à cœur
+ar:expressions:akhadha-h-ala-mahmal-al-jidd | exFr | L'élève a pris au sérieux le conseil de son maître.
+# مِنَ الرَّأْسِ إِلَى الْقَدَمِ = de la tête aux pieds ; « jusqu'au bout des ongles » est une autre locution
+ar:expressions:min-ar-ras-ila-al-qadam | fr | de la tête aux pieds
+# adjectif de choses : pas de pluriel humain en -ūna
+ar:famille:usari | formes | أُسَرِيَّةٌ

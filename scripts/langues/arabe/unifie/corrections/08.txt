@@ -1,0 +1,26 @@
+# نُمُوٌّ se lit numuww (waw chaddée, voyelle brève)
+ar:economie:numuw-iqtisadi | api | numuww iqtiṣādī
+# même mot : النُّمُوِّ se lit an-numuww
+ar:economie:taraju-an-numuw | api | tarājuʿ an-numuww
+# تَكَبَّدَ = subir, essuyer (des pertes) ; « être en déficit » n'est pas son sens
+ar:economie:takabbada-khasair | fr | subir des pertes, essuyer des pertes
+# adjectif de choses : pas de pluriel humain en -ūna
+ar:economie:daribi | formes | ضَرِيبِيَّةٌ
+# تَرَاكُمَاتٌ n'est pas un pluriel usuel
+ar:economie:tarakum | formes | -
+# adjectif de choses : pas de pluriel humain
+ar:economie:itimani | formes | اِئْتِمَانِيَّةٌ
+ar:economie:tadakhkhumi | formes | تَضَخُّمِيَّةٌ
+ar:economie:iktuwari | formes | اِكْتُوَارِيَّةٌ
+# بِنَاءُ s'écrit avec hamza finale
+ar:economie:bina-as-sufun | api | bināʾ as-sufun
+# رِضَا أَبِيهِ = l'agrément, l'approbation du père (la « satisfaction du père » est ambiguë)
+ar:frequence:rida | exFr | Le garçon a obtenu l'approbation de son père.
+# حَمَاسَةٌ : enthousiasme, ardeur ; « héroïsme » n'est pas un sens courant
+ar:frequence:hamasa-enthousiasme | fr | enthousiasme, ardeur
+# أُمْنِيَّةٌ : le yā' est chaddé
+ar:frequence:umniya | api | umniyya
+# مُعَانَاةٌ : deux alif longs
+ar:emotions:muana | api | muʿānāh
+# أَسْرَفَ : être excessif, dépenser sans compter
+ar:frequence:asrafa | fr | gaspiller, être excessif

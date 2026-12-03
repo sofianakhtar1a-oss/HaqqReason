@@ -83,7 +83,7 @@ ar:fetes:yurja-ar-radd | يُرْجَى الرَّدُّ | répondez s'il vous p
 ar:fetes:istadafa-asdiqa | اِسْتَضَافَ أَصْدِقَاءَ | recevoir des amis chez soi | expr | B1 | istaḍāfa aṣdiqāʾ | - | اِسْتَضَفْنَا أَصْدِقَاءَ فِي الْبَيْتِ مَسَاءَ الْخَمِيسِ. | Nous avons reçu des amis à la maison jeudi soir.
 ar:frequence:mahr | مَهْرٌ | dot | n | B2 | mahr | مُهُورٌ | دَفَعَ الْعَرِيسُ الْمَهْرَ لِزَوْجَتِهِ. | Le marié a versé la dot à son épouse.
 ar:frequence:zifaf | زِفَافٌ | noces, mariage | n | B2 | zifāf | - | حَضَرْنَا زِفَافَ صَدِيقِنَا أَمْسِ. | Nous avons assisté au mariage de notre ami hier.
-ar:fetes:aqiqa | عَقِيقَةٌ | sacrifice offert pour un nouveau-né | n | B2 | ʿaqīqa | - | تَذْبَحُ الْعَائِلَةُ عَقِيقَةً بَعْدَ وِلَادَةِ الطِّفْلِ. | La famille sacrifie une ʿaqîqa après la naissance de l'enfant.
+ar:fetes:aqiqa | عَقِيقَةٌ | sacrifice offert pour un nouveau-né | n | B2 | ʿaqīqa | - | تَذْبَحُ الْعَائِلَةُ عَقِيقَةً بَعْدَ وِلَادَةِ الطِّفْلِ. | La famille sacrifie une ʿaqīqa après la naissance de l'enfant.
 ar:fetes:hafl-tabin | حَفْلُ تَأْبِينٍ | cérémonie d'hommage à un défunt | n | B2 | ḥafl taʾbīn | - | أُقِيمَ حَفْلُ تَأْبِينٍ لِلْفَقِيدِ. | Une cérémonie d'hommage a été organisée pour le défunt.
 ar:fetes:aqd-az-zawaj | عَقْدُ الزَّوَاجِ | contrat de mariage, acte de mariage | n | B2 | ʿaqd az-zawāj | عُقُودُ الزَّوَاجِ | كَتَبَ الْمَأْذُونُ عَقْدَ الزَّوَاجِ. | L'officier du mariage a rédigé l'acte de mariage.
 ar:fetes:zawaj-taqlidi | زَوَاجٌ تَقْلِيدِيٌّ | mariage traditionnel (arrangé par les familles) | n | B2 | zawāj taqlīdī | - | كَانَ الزَّوَاجُ التَّقْلِيدِيُّ شَائِعًا قَدِيمًا. | Le mariage traditionnel était courant autrefois.
@@ -95,7 +95,7 @@ ar:fetes:aqad-al-qiran | عَقَدَ الْقِرَانَ | se marier, conclure
 ar:fetes:al-yubil-adh-dhahabi | الْيُوبِيلُ الذَّهَبِيُّ | noces d'or, jubilé d'or | n | B2 | al-yūbīl adh-dhahabī | - | اِحْتَفَلَ الْجَدُّ وَالْجَدَّةُ بِالْيُوبِيلِ الذَّهَبِيِّ. | Grand-père et grand-mère ont fêté leurs noces d'or.
 ar:fetes:al-yubil-al-fiddi | الْيُوبِيلُ الْفِضِّيُّ | noces d'argent, jubilé d'argent | n | B2 | al-yūbīl al-fiḍḍī | - | يُقِيمُ أَبِي حَفْلًا لِلْيُوبِيلِ الْفِضِّيِّ. | Mon père organise une fête pour les noces d'argent.
 ar:fetes:wasif | وَصِيفٌ | garçon d'honneur, page | n | B2 | waṣīf | وُصَفَاءُ | سَارَ الْوَصِيفُ أَمَامَ الْعَرِيسِ. | Le garçon d'honneur a marché devant le marié.
-ar:fetes:hafl-istiqbal-al-mawlud | حَفْلُ اسْتِقْبَالِ الْمَوْلُودِ | fête pour accueillir le nouveau-né | n | B2 | ḥafl istiqbāl al-mawlūd | - | أَقَامَتِ الصَّدِيقَاتُ حَفْلَ اسْتِقْبَالِ الْمَوْلُودِ. | Les amies ont organisé une fête pour accueillir le bébé.
+ar:fetes:hafl-istiqbal-al-mawlud | حَفْلُ اِسْتِقْبَالِ الْمَوْلُودِ | fête pour accueillir le nouveau-né | n | B2 | ḥafl istiqbāl al-mawlūd | - | أَقَامَتِ الصَّدِيقَاتُ حَفْلَ اِسْتِقْبَالِ الْمَوْلُودِ. | Les amies ont organisé une fête pour accueillir le bébé.
 ar:fetes:tamid | تَعْمِيدٌ | baptême | n | B2 | taʿmīd | - | حَضَرَ الْجِيرَانُ الْمَسِيحِيُّونَ تَعْمِيدَ الطِّفْلِ. | Les voisins chrétiens ont assisté au baptême de l'enfant.
 ar:fetes:maktab-khidmat-al-janaiz | مَكْتَبُ خِدْمَاتِ الْجَنَائِزِ | funérarium, pompes funèbres | n | B2 | maktab khidmāt al-janāʾiz | - | اِتَّصَلَتِ الْأُسْرَةُ بِمَكْتَبِ خِدْمَاتِ الْجَنَائِزِ. | La famille a contacté les pompes funèbres.
 ar:fetes:kis-al-hadaya | كِيسُ الْهَدَايَا | pochette-surprise | n | B2 | kīs al-hadāyā | أَكْيَاسُ الْهَدَايَا | أَخَذَ كُلُّ طِفْلٍ كِيسَ الْهَدَايَا. | Chaque enfant a pris une pochette-surprise.

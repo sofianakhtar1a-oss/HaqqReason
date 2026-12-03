@@ -19,7 +19,7 @@ ar:medias:abr-al-hatif | عَبْرَ الْهَاتِفِ | au téléphone, par
 ar:medias:abr-al-idhaa | عَبْرَ الْإِذَاعَةِ | à la radio | adv | A1 | ʿabr al-idhāʿa | - | سَمِعْنَا الْخَبَرَ عَبْرَ الْإِذَاعَةِ. | Nous avons entendu la nouvelle à la radio.
 ar:medias:fidyu | فِيدْيُو | vidéo | n | A1 | fīdyū | فِيدْيُوهَاتٌ | شَاهَدْتُ فِيدْيُو عَنِ الْبَحْرِ. | J'ai regardé une vidéo sur la mer.
 ar:medias:ala-at-tilfaz | عَلَى التِّلْفَازِ | à la télé, à la télévision | adv | A1 | ʿalā at-tilfāz | - | رَأَيْتُ الْمُبَارَاةَ عَلَى التِّلْفَازِ. | J'ai vu le match à la télé.
-ar:medias:unwan-al-barid-al-iliktruni | عُنْوَانُ الْبَرِيدِ الْإِلِكْتُرُونِيِّ | adresse e-mail | expr | A1 | ʿunwān al-barīd al-iliktrūnī | - | كَتَبْتُ عُنْوَانَ بَرِيدِي الْإِلِكْتُرُونِيِّ عَلَى الْوَرَقَةِ. | J'ai écrit mon adresse e-mail sur la feuille.
+ar:medias:unwan-al-barid-al-iliktruni | عُنْوَانُ الْبَرِيدِ الْإِلِكْتُرُونِيِّ | adresse e-mail | expr | A1 | ʿunwān al-barīd al-ilikturūnī | - | كَتَبْتُ عُنْوَانَ بَرِيدِي الْإِلِكْتُرُونِيِّ عَلَى الْوَرَقَةِ. | J'ai écrit mon adresse e-mail sur la feuille.
 ar:medias:raqm-al-hatif-al-mahmul | رَقْمُ الْهَاتِفِ الْمَحْمُولِ | numéro de portable | expr | A1 | raqm al-hātif al-maḥmūl | - | أَعْطَانِي صَدِيقِي رَقْمَ هَاتِفِهِ الْمَحْمُولِ. | Mon ami m'a donné son numéro de portable.
 ar:travail:risala | رِسَالَةٌ | message, lettre ; mission, vocation | n | A2 | risāla | رَسَائِلُ | أَرْسَلْتُ رِسَالَةً إِلَى الْمُدِيرِ. | J'ai envoyé un message au directeur.
 ar:frequence:maluma | مَعْلُومَةٌ | information | n | A2 | maʿlūma | مَعْلُومَاتٌ | أَعْطَانِي صَدِيقِي مَعْلُومَةً مُفِيدَةً. | Mon ami m'a donné une information utile.
@@ -43,8 +43,8 @@ ar:medias:nashra-al-akhbar | نَشْرَةُ الْأَخْبَارِ | bulleti
 ar:medias:tabi-baridi | طَابِعٌ بَرِيدِيٌّ | timbre | n | A2 | ṭābiʿ barīdī | طَوَابِعُ بَرِيدِيَّةٌ | أَلْصَقْتُ الطَّابِعَ الْبَرِيدِيَّ عَلَى الرِّسَالَةِ. | J'ai collé le timbre sur la lettre.
 ar:medias:shahin | شَاحِنٌ | chargeur | n | A2 | shāḥin | شَوَاحِنُ | نَسِيتُ الشَّاحِنَ فِي الْمَكْتَبِ. | J'ai oublié le chargeur au bureau.
 ar:medias:qiraa-al-jarida | قِرَاءَةُ الْجَرِيدَةِ | lire le journal | expr | A2 | qirāʾa al-jarīda | - | يُحِبُّ جَدِّي قِرَاءَةَ الْجَرِيدَةِ مَعَ الْقَهْوَةِ. | Mon grand-père aime lire le journal avec son café.
-ar:medias:tafaqqud-al-barid-al-iliktruni | تَفَقُّدُ الْبَرِيدِ الْإِلِكْتْرُونِيِّ | consulter ses e-mails | expr | A2 | tafaqqud al-barīd al-iliktrūnī | - | أَبْدَأُ يَوْمِي بِتَفَقُّدِ الْبَرِيدِ الْإِلِكْتْرُونِيِّ. | Je commence ma journée en consultant mes e-mails.
-ar:medias:irsal-risala-bi-l-barid | إِرْسَالُ رِسَالَةٍ بِالْبَرِيدِ | poster une lettre | expr | A2 | irsāl risāla bi-l-barīd | - | أُرِيدُ إِرْسَالَ رِسَالَةٍ بِالْبَرِيدِ إِلَى أُخْتِي. | Je veux envoyer une lettre par la poste à ma sœur.
+ar:medias:tafaqqud-al-barid-al-iliktruni | تَفَقُّدُ الْبَرِيدِ الْإِلِكْتُرُونِيِّ | consulter ses e-mails | expr | A2 | tafaqqud al-barīd al-ilikturūnī | - | أَبْدَأُ يَوْمِي بِتَفَقُّدِ الْبَرِيدِ الْإِلِكْتُرُونِيِّ. | Je commence ma journée en consultant mes e-mails.
+ar:medias:irsal-risala-bi-l-barid | إِرْسَالُ رِسَالَةٍ بِالْبَرِيدِ | envoyer une lettre par la poste | expr | A2 | irsāl risāla bi-l-barīd | - | أُرِيدُ إِرْسَالَ رِسَالَةٍ بِالْبَرِيدِ إِلَى أُخْتِي. | Je veux envoyer une lettre par la poste à ma sœur.
 ar:medias:ijra-mukalama-hatifiyya | إِجْرَاءُ مُكَالَمَةٍ هَاتِفِيَّةٍ | passer un coup de fil | expr | A2 | ijrāʾ mukālama hātifiyya | - | أَحْتَاجُ إِلَى إِجْرَاءِ مُكَالَمَةٍ هَاتِفِيَّةٍ قَصِيرَةٍ. | J'ai besoin de passer un bref coup de téléphone.
 ar:medias:bitaqa-baridiyya | بِطَاقَةٌ بَرِيدِيَّةٌ | carte postale | n | A2 | biṭāqa barīdiyya | بِطَاقَاتٌ بَرِيدِيَّةٌ | أَرْسَلْتُ بِطَاقَةً بَرِيدِيَّةً إِلَى جَدَّتِي. | J'ai envoyé une carte postale à ma grand-mère.
 ar:medias:mukalama-hatifiyya | مُكَالَمَةٌ هَاتِفِيَّةٌ | appel téléphonique | n | A2 | mukālama hātifiyya | مُكَالَمَاتٌ هَاتِفِيَّةٌ | أَجْرَيْتُ مُكَالَمَةً هَاتِفِيَّةً مَعَ مُدِيرِي. | J'ai passé un appel téléphonique avec mon directeur.
@@ -59,7 +59,7 @@ ar:medias:jihaz-tahakkum-an-bud | جِهَازُ تَحَكُّمٍ عَنْ ب�
 ar:medias:sura-dhatiyya | صُورَةٌ ذَاتِيَّةٌ | selfie, autoportrait photographique | n | A2 | ṣūra dhātiyya | صُوَرٌ ذَاتِيَّةٌ | اِلْتَقَطَتْ صُورَةً ذَاتِيَّةً أَمَامَ الْبَحْرِ. | Elle a pris un selfie devant la mer.
 ar:medias:safha-raisiyya | صَفْحَةٌ رَئِيسِيَّةٌ | page d'accueil | n | A2 | ṣafḥa raʾīsiyya | صَفَحَاتٌ رَئِيسِيَّةٌ | اُنْقُرْ عَلَى الصَّفْحَةِ الرَّئِيسِيَّةِ لِلْمَوْقِعِ. | Clique sur la page d'accueil du site.
 ar:medias:mahatta-idhaiyya | مَحَطَّةٌ إِذَاعِيَّةٌ | station de radio | n | A2 | maḥaṭṭa idhāʿiyya | مَحَطَّاتٌ إِذَاعِيَّةٌ | أَسْتَمِعُ إِلَى مَحَطَّةٍ إِذَاعِيَّةٍ كُلَّ صَبَاحٍ. | J'écoute une station de radio chaque matin.
-ar:medias:safha-iliktruniyya | صَفْحَةٌ إِلِكْتُرُونِيَّةٌ | page web | n | A2 | ṣafḥa iliktrūniyya | صَفَحَاتٌ إِلِكْتُرُونِيَّةٌ | فَتَحْتُ صَفْحَةً إِلِكْتُرُونِيَّةً جَدِيدَةً. | J'ai ouvert une nouvelle page web.
+ar:medias:safha-iliktruniyya | صَفْحَةٌ إِلِكْتُرُونِيَّةٌ | page web | n | A2 | ṣafḥa ilikturūniyya | صَفَحَاتٌ إِلِكْتُرُونِيَّةٌ | فَتَحْتُ صَفْحَةً إِلِكْتُرُونِيَّةً جَدِيدَةً. | J'ai ouvert une nouvelle page web.
 ar:medias:kamira-raqmiyya | كَامِيرَا رَقْمِيَّةٌ | appareil photo numérique | n | A2 | kāmīrā raqmiyya | كَامِيرَاتٌ رَقْمِيَّةٌ | أَهْدَانِي أَبِي كَامِيرَا رَقْمِيَّةً. | Mon père m'a offert un appareil photo numérique.
 ar:medias:ghilaf-hatif | غِلَافُ هَاتِفٍ | coque de téléphone | n | A2 | ghilāf hātif | أَغْلِفَةُ هَاتِفٍ | اِشْتَرَيْتُ غِلَافَ هَاتِفٍ أَزْرَقَ. | J'ai acheté une coque de téléphone bleue.
 ar:medias:shahin-hatif | شَاحِنُ هَاتِفٍ | chargeur de téléphone | n | A2 | shāḥin hātif | شَوَاحِنُ هَاتِفٍ | أَحْتَاجُ إِلَى شَاحِنِ هَاتِفٍ جَدِيدٍ. | J'ai besoin d'un nouveau chargeur de téléphone.
@@ -80,7 +80,7 @@ ar:medias:idadat | إِعْدَادَاتٌ | réglages, paramètres | n | A2 | 
 ar:medias:saa-dhakiyya | سَاعَةٌ ذَكِيَّةٌ | montre connectée | n | A2 | sāʿa dhakiyya | سَاعَاتٌ ذَكِيَّةٌ | تُظْهِرُ السَّاعَةُ الذَّكِيَّةُ الرَّسَائِلَ. | La montre connectée affiche les messages.
 ar:medias:faks | فَاكْسٌ | fax, télécopie | n | A2 | fāks | فَاكْسَاتٌ | أَرْسَلَ الْمُدِيرُ الْمُسْتَنَدَ بِالْفَاكْسِ. | Le directeur a envoyé le document par fax.
 ar:medias:sharit-kasit | شَرِيطُ كَاسِيتٍ | cassette audio | n | A2 | sharīṭ kāsīt | أَشْرِطَةُ كَاسِيتٍ | وَجَدَ جَدِّي شَرِيطَ كَاسِيتٍ قَدِيمًا. | Mon grand-père a retrouvé une vieille cassette.
-ar:medias:kitab-iliktruni | كِتَابٌ إِلِكْتُرُونِيٌّ | livre numérique | n | A2 | kitāb iliktrūnī | كُتُبٌ إِلِكْتُرُونِيَّةٌ | قَرَأْتُ كِتَابًا إِلِكْتُرُونِيًّا فِي الْقِطَارِ. | J'ai lu un livre numérique dans le train.
+ar:medias:kitab-iliktruni | كِتَابٌ إِلِكْتُرُونِيٌّ | livre numérique | n | A2 | kitāb ilikturūnī | كُتُبٌ إِلِكْتُرُونِيَّةٌ | قَرَأْتُ كِتَابًا إِلِكْتُرُونِيًّا فِي الْقِطَارِ. | J'ai lu un livre numérique dans le train.
 ar:medias:kitab-masmu | كِتَابٌ مَسْمُوعٌ | livre audio | n | A2 | kitāb masmūʿ | كُتُبٌ مَسْمُوعَةٌ | أَسْتَمِعُ إِلَى كِتَابٍ مَسْمُوعٍ فِي السَّيَّارَةِ. | J'écoute un livre audio dans la voiture.
 ar:medias:taraka-risala | تَرَكَ رِسَالَةً | laisser un message | expr | A2 | taraka risāla | - | تَرَكْتُ لَهُ رِسَالَةً عَلَى هَاتِفِهِ. | Je lui ai laissé un message sur son téléphone.
 ar:medias:ghayyara-al-qanah | غَيَّرَ الْقَنَاةَ | changer de chaîne | expr | A2 | ghayyara al-qanāh | - | غَيَّرَ أَبِي الْقَنَاةَ لِيُشَاهِدَ الْمُبَارَاةَ. | Mon père a changé de chaîne pour regarder le match.
@@ -90,7 +90,7 @@ ar:medias:hafiza-al-milaff | حَفِظَ الْمِلَفَّ | enregistrer un 
 ar:medias:nashara-sura | نَشَرَ صُورَةً | publier une photo | expr | A2 | nashara ṣūra | - | نَشَرَتْ صُورَةً جَمِيلَةً لِلْحَدِيقَةِ. | Elle a publié une belle photo du jardin.
 ar:medias:raqm-khati | رَقْمٌ خَاطِئٌ | faux numéro | n | A2 | raqm khāṭiʾ | أَرْقَامٌ خَاطِئَةٌ | اِتَّصَلْتَ بِرَقْمٍ خَاطِئٍ. | Tu as appelé un faux numéro.
 ar:medias:abr-al-barid | عَبْرَ الْبَرِيدِ | par la poste | adv | A2 | ʿabr al-barīd | - | أَرْسَلْتُ الطَّرْدَ عَبْرَ الْبَرِيدِ. | J'ai envoyé le colis par la poste.
-ar:medias:mawqi-iliktruni | مَوْقِعٌ إِلِكْتُرُونِيٌّ | site web | n | A2 | mawqiʿ iliktrūnī | مَوَاقِعُ إِلِكْتُرُونِيَّةٌ | زُرْتُ الْمَوْقِعَ الْإِلِكْتُرُونِيَّ لِلْمَدْرَسَةِ. | J'ai visité le site web de l'école.
+ar:medias:mawqi-iliktruni | مَوْقِعٌ إِلِكْتُرُونِيٌّ | site web | n | A2 | mawqiʿ ilikturūnī | مَوَاقِعُ إِلِكْتُرُونِيَّةٌ | زُرْتُ الْمَوْقِعَ الْإِلِكْتُرُونِيَّ لِلْمَدْرَسَةِ. | J'ai visité le site web de l'école.
 ar:medias:hatif-dhaki | هَاتِفٌ ذَكِيٌّ | smartphone | n | A2 | hātif dhakī | هَوَاتِفُ ذَكِيَّةٌ | يَسْتَخْدِمُ أَخِي هَاتِفًا ذَكِيًّا. | Mon frère utilise un smartphone.
 ar:medias:shabaka-ijtimaiyya | شَبَكَةٌ اجْتِمَاعِيَّةٌ | réseau social | n | A2 | shabaka ijtimāʿiyya | شَبَكَاتٌ اجْتِمَاعِيَّةٌ | أَنْشَأْتُ حِسَابًا فِي شَبَكَةٍ اجْتِمَاعِيَّةٍ. | J'ai créé un compte sur un réseau social.
 ar:medias:masih-dawi | مَاسِحٌ ضَوْئِيٌّ | scanner | n | A2 | māsiḥ ḍawʾī | مَاسِحَاتٌ ضَوْئِيَّةٌ | وَضَعْتُ الْوَرَقَةَ عَلَى الْمَاسِحِ الضَّوْئِيِّ. | J'ai posé la feuille sur le scanner.
@@ -100,11 +100,11 @@ ar:medias:yutyubar | يُوتْيُوبَرٌ | youtubeur | n | A2 | yūtyūbar 
 ar:medias:kamira-al-wib | كَامِيرَا الْوِيبِ | webcam | n | A2 | kāmīrā al-wīb | - | شَغَّلْتُ كَامِيرَا الْوِيبِ قَبْلَ الِاجْتِمَاعِ. | J'ai allumé la webcam avant la réunion.
 ar:medias:muqaddim-baramij-idhaiyya | مُقَدِّمُ بَرَامِجَ إِذَاعِيَّةٍ | animateur de radio | n | A2 | muqaddim barāmij idhāʿiyya | - | يَعْمَلُ أَخِي مُقَدِّمَ بَرَامِجَ إِذَاعِيَّةٍ. | Mon frère travaille comme animateur radio.
 ar:medias:wisada-al-fara | وِسَادَةُ الْفَأْرَةِ | tapis de souris | n | A2 | wisāda al-faʾra | - | وَضَعْتُ الْفَأْرَةَ عَلَى وِسَادَةِ الْفَأْرَةِ. | J'ai posé la souris sur le tapis de souris.
-ar:medias:tasaffaha-al-intirnit | تَصَفَّحَ الْإِنْتَرْنِتَ | surfer sur internet | expr | A2 | taṣaffaḥa al-intirnit | - | تَصَفَّحَ الْوَلَدُ الْإِنْتَرْنِتَ بَعْدَ الدَّرْسِ. | Le garçon a surfé sur internet après le cours.
+ar:medias:tasaffaha-al-intirnit | تَصَفَّحَ الْإِنْتَرْنِتَ | surfer sur internet | expr | A2 | taṣaffaḥa al-intarnit | - | تَصَفَّحَ الْوَلَدُ الْإِنْتَرْنِتَ بَعْدَ الدَّرْسِ. | Le garçon a surfé sur internet après le cours.
 ar:medias:arsala-risala-nassiyya | أَرْسَلَ رِسَالَةً نَصِّيَّةً | envoyer un SMS | expr | A2 | arsala risāla naṣṣiyya | - | أَرْسَلْتُ رِسَالَةً نَصِّيَّةً إِلَى صَدِيقِي. | J'ai envoyé un SMS à mon ami.
 ar:medias:shahana-hatifah | شَحَنَ هَاتِفَهُ | charger son téléphone | expr | A2 | shaḥana hātifah | - | شَحَنَ الطَّالِبُ هَاتِفَهُ قَبْلَ النَّوْمِ. | L'étudiant a chargé son téléphone avant de dormir.
 ar:medias:tabaa-al-akhbar | تَابَعَ الْأَخْبَارَ | regarder les infos, suivre l'actualité | expr | A2 | tābaʿa al-akhbār | - | يُتَابِعُ أَبِي الْأَخْبَارَ كُلَّ مَسَاءٍ. | Mon père regarde les infos chaque soir.
-ar:medias:tasaffaha-baridah-al-iliktruni | تَصَفَّحَ بَرِيدَهُ الْإِلِكْتُرُونِيَّ | consulter ses mails | expr | A2 | taṣaffaḥa barīdah al-iliktrūnī | - | تَصَفَّحَ الْمُوَظَّفُ بَرِيدَهُ الْإِلِكْتُرُونِيَّ فِي الصَّبَاحِ. | L'employé a consulté ses mails le matin.
+ar:medias:tasaffaha-baridah-al-iliktruni | تَصَفَّحَ بَرِيدَهُ الْإِلِكْتُرُونِيَّ | consulter ses mails | expr | A2 | taṣaffaḥa barīdah al-ilikturūnī | - | تَصَفَّحَ الْمُوَظَّفُ بَرِيدَهُ الْإِلِكْتُرُونِيَّ فِي الصَّبَاحِ. | L'employé a consulté ses mails le matin.
 ar:medias:mawqi | مَوْقِعٌ | site (web), emplacement | n | B1 | mawqiʿ | مَوَاقِعُ | هٰذَا الْمَوْقِعُ مُفِيدٌ جِدًّا. | Ce site est très utile.
 ar:medias:barnamaj | بَرْنَامَجٌ | émission, programme | n | B1 | barnāmaj | بَرَامِجُ | هٰذَا بَرْنَامَجٌ مُفِيدٌ لِلْأَطْفَالِ. | C'est une émission utile pour les enfants.
 ar:medias:tatbiq | تَطْبِيقٌ | application | n | B1 | taṭbīq | تَطْبِيقَاتٌ | هٰذَا التَّطْبِيقُ يُسَهِّلُ الْحَيَاةَ. | Cette application facilite la vie.
@@ -164,7 +164,7 @@ ar:medias:fasil-ilani | فَاصِلٌ إِعْلَانِيٌّ | coupure public
 ar:medias:mustami | مُسْتَمِعٌ | auditeur | n | B1 | mustamiʿ | مُسْتَمِعُونَ | اِتَّصَلَ مُسْتَمِعٌ بِالْإِذَاعَةِ. | Un auditeur a appelé la radio.
 ar:medias:musabaqa-tilfaziyya | مُسَابَقَةٌ تِلْفَازِيَّةٌ | jeu télévisé, jeu-questionnaire | n | B1 | musābaqa tilfāziyya | مُسَابَقَاتٌ تِلْفَازِيَّةٌ | فَازَ الشَّابُّ فِي مُسَابَقَةٍ تِلْفَازِيَّةٍ. | Le jeune homme a gagné un jeu télévisé.
 ar:medias:minassat-bathth | مِنَصَّةُ بَثٍّ | plateforme de streaming | n | B1 | minaṣṣat bathth | مِنَصَّاتُ بَثٍّ | اِشْتَرَكْنَا فِي مِنَصَّةِ بَثٍّ جَدِيدَةٍ. | Nous nous sommes abonnés à une nouvelle plateforme de streaming.
-ar:medias:nuskha-iliktruniyya | نُسْخَةٌ إِلِكْتُرُونِيَّةٌ | édition en ligne, version numérique | n | B1 | nuskha iliktrūniyya | نُسَخٌ إِلِكْتُرُونِيَّةٌ | تَصْدُرُ الْجَرِيدَةُ بِنُسْخَةٍ إِلِكْتُرُونِيَّةٍ أَيْضًا. | Le journal paraît aussi en version numérique.
+ar:medias:nuskha-iliktruniyya | نُسْخَةٌ إِلِكْتُرُونِيَّةٌ | édition en ligne, version numérique | n | B1 | nuskha ilikturūniyya | نُسَخٌ إِلِكْتُرُونِيَّةٌ | تَصْدُرُ الْجَرِيدَةُ بِنُسْخَةٍ إِلِكْتُرُونِيَّةٍ أَيْضًا. | Le journal paraît aussi en version numérique.
 ar:medias:maqta-mari | مَقْطَعٌ مَرْئِيٌّ | extrait vidéo, clip | n | B1 | maqṭaʿ marʾī | مَقَاطِعُ مَرْئِيَّةٌ | شَاهَدْتُ مَقْطَعًا مَرْئِيًّا قَصِيرًا عَنِ الْبَحْرِ. | J'ai regardé un court extrait vidéo sur la mer.
 ar:medias:muntada | مُنْتَدًى | forum (en ligne) | n | B1 | muntadā | مُنْتَدَيَاتٌ | كَتَبْتُ سُؤَالِي فِي مُنْتَدًى عِلْمِيٍّ. | J'ai écrit ma question sur un forum scientifique.
 ar:medias:waqi-shasha | وَاقِي شَاشَةٍ | protection d'écran | n | B1 | wāqī shāsha | وَاقِيَاتُ شَاشَةٍ | وَضَعْتُ وَاقِيَ شَاشَةٍ عَلَى هَاتِفِي. | J'ai posé une protection d'écran sur mon téléphone.
@@ -244,7 +244,7 @@ ar:medias:bayanat | بَيَانَاتٌ | données | n | B2 | bayānāt | - | �
 ar:medias:tiqniyya | تِقْنِيَّةٌ | technologie, technique | n | B2 | tiqniyya | تِقْنِيَّاتٌ | تُغَيِّرُ التِّقْنِيَّةُ حَيَاتَنَا. | La technologie change notre vie.
 ar:medias:wasila | وَسِيلَةٌ | moyen, outil | n | B2 | wasīla | وَسَائِلُ | الْحَاسُوبُ وَسِيلَةٌ مُهِمَّةٌ فِي الْعَمَلِ. | L'ordinateur est un outil important au travail.
 ar:medias:ishtaraka | اِشْتَرَكَ | s'abonner, participer | v | B2 | ishtaraka | يَشْتَرِكُ · اِشْتِرَاكٌ | اِشْتَرَكْتُ فِي الْقَنَاةِ. | Je me suis abonné à la chaîne.
-ar:medias:raqmi | رَقْمِيٌّ | numérique | adj | B2 | raqmī | رَقْمِيَّةٌ · رَقْمِيُّونَ | نَعِيشُ فِي عَصْرٍ رَقْمِيٍّ. | Nous vivons à l'ère numérique.
+ar:medias:raqmi | رَقْمِيٌّ | numérique | adj | B2 | raqmī | رَقْمِيَّةٌ | نَعِيشُ فِي عَصْرٍ رَقْمِيٍّ. | Nous vivons à l'ère numérique.
 ar:medias:baththa | بَثَّ | diffuser | v | B2 | baththa | يَبُثُّ · بَثٌّ | تَبُثُّ الْقَنَاةُ الْأَخْبَارَ كُلَّ سَاعَةٍ. | La chaîne diffuse les nouvelles chaque heure.
 ar:medias:shaia | شَائِعَةٌ | rumeur | n | B2 | shāʾiʿa | شَائِعَاتٌ | لَا تُصَدِّقْ كُلَّ شَائِعَةٍ. | Ne crois pas toutes les rumeurs.
 ar:frequence:dhaa | ذَاعَ | se répandre (nouvelle) ; s'ébruiter | v | B2 | dhāʿa | يَذِيعُ · ذُيُوعٌ | ذَاعَ الْخَبَرُ فِي الْقَرْيَةِ. | La nouvelle s'est répandue dans le village.
@@ -262,7 +262,7 @@ ar:medias:ilanat-muwajjaha | إِعْلَانَاتٌ مُوَجَّهَةٌ | p
 ar:medias:bayanat-shakhsiyya | بَيَانَاتٌ شَخْصِيَّةٌ | données personnelles | n | B2 | bayānāt shakhṣiyya | - | يَجِبُ حِمَايَةُ الْبَيَانَاتِ الشَّخْصِيَّةِ. | Il faut protéger les données personnelles.
 ar:medias:mulin | مُعْلِنٌ | annonceur | n | B2 | muʿlin | مُعْلِنُونَ | يَدْفَعُ الْمُعْلِنُ مَالًا لِلْقَنَاةِ. | L'annonceur paie la chaîne.
 ar:medias:mutamar-hatifi | مُؤْتَمَرٌ هَاتِفِيٌّ | conférence téléphonique | n | B2 | muʾtamar hātifī | مُؤْتَمَرَاتٌ هَاتِفِيَّةٌ | عَقَدْنَا مُؤْتَمَرًا هَاتِفِيًّا مَعَ الْعُمَلَاءِ. | Nous avons tenu une conférence téléphonique avec les clients.
-ar:medias:nadwa-abra-al-intirnit | نَدْوَةٌ عَبْرَ الْإِنْتَرْنِتِ | webinaire | n | B2 | nadwa ʿabra al-intirnit | - | حَضَرْتُ نَدْوَةً عَبْرَ الْإِنْتَرْنِتِ عَنِ الصِّحَّةِ. | J'ai suivi un webinaire sur la santé.
+ar:medias:nadwa-abra-al-intirnit | نَدْوَةٌ عَبْرَ الْإِنْتَرْنِتِ | webinaire | n | B2 | nadwa ʿabra al-intarnit | - | حَضَرْتُ نَدْوَةً عَبْرَ الْإِنْتَرْنِتِ عَنِ الصِّحَّةِ. | J'ai suivi un webinaire sur la santé.
 ar:medias:barid-sawti | بَرِيدٌ صَوْتِيٌّ | messagerie vocale | n | B2 | barīd ṣawtī | - | تَرَكْتُ لَهُ رِسَالَةً فِي الْبَرِيدِ الصَّوْتِيِّ. | Je lui ai laissé un message sur la messagerie vocale.
 ar:medias:mudawwin | مُدَوِّنٌ | blogueur | n | B2 | mudawwin | مُدَوِّنُونَ | يَكْتُبُ الْمُدَوِّنُ عَنْ رِحْلَاتِهِ. | Le blogueur écrit sur ses voyages.
 ar:medias:tahayyuz | تَحَيُّزٌ | biais, parti pris | n | B2 | taḥayyuz | - | فِي التَّقْرِيرِ تَحَيُّزٌ وَاضِحٌ. | Le rapport contient un biais évident.
@@ -275,7 +275,7 @@ ar:medias:iftitahiyya | اِفْتِتَاحِيَّةٌ | éditorial | n | B2 |
 ar:medias:taghtiya-ilamiyya | تَغْطِيَةٌ إِعْلَامِيَّةٌ | couverture médiatique | n | B2 | taghṭiya iʿlāmiyya | تَغْطِيَاتٌ إِعْلَامِيَّةٌ | نَالَ الْحَدَثُ تَغْطِيَةً إِعْلَامِيَّةً وَاسِعَةً. | L'événement a bénéficié d'une large couverture médiatique.
 ar:medias:ahdath-jariya | أَحْدَاثٌ جَارِيَةٌ | actualité, événements en cours | n | B2 | aḥdāth jāriya | - | أُتَابِعُ الْأَحْدَاثَ الْجَارِيَةَ كُلَّ يَوْمٍ. | Je suis l'actualité chaque jour.
 ar:medias:hurriyyat-as-sahafa | حُرِّيَّةُ الصَّحَافَةِ | liberté de la presse | n | B2 | ḥurriyyat aṣ-ṣaḥāfa | - | تَحْمِي الْقَوَانِينُ حُرِّيَّةَ الصَّحَافَةِ. | Les lois protègent la liberté de la presse.
-ar:medias:tanammur-iliktruni | تَنَمُّرٌ إِلِكْتُرُونِيٌّ | cyberharcèlement | n | B2 | tanammur iliktrūnī | - | يُعَانِي بَعْضُ الْمُرَاهِقِينَ مِنَ التَّنَمُّرِ الْإِلِكْتُرُونِيِّ. | Certains adolescents souffrent de cyberharcèlement.
+ar:medias:tanammur-iliktruni | تَنَمُّرٌ إِلِكْتُرُونِيٌّ | cyberharcèlement | n | B2 | tanammur ilikturūnī | - | يُعَانِي بَعْضُ الْمُرَاهِقِينَ مِنَ التَّنَمُّرِ الْإِلِكْتُرُونِيِّ. | Certains adolescents souffrent de cyberharcèlement.
 ar:medias:ilanat-mubawwaba | إِعْلَانَاتٌ مُبَوَّبَةٌ | petites annonces | n | B2 | iʿlānāt mubawwaba | - | وَجَدْتُ الشَّقَّةَ فِي الْإِعْلَانَاتِ الْمُبَوَّبَةِ. | J'ai trouvé l'appartement dans les petites annonces.
 ar:medias:ala-al-hawa | عَلَى الْهَوَاءِ | à l'antenne, en direct à l'antenne | expr | B2 | ʿalā al-hawāʾ | - | نَحْنُ الْآنَ عَلَى الْهَوَاءِ مُبَاشَرَةً. | Nous sommes maintenant à l'antenne en direct.
 ar:medias:waqt-adh-dhurwa | وَقْتُ الذُّرْوَةِ | heure de grande écoute (télévision) | n | B2 | waqt adh-dhurwa | - | يُعْرَضُ الْمُسَلْسَلُ فِي وَقْتِ الذُّرْوَةِ. | Le feuilleton passe aux heures de grande écoute.
@@ -308,7 +308,7 @@ ar:medias:sura-ramziyya | صُورَةٌ رَمْزِيَّةٌ | avatar | n | B
 ar:medias:sani-muhtawa | صَانِعُ مُحْتَوًى | créateur de contenu | n | B2 | ṣāniʿ muḥtawā | صُنَّاعُ مُحْتَوًى | يُنْتِجُ صَانِعُ الْمُحْتَوَى مَقَاطِعَ تَعْلِيمِيَّةً. | Le créateur de contenu produit des vidéos éducatives.
 ar:medias:musawwir-sahafi | مُصَوِّرٌ صَحَفِيٌّ | photographe de presse | n | B2 | muṣawwir ṣaḥafī | مُصَوِّرُونَ صَحَفِيُّونَ | اِلْتَقَطَ الْمُصَوِّرُ الصَّحَفِيُّ صُورَةً لِلْحَدَثِ. | Le photographe de presse a pris une photo de l'événement.
 ar:medias:sammaa-azila-lid-dawda | سَمَّاعَةٌ عَازِلَةٌ لِلضَّوْضَاءِ | casque à réduction de bruit | n | B2 | sammāʿa ʿāzila liḍ-ḍawḍāʾ | سَمَّاعَاتٌ عَازِلَةٌ لِلضَّوْضَاءِ | أَلْبَسُ سَمَّاعَةً عَازِلَةً لِلضَّوْضَاءِ فِي الْقِطَارِ. | Je mets un casque à réduction de bruit dans le train.
-ar:medias:iqtibas | اِقْتِبَاسٌ | citation | n | B2 | iqtibās | اِقْتِبَاسَاتٌ | وَضَعَ الْكَاتِبُ اقْتِبَاسًا مِنَ الْقُرْآنِ فِي مَقَالِهِ. | L'auteur a mis une citation du Coran dans son article.
+ar:medias:iqtibas | اِقْتِبَاسٌ | citation | n | B2 | iqtibās | اِقْتِبَاسَاتٌ | وَضَعَ الْكَاتِبُ اِقْتِبَاسًا مِنَ الْقُرْآنِ فِي مَقَالِهِ. | L'auteur a mis une citation du Coran dans son article.
 ar:medias:laqta | لَقْطَةٌ | plan (cinéma), prise de vue | n | B2 | laqṭa | لَقَطَاتٌ | صَوَّرَ الْمُخْرِجُ لَقْطَةً طَوِيلَةً لِلْبَحْرِ. | Le réalisateur a tourné un long plan de la mer.
 ar:medias:qaima-baridiyya | قَائِمَةٌ بَرِيدِيَّةٌ | liste de diffusion | n | B2 | qāʾima barīdiyya | قَوَائِمُ بَرِيدِيَّةٌ | أُرْسِلَ الْإِعْلَانُ إِلَى الْقَائِمَةِ الْبَرِيدِيَّةِ. | L'annonce a été envoyée à la liste de diffusion.
 ar:medias:sharit-tamrir | شَرِيطُ تَمْرِيرٍ | barre de défilement | n | B2 | sharīṭ tamrīr | أَشْرِطَةُ تَمْرِيرٍ | اِسْحَبْ شَرِيطَ التَّمْرِيرِ إِلَى الْأَسْفَلِ. | Fais glisser la barre de défilement vers le bas.
@@ -324,13 +324,13 @@ ar:medias:mudhi-al-akhbar | مُذِيعُ الْأَخْبَارِ | présentat
 ar:medias:fatrat-bathth | فَتْرَةُ بَثٍّ | créneau de diffusion | n | B2 | fatrat bathth | فَتَرَاتُ بَثٍّ | حَصَلَ الْبَرْنَامَجُ عَلَى فَتْرَةِ بَثٍّ مُمَيَّزَةٍ. | L'émission a obtenu un créneau de diffusion privilégié.
 ar:medias:taht-al-adwa | تَحْتَ الْأَضْوَاءِ | sous les projecteurs | expr | B2 | taḥt al-aḍwāʾ | - | أَصْبَحَ الْفَنَّانُ تَحْتَ الْأَضْوَاءِ بَعْدَ فِيلْمِهِ. | L'artiste est passé sous les projecteurs après son film.
 ar:medias:musalsal-qasir | مُسَلْسَلٌ قَصِيرٌ | mini-série | n | B2 | musalsal qaṣīr | مُسَلْسَلَاتٌ قَصِيرَةٌ | شَاهَدْنَا مُسَلْسَلًا قَصِيرًا مِنْ سِتِّ حَلَقَاتٍ. | Nous avons regardé une mini-série de six épisodes.
-ar:medias:risala-musajjala | رِسَالَةٌ مُسَجَّلَةٌ | envoi avec accusé de réception, lettre recommandée | n | B2 | risāla musajjala | رَسَائِلُ مُسَجَّلَةٌ | اِسْتَلَمَ رِسَالَةً مُسَجَّلَةً مِنَ الْمَحْكَمَةِ. | Il a reçu une lettre recommandée du tribunal.
+ar:medias:risala-musajjala | رِسَالَةٌ مُسَجَّلَةٌ | lettre recommandée | n | B2 | risāla musajjala | رَسَائِلُ مُسَجَّلَةٌ | اِسْتَلَمَ رِسَالَةً مُسَجَّلَةً مِنَ الْمَحْكَمَةِ. | Il a reçu une lettre recommandée du tribunal.
 ar:medias:sunduq-baridi | صُنْدُوقٌ بَرِيدِيٌّ | boîte postale | n | B2 | ṣundūq barīdī | صَنَادِيقُ بَرِيدِيَّةٌ | عِنْدِي صُنْدُوقٌ بَرِيدِيٌّ فِي الْمَدِينَةِ. | J'ai une boîte postale en ville.
 ar:medias:shahada-halaqat-mutataliya | شَاهَدَ حَلَقَاتٍ مُتَتَالِيَةً | regarder en rafale, enchaîner les épisodes | expr | B2 | shāhada ḥalaqāt mutatāliya | - | شَاهَدْنَا حَلَقَاتٍ مُتَتَالِيَةً طَوَالَ اللَّيْلِ. | Nous avons enchaîné les épisodes toute la nuit.
-ar:medias:budkast-2 | بُودْكَاسْت | podcast, création de podcasts | n | B2 | būdkāst | - | أَسْتَمِعُ إِلَى بُودْكَاسْت عَنِ التَّارِيخِ. | J'écoute un podcast sur l'histoire.
+ar:medias:budkast-2 | بُودْكَاسْت | podcast | n | B2 | būdkāst | - | أَسْتَمِعُ إِلَى بُودْكَاسْت عَنِ التَّارِيخِ. | J'écoute un podcast sur l'histoire.
 ar:medias:mushahada-mutawasila | مُشَاهَدَةٌ مُتَوَاصِلَةٌ | visionnage en rafale | n | B2 | mushāhada mutawāṣila | - | أَتْعَبَتْنِي الْمُشَاهَدَةُ الْمُتَوَاصِلَةُ لِلْمُسَلْسَلِ. | Le visionnage en rafale de la série m'a fatigué.
 ar:medias:bathth-mubashir-2 | بَاثٌّ مُبَاشِرٌ | diffuseur en direct, streamer | n | B2 | bāthth mubāshir | بَاثُّونَ مُبَاشِرُونَ | يَلْعَبُ الْبَاثُّ الْمُبَاشِرُ أَمَامَ مُتَابِعِيهِ. | Le streamer joue devant ses abonnés.
-ar:medias:dabata-al-midhya-ala | ضَبَطَ الْمِذْيَاعَ عَلَى | se mettre à l'écoute | expr | B2 | ḍabaṭa al-midhyāʿ ʿalā | - | ضَبَطَ أَبِي الْمِذْيَاعَ عَلَى نَشْرَةِ الْأَخْبَارِ. | Mon père s'est mis à l'écoute des informations à la radio.
+ar:medias:dabata-al-midhya-ala | ضَبَطَ الْمِذْيَاعَ عَلَى | régler la radio sur | expr | B2 | ḍabaṭa al-midhyāʿ ʿalā | - | ضَبَطَ أَبِي الْمِذْيَاعَ عَلَى نَشْرَةِ الْأَخْبَارِ. | Mon père a réglé la radio sur le journal d'information.
 ar:medias:muntashir-bi-sura | مُنْتَشِرٌ بِسُرْعَةٍ | viral | adj | B2 | muntashir bi-surʿa | - | أَصْبَحَ الْخَبَرُ مُنْتَشِرًا بِسُرْعَةٍ. | La nouvelle est devenue virale.
 ar:medias:taghdhiya-al-akhbar | تَغْذِيَةُ الْأَخْبَارِ | fil d'actualité | n | B2 | taghdhiya al-akhbār | - | أَقْرَأُ تَغْذِيَةَ الْأَخْبَارِ كُلَّ صَبَاحٍ. | Je lis le fil d'actualité chaque matin.
 ar:medias:nisba-al-mushahada | نِسْبَةُ الْمُشَاهَدَةِ | audience | n | B2 | nisba al-mushāhada | - | اِرْتَفَعَتْ نِسْبَةُ الْمُشَاهَدَةِ فِي رَمَضَانَ. | L'audience a augmenté pendant le ramadan.
@@ -338,7 +338,7 @@ ar:medias:tashih-sahafi | تَصْحِيحٌ صَحَفِيٌّ | rectificatif |
 ar:medias:ilam-jamahiri | إِعْلَامٌ جَمَاهِيرِيٌّ | médias de masse | n | B2 | iʿlām jamāhīrī | - | يُؤَثِّرُ الْإِعْلَامُ الْجَمَاهِيرِيُّ فِي آرَاءِ النَّاسِ. | Les médias de masse influencent l'opinion des gens.
 ar:medias:musawwir-al-mashahir | مُصَوِّرُ الْمَشَاهِيرِ | paparazzi | n | B2 | muṣawwir al-mashāhīr | مُصَوِّرُو الْمَشَاهِيرِ | لَاحَقَ مُصَوِّرُو الْمَشَاهِيرِ الْمُغَنِّيَةَ. | Les paparazzis ont poursuivi la chanteuse.
 ar:medias:majhul-al-huwiyya | مَجْهُولُ الْهُوِيَّةِ | anonyme | adj | B2 | majhūl al-huwiyya | - | وَصَلَتْنِي رِسَالَةٌ مِنْ شَخْصٍ مَجْهُولِ الْهُوِيَّةِ. | J'ai reçu un message d'une personne anonyme.
-ar:medias:istifzaz-abra-al-intirnit | اِسْتِفْزَازٌ عَبْرَ الْإِنْتَرْنِتِ | trollage, provocation en ligne | n | B2 | istifzāz ʿabra al-intirnit | - | يَنْتَشِرُ الِاسْتِفْزَازُ عَبْرَ الْإِنْتَرْنِتِ بَيْنَ الْمُرَاهِقِينَ. | Le trollage se répand chez les adolescents sur internet.
+ar:medias:istifzaz-abra-al-intirnit | اِسْتِفْزَازٌ عَبْرَ الْإِنْتَرْنِتِ | trollage, provocation en ligne | n | B2 | istifzāz ʿabra al-intarnit | - | يَنْتَشِرُ الِاسْتِفْزَازُ عَبْرَ الْإِنْتَرْنِتِ بَيْنَ الْمُرَاهِقِينَ. | Le trollage se répand chez les adolescents sur internet.
 ar:medias:kharija-al-bathth | خَارِجَ الْبَثِّ | hors antenne | expr | B2 | khārija al-bathth | - | قَالَ الْمُذِيعُ ذٰلِكَ خَارِجَ الْبَثِّ. | Le présentateur a dit cela hors antenne.
 ar:medias:muqaddim-budkast | مُقَدِّمُ بُودْكَاسْتٍ | podcasteur | n | B2 | muqaddim būdkāst | - | يَسْتَضِيفُ مُقَدِّمُ الْبُودْكَاسْتِ ضُيُوفًا كُلَّ أُسْبُوعٍ. | Le podcasteur reçoit des invités chaque semaine.
 ar:medias:tansiq-as-safha | تَنْسِيقُ الصَّفْحَةِ | mise en page | n | B2 | tansīq aṣ-ṣafḥa | - | يَهْتَمُّ الْمُحَرِّرُ بِتَنْسِيقِ الصَّفْحَةِ. | Le rédacteur s'occupe de la mise en page.
@@ -350,9 +350,9 @@ ar:medias:al-halqa-al-akhira-min-al-mawsim | الْحَلْقَةُ الْأَخ
 ar:medias:tilghraf | تِلْغْرَافٌ | télégraphe | n | B2 | tilghrāf | - | اِخْتُرِعَ التِّلْغْرَافُ فِي الْقَرْنِ التَّاسِعَ عَشَرَ. | Le télégraphe a été inventé au dix-neuvième siècle.
 ar:medias:tamakkana-min-al-wusul-ila | تَمَكَّنَ مِنَ الْوُصُولِ إِلَى | accéder à, obtenir l'accès | expr | B2 | tamakkana min al-wuṣūl ilā | - | تَمَكَّنَ الْبَاحِثُ مِنَ الْوُصُولِ إِلَى الْأَرْشِيفِ. | Le chercheur a pu accéder aux archives.
 ar:medias:sauhawwiluka-ilayh | سَأُحَوِّلُكَ إِلَيْهِ | je vous le passe, je vous mets en relation | expr | B2 | saʾuḥawwiluka ilayh | - | أَهْلًا بِكَ سَأُحَوِّلُكَ إِلَيْهِ الْآنَ. | Bonjour, je vous le passe tout de suite.
-ar:medias:mustafizz-abra-al-intirnit | مُسْتَفِزٌّ عَبْرَ الْإِنْتَرْنِتِ | troll | n | B2 | mustafizz ʿabra al-intirnit | - | حَظَرَ الْمُشْرِفُ الْمُسْتَفِزَّ عَبْرَ الْإِنْتَرْنِتِ. | Le modérateur a bloqué le troll.
+ar:medias:mustafizz-abra-al-intirnit | مُسْتَفِزٌّ عَبْرَ الْإِنْتَرْنِتِ | troll | n | B2 | mustafizz ʿabra al-intarnit | - | حَظَرَ الْمُشْرِفُ الْمُسْتَفِزَّ عَبْرَ الْإِنْتَرْنِتِ. | Le modérateur a bloqué le troll.
 ar:medias:lafita-ilaniyya | لَافِتَةٌ إِعْلَانِيَّةٌ | banderole, bannière | n | B2 | lāfita iʿlāniyya | لَافِتَاتٌ إِعْلَانِيَّةٌ | عَلَّقَ الْمُنَظِّمُونَ لَافِتَةً إِعْلَانِيَّةً عِنْدَ الْمَدْخَلِ. | Les organisateurs ont accroché une banderole à l'entrée.
-ar:medias:safir | صَفِيرٌ | bip, sifflement | n | B2 | ṣafīr | - | سَمِعْنَا صَفِيرًا قَصِيرًا مِنَ الْجِهَازِ. | Nous avons entendu un bip bref de l'appareil.
+ar:medias:safir | صَفِيرٌ | sifflement, bip | n | B2 | ṣafīr | - | سَمِعْنَا صَفِيرًا قَصِيرًا مِنَ الْجِهَازِ. | Nous avons entendu un bref sifflement de l'appareil.
 ar:medias:khususiyya | خُصُوصِيَّةٌ | vie privée ; spécificité | n | C1 | khuṣūṣiyya | - | نَحْمِي خُصُوصِيَّتَنَا عَلَى الشَّبَكَةِ. | Nous protégeons notre vie privée sur le réseau.
 ar:medias:barmaja | بَرْمَجَ | programmer | v | C1 | barmaja | يُبَرْمِجُ · بَرْمَجَةٌ | يُبَرْمِجُ الْمُهَنْدِسُ بَرْنَامَجًا جَدِيدًا. | L'ingénieur programme un nouveau logiciel.
 ar:medias:ilan-mudallil | إِعْلَانٌ مُضَلِّلٌ | publicité mensongère | n | C1 | iʿlān muḍallil | إِعْلَانَاتٌ مُضَلِّلَةٌ | يُعَاقِبُ الْقَانُونُ عَلَى الْإِعْلَانِ الْمُضَلِّلِ. | La loi punit la publicité mensongère.
@@ -372,7 +372,7 @@ ar:medias:majalla-al-mujabin | مَجَلَّةُ الْمُعْجَبِينَ |
 ar:medias:jumhur-al-qurra | جُمْهُورُ الْقُرَّاءِ | lectorat | n | C1 | jumhūr al-qurrāʾ | - | يَزْدَادُ جُمْهُورُ الْقُرَّاءِ كُلَّ سَنَةٍ. | Le lectorat augmente chaque année.
 ar:medias:hajm-at-tawzi | حَجْمُ التَّوْزِيعِ | tirage | n | C1 | ḥajm at-tawzīʿ | - | اِنْخَفَضَ حَجْمُ التَّوْزِيعِ بَعْدَ ظُهُورِ الصَّحَافَةِ الرَّقْمِيَّةِ. | Le tirage a baissé après l'apparition de la presse numérique.
 ar:medias:katib-amud | كَاتِبُ عَمُودٍ | chroniqueur | n | C1 | kātib ʿamūd | كُتَّابُ أَعْمِدَةٍ | يَكْتُبُ كَاتِبُ الْعَمُودِ رَأْيَهُ فِي الْجَرِيدَةِ كُلَّ يَوْمٍ. | Le chroniqueur écrit son opinion dans le journal chaque jour.
-ar:medias:ithari | إِثَارِيٌّ | sensationnel | adj | C1 | ithārī | إِثَارِيَّةٌ · إِثَارِيُّونَ | نَشَرَتِ الصَّحِيفَةُ عُنْوَانًا إِثَارِيًّا. | Le journal a publié un titre sensationnel.
+ar:medias:ithari | إِثَارِيٌّ | sensationnel | adj | C1 | ithārī | إِثَارِيَّةٌ | نَشَرَتِ الصَّحِيفَةُ عُنْوَانًا إِثَارِيًّا. | Le journal a publié un titre sensationnel.
 ar:medias:tadlil-ilami | تَضْلِيلٌ إِعْلَامِيٌّ | désinformation | n | C1 | taḍlīl iʿlāmī | - | يُحَارِبُ الْخُبَرَاءُ التَّضْلِيلَ الْإِعْلَامِيَّ. | Les experts combattent la désinformation.
 ar:medias:sabq-sahafi | سَبْقٌ صَحَفِيٌّ | scoop | n | C1 | sabq ṣaḥafī | - | حَقَّقَ الصَّحَفِيُّ سَبْقًا صَحَفِيًّا بِنَشْرِ الْوَثَائِقِ. | Le journaliste a fait un scoop en publiant les documents.
 ar:medias:malumat-khatia | مَعْلُومَاتٌ خَاطِئَةٌ | informations erronées | n | C1 | maʿlūmāt khāṭiʾa | - | اِنْتَشَرَتْ مَعْلُومَاتٌ خَاطِئَةٌ عَنِ الْمَرَضِ. | Des informations erronées sur la maladie se sont répandues.
@@ -413,7 +413,7 @@ ar:medias:adah-musaghghara | أَدَاةٌ مُصَغَّرَةٌ | widget, gad
 ar:medias:idad-musbaq | إِعْدَادٌ مُسْبَقٌ | préréglage | n | C1 | iʿdād musbaq | إِعْدَادَاتٌ مُسْبَقَةٌ | اِخْتَرْتُ إِعْدَادًا مُسْبَقًا لِلصَّوْتِ. | J'ai choisi un préréglage pour le son.
 ar:medias:sami-basari | سَمْعِيٌّ بَصَرِيٌّ | audiovisuel | adj | C1 | samʿī baṣarī | - | تَسْتَعْمِلُ الْمَدْرَسَةُ وَسَائِلَ سَمْعِيَّةً بَصَرِيَّةً. | L'école utilise des moyens audiovisuels.
 ar:medias:nihaya-mushawwiqa | نِهَايَةٌ مُشَوِّقَةٌ | fin à suspense | n | C1 | nihāya mushawwiqa | - | تَرَكَتِ النِّهَايَةُ الْمُشَوِّقَةُ الْمُشَاهِدِينَ فِي حَيْرَةٍ. | La fin à suspense a laissé les spectateurs perplexes.
-ar:medias:mushawwiq | مُشَوِّقٌ | plein de suspense, captivant | adj | C1 | mushawwiq | مُشَوِّقَةٌ · مُشَوِّقُونَ | كَانَ الْفِيلْمُ مُشَوِّقًا مِنَ الْبِدَايَةِ إِلَى النِّهَايَةِ. | Le film était captivant du début à la fin.
+ar:medias:mushawwiq | مُشَوِّقٌ | plein de suspense, captivant | adj | C1 | mushawwiq | مُشَوِّقَةٌ | كَانَ الْفِيلْمُ مُشَوِّقًا مِنَ الْبِدَايَةِ إِلَى النِّهَايَةِ. | Le film était captivant du début à la fin.
 ar:medias:katiba-bab-al-istisharat | كَاتِبَةُ بَابِ الِاسْتِشَارَاتِ | journaliste du courrier du cœur | n | C1 | kātiba bāb al-istishārāt | - | تُجِيبُ كَاتِبَةُ بَابِ الِاسْتِشَارَاتِ عَنْ رَسَائِلِ الْقُرَّاءِ. | La journaliste du courrier du cœur répond aux lettres des lecteurs.
 ar:medias:fursa-li-t-taswir | فُرْصَةٌ لِلتَّصْوِيرِ | occasion de se faire photographier | n | C1 | furṣa li-t-taṣwīr | - | كَانَتِ الزِّيَارَةُ فُرْصَةً لِلتَّصْوِيرِ أَمَامَ الْبَرْلَمَانِ. | La visite était l'occasion de se faire photographier devant le parlement.
 ar:medias:tazyif-amiq | تَزْيِيفٌ عَمِيقٌ | hypertrucage, vidéo truquée par intelligence artificielle | n | C1 | tazyīf ʿamīq | - | اِنْتَشَرَ تَزْيِيفٌ عَمِيقٌ لِلرَّئِيسِ عَلَى الْإِنْتَرْنِتِ. | Un hypertrucage du président s'est répandu sur Internet.

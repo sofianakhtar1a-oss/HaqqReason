@@ -1,4 +1,4 @@
-/* Le vocabulaire arabe unifié : 17109 mots en 42 thèmes, dans l'ordre d'affichage. Généré par scripts/langues/arabe/unifie/construire.mts. */
+/* Le vocabulaire arabe unifié : 17107 mots en 42 thèmes, dans l'ordre d'affichage. Généré par scripts/langues/arabe/unifie/construire.mts. */
 import type { Theme } from "../../../types";
 import { THEME_ESSENTIELS } from "./essentiels";
 import { THEME_PRESENTATION } from "./presentation";

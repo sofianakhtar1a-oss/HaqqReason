@@ -80,7 +80,7 @@ ar:frequence:tawaqqu | تَوَقُّعٌ | prévision, attente | n | A2 | tawaq
 ar:frequence:tawdih | تَوْضِيحٌ | éclaircissement | n | A2 | tawḍīḥ | تَوْضِيحَاتٌ | طَلَبَ الطَّالِبُ مِنَ الْمُعَلِّمِ تَوْضِيحًا لِلدَّرْسِ. | L'élève a demandé au professeur un éclaircissement sur la leçon.
 ar:frequence:insaniyya | إِنْسَانِيَّةٌ | humanité | n | A2 | insāniyya | - | عَامَلَ الطَّبِيبُ الْمَرْضَى بِإِنْسَانِيَّةٍ. | Le médecin a traité les malades avec humanité.
 ar:frequence:inha | إِنْهَاءٌ | achèvement | n | A2 | inhāʾ | - | يَحْتَاجُ إِنْهَاءُ الْعَمَلِ إِلَى أُسْبُوعٍ آخَرَ. | L'achèvement du travail demande encore une semaine.
-ar:frequence:falsafi | فَلْسَفِيٌّ | philosophique | adj | A2 | falsafī | فَلْسَفِيَّةٌ · فَلْسَفِيُّونَ | قَرَأْتُ كِتَابًا فَلْسَفِيًّا عَنِ الْحَيَاةِ. | J'ai lu un livre philosophique sur la vie.
+ar:frequence:falsafi | فَلْسَفِيٌّ | philosophique | adj | A2 | falsafī | فَلْسَفِيَّةٌ | قَرَأْتُ كِتَابًا فَلْسَفِيًّا عَنِ الْحَيَاةِ. | J'ai lu un livre philosophique sur la vie.
 ar:frequence:irtibat | اِرْتِبَاطٌ | lien, attachement ; corrélation | n | A2 | irtibāṭ | - | لِلطِّفْلِ اِرْتِبَاطٌ قَوِيٌّ بِأُمِّهِ. | L'enfant a un lien fort avec sa mère.
 ar:frequence:istidad | اِسْتِعْدَادٌ | préparation, disposition | n | A2 | istiʿdād | اِسْتِعْدَادَاتٌ | يَبْدَأُ الطُّلَّابُ الِاسْتِعْدَادَ لِلِامْتِحَانِ. | Les élèves commencent la préparation à l'examen.
 ar:frequence:itibar | اِعْتِبَارٌ | considération | n | A2 | iʿtibār | اِعْتِبَارَاتٌ | يَجِبُ أَنْ نَأْخُذَ الْوَقْتَ بِعَيْنِ الِاعْتِبَارِ. | Il faut prendre le temps en considération.
@@ -178,7 +178,7 @@ ar:pensee:akhlaq | أَخْلَاقٌ | morale, éthique, mœurs | n | B2 | akhl
 ar:pensee:hikma | حِكْمَةٌ | sagesse | n | B2 | ḥikma | حِكَمٌ | تَزِيدُ الْحِكْمَةُ مَعَ التَّجَارِبِ. | La sagesse grandit avec l'expérience.
 ar:pensee:mabda | مَبْدَأٌ | principe | n | B2 | mabdaʾ | مَبَادِئُ | لَا نَتَنَازَلُ عَنْ مَبَادِئِنَا. | Nous ne renonçons pas à nos principes.
 ar:pensee:hakim | حَكِيمٌ | sage | adj | B2 | ḥakīm | حَكِيمَةٌ · حُكَمَاءُ | الْحَكِيمُ يَسْمَعُ أَكْثَرَ مِمَّا يَتَكَلَّمُ. | Le sage écoute plus qu'il ne parle.
-ar:pensee:mantiqi | مَنْطِقِيٌّ | logique, raisonnable | adj | B2 | manṭiqī | مَنْطِقِيَّةٌ · مَنْطِقِيُّونَ | هٰذَا حَلٌّ مَنْطِقِيٌّ. | C'est une solution logique.
+ar:pensee:mantiqi | مَنْطِقِيٌّ | logique, raisonnable | adj | B2 | manṭiqī | مَنْطِقِيَّةٌ | هٰذَا حَلٌّ مَنْطِقِيٌّ. | C'est une solution logique.
 ar:pensee:shakk | شَكٌّ | doute | n | B2 | shakk | شُكُوكٌ | قَدْ يَقُودُ الشَّكُّ إِلَى الْيَقِينِ. | Le doute peut mener à la certitude.
 ar:pensee:athbata | أَثْبَتَ | prouver, établir | v | B2 | athbata | يُثْبِتُ · إِثْبَاتٌ | أَثْبَتَ الْعَالِمُ صِحَّةَ النَّظَرِيَّةِ. | Le savant a prouvé la justesse de la théorie.
 ar:pensee:hujja | حُجَّةٌ | argument | n | B2 | ḥujja | حُجَجٌ | قَدَّمَ الْخَطِيبُ حُجَّةً قَوِيَّةً. | L'orateur a présenté un argument solide.
@@ -192,7 +192,7 @@ ar:frequence:ruya-reve | رُؤْيَا | rêve, vision | n | B2 | ruʾyā | ر�
 ar:frequence:istadalla | اِسْتَدَلَّ | déduire, argumenter ; raisonner | v | B2 | istadalla | يَسْتَدِلُّ · اِسْتِدْلَالٌ | اِسْتَدَلَّ الْعَالِمُ بِآيَةٍ مِنَ الْقُرْآنِ. | Le savant a argumenté à partir d'un verset du Coran.
 ar:frequence:istintaj | اِسْتِنْتَاجٌ | déduction, conclusion ; inférence | n | B2 | istintāj | اِسْتِنْتَاجَاتٌ | وَصَلَ الْبَاحِثُ إِلَى اسْتِنْتَاجٍ مُهِمٍّ. | Le chercheur est arrivé à une conclusion importante.
 ar:frequence:qiyas | قِيَاسٌ | mesure, analogie, syllogisme | n | B2 | qiyās | أَقْيِسَةٌ | أَخَذَ الْخَيَّاطُ قِيَاسَ الْقَمِيصِ. | Le tailleur a pris la mesure de la chemise.
-ar:frequence:jawhar | جَوْهَرٌ | substance, joyau | n | B2 | jawhar | جَوَاهِرُ | جَوْهَرُ هٰذِهِ الْمَسْأَلَةِ وَاضِحٌ جِدًّا. | L'essence de ce problème est très claire.
+ar:frequence:jawhar | جَوْهَرٌ | substance, essence, joyau | n | B2 | jawhar | جَوَاهِرُ | جَوْهَرُ هٰذِهِ الْمَسْأَلَةِ وَاضِحٌ جِدًّا. | L'essence de ce problème est très claire.
 ar:frequence:tamim | تَعْمِيمٌ | généralisation | n | B2 | taʿmīm | تَعْمِيمَاتٌ | التَّعْمِيمُ فِي الْأَحْكَامِ خَطَأٌ. | Généraliser dans les jugements est une erreur.
 ar:frequence:takhsis | تَخْصِيصٌ | spécialisation, affectation | n | B2 | takhṣīṣ | - | طَلَبَ الْمُدِيرُ تَخْصِيصَ مَبْلَغٍ لِلْمَشْرُوعِ. | Le directeur a demandé l'affectation d'une somme au projet.
 ar:frequence:wahm | وَهْمٌ | illusion | n | B2 | wahm | أَوْهَامٌ | مَا رَآهُ كَانَ وَهْمًا فَقَطْ. | Ce qu'il a vu n'était qu'une illusion.
@@ -220,7 +220,7 @@ ar:pensee:mufaraqa | مُفَارَقَةٌ | paradoxe, ironie du sort | n | B2 
 ar:pensee:fan | فَانٍ | mortel, périssable | adj | B2 | fān | فَانِيَةٌ · فَانُونَ | الْإِنْسَانُ فَانٍ وَالْعَمَلُ الصَّالِحُ بَاقٍ. | L'homme est mortel, et la bonne action demeure.
 ar:pensee:taammul | تَأَمُّلٌ | méditation, contemplation | n | B2 | taʾammul | - | يَجِدُ الْحَكِيمُ رَاحَتَهُ فِي التَّأَمُّلِ. | Le sage trouve son repos dans la méditation.
 ar:pensee:dhati | ذَاتِيٌّ | subjectif | adj | B2 | dhātī | ذَاتِيَّةٌ | رَأْيُ النَّاقِدِ ذَاتِيٌّ وَلَيْسَ عِلْمِيًّا. | L'avis du critique est subjectif et non scientifique.
-ar:pensee:mujarrad | مُجَرَّدٌ | abstrait | adj | B2 | mujarrad | مُجَرَّدَةٌ · مُجَرَّدُونَ | الْحُرِّيَّةُ فِكْرَةٌ مُجَرَّدَةٌ. | La liberté est une idée abstraite.
+ar:pensee:mujarrad | مُجَرَّدٌ | abstrait | adj | B2 | mujarrad | مُجَرَّدَةٌ | الْحُرِّيَّةُ فِكْرَةٌ مُجَرَّدَةٌ. | La liberté est une idée abstraite.
 ar:pensee:ilahi | إِلٰهِيٌّ | divin | adj | B2 | ilāhī | إِلٰهِيَّةٌ | آمَنَ الْمُؤْمِنُ بِالْقُدْرَةِ الْإِلٰهِيَّةِ. | Le croyant a cru en la puissance divine.
 ar:pensee:mulhid | مُلْحِدٌ | athée | n | B2 | mulḥid | مُلْحِدُونَ | يُنْكِرُ الْمُلْحِدُ وُجُودَ الْخَالِقِ. | L'athée nie l'existence du Créateur.
 ar:pensee:malmus | مَلْمُوسٌ | concret, tangible | adj | B2 | malmūs | مَلْمُوسَةٌ | نُرِيدُ نَتَائِجَ مَلْمُوسَةً لَا وُعُودًا. | Nous voulons des résultats concrets, pas des promesses.
@@ -239,7 +239,7 @@ ar:pensee:khariq-li-t-tabia | خَارِقٌ لِلطَّبِيعَةِ | surnat
 ar:pensee:bud | بُعْدٌ | dimension, aspect | n | B2 | buʿd | أَبْعَادٌ | لِلْمُشْكِلَةِ بُعْدٌ اجْتِمَاعِيٌّ مُهِمٌّ. | Le problème a une dimension sociale importante.
 ar:pensee:istantaja | اِسْتَنْتَجَ | déduire, conclure | v | C1 | istantaja | يَسْتَنْتِجُ · اِسْتِنْتَاجٌ | اِسْتَنْتَجَ الْبَاحِثُ أَنَّ الْفَرْضِيَّةَ صَحِيحَةٌ. | Le chercheur a conclu que l'hypothèse est juste.
 ar:pensee:taammala | تَأَمَّلَ | méditer, contempler | v | C1 | taʾammala | يَتَأَمَّلُ · تَأَمُّلٌ | تَأَمَّلَ الرَّجُلُ فِي الْمَسْأَلَةِ طَوِيلًا. | L'homme a longuement médité sur la question.
-ar:pensee:mawdui | مَوْضُوعِيٌّ | objectif | adj | C1 | mawḍūʿī | مَوْضُوعِيَّةٌ · مَوْضُوعِيُّونَ | يَجِبُ أَنْ يَكُونَ الْحُكْمُ مَوْضُوعِيًّا. | Le jugement doit être objectif.
+ar:pensee:mawdui | مَوْضُوعِيٌّ | objectif | adj | C1 | mawḍūʿī | مَوْضُوعِيَّةٌ | يَجِبُ أَنْ يَكُونَ الْحُكْمُ مَوْضُوعِيًّا. | Le jugement doit être objectif.
 ar:pensee:tanaqud | تَنَاقُضٌ | contradiction | n | C1 | tanāquḍ | - | فِي كَلَامِهِ تَنَاقُضٌ وَاضِحٌ. | Il y a une contradiction manifeste dans ses propos.
 ar:pensee:jidal | جِدَالٌ | controverse, dispute | n | C1 | jidāl | - | اِنْتَهَى الْجِدَالُ دُونَ نَتِيجَةٍ. | La controverse s'est achevée sans résultat.
 ar:pensee:burhan | بُرْهَانٌ | démonstration, preuve décisive | n | C1 | burhān | بَرَاهِينُ | لَا بُرْهَانَ عَلَى هٰذَا الْكَلَامِ. | Il n'y a aucune preuve de ces propos.
@@ -264,7 +264,7 @@ ar:pensee:tajanus | تَجَانُسٌ | homogénéité, uniformité | n | C1 | 
 ar:pensee:maquliyya | مَعْقُولِيَّةٌ | plausibilité, caractère raisonnable | n | C1 | maʿqūliyya | - | شَكَّ الْقَاضِي فِي مَعْقُولِيَّةِ الرِّوَايَةِ. | Le juge a douté de la plausibilité du récit.
 ar:pensee:hatmiyya | حَتْمِيَّةٌ | déterminisme, fatalité | n | C1 | ḥatmiyya | - | يُؤْمِنُ بَعْضُ الْفَلَاسِفَةِ بِالْحَتْمِيَّةِ. | Certains philosophes croient au déterminisme.
 ar:pensee:ilhad | إِلْحَادٌ | athéisme | n | C1 | ilḥād | - | يَنْتَشِرُ الْإِلْحَادُ فِي بَعْضِ الْمُجْتَمَعَاتِ الْحَدِيثَةِ. | L'athéisme se répand dans certaines sociétés modernes.
-ar:pensee:muttasiq | مُتَّسِقٌ | cohérent | adj | C1 | muttasiq | مُتَّسِقَةٌ · مُتَّسِقُونَ | كَانَ حَدِيثُهُ مُتَّسِقًا مِنَ الْبِدَايَةِ إِلَى النِّهَايَةِ. | Son discours était cohérent du début à la fin.
+ar:pensee:muttasiq | مُتَّسِقٌ | cohérent | adj | C1 | muttasiq | مُتَّسِقَةٌ | كَانَ حَدِيثُهُ مُتَّسِقًا مِنَ الْبِدَايَةِ إِلَى النِّهَايَةِ. | Son discours était cohérent du début à la fin.
 ar:pensee:shakkiyya | شَكِّيَّةٌ | scepticisme | n | C1 | shakkiyya | - | تَقُومُ الشَّكِّيَّةُ عَلَى الشَّكِّ فِي إِمْكَانِ الْمَعْرِفَةِ. | Le scepticisme repose sur le doute quant à la possibilité de connaître.
 ar:pensee:hujja-akhlaqiyya | حُجَّةٌ أَخْلَاقِيَّةٌ | argument moral | n | C1 | ḥujja akhlāqiyya | حُجَجٌ أَخْلَاقِيَّةٌ | تَقُولُ الْحُجَّةُ الْأَخْلَاقِيَّةُ إِنَّ الضَّمِيرَ يَدُلُّ عَلَى خَالِقٍ. | L'argument moral dit que la conscience renvoie à un Créateur.
 ar:pensee:mawduiyya | مَوْضُوعِيَّةٌ | objectivité | n | C1 | mawḍūʿiyya | - | يَجِبُ عَلَى الْحَكَمِ أَنْ يَتَمَسَّكَ بِالْمَوْضُوعِيَّةِ. | L'arbitre doit s'en tenir à l'objectivité.
@@ -277,16 +277,16 @@ ar:pensee:maddiyya | مَادِّيَّةٌ | matérialisme | n | C1 | māddiyya
 ar:pensee:mitafiziqa | مِيتَافِيزِيقَا | métaphysique | n | C1 | mītāfīzīqā | - | تَبْحَثُ الْمِيتَافِيزِيقَا فِي طَبِيعَةِ الْوُجُودِ. | La métaphysique étudie la nature de l'être.
 ar:pensee:sababiyya | سَبَبِيَّةٌ | causalité | n | C1 | sababiyya | - | يَقُومُ الْعِلْمُ عَلَى مَبْدَأِ السَّبَبِيَّةِ. | La science repose sur le principe de causalité.
 ar:pensee:tamwih | تَمْوِيهٌ | diversion, leurre, camouflage | n | C1 | tamwīh | - | كَانَ الْهُجُومُ مُجَرَّدَ تَمْوِيهٍ لِإِخْفَاءِ الْخُطَّةِ الْحَقِيقِيَّةِ. | L'attaque n'était qu'une diversion pour cacher le vrai plan.
-ar:pensee:mutanaqid | مُتَنَاقِضٌ | contradictoire, incohérent | adj | C1 | mutanāqiḍ | مُتَنَاقِضَةٌ · مُتَنَاقِضُونَ | كَلَامُ الشَّاهِدِ مُتَنَاقِضٌ. | Les propos du témoin sont contradictoires.
+ar:pensee:mutanaqid | مُتَنَاقِضٌ | contradictoire, incohérent | adj | C1 | mutanāqiḍ | مُتَنَاقِضَةٌ | كَلَامُ الشَّاهِدِ مُتَنَاقِضٌ. | Les propos du témoin sont contradictoires.
 ar:pensee:nihayat-al-alam | نِهَايَةُ الْعَالَمِ | fin du monde, apocalypse | n | C1 | nihāyat al-ʿālam | - | تُحَدِّثُنَا النُّبُوءَاتُ الْقَدِيمَةُ عَنْ نِهَايَةِ الْعَالَمِ. | Les anciennes prophéties nous parlent de la fin du monde.
 ar:pensee:taammaqa-fi-fahm | تَعَمَّقَ فِي فَهْمِ | mieux comprendre, approfondir sa compréhension de | expr | C1 | taʿammaqa fī fahm | - | قَرَأَ كُتُبًا كَثِيرَةً لِيَتَعَمَّقَ فِي فَهْمِ التَّارِيخِ. | Il a lu beaucoup de livres pour mieux comprendre l'histoire.
-ar:pensee:jammala-al-haqiqa | جَمَّلَ الْحَقِيقَةَ | enrober, édulcorer | expr | C1 | jammala al-ḥaqīqa | - | جَمَّلَ الْمُتَحَدِّثُ الْحَقِيقَةَ أَمَامَ النَّاسِ. | L'orateur a enjolivé la vérité devant les gens.
+ar:pensee:jammala-al-haqiqa | جَمَّلَ الْحَقِيقَةَ | enjoliver, embellir (la vérité) | expr | C1 | jammala al-ḥaqīqa | - | جَمَّلَ الْمُتَحَدِّثُ الْحَقِيقَةَ أَمَامَ النَّاسِ. | L'orateur a enjolivé la vérité devant les gens.
 ar:pensee:mafhum-khati | مَفْهُومٌ خَاطِئٌ | idée fausse | n | C1 | mafhūm khāṭiʾ | مَفَاهِيمُ خَاطِئَةٌ | هٰذَا مَفْهُومٌ خَاطِئٌ عَنِ الْإِسْلَامِ. | C'est une idée fausse sur l'islam.
 ar:pensee:tadakhul | تَدَاخُلٌ | chevauchement | n | C1 | tadākhul | - | هُنَاكَ تَدَاخُلٌ بَيْنَ الْمَوْضُوعَيْنِ. | Il y a un chevauchement entre les deux sujets.
 ar:pensee:tabsit | تَبْسِيطٌ | simplification | n | C1 | tabsīṭ | - | طَلَبَ الطُّلَّابُ تَبْسِيطَ الدَّرْسِ. | Les élèves ont demandé la simplification de la leçon.
 ar:pensee:tadarruj | تَدَرُّجٌ | progression graduelle | n | C1 | tadarruj | - | يَتِمُّ التَّعَلُّمُ بِالتَّدَرُّجِ. | L'apprentissage se fait par progression graduelle.
 ar:pensee:sigha-badila | صِيغَةٌ بَدِيلَةٌ | variante, version alternative | n | C1 | ṣīgha badīla | صِيَغٌ بَدِيلَةٌ | لِهٰذِهِ الْكَلِمَةِ صِيغَةٌ بَدِيلَةٌ فِي الْكِتَابِ. | Ce mot a une variante dans le livre.
-ar:pensee:mulaama | مُلَاءَمَةٌ | pertinence, adéquation | n | C1 | mulāʾama | - | نَاقَشَ الْبَاحِثُونَ مُلَاءَمَةَ الدِّرَاسَةِ. | Les chercheurs ont discuté de la pertinence de l'étude.
+ar:pensee:mulaama | مُلَاءَمَةٌ | adéquation, convenance, adaptation | n | C1 | mulāʾama | - | نَاقَشَ الْمُهَنْدِسُونَ مُلَاءَمَةَ الْمَوَادِّ لِلْمَشْرُوعِ. | Les ingénieurs ont discuté de l'adéquation des matériaux au projet.
 ar:pensee:tamhis | تَمْحِيصٌ | examen minutieux | n | C1 | tamḥīṣ | - | يَحْتَاجُ الْخَبَرُ إِلَى تَمْحِيصٍ قَبْلَ نَشْرِهِ. | La nouvelle demande un examen minutieux avant sa publication.
 ar:pensee:misdaqiyya | مِصْدَاقِيَّةٌ | crédibilité | n | C1 | miṣdāqiyya | - | فَقَدَ الْمُرَشَّحُ مِصْدَاقِيَّتَهُ أَمَامَ النَّاسِ. | Le candidat a perdu sa crédibilité aux yeux des gens.
 ar:pensee:taktik | تَكْتِيكٌ | tactique | n | C1 | taktīk | تَكْتِيكَاتٌ | غَيَّرَ الْمُدَرِّبُ التَّكْتِيكَ فِي الشَّوْطِ الثَّانِي. | L'entraîneur a changé de tactique en deuxième mi-temps.
@@ -327,11 +327,11 @@ ar:pensee:ihtikam-ila-s-sulta | اِحْتِكَامٌ إِلَى السُّلْ
 ar:pensee:qabil-li-t-tahaqquq | قَابِلٌ لِلتَّحَقُّقِ | vérifiable | adj | C1 | qābil li-t-taḥaqquq | قَابِلَةٌ لِلتَّحَقُّقِ | هٰذِهِ الْفَرَضِيَّةُ قَابِلَةٌ لِلتَّحَقُّقِ. | Cette hypothèse est vérifiable.
 ar:pensee:munazzir | مُنَظِّرٌ | théoricien | n | C1 | munaẓẓir | مُنَظِّرُونَ | هُوَ مُنَظِّرٌ مَعْرُوفٌ فِي عِلْمِ الِاجْتِمَاعِ. | C'est un théoricien connu en sociologie.
 ar:pensee:wasit-ruhi | وَسِيطٌ رُوحِيٌّ | médium (spirite) | n | C1 | wasīṭ rūḥī | وُسَطَاءُ رُوحِيُّونَ | يَدَّعِي الْوَسِيطُ الرُّوحِيُّ أَنَّهُ يُكَلِّمُ الْأَمْوَاتَ. | Le médium prétend parler aux morts.
-ar:pensee:mafahimi | مَفَاهِيمِيٌّ | conceptuel | adj | C1 | mafāhīmī | مَفَاهِيمِيَّةٌ · مَفَاهِيمِيُّونَ | قَدَّمَ الْبَاحِثُ إِطَارًا مَفَاهِيمِيًّا جَدِيدًا. | Le chercheur a présenté un nouveau cadre conceptuel.
+ar:pensee:mafahimi | مَفَاهِيمِيٌّ | conceptuel | adj | C1 | mafāhīmī | مَفَاهِيمِيَّةٌ | قَدَّمَ الْبَاحِثُ إِطَارًا مَفَاهِيمِيًّا جَدِيدًا. | Le chercheur a présenté un nouveau cadre conceptuel.
 ar:pensee:halat-wajd | حَالَةُ وَجْدٍ | transe, extase | n | C1 | ḥālat wajd | - | دَخَلَ الدَّرْوِيشُ فِي حَالَةِ وَجْدٍ. | Le derviche est entré en transe.
 ar:pensee:tanjim | تَنْجِيمٌ | astrologie | n | C1 | tanjīm | - | يَرْفُضُ الْإِسْلَامُ التَّنْجِيمَ وَادِّعَاءَ الْغَيْبِ. | L'islam rejette l'astrologie et la prétention de connaître l'invisible.
 ar:pensee:baraghmatiyya | بَرَاغْمَاتِيَّةٌ | pragmatisme | n | C1 | barāghmātiyya | - | تُقَدِّمُ الْبَرَاغْمَاتِيَّةُ الْفَائِدَةَ الْعَمَلِيَّةَ عَلَى النَّظَرِيَّةِ. | Le pragmatisme place l'utilité pratique avant la théorie.
-ar:pensee:sababi | سَبَبِيٌّ | causal | adj | C1 | sababī | سَبَبِيَّةٌ · سَبَبِيُّونَ | يُوجَدُ بَيْنَ الْحَدَثَيْنِ رَابِطٌ سَبَبِيٌّ. | Il existe un lien causal entre les deux événements.
+ar:pensee:sababi | سَبَبِيٌّ | causal | adj | C1 | sababī | سَبَبِيَّةٌ | يُوجَدُ بَيْنَ الْحَدَثَيْنِ رَابِطٌ سَبَبِيٌّ. | Il existe un lien causal entre les deux événements.
 ar:pensee:fal | فَأْلٌ | bon présage, bon augure | n | C1 | faʾl | - | نَهَى النَّبِيُّ عَنِ التَّطَيُّرِ وَأَحَبَّ الْفَأْلَ. | Le Prophète a interdit de tirer de mauvais présages et appréciait le bon augure.
 ar:pensee:muhasabat-an-nafs | مُحَاسَبَةُ النَّفْسِ | examen de conscience, introspection | n | C1 | muḥāsabat an-nafs | - | يَقُومُ الْمُؤْمِنُ بِمُحَاسَبَةِ النَّفْسِ كُلَّ لَيْلَةٍ. | Le croyant fait son examen de conscience chaque nuit.
 ar:pensee:iman-ama | إِيمَانٌ أَعْمَى | foi aveugle | n | C1 | īmān aʿmā | - | يَحُثُّ الْقُرْآنُ عَلَى التَّفَكُّرِ وَالتَّدَبُّرِ لَا عَلَى الْإِيمَانِ الْأَعْمَى. | Le Coran incite à la réflexion et à la méditation, non à la foi aveugle.
@@ -340,7 +340,7 @@ ar:pensee:aydiyulujiya | أَيْدِيُولُوجِيَا | idéologie | n | C
 ar:pensee:marhala-intiqaliyya | مَرْحَلَةٌ اِنْتِقَالِيَّةٌ | transition | n | C1 | marḥala intiqāliyya | مَرَاحِلُ اِنْتِقَالِيَّةٌ | تَمُرُّ الْبِلَادُ بِمَرْحَلَةٍ اِنْتِقَالِيَّةٍ. | Le pays traverse une période de transition.
 ar:pensee:ghumud | غُمُوضٌ | ambiguïté, flou | n | C1 | ghumūḍ | - | يَكْتَنِفُ الْغُمُوضُ نَصَّ الْعَقْدِ. | Le texte du contrat est empreint d'ambiguïté.
 ar:pensee:muqaddima | مُقَدِّمَةٌ | prémisse, introduction | n | C2 | muqaddima | مُقَدِّمَاتٌ | تَقُومُ نَتِيجَةُ الْحُجَّةِ عَلَى مُقَدِّمَاتِهَا. | La conclusion d'un argument repose sur ses prémisses.
-ar:pensee:badihi | بَدِيهِيٌّ | évident, axiomatique | adj | C2 | badīhī | بَدِيهِيَّةٌ · بَدِيهِيُّونَ | هٰذَا أَمْرٌ بَدِيهِيٌّ. | C'est une chose évidente.
+ar:pensee:badihi | بَدِيهِيٌّ | évident, axiomatique | adj | C2 | badīhī | بَدِيهِيَّةٌ | هٰذَا أَمْرٌ بَدِيهِيٌّ. | C'est une chose évidente.
 ar:pensee:mughalata | مُغَالَطَةٌ | sophisme, fausse logique | n | C2 | mughālaṭa | مُغَالَطَاتٌ | تَقُومُ حُجَّتُهُ عَلَى مُغَالَطَةٍ. | Son argument repose sur un sophisme.
 ar:pensee:musallama | مُسَلَّمَةٌ | postulat, axiome | n | C2 | musallama | مُسَلَّمَاتٌ | يَقُومُ الْعِلْمُ عَلَى مُسَلَّمَاتٍ. | La science repose sur des postulats.
 ar:pensee:hads | حَدْسٌ | intuition | n | C2 | ḥads | - | اِعْتَمَدَ عَلَى حَدْسِهِ. | Il s'est fié à son intuition.
@@ -427,7 +427,7 @@ ar:pensee:badiyyan | بَعْدِيًّا | a posteriori | adv | C2 | baʿdiyyan
 ar:pensee:muwajjah-didd-ash-shakhs | مُوَجَّهٌ ضِدَّ الشَّخْصِ | ad hominem | adj | C2 | muwajjah ḍidd ash-shakhṣ | مُوَجَّهَةٌ ضِدَّ الشَّخْصِ | هٰذِهِ حُجَّةٌ مُوَجَّهَةٌ ضِدَّ الشَّخْصِ لَا ضِدَّ الْفِكْرَةِ. | C'est un argument contre la personne, non contre l'idée.
 ar:pensee:adam-at-tarabut-al-mantiqi | عَدَمُ التَّرَابُطِ الْمَنْطِقِيِّ | non sequitur, incohérence logique | n | C2 | ʿadam at-tarābuṭ al-manṭiqī | - | فِي كَلَامِهِ عَدَمُ تَرَابُطٍ مَنْطِقِيٍّ وَاضِحٌ. | Il y a dans son propos un manque de cohérence logique évident.
 ar:pensee:tahsil-al-hasil | تَحْصِيلُ الْحَاصِلِ | tautologie | n | C2 | taḥṣīl al-ḥāṣil | - | قَوْلُكَ تَحْصِيلُ الْحَاصِلِ وَلَا يُفِيدُ شَيْئًا. | Ta phrase est une tautologie et n'apporte rien.
-ar:pensee:mughalit | مُغَالِطٌ | fallacieux, sophistique | adj | C2 | mughāliṭ | مُغَالِطَةٌ · مُغَالِطُونَ | قَدَّمَ الْخَطِيبُ اسْتِدْلَالًا مُغَالِطًا. | L'orateur a présenté un raisonnement fallacieux.
+ar:pensee:mughalit | مُغَالِطٌ | fallacieux, sophistique | adj | C2 | mughāliṭ | مُغَالِطَةٌ | قَدَّمَ الْخَطِيبُ اسْتِدْلَالًا مُغَالِطًا. | L'orateur a présenté un raisonnement fallacieux.
 ar:pensee:wahdat-al-wujud | وَحْدَةُ الْوُجُودِ | unicité de l'être (doctrine soufie), souvent assimilée au panthéisme | n | C2 | waḥdat al-wujūd | - | عُرِفَتْ وَحْدَةُ الْوُجُودِ عِنْدَ بَعْضِ الصُّوفِيَّةِ. | La doctrine de l'unicité de l'être est connue chez certains soufis.
 ar:pensee:lahut-tabii | لَاهُوتٌ طَبِيعِيٌّ | théologie naturelle | n | C2 | lāhūt ṭabīʿī | - | يَسْتَدِلُّ اللَّاهُوتُ الطَّبِيعِيُّ بِنِظَامِ الْكَوْنِ. | La théologie naturelle s'appuie sur l'ordre de l'univers.
 ar:pensee:hujja-untulujiyya | حُجَّةٌ أُنْطُولُوجِيَّةٌ | argument ontologique | n | C2 | ḥujja unṭūlūjiyya | - | قَدَّمَ أَنْسِلْمُ الْحُجَّةَ الْأُنْطُولُوجِيَّةَ لِإِثْبَاتِ وُجُودِ اللّٰهِ. | Anselme a présenté l'argument ontologique pour prouver l'existence de Dieu.
@@ -452,28 +452,28 @@ ar:pensee:namat-asli | نَمَطٌ أَصْلِيٌّ | archétype | n | C2 | n
 ar:pensee:irafa | عِرَافَةٌ | divination | n | C2 | ʿirāfa | - | حَرَّمَ الْإِسْلَامُ الْعِرَافَةَ وَالْكِهَانَةَ. | L'islam a interdit la divination et la voyance.
 ar:pensee:fiziyaiyya | فِيزِيَائِيَّةٌ | physicalisme | n | C2 | fīziyāʾiyya | - | تَرَى الْفِيزِيَائِيَّةُ أَنَّ كُلَّ شَيْءٍ مَادِّيٌّ. | Le physicalisme considère que tout est matériel.
 ar:pensee:anawiyya | أَنَوِيَّةٌ | solipsisme | n | C2 | anawiyya | - | تُنْكِرُ الْأَنَوِيَّةُ وُجُودَ عُقُولٍ غَيْرِ عَقْلِي. | Le solipsisme nie l'existence d'esprits autres que le mien.
-ar:pensee:husn-at-tadbir | حُسْنُ التَّدْبِيرِ | bonne gestion, intendance | expr | C2 | ḥusn at-tadbīr | - | يَقُومُ نَجَاحُ الْبَلَدِ عَلَى حُسْنِ التَّدْبِيرِ. | La réussite du pays repose sur une bonne gestion.
+ar:pensee:husn-at-tadbir | حُسْنُ التَّدْبِيرِ | bonne gestion, intendance | n | C2 | ḥusn at-tadbīr | - | يَقُومُ نَجَاحُ الْبَلَدِ عَلَى حُسْنِ التَّدْبِيرِ. | La réussite du pays repose sur une bonne gestion.
 ar:pensee:taali | تَعَالٍ | transcendance | n | C2 | taʿālī | - | آمَنَ الْفَيْلَسُوفُ بِتَعَالِي اللّٰهِ عَنْ خَلْقِهِ. | Le philosophe croyait en la transcendance de Dieu par rapport à sa création.
-ar:pensee:muhayith | مُحَايِثٌ | immanent | adj | C2 | muḥāyith | مُحَايِثَةٌ · مُحَايِثُونَ | يَرَى بَعْضُ الْفَلَاسِفَةِ أَنَّ الْإِلٰهَ مُحَايِثٌ لِلْعَالَمِ. | Certains philosophes pensent que Dieu est immanent au monde.
+ar:pensee:muhayith | مُحَايِثٌ | immanent | adj | C2 | muḥāyith | مُحَايِثَةٌ | يَرَى بَعْضُ الْفَلَاسِفَةِ أَنَّ الْإِلٰهَ مُحَايِثٌ لِلْعَالَمِ. | Certains philosophes pensent que Dieu est immanent au monde.
 ar:pensee:tasalsul | تَسَلْسُلٌ | régression à l'infini, enchaînement sans fin | n | C2 | tasalsul | - | يَرْفُضُ الْمُتَكَلِّمُونَ التَّسَلْسُلَ فِي سِلْسِلَةِ الْأَسْبَابِ. | Les théologiens rejettent la régression à l'infini dans la chaîne des causes.
-ar:pensee:ilm-al-akhira | عِلْمُ الْآخِرَةِ | eschatologie | expr | C2 | ʿilm al-ākhira | - | يَبْحَثُ عِلْمُ الْآخِرَةِ فِي مَصِيرِ الْإِنْسَانِ بَعْدَ الْمَوْتِ. | L'eschatologie étudie le destin de l'homme après la mort.
+ar:pensee:ilm-al-akhira | عِلْمُ الْآخِرَةِ | eschatologie | n | C2 | ʿilm al-ākhira | - | يَبْحَثُ عِلْمُ الْآخِرَةِ فِي مَصِيرِ الْإِنْسَانِ بَعْدَ الْمَوْتِ. | L'eschatologie étudie le destin de l'homme après la mort.
 ar:pensee:tajsim | تَجْسِيمٌ | anthropomorphisme (attribuer un corps à Dieu) | n | C2 | tajsīm | - | رَفَضَ الْعُلَمَاءُ التَّجْسِيمَ فِي صِفَاتِ اللّٰهِ. | Les savants ont rejeté l'anthropomorphisme dans les attributs de Dieu.
 ar:pensee:sijal | سِجَالٌ | polémique, joute verbale | n | C2 | sijāl | - | دَارَ سِجَالٌ حَادٌّ بَيْنَ الْكَاتِبَيْنِ فِي الصُّحُفِ. | Une vive polémique opposa les deux auteurs dans les journaux.
-ar:pensee:ad-difa-an-ad-din | الدِّفَاعُ عَنِ الدِّينِ | apologétique, défense de la religion | expr | C2 | ad-difāʿ ʿan ad-dīn | - | دَرَسَ الطَّالِبُ الدِّفَاعَ عَنِ الدِّينِ فِي الْجَامِعَةِ. | L'étudiant a étudié l'apologétique à l'université.
+ar:pensee:ad-difa-an-ad-din | الدِّفَاعُ عَنِ الدِّينِ | apologétique, défense de la religion | n | C2 | ad-difāʿ ʿan ad-dīn | - | دَرَسَ الطَّالِبُ الدِّفَاعَ عَنِ الدِّينِ فِي الْجَامِعَةِ. | L'étudiant a étudié l'apologétique à l'université.
 ar:pensee:muhawir | مُحَاوِرٌ | interlocuteur | n | C2 | muḥāwir | مُحَاوِرُونَ | أَصْغَى الْمُحَاوِرُ إِلَى كَلَامِ خَصْمِهِ بِهُدُوءٍ. | L'interlocuteur a écouté calmement les propos de son adversaire.
-ar:pensee:ibistimuluji | إِبِسْتِمُولُوجِيٌّ | épistémologique | adj | C2 | ibistimūlūjī | إِبِسْتِمُولُوجِيَّةٌ · إِبِسْتِمُولُوجِيُّونَ | طَرَحَ الْأُسْتَاذُ سُؤَالًا إِبِسْتِمُولُوجِيًّا عَنْ حُدُودِ الْعَقْلِ. | Le professeur a posé une question épistémologique sur les limites de la raison.
-ar:pensee:untuluji | أُنْطُولُوجِيٌّ | ontologique | adj | C2 | unṭūlūjī | أُنْطُولُوجِيَّةٌ · أُنْطُولُوجِيُّونَ | يُنَاقِشُ الْفَيْلَسُوفُ الْمَسْأَلَةَ الْأُنْطُولُوجِيَّةَ. | Le philosophe discute la question ontologique.
-ar:pensee:miyari | مِعْيَارِيٌّ | normatif | adj | C2 | miʿyārī | مِعْيَارِيَّةٌ · مِعْيَارِيُّونَ | الْعِلْمُ الْمِعْيَارِيُّ يُحَدِّدُ مَا يَجِبُ أَنْ يَكُونَ. | La science normative définit ce qui doit être.
+ar:pensee:ibistimuluji | إِبِسْتِمُولُوجِيٌّ | épistémologique | adj | C2 | ibistimūlūjī | إِبِسْتِمُولُوجِيَّةٌ | طَرَحَ الْأُسْتَاذُ سُؤَالًا إِبِسْتِمُولُوجِيًّا عَنْ حُدُودِ الْعَقْلِ. | Le professeur a posé une question épistémologique sur les limites de la raison.
+ar:pensee:untuluji | أُنْطُولُوجِيٌّ | ontologique | adj | C2 | unṭūlūjī | أُنْطُولُوجِيَّةٌ | يُنَاقِشُ الْفَيْلَسُوفُ الْمَسْأَلَةَ الْأُنْطُولُوجِيَّةَ. | Le philosophe discute la question ontologique.
+ar:pensee:miyari | مِعْيَارِيٌّ | normatif | adj | C2 | miʿyārī | مِعْيَارِيَّةٌ | الْعِلْمُ الْمِعْيَارِيُّ يُحَدِّدُ مَا يَجِبُ أَنْ يَكُونَ. | La science normative définit ce qui doit être.
 ar:pensee:jabri | جَبْرِيٌّ | déterministe, fataliste ; algébrique | adj | C2 | jabrī | جَبْرِيَّةٌ · جَبْرِيُّونَ | رَفَضَ الْمُعْتَزِلَةُ الْفِكْرَ الْجَبْرِيَّ. | Les Muʿtazilites rejetaient la pensée déterministe.
 ar:pensee:mutaammil | مُتَأَمِّلٌ | méditatif, pensif | adj | C2 | mutaʾammil | مُتَأَمِّلَةٌ · مُتَأَمِّلُونَ | جَلَسَ الشَّيْخُ مُتَأَمِّلًا فِي مَلَكُوتِ اللّٰهِ. | Le cheikh s'est assis, méditatif, songeant au royaume de Dieu.
 ar:pensee:munajjim | مُنَجِّمٌ | astrologue | n | C2 | munajjim | مُنَجِّمُونَ | سَأَلَ الْمَلِكُ الْمُنَجِّمَ عَنْ طَالِعِهِ. | Le roi a interrogé l'astrologue sur son horoscope.
-ar:pensee:tanjimi | تَنْجِيمِيٌّ | astrologique | adj | C2 | tanjīmī | تَنْجِيمِيَّةٌ · تَنْجِيمِيُّونَ | لَا أُصَدِّقُ التَّوَقُّعَاتِ التَّنْجِيمِيَّةَ. | Je ne crois pas aux prédictions astrologiques.
-ar:pensee:ruh-al-asr | رُوحُ الْعَصْرِ | air du temps, esprit de l'époque | expr | C2 | rūḥ al-ʿaṣr | - | يَعْكِسُ هٰذَا الْكِتَابُ رُوحَ الْعَصْرِ. | Ce livre reflète l'esprit de l'époque.
-ar:pensee:nazariyyat-al-khalq | نَظَرِيَّةُ الْخَلْقِ | créationnisme, théorie de la création | expr | C2 | naẓariyyat al-khalq | - | نَاقَشَ الطُّلَّابُ نَظَرِيَّةَ الْخَلْقِ وَنَظَرِيَّةَ التَّطَوُّرِ. | Les étudiants ont discuté le créationnisme et la théorie de l'évolution.
-ar:pensee:idraki | إِدْرَاكِيٌّ | perceptif, cognitif | adj | C2 | idrākī | إِدْرَاكِيَّةٌ · إِدْرَاكِيُّونَ | تَنْمُو الْقُدْرَةُ الْإِدْرَاكِيَّةُ عِنْدَ الطِّفْلِ مَعَ الْعُمْرِ. | La capacité perceptive de l'enfant se développe avec l'âge.
-ar:pensee:istiqrai | اِسْتِقْرَائِيٌّ | inductif | adj | C2 | istiqrāʾī | اِسْتِقْرَائِيَّةٌ · اِسْتِقْرَائِيُّونَ | الْمَنْهَجُ الِاسْتِقْرَائِيُّ يَبْدَأُ بِالْمُلَاحَظَةِ. | La méthode inductive commence par l'observation.
+ar:pensee:tanjimi | تَنْجِيمِيٌّ | astrologique | adj | C2 | tanjīmī | تَنْجِيمِيَّةٌ | لَا أُصَدِّقُ التَّوَقُّعَاتِ التَّنْجِيمِيَّةَ. | Je ne crois pas aux prédictions astrologiques.
+ar:pensee:ruh-al-asr | رُوحُ الْعَصْرِ | air du temps, esprit de l'époque | n | C2 | rūḥ al-ʿaṣr | - | يَعْكِسُ هٰذَا الْكِتَابُ رُوحَ الْعَصْرِ. | Ce livre reflète l'esprit de l'époque.
+ar:pensee:nazariyyat-al-khalq | نَظَرِيَّةُ الْخَلْقِ | créationnisme, théorie de la création | n | C2 | naẓariyyat al-khalq | - | نَاقَشَ الطُّلَّابُ نَظَرِيَّةَ الْخَلْقِ وَنَظَرِيَّةَ التَّطَوُّرِ. | Les étudiants ont discuté le créationnisme et la théorie de l'évolution.
+ar:pensee:idraki | إِدْرَاكِيٌّ | perceptif, cognitif | adj | C2 | idrākī | إِدْرَاكِيَّةٌ | تَنْمُو الْقُدْرَةُ الْإِدْرَاكِيَّةُ عِنْدَ الطِّفْلِ مَعَ الْعُمْرِ. | La capacité perceptive de l'enfant se développe avec l'âge.
+ar:pensee:istiqrai | اِسْتِقْرَائِيٌّ | inductif | adj | C2 | istiqrāʾī | اِسْتِقْرَائِيَّةٌ | الْمَنْهَجُ الِاسْتِقْرَائِيُّ يَبْدَأُ بِالْمُلَاحَظَةِ. | La méthode inductive commence par l'observation.
 ar:pensee:wadaa-musallama | وَضَعَ مُسَلَّمَةً | postuler | expr | C2 | waḍaʿa musallama | - | وَضَعَ عَالِمُ الرِّيَاضِيَّاتِ مُسَلَّمَةً جَدِيدَةً لِلنَّظَرِيَّةِ. | Le mathématicien a posé un nouveau postulat pour la théorie.
-ar:pensee:mumawwah | مُمَوَّهٌ | spécieux, trompeur | adj | C2 | mumawwah | مُمَوَّهَةٌ · مُمَوَّهُونَ | سَاقَ الْخَطِيبُ حُجَّةً مُمَوَّهَةً لِيُقْنِعَ النَّاسَ. | L'orateur a avancé un argument spécieux pour convaincre les gens.
+ar:pensee:mumawwah | مُمَوَّهٌ | spécieux, trompeur | adj | C2 | mumawwah | مُمَوَّهَةٌ | سَاقَ الْخَطِيبُ حُجَّةً مُمَوَّهَةً لِيُقْنِعَ النَّاسَ. | L'orateur a avancé un argument spécieux pour convaincre les gens.
 ar:pensee:natija-hatmiyya | نَتِيجَةٌ حَتْمِيَّةٌ | conséquence inévitable, corollaire | n | C2 | natīja ḥatmiyya | نَتَائِجُ حَتْمِيَّةٌ | الْفَقْرُ نَتِيجَةٌ حَتْمِيَّةٌ لِلْبَطَالَةِ الطَّوِيلَةِ. | La pauvreté est la conséquence inévitable d'un long chômage.
 ar:pensee:takhmin | تَخْمِينٌ | conjecture, supposition, estimation | n | C2 | takhmīn | تَخْمِينَاتٌ | كَلَامُهُ تَخْمِينٌ لَا دَلِيلَ عَلَيْهِ. | Ses propos sont une conjecture sans preuve.
 ar:pensee:iftirad-musbaq | اِفْتِرَاضٌ مُسْبَقٌ | présupposé | n | C2 | iftirāḍ musbaq | اِفْتِرَاضَاتٌ مُسْبَقَةٌ | يَقُومُ بَحْثُهُ عَلَى اِفْتِرَاضٍ مُسْبَقٍ خَاطِئٍ. | Sa recherche repose sur un présupposé erroné.

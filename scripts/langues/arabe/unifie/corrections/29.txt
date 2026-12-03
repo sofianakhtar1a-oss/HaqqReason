@@ -1,0 +1,18 @@
+# l'alif de liaison de اِحْتِيَاطِيٌّ doit porter sa kasra (sinon la voix ne sait pas la prononcer), comme dans اِقْتِصَادِيٌّ
+ar:voyage:itar-ihtiyatiyy | ar | إِطَارٌ اِحْتِيَاطِيٌّ
+ar:voyage:itar-ihtiyatiyy | formes | إِطَارَاتٌ اِحْتِيَاطِيَّةٌ
+# كُرْسِيُّ الشَّاطِئِ est la chaise de plage ; le transat est سَرِيرُ التَّشَمُّسِ
+ar:voyage:kursi-ash-shati | fr | chaise de plage
+# سِيَاحِيٌّ dit d'une chose (touristique) : pas de pluriel humain en -ūna
+ar:voyage:siyahi | formes | سِيَاحِيَّةٌ
+# قَارِبٌ est le bateau en général, la barque en est un cas
+ar:frequence:qarib | fr | barque, bateau
+# رُكُوبٌ est le fait de monter (sur un véhicule, un animal) ; l'exemple parle de vélo
+ar:frequence:rukub | fr | fait de monter (à vélo, à cheval, dans un véhicule)
+ar:frequence:rukub | exFr | Il est interdit de faire du vélo dans le jardin.
+# شَغَفٌ est la passion, le goût vif, pas une simple envie
+ar:voyage:shaghaf-bi-as-safar | fr | passion du voyage, goût du voyage
+# مِفْتَاحٌ عَنْ بُعْدٍ est la clé à distance (clé télécommandée), pas la télécommande seule
+ar:voyage:miftah-an-bud | fr | clé à distance, clé télécommandée
+# sens redondants dans le champ
+ar:voyage:baid-al-mada | fr | de longue distance, de longue portée ; aux conséquences lointaines

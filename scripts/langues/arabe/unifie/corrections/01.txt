@@ -1,0 +1,125 @@
+# La translittération doit suivre les harakat : إِنْتَرْنِتِ se lit intarnit
+ar:achats:abra-al-intirnit | api | ʿabra al-intarnit
+# idem
+ar:achats:talaba-abra-l-intirnit | api | ṭalaba ʿabra l-intarnit
+# idem
+ar:achats:ishtara-abra-l-intirnit | api | ishtarā ʿabra l-intarnit
+# idem
+ar:achats:taqyim-abra-l-intirnit | api | taqyīm ʿabra l-intarnit
+# idem
+ar:achats:tasawwuq-abra-al-intirnit | api | tasawwuq ʿabra al-intarnit
+# الْخُضَرَ n'est pas un mot usuel : le légume se dit الْخُضَارُ
+ar:frequence:mahall | exAr | يَبِيعُ أَبِي الْخُضَارَ فِي مَحَلٍّ صَغِيرٍ.
+# سَدَادٌ est un nom : « paiement des factures »
+ar:achats:sadad-al-fawatir | fr | paiement des factures, règlement des factures
+# sens redondant et confus
+ar:achats:wajiha | fr | vitrine, devanture ; façade
+# adjectif de choses : pas de pluriel humain ; sens organique ajouté
+ar:achats:udwi | formes | عُضْوِيَّةٌ
+ar:achats:udwi | fr | biologique, bio ; organique
+# voyelles de إِلِكْتْرُونِيّ (le ت porte un soukoun) ; harakat de l'exemple alignées
+ar:achats:masrif-ilikturuni | ar | مَصْرِفٌ إِلِكْتْرُونِيٌّ
+ar:achats:masrif-ilikturuni | api | maṣrif iliktrūnī
+ar:achats:masrif-ilikturuni | exAr | أَفْتَحُ حِسَابِي فِي مَصْرِفٍ إِلِكْتْرُونِيٍّ.
+# locution prépositionnelle, pas un adverbe
+ar:achats:bi-shik | nature | expr
+# رَوَاجٌ : succès commercial, forte demande ; « circulation » est un faux sens
+ar:frequence:rawaj | fr | succès commercial, forte demande ; cours, circulation (des marchandises)
+# adjectif de choses : pas de pluriel humain
+ar:achats:tarwiji | formes | تَرْوِيجِيَّةٌ
+# l'exemple parle d'un seul achat
+ar:achats:ash-shira-al-qahri | fr | achat compulsif
+# خُضَرًا : forme fautive
+ar:achats:mahalli-al-masdar | exAr | أَشْتَرِي خُضَارًا مَحَلِّيَّ الْمَصْدَرِ.
+# translittération : bi-l-mazād (article assimilé)
+ar:achats:baa-bi-al-mazad | api | bāʿa bil-mazād
+# alif de liaison sans kasra dans l'exemple
+ar:achats:hilya-rakhisa | exAr | اِشْتَرَتِ الْبِنْتُ حِلْيَةً رَخِيصَةً مِنَ السُّوقِ.
+# adjectifs de choses : pas de pluriel humain en ‑ūna
+ar:frequence:mumkin | formes | مُمْكِنَةٌ
+ar:frequence:daruri | formes | ضَرُورِيَّةٌ
+ar:frequence:ijabi | formes | إِيجَابِيَّةٌ
+ar:frequence:mubashir | formes | مُبَاشِرَةٌ
+ar:frequence:murtafi | formes | مُرْتَفِعَةٌ
+ar:frequence:mutatawwir | formes | مُتَطَوِّرَةٌ
+ar:frequence:mutaalliq | formes | مُتَعَلِّقَةٌ
+ar:frequence:muhaddad | formes | مُحَدَّدَةٌ
+ar:frequence:mushtarak | formes | مُشْتَرَكَةٌ
+# adjectifs de choses : pas de pluriel humain en ‑ūna
+ar:achats:fakhir | formes | فَاخِرَةٌ
+ar:achats:bahiz | formes | بَاهِظَةٌ
+# adjectifs de choses : pas de pluriel humain en ‑ūna
+ar:travail:muhimm | formes | مُهِمَّةٌ
+ar:frequence:shakhsi | formes | شَخْصِيَّةٌ
+ar:frequence:haqiqi | formes | حَقِيقِيَّةٌ
+ar:frequence:mutaaddid | formes | مُتَعَدِّدَةٌ
+ar:frequence:munasib | formes | مُنَاسِبَةٌ
+ar:frequence:matlub | formes | مَطْلُوبَةٌ
+ar:frequence:mufid | formes | مُفِيدَةٌ
+ar:frequence:salbi | formes | سَلْبِيَّةٌ
+ar:frequence:mutawaqqa | formes | مُتَوَقَّعَةٌ
+ar:frequence:mutanawwi | formes | مُتَنَوِّعَةٌ
+ar:frequence:mutazayid | formes | مُتَزَايِدَةٌ
+ar:frequence:muttasil | formes | مُتَّصِلَةٌ
+ar:frequence:munkhafid | formes | مُنْخَفِضَةٌ
+ar:frequence:muntashir | formes | مُنْتَشِرَةٌ
+# « personne nommée » n'est pas un sens de l'adjectif ; formes de choses
+ar:frequence:muayyan | fr | déterminé, précis ; nommé, désigné
+ar:frequence:muayyan | formes | مُعَيَّنَةٌ
+# adjectifs de choses : pas de pluriel humain en ‑ūna
+ar:frequence:muqtarah | formes | مُقْتَرَحَةٌ
+ar:frequence:mutaghayyir | formes | مُتَغَيِّرَةٌ
+ar:frequence:mutawaffir | formes | مُتَوَفِّرَةٌ
+ar:frequence:murakkab | formes | مُرَكَّبَةٌ
+ar:frequence:mutawwar | formes | مُطَوَّرَةٌ
+ar:frequence:muaqqad | formes | مُعَقَّدَةٌ
+ar:frequence:mufaddal | formes | مُفَضَّلَةٌ
+ar:frequence:mukaththaf | formes | مُكَثَّفَةٌ
+ar:frequence:muaththir | formes | مُؤَثِّرَةٌ
+ar:frequence:shamil | formes | شَامِلَةٌ
+ar:adjectifs:fazi | formes | فَظِيعَةٌ
+ar:adjectifs:murib-2 | formes | مُرْعِبَةٌ
+ar:frequence:maqbul | formes | مَقْبُولَةٌ
+ar:frequence:murih | formes | مُرِيحَةٌ
+ar:frequence:muzij | formes | مُزْعِجَةٌ
+# pluriel absent ou mal noté (« · - »)
+ar:frequence:ajib | formes | عَجِيبَةٌ
+# le hadith « hasan » est de rang « bon » (sens usuel de l'adjectif en premier)
+ar:frequence:hasan | fr | bon, beau ; hasan (hadith de rang « bon »)
+# adjectifs de choses : pas de pluriel humain en ‑ūna
+ar:frequence:mushriq | formes | مُشْرِقَةٌ
+ar:frequence:muzlim | formes | مُظْلِمَةٌ
+ar:frequence:ijbari | formes | إِجْبَارِيَّةٌ
+ar:frequence:ikhtiyari | formes | اِخْتِيَارِيَّةٌ
+ar:frequence:tilqai | formes | تِلْقَائِيَّةٌ
+ar:frequence:yadawi | formes | يَدَوِيَّةٌ
+ar:frequence:wirathi | formes | وِرَاثِيَّةٌ
+ar:frequence:mithali | formes | مِثَالِيَّةٌ
+ar:frequence:khayali | formes | خَيَالِيَّةٌ
+ar:frequence:shafahi | formes | شَفَهِيَّةٌ
+ar:frequence:kitabi | formes | كِتَابِيَّةٌ
+ar:frequence:muwazin | formes | مُوَازِيَةٌ
+ar:frequence:mutawazin | formes | مُتَوَازِنَةٌ
+ar:frequence:mutashabih | formes | مُتَشَابِهَةٌ
+ar:frequence:mutaqarib | formes | مُتَقَارِبَةٌ
+ar:frequence:mutasaid | formes | مُتَصَاعِدَةٌ
+ar:frequence:murattab | formes | مُرَتَّبَةٌ
+ar:frequence:musallam | formes | مُسَلَّمَةٌ
+ar:frequence:mustana | formes | مُصْطَنَعَةٌ
+ar:frequence:mutabiq | formes | مُطَابِقَةٌ
+ar:frequence:muqni | formes | مُقْنِعَةٌ
+ar:frequence:mulihh | formes | مُلِحَّةٌ
+ar:frequence:muwahhad | formes | مُوَحَّدَةٌ
+ar:frequence:hasim | formes | حَاسِمَةٌ
+ar:frequence:hayawiyy | formes | حَيَوِيَّةٌ
+ar:frequence:tamm | formes | تَامَّةٌ
+ar:frequence:thabit | formes | ثَابِتَةٌ
+ar:frequence:zaid | formes | زَائِدَةٌ
+ar:frequence:safin | formes | صَافِيَةٌ
+ar:frequence:ghamid | formes | غَامِضَةٌ
+ar:frequence:naqis | formes | نَاقِصَةٌ
+ar:frequence:darr | formes | ضَارَّةٌ
+ar:frequence:nafi | formes | نَافِعَةٌ
+ar:frequence:naim | formes | نَاعِمَةٌ
+ar:frequence:ashwai | formes | عَشْوَائِيَّةٌ
+

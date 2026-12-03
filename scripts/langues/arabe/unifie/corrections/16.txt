@@ -1,0 +1,66 @@
+# internet se dit ʾintirnit (إِنْتِرْنِت), avec kasra sous le tāʾ ; la translittération et les harakat doivent concorder
+ar:medias:tasaffaha-al-intirnit | ar | تَصَفَّحَ الْإِنْتِرْنِتَ
+ar:medias:tasaffaha-al-intirnit | exAr | تَصَفَّحَ الْوَلَدُ الْإِنْتِرْنِتَ بَعْدَ الدَّرْسِ.
+# internet se dit ʾintirnit (إِنْتِرْنِت), avec kasra sous le tāʾ ; la translittération et les harakat doivent concorder
+ar:medias:al-intarnit | ar | الْإِنْتِرْنِتُ
+ar:medias:al-intarnit | api | al-intirnit
+ar:medias:al-intarnit | exAr | أَبْحَثُ عَنْ مَعْلُومَاتٍ عَلَى الْإِنْتِرْنِتِ.
+# internet se dit ʾintirnit (إِنْتِرْنِت), avec kasra sous le tāʾ ; la translittération et les harakat doivent concorder
+ar:medias:ghayr-muttasil-bil-intarnit | ar | غَيْرُ مُتَّصِلٍ بِالْإِنْتِرْنِتِ
+ar:medias:ghayr-muttasil-bil-intarnit | api | ghayr muttaṣil bil-intirnit
+ar:medias:ghayr-muttasil-bil-intarnit | formes | غَيْرُ مُتَّصِلَةٍ بِالْإِنْتِرْنِتِ
+ar:medias:ghayr-muttasil-bil-intarnit | exAr | أَصْبَحَ الْحَاسُوبُ غَيْرَ مُتَّصِلٍ بِالْإِنْتِرْنِتِ.
+# internet se dit ʾintirnit (إِنْتِرْنِت), avec kasra sous le tāʾ ; la translittération et les harakat doivent concorder
+ar:medias:nadwa-abra-al-intirnit | ar | نَدْوَةٌ عَبْرَ الْإِنْتِرْنِتِ
+ar:medias:nadwa-abra-al-intirnit | exAr | حَضَرْتُ نَدْوَةً عَبْرَ الْإِنْتِرْنِتِ عَنِ الصِّحَّةِ.
+# la translittération omet le ḍamma du kāf-tāʾ : les harakat (إِلِكْتُرُونِيّ) se lisent ilikturūnī
+ar:medias:unwan-al-barid-al-iliktruni | api | ʿunwān al-barīd al-ilikturūnī
+# la translittération omet le ḍamma du kāf-tāʾ : les harakat (إِلِكْتُرُونِيّ) se lisent ilikturūnī
+ar:medias:safha-iliktruniyya | api | ṣafḥa ilikturūniyya
+# la translittération omet le ḍamma du kāf-tāʾ : les harakat (إِلِكْتُرُونِيّ) se lisent ilikturūnī
+ar:medias:kitab-iliktruni | api | kitāb ilikturūnī
+# la translittération omet le ḍamma du kāf-tāʾ : les harakat (إِلِكْتُرُونِيّ) se lisent ilikturūnī
+ar:medias:mawqi-iliktruni | api | mawqiʿ ilikturūnī
+# la translittération omet le ḍamma du kāf-tāʾ : les harakat (إِلِكْتُرُونِيّ) se lisent ilikturūnī
+ar:medias:tasaffaha-baridah-al-iliktruni | api | taṣaffaḥa barīdah al-ilikturūnī
+# la translittération omet le ḍamma du kāf-tāʾ : les harakat (إِلِكْتُرُونِيّ) se lisent ilikturūnī
+ar:medias:nuskha-iliktruniyya | api | nuskha ilikturūniyya
+# la translittération omet le ḍamma du kāf-tāʾ : les harakat (إِلِكْتُرُونِيّ) se lisent ilikturūnī
+ar:medias:tanammur-iliktruni | api | tanammur ilikturūnī
+# adjectif de choses : pas de pluriel humain en -ūna
+ar:manger-boire:kuhuli | formes | كُحُولِيَّةٌ
+# adjectif de choses : pas de pluriel humain en -ūna
+ar:manger-boire:ushbi | formes | عُشْبِيَّةٌ
+# adjectif de choses : pas de pluriel humain en -ūna
+ar:manger-boire:muqarmish | formes | مُقَرْمِشَةٌ
+# adjectif de choses : pas de pluriel humain en -ūna
+ar:manger-boire:mujaffaf | formes | مُجَفَّفَةٌ
+# adjectif de choses : pas de pluriel humain en -ūna
+ar:manger-boire:ghidhai | formes | غِذَائِيَّةٌ
+# adjectif de choses : pas de pluriel humain en -ūna
+ar:manger-boire:matbakhi | formes | مَطْبَخِيَّةٌ
+# raqmī est un adjectif de choses : pas de pluriel humain en -ūna
+ar:medias:raqmi | formes | رَقْمِيَّةٌ
+# رَشَّةٌ : une pincée / un saupoudrage ; « pointe saupoudrée » est maladroit
+ar:manger-boire:rashsha-2 | fr | pincée, soupçon (saupoudré)
+# لَحِيمٌ : charnu, bien en chair ; « substantiel » n'est pas un sens attesté
+ar:manger-boire:lahim | fr | charnu, bien en chair
+# la traduction rend الدَّجَاجَةَ par « la poule » ; « le poulet » est plus naturel en cuisine
+ar:manger-boire:hasha | exFr | La mère a farci le poulet de riz.
+# أَكَلَ قَلِيلًا = manger peu ; l'idiome français vient en second
+ar:manger-boire:akala-qalila | fr | manger peu, manger comme un moineau
+# إِرْسَالُ رِسَالَةٍ بِالْبَرِيدِ = envoyer une lettre par la poste (« poster » est un verbe, pas ce syntagme)
+ar:medias:irsal-risala-bi-l-barid | fr | envoyer une lettre par la poste
+# طَازِجًا : le zāy porte une kasra (ṭāzij)
+ar:manger-boire:inab-ath-thalab | exAr | يُؤْكَلُ عِنَبُ الثَّعْلَبِ طَازِجًا أَوْ مُرَبًّى.
+# lard fumé / bacon : la traduction de l'exemple doit dire bacon, comme le sens principal
+ar:manger-boire:lahm-khinzir-muqaddad | exFr | Le musulman ne mange pas de bacon.
+# الْحَسَاسِيَّة (sans chadda sur le sīn) est la forme usuelle, comme dans les autres fiches du lot
+ar:manger-boire:musabbib-al-hassasiyya | ar | مُسَبِّبُ الْحَسَاسِيَّةِ
+ar:manger-boire:musabbib-al-hassasiyya | api | musabbib al-ḥasāsiyya
+ar:manger-boire:musabbib-al-hassasiyya | formes | مُسَبِّبَاتُ الْحَسَاسِيَّةِ
+ar:manger-boire:musabbib-al-hassasiyya | exAr | تَجِدُ مُسَبِّبَاتِ الْحَسَاسِيَّةِ مَكْتُوبَةً عَلَى الْعُلْبَةِ.
+# غ se translittère gh : « jinsing » se lirait avec g dur ; les harakat donnent jinsingh
+ar:manger-boire:jinsing | api | jinsingh
+# espacement : la préposition bi- se joint par un trait d'union
+ar:manger-boire:aadda-bi-sura | api | aʿadda bi-surʿa

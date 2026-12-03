@@ -1,0 +1,38 @@
+# أُسْتُرَالِيٌّ : la voix lit « usturālī » (voyelle brève après la sīn), la translittération doit la noter
+ar:presentation:ustrali | api | usturālī
+# مُلَاءَمَةٌ = adéquation, convenance, adaptation (la pertinence se dit صِلَةٌ / وَجَاهَةٌ) ; exemple rendu plus naturel
+ar:pensee:mulaama | fr | adéquation, convenance, adaptation
+ar:pensee:mulaama | exAr | نَاقَشَ الْمُهَنْدِسُونَ مُلَاءَمَةَ الْمَوَادِّ لِلْمَشْرُوعِ.
+ar:pensee:mulaama | exFr | Les ingénieurs ont discuté de l'adéquation des matériaux au projet.
+# جَمَّلَ الْحَقِيقَةَ = enjoliver, embellir la vérité (« édulcorer » est un autre sens) ; cohérent avec l'exemple
+ar:pensee:jammala-al-haqiqa | fr | enjoliver, embellir (la vérité)
+# جَوْهَر = aussi essence (sens de l'exemple)
+ar:frequence:jawhar | fr | substance, essence, joyau
+# phrase plus claire en français
+ar:frequence:jihad | exFr | La lutte contre soi-même est plus difficile que toute autre lutte.
+# adjectifs de choses : pas de pluriel humain en -ūna
+ar:pensee:mantiqi | formes | مَنْطِقِيَّةٌ
+ar:pensee:mutanaqid | formes | مُتَنَاقِضَةٌ
+ar:pensee:mawdui | formes | مَوْضُوعِيَّةٌ
+ar:pensee:muttasiq | formes | مُتَّسِقَةٌ
+ar:pensee:badihi | formes | بَدِيهِيَّةٌ
+ar:pensee:mujarrad | formes | مُجَرَّدَةٌ
+ar:pensee:mafahimi | formes | مَفَاهِيمِيَّةٌ
+ar:pensee:sababi | formes | سَبَبِيَّةٌ
+ar:pensee:mughalit | formes | مُغَالِطَةٌ
+ar:pensee:muhayith | formes | مُحَايِثَةٌ
+ar:pensee:tanjimi | formes | تَنْجِيمِيَّةٌ
+ar:pensee:idraki | formes | إِدْرَاكِيَّةٌ
+ar:pensee:istiqrai | formes | اِسْتِقْرَائِيَّةٌ
+ar:pensee:mumawwah | formes | مُمَوَّهَةٌ
+ar:pensee:ibistimuluji | formes | إِبِسْتِمُولُوجِيَّةٌ
+ar:pensee:untuluji | formes | أُنْطُولُوجِيَّةٌ
+ar:pensee:miyari | formes | مِعْيَارِيَّةٌ
+ar:frequence:islami | formes | إِسْلَامِيَّةٌ
+ar:frequence:shari | formes | شَرْعِيَّةٌ
+# groupes nominaux, pas des expressions
+ar:pensee:ilm-al-akhira | nature | n
+ar:pensee:ad-difa-an-ad-din | nature | n
+ar:pensee:husn-at-tadbir | nature | n
+ar:pensee:nazariyyat-al-khalq | nature | n
+ar:pensee:ruh-al-asr | nature | n

@@ -1,0 +1,18 @@
+# أَلَمَّ بِـ au sens de « connaître » : avoir une connaissance générale, non « maîtriser »
+ar:frequence:alamma | fr | survenir, frapper ; connaître dans les grandes lignes
+# عَاوَدَ الِاتِّصَالَ بِهِ = tenter de le joindre de nouveau ; « rappelé » suppose un appel précédent de sa part
+ar:verbes-plus:awada | exFr | J'ai de nouveau essayé de le joindre dans la soirée.
+# أَجَّلَ الْقَرَارَ إِلَى الصَّبَاحِ = reporter la décision au matin ; « laisser passer la nuit » est une paraphrase idiomatique, pas la traduction
+ar:verbes-plus:ajjala-al-qarar-ila-as-sabah | fr | reporter la décision au matin
+ar:verbes-plus:ajjala-al-qarar-ila-as-sabah | exFr | Le directeur a reporté la décision au lendemain matin.
+# convention du site : fatha sur le tāʾ de الْإِنْتَرْنَت
+ar:verbes-plus:ahdatha-thawra | exAr | أَحْدَثَ الْإِنْتَرْنَتُ ثَوْرَةً فِي التَّوَاصُلِ.
+# « perfectionner » était répété
+ar:frequence:saqala | fr | polir ; affiner, perfectionner (ses compétences)
+# شَبَّكَ = entrelacer (شَبَّكَ أَصَابِعَهُ), non « emmêler »
+ar:verbes-plus:shabbaka | fr | entrelacer, enchevêtrer
+ar:verbes-plus:shabbaka | exFr | L'enfant a entrelacé les fils entre ses doigts.
+# تَفَجَّرَ : sens premier « exploser »
+ar:verbes-plus:tafajjara | fr | exploser ; jaillir, gicler
+# هَذْرَمَ : dhāl sukūn, donc hadhrama (et non hadharama)
+ar:verbes-plus:hadharama | api | hadhrama

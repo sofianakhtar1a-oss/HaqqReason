@@ -1,0 +1,27 @@
+# حُكْمٌ بِالسَّجْنِ : l'imprisonnement (action) se dit سَجْنٌ (sajn), pas سِجْنٌ (la prison, lieu) ; la translittération disait sijn
+ar:droit:hukm-bi-s-sijn | api | ḥukm bi-s-sajn
+# الزِّيّ est prononcé ziyy (chadda sur le yā'), pas « zī » ; seule la nisba finale s'écrit -ī
+ar:droit:bi-az-ziyy-al-madani | api | bi-z-ziyy al-madanī
+# إِلِكْتُرُونِيٌّ : les harakat donnaient « ilikturūniyy » (ta et ra tous deux vocalisés) ; on met une voyelle d'appui unique, comme la translittération le suggère
+ar:droit:siwar-iliktruni | ar | سِوَارٌ إِلِكْتِرُونِيٌّ
+ar:droit:siwar-iliktruni | api | siwār iliktirūnī
+ar:droit:siwar-iliktruni | formes | أَسْوِرَةٌ إِلِكْتِرُونِيَّةٌ
+ar:droit:siwar-iliktruni | exAr | يَلْبَسُ الْمُفْرَجُ عَنْهُ سِوَارًا إِلِكْتِرُونِيًّا.
+# مُنْحَنٍ (nom défectif indéfini) : à la pause « munḥan », comme زَاهٍ = zāh ; pluriel humain -ūna inadapté pour une route
+ar:frequence:munhani | api | munḥan
+ar:frequence:munhani | formes | مُنْحَنِيَةٌ
+# pluriels humains en -ūna inadaptés pour des adjectifs de choses
+ar:couleurs:fatih | formes | فَاتِحَةٌ
+ar:couleurs:ghamiq | formes | غَامِقَةٌ
+ar:couleurs:mulawwan | formes | مُلَوَّنَةٌ
+ar:frequence:mukhattat | formes | مُخَطَّطَةٌ
+ar:frequence:mustadir | formes | مُسْتَدِيرَةٌ
+ar:frequence:bahit | formes | بَاهِتَةٌ
+# دِرْعٌ est l'armure/cuirasse (le bouclier se dit تُرْسٌ)
+ar:frequence:dir | fr | cuirasse, armure, cotte de mailles
+# le client d'un avocat se dit مُوَكِّلٌ ; زَبُون est familier
+ar:frequence:niyaba | exAr | تَكَلَّمَ الْمُحَامِي بِالنِّيَابَةِ عَنْ مُوَكِّلِهِ.
+# alif de liaison non vocalisé dans l'exemple
+ar:frequence:istinaf | exAr | قَدَّمَ الْمُحَامِي اِسْتِئْنَافًا ضِدَّ الْحُكْمِ.
+# la fiche donnait « amende ou infraction » : le mot est l'infraction (la contravention)
+ar:droit:mukhalafa-as-sura | fr | contravention pour excès de vitesse

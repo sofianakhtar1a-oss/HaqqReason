@@ -1,0 +1,29 @@
+# translittération : مُرُونَةٌ se lit murūna (ū long)
+ar:sport:muruna | api | murūna
+# قَطْعُ : le ṭāʾ est emphatique
+ar:sport:qat-al-kura | api | qaṭʿ al-kura
+# اِبْنِي : alif de liaison sans kasra dans l'exemple
+ar:sport:at-tazalluj-ala-al-lawh | exAr | يَتَعَلَّمُ اِبْنِي التَّزَلُّجَ عَلَى اللَّوْحِ.
+# idem : اِبْنِي
+ar:temps:arafa-al-waqt | exAr | يَعْرِفُ اِبْنِي الْوَقْتَ مِنَ السَّاعَةِ.
+# alif de liaison de اِنْقِضَاء sans kasra dans l'exemple
+ar:temps:inqida | exAr | اِنْتَظَرْنَا اِنْقِضَاءَ الْمُهْلَةِ.
+# alif de liaison de اِسْمِي sans kasra dans l'exemple
+ar:travail:maktab-at-tashghil | exAr | سَجَّلْتُ اِسْمِي فِي مَكْتَبِ التَّشْغِيلِ.
+# alif de liaison de اِجْتِمَاع sans kasra dans l'exemple
+ar:travail:ijtima-al-muwazzafin | exAr | يُعْقَدُ اِجْتِمَاعُ الْمُوَظَّفِينَ كُلَّ أُسْبُوعٍ.
+# idem : اِجْتِمَاعٍ
+ar:frequence:niqaba | exAr | دَعَتِ النِّقَابَةُ الْعُمَّالَ إِلَى اِجْتِمَاعٍ.
+# alif de liaison de اِتِّصَال sans kasra (mot, formes, exemple)
+ar:travail:markaz-ittisal | ar | مَرْكَزُ اِتِّصَالٍ
+ar:travail:markaz-ittisal | formes | مَرَاكِزُ اِتِّصَالٍ
+ar:travail:markaz-ittisal | exAr | تَعْمَلُ سَلْمَى فِي مَرْكَزِ اِتِّصَالٍ.
+# مِهْنِيَّةٌ : mihniyya (pas de voyelle après le hāʾ)
+ar:travail:masira-mihaniyya | api | masīra mihniyya
+ar:travail:masar-mihaniyy | api | masār mihnī
+# الْأُبُوَّةِ : ubuwwa (damma sur le bāʾ, wāw doublé)
+ar:travail:ijazat-al-ubuwa | api | ijāzat al-ubuwwa
+# l'exemple employait le nom (qualification) alors que la fiche est l'adjectif « qualifié »
+ar:frequence:muahhal | formes | مُؤَهَّلَةٌ · مُؤَهَّلُونَ
+ar:frequence:muahhal | exAr | الْمُوَظَّفُ مُؤَهَّلٌ لِهٰذَا الْمَنْصِبِ.
+ar:frequence:muahhal | exFr | L'employé est qualifié pour ce poste.

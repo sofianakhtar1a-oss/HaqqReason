@@ -1,0 +1,30 @@
+# tanwīn fatḥ final omis dans la translittération (convention du lot : -ā)
+ar:frequence:sirr-en | api | sirrā
+# idem
+ar:frequence:amd | api | ʿamdā
+# idem
+ar:frequence:alan | api | ʿalanā
+# idem
+ar:frequence:jahr | api | jahrā
+# idem : terminaison -iyyā omise
+ar:frequence:tilqaiyy | api | tilqāʾiyyā
+# après « فيما عدا » (ما عدا), le complément est à l'accusatif
+ar:liaison:fima-ada | exAr | أَحْضَرَ كُلَّ شَيْءٍ فِيمَا عَدَا الْخُبْزَ.
+# بِحِدَّةٍ = sèchement, vivement ; « brusquement » serait « فَجْأَةً »
+ar:liaison:bi-hidda | fr | sèchement, vivement
+# عَفْوِيٌّ = spontané ; sens principal à placer en premier
+ar:liaison:bi-shaklin-afwi | fr | spontanément, de manière décontractée
+ar:liaison:bi-shaklin-afwi | exFr | Nous avons parlé de façon spontanée.
+# الْحَلْوَى = sucrerie, dessert (pas « gâteau », qui est كَعْكَة)
+ar:liaison:khasisa | exFr | Ma mère a préparé ce dessert spécialement pour toi.
+# idem
+ar:liaison:bi-shakl-mughr | exFr | Les sucreries étaient présentées de façon alléchante.
+# نَزَق = emportement, impétuosité
+ar:liaison:bi-nazaq | fr | avec emportement, avec irritation
+ar:liaison:bi-nazaq | exFr | Il nous a répondu avec emportement.
+# بِلَا عَنَاءٍ = sans peine (sens principal) ; « haut la main » en second
+ar:liaison:bi-la-ana | fr | sans peine, haut la main
+# « crûment » ne traduit pas بِلَا مُوَارَبَةٍ (sans détour, sans faux-fuyant)
+ar:liaison:bi-la-muwaraba | fr | sans détour, franchement
+# مَعَ مَجْرَى النَّهْرِ = dans le sens du courant (sens principal)
+ar:liaison:ma-majra-an-nahr | fr | dans le sens du courant, en aval

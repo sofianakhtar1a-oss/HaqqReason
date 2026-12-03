@@ -285,7 +285,7 @@ ar:metiers:zajjaj | زَجَّاجٌ | vitrier | n | C2 | zajjāj | زَجَّا
 ar:metiers:rassam-kharait | رَسَّامُ خَرَائِطَ | cartographe | n | C2 | rassām kharāʾiṭ | - | رَسَمَ رَسَّامُ الْخَرَائِطِ حُدُودَ الْمِنْطَقَةِ بِدِقَّةٍ. | Le cartographe a dessiné les limites de la région avec précision.
 ar:metiers:tila-asasi | طِلَاءٌ أَسَاسِيٌّ | apprêt, peinture de base | n | C2 | ṭilāʾ asāsī | - | يُوضَعُ الطِّلَاءُ الْأَسَاسِيُّ قَبْلَ الصِّبْغِ. | On applique la sous-couche avant la peinture.
 ar:metiers:funduqi | فُنْدُقِيٌّ | hôtelier | n | C2 | funduqī | فُنْدُقِيُّونَ | يَسْتَقْبِلُ الْفُنْدُقِيُّ نُزَلَاءَهُ بِالتَّرْحِيبِ. | L'hôtelier accueille ses clients avec chaleur.
-ar:metiers:amal-al-bina | أَعْمَالُ الْبِنَاءِ | travaux de maçonnerie, maçonnerie | n | C2 | aʿmāl al-bināʾ | - | تَتَطَلَّبُ أَعْمَالُ الْبِنَاءِ صَبْرًا وَدِقَّةً. | Les travaux de maçonnerie demandent patience et précision.
+ar:metiers:amal-al-bina | أَعْمَالُ الْبِنَاءِ | travaux de construction, bâtiment | n | C2 | aʿmāl al-bināʾ | - | تَتَطَلَّبُ أَعْمَالُ الْبِنَاءِ صَبْرًا وَدِقَّةً. | Les travaux de construction demandent patience et précision.
 ar:metiers:khashab-sulb | خَشَبٌ صُلْبٌ | bois dur | n | C2 | khashab ṣulb | - | الْبَلُّوطُ خَشَبٌ صُلْبٌ يَدُومُ طَوِيلًا. | Le chêne est un bois dur qui dure longtemps.
 ar:metiers:khashab-raqaiqi | خَشَبٌ رَقَائِقِيٌّ | contreplaqué | n | C2 | khashab raqāʾiqī | - | صَنَعَ النَّجَّارُ الْخِزَانَةَ مِنَ الْخَشَبِ الرَّقَائِقِيِّ. | Le menuisier a fait l'armoire en contreplaqué.
 ar:metiers:majun | مَعْجُونٌ | mastic, pâte à reboucher | n | C2 | maʿjūn | مَعَاجِينُ | سَدَّ الْعَامِلُ الشُّقُوقَ بِالْمَعْجُونِ. | L'ouvrier a bouché les fentes avec du mastic.

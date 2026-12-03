@@ -1,0 +1,8 @@
+# هاتف متحرك est peu courant en arabe littéraire (on dit هاتف محمول) ; exemple plus naturel pour « mobile »
+ar:frequence:mutaharrik | exAr | لِهٰذِهِ الْآلَةِ أَجْزَاءٌ مُتَحَرِّكَةٌ.
+ar:frequence:mutaharrik | exFr | Cette machine a des pièces mobiles.
+# « peuplé de monde » est maladroit en français
+ar:frequence:amir-prospere | exFr | Le village était plein de monde.
+# قديم جدا = « très ancien » d'abord ; « archaïque » n'est qu'une nuance
+ar:adjectifs:qadim-jiddan | fr | très ancien, archaïque
+ar:adjectifs:qadim-jiddan | exFr | Ce mot est très ancien.

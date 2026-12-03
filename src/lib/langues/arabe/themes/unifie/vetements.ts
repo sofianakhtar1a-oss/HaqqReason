@@ -35,7 +35,7 @@ ar:vetements:mitaf | مِعْطَفٌ | manteau | n | A2 | miʿṭaf | مَعَ�
 ar:vetements:tannura | تَنُّورَةٌ | jupe | n | A2 | tannūra | تَنَانِيرُ | التَّنُّورَةُ قَصِيرَةٌ. | La jupe est courte.
 ar:vetements:abaa | عَبَاءَةٌ | abaya, ample manteau | n | A2 | ʿabāʾa | عَبَاءَاتٌ | الْعَبَاءَةُ طَوِيلَةٌ وَوَاسِعَةٌ. | L'abaya est longue et ample.
 ar:vetements:nal | نَعْلٌ | sandale, semelle | n | A2 | naʿl | نِعَالٌ | تَرَكْتُ نَعْلَيَّ أَمَامَ الْمَسْجِدِ. | J'ai laissé mes sandales devant la mosquée.
-ar:vetements:wasi | وَاسِعٌ | ample, large | adj | A2 | wāsiʿ | وَاسِعَةٌ · وَاسِعُونَ | الْعَبَاءَةُ وَاسِعَةٌ. | L'abaya est ample.
+ar:vetements:wasi | وَاسِعٌ | ample, large | adj | A2 | wāsiʿ | وَاسِعَةٌ | الْعَبَاءَةُ وَاسِعَةٌ. | L'abaya est ample.
 ar:vetements:hidha-riyadi | حِذَاءٌ رِيَاضِيٌّ | chaussure de sport, basket | n | A2 | ḥidhāʾ riyāḍī | أَحْذِيَةٌ رِيَاضِيَّةٌ | اِشْتَرَيْتُ حِذَاءً رِيَاضِيًّا جَدِيدًا. | J'ai acheté une nouvelle paire de chaussures de sport.
 ar:vetements:sutra-sufiyya | سُتْرَةٌ صُوفِيَّةٌ | pull en laine, gilet de laine | n | A2 | sutra ṣūfiyya | - | لَبِسَ الْوَلَدُ سُتْرَةً صُوفِيَّةً فِي الشِّتَاءِ. | Le garçon a mis un pull en laine en hiver.
 ar:vetements:sirwal-qasir | سِرْوَالٌ قَصِيرٌ | short | n | A2 | sirwāl qaṣīr | - | يَلْعَبُ الْأَوْلَادُ الْكُرَةَ بِسِرْوَالٍ قَصِيرٍ. | Les garçons jouent au ballon en short.
@@ -53,7 +53,7 @@ ar:vetements:haqiba-yad | حَقِيبَةُ يَدٍ | sac à main ; bagage à 
 ar:vetements:haqiba-zahr | حَقِيبَةُ ظَهْرٍ | sac à dos | n | A2 | ḥaqība ẓahr | - | يَحْمِلُ التِّلْمِيذُ حَقِيبَةَ ظَهْرٍ ثَقِيلَةً. | L'élève porte un sac à dos lourd.
 ar:vetements:qassa-ash-shar | قَصَّةُ الشَّعْرِ | coupe de cheveux | n | A2 | qaṣṣa ash-shaʿr | قَصَّاتُ الشَّعْرِ | أَعْجَبَتْنِي قَصَّةُ الشَّعْرِ الْجَدِيدَةُ. | J'ai aimé la nouvelle coupe de cheveux.
 ar:vetements:ahmar-ash-shifah | أَحْمَرُ الشِّفَاهِ | rouge à lèvres | n | A2 | aḥmar ash-shifāh | - | وَضَعَتِ الْعَرُوسُ أَحْمَرَ الشِّفَاهِ. | La mariée a mis du rouge à lèvres.
-ar:vetements:fursha-ash-shar | فُرْشَاةُ الشَّعْرِ | brosse à cheveux | n | A2 | furshā ash-shaʿr | - | اِشْتَرَيْتُ فُرْشَاةَ الشَّعْرِ مِنَ الصَّيْدَلِيَّةِ. | J'ai acheté la brosse à cheveux à la pharmacie.
+ar:vetements:fursha-ash-shar | فُرْشَاةُ الشَّعْرِ | brosse à cheveux | n | A2 | furshāt ash-shaʿr | - | اِشْتَرَيْتُ فُرْشَاةَ الشَّعْرِ مِنَ الصَّيْدَلِيَّةِ. | J'ai acheté la brosse à cheveux à la pharmacie.
 ar:vetements:mujaffif-ash-shar | مُجَفِّفُ الشَّعْرِ | sèche-cheveux | n | A2 | mujaffif ash-shaʿr | مُجَفِّفَاتُ الشَّعْرِ | اِسْتَعْمَلَتِ الْأُخْتُ مُجَفِّفَ الشَّعْرِ بَعْدَ الْحَمَّامِ. | La sœur a utilisé le sèche-cheveux après le bain.
 ar:vetements:ribat | رِبَاطٌ | lien, lacet, attache | n | A2 | ribāṭ | أَرْبِطَةٌ | رَبَطَ الطِّفْلُ رِبَاطَ حِذَائِهِ. | L'enfant a noué le lacet de sa chaussure.
 ar:vetements:mishbak-shar | مِشْبَكُ شَعْرٍ | barrette | n | A2 | mishbak shaʿr | - | ثَبَّتَتِ الْبِنْتُ شَعْرَهَا بِمِشْبَكِ شَعْرٍ. | La fille a fixé ses cheveux avec une barrette.
@@ -63,7 +63,7 @@ ar:vetements:sutra-riyadiyya | سُتْرَةٌ رِيَاضِيَّةٌ | sweat
 ar:vetements:tila-al-azafir | طِلَاءُ الْأَظَافِرِ | vernis à ongles | n | A2 | ṭilāʾ al-aẓāfir | - | وَضَعَتِ الْبِنْتُ طِلَاءَ الْأَظَافِرِ الْأَحْمَرَ. | La fille a mis du vernis à ongles rouge.
 ar:vetements:hidha-ar-rakd | حِذَاءُ الرَّكْضِ | chaussures de course | n | A2 | ḥidhāʾ ar-rakḍ | أَحْذِيَةُ الرَّكْضِ | اِشْتَرَى أَخِي حِذَاءَ الرَّكْضِ أَمْسِ. | Mon frère a acheté des chaussures de course hier.
 ar:vetements:hidha-al-mashy | حِذَاءُ الْمَشْيِ | chaussures de marche, de randonnée | n | A2 | ḥidhāʾ al-mashy | أَحْذِيَةُ الْمَشْيِ | لَبِسْتُ حِذَاءَ الْمَشْيِ لِلرِّحْلَةِ الْجَبَلِيَّةِ. | J'ai mis mes chaussures de randonnée pour la sortie en montagne.
-ar:vetements:raij | رَائِجٌ | à la mode, en vogue | adj | A2 | rāʾij | رَائِجَةٌ · رَائِجُونَ | هٰذَا اللَّوْنُ رَائِجٌ هٰذِهِ السَّنَةَ. | Cette couleur est à la mode cette année.
+ar:vetements:raij | رَائِجٌ | à la mode, en vogue | adj | A2 | rāʾij | رَائِجَةٌ | هٰذَا اللَّوْنُ رَائِجٌ هٰذِهِ السَّنَةَ. | Cette couleur est à la mode cette année.
 ar:vetements:miqass | مِقَصٌّ | ciseaux | n | A2 | miqaṣṣ | - | قَصَصْتُ الْقُمَاشَ بِالْمِقَصِّ. | J'ai coupé le tissu avec les ciseaux.
 ar:vetements:maqas | مَقَاسٌ | taille, pointure, mesure | n | A2 | maqās | مَقَاسَاتٌ | مَا مَقَاسُ حِذَائِكَ؟ | Quelle est ta pointure ?
 ar:vetements:libas-as-sibaha | لِبَاسُ السِّبَاحَةِ | maillot de bain | n | A2 | libās as-sibāḥa | - | نَسِيتُ لِبَاسَ السِّبَاحَةِ فِي الْبَيْتِ. | J'ai oublié mon maillot de bain à la maison.
@@ -100,17 +100,17 @@ ar:vetements:yaqa | يَاقَةٌ | col (de vêtement) | n | B1 | yāqa | يَ�
 ar:vetements:sahhab | سَحَّابٌ | fermeture éclair | n | B1 | saḥḥāb | - | اِنْكَسَرَ سَحَّابُ الْمِعْطَفِ. | La fermeture éclair du manteau s'est cassée.
 ar:vetements:zarrara | زَرَّرَ | boutonner | v | B1 | zarrara | يُزَرِّرُ · تَزْرِيرٌ | زَرَّرَ الْوَلَدُ قَمِيصَهُ بِسُرْعَةٍ. | Le garçon a boutonné sa chemise rapidement.
 ar:vetements:uqda | عُقْدَةٌ | nœud | n | B1 | ʿuqda | عُقَدٌ | عَقَدَ الْوَلَدُ عُقْدَةً فِي الْحَبْلِ. | Le garçon a fait un nœud dans la corde.
-ar:vetements:munaqqash | مُنَقَّشٌ | à motifs, orné de dessins | adj | B1 | munaqqash | مُنَقَّشَةٌ · مُنَقَّشُونَ | اِشْتَرَيْتُ سَجَّادَةً مُنَقَّشَةً مِنَ السُّوقِ. | J'ai acheté un tapis à motifs au marché.
+ar:vetements:munaqqash | مُنَقَّشٌ | à motifs, orné de dessins | adj | B1 | munaqqash | مُنَقَّشَةٌ | اِشْتَرَيْتُ سَجَّادَةً مُنَقَّشَةً مِنَ السُّوقِ. | J'ai acheté un tapis à motifs au marché.
 ar:vetements:qadim-at-tiraz | قَدِيمُ الطِّرَازِ | démodé, à l'ancienne ; rétro | adj | B1 | qadīm aṭ-ṭirāz | قَدِيمَةُ الطِّرَازِ | هٰذَا الْفُسْتَانُ قَدِيمُ الطِّرَازِ. | Cette robe est démodée.
 ar:vetements:shammaa | شَمَّاعَةٌ | cintre, portemanteau | n | B1 | shammāʿa | شَمَّاعَاتٌ | عَلَّقْتُ الْمِعْطَفَ عَلَى الشَّمَّاعَةِ. | J'ai accroché le manteau au cintre.
 ar:vetements:sallat-al-ghasil | سَلَّةُ الْغَسِيلِ | panier à linge | n | B1 | sallat al-ghasīl | سِلَالُ الْغَسِيلِ | ضَعِ الْقَمِيصَ الْمُتَّسِخَ فِي سَلَّةِ الْغَسِيلِ. | Mets la chemise sale dans le panier à linge.
 ar:vetements:ard-azya | عَرْضُ أَزْيَاءَ | défilé de mode | n | B1 | ʿarḍ azyāʾ | عُرُوضُ أَزْيَاءَ | حَضَرَتْ أُخْتِي عَرْضَ أَزْيَاءَ فِي الْمَدِينَةِ. | Ma sœur a assisté à un défilé de mode en ville.
 ar:vetements:tasriha | تَسْرِيحَةٌ | coiffure | n | B1 | tasrīḥa | تَسْرِيحَاتٌ | أَعْجَبَتْنِي تَسْرِيحَةُ شَعْرِهَا الْجَدِيدَةُ. | Sa nouvelle coiffure m'a plu.
 ar:vetements:dhayl-al-hisan | ذَيْلُ الْحِصَانِ | queue de cheval (coiffure) | n | B1 | dhayl al-ḥiṣān | - | رَبَطَتِ الْبِنْتُ شَعْرَهَا عَلَى شَكْلِ ذَيْلِ الْحِصَانِ. | La fille a attaché ses cheveux en queue de cheval.
-ar:vetements:musa-hilaqa | مُوسَى حِلَاقَةٍ | rasoir | n | B1 | mūsā ḥilāqa | - | يَسْتَعْمِلُ أَبِي مُوسَى حِلَاقَةٍ كُلَّ صَبَاحٍ. | Mon père utilise un rasoir chaque matin.
+ar:vetements:musa-hilaqa | مُوسَى حِلَاقَةٍ | rasoir | n | B1 | mūsā ḥilāqa | - | يَسْتَعْمِلُ أَبِي كُلَّ صَبَاحٍ مُوسَى حِلَاقَةٍ. | Mon père utilise un rasoir chaque matin.
 ar:vetements:baliya | بَلِيَ | s'user (vêtement), être usé | v | B1 | baliya | يَبْلَى · بِلًى | بَلِيَ الْحِذَاءُ مِنْ كَثْرَةِ الْمَشْيِ. | Les chaussures se sont usées à force de marcher.
-ar:vetements:bal | بَالٍ | usé, élimé | adj | B1 | bāl | بَالِيَةٌ · بَالُونَ | هٰذَا الْقَمِيصُ بَالٍ، فَلْنَشْتَرِ غَيْرَهُ. | Cette chemise est usée, achetons-en une autre.
-ar:vetements:mutanasiq | مُتَنَاسِقٌ | assorti, harmonieux | adj | B1 | mutanāsiq | مُتَنَاسِقَةٌ · مُتَنَاسِقُونَ | أَلْوَانُ الْمَلَابِسِ مُتَنَاسِقَةٌ. | Les couleurs des vêtements sont assorties.
+ar:vetements:bal | بَالٍ | usé, élimé | adj | B1 | bāl | بَالِيَةٌ | هٰذَا الْقَمِيصُ بَالٍ، فَلْنَشْتَرِ غَيْرَهُ. | Cette chemise est usée, achetons-en une autre.
+ar:vetements:mutanasiq | مُتَنَاسِقٌ | assorti, harmonieux | adj | B1 | mutanāsiq | مُتَنَاسِقَةٌ | أَلْوَانُ الْمَلَابِسِ مُتَنَاسِقَةٌ. | Les couleurs des vêtements sont assorties.
 ar:vetements:muqawim-lil-ma | مُقَاوِمٌ لِلْمَاءِ | imperméable, étanche | adj | B1 | muqāwim lil-māʾ | مُقَاوِمَةٌ لِلْمَاءِ | هٰذَا الْمِعْطَفُ مُقَاوِمٌ لِلْمَاءِ. | Ce manteau est imperméable.
 ar:vetements:qubbaa-sufiyya | قُبَّعَةٌ صُوفِيَّةٌ | bonnet (de laine) | n | B1 | qubbaʿa ṣūfiyya | قُبَّعَاتٌ صُوفِيَّةٌ | لَبِسَ الطِّفْلُ قُبَّعَةً صُوفِيَّةً فِي الْبَرْدِ. | L'enfant a mis un bonnet de laine dans le froid.
 ar:vetements:qamis-dakhili | قَمِيصٌ دَاخِلِيٌّ | maillot de corps | n | B1 | qamīṣ dākhilī | قُمْصَانٌ دَاخِلِيَّةٌ | أَلْبَسُ قَمِيصًا دَاخِلِيًّا تَحْتَ الثَّوْبِ. | Je porte un maillot de corps sous le vêtement.
@@ -165,8 +165,8 @@ ar:vetements:jilbab | جِلْبَابٌ | long vêtement ample | n | B2 | jilb�
 ar:frequence:aniq | أَنِيقٌ | élégant ; chic | adj | B2 | anīq | أَنِيقَةٌ · أَنِيقُونَ | يَلْبَسُ الْمُدِيرُ بَدْلَةً أَنِيقَةً. | Le directeur porte un costume élégant.
 ar:frequence:khayt | خَيْطٌ | fil | n | B2 | khayṭ | خُيُوطٌ | أَدْخَلَتِ الْخَيَّاطَةُ الْخَيْطَ فِي الْإِبْرَةِ. | La couturière a enfilé le fil dans l'aiguille.
 ar:frequence:nasij | نَسِيجٌ | tissu, étoffe | n | B2 | nasīj | أَنْسِجَةٌ | هٰذَا الثَّوْبُ مِنْ نَسِيجٍ نَاعِمٍ. | Ce vêtement est d'un tissu doux.
-ar:vetements:munaqqat | مُنَقَّطٌ | à pois, pointillé | adj | B2 | munaqqaṭ | مُنَقَّطَةٌ · مُنَقَّطُونَ | لَبِسَتِ الْبِنْتُ فُسْتَانًا مُنَقَّطًا. | La fille a mis une robe à pois.
-ar:vetements:muzahhar | مُزَهَّرٌ | à fleurs, fleuri | adj | B2 | muzahhar | مُزَهَّرَةٌ · مُزَهَّرُونَ | تُحِبُّ أُمِّي الْقُمَاشَ الْمُزَهَّرَ. | Ma mère aime le tissu à fleurs.
+ar:vetements:munaqqat | مُنَقَّطٌ | à pois, pointillé | adj | B2 | munaqqaṭ | مُنَقَّطَةٌ | لَبِسَتِ الْبِنْتُ فُسْتَانًا مُنَقَّطًا. | La fille a mis une robe à pois.
+ar:vetements:muzahhar | مُزَهَّرٌ | à fleurs, fleuri | adj | B2 | muzahhar | مُزَهَّرَةٌ | تُحِبُّ أُمِّي الْقُمَاشَ الْمُزَهَّرَ. | Ma mère aime le tissu à fleurs.
 ar:vetements:qawaid-al-libas | قَوَاعِدُ اللِّبَاسِ | code vestimentaire | n | B2 | qawāʿid al-libās | - | تَفْرِضُ الشَّرِكَةُ قَوَاعِدَ اللِّبَاسِ عَلَى الْمُوَظَّفِينَ. | L'entreprise impose un code vestimentaire aux employés.
 ar:vetements:raqaa | رَقَعَ | rapiécer, raccommoder | v | B2 | raqaʿa | يَرْقَعُ · رَقْعٌ | رَقَعَتِ الْجَدَّةُ الْقَمِيصَ الْمُمَزَّقَ. | La grand-mère a rapiécé la chemise déchirée.
 ar:vetements:turra | طُرَّةٌ | frange (de cheveux) | n | B2 | ṭurra | طُرَرٌ | قَصَّتِ الْبِنْتُ طُرَّةَ شَعْرِهَا. | La fille a coupé la frange de ses cheveux.
@@ -174,10 +174,10 @@ ar:vetements:bila-akmam | بِلَا أَكْمَامٍ | sans manches | adj | B
 ar:vetements:tawil-al-akmam | طَوِيلُ الْأَكْمَامِ | à manches longues | adj | B2 | ṭawīl al-akmām | طَوِيلَةُ الْأَكْمَامِ | أُفَضِّلُ قَمِيصًا طَوِيلَ الْأَكْمَامِ فِي الشِّتَاءِ. | Je préfère une chemise à manches longues en hiver.
 ar:vetements:kattan | كَتَّانٌ | lin (tissu) | n | B2 | kattān | - | قَمِيصُ الْكَتَّانِ خَفِيفٌ فِي الصَّيْفِ. | La chemise en lin est légère en été.
 ar:vetements:makhmal | مَخْمَلٌ | velours | n | B2 | makhmal | - | السِّتَارَةُ مِنَ الْمَخْمَلِ الْأَحْمَرِ. | Le rideau est en velours rouge.
-ar:vetements:qaftan | قَفْطَانٌ | caftan | n | B2 | qaftān | قَفَاطِينُ | لَبِسَ الْعَرِيسُ قَفْطَانًا أَبْيَضَ. | Le marié a mis un caftan blanc.
+ar:vetements:qaftan | قَفْطَانٌ | caftan | n | B2 | qafṭān | قَفَاطِينُ | لَبِسَ الْعَرِيسُ قَفْطَانًا أَبْيَضَ. | Le marié a mis un caftan blanc.
 ar:vetements:qalansuwa | قَلَنْسُوَةٌ | calotte, bonnet (kufi) | n | B2 | qalansuwa | قَلَانِسُ | يَلْبَسُ الرَّجُلُ قَلَنْسُوَةً بَيْضَاءَ فِي الصَّلَاةِ. | L'homme porte une calotte blanche pendant la prière.
 ar:vetements:niqab | نِقَابٌ | niqab, voile du visage | n | B2 | niqāb | نُقُبٌ | تَضَعُ الْمَرْأَةُ نِقَابًا عَلَى وَجْهِهَا. | La femme met un niqab sur son visage.
-ar:vetements:mansuj | مَنْسُوجٌ | tissé | adj | B2 | mansūj | مَنْسُوجَةٌ · مَنْسُوجُونَ | هٰذِهِ السَّجَّادَةُ مَنْسُوجَةٌ بِالْيَدِ. | Ce tapis est tissé à la main.
+ar:vetements:mansuj | مَنْسُوجٌ | tissé | adj | B2 | mansūj | مَنْسُوجَةٌ | هٰذِهِ السَّجَّادَةُ مَنْسُوجَةٌ بِالْيَدِ. | Ce tapis est tissé à la main.
 ar:vetements:azya-muhtashima | أَزْيَاءُ مُحْتَشِمَةٌ | mode pudique | n | B2 | azyāʾ muḥtashima | - | تَنْتَشِرُ الْأَزْيَاءُ الْمُحْتَشِمَةُ بَيْنَ الشَّابَّاتِ. | La mode pudique se répand parmi les jeunes femmes.
 ar:vetements:shara | شَارَةٌ | insigne, badge | n | B2 | shāra | شَارَاتٌ | عَلَّقَ الطَّالِبُ شَارَةً عَلَى قَمِيصِهِ. | L'élève a accroché un badge à sa chemise.
 ar:vetements:sibgha | صِبْغَةٌ | teinture, colorant ; pigment | n | B2 | ṣibgha | صِبَغٌ | اِسْتَعْمَلَ الْحَرَفِيُّ صِبْغَةً طَبِيعِيَّةً لِلصُّوفِ. | L'artisan a utilisé une teinture naturelle pour la laine.
@@ -191,7 +191,7 @@ ar:vetements:satan | سَاتَانٌ | satin | n | B2 | sātān | - | لَبِ�
 ar:vetements:kashmir | كَشْمِيرٌ | cachemire | n | B2 | kashmīr | - | الْكَشْمِيرُ صُوفٌ نَاعِمٌ وَغَالٍ. | Le cachemire est une laine douce et chère.
 ar:vetements:ashath | أَشْعَثُ | ébouriffé, négligé | adj | B2 | ashʿath | شَعْثَاءُ · شُعْثٌ | دَخَلَ الرَّجُلُ أَشْعَثَ الشَّعْرِ. | L'homme est entré les cheveux ébouriffés.
 ar:vetements:fathat-ar-raqaba | فَتْحَةُ الرَّقَبَةِ | encolure | n | B2 | fatḥat ar-raqaba | - | فَتْحَةُ الرَّقَبَةِ فِي هٰذَا الْقَمِيصِ ضَيِّقَةٌ. | L'encolure de cette chemise est étroite.
-ar:vetements:khaki | خَاكِيٌّ | kaki | adj | B2 | khākī | خَاكِيَّةٌ · خَاكِيُّونَ | يَلْبَسُ الْجُنْدِيُّ بَدْلَةً خَاكِيَّةً. | Le soldat porte un uniforme kaki.
+ar:vetements:khaki | خَاكِيٌّ | kaki | adj | B2 | khākī | خَاكِيَّةٌ | يَلْبَسُ الْجُنْدِيُّ بَدْلَةً خَاكِيَّةً. | Le soldat porte un uniforme kaki.
 ar:vetements:kimunu | كِيمُونُو | kimono | n | B2 | kīmūnū | - | الْكِيمُونُو لِبَاسٌ يَابَانِيٌّ تَقْلِيدِيٌّ. | Le kimono est un vêtement traditionnel japonais.
 ar:vetements:lil-jinsayn | لِلْجِنْسَيْنِ | unisexe, pour les deux sexes | adj | B2 | lil-jinsayn | - | هٰذَا الْمِعْطَفُ لِلْجِنْسَيْنِ. | Ce manteau est unisexe.
 ar:vetements:nal-dakhili | نَعْلٌ دَاخِلِيٌّ | semelle intérieure | n | B2 | naʿl dākhilī | نِعَالٌ دَاخِلِيَّةٌ | وَضَعْتُ نَعْلًا دَاخِلِيًّا فِي الْحِذَاءِ. | J'ai mis une semelle intérieure dans la chaussure.
@@ -216,7 +216,7 @@ ar:vetements:hariri | حَرِيرِيٌّ | soyeux, de soie | adj | B2 | ḥar�
 ar:vetements:burkini | بُورْكِينِي | burkini | n | B2 | būrkīnī | - | اِرْتَدَتِ السَّبَّاحَةُ الْبُورْكِينِي. | La nageuse portait un burkini.
 ar:vetements:rathth-al-hindam | رَثُّ الْهِنْدَامِ | négligé dans sa tenue, dépenaillé | adj | B2 | rathth al-hindām | - | دَخَلَ الطَّالِبُ رَثَّ الْهِنْدَامِ. | L'élève est entré dépenaillé.
 ar:vetements:alama-musammim | عَلَامَةُ مُصَمِّمٍ | marque de créateur | n | B2 | ʿalāma muṣammim | عَلَامَاتُ مُصَمِّمٍ | تَبِيعُ الشَّرِكَةُ حَقَائِبَ مِنْ عَلَامَةِ مُصَمِّمٍ مَشْهُورٍ. | La société vend des sacs d'une marque de créateur célèbre.
-ar:vetements:bluza-qasira | بُلُوزَةٌ قَصِيرَةٌ | blouse courte | n | B2 | blūza qaṣīra | بُلُوزَاتٌ قَصِيرَةٌ | لَبِسَتِ الْبِنْتُ بُلُوزَةً قَصِيرَةً تَحْتَ السُّتْرَةِ. | La fille a mis une blouse courte sous la veste.
+ar:vetements:bluza-qasira | بُلُوزَةٌ قَصِيرَةٌ | blouse courte | n | B2 | bulūza qaṣīra | بُلُوزَاتٌ قَصِيرَةٌ | لَبِسَتِ الْبِنْتُ بُلُوزَةً قَصِيرَةً تَحْتَ السُّتْرَةِ. | La fille a mis une blouse courte sous la veste.
 ar:vetements:qumash-sufiyy-sinaiyy | قُمَاشٌ صُوفِيٌّ صِنَاعِيٌّ | polaire (tissu) | n | B2 | qumāsh ṣūfī ṣināʿī | - | هٰذِهِ السُّتْرَةُ مَصْنُوعَةٌ مِنْ قُمَاشٍ صُوفِيٍّ صِنَاعِيٍّ. | Cette veste est faite d'un tissu polaire.
 ar:vetements:bulistir | بُولِيسْتِرٌ | polyester | n | B2 | būlīstir | - | الْقَمِيصُ مَصْنُوعٌ مِنَ الْبُولِيسْتِرِ. | La chemise est faite en polyester.
 ar:vetements:fakka-al-azrar | فَكَّ الْأَزْرَارَ | déboutonner | expr | B2 | fakka al-azrār | - | فَكَّ الرَّجُلُ أَزْرَارَ قَمِيصِهِ. | L'homme a déboutonné sa chemise.
@@ -237,13 +237,13 @@ ar:vetements:halqa-al-bantal | حَلْقَةُ الْبَنْطَالِ | passa
 ar:frequence:halaqa-raser | حَلَقَ | raser | v | C1 | ḥalaqa | يَحْلِقُ · حَلْقٌ | حَلَقَ الْحَلَّاقُ شَعْرَ الْوَلَدِ. | Le coiffeur a rasé les cheveux du garçon.
 ar:frequence:albasa | أَلْبَسَ | habiller, revêtir | v | C1 | albasa | يُلْبِسُ · إِلْبَاسٌ | أَلْبَسَتِ الْأُمُّ طِفْلَهَا مِعْطَفًا. | La mère a fait enfiler un manteau à son enfant.
 ar:frequence:arin | عَارٍ | nu ; dévêtu | adj | C1 | ʿārin | عَارِيَةٌ · عُرَاةٌ | مَشَى الْوَلَدُ عَارِيَ الْقَدَمَيْنِ عَلَى الرَّمْلِ. | Le garçon a marché pieds nus sur le sable.
-ar:frequence:sabagha | صَبَغَ | teindre | v | C1 | ṣabagha | يَصْبُغُ · صَبْغٌ | صَبَغَتِ الْمَرْأَةُ الثَّوْبَ بِاللَّوْنِ الْأَزْرَقِ. | La femme a teint la robe en bleu.
+ar:frequence:sabagha | صَبَغَ | teindre | v | C1 | ṣabagha | يَصْبُغُ · صَبْغٌ | صَبَغَتِ الْمَرْأَةُ الثَّوْبَ بِاللَّوْنِ الْأَزْرَقِ. | La femme a teint le vêtement en bleu.
 ar:frequence:kasa | كَسَا | vêtir | v | C1 | kasā | يَكْسُو · كِسْوَةٌ | كَسَا الرَّجُلُ الْفَقِيرَ ثَوْبًا جَدِيدًا. | L'homme a vêtu le pauvre d'un habit neuf.
 ar:frequence:rida-manteau | رِدَاءٌ | manteau, vêtement du haut | n | C1 | ridāʾ | أَرْدِيَةٌ | لَبِسَ الْحَاجُّ رِدَاءً أَبْيَضَ. | Le pèlerin a revêtu un vêtement blanc.
 ar:frequence:lulu | لُؤْلُؤٌ | perle | n | C1 | luʾluʾ | لَآلِئُ | تَلْبَسُ الْعَرُوسُ عِقْدًا مِنَ اللُّؤْلُؤِ. | La mariée porte un collier de perles.
 ar:vetements:hashiya | حَاشِيَةٌ | ourlet, bordure, marge ; annotation | n | C1 | ḥāshiya | حَوَاشٍ | رَفَعَتِ الْخَيَّاطَةُ حَاشِيَةَ التَّنُّورَةِ. | La couturière a relevé l'ourlet de la jupe.
 ar:vetements:tatriz | تَطْرِيزٌ | broderie | n | C1 | taṭrīz | - | التَّطْرِيزُ فَنٌّ قَدِيمٌ فِي بِلَادِ الشَّامِ. | La broderie est un art ancien au Levant.
-ar:vetements:sarikh | صَارِخٌ | criard, voyant | adj | C1 | ṣārikh | صَارِخَةٌ · صَارِخُونَ | هٰذَا اللَّوْنُ صَارِخٌ جِدًّا. | Cette couleur est très criarde.
+ar:vetements:sarikh | صَارِخٌ | criard, voyant | adj | C1 | ṣārikh | صَارِخَةٌ | هٰذَا اللَّوْنُ صَارِخٌ جِدًّا. | Cette couleur est très criarde.
 ar:vetements:labis | لَابِسٌ | vêtu (de), qui porte | adj | C1 | lābis | لَابِسَةٌ · لَابِسُونَ | دَخَلَ الرَّجُلُ لَابِسًا ثَوْبًا أَبْيَضَ. | L'homme est entré vêtu d'une robe blanche.
 ar:vetements:rathth | رَثٌّ | élimé, miteux | adj | C1 | rathth | رَثَّةٌ · رِثَاثٌ | كَانَ الْفَقِيرُ يَلْبَسُ ثَوْبًا رَثًّا. | Le pauvre portait un vêtement élimé.
 ar:vetements:mahbukat | مَحْبُوكَاتٌ | tricots, lainages | n | C1 | maḥbūkāt | - | يَبِيعُ الْمَحَلُّ الْمَحْبُوكَاتِ الصُّوفِيَّةَ. | Le magasin vend des tricots de laine.

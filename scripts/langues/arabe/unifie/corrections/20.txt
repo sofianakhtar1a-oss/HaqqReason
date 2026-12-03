@@ -1,0 +1,29 @@
+# tasmiya : sens courant d'abord (dénomination), puis la basmala ; le libellé était redondant
+ar:frequence:tasmiya | fr | dénomination, appellation ; basmala (dire « Bismillah »)
+# milla : sens premier « religion » (l'exemple dit d'ailleurs « la religion d'Abraham »)
+ar:frequence:milla | fr | religion, communauté religieuse ; confession
+# tamīma : « mascotte » n'est pas un sens de تَمِيمَةٌ
+ar:religion:tamima | fr | amulette
+# تَوْرَاةٌ : la tāʾ marbūṭa se lit « -āh » à la pause ; « tawrā » aurait l'air d'un alif maqṣūra
+ar:religion:tawra | api | tawrāh
+# حُقْنَةٌ : l'exemple employait حَقْنَةً (autre voyelle) au lieu du mot de la fiche
+ar:sante:huqna | exAr | أَخَذَ الطِّفْلُ حُقْنَةً.
+# حَامِلٌ : « future maman » redondant avec « enceinte »
+ar:frequence:hamil | fr | enceinte ; porteur
+# مُعْدٍ : défectif, translittération alignée sur مُفْتٍ → muftī
+ar:sante:mud | api | muʿdī
+# formes : pas de pluriel humain en -ūna pour des adjectifs de choses
+ar:sante:khatir | formes | خَطِيرَةٌ
+ar:sante:sihhi | formes | صِحِّيَّةٌ
+ar:frequence:mulim | formes | مُؤْلِمَةٌ
+ar:frequence:muhkam | formes | مُحْكَمَةٌ
+ar:frequence:mutawatir | formes | مُتَوَاتِرَةٌ
+ar:religion:babawi | formes | بَابَوِيَّةٌ
+ar:religion:ruhbani | formes | رُهْبَانِيَّةٌ
+ar:religion:qurbani | formes | قُرْبَانِيَّةٌ
+ar:religion:taqsi | formes | طَقْسِيَّةٌ
+ar:religion:kahanuti | formes | كَهَنُوتِيَّةٌ
+ar:religion:masihani | formes | مَسِيحَانِيَّةٌ
+ar:religion:kufri | formes | كُفْرِيَّةٌ
+ar:religion:maskuni | formes | مَسْكُونِيَّةٌ
+ar:religion:rasuli | formes | رَسُولِيَّةٌ

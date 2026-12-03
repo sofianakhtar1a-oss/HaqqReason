@@ -1,0 +1,37 @@
+# translittération : la tāʾ marbūṭa et la voyelle brève de كِيمْيَائِيَّةٌ se lisent « kīmyāʾiyya »
+ar:environnement:mawadd-kimiyaiyya | api | mawādd kīmyāʾiyya
+# غَرْسُ s'écrit avec sīn, non ṣād
+ar:environnement:ghars-al-ashjar | api | ghars al-ashjār
+# نَفْطِيَّةٌ : le ṭāʾ emphatique manquait
+ar:environnement:buqa-naftiyya | api | buqʿa nafṭiyya
+# نَفْطٍ : le ṭāʾ emphatique manquait
+ar:environnement:minassat-naft | api | minaṣṣat nafṭ
+# إِلِكْتُرُونِيَّةٌ : la damma du tāʾ n'était pas transcrite
+ar:environnement:nifayat-iliktruniyya | api | nifāyāt ilikturūniyya
+# بِيئِيَّةٌ : yāʾ long, puis hamza
+ar:environnement:alama-biiyya | api | ʿalāma bīʾiyya
+# الضَّحِكُ : les harakat donnent ḍaḥik, non ḍiḥk
+ar:expressions:ad-dihk-khayr-dawa | api | aḍ-ḍaḥik khayr dawāʾ
+# sens listés deux fois (« à » répété) : on distingue clairement
+ar:essentiels:fi | fr | dans, en, à (lieu)
+# sens listés deux fois (« à » répété)
+ar:essentiels:ila | fr | vers, à, jusqu'à
+# sens listés deux fois (« ne pas » répété)
+ar:essentiels:la | fr | non ; ne... pas
+# مَا interrogatif : « que, quoi » (non « quel », qui se dit أَيُّ)
+ar:essentiels:ma | fr | que, quoi (interrogatif)
+# deux sens identiques répétés
+ar:essentiels:as-salam-alaykum | fr | que la paix soit sur vous (salutation)
+# adjectifs de choses : pas de pluriel en ‑ūna (accord au féminin singulier)
+ar:frequence:kahrabai | formes | كَهْرَبَائِيَّةٌ
+ar:frequence:nawawi | formes | نَوَوِيَّةٌ
+ar:frequence:bii | formes | بِيئِيَّةٌ
+ar:frequence:mulawwath | formes | مُلَوَّثَةٌ
+ar:environnement:samm | formes | سَامَّةٌ
+ar:environnement:mushi | formes | مُشِعَّةٌ
+ar:environnement:kahramai | formes | كَهْرَمَائِيَّةٌ
+ar:environnement:maddi | formes | مَدِّيَّةٌ
+ar:environnement:mutajaddid | formes | مُتَجَدِّدَةٌ
+ar:environnement:shamsi | formes | شَمْسِيَّةٌ
+ar:emotions:tathiri | formes | تَطْهِيرِيَّةٌ
+ar:environnement:qalil-al-istihlak | formes | قَلِيلَةُ الِاسْتِهْلَاكِ

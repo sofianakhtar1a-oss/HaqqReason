@@ -1,0 +1,45 @@
+# Adjectif de choses : pas de pluriel humain en -ūna
+ar:histoire:hijri | formes | هِجْرِيَّةٌ
+# Adjectif de choses : pas de pluriel humain en -ūna
+ar:histoire:taqlidi | formes | تَقْلِيدِيَّةٌ
+# Adjectif de choses : pas de pluriel humain en -ūna
+ar:histoire:istimari | formes | اِسْتِعْمَارِيَّةٌ
+# Adjectif de choses : pas de pluriel humain en -ūna
+ar:histoire:iqtai | formes | إِقْطَاعِيَّةٌ
+# Adjectif de choses : pas de pluriel humain en -ūna
+ar:frequence:mufassal | formes | مُفَصَّلَةٌ
+# Adjectif de choses : pas de pluriel humain en -ūna
+ar:langue:sharti | formes | شَرْطِيَّةٌ
+# Adjectif de choses : pas de pluriel humain en -ūna
+ar:langue:dalali | formes | دَلَالِيَّةٌ
+# Adjectif de choses : pas de pluriel humain en -ūna
+ar:langue:istifhami | formes | اِسْتِفْهَامِيَّةٌ
+# Adjectif de choses : pas de pluriel humain en -ūna
+ar:langue:nassi | formes | نَصِّيَّةٌ
+# Adjectif de choses : pas de pluriel humain en -ūna
+ar:langue:taltifi | formes | تَلْطِيفِيَّةٌ
+# ḥ emphatique : حَرَكَةٌ = ḥaraka
+ar:langue:haraka | api | ḥaraka
+# Adverbes en tanwīn fatḥ : la translittération doit porter le -an prononcé
+ar:frequence:lahiq | api | lāḥiqan
+ar:frequence:sari | api | sarīʿan
+ar:frequence:umum | api | ʿumūman
+ar:frequence:rasmiyy | api | rasmiyyan
+ar:frequence:tahdid-precisement | api | taḥdīdan
+ar:frequence:asas-essentiellement | api | asāsan
+ar:frequence:nisbiyy | api | nisbiyyan
+ar:frequence:kulliyy | api | kulliyyan
+ar:frequence:juziyy | api | juzʾiyyan
+ar:frequence:amaliyy | api | ʿamaliyyan
+ar:frequence:nazariyy | api | naẓariyyan
+ar:frequence:tadrijiyy | api | tadrījiyyan
+ar:frequence:fawr | api | fawran
+ar:frequence:anif | api | ānifan
+ar:frequence:mutaakhkhir | api | mutaʾakhkhiran
+ar:frequence:kaffa | api | kāffatan
+ar:frequence:khata | api | khaṭaʾan
+# كِنَايَة désigne une expression imagée (métonymie, périphrase), pas une simple allusion
+ar:frequence:kinaya | exFr | Cette expression est une façon imagée d'évoquer la générosité.
+# المطاوعة : verbe moyen exprimant l'effet de l'action, pas un verbe réfléchi
+ar:langue:fil-mutawi | fr | verbe moyen (qui exprime l'effet de l'action)
+ar:langue:fil-mutawi | exFr | Inkasara (se briser) est le verbe moyen correspondant à kasara (briser).

@@ -1,4 +1,4 @@
-/* Le Polyglotte, vocabulaire arabe : « Caractère et personnalité » (522 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
+/* Le Polyglotte, vocabulaire arabe : « Caractère et personnalité » (521 mots). Généré par scripts/langues/arabe/unifie/construire.mts : ne pas modifier à la main. */
 import { themeArUnifie } from "../outil";
 
 export const THEME_CARACTERE = themeArUnifie(
@@ -46,7 +46,7 @@ ar:frequence:muhtaram | مُحْتَرَمٌ | respecté, respectable | adj | B1
 ar:frequence:zalim | ظَالِمٌ | injuste, oppresseur | adj | B1 | ẓālim | ظَالِمَةٌ · ظَالِمُونَ | اللّٰهُ لَا يُحِبُّ الظَّالِمِينَ. | Dieu n'aime pas les injustes.
 ar:frequence:adil | عَادِلٌ | juste, équitable | adj | B1 | ʿādil | عَادِلَةٌ · عَادِلُونَ | كَانَ الْقَاضِي عَادِلًا فِي حُكْمِهِ. | Le juge était équitable dans son jugement.
 ar:frequence:jahil | جَاهِلٌ | ignorant | adj | B1 | jāhil | جَاهِلَةٌ · جُهَّالٌ | لَا تُجَادِلِ الرَّجُلَ الْجَاهِلَ. | Ne discute pas avec l'homme ignorant.
-ar:frequence:izza | عِزَّةٌ | puissance, fierté | n | B1 | ʿizza | - | عِزَّةُ الْمُؤْمِنِ فِي إِيمَانِهِ. | La fierté du croyant est dans sa foi.
+ar:frequence:izza | عِزَّةٌ | dignité, fierté, puissance | n | B1 | ʿizza | - | عِزَّةُ الْمُؤْمِنِ فِي إِيمَانِهِ. | La dignité du croyant est dans sa foi.
 ar:frequence:sabir | صَابِرٌ | patient | adj | B1 | ṣābir | صَابِرَةٌ · صَابِرُونَ | كُنْ صَابِرًا عَلَى الْمَرَضِ. | Sois patient face à la maladie.
 ar:frequence:ahana | أَهَانَ | humilier, insulter | v | B1 | ahāna | يُهِينُ · إِهَانَةٌ | أَهَانَ الرَّجُلُ جَارَهُ أَمَامَ النَّاسِ. | L'homme a humilié son voisin devant les gens.
 ar:frequence:khana | خَانَ | trahir | v | B1 | khāna | يَخُونُ · خِيَانَةٌ | خَانَ الرَّجُلُ صَدِيقَهُ. | L'homme a trahi son ami.
@@ -131,7 +131,7 @@ ar:frequence:thabat | ثَبَاتٌ | stabilité, fermeté | n | B2 | thabāt |
 ar:frequence:thana | ثَنَاءٌ | éloge | n | B2 | thanāʾ | - | نَالَ الْمُعَلِّمُ ثَنَاءَ الْمُدِيرِ. | Le professeur a reçu l'éloge du directeur.
 ar:frequence:jura | جُرْأَةٌ | audace | n | B2 | jurʾa | - | تَكَلَّمَ الْفَتَى بِجُرْأَةٍ أَمَامَ الْجَمِيعِ. | Le garçon a parlé avec audace devant tout le monde.
 ar:frequence:hayawiyya | حَيَوِيَّةٌ | vitalité | n | B2 | ḥayawiyya | - | يَعْمَلُ الشَّابُّ بِحَيَوِيَّةٍ وَنَشَاطٍ. | Le jeune homme travaille avec vitalité et entrain.
-ar:frequence:sukhriyya | سُخْرِيَةٌ | moquerie | n | B2 | sukhriyya | - | سَمِعْتُ سُخْرِيَةً فِي كَلَامِهِ. | J'ai perçu de la moquerie dans ses paroles.
+ar:frequence:sukhriyya | سُخْرِيَّةٌ | moquerie | n | B2 | sukhriyya | - | سَمِعْتُ سُخْرِيَّةً فِي كَلَامِهِ. | J'ai perçu de la moquerie dans ses paroles.
 ar:frequence:sukut | سُكُوتٌ | silence | n | B2 | sukūt | - | عَمَّ السُّكُوتُ الْقَاعَةَ بَعْدَ الْخَبَرِ. | Le silence a gagné la salle après la nouvelle.
 ar:frequence:salbiyya | سَلْبِيَّةٌ | négativité, passivité ; inconvénient | n | B2 | salbiyya | سَلْبِيَّاتٌ | لِلسَّلْبِيَّةِ آثَارٌ سَيِّئَةٌ عَلَى الْمُجْتَمَعِ. | La passivité a de mauvais effets sur la société.
 ar:frequence:samah | سَمَاحٌ | permission, tolérance | n | B2 | samāḥ | - | الْإِسْلَامُ دِينُ سَمَاحٍ وَرَحْمَةٍ. | L'islam est une religion de tolérance et de miséricorde.
@@ -173,7 +173,7 @@ ar:caractere:ananiyya | أَنَانِيَّةٌ | égoïsme | n | B2 | anāniyy
 ar:caractere:kasal | كَسَلٌ | paresse | n | B2 | kasal | - | الْكَسَلُ عَدُوُّ النَّجَاحِ. | La paresse est l'ennemie de la réussite.
 ar:caractere:jasur | جَسُورٌ | audacieux, intrépide | adj | B2 | jasūr | جَسُورَةٌ · جَسُورُونَ | كَانَ الْقَائِدُ جَسُورًا فِي الْمَعْرَكَةِ. | Le chef était intrépide dans la bataille.
 ar:caractere:as | عَاصٍ | désobéissant, rebelle | adj | B2 | ʿāṣ | عَاصِيَةٌ · عُصَاةٌ | الْوَلَدُ الْعَاصِي لَا يَسْمَعُ كَلَامَ أَبِيهِ. | Le garçon désobéissant n'écoute pas son père.
-ar:caractere:diblumasi | دِبْلُومَاسِيٌّ | diplomatique, plein de tact | adj | B2 | diblūmāsī | دِبْلُومَاسِيَّةٌ · دِبْلُومَاسِيُّونَ | أَجَابَ الْوَزِيرُ بِطَرِيقَةٍ دِبْلُومَاسِيَّةٍ. | Le ministre a répondu de manière diplomatique.
+ar:caractere:diblumasi | دِبْلُومَاسِيٌّ | diplomatique, diplomate, plein de tact | adj | B2 | diblūmāsī | دِبْلُومَاسِيَّةٌ · دِبْلُومَاسِيُّونَ | أَجَابَ الْوَزِيرُ بِطَرِيقَةٍ دِبْلُومَاسِيَّةٍ. | Le ministre a répondu de manière diplomatique.
 ar:caractere:ghayr-masul | غَيْرُ مَسْؤُولٍ | irresponsable | adj | B2 | ghayr masʾūl | - | تَصَرُّفُهُ غَيْرُ مَسْؤُولٍ. | Sa conduite est irresponsable.
 ar:caractere:mundafi | مُنْدَفِعٌ | impulsif, fonceur | adj | B2 | mundafiʿ | مُنْدَفِعَةٌ · مُنْدَفِعُونَ | الشَّابُّ مُنْدَفِعٌ يَتَكَلَّمُ قَبْلَ أَنْ يُفَكِّرَ. | Le jeune homme est impulsif et parle avant de réfléchir.
 ar:caractere:mutatallib | مُتَطَلِّبٌ | exigeant | adj | B2 | mutaṭallib | مُتَطَلِّبَةٌ · مُتَطَلِّبُونَ | الْمُدِيرُ مُتَطَلِّبٌ جِدًّا مَعَ مُوَظَّفِيهِ. | Le directeur est très exigeant avec ses employés.
@@ -220,7 +220,6 @@ ar:caractere:nazaha | نَزَاهَةٌ | intégrité, probité | n | B2 | naz�
 ar:caractere:tawadu | تَوَاضُعٌ | humilité | n | B2 | tawāḍuʿ | - | يُحِبُّ النَّاسُ تَوَاضُعَ الْعُلَمَاءِ. | Les gens aiment l'humilité des savants.
 ar:caractere:adim-al-khawf | عَدِيمُ الْخَوْفِ | sans peur, intrépide | adj | B2 | ʿadīm al-khawf | عَدِيمَةُ الْخَوْفِ · عَدِيمُو الْخَوْفِ | كَانَ الْفَارِسُ عَدِيمَ الْخَوْفِ. | Le cavalier était sans peur.
 ar:caractere:makir | مَاكِرٌ | sournois, rusé | adj | B2 | mākir | مَاكِرَةٌ · مَاكِرُونَ | الثَّعْلَبُ حَيَوَانٌ مَاكِرٌ. | Le renard est un animal rusé.
-ar:caractere:dublumasi | دُبْلُومَاسِيٌّ | diplomate, plein de tact | adj | B2 | dublūmāsī | دُبْلُومَاسِيَّةٌ · دُبْلُومَاسِيُّونَ | أَجَابَ الْوَزِيرُ بِأُسْلُوبٍ دُبْلُومَاسِيٍّ. | Le ministre a répondu avec diplomatie.
 ar:caractere:kamali | كَمَالِيٌّ | perfectionniste | n | B2 | kamālī | كَمَالِيَّةٌ · كَمَالِيُّونَ | أُسْتَاذُنَا كَمَالِيٌّ لَا يَرْضَى بِالْأَخْطَاءِ. | Notre professeur est perfectionniste, il n'accepte pas les erreurs.
 ar:caractere:mulazim-al-bayt | مُلَازِمُ الْبَيْتِ | casanier, pantouflard | n | B2 | mulāzim al-bayt | - | جَارُنَا مُلَازِمُ الْبَيْتِ لَا يَخْرُجُ إِلَّا قَلِيلًا. | Notre voisin est casanier, il sort très peu.
 ar:caractere:sahran | سَهْرَانُ | qui veille tard, couche-tard | adj | B2 | sahrān | سَهْرَى | أَخِي سَهْرَانُ كُلَّ لَيْلَةٍ حَتَّى الْفَجْرِ. | Mon frère veille chaque nuit jusqu'à l'aube.
@@ -362,13 +361,13 @@ ar:caractere:mubadir | مُبَادِرٌ | entreprenant, qui prend l'initiative
 ar:caractere:thabit-al-azima | ثَابِتُ الْعَزِيمَةِ | ferme dans sa résolution, sans se décourager | adj | C1 | thābit al-ʿazīma | - | مَضَى ثَابِتَ الْعَزِيمَةِ رَغْمَ الصُّعُوبَاتِ. | Il a continué, ferme dans sa résolution, malgré les difficultés.
 ar:caractere:jadhibiyya-shakhsiyya | جَاذِبِيَّةٌ شَخْصِيَّةٌ | charisme | n | C1 | jādhibiyya shakhṣiyya | - | لِلْمُحَاضِرِ جَاذِبِيَّةٌ شَخْصِيَّةٌ تَشُدُّ الْجُمْهُورَ. | Le conférencier a un charisme qui captive le public.
 ar:caractere:suluki | سُلُوكِيٌّ | comportemental | adj | C1 | sulūkī | سُلُوكِيَّةٌ · سُلُوكِيُّونَ | دَرَسَ الطَّبِيبُ الْمَشَاكِلَ السُّلُوكِيَّةَ عِنْدَ الْأَطْفَالِ. | Le médecin a étudié les troubles du comportement chez les enfants.
-ar:caractere:mahwus | مَهْوُوسٌ | maniaque, obsédé | n | C1 | mahwūs | مَهْوُوسُونَ | ظَلَّ الْمَهْوُوسُ يُنَظِّفُ الْبَيْتَ طَوَالَ اللَّيْلِ. | Le maniaque a nettoyé la maison toute la nuit.
+ar:caractere:mahwus | مَهْوُوسٌ | maniaque, obsédé | n | C1 | mahwūs | مَهْوُوسُونَ | ظَلَّ الْمَهْوُوسُ يُنَظِّفُ الْبَيْتَ طَوَالَ اللَّيْلِ. | Le maniaque n'a pas cessé de nettoyer la maison toute la nuit.
 ar:caractere:bud-an-nazar | بُعْدُ النَّظَرِ | prévoyance, clairvoyance | n | C1 | buʿd an-naẓar | - | يَتَمَيَّزُ الْقَائِدُ الْحَكِيمُ بِبُعْدِ النَّظَرِ. | Le chef sage se distingue par sa clairvoyance.
-ar:caractere:sari-at-taaththur | سَرِيعُ التَّأَثُّرِ | susceptible, qui se vexe vite | adj | C1 | sarīʿ at-taʾaththur | - | هِيَ سَرِيعَةُ التَّأَثُّرِ تَبْكِي مِنْ كَلِمَةٍ. | Elle est susceptible et pleure pour un mot.
+ar:caractere:sari-at-taaththur | سَرِيعُ التَّأَثُّرِ | émotif, impressionnable, susceptible | adj | C1 | sarīʿ at-taʾaththur | - | هِيَ سَرِيعَةُ التَّأَثُّرِ تَبْكِي مِنْ كَلِمَةٍ. | Elle est très émotive : un mot la fait pleurer.
 ar:caractere:inizali | اِنْعِزَالِيٌّ | asocial, peu sociable | adj | C1 | inʿizālī | اِنْعِزَالِيَّةٌ · اِنْعِزَالِيُّونَ | لَيْسَ أَخِي اِنْعِزَالِيًّا لٰكِنَّهُ يُحِبُّ الْهُدُوءَ. | Mon frère n'est pas asocial, mais il aime le calme.
 ar:caractere:intihazi | اِنْتِهَازِيٌّ | opportuniste | adj | C1 | intihāzī | اِنْتِهَازِيَّةٌ · اِنْتِهَازِيُّونَ | لَا يَثِقُ النَّاسُ بِالسِّيَاسِيِّ الِانْتِهَازِيِّ. | Les gens ne font pas confiance au politicien opportuniste.
 ar:caractere:rida-an-an-nafs | رِضًا عَنِ النَّفْسِ | autosatisfaction, suffisance | n | C1 | riḍā ʿan an-nafs | - | يَمْنَعُ الرِّضَا عَنِ النَّفْسِ صَاحِبَهُ مِنَ التَّطَوُّرِ. | L'autosatisfaction empêche celui qui l'éprouve de progresser.
-ar:caractere:mustakhiff | مُسْتَخِفٌّ | dédaigneux, qui prend à la légère | adj | C1 | mustakhiff | مُسْتَخِفَّةٌ · مُسْتَخِفُّونَ | كَانَ الْمُدِيرُ مُسْتَخِفًّا بِآرَاءِ الْمُوَظَّفِينَ. | Le directeur méprisait les avis des employés.
+ar:caractere:mustakhiff | مُسْتَخِفٌّ | dédaigneux, qui prend à la légère | adj | C1 | mustakhiff | مُسْتَخِفَّةٌ · مُسْتَخِفُّونَ | كَانَ الْمُدِيرُ مُسْتَخِفًّا بِآرَاءِ الْمُوَظَّفِينَ. | Le directeur prenait à la légère les avis des employés.
 ar:caractere:narjisiyya | نَرْجِسِيَّةٌ | narcissisme | n | C1 | narjisiyya | - | تَجْعَلُ النَّرْجِسِيَّةُ الْإِنْسَانَ لَا يَرَى غَيْرَ نَفْسِهِ. | Le narcissisme fait que l'on ne voit que soi.
 ar:caractere:khafif-az-zill | خَفِيفُ الظِّلِّ | sympathique, agréable | adj | C1 | khafīf aẓ-ẓill | - | زَمِيلِي خَفِيفُ الظِّلِّ يُحِبُّهُ الْجَمِيعُ. | Mon collègue est sympathique, tout le monde l'aime.
 ar:caractere:muntaish | مُنْتَعِشٌ | guilleret, plein d'entrain | adj | C1 | muntaʿish | مُنْتَعِشَةٌ · مُنْتَعِشُونَ | رَأَيْتُ جَارَتَنَا مُنْتَعِشَةً صَبَاحًا. | J'ai vu notre voisine pleine d'entrain ce matin.
@@ -387,12 +386,12 @@ ar:caractere:fasih-al-lisan | فَصِيحُ اللِّسَانِ | qui s'exprim
 ar:caractere:intiqami | اِنْتِقَامِيٌّ | vindicatif ; de représailles | adj | C1 | intiqāmī | اِنْتِقَامِيَّةٌ · اِنْتِقَامِيُّونَ | كَانَ رَدُّهُ اِنْتِقَامِيًّا وَقَاسِيًا. | Sa réaction a été vindicative et dure.
 ar:caractere:adam-al-iktirath | عَدَمُ الِاكْتِرَاثِ | indifférence, manque d'intérêt | n | C1 | ʿadam al-iktirāth | - | قَابَلَ الْجَمِيعُ شَكْوَاهُ بِعَدَمِ الِاكْتِرَاثِ. | Tous ont accueilli sa plainte avec indifférence.
 ar:caractere:muhabah | مُحَابَاةٌ | favoritisme | n | C1 | muḥābāh | - | مَنَعَ الْمُدِيرُ الْمُحَابَاةَ فِي التَّوْظِيفِ. | Le directeur a interdit le favoritisme dans le recrutement.
-ar:caractere:hasan-al-jiwar | حَسَنُ الْجِوَارِ | de bon voisinage, bon voisin | adj | C1 | ḥasan al-jiwār | حَسَنَةُ الْجِوَارِ · حَسَنُو الْجِوَارِ | هُوَ جَارٌ حَسَنُ الْجِوَارِ. | C'est un voisin de bon voisinage.
+ar:caractere:hasan-al-jiwar | حَسَنُ الْجِوَارِ | de bon voisinage, bon voisin | adj | C1 | ḥasan al-jiwār | حَسَنَةُ الْجِوَارِ · حَسَنُو الْجِوَارِ | هُوَ جَارٌ حَسَنُ الْجِوَارِ. | C'est un voisin avec qui le voisinage est agréable.
 ar:caractere:bahith-an-al-ithara | بَاحِثٌ عَنِ الْإِثَارَةِ | amateur de sensations fortes | n | C1 | bāḥith ʿan al-ithāra | - | أَخِي بَاحِثٌ عَنِ الْإِثَارَةِ فَيَتَسَلَّقُ الْجِبَالَ. | Mon frère aime les sensations fortes et escalade les montagnes.
 ar:caractere:najm-said | نَجْمٌ صَاعِدٌ | personne brillante, étoile montante | n | C1 | najm ṣāʿid | نُجُومٌ صَاعِدَةٌ | أَصْبَحَ الشَّابُّ نَجْمًا صَاعِدًا فِي الشَّرِكَةِ. | Le jeune homme est devenu une étoile montante dans l'entreprise.
 ar:caractere:ali-as-sawt | عَالِي الصَّوْتِ | qui parle fort, bruyant | adj | C1 | ʿālī aṣ-ṣawt | عَالِيَةُ الصَّوْتِ · عَالُو الصَّوْتِ | الْجَارُ عَالِي الصَّوْتِ يُزْعِجُ النَّاسَ. | Le voisin qui parle fort dérange les gens.
 ar:caractere:dhib-munfarid | ذِئْبٌ مُنْفَرِدٌ | loup solitaire | n | C1 | dhiʾb munfarid | - | يَعِيشُ الرَّجُلُ كَذِئْبٍ مُنْفَرِدٍ بَعِيدًا عَنِ النَّاسِ. | L'homme vit comme un loup solitaire loin des gens.
-ar:caractere:mutaaddid-al-mawahib | مُتَعَدِّدُ الْمَوَاهِبِ | touche-à-tout, aux talents multiples | adj | C1 | mutaʿaddid al-mawāhib | مُتَعَدِّدَةُ الْمَوَاهِبِ · مُتَعَدِّدُو الْمَوَاهِبِ | كَانَ الْفَنَّانُ مُتَعَدِّدَ الْمَوَاهِبِ. | L'artiste avait des talents multiples.
+ar:caractere:mutaaddid-al-mawahib | مُتَعَدِّدُ الْمَوَاهِبِ | polyvalent, aux talents multiples | adj | C1 | mutaʿaddid al-mawāhib | مُتَعَدِّدَةُ الْمَوَاهِبِ · مُتَعَدِّدُو الْمَوَاهِبِ | كَانَ الْفَنَّانُ مُتَعَدِّدَ الْمَوَاهِبِ. | L'artiste avait des talents multiples.
 ar:caractere:min-khirat-an-nas | مِنْ خِيرَةِ النَّاسِ | le sel de la terre, quelqu'un de bien | expr | C1 | min khīrat an-nās | - | جَارُنَا مِنْ خِيرَةِ النَّاسِ. | Notre voisin est le sel de la terre.
 ar:caractere:shaytana | شَيْطَنَةٌ | espièglerie, malice d'enfant | n | C1 | shayṭana | شَيْطَنَاتٌ | ضَحِكْنَا مِنْ شَيْطَنَةِ الطِّفْلِ. | Nous avons ri de l'espièglerie de l'enfant.
 ar:caractere:nudj | نُضْجٌ | maturité ; maturation | n | C1 | nuḍj | - | يَظْهَرُ نُضْجُ الشَّابِّ فِي كَلَامِهِ. | La maturité du jeune homme se voit dans ses paroles.
@@ -423,7 +422,7 @@ ar:frequence:kasila | كَسِلَ | être paresseux | v | C2 | kasila | يَك�
 ar:caractere:ithari | إِيثَارِيٌّ | altruiste | adj | C2 | īthārī | إِيثَارِيَّةٌ · إِيثَارِيُّونَ | الْمُتَطَوِّعُ إِنْسَانٌ إِيثَارِيٌّ يُقَدِّمُ غَيْرَهُ عَلَى نَفْسِهِ. | Le bénévole est altruiste : il met les autres avant lui-même.
 ar:caractere:gharabat-atwar | غَرَابَةُ أَطْوَارٍ | excentricité | n | C2 | gharābat aṭwār | - | اِشْتُهِرَ الْعَالِمُ بِغَرَابَةِ أَطْوَارِهِ. | Le savant était célèbre pour son excentricité.
 ar:caractere:jasha | جَشَعٌ | cupidité, avidité | n | C2 | jashaʿ | - | أَهْلَكَ الْجَشَعُ كَثِيرًا مِنَ التُّجَّارِ. | La cupidité a perdu beaucoup de commerçants.
-ar:caractere:mutasallit | مُتَسَلِّطٌ | autoritaire, dominateur | adj | C2 | mutasallit | مُتَسَلِّطَةٌ · مُتَسَلِّطُونَ | لَا يُحِبُّ الْمُوَظَّفُونَ مُدِيرًا مُتَسَلِّطًا. | Les employés n'aiment pas un directeur autoritaire.
+ar:caractere:mutasallit | مُتَسَلِّطٌ | autoritaire, dominateur | adj | C2 | mutasalliṭ | مُتَسَلِّطَةٌ · مُتَسَلِّطُونَ | لَا يُحِبُّ الْمُوَظَّفُونَ مُدِيرًا مُتَسَلِّطًا. | Les employés n'aiment pas un directeur autoritaire.
 ar:caractere:nazwa | نَزْوَةٌ | caprice, lubie | n | C2 | nazwa | نَزَوَاتٌ | اِشْتَرَى السَّاعَةَ لِنَزْوَةٍ عَابِرَةٍ. | Il a acheté la montre sur un caprice passager.
 ar:caractere:tufuli | طُفُولِيٌّ | infantile, puéril | adj | C2 | ṭufūlī | طُفُولِيَّةٌ · طُفُولِيُّونَ | تَصَرُّفُهُ طُفُولِيٌّ لَا يَلِيقُ بِرَجُلٍ كَبِيرٍ. | Sa conduite est puérile et ne convient pas à un grand homme.
 ar:caractere:mutashaddiq | مُتَشَدِّقٌ | grandiloquent, pompeux | adj | C2 | mutashaddiq | مُتَشَدِّقَةٌ · مُتَشَدِّقُونَ | كَانَ الْخَطِيبُ مُتَشَدِّقًا يُكْثِرُ مِنَ الْكَلِمَاتِ الْغَرِيبَةِ. | L'orateur était grandiloquent et abusait des mots rares.
@@ -528,6 +527,6 @@ ar:caractere:haris-ala-at-tafasil | حَرِيصٌ عَلَى التَّفَاص
 ar:caractere:khawwar | خَوَّارٌ | pusillanime, sans courage | adj | C2 | khawwār | خَوَّارَةٌ · خَوَّارُونَ | لَا يَصْلُحُ الْخَوَّارُ قَائِدًا. | Un pusillanime ne peut être un chef.
 ar:caractere:muwazaba | مُوَاظَبَةٌ | assiduité | n | C2 | muwāẓaba | - | نَجَحَ بِفَضْلِ مُوَاظَبَتِهِ عَلَى الدِّرَاسَةِ. | Il a réussi grâce à son assiduité dans les études.
 ar:caractere:mutasayyid-al-akhta | مُتَصَيِّدُ الْأَخْطَاءِ | chicaneur, qui cherche la petite bête | adj | C2 | mutaṣayyid al-akhṭāʾ | - | لَا تَكُنْ مُتَصَيِّدَ الْأَخْطَاءِ. | Ne cherche pas la petite bête.
-ar:caractere:mutraf | مُتْرَفٌ | nanti, homme vivant dans l'opulence | n | C2 | mutraf | مُتْرَفُونَ | عَاشَ الْمُتْرَفُ فِي قَصْرٍ وَاسِعٍ. | Le sybarite vivait dans un vaste palais.
+ar:caractere:mutraf | مُتْرَفٌ | nanti, homme vivant dans l'opulence | n | C2 | mutraf | مُتْرَفُونَ | عَاشَ الْمُتْرَفُ فِي قَصْرٍ وَاسِعٍ. | L'homme nanti vivait dans un vaste palais.
 `,
 );

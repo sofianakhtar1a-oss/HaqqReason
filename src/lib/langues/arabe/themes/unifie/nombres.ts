@@ -67,7 +67,7 @@ ar:nombres:ahada-ashar | أَحَدَ عَشَرَ | onze | det | A2 | aḥada �
 ar:nombres:ithna-ashar | اِثْنَا عَشَرَ | douze | det | A2 | ithnā ʿashar | - | فِي السَّنَةِ اِثْنَا عَشَرَ شَهْرًا. | Il y a douze mois dans l'année.
 ar:nombres:sittun | سِتُّونَ | soixante | det | A2 | sittūn | - | مَشَيْنَا سِتِّينَ دَقِيقَةً. | Nous avons marché soixante minutes.
 ar:nombres:adda | عَدَّ | compter | v | A2 | ʿadda | يَعُدُّ · عَدٌّ | عَدَّ الْوَلَدُ الْكُتُبَ. | Le garçon a compté les livres.
-ar:nombres:thulth | ثُلُثٌ | tiers | n | A2 | thulth | أَثْلَاثٌ | ثُلُثُ الْكِتَابِ سَهْلٌ. | Le tiers du livre est facile.
+ar:nombres:thulth | ثُلُثٌ | tiers | n | A2 | thuluth | أَثْلَاثٌ | ثُلُثُ الْكِتَابِ سَهْلٌ. | Le tiers du livre est facile.
 ar:nombres:thamin | ثَامِنٌ | huitième | adj | A2 | thāmin | ثَامِنَةٌ | الدَّرْسُ الثَّامِنُ سَهْلٌ. | La huitième leçon est facile.
 ar:nombres:tasi | تَاسِعٌ | neuvième | adj | A2 | tāsiʿ | تَاسِعَةٌ | أَنَا فِي الصَّفِّ التَّاسِعِ. | Je suis en neuvième année.
 ar:nombres:thalatha-ashar | ثَلَاثَةَ عَشَرَ | treize | det | A2 | thalātha ʿashar | - | أَخِي عُمْرُهُ ثَلَاثَةَ عَشَرَ عَامًا. | Mon frère a treize ans.
@@ -99,7 +99,7 @@ ar:frequence:daafa | ضَاعَفَ | doubler, multiplier | v | B1 | ḍāʿafa 
 ar:frequence:wazana | وَازَنَ | équilibrer, comparer ; contrebalancer | v | B1 | wāzana | يُوَازِنُ · مُوَازَنَةٌ | وَازَنَ الطَّالِبُ بَيْنَ الرَّأْيَيْنِ. | L'étudiant a comparé les deux opinions.
 ar:frequence:wazana-peser | وَزَنَ | peser | v | B1 | wazana | يَزِنُ · وَزْنٌ | وَزَنَ الْبَائِعُ الْفَاكِهَةَ أَمَامَ الزَّبُونِ. | Le vendeur a pesé les fruits devant le client.
 ar:nombres:kasr | كَسْرٌ | fraction | n | B1 | kasr | كُسُورٌ | النِّصْفُ كَسْرٌ بَسِيطٌ. | La moitié est une fraction simple.
-ar:frequence:mudaaf | مُضَاعَفٌ | doublé, multiplié | adj | B1 | muḍāʿaf | مُضَاعَفَةٌ · مُضَاعَفُونَ | بَذَلَ الْفَرِيقُ جُهْدًا مُضَاعَفًا. | L'équipe a fourni un effort redoublé.
+ar:frequence:mudaaf | مُضَاعَفٌ | doublé, multiplié | adj | B1 | muḍāʿaf | مُضَاعَفَةٌ | بَذَلَ الْفَرِيقُ جُهْدًا مُضَاعَفًا. | L'équipe a fourni un effort redoublé.
 ar:frequence:tadaafa | تَضَاعَفَ | doubler, se multiplier | v | B1 | taḍāʿafa | يَتَضَاعَفُ · تَضَاعُفٌ | تَضَاعَفَتْ أَسْعَارُ الْخُبْزِ فِي سَنَةٍ وَاحِدَةٍ. | Les prix du pain ont doublé en une seule année.
 ar:frequence:miqyas | مِقْيَاسٌ | instrument de mesure, échelle | n | B1 | miqyās | مَقَايِيسُ | نَسْتَعْمِلُ مِقْيَاسًا لِقِيَاسِ الْحَرَارَةِ. | Nous utilisons un instrument pour mesurer la chaleur.
 ar:frequence:baqiyya | بَقِيَّةٌ | reste ; résidu | n | B1 | baqiyya | بَقَايَا | أَكَلْنَا الطَّعَامَ وَتَرَكْنَا بَقِيَّةَ الْخُبْزِ. | Nous avons mangé le repas et laissé le reste du pain.

@@ -98,7 +98,7 @@ ar:corps:hajib | حَاجِبٌ | sourcil | n | B1 | ḥājib | حَوَاجِب
 ar:corps:namash | نَمَشٌ | taches de rousseur | n | B1 | namash | - | عَلَى وَجْهِهَا نَمَشٌ خَفِيفٌ. | Elle a de légères taches de rousseur sur le visage.
 ar:corps:masha-ala-atraf-asabiih | مَشَى عَلَى أَطْرَافِ أَصَابِعِهِ | marcher sur la pointe des pieds | expr | B1 | mashā ʿalā aṭrāf aṣābiʿih | - | مَشَى الْوَلَدُ عَلَى أَطْرَافِ أَصَابِعِهِ حَتَّى لَا يُوقِظَ أُمَّهُ. | Le garçon a marché sur la pointe des pieds pour ne pas réveiller sa mère.
 ar:corps:warik | وَرِكٌ | hanche | n | B1 | warik | أَوْرَاكٌ | شَعَرَ الْمَرِيضُ بِأَلَمٍ فِي وَرِكِهِ. | Le malade a senti une douleur à la hanche.
-ar:corps:kab | كَعْبٌ | talon (du pied) | n | B1 | kaʿb | كُعُوبٌ | جَرَحَ الْحِذَاءُ الْجَدِيدُ كَعْبِي. | Les chaussures neuves m'ont blessé le talon.
+ar:corps:kab | كَعْبٌ | talon ; malléole (os de la cheville) | n | B1 | kaʿb | كُعُوبٌ | جَرَحَ الْحِذَاءُ الْجَدِيدُ كَعْبِي. | Les chaussures neuves m'ont blessé le talon.
 ar:corps:fakk | فَكٌّ | mâchoire | n | B1 | fakk | فُكُوكٌ | تَحَرَّكَ فَكُّ الطِّفْلِ وَهُوَ يَمْضُغُ الْخُبْزَ. | La mâchoire de l'enfant bougeait pendant qu'il mâchait le pain.
 ar:corps:rimsh | رِمْشٌ | cil | n | B1 | rimsh | رُمُوشٌ | لِلطِّفْلَةِ رُمُوشٌ طَوِيلَةٌ. | La fillette a de longs cils.
 ar:corps:qabda | قَبْضَةٌ | poing, poignée | n | B1 | qabḍa | قَبَضَاتٌ | شَدَّ الرَّجُلُ قَبْضَتَهُ مِنَ الْغَضَبِ. | L'homme a serré le poing de colère.
@@ -247,7 +247,7 @@ ar:corps:dail-al-jism | ضَئِيلُ الْجِسْمِ | menu, frêle | adj |
 ar:corps:luab | لُعَابٌ | salive | n | C1 | luʿāb | - | يَسِيلُ لُعَابُ الطِّفْلِ أَثْنَاءَ النَّوْمِ. | L'enfant bave pendant son sommeil.
 ar:corps:mathana | مَثَانَةٌ | vessie | n | C1 | mathāna | مَثَانَاتٌ | يَشْعُرُ الْمَرِيضُ بِأَلَمٍ فِي الْمَثَانَةِ. | Le malade ressent une douleur à la vessie.
 ar:corps:hadaqa | حَدَقَةٌ | pupille (de l'œil) | n | C1 | ḥadaqa | حَدَقٌ | تَتَّسِعُ حَدَقَةُ الْعَيْنِ فِي الظَّلَامِ. | La pupille de l'œil se dilate dans l'obscurité.
-ar:corps:tablat-al-udhn | طَبْلَةُ الْأُذُنِ | tympan | n | C1 | ṭablat al-udhn | - | اِنْثَقَبَتْ طَبْلَةُ أُذُنِهِ. | Son tympan s'est perforé.
+ar:corps:tablat-al-udhn | طَبْلَةُ الْأُذُنِ | tympan | n | C1 | ṭablat al-udhun | - | اِنْثَقَبَتْ طَبْلَةُ أُذُنِهِ. | Son tympan s'est perforé.
 ar:corps:mafsil-al-isba | مَفْصِلُ الْإِصْبَعِ | jointure, articulation du doigt | n | C1 | mafṣil al-iṣbaʿ | مَفَاصِلُ الْأَصَابِعِ | يُؤْلِمُنِي مَفْصِلُ إِصْبَعِي. | L'articulation de mon doigt me fait mal.
 ar:corps:surra | سُرَّةٌ | nombril | n | C1 | surra | سُرَرٌ | تَقَعُ السُّرَّةُ فِي وَسَطِ الْبَطْنِ. | Le nombril est au milieu du ventre.
 ar:corps:tarannaha | تَرَنَّحَ | tituber ; vaciller, chanceler | v | C1 | tarannaḥa | يَتَرَنَّحُ · تَرَنُّحٌ | تَرَنَّحَ الْجَرِيحُ ثُمَّ سَقَطَ. | Le blessé a titubé puis il est tombé.

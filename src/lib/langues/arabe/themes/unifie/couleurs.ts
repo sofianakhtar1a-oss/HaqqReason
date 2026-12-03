@@ -38,7 +38,7 @@ ar:couleurs:dayyiq | ضَيِّقٌ | étroit | adj | A2 | ḍayyiq | ضَيِّ
 ar:couleurs:mustaqim | مُسْتَقِيمٌ | droit ; direct | adj | A2 | mustaqīm | مُسْتَقِيمَةٌ · مُسْتَقِيمُونَ | الطَّرِيقُ مُسْتَقِيمٌ. | La route est droite.
 ar:couleurs:nuqta | نُقْطَةٌ | point | n | A2 | nuqṭa | نُقَطٌ | ضَعْ نُقْطَةً فَوْقَ الْحَرْفِ. | Mets un point au-dessus de la lettre.
 ar:couleurs:raqiq | رَقِيقٌ | fin, mince, délicat | adj | A2 | raqīq | رَقِيقَةٌ · رِقَاقٌ | هٰذِهِ الْوَرَقَةُ رَقِيقَةٌ. | Cette feuille est fine.
-ar:frequence:mukhattat | مُخَطَّطٌ | planifié, rayé | adj | A2 | mukhaṭṭaṭ | مُخَطَّطَةٌ · مُخَطَّطُونَ | كَانَ كُلُّ شَيْءٍ مُخَطَّطًا مِنْ قَبْلُ. | Tout était planifié à l'avance.
+ar:frequence:mukhattat | مُخَطَّطٌ | planifié, rayé | adj | A2 | mukhaṭṭaṭ | مُخَطَّطَةٌ | كَانَ كُلُّ شَيْءٍ مُخَطَّطًا مِنْ قَبْلُ. | Tout était planifié à l'avance.
 ar:couleurs:jild | جِلْدٌ | cuir, peau | n | A2 | jild | جُلُودٌ | حِذَائِي مِنْ جِلْدٍ. | Mes chaussures sont en cuir.
 ar:couleurs:murabba | مُرَبَّعٌ | carré | n | A2 | murabbaʿ | مُرَبَّعَاتٌ | رَسَمَ الْوَلَدُ مُرَبَّعًا. | Le garçon a dessiné un carré.
 ar:couleurs:muthallath | مُثَلَّثٌ | triangle | n | A2 | muthallath | مُثَلَّثَاتٌ | رَسَمْتُ مُثَلَّثًا عَلَى الْوَرَقَةِ. | J'ai dessiné un triangle sur la feuille.
@@ -46,7 +46,7 @@ ar:couleurs:burtuqali | بُرْتُقَالِيٌّ | orange | adj | A2 | burtu
 ar:couleurs:bunni | بُنِّيٌّ | marron | adj | A2 | bunnī | بُنِّيَّةٌ | عِنْدِي حِذَاءٌ بُنِّيٌّ. | J'ai une paire de chaussures marron.
 ar:couleurs:ramadi | رَمَادِيٌّ | gris | adj | A2 | ramādī | رَمَادِيَّةٌ | السَّحَابُ رَمَادِيٌّ. | Les nuages sont gris.
 ar:couleurs:wardi | وَرْدِيٌّ | rose | adj | A2 | wardī | وَرْدِيَّةٌ | عِنْدَهَا فُسْتَانٌ وَرْدِيٌّ. | Elle a une robe rose.
-ar:couleurs:fatih | فَاتِحٌ | clair | adj | A2 | fātiḥ | فَاتِحَةٌ · فَاتِحُونَ | عِنْدِي قَمِيصٌ أَزْرَقُ فَاتِحٌ. | J'ai une chemise bleu clair.
+ar:couleurs:fatih | فَاتِحٌ | clair | adj | A2 | fātiḥ | فَاتِحَةٌ | عِنْدِي قَمِيصٌ أَزْرَقُ فَاتِحٌ. | J'ai une chemise bleu clair.
 ar:couleurs:mustatil | مُسْتَطِيلٌ | rectangle | n | A2 | mustaṭīl | مُسْتَطِيلَاتٌ | شَكْلُ السَّبُّورَةِ مُسْتَطِيلٌ. | Le tableau a la forme d'un rectangle.
 ar:couleurs:hilal | هِلَالٌ | croissant | n | A2 | hilāl | أَهِلَّةٌ | ظَهَرَ هِلَالُ رَمَضَانَ. | Le croissant de Ramadan est apparu.
 ar:couleurs:najma | نَجْمَةٌ | étoile (forme) | n | A2 | najma | نَجْمَاتٌ | فِي السَّمَاءِ نَجْمَةٌ لَامِعَةٌ. | Il y a une étoile brillante dans le ciel.
@@ -54,10 +54,10 @@ ar:couleurs:samik | سَمِيكٌ | épais | adj | A2 | samīk | سَمِيكَ
 ar:couleurs:qumash | قُمَاشٌ | tissu | n | A2 | qumāsh | أَقْمِشَةٌ | هٰذَا الْقُمَاشُ نَاعِمٌ. | Ce tissu est doux.
 ar:couleurs:suf | صُوفٌ | laine | n | A2 | ṣūf | أَصْوَافٌ | الْجَوْرَبُ مِنَ الصُّوفِ. | La chaussette est en laine.
 ar:couleurs:qutn | قُطْنٌ | coton | n | A2 | quṭn | - | الْقَمِيصُ مِنَ الْقُطْنِ. | La chemise est en coton.
-ar:couleurs:ghamiq | غَامِقٌ | foncé | adj | A2 | ghāmiq | غَامِقَةٌ · غَامِقُونَ | أُحِبُّ اللَّوْنَ الْأَخْضَرَ الْغَامِقَ. | J'aime le vert foncé.
+ar:couleurs:ghamiq | غَامِقٌ | foncé | adj | A2 | ghāmiq | غَامِقَةٌ | أُحِبُّ اللَّوْنَ الْأَخْضَرَ الْغَامِقَ. | J'aime le vert foncé.
 ar:couleurs:azraq-dakin | أَزْرَقُ دَاكِنٌ | bleu foncé | adj | A2 | azraq dākin | زَرْقَاءُ دَاكِنَةٌ | لَبِسَ الرَّجُلُ بَدْلَةً زَرْقَاءَ دَاكِنَةً. | L'homme portait un costume bleu foncé.
 ar:couleurs:azraq-fatih | أَزْرَقُ فَاتِحٌ | bleu clair | adj | A2 | azraq fātiḥ | زَرْقَاءُ فَاتِحَةٌ | لَوْنُ السَّمَاءِ أَزْرَقُ فَاتِحٌ. | La couleur du ciel est bleu clair.
-ar:couleurs:mulawwan | مُلَوَّنٌ | coloré | adj | A2 | mulawwan | مُلَوَّنَةٌ · مُلَوَّنُونَ | رَسَمَ الْأَطْفَالُ لَوْحَةً مُلَوَّنَةً. | Les enfants ont dessiné un tableau coloré.
+ar:couleurs:mulawwan | مُلَوَّنٌ | coloré | adj | A2 | mulawwan | مُلَوَّنَةٌ | رَسَمَ الْأَطْفَالُ لَوْحَةً مُلَوَّنَةً. | Les enfants ont dessiné un tableau coloré.
 ar:couleurs:samawi | سَمَاوِيٌّ | bleu ciel, céleste | adj | A2 | samāwī | سَمَاوِيَّةٌ | لَبِسَتِ الْبِنْتُ ثَوْبًا سَمَاوِيَّ اللَّوْنِ. | La fille a mis une robe bleu ciel.
 ar:frequence:zawiya | زَاوِيَةٌ | coin, angle | n | B1 | zāwiya | زَوَايَا | جَلَسَ الْقِطُّ فِي زَاوِيَةِ الْغُرْفَةِ. | Le chat s'est assis dans le coin de la pièce.
 ar:frequence:sulb | صُلْبٌ | solide, dur | adj | B1 | ṣulb | صُلْبَةٌ · صِلَابٌ | هٰذَا الْحَجَرُ صُلْبٌ جِدًّا. | Cette pierre est très dure.
@@ -81,8 +81,8 @@ ar:couleurs:akhdar-nanai | أَخْضَرُ نَعْنَاعِيٌّ | vert ment
 ar:couleurs:bunni-dakin | بُنِّيٌّ دَاكِنٌ | brun foncé, marron chocolat | adj | B1 | bunnī dākin | بُنِّيَّةٌ دَاكِنَةٌ | عَيْنَاهُ بُنِّيَّتَانِ دَاكِنَتَانِ. | Ses yeux sont brun foncé.
 ar:couleurs:abyad-aji | أَبْيَضُ عَاجِيٌّ | blanc cassé, ivoire | adj | B1 | abyaḍ ʿājī | بَيْضَاءُ عَاجِيَّةٌ | جُدْرَانُ الْبَيْتِ بَيْضَاءُ عَاجِيَّةٌ. | Les murs de la maison sont blanc cassé.
 ar:couleurs:mustatil-ash-shakl | مُسْتَطِيلُ الشَّكْلِ | rectangulaire | adj | B1 | mustaṭīl ash-shakl | مُسْتَطِيلَةُ الشَّكْلِ | الطَّاوِلَةُ مُسْتَطِيلَةُ الشَّكْلِ. | La table est rectangulaire.
-ar:frequence:munhani | مُنْحَنٍ | courbé, incurvé | adj | B2 | munḥanī | مُنْحَنِيَةٌ · مُنْحَنُونَ | الطَّرِيقُ مُنْحَنٍ قُرْبَ الْجَبَلِ. | La route est en courbe près de la montagne.
-ar:frequence:mustadir | مُسْتَدِيرٌ | rond | adj | B2 | mustadīr | مُسْتَدِيرَةٌ · مُسْتَدِيرُونَ | الْقَمَرُ مُسْتَدِيرٌ هٰذِهِ اللَّيْلَةَ. | La lune est ronde cette nuit.
+ar:frequence:munhani | مُنْحَنٍ | courbé, incurvé | adj | B2 | munḥan | مُنْحَنِيَةٌ | الطَّرِيقُ مُنْحَنٍ قُرْبَ الْجَبَلِ. | La route est en courbe près de la montagne.
+ar:frequence:mustadir | مُسْتَدِيرٌ | rond | adj | B2 | mustadīr | مُسْتَدِيرَةٌ | الْقَمَرُ مُسْتَدِيرٌ هٰذِهِ اللَّيْلَةَ. | La lune est ronde cette nuit.
 ar:frequence:lawwana | لَوَّنَ | colorer ; colorier | v | B2 | lawwana | يُلَوِّنُ · تَلْوِينٌ | لَوَّنَ الطِّفْلُ الرَّسْمَ بِالْأَقْلَامِ. | L'enfant a colorié le dessin avec des crayons.
 ar:couleurs:makhrut | مَخْرُوطٌ | cône | n | B2 | makhrūṭ | مَخَارِيطُ | شَكْلُ الْخَيْمَةِ يُشْبِهُ الْمَخْرُوطَ. | La forme de la tente ressemble à un cône.
 ar:couleurs:mukhammas | مُخَمَّسٌ | pentagone | n | B2 | mukhammas | مُخَمَّسَاتٌ | رَسَمَ الطَّالِبُ مُخَمَّسًا عَلَى السَّبُّورَةِ. | L'élève a dessiné un pentagone au tableau.
@@ -112,7 +112,7 @@ ar:couleurs:aswad-halik | أَسْوَدُ حَالِكٌ | noir complet, noir d
 ar:couleurs:wardi-salmuni | وَرْدِيٌّ سَلْمُونِيٌّ | rose saumon | adj | B2 | wardī salmūnī | وَرْدِيَّةٌ سَلْمُونِيَّةٌ | اِشْتَرَيْتُ وِشَاحًا وَرْدِيًّا سَلْمُونِيًّا. | J'ai acheté une écharpe rose saumon.
 ar:couleurs:khatt-mutaarrij | خَطٌّ مُتَعَرِّجٌ | zigzag, ligne brisée | n | B2 | khaṭṭ mutaʿarrij | خُطُوطٌ مُتَعَرِّجَةٌ | رَسَمَ الطِّفْلُ خَطًّا مُتَعَرِّجًا عَلَى الْوَرَقَةِ. | L'enfant a dessiné un zigzag sur la feuille.
 ar:frequence:bayyada | بَيَّضَ | blanchir | v | C1 | bayyaḍa | يُبَيِّضُ · تَبْيِيضٌ | بَيَّضَ الْعُمَّالُ جُدْرَانَ الْبَيْتِ. | Les ouvriers ont blanchi les murs de la maison.
-ar:frequence:bahit | بَاهِتٌ | terne, pâle ; fade | adj | C1 | bāhit | بَاهِتَةٌ · بَاهِتُونَ | لَوْنُ الْجِدَارِ بَاهِتٌ. | La couleur du mur est terne.
+ar:frequence:bahit | بَاهِتٌ | terne, pâle ; fade | adj | C1 | bāhit | بَاهِتَةٌ | لَوْنُ الْجِدَارِ بَاهِتٌ. | La couleur du mur est terne.
 ar:frequence:bariq | بَرِيقٌ | éclat | n | C1 | barīq | - | أَعْجَبَنِي بَرِيقُ الذَّهَبِ فِي الْمَتْجَرِ. | J'ai aimé l'éclat de l'or dans la boutique.
 ar:frequence:thaqb | ثَقْبٌ | trou | n | C1 | thaqb | ثُقُوبٌ | فِي الْحَائِطِ ثَقْبٌ صَغِيرٌ. | Il y a un petit trou dans le mur.
 ar:frequence:khiffa | خِفَّةٌ | légèreté | n | C1 | khiffa | - | رَكَضَ الْغَزَالُ بِخِفَّةٍ بَيْنَ الْأَشْجَارِ. | La gazelle a couru avec légèreté entre les arbres.

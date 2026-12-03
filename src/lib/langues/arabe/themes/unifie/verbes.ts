@@ -131,7 +131,7 @@ ar:verbes:irtakaba-khataan | اِرْتَكَبَ خَطَأً | faire une erreu
 ar:verbes:qala-al-haqiqa | قَالَ الْحَقِيقَةَ | dire la vérité | expr | A2 | qāla al-ḥaqīqa | - | قَالَ الْوَلَدُ الْحَقِيقَةَ لِأُمِّهِ. | Le garçon a dit la vérité à sa mère.
 ar:verbes:ahraza-taqadduman | أَحْرَزَ تَقَدُّمًا | faire des progrès | expr | A2 | aḥraza taqadduman | - | أَحْرَزَ الطَّالِبُ تَقَدُّمًا وَاضِحًا فِي الْعَرَبِيَّةِ. | L'élève a fait des progrès nets en arabe.
 ar:verbes:qaddama-nasiha | قَدَّمَ نَصِيحَةً | donner un conseil | expr | A2 | qaddama naṣīḥa | - | قَدَّمَ لِي صَدِيقِي نَصِيحَةً مُفِيدَةً. | Mon ami m'a donné un conseil utile.
-ar:verbes:katama-as-sirr | كَتَمَ السِّرَّ | garder un secret ; garder secret | expr | A2 | katama as-sirr | - | كَتَمَتِ الْبِنْتُ السِّرَّ عَنْ أُمِّهَا. | La fille a gardé le secret vis-à-vis de sa mère.
+ar:verbes:katama-as-sirr | كَتَمَ السِّرَّ | garder un secret, taire un secret | expr | A2 | katama as-sirr | - | كَتَمَتِ الْبِنْتُ السِّرَّ عَنْ أُمِّهَا. | La fille a gardé le secret vis-à-vis de sa mère.
 ar:verbes:qaddama-iqtirahan | قَدَّمَ اقْتِرَاحًا | faire une suggestion | expr | A2 | qaddama iqtirāḥan | - | قَدَّمَ التِّلْمِيذُ اقْتِرَاحًا لِلْمُعَلِّمِ. | L'élève a fait une suggestion au maître.
 ar:verbes:qataa-wadan | قَطَعَ وَعْدًا | faire une promesse | expr | A2 | qaṭaʿa waʿdan | - | قَطَعَ أَبِي وَعْدًا بِزِيَارَتِنَا. | Mon père a promis de nous rendre visite.
 ar:verbes:tamanna-umniyya | تَمَنَّى أُمْنِيَةً | formuler un souhait, faire un vœu | expr | A2 | tamannā umniyya | - | تَمَنَّى الْوَلَدُ أُمْنِيَةً غَالِيَةً: أَنْ يَصِيرَ طَبِيبًا. | Le garçon a formulé un souhait cher : devenir médecin.
@@ -230,7 +230,7 @@ ar:frequence:wafa | وَفَى | tenir sa parole | v | B1 | wafā | يَفِي �
 ar:frequence:wahaba | وَهَبَ | donner, faire don | v | B1 | wahaba | يَهَبُ · هِبَةٌ | وَهَبَ الرَّجُلُ مَالَهُ لِلْفُقَرَاءِ. | L'homme a fait don de ses biens aux pauvres.
 ar:frequence:khadaa-se | خَضَعَ | se soumettre | v | B1 | khaḍaʿa | يَخْضَعُ · خُضُوعٌ | خَضَعَ الْجَمِيعُ لِلْقَانُونِ دُونَ اسْتِثْنَاءٍ. | Tous se sont soumis à la loi sans exception.
 ar:frequence:shakka | شَكَّ | douter | v | B1 | shakka | يَشُكُّ · شَكٌّ | لَا أَشُكُّ فِي صِدْقِكَ. | Je ne doute pas de ta sincérité.
-ar:frequence:dabata | ضَبَطَ | régler, maîtriser, saisir | v | B1 | ḍabaṭa | يَضْبِطُ · ضَبْطٌ | ضَبَطَتِ الشُّرْطَةُ اللِّصَّ أَمْسِ. | La police a pris le voleur sur le fait hier.
+ar:frequence:dabata | ضَبَطَ | régler, maîtriser, saisir | v | B1 | ḍabaṭa | يَضْبِطُ · ضَبْطٌ | ضَبَطَتِ الشُّرْطَةُ اللِّصَّ أَمْسِ. | La police a arrêté le voleur hier.
 ar:frequence:faragha | فَرَغَ | finir, se vider | v | B1 | faragha | يَفْرُغُ · فَرَاغٌ | فَرَغَ الطَّالِبُ مِنَ الْوَاجِبِ مُبَكِّرًا. | L'élève a fini ses devoirs tôt.
 ar:frequence:lafata | لَفَتَ | tourner, attirer (l'attention) | v | B1 | lafata | يَلْفِتُ · لَفْتٌ | لَفَتَ الْخَبَرُ اِنْتِبَاهَ النَّاسِ. | La nouvelle a attiré l'attention des gens.
 ar:verbes:daa | دَعَا | inviter, invoquer ; appeler | v | B1 | daʿā | يَدْعُو · دُعَاءٌ | دَعَوْتُ صَدِيقِي إِلَى الْعَشَاءِ. | J'ai invité mon ami au dîner.
@@ -312,7 +312,7 @@ ar:frequence:hamida | حَمِدَ | louer, remercier | v | B2 | ḥamida | يَ
 ar:frequence:khatama | خَتَمَ | sceller, clore, achever | v | B2 | khatama | يَخْتِمُ · خَتْمٌ | خَتَمَ الْوَلَدُ حِفْظَ الْقُرْآنِ فِي الصَّيْفِ. | L'enfant a achevé la mémorisation du Coran durant l'été.
 ar:frequence:khataba-prononcer | خَطَبَ | prononcer un sermon, demander en mariage | v | B2 | khaṭaba | يَخْطُبُ · خُطْبَةٌ | خَطَبَ الْإِمَامُ فِي النَّاسِ يَوْمَ الْجُمُعَةِ. | L'imam a prononcé un sermon devant les gens le vendredi.
 ar:frequence:khalata | خَلَطَ | mélanger | v | B2 | khalaṭa | يَخْلِطُ · خَلْطٌ | خَلَطَ الطَّبَّاخُ الطَّحِينَ بِالْمَاءِ. | Le cuisinier a mélangé la farine avec l'eau.
-ar:frequence:razaqa | رَزَقَ | pourvoir, accorder des biens | v | B2 | razaqa | يَرْزُقُ · رِزْقٌ | اللّٰهُ يَرْزُقُ مَنْ يَشَاءُ. | Dieu accorde ses biens à qui Il veut.
+ar:frequence:razaqa | رَزَقَ | pourvoir, accorder des biens | v | B2 | razaqa | يَرْزُقُ · رِزْقٌ | اللّٰهُ يَرْزُقُ مَنْ يَشَاءُ. | Dieu accorde Ses biens à qui Il veut.
 ar:frequence:sakhira | سَخِرَ | se moquer | v | B2 | sakhira | يَسْخَرُ · سُخْرِيَةٌ | سَخِرَ الْأَوْلَادُ مِنْ زَمِيلِهِمْ. | Les enfants se sont moqués de leur camarade.
 ar:frequence:salima | سَلِمَ | être sain et sauf | v | B2 | salima | يَسْلَمُ · سَلَامَةٌ | سَلِمَ الرُّكَّابُ مِنَ الْحَادِثِ. | Les passagers sont sortis sains et saufs de l'accident.
 ar:frequence:sadama | صَدَمَ | heurter, choquer | v | B2 | ṣadama | يَصْدِمُ · صَدْمٌ | صَدَمَتِ السَّيَّارَةُ الْجِدَارَ. | La voiture a heurté le mur.

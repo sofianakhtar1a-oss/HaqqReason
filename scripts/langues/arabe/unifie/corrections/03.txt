@@ -1,0 +1,39 @@
+# L'exemple dit « partial » alors que غَيْرَ مُنْحَازٍ signifie impartial
+ar:adjectifs:ghayr-munhaz | exFr | L'arbitre ne prenait parti pour personne.
+# Ordre naturel en français : « une jolie petite fille »
+ar:adjectifs:hasan-al-manzar | exFr | J'ai vu une jolie petite fille.
+# Translittération cohérente avec les harakat (بِالثَّنَاءِ = bi-th-thanāʾ)
+ar:adjectifs:jadir-bi-ath-thana | api | jadīr bi-th-thanāʾ
+# مُسْهِبٌ : س + ه séparés (mus-hib), « mushib » se lirait avec « sh »
+ar:adjectifs:mushib | api | mus-hib
+# نَبَحَ عَلَى = aboyer contre
+ar:animaux:nabaha | exFr | Le chien a aboyé contre l'étranger.
+# زِعْنِفَةٌ : la lettre ع précède le nūn (ziʿnifa), pas zinʿifa
+ar:animaux:zinifa | api | ziʿnifa
+# Le sens « coquillage (palourde) » doublait « coquillage bivalve »
+ar:animaux:mahara | fr | huître, coquillage bivalve
+# القطة est féminin, comme dans les autres fiches
+ar:animaux:kharkhara | exFr | La chatte a ronronné sur mes genoux.
+# ظَبْيٌ est d'abord la gazelle
+ar:animaux:zaby | fr | gazelle, antilope
+ar:animaux:zaby | exFr | La gazelle a couru dans la plaine en fuyant.
+# ظَبْيَةٌ est la gazelle femelle  ; la biche (cervidé) se dit أَيِّلَةٌ
+ar:animaux:zabya | fr | gazelle femelle
+ar:animaux:zabya | exFr | La gazelle a bu à la source.
+# أَنَاكُونْدَا : alif long après le kāf (ū)
+ar:animaux:anakunda | api | anākūndā
+# كُونْدُورٌ : ū long après le kāf
+ar:animaux:kundur | api | kūndūr
+# كُومِيدِيَا : ī long après le mīm
+ar:arts:kumidiya | api | kūmīdiyā
+# رِفْقٌ بِالْحَيَوَانِ = bienveillance, douceur envers les animaux (pas « bien-être animal »)
+ar:animaux:rifq-bi-l-hayawan | fr | bonté envers les animaux, bienveillance envers l'animal
+# Article assimilé : عَلَى الشَّاشَةِ = ʿalā ash-shāsha
+ar:arts:tarjama-ala-sh-shasha | api | tarjama ʿalā ash-shāsha
+# بِيَانُو : bi-yā-nū (pas de ī long)
+ar:arts:dars-al-biyanu | api | dars al-biyānū
+ar:arts:biyanu-dhu-dhayl | api | biyānū dhū dhayl
+# « de l'oud » (instrument)
+ar:arts:azafa | exFr | Le garçon a joué de l'oud à la fête.
+# نَقَشَ = graver, ciseler ; sculpter se dit نَحَتَ
+ar:frequence:naqasha | fr | graver, ciseler

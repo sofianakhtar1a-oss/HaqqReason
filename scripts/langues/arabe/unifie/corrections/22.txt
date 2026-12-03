@@ -1,0 +1,39 @@
+# Le sens premier de مُوَصِّلٌ est « conducteur » (l'exemple l'emploie ainsi) ; « connecteur » vient ensuite
+ar:sciences:muwassil | fr | conducteur, connecteur
+# Sens répété en double dans le champ français
+ar:sciences:naqqaha | fr | réviser, corriger (un texte, un programme) ; retoucher
+# لِيثْيُومٌ : la kasra est suivie de yāʾ, donc ī long (līthyūm)
+ar:sciences:lithyum | api | līthyūm
+# Pluriel humain en -ūna inadapté : le mutant de l'exemple est un animal ; pluriel des êtres non humains
+ar:sciences:mutataffir | formes | مُتَطَفِّرَاتٌ
+# Le pluriel humain en -ūna ne convient pas à un adjectif qui qualifie surtout des choses (fer, métal)
+ar:sciences:mutawahhij | formes | مُتَوَهِّجَةٌ
+# أُوكْتَانٌ : la damma est suivie de wāw, donc ū long (ūktān)
+ar:sciences:uktan | api | ūktān
+# تَكَاثُرٌ signifie aussi multiplication et reproduction (sens les plus courants en biologie)
+ar:sciences:takathur | fr | prolifération, multiplication, reproduction
+# Pluriel humain en -ūna inadapté à un adjectif qui qualifie des produits
+ar:sciences:batrukimawi | formes | بَتْرُوكِيمَاوِيَّةٌ
+# رَنِينٌ désigne d'abord le tintement, la sonorité ; résonance en sens physique
+ar:sciences:ranin | fr | résonance, tintement
+# صِيَاغَةٌ : sens général de formulation, rédaction
+ar:sciences:siyagha | fr | formulation, rédaction
+# Sens le plus courant de نَجْمِيٌّ : stellaire
+ar:sciences:najmiyy | fr | stellaire, astral
+# « élections municipales » : l'adjectif doit s'accorder (الِانْتِخَابَاتُ الْبَلَدِيَّةُ), pas une annexion avec الْبَلَدِيَّةِ ; hamza de liaison en début de mot
+ar:frequence:intikhabat | exAr | تَبْدَأُ الِانْتِخَابَاتُ الْبَلَدِيَّةُ غَدًا.
+# Pluriel humain en -ūna inadapté à l'adjectif « social » (vie sociale, relations sociales)
+ar:frequence:ijtimai | formes | اِجْتِمَاعِيَّةٌ
+# تَحْلِيلٌ طَيْفِيٌّ est d'abord l'analyse spectrale
+ar:sciences:tahlil-tayfiyy | fr | analyse spectrale, spectroscopie
+# وِلَايَةٌ : sens courant d'État (fédéré) à côté de province
+ar:frequence:wilaya | fr | province, État (d'une fédération) ; tutelle, mandat
+# مُعْتَدِلٌ : modéré, et tempéré en parlant du climat (sens de l'exemple)
+ar:frequence:mutadil | fr | modéré, tempéré
+# « grande position » est maladroit en français : مَكَانَةٌ = statut, rang
+ar:frequence:makana | fr | statut, rang, place
+ar:frequence:makana | exFr | Le savant occupe une place éminente dans la société.
+# صُلْحٌ : sens premier = réconciliation, accord de paix entre adversaires (l'exemple)
+ar:frequence:sulh | fr | réconciliation, accord de paix
+# أَهْلِيٌّ : sens le plus courant = privé (école privée, banque privée) puis civil (guerre civile)
+ar:frequence:ahli | fr | privé, civil, familial ; autochtone, indigène

@@ -13,7 +13,7 @@ ar:frequence:quran | قُرْآنٌ | Coran | n | A1 | qurʾān | - | أَقْر
 ar:religion:salah | صَلَاةٌ | prière | n | A1 | ṣalāh | صَلَوَاتٌ | نُصَلِّي خَمْسَ صَلَوَاتٍ فِي الْيَوْمِ. | Nous faisons cinq prières par jour.
 ar:religion:islam | إِسْلَامٌ | islam | n | A1 | islām | - | الْإِسْلَامُ دِينُ الرَّحْمَةِ. | L'islam est la religion de la miséricorde.
 ar:frequence:hadith | حَدِيثٌ | hadith, discours, propos | n | A1 | ḥadīth | أَحَادِيثُ | قَرَأْنَا حَدِيثًا عَنِ الصِّدْقِ. | Nous avons lu un hadith sur la sincérité.
-ar:frequence:islami | إِسْلَامِيٌّ | islamique | adj | A1 | islāmī | إِسْلَامِيَّةٌ · إِسْلَامِيُّونَ | زُرْنَا مَتْحَفًا لِلْفَنِّ الْإِسْلَامِيِّ. | Nous avons visité un musée d'art islamique.
+ar:frequence:islami | إِسْلَامِيٌّ | islamique | adj | A1 | islāmī | إِسْلَامِيَّةٌ | زُرْنَا مَتْحَفًا لِلْفَنِّ الْإِسْلَامِيِّ. | Nous avons visité un musée d'art islamique.
 ar:frequence:shahid | شَهِيدٌ | martyr, témoin | n | A1 | shahīd | شُهَدَاءُ | لِلشَّهِيدِ مَكَانَةٌ عَظِيمَةٌ عِنْدَ اللّٰهِ. | Le martyr a un rang élevé auprès de Dieu.
 ar:frequence:fadl | فَضْلٌ | faveur, mérite | n | A1 | faḍl | - | لِلْمُعَلِّمِ فَضْلٌ كَبِيرٌ عَلَى تَلَامِيذِهِ. | L'enseignant a un grand mérite envers ses élèves.
 ar:religion:salla | صَلَّى | prier | v | A1 | ṣallā | يُصَلِّي · صَلَاةٌ | صَلَّى أَبِي الْفَجْرَ فِي الْمَسْجِدِ. | Mon père a accompli la prière de l'aube à la mosquée.
@@ -45,7 +45,7 @@ ar:frequence:haram | حَرَامٌ | illicite, interdit | adj | A2 | ḥarām |
 ar:frequence:sunna | سُنَّةٌ | tradition (prophétique), usage ; la Sunna | n | A2 | sunna | سُنَنٌ | اِتَّبَعَ الْمُسْلِمُونَ سُنَّةَ نَبِيِّهِمْ. | Les musulmans ont suivi la tradition de leur prophète.
 ar:frequence:fiqh | فِقْهٌ | jurisprudence islamique | n | A2 | fiqh | - | دَرَسَ الطَّالِبُ الْفِقْهَ فِي الْجَامِعَةِ. | L'étudiant a étudié la jurisprudence islamique à l'université.
 ar:religion:imam | إِمَامٌ | imam | n | A2 | imām | أَئِمَّةٌ | يَؤُمُّ الْإِمَامُ النَّاسَ فِي الصَّلَاةِ. | L'imam dirige les gens dans la prière.
-ar:frequence:jihad | جِهَادٌ | effort, lutte, jihad | n | A2 | jihād | - | جِهَادُ النَّفْسِ أَصْعَبُ مِنْ غَيْرِهِ. | La lutte contre soi-même est plus difficile que les autres.
+ar:frequence:jihad | جِهَادٌ | effort, lutte, jihad | n | A2 | jihād | - | جِهَادُ النَّفْسِ أَصْعَبُ مِنْ غَيْرِهِ. | La lutte contre soi-même est plus difficile que toute autre lutte.
 ar:frequence:tafsir | تَفْسِيرٌ | exégèse, explication | n | A2 | tafsīr | تَفَاسِيرُ | قَرَأَ الطَّالِبُ تَفْسِيرَ سُورَةِ الْفَاتِحَةِ. | L'étudiant a lu l'exégèse de la sourate al-Fātiḥa.
 ar:frequence:fitna | فِتْنَةٌ | épreuve, discorde, tentation | n | A2 | fitna | فِتَنٌ | خَافَ النَّاسُ مِنَ الْفِتْنَةِ بَيْنَ الْقَبَائِلِ. | Les gens ont craint la discorde entre les tribus.
 ar:frequence:rizq | رِزْقٌ | subsistance, bienfait | n | A2 | rizq | أَرْزَاقٌ | يَسْعَى الرَّجُلُ فِي طَلَبِ الرِّزْقِ. | L'homme s'efforce de gagner sa subsistance.
@@ -57,7 +57,7 @@ ar:religion:sawm | صَوْمٌ | jeûne | n | A2 | ṣawm | - | صَوْمُ ر
 ar:religion:rukn | رُكْنٌ | pilier | n | A2 | rukn | أَرْكَانٌ | لِلْإِسْلَامِ خَمْسَةُ أَرْكَانٍ. | L'islam a cinq piliers.
 ar:frequence:istijaba | اِسْتِجَابَةٌ | réponse, exaucement | n | A2 | istijāba | اِسْتِجَابَاتٌ | نَرْجُو مِنَ اللّٰهِ اِسْتِجَابَةَ الدُّعَاءِ. | Nous demandons à Allah l'exaucement de la prière.
 ar:frequence:khalq | خَلْقٌ | création, créature | n | A2 | khalq | - | نَتَأَمَّلُ فِي خَلْقِ اللّٰهِ. | Nous méditons sur la création d'Allah.
-ar:frequence:shari | شَرْعِيٌّ | légitime, légal, conforme à la loi religieuse | adj | A2 | sharʿī | شَرْعِيَّةٌ · شَرْعِيُّونَ | هٰذَا حَقٌّ شَرْعِيٌّ لِكُلِّ وَاحِدٍ مِنَّا. | C'est un droit légitime pour chacun de nous.
+ar:frequence:shari | شَرْعِيٌّ | légitime, légal, conforme à la loi religieuse | adj | A2 | sharʿī | شَرْعِيَّةٌ | هٰذَا حَقٌّ شَرْعِيٌّ لِكُلِّ وَاحِدٍ مِنَّا. | C'est un droit légitime pour chacun de nous.
 ar:frequence:ilah | إِلٰهٌ | divinité, dieu | n | A2 | ilāh | آلِهَةٌ | يُؤْمِنُ الْمُسْلِمُ بِإِلٰهٍ وَاحِدٍ. | Le musulman croit en un Dieu unique.
 ar:frequence:qiyam | قِيَامٌ | station debout, prière nocturne | n | A2 | qiyām | - | يُحِبُّ الْمُؤْمِنُ قِيَامَ اللَّيْلِ. | Le croyant aime la prière de la nuit.
 ar:frequence:qasam | قَسَمٌ | serment | n | A2 | qasam | - | أَدَّى الشَّاهِدُ الْقَسَمَ أَمَامَ الْقَاضِي. | Le témoin a prêté serment devant le juge.
@@ -164,7 +164,7 @@ ar:frequence:mahabba | مَحَبَّةٌ | affection, amour | n | B1 | maḥabb
 ar:frequence:tatawwu | تَطَوُّعٌ | acte volontaire, bénévolat | n | B1 | taṭawwuʿ | - | اِشْتَغَلْتُ فِي الْجَمْعِيَّةِ تَطَوُّعًا. | J'ai travaillé bénévolement dans l'association.
 ar:frequence:say | سَعْيٌ | effort, marche entre Safa et Marwa ; quête | n | B1 | saʿy | - | يُؤَدِّي الْحَاجُّ السَّعْيَ بَيْنَ الصَّفَا وَالْمَرْوَةِ. | Le pèlerin accomplit le sa'y entre Safa et Marwa.
 ar:frequence:hajj | حَاجٌّ | pèlerin | n | B1 | ḥājj | حُجَّاجٌ | وَصَلَ الْحَاجُّ إِلَى مَكَّةَ. | Le pèlerin est arrivé à La Mecque.
-ar:frequence:tasmiya | تَسْمِيَةٌ | dénomination, « Bismillah » ; désignation, appellation | n | B1 | tasmiya | تَسْمِيَاتٌ | يَبْدَأُ الْمُسْلِمُ أَكْلَهُ بِالتَّسْمِيَةِ. | Le musulman commence son repas par la basmala.
+ar:frequence:tasmiya | تَسْمِيَةٌ | dénomination, appellation ; basmala (dire « Bismillah ») | n | B1 | tasmiya | تَسْمِيَاتٌ | يَبْدَأُ الْمُسْلِمُ أَكْلَهُ بِالتَّسْمِيَةِ. | Le musulman commence son repas par la basmala.
 ar:frequence:muslima | مُسْلِمَةٌ | musulmane | n | B1 | muslima | مُسْلِمَاتٌ | هِيَ مُسْلِمَةٌ تُحِبُّ الْقُرْآنَ. | C'est une musulmane qui aime le Coran.
 ar:frequence:ijma | إِجْمَاعٌ | consensus | n | B1 | ijmāʿ | - | هٰذَا الْحُكْمُ ثَابِتٌ بِالْإِجْمَاعِ. | Ce jugement est établi par le consensus.
 ar:frequence:jami-grande | جَامِعٌ | grande mosquée | n | B1 | jāmiʿ | جَوَامِعُ | يُصَلِّي الْمُسْلِمُونَ الْجُمُعَةَ فِي الْجَامِعِ. | Les musulmans accomplissent la prière du vendredi dans la grande mosquée.
@@ -272,7 +272,7 @@ ar:religion:hindusiyya | هِنْدُوسِيَّةٌ | hindouisme | n | B2 | hi
 ar:religion:budhiyya | بُوذِيَّةٌ | bouddhisme | n | B2 | būdhiyya | - | نَشَأَتِ الْبُوذِيَّةُ فِي شَمَالِ الْهِنْدِ. | Le bouddhisme est né dans le nord de l'Inde.
 ar:religion:hawari | حَوَارِيٌّ | disciple de Jésus (apôtre) | n | B2 | ḥawārī | حَوَارِيُّونَ | اِتَّبَعَ الْحَوَارِيُّونَ عِيسَى وَنَصَرُوهُ. | Les disciples ont suivi Jésus et l'ont soutenu.
 ar:religion:injil | إِنْجِيلٌ | Évangile | n | B2 | injīl | أَنَاجِيلُ | يُؤْمِنُ الْمُسْلِمُ بِأَنَّ الْإِنْجِيلَ أُنْزِلَ عَلَى عِيسَى. | Le musulman croit que l'Évangile a été révélé à Jésus.
-ar:religion:tawra | تَوْرَاةٌ | Torah | n | B2 | tawrā | - | أُنْزِلَتِ التَّوْرَاةُ عَلَى مُوسَى. | La Torah a été révélée à Moïse.
+ar:religion:tawra | تَوْرَاةٌ | Torah | n | B2 | tawrāh | - | أُنْزِلَتِ التَّوْرَاةُ عَلَى مُوسَى. | La Torah a été révélée à Moïse.
 ar:religion:laylat-al-qadr | لَيْلَةُ الْقَدْرِ | la Nuit du Destin | n | B2 | laylat al-qadr | - | نَطْلُبُ لَيْلَةَ الْقَدْرِ فِي الْعَشْرِ الْأَوَاخِرِ مِنْ رَمَضَانَ. | Nous recherchons la Nuit du Destin durant les dix dernières nuits de Ramadan.
 ar:religion:firqa | فِرْقَةٌ | courant, groupe (religieux, doctrinal) ; troupe | n | B2 | firqa | فِرَقٌ | ظَهَرَتْ فِرَقٌ كَثِيرَةٌ بَعْدَ وَفَاةِ الْخَلِيفَةِ. | De nombreux courants sont apparus après la mort du calife.
 ar:religion:al-ard-al-muqaddasa | الْأَرْضُ الْمُقَدَّسَةُ | Terre sainte | n | B2 | al-arḍ al-muqaddasa | - | يَحْلُمُ الْمُسَافِرُ بِزِيَارَةِ الْأَرْضِ الْمُقَدَّسَةِ. | Le voyageur rêve de visiter la Terre sainte.
@@ -300,7 +300,7 @@ ar:frequence:ashraka | أَشْرَكَ | associer (à Dieu), être polythéiste
 ar:frequence:itakafa | اِعْتَكَفَ | faire une retraite spirituelle | v | C1 | iʿtakafa | يَعْتَكِفُ · اِعْتِكَافٌ | يَعْتَكِفُ الْمُسْلِمُونَ فِي الْمَسْجِدِ فِي رَمَضَانَ. | Les musulmans font une retraite spirituelle à la mosquée pendant le ramadan.
 ar:frequence:itamara | اِعْتَمَرَ | faire la ʿumra | v | C1 | iʿtamara | يَعْتَمِرُ · اِعْتِمَارٌ | اِعْتَمَرَ جَدِّي فِي رَمَضَانَ مَرَّتَيْنِ. | Mon grand-père a fait la ʿumra deux fois pendant le ramadan.
 ar:frequence:shaira | شَعِيرَةٌ | rite | n | C1 | shaʿīra | شَعَائِرُ | الْأَذَانُ شَعِيرَةٌ عَظِيمَةٌ فِي الْإِسْلَامِ. | L'appel à la prière est un grand rite de l'islam.
-ar:frequence:milla | مِلَّةٌ | confession, communauté religieuse | n | C1 | milla | مِلَلٌ | اِتَّبَعَ الْمُؤْمِنُ مِلَّةَ إِبْرَاهِيمَ. | Le croyant a suivi la religion d'Abraham.
+ar:frequence:milla | مِلَّةٌ | religion, communauté religieuse ; confession | n | C1 | milla | مِلَلٌ | اِتَّبَعَ الْمُؤْمِنُ مِلَّةَ إِبْرَاهِيمَ. | Le croyant a suivi la religion d'Abraham.
 ar:frequence:khashi | خَاشِعٌ | recueilli, humble devant Dieu | adj | C1 | khāshiʿ | خَاشِعَةٌ · خَاشِعُونَ | يَقِفُ الْمُصَلِّي خَاشِعًا بَيْنَ يَدَيِ اللّٰهِ. | Le fidèle se tient recueilli devant Dieu.
 ar:frequence:dall | ضَالٌّ | égaré | adj | C1 | ḍāll | ضَالَّةٌ · ضَالُّونَ | وَجَدَ الرَّاعِي الْخَرُوفَ الضَّالَّ. | Le berger a retrouvé le mouton égaré.
 ar:frequence:kahin | كَاهِنٌ | prêtre, devin | n | C1 | kāhin | كَهَنَةٌ | كَانَ الْكَاهِنُ يَخْدُمُ فِي الْمَعْبَدِ. | Le prêtre servait dans le temple.
@@ -318,10 +318,10 @@ ar:frequence:khitan | خِتَانٌ | circoncision | n | C1 | khitān | - | أ�
 ar:frequence:kafan | كَفَنٌ | linceul | n | C1 | kafan | أَكْفَانٌ | لُفَّ الْمَيِّتُ فِي كَفَنٍ أَبْيَضَ. | Le défunt a été enveloppé dans un linceul blanc.
 ar:frequence:wari | وَرِعٌ | scrupuleux, pieux | adj | C1 | wariʿ | وَرِعَةٌ · وَرِعُونَ | كَانَ الْعَالِمُ وَرِعًا لَا يَأْكُلُ إِلَّا الْحَلَالَ. | Le savant était scrupuleux et ne mangeait que le licite.
 ar:frequence:iqtida | اِقْتِدَاءٌ | imitation d'un modèle | n | C1 | iqtidāʾ | - | صَلَّى الْمَأْمُومُ اِقْتِدَاءً بِالْإِمَامِ. | Le fidèle a prié en suivant l'imam.
-ar:frequence:muhkam | مُحْكَمٌ | solide, bien établi ; (verset) explicite | adj | C1 | muḥkam | مُحْكَمَةٌ · مُحْكَمُونَ | هٰذِهِ آيَةٌ مُحْكَمَةٌ وَاضِحَةُ الْمَعْنَى. | C'est un verset explicite, au sens clair.
+ar:frequence:muhkam | مُحْكَمٌ | solide, bien établi ; (verset) explicite | adj | C1 | muḥkam | مُحْكَمَةٌ | هٰذِهِ آيَةٌ مُحْكَمَةٌ وَاضِحَةُ الْمَعْنَى. | C'est un verset explicite, au sens clair.
 ar:frequence:matn | مَتْنٌ | texte (d'un hadith) | n | C1 | matn | مُتُونٌ | قَرَأَ الطَّالِبُ مَتْنَ الْحَدِيثِ وَسَنَدَهُ. | L'étudiant a lu le texte du hadith et sa chaîne de transmission.
 ar:frequence:rawi | رَاوٍ | transmetteur | n | C1 | rāwī | رُوَاةٌ | هٰذَا الْحَدِيثُ نَقَلَهُ رَاوٍ ثِقَةٌ. | Ce hadith a été rapporté par un transmetteur fiable.
-ar:frequence:mutawatir | مُتَوَاتِرٌ | transmis par de nombreuses chaînes | adj | C1 | mutawātir | مُتَوَاتِرَةٌ · مُتَوَاتِرُونَ | هٰذَا خَبَرٌ مُتَوَاتِرٌ لَا شَكَّ فِيهِ. | C'est une information mutawātir, hors de tout doute.
+ar:frequence:mutawatir | مُتَوَاتِرٌ | transmis par de nombreuses chaînes | adj | C1 | mutawātir | مُتَوَاتِرَةٌ | هٰذَا خَبَرٌ مُتَوَاتِرٌ لَا شَكَّ فِيهِ. | C'est une information mutawātir, hors de tout doute.
 ar:frequence:tarahhama | تَرَحَّمَ | implorer la miséricorde pour | v | C1 | taraḥḥama | يَتَرَحَّمُ · تَرَحُّمٌ | تَرَحَّمَ النَّاسُ عَلَى الْمَيِّتِ. | Les gens ont imploré la miséricorde de Dieu pour le défunt.
 ar:frequence:ridda | رِدَّةٌ | apostasie | n | C1 | ridda | - | الرِّدَّةُ تَرْكُ الْإِسْلَامِ بَعْدَ اعْتِنَاقِهِ. | L'apostasie est l'abandon de l'islam après l'avoir embrassé.
 ar:frequence:shabah | شَبَحٌ | fantôme | n | C1 | shabaḥ | أَشْبَاحٌ | ظَنَّ الطِّفْلُ أَنَّهُ رَأَى شَبَحًا فِي الظَّلَامِ. | L'enfant a cru voir un fantôme dans l'obscurité.
@@ -333,7 +333,7 @@ ar:religion:wathani | وَثَنِيٌّ | païen, idolâtre | adj | C1 | wathan
 ar:religion:nabawi | نَبَوِيٌّ | prophétique, du Prophète | adj | C1 | nabawī | نَبَوِيَّةٌ | حَفِظْتُ حَدِيثًا نَبَوِيًّا قَصِيرًا. | J'ai appris par cœur un court hadith du Prophète.
 ar:religion:tasawwuf | تَصَوُّفٌ | soufisme | n | C1 | taṣawwuf | - | يَهْتَمُّ التَّصَوُّفُ بِتَزْكِيَةِ النَّفْسِ. | Le soufisme s'intéresse à la purification de l'âme.
 ar:religion:hiwar-al-adyan | حِوَارُ الْأَدْيَانِ | dialogue interreligieux | n | C1 | ḥiwār al-adyān | - | أُقِيمَ مُؤْتَمَرٌ لِحِوَارِ الْأَدْيَانِ. | Une conférence sur le dialogue interreligieux a eu lieu.
-ar:religion:tamima | تَمِيمَةٌ | amulette ; mascotte | n | C1 | tamīma | تَمَائِمُ | كَانَتِ الْعَرَبُ تُعَلِّقُ تَمِيمَةً عَلَى الطِّفْلِ فِي الْجَاهِلِيَّةِ. | Les Arabes suspendaient une amulette à l'enfant à l'époque préislamique.
+ar:religion:tamima | تَمِيمَةٌ | amulette | n | C1 | tamīma | تَمَائِمُ | كَانَتِ الْعَرَبُ تُعَلِّقُ تَمِيمَةً عَلَى الطِّفْلِ فِي الْجَاهِلِيَّةِ. | Les Arabes suspendaient une amulette à l'enfant à l'époque préislamique.
 ar:religion:sifat-allah | صِفَاتُ اللّٰهِ | attributs de Dieu | n | C1 | ṣifāt Allāh | - | يَتَعَلَّمُ الطَّالِبُ صِفَاتِ اللّٰهِ فِي دَرْسِ الْعَقِيدَةِ. | L'étudiant apprend les attributs de Dieu au cours de croyance.
 ar:religion:sahira | سَاحِرَةٌ | sorcière, magicienne | n | C1 | sāḥira | سَاحِرَاتٌ | فِي الْحِكَايَةِ سَاحِرَةٌ شِرِّيرَةٌ. | Dans le conte, il y a une méchante sorcière.
 ar:religion:rajul-din | رَجُلُ دِينٍ | homme de religion, ecclésiastique | n | C1 | rajul dīn | رِجَالُ دِينٍ | اِسْتَشَارَ الشَّابُّ رَجُلَ دِينٍ فِي أَمْرِ زَوَاجِهِ. | Le jeune homme a consulté un homme de religion au sujet de son mariage.
@@ -401,8 +401,8 @@ ar:religion:jamaat-al-musallin | جَمَاعَةُ الْمُصَلِّينَ |
 ar:religion:mutasawwif | مُتَصَوِّفٌ | soufi, adepte du soufisme ; mystique | n | C2 | mutaṣawwif | مُتَصَوِّفُونَ | كَانَ الْمُتَصَوِّفُ يَقْضِي لَيَالِيَهُ فِي الذِّكْرِ. | Le mystique passait ses nuits dans l'invocation.
 ar:religion:abrashiyya | أَبْرَشِيَّةٌ | diocèse | n | C2 | abrashiyya | أَبْرَشِيَّاتٌ | يَرْعَى الْأُسْقُفُ أَبْرَشِيَّةً كَبِيرَةً. | L'évêque s'occupe d'un grand diocèse.
 ar:religion:mantara | مَانْتَرَا | mantra | n | C2 | māntara | - | يُرَدِّدُ الْمُتَأَمِّلُ مَانْتَرَا كُلَّ صَبَاحٍ. | Le méditant répète un mantra chaque matin.
-ar:religion:babawi | بَابَوِيٌّ | papal | adj | C2 | bābawī | بَابَوِيَّةٌ · بَابَوِيُّونَ | أَقَامَ الْبَابَا قُدَّاسًا بَابَوِيًّا كَبِيرًا. | Le pape a célébré une grande messe papale.
-ar:religion:ruhbani | رُهْبَانِيٌّ | monastique | adj | C2 | ruhbānī | رُهْبَانِيَّةٌ · رُهْبَانِيُّونَ | عَاشَ الرَّاهِبُ حَيَاةً رُهْبَانِيَّةً بَسِيطَةً. | Le moine a mené une vie monastique simple.
+ar:religion:babawi | بَابَوِيٌّ | papal | adj | C2 | bābawī | بَابَوِيَّةٌ | أَقَامَ الْبَابَا قُدَّاسًا بَابَوِيًّا كَبِيرًا. | Le pape a célébré une grande messe papale.
+ar:religion:ruhbani | رُهْبَانِيٌّ | monastique | adj | C2 | ruhbānī | رُهْبَانِيَّةٌ | عَاشَ الرَّاهِبُ حَيَاةً رُهْبَانِيَّةً بَسِيطَةً. | Le moine a mené une vie monastique simple.
 ar:religion:nasik | نَاسِكٌ | ermite | n | C2 | nāsik | نُسَّاكٌ | اِعْتَزَلَ النَّاسِكُ النَّاسَ فِي الْجَبَلِ. | L'ermite s'est retiré des gens dans la montagne.
 ar:religion:tard-al-arwah | طَرْدُ الْأَرْوَاحِ | exorcisme | n | C2 | ṭard al-arwāḥ | - | يَتَحَدَّثُ الْفِيلْمُ عَنْ طَرْدِ الْأَرْوَاحِ الشِّرِّيرَةِ. | Le film parle de l'exorcisme des esprits mauvais.
 ar:religion:masum | مَعْصُومٌ | préservé du péché et de l'erreur, infaillible | adj | C2 | maʿṣūm | مَعْصُومَةٌ · مَعْصُومُونَ | الْأَنْبِيَاءُ مَعْصُومُونَ مِنَ الْكَبَائِرِ. | Les prophètes sont préservés des grands péchés.
@@ -416,7 +416,7 @@ ar:religion:urthudhuksiyya | أُرْثُوذُكْسِيَّةٌ | orthodoxie |
 ar:religion:sahra | سَهْرَةٌ | veillée, soirée | n | C2 | sahra | سَهَرَاتٌ | أَحْيَا الْمُصَلُّونَ سَهْرَةً دِينِيَّةً فِي الْمَسْجِدِ. | Les fidèles ont animé une veillée religieuse à la mosquée.
 ar:religion:majma-al-aliha | مَجْمَعُ الْآلِهَةِ | panthéon (ensemble des dieux) | expr | C2 | majmaʿ al-āliha | - | كَانَ زُوسُ كَبِيرَ مَجْمَعِ الْآلِهَةِ عِنْدَ الْإِغْرِيقِ. | Zeus était le chef du panthéon chez les Grecs.
 ar:religion:shaman | شَامَانٌ | chaman | n | C2 | shāmān | شَامَانَاتٌ | يَدْعُو الشَّامَانُ الْأَرْوَاحَ فِي الطُّقُوسِ الْقَدِيمَةِ. | Le chaman invoque les esprits dans les rites anciens.
-ar:religion:rasuli | رَسُولِيٌّ | apostolique | adj | C2 | rasūlī | رَسُولِيَّةٌ · رَسُولِيُّونَ | تَحْمِلُ الْكَنِيسَةُ الرَّسُولِيَّةُ تَعَالِيمَ التَّلَامِيذِ الْأَوَّلِينَ. | L'Église apostolique porte l'enseignement des premiers disciples.
+ar:religion:rasuli | رَسُولِيٌّ | apostolique | adj | C2 | rasūlī | رَسُولِيَّةٌ | تَحْمِلُ الْكَنِيسَةُ الرَّسُولِيَّةُ تَعَالِيمَ التَّلَامِيذِ الْأَوَّلِينَ. | L'Église apostolique porte l'enseignement des premiers disciples.
 ar:religion:sirr-muqaddas | سِرٌّ مُقَدَّسٌ | sacrement | expr | C2 | sirr muqaddas | أَسْرَارٌ مُقَدَّسَةٌ | تُعَدُّ الْمَعْمُودِيَّةُ سِرًّا مُقَدَّسًا عِنْدَ الْمَسِيحِيِّينَ. | Le baptême est un sacrement pour les chrétiens.
 ar:religion:imtina | اِمْتِنَاعٌ | abstention, abstinence | n | C2 | imtināʿ | - | وَاجِبُ الْمُسْلِمِ الِامْتِنَاعُ عَنِ الْمُحَرَّمَاتِ. | Le devoir du musulman est de s'abstenir de ce qui est interdit.
 ar:religion:yawm-ad-din | يَوْمُ الدِّينِ | jour du Jugement dernier | expr | C2 | yawm ad-dīn | - | نَقْرَأُ فِي الْفَاتِحَةِ عَنْ مَالِكِ يَوْمِ الدِّينِ. | Nous lisons dans la Fātiḥa « le Maître du jour du Jugement ».
@@ -428,18 +428,18 @@ ar:religion:ushr | عُشْرٌ | dîme, dixième | n | C2 | ʿushr | أَعْش
 ar:religion:inshiqaq | اِنْشِقَاقٌ | schisme, scission ; défection | n | C2 | inshiqāq | - | حَدَثَ اِنْشِقَاقٌ كَبِيرٌ فِي الْكَنِيسَةِ. | Un grand schisme s'est produit dans l'Église.
 ar:religion:rijs | رِجْسٌ | souillure, abomination | n | C2 | rijs | أَرْجَاسٌ | الْخَمْرُ وَالْمَيْسِرُ رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ. | Le vin et le jeu de hasard sont une abomination, œuvre de Satan.
 ar:religion:tutam | طُوطَمٌ | totem | n | C2 | ṭūṭam | طُوطَمَاتٌ | عَبَدَتِ الْقَبِيلَةُ طُوطَمًا عَلَى شَكْلِ ذِئْبٍ. | La tribu adorait un totem en forme de loup.
-ar:religion:qurbani | قُرْبَانِيٌّ | sacrificiel | adj | C2 | qurbānī | قُرْبَانِيَّةٌ · قُرْبَانِيُّونَ | قَدَّمُوا ذَبِيحَةً قُرْبَانِيَّةً فِي الْمَعْبَدِ. | Ils ont offert une victime sacrificielle dans le temple.
-ar:religion:taqsi | طَقْسِيٌّ | liturgique, rituel | adj | C2 | ṭaqsī | طَقْسِيَّةٌ · طَقْسِيُّونَ | تُقَامُ الصَّلَاةُ الطَّقْسِيَّةُ فِي الْكَنِيسَةِ يَوْمَ الْأَحَدِ. | La prière liturgique a lieu à l'église le dimanche.
+ar:religion:qurbani | قُرْبَانِيٌّ | sacrificiel | adj | C2 | qurbānī | قُرْبَانِيَّةٌ | قَدَّمُوا ذَبِيحَةً قُرْبَانِيَّةً فِي الْمَعْبَدِ. | Ils ont offert une victime sacrificielle dans le temple.
+ar:religion:taqsi | طَقْسِيٌّ | liturgique, rituel | adj | C2 | ṭaqsī | طَقْسِيَّةٌ | تُقَامُ الصَّلَاةُ الطَّقْسِيَّةُ فِي الْكَنِيسَةِ يَوْمَ الْأَحَدِ. | La prière liturgique a lieu à l'église le dimanche.
 ar:religion:salib | صَلِيبٌ | croix, crucifix | n | C2 | ṣalīb | صُلْبَانٌ | عُلِّقَ صَلِيبٌ كَبِيرٌ عَلَى جِدَارِ الْكَنِيسَةِ. | Un grand crucifix était accroché au mur de l'église.
 ar:religion:babawiyya | بَابَوِيَّةٌ | papauté | n | C2 | bābawiyya | - | اِنْتَقَلَتِ الْبَابَوِيَّةُ إِلَى رُومَا قَدِيمًا. | La papauté s'est établie à Rome autrefois.
 ar:religion:kahina | كَاهِنَةٌ | prêtresse | n | C2 | kāhina | كَاهِنَاتٌ | خَدَمَتِ الْكَاهِنَةُ فِي مَعْبَدِ الْآلِهَةِ الْقَدِيمِ. | La prêtresse servait dans le temple des anciens dieux.
 ar:religion:talim-dini | تَعْلِيمٌ دِينِيٌّ | catéchisme, enseignement religieux | expr | C2 | taʿlīm dīnī | - | حَضَرَ الْأَوْلَادُ دَرْسَ التَّعْلِيمِ الدِّينِيِّ كُلَّ أُسْبُوعٍ. | Les enfants assistaient au catéchisme chaque semaine.
 ar:religion:sawmaa | صَوْمَعَةٌ | ermitage, cellule d'ermite | n | C2 | ṣawmaʿa | صَوَامِعُ | سَكَنَ الرَّاهِبُ فِي صَوْمَعَةٍ عَلَى الْجَبَلِ. | Le moine vivait dans un ermitage sur la montagne.
-ar:religion:kahanuti | كَهَنُوتِيٌّ | sacerdotal | adj | C2 | kahanūtī | كَهَنُوتِيَّةٌ · كَهَنُوتِيُّونَ | لَبِسَ الْأُسْقُفُ الثَّوْبَ الْكَهَنُوتِيَّ. | L'évêque a revêtu l'habit sacerdotal.
+ar:religion:kahanuti | كَهَنُوتِيٌّ | sacerdotal | adj | C2 | kahanūtī | كَهَنُوتِيَّةٌ | لَبِسَ الْأُسْقُفُ الثَّوْبَ الْكَهَنُوتِيَّ. | L'évêque a revêtu l'habit sacerdotal.
 ar:religion:risala-rasuliyya | رِسَالَةٌ رَسُولِيَّةٌ | épître | expr | C2 | risāla rasūliyya | رَسَائِلُ رَسُولِيَّةٌ | كَتَبَ الرَّسُولُ رِسَالَةً رَسُولِيَّةً إِلَى الْكَنِيسَةِ. | L'apôtre a écrit une épître à l'Église.
-ar:religion:masihani | مَسِيحَانِيٌّ | messianique | adj | C2 | masīḥānī | مَسِيحَانِيَّةٌ · مَسِيحَانِيُّونَ | اِنْتَظَرَ الْقَوْمُ مُخَلِّصًا مَسِيحَانِيًّا. | Le peuple attendait un sauveur messianique.
+ar:religion:masihani | مَسِيحَانِيٌّ | messianique | adj | C2 | masīḥānī | مَسِيحَانِيَّةٌ | اِنْتَظَرَ الْقَوْمُ مُخَلِّصًا مَسِيحَانِيًّا. | Le peuple attendait un sauveur messianique.
 ar:religion:kaffara-an | كَفَّرَ عَنْ | expier | v | C2 | kaffara ʿan | يُكَفِّرُ · تَكْفِيرٌ | كَفَّرَ الرَّجُلُ عَنْ ذَنْبِهِ بِالصَّدَقَةِ. | L'homme a expié sa faute par l'aumône.
-ar:religion:kufri | كُفْرِيٌّ | impie, blasphématoire | adj | C2 | kufrī | كُفْرِيَّةٌ · كُفْرِيُّونَ | سَمِعْنَا كَلَامًا كُفْرِيًّا فِي الْبَرْنَامَجِ. | Nous avons entendu des propos blasphématoires dans l'émission.
+ar:religion:kufri | كُفْرِيٌّ | impie, blasphématoire | adj | C2 | kufrī | كُفْرِيَّةٌ | سَمِعْنَا كَلَامًا كُفْرِيًّا فِي الْبَرْنَامَجِ. | Nous avons entendu des propos blasphématoires dans l'émission.
 ar:religion:majma-al-karadila | مَجْمَعُ الْكَرَادِلَةِ | conclave | expr | C2 | majmaʿ al-karādila | - | اِجْتَمَعَ مَجْمَعُ الْكَرَادِلَةِ لِاخْتِيَارِ بَابَا جَدِيدٍ. | Le conclave s'est réuni pour choisir un nouveau pape.
 ar:religion:mann | مَنٌّ | manne | n | C2 | mann | - | أَنْزَلَ اللّٰهُ الْمَنَّ وَالسَّلْوَى عَلَى بَنِي إِسْرَائِيلَ. | Dieu a fait descendre la manne et les cailles sur les Fils d'Israël.
 ar:religion:habr | حَبْرٌ | docteur de la loi, pontife | n | C2 | ḥabr | أَحْبَارٌ | سَأَلَ الْمَلِكُ أَحَدَ الْأَحْبَارِ عَنِ التَّوْرَاةِ. | Le roi a interrogé l'un des docteurs de la loi sur la Torah.
@@ -447,7 +447,7 @@ ar:religion:wathaniyya | وَثَنِيَّةٌ | paganisme | n | C2 | wathaniyy
 ar:religion:riasat-asaqifa | رِئَاسَةُ أَسَاقِفَةٍ | archidiocèse, archevêché | expr | C2 | riʾāsat asāqifa | - | يَسْكُنُ الْمُطْرَانُ فِي مَقَرِّ رِئَاسَةِ أَسَاقِفَةٍ قَدِيمٍ. | Le métropolite habite dans le siège d'un ancien archevêché.
 ar:religion:khaymat-al-ijtima | خَيْمَةُ الِاجْتِمَاعِ | tabernacle (tente de la rencontre) | expr | C2 | khaymat al-ijtimāʿ | - | وَضَعَ مُوسَى التَّابُوتَ فِي خَيْمَةِ الِاجْتِمَاعِ. | Moïse a placé l'arche dans le tabernacle.
 ar:religion:fadi | فَادٍ | rédempteur, sauveur | n | C2 | fādī | فَادُونَ | يَرَى النَّصَارَى الْمَسِيحَ فَادِيًا لِلْبَشَرِ. | Les chrétiens voient dans le Christ le rédempteur de l'humanité.
-ar:religion:maskuni | مَسْكُونِيٌّ | œcuménique | adj | C2 | maskūnī | مَسْكُونِيَّةٌ · مَسْكُونِيُّونَ | اِنْعَقَدَ الْمَجْمَعُ الْمَسْكُونِيُّ فِي نِيقِيَةَ. | Le concile œcuménique s'est tenu à Nicée.
+ar:religion:maskuni | مَسْكُونِيٌّ | œcuménique | adj | C2 | maskūnī | مَسْكُونِيَّةٌ | اِنْعَقَدَ الْمَجْمَعُ الْمَسْكُونِيُّ فِي نِيقِيَةَ. | Le concile œcuménique s'est tenu à Nicée.
 ar:religion:kas-al-qurban | كَأْسُ الْقُرْبَانِ | calice | expr | C2 | kaʾs al-qurbān | - | وَضَعَ الْكَاهِنُ الْخَمْرَ فِي كَأْسِ الْقُرْبَانِ. | Le prêtre a versé le vin dans le calice.
 ar:religion:mukhalif-lil-madhhab-as-said | مُخَالِفٌ لِلْمَذْهَبِ السَّائِدِ | hétérodoxe | adj | C2 | mukhālif lil-madhhab as-sāʾid | - | قَدَّمَ الْعَالِمُ رَأْيًا مُخَالِفًا لِلْمَذْهَبِ السَّائِدِ. | Le savant a présenté une opinion hétérodoxe.
 ar:religion:mutran | مُطْرَانٌ | métropolite, évêque | n | C2 | muṭrān | مَطَارِنَةٌ | اِلْتَقَى رَئِيسُ الْبَلَدِيَّةِ بِالْمُطْرَانِ. | Le maire a rencontré le métropolite.

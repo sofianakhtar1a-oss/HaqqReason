@@ -628,7 +628,7 @@
       },
       {
         "ar": "مُقَرَّرٌ",
-        "fr": "programme ; prescrit",
+        "fr": "établi, prescrit ; programme",
         "scheme": "مُفَعَّلٌ",
         "note": "ce qui a été fixé"
       },
@@ -836,7 +836,7 @@
       },
       {
         "ar": "لَاقَى",
-        "fr": "affronter, rencontrer",
+        "fr": "rencontrer, affronter",
         "scheme": "فَاعَلَ",
         "note": "rencontrer l'un l'autre"
       },
@@ -2512,7 +2512,7 @@
     "mots": [
       {
         "ar": "فَضَلَ",
-        "fr": "surpasser ; rester en surplus",
+        "fr": "rester en surplus ; surpasser",
         "scheme": "فَعَلَ",
         "note": "le verbe de base"
       },
@@ -3213,7 +3213,7 @@
       },
       {
         "ar": "وَصَّفَ",
-        "fr": "prescrire, décrire en détail",
+        "fr": "décrire en détail, prescrire",
         "scheme": "فَعَّلَ",
         "note": "décrire avec précision"
       },
@@ -4172,7 +4172,7 @@
       },
       {
         "ar": "مَنَامٌ",
-        "fr": "rêve ; dortoir",
+        "fr": "rêve ; sommeil",
         "scheme": "مَفْعَلٌ",
         "note": "ce qu'on voit pendant le sommeil"
       },

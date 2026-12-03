@@ -24,7 +24,7 @@ ar:sante:ilaj | عِلَاجٌ | traitement | n | A2 | ʿilāj | عِلَاجَ�
 ar:frequence:tibbiyy | طِبِّيٌّ | médical | adj | A2 | ṭibbī | طِبِّيَّةٌ | يَحْتَاجُ الْمَرِيضُ إِلَى فَحْصٍ طِبِّيٍّ. | Le malade a besoin d'un examen médical.
 ar:frequence:saratan | سَرَطَانٌ | cancer | n | A2 | saraṭān | سَرَطَانَاتٌ | يُعَالِجُ الْأَطِبَّاءُ السَّرَطَانَ بِالْأَدْوِيَةِ. | Les médecins soignent le cancer avec des médicaments.
 ar:frequence:qalbiyy | قَلْبِيٌّ | cardiaque | adj | A2 | qalbī | قَلْبِيَّةٌ | عَانَى الْمَرِيضُ مِنْ أَزْمَةٍ قَلْبِيَّةٍ. | Le malade a souffert d'une crise cardiaque.
-ar:frequence:mulim | مُؤْلِمٌ | douloureux | adj | A2 | muʾlim | مُؤْلِمَةٌ · مُؤْلِمُونَ | كَانَ الْخَبَرُ مُؤْلِمًا. | La nouvelle était douloureuse.
+ar:frequence:mulim | مُؤْلِمٌ | douloureux | adj | A2 | muʾlim | مُؤْلِمَةٌ | كَانَ الْخَبَرُ مُؤْلِمًا. | La nouvelle était douloureuse.
 ar:frequence:jarih | جَرِيحٌ | blessé | adj | A2 | jarīḥ | جَرِيحَةٌ · جَرْحَى | نُقِلَ الْجَرِيحُ إِلَى الْمُسْتَشْفَى. | Le blessé a été transporté à l'hôpital.
 ar:frequence:musab | مُصَابٌ | blessé, atteint | adj | A2 | muṣāb | مُصَابَةٌ · مُصَابُونَ | نُقِلَ الْمُصَابُ إِلَى الْمُسْتَشْفَى بِسُرْعَةٍ. | Le blessé a été transporté rapidement à l'hôpital.
 ar:frequence:riaya | رِعَايَةٌ | soin, patronage | n | A2 | riʿāya | - | يَحْتَاجُ الطِّفْلُ الْمَرِيضُ إِلَى رِعَايَةٍ خَاصَّةٍ. | L'enfant malade a besoin de soins particuliers.
@@ -77,8 +77,8 @@ ar:sante:rijl-maksura | رِجْلٌ مَكْسُورَةٌ | jambe cassée | n 
 ar:sante:kuhul | كُحُولٌ | alcool | n | A2 | kuḥūl | - | الْكُحُولُ مُحَرَّمٌ فِي الْإِسْلَامِ. | L'alcool est interdit en islam.
 ar:sante:usiba-bi-suda | أُصِيبَ بِصُدَاعٍ | avoir mal à la tête, être pris de maux de tête | expr | A2 | uṣība bi ṣudāʿ | - | أُصِيبَ الْوَلَدُ بِصُدَاعٍ شَدِيدٍ. | Le garçon a eu un violent mal de tête.
 ar:sante:raqada-fi-al-mustashfa | رَقَدَ فِي الْمُسْتَشْفَى | être hospitalisé, être à l'hôpital | expr | A2 | raqada fī al-mustashfā | - | رَقَدَ أَبِي فِي الْمُسْتَشْفَى يَوْمَيْنِ. | Mon père a été hospitalisé deux jours.
-ar:sante:sihhi | صِحِّيٌّ | sain, sanitaire | adj | B1 | ṣiḥḥī | صِحِّيَّةٌ · صِحِّيُّونَ | الْغِذَاءُ الصِّحِّيُّ مُفِيدٌ. | L'alimentation saine est bénéfique.
-ar:sante:khatir | خَطِيرٌ | grave, dangereux | adj | B1 | khaṭīr | خَطِيرَةٌ · خَطِيرُونَ | الْمَرَضُ خَطِيرٌ. | La maladie est grave.
+ar:sante:sihhi | صِحِّيٌّ | sain, sanitaire | adj | B1 | ṣiḥḥī | صِحِّيَّةٌ | الْغِذَاءُ الصِّحِّيُّ مُفِيدٌ. | L'alimentation saine est bénéfique.
+ar:sante:khatir | خَطِيرٌ | grave, dangereux | adj | B1 | khaṭīr | خَطِيرَةٌ | الْمَرَضُ خَطِيرٌ. | La maladie est grave.
 ar:sante:fahs | فَحْصٌ | examen | n | B1 | faḥṣ | فُحُوصٌ | أَجْرَى الطَّبِيبُ فَحْصًا كَامِلًا. | Le médecin a fait un examen complet.
 ar:sante:salim | سَلِيمٌ | sain, en bonne santé | adj | B1 | salīm | سَلِيمَةٌ · سُلَمَاءُ | الْعَقْلُ السَّلِيمُ فِي الْجِسْمِ السَّلِيمِ. | Un esprit sain dans un corps sain.
 ar:sante:nazafa | نَظَافَةٌ | propreté, hygiène | n | B1 | naẓāfa | - | النَّظَافَةُ مُهِمَّةٌ فِي حَيَاتِنَا. | La propreté est importante dans notre vie.
@@ -110,7 +110,7 @@ ar:frequence:iltihab | اِلْتِهَابٌ | inflammation | n | B1 | iltihāb
 ar:frequence:haml | حَمْلٌ | grossesse, port | n | B1 | ḥaml | أَحْمَالٌ | تَشْعُرُ الْمَرْأَةُ بِالتَّعَبِ فِي أَشْهُرِ الْحَمْلِ الْأُولَى. | La femme se sent fatiguée pendant les premiers mois de la grossesse.
 ar:frequence:wiqaya | وِقَايَةٌ | prévention | n | B1 | wiqāya | - | الْوِقَايَةُ خَيْرٌ مِنَ الْعِلَاجِ. | Mieux vaut prévenir que guérir.
 ar:frequence:inaya | عِنَايَةٌ | soin, attention | n | B1 | ʿināya | - | تَحْتَاجُ الْحَدِيقَةُ إِلَى عِنَايَةٍ كَبِيرَةٍ. | Le jardin a besoin de beaucoup de soin.
-ar:sante:huqna | حُقْنَةٌ | piqûre | n | B1 | ḥuqna | حُقَنٌ | أَخَذَ الطِّفْلُ حَقْنَةً. | L'enfant a reçu une piqûre.
+ar:sante:huqna | حُقْنَةٌ | piqûre | n | B1 | ḥuqna | حُقَنٌ | أَخَذَ الطِّفْلُ حُقْنَةً. | L'enfant a reçu une piqûre.
 ar:sante:saala | سَعَلَ | tousser | v | B1 | saʿala | يَسْعُلُ · سُعَالٌ | سَعَلَ الرَّجُلُ طَوِيلًا. | L'homme a toussé longtemps.
 ar:sante:atasa | عَطَسَ | éternuer | v | B1 | ʿaṭasa | يَعْطِسُ · عُطَاسٌ | عَطَسَ الطِّفْلُ ثَلَاثَ مَرَّاتٍ. | L'enfant a éternué trois fois.
 ar:sante:kasr | كَسْرٌ | fracture | n | B1 | kasr | كُسُورٌ | فِي رِجْلِهِ كَسْرٌ. | Il a une fracture à la jambe.
@@ -200,7 +200,7 @@ ar:frequence:nabd | نَبْضٌ | pouls | n | B2 | nabḍ | - | يَقِيسُ 
 ar:frequence:is-hal | إِسْهَالٌ | diarrhée | n | B2 | is-hāl | - | أُصِيبَ الطِّفْلُ بِإِسْهَالٍ شَدِيدٍ. | L'enfant a eu une forte diarrhée.
 ar:frequence:himya | حِمْيَةٌ | régime (alimentaire) | n | B2 | ḥimya | - | يَتَّبِعُ الْمَرِيضُ حِمْيَةً قَاسِيَةً. | Le malade suit un régime strict.
 ar:sante:damad | ضَمَادٌ | pansement | n | B2 | ḍamād | ضَمَادَاتٌ | وَضَعَ الطَّبِيبُ ضَمَادًا عَلَى الْجُرْحِ. | Le médecin a mis un pansement sur la plaie.
-ar:frequence:hamil | حَامِلٌ | enceinte ; porteur ; future maman | adj | B2 | ḥāmil | حَوَامِلُ | الْمَرْأَةُ الْحَامِلُ تَزُورُ الطَّبِيبَ كُلَّ شَهْرٍ. | La femme enceinte consulte le médecin chaque mois.
+ar:frequence:hamil | حَامِلٌ | enceinte ; porteur | adj | B2 | ḥāmil | حَوَامِلُ | الْمَرْأَةُ الْحَامِلُ تَزُورُ الطَّبِيبَ كُلَّ شَهْرٍ. | La femme enceinte consulte le médecin chaque mois.
 ar:frequence:intahara | اِنْتَحَرَ | se suicider | v | B2 | intaḥara | يَنْتَحِرُ · اِنْتِحَارٌ | حَرَّمَ الْإِسْلَامُ أَنْ يَنْتَحِرَ الْإِنْسَانُ. | L'islam a interdit à l'homme de se suicider.
 ar:frequence:ama | أَعْمَى | aveugle | adj | B2 | aʿmā | عَمْيَاءُ · عُمْيٌ | سَاعَدَ الْوَلَدُ رَجُلًا أَعْمَى عَلَى عُبُورِ الطَّرِيقِ. | Le garçon a aidé un aveugle à traverser la route.
 ar:frequence:manaa-immunite | مَنَاعَةٌ | immunité | n | B2 | manāʿa | - | تُقَوِّي الْفَوَاكِهُ مَنَاعَةَ الْجِسْمِ. | Les fruits renforcent l'immunité du corps.
@@ -228,7 +228,7 @@ ar:sante:isafat-awwaliyya | إِسْعَافَاتٌ أَوَّلِيَّةٌ | 
 ar:sante:riaya-sihhiyya | رِعَايَةٌ صِحِّيَّةٌ | soins de santé | n | B2 | riʿāya ṣiḥḥiyya | - | تُقَدِّمُ الدَّوْلَةُ رِعَايَةً صِحِّيَّةً مَجَّانِيَّةً. | L'État fournit des soins de santé gratuits.
 ar:sante:tamin-sihhiyy | تَأْمِينٌ صِحِّيٌّ | assurance maladie | n | B2 | taʾmīn ṣiḥḥī | - | يَدْفَعُ الْمُوَظَّفُ اشْتِرَاكًا فِي التَّأْمِينِ الصِّحِّيِّ. | L'employé verse une cotisation à l'assurance maladie.
 ar:sante:milaff-tibbiyy | مِلَفٌّ طِبِّيٌّ | dossier médical | n | B2 | milaff ṭibbī | مِلَفَّاتٌ طِبِّيَّةٌ | فَتَحَتِ الْمُمَرِّضَةُ الْمِلَفَّ الطِّبِّيَّ لِلْمَرِيضِ. | L'infirmière a ouvert le dossier médical du patient.
-ar:sante:mud | مُعْدٍ | contagieux | adj | B2 | muʿd | مُعْدِيَةٌ | الزُّكَامُ مَرَضٌ مُعْدٍ. | Le rhume est une maladie contagieuse.
+ar:sante:mud | مُعْدٍ | contagieux | adj | B2 | muʿdī | مُعْدِيَةٌ | الزُّكَامُ مَرَضٌ مُعْدٍ. | Le rhume est une maladie contagieuse.
 ar:sante:jaiha | جَائِحَةٌ | pandémie | n | B2 | jāʾiḥa | جَوَائِحُ | غَيَّرَتِ الْجَائِحَةُ حَيَاةَ النَّاسِ. | La pandémie a changé la vie des gens.
 ar:sante:hajr-sihhiyy | حَجْرٌ صِحِّيٌّ | quarantaine | n | B2 | ḥajr ṣiḥḥī | - | بَقِيَ الْمُسَافِرُ فِي الْحَجْرِ الصِّحِّيِّ أُسْبُوعَيْنِ. | Le voyageur est resté en quarantaine deux semaines.
 ar:sante:ghurfa-al-amaliyyat | غُرْفَةُ الْعَمَلِيَّاتِ | bloc opératoire | n | B2 | ghurfa al-ʿamaliyyāt | - | دَخَلَ الْجَرَّاحُ غُرْفَةَ الْعَمَلِيَّاتِ. | Le chirurgien est entré dans le bloc opératoire.
@@ -462,7 +462,7 @@ ar:sante:masru | مَصْرُوعٌ | épileptique | adj | C1 | maṣrūʿ | م�
 ar:sante:khalal | خَلَلٌ | anomalie, dysfonctionnement | n | C1 | khalal | اِخْتِلَالَاتٌ | أَظْهَرَ الْفَحْصُ خَلَلًا فِي وَظَائِفِ الْكُلْيَةِ. | L'examen a montré une anomalie du fonctionnement du rein.
 ar:sante:munqidh-li-al-haya | مُنْقِذٌ لِلْحَيَاةِ | qui sauve des vies | adj | C1 | munqidh li al-ḥayā | - | قَدَّمَ الْمُسْعِفُ إِسْعَافًا مُنْقِذًا لِلْحَيَاةِ. | Le secouriste a donné des soins qui sauvent la vie.
 ar:sante:khadar | خَدَرٌ | engourdissement | n | C1 | khadar | - | أَشْعُرُ بِخَدَرٍ فِي أَصَابِعِي. | Je ressens un engourdissement dans les doigts.
-ar:sante:jurh-ghair | جُرْحٌ غَائِرٌ | entaille profonde, balafre | n | C1 | jurḥ ghāʾir | جُرُوحٌ غَائِرَةٌ | أُصِيبَ الرَّجُلُ بِجُرْحٍ غَائِرٍ فِي سَاقِهِ. | L'homme a eu une entaille profonde à la jambe.
+ar:sante:jurh-ghair | جُرْحٌ غَائِرٌ | entaille profonde, plaie profonde | n | C1 | jurḥ ghāʾir | جُرُوحٌ غَائِرَةٌ | أُصِيبَ الرَّجُلُ بِجُرْحٍ غَائِرٍ فِي سَاقِهِ. | L'homme a eu une entaille profonde à la jambe.
 ar:sante:hurqat-al-maida | حُرْقَةُ الْمَعِدَةِ | brûlures d'estomac | n | C1 | ḥurqat al-maʿida | - | أُعَانِي مِنْ حُرْقَةِ الْمَعِدَةِ بَعْدَ الْأَكْلِ. | Je souffre de brûlures d'estomac après les repas.
 ar:sante:kuzaz | كُزَازٌ | tétanos | n | C1 | kuzāz | - | يَحْمِي اللِّقَاحُ مِنَ الْكُزَازِ. | Le vaccin protège du tétanos.
 ar:sante:qabil-li-al-ilaj | قَابِلٌ لِلْعِلَاجِ | soignable, curable | adj | C1 | qābil li al-ʿilāj | قَابِلَةٌ لِلْعِلَاجِ | هٰذَا الْمَرَضُ قَابِلٌ لِلْعِلَاجِ. | Cette maladie est soignable.
@@ -598,7 +598,7 @@ ar:sante:bi-la-arad | بِلَا أَعْرَاضٍ | asymptomatique | adj | C2 
 ar:sante:afyuniyy | أَفْيُونِيٌّ | opiacé | n | C2 | afyūnī | أَفْيُونِيَّاتٌ | يُصْنَعُ الْمُخَدِّرُ الْأَفْيُونِيُّ مِنْ نَبَاتِ الْخَشْخَاشِ. | Le stupéfiant opiacé est fabriqué à partir du pavot.
 ar:sante:sadafiyya | صَدَفِيَّةٌ | psoriasis | n | C2 | ṣadafiyya | - | تُصِيبُ الصَّدَفِيَّةُ الْجِلْدَ بِبُقَعٍ حَمْرَاءَ. | Le psoriasis couvre la peau de plaques rouges.
 ar:sante:farz-al-marda | فَرْزُ الْمَرْضَى | triage (des patients) | n | C2 | farz al-marḍā | - | يَبْدَأُ الطَّبِيبُ بِفَرْزِ الْمَرْضَى عِنْدَ وُصُولِهِمْ. | Le médecin commence par trier les patients à leur arrivée.
-ar:sante:talayyuf-al-kabid | تَلَيُّفُ الْكَبِدِ | cirrhose | n | C2 | talayyuf al-kabid | - | يُسَبِّبُ الْإِفْرَاطُ فِي شُرْبِ الْخَمْرِ تَلَيُّفَ الْكَبِدِ. | L'abus de vin provoque une cirrhose du foie.
+ar:sante:talayyuf-al-kabid | تَلَيُّفُ الْكَبِدِ | cirrhose | n | C2 | talayyuf al-kabid | - | يُسَبِّبُ الْإِفْرَاطُ فِي شُرْبِ الْخَمْرِ تَلَيُّفَ الْكَبِدِ. | L'abus de boissons alcoolisées provoque une cirrhose du foie.
 ar:sante:ittisa | اِتِّسَاعٌ | dilatation, élargissement | n | C2 | ittisāʿ | - | يَظْهَرُ اِتِّسَاعُ حَدَقَةِ الْعَيْنِ فِي الظَّلَامِ. | La dilatation de la pupille apparaît dans l'obscurité.
 ar:sante:mualaja-mithliyya | مُعَالَجَةٌ مِثْلِيَّةٌ | homéopathie | n | C2 | muʿālaja mithliyya | - | تُفَضِّلُ جَدَّتِي الْمُعَالَجَةَ الْمِثْلِيَّةَ. | Ma grand-mère préfère l'homéopathie.
 ar:sante:intiqal-sarataniyy | اِنْتِقَالٌ سَرَطَانِيٌّ | métastase | n | C2 | intiqāl saraṭānī | - | ظَهَرَ اِنْتِقَالٌ سَرَطَانِيٌّ إِلَى الرِّئَةِ. | Une métastase est apparue dans le poumon.

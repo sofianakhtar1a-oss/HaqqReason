@@ -119,7 +119,7 @@ export const BIEN_PRONONCER: Record<IdLettre, BienPrononcer> = {
     voyelles: { a: "« da ».", i: "« di ».", u: "« dou »." },
     erreurs: [
       "Le durcir en « t » en fin de mot : قَدْ « qad », أَحَدٌ « aḥad », il reste voisé et rebondit.",
-      "Le confondre avec le ḍād lourd (ض) : دَرَبَ (s'entraîner) n'est pas ضَرَبَ (frapper).",
+      "Le confondre avec le ḍād lourd (ض) : دَرْبٌ (chemin) n'est pas ضَرْبٌ (coup).",
     ],
     astuce: "Le « d » français, la pointe de la langue derrière les dents du haut ; sans voyelle, il rebondit d'un petit écho.",
   },
@@ -201,7 +201,7 @@ export const BIEN_PRONONCER: Record<IdLettre, BienPrononcer> = {
     poids: "lourde",
     voyelles: { a: "« ḍa » plein.", i: "« ḍi » : la lettre reste épaisse devant « i ».", u: "« ḍou »." },
     erreurs: [
-      "Le dire comme un « d » simple (د) : ضَرَبَ (frapper) n'est pas دَرَبَ (s'entraîner).",
+      "Le dire comme un « d » simple (د) : ضَرْبٌ (coup) n'est pas دَرْبٌ (chemin).",
       "Le dire comme le ẓāʾ (ظ), à la façon du Golfe : ضَلَّ (s'égarer) n'est pas ظَلَّ (demeurer), et le Coran les distingue.",
     ],
     astuce: "C'est la lettre propre à l'arabe, « la langue du ḍād ». Appuie un bord de la langue (souvent le gauche) le long des molaires du haut, de l'arrière vers l'avant, langue en cuillère, gorge qui vibre : le son s'étire sur toute cette longueur.",

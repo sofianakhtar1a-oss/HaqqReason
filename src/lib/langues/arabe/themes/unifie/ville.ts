@@ -99,7 +99,7 @@ ar:ville:saat-adh-dhurwa | سَاعَةُ الذُّرْوَةِ | heure de poin
 ar:ville:bitaqat-al-maktaba | بِطَاقَةُ الْمَكْتَبَةِ | carte de bibliothèque | n | B1 | biṭāqat al-maktaba | - | أُحْضِرُ بِطَاقَةَ الْمَكْتَبَةِ كُلَّ أُسْبُوعٍ. | J'apporte ma carte de bibliothèque chaque semaine.
 ar:ville:natihat-sahab | نَاطِحَةُ سَحَابٍ | gratte-ciel | n | B1 | nāṭiḥat saḥāb | نَاطِحَاتُ سَحَابٍ | نَرَى نَاطِحَاتِ السَّحَابِ مِنْ بَعِيدٍ. | Nous voyons les gratte-ciel de loin.
 ar:ville:amud-inara | عَمُودُ إِنَارَةٍ | réverbère, lampadaire | n | B1 | ʿamūd ināra | أَعْمِدَةُ إِنَارَةٍ | يُضِيءُ عَمُودُ الْإِنَارَةِ الشَّارِعَ لَيْلًا. | Le réverbère éclaire la rue la nuit.
-ar:ville:mamarr-al-mushat | مَمَرُّ الْمُشَاةِ | passage piéton | n | B1 | mamarr al-mushāt | - | عَبَرْنَا الشَّارِعَ مِنْ مَمَرِّ الْمُشَاةِ. | Nous avons traversé la rue par le passage piéton.
+ar:ville:mamarr-al-mushat | مَمَرُّ الْمُشَاةِ | passage piéton | n | B1 | mamarr al-mushāh | - | عَبَرْنَا الشَّارِعَ مِنْ مَمَرِّ الْمُشَاةِ. | Nous avons traversé la rue par le passage piéton.
 ar:ville:shari-bi-ittijah-wahid | شَارِعٌ بِاتِّجَاهٍ وَاحِدٍ | rue à sens unique | n | B1 | shāriʿ bi-ittijāh wāḥid | - | هٰذَا الشَّارِعُ بِاتِّجَاهٍ وَاحِدٍ. | Cette rue est à sens unique.
 ar:ville:ash-shari-ar-raisi | الشَّارِعُ الرَّئِيسِيُّ | rue principale | n | B1 | ash-shāriʿ ar-raʾīsī | - | الْمَتَاجِرُ كُلُّهَا فِي الشَّارِعِ الرَّئِيسِيِّ. | Tous les magasins sont dans la rue principale.
 ar:ville:al-madina-al-atiqa | الْمَدِينَةُ الْعَتِيقَةُ | médina | n | B1 | al-madīna al-ʿatīqa | - | تَشْتَهِرُ الْمَدِينَةُ الْعَتِيقَةُ بِأَسْوَاقِهَا. | La médina est connue pour ses marchés.
@@ -120,13 +120,13 @@ ar:ville:kannas | كَنَّاسٌ | balayeur, agent de propreté | n | B1 | kan
 ar:ville:misaha-khadra | مِسَاحَةٌ خَضْرَاءُ | espace vert | n | B1 | misāḥa khaḍrāʾ | مِسَاحَاتٌ خَضْرَاءُ | تَحْتَاجُ الْمَدِينَةُ إِلَى مِسَاحَاتٍ خَضْرَاءَ أَكْثَرَ. | La ville a besoin de plus d'espaces verts.
 ar:ville:shari-fari | شَارِعٌ فَرْعِيٌّ | rue transversale, rue secondaire | n | B1 | shāriʿ farʿī | شَوَارِعُ فَرْعِيَّةٌ | مَرَرْنَا بِشَارِعٍ فَرْعِيٍّ هَادِئٍ. | Nous sommes passés par une rue secondaire tranquille.
 ar:ville:madina-shaqiqa | مَدِينَةٌ شَقِيقَةٌ | ville jumelée | n | B1 | madīna shaqīqa | مُدُنٌ شَقِيقَةٌ | مَدِينَتُنَا مَدِينَةٌ شَقِيقَةٌ لِمَدِينَةٍ فِي الْمَغْرِبِ. | Notre ville est jumelée avec une ville du Maroc.
-ar:ville:mantiqa-lil-mushat | مَنْطِقَةٌ لِلْمُشَاةِ | zone piétonne | n | B1 | manṭiqa lil-mushāt | مَنَاطِقُ لِلْمُشَاةِ | هٰذِهِ مَنْطِقَةٌ لِلْمُشَاةِ فَقَطْ. | C'est une zone réservée aux piétons.
+ar:ville:mantiqa-lil-mushat | مَنْطِقَةٌ لِلْمُشَاةِ | zone piétonne | n | B1 | manṭiqa lil-mushāh | مَنَاطِقُ لِلْمُشَاةِ | هٰذِهِ مَنْطِقَةٌ لِلْمُشَاةِ فَقَطْ. | C'est une zone réservée aux piétons.
 ar:ville:kutla-sakaniyya | كُتْلَةٌ سَكَنِيَّةٌ | pâté de maisons | n | B1 | kutla sakaniyya | كُتَلٌ سَكَنِيَّةٌ | نَمْشِي حَوْلَ الْكُتْلَةِ السَّكَنِيَّةِ كُلَّ مَسَاءٍ. | Nous faisons le tour du pâté de maisons chaque soir.
 ar:ville:kurnish | كُورْنِيشٌ | corniche, promenade en bord de mer | n | B1 | kūrnīsh | - | نَمْشِي عَلَى الْكُورْنِيشِ عِنْدَ الْغُرُوبِ. | Nous marchons sur la corniche au coucher du soleil.
 ar:ville:munataf | مُنْعَطَفٌ | virage, tournant | n | B1 | munʿaṭaf | مُنْعَطَفَاتٌ | خَفِّفِ السُّرْعَةَ عِنْدَ الْمُنْعَطَفِ. | Ralentis au virage.
 ar:ville:sur | سُورٌ | rempart, mur d'enceinte | n | B1 | sūr | أَسْوَارٌ | يُحِيطُ السُّورُ الْقَدِيمُ بِالْمَدِينَةِ. | L'ancien rempart entoure la ville.
 ar:ville:qubba | قُبَّةٌ | dôme, coupole | n | B1 | qubba | قِبَابٌ | تَعْلُو الْمَسْجِدَ قُبَّةٌ كَبِيرَةٌ. | Une grande coupole surmonte la mosquée.
-ar:ville:sakani | سَكَنِيٌّ | résidentiel, d'habitation | adj | B1 | sakanī | سَكَنِيَّةٌ · سَكَنِيُّونَ | نَسْكُنُ فِي حَيٍّ سَكَنِيٍّ هَادِئٍ. | Nous habitons dans un quartier résidentiel calme.
+ar:ville:sakani | سَكَنِيٌّ | résidentiel, d'habitation | adj | B1 | sakanī | سَكَنِيَّةٌ | نَسْكُنُ فِي حَيٍّ سَكَنِيٍّ هَادِئٍ. | Nous habitons dans un quartier résidentiel calme.
 ar:ville:shahinat-al-qumama | شَاحِنَةُ الْقُمَامَةِ | camion-poubelle | n | B1 | shāḥinat al-qumāma | - | تَأْتِي شَاحِنَةُ الْقُمَامَةِ كُلَّ صَبَاحٍ. | Le camion-poubelle passe chaque matin.
 ar:ville:qayd-al-insha | قَيْدُ الْإِنْشَاءِ | en construction | expr | B1 | qayd al-inshāʾ | - | الْمَدْرَسَةُ الْجَدِيدَةُ قَيْدُ الْإِنْشَاءِ. | La nouvelle école est en construction.
 ar:ville:salun-tajmil | صَالُونُ تَجْمِيلٍ | salon de beauté | n | B1 | ṣālūn tajmīl | صَالُونَاتُ تَجْمِيلٍ | تَعْمَلُ أُخْتِي فِي صَالُونِ تَجْمِيلٍ. | Ma sœur travaille dans un salon de beauté.
@@ -158,7 +158,7 @@ ar:ville:mawqif-mughatta | مَوْقِفٌ مُغَطًّى | parking couvert |
 ar:ville:majzar | مَجْزَرٌ | abattoir (lieu d'abattage ; dans certains pays, boucherie) | n | B1 | majzar | مَجَازِرُ | يَشْتَرِي الْجَزَّارُ اللَّحْمَ مِنَ الْمَجْزَرِ. | Le boucher achète la viande à l'abattoir.
 ar:frequence:maqbara | مَقْبَرَةٌ | cimetière | n | B2 | maqbara | مَقَابِرُ | تَقَعُ الْمَقْبَرَةُ خَارِجَ الْقَرْيَةِ. | Le cimetière se trouve hors du village.
 ar:frequence:muzdahim | مُزْدَحِمٌ | bondé, encombré | adj | B2 | muzdaḥim | مُزْدَحِمَةٌ · مُزْدَحِمُونَ | الشَّارِعُ مُزْدَحِمٌ الْيَوْمَ. | La rue est bondée aujourd'hui.
-ar:frequence:marab | مَرْآبٌ | garage | n | B2 | marʾab | مَرَائِبُ | أَوْقَفَ الْأَبُ السَّيَّارَةَ فِي الْمَرْآبِ. | Le père a garé la voiture dans le garage.
+ar:frequence:marab | مَرْآبٌ | garage | n | B2 | marʾāb | مَرَائِبُ | أَوْقَفَ الْأَبُ السَّيَّارَةَ فِي الْمَرْآبِ. | Le père a garé la voiture dans le garage.
 ar:frequence:kharab | خَرَابٌ | ruine, destruction | n | B2 | kharāb | - | تَرَكَتِ الْحَرْبُ الْمَدِينَةَ فِي خَرَابٍ. | La guerre a laissé la ville en ruine.
 ar:frequence:darb | دَرْبٌ | chemin, voie | n | B2 | darb | دُرُوبٌ | سَارَ الْحُجَّاجُ فِي دَرْبٍ طَوِيلٍ. | Les pèlerins ont marché sur un long chemin.
 ar:frequence:hadm | هَدْمٌ | démolition | n | B2 | hadm | - | بَدَأَ هَدْمُ الْمَبْنَى الْقَدِيمِ أَمْسِ. | La démolition du vieux bâtiment a commencé hier.
@@ -172,7 +172,7 @@ ar:ville:jisr-al-mushah | جِسْرُ الْمُشَاةِ | passerelle pour pi
 ar:ville:hayah-layliyya | حَيَاةٌ لَيْلِيَّةٌ | vie nocturne | n | B2 | ḥayāh layliyya | - | تَنْشَطُ الْحَيَاةُ اللَّيْلِيَّةُ فِي رَمَضَانَ. | La vie nocturne s'anime pendant le ramadan.
 ar:ville:haffat-ar-rasif | حَافَّةُ الرَّصِيفِ | bord du trottoir | n | B2 | ḥāffat ar-raṣīf | - | وَقَفَ الْوَلَدُ عَلَى حَافَّةِ الرَّصِيفِ. | Le garçon s'est arrêté au bord du trottoir.
 ar:ville:mizab | مِيزَابٌ | gouttière, déversoir | n | B2 | mīzāb | مَيَازِيبُ | يَجْرِي الْمَاءُ فِي الْمِيزَابِ بَعْدَ الْمَطَرِ. | L'eau coule dans la gouttière après la pluie.
-ar:ville:balua | بَالُوعَةٌ | bouche d'égout, puisard | n | B2 | bāluʿa | بَوَالِيعُ | سَقَطَتِ الْكُرَةُ فِي الْبَالُوعَةِ. | Le ballon est tombé dans la bouche d'égout.
+ar:ville:balua | بَالُوعَةٌ | bouche d'égout, puisard | n | B2 | bālūʿa | بَوَالِيعُ | سَقَطَتِ الْكُرَةُ فِي الْبَالُوعَةِ. | Le ballon est tombé dans la bouche d'égout.
 ar:ville:sakan-ijtimai | سَكَنٌ اِجْتِمَاعِيٌّ | logement social | n | B2 | sakan ijtimāʿī | - | تَبْنِي الدَّوْلَةُ سَكَنًا اِجْتِمَاعِيًّا لِلْأُسَرِ الْفَقِيرَةِ. | L'État construit des logements sociaux pour les familles pauvres.
 ar:ville:tariq-dairi | طَرِيقٌ دَائِرِيٌّ | périphérique, rocade | n | B2 | ṭarīq dāʾirī | طُرُقٌ دَائِرِيَّةٌ | الطَّرِيقُ الدَّائِرِيُّ يُحِيطُ بِالْمَدِينَةِ. | Le périphérique entoure la ville.
 ar:ville:salun-hilaqa | صَالُونُ حِلَاقَةٍ | salon de coiffure pour hommes | n | B2 | ṣālūn ḥilāqa | صَالُونَاتُ حِلَاقَةٍ | يَقْصِدُ أَبِي صَالُونَ الْحِلَاقَةِ كُلَّ أُسْبُوعٍ. | Mon père va au salon de coiffure chaque semaine.
@@ -200,7 +200,7 @@ ar:ville:saiq-sayyara | سَائِقُ سَيَّارَةٍ | automobiliste | n 
 ar:ville:tawsil-al-atfal-ila-al-madrasa | تَوْصِيلُ الْأَطْفَالِ إِلَى الْمَدْرَسَةِ | trajet pour emmener les enfants à l'école | n | B2 | tawṣīl al-aṭfāl ilā al-madrasa | - | تَوْصِيلُ الْأَطْفَالِ إِلَى الْمَدْرَسَةِ يَأْخُذُ نِصْفَ سَاعَةٍ. | Emmener les enfants à l'école prend une demi-heure.
 ar:ville:sahl-al-wusul-mashyan | سَهْلُ الْوُصُولِ مَشْيًا | accessible à pied | expr | B2 | sahl al-wuṣūl mashyan | - | الْمَتْحَفُ سَهْلُ الْوُصُولِ مَشْيًا مِنَ الْمَحَطَّةِ. | Le musée est accessible à pied depuis la gare.
 ar:ville:manzil-mutalasiq | مَنْزِلٌ مُتَلَاصِقٌ | maison de ville, maison mitoyenne | n | B2 | manzil mutalāṣiq | مَنَازِلُ مُتَلَاصِقَةٌ | يَسْكُنُ أَخِي فِي مَنْزِلٍ مُتَلَاصِقٍ وَسَطَ الْمَدِينَةِ. | Mon frère habite une maison mitoyenne au centre-ville.
-ar:ville:nafaq-al-mushat | نَفَقُ الْمُشَاةِ | passage souterrain | n | B2 | nafaq al-mushāt | أَنْفَاقُ الْمُشَاةِ | اِجْتَازَ الطُّلَّابُ الشَّارِعَ مِنْ خِلَالِ نَفَقِ الْمُشَاةِ. | Les élèves ont traversé la rue par le passage souterrain.
+ar:ville:nafaq-al-mushat | نَفَقُ الْمُشَاةِ | passage souterrain | n | B2 | nafaq al-mushāh | أَنْفَاقُ الْمُشَاةِ | اِجْتَازَ الطُّلَّابُ الشَّارِعَ مِنْ خِلَالِ نَفَقِ الْمُشَاةِ. | Les élèves ont traversé la rue par le passage souterrain.
 ar:ville:binaya-shahiqa | بِنَايَةٌ شَاهِقَةٌ | immeuble de grande hauteur | n | B2 | bināya shāhiqa | بِنَايَاتٌ شَاهِقَةٌ | تَرْتَفِعُ بِنَايَةٌ شَاهِقَةٌ فِي وَسَطِ الْمَدِينَةِ. | Un immeuble très haut s'élève au centre de la ville.
 ar:ville:majma-sakaniyy-shabiyy | مَجْمَعٌ سَكَنِيٌّ شَعْبِيٌّ | cité HLM, ensemble de logements sociaux | n | B2 | majmaʿ sakanī shaʿbī | مَجَامِعُ سَكَنِيَّةٌ شَعْبِيَّةٌ | يَعِيشُ فِي هٰذَا الْمَجْمَعِ السَّكَنِيِّ الشَّعْبِيِّ آلَافُ الْأُسَرِ. | Des milliers de familles vivent dans cette cité HLM.
 ar:ville:madina-jadida | مَدِينَةٌ جَدِيدَةٌ | ville nouvelle | n | B2 | madīna jadīda | مُدُنٌ جَدِيدَةٌ | بَنَتِ الدَّوْلَةُ مَدِينَةً جَدِيدَةً قُرْبَ الْعَاصِمَةِ. | L'État a construit une ville nouvelle près de la capitale.
@@ -211,7 +211,7 @@ ar:frequence:hutam | حُطَامٌ | débris | n | C1 | ḥuṭām | - | تَن
 ar:frequence:dajja | ضَجَّةٌ | tapage | n | C1 | ḍajja | ضَجَّاتٌ | سَمِعْنَا ضَجَّةً فِي الشَّارِعِ. | Nous avons entendu du tapage dans la rue.
 ar:frequence:dajij | ضَجِيجٌ | bruit, vacarme | n | C1 | ḍajīj | - | لَا أَسْتَطِيعُ النَّوْمَ بِسَبَبِ ضَجِيجِ السَّيَّارَاتِ. | Je ne peux pas dormir à cause du vacarme des voitures.
 ar:ville:darih | ضَرِيحٌ | mausolée | n | C1 | ḍarīḥ | أَضْرِحَةٌ | يَقَعُ الضَّرِيحُ الْقَدِيمُ خَارِجَ الْمَدِينَةِ. | L'ancien mausolée se trouve en dehors de la ville.
-ar:ville:baladi | بَلَدِيٌّ | municipal, communal | adj | C1 | baladī | بَلَدِيَّةٌ · بَلَدِيُّونَ | يَجْتَمِعُ الْمَجْلِسُ الْبَلَدِيُّ كُلَّ شَهْرٍ. | Le conseil municipal se réunit chaque mois.
+ar:ville:baladi | بَلَدِيٌّ | municipal, communal | adj | C1 | baladī | بَلَدِيَّةٌ | يَجْتَمِعُ الْمَجْلِسُ الْبَلَدِيُّ كُلَّ شَهْرٍ. | Le conseil municipal se réunit chaque mois.
 ar:ville:mahjur | مَهْجُورٌ | abandonné, délaissé | adj | C1 | mahjūr | مَهْجُورَةٌ · مَهْجُورُونَ | يَقَعُ الْبَيْتُ الْمَهْجُورُ عِنْدَ آخِرِ الطَّرِيقِ. | La maison abandonnée est au bout de la route.
 ar:ville:madina-imlaqa | مَدِينَةٌ عِمْلَاقَةٌ | mégapole | n | C1 | madīna ʿimlāqa | مُدُنٌ عِمْلَاقَةٌ | تُعَدُّ الْقَاهِرَةُ مَدِينَةً عِمْلَاقَةً. | Le Caire est considérée comme une mégapole.
 ar:ville:hammam-umumi | حَمَّامٌ عُمُومِيٌّ | bains publics, hammam | n | C1 | ḥammām ʿumūmī | حَمَّامَاتٌ عُمُومِيَّةٌ | زُرْنَا الْحَمَّامَ الْعُمُومِيَّ الْقَدِيمَ فِي دِمَشْقَ. | Nous avons visité l'ancien hammam de Damas.

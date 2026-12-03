@@ -1,0 +1,55 @@
+# sīrk : le yā' est long
+ar:loisirs:sirk | api | sīrk
+# أُمْسِيَّةٌ s'écrit avec chadda sur le yā'
+ar:loisirs:umsiyya-al-musabaqat | ar | أُمْسِيَّةُ الْمُسَابَقَاتِ
+ar:loisirs:umsiyya-al-musabaqat | exAr | حَضَرْنَا أُمْسِيَّةَ الْمُسَابَقَاتِ فِي الْمَدْرَسَةِ.
+# la forme usuelle est تَذْكِرَةٌ (kasra sous le kāf), cohérente avec tadhkira
+ar:loisirs:tadhkira-sahb | ar | تَذْكِرَةُ سَحْبٍ
+ar:loisirs:tadhkira-sahb | exAr | اِشْتَرَيْتُ تَذْكِرَةَ سَحْبٍ لِلْمَدْرَسَةِ.
+# sens principal de فسحة dans l'exemple : récréation ; espace libre en second
+ar:frequence:fusha | fr | récréation, pause ; espace libre
+# عملة = monnaie (devise), pas pièce
+ar:loisirs:jam-umlat | fr | numismatique, collection de monnaies
+ar:loisirs:jam-umlat | exFr | Mon grand-père aime collectionner les anciennes monnaies.
+# عملة = monnaie (devise), pas pièce
+ar:loisirs:jam-al-umulat | fr | numismatique, collection de monnaies
+ar:loisirs:jam-al-umulat | exFr | Mon grand-père aime collectionner les anciennes monnaies.
+# « Esquimaux » est vieilli et péjoratif
+ar:maison:bayt-thalji | exFr | Les Inuits construisent un igloo.
+# مسح = essuyer, passer un chiffon ; balayer se dit كنس
+ar:frequence:masaha | fr | essuyer, passer un chiffon sur
+# formulation française plus naturelle
+ar:maison:ahdatha-fawda | fr | semer la pagaille, mettre le désordre
+# le français doit refléter l'arabe et l'exemple : maison flottante
+ar:maison:bayt-aim | fr | maison flottante, péniche aménagée
+# français plus naturel
+ar:maison:tadbir-al-manzil | fr | gestion du foyer, tenue de la maison
+ar:maison:tadbir-al-manzil | exFr | Ma grand-mère excelle dans la gestion du foyer.
+# groupe nominal (objet), pas une expression
+ar:maison:ghassalat-suhun | nature | n
+# groupe nominal (objet), pas une expression
+ar:maison:mindil-waraqi | nature | n
+# groupe nominal (objet), pas une expression
+ar:maison:malabis-muttasikha | nature | n
+# groupe nominal (objet), pas une expression
+ar:maison:laffat-waraq-al-mirhad | nature | n
+# groupe nominal (objet), pas une expression
+ar:maison:jill-al-istihmam | nature | n
+# groupe nominal (objet), pas une expression
+ar:maison:murattib-al-yadayn | nature | n
+# groupe nominal (objet), pas une expression
+ar:maison:muaqqim-al-yadayn | nature | n
+# groupe nominal (objet), pas une expression
+ar:maison:lusyun-ma-bad-al-hilaqa | nature | n
+# groupe nominal (objet), pas une expression
+ar:maison:murattib-al-bashara | nature | n
+# groupe nominal (objet), pas une expression
+ar:maison:murattib-ash-shifah | nature | n
+# groupe nominal (objet), pas une expression
+ar:maison:miqass-al-azafir | nature | n
+# groupe nominal (objet), pas une expression
+ar:maison:mibrad-al-azafir | nature | n
+# groupe nominal (objet), pas une expression
+ar:maison:minfadat-al-ghubar | nature | n
+# groupe nominal (objet), pas une expression
+ar:maison:khirqat-al-ghubar | nature | n

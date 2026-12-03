@@ -38,7 +38,7 @@ ar:frequence:majjani | مَجَّانِيٌّ | gratuit | adj | A2 | majjānī |
 ar:achats:dirham | دِرْهَمٌ | dirham | n | A2 | dirham | دَرَاهِمُ | الْكِتَابُ بِخَمْسَةِ دَرَاهِمَ. | Le livre coûte cinq dirhams.
 ar:achats:dinar | دِينَارٌ | dinar | n | A2 | dīnār | دَنَانِيرُ | أَعْطَيْتُ الْبَائِعَ دِينَارًا. | J'ai donné un dinar au vendeur.
 ar:frequence:mablagh | مَبْلَغٌ | somme | n | A2 | mablagh | مَبَالِغُ | دَفَعَ الزَّبُونُ الْمَبْلَغَ كَامِلًا. | Le client a payé la somme en entier.
-ar:frequence:mahall | مَحَلٌّ | lieu, boutique | n | A2 | maḥall | مَحَلَّاتٌ | يَبِيعُ أَبِي الْخُضَرَ فِي مَحَلٍّ صَغِيرٍ. | Mon père vend des légumes dans une petite boutique.
+ar:frequence:mahall | مَحَلٌّ | lieu, boutique | n | A2 | maḥall | مَحَلَّاتٌ | يَبِيعُ أَبِي الْخُضَارَ فِي مَحَلٍّ صَغِيرٍ. | Mon père vend des légumes dans une petite boutique.
 ar:frequence:daf | دَفْعٌ | paiement, poussée ; propulsion | n | A2 | dafʿ | - | يَجِبُ دَفْعُ الْإِيجَارِ فِي أَوَّلِ الشَّهْرِ. | Il faut payer le loyer au début du mois.
 ar:achats:mahfaza | مَحْفَظَةٌ | portefeuille | n | A2 | maḥfaẓa | مَحَافِظُ | الْمَحْفَظَةُ فِي حَقِيبَتِي. | Le portefeuille est dans mon sac.
 ar:achats:zabun | زَبُونٌ | client | n | A2 | zabūn | زَبَائِنُ | جَاءَ الزَّبُونُ إِلَى الدُّكَّانِ. | Le client est venu à la boutique.
@@ -49,14 +49,14 @@ ar:achats:tasawwaqa | تَسَوَّقَ | faire des courses | v | A2 | tasawwaq
 ar:achats:salla | سَلَّةٌ | panier | n | A2 | salla | سِلَالٌ | وَضَعْتُ الْفَاكِهَةَ فِي السَّلَّةِ. | J'ai mis les fruits dans le panier.
 ar:achats:baqqala | بَقَّالَةٌ | épicerie ; épicerie du coin | n | A2 | baqqāla | بَقَّالَاتٌ | اِشْتَرَيْتُ الْخُبْزَ مِنَ الْبَقَّالَةِ الْقَرِيبَةِ. | J'ai acheté le pain à l'épicerie du coin.
 ar:achats:lil-bay | لِلْبَيْعِ | à vendre | expr | A2 | lil-bayʿ | - | هٰذَا الْبَيْتُ لِلْبَيْعِ. | Cette maison est à vendre.
-ar:achats:sadad-al-fawatir | سَدَادُ الْفَوَاتِيرِ | payer les factures | expr | A2 | sadād al-fawātīr | - | أَتَوَلَّى سَدَادَ الْفَوَاتِيرِ فِي نِهَايَةِ كُلِّ شَهْرٍ. | Je me charge de payer les factures à la fin de chaque mois.
+ar:achats:sadad-al-fawatir | سَدَادُ الْفَوَاتِيرِ | paiement des factures, règlement des factures | expr | A2 | sadād al-fawātīr | - | أَتَوَلَّى سَدَادَ الْفَوَاتِيرِ فِي نِهَايَةِ كُلِّ شَهْرٍ. | Je me charge de payer les factures à la fin de chaque mois.
 ar:achats:mushtarayat | مُشْتَرَيَاتٌ | achats, courses | n | A2 | mushtarayāt | - | حَمَلَتِ الْأُمُّ الْمُشْتَرَيَاتِ إِلَى الْبَيْتِ. | La mère a porté les courses à la maison.
 ar:achats:hal-astatiu-musaadataka | هَلْ أَسْتَطِيعُ مُسَاعَدَتَكَ | puis-je vous aider ? | expr | A2 | hal astaṭīʿu musāʿadataka | - | قَالَ الْبَائِعُ: هَلْ أَسْتَطِيعُ مُسَاعَدَتَكَ؟ | Le vendeur a dit : puis-je vous aider ?
 ar:achats:safqa-rabiha | صَفْقَةٌ رَابِحَةٌ | bonne affaire | n | A2 | ṣafqa rābiḥa | صَفَقَاتٌ رَابِحَةٌ | اِشْتَرَيْتُ الْحِذَاءَ بِنِصْفِ ثَمَنِهِ، وَكَانَتْ صَفْقَةً رَابِحَةً. | J'ai acheté les chaussures à moitié prix : c'était une bonne affaire.
 ar:achats:tabur | طَابُورٌ | file d'attente, queue | n | A2 | ṭābūr | طَوَابِيرُ | وَقَفَ النَّاسُ فِي طَابُورٍ طَوِيلٍ. | Les gens ont fait la queue dans une longue file.
 ar:achats:arabat-tasawwuq | عَرَبَةُ تَسَوُّقٍ | caddie, chariot | n | A2 | ʿarabat tasawwuq | عَرَبَاتُ تَسَوُّقٍ | أَدْفَعُ عَرَبَةَ التَّسَوُّقِ بَيْنَ الرُّفُوفِ. | Je pousse le caddie entre les rayons.
 ar:achats:alama-tijariyya | عَلَامَةٌ تِجَارِيَّةٌ | marque (commerciale) | n | A2 | ʿalāma tijāriyya | عَلَامَاتٌ تِجَارِيَّةٌ | هٰذِهِ عَلَامَةٌ تِجَارِيَّةٌ مَشْهُورَةٌ. | C'est une marque célèbre.
-ar:achats:abra-al-intirnit | عَبْرَ الْإِنْتَرْنِتِ | en ligne, par internet | expr | A2 | ʿabra al-intirnit | - | أَشْتَرِي الْكُتُبَ عَبْرَ الْإِنْتَرْنِتِ. | J'achète les livres en ligne.
+ar:achats:abra-al-intirnit | عَبْرَ الْإِنْتَرْنِتِ | en ligne, par internet | expr | A2 | ʿabra al-intarnit | - | أَشْتَرِي الْكُتُبَ عَبْرَ الْإِنْتَرْنِتِ. | J'achète les livres en ligne.
 ar:achats:mustamal | مُسْتَعْمَلٌ | d'occasion, usagé | adj | A2 | mustaʿmal | مُسْتَعْمَلَةٌ · مُسْتَعْمَلُونَ | اِشْتَرَيْتُ دَرَّاجَةً مُسْتَعْمَلَةً. | J'ai acheté un vélo d'occasion.
 ar:achats:taqsit | تَقْسِيطٌ | paiement échelonné | n | A2 | taqsīṭ | - | اِشْتَرَى أَبِي السَّيَّارَةَ بِالتَّقْسِيطِ. | Mon père a acheté la voiture en plusieurs fois.
 ar:achats:ad-daf-bil-bitaqa | الدَّفْعُ بِالْبِطَاقَةِ | paiement par carte | expr | A2 | ad-dafʿ bil-biṭāqa | - | يُمْكِنُكَ الدَّفْعُ بِالْبِطَاقَةِ هُنَا. | Vous pouvez payer par carte ici.
@@ -68,7 +68,7 @@ ar:achats:markaz-tijari | مَرْكَزٌ تِجَارِيٌّ | centre commerc
 ar:achats:mawaid-al-amal | مَوَاعِيدُ الْعَمَلِ | heures d'ouverture | n | A2 | mawāʿīd al-ʿamal | - | مَا هِيَ مَوَاعِيدُ الْعَمَلِ فِي الْمَتْجَرِ؟ | Quelles sont les heures d'ouverture du magasin ?
 ar:achats:mawid-al-ighlaq | مَوْعِدُ الْإِغْلَاقِ | heure de fermeture | n | A2 | mawʿid al-ighlāq | مَوَاعِيدُ الْإِغْلَاقِ | مَوْعِدُ الْإِغْلَاقِ فِي الْعَاشِرَةِ لَيْلًا. | La fermeture est à dix heures du soir.
 ar:achats:ard-khass | عَرْضٌ خَاصٌّ | offre spéciale | n | A2 | ʿarḍ khāṣṣ | عُرُوضٌ خَاصَّةٌ | يَنْتَهِي الْعَرْضُ الْخَاصُّ غَدًا. | L'offre spéciale se termine demain.
-ar:achats:wajiha | وَاجِهَةٌ | vitrine, devanture, façade ; façade (personne ou organisation de façade) | n | A2 | wājiha | وَاجِهَاتٌ | نَظَرْتُ إِلَى وَاجِهَةِ الْمَتْجَرِ الْجَمِيلَةِ. | J'ai regardé la belle vitrine du magasin.
+ar:achats:wajiha | وَاجِهَةٌ | vitrine, devanture ; façade | n | A2 | wājiha | وَاجِهَاتٌ | نَظَرْتُ إِلَى وَاجِهَةِ الْمَتْجَرِ الْجَمِيلَةِ. | J'ai regardé la belle vitrine du magasin.
 ar:achats:mahall-hadaya | مَحَلُّ هَدَايَا | boutique de cadeaux | n | A2 | maḥall hadāyā | - | اِشْتَرَيْتُ هَدِيَّةً لِأُخْتِي مِنْ مَحَلِّ هَدَايَا. | J'ai acheté un cadeau pour ma sœur dans une boutique de cadeaux.
 ar:achats:matjar-alab | مَتْجَرُ أَلْعَابٍ | magasin de jouets | n | A2 | matjar alʿāb | - | يُحِبُّ الطِّفْلُ الذَّهَابَ إِلَى مَتْجَرِ أَلْعَابٍ. | L'enfant aime aller dans un magasin de jouets.
 ar:achats:matjar-ahdhiya | مَتْجَرُ أَحْذِيَةٍ | magasin de chaussures | n | A2 | matjar aḥdhiya | - | يُوجَدُ مَتْجَرُ أَحْذِيَةٍ بِجَانِبِ الْمَدْرَسَةِ. | Il y a un magasin de chaussures à côté de l'école.
@@ -89,8 +89,8 @@ ar:achats:bi-nisf-as-sir | بِنِصْفِ السِّعْرِ | à moitié prix
 ar:achats:hassala | حَصَّالَةٌ | tirelire | n | A2 | ḥaṣṣāla | حَصَّالَاتٌ | وَضَعَ الطِّفْلُ نُقُودًا فِي الْحَصَّالَةِ. | L'enfant a mis de l'argent dans la tirelire.
 ar:achats:dafaa-bi-t-taqsit | دَفَعَ بِالتَّقْسِيطِ | payer en plusieurs fois, payer à crédit | expr | A2 | dafaʿa bi-t-taqsīṭ | - | أَدْفَعُ ثَمَنَ الثَّلَّاجَةِ بِالتَّقْسِيطِ. | Je paie le réfrigérateur en plusieurs fois.
 ar:achats:dafaa-bi-l-bitaqa | دَفَعَ بِالْبِطَاقَةِ | payer par carte | expr | A2 | dafaʿa bi-l-biṭāqa | - | دَفَعَ الزَّبُونُ بِالْبِطَاقَةِ. | Le client a payé par carte.
-ar:achats:talaba-abra-l-intirnit | طَلَبَ عَبْرَ الْإِنْتَرْنِتِ | commander en ligne | expr | A2 | ṭalaba ʿabra l-intirnit | - | طَلَبْتُ الْكِتَابَ عَبْرَ الْإِنْتَرْنِتِ. | J'ai commandé le livre en ligne.
-ar:achats:ishtara-abra-l-intirnit | اِشْتَرَى عَبْرَ الْإِنْتَرْنِتِ | acheter en ligne | expr | A2 | ishtarā ʿabra l-intirnit | - | اِشْتَرَتْ أُمِّي حِذَاءً عَبْرَ الْإِنْتَرْنِتِ. | Ma mère a acheté des chaussures en ligne.
+ar:achats:talaba-abra-l-intirnit | طَلَبَ عَبْرَ الْإِنْتَرْنِتِ | commander en ligne | expr | A2 | ṭalaba ʿabra l-intarnit | - | طَلَبْتُ الْكِتَابَ عَبْرَ الْإِنْتَرْنِتِ. | J'ai commandé le livre en ligne.
+ar:achats:ishtara-abra-l-intirnit | اِشْتَرَى عَبْرَ الْإِنْتَرْنِتِ | acheter en ligne | expr | A2 | ishtarā ʿabra l-intarnit | - | اِشْتَرَتْ أُمِّي حِذَاءً عَبْرَ الْإِنْتَرْنِتِ. | Ma mère a acheté des chaussures en ligne.
 ar:achats:dafaa-naqdan | دَفَعَ نَقْدًا | payer en espèces | expr | A2 | dafaʿa naqdan | - | دَفَعَ الرَّجُلُ نَقْدًا. | L'homme a payé en espèces.
 ar:achats:mihfazat-nuqud | مِحْفَظَةُ نُقُودٍ | porte-monnaie | n | A2 | miḥfaẓat nuqūd | مَحَافِظُ نُقُودٍ | نَسِيتُ مِحْفَظَةَ نُقُودِي فِي السَّيَّارَةِ. | J'ai oublié mon porte-monnaie dans la voiture.
 ar:achats:awqat-ad-dawam | أَوْقَاتُ الدَّوَامِ | horaires d'ouverture, heures de travail | n | A2 | awqāt ad-dawām | - | مَا هِيَ أَوْقَاتُ الدَّوَامِ فِي الْمَتْجَرِ؟ | Quels sont les horaires d'ouverture du magasin ?
@@ -129,7 +129,7 @@ ar:achats:khidmat-al-umala | خِدْمَةُ الْعُمَلَاءِ | service
 ar:achats:khatt-sakhin | خَطٌّ سَاخِنٌ | ligne d'assistance, hotline | n | B1 | khaṭṭ sākhin | خُطُوطٌ سَاخِنَةٌ | اِتَّصَلْتُ بِالْخَطِّ السَّاخِنِ لِلشَّرِكَةِ. | J'ai appelé la ligne d'assistance de l'entreprise.
 ar:achats:tashkila | تَشْكِيلَةٌ | gamme, assortiment | n | B1 | tashkīla | تَشْكِيلَاتٌ | فِي الْمَتْجَرِ تَشْكِيلَةٌ وَاسِعَةٌ مِنَ الْأَحْذِيَةِ. | Le magasin propose une large gamme de chaussures.
 ar:achats:waraq-at-taghlif | وَرَقُ التَّغْلِيفِ | papier cadeau | n | B1 | waraq at-taghlīf | - | اِشْتَرَيْتُ وَرَقَ التَّغْلِيفِ لِلْهَدِيَّةِ. | J'ai acheté du papier cadeau pour le cadeau.
-ar:achats:tasawwuq-abra-al-intirnit | تَسَوُّقٌ عَبْرَ الْإِنْتَرْنِتِ | achats en ligne | n | B1 | tasawwuq ʿabra al-intirnit | - | التَّسَوُّقُ عَبْرَ الْإِنْتَرْنِتِ مُرِيحٌ. | Les achats en ligne sont pratiques.
+ar:achats:tasawwuq-abra-al-intirnit | تَسَوُّقٌ عَبْرَ الْإِنْتَرْنِتِ | achats en ligne | n | B1 | tasawwuq ʿabra al-intarnit | - | التَّسَوُّقُ عَبْرَ الْإِنْتَرْنِتِ مُرِيحٌ. | Les achats en ligne sont pratiques.
 ar:achats:qaimat-al-asar | قَائِمَةُ الْأَسْعَارِ | liste des prix | n | B1 | qāʾimat al-asʿār | - | اِطَّلَعْتُ عَلَى قَائِمَةِ الْأَسْعَارِ. | J'ai consulté la liste des prix.
 ar:achats:nafida | نَفِدَ | s'épuiser, être épuisé ; être en rupture de stock | v | B1 | nafida | يَنْفَدُ · نَفَادٌ | نَفِدَتِ الْكُتُبُ مِنَ الْمَتْجَرِ. | Les livres sont épuisés dans le magasin.
 ar:achats:raqm-at-tatabbu | رَقْمُ التَّتَبُّعِ | numéro de suivi | n | B1 | raqm at-tatabbuʿ | - | أَرْسَلَ الْمَتْجَرُ رَقْمَ التَّتَبُّعِ. | Le magasin a envoyé le numéro de suivi.
@@ -153,7 +153,7 @@ ar:achats:waraqa-naqdiyya | وَرَقَةٌ نَقْدِيَّةٌ | billet de 
 ar:achats:istirdad | اِسْتِرْدَادٌ | remboursement, récupération | n | B1 | istirdād | - | طَلَبْتُ اِسْتِرْدَادَ ثَمَنِ الْقَمِيصِ. | J'ai demandé le remboursement du prix de la chemise.
 ar:achats:maqul | مَعْقُولٌ | raisonnable, abordable ; plausible | adj | B1 | maʿqūl | مَعْقُولَةٌ · مَعْقُولُونَ | سِعْرُ الْكِتَابِ مَعْقُولٌ. | Le prix du livre est raisonnable.
 ar:achats:ishtirak | اِشْتِرَاكٌ | abonnement | n | B1 | ishtirāk | اِشْتِرَاكَاتٌ | عِنْدِي اِشْتِرَاكٌ شَهْرِيٌّ فِي النَّادِي. | J'ai un abonnement mensuel au club.
-ar:achats:udwi | عُضْوِيٌّ | biologique | adj | B1 | ʿuḍwī | عُضْوِيَّةٌ · عُضْوِيُّونَ | نَشْتَرِي فَوَاكِهَ عُضْوِيَّةً مِنَ الْمَزْرَعَةِ. | Nous achetons des fruits bio à la ferme.
+ar:achats:udwi | عُضْوِيٌّ | biologique, bio ; organique | adj | B1 | ʿuḍwī | عُضْوِيَّةٌ | نَشْتَرِي فَوَاكِهَ عُضْوِيَّةً مِنَ الْمَزْرَعَةِ. | Nous achetons des fruits bio à la ferme.
 ar:achats:murtaja | مُرْتَجَعٌ | article retourné, marchandise retournée | n | B1 | murtajaʿ | مُرْتَجَعَاتٌ | تُعِيدُ الشَّرِكَةُ ثَمَنَ كُلِّ مُرْتَجَعٍ. | L'entreprise rembourse le prix de chaque article retourné.
 ar:achats:matjar-takhfidat | مَتْجَرُ تَخْفِيضَاتٍ | magasin discount | n | B1 | matjar takhfīḍāt | - | أَشْتَرِي الْمَلَابِسَ مِنْ مَتْجَرِ تَخْفِيضَاتٍ. | J'achète les vêtements dans un magasin discount.
 ar:achats:matjar-khayri | مَتْجَرٌ خَيْرِيٌّ | boutique solidaire | n | B1 | matjar khayrī | مَتَاجِرُ خَيْرِيَّةٌ | تَبَرَّعْتُ بِالْكُتُبِ لِمَتْجَرٍ خَيْرِيٍّ. | J'ai donné les livres à une boutique solidaire.
@@ -191,10 +191,10 @@ ar:achats:fakka-l-ghilaf | فَكَّ الْغِلَافَ | déballer | expr | 
 ar:achats:dallala-nafsah | دَلَّلَ نَفْسَهُ | se faire plaisir, se gâter | expr | B1 | dallala nafsah | - | دَلَّلْتُ نَفْسِي بِحِذَاءٍ جَدِيدٍ. | Je me suis fait plaisir avec une nouvelle paire de chaussures.
 ar:achats:al-juma-as-sawda | الْجُمُعَةُ السَّوْدَاءُ | Black Friday | n | B1 | al-jumʿa as-sawdāʾ | - | تُقَدِّمُ الْمَتَاجِرُ تَخْفِيضَاتٍ فِي الْجُمُعَةِ السَّوْدَاءِ. | Les magasins proposent des réductions pendant le Black Friday.
 ar:achats:markaz-ad-dam | مَرْكَزُ الدَّعْمِ | service d'assistance | n | B1 | markaz ad-daʿm | مَرَاكِزُ الدَّعْمِ | اِتَّصَلْتُ بِمَرْكَزِ الدَّعْمِ لِحَلِّ الْمُشْكِلَةِ. | J'ai appelé le service d'assistance pour régler le problème.
-ar:achats:taqyim-abra-l-intirnit | تَقْيِيمٌ عَبْرَ الْإِنْتَرْنِتِ | avis en ligne | n | B1 | taqyīm ʿabra l-intirnit | تَقْيِيمَاتٌ عَبْرَ الْإِنْتَرْنِتِ | قَرَأْتُ تَقْيِيمًا عَبْرَ الْإِنْتَرْنِتِ عَنِ الْفُنْدُقِ. | J'ai lu un avis en ligne sur l'hôtel.
+ar:achats:taqyim-abra-l-intirnit | تَقْيِيمٌ عَبْرَ الْإِنْتَرْنِتِ | avis en ligne | n | B1 | taqyīm ʿabra l-intarnit | تَقْيِيمَاتٌ عَبْرَ الْإِنْتَرْنِتِ | قَرَأْتُ تَقْيِيمًا عَبْرَ الْإِنْتَرْنِتِ عَنِ الْفُنْدُقِ. | J'ai lu un avis en ligne sur l'hôtel.
 ar:achats:tarikh-as-salahiyya | تَارِيخُ الصَّلَاحِيَّةِ | date limite de consommation, date de péremption | n | B1 | tārīkh aṣ-ṣalāḥiyya | تَوَارِيخُ الصَّلَاحِيَّةِ | اِنْتَهَى تَارِيخُ الصَّلَاحِيَّةِ أَمْسِ. | La date limite de consommation est passée hier.
 ar:achats:tafarraja-ala-l-mahallat | تَفَرَّجَ عَلَى الْمَحَلَّاتِ | faire du lèche-vitrines | expr | B1 | tafarraja ʿalā l-maḥallāt | - | تَفَرَّجْنَا عَلَى الْمَحَلَّاتِ طَوَالَ الْعَصْرِ. | Nous avons fait du lèche-vitrines tout l'après-midi.
-ar:achats:masrif-ilikturuni | مَصْرِفٌ إِلِكْتِرُونِيٌّ | banque en ligne | n | B1 | maṣrif ilikturūnī | - | أَفْتَحُ حِسَابِي فِي مَصْرِفٍ إِلِكْتُرُونِيٍّ. | J'ouvre mon compte dans une banque en ligne.
+ar:achats:masrif-ilikturuni | مَصْرِفٌ إِلِكْتُرُونِيٌّ | banque en ligne | n | B1 | maṣrif ilikturūnī | - | أَفْتَحُ حِسَابِي فِي مَصْرِفٍ إِلِكْتُرُونِيٍّ. | J'ouvre mon compte dans une banque en ligne.
 ar:achats:bitaqat-al-irja | بِطَاقَةُ الْإِرْجَاعِ | étiquette de retour | n | B1 | biṭāqat al-irjāʿ | - | أَلْصَقْتُ بِطَاقَةَ الْإِرْجَاعِ عَلَى الطَّرْدِ. | J'ai collé l'étiquette de retour sur le colis.
 ar:achats:bay-al-mustamalat | بَيْعُ الْمُسْتَعْمَلَاتِ | vide-grenier | n | B1 | bayʿ al-mustaʿmalāt | - | يُقِيمُ جَارِي بَيْعَ الْمُسْتَعْمَلَاتِ أَمَامَ بَيْتِهِ. | Mon voisin organise un vide-grenier devant chez lui.
 ar:achats:ada-mutawaffiran | عَادَ مُتَوَفِّرًا | de nouveau disponible | expr | B1 | ʿāda mutawaffiran | - | عَادَ الْكِتَابُ مُتَوَفِّرًا فِي الْمَكْتَبَةِ. | Le livre est de nouveau disponible à la librairie.
@@ -210,7 +210,7 @@ ar:achats:tahammala-kulfa | تَحَمَّلَ كُلْفَةَ | se permettre (
 ar:achats:bitaqat-khasm | بِطَاقَةُ خَصْمٍ | carte de débit | n | B1 | biṭāqat khaṣm | بِطَاقَاتُ خَصْمٍ | دَفَعْتُ ثَمَنَ الْكِتَابِ بِبِطَاقَةِ خَصْمٍ. | J'ai payé le livre avec une carte de débit.
 ar:achats:ar-raghabat-wa-l-hajat | الرَّغَبَاتُ وَالْحَاجَاتُ | envies et besoins | expr | B1 | ar-raghabāt wa-l-ḥājāt | - | يَجِبُ أَنْ نُفَرِّقَ بَيْنَ الرَّغَبَاتِ وَالْحَاجَاتِ. | Il faut distinguer entre les envies et les besoins.
 ar:achats:al-qalil-maa-al-qalil-kathir | الْقَلِيلُ مَعَ الْقَلِيلِ كَثِيرٌ | chaque petit geste compte (petit à petit, les économies s'accumulent) | expr | B1 | al-qalīl maʿa al-qalīl kathīr | - | اِدَّخِرْ كُلَّ يَوْمٍ شَيْئًا، فَالْقَلِيلُ مَعَ الْقَلِيلِ كَثِيرٌ. | Mets de côté un peu chaque jour : petit à petit, cela fait beaucoup.
-ar:achats:bi-shik | بِشِيكٍ | par chèque | adv | B1 | bi-shīk | - | دَفَعْتُ ثَمَنَ السَّيَّارَةِ بِشِيكٍ. | J'ai payé la voiture par chèque.
+ar:achats:bi-shik | بِشِيكٍ | par chèque | expr | B1 | bi-shīk | - | دَفَعْتُ ثَمَنَ السَّيَّارَةِ بِشِيكٍ. | J'ai payé la voiture par chèque.
 ar:achats:qita-naqdiyya | قِطْعَةٌ نَقْدِيَّةٌ | pièce de monnaie, petite monnaie | n | B1 | qiṭʿa naqdiyya | قِطَعٌ نَقْدِيَّةٌ | لَيْسَ مَعِي قِطَعٌ نَقْدِيَّةٌ لِدَفْعِ أُجْرَةِ الْحَافِلَةِ. | Je n'ai pas de petite monnaie pour payer le bus.
 ar:achats:mahall-bay-al-asmak | مَحَلُّ بَيْعِ الْأَسْمَاكِ | poissonnerie | n | B1 | maḥall bayʿ al-asmāk | - | اِشْتَرَيْتُ سَمَكًا طَازَجًا مِنْ مَحَلِّ بَيْعِ الْأَسْمَاكِ. | J'ai acheté du poisson frais à la poissonnerie.
 ar:achats:matjar-saghir | مَتْجَرٌ صَغِيرٌ | supérette, petit magasin de proximité | n | B1 | matjar ṣaghīr | مَتَاجِرُ صَغِيرَةٌ | نَشْتَرِي الْحَلِيبَ مِنَ الْمَتْجَرِ الصَّغِيرِ الْقَرِيبِ. | Nous achetons le lait à la supérette voisine.
@@ -258,7 +258,7 @@ ar:achats:al-mawda-as-saria | الْمَوْضَةُ السَّرِيعَةُ | 
 ar:achats:sila-asasiyya | سِلَعٌ أَسَاسِيَّةٌ | produits de première nécessité | n | B2 | silaʿ asāsiyya | - | تَشْمَلُ السِّلَعُ الْأَسَاسِيَّةُ الْخُبْزَ وَالْمَاءَ. | Les produits de première nécessité comprennent le pain et l'eau.
 ar:achats:ghayr-daruri | غَيْرُ ضَرُورِيٍّ | non essentiel | adj | B2 | ghayr ḍarūrī | - | هٰذَا الشِّرَاءُ غَيْرُ ضَرُورِيٍّ. | Cet achat n'est pas nécessaire.
 ar:achats:al-hajat-al-asasiyya | الْحَاجَاتُ الْأَسَاسِيَّةُ | besoins fondamentaux | n | B2 | al-ḥājāt al-asāsiyya | - | يَحْتَاجُ كُلُّ إِنْسَانٍ إِلَى تَلْبِيَةِ الْحَاجَاتِ الْأَسَاسِيَّةِ. | Tout être humain a besoin de satisfaire ses besoins fondamentaux.
-ar:achats:fakhir | فَاخِرٌ | luxueux, haut de gamme | adj | B2 | fākhir | فَاخِرَةٌ · فَاخِرُونَ | اِشْتَرَتْ أُمِّي حَقِيبَةً فَاخِرَةً. | Ma mère a acheté un sac haut de gamme.
+ar:achats:fakhir | فَاخِرٌ | luxueux, haut de gamme | adj | B2 | fākhir | فَاخِرَةٌ | اِشْتَرَتْ أُمِّي حَقِيبَةً فَاخِرَةً. | Ma mère a acheté un sac haut de gamme.
 ar:achats:jawlat-tasawwuq | جَوْلَةُ تَسَوُّقٍ | tournée des magasins, sortie shopping | n | B2 | jawlat tasawwuq | جَوْلَاتُ تَسَوُّقٍ | قُمْنَا بِجَوْلَةِ تَسَوُّقٍ طَوِيلَةٍ. | Nous avons fait une longue tournée des magasins.
 ar:achats:bitaqat-al-matjar | بِطَاقَةُ الْمَتْجَرِ | carte de magasin | n | B2 | biṭāqat al-matjar | - | أَصْدَرَ الْمَتْجَرُ بِطَاقَةً لِزَبَائِنِهِ. | Le magasin a émis une carte pour ses clients.
 ar:achats:ishar-al-istilam | إِشْعَارُ الِاسْتِلَامِ | accusé de réception | n | B2 | ishʿār al-istilām | إِشْعَارَاتُ الِاسْتِلَامِ | وَصَلَنِي إِشْعَارُ الِاسْتِلَامِ بِالْبَرِيدِ. | L'accusé de réception m'est parvenu par la poste.
@@ -267,7 +267,7 @@ ar:achats:tamawwana | تَمَوَّنَ | faire des provisions, s'approvisionne
 ar:achats:kallafa-tharwa | كَلَّفَ ثَرْوَةً | coûter une fortune | expr | B2 | kallafa tharwa | - | كَلَّفَ الْبَيْتُ صَاحِبَهُ ثَرْوَةً. | La maison a coûté une fortune à son propriétaire.
 ar:achats:istilam-mina-al-matjar | اِسْتِلَامٌ مِنَ الْمَتْجَرِ | retrait en magasin | n | B2 | istilām mina al-matjar | - | اِخْتَرْتُ الِاسْتِلَامَ مِنَ الْمَتْجَرِ. | J'ai choisi le retrait en magasin.
 ar:achats:kushk-kutub | كُشْكُ كُتُبٍ | kiosque à livres | n | B2 | kushk kutub | أَكْشَاكُ كُتُبٍ | وَجَدْتُ الرِّوَايَةَ فِي كُشْكِ كُتُبٍ قَدِيمٍ. | J'ai trouvé le roman dans un vieux kiosque à livres.
-ar:achats:bahiz | بَاهِظٌ | exorbitant, très cher | adj | B2 | bāhiẓ | بَاهِظَةٌ · بَاهِظُونَ | ثَمَنُ الْغُرْفَةِ بَاهِظٌ فِي هٰذَا الْفُنْدُقِ. | Le prix de la chambre est exorbitant dans cet hôtel.
+ar:achats:bahiz | بَاهِظٌ | exorbitant, très cher | adj | B2 | bāhiẓ | بَاهِظَةٌ | ثَمَنُ الْغُرْفَةِ بَاهِظٌ فِي هٰذَا الْفُنْدُقِ. | Le prix de la chambre est exorbitant dans cet hôtel.
 ar:achats:mujamma-tijari | مُجَمَّعٌ تِجَارِيٌّ | galerie marchande, zone commerciale | n | B2 | mujammaʿ tijārī | مُجَمَّعَاتٌ تِجَارِيَّةٌ | يَضُمُّ الْمُجَمَّعُ التِّجَارِيُّ مَتَاجِرَ كَثِيرَةً. | La galerie marchande compte de nombreux magasins.
 ar:achats:talaba-takhfid-as-sir | طَلَبَ تَخْفِيضَ السِّعْرِ | demander une baisse du prix | expr | B2 | ṭalaba takhfīḍ as-siʿr | - | طَلَبَ الزَّبُونُ تَخْفِيضَ السِّعْرِ. | Le client a demandé une baisse du prix.
 ar:achats:ighlaq | إِغْلَاقٌ | fermeture | n | B2 | ighlāq | إِغْلَاقَاتٌ | مَوْعِدُ إِغْلَاقِ الْمَتْجَرِ هُوَ الثَّامِنَةُ مَسَاءً. | L'heure de fermeture du magasin est huit heures du soir.
@@ -298,19 +298,19 @@ ar:achats:jam-al-qasaim | جَمْعُ الْقَسَائِمِ | chasse aux cou
 ar:achats:bazar | بَازَارٌ | bazar, marché oriental | n | B2 | bāzār | بَازَارَاتٌ | اِشْتَرَيْتُ بَعْضَ الْهَدَايَا مِنَ الْبَازَارِ الشَّرْقِيِّ. | J'ai acheté quelques cadeaux au bazar oriental.
 ar:achats:tibr | تِبْرٌ | pépite d'or, or brut | n | B2 | tibr | - | عَثَرَ الرَّجُلُ عَلَى قِطْعَةٍ مِنَ التِّبْرِ. | L'homme a trouvé un morceau d'or brut.
 ar:achats:khaffada-as-sir | خَفَّضَ السِّعْرَ | faire baisser le prix, réduire le prix | expr | B2 | khaffaḍa as-siʿr | - | خَفَّضَ التَّاجِرُ السِّعْرَ بَعْدَ الْمُسَاوَمَةِ. | Le commerçant a fait baisser le prix après le marchandage.
-ar:frequence:rawaj | رَوَاجٌ | succès, circulation | n | C1 | rawāj | - | تَعْرِفُ السِّلْعَةُ رَوَاجًا كَبِيرًا فِي السُّوقِ. | La marchandise connaît un grand succès sur le marché.
+ar:frequence:rawaj | رَوَاجٌ | succès commercial, forte demande ; cours, circulation (des marchandises) | n | C1 | rawāj | - | تَعْرِفُ السِّلْعَةُ رَوَاجًا كَبِيرًا فِي السُّوقِ. | La marchandise connaît un grand succès sur le marché.
 ar:frequence:iqtana | اِقْتَنَى | acquérir ; collectionner | v | C1 | iqtanā | يَقْتَنِي · اِقْتِنَاءٌ | اِقْتَنَى الْمُحِبُّ كُتُبًا نَادِرَةً. | Le passionné a acquis des livres rares.
 ar:frequence:atiyya | عَطِيَّةٌ | don | n | C1 | ʿaṭiyya | عَطَايَا | قَبِلَ الْفَقِيرُ الْعَطِيَّةَ شَاكِرًا. | Le pauvre a accepté le don avec reconnaissance.
 ar:achats:badhdhara | بَذَّرَ | dilapider, gaspiller | v | C1 | badhdhara | يُبَذِّرُ · تَبْذِيرٌ | بَذَّرَ الشَّابُّ مَالَ أَبِيهِ. | Le jeune homme a dilapidé l'argent de son père.
 ar:achats:talab-musbaq | طَلَبٌ مُسْبَقٌ | précommande | n | C1 | ṭalab musbaq | - | قُمْتُ بِطَلَبٍ مُسْبَقٍ لِلْكِتَابِ الْجَدِيدِ. | J'ai précommandé le nouveau livre.
 ar:achats:takhfid-al-asar | تَخْفِيضُ الْأَسْعَارِ | baisse de prix | n | C1 | takhfīḍ al-asʿār | - | أَعْلَنَ الْمَتْجَرُ تَخْفِيضَ الْأَسْعَارِ. | Le magasin a annoncé une baisse des prix.
 ar:achats:shira-bil-jumla | شِرَاءٌ بِالْجُمْلَةِ | achat en gros | n | C1 | shirāʾ bil-jumla | - | الشِّرَاءُ بِالْجُمْلَةِ أَرْخَصُ. | L'achat en gros est moins cher.
-ar:achats:tarwiji | تَرْوِيجِيٌّ | promotionnel | adj | C1 | tarwījī | تَرْوِيجِيَّةٌ · تَرْوِيجِيُّونَ | أَطْلَقَتِ الشَّرِكَةُ حَمْلَةً تَرْوِيجِيَّةً. | L'entreprise a lancé une campagne promotionnelle.
+ar:achats:tarwiji | تَرْوِيجِيٌّ | promotionnel | adj | C1 | tarwījī | تَرْوِيجِيَّةٌ | أَطْلَقَتِ الشَّرِكَةُ حَمْلَةً تَرْوِيجِيَّةً. | L'entreprise a lancé une campagne promotionnelle.
 ar:achats:qirat | قِيرَاطٌ | carat | n | C1 | qīrāṭ | قَرَارِيطُ | الذَّهَبُ الْخَالِصُ أَرْبَعَةٌ وَعِشْرُونَ قِيرَاطًا. | L'or pur fait vingt-quatre carats.
 ar:achats:an-naza-al-istihlakiyya | النَّزْعَةُ الِاسْتِهْلَاكِيَّةُ | consumérisme | n | C1 | an-nazʿa al-istihlākiyya | - | تَنْتَقِدُ الْمَقَالَةُ النَّزْعَةَ الِاسْتِهْلَاكِيَّةَ. | L'article critique le consumérisme.
 ar:achats:wala-al-umala | وَلَاءُ الْعُمَلَاءِ | fidélité des clients | n | C1 | walāʾ al-ʿumalāʾ | - | تَسْعَى الشَّرِكَةُ إِلَى كَسْبِ وَلَاءِ الْعُمَلَاءِ. | L'entreprise cherche à gagner la fidélité de ses clients.
 ar:achats:ramz-al-makana-al-ijtimaiyya | رَمْزُ الْمَكَانَةِ الِاجْتِمَاعِيَّةِ | symbole de statut social | n | C1 | ramz al-makāna al-ijtimāʿiyya | - | السَّيَّارَةُ الْفَاخِرَةُ رَمْزُ الْمَكَانَةِ الِاجْتِمَاعِيَّةِ عِنْدَ بَعْضِهِمْ. | La voiture de luxe est un symbole de statut pour certains.
-ar:achats:ash-shira-al-qahri | الشِّرَاءُ الْقَهْرِيُّ | achats compulsifs | n | C1 | ash-shirāʾ al-qahrī | - | الشِّرَاءُ الْقَهْرِيُّ عَادَةٌ سَيِّئَةٌ. | L'achat compulsif est une mauvaise habitude.
+ar:achats:ash-shira-al-qahri | الشِّرَاءُ الْقَهْرِيُّ | achat compulsif | n | C1 | ash-shirāʾ al-qahrī | - | الشِّرَاءُ الْقَهْرِيُّ عَادَةٌ سَيِّئَةٌ. | L'achat compulsif est une mauvaise habitude.
 ar:achats:daman-mumaddad | ضَمَانٌ مُمَدَّدٌ | extension de garantie | n | C1 | ḍamān mumaddad | - | اِشْتَرَيْتُ ضَمَانًا مُمَدَّدًا لِلثَّلَّاجَةِ. | J'ai acheté une extension de garantie pour le réfrigérateur.
 ar:achats:madfu-musbaqan | مَدْفُوعٌ مُسْبَقًا | prépayé | adj | C1 | madfūʿ musbaqan | - | هٰذِهِ بِطَاقَةٌ مَدْفُوعَةٌ مُسْبَقًا. | C'est une carte prépayée.
 ar:achats:said-as-safaqat | صَائِدُ الصَّفَقَاتِ | chasseur de bonnes affaires | n | C1 | ṣāʾid aṣ-ṣafaqāt | صَائِدُو الصَّفَقَاتِ | أَنَا صَائِدُ الصَّفَقَاتِ فِي الْأَسْوَاقِ. | Je suis un chasseur de bonnes affaires dans les marchés.
@@ -330,7 +330,7 @@ ar:achats:istirdad-juzi | اِسْتِرْدَادٌ جُزْئِيٌّ | rembou
 ar:achats:qabil-li-iadat-at-tabia | قَابِلٌ لِإِعَادَةِ التَّعْبِئَةِ | rechargeable, qu'on peut remplir de nouveau | adj | C1 | qābil li-iʿādat at-taʿbiʾa | قَابِلَةٌ لِإِعَادَةِ التَّعْبِئَةِ | أَشْتَرِي زُجَاجَةً قَابِلَةً لِإِعَادَةِ التَّعْبِئَةِ. | J'achète une bouteille rechargeable.
 ar:achats:iktanaza | اِكْتَنَزَ | accumuler, thésauriser | v | C1 | iktanaza | يَكْتَنِزُ · اِكْتِنَازٌ | اِكْتَنَزَ الْبَخِيلُ الْأَمْوَالَ وَلَمْ يُنْفِقْهَا. | L'avare a accumulé les richesses sans les dépenser.
 ar:achats:istihlak-jamahiri | اِسْتِهْلَاكٌ جَمَاهِيرِيٌّ | consommation de masse | n | C1 | istihlāk jamāhīrī | - | يُشَجِّعُ الْإِعْلَانُ عَلَى الِاسْتِهْلَاكِ الْجَمَاهِيرِيِّ. | La publicité encourage la consommation de masse.
-ar:achats:mahalli-al-masdar | مَحَلِّيُّ الْمَصْدَرِ | d'origine locale | adj | C1 | maḥallī al-maṣdar | - | أَشْتَرِي خُضَرًا مَحَلِّيَّةَ الْمَصْدَرِ. | J'achète des légumes d'origine locale.
+ar:achats:mahalli-al-masdar | مَحَلِّيُّ الْمَصْدَرِ | d'origine locale | adj | C1 | maḥallī al-maṣdar | - | أَشْتَرِي خُضَارًا مَحَلِّيَّ الْمَصْدَرِ. | J'achète des légumes d'origine locale.
 ar:achats:sir-at-taklifa | سِعْرُ التَّكْلِفَةِ | prix coûtant | n | C1 | siʿr at-taklifa | - | بَاعَ التَّاجِرُ السِّلْعَةَ بِسِعْرِ التَّكْلِفَةِ. | Le commerçant a vendu la marchandise au prix coûtant.
 ar:achats:muqallad | مُقَلَّدٌ | contrefait, imité | adj | C1 | muqallad | مُقَلَّدَةٌ | اِشْتَرَى حَقِيبَةً مُقَلَّدَةً دُونَ أَنْ يَعْلَمَ. | Il a acheté un sac contrefait sans le savoir.
 ar:achats:maqha-al-islah | مَقْهَى الْإِصْلَاحِ | café réparation | n | C1 | maqhā al-iṣlāḥ | - | أَصْلَحْنَا الْمِصْبَاحَ فِي مَقْهَى الْإِصْلَاحِ. | Nous avons réparé la lampe au café réparation.
@@ -356,13 +356,13 @@ ar:achats:marid-sayyarat | مَعْرِضُ سَيَّارَاتٍ | concession 
 ar:achats:mahall-rahn | مَحَلُّ رَهْنٍ | mont-de-piété, prêteur sur gages | n | C1 | maḥall rahn | - | رَهَنَ التَّاجِرُ سَاعَتَهُ فِي مَحَلِّ رَهْنٍ. | Le commerçant a mis sa montre en gage dans un mont-de-piété.
 ar:achats:dar-mazad | دَارُ مَزَادٍ | maison de vente aux enchères | n | C1 | dār mazād | دُورُ مَزَادٍ | بِيعَتِ اللَّوْحَةُ فِي دَارِ مَزَادٍ كَبِيرَةٍ. | Le tableau a été vendu dans une grande maison de ventes aux enchères.
 ar:achats:dafaa-min-jaybih | دَفَعَ مِنْ جَيْبِهِ | débourser, payer de sa poche | expr | C1 | dafaʿa min jaybih | - | دَفَعَ الْمُدِيرُ مِنْ جَيْبِهِ ثَمَنَ الْحَفْلِ. | Le directeur a payé la fête de sa poche.
-ar:achats:baa-bi-al-mazad | بَاعَ بِالْمَزَادِ | vendre aux enchères | expr | C1 | bāʿa bi al-mazād | - | بَاعَ التَّاجِرُ اللَّوْحَةَ بِالْمَزَادِ. | Le marchand a vendu le tableau aux enchères.
+ar:achats:baa-bi-al-mazad | بَاعَ بِالْمَزَادِ | vendre aux enchères | expr | C1 | bāʿa bil-mazād | - | بَاعَ التَّاجِرُ اللَّوْحَةَ بِالْمَزَادِ. | Le marchand a vendu le tableau aux enchères.
 ar:frequence:ibtaa | اِبْتَاعَ | acheter | v | C2 | ibtāʿa | يَبْتَاعُ · اِبْتِيَاعٌ | اِبْتَاعَ التَّاجِرُ بِضَاعَةً جَدِيدَةً. | Le commerçant a acheté de la marchandise neuve.
 ar:achats:iadat-al-bay | إِعَادَةُ الْبَيْعِ | revente | n | C2 | iʿādat al-bayʿ | - | يَرْبَحُ التَّاجِرُ مِنْ إِعَادَةِ الْبَيْعِ. | Le commerçant gagne de l'argent grâce à la revente.
 ar:achats:sila-jadhiba | سِلْعَةٌ جَاذِبَةٌ | produit d'appel | n | C2 | silʿa jādhiba | سِلَعٌ جَاذِبَةٌ | تَبِيعُ الْمَتَاجِرُ سِلْعَةً جَاذِبَةً بِسِعْرٍ مُنْخَفِضٍ. | Les magasins vendent un produit d'appel à bas prix.
 ar:achats:mujarat-al-jiran | مُجَارَاةُ الْجِيرَانِ | vouloir faire comme les voisins | n | C2 | mujārāt al-jīrān | - | يُنْفِقُ كَثِيرُونَ أَكْثَرَ مِنْ طَاقَتِهِمْ لِمُجَارَاةِ الْجِيرَانِ. | Beaucoup dépensent au-delà de leurs moyens pour faire comme les voisins.
 ar:achats:istihlak-tafakhuri | اِسْتِهْلَاكٌ تَفَاخُرِيٌّ | consommation ostentatoire | n | C2 | istihlāk tafākhurī | - | يَنْتَقِدُ الْكَاتِبُ الِاسْتِهْلَاكَ التَّفَاخُرِيَّ. | L'auteur critique la consommation ostentatoire.
 ar:achats:mudim | مُعْدِمٌ | impécunieux, désargenté | adj | C2 | muʿdim | مُعْدِمَةٌ · مُعْدِمُونَ | كَانَ الشَّاعِرُ مُعْدِمًا لَا يَمْلِكُ شَيْئًا. | Le poète était désargenté et ne possédait rien.
-ar:achats:hilya-rakhisa | حِلْيَةٌ رَخِيصَةٌ | babiole, bijou de pacotille | n | C2 | ḥilya rakhīṣa | حُلًى رَخِيصَةٌ | اشْتَرَتِ الْبِنْتُ حِلْيَةً رَخِيصَةً مِنَ السُّوقِ. | La fille a acheté une babiole au marché.
+ar:achats:hilya-rakhisa | حِلْيَةٌ رَخِيصَةٌ | babiole, bijou de pacotille | n | C2 | ḥilya rakhīṣa | حُلًى رَخِيصَةٌ | اِشْتَرَتِ الْبِنْتُ حِلْيَةً رَخِيصَةً مِنَ السُّوقِ. | La fille a acheté une babiole au marché.
 `,
 );

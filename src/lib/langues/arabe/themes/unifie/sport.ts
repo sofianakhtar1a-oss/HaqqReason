@@ -48,7 +48,7 @@ ar:sport:midaliyya | مِيدَالِيَّةٌ | médaille | n | A2 | mīdāliy
 ar:sport:midaliyya-dhahabiyya | مِيدَالِيَّةٌ ذَهَبِيَّةٌ | médaille d'or | n | A2 | mīdāliyya dhahabiyya | مِيدَالِيَّاتٌ ذَهَبِيَّةٌ | فَازَ الْبَطَلُ بِالْمِيدَالِيَّةِ الذَّهَبِيَّةِ. | Le champion a remporté la médaille d'or.
 ar:sport:midaliyya-fiddiyya | مِيدَالِيَّةٌ فِضِّيَّةٌ | médaille d'argent | n | A2 | mīdāliyya fiḍḍiyya | مِيدَالِيَّاتٌ فِضِّيَّةٌ | نَالَتِ الْفَتَاةُ الْمِيدَالِيَّةَ الْفِضِّيَّةَ. | La jeune fille a obtenu la médaille d'argent.
 ar:sport:midaliyya-burunziyya | مِيدَالِيَّةٌ بُرُونْزِيَّةٌ | médaille de bronze | n | A2 | mīdāliyya burūnziyya | مِيدَالِيَّاتٌ بُرُونْزِيَّةٌ | أَهْدَى الْفَرِيقُ الْمِيدَالِيَّةَ الْبُرُونْزِيَّةَ لِمُدَرِّبِهِ. | L'équipe a offert la médaille de bronze à son entraîneur.
-ar:sport:mubara-nihaiyya | مُبَارَاةٌ نِهَائِيَّةٌ | finale | n | A2 | mubārā nihāʾiyya | مُبَارَيَاتٌ نِهَائِيَّةٌ | يَحْضُرُ أَبِي الْمُبَارَاةَ النِّهَائِيَّةَ فِي الْمَلْعَبِ. | Mon père assiste à la finale au stade.
+ar:sport:mubara-nihaiyya | مُبَارَاةٌ نِهَائِيَّةٌ | finale | n | A2 | mubārāh nihāʾiyya | مُبَارَيَاتٌ نِهَائِيَّةٌ | يَحْضُرُ أَبِي الْمُبَارَاةَ النِّهَائِيَّةَ فِي الْمَلْعَبِ. | Mon père assiste à la finale au stade.
 ar:sport:alab-ulimbiyya | أَلْعَابٌ أُولِمْبِيَّةٌ | Jeux olympiques | n | A2 | alʿāb ūlimbiyya | - | تُقَامُ الْأَلْعَابُ الْأُولِمْبِيَّةُ كُلَّ أَرْبَعِ سَنَوَاتٍ. | Les Jeux olympiques ont lieu tous les quatre ans.
 ar:sport:kas-al-alam | كَأْسُ الْعَالَمِ | Coupe du monde | n | A2 | kaʾs al-ʿālam | - | فَازَ الْمُنْتَخَبُ بِكَأْسِ الْعَالَمِ. | L'équipe nationale a remporté la Coupe du monde.
 ar:sport:huki | هُوكِي | hockey | n | A2 | hūkī | - | يَلْعَبُ الْفَرِيقُ هُوكِي عَلَى الْعُشْبِ. | L'équipe joue au hockey sur gazon.
@@ -78,7 +78,7 @@ ar:sport:yugha | يُوغَا | yoga | n | A2 | yūghā | - | تُمَارِسُ
 ar:sport:rafaa-al-athqal | رَفَعَ الْأَثْقَالَ | soulever des poids, faire de l'haltérophilie | expr | A2 | rafaʿa al-athqāl | - | يَرْفَعُ أَخِي الْأَثْقَالَ فِي النَّادِي. | Mon frère soulève des poids au club.
 ar:sport:harwala-2 | هَرْوَلَةٌ | jogging, petite course | n | A2 | harwala | - | أُمَارِسُ الْهَرْوَلَةَ كُلَّ صَبَاحٍ. | Je fais du jogging chaque matin.
 ar:sport:sajjala-hadafan | سَجَّلَ هَدَفًا | marquer un but | expr | A2 | sajjala hadafan | - | سَجَّلَ اللَّاعِبُ هَدَفًا فِي الدَّقِيقَةِ الْأَخِيرَةِ. | Le joueur a marqué un but à la dernière minute.
-ar:sport:faza-bi-midaliyya | فَازَ بِمِيدَالِيَّةٍ | gagner une médaille | expr | A2 | fāza bi mīdāliyya | - | فَازَ السَّبَّاحُ بِمِيدَالِيَّةٍ ذَهَبِيَّةٍ. | Le nageur a gagné une médaille d'or.
+ar:sport:faza-bi-midaliyya | فَازَ بِمِيدَالِيَّةٍ | gagner une médaille | expr | A2 | fāza bimīdāliyya | - | فَازَ السَّبَّاحُ بِمِيدَالِيَّةٍ ذَهَبِيَّةٍ. | Le nageur a gagné une médaille d'or.
 ar:sport:kura-at-tawila | كُرَةُ الطَّاوِلَةِ | ping-pong, tennis de table | n | A2 | kura aṭ-ṭāwila | - | يَلْعَبُ سَعِيدٌ كُرَةَ الطَّاوِلَةِ مَعَ أَخِيهِ. | Saïd joue au ping-pong avec son frère.
 ar:sport:hidha-kura-al-qadam | حِذَاءُ كُرَةِ الْقَدَمِ | chaussures de football (à crampons) | n | A2 | ḥidhāʾ kura al-qadam | أَحْذِيَةُ كُرَةِ الْقَدَمِ | اِشْتَرَى وَلَدِي حِذَاءَ كُرَةِ الْقَدَمِ. | Mon fils a acheté des chaussures de football.
 ar:sport:mubarah-ala-ard-al-fariq | مُبَارَاةٌ عَلَى أَرْضِ الْفَرِيقِ | match à domicile | n | A2 | mubārāh ʿalā arḍ al-farīq | - | يَفُوزُ الْفَرِيقُ غَالِبًا فِي مُبَارَاةٍ عَلَى أَرْضِهِ. | L'équipe gagne souvent un match joué à domicile.
@@ -238,7 +238,7 @@ ar:sport:sibaha-sadr | سِبَاحَةُ صَدْرٍ | brasse | n | B2 | sibā
 ar:sport:sibaha-hurra | سِبَاحَةٌ حُرَّةٌ | crawl, nage libre | n | B2 | sibāḥa ḥurra | - | يُفَضِّلُ السَّبَّاحُ السِّبَاحَةَ الْحُرَّةَ. | Le nageur préfère le crawl.
 ar:sport:raf-al-athqal | رَفْعُ الْأَثْقَالِ | haltérophilie | n | B2 | rafʿ al-athqāl | - | يَتَدَرَّبُ الْبَطَلُ عَلَى رَفْعِ الْأَثْقَالِ. | Le champion s'entraîne à l'haltérophilie.
 ar:sport:daf-al-julla | دَفْعُ الْجُلَّةِ | lancer du poids | n | B2 | dafʿ al-julla | - | يَتَدَرَّبُ عَلَى دَفْعِ الْجُلَّةِ كُلَّ يَوْمٍ. | Il s'entraîne chaque jour au lancer du poids.
-ar:sport:muruna | مُرُونَةٌ | souplesse, flexibilité | n | B2 | muruna | - | تَزِيدُ التَّمَارِينُ مِنْ مُرُونَةِ الْجِسْمِ. | Les exercices augmentent la souplesse du corps.
+ar:sport:muruna | مُرُونَةٌ | souplesse, flexibilité | n | B2 | murūna | - | تَزِيدُ التَّمَارِينُ مِنْ مُرُونَةِ الْجِسْمِ. | Les exercices augmentent la souplesse du corps.
 ar:sport:fahs-munashshitat | فَحْصُ مُنَشِّطَاتٍ | contrôle antidopage | n | B2 | faḥṣ munashshiṭāt | - | خَضَعَ اللَّاعِبُ لِفَحْصِ الْمُنَشِّطَاتِ. | Le joueur a subi le contrôle antidopage.
 ar:sport:laib-wasat | لَاعِبُ وَسَطٍ | milieu de terrain | n | B2 | lāʿib wasaṭ | لَاعِبُو وَسَطٍ | يُمَرِّرُ لَاعِبُ الْوَسَطِ الْكُرَةَ إِلَى الْمُهَاجِمِ. | Le milieu de terrain passe le ballon à l'attaquant.
 ar:sport:jihaz-mashy | جِهَازُ مَشْيٍ | tapis de course | n | B2 | jihāz mashy | أَجْهِزَةُ مَشْيٍ | أَرْكُضُ عَلَى جِهَازِ الْمَشْيِ فِي الصَّالَةِ. | Je cours sur le tapis de course dans la salle.
@@ -307,7 +307,7 @@ ar:sport:mubarah-fasila | مُبَارَاةٌ فَاصِلَةٌ | match de bar
 ar:sport:at-tayaran-bi-al-mizalla | الطَّيَرَانُ بِالْمِظَلَّةِ | parapente | n | B2 | aṭ-ṭayarān bi al-miẓalla | - | يُحِبُّ أَخِي الطَّيَرَانَ بِالْمِظَلَّةِ فَوْقَ الْجِبَالِ. | Mon frère aime faire du parapente au-dessus des montagnes.
 ar:sport:dirbi | دِيرْبِي | derby, match entre voisins | n | B2 | dīrbī | - | يَنْتَظِرُ الْجُمْهُورُ دِيرْبِي الْمَدِينَةِ بِشَوْقٍ. | Le public attend avec impatience le derby de la ville.
 ar:sport:mutaahhil-ila-an-nihaiyy | مُتَأَهِّلٌ إِلَى النِّهَائِيِّ | qualifié pour la finale, finaliste | n | B2 | mutaʾahhil ilā an-nihāʾī | - | فَرِحَ الْمُتَأَهِّلُ إِلَى النِّهَائِيِّ بِفَوْزِهِ. | Le finaliste s'est réjoui de sa victoire.
-ar:sport:at-tazalluj-ala-al-lawh | التَّزَلُّجُ عَلَى اللَّوْحِ | surf des neiges, snowboard | n | B2 | at-tazalluj ʿalā al-lawḥ | - | يَتَعَلَّمُ ابْنِي التَّزَلُّجَ عَلَى اللَّوْحِ. | Mon fils apprend le snowboard.
+ar:sport:at-tazalluj-ala-al-lawh | التَّزَلُّجُ عَلَى اللَّوْحِ | surf des neiges, snowboard | n | B2 | at-tazalluj ʿalā al-lawḥ | - | يَتَعَلَّمُ اِبْنِي التَّزَلُّجَ عَلَى اللَّوْحِ. | Mon fils apprend le snowboard.
 ar:sport:at-tayaran-ash-shiraiyy | الطَّيَرَانُ الشِّرَاعِيُّ | deltaplane, vol libre | n | B2 | aṭ-ṭayarān ash-shirāʿī | - | يَهْوَى أَخِي الطَّيَرَانَ الشِّرَاعِيَّ. | Mon frère adore le deltaplane.
 ar:sport:tahammul | تَحَمُّلٌ | endurance | n | C1 | taḥammul | - | يَحْتَاجُ الْمَارَاثُونُ إِلَى تَحَمُّلٍ كَبِيرٍ. | Le marathon demande beaucoup d'endurance.
 ar:sport:iqsa | إِقْصَاءٌ | disqualification, élimination | n | C1 | iqṣāʾ | - | أَدَّى الْغِشُّ إِلَى إِقْصَاءِ الْفَرِيقِ مِنَ الْبُطُولَةِ. | La triche a entraîné la disqualification de l'équipe du tournoi.
@@ -338,7 +338,7 @@ ar:sport:at-taraf-al-adaf | الطَّرَفُ الْأَضْعَفُ | outsider
 ar:sport:sabaqa-bi-fariq-dail | سَبَقَ بِفَارِقٍ ضَئِيلٍ | devancer de justesse | expr | C1 | sabaqa bi fāriq ḍaʾīl | - | سَبَقَ الْعَدَّاءُ مُنَافِسَهُ بِفَارِقٍ ضَئِيلٍ. | Le coureur a devancé son rival de justesse.
 ar:sport:qama-bi-at-taskhin | قَامَ بِالتَّسْخِينِ | s'échauffer | expr | C1 | qāma bi at-taskhīn | - | قَامَ اللَّاعِبُونَ بِالتَّسْخِينِ قَبْلَ الْمُبَارَاةِ. | Les joueurs se sont échauffés avant le match.
 ar:sport:bahlawani | بَهْلَوَانِيٌّ | acrobatique | adj | C2 | bahlawānī | بَهْلَوَانِيَّةٌ · بَهْلَوَانِيُّونَ | قَامَ اللَّاعِبُ بِحَرَكَةٍ بَهْلَوَانِيَّةٍ مُدْهِشَةٍ. | Le joueur a fait un mouvement acrobatique étonnant.
-ar:sport:qat-al-kura | قَطْعُ الْكُرَةِ | interception (du ballon) | n | C2 | qatʿ al-kura | - | نَجَحَ الْمُدَافِعُ فِي قَطْعِ الْكُرَةِ. | Le défenseur a réussi l'interception.
+ar:sport:qat-al-kura | قَطْعُ الْكُرَةِ | interception (du ballon) | n | C2 | qaṭʿ al-kura | - | نَجَحَ الْمُدَافِعُ فِي قَطْعِ الْكُرَةِ. | Le défenseur a réussi l'interception.
 ar:sport:ahbata | أَهْبَطَ | reléguer (dans une division inférieure) | v | C2 | ahbaṭa | يُهْبِطُ · إِهْبَاطٌ | أَهْبَطَتِ الْهَزِيمَةُ الْفَرِيقَ إِلَى الدَّرَجَةِ الثَّانِيَةِ. | La défaite a relégué l'équipe en deuxième division.
 ar:sport:alab-bahlawaniyya | أَلْعَابٌ بَهْلَوَانِيَّةٌ | acrobaties | n | C2 | alʿāb bahlawāniyya | - | شَاهَدْنَا أَلْعَابًا بَهْلَوَانِيَّةً فِي السِّيرْكِ. | Nous avons vu des acrobaties au cirque.
 ar:sport:al-wazn-al-mutawassit | الْوَزْنُ الْمُتَوَسِّطُ | poids moyen (boxe) | n | C2 | al-wazn al-mutawassiṭ | - | يَنْتَمِي الْمُلَاكِمُ إِلَى فِئَةِ الْوَزْنِ الْمُتَوَسِّطِ. | Le boxeur appartient à la catégorie des poids moyens.

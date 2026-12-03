@@ -109,7 +109,7 @@ ar:frequence:gharama | غَرَامَةٌ | amende | n | B1 | gharāma | غَر�
 ar:frequence:ihtiyat | اِحْتِيَاطٌ | précaution, réserve | n | B1 | iḥtiyāṭ | - | أَخَذْتُ مِظَلَّةً اِحْتِيَاطًا لِلْمَطَرِ. | J'ai pris un parapluie par précaution contre la pluie.
 ar:frequence:tahrid | تَحْرِيضٌ | incitation | n | B1 | taḥrīḍ | - | يَمْنَعُ الْقَانُونُ التَّحْرِيضَ عَلَى الْعُنْفِ. | La loi interdit l'incitation à la violence.
 ar:frequence:mahdar | مَحْضَرٌ | procès-verbal | n | B1 | maḥḍar | مَحَاضِرُ | كَتَبَ الْكَاتِبُ مَحْضَرَ الِاجْتِمَاعِ. | Le secrétaire a rédigé le procès-verbal de la réunion.
-ar:frequence:niyaba | نِيَابَةٌ | représentation, parquet | n | B1 | niyāba | - | تَكَلَّمَ الْمُحَامِي بِالنِّيَابَةِ عَنْ زَبُونِهِ. | L'avocat a parlé au nom de son client.
+ar:frequence:niyaba | نِيَابَةٌ | représentation, parquet | n | B1 | niyāba | - | تَكَلَّمَ الْمُحَامِي بِالنِّيَابَةِ عَنْ مُوَكِّلِهِ. | L'avocat a parlé au nom de son client.
 ar:frequence:khutura | خُطُورَةٌ | gravité, danger | n | B1 | khuṭūra | - | لَا تَعْرِفُ خُطُورَةَ الْمَوْقِفِ. | Tu ne connais pas la gravité de la situation.
 ar:frequence:adana | أَدَانَ | condamner | v | B1 | adāna | يُدِينُ · إِدَانَةٌ | أَدَانَتِ الْمَحْكَمَةُ الْمُتَّهَمَ بِالسَّرِقَةِ. | Le tribunal a condamné l'accusé pour vol.
 ar:frequence:irtakaba | اِرْتَكَبَ | commettre (un crime) | v | B1 | irtakaba | يَرْتَكِبُ · اِرْتِكَابٌ | اِرْتَكَبَ اللِّصُّ جَرِيمَةً كَبِيرَةً. | Le voleur a commis un grand crime.
@@ -184,7 +184,7 @@ ar:frequence:istajwaba | اِسْتَجْوَبَ | interroger | v | B2 | istajw
 ar:frequence:itada-agresser | اِعْتَدَى | agresser | v | B2 | iʿtadā | يَعْتَدِي · اِعْتِدَاءٌ | اِعْتَدَى الرَّجُلُ عَلَى جَارِهِ. | L'homme a agressé son voisin.
 ar:frequence:intahaka | اِنْتَهَكَ | violer (un droit) | v | B2 | intahaka | يَنْتَهِكُ · اِنْتِهَاكٌ | اِنْتَهَكَ الْمُعْتَدِي حُقُوقَ النَّاسِ. | L'agresseur a violé les droits des gens.
 ar:frequence:wasiyya | وَصِيَّةٌ | testament, recommandation | n | B2 | waṣiyya | وَصَايَا | كَتَبَ الْجَدُّ وَصِيَّتَهُ قَبْلَ وَفَاتِهِ. | Le grand-père a écrit son testament avant sa mort.
-ar:frequence:istinaf | اِسْتِئْنَافٌ | appel (juridique), reprise | n | B2 | istiʾnāf | - | قَدَّمَ الْمُحَامِي اسْتِئْنَافًا ضِدَّ الْحُكْمِ. | L'avocat a déposé un appel contre le jugement.
+ar:frequence:istinaf | اِسْتِئْنَافٌ | appel (juridique), reprise | n | B2 | istiʾnāf | - | قَدَّمَ الْمُحَامِي اِسْتِئْنَافًا ضِدَّ الْحُكْمِ. | L'avocat a déposé un appel contre le jugement.
 ar:frequence:tarhib-intimidation | تَرْهِيبٌ | intimidation, terrorisation | n | B2 | tarhīb | - | لَا يُقْبَلُ تَرْهِيبُ النَّاسِ بِأَيِّ حُجَّةٍ. | Terroriser les gens n'est accepté sous aucun prétexte.
 ar:frequence:takhwif | تَخْوِيفٌ | intimidation | n | B2 | takhwīf | - | مُنِعَ تَخْوِيفُ الْأَطْفَالِ فِي الْمَدْرَسَةِ. | Il est interdit d'intimider les enfants à l'école.
 ar:frequence:ibada | إِبَادَةٌ | extermination ; anéantissement | n | B2 | ibāda | - | تَعَرَّضَ الشَّعْبُ لِحَمْلَةِ إِبَادَةٍ. | Le peuple a subi une campagne d'extermination.
@@ -199,7 +199,7 @@ ar:frequence:asr | أَسْرٌ | captivité | n | B2 | asr | - | وَقَعَ �
 ar:frequence:basma | بَصْمَةٌ | empreinte | n | B2 | baṣma | بَصَمَاتٌ | وَجَدَتِ الشُّرْطَةُ بَصْمَةً عَلَى الْبَابِ. | La police a trouvé une empreinte sur la porte.
 ar:frequence:bunduqiyya | بُنْدُقِيَّةٌ | fusil | n | B2 | bunduqiyya | بَنَادِقُ | حَمَلَ الصَّيَّادُ بُنْدُقِيَّتَهُ إِلَى الْغَابَةِ. | Le chasseur a emporté son fusil dans la forêt.
 ar:frequence:taharrush | تَحَرُّشٌ | harcèlement | n | B2 | taḥarrush | - | يُعَاقِبُ الْقَانُونُ عَلَى التَّحَرُّشِ فِي الْعَمَلِ. | La loi punit le harcèlement au travail.
-ar:frequence:dir | دِرْعٌ | cuirasse, bouclier ; armure | n | B2 | dirʿ | دُرُوعٌ | لَبِسَ الْفَارِسُ دِرْعًا مِنَ الْحَدِيدِ. | Le cavalier a revêtu une cuirasse de fer.
+ar:frequence:dir | دِرْعٌ | cuirasse, armure, cotte de mailles | n | B2 | dirʿ | دُرُوعٌ | لَبِسَ الْفَارِسُ دِرْعًا مِنَ الْحَدِيدِ. | Le cavalier a revêtu une cuirasse de fer.
 ar:frequence:rishwa | رِشْوَةٌ | pot-de-vin | n | B2 | rishwa | رَشَاوَى | رَفَضَ الْقَاضِي الرِّشْوَةَ. | Le juge a refusé le pot-de-vin.
 ar:frequence:sajin | سَجِينٌ | prisonnier | n | B2 | sajīn | سُجَنَاءُ | أُفْرِجَ عَنِ السَّجِينِ بَعْدَ خَمْسِ سَنَوَاتٍ. | Le prisonnier a été libéré après cinq ans.
 ar:frequence:shaghab | شَغَبٌ | émeute, tumulte | n | B2 | shaghab | - | وَقَعَ شَغَبٌ فِي الْمَلْعَبِ بَعْدَ الْمُبَارَاةِ. | Une émeute a éclaté au stade après le match.
@@ -254,7 +254,7 @@ ar:droit:himaya-al-bayanat | حِمَايَةُ الْبَيَانَاتِ | pro
 ar:droit:mafiya | مَافِيَا | mafia | n | B2 | māfiyā | - | تُسَيْطِرُ الْمَافِيَا عَلَى تِجَارَةِ الْمُخَدِّرَاتِ. | La mafia contrôle le trafic de drogue.
 ar:droit:sijill-jinai | سِجِلٌّ جِنَائِيٌّ | casier judiciaire | n | B2 | sijill jināʾī | سِجِلَّاتٌ جِنَائِيَّةٌ | لَيْسَ لِلرَّجُلِ سِجِلٌّ جِنَائِيٌّ. | L'homme n'a pas de casier judiciaire.
 ar:droit:sayyara-al-hurub | سَيَّارَةُ الْهُرُوبِ | voiture de fuite (des malfaiteurs) | n | B2 | sayyāra al-hurūb | - | اِنْتَظَرَتْ سَيَّارَةُ الْهُرُوبِ أَمَامَ الْمَصْرِفِ. | La voiture de fuite attendait devant la banque.
-ar:droit:hukm-bi-s-sijn | حُكْمٌ بِالسَّجْنِ | peine de prison | n | B2 | ḥukm bi-s-sijn | أَحْكَامٌ بِالسَّجْنِ | صَدَرَ حُكْمٌ بِالسَّجْنِ عَلَى الْمُتَّهَمِ. | Une peine de prison a été prononcée contre l'accusé.
+ar:droit:hukm-bi-s-sijn | حُكْمٌ بِالسَّجْنِ | peine de prison | n | B2 | ḥukm bi-s-sajn | أَحْكَامٌ بِالسَّجْنِ | صَدَرَ حُكْمٌ بِالسَّجْنِ عَلَى الْمُتَّهَمِ. | Une peine de prison a été prononcée contre l'accusé.
 ar:droit:nizam-amm | نِظَامٌ عَامٌّ | ordre public | n | B2 | niẓām ʿāmm | - | يَحْفَظُ الْقَانُونُ النِّظَامَ الْعَامَّ. | La loi préserve l'ordre public.
 ar:droit:tamrin-ikhla | تَمْرِينُ إِخْلَاءٍ | exercice d'évacuation | n | B2 | tamrīn ikhlāʾ | تَمَارِينُ إِخْلَاءٍ | أَجْرَتِ الْمَدْرَسَةُ تَمْرِينَ إِخْلَاءٍ. | L'école a organisé un exercice d'évacuation.
 ar:droit:sullam-at-tawari | سُلَّمُ الطَّوَارِئِ | escalier de secours | n | B2 | sullam aṭ-ṭawāriʾ | - | نَزَلَ الْعُمَّالُ مِنْ سُلَّمِ الطَّوَارِئِ. | Les ouvriers sont descendus par l'escalier de secours.
@@ -305,7 +305,7 @@ ar:droit:qadhifa | قَذِيفَةٌ | obus, projectile | n | B2 | qadhīfa | �
 ar:droit:lughm | لُغْمٌ | mine (explosive) | n | B2 | lughm | أَلْغَامٌ | اِنْفَجَرَ لُغْمٌ قَدِيمٌ فِي الْحَقْلِ. | Une vieille mine a explosé dans le champ.
 ar:droit:kharij-an-al-qanun | خَارِجٌ عَنِ الْقَانُونِ | hors-la-loi | n | B2 | khārij ʿan al-qānūn | خَارِجُونَ عَنِ الْقَانُونِ | طَارَدَتِ الشُّرْطَةُ خَارِجًا عَنِ الْقَانُونِ. | La police a pourchassé un hors-la-loi.
 ar:droit:salama-mihniyya | سَلَامَةٌ مِهْنِيَّةٌ | santé et sécurité au travail | n | B2 | salāma mihniyya | - | تُدَرِّبُ الشَّرِكَةُ الْعُمَّالَ عَلَى السَّلَامَةِ الْمِهْنِيَّةِ. | L'entreprise forme les ouvriers à la sécurité au travail.
-ar:droit:bi-az-ziyy-al-madani | بِالزِّيِّ الْمَدَنِيِّ | en civil | expr | B2 | bi-az-zī al-madanī | - | كَانَ الشُّرْطِيُّ بِالزِّيِّ الْمَدَنِيِّ. | Le policier était en civil.
+ar:droit:bi-az-ziyy-al-madani | بِالزِّيِّ الْمَدَنِيِّ | en civil | expr | B2 | bi-z-zī al-madanī | - | كَانَ الشُّرْطِيُّ بِالزِّيِّ الْمَدَنِيِّ. | Le policier était en civil.
 ar:droit:mamnu-ad-dukhul | مَمْنُوعُ الدُّخُولِ | accès interdit | expr | B2 | mamnūʿ ad-dukhūl | - | كُتِبَ عَلَى الْبَابِ: مَمْنُوعُ الدُّخُولِ. | Il était écrit sur la porte : accès interdit.
 ar:droit:madfaiyya | مَدْفَعِيَّةٌ | artillerie | n | B2 | madfaʿiyya | - | أَطْلَقَتِ الْمَدْفَعِيَّةُ نِيرَانَهَا عَلَى الْحُصُونِ. | L'artillerie a ouvert le feu sur les forts.
 ar:droit:waq | وَاقٍ | protecteur, de protection | adj | B2 | wāq | وَاقِيَةٌ · وَاقُونَ | اِرْتَدَى الْعَامِلُ قُفَّازَاتٍ وَاقِيَةً. | L'ouvrier a enfilé des gants de protection.
@@ -317,7 +317,7 @@ ar:droit:nizam-qanuni | نِظَامٌ قَانُونِيٌّ | système juridiq
 ar:droit:khawwala | خَوَّلَ | habiliter, donner droit à | v | B2 | khawwala | يُخَوِّلُ · تَخْوِيلٌ | خَوَّلَ الْقَانُونُ الشَّرِكَةَ حَقَّ التَّصَرُّفِ. | La loi a donné à la société le droit d'agir.
 ar:droit:istirdad-mablagh-ad-daman | اِسْتِرْدَادُ مَبْلَغِ الضَّمَانِ | restitution de la caution | n | B2 | istirdād mablagh aḍ-ḍamān | - | طَلَبَ الْمُسْتَأْجِرُ اِسْتِرْدَادَ مَبْلَغِ الضَّمَانِ. | Le locataire a demandé la restitution de la caution.
 ar:droit:uquba-al-idam | عُقُوبَةُ الْإِعْدَامِ | peine de mort | n | B2 | ʿuqūba al-iʿdām | - | أَلْغَتْ بَعْضُ الدُّوَلِ عُقُوبَةَ الْإِعْدَامِ. | Certains pays ont aboli la peine de mort.
-ar:droit:mukhalafa-as-sura | مُخَالَفَةُ السُّرْعَةِ | amende ou infraction pour excès de vitesse | n | B2 | mukhālafa as-surʿa | - | دَفَعَ أَخِي غَرَامَةَ مُخَالَفَةِ السُّرْعَةِ. | Mon frère a payé l'amende pour excès de vitesse.
+ar:droit:mukhalafa-as-sura | مُخَالَفَةُ السُّرْعَةِ | contravention pour excès de vitesse | n | B2 | mukhālafa as-surʿa | - | دَفَعَ أَخِي غَرَامَةَ مُخَالَفَةِ السُّرْعَةِ. | Mon frère a payé l'amende pour excès de vitesse.
 ar:droit:ittijar-bil-mukhaddirat | اِتِّجَارٌ بِالْمُخَدِّرَاتِ | trafic de drogue | n | B2 | ittijār bil-mukhaddirāt | - | يُعَاقِبُ الْقَانُونُ عَلَى الِاتِّجَارِ بِالْمُخَدِّرَاتِ. | La loi punit le trafic de drogue.
 ar:droit:ghayr-musarrah-bih | غَيْرُ مُصَرَّحٍ بِهِ | non autorisé | adj | B2 | ghayr muṣarraḥ bih | - | الدُّخُولُ إِلَى هٰذَا الْمَكَانِ غَيْرُ مُصَرَّحٍ بِهِ. | L'entrée dans ce lieu n'est pas autorisée.
 ar:droit:firar-min-makan-al-hadith | فِرَارٌ مِنْ مَكَانِ الْحَادِثِ | délit de fuite | n | B2 | firār min makān al-ḥādith | - | اُتُّهِمَ السَّائِقُ بِالْفِرَارِ مِنْ مَكَانِ الْحَادِثِ. | Le conducteur a été accusé de délit de fuite.
@@ -470,7 +470,7 @@ ar:droit:nizam-al-bina | نِظَامُ الْبِنَاءِ | règlement de con
 ar:droit:jarima-tan | جَرِيمَةُ طَعْنٍ | délit à l'arme blanche | n | C1 | jarīma ṭaʿn | جَرَائِمُ طَعْنٍ | اِرْتَفَعَ عَدَدُ جَرَائِمِ الطَّعْنِ فِي الْمَدِينَةِ. | Le nombre de délits à l'arme blanche a augmenté dans la ville.
 ar:droit:jarima-saghira | جَرِيمَةٌ صَغِيرَةٌ | petite délinquance | n | C1 | jarīma ṣaghīra | جَرَائِمُ صَغِيرَةٌ | اِرْتَكَبَ الْفَتَى جَرِيمَةً صَغِيرَةً. | Le garçon a commis un petit délit.
 ar:droit:ihtiyal-ala-at-tamin | اِحْتِيَالٌ عَلَى التَّأْمِينِ | fraude à l'assurance | n | C1 | iḥtiyāl ʿalā at-taʾmīn | - | كَشَفَتِ الشَّرِكَةُ اِحْتِيَالًا عَلَى التَّأْمِينِ. | La compagnie a découvert une fraude à l'assurance.
-ar:droit:siwar-iliktruni | سِوَارٌ إِلِكْتُرُونِيٌّ | bracelet électronique | n | C1 | siwār iliktrūnī | أَسْوِرَةٌ إِلِكْتُرُونِيَّةٌ | يَلْبَسُ الْمُفْرَجُ عَنْهُ سِوَارًا إِلِكْتُرُونِيًّا. | Le libéré porte un bracelet électronique.
+ar:droit:siwar-iliktruni | سِوَارٌ إِلِكْتُرُونِيٌّ | bracelet électronique | n | C1 | siwār ilikturūnī | أَسْوِرَةٌ إِلِكْتُرُونِيَّةٌ | يَلْبَسُ الْمُفْرَجُ عَنْهُ سِوَارًا إِلِكْتُرُونِيًّا. | Le libéré porte un bracelet électronique.
 ar:droit:hukm-ma-waqf-at-tanfidh | حُكْمٌ مَعَ وَقْفِ التَّنْفِيذِ | peine avec sursis | n | C1 | ḥukm maʿ waqf at-tanfīdh | - | صَدَرَ بِحَقِّهِ حُكْمٌ مَعَ وَقْفِ التَّنْفِيذِ. | Une peine avec sursis a été prononcée contre lui.
 ar:droit:muraqib-as-suluk | مُرَاقِبُ السُّلُوكِ | agent de probation | n | C1 | murāqib as-sulūk | - | قَابَلَ الشَّابُّ مُرَاقِبَ السُّلُوكِ كُلَّ أُسْبُوعٍ. | Le jeune rencontrait l'agent de probation chaque semaine.
 ar:droit:minassa-ash-shuhud | مِنَصَّةُ الشُّهُودِ | barre des témoins | n | C1 | minaṣṣa ash-shuhūd | - | صَعِدَ الشَّاهِدُ إِلَى مِنَصَّةِ الشُّهُودِ. | Le témoin est monté à la barre.
@@ -552,7 +552,7 @@ ar:droit:islahi | إِصْلَاحِيٌّ | pénitentiaire, correctionnel ; ré
 ar:droit:mukhbir | مُخْبِرٌ | informateur, indicateur | n | C2 | mukhbir | مُخْبِرُونَ | سَاعَدَ الْمُخْبِرُ الشُّرْطَةَ. | L'informateur a aidé la police.
 ar:droit:mustafid | مُسْتَفِيدٌ | bénéficiaire | n | C2 | mustafīd | مُسْتَفِيدُونَ | الْمُسْتَفِيدُ مِنَ الْوَصِيَّةِ هُوَ الِابْنُ. | Le bénéficiaire du testament est le fils.
 ar:droit:istijwab | اِسْتِجْوَابٌ | interrogatoire | n | C2 | istijwāb | - | دَامَ الِاسْتِجْوَابُ سَاعَاتٍ. | L'interrogatoire a duré des heures.
-ar:droit:iqabi | عِقَابِيٌّ | punitif | adj | C2 | ʿiqābī | عِقَابِيَّةٌ · عِقَابِيُّونَ | اِتَّخَذَتِ الدَّوْلَةُ إِجْرَاءَاتٍ عِقَابِيَّةً. | L'État a pris des mesures punitives.
+ar:droit:iqabi | عِقَابِيٌّ | punitif | adj | C2 | ʿiqābī | عِقَابِيَّةٌ | اِتَّخَذَتِ الدَّوْلَةُ إِجْرَاءَاتٍ عِقَابِيَّةً. | L'État a pris des mesures punitives.
 ar:droit:taslim-al-mujrimin | تَسْلِيمُ الْمُجْرِمِينَ | extradition | n | C2 | taslīm al-mujrimīn | - | لَا تُوجَدُ اِتِّفَاقِيَّةُ تَسْلِيمِ الْمُجْرِمِينَ بَيْنَهُمَا. | Il n'existe pas d'accord d'extradition entre eux.
 ar:droit:iflat-min-al-iqab | إِفْلَاتٌ مِنَ الْعِقَابِ | impunité | n | C2 | iflāt min al-ʿiqāb | - | يُشَجِّعُ الْإِفْلَاتُ مِنَ الْعِقَابِ عَلَى الْجَرِيمَةِ. | L'impunité encourage le crime.
 ar:droit:tasdiq | تَصْدِيقٌ | ratification, approbation | n | C2 | taṣdīq | - | يَحْتَاجُ الِاتِّفَاقُ إِلَى تَصْدِيقِ الْبَرْلَمَانِ. | L'accord requiert la ratification du parlement.
@@ -564,8 +564,8 @@ ar:droit:wajib-an-nafadh | وَاجِبُ النَّفَاذِ | exécutoire | a
 ar:droit:fima-yali | فِيمَا يَلِي | ci-après | adv | C2 | fīmā yalī | - | نَذْكُرُ فِيمَا يَلِي الشُّرُوطَ. | Nous énonçons ci-après les conditions.
 ar:droit:raji-al-athar | رَجْعِيُّ الْأَثَرِ | rétroactif | adj | C2 | rajʿī al-athar | - | هٰذَا قَانُونٌ رَجْعِيُّ الْأَثَرِ. | C'est une loi rétroactive.
 ar:droit:muwaqqi | مُوَقِّعٌ | signataire | n | C2 | muwaqqiʿ | مُوَقِّعُونَ | الْمُوَقِّعُ عَلَى الْعَقْدِ هُوَ الْمُدِيرُ. | Le signataire du contrat est le directeur.
-ar:droit:tawidi | تَعْوِيضِيٌّ | compensatoire | adj | C2 | taʿwīḍī | تَعْوِيضِيَّةٌ · تَعْوِيضِيُّونَ | دَفَعَتِ الشَّرِكَةُ مَبْلَغًا تَعْوِيضِيًّا. | La société a versé une somme compensatoire.
-ar:droit:tashhiri | تَشْهِيرِيٌّ | diffamatoire | adj | C2 | tashhīrī | تَشْهِيرِيَّةٌ · تَشْهِيرِيُّونَ | نَشَرَ الصَّحَفِيُّ مَقَالًا تَشْهِيرِيًّا. | Le journaliste a publié un article diffamatoire.
+ar:droit:tawidi | تَعْوِيضِيٌّ | compensatoire | adj | C2 | taʿwīḍī | تَعْوِيضِيَّةٌ | دَفَعَتِ الشَّرِكَةُ مَبْلَغًا تَعْوِيضِيًّا. | La société a versé une somme compensatoire.
+ar:droit:tashhiri | تَشْهِيرِيٌّ | diffamatoire | adj | C2 | tashhīrī | تَشْهِيرِيَّةٌ | نَشَرَ الصَّحَفِيُّ مَقَالًا تَشْهِيرِيًّا. | Le journaliste a publié un article diffamatoire.
 ar:droit:taadd | تَعَدٍّ | empiétement, atteinte (aux droits d'autrui) | n | C2 | taʿadd | - | شَكَا الْجَارُ مِنَ التَّعَدِّي عَلَى أَرْضِهِ. | Le voisin s'est plaint de l'empiétement sur son terrain.
 ar:droit:multamis | مُلْتَمِسٌ | requérant, pétitionnaire | n | C2 | multamis | مُلْتَمِسُونَ | قَدَّمَ الْمُلْتَمِسُ طَلَبَهُ إِلَى الْمَحْكَمَةِ. | Le requérant a déposé sa demande au tribunal.
 ar:droit:ayb-shakli | عَيْبٌ شَكْلِيٌّ | vice de forme, détail technique | n | C2 | ʿayb shaklī | عُيُوبٌ شَكْلِيَّةٌ | أُلْغِيَ الْحُكْمُ بِسَبَبِ عَيْبٍ شَكْلِيٍّ. | Le jugement a été annulé pour vice de forme.
@@ -578,8 +578,8 @@ ar:droit:hirasa-qadaiyya | حِرَاسَةٌ قَضَائِيَّةٌ | mise so
 ar:droit:tadawul-bi-malumat-dakhiliyya | تَدَاوُلٌ بِمَعْلُومَاتٍ دَاخِلِيَّةٍ | délit d'initié | n | C2 | tadāwul bi-maʿlūmāt dākhiliyya | - | يُعَاقِبُ الْقَانُونُ عَلَى التَّدَاوُلِ بِمَعْلُومَاتٍ دَاخِلِيَّةٍ. | La loi punit le délit d'initié.
 ar:droit:munahid-lil-ihtikar | مُنَاهِضٌ لِلِاحْتِكَارِ | antitrust, anticoncentration | adj | C2 | munāhiḍ lil-iḥtikār | مُنَاهِضَةٌ لِلِاحْتِكَارِ | صَدَرَ قَانُونٌ مُنَاهِضٌ لِلِاحْتِكَارِ. | Une loi antitrust a été promulguée.
 ar:droit:imhal | إِمْهَالٌ | sursis, délai de grâce | n | C2 | imhāl | - | مَنَحَتِ الْمَحْكَمَةُ الْمُتَّهَمَ إِمْهَالًا أُسْبُوعًا. | Le tribunal a accordé un sursis d'une semaine à l'accusé.
-ar:droit:azw | عَزْوٌ | attribution (à une source) | n | C2 | ʿazw | - | يَجِبُ عَزْوُ كُلِّ اقْتِبَاسٍ إِلَى صَاحِبِهِ. | Il faut attribuer chaque citation à son auteur.
-ar:droit:radd-itibar | رَدُّ اعْتِبَارٍ | réhabilitation (d'une personne), rétablissement de l'honneur | n | C2 | radd iʿtibār | - | طَلَبَ الرَّجُلُ رَدَّ اعْتِبَارٍ بَعْدَ الْبَرَاءَةِ. | L'homme a demandé sa réhabilitation après l'acquittement.
+ar:droit:azw | عَزْوٌ | attribution (à une source) | n | C2 | ʿazw | - | يَجِبُ عَزْوُ كُلِّ اِقْتِبَاسٍ إِلَى صَاحِبِهِ. | Il faut attribuer chaque citation à son auteur.
+ar:droit:radd-itibar | رَدُّ اِعْتِبَارٍ | réhabilitation (d'une personne), rétablissement de l'honneur | n | C2 | radd iʿtibār | - | طَلَبَ الرَّجُلُ رَدَّ اِعْتِبَارٍ بَعْدَ الْبَرَاءَةِ. | L'homme a demandé sa réhabilitation après l'acquittement.
 ar:droit:tazallum | تَظَلُّمٌ | doléance, plainte contre une injustice | n | C2 | taẓallum | تَظَلُّمَاتٌ | قَدَّمَ الْأَهَالِي تَظَلُّمًا إِلَى الْوَالِي. | Les habitants ont présenté une doléance au gouverneur.
 ar:droit:haql-algham | حَقْلُ أَلْغَامٍ | champ de mines | n | C2 | ḥaql alghām | حُقُولُ أَلْغَامٍ | عَبَرَ الْجُنُودُ حَقْلَ أَلْغَامٍ بِحَذَرٍ. | Les soldats ont traversé un champ de mines avec prudence.
 ar:droit:ibad | إِبْعَادٌ | bannissement, expulsion | n | C2 | ibʿād | - | حَكَمَ الْقَاضِي عَلَى الرَّجُلِ بِالْإِبْعَادِ. | Le juge a condamné l'homme au bannissement.

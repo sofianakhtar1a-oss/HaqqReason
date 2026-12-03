@@ -1,0 +1,79 @@
+# فُرْشَاةُ فَرْكٍ : فَرْكٍ se lit fark (deux consonnes, sans voyelle entre r et k)
+ar:maison:furshat-farak | api | furshāt fark
+# صَابُونِيٌّ qualifie des choses : pas de pluriel humain en -ūna
+ar:maison:sabuni | formes | صَابُونِيَّةٌ
+# مُقَاوِمٌ لِلصَّدَأِ qualifie des choses : pas de pluriel humain ; translittérations lil / liṣ-ṣ assimilées
+ar:maison:muqawim-li-as-sada | formes | مُقَاوِمَةٌ لِلصَّدَأِ
+ar:maison:muqawim-li-as-sada | api | muqāwim liṣ-ṣadaʾ
+# نَاصِعٌ (blancheur) : adjectif de choses, pas de pluriel humain
+ar:maison:nasi | formes | نَاصِعَةٌ
+# حُلْوٌ (sucré) : adjectif de choses
+ar:manger-boire:hulw | formes | حُلْوَةٌ
+# فُطُورٌ : le ط est emphatique (fuṭūr)
+ar:manger-boire:futur | api | fuṭūr
+# مَالِحٌ (salé) : adjectif de choses
+ar:manger-boire:malih | formes | مَالِحَةٌ
+# مُتَبَّلٌ (épicé) : adjectif de choses
+ar:manger-boire:mutabbal | formes | مُتَبَّلَةٌ
+# أَنَانَاسٌ : deux alif longs (anānās)
+ar:manger-boire:ananas | api | anānās
+# مُعَلَّبٌ (en conserve) : adjectif de choses
+ar:manger-boire:muallab | formes | مُعَلَّبَةٌ
+# مَقْلِيٌّ (frit) : adjectif de choses
+ar:manger-boire:maqli | formes | مَقْلِيَّةٌ
+# طَازِجٌ (frais) : adjectif de choses
+ar:manger-boire:tazij | formes | طَازِجَةٌ
+# مَشْوِيٌّ (grillé) : adjectif de choses
+ar:manger-boire:mashwi | formes | مَشْوِيَّةٌ
+# مَسْلُوقٌ (bouilli) : adjectif de choses
+ar:manger-boire:masluq | formes | مَسْلُوقَةٌ
+# مُجَمَّدٌ (congelé) : adjectif de choses
+ar:manger-boire:mujammad | formes | مُجَمَّدَةٌ
+# مَحْرُوقٌ (brûlé) : adjectif de choses
+ar:manger-boire:mahruq | formes | مَحْرُوقَةٌ
+# مُرٌّ (amer) : adjectif de choses
+ar:manger-boire:murr | formes | مُرَّةٌ
+# نَاضِجٌ (mûr, cuit) : adjectif de choses
+ar:manger-boire:nadij | formes | نَاضِجَةٌ
+# مُغَذٍّ (nutritif) : adjectif de choses
+ar:manger-boire:mughadhdh | formes | مُغَذِّيَةٌ
+# مَحْشُوٌّ (farci) : adjectif de choses
+ar:manger-boire:mahshuww | formes | مَحْشُوَّةٌ
+# مُنَكَّهٌ (aromatisé) : adjectif de choses
+ar:manger-boire:munakkah | formes | مُنَكَّهَةٌ
+# مَوْسِمِيٌّ (de saison) : adjectif de choses
+ar:manger-boire:mawsimi | formes | مَوْسِمِيَّةٌ
+# نِيءٌ (cru) : adjectif de choses
+ar:manger-boire:ni | formes | نِيئَةٌ
+# فَوَّارٌ (pétillant) : adjectif de choses
+ar:manger-boire:fawwar | formes | فَوَّارَةٌ
+# مُدَخَّنٌ (fumé) : adjectif de choses
+ar:manger-boire:mudakhkhan | formes | مُدَخَّنَةٌ
+# après غَيْرُ, l'adjectif est au génitif : غَيْرُ كُحُولِيَّةٍ
+ar:manger-boire:mashrub-ghayr-kuhuli | formes | مَشْرُوبَاتٌ غَيْرُ كُحُولِيَّةٍ
+# فَاصُولْيَا : lām sans voyelle, on lit fāṣūlyā
+ar:manger-boire:fasuliya-bi-salsat-at-tamatim | api | fāṣūlyā bi-ṣalṣat aṭ-ṭamāṭim
+# la voix dit lil-akhdh (لِلْأَخْذِ), pas « li al-akhdh »
+ar:manger-boire:wajba-li-al-akhdh | api | wajba lil-akhdh
+ar:manger-boire:qaima-wajabat-li-al-akhdh | api | qāʾima wajabāt lil-akhdh
+ar:manger-boire:talaba-wajba-li-al-akhdh | api | ṭalaba wajba lil-akhdh
+# لِشَخْصَيْنِ : li soudé au mot
+ar:manger-boire:tawila-li-shakhsayn | api | ṭāwila li-shakhṣayn
+# لِسَدِّ : li soudé au mot
+ar:maison:majun-li-sadd-ash-shuquq | api | maʿjūn li-sadd ash-shuqūq
+# لِلزُّهُورِ se lit liz-zuhūr (lām solaire assimilée)
+ar:maison:salla-muallaqa-li-az-zuhur | api | salla muʿallaqa liz-zuhūr
+# لِلزِّرَاعَةِ se lit liz-zirāʿa
+ar:maison:turba-li-az-ziraa | api | turba liz-zirāʿa
+# لِلْبِنَاءِ se lit lil-bināʾ
+ar:maison:qita-ard-li-al-bina | api | qiṭʿa arḍ lil-bināʾ
+# لِلْحَرَارَةِ se lit lil-ḥarāra
+ar:maison:midfaa-mukhazzina-li-al-harara | api | midfaʾa mukhazzina lil-ḥarāra
+# بِجِدَارٍ : bi soudé au mot
+ar:maison:fasala-bi-jidar | api | faṣala bi-jidār
+# بِالْغَسْلِ se lit bil-ghasl
+ar:maison:zala-bi-al-ghasl | api | zāla bil-ghasl
+# l'exemple arabe « الْبَطَاطِسِ » est dialectal ; le français dit frites
+ar:manger-boire:katshab | exAr | وَضَعَ الْوَلَدُ الْكَاتْشَبَ عَلَى الْبَطَاطَا الْمَقْلِيَّةِ.
+# فَتْحُ الْفُولِ = ouvrir des fèves ; il s'agit d'une boîte
+ar:manger-boire:fattaha-al-ulab | exFr | J'ai besoin d'un ouvre-boîte pour ouvrir la boîte de fèves.

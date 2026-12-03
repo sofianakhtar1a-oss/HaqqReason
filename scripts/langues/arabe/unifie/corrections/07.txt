@@ -1,0 +1,43 @@
+# formes : عِقَابِيٌّ qualifie des choses (mesures), pas de pluriel humain en -ūna
+ar:droit:iqabi | formes | عِقَابِيَّةٌ
+# formes : pas de pluriel humain pour un adjectif de choses
+ar:droit:tawidi | formes | تَعْوِيضِيَّةٌ
+# formes : pas de pluriel humain pour un adjectif de choses
+ar:droit:tashhiri | formes | تَشْهِيرِيَّةٌ
+# formes : pas de pluriel humain pour un adjectif de choses
+ar:ecole:ibtidai | formes | اِبْتِدَائِيَّةٌ
+# formes : pas de pluriel humain pour un adjectif de choses
+ar:ecole:tadibi | formes | تَأْدِيبِيَّةٌ
+# formes : pas de pluriel humain pour un adjectif de choses
+ar:ecole:tamhidi | formes | تَمْهِيدِيَّةٌ
+# formes : pas de pluriel humain pour un adjectif de choses
+ar:ecole:tathqifi | formes | تَثْقِيفِيَّةٌ
+# formes : pas de pluriel humain pour un adjectif de choses
+ar:ecole:tahdiri | formes | تَحْضِيرِيَّةٌ
+# formes : pas de pluriel humain pour un adjectif de choses
+ar:frequence:wizariyy | formes | وِزَارِيَّةٌ
+# translittération : la nisba مِهْنِيٌّ se lit mihnī (et non mihanī)
+ar:ecole:tadrib-mihani | api | tadrīb mihnī
+# الْإِنْتِرْنِتِ : la tā' porte la kasra (intirnit), comme dans la fiche muzawwid
+ar:ecole:dawra-abra-al-intirnit | ar | دَوْرَةٌ عَبْرَ الْإِنْتِرْنِتِ
+ar:ecole:dawra-abra-al-intirnit | exAr | أَتَعَلَّمُ الْعَرَبِيَّةَ فِي دَوْرَةٍ عَبْرَ الْإِنْتِرْنِتِ.
+# الْإِلِكْتْرُونِيَّةُ portait deux soukoun de suite (impossible) ; on aligne sur la fiche taallum-ilikturuni (ilikturūnī)
+ar:economie:at-tijara-al-iliktruniyya | ar | التِّجَارَةُ الْإِلِكْتُرُونِيَّةُ
+ar:economie:at-tijara-al-iliktruniyya | api | at-tijāra al-ilikturūniyya
+ar:economie:at-tijara-al-iliktruniyya | exAr | نَمَتِ التِّجَارَةُ الْإِلِكْتُرُونِيَّةُ بِسُرْعَةٍ.
+# « gomme » prête à confusion avec la gomme à effacer (mimhah) : on précise gomme végétale
+ar:ecole:samgh | fr | colle, gomme végétale
+# groupe nominal, pas une expression verbale
+ar:ecole:sabbura-bayda | nature | n
+# alif de liaison (hamzat wasl) : kasra écrite pour que la voix la prononce correctement
+ar:droit:radd-itibar | ar | رَدُّ اِعْتِبَارٍ
+ar:droit:radd-itibar | exAr | طَلَبَ الرَّجُلُ رَدَّ اِعْتِبَارٍ بَعْدَ الْبَرَاءَةِ.
+ar:droit:azw | exAr | يَجِبُ عَزْوُ كُلِّ اِقْتِبَاسٍ إِلَى صَاحِبِهِ.
+ar:ecole:ikhtibar-qasir | exAr | لَدَيْنَا اِخْتِبَارٌ قَصِيرٌ غَدًا.
+ar:ecole:istirahat-al-madrasa | exAr | فِي اِسْتِرَاحَةِ الْمَدْرَسَةِ يَلْعَبُ التَّلَامِيذُ فِي السَّاحَةِ.
+ar:ecole:ikhtiyar-min-mutaaddid | exAr | أَسْئِلَةُ الِامْتِحَانِ كُلُّهَا اِخْتِيَارٌ مِنْ مُتَعَدِّدٍ.
+ar:ecole:ijtima-awliya-al-umur | exAr | يُعْقَدُ اِجْتِمَاعُ أَوْلِيَاءِ الْأُمُورِ يَوْمَ الْخَمِيسِ.
+ar:ecole:waraqat-al-ijaba | exAr | اُكْتُبِ اِسْمَكَ عَلَى وَرَقَةِ الْإِجَابَةِ.
+ar:ecole:sanat-istiraha | ar | سَنَةُ اِسْتِرَاحَةٍ
+ar:ecole:sanat-istiraha | exAr | أَخَذَ الطَّالِبُ سَنَةَ اِسْتِرَاحَةٍ قَبْلَ الْجَامِعَةِ.
+ar:economie:azma | exAr | تَمُرُّ الْبِلَادُ بِأَزْمَةٍ اِقْتِصَادِيَّةٍ.

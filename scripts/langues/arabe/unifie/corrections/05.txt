@@ -1,0 +1,31 @@
+# faute de translittération : la lettre est un ṭāʾ (ط), pas un tāʾ
+ar:caractere:mutasallit | api | mutasalliṭ
+# translittération du ḥayiyy : la racine finit par yāʾ, ce n'est pas une nisba
+ar:frequence:hayiyy | api | ḥayiyy
+# idem : عَلِيٌّ se lit ʿaliyy
+ar:coran:aliyy | api | ʿaliyy
+# idem : عَصِيٌّ se lit ʿaṣiyy
+ar:caractere:asiyy-ala-al-islah | api | ʿaṣiyy ʿalā al-iṣlāḥ
+# écart dans le mot : أُذُنٌ se lit udhun, pas udhn
+ar:corps:tablat-al-udhn | api | ṭablat al-udhun
+# سَرِيعُ التَّأَثُّرِ : facilement ému, impressionnable ; « se vexe vite » n'est qu'une nuance
+ar:caractere:sari-at-taaththur | fr | émotif, impressionnable, susceptible
+ar:caractere:sari-at-taaththur | exFr | Elle est très émotive : un mot la fait pleurer.
+# ظَلَّ يُنَظِّفُ = il n'a pas cessé de nettoyer
+ar:caractere:mahwus | exFr | Le maniaque n'a pas cessé de nettoyer la maison toute la nuit.
+# مُسْتَخِفٌّ بِ = qui prend à la légère ; « méprisait » est trop fort et ne reprend pas la forme adjectivale
+ar:caractere:mustakhiff | exFr | Le directeur prenait à la légère les avis des employés.
+# « touche-à-tout » est péjoratif ; مُتَعَدِّدُ الْمَوَاهِبِ est élogieux
+ar:caractere:mutaaddid-al-mawahib | fr | polyvalent, aux talents multiples
+# formulation française lourde
+ar:caractere:hasan-al-jiwar | exFr | C'est un voisin avec qui le voisinage est agréable.
+# la fiche dit « nanti » : l'exemple doit employer le même mot
+ar:caractere:mutraf | exFr | L'homme nanti vivait dans un vaste palais.
+# بَأْسٌ : l'exemple لَا بَأْسَ (pas de mal) n'était pas couvert par le sens
+ar:frequence:bas | fr | force, rigueur, violence (au combat) ; mal (« lā baʾs » : ce n'est pas grave)
+# حِوَلًا = changement, déplacement ; sens du verset : ils ne voudront pas en changer
+ar:coran:bagha | exFr | Ils ne souhaiteront pas en changer (Coran 18:108).
+# صِرَاطٌ = chemin ; « droit » vient de l'adjectif مُسْتَقِيمٌ
+ar:coran:sirat | fr | chemin, voie
+# كَعْبٌ : os de la cheville (malléole) en arabe classique, talon en usage moderne
+ar:corps:kab | fr | talon ; malléole (os de la cheville)

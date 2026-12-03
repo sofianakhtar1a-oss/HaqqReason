@@ -1,0 +1,28 @@
+# wafāt : la tāʾ marbūṭa après ā se translittère « āh » à la pause
+ar:societe:shahada-wafa | api | shahāda wafāh
+# مَرَاسِمُ = cérémonies (pluriel de مَرْسِم) ; « cérémonial » est maladroit
+ar:frequence:marasim | fr | cérémonies, protocole
+ar:frequence:marasim | exFr | Le président a assisté à la cérémonie de la fête.
+# عِرْقٌ au sens humain = origine ethnique ; « race » est daté
+ar:frequence:irq | fr | origine ethnique, race ; veine
+ar:frequence:irq | exFr | Nous ne jugeons pas les gens selon leur origine ethnique.
+# هَرَبٌ : « fuite » et « évasion » (هَرَبٌ et هُرُوبٌ sont tous deux usuels)
+ar:frequence:harab | fr | fuite, évasion
+# الْحَاكِمُ : « dirigeant » plutôt que « gouverneur » dans cet exemple
+ar:frequence:tughyan | exFr | La tyrannie du dirigeant a atteint un degré insupportable.
+# tāʾ marbūṭa de الْمُسَاوَاةُ : « āh » à la pause (ce n'est pas un état construit)
+ar:societe:al-musawat-bayna-al-jinsayn | api | al-musāwāh bayna al-jinsayn
+# يَسُودُ النَّاسَ = « domine les gens » ; on dit يَسُودُ بَيْنَ النَّاسِ
+ar:societe:qalaq-mutazayid | exAr | يَسُودُ بَيْنَ النَّاسِ قَلَقٌ مُتَزَايِدٌ مِنْ تَغَيُّرِ الْمُنَاخِ.
+ar:societe:qalaq-mutazayid | exFr | Une inquiétude croissante règne parmi les gens face au changement climatique.
+# اِسْتِطْلَاعٌ = sondage
+ar:societe:ajra-istitlaan | fr | réaliser un sondage, mener une enquête d'opinion
+ar:societe:ajra-istitlaan | exFr | Les chercheurs ont réalisé un sondage auprès des étudiants.
+# نَجَاةٌ بِأُعْجُوبَةٍ : tāʾ marbūṭa après ā → « āh » (pas d'iḍāfa)
+ar:societe:najat-biujuba | api | najāh biʾuʿjūba
+# اِسْتِيعَابٌ : il y a un yāʾ long (istīʿāb)
+ar:societe:istiab | api | istīʿāb
+# مُبَارَاةٌ : même translittération que la fiche « mubārāh »
+ar:sport:mubara-nihaiyya | api | mubārāh nihāʾiyya
+# بِ est une proclitique soudée au nom : bimīdāliyya
+ar:sport:faza-bi-midaliyya | api | fāza bimīdāliyya

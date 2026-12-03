@@ -1,0 +1,23 @@
+# ظُلْمَةٌ : le sens courant est l'obscurité ; l'exemple dit déjà « obscurité »
+ar:frequence:zulma | fr | obscurité, ténèbres
+# on dit « un rayon de soleil » sans article dans la fiche
+ar:nature:shua-shams | fr | rayon de soleil
+# تِبْن = paille (le foin se dit قَشّ/دَرِيس) ; sens corrigé
+ar:nature:kawma-tibn | fr | tas de paille, meule de paille
+# غِطَاءٌ نَبَاتِيٌّ = couvert végétal, végétation (pas « flore »)
+ar:nature:ghita-nabati | fr | couvert végétal, végétation
+ar:nature:ghita-nabati | exFr | La végétation de la montagne se distingue par sa diversité.
+# traduction plus naturelle et fidèle
+ar:nature:mutasaqit-al-awraq | exFr | L'érable est un arbre dont les feuilles tombent en automne.
+# قَادِمٌ مِنَ = « venant de » ; « d'ouest » n'est pas un sens du mot
+ar:nature:qadim-min-al-gharb | fr | venant de l'ouest, d'ouest
+ar:nature:qadim-min-ash-sharq | fr | venant de l'est, d'est
+# تِبْن = paille, non foin
+ar:nature:makhzan-at-tibn | fr | grenier à paille, grange à paille
+ar:nature:makhzan-at-tibn | exFr | Le garçon est monté au grenier à paille.
+# ثُلُثٌ porte une damma sur le lām : on lit thuluth
+ar:nombres:thulth | api | thuluth
+# adjectifs de choses : pas de pluriel humain en -ūna
+ar:nature:riawi | formes | رِعَوِيَّةٌ
+ar:frequence:mudaaf | formes | مُضَاعَفَةٌ
+ar:frequence:falsafi | formes | فَلْسَفِيَّةٌ

@@ -101,7 +101,7 @@ ar:temps:mufakkira | مُفَكِّرَةٌ | agenda, carnet de notes | n | A2 |
 ar:temps:yawm-amal | يَوْمُ عَمَلٍ | jour ouvrable, jour de semaine | n | A2 | yawm ʿamal | أَيَّامُ عَمَلٍ | الْأَحَدُ يَوْمُ عَمَلٍ فِي بَعْضِ الْبِلَادِ. | Le dimanche est un jour ouvrable dans certains pays.
 ar:temps:rub-saa | رُبْعُ سَاعَةٍ | un quart d'heure | expr | A2 | rubʿ sāʿa | - | يَصِلُ الْقِطَارُ بَعْدَ رُبْعِ سَاعَةٍ. | Le train arrive dans un quart d'heure.
 ar:temps:fi-hadhihi-l-ayyam | فِي هٰذِهِ الْأَيَّامِ | ces jours-ci, de nos jours | expr | A2 | fī hādhihi l-ayyām | - | الْجَوُّ بَارِدٌ فِي هٰذِهِ الْأَيَّامِ. | Il fait froid ces jours-ci.
-ar:temps:tiwala-l-yawm | طِوَالَ الْيَوْمِ | toute la journée | expr | A2 | ṭiwāla l-yawm | - | بَقِيَ أَبِي فِي الْعَمَلِ طِوَالَ الْيَوْمِ. | Mon père est resté au travail toute la journée.
+ar:temps:tiwala-l-yawm | طِوَالَ الْيَوْمِ | toute la journée (vocalisation courante) | expr | A2 | ṭiwāla l-yawm | - | بَقِيَ أَبِي فِي الْعَمَلِ طِوَالَ الْيَوْمِ. | Mon père est resté au travail toute la journée.
 ar:temps:laylan-wa-nahara | لَيْلًا وَنَهَارًا | jour et nuit | adv | A2 | laylan wa-nahārā | - | يَعْمَلُ الْمُسْعِفُونَ لَيْلًا وَنَهَارًا. | Les secouristes travaillent jour et nuit.
 ar:temps:miraran-wa-takrara | مِرَارًا وَتَكْرَارًا | maintes fois, encore et encore | adv | A2 | mirāran wa-takrārā | - | طَلَبْتُ مِنْهُ الْمُسَاعَدَةَ مِرَارًا وَتَكْرَارًا. | Je lui ai demandé de l'aide maintes fois.
 ar:temps:lit-taww | لِلتَّوِّ | à l'instant, tout juste | adv | A2 | lit-taww | - | وَصَلَ الضَّيْفُ لِلتَّوِّ. | L'invité est arrivé à l'instant.
@@ -111,7 +111,7 @@ ar:temps:fi-ayyi-waqt | فِي أَيِّ وَقْتٍ | à tout moment, n'impor
 ar:temps:bada-daqiqa | بَعْدَ دَقِيقَةٍ | dans une minute | expr | A2 | baʿda daqīqa | - | سَأَصِلُ بَعْدَ دَقِيقَةٍ. | J'arrive dans une minute.
 ar:temps:bada-lahza | بَعْدَ لَحْظَةٍ | dans un instant | expr | A2 | baʿda laḥẓa | - | سَأَعُودُ إِلَيْكَ بَعْدَ لَحْظَةٍ. | Je reviens vers toi dans un instant.
 ar:temps:qabla-ayyam | قَبْلَ أَيَّامٍ | l'autre jour, il y a quelques jours | expr | A2 | qabla ayyām | - | رَأَيْتُهُ قَبْلَ أَيَّامٍ فِي السُّوقِ. | Je l'ai vu l'autre jour au marché.
-ar:temps:arafa-al-waqt | عَرَفَ الْوَقْتَ | lire l'heure, savoir l'heure | expr | A2 | ʿarafa al-waqt | - | يَعْرِفُ ابْنِي الْوَقْتَ مِنَ السَّاعَةِ. | Mon fils sait lire l'heure sur l'horloge.
+ar:temps:arafa-al-waqt | عَرَفَ الْوَقْتَ | lire l'heure, savoir l'heure | expr | A2 | ʿarafa al-waqt | - | يَعْرِفُ اِبْنِي الْوَقْتَ مِنَ السَّاعَةِ. | Mon fils sait lire l'heure sur l'horloge.
 ar:temps:fi-ayyam-al-usbu | فِي أَيَّامِ الْأُسْبُوعِ | en semaine | expr | A2 | fī ayyām al-usbūʿ | - | أَعْمَلُ فِي أَيَّامِ الْأُسْبُوعِ فَقَطْ. | Je travaille seulement en semaine.
 ar:frequence:tala | طَالَ | durer, s'allonger | v | B1 | ṭāla | يَطُولُ · طُولٌ | طَالَ اللَّيْلُ فِي الشِّتَاءِ. | La nuit s'est allongée en hiver.
 ar:frequence:mawsim | مَوْسِمٌ | saison, période | n | B1 | mawsim | مَوَاسِمُ | مَوْسِمُ الْحَصَادِ قَرِيبٌ. | La saison des moissons est proche.
@@ -147,7 +147,7 @@ ar:temps:fi-l-mustaqbal-al-qarib | فِي الْمُسْتَقْبَلِ الْ�
 ar:temps:ala-abad-taqdir | عَلَى أَبْعَدِ تَقْدِيرٍ | au plus tard | expr | B1 | ʿalā abʿad taqdīr | - | سَأُسَلِّمُ التَّقْرِيرَ يَوْمَ الْخَمِيسِ عَلَى أَبْعَدِ تَقْدِيرٍ. | Je rendrai le rapport jeudi au plus tard.
 ar:temps:fi-aqrab-waqt | فِي أَقْرَبِ وَقْتٍ | au plus tôt, dès que possible | expr | B1 | fī aqrab waqt | - | سَنُجِيبُكَ فِي أَقْرَبِ وَقْتٍ. | Nous te répondrons dès que possible.
 ar:temps:watira | وَتِيرَةٌ | rythme, cadence | n | B1 | watīra | وَتَائِرُ | تَسِيرُ الْأُمُورُ بِوَتِيرَةٍ سَرِيعَةٍ. | Les choses avancent à un rythme rapide.
-ar:temps:tawala-al-yawm | طَوَالَ الْيَوْمِ | toute la journée | adv | B1 | ṭawāla al-yawm | - | عَمِلْنَا طَوَالَ الْيَوْمِ. | Nous avons travaillé toute la journée.
+ar:temps:tawala-al-yawm | طَوَالَ الْيَوْمِ | toute la journée (vocalisation classique) | adv | B1 | ṭawāla al-yawm | - | عَمِلْنَا طَوَالَ الْيَوْمِ. | Nous avons travaillé toute la journée.
 ar:temps:fi-ayyi-lahza | فِي أَيِّ لَحْظَةٍ | d'une minute à l'autre, à tout instant | expr | B1 | fī ayyi laḥẓa | - | سَيَصِلُ الضَّيْفُ فِي أَيِّ لَحْظَةٍ. | L'invité arrivera d'une minute à l'autre.
 ar:temps:istaghraqa-waqtan-tawilan | اِسْتَغْرَقَ وَقْتًا طَوِيلًا | prendre un temps fou, durer longtemps | expr | B1 | istaghraqa waqtan ṭawīlan | - | اِسْتَغْرَقَ الْإِصْلَاحُ وَقْتًا طَوِيلًا. | La réparation a pris un temps fou.
 ar:frequence:mustaqbaliyy | مُسْتَقْبَلِيٌّ | futur, futuriste | adj | B2 | mustaqbalī | مُسْتَقْبَلِيَّةٌ · مُسْتَقْبَلِيُّونَ | يَرْسُمُ الْمُهَنْدِسُ مُدُنًا مُسْتَقْبَلِيَّةً. | L'ingénieur dessine des villes futuristes.
@@ -173,7 +173,7 @@ ar:temps:alfiyya | أَلْفِيَّةٌ | millénaire | n | C1 | alfiyya | أ�
 ar:temps:buzugh-al-fajr | بُزُوغُ الْفَجْرِ | point du jour | n | C1 | buzūgh al-fajr | - | نَهَضْنَا عِنْدَ بُزُوغِ الْفَجْرِ. | Nous nous sommes levés au point du jour.
 ar:temps:muntasaf-as-sayf | مُنْتَصَفُ الصَّيْفِ | plein été | n | C1 | muntaṣaf aṣ-ṣayf | - | تَبْلُغُ الْحَرَارَةُ ذُرْوَتَهَا فِي مُنْتَصَفِ الصَّيْفِ. | La chaleur atteint son maximum en plein été.
 ar:temps:lahza-hasima | لَحْظَةٌ حَاسِمَةٌ | moment critique, instant décisif | n | C1 | laḥẓa ḥāsima | لَحَظَاتٌ حَاسِمَةٌ | جَاءَتِ اللَّحْظَةُ الْحَاسِمَةُ فِي الْمُبَارَاةِ. | Le moment décisif est arrivé dans le match.
-ar:temps:inqida | اِنْقِضَاءٌ | expiration, écoulement | n | C1 | inqiḍāʾ | - | اِنْتَظَرْنَا انْقِضَاءَ الْمُهْلَةِ. | Nous avons attendu l'expiration du délai.
+ar:temps:inqida | اِنْقِضَاءٌ | expiration, écoulement | n | C1 | inqiḍāʾ | - | اِنْتَظَرْنَا اِنْقِضَاءَ الْمُهْلَةِ. | Nous avons attendu l'expiration du délai.
 ar:temps:mizwala | مِزْوَلَةٌ | cadran solaire | n | C1 | mizwala | مَزَاوِلُ | تُبَيِّنُ الْمِزْوَلَةُ الْوَقْتَ بِظِلِّ الشَّمْسِ. | Le cadran solaire indique l'heure par l'ombre du soleil.
 ar:temps:hulul-al-layl | حُلُولُ اللَّيْلِ | tombée de la nuit | n | C1 | ḥulūl al-layl | - | عُدْنَا إِلَى الْبَيْتِ قَبْلَ حُلُولِ اللَّيْلِ. | Nous sommes rentrés avant la tombée de la nuit.
 ar:temps:adh-dhikra-al-miawiyya-ath-thaniya | الذِّكْرَى الْمِئَوِيَّةُ الثَّانِيَةُ | bicentenaire | n | C2 | adh-dhikrā al-miʾawiyya ath-thāniya | - | اِحْتَفَلَتِ الْبِلَادُ بِالذِّكْرَى الْمِئَوِيَّةِ الثَّانِيَةِ لِلِاسْتِقْلَالِ. | Le pays a fêté le bicentenaire de l'indépendance.

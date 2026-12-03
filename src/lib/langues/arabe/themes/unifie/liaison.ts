@@ -107,8 +107,8 @@ ar:frequence:bi-ma-anna | بِمَا أَنَّ | puisque | conj | A1 | bi-mā a
 ar:frequence:fi-n-nihaya | فِي النِّهَايَةِ | à la fin, finalement | expr | A1 | fī n-nihāya | - | فِي النِّهَايَةِ، نَجَحَ الطَّالِبُ. | À la fin, l'étudiant a réussi.
 ar:frequence:anadhak | آنَذَاكَ | à cette époque | adv | A1 | ānadhāk | - | كَانَتِ الْحَيَاةُ آنَذَاكَ بَسِيطَةً. | La vie était simple à cette époque.
 ar:frequence:hinaidh | حِينَئِذٍ | alors, à ce moment-là | adv | A1 | ḥīnaʾidh | - | سَمِعْنَا الْجَرَسَ، فَخَرَجْنَا حِينَئِذٍ. | Nous avons entendu la sonnerie, alors nous sommes sortis à ce moment-là.
-ar:frequence:lahiq | لَاحِقًا | plus tard, ultérieurement | adv | A1 | lāḥiq | - | سَأُرْسِلُ لَكَ الْمِلَفَّ لَاحِقًا. | Je t'enverrai le dossier plus tard.
-ar:frequence:sari | سَرِيعًا | rapidement | adv | A1 | sarīʿ | - | يَمْشِي الْوَلَدُ سَرِيعًا إِلَى الْمَدْرَسَةِ. | Le garçon marche rapidement vers l'école.
+ar:frequence:lahiq | لَاحِقًا | plus tard, ultérieurement | adv | A1 | lāḥiqan | - | سَأُرْسِلُ لَكَ الْمِلَفَّ لَاحِقًا. | Je t'enverrai le dossier plus tard.
+ar:frequence:sari | سَرِيعًا | rapidement | adv | A1 | sarīʿan | - | يَمْشِي الْوَلَدُ سَرِيعًا إِلَى الْمَدْرَسَةِ. | Le garçon marche rapidement vers l'école.
 ar:frequence:kaannama | كَأَنَّمَا | comme si | conj | A1 | kaʾannamā | - | يَتَكَلَّمُ كَأَنَّمَا يَعْرِفُ كُلَّ شَيْءٍ. | Il parle comme s'il savait tout.
 ar:frequence:layta | لَيْتَ | si seulement | det | A1 | layta | - | لَيْتَ الشَّبَابَ يَعُودُ يَوْمًا. | Si seulement la jeunesse revenait un jour !
 ar:frequence:ala-nest-ce | أَلَا | attention ! (particule d'éveil) ; n'est-ce pas ? | expr | A1 | alā | - | أَلَا تَشْرَبُ الشَّايَ مَعَنَا؟ | Ne veux-tu pas boire le thé avec nous ?
@@ -116,8 +116,8 @@ ar:frequence:bala | بَلَى | si (réponse affirmative à une négation) | de
 ar:frequence:ghayra-anna | غَيْرَ أَنَّ | cependant | conj | A1 | ghayra anna | - | الْفِكْرَةُ جَمِيلَةٌ، غَيْرَ أَنَّ تَنْفِيذَهَا صَعْبٌ. | L'idée est belle, cependant sa réalisation est difficile.
 ar:frequence:maa-anna | مَعَ أَنَّ | bien que | conj | A1 | maʿa anna | - | ذَهَبْنَا إِلَى الْبَحْرِ مَعَ أَنَّ الْجَوَّ بَارِدٌ. | Nous sommes allés à la mer bien qu'il fasse froid.
 ar:frequence:dhu | ذُو | possesseur de, doté de | n | A1 | dhū | ذَاتُ · أُولُو | هُوَ رَجُلٌ ذُو عِلْمٍ وَأَدَبٍ. | C'est un homme de science et de savoir-vivre.
-ar:frequence:umum | عُمُومًا | en général | adv | A1 | ʿumūm | - | الطَّقْسُ جَمِيلٌ عُمُومًا فِي الرَّبِيعِ. | Le temps est beau en général au printemps.
-ar:frequence:rasmiyy | رَسْمِيًّا | officiellement | adv | A1 | rasmī | - | أَعْلَنَتِ الْحُكُومَةُ الْخَبَرَ رَسْمِيًّا. | Le gouvernement a annoncé la nouvelle officiellement.
+ar:frequence:umum | عُمُومًا | en général | adv | A1 | ʿumūman | - | الطَّقْسُ جَمِيلٌ عُمُومًا فِي الرَّبِيعِ. | Le temps est beau en général au printemps.
+ar:frequence:rasmiyy | رَسْمِيًّا | officiellement | adv | A1 | rasmiyyan | - | أَعْلَنَتِ الْحُكُومَةُ الْخَبَرَ رَسْمِيًّا. | Le gouvernement a annoncé la nouvelle officiellement.
 ar:frequence:maa-dhalik | مَعَ ذٰلِكَ | malgré cela, pourtant | expr | A1 | maʿa dhālik | - | تَعِبْتُ كَثِيرًا، وَمَعَ ذٰلِكَ أَكْمَلْتُ الْعَمَلَ. | J'étais très fatigué, et pourtant j'ai terminé le travail.
 ar:frequence:fi-al-waqi | فِي الْوَاقِعِ | en fait | expr | A1 | fī al-wāqiʿ | - | فِي الْوَاقِعِ، لَمْ أَكُنْ أَعْرِفُ الْحَقِيقَةَ. | En fait, je ne connaissais pas la vérité.
 ar:frequence:ala-sabil-al-mithal | عَلَى سَبِيلِ الْمِثَالِ | par exemple | expr | A1 | ʿalā sabīl al-mithāl | - | هُنَاكَ فَوَاكِهُ كَثِيرَةٌ، عَلَى سَبِيلِ الْمِثَالِ التُّفَّاحُ وَالْعِنَبُ. | Il y a beaucoup de fruits, par exemple la pomme et le raisin.
@@ -170,9 +170,9 @@ ar:frequence:fi-l-madi | فِي الْمَاضِي | autrefois | expr | A2 | fī
 ar:frequence:min-thamma | مِنْ ثَمَّ | par conséquent | expr | A2 | min thamma | - | دَرَسَ كَثِيرًا، وَمِنْ ثَمَّ نَجَحَ. | Il a beaucoup étudié, et par conséquent il a réussi.
 ar:frequence:majjanan | مَجَّانًا | gratuitement | adv | A2 | majjānan | - | أَعْطَانِي الْبَائِعُ الْكِتَابَ مَجَّانًا. | Le vendeur m'a donné le livre gratuitement.
 ar:frequence:indaidh | عِنْدَئِذٍ | alors, à ce moment-là | adv | A2 | ʿindaʾidh | - | دَخَلَ الْمُدِيرُ، وَعِنْدَئِذٍ سَكَتَ الْجَمِيعُ. | Le directeur est entré, et alors tout le monde s'est tu.
-ar:frequence:anif | آنِفًا | tout à l'heure, précédemment | adv | A2 | ānif | - | ذَكَرْتُ آنِفًا أَنَّ الْوَقْتَ ضَيِّقٌ. | J'ai mentionné tout à l'heure que le temps est court.
+ar:frequence:anif | آنِفًا | tout à l'heure, précédemment | adv | A2 | ānifan | - | ذَكَرْتُ آنِفًا أَنَّ الْوَقْتَ ضَيِّقٌ. | J'ai mentionné tout à l'heure que le temps est court.
 ar:frequence:bi-but | بِبُطْءٍ | lentement | adv | A2 | bi-buṭʾ | - | يَتَكَلَّمُ الشَّيْخُ بِبُطْءٍ لِيَفْهَمَهُ الصِّغَارُ. | Le cheikh parle lentement pour que les petits le comprennent.
-ar:frequence:mutaakhkhir | مُتَأَخِّرًا | tard, en retard | adv | A2 | mutaʾakhkhir | - | وَصَلَ الْقِطَارُ مُتَأَخِّرًا. | Le train est arrivé en retard.
+ar:frequence:mutaakhkhir | مُتَأَخِّرًا | tard, en retard | adv | A2 | mutaʾakhkhiran | - | وَصَلَ الْقِطَارُ مُتَأَخِّرًا. | Le train est arrivé en retard.
 ar:frequence:ajal | أَجَلْ | oui, en effet | det | A2 | ajal | - | هَلْ أَنْتَ جَاهِزٌ؟ أَجَلْ، أَنَا جَاهِزٌ. | Es-tu prêt ? Oui, je suis prêt.
 ar:frequence:kalla | كَلَّا | non, certes pas | det | A2 | kallā | - | هَلْ سَتَتْرُكُ دِرَاسَتَكَ؟ كَلَّا، لَنْ أَفْعَلَ ذٰلِكَ. | Vas-tu abandonner tes études ? Certainement pas, je ne ferai pas cela.
 ar:frequence:la-siyyama | لَا سِيَّمَا | surtout, notamment | conj | A2 | lā siyyamā | - | أُحِبُّ الْفَوَاكِهَ، لَا سِيَّمَا التُّفَّاحَ. | J'aime les fruits, surtout les pommes.
@@ -181,18 +181,18 @@ ar:frequence:mudh | مُذْ | depuis | prep | A2 | mudh | - | نَعْرِفُ�
 ar:frequence:aynama | أَيْنَمَا | où que | conj | A2 | aynamā | - | أَيْنَمَا ذَهَبْتَ تَجِدْ أَصْدِقَاءَ. | Où que tu ailles, tu trouveras des amis.
 ar:frequence:kila | كِلَا | les deux (masculin) | det | A2 | kilā | - | كِلَا الْأَخَوَيْنِ يَدْرُسُ فِي الْجَامِعَةِ. | Les deux frères étudient à l'université.
 ar:frequence:kilta | كِلْتَا | les deux (féminin) | det | A2 | kiltā | - | كِلْتَا الْأُخْتَيْنِ تَعْمَلُ فِي الْمُسْتَشْفَى. | Les deux sœurs travaillent à l'hôpital.
-ar:frequence:kaffa | كَافَّةً | tous, dans leur ensemble | adv | A2 | kāffa | - | دَعَا الْمُدِيرُ الْمُوَظَّفِينَ كَافَّةً إِلَى الِاجْتِمَاعِ. | Le directeur a convié tous les employés à la réunion.
-ar:frequence:tahdid-precisement | تَحْدِيدًا | précisément | adv | A2 | taḥdīd | - | أَيْنَ تَسْكُنُ تَحْدِيدًا؟ | Où habites-tu précisément ?
-ar:frequence:asas-essentiellement | أَسَاسًا | essentiellement | adv | A2 | asās | - | هٰذَا الْكِتَابُ مُوَجَّهٌ أَسَاسًا لِلطُّلَّابِ. | Ce livre s'adresse essentiellement aux étudiants.
-ar:frequence:nisbiyy | نِسْبِيًّا | relativement | adv | A2 | nisbī | - | الْأَسْعَارُ مُرْتَفِعَةٌ نِسْبِيًّا هٰذَا الْعَامَ. | Les prix sont relativement élevés cette année.
-ar:frequence:kulliyy | كُلِّيًّا | totalement | adv | A2 | kullī | - | اِحْتَرَقَ الْبَيْتُ كُلِّيًّا. | La maison a entièrement brûlé.
-ar:frequence:juziyy | جُزْئِيًّا | partiellement | adv | A2 | juzʾī | - | تَحَسَّنَتِ الْحَالَةُ جُزْئِيًّا. | La situation s'est partiellement améliorée.
-ar:frequence:amaliyy | عَمَلِيًّا | en pratique | adv | A2 | ʿamalī | - | يَجِبُ أَنْ نُطَبِّقَ الْفِكْرَةَ عَمَلِيًّا. | Il faut appliquer l'idée en pratique.
-ar:frequence:nazariyy | نَظَرِيًّا | théoriquement | adv | A2 | naẓarī | - | الْحَلُّ سَهْلٌ نَظَرِيًّا، لٰكِنَّهُ صَعْبٌ عَمَلِيًّا. | La solution est facile en théorie, mais difficile en pratique.
-ar:frequence:tadrijiyy | تَدْرِيجِيًّا | progressivement | adv | A2 | tadrījī | - | يَتَحَسَّنُ مُسْتَوَاهُ تَدْرِيجِيًّا. | Son niveau s'améliore progressivement.
-ar:frequence:fawr | فَوْرًا | immédiatement | adv | A2 | fawr | - | خَرَجَ الطَّبِيبُ فَوْرًا إِلَى الْمَرِيضِ. | Le médecin est parti immédiatement voir le malade.
-ar:frequence:khata | خَطَأً | par erreur | adv | A2 | khaṭaʾ | - | أَخَذْتُ حَقِيبَتَكَ خَطَأً. | J'ai pris ton sac par erreur.
-ar:frequence:sirr-en | سِرًّا | en secret | adv | A2 | sirr | - | تَكَلَّمَ مَعِي سِرًّا. | Il m'a parlé en secret.
+ar:frequence:kaffa | كَافَّةً | tous, dans leur ensemble | adv | A2 | kāffatan | - | دَعَا الْمُدِيرُ الْمُوَظَّفِينَ كَافَّةً إِلَى الِاجْتِمَاعِ. | Le directeur a convié tous les employés à la réunion.
+ar:frequence:tahdid-precisement | تَحْدِيدًا | précisément | adv | A2 | taḥdīdan | - | أَيْنَ تَسْكُنُ تَحْدِيدًا؟ | Où habites-tu précisément ?
+ar:frequence:asas-essentiellement | أَسَاسًا | essentiellement | adv | A2 | asāsan | - | هٰذَا الْكِتَابُ مُوَجَّهٌ أَسَاسًا لِلطُّلَّابِ. | Ce livre s'adresse essentiellement aux étudiants.
+ar:frequence:nisbiyy | نِسْبِيًّا | relativement | adv | A2 | nisbiyyan | - | الْأَسْعَارُ مُرْتَفِعَةٌ نِسْبِيًّا هٰذَا الْعَامَ. | Les prix sont relativement élevés cette année.
+ar:frequence:kulliyy | كُلِّيًّا | totalement | adv | A2 | kulliyyan | - | اِحْتَرَقَ الْبَيْتُ كُلِّيًّا. | La maison a entièrement brûlé.
+ar:frequence:juziyy | جُزْئِيًّا | partiellement | adv | A2 | juzʾiyyan | - | تَحَسَّنَتِ الْحَالَةُ جُزْئِيًّا. | La situation s'est partiellement améliorée.
+ar:frequence:amaliyy | عَمَلِيًّا | en pratique | adv | A2 | ʿamaliyyan | - | يَجِبُ أَنْ نُطَبِّقَ الْفِكْرَةَ عَمَلِيًّا. | Il faut appliquer l'idée en pratique.
+ar:frequence:nazariyy | نَظَرِيًّا | théoriquement | adv | A2 | naẓariyyan | - | الْحَلُّ سَهْلٌ نَظَرِيًّا، لٰكِنَّهُ صَعْبٌ عَمَلِيًّا. | La solution est facile en théorie, mais difficile en pratique.
+ar:frequence:tadrijiyy | تَدْرِيجِيًّا | progressivement | adv | A2 | tadrījiyyan | - | يَتَحَسَّنُ مُسْتَوَاهُ تَدْرِيجِيًّا. | Son niveau s'améliore progressivement.
+ar:frequence:fawr | فَوْرًا | immédiatement | adv | A2 | fawran | - | خَرَجَ الطَّبِيبُ فَوْرًا إِلَى الْمَرِيضِ. | Le médecin est parti immédiatement voir le malade.
+ar:frequence:khata | خَطَأً | par erreur | adv | A2 | khaṭaʾan | - | أَخَذْتُ حَقِيبَتَكَ خَطَأً. | J'ai pris ton sac par erreur.
+ar:frequence:sirr-en | سِرًّا | en secret | adv | A2 | sirrā | - | تَكَلَّمَ مَعِي سِرًّا. | Il m'a parlé en secret.
 ar:frequence:ala-kulli-hal | عَلَى كُلِّ حَالٍ | en tout cas | expr | A2 | ʿalā kulli ḥāl | - | عَلَى كُلِّ حَالٍ، شُكْرًا لَكَ عَلَى مُسَاعَدَتِكَ. | En tout cas, merci pour ton aide.
 ar:frequence:bi-ibara-ukhra | بِعِبَارَةٍ أُخْرَى | autrement dit | expr | A2 | bi-ʿibāra ukhrā | - | بِعِبَارَةٍ أُخْرَى، لَا نَسْتَطِيعُ الِانْتِظَارَ. | Autrement dit, nous ne pouvons pas attendre.
 ar:frequence:ala-al-aks | عَلَى الْعَكْسِ | au contraire | expr | A2 | ʿalā al-ʿaks | - | لَمْ أَغْضَبْ، عَلَى الْعَكْسِ فَرِحْتُ كَثِيرًا. | Je ne me suis pas fâché, au contraire j'étais très content.
@@ -253,10 +253,10 @@ ar:frequence:bisa | بِئْسَ | quel mauvais | det | B1 | biʾsa | - | بِئ
 ar:frequence:nima-quel | نِعْمَ | quel excellent | det | B1 | niʿma | - | نِعْمَ الصَّاحِبُ الْكِتَابُ. | Quel excellent compagnon que le livre !
 ar:frequence:haythuma | حَيْثُمَا | où que | conj | B1 | ḥaythumā | - | اِتَّقِ اللّٰهَ حَيْثُمَا كُنْتَ. | Crains Allah où que tu sois.
 ar:frequence:kayfama | كَيْفَمَا | comme on veut ; de quelque façon que | conj | B1 | kayfamā | - | اُكْتُبْ كَيْفَمَا شِئْتَ. | Écris comme tu veux.
-ar:frequence:tilqaiyy | تِلْقَائِيًّا | spontanément, automatiquement | adv | B1 | tilqāʾī | - | يُغْلَقُ الْبَابُ تِلْقَائِيًّا. | La porte se ferme automatiquement.
-ar:frequence:amd | عَمْدًا | volontairement | adv | B1 | ʿamd | - | لَمْ يَكْسِرِ الْوَلَدُ الْكُوبَ عَمْدًا. | Le garçon n'a pas cassé le verre volontairement.
-ar:frequence:alan | عَلَنًا | publiquement | adv | B1 | ʿalan | - | تَكَلَّمَ الْوَزِيرُ عَلَنًا عَنِ الْمُشْكِلَةِ. | Le ministre a parlé publiquement du problème.
-ar:frequence:jahr | جَهْرًا | à haute voix, ouvertement | adv | B1 | jahr | - | قَرَأَ الطَّالِبُ الدَّرْسَ جَهْرًا. | L'élève a lu la leçon à haute voix.
+ar:frequence:tilqaiyy | تِلْقَائِيًّا | spontanément, automatiquement | adv | B1 | tilqāʾiyyā | - | يُغْلَقُ الْبَابُ تِلْقَائِيًّا. | La porte se ferme automatiquement.
+ar:frequence:amd | عَمْدًا | volontairement | adv | B1 | ʿamdā | - | لَمْ يَكْسِرِ الْوَلَدُ الْكُوبَ عَمْدًا. | Le garçon n'a pas cassé le verre volontairement.
+ar:frequence:alan | عَلَنًا | publiquement | adv | B1 | ʿalanā | - | تَكَلَّمَ الْوَزِيرُ عَلَنًا عَنِ الْمُشْكِلَةِ. | Le ministre a parlé publiquement du problème.
+ar:frequence:jahr | جَهْرًا | à haute voix, ouvertement | adv | B1 | jahrā | - | قَرَأَ الطَّالِبُ الدَّرْسَ جَهْرًا. | L'élève a lu la leçon à haute voix.
 ar:frequence:bi-jiwari | بِجِوَارِ | à côté de | prep | B1 | bi-jiwāri | - | يَسْكُنُ جَدِّي بِجِوَارِ الْمَسْجِدِ. | Mon grand-père habite à côté de la mosquée.
 ar:frequence:allati-qui | اللَّاتِي | qui (pluriel féminin) | pron | B1 | allātī | - | الْفَتَيَاتُ اللَّاتِي يَدْرُسْنَ هُنَا مُجْتَهِدَاتٌ. | Les jeunes filles qui étudient ici sont studieuses.
 ar:liaison:bi-shart-an | بِشَرْطِ أَنْ | à condition que | conj | B1 | bi-sharṭ an | - | سَأَذْهَبُ مَعَكَ بِشَرْطِ أَنْ نَعُودَ مُبَكِّرًا. | J'irai avec toi à condition que nous rentrions tôt.
@@ -330,7 +330,7 @@ ar:liaison:saddiq-aw-la-tusaddiq | صَدِّقْ أَوْ لَا تُصَدِّ
 ar:liaison:fi-hadhihi-l-hala | فِي هٰذِهِ الْحَالَةِ | dans ce cas | expr | B1 | fī hādhihi l-ḥāla | - | هُوَ مَرِيضٌ؛ فِي هٰذِهِ الْحَالَةِ سَنَزُورُهُ. | Il est malade ; dans ce cas, nous lui rendrons visite.
 ar:liaison:bi-tariqa-ma | بِطَرِيقَةٍ مَا | d'une manière ou d'une autre | adv | B1 | bi-ṭarīqa mā | - | سَنَجِدُ حَلًّا بِطَرِيقَةٍ مَا. | Nous trouverons une solution d'une manière ou d'une autre.
 ar:liaison:la-shakk-anna | لَا شَكَّ أَنَّ | il n'y a aucun doute que | expr | B1 | lā shakk anna | - | لَا شَكَّ أَنَّ الْعِلْمَ نُورٌ. | Il n'y a aucun doute que la science est une lumière.
-ar:liaison:fima-ada | فِيمَا عَدَا | à part, hormis | prep | B1 | fīmā ʿadā | - | أَحْضَرَ كُلَّ شَيْءٍ فِيمَا عَدَا الْخُبْزِ. | Il a tout apporté, sauf le pain.
+ar:liaison:fima-ada | فِيمَا عَدَا | à part, hormis | prep | B1 | fīmā ʿadā | - | أَحْضَرَ كُلَّ شَيْءٍ فِيمَا عَدَا الْخُبْزَ. | Il a tout apporté, sauf le pain.
 ar:liaison:laysa-faqat-bal-ayda | لَيْسَ فَقَطْ بَلْ أَيْضًا | non seulement... mais aussi | expr | B1 | laysa faqaṭ bal ayḍā | - | هُوَ لَيْسَ فَقَطْ ذَكِيًّا بَلْ أَيْضًا مُتَوَاضِعًا. | Il n'est pas seulement intelligent, il est aussi modeste.
 ar:liaison:ayya-kana | أَيًّا كَانَ | quel qu'il soit, quoi que ce soit | expr | B1 | ayyā kāna | - | أَيًّا كَانَ الْجَوَابُ، قُلْ لِي الْحَقِيقَةَ. | Quelle que soit la réponse, dis-moi la vérité.
 ar:liaison:bi-shaklin-mutakarrir | بِشَكْلٍ مُتَكَرِّرٍ | fréquemment, de façon répétée | adv | B1 | bi-shaklin mutakarrir | - | يَزُورُنَا جَدِّي بِشَكْلٍ مُتَكَرِّرٍ. | Mon grand-père nous rend fréquemment visite.
@@ -477,7 +477,7 @@ ar:liaison:bi-junun | بِجُنُونٍ | frénétiquement, comme un fou | adv 
 ar:liaison:bi-shakl-hail | بِشَكْلٍ هَائِلٍ | énormément, de façon colossale | adv | B2 | bi-shakl hāʾil | - | نَمَتِ الْمَدِينَةُ بِشَكْلٍ هَائِلٍ. | La ville a énormément grandi.
 ar:liaison:bi-shakl-ghayr-laiq | بِشَكْلٍ غَيْرِ لَائِقٍ | de façon inconvenante | adv | B2 | bi-shakl ghayr lāʾiq | - | تَصَرَّفَ الضَّيْفُ بِشَكْلٍ غَيْرِ لَائِقٍ. | L'invité s'est comporté de façon inconvenante.
 ar:liaison:ila-hadd-maqul | إِلَى حَدٍّ مَعْقُولٍ | raisonnablement, dans une mesure raisonnable | adv | B2 | ilā ḥadd maʿqūl | - | الْأَسْعَارُ مُنَاسِبَةٌ إِلَى حَدٍّ مَعْقُولٍ. | Les prix sont acceptables, dans une mesure raisonnable.
-ar:liaison:bi-hidda | بِحِدَّةٍ | brusquement, sèchement | adv | B2 | bi-ḥidda | - | رَدَّ الْمُدِيرُ بِحِدَّةٍ عَلَى السُّؤَالِ. | Le directeur a répondu sèchement à la question.
+ar:liaison:bi-hidda | بِحِدَّةٍ | sèchement, vivement | adv | B2 | bi-ḥidda | - | رَدَّ الْمُدِيرُ بِحِدَّةٍ عَلَى السُّؤَالِ. | Le directeur a répondu sèchement à la question.
 ar:liaison:bi-shakl-ghayr-murih | بِشَكْلٍ غَيْرِ مُرِيحٍ | de façon inconfortable | adv | B2 | bi-shakl ghayr murīḥ | - | جَلَسَ الْمُسَافِرُ بِشَكْلٍ غَيْرِ مُرِيحٍ. | Le voyageur s'est assis de façon inconfortable.
 ar:liaison:bi-shakl-zahir | بِشَكْلٍ ظَاهِرٍ | visiblement, de façon visible | adv | B2 | bi-shakl ẓāhir | - | كَانَ الطِّفْلُ حَزِينًا بِشَكْلٍ ظَاهِرٍ. | L'enfant était visiblement triste.
 ar:liaison:bi-shakl-fazi | بِشَكْلٍ فَظِيعٍ | horriblement, de façon affreuse | adv | B2 | bi-shakl faẓīʿ | - | تَأَذَّى الْعَامِلُ بِشَكْلٍ فَظِيعٍ فِي الْحَادِثِ. | L'ouvrier a été horriblement blessé dans l'accident.
@@ -494,14 +494,14 @@ ar:liaison:mina-sh-shai-anna | مِنَ الشَّائِعِ أَنَّ | il est
 ar:liaison:mithaliyya | مِثَالِيًّا | idéalement | adv | B2 | mithāliyyā | - | مِثَالِيًّا، نَبْدَأُ الْعَمَلَ فِي الصَّبَاحِ. | Idéalement, nous commençons le travail le matin.
 ar:liaison:bi-shaklin-mutazayid | بِشَكْلٍ مُتَزَايِدٍ | de plus en plus | adv | B2 | bi-shaklin mutazāyid | - | يَزْدَادُ الطَّلَبُ بِشَكْلٍ مُتَزَايِدٍ. | La demande augmente de plus en plus.
 ar:liaison:lahziyya | لَحْظِيًّا | instantanément, sur-le-champ | adv | B2 | laḥẓiyyā | - | يَصِلُ الْخَبَرُ لَحْظِيًّا. | La nouvelle arrive instantanément.
-ar:liaison:bi-shaklin-afwi | بِشَكْلٍ عَفْوِيٍّ | de manière décontractée, spontanément | adv | B2 | bi-shaklin ʿafwī | - | تَحَدَّثْنَا بِشَكْلٍ عَفْوِيٍّ. | Nous avons parlé de manière décontractée.
+ar:liaison:bi-shaklin-afwi | بِشَكْلٍ عَفْوِيٍّ | spontanément, de manière décontractée | adv | B2 | bi-shaklin ʿafwī | - | تَحَدَّثْنَا بِشَكْلٍ عَفْوِيٍّ. | Nous avons parlé de façon spontanée.
 ar:liaison:bi-l-kamil | بِالْكَامِلِ | entièrement, en totalité | adv | B2 | bi-l-kāmil | - | قَرَأْتُ الْكِتَابَ بِالْكَامِلِ. | J'ai lu le livre en entier.
 ar:liaison:hawalay | حَوَالَيْ | à peu près, environ | adv | B2 | ḥawālay | - | وَصَلَ حَوَالَيْ عِشْرِينَ ضَيْفًا. | Une vingtaine d'invités sont arrivés.
-ar:liaison:khasisa | خَصِيصًا | spécifiquement, exprès pour | adv | B2 | khaṣīṣā | - | صَنَعَتْ أُمِّي هٰذِهِ الْحَلْوَى خَصِيصًا لَكَ. | Ma mère a fait ce gâteau spécialement pour toi.
+ar:liaison:khasisa | خَصِيصًا | spécifiquement, exprès pour | adv | B2 | khaṣīṣā | - | صَنَعَتْ أُمِّي هٰذِهِ الْحَلْوَى خَصِيصًا لَكَ. | Ma mère a préparé ce dessert spécialement pour toi.
 ar:liaison:mutaammida | مُتَعَمِّدًا | délibérément, de propos délibéré | adv | B2 | mutaʿammidā | - | أَخْطَأَ مُتَعَمِّدًا. | Il s'est trompé délibérément.
 ar:liaison:ala-ajal | عَلَى عَجَلٍ | précipitamment, à la hâte | adv | B2 | ʿalā ʿajal | - | غَادَرَ الْمُسَافِرُ الْفُنْدُقَ عَلَى عَجَلٍ. | Le voyageur a quitté l'hôtel précipitamment.
 ar:liaison:fi-l-maqam-al-awwal | فِي الْمَقَامِ الْأَوَّلِ | principalement, en premier lieu | adv | B2 | fī l-maqām al-awwal | - | يَعْتَمِدُ اقْتِصَادُنَا عَلَى الزِّرَاعَةِ فِي الْمَقَامِ الْأَوَّلِ. | Notre économie repose principalement sur l'agriculture.
-ar:liaison:bi-nazaq | بِنَزَقٍ | avec humeur, avec irritation | adv | B2 | bi-nazaq | - | رَدَّ عَلَيْنَا بِنَزَقٍ. | Il nous a répondu avec humeur.
+ar:liaison:bi-nazaq | بِنَزَقٍ | avec emportement, avec irritation | adv | B2 | bi-nazaq | - | رَدَّ عَلَيْنَا بِنَزَقٍ. | Il nous a répondu avec emportement.
 ar:liaison:bi-thaman-bahiz | بِثَمَنٍ بَاهِظٍ | chèrement, à grand prix | adv | B2 | bi-thaman bāhiẓ | - | نَالَ الشَّعْبُ حُرِّيَّتَهُ بِثَمَنٍ بَاهِظٍ. | Le peuple a obtenu sa liberté au prix fort.
 ar:liaison:bi-shakl-mudhhil | بِشَكْلٍ مُذْهِلٍ | de façon spectaculaire, stupéfiante | adv | B2 | bi-shakl mudhhil | - | اِرْتَفَعَتِ الْأَسْعَارُ بِشَكْلٍ مُذْهِلٍ. | Les prix ont augmenté de façon spectaculaire.
 ar:liaison:bi-shakl-faiq | بِشَكْلٍ فَائِقٍ | fantastiquement, de façon remarquable | adv | B2 | bi-shakl fāʾiq | - | عَزَفَ الْفَنَّانُ بِشَكْلٍ فَائِقٍ. | L'artiste a joué de façon fantastique.
@@ -609,7 +609,7 @@ ar:liaison:nahwa-s-sama | نَحْوَ السَّمَاءِ | vers le ciel | adv
 ar:liaison:ila-hadd-la-yutasawwar | إِلَى حَدٍّ لَا يُتَصَوَّرُ | de façon impensable | adv | C1 | ilā ḥadd lā yutaṣawwar | - | كَانَ الْمَشْهَدُ مُؤْلِمًا إِلَى حَدٍّ لَا يُتَصَوَّرُ. | La scène était douloureuse de façon impensable.
 ar:liaison:bi-hayawiyya | بِحَيَوِيَّةٍ | vigoureusement, avec vitalité | adv | C1 | bi-ḥayawiyya | - | تَحَرَّكَ الْأَطْفَالُ بِحَيَوِيَّةٍ فِي السَّاحَةِ. | Les enfants se sont agités avec vitalité dans la cour.
 ar:liaison:dun-kalima | دُونَ كَلِمَةٍ | sans un mot | adv | C1 | dūn kalima | - | غَادَرَ الْأَبُ الْغُرْفَةَ دُونَ كَلِمَةٍ. | Le père a quitté la pièce sans un mot.
-ar:liaison:ma-majra-an-nahr | مَعَ مَجْرَى النَّهْرِ | en aval, dans le sens du courant | adv | C1 | maʿ majrā an-nahr | - | سَارَ الْقَارِبُ مَعَ مَجْرَى النَّهْرِ. | La barque a avancé dans le sens du courant.
+ar:liaison:ma-majra-an-nahr | مَعَ مَجْرَى النَّهْرِ | dans le sens du courant, en aval | adv | C1 | maʿ majrā an-nahr | - | سَارَ الْقَارِبُ مَعَ مَجْرَى النَّهْرِ. | La barque a avancé dans le sens du courant.
 ar:liaison:ila-ash-shati | إِلَى الشَّاطِئِ | à terre, sur le rivage | adv | C1 | ilā ash-shāṭiʾ | - | وَصَلَ الصَّيَّادُونَ إِلَى الشَّاطِئِ سَالِمِينَ. | Les pêcheurs ont gagné le rivage sains et saufs.
 ar:liaison:qasra | قَسْرًا | de force, par contrainte | adv | C1 | qasrā | - | نُقِلَ السُّكَّانُ قَسْرًا مِنْ قُرَاهُمْ. | Les habitants ont été déplacés de force de leurs villages.
 ar:liaison:bi-harakiyya | بِحَرَكِيَّةٍ | dynamiquement, avec dynamisme | adv | C1 | bi-ḥarakiyya | - | يَعْمَلُ الْفَرِيقُ بِحَرَكِيَّةٍ عَالِيَةٍ. | L'équipe travaille avec beaucoup de dynamisme.
@@ -624,7 +624,7 @@ ar:liaison:bi-itqan | بِإِتْقَانٍ | avec soin, avec maîtrise | adv |
 ar:liaison:ila-ajal-ghayr-musamma | إِلَى أَجَلٍ غَيْرِ مُسَمًّى | indéfiniment, jusqu'à nouvel ordre | adv | C1 | ilā ajal ghayr musammā | - | أُجِّلَ الِاجْتِمَاعُ إِلَى أَجَلٍ غَيْرِ مُسَمًّى. | La réunion a été reportée jusqu'à nouvel ordre.
 ar:liaison:bi-fawda | بِفَوْضَى | de façon chaotique, dans le désordre | adv | C1 | bi-fawḍā | - | رُمِيَتِ الْمَلَابِسُ بِفَوْضَى فِي الْغُرْفَةِ. | Les vêtements ont été jetés en désordre dans la pièce.
 ar:liaison:bi-nasr-muazzar | بِنَصْرٍ مُؤَزَّرٍ | victorieusement, d'une victoire éclatante | adv | C1 | bi-naṣr muʾazzar | - | عَادَ الْجَيْشُ بِنَصْرٍ مُؤَزَّرٍ. | L'armée est rentrée victorieuse.
-ar:liaison:bi-la-muwaraba | بِلَا مُوَارَبَةٍ | crûment, sans détour | adv | C1 | bi-lā muwāraba | - | قَالَ لَنَا الْحَقِيقَةَ بِلَا مُوَارَبَةٍ. | Il nous a dit la vérité sans détour.
+ar:liaison:bi-la-muwaraba | بِلَا مُوَارَبَةٍ | sans détour, franchement | adv | C1 | bi-lā muwāraba | - | قَالَ لَنَا الْحَقِيقَةَ بِلَا مُوَارَبَةٍ. | Il nous a dit la vérité sans détour.
 ar:liaison:fanniyya | فَنِّيًّا | artistiquement | adv | C1 | fanniyyā | - | زُيِّنَ الْبَيْتُ فَنِّيًّا. | La maison a été décorée de façon artistique.
 ar:liaison:sathiyya | سَطْحِيًّا | superficiellement | adv | C1 | saṭḥiyyā | - | قَرَأْتُ التَّقْرِيرَ سَطْحِيًّا. | J'ai lu le rapport superficiellement.
 ar:liaison:jamaliyya | جَمَالِيًّا | esthétiquement | adv | C1 | jamāliyyā | - | رُتِّبَتِ الْحَدِيقَةُ جَمَالِيًّا. | Le jardin a été agencé de façon esthétique.
@@ -658,7 +658,7 @@ ar:liaison:kama-huw-mutawaqqa | كَمَا هُوَ مُتَوَقَّعٌ | com
 ar:liaison:jawhariyya | جَوْهَرِيًّا | fondamentalement | adv | C1 | jawhariyyā | - | يَخْتَلِفُ رَأْيِي عَنْ رَأْيِكَ جَوْهَرِيًّا. | Mon avis diffère fondamentalement du tien.
 ar:liaison:bi-shakl-mudaww | بِشَكْلٍ مُدَوٍّ | de façon retentissante | adv | C1 | bi-shakl mudaww | - | فَازَ الْفَرِيقُ الْوَطَنِيُّ بِشَكْلٍ مُدَوٍّ. | L'équipe nationale a gagné de façon retentissante.
 ar:liaison:bi-shakl-histiriyy | بِشَكْلٍ هِسْتِيرِيٍّ | de façon hystérique | adv | C1 | bi-shakl histīrī | - | ضَحِكَتِ الْفَتَاةُ بِشَكْلٍ هِسْتِيرِيٍّ. | La jeune fille a ri de façon hystérique.
-ar:liaison:bi-shakl-mughr | بِشَكْلٍ مُغْرٍ | de façon alléchante | adv | C1 | bi-shakl mughr | - | عُرِضَتِ الْحَلْوَى بِشَكْلٍ مُغْرٍ. | Les gâteaux étaient présentés de façon alléchante.
+ar:liaison:bi-shakl-mughr | بِشَكْلٍ مُغْرٍ | de façon alléchante | adv | C1 | bi-shakl mughr | - | عُرِضَتِ الْحَلْوَى بِشَكْلٍ مُغْرٍ. | Les sucreries étaient présentées de façon alléchante.
 ar:liaison:bi-mashaqqa | بِمَشَقَّةٍ | péniblement, avec peine | adv | C1 | bi-mashaqqa | - | صَعِدَ الْعَجُوزُ السُّلَّمَ بِمَشَقَّةٍ. | Le vieil homme a monté l'escalier péniblement.
 ar:liaison:barra | بَرًّا | par voie de terre | adv | C1 | barrā | - | سَافَرَ التُّجَّارُ بَرًّا إِلَى الشَّامِ. | Les marchands ont voyagé par voie de terre jusqu'au Cham.
 ar:liaison:bi-shakl-mutaqatti | بِشَكْلٍ مُتَقَطِّعٍ | par intermittence, sporadiquement | adv | C1 | bi-shakl mutaqaṭṭiʿ | - | هَطَلَتِ الْأَمْطَارُ بِشَكْلٍ مُتَقَطِّعٍ طَوَالَ الْأُسْبُوعِ. | La pluie est tombée par intermittence toute la semaine.
@@ -732,7 +732,7 @@ ar:liaison:bi-la-hawada | بِلَا هَوَادَةٍ | inexorablement, sans r
 ar:liaison:li-kull-wahid | لِكُلِّ وَاحِدٍ | chacun, par personne | adv | C2 | li-kull wāḥid | - | كَانَ ثَمَنُ التَّذْكِرَةِ دِينَارَيْنِ لِكُلِّ وَاحِدٍ. | Le billet coûtait deux dinars chacun.
 ar:liaison:taassufiyya | تَعَسُّفِيًّا | arbitrairement | adv | C2 | taʿassufiyyā | - | اُعْتُقِلَ الرَّجُلُ تَعَسُّفِيًّا. | L'homme a été arrêté arbitrairement.
 ar:liaison:ala-hadd-sawa | عَلَى حَدٍّ سَوَاءٍ | indifféremment, de la même façon | adv | C2 | ʿalā ḥadd sawāʾ | - | يُسْتَعْمَلُ اللَّفْظَانِ عَلَى حَدٍّ سَوَاءٍ. | Les deux termes s'emploient indifféremment.
-ar:liaison:bi-la-ana | بِلَا عَنَاءٍ | haut la main, sans peine | adv | C2 | bi-lā ʿanāʾ | - | فَازَ الْمُلَاكِمُ بِلَا عَنَاءٍ. | Le boxeur a gagné haut la main.
+ar:liaison:bi-la-ana | بِلَا عَنَاءٍ | sans peine, haut la main | adv | C2 | bi-lā ʿanāʾ | - | فَازَ الْمُلَاكِمُ بِلَا عَنَاءٍ. | Le boxeur a gagné haut la main.
 ar:liaison:bi-shakl-la-yanfasil | بِشَكْلٍ لَا يَنْفَصِلُ | inextricablement, de façon indissociable | adv | C2 | bi-shakl lā yanfaṣil | - | اِرْتَبَطَ مَصِيرُ الْأُسْرَتَيْنِ بِشَكْلٍ لَا يَنْفَصِلُ. | Le destin des deux familles est inextricablement lié.
 ar:liaison:aqib-dhalik | عَقِبَ ذٰلِكَ | dans la foulée, à la suite de cela | expr | C2 | ʿaqib dhālik | - | زَارَ الْوَزِيرُ الْمَدِينَةَ، وَعَقِبَ ذٰلِكَ سَافَرَ. | Le ministre a visité la ville, puis, dans la foulée, il est parti en voyage.
 ar:liaison:dun-jadwa | دُونَ جَدْوَى | en vain, sans résultat | expr | C2 | dūn jadwā | - | حَاوَلَ الْإِقْنَاعَ دُونَ جَدْوَى. | Il a essayé de convaincre en vain.

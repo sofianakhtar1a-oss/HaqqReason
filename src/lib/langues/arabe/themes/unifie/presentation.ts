@@ -83,7 +83,7 @@ ar:presentation:ifriqi | إِفْرِيقِيٌّ | africain | adj | A2 | ifrīq
 ar:presentation:asyawi | آسْيَوِيٌّ | asiatique | adj | A2 | āsyawī | آسْيَوِيَّةٌ · آسْيَوِيُّونَ | تُنْتِجُ الدُّوَلُ الْآسْيَوِيَّةُ كَثِيرًا مِنَ الْأَرُزِّ. | Les pays asiatiques produisent beaucoup de riz.
 ar:presentation:baritani | بَرِيطَانِيٌّ | britannique | adj | A2 | barīṭānī | بَرِيطَانِيَّةٌ · بَرِيطَانِيُّونَ | هُوَ ضَابِطٌ بَرِيطَانِيٌّ سَابِقٌ. | C'est un ancien officier britannique.
 ar:presentation:hulandi | هُولَنْدِيٌّ | néerlandais | adj | A2 | hūlandī | هُولَنْدِيَّةٌ · هُولَنْدِيُّونَ | اِشْتَرَيْتُ جُبْنًا هُولَنْدِيًّا. | J'ai acheté du fromage néerlandais.
-ar:presentation:ustrali | أُسْتُرَالِيٌّ | australien | adj | A2 | ustrālī | أُسْتُرَالِيَّةٌ · أُسْتُرَالِيُّونَ | يَعْمَلُ أَخِي مَعَ مُهَنْدِسٍ أُسْتُرَالِيٍّ. | Mon frère travaille avec un ingénieur australien.
+ar:presentation:ustrali | أُسْتُرَالِيٌّ | australien | adj | A2 | usturālī | أُسْتُرَالِيَّةٌ · أُسْتُرَالِيُّونَ | يَعْمَلُ أَخِي مَعَ مُهَنْدِسٍ أُسْتُرَالِيٍّ. | Mon frère travaille avec un ingénieur australien.
 ar:presentation:iskutlandi | اِسْكُتْلَنْدِيٌّ | écossais | adj | A2 | iskutlandī | اِسْكُتْلَنْدِيَّةٌ · اِسْكُتْلَنْدِيُّونَ | الْمُغَنِّي الْمَشْهُورُ اِسْكُتْلَنْدِيٌّ. | Le chanteur est écossais.
 ar:presentation:ayralandi | أَيْرَلَنْدِيٌّ | irlandais | adj | A2 | ayralandī | أَيْرَلَنْدِيَّةٌ · أَيْرَلَنْدِيُّونَ | جَارَتُنَا أَيْرَلَنْدِيَّةٌ وَتُحِبُّ الشَّايَ. | Notre voisine est irlandaise et aime le thé.
 ar:presentation:taarrafa | تَعَرَّفَ | faire la connaissance (de) | v | B1 | taʿarrafa | يَتَعَرَّفُ · تَعَرُّفٌ | تَعَرَّفْتُ عَلَى أَخِيكَ أَمْسِ. | J'ai fait la connaissance de ton frère hier.

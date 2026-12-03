@@ -1,0 +1,36 @@
+# adjectif de choses : pas de pluriel humain en -ūna
+ar:vetements:munaqqat | formes | مُنَقَّطَةٌ
+# adjectif de choses : pas de pluriel humain en -ūna
+ar:vetements:muzahhar | formes | مُزَهَّرَةٌ
+# adjectif de choses : pas de pluriel humain en -ūna
+ar:vetements:mansuj | formes | مَنْسُوجَةٌ
+# adjectif de choses : pas de pluriel humain en -ūna
+ar:vetements:khaki | formes | خَاكِيَّةٌ
+# قَفْطَانٌ s'écrit avec ط : qafṭān
+ar:vetements:qaftan | api | qafṭān
+# بُلُوزَةٌ : bulūza (damma sur le bāʾ)
+ar:vetements:bluza-qasira | api | bulūza qaṣīra
+# صَارِخٌ dit d'une couleur : pas de pluriel humain en -ūna
+ar:vetements:sarikh | formes | صَارِخَةٌ
+# ثَوْبًا = un vêtement (pas forcément une robe)
+ar:frequence:sabagha | exFr | La femme a teint le vêtement en bleu.
+# سَكَنِيٌّ qualifie des choses : pas de pluriel humain en -ūna
+ar:ville:sakani | formes | سَكَنِيَّةٌ
+# مَرْآبٌ : alif madda, donc marʾāb
+ar:frequence:marab | api | marʾāb
+# الْمُشَاةِ en fin de groupe : à la pause « mushāh » (comme jisr al-mushāh)
+ar:ville:mamarr-al-mushat | api | mamarr al-mushāh
+# الْمُشَاةِ en fin de groupe : à la pause « mushāh »
+ar:ville:mantiqa-lil-mushat | api | manṭiqa lil-mushāh
+# الْمُشَاةِ en fin de groupe : à la pause « mushāh »
+ar:ville:nafaq-al-mushat | api | nafaq al-mushāh
+# بَالُوعَةٌ a un wāw long : bālūʿa
+ar:ville:balua | api | bālūʿa
+# بَلَدِيٌّ qualifie des choses (conseil, service) : pas de pluriel humain en -ūna
+ar:ville:baladi | formes | بَلَدِيَّةٌ
+# l'exemple dit « notre déménagement » : le sens manquait dans le français
+ar:frequence:intiqal | fr | déplacement, passage ; déménagement
+# مَرْكَبٌ est un bateau (le véhicule terrestre se dit مَرْكَبَةٌ)
+ar:frequence:markab | fr | bateau, embarcation, navire
+# مِرْآةٌ : la translittération « mirʾāa » est fautive ; à la pause « mirʾāh »
+ar:voyage:miraa-khalfiyya | api | mirʾāh khalfiyya

@@ -1,0 +1,25 @@
+# alif de liaison non vocalisée : la voix doit lire اِقْتِبَاسًا
+ar:medias:iqtibas | exAr | وَضَعَ الْكَاتِبُ اِقْتِبَاسًا مِنَ الْقُرْآنِ فِي مَقَالِهِ.
+# « création de podcasts » n'est pas un sens de بُودْكَاسْت (le mot désigne l'émission)
+ar:medias:budkast-2 | fr | podcast
+# ضَبَطَ الْمِذْيَاعَ عَلَى = régler la radio sur (et non « se mettre à l'écoute »)
+ar:medias:dabata-al-midhya-ala | fr | régler la radio sur
+ar:medias:dabata-al-midhya-ala | exFr | Mon père a réglé la radio sur le journal d'information.
+# les harakat de إِنْتَرْنِتِ donnent « intarnit » : translittération alignée
+ar:medias:istifzaz-abra-al-intirnit | api | istifzāz ʿabra al-intarnit
+ar:medias:mustafizz-abra-al-intirnit | api | mustafizz ʿabra al-intarnit
+# صَفِير = sifflement d'abord ; « bip » seulement en second
+ar:medias:safir | fr | sifflement, bip
+ar:medias:safir | exFr | Nous avons entendu un bref sifflement de l'appareil.
+# adjectif de choses : pas de pluriel humain en -ūna
+ar:medias:ithari | formes | إِثَارِيَّةٌ
+ar:medias:mushawwiq | formes | مُشَوِّقَةٌ
+ar:frequence:sakhin | formes | سَاخِنَةٌ
+ar:frequence:jaff | formes | جَافَّةٌ
+# رِسَالَةٌ مُسَجَّلَةٌ = lettre recommandée ; « envoi avec accusé de réception » est une autre notion
+ar:medias:risala-musajjala | fr | lettre recommandée
+# أَعْمَالُ الْبِنَاءِ = travaux de construction (le bâtiment en général, pas seulement la maçonnerie)
+ar:metiers:amal-al-bina | fr | travaux de construction, bâtiment
+ar:metiers:amal-al-bina | exFr | Les travaux de construction demandent patience et précision.
+# « prier l'aube » n'est pas du français : il s'agit de la prière de l'aube
+ar:nature:shuruq-ash-shams | exFr | Nous nous réveillons avant le lever du soleil pour accomplir la prière de l'aube.

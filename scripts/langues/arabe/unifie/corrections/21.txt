@@ -1,0 +1,32 @@
+# « balafre » est une cicatrice au visage, pas une plaie profonde
+ar:sante:jurh-ghair | fr | entaille profonde, plaie profonde
+# الْخَمْر : boissons alcoolisées, pas seulement « vin »
+ar:sante:talayyuf-al-kabid | exFr | L'abus de boissons alcoolisées provoque une cirrhose du foie.
+# adjectif de choses : pas de pluriel humain en -ūna
+ar:frequence:nazari | formes | نَظَرِيَّةٌ
+# idem
+ar:frequence:ali | formes | آلِيَّةٌ
+# idem
+ar:frequence:taqni | formes | تَقْنِيَّةٌ
+# idem
+ar:sciences:ilmi | formes | عِلْمِيَّةٌ
+# كِيمْيَاءُ se lit kīmyāʾ (mim soukoun, puis yāʾ)
+ar:sciences:kimiya | api | kīmyāʾ
+# le diode n'est pas la LED (diode électroluminescente = دِيُود بَاعِثٌ لِلضَّوْءِ)
+ar:sciences:diyud | fr | diode
+# مَدَار = orbite, tropique ; « axe » est faux
+ar:frequence:madar | fr | orbite, tropique
+# تَهْيِئَةٌ : préparation, initialisation (d'un appareil, d'un disque)
+ar:sciences:tahyia | fr | préparation, initialisation, configuration
+# voyelles de إِلِكْتْرُونِيّ (le ت porte un soukoun) ; harakat de l'exemple alignées
+ar:sciences:fada-iliktruni | ar | فَضَاءٌ إِلِكْتْرُونِيٌّ
+ar:sciences:fada-iliktruni | exAr | يَقْضِي الشَّبَابُ وَقْتًا طَوِيلًا فِي الْفَضَاءِ الْإِلِكْتْرُونِيِّ.
+# idem
+ar:sciences:iliktruni | ar | إِلِكْتْرُونِيٌّ
+ar:sciences:iliktruni | exAr | أَدْفَعُ الْفَوَاتِيرَ بِطَرِيقَةٍ إِلِكْتْرُونِيَّةٍ.
+# idem
+ar:sciences:shariha-iliktruniyya | ar | شَرِيحَةٌ إِلِكْتْرُونِيَّةٌ
+ar:sciences:shariha-iliktruniyya | exAr | تَحْتَوِي الْبِطَاقَةُ عَلَى شَرِيحَةٍ إِلِكْتْرُونِيَّةٍ صَغِيرَةٍ.
+# idem : إِلِكْتْرُونٌ se lit iliktrūn
+ar:sciences:iliktrun | ar | إِلِكْتْرُونٌ
+ar:sciences:iliktrun | exAr | يَدُورُ الْإِلِكْتْرُونُ حَوْلَ النَّوَاةِ.

@@ -391,7 +391,7 @@
       },
       {
         "ar": "اِسْتَحَالَ",
-        "fr": "être impossible",
+        "fr": "se transformer, être impossible",
         "scheme": "اِسْتَفْعَلَ",
         "note": "devenir autre"
       },
@@ -1630,7 +1630,7 @@
       },
       {
         "ar": "خُسْرَانٌ",
-        "fr": "déchéance",
+        "fr": "perte, ruine",
         "scheme": "فُعْلَانٌ",
         "note": "la perte totale"
       }
@@ -1838,7 +1838,7 @@
       },
       {
         "ar": "دَارِسٌ",
-        "fr": "étudiant",
+        "fr": "celui qui étudie",
         "scheme": "فَاعِلٌ",
         "note": "celui qui étudie"
       },
@@ -5144,7 +5144,7 @@
       },
       {
         "ar": "جَمْعٌ",
-        "fr": "pluriel, foule, somme",
+        "fr": "rassemblement, foule, pluriel, somme",
         "scheme": "فَعْلٌ",
         "note": "le nom de l'action"
       },
@@ -5669,7 +5669,7 @@
       },
       {
         "ar": "جَنَّ",
-        "fr": "devenir fou, couvrir",
+        "fr": "couvrir, envelopper",
         "scheme": "فَعَلَ",
         "note": "le verbe de base"
       }
@@ -5798,7 +5798,7 @@
       },
       {
         "ar": "جَبَّلَ",
-        "fr": "pétrir",
+        "fr": "façonner, créer",
         "scheme": "فَعَّلَ",
         "note": "donner une forme"
       },
@@ -6678,7 +6678,7 @@
       },
       {
         "ar": "تَحْقِيقٌ",
-        "fr": "enquête, édition critique",
+        "fr": "vérification, enquête, édition critique",
         "scheme": "تَفْعِيلٌ",
         "note": "le nom de l'action de la forme II"
       },

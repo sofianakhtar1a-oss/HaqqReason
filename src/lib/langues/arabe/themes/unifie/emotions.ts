@@ -66,7 +66,7 @@ ar:frequence:adhasha | أَدْهَشَ | étonner | v | B1 | adhasha | يُدْ
 ar:frequence:aghdaba | أَغْضَبَ | mettre en colère | v | B1 | aghḍaba | يُغْضِبُ · إِغْضَابٌ | أَغْضَبَ الْوَلَدُ أَبَاهُ بِكَذِبِهِ. | Le garçon a mis son père en colère par son mensonge.
 ar:frequence:afraha | أَفْرَحَ | réjouir | v | B1 | afraḥa | يُفْرِحُ · إِفْرَاحٌ | أَفْرَحَنِي نَجَاحُ أَخِي. | Le succès de mon frère m'a réjoui.
 ar:emotions:qaliq | قَلِقٌ | inquiet | adj | B1 | qaliq | قَلِقَةٌ · قَلِقُونَ | الْأُمُّ قَلِقَةٌ عَلَى وَلَدِهَا. | La mère est inquiète pour son fils.
-ar:frequence:rida | رِضًا | satisfaction, consentement | n | B1 | riḍā | - | نَالَ الْوَلَدُ رِضَا أَبِيهِ. | Le garçon a obtenu la satisfaction de son père.
+ar:frequence:rida | رِضًا | satisfaction, consentement | n | B1 | riḍā | - | نَالَ الْوَلَدُ رِضَا أَبِيهِ. | Le garçon a obtenu l'approbation de son père.
 ar:frequence:hamm | هَمٌّ | souci, préoccupation | n | B1 | hamm | هُمُومٌ | زَالَ الْهَمُّ عَنْ قَلْبِهِ. | Le souci a quitté son cœur.
 ar:frequence:mutmainn | مُطْمَئِنٌّ | rassuré, serein | adj | B1 | muṭmaʾinn | مُطْمَئِنَّةٌ · مُطْمَئِنُّونَ | قَلْبِي مُطْمَئِنٌّ بَعْدَ سَمَاعِ الْخَبَرِ. | Mon cœur est apaisé après avoir entendu la nouvelle.
 ar:frequence:raja | رَجَاءٌ | espoir, requête | n | B1 | rajāʾ | - | لَا أَفْقِدُ الرَّجَاءَ فِي رَحْمَةِ اللّٰهِ. | Je ne perds pas l'espoir en la miséricorde de Dieu.
@@ -139,7 +139,7 @@ ar:frequence:yas | يَأْسٌ | désespoir | n | B2 | yaʾs | - | لَا تَ�
 ar:frequence:radin | رَاضٍ | satisfait | adj | B2 | rāḍin | رَاضِيَةٌ · رَاضُونَ | كَانَ الْأَبُ رَاضِيًا عَنْ أَوْلَادِهِ. | Le père était satisfait de ses enfants.
 ar:frequence:tafaala-etre | تَفَاءَلَ | être optimiste | v | B2 | tafāʾala | يَتَفَاءَلُ · تَفَاؤُلٌ | تَفَاءَلَ النَّاسُ بِقُدُومِ الرَّبِيعِ. | Les gens se sont montrés optimistes à l'arrivée du printemps.
 ar:frequence:masrur | مَسْرُورٌ | ravi | adj | B2 | masrūr | مَسْرُورَةٌ · مَسْرُورُونَ | كَانَتْ أُمِّي مَسْرُورَةً بِزِيَارَتِكُمْ. | Ma mère était ravie de votre visite.
-ar:frequence:umniya | أُمْنِيَّةٌ | souhait | n | B2 | umniya | أَمَانِيُّ | أُمْنِيَّتِي أَنْ أَزُورَ مَكَّةَ. | Mon souhait est de visiter La Mecque.
+ar:frequence:umniya | أُمْنِيَّةٌ | souhait | n | B2 | umniyya | أَمَانِيُّ | أُمْنِيَّتِي أَنْ أَزُورَ مَكَّةَ. | Mon souhait est de visiter La Mecque.
 ar:frequence:taajjaba | تَعَجَّبَ | s'étonner | v | B2 | taʿajjaba | يَتَعَجَّبُ · تَعَجُّبٌ | تَعَجَّبَ الْمُعَلِّمُ مِنْ ذَكَاءِ الطِّفْلِ. | Le maître s'est étonné de l'intelligence de l'enfant.
 ar:frequence:khashiya | خَشِيَ | craindre | v | B2 | khashiya | يَخْشَى · خَشْيَةٌ | خَشِيَ الْوَلَدُ الظَّلَامَ فِي اللَّيْلِ. | Le garçon a eu peur de l'obscurité la nuit.
 ar:frequence:tatallu | تَطَلُّعٌ | aspiration | n | B2 | taṭalluʿ | تَطَلُّعَاتٌ | لِكُلِّ إِنْسَانٍ تَطَلُّعٌ إِلَى مُسْتَقْبَلٍ أَفْضَلَ. | Chaque être humain aspire à un avenir meilleur.
@@ -236,7 +236,7 @@ ar:frequence:hanna | حَنَّ | languir, aspirer à | v | C1 | ḥanna | يَ�
 ar:frequence:ibtahaja | اِبْتَهَجَ | se réjouir | v | C1 | ibtahaja | يَبْتَهِجُ · اِبْتِهَاجٌ | اِبْتَهَجَ الْأَطْفَالُ بِالْعِيدِ كَثِيرًا. | Les enfants se sont beaucoup réjouis de la fête.
 ar:frequence:istaghraba | اِسْتَغْرَبَ | s'étonner | v | C1 | istaghraba | يَسْتَغْرِبُ · اِسْتِغْرَابٌ | اِسْتَغْرَبَ الْجَمِيعُ تَأَخُّرَهُ عَنِ الْمَوْعِدِ. | Tous se sont étonnés de son retard au rendez-vous.
 ar:frequence:infaala | اِنْفَعَلَ | s'émouvoir, s'énerver | v | C1 | infaʿala | يَنْفَعِلُ · اِنْفِعَالٌ | اِنْفَعَلَ الْمُدِيرُ وَصَرَخَ فِي وَجْهِي. | Le directeur s'est énervé et m'a crié dessus.
-ar:frequence:hamasa-enthousiasme | حَمَاسَةٌ | enthousiasme, héroïsme | n | C1 | ḥamāsa | - | تَكَلَّمَ الْمُدَرِّبُ بِحَمَاسَةٍ أَمَامَ اللَّاعِبِينَ. | L'entraîneur a parlé avec enthousiasme devant les joueurs.
+ar:frequence:hamasa-enthousiasme | حَمَاسَةٌ | enthousiasme, ardeur | n | C1 | ḥamāsa | - | تَكَلَّمَ الْمُدَرِّبُ بِحَمَاسَةٍ أَمَامَ اللَّاعِبِينَ. | L'entraîneur a parlé avec enthousiasme devant les joueurs.
 ar:frequence:hajr | هَجْرٌ | abandon, séparation | n | C1 | hajr | - | هَجْرُ الصَّدِيقِ يُؤْلِمُ الْقَلْبَ. | L'abandon d'un ami fait mal au cœur.
 ar:frequence:sakhit | سَاخِطٌ | mécontent ; indigné | adj | C1 | sākhiṭ | سَاخِطَةٌ · سَاخِطُونَ | عَادَ الْمُوَظَّفُ سَاخِطًا مِنْ قَرَارِ الْمُدِيرِ. | L'employé est rentré mécontent de la décision du directeur.
 ar:frequence:shaqiyy | شَقِيٌّ | malheureux, infortuné | adj | C1 | shaqī | شَقِيَّةٌ · أَشْقِيَاءُ | عَاشَ الرَّجُلُ شَقِيًّا بَعْدَ أَنْ فَقَدَ أَهْلَهُ. | L'homme a vécu malheureux après avoir perdu sa famille.
@@ -265,7 +265,7 @@ ar:emotions:khamil | خَامِلٌ | apathique, indolent ; inerte (gaz, substan
 ar:emotions:ihtiqar | اِحْتِقَارٌ | mépris | n | C1 | iḥtiqār | - | نَظَرَ إِلَيْهِ بِاِحْتِقَارٍ. | Il l'a regardé avec mépris.
 ar:emotions:kabata | كَبَتَ | refouler, réprimer | v | C1 | kabata | يَكْبِتُ · كَبْتٌ | كَبَتَ غَضَبَهُ وَلَمْ يَتَكَلَّمْ. | Il a réprimé sa colère et n'a pas parlé.
 ar:emotions:mufji | مُفْجِعٌ | déchirant, tragique | adj | C1 | mufjiʿ | مُفْجِعَةٌ · مُفْجِعُونَ | وَقَعَ حَادِثٌ مُفْجِعٌ عَلَى الطَّرِيقِ السَّرِيعِ. | Un accident tragique est survenu sur l'autoroute.
-ar:emotions:muana | مُعَانَاةٌ | souffrance, calvaire | n | C1 | muʿāna | - | عَاشَ الْمَرِيضُ سَنَوَاتٍ مِنَ الْمُعَانَاةِ. | Le malade a vécu des années de souffrance.
+ar:emotions:muana | مُعَانَاةٌ | souffrance, calvaire | n | C1 | muʿānāh | - | عَاشَ الْمَرِيضُ سَنَوَاتٍ مِنَ الْمُعَانَاةِ. | Le malade a vécu des années de souffrance.
 ar:emotions:uqdat-an-naqs | عُقْدَةُ النَّقْصِ | complexe d'infériorité | n | C1 | ʿuqdat an-naqṣ | - | يُعَانِي مِنْ عُقْدَةِ النَّقْصِ مُنْذُ طُفُولَتِهِ. | Il souffre d'un complexe d'infériorité depuis son enfance.
 ar:emotions:asa | أَسًى | affliction, désolation | n | C1 | asā | - | عَمَّ الْأَسَى الْبَلَدَ بَعْدَ الزَّلْزَالِ. | L'affliction a gagné le pays après le séisme.
 ar:emotions:intiqam | اِنْتِقَامٌ | vengeance ; représailles | n | C1 | intiqām | - | تَرَكَ الِانْتِقَامَ وَاخْتَارَ الْعَفْوَ. | Il a renoncé à la vengeance et a choisi le pardon.
@@ -381,7 +381,7 @@ ar:emotions:hayajan | هَيَجَانٌ | agitation, effervescence | n | C2 | h
 ar:emotions:ghill | غِلٌّ | rancune, rancœur | n | C2 | ghill | - | لَمْ يَكُنْ فِي قَلْبِهِ غِلٌّ لِأَحَدٍ. | Il n'y avait dans son cœur aucune rancœur envers personne.
 ar:emotions:itra | إِطْرَاءٌ | adulation, éloges excessifs | n | C2 | iṭrāʾ | - | أَسْرَفَ الْخُطَبَاءُ فِي إِطْرَاءِ الْحَاكِمِ. | Les orateurs se sont répandus en éloges excessifs envers le dirigeant.
 ar:emotions:tathir-nafsi | تَطْهِيرٌ نَفْسِيٌّ | catharsis, purification des émotions | n | C2 | taṭhīr nafsī | - | يُحْدِثُ الْبُكَاءُ تَطْهِيرًا نَفْسِيًّا عِنْدَ الْمُشَاهِدِ. | Les larmes provoquent une catharsis chez le spectateur.
-ar:emotions:tathiri | تَطْهِيرِيٌّ | cathartique, purificateur | adj | C2 | taṭhīrī | تَطْهِيرِيَّةٌ · تَطْهِيرِيُّونَ | كَانَ الْبُكَاءُ تَجْرِبَةً تَطْهِيرِيَّةً لَهَا. | Pleurer a été pour elle une expérience cathartique.
+ar:emotions:tathiri | تَطْهِيرِيٌّ | cathartique, purificateur | adj | C2 | taṭhīrī | تَطْهِيرِيَّةٌ | كَانَ الْبُكَاءُ تَجْرِبَةً تَطْهِيرِيَّةً لَهَا. | Pleurer a été pour elle une expérience cathartique.
 ar:emotions:fi-nawbat-ghadab | فِي نَوْبَةِ غَضَبٍ | dans un accès de colère | expr | C2 | fī nawbat ghaḍab | - | اِنْصَرَفَ فِي نَوْبَةِ غَضَبٍ. | Il est parti dans un accès de colère.
 ar:emotions:diq | ضِيقٌ | malaise, gêne, oppression | n | C2 | ḍīq | - | شَعَرْتُ بِضِيقٍ فِي صَدْرِي أَمَامَ الْغُرَبَاءِ. | J'ai ressenti un malaise devant les inconnus.
 ar:emotions:fayd | فَيْضٌ | effusion, déferlement, flot | n | C2 | fayḍ | - | رَأَيْنَا فَيْضًا مِنَ الْمَشَاعِرِ فِي الْجَنَازَةِ. | Nous avons vu un déferlement d'émotion aux funérailles.

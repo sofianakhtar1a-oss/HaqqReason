@@ -38,13 +38,13 @@ ar:frequence:taqalid | تَقَالِيدُ | traditions | n | B1 | taqālīd | 
 ar:frequence:sayf | سَيْفٌ | épée | n | B1 | sayf | سُيُوفٌ · أَسْيَافٌ | عَلَّقَ الْفَارِسُ سَيْفَهُ عَلَى الْجِدَارِ. | Le cavalier a accroché son épée au mur.
 ar:frequence:nahda | نَهْضَةٌ | renaissance, essor | n | B1 | nahḍa | نَهَضَاتٌ | شَهِدَتِ الْبِلَادُ نَهْضَةً عِلْمِيَّةً كَبِيرَةً. | Le pays a connu un grand essor scientifique.
 ar:histoire:nasakha | نَسَخَ | copier (à la main) | v | B1 | nasakha | يَنْسَخُ · نَسْخٌ | نَسَخَ الْوَرَّاقُ الْكِتَابَ بِيَدِهِ. | Le copiste a copié le livre de sa main.
-ar:histoire:hijri | هِجْرِيٌّ | de l'Hégire, hégirien | adj | B1 | hijrī | هِجْرِيَّةٌ · هِجْرِيُّونَ | نَحْنُ فِي الْعَامِ الْهِجْرِيِّ الْجَدِيدِ. | Nous sommes dans la nouvelle année hégirienne.
+ar:histoire:hijri | هِجْرِيٌّ | de l'Hégire, hégirien | adj | B1 | hijrī | هِجْرِيَّةٌ | نَحْنُ فِي الْعَامِ الْهِجْرِيِّ الْجَدِيدِ. | Nous sommes dans la nouvelle année hégirienne.
 ar:histoire:taqwim | تَقْوِيمٌ | calendrier ; almanach | n | B1 | taqwīm | تَقَاوِيمُ | التَّقْوِيمُ الْهِجْرِيُّ يَعْتَمِدُ عَلَى الْقَمَرِ. | Le calendrier hégirien repose sur la lune.
 ar:histoire:muarrikh | مُؤَرِّخٌ | historien | n | B1 | muʾarrikh | مُؤَرِّخُونَ | كَتَبَ الْمُؤَرِّخُ عَنْ فَتْحِ الْمَدِينَةِ. | L'historien a écrit sur la conquête de la ville.
 ar:histoire:makhtut | مَخْطُوطٌ | manuscrit | n | B1 | makhṭūṭ | مَخْطُوطَاتٌ | يَحْفَظُ الْمُتْحَفُ مَخْطُوطًا قَدِيمًا. | Le musée conserve un manuscrit ancien.
 ar:histoire:imbaratur | إِمْبَرَاطُورٌ | empereur | n | B1 | imbarāṭūr | أَبَاطِرَةٌ | كَانَ الْإِمْبَرَاطُورُ يَحْكُمُ بِلَادًا وَاسِعَةً. | L'empereur gouvernait un vaste pays.
 ar:histoire:atlal | أَطْلَالٌ | ruines, vestiges | n | B1 | aṭlāl | - | زُرْنَا أَطْلَالَ مَدِينَةٍ قَدِيمَةٍ. | Nous avons visité les ruines d'une ville ancienne.
-ar:histoire:taqlidi | تَقْلِيدِيٌّ | traditionnel | adj | B1 | taqlīdī | تَقْلِيدِيَّةٌ · تَقْلِيدِيُّونَ | يَلْبَسُ الْجَدُّ ثَوْبًا تَقْلِيدِيًّا فِي الْعِيدِ. | Le grand-père porte une tenue traditionnelle le jour de l'Aïd.
+ar:histoire:taqlidi | تَقْلِيدِيٌّ | traditionnel | adj | B1 | taqlīdī | تَقْلِيدِيَّةٌ | يَلْبَسُ الْجَدُّ ثَوْبًا تَقْلِيدِيًّا فِي الْعِيدِ. | Le grand-père porte une tenue traditionnelle le jour de l'Aïd.
 ar:histoire:mustamara | مُسْتَعْمَرَةٌ | colonie | n | B1 | mustaʿmara | مُسْتَعْمَرَاتٌ | كَانَتْ هٰذِهِ الْجَزِيرَةُ مُسْتَعْمَرَةً قَدِيمَةً. | Cette île était une ancienne colonie.
 ar:histoire:al-usur-al-wusta | الْعُصُورُ الْوُسْطَى | Moyen Âge | n | B1 | al-ʿuṣūr al-wusṭā | - | بُنِيَتْ هٰذِهِ الْقَلْعَةُ فِي الْعُصُورِ الْوُسْطَى. | Ce château a été construit au Moyen Âge.
 ar:histoire:harb-alamiyya | حَرْبٌ عَالَمِيَّةٌ | guerre mondiale | n | B1 | ḥarb ʿālamiyya | حُرُوبٌ عَالَمِيَّةٌ | قَتَلَتِ الْحَرْبُ الْعَالَمِيَّةُ الْأُولَى مَلَايِينَ الْبَشَرِ. | La Première Guerre mondiale a tué des millions d'êtres humains.
@@ -131,7 +131,7 @@ ar:frequence:arrakha | أَرَّخَ | dater, écrire l'histoire | v | C1 | arr
 ar:frequence:sulala | سُلَالَةٌ | lignée, dynastie | n | C1 | sulāla | سُلَالَاتٌ | هٰذَا الْحِصَانُ مِنْ سُلَالَةٍ أَصِيلَةٍ. | Ce cheval est de lignée pure.
 ar:frequence:khandaq | خَنْدَقٌ | tranchée, fossé ; douves | n | C1 | khandaq | خَنَادِقُ | حَفَرَ الصَّحَابَةُ خَنْدَقًا حَوْلَ الْمَدِينَةِ. | Les Compagnons ont creusé une tranchée autour de la ville.
 ar:histoire:taqs-ubur | طَقْسُ عُبُورٍ | rite de passage | n | C1 | ṭaqs ʿubūr | طُقُوسُ عُبُورٍ | فِي بَعْضِ الْقَبَائِلِ طَقْسُ عُبُورٍ لِلشَّبَابِ. | Dans certaines tribus, il existe un rite de passage pour les jeunes.
-ar:histoire:istimari | اِسْتِعْمَارِيٌّ | colonial | adj | C1 | istiʿmārī | اِسْتِعْمَارِيَّةٌ · اِسْتِعْمَارِيُّونَ | قَاوَمَ الْأَهَالِي الْحُكْمَ الِاسْتِعْمَارِيَّ. | Les habitants ont résisté à la domination coloniale.
+ar:histoire:istimari | اِسْتِعْمَارِيٌّ | colonial | adj | C1 | istiʿmārī | اِسْتِعْمَارِيَّةٌ | قَاوَمَ الْأَهَالِي الْحُكْمَ الِاسْتِعْمَارِيَّ. | Les habitants ont résisté à la domination coloniale.
 ar:histoire:hamla-salibiyya | حَمْلَةٌ صَلِيبِيَّةٌ | croisade | n | C1 | ḥamla ṣalībiyya | حَمَلَاتٌ صَلِيبِيَّةٌ | خَرَجَتْ حَمْلَةٌ صَلِيبِيَّةٌ مِنْ أُورُوبَّا إِلَى الشَّرْقِ. | Une croisade est partie d'Europe vers l'Orient.
 ar:histoire:ilm-al-ansab | عِلْمُ الْأَنْسَابِ | généalogie | n | C1 | ʿilm al-ansāb | - | اِهْتَمَّ الْعَرَبُ بِعِلْمِ الْأَنْسَابِ. | Les Arabes se sont intéressés à la généalogie.
 ar:histoire:tijarat-at-tawabil | تِجَارَةُ التَّوَابِلِ | commerce des épices | n | C1 | tijārat at-tawābil | - | اِزْدَهَرَتْ تِجَارَةُ التَّوَابِلِ فِي الْمَوَانِئِ الْعَرَبِيَّةِ. | Le commerce des épices a prospéré dans les ports arabes.
@@ -195,7 +195,7 @@ ar:histoire:asturlab | أَسْطُرْلَابٌ | astrolabe | n | C2 | asṭur
 ar:histoire:qinn | قِنٌّ | serf, esclave de naissance | n | C2 | qinn | أَقْنَانٌ | كَانَ الْقِنُّ يَعْمَلُ فِي أَرْضِ السَّيِّدِ. | Le serf travaillait sur la terre du seigneur.
 ar:histoire:nasl-sahm | نَصْلُ سَهْمٍ | pointe de flèche | n | C2 | naṣl sahm | نِصَالُ سِهَامٍ | عَثَرَ الْأَثَرِيُّونَ عَلَى نَصْلِ سَهْمٍ حَجَرِيٍّ. | Les archéologues ont trouvé une pointe de flèche en pierre.
 ar:histoire:tabut | تَابُوتٌ | cercueil, sarcophage | n | C2 | tābūt | تَوَابِيتُ | وُضِعَتِ الْمُومِيَاءُ فِي تَابُوتٍ حَجَرِيٍّ. | La momie a été placée dans un sarcophage de pierre.
-ar:histoire:iqtai | إِقْطَاعِيٌّ | féodal | adj | C2 | iqṭāʿī | إِقْطَاعِيَّةٌ · إِقْطَاعِيُّونَ | كَانَ النِّظَامُ الْإِقْطَاعِيُّ سَائِدًا فِي أُورُوبَّا. | Le système féodal dominait en Europe.
+ar:histoire:iqtai | إِقْطَاعِيٌّ | féodal | adj | C2 | iqṭāʿī | إِقْطَاعِيَّةٌ | كَانَ النِّظَامُ الْإِقْطَاعِيُّ سَائِدًا فِي أُورُوبَّا. | Le système féodal dominait en Europe.
 ar:histoire:tadwin-at-tarikh | تَدْوِينُ التَّارِيخِ | historiographie, écriture de l'histoire | n | C2 | tadwīn at-tārīkh | - | اِزْدَهَرَ تَدْوِينُ التَّارِيخِ فِي الْعَصْرِ الْعَبَّاسِيِّ. | L'historiographie a prospéré à l'époque abbasside.
 ar:histoire:sahib-as-sumuww | صَاحِبُ السُّمُوِّ | Son Altesse ; altesse | n | C2 | ṣāḥib as-sumuww | - | حَضَرَ صَاحِبُ السُّمُوِّ الْأَمِيرُ الْحَفْلَ. | Son Altesse le prince a assisté à la cérémonie.
 ar:histoire:istishraq | اِسْتِشْرَاقٌ | orientalisme | n | C2 | istishrāq | - | اِنْتَقَدَ الْبَاحِثُونَ الِاسْتِشْرَاقَ التَّقْلِيدِيَّ. | Les chercheurs ont critiqué l'orientalisme traditionnel.

@@ -1,0 +1,19 @@
+# translittération : الْمِهْنِيَّةِ se lit mihniyya, pas mihaniyya
+ar:travail:bina-al-alaqat-al-mihaniyya | api | bināʾ al-ʿalāqāt al-mihniyya
+# l'arabe dit « j'ai envoyé une copie du message au directeur » ; « mettre en copie » seul ne rend pas le texte
+ar:travail:arsala-nuskhatan | exFr | J'ai envoyé une copie du message au directeur.
+# عَمَلٌ إِضَافِيٌّ désigne d'abord le travail supplémentaire, les heures supplémentaires
+ar:travail:amal-idafiyy | fr | travail supplémentaire, heures supplémentaires, activité d'appoint
+# عَرْضٌ تَرْوِيجِيٌّ est l'offre promotionnelle, pas l'argumentaire de vente
+ar:travail:ard-tarwijiyy | fr | offre promotionnelle, présentation commerciale
+ar:travail:ard-tarwijiyy | exFr | Le vendeur m'a convaincu avec son offre promotionnelle.
+# « hors service » évoque une panne ; خَارِجَ الدَّوَامِ = hors des heures de travail
+ar:travail:kharija-ad-dawam | fr | hors des heures de travail, qui n'est pas de service
+# le syndicat se dit نَقَابَةٌ (naqāba), pas نِقَابَةٌ
+ar:travail:ittifaqiyya-jamaiyya | exAr | وَقَّعَتِ النَّقَابَةُ اتِّفَاقِيَّةً جَمَاعِيَّةً مَعَ الشَّرِكَةِ.
+# la forme standard est مُشْكِلَةٌ (mushkila), comme dans les autres fiches
+ar:frequence:amkana | exAr | يُمْكِنُ حَلُّ الْمُشْكِلَةِ.
+# أَرْهَبَ est un verbe littéraire rare, pas du niveau A1
+ar:frequence:arhaba | niveau | C1
+# « a réagi avec l'orateur » est incorrect ; تَفَاعَلَ مَعَ = interagir avec
+ar:frequence:tafaala | exFr | Le public a interagi avec l'orateur.
