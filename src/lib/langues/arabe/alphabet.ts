@@ -400,7 +400,7 @@ export const LETTRES: Lettre[] = [
     makhraj: "langue-bout-incisives-bas",
     sifat: ["hams", "rakhawa", "istila", "itbaq", "safir"],
     commeEn: "Un « s » lourd, la bouche creusée, comme dans « sol » dit d'une voix grave.",
-    geste: ["Place la langue comme pour le sīn, le bout près des incisives du bas.", "Creuse-la en cuillère : son dos se lève vers le palais.", "Souffle sans vibration ; la voyelle qui suit sonne sombre (ṣa ≈ « so »)."],
+    geste: ["Place la langue comme pour le sīn, le bout près des incisives du bas.", "Creuse-la en cuillère : son dos se lève vers le palais.", "Souffle sans vibration ; la voyelle qui suit sonne pleine et sombre, comme le « a » de « pâte », sans devenir « o »."],
     conseil: "Tout est dans la voyelle : après ص, la fatha s'assombrit. صَيْفٌ (été) et سَيْفٌ (épée) ne diffèrent que par cette lourdeur.",
     exemples: [
       { ar: "صَلَاةٌ", translit: "ṣalāh", fr: "prière" },
@@ -441,7 +441,7 @@ export const LETTRES: Lettre[] = [
     solaire: true,
     makhraj: "langue-bout-incisives-racine",
     sifat: ["jahr", "shidda", "istila", "itbaq", "qalqala"],
-    commeEn: "Un « t » lourd, la voyelle assombrie : ṭa ≈ « to ».",
+    commeEn: "Un « t » lourd, sans souffle ; la voyelle sonne pleine, comme le « a » de « pâte » (jamais « to »).",
     geste: ["Pose le bout de la langue contre la racine des incisives du haut, comme pour le tāʾ.", "Plaque le dos de la langue contre le palais : la langue fait couvercle.", "Relâche d'un coup ; la voyelle qui suit sonne pleine et sombre."],
     conseil: "Le jumeau lourd du tāʾ (ت) : طِينٌ (argile) et تِينٌ (figues). Dans la récitation, il fait partie des lettres voisées et rebondit avec un soukoun.",
     exemples: [
@@ -546,7 +546,7 @@ export const LETTRES: Lettre[] = [
     makhraj: "langue-luette",
     sifat: ["jahr", "shidda", "istila", "infitah", "qalqala"],
     commeEn: "Un « k » tout au fond, contre la luette.",
-    geste: ["Colle le tout fond de la langue contre la luette, plus loin que pour le kāf.", "Ferme complètement le passage.", "Relâche : un son sourd, profond ; la voyelle s'assombrit (qa ≈ « qo »)."],
+    geste: ["Colle le tout fond de la langue contre la luette, plus loin que pour le kāf.", "Ferme complètement le passage.", "Relâche : un son profond ; la voyelle sonne pleine, comme le « a » de « pâte » (jamais « qo »)."],
     conseil: "Recule-le autant que possible : قَلْبٌ (cœur) n'est pas كَلْبٌ (chien) ! Dans la récitation, il compte parmi les lettres voisées et rebondit avec un soukoun.",
     exemples: [
       { ar: "قَلَمٌ", translit: "qalam", fr: "stylo, calame" },
@@ -708,7 +708,7 @@ export const LETTRES: Lettre[] = [
     solaire: false,
     makhraj: "gorge-fond",
     sifat: ["jahr", "shidda", "istifal", "infitah"],
-    commeEn: "Le petit arrêt de la gorge dans « oh ! oh ! », ou au début de « Ah ! » dit d'un coup sec.",
+    commeEn: "Le petit arrêt de la gorge entre les deux « a » de « Ah ! Ah ! », ou au début de « Ah ! » dit d'un coup sec.",
     geste: ["Ferme net les cordes vocales, tout au fond de la gorge.", "Arrête l'air un instant.", "Relâche d'un coup sur la voyelle."],
     conseil: "Ce n'est pas une voyelle mais une vraie consonne, qui s'écrit sur un support : أ إ (alif), ؤ (wāw), ئ (yāʾ sans points), ou seule (ء). Ne l'oublie pas en milieu de mot : سَأَلَ (demander) n'est pas سَعَلَ (tousser).",
     exemples: [
@@ -752,7 +752,7 @@ export type Signe = {
 };
 
 export const SIGNES: Signe[] = [
-  { id: "fatha", montre: "بَ", nom: "فَتْحَةٌ", nomLatin: "fatha", son: "« a » bref", explication: "Un petit trait oblique au-dessus de la lettre : on prononce la lettre suivie d'un « a » bref. Après une lettre lourde (ص ض ط ظ ق خ غ), ce « a » s'assombrit vers « o ».", exemples: [{ ar: "كَتَبَ", translit: "kataba", fr: "il a écrit" }, { ar: "جَلَسَ", translit: "jalasa", fr: "il s'est assis" }] },
+  { id: "fatha", montre: "بَ", nom: "فَتْحَةٌ", nomLatin: "fatha", son: "« a » bref", explication: "Un petit trait oblique au-dessus de la lettre : on prononce la lettre suivie d'un « a » bref. Après une lettre lourde (خ ص ض غ ط ق ظ), ce « a » devient plein et sombre, comme dans « pâte », sans jamais devenir « o » ; le rāʾ et le lām du nom d'Allah peuvent aussi l'épaissir.", exemples: [{ ar: "كَتَبَ", translit: "kataba", fr: "il a écrit" }, { ar: "جَلَسَ", translit: "jalasa", fr: "il s'est assis" }] },
   { id: "kasra", montre: "بِ", nom: "كَسْرَةٌ", nomLatin: "kasra", son: "« i » bref", explication: "Un petit trait oblique sous la lettre : on prononce la lettre suivie d'un « i » bref.", exemples: [{ ar: "بِنْتٌ", translit: "bint", fr: "fille" }, { ar: "مِنْ", translit: "min", fr: "de, depuis" }] },
   { id: "damma", montre: "بُ", nom: "ضَمَّةٌ", nomLatin: "ḍamma", son: "« ou » bref", explication: "Un petit wāw au-dessus de la lettre : on prononce la lettre suivie d'un « ou » bref, les lèvres arrondies.", exemples: [{ ar: "كُتُبٌ", translit: "kutub", fr: "livres" }, { ar: "قُلْ", translit: "qul", fr: "dis !" }] },
   { id: "soukoun", montre: "بْ", nom: "سُكُونٌ", nomLatin: "sukūn", son: "pas de voyelle", explication: "Un petit rond au-dessus de la lettre : la lettre se prononce seule, sans voyelle, et ferme la syllabe d'avant. Les lettres ق ط ب ج د y rebondissent (qalqala).", exemples: [{ ar: "بَيْتٌ", translit: "bayt", fr: "maison" }, { ar: "مَسْجِدٌ", translit: "masjid", fr: "mosquée" }] },

@@ -360,6 +360,17 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
   assert.equal(dansParcours.size, 29, "le parcours couvre toutes les lettres");
   assert.ok(SIGNES.length >= 12 && PAIRES.length >= 10);
   ok("alphabet : 29 lettres, chacune avec son geste, ses formes et ses mots ; le parcours les couvre toutes");
+  // Prononcer juste : chaque lettre a son poids, son son seul (أَقْ), ses voyelles, ses erreurs et une astuce.
+  const { BIEN_PRONONCER } = await import("../src/lib/langues/arabe/prononcer");
+  for (const l of LETTRES) {
+    const p = BIEN_PRONONCER[l.id];
+    assert.ok(p && p.erreurs.length >= 2 && p.astuce.length > 20, `prononcer : ${l.id}`);
+    if (l.id !== "alif") assert.ok(p.voyelles, `voyelles : ${l.id}`);
+    if (l.id !== "alif" && l.id !== "hamza") assert.equal(p.sonSeul, `أَ${l.lettre}ْ`.normalize("NFC"), `son seul : ${l.id}`);
+    const lourde = l.sifat.includes("istila");
+    if (p.poids !== "variable") assert.equal(p.poids, lourde ? "lourde" : "legere", `poids : ${l.id}`);
+  }
+  ok("prononcer juste : 29 lettres, leur son seul, leurs voyelles, les erreurs à éviter et une astuce");
 }
 
 /* ---------- Dictionnaire personnel ---------- */

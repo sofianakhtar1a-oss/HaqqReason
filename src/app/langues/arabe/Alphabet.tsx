@@ -25,6 +25,7 @@ import { Ecouter, MotColore, SansVoixArabe } from "./outils";
 import { ETAPES_LECTURE, etapeLecture } from "@/lib/langues/arabe/lecture";
 import { EtapeLectureVue, LisToutSeul, ParcoursLecture } from "./Lecture";
 import { description, Prononciation, syllabe } from "./Prononciation";
+import { BienPrononcer } from "./BienPrononcer";
 import { QuizAlphabet } from "./QuizAlphabet";
 import { LeconTajwidVue, ParcoursTajwid } from "./Tajwid";
 import { leconTajwid, LECONS_TAJWID } from "@/lib/langues/arabe/tajwid/lecons";
@@ -288,6 +289,7 @@ function FicheLettre({ lettre, onOuvrir }: { lettre: Lettre; onOuvrir: Ouvrir })
           Comment la prononcer
         </h3>
         <Prononciation lettre={lettre} />
+        <BienPrononcer lettre={lettre} />
         <div className="ar-conseil">
           <p className="font-semibold">Pour un francophone</p>
           <p>{lettre.conseil}</p>

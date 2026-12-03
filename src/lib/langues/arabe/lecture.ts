@@ -383,7 +383,7 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     couleur: "or",
     idee: "Chaque lettre de l'alphabet avec « a », « i » et « u ».",
     blocs: [
-      { texte: "Les harakat se posent sur toutes les lettres. Les lettres lourdes (خ ص ض ط ظ غ ق) assombrissent le « a », qui tire vers « o » : قَ, صَ, طَ.", exemples: ["قَ", "صَ", "طَ", "خَ", "غَ"] },
+      { texte: "Les harakat se posent sur toutes les lettres. Les lettres lourdes (خ ص ض غ ط ق ظ) rendent le « a » plein et sombre, comme dans « pâte », sans en faire un « o » : قَ, صَ, طَ.", exemples: ["قَ", "صَ", "طَ", "خَ", "غَ"] },
       { texte: "Les lettres de la gorge (ع ح ه) gardent leur voyelle bien nette : عَ, حِ, هُ.", exemples: ["عَ", "حِ", "هُ", "عِ", "حُ"] },
     ],
     items: (_m, h) => melanger(CONSONNES.flatMap((c) => v(c, FATHA, KASRA, DAMMA)), h).slice(0, 18).concat(inventes(CONSONNES, "CVCV", 8, h)),
