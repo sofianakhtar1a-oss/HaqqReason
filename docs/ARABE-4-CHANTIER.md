@@ -26,9 +26,9 @@ toutes les 20 minutes ; tests, typage, lint, build ; commit et mise en ligne de 
 - [x] Analyse des neuf PDF : inventaire complet de leur contenu, comparé au module — 10
 - [x] Tajwīd : revue complète, puis tout ce qui manque (leçons, exercices, couleurs, animations) — 20
 - [x] Vocabulaire : les sens français du module anglais absents de l'arabe (≈ 9 700 sens à traiter) — 25
-- [ ] Compléments tirés des PDF : alphabet, lecture, grammaire, vocabulaire du Coran, pédagogie — 15
+- [x] Compléments tirés des PDF : alphabet, lecture, grammaire, vocabulaire du Coran, pédagogie — 15
 - [x] Revue au peigne fin du reste du module (règles, dictées, histoires, conjugaison…) — 5
-- [ ] Vérifications et mise en ligne — 5
+- [x] Vérifications et mise en ligne — 5
 
 ## Journal
 
@@ -47,3 +47,15 @@ toutes les 20 minutes ; tests, typage, lint, build ; commit et mise en ligne de 
   détachées, écrire lié, dictée). Revue au peigne fin de tout le module (grammaire, conjugaison, dictées,
   histoires, textes, racines, tajwīd et son moteur, lecture, alphabet) ; les corrections des fichiers
   rangés reportées dans leurs sources (histoires, dictées, textes, racines), reconstruites à l'identique.
+- 3 déc. 20 h 35 — Dernière passe : ce que les livres proposaient encore en tajwīd (points de chaque
+  inventaire, versets vérifiés), en lecture (formes des lettres, muṣḥaf de Médine, alif de liaison…) et
+  en grammaire (couleurs en ـِيٌّ) ; leçons « plus » et textes de l'interface relus ; « Écrire lié »
+  montre la forme liée (ـ au lieu d'un joint invisible que Chrome ne suit pas). Tests, typage, lint,
+  build ; pages vérifiées à 390 px. Chantier terminé (100 %).
+
+## À faire vérifier par un maître de la récitation (avis divergents, laissés avec prudence)
+
+- فِرْقٍ (26:63) à l'arrêt : lourd seulement (Ayman Suwayd) ou les deux lectures (al-Mīhī) — les deux
+  avis sont donnés.
+- ٱلْمُصَيْطِرُونَ (52:37) : ṣād préféré, sīn permis ; مِصْرَ lourd et ٱلْقِطْرِ léger à l'arrêt.
+- La forme des lettres du muṣḥaf de Médine (ج ح خ en seconde position, hāʾ) décrite sans détail.
