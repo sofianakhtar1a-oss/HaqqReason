@@ -14,7 +14,7 @@ export const GEOGRAPHIE = themeAr(
 نَهْرٌ | fleuve, rivière | n | A2 | nahr | أَنْهُرٌ · أَنْهَارٌ | يَمُرُّ النَّهْرُ بِالْمَدِينَةِ. | Le fleuve traverse la ville.
 بَحْرٌ | mer | n | A2 | baḥr | بِحَارٌ · بُحُورٌ | نَسْبَحُ فِي الْبَحْرِ صَيْفًا. | Nous nageons dans la mer en été.
 جَبَلٌ | montagne, mont | n | A2 | jabal | جِبَالٌ | صَعِدْنَا الْجَبَلَ صَبَاحًا. | Nous avons gravi la montagne le matin.
-شَمَالٌ | nord | n | A2 | shamāl | - | تَقَعُ فَرَنْسَا فِي شَمَالِ أُورُبَّا. | La France est située dans le nord de l'Europe.
+شَمَالٌ | nord | n | A2 | shamāl | - | تَهُبُّ الرِّيَاحُ الْبَارِدَةُ مِنَ الشَّمَالِ. | Les vents froids soufflent du nord.
 جَنُوبٌ | sud | n | A2 | janūb | - | نُسَافِرُ إِلَى الْجَنُوبِ فِي الشِّتَاءِ. | Nous voyageons vers le sud en hiver.
 شَرْقٌ | est, orient | n | A2 | sharq | - | تُشْرِقُ الشَّمْسُ مِنَ الشَّرْقِ. | Le soleil se lève à l'est.
 غَرْبٌ | ouest, occident | n | A2 | gharb | - | تَغْرُبُ الشَّمْسُ فِي الْغَرْبِ. | Le soleil se couche à l'ouest.
@@ -27,7 +27,7 @@ export const GEOGRAPHIE = themeAr(
 مِنْطَقَةٌ | région, zone | n | B1 | minṭaqa | مَنَاطِقُ | هٰذِهِ الْمِنْطَقَةُ جَبَلِيَّةٌ. | Cette région est montagneuse.
 سُكَّانٌ | habitants, population | n | B1 | sukkān | - | يَزِيدُ عَدَدُ السُّكَّانِ كُلَّ سَنَةٍ. | Le nombre d'habitants augmente chaque année.
 مُنَاخٌ | climat | n | B1 | munākh | - | الْمُنَاخُ فِي الْجَنُوبِ حَارٌّ. | Le climat est chaud dans le sud.
-وَقَعَ | se trouver, être situé, tomber | v | B1 | waqaʿa | يَقَعُ · وُقُوعٌ | تَقَعُ الْمَدِينَةُ عَلَى الْبَحْرِ. | La ville est située au bord de la mer.
+وَقَعَ | se trouver, être situé ; tomber, avoir lieu | v | B1 | waqaʿa | يَقَعُ · وُقُوعٌ | تَقَعُ الْمَدِينَةُ عَلَى الْبَحْرِ. | La ville est située au bord de la mer.
 جُغْرَافِيَا | géographie | n | B1 | jughrāfiyā | - | أُحِبُّ دَرْسَ الْجُغْرَافِيَا. | J'aime le cours de géographie.
 بُحَيْرَةٌ | lac | n | B1 | buḥayra | بُحَيْرَاتٌ | سَبَحَ الْوَلَدُ فِي الْبُحَيْرَةِ. | Le garçon a nagé dans le lac.
 وَاحَةٌ | oasis | n | B2 | wāḥa | وَاحَاتٌ | تَنْمُو النَّخِيلُ فِي الْوَاحَةِ. | Les palmiers poussent dans l'oasis.

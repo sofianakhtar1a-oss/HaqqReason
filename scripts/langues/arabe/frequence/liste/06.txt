@@ -1,0 +1,500 @@
+2501 | صَبَاحُ الْخَيْرِ | bonjour (le matin) | expr | ar:essentiels:sabah-al-khayr
+2502 | مُفْرَدَةٌ | terme, mot isolé | n | 
+2503 | مَسَاءُ الْخَيْرِ | bonsoir | expr | ar:essentiels:masa-al-khayr
+2504 | مُرَادِفٌ | synonyme | n | 
+2505 | مِنْ فَضْلِكَ | s'il te plaît | expr | ar:essentiels:min-fadlika
+2506 | ضِدٌّ | contraire | n | 
+2507 | آسِفٌ | désolé | adj | ar:essentiels:asif
+2508 | تَشْبِيهٌ | comparaison | n | 
+2509 | جَزَاكَ اللّٰهُ خَيْرًا | que Dieu te récompense en bien (merci) | expr | ar:essentiels:jazaka-allahu-khayran
+2510 | وَصْفٌ | description | n | 
+2511 | حَسَنًا | d'accord, bien | adv | ar:essentiels:hasanan
+2512 | سَرْدٌ | narration | n | 
+2513 | لَقَبٌ | nom de famille | n | ar:presentation:laqab
+2514 | بَطَلٌ | héros, champion | n | 
+2515 | مَشْهَدٌ | scène, spectacle | n | 
+2516 | مَوْلِدٌ | lieu ou date de naissance | n | ar:presentation:mawlid
+2517 | قَائِدٌ | chef, commandant | n | 
+2518 | مِهْنَةٌ | profession, métier | n | ar:presentation:mihna
+2519 | ضَابِطٌ | officier | n | 
+2520 | عَرَبِيَّةٌ | l'arabe (langue) | n | ar:presentation:arabiyya
+2521 | مُقَاتِلٌ | combattant | n | 
+2522 | مُتَزَوِّجٌ | marié | adj | ar:presentation:mutazawwij
+2523 | مُسَلَّحٌ | armé | adj | 
+2524 | أَعْزَبُ | célibataire | adj | ar:presentation:azab
+2525 | قَصْفٌ | bombardement | n | 
+2526 | مُطَلَّقٌ | divorcé | adj | ar:presentation:mutallaq
+2527 | صَارُوخٌ | missile, fusée | n | 
+2528 | عَمَّةٌ | tante paternelle | n | ar:famille:amma
+2529 | قُنْبُلَةٌ | bombe | n | 
+2530 | خَالَةٌ | tante maternelle | n | ar:famille:khala
+2531 | دَبَّابَةٌ | char | n | 
+2532 | عُرْسٌ | mariage, noces | n | ar:famille:urs
+2533 | حَصَارٌ | siège, blocus | n | 
+2534 | خِطْبَةٌ | fiançailles | n | ar:famille:khitba
+2535 | اِنْسِحَابٌ | retrait | n | 
+2536 | اِسْتِسْلَامٌ | reddition, soumission | n | 
+2537 | قَرِيبٌ | parent, proche (membre de la famille) | n | ar:famille:qarib
+2538 | أَسِيرٌ | prisonnier, captif | n | 
+2539 | تَوْأَمٌ | jumeau | n | ar:famille:tawam
+2540 | رَهِينَةٌ | otage | n | 
+2541 | مَوْلُودٌ | nouveau-né | n | ar:famille:mawlud
+2542 | خَطْفٌ | enlèvement | n | 
+2543 | رَضِيعٌ | nourrisson | n | ar:famille:radi
+2544 | تَفْجِيرٌ | explosion, attentat | n | 
+2545 | أَنْجَبَ | mettre au monde, avoir un enfant | v | ar:famille:anjaba
+2546 | اِنْفِجَارٌ | explosion | n | 
+2547 | كَبِرَ | grandir, vieillir | v | ar:famille:kabira
+2548 | قَتِيلٌ | tué, victime | n | 
+2549 | صِفْرٌ | zéro | n | ar:nombres:sifr
+2550 | أَحَدَ عَشَرَ | onze | det | ar:nombres:ahada-ashar
+2551 | دَعْوَى | procès, plainte, prétention | n | 
+2552 | اِثْنَا عَشَرَ | douze | det | ar:nombres:ithna-ashar
+2553 | شَكْوَى | plainte | n | 
+2554 | ثَلَاثَةَ عَشَرَ | treize | det | ar:nombres:thalatha-ashar
+2555 | بَلَاغٌ | communiqué, signalement | n | 
+2556 | تَحْقِيقٌ | enquête, réalisation | n | 
+2557 | خَمْسَةَ عَشَرَ | quinze | det | ar:nombres:khamsa-ashar
+2558 | اِعْتِقَالٌ | arrestation | n | 
+2559 | عِشْرُونَ | vingt | det | ar:nombres:ishrun
+2560 | إِفْرَاجٌ | libération | n | 
+2561 | ثَلَاثُونَ | trente | det | ar:nombres:thalathun
+2562 | كَفَالَةٌ | caution, garantie | n | 
+2563 | أَرْبَعُونَ | quarante | det | ar:nombres:arbaun
+2564 | عَفْوٌ | pardon, amnistie | n | 
+2565 | خَمْسُونَ | cinquante | det | ar:nombres:khamsun
+2566 | إِعْدَامٌ | exécution (peine capitale) | n | 
+2567 | سِتُّونَ | soixante | det | ar:nombres:sittun
+2568 | غَرَامَةٌ | amende | n | 
+2569 | سَبْعُونَ | soixante-dix | det | ar:nombres:sabun
+2570 | رِئَاسَةٌ | présidence | n | 
+2571 | ثَمَانُونَ | quatre-vingts | det | ar:nombres:thamanun
+2572 | رِئَاسِيٌّ | présidentiel | adj | 
+2573 | تِسْعُونَ | quatre-vingt-dix | det | ar:nombres:tisun
+2574 | مَلَكِيٌّ | royal | adj | 
+2575 | أَخِيرٌ | dernier | adj | ar:nombres:akhir
+2576 | جُمْهُورِيَّةٌ | république | n | 
+2577 | مَمْلَكَةٌ | royaume | n | 
+2578 | كَسْرٌ | fraction | n | ar:nombres:kasr
+2579 | إِمَارَةٌ | émirat, principauté | n | 
+2580 | رَقْمٌ | chiffre, numéro | n | ar:nombres:raqm
+2581 | اِنْقِلَابٌ | coup d'État, renversement | n | 
+2582 | عَامٌ | année (calendaire) | n | ar:temps:am
+2583 | اِنْتِفَاضَةٌ | soulèvement | n | 
+2584 | الْأَحَدُ | dimanche | n | ar:temps:al-ahad
+2585 | تَمَرُّدٌ | rébellion | n | 
+2586 | الِاثْنَيْنِ | lundi | n | ar:temps:al-ithnayn
+2587 | اِسْتِفْتَاءٌ | référendum | n | 
+2588 | الثُّلَاثَاءُ | mardi | n | ar:temps:ath-thulatha
+2589 | وِلَايَةٌ | province, mandat, tutelle | n | 
+2590 | الْأَرْبِعَاءُ | mercredi | n | ar:temps:al-arbia
+2591 | مَرْسُومٌ | décret | n | 
+2592 | الْخَمِيسُ | jeudi | n | ar:temps:al-khamis
+2593 | لَائِحَةٌ | règlement, liste | n | 
+2594 | الْجُمُعَةُ | vendredi | n | ar:temps:al-jumua
+2595 | قِطَاعٌ | secteur | n | 
+2596 | السَّبْتُ | samedi | n | ar:temps:as-sabt
+2597 | عَجْزٌ | déficit, incapacité | n | 
+2598 | ظُهْرٌ | midi | n | ar:temps:zuhr
+2599 | فَائِضٌ | excédent, surplus | n | 
+2600 | اِزْدِهَارٌ | prospérité | n | 
+2601 | فَجْرٌ | aube | n | ar:temps:fajr
+2602 | رُكُودٌ | stagnation, récession | n | 
+2603 | بُرْتُقَالِيٌّ | orange | adj | ar:couleurs:burtuqali
+2604 | بُنِّيٌّ | marron | adj | ar:couleurs:bunni
+2605 | مَحْصُولٌ | récolte | n | 
+2606 | رَمَادِيٌّ | gris | adj | ar:couleurs:ramadi
+2607 | مَنْجَمٌ | mine | n | 
+2608 | وَرْدِيٌّ | rose | adj | ar:couleurs:wardi
+2609 | حِرْفَةٌ | métier artisanal | n | 
+2610 | ذَهَبِيٌّ | doré | adj | ar:couleurs:dhahabi
+2611 | حِرَفِيٌّ | artisan | n | 
+2612 | فِضِّيٌّ | argenté | adj | ar:couleurs:fiddi
+2613 | مَسَاءً | le soir | adv | 
+2614 | فَاتِحٌ | clair | adj | ar:couleurs:fatih
+2615 | صَبَاحًا | le matin | adv | 
+2616 | غَامِقٌ | foncé | adj | ar:couleurs:ghamiq
+2617 | لَيْلًا | de nuit | adv | 
+2618 | مُسْتَطِيلٌ | rectangle | n | ar:couleurs:mustatil
+2619 | نَهَارًا | de jour | adv | 
+2620 | ظُهْرًا | à midi | adv | 
+2621 | هِلَالٌ | croissant | n | ar:couleurs:hilal
+2622 | حَالًا | tout de suite | adv | 
+2623 | نَجْمَةٌ | étoile (forme) | n | ar:couleurs:najma
+2624 | آنَذَاكَ | à cette époque | adv | 
+2625 | سَمِيكٌ | épais | adj | ar:couleurs:samik
+2626 | حِينَئِذٍ | alors, à ce moment-là | adv | 
+2627 | رَقِيقٌ | fin, mince, délicat | adj | ar:couleurs:raqiq
+2628 | عِنْدَئِذٍ | alors, à ce moment-là | adv | 
+2629 | وَرَقٌ | papier, feuilles | n | ar:couleurs:waraq
+2630 | آنِفًا | tout à l'heure, précédemment | adv | 
+2631 | قُمَاشٌ | tissu | n | ar:couleurs:qumash
+2632 | لَاحِقًا | plus tard, ultérieurement | adv | 
+2633 | صُوفٌ | laine | n | ar:couleurs:suf
+2634 | سَرِيعًا | rapidement | adv | 
+2635 | قُطْنٌ | coton | n | ar:couleurs:qutn
+2636 | بِبُطْءٍ | lentement | adv | 
+2637 | حَرِيرٌ | soie | n | ar:couleurs:harir
+2638 | بَاكِرًا | tôt | adv | 
+2639 | صَوْمٌ | jeûne | n | ar:religion:sawm
+2640 | مُتَأَخِّرًا | tard | adv | 
+2641 | كَأَنَّمَا | comme si | conj | 
+2642 | رُكْنٌ | pilier | n | ar:religion:rukn
+2643 | إِنَّمَا | seulement, c'est que | conj | 
+2644 | الدُّنْيَا | ici-bas, la vie présente | n | ar:religion:ad-dunya
+2645 | لَيْتَ | si seulement | det | 
+2646 | الْآخِرَةُ | l'au-delà | n | ar:religion:al-akhira
+2647 | يَا | ô (vocatif) | det | 
+2648 | مَغْفِرَةٌ | pardon | n | ar:religion:maghfira
+2649 | أَلَا | n'est-ce pas, attention | det | 
+2650 | صَبَاحُ النُّورِ | bonjour (réponse au souhait du matin) | expr | ar:expressions:sabah-an-nur
+2651 | أَجَلْ | oui, en effet | det | 
+2652 | إِلَى اللِّقَاءِ | à bientôt, au revoir | expr | ar:expressions:ila-al-liqa
+2653 | كَلَّا | non, certes pas | det | 
+2654 | كَيْفَ حَالُكَ | comment vas-tu ? | expr | ar:expressions:kayfa-haluk
+2655 | بَلَى | si (réponse affirmative à une négation) | det | 
+2656 | أَنَا بِخَيْرٍ | je vais bien | expr | ar:expressions:ana-bi-khayr
+2657 | حَبَّذَا | quel bonheur que | det | 
+2658 | مَا شَاءَ اللّٰهُ | ce que Dieu a voulu (devant une belle chose, pour s'en émerveiller) | expr | ar:expressions:ma-shaa-allah
+2659 | بِئْسَ | quel mauvais | det | 
+2660 | لَا مُشْكِلَةَ | pas de problème | expr | ar:expressions:la-mushkila
+2661 | نِعْمَ | quel excellent | det | 
+2662 | لَا سِيَّمَا | surtout, notamment | conj | 
+2663 | لَا بَأْسَ | ce n'est pas grave | expr | ar:expressions:la-bas
+2664 | عَدَا | excepté | prep | 
+2665 | أَنَا آسِفٌ | je suis désolé (pour s'excuser) | expr | ar:expressions:ana-asif
+2666 | حَاشَا | à Dieu ne plaise, excepté | prep | 
+2667 | أَحْسَنْتَ | bravo (à un homme qui a bien fait) | expr | ar:expressions:ahsanta
+2668 | غَيْرَ أَنَّ | cependant | conj | 
+2669 | كَمَا تَشَاءُ | comme tu veux | expr | ar:expressions:kama-tasha
+2670 | مَعَ أَنَّ | bien que | conj | 
+2671 | حَظًّا سَعِيدًا | bonne chance | expr | ar:expressions:hazzan-saidan
+2672 | مُذْ | depuis | prep | 
+2673 | عِيدٌ مُبَارَكٌ | belle fête (aux deux Aïd) | expr | ar:expressions:id-mubarak
+2674 | أَنَّى | comment, d'où | adv | 
+2675 | تُصْبِحُ عَلَى خَيْرٍ | bonne nuit (littéralement : puisses-tu te réveiller dans le bien) | expr | ar:expressions:tusbihu-ala-khayr
+2676 | أَيْنَمَا | où que | conj | 
+2677 | اللّٰهُ أَكْبَرُ | Dieu est le plus grand (louange, appel à la prière, joie) | expr | ar:expressions:allahu-akbar
+2678 | حَيْثُمَا | où que | conj | 
+2679 | بَارَكَ اللّٰهُ فِيكَ | que Dieu te bénisse (pour remercier, pour féliciter) | expr | ar:expressions:baraka-allahu-fik
+2680 | كَيْفَمَا | comme on veut | conj | 
+2681 | تَقَبَّلَ اللّٰهُ | que Dieu l'accepte (vœu après la prière, le jeûne ou à la fête) | expr | ar:expressions:taqabbala-allah
+2682 | ذُو | possesseur de, doté de | n | 
+2683 | كِلَا | les deux (masculin) | det | 
+2684 | شَفَاكَ اللّٰهُ | que Dieu te guérisse (à un malade) | expr | ar:expressions:shafaka-allah
+2685 | كِلْتَا | les deux (féminin) | det | 
+2686 | حَفِظَكَ اللّٰهُ | que Dieu te garde (à quelqu'un qui part) | expr | ar:expressions:hafizaka-allah
+2687 | كَافَّةً | tous, dans leur ensemble | adv | 
+2688 | وَفَّقَكَ اللّٰهُ | que Dieu te donne la réussite | expr | ar:expressions:waffaqaka-allah
+2689 | عُمُومًا | en général | adv | 
+2690 | هَنِيئًا | que cela te soit heureux (pour féliciter d'un succès) | expr | ar:expressions:hanian
+2691 | تَحْدِيدًا | précisément | adv | 
+2692 | أَسْتَغْفِرُ اللّٰهَ | je demande pardon à Dieu (après une erreur ou une faute) | expr | ar:expressions:astaghfiru-allah
+2693 | أَسَاسًا | essentiellement | adv | 
+2694 | رَحِمَهُ اللّٰهُ | que Dieu lui fasse miséricorde (après le nom d'un défunt) | expr | ar:expressions:rahimahu-allah
+2695 | نِسْبِيًّا | relativement | adv | 
+2696 | أَرْضِيَّةٌ | sol | n | ar:maison:ardiyya
+2697 | كُلِّيًّا | totalement | adv | 
+2698 | طَابِقٌ | étage | n | ar:maison:tabiq
+2699 | جُزْئِيًّا | partiellement | adv | 
+2700 | يَوْمِيًّا | quotidiennement | adv | 
+2701 | أَرِيكَةٌ | canapé | n | ar:maison:arika
+2702 | سَنَوِيًّا | annuellement | adv | 
+2703 | ثَلَّاجَةٌ | réfrigérateur | n | ar:maison:thallaja
+2704 | شَهْرِيًّا | mensuellement | adv | 
+2705 | رَسْمِيًّا | officiellement | adv | 
+2706 | فُرْنٌ | four | n | ar:maison:furn
+2707 | عَمَلِيًّا | en pratique | adv | 
+2708 | مَوْقِدٌ | réchaud, cuisinière | n | ar:maison:mawqid
+2709 | نَظَرِيًّا | théoriquement | adv | 
+2710 | غَسَّالَةٌ | machine à laver | n | ar:maison:ghassala
+2711 | تَدْرِيجِيًّا | progressivement | adv | 
+2712 | مِكْنَسَةٌ | balai | n | ar:maison:miknasa
+2713 | فَوْرًا | immédiatement | adv | 
+2714 | مِرْوَحَةٌ | ventilateur, éventail | n | ar:maison:mirwaha
+2715 | تِلْقَائِيًّا | spontanément | adv | 
+2716 | كَنَسَ | balayer | v | ar:maison:kanasa
+2717 | عَمْدًا | volontairement | adv | 
+2718 | أَطْفَأَ | éteindre | v | ar:maison:atfaa
+2719 | خَطَأً | par erreur | adv | 
+2720 | جُبْنٌ | fromage | n | ar:manger-boire:jubn
+2721 | سِرًّا | en secret | adv | 
+2722 | زُبْدَةٌ | beurre | n | ar:manger-boire:zubda
+2723 | عَلَنًا | publiquement | adv | 
+2724 | أُرْزٌ | riz | n | ar:manger-boire:urz
+2725 | جَهْرًا | à haute voix, ouvertement | adv | 
+2726 | مَعَ ذٰلِكَ | malgré cela, pourtant | expr | 
+2727 | عَسَلٌ | miel | n | ar:manger-boire:asal
+2728 | عَلَى كُلِّ حَالٍ | en tout cas | expr | 
+2729 | تُفَّاحٌ | pommes | n | ar:manger-boire:tuffah
+2730 | فِي الْوَاقِعِ | en fait | expr | 
+2731 | بُرْتُقَالٌ | oranges | n | ar:manger-boire:burtuqal
+2732 | بِعِبَارَةٍ أُخْرَى | autrement dit | expr | 
+2733 | عِنَبٌ | raisin | n | ar:manger-boire:inab
+2734 | عَلَى سَبِيلِ الْمِثَالِ | par exemple | expr | 
+2735 | تَمْرٌ | dattes | n | ar:manger-boire:tamr
+2736 | بِشَكْلٍ عَامٍّ | en général | expr | 
+2737 | تِينٌ | figues | n | ar:manger-boire:tin
+2738 | عَلَى الْعَكْسِ | au contraire | expr | 
+2739 | خُضْرَوَاتٌ | légumes | n | ar:manger-boire:khudrawat
+2740 | فِي الْوَقْتِ نَفْسِهِ | en même temps | expr | 
+2741 | بَصَلٌ | oignon | n | ar:manger-boire:basal
+2742 | مِنْ جِهَةٍ | d'une part | expr | 
+2743 | ثُومٌ | ail | n | ar:manger-boire:thum
+2744 | مِنْ نَاحِيَةٍ أُخْرَى | d'autre part | expr | 
+2745 | فُلْفُلٌ | poivre, piment | n | ar:manger-boire:fulful
+2746 | بِفَضْلِ | grâce à | prep | 
+2747 | حَسَاءٌ | soupe | n | ar:manger-boire:hasa
+2748 | بِمُوجِبِ | en vertu de | prep | 
+2749 | وَجْبَةٌ | repas | n | ar:manger-boire:wajba
+2750 | بِمَا فِي ذٰلِكَ | y compris | expr | 
+2751 | فُطُورٌ | petit-déjeuner | n | ar:manger-boire:futur
+2752 | بِاسْتِثْنَاءِ | à l'exception de | prep | 
+2753 | غَدَاءٌ | déjeuner | n | ar:manger-boire:ghada
+2754 | بِدَلًا مِنْ | au lieu de | expr | 
+2755 | عَشَاءٌ | dîner | n | ar:manger-boire:asha
+2756 | بَدَلًا | à la place | adv | 
+2757 | طَبَقٌ | plat, assiette | n | ar:manger-boire:tabaq
+2758 | اِحْتِرَامٌ | respect | n | 
+2759 | كُوبٌ | verre, tasse | n | ar:manger-boire:kub
+2760 | اِخْتِبَارٌ | test, épreuve | n | 
+2761 | شَوْكَةٌ | fourchette | n | ar:manger-boire:shawka
+2762 | اِخْتِلَافٌ | différence, divergence | n | 
+2763 | عَطْشَانُ | assoiffé | adj | ar:manger-boire:atshan
+2764 | اِرْتِبَاطٌ | lien, attachement | n | 
+2765 | شَبْعَانُ | rassasié | adj | ar:manger-boire:shaban
+2766 | اِسْتِعْدَادٌ | préparation, disposition | n | 
+2767 | اِسْتِقْرَارٌ | stabilité | n | 
+2768 | لَذِيذٌ | délicieux | adj | ar:manger-boire:ladhidh
+2769 | اِعْتِبَارٌ | considération | n | 
+2770 | حُلْوٌ | sucré, doux | adj | ar:manger-boire:hulw
+2771 | اِعْتِمَادٌ | dépendance, confiance, accréditation | n | 
+2772 | مَالِحٌ | salé | adj | ar:manger-boire:malih
+2773 | اِقْتِرَاحٌ | proposition | n | 
+2774 | مُرٌّ | amer | adj | ar:manger-boire:murr
+2775 | اِلْتِزَامٌ | engagement, respect | n | 
+2776 | نَاضِجٌ | mûr, cuit | adj | ar:manger-boire:nadij
+2777 | اِنْتِشَارٌ | propagation, diffusion | n | 
+2778 | تَنُّورَةٌ | jupe | n | ar:vetements:tannura
+2779 | اِنْتِصَارٌ | victoire | n | 
+2780 | فُسْتَانٌ | robe (de femme) | n | ar:vetements:fustan
+2781 | اِنْتِظَارٌ | attente | n | 
+2782 | عَبَاءَةٌ | abaya, ample manteau | n | ar:vetements:abaa
+2783 | اِنْتِهَاءٌ | fin, achèvement | n | 
+2784 | خِمَارٌ | voile couvrant la tête | n | ar:vetements:khimar
+2785 | اِتِّفَاقِيَّةٌ | convention, accord | n | 
+2786 | جِلْبَابٌ | long vêtement ample | n | ar:vetements:jilbab
+2787 | اِتِّحَادٌ | union, fédération | n | 
+2788 | اِجْتِهَادٌ | effort, jurisprudence personnelle | n | 
+2789 | سُتْرَةٌ | veste | n | ar:vetements:sutra
+2790 | اِحْتِفَالٌ | célébration | n | 
+2791 | بَدْلَةٌ | costume | n | ar:vetements:badla
+2792 | اِحْتِيَاطٌ | précaution, réserve | n | 
+2793 | نَعْلٌ | sandale, semelle | n | ar:vetements:nal
+2794 | اِدِّعَاءٌ | prétention, accusation | n | 
+2795 | قُفَّازٌ | gant | n | ar:vetements:quffaz
+2796 | اِسْتِجَابَةٌ | réponse, exaucement | n | 
+2797 | وِشَاحٌ | écharpe | n | ar:vetements:wishah
+2798 | اِسْتِعْمَالٌ | emploi, usage | n | 
+2799 | جَيْبٌ | poche | n | ar:vetements:jayb
+2800 | اِسْتِقْبَالٌ | accueil, réception | n | 
+2801 | زِرٌّ | bouton | n | ar:vetements:zirr
+2802 | اِسْتِمْرَارٌ | continuité | n | 
+2803 | لِبَاسٌ | habit, tenue | n | ar:vetements:libas
+2804 | اِسْتِفَادَةٌ | profit, bénéfice | n | 
+2805 | خَيَّاطٌ | tailleur, couturier | n | ar:vetements:khayyat
+2806 | اِنْتِبَاهٌ | attention | n | 
+2807 | خَلَعَ | enlever (un vêtement) | v | ar:vetements:khalaa
+2808 | اِنْتِقَالٌ | déplacement, passage | n | 
+2809 | اِرْتَدَى | revêtir | v | ar:vetements:irtada
+2810 | اِنْتِمَاءٌ | appartenance | n | 
+2811 | اِنْحِرَافٌ | déviation | n | 
+2812 | خَاطَ | coudre | v | ar:vetements:khata
+2813 | اِنْطِبَاعٌ | impression | n | 
+2814 | لِحْيَةٌ | barbe | n | ar:corps:lihya
+2815 | اِنْعِكَاسٌ | reflet, répercussion | n | 
+2816 | رِجْلٌ | jambe, pied | n | ar:corps:rijl
+2817 | اِنْقِطَاعٌ | interruption | n | 
+2818 | دِمَاغٌ | cerveau | n | ar:corps:dimagh
+2819 | تَأْكِيدٌ | confirmation | n | 
+2820 | حَاجِبٌ | sourcil | n | ar:corps:hajib
+2821 | تَأْمِينٌ | assurance, sécurisation | n | 
+2822 | بَصَرٌ | vue | n | ar:corps:basar
+2823 | تَأْخِيرٌ | retard | n | 
+2824 | سَمْعٌ | ouïe | n | ar:corps:sam
+2825 | تَبَادُلٌ | échange | n | 
+2826 | مُمَرِّضٌ | infirmier | n | ar:sante:mumarrid
+2827 | تَجَمُّعٌ | rassemblement | n | 
+2828 | عِيَادَةٌ | cabinet médical | n | ar:sante:iyada
+2829 | تَجَاوُزٌ | dépassement, excès | n | 
+2830 | قُرْصٌ | comprimé | n | ar:sante:qurs
+2831 | تَحَفُّظٌ | réserve | n | 
+2832 | تَحْرِيرٌ | libération, rédaction | n | 
+2833 | وَجَعٌ | mal, souffrance | n | ar:sante:waja
+2834 | تَحْرِيضٌ | incitation | n | 
+2835 | حَسَاسِيَّةٌ | allergie | n | ar:sante:hasasiyya
+2836 | تَدْرِيسٌ | enseignement | n | 
+2837 | ضَمَادٌ | pansement | n | ar:sante:damad
+2838 | تَدْمِيرٌ | destruction | n | 
+2839 | إِسْعَافٌ | secours, urgence | n | ar:sante:isaf
+2840 | تَرْتِيبٌ | ordre, arrangement | n | 
+2841 | نَظَافَةٌ | propreté, hygiène | n | ar:sante:nazafa
+2842 | تَرْكِيزٌ | concentration | n | 
+2843 | سَعَلَ | tousser | v | ar:sante:saala
+2844 | تَسْجِيلٌ | enregistrement, inscription | n | 
+2845 | تَعَافَى | se rétablir | v | ar:sante:taafa
+2846 | تَسْلِيمٌ | remise, soumission | n | 
+2847 | تَأَلَّمَ | souffrir, avoir mal | v | ar:sante:taallama
+2848 | تَسْهِيلٌ | facilitation | n | 
+2849 | دُكَّانٌ | boutique | n | ar:achats:dukkan
+2850 | تَشَابُهٌ | ressemblance | n | 
+2851 | ثَمَنٌ | prix, valeur | n | ar:achats:thaman
+2852 | تَشْجِيعٌ | encouragement | n | 
+2853 | تَصْحِيحٌ | correction | n | 
+2854 | غَالٍ | cher | adj | ar:achats:ghali
+2855 | تَصْعِيدٌ | escalade | n | 
+2856 | رَخِيصٌ | bon marché | adj | ar:achats:rakhis
+2857 | تَصْوِيرٌ | photographie, tournage | n | 
+2858 | نُقُودٌ | argent liquide, pièces | n | ar:achats:nuqud
+2859 | تَضَامُنٌ | solidarité | n | 
+2860 | دِرْهَمٌ | dirham | n | ar:achats:dirham
+2861 | تَعْدِيلٌ | modification, amendement | n | 
+2862 | دِينَارٌ | dinar | n | ar:achats:dinar
+2863 | تَعْزِيزٌ | renforcement | n | 
+2864 | قَائِمَةٌ | liste | n | ar:achats:qaima
+2865 | تَعْلِيمَاتٌ | instructions | n | 
+2866 | تَسَوَّقَ | faire des courses | v | ar:achats:tasawwaqa
+2867 | تَعْوِيضٌ | indemnisation, compensation | n | 
+2868 | سَاوَمَ | marchander | v | ar:achats:sawama
+2869 | تَغْطِيَةٌ | couverture | n | 
+2870 | اِقْتَرَضَ | emprunter | v | ar:achats:iqtarada
+2871 | تَفَاعُلٌ | interaction | n | 
+2872 | دَرَّاجَةٌ | vélo, bicyclette | n | ar:ville:darraja
+2873 | تَفْصِيلٌ | détail | n | 
+2874 | تَقْلِيصٌ | réduction | n | 
+2875 | مَخْبَزٌ | boulangerie | n | ar:ville:makhbaz
+2876 | تَقْيِيمٌ | évaluation | n | 
+2877 | تَذْكِرَةٌ | billet, ticket | n | ar:ville:tadhkira
+2878 | تَكَامُلٌ | complémentarité | n | 
+2879 | بِنَايَةٌ | immeuble, bâtiment | n | ar:ville:binaya
+2880 | تَكْلِيفٌ | mission, charge | n | 
+2881 | رَصِيفٌ | trottoir, quai | n | ar:ville:rasif
+2882 | تَلْخِيصٌ | résumé | n | 
+2883 | زِحَامٌ | embouteillage, foule | n | ar:ville:ziham
+2884 | تَنَافُسٌ | compétition | n | 
+2885 | اِنْعَطَفَ | tourner | v | ar:ville:inatafa
+2886 | تَنَوُّعٌ | diversité | n | 
+2887 | جَوَازُ السَّفَرِ | passeport | expr | ar:voyage:jawaz-as-safar
+2888 | تَهْدِيدٌ | menace | n | 
+2889 | أَمْتِعَةٌ | bagages | n | ar:voyage:amtia
+2890 | تَوَجُّهٌ | orientation, tendance | n | 
+2891 | حَجْزٌ | réservation | n | ar:voyage:hajz
+2892 | تَوْسِيعٌ | élargissement | n | 
+2893 | مَتْحَفٌ | musée | n | ar:voyage:mathaf
+2894 | تَوْظِيفٌ | embauche, emploi | n | 
+2895 | خَيْمَةٌ | tente | n | ar:voyage:khayma
+2896 | تَوْثِيقٌ | documentation, authentification | n | 
+2897 | مُتَّحِدٌ | uni | adj | 
+2898 | بَوَّابَةٌ | porte (d'embarquement), portail | n | ar:voyage:bawwaba
+2899 | مُتَّصِلٌ | relié, continu | adj | 
+2900 | مُغَادَرَةٌ | départ | n | ar:voyage:mughadara
+2901 | مُتَّفِقٌ | d'accord | adj | 
+2902 | وُصُولٌ | arrivée | n | ar:voyage:wusul
+2903 | مُخْتَصٌّ | compétent, spécialisé | adj | 
+2904 | مُمْتِعٌ | agréable, passionnant | adj | ar:voyage:mumti
+2905 | مُرْتَبِطٌ | lié | adj | 
+2906 | مُتْعِبٌ | fatigant | adj | ar:voyage:mutib
+2907 | مُرْتَفِعٌ | élevé, haut | adj | 
+2908 | أَقْلَعَ | décoller | v | ar:voyage:aqlaa
+2909 | مُسْتَعِدٌّ | prêt, disposé | adj | 
+2910 | تَفْتِيشٌ | contrôle, fouille | n | ar:voyage:taftish
+2911 | مُنْتَظِرٌ | qui attend, attendu | adj | 
+2912 | وِجْهَةٌ | destination | n | ar:voyage:wijha
+2913 | مُنْخَفِضٌ | bas, faible | adj | 
+2914 | اِسْتَأْجَرَ | louer | v | ar:voyage:istajara
+2915 | مُنْتَشِرٌ | répandu | adj | 
+2916 | عُلُومٌ | sciences | n | ar:ecole:ulum
+2917 | مُقْتَرَحٌ | proposé | adj | 
+2918 | مُلْتَزِمٌ | engagé, respectueux | adj | 
+2919 | مَقْعَدٌ | banc, siège | n | ar:ecole:maqad
+2920 | مُتَقَارِبٌ | proche, rapproché | adj | 
+2921 | جَرَسٌ | cloche, sonnerie | n | ar:ecole:jaras
+2922 | مُتَعَاوِنٌ | coopératif | adj | 
+2923 | مُجْتَهِدٌ | studieux, appliqué | adj | ar:ecole:mujtahid
+2924 | مُتَأَثِّرٌ | influencé, ému | adj | 
+2925 | وَظِيفَةٌ | emploi, poste | n | ar:travail:wazifa
+2926 | مُتَأَكِّدٌ | sûr, certain | adj | 
+2927 | شُرْطِيٌّ | policier | n | ar:travail:shurti
+2928 | مُتَحَمِّسٌ | enthousiaste | adj | 
+2929 | إِجَازَةٌ | congé, vacances | n | ar:travail:ijaza
+2930 | مُتَدَيِّنٌ | pieux, religieux | adj | 
+2931 | تَعِبَ | se fatiguer | v | ar:travail:taiba
+2932 | مُتَرَدِّدٌ | hésitant | adj | 
+2933 | نَجَّارٌ | menuisier, charpentier | n | ar:travail:najjar
+2934 | مُتَصَاعِدٌ | croissant | adj | 
+2935 | خَبَّازٌ | boulanger | n | ar:travail:khabbaz
+2936 | مُتَطَوِّرٌ | développé | adj | 
+2937 | مُحَاسِبٌ | comptable | n | ar:travail:muhasib
+2938 | مُتَعَلِّقٌ | relatif à, lié à | adj | 
+2939 | مُتَغَيِّرٌ | variable | adj | 
+2940 | صَيْدَلِيٌّ | pharmacien | n | ar:travail:saydali
+2941 | مُتَوَفِّرٌ | disponible | adj | 
+2942 | بَنَّاءٌ | maçon | n | ar:travail:banna
+2943 | مُتَوَتِّرٌ | tendu | adj | 
+2944 | دَوَامٌ | horaires de travail, présence | n | ar:travail:dawam
+2945 | مُحَدَّدٌ | déterminé, précis | adj | 
+2946 | لُعْبَةٌ | jeu, jouet | n | ar:loisirs:luba
+2947 | مُحَاصَرٌ | assiégé | adj | 
+2948 | كُرَةُ الْقَدَمِ | football | expr | ar:loisirs:kurat-al-qadam
+2949 | مُحْتَلٌّ | occupé | adj | 
+2950 | سِبَاحَةٌ | natation | n | ar:loisirs:sibaha
+2951 | مُحْتَاجٌ | nécessiteux, qui a besoin | adj | 
+2952 | نُزْهَةٌ | promenade, sortie | n | ar:loisirs:nuzha
+2953 | مُخَطَّطٌ | plan, planifié | adj | 
+2954 | هِوَايَةٌ | passe-temps, loisir | n | ar:loisirs:hiwaya
+2955 | مُخْلِصٌ | sincère, loyal | adj | 
+2956 | مَلْعَبٌ | terrain, stade | n | ar:loisirs:malab
+2957 | مُرَتَّبٌ | rangé, ordonné | adj | 
+2958 | عُطْلَةٌ | vacances, jour de congé | n | ar:loisirs:utla
+2959 | مُرَكَّبٌ | composé, complexe | adj | 
+2960 | مُزْدَهِرٌ | prospère | adj | 
+2961 | مُسَابَقَةٌ | compétition, concours | n | ar:loisirs:musabaqa
+2962 | مُسَاعِدٌ | assistant, auxiliaire | adj | 
+2963 | سِبَاقٌ | course | n | ar:loisirs:sibaq
+2964 | مُسْتَحِيلٌ | impossible | adj | 
+2965 | تَسَلُّقٌ | escalade, ascension | n | ar:loisirs:tasalluq
+2966 | مُسَجَّلٌ | enregistré, inscrit | adj | 
+2967 | صَيْدٌ | pêche, chasse | n | ar:loisirs:sayd
+2968 | مُسَلَّمٌ | admis, remis | adj | 
+2969 | شِطْرَنْجٌ | échecs | n | ar:loisirs:shitranj
+2970 | مُشَارِكٌ | participant | n | 
+2971 | مُشَجِّعٌ | supporter | n | ar:loisirs:mushajji
+2972 | مُصَابٌ | blessé, atteint | adj | 
+2973 | مُدَرِّبٌ | entraîneur | n | ar:loisirs:mudarrib
+2974 | مُصْطَنَعٌ | artificiel | adj | 
+2975 | تَدْرِيبٌ | entraînement | n | ar:loisirs:tadrib
+2976 | مُضَاعَفٌ | doublé, multiplié | adj | 
+2977 | تَمَرَّنَ | s'entraîner | v | ar:loisirs:tamarrana
+2978 | مُطَابِقٌ | conforme | adj | 
+2979 | حَكَمٌ | arbitre | n | ar:loisirs:hakam
+2980 | مُطَوَّرٌ | amélioré, développé | adj | 
+2981 | مُعَقَّدٌ | compliqué | adj | 
+2982 | فَوْزٌ | victoire | n | ar:loisirs:fawz
+2983 | مُغَايِرٌ | différent, opposé | adj | 
+2984 | جَائِزَةٌ | prix, récompense | n | ar:loisirs:jaiza
+2985 | مُفَصَّلٌ | détaillé | adj | 
+2986 | فَرَاغٌ | temps libre, vide | n | ar:loisirs:faragh
+2987 | مُفَضَّلٌ | préféré | adj | 
+2988 | بُطُولَةٌ | championnat, exploit | n | ar:loisirs:butula
+2989 | مُقْنِعٌ | convaincant | adj | 
+2990 | تَعَادُلٌ | égalité, match nul | n | ar:loisirs:taadul
+2991 | مُكَثَّفٌ | intensif | adj | 
+2992 | مُغَامَرَةٌ | aventure | n | ar:loisirs:mughamara
+2993 | مُكَلَّفٌ | chargé de | adj | 
+2994 | طَبِيعَةٌ | nature | n | ar:nature:tabia
+2995 | مُلِحٌّ | pressant, urgent | adj | 
+2996 | وَرْدَةٌ | rose, fleur (rose) | n | ar:nature:warda
+2997 | مُلَوَّثٌ | pollué | adj | 
+2998 | سَحَابَةٌ | nuage | n | ar:nature:sahaba
+2999 | مُمَيَّزٌ | distingué, remarquable | adj | 
+3000 | هَوَاءٌ | air | n | ar:nature:hawa

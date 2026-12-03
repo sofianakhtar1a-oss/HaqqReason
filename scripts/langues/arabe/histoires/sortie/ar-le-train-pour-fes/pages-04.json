@@ -1,0 +1,1009 @@
+{
+ "debut": 13,
+ "lexique": {},
+ "pages": [
+  {
+   "p": [
+    [
+     {
+      "ar": "أَخَذَتْ لِينَا حَقِيبَتَهَا وَفَتَحَتْهَا بِسُرْعَةٍ.",
+      "fr": "Lina prit son sac et l'ouvrit vite.",
+      "g": {
+       "أخذت": [
+        "prit",
+        "أَخَذَ",
+        "v",
+        "prendre"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "حقيبتها": [
+        "son sac",
+        "حَقِيبَةٌ",
+        "n",
+        "sac"
+       ],
+       "وفتحتها": [
+        "et l'ouvrit",
+        "فَتَحَ",
+        "v",
+        "ouvrir"
+       ],
+       "بسرعة": [
+        "avec rapidité",
+        "سُرْعَةٌ",
+        "n",
+        "vitesse"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ الدَّفْتَرُ وَعُلْبَةُ الْحَلْوَى فِي مَكَانِهِمَا.",
+      "fr": "Le carnet et la boîte de pâtisseries étaient à leur place.",
+      "g": {
+       "الدفتر": [
+        "le carnet",
+        "دَفْتَرٌ",
+        "n",
+        "carnet"
+       ],
+       "وعلبة": [
+        "et la boîte de",
+        "عُلْبَةٌ",
+        "n",
+        "boîte"
+       ],
+       "الحلوى": [
+        "les pâtisseries",
+        "حَلْوَى",
+        "n",
+        "sucreries"
+       ],
+       "مكانهما": [
+        "leur place",
+        "مَكَانٌ",
+        "n",
+        "endroit, place"
+       ]
+      }
+     },
+     {
+      "ar": "عَانَقَتْ لِينَا الْعَمَّ إِدْرِيسَ وَقَالَتْ: «شُكْرًا جَزِيلًا، سَأَنْسَى كُلَّ حُزْنِي».",
+      "fr": "Lina serra l'oncle Idriss dans ses bras et dit : « Merci mille fois, j'oublierai toute ma tristesse. »",
+      "g": {
+       "عانقت": [
+        "serra dans ses bras",
+        "عَانَقَ",
+        "v",
+        "serrer dans les bras"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "العم": [
+        "l'oncle",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "إدريس": [
+        "Idriss",
+        "إِدْرِيسُ",
+        "np"
+       ],
+       "وقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "شكرا": [
+        "merci",
+        "شُكْرٌ",
+        "n",
+        "remerciement"
+       ],
+       "جزيلا": [
+        "mille fois (abondant)",
+        "جَزِيلٌ",
+        "a",
+        "abondant"
+       ],
+       "سأنسى": [
+        "j'oublierai",
+        "نَسِيَ",
+        "v",
+        "oublier"
+       ],
+       "حزني": [
+        "ma tristesse",
+        "حُزْنٌ",
+        "n",
+        "tristesse"
+       ]
+      }
+     },
+     {
+      "ar": "دَعَا الْعَمُّ إِدْرِيسُ الْفَتَاتَيْنِ إِلَى كَأْسِ شَايٍ بِالنَّعْنَاعِ.",
+      "fr": "L'oncle Idriss invita les deux filles à boire un verre de thé à la menthe.",
+      "g": {
+       "دعا": [
+        "invita",
+        "دَعَا",
+        "v",
+        "inviter"
+       ],
+       "العم": [
+        "l'oncle",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "إدريس": [
+        "Idriss",
+        "إِدْرِيسُ",
+        "np"
+       ],
+       "الفتاتين": [
+        "les deux filles",
+        "فَتَاةٌ",
+        "n",
+        "jeune fille"
+       ],
+       "كأس": [
+        "un verre de",
+        "كَأْسٌ",
+        "n",
+        "verre"
+       ],
+       "شاي": [
+        "thé",
+        "شَايٌ",
+        "n",
+        "thé"
+       ],
+       "بالنعناع": [
+        "à la menthe",
+        "نَعْنَاعٌ",
+        "n",
+        "menthe"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "سَأَلَتْ لِينَا: «يَا عَمِّي، كَيْفَ تَصْنَعُ هَذِهِ الصَّوَانِيَ؟»",
+      "fr": "Lina demanda : « Mon oncle, comment fabriquez-vous ces plateaux ? »",
+      "g": {
+       "سألت": [
+        "demanda",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "عمي": [
+        "mon oncle",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "تصنع": [
+        "fabriques-tu",
+        "صَنَعَ",
+        "v",
+        "fabriquer"
+       ],
+       "الصواني": [
+        "les plateaux",
+        "صِينِيَّةٌ",
+        "n",
+        "plateau"
+       ]
+      }
+     },
+     {
+      "ar": "أَجَابَ: «أَرْسُمُ الشَّكْلَ أَوَّلًا، ثُمَّ أَطْرُقُ النُّحَاسَ سَاعَاتٍ طَوِيلَةً».",
+      "fr": "Il répondit : « Je dessine d'abord la forme, puis je frappe le cuivre pendant de longues heures. »",
+      "g": {
+       "أجاب": [
+        "répondit",
+        "أَجَابَ",
+        "v",
+        "répondre"
+       ],
+       "أرسم": [
+        "je dessine",
+        "رَسَمَ",
+        "v",
+        "dessiner"
+       ],
+       "الشكل": [
+        "la forme",
+        "شَكْلٌ",
+        "n",
+        "forme"
+       ],
+       "أولا": [
+        "d'abord",
+        "أَوَّلًا",
+        "d",
+        "d'abord"
+       ],
+       "أطرق": [
+        "je frappe",
+        "طَرَقَ",
+        "v",
+        "frapper"
+       ],
+       "النحاس": [
+        "le cuivre",
+        "نُحَاسٌ",
+        "n",
+        "cuivre"
+       ],
+       "ساعات": [
+        "des heures",
+        "سَاعَةٌ",
+        "n",
+        "heure"
+       ],
+       "طويلة": [
+        "longues",
+        "طَوِيلٌ",
+        "a",
+        "long"
+       ]
+      }
+     },
+     {
+      "ar": "«تَعَلَّمْتُ هَذِهِ الصَّنْعَةَ مِنْ أَبِي، وَسَيَتَعَلَّمُهَا حَفِيدِي بَعْدِي».",
+      "fr": "« J'ai appris ce métier de mon père, et mon petit-fils l'apprendra après moi. »",
+      "g": {
+       "تعلمت": [
+        "j'ai appris",
+        "تَعَلَّمَ",
+        "v",
+        "apprendre"
+       ],
+       "الصنعة": [
+        "le métier",
+        "صَنْعَةٌ",
+        "n",
+        "métier"
+       ],
+       "أبي": [
+        "mon père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "وسيتعلمها": [
+        "et l'apprendra",
+        "تَعَلَّمَ",
+        "v",
+        "apprendre"
+       ],
+       "حفيدي": [
+        "mon petit-fils",
+        "حَفِيدٌ",
+        "n",
+        "petit-fils"
+       ],
+       "بعدي": [
+        "après moi",
+        "بَعْدَ",
+        "r",
+        "après"
+       ]
+      }
+     },
+     {
+      "ar": "نَظَرَتْ لِينَا إِلَى الْأَيْدِي الْعَجُوزَةِ وَقَالَتْ فِي نَفْسِهَا: «مَا أَجْمَلَ الصَّبْرَ!»",
+      "fr": "Lina regarda les vieilles mains et se dit en elle-même : « Comme la patience est belle ! »",
+      "g": {
+       "نظرت": [
+        "regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "الأيدي": [
+        "les mains",
+        "يَدٌ",
+        "n",
+        "main"
+       ],
+       "العجوزة": [
+        "vieilles",
+        "عَجُوزٌ",
+        "a",
+        "vieux"
+       ],
+       "وقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "نفسها": [
+        "elle-même",
+        "نَفْسٌ",
+        "n",
+        "soi-même"
+       ],
+       "ما": [
+        "comme !",
+        "مَا",
+        "x",
+        "comme"
+       ],
+       "أجمل": [
+        "beau",
+        "جَمِيلٌ",
+        "a",
+        "beau"
+       ],
+       "الصبر": [
+        "la patience",
+        "صَبْرٌ",
+        "n",
+        "patience"
+       ]
+      }
+     },
+     {
+      "ar": "قَبْلَ أَنْ تَذْهَبَ أَعْطَاهَا الْعَمُّ إِدْرِيسُ صِينِيَّةً صَغِيرَةً مِنَ النُّحَاسِ.",
+      "fr": "Avant qu'elle ne parte, l'oncle Idriss lui donna un petit plateau en cuivre.",
+      "g": {
+       "تذهب": [
+        "elle parte",
+        "ذَهَبَ",
+        "v",
+        "aller, partir"
+       ],
+       "أعطاها": [
+        "lui donna",
+        "أَعْطَى",
+        "v",
+        "donner"
+       ],
+       "العم": [
+        "l'oncle",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "إدريس": [
+        "Idriss",
+        "إِدْرِيسُ",
+        "np"
+       ],
+       "صينية": [
+        "un plateau",
+        "صِينِيَّةٌ",
+        "n",
+        "plateau"
+       ],
+       "صغيرة": [
+        "petit",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "النحاس": [
+        "le cuivre",
+        "نُحَاسٌ",
+        "n",
+        "cuivre"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ: «هَذِهِ هَدِيَّةٌ مِنِّي، لِتَتَذَكَّرِي فَاسَ».",
+      "fr": "Il dit : « C'est un cadeau de ma part, pour que tu te souviennes de Fès. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "هدية": [
+        "un cadeau",
+        "هَدِيَّةٌ",
+        "n",
+        "cadeau"
+       ],
+       "مني": [
+        "de moi",
+        "مِنْ",
+        "r",
+        "de"
+       ],
+       "لتتذكري": [
+        "pour que tu te souviennes de",
+        "تَذَكَّرَ",
+        "v",
+        "se souvenir"
+       ],
+       "فاس": [
+        "Fès",
+        "فَاسُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "فَتَحَتْ لِينَا عُلْبَةَ الْحَلْوَى وَقَدَّمَتْ لَهُ قِطْعَةً.",
+      "fr": "Lina ouvrit la boîte de pâtisseries et lui offrit un morceau.",
+      "g": {
+       "فتحت": [
+        "ouvrit",
+        "فَتَحَ",
+        "v",
+        "ouvrir"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "علبة": [
+        "la boîte de",
+        "عُلْبَةٌ",
+        "n",
+        "boîte"
+       ],
+       "الحلوى": [
+        "sucreries",
+        "حَلْوَى",
+        "n",
+        "sucreries"
+       ],
+       "وقدمت": [
+        "et offrit",
+        "قَدَّمَ",
+        "v",
+        "offrir"
+       ],
+       "قطعة": [
+        "un morceau",
+        "قِطْعَةٌ",
+        "n",
+        "morceau"
+       ]
+      }
+     },
+     {
+      "ar": "ضَحِكَ الْجَمِيعُ وَقَالَتْ سَلْمَى: «أَنْتِ أَسْعَدُ فَتَاةٍ فِي فَاسَ الْيَوْمَ!»",
+      "fr": "Tout le monde rit, et Salma dit : « Tu es la fille la plus heureuse de Fès aujourd'hui ! »",
+      "g": {
+       "ضحك": [
+        "rit",
+        "ضَحِكَ",
+        "v",
+        "rire"
+       ],
+       "الجميع": [
+        "tout le monde",
+        "جَمِيعٌ",
+        "n",
+        "tous"
+       ],
+       "وقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "سلمى": [
+        "Salma",
+        "سَلْمَى",
+        "np"
+       ],
+       "أسعد": [
+        "la plus heureuse",
+        "سَعِيدٌ",
+        "a",
+        "heureux"
+       ],
+       "فتاة": [
+        "fille",
+        "فَتَاةٌ",
+        "n",
+        "jeune fille"
+       ],
+       "فاس": [
+        "Fès",
+        "فَاسُ",
+        "np"
+       ],
+       "اليوم": [
+        "aujourd'hui",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "فِي اللَّيْلِ صَعِدَتْ لِينَا إِلَى سَطْحِ بَيْتِ سَلْمَى.",
+      "fr": "La nuit, Lina monta sur le toit de la maison de Salma.",
+      "g": {
+       "الليل": [
+        "la nuit",
+        "لَيْلٌ",
+        "n",
+        "nuit"
+       ],
+       "صعدت": [
+        "monta",
+        "صَعِدَ",
+        "v",
+        "monter"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "سطح": [
+        "le toit de",
+        "سَطْحٌ",
+        "n",
+        "toit"
+       ],
+       "بيت": [
+        "la maison de",
+        "بَيْتٌ",
+        "n",
+        "maison"
+       ],
+       "سلمى": [
+        "Salma",
+        "سَلْمَى",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَتِ السَّمَاءُ صَافِيَةً وَالْمَدِينَةُ الْقَدِيمَةُ هَادِئَةً تَحْتَهَا.",
+      "fr": "Le ciel était clair, et la vieille ville dormait, paisible, sous elle.",
+      "g": {
+       "السماء": [
+        "le ciel",
+        "سَمَاءٌ",
+        "n",
+        "ciel"
+       ],
+       "صافية": [
+        "clair",
+        "صَافٍ",
+        "a",
+        "clair"
+       ],
+       "والمدينة": [
+        "et la ville",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ],
+       "القديمة": [
+        "ancienne",
+        "قَدِيمٌ",
+        "a",
+        "ancien"
+       ],
+       "هادئة": [
+        "calme",
+        "هَادِئٌ",
+        "a",
+        "calme"
+       ],
+       "تحتها": [
+        "sous elle",
+        "تَحْتَ",
+        "r",
+        "sous"
+       ]
+      }
+     },
+     {
+      "ar": "أَخْرَجَتْ دَفْتَرَهَا وَقَلَمَهَا وَبَدَأَتْ تَكْتُبُ.",
+      "fr": "Elle sortit son carnet et son stylo, et se mit à écrire.",
+      "g": {
+       "أخرجت": [
+        "sortit",
+        "أَخْرَجَ",
+        "v",
+        "sortir"
+       ],
+       "دفترها": [
+        "son carnet",
+        "دَفْتَرٌ",
+        "n",
+        "carnet"
+       ],
+       "وقلمها": [
+        "et son stylo",
+        "قَلَمٌ",
+        "n",
+        "stylo"
+       ],
+       "وبدأت": [
+        "et commença",
+        "بَدَأَ",
+        "v",
+        "commencer"
+       ],
+       "تكتب": [
+        "à écrire",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ]
+      }
+     },
+     {
+      "ar": "كَتَبَتْ: «فَاسُ أَقْدَمُ مِنَ الرِّبَاطِ، وَهِيَ أَجْمَلُ مَدِينَةٍ رَأَيْتُهَا».",
+      "fr": "Elle écrivit : « Fès est plus ancienne que Rabat, et c'est la plus belle ville que j'aie vue. »",
+      "g": {
+       "كتبت": [
+        "écrivit",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ],
+       "فاس": [
+        "Fès",
+        "فَاسُ",
+        "np"
+       ],
+       "أقدم": [
+        "plus ancienne",
+        "قَدِيمٌ",
+        "a",
+        "ancien"
+       ],
+       "الرباط": [
+        "Rabat",
+        "الرِّبَاطُ",
+        "np"
+       ],
+       "وهي": [
+        "et c'est",
+        "هِيَ",
+        "p",
+        "elle"
+       ],
+       "أجمل": [
+        "la plus belle",
+        "أَجْمَلُ",
+        "a",
+        "beau"
+       ],
+       "مدينة": [
+        "une ville",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ],
+       "رأيتها": [
+        "je l'ai vue",
+        "رَأَى",
+        "v",
+        "voir"
+       ]
+      }
+     },
+     {
+      "ar": "«تَعَلَّمْتُ أَنَّ فَاطِمَةَ الْفِهْرِيَّةَ أَنْفَقَتْ مَالَهَا لِتَبْنِيَ مَكَانًا لِلْعِلْمِ».",
+      "fr": "« J'ai appris que Fatima al-Fihriya a dépensé son argent pour bâtir un lieu dédié au savoir. »",
+      "g": {
+       "تعلمت": [
+        "j'ai appris",
+        "تَعَلَّمَ",
+        "v",
+        "apprendre"
+       ],
+       "فاطمة": [
+        "Fatima",
+        "فَاطِمَةُ",
+        "np"
+       ],
+       "الفهرية": [
+        "al-Fihriya",
+        "الْفِهْرِيَّةُ",
+        "np"
+       ],
+       "أنفقت": [
+        "dépensa",
+        "أَنْفَقَ",
+        "v",
+        "dépenser"
+       ],
+       "مالها": [
+        "son argent",
+        "مَالٌ",
+        "n",
+        "argent"
+       ],
+       "لتبني": [
+        "pour bâtir",
+        "بَنَى",
+        "v",
+        "bâtir"
+       ],
+       "مكانا": [
+        "un lieu",
+        "مَكَانٌ",
+        "n",
+        "endroit"
+       ],
+       "للعلم": [
+        "pour le savoir",
+        "عِلْمٌ",
+        "n",
+        "science, savoir"
+       ]
+      }
+     },
+     {
+      "ar": "«وَتَعَلَّمْتُ مِنَ الْعَمِّ إِدْرِيسَ أَنَّ الصَّبْرَ يَصْنَعُ أَشْيَاءَ جَمِيلَةً».",
+      "fr": "« Et j'ai appris de l'oncle Idriss que la patience crée de belles choses. »",
+      "g": {
+       "وتعلمت": [
+        "et j'ai appris",
+        "تَعَلَّمَ",
+        "v",
+        "apprendre"
+       ],
+       "العم": [
+        "l'oncle",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "إدريس": [
+        "Idriss",
+        "إِدْرِيسُ",
+        "np"
+       ],
+       "الصبر": [
+        "la patience",
+        "صَبْرٌ",
+        "n",
+        "patience"
+       ],
+       "يصنع": [
+        "fait",
+        "صَنَعَ",
+        "v",
+        "fabriquer, faire"
+       ],
+       "أشياء": [
+        "des choses",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ],
+       "جميلة": [
+        "belles",
+        "جَمِيلٌ",
+        "a",
+        "beau"
+       ]
+      }
+     },
+     {
+      "ar": "«وَتَعَلَّمْتُ أَنَّ الْإِنْسَانَ الطَّيِّبَ يُعِيدُ مَا لَيْسَ لَهُ».",
+      "fr": "« Et j'ai appris qu'une personne de cœur rend ce qui n'est pas à elle. »",
+      "g": {
+       "وتعلمت": [
+        "et j'ai appris",
+        "تَعَلَّمَ",
+        "v",
+        "apprendre"
+       ],
+       "الإنسان": [
+        "la personne",
+        "إِنْسَانٌ",
+        "n",
+        "être humain"
+       ],
+       "الطيب": [
+        "bonne",
+        "طَيِّبٌ",
+        "a",
+        "bon"
+       ],
+       "يعيد": [
+        "rend",
+        "أَعَادَ",
+        "v",
+        "rendre"
+       ],
+       "ما": [
+        "ce qui",
+        "مَا",
+        "x",
+        "ce qui"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ كَتَبَتْ آخِرَ جُمْلَةٍ: «سَأَعُودُ إِلَى فَاسَ، وَلَنْ أَنْسَى هَذَا الْأُسْبُوعَ».",
+      "fr": "Puis elle écrivit une dernière phrase : « Je reviendrai à Fès, et je n'oublierai pas cette semaine. »",
+      "g": {
+       "كتبت": [
+        "écrivit",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ],
+       "آخر": [
+        "dernière",
+        "آخِرٌ",
+        "a",
+        "dernier"
+       ],
+       "جملة": [
+        "une phrase",
+        "جُمْلَةٌ",
+        "n",
+        "phrase"
+       ],
+       "سأعود": [
+        "je reviendrai",
+        "عَادَ",
+        "v",
+        "revenir"
+       ],
+       "فاس": [
+        "Fès",
+        "فَاسُ",
+        "np"
+       ],
+       "ولن": [
+        "et ne… pas (futur)",
+        "لَنْ",
+        "x",
+        "ne… pas (futur)"
+       ],
+       "أنسى": [
+        "j'oublierai",
+        "نَسِيَ",
+        "v",
+        "oublier"
+       ],
+       "الأسبوع": [
+        "la semaine",
+        "أُسْبُوعٌ",
+        "n",
+        "semaine"
+       ]
+      }
+     },
+     {
+      "ar": "رَنَّ هَاتِفُ لِينَا وَكَانَتْ أُمُّهَا تَسْأَلُ عَنْهَا.",
+      "fr": "Le téléphone de Lina sonna : sa mère demandait de ses nouvelles.",
+      "g": {
+       "رن": [
+        "sonna",
+        "رَنَّ",
+        "v",
+        "sonner"
+       ],
+       "هاتف": [
+        "le téléphone de",
+        "هَاتِفٌ",
+        "n",
+        "téléphone"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "وكانت": [
+        "et c'était",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "أمها": [
+        "sa mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "تسأل": [
+        "demandait",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ]
+      }
+     },
+     {
+      "ar": "ضَحِكَتْ لِينَا وَقَالَتْ: «أَنَا سَعِيدَةٌ، وَعِنْدِي أَلْفُ حِكَايَةٍ لَكِ يَا أُمِّي».",
+      "fr": "Lina rit et dit : « Je suis heureuse, et j'ai mille histoires à te raconter, maman. »",
+      "g": {
+       "ضحكت": [
+        "rit",
+        "ضَحِكَ",
+        "v",
+        "rire"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "وقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "سعيدة": [
+        "heureuse",
+        "سَعِيدٌ",
+        "a",
+        "heureux"
+       ],
+       "وعندي": [
+        "et j'ai",
+        "عِنْدَ",
+        "r",
+        "chez, avoir"
+       ],
+       "ألف": [
+        "mille",
+        "أَلْفٌ",
+        "n",
+        "mille"
+       ],
+       "حكاية": [
+        "une histoire",
+        "حِكَايَةٌ",
+        "n",
+        "histoire"
+       ],
+       "أمي": [
+        "maman",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الثَّانِي عَشَرَ: دَفْتَرُ لِينَا",
+   "titreFr": "Chapitre 12 : Le carnet de Lina"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+4501 | ظَاهِرَةٌ | phénomène | n | 
+4502 | ظَرْفٌ | circonstance, enveloppe | n | 
+4503 | ظُهُورٌ | apparition | n | 
+4504 | عَائِدٌ | revenu, rendement | n | 
+4505 | عِبْءٌ | fardeau | n | 
+4506 | عِتَابٌ | reproche | n | 
+4507 | عَتَبَةٌ | seuil | n | 
+4508 | عَدَاوَةٌ | hostilité | n | 
+4509 | عَدَسٌ | lentilles | n | 
+4510 | عُذْرٌ | excuse | n | 
+4511 | عُزْلَةٌ | isolement | n | 
+4512 | عَصًا | bâton | n | 
+4513 | عُضْوٌ | membre, organe | n | 
+4514 | عَطَاءٌ | don, offrande | n | 
+4515 | عَطِيَّةٌ | don | n | 
+4516 | عَظَمَةٌ | grandeur | n | 
+4517 | عِقَابٌ | punition | n | 
+4518 | عُلُوٌّ | hauteur, élévation | n | 
+4519 | عَمُودٌ | pilier, colonne | n | 
+4520 | عَمًى | cécité | n | 
+4521 | عِنَايَةٌ | soin, attention | n | 
+4522 | عَوْدَةٌ | retour | n | 
+4523 | عَوْنٌ | aide, assistance | n | 
+4524 | عَيْبٌ | défaut, honte | n | 
+4525 | عَيْشٌ | vie, subsistance | n | 
+4526 | غَالِبِيَّةٌ | majorité | n | 
+4527 | غَرَامٌ | passion amoureuse | n | 
+4528 | غُرُورٌ | orgueil, illusion | n | 
+4529 | غَزْوٌ | invasion, raid | n | 
+4530 | غَسِيلٌ | lessive | n | 
+4531 | غُصْنٌ | branche | n | 
+4532 | غِطَاءٌ | couvercle, couverture | n | 
+4533 | غُفْرَانٌ | pardon | n | 
+4534 | غِلَافٌ | enveloppe, couverture | n | 
+4535 | غِنَاءٌ | chant | n | 
+4536 | غِيَابٌ | absence | n | 
+4537 | غَيْرَةٌ | jalousie, zèle | n | 
+4538 | غَيْمَةٌ | nuage | n | 
+4539 | فَجْوَةٌ | brèche, écart | n | 
+4540 | فِرَارٌ | fuite | n | 
+4541 | فَرْحَةٌ | joie | n | 
+4542 | فَرَسٌ | jument, cheval | n | 
+4543 | فَسَادٌ | corruption | n | 
+4544 | فُسْحَةٌ | espace, pause | n | 
+4545 | فُضُولٌ | curiosité | n | 
+4546 | فِقْدَانٌ | perte | n | 
+4547 | فَوْجٌ | groupe, détachement | n | 
+4548 | فَوْضَى | désordre, chaos | n | 
+4549 | قَاعَةٌ | salle | n | 
+4550 | قِتَالٌ | combat | n | 
+4551 | قَسْوَةٌ | dureté, cruauté | n | 
+4552 | قَمْحٌ | blé | n | 
+4553 | قِنَاعٌ | masque | n | 
+4554 | قَوْسٌ | arc, parenthèse | n | 
+4555 | قِيَادَةٌ | direction, commandement, conduite | n | 
+4556 | كَابُوسٌ | cauchemar | n | 
+4557 | كِبْرِيَاءُ | orgueil | n | 
+4558 | كِتَابَةٌ | écriture | n | 
+4559 | كُتْلَةٌ | masse, bloc | n | 
+4560 | كَثَافَةٌ | densité | n | 
+4561 | كَمَالٌ | perfection | n | 
+4562 | كَنْزٌ | trésor | n | 
+4563 | كِيَانٌ | entité, être | n | 
+4564 | لُؤْلُؤٌ | perle | n | 
+4565 | لَبَنٌ | lait, lait caillé | n | 
+4566 | لَحْنٌ | mélodie, faute de langue | n | 
+4567 | لَذَّةٌ | plaisir | n | 
+4568 | لُغْزٌ | énigme | n | 
+4569 | لُقْمَةٌ | bouchée | n | 
+4570 | لَوْحَةٌ | tableau, panneau | n | 
+4571 | لَيْمُونٌ | citron | n | 
+4572 | مُؤَامَرَةٌ | complot | n | 
+4573 | مُتْعَةٌ | plaisir, jouissance | n | 
+4574 | مَجْهُودٌ | effort | n | 
+4575 | مِدْفَعٌ | canon | n | 
+4576 | مُذَكِّرَةٌ | note, mémoire | n | 
+4577 | مُرَاجَعَةٌ | révision, vérification | n | 
+4578 | مُرُورٌ | passage, circulation | n | 
+4579 | مُزَارِعٌ | agriculteur, fermier | n | 
+4580 | مَزِيجٌ | mélange | n | 
+4581 | مَعَاشٌ | pension, subsistance | n | 
+4582 | مَلَلٌ | ennui, lassitude | n | 
+4583 | مُنْتَصَفٌ | milieu | n | 
+4584 | مَنْشُورٌ | publication, tract | n | 
+4585 | مَوْجٌ | vagues | n | 
+4586 | نَادٍ | club | n | 
+4587 | نَبَأٌ | nouvelle, annonce | n | 
+4588 | نِدَاءٌ | appel | n | 
+4589 | نُسْخَةٌ | exemplaire, copie | n | 
+4590 | نَسِيجٌ | tissu, étoffe | n | 
+4591 | نَشِيدٌ | hymne, chant | n | 
+4592 | نَغْمَةٌ | note, mélodie | n | 
+4593 | نُفُوذٌ | influence, pénétration | n | 
+4594 | نِقَاشٌ | discussion | n | 
+4595 | نُكْتَةٌ | plaisanterie, point subtil | n | 
+4596 | نَهْضَةٌ | renaissance, essor | n | 
+4597 | نَوْبَةٌ | tour, crise | n | 
+4598 | هُدُوءٌ | calme | n | 
+4599 | هَرَمٌ | pyramide, vieillesse | n | 
+4600 | هِمَّةٌ | ardeur, détermination | n | 
+4601 | وَحْشٌ | bête sauvage, monstre | n | 
+4602 | وِرَاثَةٌ | hérédité, succession | n | 
+4603 | وَرْشَةٌ | atelier | n | 

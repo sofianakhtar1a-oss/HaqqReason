@@ -7,7 +7,7 @@ export const VERBES_PLUS = themeAr(
   "Les verbes des formes dérivées II à X les plus courants, avec leur inaccompli et leur nom d'action.",
   "Activity",
   `
-عَلَّمَ | enseigner | v | A2 | ʿallama | يُعَلِّمُ · تَعْلِيمٌ | عَلَّمَ الْمُعَلِّمُ الطُّلَّابَ الْقِرَاءَةَ. | Le professeur a appris la lecture aux élèves.
+عَلَّمَ | enseigner | v | A2 | ʿallama | يُعَلِّمُ · تَعْلِيمٌ | عَلَّمَ الْمُعَلِّمُ الطُّلَّابَ الْقِرَاءَةَ. | Le professeur a enseigné la lecture aux élèves.
 تَعَلَّمَ | apprendre | v | A2 | taʿallama | يَتَعَلَّمُ · تَعَلُّمٌ | تَعَلَّمَ الْوَلَدُ الْعَرَبِيَّةَ. | Le garçon a appris l'arabe.
 سَافَرَ | voyager | v | A2 | sāfara | يُسَافِرُ · مُسَافَرَةٌ | سَافَرَ أَبِي إِلَى الْمَغْرِبِ. | Mon père a voyagé au Maroc.
 أَرْسَلَ | envoyer | v | A2 | arsala | يُرْسِلُ · إِرْسَالٌ | أَرْسَلَ أَخِي رِسَالَةً إِلَى صَدِيقِهِ. | Mon frère a envoyé une lettre à son ami.
@@ -34,7 +34,7 @@ export const VERBES_PLUS = themeAr(
 حَاوَلَ | essayer, tenter | v | B1 | ḥāwala | يُحَاوِلُ · مُحَاوَلَةٌ | حَاوَلَ الْوَلَدُ أَنْ يَفْتَحَ الْبَابَ. | Le garçon a essayé d'ouvrir la porte.
 قَابَلَ | rencontrer | v | B1 | qābala | يُقَابِلُ · مُقَابَلَةٌ | قَابَلْتُ الْمُدِيرَ أَمْسِ. | J'ai rencontré le directeur hier.
 نَاقَشَ | discuter (d'un sujet) | v | B2 | nāqasha | يُنَاقِشُ · مُنَاقَشَةٌ | نَاقَشَ الطُّلَّابُ الْمَوْضُوعَ. | Les élèves ont débattu du sujet.
-شَاهَدَ | observer, regarder | v | B1 | shāhada | يُشَاهِدُ · مُشَاهَدَةٌ | شَاهَدَ الْأَطْفَالُ الْبَحْرَ. | Les enfants ont contemplé la mer.
+شَاهَدَ | regarder, observer | v | B1 | shāhada | يُشَاهِدُ · مُشَاهَدَةٌ | شَاهَدَ الْأَطْفَالُ الْبَحْرَ. | Les enfants ont regardé la mer.
 تَذَكَّرَ | se rappeler | v | B1 | tadhakkara | يَتَذَكَّرُ · تَذَكُّرٌ | تَذَكَّرْتُ وَجْهَ جَدَّتِي. | Je me suis rappelé le visage de ma grand-mère.
 تَقَدَّمَ | avancer, progresser | v | B1 | taqaddama | يَتَقَدَّمُ · تَقَدُّمٌ | تَقَدَّمَ الطَّالِبُ إِلَى الْأَمَامِ. | L'élève s'est avancé.
 تَغَيَّرَ | changer (de lui-même) | v | B1 | taghayyara | يَتَغَيَّرُ · تَغَيُّرٌ | تَغَيَّرَ الْجَوُّ فِي الشِّتَاءِ. | Le temps a changé en hiver.

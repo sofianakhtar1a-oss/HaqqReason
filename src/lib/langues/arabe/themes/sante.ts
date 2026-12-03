@@ -30,7 +30,7 @@ export const SANTE = themeAr(
 حَسَاسِيَّةٌ | allergie | n | B1 | ḥasāsiyya | حَسَاسِيَّاتٌ | عِنْدِي حَسَاسِيَّةٌ مِنَ الْغُبَارِ. | J'ai une allergie à la poussière.
 عَدْوَى | contagion | n | B1 | ʿadwā | - | الْعَدْوَى تَنْتَقِلُ بِسُرْعَةٍ. | La contagion se transmet vite.
 فَحْصٌ | examen | n | B1 | faḥṣ | فُحُوصٌ | أَجْرَى الطَّبِيبُ فَحْصًا كَامِلًا. | Le médecin a fait un examen complet.
-حَقْنَةٌ | piqûre | n | B1 | ḥuqna | حُقَنٌ | أَخَذَ الطِّفْلُ حَقْنَةً. | L'enfant a reçu une piqûre.
+حُقْنَةٌ | piqûre | n | B1 | ḥuqna | حُقَنٌ | أَخَذَ الطِّفْلُ حَقْنَةً. | L'enfant a reçu une piqûre.
 ضَمَادٌ | pansement | n | B2 | ḍamād | ضَمَادَاتٌ | وَضَعَ الطَّبِيبُ ضَمَادًا عَلَى الْجُرْحِ. | Le médecin a mis un pansement sur la plaie.
 إِسْعَافٌ | secours, urgence | n | B1 | isʿāf | - | وَصَلَتْ سَيَّارَةُ الْإِسْعَافِ بِسُرْعَةٍ. | L'ambulance est arrivée vite.
 شِفَاءٌ | guérison | n | A2 | shifāʾ | - | نَسْأَلُ اللّٰهَ الشِّفَاءَ لِلْمَرِيضِ. | Nous demandons à Dieu la guérison pour le malade.
@@ -39,7 +39,7 @@ export const SANTE = themeAr(
 مَرِضَ | tomber malade | v | A1 | mariḍa | يَمْرَضُ · مَرَضٌ | مَرِضَ الْوَلَدُ فِي الشِّتَاءِ. | Le garçon est tombé malade en hiver.
 سَعَلَ | tousser | v | B1 | saʿala | يَسْعُلُ · سُعَالٌ | سَعَلَ الرَّجُلُ طَوِيلًا. | L'homme a toussé longtemps.
 عَطَسَ | éternuer | v | B1 | ʿaṭasa | يَعْطِسُ · عُطَاسٌ | عَطَسَ الطِّفْلُ ثَلَاثَ مَرَّاتٍ. | L'enfant a éternué trois fois.
-عَالَجَ | soigner, traiter | v | A2 | ʿālaja | يُعَالِجُ · عِلَاجٌ | يُعَالِجُ الطَّبِيبُ الْمَرْضَى. | Le médecin soigne les malades.
+عَالَجَ | soigner, traiter | v | A2 | ʿālaja | يُعَالِجُ · مُعَالَجَةٌ | يُعَالِجُ الطَّبِيبُ الْمَرْضَى. | Le médecin soigne les malades.
 فَحَصَ | examiner | v | B1 | faḥaṣa | يَفْحَصُ · فَحْصٌ | فَحَصَ الطَّبِيبُ عَيْنَيَّ. | Le médecin a examiné mes yeux.
 تَعَافَى | se rétablir | v | B1 | taʿāfā | يَتَعَافَى · تَعَافٍ | تَعَافَى الْمَرِيضُ بَعْدَ أُسْبُوعٍ. | Le malade s'est rétabli au bout d'une semaine.
 اِرْتَاحَ | se reposer | v | A2 | irtāḥa | يَرْتَاحُ · اِرْتِيَاحٌ | اِرْتَاحَ الْمَرِيضُ فِي الْفِرَاشِ. | Le malade s'est reposé dans le lit.

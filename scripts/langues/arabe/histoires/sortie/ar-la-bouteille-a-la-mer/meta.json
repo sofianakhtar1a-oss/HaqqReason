@@ -1,0 +1,132 @@
+{
+  "id": "ar-la-bouteille-a-la-mer",
+  "titre": "زُجَاجَةٌ فِي الْبَحْرِ",
+  "titreFr": "La bouteille à la mer",
+  "auteur": "HaqqReason",
+  "niveau": "A1",
+  "genre": "Aventure",
+  "longue": true,
+  "resume": "Après une tempête, Adam, dix ans, trouve sur la plage d'Essaouira une bouteille avec un message en arabe écrit par une fille de Bretagne. Il répond, et les lettres traversent la mer. Mais se verront-ils un jour ?",
+  "questions": [
+    {
+      "q": "Quel est le métier de l'oncle d'Adam ?",
+      "o": [
+        "Il est pêcheur",
+        "Il est professeur",
+        "Il est facteur"
+      ],
+      "i": "Relis la première page.",
+      "e": "L'oncle Rachid est pêcheur : chaque matin, il sort en mer dans son bateau."
+    },
+    {
+      "q": "Pourquoi l'oncle ne sort-il pas en mer un jour ?",
+      "o": [
+        "À cause d'une grande tempête",
+        "Parce qu'il est malade",
+        "Parce que le bateau est cassé"
+      ],
+      "i": "Relis la deuxième page.",
+      "e": "Le vent est très fort et la mer est en colère : c'est une grande tempête."
+    },
+    {
+      "q": "Que trouve Adam sur la plage ?",
+      "o": [
+        "Une bouteille avec une feuille",
+        "Un coquillage et un poisson",
+        "Un vieux bateau"
+      ],
+      "i": "Relis la troisième page.",
+      "e": "Adam voit quelque chose qui brille : c'est une bouteille, avec une feuille dedans."
+    },
+    {
+      "q": "Qui a écrit le message ?",
+      "o": [
+        "Léa, une fille de dix ans",
+        "Un pêcheur français",
+        "Une professeure d'arabe"
+      ],
+      "i": "Relis la quatrième page.",
+      "e": "Léa a dix ans, elle habite en France et apprend l'arabe."
+    },
+    {
+      "q": "Que veut Léa dans son message ?",
+      "o": [
+        "Un ami",
+        "Un bateau",
+        "Un livre"
+      ],
+      "i": "Relis la fin de la quatrième page.",
+      "e": "Léa écrit : « Qui la trouvera ? Je veux un ami. »"
+    },
+    {
+      "q": "Qui aide Adam à répondre ?",
+      "o": [
+        "Son oncle Rachid",
+        "Son père",
+        "Son professeur"
+      ],
+      "i": "Relis la cinquième page.",
+      "e": "L'oncle Rachid répond « Bien sûr ! » quand Adam lui demande de l'aider."
+    },
+    {
+      "q": "Où trouve-t-on l'adresse de Léa ?",
+      "o": [
+        "Dans son message",
+        "Sur la plage",
+        "Dans un livre"
+      ],
+      "i": "Relis les pages quatre et sept.",
+      "e": "Léa a écrit son adresse dans le message ; Adam la copie sur l'enveloppe."
+    },
+    {
+      "q": "Où Adam et son oncle envoient-ils la lettre ?",
+      "o": [
+        "Au bureau de poste",
+        "Au port",
+        "À l'école"
+      ],
+      "i": "Relis la septième page.",
+      "e": "Ils vont au bureau de poste, où l'oncle paie le timbre."
+    },
+    {
+      "q": "Que dit Léa de l'eau chez elle, dans sa lettre ?",
+      "o": [
+        "Elle est froide",
+        "Elle est chaude",
+        "Elle est verte"
+      ],
+      "i": "Relis la neuvième page.",
+      "e": "Léa écrit : « Chez nous, l'eau est froide ! »"
+    },
+    {
+      "q": "Que dit Adam de la mer de Léa et de la sienne ?",
+      "o": [
+        "C'est la même mer",
+        "Ce sont deux mers différentes",
+        "La sienne est plus petite"
+      ],
+      "i": "Relis la dixième page.",
+      "e": "Adam dit : « C'est la même mer ! »"
+    },
+    {
+      "q": "Quelle belle nouvelle Léa annonce-t-elle ?",
+      "o": [
+        "Elle vient à Essaouira en été",
+        "Elle quitte l'école",
+        "Elle envoie une autre bouteille"
+      ],
+      "i": "Relis la onzième page.",
+      "e": "Léa et ses parents viennent au Maroc, à Essaouira, en été."
+    },
+    {
+      "q": "Où Adam et Léa se retrouvent-ils ?",
+      "o": [
+        "Au port, près du bateau bleu",
+        "Sur la plage",
+        "À l'école"
+      ],
+      "i": "Relis les deux dernières pages.",
+      "e": "Ils se retrouvent au port, près du bateau bleu de l'oncle Rachid."
+    }
+  ]
+}

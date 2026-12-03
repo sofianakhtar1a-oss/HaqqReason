@@ -57,12 +57,12 @@ export default async function MerciPremium({ searchParams }: Props) {
               <span className="badge-premium-texte texte-or">Accès premium</span>
             </span>
             <p className="max-w-[48ch] text-lg text-encre-douce">
-              Tout est ouvert : chaque histoire, chaque dictée, chaque outil, et les examens du Truchement.
+              Tout est ouvert : chaque histoire, chaque dictée, chaque outil, et les examens du Polyglotte.
               {a?.fin_periode ? ` Ton abonnement ${a.formule === "annee" ? "annuel" : "mensuel"} se renouvelle le ${date(a.fin_periode)}.` : ""} Stripe t&apos;envoie le reçu par e-mail.
             </p>
             <div className="mt-2 flex flex-wrap justify-center gap-3">
               <Link href="/langues" className="bouton bouton-principal bouton-premium">
-                Ouvrir Le Truchement
+                Ouvrir Le Polyglotte
               </Link>
               <Link href="/utilisateur" className="bouton bouton-discret">
                 Tous les espaces

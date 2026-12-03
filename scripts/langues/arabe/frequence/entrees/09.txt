@@ -1,0 +1,326 @@
+3954 | عَوَّامَةٌ | bouée | n | C1 | ʿawwāma | عَوَّامَاتٌ | رَأَيْنَا عَوَّامَةً حَمْرَاءَ فِي الْبَحْرِ. | Nous avons vu une bouée rouge dans la mer.
+3955 | غَوَّاصٌ | plongeur | n | C1 | ghawwāṣ | غَوَّاصُونَ | نَزَلَ الْغَوَّاصُ إِلَى قَاعِ الْبَحْرِ. | Le plongeur est descendu au fond de la mer.
+3956 | غَوَّاصَةٌ | sous-marin | n | C1 | ghawwāṣa | غَوَّاصَاتٌ | ظَهَرَتِ الْغَوَّاصَةُ فَجْأَةً قُرْبَ السَّاحِلِ. | Le sous-marin est apparu soudain près de la côte.
+3957 | مِنْظَارٌ | jumelles, télescope | n | C1 | minẓār | مَنَاظِيرُ | نَظَرَ الرَّجُلُ فِي الْمِنْظَارِ إِلَى الْجَبَلِ. | L'homme a regardé la montagne dans les jumelles.
+3958 | بُوصَلَةٌ | boussole | n | C1 | būṣala | بُوصَلَاتٌ | تُشِيرُ الْبُوصَلَةُ دَائِمًا إِلَى الشَّمَالِ. | La boussole indique toujours le nord.
+3959 | مُرْشِدٌ | guide | n | C1 | murshid | مُرْشِدُونَ | قَادَنَا الْمُرْشِدُ فِي الْمَتْحَفِ الْقَدِيمِ. | Le guide nous a conduits dans l'ancien musée.
+3960 | مُغَامِرٌ | aventurier | n | C1 | mughāmir | مُغَامِرُونَ | الْمُغَامِرُ يُحِبُّ السَّفَرَ إِلَى أَمَاكِنَ بَعِيدَةٍ. | L'aventurier aime voyager vers des endroits lointains.
+3961 | مُسْتَكْشِفٌ | explorateur | n | C1 | mustakshif | مُسْتَكْشِفُونَ | وَصَلَ الْمُسْتَكْشِفُ إِلَى جَزِيرَةٍ مَجْهُولَةٍ. | L'explorateur est arrivé sur une île inconnue.
+3962 | رَحَّالٌ | voyageur | n | C1 | raḥḥāl | رَحَّالُونَ | كَتَبَ الرَّحَّالُ عَنْ بِلَادٍ كَثِيرَةٍ. | Le voyageur a écrit sur de nombreux pays.
+3963 | قَافِلَةٌ | caravane | n | C1 | qāfila | قَوَافِلُ | سَارَتِ الْقَافِلَةُ فِي الصَّحْرَاءِ لَيْلًا. | La caravane a marché la nuit dans le désert.
+3964 | مَنْزِلَةٌ | rang, statut, étape | n | C1 | manzila | مَنَازِلُ | لِلْعِلْمِ مَنْزِلَةٌ عَظِيمَةٌ فِي الْإِسْلَامِ. | Le savoir a un rang élevé dans l'islam.
+3965 | مِدْفَأَةٌ | cheminée, chauffage | n | C1 | midfaʾa | مَدَافِئُ | جَلَسْنَا حَوْلَ الْمِدْفَأَةِ فِي الشِّتَاءِ. | Nous nous sommes assis autour de la cheminée en hiver.
+3966 | مُكَيِّفٌ | climatiseur | n | C1 | mukayyif | مُكَيِّفَاتٌ | شَغَّلَ أَبِي الْمُكَيِّفَ لِأَنَّ الْجَوَّ حَارٌّ. | Mon père a allumé le climatiseur parce qu'il fait chaud.
+3967 | بَوَّابٌ | portier | n | C1 | bawwāb | بَوَّابُونَ | سَأَلْنَا الْبَوَّابَ عَنْ مَوْعِدِ الزِّيَارَةِ. | Nous avons interrogé le portier sur l'heure de la visite.
+3968 | حَارِسٌ | gardien | n | C1 | ḥāris | حُرَّاسٌ | يَقِفُ الْحَارِسُ أَمَامَ بَابِ الْمَصْنَعِ. | Le gardien se tient devant la porte de l'usine.
+3969 | حِرَاسَةٌ | garde, surveillance | n | C1 | ḥirāsa | - | الْحِرَاسَةُ مُشَدَّدَةٌ حَوْلَ الْمَبْنَى. | La garde est renforcée autour du bâtiment.
+3970 | مُرَاقِبٌ | contrôleur, observateur | n | C1 | murāqib | مُرَاقِبُونَ | كَتَبَ الْمُرَاقِبُ تَقْرِيرًا عَنِ الْمَدْرَسَةِ. | Le contrôleur a rédigé un rapport sur l'école.
+3971 | مُرَاقَبَةٌ | surveillance, contrôle | n | C1 | murāqaba | - | الْمُرَاقَبَةُ الدَّائِمَةُ تَمْنَعُ الْأَخْطَاءَ. | Le contrôle permanent évite les erreurs.
+3972 | رَقِيبٌ | surveillant, sergent | n | C1 | raqīb | رُقَبَاءُ | وَقَفَ الرَّقِيبُ أَمَامَ الْجُنُودِ. | Le sergent s'est tenu devant les soldats.
+3973 | مُفَتِّشٌ | inspecteur | n | C1 | mufattish | مُفَتِّشُونَ | زَارَ الْمُفَتِّشُ الْمَدْرَسَةَ صَبَاحًا. | L'inspecteur a visité l'école le matin.
+3974 | مُحَقِّقٌ | enquêteur, éditeur critique (d'un texte) | n | C1 | muḥaqqiq | مُحَقِّقُونَ | سَأَلَ الْمُحَقِّقُ الشَّاهِدَ عَنِ الْحَادِثِ. | L'enquêteur a interrogé le témoin sur l'accident.
+3975 | مُحَلِّلٌ | analyste | n | C1 | muḥallil | مُحَلِّلُونَ | يَعْمَلُ أَخِي مُحَلِّلًا مَالِيًّا فِي مَصْرِفٍ. | Mon frère travaille comme analyste financier dans une banque.
+3976 | بَاحِثٌ | chercheur | n | C1 | bāḥith | بَاحِثُونَ | يَعْمَلُ الْبَاحِثُ فِي مَخْبَرِ الْجَامِعَةِ. | Le chercheur travaille dans le laboratoire de l'université.
+3977 | مُكْتَشِفٌ | découvreur | n | C1 | muktashif | مُكْتَشِفُونَ | كَانَ الْمُكْتَشِفُ أَوَّلَ مَنْ رَأَى الْجَزِيرَةَ. | Le découvreur fut le premier à voir l'île.
+3978 | مُخْتَرِعٌ | inventeur | n | C1 | mukhtariʿ | مُخْتَرِعُونَ | صَنَعَ الْمُخْتَرِعُ آلَةً جَدِيدَةً. | L'inventeur a fabriqué une nouvelle machine.
+3979 | مُفَكِّرٌ | penseur | n | C1 | mufakkir | مُفَكِّرُونَ | يَقْرَأُ الْمُفَكِّرُ كَثِيرًا قَبْلَ أَنْ يَكْتُبَ. | Le penseur lit beaucoup avant d'écrire.
+3980 | أَدِيبٌ | homme de lettres, écrivain | n | C1 | adīb | أُدَبَاءُ | الْأَدِيبُ يَكْتُبُ الشِّعْرَ وَالْقِصَصَ. | L'homme de lettres écrit de la poésie et des récits.
+3981 | نَاقِدٌ | critique | n | C1 | nāqid | نُقَّادٌ | كَتَبَ النَّاقِدُ مَقَالًا عَنِ الرِّوَايَةِ. | Le critique a écrit un article sur le roman.
+3982 | نَاسِخٌ | copiste | n | C1 | nāsikh | نُسَّاخٌ | نَسَخَ النَّاسِخُ الْكِتَابَ بِيَدِهِ. | Le copiste a copié le livre à la main.
+3983 | خَطَّاطٌ | calligraphe | n | C1 | khaṭṭāṭ | خَطَّاطُونَ | كَتَبَ الْخَطَّاطُ الْآيَةَ بِخَطٍّ جَمِيلٍ. | Le calligraphe a écrit le verset d'une belle écriture.
+3984 | رَسَّامٌ | peintre, dessinateur | n | C1 | rassām | رَسَّامُونَ | رَسَمَ الرَّسَّامُ لَوْحَةً عَنِ الْبَحْرِ. | Le peintre a réalisé un tableau sur la mer.
+3985 | نَحَّاتٌ | sculpteur | n | C1 | naḥḥāt | نَحَّاتُونَ | يَنْحَتُ النَّحَّاتُ التِّمْثَالَ مِنَ الْحَجَرِ. | Le sculpteur taille la statue dans la pierre.
+3986 | مُصَوِّرٌ | photographe | n | C1 | muṣawwir | مُصَوِّرُونَ | الْتَقَطَ الْمُصَوِّرُ صُورَةً لِلْعَرُوسَيْنِ. | Le photographe a pris une photo des mariés.
+3987 | عَازِفٌ | musicien | n | C1 | ʿāzif | عَازِفُونَ | عَزَفَ الْعَازِفُ لَحْنًا هَادِئًا عَلَى الْعُودِ. | Le musicien a joué une mélodie douce au luth.
+3988 | مُطْرِبٌ | chanteur, artiste | n | C1 | muṭrib | مُطْرِبُونَ | غَنَّى الْمُطْرِبُ أُغْنِيَةً قَدِيمَةً. | Le chanteur a chanté une vieille chanson.
+3989 | رَاقِصٌ | danseur | n | C1 | rāqiṣ | رَاقِصُونَ | يَتَدَرَّبُ الرَّاقِصُ كُلَّ يَوْمٍ. | Le danseur s'entraîne chaque jour.
+3990 | مُهَرِّجٌ | clown | n | C1 | muharrij | مُهَرِّجُونَ | ضَحِكَ الْأَطْفَالُ مِنَ الْمُهَرِّجِ. | Les enfants ont ri du clown.
+3991 | سَاحِرٌ | sorcier, magicien | n | C1 | sāḥir | سَحَرَةٌ | قَرَأْتُ قِصَّةَ سَاحِرٍ يَعِيشُ فِي قَصْرٍ قَدِيمٍ. | J'ai lu l'histoire d'un sorcier qui vit dans un vieux château.
+3992 | كَاهِنٌ | prêtre, devin | n | C1 | kāhin | كَهَنَةٌ | كَانَ الْكَاهِنُ يَخْدُمُ فِي الْمَعْبَدِ. | Le prêtre servait dans le temple.
+3993 | رَاهِبٌ | moine | n | C1 | rāhib | رُهْبَانٌ | يَعِيشُ الرَّاهِبُ فِي الدَّيْرِ بَعِيدًا عَنِ النَّاسِ. | Le moine vit au monastère, loin des gens.
+3994 | قِسِّيسٌ | prêtre (chrétien) | n | C1 | qissīs | قِسِّيسُونَ · قَسَاوِسَةٌ | تَحَدَّثَ الْقِسِّيسُ إِلَى الْمُصَلِّينَ فِي الْكَنِيسَةِ. | Le prêtre s'est adressé aux fidèles dans l'église.
+3995 | أَبْدَى | manifester, exprimer | v | C1 | abdā | يُبْدِي · إِبْدَاءٌ | أَبْدَى الْمُدِيرُ رَأْيَهُ فِي الْمَوْضُوعِ. | Le directeur a exprimé son avis sur le sujet.
+3996 | أَبْقَى | garder, maintenir, laisser | v | C1 | abqā | يُبْقِي · إِبْقَاءٌ | أَبْقَى الْوَلَدُ الْبَابَ مَفْتُوحًا. | Le garçon a laissé la porte ouverte.
+3997 | أَشْرَفَ | superviser, dominer, être sur le point de | v | C1 | ashrafa | يُشْرِفُ · إِشْرَافٌ | يُشْرِفُ الْمُعَلِّمُ عَلَى تَنْظِيمِ الرِّحْلَةِ. | Le maître supervise l'organisation du voyage.
+3998 | بَاتَ | passer la nuit, devenir | v | C1 | bāta | يَبِيتُ · مَبِيتٌ | بَاتَ الضُّيُوفُ عِنْدَنَا فِي تِلْكَ اللَّيْلَةِ. | Les invités ont passé la nuit chez nous cette nuit-là.
+3999 | تَفَاءَلَ | être optimiste | v | C1 | tafāʾala | يَتَفَاءَلُ · تَفَاؤُلٌ | تَفَاءَلَ النَّاسُ بِقُدُومِ الرَّبِيعِ. | Les gens se sont montrés optimistes à l'arrivée du printemps.
+4000 | دَارَ | tourner, se dérouler | v | C1 | dāra | يَدُورُ · دَوَرَانٌ | تَدُورُ الْأَرْضُ حَوْلَ الشَّمْسِ. | La Terre tourne autour du soleil.
+4001 | رَحَلَ | partir, s'en aller | v | C1 | raḥala | يَرْحَلُ · رَحِيلٌ | رَحَلَ الْمُسَافِرُونَ مِنَ الْمَدِينَةِ فَجْرًا. | Les voyageurs ont quitté la ville à l'aube.
+4002 | عَاوَنَ | aider, coopérer avec | v | C1 | ʿāwana | يُعَاوِنُ · مُعَاوَنَةٌ | عَاوَنَ الطُّلَّابُ مُعَلِّمَهُمْ فِي تَنْظِيفِ الْقَاعَةِ. | Les élèves ont aidé leur maître à nettoyer la salle.
+4003 | أَمْسَى | devenir, se trouver le soir | v | C1 | amsā | يُمْسِي · إِمْسَاءٌ | أَمْسَى الْجَوُّ بَارِدًا بَعْدَ الْغُرُوبِ. | Le temps est devenu froid après le coucher du soleil.
+4004 | شَمِلَ | inclure, englober | v | C1 | shamila | يَشْمَلُ · شُمُولٌ | يَشْمَلُ الْعَرْضُ الْإِقَامَةَ وَالطَّعَامَ. | L'offre comprend l'hébergement et les repas.
+4005 | بَدَا | paraître, sembler | v | C1 | badā | يَبْدُو · بُدُوٌّ | يَبْدُو الطَّقْسُ جَمِيلًا الْيَوْمَ. | Le temps paraît beau aujourd'hui.
+4006 | تَأَلَّفَ | se composer de | v | C1 | taʾallafa | يَتَأَلَّفُ · تَأَلُّفٌ | يَتَأَلَّفُ الْكِتَابُ مِنْ ثَلَاثَةِ فُصُولٍ. | Le livre se compose de trois chapitres.
+4007 | تَكَوَّنَ | se former, être composé | v | C1 | takawwana | يَتَكَوَّنُ · تَكَوُّنٌ | تَتَكَوَّنُ الْأُسْرَةُ مِنْ خَمْسَةِ أَفْرَادٍ. | La famille est composée de cinq personnes.
+4008 | أَحْدَثَ | provoquer, produire | v | C1 | aḥdatha | يُحْدِثُ · إِحْدَاثٌ | أَحْدَثَ الْخَبَرُ ضَجَّةً كَبِيرَةً بَيْنَ النَّاسِ. | La nouvelle a provoqué un grand remue-ménage parmi les gens.
+4009 | فَتَاةٌ | jeune fille | n | C1 | fatāh | فَتَيَاتٌ | تَقْرَأُ الْفَتَاةُ كِتَابًا فِي الْحَدِيقَةِ. | La jeune fille lit un livre dans le jardin.
+4010 | وُجُودٌ | existence, présence | n | C1 | wujūd | - | وُجُودُ الْمَاءِ ضَرُورِيٌّ لِلْحَيَاةِ. | La présence d'eau est indispensable à la vie.
+4011 | عَدَمٌ | non-existence, absence, néant | n | C1 | ʿadam | - | عَدَمُ الْفَهْمِ سَبَبُ الْخَطَأِ. | Le manque de compréhension est la cause de l'erreur.
+4012 | إِمْكَانٌ | possibilité | n | C1 | imkān | - | هَلْ فِي الْإِمْكَانِ أَنْ نَلْتَقِيَ غَدًا؟ | Est-il possible que nous nous rencontrions demain ?
+4013 | كَلَامٌ | parole, discours | n | C1 | kalām | - | كَلَامُهُ وَاضِحٌ وَمُفِيدٌ. | Ses paroles sont claires et utiles.
+4014 | قَوْلٌ | parole, propos | n | C1 | qawl | أَقْوَالٌ | هٰذَا قَوْلٌ مَشْهُورٌ عِنْدَ الْعَرَبِ. | C'est un dicton célèbre chez les Arabes.
+4015 | كَنِيسَةٌ | église | n | C1 | kanīsa | كَنَائِسُ | تَقَعُ الْكَنِيسَةُ بِجَانِبِ السُّوقِ. | L'église se trouve à côté du marché.
+4016 | مَعْبَدٌ | temple | n | C1 | maʿbad | مَعَابِدُ | زَارَ السُّيَّاحُ الْمَعْبَدَ الْقَدِيمَ. | Les touristes ont visité l'ancien temple.
+4017 | نِقَابَةٌ | syndicat | n | C1 | niqāba | نِقَابَاتٌ | دَعَتِ النِّقَابَةُ الْعُمَّالَ إِلَى اجْتِمَاعٍ. | Le syndicat a convoqué les ouvriers à une réunion.
+4018 | جَمْعِيَّةٌ | association | n | C1 | jamʿiyya | جَمْعِيَّاتٌ | تُسَاعِدُ الْجَمْعِيَّةُ الْأُسَرَ الْفَقِيرَةَ. | L'association aide les familles pauvres.
+4019 | نَاخِبٌ | électeur | n | C1 | nākhib | نَاخِبُونَ | ذَهَبَ النَّاخِبُونَ إِلَى مَكَاتِبِ التَّصْوِيتِ. | Les électeurs se sont rendus aux bureaux de vote.
+4020 | رَفِيقٌ | compagnon, camarade | n | C1 | rafīq | رُفَقَاءُ | وَجَدْتُ فِي الرِّحْلَةِ رَفِيقًا طَيِّبًا. | J'ai trouvé un bon compagnon pendant le voyage.
+4021 | إِلٰهٌ | divinité, dieu | n | C1 | ilāh | آلِهَةٌ | يُؤْمِنُ الْمُسْلِمُ بِإِلٰهٍ وَاحِدٍ. | Le musulman croit en un Dieu unique.
+4022 | جِنٌّ | djinns | n | C1 | jinn | - | خَلَقَ اللّٰهُ الْإِنْسَ وَالْجِنَّ. | Dieu a créé les hommes et les djinns.
+4023 | مُنَافِقٌ | hypocrite | n | C1 | munāfiq | مُنَافِقُونَ | الْمُنَافِقُ يُظْهِرُ غَيْرَ مَا يُخْفِي. | L'hypocrite montre autre chose que ce qu'il cache.
+4024 | طَاعَةٌ | obéissance | n | C1 | ṭāʿa | طَاعَاتٌ | طَاعَةُ الْوَالِدَيْنِ وَاجِبَةٌ. | L'obéissance aux parents est un devoir.
+4025 | مَعْصِيَةٌ | désobéissance, péché | n | C1 | maʿṣiya | مَعَاصٍ | يَبْتَعِدُ الْمُؤْمِنُ عَنِ الْمَعْصِيَةِ. | Le croyant s'éloigne du péché.
+4026 | حَسَنَةٌ | bonne action, bienfait | n | C1 | ḥasana | حَسَنَاتٌ | إِطْعَامُ الْجَائِعِ حَسَنَةٌ كَبِيرَةٌ. | Nourrir l'affamé est une grande bonne action.
+4027 | سَيِّئَةٌ | mauvaise action | n | C1 | sayyiʾa | سَيِّئَاتٌ | اِعْتَرَفَ الرَّجُلُ بِسَيِّئَتِهِ وَتَابَ. | L'homme a reconnu sa mauvaise action et s'est repenti.
+4028 | شَقَاءٌ | malheur, misère | n | C1 | shaqāʾ | - | لَا يَجْلِبُ الظُّلْمُ إِلَّا الشَّقَاءَ. | L'injustice n'apporte que le malheur.
+4029 | فَرْعٌ | branche, section, succursale | n | C1 | farʿ | فُرُوعٌ | لِلشَّرِكَةِ فَرْعٌ جَدِيدٌ فِي مَدِينَتِنَا. | L'entreprise a une nouvelle succursale dans notre ville.
+4030 | وِفْقَ | conformément à | prep | C1 | wifqa | - | عَمِلْنَا وِفْقَ الْخُطَّةِ. | Nous avons travaillé conformément au plan.
+4031 | بِشَأْنِ | au sujet de, concernant | prep | C1 | bi-shaʾni | - | تَحَدَّثْنَا بِشَأْنِ الرِّحْلَةِ. | Nous avons parlé au sujet du voyage.
+4032 | حِيَالَ | à l'égard de, face à | prep | C1 | ḥiyāla | - | مَوْقِفُنَا حِيَالَ الظُّلْمِ وَاضِحٌ. | Notre position face à l'injustice est claire.
+4033 | تُجَاهَ | envers, en direction de | prep | C1 | tujāha | - | عَلَيْنَا وَاجِبٌ تُجَاهَ وَالِدَيْنَا. | Nous avons un devoir envers nos parents.
+4034 | إِزَاءَ | face à, devant | prep | C1 | izāʾa | - | شَعَرَ بِالْحُزْنِ إِزَاءَ مَا حَدَثَ. | Il a ressenti de la tristesse face à ce qui s'est passé.
+4035 | عَقِبَ | à la suite de, après | prep | C1 | ʿaqiba | - | غَادَرَ الضُّيُوفُ عَقِبَ الْعَشَاءِ. | Les invités sont partis après le dîner.
+4036 | إِثْرَ | à la suite de | prep | C1 | ithra | - | سَقَطَ الرَّجُلُ إِثْرَ ضَرْبَةٍ قَوِيَّةٍ. | L'homme est tombé à la suite d'un coup violent.
+4037 | مُقَابِلَ | en échange de, face à | prep | C1 | muqābila | - | دَفَعْتُ مَبْلَغًا صَغِيرًا مُقَابِلَ الْكِتَابِ. | J'ai payé une petite somme en échange du livre.
+4038 | بِجِوَارِ | à côté de | prep | C1 | bi-jiwāri | - | يَسْكُنُ جَدِّي بِجِوَارِ الْمَسْجِدِ. | Mon grand-père habite à côté de la mosquée.
+4039 | أَقَلُّ | moins, moindre | adj | C1 | aqall | - | النَّتِيجَةُ أَقَلُّ مِمَّا تَوَقَّعْنَا. | Le résultat est moindre que ce que nous attendions.
+4040 | شِبْهٌ | quasi-, ressemblance | n | C1 | shibh | أَشْبَاهٌ | هٰذَا الْمَكَانُ شِبْهُ فَارِغٍ. | Cet endroit est quasiment vide.
+4041 | اللَّاتِي | qui (pluriel féminin) | pron | C1 | allātī | - | الْفَتَيَاتُ اللَّاتِي يَدْرُسْنَ هُنَا مُجْتَهِدَاتٌ. | Les jeunes filles qui étudient ici sont studieuses.
+4042 | أَنْتُنَّ | vous (pluriel féminin) | pron | C1 | antunna | - | أَنْتُنَّ مَدْعُوَّاتٌ إِلَى الْحَفْلِ. | Vous êtes invitées à la fête.
+4043 | هُمَا | eux deux, elles deux | pron | C1 | humā | - | هُمَا أَخَوَانِ يَسْكُنَانِ فِي الْقَرْيَةِ. | Ils sont deux frères qui habitent au village.
+4044 | مَا زَالَ | ne pas cesser d'être, être encore | expr | C1 | mā zāla | - | مَا زَالَ الْجَوُّ بَارِدًا. | Il fait encore froid.
+4045 | نَاقِصٌ | incomplet, défectueux | adj | C1 | nāqiṣ | نَاقِصَةٌ · نَاقِصُونَ | هٰذِهِ الْقَائِمَةُ نَاقِصَةٌ. | Cette liste est incomplète.
+4046 | مُقَيَّدٌ | enchaîné, limité | adj | C1 | muqayyad | مُقَيَّدَةٌ · مُقَيَّدُونَ | كَانَ السَّجِينُ مُقَيَّدًا بِالْحَدِيدِ. | Le prisonnier était enchaîné avec du fer.
+4047 | تَنْسِيقٌ | coordination | n | C1 | tansīq | - | نَحْتَاجُ إِلَى تَنْسِيقٍ بَيْنَ الْفِرَقِ. | Nous avons besoin d'une coordination entre les équipes.
+4048 | تَخْطِيطٌ | planification | n | C1 | takhṭīṭ | - | نَجَاحُ الْمَشْرُوعِ يَبْدَأُ بِالتَّخْطِيطِ. | Le succès du projet commence par la planification.
+4049 | تَطْوِيرٌ | développement, amélioration | n | C1 | taṭwīr | - | تَعْمَلُ الشَّرِكَةُ عَلَى تَطْوِيرِ مُنْتَجَاتِهَا. | L'entreprise travaille au développement de ses produits.
+4050 | تَحْسِينٌ | amélioration | n | C1 | taḥsīn | - | نَحْتَاجُ إِلَى تَحْسِينِ الْخِدْمَةِ. | Nous avons besoin d'améliorer le service.
+4051 | مُكَافَحَةٌ | lutte | n | C1 | mukāfaḥa | - | تَعْمَلُ الدَّوْلَةُ عَلَى مُكَافَحَةِ الْفَقْرِ. | L'État œuvre à la lutte contre la pauvreté.
+4052 | مُحَارَبَةٌ | combat, lutte | n | C1 | muḥāraba | - | مُحَارَبَةُ الْفَسَادِ مَسْؤُولِيَّةُ الْجَمِيعِ. | Combattre la corruption est la responsabilité de tous.
+4053 | رِعَايَةٌ | soin, patronage | n | C1 | riʿāya | - | يَحْتَاجُ الطِّفْلُ الْمَرِيضُ إِلَى رِعَايَةٍ خَاصَّةٍ. | L'enfant malade a besoin de soins particuliers.
+4054 | وِقَايَةٌ | prévention | n | C1 | wiqāya | - | الْوِقَايَةُ خَيْرٌ مِنَ الْعِلَاجِ. | Mieux vaut prévenir que guérir.
+4055 | إِغَاثَةٌ | secours | n | C1 | ighātha | - | وَصَلَتْ فِرَقُ الْإِغَاثَةِ إِلَى الْمَنْطِقَةِ. | Les équipes de secours sont arrivées dans la région.
+4056 | إِصَابَةٌ | blessure, atteinte | n | C1 | iṣāba | إِصَابَاتٌ | كَانَتْ إِصَابَةُ اللَّاعِبِ خَفِيفَةً. | La blessure du joueur était légère.
+4057 | اِشْتِبَاكٌ | accrochage, affrontement | n | C1 | ishtibāk | اِشْتِبَاكَاتٌ | وَقَعَ اِشْتِبَاكٌ بَيْنَ الْجَيْشَيْنِ. | Un affrontement a eu lieu entre les deux armées.
+4058 | مُحَاكَمَةٌ | procès | n | C1 | muḥākama | مُحَاكَمَاتٌ | بَدَأَتْ مُحَاكَمَةُ الْمُتَّهَمِ أَمْسِ. | Le procès de l'accusé a commencé hier.
+4059 | مُبَاحَثَاتٌ | pourparlers | n | C1 | mubāḥathāt | - | بَدَأَتِ الْمُبَاحَثَاتُ بَيْنَ الْوَفْدَيْنِ. | Les pourparlers ont commencé entre les deux délégations.
+4060 | مُحَادَثَاتٌ | entretiens, pourparlers | n | C1 | muḥādathāt | - | أَجْرَى الْوَزِيرَانِ مُحَادَثَاتٍ طَوِيلَةً. | Les deux ministres ont mené de longs entretiens.
+4061 | لِقَاءٌ | rencontre | n | C1 | liqāʾ | لِقَاءَاتٌ | كَانَ اللِّقَاءُ وُدِّيًّا وَقَصِيرًا. | La rencontre a été amicale et brève.
+4062 | مُقَاطَعَةٌ | boycott, province | n | C1 | muqāṭaʿa | مُقَاطَعَاتٌ | أَعْلَنَ النَّاسُ مُقَاطَعَةَ تِلْكَ الشَّرِكَةِ. | Les gens ont annoncé le boycott de cette entreprise.
+4063 | تَرَشُّحٌ | candidature | n | C1 | tarashshuḥ | - | أَعْلَنَ الرَّجُلُ تَرَشُّحَهُ لِرِئَاسَةِ الْبَلَدِيَّةِ. | L'homme a annoncé sa candidature à la présidence de la municipalité.
+4064 | اِسْتِقَالَةٌ | démission | n | C1 | istiqāla | اِسْتِقَالَاتٌ | قَدَّمَ الْوَزِيرُ اِسْتِقَالَتَهُ أَمْسِ. | Le ministre a présenté sa démission hier.
+4065 | تَعْيِينٌ | nomination | n | C1 | taʿyīn | تَعْيِينَاتٌ | صَدَرَ قَرَارُ تَعْيِينِ مُدِيرٍ جَدِيدٍ. | La décision de nommer un nouveau directeur a été publiée.
+4066 | إِقَالَةٌ | limogeage | n | C1 | iqāla | - | طَالَبَ النَّاسُ بِإِقَالَةِ الْمَسْؤُولِ. | Les gens ont réclamé le limogeage du responsable.
+4067 | وِزَارِيٌّ | ministériel | adj | C1 | wizāriyy | وِزَارِيَّةٌ · وِزَارِيُّونَ | عُقِدَ اِجْتِمَاعٌ وِزَارِيٌّ فِي الْعَاصِمَةِ. | Une réunion ministérielle s'est tenue dans la capitale.
+4068 | إِنْفَاقٌ | dépense | n | C1 | infāq | - | يَجِبُ تَقْلِيلُ الْإِنْفَاقِ فِي هٰذَا الشَّهْرِ. | Il faut réduire les dépenses ce mois-ci.
+4069 | نُمُوٌّ | croissance | n | C1 | numūw | - | يَحْتَاجُ النَّبَاتُ إِلَى الْمَاءِ لِلنُّمُوِّ. | La plante a besoin d'eau pour sa croissance.
+4070 | اِسْتِرَاتِيجِيَّةٌ | stratégie | n | C1 | istirātījiyya | اِسْتِرَاتِيجِيَّاتٌ | وَضَعَتِ الْحُكُومَةُ اِسْتِرَاتِيجِيَّةً جَدِيدَةً. | Le gouvernement a élaboré une nouvelle stratégie.
+4071 | جِهَةٌ | côté, direction, organisme | n | C1 | jiha | جِهَاتٌ | مِنْ أَيِّ جِهَةٍ جَاءَ الصَّوْتُ؟ | De quel côté le bruit est-il venu ?
+4072 | طَرَفٌ | extrémité, bord, partie | n | C1 | ṭaraf | أَطْرَافٌ | جَلَسَ الْوَلَدُ عَلَى طَرَفِ السَّرِيرِ. | Le garçon s'est assis au bord du lit.
+4073 | مِقْيَاسٌ | instrument de mesure, échelle | n | C1 | miqyās | مَقَايِيسُ | نَسْتَعْمِلُ مِقْيَاسًا لِقِيَاسِ الْحَرَارَةِ. | Nous utilisons un instrument pour mesurer la chaleur.
+4074 | اِعْتِقَادٌ | croyance | n | C1 | iʿtiqād | اِعْتِقَادَاتٌ | نَحْتَرِمُ اِعْتِقَادَ كُلِّ إِنْسَانٍ. | Nous respectons la croyance de chaque personne.
+4075 | عَاقِبَةٌ | conséquence, issue | n | C1 | ʿāqiba | عَوَاقِبُ | عَاقِبَةُ الْكَسَلِ الْفَشَلُ. | La conséquence de la paresse est l'échec.
+4076 | قَيْدٌ | entrave, restriction | n | C1 | qayd | قُيُودٌ | لَا قَيْدَ عَلَى حُرِّيَّةِ الْفِكْرِ هُنَا. | Il n'y a ici aucune restriction à la liberté de pensée.
+4077 | مُخْطِئٌ | qui se trompe | adj | C1 | mukhṭiʾ | مُخْطِئَةٌ · مُخْطِئُونَ | أَنْتَ مُخْطِئٌ فِي هٰذَا الْحِسَابِ. | Tu te trompes dans ce calcul.
+4078 | مُحِقٌّ | qui a raison | adj | C1 | muḥiqq | مُحِقَّةٌ · مُحِقُّونَ | كَانَ أَبِي مُحِقًّا فِي كَلَامِهِ. | Mon père avait raison dans ses paroles.
+4079 | ضَارٌّ | nuisible | adj | C1 | ḍārr | ضَارَّةٌ · ضَارُّونَ | التَّدْخِينُ ضَارٌّ بِالصِّحَّةِ. | Fumer nuit à la santé.
+4080 | نَافِعٌ | utile | adj | C1 | nāfiʿ | نَافِعَةٌ · نَافِعُونَ | هٰذَا كِتَابٌ نَافِعٌ لِلطُّلَّابِ. | C'est un livre utile pour les étudiants.
+4081 | حَامِضٌ | acide, aigre | adj | C1 | ḥāmiḍ | حَامِضَةٌ · حَوَامِضُ | طَعْمُ اللَّيْمُونِ حَامِضٌ. | Le goût du citron est acide.
+4082 | رَطْبٌ | humide | adj | C1 | raṭb | رَطْبَةٌ · رِطَابٌ | الْجَوُّ رَطْبٌ بِجَانِبِ الْبَحْرِ. | L'air est humide au bord de la mer.
+4083 | جَافٌّ | sec | adj | C1 | jāff | جَافَّةٌ · جَافُّونَ | الْهَوَاءُ جَافٌّ فِي الصَّحْرَاءِ. | L'air est sec dans le désert.
+4084 | مُبَلَّلٌ | mouillé | adj | C1 | muballal | مُبَلَّلَةٌ · مُبَلَّلُونَ | ثِيَابِي مُبَلَّلَةٌ بِالْمَطَرِ. | Mes vêtements sont mouillés par la pluie.
+4085 | أَمْلَسُ | lisse | adj | C1 | amlas | مَلْسَاءُ · مُلْسٌ | سَطْحُ الطَّاوِلَةِ أَمْلَسُ. | La surface de la table est lisse.
+4086 | نَاعِمٌ | doux, souple | adj | C1 | nāʿim | نَاعِمَةٌ · نَاعِمُونَ | قُمَاشُ هٰذَا الثَّوْبِ نَاعِمٌ. | Le tissu de cette robe est doux.
+4087 | لَامِعٌ | brillant | adj | C1 | lāmiʿ | لَامِعَةٌ · لَامِعُونَ | كَانَ الْحَجَرُ لَامِعًا تَحْتَ الشَّمْسِ. | La pierre brillait sous le soleil.
+4088 | بَاهِتٌ | terne, pâle | adj | C1 | bāhit | بَاهِتَةٌ · بَاهِتُونَ | لَوْنُ الْجِدَارِ بَاهِتٌ. | La couleur du mur est terne.
+4089 | ضَحْلٌ | peu profond | adj | C1 | ḍaḥl | ضَحْلَةٌ · ضِحَالٌ | النَّهْرُ ضَحْلٌ فِي الصَّيْفِ. | La rivière est peu profonde en été.
+4090 | مُتَحَرِّكٌ | mobile | adj | C1 | mutaḥarrik | مُتَحَرِّكَةٌ · مُتَحَرِّكُونَ | هٰذَا هَاتِفٌ مُتَحَرِّكٌ. | C'est un téléphone mobile.
+4091 | مُنْتَظِمٌ | régulier | adj | C1 | muntaẓim | مُنْتَظِمَةٌ · مُنْتَظِمُونَ | يُمَارِسُ أَخِي الرِّيَاضَةَ بِشَكْلٍ مُنْتَظِمٍ. | Mon frère pratique le sport de façon régulière.
+4092 | وَاثِقٌ | confiant | adj | C1 | wāthiq | وَاثِقَةٌ · وَاثِقُونَ | أَنَا وَاثِقٌ مِنْ نَجَاحِكَ. | Je suis sûr de ta réussite.
+4093 | مَرِحٌ | gai, enjoué | adj | C1 | mariḥ | مَرِحَةٌ · مَرِحُونَ | الْأَطْفَالُ مَرِحُونَ فِي الْحَدِيقَةِ. | Les enfants sont joyeux dans le jardin.
+4094 | جَادٌّ | sérieux | adj | C1 | jādd | جَادَّةٌ · جَادُّونَ | هُوَ طَالِبٌ جَادٌّ فِي دِرَاسَتِهِ. | C'est un étudiant sérieux dans ses études.
+4095 | مَاهِرٌ | habile | adj | C1 | māhir | مَاهِرَةٌ · مَاهِرُونَ | الطَّبِيبُ مَاهِرٌ فِي عَمَلِهِ. | Le médecin est habile dans son travail.
+4096 | مُبْتَدِئٌ | débutant | n | C1 | mubtadiʾ | مُبْتَدِئُونَ | هٰذَا الْكِتَابُ مُنَاسِبٌ لِلْمُبْتَدِئِينَ. | Ce livre convient aux débutants.
+4097 | مُحْتَرِفٌ | professionnel | n | C1 | muḥtarif | مُحْتَرِفُونَ | أَصْبَحَ اللَّاعِبُ مُحْتَرِفًا بَعْدَ سَنَوَاتٍ. | Le joueur est devenu professionnel après des années.
+4098 | عَجُولٌ | impatient, précipité | adj | C1 | ʿajūl | عَجُولٌ · عَجُولُونَ | لَا تَكُنْ عَجُولًا فِي الْحُكْمِ عَلَى النَّاسِ. | Ne sois pas impatient à juger les gens.
+4099 | فَظٌّ | rude, brutal | adj | C1 | faẓẓ | فَظَّةٌ · فَظُّونَ | كَانَ الْبَائِعُ فَظًّا مَعَ الزَّبَائِنِ. | Le vendeur était rude avec les clients.
+4100 | كَارِهٌ | qui déteste | adj | C1 | kārih | كَارِهَةٌ · كَارِهُونَ | هُوَ كَارِهٌ لِلظُّلْمِ. | Il déteste l'injustice.
+4101 | مُتَعَصِّبٌ | fanatique | adj | C2 | mutaʿaṣṣib | مُتَعَصِّبَةٌ · مُتَعَصِّبُونَ | لَا يَسْمَعُ الْمُتَعَصِّبُ رَأْيَ غَيْرِهِ. | Le fanatique n'écoute pas l'avis des autres.
+4102 | مُسَالِمٌ | pacifique | adj | C2 | musālim | مُسَالِمَةٌ · مُسَالِمُونَ | شَعْبٌ مُسَالِمٌ لَا يُحِبُّ الْحَرْبَ. | Un peuple pacifique qui n'aime pas la guerre.
+4103 | عُدْوَانِيٌّ | agressif | adj | C2 | ʿudwāniyy | عُدْوَانِيَّةٌ · عُدْوَانِيُّونَ | كَانَ سُلُوكُهُ عُدْوَانِيًّا مَعَ زُمَلَائِهِ. | Son comportement était agressif envers ses camarades.
+4104 | مُرْتَاحٌ | à l'aise, reposé | adj | C2 | murtāḥ | مُرْتَاحَةٌ · مُرْتَاحُونَ | أَنَا مُرْتَاحٌ فِي بَيْتِي الْجَدِيدِ. | Je suis à l'aise dans ma nouvelle maison.
+4105 | مُطْمَئِنٌّ | rassuré, serein | adj | C2 | muṭmaʾinn | مُطْمَئِنَّةٌ · مُطْمَئِنُّونَ | قَلْبِي مُطْمَئِنٌّ بَعْدَ سَمَاعِ الْخَبَرِ. | Mon cœur est apaisé après avoir entendu la nouvelle.
+4106 | مَسْرُورٌ | ravi | adj | C2 | masrūr | مَسْرُورَةٌ · مَسْرُورُونَ | كَانَتْ أُمِّي مَسْرُورَةً بِزِيَارَتِكُمْ. | Ma mère était ravie de votre visite.
+4107 | مُتَضَايِقٌ | contrarié, gêné | adj | C2 | mutaḍāyiq | مُتَضَايِقَةٌ · مُتَضَايِقُونَ | كَانَ الْمُسَافِرُ مُتَضَايِقًا مِنَ الزِّحَامِ. | Le voyageur était gêné par la foule.
+4108 | غَائِبٌ | absent | adj | C2 | ghāʾib | غَائِبَةٌ · غَائِبُونَ | كَانَ التِّلْمِيذُ غَائِبًا أَمْسِ. | L'élève était absent hier.
+4109 | هَزِيلٌ | maigre, chétif | adj | C2 | hazīl | هَزِيلَةٌ · هَزْلَى | كَانَ الْحِصَانُ هَزِيلًا مِنْ قِلَّةِ الطَّعَامِ. | Le cheval était maigre à cause du manque de nourriture.
+4110 | سَمِينٌ | gras, gros | adj | C2 | samīn | سَمِينَةٌ · سِمَانٌ | ذَبَحَ الرَّجُلُ خَرُوفًا سَمِينًا. | L'homme a égorgé un mouton gras.
+4111 | نَحِيفٌ | mince, maigre | adj | C2 | naḥīf | نَحِيفَةٌ · نِحَافٌ | الْوَلَدُ نَحِيفٌ لٰكِنَّهُ قَوِيٌّ. | Le garçon est mince mais il est fort.
+4112 | وَافِرٌ | abondant | adj | C2 | wāfir | وَافِرَةٌ · وَافِرُونَ | كَانَ الْمَحْصُولُ وَافِرًا هٰذِهِ السَّنَةَ. | La récolte était abondante cette année.
+4113 | شَحِيحٌ | rare, avare | adj | C2 | shaḥīḥ | شَحِيحَةٌ · أَشِحَّاءُ | الْمَاءُ شَحِيحٌ فِي الصَّحْرَاءِ. | L'eau est rare dans le désert.
+4114 | مُسْتَقْبَلِيٌّ | futur, futuriste | adj | C2 | mustaqbaliyy | مُسْتَقْبَلِيَّةٌ · مُسْتَقْبَلِيُّونَ | يَرْسُمُ الْمُهَنْدِسُ مُدُنًا مُسْتَقْبَلِيَّةً. | L'ingénieur dessine des villes futuristes.
+4115 | مُؤَجَّلٌ | reporté | adj | C2 | muʾajjal | مُؤَجَّلَةٌ · مُؤَجَّلُونَ | الْمَوْعِدُ مُؤَجَّلٌ إِلَى الْأُسْبُوعِ الْقَادِمِ. | Le rendez-vous est reporté à la semaine prochaine.
+4116 | مُنْقَطِعٌ | interrompu | adj | C2 | munqaṭiʿ | مُنْقَطِعَةٌ · مُنْقَطِعُونَ | الْكَهْرَبَاءُ مُنْقَطِعَةٌ مُنْذُ الصَّبَاحِ. | L'électricité est coupée depuis le matin.
+4117 | أَجَلٌ | terme, échéance, heure de la mort | n | C2 | ajal | آجَالٌ | لِكُلِّ إِنْسَانٍ أَجَلٌ مَعْلُومٌ. | Chaque être humain a un terme fixé.
+4118 | أَمَدٌ | durée, limite | n | C2 | amad | آمَادٌ | طَالَ الْأَمَدُ بَيْنَ الزِّيَارَتَيْنِ. | L'intervalle s'est allongé entre les deux visites.
+4119 | بَأْسٌ | force, violence, mal | n | C2 | baʾs | - | لَا بَأْسَ، سَتَشْفَى قَرِيبًا. | Ce n'est pas grave, tu guériras bientôt.
+4120 | بُشْرَى | bonne nouvelle | n | C2 | bushrā | بَشَائِرُ | وَصَلَتْنَا بُشْرَى سَارَّةٌ مِنَ الْبَيْتِ. | Une heureuse nouvelle nous est parvenue de la maison.
+4121 | بَلَاءٌ | épreuve, calamité | n | C2 | balāʾ | - | يَصْبِرُ الْمُؤْمِنُ عِنْدَ الْبَلَاءِ. | Le croyant patiente dans l'épreuve.
+4122 | ثَوَابٌ | récompense (divine) | n | C2 | thawāb | - | يَرْجُو الْمُؤْمِنُ ثَوَابَ اللّٰهِ. | Le croyant espère la récompense de Dieu.
+4123 | جَزَاءٌ | rétribution, récompense | n | C2 | jazāʾ | - | جَزَاءُ الْإِحْسَانِ الْإِحْسَانُ. | La récompense du bien est le bien.
+4124 | خُلْدٌ | éternité | n | C2 | khuld | - | يَرْجُو الْمُؤْمِنُونَ جَنَّةَ الْخُلْدِ. | Les croyants espèrent le paradis de l'éternité.
+4125 | رُشْدٌ | droiture, discernement | n | C2 | rushd | - | بَلَغَ الشَّابُّ سِنَّ الرُّشْدِ. | Le jeune homme a atteint l'âge de raison.
+4126 | شَفَاعَةٌ | intercession | n | C2 | shafāʿa | شَفَاعَاتٌ | يَرْجُو الْمُسْلِمُ شَفَاعَةَ النَّبِيِّ يَوْمَ الْقِيَامَةِ. | Le musulman espère l'intercession du Prophète au Jour de la résurrection.
+4127 | ضُرٌّ | mal, dommage | n | C2 | ḍurr | - | لَا يَمْلِكُ أَحَدٌ ضُرًّا وَلَا نَفْعًا لِنَفْسِهِ. | Nul ne détient pour lui-même ni le mal ni le bien.
+4128 | عَرْشٌ | trône | n | C2 | ʿarsh | عُرُوشٌ | جَلَسَ الْمَلِكُ عَلَى الْعَرْشِ. | Le roi s'est assis sur le trône.
+4129 | غَيْبٌ | invisible, mystère | n | C2 | ghayb | غُيُوبٌ | لَا يَعْلَمُ الْغَيْبَ إِلَّا اللّٰهُ. | Seul Dieu connaît l'invisible.
+4130 | غَفْلَةٌ | inattention, insouciance | n | C2 | ghafla | غَفَلَاتٌ | لَا تَعِشْ فِي غَفْلَةٍ عَنْ آخِرَتِكَ. | Ne vis pas dans l'insouciance à l'égard de ta vie dans l'au-delà.
+4131 | فُرْقَانٌ | critère de discernement | n | C2 | furqān | - | الْفُرْقَانُ اِسْمٌ مِنْ أَسْمَاءِ الْقُرْآنِ. | Al-Furqān est l'un des noms du Coran.
+4132 | كَيْدٌ | ruse, machination | n | C2 | kayd | كُيُودٌ | كَيْدُ الشَّيْطَانِ ضَعِيفٌ. | La ruse de Satan est faible.
+4133 | لَوْحٌ | tablette, planche | n | C2 | lawḥ | أَلْوَاحٌ | كَتَبَ التِّلْمِيذُ دَرْسَهُ عَلَى لَوْحٍ خَشَبِيٍّ. | L'élève a écrit sa leçon sur une tablette en bois.
+4134 | مَتَاعٌ | biens, jouissance, marchandise | n | C2 | matāʿ | أَمْتِعَةٌ | حَمَلَ الْمُسَافِرُ مَتَاعَهُ إِلَى الْقِطَارِ. | Le voyageur a porté ses bagages jusqu'au train.
+4135 | مَشِيئَةٌ | volonté (divine) | n | C2 | mashīʾa | - | كُلُّ شَيْءٍ بِمَشِيئَةِ اللّٰهِ. | Tout est par la volonté de Dieu.
+4136 | مُلْكٌ | royauté, souveraineté | n | C2 | mulk | - | لِلّٰهِ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ. | À Dieu la souveraineté des cieux et de la terre.
+4137 | مَلَكُوتٌ | royaume (céleste) | n | C2 | malakūt | - | تَأَمَّلَ فِي مَلَكُوتِ السَّمَاوَاتِ وَالْأَرْضِ. | Il a médité sur le royaume des cieux et de la terre.
+4138 | نَجْوَى | confidence, aparté | n | C2 | najwā | - | كَانَتْ بَيْنَهُمَا نَجْوَى طَوِيلَةٌ. | Il y eut entre eux une longue confidence.
+4139 | نَذِيرٌ | avertisseur | n | C2 | nadhīr | نُذُرٌ | كَانَ النَّبِيُّ بَشِيرًا وَنَذِيرًا. | Le Prophète était un annonciateur de bonne nouvelle et un avertisseur.
+4140 | نَصِيرٌ | allié, défenseur | n | C2 | naṣīr | أَنْصَارٌ | اللّٰهُ نِعْمَ الْمَوْلَى وَنِعْمَ النَّصِيرُ. | Dieu est le meilleur protecteur et le meilleur défenseur.
+4141 | هِدَايَةٌ | guidance | n | C2 | hidāya | - | نَسْأَلُ اللّٰهَ الْهِدَايَةَ. | Nous demandons à Dieu la guidance.
+4142 | وَعِيدٌ | menace | n | C2 | waʿīd | - | لَمْ يَخَفْ مِنْ وَعِيدِ الْعَدُوِّ. | Il n'a pas craint la menace de l'ennemi.
+4143 | آجِلٌ | futur, différé | adj | C2 | ājil | آجِلَةٌ | هٰذَا دَيْنٌ آجِلٌ يُدْفَعُ بَعْدَ شَهْرٍ. | C'est une dette à terme qui se paie dans un mois.
+4144 | رُبُوبِيَّةٌ | seigneurie (de Dieu) | n | C2 | rubūbiyya | - | يُؤْمِنُ الْمُسْلِمُونَ بِرُبُوبِيَّةِ اللّٰهِ وَحْدَهُ. | Les musulmans croient à la seigneurie de Dieu seul.
+4145 | أُلُوهِيَّةٌ | divinité | n | C2 | ulūhiyya | - | يَشْهَدُ الْمُسْلِمُ بِأُلُوهِيَّةِ اللّٰهِ وَحْدَهُ. | Le musulman atteste la divinité de Dieu seul.
+4146 | نُبُوَّةٌ | prophétie | n | C2 | nubuwwa | نُبُوَّاتٌ | خُتِمَتِ النُّبُوَّةُ بِمُحَمَّدٍ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ. | La prophétie a été scellée par Muhammad, que la prière et la paix de Dieu soient sur lui.
+4147 | مُعْجِزَةٌ | miracle | n | C2 | muʿjiza | مُعْجِزَاتٌ | الْقُرْآنُ مُعْجِزَةُ النَّبِيِّ الْخَالِدَةُ. | Le Coran est le miracle éternel du Prophète.
+4148 | بَشَارَةٌ | bonne nouvelle | n | C2 | bashāra | بَشَائِرُ | سَمِعْنَا بَشَارَةَ النَّجَاحِ. | Nous avons entendu la bonne nouvelle de la réussite.
+4149 | إِنْذَارٌ | avertissement, alerte, ultimatum | n | C2 | indhār | إِنْذَارَاتٌ | أَطْلَقَ الْحَارِسُ إِنْذَارًا قَبْلَ الْفَيَضَانِ. | Le gardien a lancé une alerte avant l'inondation.
+4150 | تَحْذِيرٌ | mise en garde | n | C2 | taḥdhīr | تَحْذِيرَاتٌ | لَمْ يَسْمَعِ السَّائِقُ التَّحْذِيرَ. | Le conducteur n'a pas entendu la mise en garde.
+4151 | خُشُوعٌ | recueillement | n | C2 | khushūʿ | - | يُصَلِّي الْمُؤْمِنُ بِخُشُوعٍ. | Le croyant prie avec recueillement.
+4152 | إِنَابَةٌ | retour repentant vers Dieu | n | C2 | ināba | - | تَابَ الرَّجُلُ إِلَى رَبِّهِ فِي إِنَابَةٍ صَادِقَةٍ. | L'homme s'est repenti auprès de son Seigneur dans un retour sincère.
+4153 | رَجَاءٌ | espoir, requête | n | C2 | rajāʾ | - | لَا أَفْقِدُ الرَّجَاءَ فِي رَحْمَةِ اللّٰهِ. | Je ne perds pas l'espoir en la miséricorde de Dieu.
+4154 | رَهْبَةٌ | crainte, effroi | n | C2 | rahba | - | شَعَرَ الطِّفْلُ بِرَهْبَةٍ فِي اللَّيْلِ. | L'enfant a ressenti de l'effroi dans la nuit.
+4155 | تَوَكُّلٌ | confiance en Dieu | n | C2 | tawakkul | - | التَّوَكُّلُ عَلَى اللّٰهِ يَمْنَحُ الْقَلْبَ سَكِينَةً. | S'en remettre à Dieu donne au cœur la sérénité.
+4156 | زُهْدٌ | renoncement | n | C2 | zuhd | - | عَاشَ الْعَالِمُ فِي زُهْدٍ وَتَوَاضُعٍ. | Le savant a vécu dans le renoncement et l'humilité.
+4157 | وَرَعٌ | scrupule, piété | n | C2 | waraʿ | - | اِشْتُهِرَ الرَّجُلُ بِوَرَعِهِ وَتَقْوَاهُ. | L'homme était connu pour sa piété scrupuleuse et sa crainte de Dieu.
+4158 | مَحَبَّةٌ | affection, amour | n | C2 | maḥabba | - | تَجْمَعُ الْمَحَبَّةُ بَيْنَ الْأَصْدِقَاءِ. | L'affection unit les amis.
+4159 | وِتْرٌ | prière impaire (witr), nombre impair | n | C2 | witr | أَوْتَارٌ | صَلَّيْتُ الْوِتْرَ بَعْدَ صَلَاةِ الْعِشَاءِ. | J'ai accompli la prière du witr après la prière du soir.
+4160 | نَافِلَةٌ | prière surérogatoire | n | C2 | nāfila | نَوَافِلُ | يُصَلِّي الْمُسْلِمُ نَافِلَةً بَعْدَ الْفَرِيضَةِ. | Le musulman accomplit une prière surérogatoire après la prière obligatoire.
+4161 | تَطَوُّعٌ | acte volontaire, bénévolat | n | C2 | taṭawwuʿ | - | اِشْتَغَلْتُ فِي الْجَمْعِيَّةِ تَطَوُّعًا. | J'ai travaillé bénévolement dans l'association.
+4162 | قِيَامٌ | station debout, prière nocturne | n | C2 | qiyām | - | يُحِبُّ الْمُؤْمِنُ قِيَامَ اللَّيْلِ. | Le croyant aime la prière de la nuit.
+4163 | قُنُوتٌ | dévotion, invocation dans la prière | n | C2 | qunūt | - | دَعَا الْإِمَامُ بِالْقُنُوتِ فِي الْوِتْرِ. | L'imam a fait l'invocation du qunût dans le witr.
+4164 | سَهْوٌ | inadvertance, oubli | n | C2 | sahw | - | سَجَدَ الْمُصَلِّي سَجْدَتَيِ السَّهْوِ. | Le fidèle a fait les deux prosternations d'inadvertance.
+4165 | تَكْبِيرٌ | formule « Allahou akbar » | n | C2 | takbīr | تَكْبِيرَاتٌ | يَبْدَأُ الْمُصَلِّي الصَّلَاةَ بِالتَّكْبِيرِ. | Le fidèle commence la prière par le takbîr.
+4166 | تَحْمِيدٌ | louange (alhamdulillah) | n | C2 | taḥmīd | - | قَالَ الْإِمَامُ التَّحْمِيدَ بَعْدَ الرُّكُوعِ. | L'imam a prononcé la louange après l'inclinaison.
+4167 | تَهْلِيلٌ | formule « lâ ilâha illâ Allah » | n | C2 | tahlīl | - | اِرْتَفَعَ التَّهْلِيلُ وَالتَّكْبِيرُ فِي الْمَسْجِدِ. | Le tahlîl et le takbîr ont résonné dans la mosquée.
+4168 | تَلْبِيَةٌ | réponse (labbayk), appel du pèlerin | n | C2 | talbiya | - | يَرْفَعُ الْحَاجُّ صَوْتَهُ بِالتَّلْبِيَةِ. | Le pèlerin élève la voix en disant la talbiya.
+4169 | سَعْيٌ | effort, marche entre Safa et Marwa | n | C2 | saʿy | - | يُؤَدِّي الْحَاجُّ السَّعْيَ بَيْنَ الصَّفَا وَالْمَرْوَةِ. | Le pèlerin accomplit le sa'y entre Safa et Marwa.
+4170 | مَنَاسِكُ | rites (du pèlerinage) | n | C2 | manāsik | - | تَعَلَّمَ الْحُجَّاجُ مَنَاسِكَ الْحَجِّ. | Les pèlerins ont appris les rites du pèlerinage.
+4171 | حَاجٌّ | pèlerin | n | C2 | ḥājj | حُجَّاجٌ | وَصَلَ الْحَاجُّ إِلَى مَكَّةَ. | Le pèlerin est arrivé à La Mecque.
+4172 | فِدْيَةٌ | rançon, compensation | n | C2 | fidya | - | دَفَعَ الْمَرِيضُ فِدْيَةً لِأَنَّهُ لَا يَسْتَطِيعُ الصِّيَامَ. | Le malade a versé une compensation parce qu'il ne peut pas jeûner.
+4173 | كَفَّارَةٌ | expiation | n | C2 | kaffāra | كَفَّارَاتٌ | كَفَّارَةُ الْيَمِينِ إِطْعَامُ عَشَرَةِ مَسَاكِينَ. | L'expiation du serment consiste à nourrir dix pauvres.
+4174 | نَذْرٌ | vœu | n | C2 | nadhr | نُذُورٌ | وَفَّى الرَّجُلُ بِنَذْرِهِ. | L'homme a tenu son vœu.
+4175 | قَسَمٌ | serment | n | C2 | qasam | - | أَدَّى الشَّاهِدُ الْقَسَمَ أَمَامَ الْقَاضِي. | Le témoin a prêté serment devant le juge.
+4176 | حِلْفٌ | alliance, pacte, serment | n | C2 | ḥilf | أَحْلَافٌ | عَقَدَتِ الْقَبِيلَتَانِ حِلْفًا بَيْنَهُمَا. | Les deux tribus ont conclu une alliance entre elles.
+4177 | خِتَانٌ | circoncision | n | C2 | khitān | - | أَقَامَتِ الْأُسْرَةُ حَفْلًا بِمُنَاسَبَةِ خِتَانِ الطِّفْلِ. | La famille a organisé une fête à l'occasion de la circoncision de l'enfant.
+4178 | تَسْمِيَةٌ | dénomination, « Bismillah » | n | C2 | tasmiya | تَسْمِيَاتٌ | يَبْدَأُ الْمُسْلِمُ أَكْلَهُ بِالتَّسْمِيَةِ. | Le musulman commence son repas par la basmala.
+4179 | كَفَنٌ | linceul | n | C2 | kafan | أَكْفَانٌ | لُفَّ الْمَيِّتُ فِي كَفَنٍ أَبْيَضَ. | Le défunt a été enveloppé dans un linceul blanc.
+4180 | لَحْدٌ | niche funéraire | n | C2 | laḥd | لُحُودٌ | وُضِعَ الْمَيِّتُ فِي اللَّحْدِ. | Le défunt a été déposé dans la niche funéraire.
+4181 | دَفْنٌ | enterrement | n | C2 | dafn | - | تَمَّ دَفْنُ الْمَيِّتِ بَعْدَ صَلَاةِ الظُّهْرِ. | L'enterrement du défunt a eu lieu après la prière de midi.
+4182 | أَمَانٌ | sécurité, protection | n | C2 | amān | - | نَامَ الْأَطْفَالُ فِي أَمَانٍ. | Les enfants ont dormi en sécurité.
+4183 | أُمْنِيَّةٌ | souhait | n | C2 | umniya | أَمَانِيُّ | أُمْنِيَّتِي أَنْ أَزُورَ مَكَّةَ. | Mon souhait est de visiter La Mecque.
+4184 | إِيمَانِيٌّ | de foi | adj | C2 | īmāniyy | إِيمَانِيَّةٌ · إِيمَانِيُّونَ | جَلَسْنَا فِي أَجْوَاءٍ إِيمَانِيَّةٍ جَمِيلَةٍ. | Nous étions assis dans une belle atmosphère de foi.
+4185 | تَقِيٌّ | pieux | adj | C2 | taqiyy | تَقِيَّةٌ · أَتْقِيَاءُ | كَانَ الرَّجُلُ تَقِيًّا يُحِبُّ الْمَسْجِدَ. | L'homme était pieux et aimait la mosquée.
+4186 | وَرِعٌ | scrupuleux, pieux | adj | C2 | wariʿ | وَرِعَةٌ · وَرِعُونَ | كَانَ الْعَالِمُ وَرِعًا لَا يَأْكُلُ إِلَّا الْحَلَالَ. | Le savant était scrupuleux et ne mangeait que le licite.
+4187 | قَانِتٌ | dévot, obéissant | adj | C2 | qānit | قَانِتَةٌ · قَانِتُونَ | كَانَتِ الْمَرْأَةُ قَانِتَةً لِرَبِّهَا. | La femme était dévote envers son Seigneur.
+4188 | مُسْلِمَةٌ | musulmane | n | C2 | muslima | مُسْلِمَاتٌ | هِيَ مُسْلِمَةٌ تُحِبُّ الْقُرْآنَ. | C'est une musulmane qui aime le Coran.
+4189 | مُسْتَضْعَفٌ | opprimé, faible | n | C2 | mustaḍʿaf | مُسْتَضْعَفُونَ | يَجِبُ أَنْ نَنْصُرَ الْمُسْتَضْعَفِينَ. | Nous devons soutenir les opprimés.
+4190 | مُشْرِكٌ | associateur, polythéiste | n | C2 | mushrik | مُشْرِكُونَ | كَانَ مُشْرِكُو قُرَيْشٍ يَعْبُدُونَ الْأَصْنَامَ. | Les polythéistes de Quraych adoraient les idoles.
+4191 | أُسْوَةٌ | exemple, modèle | n | C2 | uswa | - | لَكُمْ فِي رَسُولِ اللّٰهِ أُسْوَةٌ حَسَنَةٌ. | Vous avez dans le Messager de Dieu un bel exemple.
+4192 | قُدْوَةٌ | modèle à suivre | n | C2 | qudwa | - | الْأَبُ قُدْوَةٌ لِأَوْلَادِهِ. | Le père est un modèle pour ses enfants.
+4193 | اِقْتِدَاءٌ | imitation d'un modèle | n | C2 | iqtidāʾ | - | صَلَّى الْمَأْمُومُ اِقْتِدَاءً بِالْإِمَامِ. | Le fidèle a prié en suivant l'imam.
+4194 | إِمَامَةٌ | imamat, direction de la prière | n | C2 | imāma | - | تَوَلَّى الشَّيْخُ إِمَامَةَ الْمَسْجِدِ. | Le cheikh a pris en charge la direction de la prière à la mosquée.
+4195 | بَيْعَةٌ | serment d'allégeance | n | C2 | bayʿa | بَيْعَاتٌ | أَخَذَ الْخَلِيفَةُ الْبَيْعَةَ مِنَ النَّاسِ. | Le calife a reçu le serment d'allégeance des gens.
+4196 | إِجْمَاعٌ | consensus | n | C2 | ijmāʿ | - | هٰذَا الْحُكْمُ ثَابِتٌ بِالْإِجْمَاعِ. | Ce jugement est établi par le consensus.
+4197 | مَقَاصِدُ | finalités, objectifs | n | C2 | maqāṣid | - | مَقَاصِدُ الشَّرِيعَةِ حِفْظُ الدِّينِ وَالنَّفْسِ. | Les finalités de la Loi sont la préservation de la religion et de la vie.
+4198 | أُصُولٌ | principes, fondements, ascendants | n | C2 | uṣūl | - | دَرَسَ الطَّالِبُ أُصُولَ الْفِقْهِ. | L'étudiant a étudié les fondements du droit musulman.
+4199 | فُرُوعٌ | branches, ramifications | n | C2 | furūʿ | - | لِلشَّجَرَةِ فُرُوعٌ كَثِيرَةٌ. | L'arbre a de nombreuses branches.
+4200 | نَاسِخٌ | abrogeant | adj | C2 | nāsikh | نَاسِخَةٌ · نَاسِخُونَ | هٰذَا حُكْمٌ نَاسِخٌ لِحُكْمٍ سَابِقٍ. | C'est un jugement qui abroge un jugement antérieur.
+4201 | مَنْسُوخٌ | abrogé | adj | C2 | mansūkh | مَنْسُوخَةٌ · مَنْسُوخُونَ | هٰذَا الْحُكْمُ مَنْسُوخٌ بِحُكْمٍ جَدِيدٍ. | Ce jugement est abrogé par un nouveau jugement.
+4202 | مُحْكَمٌ | explicite, clair (verset) | adj | C2 | muḥkam | مُحْكَمَةٌ · مُحْكَمُونَ | هٰذِهِ آيَةٌ مُحْكَمَةٌ وَاضِحَةُ الْمَعْنَى. | C'est un verset explicite, au sens clair.
+4203 | سَنَدٌ | chaîne de transmission, appui | n | C2 | sanad | أَسْنَادٌ | سَنَدُ هٰذَا الْحَدِيثِ صَحِيحٌ. | La chaîne de transmission de ce hadith est authentique.
+4204 | مَتْنٌ | texte (d'un hadith) | n | C2 | matn | مُتُونٌ | قَرَأَ الطَّالِبُ مَتْنَ الْحَدِيثِ وَسَنَدَهُ. | L'étudiant a lu le texte du hadith et sa chaîne de transmission.
+4205 | رَاوٍ | transmetteur | n | C2 | rāwī | رُوَاةٌ | هٰذَا الْحَدِيثُ نَقَلَهُ رَاوٍ ثِقَةٌ. | Ce hadith a été rapporté par un transmetteur fiable.
+4206 | حَسَنٌ | bon, hasan (hadith de bonne authenticité) | adj | C2 | ḥasan | حَسَنَةٌ · حِسَانٌ | هٰذَا حَدِيثٌ حَسَنٌ. | C'est un hadith hasan.
+4207 | مُتَوَاتِرٌ | transmis par de nombreuses chaînes | adj | C2 | mutawātir | مُتَوَاتِرَةٌ · مُتَوَاتِرُونَ | هٰذَا خَبَرٌ مُتَوَاتِرٌ لَا شَكَّ فِيهِ. | C'est une information mutawātir, hors de tout doute.
+4208 | أَنْبَتَ | faire pousser | v | C2 | anbata | يُنْبِتُ · إِنْبَاتٌ | أَنْبَتَ الْمَطَرُ الْعُشْبَ فِي الرَّبِيعِ. | La pluie a fait pousser l'herbe au printemps.
+4209 | أَثْقَلَ | alourdir, surcharger | v | C2 | athqala | يُثْقِلُ · إِثْقَالٌ | أَثْقَلَ الْحِمْلُ ظَهْرَ الْجَمَلِ. | La charge a alourdi le dos du chameau.
+4210 | أَخْمَدَ | éteindre, étouffer | v | C2 | akhmada | يُخْمِدُ · إِخْمَادٌ | أَخْمَدَ رِجَالُ الْإِطْفَاءِ النَّارَ. | Les pompiers ont éteint le feu.
+4211 | أَخْلَفَ | manquer à sa promesse | v | C2 | akhlafa | يُخْلِفُ · إِخْلَافٌ | أَخْلَفَ الرَّجُلُ وَعْدَهُ. | L'homme a manqué à sa promesse.
+4212 | أَخْلَى | évacuer, vider | v | C2 | akhlā | يُخْلِي · إِخْلَاءٌ | أَخْلَى السُّكَّانُ الْبُيُوتَ بِسَبَبِ الْفَيَضَانِ. | Les habitants ont évacué les maisons à cause de l'inondation.
+4213 | أَخْضَعَ | soumettre | v | C2 | akhḍaʿa | يُخْضِعُ · إِخْضَاعٌ | أَخْضَعَ الْقَائِدُ الْمُدُنَ الْمُجَاوِرَةَ. | Le chef a soumis les villes voisines.
+4214 | بَخِلَ | être avare | v | C2 | bakhila | يَبْخَلُ · بُخْلٌ | لَا يَبْخَلُ الْكَرِيمُ بِمَالِهِ. | Le généreux n'est pas avare de ses biens.
+4215 | بَرَعَ | exceller | v | C2 | baraʿa | يَبْرَعُ · بَرَاعَةٌ | بَرَعَ التِّلْمِيذُ فِي الرِّيَاضِيَّاتِ. | L'élève a excellé en mathématiques.
+4216 | بَرْهَنَ | démontrer | v | C2 | barhana | يُبَرْهِنُ · بُرْهَنَةٌ | بَرْهَنَ الْعَالِمُ عَلَى صِحَّةِ نَظَرِيَّتِهِ. | Le savant a démontré la justesse de sa théorie.
+4217 | بَهَرَ | éblouir | v | C2 | bahara | يَبْهَرُ · بَهْرٌ | بَهَرَنِي جَمَالُ الْمَنْظَرِ. | La beauté du paysage m'a ébloui.
+4218 | تَجَاهَلَ | ignorer | v | C2 | tajāhala | يَتَجَاهَلُ · تَجَاهُلٌ | تَجَاهَلَ السَّائِقُ الْإِشَارَةَ الْحَمْرَاءَ. | Le conducteur a ignoré le feu rouge.
+4219 | تَجَرَّأَ | oser | v | C2 | tajarraʾa | يَتَجَرَّأُ · تَجَرُّؤٌ | لَمْ يَتَجَرَّأْ أَحَدٌ عَلَى الْكَلَامِ. | Personne n'a osé parler.
+4220 | تَجَوَّلَ | se promener, circuler | v | C2 | tajawwala | يَتَجَوَّلُ · تَجَوُّلٌ | تَجَوَّلْنَا فِي أَسْوَاقِ الْمَدِينَةِ الْقَدِيمَةِ. | Nous nous sommes promenés dans les souks de la vieille ville.
+4221 | تَخَطَّى | dépasser, franchir | v | C2 | takhaṭṭā | يَتَخَطَّى · تَخَطٍّ | تَخَطَّى الْعَدَّاءُ حَاجِزًا عَالِيًا. | Le coureur a franchi un haut obstacle.
+4222 | تَدَفَّقَ | affluer, couler abondamment | v | C2 | tadaffaqa | يَتَدَفَّقُ · تَدَفُّقٌ | تَدَفَّقَ الْمَاءُ مِنَ الْيَنْبُوعِ. | L'eau a jailli abondamment de la source.
+4223 | تَرَحَّمَ | implorer la miséricorde pour | v | C2 | taraḥḥama | يَتَرَحَّمُ · تَرَحُّمٌ | تَرَحَّمَ النَّاسُ عَلَى الْمَيِّتِ. | Les gens ont imploré la miséricorde de Dieu pour le défunt.
+4224 | تَزَايَدَ | s'accroître | v | C2 | tazāyada | يَتَزَايَدُ · تَزَايُدٌ | يَتَزَايَدُ عَدَدُ السُّكَّانِ كُلَّ سَنَةٍ. | Le nombre d'habitants s'accroît chaque année.
+4225 | تَسَابَقَ | faire la course | v | C2 | tasābaqa | يَتَسَابَقُ · تَسَابُقٌ | تَسَابَقَ الْأَوْلَادُ إِلَى الْبَابِ. | Les garçons ont fait la course jusqu'à la porte.
+4226 | تَسَبَّبَ | causer, provoquer | v | C2 | tasabbaba | يَتَسَبَّبُ · تَسَبُّبٌ | تَسَبَّبَ الْمَطَرُ فِي فَيَضَانِ النَّهْرِ. | La pluie a provoqué la crue de la rivière.
+4227 | تَسَرَّعَ | se précipiter | v | C2 | tasarraʿa | يَتَسَرَّعُ · تَسَرُّعٌ | لَا تَتَسَرَّعْ فِي الْقَرَارِ. | Ne te précipite pas dans la décision.
+4228 | تَشَبَّثَ | s'accrocher, tenir à | v | C2 | tashabbatha | يَتَشَبَّثُ · تَشَبُّثٌ | تَشَبَّثَ الطِّفْلُ بِيَدِ أُمِّهِ. | L'enfant s'est accroché à la main de sa mère.
+4229 | تَصَادَفَ | coïncider, se trouver par hasard | v | C2 | taṣādafa | يَتَصَادَفُ · تَصَادُفٌ | تَصَادَفَ أَنْ رَأَيْتُ صَدِيقِي فِي الطَّرِيقِ. | Il s'est trouvé que j'ai vu mon ami en chemin.
+4230 | تَصَالَحَ | se réconcilier | v | C2 | taṣālaḥa | يَتَصَالَحُ · تَصَالُحٌ | تَصَالَحَ الْأَخَوَانِ بَعْدَ خِصَامٍ طَوِيلٍ. | Les deux frères se sont réconciliés après une longue dispute.
+4231 | تَضَرَّرَ | subir un dommage | v | C2 | taḍarrara | يَتَضَرَّرُ · تَضَرُّرٌ | تَضَرَّرَتِ الْمَزَارِعُ مِنَ الْجَفَافِ. | Les fermes ont souffert de la sécheresse.
+4232 | تَعَاطَفَ | compatir | v | C2 | taʿāṭafa | يَتَعَاطَفُ · تَعَاطُفٌ | تَعَاطَفَ النَّاسُ مَعَ الْأُسْرَةِ الْفَقِيرَةِ. | Les gens ont éprouvé de la compassion pour la famille pauvre.
+4233 | تَعَجَّبَ | s'étonner | v | C2 | taʿajjaba | يَتَعَجَّبُ · تَعَجُّبٌ | تَعَجَّبَ الْمُعَلِّمُ مِنْ ذَكَاءِ الطِّفْلِ. | Le maître s'est étonné de l'intelligence de l'enfant.
+4234 | تَعَذَّرَ | être impossible | v | C2 | taʿadhdhara | يَتَعَذَّرُ · تَعَذُّرٌ | تَعَذَّرَ الْوُصُولُ إِلَى الْقَرْيَةِ بِسَبَبِ الثَّلْجِ. | Il a été impossible d'atteindre le village à cause de la neige.
+4235 | تَعَمَّقَ | approfondir | v | C2 | taʿammaqa | يَتَعَمَّقُ · تَعَمُّقٌ | تَعَمَّقَ الطَّالِبُ فِي دِرَاسَةِ التَّارِيخِ. | L'étudiant a approfondi l'étude de l'histoire.
+4236 | تَفَاخَرَ | se vanter | v | C2 | tafākhara | يَتَفَاخَرُ · تَفَاخُرٌ | تَفَاخَرَ الْأَغْنِيَاءُ بِبُيُوتِهِمْ. | Les riches se sont vantés de leurs maisons.
+4237 | تَفَاوَضَ | négocier | v | C2 | tafāwaḍa | يَتَفَاوَضُ · تَفَاوُضٌ | تَفَاوَضَ الْوَفْدَانِ حَوْلَ ثَمَنِ الْقَمْحِ. | Les deux délégations ont négocié le prix du blé.
+4238 | تَفَحَّصَ | examiner minutieusement | v | C2 | tafaḥḥaṣa | يَتَفَحَّصُ · تَفَحُّصٌ | تَفَحَّصَ الطَّبِيبُ الْمَرِيضَ بِعِنَايَةٍ. | Le médecin a examiné le malade avec soin.
+4239 | تَفَرَّغَ | se libérer, se consacrer à | v | C2 | tafarragha | يَتَفَرَّغُ · تَفَرُّغٌ | تَفَرَّغَ الْأَبُ لِتَرْبِيَةِ أَوْلَادِهِ. | Le père s'est consacré à l'éducation de ses enfants.
+4240 | تَكَاثَرَ | se multiplier | v | C2 | takāthara | يَتَكَاثَرُ · تَكَاثُرٌ | تَتَكَاثَرُ الْأَسْمَاكُ فِي الْبُحَيْرَةِ. | Les poissons se multiplient dans le lac.
+4241 | تَكَبَّرَ | s'enorgueillir | v | C2 | takabbara | يَتَكَبَّرُ · تَكَبُّرٌ | لَا يَتَكَبَّرُ الْعَالِمُ عَلَى النَّاسِ. | Le savant ne s'enorgueillit pas face aux gens.
+4242 | تَمَادَى | persister, aller trop loin | v | C2 | tamādā | يَتَمَادَى · تَمَادٍ | تَمَادَى الْوَلَدُ فِي الْكَذِبِ. | Le garçon a persisté dans le mensonge.
+4243 | تَمَسَّكَ | s'attacher à, tenir à | v | C2 | tamassaka | يَتَمَسَّكُ · تَمَسُّكٌ | يَتَمَسَّكُ الْمُسْلِمُ بِدِينِهِ. | Le musulman reste attaché à sa religion.
+4244 | تَنَقَّلَ | se déplacer | v | C2 | tanaqqala | يَتَنَقَّلُ · تَنَقُّلٌ | يَتَنَقَّلُ الرُّعَاةُ بَيْنَ الْجِبَالِ وَالْوِدْيَانِ. | Les bergers se déplacent entre les montagnes et les vallées.
+4245 | جَهَّزَ | équiper, préparer | v | C2 | jahhaza | يُجَهِّزُ · تَجْهِيزٌ | جَهَّزَتِ الْأُمُّ الطَّعَامَ لِلضُّيُوفِ. | La mère a préparé le repas pour les invités.
+4246 | حَاوَرَ | dialoguer avec | v | C2 | ḥāwara | يُحَاوِرُ · مُحَاوَرَةٌ | حَاوَرَ الصَّحَفِيُّ الْوَزِيرَ عَنْ خُطَّتِهِ. | Le journaliste a dialogué avec le ministre sur son plan.
+4247 | خَرَقَ | percer, enfreindre | v | C2 | kharaqa | يَخْرِقُ · خَرْقٌ | خَرَقَ السَّائِقُ الْقَانُونَ وَدَفَعَ غَرَامَةً. | Le conducteur a enfreint la loi et a payé une amende.
+4248 | خَزَنَ | stocker | v | C2 | khazana | يَخْزُنُ · خَزْنٌ | يَخْزُنُ الْفَلَّاحُ الْقَمْحَ فِي الْمَخْزَنِ. | Le paysan stocke le blé dans l'entrepôt.
+4249 | خَشِيَ | craindre | v | C2 | khashiya | يَخْشَى · خَشْيَةٌ | خَشِيَ الْوَلَدُ الظَّلَامَ فِي اللَّيْلِ. | Le garçon a eu peur de l'obscurité la nuit.
+4250 | خَصَّصَ | affecter, consacrer | v | C2 | khaṣṣaṣa | يُخَصِّصُ · تَخْصِيصٌ | خَصَّصَتِ الْمَدْرَسَةُ غُرْفَةً لِلْمُطَالَعَةِ. | L'école a réservé une salle à la lecture.
+4251 | خَمَّنَ | deviner, estimer | v | C2 | khammana | يُخَمِّنُ · تَخْمِينٌ | خَمَّنَ الطِّفْلُ الْجَوَابَ وَأَصَابَ. | L'enfant a deviné la réponse et il a eu juste.
+4252 | خَيَّمَ | camper, planer sur | v | C2 | khayyama | يُخَيِّمُ · تَخْيِيمٌ | خَيَّمَ الصَّمْتُ عَلَى الْقَاعَةِ. | Le silence a plané sur la salle.
+4253 | دَاوَمَ | persévérer, être assidu | v | C2 | dāwama | يُدَاوِمُ · مُدَاوَمَةٌ | يُدَاوِمُ الطَّالِبُ عَلَى حُضُورِ الدَّرْسِ. | L'étudiant est assidu au cours.
+4254 | دَقَّقَ | vérifier avec soin | v | C2 | daqqaqa | يُدَقِّقُ · تَدْقِيقٌ | دَقَّقَ الْمُحَاسِبُ الْحِسَابَاتِ مَرَّتَيْنِ. | Le comptable a vérifié les comptes deux fois.
+4255 | دَلَّلَ | démontrer, gâter | v | C2 | dallala | يُدَلِّلُ · تَدْلِيلٌ | دَلَّلَ الْعَالِمُ عَلَى كَلَامِهِ بِآيَةٍ. | Le savant a démontré ses propos par un verset.
+4256 | دَمَجَ | fusionner, intégrer | v | C2 | damaja | يَدْمُجُ · دَمْجٌ | دَمَجَتِ الشَّرِكَةُ قِسْمَيْنِ فِي قِسْمٍ وَاحِدٍ. | L'entreprise a fusionné deux services en un seul.
+4257 | دَنَا | s'approcher | v | C2 | danā | يَدْنُو · دُنُوٌّ | دَنَا الصَّيْفُ فَارْتَفَعَتِ الْحَرَارَةُ. | L'été s'est approché et la chaleur a monté.
+4258 | دَهِشَ | être stupéfait | v | C2 | dahisha | يَدْهَشُ · دَهْشَةٌ | دَهِشَ الرَّجُلُ لِمَا رَأَى. | L'homme a été stupéfait de ce qu'il a vu.
+4259 | ذَابَ | fondre | v | C2 | dhāba | يَذُوبُ · ذَوَبَانٌ | ذَابَ الثَّلْجُ تَحْتَ الشَّمْسِ. | La neige a fondu sous le soleil.
+4260 | ذَهِلَ | être stupéfait, oublier | v | C2 | dhahila | يَذْهَلُ · ذُهُولٌ | ذَهِلَ النَّاسُ مِنْ هَوْلِ الْمَشْهَدِ. | Les gens ont été stupéfaits par l'horreur de la scène.
+4261 | ذَوَّبَ | dissoudre, faire fondre | v | C2 | dhawwaba | يُذَوِّبُ · تَذْوِيبٌ | ذَوَّبَ الطَّبَّاخُ السُّكَّرَ فِي الْمَاءِ. | Le cuisinier a dissous le sucre dans l'eau.
+4262 | رَافَقَ | accompagner | v | C2 | rāfaqa | يُرَافِقُ · مُرَافَقَةٌ | رَافَقْتُ جَدِّي إِلَى الْمَسْجِدِ. | J'ai accompagné mon grand-père à la mosquée.
+4263 | رَسَخَ | s'enraciner | v | C2 | rasakha | يَرْسَخُ · رُسُوخٌ | رَسَخَ الْإِيمَانُ فِي قَلْبِهِ. | La foi s'est enracinée dans son cœur.
+4264 | رَشَّحَ | présenter comme candidat | v | C2 | rashshaḥa | يُرَشِّحُ · تَرْشِيحٌ | رَشَّحَ الْحِزْبُ اِمْرَأَةً لِرِئَاسَةِ الْبَلَدِيَّةِ. | Le parti a présenté une femme comme candidate à la présidence de la municipalité.
+4265 | رَوَّجَ | promouvoir, faire circuler | v | C2 | rawwaja | يُرَوِّجُ · تَرْوِيجٌ | رَوَّجَ التَّاجِرُ لِبِضَاعَتِهِ فِي السُّوقِ. | Le commerçant a fait la promotion de sa marchandise au marché.
+4266 | رَوَّعَ | terrifier | v | C2 | rawwaʿa | يُرَوِّعُ · تَرْوِيعٌ | رَوَّعَ صَوْتُ الرَّعْدِ الْأَطْفَالَ. | Le bruit du tonnerre a terrifié les enfants.
+4267 | زَخْرَفَ | décorer, orner | v | C2 | zakhrafa | يُزَخْرِفُ · زَخْرَفَةٌ | زَخْرَفَ الْفَنَّانُ الْجِدَارَ بِنُقُوشٍ جَمِيلَةٍ. | L'artiste a orné le mur de beaux motifs.
+4268 | زَعْزَعَ | ébranler | v | C2 | zaʿzaʿa | يُزَعْزِعُ · زَعْزَعَةٌ | زَعْزَعَتِ الْأَزْمَةُ ثِقَةَ النَّاسِ بِالْمَصْرِفِ. | La crise a ébranlé la confiance des gens dans la banque.
+4269 | زَوَّرَ | falsifier, contrefaire | v | C2 | zawwara | يُزَوِّرُ · تَزْوِيرٌ | زَوَّرَ الرَّجُلُ الْوَثِيقَةَ فَقَبَضَتْ عَلَيْهِ الشُّرْطَةُ. | L'homme a falsifié le document et la police l'a arrêté.
+4270 | سَادَ | régner, prévaloir | v | C2 | sāda | يَسُودُ · سِيَادَةٌ | سَادَ الْهُدُوءُ الْمَدِينَةَ بَعْدَ الْعَاصِفَةِ. | Le calme a régné sur la ville après la tempête.
+4271 | سَدَّدَ | régler (une dette), viser | v | C2 | saddada | يُسَدِّدُ · تَسْدِيدٌ | سَدَّدَ التَّاجِرُ دَيْنَهُ كُلَّهُ. | Le commerçant a réglé toute sa dette.
+4272 | سَرَّعَ | accélérer | v | C2 | sarraʿa | يُسَرِّعُ · تَسْرِيعٌ | سَرَّعَ السَّائِقُ السَّيَّارَةَ. | Le conducteur a accéléré la voiture.
+4273 | سَلَّحَ | armer | v | C2 | sallaḥa | يُسَلِّحُ · تَسْلِيحٌ | سَلَّحَتِ الدَّوْلَةُ جَيْشَهَا بِأَسْلِحَةٍ حَدِيثَةٍ. | L'État a armé son armée d'armes modernes.
+4274 | سَنَحَ | se présenter (occasion) | v | C2 | sanaḥa | يَسْنَحُ · سُنُوحٌ | كُلَّمَا سَنَحَتِ الْفُرْصَةُ زُرْتُ جَدَّتِي. | Chaque fois que l'occasion s'est présentée, j'ai rendu visite à ma grand-mère.
+4275 | سَيْطَرَ | dominer, contrôler | v | C2 | sayṭara | يُسَيْطِرُ · سَيْطَرَةٌ | سَيْطَرَ الْجَيْشُ عَلَى الْمَدِينَةِ. | L'armée a pris le contrôle de la ville.
+4276 | سَيَّسَ | politiser | v | C2 | sayyasa | يُسَيِّسُ · تَسْيِيسٌ | سَيَّسَ بَعْضُ النَّاسِ الْقَضِيَّةَ. | Certains ont politisé l'affaire.
+4277 | شَتَّتَ | disperser | v | C2 | shattata | يُشَتِّتُ · تَشْتِيتٌ | شَتَّتَتِ الرِّيحُ الْأَوْرَاقَ فِي الْحَدِيقَةِ. | Le vent a dispersé les feuilles dans le jardin.
+4278 | شَدَّدَ | renforcer, insister sur | v | C2 | shaddada | يُشَدِّدُ · تَشْدِيدٌ | شَدَّدَ الْمُعَلِّمُ عَلَى أَهَمِّيَّةِ الْوَقْتِ. | Le maître a insisté sur l'importance du temps.
+4279 | شَرَدَ | s'égarer, s'enfuir | v | C2 | sharada | يَشْرُدُ · شُرُودٌ | شَرَدَ ذِهْنِي أَثْنَاءَ الدَّرْسِ. | Mon esprit s'est égaré pendant le cours.

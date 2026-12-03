@@ -1,0 +1,132 @@
+{
+ "id": "ar-la-voix-de-l-oasis",
+ "titre": "صَوْتُ الْوَاحَةِ",
+ "titreFr": "La voix de l'oasis",
+ "auteur": "HaqqReason",
+ "niveau": "B2",
+ "genre": "Mystère",
+ "longue": true,
+ "resume": "Amel, jeune journaliste d'Alger, part à Timimoun, en plein Sahara, enquêter sur une rumeur : chaque nuit, une voix inconnue lit à la radio des nombres et des noms d'étoiles. Contrebande, espionnage, tempête de sable : qui parle dans l'oasis, et pourquoi se cache-t-il ?",
+ "questions": [
+  {
+   "q": "مَاذَا سَمِعَتْ أَمَلُ فِي التَّسْجِيلِ؟",
+   "o": [
+    "صَوْتًا هَادِئًا يَقْرَأُ أَرْقَامًا وَأَسْمَاءَ نُجُومٍ",
+    "أُغْنِيَةً قَدِيمَةً عَنِ الصَّحْرَاءِ",
+    "نَشْرَةً عَنِ الطَّقْسِ فِي الْجَنُوبِ"
+   ],
+   "i": "Relis la première page.",
+   "e": "Amel entend une voix calme qui lit des nombres et des noms d'étoiles, comme Aldébaran et Canopus, puis se tait."
+  },
+  {
+   "q": "لِمَاذَا شَكَّتْ أَمَلُ فِي الدَّلِيلِ عُمَرَ؟",
+   "o": [
+    "لِأَنَّ يَدَيْهِ تَرْتَجِفَانِ كُلَّمَا ذُكِرَ الْمِذْيَاعُ",
+    "لِأَنَّهُ تَأَخَّرَ عَنْ مَوْعِدِهِ",
+    "لِأَنَّهُ طَلَبَ مَالًا كَثِيرًا"
+   ],
+   "i": "Relis la deuxième page, à la fin.",
+   "e": "Omar affirme que tout cela n'est qu'une rumeur d'enfants, mais ses mains tremblent dès qu'on parle de la radio : Amel comprend qu'il cache quelque chose."
+  },
+  {
+   "q": "مَاذَا كَانَ يَفْعَلُ الْأَطْفَالُ فِي سَاحَةِ الْمَدْرَسَةِ لَيْلًا؟",
+   "o": [
+    "يَكْتُبُونَ الْأَرْقَامَ الَّتِي يَسْمَعُونَهَا وَيَنْظُرُونَ إِلَى السَّمَاءِ",
+    "يَلْعَبُونَ كُرَةَ الْقَدَمِ تَحْتَ الْمِصْبَاحِ",
+    "يَرْسُمُونَ الْقَصْرَ الْأَحْمَرَ"
+   ],
+   "i": "Relis la quatrième page.",
+   "e": "Vingt enfants se réunissent chaque soir : ils notent les nombres lus par la voix et lèvent les yeux vers le ciel."
+  },
+  {
+   "q": "مَاذَا قَالَ الشَّيْخُ مَبْرُوكٌ عَنِ الصَّوْتِ؟",
+   "o": [
+    "إِنَّهُ لَيْسَ فِيهِ شَرٌّ، وَعَلَى أَمَلَ أَنْ تَسْأَلَ الرَّمْلَ",
+    "إِنَّهُ صَوْتُ جَاسُوسٍ خَطِيرٍ",
+    "إِنَّهُ يَأْتِي مِنَ الْجَزَائِرِ الْعَاصِمَةِ"
+   ],
+   "i": "Relis la cinquième page.",
+   "e": "Mabrouk entend la voix chaque nuit et assure qu'elle n'a rien de mauvais ; il invite Amel à interroger le sable et la met en garde contre ceux qui parlent d'espion."
+  },
+  {
+   "q": "كَيْفَ سَيُسَاعِدُ إِلْيَاسُ أَمَلَ؟",
+   "o": [
+    "بِبِنَاءِ جِهَازٍ يُحَدِّدُ اتِّجَاهَ الْإِشَارَةِ",
+    "بِبَيْعِ مِذْيَاعٍ جَدِيدٍ لَهَا",
+    "بِسُؤَالِ الشَّيْخِ مَبْرُوكٍ"
+   ],
+   "i": "Relis la sixième page.",
+   "e": "Ilyas a analysé l'enregistrement : le signal est faible mais régulier. Il construira un appareil pour repérer la direction d'où il vient."
+  },
+  {
+   "q": "مَنْ هُوَ جَانُ، وَمَاذَا فَهِمَ مِنَ التَّسْجِيلِ؟",
+   "o": [
+    "هَاوٍ فَرَنْسِيٌّ لِعِلْمِ الْفَلَكِ، وَفَهِمَ أَنَّ الْأَرْقَامَ قِيَاسَاتٌ لِلَمَعَانِ النُّجُومِ",
+    "جَاسُوسٌ يَجْمَعُ مَعْلُومَاتٍ عَنِ الْمَدِينَةِ",
+    "مُهَرِّبٌ يَعْبُرُ الْحُدُودَ لَيْلًا"
+   ],
+   "i": "Relis la septième page.",
+   "e": "Jean est un Français passionné d'astronomie : il explique que ces nombres ne sont pas des codes secrets mais des mesures de l'éclat des étoiles."
+  },
+  {
+   "q": "مَاذَا كَانَ فِي أَكْيَاسِ الشَّاحِنَةِ؟",
+   "o": [
+    "تَمْرٌ ذَهَبِيٌّ",
+    "مَلَابِسُ قَدِيمَةٌ",
+    "كُتُبٌ وَمَجَلَّاتٌ"
+   ],
+   "i": "Relis la huitième page.",
+   "e": "Les « contrebandiers » transportent des dattes ; Hamid roule de nuit pour fuir la chaleur et écoute la voix pour ne pas s'endormir."
+  },
+  {
+   "q": "لِمَاذَا نَزَلُوا إِلَى الْفُقَّارَةِ؟",
+   "o": [
+    "لِيَحْتَمُوا مِنَ الْعَاصِفَةِ الرَّمْلِيَّةِ",
+    "لِيَبْحَثُوا عَنْ بِئْرٍ مَفْقُودَةٍ",
+    "لِيَسْتَرِيحُوا بَعْدَ الْعَشَاءِ"
+   ],
+   "i": "Relis la dixième page.",
+   "e": "Une violente tempête de sable se lève : Omar les conduit vers l'entrée d'une foggara, car sous terre il n'y a pas de tempête."
+  },
+  {
+   "q": "مَاذَا وَجَدَتْ أَمَلُ فِي الْمَحَطَّةِ الْقَدِيمَةِ؟",
+   "o": [
+    "هَوَائِيًّا مَخْفِيًّا بَيْنَ سَعَفِ النَّخِيلِ وَجِهَازَ إِرْسَالٍ وَدَفَاتِرَ",
+    "كَنْزًا مَدْفُونًا تَحْتَ الرَّمْلِ",
+    "خَرِيطَةً قَدِيمَةً لِلْمُهَرِّبِينَ"
+   ],
+   "i": "Relis la douzième page.",
+   "e": "Dans l'ancienne station météo, ils trouvent un fil d'antenne caché entre les palmes, un émetteur, une grosse horloge et des cahiers de nombres."
+  },
+  {
+   "q": "لِمَنْ يَقْرَأُ بَشِيرٌ الْأَرْقَامَ كُلَّ لَيْلَةٍ؟",
+   "o": [
+    "لِطُلَّابٍ يَرْصُدُونَ النُّجُومَ فِي مَدَارِسَ مِنْ بُلْدَانٍ كَثِيرَةٍ",
+    "لِلْمُهَرِّبِينَ عَلَى الْحُدُودِ",
+    "لِأَهْلِ الْوَاحَةِ فَقَطْ"
+   ],
+   "i": "Relis la quatorzième page.",
+   "e": "Bachir est un astronome à la retraite : il lit chaque nuit des étoiles de référence à des élèves du Brésil, du Japon, du Mali et du Canada, qui comparent avec ce qu'ils voient."
+  },
+  {
+   "q": "لِمَاذَا كَانَ بَشِيرٌ يُخْفِي عَمَلَهُ؟",
+   "o": [
+    "لِأَنَّهُ يُرْسِلُ بِلَا رُخْصَةٍ وَلَا يُرِيدُ أَنْ يَصْمُتَ صَوْتُهُ",
+    "لِأَنَّهُ يَخْجَلُ مِنْ صَوْتِهِ",
+    "لِأَنَّ الْجَرِيدَةَ طَلَبَتْ مِنْهُ ذَلِكَ"
+   ],
+   "i": "Relis la quatorzième page.",
+   "e": "Émettre sans licence est interdit ; Bachir a caché son travail de peur qu'on ne fasse taire sa voix et que les curieux gâchent le calme de l'observation."
+  },
+  {
+   "q": "مَاذَا حَدَثَ بَعْدَ نَشْرِ التَّقْرِيرِ؟",
+   "o": [
+    "حَصَلَ بَشِيرٌ عَلَى رُخْصَةٍ رَسْمِيَّةٍ وَدَعَمَتْهُ جَامِعَةٌ",
+    "أُغْلِقَتِ الْمَحَطَّةُ",
+    "تَرَكَ بَشِيرٌ الْوَاحَةَ"
+   ],
+   "i": "Relis la dernière page.",
+   "e": "Après la parution du reportage, une université propose son soutien, Bachir obtient une licence officielle et Ilyas installe une antenne plus puissante."
+  }
+ ]
+}

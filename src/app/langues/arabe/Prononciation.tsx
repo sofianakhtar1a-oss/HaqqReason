@@ -1,10 +1,11 @@
 "use client";
 
-import { Eye, Gauge, Play, Tags } from "lucide-react";
+import { Eye, Gauge, Tags, Volume2 } from "lucide-react";
 import { useMemo, useState } from "react";
 import { type IdLettre, type IdSifa, type Lettre, MAKHARIJ, SIFAT } from "@/lib/langues/arabe/alphabet";
 import { type Geste, GESTES, RELACHE } from "@/lib/langues/arabe/articulation";
-import { Bouche, VueDessus } from "./Bouche";
+import { Bouche, useSonEtGeste, VueDessus } from "./Bouche";
+import { SansVoixArabe } from "./outils";
 
 /*
  * « Comment la prononcer » : la bouche en coupe qui fait le geste, les étapes en clair, l'endroit
@@ -17,6 +18,13 @@ const VOYELLES: { cle: keyof typeof RELACHE; nom: string; signe: string }[] = [
   { cle: "u", nom: "avec damma", signe: "ُ" },
 ];
 
+/** Ce que dit la voix pour une lettre : la lettre et sa voyelle (بَ، بِ، بُ), ou la voyelle longue seule. */
+export function syllabe(l: Pick<Lettre, "id" | "lettre">, voyelle: keyof typeof RELACHE | null): string {
+  if (l.id === "alif") return "آ";
+  if (l.id === "hamza") return voyelle === "i" ? "إِ" : voyelle === "u" ? "أُ" : "أَ";
+  return `${l.lettre}${voyelle === "i" ? "ِ" : voyelle === "u" ? "ُ" : "َ"}`;
+}
+
 export function description(l: Lettre, geste: Geste): string {
   const m = MAKHARIJ.find((x) => x.id === l.makhraj);
   const voix = geste.pose.glotte === "vibre" ? "la gorge vibre" : geste.pose.glotte === "fermee" ? "la gorge se ferme net" : "la gorge ne vibre pas";
@@ -25,7 +33,8 @@ export function description(l: Lettre, geste: Geste): string {
 
 export function Prononciation({ lettre }: { lettre: Lettre }) {
   const geste = GESTES[lettre.id as IdLettre];
-  const [jouer, setJouer] = useState(0);
+  // La voix et le geste partent ensemble : la bouche se place, puis se relâche quand la voix sonne.
+  const { jouer, son, prononcer } = useSonEtGeste();
   const [lent, setLent] = useState(false);
   const [noms, setNoms] = useState(false);
   const [relache, setRelache] = useState<keyof typeof RELACHE>("a");
@@ -37,7 +46,7 @@ export function Prononciation({ lettre }: { lettre: Lettre }) {
   return (
     <div className="ar-prononciation">
       <div className="ar-planche">
-        <Bouche geste={geste} relache={voyelle ? null : relache} jouer={jouer} lent={lent} noms={noms} titre={titre} />
+        <Bouche geste={geste} relache={voyelle ? null : relache} jouer={jouer} son={son} lent={lent} noms={noms} titre={titre} />
         {geste.dessus && (
           <div className="ar-dessus">
             <VueDessus type={geste.dessus} />
@@ -47,9 +56,9 @@ export function Prononciation({ lettre }: { lettre: Lettre }) {
       </div>
 
       <div className="ar-commandes" role="group" aria-label="Commandes de l'animation">
-        <button type="button" className="bouton bouton-principal" onClick={() => setJouer((n) => n + 1)}>
-          <Play className="size-5" aria-hidden="true" />
-          Voir le geste
+        <button type="button" className="bouton bouton-principal" onClick={() => prononcer(syllabe(lettre, voyelle ? null : relache), lent)}>
+          <Volume2 className="size-5" aria-hidden="true" />
+          Écouter et voir
         </button>
         <button type="button" className="ar-bascule" aria-pressed={lent} onClick={() => setLent((v) => !v)}>
           <Gauge className="size-4" aria-hidden="true" />
@@ -60,6 +69,7 @@ export function Prononciation({ lettre }: { lettre: Lettre }) {
           Noms des parties
         </button>
       </div>
+      <SansVoixArabe />
       {!voyelle && (
         <div className="ar-voyelles" role="radiogroup" aria-label="La voyelle qui suit">
           {VOYELLES.map((v) => (
@@ -71,7 +81,7 @@ export function Prononciation({ lettre }: { lettre: Lettre }) {
               className="ar-voyelle"
               onClick={() => {
                 setRelache(v.cle);
-                setJouer((n) => n + 1);
+                prononcer(syllabe(lettre, v.cle), lent);
               }}
             >
               <span lang="ar" className="ar-glyphe-petit">

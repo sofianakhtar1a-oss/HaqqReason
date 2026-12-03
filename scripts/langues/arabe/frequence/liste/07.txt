@@ -1,0 +1,500 @@
+3001 | مُنَظَّمٌ | organisé | adj | 
+3002 | عُشْبٌ | herbe | n | ar:nature:ushb
+3003 | مُهْتَمٌّ | intéressé | adj | 
+3004 | مُوَافِقٌ | d'accord, conforme | adj | 
+3005 | دَافِئٌ | tiède, doux | adj | ar:nature:dafi
+3006 | مُوَحَّدٌ | unifié | adj | 
+3007 | أَمْطَرَ | pleuvoir | v | ar:nature:amtara
+3008 | مُؤَثِّرٌ | influent, émouvant | adj | 
+3009 | صَخْرَةٌ | rocher | n | ar:nature:sakhra
+3010 | مَسْكَنٌ | logement, habitation | n | 
+3011 | قِمَّةٌ | sommet | n | ar:nature:qimma
+3012 | مَوْطِنٌ | pays natal, lieu d'origine | n | 
+3013 | مُشْمِسٌ | ensoleillé | adj | ar:nature:mushmis
+3014 | سَاكِنٌ | habitant, immobile | n | 
+3015 | مُمْطِرٌ | pluvieux | adj | ar:nature:mumtir
+3016 | مُسْتَشَارٌ | conseiller | n | 
+3017 | غَائِمٌ | nuageux | adj | ar:nature:ghaim
+3018 | مُسْتَنَدٌ | document, justificatif | n | 
+3019 | غَرَبَ | se coucher (soleil) | v | ar:nature:gharaba
+3020 | مُسْتَخْدِمٌ | utilisateur, employeur | n | 
+3021 | وَاحَةٌ | oasis | n | ar:nature:waha
+3022 | مُؤَشِّرٌ | indicateur | n | 
+3023 | نَاقَةٌ | chamelle | n | ar:animaux:naqa
+3024 | مُؤَسِّسٌ | fondateur | n | 
+3025 | مُؤَهَّلٌ | qualification, qualifié | n | 
+3026 | دَجَاجَةٌ | poule | n | ar:animaux:dajaja
+3027 | مُوَاجَهَةٌ | confrontation | n | 
+3028 | أَرْنَبٌ | lapin | n | ar:animaux:arnab
+3029 | مُوَازَنَةٌ | budget, équilibre | n | 
+3030 | نَمِرٌ | tigre, panthère | n | ar:animaux:namir
+3031 | مَوْرِدٌ | ressource, point d'eau | n | 
+3032 | ثَعْلَبٌ | renard | n | ar:animaux:thalab
+3033 | مَوْسُوعَةٌ | encyclopédie | n | 
+3034 | دُبٌّ | ours | n | ar:animaux:dubb
+3035 | مِيعَادٌ | rendez-vous, délai | n | 
+3036 | فِيلٌ | éléphant | n | ar:animaux:fil
+3037 | مَبْلَغٌ | somme | n | 
+3038 | قِرْدٌ | singe | n | ar:animaux:qird
+3039 | مَحَلٌّ | lieu, boutique | n | 
+3040 | زَرَافَةٌ | girafe | n | ar:animaux:zarafa
+3041 | مَحْضَرٌ | procès-verbal | n | 
+3042 | غَزَالٌ | gazelle | n | ar:animaux:ghazal
+3043 | سُلَحْفَاةٌ | tortue | n | ar:animaux:sulahfah
+3044 | مَدًى | portée, étendue | n | 
+3045 | مَرْكَبٌ | navire, véhicule | n | 
+3046 | عَقْرَبٌ | scorpion | n | ar:animaux:aqrab
+3047 | مَرْتَبَةٌ | rang, grade | n | 
+3048 | تِمْسَاحٌ | crocodile | n | ar:animaux:timsah
+3049 | مَسَارٌ | parcours, trajectoire | n | 
+3050 | ضِفْدَعٌ | grenouille | n | ar:animaux:difda
+3051 | مَصِيرٌ | destin, sort | n | 
+3052 | عُصْفُورٌ | moineau, petit oiseau | n | ar:animaux:usfur
+3053 | مَطْلَبٌ | demande, revendication | n | 
+3054 | حَمَامَةٌ | colombe, pigeon | n | ar:animaux:hamama
+3055 | مَظْهَرٌ | apparence, aspect | n | 
+3056 | نَسْرٌ | aigle, vautour | n | ar:animaux:nasr
+3057 | مَعْمَلٌ | laboratoire, atelier | n | 
+3058 | صَقْرٌ | faucon | n | ar:animaux:saqr
+3059 | مَقَامٌ | rang, station, séjour | n | 
+3060 | بَطَّةٌ | canard | n | ar:animaux:batta
+3061 | مَكَانَةٌ | position, statut | n | 
+3062 | غُرَابٌ | corbeau | n | ar:animaux:ghurab
+3063 | مَلَفٌّ | dossier | n | 
+3064 | هُدْهُدٌ | huppe | n | ar:animaux:hudhud
+3065 | مَنْظَرٌ | vue, paysage | n | 
+3066 | مَنْفَعَةٌ | utilité, avantage | n | 
+3067 | نَحْلٌ | abeilles | n | ar:animaux:nahl
+3068 | مِنْهَاجٌ | programme, voie | n | 
+3069 | نَمْلٌ | fourmis | n | ar:animaux:naml
+3070 | نَاحِيَةٌ | côté, région, aspect | n | 
+3071 | ذُبَابٌ | mouches | n | ar:animaux:dhubab
+3072 | نَبْرَةٌ | ton, accent | n | 
+3073 | بَعُوضٌ | moustiques | n | ar:animaux:baud
+3074 | نَدْوَةٌ | séminaire, table ronde | n | 
+3075 | فَرَاشَةٌ | papillon | n | ar:animaux:farasha
+3076 | نَشَاطٌ | activité, énergie | n | 
+3077 | عَنْكَبُوتٌ | araignée | n | ar:animaux:ankabut
+3078 | نَشْرَةٌ | bulletin | n | 
+3079 | جَرَادٌ | criquets, sauterelles | n | ar:animaux:jarad
+3080 | نَصِيبٌ | part, sort | n | 
+3081 | دُودَةٌ | ver | n | ar:animaux:duda
+3082 | نَصْرٌ | victoire, secours | n | 
+3083 | حُوتٌ | baleine, gros poisson | n | ar:animaux:hut
+3084 | نَظَرٌ | vue, regard, réflexion | n | 
+3085 | دُلْفِينٌ | dauphin | n | ar:animaux:dulfin
+3086 | نَظْرَةٌ | coup d'œil, regard | n | 
+3087 | نَظِيرٌ | équivalent, homologue | n | 
+3088 | قِرْشٌ | requin | n | ar:animaux:qirsh
+3089 | نَفَقَةٌ | dépense, pension alimentaire | n | 
+3090 | أَسْلَمَ | embrasser l'islam, se soumettre | v | ar:verbes-plus:aslama
+3091 | نَقْدٌ | critique, espèces | n | 
+3092 | تَعَارَفَ | faire connaissance | v | ar:verbes-plus:taarafa
+3093 | نَمَطٌ | mode, type | n | 
+3094 | اِنْفَتَحَ | s'ouvrir | v | ar:verbes-plus:infataha
+3095 | نَمُوذَجٌ | modèle, exemple | n | 
+3096 | اِحْمَرَّ | devenir rouge, rougir | v | ar:verbes-plus:ihmarra
+3097 | قَبِيحٌ | laid | adj | ar:adjectifs:qabih
+3098 | نِيَابَةٌ | représentation, parquet | n | 
+3099 | غَبِيٌّ | bête, peu intelligent | adj | ar:adjectifs:ghabiyy
+3100 | حَاجِزٌ | barrière, obstacle | n | 
+3101 | قَذِرٌ | sale | adj | ar:adjectifs:qadhir
+3102 | حَادٌّ | aigu, vif, tranchant | adj | 
+3103 | عَالٍ | haut, élevé | adj | ar:adjectifs:alin
+3104 | حَاسِمٌ | décisif | adj | 
+3105 | خَاطِئٌ | faux, erroné | adj | ar:adjectifs:khati
+3106 | حَافِزٌ | stimulant, incitation | n | 
+3107 | فَجْأَةً | soudain | adv | ar:liaison:fajatan
+3108 | حَالَةٌ | cas, état | n | 
+3109 | حَامِلٌ | porteur, enceinte | n | 
+3110 | مَا | ne... pas (négation) | det | ar:liaison:ma
+3111 | حَاوِيَةٌ | conteneur | n | 
+3112 | فَرِحٌ | content, joyeux | adj | ar:emotions:farih
+3113 | حَبْلٌ | corde | n | 
+3114 | غَاضِبٌ | en colère | adj | ar:emotions:ghadib
+3115 | حِبْرٌ | encre | n | 
+3116 | خَائِفٌ | effrayé, qui a peur | adj | ar:emotions:khaif
+3117 | حَدَثٌ | événement | n | 
+3118 | قَلِقٌ | inquiet | adj | ar:emotions:qaliq
+3119 | حِرْصٌ | soin, souci de | n | 
+3120 | اِشْتَاقَ | avoir la nostalgie de, languir après | v | ar:emotions:ishtaqa
+3121 | حُسْنٌ | beauté, bonté | n | 
+3122 | صَبَرَ | patienter, être patient | v | ar:emotions:sabara
+3123 | حِصَّةٌ | part, séance, cours | n | 
+3124 | قَاسٍ | dur, cruel | adj | ar:emotions:qasin
+3125 | حِصْنٌ | forteresse, rempart | n | 
+3126 | مُتَكَبِّرٌ | orgueilleux, arrogant | adj | ar:emotions:mutakabbir
+3127 | حَضَانَةٌ | garde (d'enfant), crèche | n | 
+3128 | وَفِيٌّ | fidèle, loyal | adj | ar:emotions:wafiyy
+3129 | حَظٌّ | chance, part | n | 
+3130 | حِفْظٌ | conservation, mémorisation | n | 
+3131 | حَنَانٌ | tendresse | n | ar:emotions:hanan
+3132 | حَلَقَةٌ | cercle, anneau, séance | n | 
+3133 | حَيَاءٌ | pudeur, réserve | n | ar:emotions:haya
+3134 | حِمَايَةٌ | protection | n | 
+3135 | ضَمِيرٌ | conscience | n | ar:emotions:damir
+3136 | حَمْدٌ | louange | n | 
+3137 | طَبْعٌ | tempérament, nature | n | ar:emotions:tab
+3138 | حَيْرَةٌ | perplexité | n | 
+3139 | عَاطِفَةٌ | sentiment, élan du cœur | n | ar:emotions:atifa
+3140 | حِيلَةٌ | ruse, astuce | n | 
+3141 | حِقْدٌ | rancune | n | ar:emotions:hiqd
+3142 | حَيَوِيٌّ | vital, dynamique | adj | 
+3143 | ثِيَابٌ | vêtements | n | ar:fetes:thiyab
+3144 | حِينٌ | moment, temps | n | 
+3145 | إِفْطَارٌ | rupture du jeûne | n | ar:fetes:iftar
+3146 | خَارِجٌ | extérieur, dehors | n | 
+3147 | صَائِمٌ | jeûneur | n | ar:fetes:saim
+3148 | خَاصِّيَّةٌ | propriété, caractéristique | n | 
+3149 | حَلْوَى | douceur, pâtisserie | n | ar:fetes:halwa
+3150 | خَاتِمَةٌ | conclusion | n | 
+3151 | خَاطِرٌ | pensée, esprit | n | 
+3152 | زِيَارَةٌ | visite | n | ar:fetes:ziyara
+3153 | سُحُورٌ | repas avant l'aube (en Ramadan) | n | ar:fetes:suhur
+3154 | خَرَابٌ | ruine, destruction | n | 
+3155 | تَهْنِئَةٌ | félicitations, vœux | n | ar:fetes:tahnia
+3156 | خَزَانَةٌ | coffre, armoire | n | 
+3157 | عَزَاءٌ | condoléances | n | ar:fetes:aza
+3158 | ضِيَافَةٌ | hospitalité | n | ar:fetes:diyafa
+3159 | خَشْيَةٌ | crainte | n | 
+3160 | مَائِدَةٌ | table dressée | n | ar:fetes:maida
+3161 | خَطِيئَةٌ | faute, péché | n | 
+3162 | زِينَةٌ | décoration, parure | n | ar:fetes:zina
+3163 | خُطْوَةٌ | pas, démarche | n | 
+3164 | عَقِيقَةٌ | sacrifice offert pour un nouveau-né | n | ar:fetes:aqiqa
+3165 | خُطُورَةٌ | gravité, danger | n | 
+3166 | نَاسٌ | gens | n | ar:coran:nas
+3167 | خَلْقٌ | création, créature | n | 
+3168 | قَوْمٌ | peuple, gens d'un même groupe | n | ar:coran:qawm
+3169 | خُلَاصَةٌ | résumé, essentiel | n | 
+3170 | خَلْفِيَّةٌ | arrière-plan, contexte | n | 
+3171 | سَبِيلٌ | voie, chemin | n | ar:coran:sabil
+3172 | خَلِيلٌ | ami intime | n | 
+3173 | أَجْرٌ | récompense, salaire | n | ar:coran:ajr
+3174 | خَمْرٌ | vin, boisson enivrante | n | 
+3175 | اِتَّقَى | craindre Dieu, se prémunir | v | ar:coran:ittaqa
+3176 | خِيَارٌ | choix, option | n | 
+3177 | فَتْحَةٌ | fatha (voyelle brève « a », tracée au-dessus de la lettre) | n | ar:langue:fatha
+3178 | خِيَانَةٌ | trahison | n | 
+3179 | ضَمَّةٌ | damma (voyelle brève « ou », petit waw au-dessus de la lettre) | n | ar:langue:damma
+3180 | دَاعٍ | cause, motif, appelant | n | 
+3181 | كَسْرَةٌ | kasra (voyelle brève « i », tracée sous la lettre) | n | ar:langue:kasra
+3182 | دَافِعٌ | motif, motivation | n | 
+3183 | سُكُونٌ | soukoun (signe qui indique l'absence de voyelle) | n | ar:langue:sukun
+3184 | دَرْبٌ | chemin, voie | n | 
+3185 | شَدَّةٌ | chadda (signe qui indique une lettre doublée) | n | ar:langue:shadda
+3186 | دَعْمٌ | soutien | n | 
+3187 | جَمْعٌ | pluriel | n | ar:langue:jam
+3188 | دَفْعٌ | paiement, poussée | n | 
+3189 | مُفْرَدٌ | singulier | n | ar:langue:mufrad
+3190 | دَفَّةٌ | gouvernail | n | 
+3191 | مُذَكَّرٌ | masculin | n | ar:langue:mudhakkar
+3192 | دَقَّةٌ | précision | n | 
+3193 | دَلَالَةٌ | signification, indication | n | 
+3194 | مُؤَنَّثٌ | féminin | n | ar:langue:muannath
+3195 | مُضَارِعٌ | inaccompli (présent et futur) | n | ar:langue:mudari
+3196 | دَوْرِيٌّ | périodique | adj | 
+3197 | مُثَنًّى | duel (deux êtres ou deux choses) | n | ar:langue:muthanna
+3198 | دَوْرِيَّةٌ | patrouille, périodique | n | 
+3199 | مَفْعُولٌ بِهِ | complément d'objet direct (ce sur quoi porte l'action) | n | ar:langue:maful-bih
+3200 | مُبْتَدَأٌ | sujet de la phrase nominale | n | ar:langue:mubtada
+3201 | ذِرْوَةٌ | sommet, apogée | n | 
+3202 | مُضَافٌ | premier terme d'une annexion | n | ar:langue:mudaf
+3203 | ذَكَاءٌ | intelligence | n | 
+3204 | نَكِرَةٌ | indéfini | n | ar:langue:nakira
+3205 | ذَكَرٌ | mâle | n | 
+3206 | هَمْزَةٌ | hamza (coup de glotte) | n | ar:langue:hamza
+3207 | ذَوْقٌ | goût | n | 
+3208 | تَنْوِينٌ | tanwîn (son « n » ajouté à la fin d'un nom indéfini) | n | ar:langue:tanwin
+3209 | رَابِطَةٌ | lien, ligue | n | 
+3210 | جِذْرٌ | racine (lettres de base d'un mot) | n | ar:langue:jidhr
+3211 | رَأْسُ الْمَالِ | capital | n | 
+3212 | رَدٌّ | réponse, réaction | n | 
+3213 | مَرْفُوعٌ | au nominatif (cas du sujet, marqué par la damma) | n | ar:langue:marfu
+3214 | رَسْمٌ | dessin, droit (taxe) | n | 
+3215 | مَنْصُوبٌ | à l'accusatif (cas du complément d'objet, marqué par la fatha) | n | ar:langue:mansub
+3216 | رَشِيدٌ | sensé, bien guidé | adj | 
+3217 | مَجْرُورٌ | au génitif (cas après une préposition, marqué par la kasra) | n | ar:langue:majrur
+3218 | رِضًا | satisfaction, consentement | n | 
+3219 | مَجْزُومٌ | à l'apocopé (mode du verbe après « lam » ou dans l'interdiction) | n | ar:langue:majzum
+3220 | رُقِيٌّ | élévation, progrès | n | 
+3221 | إِعْرَابٌ | analyse grammaticale, marque du cas en fin de mot | n | ar:langue:irab
+3222 | رَكِيزَةٌ | pilier, support | n | 
+3223 | حَرْفُ عِلَّةٍ | lettre faible (alif, waw ou ya) | n | ar:langue:harf-illa
+3224 | رُؤْيَةٌ | vue, vision | n | 
+3225 | هِجْرِيٌّ | de l'Hégire, hégirien | adj | ar:histoire:hijri
+3226 | رُؤْيَا | rêve, vision | n | 
+3227 | تَقْوِيمٌ | calendrier | n | ar:histoire:taqwim
+3228 | رَوَاجٌ | succès, circulation | n | 
+3229 | إِمْبَرَاطُورِيَّةٌ | empire | n | ar:histoire:imbaraturiyya
+3230 | رُوحَانِيٌّ | spirituel | adj | 
+3231 | خِلَافَةٌ | califat | n | ar:histoire:khilafa
+3232 | رَوْنَقٌ | éclat | n | 
+3233 | رِيفٌ | campagne | n | 
+3234 | حَاكِمٌ | gouverneur, dirigeant | n | ar:histoire:hakim
+3235 | رِيَادَةٌ | leadership, esprit pionnier | n | 
+3236 | فَتْحٌ | conquête ; ouverture | n | ar:histoire:fath
+3237 | رِيحَانٌ | basilic, plante odorante | n | 
+3238 | مَعْرَكَةٌ | bataille | n | ar:histoire:maraka
+3239 | زَخْمٌ | élan | n | 
+3240 | مُؤَرِّخٌ | historien | n | ar:histoire:muarrikh
+3241 | زَرْعٌ | culture, semis | n | 
+3242 | مَخْطُوطٌ | manuscrit | n | ar:histoire:makhtut
+3243 | زِفَافٌ | noces | n | 
+3244 | طِبٌّ | médecine | n | ar:histoire:tibb
+3245 | زَلَّةٌ | faux pas, faute | n | 
+3246 | إِرْثٌ | héritage | n | ar:histoire:irth
+3247 | زَمِيلَةٌ | collègue (féminin) | n | 
+3248 | وَرَّاقٌ | copiste, libraire de manuscrits | n | ar:histoire:warraq
+3249 | زَهْرٌ | fleurs | n | 
+3250 | رَحَّالَةٌ | grand voyageur | n | ar:histoire:rahhala
+3251 | أَحْرَقَ | brûler (qqch) | v | 
+3252 | تُرَاثٌ | patrimoine | n | ar:histoire:turath
+3253 | أَحْسَنَ | bien faire, être bon envers | v | 
+3254 | أَرْهَقَ | épuiser, fatiguer | v | 
+3255 | اِزْدَهَرَ | prospérer, s'épanouir | v | ar:histoire:izdahara
+3256 | أَسْرَفَ | gaspiller, excéder | v | 
+3257 | مُنَاخٌ | climat | n | ar:geographie:munakh
+3258 | أَشْرَكَ | associer | v | 
+3259 | جُغْرَافِيَا | géographie | n | ar:geographie:jughrafiya
+3260 | أَصْغَى | prêter l'oreille | v | 
+3261 | بُحَيْرَةٌ | lac | n | ar:geographie:buhayra
+3262 | أَعْرَضَ | se détourner | v | 
+3263 | مَضِيقٌ | détroit | n | ar:geographie:madiq
+3264 | أَغْرَقَ | noyer, submerger | v | 
+3265 | هَضْبَةٌ | plateau | n | ar:geographie:hadba
+3266 | أَفْلَسَ | faire faillite | v | 
+3267 | إِقْلِيمٌ | province, territoire | n | ar:geographie:iqlim
+3268 | أَلْحَقَ | rattacher, infliger | v | 
+3269 | مُجَاوِرٌ | voisin, limitrophe | adj | ar:geographie:mujawir
+3270 | أَمَاتَ | faire mourir | v | 
+3271 | جَرِيدَةٌ | journal, quotidien | n | ar:medias:jarida
+3272 | أَنْصَفَ | rendre justice à | v | 
+3273 | صَفْحَةٌ | page | n | ar:medias:safha
+3274 | أَنْعَشَ | ranimer, relancer | v | 
+3275 | أَوْدَعَ | déposer, confier | v | 
+3276 | صَحَفِيٌّ | journaliste | n | ar:medias:sahafi
+3277 | بَاشَرَ | entamer, commencer | v | 
+3278 | صَحَافَةٌ | presse, journalisme | n | ar:medias:sahafa
+3279 | بَالَغَ | exagérer | v | 
+3280 | الْإِنْتَرْنِتُ | internet | n | ar:medias:al-intarnit
+3281 | بَدَّلَ | remplacer, changer | v | 
+3282 | مَعْلُومَاتٌ | informations, renseignements | n | ar:medias:malumat
+3283 | بَسَطَ | étendre, étaler | v | 
+3284 | رَابِطٌ | lien | n | ar:medias:rabit
+3285 | بَثَّ | diffuser | v | ar:medias:baththa
+3286 | بَطَشَ | sévir | v | 
+3287 | وَسِيلَةٌ | moyen, outil | n | ar:medias:wasila
+3288 | بَعُدَ | être loin | v | 
+3289 | رَقْمِيٌّ | numérique | adj | ar:medias:raqmi
+3290 | بَلَّلَ | mouiller | v | 
+3291 | شَائِعَةٌ | rumeur | n | ar:medias:shaia
+3292 | بَيَّضَ | blanchir | v | 
+3293 | مُدَوَّنَةٌ | blog | n | ar:medias:mudawwana
+3294 | تَبَاهَى | se vanter | v | 
+3295 | خُصُوصِيَّةٌ | vie privée | n | ar:medias:khususiyya
+3296 | تَبَنَّى | adopter | v | 
+3297 | تَثَاءَبَ | bâiller | v | 
+3298 | بَرْمَجَ | programmer | v | ar:medias:barmaja
+3299 | تَجَسَّسَ | espionner | v | 
+3300 | مَجْلِسٌ | conseil, assemblée | n | ar:societe:majlis
+3301 | تَجَلَّى | se manifester, apparaître | v | 
+3302 | صَوَّتَ | voter | v | ar:societe:sawwata
+3303 | تَحَالَفَ | s'allier | v | 
+3304 | عَدَالَةٌ | justice | n | ar:societe:adala
+3305 | تَحَدَّدَ | être fixé, se préciser | v | 
+3306 | دِيمُقْرَاطِيَّةٌ | démocratie | n | ar:societe:dimuqratiyya
+3307 | تَخَيَّلَ | imaginer | v | 
+3308 | سِلْمِيٌّ | pacifique | adj | ar:societe:silmi
+3309 | تَرَقَّبَ | guetter, attendre | v | 
+3310 | مُفَاوَضَاتٌ | négociations | n | ar:societe:mufawadat
+3311 | تَسَلَّلَ | s'infiltrer | v | 
+3312 | شُورَى | consultation (chûrâ) | n | ar:societe:shura
+3313 | تَسَلَّمَ | recevoir | v | 
+3314 | صَدَّرَ | exporter | v | ar:economie:saddara
+3315 | تَشَاجَرَ | se disputer | v | 
+3316 | اِدَّخَرَ | épargner | v | ar:economie:iddakhara
+3317 | تَصَاعَدَ | monter, s'intensifier | v | 
+3318 | تَضَاعَفَ | doubler | v | 
+3319 | مُنَافَسَةٌ | concurrence | n | ar:economie:munafasa
+3320 | تَطَلَّبَ | exiger, nécessiter | v | 
+3321 | اِحْتِكَارٌ | monopole, accaparement | n | ar:economie:ihtikar
+3322 | تَعَطَّلَ | tomber en panne, chômer | v | 
+3323 | تَغَذَّى | se nourrir | v | 
+3324 | اِخْتَرَعَ | inventer | v | ar:sciences:ikhtaraa
+3325 | تَقَاسَمَ | partager | v | 
+3326 | اِكْتِشَافٌ | découverte | n | ar:sciences:iktishaf
+3327 | تَكَاتَفَ | s'unir, se serrer les coudes | v | 
+3328 | مِجْهَرٌ | microscope | n | ar:sciences:mijhar
+3329 | تَلَاشَى | disparaître, s'évanouir | v | 
+3330 | جَاذِبِيَّةٌ | gravité, attraction | n | ar:sciences:jadhibiyya
+3331 | تَلَقَّى | recevoir | v | 
+3332 | فَرْضِيَّةٌ | hypothèse | n | ar:sciences:fardiyya
+3333 | تَمَرَّدَ | se rebeller | v | 
+3334 | مَجَرَّةٌ | galaxie | n | ar:sciences:majarra
+3335 | تَمَيَّزَ | se distinguer | v | 
+3336 | اِبْتِكَارٌ | innovation | n | ar:sciences:ibtikar
+3337 | تَنَاوَبَ | alterner | v | 
+3338 | تَنَكَّرَ | se déguiser, renier | v | 
+3339 | حُجَّةٌ | argument | n | ar:pensee:hujja
+3340 | تَهَرَّبَ | se dérober, esquiver | v | 
+3341 | شَكٌّ | doute | n | ar:pensee:shakk
+3342 | تَوَسَّعَ | s'étendre | v | 
+3343 | يَقِينٌ | certitude | n | ar:pensee:yaqin
+3344 | ثَقُلَ | devenir lourd | v | 
+3345 | خَطَأٌ | erreur, faute | n | ar:pensee:khata
+3346 | ثَنَى | plier | v | 
+3347 | اِقْتَنَعَ | être convaincu | v | ar:pensee:iqtanaa
+3348 | جَابَهَ | affronter | v | 
+3349 | فَلْسَفَةٌ | philosophie | n | ar:pensee:falsafa
+3350 | جَدَّ | s'appliquer, être sérieux | v | 
+3351 | فَيْلَسُوفٌ | philosophe | n | ar:pensee:faylasuf
+3352 | جَزَى | récompenser, rétribuer | v | 
+3353 | مَنْطِقٌ | logique | n | ar:pensee:mantiq
+3354 | جَسَّدَ | incarner, matérialiser | v | 
+3355 | جِدَالٌ | controverse, dispute | n | ar:pensee:jidal
+3356 | جَلَدَ | fouetter | v | 
+3357 | بُرْهَانٌ | démonstration, preuve décisive | n | ar:pensee:burhan
+3358 | جَمُلَ | être beau | v | 
+3359 | جَنَحَ | pencher, incliner | v | 
+3360 | تَأَمَّلَ | méditer, contempler | v | ar:pensee:taammala
+3361 | حَاكَى | imiter | v | 
+3362 | مَوْضُوعِيٌّ | objectif | adj | ar:pensee:mawdui
+3363 | حَجَبَ | cacher, voiler | v | 
+3364 | فَضِيلَةٌ | vertu | n | ar:pensee:fadila
+3365 | حَدَّثَ | raconter, s'entretenir avec | v | 
+3366 | مُنَاظَرَةٌ | débat, joute oratoire | n | ar:pensee:munazara
+3367 | حَرَّكَ | remuer, mettre en mouvement | v | 
+3368 | تَنَاقُضٌ | contradiction | n | ar:pensee:tanaqud
+3369 | حَسَّنَ | améliorer | v | 
+3370 | مُقَدِّمَةٌ | prémisse, introduction | n | ar:pensee:muqaddima
+3371 | حَشَدَ | rassembler, mobiliser | v | 
+3372 | مُغَالَطَةٌ | sophisme, fausse logique | n | ar:pensee:mughalata
+3373 | حَصَّلَ | obtenir, acquérir | v | 
+3374 | بَدِيهِيٌّ | évident, axiomatique | adj | ar:pensee:badihi
+3375 | حَظَرَ | interdire | v | 
+3376 | مُسَلَّمَةٌ | postulat, axiome | n | ar:pensee:musallama
+3377 | حَفَرَ | creuser | v | 
+3378 | حَدْسٌ | intuition | n | ar:pensee:hads
+3379 | حَقَدَ | garder rancune | v | 
+3380 | حَلَفَ | jurer | v | 
+3381 | حَنَّ | languir, aspirer à | v | 
+3382 | حَوَى | contenir | v | 
+3383 | خَابَ | être déçu, échouer | v | 
+3384 | خَاطَرَ | risquer | v | 
+3385 | خَبَرَ | connaître par expérience | v | 
+3386 | خَدَّرَ | anesthésier | v | 
+3387 | خَرَّبَ | détruire, saccager | v | 
+3388 | خَضَعَ | se soumettre | v | 
+3389 | خَفَّ | s'alléger | v | 
+3390 | خَلَّدَ | immortaliser | v | 
+3391 | خَمَدَ | s'éteindre | v | 
+3392 | خَيَّرَ | donner le choix | v | 
+3393 | أَبَى | refuser catégoriquement | v | 
+3394 | أَبَانَ | manifester, rendre clair | v | 
+3395 | أَثَارَ | soulever, provoquer, exciter | v | 
+3396 | أَثْمَرَ | porter des fruits, aboutir | v | 
+3397 | أَحْبَطَ | faire échouer, décourager | v | 
+3398 | أَحْصَى | dénombrer, recenser | v | 
+3399 | أَدَانَ | condamner | v | 
+3400 | أَرَّخَ | dater, écrire l'histoire | v | 
+3401 | أَرْجَأَ | ajourner | v | 
+3402 | أَسْهَمَ | contribuer, participer | v | 
+3403 | أَشَاعَ | répandre (une nouvelle) | v | 
+3404 | أَضْحَى | devenir | v | 
+3405 | أَضَاعَ | perdre, gaspiller | v | 
+3406 | أَطَالَ | prolonger | v | 
+3407 | أَطْعَمَ | nourrir | v | 
+3408 | أَعَارَ | prêter | v | 
+3409 | أَعْقَبَ | faire suite à | v | 
+3410 | أَغْرَى | séduire, inciter | v | 
+3411 | أَفْتَى | rendre une fatwa | v | 
+3412 | أَفْرَطَ | exagérer, abuser | v | 
+3413 | أَفْشَى | divulguer | v | 
+3414 | أَفْصَحَ | s'exprimer clairement | v | 
+3415 | أَقَرَّ | reconnaître, admettre, approuver | v | 
+3416 | أَقْفَلَ | fermer à clé | v | 
+3417 | أَكْثَرَ | faire beaucoup de | v | 
+3418 | أَلَمَّ | survenir, maîtriser | v | 
+3419 | أَلْبَسَ | habiller, revêtir | v | 
+3420 | أَنَارَ | éclairer | v | 
+3421 | أَنْجَحَ | faire réussir | v | 
+3422 | أَنْصَتَ | écouter attentivement | v | 
+3423 | أَهْدَرَ | gaspiller, rendre vain | v | 
+3424 | أَهْلَكَ | détruire, faire périr | v | 
+3425 | أَوْرَثَ | transmettre en héritage | v | 
+3426 | أَوْصَلَ | acheminer, conduire | v | 
+3427 | أَوْهَمَ | faire croire | v | 
+3428 | أَيْقَنَ | être certain | v | 
+3429 | اِبْتَاعَ | acheter | v | 
+3430 | اِبْتَلَعَ | avaler | v | 
+3431 | اِبْتَهَجَ | se réjouir | v | 
+3432 | اِبْتَهَلَ | supplier | v | 
+3433 | اِتَّسَعَ | s'élargir | v | 
+3434 | اِتَّكَأَ | s'appuyer | v | 
+3435 | اِتَّكَلَ | compter sur | v | 
+3436 | اِجْتَذَبَ | attirer | v | 
+3437 | اِجْتَهَدَ | s'efforcer, s'appliquer | v | 
+3438 | اِجْتَنَبَ | éviter | v | 
+3439 | اِحْتَجَّ | protester, argumenter | v | 
+3440 | اِحْتَجَزَ | retenir, détenir | v | 
+3441 | اِحْتَرَسَ | se méfier, se garder | v | 
+3442 | اِحْتَسَبَ | compter, espérer la récompense de Dieu | v | 
+3443 | اِحْتَضَنَ | serrer dans ses bras, accueillir | v | 
+3444 | اِحْتَفَظَ | conserver, garder | v | 
+3445 | اِحْتَكَرَ | monopoliser | v | 
+3446 | اِحْتَمَلَ | supporter, être probable | v | 
+3447 | اِحْتَمَى | se protéger | v | 
+3448 | اِخْتَصَّ | être spécialisé, être réservé à | v | 
+3449 | اِخْتَلَطَ | se mélanger | v | 
+3450 | اِخْتَلَقَ | inventer, fabriquer | v | 
+3451 | اِخْتَنَقَ | s'étouffer | v | 
+3452 | اِرْتَبَكَ | être troublé | v | 
+3453 | اِرْتَبَطَ | être lié | v | 
+3454 | اِرْتَجَفَ | trembler | v | 
+3455 | اِرْتَحَلَ | partir en voyage, émigrer | v | 
+3456 | اِرْتَعَدَ | frissonner | v | 
+3457 | اِرْتَقَى | monter, s'élever | v | 
+3458 | اِرْتَكَبَ | commettre (un crime) | v | 
+3459 | اِرْتَوَى | s'abreuver | v | 
+3460 | اِزْدَحَمَ | être bondé | v | 
+3461 | اِسْتَبْدَلَ | remplacer, échanger | v | 
+3462 | اِسْتَبَقَ | devancer | v | 
+3463 | اِسْتَبْعَدَ | écarter, juger improbable | v | 
+3464 | اِسْتَجْوَبَ | interroger | v | 
+3465 | اِسْتَحْسَنَ | approuver, trouver bon | v | 
+3466 | اِسْتَخْرَجَ | extraire, tirer | v | 
+3467 | اِسْتَدَارَ | faire demi-tour, tourner | v | 
+3468 | اِسْتَدَلَّ | déduire, argumenter | v | 
+3469 | اِسْتَرْجَعَ | récupérer | v | 
+3470 | اِسْتَسْلَمَ | se rendre, se soumettre | v | 
+3471 | اِسْتَشْهَدَ | citer, mourir en martyr | v | 
+3472 | اِسْتَضَافَ | accueillir, héberger | v | 
+3473 | اِسْتَطْلَعَ | explorer, sonder | v | 
+3474 | اِسْتَعْرَضَ | passer en revue | v | 
+3475 | اِسْتَعْمَرَ | coloniser | v | 
+3476 | اِسْتَغْرَبَ | s'étonner | v | 
+3477 | اِسْتَفْسَرَ | se renseigner | v | 
+3478 | اِسْتَقَامَ | être droit, se redresser | v | 
+3479 | اِسْتَقْطَبَ | attirer, polariser | v | 
+3480 | اِسْتَكْمَلَ | achever, compléter | v | 
+3481 | اِسْتَنَدَ | s'appuyer sur | v | 
+3482 | اِسْتَنْكَرَ | condamner, dénoncer | v | 
+3483 | اِسْتَهَانَ | mépriser, sous-estimer | v | 
+3484 | اِسْتَوَى | être droit, s'établir | v | 
+3485 | اِسْتَوْلَى | s'emparer de | v | 
+3486 | اِسْتَوْعَبَ | assimiler, contenir | v | 
+3487 | اِشْتَبَهَ | soupçonner, ressembler | v | 
+3488 | اِشْتَرَطَ | exiger comme condition | v | 
+3489 | اِشْتَعَلَ | s'enflammer | v | 
+3490 | اِشْتَكَى | se plaindre | v | 
+3491 | اِشْتَهَرَ | devenir célèbre | v | 
+3492 | اِصْطَدَمَ | se heurter | v | 
+3493 | اِصْطَلَحَ | convenir, se réconcilier | v | 
+3494 | اِصْطَادَ | chasser, pêcher | v | 
+3495 | اِضْطَرَّ | contraindre, être obligé | v | 
+3496 | اِضْطَرَبَ | s'agiter, être troublé | v | 
+3497 | اِطَّلَعَ | consulter, prendre connaissance | v | 
+3498 | اِطْمَأَنَّ | se rassurer | v | 
+3499 | اِعْتَدَى | agresser | v | 
+3500 | اِعْتَدَلَ | être modéré, se redresser | v | 

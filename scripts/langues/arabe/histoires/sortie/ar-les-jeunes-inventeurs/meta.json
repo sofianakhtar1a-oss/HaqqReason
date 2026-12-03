@@ -1,0 +1,23 @@
+{
+  "id": "ar-les-jeunes-inventeurs",
+  "titre": "الْمُخْتَرِعُونَ الصِّغَارُ",
+  "titreFr": "Les jeunes inventeurs",
+  "auteur": "HaqqReason",
+  "niveau": "B1",
+  "genre": "Science",
+  "longue": true,
+  "resume": "Près de Tozeur, le jardin de l'école se meurt faute d'eau. Aziz le rêveur, Rim la studieuse et Bilal le bricoleur décident de construire une pompe solaire pour un concours national à Tunis. Entre échecs, disputes et tempête de sable, trois amis très différents découvriront ce qui compte vraiment.",
+  "questions": [
+    { "q": "Pourquoi le jardin de l'école est-il en danger ?", "o": ["L'eau baisse dans le puits et la pompe est en panne", "Des animaux mangent les plantes", "Le directeur veut construire un parking"], "i": "Relis le premier chapitre.", "e": "L'été est très chaud, l'eau a baissé dans le puits et la vieille pompe est tombée en panne : les arbres jaunissent." },
+    { "q": "Quelle idée Bilal propose-t-il à ses amis ?", "o": ["Construire une pompe qui fonctionne avec le soleil", "Creuser un nouveau puits à la main", "Demander de l'argent au village"], "i": "Écoute ce que dit Bilal à la fin du chapitre 2.", "e": "Après l'annonce du concours, Bilal propose de construire une pompe qui marche à l'énergie solaire." },
+    { "q": "Où les amis trouvent-ils leurs premières pièces ?", "o": ["Dans le vieil entrepôt de l'oncle de Bilal", "Dans un magasin de la ville", "À l'atelier du directeur"], "i": "Relis le chapitre 3.", "e": "L'oncle de Bilal jette ce dont il n'a pas besoin : les amis y trouvent un panneau, un moteur et un tuyau." },
+    { "q": "Pourquoi Bilal et Aziz se disputent-ils ?", "o": ["Après l'échec du premier essai, chacun accuse l'autre", "Ils veulent tous les deux parler au jury", "Ils ne sont pas d'accord sur la couleur de la pompe"], "i": "Pense à ce qui s'est passé juste après les essais ratés.", "e": "Le moteur ne tient pas, Bilal reproche à Aziz de seulement dessiner, et Aziz répond que Bilal ne lit pas le plan." },
+    { "q": "Comment la dispute prend-elle fin ?", "o": ["Bilal s'excuse devant Rim qui arrose seule les arbres", "Le professeur les punit", "Ils abandonnent le projet"], "i": "Relis le chapitre 6.", "e": "Bilal trouve Rim en train d'arroser les arbres avec des bouteilles, il s'excuse, puis Aziz arrive et s'excuse aussi." },
+    { "q": "Quel est le problème technique repéré par l'ingénieure Salma ?", "o": ["Le panneau est trop faible et le tuyau trop étroit", "Le moteur est trop gros", "Il n'y a pas assez de soleil"], "i": "Relis les paroles de Salma au chapitre 7.", "e": "Salma explique que le panneau est trop faible pour le moteur et que le tuyau est long et étroit ; un petit appareil et un tuyau plus large règlent le problème." },
+    { "q": "Que provoque la tempête de sable ?", "o": ["Une planche vole et fend le panneau solaire", "Elle emporte la pompe entière", "Elle bouche le puits"], "i": "Relis le chapitre 9.", "e": "Une planche emportée par le vent frappe le panneau solaire et y laisse une longue fente." },
+    { "q": "Quelle solution ingénieuse les amis trouvent-ils ?", "o": ["Des miroirs qui renvoient la lumière et un couvercle qui se ferme comme une palme", "Un second moteur plus puissant", "Une pompe à main"], "i": "Relis le chapitre 10.", "e": "Des miroirs renvoient la lumière sur la moitié intacte du panneau, et un couvercle articulé, inspiré d'une palme, se ferme avant les tempêtes." },
+    { "q": "Que remarque Bilal en arrivant dans la salle du concours ?", "o": ["Sa pompe a l'air pauvre à côté des autres projets", "Il n'y a aucun autre candidat", "Le jury est absent"], "i": "Relis le chapitre 12.", "e": "Les autres projets sont brillants et neufs ; la pompe de Bilal, avec sa peinture écaillée, lui semble pauvre." },
+    { "q": "Quel résultat obtiennent les trois amis ?", "o": ["Ils ne gagnent pas, mais une docteure veut utiliser leur plan dans dix écoles", "Ils gagnent la première place", "Ils sont disqualifiés"], "i": "Relis le chapitre 14.", "e": "Le premier prix va à une équipe de Sfax, mais la docteure Haïfa propose d'utiliser leur plan dans dix écoles d'oasis." },
+    { "q": "Où se trouve la vraie victoire des trois amis ?", "o": ["Dans le jardin qui reverdit et dans leur amitié", "Dans le trophée du concours", "Dans l'argent reçu"], "i": "Relis les derniers chapitres.", "e": "Le jardin reverdit, d'autres écoles les imitent et les trois amis, si différents, ont appris à travailler ensemble." }
+  ]
+}

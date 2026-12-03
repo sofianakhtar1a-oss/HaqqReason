@@ -1,0 +1,500 @@
+2001 | مَسْجُونٌ | emprisonné | adj | 
+2002 | مُتَّهَمٌ | accusé | adj | 
+2003 | بَرِيءٌ | innocent | adj | 
+2004 | مُذْنِبٌ | coupable | adj | 
+2005 | مُجْرِمٌ | criminel | adj | 
+2006 | مَظْلُومٌ | opprimé, lésé | adj | 
+2007 | مُسَافِرٌ | voyageur | n | ar:voyage:musafir
+2008 | مُقِيمٌ | résident | n | 
+2009 | زَائِرٌ | visiteur | n | 
+2010 | سَائِحٌ | touriste | n | ar:voyage:saih
+2011 | سِيَاحَةٌ | tourisme | n | ar:voyage:siyaha
+2012 | جَارَةٌ | voisine | n | 
+2013 | صَدِيقَةٌ | amie | n | 
+2014 | مُعَلِّمَةٌ | enseignante | n | 
+2015 | وَالِدٌ | père, parent | n | ar:famille:walid
+2016 | وَالِدَةٌ | mère | n | ar:famille:walida
+2017 | وَالِدَانِ | parents | n | ar:famille:walidan
+2018 | أَجْدَادٌ | ancêtres, grands-parents | n | 
+2019 | عَرِيضٌ | large | adj | ar:couleurs:arid
+2020 | ضَيِّقٌ | étroit | adj | ar:couleurs:dayyiq
+2021 | عَمِيقٌ | profond | adj | ar:adjectifs:amiq
+2022 | سَطْحِيٌّ | superficiel | adj | 
+2023 | مُسْتَقِيمٌ | droit | adj | ar:couleurs:mustaqim
+2024 | مُنْحَنٍ | courbe | adj | 
+2025 | مُسْتَدِيرٌ | rond | adj | 
+2026 | دَائِرِيٌّ | circulaire | adj | 
+2027 | دَائِرَةٌ | cercle, département | n | ar:couleurs:daira
+2028 | مُرَبَّعٌ | carré | n | ar:couleurs:murabba
+2029 | مُثَلَّثٌ | triangle | n | ar:couleurs:muthallath
+2030 | خَطٌّ | ligne, écriture | n | ar:couleurs:khatt
+2031 | نُقْطَةٌ | point | n | ar:couleurs:nuqta
+2032 | حَجْمٌ | volume, taille | n | 
+2033 | وَزْنٌ | poids, mesure | n | ar:achats:wazn
+2034 | طُولٌ | longueur | n | 
+2035 | اِرْتِفَاعٌ | hauteur, hausse | n | 
+2036 | عُمْقٌ | profondeur | n | 
+2037 | سُرْعَةٌ | vitesse | n | 
+2038 | كَمِّيَّةٌ | quantité | n | 
+2039 | نِسْبَةٌ | proportion, pourcentage | n | 
+2040 | مُعَدَّلٌ | taux, moyenne | n | 
+2041 | زِيَادَةٌ | augmentation | n | 
+2042 | اِنْخِفَاضٌ | baisse | n | 
+2043 | نَقْصٌ | manque, diminution | n | 
+2044 | كَثْرَةٌ | abondance, grand nombre | n | 
+2045 | قِلَّةٌ | rareté, petit nombre | n | 
+2046 | مِلْيُونٌ | million | n | ar:nombres:milyun
+2047 | مِلْيَارٌ | milliard | n | ar:nombres:milyar
+2048 | أَلْفَانِ | deux mille | det | 
+2049 | ثُلُثٌ | tiers | n | ar:nombres:thulth
+2050 | رُبْعٌ | quart | n | ar:nombres:rub
+2051 | خُمْسٌ | cinquième | n | 
+2052 | ضِعْفٌ | double | n | ar:nombres:dif
+2053 | رَابِعٌ | quatrième | adj | ar:nombres:rabi
+2054 | خَامِسٌ | cinquième | adj | ar:nombres:khamis
+2055 | سَادِسٌ | sixième | adj | ar:nombres:sadis
+2056 | سَابِعٌ | septième | adj | ar:nombres:sabi
+2057 | ثَامِنٌ | huitième | adj | ar:nombres:thamin
+2058 | تَاسِعٌ | neuvième | adj | ar:nombres:tasi
+2059 | عَاشِرٌ | dixième | adj | ar:nombres:ashir
+2060 | أُولَى | première (féminin) | adj | 
+2061 | وَسَطِيٌّ | modéré, médian | adj | 
+2062 | أَوْسَطُ | moyen, du milieu | adj | 
+2063 | أَدْنَى | inférieur, minimum | adj | 
+2064 | أَعْلَى | supérieur, plus haut | adj | 
+2065 | أَقْصَى | extrême, maximum | adj | 
+2066 | مِصْبَاحٌ | lampe | n | ar:maison:misbah
+2067 | سِكِّينٌ | couteau | n | ar:manger-boire:sikkin
+2068 | مِلْعَقَةٌ | cuillère | n | ar:manger-boire:milaqa
+2069 | صَحْنٌ | assiette, plat | n | ar:maison:sahn
+2070 | خُضْرَةٌ | verdure | n | 
+2071 | تُفَّاحَةٌ | pomme | n | 
+2072 | مَوْزٌ | banane | n | ar:manger-boire:mawz
+2073 | بَيْضٌ | œufs | n | ar:manger-boire:bayd
+2074 | أَرُزٌّ | riz | n | 
+2075 | مِلْحٌ | sel | n | ar:manger-boire:milh
+2076 | سُكَّرٌ | sucre | n | ar:manger-boire:sukkar
+2077 | عَصِيرٌ | jus | n | ar:manger-boire:asir
+2078 | قَمِيصٌ | chemise | n | ar:vetements:qamis
+2079 | حِذَاءٌ | chaussure | n | ar:vetements:hidha
+2080 | قُبَّعَةٌ | chapeau | n | ar:vetements:qubbaa
+2081 | نَظَّارَةٌ | lunettes | n | ar:vetements:nazzara
+2082 | دَجَاجٌ | poulet | n | ar:manger-boire:dajaj
+2083 | سَمَكٌ | poisson | n | ar:manger-boire:samak
+2084 | حَافِلَةٌ | autobus | n | ar:ville:hafila
+2085 | شُوكَةٌ | fourchette | n | 
+2086 | إِبْرِيقٌ | théière, carafe | n | 
+2087 | طَنْجَرَةٌ | casserole | n | 
+2088 | فِنْجَانٌ | tasse | n | 
+2089 | زُجَاجَةٌ | bouteille | n | 
+2090 | عُلْبَةٌ | boîte | n | ar:achats:ulba
+2091 | كِيسٌ | sac, sachet | n | ar:achats:kis
+2092 | سَلَّةٌ | panier | n | ar:achats:salla
+2093 | صُنْدُوقٌ | caisse, coffre | n | ar:achats:sunduq
+2094 | رَفٌّ | étagère | n | ar:maison:raff
+2095 | خِزَانَةٌ | armoire | n | ar:maison:khizana
+2096 | فِرَاشٌ | matelas, literie | n | ar:maison:firash
+2097 | وِسَادَةٌ | oreiller, coussin | n | ar:maison:wisada
+2098 | بَطَّانِيَّةٌ | couverture | n | ar:maison:battaniyya
+2099 | سَجَّادَةٌ | tapis | n | ar:maison:sajjada
+2100 | سِتَارَةٌ | rideau | n | ar:maison:sitara
+2101 | مِرْآةٌ | miroir | n | 
+2102 | مَصْعَدٌ | ascenseur | n | 
+2103 | دَرَجٌ | escalier, marches | n | ar:maison:daraj
+2104 | سَطْحٌ | toit, surface | n | ar:maison:sath
+2105 | مَدْخَلٌ | entrée | n | 
+2106 | مَخْرَجٌ | sortie | n | 
+2107 | مَمَرٌّ | couloir, passage | n | 
+2108 | حَمَّامٌ | salle de bain, bain | n | ar:maison:hammam
+2109 | مِرْحَاضٌ | toilettes | n | 
+2110 | صَالَةٌ | salle, salon | n | 
+2111 | شُرْفَةٌ | balcon | n | 
+2112 | مَرْآبٌ | garage | n | 
+2113 | مَخْزَنٌ | entrepôt, magasin | n | 
+2114 | مَزْرَعَةٌ | ferme | n | 
+2115 | بُسْتَانٌ | verger, jardin | n | 
+2116 | حَقْلٌ | champ | n | 
+2117 | مَرْعًى | pâturage | n | 
+2118 | بِئْرٌ | puits | n | 
+2119 | نَبْعٌ | source | n | 
+2120 | بِرْكَةٌ | mare, bassin | n | 
+2121 | مَوْجَةٌ | vague | n | ar:nature:mawja
+2122 | عَاصِفَةٌ | tempête | n | ar:nature:asifa
+2123 | بَرْقٌ | éclair | n | ar:nature:barq
+2124 | رَعْدٌ | tonnerre | n | ar:nature:rad
+2125 | غَيْمٌ | nuage | n | 
+2126 | ضَبَابٌ | brouillard | n | ar:nature:dabab
+2127 | جَلِيدٌ | glace | n | 
+2128 | دُخَانٌ | fumée | n | 
+2129 | غُبَارٌ | poussière | n | 
+2130 | رَائِحَةٌ | odeur | n | 
+2131 | طَعْمٌ | goût | n | 
+2132 | مَذَاقٌ | saveur | n | 
+2133 | عِطْرٌ | parfum | n | 
+2134 | صَابُونٌ | savon | n | ar:maison:sabun
+2135 | فُرْشَاةٌ | brosse | n | 
+2136 | مُشْطٌ | peigne | n | 
+2137 | مِنْشَفَةٌ | serviette | n | ar:maison:minshafa
+2138 | مَلَابِسُ | vêtements | n | ar:vetements:malabis
+2139 | جَوْرَبٌ | chaussette | n | ar:vetements:jawrab
+2140 | سِرْوَالٌ | pantalon | n | ar:vetements:sirwal
+2141 | مِعْطَفٌ | manteau | n | ar:vetements:mitaf
+2142 | حِزَامٌ | ceinture | n | ar:vetements:hizam
+2143 | خَاتَمٌ | bague | n | ar:vetements:khatam
+2144 | عِقْدٌ | collier | n | ar:vetements:iqd
+2145 | حِجَابٌ | voile, barrière | n | ar:vetements:hijab
+2146 | عِمَامَةٌ | turban | n | ar:vetements:imama
+2147 | جُبَّةٌ | robe longue | n | 
+2148 | أَجَازَ | autoriser, permettre | v | 
+2149 | أَجْبَرَ | contraindre, forcer | v | 
+2150 | أَخْطَأَ | se tromper, commettre une faute | v | 
+2151 | أَشَادَ | louer, faire l'éloge de | v | 
+2152 | أَطَاعَ | obéir | v | 
+2153 | أَقْلَقَ | inquiéter | v | 
+2154 | أَلَّفَ | composer, rédiger | v | 
+2155 | أَلْهَمَ | inspirer | v | 
+2156 | أَهَانَ | humilier, insulter | v | 
+2157 | أَوْجَدَ | créer, faire exister | v | 
+2158 | أَوْقَعَ | faire tomber, provoquer | v | 
+2159 | أَيْقَظَ | réveiller | v | 
+2160 | بَرَزَ | se distinguer, apparaître | v | 
+2161 | بَعَثَ | envoyer, ressusciter | v | 
+2162 | بَلَغَ | atteindre, parvenir à | v | 
+2163 | بَطُلَ | être nul, devenir vain | v | 
+2164 | تَأَكَّدَ | s'assurer, être certain | v | 
+2165 | تَبَرَّعَ | faire un don | v | 
+2166 | تَجَمَّعَ | se rassembler | v | 
+2167 | تَحَرَّرَ | se libérer | v | 
+2168 | تَحَمَّلَ | supporter, endurer | v | 
+2169 | تَخَلَّصَ | se débarrasser de | v | 
+2170 | تَدَخَّلَ | intervenir | v | 
+2171 | تَسَاءَلَ | se demander | v | 
+2172 | تَشَابَهَ | se ressembler | v | 
+2173 | تَصَدَّى | s'opposer à, faire face à | v | 
+2174 | تَظَاهَرَ | manifester, faire semblant | v | 
+2175 | تَغَلَّبَ | triompher de | v | 
+2176 | تَفَاعَلَ | interagir, réagir | v | 
+2177 | تَقَبَّلَ | accepter | v | 
+2178 | تَمَتَّعَ | jouir de, profiter de | v | 
+2179 | تَنَبَّأَ | prédire | v | 
+2180 | تَهَيَّأَ | se préparer | v | 
+2181 | تَوَسَّطَ | s'interposer, être au milieu | v | 
+2182 | تَوَصَّلَ | parvenir à, aboutir à | v | 
+2183 | ثَقَّفَ | cultiver, instruire | v | 
+2184 | جَمَّدَ | geler, congeler | v | 
+2185 | جَنَّدَ | enrôler, recruter | v | 
+2186 | حَبَسَ | emprisonner, retenir | v | 
+2187 | حَجَزَ | réserver, saisir | v | ar:voyage:hajaza
+2188 | حَرَقَ | brûler | v | 
+2189 | حَرَمَ | priver | v | 
+2190 | حَسَدَ | envier | v | ar:emotions:hasada
+2191 | حَسَمَ | trancher, régler | v | 
+2192 | حَصَرَ | limiter, recenser | v | 
+2193 | حَطَّمَ | briser, fracasser | v | 
+2194 | حَكَى | raconter | v | 
+2195 | حَمَّلَ | charger, télécharger | v | ar:medias:hammala
+2196 | خَاضَ | s'engager dans, plonger dans | v | 
+2197 | خَانَ | trahir | v | 
+2198 | خَدَعَ | tromper | v | 
+2199 | خَلَفَ | succéder à | v | 
+2200 | دَبَّرَ | organiser, manigancer | v | 
+2201 | دَقَّ | frapper, cogner | v | 
+2202 | ذَاعَ | se répandre (nouvelle) | v | 
+2203 | رَاعَى | tenir compte de, veiller sur | v | 
+2204 | رَاسَلَ | correspondre avec | v | 
+2205 | رَجَحَ | l'emporter, prévaloir | v | 
+2206 | رَدَّ | répondre, rendre | v | ar:verbes:radda
+2207 | رَصَدَ | observer, surveiller | v | ar:sciences:rasada
+2208 | رَعَى | faire paître, veiller sur | v | 
+2209 | رَقَدَ | être couché, dormir | v | 
+2210 | رَكَعَ | s'incliner (dans la prière) | v | ar:religion:rakaa
+2211 | رَهَنَ | mettre en gage | v | 
+2212 | زَاحَمَ | se bousculer, concurrencer | v | 
+2213 | زَاوَلَ | exercer (une activité) | v | 
+2214 | زَوَّجَ | marier | v | 
+2215 | زَوَّدَ | fournir, approvisionner | v | 
+2216 | سَاءَ | être mauvais, déplaire | v | 
+2217 | سَاحَ | voyager, parcourir | v | 
+2218 | سَاقَ | conduire, mener | v | 
+2219 | سَالَ | couler | v | 
+2220 | سَامَحَ | pardonner | v | 
+2221 | سَحَبَ | tirer, retirer | v | 
+2222 | سَخَّنَ | chauffer | v | 
+2223 | سَدَّ | boucher, combler | v | 
+2224 | سَطَعَ | rayonner | v | 
+2225 | سَلَبَ | dépouiller, voler | v | 
+2226 | سَهَّلَ | faciliter | v | 
+2227 | سَوَّى | égaliser, arranger | v | 
+2228 | شَاعَ | se répandre, devenir courant | v | 
+2229 | شَبِعَ | être rassasié | v | 
+2230 | شَتَمَ | injurier | v | 
+2231 | شَدَّ | tirer, serrer | v | 
+2232 | شَغَّلَ | faire fonctionner, employer | v | 
+2233 | شَمَّ | sentir (odeur) | v | ar:corps:shamma
+2234 | شَيَّدَ | bâtir, ériger | v | 
+2235 | صَاغَ | formuler, forger | v | 
+2236 | صَانَ | préserver, protéger | v | 
+2237 | صَبَّ | verser | v | 
+2238 | صَحَا | se réveiller, dessoûler | v | 
+2239 | صَدَّ | repousser, détourner | v | 
+2240 | صَفَّقَ | applaudir | v | ar:corps:saffaqa
+2241 | صَمَتَ | se taire | v | 
+2242 | صَمَّمَ | concevoir, dessiner | v | 
+2243 | صَوَّرَ | photographier, représenter | v | 
+2244 | ضَاقَ | devenir étroit, être à l'étroit | v | 
+2245 | ضَرَّ | nuire | v | 
+2246 | ضَلَّ | s'égarer | v | 
+2247 | ضَاعَفَ | doubler, multiplier | v | 
+2248 | طَابَ | être bon, être agréable | v | 
+2249 | طَبَّقَ | appliquer | v | 
+2250 | طَبَعَ | imprimer, sceller | v | 
+2251 | طَرَحَ | proposer, jeter | v | 
+2252 | طَمِعَ | convoiter | v | 
+2253 | طَمْأَنَ | rassurer | v | 
+2254 | طَهَّرَ | purifier | v | 
+2255 | عَابَ | critiquer, blâmer | v | 
+2256 | عَاتَبَ | reprocher | v | 
+2257 | عَاشَرَ | fréquenter | v | 
+2258 | عَالَ | subvenir aux besoins | v | 
+2259 | عَبَّأَ | remplir, mobiliser | v | 
+2260 | عَثَرَ | trébucher, trouver | v | 
+2261 | عَرَجَ | boiter, monter | v | 
+2262 | عَسَى | peut-être, il se peut que | v | 
+2263 | عَصَى | désobéir | v | 
+2264 | عَصَرَ | presser | v | 
+2265 | عَطَّلَ | paralyser, suspendre | v | 
+2266 | عَقَّدَ | compliquer | v | 
+2267 | عَكَسَ | refléter, inverser | v | 
+2268 | عَمَّ | s'étendre à tous, être général | v | 
+2269 | عَمَرَ | construire, peupler | v | 
+2270 | عَوَّضَ | compenser | v | 
+2271 | عَوَّدَ | habituer | v | 
+2272 | غَرَقَ | couler, se noyer | v | 
+2273 | غَرَسَ | planter | v | 
+2274 | غَزَا | envahir, mener une expédition | v | 
+2275 | غَشَّ | tromper, frauder | v | 
+2276 | غَضَّ | baisser (le regard) | v | 
+2277 | غَلَا | être cher, augmenter | v | 
+2278 | غَلَى | bouillir | v | 
+2279 | غَمَرَ | inonder, submerger | v | 
+2280 | غَنِيَ | être riche | v | 
+2281 | غَيَّبَ | faire disparaître | v | 
+2282 | فَاقَ | surpasser | v | 
+2283 | فَاوَضَ | négocier | v | 
+2284 | فَتَنَ | séduire, mettre à l'épreuve | v | 
+2285 | فَرَشَ | étendre, meubler | v | 
+2286 | فَسَخَ | annuler, rompre | v | 
+2287 | فَضَحَ | dévoiler, démasquer | v | 
+2288 | فَضَلَ | rester en surplus, surpasser | v | 
+2289 | فَطَرَ | créer, rompre le jeûne | v | 
+2290 | فَهَّمَ | faire comprendre | v | 
+2291 | فَوَّضَ | déléguer | v | 
+2292 | قَاطَعَ | boycotter, interrompre | v | 
+2293 | قَاوَمَ | résister | v | 
+2294 | قَبَّحَ | enlaidir | v | 
+2295 | قَدَّسَ | sanctifier | v | 
+2296 | قَذَفَ | lancer, diffamer | v | 
+2297 | قَرَصَ | pincer | v | 
+2298 | قَرَضَ | prêter, ronger | v | 
+2299 | قَسَا | devenir dur | v | 
+2300 | قَصَرَ | raccourcir, limiter | v | 
+2301 | قَطَّعَ | découper, mettre en morceaux | v | 
+2302 | قَلَّدَ | imiter | v | 
+2303 | قَلِقَ | s'inquiéter | v | 
+2304 | كَاتَبَ | correspondre avec | v | 
+2305 | كَذَّبَ | traiter de menteur, démentir | v | 
+2306 | كَرَّمَ | honorer | v | 
+2307 | كَفَّ | cesser, s'abstenir | v | 
+2308 | كَلَّمَ | parler à | v | 
+2309 | لَاعَبَ | jouer avec | v | 
+2310 | لَبَّى | répondre (à un appel), satisfaire | v | 
+2311 | لَفَّ | envelopper, enrouler | v | 
+2312 | لَفَظَ | prononcer, rejeter | v | 
+2313 | لَمَسَ | toucher | v | ar:corps:lamasa
+2314 | لَوَّنَ | colorer | v | 
+2315 | مَجَّدَ | glorifier | v | 
+2316 | مَدَحَ | louer, faire l'éloge de | v | 
+2317 | مَسَكَ | tenir, saisir | v | 
+2318 | مَسَّ | toucher, effleurer | v | 
+2319 | مَكَثَ | rester, séjourner | v | 
+2320 | مَنَّ | accorder une faveur | v | 
+2321 | نَادَى | appeler, héler | v | 
+2322 | نَاقَضَ | contredire | v | 
+2323 | نَبَذَ | rejeter | v | 
+2324 | نَتَجَ | résulter, naître | v | 
+2325 | نَجَّى | sauver | v | 
+2326 | نَدِمَ | regretter | v | ar:emotions:nadima
+2327 | نَذَرَ | vouer | v | 
+2328 | نَسَبَ | attribuer | v | 
+2329 | نَصَبَ | dresser, installer | v | 
+2330 | نَضَجَ | mûrir, cuire | v | 
+2331 | نَظَّفَ | nettoyer | v | ar:maison:nazzafa
+2332 | نَقَدَ | critiquer, payer comptant | v | 
+2333 | نَقَشَ | graver, sculpter | v | 
+2334 | نَهَبَ | piller | v | 
+2335 | هَاتَفَ | téléphoner | v | 
+2336 | هَاجَ | s'agiter, s'emporter | v | 
+2337 | هَبَطَ | descendre, atterrir | v | ar:voyage:habata
+2338 | هَتَفَ | scander, crier | v | 
+2339 | هَدَّدَ | menacer | v | 
+2340 | هَذَّبَ | polir, éduquer | v | 
+2341 | هَلَكَ | périr | v | 
+2342 | هَمَسَ | chuchoter | v | 
+2343 | هَوَى | aimer, tomber | v | 
+2344 | هَيَّأَ | préparer, disposer | v | 
+2345 | وَازَنَ | équilibrer, comparer | v | 
+2346 | وَاعَدَ | donner rendez-vous, promettre | v | 
+2347 | وَثَّقَ | documenter, consolider | v | 
+2348 | وَجَّهَ | diriger, adresser | v | 
+2349 | وَدَّ | désirer, aimer | v | 
+2350 | وَرَّطَ | impliquer, embarquer | v | 
+2351 | وَزَنَ | peser | v | 
+2352 | وَسَمَ | marquer, qualifier | v | 
+2353 | وَصَّى | recommander, léguer | v | 
+2354 | وَعَى | être conscient de, retenir | v | 
+2355 | وَفَى | tenir sa parole | v | 
+2356 | وَكَّلَ | mandater | v | 
+2357 | وَلَّى | tourner le dos, nommer | v | 
+2358 | وَهَبَ | donner, faire don | v | 
+2359 | آثَرَ | préférer | v | 
+2360 | آخَى | fraterniser | v | 
+2361 | آلَمَ | faire mal | v | 
+2362 | أَبْدَعَ | créer, exceller | v | 
+2363 | أَبْلَغَ | informer, faire parvenir | v | 
+2364 | أَبْرَمَ | conclure (un accord) | v | 
+2365 | أَبْهَرَ | éblouir | v | 
+2366 | أَتَاحَ | permettre, offrir la possibilité | v | 
+2367 | أَتْقَنَ | maîtriser | v | 
+2368 | أَتَى | venir | v | 
+2369 | أَثْرَى | enrichir | v | 
+2370 | أَجَّلَ | reporter | v | 
+2371 | أَحْرَجَ | embarrasser | v | 
+2372 | أَحْيَا | faire vivre, ranimer | v | 
+2373 | أَخْفَى | cacher | v | 
+2374 | أَخْلَصَ | être sincère, être loyal | v | 
+2375 | أَدْهَشَ | étonner | v | 
+2376 | أَذَّنَ | appeler à la prière | v | 
+2377 | أَرْهَبَ | terrifier | v | 
+2378 | أَزْعَجَ | déranger, gêner | v | 
+2379 | أَسَّسَ | fonder | v | 
+2380 | أَشْرَقَ | se lever (soleil), rayonner | v | ar:nature:ashraqa
+2381 | أَشْفَقَ | avoir pitié, craindre | v | 
+2382 | أَصْدَرَ | publier, émettre | v | 
+2383 | أَضَاءَ | éclairer | v | 
+2384 | أَضْرَبَ | faire grève | v | 
+2385 | أَطْلَعَ | informer, mettre au courant | v | 
+2386 | أَعْرَبَ | exprimer | v | 
+2387 | أَغْضَبَ | mettre en colère | v | 
+2388 | أَغْنَى | enrichir, suffire | v | 
+2389 | أَفْرَحَ | réjouir | v | 
+2390 | أَفْطَرَ | rompre le jeûne, déjeuner | v | ar:fetes:aftara
+2391 | أَقْسَمَ | jurer | v | 
+2392 | أَكْرَمَ | honorer, traiter avec générosité | v | 
+2393 | أَلْزَمَ | obliger | v | 
+2394 | أَمَدَّ | fournir, étendre | v | 
+2395 | أَمَّنَ | assurer, sécuriser | v | 
+2396 | أَنْعَمَ | combler de bienfaits | v | 
+2397 | أَنْهَكَ | épuiser | v | 
+2398 | أَوْجَبَ | rendre obligatoire | v | 
+2399 | أَوْرَدَ | citer, mentionner | v | 
+2400 | أَوْفَى | tenir sa promesse | v | 
+2401 | تَحَرُّكٌ | mouvement, déplacement | n | 
+2402 | تَحَوُّلٌ | transformation, changement | n | 
+2403 | تَحْوِيلٌ | transfert, conversion | n | 
+2404 | تَصَرُّفٌ | comportement, acte | n | 
+2405 | تَصْمِيمٌ | conception, design, détermination | n | 
+2406 | تَصْنِيفٌ | classement | n | 
+2407 | تَعْرِيفٌ | définition, présentation | n | 
+2408 | تَعْلِيقٌ | commentaire, suspension | n | ar:medias:taliq
+2409 | تَغَيُّرٌ | changement | n | 
+2410 | تَفْكِيرٌ | réflexion, pensée | n | 
+2411 | تَقْدِيرٌ | estimation, appréciation, respect | n | 
+2412 | تَقْسِيمٌ | division, répartition | n | 
+2413 | تَقْلِيدٌ | tradition, imitation | n | 
+2414 | تَكْرَارٌ | répétition | n | 
+2415 | تَكْوِينٌ | formation, constitution | n | 
+2416 | تَمْثِيلٌ | représentation, jeu d'acteur | n | 
+2417 | تَمْوِيلٌ | financement | n | 
+2418 | تَنْظِيمٌ | organisation | n | 
+2419 | تَنْفِيذٌ | exécution, mise en œuvre | n | 
+2420 | تَوْجِيهٌ | orientation, direction | n | 
+2421 | تَوْزِيعٌ | distribution | n | 
+2422 | تَوَازُنٌ | équilibre | n | 
+2423 | تَوْقِيتٌ | heure, horaire | n | 
+2424 | تَوْقِيعٌ | signature | n | 
+2425 | تَوَقُّعٌ | prévision, attente | n | 
+2426 | تَوْفِيرٌ | économie, fourniture | n | 
+2427 | تَوْضِيحٌ | éclaircissement | n | 
+2428 | تَوَتُّرٌ | tension | n | 
+2429 | تَوَاصُلٌ | communication, continuité | n | 
+2430 | إِجْرَاءٌ | procédure, mesure | n | 
+2431 | إِحْصَاءٌ | statistique, recensement | n | 
+2432 | إِخْبَارٌ | information, annonce | n | 
+2433 | إِدْخَالٌ | introduction, saisie | n | 
+2434 | إِشَارَةٌ | signe, signal, indication | n | ar:ville:ishara
+2435 | إِضَافَةٌ | ajout, annexion | n | ar:langue:idafa
+2436 | إِطَارٌ | cadre | n | 
+2437 | إِعْدَادٌ | préparation | n | 
+2438 | إِعَادَةٌ | répétition, restitution | n | 
+2439 | إِقَامَةٌ | séjour, établissement | n | ar:voyage:iqama
+2440 | إِنْجَازٌ | réalisation | n | 
+2441 | إِنْسَانِيَّةٌ | humanité | n | 
+2442 | إِنْشَاءٌ | création, construction, rédaction | n | 
+2443 | إِنْقَاذٌ | sauvetage | n | 
+2444 | إِنْهَاءٌ | achèvement | n | 
+2445 | إِيجَابِيٌّ | positif | adj | 
+2446 | سَلْبِيٌّ | négatif | adj | 
+2447 | إِجْبَارِيٌّ | obligatoire | adj | 
+2448 | اِخْتِيَارِيٌّ | facultatif | adj | 
+2449 | مَجَّانِيٌّ | gratuit | adj | 
+2450 | مَجَّانًا | gratuitement | adv | 
+2451 | تِلْقَائِيٌّ | spontané, automatique | adj | 
+2452 | يَدَوِيٌّ | manuel | adj | 
+2453 | آلِيٌّ | automatique, mécanique | adj | 
+2454 | كَهْرَبَائِيٌّ | électrique | adj | 
+2455 | نَوَوِيٌّ | nucléaire | adj | 
+2456 | بَيْئِيٌّ | environnemental | adj | 
+2457 | وِرَاثِيٌّ | héréditaire, génétique | adj | 
+2458 | تَقْنِيٌّ | technique | adj | 
+2459 | عَمَلِيٌّ | pratique | adj | 
+2460 | نَظَرِيٌّ | théorique | adj | 
+2461 | مَنْطِقِيٌّ | logique | adj | ar:pensee:mantiqi
+2462 | فَلْسَفِيٌّ | philosophique | adj | 
+2463 | مِثَالِيٌّ | idéal | adj | 
+2464 | وَاقِعِيٌّ | réaliste | adj | 
+2465 | خَيَالِيٌّ | imaginaire | adj | 
+2466 | شَفَهِيٌّ | oral | adj | 
+2467 | كِتَابِيٌّ | écrit | adj | 
+2468 | سَمْعِيٌّ | auditif | adj | 
+2469 | بَصَرِيٌّ | visuel | adj | 
+2470 | حِسِّيٌّ | sensoriel | adj | 
+2471 | مُبَاشِرٌ | direct | adj | 
+2472 | مُوَازٍ | parallèle | adj | 
+2473 | مُتَوَازِنٌ | équilibré | adj | 
+2474 | مُتَوَقَّعٌ | attendu, prévu | adj | 
+2475 | مُشْتَرَكٌ | commun, partagé | adj | 
+2476 | مُتَبَادَلٌ | réciproque | adj | 
+2477 | مُتَشَابِهٌ | semblable | adj | 
+2478 | مُتَنَوِّعٌ | varié | adj | 
+2479 | مُتَزَايِدٌ | croissant | adj | 
+2480 | مُتَوَاضِعٌ | modeste | adj | ar:emotions:mutawadi
+2481 | مُتَفَائِلٌ | optimiste | adj | 
+2482 | مُتَشَائِمٌ | pessimiste | adj | 
+2483 | مُحَايِدٌ | neutre | adj | 
+2484 | مُتَطَرِّفٌ | extrémiste | adj | 
+2485 | مُعْتَدِلٌ | modéré | adj | 
+2486 | مُتَشَدِّدٌ | rigoriste, intransigeant | adj | 
+2487 | مُنْفَتِحٌ | ouvert (d'esprit) | adj | 
+2488 | مُنْغَلِقٌ | fermé, replié | adj | 
+2489 | مُتَسَامِحٌ | tolérant | adj | 
+2490 | مُحَافِظٌ | conservateur, gouverneur | adj | 
+2491 | مُتَحَرِّرٌ | libéral, libéré | adj | 
+2492 | رَمْزٌ | symbole, code | n | 
+2493 | السَّلَامُ عَلَيْكُمْ | que la paix soit sur vous (bonjour) | expr | ar:essentiels:as-salam-alaykum
+2494 | أُسْطُورَةٌ | mythe, légende | n | 
+2495 | وَعَلَيْكُمُ السَّلَامُ | et sur vous la paix (réponse) | expr | ar:essentiels:wa-alaykum-as-salam
+2496 | حِكَايَةٌ | conte, récit | n | 
+2497 | مَرْحَبًا | bonjour, bienvenue | expr | ar:essentiels:marhaban
+2498 | مَثَلٌ | proverbe, exemple, parabole | n | 
+2499 | أَهْلًا وَسَهْلًا | bienvenue | expr | ar:essentiels:ahlan-wa-sahlan
+2500 | عِبَارَةٌ | expression, phrase | n | 

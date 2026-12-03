@@ -1,0 +1,550 @@
+{
+  "phrases": [
+    {
+      "ar": "كَانَتِ التَّرْجَمَةُ جِسْرًا مَتِينًا بَيْنَ الْحَضَارَاتِ عَبْرَ الْقُرُونِ.",
+      "fr": "La traduction fut un pont solide entre les civilisations à travers les siècles.",
+      "mots": [
+        {
+          "ar": "كَانَتِ",
+          "fr": "était",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "accompli féminin ; kasra de liaison devant l'article"
+        },
+        {
+          "ar": "التَّرْجَمَةُ",
+          "fr": "la traduction",
+          "role": "ism-kana",
+          "racine": "ترجم",
+          "note": "nominatif : sujet de كَانَ ; nom d'action de la racine à quatre lettres"
+        },
+        {
+          "ar": "جِسْرًا",
+          "fr": "un pont",
+          "role": "khabar-kana",
+          "racine": "جسر",
+          "note": "accusatif indéfini : prédicat de كَانَ"
+        },
+        {
+          "ar": "مَتِينًا",
+          "fr": "solide",
+          "role": "na3t",
+          "racine": "متن",
+          "note": "accusatif, comme جِسْرًا qu'il qualifie"
+        },
+        {
+          "ar": "بَيْنَ",
+          "fr": "entre",
+          "role": "zarf",
+          "racine": "بين",
+          "note": "accusatif : adverbe de lieu"
+        },
+        {
+          "ar": "الْحَضَارَاتِ",
+          "fr": "les civilisations",
+          "role": "moudaf-ilayh",
+          "racine": "حضر",
+          "note": "génitif : pluriel féminin sain en ـاتِ"
+        },
+        {
+          "ar": "عَبْرَ",
+          "fr": "à travers",
+          "role": "zarf",
+          "racine": "عبر",
+          "note": "accusatif : adverbe, premier terme d'annexion"
+        },
+        {
+          "ar": "الْقُرُونِ",
+          "fr": "les siècles",
+          "role": "moudaf-ilayh",
+          "racine": "قرن",
+          "note": "génitif : pluriel brisé de قَرْن"
+        }
+      ],
+      "remarque": "كَانَ met son sujet au nominatif et son prédicat à l'accusatif (جِسْرًا) ; l'adjectif مَتِينًا s'accorde avec lui à l'accusatif."
+    },
+    {
+      "ar": "فِي بَغْدَادَ أَنْشَأَ الْخُلَفَاءُ دَارًا لِلتَّرْجَمَةِ تَجْمَعُ الْعُلَمَاءَ.",
+      "fr": "À Bagdad, les califes fondèrent une maison de la traduction qui rassemblait les savants.",
+      "mots": [
+        {
+          "ar": "فِي",
+          "fr": "à, dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "بَغْدَادَ",
+          "fr": "Bagdad",
+          "role": "majrour",
+          "racine": "",
+          "note": "nom propre diptote : fatha au génitif, sans tanwīn"
+        },
+        {
+          "ar": "أَنْشَأَ",
+          "fr": "fonda",
+          "role": "verbe",
+          "racine": "نشأ",
+          "note": "forme IV : faire naître, créer"
+        },
+        {
+          "ar": "الْخُلَفَاءُ",
+          "fr": "les califes",
+          "role": "fa3il",
+          "racine": "خلف",
+          "note": "nominatif : pluriel brisé de خَلِيفَة (diptote)"
+        },
+        {
+          "ar": "دَارًا",
+          "fr": "une maison",
+          "role": "maf3oul",
+          "racine": "دور",
+          "note": "accusatif indéfini"
+        },
+        {
+          "ar": "لِلتَّرْجَمَةِ",
+          "fr": "pour la traduction",
+          "role": "majrour",
+          "racine": "ترجم",
+          "note": "لِ + الْ devant ت solaire : لِلتَّـ ; génitif"
+        },
+        {
+          "ar": "تَجْمَعُ",
+          "fr": "qui rassemblait",
+          "role": "na3t",
+          "racine": "جمع",
+          "note": "verbe qui qualifie دَارًا : sens « et qui rassemble »"
+        },
+        {
+          "ar": "الْعُلَمَاءَ",
+          "fr": "les savants",
+          "role": "maf3oul",
+          "racine": "علم",
+          "note": "accusatif diptote : fatha finale"
+        }
+      ],
+      "remarque": "Le verbe تَجْمَعُ qui suit un nom indéfini (دَارًا) le qualifie : c'est une proposition adjective, sans pronom relatif."
+    },
+    {
+      "ar": "وَنَقَلُوا إِلَى الْعَرَبِيَّةِ كُتُبَ الطِّبِّ وَالْفَلَكِ وَالْحِسَابِ وَالْفَلْسَفَةِ.",
+      "fr": "Ils traduisirent en arabe les livres de médecine, d'astronomie, de calcul et de philosophie.",
+      "mots": [
+        {
+          "ar": "وَنَقَلُوا",
+          "fr": "et ils traduisirent",
+          "role": "verbe",
+          "racine": "نقل",
+          "note": "وَ + accompli pluriel ; l'alif final est muet"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "vers, en",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْعَرَبِيَّةِ",
+          "fr": "l'arabe",
+          "role": "majrour",
+          "racine": "عرب",
+          "note": "génitif ; adjectif de relation féminin, la langue arabe"
+        },
+        {
+          "ar": "كُتُبَ",
+          "fr": "les livres de",
+          "role": "maf3oul",
+          "racine": "كتب",
+          "note": "accusatif, premier terme d'une annexion"
+        },
+        {
+          "ar": "الطِّبِّ",
+          "fr": "la médecine",
+          "role": "moudaf-ilayh",
+          "racine": "طبب",
+          "note": "génitif ; article devant ط solaire"
+        },
+        {
+          "ar": "وَالْفَلَكِ",
+          "fr": "l'astronomie",
+          "role": "moudaf-ilayh",
+          "racine": "فلك",
+          "note": "génitif, coordonné à الطِّبِّ"
+        },
+        {
+          "ar": "وَالْحِسَابِ",
+          "fr": "le calcul",
+          "role": "moudaf-ilayh",
+          "racine": "حسب",
+          "note": "génitif, coordonné"
+        },
+        {
+          "ar": "وَالْفَلْسَفَةِ",
+          "fr": "et la philosophie",
+          "role": "moudaf-ilayh",
+          "racine": "فلسف",
+          "note": "racine de quatre lettres ; génitif coordonné"
+        }
+      ],
+      "remarque": "La série de noms après كُتُبَ est coordonnée par وَ et reste au génitif, car tous complètent l'annexion كُتُبَ الطِّبِّ."
+    },
+    {
+      "ar": "وَلَمْ يَكُنِ النَّاقِلُ حَرْفِيًّا بَلْ كَانَ يَفْهَمُ الْمَعْنَى ثُمَّ يَصُوغُهُ بِأُسْلُوبٍ جَدِيدٍ.",
+      "fr": "Le traducteur n'était pas littéral : il comprenait le sens, puis le formulait dans un style nouveau.",
+      "mots": [
+        {
+          "ar": "وَلَمْ",
+          "fr": "et ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "لَمْ + apocopé = négation du passé"
+        },
+        {
+          "ar": "يَكُنِ",
+          "fr": "n'était",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "apocopé de كَانَ ; kasra de liaison devant ال"
+        },
+        {
+          "ar": "النَّاقِلُ",
+          "fr": "le traducteur",
+          "role": "ism-kana",
+          "racine": "نقل",
+          "note": "nominatif : nom d'agent de نَقَلَ (transférer)"
+        },
+        {
+          "ar": "حَرْفِيًّا",
+          "fr": "littéral",
+          "role": "khabar-kana",
+          "racine": "حرف",
+          "note": "accusatif : adjectif de relation (ـِيّ), prédicat de كَانَ"
+        },
+        {
+          "ar": "بَلْ",
+          "fr": "mais",
+          "role": "harf",
+          "racine": "",
+          "note": "rectification"
+        },
+        {
+          "ar": "كَانَ",
+          "fr": "il était",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "accompli"
+        },
+        {
+          "ar": "يَفْهَمُ",
+          "fr": "il comprenait",
+          "role": "khabar-kana",
+          "racine": "فهم",
+          "note": "inaccompli : prédicat verbal de كَانَ"
+        },
+        {
+          "ar": "الْمَعْنَى",
+          "fr": "le sens",
+          "role": "maf3oul",
+          "racine": "عني",
+          "note": "accusatif ; le ى final ne porte pas de voyelle"
+        },
+        {
+          "ar": "ثُمَّ",
+          "fr": "puis",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction de succession"
+        },
+        {
+          "ar": "يَصُوغُهُ",
+          "fr": "le formule",
+          "role": "verbe",
+          "racine": "صوغ",
+          "note": "inaccompli + ـهُ (le)"
+        },
+        {
+          "ar": "بِأُسْلُوبٍ",
+          "fr": "dans un style",
+          "role": "majrour",
+          "racine": "سلب",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "جَدِيدٍ",
+          "fr": "nouveau",
+          "role": "na3t",
+          "racine": "جدد",
+          "note": "génitif, comme أُسْلُوبٍ"
+        }
+      ],
+      "remarque": "وَلَمْ يَكُنِ : l'apocopé (يَكُنْ) reçoit une kasra devant l'article ; بَلْ corrige et ouvre une proposition nouvelle."
+    },
+    {
+      "ar": "وَدَخَلَتْ إِلَى لُغَتِنَا بِفَضْلِهَا أَلْفَاظٌ كَثِيرَةٌ مِنْ لُغَاتٍ أُخْرَى.",
+      "fr": "Grâce à elle, de nombreux mots sont entrés dans notre langue en venant d'autres langues.",
+      "mots": [
+        {
+          "ar": "وَدَخَلَتْ",
+          "fr": "et sont entrés",
+          "role": "verbe",
+          "racine": "دخل",
+          "note": "féminin singulier : le sujet est un pluriel de choses"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "dans, vers",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "لُغَتِنَا",
+          "fr": "notre langue",
+          "role": "majrour",
+          "racine": "لغو",
+          "note": "génitif + ـنَا (notre)"
+        },
+        {
+          "ar": "بِفَضْلِهَا",
+          "fr": "grâce à elle",
+          "role": "majrour",
+          "racine": "فضل",
+          "note": "génitif + ـهَا (elle) : la traduction"
+        },
+        {
+          "ar": "أَلْفَاظٌ",
+          "fr": "des mots",
+          "role": "fa3il",
+          "racine": "لفظ",
+          "note": "nominatif indéfini : pluriel brisé de لَفْظ"
+        },
+        {
+          "ar": "كَثِيرَةٌ",
+          "fr": "nombreux",
+          "role": "na3t",
+          "racine": "كثر",
+          "note": "nominatif féminin : adjectif d'un pluriel de choses"
+        },
+        {
+          "ar": "مِنْ",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition d'origine"
+        },
+        {
+          "ar": "لُغَاتٍ",
+          "fr": "langues",
+          "role": "majrour",
+          "racine": "لغو",
+          "note": "pluriel féminin sain, génitif indéfini (ـاتٍ)"
+        },
+        {
+          "ar": "أُخْرَى",
+          "fr": "autres",
+          "role": "na3t",
+          "racine": "أخر",
+          "note": "féminin de آخَر : diptote, pas de tanwīn"
+        }
+      ],
+      "remarque": "Le sujet أَلْفَاظٌ vient après le verbe : le verbe reste au singulier et s'accorde en genre (دَخَلَتْ, féminin, car le pluriel de choses se met au féminin)."
+    },
+    {
+      "ar": "وَلَمَّا تَرْجَمَ الْأُورُبِّيُّونَ كُتُبَنَا لَاحِقًا اِسْتَفَادُوا مِنْهَا فِي نَهْضَتِهِمْ.",
+      "fr": "Quand les Européens traduisirent plus tard nos livres, ils en profitèrent pour leur renaissance.",
+      "mots": [
+        {
+          "ar": "وَلَمَّا",
+          "fr": "et quand",
+          "role": "harf",
+          "racine": "",
+          "note": "لَمَّا suivi de l'accompli : « lorsque »"
+        },
+        {
+          "ar": "تَرْجَمَ",
+          "fr": "traduisirent",
+          "role": "verbe",
+          "racine": "ترجم",
+          "note": "racine à quatre lettres"
+        },
+        {
+          "ar": "الْأُورُبِّيُّونَ",
+          "fr": "les Européens",
+          "role": "fa3il",
+          "racine": "",
+          "note": "pluriel masculin sain : nominatif en ـُونَ"
+        },
+        {
+          "ar": "كُتُبَنَا",
+          "fr": "nos livres",
+          "role": "maf3oul",
+          "racine": "كتب",
+          "note": "accusatif + ـنَا (nos)"
+        },
+        {
+          "ar": "لَاحِقًا",
+          "fr": "plus tard",
+          "role": "hal",
+          "racine": "لحق",
+          "note": "accusatif adverbial : nom d'agent de لَحِقَ"
+        },
+        {
+          "ar": "اِسْتَفَادُوا",
+          "fr": "ils profitèrent",
+          "role": "verbe",
+          "racine": "فيد",
+          "note": "forme X (اِسْتَفْعَلَ) : demander ou tirer profit ; l'alif final est muet"
+        },
+        {
+          "ar": "مِنْهَا",
+          "fr": "d'eux",
+          "role": "harf",
+          "racine": "",
+          "note": "مِنْ + ـهَا : renvoie aux livres, pluriel de choses"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "نَهْضَتِهِمْ",
+          "fr": "leur renaissance",
+          "role": "majrour",
+          "racine": "نهض",
+          "note": "génitif + ـهِمْ (leur)"
+        }
+      ],
+      "remarque": "لَمَّا + accompli signifie « quand » ; اِسْتَفَادَ (forme X) se construit avec مِنْ : tirer profit de."
+    },
+    {
+      "ar": "فَالتَّرْجَمَةُ أَمَانَةٌ عِلْمِيَّةٌ وَمَسْؤُولِيَّةٌ ثَقَافِيَّةٌ قَبْلَ أَنْ تَكُونَ صَنْعَةً.",
+      "fr": "La traduction est donc une probité scientifique et une responsabilité culturelle, avant d'être un métier.",
+      "mots": [
+        {
+          "ar": "فَالتَّرْجَمَةُ",
+          "fr": "la traduction",
+          "role": "mubtada",
+          "racine": "ترجم",
+          "note": "فَ de conséquence + nominatif"
+        },
+        {
+          "ar": "أَمَانَةٌ",
+          "fr": "une probité",
+          "role": "khabar",
+          "racine": "أمن",
+          "note": "nominatif indéfini : prédicat"
+        },
+        {
+          "ar": "عِلْمِيَّةٌ",
+          "fr": "scientifique",
+          "role": "na3t",
+          "racine": "علم",
+          "note": "adjectif de relation : nominatif féminin"
+        },
+        {
+          "ar": "وَمَسْؤُولِيَّةٌ",
+          "fr": "et une responsabilité",
+          "role": "khabar",
+          "racine": "سأل",
+          "note": "nom abstrait en ـِيَّة ; le hamza s'écrit sur le وَاو"
+        },
+        {
+          "ar": "ثَقَافِيَّةٌ",
+          "fr": "culturelle",
+          "role": "na3t",
+          "racine": "ثقف",
+          "note": "nominatif féminin"
+        },
+        {
+          "ar": "قَبْلَ",
+          "fr": "avant",
+          "role": "zarf",
+          "racine": "قبل",
+          "note": "accusatif : adverbe, premier terme d'annexion"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule du subjonctif"
+        },
+        {
+          "ar": "تَكُونَ",
+          "fr": "elle soit",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "subjonctif : fatha ; sujet caché (elle)"
+        },
+        {
+          "ar": "صَنْعَةً",
+          "fr": "un métier",
+          "role": "khabar-kana",
+          "racine": "صنع",
+          "note": "accusatif : prédicat de كَانَ ; tanwīn avant l'alif non écrit sur ة"
+        }
+      ],
+      "remarque": "قَبْلَ أَنْ تَكُونَ : après أَنْ le verbe est au subjonctif (تَكُونَ) ; son prédicat صَنْعَةً est à l'accusatif."
+    }
+  ],
+  "questions": [
+    {
+      "q": "مَاذَا كَانَتِ التَّرْجَمَةُ بَيْنَ الْحَضَارَاتِ؟",
+      "o": [
+        "جِسْرًا مَتِينًا",
+        "حَاجِزًا عَالِيًا",
+        "سُوقًا كَبِيرَةً"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "La traduction était جِسْرًا مَتِينًا, un pont solide entre les civilisations."
+    },
+    {
+      "q": "مَاذَا أَنْشَأَ الْخُلَفَاءُ فِي بَغْدَادَ؟",
+      "o": [
+        "دَارًا لِلتَّرْجَمَةِ",
+        "مَسْجِدًا جَدِيدًا",
+        "مَدِينَةً قَدِيمَةً"
+      ],
+      "i": "Regarde la deuxième phrase.",
+      "e": "Ils fondèrent دَارًا لِلتَّرْجَمَةِ, une maison de la traduction."
+    },
+    {
+      "q": "كَيْفَ كَانَ النَّاقِلُ يَعْمَلُ؟",
+      "o": [
+        "يَفْهَمُ الْمَعْنَى ثُمَّ يَصُوغُهُ",
+        "يَنْقُلُ كُلَّ حَرْفٍ",
+        "يَحْذِفُ مَا لَا يَفْهَمُهُ"
+      ],
+      "i": "Lis la quatrième phrase après بَلْ.",
+      "e": "Il comprenait le sens puis le formulait dans un style nouveau, et non littéralement."
+    },
+    {
+      "q": "مَاذَا دَخَلَ إِلَى لُغَتِنَا بِفَضْلِ التَّرْجَمَةِ؟",
+      "o": [
+        "أَلْفَاظٌ كَثِيرَةٌ",
+        "أَسْمَاءُ الْمُدُنِ فَقَطْ",
+        "كُتُبٌ قَدِيمَةٌ فَقَطْ"
+      ],
+      "i": "Cherche le sujet de دَخَلَتْ.",
+      "e": "De nombreux mots (أَلْفَاظٌ كَثِيرَةٌ) sont entrés dans la langue."
+    },
+    {
+      "q": "مَاذَا فَعَلَ الْأُورُبِّيُّونَ بِكُتُبِنَا؟",
+      "o": [
+        "اِسْتَفَادُوا مِنْهَا",
+        "أَحْرَقُوهَا",
+        "أَهْمَلُوهَا"
+      ],
+      "i": "Regarde le verbe de la sixième phrase.",
+      "e": "Ils en ont profité (اِسْتَفَادُوا مِنْهَا) pour leur renaissance."
+    }
+  ],
+  "id": "tx-c1-la-traduction-dans-l-histoire",
+  "niveau": "C1",
+  "titre": "التَّرْجَمَةُ فِي التَّارِيخِ",
+  "titreFr": "La traduction dans l'histoire"
+}

@@ -26,6 +26,8 @@ export type FicheHistoire = {
   mots: number;
   minutes: number;
   chapitres: number;
+  /** Une histoire longue (plus de pages que celles de son niveau). */
+  longue?: boolean;
   version: string;
 };
 

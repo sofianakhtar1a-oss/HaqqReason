@@ -1,0 +1,2126 @@
+{
+ "debut": 7,
+ "lexique": {
+  "أول": [
+   "premier",
+   "أَوَّلُ",
+   "a",
+   "premier"
+  ],
+  "مطر": [
+   "pluie",
+   "مَطَرٌ",
+   "n",
+   "pluie"
+  ],
+  "الشتاء": [
+   "de l'hiver",
+   "شِتَاءٌ",
+   "n",
+   "hiver"
+  ],
+  "والمشغل": [
+   "tandis que l'atelier",
+   "مَشْغَلٌ",
+   "n",
+   "atelier"
+  ],
+  "يفوح": [
+   "exhalait",
+   "فَاحَ",
+   "v",
+   "exhaler"
+  ],
+  "برائحة": [
+   "l'odeur de",
+   "رَائِحَةٌ",
+   "n",
+   "odeur"
+  ],
+  "الرطوبة": [
+   "l'humidité",
+   "رُطُوبَةٌ",
+   "n",
+   "humidité"
+  ],
+  "والخشب": [
+   "et du bois",
+   "خَشَبٌ",
+   "n",
+   "bois"
+  ],
+  "جلس": [
+   "s'assit",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "المعلم": [
+   "le maître",
+   "مُعَلِّمٌ",
+   "n",
+   "maître"
+  ],
+  "قرب": [
+   "près de",
+   "قُرْبَ",
+   "r",
+   "près de"
+  ],
+  "مجمرة": [
+   "un brasero",
+   "مِجْمَرَةٌ",
+   "n",
+   "brasero"
+  ],
+  "صغيرة": [
+   "petite",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "وهو": [
+   "et c'est",
+   "هُوَ",
+   "p",
+   "il"
+  ],
+  "يدفئ": [
+   "il réchauffait",
+   "دَفَّأَ",
+   "v",
+   "réchauffer"
+  ],
+  "يديه": [
+   "ses mains",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "كأنهما": [
+   "comme si elles deux",
+   "كَأَنَّ",
+   "c",
+   "comme si"
+  ],
+  "أمانة": [
+   "un dépôt confié",
+   "أَمَانَةٌ",
+   "n",
+   "dépôt, chose confiée"
+  ],
+  "تخصه": [
+   "appartient à lui",
+   "خَصَّ",
+   "v",
+   "concerner, appartenir"
+  ],
+  "سألته": [
+   "lui demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "كنزة": [
+   "Kenza (prénom)",
+   "كَنْزَةُ",
+   "np"
+  ],
+  "وقد": [
+   "et déjà",
+   "قَدْ",
+   "x",
+   "déjà"
+  ],
+  "جمعت": [
+   "elle avait rassemblé",
+   "جَمَعَ",
+   "v",
+   "rassembler"
+  ],
+  "شجاعتها": [
+   "son courage",
+   "شَجَاعَةٌ",
+   "n",
+   "courage"
+  ],
+  "ونسيت": [
+   "et oublié",
+   "نَسِيَ",
+   "v",
+   "oublier"
+  ],
+  "شرطه": [
+   "sa condition",
+   "شَرْطٌ",
+   "n",
+   "condition"
+  ],
+  "علمك": [
+   "t'a enseigné",
+   "عَلَّمَ",
+   "v",
+   "enseigner"
+  ],
+  "معلم": [
+   "maître",
+   "مُعَلِّمٌ",
+   "n",
+   "maître"
+  ],
+  "سكت": [
+   "il se tut",
+   "سَكَتَ",
+   "v",
+   "se taire"
+  ],
+  "طويلا": [
+   "longuement",
+   "طَوِيلٌ",
+   "a",
+   "long"
+  ],
+  "ظنت": [
+   "elle crut",
+   "ظَنَّ",
+   "v",
+   "croire"
+  ],
+  "أنه": [
+   "que lui",
+   "أَنَّ",
+   "c",
+   "que"
+  ],
+  "سيعاقبها": [
+   "il allait la punir",
+   "عَاقَبَ",
+   "v",
+   "punir"
+  ],
+  "كسر": [
+   "d'avoir rompu",
+   "كَسْرٌ",
+   "n",
+   "fait de briser"
+  ],
+  "الشرط": [
+   "la règle",
+   "شَرْطٌ",
+   "n",
+   "condition, règle"
+  ],
+  "قال": [
+   "il dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "الحاج": [
+   "le hadj",
+   "حَاجٌّ",
+   "n",
+   "pèlerin, hadj"
+  ],
+  "عبد": [
+   "serviteur de",
+   "عَبْدٌ",
+   "n",
+   "serviteur"
+  ],
+  "السلام": [
+   "la Paix",
+   "سَلَامٌ",
+   "n",
+   "paix"
+  ],
+  "رحمه": [
+   "que Dieu lui fasse miséricorde",
+   "رَحِمَ",
+   "v",
+   "faire miséricorde"
+  ],
+  "يسكن": [
+   "habite",
+   "سَكَنَ",
+   "v",
+   "habiter"
+  ],
+  "المشغل": [
+   "l'atelier",
+   "مَشْغَلٌ",
+   "n",
+   "atelier"
+  ],
+  "قبلي": [
+   "avant moi",
+   "قَبْلَ",
+   "r",
+   "avant"
+  ],
+  "بأربعين": [
+   "de quarante",
+   "أَرْبَعُونَ",
+   "n",
+   "quarante"
+  ],
+  "سنة": [
+   "ans",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "قضيت": [
+   "j'ai passé",
+   "قَضَى",
+   "v",
+   "passer (du temps)"
+  ],
+  "سبعة": [
+   "sept",
+   "سَبْعَةٌ",
+   "n",
+   "sept"
+  ],
+  "أشهر": [
+   "mois",
+   "شَهْرٌ",
+   "n",
+   "mois"
+  ],
+  "أكتب": [
+   "j'écris",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "الألف": [
+   "l'alif",
+   "أَلِفٌ",
+   "n",
+   "alif (première lettre)"
+  ],
+  "وكان": [
+   "et ce fut",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "ينظر": [
+   "regardait",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "ورقتي": [
+   "ma feuille",
+   "وَرَقَةٌ",
+   "n",
+   "feuille"
+  ],
+  "كتفي": [
+   "mes épaules",
+   "كَتِفٌ",
+   "n",
+   "épaule"
+  ],
+  "رآهما": [
+   "il les voyait",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "مشدودتين": [
+   "crispées",
+   "مَشْدُودٌ",
+   "a",
+   "tendu"
+  ],
+  "مزق": [
+   "il déchirait",
+   "مَزَّقَ",
+   "v",
+   "déchirer"
+  ],
+  "الورقة": [
+   "de la feuille",
+   "وَرَقَةٌ",
+   "n",
+   "feuille"
+  ],
+  "يقرأها": [
+   "la lire",
+   "قَرَأَ",
+   "v",
+   "lire"
+  ],
+  "وإذا": [
+   "et s'il",
+   "إِذَا",
+   "c",
+   "si"
+  ],
+  "مسترخيتين": [
+   "détendues",
+   "مُسْتَرْخٍ",
+   "a",
+   "détendu"
+  ],
+  "تركها": [
+   "il la laissait",
+   "تَرَكَ",
+   "v",
+   "laisser"
+  ],
+  "تبيت": [
+   "passer la nuit",
+   "بَاتَ",
+   "v",
+   "passer la nuit"
+  ],
+  "الدرج": [
+   "le tiroir",
+   "دُرْجٌ",
+   "n",
+   "tiroir"
+  ],
+  "وفي": [
+   "et dans",
+   "فِي",
+   "r",
+   "dans"
+  ],
+  "صباح": [
+   "un matin",
+   "صَبَاحٌ",
+   "n",
+   "matin"
+  ],
+  "يوم": [
+   "le jour où",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "أيام": [
+   "des jours de",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "الربيع": [
+   "le printemps",
+   "رَبِيعٌ",
+   "n",
+   "printemps"
+  ],
+  "نظر": [
+   "regarda",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "أخيرا": [
+   "enfin",
+   "أَخِيرًا",
+   "d"
+  ],
+  "وقال": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "تبدأ": [
+   "tu commences",
+   "بَدَأَ",
+   "v",
+   "commencer"
+  ],
+  "فبكيت": [
+   "et je pleurai",
+   "بَكَى",
+   "v",
+   "pleurer"
+  ],
+  "كطفل": [
+   "comme un enfant",
+   "طِفْلٌ",
+   "n",
+   "enfant"
+  ],
+  "ولم": [
+   "et ne… pas",
+   "لَمْ",
+   "x",
+   "ne… pas"
+  ],
+  "أفهم": [
+   "je compris",
+   "فَهِمَ",
+   "v",
+   "comprendre"
+  ],
+  "عشرين": [
+   "vingt",
+   "عِشْرُونَ",
+   "n",
+   "vingt"
+  ],
+  "قالها": [
+   "il l'avait dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "لكل": [
+   "à chaque",
+   "كُلٌّ",
+   "n",
+   "tout, chaque"
+  ],
+  "تلميذ": [
+   "élève",
+   "تِلْمِيذٌ",
+   "n",
+   "élève"
+  ],
+  "فما": [
+   "car ne… pas",
+   "مَا",
+   "x",
+   "ne… pas"
+  ],
+  "يقصد": [
+   "il visait",
+   "قَصَدَ",
+   "v",
+   "viser"
+  ],
+  "وإنما": [
+   "mais seulement",
+   "إِنَّمَا",
+   "x",
+   "seulement"
+  ],
+  "يكتبه": [
+   "l'écrit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "النار": [
+   "le feu",
+   "نَارٌ",
+   "n",
+   "feu"
+  ],
+  "أضاف": [
+   "il ajouta",
+   "أَضَافَ",
+   "v",
+   "ajouter"
+  ],
+  "بصوت": [
+   "d'une voix",
+   "صَوْتٌ",
+   "n",
+   "voix"
+  ],
+  "أخفض": [
+   "plus basse",
+   "أَخْفَضُ",
+   "a",
+   "plus bas"
+  ],
+  "يده": [
+   "sa main",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "ترتجف": [
+   "tremblait",
+   "ارْتَجَفَ",
+   "v",
+   "trembler"
+  ],
+  "قط": [
+   "jamais",
+   "قَطُّ",
+   "d",
+   "jamais"
+  ],
+  "ومات": [
+   "et mourut",
+   "مَاتَ",
+   "v",
+   "mourir"
+  ],
+  "يبري": [
+   "taille",
+   "بَرَى",
+   "v",
+   "tailler"
+  ],
+  "قلما": [
+   "un calame",
+   "قَلَمٌ",
+   "n",
+   "calame"
+  ],
+  "تجرؤ": [
+   "osa",
+   "جَرُؤَ",
+   "v",
+   "oser"
+  ],
+  "سؤال": [
+   "une question",
+   "سُؤَالٌ",
+   "n",
+   "question"
+  ],
+  "ثان": [
+   "deuxième",
+   "ثَانٍ",
+   "a",
+   "deuxième"
+  ],
+  "فاكتفت": [
+   "et se contenta",
+   "اكْتَفَى",
+   "v",
+   "se contenter"
+  ],
+  "بأن": [
+   "de",
+   "أَنْ",
+   "c",
+   "que"
+  ],
+  "تضع": [
+   "placer",
+   "وَضَعَ",
+   "v",
+   "poser"
+  ],
+  "كأسه": [
+   "son verre",
+   "كَأْسٌ",
+   "n",
+   "verre"
+  ],
+  "مرفقه": [
+   "son coude",
+   "مِرْفَقٌ",
+   "n",
+   "coude"
+  ],
+  "تقول": [
+   "dire",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "شيئا": [
+   "rien",
+   "شَيْءٌ",
+   "n",
+   "chose"
+  ],
+  "يرو": [
+   "raconta",
+   "رَوَى",
+   "v",
+   "raconter"
+  ],
+  "الحكاية": [
+   "l'histoire",
+   "حِكَايَةٌ",
+   "n",
+   "histoire"
+  ],
+  "الثانية": [
+   "la deuxième",
+   "ثَانٍ",
+   "a",
+   "deuxième"
+  ],
+  "دفعة": [
+   "d'un seul coup",
+   "دَفْعَةٌ",
+   "n",
+   "poussée, fois"
+  ],
+  "واحدة": [
+   "seule",
+   "وَاحِدٌ",
+   "n",
+   "un"
+  ],
+  "جاءت": [
+   "elle vint",
+   "جَاءَ",
+   "v",
+   "venir"
+  ],
+  "مفتتة": [
+   "en miettes",
+   "مُفَتَّتٌ",
+   "a",
+   "émietté"
+  ],
+  "أسابيع": [
+   "des semaines",
+   "أُسْبُوعٌ",
+   "n",
+   "semaine"
+  ],
+  "كما": [
+   "comme",
+   "كَمَا",
+   "c"
+  ],
+  "تتساقط": [
+   "tombent",
+   "تَسَاقَطَ",
+   "v",
+   "tomber"
+  ],
+  "حبات": [
+   "en gouttelettes",
+   "حَبَّةٌ",
+   "n",
+   "grain, gouttelette"
+  ],
+  "المسبحة": [
+   "du chapelet",
+   "مَسْبَحَةٌ",
+   "n",
+   "chapelet"
+  ],
+  "السنة": [
+   "l'année",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "والثلاثين": [
+   "et trente",
+   "ثَلَاثُونَ",
+   "n",
+   "trente"
+  ],
+  "عمره": [
+   "de son âge",
+   "عُمْرٌ",
+   "n",
+   "âge"
+  ],
+  "جاءه": [
+   "vint à lui",
+   "جَاءَ",
+   "v",
+   "venir"
+  ],
+  "وفد": [
+   "une délégation",
+   "وَفْدٌ",
+   "n",
+   "délégation"
+  ],
+  "أهل": [
+   "des habitants de",
+   "أَهْلٌ",
+   "n",
+   "gens, habitants"
+  ],
+  "مدينة": [
+   "une ville",
+   "مَدِينَةٌ",
+   "n",
+   "ville"
+  ],
+  "الأطلس": [
+   "l'Atlas",
+   "أَطْلَسُ",
+   "np"
+  ],
+  "يطلبون": [
+   "demandant",
+   "طَلَبَ",
+   "v",
+   "demander"
+  ],
+  "إفريزا": [
+   "une frise",
+   "إِفْرِيزٌ",
+   "n",
+   "frise"
+  ],
+  "يطوق": [
+   "qui ceindrait",
+   "طَوَّقَ",
+   "v",
+   "ceindre"
+  ],
+  "قاعة": [
+   "la salle de",
+   "قَاعَةٌ",
+   "n",
+   "salle"
+  ],
+  "الصلاة": [
+   "la prière",
+   "صَلَاةٌ",
+   "n",
+   "prière"
+  ],
+  "مسجدهم": [
+   "leur mosquée",
+   "مَسْجِدٌ",
+   "n",
+   "mosquée"
+  ],
+  "الجديد": [
+   "neuve",
+   "جَدِيدٌ",
+   "a",
+   "nouveau"
+  ],
+  "شريطا": [
+   "un bandeau",
+   "شَرِيطٌ",
+   "n",
+   "ruban, bandeau"
+  ],
+  "الخط": [
+   "la calligraphie",
+   "خَطٌّ",
+   "n",
+   "écriture, calligraphie"
+  ],
+  "طوله": [
+   "sa longueur",
+   "طُولٌ",
+   "n",
+   "longueur"
+  ],
+  "ثمانية": [
+   "huit",
+   "ثَمَانِيَةٌ",
+   "n",
+   "huit"
+  ],
+  "عشر": [
+   "dix",
+   "عَشَرَةٌ",
+   "n",
+   "dix"
+  ],
+  "مترا": [
+   "mètres",
+   "مِتْرٌ",
+   "n",
+   "mètre"
+  ],
+  "تتوالى": [
+   "se succédaient",
+   "تَوَالَى",
+   "v",
+   "se succéder"
+  ],
+  "كلمات": [
+   "les mots de",
+   "كَلِمَةٌ",
+   "n",
+   "mot"
+  ],
+  "آية": [
+   "un verset",
+   "آيَةٌ",
+   "n",
+   "verset"
+  ],
+  "كريمة": [
+   "noble",
+   "كَرِيمٌ",
+   "a",
+   "noble"
+  ],
+  "أرضية": [
+   "un fond",
+   "أَرْضِيَّةٌ",
+   "n",
+   "fond"
+  ],
+  "الجبس": [
+   "de plâtre",
+   "جِبْسٌ",
+   "n",
+   "plâtre"
+  ],
+  "الأبيض": [
+   "blanc",
+   "أَبْيَضُ",
+   "a",
+   "blanc"
+  ],
+  "عمل": [
+   "il travailla",
+   "عَمِلَ",
+   "v",
+   "travailler"
+  ],
+  "تسعة": [
+   "neuf",
+   "تِسْعَةٌ",
+   "n",
+   "neuf"
+  ],
+  "يصحو": [
+   "s'éveillant",
+   "صَحَا",
+   "v",
+   "s'éveiller"
+  ],
+  "الفجر": [
+   "l'aube",
+   "فَجْرٌ",
+   "n",
+   "aube"
+  ],
+  "ولا": [
+   "et ne… pas",
+   "لَا",
+   "x",
+   "ne… pas"
+  ],
+  "يرفع": [
+   "lever",
+   "رَفَعَ",
+   "v",
+   "lever"
+  ],
+  "تغيب": [
+   "se couche",
+   "غَابَ",
+   "v",
+   "disparaître"
+  ],
+  "الشمس": [
+   "le soleil",
+   "شَمْسٌ",
+   "n",
+   "soleil"
+  ],
+  "وينام": [
+   "et dormant",
+   "نَامَ",
+   "v",
+   "dormir"
+  ],
+  "حصير": [
+   "une natte",
+   "حَصِيرٌ",
+   "n",
+   "natte"
+  ],
+  "زاوية": [
+   "l'angle de",
+   "زَاوِيَةٌ",
+   "n",
+   "angle"
+  ],
+  "المسجد": [
+   "de la mosquée",
+   "مَسْجِدٌ",
+   "n",
+   "mosquée"
+  ],
+  "الفارغة": [
+   "vide",
+   "فَارِغٌ",
+   "a",
+   "vide"
+  ],
+  "الافتتاح": [
+   "de l'inauguration",
+   "افْتِتَاحٌ",
+   "n",
+   "inauguration"
+  ],
+  "جاء": [
+   "vint",
+   "جَاءَ",
+   "v",
+   "venir"
+  ],
+  "متكئا": [
+   "appuyé",
+   "مُتَّكِئٌ",
+   "a",
+   "appuyé"
+  ],
+  "عكازه": [
+   "sa canne",
+   "عُكَّازٌ",
+   "n",
+   "canne"
+  ],
+  "وصعد": [
+   "et monta",
+   "صَعِدَ",
+   "v",
+   "monter"
+  ],
+  "السلم": [
+   "l'échelle",
+   "سُلَّمٌ",
+   "n",
+   "échelle"
+  ],
+  "الخشبي": [
+   "de bois",
+   "خَشَبِيٌّ",
+   "a",
+   "en bois"
+  ],
+  "درجة": [
+   "marche",
+   "دَرَجَةٌ",
+   "n",
+   "marche"
+  ],
+  "ووقف": [
+   "et resta debout",
+   "وَقَفَ",
+   "v",
+   "se tenir debout"
+  ],
+  "الشريط": [
+   "la frise",
+   "شَرِيطٌ",
+   "n",
+   "bandeau, frise"
+  ],
+  "وقفة": [
+   "un arrêt",
+   "وَقْفَةٌ",
+   "n",
+   "pause"
+  ],
+  "طالت": [
+   "se prolongea",
+   "طَالَ",
+   "v",
+   "durer"
+  ],
+  "خفق": [
+   "battit",
+   "خَفَقَ",
+   "v",
+   "battre"
+  ],
+  "قلب": [
+   "le cœur de",
+   "قَلْبٌ",
+   "n",
+   "cœur"
+  ],
+  "تلميذه": [
+   "son élève",
+   "تِلْمِيذٌ",
+   "n",
+   "élève"
+  ],
+  "أذنيه": [
+   "ses oreilles",
+   "أُذُنٌ",
+   "n",
+   "oreille"
+  ],
+  "مد": [
+   "il tendit",
+   "مَدَّ",
+   "v",
+   "tendre"
+  ],
+  "إصبعه": [
+   "son doigt",
+   "إِصْبَعٌ",
+   "n",
+   "doigt"
+  ],
+  "اليابسة": [
+   "desséché",
+   "يَابِسٌ",
+   "a",
+   "sec"
+  ],
+  "ووضعها": [
+   "et le posa",
+   "وَضَعَ",
+   "v",
+   "poser"
+  ],
+  "حرف": [
+   "une lettre",
+   "حَرْفٌ",
+   "n",
+   "lettre"
+  ],
+  "واحد": [
+   "seul",
+   "وَاحِدٌ",
+   "n",
+   "un"
+  ],
+  "وسط": [
+   "le milieu de",
+   "وَسَطٌ",
+   "n",
+   "milieu"
+  ],
+  "الجدار": [
+   "du mur",
+   "جِدَارٌ",
+   "n",
+   "mur"
+  ],
+  "تنفست": [
+   "tu as respiré",
+   "تَنَفَّسَ",
+   "v",
+   "respirer"
+  ],
+  "موضع": [
+   "l'endroit de",
+   "مَوْضِعٌ",
+   "n",
+   "endroit"
+  ],
+  "التنفس": [
+   "la respiration",
+   "تَنَفُّسٌ",
+   "n",
+   "respiration"
+  ],
+  "إدريس": [
+   "Idris (prénom)",
+   "إِدْرِيسُ",
+   "np"
+  ],
+  "كفيه": [
+   "ses paumes",
+   "كَفٌّ",
+   "n",
+   "paume"
+  ],
+  "رأيت": [
+   "je voyais",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "العيب": [
+   "le défaut",
+   "عَيْبٌ",
+   "n",
+   "défaut"
+  ],
+  "يرى": [
+   "on voit",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "الجرح": [
+   "la blessure",
+   "جُرْحٌ",
+   "n",
+   "blessure"
+  ],
+  "الوجه": [
+   "le visage",
+   "وَجْهٌ",
+   "n",
+   "visage"
+  ],
+  "واستأذنته": [
+   "et je lui demandai la permission",
+   "اسْتَأْذَنَ",
+   "v",
+   "demander la permission"
+  ],
+  "أمحو": [
+   "que j'efface",
+   "مَحَا",
+   "v",
+   "effacer"
+  ],
+  "الحرف": [
+   "la lettre",
+   "حَرْفٌ",
+   "n",
+   "lettre"
+  ],
+  "وأعيد": [
+   "et que je refasse",
+   "أَعَادَ",
+   "v",
+   "refaire"
+  ],
+  "كتابته": [
+   "son écriture",
+   "كِتَابَةٌ",
+   "n",
+   "écriture"
+  ],
+  "فقال": [
+   "alors il dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "دعه": [
+   "laisse-le",
+   "دَعَ",
+   "v",
+   "laisser"
+  ],
+  "عيب": [
+   "défaut",
+   "عَيْبٌ",
+   "n",
+   "défaut"
+  ],
+  "يقول": [
+   "dire",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "لمن": [
+   "pour qui",
+   "مَنْ",
+   "p",
+   "qui"
+  ],
+  "يراه": [
+   "la regarde",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "صاحبه": [
+   "son auteur",
+   "صَاحِبٌ",
+   "n",
+   "maître, auteur"
+  ],
+  "نسي": [
+   "a oublié",
+   "نَسِيَ",
+   "v",
+   "oublier"
+  ],
+  "إنسان": [
+   "un homme",
+   "إِنْسَانٌ",
+   "n",
+   "être humain"
+  ],
+  "ورفع": [
+   "et leva",
+   "رَفَعَ",
+   "v",
+   "lever"
+  ],
+  "رأسه": [
+   "sa tête",
+   "رَأْسٌ",
+   "n",
+   "tête"
+  ],
+  "أربعين": [
+   "quarante",
+   "أَرْبَعُونَ",
+   "n",
+   "quarante"
+  ],
+  "أرى": [
+   "je vois",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "سواه": [
+   "hormis cela",
+   "سِوَى",
+   "r",
+   "excepté"
+  ],
+  "الموضع": [
+   "l'endroit",
+   "مَوْضِعٌ",
+   "n",
+   "endroit"
+  ],
+  "يقف": [
+   "se tient debout",
+   "وَقَفَ",
+   "v",
+   "se tenir debout"
+  ],
+  "الزائرون": [
+   "les visiteurs",
+   "زَائِرٌ",
+   "n",
+   "visiteur"
+  ],
+  "تكن": [
+   "n'était",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "غبية": [
+   "sotte",
+   "غَبِيٌّ",
+   "a",
+   "sot"
+  ],
+  "بدأت": [
+   "avait commencé",
+   "بَدَأَ",
+   "v",
+   "commencer"
+  ],
+  "اقتراب": [
+   "l'approche de",
+   "اقْتِرَابٌ",
+   "n",
+   "approche"
+  ],
+  "نصفه": [
+   "son milieu",
+   "نِصْفٌ",
+   "n",
+   "moitié, milieu"
+  ],
+  "تقرأ": [
+   "lire",
+   "قَرَأَ",
+   "v",
+   "lire"
+  ],
+  "يقال": [
+   "se dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "رأت": [
+   "elle vit",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "يكتب": [
+   "n'écrit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "الظهر": [
+   "midi",
+   "ظُهْرٌ",
+   "n",
+   "midi"
+  ],
+  "نادرا": [
+   "rarement",
+   "نَادِرٌ",
+   "a",
+   "rare"
+  ],
+  "وأنه": [
+   "et qu'il",
+   "أَنَّ",
+   "c",
+   "que"
+  ],
+  "يصنع": [
+   "accomplit",
+   "صَنَعَ",
+   "v",
+   "faire"
+  ],
+  "طقوسا": [
+   "des rites",
+   "طَقْسٌ",
+   "n",
+   "rite"
+  ],
+  "يلف": [
+   "enroulait",
+   "لَفَّ",
+   "v",
+   "enrouler"
+  ],
+  "معصمه": [
+   "son poignet",
+   "مِعْصَمٌ",
+   "n",
+   "poignet"
+  ],
+  "بقطعة": [
+   "d'un morceau de",
+   "قِطْعَةٌ",
+   "n",
+   "morceau"
+  ],
+  "قماش": [
+   "étoffe",
+   "قُمَاشٌ",
+   "n",
+   "étoffe"
+  ],
+  "ويضع": [
+   "et posait",
+   "وَضَعَ",
+   "v",
+   "poser"
+  ],
+  "كفه": [
+   "sa paume",
+   "كَفٌّ",
+   "n",
+   "paume"
+  ],
+  "حجرا": [
+   "une pierre",
+   "حَجَرٌ",
+   "n",
+   "pierre"
+  ],
+  "أملس": [
+   "lisse",
+   "أَمْلَسُ",
+   "a",
+   "lisse"
+  ],
+  "وينتظر": [
+   "et attendait",
+   "انْتَظَرَ",
+   "v",
+   "attendre"
+  ],
+  "يهدأ": [
+   "s'apaise",
+   "هَدَأَ",
+   "v",
+   "s'apaiser"
+  ],
+  "العالم": [
+   "le monde",
+   "عَالَمٌ",
+   "n",
+   "monde"
+  ],
+  "وذات": [
+   "et un",
+   "ذَاتَ",
+   "n",
+   "un (moment)"
+  ],
+  "ظهر": [
+   "un midi",
+   "ظُهْرٌ",
+   "n",
+   "midi"
+  ],
+  "وهي": [
+   "alors qu'elle",
+   "هِيَ",
+   "p",
+   "elle"
+  ],
+  "تبحث": [
+   "elle cherchait",
+   "بَحَثَ",
+   "v",
+   "chercher"
+  ],
+  "مسطرة": [
+   "une règle",
+   "مِسْطَرَةٌ",
+   "n",
+   "règle"
+  ],
+  "وقعت": [
+   "tombèrent",
+   "وَقَعَ",
+   "v",
+   "tomber"
+  ],
+  "عيناها": [
+   "ses deux yeux",
+   "عَيْنٌ",
+   "n",
+   "œil"
+  ],
+  "ورقة": [
+   "une feuille",
+   "وَرَقَةٌ",
+   "n",
+   "feuille"
+  ],
+  "طبيب": [
+   "d'un médecin",
+   "طَبِيبٌ",
+   "n",
+   "médecin"
+  ],
+  "مطوية": [
+   "pliée",
+   "مَطْوِيٌّ",
+   "a",
+   "plié"
+  ],
+  "نفسها": [
+   "elle-même",
+   "نَفْسٌ",
+   "n",
+   "âme, soi"
+  ],
+  "مرات": [
+   "fois",
+   "مَرَّةٌ",
+   "n",
+   "fois"
+  ],
+  "وقرأت": [
+   "et elle lut",
+   "قَرَأَ",
+   "v",
+   "lire"
+  ],
+  "سطرا": [
+   "une ligne",
+   "سَطْرٌ",
+   "n",
+   "ligne"
+  ],
+  "واحدا": [
+   "un seul",
+   "وَاحِدٌ",
+   "n",
+   "un"
+  ],
+  "تحتج": [
+   "elle eut besoin",
+   "احْتَاجَ",
+   "v",
+   "avoir besoin"
+  ],
+  "غيره": [
+   "d'autre que lui",
+   "غَيْرٌ",
+   "n",
+   "autre"
+  ],
+  "صوته": [
+   "sa voix",
+   "صَوْتٌ",
+   "n",
+   "voix"
+  ],
+  "خلفها": [
+   "derrière elle",
+   "خَلْفَ",
+   "r",
+   "derrière"
+  ],
+  "هادئا": [
+   "paisible",
+   "هَادِئٌ",
+   "a",
+   "calme"
+  ],
+  "كعادته": [
+   "comme à son habitude",
+   "عَادَةٌ",
+   "n",
+   "habitude"
+  ],
+  "اقرئي": [
+   "lis",
+   "قَرَأَ",
+   "v",
+   "lire"
+  ],
+  "شئت": [
+   "tu veux",
+   "شَاءَ",
+   "v",
+   "vouloir"
+  ],
+  "فالورقة": [
+   "car le papier",
+   "وَرَقَةٌ",
+   "n",
+   "feuille, papier"
+  ],
+  "تكذب": [
+   "ment",
+   "كَذَبَ",
+   "v",
+   "mentir"
+  ],
+  "وإن": [
+   "même si",
+   "إِنْ",
+   "c",
+   "si"
+  ],
+  "أضعف": [
+   "plus faible",
+   "أَضْعَفُ",
+   "a",
+   "plus faible"
+  ],
+  "شيء": [
+   "chose",
+   "شَيْءٌ",
+   "n",
+   "chose"
+  ],
+  "واضعا": [
+   "posant",
+   "وَاضِعٌ",
+   "a",
+   "posant"
+  ],
+  "ركبتيه": [
+   "ses genoux",
+   "رُكْبَةٌ",
+   "n",
+   "genou"
+  ],
+  "ليسكنهما": [
+   "pour les apaiser",
+   "سَكَّنَ",
+   "v",
+   "apaiser"
+  ],
+  "إنها": [
+   "c'est",
+   "إِنَّ",
+   "x",
+   "en vérité"
+  ],
+  "رعشة": [
+   "un tremblement",
+   "رِعْشَةٌ",
+   "n",
+   "tremblement"
+  ],
+  "تزيد": [
+   "augmente",
+   "زَادَ",
+   "v",
+   "augmenter"
+  ],
+  "أسمع": [
+   "j'entends",
+   "سَمِعَ",
+   "v",
+   "entendre"
+  ],
+  "الأطباء": [
+   "les médecins",
+   "طَبِيبٌ",
+   "n",
+   "médecin"
+  ],
+  "يقولون": [
+   "disent",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "السن": [
+   "l'âge",
+   "سِنٌّ",
+   "n",
+   "âge, dent"
+  ],
+  "وأقول": [
+   "et je dis",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "الساعة": [
+   "l'horloge",
+   "سَاعَةٌ",
+   "n",
+   "heure, horloge"
+  ],
+  "أحملها": [
+   "que je porte",
+   "حَمَلَ",
+   "v",
+   "porter"
+  ],
+  "يدي": [
+   "ma main",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "ساعة": [
+   "une heure",
+   "سَاعَةٌ",
+   "n",
+   "heure"
+  ],
+  "تتأخر": [
+   "est en retard",
+   "تَأَخَّرَ",
+   "v",
+   "être en retard"
+  ],
+  "حسبت": [
+   "j'ai compté",
+   "حَسَبَ",
+   "v",
+   "compter"
+  ],
+  "بقي": [
+   "reste",
+   "بَقِيَ",
+   "v",
+   "rester"
+  ],
+  "صباحات": [
+   "des matins",
+   "صَبَاحٌ",
+   "n",
+   "matin"
+  ],
+  "تصلح": [
+   "convient",
+   "صَلَحَ",
+   "v",
+   "convenir"
+  ],
+  "للكتابة": [
+   "à l'écriture",
+   "كِتَابَةٌ",
+   "n",
+   "écriture"
+  ],
+  "فوجدتها": [
+   "et je les ai trouvés",
+   "وَجَدَ",
+   "v",
+   "trouver"
+  ],
+  "تكاد": [
+   "presque",
+   "كَادَ",
+   "v",
+   "faillir"
+  ],
+  "تعد": [
+   "se comptent",
+   "عَدَّ",
+   "v",
+   "compter"
+  ],
+  "الأصابع": [
+   "les doigts",
+   "إِصْبَعٌ",
+   "n",
+   "doigt"
+  ],
+  "تستأذن": [
+   "tu demandes la permission",
+   "اسْتَأْذَنَ",
+   "v",
+   "demander la permission"
+  ],
+  "المرة": [
+   "la fois",
+   "مَرَّةٌ",
+   "n",
+   "fois"
+  ],
+  "قبلتني": [
+   "tu m'as acceptée",
+   "قَبِلَ",
+   "v",
+   "accepter"
+  ],
+  "إذن": [
+   "alors",
+   "إِذَنْ",
+   "x",
+   "alors"
+  ],
+  "رفضت": [
+   "tu as refusé",
+   "رَفَضَ",
+   "v",
+   "refuser"
+  ],
+  "ثلاثين": [
+   "trente",
+   "ثَلَاثُونَ",
+   "n",
+   "trente"
+  ],
+  "ابتسم": [
+   "il sourit",
+   "ابْتَسَمَ",
+   "v",
+   "sourire"
+  ],
+  "كمن": [
+   "comme quelqu'un qui",
+   "مَنْ",
+   "p",
+   "celui qui"
+  ],
+  "كشف": [
+   "a été découvert",
+   "كَشَفَ",
+   "v",
+   "découvrir"
+  ],
+  "سره": [
+   "son secret",
+   "سِرٌّ",
+   "n",
+   "secret"
+  ],
+  "الثلاثين": [
+   "les trente",
+   "ثَلَاثُونَ",
+   "n",
+   "trente"
+  ],
+  "جاؤوا": [
+   "sont venus",
+   "جَاءَ",
+   "v",
+   "venir"
+  ],
+  "ليتعلموا": [
+   "pour apprendre",
+   "تَعَلَّمَ",
+   "v",
+   "apprendre"
+  ],
+  "مني": [
+   "de moi",
+   "مِنْ",
+   "r",
+   "de"
+  ],
+  "وأنت": [
+   "et toi",
+   "أَنْتِ",
+   "p",
+   "toi"
+  ],
+  "جئت": [
+   "tu es venue",
+   "جَاءَ",
+   "v",
+   "venir"
+  ],
+  "لتغضبي": [
+   "pour te fâcher",
+   "غَضِبَ",
+   "v",
+   "se fâcher"
+  ],
+  "الحروف": [
+   "les lettres",
+   "حَرْفٌ",
+   "n",
+   "lettre"
+  ],
+  "ومن": [
+   "et qui",
+   "مَنْ",
+   "p",
+   "qui"
+  ],
+  "يغضب": [
+   "se fâche",
+   "غَضِبَ",
+   "v",
+   "se fâcher"
+  ],
+  "فقد": [
+   "déjà",
+   "قَدْ",
+   "x",
+   "déjà"
+  ],
+  "بدأ": [
+   "a commencé à",
+   "بَدَأَ",
+   "v",
+   "commencer"
+  ],
+  "يحبه": [
+   "l'aimer",
+   "أَحَبَّ",
+   "v",
+   "aimer"
+  ],
+  "وأشار": [
+   "et fit signe",
+   "أَشَارَ",
+   "v",
+   "faire signe"
+  ],
+  "بذقنه": [
+   "du menton",
+   "ذَقْنٌ",
+   "n",
+   "menton"
+  ],
+  "لوحة": [
+   "un panneau",
+   "لَوْحَةٌ",
+   "n",
+   "panneau"
+  ],
+  "ممددة": [
+   "étendu",
+   "مُمَدَّدٌ",
+   "a",
+   "étendu"
+  ],
+  "الطاولة": [
+   "de la table",
+   "طَاوِلَةٌ",
+   "n",
+   "table"
+  ],
+  "الكبرى": [
+   "la grande",
+   "كُبْرَى",
+   "a",
+   "grand (fém.)"
+  ],
+  "نصفها": [
+   "sa moitié",
+   "نِصْفٌ",
+   "n",
+   "moitié"
+  ],
+  "مكتوب": [
+   "écrite",
+   "مَكْتُوبٌ",
+   "a",
+   "écrit"
+  ],
+  "ونصفها": [
+   "et sa moitié",
+   "نِصْفٌ",
+   "n",
+   "moitié"
+  ],
+  "أبيض": [
+   "blanche",
+   "أَبْيَضُ",
+   "a",
+   "blanc"
+  ],
+  "وهذه": [
+   "et celui-ci",
+   "هَذِهِ",
+   "t",
+   "ce, cette"
+  ],
+  "طلبتها": [
+   "l'a demandé",
+   "طَلَبَ",
+   "v",
+   "demander"
+  ],
+  "مدرسة": [
+   "une médersa",
+   "مَدْرَسَةٌ",
+   "n",
+   "école, médersa"
+  ],
+  "مرينية": [
+   "mérinide",
+   "مَرِينِيٌّ",
+   "a",
+   "mérinide"
+  ],
+  "رممت": [
+   "a été restaurée",
+   "رَمَّمَ",
+   "v",
+   "restaurer"
+  ],
+  "وموعدها": [
+   "et son échéance",
+   "مَوْعِدٌ",
+   "n",
+   "rendez-vous, échéance"
+  ]
+ },
+ "pages": [
+  {
+   "titre": "الْفَصْلُ السَّابِعُ: الْحَاجُّ عَبْدُ السَّلَامِ",
+   "titreFr": "Chapitre 7 : Hadj Abdeslam",
+   "p": [
+    [
+     {
+      "ar": "فِي أَوَّلِ مَطَرٍ مِنَ الشِّتَاءِ، وَالْمَشْغَلُ يَفُوحُ بِرَائِحَةِ الرُّطُوبَةِ وَالْخَشَبِ، جَلَسَ الْمُعَلِّمُ قُرْبَ مِجْمَرَةٍ صَغِيرَةٍ وَهُوَ يُدَفِّئُ يَدَيْهِ كَأَنَّهُمَا أَمَانَةٌ لَا تَخُصُّهُ.",
+      "fr": "Aux premières pluies de l'hiver, tandis que l'atelier exhalait l'odeur de l'humidité et du bois, le maître s'assit près d'un petit brasero en se réchauffant les mains comme si elles étaient un dépôt qui ne lui appartenait pas."
+     },
+     {
+      "ar": "سَأَلَتْهُ كَنْزَةُ، وَقَدْ جَمَعَتْ شَجَاعَتَهَا وَنَسِيَتْ شَرْطَهُ: «مَنْ عَلَّمَكَ أَنْتَ يَا مُعَلِّمُ؟»",
+      "fr": "Kenza lui demanda, ayant rassemblé son courage et oublié sa condition : « Qui vous a enseigné, vous, maître ? »"
+     },
+     {
+      "ar": "سَكَتَ طَوِيلًا حَتَّى ظَنَّتْ أَنَّهُ سَيُعَاقِبُهَا عَلَى كَسْرِ الشَّرْطِ، ثُمَّ قَالَ: «الْحَاجُّ عَبْدُ السَّلَامِ، رَحِمَهُ اللَّهُ، كَانَ يَسْكُنُ هَذَا الْمَشْغَلَ قَبْلِي بِأَرْبَعِينَ سَنَةً.»",
+      "fr": "Il se tut longuement, au point qu'elle crut qu'il allait la punir d'avoir rompu la règle, puis il dit : « Hadj Abdeslam, que Dieu lui fasse miséricorde, habitait cet atelier quarante ans avant moi. »"
+     }
+    ],
+    [
+     {
+      "ar": "«قَضَيْتُ سَبْعَةَ أَشْهُرٍ لَا أَكْتُبُ إِلَّا الْأَلِفَ، وَكَانَ لَا يَنْظُرُ إِلَى وَرَقَتِي أَبَدًا؛ كَانَ يَنْظُرُ إِلَى كَتِفَيَّ.",
+      "fr": "« J'ai passé sept mois à n'écrire que l'alif, et il ne regardait jamais ma feuille ; il regardait mes épaules."
+     },
+     {
+      "ar": "إِذَا رَآهُمَا مَشْدُودَتَيْنِ مَزَّقَ الْوَرَقَةَ دُونَ أَنْ يَقْرَأَهَا، وَإِذَا رَآهُمَا مُسْتَرْخِيَتَيْنِ تَرَكَهَا تَبِيتُ فِي الدُّرْجِ.",
+      "fr": "S'il les voyait crispées, il déchirait la feuille sans la lire ; s'il les voyait détendues, il la laissait passer la nuit dans le tiroir."
+     },
+     {
+      "ar": "وَفِي صَبَاحِ يَوْمٍ مِنْ أَيَّامِ الرَّبِيعِ نَظَرَ إِلَى وَرَقَتِي أَخِيرًا، وَقَالَ: الْآنَ تَبْدَأُ. فَبَكَيْتُ كَطِفْلٍ.",
+      "fr": "Un matin de printemps, il regarda enfin ma feuille et dit : Maintenant tu commences. Et je pleurai comme un enfant."
+     },
+     {
+      "ar": "وَلَمْ أَفْهَمْ إِلَّا بَعْدَ عِشْرِينَ سَنَةً أَنَّهُ قَالَهَا لِكُلِّ تِلْمِيذٍ؛ فَمَا كَانَ يَقْصِدُ الْأَلِفَ، وَإِنَّمَا كَانَ يَقْصِدُ مَنْ يَكْتُبُهُ.»",
+      "fr": "Je ne compris qu'après vingt ans qu'il l'avait dit à chaque élève ; ce n'était pas l'alif qu'il visait, mais celui qui l'écrit. »"
+     },
+     {
+      "ar": "نَظَرَ إِلَى النَّارِ ثُمَّ أَضَافَ بِصَوْتٍ أَخْفَضَ: «كَانَتْ يَدُهُ لَا تَرْتَجِفُ قَطُّ، وَمَاتَ وَهُوَ يَبْرِي قَلَمًا.»",
+      "fr": "Il regarda le feu, puis ajouta d'une voix plus basse : « Sa main ne tremblait jamais, et il est mort en taillant un calame. »"
+     },
+     {
+      "ar": "لَمْ تَجْرُؤْ كَنْزَةُ عَلَى سُؤَالٍ ثَانٍ، فَاكْتَفَتْ بِأَنْ تَضَعَ كَأْسَهُ قُرْبَ مِرْفَقِهِ مِنْ غَيْرِ أَنْ تَقُولَ شَيْئًا.",
+      "fr": "Kenza n'osa pas poser une deuxième question et se contenta de placer son verre près de son coude sans rien dire."
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّامِنُ: الشَّرِيطُ",
+   "titreFr": "Chapitre 8 : La frise",
+   "p": [
+    [
+     {
+      "ar": "لَمْ يَرْوِ لَهَا الْمُعَلِّمُ الْحِكَايَةَ الثَّانِيَةَ دَفْعَةً وَاحِدَةً؛ جَاءَتْ مُفَتَّتَةً عَلَى أَسَابِيعَ، كَمَا تَتَسَاقَطُ حَبَّاتُ الْمَسْبَحَةِ.",
+      "fr": "Le maître ne lui raconta pas la seconde histoire d'un seul coup ; elle vint en miettes sur des semaines, comme tombent les grains d'un chapelet."
+     },
+     {
+      "ar": "فِي السَّنَةِ الثَّانِيَةِ وَالثَّلَاثِينَ مِنْ عُمْرِهِ جَاءَهُ وَفْدٌ مِنْ أَهْلِ مَدِينَةٍ صَغِيرَةٍ فِي الْأَطْلَسِ، يَطْلُبُونَ مِنْهُ إِفْرِيزًا يُطَوِّقُ قَاعَةَ الصَّلَاةِ فِي مَسْجِدِهِمُ الْجَدِيدِ.",
+      "fr": "À trente-deux ans, une délégation des habitants d'une petite ville de l'Atlas vint lui demander une frise qui ceindrait la salle de prière de leur mosquée neuve."
+     },
+     {
+      "ar": "كَانَ شَرِيطًا مِنَ الْخَطِّ طُولُهُ ثَمَانِيَةَ عَشَرَ مِتْرًا، تَتَوَالَى فِيهِ كَلِمَاتُ آيَةٍ كَرِيمَةٍ عَلَى أَرْضِيَّةٍ مِنَ الْجِبْسِ الْأَبْيَضِ.",
+      "fr": "C'était un bandeau d'écriture long de dix-huit mètres, où se succédaient les mots d'un noble verset sur un fond de plâtre blanc."
+     },
+     {
+      "ar": "عَمِلَ فِيهِ تِسْعَةَ أَشْهُرٍ، يَصْحُو قَبْلَ الْفَجْرِ، وَلَا يَرْفَعُ يَدَهُ حَتَّى تَغِيبَ الشَّمْسُ، وَيَنَامُ عَلَى حَصِيرٍ فِي زَاوِيَةِ الْمَسْجِدِ الْفَارِغَةِ.",
+      "fr": "Il y travailla neuf mois, s'éveillant avant l'aube, ne levant la main qu'au coucher du soleil et dormant sur une natte dans le coin vide de la mosquée."
+     }
+    ],
+    [
+     {
+      "ar": "وَفِي يَوْمِ الِافْتِتَاحِ جَاءَ الْحَاجُّ عَبْدُ السَّلَامِ مُتَّكِئًا عَلَى عُكَّازِهِ، وَصَعِدَ السُّلَّمَ الْخَشَبِيَّ دَرَجَةً دَرَجَةً، وَوَقَفَ أَمَامَ الشَّرِيطِ وَقْفَةً طَالَتْ حَتَّى خَفَقَ قَلْبُ تِلْمِيذِهِ فِي أُذُنَيْهِ.",
+      "fr": "Le jour de l'inauguration, Hadj Abdeslam vint appuyé sur sa canne, monta l'échelle de bois marche après marche et resta devant la frise si longtemps que le cœur de son élève battait dans ses oreilles."
+     },
+     {
+      "ar": "ثُمَّ مَدَّ إِصْبَعَهُ الْيَابِسَةَ وَوَضَعَهَا عَلَى حَرْفٍ وَاحِدٍ فِي وَسَطِ الْجِدَارِ: «هُنَا تَنَفَّسْتَ فِي غَيْرِ مَوْضِعِ التَّنَفُّسِ.»",
+      "fr": "Puis il tendit son doigt desséché et le posa sur une seule lettre, au milieu du mur : « Ici tu as respiré là où l'on ne respire pas. »"
+     },
+     {
+      "ar": "قَالَ الْمُعَلِّمُ إِدْرِيسُ وَهُوَ يَنْظُرُ إِلَى كَفَّيْهِ: «رَأَيْتُ الْعَيْبَ كَمَا يُرَى الْجُرْحُ فِي الْوَجْهِ، وَاسْتَأْذَنْتُهُ أَنْ أَمْحُوَ الْحَرْفَ وَأُعِيدَ كِتَابَتَهُ.»",
+      "fr": "Maître Idris dit, les yeux sur ses paumes : « Je voyais le défaut comme on voit une blessure au visage, et je lui demandai la permission d'effacer la lettre et de la récrire."
+     },
+     {
+      "ar": "فَقَالَ: دَعْهُ. كُلُّ عَمَلٍ لَا عَيْبَ فِيهِ يَقُولُ لِمَنْ يَرَاهُ إِنَّ صَاحِبَهُ نَسِيَ أَنَّهُ إِنْسَانٌ.»",
+      "fr": "Il me dit : Laisse-le. Toute œuvre sans défaut dit à qui la regarde que son auteur a oublié qu'il était un homme. »"
+     },
+     {
+      "ar": "وَرَفَعَ رَأْسَهُ نَحْوَ كَنْزَةَ: «بَعْدَ أَرْبَعِينَ سَنَةً، لَا أَرَى فِي ذَلِكَ الشَّرِيطِ سِوَاهُ، وَهُوَ الْمَوْضِعُ الَّذِي يَقِفُ عِنْدَهُ الزَّائِرُونَ.»",
+      "fr": "Et il leva la tête vers Kenza : « Quarante ans après, je ne vois plus que cela dans cette frise, et c'est l'endroit où les visiteurs s'arrêtent. »"
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ التَّاسِعُ: السَّاعَةُ فِي الْيَدِ",
+   "titreFr": "Chapitre 9 : L'horloge dans la main",
+   "p": [
+    [
+     {
+      "ar": "لَمْ تَكُنْ كَنْزَةُ غَبِيَّةً، وَقَدْ بَدَأَتْ، مَعَ اقْتِرَابِ الشِّتَاءِ مِنْ نِصْفِهِ، تَقْرَأُ مَا لَا يُقَالُ.",
+      "fr": "Kenza n'était pas sotte, et elle avait commencé, à mesure que l'hiver approchait de son milieu, à lire ce qui ne se dit pas."
+     },
+     {
+      "ar": "رَأَتْ أَنَّ الْمُعَلِّمَ لَا يَكْتُبُ بَعْدَ الظُّهْرِ إِلَّا نَادِرًا، وَأَنَّهُ يَصْنَعُ كُلَّ صَبَاحٍ طُقُوسًا صَغِيرَةً: يَلُفُّ مِعْصَمَهُ بِقِطْعَةِ قُمَاشٍ، وَيَضَعُ تَحْتَ كَفِّهِ حَجَرًا أَمْلَسَ، وَيَنْتَظِرُ أَنْ يَهْدَأَ الْعَالَمُ.",
+      "fr": "Elle vit que le maître n'écrivait qu'à de rares occasions après midi, et qu'il accomplissait chaque matin de petits rites : il enroulait son poignet dans un morceau d'étoffe, plaçait sous sa paume une pierre lisse et attendait que le monde s'apaise."
+     },
+     {
+      "ar": "وَذَاتَ ظُهْرٍ، وَهِيَ تَبْحَثُ عَنْ مِسْطَرَةٍ فِي الدُّرْجِ، وَقَعَتْ عَيْنَاهَا عَلَى وَرَقَةِ طَبِيبٍ مَطْوِيَّةٍ عَلَى نَفْسِهَا مَرَّاتٍ، وَقَرَأَتْ سَطْرًا وَاحِدًا لَمْ تَحْتَجْ إِلَى غَيْرِهِ.",
+      "fr": "Un midi, tandis qu'elle cherchait une règle dans le tiroir, ses yeux tombèrent sur une ordonnance de médecin pliée plusieurs fois sur elle-même, et elle lut une seule ligne, qui lui suffit."
+     }
+    ],
+    [
+     {
+      "ar": "جَاءَ صَوْتُهُ مِنْ خَلْفِهَا هَادِئًا كَعَادَتِهِ: «اقْرَئِي إِنْ شِئْتِ، فَالْوَرَقَةُ لَا تَكْذِبُ، وَإِنْ كَانَتْ أَضْعَفَ مِنْ أَنْ تَقُولَ كُلَّ شَيْءٍ.»",
+      "fr": "Sa voix vint de derrière elle, paisible comme à l'ordinaire : « Lis, si tu veux ; le papier ne ment pas, même s'il est trop faible pour tout dire. »"
+     },
+     {
+      "ar": "جَلَسَ وَاضِعًا يَدَيْهِ عَلَى رُكْبَتَيْهِ لِيُسَكِّنَهُمَا: «إِنَّهَا رِعْشَةٌ، وَهِيَ تَزِيدُ. أَسْمَعُ الْأَطِبَّاءَ يَقُولُونَ إِنَّهَا السِّنُّ، وَأَقُولُ إِنَّهَا السَّاعَةُ الَّتِي أَحْمِلُهَا فِي يَدِي.",
+      "fr": "Il s'assit, posant les mains sur ses genoux pour les apaiser : « C'est un tremblement, et il augmente. J'entends les médecins dire que c'est l'âge, et je dis que c'est l'horloge que je porte dans ma main."
+     },
+     {
+      "ar": "وَهِيَ سَاعَةٌ لَا تَتَأَخَّرُ. حَسَبْتُ مَا بَقِيَ لِي مِنْ صَبَاحَاتٍ تَصْلُحُ يَدِي فِيهَا لِلْكِتَابَةِ، فَوَجَدْتُهَا تَكَادُ تُعَدُّ عَلَى الْأَصَابِعِ.»",
+      "fr": "Et c'est une horloge qui n'est jamais en retard. J'ai compté les matins qui me restent où ma main convient à l'écriture, et j'ai trouvé qu'on peut presque les compter sur les doigts. »"
+     },
+     {
+      "ar": "سَأَلَتْهُ، وَلَمْ تَسْتَأْذِنْ هَذِهِ الْمَرَّةَ: «لِمَاذَا قَبِلْتَنِي أَنَا إِذَنْ بَعْدَ أَنْ رَفَضْتَ ثَلَاثِينَ؟»",
+      "fr": "Elle lui demanda, sans demander la permission cette fois : « Pourquoi m'avoir acceptée, moi, alors, après en avoir refusé trente ? »"
+     },
+     {
+      "ar": "ابْتَسَمَ كَمَنْ كُشِفَ سِرُّهُ: «لِأَنَّ الثَّلَاثِينَ جَاؤُوا لِيَتَعَلَّمُوا مِنِّي، وَأَنْتِ جِئْتِ لِتَغْضَبِي مِنَ الْحُرُوفِ؛ وَمَنْ يَغْضَبُ مِنَ الْحَرْفِ فَقَدْ بَدَأَ يُحِبُّهُ.»",
+      "fr": "Il sourit comme quelqu'un dont on a percé le secret : « Parce que les trente venaient apprendre de moi, et que toi, tu es venue te fâcher contre les lettres ; et qui se fâche contre la lettre a déjà commencé à l'aimer. »"
+     },
+     {
+      "ar": "وَأَشَارَ بِذَقْنِهِ إِلَى لَوْحَةٍ مُمَدَّدَةٍ عَلَى الطَّاوِلَةِ الْكُبْرَى، نِصْفُهَا مَكْتُوبٌ وَنِصْفُهَا أَبْيَضُ: «وَهَذِهِ طَلَبَتْهَا مِنِّي مَدْرَسَةٌ مَرِينِيَّةٌ رُمِّمَتْ، وَمَوْعِدُهَا أَوَّلُ الرَّبِيعِ.»",
+      "fr": "Et il désigna du menton un panneau étendu sur la grande table, à moitié écrit et à moitié blanc : « Celui-ci m'a été commandé par une médersa mérinide restaurée, et son échéance est le début du printemps. »"
+     }
+    ]
+   ]
+  }
+ ]
+}

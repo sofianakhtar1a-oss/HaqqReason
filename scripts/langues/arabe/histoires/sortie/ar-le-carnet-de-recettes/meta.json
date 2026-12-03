@@ -1,0 +1,132 @@
+{
+  "id": "ar-le-carnet-de-recettes",
+  "titre": "دَفْتَرُ الْوَصْفَاتِ",
+  "titreFr": "Le carnet de recettes",
+  "auteur": "HaqqReason",
+  "niveau": "B1",
+  "genre": "Famille",
+  "longue": true,
+  "resume": "À Lyon, Samir et Yasmine aident leur grand-mère Najat dans son petit restaurant libanais. À une semaine d'un grand repas pour le quartier, son vieux carnet de recettes disparaît. Pour le retrouver, les deux jeunes fouillent la cave, interrogent les voisins et découvrent l'histoire de Najat, de Beyrouth à Lyon. Qui a pris le carnet, et pourquoi ?",
+  "questions": [
+    {
+      "q": "Que doit-il se passer au restaurant dans une semaine ?",
+      "o": [
+        "Un grand déjeuner pour une association caritative",
+        "Une fête d'anniversaire pour Najat",
+        "L'ouverture d'un deuxième restaurant"
+      ],
+      "i": "Relis la première page.",
+      "e": "Dans une semaine, tout le quartier se réunira pour un grand déjeuner organisé au profit des enfants malades."
+    },
+    {
+      "q": "Qu'est-ce qui a disparu du premier tiroir ?",
+      "o": [
+        "Le vieux carnet de recettes de Najat",
+        "Les clés du restaurant",
+        "Le livre de comptes"
+      ],
+      "i": "Relis la deuxième page.",
+      "e": "Najat ouvre le tiroir où le carnet est rangé depuis quarante ans, et il n'y est plus."
+    },
+    {
+      "q": "Que trouvent Samir et Yasmine dans la valise de la cave ?",
+      "o": [
+        "Des photos, dont une de Najat jeune avec une femme blonde",
+        "Le carnet de recettes",
+        "De l'argent et des bijoux"
+      ],
+      "i": "Relis la troisième page.",
+      "e": "Dans la valise, il y a des photos en noir et blanc ; au dos de l'une d'elles est écrit : « De Colette à mon amie Najat »."
+    },
+    {
+      "q": "Que raconte Monsieur Henri sur les débuts de Najat ?",
+      "o": [
+        "Elle ne parlait pas français et personne n'entrait dans son restaurant",
+        "Elle avait tout de suite des centaines de clients",
+        "Elle travaillait dans sa boulangerie"
+      ],
+      "i": "Relis la quatrième page.",
+      "e": "Au début, Najat ne connaissait pas un mot de français, il faisait très froid et son petit restaurant restait vide."
+    },
+    {
+      "q": "Qu'avait emporté Najat de Beyrouth ?",
+      "o": [
+        "Une valise avec deux robes, du zaatar et le carnet de sa mère",
+        "Beaucoup d'argent et des meubles",
+        "Seulement des photos de famille"
+      ],
+      "i": "Relis la cinquième page.",
+      "e": "Souad raconte que Najat n'a pris qu'une valise : deux robes, un sachet de zaatar et le carnet de sa mère."
+    },
+    {
+      "q": "Qui était Colette pour Najat pendant son premier hiver ?",
+      "o": [
+        "Une voisine française qui lui apportait de la soupe et lui apprenait des mots",
+        "Une serveuse du restaurant",
+        "Une cousine arrivée de Beyrouth"
+      ],
+      "i": "Relis la sixième page.",
+      "e": "Colette frappait chaque soir à sa porte avec une assiette de soupe chaude et lui apprenait un mot de français."
+    },
+    {
+      "q": "Pourquoi Samir se sent-il coupable le vendredi ?",
+      "o": [
+        "Il craint d'avoir mis le carnet dans une caisse de livres destinée au marché aux puces",
+        "Il a cassé une assiette du restaurant",
+        "Il a oublié de fermer la porte à clé"
+      ],
+      "i": "Relis la septième page.",
+      "e": "Samir se rappelle qu'il a porté à la voiture une caisse de vieux livres fermée : le carnet s'y trouvait peut-être."
+    },
+    {
+      "q": "Quel indice Yasmine remarque-t-elle chez Monsieur Marcel ?",
+      "o": [
+        "Un cuir vert orné d'un cèdre doré",
+        "Une photo de Najat",
+        "Une clé du restaurant"
+      ],
+      "i": "Relis la huitième page.",
+      "e": "Sur la table de Marcel, Yasmine voit un cuir vert avec un cèdre doré : le même cèdre que celui du restaurant."
+    },
+    {
+      "q": "Que comprennent Samir et Yasmine à la fin du marché aux puces ?",
+      "o": [
+        "Qu'il n'y a pas de voleur : quelqu'un fait embellir le carnet en secret",
+        "Que Marcel a volé le carnet",
+        "Que le carnet est perdu pour toujours"
+      ],
+      "i": "Relis la neuvième page.",
+      "e": "Yasmine en déduit qu'une personne qui aime Najat a pris le carnet pour le lui rendre plus beau."
+    },
+    {
+      "q": "Pourquoi Colette a-t-elle pris le carnet ?",
+      "o": [
+        "Pour le faire relier et l'offrir à Najat le jour du grand déjeuner",
+        "Pour copier les recettes de Najat",
+        "Parce qu'elle voulait le vendre"
+      ],
+      "i": "Relis les pages onze et douze.",
+      "e": "Colette l'a pris avec la clé que Najat lui avait donnée, pour en faire un cadeau en l'honneur de quarante ans de travail et d'affection."
+    },
+    {
+      "q": "Que découvre Najat en ouvrant le carnet relié ?",
+      "o": [
+        "Une page nouvelle : « À Najat, qui a fait de Lyon une maison, et de moi une sœur »",
+        "Une lettre de sa mère",
+        "Une liste de clients"
+      ],
+      "i": "Relis la quinzième page.",
+      "e": "Au début du carnet, Colette a ajouté une page dédiée à Najat, en français et en arabe."
+    },
+    {
+      "q": "Que devient le carnet à la fin de l'histoire ?",
+      "o": [
+        "Le carnet de toute la famille, où Yasmine écrit une nouvelle page",
+        "Un souvenir rangé dans la cave",
+        "Un cadeau pour l'association caritative"
+      ],
+      "i": "Relis la dernière page.",
+      "e": "Najat dit que le carnet n'est plus à elle seule : Yasmine écrit la recette de la famille et la grand-mère l'appelle « notre carnet »."
+    }
+  ]
+}

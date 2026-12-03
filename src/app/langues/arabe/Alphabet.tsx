@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeft, ArrowRight, Ear, GraduationCap, Mic2, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowRight, Ear, GraduationCap, Mic2, Sparkles, Volume2 } from "lucide-react";
 import { useMemo, useState } from "react";
 import {
   carteLettre,
@@ -19,9 +19,11 @@ import {
 import { GESTES, GESTES_SIGNES } from "@/lib/langues/arabe/articulation";
 import { maitrise } from "@/lib/langues/srs";
 import { useDonnees } from "../donnees";
-import { Bouche } from "./Bouche";
+import { Bouche, useSonEtGeste } from "./Bouche";
 import { Ecouter, MotColore, SansVoixArabe } from "./outils";
-import { description, Prononciation } from "./Prononciation";
+import { ETAPES_LECTURE, etapeLecture } from "@/lib/langues/arabe/lecture";
+import { EtapeLectureVue, ParcoursLecture } from "./Lecture";
+import { description, Prononciation, syllabe } from "./Prononciation";
 import { QuizAlphabet } from "./QuizAlphabet";
 import "./arabe.css";
 
@@ -58,6 +60,9 @@ export function Alphabet({ detail, onOuvrir }: { detail: string | null; onOuvrir
   if (genre === "quiz") return <PageQuiz onOuvrir={onOuvrir} />;
   if (genre === "paires") return <PagePaires onOuvrir={onOuvrir} />;
   if (genre === "bouche") return <Explorateur onOuvrir={onOuvrir} />;
+  // Apprendre à lire : le parcours (« lire ») et chacune de ses étapes (« lire/fatha »).
+  if (genre === "lire" && id && etapeLecture(id)) return <EtapeLectureVue key={id} id={id} onOuvrir={onOuvrir} />;
+  if (genre === "lire") return <ParcoursLecture onOuvrir={onOuvrir} />;
   return <AccueilAlphabet onOuvrir={onOuvrir} />;
 }
 
@@ -87,6 +92,21 @@ function AccueilAlphabet({ onOuvrir }: { onOuvrir: Ouvrir }) {
       </header>
 
       <SansVoixArabe />
+
+      <button type="button" className="ar-lec-banniere" onClick={() => onOuvrir("lire")}>
+        <span className="ar-lec-banniere-mot" lang="ar" dir="rtl" aria-hidden="true">
+          <span data-v="a">كَ</span>
+          <span data-v="i">تِ</span>
+          <span data-v="u">بُ</span>
+        </span>
+        <span>
+          <strong>Apprendre à lire</strong>
+          <span>
+            {ETAPES_LECTURE.length} étapes, de la première syllabe à la lecture sans voyelles : les harakat, le soukoun, la chadda, le tanwīn, l&apos;article, la hamza…
+          </span>
+        </span>
+        <ArrowRight className="size-5 shrink-0" aria-hidden="true" />
+      </button>
 
       <div className="ar-raccourcis">
         <button type="button" className="ar-raccourci ar-raccourci-principal" onClick={() => onOuvrir(`etape/${suivante.id}`)}>
@@ -331,7 +351,7 @@ function FicheLettre({ lettre, onOuvrir }: { lettre: Lettre; onOuvrir: Ouvrir })
 function FicheSigne({ id, onOuvrir }: { id: string; onOuvrir: Ouvrir }) {
   const s = signeDe(id)!;
   const geste = GESTES_SIGNES[s.id];
-  const [jouer, setJouer] = useState(0);
+  const { jouer, son, prononcer } = useSonEtGeste();
   return (
     <article className="ar-fiche" aria-labelledby="titre-signe">
       <Retour onOuvrir={onOuvrir} />
@@ -358,11 +378,12 @@ function FicheSigne({ id, onOuvrir }: { id: string; onOuvrir: Ouvrir }) {
       {geste && (
         <div className="ar-prononciation">
           <div className="ar-planche">
-            <Bouche geste={geste} relache={null} jouer={jouer} titre={`La bouche pour la voyelle ${s.nomLatin}`} />
+            <Bouche geste={geste} relache={null} jouer={jouer} son={son} titre={`La bouche pour la voyelle ${s.nomLatin}`} />
           </div>
           <div className="ar-commandes">
-            <button type="button" className="bouton bouton-principal" onClick={() => setJouer((n) => n + 1)}>
-              Voir la bouche
+            <button type="button" className="bouton bouton-principal" onClick={() => prononcer(s.montre)}>
+              <Volume2 className="size-5" aria-hidden="true" />
+              Écouter et voir
             </button>
           </div>
         </div>
@@ -551,7 +572,7 @@ function PagePaires({ onOuvrir }: { onOuvrir: Ouvrir }) {
 
 function Explorateur({ onOuvrir }: { onOuvrir: Ouvrir }) {
   const [choisie, setChoisie] = useState<IdLettre>("ba");
-  const [jouer, setJouer] = useState(0);
+  const { jouer, son, prononcer } = useSonEtGeste();
   const [lent, setLent] = useState(false);
   const [noms, setNoms] = useState(true);
   const lettre = lettreDe(choisie)!;
@@ -568,11 +589,12 @@ function Explorateur({ onOuvrir }: { onOuvrir: Ouvrir }) {
       <div className="ar-explorateur-grille">
         <div>
           <div className="ar-planche ar-planche-grande">
-            <Bouche geste={geste} relache="a" jouer={jouer} lent={lent} noms={noms} titre={description(lettre, geste)} />
+            <Bouche geste={geste} relache={geste.mode === "voyelle" || geste.mode === "glisse" ? null : "a"} jouer={jouer} son={son} lent={lent} noms={noms} titre={description(lettre, geste)} />
           </div>
           <div className="ar-commandes">
-            <button type="button" className="bouton bouton-principal" onClick={() => setJouer((x) => x + 1)}>
-              Rejouer
+            <button type="button" className="bouton bouton-principal" onClick={() => prononcer(syllabe(lettre, "a"), lent)}>
+              <Volume2 className="size-5" aria-hidden="true" />
+              Écouter et voir
             </button>
             <button type="button" className="ar-bascule" aria-pressed={lent} onClick={() => setLent((v) => !v)}>
               Lentement
@@ -615,7 +637,7 @@ function Explorateur({ onOuvrir }: { onOuvrir: Ouvrir }) {
                           aria-label={l.nomLatin}
                           onClick={() => {
                             setChoisie(l.id);
-                            setJouer((x) => x + 1);
+                            prononcer(syllabe(l, "a"), lent);
                           }}
                         >
                           <span lang="ar">{l.lettre}</span>
@@ -643,7 +665,7 @@ function Explorateur({ onOuvrir }: { onOuvrir: Ouvrir }) {
                     aria-label={lettreDe(id)!.nomLatin}
                     onClick={() => {
                       setChoisie(id);
-                      setJouer((x) => x + 1);
+                      prononcer(syllabe(lettreDe(id)!, "a"), lent);
                     }}
                   >
                     <span lang="ar">{lettreDe(id)!.lettre}</span>

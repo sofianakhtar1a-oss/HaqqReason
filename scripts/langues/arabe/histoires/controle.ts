@@ -17,7 +17,7 @@ export type GloseSource = [string, string?, string?, string?];
 export type PhraseSource = { ar: string; fr: string; g?: Record<string, GloseSource> };
 export type PageSource = { titre?: string; titreFr?: string; p: PhraseSource[][] };
 export type LotSource = { debut: number; lexique?: Record<string, GloseSource>; pages: PageSource[] };
-export type Meta = { id: string; titre: string; titreFr: string; auteur: string; niveau: string; genre: string; resume: string; questions: Exercice[] };
+export type Meta = { id: string; titre: string; titreFr: string; auteur: string; niveau: string; genre: string; resume: string; questions: Exercice[]; longue?: boolean };
 
 export const MOTS_OUTILS = JSON.parse(readFileSync(`${DOSSIER}/mots-outils.json`, "utf8")) as Record<string, GloseSource>;
 
@@ -29,6 +29,16 @@ export const GABARITS: Record<string, { pages: number; min: number; max: number 
   B2: { pages: 10, min: 90, max: 204 },
   C1: { pages: 10, min: 104, max: 231 },
   C2: { pages: 10, min: 117, max: 253 },
+};
+
+/** Les histoires longues (« longue »: true dans meta.json) : plus de pages, même longueur de page. */
+export const GABARITS_LONGS: Record<string, { pages: number; min: number; max: number }> = {
+  A1: { pages: 12, min: 40, max: 105 },
+  A2: { pages: 14, min: 58, max: 138 },
+  B1: { pages: 16, min: 76, max: 176 },
+  B2: { pages: 16, min: 90, max: 204 },
+  C1: { pages: 18, min: 104, max: 231 },
+  C2: { pages: 18, min: 117, max: 253 },
 };
 
 /** La clé d'un mot arabe : sans harakat, sans tatwîl, sans ponctuation autour. */
@@ -83,6 +93,7 @@ export function controlerHistoire(id: string, fichierSeul?: string): { problemes
       const mal = motsMalVocalises(meta.titre.replace(/[.؟!،:«»]/g, " "));
       if (mal.length) p.push(`${id} : titre arabe mal vocalisé (${mal.join(", ")})`);
     }
+    if (meta.longue !== undefined && typeof meta.longue !== "boolean") p.push(`${id} : « longue » vaut true ou n'existe pas`);
     if (!Array.isArray(meta.questions) || meta.questions.length < 6 || meta.questions.length > 12) p.push(`${id} : il faut 6 à 12 questions de compréhension`);
     else
       meta.questions.forEach((q, k) => {
@@ -95,7 +106,7 @@ export function controlerHistoire(id: string, fichierSeul?: string): { problemes
   let attendu = 1;
   let mots = 0;
   let pages = 0;
-  const gabarit = meta ? GABARITS[meta.niveau] : undefined;
+  const gabarit = meta ? (meta.longue === true ? GABARITS_LONGS : GABARITS)[meta.niveau] : undefined;
   for (const f of fichiers) {
     let lot: LotSource;
     try {

@@ -42,7 +42,7 @@ export const ECONOMIE = themeAr(
 صَدَّرَ | exporter | v | B2 | ṣaddara | يُصَدِّرُ · تَصْدِيرٌ | يُصَدِّرُ الْبَلَدُ التَّمْرَ. | Le pays exporte des dattes.
 اِسْتَوْرَدَ | importer | v | B2 | istawrada | يَسْتَوْرِدُ · اِسْتِيرَادٌ | يَسْتَوْرِدُ الْبَلَدُ الْقَمْحَ. | Le pays importe du blé.
 اِسْتَثْمَرَ | investir | v | B2 | istathmara | يَسْتَثْمِرُ · اِسْتِثْمَارٌ | اِسْتَثْمَرَ التَّاجِرُ مَالَهُ فِي مَصْنَعٍ. | Le commerçant a investi son argent dans une usine.
-قَرْضٌ | prêt, emprunt | n | B2 | qarḍ | قُرُوضٌ | أَخَذَ الشَّابُّ قَرْضًا مِنَ الْمَصْرِفِ. | Le jeune homme a pris un prêt à la banque.
+قَرْضٌ | prêt, emprunt | n | B2 | qarḍ | قُرُوضٌ | أَخَذَ الشَّابُّ قَرْضًا مِنْ صَدِيقِهِ. | Le jeune homme a pris un prêt auprès de son ami.
 دَيْنٌ | dette | n | B2 | dayn | دُيُونٌ | سَدَّدَ الرَّجُلُ دَيْنَهُ. | L'homme a remboursé sa dette.
 ضَرِيبَةٌ | impôt, taxe | n | B2 | ḍarība | ضَرَائِبُ | تَفْرِضُ الدَّوْلَةُ ضَرِيبَةً عَلَى الدَّخْلِ. | L'État impose une taxe sur le revenu.
 دَخْلٌ | revenu | n | B2 | dakhl | - | دَخْلُ الْأُسْرَةِ قَلِيلٌ. | Le revenu de la famille est faible.

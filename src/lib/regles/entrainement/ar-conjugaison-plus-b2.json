@@ -1,0 +1,656 @@
+{
+  "ar-faibles-formes-derivees": [
+    {
+      "d": 1,
+      "q": "« Il a résidé » (forme IV de ق و م) se dit…",
+      "o": [
+        "أَقَامَ",
+        "قَامَ",
+        "اِسْتَقَامَ"
+      ],
+      "i": "Un hamza de coupure s'ajoute devant la racine.",
+      "e": "أَقَامَ : أَفْعَلَ. قَامَ : se lever."
+    },
+    {
+      "d": 1,
+      "q": "L'inaccompli (il) de اِخْتَارَ est…",
+      "o": [
+        "يَخْتَارُ",
+        "يَخْتَرُ",
+        "يَخْتِيرُ"
+      ],
+      "i": "L'alif long reste à l'inaccompli de la forme VIII.",
+      "e": "يَخْتَارُ."
+    },
+    {
+      "d": 1,
+      "q": "Écris « j'ai choisi » (اِخْتَارَ).",
+      "r": [
+        "اِخْتَرْتُ",
+        "اخترت"
+      ],
+      "i": "L'alif tombe devant ـتُ.",
+      "e": "اِخْتَرْتُ."
+    },
+    {
+      "d": 1,
+      "q": "Touche le verbe de forme IV défectueux.",
+      "p": "*أَعْطَى الْمُعَلِّمُ الطَّالِبَ كِتَابًا.",
+      "i": "Il finit par un alif maqṣūra.",
+      "e": "أَعْطَى : racine ع ط و."
+    },
+    {
+      "d": 1,
+      "q": "Remets les mots dans l'ordre.",
+      "m": [
+        "أَقَامَ",
+        "الْأَبُ",
+        "فِي",
+        "الْمَدِينَةِ",
+        "سَنَةً"
+      ],
+      "fin": ".",
+      "i": "Verbe, sujet, lieu, durée.",
+      "e": "أَقَامَ الْأَبُ فِي الْمَدِينَةِ سَنَةً : le père a résidé un an en ville.",
+      "alt": [
+        [
+          "الْأَبُ",
+          "أَقَامَ",
+          "فِي",
+          "الْمَدِينَةِ",
+          "سَنَةً"
+        ]
+      ]
+    },
+    {
+      "d": 2,
+      "q": "« Elle a fini » (اِنْتَهَى) se dit…",
+      "o": [
+        "اِنْتَهَتْ",
+        "اِنْتَهَاتْ",
+        "اِنْتَهَيَتْ"
+      ],
+      "i": "La lettre finale tombe devant ـتْ.",
+      "e": "اِنْتَهَتْ : اِنْتَهَ + تْ."
+    },
+    {
+      "d": 2,
+      "q": "Écris le maṣdar de أَقَامَ (le séjour).",
+      "r": [
+        "إِقَامَةٌ",
+        "إقامة",
+        "اقامة"
+      ],
+      "i": "Moule إِفْعَالٌ avec ة.",
+      "e": "إِقَامَةٌ."
+    },
+    {
+      "d": 2,
+      "q": "Corrige la phrase.",
+      "f": "أَقَامْتُ فِي الْمَدِينَةِ سَنَةً.",
+      "r": [
+        "أَقَمْتُ فِي الْمَدِينَةِ سَنَةً."
+      ],
+      "i": "Devant ـتُ, l'alif du creux tombe.",
+      "e": "أَقَمْتُ."
+    },
+    {
+      "d": 2,
+      "q": "Complète : تَمَنَّى الطَّالِبُ أَنْ ___ الدَّرْسُ.",
+      "o": [
+        "يَنْتَهِيَ",
+        "يَنْتَهِ",
+        "يَنْتَهِي"
+      ],
+      "i": "Après أَنْ, le yâ final prend une fatha.",
+      "e": "يَنْتَهِيَ : subjonctif."
+    },
+    {
+      "d": 2,
+      "q": "Touche le verbe dont les deux lettres identiques sont séparées.",
+      "p": "*أَحْبَبْتُ الْعِلْمَ وَلَمْ يُحِبَّ أَخِي الْكَسَلَ.",
+      "i": "Elles se séparent devant ـتُ.",
+      "e": "أَحْبَبْتُ : séparées. يُحِبَّ : fondues."
+    },
+    {
+      "d": 3,
+      "q": "Écris « il n'a pas donné » (أَعْطَى) avec لَمْ.",
+      "r": [
+        "لَمْ يُعْطِ",
+        "لم يعط"
+      ],
+      "i": "Le yâ final tombe à l'apocopé.",
+      "e": "لَمْ يُعْطِ."
+    },
+    {
+      "d": 3,
+      "q": "Corrige la phrase.",
+      "f": "لَمْ يَخْتَارُ الطَّالِبُ هَذَا الْكِتَابَ.",
+      "r": [
+        "لَمْ يَخْتَرِ الطَّالِبُ هَذَا الْكِتَابَ."
+      ],
+      "i": "À l'apocopé, la voyelle longue d'un creux se raccourcit.",
+      "e": "لَمْ يَخْتَرِ : l'alif tombe."
+    },
+    {
+      "d": 3,
+      "q": "Quel est le maṣdar de اِحْتَلَّ ?",
+      "o": [
+        "اِحْتِلَالٌ",
+        "إِحْلَالٌ",
+        "اِحْتِلَاءٌ"
+      ],
+      "i": "Moule اِفْتِعَالٌ.",
+      "e": "اِحْتَلَّ → اِحْتِلَالٌ. إِحْلَالٌ vient de أَحَلَّ."
+    },
+    {
+      "d": 3,
+      "q": "Quelle est la racine de اِخْتَارَ ?",
+      "o": [
+        "خ ي ر",
+        "خ و ر",
+        "خ ت ر"
+      ],
+      "i": "Le tâ est celui du moule.",
+      "e": "اِخْتَارَ vient de خَارَ (خ ي ر)."
+    },
+    {
+      "d": 3,
+      "q": "Remets les mots dans l'ordre.",
+      "m": [
+        "تَمَنَّى",
+        "الطَّالِبُ",
+        "أَنْ",
+        "يَنْتَهِيَ",
+        "الدَّرْسُ"
+      ],
+      "fin": ".",
+      "i": "Verbe, sujet, أَنْ, verbe au subjonctif, sujet.",
+      "e": "تَمَنَّى الطَّالِبُ أَنْ يَنْتَهِيَ الدَّرْسُ : l'étudiant a souhaité que le cours finisse.",
+      "alt": [
+        [
+          "الطَّالِبُ",
+          "تَمَنَّى",
+          "أَنْ",
+          "يَنْتَهِيَ",
+          "الدَّرْسُ"
+        ]
+      ]
+    }
+  ],
+  "ar-imperatif-faibles": [
+    {
+      "d": 1,
+      "q": "L'impératif (tu, m.) de بَاعَ est…",
+      "o": [
+        "بِعْ",
+        "بُعْ",
+        "بِيعْ"
+      ],
+      "i": "Calque لَمْ تَبِعْ.",
+      "e": "بِعْ : apocopé sans le préfixe."
+    },
+    {
+      "d": 1,
+      "q": "Écris l'impératif (tu, m.) de دَعَا (inviter).",
+      "r": [
+        "اُدْعُ",
+        "ادع"
+      ],
+      "i": "Calque لَمْ تَدْعُ ; ajoute l'alif de liaison.",
+      "e": "اُدْعُ."
+    },
+    {
+      "d": 1,
+      "q": "كُلْ est l'impératif de…",
+      "o": [
+        "أَكَلَ",
+        "كَالَ",
+        "كَلَّ"
+      ],
+      "i": "Un hamza initial est tombé.",
+      "e": "أَكَلَ → كُلْ."
+    },
+    {
+      "d": 1,
+      "q": "Touche l'impératif de أَخَذَ.",
+      "p": "*خُذْ كِتَابَكَ إِلَى الْمَدْرَسَةِ.",
+      "i": "Il perd son hamza.",
+      "e": "خُذْ."
+    },
+    {
+      "d": 1,
+      "q": "Remets les mots dans l'ordre.",
+      "m": [
+        "اِرْمِ",
+        "الْكُرَةَ",
+        "إِلَيَّ"
+      ],
+      "fin": "!",
+      "i": "Verbe, complément, destinataire.",
+      "e": "اِرْمِ الْكُرَةَ إِلَيَّ : lance-moi le ballon !"
+    },
+    {
+      "d": 2,
+      "q": "L'impératif (tu, m.) de رَمَى est…",
+      "o": [
+        "اِرْمِ",
+        "اُرْمِ",
+        "اِرْمُ"
+      ],
+      "i": "Calque لَمْ تَرْمِ ; la 2e radicale porte une kasra.",
+      "e": "اِرْمِ."
+    },
+    {
+      "d": 2,
+      "q": "Écris l'impératif féminin de بَاعَ.",
+      "r": [
+        "بِيعِي",
+        "بيعي"
+      ],
+      "i": "Au féminin, la voyelle longue revient.",
+      "e": "بِيعِي."
+    },
+    {
+      "d": 2,
+      "q": "Corrige la phrase.",
+      "f": "قُولْ الْحَقَّ يَا وَلَدُ.",
+      "r": [
+        "قُلِ الْحَقَّ يَا وَلَدُ."
+      ],
+      "i": "La voyelle longue du creux se raccourcit.",
+      "e": "قُلِ الْحَقَّ."
+    },
+    {
+      "d": 2,
+      "q": "L'impératif (vous, m. pl.) de قَالَ est…",
+      "o": [
+        "قُولُوا",
+        "قُلُوا",
+        "قَالُوا"
+      ],
+      "i": "Au pluriel, la voyelle longue revient.",
+      "e": "قُولُوا."
+    },
+    {
+      "d": 2,
+      "q": "Touche l'impératif du verbe sourd.",
+      "p": "*رُدَّ الْكِتَابَ وَاكْتُبْ دَرْسَكَ.",
+      "i": "Il finit par une chadda.",
+      "e": "رُدَّ : verbe sourd ر د د."
+    },
+    {
+      "d": 3,
+      "q": "L'impératif (tu, m.) de وَقَى est…",
+      "o": [
+        "قِ",
+        "وَقِ",
+        "اِوْقِ"
+      ],
+      "i": "Il ne reste qu'une lettre.",
+      "e": "قِ."
+    },
+    {
+      "d": 3,
+      "q": "Écris l'impératif féminin de وَعَى (retenir). Au masculin : عِ.",
+      "r": [
+        "عِي",
+        "عي"
+      ],
+      "i": "Ajoute le yâ du féminin.",
+      "e": "عِي."
+    },
+    {
+      "d": 3,
+      "q": "Corrige la phrase.",
+      "f": "اِأْكُلْ مِنَ الطَّعَامِ.",
+      "r": [
+        "كُلْ مِنَ الطَّعَامِ."
+      ],
+      "i": "Le hamza de أَكَلَ tombe à l'impératif.",
+      "e": "كُلْ."
+    },
+    {
+      "d": 3,
+      "q": "Les deux formes de l'impératif de رَدَّ sont…",
+      "o": [
+        "رُدَّ et اُرْدُدْ",
+        "رُدْ et اِرْدُدْ",
+        "رَدَّ et اُرْدُدْ"
+      ],
+      "i": "L'une garde la chadda, l'autre sépare les lettres.",
+      "e": "رُدَّ ou اُرْدُدْ."
+    },
+    {
+      "d": 3,
+      "q": "Remets les mots dans l'ordre.",
+      "m": [
+        "مُرْ",
+        "وَلَدَكَ",
+        "بِالْقِرَاءَةِ"
+      ],
+      "fin": ".",
+      "i": "Verbe, complément, préposition.",
+      "e": "مُرْ وَلَدَكَ بِالْقِرَاءَةِ : ordonne à ton enfant de lire."
+    }
+  ],
+  "ar-apocope-autres": [
+    {
+      "d": 1,
+      "q": "لَمَّا + apocopé veut dire…",
+      "o": [
+        "pas encore",
+        "jamais",
+        "quand"
+      ],
+      "i": "Pense à لَمَّا يَصِلْ.",
+      "e": "لَمَّا + apocopé : pas encore."
+    },
+    {
+      "d": 1,
+      "q": "Après la lâm d'ordre, le verbe est…",
+      "o": [
+        "à l'apocopé",
+        "au subjonctif",
+        "à l'indicatif"
+      ],
+      "i": "Pense à لِيَكْتُبْ.",
+      "e": "La lâm d'ordre commande l'apocopé."
+    },
+    {
+      "d": 1,
+      "q": "Écris « Qu'il écrive ! » (3e personne du masculin singulier).",
+      "r": [
+        "لِيَكْتُبْ",
+        "ليكتب",
+        "فَلْيَكْتُبْ"
+      ],
+      "i": "Lâm + يَكْتُبْ.",
+      "e": "لِيَكْتُبْ."
+    },
+    {
+      "d": 1,
+      "q": "Touche le verbe à l'apocopé qui répond à l'ordre.",
+      "p": "اِجْتَهِدْ *تَنْجَحْ.",
+      "i": "Il suit l'ordre.",
+      "e": "تَنْجَحْ est la conséquence de l'ordre."
+    },
+    {
+      "d": 1,
+      "q": "Remets les mots dans l'ordre.",
+      "m": [
+        "لَمَّا",
+        "يَصِلِ",
+        "الضُّيُوفُ",
+        "بَعْدُ"
+      ],
+      "fin": ".",
+      "i": "Particule, verbe, sujet, adverbe.",
+      "e": "لَمَّا يَصِلِ الضُّيُوفُ بَعْدُ : les invités ne sont pas encore arrivés."
+    },
+    {
+      "d": 2,
+      "q": "« Commençons donc ! » se dit…",
+      "o": [
+        "فَلْنَبْدَأْ",
+        "فَنَبْدَأُ",
+        "فَلْنَبْدَأُ"
+      ],
+      "i": "Lâm d'ordre à soukoun après فَ, puis apocopé.",
+      "e": "فَلْنَبْدَأْ."
+    },
+    {
+      "d": 2,
+      "q": "Complète : اِصْدُقْ ___ بِكَ النَّاسُ.",
+      "o": [
+        "يَثِقْ",
+        "يَثِقُ",
+        "يَثِقَ"
+      ],
+      "i": "La réponse à l'ordre est à l'apocopé.",
+      "e": "يَثِقْ."
+    },
+    {
+      "d": 2,
+      "q": "Écris « Qu'elle écrive ! » (3e personne du féminin singulier).",
+      "r": [
+        "لِتَكْتُبْ",
+        "لتكتب",
+        "فَلْتَكْتُبْ"
+      ],
+      "i": "Lâm + تَكْتُبْ.",
+      "e": "لِتَكْتُبْ."
+    },
+    {
+      "d": 2,
+      "q": "Corrige la phrase.",
+      "f": "لَمَّا يَذْهَبُونَ إِلَى الْمَدْرَسَةِ.",
+      "r": [
+        "لَمَّا يَذْهَبُوا إِلَى الْمَدْرَسَةِ."
+      ],
+      "i": "Après لَمَّا (pas encore), le nûn des cinq verbes tombe.",
+      "e": "لَمَّا يَذْهَبُوا : apocopé."
+    },
+    {
+      "d": 2,
+      "q": "لَمَّا وَصَلَ الْأَبُ veut dire…",
+      "o": [
+        "Quand le père est arrivé",
+        "Le père n'est pas encore arrivé",
+        "Que le père arrive"
+      ],
+      "i": "Regarde le temps du verbe : l'accompli.",
+      "e": "لَمَّا + accompli : quand."
+    },
+    {
+      "d": 3,
+      "q": "Écris « Qu'ils écrivent ! » (3e personne du masculin pluriel).",
+      "r": [
+        "لِيَكْتُبُوا",
+        "ليكتبوا",
+        "فَلْيَكْتُبُوا"
+      ],
+      "i": "À l'apocopé, le nûn de يَكْتُبُونَ tombe.",
+      "e": "لِيَكْتُبُوا."
+    },
+    {
+      "d": 3,
+      "q": "Corrige la phrase.",
+      "f": "لِيَذْهَبُونَ إِلَى الْمَدْرَسَةِ.",
+      "r": [
+        "لِيَذْهَبُوا إِلَى الْمَدْرَسَةِ."
+      ],
+      "i": "Après la lâm d'ordre, le nûn tombe.",
+      "e": "لِيَذْهَبُوا."
+    },
+    {
+      "d": 3,
+      "q": "Remets les mots dans l'ordre.",
+      "m": [
+        "اُدْرُسْ",
+        "كُلَّ",
+        "يَوْمٍ",
+        "تَنْجَحْ"
+      ],
+      "fin": ".",
+      "i": "Ordre, durée, réponse.",
+      "e": "اُدْرُسْ كُلَّ يَوْمٍ تَنْجَحْ : étudie chaque jour, tu réussiras."
+    },
+    {
+      "d": 3,
+      "q": "Touche la particule qui veut dire « pas encore ».",
+      "p": "لَمْ يَكْتُبِ الْوَلَدُ الدَّرْسَ وَ*لَمَّا يَقْرَأِ الْكِتَابَ.",
+      "i": "Elle a une chadda sur le mīm.",
+      "e": "لَمَّا + apocopé : pas encore."
+    },
+    {
+      "d": 3,
+      "q": "Pour « Que chacun étudie ! », on dit…",
+      "o": [
+        "لِيَدْرُسْ كُلُّ وَاحِدٍ",
+        "لِيَدْرُسُ كُلُّ وَاحِدٍ",
+        "لِيَدْرُسَ كُلُّ وَاحِدٍ"
+      ],
+      "i": "La lâm d'ordre commande l'apocopé.",
+      "e": "لِيَدْرُسْ : apocopé."
+    }
+  ],
+  "ar-deux-complements": [
+    {
+      "d": 1,
+      "q": "Quel verbe prend deux compléments à l'accusatif ?",
+      "o": [
+        "أَعْطَى",
+        "ذَهَبَ",
+        "جَلَسَ"
+      ],
+      "i": "Il faut un verbe qui donne.",
+      "e": "أَعْطَى : donner quelque chose à quelqu'un."
+    },
+    {
+      "d": 1,
+      "q": "Dans أَعْطَى الْأَبُ الْوَلَدَ كِتَابًا, « كِتَابًا » est…",
+      "o": [
+        "le 2e complément : la chose donnée",
+        "le sujet",
+        "le 1er complément : celui qui reçoit"
+      ],
+      "i": "Qui reçoit ? Qu'est-ce qu'on donne ?",
+      "e": "كِتَابًا est la chose donnée."
+    },
+    {
+      "d": 1,
+      "q": "Écris « il nous a enseigné » (عَلَّمَ + nous).",
+      "r": [
+        "عَلَّمَنَا",
+        "علمنا"
+      ],
+      "i": "Le pronom « nous » s'attache au verbe.",
+      "e": "عَلَّمَنَا."
+    },
+    {
+      "d": 1,
+      "q": "Touche le 1er complément (celui qui reçoit).",
+      "p": "مَنَحَ الْمُدِيرُ *الطَّالِبَ جَائِزَةً.",
+      "i": "Ce n'est pas le prix.",
+      "e": "الطَّالِبَ reçoit le prix."
+    },
+    {
+      "d": 1,
+      "q": "Remets les mots dans l'ordre.",
+      "m": [
+        "أَعْطَى",
+        "الْأَبُ",
+        "الْوَلَدَ",
+        "كِتَابًا"
+      ],
+      "fin": ".",
+      "i": "Verbe, sujet, celui qui reçoit, la chose donnée.",
+      "e": "أَعْطَى الْأَبُ الْوَلَدَ كِتَابًا : le père a donné un livre à l'enfant."
+    },
+    {
+      "d": 2,
+      "q": "Complète : عَلَّمَ الْمُعَلِّمُ ___ الْقِرَاءَةَ.",
+      "o": [
+        "الطُّلَّابَ",
+        "الطُّلَّابُ",
+        "الطُّلَّابِ"
+      ],
+      "i": "Complément direct.",
+      "e": "الطُّلَّابَ : accusatif."
+    },
+    {
+      "d": 2,
+      "q": "أَلْبَسَتِ الْأُمُّ الطِّفْلَ مِعْطَفًا : qui porte le manteau ?",
+      "o": [
+        "L'enfant",
+        "La mère",
+        "Personne"
+      ],
+      "i": "Le manteau est le 2e complément.",
+      "e": "La mère fait porter le manteau à l'enfant."
+    },
+    {
+      "d": 2,
+      "q": "Écris le verbe « il t'a donné » (أَعْطَى + toi, masculin).",
+      "r": [
+        "أَعْطَاكَ",
+        "اعطاك"
+      ],
+      "i": "Le pronom « toi » s'attache au verbe.",
+      "e": "أَعْطَاكَ."
+    },
+    {
+      "d": 2,
+      "q": "Corrige la phrase.",
+      "f": "عَلَّمَ أَبِي أَنَا الصَّبْرَ.",
+      "r": [
+        "عَلَّمَنِي أَبِي الصَّبْرَ."
+      ],
+      "i": "Le pronom complément s'attache au verbe.",
+      "e": "عَلَّمَنِي أَبِي الصَّبْرَ."
+    },
+    {
+      "d": 2,
+      "q": "Touche le 2e complément (la chose remise).",
+      "p": "أَلْبَسَتِ الْأُمُّ الطِّفْلَ *مِعْطَفًا.",
+      "i": "Ce n'est pas la personne.",
+      "e": "مِعْطَفًا."
+    },
+    {
+      "d": 3,
+      "q": "Dans سَمَّى الْأَبُ اِبْنَهُ مُحَمَّدًا, pourquoi مُحَمَّدًا est-il à l'accusatif ?",
+      "o": [
+        "C'est le 2e complément du verbe",
+        "Il est sujet",
+        "Il suit une préposition"
+      ],
+      "i": "Il n'y a aucune préposition.",
+      "e": "Les deux compléments de سَمَّى sont à l'accusatif."
+    },
+    {
+      "d": 3,
+      "q": "Écris « Elle nous a enseigné l'arabe » (sujet sous-entendu).",
+      "r": [
+        "عَلَّمَتْنَا الْعَرَبِيَّةَ",
+        "علمتنا العربية"
+      ],
+      "i": "Verbe à la 3e personne du féminin, avec « nous ».",
+      "e": "عَلَّمَتْنَا الْعَرَبِيَّةَ."
+    },
+    {
+      "d": 3,
+      "q": "Remets les mots dans l'ordre.",
+      "m": [
+        "أَلْبَسَتِ",
+        "الْأُمُّ",
+        "الطِّفْلَ",
+        "مِعْطَفًا"
+      ],
+      "fin": ".",
+      "i": "Verbe, sujet, premier complément, second complément.",
+      "e": "أَلْبَسَتِ الْأُمُّ الطِّفْلَ مِعْطَفًا : la mère a fait porter un manteau à l'enfant."
+    },
+    {
+      "d": 3,
+      "q": "Quelle phrase est correcte ?",
+      "o": [
+        "سَمَّى الْأَبُ اِبْنَهُ مُحَمَّدًا",
+        "سَمَّى الْأَبُ اِبْنُهُ مُحَمَّدًا",
+        "سَمَّى الْأَبَ اِبْنَهُ مُحَمَّدًا"
+      ],
+      "i": "Un seul sujet, au nominatif.",
+      "e": "الْأَبُ est le sujet ; اِبْنَهُ et مُحَمَّدًا sont les compléments."
+    },
+    {
+      "d": 3,
+      "q": "Corrige la phrase.",
+      "f": "عَلَّمَ الْمُعَلِّمُ الطُّلَّابَ فِي الْقِرَاءَةَ.",
+      "r": [
+        "عَلَّمَ الْمُعَلِّمُ الطُّلَّابَ الْقِرَاءَةَ."
+      ],
+      "i": "Pas de préposition après عَلَّمَ.",
+      "e": "عَلَّمَ prend deux compléments directs."
+    }
+  ]
+}

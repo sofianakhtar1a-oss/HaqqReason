@@ -1,0 +1,718 @@
+{
+  "id": "tx-b2-le-sommeil-et-la-sante",
+  "niveau": "B2",
+  "titre": "النَّوْمُ وَالصِّحَّةُ",
+  "titreFr": "Le sommeil et la santé",
+  "phrases": [
+    {
+      "ar": "يَحْتَاجُ الْإِنْسَانُ الْبَالِغُ إِلَى سَبْعِ سَاعَاتٍ مِنَ النَّوْمِ عَلَى الْأَقَلِّ كُلَّ لَيْلَةٍ.",
+      "fr": "L'adulte a besoin d'au moins sept heures de sommeil chaque nuit.",
+      "mots": [
+        {
+          "ar": "يَحْتَاجُ",
+          "fr": "a besoin",
+          "role": "verbe",
+          "racine": "حوج",
+          "note": "forme VIII ; se construit avec إِلَى"
+        },
+        {
+          "ar": "الْإِنْسَانُ",
+          "fr": "l'être humain",
+          "role": "fa3il",
+          "racine": "أنس",
+          "note": "sujet, nominatif"
+        },
+        {
+          "ar": "الْبَالِغُ",
+          "fr": "adulte",
+          "role": "na3t",
+          "racine": "بلغ",
+          "note": "participe actif, nominatif défini"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "سَبْعِ",
+          "fr": "sept",
+          "role": "majrour",
+          "racine": "سبع",
+          "note": "génitif ; premier terme d'annexion"
+        },
+        {
+          "ar": "سَاعَاتٍ",
+          "fr": "heures",
+          "role": "moudaf-ilayh",
+          "racine": "سوع",
+          "note": "pluriel féminin sain, génitif (kasra + tanwîn)"
+        },
+        {
+          "ar": "مِنَ",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "النَّوْمِ",
+          "fr": "sommeil",
+          "role": "majrour",
+          "racine": "نوم",
+          "note": "génitif"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "sur",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْأَقَلِّ",
+          "fr": "le moins",
+          "role": "majrour",
+          "racine": "قلل",
+          "note": "عَلَى الْأَقَلِّ = au moins"
+        },
+        {
+          "ar": "كُلَّ",
+          "fr": "chaque",
+          "role": "zarf",
+          "racine": "كلل",
+          "note": "accusatif de temps"
+        },
+        {
+          "ar": "لَيْلَةٍ",
+          "fr": "nuit",
+          "role": "moudaf-ilayh",
+          "racine": "ليل",
+          "note": "génitif indéfini"
+        }
+      ],
+      "remarque": "Avec un nom féminin (سَاعَةٌ), le nombre de 3 à 10 s'écrit sans tā' marbūṭa (سَبْعُ) ; le nom compté est au pluriel, au génitif."
+    },
+    {
+      "ar": "أَثْنَاءَ النَّوْمِ يُرِيحُ الْجِسْمُ عَضَلَاتِهِ وَيُرَتِّبُ الدِّمَاغُ مَا تَعَلَّمَهُ فِي النَّهَارِ.",
+      "fr": "Pendant le sommeil, le corps repose ses muscles et le cerveau range ce qu'il a appris dans la journée.",
+      "mots": [
+        {
+          "ar": "أَثْنَاءَ",
+          "fr": "pendant",
+          "role": "zarf",
+          "racine": "ثني",
+          "note": "accusatif ; annexé au nom suivant"
+        },
+        {
+          "ar": "النَّوْمِ",
+          "fr": "le sommeil",
+          "role": "moudaf-ilayh",
+          "racine": "نوم",
+          "note": "génitif"
+        },
+        {
+          "ar": "يُرِيحُ",
+          "fr": "repose",
+          "role": "verbe",
+          "racine": "روح",
+          "note": "forme IV ; verbe creux"
+        },
+        {
+          "ar": "الْجِسْمُ",
+          "fr": "le corps",
+          "role": "fa3il",
+          "racine": "جسم",
+          "note": "sujet, nominatif"
+        },
+        {
+          "ar": "عَضَلَاتِهِ",
+          "fr": "ses muscles",
+          "role": "maf3oul",
+          "racine": "عضل",
+          "note": "accusatif pluriel féminin sain (kasra)"
+        },
+        {
+          "ar": "وَيُرَتِّبُ",
+          "fr": "et range",
+          "role": "verbe",
+          "racine": "رتب",
+          "note": "forme II"
+        },
+        {
+          "ar": "الدِّمَاغُ",
+          "fr": "le cerveau",
+          "role": "fa3il",
+          "racine": "دمغ",
+          "note": "sujet, nominatif"
+        },
+        {
+          "ar": "مَا",
+          "fr": "ce que",
+          "role": "ism-mawsoul",
+          "racine": "",
+          "note": "relatif sans antécédent ; objet de يُرَتِّبُ"
+        },
+        {
+          "ar": "تَعَلَّمَهُ",
+          "fr": "il a appris",
+          "role": "verbe",
+          "racine": "علم",
+          "note": "forme V ; ـهُ reprend مَا"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "النَّهَارِ",
+          "fr": "la journée",
+          "role": "majrour",
+          "racine": "نهر",
+          "note": "génitif"
+        }
+      ],
+      "remarque": "مَا تَعَلَّمَهُ : le relatif مَا (« ce que ») est suivi d'un verbe dont ـهُ reprend l'objet."
+    },
+    {
+      "ar": "وَمَنْ لَا يَنَامُ كَفَايَةً يَشْعُرُ بِالتَّعَبِ وَيَضْعُفُ تَرْكِيزُهُ فِي الدِّرَاسَةِ وَالْعَمَلِ.",
+      "fr": "Celui qui ne dort pas assez ressent la fatigue et sa concentration faiblit dans les études et le travail.",
+      "mots": [
+        {
+          "ar": "وَمَنْ",
+          "fr": "et celui qui",
+          "role": "ism-mawsoul",
+          "racine": "",
+          "note": "relatif pour les personnes ; sujet de la phrase"
+        },
+        {
+          "ar": "لَا",
+          "fr": "ne ... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation"
+        },
+        {
+          "ar": "يَنَامُ",
+          "fr": "dort",
+          "role": "verbe",
+          "racine": "نوم",
+          "note": "inaccompli ; verbe creux"
+        },
+        {
+          "ar": "كَفَايَةً",
+          "fr": "assez",
+          "role": "autre",
+          "racine": "كفي",
+          "note": "accusatif adverbial"
+        },
+        {
+          "ar": "يَشْعُرُ",
+          "fr": "ressent",
+          "role": "verbe",
+          "racine": "شعر",
+          "note": "prédicat de مَنْ"
+        },
+        {
+          "ar": "بِالتَّعَبِ",
+          "fr": "la fatigue",
+          "role": "majrour",
+          "racine": "تعب",
+          "note": "بِ + génitif"
+        },
+        {
+          "ar": "وَيَضْعُفُ",
+          "fr": "et faiblit",
+          "role": "verbe",
+          "racine": "ضعف",
+          "note": "inaccompli, ـُ"
+        },
+        {
+          "ar": "تَرْكِيزُهُ",
+          "fr": "sa concentration",
+          "role": "fa3il",
+          "racine": "ركز",
+          "note": "maṣdar de la forme II, nominatif"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الدِّرَاسَةِ",
+          "fr": "les études",
+          "role": "majrour",
+          "racine": "درس",
+          "note": "génitif"
+        },
+        {
+          "ar": "وَالْعَمَلِ",
+          "fr": "et le travail",
+          "role": "majrour",
+          "racine": "عمل",
+          "note": "coordonné, génitif"
+        }
+      ],
+      "remarque": "مَنْ + phrase verbale : « celui qui » ; la phrase qui suit (لَا يَنَامُ) le décrit, puis يَشْعُرُ est son prédicat."
+    },
+    {
+      "ar": "وَقَدْ أَثْبَتَتِ الدِّرَاسَاتُ أَنَّ قِلَّةَ النَّوْمِ تُضْعِفُ الْمَنَاعَةَ وَتَزِيدُ خَطَرَ الْأَمْرَاضِ.",
+      "fr": "Les études ont prouvé que le manque de sommeil affaiblit l'immunité et augmente le risque de maladies.",
+      "mots": [
+        {
+          "ar": "وَقَدْ",
+          "fr": "et déjà",
+          "role": "harf",
+          "racine": "",
+          "note": "قَدْ + accompli : certitude"
+        },
+        {
+          "ar": "أَثْبَتَتِ",
+          "fr": "ont prouvé",
+          "role": "verbe",
+          "racine": "ثبت",
+          "note": "forme IV ; kasra sur la dernière lettre devant ال"
+        },
+        {
+          "ar": "الدِّرَاسَاتُ",
+          "fr": "les études",
+          "role": "fa3il",
+          "racine": "درس",
+          "note": "sujet, nominatif"
+        },
+        {
+          "ar": "أَنَّ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "met le sujet à l'accusatif"
+        },
+        {
+          "ar": "قِلَّةَ",
+          "fr": "le manque de",
+          "role": "ism-inna",
+          "racine": "قلل",
+          "note": "accusatif ; premier terme d'annexion"
+        },
+        {
+          "ar": "النَّوْمِ",
+          "fr": "sommeil",
+          "role": "moudaf-ilayh",
+          "racine": "نوم",
+          "note": "génitif"
+        },
+        {
+          "ar": "تُضْعِفُ",
+          "fr": "affaiblit",
+          "role": "khabar-inna",
+          "racine": "ضعف",
+          "note": "forme IV"
+        },
+        {
+          "ar": "الْمَنَاعَةَ",
+          "fr": "l'immunité",
+          "role": "maf3oul",
+          "racine": "منع",
+          "note": "accusatif"
+        },
+        {
+          "ar": "وَتَزِيدُ",
+          "fr": "et augmente",
+          "role": "khabar-inna",
+          "racine": "زيد",
+          "note": "inaccompli ; verbe creux"
+        },
+        {
+          "ar": "خَطَرَ",
+          "fr": "le risque de",
+          "role": "maf3oul",
+          "racine": "خطر",
+          "note": "accusatif"
+        },
+        {
+          "ar": "الْأَمْرَاضِ",
+          "fr": "maladies",
+          "role": "moudaf-ilayh",
+          "racine": "مرض",
+          "note": "génitif ; pluriel de مَرَضٌ"
+        }
+      ],
+      "remarque": "أَنَّ + nom à l'accusatif : قِلَّةَ est le sujet de أَنَّ, ses deux prédicats sont des phrases verbales."
+    },
+    {
+      "ar": "لِذَلِكَ يَنْصَحُ الْأَطِبَّاءُ بِالنَّوْمِ مُبَكِّرًا وَبِإِطْفَاءِ الْهَاتِفِ قَبْلَ النَّوْمِ بِسَاعَةٍ.",
+      "fr": "C'est pourquoi les médecins conseillent de dormir tôt et d'éteindre le téléphone une heure avant de dormir.",
+      "mots": [
+        {
+          "ar": "لِذَلِكَ",
+          "fr": "c'est pourquoi",
+          "role": "ism-ishara",
+          "racine": "",
+          "note": "لِ + ذَلِكَ (cela)"
+        },
+        {
+          "ar": "يَنْصَحُ",
+          "fr": "conseillent",
+          "role": "verbe",
+          "racine": "نصح",
+          "note": "inaccompli"
+        },
+        {
+          "ar": "الْأَطِبَّاءُ",
+          "fr": "les médecins",
+          "role": "fa3il",
+          "racine": "طبب",
+          "note": "sujet, nominatif ; pluriel de طَبِيبٌ"
+        },
+        {
+          "ar": "بِالنَّوْمِ",
+          "fr": "de dormir",
+          "role": "majrour",
+          "racine": "نوم",
+          "note": "بِ + maṣdar au génitif"
+        },
+        {
+          "ar": "مُبَكِّرًا",
+          "fr": "tôt",
+          "role": "hal",
+          "racine": "بكر",
+          "note": "participe actif de la forme II, accusatif"
+        },
+        {
+          "ar": "وَبِإِطْفَاءِ",
+          "fr": "et d'éteindre",
+          "role": "majrour",
+          "racine": "طفأ",
+          "note": "maṣdar de la forme IV, génitif"
+        },
+        {
+          "ar": "الْهَاتِفِ",
+          "fr": "le téléphone",
+          "role": "moudaf-ilayh",
+          "racine": "هتف",
+          "note": "génitif"
+        },
+        {
+          "ar": "قَبْلَ",
+          "fr": "avant",
+          "role": "zarf",
+          "racine": "قبل",
+          "note": "accusatif ; annexé au nom suivant"
+        },
+        {
+          "ar": "النَّوْمِ",
+          "fr": "le sommeil",
+          "role": "moudaf-ilayh",
+          "racine": "نوم",
+          "note": "génitif"
+        },
+        {
+          "ar": "بِسَاعَةٍ",
+          "fr": "d'une heure",
+          "role": "majrour",
+          "racine": "سوع",
+          "note": "بِ indique la mesure : « une heure avant »"
+        }
+      ],
+      "remarque": "مُبَكِّرًا décrit l'état de celui qui dort : complément d'état (ḥāl), à l'accusatif."
+    },
+    {
+      "ar": "وَيُفَضَّلُ أَنْ تَكُونَ الْغُرْفَةُ هَادِئَةً وَمُظْلِمَةً وَبَارِدَةً قَلِيلًا.",
+      "fr": "Il est préférable que la chambre soit calme, sombre et un peu fraîche.",
+      "mots": [
+        {
+          "ar": "وَيُفَضَّلُ",
+          "fr": "et il est préférable",
+          "role": "verbe",
+          "racine": "فضل",
+          "note": "passif de la forme II"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction + subjonctif"
+        },
+        {
+          "ar": "تَكُونَ",
+          "fr": "soit",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "subjonctif (ـَ)"
+        },
+        {
+          "ar": "الْغُرْفَةُ",
+          "fr": "la chambre",
+          "role": "ism-kana",
+          "racine": "غرف",
+          "note": "sujet de تَكُونَ, nominatif"
+        },
+        {
+          "ar": "هَادِئَةً",
+          "fr": "calme",
+          "role": "khabar-kana",
+          "racine": "هدأ",
+          "note": "prédicat, accusatif"
+        },
+        {
+          "ar": "وَمُظْلِمَةً",
+          "fr": "et sombre",
+          "role": "khabar-kana",
+          "racine": "ظلم",
+          "note": "participe actif de la forme IV, accusatif"
+        },
+        {
+          "ar": "وَبَارِدَةً",
+          "fr": "et fraîche",
+          "role": "khabar-kana",
+          "racine": "برد",
+          "note": "accusatif"
+        },
+        {
+          "ar": "قَلِيلًا",
+          "fr": "un peu",
+          "role": "autre",
+          "racine": "قلل",
+          "note": "adverbe, accusatif"
+        }
+      ],
+      "remarque": "يُفَضَّلُ est un passif sans sujet explicite ; أَنْ تَكُونَ + subjonctif donne le contenu de ce qui est préférable."
+    },
+    {
+      "ar": "وَمِنَ الْمُفِيدِ أَيْضًا أَنْ نَمْشِيَ قَلِيلًا بَعْدَ الْعَشَاءِ وَأَلَّا نَشْرَبَ الشَّايَ لَيْلًا.",
+      "fr": "Il est aussi utile de marcher un peu après le dîner et de ne pas boire de thé la nuit.",
+      "mots": [
+        {
+          "ar": "وَمِنَ",
+          "fr": "et parmi",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْمُفِيدِ",
+          "fr": "l'utile",
+          "role": "majrour",
+          "racine": "فيد",
+          "note": "participe actif de la forme IV, génitif"
+        },
+        {
+          "ar": "أَيْضًا",
+          "fr": "aussi",
+          "role": "autre",
+          "racine": "أيض",
+          "note": "adverbe invariable"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction + subjonctif"
+        },
+        {
+          "ar": "نَمْشِيَ",
+          "fr": "marcher",
+          "role": "verbe",
+          "racine": "مشي",
+          "note": "subjonctif (ـَ) ; verbe défectueux"
+        },
+        {
+          "ar": "قَلِيلًا",
+          "fr": "un peu",
+          "role": "autre",
+          "racine": "قلل",
+          "note": "adverbe, accusatif"
+        },
+        {
+          "ar": "بَعْدَ",
+          "fr": "après",
+          "role": "zarf",
+          "racine": "بعد",
+          "note": "accusatif ; annexé au nom suivant"
+        },
+        {
+          "ar": "الْعَشَاءِ",
+          "fr": "le dîner",
+          "role": "moudaf-ilayh",
+          "racine": "عشو",
+          "note": "génitif"
+        },
+        {
+          "ar": "وَأَلَّا",
+          "fr": "et de ne pas",
+          "role": "harf",
+          "racine": "",
+          "note": "أَنْ + لَا"
+        },
+        {
+          "ar": "نَشْرَبَ",
+          "fr": "boire",
+          "role": "verbe",
+          "racine": "شرب",
+          "note": "subjonctif (ـَ)"
+        },
+        {
+          "ar": "الشَّايَ",
+          "fr": "le thé",
+          "role": "maf3oul",
+          "racine": "",
+          "note": "mot emprunté ; accusatif"
+        },
+        {
+          "ar": "لَيْلًا",
+          "fr": "la nuit",
+          "role": "zarf",
+          "racine": "ليل",
+          "note": "accusatif de temps (adverbe)"
+        }
+      ],
+      "remarque": "وَأَلَّا = وَ + أَنْ + لَا : la négation se joint à أَنْ et le verbe reste au subjonctif (نَشْرَبَ)."
+    },
+    {
+      "ar": "فَالنَّوْمُ الْجَيِّدُ لَيْسَ تَرَفًا بَلْ حَاجَةٌ أَسَاسِيَّةٌ لِجِسْمٍ سَلِيمٍ وَعَقْلٍ قَوِيٍّ.",
+      "fr": "Un bon sommeil n'est pas un luxe mais un besoin fondamental pour un corps sain et un esprit fort.",
+      "mots": [
+        {
+          "ar": "فَالنَّوْمُ",
+          "fr": "car le sommeil",
+          "role": "mubtada",
+          "racine": "نوم",
+          "note": "sujet, nominatif"
+        },
+        {
+          "ar": "الْجَيِّدُ",
+          "fr": "bon",
+          "role": "na3t",
+          "racine": "جود",
+          "note": "nominatif défini"
+        },
+        {
+          "ar": "لَيْسَ",
+          "fr": "n'est pas",
+          "role": "verbe",
+          "racine": "ليس",
+          "note": "verbe de négation, sœur de كَانَ ; sujet caché"
+        },
+        {
+          "ar": "تَرَفًا",
+          "fr": "un luxe",
+          "role": "khabar-kana",
+          "racine": "ترف",
+          "note": "prédicat de لَيْسَ, accusatif"
+        },
+        {
+          "ar": "بَلْ",
+          "fr": "mais",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction de rectification"
+        },
+        {
+          "ar": "حَاجَةٌ",
+          "fr": "un besoin",
+          "role": "khabar",
+          "racine": "حوج",
+          "note": "nominatif : sujet sous-entendu هُوَ"
+        },
+        {
+          "ar": "أَسَاسِيَّةٌ",
+          "fr": "fondamental",
+          "role": "na3t",
+          "racine": "أسس",
+          "note": "adjectif relatif, féminin nominatif"
+        },
+        {
+          "ar": "لِجِسْمٍ",
+          "fr": "pour un corps",
+          "role": "majrour",
+          "racine": "جسم",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "سَلِيمٍ",
+          "fr": "sain",
+          "role": "na3t",
+          "racine": "سلم",
+          "note": "génitif"
+        },
+        {
+          "ar": "وَعَقْلٍ",
+          "fr": "et un esprit",
+          "role": "majrour",
+          "racine": "عقل",
+          "note": "coordonné, génitif"
+        },
+        {
+          "ar": "قَوِيٍّ",
+          "fr": "fort",
+          "role": "na3t",
+          "racine": "قوي",
+          "note": "génitif"
+        }
+      ],
+      "remarque": "لَيْسَ تَرَفًا بَلْ حَاجَةٌ : après لَيْسَ, le prédicat est à l'accusatif (تَرَفًا) ; après بَلْ, حَاجَةٌ reprend le nominatif."
+    }
+  ],
+  "questions": [
+    {
+      "q": "كَمْ سَاعَةً يَحْتَاجُ الْبَالِغُ لِلنَّوْمِ عَلَى الْأَقَلِّ؟",
+      "o": [
+        "سَبْعَ سَاعَاتٍ",
+        "ثَلَاثَ سَاعَاتٍ",
+        "عَشْرَ سَاعَاتٍ"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "L'adulte a besoin d'au moins sept heures (سَبْعِ سَاعَاتٍ)."
+    },
+    {
+      "q": "مَاذَا يَفْعَلُ الدِّمَاغُ أَثْنَاءَ النَّوْمِ؟",
+      "o": [
+        "يُرَتِّبُ مَا تَعَلَّمَهُ فِي النَّهَارِ",
+        "يَتَوَقَّفُ عَنِ الْعَمَلِ تَمَامًا",
+        "يَنْسَى كُلَّ شَيْءٍ"
+      ],
+      "i": "Regarde la deuxième phrase.",
+      "e": "Le cerveau range ce qu'il a appris dans la journée."
+    },
+    {
+      "q": "مَاذَا تُسَبِّبُ قِلَّةُ النَّوْمِ؟",
+      "o": [
+        "ضَعْفَ الْمَنَاعَةِ",
+        "زِيَادَةَ الطُّولِ",
+        "تَحْسِينَ الذَّاكِرَةِ"
+      ],
+      "i": "Lis la quatrième phrase.",
+      "e": "Le manque de sommeil affaiblit l'immunité (تُضْعِفُ الْمَنَاعَةَ)."
+    },
+    {
+      "q": "مَاذَا يَنْصَحُ الْأَطِبَّاءُ قَبْلَ النَّوْمِ؟",
+      "o": [
+        "أَنْ نُطْفِئَ الْهَاتِفَ",
+        "أَنْ نَشْرَبَ الشَّايَ",
+        "أَنْ نَلْعَبَ بِالْهَاتِفِ"
+      ],
+      "i": "Cherche بِإِطْفَاءِ الْهَاتِفِ.",
+      "e": "Les médecins conseillent d'éteindre le téléphone une heure avant de dormir."
+    },
+    {
+      "q": "كَيْفَ تَكُونُ الْغُرْفَةُ الْمُفَضَّلَةُ لِلنَّوْمِ؟",
+      "o": [
+        "هَادِئَةً وَمُظْلِمَةً",
+        "مُضِيئَةً وَدَافِئَةً",
+        "مُزْدَحِمَةً وَصَاخِبَةً"
+      ],
+      "i": "Relis la sixième phrase.",
+      "e": "La chambre idéale est calme, sombre et un peu fraîche."
+    }
+  ]
+}

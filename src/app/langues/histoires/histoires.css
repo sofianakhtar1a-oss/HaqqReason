@@ -342,6 +342,14 @@
   font-weight: 600;
   color: var(--encre-douce);
 }
+/* Une histoire longue : plus de chapitres, la même longueur de page. */
+.hs-carte-longue {
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--hs-c, var(--azur)) 14%, transparent);
+  font-weight: 700;
+  color: var(--hs-c, var(--azur));
+}
 .hs-pdf-titre {
   margin-top: 0.5rem;
 }

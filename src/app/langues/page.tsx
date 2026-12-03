@@ -13,12 +13,12 @@ import "./portes.css";
 import "@fontsource-variable/literata/opsz.css";
 
 /*
- * L'entrée du Truchement : on choisit sa langue. L'anglais garde tout ce qu'il avait (à /langues/anglais) ;
+ * L'entrée du Polyglotte (autrefois Le Truchement) : on choisit sa langue. L'anglais garde tout ce qu'il avait (à /langues/anglais) ;
  * l'arabe a sa propre maison (à /langues/arabe), avec l'alphabet et la prononciation en plus.
  */
 
 export const metadata: Metadata = {
-  title: "Le Truchement — apprendre les langues",
+  title: "Le Polyglotte — apprendre les langues",
   description: "Apprendre l'anglais ou l'arabe depuis le français : vocabulaire révisé au bon moment, dictées, histoires, conjugaison, grammaire ; pour l'arabe, l'alphabet et la prononciation de chaque lettre.",
 };
 
@@ -31,7 +31,7 @@ export default async function ChoixDeLaLangue() {
       <header className="lg-tete sans-impression">
         <Logo />
         <span className="lg-tete-titre" aria-hidden="true">
-          Le Truchement
+          Le Polyglotte
         </span>
         <span className="flex-1" />
         <BoutonTheme />

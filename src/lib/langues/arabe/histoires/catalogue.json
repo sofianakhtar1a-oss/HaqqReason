@@ -1,5 +1,20 @@
 [
  {
+  "id": "ar-la-bouteille-a-la-mer",
+  "titre": "زُجَاجَةٌ فِي الْبَحْرِ",
+  "titreFr": "La bouteille à la mer",
+  "auteur": "HaqqReason",
+  "niveau": "A1",
+  "genre": "Aventure",
+  "resume": "Après une tempête, Adam, dix ans, trouve sur la plage d'Essaouira une bouteille avec un message en arabe écrit par une fille de Bretagne. Il répond, et les lettres traversent la mer. Mais se verront-ils un jour ?",
+  "pages": 12,
+  "mots": 610,
+  "minutes": 17,
+  "chapitres": 12,
+  "longue": true,
+  "version": "47dc52ec72"
+ },
+ {
   "id": "ar-le-chat-de-la-bibliotheque",
   "titre": "قِطُّ الْمَكْتَبَةِ",
   "titreFr": "Le chat de la bibliothèque",
@@ -14,6 +29,21 @@
   "version": "42f175bcc4"
  },
  {
+  "id": "ar-le-jardin-sur-le-toit",
+  "titre": "حَدِيقَةٌ عَلَى السَّطْحِ",
+  "titreFr": "Le jardin sur le toit",
+  "auteur": "HaqqReason",
+  "niveau": "A1",
+  "genre": "Tranche de vie",
+  "resume": "Nour, huit ans, rêve d'un jardin sur le toit de son immeuble, à Amman. Avec sa grand-mère, elle plante, arrose et attend. Mais un jour, le vent renverse tout : les voisins viendront-ils l'aider ?",
+  "pages": 12,
+  "mots": 629,
+  "minutes": 18,
+  "chapitres": 12,
+  "longue": true,
+  "version": "11753fc69f"
+ },
+ {
   "id": "ar-le-puits-du-village",
   "titre": "بِئْرُ الْقَرْيَةِ",
   "titreFr": "Le puits du village",
@@ -26,6 +56,21 @@
   "minutes": 11,
   "chapitres": 8,
   "version": "f848689d0d"
+ },
+ {
+  "id": "ar-la-cle-du-musee",
+  "titre": "مِفْتَاحُ الْمُتْحَفِ",
+  "titreFr": "La clé du musée",
+  "auteur": "HaqqReason",
+  "niveau": "A2",
+  "genre": "Enquête",
+  "resume": "Au Caire, Karim et Mona passent les vacances au musée où travaille leur père. Un matin, la petite clé de la vitrine d'un astrolabe ancien a disparu, la veille d'une visite importante. Un vieux gardien, une touriste curieuse, un jeune peintre… et un chat qui dort sous les vitrines : qui l'a prise ?",
+  "pages": 14,
+  "mots": 1013,
+  "minutes": 23,
+  "chapitres": 14,
+  "longue": true,
+  "version": "bfee61f870"
  },
  {
   "id": "ar-la-lettre-de-grand-pere",
@@ -56,6 +101,21 @@
   "version": "cfaf6c1ea2"
  },
  {
+  "id": "ar-le-train-pour-fes",
+  "titre": "الْقِطَارُ إِلَى فَاسَ",
+  "titreFr": "Le train pour Fès",
+  "auteur": "HaqqReason",
+  "niveau": "A2",
+  "genre": "Voyage",
+  "resume": "Lina a treize ans et prend seule le train de Rabat à Fès, pour une semaine chez sa cousine Salma. Entre un vieil homme qui raconte l'histoire de la ville, une mosquée fondée par une femme exceptionnelle et le tintement des marteaux du souk, son sac a disparu : saura-t-elle le retrouver ?",
+  "pages": 14,
+  "mots": 1104,
+  "minutes": 25,
+  "chapitres": 12,
+  "longue": true,
+  "version": "1a570beb32"
+ },
+ {
   "id": "ar-la-boulangerie-de-la-rue-des-fleurs",
   "titre": "مَخْبَزُ شَارِعِ الزُّهُورِ",
   "titreFr": "La boulangerie de la rue des Fleurs",
@@ -68,6 +128,21 @@
   "minutes": 18,
   "chapitres": 10,
   "version": "8d79a41a4a"
+ },
+ {
+  "id": "ar-le-carnet-de-recettes",
+  "titre": "دَفْتَرُ الْوَصْفَاتِ",
+  "titreFr": "Le carnet de recettes",
+  "auteur": "HaqqReason",
+  "niveau": "B1",
+  "genre": "Famille",
+  "resume": "À Lyon, Samir et Yasmine aident leur grand-mère Najat dans son petit restaurant libanais. À une semaine d'un grand repas pour le quartier, son vieux carnet de recettes disparaît. Pour le retrouver, les deux jeunes fouillent la cave, interrogent les voisins et découvrent l'histoire de Najat, de Beyrouth à Lyon. Qui a pris le carnet, et pourquoi ?",
+  "pages": 16,
+  "mots": 1748,
+  "minutes": 32,
+  "chapitres": 16,
+  "longue": true,
+  "version": "8f6a8f1e51"
  },
  {
   "id": "ar-le-secret-de-la-palmeraie",
@@ -84,6 +159,21 @@
   "version": "19d4eed5fe"
  },
  {
+  "id": "ar-les-jeunes-inventeurs",
+  "titre": "الْمُخْتَرِعُونَ الصِّغَارُ",
+  "titreFr": "Les jeunes inventeurs",
+  "auteur": "HaqqReason",
+  "niveau": "B1",
+  "genre": "Science",
+  "resume": "Près de Tozeur, le jardin de l'école se meurt faute d'eau. Aziz le rêveur, Rim la studieuse et Bilal le bricoleur décident de construire une pompe solaire pour un concours national à Tunis. Entre échecs, disputes et tempête de sable, trois amis très différents découvriront ce qui compte vraiment.",
+  "pages": 16,
+  "mots": 1671,
+  "minutes": 30,
+  "chapitres": 16,
+  "longue": true,
+  "version": "5f2b8baa26"
+ },
+ {
   "id": "ar-l-observatoire-de-samarcande",
   "titre": "مَرْصَدُ سَمَرْقَنْدَ",
   "titreFr": "L'observatoire de Samarcande",
@@ -96,6 +186,21 @@
   "minutes": 21,
   "chapitres": 10,
   "version": "3c6878cd3e"
+ },
+ {
+  "id": "ar-la-voix-de-l-oasis",
+  "titre": "صَوْتُ الْوَاحَةِ",
+  "titreFr": "La voix de l'oasis",
+  "auteur": "HaqqReason",
+  "niveau": "B2",
+  "genre": "Mystère",
+  "resume": "Amel, jeune journaliste d'Alger, part à Timimoun, en plein Sahara, enquêter sur une rumeur : chaque nuit, une voix inconnue lit à la radio des nombres et des noms d'étoiles. Contrebande, espionnage, tempête de sable : qui parle dans l'oasis, et pourquoi se cache-t-il ?",
+  "pages": 16,
+  "mots": 1967,
+  "minutes": 30,
+  "chapitres": 16,
+  "longue": true,
+  "version": "6fedf55ca3"
  },
  {
   "id": "ar-le-manuscrit-de-tombouctou",
@@ -112,6 +217,21 @@
   "version": "28b4363e4e"
  },
  {
+  "id": "ar-le-pilote-des-moussons",
+  "titre": "رُبَّانُ الْمَوَاسِمِ",
+  "titreFr": "Le pilote des moussons",
+  "auteur": "HaqqReason",
+  "niveau": "B2",
+  "genre": "Aventure",
+  "resume": "Au XVe siècle, à Sohar, Rachid, seize ans et fils d'un charpentier de navires, rêve de prendre la mer. Un vieux pilote lui apprend à lire les étoiles, les vents, les couleurs de l'eau et le vol des oiseaux, puis le boutre met le cap sur Calicut, avec à son bord un passager mystérieux. Mais quand la tempête frappe et que le pilote tombe, qui guidera le navire dans la nuit ?",
+  "pages": 16,
+  "mots": 1932,
+  "minutes": 30,
+  "chapitres": 10,
+  "longue": true,
+  "version": "232ae1ec47"
+ },
+ {
   "id": "ar-l-interprete-de-cordoue",
   "titre": "تُرْجُمَانُ قُرْطُبَةَ",
   "titreFr": "L'interprète de Cordoue",
@@ -124,6 +244,66 @@
   "minutes": 19,
   "chapitres": 10,
   "version": "63f0dcab67"
+ },
+ {
+  "id": "ar-la-ville-des-ponts",
+  "titre": "مَدِينَةُ الْجُسُورِ",
+  "titreFr": "La ville des ponts",
+  "auteur": "HaqqReason",
+  "niveau": "C1",
+  "genre": "Roman",
+  "resume": "Yacine, ingénieur de trente ans, revient à Constantine pour restaurer un vieux pont suspendu au-dessus des gorges du Rhummel. Face à lui, Ammi Saïd, un vieux maçon qui connaît chaque pierre et se méfie des plans sur ordinateur. Une fissure inconnue, des archives oubliées et un orage les obligeront à s'écouter.",
+  "pages": 18,
+  "mots": 2610,
+  "minutes": 35,
+  "chapitres": 11,
+  "longue": true,
+  "version": "c1dda31032"
+ },
+ {
+  "id": "ar-le-medecin-de-damas",
+  "titre": "طَبِيبُ دِمَشْقَ",
+  "titreFr": "Le médecin de Damas",
+  "auteur": "HaqqReason",
+  "niveau": "C1",
+  "genre": "Histoire",
+  "resume": "Damas, au XIIᵉ siècle. À la pharmacie du grand hôpital fondé par Nūr ad-Dīn, Hind, fille de médecin, pèse chaque remède deux fois ; Yūsuf, jeune médecin, doute de tout. Quand une fièvre mystérieuse envahit un quartier de la ville, ils interrogent les familles, dessinent une carte et remontent le cours de l'eau, malgré un maître célèbre qui n'aime pas qu'on le contredise. Une histoire de patience, de méthode et d'obstination.",
+  "pages": 18,
+  "mots": 2535,
+  "minutes": 34,
+  "chapitres": 18,
+  "longue": true,
+  "version": "564a5aee2c"
+ },
+ {
+  "id": "ar-l-encre-et-le-temps",
+  "titre": "الْحِبْرُ وَالزَّمَنُ",
+  "titreFr": "L'encre et le temps",
+  "auteur": "HaqqReason",
+  "niveau": "C2",
+  "genre": "Nouvelle",
+  "resume": "À Fès, maître Idris, vieux calligraphe dont la main commence à trembler, accepte pour une saison une apprentie pressée et brillante, Kenza, étudiante en architecture. Entre le roseau à tailler, l'encre à patienter et l'alif qui refuse de se tenir droit, elle apprend peu à peu ce que le temps demande à ceux qui veulent le beau. Mais une dispute, un départ et une inscription inachevée mettront à l'épreuve ce que chacun croit transmettre.",
+  "pages": 18,
+  "mots": 2969,
+  "minutes": 35,
+  "chapitres": 18,
+  "longue": true,
+  "version": "c22a3e1d31"
+ },
+ {
+  "id": "ar-la-derniere-caravane",
+  "titre": "الْقَافِلَةُ الْأَخِيرَةُ",
+  "titreFr": "La dernière caravane",
+  "auteur": "HaqqReason",
+  "niveau": "C2",
+  "genre": "Récit",
+  "resume": "Une nuit sous la tente, aux portes d'Agadez, un vieux caravanier raconte à son petit-fils venu de la ville la dernière grande caravane de sel qu'il a conduite jusqu'à Bilma : les chameaux choisis un à un, les puits rares, la faim, la soif, et un compagnon englouti par la tempête. Entre deux verres de thé, c'est tout un monde qui s'efface, et ce qu'il faut en transmettre.",
+  "pages": 18,
+  "mots": 2369,
+  "minutes": 28,
+  "chapitres": 18,
+  "longue": true,
+  "version": "3b353c4113"
  },
  {
   "id": "ar-la-maison-aux-moucharabiehs",

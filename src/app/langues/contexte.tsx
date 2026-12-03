@@ -11,6 +11,8 @@ import type { Theme } from "@/lib/langues/types";
 export type Langue = ConfigLangue & {
   /** Les thèmes de vocabulaire de cette langue (l'anglais lit les siens dans les textes du module). */
   themes?: Theme[];
+  /** Les mots par fréquence, cent par cent (l'arabe) : des « thèmes » de plus, rangés à part. */
+  bandes?: Theme[];
   /** Les classes à poser sur chaque racine de l'écran (les polices de la langue), fenêtres comprises. */
   classes?: string;
 };

@@ -1,0 +1,536 @@
+{
+  "phrases": [
+    {
+      "ar": "الْقِرَاءَةُ غِذَاءُ الْعَقْلِ كَمَا أَنَّ الطَّعَامَ غِذَاءُ الْجَسَدِ.",
+      "fr": "La lecture est la nourriture de l'esprit, de même que le repas est la nourriture du corps.",
+      "mots": [
+        {
+          "ar": "الْقِرَاءَةُ",
+          "fr": "la lecture",
+          "role": "mubtada",
+          "racine": "قرأ",
+          "note": "nom d'action de قَرَأَ (lire), nominatif : sujet de la phrase nominale"
+        },
+        {
+          "ar": "غِذَاءُ",
+          "fr": "nourriture",
+          "role": "khabar",
+          "racine": "غذو",
+          "note": "prédicat au nominatif, premier terme d'une annexion (إِضَافَة)"
+        },
+        {
+          "ar": "الْعَقْلِ",
+          "fr": "de l'esprit",
+          "role": "moudaf-ilayh",
+          "racine": "عقل",
+          "note": "génitif : complément du nom غِذَاءُ"
+        },
+        {
+          "ar": "كَمَا",
+          "fr": "de même que, comme",
+          "role": "harf",
+          "racine": "",
+          "note": "كَ (comme) + مَا : introduit la comparaison"
+        },
+        {
+          "ar": "أَنَّ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule qui met son sujet à l'accusatif et garde le prédicat au nominatif"
+        },
+        {
+          "ar": "الطَّعَامَ",
+          "fr": "le repas, la nourriture",
+          "role": "ism-inna",
+          "racine": "طعم",
+          "note": "accusatif : sujet de أَنَّ ; article devant lettre solaire (ط)"
+        },
+        {
+          "ar": "غِذَاءُ",
+          "fr": "nourriture",
+          "role": "khabar-inna",
+          "racine": "غذو",
+          "note": "nominatif : prédicat de أَنَّ"
+        },
+        {
+          "ar": "الْجَسَدِ",
+          "fr": "du corps",
+          "role": "moudaf-ilayh",
+          "racine": "جسد",
+          "note": "génitif : complément du nom"
+        }
+      ],
+      "remarque": "كَمَا أَنَّ introduit une comparaison : après أَنَّ, le sujet passe à l'accusatif (الطَّعَامَ) et son prédicat reste au nominatif (غِذَاءُ)."
+    },
+    {
+      "ar": "مَنْ يَقْرَأْ كَثِيرًا وَبِتَأَمُّلٍ يَتَّسِعْ أُفُقُهُ وَيَرْقَ فِكْرُهُ.",
+      "fr": "Celui qui lit beaucoup et avec réflexion, son horizon s'élargit et sa pensée s'élève.",
+      "mots": [
+        {
+          "ar": "مَنْ",
+          "fr": "celui qui, si quelqu'un",
+          "role": "autre",
+          "racine": "",
+          "note": "nom conditionnel invariable, sujet de يَقْرَأْ"
+        },
+        {
+          "ar": "يَقْرَأْ",
+          "fr": "lit",
+          "role": "verbe",
+          "racine": "قرأ",
+          "note": "inaccompli apocopé (soukoun final) après مَنْ conditionnel"
+        },
+        {
+          "ar": "كَثِيرًا",
+          "fr": "beaucoup",
+          "role": "autre",
+          "racine": "كثر",
+          "note": "accusatif adverbial : « en grande quantité »"
+        },
+        {
+          "ar": "وَبِتَأَمُّلٍ",
+          "fr": "et avec réflexion",
+          "role": "majrour",
+          "racine": "أمل",
+          "note": "وَ (et) + بِ (avec) + تَأَمُّلٍ, nom d'action de la forme V (réfléchir), génitif"
+        },
+        {
+          "ar": "يَتَّسِعْ",
+          "fr": "s'élargit",
+          "role": "verbe",
+          "racine": "وسع",
+          "note": "forme VIII (اِتَّسَعَ), apocopé : réponse à la condition"
+        },
+        {
+          "ar": "أُفُقُهُ",
+          "fr": "son horizon",
+          "role": "fa3il",
+          "racine": "أفق",
+          "note": "nominatif : sujet ; ـهُ = son"
+        },
+        {
+          "ar": "وَيَرْقَ",
+          "fr": "et s'élève",
+          "role": "verbe",
+          "racine": "رقي",
+          "note": "apocopé : le يَاء final tombe (يَرْقَى → يَرْقَ)"
+        },
+        {
+          "ar": "فِكْرُهُ",
+          "fr": "sa pensée",
+          "role": "fa3il",
+          "racine": "فكر",
+          "note": "nominatif : sujet de يَرْقَ"
+        }
+      ],
+      "remarque": "مَنْ est un nom conditionnel : il met les deux verbes à l'apocopé (يَقْرَأْ، يَتَّسِعْ، يَرْقَ) ; remarque la chute du يَاء dans يَرْقَ (de يَرْقَى)."
+    },
+    {
+      "ar": "لَا يَكْفِي أَنْ تَقْرَأَ الْكَلِمَاتِ بَلْ يَجِبُ أَنْ تَفْهَمَ مَعَانِيَهَا.",
+      "fr": "Il ne suffit pas de lire les mots : il faut aussi comprendre leurs sens.",
+      "mots": [
+        {
+          "ar": "لَا",
+          "fr": "ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation de l'inaccompli"
+        },
+        {
+          "ar": "يَكْفِي",
+          "fr": "suffit",
+          "role": "verbe",
+          "racine": "كفي",
+          "note": "inaccompli de كَفَى ; le يَاء est long, sans voyelle visible"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "que (de)",
+          "role": "harf",
+          "racine": "",
+          "note": "particule du subjonctif : met le verbe suivant à la fatha"
+        },
+        {
+          "ar": "تَقْرَأَ",
+          "fr": "tu lis",
+          "role": "verbe",
+          "racine": "قرأ",
+          "note": "subjonctif : fatha finale après أَنْ"
+        },
+        {
+          "ar": "الْكَلِمَاتِ",
+          "fr": "les mots",
+          "role": "maf3oul",
+          "racine": "كلم",
+          "note": "pluriel féminin sain à l'accusatif : kasra (ـاتِ)"
+        },
+        {
+          "ar": "بَلْ",
+          "fr": "mais",
+          "role": "harf",
+          "racine": "",
+          "note": "particule de rectification : ce qui suit corrige ce qui précède"
+        },
+        {
+          "ar": "يَجِبُ",
+          "fr": "il faut",
+          "role": "verbe",
+          "racine": "وجب",
+          "note": "inaccompli de وَجَبَ (être obligatoire)"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "que (de)",
+          "role": "harf",
+          "racine": "",
+          "note": "particule du subjonctif"
+        },
+        {
+          "ar": "تَفْهَمَ",
+          "fr": "tu comprennes",
+          "role": "verbe",
+          "racine": "فهم",
+          "note": "subjonctif, fatha finale"
+        },
+        {
+          "ar": "مَعَانِيَهَا",
+          "fr": "leurs sens",
+          "role": "maf3oul",
+          "racine": "عني",
+          "note": "pluriel diptote à l'accusatif (fatha) + ـهَا (leurs) : les sens des mots"
+        }
+      ],
+      "remarque": "يَكْفِي a pour sujet la proposition introduite par أَنْ ; après أَنْ le verbe est au subjonctif (تَقْرَأَ، تَفْهَمَ, fatha finale)."
+    },
+    {
+      "ar": "فَالْقَارِئُ الْحَقِيقِيُّ يُحَاوِرُ النَّصَّ وَيَسْأَلُهُ وَيَعْتَرِضُ عَلَيْهِ أَحْيَانًا.",
+      "fr": "Le vrai lecteur dialogue avec le texte, l'interroge et parfois le conteste.",
+      "mots": [
+        {
+          "ar": "فَالْقَارِئُ",
+          "fr": "le lecteur",
+          "role": "mubtada",
+          "racine": "قرأ",
+          "note": "فَ (donc, or) + nom d'agent (فَاعِل), nominatif"
+        },
+        {
+          "ar": "الْحَقِيقِيُّ",
+          "fr": "véritable",
+          "role": "na3t",
+          "racine": "حقق",
+          "note": "adjectif de relation (ـِيّ), nominatif comme le nom qu'il qualifie"
+        },
+        {
+          "ar": "يُحَاوِرُ",
+          "fr": "dialogue avec",
+          "role": "verbe",
+          "racine": "حور",
+          "note": "forme III (فَاعَلَ) : agir avec quelqu'un, réciprocité"
+        },
+        {
+          "ar": "النَّصَّ",
+          "fr": "le texte",
+          "role": "maf3oul",
+          "racine": "نصص",
+          "note": "accusatif ; article assimilé devant ن"
+        },
+        {
+          "ar": "وَيَسْأَلُهُ",
+          "fr": "et l'interroge",
+          "role": "verbe",
+          "racine": "سأل",
+          "note": "وَ + inaccompli + pronom complément ـهُ (le)"
+        },
+        {
+          "ar": "وَيَعْتَرِضُ",
+          "fr": "et s'oppose",
+          "role": "verbe",
+          "racine": "عرض",
+          "note": "forme VIII (اِعْتَرَضَ) : faire objection"
+        },
+        {
+          "ar": "عَلَيْهِ",
+          "fr": "à lui, contre lui",
+          "role": "harf",
+          "racine": "",
+          "note": "عَلَى + ـهِ ; le ى devient يْ devant un pronom"
+        },
+        {
+          "ar": "أَحْيَانًا",
+          "fr": "parfois",
+          "role": "zarf",
+          "racine": "حين",
+          "note": "pluriel de حِين employé comme adverbe de temps, accusatif"
+        }
+      ],
+      "remarque": "Trois verbes de suite à l'inaccompli, reliés par وَ : ils partagent le même sujet الْقَارِئُ."
+    },
+    {
+      "ar": "وَقَدْ كَانَ الْعُلَمَاءُ الْقُدَمَاءُ يَقْضُونَ اللَّيَالِيَ الطَّوِيلَةَ بَيْنَ الْكُتُبِ.",
+      "fr": "Les savants d'autrefois passaient de longues nuits parmi les livres.",
+      "mots": [
+        {
+          "ar": "وَقَدْ",
+          "fr": "et déjà",
+          "role": "harf",
+          "racine": "",
+          "note": "قَدْ devant كَانَ : renforce l'idée de passé"
+        },
+        {
+          "ar": "كَانَ",
+          "fr": "étaient",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "verbe d'état, met son sujet au nominatif et son prédicat à l'accusatif"
+        },
+        {
+          "ar": "الْعُلَمَاءُ",
+          "fr": "les savants",
+          "role": "ism-kana",
+          "racine": "علم",
+          "note": "nominatif : sujet de كَانَ ; pluriel brisé de عَالِم (diptote)"
+        },
+        {
+          "ar": "الْقُدَمَاءُ",
+          "fr": "anciens",
+          "role": "na3t",
+          "racine": "قدم",
+          "note": "nominatif, pluriel brisé de قَدِيم, adjectif du pluriel humain"
+        },
+        {
+          "ar": "يَقْضُونَ",
+          "fr": "passaient",
+          "role": "khabar-kana",
+          "racine": "قضي",
+          "note": "inaccompli au pluriel masculin (ـُونَ) : prédicat verbal de كَانَ"
+        },
+        {
+          "ar": "اللَّيَالِيَ",
+          "fr": "les nuits",
+          "role": "maf3oul",
+          "racine": "ليل",
+          "note": "accusatif du pluriel brisé défectif (fatha sur le يَاء)"
+        },
+        {
+          "ar": "الطَّوِيلَةَ",
+          "fr": "longues",
+          "role": "na3t",
+          "racine": "طول",
+          "note": "accusatif féminin singulier : adjectif d'un pluriel de choses"
+        },
+        {
+          "ar": "بَيْنَ",
+          "fr": "parmi, entre",
+          "role": "zarf",
+          "racine": "بين",
+          "note": "accusatif : adverbe de lieu"
+        },
+        {
+          "ar": "الْكُتُبِ",
+          "fr": "les livres",
+          "role": "moudaf-ilayh",
+          "racine": "كتب",
+          "note": "génitif : complément de بَيْنَ"
+        }
+      ],
+      "remarque": "قَدْ كَانَ + inaccompli exprime une habitude passée ; يَقْضُونَ est le prédicat de كَانَ et garde sa nūn (indicatif)."
+    },
+    {
+      "ar": "يَنْقُلُونَ مَا يُفِيدُهُمْ، وَيُصَحِّحُونَ مَا أَخْطَأَ فِيهِ سَابِقُوهُمْ.",
+      "fr": "Ils transmettent ce qui leur est utile et corrigent ce en quoi leurs prédécesseurs se sont trompés.",
+      "mots": [
+        {
+          "ar": "يَنْقُلُونَ",
+          "fr": "ils transmettent",
+          "role": "verbe",
+          "racine": "نقل",
+          "note": "inaccompli, pluriel masculin"
+        },
+        {
+          "ar": "مَا",
+          "fr": "ce qui",
+          "role": "ism-mawsoul",
+          "racine": "",
+          "note": "relatif sans antécédent"
+        },
+        {
+          "ar": "يُفِيدُهُمْ",
+          "fr": "leur est utile",
+          "role": "verbe",
+          "racine": "فيد",
+          "note": "forme IV (أَفَادَ) : être utile à ; ـهُمْ = leur"
+        },
+        {
+          "ar": "وَيُصَحِّحُونَ",
+          "fr": "et corrigent",
+          "role": "verbe",
+          "racine": "صحح",
+          "note": "forme II (صَحَّحَ) : rendre correct"
+        },
+        {
+          "ar": "مَا",
+          "fr": "ce en quoi",
+          "role": "ism-mawsoul",
+          "racine": "",
+          "note": "relatif sans antécédent"
+        },
+        {
+          "ar": "أَخْطَأَ",
+          "fr": "se sont trompés",
+          "role": "verbe",
+          "racine": "خطأ",
+          "note": "forme IV : se tromper"
+        },
+        {
+          "ar": "فِيهِ",
+          "fr": "en cela",
+          "role": "harf",
+          "racine": "",
+          "note": "فِي + ـهِ : reprend le relatif مَا"
+        },
+        {
+          "ar": "سَابِقُوهُمْ",
+          "fr": "leurs prédécesseurs",
+          "role": "fa3il",
+          "racine": "سبق",
+          "note": "nom d'agent au pluriel masculin sain : nominatif en ـُو, la nūn tombe devant ـهُمْ"
+        }
+      ],
+      "remarque": "مَا relatif sans antécédent (« ce qui », « ce que ») ; il est suivi d'une proposition qui le complète, ici avec فِيهِ qui reprend la préposition."
+    },
+    {
+      "ar": "فَمَنْ لَمْ يَقْرَأْ فَقَدْ حَرَمَ نَفْسَهُ مِنْ مَائِدَةٍ لَا تَنْفَدُ.",
+      "fr": "Celui qui n'a pas lu s'est privé d'une table qui ne s'épuise jamais.",
+      "mots": [
+        {
+          "ar": "فَمَنْ",
+          "fr": "celui qui",
+          "role": "autre",
+          "racine": "",
+          "note": "فَ + nom conditionnel"
+        },
+        {
+          "ar": "لَمْ",
+          "fr": "ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation du passé : met le verbe à l'apocopé"
+        },
+        {
+          "ar": "يَقْرَأْ",
+          "fr": "a lu",
+          "role": "verbe",
+          "racine": "قرأ",
+          "note": "apocopé après لَمْ"
+        },
+        {
+          "ar": "فَقَدْ",
+          "fr": "alors certes",
+          "role": "harf",
+          "racine": "",
+          "note": "فَ de la réponse + قَدْ de confirmation"
+        },
+        {
+          "ar": "حَرَمَ",
+          "fr": "a privé",
+          "role": "verbe",
+          "racine": "حرم",
+          "note": "accompli, 3e personne du masculin"
+        },
+        {
+          "ar": "نَفْسَهُ",
+          "fr": "lui-même",
+          "role": "maf3oul",
+          "racine": "نفس",
+          "note": "accusatif ; ـهُ renvoie au sujet"
+        },
+        {
+          "ar": "مِنْ",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition : ce dont on est privé"
+        },
+        {
+          "ar": "مَائِدَةٍ",
+          "fr": "une table (garnie)",
+          "role": "majrour",
+          "racine": "ميد",
+          "note": "génitif indéfini (tanwīn kasra) ; le hamza s'écrit sur le يَاء"
+        },
+        {
+          "ar": "لَا",
+          "fr": "ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation de l'inaccompli"
+        },
+        {
+          "ar": "تَنْفَدُ",
+          "fr": "s'épuise",
+          "role": "verbe",
+          "racine": "نفد",
+          "note": "inaccompli féminin ; verbe qui qualifie مَائِدَة"
+        }
+      ],
+      "remarque": "فَقَدْ introduit la conséquence d'une proposition conditionnelle déjà « tombée » ; مِنْ après حَرَمَ marque ce dont on est privé."
+    }
+  ],
+  "questions": [
+    {
+      "q": "مَاذَا تُشْبِهُ الْقِرَاءَةُ بِالنِّسْبَةِ لِلْعَقْلِ؟",
+      "o": [
+        "الطَّعَامَ لِلْجَسَدِ",
+        "الرِّيَاضَةَ لِلْجَسَدِ",
+        "النَّوْمَ لِلْجَسَدِ"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "Le texte compare la lecture à la nourriture : الْقِرَاءَةُ غِذَاءُ الْعَقْلِ كَمَا أَنَّ الطَّعَامَ غِذَاءُ الْجَسَدِ."
+    },
+    {
+      "q": "مَاذَا يَحْدُثُ لِمَنْ يَقْرَأُ كَثِيرًا بِتَأَمُّلٍ؟",
+      "o": [
+        "يَتَّسِعُ أُفُقُهُ",
+        "يَضْعُفُ بَصَرُهُ",
+        "يَنْسَى مَاضِيَهُ"
+      ],
+      "i": "Regarde la deuxième phrase.",
+      "e": "Son horizon s'élargit (يَتَّسِعْ أُفُقُهُ) et sa pensée s'élève."
+    },
+    {
+      "q": "مَاذَا يَفْعَلُ الْقَارِئُ الْحَقِيقِيُّ مَعَ النَّصِّ؟",
+      "o": [
+        "يُحَاوِرُهُ وَيَسْأَلُهُ",
+        "يَحْفَظُهُ دُونَ فَهْمٍ",
+        "يَتْرُكُهُ دُونَ قِرَاءَةٍ"
+      ],
+      "i": "Pense au verbe يُحَاوِرُ.",
+      "e": "Le vrai lecteur dialogue avec le texte, l'interroge et le conteste parfois."
+    },
+    {
+      "q": "أَيْنَ كَانَ الْعُلَمَاءُ الْقُدَمَاءُ يَقْضُونَ لَيَالِيَهُمْ؟",
+      "o": [
+        "بَيْنَ الْكُتُبِ",
+        "فِي الْأَسْوَاقِ",
+        "عَلَى السُّفُنِ"
+      ],
+      "i": "Cherche بَيْنَ dans la cinquième phrase.",
+      "e": "Ils passaient leurs longues nuits بَيْنَ الْكُتُبِ, parmi les livres."
+    },
+    {
+      "q": "مَاذَا كَانُوا يَفْعَلُونَ بِأَخْطَاءِ سَابِقِيهِمْ؟",
+      "o": [
+        "يُصَحِّحُونَهَا",
+        "يُخْفُونَهَا",
+        "يَنْقُلُونَهَا"
+      ],
+      "i": "Regarde le verbe de la sixième phrase après وَ.",
+      "e": "Ils corrigent ce en quoi leurs prédécesseurs se sont trompés : وَيُصَحِّحُونَ مَا أَخْطَأَ فِيهِ سَابِقُوهُمْ."
+    }
+  ],
+  "id": "tx-c1-la-lecture-nourriture-de-l-esprit",
+  "niveau": "C1",
+  "titre": "الْقِرَاءَةُ غِذَاءُ الْعَقْلِ",
+  "titreFr": "La lecture, nourriture de l'esprit"
+}

@@ -1,0 +1,1724 @@
+{
+ "debut": 10,
+ "lexique": {},
+ "pages": [
+  {
+   "p": [
+    [
+     {
+      "ar": "بَقِيَ الثَّلَاثَةُ صَامِتِينَ، ثُمَّ جَاءَتْ سَلْمَى وَهِيَ تَحْمِلُ حَقِيبَةَ أَدَوَاتِهَا.",
+      "fr": "Les trois amis restèrent silencieux, puis Salma arriva, portant sa sacoche d'outils.",
+      "g": {
+       "بقي": [
+        "restèrent",
+        "بَقِيَ",
+        "v",
+        "rester"
+       ],
+       "الثلاثة": [
+        "les trois",
+        "ثَلَاثَةٌ",
+        "n",
+        "trois"
+       ],
+       "صامتين": [
+        "silencieux",
+        "صَامِتٌ",
+        "a",
+        "silencieux"
+       ],
+       "جاءت": [
+        "vint",
+        "جَاءَ",
+        "v",
+        "venir"
+       ],
+       "سلمى": [
+        "Salma",
+        "سَلْمَى",
+        "np"
+       ],
+       "وهي": [
+        "et elle",
+        "هِيَ",
+        "p",
+        "elle"
+       ],
+       "تحمل": [
+        "porte",
+        "حَمَلَ",
+        "v",
+        "porter"
+       ],
+       "حقيبة": [
+        "la sacoche de",
+        "حَقِيبَةٌ",
+        "n",
+        "sac"
+       ],
+       "أدواتها": [
+        "ses outils",
+        "أَدَاةٌ",
+        "n",
+        "outil"
+       ]
+      }
+     },
+     {
+      "ar": "فَحَصَتِ اللَّوْحَةَ وَقَالَتْ: «نِصْفُهَا الْأَيْمَنُ سَلِيمٌ، وَهُوَ يُعْطِينَا نِصْفَ الطَّاقَةِ فَقَطْ.»",
+      "fr": "Elle examina le panneau et dit : « Sa moitié droite est intacte, mais elle ne nous donne que la moitié de l'énergie. »",
+      "g": {
+       "فحصت": [
+        "examina",
+        "فَحَصَ",
+        "v",
+        "examiner"
+       ],
+       "اللوحة": [
+        "le panneau",
+        "لَوْحَةٌ",
+        "n",
+        "panneau"
+       ],
+       "وقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "نصفها": [
+        "sa moitié",
+        "نِصْفٌ",
+        "n",
+        "moitié"
+       ],
+       "الأيمن": [
+        "droite",
+        "أَيْمَنُ",
+        "a",
+        "droit"
+       ],
+       "سليم": [
+        "intacte",
+        "سَلِيمٌ",
+        "a",
+        "intact"
+       ],
+       "وهو": [
+        "et elle",
+        "هُوَ",
+        "p",
+        "il"
+       ],
+       "يعطينا": [
+        "nous donne",
+        "أَعْطَى",
+        "v",
+        "donner"
+       ],
+       "نصف": [
+        "la moitié de",
+        "نِصْفٌ",
+        "n",
+        "moitié"
+       ],
+       "الطاقة": [
+        "l'énergie",
+        "طَاقَةٌ",
+        "n",
+        "énergie"
+       ]
+      }
+     },
+     {
+      "ar": "«فَكِّرُوا: كَيْفَ نَجْعَلُ نِصْفَ لَوْحَةٍ يَعْمَلُ كَلَوْحَةٍ كَامِلَةٍ؟»",
+      "fr": "« Réfléchissez : comment faire fonctionner une moitié de panneau comme un panneau entier ? »",
+      "g": {
+       "فكروا": [
+        "réfléchissez",
+        "فَكَّرَ",
+        "v",
+        "réfléchir"
+       ],
+       "نجعل": [
+        "faisons",
+        "جَعَلَ",
+        "v",
+        "faire"
+       ],
+       "نصف": [
+        "moitié de",
+        "نِصْفٌ",
+        "n",
+        "moitié"
+       ],
+       "لوحة": [
+        "panneau",
+        "لَوْحَةٌ",
+        "n",
+        "panneau"
+       ],
+       "يعمل": [
+        "fonctionne",
+        "عَمِلَ",
+        "v",
+        "travailler"
+       ],
+       "كلوحة": [
+        "comme un panneau",
+        "لَوْحَةٌ",
+        "n",
+        "panneau"
+       ],
+       "كاملة": [
+        "entier",
+        "كَامِلٌ",
+        "a",
+        "entier"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتْ رِيمٌ: «نُرِيدُ ضَوْءًا أَكْثَرَ.»",
+      "fr": "Rim dit : « Il nous faut plus de lumière. »",
+      "g": {
+       "قالت": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "ريم": [
+        "Rim",
+        "رِيمٌ",
+        "np"
+       ],
+       "نريد": [
+        "nous voulons",
+        "أَرَادَ",
+        "v",
+        "vouloir"
+       ],
+       "ضوءا": [
+        "de la lumière",
+        "ضَوْءٌ",
+        "n",
+        "lumière"
+       ],
+       "أكثر": [
+        "plus",
+        "أَكْثَرُ",
+        "a",
+        "plus"
+       ]
+      }
+     },
+     {
+      "ar": "فَرَفَعَ بِلَالٌ رَأْسَهُ وَقَالَ: «ضَوْءًا أَكْثَرَ؟ أُمِّي عِنْدَهَا مَرَايَا قَدِيمَةٌ كَثِيرَةٌ فِي الْبَيْتِ!»",
+      "fr": "Bilal leva la tête et dit : « Plus de lumière ? Ma mère a plein de vieux miroirs à la maison ! »",
+      "g": {
+       "فرفع": [
+        "leva",
+        "رَفَعَ",
+        "v",
+        "lever"
+       ],
+       "بلال": [
+        "Bilal",
+        "بِلَالٌ",
+        "np"
+       ],
+       "رأسه": [
+        "sa tête",
+        "رَأْسٌ",
+        "n",
+        "tête"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "ضوءا": [
+        "de la lumière",
+        "ضَوْءٌ",
+        "n",
+        "lumière"
+       ],
+       "أكثر": [
+        "plus",
+        "أَكْثَرُ",
+        "a",
+        "plus"
+       ],
+       "أمي": [
+        "ma mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "مرايا": [
+        "des miroirs",
+        "مِرْآةٌ",
+        "n",
+        "miroir"
+       ],
+       "قديمة": [
+        "vieux",
+        "قَدِيمٌ",
+        "a",
+        "ancien"
+       ],
+       "كثيرة": [
+        "nombreux",
+        "كَثِيرٌ",
+        "a",
+        "nombreux"
+       ],
+       "البيت": [
+        "la maison",
+        "بَيْتٌ",
+        "n",
+        "maison"
+       ]
+      }
+     },
+     {
+      "ar": "«لِنَضَعِ الْمَرَايَا حَوْلَ اللَّوْحَةِ لِتَعْكِسَ الشَّمْسَ عَلَيْهَا!»",
+      "fr": "« Mettons les miroirs autour du panneau pour qu'ils renvoient le soleil dessus ! »",
+      "g": {
+       "لنضع": [
+        "mettons",
+        "وَضَعَ",
+        "v",
+        "poser"
+       ],
+       "المرايا": [
+        "les miroirs",
+        "مِرْآةٌ",
+        "n",
+        "miroir"
+       ],
+       "اللوحة": [
+        "le panneau",
+        "لَوْحَةٌ",
+        "n",
+        "panneau"
+       ],
+       "لتعكس": [
+        "pour renvoyer",
+        "عَكَسَ",
+        "v",
+        "refléter"
+       ],
+       "الشمس": [
+        "le soleil",
+        "شَمْسٌ",
+        "n",
+        "soleil"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ قَالَ عَزِيزٌ، وَقَدْ لَمَعَتْ عَيْنَاهُ: «وَسَأَصْنَعُ غِطَاءً يُفْتَحُ وَيُغْلَقُ مِثْلَ سَعَفَةِ النَّخِيلِ، فَنُغْلِقُهُ قَبْلَ الْعَوَاصِفِ وَنَفْتَحُهُ فِي الصَّبَاحِ.»",
+      "fr": "Puis Aziz dit, les yeux brillants : « Et moi, je fabriquerai un couvercle qui s'ouvre et se ferme comme une palme de dattier : nous le fermerons avant les tempêtes et l'ouvrirons le matin. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "عزيز": [
+        "Aziz",
+        "عَزِيزٌ",
+        "np"
+       ],
+       "وقد": [
+        "et déjà",
+        "قَدْ",
+        "x",
+        "déjà"
+       ],
+       "لمعت": [
+        "brillèrent",
+        "لَمَعَ",
+        "v",
+        "briller"
+       ],
+       "عيناه": [
+        "ses yeux",
+        "عَيْنٌ",
+        "n",
+        "œil"
+       ],
+       "وسأصنع": [
+        "et je fabriquerai",
+        "صَنَعَ",
+        "v",
+        "fabriquer"
+       ],
+       "غطاء": [
+        "un couvercle",
+        "غِطَاءٌ",
+        "n",
+        "couvercle"
+       ],
+       "يفتح": [
+        "s'ouvre",
+        "فَتَحَ",
+        "v",
+        "ouvrir"
+       ],
+       "ويغلق": [
+        "et se ferme",
+        "أَغْلَقَ",
+        "v",
+        "fermer"
+       ],
+       "سعفة": [
+        "une palme de",
+        "سَعَفَةٌ",
+        "n",
+        "palme"
+       ],
+       "النخيل": [
+        "dattier",
+        "نَخِيلٌ",
+        "n",
+        "palmiers"
+       ],
+       "فنغلقه": [
+        "alors nous le fermerons",
+        "أَغْلَقَ",
+        "v",
+        "fermer"
+       ],
+       "العواصف": [
+        "les tempêtes",
+        "عَاصِفَةٌ",
+        "n",
+        "tempête"
+       ],
+       "ونفتحه": [
+        "et nous l'ouvrirons",
+        "فَتَحَ",
+        "v",
+        "ouvrir"
+       ],
+       "الصباح": [
+        "le matin",
+        "صَبَاحٌ",
+        "n",
+        "matin"
+       ]
+      }
+     },
+     {
+      "ar": "نَظَرَتْ سَلْمَى إِلَيْهِمْ بِإِعْجَابٍ وَقَالَتْ: «أَنْتُمْ لَا تَحْتَاجُونَ إِلَى مُهَنْدِسَةٍ، فَأَنْتُمْ مُهَنْدِسُونَ!»",
+      "fr": "Salma les regarda avec admiration et dit : « Vous n'avez pas besoin d'une ingénieure, car vous êtes déjà des ingénieurs ! »",
+      "g": {
+       "نظرت": [
+        "regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "سلمى": [
+        "Salma",
+        "سَلْمَى",
+        "np"
+       ],
+       "إليهم": [
+        "vers eux",
+        "إِلَى",
+        "r",
+        "vers"
+       ],
+       "بإعجاب": [
+        "avec admiration",
+        "إِعْجَابٌ",
+        "n",
+        "admiration"
+       ],
+       "وقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "تحتاجون": [
+        "avez besoin",
+        "احْتَاجَ",
+        "v",
+        "avoir besoin"
+       ],
+       "مهندسة": [
+        "une ingénieure",
+        "مُهَنْدِسَةٌ",
+        "n",
+        "ingénieure"
+       ],
+       "فأنتم": [
+        "car vous",
+        "أَنْتُمْ",
+        "p",
+        "vous"
+       ],
+       "مهندسون": [
+        "ingénieurs",
+        "مُهَنْدِسٌ",
+        "n",
+        "ingénieur"
+       ]
+      }
+     },
+     {
+      "ar": "عَمِلُوا لَيْلَةً بَعْدَ لَيْلَةٍ تَحْتَ الْمِصْبَاحِ، وَجَاءَ أَهْلُ الْقَرْيَةِ يَحْمِلُونَ الْمَرَايَا الْقَدِيمَةَ وَالْأَقْمِشَةَ وَالْأَخْشَابَ.",
+      "fr": "Ils travaillèrent nuit après nuit sous la lampe, et les habitants du village vinrent, apportant de vieux miroirs, des tissus et des planches.",
+      "g": {
+       "عملوا": [
+        "travaillèrent",
+        "عَمِلَ",
+        "v",
+        "travailler"
+       ],
+       "ليلة": [
+        "une nuit",
+        "لَيْلَةٌ",
+        "n",
+        "nuit"
+       ],
+       "ليلة#2": [
+        "une nuit",
+        "لَيْلَةٌ",
+        "n",
+        "nuit"
+       ],
+       "المصباح": [
+        "la lampe",
+        "مِصْبَاحٌ",
+        "n",
+        "lampe"
+       ],
+       "وجاء": [
+        "et vint",
+        "جَاءَ",
+        "v",
+        "venir"
+       ],
+       "أهل": [
+        "les gens de",
+        "أَهْلٌ",
+        "n",
+        "gens"
+       ],
+       "القرية": [
+        "le village",
+        "قَرْيَةٌ",
+        "n",
+        "village"
+       ],
+       "يحملون": [
+        "portant",
+        "حَمَلَ",
+        "v",
+        "porter"
+       ],
+       "المرايا": [
+        "les miroirs",
+        "مِرْآةٌ",
+        "n",
+        "miroir"
+       ],
+       "القديمة": [
+        "vieux",
+        "قَدِيمٌ",
+        "a",
+        "ancien"
+       ],
+       "والأقمشة": [
+        "et les tissus",
+        "قُمَاشٌ",
+        "n",
+        "tissu"
+       ],
+       "والأخشاب": [
+        "et les planches",
+        "خَشَبٌ",
+        "n",
+        "bois"
+       ]
+      }
+     },
+     {
+      "ar": "وَصَنَعُوا نُسْخَةً صَغِيرَةً لِلْمُسَابَقَةِ، وَتَرَكُوا الْمِضَخَّةَ الْكَبِيرَةَ تَسْقِي الْحَدِيقَةَ.",
+      "fr": "Ils fabriquèrent aussi un petit modèle pour le concours, et laissèrent la grande pompe arroser le jardin.",
+      "g": {
+       "وصنعوا": [
+        "et fabriquèrent",
+        "صَنَعَ",
+        "v",
+        "fabriquer"
+       ],
+       "نسخة": [
+        "un modèle",
+        "نُسْخَةٌ",
+        "n",
+        "copie"
+       ],
+       "صغيرة": [
+        "petit",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "للمسابقة": [
+        "pour le concours",
+        "مُسَابَقَةٌ",
+        "n",
+        "concours"
+       ],
+       "وتركوا": [
+        "et laissèrent",
+        "تَرَكَ",
+        "v",
+        "laisser"
+       ],
+       "المضخة": [
+        "la pompe",
+        "مِضَخَّةٌ",
+        "n",
+        "pompe"
+       ],
+       "الكبيرة": [
+        "grande",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ],
+       "تسقي": [
+        "arroser",
+        "سَقَى",
+        "v",
+        "arroser"
+       ],
+       "الحديقة": [
+        "le jardin",
+        "حَدِيقَةٌ",
+        "n",
+        "jardin"
+       ]
+      }
+     },
+     {
+      "ar": "وَعِنْدَمَا جَرَّبُوهَا، دَارَ الْمُحَرِّكُ أَسْرَعَ مِنْ قَبْلُ!",
+      "fr": "Et quand ils l'essayèrent, le moteur tourna plus vite qu'avant !",
+      "g": {
+       "وعندما": [
+        "et quand",
+        "عِنْدَمَا",
+        "c",
+        "quand"
+       ],
+       "جربوها": [
+        "ils l'essayèrent",
+        "جَرَّبَ",
+        "v",
+        "essayer"
+       ],
+       "دار": [
+        "tourna",
+        "دَارَ",
+        "v",
+        "tourner"
+       ],
+       "المحرك": [
+        "le moteur",
+        "مُحَرِّكٌ",
+        "n",
+        "moteur"
+       ],
+       "أسرع": [
+        "plus vite",
+        "أَسْرَعُ",
+        "a",
+        "plus rapide"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الْعَاشِرُ: الْفِكْرَةُ الذَّكِيَّةُ",
+   "titreFr": "Chapitre 10 : L'idée ingénieuse"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "وَصَلَ يَوْمُ السَّفَرِ، وَخَرَجَ الْأَصْدِقَاءُ مَعَ الْأُسْتَاذِ مُنِيرٍ قَبْلَ الْفَجْرِ، وَوَقَفَ أَهْلُ الْقَرْيَةِ يُوَدِّعُونَهُمْ.",
+      "fr": "Le jour du départ arriva ; les amis partirent avec le professeur Mounir avant l'aube, et les villageois se tinrent là pour leur dire au revoir.",
+      "g": {
+       "وصل": [
+        "arriva",
+        "وَصَلَ",
+        "v",
+        "arriver"
+       ],
+       "يوم": [
+        "le jour de",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "السفر": [
+        "le voyage",
+        "سَفَرٌ",
+        "n",
+        "voyage"
+       ],
+       "وخرج": [
+        "et sortirent",
+        "خَرَجَ",
+        "v",
+        "sortir"
+       ],
+       "الأصدقاء": [
+        "les amis",
+        "صَدِيقٌ",
+        "n",
+        "ami"
+       ],
+       "الأستاذ": [
+        "le professeur",
+        "أُسْتَاذٌ",
+        "n",
+        "professeur"
+       ],
+       "منير": [
+        "Mounir",
+        "مُنِيرٌ",
+        "np"
+       ],
+       "الفجر": [
+        "l'aube",
+        "فَجْرٌ",
+        "n",
+        "aube"
+       ],
+       "ووقف": [
+        "et se tinrent",
+        "وَقَفَ",
+        "v",
+        "s'arrêter"
+       ],
+       "أهل": [
+        "les gens de",
+        "أَهْلٌ",
+        "n",
+        "gens"
+       ],
+       "القرية": [
+        "le village",
+        "قَرْيَةٌ",
+        "n",
+        "village"
+       ],
+       "يودعونهم": [
+        "leur disant adieu",
+        "وَدَّعَ",
+        "v",
+        "dire adieu"
+       ]
+      }
+     },
+     {
+      "ar": "رَكِبُوا حَافِلَةً كَبِيرَةً مِنْ مَدِينَةِ تُوزَرَ، وَوَضَعُوا النُّسْخَةَ الصَّغِيرَةَ بِعِنَايَةٍ فِي مُؤَخِّرَةِ الْحَافِلَةِ.",
+      "fr": "Ils prirent un grand autocar à Tozeur et placèrent le petit modèle avec soin à l'arrière du véhicule.",
+      "g": {
+       "ركبوا": [
+        "montèrent dans",
+        "رَكِبَ",
+        "v",
+        "monter dans"
+       ],
+       "حافلة": [
+        "un autocar",
+        "حَافِلَةٌ",
+        "n",
+        "autocar"
+       ],
+       "كبيرة": [
+        "grand",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ],
+       "مدينة": [
+        "la ville de",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ],
+       "توزر": [
+        "Tozeur",
+        "تُوزَرُ",
+        "np"
+       ],
+       "ووضعوا": [
+        "et posèrent",
+        "وَضَعَ",
+        "v",
+        "poser"
+       ],
+       "النسخة": [
+        "le modèle",
+        "نُسْخَةٌ",
+        "n",
+        "copie"
+       ],
+       "الصغيرة": [
+        "petit",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "بعناية": [
+        "avec soin",
+        "عِنَايَةٌ",
+        "n",
+        "soin"
+       ],
+       "مؤخرة": [
+        "l'arrière de",
+        "مُؤَخِّرَةٌ",
+        "n",
+        "arrière"
+       ],
+       "الحافلة": [
+        "l'autocar",
+        "حَافِلَةٌ",
+        "n",
+        "autocar"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ الطَّرِيقُ طَوِيلًا، وَمَرَّتِ الْحَافِلَةُ بِالصَّحْرَاءِ وَبِالْبُحَيْرَاتِ الْمَالِحَةِ وَبِالْمُدُنِ الصَّغِيرَةِ.",
+      "fr": "La route était longue, et l'autocar traversa le désert, les lacs salés et de petites villes.",
+      "g": {
+       "الطريق": [
+        "la route",
+        "طَرِيقٌ",
+        "n",
+        "route"
+       ],
+       "طويلا": [
+        "longue",
+        "طَوِيلٌ",
+        "a",
+        "long"
+       ],
+       "ومرت": [
+        "et passa",
+        "مَرَّ",
+        "v",
+        "passer"
+       ],
+       "الحافلة": [
+        "l'autocar",
+        "حَافِلَةٌ",
+        "n",
+        "autocar"
+       ],
+       "بالصحراء": [
+        "par le désert",
+        "صَحْرَاءُ",
+        "n",
+        "désert"
+       ],
+       "وبالبحيرات": [
+        "et par les lacs",
+        "بُحَيْرَةٌ",
+        "n",
+        "lac"
+       ],
+       "المالحة": [
+        "salés",
+        "مَالِحٌ",
+        "a",
+        "salé"
+       ],
+       "وبالمدن": [
+        "et par les villes",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ],
+       "الصغيرة": [
+        "petites",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ]
+      }
+     },
+     {
+      "ar": "نَظَرَ عَزِيزٌ مِنَ النَّافِذَةِ وَقَالَ: «انْظُرُوا! تَبْدُو الْبُحَيْرَةُ كَأَنَّهَا مِرْآةٌ كَبِيرَةٌ!»",
+      "fr": "Aziz regarda par la vitre et dit : « Regardez ! Le lac ressemble à un immense miroir ! »",
+      "g": {
+       "نظر": [
+        "regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "عزيز": [
+        "Aziz",
+        "عَزِيزٌ",
+        "np"
+       ],
+       "النافذة": [
+        "la fenêtre",
+        "نَافِذَةٌ",
+        "n",
+        "fenêtre"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "انظروا": [
+        "regardez",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "تبدو": [
+        "semble",
+        "بَدَا",
+        "v",
+        "sembler"
+       ],
+       "البحيرة": [
+        "le lac",
+        "بُحَيْرَةٌ",
+        "n",
+        "lac"
+       ],
+       "كأنها": [
+        "comme si elle était",
+        "كَأَنَّ",
+        "c",
+        "comme si"
+       ],
+       "مرآة": [
+        "un miroir",
+        "مِرْآةٌ",
+        "n",
+        "miroir"
+       ],
+       "كبيرة": [
+        "grand",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ]
+      }
+     },
+     {
+      "ar": "أَمَّا رِيمٌ فَكَانَتْ تُرَاجِعُ أَوْرَاقَهَا وَتُرَدِّدُ الْكَلِمَاتِ الَّتِي سَتَقُولُهَا لِلَّجْنَةِ.",
+      "fr": "Rim, elle, relisait ses feuilles et répétait les mots qu'elle dirait au jury.",
+      "g": {
+       "أما": [
+        "quant à",
+        "أَمَّا",
+        "x",
+        "quant à"
+       ],
+       "ريم": [
+        "Rim",
+        "رِيمٌ",
+        "np"
+       ],
+       "فكانت": [
+        "et elle était",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "تراجع": [
+        "relit",
+        "رَاجَعَ",
+        "v",
+        "réviser"
+       ],
+       "أوراقها": [
+        "ses feuilles",
+        "وَرَقَةٌ",
+        "n",
+        "feuille"
+       ],
+       "وتردد": [
+        "et répète",
+        "رَدَّدَ",
+        "v",
+        "répéter"
+       ],
+       "الكلمات": [
+        "les mots",
+        "كَلِمَةٌ",
+        "n",
+        "mot"
+       ],
+       "ستقولها": [
+        "qu'elle dira",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "للجنة": [
+        "au jury",
+        "لَجْنَةٌ",
+        "n",
+        "commission"
+       ]
+      }
+     },
+     {
+      "ar": "وَنَامَ بِلَالٌ طَوَالَ الطَّرِيقِ تَقْرِيبًا، وَرَأْسُهُ عَلَى كَتِفِ الْأُسْتَاذِ!",
+      "fr": "Quant à Bilal, il dormit presque tout le trajet, la tête sur l'épaule du professeur !",
+      "g": {
+       "ونام": [
+        "et dormit",
+        "نَامَ",
+        "v",
+        "dormir"
+       ],
+       "بلال": [
+        "Bilal",
+        "بِلَالٌ",
+        "np"
+       ],
+       "طوال": [
+        "durant",
+        "طَوَالَ",
+        "r",
+        "durant"
+       ],
+       "الطريق": [
+        "la route",
+        "طَرِيقٌ",
+        "n",
+        "route"
+       ],
+       "تقريبا": [
+        "presque",
+        "تَقْرِيبًا",
+        "d",
+        "presque"
+       ],
+       "ورأسه": [
+        "et sa tête",
+        "رَأْسٌ",
+        "n",
+        "tête"
+       ],
+       "كتف": [
+        "l'épaule de",
+        "كَتِفٌ",
+        "n",
+        "épaule"
+       ],
+       "الأستاذ": [
+        "le professeur",
+        "أُسْتَاذٌ",
+        "n",
+        "professeur"
+       ]
+      }
+     },
+     {
+      "ar": "فِي الْمَسَاءِ، وَصَلُوا إِلَى الْعَاصِمَةِ، وَكَانَتِ الشَّوَارِعُ مُزْدَحِمَةً وَالْأَضْوَاءُ كَثِيرَةً.",
+      "fr": "Le soir, ils arrivèrent dans la capitale ; les rues étaient embouteillées et les lumières innombrables.",
+      "g": {
+       "المساء": [
+        "le soir",
+        "مَسَاءٌ",
+        "n",
+        "soir"
+       ],
+       "وصلوا": [
+        "arrivèrent",
+        "وَصَلَ",
+        "v",
+        "arriver"
+       ],
+       "العاصمة": [
+        "la capitale",
+        "عَاصِمَةٌ",
+        "n",
+        "capitale"
+       ],
+       "وكانت": [
+        "et étaient",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "الشوارع": [
+        "les rues",
+        "شَارِعٌ",
+        "n",
+        "rue"
+       ],
+       "مزدحمة": [
+        "encombrées",
+        "مُزْدَحِمٌ",
+        "a",
+        "encombré"
+       ],
+       "والأضواء": [
+        "et les lumières",
+        "ضَوْءٌ",
+        "n",
+        "lumière"
+       ],
+       "كثيرة": [
+        "nombreuses",
+        "كَثِيرٌ",
+        "a",
+        "nombreux"
+       ]
+      }
+     },
+     {
+      "ar": "وَشَعَرَ الْأَصْدِقَاءُ بِأَنَّهُمْ صَغِيرُونَ جِدًّا فِي مَدِينَةٍ ضَخْمَةٍ.",
+      "fr": "Les amis se sentirent tout petits dans cette énorme ville.",
+      "g": {
+       "وشعر": [
+        "et sentirent",
+        "شَعَرَ",
+        "v",
+        "sentir"
+       ],
+       "الأصدقاء": [
+        "les amis",
+        "صَدِيقٌ",
+        "n",
+        "ami"
+       ],
+       "بأنهم": [
+        "qu'ils",
+        "أَنَّ",
+        "c",
+        "que"
+       ],
+       "صغيرون": [
+        "petits",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "مدينة": [
+        "une ville",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ],
+       "ضخمة": [
+        "énorme",
+        "ضَخْمٌ",
+        "a",
+        "énorme"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ بِلَالٌ وَهُوَ يَنْظُرُ إِلَى الْمَبَانِي الْعَالِيَةِ: «هَلْ سَتَقْبَلُ الْمَدِينَةُ الْكَبِيرَةُ مِضَخَّتَنَا الصَّغِيرَةَ؟»",
+      "fr": "Bilal dit en regardant les hauts immeubles : « La grande ville acceptera-t-elle notre petite pompe ? »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "بلال": [
+        "Bilal",
+        "بِلَالٌ",
+        "np"
+       ],
+       "وهو": [
+        "et il",
+        "هُوَ",
+        "p",
+        "il"
+       ],
+       "ينظر": [
+        "regarde",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "المباني": [
+        "les bâtiments",
+        "مَبْنًى",
+        "n",
+        "bâtiment"
+       ],
+       "العالية": [
+        "hauts",
+        "عَالٍ",
+        "a",
+        "haut"
+       ],
+       "ستقبل": [
+        "acceptera",
+        "قَبِلَ",
+        "v",
+        "accepter"
+       ],
+       "المدينة": [
+        "la ville",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ],
+       "الكبيرة": [
+        "grande",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ],
+       "مضختنا": [
+        "notre pompe",
+        "مِضَخَّةٌ",
+        "n",
+        "pompe"
+       ],
+       "الصغيرة": [
+        "petite",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الْحَادِيَ عَشَرَ: الطَّرِيقُ إِلَى تُونُسَ",
+   "titreFr": "Chapitre 11 : La route de Tunis"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "فِي صَبَاحِ الْيَوْمِ التَّالِي، دَخَلَ الْأَصْدِقَاءُ قَاعَةً وَاسِعَةً مَلِيئَةً بِالْمَشَارِيعِ.",
+      "fr": "Le lendemain matin, les amis entrèrent dans une vaste salle remplie de projets.",
+      "g": {
+       "صباح": [
+        "le matin de",
+        "صَبَاحٌ",
+        "n",
+        "matin"
+       ],
+       "اليوم": [
+        "le jour",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "التالي": [
+        "suivant",
+        "تَالٍ",
+        "a",
+        "suivant"
+       ],
+       "دخل": [
+        "entrèrent dans",
+        "دَخَلَ",
+        "v",
+        "entrer"
+       ],
+       "الأصدقاء": [
+        "les amis",
+        "صَدِيقٌ",
+        "n",
+        "ami"
+       ],
+       "قاعة": [
+        "une salle",
+        "قَاعَةٌ",
+        "n",
+        "salle"
+       ],
+       "واسعة": [
+        "vaste",
+        "وَاسِعٌ",
+        "a",
+        "vaste"
+       ],
+       "مليئة": [
+        "remplie",
+        "مَلِيءٌ",
+        "a",
+        "plein"
+       ],
+       "بالمشاريع": [
+        "de projets",
+        "مَشْرُوعٌ",
+        "n",
+        "projet"
+       ]
+      }
+     },
+     {
+      "ar": "رَأَوْا رُوبُوتًا يَرْسُمُ، وَسَيَّارَةً صَغِيرَةً تَسِيرُ بِالْهَوَاءِ، وَجِهَازًا يُنَقِّي مَاءَ الْبَحْرِ.",
+      "fr": "Ils virent un robot qui dessinait, une petite voiture qui roulait à l'air, et un appareil qui purifiait l'eau de mer.",
+      "g": {
+       "رأوا": [
+        "virent",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "روبوتا": [
+        "un robot",
+        "رُوبُوتٌ",
+        "n",
+        "robot"
+       ],
+       "يرسم": [
+        "dessine",
+        "رَسَمَ",
+        "v",
+        "dessiner"
+       ],
+       "وسيارة": [
+        "et une voiture",
+        "سَيَّارَةٌ",
+        "n",
+        "voiture"
+       ],
+       "صغيرة": [
+        "petite",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "تسير": [
+        "roule",
+        "سَارَ",
+        "v",
+        "marcher"
+       ],
+       "بالهواء": [
+        "avec l'air",
+        "هَوَاءٌ",
+        "n",
+        "air"
+       ],
+       "وجهازا": [
+        "et un appareil",
+        "جِهَازٌ",
+        "n",
+        "appareil"
+       ],
+       "ينقي": [
+        "purifie",
+        "نَقَّى",
+        "v",
+        "purifier"
+       ],
+       "ماء": [
+        "l'eau de",
+        "مَاءٌ",
+        "n",
+        "eau"
+       ],
+       "البحر": [
+        "la mer",
+        "بَحْرٌ",
+        "n",
+        "mer"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ التَّلَامِيذُ الْآخَرُونَ يَلْبَسُونَ قُمْصَانًا مُوَحَّدَةً وَيَتَكَلَّمُونَ بِثِقَةٍ كَبِيرَةٍ، وَكَانَ كَثِيرٌ مِنْ مَشَارِيعِهِمْ لَامِعًا وَجَدِيدًا.",
+      "fr": "Les autres élèves portaient des chemises assorties et parlaient avec beaucoup d'assurance, et beaucoup de leurs projets étaient brillants et neufs.",
+      "g": {
+       "التلاميذ": [
+        "les élèves",
+        "تِلْمِيذٌ",
+        "n",
+        "élève"
+       ],
+       "الآخرون": [
+        "autres",
+        "آخَرُ",
+        "a",
+        "autre"
+       ],
+       "يلبسون": [
+        "portent",
+        "لَبِسَ",
+        "v",
+        "porter"
+       ],
+       "قمصانا": [
+        "des chemises",
+        "قَمِيصٌ",
+        "n",
+        "chemise"
+       ],
+       "موحدة": [
+        "assorties",
+        "مُوَحَّدٌ",
+        "a",
+        "uniforme"
+       ],
+       "ويتكلمون": [
+        "et parlent",
+        "تَكَلَّمَ",
+        "v",
+        "parler"
+       ],
+       "بثقة": [
+        "avec assurance",
+        "ثِقَةٌ",
+        "n",
+        "confiance"
+       ],
+       "كبيرة": [
+        "grande",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ],
+       "وكان": [
+        "et étaient",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "كثير": [
+        "beaucoup",
+        "كَثِيرٌ",
+        "n",
+        "beaucoup"
+       ],
+       "مشاريعهم": [
+        "leurs projets",
+        "مَشْرُوعٌ",
+        "n",
+        "projet"
+       ],
+       "لامعا": [
+        "brillant",
+        "لَامِعٌ",
+        "a",
+        "brillant"
+       ],
+       "وجديدا": [
+        "et neuf",
+        "جَدِيدٌ",
+        "a",
+        "nouveau"
+       ]
+      }
+     },
+     {
+      "ar": "نَظَرَ بِلَالٌ إِلَى نُسْخَتِهِمْ، فَرَأَى الطِّلَاءَ الْمُتَقَشِّرَ وَالْأَسْلَاكَ الْمَلْفُوفَةَ بِالشَّرِيطِ اللَّاصِقِ، وَهَمَسَ: «تَبْدُو نُسْخَتُنَا فَقِيرَةً جِدًّا هُنَا.»",
+      "fr": "Bilal regarda leur modèle, vit la peinture écaillée et les fils entourés de ruban adhésif, et murmura : « Notre modèle a l'air bien pauvre ici. »",
+      "g": {
+       "نظر": [
+        "regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "بلال": [
+        "Bilal",
+        "بِلَالٌ",
+        "np"
+       ],
+       "نسختهم": [
+        "leur modèle",
+        "نُسْخَةٌ",
+        "n",
+        "copie"
+       ],
+       "فرأى": [
+        "et vit",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "الطلاء": [
+        "la peinture",
+        "طِلَاءٌ",
+        "n",
+        "peinture"
+       ],
+       "المتقشر": [
+        "écaillée",
+        "مُتَقَشِّرٌ",
+        "a",
+        "écaillé"
+       ],
+       "والأسلاك": [
+        "et les fils",
+        "سِلْكٌ",
+        "n",
+        "fil"
+       ],
+       "الملفوفة": [
+        "enroulés",
+        "مَلْفُوفٌ",
+        "a",
+        "enroulé"
+       ],
+       "بالشريط": [
+        "de ruban",
+        "شَرِيطٌ",
+        "n",
+        "ruban"
+       ],
+       "اللاصق": [
+        "adhésif",
+        "لَاصِقٌ",
+        "a",
+        "collant"
+       ],
+       "وهمس": [
+        "et murmura",
+        "هَمَسَ",
+        "v",
+        "murmurer"
+       ],
+       "تبدو": [
+        "semble",
+        "بَدَا",
+        "v",
+        "sembler"
+       ],
+       "نسختنا": [
+        "notre modèle",
+        "نُسْخَةٌ",
+        "n",
+        "copie"
+       ],
+       "فقيرة": [
+        "pauvre",
+        "فَقِيرٌ",
+        "a",
+        "pauvre"
+       ]
+      }
+     },
+     {
+      "ar": "أَمْسَكَتْ رِيمٌ بِيَدِهِ وَقَالَتْ: «لَيْسَتْ أَجْمَلَ مِضَخَّةٍ، لَكِنَّهَا الْوَحِيدَةُ الَّتِي سَتَسْقِي حَدِيقَةً حَقِيقِيَّةً.»",
+      "fr": "Rim lui saisit la main et dit : « Ce n'est pas la plus belle pompe, mais c'est la seule qui arrosera un vrai jardin. »",
+      "g": {
+       "أمسكت": [
+        "saisit",
+        "أَمْسَكَ",
+        "v",
+        "saisir"
+       ],
+       "ريم": [
+        "Rim",
+        "رِيمٌ",
+        "np"
+       ],
+       "بيده": [
+        "sa main",
+        "يَدٌ",
+        "n",
+        "main"
+       ],
+       "وقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "أجمل": [
+        "la plus belle",
+        "أَجْمَلُ",
+        "a",
+        "plus beau"
+       ],
+       "مضخة": [
+        "pompe",
+        "مِضَخَّةٌ",
+        "n",
+        "pompe"
+       ],
+       "لكنها": [
+        "mais elle",
+        "لَكِنَّ",
+        "c",
+        "mais"
+       ],
+       "الوحيدة": [
+        "la seule",
+        "وَحِيدٌ",
+        "a",
+        "seul"
+       ],
+       "ستسقي": [
+        "arrosera",
+        "سَقَى",
+        "v",
+        "arroser"
+       ],
+       "حديقة": [
+        "un jardin",
+        "حَدِيقَةٌ",
+        "n",
+        "jardin"
+       ],
+       "حقيقية": [
+        "véritable",
+        "حَقِيقِيٌّ",
+        "a",
+        "véritable"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ نَادَى الْمُنَادِي: «الْمَجْمُوعَةُ رَقْمُ سَبْعَةَ عَشَرَ، مِنْ قَرْيَةٍ قُرْبَ تُوزَرَ!»",
+      "fr": "Puis le présentateur appela : « Équipe numéro dix-sept, d'un village près de Tozeur ! »",
+      "g": {
+       "نادى": [
+        "appela",
+        "نَادَى",
+        "v",
+        "appeler"
+       ],
+       "المنادي": [
+        "le présentateur",
+        "مُنَادٍ",
+        "n",
+        "crieur"
+       ],
+       "المجموعة": [
+        "l'équipe",
+        "مَجْمُوعَةٌ",
+        "n",
+        "groupe"
+       ],
+       "رقم": [
+        "numéro",
+        "رَقْمٌ",
+        "n",
+        "numéro"
+       ],
+       "سبعة": [
+        "sept",
+        "سَبْعَةٌ",
+        "n",
+        "sept"
+       ],
+       "عشر": [
+        "dix",
+        "عَشَرَةٌ",
+        "n",
+        "dix"
+       ],
+       "قرية": [
+        "un village",
+        "قَرْيَةٌ",
+        "n",
+        "village"
+       ],
+       "قرب": [
+        "près de",
+        "قُرْبَ",
+        "r"
+       ],
+       "توزر": [
+        "Tozeur",
+        "تُوزَرُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "تَوَقَّفَ قَلْبُ عَزِيزٍ لِلَحْظَةٍ، ثُمَّ أَخَذَ الثَّلَاثَةُ نَفَسًا عَمِيقًا وَتَقَدَّمُوا نَحْوَ الْمِنَصَّةِ.",
+      "fr": "Le cœur d'Aziz s'arrêta un instant, puis les trois amis prirent une profonde inspiration et s'avancèrent vers l'estrade.",
+      "g": {
+       "توقف": [
+        "s'arrêta",
+        "تَوَقَّفَ",
+        "v",
+        "s'arrêter"
+       ],
+       "قلب": [
+        "le cœur de",
+        "قَلْبٌ",
+        "n",
+        "cœur"
+       ],
+       "عزيز": [
+        "Aziz",
+        "عَزِيزٌ",
+        "np"
+       ],
+       "للحظة": [
+        "un instant",
+        "لَحْظَةٌ",
+        "n",
+        "instant"
+       ],
+       "أخذ": [
+        "prirent",
+        "أَخَذَ",
+        "v",
+        "prendre"
+       ],
+       "الثلاثة": [
+        "les trois",
+        "ثَلَاثَةٌ",
+        "n",
+        "trois"
+       ],
+       "نفسا": [
+        "un souffle",
+        "نَفَسٌ",
+        "n",
+        "souffle"
+       ],
+       "عميقا": [
+        "profond",
+        "عَمِيقٌ",
+        "a",
+        "profond"
+       ],
+       "وتقدموا": [
+        "et avancèrent",
+        "تَقَدَّمَ",
+        "v",
+        "avancer"
+       ],
+       "المنصة": [
+        "l'estrade",
+        "مِنَصَّةٌ",
+        "n",
+        "estrade"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الثَّانِيَ عَشَرَ: قَاعَةُ الْمُسَابَقَةِ",
+   "titreFr": "Chapitre 12 : La salle du concours"
+  }
+ ]
+}

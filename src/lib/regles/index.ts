@@ -12,6 +12,12 @@ import { AR_CONJUGAISON_C } from "./arabe/conjugaison-c";
 import { AR_GRAMMAIRE_A } from "./arabe/grammaire-a";
 import { AR_GRAMMAIRE_B } from "./arabe/grammaire-b";
 import { AR_GRAMMAIRE_C } from "./arabe/grammaire-c";
+import { AR_CONJUGAISON_PLUS_A } from "./arabe/conjugaison-plus-a";
+import { AR_CONJUGAISON_PLUS_B } from "./arabe/conjugaison-plus-b";
+import { AR_CONJUGAISON_PLUS_C } from "./arabe/conjugaison-plus-c";
+import { AR_GRAMMAIRE_PLUS_A } from "./arabe/grammaire-plus-a";
+import { AR_GRAMMAIRE_PLUS_B } from "./arabe/grammaire-plus-b";
+import { AR_GRAMMAIRE_PLUS_C } from "./arabe/grammaire-plus-c";
 import type { Ajout, Lecon, Niveau, Section } from "./types";
 
 /**
@@ -63,7 +69,7 @@ export const SECTIONS_AR: Section[] = [
     accroche: "En arabe, trois lettres portent un sens (ك ت ب : écrire) et le verbe les habille : une terminaison pour le passé, un préfixe pour le présent, un moule pour chaque nuance. Entre dans l'atelier et fabrique les verbes de tes propres mains.",
     heros: "🌴",
     grades: { A1: "Apprenti", A2: "Compagnon", B1: "Artisan", B2: "Maître artisan", C1: "Orfèvre des racines", C2: "Gardien de l'atelier" },
-    lecons: [...AR_CONJUGAISON_A, ...AR_CONJUGAISON_B, ...AR_CONJUGAISON_C],
+    lecons: inserer([...AR_CONJUGAISON_A, ...AR_CONJUGAISON_B, ...AR_CONJUGAISON_C], [...AR_CONJUGAISON_PLUS_A, ...AR_CONJUGAISON_PLUS_B, ...AR_CONJUGAISON_PLUS_C]),
   },
   {
     id: "ar-grammaire",
@@ -72,7 +78,7 @@ export const SECTIONS_AR: Section[] = [
     accroche: "Dans la médina, chaque mot porte un habit qui dit son rôle : la damma du sujet, la fatha du complément, la kasra après une préposition. Parcours ses ruelles : chaque règle est une porte, chaque voyelle finale un indice.",
     heros: "🕌",
     grades: { A1: "Visiteur", A2: "Voyageur", B1: "Habitant", B2: "Lettré", C1: "Savant", C2: "Gardien de la médina" },
-    lecons: [...AR_GRAMMAIRE_A, ...AR_GRAMMAIRE_B, ...AR_GRAMMAIRE_C],
+    lecons: inserer([...AR_GRAMMAIRE_A, ...AR_GRAMMAIRE_B, ...AR_GRAMMAIRE_C], [...AR_GRAMMAIRE_PLUS_A, ...AR_GRAMMAIRE_PLUS_B, ...AR_GRAMMAIRE_PLUS_C]),
   },
 ];
 

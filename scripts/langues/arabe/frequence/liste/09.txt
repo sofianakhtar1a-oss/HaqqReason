@@ -1,0 +1,500 @@
+4001 | رَحَلَ | partir, s'en aller | v | 
+4002 | عَاوَنَ | aider, coopérer avec | v | 
+4003 | أَمْسَى | devenir, se trouver le soir | v | 
+4004 | شَمِلَ | inclure, englober | v | 
+4005 | بَدَا | paraître, sembler | v | 
+4006 | تَأَلَّفَ | se composer de | v | 
+4007 | تَكَوَّنَ | se former, être composé | v | 
+4008 | أَحْدَثَ | provoquer, produire | v | 
+4009 | فَتَاةٌ | jeune fille | n | 
+4010 | وُجُودٌ | existence, présence | n | 
+4011 | عَدَمٌ | non-existence, absence, néant | n | 
+4012 | إِمْكَانٌ | possibilité | n | 
+4013 | كَلَامٌ | parole, discours | n | 
+4014 | قَوْلٌ | parole, dire | n | 
+4015 | كَنِيسَةٌ | église | n | 
+4016 | مَعْبَدٌ | temple | n | 
+4017 | نِقَابَةٌ | syndicat | n | 
+4018 | جَمْعِيَّةٌ | association | n | 
+4019 | نَاخِبٌ | électeur | n | 
+4020 | رَفِيقٌ | compagnon, camarade | n | 
+4021 | إِلٰهٌ | divinité, dieu | n | 
+4022 | جِنٌّ | djinns | n | 
+4023 | مُنَافِقٌ | hypocrite | n | 
+4024 | طَاعَةٌ | obéissance | n | 
+4025 | مَعْصِيَةٌ | désobéissance, péché | n | 
+4026 | حَسَنَةٌ | bonne action, bienfait | n | 
+4027 | سَيِّئَةٌ | mauvaise action | n | 
+4028 | شَقَاءٌ | malheur, misère | n | 
+4029 | فَرْعٌ | branche, section | n | 
+4030 | وِفْقَ | conformément à | prep | 
+4031 | بِشَأْنِ | au sujet de, concernant | prep | 
+4032 | حِيَالَ | à l'égard de, face à | prep | 
+4033 | تُجَاهَ | envers, en direction de | prep | 
+4034 | إِزَاءَ | face à, devant | prep | 
+4035 | عَقِبَ | à la suite de, après | prep | 
+4036 | إِثْرَ | à la suite de | prep | 
+4037 | مُقَابِلَ | en échange de, face à | prep | 
+4038 | بِجِوَارِ | à côté de | prep | 
+4039 | أَقَلُّ | moins, moindre | adj | 
+4040 | شِبْهٌ | semblant, quasi- | n | 
+4041 | اللَّاتِي | qui (pluriel féminin) | pron | 
+4042 | أَنْتُنَّ | vous (pluriel féminin) | pron | 
+4043 | هُمَا | eux deux, elles deux | pron | 
+4044 | مَا زَالَ | ne pas cesser d'être, être encore | expr | 
+4045 | نَاقِصٌ | incomplet, défectueux | adj | 
+4046 | مُقَيَّدٌ | enchaîné, limité | adj | 
+4047 | تَنْسِيقٌ | coordination | n | 
+4048 | تَخْطِيطٌ | planification | n | 
+4049 | تَطْوِيرٌ | développement, amélioration | n | 
+4050 | تَحْسِينٌ | amélioration | n | 
+4051 | مُكَافَحَةٌ | lutte | n | 
+4052 | مُحَارَبَةٌ | combat, lutte | n | 
+4053 | رِعَايَةٌ | soin, patronage | n | 
+4054 | وِقَايَةٌ | prévention | n | 
+4055 | إِغَاثَةٌ | secours | n | 
+4056 | إِصَابَةٌ | blessure, atteinte | n | 
+4057 | اِشْتِبَاكٌ | accrochage, affrontement | n | 
+4058 | مُحَاكَمَةٌ | procès | n | 
+4059 | مُبَاحَثَاتٌ | pourparlers | n | 
+4060 | مُحَادَثَاتٌ | entretiens, pourparlers | n | 
+4061 | لِقَاءٌ | rencontre | n | 
+4062 | مُقَاطَعَةٌ | boycott, province | n | 
+4063 | تَرَشُّحٌ | candidature | n | 
+4064 | اِسْتِقَالَةٌ | démission | n | 
+4065 | تَعْيِينٌ | nomination | n | 
+4066 | إِقَالَةٌ | limogeage | n | 
+4067 | وِزَارِيٌّ | ministériel | adj | 
+4068 | إِنْفَاقٌ | dépense | n | 
+4069 | نُمُوٌّ | croissance | n | 
+4070 | اِسْتِرَاتِيجِيَّةٌ | stratégie | n | 
+4071 | جِهَةٌ | côté, direction, organisme | n | 
+4072 | طَرَفٌ | partie, extrémité | n | 
+4073 | مِقْيَاسٌ | échelle, mesure | n | 
+4074 | اِعْتِقَادٌ | croyance | n | 
+4075 | عَاقِبَةٌ | conséquence, issue | n | 
+4076 | قَيْدٌ | entrave, restriction | n | 
+4077 | مُخْطِئٌ | qui se trompe | adj | 
+4078 | مُحِقٌّ | qui a raison | adj | 
+4079 | ضَارٌّ | nuisible | adj | 
+4080 | نَافِعٌ | utile | adj | 
+4081 | حَامِضٌ | acide, aigre | adj | 
+4082 | رَطْبٌ | humide | adj | 
+4083 | جَافٌّ | sec | adj | 
+4084 | مُبَلَّلٌ | mouillé | adj | 
+4085 | أَمْلَسُ | lisse | adj | 
+4086 | نَاعِمٌ | doux, souple | adj | 
+4087 | لَامِعٌ | brillant | adj | 
+4088 | بَاهِتٌ | terne, pâle | adj | 
+4089 | ضَحْلٌ | peu profond | adj | 
+4090 | مُتَحَرِّكٌ | mobile | adj | 
+4091 | مُنْتَظِمٌ | régulier | adj | 
+4092 | وَاثِقٌ | confiant | adj | 
+4093 | مَرِحٌ | gai, enjoué | adj | 
+4094 | جَادٌّ | sérieux | adj | 
+4095 | مَاهِرٌ | habile | adj | 
+4096 | مُبْتَدِئٌ | débutant | n | 
+4097 | مُحْتَرِفٌ | professionnel | n | 
+4098 | عَجُولٌ | impatient | adj | 
+4099 | فَظٌّ | rude, brutal | adj | 
+4100 | كَارِهٌ | qui déteste | adj | 
+4101 | مُتَعَصِّبٌ | fanatique | adj | 
+4102 | مُسَالِمٌ | pacifique | adj | 
+4103 | عُدْوَانِيٌّ | agressif | adj | 
+4104 | مُرْتَاحٌ | à l'aise, reposé | adj | 
+4105 | مُطْمَئِنٌّ | rassuré, serein | adj | 
+4106 | مَسْرُورٌ | ravi | adj | 
+4107 | مُتَضَايِقٌ | contrarié, gêné | adj | 
+4108 | غَائِبٌ | absent | adj | 
+4109 | هَزِيلٌ | maigre, chétif | adj | 
+4110 | سَمِينٌ | gras, gros | adj | 
+4111 | نَحِيفٌ | mince, maigre | adj | 
+4112 | وَافِرٌ | abondant | adj | 
+4113 | شَحِيحٌ | rare, avare | adj | 
+4114 | مُسْتَقْبَلِيٌّ | futur, futuriste | adj | 
+4115 | مُؤَجَّلٌ | reporté | adj | 
+4116 | مُنْقَطِعٌ | interrompu | adj | 
+4117 | أَجَلٌ | terme, échéance, heure de la mort | n | 
+4118 | أَمَدٌ | durée, limite | n | 
+4119 | بَأْسٌ | force, violence, mal | n | 
+4120 | بُشْرَى | bonne nouvelle | n | 
+4121 | بَلَاءٌ | épreuve, calamité | n | 
+4122 | ثَوَابٌ | récompense (divine) | n | 
+4123 | جَزَاءٌ | rétribution, récompense | n | 
+4124 | خُلْدٌ | éternité | n | 
+4125 | رُشْدٌ | droiture, discernement | n | 
+4126 | شَفَاعَةٌ | intercession | n | 
+4127 | ضُرٌّ | mal, dommage | n | 
+4128 | عَرْشٌ | trône | n | 
+4129 | غَيْبٌ | invisible, mystère | n | 
+4130 | غَفْلَةٌ | inattention, insouciance | n | 
+4131 | فُرْقَانٌ | critère de discernement | n | 
+4132 | كَيْدٌ | ruse, machination | n | 
+4133 | لَوْحٌ | tablette, planche | n | 
+4134 | مَتَاعٌ | biens, jouissance, marchandise | n | 
+4135 | مَشِيئَةٌ | volonté (divine) | n | 
+4136 | مُلْكٌ | royauté, souveraineté | n | 
+4137 | مَلَكُوتٌ | royaume (céleste) | n | 
+4138 | نَجْوَى | confidence, aparté | n | 
+4139 | نَذِيرٌ | avertisseur | n | 
+4140 | نَصِيرٌ | allié, défenseur | n | 
+4141 | هِدَايَةٌ | guidance | n | 
+4142 | وَعِيدٌ | menace | n | 
+4143 | آجِلٌ | futur, différé | adj | 
+4144 | رُبُوبِيَّةٌ | seigneurie (de Dieu) | n | 
+4145 | أُلُوهِيَّةٌ | divinité | n | 
+4146 | نُبُوَّةٌ | prophétie | n | 
+4147 | مُعْجِزَةٌ | miracle | n | 
+4148 | بَشَارَةٌ | bonne nouvelle | n | 
+4149 | إِنْذَارٌ | avertissement, ultimatum | n | 
+4150 | تَحْذِيرٌ | mise en garde | n | 
+4151 | خُشُوعٌ | recueillement | n | 
+4152 | إِنَابَةٌ | retour repentant vers Dieu | n | 
+4153 | رَجَاءٌ | espoir, prière | n | 
+4154 | رَهْبَةٌ | crainte, effroi | n | 
+4155 | تَوَكُّلٌ | confiance en Dieu | n | 
+4156 | زُهْدٌ | renoncement | n | 
+4157 | وَرَعٌ | scrupule, piété | n | 
+4158 | مَحَبَّةٌ | affection, amour | n | 
+4159 | وِتْرٌ | prière impaire (witr), nombre impair | n | 
+4160 | نَافِلَةٌ | prière surérogatoire | n | 
+4161 | تَطَوُّعٌ | acte volontaire | n | 
+4162 | قِيَامٌ | station debout, prière nocturne | n | 
+4163 | قُنُوتٌ | dévotion, invocation dans la prière | n | 
+4164 | سَهْوٌ | inadvertance, oubli | n | 
+4165 | تَكْبِيرٌ | formule « Allahou akbar » | n | 
+4166 | تَحْمِيدٌ | louange (alhamdulillah) | n | 
+4167 | تَهْلِيلٌ | formule « lâ ilâha illâ Allah » | n | 
+4168 | تَلْبِيَةٌ | réponse (labbayk), appel du pèlerin | n | 
+4169 | سَعْيٌ | effort, marche entre Safa et Marwa | n | 
+4170 | مَنَاسِكُ | rites (du pèlerinage) | n | 
+4171 | حَاجٌّ | pèlerin | n | 
+4172 | فِدْيَةٌ | rançon, compensation | n | 
+4173 | كَفَّارَةٌ | expiation | n | 
+4174 | نَذْرٌ | vœu | n | 
+4175 | قَسَمٌ | serment | n | 
+4176 | حَلِفٌ | serment, alliance | n | 
+4177 | خِتَانٌ | circoncision | n | 
+4178 | تَسْمِيَةٌ | dénomination, « Bismillah » | n | 
+4179 | كَفَنٌ | linceul | n | 
+4180 | لَحْدٌ | niche funéraire | n | 
+4181 | دَفْنٌ | enterrement | n | 
+4182 | أَمَانٌ | sécurité, protection | n | 
+4183 | أَمْنِيَّةٌ | souhait | n | 
+4184 | إِيمَانِيٌّ | de foi | adj | 
+4185 | تَقِيٌّ | pieux | adj | 
+4186 | وَرِعٌ | scrupuleux, pieux | adj | 
+4187 | قَانِتٌ | dévot, obéissant | adj | 
+4188 | مُسْلِمَةٌ | musulmane | n | 
+4189 | مُسْتَضْعَفٌ | opprimé, faible | n | 
+4190 | مُشْرِكٌ | associateur, polythéiste | n | 
+4191 | أُسْوَةٌ | exemple, modèle | n | 
+4192 | قُدْوَةٌ | modèle à suivre | n | 
+4193 | اِقْتِدَاءٌ | imitation d'un modèle | n | 
+4194 | إِمَامَةٌ | imamat, direction de la prière | n | 
+4195 | بَيْعَةٌ | serment d'allégeance | n | 
+4196 | إِجْمَاعٌ | consensus | n | 
+4197 | مَقَاصِدُ | finalités, objectifs | n | 
+4198 | أُصُولٌ | principes, fondements, ascendants | n | 
+4199 | فُرُوعٌ | branches, ramifications | n | 
+4200 | نَاسِخٌ | abrogeant | adj | 
+4201 | مَنْسُوخٌ | abrogé | adj | 
+4202 | مُحْكَمٌ | explicite, clair (verset) | adj | 
+4203 | سَنَدٌ | chaîne de transmission, appui | n | 
+4204 | مَتْنٌ | texte (d'un hadith) | n | 
+4205 | رَاوٍ | transmetteur | n | 
+4206 | حَسَنٌ | bon, hasan (hadith de bonne authenticité) | adj | 
+4207 | مُتَوَاتِرٌ | transmis par de nombreuses chaînes | adj | 
+4208 | أَنْبَتَ | faire pousser | v | 
+4209 | أَثْقَلَ | alourdir, surcharger | v | 
+4210 | أَخْمَدَ | éteindre, étouffer | v | 
+4211 | أَخْلَفَ | manquer à sa promesse | v | 
+4212 | أَخْلَى | évacuer, vider | v | 
+4213 | أَخْضَعَ | soumettre | v | 
+4214 | بَخِلَ | être avare | v | 
+4215 | بَرَعَ | exceller | v | 
+4216 | بَرْهَنَ | démontrer | v | 
+4217 | بَهَرَ | éblouir | v | 
+4218 | تَجَاهَلَ | ignorer | v | 
+4219 | تَجَرَّأَ | oser | v | 
+4220 | تَجَوَّلَ | se promener, circuler | v | 
+4221 | تَخَطَّى | dépasser, franchir | v | 
+4222 | تَدَفَّقَ | affluer, couler abondamment | v | 
+4223 | تَرَحَّمَ | implorer la miséricorde pour | v | 
+4224 | تَزَايَدَ | s'accroître | v | 
+4225 | تَسَابَقَ | faire la course | v | 
+4226 | تَسَبَّبَ | causer, provoquer | v | 
+4227 | تَسَرَّعَ | se précipiter | v | 
+4228 | تَشَبَّثَ | s'accrocher, tenir à | v | 
+4229 | تَصَادَفَ | coïncider, se trouver par hasard | v | 
+4230 | تَصَالَحَ | se réconcilier | v | 
+4231 | تَضَرَّرَ | subir un dommage | v | 
+4232 | تَعَاطَفَ | compatir | v | 
+4233 | تَعَجَّبَ | s'étonner | v | 
+4234 | تَعَذَّرَ | être impossible | v | 
+4235 | تَعَمَّقَ | approfondir | v | 
+4236 | تَفَاخَرَ | se vanter | v | 
+4237 | تَفَاوَضَ | négocier | v | 
+4238 | تَفَحَّصَ | examiner minutieusement | v | 
+4239 | تَفَرَّغَ | se libérer, se consacrer à | v | 
+4240 | تَكَاثَرَ | se multiplier | v | 
+4241 | تَكَبَّرَ | s'enorgueillir | v | 
+4242 | تَمَادَى | persister, aller trop loin | v | 
+4243 | تَمَسَّكَ | s'attacher à, tenir à | v | 
+4244 | تَنَقَّلَ | se déplacer | v | 
+4245 | جَهَّزَ | équiper, préparer | v | 
+4246 | حَاوَرَ | dialoguer avec | v | 
+4247 | خَرَقَ | percer, violer | v | 
+4248 | خَزَنَ | stocker | v | 
+4249 | خَشِيَ | craindre | v | 
+4250 | خَصَّصَ | affecter, consacrer | v | 
+4251 | خَمَّنَ | deviner, estimer | v | 
+4252 | خَيَّمَ | camper, planer sur | v | 
+4253 | دَاوَمَ | persévérer, être assidu | v | 
+4254 | دَقَّقَ | vérifier avec soin | v | 
+4255 | دَلَّلَ | démontrer, gâter | v | 
+4256 | دَمَجَ | fusionner, intégrer | v | 
+4257 | دَنَا | s'approcher | v | 
+4258 | دَهِشَ | être stupéfait | v | 
+4259 | ذَابَ | fondre | v | 
+4260 | ذَهِلَ | être stupéfait, oublier | v | 
+4261 | ذَوَّبَ | dissoudre, faire fondre | v | 
+4262 | رَافَقَ | accompagner | v | 
+4263 | رَسَخَ | s'enraciner | v | 
+4264 | رَشَّحَ | présenter comme candidat | v | 
+4265 | رَوَّجَ | promouvoir, faire circuler | v | 
+4266 | رَوَّعَ | terrifier | v | 
+4267 | زَخْرَفَ | décorer, orner | v | 
+4268 | زَعْزَعَ | ébranler | v | 
+4269 | زَوَّرَ | falsifier, contrefaire | v | 
+4270 | سَادَ | régner, prévaloir | v | 
+4271 | سَدَّدَ | régler (une dette), viser | v | 
+4272 | سَرَّعَ | accélérer | v | 
+4273 | سَلَّحَ | armer | v | 
+4274 | سَنَحَ | se présenter (occasion) | v | 
+4275 | سَيْطَرَ | dominer, contrôler | v | 
+4276 | سَيَّسَ | politiser | v | 
+4277 | شَتَّتَ | disperser | v | 
+4278 | شَدَّدَ | renforcer, insister sur | v | 
+4279 | شَرَدَ | s'égarer, s'enfuir | v | 
+4280 | شَطَبَ | rayer, biffer | v | 
+4281 | شَكَّ | douter | v | 
+4282 | شَوَّهَ | défigurer, déformer | v | 
+4283 | صَارَعَ | lutter | v | 
+4284 | صَبَغَ | teindre | v | 
+4285 | صَفَّى | purifier, liquider | v | 
+4286 | صَقَلَ | polir | v | 
+4287 | صَوَّبَ | corriger, pointer | v | 
+4288 | ضَايَقَ | importuner | v | 
+4289 | ضَبَطَ | régler, maîtriser, saisir | v | 
+4290 | ضَلَّلَ | égarer, tromper | v | 
+4291 | طَارَدَ | poursuivre | v | 
+4292 | طَعَنَ | poignarder, contester | v | 
+4293 | طَمَسَ | effacer, oblitérer | v | 
+4294 | طَوَّقَ | encercler | v | 
+4295 | ظَلَّلَ | ombrager | v | 
+4296 | عَجَّلَ | hâter | v | 
+4297 | عَرَّبَ | arabiser, traduire en arabe | v | 
+4298 | عَرْقَلَ | entraver | v | 
+4299 | عَزَلَ | destituer, isoler | v | 
+4300 | عَشِقَ | aimer passionnément | v | 
+4301 | عَصَفَ | souffler violemment | v | 
+4302 | عَطَفَ | incliner, avoir de la compassion | v | 
+4303 | عَمَّمَ | généraliser | v | 
+4304 | عَاقَ | empêcher, entraver | v | 
+4305 | غَامَرَ | s'aventurer, risquer | v | 
+4306 | غَاصَ | plonger | v | 
+4307 | غَالَى | exagérer | v | 
+4308 | غَذَّى | nourrir, alimenter | v | 
+4309 | غَرَّدَ | gazouiller | v | 
+4310 | غَشِيَ | couvrir, envelopper | v | 
+4311 | غَلَّفَ | emballer, envelopper | v | 
+4312 | فَارَقَ | quitter, se séparer de | v | 
+4313 | فَخَرَ | se glorifier | v | 
+4314 | فَدَى | racheter, sacrifier pour | v | 
+4315 | فَرَغَ | finir, se vider | v | 
+4316 | فَزِعَ | s'effrayer | v | 
+4317 | قَلَّلَ | réduire, diminuer | v | 
+4318 | قَنِعَ | se contenter | v | 
+4319 | كَافَأَ | récompenser | v | 
+4320 | كَبَحَ | freiner, réprimer | v | 
+4321 | كَثَّفَ | intensifier | v | 
+4322 | كَسِلَ | être paresseux | v | 
+4323 | كَسَا | vêtir | v | 
+4324 | لَاقَى | rencontrer, subir | v | 
+4325 | لَامَ | blâmer | v | 
+4326 | لَبِثَ | demeurer | v | 
+4327 | لَحَظَ | remarquer | v | 
+4328 | لَسَعَ | piquer | v | 
+4329 | لَفَتَ | tourner, attirer (l'attention) | v | 
+4330 | لَقَّنَ | inculquer, souffler | v | 
+4331 | لَمَحَ | apercevoir | v | 
+4332 | لَهَثَ | haleter | v | 
+4333 | مَانَعَ | s'opposer | v | 
+4334 | مَارَسَ | pratiquer, exercer | v | 
+4335 | مَاطَلَ | faire traîner | v | 
+4336 | مَحَا | effacer | v | 
+4337 | مَدَّدَ | prolonger | v | 
+4338 | مَزَّقَ | déchirer | v | 
+4339 | مَضَغَ | mâcher | v | 
+4340 | مَكَّنَ | rendre possible, donner les moyens | v | 
+4341 | مَوَّلَ | financer | v | 
+4342 | مَاثَلَ | ressembler à | v | 
+4343 | أَسْرٌ | captivité | n | 
+4344 | أُسْطُولٌ | flotte | n | 
+4345 | بُؤْسٌ | misère | n | 
+4346 | بَاخِرَةٌ | navire à vapeur | n | 
+4347 | بُخَارٌ | vapeur | n | 
+4348 | بَرِيقٌ | éclat | n | 
+4349 | بَصْمَةٌ | empreinte | n | 
+4350 | بِطَانَةٌ | doublure, entourage | n | 
+4351 | بَعْثَةٌ | mission, délégation | n | 
+4352 | بُقْعَةٌ | tache, endroit | n | 
+4353 | بَقِيَّةٌ | reste | n | 
+4354 | بَلَاطٌ | carrelage, cour royale | n | 
+4355 | بَلَدِيَّةٌ | municipalité | n | 
+4356 | بُنْدُقِيَّةٌ | fusil | n | 
+4357 | بِنْيَةٌ | structure, constitution | n | 
+4358 | بَهْجَةٌ | joie, éclat | n | 
+4359 | تَاجٌ | couronne | n | 
+4360 | تَبِعَةٌ | conséquence, responsabilité | n | 
+4361 | تَجْدِيدٌ | renouvellement | n | 
+4362 | تَجْسِيدٌ | incarnation | n | 
+4363 | تَحَرُّشٌ | harcèlement | n | 
+4364 | تَحْرِيفٌ | altération, falsification | n | 
+4365 | تَحْصِيلٌ | acquisition, études | n | 
+4366 | تُحْفَةٌ | objet précieux, chef-d'œuvre | n | 
+4367 | تَحَكُّمٌ | contrôle, maîtrise | n | 
+4368 | تَخَصُّصٌ | spécialité | n | 
+4369 | تَدْبِيرٌ | gestion, mesure | n | 
+4370 | تَدْخِينٌ | tabagisme | n | 
+4371 | تَرْحِيبٌ | accueil | n | 
+4372 | تَرْشِيحٌ | candidature, proposition | n | 
+4373 | تَرْقِيَةٌ | promotion | n | 
+4374 | تَسَارُعٌ | accélération | n | 
+4375 | تَسَرُّبٌ | fuite, infiltration | n | 
+4376 | تَشْرِيعٌ | législation | n | 
+4377 | تَشْكِيلٌ | formation, composition | n | 
+4378 | تَصْفِيَةٌ | liquidation, purification | n | 
+4379 | تَطَلُّعٌ | aspiration | n | 
+4380 | تَعْطِيلٌ | blocage, suspension | n | 
+4381 | تَعْقِيدٌ | complication | n | 
+4382 | تَغْذِيَةٌ | alimentation | n | 
+4383 | تَفَاؤُلٌ | optimisme | n | 
+4384 | تَلَاعُبٌ | manipulation | n | 
+4385 | تِمْثَالٌ | statue | n | 
+4386 | تَمْدِيدٌ | prolongation | n | 
+4387 | تُهْمَةٌ | accusation | n | 
+4388 | تَيَّارٌ | courant | n | 
+4389 | ثَبَاتٌ | stabilité, fermeté | n | 
+4390 | ثَقْبٌ | trou | n | 
+4391 | ثَنَاءٌ | éloge | n | 
+4392 | جَامِعٌ | grande mosquée, universel | n | 
+4393 | جُثَّةٌ | cadavre | n | 
+4394 | جَدْوَلٌ | tableau, calendrier | n | 
+4395 | جُرْأَةٌ | audace | n | 
+4396 | جُرْعَةٌ | dose, gorgée | n | 
+4397 | جَلْسَةٌ | séance, session | n | 
+4398 | جَمَالٌ | beauté | n | 
+4399 | جَنَاحٌ | aile | n | 
+4400 | جِنَايَةٌ | crime, délit grave | n | 
+4401 | جِنْسٌ | genre, espèce, sexe | n | 
+4402 | جُهْدٌ | effort | n | 
+4403 | جَوْدَةٌ | qualité | n | 
+4404 | جَوْلَةٌ | tour, round | n | 
+4405 | حِرْمَانٌ | privation | n | 
+4406 | حِسٌّ | sens, sensation | n | 
+4407 | حِضْنٌ | giron, étreinte | n | 
+4408 | حُطَامٌ | débris | n | 
+4409 | حُفْرَةٌ | fosse, trou | n | 
+4410 | حَلَاوَةٌ | douceur | n | 
+4411 | حَمَاسٌ | enthousiasme | n | 
+4412 | حَنِينٌ | nostalgie | n | 
+4413 | حَوَالَةٌ | virement, mandat | n | 
+4414 | حَوْضٌ | bassin | n | 
+4415 | حِيَادٌ | neutralité | n | 
+4416 | حَيَوِيَّةٌ | vitalité | n | 
+4417 | خُرَافَةٌ | superstition, fable | n | 
+4418 | خَزِينَةٌ | trésor, caisse | n | 
+4419 | خُصُوبَةٌ | fertilité | n | 
+4420 | خِفَّةٌ | légèreté | n | 
+4421 | خَلَاصٌ | salut, délivrance | n | 
+4422 | خَنْدَقٌ | tranchée, fossé | n | 
+4423 | خَيْطٌ | fil | n | 
+4424 | دَاءٌ | maladie, mal | n | 
+4425 | دِرْعٌ | cuirasse, bouclier | n | 
+4426 | دِعَايَةٌ | propagande, publicité | n | 
+4427 | دِفْءٌ | chaleur douce | n | 
+4428 | دُفْعَةٌ | versement, lot | n | 
+4429 | دَمْعَةٌ | larme | n | 
+4430 | دَمَارٌ | destruction | n | 
+4431 | دَوْرَةٌ | cycle, session, stage | n | 
+4432 | دَوِيٌّ | grondement, vacarme | n | 
+4433 | دِيكٌ | coq | n | 
+4434 | رَأْفَةٌ | compassion | n | 
+4435 | رُتْبَةٌ | grade, rang | n | 
+4436 | رُجُولَةٌ | virilité | n | 
+4437 | رِدَاءٌ | manteau, vêtement du haut | n | 
+4438 | رِدَّةٌ | apostasie | n | 
+4439 | رِشْوَةٌ | pot-de-vin | n | 
+4440 | رَصَاصٌ | plomb, balles | n | 
+4441 | رَصِيدٌ | solde, capital | n | 
+4442 | رُطُوبَةٌ | humidité | n | 
+4443 | رُعْبٌ | terreur | n | 
+4444 | رَغِيفٌ | pain (miche) | n | 
+4445 | رَفَاهِيَةٌ | bien-être, luxe | n | 
+4446 | رَقَابَةٌ | contrôle, censure | n | 
+4447 | رُكُوبٌ | action de monter | n | 
+4448 | رَمَادٌ | cendre | n | 
+4449 | رَوْضَةٌ | jardin, maternelle | n | 
+4450 | زَعَامَةٌ | leadership | n | 
+4451 | زُقَاقٌ | ruelle | n | 
+4452 | زِمَامٌ | bride, rênes | n | 
+4453 | زَوَالٌ | disparition, midi | n | 
+4454 | زَيْتٌ | huile | n | 
+4455 | سِتَارٌ | rideau, voile | n | 
+4456 | سَجِينٌ | prisonnier | n | 
+4457 | سِحْرٌ | magie, sorcellerie | n | 
+4458 | سُخْرِيَةٌ | moquerie | n | 
+4459 | سَرِقَةٌ | vol | n | 
+4460 | سُقُوطٌ | chute | n | 
+4461 | سُكُوتٌ | silence | n | 
+4462 | سَلْبِيَّةٌ | négativité, passivité | n | 
+4463 | سِلْسِلَةٌ | chaîne, série | n | 
+4464 | سَمَاحٌ | permission, tolérance | n | 
+4465 | سُمْعَةٌ | réputation | n | 
+4466 | سُهُولَةٌ | facilité | n | 
+4467 | سُوءٌ | mal, mauvais état | n | 
+4468 | سَيْفٌ | épée | n | 
+4469 | سَيْلٌ | torrent | n | 
+4470 | شُبَّاكٌ | fenêtre, guichet | n | 
+4471 | شَبَحٌ | fantôme | n | 
+4472 | شَرِيحَةٌ | tranche, couche (sociale) | n | 
+4473 | شِعَارٌ | slogan, emblème | n | 
+4474 | شَغَبٌ | émeute, tumulte | n | 
+4475 | شَغَفٌ | passion, vif intérêt | n | 
+4476 | شَمَاتَةٌ | joie malsaine devant le malheur d'autrui | n | 
+4477 | شَمْعٌ | cire, bougie | n | 
+4478 | شُهْرَةٌ | célébrité | n | 
+4479 | شَهْوَةٌ | désir, convoitise | n | 
+4480 | شَوْقٌ | désir ardent | n | 
+4481 | شَوْكٌ | épines | n | 
+4482 | صَخْرٌ | roche | n | 
+4483 | صَدَاقَةٌ | amitié | n | 
+4484 | صَدْمَةٌ | choc | n | 
+4485 | صَدًى | écho | n | 
+4486 | صَرَاحَةٌ | franchise | n | 
+4487 | صَرْخَةٌ | cri | n | 
+4488 | صُعُوبَةٌ | difficulté | n | 
+4489 | صَفْقَةٌ | marché, transaction | n | 
+4490 | صِلَةٌ | lien, relation | n | 
+4491 | صِيَانَةٌ | entretien | n | 
+4492 | صِيغَةٌ | forme, formule | n | 
+4493 | ضَجَّةٌ | tapage | n | 
+4494 | ضَجِيجٌ | bruit, vacarme | n | 
+4495 | ضَرَرٌ | dommage | n | 
+4496 | طَحِينٌ | farine | n | 
+4497 | طُوفَانٌ | déluge | n | 
+4498 | طَيَّارٌ | pilote | n | 
+4499 | طَيْفٌ | spectre, fantôme | n | 
+4500 | طِينٌ | argile, boue | n | 

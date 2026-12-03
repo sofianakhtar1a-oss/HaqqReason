@@ -1,0 +1,592 @@
+{
+  "id": "tx-b1-histoire-d-une-ville",
+  "niveau": "B1",
+  "titre": "تَارِيخُ مَدِينَةٍ",
+  "titreFr": "Histoire d'une ville",
+  "phrases": [
+    {
+      "ar": "بَنَى النَّاسُ مَدِينَتَنَا الْقَدِيمَةَ عَلَى ضِفَّةِ نَهْرٍ كَبِيرٍ مُنْذُ أَلْفِ سَنَةٍ.",
+      "fr": "Les gens ont bâti notre vieille ville sur la rive d'un grand fleuve il y a mille ans.",
+      "mots": [
+        {
+          "ar": "بَنَى",
+          "fr": "a bâti",
+          "role": "verbe",
+          "racine": "بني",
+          "note": "accompli, 3e pers. masc. ; verbe défectueux (alif maqsûra finale)"
+        },
+        {
+          "ar": "النَّاسُ",
+          "fr": "les gens",
+          "role": "fa3il",
+          "racine": "نوس",
+          "note": "sujet, nominatif (ـُ)"
+        },
+        {
+          "ar": "مَدِينَتَنَا",
+          "fr": "notre ville",
+          "role": "maf3oul",
+          "racine": "مدن",
+          "note": "objet, accusatif (ـَ) ; ـنَا = notre"
+        },
+        {
+          "ar": "الْقَدِيمَةَ",
+          "fr": "ancienne",
+          "role": "na3t",
+          "racine": "قدم",
+          "note": "accord au féminin et à l'accusatif"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "sur",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition : le nom suivant est au génitif"
+        },
+        {
+          "ar": "ضِفَّةِ",
+          "fr": "rive",
+          "role": "majrour",
+          "racine": "ضفف",
+          "note": "génitif après عَلَى"
+        },
+        {
+          "ar": "نَهْرٍ",
+          "fr": "d'un fleuve",
+          "role": "moudaf-ilayh",
+          "racine": "نهر",
+          "note": "complément du nom, génitif indéfini (tanwîn)"
+        },
+        {
+          "ar": "كَبِيرٍ",
+          "fr": "grand",
+          "role": "na3t",
+          "racine": "كبر",
+          "note": "épithète de نَهْرٍ, génitif"
+        },
+        {
+          "ar": "مُنْذُ",
+          "fr": "depuis, il y a",
+          "role": "harf",
+          "racine": "",
+          "note": "prépose le moment de départ ; ici « il y a »"
+        },
+        {
+          "ar": "أَلْفِ",
+          "fr": "mille",
+          "role": "moudaf-ilayh",
+          "racine": "ألف",
+          "note": "génitif : complément de مُنْذُ"
+        },
+        {
+          "ar": "سَنَةٍ",
+          "fr": "an",
+          "role": "moudaf-ilayh",
+          "racine": "سنو",
+          "note": "singulier au génitif après أَلْفِ (« mille an », sans pluriel)"
+        }
+      ],
+      "remarque": "Un adjectif suit son nom et reprend son cas : نَهْرٍ كَبِيرٍ (génitifs tous deux), مَدِينَتَنَا الْقَدِيمَةَ (accusatifs)."
+    },
+    {
+      "ar": "كَانَتْ حَوْلَهَا أَسْوَارٌ عَالِيَةٌ تَحْمِي السُّكَّانَ مِنَ الْأَعْدَاءِ.",
+      "fr": "Elle avait autour d'elle de hauts remparts qui protégeaient les habitants des ennemis.",
+      "mots": [
+        {
+          "ar": "كَانَتْ",
+          "fr": "il y avait",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "accompli féminin (ـتْ)"
+        },
+        {
+          "ar": "حَوْلَهَا",
+          "fr": "autour d'elle",
+          "role": "khabar-kana",
+          "racine": "حول",
+          "note": "complément de lieu qui joue le rôle du prédicat, placé avant le sujet"
+        },
+        {
+          "ar": "أَسْوَارٌ",
+          "fr": "des remparts",
+          "role": "ism-kana",
+          "racine": "سور",
+          "note": "sujet de كَانَ, nominatif ; pluriel brisé de سُورٌ"
+        },
+        {
+          "ar": "عَالِيَةٌ",
+          "fr": "hauts",
+          "role": "na3t",
+          "racine": "علو",
+          "note": "pluriel de choses : féminin singulier"
+        },
+        {
+          "ar": "تَحْمِي",
+          "fr": "protègent",
+          "role": "verbe",
+          "racine": "حمي",
+          "note": "inaccompli ; la phrase décrit les remparts (qui protègent)"
+        },
+        {
+          "ar": "السُّكَّانَ",
+          "fr": "les habitants",
+          "role": "maf3oul",
+          "racine": "سكن",
+          "note": "objet, accusatif"
+        },
+        {
+          "ar": "مِنَ",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "مِنْ + ال : fatha sur le نـ"
+        },
+        {
+          "ar": "الْأَعْدَاءِ",
+          "fr": "les ennemis",
+          "role": "majrour",
+          "racine": "عدو",
+          "note": "génitif après مِنْ"
+        }
+      ],
+      "remarque": "كَانَتْ + khabar placé avant le sujet : حَوْلَهَا (khabar) أَسْوَارٌ (sujet de كَانَ, nominatif). Le verbe est féminin car le sujet est un pluriel de choses."
+    },
+    {
+      "ar": "كَانَ التُّجَّارُ يَأْتُونَ إِلَى سُوقِهَا مِنْ بِلَادٍ بَعِيدَةٍ.",
+      "fr": "Les commerçants venaient à son marché depuis des pays lointains.",
+      "mots": [
+        {
+          "ar": "كَانَ",
+          "fr": "étaient",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "verbe d'état à l'accompli"
+        },
+        {
+          "ar": "التُّجَّارُ",
+          "fr": "les commerçants",
+          "role": "ism-kana",
+          "racine": "تجر",
+          "note": "sujet de كَانَ, nominatif ; pluriel de تَاجِرٌ"
+        },
+        {
+          "ar": "يَأْتُونَ",
+          "fr": "venaient",
+          "role": "khabar-kana",
+          "racine": "أتي",
+          "note": "inaccompli masc. pluriel (ـُونَ) ; sert de prédicat"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "vers",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de direction"
+        },
+        {
+          "ar": "سُوقِهَا",
+          "fr": "son marché",
+          "role": "majrour",
+          "racine": "سوق",
+          "note": "génitif ; ـهَا = son (la ville)"
+        },
+        {
+          "ar": "مِنْ",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "origine"
+        },
+        {
+          "ar": "بِلَادٍ",
+          "fr": "pays",
+          "role": "majrour",
+          "racine": "بلد",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "بَعِيدَةٍ",
+          "fr": "lointains",
+          "role": "na3t",
+          "racine": "بعد",
+          "note": "féminin comme بِلَادٌ (pluriel de chose)"
+        }
+      ],
+      "remarque": "كَانَ + inaccompli exprime l'habitude dans le passé : كَانَ التُّجَّارُ يَأْتُونَ."
+    },
+    {
+      "ar": "وَبَنَى الْحُكَّامُ مَدْرَسَةً كَبِيرَةً وَمَكْتَبَةً فِيهَا آلَافُ الْكُتُبِ.",
+      "fr": "Les gouverneurs ont aussi bâti une grande école et une bibliothèque qui renferme des milliers de livres.",
+      "mots": [
+        {
+          "ar": "وَبَنَى",
+          "fr": "et ont bâti",
+          "role": "verbe",
+          "racine": "بني",
+          "note": "وَ = et ; accompli 3e pers. masc. sing."
+        },
+        {
+          "ar": "الْحُكَّامُ",
+          "fr": "les gouverneurs",
+          "role": "fa3il",
+          "racine": "حكم",
+          "note": "sujet, nominatif ; pluriel de حَاكِمٌ"
+        },
+        {
+          "ar": "مَدْرَسَةً",
+          "fr": "une école",
+          "role": "maf3oul",
+          "racine": "درس",
+          "note": "objet, accusatif indéfini ; nom de lieu"
+        },
+        {
+          "ar": "كَبِيرَةً",
+          "fr": "grande",
+          "role": "na3t",
+          "racine": "كبر",
+          "note": "accusatif féminin"
+        },
+        {
+          "ar": "وَمَكْتَبَةً",
+          "fr": "et une bibliothèque",
+          "role": "maf3oul",
+          "racine": "كتب",
+          "note": "coordonné à مَدْرَسَةً, accusatif"
+        },
+        {
+          "ar": "فِيهَا",
+          "fr": "en elle",
+          "role": "khabar",
+          "racine": "",
+          "note": "فِي + ـهَا ; khabar placé avant le sujet"
+        },
+        {
+          "ar": "آلَافُ",
+          "fr": "des milliers",
+          "role": "mubtada",
+          "racine": "ألف",
+          "note": "nominatif ; pluriel de أَلْفٌ"
+        },
+        {
+          "ar": "الْكُتُبِ",
+          "fr": "des livres",
+          "role": "moudaf-ilayh",
+          "racine": "كتب",
+          "note": "génitif ; pluriel de كِتَابٌ"
+        }
+      ],
+      "remarque": "فِيهَا آلَافُ الْكُتُبِ : phrase nominale où le khabar (فِيهَا) précède le mubtada (آلَافُ)."
+    },
+    {
+      "ar": "فِي الْقَرْنِ الْعَاشِرِ زَارَهَا كَثِيرٌ مِنَ الْعُلَمَاءِ وَالشُّعَرَاءِ.",
+      "fr": "Au dixième siècle, de nombreux savants et poètes l'ont visitée.",
+      "mots": [
+        {
+          "ar": "فِي",
+          "fr": "dans, en",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْقَرْنِ",
+          "fr": "le siècle",
+          "role": "majrour",
+          "racine": "قرن",
+          "note": "génitif"
+        },
+        {
+          "ar": "الْعَاشِرِ",
+          "fr": "dixième",
+          "role": "na3t",
+          "racine": "عشر",
+          "note": "nombre ordinal, accord en cas et en défini"
+        },
+        {
+          "ar": "زَارَهَا",
+          "fr": "l'a visitée",
+          "role": "verbe",
+          "racine": "زور",
+          "note": "accompli ; ـهَا = elle (la ville)"
+        },
+        {
+          "ar": "كَثِيرٌ",
+          "fr": "beaucoup",
+          "role": "fa3il",
+          "racine": "كثر",
+          "note": "sujet, nominatif"
+        },
+        {
+          "ar": "مِنَ",
+          "fr": "parmi",
+          "role": "harf",
+          "racine": "",
+          "note": "مِنْ partitif"
+        },
+        {
+          "ar": "الْعُلَمَاءِ",
+          "fr": "les savants",
+          "role": "majrour",
+          "racine": "علم",
+          "note": "génitif ; pluriel de عَالِمٌ (diptote)"
+        },
+        {
+          "ar": "وَالشُّعَرَاءِ",
+          "fr": "et les poètes",
+          "role": "majrour",
+          "racine": "شعر",
+          "note": "coordonné au génitif ; pluriel de شَاعِرٌ"
+        }
+      ],
+      "remarque": "كَثِيرٌ مِنَ الْعُلَمَاءِ : « beaucoup de (parmi) les savants » ; كَثِيرٌ est le sujet, مِنَ introduit l'ensemble."
+    },
+    {
+      "ar": "لَكِنَّ فَيَضَانَ النَّهْرِ دَمَّرَ جُزْءًا مِنَ الْأَسْوَارِ فِي سَنَةٍ صَعْبَةٍ.",
+      "fr": "Mais une crue du fleuve a détruit une partie des remparts pendant une année difficile.",
+      "mots": [
+        {
+          "ar": "لَكِنَّ",
+          "fr": "mais",
+          "role": "harf",
+          "racine": "",
+          "note": "sœur de إِنَّ : met le sujet à l'accusatif"
+        },
+        {
+          "ar": "فَيَضَانَ",
+          "fr": "une crue",
+          "role": "ism-inna",
+          "racine": "فيض",
+          "note": "accusatif ; maṣdar de فَاضَ"
+        },
+        {
+          "ar": "النَّهْرِ",
+          "fr": "du fleuve",
+          "role": "moudaf-ilayh",
+          "racine": "نهر",
+          "note": "génitif"
+        },
+        {
+          "ar": "دَمَّرَ",
+          "fr": "a détruit",
+          "role": "khabar-inna",
+          "racine": "دمر",
+          "note": "le prédicat est toute la phrase verbale دَمَّرَ جُزْءًا"
+        },
+        {
+          "ar": "جُزْءًا",
+          "fr": "une partie",
+          "role": "maf3oul",
+          "racine": "جزأ",
+          "note": "objet, accusatif indéfini"
+        },
+        {
+          "ar": "مِنَ",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "partitif"
+        },
+        {
+          "ar": "الْأَسْوَارِ",
+          "fr": "les remparts",
+          "role": "majrour",
+          "racine": "سور",
+          "note": "génitif"
+        },
+        {
+          "ar": "فِي",
+          "fr": "pendant",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "سَنَةٍ",
+          "fr": "une année",
+          "role": "majrour",
+          "racine": "سنو",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "صَعْبَةٍ",
+          "fr": "difficile",
+          "role": "na3t",
+          "racine": "صعب",
+          "note": "féminin, génitif"
+        }
+      ],
+      "remarque": "لَكِنَّ est une sœur de إِنَّ : son sujet (فَيَضَانَ) passe à l'accusatif et son prédicat est ici la phrase verbale."
+    },
+    {
+      "ar": "وَأَعَادَ السُّكَّانُ بِنَاءَ مَا تَهَدَّمَ بِسُرْعَةٍ وَصَبْرٍ.",
+      "fr": "Et les habitants ont reconstruit ce qui s'était effondré, avec rapidité et patience.",
+      "mots": [
+        {
+          "ar": "وَأَعَادَ",
+          "fr": "et ont refait",
+          "role": "verbe",
+          "racine": "عود",
+          "note": "forme IV : « faire revenir, refaire »"
+        },
+        {
+          "ar": "السُّكَّانُ",
+          "fr": "les habitants",
+          "role": "fa3il",
+          "racine": "سكن",
+          "note": "sujet, nominatif"
+        },
+        {
+          "ar": "بِنَاءَ",
+          "fr": "la construction de",
+          "role": "maf3oul",
+          "racine": "بني",
+          "note": "maṣdar, accusatif ; premier terme d'une annexion"
+        },
+        {
+          "ar": "مَا",
+          "fr": "ce qui",
+          "role": "ism-mawsoul",
+          "racine": "",
+          "note": "relatif général, complément du nom dans l'annexion (sens : de ce qui)"
+        },
+        {
+          "ar": "تَهَدَّمَ",
+          "fr": "s'est effondré",
+          "role": "verbe",
+          "racine": "هدم",
+          "note": "forme V : se détruire de soi-même"
+        },
+        {
+          "ar": "بِسُرْعَةٍ",
+          "fr": "avec rapidité",
+          "role": "majrour",
+          "racine": "سرع",
+          "note": "بِ + génitif : manière"
+        },
+        {
+          "ar": "وَصَبْرٍ",
+          "fr": "et patience",
+          "role": "majrour",
+          "racine": "صبر",
+          "note": "coordonné au génitif"
+        }
+      ],
+      "remarque": "مَا relatif sans antécédent (« ce qui ») : il complète بِنَاءَ et est suivi d'un verbe."
+    },
+    {
+      "ar": "الْيَوْمَ تَبْقَى الْمَدِينَةُ الْقَدِيمَةُ مَكَانًا جَمِيلًا يَزُورُهُ السُّيَّاحُ.",
+      "fr": "Aujourd'hui, la vieille ville reste un bel endroit que visitent les touristes.",
+      "mots": [
+        {
+          "ar": "الْيَوْمَ",
+          "fr": "aujourd'hui",
+          "role": "zarf",
+          "racine": "يوم",
+          "note": "adverbe de temps à l'accusatif"
+        },
+        {
+          "ar": "تَبْقَى",
+          "fr": "reste",
+          "role": "verbe",
+          "racine": "بقي",
+          "note": "inaccompli ; verbe défectueux ; soeur de كَانَ"
+        },
+        {
+          "ar": "الْمَدِينَةُ",
+          "fr": "la ville",
+          "role": "ism-kana",
+          "racine": "مدن",
+          "note": "sujet, nominatif"
+        },
+        {
+          "ar": "الْقَدِيمَةُ",
+          "fr": "ancienne",
+          "role": "na3t",
+          "racine": "قدم",
+          "note": "nominatif féminin"
+        },
+        {
+          "ar": "مَكَانًا",
+          "fr": "un endroit",
+          "role": "khabar-kana",
+          "racine": "كون",
+          "note": "prédicat, accusatif indéfini"
+        },
+        {
+          "ar": "جَمِيلًا",
+          "fr": "beau",
+          "role": "na3t",
+          "racine": "جمل",
+          "note": "accusatif"
+        },
+        {
+          "ar": "يَزُورُهُ",
+          "fr": "le visite",
+          "role": "na3t",
+          "racine": "زور",
+          "note": "phrase qui décrit مَكَانًا ; ـهُ le reprend"
+        },
+        {
+          "ar": "السُّيَّاحُ",
+          "fr": "les touristes",
+          "role": "fa3il",
+          "racine": "سيح",
+          "note": "sujet, nominatif ; pluriel de سَائِحٌ"
+        }
+      ],
+      "remarque": "تَبْقَى fonctionne comme كَانَ : le sujet est au nominatif (الْمَدِينَةُ), le prédicat à l'accusatif (مَكَانًا)."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Sur quelle rive la ville a-t-elle été bâtie ?",
+      "o": [
+        "Au bord d'un grand fleuve",
+        "Au bord de la mer",
+        "Au pied d'une montagne"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "عَلَى ضِفَّةِ نَهْرٍ كَبِيرٍ : sur la rive d'un grand fleuve."
+    },
+    {
+      "q": "À quoi servaient les hauts remparts ?",
+      "o": [
+        "À protéger les habitants des ennemis",
+        "À garder les marchandises",
+        "À arrêter les crues du fleuve"
+      ],
+      "i": "Regarde le verbe تَحْمِي dans la deuxième phrase.",
+      "e": "تَحْمِي السُّكَّانَ مِنَ الْأَعْدَاءِ : ils protègent les habitants des ennemis."
+    },
+    {
+      "q": "Qui est venu visiter la ville au dixième siècle ?",
+      "o": [
+        "De nombreux savants et poètes",
+        "Des soldats étrangers",
+        "Seulement des commerçants"
+      ],
+      "i": "Cherche الْقَرْنِ الْعَاشِرِ.",
+      "e": "زَارَهَا كَثِيرٌ مِنَ الْعُلَمَاءِ وَالشُّعَرَاءِ."
+    },
+    {
+      "q": "Que s'est-il passé à cause de la crue ?",
+      "o": [
+        "Une partie des remparts a été détruite",
+        "La ville entière a disparu",
+        "Le marché a été déplacé"
+      ],
+      "i": "Lis la sixième phrase (دَمَّرَ).",
+      "e": "دَمَّرَ جُزْءًا مِنَ الْأَسْوَارِ : une partie des remparts a été détruite."
+    },
+    {
+      "q": "Comment est la vieille ville aujourd'hui ?",
+      "o": [
+        "Un bel endroit visité par les touristes",
+        "Une ville abandonnée",
+        "Un grand port moderne"
+      ],
+      "i": "Relis la dernière phrase.",
+      "e": "مَكَانًا جَمِيلًا يَزُورُهُ السُّيَّاحُ."
+    }
+  ]
+}

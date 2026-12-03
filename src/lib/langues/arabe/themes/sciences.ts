@@ -34,11 +34,11 @@ export const SCIENCES = themeAr(
 نَتِيجَةٌ | résultat, conséquence | n | B1 | natīja | نَتَائِجُ | كَانَتْ نَتِيجَةُ التَّجْرِبَةِ دَقِيقَةً. | Le résultat de l'expérience était précis.
 مَعْرِفَةٌ | connaissance | n | B1 | maʿrifa | - | الْمَعْرِفَةُ تَزِيدُ بِالْقِرَاءَةِ. | La connaissance s'accroît par la lecture.
 اِكْتِشَافٌ | découverte | n | B2 | iktishāf | اِكْتِشَافَاتٌ | كَانَ اِكْتِشَافُ الْكَهْرَبَاءِ مُهِمًّا. | La découverte de l'électricité a été importante.
-فَلَكٌ | astronomie, orbite | n | B2 | falak | أَفْلَاكٌ | دَرَسَ الْعُلَمَاءُ الْمُسْلِمُونَ عِلْمَ الْفَلَكِ. | Les savants musulmans ont étudié l'astronomie.
+فَلَكٌ | orbite, sphère céleste | n | B2 | falak | أَفْلَاكٌ | دَرَسَ الْعُلَمَاءُ الْمُسْلِمُونَ عِلْمَ الْفَلَكِ. | Les savants musulmans ont étudié l'astronomie.
 نَظَرِيَّةٌ | théorie | n | B2 | naẓariyya | نَظَرِيَّاتٌ | تَحْتَاجُ النَّظَرِيَّةُ إِلَى دَلِيلٍ. | La théorie a besoin d'une preuve.
 ذَرَّةٌ | atome, particule | n | B2 | dharra | ذَرَّاتٌ | الذَّرَّةُ صَغِيرَةٌ جِدًّا. | L'atome est très petit.
 عُنْصُرٌ | élément | n | B2 | ʿunṣur | عَنَاصِرُ | يَتَكَوَّنُ الْمَاءُ مِنْ عُنْصُرَيْنِ. | L'eau est composée de deux éléments.
-قُوَّةٌ | force, puissance | n | B2 | quwwa | - | تَدْفَعُ الْقُوَّةُ الْجِسْمَ إِلَى الْأَمَامِ. | La force pousse le corps vers l'avant.
+قُوَّةٌ | force, puissance | n | B2 | quwwa | قُوًى | تَدْفَعُ الْقُوَّةُ الْجِسْمَ إِلَى الْأَمَامِ. | La force pousse le corps vers l'avant.
 فَضَاءٌ | espace, cosmos | n | B2 | faḍāʾ | - | تَسْبَحُ الْكَوَاكِبُ فِي الْفَضَاءِ. | Les planètes flottent dans l'espace.
 خَلِيَّةٌ | cellule | n | B2 | khaliyya | خَلَايَا | تُوجَدُ مَلَايِينُ الْخَلَايَا فِي الْجِسْمِ. | Il y a des millions de cellules dans le corps.
 قَاسَ | mesurer | v | B2 | qāsa | يَقِيسُ · قِيَاسٌ | يَقِيسُ الطَّبِيبُ حَرَارَةَ الْمَرِيضِ. | Le médecin mesure la température du malade.

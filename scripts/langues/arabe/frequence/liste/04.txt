@@ -1,0 +1,500 @@
+1501 | أَقْبَلَ | venir vers, s'approcher | v | 
+1502 | أَصَرَّ | insister, persister | v | 
+1503 | أَهْدَى | offrir (un cadeau) | v | ar:fetes:ahda
+1504 | أَبْعَدَ | éloigner, écarter | v | 
+1505 | أَحَسَّ | sentir, ressentir | v | 
+1506 | أَرْشَدَ | guider, orienter | v | 
+1507 | أَنْذَرَ | avertir, mettre en garde | v | 
+1508 | آوَى | abriter, héberger | v | 
+1509 | اِبْتَدَأَ | commencer | v | 
+1510 | اِبْتَكَرَ | inventer, innover | v | 
+1511 | اِحْتَرَقَ | brûler, se consumer | v | 
+1512 | اِخْتَصَرَ | abréger, résumer | v | 
+1513 | اِرْتَدَّ | revenir, rebondir, apostasier | v | 
+1514 | اِرْتَاحَ | se reposer, être soulagé | v | ar:sante:irtaha
+1515 | اِعْتَنَى | prendre soin de | v | 
+1516 | اِنْحَنَى | se pencher, s'incliner | v | 
+1517 | اِنْزَعَجَ | être gêné, s'agacer | v | 
+1518 | اِنْصَرَفَ | s'en aller, se détourner | v | 
+1519 | اِنْفَصَلَ | se séparer | v | 
+1520 | تَبِعَ | suivre | v | 
+1521 | تَرَدَّدَ | hésiter, fréquenter | v | 
+1522 | تَشَاوَرَ | se consulter | v | 
+1523 | تَفَرَّقَ | se disperser, se séparer | v | 
+1524 | تَفَوَّقَ | exceller, surpasser | v | 
+1525 | تَقَابَلَ | se rencontrer, se faire face | v | 
+1526 | تَكَرَّرَ | se répéter | v | 
+1527 | تَنَاقَضَ | se contredire | v | 
+1528 | تَنَازَلَ | renoncer, céder | v | 
+1529 | تَوَضَّأَ | faire les ablutions | v | ar:religion:tawaddaa
+1530 | تَوَكَّلَ | s'en remettre à Dieu | v | 
+1531 | ثَارَ | se soulever, se révolter | v | 
+1532 | جَنَى | cueillir, récolter | v | 
+1533 | جَهِلَ | ignorer | v | 
+1534 | جَاوَرَ | être voisin de | v | ar:geographie:jawara
+1535 | حَلَقَ | raser | v | 
+1536 | حَلَمَ | rêver | v | 
+1537 | حَمَدَ | louer, remercier | v | 
+1538 | خَبَّأَ | cacher | v | 
+1539 | خَتَمَ | sceller, clore, achever | v | 
+1540 | خَجِلَ | avoir honte, être timide | v | ar:emotions:khajila
+1541 | خَطَبَ | prononcer un sermon, demander en mariage | v | 
+1542 | خَلَطَ | mélanger | v | 
+1543 | خَاصَمَ | se disputer avec | v | 
+1544 | ذَبَحَ | égorger, sacrifier | v | 
+1545 | رَاقَ | plaire, être limpide | v | 
+1546 | رَبَّى | élever, éduquer | v | ar:famille:rabba
+1547 | رَجَا | espérer, prier | v | 
+1548 | رَزَقَ | pourvoir, accorder des biens | v | 
+1549 | رَسَبَ | échouer (à un examen) | v | ar:ecole:rasaba
+1550 | زَلَّ | glisser, faire un faux pas | v | 
+1551 | سَخِرَ | se moquer | v | 
+1552 | سَلِمَ | être sain et sauf | v | 
+1553 | شَاخَ | vieillir | v | 
+1554 | شَوَى | griller | v | 
+1555 | صَدَمَ | heurter, choquer | v | 
+1556 | ضَحَّى | sacrifier | v | 
+1557 | ضَيَّقَ | rétrécir, resserrer | v | 
+1558 | طَلَّقَ | répudier, divorcer | v | 
+1559 | طَلَعَ | monter, se lever (astre) | v | 
+1560 | عَادَى | être hostile à | v | 
+1561 | عَطَسَ | éternuer | v | ar:sante:atasa
+1562 | عَفَا | pardonner, effacer | v | ar:emotions:afa
+1563 | عَلَا | s'élever, dépasser | v | 
+1564 | عَنَى | signifier, vouloir dire | v | 
+1565 | غَلِطَ | se tromper | v | 
+1566 | فَاضَ | déborder | v | 
+1567 | فَجَرَ | jaillir, débaucher | v | 
+1568 | فَحَصَ | examiner | v | ar:sante:fahasa
+1569 | فَرَّ | fuir | v | 
+1570 | فَرَّقَ | séparer, distinguer | v | 
+1571 | فَسَدَ | se corrompre, pourrir | v | 
+1572 | فَقِهَ | comprendre, saisir | v | 
+1573 | فَكَّ | défaire, libérer | v | 
+1574 | قَبَّلَ | embrasser | v | 
+1575 | قَرُبَ | être proche | v | 
+1576 | قَصَّ | raconter, couper | v | 
+1577 | قَصَفَ | bombarder | v | 
+1578 | قَطَفَ | cueillir | v | 
+1579 | قَفَزَ | sauter | v | 
+1580 | قَلَبَ | retourner | v | 
+1581 | قَوِيَ | devenir fort | v | 
+1582 | كَبَّرَ | agrandir, dire « Allahou akbar » | v | 
+1583 | كَتَمَ | taire, cacher | v | 
+1584 | كَفَلَ | garantir, prendre en charge | v | 
+1585 | كَمَّلَ | compléter | v | 
+1586 | كَوَى | repasser, cautériser | v | 
+1587 | لَزِمَ | être nécessaire, rester attaché à | v | 
+1588 | لَعَنَ | maudire | v | 
+1589 | لَمَعَ | briller | v | 
+1590 | مَزَجَ | mélanger | v | 
+1591 | مَلَّ | s'ennuyer de, se lasser de | v | 
+1592 | مَيَّزَ | distinguer | v | 
+1593 | نَبَتَ | pousser (plante) | v | 
+1594 | نَبَعَ | jaillir | v | 
+1595 | نَزَعَ | arracher, enlever | v | 
+1596 | نَزَفَ | saigner | v | 
+1597 | نَسَخَ | copier, abroger | v | ar:histoire:nasakha
+1598 | هَبَّ | se lever, souffler (vent) | v | 
+1599 | هَجَمَ | attaquer, envahir | v | 
+1600 | هَدَأَ | se calmer | v | 
+1601 | هَزَّ | secouer | v | 
+1602 | وَطِئَ | fouler, piétiner | v | 
+1603 | وَعَظَ | exhorter, prêcher | v | 
+1604 | وَقَى | protéger | v | 
+1605 | وَلِيَ | être proche de, gouverner | v | 
+1606 | يَسَّرَ | faciliter | v | 
+1607 | يَئِسَ | désespérer | v | 
+1608 | مُوَاطَنَةٌ | citoyenneté | n | 
+1609 | جِنْسِيَّةٌ | nationalité | n | ar:presentation:jinsiyya
+1610 | هُوِيَّةٌ | identité | n | 
+1611 | وَطَنٌ | patrie | n | ar:presentation:watan
+1612 | قَبِيلَةٌ | tribu | n | 
+1613 | عَشِيرَةٌ | clan | n | 
+1614 | طَبَقَةٌ | classe, couche | n | 
+1615 | فِئَةٌ | catégorie, groupe | n | 
+1616 | أَغْلَبِيَّةٌ | majorité | n | ar:societe:aghlabiyya
+1617 | أَقَلِّيَّةٌ | minorité | n | 
+1618 | سُكَّانٌ | habitants | n | ar:geographie:sukkan
+1619 | نِسَاءٌ | femmes | n | 
+1620 | شَبَابٌ | jeunesse, jeunes | n | 
+1621 | شَيْخُوخَةٌ | vieillesse | n | 
+1622 | طُفُولَةٌ | enfance | n | ar:famille:tufula
+1623 | زَوَاجٌ | mariage | n | ar:fetes:zawaj
+1624 | طَلَاقٌ | divorce | n | 
+1625 | وِلَادَةٌ | naissance, accouchement | n | ar:fetes:wilada
+1626 | وَفَاةٌ | décès | n | ar:fetes:wafah
+1627 | جَنَازَةٌ | funérailles | n | 
+1628 | تَرِكَةٌ | succession | n | 
+1629 | مَهْرٌ | dot | n | 
+1630 | رَحِمٌ | utérus, liens de parenté | n | ar:famille:rahim
+1631 | نَسَبٌ | filiation, lignée | n | 
+1632 | نَسْلٌ | descendance | n | 
+1633 | ذُرِّيَّةٌ | descendance | n | ar:famille:dhurriyya
+1634 | حَفِيدٌ | petit-fils | n | ar:famille:hafid
+1635 | يَتِيمٌ | orphelin | n | ar:famille:yatim
+1636 | أَرْمَلَةٌ | veuve | n | 
+1637 | عَرُوسٌ | mariée | n | ar:famille:arus
+1638 | عَرِيسٌ | marié | n | ar:fetes:aris
+1639 | خَطِيبٌ | fiancé, orateur | n | 
+1640 | خُطْبَةٌ | sermon, discours, fiançailles | n | ar:religion:khutba
+1641 | حَفْلَةٌ | fête, soirée | n | 
+1642 | وَلِيمَةٌ | festin, banquet | n | ar:fetes:walima
+1643 | دَعْوَةٌ | invitation, appel | n | ar:fetes:dawa
+1644 | هَدِيَّةٌ | cadeau | n | ar:fetes:hadiyya
+1645 | تَحِيَّةٌ | salutation | n | 
+1646 | شُكْرٌ | remerciement | n | 
+1647 | اِعْتِذَارٌ | excuse | n | 
+1648 | وَعْدٌ | promesse | n | ar:coran:wad
+1649 | عَهْدٌ | pacte, engagement, époque | n | 
+1650 | مِيثَاقٌ | charte, pacte | n | 
+1651 | مُعَاهَدَةٌ | traité | n | 
+1652 | صُلْحٌ | paix, réconciliation | n | 
+1653 | تَحَالُفٌ | alliance | n | 
+1654 | عَلَاقَاتٌ | relations | n | 
+1655 | سَفِيرٌ | ambassadeur | n | ar:societe:safir
+1656 | سَفَارَةٌ | ambassade | n | 
+1657 | قُنْصُلِيَّةٌ | consulat | n | 
+1658 | جَوَازٌ | passeport, autorisation | n | 
+1659 | تَأْشِيرَةٌ | visa | n | ar:voyage:tashira
+1660 | جُمْرُكٌ | douane | n | 
+1661 | مِينَاءٌ | port | n | 
+1662 | مِيَاهٌ | eaux | n | 
+1663 | بَحْرِيٌّ | maritime | adj | 
+1664 | جَوِّيٌّ | aérien | adj | 
+1665 | بَرِّيٌّ | terrestre | adj | 
+1666 | بَرٌّ | terre ferme, désert | n | 
+1667 | سَاحِلٌ | côte, littoral | n | ar:geographie:sahil
+1668 | خَلِيجٌ | golfe | n | ar:geographie:khalij
+1669 | مُحِيطٌ | océan, environnement | n | ar:geographie:muhit
+1670 | قَارَّةٌ | continent | n | ar:geographie:qarra
+1671 | بِيئَةٌ | environnement | n | ar:sciences:bia
+1672 | تَلَوُّثٌ | pollution | n | 
+1673 | مَنَاخٌ | climat | n | 
+1674 | زِرَاعِيٌّ | agricole | adj | 
+1675 | صِنَاعِيٌّ | industriel | adj | 
+1676 | تِجَارِيٌّ | commercial | adj | 
+1677 | مَالِيٌّ | financier | adj | 
+1678 | مَادِّيٌّ | matériel | adj | 
+1679 | مَعْنَوِيٌّ | moral, immatériel | adj | 
+1680 | رُوحِيٌّ | spirituel | adj | 
+1681 | نَفْسِيٌّ | psychologique | adj | 
+1682 | جَسَدِيٌّ | corporel | adj | 
+1683 | عَقْلِيٌّ | mental, rationnel | adj | 
+1684 | فِكْرِيٌّ | intellectuel | adj | 
+1685 | أَدَبِيٌّ | littéraire | adj | 
+1686 | لُغَوِيٌّ | linguistique | adj | 
+1687 | تَعْلِيمِيٌّ | éducatif | adj | 
+1688 | تَرْبَوِيٌّ | pédagogique | adj | 
+1689 | طِبِّيٌّ | médical | adj | 
+1690 | صِحِّيٌّ | sanitaire, sain | adj | ar:sante:sihhi
+1691 | قَانُونِيٌّ | juridique, légal | adj | 
+1692 | دُسْتُورِيٌّ | constitutionnel | adj | 
+1693 | قَضَائِيٌّ | judiciaire | adj | 
+1694 | إِدَارِيٌّ | administratif | adj | 
+1695 | حُكُومِيٌّ | gouvernemental | adj | 
+1696 | شَعْبِيٌّ | populaire | adj | 
+1697 | مَدَنِيٌّ | civil | adj | 
+1698 | دُسْتُورٌ | constitution | n | ar:societe:dustur
+1699 | بَرْلَمَانٌ | parlement | n | 
+1700 | نَائِبٌ | député, adjoint | n | ar:societe:naib
+1701 | اِنْتِخَابٌ | élection, vote | n | ar:societe:intikhab
+1702 | تَصْوِيتٌ | vote | n | 
+1703 | مُرَشَّحٌ | candidat | n | ar:societe:murashshah
+1704 | حَمْلَةٌ | campagne, offensive | n | 
+1705 | سِيَادَةٌ | souveraineté | n | 
+1706 | شَرْعِيَّةٌ | légitimité | n | 
+1707 | مُوَافَقَةٌ | accord, approbation | n | 
+1708 | رَفْضٌ | refus | n | 
+1709 | قَبُولٌ | acceptation | n | 
+1710 | مَنْعٌ | interdiction | n | 
+1711 | إِذْنٌ | permission | n | 
+1712 | تَرْخِيصٌ | autorisation, licence | n | 
+1713 | وُضُوءٌ | ablutions | n | ar:religion:wudu
+1714 | طَهَارَةٌ | pureté, purification | n | ar:religion:tahara
+1715 | غُسْلٌ | lavage, grande ablution | n | 
+1716 | أَذَانٌ | appel à la prière | n | ar:religion:adhan
+1717 | رَكْعَةٌ | unité de prière (rakʿa) | n | ar:religion:raka
+1718 | رُكُوعٌ | inclinaison (dans la prière) | n | 
+1719 | سُجُودٌ | prosternation | n | ar:religion:sujud
+1720 | تَسْبِيحٌ | glorification de Dieu | n | 
+1721 | ذِكْرٌ | invocation, rappel, mention | n | ar:religion:dhikr
+1722 | اِسْتِغْفَارٌ | demande de pardon | n | 
+1723 | تَوْبَةٌ | repentir | n | ar:religion:tawba
+1724 | نِيَّةٌ | intention | n | 
+1725 | إِخْلَاصٌ | sincérité, dévotion exclusive | n | 
+1726 | تَوْحِيدٌ | unicité divine, monothéisme | n | ar:religion:tawhid
+1727 | شِرْكٌ | association (à Dieu), polythéisme | n | 
+1728 | كُفْرٌ | mécréance | n | 
+1729 | نِفَاقٌ | hypocrisie | n | 
+1730 | فِسْقٌ | perversité, transgression | n | 
+1731 | حَلَالٌ | licite | adj | 
+1732 | حَرَامٌ | illicite, interdit | adj | 
+1733 | فَرْضٌ | obligation religieuse, hypothèse | n | 
+1734 | سُنَّةٌ | tradition (prophétique), usage | n | 
+1735 | بِدْعَةٌ | innovation (blâmable) | n | 
+1736 | فَتْوَى | avis juridique, fatwa | n | 
+1737 | فِقْهٌ | jurisprudence islamique | n | 
+1738 | فَقِيهٌ | juriste, spécialiste du fiqh | n | 
+1739 | إِمَامٌ | imam, guide | n | ar:religion:imam
+1740 | خَلِيفَةٌ | calife, successeur | n | ar:histoire:khalifa
+1741 | صَحَابِيٌّ | compagnon (du Prophète) | n | 
+1742 | سِيرَةٌ | biographie, conduite | n | 
+1743 | هِجْرَةٌ | émigration, hégire | n | ar:histoire:hijra
+1744 | شَهِيدٌ | martyr, témoin | n | 
+1745 | جِهَادٌ | effort, lutte, jihad | n | 
+1746 | قِيَامَةٌ | résurrection | n | ar:religion:qiyama
+1747 | آخِرَةٌ | au-delà, vie future | n | 
+1748 | دُنْيَا | monde ici-bas | n | 
+1749 | مِيزَانٌ | balance | n | 
+1750 | صِرَاطٌ | chemin, voie droite | n | ar:coran:sirat
+1751 | قَبْرٌ | tombe | n | 
+1752 | بَعْثٌ | résurrection, envoi | n | 
+1753 | مِحْرَابٌ | mihrab, niche de prière | n | ar:religion:mihrab
+1754 | مِنْبَرٌ | chaire (minbar) | n | ar:religion:minbar
+1755 | مِئْذَنَةٌ | minaret | n | 
+1756 | مُصْحَفٌ | exemplaire du Coran | n | 
+1757 | تَفْسِيرٌ | exégèse, explication | n | 
+1758 | تَأْوِيلٌ | interprétation | n | 
+1759 | تِلَاوَةٌ | récitation | n | 
+1760 | قِرَاءَةٌ | lecture, récitation | n | ar:loisirs:qiraa
+1761 | قَارِئٌ | lecteur, récitant | n | ar:medias:qari
+1762 | حَافِظٌ | gardien, qui a mémorisé | n | 
+1763 | وَسْوَسَةٌ | tentation, suggestion (du démon) | n | 
+1764 | فِتْنَةٌ | épreuve, discorde, tentation | n | 
+1765 | اِبْتِلَاءٌ | épreuve | n | 
+1766 | مُصِيبَةٌ | malheur, calamité | n | 
+1767 | قَضَاءٌ | décret divin, justice | n | ar:societe:qada
+1768 | قَدَرٌ | destin, décret divin | n | ar:religion:qadar
+1769 | رِزْقٌ | subsistance, bienfait | n | 
+1770 | بَرَكَةٌ | bénédiction | n | 
+1771 | نِعْمَةٌ | bienfait, grâce | n | 
+1772 | فَضْلٌ | faveur, mérite | n | 
+1773 | كَرَامَةٌ | dignité, honneur | n | ar:societe:karama
+1774 | شَرَفٌ | honneur, noblesse | n | 
+1775 | عِزَّةٌ | puissance, fierté | n | 
+1776 | ذُلٌّ | humiliation | n | 
+1777 | جَهْلٌ | ignorance | n | 
+1778 | عِبْرَةٌ | leçon, enseignement | n | 
+1779 | مَوْعِظَةٌ | exhortation, sermon | n | 
+1780 | نَصِيحَةٌ | conseil | n | 
+1781 | دَاعِيَةٌ | prédicateur | n | 
+1782 | مَبْعُوثٌ | envoyé | adj | 
+1783 | مُرْسَلٌ | envoyé | adj | 
+1784 | مُتَوَكِّلٌ | qui s'en remet à Dieu | adj | 
+1785 | شَاكِرٌ | reconnaissant | adj | 
+1786 | صَابِرٌ | patient | adj | 
+1787 | تَائِبٌ | repentant | adj | 
+1788 | عَابِدٌ | adorateur, dévot | n | 
+1789 | زَاهِدٌ | ascète | n | 
+1790 | صُوفِيٌّ | soufi | n | 
+1791 | مُجَاهِدٌ | combattant, moudjahid | n | 
+1792 | غَنِيمَةٌ | butin | n | 
+1793 | جِزْيَةٌ | capitation (impôt) | n | 
+1794 | صَدَقَةٌ | aumône | n | ar:religion:sadaqa
+1795 | وَقْفٌ | fondation pieuse, arrêt | n | 
+1796 | أُضْحِيَةٌ | sacrifice (de l'Aïd) | n | ar:fetes:udhiya
+1797 | عُمْرَةٌ | petit pèlerinage | n | 
+1798 | طَوَافٌ | circumambulation | n | 
+1799 | إِحْرَامٌ | état de sacralisation | n | 
+1800 | رِبًا | usure, intérêt | n | 
+1801 | فَرِيضَةٌ | obligation, devoir religieux | n | 
+1802 | مُحَرَّمٌ | interdit, sacré | adj | ar:temps:muharram
+1803 | مَكْرُوهٌ | détestable, répréhensible | adj | 
+1804 | مُسْتَحَبٌّ | recommandé | adj | 
+1805 | مُبَاحٌ | permis | adj | ≠
+1806 | نَجَاسَةٌ | impureté | n | 
+1807 | نَجِسٌ | impur | adj | 
+1808 | جُنُبٌ | en état d'impureté majeure | adj | 
+1809 | حَيْضٌ | menstrues | n | 
+1810 | نِفَاسٌ | lochies | n | 
+1811 | مِيرَاثٌ | héritage | n | 
+1812 | مِيزَانِيَّةٌ | budget | n | 
+1813 | دَخْلٌ | revenu | n | ar:economie:dakhl
+1814 | رِبْحٌ | bénéfice, profit | n | ar:achats:ribh
+1815 | خَسَارَةٌ | perte | n | ar:achats:khasara
+1816 | دَيْنٌ | dette | n | ar:achats:dayn
+1817 | قَرْضٌ | prêt | n | ar:economie:qard
+1818 | فَائِدَةٌ | utilité, intérêt, bénéfice | n | 
+1819 | غَلَاءٌ | cherté | n | ar:economie:ghala
+1820 | تَضَخُّمٌ | inflation | n | ar:economie:tadakhkhum
+1821 | بَطَالَةٌ | chômage | n | ar:economie:batala
+1822 | فَقْرٌ | pauvreté | n | ar:economie:faqr
+1823 | ثَرْوَةٌ | richesse, fortune | n | ar:economie:tharwa
+1824 | مَوَارِدُ | ressources | n | 
+1825 | إِنْتَاجٌ | production | n | 
+1826 | اِسْتِهْلَاكٌ | consommation | n | 
+1827 | تَصْدِيرٌ | exportation | n | 
+1828 | اِسْتِيرَادٌ | importation | n | 
+1829 | مُسْتَثْمِرٌ | investisseur | n | 
+1830 | مُسْتَهْلِكٌ | consommateur | n | ar:economie:mustahlik
+1831 | مُنْتِجٌ | producteur | n | 
+1832 | صَادِرَاتٌ | exportations | n | 
+1833 | وَارِدَاتٌ | importations | n | 
+1834 | بُورْصَةٌ | bourse | n | 
+1835 | سَهْمٌ | action (boursière), flèche | n | 
+1836 | مَحْفَظَةٌ | portefeuille | n | ar:achats:mahfaza
+1837 | بِطَاقَةٌ | carte | n | ar:achats:bitaqa
+1838 | أُجْرَةٌ | rémunération, tarif (d'un trajet), loyer | n | ar:voyage:ujra
+1839 | إِيجَارٌ | location, loyer | n | 
+1840 | عَقَارٌ | immobilier, bien immeuble | n | 
+1841 | مِلْكِيَّةٌ | propriété | n | 
+1842 | مَالِكٌ | propriétaire | n | 
+1843 | مُسْتَأْجِرٌ | locataire | n | 
+1844 | زَبُونٌ | client | n | ar:achats:zabun
+1845 | بَائِعٌ | vendeur | n | ar:achats:bai
+1846 | مُشْتَرٍ | acheteur | n | 
+1847 | مَبِيعَاتٌ | ventes | n | 
+1848 | تَخْفِيضٌ | réduction, rabais | n | ar:achats:takhfid
+1849 | تَوْصِيلٌ | livraison, raccordement | n | 
+1850 | شَحْنٌ | chargement, expédition | n | 
+1851 | نَقْلٌ | transport, transfert | n | 
+1852 | مُوَاصَلَاتٌ | transports, communications | n | 
+1853 | اِتِّصَالٌ | communication, appel | n | 
+1854 | شَبَكَةٌ | réseau, filet | n | ar:medias:shabaka
+1855 | تَطْبِيقٌ | application, mise en pratique | n | ar:medias:tatbiq
+1856 | بَيَانَاتٌ | données | n | ar:medias:bayanat
+1857 | بَرْمَجَةٌ | programmation | n | 
+1858 | تِقْنِيَّةٌ | technique, technologie | n | ar:medias:tiqniyya
+1859 | اِخْتِرَاعٌ | invention | n | 
+1860 | مُخْتَبَرٌ | laboratoire | n | ar:sciences:mukhtabar
+1861 | فِيزْيَاءُ | physique | n | ar:sciences:fizya
+1862 | كِيمْيَاءُ | chimie | n | ar:sciences:kimiya
+1863 | رِيَاضِيَّاتٌ | mathématiques | n | ar:ecole:riyadiyyat
+1864 | هَنْدَسَةٌ | ingénierie, géométrie | n | 
+1865 | فَلَكٌ | orbite, sphère céleste | n | ar:sciences:falak
+1866 | فَضَاءٌ | espace | n | ar:sciences:fada
+1867 | ذَرَّةٌ | atome, particule | n | ar:sciences:dharra
+1868 | مَعْدِنٌ | métal, minerai | n | 
+1869 | غَازٌ | gaz | n | 
+1870 | سَائِلٌ | liquide | n | 
+1871 | صُلْبٌ | solide, dur | adj | 
+1872 | خَلِيَّةٌ | cellule | n | ar:sciences:khaliyya
+1873 | فَيْرُوسٌ | virus | n | 
+1874 | جُرْثُومَةٌ | microbe | n | 
+1875 | عَدْوَى | contagion, infection | n | ar:sante:adwa
+1876 | وَبَاءٌ | épidémie | n | 
+1877 | لِقَاحٌ | vaccin | n | ar:sciences:liqah
+1878 | جِرَاحَةٌ | chirurgie | n | ar:sciences:jiraha
+1879 | عَمَلِيَّةٌ | opération, processus | n | 
+1880 | فَحْصٌ | examen, analyse | n | ar:sante:fahs
+1881 | تَحْلِيلٌ | analyse | n | 
+1882 | تَشْخِيصٌ | diagnostic | n | 
+1883 | وَصْفَةٌ | ordonnance, recette | n | ar:sante:wasfa
+1884 | حُبُوبٌ | graines, céréales, pilules | n | 
+1885 | حَقْنَةٌ | injection | n | ar:sante:huqna
+1886 | ضَغْطٌ | pression, tension | n | 
+1887 | نَبْضٌ | pouls | n | 
+1888 | تَنَفُّسٌ | respiration | n | 
+1889 | رِئَةٌ | poumon | n | ar:corps:ria
+1890 | مَعِدَةٌ | estomac | n | ar:corps:maida
+1891 | كَبِدٌ | foie | n | 
+1892 | كُلْيَةٌ | rein | n | 
+1893 | مُخٌّ | cerveau, moelle | n | 
+1894 | عَصَبٌ | nerf | n | 
+1895 | عَضَلَةٌ | muscle | n | 
+1896 | مِفْصَلٌ | articulation | n | 
+1897 | حُمَّى | fièvre | n | ar:sante:humma
+1898 | صُدَاعٌ | mal de tête | n | ar:sante:suda
+1899 | سُعَالٌ | toux | n | ar:sante:sual
+1900 | زُكَامٌ | rhume | n | ar:sante:zukam
+1901 | إِسْهَالٌ | diarrhée | n | 
+1902 | سَرَطَانٌ | cancer | n | 
+1903 | سُكَّرِيٌّ | diabétique | adj | 
+1904 | قَلْبِيٌّ | cardiaque | adj | 
+1905 | غِذَاءٌ | nourriture, aliment | n | 
+1906 | حِمْيَةٌ | régime (alimentaire) | n | 
+1907 | جَامِعِيٌّ | universitaire | adj | 
+1908 | مَدْرَسِيٌّ | scolaire | adj | 
+1909 | دِرَاسِيٌّ | d'étude, scolaire | adj | 
+1910 | أُسْتَاذٌ | professeur | n | ar:ecole:ustadh
+1911 | مُدَرِّسٌ | enseignant | n | 
+1912 | مُرَبٍّ | éducateur | n | 
+1913 | تِلْمِيذٌ | élève | n | ar:ecole:tilmidh
+1914 | فَصْلٌ | chapitre, classe, saison | n | ar:temps:fasl
+1915 | مُقَرَّرٌ | programme, cours | n | 
+1916 | مُحَاضَرَةٌ | conférence, cours magistral | n | ar:ecole:muhadara
+1917 | دَرَجَةٌ | degré, note, échelon | n | 
+1918 | عَلَامَةٌ | signe, note | n | 
+1919 | تَمْرِينٌ | exercice | n | ar:ecole:tamrin
+1920 | سَبُّورَةٌ | tableau noir | n | ar:ecole:sabbura
+1921 | مِمْحَاةٌ | gomme | n | 
+1922 | مِسْطَرَةٌ | règle | n | ar:ecole:mistara
+1923 | كُرَّاسَةٌ | cahier | n | 
+1924 | مَعْهَدٌ | institut | n | 
+1925 | كُلِّيَّةٌ | faculté | n | 
+1926 | أَكَادِيمِيَّةٌ | académie | n | 
+1927 | مُؤَلِّفٌ | auteur | n | 
+1928 | مُؤَلَّفٌ | ouvrage | n | 
+1929 | تَأْلِيفٌ | composition, rédaction | n | 
+1930 | نَشْرٌ | publication, diffusion | n | 
+1931 | نَاشِرٌ | éditeur | n | 
+1932 | طِبَاعَةٌ | impression | n | 
+1933 | فِهْرِسٌ | index, table des matières | n | 
+1934 | مُلَخَّصٌ | résumé | n | 
+1935 | مَرْجِعٌ | référence | n | 
+1936 | مَقَالَةٌ | article | n | 
+1937 | قَصِيدَةٌ | poème | n | 
+1938 | رِوَايَةٌ | roman, récit, version | n | 
+1939 | مَسْرَحِيَّةٌ | pièce de théâtre | n | 
+1940 | فِيلْمٌ | film | n | 
+1941 | أُغْنِيَةٌ | chanson | n | 
+1942 | مُغَنٍّ | chanteur | n | 
+1943 | مُمَثِّلٌ | acteur, représentant | n | 
+1944 | مُخْرِجٌ | réalisateur, metteur en scène | n | 
+1945 | مُشَاهِدٌ | spectateur | n | ar:medias:mushahid
+1946 | جُمْهُورٌ | public, foule | n | 
+1947 | قَنَاةٌ | chaîne, canal | n | ar:medias:qanah
+1948 | إِعْلَانٌ | annonce, publicité | n | ar:medias:ilan
+1949 | عُنْوَانٌ | titre, adresse | n | ar:presentation:unwan
+1950 | فَقْرَةٌ | paragraphe, rubrique | n | 
+1951 | جُمْلَةٌ | phrase | n | ar:langue:jumla
+1952 | حَرْفٌ | lettre, particule | n | ar:langue:harf
+1953 | فِعْلٌ | verbe, action | n | ar:langue:fil
+1954 | فَاعِلٌ | sujet, auteur | n | ar:langue:fail
+1955 | مَفْعُولٌ | objet, complément | n | 
+1956 | نَحْوٌ | grammaire | n | ar:langue:nahw
+1957 | صَرْفٌ | morphologie, change | n | ar:langue:sarf
+1958 | بَلَاغَةٌ | éloquence, rhétorique | n | 
+1959 | شِعْرٌ | poésie | n | 
+1960 | نَثْرٌ | prose | n | 
+1961 | نَصٌّ | texte | n | 
+1962 | مَضْمُونٌ | contenu | n | 
+1963 | مُصْطَلَحٌ | terme, expression technique | n | 
+1964 | تَعْبِيرٌ | expression | n | 
+1965 | تَرْجَمَةٌ | traduction | n | ar:histoire:tarjama
+1966 | مُتَرْجِمٌ | traducteur | n | 
+1967 | قَامُوسٌ | dictionnaire | n | 
+1968 | مُعْجَمٌ | dictionnaire, lexique | n | 
+1969 | نُطْقٌ | prononciation | n | 
+1970 | لَهْجَةٌ | dialecte | n | 
+1971 | أَبْجَدِيَّةٌ | alphabet | n | 
+1972 | آمِنٌ | sûr, en sécurité | adj | 
+1973 | خَطِيرٌ | dangereux, grave | adj | ar:sante:khatir
+1974 | سَلِيمٌ | sain, intact | adj | ar:sante:salim
+1975 | مُفِيدٌ | utile | adj | 
+1976 | مُمْتَازٌ | excellent | adj | 
+1977 | رَائِعٌ | magnifique, merveilleux | adj | 
+1978 | مُدْهِشٌ | stupéfiant | adj | 
+1979 | مُؤْلِمٌ | douloureux | adj | 
+1980 | مُحْزِنٌ | triste, attristant | adj | 
+1981 | مُخِيفٌ | effrayant | adj | 
+1982 | مُضْحِكٌ | drôle | adj | 
+1983 | مُمِلٌّ | ennuyeux | adj | 
+1984 | مُزْعِجٌ | gênant, dérangeant | adj | 
+1985 | مُشْرِقٌ | lumineux, radieux | adj | 
+1986 | مُظْلِمٌ | sombre | adj | 
+1987 | مُبْكِرٌ | précoce, tôt | adj | 
+1988 | وَاعٍ | conscient | adj | 
+1989 | مُدَرَّبٌ | entraîné, qualifié | adj | 
+1990 | مُتَخَصِّصٌ | spécialisé, spécialiste | adj | 
+1991 | مُبْدِعٌ | créatif | adj | 
+1992 | نَاجِحٌ | réussi, qui a réussi | adj | ar:travail:najih
+1993 | فَاشِلٌ | raté, qui échoue | adj | 
+1994 | رَابِحٌ | gagnant, profitable | adj | 
+1995 | خَاسِرٌ | perdant | adj | 
+1996 | فَائِزٌ | vainqueur, gagnant | n | ar:loisirs:faiz
+1997 | مُنْتَصِرٌ | victorieux | adj | 
+1998 | مَهْزُومٌ | vaincu | adj | 
+1999 | مَقْتُولٌ | tué | adj | 
+2000 | جَرِيحٌ | blessé | adj | 

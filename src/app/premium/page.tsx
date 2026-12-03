@@ -8,7 +8,7 @@ import { FormulairePremium } from "./FormulairePremium";
 
 export const metadata: Metadata = {
   title: "Accès premium",
-  description: "HaqqReason Premium : toutes les histoires et dictées du A1 au C2, les outils sans limite et les diplômes du Truchement.",
+  description: "HaqqReason Premium : toutes les histoires et dictées du A1 au C2, les outils sans limite et les diplômes du Polyglotte.",
 };
 
 const date = (iso: string | null) => (iso ? new Intl.DateTimeFormat("fr-FR", { dateStyle: "long", timeZone: "Europe/Paris" }).format(new Date(iso)) : "");

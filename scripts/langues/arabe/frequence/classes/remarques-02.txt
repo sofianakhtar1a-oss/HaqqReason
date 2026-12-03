@@ -1,0 +1,23 @@
+1633 | doublon de sens avec 1632 نَسْلٌ (« descendance » pour les deux) | garder les deux en distinguant : نَسْلٌ « descendance, engendrement », ذُرِّيَّةٌ « progéniture, enfants » ; ou supprimer l'un des deux
+1783 | doublon de sens avec 1782 مَبْعُوثٌ (« envoyé » pour les deux) | مُرْسَلٌ : « envoyé, messager (de Dieu) » et مَبْعُوثٌ : « envoyé, délégué »
+1968 | doublon de sens avec 1967 قَامُوسٌ (« dictionnaire ») | مُعْجَمٌ : « lexique, dictionnaire (de langue) » ou supprimer
+2012 | féminin régulier sans sens propre (voisine) | supprimer ; le féminin va dans la fiche de جَارٌ
+2013 | féminin régulier sans sens propre (amie) | supprimer ; le féminin va dans la fiche de صَدِيقٌ
+2014 | féminin régulier sans sens propre (enseignante) | supprimer ; le féminin va dans la fiche de مُعَلِّمٌ
+2017 | forme fléchie (duel) : le lemme est déjà 2015 وَالِدٌ | supprimer ; le duel va dans la fiche de وَالِدٌ
+2048 | forme fléchie (duel de أَلْفٌ) : pas un lemme | supprimer
+2060 | féminin de أَوَّلُ, pas un lemme à part | supprimer ou fusionner avec أَوَّلُ
+2087 | طَنْجَرَةٌ est un mot dialectal (Maghreb, Levant), pas de l'arabe standard | قِدْرٌ « marmite » ou مِقْلَاةٌ « poêle »
+2343 | confusion de vocalisation : « aimer » = هَوِيَ (kasra sur le ya) ; هَوَى signifie « tomber » | هَوَى « tomber, s'effondrer » (retirer « aimer ») ou répartir en deux entrées
+2547 | vocalisation : « grandir, devenir grand » = كَبُرَ (damma) ; كَبِرَ (kasra) ne signifie que « vieillir » | كَبُرَ « grandir, être grand » (déjà 556 : doublon avec grandir), ou garder كَبِرَ avec le seul sens « vieillir, prendre de l'âge »
+2644 | doublon de 1748 دُنْيَا (même mot, même sens, avec article) | supprimer
+2646 | doublon de 1747 آخِرَةٌ (même mot, même sens, avec article) | supprimer
+2724 | doublon de 2074 أَرُزٌّ (riz), variante أُرْزٌ | supprimer l'une des deux
+2729 | forme collective « pommes » doublon de 2071 تُفَّاحَةٌ (pomme) | supprimer, ou sens « pomme(s) (fruit, collectif) » en supprimant 2071
+2754 | haraka fausse : « au lieu de » se dit بَدَلًا مِنْ (fatha), pas بِدَلًا ; doublon avec 2756 بَدَلًا | بَدَلًا مِنْ, et supprimer 2756 ou le garder avec le seul sens « à la place »
+2761 | doublon de 2085 شُوكَةٌ (fourchette) | supprimer l'une des deux
+2818 | doublon de sens avec 1893 مُخٌّ (cerveau) | دِمَاغٌ « cerveau » ; 1893 مُخٌّ « moelle, cervelle »
+2887 | doublon de sens avec 1658 جَوَازٌ (passeport) | supprimer
+2552 | forme incohérente avec 2550 et 2554 (accusatif أَحَدَ عَشَرَ, ثَلَاثَةَ عَشَرَ) : اِثْنَا est au nominatif | اِثْنَا عَشَرَ est correct comme forme de base, mais le signaler à l'élève dans la fiche
+3029 | doublon de sens avec 1812 مِيزَانِيَّةٌ (budget) | مُوَازَنَةٌ « équilibre, comparaison, budget » : garder un seul sens distinct, ou supprimer
+3045 | quasi-doublon de 3945 مَرْكِبٌ (bateau) | garder un seul des deux (مَرْكَبٌ « navire, véhicule » suffit)

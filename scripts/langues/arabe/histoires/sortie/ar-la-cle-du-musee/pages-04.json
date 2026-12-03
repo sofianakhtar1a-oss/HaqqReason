@@ -1,0 +1,748 @@
+{
+ "debut": 13,
+ "lexique": {
+  "التالي": [
+   "suivant",
+   "تَالٍ",
+   "a",
+   "suivant"
+  ],
+  "جاء": [
+   "vint",
+   "جَاءَ",
+   "v",
+   "venir"
+  ],
+  "المدير": [
+   "le directeur",
+   "مُدِيرٌ",
+   "n",
+   "directeur"
+  ],
+  "الساعة": [
+   "l'heure",
+   "سَاعَةٌ",
+   "n",
+   "heure"
+  ],
+  "العاشرة": [
+   "dixième",
+   "عَاشِرٌ",
+   "a",
+   "dixième"
+  ],
+  "اسمه": [
+   "son nom",
+   "اِسْمٌ",
+   "n",
+   "nom"
+  ],
+  "الدكتور": [
+   "le docteur",
+   "دُكْتُورٌ",
+   "n",
+   "docteur"
+  ],
+  "فاروق": [
+   "Farouk",
+   "فَارُوقُ",
+   "np"
+  ],
+  "وهو": [
+   "et il",
+   "هُوَ",
+   "p",
+   "il"
+  ],
+  "رجل": [
+   "un homme",
+   "رَجُلٌ",
+   "n",
+   "homme"
+  ],
+  "طويل": [
+   "grand",
+   "طَوِيلٌ",
+   "a",
+   "long, grand"
+  ],
+  "بشارب": [
+   "à la moustache",
+   "شَارِبٌ",
+   "n",
+   "moustache"
+  ],
+  "أبيض": [
+   "blancs",
+   "أَبْيَضُ",
+   "a",
+   "blanc"
+  ],
+  "ومعه": [
+   "et avec lui",
+   "مَعَ",
+   "r",
+   "avec"
+  ],
+  "ستة": [
+   "six",
+   "سِتَّةٌ",
+   "n",
+   "six"
+  ],
+  "ضيوف": [
+   "invités",
+   "ضَيْفٌ",
+   "n",
+   "invité"
+  ],
+  "بلاد": [
+   "pays",
+   "بَلَدٌ",
+   "n",
+   "pays"
+  ],
+  "مختلفة": [
+   "différents",
+   "مُخْتَلِفٌ",
+   "a",
+   "différent"
+  ],
+  "وقف": [
+   "se tenait",
+   "وَقَفَ",
+   "v",
+   "se tenir debout"
+  ],
+  "الأب": [
+   "le père",
+   "أَبٌ",
+   "n",
+   "père"
+  ],
+  "بجانب": [
+   "à côté de",
+   "جَانِبٌ",
+   "n",
+   "côté"
+  ],
+  "الخزانة": [
+   "la vitrine",
+   "خِزَانَةٌ",
+   "n",
+   "vitrine, armoire"
+  ],
+  "وفتحها": [
+   "et l'ouvrit",
+   "فَتَحَ",
+   "v",
+   "ouvrir"
+  ],
+  "بالمفتاح": [
+   "avec la clé",
+   "مِفْتَاحٌ",
+   "n",
+   "clé"
+  ],
+  "لمع": [
+   "brilla",
+   "لَمَعَ",
+   "v",
+   "briller"
+  ],
+  "الإصطرلاب": [
+   "l'astrolabe",
+   "إِصْطُرْلَابٌ",
+   "n",
+   "astrolabe"
+  ],
+  "الضوء": [
+   "la lumière",
+   "ضَوْءٌ",
+   "n",
+   "lumière"
+  ],
+  "كالذهب": [
+   "comme l'or",
+   "ذَهَبٌ",
+   "n",
+   "or"
+  ],
+  "قال": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "أجمله": [
+   "est beau",
+   "جَمِيلٌ",
+   "a",
+   "beau"
+  ],
+  "الشكر": [
+   "le remerciement",
+   "شُكْرٌ",
+   "n",
+   "remerciement"
+  ],
+  "لكريم": [
+   "à Karim",
+   "كَرِيمٌ",
+   "np"
+  ],
+  "ومنى": [
+   "et Mona",
+   "مُنَى",
+   "np"
+  ],
+  "فقد": [
+   "car ils ont",
+   "قَدْ",
+   "x",
+   "déjà"
+  ],
+  "وجدا": [
+   "trouvé",
+   "وَجَدَ",
+   "v",
+   "trouver"
+  ],
+  "المفتاح": [
+   "la clé",
+   "مِفْتَاحٌ",
+   "n",
+   "clé"
+  ],
+  "حكى": [
+   "raconta",
+   "حَكَى",
+   "v",
+   "raconter"
+  ],
+  "للمدير": [
+   "au directeur",
+   "مُدِيرٌ",
+   "n",
+   "directeur"
+  ],
+  "قصة": [
+   "histoire de",
+   "قِصَّةٌ",
+   "n",
+   "histoire"
+  ],
+  "والقط": [
+   "et le chat",
+   "قِطٌّ",
+   "n",
+   "chat"
+  ],
+  "ضحك": [
+   "rit",
+   "ضَحِكَ",
+   "v",
+   "rire"
+  ],
+  "الضيوف": [
+   "les invités",
+   "ضَيْفٌ",
+   "n",
+   "invité"
+  ],
+  "كثيرا": [
+   "beaucoup",
+   "كَثِيرٌ",
+   "d",
+   "beaucoup"
+  ],
+  "وصفقوا": [
+   "et applaudirent",
+   "صَفَّقَ",
+   "v",
+   "applaudir"
+  ],
+  "للولدين": [
+   "aux deux enfants",
+   "وَلَدٌ",
+   "n",
+   "enfant"
+  ],
+  "ذكيان": [
+   "intelligents",
+   "ذَكِيٌّ",
+   "a",
+   "intelligent"
+  ],
+  "وصبوران": [
+   "et patients",
+   "صَبُورٌ",
+   "a",
+   "patient"
+  ],
+  "وأعطى": [
+   "et donna",
+   "أَعْطَى",
+   "v",
+   "donner"
+  ],
+  "كريما": [
+   "Karim",
+   "كَرِيمٌ",
+   "np"
+  ],
+  "إصطرلابين": [
+   "deux astrolabes",
+   "إِصْطُرْلَابٌ",
+   "n",
+   "astrolabe"
+  ],
+  "صغيرين": [
+   "petits",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "الخشب": [
+   "le bois",
+   "خَشَبٌ",
+   "n",
+   "bois"
+  ],
+  "سألت": [
+   "demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "منى": [
+   "Mona",
+   "مُنَى",
+   "np"
+  ],
+  "الناس": [
+   "les gens",
+   "نَاسٌ",
+   "n",
+   "gens"
+  ],
+  "يستعملون": [
+   "utilisaient",
+   "اِسْتَعْمَلَ",
+   "v",
+   "utiliser"
+  ],
+  "العلماء": [
+   "les savants",
+   "عَالِمٌ",
+   "n",
+   "savant"
+  ],
+  "يقيسون": [
+   "mesuraient",
+   "قَاسَ",
+   "v",
+   "mesurer"
+  ],
+  "ارتفاع": [
+   "la hauteur de",
+   "اِرْتِفَاعٌ",
+   "n",
+   "hauteur"
+  ],
+  "الشمس": [
+   "le soleil",
+   "شَمْسٌ",
+   "n",
+   "soleil"
+  ],
+  "والنجوم": [
+   "et des étoiles",
+   "نَجْمٌ",
+   "n",
+   "étoile"
+  ],
+  "وبهذا": [
+   "et par là",
+   "هَذَا",
+   "t",
+   "ce"
+  ],
+  "يعرفون": [
+   "connaissaient",
+   "عَرَفَ",
+   "v",
+   "savoir"
+  ],
+  "واتجاه": [
+   "et la direction de",
+   "اِتِّجَاهٌ",
+   "n",
+   "direction"
+  ],
+  "القبلة": [
+   "la qibla",
+   "قِبْلَةٌ",
+   "n",
+   "qibla"
+  ],
+  "وكان": [
+   "et étaient",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "المسافرون": [
+   "les voyageurs",
+   "مُسَافِرٌ",
+   "n",
+   "voyageur"
+  ],
+  "ينظرون": [
+   "regardaient",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "النجوم": [
+   "les étoiles",
+   "نَجْمٌ",
+   "n",
+   "étoile"
+  ],
+  "ليلا": [
+   "la nuit",
+   "لَيْلٌ",
+   "d",
+   "nuit"
+  ],
+  "ليجدوا": [
+   "pour trouver",
+   "وَجَدَ",
+   "v",
+   "trouver"
+  ],
+  "طريقهم": [
+   "leur route",
+   "طَرِيقٌ",
+   "n",
+   "route"
+  ],
+  "كريم": [
+   "Karim",
+   "كَرِيمٌ",
+   "np"
+  ],
+  "ساعة": [
+   "montre",
+   "سَاعَةٌ",
+   "n",
+   "montre, heure"
+  ],
+  "والإصطرلاب": [
+   "et l'astrolabe",
+   "إِصْطُرْلَابٌ",
+   "n",
+   "astrolabe"
+  ],
+  "يحتاج": [
+   "aura besoin",
+   "اِحْتَاجَ",
+   "v",
+   "avoir besoin"
+  ],
+  "بطارية": [
+   "pile",
+   "بَطَّارِيَّةٌ",
+   "n",
+   "pile"
+  ],
+  "المساء": [
+   "le soir",
+   "مَسَاءٌ",
+   "n",
+   "soir"
+  ],
+  "خرج": [
+   "sortirent",
+   "خَرَجَ",
+   "v",
+   "sortir"
+  ],
+  "الولدان": [
+   "les deux enfants",
+   "وَلَدٌ",
+   "n",
+   "enfant"
+  ],
+  "حديقة": [
+   "jardin de",
+   "حَدِيقَةٌ",
+   "n",
+   "jardin"
+  ],
+  "المتحف": [
+   "le musée",
+   "مُتْحَفٌ",
+   "n",
+   "musée"
+  ],
+  "ومعهما": [
+   "et avec eux deux",
+   "مَعَ",
+   "r",
+   "avec"
+  ],
+  "إصطرلاباهما": [
+   "leurs deux astrolabes",
+   "إِصْطُرْلَابٌ",
+   "n",
+   "astrolabe"
+  ],
+  "رفعت": [
+   "leva",
+   "رَفَعَ",
+   "v",
+   "lever"
+  ],
+  "إصطرلابها": [
+   "son astrolabe",
+   "إِصْطُرْلَابٌ",
+   "n",
+   "astrolabe"
+  ],
+  "أول": [
+   "première",
+   "أَوَّلُ",
+   "a",
+   "premier"
+  ],
+  "نجمة": [
+   "étoile",
+   "نَجْمَةٌ",
+   "n",
+   "étoile"
+  ],
+  "قالت": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "غدا": [
+   "demain",
+   "غَدٌ",
+   "d",
+   "demain"
+  ],
+  "سأتعلم": [
+   "j'apprendrai",
+   "تَعَلَّمَ",
+   "v",
+   "apprendre"
+  ],
+  "أقرأ": [
+   "je lis",
+   "قَرَأَ",
+   "v",
+   "lire"
+  ],
+  "السماء": [
+   "le ciel",
+   "سَمَاءٌ",
+   "n",
+   "ciel"
+  ],
+  "نظر": [
+   "regarda",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "مشمش": [
+   "Michmich",
+   "مِشْمِشٌ",
+   "np"
+  ],
+  "وقال": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "سنخفي": [
+   "nous cacherons",
+   "أَخْفَى",
+   "v",
+   "cacher"
+  ],
+  "الأشياء": [
+   "les choses",
+   "شَيْءٌ",
+   "n",
+   "chose"
+  ],
+  "اللامعة": [
+   "brillantes",
+   "لَامِعٌ",
+   "a",
+   "brillant"
+  ]
+ },
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الثَّالِثَ عَشَرَ: الزِّيَارَةُ الْمُهِمَّةُ",
+   "titreFr": "Chapitre 13 : La visite importante",
+   "p": [
+    [
+     {
+      "ar": "فِي الْيَوْمِ التَّالِي جَاءَ الْمُدِيرُ فِي السَّاعَةِ الْعَاشِرَةِ.",
+      "fr": "Le lendemain, le directeur arriva à dix heures.",
+      "g": {
+       "اليوم": [
+        "le jour",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ]
+      }
+     },
+     {
+      "ar": "اسْمُهُ الدُّكْتُورُ فَارُوقُ، وَهُوَ رَجُلٌ طَوِيلٌ بِشَارِبٍ أَبْيَضَ.",
+      "fr": "Il s'appelle le docteur Farouk, et c'est un grand homme à la moustache blanche.",
+      "g": {}
+     },
+     {
+      "ar": "وَمَعَهُ سِتَّةُ ضُيُوفٍ مِنْ بِلَادٍ مُخْتَلِفَةٍ.",
+      "fr": "Avec lui, six invités de pays différents.",
+      "g": {}
+     },
+     {
+      "ar": "وَقَفَ الْأَبُ بِجَانِبِ الْخِزَانَةِ وَفَتَحَهَا بِالْمِفْتَاحِ.",
+      "fr": "Le père se tint à côté de la vitrine et l'ouvrit avec la clé.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "لَمَعَ الْإِصْطُرْلَابُ تَحْتَ الضَّوْءِ كَالذَّهَبِ.",
+      "fr": "L'astrolabe brilla sous la lumière comme de l'or.",
+      "g": {}
+     },
+     {
+      "ar": "قَالَ الْمُدِيرُ: «مَا أَجْمَلَهُ!»",
+      "fr": "Le directeur dit : « Qu'il est beau ! »",
+      "g": {
+       "ما": [
+        "comme",
+        "مَا",
+        "x"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ الْأَبُ: «الشُّكْرُ لِكَرِيمٍ وَمُنَى، فَقَدْ وَجَدَا الْمِفْتَاحَ.»",
+      "fr": "Le père dit : « Merci à Karim et à Mona : ils ont trouvé la clé. »",
+      "g": {}
+     },
+     {
+      "ar": "حَكَى الْأَبُ لِلْمُدِيرِ قِصَّةَ الْمِفْتَاحِ وَالْقِطِّ.",
+      "fr": "Le père raconta au directeur l'histoire de la clé et du chat.",
+      "g": {}
+     },
+     {
+      "ar": "ضَحِكَ الضُّيُوفُ كَثِيرًا وَصَفَّقُوا لِلْوَلَدَيْنِ.",
+      "fr": "Les invités rirent beaucoup et applaudirent les deux enfants.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "قَالَ الْمُدِيرُ: «أَنْتُمَا ذَكِيَّانِ وَصَبُورَانِ.»",
+      "fr": "Le directeur dit : « Vous êtes intelligents et patients. »",
+      "g": {}
+     },
+     {
+      "ar": "وَأَعْطَى كَرِيمًا وَمُنَى إِصْطُرْلَابَيْنِ صَغِيرَيْنِ مِنَ الْخَشَبِ.",
+      "fr": "Et il donna à Karim et à Mona deux petits astrolabes en bois.",
+      "g": {}
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الرَّابِعَ عَشَرَ: الْإِصْطُرْلَابُ وَالسَّمَاءُ",
+   "titreFr": "Chapitre 14 : L'astrolabe et le ciel",
+   "p": [
+    [
+     {
+      "ar": "سَأَلَتْ مُنَى: «كَيْفَ كَانَ النَّاسُ يَسْتَعْمِلُونَ الْإِصْطُرْلَابَ؟»",
+      "fr": "Mona demanda : « Comment les gens utilisaient-ils l'astrolabe ? »",
+      "g": {}
+     },
+     {
+      "ar": "قَالَ الْمُدِيرُ: «كَانَ الْعُلَمَاءُ يَقِيسُونَ بِهِ ارْتِفَاعَ الشَّمْسِ وَالنُّجُومِ.»",
+      "fr": "Le directeur dit : « Les savants mesuraient avec lui la hauteur du soleil et des étoiles. »",
+      "g": {}
+     },
+     {
+      "ar": "«وَبِهَذَا كَانُوا يَعْرِفُونَ السَّاعَةَ وَاتِّجَاهَ الْقِبْلَةِ.»",
+      "fr": "« Ainsi, ils connaissaient l'heure et la direction de la qibla. »",
+      "g": {}
+     },
+     {
+      "ar": "«وَكَانَ الْمُسَافِرُونَ يَنْظُرُونَ إِلَى النُّجُومِ لَيْلًا لِيَجِدُوا طَرِيقَهُمْ.»",
+      "fr": "« Et les voyageurs regardaient les étoiles la nuit pour trouver leur route. »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "قَالَ كَرِيمٌ: «هَذَا أَجْمَلُ مِنْ أَيِّ سَاعَةٍ!»",
+      "fr": "Karim dit : « C'est plus beau que n'importe quelle montre ! »",
+      "g": {
+       "أي": [
+        "n'importe quelle",
+        "أَيٌّ",
+        "t"
+       ],
+       "أجمل": [
+        "plus beau",
+        "جَمِيلٌ",
+        "a",
+        "beau"
+       ]
+      }
+     },
+     {
+      "ar": "ضَحِكَ الْمُدِيرُ: «وَالْإِصْطُرْلَابُ لَنْ يَحْتَاجَ إِلَى بَطَّارِيَّةٍ!»",
+      "fr": "Le directeur rit : « Et l'astrolabe n'aura jamais besoin de pile ! »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "فِي الْمَسَاءِ خَرَجَ الْوَلَدَانِ إِلَى حَدِيقَةِ الْمُتْحَفِ وَمَعَهُمَا إِصْطُرْلَابَاهُمَا.",
+      "fr": "Le soir, les enfants sortirent dans le jardin du musée avec leurs astrolabes.",
+      "g": {}
+     },
+     {
+      "ar": "رَفَعَتْ مُنَى إِصْطُرْلَابَهَا نَحْوَ أَوَّلِ نَجْمَةٍ.",
+      "fr": "Mona leva son astrolabe vers la première étoile.",
+      "g": {}
+     },
+     {
+      "ar": "قَالَتْ: «غَدًا سَأَتَعَلَّمُ كَيْفَ أَقْرَأُ السَّمَاءَ.»",
+      "fr": "Elle dit : « Demain, j'apprendrai à lire le ciel. »",
+      "g": {}
+     },
+     {
+      "ar": "نَظَرَ كَرِيمٌ إِلَى مِشْمِشٍ وَقَالَ: «سَنُخْفِي كُلَّ الْأَشْيَاءِ اللَّامِعَةِ!»",
+      "fr": "Karim regarda Michmich et dit : « Nous cacherons toutes les choses brillantes ! »",
+      "g": {}
+     }
+    ]
+   ]
+  }
+ ]
+}

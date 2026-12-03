@@ -48,7 +48,7 @@ export const PENSEE = themeAr(
 فَضِيلَةٌ | vertu | n | C1 | faḍīla | فَضَائِلُ | الْأَمَانَةُ فَضِيلَةٌ عَظِيمَةٌ. | La loyauté est une grande vertu.
 مُنَاظَرَةٌ | débat, joute oratoire | n | C1 | munāẓara | مُنَاظَرَاتٌ | حَضَرْنَا مُنَاظَرَةً بَيْنَ عَالِمَيْنِ. | Nous avons assisté à un débat entre deux savants.
 تَنَاقُضٌ | contradiction | n | C1 | tanāquḍ | - | فِي كَلَامِهِ تَنَاقُضٌ وَاضِحٌ. | Il y a une contradiction manifeste dans ses propos.
-مُقَدِّمَةٌ | prémisse, introduction | n | C2 | muqaddima | مُقَدِّمَاتٌ | إِذَا كَانَتِ الْمُقَدِّمَةُ خَاطِئَةً فَالنَّتِيجَةُ خَاطِئَةٌ. | Si la prémisse est fausse, la conclusion est fausse.
+مُقَدِّمَةٌ | prémisse, introduction | n | C2 | muqaddima | مُقَدِّمَاتٌ | تَقُومُ نَتِيجَةُ الْحُجَّةِ عَلَى مُقَدِّمَاتِهَا. | La conclusion d'un argument repose sur ses prémisses.
 مُغَالَطَةٌ | sophisme, fausse logique | n | C2 | mughālaṭa | مُغَالَطَاتٌ | تَقُومُ حُجَّتُهُ عَلَى مُغَالَطَةٍ. | Son argument repose sur un sophisme.
 بَدِيهِيٌّ | évident, axiomatique | adj | C2 | badīhī | بَدِيهِيَّةٌ · بَدِيهِيُّونَ | هٰذَا أَمْرٌ بَدِيهِيٌّ. | C'est une chose évidente.
 مُسَلَّمَةٌ | postulat, axiome | n | C2 | musallama | مُسَلَّمَاتٌ | يَقُومُ الْعِلْمُ عَلَى مُسَلَّمَاتٍ. | La science repose sur des postulats.

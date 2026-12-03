@@ -1,0 +1,347 @@
+{
+  "id": "tx-a1-mon-ecole",
+  "niveau": "A1",
+  "titre": "مَدْرَسَتِي",
+  "titreFr": "Mon école",
+  "phrases": [
+    {
+      "ar": "مَدْرَسَتِي قَرِيبَةٌ مِنْ بَيْتِي.",
+      "fr": "Mon école est proche de ma maison.",
+      "mots": [
+        {
+          "ar": "مَدْرَسَتِي",
+          "fr": "mon école",
+          "role": "mubtada",
+          "racine": "درس",
+          "note": "مَدْرَسَةٌ + ـِي (mon) ; cas caché"
+        },
+        {
+          "ar": "قَرِيبَةٌ",
+          "fr": "proche",
+          "role": "khabar",
+          "racine": "قرب",
+          "note": "féminin, comme مَدْرَسَةٌ ; nominatif ـٌ"
+        },
+        {
+          "ar": "مِنْ",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "بَيْتِي",
+          "fr": "ma maison",
+          "role": "majrour",
+          "racine": "بيت",
+          "note": "بَيْتٌ + ـِي ; génitif caché"
+        }
+      ],
+      "remarque": "قَرِيبَةٌ مِنْ… veut dire « proche de… » : l'adjectif est suivi de مِنْ et d'un nom au génitif."
+    },
+    {
+      "ar": "فِي صَفِّي عِشْرُونَ تِلْمِيذًا.",
+      "fr": "Dans ma classe, il y a vingt élèves.",
+      "mots": [
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de lieu"
+        },
+        {
+          "ar": "صَفِّي",
+          "fr": "ma classe",
+          "role": "majrour",
+          "racine": "صفف",
+          "note": "صَفٌّ + ـِي ; génitif caché"
+        },
+        {
+          "ar": "عِشْرُونَ",
+          "fr": "vingt",
+          "role": "mubtada",
+          "racine": "عشر",
+          "note": "nombre, pluriel masculin sain ; nominatif ـُونَ"
+        },
+        {
+          "ar": "تِلْمِيذًا",
+          "fr": "élèves (élève)",
+          "role": "tamyiz",
+          "racine": "تلمذ",
+          "note": "précise ce qu'on compte ; singulier, accusatif ـًا"
+        }
+      ],
+      "remarque": "Après عِشْرُونَ (vingt) et jusqu'à 99, le nom est au singulier et à l'accusatif : تِلْمِيذًا."
+    },
+    {
+      "ar": "مُعَلِّمُنَا لَطِيفٌ وَصَبُورٌ.",
+      "fr": "Notre enseignant est gentil et patient.",
+      "mots": [
+        {
+          "ar": "مُعَلِّمُنَا",
+          "fr": "notre enseignant",
+          "role": "mubtada",
+          "racine": "علم",
+          "note": "nom d'agent + ـنَا (notre) ; nominatif ـُ"
+        },
+        {
+          "ar": "لَطِيفٌ",
+          "fr": "gentil",
+          "role": "khabar",
+          "racine": "لطف",
+          "note": "nominatif ـٌ"
+        },
+        {
+          "ar": "وَصَبُورٌ",
+          "fr": "et patient",
+          "role": "khabar",
+          "racine": "صبر",
+          "note": "وَ + adjectif (schème فَعُولٌ) ; nominatif ـٌ"
+        }
+      ],
+      "remarque": "Deux adjectifs coordonnés par وَ : tous deux sont des prédicats au nominatif (ـٌ)."
+    },
+    {
+      "ar": "نَكْتُبُ الدَّرْسَ فِي الدَّفْتَرِ.",
+      "fr": "Nous écrivons la leçon dans le cahier.",
+      "mots": [
+        {
+          "ar": "نَكْتُبُ",
+          "fr": "nous écrivons",
+          "role": "verbe",
+          "racine": "كتب",
+          "note": "présent : نَـ « nous »"
+        },
+        {
+          "ar": "الدَّرْسَ",
+          "fr": "la leçon",
+          "role": "maf3oul",
+          "racine": "درس",
+          "note": "الْ devant د (solaire : chadda) ; accusatif ـَ"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de lieu"
+        },
+        {
+          "ar": "الدَّفْتَرِ",
+          "fr": "le cahier",
+          "role": "majrour",
+          "racine": "",
+          "note": "mot emprunté, sans racine utile ; génitif ـِ"
+        }
+      ],
+      "remarque": "Le verbe نَكْتُبُ est au présent avec نَـ « nous » ; le complément d'objet الدَّرْسَ est à l'accusatif."
+    },
+    {
+      "ar": "نَقْرَأُ قِصَّةً جَمِيلَةً عَنِ الْحَيَوَانَاتِ.",
+      "fr": "Nous lisons une belle histoire sur les animaux.",
+      "mots": [
+        {
+          "ar": "نَقْرَأُ",
+          "fr": "nous lisons",
+          "role": "verbe",
+          "racine": "قرأ",
+          "note": "présent : نَـ « nous »"
+        },
+        {
+          "ar": "قِصَّةً",
+          "fr": "une histoire",
+          "role": "maf3oul",
+          "racine": "قصص",
+          "note": "indéfini ; ـً = accusatif"
+        },
+        {
+          "ar": "جَمِيلَةً",
+          "fr": "belle",
+          "role": "na3t",
+          "racine": "جمل",
+          "note": "féminin comme قِصَّةٌ ; même cas (ـً)"
+        },
+        {
+          "ar": "عَنِ",
+          "fr": "au sujet de",
+          "role": "harf",
+          "racine": "",
+          "note": "عَنْ prend une kasra devant الْ pour éviter deux soukouns"
+        },
+        {
+          "ar": "الْحَيَوَانَاتِ",
+          "fr": "les animaux",
+          "role": "majrour",
+          "racine": "حيو",
+          "note": "pluriel féminin sain ; génitif ـَاتِ"
+        }
+      ],
+      "remarque": "عَنْ devient عَنِ devant الْ. Le pluriel féminin sain الْحَيَوَانَاتِ se termine par ـَاتِ au génitif."
+    },
+    {
+      "ar": "وَقْتَ الرَّاحَةِ نَلْعَبُ فِي السَّاحَةِ.",
+      "fr": "À la récréation, nous jouons dans la cour.",
+      "mots": [
+        {
+          "ar": "وَقْتَ",
+          "fr": "au moment de",
+          "role": "zarf",
+          "racine": "وقت",
+          "note": "complément de temps ; fatha = accusatif"
+        },
+        {
+          "ar": "الرَّاحَةِ",
+          "fr": "du repos",
+          "role": "moudaf-ilayh",
+          "racine": "روح",
+          "note": "الْ devant ر (solaire : chadda) ; génitif ـِ"
+        },
+        {
+          "ar": "نَلْعَبُ",
+          "fr": "nous jouons",
+          "role": "verbe",
+          "racine": "لعب",
+          "note": "présent : نَـ « nous »"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de lieu"
+        },
+        {
+          "ar": "السَّاحَةِ",
+          "fr": "la cour",
+          "role": "majrour",
+          "racine": "سوح",
+          "note": "génitif ـِ"
+        }
+      ],
+      "remarque": "وَقْتَ الرَّاحَةِ : « au moment du repos ». وَقْتَ est à l'accusatif car c'est un complément de temps."
+    },
+    {
+      "ar": "أُحِبُّ دَرْسَ اللُّغَةِ الْعَرَبِيَّةِ.",
+      "fr": "J'aime le cours de langue arabe.",
+      "mots": [
+        {
+          "ar": "أُحِبُّ",
+          "fr": "j'aime",
+          "role": "verbe",
+          "racine": "حبب",
+          "note": "présent : أُ « je »"
+        },
+        {
+          "ar": "دَرْسَ",
+          "fr": "le cours de",
+          "role": "maf3oul",
+          "racine": "درس",
+          "note": "premier terme de l'annexion ; accusatif ـَ, sans الْ"
+        },
+        {
+          "ar": "اللُّغَةِ",
+          "fr": "la langue",
+          "role": "moudaf-ilayh",
+          "racine": "لغو",
+          "note": "الْ devant ل (solaire : chadda) ; génitif ـِ"
+        },
+        {
+          "ar": "الْعَرَبِيَّةِ",
+          "fr": "arabe",
+          "role": "na3t",
+          "racine": "عرب",
+          "note": "adjectif de relation ـِيَّة ; génitif comme اللُّغَةِ"
+        }
+      ],
+      "remarque": "دَرْسَ اللُّغَةِ est une annexion ; الْعَرَبِيَّةِ décrit اللُّغَةِ et prend le même génitif."
+    },
+    {
+      "ar": "أَشْكُرُ مُعَلِّمِي عَلَى عِلْمِهِ.",
+      "fr": "Je remercie mon enseignant pour son savoir.",
+      "mots": [
+        {
+          "ar": "أَشْكُرُ",
+          "fr": "je remercie",
+          "role": "verbe",
+          "racine": "شكر",
+          "note": "présent : أَـ « je »"
+        },
+        {
+          "ar": "مُعَلِّمِي",
+          "fr": "mon enseignant",
+          "role": "maf3oul",
+          "racine": "علم",
+          "note": "nom d'agent + ـِي ; accusatif caché"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "pour, sur",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "عِلْمِهِ",
+          "fr": "son savoir",
+          "role": "majrour",
+          "racine": "علم",
+          "note": "عِلْمٌ + ـهِ (son) ; génitif ـِ"
+        }
+      ],
+      "remarque": "عَلَى عِلْمِهِ : après une préposition, عِلْمِهِ est au génitif ; ـهِ (« son ») prend une kasra après la kasra."
+    }
+  ],
+  "questions": [
+    {
+      "q": "L'école est-elle loin de la maison ?",
+      "o": [
+        "Non, elle est proche",
+        "Oui, elle est loin",
+        "Elle est dans la maison"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "قَرِيبَةٌ مِنْ بَيْتِي : proche de ma maison."
+    },
+    {
+      "q": "Combien d'élèves y a-t-il dans la classe ?",
+      "o": [
+        "Vingt",
+        "Trente",
+        "Dix"
+      ],
+      "i": "Relis la deuxième phrase.",
+      "e": "عِشْرُونَ تِلْمِيذًا : vingt élèves."
+    },
+    {
+      "q": "Comment est l'enseignant ?",
+      "o": [
+        "Gentil et patient",
+        "Sévère et fatigué",
+        "Grand et fort"
+      ],
+      "i": "Relis la troisième phrase.",
+      "e": "لَطِيفٌ وَصَبُورٌ : gentil et patient."
+    },
+    {
+      "q": "Que lisent les élèves ?",
+      "o": [
+        "Une histoire sur les animaux",
+        "Une lettre",
+        "Un journal"
+      ],
+      "i": "Relis la cinquième phrase.",
+      "e": "قِصَّةً جَمِيلَةً عَنِ الْحَيَوَانَاتِ : une belle histoire sur les animaux."
+    },
+    {
+      "q": "Où jouent-ils à la récréation ?",
+      "o": [
+        "Dans la cour",
+        "Dans la classe",
+        "Au jardin"
+      ],
+      "i": "Relis la sixième phrase.",
+      "e": "فِي السَّاحَةِ : dans la cour."
+    }
+  ]
+}

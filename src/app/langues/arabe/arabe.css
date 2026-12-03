@@ -1419,3 +1419,667 @@
   font-size: 0.92rem;
   line-height: 1.5;
 }
+
+/* =====================================================================
+   Apprendre à lire : les couleurs des voyelles, le parcours, les étapes,
+   l'entraînement. Chaque syllabe a la couleur de sa voyelle.
+   ===================================================================== */
+.lg[data-langue="ar"] {
+  --lec-a: #ff8a6b;
+  --lec-i: #6fb6ff;
+  --lec-u: #4fd69c;
+  --lec-0: #a3a9b6;
+  --lec-rose: #ff7ab8;
+  --lec-corail: #ff8a6b;
+}
+[data-theme="light"] .lg[data-langue="ar"] {
+  --lec-a: #c4391b;
+  --lec-i: #1b5fae;
+  --lec-u: #0c7a4f;
+  --lec-0: #5d6470;
+  --lec-rose: #b8216a;
+  --lec-corail: #c4391b;
+}
+.ar-lec[data-couleur="corail"],
+.ar-lec-chemin li[data-couleur="corail"],
+.ar-lec-continuer[data-couleur="corail"] {
+  --c: var(--lec-corail);
+}
+.ar-lec[data-couleur="azur"],
+.ar-lec-chemin li[data-couleur="azur"],
+.ar-lec-continuer[data-couleur="azur"] {
+  --c: var(--lec-i);
+}
+.ar-lec[data-couleur="emeraude"],
+.ar-lec-chemin li[data-couleur="emeraude"],
+.ar-lec-continuer[data-couleur="emeraude"] {
+  --c: var(--lec-u);
+}
+.ar-lec[data-couleur="or"],
+.ar-lec-chemin li[data-couleur="or"],
+.ar-lec-continuer[data-couleur="or"] {
+  --c: var(--or);
+}
+.ar-lec[data-couleur="amethyste"],
+.ar-lec-chemin li[data-couleur="amethyste"],
+.ar-lec-continuer[data-couleur="amethyste"] {
+  --c: var(--amethyste);
+}
+.ar-lec[data-couleur="rose"],
+.ar-lec-chemin li[data-couleur="rose"],
+.ar-lec-continuer[data-couleur="rose"] {
+  --c: var(--lec-rose);
+}
+
+/* La bannière de l'accueil de l'alphabet. */
+.ar-lec-banniere {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 1.1rem 1.2rem;
+  border-radius: 1.35rem;
+  border: 1px solid color-mix(in srgb, var(--or) 50%, var(--trait));
+  background:
+    radial-gradient(120% 140% at 0% 0%, color-mix(in srgb, var(--lec-a) 16%, transparent), transparent 55%),
+    radial-gradient(120% 140% at 100% 100%, color-mix(in srgb, var(--lec-i) 16%, transparent), transparent 55%),
+    var(--surface);
+  text-align: left;
+  color: var(--encre);
+}
+.ar-lec-banniere > span:nth-child(2) {
+  display: grid;
+  gap: 0.2rem;
+  flex: 1;
+  min-width: 0;
+}
+.ar-lec-banniere strong {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+}
+.ar-lec-banniere > span:nth-child(2) > span {
+  font-size: 0.88rem;
+  color: var(--encre-douce);
+}
+.ar-lec-banniere-mot {
+  font-family: var(--ar-titre);
+  font-size: 2.4rem;
+  line-height: 1.4;
+}
+.ar-lec-banniere-mot [data-v="a"],
+.ar-lec-syl[data-v="a"],
+.ar-lec-latin-syl[data-v="a"] {
+  color: var(--lec-a);
+}
+.ar-lec-banniere-mot [data-v="i"],
+.ar-lec-syl[data-v="i"],
+.ar-lec-latin-syl[data-v="i"] {
+  color: var(--lec-i);
+}
+.ar-lec-banniere-mot [data-v="u"],
+.ar-lec-syl[data-v="u"],
+.ar-lec-latin-syl[data-v="u"] {
+  color: var(--lec-u);
+}
+.ar-lec-syl:not([data-v]),
+.ar-lec-latin-syl:not([data-v]) {
+  color: var(--lec-0);
+}
+
+/* Un mot lu syllabe par syllabe. */
+.ar-lec-mot {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 0.35rem;
+  padding: 0.9rem 1.1rem 0.8rem;
+  border-radius: 1.2rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  transition:
+    border-color 0.15s ease,
+    transform 0.15s ease;
+}
+.ar-lec-mot:hover {
+  border-color: color-mix(in srgb, var(--c, var(--azur)) 60%, var(--trait));
+}
+.ar-lec-mot:active {
+  transform: scale(0.98);
+}
+.ar-lec-arabe {
+  font-family: var(--ar-titre);
+  font-size: 2.6rem;
+  line-height: 1.55;
+}
+.ar-lec-mot[data-taille="moyen"] .ar-lec-arabe {
+  font-size: 2rem;
+}
+.ar-lec-syl {
+  transition:
+    color 0.2s ease,
+    text-shadow 0.2s ease;
+}
+.ar-lec-syl[data-actif] {
+  text-shadow:
+    0 0 14px currentColor,
+    0 0 2px currentColor;
+}
+.ar-lec-latin {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  direction: ltr;
+}
+.ar-lec-latin-mot {
+  display: inline-flex;
+  gap: 0.15rem;
+}
+.ar-lec-latin-syl {
+  display: inline-block;
+  padding: 0.05rem 0.3rem;
+  border-radius: 0.45rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  background: color-mix(in srgb, currentColor 10%, transparent);
+  transition: transform 0.2s ease;
+}
+.ar-lec-latin-syl[data-actif] {
+  transform: translateY(-3px) scale(1.12);
+  background: color-mix(in srgb, currentColor 22%, transparent);
+}
+.ar-lec-mot-ecouter {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.55rem;
+  color: var(--encre-douce);
+  opacity: 0.7;
+}
+
+/* Le parcours. */
+.ar-lec-tete {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.ar-lec-continuer {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  width: 100%;
+  margin: 0.4rem 0 1.6rem;
+  padding: 1rem 1.15rem;
+  border-radius: 1.35rem;
+  border: 1px solid color-mix(in srgb, var(--c) 55%, var(--trait));
+  background: color-mix(in srgb, var(--c) 14%, var(--surface));
+  text-align: left;
+  color: var(--encre);
+}
+.ar-lec-continuer > span:nth-child(2) {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+.ar-lec-continuer strong {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  color: var(--c);
+}
+.ar-lec-continuer-icone {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--c) 22%, var(--surface));
+  font-size: 1.5rem;
+}
+.ar-lec-chemin {
+  position: relative;
+  display: grid;
+  gap: 0.55rem;
+  max-width: 36rem;
+  margin: 0 auto;
+}
+/* Le sentier qui relie les étapes. */
+.ar-lec-chemin::before {
+  content: "";
+  position: absolute;
+  top: 1.5rem;
+  bottom: 1.5rem;
+  left: 50%;
+  width: 3px;
+  margin-left: -1.5px;
+  background: repeating-linear-gradient(to bottom, var(--trait) 0 8px, transparent 8px 14px);
+}
+.ar-lec-chemin li {
+  position: relative;
+  display: flex;
+  width: 50%;
+}
+.ar-lec-chemin li:nth-child(odd) {
+  justify-content: flex-end;
+  padding-right: 1.4rem;
+}
+.ar-lec-chemin li:nth-child(even) {
+  margin-left: 50%;
+  padding-left: 1.4rem;
+}
+.ar-lec-pas {
+  display: grid;
+  justify-items: center;
+  gap: 0.35rem;
+  width: 100%;
+  max-width: 11.5rem;
+  padding: 0.7rem 0.6rem 0.65rem;
+  border-radius: 1.1rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  text-align: center;
+  transition:
+    transform 0.15s ease,
+    border-color 0.15s ease;
+}
+.ar-lec-pas:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--c) 60%, var(--trait));
+}
+.ar-lec-pas-rond {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 3.1rem;
+  height: 3.1rem;
+  border-radius: 999px;
+  border: 3px solid color-mix(in srgb, var(--c) 55%, var(--trait));
+  background: color-mix(in srgb, var(--c) 12%, var(--surface));
+  font-size: 1.35rem;
+}
+.ar-lec-chemin li[data-faite] .ar-lec-pas-rond {
+  border-color: var(--c);
+  background: color-mix(in srgb, var(--c) 30%, var(--surface));
+}
+.ar-lec-chemin li[data-ici] .ar-lec-pas-rond {
+  border-color: var(--c);
+  box-shadow: 0 0 0 0 color-mix(in srgb, var(--c) 55%, transparent);
+  animation: ar-lec-pouls 1.8s ease-out infinite;
+}
+@keyframes ar-lec-pouls {
+  0% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--c) 55%, transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 14px color-mix(in srgb, var(--c) 0%, transparent);
+  }
+}
+.ar-lec-pas-n {
+  position: absolute;
+  right: -0.45rem;
+  bottom: -0.3rem;
+  display: grid;
+  place-items: center;
+  min-width: 1.35rem;
+  height: 1.35rem;
+  padding: 0 0.25rem;
+  border-radius: 999px;
+  background: var(--c);
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--fond);
+}
+.ar-lec-pas-texte {
+  display: grid;
+  gap: 0.1rem;
+}
+.ar-lec-pas-texte strong {
+  font-size: 0.86rem;
+  line-height: 1.25;
+  color: var(--encre);
+}
+.ar-lec-pas-notion {
+  font-family: var(--ar-titre);
+  font-size: 1.05rem;
+  color: var(--c);
+}
+.ar-lec-etoiles {
+  display: inline-flex;
+  justify-content: center;
+  gap: 0.15rem;
+  color: var(--trait);
+}
+.ar-lec-etoiles [data-pleine] {
+  color: var(--or);
+  fill: var(--or);
+}
+
+/* Une étape. */
+.ar-lec-etape-tete {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0.6rem 0 0.9rem;
+}
+.ar-lec-etape-icone {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 4rem;
+  height: 4rem;
+  border-radius: 1.3rem;
+  background: color-mix(in srgb, var(--c) 18%, var(--surface));
+  border: 2px solid color-mix(in srgb, var(--c) 60%, var(--trait));
+  font-size: 2rem;
+}
+.ar-lec-etape-n {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--c);
+}
+.ar-lec-notion {
+  font-family: var(--ar-titre);
+  font-size: 1.4rem;
+  color: var(--c);
+}
+.ar-lec-idee {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  padding: 0.85rem 1rem;
+  border-radius: 1rem;
+  background: color-mix(in srgb, var(--c) 12%, var(--surface));
+  font-weight: 600;
+  color: var(--encre);
+}
+.ar-lec-idee svg {
+  color: var(--c);
+  margin-top: 0.15rem;
+}
+.ar-lec-outils {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.4rem;
+}
+.ar-lec-bloc {
+  margin-bottom: 1.4rem;
+}
+.ar-lec-exemples {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  gap: 0.6rem;
+  margin-top: 0.8rem;
+}
+.ar-lec-pied {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.6rem;
+}
+.ar-lec-entrainer {
+  justify-self: center;
+  font-size: 1.05rem;
+  padding-inline: 1.6rem;
+}
+.ar-lec-voisines {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+/* L'entraînement. */
+.ar-lec-seance-tete {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.ar-lec-seance-titre {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--encre);
+}
+.ar-lec-seance-n {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--c);
+}
+.ar-lec-barre {
+  height: 0.45rem;
+  margin: 0.7rem 0 1rem;
+  border-radius: 999px;
+  background: var(--surface-forte);
+  overflow: hidden;
+}
+.ar-lec-barre i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--c);
+  transition: width 0.4s ease;
+}
+.ar-lec-carte {
+  padding: 1.2rem 1.1rem;
+  border-radius: 1.4rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  animation: ar-lec-entree 0.35s ease-out;
+}
+@keyframes ar-lec-entree {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.ar-lec-q {
+  display: grid;
+  justify-items: center;
+  gap: 0.9rem;
+  text-align: center;
+}
+.ar-lec-consigne {
+  font-weight: 600;
+  color: var(--encre-douce);
+}
+.ar-lec-a-lire {
+  font-family: var(--ar-titre);
+  font-size: 3rem;
+  line-height: 1.6;
+  color: var(--encre);
+}
+.ar-lec-construit {
+  min-height: 4.6rem;
+  min-width: 60%;
+  border-bottom: 2px dashed var(--trait);
+}
+.ar-lec-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+  width: 100%;
+}
+.ar-lec-option {
+  min-height: 3.2rem;
+  padding: 0.6rem 0.7rem;
+  border-radius: 1rem;
+  border: 2px solid var(--trait);
+  background: var(--surface);
+  font-size: 1.05rem;
+  font-weight: 650;
+  color: var(--encre);
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease,
+    transform 0.1s ease;
+}
+.ar-lec-option:not(:disabled):hover {
+  border-color: var(--c);
+}
+.ar-lec-option:not(:disabled):active {
+  transform: scale(0.97);
+}
+.ar-lec-option-arabe {
+  font-family: var(--ar-titre);
+  font-size: 1.9rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.ar-lec-option[data-etat="juste"] {
+  border-color: var(--succes);
+  background: color-mix(in srgb, var(--succes) 18%, var(--surface));
+}
+.ar-lec-option[data-etat="faux"] {
+  border-color: var(--danger);
+  background: color-mix(in srgb, var(--danger) 14%, var(--surface));
+  animation: ar-lec-non 0.35s ease;
+}
+@keyframes ar-lec-non {
+  20%,
+  60% {
+    transform: translateX(-4px);
+  }
+  40%,
+  80% {
+    transform: translateX(4px);
+  }
+}
+.ar-lec-haut-parleur {
+  display: grid;
+  place-items: center;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 999px;
+  background: var(--c);
+  color: var(--fond);
+  box-shadow: 0 0.6rem 1.6rem -0.8rem var(--c);
+}
+.ar-lec-tuiles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.ar-lec-tuile {
+  min-width: 3.4rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 0.9rem;
+  border: 2px solid color-mix(in srgb, var(--c) 50%, var(--trait));
+  background: color-mix(in srgb, var(--c) 10%, var(--surface));
+  font-family: var(--ar-titre);
+  font-size: 1.9rem;
+  line-height: 1.5;
+  color: var(--encre);
+}
+.ar-lec-tuile:disabled {
+  opacity: 0.3;
+}
+.ar-lec-reponse-latin {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--c);
+}
+.ar-lec-correction {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 1.3rem;
+  border: 1px solid color-mix(in srgb, var(--danger) 45%, var(--trait));
+  background: color-mix(in srgb, var(--danger) 8%, var(--surface));
+  animation: ar-lec-entree 0.3s ease-out;
+}
+.ar-lec-correction[data-juste] {
+  border-color: color-mix(in srgb, var(--succes) 45%, var(--trait));
+  background: color-mix(in srgb, var(--succes) 10%, var(--surface));
+}
+.ar-lec-correction-titre {
+  font-weight: 700;
+  color: var(--encre);
+}
+.ar-lec-bilan {
+  display: grid;
+  justify-items: center;
+  gap: 0.8rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+.ar-lec-bilan-icone {
+  font-size: 3.5rem;
+  animation: ar-lec-saut 0.8s ease-out;
+}
+.ar-lec-bilan-score {
+  font-size: 1.3rem;
+  color: var(--encre-douce);
+}
+.ar-lec-bilan-score strong {
+  font-size: 2.6rem;
+  color: var(--c);
+}
+.ar-lec-etoiles-grandes [data-pleine] {
+  animation: ar-lec-saut 0.6s ease-out backwards;
+}
+.ar-lec-etoiles-grandes svg:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.ar-lec-etoiles-grandes svg:nth-child(3) {
+  animation-delay: 0.3s;
+}
+@keyframes ar-lec-saut {
+  0% {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ar-lec-chemin li[data-ici] .ar-lec-pas-rond,
+  .ar-lec-carte,
+  .ar-lec-correction,
+  .ar-lec-bilan-icone,
+  .ar-lec-etoiles-grandes [data-pleine],
+  .ar-lec-option[data-etat="faux"] {
+    animation: none;
+  }
+  .ar-lec-latin-syl[data-actif] {
+    transform: none;
+  }
+}
+@media (max-width: 30rem) {
+  .ar-lec-chemin li {
+    width: 100%;
+  }
+  .ar-lec-chemin li:nth-child(odd),
+  .ar-lec-chemin li:nth-child(even) {
+    margin-left: 0;
+    padding: 0 0 0 0;
+    justify-content: flex-start;
+  }
+  .ar-lec-chemin li:nth-child(even) {
+    justify-content: flex-end;
+  }
+  .ar-lec-chemin::before {
+    display: none;
+  }
+  .ar-lec-pas {
+    max-width: 72%;
+  }
+  .ar-lec-a-lire {
+    font-size: 2.5rem;
+  }
+}

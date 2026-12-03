@@ -1,0 +1,504 @@
+{
+  "id": "tx-a2-chez-le-medecin",
+  "niveau": "A2",
+  "titre": "عِنْدَ الطَّبِيبِ",
+  "titreFr": "Chez le médecin",
+  "phrases": [
+    {
+      "ar": "كَانَ أَخِي مَرِيضًا أَمْسِ.",
+      "fr": "Hier, mon frère était malade.",
+      "mots": [
+        {
+          "ar": "كَانَ",
+          "fr": "était",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "verbe « être » au passé"
+        },
+        {
+          "ar": "أَخِي",
+          "fr": "mon frère",
+          "role": "ism-kana",
+          "racine": "أخو",
+          "note": "أَخٌ + ـِي ; sujet de كَانَ, nominatif caché"
+        },
+        {
+          "ar": "مَرِيضًا",
+          "fr": "malade",
+          "role": "khabar-kana",
+          "racine": "مرض",
+          "note": "accusatif ـًا"
+        },
+        {
+          "ar": "أَمْسِ",
+          "fr": "hier",
+          "role": "zarf",
+          "racine": "أمس",
+          "note": "complément de temps ; invariable (kasra fixe)"
+        }
+      ],
+      "remarque": "أَمْسِ (« hier ») est un mot qui ne change pas : sa kasra est fixe, quelle que soit sa fonction."
+    },
+    {
+      "ar": "عِنْدَهُ حُمَّى وَأَلَمٌ فِي الرَّأْسِ.",
+      "fr": "Il avait de la fièvre et mal à la tête.",
+      "mots": [
+        {
+          "ar": "عِنْدَهُ",
+          "fr": "chez lui, il avait",
+          "role": "zarf",
+          "racine": "عند",
+          "note": "عِنْدَ + ـهُ (lui) ; placé avant le sujet, accusatif"
+        },
+        {
+          "ar": "حُمَّى",
+          "fr": "de la fièvre",
+          "role": "mubtada",
+          "racine": "حمم",
+          "note": "sujet ; nominatif non visible (alif maqṣūra)"
+        },
+        {
+          "ar": "وَأَلَمٌ",
+          "fr": "et une douleur",
+          "role": "mubtada",
+          "racine": "ألم",
+          "note": "وَ + أَلَمٌ ; nominatif ـٌ"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الرَّأْسِ",
+          "fr": "la tête",
+          "role": "majrour",
+          "racine": "رأس",
+          "note": "الْ devant ر (solaire : chadda) ; génitif ـِ"
+        }
+      ],
+      "remarque": "عِنْدَهُ signifie « chez lui » et sert à dire « il a » : le passé se comprend grâce à la phrase précédente."
+    },
+    {
+      "ar": "ذَهَبْنَا بِهِ إِلَى الْعِيَادَةِ فِي الْمَسَاءِ.",
+      "fr": "Nous l'avons emmené à la clinique le soir.",
+      "mots": [
+        {
+          "ar": "ذَهَبْنَا",
+          "fr": "nous sommes allés",
+          "role": "verbe",
+          "racine": "ذهب",
+          "note": "passé : ـنَا = « nous »"
+        },
+        {
+          "ar": "بِهِ",
+          "fr": "avec lui",
+          "role": "majrour",
+          "racine": "",
+          "note": "بِـ + ـهِ ; génitif caché dans le pronom"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "vers, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْعِيَادَةِ",
+          "fr": "la clinique",
+          "role": "majrour",
+          "racine": "عود",
+          "note": "génitif ـِ"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de temps"
+        },
+        {
+          "ar": "الْمَسَاءِ",
+          "fr": "le soir",
+          "role": "majrour",
+          "racine": "مسو",
+          "note": "génitif ـِ"
+        }
+      ],
+      "remarque": "ذَهَبَ بِـ veut dire « emmener » : ذَهَبْنَا بِهِ = « nous sommes allés avec lui », donc « nous l'avons emmené »."
+    },
+    {
+      "ar": "فَحَصَ الطَّبِيبُ حَلْقَهُ وَسَمِعَ صَدْرَهُ.",
+      "fr": "Le médecin a examiné sa gorge et a ausculté sa poitrine.",
+      "mots": [
+        {
+          "ar": "فَحَصَ",
+          "fr": "a examiné",
+          "role": "verbe",
+          "racine": "فحص",
+          "note": "passé 3e personne masculin singulier"
+        },
+        {
+          "ar": "الطَّبِيبُ",
+          "fr": "le médecin",
+          "role": "fa3il",
+          "racine": "طبب",
+          "note": "الْ devant ط (solaire : chadda) ; nominatif ـُ"
+        },
+        {
+          "ar": "حَلْقَهُ",
+          "fr": "sa gorge",
+          "role": "maf3oul",
+          "racine": "حلق",
+          "note": "حَلْقٌ + ـهُ ; accusatif ـَ"
+        },
+        {
+          "ar": "وَسَمِعَ",
+          "fr": "et a écouté",
+          "role": "verbe",
+          "racine": "سمع",
+          "note": "وَ + passé ; ici « ausculter »"
+        },
+        {
+          "ar": "صَدْرَهُ",
+          "fr": "sa poitrine",
+          "role": "maf3oul",
+          "racine": "صدر",
+          "note": "صَدْرٌ + ـهُ ; accusatif ـَ"
+        }
+      ],
+      "remarque": "Les deux compléments d'objet sont à l'accusatif (ـَ) avec ـهُ « son » : حَلْقَهُ, صَدْرَهُ."
+    },
+    {
+      "ar": "قَالَ الطَّبِيبُ: إِنَّهُ مُصَابٌ بِبَرْدٍ شَدِيدٍ.",
+      "fr": "Le médecin a dit : il souffre d'un gros rhume.",
+      "mots": [
+        {
+          "ar": "قَالَ",
+          "fr": "a dit",
+          "role": "verbe",
+          "racine": "قول",
+          "note": "passé 3e personne masculin singulier"
+        },
+        {
+          "ar": "الطَّبِيبُ",
+          "fr": "le médecin",
+          "role": "fa3il",
+          "racine": "طبب",
+          "note": "nominatif ـُ"
+        },
+        {
+          "ar": "إِنَّهُ",
+          "fr": "il, certes lui",
+          "role": "ism-inna",
+          "racine": "",
+          "note": "إِنَّ « certes » + ـهُ « lui » (sujet de إِنَّ)"
+        },
+        {
+          "ar": "مُصَابٌ",
+          "fr": "atteint",
+          "role": "khabar-inna",
+          "racine": "صوب",
+          "note": "participe passif de أَصَابَ ; nominatif ـٌ"
+        },
+        {
+          "ar": "بِبَرْدٍ",
+          "fr": "d'un rhume",
+          "role": "majrour",
+          "racine": "برد",
+          "note": "بِـ + بَرْدٌ ; génitif ـٍ"
+        },
+        {
+          "ar": "شَدِيدٍ",
+          "fr": "fort",
+          "role": "na3t",
+          "racine": "شدد",
+          "note": "même cas que بَرْدٍ (ـٍ)"
+        }
+      ],
+      "remarque": "إِنَّ met le sujet à l'accusatif et laisse le prédicat au nominatif. Ici le sujet est le pronom ـهُ."
+    },
+    {
+      "ar": "يَجِبُ أَنْ يَرْتَاحَ فِي السَّرِيرِ يَوْمَيْنِ.",
+      "fr": "Il doit se reposer au lit pendant deux jours.",
+      "mots": [
+        {
+          "ar": "يَجِبُ",
+          "fr": "il faut",
+          "role": "verbe",
+          "racine": "وجب",
+          "note": "présent 3e personne masculin singulier"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "met le verbe au subjonctif"
+        },
+        {
+          "ar": "يَرْتَاحَ",
+          "fr": "il se repose",
+          "role": "verbe",
+          "racine": "روح",
+          "note": "subjonctif ـَ après أَنْ"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "السَّرِيرِ",
+          "fr": "le lit",
+          "role": "majrour",
+          "racine": "سرر",
+          "note": "الْ devant س (solaire : chadda) ; génitif ـِ"
+        },
+        {
+          "ar": "يَوْمَيْنِ",
+          "fr": "deux jours",
+          "role": "zarf",
+          "racine": "يوم",
+          "note": "duel ; accusatif ـَيْنِ : la durée"
+        }
+      ],
+      "remarque": "يَوْمَيْنِ est un duel (deux jours) ; à l'accusatif et au génitif il se termine par ـَيْنِ. Ici c'est une durée, donc l'accusatif."
+    },
+    {
+      "ar": "وَكَتَبَ لَهُ دَوَاءً وَنَصَحَهُ بِشُرْبِ الْمَاءِ.",
+      "fr": "Il lui a prescrit un médicament et lui a conseillé de boire de l'eau.",
+      "mots": [
+        {
+          "ar": "وَكَتَبَ",
+          "fr": "et a prescrit",
+          "role": "verbe",
+          "racine": "كتب",
+          "note": "وَ + passé ; sujet : le médecin"
+        },
+        {
+          "ar": "لَهُ",
+          "fr": "pour lui",
+          "role": "majrour",
+          "racine": "",
+          "note": "لِ « pour » + ـهُ « lui »"
+        },
+        {
+          "ar": "دَوَاءً",
+          "fr": "un médicament",
+          "role": "maf3oul",
+          "racine": "دوي",
+          "note": "tanwīn ـً sur la hamza après alif : accusatif"
+        },
+        {
+          "ar": "وَنَصَحَهُ",
+          "fr": "et lui a conseillé",
+          "role": "verbe",
+          "racine": "نصح",
+          "note": "وَ + passé + ـهُ (objet « lui »)"
+        },
+        {
+          "ar": "بِشُرْبِ",
+          "fr": "de boire",
+          "role": "majrour",
+          "racine": "شرب",
+          "note": "بِـ + maṣdar ; génitif ـِ"
+        },
+        {
+          "ar": "الْمَاءِ",
+          "fr": "l'eau",
+          "role": "moudaf-ilayh",
+          "racine": "موه",
+          "note": "génitif ـِ"
+        }
+      ],
+      "remarque": "La hamza finale de دَوَاءً est précédée d'un alif : le tanwīn ـً se pose sur la hamza, sans second alif."
+    },
+    {
+      "ar": "اِشْتَرَيْنَا الدَّوَاءَ مِنَ الصَّيْدَلِيَّةِ.",
+      "fr": "Nous avons acheté le médicament à la pharmacie.",
+      "mots": [
+        {
+          "ar": "اِشْتَرَيْنَا",
+          "fr": "nous avons acheté",
+          "role": "verbe",
+          "racine": "شري",
+          "note": "forme VIII au passé ; ـنَا = « nous »"
+        },
+        {
+          "ar": "الدَّوَاءَ",
+          "fr": "le médicament",
+          "role": "maf3oul",
+          "racine": "دوي",
+          "note": "الْ devant د (solaire : chadda) ; accusatif ـَ"
+        },
+        {
+          "ar": "مِنَ",
+          "fr": "de, chez",
+          "role": "harf",
+          "racine": "",
+          "note": "مِنْ + fatha devant الْ"
+        },
+        {
+          "ar": "الصَّيْدَلِيَّةِ",
+          "fr": "la pharmacie",
+          "role": "majrour",
+          "racine": "",
+          "note": "mot emprunté, sans racine utile ; génitif ـِ"
+        }
+      ],
+      "remarque": "Dans اِشْتَرَيْنَا, le ي de la racine réapparaît devant la fin ـنَا (« nous »)."
+    },
+    {
+      "ar": "فِي الصَّبَاحِ شَعَرَ أَخِي بِتَحَسُّنٍ كَبِيرٍ.",
+      "fr": "Le matin, mon frère a senti une grande amélioration.",
+      "mots": [
+        {
+          "ar": "فِي",
+          "fr": "dans, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de temps"
+        },
+        {
+          "ar": "الصَّبَاحِ",
+          "fr": "le matin",
+          "role": "majrour",
+          "racine": "صبح",
+          "note": "génitif ـِ"
+        },
+        {
+          "ar": "شَعَرَ",
+          "fr": "a senti",
+          "role": "verbe",
+          "racine": "شعر",
+          "note": "passé 3e personne masculin singulier"
+        },
+        {
+          "ar": "أَخِي",
+          "fr": "mon frère",
+          "role": "fa3il",
+          "racine": "أخو",
+          "note": "sujet ; nominatif caché"
+        },
+        {
+          "ar": "بِتَحَسُّنٍ",
+          "fr": "une amélioration",
+          "role": "majrour",
+          "racine": "حسن",
+          "note": "بِـ + maṣdar de la forme V ; génitif ـٍ"
+        },
+        {
+          "ar": "كَبِيرٍ",
+          "fr": "grande",
+          "role": "na3t",
+          "racine": "كبر",
+          "note": "même cas (ـٍ)"
+        }
+      ],
+      "remarque": "بِتَحَسُّنٍ : شَعَرَ بِـ = « sentir (quelque chose) » ; تَحَسُّنٌ est le maṣdar de la forme V, « devenir meilleur »."
+    },
+    {
+      "ar": "شَكَرْنَا الطَّبِيبَ عَلَى عِنَايَتِهِ.",
+      "fr": "Nous avons remercié le médecin pour ses soins.",
+      "mots": [
+        {
+          "ar": "شَكَرْنَا",
+          "fr": "nous avons remercié",
+          "role": "verbe",
+          "racine": "شكر",
+          "note": "passé : ـنَا = « nous »"
+        },
+        {
+          "ar": "الطَّبِيبَ",
+          "fr": "le médecin",
+          "role": "maf3oul",
+          "racine": "طبب",
+          "note": "accusatif ـَ"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "pour, sur",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "عِنَايَتِهِ",
+          "fr": "son attention, ses soins",
+          "role": "majrour",
+          "racine": "عني",
+          "note": "عِنَايَةٌ + ـهِ (son) ; génitif ـِ"
+        }
+      ],
+      "remarque": "شَكَرَ prend directement l'objet : الطَّبِيبَ à l'accusatif ; ce qu'on remercie se met après عَلَى, au génitif."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Comment était le frère hier ?",
+      "o": [
+        "Malade",
+        "Content",
+        "Fatigué du voyage"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "كَانَ أَخِي مَرِيضًا : mon frère était malade."
+    },
+    {
+      "q": "Où l'ont-ils emmené ?",
+      "o": [
+        "À la clinique",
+        "À l'école",
+        "À la gare"
+      ],
+      "i": "Relis la troisième phrase.",
+      "e": "إِلَى الْعِيَادَةِ : à la clinique."
+    },
+    {
+      "q": "De quoi souffre-t-il d'après le médecin ?",
+      "o": [
+        "D'un gros rhume",
+        "D'une jambe cassée",
+        "D'une dent"
+      ],
+      "i": "Relis la cinquième phrase.",
+      "e": "مُصَابٌ بِبَرْدٍ شَدِيدٍ : atteint d'un fort rhume."
+    },
+    {
+      "q": "Combien de temps doit-il rester au lit ?",
+      "o": [
+        "Deux jours",
+        "Une heure",
+        "Dix jours"
+      ],
+      "i": "Relis la sixième phrase.",
+      "e": "يَوْمَيْنِ : deux jours."
+    },
+    {
+      "q": "Où ont-ils acheté le médicament ?",
+      "o": [
+        "À la pharmacie",
+        "Au marché",
+        "À l'école"
+      ],
+      "i": "Relis la huitième phrase.",
+      "e": "مِنَ الصَّيْدَلِيَّةِ : à la pharmacie."
+    },
+    {
+      "q": "Comment va le frère le matin ?",
+      "o": [
+        "Beaucoup mieux",
+        "Plus mal",
+        "Pareil"
+      ],
+      "i": "Relis la neuvième phrase.",
+      "e": "بِتَحَسُّنٍ كَبِيرٍ : une grande amélioration."
+    }
+  ]
+}

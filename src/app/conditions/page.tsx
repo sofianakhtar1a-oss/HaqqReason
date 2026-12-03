@@ -13,7 +13,7 @@ const SECTIONS: SectionTexte[] = [
   {
     titre: "Le service",
     paragraphes: [
-      "HaqqReason est une bibliothèque d'apologétique islamique, gratuite, accompagnée d'outils personnels : un traitement de texte (Le Calame), des outils de fichiers et de transcription (L'Alambic), et un module d'apprentissage de l'anglais (Le Truchement).",
+      "HaqqReason est une bibliothèque d'apologétique islamique, gratuite, accompagnée d'outils personnels : un traitement de texte (Le Calame), des outils de fichiers et de transcription (L'Alambic), et un module d'apprentissage des langues, l'anglais et l'arabe (Le Polyglotte).",
       "La bibliothèque se lit sans compte. Le mode utilisateur demande une connexion avec un compte Google, pour que ton travail soit enregistré sur ton compte et te suive d'un appareil à l'autre.",
     ],
   },

@@ -1,0 +1,931 @@
+{
+ "debut": 1,
+ "lexique": {
+  "اسمها": [
+   "son nom",
+   "اِسْمٌ",
+   "n",
+   "nom"
+  ],
+  "نور": [
+   "Nour",
+   "نُورٌ",
+   "np"
+  ],
+  "بنت": [
+   "une fille",
+   "بِنْتٌ",
+   "n",
+   "fille"
+  ],
+  "صغيرة": [
+   "petite",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "عمرها": [
+   "son âge",
+   "عُمْرٌ",
+   "n",
+   "âge"
+  ],
+  "ثماني": [
+   "huit",
+   "ثَمَانٍ",
+   "n",
+   "huit"
+  ],
+  "سنوات": [
+   "ans",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "تسكن": [
+   "habite",
+   "سَكَنَ",
+   "v",
+   "habiter"
+  ],
+  "عمان": [
+   "Amman",
+   "عَمَّانُ",
+   "np"
+  ],
+  "أمها": [
+   "sa mère",
+   "أُمٌّ",
+   "n",
+   "mère"
+  ],
+  "وأبيها": [
+   "et son père",
+   "أَبٌ",
+   "n",
+   "père"
+  ],
+  "وجدتها": [
+   "et sa grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "البيت": [
+   "la maison",
+   "بَيْتٌ",
+   "n",
+   "maison"
+  ],
+  "عمارة": [
+   "un immeuble",
+   "عِمَارَةٌ",
+   "n",
+   "immeuble"
+  ],
+  "كبيرة": [
+   "grand",
+   "كَبِيرٌ",
+   "a",
+   "grand"
+  ],
+  "العمارة": [
+   "l'immeuble",
+   "عِمَارَةٌ",
+   "n",
+   "immeuble"
+  ],
+  "سطح": [
+   "un toit",
+   "سَطْحٌ",
+   "n",
+   "toit"
+  ],
+  "واسع": [
+   "vaste",
+   "وَاسِعٌ",
+   "a",
+   "vaste"
+  ],
+  "السطح": [
+   "le toit",
+   "سَطْحٌ",
+   "n",
+   "toit"
+  ],
+  "فارغ": [
+   "vide",
+   "فَارِغٌ",
+   "a",
+   "vide"
+  ],
+  "تقول": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "أريد": [
+   "je veux",
+   "أَرَادَ",
+   "v",
+   "vouloir"
+  ],
+  "حديقة": [
+   "un jardin",
+   "حَدِيقَةٌ",
+   "n",
+   "jardin"
+  ],
+  "تبتسم": [
+   "sourit",
+   "اِبْتَسَمَ",
+   "v",
+   "sourire"
+  ],
+  "الجدة": [
+   "la grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "وتقول": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "أحب": [
+   "j'aime",
+   "أَحَبَّ",
+   "v",
+   "aimer"
+  ],
+  "النباتات": [
+   "les plantes",
+   "نَبَاتٌ",
+   "n",
+   "plante"
+  ],
+  "فكرة": [
+   "une idée",
+   "فِكْرَةٌ",
+   "n",
+   "idée"
+  ],
+  "جميلة": [
+   "belle",
+   "جَمِيلٌ",
+   "a",
+   "beau"
+  ],
+  "نبدأ": [
+   "nous commençons",
+   "بَدَأَ",
+   "v",
+   "commencer"
+  ],
+  "غدا": [
+   "demain",
+   "غَدٌ",
+   "d",
+   "demain"
+  ],
+  "سعيدة": [
+   "heureuse",
+   "سَعِيدٌ",
+   "a",
+   "heureux"
+  ],
+  "الصباح": [
+   "le matin",
+   "صَبَاحٌ",
+   "n",
+   "matin"
+  ],
+  "تذهب": [
+   "vont",
+   "ذَهَبَ",
+   "v",
+   "aller"
+  ],
+  "السوق": [
+   "le marché",
+   "سُوقٌ",
+   "n",
+   "marché"
+  ],
+  "كبير": [
+   "grand",
+   "كَبِيرٌ",
+   "a",
+   "grand"
+  ],
+  "وجميل": [
+   "et beau",
+   "جَمِيلٌ",
+   "a",
+   "beau"
+  ],
+  "البائع": [
+   "le vendeur",
+   "بَائِعٌ",
+   "n",
+   "vendeur"
+  ],
+  "أصاريص": [
+   "pots",
+   "أُصِيصٌ",
+   "n",
+   "pot"
+  ],
+  "كثيرة": [
+   "nombreux",
+   "كَثِيرٌ",
+   "a",
+   "nombreux"
+  ],
+  "يقول": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "تريدان": [
+   "voulez-vous",
+   "أَرَادَ",
+   "v",
+   "vouloir"
+  ],
+  "نريد": [
+   "nous voulons",
+   "أَرَادَ",
+   "v",
+   "vouloir"
+  ],
+  "خمسة": [
+   "cinq",
+   "خَمْسَةٌ",
+   "n",
+   "cinq"
+  ],
+  "فضلك": [
+   "votre bonté",
+   "فَضْلٌ",
+   "n",
+   "bonté"
+  ],
+  "تشتريان": [
+   "elles achètent",
+   "اِشْتَرَى",
+   "v",
+   "acheter"
+  ],
+  "ترابا": [
+   "de la terre",
+   "تُرَابٌ",
+   "n",
+   "terre"
+  ],
+  "أسود": [
+   "noire",
+   "أَسْوَدُ",
+   "a",
+   "noir"
+  ],
+  "وتشتريان": [
+   "et elles achètent",
+   "اِشْتَرَى",
+   "v",
+   "acheter"
+  ],
+  "بذورا": [
+   "des graines",
+   "بَذْرٌ",
+   "n",
+   "graine"
+  ],
+  "بذور": [
+   "des graines de",
+   "بَذْرٌ",
+   "n",
+   "graine"
+  ],
+  "الطماطم": [
+   "des tomates",
+   "طَمَاطِمُ",
+   "n",
+   "tomates"
+  ],
+  "والنعناع": [
+   "et de la menthe",
+   "نَعْنَاعٌ",
+   "n",
+   "menthe"
+  ],
+  "يضحك": [
+   "rit",
+   "ضَحِكَ",
+   "v",
+   "rire"
+  ],
+  "ويقول": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "اختيار": [
+   "un choix",
+   "اِخْتِيَارٌ",
+   "n",
+   "choix"
+  ],
+  "جيد": [
+   "bon",
+   "جَيِّدٌ",
+   "a",
+   "bon"
+  ],
+  "ترجعان": [
+   "elles rentrent",
+   "رَجَعَ",
+   "v",
+   "revenir"
+  ],
+  "سعيدتين": [
+   "heureuses",
+   "سَعِيدٌ",
+   "a",
+   "heureux"
+  ],
+  "الظهر": [
+   "midi",
+   "ظُهْرٌ",
+   "n",
+   "midi"
+  ],
+  "تصعد": [
+   "monte",
+   "صَعِدَ",
+   "v",
+   "monter"
+  ],
+  "جدتها": [
+   "sa grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "وأبوها": [
+   "et son père",
+   "أَبٌ",
+   "n",
+   "père"
+  ],
+  "يحمل": [
+   "porte",
+   "حَمَلَ",
+   "v",
+   "porter"
+  ],
+  "الأب": [
+   "le père",
+   "أَبٌ",
+   "n",
+   "père"
+  ],
+  "كيس": [
+   "le sac de",
+   "كِيسٌ",
+   "n",
+   "sac"
+  ],
+  "التراب": [
+   "la terre",
+   "تُرَابٌ",
+   "n",
+   "terre"
+  ],
+  "تحمل": [
+   "porte",
+   "حَمَلَ",
+   "v",
+   "porter"
+  ],
+  "الأصاريص": [
+   "les pots",
+   "أُصِيصٌ",
+   "n",
+   "pot"
+  ],
+  "الصغيرة": [
+   "petit",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "تضع": [
+   "met",
+   "وَضَعَ",
+   "v",
+   "mettre"
+  ],
+  "الأصيص": [
+   "le pot",
+   "أُصِيصٌ",
+   "n",
+   "pot"
+  ],
+  "ضعي": [
+   "mets",
+   "وَضَعَ",
+   "v",
+   "mettre"
+  ],
+  "البذرة": [
+   "la graine",
+   "بَذْرَةٌ",
+   "n",
+   "graine"
+  ],
+  "تضعي": [
+   "mets",
+   "وَضَعَ",
+   "v",
+   "mettre"
+  ],
+  "ثلاث": [
+   "trois",
+   "ثَلَاثٌ",
+   "n",
+   "trois"
+  ],
+  "تكفي": [
+   "suffisent",
+   "كَفَى",
+   "v",
+   "suffire"
+  ],
+  "أصيص": [
+   "pot",
+   "أُصِيصٌ",
+   "n",
+   "pot"
+  ],
+  "البذور": [
+   "les graines",
+   "بَذْرٌ",
+   "n",
+   "graine"
+  ],
+  "تسقي": [
+   "arrose",
+   "سَقَى",
+   "v",
+   "arroser"
+  ],
+  "بالماء": [
+   "avec de l'eau",
+   "مَاءٌ",
+   "n",
+   "eau"
+  ],
+  "صباح": [
+   "matin",
+   "صَبَاحٌ",
+   "n",
+   "matin"
+  ],
+  "نسقي": [
+   "nous arrosons",
+   "سَقَى",
+   "v",
+   "arroser"
+  ],
+  "أسقي": [
+   "j'arrose",
+   "سَقَى",
+   "v",
+   "arroser"
+  ],
+  "جدتي": [
+   "ma grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "تستيقظ": [
+   "se réveille",
+   "اِسْتَيْقَظَ",
+   "v",
+   "se réveiller"
+  ],
+  "مبكرا": [
+   "tôt",
+   "مُبَكِّرٌ",
+   "a",
+   "matinal"
+  ],
+  "تشرب": [
+   "boit",
+   "شَرِبَ",
+   "v",
+   "boire"
+  ],
+  "الحليب": [
+   "le lait",
+   "حَلِيبٌ",
+   "n",
+   "lait"
+  ],
+  "تأخذ": [
+   "elle prend",
+   "أَخَذَ",
+   "v",
+   "prendre"
+  ],
+  "الماء": [
+   "l'eau",
+   "مَاءٌ",
+   "n",
+   "eau"
+  ],
+  "وتسقي": [
+   "et arrose",
+   "سَقَى",
+   "v",
+   "arroser"
+  ],
+  "الخير": [
+   "du bien",
+   "خَيْرٌ",
+   "n",
+   "bien"
+  ],
+  "بذوري": [
+   "mes graines",
+   "بَذْرٌ",
+   "n",
+   "graine"
+  ],
+  "تنظر": [
+   "regarde",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "تنمو": [
+   "poussent",
+   "نَمَا",
+   "v",
+   "pousser"
+  ],
+  "اصبري": [
+   "sois patiente",
+   "صَبَرَ",
+   "v",
+   "être patient"
+  ],
+  "تحتاج": [
+   "ont besoin",
+   "اِحْتَاجَ",
+   "v",
+   "avoir besoin"
+  ],
+  "وقت": [
+   "du temps",
+   "وَقْتٌ",
+   "n",
+   "temps"
+  ],
+  "تصبر": [
+   "est patiente",
+   "صَبَرَ",
+   "v",
+   "être patient"
+  ],
+  "يوما": [
+   "un jour",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "يوم": [
+   "jour",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "تنسى": [
+   "oublie",
+   "نَسِيَ",
+   "v",
+   "oublier"
+  ]
+ },
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الْأَوَّلُ: فِكْرَةٌ جَدِيدَةٌ",
+   "titreFr": "Chapitre 1 : Une idée nouvelle",
+   "p": [
+    [
+     {
+      "ar": "اِسْمُهَا نُورٌ.",
+      "fr": "Elle s'appelle Nour.",
+      "g": {}
+     },
+     {
+      "ar": "هِيَ بِنْتٌ صَغِيرَةٌ.",
+      "fr": "C'est une petite fille.",
+      "g": {}
+     },
+     {
+      "ar": "عُمْرُهَا ثَمَانِي سَنَوَاتٍ.",
+      "fr": "Elle a huit ans.",
+      "g": {}
+     },
+     {
+      "ar": "تَسْكُنُ نُورٌ فِي عَمَّانَ.",
+      "fr": "Nour habite à Amman.",
+      "g": {}
+     },
+     {
+      "ar": "تَسْكُنُ مَعَ أُمِّهَا وَأَبِيهَا وَجَدَّتِهَا.",
+      "fr": "Elle vit avec sa mère, son père et sa grand-mère.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "الْبَيْتُ فِي عِمَارَةٍ كَبِيرَةٍ.",
+      "fr": "La maison est dans un grand immeuble.",
+      "g": {}
+     },
+     {
+      "ar": "فَوْقَ الْعِمَارَةِ سَطْحٌ وَاسِعٌ.",
+      "fr": "Au-dessus de l'immeuble, il y a un vaste toit.",
+      "g": {}
+     },
+     {
+      "ar": "السَّطْحُ فَارِغٌ.",
+      "fr": "Le toit est vide.",
+      "g": {}
+     },
+     {
+      "ar": "تَقُولُ نُورٌ: «أُرِيدُ حَدِيقَةً عَلَى السَّطْحِ!»",
+      "fr": "Nour dit : « Je veux un jardin sur le toit ! »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "تَبْتَسِمُ الْجَدَّةُ وَتَقُولُ: «أَنَا أُحِبُّ النَّبَاتَاتِ أَيْضًا.»",
+      "fr": "La grand-mère sourit et dit : « Moi aussi, j'aime les plantes. »",
+      "g": {}
+     },
+     {
+      "ar": "«نَعَمْ، فِكْرَةٌ جَمِيلَةٌ يَا نُورُ!»",
+      "fr": "« Oui, c'est une belle idée, Nour ! »",
+      "g": {}
+     },
+     {
+      "ar": "«نَبْدَأُ غَدًا.»",
+      "fr": "« Nous commençons demain. »",
+      "g": {}
+     },
+     {
+      "ar": "نُورٌ سَعِيدَةٌ جِدًّا.",
+      "fr": "Nour est très heureuse.",
+      "g": {}
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّانِي: فِي السُّوقِ",
+   "titreFr": "Chapitre 2 : Au marché",
+   "p": [
+    [
+     {
+      "ar": "فِي الصَّبَاحِ تَذْهَبُ نُورٌ وَجَدَّتُهَا إِلَى السُّوقِ.",
+      "fr": "Le matin, Nour et sa grand-mère vont au marché.",
+      "g": {}
+     },
+     {
+      "ar": "السُّوقُ كَبِيرٌ وَجَمِيلٌ.",
+      "fr": "Le marché est grand et beau.",
+      "g": {}
+     },
+     {
+      "ar": "عِنْدَ الْبَائِعِ أَصَارِيصُ كَثِيرَةٌ.",
+      "fr": "Le vendeur a beaucoup de pots.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "يَقُولُ الْبَائِعُ: «مَاذَا تُرِيدَانِ؟»",
+      "fr": "Le vendeur dit : « Que voulez-vous ? »",
+      "g": {}
+     },
+     {
+      "ar": "تَقُولُ الْجَدَّةُ: «نُرِيدُ خَمْسَةَ أَصَارِيصَ، مِنْ فَضْلِكَ.»",
+      "fr": "La grand-mère dit : « Nous voulons cinq pots, s'il vous plaît. »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "ثُمَّ تَشْتَرِيَانِ تُرَابًا أَسْوَدَ.",
+      "fr": "Puis elles achètent de la terre noire.",
+      "g": {}
+     },
+     {
+      "ar": "وَتَشْتَرِيَانِ بُذُورًا.",
+      "fr": "Et elles achètent des graines.",
+      "g": {}
+     },
+     {
+      "ar": "تَقُولُ نُورٌ: «أُرِيدُ بُذُورَ الطَّمَاطِمِ وَالنَّعْنَاعِ!»",
+      "fr": "Nour dit : « Je veux des graines de tomates et de menthe ! »",
+      "g": {}
+     },
+     {
+      "ar": "يَضْحَكُ الْبَائِعُ وَيَقُولُ: «اِخْتِيَارٌ جَيِّدٌ!»",
+      "fr": "Le vendeur rit et dit : « Bon choix ! »",
+      "g": {}
+     },
+     {
+      "ar": "تَرْجِعَانِ إِلَى الْبَيْتِ سَعِيدَتَيْنِ.",
+      "fr": "Elles rentrent à la maison, heureuses.",
+      "g": {}
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّالِثُ: الْبُذُورُ فِي التُّرَابِ",
+   "titreFr": "Chapitre 3 : Les graines dans la terre",
+   "p": [
+    [
+     {
+      "ar": "بَعْدَ الظُّهْرِ تَصْعَدُ نُورٌ إِلَى السَّطْحِ.",
+      "fr": "Après midi, Nour monte sur le toit.",
+      "g": {}
+     },
+     {
+      "ar": "مَعَهَا جَدَّتُهَا وَأَبُوهَا.",
+      "fr": "Sa grand-mère et son père sont avec elle.",
+      "g": {}
+     },
+     {
+      "ar": "يَحْمِلُ الْأَبُ كِيسَ التُّرَابِ.",
+      "fr": "Le père porte le sac de terre.",
+      "g": {}
+     },
+     {
+      "ar": "تَحْمِلُ نُورٌ الْأَصَارِيصَ الصَّغِيرَةَ.",
+      "fr": "Nour porte les petits pots.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "تَضَعُ نُورٌ التُّرَابَ فِي الْأَصِيصِ.",
+      "fr": "Nour met la terre dans le pot.",
+      "g": {}
+     },
+     {
+      "ar": "تَقُولُ الْجَدَّةُ: «ضَعِي الْبَذْرَةَ فِي التُّرَابِ.»",
+      "fr": "La grand-mère dit : « Mets la graine dans la terre. »",
+      "g": {}
+     },
+     {
+      "ar": "«لَا تَضَعِي بُذُورًا كَثِيرَةً.»",
+      "fr": "« Ne mets pas beaucoup de graines. »",
+      "g": {}
+     },
+     {
+      "ar": "«ثَلَاثُ بَذَرَاتٍ تَكْفِي.»",
+      "fr": "« Trois graines suffisent. »",
+      "g": {
+       "بذرات": [
+        "graines",
+        "بَذْرَةٌ",
+        "n",
+        "graine"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "تَضَعُ نُورٌ ثَلَاثَ بُذُورٍ فِي كُلِّ أَصِيصٍ.",
+      "fr": "Nour met trois graines dans chaque pot.",
+      "g": {}
+     },
+     {
+      "ar": "ثُمَّ تَضَعُ التُّرَابَ فَوْقَ الْبُذُورِ.",
+      "fr": "Puis elle met de la terre sur les graines.",
+      "g": {}
+     },
+     {
+      "ar": "تَسْقِي الْجَدَّةُ الْأَصَارِيصَ بِالْمَاءِ.",
+      "fr": "La grand-mère arrose les pots avec de l'eau.",
+      "g": {}
+     },
+     {
+      "ar": "تَقُولُ: «كُلَّ صَبَاحٍ نَسْقِي الْبُذُورَ.»",
+      "fr": "Elle dit : « Chaque matin, nous arrosons les graines. »",
+      "g": {}
+     },
+     {
+      "ar": "تَقُولُ نُورٌ: «أَنَا أَسْقِي، يَا جَدَّتِي!»",
+      "fr": "Nour dit : « C'est moi qui arrose, grand-mère ! »",
+      "g": {}
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الرَّابِعُ: كُلَّ صَبَاحٍ",
+   "titreFr": "Chapitre 4 : Chaque matin",
+   "p": [
+    [
+     {
+      "ar": "كُلَّ صَبَاحٍ تَسْتَيْقِظُ نُورٌ مُبَكِّرًا.",
+      "fr": "Chaque matin, Nour se réveille tôt.",
+      "g": {}
+     },
+     {
+      "ar": "تَشْرَبُ الْحَلِيبَ ثُمَّ تَأْخُذُ الْمَاءَ.",
+      "fr": "Elle boit du lait, puis elle prend l'eau.",
+      "g": {}
+     },
+     {
+      "ar": "تَصْعَدُ إِلَى السَّطْحِ وَتَسْقِي الْأَصَارِيصَ.",
+      "fr": "Elle monte sur le toit et arrose les pots.",
+      "g": {}
+     },
+     {
+      "ar": "تَقُولُ: «صَبَاحُ الْخَيْرِ يَا بُذُورِي!»",
+      "fr": "Elle dit : « Bonjour, mes graines ! »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "تَنْظُرُ نُورٌ إِلَى التُّرَابِ.",
+      "fr": "Nour regarde la terre.",
+      "g": {}
+     },
+     {
+      "ar": "لَا شَيْءَ فِيهِ.",
+      "fr": "Il n'y a rien dedans.",
+      "g": {
+       "شيء": [
+        "chose (rien)",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ]
+      }
+     },
+     {
+      "ar": "تَقُولُ: «مَتَى تَنْمُو الْبُذُورُ يَا جَدَّتِي؟»",
+      "fr": "Elle dit : « Quand les graines poussent-elles, grand-mère ? »",
+      "g": {}
+     },
+     {
+      "ar": "تَقُولُ الْجَدَّةُ: «اِصْبِرِي يَا نُورُ.»",
+      "fr": "La grand-mère dit : « Sois patiente, Nour. »",
+      "g": {}
+     },
+     {
+      "ar": "«النَّبَاتَاتُ تَحْتَاجُ إِلَى وَقْتٍ.»",
+      "fr": "« Les plantes ont besoin de temps. »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "تَصْبِرُ نُورٌ.",
+      "fr": "Nour est patiente.",
+      "g": {}
+     },
+     {
+      "ar": "تَسْقِي الْأَصَارِيصَ يَوْمًا بَعْدَ يَوْمٍ.",
+      "fr": "Elle arrose les pots jour après jour.",
+      "g": {}
+     },
+     {
+      "ar": "لَا تَنْسَى الْمَاءَ أَبَدًا.",
+      "fr": "Elle n'oublie jamais l'eau.",
+      "g": {}
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -48,11 +48,14 @@ export async function lireHistoire(id: string): Promise<{ histoire: Histoire; ni
   }
 }
 
-/** Les dictées numérotées d'un niveau, dans une langue (l'anglais par défaut ; l'arabe a son dossier). */
-export async function lireDictees(niveau: Niveau, langue: "en" | "ar" = "en"): Promise<DicteeNumerotee[]> {
+/**
+ * Les dictées numérotées d'un niveau, dans une langue (l'anglais par défaut ; l'arabe a son dossier),
+ * courtes (20 par niveau) ou longues (10 par niveau, un texte suivi de 15 phrases, dans « longues/ »).
+ */
+export async function lireDictees(niveau: Niveau, langue: "en" | "ar" = "en", longues = false): Promise<DicteeNumerotee[]> {
   if (!estNiveau(niveau)) return [];
   try {
-    const l = await lire<unknown>(langue === "ar" ? path.join(DOSSIER, "arabe", "dictees", `${niveau}.json`) : path.join(DOSSIER, "dictees", `${niveau}.json`));
+    const l = await lire<unknown>(path.join(DOSSIER, ...(langue === "ar" ? ["arabe", "dictees"] : ["dictees"]), ...(longues ? ["longues"] : []), `${niveau}.json`));
     return Array.isArray(l) ? (l as DicteeNumerotee[]) : [];
   } catch {
     return [];
@@ -61,3 +64,5 @@ export async function lireDictees(niveau: Niveau, langue: "en" | "ar" = "en"): P
 
 /** La langue demandée par une adresse (?langue=ar), l'anglais sinon. */
 export const langueDemandee = (url: string): "en" | "ar" => (new URL(url).searchParams.get("langue") === "ar" ? "ar" : "en");
+/** La série demandée par une adresse : les dictées longues (?serie=longues), les courtes sinon. */
+export const longuesDemandees = (url: string): boolean => new URL(url).searchParams.get("serie") === "longues";

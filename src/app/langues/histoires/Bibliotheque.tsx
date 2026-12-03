@@ -34,7 +34,7 @@ export function Couverture({ h, petite }: { h: FicheHistoire; petite?: boolean }
       <span className="hs-couverture-titre" {...cible(h.titre)}>
         {h.titre}
       </span>
-      <span className="hs-couverture-auteur">{h.auteur === "HaqqReason" ? "Le Truchement" : h.auteur}</span>
+      <span className="hs-couverture-auteur">{h.auteur === "HaqqReason" ? "Le Polyglotte" : h.auteur}</span>
     </span>
   );
 }
@@ -143,6 +143,7 @@ export function Bibliotheque({ onOuvrir }: { onOuvrir: (id: string) => void }) {
                       <BookOpen className="size-3.5" aria-hidden="true" />
                       {h.pages} pages
                     </span>
+                    {h.longue && <span className="hs-carte-longue">Histoire longue</span>}
                     <span>
                       <Clock3 className="size-3.5" aria-hidden="true" />
                       {h.minutes} min

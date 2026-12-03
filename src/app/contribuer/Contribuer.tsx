@@ -91,7 +91,7 @@ function Formulaire({ type, blocs, ouvertes, onFini }: { type: TypeContribution;
                 minLength={LIMITES_CONTRIBUTION.titreMin}
                 maxLength={LIMITES_CONTRIBUTION.titre}
                 className="champ"
-                placeholder={nature === "bug" ? "Par exemple : la vidéo ne se lance pas dans Le Truchement" : "Par exemple : pouvoir télécharger un article en PDF"}
+                placeholder={nature === "bug" ? "Par exemple : la vidéo ne se lance pas dans Le Polyglotte" : "Par exemple : pouvoir télécharger un article en PDF"}
               />
             </div>
             <div className="contrib-bloc-champ">

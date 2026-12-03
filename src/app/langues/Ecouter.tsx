@@ -124,9 +124,11 @@ export function Ecouter({ ouvert, onOuvrir }: { ouvert: string | null; onOuvrir:
   if (ouvert?.startsWith(DICTEE)) {
     const [niv, num] = ouvert.slice(DICTEE.length).split("/");
     const niveau = niv as Niveau;
-    const numero = num && /^\d+$/.test(num) ? Number(num) : undefined;
+    // « dictee/B1/7 » : la dictée n° 7 ; « dictee/B1/L3 » : la dictée longue n° 3.
+    const longue = !!num && /^L\d+$/.test(num);
+    const numero = num && /^L?\d+$/.test(num) ? Number(num.replace("L", "")) : undefined;
     if (NIVEAUX.includes(niveau))
-      return <Dictee key={`${niveau}/${numero ?? ""}`} niveau={niveau} numero={numero} onFermer={() => onOuvrir(null)} onOuvrirNumero={(n) => onOuvrir(`${DICTEE}${niveau}/${n}`)} />;
+      return <Dictee key={`${niveau}/${num ?? ""}`} niveau={niveau} numero={numero} longue={longue} onFermer={() => onOuvrir(null)} onOuvrirNumero={(n) => onOuvrir(`${DICTEE}${niveau}/${longue ? "L" : ""}${n}`)} />;
   }
   if (courant && courant.id === ouvert) return <Immersion key={courant.id} media={courant} onFermer={() => { onOuvrir(null); recharger(); }} />;
 
@@ -141,7 +143,7 @@ export function Ecouter({ ouvert, onOuvrir }: { ouvert: string | null; onOuvrir:
         </div>
       </div>
 
-      <ChoixDictee niveauTest={niveauTest} onOuvrir={(niveau, numero) => onOuvrir(`${DICTEE}${niveau}${numero ? `/${numero}` : ""}`)} />
+      <ChoixDictee niveauTest={niveauTest} onOuvrir={(niveau, numero, longue) => onOuvrir(`${DICTEE}${niveau}${numero ? `/${longue ? "L" : ""}${numero}` : ""}`)} />
 
       {travail ? (
         <div className="lg-travail" role="status">

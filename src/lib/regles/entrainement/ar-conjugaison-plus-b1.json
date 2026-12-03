@@ -1,0 +1,529 @@
+{
+  "ar-forme-8-assimilations": [
+    {
+      "d": 1,
+      "q": "Quel verbe est de la forme VIII ?",
+      "o": [
+        "اِصْطَدَمَ",
+        "اِنْكَسَرَ",
+        "اِسْتَعْمَلَ"
+      ],
+      "i": "Un tâ s'est glissé après la 1re radicale.",
+      "e": "اِصْطَدَمَ : اِفْتَعَلَ, avec le tâ devenu ṭā'. اِنْكَسَرَ est de la forme VII."
+    },
+    {
+      "d": 1,
+      "q": "Dans اِصْطَدَمَ, le ط vient de…",
+      "o": [
+        "le tâ du moule, devenu lourd après le ṣād",
+        "la racine ص ط د",
+        "un doublement de la 1re radicale"
+      ],
+      "i": "La racine est ص د م.",
+      "e": "Le tâ du moule devient ṭā' après ص."
+    },
+    {
+      "d": 1,
+      "q": "Écris le maṣdar de اِصْطَدَمَ (la collision).",
+      "r": [
+        "اِصْطِدَامٌ",
+        "اصطدام"
+      ],
+      "i": "Moule اِفْتِعَالٌ.",
+      "e": "اِصْطَدَمَ → اِصْطِدَامٌ."
+    },
+    {
+      "d": 1,
+      "q": "Touche le verbe de forme VIII dont le tâ est devenu dāl.",
+      "p": "اِنْقَطَعَ الْحَبْلُ وَ*اِزْدَحَمَ الشَّارِعُ.",
+      "i": "La racine est ز ح م.",
+      "e": "اِزْدَحَمَ : après le zāy, le tâ devient dāl."
+    },
+    {
+      "d": 1,
+      "q": "Remets les mots dans l'ordre.",
+      "m": [
+        "اِصْطَدَمَ",
+        "السَّائِقُ",
+        "بِالْجِدَارِ"
+      ],
+      "fin": ".",
+      "i": "Verbe, sujet, puis le complément avec ب.",
+      "e": "اِصْطَدَمَ السَّائِقُ بِالْجِدَارِ : le conducteur a heurté le mur.",
+      "alt": [
+        [
+          "السَّائِقُ",
+          "اِصْطَدَمَ",
+          "بِالْجِدَارِ"
+        ]
+      ]
+    },
+    {
+      "d": 2,
+      "q": "Quel est l'inaccompli (il) de اِصْطَدَمَ ?",
+      "o": [
+        "يَصْطَدِمُ",
+        "يَصْتَدِمُ",
+        "يَصْطَدَمُ"
+      ],
+      "i": "يَ + ص + ط + د, puis une kasra avant la dernière radicale.",
+      "e": "يَصْطَدِمُ (يَفْتَعِلُ), avec le ṭā' de l'accompli."
+    },
+    {
+      "d": 2,
+      "q": "Quel est l'inaccompli (il) de اِدَّخَرَ ?",
+      "o": [
+        "يَدَّخِرُ",
+        "يَدْخَرُ",
+        "يَدَّخَرُ"
+      ],
+      "i": "Le dāl doublé reste, avec une kasra avant la dernière radicale.",
+      "e": "يَدَّخِرُ."
+    },
+    {
+      "d": 2,
+      "q": "Écris l'inaccompli (il) de اِتَّخَذَ.",
+      "r": [
+        "يَتَّخِذُ",
+        "يتخذ"
+      ],
+      "i": "يَ + تّ + خ + ذ.",
+      "e": "اِتَّخَذَ → يَتَّخِذُ."
+    },
+    {
+      "d": 2,
+      "q": "Corrige la phrase.",
+      "f": "اِصْتَدَمَتِ السَّيَّارَةُ بِالْحَائِطِ.",
+      "r": [
+        "اِصْطَدَمَتِ السَّيَّارَةُ بِالْحَائِطِ."
+      ],
+      "i": "Après le ṣād, quelle lettre lourde prend la place du tâ ?",
+      "e": "اِصْطَدَمَ : le tâ devient ṭā' après ص."
+    },
+    {
+      "d": 2,
+      "q": "Quelle est la racine de اِدَّخَرَ ?",
+      "o": [
+        "ذ خ ر",
+        "د خ ر",
+        "د د خ"
+      ],
+      "i": "Le dāl doublé cache un dhāl.",
+      "e": "اِدَّخَرَ vient de ذَخَرَ : ذ + تَ → دَّ."
+    },
+    {
+      "d": 3,
+      "q": "Pourquoi la dernière lettre de اِضْطَرَّ est-elle doublée ?",
+      "o": [
+        "La racine ض ر ر a deux rā' identiques",
+        "C'est la forme IX",
+        "C'est la marque de la forme II"
+      ],
+      "i": "Compte les lettres de la racine.",
+      "e": "ض ر ر est un verbe sourd : les deux rā' sont fondus."
+    },
+    {
+      "d": 3,
+      "q": "Écris le maṣdar de اِتَّخَذَ (l'adoption).",
+      "r": [
+        "اِتِّخَاذٌ",
+        "اتخاذ"
+      ],
+      "i": "Moule اِفْتِعَالٌ, avec le tâ doublé.",
+      "e": "اِتَّخَذَ → اِتِّخَاذٌ."
+    },
+    {
+      "d": 3,
+      "q": "Corrige la phrase.",
+      "f": "اِذْتَخَرَ الْأَبُ مَالًا.",
+      "r": [
+        "اِدَّخَرَ الْأَبُ مَالًا."
+      ],
+      "i": "Le dhāl se fond avec le tâ devenu dāl.",
+      "e": "اِدَّخَرَ : اِذْتَخَرَ → اِذْدَخَرَ → اِدَّخَرَ."
+    },
+    {
+      "d": 3,
+      "q": "Remets les mots dans l'ordre.",
+      "m": [
+        "يَتَّخِذُ",
+        "الطَّالِبُ",
+        "قَرَارًا",
+        "صَعْبًا"
+      ],
+      "fin": ".",
+      "i": "Verbe, sujet, puis le complément et son adjectif.",
+      "e": "يَتَّخِذُ الطَّالِبُ قَرَارًا صَعْبًا : l'étudiant prend une décision difficile.",
+      "alt": [
+        [
+          "الطَّالِبُ",
+          "يَتَّخِذُ",
+          "قَرَارًا",
+          "صَعْبًا"
+        ]
+      ]
+    },
+    {
+      "d": 3,
+      "q": "Touche le verbe dont la racine est ض ر ر.",
+      "p": "اِصْطَدَمَتِ السَّيَّارَةُ ثُمَّ *اِضْطَرَّ السَّائِقُ إِلَى الْوُقُوفِ.",
+      "i": "Il finit par une chadda.",
+      "e": "اِضْطَرَّ : ض ر ر. اِصْطَدَمَتْ vient de ص د م."
+    }
+  ],
+  "ar-trois-modes": [
+    {
+      "d": 1,
+      "q": "Quelle voyelle finale porte le verbe à l'indicatif ?",
+      "o": [
+        "une damma",
+        "une fatha",
+        "un soukoun"
+      ],
+      "i": "Pense à يَكْتُبُ.",
+      "e": "L'indicatif finit par une damma (ou par un nûn)."
+    },
+    {
+      "d": 1,
+      "q": "Quelle particule commande le subjonctif ?",
+      "o": [
+        "أَنْ",
+        "لَمْ",
+        "سَوْفَ"
+      ],
+      "i": "Une particule du but.",
+      "e": "أَنْ donne la fatha. لَمْ donne le soukoun ; سَوْفَ ne change pas le mode."
+    },
+    {
+      "d": 1,
+      "q": "Après لَمْ, يَكْتُبُ devient…",
+      "o": [
+        "يَكْتُبْ",
+        "يَكْتُبَ",
+        "يَكْتُبُ"
+      ],
+      "i": "L'apocopé finit par un soukoun.",
+      "e": "لَمْ يَكْتُبْ."
+    },
+    {
+      "d": 1,
+      "q": "Touche le verbe au subjonctif.",
+      "p": "يَكْتُبُ الْوَلَدُ الدَّرْسَ لِكَيْ *يَنْجَحَ.",
+      "i": "Il suit لِكَيْ et finit par une fatha.",
+      "e": "يَنْجَحَ est au subjonctif après كَيْ. يَكْتُبُ est à l'indicatif."
+    },
+    {
+      "d": 1,
+      "q": "Remets les mots dans l'ordre.",
+      "m": [
+        "لَنْ",
+        "يَكْتُبَ",
+        "الْوَلَدُ",
+        "الدَّرْسَ"
+      ],
+      "fin": ".",
+      "i": "Particule, verbe, sujet, complément.",
+      "e": "لَنْ يَكْتُبَ الْوَلَدُ الدَّرْسَ : l'enfant n'écrira pas la leçon."
+    },
+    {
+      "d": 2,
+      "q": "Écris « ils n'ont pas écrit » avec لَمْ et كَتَبَ.",
+      "r": [
+        "لَمْ يَكْتُبُوا",
+        "لم يكتبوا"
+      ],
+      "i": "Le nûn de يَكْتُبُونَ tombe ; un alif muet le remplace.",
+      "e": "لَمْ يَكْتُبُوا : plus de nûn à l'apocopé."
+    },
+    {
+      "d": 2,
+      "q": "Pourquoi le nûn de لَمْ يَكْتُبْنَ (elles) reste-t-il ?",
+      "o": [
+        "C'est le pronom « elles », pas la marque du mode",
+        "Parce que لَمْ garde toujours le nûn",
+        "C'est une faute"
+      ],
+      "i": "Le féminin pluriel n'est pas l'un des cinq verbes.",
+      "e": "Dans يَكْتُبْنَ, le nûn est le sujet « elles » : il reste à tous les modes."
+    },
+    {
+      "d": 2,
+      "q": "Corrige la phrase.",
+      "f": "لَنْ يَكْتُبُونَ الدَّرْسَ.",
+      "r": [
+        "لَنْ يَكْتُبُوا الدَّرْسَ."
+      ],
+      "i": "Au subjonctif, qu'arrive-t-il au nûn ?",
+      "e": "Après لَنْ, le nûn des cinq verbes tombe."
+    },
+    {
+      "d": 2,
+      "q": "« Je veux que tu écrives (f.) la leçon » : أُرِيدُ أَنْ ___ الدَّرْسَ.",
+      "o": [
+        "تَكْتُبِي",
+        "تَكْتُبِينَ",
+        "تَكْتُبْنَ"
+      ],
+      "i": "Après أَنْ, le nûn de تَكْتُبِينَ tombe.",
+      "e": "تَكْتُبِي : subjonctif, sans nûn."
+    },
+    {
+      "d": 2,
+      "q": "Touche le verbe à l'apocopé.",
+      "p": "لَمْ *يَذْهَبْ إِلَى الْمَدْرَسَةِ وَلَنْ يَلْعَبَ فِي الْحَدِيقَةِ.",
+      "i": "Il suit لَمْ et finit par un soukoun.",
+      "e": "يَذْهَبْ est à l'apocopé ; يَلْعَبَ est au subjonctif."
+    },
+    {
+      "d": 3,
+      "q": "Écris « vous deux n'avez pas écrit » avec لَمْ.",
+      "r": [
+        "لَمْ تَكْتُبَا",
+        "لم تكتبا"
+      ],
+      "i": "Le nûn de تَكْتُبَانِ tombe, l'alif reste.",
+      "e": "لَمْ تَكْتُبَا."
+    },
+    {
+      "d": 3,
+      "q": "Corrige la phrase.",
+      "f": "لَمْ يَلْعَبُونَ فِي الْحَدِيقَةِ.",
+      "r": [
+        "لَمْ يَلْعَبُوا فِي الْحَدِيقَةِ."
+      ],
+      "i": "Après لَمْ, le nûn des cinq verbes tombe.",
+      "e": "لَمْ يَلْعَبُوا : apocopé sans nûn."
+    },
+    {
+      "d": 3,
+      "q": "Quelle phrase est à l'indicatif ?",
+      "o": [
+        "هُمَا يَكْتُبَانِ",
+        "لَنْ يَكْتُبَا",
+        "لَمْ يَكْتُبَا"
+      ],
+      "i": "Cherche le nûn final.",
+      "e": "يَكْتُبَانِ garde son nûn : indicatif. Les deux autres l'ont perdu."
+    },
+    {
+      "d": 3,
+      "q": "Remets les mots dans l'ordre.",
+      "m": [
+        "لِمَاذَا",
+        "لَمْ",
+        "تَكْتُبِي",
+        "الرِّسَالَةَ",
+        "يَا فَاطِمَةُ"
+      ],
+      "fin": "?",
+      "i": "Mot interrogatif, particule, verbe, complément, appel.",
+      "e": "لِمَاذَا لَمْ تَكْتُبِي الرِّسَالَةَ يَا فَاطِمَةُ ؟ : pourquoi n'as-tu pas écrit la lettre, Fatima ?",
+      "alt": [
+        [
+          "يَا فَاطِمَةُ",
+          "لِمَاذَا",
+          "لَمْ",
+          "تَكْتُبِي",
+          "الرِّسَالَةَ"
+        ]
+      ]
+    },
+    {
+      "d": 3,
+      "q": "Dans لَنْ يَنْتَظِرُوا, que dit l'alif final ?",
+      "o": [
+        "Il est muet : il marque le pluriel au subjonctif",
+        "Il se prononce ā",
+        "Il marque le duel"
+      ],
+      "i": "Regarde le wâw qui le précède.",
+      "e": "Après le wâw du pluriel, l'alif est écrit mais ne se prononce pas."
+    }
+  ],
+  "ar-verbes-prepositions": [
+    {
+      "d": 1,
+      "q": "Quelle préposition faut-il après بَحَثَ pour dire « chercher » ?",
+      "o": [
+        "عَنْ",
+        "عَلَى",
+        "مِنْ"
+      ],
+      "i": "Pense à بَحَثَ عَنْ.",
+      "e": "بَحَثَ عَنْ : chercher."
+    },
+    {
+      "d": 1,
+      "q": "رَغِبَ فِي signifie…",
+      "o": [
+        "désirer",
+        "dédaigner",
+        "chercher"
+      ],
+      "i": "Pense au sens de رَغِبَ عَنْ pour l'opposer.",
+      "e": "رَغِبَ فِي : désirer. رَغِبَ عَنْ : se détourner de."
+    },
+    {
+      "d": 1,
+      "q": "Complète avec la préposition : حَصَلَ أَخِي ___ شَهَادَةٍ (obtenir).",
+      "r": [
+        "عَلَى",
+        "على"
+      ],
+      "i": "Elle veut dire « sur ».",
+      "e": "حَصَلَ عَلَى : obtenir."
+    },
+    {
+      "d": 1,
+      "q": "Touche la préposition qui suit اِنْتَهَى quand il veut dire « finir de ».",
+      "p": "اِنْتَهَى الطَّالِبُ *مِنَ الْوَاجِبِ مُبَكِّرًا.",
+      "i": "Elle veut dire « de ».",
+      "e": "اِنْتَهَى مِنْ : finir de."
+    },
+    {
+      "d": 1,
+      "q": "Remets les mots dans l'ordre.",
+      "m": [
+        "اِعْتَمَدَ",
+        "الْوَلَدُ",
+        "عَلَى",
+        "نَفْسِهِ"
+      ],
+      "fin": ".",
+      "i": "Verbe, sujet, préposition, complément.",
+      "e": "اِعْتَمَدَ الْوَلَدُ عَلَى نَفْسِهِ : l'enfant a compté sur lui-même.",
+      "alt": [
+        [
+          "الْوَلَدُ",
+          "اِعْتَمَدَ",
+          "عَلَى",
+          "نَفْسِهِ"
+        ]
+      ]
+    },
+    {
+      "d": 2,
+      "q": "Que veut dire رَغِبَ الشَّابُّ عَنِ الْمَالِ الْحَرَامِ ?",
+      "o": [
+        "Le jeune homme s'est détourné de l'argent illicite",
+        "Le jeune homme a désiré l'argent illicite",
+        "Le jeune homme a cherché l'argent illicite"
+      ],
+      "i": "La préposition est عَنْ.",
+      "e": "رَغِبَ عَنْ : se détourner de."
+    },
+    {
+      "d": 2,
+      "q": "Écris la préposition : قَامَ الْمُعَلِّمُ ___ وَاجِبِهِ (accomplir). Elle s'attache au mot suivant.",
+      "r": [
+        "بِ",
+        "ب"
+      ],
+      "i": "Une préposition d'une seule lettre.",
+      "e": "قَامَ بِوَاجِبِهِ : il a accompli son devoir."
+    },
+    {
+      "d": 2,
+      "q": "Corrige la phrase.",
+      "f": "اِعْتَمَدَ الْوَلَدُ فِي نَفْسِهِ.",
+      "r": [
+        "اِعْتَمَدَ الْوَلَدُ عَلَى نَفْسِهِ."
+      ],
+      "i": "Compter sur quelqu'un se dit avec « sur ».",
+      "e": "اِعْتَمَدَ عَلَى."
+    },
+    {
+      "d": 2,
+      "q": "Que veut dire بَحَثَ فِي الْمَسْأَلَةِ ?",
+      "o": [
+        "Il a examiné la question",
+        "Il a cherché la question",
+        "Il s'est appuyé sur la question"
+      ],
+      "i": "Avec فِي, بَحَثَ change de sens.",
+      "e": "بَحَثَ فِي : examiner, étudier."
+    },
+    {
+      "d": 2,
+      "q": "Touche le mot introduit par la préposition de قَامَ (accomplir).",
+      "p": "قَامَ الْمُدِيرُ *بِزِيَارَةِ الْمَدْرَسَةِ أَمْسِ.",
+      "i": "La préposition est attachée au mot.",
+      "e": "قَامَ بِـ : accomplir (ici, une visite)."
+    },
+    {
+      "d": 3,
+      "q": "Que veut dire حَصَلَ الْحَادِثُ أَمْسِ (sans préposition) ?",
+      "o": [
+        "L'accident s'est produit hier",
+        "Il a obtenu l'accident",
+        "Il a cherché l'accident"
+      ],
+      "i": "Sans préposition, حَصَلَ a un autre sens.",
+      "e": "حَصَلَ seul : se produire."
+    },
+    {
+      "d": 3,
+      "q": "Écris la préposition de رَغِبَ quand il veut dire « se détourner de ».",
+      "r": [
+        "عَنْ",
+        "عن",
+        "عَنِ"
+      ],
+      "i": "Elle veut dire « loin de ».",
+      "e": "رَغِبَ عَنْ."
+    },
+    {
+      "d": 3,
+      "q": "Corrige la phrase.",
+      "f": "حَصَلَ أَخِي مِنْ شَهَادَةٍ.",
+      "r": [
+        "حَصَلَ أَخِي عَلَى شَهَادَةٍ."
+      ],
+      "i": "Pour obtenir, on emploie la préposition de la surface.",
+      "e": "حَصَلَ عَلَى."
+    },
+    {
+      "d": 3,
+      "q": "Remets les mots dans l'ordre.",
+      "m": [
+        "بَحَثَ",
+        "الْمُسَافِرُ",
+        "عَنِ",
+        "الْفُنْدُقِ"
+      ],
+      "fin": ".",
+      "i": "Verbe, sujet, عَنِ, complément.",
+      "e": "بَحَثَ الْمُسَافِرُ عَنِ الْفُنْدُقِ : le voyageur a cherché l'hôtel.",
+      "alt": [
+        [
+          "الْمُسَافِرُ",
+          "بَحَثَ",
+          "عَنِ",
+          "الْفُنْدُقِ"
+        ]
+      ]
+    },
+    {
+      "d": 3,
+      "q": "Que veut dire اِنْتَهَى الْبَحْثُ إِلَى نَتِيجَةٍ ?",
+      "o": [
+        "La recherche a abouti à un résultat",
+        "La recherche a fini son résultat",
+        "La recherche s'est détournée du résultat"
+      ],
+      "i": "La préposition est إِلَى.",
+      "e": "اِنْتَهَى إِلَى : aboutir à."
+    },
+    {
+      "d": 3,
+      "q": "Quel couple de verbes a le même verbe et deux sens très différents ?",
+      "o": [
+        "رَغِبَ فِي / رَغِبَ عَنْ",
+        "حَصَلَ عَلَى / اِعْتَمَدَ عَلَى",
+        "اِنْتَهَى مِنْ / قَامَ بِـ"
+      ],
+      "i": "Cherche le même verbe, deux prépositions.",
+      "e": "رَغِبَ فِي (désirer) et رَغِبَ عَنْ (se détourner)."
+    }
+  ]
+}

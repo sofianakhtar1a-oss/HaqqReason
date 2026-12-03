@@ -54,3 +54,50 @@ export function themeAr(id: string, nom: string, description: string, icone: str
   }
   return { id, nom, description, icone, entrees };
 }
+
+/** Ce que dit chaque tranche de la liste de fréquence, selon sa place. */
+function descriptionBande(debut: number): string {
+  if (debut < 700) return "Les mots les plus courants de l'arabe : on les rencontre dans presque chaque texte.";
+  if (debut < 1500) return "Des mots très fréquents, de la vie de tous les jours comme de la presse.";
+  if (debut < 2500) return "Les mots courants des livres, des journaux et des discours.";
+  if (debut < 3400) return "Le vocabulaire d'un lecteur cultivé.";
+  if (debut < 4100) return "Des mots moins fréquents, mais précieux pour bien comprendre.";
+  return "Des mots plus rares, soutenus ou littéraires.";
+}
+
+/**
+ * Les mots par fréquence, du plus courant au plus rare, en tranches de cent (« Les mots 1 à 100 »…).
+ * Une ligne « =identifiant » reprend le mot d'un thème tel quel (l'élève garde ses progrès) ; les
+ * autres lignes ont le format des thèmes. Un mot nouveau a l'identifiant « ar:frequence:<translittération> »
+ * (un homographe y ajoute le premier mot de son sens français).
+ */
+export function bandesFrequence(lignes: string, existants: Map<string, Entree>, taille = 100): Theme[] {
+  const entrees: Entree[] = [];
+  const pris = new Set<string>();
+  for (const brut of lignes.trim().split("\n")) {
+    const l = brut.trim();
+    if (!l) continue;
+    if (l.startsWith("=")) {
+      const e = existants.get(l.slice(1));
+      if (e && !pris.has(e.id)) {
+        entrees.push(e);
+        pris.add(e.id);
+      }
+      continue;
+    }
+    const [ar, fr, nature, niveau, translit, formes, exAr, exFr] = l.split("|").map((x) => x.trim());
+    if (!exFr || !NATURES[nature] || !NIVEAUX.includes(niveau as Niveau)) throw new Error(`Liste de fréquence : ligne mal formée : ${l}`);
+    const base = `ar:frequence:${slugArabe(translit, ar)}`;
+    let id = base;
+    if (pris.has(id)) id = `${base}-${slugArabe(fr.split(/[ ,;(]/)[0] ?? "", "")}`;
+    for (let k = 2; pris.has(id); k++) id = `${base}-${k}`;
+    pris.add(id);
+    entrees.push({ id, en: ar, fr, nature: NATURES[nature], niveau: niveau as Niveau, api: translit, exEn: exAr, exFr, ...(formes && formes !== "-" ? { formes } : {}) });
+  }
+  const bandes: Theme[] = [];
+  for (let i = 0; i < entrees.length; i += taille) {
+    const morceau = entrees.slice(i, i + taille);
+    bandes.push({ id: `frequence-${bandes.length + 1}`, nom: `Les mots ${i + 1} à ${i + morceau.length}`, description: descriptionBande(i), icone: "Gauge", entrees: morceau });
+  }
+  return bandes;
+}

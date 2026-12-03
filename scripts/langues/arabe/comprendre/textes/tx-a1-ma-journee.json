@@ -1,0 +1,354 @@
+{
+  "id": "tx-a1-ma-journee",
+  "niveau": "A1",
+  "titre": "يَوْمِي",
+  "titreFr": "Ma journée",
+  "phrases": [
+    {
+      "ar": "أَقُومُ مِنَ النَّوْمِ مُبَكِّرًا.",
+      "fr": "Je me réveille tôt.",
+      "mots": [
+        {
+          "ar": "أَقُومُ",
+          "fr": "je me lève",
+          "role": "verbe",
+          "racine": "قوم",
+          "note": "présent : أَـ « je » ; ـُ final = indicatif"
+        },
+        {
+          "ar": "مِنَ",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "مِنْ prend une fatha devant الْ pour éviter deux soukouns"
+        },
+        {
+          "ar": "النَّوْمِ",
+          "fr": "le sommeil",
+          "role": "majrour",
+          "racine": "نوم",
+          "note": "الْ + chadda (lettre solaire ن) ; génitif ـِ après مِنَ"
+        },
+        {
+          "ar": "مُبَكِّرًا",
+          "fr": "tôt",
+          "role": "hal",
+          "racine": "بكر",
+          "note": "participe de la forme II ; accusatif ـًا : l'état dans lequel je me lève"
+        }
+      ],
+      "remarque": "Le préfixe أَـ du présent veut dire « je » : أَقُومُ = « je me lève »."
+    },
+    {
+      "ar": "أَغْسِلُ وَجْهِي وَأُصَلِّي الْفَجْرَ.",
+      "fr": "Je me lave le visage et je prie le Fajr.",
+      "mots": [
+        {
+          "ar": "أَغْسِلُ",
+          "fr": "je lave",
+          "role": "verbe",
+          "racine": "غسل",
+          "note": "présent : أَـ « je »"
+        },
+        {
+          "ar": "وَجْهِي",
+          "fr": "mon visage",
+          "role": "maf3oul",
+          "racine": "وجه",
+          "note": "وَجْهٌ + ـِي (mon) ; accusatif caché par ـِي"
+        },
+        {
+          "ar": "وَأُصَلِّي",
+          "fr": "et je prie",
+          "role": "verbe",
+          "racine": "صلو",
+          "note": "وَ « et » + présent de la forme II (أُ = je) ; la chadda double ل"
+        },
+        {
+          "ar": "الْفَجْرَ",
+          "fr": "l'aube, la prière de l'aube",
+          "role": "maf3oul",
+          "racine": "فجر",
+          "note": "accusatif ـَ : ce que je prie"
+        }
+      ],
+      "remarque": "La particule وَ relie ici deux verbes : « je lave… et je prie ». Le sujet « je » reste le même."
+    },
+    {
+      "ar": "أَشْرَبُ الْحَلِيبَ وَآكُلُ خُبْزًا.",
+      "fr": "Je bois du lait et je mange du pain.",
+      "mots": [
+        {
+          "ar": "أَشْرَبُ",
+          "fr": "je bois",
+          "role": "verbe",
+          "racine": "شرب",
+          "note": "présent : أَـ « je »"
+        },
+        {
+          "ar": "الْحَلِيبَ",
+          "fr": "le lait",
+          "role": "maf3oul",
+          "racine": "حلب",
+          "note": "accusatif ـَ"
+        },
+        {
+          "ar": "وَآكُلُ",
+          "fr": "et je mange",
+          "role": "verbe",
+          "racine": "أكل",
+          "note": "وَ + آكُلُ (أَ + أْكُلُ) ; présent, ـُ final"
+        },
+        {
+          "ar": "خُبْزًا",
+          "fr": "du pain",
+          "role": "maf3oul",
+          "racine": "خبز",
+          "note": "indéfini : « du pain » ; tanwīn ـًا = accusatif"
+        }
+      ],
+      "remarque": "آكُلُ s'écrit avec une madda : c'est أَ « je » + أْكُلُ, deux hamzas qui se fondent en آ."
+    },
+    {
+      "ar": "أَذْهَبُ إِلَى الْمَدْرَسَةِ مَعَ أَخِي.",
+      "fr": "Je vais à l'école avec mon frère.",
+      "mots": [
+        {
+          "ar": "أَذْهَبُ",
+          "fr": "je vais",
+          "role": "verbe",
+          "racine": "ذهب",
+          "note": "présent : أَـ « je »"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "vers, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition ; elle gouverne le génitif"
+        },
+        {
+          "ar": "الْمَدْرَسَةِ",
+          "fr": "l'école",
+          "role": "majrour",
+          "racine": "درس",
+          "note": "génitif ـِ après إِلَى"
+        },
+        {
+          "ar": "مَعَ",
+          "fr": "avec",
+          "role": "zarf",
+          "racine": "معع",
+          "note": "« avec » ; il est suivi d'un génitif (annexion)"
+        },
+        {
+          "ar": "أَخِي",
+          "fr": "mon frère",
+          "role": "moudaf-ilayh",
+          "racine": "أخو",
+          "note": "أَخٌ + ـِي ; complément de مَعَ, génitif"
+        }
+      ],
+      "remarque": "Deux compléments au génitif : الْمَدْرَسَةِ après إِلَى, et أَخِي après مَعَ (iḍāfa)."
+    },
+    {
+      "ar": "أَتَعَلَّمُ الْقِرَاءَةَ وَالْحِسَابَ.",
+      "fr": "J'apprends la lecture et le calcul.",
+      "mots": [
+        {
+          "ar": "أَتَعَلَّمُ",
+          "fr": "j'apprends",
+          "role": "verbe",
+          "racine": "علم",
+          "note": "forme V (تَفَعَّلَ) : « apprendre » ; la chadda double ل"
+        },
+        {
+          "ar": "الْقِرَاءَةَ",
+          "fr": "la lecture",
+          "role": "maf3oul",
+          "racine": "قرأ",
+          "note": "maṣdar de قَرَأَ ; accusatif ـَ"
+        },
+        {
+          "ar": "وَالْحِسَابَ",
+          "fr": "et le calcul",
+          "role": "maf3oul",
+          "racine": "حسب",
+          "note": "وَ + الْ + maṣdar ; même cas que le mot avant (ـَ)"
+        }
+      ],
+      "remarque": "Deux compléments d'objet coordonnés avec وَ : ils sont au même cas, l'accusatif (ـَ)."
+    },
+    {
+      "ar": "بَعْدَ الظُّهْرِ أَرْجِعُ إِلَى الْبَيْتِ.",
+      "fr": "Après midi, je rentre à la maison.",
+      "mots": [
+        {
+          "ar": "بَعْدَ",
+          "fr": "après",
+          "role": "zarf",
+          "racine": "بعد",
+          "note": "complément de temps ; fatha = accusatif"
+        },
+        {
+          "ar": "الظُّهْرِ",
+          "fr": "midi",
+          "role": "moudaf-ilayh",
+          "racine": "ظهر",
+          "note": "الْ devant ظ (lettre solaire : chadda) ; génitif ـِ"
+        },
+        {
+          "ar": "أَرْجِعُ",
+          "fr": "je rentre",
+          "role": "verbe",
+          "racine": "رجع",
+          "note": "présent : أَـ « je »"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "vers, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْبَيْتِ",
+          "fr": "la maison",
+          "role": "majrour",
+          "racine": "بيت",
+          "note": "génitif ـِ après إِلَى"
+        }
+      ],
+      "remarque": "بَعْدَ est un mot de temps à l'accusatif (fatha) suivi d'un génitif : « après le midi »."
+    },
+    {
+      "ar": "أَلْعَبُ مَعَ أَصْدِقَائِي فِي الْحَدِيقَةِ.",
+      "fr": "Je joue avec mes amis dans le jardin.",
+      "mots": [
+        {
+          "ar": "أَلْعَبُ",
+          "fr": "je joue",
+          "role": "verbe",
+          "racine": "لعب",
+          "note": "présent : أَـ « je »"
+        },
+        {
+          "ar": "مَعَ",
+          "fr": "avec",
+          "role": "zarf",
+          "racine": "معع",
+          "note": "« avec » + génitif"
+        },
+        {
+          "ar": "أَصْدِقَائِي",
+          "fr": "mes amis",
+          "role": "moudaf-ilayh",
+          "racine": "صدق",
+          "note": "pluriel brisé de صَدِيقٌ + ـِي ; complément de مَعَ"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de lieu"
+        },
+        {
+          "ar": "الْحَدِيقَةِ",
+          "fr": "le jardin",
+          "role": "majrour",
+          "racine": "حدق",
+          "note": "génitif ـِ après فِي"
+        }
+      ],
+      "remarque": "أَصْدِقَاءُ est le pluriel « brisé » de صَدِيقٌ : le mot change de forme à l'intérieur, au lieu d'ajouter une fin."
+    },
+    {
+      "ar": "فِي اللَّيْلِ أَنَامُ بَاكِرًا.",
+      "fr": "Le soir, je dors tôt.",
+      "mots": [
+        {
+          "ar": "فِي",
+          "fr": "dans, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition (ici de temps)"
+        },
+        {
+          "ar": "اللَّيْلِ",
+          "fr": "la nuit",
+          "role": "majrour",
+          "racine": "ليل",
+          "note": "الْ + chadda (ل est solaire) ; génitif ـِ"
+        },
+        {
+          "ar": "أَنَامُ",
+          "fr": "je dors",
+          "role": "verbe",
+          "racine": "نوم",
+          "note": "présent : أَـ « je »"
+        },
+        {
+          "ar": "بَاكِرًا",
+          "fr": "tôt",
+          "role": "hal",
+          "racine": "بكر",
+          "note": "nom d'agent de بَكَرَ ; accusatif ـًا"
+        }
+      ],
+      "remarque": "بَاكِرًا est ici un adjectif à l'accusatif qui décrit comment je dors : « de bonne heure »."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Quelle prière fait-il le matin ?",
+      "o": [
+        "La prière de l'aube",
+        "La prière de midi",
+        "La prière du soir"
+      ],
+      "i": "Relis la deuxième phrase.",
+      "e": "وَأُصَلِّي الْفَجْرَ : il prie le Fajr, la prière de l'aube."
+    },
+    {
+      "q": "Que boit-il au petit-déjeuner ?",
+      "o": [
+        "Du lait",
+        "De l'eau",
+        "Du jus"
+      ],
+      "i": "Relis la troisième phrase.",
+      "e": "أَشْرَبُ الْحَلِيبَ : je bois du lait."
+    },
+    {
+      "q": "Avec qui va-t-il à l'école ?",
+      "o": [
+        "Avec son frère",
+        "Avec son père",
+        "Avec sa mère"
+      ],
+      "i": "Cherche مَعَ dans la quatrième phrase.",
+      "e": "مَعَ أَخِي : avec mon frère."
+    },
+    {
+      "q": "Où joue-t-il avec ses amis ?",
+      "o": [
+        "Dans le jardin",
+        "À l'école",
+        "À la maison"
+      ],
+      "i": "Relis la septième phrase.",
+      "e": "فِي الْحَدِيقَةِ : dans le jardin."
+    },
+    {
+      "q": "Quand dort-il ?",
+      "o": [
+        "Tôt, le soir",
+        "Tard, le soir",
+        "Après midi"
+      ],
+      "i": "Relis la dernière phrase.",
+      "e": "فِي اللَّيْلِ أَنَامُ بَاكِرًا : le soir, je dors tôt."
+    }
+  ]
+}

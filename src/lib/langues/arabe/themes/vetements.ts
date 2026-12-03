@@ -20,12 +20,12 @@ export const VETEMENTS = themeAr(
 مِعْطَفٌ | manteau | n | A2 | miʿṭaf | مَعَاطِفُ | لَبِسْتُ الْمِعْطَفَ لِأَنَّ الْجَوَّ بَارِدٌ. | J'ai mis le manteau parce qu'il fait froid.
 سُتْرَةٌ | veste | n | A2 | sutra | سُتَرٌ | السُّتْرَةُ فِي الْخِزَانَةِ. | La veste est dans l'armoire.
 بَدْلَةٌ | costume | n | A2 | badla | بَدْلَاتٌ | يَلْبَسُ الْمُدِيرُ بَدْلَةً سَوْدَاءَ. | Le directeur porte un costume noir.
-قُبَّعَةٌ | chapeau | n | A2 | qubbaʿa | قُبَّعَاتٌ | أَضَعُ قُبَّعَةً فِي الشَّمْسِ. | Je mets un chapeau au soleil.
+قُبَّعَةٌ | chapeau | n | A2 | qubbaʿa | قُبَّعَاتٌ | أَضَعُ الْقُبَّعَةَ عَلَى رَأْسِي فِي الصَّيْفِ. | Je mets le chapeau sur ma tête en été.
 عِمَامَةٌ | turban | n | B1 | ʿimāma | عَمَائِمُ | لَفَّ الرَّجُلُ الْعِمَامَةَ عَلَى رَأْسِهِ. | L'homme a enroulé le turban sur sa tête.
-حِذَاءٌ | chaussure | n | A1 | ḥidhāʾ | أَحْذِيَةٌ | خَلَعْتُ الْحِذَاءَ عِنْدَ الْبَابِ. | J'ai enlevé la chaussure près de la porte.
-نَعْلٌ | sandale, semelle | n | A2 | naʿl | نِعَالٌ | تَرَكْتُ النَّعْلَ أَمَامَ الْمَسْجِدِ. | J'ai laissé la sandale devant la mosquée.
+حِذَاءٌ | chaussure, chaussures | n | A1 | ḥidhāʾ | أَحْذِيَةٌ | خَلَعْتُ حِذَائِي عِنْدَ الْبَابِ. | J'ai enlevé mes chaussures près de la porte.
+نَعْلٌ | sandale, semelle | n | A2 | naʿl | نِعَالٌ | تَرَكْتُ نَعْلَيَّ أَمَامَ الْمَسْجِدِ. | J'ai laissé mes sandales devant la mosquée.
 جَوْرَبٌ | chaussette | n | A2 | jawrab | جَوَارِبُ | الْجَوْرَبُ مِنَ الصُّوفِ. | La chaussette est en laine.
-قُفَّازٌ | gant | n | B1 | quffāz | قُفَّازَاتٌ | لَبِسَ الطِّفْلُ قُفَّازًا فِي الشِّتَاءِ. | L'enfant a mis un gant en hiver.
+قُفَّازٌ | gant | n | B1 | quffāz | قُفَّازَاتٌ | لَبِسَ الطِّفْلُ قُفَّازَيْنِ فِي الشِّتَاءِ. | L'enfant a mis des gants en hiver.
 وِشَاحٌ | écharpe | n | B1 | wishāḥ | أَوْشِحَةٌ | لَفَّتِ الْبِنْتُ الْوِشَاحَ حَوْلَ رَقَبَتِهَا. | La fille a enroulé l'écharpe autour de son cou.
 حِزَامٌ | ceinture | n | A2 | ḥizām | أَحْزِمَةٌ | الْحِزَامُ مِنَ الْجِلْدِ. | La ceinture est en cuir.
 جَيْبٌ | poche | n | A2 | jayb | جُيُوبٌ | وَضَعْتُ الْمِفْتَاحَ فِي جَيْبِي. | J'ai mis la clé dans ma poche.

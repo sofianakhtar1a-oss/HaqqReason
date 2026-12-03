@@ -132,7 +132,7 @@ export function DialogueMot({ editor, onglet: ongletDepart, surFermer, surAnnonc
   const chargement = Boolean(cherche) && !reponse;
   const lemme = donnees?.lemme && sansAccents(donnees.lemme) !== sansAccents(cherche) ? donnees.lemme : null;
 
-  // La traduction : ton dictionnaire du Truchement d'abord, puis les thèmes, puis le Wiktionnaire.
+  // La traduction : ton dictionnaire du Polyglotte d'abord, puis les thèmes, puis le Wiktionnaire.
   const formes = cherche ? formesDeRecherche(cherche, lemme) : [];
   const traductions: Traduction[] = [];
   const vus = new Set<string>();
@@ -192,9 +192,9 @@ export function DialogueMot({ editor, onglet: ongletDepart, surFermer, surAnnonc
     try {
       await ecrire("dictionnaire", mot);
       setPerso((p) => [...(p ?? []).filter((x) => x.id !== id), mot]);
-      setMessage(`« ${t.en} » rejoint ton dictionnaire du Truchement.`);
+      setMessage(`« ${t.en} » rejoint ton dictionnaire du Polyglotte.`);
     } catch {
-      setMessage("Le dictionnaire du Truchement n'est pas accessible sur cet appareil.");
+      setMessage("Le dictionnaire du Polyglotte n'est pas accessible sur cet appareil.");
     }
   };
 
@@ -265,7 +265,7 @@ export function DialogueMot({ editor, onglet: ongletDepart, surFermer, surAnnonc
           {traductions.length === 0 ? (
             chargement || lex === null ? (
               <p className="calame-mot-attente" role="status">
-                <LoaderCircle className="size-4 calame-tourne" aria-hidden="true" /> Recherche dans le Truchement…
+                <LoaderCircle className="size-4 calame-tourne" aria-hidden="true" /> Recherche dans le Polyglotte…
               </p>
             ) : (
               <p className="inspecteur-aide">Aucune traduction trouvée pour ce mot.</p>
@@ -278,20 +278,20 @@ export function DialogueMot({ editor, onglet: ongletDepart, surFermer, surAnnonc
                     {t.en}
                   </span>
                   {t.nature && <span className="calame-mot-nature">{t.nature}</span>}
-                  <span className="calame-mot-origine">{t.origine === "perso" ? "ton dictionnaire" : t.origine === "theme" ? "thèmes du Truchement" : "Wiktionnaire"}</span>
+                  <span className="calame-mot-origine">{t.origine === "perso" ? "ton dictionnaire" : t.origine === "theme" ? "thèmes du Polyglotte" : "Wiktionnaire"}</span>
                   <span className="calame-mot-gestes">
                     <button type="button" className="bouton bouton-discret bouton-petit" onClick={() => void copier(t.en)} aria-label={`Copier « ${t.en} »`}>
                       {copie === t.en ? <Check className="size-4" aria-hidden="true" /> : <Copy className="size-4" aria-hidden="true" />}
                     </button>
                     {t.origine === "perso" ? (
-                      <span className="calame-mot-deja" title="Déjà dans ton dictionnaire du Truchement">
+                      <span className="calame-mot-deja" title="Déjà dans ton dictionnaire du Polyglotte">
                         <Check className="size-4" aria-hidden="true" />
-                        <span className="sr-only">Déjà dans ton dictionnaire du Truchement</span>
+                        <span className="sr-only">Déjà dans ton dictionnaire du Polyglotte</span>
                       </span>
                     ) : (
-                      <button type="button" className="bouton bouton-discret bouton-petit" onClick={() => void ajouterAuTruchement(t)} title="Ajouter à mon dictionnaire du Truchement">
+                      <button type="button" className="bouton bouton-discret bouton-petit" onClick={() => void ajouterAuTruchement(t)} title="Ajouter à mon dictionnaire du Polyglotte">
                         <BookPlus className="size-4" aria-hidden="true" />
-                        <span className="sr-only">Ajouter « {t.en} » à mon dictionnaire du Truchement</span>
+                        <span className="sr-only">Ajouter « {t.en} » à mon dictionnaire du Polyglotte</span>
                       </button>
                     )}
                   </span>

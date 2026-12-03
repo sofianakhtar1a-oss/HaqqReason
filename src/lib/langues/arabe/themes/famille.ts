@@ -23,7 +23,7 @@ export const FAMILLE = themeAr(
 أُخْتٌ | sœur | n | A1 | ukht | أَخَوَاتٌ | أُخْتِي تَدْرُسُ الطِّبَّ. | Ma sœur étudie la médecine.
 جَدٌّ | grand-père | n | A1 | jadd | أَجْدَادٌ | جَدِّي يُصَلِّي فِي الْمَسْجِدِ. | Mon grand-père prie à la mosquée.
 جَدَّةٌ | grand-mère | n | A1 | jadda | جَدَّاتٌ | جَدَّتِي تَحْكِي لَنَا قِصَّةً. | Ma grand-mère nous raconte une histoire.
-حَفِيدٌ | petit-fils | n | A2 | ḥafīd | أَحْفَادٌ | لِجَدِّي ثَلَاثَةُ أَحْفَادٍ. | Mon grand-père a trois petits-enfants.
+حَفِيدٌ | petit-fils, petit-enfant | n | A2 | ḥafīd | أَحْفَادٌ | لِجَدِّي ثَلَاثَةُ أَحْفَادٍ. | Mon grand-père a trois petits-enfants.
 عَمٌّ | oncle paternel | n | A1 | ʿamm | أَعْمَامٌ | عَمِّي يَسْكُنُ فِي بَارِيسَ. | Mon oncle paternel habite à Paris.
 عَمَّةٌ | tante paternelle | n | A1 | ʿamma | عَمَّاتٌ | عَمَّتِي تَزُورُنَا كُلَّ جُمُعَةٍ. | Ma tante paternelle nous rend visite chaque vendredi.
 خَالٌ | oncle maternel | n | A1 | khāl | أَخْوَالٌ | خَالِي مُعَلِّمٌ. | Mon oncle maternel est enseignant.
@@ -33,10 +33,10 @@ export const FAMILLE = themeAr(
 عُرْسٌ | mariage, noces | n | A2 | ʿurs | أَعْرَاسٌ | حَضَرْنَا عُرْسَ أَخِي. | Nous avons assisté au mariage de mon frère.
 عَرُوسٌ | mariée, jeune marié | n | A2 | ʿarūs | عَرَائِسُ | الْعَرُوسُ جَمِيلَةٌ جِدًّا. | La mariée est très belle.
 خِطْبَةٌ | fiançailles | n | B1 | khiṭba | خِطَبٌ | تَمَّتْ خِطْبَةُ أُخْتِي أَمْسِ. | Les fiançailles de ma sœur ont eu lieu hier.
-قَرِيبٌ | parent, proche (membre de la famille) | n | A2 | qarīb | أَقْرِبَاءُ · أَقَارِبُ | زَارَنَا قَرِيبٌ مِنَ الْمَغْرِبِ. | Un parent venu du Maroc nous a rendu visite.
+قَرِيبٌ | parent, proche (membre de la famille) | n | A2 | qarīb | أَقْرِبَاءُ · أَقَارِبُ | زَارَنَا قَرِيبٌ لَنَا مِنَ الْمَغْرِبِ. | Un de nos parents venu du Maroc nous a rendu visite.
 تَوْأَمٌ | jumeau | n | B1 | tawʾam | تَوَائِمُ | هُمَا تَوْأَمَانِ. | Ce sont des jumeaux.
 يَتِيمٌ | orphelin | n | B1 | yatīm | أَيْتَامٌ | أَحْسِنْ إِلَى الْيَتِيمِ. | Sois bon envers l'orphelin.
-مَوْلُودٌ | nouveau-né | n | B1 | mawlūd | مَوَالِيدُ | وُلِدَ لِي مَوْلُودٌ جَدِيدٌ. | Un nouveau-né m'est né.
+مَوْلُودٌ | nouveau-né | n | B1 | mawlūd | مَوَالِيدُ | وُلِدَ لِي مَوْلُودٌ جَدِيدٌ. | Il m'est né un nouveau bébé.
 رَضِيعٌ | nourrisson | n | B2 | raḍīʿ | رُضَّعٌ | الرَّضِيعُ يَنَامُ فِي حِضْنِ أُمِّهِ. | Le nourrisson dort dans les bras de sa mère.
 طُفُولَةٌ | enfance | n | B1 | ṭufūla | - | قَضَيْتُ طُفُولَتِي فِي قَرْيَةٍ. | J'ai passé mon enfance dans un village.
 جِيلٌ | génération | n | B1 | jīl | أَجْيَالٌ | نَحْنُ جِيلٌ جَدِيدٌ. | Nous sommes une nouvelle génération.
@@ -46,7 +46,7 @@ export const FAMILLE = themeAr(
 تَزَوَّجَ | se marier, épouser | v | A2 | tazawwaja | يَتَزَوَّجُ · زَوَاجٌ | تَزَوَّجَ أَخِي الْعَامَ الْمَاضِيَ. | Mon frère s'est marié l'année dernière.
 أَنْجَبَ | mettre au monde, avoir un enfant | v | B1 | anjaba | يُنْجِبُ · إِنْجَابٌ | أَنْجَبَتِ الْمَرْأَةُ بِنْتًا. | La femme a mis au monde une fille.
 رَبَّى | élever, éduquer | v | B1 | rabbā | يُرَبِّي · تَرْبِيَةٌ | رَبَّتْنِي جَدَّتِي. | Ma grand-mère m'a élevé.
-كَبِرَ | grandir, vieillir | v | A2 | kabira | يَكْبَرُ · كِبَرٌ | كَبِرَ الطِّفْلُ بِسُرْعَةٍ. | L'enfant a grandi vite.
+كَبِرَ | vieillir, prendre de l'âge | v | A2 | kabira | يَكْبَرُ · كِبَرٌ | كَبِرَ جَدِّي وَأَصْبَحَ ضَعِيفًا. | Mon grand-père a vieilli et est devenu faible.
 زَارَ | rendre visite | v | A1 | zāra | يَزُورُ · زِيَارَةٌ | زُرْتُ جَدَّتِي أَمْسِ. | J'ai rendu visite à ma grand-mère hier.
 أَحَبَّ | aimer | v | A1 | aḥabba | يُحِبُّ · حُبٌّ | أُحِبُّ أُمِّي كَثِيرًا. | J'aime beaucoup ma mère.
 سَاعَدَ | aider | v | A2 | sāʿada | يُسَاعِدُ · مُسَاعَدَةٌ | سَاعَدَ الْوَلَدُ أَبَاهُ. | Le garçon a aidé son père.

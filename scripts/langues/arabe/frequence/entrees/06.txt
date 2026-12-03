@@ -1,0 +1,326 @@
+2602 | رُكُودٌ | stagnation, récession | n | B2 | rukūd | - | يَشْهَدُ الِاقْتِصَادُ رُكُودًا كَبِيرًا. | L'économie connaît une grande stagnation.
+2605 | مَحْصُولٌ | récolte | n | B2 | maḥṣūl | مَحَاصِيلُ | جَمَعَ الْفَلَّاحُونَ مَحْصُولَ الْقَمْحِ فِي الصَّيْفِ. | Les agriculteurs ont rentré la récolte de blé en été.
+2607 | مَنْجَمٌ | mine | n | B2 | manjam | مَنَاجِمُ | يَعْمَلُ أَخِي فِي مَنْجَمِ الْفَحْمِ. | Mon frère travaille dans la mine de charbon.
+2609 | حِرْفَةٌ | métier artisanal | n | B2 | ḥirfa | حِرَفٌ | تَعَلَّمَ الْوَلَدُ حِرْفَةَ النِّجَارَةِ مِنْ أَبِيهِ. | Le garçon a appris le métier de menuisier auprès de son père.
+2611 | حِرَفِيٌّ | artisan | n | B2 | ḥirafī | حِرَفِيُّونَ | يَصْنَعُ الْحِرَفِيُّ أَوَانِيَ مِنَ الطِّينِ. | L'artisan fabrique des récipients en argile.
+2613 | مَسَاءً | le soir | adv | B2 | masāʾ | - | يَعُودُ أَبِي مِنَ الْعَمَلِ مَسَاءً. | Mon père rentre du travail le soir.
+2615 | صَبَاحًا | le matin | adv | B2 | ṣabāḥ | - | أَشْرَبُ الْقَهْوَةَ صَبَاحًا. | Je bois du café le matin.
+2617 | لَيْلًا | de nuit | adv | B2 | layl | - | تَظْهَرُ النُّجُومُ لَيْلًا. | Les étoiles apparaissent la nuit.
+2619 | نَهَارًا | de jour | adv | B2 | nahār | - | نَعْمَلُ نَهَارًا وَنَرْتَاحُ لَيْلًا. | Nous travaillons le jour et nous nous reposons la nuit.
+2620 | ظُهْرًا | à midi | adv | B2 | ẓuhr | - | نَتَغَدَّى ظُهْرًا فِي الْبَيْتِ. | Nous déjeunons à midi à la maison.
+2622 | حَالًا | tout de suite | adv | B2 | ḥāl | - | اِتَّصِلْ بِي حَالًا. | Appelle-moi tout de suite.
+2624 | آنَذَاكَ | à cette époque | adv | B2 | ānadhāk | - | كَانَتِ الْحَيَاةُ آنَذَاكَ بَسِيطَةً. | La vie était simple à cette époque.
+2626 | حِينَئِذٍ | alors, à ce moment-là | adv | B2 | ḥīnaʾidh | - | سَمِعْنَا الْجَرَسَ، فَخَرَجْنَا حِينَئِذٍ. | Nous avons entendu la sonnerie, alors nous sommes sortis à ce moment-là.
+2628 | عِنْدَئِذٍ | alors, à ce moment-là | adv | B2 | ʿindaʾidh | - | دَخَلَ الْمُدِيرُ، وَعِنْدَئِذٍ سَكَتَ الْجَمِيعُ. | Le directeur est entré, et alors tout le monde s'est tu.
+2630 | آنِفًا | tout à l'heure, précédemment | adv | B2 | ānif | - | ذَكَرْتُ آنِفًا أَنَّ الْوَقْتَ ضَيِّقٌ. | J'ai mentionné tout à l'heure que le temps est court.
+2632 | لَاحِقًا | plus tard, ultérieurement | adv | B2 | lāḥiq | - | سَأُرْسِلُ لَكَ الْمِلَفَّ لَاحِقًا. | Je t'enverrai le dossier plus tard.
+2634 | سَرِيعًا | rapidement | adv | B2 | sarīʿ | - | يَمْشِي الْوَلَدُ سَرِيعًا إِلَى الْمَدْرَسَةِ. | Le garçon marche rapidement vers l'école.
+2636 | بِبُطْءٍ | lentement | adv | B2 | bi-buṭʾ | - | يَتَكَلَّمُ الشَّيْخُ بِبُطْءٍ لِيَفْهَمَهُ الصِّغَارُ. | Le cheikh parle lentement pour que les petits le comprennent.
+2638 | بَاكِرًا | tôt | adv | B2 | bākir | - | يَسْتَيْقِظُ أَبِي بَاكِرًا كُلَّ يَوْمٍ. | Mon père se lève tôt chaque jour.
+2640 | مُتَأَخِّرًا | tard, en retard | adv | B2 | mutaʾakhkhir | - | وَصَلَ الْقِطَارُ مُتَأَخِّرًا. | Le train est arrivé en retard.
+2641 | كَأَنَّمَا | comme si | conj | B2 | kaʾannamā | - | يَتَكَلَّمُ كَأَنَّمَا يَعْرِفُ كُلَّ شَيْءٍ. | Il parle comme s'il savait tout.
+2643 | إِنَّمَا | seulement, c'est que | conj | B2 | innamā | - | إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ. | Les actes ne valent que par les intentions.
+2645 | لَيْتَ | si seulement | det | B2 | layta | - | لَيْتَ الشَّبَابَ يَعُودُ يَوْمًا. | Si seulement la jeunesse revenait un jour !
+2647 | يَا | ô (vocatif) | det | B2 | yā | - | يَا صَدِيقِي، تَعَالَ إِلَى هُنَا! | Mon ami, viens ici !
+2649 | أَلَا | n'est-ce pas, attention | det | B2 | alā | - | أَلَا تَشْرَبُ الشَّايَ مَعَنَا؟ | Ne veux-tu pas boire le thé avec nous ?
+2651 | أَجَلْ | oui, en effet | det | B2 | ajal | - | هَلْ أَنْتَ جَاهِزٌ؟ أَجَلْ، أَنَا جَاهِزٌ. | Es-tu prêt ? Oui, je suis prêt.
+2653 | كَلَّا | non, certes pas | det | B2 | kallā | - | هَلْ سَتَتْرُكُ دِرَاسَتَكَ؟ كَلَّا، لَنْ أَفْعَلَ ذٰلِكَ. | Vas-tu abandonner tes études ? Certainement pas, je ne ferai pas cela.
+2655 | بَلَى | si (réponse affirmative à une négation) | det | B2 | balā | - | أَلَمْ تَنْتَهِ مِنَ الْوَاجِبِ؟ بَلَى، اِنْتَهَيْتُ مِنْهُ. | N'as-tu pas fini le devoir ? Si, je l'ai fini.
+2657 | حَبَّذَا | quel bonheur que | det | B2 | ḥabbadhā | - | حَبَّذَا الصَّدِيقُ الْوَفِيُّ! | Quel bonheur qu'un ami fidèle !
+2659 | بِئْسَ | quel mauvais | det | B2 | biʾsa | - | بِئْسَ الْخُلُقُ الْكَذِبُ. | Quel vilain trait de caractère que le mensonge !
+2661 | نِعْمَ | quel excellent | det | B2 | niʿma | - | نِعْمَ الصَّاحِبُ الْكِتَابُ. | Quel excellent compagnon que le livre !
+2662 | لَا سِيَّمَا | surtout, notamment | conj | B2 | lā siyyamā | - | أُحِبُّ الْفَوَاكِهَ، لَا سِيَّمَا التُّفَّاحَ. | J'aime les fruits, surtout les pommes.
+2664 | عَدَا | excepté | prep | B2 | ʿadā | - | حَضَرَ الطُّلَّابُ جَمِيعًا عَدَا وَاحِدًا. | Tous les élèves sont venus, sauf un.
+2666 | حَاشَا | excepté, à l'exception de | prep | B2 | ḥāshā | - | كُلُّ النَّاسِ يُخْطِئُونَ حَاشَا الْأَنْبِيَاءَ. | Tous les hommes se trompent, à l'exception des prophètes.
+2668 | غَيْرَ أَنَّ | cependant | conj | B2 | ghayra anna | - | الْفِكْرَةُ جَمِيلَةٌ، غَيْرَ أَنَّ تَنْفِيذَهَا صَعْبٌ. | L'idée est belle, cependant sa réalisation est difficile.
+2670 | مَعَ أَنَّ | bien que | conj | B2 | maʿa anna | - | ذَهَبْنَا إِلَى الْبَحْرِ مَعَ أَنَّ الْجَوَّ بَارِدٌ. | Nous sommes allés à la mer bien qu'il fasse froid.
+2672 | مُذْ | depuis | prep | B2 | mudh | - | نَعْرِفُهُ مُذْ كَانَ طِفْلًا. | Nous le connaissons depuis qu'il était enfant.
+2674 | أَنَّى | comment, d'où | adv | B2 | annā | - | أَنَّى لِلْفَقِيرِ أَنْ يَشْتَرِيَ هٰذَا الْبَيْتَ؟ | Comment le pauvre pourrait-il acheter cette maison ?
+2676 | أَيْنَمَا | où que | conj | B2 | aynamā | - | أَيْنَمَا ذَهَبْتَ تَجِدْ أَصْدِقَاءَ. | Où que tu ailles, tu trouveras des amis.
+2678 | حَيْثُمَا | où que | conj | B2 | ḥaythumā | - | اِتَّقِ اللّٰهَ حَيْثُمَا كُنْتَ. | Crains Allah où que tu sois.
+2680 | كَيْفَمَا | comme on veut | conj | B2 | kayfamā | - | اُكْتُبْ كَيْفَمَا شِئْتَ. | Écris comme tu veux.
+2682 | ذُو | possesseur de, doté de | n | B2 | dhū | ذَاتُ · أُولُو | هُوَ رَجُلٌ ذُو عِلْمٍ وَأَدَبٍ. | C'est un homme de science et de savoir-vivre.
+2683 | كِلَا | les deux (masculin) | det | B2 | kilā | - | كِلَا الْأَخَوَيْنِ يَدْرُسُ فِي الْجَامِعَةِ. | Les deux frères étudient à l'université.
+2685 | كِلْتَا | les deux (féminin) | det | B2 | kiltā | - | كِلْتَا الْأُخْتَيْنِ تَعْمَلُ فِي الْمُسْتَشْفَى. | Les deux sœurs travaillent à l'hôpital.
+2687 | كَافَّةً | tous, dans leur ensemble | adv | B2 | kāffa | - | دَعَا الْمُدِيرُ الْمُوَظَّفِينَ كَافَّةً إِلَى الِاجْتِمَاعِ. | Le directeur a convié tous les employés à la réunion.
+2689 | عُمُومًا | en général | adv | B2 | ʿumūm | - | الطَّقْسُ جَمِيلٌ عُمُومًا فِي الرَّبِيعِ. | Le temps est beau en général au printemps.
+2691 | تَحْدِيدًا | précisément | adv | B2 | taḥdīd | - | أَيْنَ تَسْكُنُ تَحْدِيدًا؟ | Où habites-tu précisément ?
+2693 | أَسَاسًا | essentiellement | adv | B2 | asās | - | هٰذَا الْكِتَابُ مُوَجَّهٌ أَسَاسًا لِلطُّلَّابِ. | Ce livre s'adresse essentiellement aux étudiants.
+2695 | نِسْبِيًّا | relativement | adv | B2 | nisbiyy | - | الْأَسْعَارُ مُرْتَفِعَةٌ نِسْبِيًّا هٰذَا الْعَامَ. | Les prix sont relativement élevés cette année.
+2697 | كُلِّيًّا | totalement | adv | B2 | kulliyy | - | اِحْتَرَقَ الْبَيْتُ كُلِّيًّا. | La maison a entièrement brûlé.
+2699 | جُزْئِيًّا | partiellement | adv | B2 | juzʾiyy | - | تَحَسَّنَتِ الْحَالَةُ جُزْئِيًّا. | La situation s'est partiellement améliorée.
+2700 | يَوْمِيًّا | quotidiennement | adv | B2 | yawmiyy | - | أَقْرَأُ الْقُرْآنَ يَوْمِيًّا. | Je lis le Coran quotidiennement.
+2702 | سَنَوِيًّا | annuellement | adv | B2 | sanawiyy | - | تُقَامُ الْمُسَابَقَةُ سَنَوِيًّا فِي الْمَدِينَةِ. | Le concours a lieu chaque année dans la ville.
+2704 | شَهْرِيًّا | mensuellement | adv | B2 | shahriyy | - | يَقْبِضُ الْعَامِلُ أَجْرَهُ شَهْرِيًّا. | L'ouvrier touche son salaire mensuellement.
+2705 | رَسْمِيًّا | officiellement | adv | B2 | rasmiyy | - | أَعْلَنَتِ الْحُكُومَةُ الْخَبَرَ رَسْمِيًّا. | Le gouvernement a annoncé la nouvelle officiellement.
+2707 | عَمَلِيًّا | en pratique | adv | B2 | ʿamaliyy | - | يَجِبُ أَنْ نُطَبِّقَ الْفِكْرَةَ عَمَلِيًّا. | Il faut appliquer l'idée en pratique.
+2709 | نَظَرِيًّا | théoriquement | adv | B2 | naẓariyy | - | الْحَلُّ سَهْلٌ نَظَرِيًّا، لٰكِنَّهُ صَعْبٌ عَمَلِيًّا. | La solution est facile en théorie, mais difficile en pratique.
+2711 | تَدْرِيجِيًّا | progressivement | adv | B2 | tadrījiyy | - | يَتَحَسَّنُ مُسْتَوَاهُ تَدْرِيجِيًّا. | Son niveau s'améliore progressivement.
+2713 | فَوْرًا | immédiatement | adv | B2 | fawr | - | خَرَجَ الطَّبِيبُ فَوْرًا إِلَى الْمَرِيضِ. | Le médecin est parti immédiatement voir le malade.
+2715 | تِلْقَائِيًّا | spontanément, automatiquement | adv | B2 | tilqāʾiyy | - | يُغْلَقُ الْبَابُ تِلْقَائِيًّا. | La porte se ferme automatiquement.
+2717 | عَمْدًا | volontairement | adv | B2 | ʿamd | - | لَمْ يَكْسِرِ الْوَلَدُ الْكُوبَ عَمْدًا. | Le garçon n'a pas cassé le verre volontairement.
+2719 | خَطَأً | par erreur | adv | B2 | khaṭaʾ | - | أَخَذْتُ حَقِيبَتَكَ خَطَأً. | J'ai pris ton sac par erreur.
+2721 | سِرًّا | en secret | adv | B2 | sirr | - | تَكَلَّمَ مَعِي سِرًّا. | Il m'a parlé en secret.
+2723 | عَلَنًا | publiquement | adv | B2 | ʿalan | - | تَكَلَّمَ الْوَزِيرُ عَلَنًا عَنِ الْمُشْكِلَةِ. | Le ministre a parlé publiquement du problème.
+2725 | جَهْرًا | à haute voix, ouvertement | adv | B2 | jahr | - | قَرَأَ الطَّالِبُ الدَّرْسَ جَهْرًا. | L'élève a lu la leçon à haute voix.
+2726 | مَعَ ذٰلِكَ | malgré cela, pourtant | expr | B2 | maʿa dhālik | - | تَعِبْتُ كَثِيرًا، وَمَعَ ذٰلِكَ أَكْمَلْتُ الْعَمَلَ. | J'étais très fatigué, et pourtant j'ai terminé le travail.
+2728 | عَلَى كُلِّ حَالٍ | en tout cas | expr | B2 | ʿalā kulli ḥāl | - | عَلَى كُلِّ حَالٍ، شُكْرًا لَكَ عَلَى مُسَاعَدَتِكَ. | En tout cas, merci pour ton aide.
+2730 | فِي الْوَاقِعِ | en fait | expr | B2 | fī al-wāqiʿ | - | فِي الْوَاقِعِ، لَمْ أَكُنْ أَعْرِفُ الْحَقِيقَةَ. | En fait, je ne connaissais pas la vérité.
+2732 | بِعِبَارَةٍ أُخْرَى | autrement dit | expr | B2 | bi-ʿibāra ukhrā | - | بِعِبَارَةٍ أُخْرَى، لَا نَسْتَطِيعُ الِانْتِظَارَ. | Autrement dit, nous ne pouvons pas attendre.
+2734 | عَلَى سَبِيلِ الْمِثَالِ | par exemple | expr | B2 | ʿalā sabīl al-mithāl | - | هُنَاكَ فَوَاكِهُ كَثِيرَةٌ، عَلَى سَبِيلِ الْمِثَالِ التُّفَّاحُ وَالْعِنَبُ. | Il y a beaucoup de fruits, par exemple la pomme et le raisin.
+2736 | بِشَكْلٍ عَامٍّ | en général | expr | B2 | bi-shakl ʿāmm | - | بِشَكْلٍ عَامٍّ، الْوَضْعُ مُسْتَقِرٌّ هٰذَا الْأُسْبُوعَ. | En général, la situation est stable cette semaine.
+2738 | عَلَى الْعَكْسِ | au contraire | expr | B2 | ʿalā al-ʿaks | - | لَمْ أَغْضَبْ، عَلَى الْعَكْسِ فَرِحْتُ كَثِيرًا. | Je ne me suis pas fâché, au contraire j'étais très content.
+2740 | فِي الْوَقْتِ نَفْسِهِ | en même temps | expr | B2 | fī al-waqt nafsihi | - | وَصَلَ الْأَخَوَانِ فِي الْوَقْتِ نَفْسِهِ. | Les deux frères sont arrivés en même temps.
+2742 | مِنْ جِهَةٍ | d'une part | expr | B2 | min jiha | - | مِنْ جِهَةٍ أُحِبُّ عَمَلِي، وَلٰكِنَّهُ يُتْعِبُنِي. | D'une part j'aime mon travail, mais il me fatigue.
+2744 | مِنْ نَاحِيَةٍ أُخْرَى | d'autre part | expr | B2 | min nāḥiya ukhrā | - | مِنْ نَاحِيَةٍ أُخْرَى، الْإِيجَارُ غَالٍ هُنَا. | D'autre part, le loyer est cher ici.
+2746 | بِفَضْلِ | grâce à | prep | B2 | bi-faḍl | - | نَجَحْتُ بِفَضْلِ اللّٰهِ ثُمَّ بِفَضْلِ أُسْتَاذِي. | J'ai réussi grâce à Dieu, puis grâce à mon professeur.
+2748 | بِمُوجِبِ | en vertu de | prep | B2 | bi-mūjib | - | يُعَاقَبُ الْمُخَالِفُ بِمُوجِبِ الْقَانُونِ. | Le contrevenant est puni en vertu de la loi.
+2750 | بِمَا فِي ذٰلِكَ | y compris | expr | B2 | bi-mā fī dhālik | - | شَارَكَ الْجَمِيعُ، بِمَا فِي ذٰلِكَ الْأَطْفَالُ. | Tout le monde a participé, y compris les enfants.
+2752 | بِاسْتِثْنَاءِ | à l'exception de | prep | B2 | bi-stithnāʾ | - | حَضَرَ الطُّلَّابُ بِاسْتِثْنَاءِ وَاحِدٍ. | Les élèves sont venus, à l'exception d'un seul.
+2754 | بَدَلًا مِنْ | au lieu de | expr | B2 | badal min | - | اِشْتَرَى كِتَابًا بَدَلًا مِنْ لُعْبَةٍ. | Il a acheté un livre au lieu d'un jouet.
+2756 | بَدَلًا | à la place | adv | B2 | badal | - | لَا تَذْهَبْ، سَأَذْهَبُ بَدَلًا عَنْكَ. | N'y va pas, j'irai à ta place.
+2758 | اِحْتِرَامٌ | respect | n | B2 | iḥtirām | - | يَجِبُ اِحْتِرَامُ الْوَالِدَيْنِ. | Il faut respecter ses parents.
+2760 | اِخْتِبَارٌ | test, épreuve | n | B2 | ikhtibār | اِخْتِبَارَاتٌ | نَجَحَ الطَّالِبُ فِي الِاخْتِبَارِ. | L'élève a réussi l'épreuve.
+2762 | اِخْتِلَافٌ | différence, divergence | n | B2 | ikhtilāf | اِخْتِلَافَاتٌ | هُنَاكَ اِخْتِلَافٌ كَبِيرٌ بَيْنَ الْمَدِينَةِ وَالْقَرْيَةِ. | Il y a une grande différence entre la ville et le village.
+2764 | اِرْتِبَاطٌ | lien, attachement | n | B2 | irtibāṭ | - | لِلطِّفْلِ اِرْتِبَاطٌ قَوِيٌّ بِأُمِّهِ. | L'enfant a un lien fort avec sa mère.
+2766 | اِسْتِعْدَادٌ | préparation, disposition | n | B2 | istiʿdād | اِسْتِعْدَادَاتٌ | يَبْدَأُ الطُّلَّابُ الِاسْتِعْدَادَ لِلِامْتِحَانِ. | Les élèves commencent la préparation à l'examen.
+2767 | اِسْتِقْرَارٌ | stabilité | n | B2 | istiqrār | - | تَحْتَاجُ الْبِلَادُ إِلَى الِاسْتِقْرَارِ وَالْأَمْنِ. | Le pays a besoin de stabilité et de sécurité.
+2769 | اِعْتِبَارٌ | considération | n | B2 | iʿtibār | اِعْتِبَارَاتٌ | يَجِبُ أَنْ نَأْخُذَ الْوَقْتَ بِعَيْنِ الِاعْتِبَارِ. | Il faut prendre le temps en considération.
+2771 | اِعْتِمَادٌ | dépendance, confiance, accréditation | n | B2 | iʿtimād | - | اِعْتِمَادُ الْبَلَدِ عَلَى النَّفْطِ كَبِيرٌ. | La dépendance du pays envers le pétrole est grande.
+2773 | اِقْتِرَاحٌ | proposition | n | B2 | iqtirāḥ | اِقْتِرَاحَاتٌ | قَدَّمَ الْمُهَنْدِسُ اِقْتِرَاحًا جَدِيدًا. | L'ingénieur a présenté une nouvelle proposition.
+2775 | اِلْتِزَامٌ | engagement, respect | n | B2 | iltizām | اِلْتِزَامَاتٌ | نَشْكُرُكَ عَلَى اِلْتِزَامِكَ بِالْمَوْعِدِ. | Nous te remercions de ton respect du rendez-vous.
+2777 | اِنْتِشَارٌ | propagation, diffusion | n | B2 | intishār | - | اِنْتِشَارُ الْمَرَضِ سَرِيعٌ فِي الشِّتَاءِ. | La propagation de la maladie est rapide en hiver.
+2779 | اِنْتِصَارٌ | victoire | n | B2 | intiṣār | اِنْتِصَارَاتٌ | فَرِحَ الشَّعْبُ بِانْتِصَارِ الْفَرِيقِ. | Le peuple s'est réjoui de la victoire de l'équipe.
+2781 | اِنْتِظَارٌ | attente | n | B2 | intiẓār | - | طَالَ اِنْتِظَارُنَا أَمَامَ الْبَابِ. | Notre attente devant la porte s'est prolongée.
+2783 | اِنْتِهَاءٌ | fin, achèvement | n | B2 | intihāʾ | - | بَعْدَ اِنْتِهَاءِ الدَّرْسِ خَرَجْنَا إِلَى السَّاحَةِ. | Après la fin du cours, nous sommes sortis dans la cour.
+2785 | اِتِّفَاقِيَّةٌ | convention, accord | n | B2 | ittifāqiyya | اِتِّفَاقِيَّاتٌ | وَقَّعَتِ الدَّوْلَتَانِ اِتِّفَاقِيَّةً جَدِيدَةً. | Les deux pays ont signé une nouvelle convention.
+2787 | اِتِّحَادٌ | union, fédération | n | B2 | ittiḥād | اِتِّحَادَاتٌ | اِتِّحَادُ الْكُتَّابِ يَعْقِدُ اِجْتِمَاعًا كُلَّ شَهْرٍ. | L'union des écrivains tient une réunion chaque mois.
+2788 | اِجْتِهَادٌ | effort, jurisprudence personnelle | n | B2 | ijtihād | - | نَجَحَ الطَّالِبُ بِاجْتِهَادِهِ. | L'élève a réussi grâce à son effort.
+2790 | اِحْتِفَالٌ | célébration | n | B2 | iḥtifāl | اِحْتِفَالَاتٌ | يَبْدَأُ الِاحْتِفَالُ بِالْعِيدِ بَعْدَ الصَّلَاةِ. | La célébration de l'Aïd commence après la prière.
+2792 | اِحْتِيَاطٌ | précaution, réserve | n | B2 | iḥtiyāṭ | - | أَخَذْتُ مِظَلَّةً اِحْتِيَاطًا لِلْمَطَرِ. | J'ai pris un parapluie par précaution contre la pluie.
+2794 | اِدِّعَاءٌ | prétention, accusation | n | B2 | iddiʿāʾ | اِدِّعَاءَاتٌ | لَا دَلِيلَ عَلَى هٰذَا الِادِّعَاءِ. | Il n'y a aucune preuve de cette allégation.
+2796 | اِسْتِجَابَةٌ | réponse, exaucement | n | B2 | istijāba | اِسْتِجَابَاتٌ | نَرْجُو مِنَ اللّٰهِ اِسْتِجَابَةَ الدُّعَاءِ. | Nous demandons à Allah l'exaucement de la prière.
+2798 | اِسْتِعْمَالٌ | emploi, usage | n | B2 | istiʿmāl | - | اِسْتِعْمَالُ الْهَاتِفِ مَمْنُوعٌ فِي الْقَاعَةِ. | L'usage du téléphone est interdit dans la salle.
+2800 | اِسْتِقْبَالٌ | accueil, réception | n | B2 | istiqbāl | - | كَانَ اِسْتِقْبَالُ الضُّيُوفِ حَارًّا. | L'accueil des invités était chaleureux.
+2802 | اِسْتِمْرَارٌ | continuité | n | B2 | istimrār | - | نَجَاحُ الْعَمَلِ يَحْتَاجُ إِلَى الِاسْتِمْرَارِ. | La réussite du travail demande de la continuité.
+2804 | اِسْتِفَادَةٌ | profit, bénéfice | n | B2 | istifāda | - | نَرْجُو الِاسْتِفَادَةَ مِنْ هٰذَا الدَّرْسِ. | Nous espérons tirer profit de ce cours.
+2806 | اِنْتِبَاهٌ | attention | n | B2 | intibāh | - | طَلَبَ الْمُعَلِّمُ مِنَّا الِانْتِبَاهَ. | Le professeur nous a demandé de l'attention.
+2808 | اِنْتِقَالٌ | déplacement, passage | n | B2 | intiqāl | - | كَانَ اِنْتِقَالُنَا إِلَى الْمَدِينَةِ سَهْلًا. | Notre déménagement vers la ville a été facile.
+2810 | اِنْتِمَاءٌ | appartenance | n | B2 | intimāʾ | - | يَشْعُرُ الْمُسْلِمُ بِالِانْتِمَاءِ إِلَى أُمَّتِهِ. | Le musulman éprouve un sentiment d'appartenance à sa communauté.
+2811 | اِنْحِرَافٌ | déviation | n | B2 | inḥirāf | اِنْحِرَافَاتٌ | حَذَّرَ الْأَبُ اِبْنَهُ مِنَ الِانْحِرَافِ. | Le père a mis son fils en garde contre la déviance.
+2813 | اِنْطِبَاعٌ | impression | n | B2 | inṭibāʿ | اِنْطِبَاعَاتٌ | تَرَكَ الْمَعْرِضُ اِنْطِبَاعًا جَيِّدًا عِنْدِي. | L'exposition m'a laissé une bonne impression.
+2815 | اِنْعِكَاسٌ | reflet, répercussion | n | B2 | inʿikās | اِنْعِكَاسَاتٌ | لِلْأَزْمَةِ اِنْعِكَاسٌ سَيِّئٌ عَلَى الْأَسْعَارِ. | La crise a une mauvaise répercussion sur les prix.
+2817 | اِنْقِطَاعٌ | interruption | n | B2 | inqiṭāʿ | - | حَدَثَ اِنْقِطَاعٌ فِي الْكَهْرَبَاءِ. | Il y a eu une coupure d'électricité.
+2819 | تَأْكِيدٌ | confirmation | n | B2 | taʾkīd | تَأْكِيدَاتٌ | أَرْسَلَ الْفُنْدُقُ تَأْكِيدَ الْحَجْزِ. | L'hôtel a envoyé la confirmation de la réservation.
+2821 | تَأْمِينٌ | assurance, sécurisation | n | B2 | taʾmīn | - | دَفَعْتُ ثَمَنَ التَّأْمِينِ عَلَى السَّيَّارَةِ. | J'ai payé le prix de l'assurance de la voiture.
+2823 | تَأْخِيرٌ | retard | n | B2 | taʾkhīr | - | نَعْتَذِرُ عَنِ التَّأْخِيرِ فِي الرَّدِّ. | Nous nous excusons du retard dans la réponse.
+2825 | تَبَادُلٌ | échange | n | B2 | tabādul | - | جَرَى تَبَادُلٌ لِلْهَدَايَا بَيْنَ الْأَصْدِقَاءِ. | Les amis se sont échangé des cadeaux.
+2827 | تَجَمُّعٌ | rassemblement | n | B2 | tajammuʿ | تَجَمُّعَاتٌ | شَاهَدْنَا تَجَمُّعًا كَبِيرًا أَمَامَ الْمَسْجِدِ. | Nous avons vu un grand rassemblement devant la mosquée.
+2829 | تَجَاوُزٌ | dépassement, excès | n | B2 | tajāwuz | تَجَاوُزَاتٌ | يُعَاقَبُ السَّائِقُ عَلَى تَجَاوُزِ السُّرْعَةِ. | Le conducteur est puni pour le dépassement de la vitesse autorisée.
+2831 | تَحَفُّظٌ | réserve | n | B2 | taḥaffuẓ | تَحَفُّظَاتٌ | عَبَّرَ الْوَفْدُ عَنْ تَحَفُّظِهِ عَلَى الْقَرَارِ. | La délégation a exprimé sa réserve sur la décision.
+2832 | تَحْرِيرٌ | libération, rédaction | n | B2 | taḥrīr | - | يَعْمَلُ أَخِي فِي تَحْرِيرِ الْأَخْبَارِ. | Mon frère travaille à la rédaction des nouvelles.
+2834 | تَحْرِيضٌ | incitation | n | B2 | taḥrīḍ | - | يَمْنَعُ الْقَانُونُ التَّحْرِيضَ عَلَى الْعُنْفِ. | La loi interdit l'incitation à la violence.
+2836 | تَدْرِيسٌ | enseignement | n | B2 | tadrīs | - | يُحِبُّ أَخِي مِهْنَةَ التَّدْرِيسِ. | Mon frère aime le métier d'enseignant.
+2838 | تَدْمِيرٌ | destruction | n | B2 | tadmīr | - | تَسَبَّبَ الزِّلْزَالُ فِي تَدْمِيرِ الْبُيُوتِ. | Le séisme a causé la destruction des maisons.
+2840 | تَرْتِيبٌ | ordre, arrangement | n | B2 | tartīb | تَرْتِيبَاتٌ | أَعْجَبَنِي تَرْتِيبُ الْمَكْتَبَةِ. | L'agencement de la bibliothèque m'a plu.
+2842 | تَرْكِيزٌ | concentration | n | B2 | tarkīz | - | الدِّرَاسَةُ تَحْتَاجُ إِلَى تَرْكِيزٍ. | L'étude demande de la concentration.
+2844 | تَسْجِيلٌ | enregistrement, inscription | n | B2 | tasjīl | تَسْجِيلَاتٌ | بَدَأَ تَسْجِيلُ الطُّلَّابِ فِي الْجَامِعَةِ. | L'inscription des étudiants à l'université a commencé.
+2846 | تَسْلِيمٌ | remise, soumission | n | B2 | taslīm | - | مَوْعِدُ تَسْلِيمِ الْبَحْثِ غَدًا. | La date de remise du mémoire est demain.
+2848 | تَسْهِيلٌ | facilitation | n | B2 | tashīl | تَسْهِيلَاتٌ | يَهْدِفُ الْقَرَارُ إِلَى تَسْهِيلِ الْإِجْرَاءَاتِ. | La décision vise à faciliter les démarches.
+2850 | تَشَابُهٌ | ressemblance | n | B2 | tashābuh | - | هُنَاكَ تَشَابُهٌ كَبِيرٌ بَيْنَ الْأَخَوَيْنِ. | Il y a une grande ressemblance entre les deux frères.
+2852 | تَشْجِيعٌ | encouragement | n | B2 | tashjīʿ | - | نَجَحَ الْوَلَدُ بِتَشْجِيعِ أُمِّهِ. | Le garçon a réussi grâce à l'encouragement de sa mère.
+2853 | تَصْحِيحٌ | correction | n | B2 | taṣḥīḥ | تَصْحِيحَاتٌ | يَقُومُ الْمُعَلِّمُ بِتَصْحِيحِ الْوَاجِبَاتِ. | Le professeur corrige les devoirs.
+2855 | تَصْعِيدٌ | escalade | n | B2 | taṣʿīd | - | يَخَافُ النَّاسُ مِنَ التَّصْعِيدِ بَيْنَ الطَّرَفَيْنِ. | Les gens craignent l'escalade entre les deux parties.
+2857 | تَصْوِيرٌ | photographie, tournage | n | B2 | taṣwīr | - | التَّصْوِيرُ مَمْنُوعٌ دَاخِلَ الْمَتْحَفِ. | La photographie est interdite à l'intérieur du musée.
+2859 | تَضَامُنٌ | solidarité | n | B2 | taḍāmun | - | أَظْهَرَ النَّاسُ تَضَامُنًا كَبِيرًا مَعَ الْمُتَضَرِّرِينَ. | Les gens ont montré une grande solidarité avec les sinistrés.
+2861 | تَعْدِيلٌ | modification, amendement | n | B2 | taʿdīl | تَعْدِيلَاتٌ | أَدْخَلَ الْمُهَنْدِسُ تَعْدِيلًا عَلَى الْخُطَّةِ. | L'ingénieur a apporté une modification au plan.
+2863 | تَعْزِيزٌ | renforcement | n | B2 | taʿzīz | - | نَسْعَى إِلَى تَعْزِيزِ الثِّقَةِ بَيْنَنَا. | Nous cherchons à renforcer la confiance entre nous.
+2865 | تَعْلِيمَاتٌ | instructions | n | B2 | taʿlīmāt | - | اِتَّبِعْ تَعْلِيمَاتِ الطَّبِيبِ بِدِقَّةٍ. | Suis les instructions du médecin avec précision.
+2867 | تَعْوِيضٌ | indemnisation, compensation | n | B2 | taʿwīḍ | تَعْوِيضَاتٌ | حَصَلَ الْعَامِلُ عَلَى تَعْوِيضٍ بَعْدَ الْحَادِثِ. | L'ouvrier a obtenu une indemnisation après l'accident.
+2869 | تَغْطِيَةٌ | couverture | n | B2 | taghṭiya | تَغْطِيَاتٌ | قَدَّمَتِ الْقَنَاةُ تَغْطِيَةً كَامِلَةً لِلْحَدَثِ. | La chaîne a assuré une couverture complète de l'événement.
+2871 | تَفَاعُلٌ | interaction | n | B2 | tafāʿul | - | كَانَ تَفَاعُلُ الْجُمْهُورِ مَعَ الْمُحَاضِرِ كَبِيرًا. | L'interaction du public avec le conférencier a été grande.
+2873 | تَفْصِيلٌ | détail | n | B2 | tafṣīl | تَفَاصِيلُ | اِشْرَحْ لِي هٰذَا الْأَمْرَ بِالتَّفْصِيلِ. | Explique-moi cette affaire en détail.
+2874 | تَقْلِيصٌ | réduction | n | B2 | taqlīṣ | - | قَرَّرَتِ الشَّرِكَةُ تَقْلِيصَ عَدَدِ الْعُمَّالِ. | L'entreprise a décidé de réduire le nombre d'ouvriers.
+2876 | تَقْيِيمٌ | évaluation | n | B2 | taqyīm | تَقْيِيمَاتٌ | يَكْتُبُ الْمُعَلِّمُ تَقْيِيمًا لِكُلِّ طَالِبٍ. | Le professeur écrit une évaluation pour chaque élève.
+2878 | تَكَامُلٌ | complémentarité | n | B2 | takāmul | - | بَيْنَ الْفَرِيقَيْنِ تَكَامُلٌ فِي الْأَدْوَارِ. | Il y a une complémentarité des rôles entre les deux équipes.
+2880 | تَكْلِيفٌ | mission, charge | n | B2 | taklīf | - | تَلَقَّى الْمُهَنْدِسُ تَكْلِيفًا جَدِيدًا مِنَ الشَّرِكَةِ. | L'ingénieur a reçu une nouvelle mission de l'entreprise.
+2882 | تَلْخِيصٌ | résumé | n | B2 | talkhīṣ | تَلْخِيصَاتٌ | كَتَبَ الطَّالِبُ تَلْخِيصًا لِلْفَصْلِ الْأَوَّلِ. | L'élève a écrit un résumé du premier chapitre.
+2884 | تَنَافُسٌ | compétition | n | B2 | tanāfus | - | يَزِيدُ التَّنَافُسُ بَيْنَ الشَّرِكَاتِ كُلَّ عَامٍ. | La compétition entre les entreprises augmente chaque année.
+2886 | تَنَوُّعٌ | diversité | n | B2 | tanawwuʿ | - | تَتَمَيَّزُ الْبِلَادُ بِتَنَوُّعِ مَنَاظِرِهَا. | Le pays se distingue par la diversité de ses paysages.
+2888 | تَهْدِيدٌ | menace | n | B2 | tahdīd | تَهْدِيدَاتٌ | تَلَقَّى الصَّحَفِيُّ تَهْدِيدًا مِنْ مَجْهُولٍ. | Le journaliste a reçu une menace d'un inconnu.
+2890 | تَوَجُّهٌ | orientation, tendance | n | B2 | tawajjuh | تَوَجُّهَاتٌ | لِلشَّبَابِ تَوَجُّهٌ جَدِيدٌ نَحْوَ الْعَمَلِ الْحُرِّ. | Les jeunes ont une nouvelle orientation vers le travail indépendant.
+2892 | تَوْسِيعٌ | élargissement | n | B2 | tawsīʿ | - | بَدَأَ تَوْسِيعُ الطَّرِيقِ هٰذَا الشَّهْرَ. | L'élargissement de la route a commencé ce mois-ci.
+2894 | تَوْظِيفٌ | embauche, emploi | n | B2 | tawẓīf | - | تُرِيدُ الشَّرِكَةُ تَوْظِيفَ مُهَنْدِسِينَ جُدُدٍ. | L'entreprise veut embaucher de nouveaux ingénieurs.
+2896 | تَوْثِيقٌ | documentation, authentification | n | B2 | tawthīq | - | يَحْتَاجُ الْعَقْدُ إِلَى تَوْثِيقٍ رَسْمِيٍّ. | Le contrat nécessite une authentification officielle.
+2897 | مُتَّحِدٌ | uni | adj | B2 | muttaḥid | مُتَّحِدَةٌ · مُتَّحِدُونَ | كُنَّا مُتَّحِدِينَ فِي الشِّدَّةِ. | Nous étions unis dans l'épreuve.
+2899 | مُتَّصِلٌ | relié, continu | adj | B2 | muttaṣil | مُتَّصِلَةٌ · مُتَّصِلُونَ | هٰذَا الطَّرِيقُ مُتَّصِلٌ بِالْمَدِينَةِ الْكَبِيرَةِ. | Cette route est reliée à la grande ville.
+2901 | مُتَّفِقٌ | d'accord | adj | B2 | muttafiq | مُتَّفِقَةٌ · مُتَّفِقُونَ | نَحْنُ مُتَّفِقُونَ عَلَى الْمَوْعِدِ. | Nous sommes d'accord sur le rendez-vous.
+2903 | مُخْتَصٌّ | compétent, spécialisé | adj | B2 | mukhtaṣṣ | مُخْتَصَّةٌ · مُخْتَصُّونَ | اِسْأَلِ الطَّبِيبَ الْمُخْتَصَّ. | Demande au médecin spécialiste.
+2905 | مُرْتَبِطٌ | lié | adj | B2 | murtabiṭ | مُرْتَبِطَةٌ · مُرْتَبِطُونَ | عَمَلِي مُرْتَبِطٌ بِالسَّفَرِ. | Mon travail est lié aux voyages.
+2907 | مُرْتَفِعٌ | élevé, haut | adj | B2 | murtafiʿ | مُرْتَفِعَةٌ · مُرْتَفِعُونَ | الْجَبَلُ مُرْتَفِعٌ جِدًّا. | La montagne est très haute.
+2909 | مُسْتَعِدٌّ | prêt, disposé | adj | B2 | mustaʿidd | مُسْتَعِدَّةٌ · مُسْتَعِدُّونَ | أَنَا مُسْتَعِدٌّ لِلسَّفَرِ غَدًا. | Je suis prêt à voyager demain.
+2911 | مُنْتَظِرٌ | qui attend | adj | B2 | muntaẓir | مُنْتَظِرَةٌ · مُنْتَظِرُونَ | كَانَ الْأَطْفَالُ مُنْتَظِرِينَ أَبَاهُمْ عِنْدَ الْبَابِ. | Les enfants attendaient leur père à la porte.
+2913 | مُنْخَفِضٌ | bas, faible | adj | B2 | munkhafiḍ | مُنْخَفِضَةٌ · مُنْخَفِضُونَ | الْأَسْعَارُ مُنْخَفِضَةٌ فِي هٰذَا السُّوقِ. | Les prix sont bas dans ce marché.
+2915 | مُنْتَشِرٌ | répandu | adj | B2 | muntashir | مُنْتَشِرَةٌ · مُنْتَشِرُونَ | هٰذِهِ الْعَادَةُ مُنْتَشِرَةٌ فِي الْقُرَى. | Cette habitude est répandue dans les villages.
+2917 | مُقْتَرَحٌ | proposé | adj | B2 | muqtaraḥ | مُقْتَرَحَةٌ · مُقْتَرَحُونَ | الْحَلُّ الْمُقْتَرَحُ سَهْلٌ وَمُفِيدٌ. | La solution proposée est simple et utile.
+2918 | مُلْتَزِمٌ | engagé, respectueux | adj | B2 | multazim | مُلْتَزِمَةٌ · مُلْتَزِمُونَ | هُوَ طَالِبٌ مُلْتَزِمٌ بِالْمَوَاعِيدِ. | C'est un étudiant respectueux des horaires.
+2920 | مُتَقَارِبٌ | proche, rapproché | adj | B2 | mutaqārib | مُتَقَارِبَةٌ · مُتَقَارِبُونَ | بَيْتُ جَدِّي وَبَيْتُنَا مُتَقَارِبَانِ. | La maison de mon grand-père et la nôtre sont proches l'une de l'autre.
+2922 | مُتَعَاوِنٌ | coopératif | adj | B2 | mutaʿāwin | مُتَعَاوِنَةٌ · مُتَعَاوِنُونَ | زُمَلَاؤُنَا مُتَعَاوِنُونَ دَائِمًا. | Nos collègues sont toujours coopératifs.
+2924 | مُتَأَثِّرٌ | influencé, ému | adj | B2 | mutaʾaththir | مُتَأَثِّرَةٌ · مُتَأَثِّرُونَ | كَانَ الْجَمِيعُ مُتَأَثِّرِينَ بِالْخَبَرِ. | Tout le monde était touché par la nouvelle.
+2926 | مُتَأَكِّدٌ | sûr, certain | adj | B2 | mutaʾakkid | مُتَأَكِّدَةٌ · مُتَأَكِّدُونَ | هَلْ أَنْتَ مُتَأَكِّدٌ مِنْ ذٰلِكَ؟ | Es-tu sûr de cela ?
+2928 | مُتَحَمِّسٌ | enthousiaste | adj | B2 | mutaḥammis | مُتَحَمِّسَةٌ · مُتَحَمِّسُونَ | الْوَلَدُ مُتَحَمِّسٌ لِلرِّحْلَةِ. | Le garçon est enthousiaste à l'idée de la sortie.
+2930 | مُتَدَيِّنٌ | pieux, religieux | adj | B2 | mutadayyin | مُتَدَيِّنَةٌ · مُتَدَيِّنُونَ | نَشَأَ فِي أُسْرَةٍ مُتَدَيِّنَةٍ. | Il a grandi dans une famille pieuse.
+2932 | مُتَرَدِّدٌ | hésitant | adj | B2 | mutaraddid | مُتَرَدِّدَةٌ · مُتَرَدِّدُونَ | كُنْتُ مُتَرَدِّدًا فِي قَبُولِ الْعَرْضِ. | J'hésitais à accepter l'offre.
+2934 | مُتَصَاعِدٌ | croissant, en hausse | adj | B2 | mutaṣāʿid | مُتَصَاعِدَةٌ · مُتَصَاعِدُونَ | الْأَسْعَارُ مُتَصَاعِدَةٌ مُنْذُ شَهْرَيْنِ. | Les prix sont en hausse depuis deux mois.
+2936 | مُتَطَوِّرٌ | développé, avancé | adj | B2 | mutaṭawwir | مُتَطَوِّرَةٌ · مُتَطَوِّرُونَ | هٰذَا الْجِهَازُ مُتَطَوِّرٌ جِدًّا. | Cet appareil est très perfectionné.
+2938 | مُتَعَلِّقٌ | relatif à, lié à | adj | B2 | mutaʿalliq | مُتَعَلِّقَةٌ · مُتَعَلِّقُونَ | سُؤَالِي مُتَعَلِّقٌ بِالْوَاجِبِ. | Ma question est relative au devoir.
+2939 | مُتَغَيِّرٌ | variable | adj | B2 | mutaghayyir | مُتَغَيِّرَةٌ · مُتَغَيِّرُونَ | الطَّقْسُ مُتَغَيِّرٌ فِي الْخَرِيفِ. | Le temps est variable en automne.
+2941 | مُتَوَفِّرٌ | disponible | adj | B2 | mutawaffir | مُتَوَفِّرَةٌ · مُتَوَفِّرُونَ | هٰذَا الْكِتَابُ مُتَوَفِّرٌ فِي الْمَكْتَبَةِ. | Ce livre est disponible à la bibliothèque.
+2943 | مُتَوَتِّرٌ | tendu | adj | B2 | mutawattir | مُتَوَتِّرَةٌ · مُتَوَتِّرُونَ | الْجَوُّ مُتَوَتِّرٌ بَيْنَ الْفَرِيقَيْنِ. | L'atmosphère est tendue entre les deux équipes.
+2945 | مُحَدَّدٌ | déterminé, précis | adj | B2 | muḥaddad | مُحَدَّدَةٌ · مُحَدَّدُونَ | لِكُلِّ عَمَلٍ وَقْتٌ مُحَدَّدٌ. | Chaque travail a un temps déterminé.
+2947 | مُحَاصَرٌ | assiégé | adj | B2 | muḥāṣar | مُحَاصَرَةٌ · مُحَاصَرُونَ | كَانَتِ الْمَدِينَةُ مُحَاصَرَةً شَهْرًا. | La ville est restée assiégée un mois.
+2949 | مُحْتَلٌّ | occupé | adj | B2 | muḥtall | مُحْتَلَّةٌ · مُحْتَلُّونَ | كَانَتِ الْأَرْضُ مُحْتَلَّةً سَنَوَاتٍ طَوِيلَةً. | La terre est restée occupée pendant de longues années.
+2951 | مُحْتَاجٌ | nécessiteux, qui a besoin | adj | B2 | muḥtāj | مُحْتَاجَةٌ · مُحْتَاجُونَ | نُسَاعِدُ الْمُحْتَاجِينَ فِي رَمَضَانَ. | Nous aidons les nécessiteux pendant le Ramadan.
+2953 | مُخَطَّطٌ | planifié, rayé | adj | B2 | mukhaṭṭaṭ | مُخَطَّطَةٌ · مُخَطَّطُونَ | كَانَ كُلُّ شَيْءٍ مُخَطَّطًا مِنْ قَبْلُ. | Tout était planifié à l'avance.
+2955 | مُخْلِصٌ | sincère, loyal | adj | B2 | mukhliṣ | مُخْلِصَةٌ · مُخْلِصُونَ | هُوَ صَدِيقٌ مُخْلِصٌ فِي السَّرَّاءِ وَالضَّرَّاءِ. | C'est un ami loyal dans le bonheur comme dans l'adversité.
+2957 | مُرَتَّبٌ | rangé, ordonné | adj | B2 | murattab | مُرَتَّبَةٌ · مُرَتَّبُونَ | غُرْفَتُهَا مُرَتَّبَةٌ دَائِمًا. | Sa chambre est toujours rangée.
+2959 | مُرَكَّبٌ | composé, complexe | adj | B2 | murakkab | مُرَكَّبَةٌ · مُرَكَّبُونَ | هٰذَا الْمَوْضُوعُ مُرَكَّبٌ وَيَحْتَاجُ إِلَى شَرْحٍ. | Ce sujet est complexe et demande des explications.
+2960 | مُزْدَهِرٌ | prospère | adj | B2 | muzdahir | مُزْدَهِرَةٌ · مُزْدَهِرُونَ | كَانَتِ الْمَدِينَةُ مُزْدَهِرَةً فِي الْمَاضِي. | La ville était prospère autrefois.
+2962 | مُسَاعِدٌ | assistant, auxiliaire | adj | B2 | musāʿid | مُسَاعِدَةٌ · مُسَاعِدُونَ | هٰذَا الْأُسْتَاذُ الْمُسَاعِدُ يُدَرِّسُ فِي الْجَامِعَةِ. | Ce professeur assistant enseigne à l'université.
+2964 | مُسْتَحِيلٌ | impossible | adj | B2 | mustaḥīl | مُسْتَحِيلَةٌ | هٰذَا الْعَمَلُ مُسْتَحِيلٌ فِي يَوْمٍ وَاحِدٍ. | Ce travail est impossible en un seul jour.
+2966 | مُسَجَّلٌ | enregistré, inscrit | adj | B2 | musajjal | مُسَجَّلَةٌ · مُسَجَّلُونَ | اِسْمِي مُسَجَّلٌ فِي الْقَائِمَةِ. | Mon nom est inscrit sur la liste.
+2968 | مُسَلَّمٌ | admis, remis | adj | B2 | musallam | مُسَلَّمَةٌ · مُسَلَّمُونَ | الْأَمْرُ مُسَلَّمٌ بِهِ عِنْدَ الْجَمِيعِ. | Cette chose est admise par tout le monde.
+2970 | مُشَارِكٌ | participant | n | B2 | mushārik | مُشَارِكُونَ | عَدَدُ الْمُشَارِكِينَ فِي الْمُسَابَقَةِ كَبِيرٌ. | Le nombre de participants au concours est grand.
+2972 | مُصَابٌ | blessé, atteint | adj | B2 | muṣāb | مُصَابَةٌ · مُصَابُونَ | نُقِلَ الْمُصَابُ إِلَى الْمُسْتَشْفَى بِسُرْعَةٍ. | Le blessé a été transporté rapidement à l'hôpital.
+2974 | مُصْطَنَعٌ | artificiel | adj | B2 | muṣṭanaʿ | مُصْطَنَعَةٌ · مُصْطَنَعُونَ | اِبْتِسَامَتُهُ مُصْطَنَعَةٌ وَلَيْسَتْ حَقِيقِيَّةً. | Son sourire est artificiel et non sincère.
+2976 | مُضَاعَفٌ | doublé, multiplié | adj | B2 | muḍāʿaf | مُضَاعَفَةٌ · مُضَاعَفُونَ | بَذَلَ الْفَرِيقُ جُهْدًا مُضَاعَفًا. | L'équipe a fourni un effort redoublé.
+2978 | مُطَابِقٌ | conforme | adj | B2 | muṭābiq | مُطَابِقَةٌ · مُطَابِقُونَ | هٰذِهِ النُّسْخَةُ مُطَابِقَةٌ لِلْأَصْلِ. | Cette copie est conforme à l'original.
+2980 | مُطَوَّرٌ | amélioré, développé | adj | B2 | muṭawwar | مُطَوَّرَةٌ · مُطَوَّرُونَ | صَدَرَتْ نُسْخَةٌ مُطَوَّرَةٌ مِنَ الْبَرْنَامَجِ. | Une version améliorée du programme est sortie.
+2981 | مُعَقَّدٌ | compliqué | adj | B2 | muʿaqqad | مُعَقَّدَةٌ · مُعَقَّدُونَ | الْمَسْأَلَةُ مُعَقَّدَةٌ وَلَيْسَ لَهَا حَلٌّ سَرِيعٌ. | Le problème est compliqué et n'a pas de solution rapide.
+2983 | مُغَايِرٌ | différent, opposé | adj | B2 | mughāyir | مُغَايِرَةٌ · مُغَايِرُونَ | كَانَتِ النَّتِيجَةُ مُغَايِرَةً لِمَا تَوَقَّعْنَا. | Le résultat était différent de ce que nous attendions.
+2985 | مُفَصَّلٌ | détaillé | adj | B2 | mufaṣṣal | مُفَصَّلَةٌ · مُفَصَّلُونَ | كَتَبَ الْمُحَاسِبُ تَقْرِيرًا مُفَصَّلًا. | Le comptable a rédigé un rapport détaillé.
+2987 | مُفَضَّلٌ | préféré | adj | B2 | mufaḍḍal | مُفَضَّلَةٌ · مُفَضَّلُونَ | الشَّايُ مَشْرُوبِي الْمُفَضَّلُ. | Le thé est ma boisson préférée.
+2989 | مُقْنِعٌ | convaincant | adj | B2 | muqniʿ | مُقْنِعَةٌ · مُقْنِعُونَ | كَانَ جَوَابُهُ مُقْنِعًا. | Sa réponse était convaincante.
+2991 | مُكَثَّفٌ | intensif | adj | B2 | mukaththaf | مُكَثَّفَةٌ · مُكَثَّفُونَ | يَحْضُرُ الطُّلَّابُ دَوْرَةً مُكَثَّفَةً فِي اللُّغَةِ. | Les étudiants suivent un stage intensif de langue.
+2993 | مُكَلَّفٌ | chargé de | adj | B2 | mukallaf | مُكَلَّفَةٌ · مُكَلَّفُونَ | هُوَ مُكَلَّفٌ بِمُتَابَعَةِ الْمَشْرُوعِ. | Il est chargé du suivi du projet.
+2995 | مُلِحٌّ | pressant, urgent | adj | B2 | muliḥḥ | مُلِحَّةٌ · مُلِحُّونَ | عِنْدِي حَاجَةٌ مُلِحَّةٌ إِلَى الْمَاءِ. | J'ai un besoin pressant d'eau.
+2997 | مُلَوَّثٌ | pollué | adj | B2 | mulawwath | مُلَوَّثَةٌ · مُلَوَّثُونَ | لَا تَشْرَبْ مِنَ الْمَاءِ الْمُلَوَّثِ. | Ne bois pas de l'eau polluée.
+2999 | مُمَيَّزٌ | distingué, remarquable | adj | B2 | mumayyaz | مُمَيَّزَةٌ · مُمَيَّزُونَ | قَدَّمَ الطَّالِبُ عَرْضًا مُمَيَّزًا. | L'élève a présenté un exposé remarquable.
+3001 | مُنَظَّمٌ | organisé | adj | B2 | munaẓẓam | مُنَظَّمَةٌ · مُنَظَّمُونَ | حَيَاتُهُ مُنَظَّمَةٌ جِدًّا. | Sa vie est très organisée.
+3003 | مُهْتَمٌّ | intéressé | adj | B2 | muhtamm | مُهْتَمَّةٌ · مُهْتَمُّونَ | أَنَا مُهْتَمٌّ بِالتَّارِيخِ. | Je m'intéresse à l'histoire.
+3004 | مُوَافِقٌ | d'accord, conforme | adj | B2 | muwāfiq | مُوَافِقَةٌ · مُوَافِقُونَ | أَنَا مُوَافِقٌ عَلَى رَأْيِكَ. | Je suis d'accord avec ton avis.
+3006 | مُوَحَّدٌ | unifié | adj | B2 | muwaḥḥad | مُوَحَّدَةٌ · مُوَحَّدُونَ | لِلطُّلَّابِ زِيٌّ مُوَحَّدٌ فِي الْمَدْرَسَةِ. | Les élèves portent un uniforme unifié à l'école.
+3008 | مُؤَثِّرٌ | influent, émouvant | adj | B2 | muʾaththir | مُؤَثِّرَةٌ · مُؤَثِّرُونَ | كَانَتْ خُطْبَتُهُ مُؤَثِّرَةً جِدًّا. | Son sermon était très émouvant.
+3010 | مَسْكَنٌ | logement, habitation | n | B2 | maskan | مَسَاكِنُ | يَبْحَثُ الطَّالِبُ عَنْ مَسْكَنٍ قَرِيبٍ مِنَ الْجَامِعَةِ. | L'étudiant cherche un logement proche de l'université.
+3012 | مَوْطِنٌ | pays natal, lieu d'origine | n | B2 | mawṭin | مَوَاطِنُ | عَادَ الْمُهَاجِرُ إِلَى مَوْطِنِهِ بَعْدَ سَنَوَاتٍ. | L'émigré est retourné dans son pays natal après des années.
+3014 | سَاكِنٌ | habitant, immobile | n | B2 | sākin | سُكَّانٌ | كُلُّ سَاكِنٍ فِي الْحَيِّ يَعْرِفُ الْإِمَامَ. | Chaque habitant du quartier connaît l'imam.
+3016 | مُسْتَشَارٌ | conseiller | n | B2 | mustashār | مُسْتَشَارُونَ | يَسْأَلُ الْوَزِيرُ مُسْتَشَارَهُ قَبْلَ كُلِّ قَرَارٍ. | Le ministre consulte son conseiller avant chaque décision.
+3018 | مُسْتَنَدٌ | document, justificatif | n | B2 | mustanad | مُسْتَنَدَاتٌ | أَحْضِرْ كُلَّ الْمُسْتَنَدَاتِ إِلَى الْمَكْتَبِ. | Apporte tous les documents au bureau.
+3020 | مُسْتَخْدِمٌ | utilisateur, employeur | n | B2 | mustakhdim | مُسْتَخْدِمُونَ | عَدَدُ الْمُسْتَخْدِمِينَ يَزِيدُ كُلَّ يَوْمٍ. | Le nombre d'utilisateurs augmente chaque jour.
+3022 | مُؤَشِّرٌ | indicateur | n | B2 | muʾashshir | مُؤَشِّرَاتٌ | يُظْهِرُ الْمُؤَشِّرُ اِرْتِفَاعَ الْأَسْعَارِ. | L'indicateur montre la hausse des prix.
+3024 | مُؤَسِّسٌ | fondateur | n | B2 | muʾassis | مُؤَسِّسُونَ | كَانَ جَدِّي مُؤَسِّسَ هٰذِهِ الْمَدْرَسَةِ. | Mon grand-père était le fondateur de cette école.
+3025 | مُؤَهَّلٌ | qualification, qualifié | n | B2 | muʾahhal | مُؤَهَّلَاتٌ | لَدَيْهِ مُؤَهَّلٌ عِلْمِيٌّ عَالٍ. | Il a une qualification scientifique élevée.
+3027 | مُوَاجَهَةٌ | confrontation | n | B2 | muwājaha | مُوَاجَهَاتٌ | لَا بُدَّ مِنْ مُوَاجَهَةِ الْمُشْكِلَةِ بِشَجَاعَةٍ. | Il faut affronter le problème avec courage.
+3029 | مُوَازَنَةٌ | budget, équilibre | n | B2 | muwāzana | مُوَازَنَاتٌ | نَاقَشَ الْبَرْلَمَانُ مُوَازَنَةَ الدَّوْلَةِ. | Le parlement a discuté du budget de l'État.
+3031 | مَوْرِدٌ | ressource, point d'eau | n | B2 | mawrid | مَوَارِدُ | الْمَاءُ مَوْرِدٌ مُهِمٌّ لِلْقَرْيَةِ. | L'eau est une ressource importante pour le village.
+3033 | مَوْسُوعَةٌ | encyclopédie | n | B2 | mawsūʿa | مَوْسُوعَاتٌ | وَجَدْتُ الْمَعْلُومَةَ فِي مَوْسُوعَةٍ قَدِيمَةٍ. | J'ai trouvé l'information dans une vieille encyclopédie.
+3035 | مِيعَادٌ | rendez-vous, délai | n | B2 | mīʿād | مَوَاعِيدُ | وَصَلْتُ قَبْلَ الْمِيعَادِ بِسَاعَةٍ. | Je suis arrivé une heure avant le rendez-vous.
+3037 | مَبْلَغٌ | somme | n | B2 | mablagh | مَبَالِغُ | دَفَعَ الزَّبُونُ الْمَبْلَغَ كَامِلًا. | Le client a payé la somme en entier.
+3039 | مَحَلٌّ | lieu, boutique | n | B2 | maḥall | مَحَلَّاتٌ | يَبِيعُ أَبِي الْخُضَرَ فِي مَحَلٍّ صَغِيرٍ. | Mon père vend des légumes dans une petite boutique.
+3041 | مَحْضَرٌ | procès-verbal | n | B2 | maḥḍar | مَحَاضِرُ | كَتَبَ الْكَاتِبُ مَحْضَرَ الِاجْتِمَاعِ. | Le secrétaire a rédigé le procès-verbal de la réunion.
+3044 | مَدًى | portée, étendue | n | B2 | madā | - | بَلَغَ صَوْتُهُ مَدًى بَعِيدًا. | Sa voix a porté très loin.
+3045 | مَرْكَبٌ | navire, véhicule | n | B2 | markab | مَرَاكِبُ | رَكِبَ الصَّيَّادُ مَرْكَبًا صَغِيرًا إِلَى الْبَحْرِ. | Le pêcheur est monté sur un petit bateau pour aller en mer.
+3047 | مَرْتَبَةٌ | rang, grade | n | B2 | martaba | مَرَاتِبُ | نَالَ الطَّالِبُ الْمَرْتَبَةَ الْأُولَى فِي صَفِّهِ. | L'élève a obtenu le premier rang de sa classe.
+3049 | مَسَارٌ | parcours, trajectoire | n | B2 | masār | مَسَارَاتٌ | غَيَّرَتِ الْحَافِلَةُ مَسَارَهَا بِسَبَبِ الْمَطَرِ. | Le bus a changé son parcours à cause de la pluie.
+3051 | مَصِيرٌ | destin, sort | n | B2 | maṣīr | مَصَائِرُ | لَا أَحَدَ يَعْرِفُ مَصِيرَهُ. | Personne ne connaît son destin.
+3053 | مَطْلَبٌ | demande, revendication | n | B2 | maṭlab | مَطَالِبُ | رَفَضَتِ الْإِدَارَةُ مَطْلَبَ الْعُمَّالِ. | La direction a refusé la revendication des ouvriers.
+3055 | مَظْهَرٌ | apparence, aspect | n | B2 | maẓhar | مَظَاهِرُ | لَا تَحْكُمْ عَلَى النَّاسِ بِمَظْهَرِهِمْ. | Ne juge pas les gens sur leur apparence.
+3057 | مَعْمَلٌ | laboratoire, atelier | n | B2 | maʿmal | مَعَامِلُ | تُجْرَى التَّجَارِبُ فِي الْمَعْمَلِ. | Les expériences se font au laboratoire.
+3059 | مَقَامٌ | rang, station, séjour | n | B2 | maqām | مَقَامَاتٌ | رَفَعَ اللّٰهُ مَقَامَ الْعَالِمِ. | Allah a élevé le rang du savant.
+3061 | مَكَانَةٌ | position, statut | n | B2 | makāna | - | لِلْعَالِمِ مَكَانَةٌ عَظِيمَةٌ فِي الْمُجْتَمَعِ. | Le savant a une grande position dans la société.
+3063 | مَلَفٌّ | dossier | n | B2 | malaff | مَلَفَّاتٌ | وَضَعَ الْمُوَظَّفُ الْمَلَفَّ عَلَى الْمَكْتَبِ. | L'employé a posé le dossier sur le bureau.
+3065 | مَنْظَرٌ | vue, paysage | n | B2 | manẓar | مَنَاظِرُ | مَنْظَرُ الْجِبَالِ فِي الصَّبَاحِ جَمِيلٌ. | La vue des montagnes le matin est belle.
+3066 | مَنْفَعَةٌ | utilité, avantage | n | B2 | manfaʿa | مَنَافِعُ | فِي هٰذَا الْعَمَلِ مَنْفَعَةٌ لِلنَّاسِ. | Ce travail est utile aux gens.
+3068 | مِنْهَاجٌ | programme, voie | n | B2 | minhāj | مَنَاهِجُ | يَتْبَعُ الْمُعَلِّمُ مِنْهَاجًا وَاضِحًا. | Le professeur suit un programme clair.
+3070 | نَاحِيَةٌ | côté, région, aspect | n | B2 | nāḥiya | نَوَاحٍ | زُرْنَا نَاحِيَةً جَمِيلَةً مِنَ الْبِلَادِ. | Nous avons visité une belle région du pays.
+3072 | نَبْرَةٌ | ton, accent | n | B2 | nabra | نَبَرَاتٌ | عَرَفْتُ غَضَبَهُ مِنْ نَبْرَةِ صَوْتِهِ. | J'ai reconnu sa colère au ton de sa voix.
+3074 | نَدْوَةٌ | séminaire, table ronde | n | B2 | nadwa | نَدَوَاتٌ | تُقَامُ نَدْوَةٌ عَنِ الصِّحَّةِ فِي الْجَامِعَةِ. | Un séminaire sur la santé a lieu à l'université.
+3076 | نَشَاطٌ | activité, énergie | n | B2 | nashāṭ | أَنْشِطَةٌ | يَمْشِي جَدِّي بِنَشَاطٍ كُلَّ صَبَاحٍ. | Mon grand-père marche avec entrain chaque matin.
+3078 | نَشْرَةٌ | bulletin | n | B2 | nashra | نَشَرَاتٌ | أَسْمَعُ نَشْرَةَ الْأَخْبَارِ كُلَّ مَسَاءٍ. | J'écoute le bulletin d'informations chaque soir.
+3080 | نَصِيبٌ | part, sort | n | B2 | naṣīb | أَنْصِبَةٌ | لِكُلِّ وَارِثٍ نَصِيبٌ مِنَ الْمِيرَاثِ. | Chaque héritier a une part de l'héritage.
+3082 | نَصْرٌ | victoire, secours | n | B2 | naṣr | - | الصَّبْرُ سَبِيلُ النَّصْرِ. | La patience est le chemin de la victoire.
+3084 | نَظَرٌ | vue, regard, réflexion | n | B2 | naẓar | أَنْظَارٌ | مِنْ وِجْهَةِ نَظَرِي الْفِكْرَةُ جَيِّدَةٌ. | De mon point de vue, l'idée est bonne.
+3086 | نَظْرَةٌ | coup d'œil, regard | n | B2 | naẓra | نَظَرَاتٌ | أَلْقَيْتُ نَظْرَةً عَلَى الْكِتَابِ. | J'ai jeté un coup d'œil au livre.
+3087 | نَظِيرٌ | équivalent, homologue | n | B2 | naẓīr | نُظَرَاءُ | اِلْتَقَى الْوَزِيرُ بِنَظِيرِهِ الْمِصْرِيِّ. | Le ministre a rencontré son homologue égyptien.
+3089 | نَفَقَةٌ | dépense, pension alimentaire | n | B2 | nafaqa | نَفَقَاتٌ | عَلَى الْأَبِ نَفَقَةُ أَوْلَادِهِ. | L'entretien de ses enfants incombe au père.
+3091 | نَقْدٌ | critique, espèces | n | B2 | naqd | نُقُودٌ | قَبِلَ الْأُسْتَاذُ النَّقْدَ بِصَدْرٍ رَحْبٍ. | Le professeur a accepté la critique avec sérénité.
+3093 | نَمَطٌ | mode, type | n | B2 | namaṭ | أَنْمَاطٌ | لِكُلِّ شَعْبٍ نَمَطٌ خَاصٌّ فِي الْعَيْشِ. | Chaque peuple a un mode de vie particulier.
+3095 | نَمُوذَجٌ | modèle, exemple | n | B2 | namūdhaj | نَمَاذِجُ | هُوَ نَمُوذَجٌ فِي الْأَدَبِ وَالْأَخْلَاقِ. | Il est un modèle de politesse et de bonne conduite.
+3098 | نِيَابَةٌ | représentation, parquet | n | B2 | niyāba | - | تَكَلَّمَ الْمُحَامِي بِالنِّيَابَةِ عَنْ زَبُونِهِ. | L'avocat a parlé au nom de son client.
+3100 | حَاجِزٌ | barrière, obstacle | n | B2 | ḥājiz | حَوَاجِزُ | وَضَعَتِ الشُّرْطَةُ حَاجِزًا عَلَى الطَّرِيقِ. | La police a placé une barrière sur la route.
+3102 | حَادٌّ | aigu, vif, tranchant | adj | B2 | ḥādd | حَادَّةٌ · حِدَادٌ | السِّكِّينُ حَادَّةٌ فَاحْذَرْ. | Le couteau est tranchant, fais attention.
+3104 | حَاسِمٌ | décisif | adj | B2 | ḥāsim | حَاسِمَةٌ · حَاسِمُونَ | كَانَ الْهَدَفُ الْأَخِيرُ حَاسِمًا فِي الْمُبَارَاةِ. | Le dernier but a été décisif dans le match.
+3106 | حَافِزٌ | stimulant, incitation | n | B2 | ḥāfiz | حَوَافِزُ | الْمَالُ لَيْسَ الْحَافِزَ الْوَحِيدَ لِلْعَمَلِ. | L'argent n'est pas le seul stimulant pour travailler.
+3108 | حَالَةٌ | cas, état | n | B2 | ḥāla | حَالَاتٌ | فِي هٰذِهِ الْحَالَةِ يَجِبُ أَنْ نَنْتَظِرَ. | Dans ce cas, il faut attendre.
+3109 | حَامِلٌ | porteur, enceinte | n | B2 | ḥāmil | حَوَامِلُ | الْمَرْأَةُ الْحَامِلُ تَزُورُ الطَّبِيبَ كُلَّ شَهْرٍ. | La femme enceinte consulte le médecin chaque mois.
+3111 | حَاوِيَةٌ | conteneur | n | B2 | ḥāwiya | حَاوِيَاتٌ | وَصَلَتْ حَاوِيَاتٌ كَثِيرَةٌ إِلَى الْمِينَاءِ. | De nombreux conteneurs sont arrivés au port.
+3113 | حَبْلٌ | corde | n | B2 | ḥabl | حِبَالٌ | رَبَطَ الْوَلَدُ الْحَبْلَ بِالشَّجَرَةِ. | Le garçon a attaché la corde à l'arbre.
+3115 | حِبْرٌ | encre | n | B2 | ḥibr | أَحْبَارٌ | كَتَبَ الْكَاتِبُ بِحِبْرٍ أَزْرَقَ. | L'écrivain a écrit à l'encre bleue.
+3117 | حَدَثٌ | événement | n | B2 | ḥadath | أَحْدَاثٌ | كَانَ الْمَعْرِضُ حَدَثًا كَبِيرًا فِي الْمَدِينَةِ. | L'exposition a été un grand événement dans la ville.
+3119 | حِرْصٌ | soin, souci de | n | B2 | ḥirṣ | - | يَعْمَلُ الطَّبِيبُ بِحِرْصٍ شَدِيدٍ. | Le médecin travaille avec un grand soin.
+3121 | حُسْنٌ | beauté, bonté | n | B2 | ḥusn | - | النَّاسُ يُحِبُّونَ حُسْنَ الْخُلُقِ. | Les gens aiment la bonté de caractère.
+3123 | حِصَّةٌ | part, séance, cours | n | B2 | ḥiṣṣa | حِصَصٌ | تَبْدَأُ حِصَّةُ الْعُلُومِ بَعْدَ الظُّهْرِ. | Le cours de sciences commence après midi.
+3125 | حِصْنٌ | forteresse, rempart | n | B2 | ḥiṣn | حُصُونٌ | بَنَى الْمَلِكُ حِصْنًا عَلَى الْجَبَلِ. | Le roi a construit une forteresse sur la montagne.
+3127 | حَضَانَةٌ | garde (d'enfant), crèche | n | B2 | ḥaḍāna | - | تَتْرُكُ الْأُمُّ طِفْلَهَا فِي الْحَضَانَةِ صَبَاحًا. | La mère laisse son enfant à la crèche le matin.
+3129 | حَظٌّ | chance, part | n | B2 | ḥaẓẓ | حُظُوظٌ | أَتَمَنَّى لَكَ حَظًّا سَعِيدًا. | Je te souhaite bonne chance.
+3130 | حِفْظٌ | conservation, mémorisation | n | B2 | ḥifẓ | - | يَهْتَمُّ الطُّلَّابُ بِحِفْظِ الْقُرْآنِ. | Les élèves s'attachent à la mémorisation du Coran.
+3132 | حَلَقَةٌ | cercle, anneau, séance | n | B2 | ḥalaqa | حَلَقَاتٌ | نَجْلِسُ فِي حَلَقَةِ الْعِلْمِ بَعْدَ الْمَغْرِبِ. | Nous nous asseyons dans le cercle d'étude après la prière du Maghrib.
+3134 | حِمَايَةٌ | protection | n | B2 | ḥimāya | - | يَحْتَاجُ الْأَطْفَالُ إِلَى حِمَايَةٍ. | Les enfants ont besoin de protection.
+3136 | حَمْدٌ | louange | n | B2 | ḥamd | - | نَبْدَأُ كَلَامَنَا بِحَمْدِ اللّٰهِ. | Nous commençons notre discours par la louange d'Allah.
+3138 | حَيْرَةٌ | perplexité | n | B2 | ḥayra | - | وَقَفَ الرَّجُلُ فِي حَيْرَةٍ أَمَامَ الْخَيَارَاتِ. | L'homme est resté perplexe devant les choix.
+3140 | حِيلَةٌ | ruse, astuce | n | B2 | ḥīla | حِيَلٌ | لَجَأَ الثَّعْلَبُ إِلَى حِيلَةٍ ذَكِيَّةٍ. | Le renard a eu recours à une ruse habile.
+3142 | حَيَوِيٌّ | vital, dynamique | adj | B2 | ḥayawiyy | حَيَوِيَّةٌ · حَيَوِيُّونَ | الْمَاءُ عُنْصُرٌ حَيَوِيٌّ لِلْإِنْسَانِ. | L'eau est un élément vital pour l'homme.
+3144 | حِينٌ | moment, temps | n | B2 | ḥīn | أَحْيَانٌ | يَزُورُنَا عَمِّي مِنْ حِينٍ إِلَى آخَرَ. | Mon oncle nous rend visite de temps à autre.
+3146 | خَارِجٌ | extérieur, dehors | n | B2 | khārij | - | الْوَلَدُ يَلْعَبُ فِي الْخَارِجِ. | Le garçon joue dehors.
+3148 | خَاصِّيَّةٌ | propriété, caractéristique | n | B2 | khāṣṣiyya | خَصَائِصُ | لِلزَّيْتُونِ خَاصِّيَّةٌ صِحِّيَّةٌ مُهِمَّةٌ. | L'olive a une propriété importante pour la santé.
+3150 | خَاتِمَةٌ | conclusion | n | B2 | khātima | خَوَاتِمُ | اِقْرَأْ خَاتِمَةَ الْكِتَابِ. | Lis la conclusion du livre.
+3151 | خَاطِرٌ | pensée, esprit | n | B2 | khāṭir | خَوَاطِرُ | جَاءَتْ فِي خَاطِرِي فِكْرَةٌ جَدِيدَةٌ. | Une nouvelle idée m'est venue à l'esprit.
+3154 | خَرَابٌ | ruine, destruction | n | B2 | kharāb | - | تَرَكَتِ الْحَرْبُ الْمَدِينَةَ فِي خَرَابٍ. | La guerre a laissé la ville en ruine.
+3156 | خِزَانَةٌ | coffre, armoire | n | B2 | khizāna | خَزَائِنُ | وَضَعْتُ الْأَوْرَاقَ فِي الْخِزَانَةِ. | J'ai mis les papiers dans le coffre.
+3159 | خَشْيَةٌ | crainte | n | B2 | khashya | - | صَمَتَ خَشْيَةَ الْخَطَأِ. | Il s'est tu par crainte de l'erreur.
+3161 | خَطِيئَةٌ | faute, péché | n | B2 | khaṭīʾa | خَطَايَا | يَسْتَغْفِرُ الْمُؤْمِنُ مِنْ خَطِيئَتِهِ. | Le croyant demande pardon pour sa faute.
+3163 | خُطْوَةٌ | pas, démarche | n | B2 | khuṭwa | خُطُوَاتٌ | كُلُّ نَجَاحٍ يَبْدَأُ بِخُطْوَةٍ صَغِيرَةٍ. | Toute réussite commence par un petit pas.
+3165 | خُطُورَةٌ | gravité, danger | n | B2 | khuṭūra | - | لَا تَعْرِفُ خُطُورَةَ الْمَوْقِفِ. | Tu ne connais pas la gravité de la situation.
+3167 | خَلْقٌ | création, créature | n | B2 | khalq | - | نَتَأَمَّلُ فِي خَلْقِ اللّٰهِ. | Nous méditons sur la création d'Allah.
+3169 | خُلَاصَةٌ | résumé, essentiel | n | B2 | khulāṣa | خُلَاصَاتٌ | اُكْتُبْ خُلَاصَةَ الدَّرْسِ. | Écris le résumé de la leçon.
+3170 | خَلْفِيَّةٌ | arrière-plan, contexte | n | B2 | khalfiyya | خَلْفِيَّاتٌ | هَلْ تَعْرِفُ خَلْفِيَّةَ الْقِصَّةِ؟ | Connais-tu le contexte de l'histoire ?
+3172 | خَلِيلٌ | ami intime | n | B2 | khalīl | أَخِلَّاءُ | الْمَرْءُ عَلَى دِينِ خَلِيلِهِ. | L'homme suit la religion de son ami intime.
+3174 | خَمْرٌ | vin, boisson enivrante | n | B2 | khamr | خُمُورٌ | حَرَّمَ الْإِسْلَامُ الْخَمْرَ. | L'islam a interdit le vin et les boissons enivrantes.
+3176 | خِيَارٌ | choix, option | n | B2 | khiyār | خِيَارَاتٌ | لَيْسَ أَمَامَنَا خِيَارٌ آخَرُ. | Nous n'avons pas d'autre choix.
+3178 | خِيَانَةٌ | trahison | n | B2 | khiyāna | - | الْخِيَانَةُ صِفَةٌ مَذْمُومَةٌ. | La trahison est un défaut blâmable.
+3180 | دَاعٍ | cause, motif, appelant | n | B2 | dāʿin | دُعَاةٌ | لَا دَاعِيَ لِلْقَلَقِ. | Il n'y a pas de raison de s'inquiéter.
+3182 | دَافِعٌ | motif, motivation | n | B2 | dāfiʿ | دَوَافِعُ | مَا دَافِعُكَ إِلَى هٰذَا الْعَمَلِ؟ | Quelle est ta motivation pour ce travail ?
+3184 | دَرْبٌ | chemin, voie | n | B2 | darb | دُرُوبٌ | سَارَ الْحُجَّاجُ فِي دَرْبٍ طَوِيلٍ. | Les pèlerins ont marché sur un long chemin.
+3186 | دَعْمٌ | soutien | n | B2 | daʿm | - | نَشْكُرُكُمْ عَلَى دَعْمِكُمْ لَنَا. | Nous vous remercions de votre soutien.
+3188 | دَفْعٌ | paiement, poussée | n | B2 | dafʿ | - | يَجِبُ دَفْعُ الْإِيجَارِ فِي أَوَّلِ الشَّهْرِ. | Il faut payer le loyer au début du mois.
+3190 | دَفَّةٌ | gouvernail | n | B2 | daffa | دَفَّاتٌ | أَمْسَكَ الْقُبْطَانُ بِالدَّفَّةِ وَسَطَ الْعَاصِفَةِ. | Le capitaine a tenu le gouvernail au milieu de la tempête.
+3192 | دِقَّةٌ | précision | n | B2 | diqqa | - | يَعْمَلُ السَّاعَاتِيُّ بِدِقَّةٍ كَبِيرَةٍ. | L'horloger travaille avec une grande précision.
+3193 | دَلَالَةٌ | signification, indication | n | B2 | dalāla | دَلَالَاتٌ | مَا دَلَالَةُ هٰذِهِ الْكَلِمَةِ؟ | Quelle est la signification de ce mot ?
+3196 | دَوْرِيٌّ | périodique | adj | B2 | dawriyy | دَوْرِيَّةٌ · دَوْرِيُّونَ | يُصْدِرُ الْمَعْهَدُ مَجَلَّةً دَوْرِيَّةً. | L'institut publie une revue périodique.
+3198 | دَوْرِيَّةٌ | patrouille, périodique | n | B2 | dawriyya | دَوْرِيَّاتٌ | مَرَّتْ دَوْرِيَّةُ الشُّرْطَةِ فِي الْحَيِّ لَيْلًا. | Une patrouille de police est passée dans le quartier la nuit.
+3201 | ذِرْوَةٌ | sommet, apogée | n | B2 | dhirwa | ذُرًى | وَصَلَ الْمُتَسَلِّقُونَ إِلَى ذِرْوَةِ الْجَبَلِ. | Les alpinistes sont arrivés au sommet de la montagne.
+3203 | ذَكَاءٌ | intelligence | n | B2 | dhakāʾ | - | يَتَمَيَّزُ الطِّفْلُ بِذَكَاءٍ كَبِيرٍ. | L'enfant se distingue par une grande intelligence.
+3205 | ذَكَرٌ | mâle | n | B2 | dhakar | ذُكُورٌ | وَلَدَتِ الْقِطَّةُ ذَكَرًا وَأُنْثَى. | La chatte a mis bas un mâle et une femelle.
+3207 | ذَوْقٌ | goût | n | B2 | dhawq | أَذْوَاقٌ | لِكُلِّ إِنْسَانٍ ذَوْقٌ خَاصٌّ فِي الْأَلْوَانِ. | Chacun a un goût particulier pour les couleurs.
+3209 | رَابِطَةٌ | lien, ligue | n | B2 | rābiṭa | رَوَابِطُ | رَابِطَةُ الْأُخُوَّةِ تَجْمَعُنَا. | Le lien de fraternité nous unit.
+3211 | رَأْسُ الْمَالِ | capital | n | B2 | raʾs al-māl | رُؤُوسُ الْأَمْوَالِ | يَحْتَاجُ الْمَشْرُوعُ إِلَى رَأْسِ مَالٍ كَبِيرٍ. | Le projet nécessite un gros capital.
+3212 | رَدٌّ | réponse, réaction | n | B2 | radd | رُدُودٌ | اِنْتَظَرْتُ رَدَّكَ أُسْبُوعًا. | J'ai attendu ta réponse une semaine.
+3214 | رَسْمٌ | dessin, droit (taxe) | n | B2 | rasm | رُسُومٌ | عَلَّقَ الْوَلَدُ رَسْمَهُ عَلَى الْجِدَارِ. | Le garçon a accroché son dessin au mur.
+3216 | رَشِيدٌ | sensé, bien guidé | adj | B2 | rashīd | رَشِيدَةٌ · رُشَدَاءُ | هُوَ رَجُلٌ رَشِيدٌ يَتَصَرَّفُ بِحِكْمَةٍ. | C'est un homme sensé qui agit avec sagesse.
+3218 | رِضًا | satisfaction, consentement | n | B2 | riḍā | - | نَالَ الْوَلَدُ رِضَا أَبِيهِ. | Le garçon a obtenu la satisfaction de son père.
+3220 | رُقِيٌّ | élévation, progrès | n | B2 | ruqiyy | - | يَقِيسُ النَّاسُ رُقِيَّ الْأُمَمِ بِأَخْلَاقِهَا. | On mesure le progrès des nations à leur moralité.
+3222 | رَكِيزَةٌ | pilier, support | n | B2 | rakīza | رَكَائِزُ | الْأُسْرَةُ رَكِيزَةُ الْمُجْتَمَعِ. | La famille est le pilier de la société.
+3224 | رُؤْيَةٌ | vue, vision | n | B2 | ruʾya | رُؤًى | لِلشَّرِكَةِ رُؤْيَةٌ وَاضِحَةٌ لِلْمُسْتَقْبَلِ. | L'entreprise a une vision claire de l'avenir.
+3226 | رُؤْيَا | rêve, vision | n | B2 | ruʾyā | رُؤًى | رَأَى الْفَتَى رُؤْيَا غَرِيبَةً فِي نَوْمِهِ. | Le jeune homme a eu un rêve étrange pendant son sommeil.
+3228 | رَوَاجٌ | succès, circulation | n | B2 | rawāj | - | تَعْرِفُ السِّلْعَةُ رَوَاجًا كَبِيرًا فِي السُّوقِ. | La marchandise connaît un grand succès sur le marché.
+3230 | رُوحَانِيٌّ | spirituel | adj | B2 | rūḥāniyy | رُوحَانِيَّةٌ · رُوحَانِيُّونَ | لِلصِّيَامِ أَثَرٌ رُوحَانِيٌّ عَمِيقٌ. | Le jeûne a un effet spirituel profond.

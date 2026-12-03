@@ -1032,7 +1032,7 @@ export function Atelier(props: Props) {
       { cle: "grammaire", libelle: "Relire la grammaire et l'orthographe", description: "Accords, conjugaison, typographie (F7)", groupe: "Relire", faire: relireAuClavier },
       { cle: "synonymes", libelle: "Synonymes du mot", description: "Le mot sous le curseur (Maj+F7)", groupe: "Relire", faire: () => setDialogueMot("synonymes") },
       { cle: "coller-document", libelle: "Coller dans un nouveau document", description: "Ce que tu as copié ailleurs : texte, lien, image", groupe: "Document", faire: () => void collerEnDocument() },
-      { cle: "anglais", libelle: "Traduire le mot en anglais", description: "D'après le Truchement et le Wiktionnaire", groupe: "Relire", faire: () => setDialogueMot("anglais") },
+      { cle: "anglais", libelle: "Traduire le mot en anglais", description: "D'après le Polyglotte et le Wiktionnaire", groupe: "Relire", faire: () => setDialogueMot("anglais") },
       { cle: "dictionnaire-perso", libelle: "Mon dictionnaire personnel", description: "Les mots que la relecture ne signale plus", groupe: "Relire", faire: () => ouvrirOnglet("relire") },
       { cle: "relecture", libelle: relecture ? "Quitter le mode relecture" : "Mode relecture", description: "Texte en lecture seule, plus grand", groupe: "Relire", faire: () => basculerRelecture(!relecture) },
       { cle: "cote", libelle: "Afficher ou cacher le plan", description: "La colonne de gauche", groupe: "Affichage", faire: () => setCoteOuvert((o) => !o) },
@@ -1455,7 +1455,7 @@ export function Atelier(props: Props) {
                 <button type="button" className="outil" aria-label="Synonymes" title="Synonymes (Maj+F7)" onMouseDown={(e) => e.preventDefault()} onClick={() => setDialogueMot("synonymes")}>
                   <WholeWord className="size-4" aria-hidden="true" />
                 </button>
-                <button type="button" className="outil" aria-label="Traduire en anglais" title="En anglais (Truchement)" onMouseDown={(e) => e.preventDefault()} onClick={() => setDialogueMot("anglais")}>
+                <button type="button" className="outil" aria-label="Traduire en anglais" title="En anglais (Polyglotte)" onMouseDown={(e) => e.preventDefault()} onClick={() => setDialogueMot("anglais")}>
                   <Languages className="size-4" aria-hidden="true" />
                 </button>
               </>

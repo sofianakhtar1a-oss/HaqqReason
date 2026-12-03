@@ -1,0 +1,2102 @@
+{
+ "debut": 13,
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الثَّالِثَ عَشَرَ: الرَّجُلُ الَّذِي يَقْرَأُ النُّجُومَ",
+   "titreFr": "Chapitre 13 : L'homme qui lit les étoiles",
+   "p": [
+    [
+     {
+      "ar": "نَامَ إِلْيَاسُ عَلَى الْأَرْضِ مُتْعَبًا، وَظَلَّتْ أَمَلُ مُسْتَيْقِظَةً تَتَصَفَّحُ الدَّفَاتِرَ عَلَى ضَوْءِ الْفَانُوسِ.",
+      "fr": "Ilyas s'endormit par terre, épuisé, et Amel resta éveillée à feuilleter les cahiers à la lueur de la lanterne.",
+      "g": {
+       "نام": [
+        "dormit",
+        "نَامَ",
+        "v",
+        "dormir"
+       ],
+       "إلياس": [
+        "Ilyas",
+        "إِلْيَاسُ",
+        "np"
+       ],
+       "الأرض": [
+        "la terre",
+        "أَرْضٌ",
+        "n"
+       ],
+       "متعبا": [
+        "épuisé",
+        "مُتْعَبٌ",
+        "a",
+        "fatigué"
+       ],
+       "وظلت": [
+        "et resta",
+        "ظَلَّ",
+        "v",
+        "rester"
+       ],
+       "أمل": [
+        "Amel",
+        "أَمَلٌ",
+        "np"
+       ],
+       "مستيقظة": [
+        "éveillée",
+        "مُسْتَيْقِظٌ",
+        "a",
+        "éveillé"
+       ],
+       "تتصفح": [
+        "feuillette",
+        "تَصَفَّحَ",
+        "v",
+        "feuilleter"
+       ],
+       "الدفاتر": [
+        "les cahiers",
+        "دَفْتَرٌ",
+        "n"
+       ],
+       "ضوء": [
+        "la lueur de",
+        "ضَوْءٌ",
+        "n"
+       ],
+       "الفانوس": [
+        "la lanterne",
+        "فَانُوسٌ",
+        "n"
+       ]
+      }
+     },
+     {
+      "ar": "كُلُّ صَفْحَةٍ تَحْمِلُ تَارِيخَ لَيْلَةٍ، وَاسْمَ نَجْمٍ، وَرَقْمًا، وَمُلَاحَظَةً صَغِيرَةً: «سَمَاءٌ صَافِيَةٌ»، «غُبَارٌ فِي الْأُفُقِ».",
+      "fr": "Chaque page porte la date d'une nuit, le nom d'une étoile, un nombre et une petite remarque : « ciel limpide », « poussière à l'horizon ».",
+      "g": {
+       "كل": [
+        "chaque",
+        "كُلٌّ",
+        "n"
+       ],
+       "صفحة": [
+        "page",
+        "صَفْحَةٌ",
+        "n"
+       ],
+       "تحمل": [
+        "porte",
+        "حَمَلَ",
+        "v",
+        "porter"
+       ],
+       "تاريخ": [
+        "la date de",
+        "تَارِيخٌ",
+        "n",
+        "date"
+       ],
+       "ليلة": [
+        "une nuit",
+        "لَيْلَةٌ",
+        "n"
+       ],
+       "واسم": [
+        "et le nom d'",
+        "اِسْمٌ",
+        "n",
+        "nom"
+       ],
+       "نجم": [
+        "une étoile",
+        "نَجْمٌ",
+        "n"
+       ],
+       "ورقما": [
+        "et un nombre",
+        "رَقْمٌ",
+        "n"
+       ],
+       "وملاحظة": [
+        "et une remarque",
+        "مُلَاحَظَةٌ",
+        "n",
+        "observation"
+       ],
+       "صغيرة": [
+        "petite",
+        "صَغِيرٌ",
+        "a"
+       ],
+       "سماء": [
+        "ciel",
+        "سَمَاءٌ",
+        "n"
+       ],
+       "صافية": [
+        "limpide",
+        "صَافٍ",
+        "a"
+       ],
+       "غبار": [
+        "poussière",
+        "غُبَارٌ",
+        "n"
+       ],
+       "الأفق": [
+        "l'horizon",
+        "أُفُقٌ",
+        "n"
+       ]
+      }
+     },
+     {
+      "ar": "فِي الصَّفْحَةِ الْأَخِيرَةِ قَرَأَتْ جُمْلَةً بِخَطٍّ أَكْبَرَ: «لَنْ أَتَوَقَّفَ مَا دَامَ فِي الْعَالَمِ طِفْلٌ يُرِيدُ أَنْ يَعْرِفَ.»",
+      "fr": "À la dernière page, elle lut une phrase d'une écriture plus grande : « Je ne m'arrêterai pas tant qu'il y aura au monde un enfant qui veut savoir. »",
+      "g": {
+       "الصفحة": [
+        "la page",
+        "صَفْحَةٌ",
+        "n"
+       ],
+       "الأخيرة": [
+        "dernière",
+        "أَخِيرٌ",
+        "a",
+        "dernier"
+       ],
+       "قرأت": [
+        "lut",
+        "قَرَأَ",
+        "v",
+        "lire"
+       ],
+       "جملة": [
+        "une phrase",
+        "جُمْلَةٌ",
+        "n"
+       ],
+       "بخط": [
+        "d'une écriture",
+        "خَطٌّ",
+        "n",
+        "écriture"
+       ],
+       "أكبر": [
+        "plus grande",
+        "أَكْبَرُ",
+        "a",
+        "grand"
+       ],
+       "لن": [
+        "ne",
+        "لَنْ",
+        "x"
+       ],
+       "أتوقف": [
+        "m'arrêterai",
+        "تَوَقَّفَ",
+        "v",
+        "s'arrêter"
+       ],
+       "ما": [
+        "tant que",
+        "مَا",
+        "x"
+       ],
+       "دام": [
+        "il y a (tant que dure)",
+        "دَامَ",
+        "v",
+        "durer"
+       ],
+       "العالم": [
+        "le monde",
+        "عَالَمٌ",
+        "n"
+       ],
+       "طفل": [
+        "un enfant",
+        "طِفْلٌ",
+        "n"
+       ],
+       "يريد": [
+        "veut",
+        "أَرَادَ",
+        "v",
+        "vouloir"
+       ],
+       "أن": [
+        "de",
+        "أَنْ",
+        "c"
+       ],
+       "يعرف": [
+        "savoir",
+        "عَرَفَ",
+        "v",
+        "savoir"
+       ]
+      }
+     },
+     {
+      "ar": "عِنْدَمَا بَدَأَ الضَّوْءُ يَتَسَلَّلُ مِنَ النَّافِذَةِ الصَّغِيرَةِ، سَكَتَتِ الْعَاصِفَةُ أَخِيرًا.",
+      "fr": "Quand la lumière commença à se faufiler par la petite fenêtre, la tempête se tut enfin.",
+      "g": {
+       "بدأ": [
+        "commença",
+        "بَدَأَ",
+        "v",
+        "commencer"
+       ],
+       "الضوء": [
+        "la lumière",
+        "ضَوْءٌ",
+        "n"
+       ],
+       "يتسلل": [
+        "se faufile",
+        "تَسَلَّلَ",
+        "v",
+        "se faufiler"
+       ],
+       "النافذة": [
+        "la fenêtre",
+        "نَافِذَةٌ",
+        "n"
+       ],
+       "الصغيرة": [
+        "petite",
+        "صَغِيرٌ",
+        "a"
+       ],
+       "سكتت": [
+        "se tut",
+        "سَكَتَ",
+        "v",
+        "se taire"
+       ],
+       "العاصفة": [
+        "la tempête",
+        "عَاصِفَةٌ",
+        "n"
+       ],
+       "أخيرا": [
+        "enfin",
+        "أَخِيرًا",
+        "d"
+       ]
+      }
+     },
+     {
+      "ar": "وَسَمِعُوا خُطُوَاتٍ بَطِيئَةً عَلَى السُّلَّمِ، وَصَوْتَ رَجُلٍ يَسْعُلُ بِلُطْفٍ.",
+      "fr": "Ils entendirent des pas lents dans l'escalier et la voix d'un homme qui toussait doucement.",
+      "g": {
+       "وسمعوا": [
+        "et entendirent",
+        "سَمِعَ",
+        "v",
+        "entendre"
+       ],
+       "خطوات": [
+        "des pas",
+        "خُطْوَةٌ",
+        "n",
+        "pas"
+       ],
+       "بطيئة": [
+        "lents",
+        "بَطِيءٌ",
+        "a"
+       ],
+       "السلم": [
+        "l'escalier",
+        "سُلَّمٌ",
+        "n"
+       ],
+       "وصوت": [
+        "et la voix de",
+        "صَوْتٌ",
+        "n",
+        "voix"
+       ],
+       "رجل": [
+        "un homme",
+        "رَجُلٌ",
+        "n"
+       ],
+       "يسعل": [
+        "tousse",
+        "سَعَلَ",
+        "v",
+        "tousser"
+       ],
+       "بلطف": [
+        "avec douceur",
+        "لُطْفٌ",
+        "n",
+        "douceur"
+       ]
+      }
+     },
+     {
+      "ar": "دَخَلَ شَيْخٌ طَوِيلُ الْقَامَةِ، شَعْرُهُ أَبْيَضُ كَالثَّلْجِ، وَعَلَى كَتِفَيْهِ غُبَارُ الْعَاصِفَةِ.",
+      "fr": "Un vieillard de haute taille entra, les cheveux blancs comme la neige, la poussière de la tempête sur les épaules.",
+      "g": {
+       "دخل": [
+        "entra",
+        "دَخَلَ",
+        "v",
+        "entrer"
+       ],
+       "شيخ": [
+        "un vieillard",
+        "شَيْخٌ",
+        "n"
+       ],
+       "طويل": [
+        "grand de",
+        "طَوِيلٌ",
+        "a",
+        "long"
+       ],
+       "القامة": [
+        "la stature",
+        "قَامَةٌ",
+        "n",
+        "stature"
+       ],
+       "شعره": [
+        "ses cheveux",
+        "شَعْرٌ",
+        "n",
+        "cheveux"
+       ],
+       "أبيض": [
+        "blancs",
+        "أَبْيَضُ",
+        "a",
+        "blanc"
+       ],
+       "كالثلج": [
+        "comme la neige",
+        "ثَلْجٌ",
+        "n",
+        "neige"
+       ],
+       "وعلى": [
+        "et sur",
+        "عَلَى",
+        "r"
+       ],
+       "كتفيه": [
+        "ses épaules",
+        "كَتِفٌ",
+        "n",
+        "épaule"
+       ],
+       "غبار": [
+        "la poussière de",
+        "غُبَارٌ",
+        "n"
+       ],
+       "العاصفة": [
+        "la tempête",
+        "عَاصِفَةٌ",
+        "n"
+       ]
+      }
+     },
+     {
+      "ar": "تَوَقَّفَ عِنْدَ الْبَابِ وَنَظَرَ إِلَيْهِمْ بِدَهْشَةٍ، ثُمَّ إِلَى مَبْرُوكٍ بِعِتَابٍ لَطِيفٍ.",
+      "fr": "Il s'arrêta à la porte et les regarda avec surprise, puis regarda Mabrouk avec un doux reproche.",
+      "g": {
+       "توقف": [
+        "s'arrêta",
+        "تَوَقَّفَ",
+        "v",
+        "s'arrêter"
+       ],
+       "الباب": [
+        "la porte",
+        "بَابٌ",
+        "n"
+       ],
+       "ونظر": [
+        "et regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "إليهم": [
+        "vers eux",
+        "إِلَى",
+        "r"
+       ],
+       "بدهشة": [
+        "avec étonnement",
+        "دَهْشَةٌ",
+        "n"
+       ],
+       "مبروك": [
+        "Mabrouk",
+        "مَبْرُوكٌ",
+        "np"
+       ],
+       "بعتاب": [
+        "avec reproche",
+        "عِتَابٌ",
+        "n",
+        "reproche"
+       ],
+       "لطيف": [
+        "doux",
+        "لَطِيفٌ",
+        "a"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ: «يَا مَبْرُوكُ، لَقَدْ وَعَدْتَنِي أَنْ تَحْفَظَ سِرِّي.»",
+      "fr": "Il dit : « Mabrouk, tu m'avais promis de garder mon secret. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "مبروك": [
+        "Mabrouk",
+        "مَبْرُوكٌ",
+        "np"
+       ],
+       "وعدتني": [
+        "tu m'as promis",
+        "وَعَدَ",
+        "v",
+        "promettre"
+       ],
+       "أن": [
+        "de",
+        "أَنْ",
+        "c"
+       ],
+       "تحفظ": [
+        "garder",
+        "حَفِظَ",
+        "v",
+        "garder"
+       ],
+       "سري": [
+        "mon secret",
+        "سِرٌّ",
+        "n",
+        "secret"
+       ]
+      }
+     },
+     {
+      "ar": "أَجَابَ مَبْرُوكٌ: «وَالْعَاصِفَةُ يَا بَشِيرُ؟ هِيَ الَّتِي أَرْسَلَتْهُمْ إِلَيْنَا، وَلَا أَحَدَ يَرُدُّ الضُّيُوفَ.»",
+      "fr": "Mabrouk répondit : « Et la tempête, Bachir ? C'est elle qui nous les a envoyés, et personne ne renvoie ses invités. »",
+      "g": {
+       "أجاب": [
+        "répondit",
+        "أَجَابَ",
+        "v",
+        "répondre"
+       ],
+       "مبروك": [
+        "Mabrouk",
+        "مَبْرُوكٌ",
+        "np"
+       ],
+       "والعاصفة": [
+        "et la tempête",
+        "عَاصِفَةٌ",
+        "n"
+       ],
+       "بشير": [
+        "Bachir",
+        "بَشِيرٌ",
+        "np"
+       ],
+       "هي": [
+        "elle",
+        "هِيَ",
+        "p"
+       ],
+       "أرسلتهم": [
+        "nous les a envoyés",
+        "أَرْسَلَ",
+        "v",
+        "envoyer"
+       ],
+       "إلينا": [
+        "vers nous",
+        "إِلَى",
+        "r"
+       ],
+       "ولا": [
+        "et ne",
+        "لَا",
+        "x"
+       ],
+       "أحد": [
+        "personne",
+        "أَحَدٌ",
+        "n",
+        "quelqu'un"
+       ],
+       "يرد": [
+        "renvoie",
+        "رَدَّ",
+        "v",
+        "renvoyer"
+       ],
+       "الضيوف": [
+        "les invités",
+        "ضَيْفٌ",
+        "n",
+        "invité"
+       ]
+      }
+     },
+     {
+      "ar": "اِبْتَسَمَ الشَّيْخُ بَشِيرٌ، وَجَلَسَ بِتَعَبٍ عَلَى كُرْسِيٍّ خَشَبِيٍّ.",
+      "fr": "Le vieux Bachir sourit et s'assit avec fatigue sur une chaise de bois.",
+      "g": {
+       "ابتسم": [
+        "sourit",
+        "اِبْتَسَمَ",
+        "v",
+        "sourire"
+       ],
+       "الشيخ": [
+        "le vieux",
+        "شَيْخٌ",
+        "n"
+       ],
+       "بشير": [
+        "Bachir",
+        "بَشِيرٌ",
+        "np"
+       ],
+       "وجلس": [
+        "et s'assit",
+        "جَلَسَ",
+        "v",
+        "s'asseoir"
+       ],
+       "بتعب": [
+        "avec fatigue",
+        "تَعَبٌ",
+        "n"
+       ],
+       "كرسي": [
+        "une chaise",
+        "كُرْسِيٌّ",
+        "n"
+       ],
+       "خشبي": [
+        "en bois",
+        "خَشَبِيٌّ",
+        "a"
+       ]
+      }
+     },
+     {
+      "ar": "«إِذَنْ أَنْتِ الصَّحَفِيَّةُ الَّتِي تَبْحَثُ عَنْ صَوْتِي. تَفَضَّلُوا، سَأُعِدُّ لَكُمُ الشَّايَ.»",
+      "fr": "« Alors c'est vous, la journaliste qui cherche ma voix. Faites comme chez vous, je vais vous préparer du thé. »",
+      "g": {
+       "إذن": [
+        "alors",
+        "إِذَنْ",
+        "d"
+       ],
+       "أنت": [
+        "vous",
+        "أَنْتِ",
+        "p",
+        "toi"
+       ],
+       "الصحفية": [
+        "la journaliste",
+        "صَحَفِيٌّ",
+        "n"
+       ],
+       "تبحث": [
+        "cherche",
+        "بَحَثَ",
+        "v",
+        "chercher"
+       ],
+       "صوتي": [
+        "ma voix",
+        "صَوْتٌ",
+        "n"
+       ],
+       "تفضلوا": [
+        "faites comme chez vous",
+        "تَفَضَّلَ",
+        "v",
+        "se servir"
+       ],
+       "سأعد": [
+        "je préparerai",
+        "أَعَدَّ",
+        "v",
+        "préparer"
+       ],
+       "لكم": [
+        "pour vous",
+        "لَكَ",
+        "r",
+        "à toi"
+       ],
+       "الشاي": [
+        "le thé",
+        "شَايٌ",
+        "n"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ نَظَرَ إِلَى السَّاعَةِ وَقَالَ: «لَكِنْ بَعْدَ الشَّايِ، عَلَيَّ أَنْ أُصْلِحَ الْهَوَائِيَّ، فَالْأَطْفَالُ يَنْتَظِرُونَ.»",
+      "fr": "Puis il regarda l'horloge et dit : « Mais après le thé, je dois réparer l'antenne, car les enfants attendent. »",
+      "g": {
+       "نظر": [
+        "regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "الساعة": [
+        "l'horloge",
+        "سَاعَةٌ",
+        "n"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "لكن": [
+        "mais",
+        "لَكِنْ",
+        "c"
+       ],
+       "الشاي": [
+        "le thé",
+        "شَايٌ",
+        "n"
+       ],
+       "علي": [
+        "je dois",
+        "عَلَى",
+        "r",
+        "sur"
+       ],
+       "أن": [
+        "de",
+        "أَنْ",
+        "c"
+       ],
+       "أصلح": [
+        "réparer",
+        "أَصْلَحَ",
+        "v",
+        "réparer"
+       ],
+       "الهوائي": [
+        "l'antenne",
+        "هَوَائِيٌّ",
+        "n"
+       ],
+       "فالأطفال": [
+        "car les enfants",
+        "طِفْلٌ",
+        "n"
+       ],
+       "ينتظرون": [
+        "attendent",
+        "اِنْتَظَرَ",
+        "v",
+        "attendre"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الرَّابِعَ عَشَرَ: سِرُّ الصَّوْتِ",
+   "titreFr": "Chapitre 14 : Le secret de la voix",
+   "p": [
+    [
+     {
+      "ar": "شَرِبُوا الشَّايَ بِالنَّعْنَاعِ، ثُمَّ بَدَأَ بَشِيرٌ يَحْكِي قِصَّتَهُ بِصَوْتٍ هَادِئٍ يَعْرِفُونَهُ جَيِّدًا.",
+      "fr": "Ils burent le thé à la menthe, puis Bachir se mit à raconter son histoire d'une voix calme qu'ils connaissaient bien.",
+      "g": {
+       "شربوا": [
+        "burent",
+        "شَرِبَ",
+        "v",
+        "boire"
+       ],
+       "الشاي": [
+        "le thé",
+        "شَايٌ",
+        "n"
+       ],
+       "بالنعناع": [
+        "à la menthe",
+        "نَعْنَاعٌ",
+        "n",
+        "menthe"
+       ],
+       "بدأ": [
+        "commença",
+        "بَدَأَ",
+        "v",
+        "commencer"
+       ],
+       "بشير": [
+        "Bachir",
+        "بَشِيرٌ",
+        "np"
+       ],
+       "يحكي": [
+        "raconte",
+        "حَكَى",
+        "v",
+        "raconter"
+       ],
+       "قصته": [
+        "son histoire",
+        "قِصَّةٌ",
+        "n"
+       ],
+       "بصوت": [
+        "d'une voix",
+        "صَوْتٌ",
+        "n"
+       ],
+       "هادئ": [
+        "calme",
+        "هَادِئٌ",
+        "a"
+       ],
+       "يعرفونه": [
+        "ils la connaissent",
+        "عَرَفَ",
+        "v",
+        "connaître"
+       ],
+       "جيدا": [
+        "bien",
+        "جَيِّدًا",
+        "d"
+       ]
+      }
+     },
+     {
+      "ar": "«وُلِدْتُ هُنَا فِي هَذِهِ الْوَاحَةِ، وَمَبْرُوكٌ عَلَّمَنِي أَنْ أَنْظُرَ إِلَى النُّجُومِ مِنْ فَوْقِ بُرْجِ الْقَصْرِ.»",
+      "fr": "« Je suis né ici, dans cette oasis, et Mabrouk m'a appris à regarder les étoiles depuis le haut de la tour du ksar. »",
+      "g": {
+       "ولدت": [
+        "je suis né",
+        "وُلِدَ",
+        "v",
+        "naître"
+       ],
+       "هنا": [
+        "ici",
+        "هُنَا",
+        "d"
+       ],
+       "الواحة": [
+        "l'oasis",
+        "وَاحَةٌ",
+        "n"
+       ],
+       "ومبروك": [
+        "et Mabrouk",
+        "مَبْرُوكٌ",
+        "np"
+       ],
+       "علمني": [
+        "m'a appris",
+        "عَلَّمَ",
+        "v",
+        "enseigner"
+       ],
+       "أن": [
+        "de",
+        "أَنْ",
+        "c"
+       ],
+       "أنظر": [
+        "regarder",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "النجوم": [
+        "les étoiles",
+        "نَجْمٌ",
+        "n"
+       ],
+       "من": [
+        "depuis",
+        "مِنْ",
+        "r"
+       ],
+       "فوق": [
+        "le haut de",
+        "فَوْقَ",
+        "r",
+        "au-dessus"
+       ],
+       "برج": [
+        "la tour de",
+        "بُرْجٌ",
+        "n"
+       ],
+       "القصر": [
+        "le ksar",
+        "قَصْرٌ",
+        "n"
+       ]
+      }
+     },
+     {
+      "ar": "«ثُمَّ ذَهَبْتُ إِلَى الْجَزَائِرِ الْعَاصِمَةِ، وَدَرَسْتُ الْفَلَكَ، وَعَمِلْتُ أَرْبَعِينَ سَنَةً فِي مَرْصَدٍ كَبِيرٍ.»",
+      "fr": "« Puis je suis parti à Alger, j'ai étudié l'astronomie et j'ai travaillé quarante ans dans un grand observatoire. »",
+      "g": {
+       "ذهبت": [
+        "je suis allé",
+        "ذَهَبَ",
+        "v",
+        "aller"
+       ],
+       "الجزائر": [
+        "Alger",
+        "الْجَزَائِرُ",
+        "np"
+       ],
+       "العاصمة": [
+        "la capitale",
+        "عَاصِمَةٌ",
+        "n"
+       ],
+       "ودرست": [
+        "et j'ai étudié",
+        "دَرَسَ",
+        "v",
+        "étudier"
+       ],
+       "الفلك": [
+        "l'astronomie",
+        "فَلَكٌ",
+        "n"
+       ],
+       "وعملت": [
+        "et j'ai travaillé",
+        "عَمِلَ",
+        "v",
+        "travailler"
+       ],
+       "أربعين": [
+        "quarante",
+        "أَرْبَعُونَ",
+        "n"
+       ],
+       "سنة": [
+        "ans",
+        "سَنَةٌ",
+        "n"
+       ],
+       "مرصد": [
+        "un observatoire",
+        "مَرْصَدٌ",
+        "n"
+       ],
+       "كبير": [
+        "grand",
+        "كَبِيرٌ",
+        "a"
+       ]
+      }
+     },
+     {
+      "ar": "«وَلَمَّا تَقَاعَدْتُ، لَمْ أَجِدْ مَا أَفْعَلُهُ، فَرَجَعْتُ إِلَى بَيْتِ طُفُولَتِي.»",
+      "fr": "« Quand j'ai pris ma retraite, je n'ai rien trouvé à faire, alors je suis revenu à la maison de mon enfance. »",
+      "g": {
+       "ولما": [
+        "et quand",
+        "لَمَّا",
+        "c"
+       ],
+       "تقاعدت": [
+        "j'ai pris ma retraite",
+        "تَقَاعَدَ",
+        "v",
+        "prendre sa retraite"
+       ],
+       "أجد": [
+        "j'ai trouvé",
+        "وَجَدَ",
+        "v",
+        "trouver"
+       ],
+       "ما": [
+        "ce que",
+        "مَا",
+        "p"
+       ],
+       "أفعله": [
+        "à faire",
+        "فَعَلَ",
+        "v",
+        "faire"
+       ],
+       "فرجعت": [
+        "alors je suis revenu",
+        "رَجَعَ",
+        "v",
+        "revenir"
+       ],
+       "بيت": [
+        "la maison de",
+        "بَيْتٌ",
+        "n"
+       ],
+       "طفولتي": [
+        "mon enfance",
+        "طُفُولَةٌ",
+        "n"
+       ]
+      }
+     },
+     {
+      "ar": "«هُنَا، فِي هَذِهِ الْمَحَطَّةِ الْمَهْجُورَةِ، أَعَدْتُ تَشْغِيلَ الْمِقْرَابِ الْقَدِيمِ.»",
+      "fr": "« Ici, dans cette station abandonnée, j'ai remis en marche le vieux télescope. »",
+      "g": {
+       "هنا": [
+        "ici",
+        "هُنَا",
+        "d"
+       ],
+       "المحطة": [
+        "la station",
+        "مَحَطَّةٌ",
+        "n"
+       ],
+       "المهجورة": [
+        "abandonnée",
+        "مَهْجُورٌ",
+        "a"
+       ],
+       "أعدت": [
+        "j'ai remis",
+        "أَعَادَ",
+        "v",
+        "remettre"
+       ],
+       "تشغيل": [
+        "la mise en marche de",
+        "تَشْغِيلٌ",
+        "n",
+        "mise en marche"
+       ],
+       "المقراب": [
+        "le télescope",
+        "مِقْرَابٌ",
+        "n"
+       ],
+       "القديم": [
+        "vieux",
+        "قَدِيمٌ",
+        "a"
+       ]
+      }
+     },
+     {
+      "ar": "«وَفِي الْعَالَمِ آلَافُ الطُّلَّابِ يَرْصُدُونَ النُّجُومَ مِنْ مَدَارِسِهِمْ: فِي الْبَرَازِيلِ وَالْيَابَانِ وَمَالِي وَكَنَدَا.»",
+      "fr": "« Et dans le monde, des milliers d'élèves observent les étoiles depuis leurs écoles : au Brésil, au Japon, au Mali et au Canada. »",
+      "g": {
+       "وفي": [
+        "et dans",
+        "فِي",
+        "r"
+       ],
+       "العالم": [
+        "le monde",
+        "عَالَمٌ",
+        "n"
+       ],
+       "آلاف": [
+        "des milliers de",
+        "أَلْفٌ",
+        "n",
+        "mille"
+       ],
+       "الطلاب": [
+        "les élèves",
+        "طَالِبٌ",
+        "n",
+        "élève"
+       ],
+       "يرصدون": [
+        "observent",
+        "رَصَدَ",
+        "v",
+        "observer"
+       ],
+       "النجوم": [
+        "les étoiles",
+        "نَجْمٌ",
+        "n"
+       ],
+       "من": [
+        "depuis",
+        "مِنْ",
+        "r"
+       ],
+       "مدارسهم": [
+        "leurs écoles",
+        "مَدْرَسَةٌ",
+        "n"
+       ],
+       "البرازيل": [
+        "le Brésil",
+        "الْبَرَازِيلُ",
+        "np"
+       ],
+       "واليابان": [
+        "et le Japon",
+        "الْيَابَانُ",
+        "np"
+       ],
+       "ومالي": [
+        "et le Mali",
+        "مَالِي",
+        "np"
+       ],
+       "وكندا": [
+        "et le Canada",
+        "كَنَدَا",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "«كُلَّ لَيْلَةٍ أَقْرَأُ لَهُمْ أَسْمَاءَ نُجُومٍ مُرْجِعِيَّةٍ وَلَمَعَانَهَا، وَهُمْ يُقَارِنُونَ بِهَا مَا يَرَوْنَ.»",
+      "fr": "« Chaque nuit, je leur lis des noms d'étoiles de référence et leur éclat, et ils les comparent à ce qu'ils voient. »",
+      "g": {
+       "كل": [
+        "chaque",
+        "كُلٌّ",
+        "n"
+       ],
+       "ليلة": [
+        "une nuit",
+        "لَيْلَةٌ",
+        "n"
+       ],
+       "أقرأ": [
+        "je lis",
+        "قَرَأَ",
+        "v",
+        "lire"
+       ],
+       "لهم": [
+        "à eux",
+        "لَهُمْ",
+        "r",
+        "à eux"
+       ],
+       "أسماء": [
+        "des noms de",
+        "اِسْمٌ",
+        "n"
+       ],
+       "نجوم": [
+        "étoiles",
+        "نَجْمٌ",
+        "n"
+       ],
+       "مرجعية": [
+        "de référence",
+        "مُرْجِعِيٌّ",
+        "a",
+        "de référence"
+       ],
+       "ولمعانها": [
+        "et leur éclat",
+        "لَمَعَانٌ",
+        "n"
+       ],
+       "وهم": [
+        "et eux",
+        "هُمْ",
+        "p"
+       ],
+       "يقارنون": [
+        "comparent",
+        "قَارَنَ",
+        "v",
+        "comparer"
+       ],
+       "بها": [
+        "avec elles",
+        "بِهَا",
+        "r"
+       ],
+       "ما": [
+        "ce que",
+        "مَا",
+        "p"
+       ],
+       "يرون": [
+        "ils voient",
+        "رَأَى",
+        "v",
+        "voir"
+       ]
+      }
+     },
+     {
+      "ar": "فَسَأَلَتْ أَمَلُ: «لِمَاذَا تُخْفِي الْأَمْرَ يَا أُسْتَاذُ؟ هَذَا عَمَلٌ عَظِيمٌ!»",
+      "fr": "Amel demanda : « Pourquoi cachez-vous cela, monsieur ? C'est un travail magnifique ! »",
+      "g": {
+       "فسألت": [
+        "et demanda",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "أمل": [
+        "Amel",
+        "أَمَلٌ",
+        "np"
+       ],
+       "تخفي": [
+        "cachez",
+        "أَخْفَى",
+        "v",
+        "cacher"
+       ],
+       "الأمر": [
+        "l'affaire",
+        "أَمْرٌ",
+        "n",
+        "affaire"
+       ],
+       "أستاذ": [
+        "monsieur",
+        "أُسْتَاذٌ",
+        "n",
+        "professeur"
+       ],
+       "عمل": [
+        "un travail",
+        "عَمَلٌ",
+        "n"
+       ],
+       "عظيم": [
+        "grand",
+        "عَظِيمٌ",
+        "a"
+       ]
+      }
+     },
+     {
+      "ar": "تَنَهَّدَ بَشِيرٌ: «لِأَنَّنِي لَمْ آخُذْ إِذْنًا مِنْ أَحَدٍ. الْإِرْسَالُ بِلَا رُخْصَةٍ مَمْنُوعٌ، وَلَا أُرِيدُ أَنْ يَصْمُتَ هَذَا الصَّوْتُ.»",
+      "fr": "Bachir soupira : « Parce que je n'ai demandé la permission à personne. Émettre sans licence est interdit, et je ne veux pas que cette voix se taise. »",
+      "g": {
+       "تنهد": [
+        "soupira",
+        "تَنَهَّدَ",
+        "v",
+        "soupirer"
+       ],
+       "بشير": [
+        "Bachir",
+        "بَشِيرٌ",
+        "np"
+       ],
+       "لأنني": [
+        "parce que moi",
+        "لِأَنَّ",
+        "c",
+        "parce que"
+       ],
+       "آخذ": [
+        "j'ai pris",
+        "أَخَذَ",
+        "v",
+        "prendre"
+       ],
+       "إذنا": [
+        "une permission",
+        "إِذْنٌ",
+        "n",
+        "permission"
+       ],
+       "من": [
+        "de",
+        "مِنْ",
+        "r"
+       ],
+       "أحد": [
+        "personne",
+        "أَحَدٌ",
+        "n"
+       ],
+       "الإرسال": [
+        "l'émission",
+        "إِرْسَالٌ",
+        "n"
+       ],
+       "بلا": [
+        "sans",
+        "بِلَا",
+        "r"
+       ],
+       "رخصة": [
+        "licence",
+        "رُخْصَةٌ",
+        "n"
+       ],
+       "ممنوع": [
+        "interdite",
+        "مَمْنُوعٌ",
+        "a",
+        "interdit"
+       ],
+       "ولا": [
+        "et ne",
+        "لَا",
+        "x"
+       ],
+       "أريد": [
+        "je veux",
+        "أَرَادَ",
+        "v",
+        "vouloir"
+       ],
+       "أن": [
+        "que",
+        "أَنْ",
+        "c"
+       ],
+       "يصمت": [
+        "se taise",
+        "صَمَتَ",
+        "v",
+        "se taire"
+       ],
+       "الصوت": [
+        "la voix",
+        "صَوْتٌ",
+        "n"
+       ]
+      }
+     },
+     {
+      "ar": "«وَخِفْتُ أَيْضًا أَنْ يَأْتِيَ الصَّحَفِيُّونَ وَالْفُضُولِيُّونَ وَيُفْسِدُوا هُدُوءَ الرَّصْدِ.»",
+      "fr": "« J'ai aussi craint que les journalistes et les curieux n'arrivent et ne gâchent le calme de l'observation. »",
+      "g": {
+       "وخفت": [
+        "et j'ai craint",
+        "خَافَ",
+        "v",
+        "craindre"
+       ],
+       "أن": [
+        "que",
+        "أَنْ",
+        "c"
+       ],
+       "يأتي": [
+        "viennent",
+        "أَتَى",
+        "v",
+        "venir"
+       ],
+       "الصحفيون": [
+        "les journalistes",
+        "صَحَفِيٌّ",
+        "n"
+       ],
+       "والفضوليون": [
+        "et les curieux",
+        "فُضُولِيٌّ",
+        "n",
+        "curieux"
+       ],
+       "ويفسدوا": [
+        "et gâchent",
+        "أَفْسَدَ",
+        "v",
+        "gâcher"
+       ],
+       "هدوء": [
+        "le calme de",
+        "هُدُوءٌ",
+        "n",
+        "calme"
+       ],
+       "الرصد": [
+        "l'observation",
+        "رَصْدٌ",
+        "n",
+        "observation"
+       ]
+      }
+     },
+     {
+      "ar": "ضَحِكَ مَبْرُوكٌ: «وَلِهَذَا كَلَّفْتُ عُمَرَ أَنْ يُبْعِدَ الْفُضُولِيِّينَ، وَقَدْ فَشِلَ مَعَ هَذِهِ الصَّحَفِيَّةِ!»",
+      "fr": "Mabrouk rit : « C'est pourquoi j'ai chargé Omar d'écarter les curieux, et il a échoué avec cette journaliste ! »",
+      "g": {
+       "ضحك": [
+        "rit",
+        "ضَحِكَ",
+        "v",
+        "rire"
+       ],
+       "مبروك": [
+        "Mabrouk",
+        "مَبْرُوكٌ",
+        "np"
+       ],
+       "ولهذا": [
+        "et pour cela",
+        "هَذَا",
+        "t",
+        "ceci"
+       ],
+       "كلفت": [
+        "j'ai chargé",
+        "كَلَّفَ",
+        "v",
+        "charger"
+       ],
+       "عمر": [
+        "Omar",
+        "عُمَرُ",
+        "np"
+       ],
+       "أن": [
+        "d'",
+        "أَنْ",
+        "c"
+       ],
+       "يبعد": [
+        "écarter",
+        "أَبْعَدَ",
+        "v",
+        "éloigner"
+       ],
+       "الفضوليين": [
+        "les curieux",
+        "فُضُولِيٌّ",
+        "n"
+       ],
+       "وقد": [
+        "et",
+        "قَدْ",
+        "x"
+       ],
+       "فشل": [
+        "a échoué",
+        "فَشِلَ",
+        "v",
+        "échouer"
+       ],
+       "هذه": [
+        "cette",
+        "هَذِهِ",
+        "t"
+       ],
+       "الصحفية": [
+        "journaliste",
+        "صَحَفِيٌّ",
+        "n"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الْخَامِسَ عَشَرَ: أَجْمَلُ تَقْرِيرٍ",
+   "titreFr": "Chapitre 15 : Le plus beau reportage",
+   "p": [
+    [
+     {
+      "ar": "صَمَتَتْ أَمَلُ طَوِيلًا، فَهِيَ تَعْلَمُ أَنَّ هَذِهِ الْقِصَّةَ تَسْتَحِقُّ أَنْ تُرْوَى، وَأَنَّهَا قَدْ تُؤْذِي الشَّيْخَ.",
+      "fr": "Amel resta longtemps silencieuse : elle savait que cette histoire méritait d'être racontée, mais qu'elle pouvait aussi blesser le vieil homme.",
+      "g": {
+       "صمتت": [
+        "se tut",
+        "صَمَتَ",
+        "v",
+        "se taire"
+       ],
+       "أمل": [
+        "Amel",
+        "أَمَلٌ",
+        "np"
+       ],
+       "طويلا": [
+        "longtemps",
+        "طَوِيلٌ",
+        "a",
+        "long"
+       ],
+       "فهي": [
+        "car elle",
+        "هِيَ",
+        "p",
+        "elle"
+       ],
+       "تعلم": [
+        "sait",
+        "عَلِمَ",
+        "v",
+        "savoir"
+       ],
+       "أن": [
+        "que",
+        "أَنَّ",
+        "c"
+       ],
+       "القصة": [
+        "l'histoire",
+        "قِصَّةٌ",
+        "n"
+       ],
+       "تستحق": [
+        "mérite",
+        "اِسْتَحَقَّ",
+        "v",
+        "mériter"
+       ],
+       "أن#2": [
+        "de",
+        "أَنْ",
+        "c"
+       ],
+       "تروى": [
+        "être racontée",
+        "رَوَى",
+        "v",
+        "raconter"
+       ],
+       "وأنها": [
+        "et qu'elle",
+        "أَنَّ",
+        "c"
+       ],
+       "قد": [
+        "parfois",
+        "قَدْ",
+        "x"
+       ],
+       "تؤذي": [
+        "peut blesser",
+        "آذَى",
+        "v",
+        "blesser"
+       ],
+       "الشيخ": [
+        "le vieil homme",
+        "شَيْخٌ",
+        "n"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتْ أَخِيرًا: «سَأَكْتُبُ، لَكِنْ لَنْ أَكْتُبَ عَنْ مُرْسِلٍ سِرِّيٍّ، بَلْ عَنْ مُعَلِّمٍ يُنْصِتُ لَهُ الْعَالَمُ.»",
+      "fr": "Elle dit enfin : « J'écrirai, mais non sur un émetteur secret : sur un maître que le monde écoute. »",
+      "g": {
+       "قالت": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "أخيرا": [
+        "enfin",
+        "أَخِيرًا",
+        "d"
+       ],
+       "سأكتب": [
+        "j'écrirai",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ],
+       "أكتب": [
+        "j'écrirai",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ],
+       "مرسل": [
+        "un émetteur",
+        "مُرْسِلٌ",
+        "n",
+        "émetteur"
+       ],
+       "سري": [
+        "secret",
+        "سِرِّيٌّ",
+        "a"
+       ],
+       "معلم": [
+        "un maître",
+        "مُعَلِّمٌ",
+        "n"
+       ],
+       "ينصت": [
+        "écoute",
+        "أَنْصَتَ",
+        "v",
+        "écouter"
+       ],
+       "العالم": [
+        "le monde",
+        "عَالَمٌ",
+        "n"
+       ]
+      }
+     },
+     {
+      "ar": "فَتَحَ إِلْيَاسُ عَيْنَيْهِ وَقَالَ: «وَسَأُسَاعِدُكَ عَلَى الْحُصُولِ عَلَى رُخْصَةٍ وَعَلَى تَحْسِينِ الْهَوَائِيِّ.»",
+      "fr": "Ilyas ouvrit les yeux et dit : « Et moi, je t'aiderai à obtenir une licence et à améliorer l'antenne. »",
+      "g": {
+       "فتح": [
+        "ouvrit",
+        "فَتَحَ",
+        "v",
+        "ouvrir"
+       ],
+       "إلياس": [
+        "Ilyas",
+        "إِلْيَاسُ",
+        "np"
+       ],
+       "عينيه": [
+        "ses yeux",
+        "عَيْنٌ",
+        "n"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "وسأساعدك": [
+        "et je t'aiderai",
+        "سَاعَدَ",
+        "v",
+        "aider"
+       ],
+       "الحصول": [
+        "l'obtention",
+        "حُصُولٌ",
+        "n",
+        "obtention"
+       ],
+       "رخصة": [
+        "une licence",
+        "رُخْصَةٌ",
+        "n"
+       ],
+       "وعلى": [
+        "et à",
+        "عَلَى",
+        "r",
+        "sur"
+       ],
+       "تحسين": [
+        "l'amélioration de",
+        "تَحْسِينٌ",
+        "n",
+        "amélioration"
+       ],
+       "الهوائي": [
+        "l'antenne",
+        "هَوَائِيٌّ",
+        "n"
+       ]
+      }
+     },
+     {
+      "ar": "عَادَتْ أَمَلُ إِلَى النُّزُلِ فِي الْمَسَاءِ، وَمَسَحَتِ الْغُبَارَ عَنْ حَاسُوبِهَا الْمَحْمُولِ.",
+      "fr": "Amel retourna à l'auberge le soir et essuya la poussière de son ordinateur portable.",
+      "g": {
+       "عادت": [
+        "revint",
+        "عَادَ",
+        "v",
+        "revenir"
+       ],
+       "أمل": [
+        "Amel",
+        "أَمَلٌ",
+        "np"
+       ],
+       "النزل": [
+        "l'auberge",
+        "نُزُلٌ",
+        "n"
+       ],
+       "المساء": [
+        "le soir",
+        "مَسَاءٌ",
+        "n"
+       ],
+       "ومسحت": [
+        "et essuya",
+        "مَسَحَ",
+        "v",
+        "essuyer"
+       ],
+       "الغبار": [
+        "la poussière",
+        "غُبَارٌ",
+        "n"
+       ],
+       "حاسوبها": [
+        "son ordinateur",
+        "حَاسُوبٌ",
+        "n",
+        "ordinateur"
+       ],
+       "المحمول": [
+        "portable",
+        "مَحْمُولٌ",
+        "a",
+        "portable"
+       ]
+      }
+     },
+     {
+      "ar": "كَتَبَتْ ثَلَاثَ لَيَالٍ مُتَوَالِيَةً، وَمَزَّقَتْ عِدَّةَ مُسَوَّدَاتٍ، لِأَنَّهَا أَرَادَتْ كَلِمَاتٍ بَسِيطَةً وَصَادِقَةً.",
+      "fr": "Elle écrivit trois nuits de suite, déchira plusieurs brouillons, car elle voulait des mots simples et sincères.",
+      "g": {
+       "كتبت": [
+        "écrivit",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ],
+       "ثلاث": [
+        "trois",
+        "ثَلَاثٌ",
+        "n"
+       ],
+       "ليال": [
+        "nuits",
+        "لَيْلَةٌ",
+        "n"
+       ],
+       "متوالية": [
+        "consécutives",
+        "مُتَوَالٍ",
+        "a",
+        "consécutif"
+       ],
+       "ومزقت": [
+        "et déchira",
+        "مَزَّقَ",
+        "v",
+        "déchirer"
+       ],
+       "عدة": [
+        "plusieurs",
+        "عِدَّةٌ",
+        "n"
+       ],
+       "مسودات": [
+        "brouillons",
+        "مُسَوَّدَةٌ",
+        "n"
+       ],
+       "لأنها": [
+        "parce qu'elle",
+        "لِأَنَّ",
+        "c"
+       ],
+       "أرادت": [
+        "voulait",
+        "أَرَادَ",
+        "v",
+        "vouloir"
+       ],
+       "كلمات": [
+        "des mots",
+        "كَلِمَةٌ",
+        "n",
+        "mot"
+       ],
+       "بسيطة": [
+        "simples",
+        "بَسِيطٌ",
+        "a"
+       ],
+       "وصادقة": [
+        "et sincères",
+        "صَادِقٌ",
+        "a",
+        "sincère"
+       ]
+      }
+     },
+     {
+      "ar": "بَدَأَتِ التَّقْرِيرَ هَكَذَا: «فِي صَحْرَاءَ لَا يَسْكُنُهَا إِلَّا الصَّمْتُ، يَجْلِسُ رَجُلٌ كُلَّ لَيْلَةٍ لِيُحَدِّثَ أَطْفَالَ الْعَالَمِ عَنِ النُّجُومِ.»",
+      "fr": "Elle commença le reportage ainsi : « Dans un désert que seul le silence habite, un homme s'assoit chaque nuit pour parler des étoiles aux enfants du monde. »",
+      "g": {
+       "بدأت": [
+        "commença",
+        "بَدَأَ",
+        "v",
+        "commencer"
+       ],
+       "التقرير": [
+        "le reportage",
+        "تَقْرِيرٌ",
+        "n",
+        "reportage"
+       ],
+       "هكذا": [
+        "ainsi",
+        "هَكَذَا",
+        "d"
+       ],
+       "صحراء": [
+        "un désert",
+        "صَحْرَاءُ",
+        "n"
+       ],
+       "يسكنها": [
+        "n'habite",
+        "سَكَنَ",
+        "v",
+        "habiter"
+       ],
+       "الصمت": [
+        "le silence",
+        "صَمْتٌ",
+        "n"
+       ],
+       "يجلس": [
+        "s'assoit",
+        "جَلَسَ",
+        "v",
+        "s'asseoir"
+       ],
+       "رجل": [
+        "un homme",
+        "رَجُلٌ",
+        "n"
+       ],
+       "ليلة": [
+        "nuit",
+        "لَيْلَةٌ",
+        "n"
+       ],
+       "ليحدث": [
+        "pour parler",
+        "حَدَّثَ",
+        "v",
+        "parler à"
+       ],
+       "أطفال": [
+        "les enfants du",
+        "طِفْلٌ",
+        "n"
+       ],
+       "العالم": [
+        "monde",
+        "عَالَمٌ",
+        "n"
+       ],
+       "النجوم": [
+        "les étoiles",
+        "نَجْمٌ",
+        "n"
+       ]
+      }
+     },
+     {
+      "ar": "وَكَتَبَتْ عَنِ الْفُقَّارَةِ الَّتِي حَفَرَهَا الْأَجْدَادُ، وَعَنْ سَائِقِ شَاحِنَةٍ ظَنُّوهُ مُهَرِّبًا فَإِذَا هُوَ تِلْمِيذٌ مُجْتَهِدٌ!",
+      "fr": "Elle écrivit sur la foggara que les ancêtres avaient creusée, et sur un chauffeur de camion qu'on prenait pour un contrebandier et qui était un élève appliqué !",
+      "g": {
+       "وكتبت": [
+        "et écrivit",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ],
+       "عن": [
+        "de",
+        "عَنْ",
+        "r"
+       ],
+       "الفقارة": [
+        "la foggara",
+        "فُقَّارَةٌ",
+        "n"
+       ],
+       "حفرها": [
+        "a creusé",
+        "حَفَرَ",
+        "v",
+        "creuser"
+       ],
+       "الأجداد": [
+        "les ancêtres",
+        "جَدٌّ",
+        "n",
+        "aïeul"
+       ],
+       "وعن": [
+        "et sur",
+        "عَنْ",
+        "r"
+       ],
+       "سائق": [
+        "un chauffeur de",
+        "سَائِقٌ",
+        "n",
+        "chauffeur"
+       ],
+       "شاحنة": [
+        "camion",
+        "شَاحِنَةٌ",
+        "n"
+       ],
+       "ظنوه": [
+        "ils l'ont cru",
+        "ظَنَّ",
+        "v",
+        "penser"
+       ],
+       "مهربا": [
+        "un contrebandier",
+        "مُهَرِّبٌ",
+        "n"
+       ],
+       "فإذا": [
+        "mais voici que",
+        "إِذَا",
+        "c"
+       ],
+       "هو": [
+        "lui",
+        "هُوَ",
+        "p"
+       ],
+       "تلميذ": [
+        "un élève",
+        "تِلْمِيذٌ",
+        "n"
+       ],
+       "مجتهد": [
+        "appliqué",
+        "مُجْتَهِدٌ",
+        "a",
+        "studieux"
+       ]
+      }
+     },
+     {
+      "ar": "قَرَأَ بَشِيرٌ الْمُسَوَّدَةَ الْأَخِيرَةَ بِبُطْءٍ، ثُمَّ خَلَعَ نَظَّارَتَيْهِ وَمَسَحَ عَيْنَيْهِ.",
+      "fr": "Bachir lut le dernier brouillon lentement, puis ôta ses lunettes et s'essuya les yeux.",
+      "g": {
+       "قرأ": [
+        "lut",
+        "قَرَأَ",
+        "v",
+        "lire"
+       ],
+       "بشير": [
+        "Bachir",
+        "بَشِيرٌ",
+        "np"
+       ],
+       "المسودة": [
+        "le brouillon",
+        "مُسَوَّدَةٌ",
+        "n"
+       ],
+       "الأخيرة": [
+        "dernier",
+        "أَخِيرٌ",
+        "a"
+       ],
+       "ببطء": [
+        "avec lenteur",
+        "بُطْءٌ",
+        "n",
+        "lenteur"
+       ],
+       "خلع": [
+        "ôta",
+        "خَلَعَ",
+        "v",
+        "ôter"
+       ],
+       "نظارتيه": [
+        "ses lunettes",
+        "نَظَّارَةٌ",
+        "n",
+        "lunettes"
+       ],
+       "ومسح": [
+        "et essuya",
+        "مَسَحَ",
+        "v",
+        "essuyer"
+       ],
+       "عينيه": [
+        "ses yeux",
+        "عَيْنٌ",
+        "n"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ: «لَمْ يَكْتُبْ أَحَدٌ عَنِّي هَكَذَا. لَقَدْ فَهِمْتِ أَنَّ الْعِلْمَ لَا يُصْنَعُ بِالضَّجِيجِ، بَلْ بِالصَّبْرِ وَالذَّاكِرَةِ.»",
+      "fr": "Il dit : « Personne n'a écrit sur moi ainsi. Vous avez compris que la science ne se fait pas dans le vacarme, mais avec la patience et la mémoire. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "يكتب": [
+        "n'a pas écrit",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ],
+       "أحد": [
+        "quelqu'un",
+        "أَحَدٌ",
+        "n"
+       ],
+       "عني": [
+        "sur moi",
+        "عَنْ",
+        "r"
+       ],
+       "هكذا": [
+        "ainsi",
+        "هَكَذَا",
+        "d"
+       ],
+       "فهمت": [
+        "vous avez compris",
+        "فَهِمَ",
+        "v",
+        "comprendre"
+       ],
+       "أن": [
+        "que",
+        "أَنَّ",
+        "c"
+       ],
+       "العلم": [
+        "la science",
+        "عِلْمٌ",
+        "n"
+       ],
+       "لا": [
+        "ne",
+        "لَا",
+        "x"
+       ],
+       "يصنع": [
+        "se fait",
+        "صُنِعَ",
+        "v",
+        "faire"
+       ],
+       "بالضجيج": [
+        "dans le vacarme",
+        "ضَجِيجٌ",
+        "n",
+        "bruit"
+       ],
+       "بالصبر": [
+        "avec la patience",
+        "صَبْرٌ",
+        "n"
+       ],
+       "والذاكرة": [
+        "et la mémoire",
+        "ذَاكِرَةٌ",
+        "n"
+       ]
+      }
+     },
+     {
+      "ar": "وَضَغَطَتْ أَمَلُ عَلَى زِرِّ الْإِرْسَالِ، فَطَارَ التَّقْرِيرُ إِلَى الْعَاصِمَةِ.",
+      "fr": "Amel appuya sur la touche d'envoi, et le reportage s'envola vers la capitale.",
+      "g": {
+       "وضغطت": [
+        "et appuya",
+        "ضَغَطَ",
+        "v",
+        "appuyer"
+       ],
+       "أمل": [
+        "Amel",
+        "أَمَلٌ",
+        "np"
+       ],
+       "زر": [
+        "le bouton",
+        "زِرٌّ",
+        "n"
+       ],
+       "الإرسال": [
+        "de l'envoi",
+        "إِرْسَالٌ",
+        "n"
+       ],
+       "فطار": [
+        "et s'envola",
+        "طَارَ",
+        "v",
+        "voler"
+       ],
+       "التقرير": [
+        "le reportage",
+        "تَقْرِيرٌ",
+        "n"
+       ],
+       "العاصمة": [
+        "la capitale",
+        "عَاصِمَةٌ",
+        "n"
+       ]
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}

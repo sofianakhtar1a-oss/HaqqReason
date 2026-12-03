@@ -327,7 +327,7 @@ export function LiseuseHistoire({ id, onFermer, onOuvrir }: { id: string; onFerm
                 </h2>
                 <p className="hs-ouverture-fr">{fiche.titreFr}</p>
                 <p className="hs-ouverture-auteur">
-                  {fiche.auteur === "HaqqReason" ? "Une histoire originale du Truchement" : fiche.auteur}
+                  {fiche.auteur === "HaqqReason" ? "Une histoire originale du Polyglotte" : fiche.auteur}
                   {fiche.annee ? `, ${fiche.annee}` : ""} · niveau {fiche.niveau} · {fiche.pages} pages · {fiche.minutes} min
                 </p>
                 <p className="hs-ouverture-resume">{fiche.resume}</p>

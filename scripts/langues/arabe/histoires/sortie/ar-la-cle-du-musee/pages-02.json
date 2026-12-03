@@ -1,0 +1,1287 @@
+{
+ "debut": 5,
+ "lexique": {
+  "القاعة": [
+   "la salle",
+   "قَاعَةٌ",
+   "n",
+   "salle"
+  ],
+  "وقفت": [
+   "se tenait",
+   "وَقَفَ",
+   "v",
+   "se tenir debout"
+  ],
+  "سائحة": [
+   "une touriste",
+   "سَائِحٌ",
+   "n",
+   "touriste"
+  ],
+  "طويلة": [
+   "grande",
+   "طَوِيلٌ",
+   "a",
+   "long, grand"
+  ],
+  "الخزانة": [
+   "la vitrine",
+   "خِزَانَةٌ",
+   "n",
+   "vitrine, armoire"
+  ],
+  "تكتب": [
+   "écrit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "شيئا": [
+   "quelque chose",
+   "شَيْءٌ",
+   "n",
+   "chose"
+  ],
+  "دفتر": [
+   "un carnet",
+   "دَفْتَرٌ",
+   "n",
+   "carnet"
+  ],
+  "أزرق": [
+   "bleu",
+   "أَزْرَقُ",
+   "a",
+   "bleu"
+  ],
+  "اسمها": [
+   "son nom",
+   "اِسْمٌ",
+   "n",
+   "nom"
+  ],
+  "لورا": [
+   "Laura",
+   "لُورَا",
+   "np"
+  ],
+  "وهي": [
+   "et elle",
+   "هِيَ",
+   "p",
+   "elle"
+  ],
+  "تتكلم": [
+   "parle",
+   "تَكَلَّمَ",
+   "v",
+   "parler"
+  ],
+  "العربية": [
+   "l'arabe",
+   "عَرَبِيَّةٌ",
+   "n",
+   "arabe"
+  ],
+  "قليلا": [
+   "un peu",
+   "قَلِيلٌ",
+   "d",
+   "peu"
+  ],
+  "قالت": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "منى": [
+   "Mona",
+   "مُنَى",
+   "np"
+  ],
+  "لأخيها": [
+   "à son frère",
+   "أَخٌ",
+   "n",
+   "frère"
+  ],
+  "شيء": [
+   "chose",
+   "شَيْءٌ",
+   "n",
+   "chose"
+  ],
+  "همس": [
+   "chuchota",
+   "هَمَسَ",
+   "v",
+   "chuchoter"
+  ],
+  "كريم": [
+   "Karim",
+   "كَرِيمٌ",
+   "np"
+  ],
+  "تنظر": [
+   "regarde",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "ساعتين": [
+   "deux heures",
+   "سَاعَةٌ",
+   "n",
+   "heure"
+  ],
+  "رأت": [
+   "vit",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "صفحة": [
+   "page de",
+   "صَفْحَةٌ",
+   "n",
+   "page"
+  ],
+  "الدفتر": [
+   "le carnet",
+   "دَفْتَرٌ",
+   "n",
+   "carnet"
+  ],
+  "رسما": [
+   "un dessin",
+   "رَسْمٌ",
+   "n",
+   "dessin"
+  ],
+  "صغيرا": [
+   "petit",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "اقترب": [
+   "s'approcha",
+   "اِقْتَرَبَ",
+   "v",
+   "s'approcher"
+  ],
+  "الولدان": [
+   "les deux enfants",
+   "وَلَدٌ",
+   "n",
+   "enfant"
+  ],
+  "وسلما": [
+   "et saluèrent",
+   "سَلَّمَ",
+   "v",
+   "saluer"
+  ],
+  "سألت": [
+   "demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "اسم": [
+   "nom de",
+   "اِسْمٌ",
+   "n",
+   "nom"
+  ],
+  "الآلة": [
+   "l'instrument",
+   "آلَةٌ",
+   "n",
+   "instrument"
+  ],
+  "قال": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "إصطرلاب": [
+   "un astrolabe",
+   "إِصْطُرْلَابٌ",
+   "n",
+   "astrolabe"
+  ],
+  "قديم": [
+   "ancien",
+   "قَدِيمٌ",
+   "a",
+   "ancien"
+  ],
+  "عمره": [
+   "son âge",
+   "عُمْرٌ",
+   "n",
+   "âge"
+  ],
+  "أكثر": [
+   "plus",
+   "كَثِيرٌ",
+   "a",
+   "nombreux"
+  ],
+  "ألف": [
+   "mille",
+   "أَلْفٌ",
+   "n",
+   "mille"
+  ],
+  "سنة": [
+   "ans",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "سألتها": [
+   "lui demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "كنت": [
+   "étiez",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "مساء": [
+   "soir de",
+   "مَسَاءٌ",
+   "n",
+   "soir"
+  ],
+  "أمس": [
+   "hier",
+   "أَمْسِ",
+   "d",
+   "hier"
+  ],
+  "الساعة": [
+   "l'heure",
+   "سَاعَةٌ",
+   "n",
+   "heure"
+  ],
+  "الخامسة": [
+   "cinquième",
+   "خَامِسٌ",
+   "a",
+   "cinquième"
+  ],
+  "ذهبت": [
+   "je suis allée",
+   "ذَهَبَ",
+   "v",
+   "aller"
+  ],
+  "الفندق": [
+   "l'hôtel",
+   "فُنْدُقٌ",
+   "n",
+   "hôtel"
+  ],
+  "قرب": [
+   "près de",
+   "قُرْبَ",
+   "r"
+  ],
+  "باب": [
+   "porte de",
+   "بَابٌ",
+   "n",
+   "porte"
+  ],
+  "وقف": [
+   "se tenait",
+   "وَقَفَ",
+   "v",
+   "se tenir debout"
+  ],
+  "رسام": [
+   "un peintre",
+   "رَسَّامٌ",
+   "n",
+   "peintre"
+  ],
+  "شاب": [
+   "jeune",
+   "شَابٌّ",
+   "a",
+   "jeune"
+  ],
+  "ينسخ": [
+   "copie",
+   "نَسَخَ",
+   "v",
+   "copier"
+  ],
+  "لوحة": [
+   "un tableau",
+   "لَوْحَةٌ",
+   "n",
+   "tableau"
+  ],
+  "قديمة": [
+   "anciens",
+   "قَدِيمٌ",
+   "a",
+   "ancien"
+  ],
+  "للنيل": [
+   "du Nil",
+   "النِّيلُ",
+   "np"
+  ],
+  "ينظر": [
+   "regardait",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "يرسم": [
+   "dessinait",
+   "رَسَمَ",
+   "v",
+   "dessiner"
+  ],
+  "بسرعة": [
+   "vite",
+   "سُرْعَةٌ",
+   "n",
+   "vitesse"
+  ],
+  "يده": [
+   "sa main",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "فرشاة": [
+   "un pinceau",
+   "فُرْشَاةٌ",
+   "n",
+   "pinceau"
+  ],
+  "وعلى": [
+   "et sur",
+   "عَلَى",
+   "r",
+   "sur"
+  ],
+  "ثوبه": [
+   "sa blouse",
+   "ثَوْبٌ",
+   "n",
+   "vêtement"
+  ],
+  "ألوان": [
+   "couleurs",
+   "لَوْنٌ",
+   "n",
+   "couleur"
+  ],
+  "كثيرة": [
+   "nombreux",
+   "كَثِيرٌ",
+   "a",
+   "nombreux"
+  ],
+  "نظرت": [
+   "regarda",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "الأرض": [
+   "le sol",
+   "أَرْضٌ",
+   "n",
+   "terre, sol"
+  ],
+  "فجأة": [
+   "soudain",
+   "فَجْأَةً",
+   "d"
+  ],
+  "وصاحت": [
+   "et cria",
+   "صَاحَ",
+   "v",
+   "crier"
+  ],
+  "بقعة": [
+   "une tache",
+   "بُقْعَةٌ",
+   "n",
+   "tache"
+  ],
+  "صفراء": [
+   "jaune",
+   "أَصْفَرُ",
+   "a",
+   "jaune"
+  ],
+  "الدهان": [
+   "la peinture",
+   "دِهَانٌ",
+   "n",
+   "peinture"
+  ],
+  "الأصفر": [
+   "jaune",
+   "أَصْفَرُ",
+   "a",
+   "jaune"
+  ],
+  "بجانب": [
+   "à côté de",
+   "جَانِبٌ",
+   "n",
+   "côté"
+  ],
+  "دهان": [
+   "peinture de",
+   "دِهَانٌ",
+   "n",
+   "peinture"
+  ],
+  "الرسام": [
+   "le peintre",
+   "رَسَّامٌ",
+   "n",
+   "peintre"
+  ],
+  "فرأياه": [
+   "et ils le virent",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "يخفي": [
+   "cacher",
+   "أَخْفَى",
+   "v",
+   "cacher"
+  ],
+  "ورقة": [
+   "une feuille",
+   "وَرَقَةٌ",
+   "n",
+   "feuille"
+  ],
+  "ظهره": [
+   "son dos",
+   "ظَهْرٌ",
+   "n",
+   "dos"
+  ],
+  "سأله": [
+   "lui demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "دخلت": [
+   "es entré",
+   "دَخَلَ",
+   "v",
+   "entrer"
+  ],
+  "قاعة": [
+   "salle de",
+   "قَاعَةٌ",
+   "n",
+   "salle"
+  ],
+  "العلوم": [
+   "les sciences",
+   "عِلْمٌ",
+   "n",
+   "science"
+  ],
+  "احمر": [
+   "rougit",
+   "اِحْمَرَّ",
+   "v",
+   "rougir"
+  ],
+  "وجه": [
+   "visage de",
+   "وَجْهٌ",
+   "n",
+   "visage"
+  ],
+  "وقال": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "اسمي": [
+   "mon nom",
+   "اِسْمٌ",
+   "n",
+   "nom"
+  ],
+  "يوسف": [
+   "Youssef",
+   "يُوسُفُ",
+   "np"
+  ],
+  "وأنا": [
+   "et moi",
+   "أَنَا",
+   "p",
+   "moi"
+  ],
+  "أسرق": [
+   "volé",
+   "سَرَقَ",
+   "v",
+   "voler"
+  ],
+  "جلس": [
+   "s'assit",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "كرسي": [
+   "une chaise",
+   "كُرْسِيٌّ",
+   "n",
+   "chaise"
+  ],
+  "وأخرج": [
+   "et sortit",
+   "أَخْرَجَ",
+   "v",
+   "sortir"
+  ],
+  "الورقة": [
+   "la feuille",
+   "وَرَقَةٌ",
+   "n",
+   "feuille"
+  ],
+  "خلفه": [
+   "derrière lui",
+   "خَلْفٌ",
+   "n",
+   "arrière"
+  ],
+  "جميلا": [
+   "beau",
+   "جَمِيلٌ",
+   "a",
+   "beau"
+  ],
+  "للإصطرلاب": [
+   "de l'astrolabe",
+   "إِصْطُرْلَابٌ",
+   "n",
+   "astrolabe"
+  ],
+  "بخجل": [
+   "avec timidité",
+   "خَجَلٌ",
+   "n",
+   "timidité"
+  ],
+  "سأقدم": [
+   "j'offrirai",
+   "قَدَّمَ",
+   "v",
+   "offrir"
+  ],
+  "الرسم": [
+   "le dessin",
+   "رَسْمٌ",
+   "n",
+   "dessin"
+  ],
+  "للمدير": [
+   "au directeur",
+   "مُدِيرٌ",
+   "n",
+   "directeur"
+  ],
+  "هدية": [
+   "en cadeau",
+   "هَدِيَّةٌ",
+   "n",
+   "cadeau"
+  ],
+  "لذلك": [
+   "c'est pourquoi",
+   "لِذَلِكَ",
+   "d"
+  ],
+  "جئت": [
+   "je suis venu",
+   "جَاءَ",
+   "v",
+   "venir"
+  ],
+  "لأرى": [
+   "pour voir",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "الإصطرلاب": [
+   "l'astrolabe",
+   "إِصْطُرْلَابٌ",
+   "n",
+   "astrolabe"
+  ],
+  "سألته": [
+   "lui demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "والبقعة": [
+   "et la tache",
+   "بُقْعَةٌ",
+   "n",
+   "tache"
+  ],
+  "الصفراء": [
+   "jaune",
+   "أَصْفَرُ",
+   "a",
+   "jaune"
+  ],
+  "نظر": [
+   "regarda",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "حذائه": [
+   "sa chaussure",
+   "حِذَاءٌ",
+   "n",
+   "chaussure"
+  ],
+  "وضحك": [
+   "et rit",
+   "ضَحِكَ",
+   "v",
+   "rire"
+  ],
+  "حذائي": [
+   "ma chaussure",
+   "حِذَاءٌ",
+   "n",
+   "chaussure"
+  ],
+  "سقط": [
+   "est tombée",
+   "سَقَطَ",
+   "v",
+   "tomber"
+  ],
+  "مني": [
+   "de moi",
+   "مِنْ",
+   "r",
+   "de"
+  ],
+  "ولم": [
+   "et pas",
+   "لَمْ",
+   "x",
+   "ne… pas"
+  ],
+  "أجد": [
+   "trouvé",
+   "وَجَدَ",
+   "v",
+   "trouver"
+  ],
+  "قطعة": [
+   "un morceau de",
+   "قِطْعَةٌ",
+   "n",
+   "morceau"
+  ],
+  "قماش": [
+   "tissu",
+   "قُمَاشٌ",
+   "n",
+   "tissu"
+  ],
+  "لكنني": [
+   "mais je",
+   "لَكِنَّ",
+   "c",
+   "mais"
+  ],
+  "آخذ": [
+   "pris",
+   "أَخَذَ",
+   "v",
+   "prendre"
+  ],
+  "المفتاح": [
+   "la clé",
+   "مِفْتَاحٌ",
+   "n",
+   "clé"
+  ],
+  "صحيح": [
+   "vrai",
+   "صَحِيحٌ",
+   "a",
+   "vrai"
+  ],
+  "صدق": [
+   "crurent",
+   "صَدَّقَ",
+   "v",
+   "croire"
+  ],
+  "ولكن": [
+   "mais",
+   "لَكِنَّ",
+   "c"
+  ],
+  "المشكلة": [
+   "le problème",
+   "مُشْكِلَةٌ",
+   "n",
+   "problème"
+  ],
+  "بقيت": [
+   "restait",
+   "بَقِيَ",
+   "v",
+   "rester"
+  ],
+  "ثلاثة": [
+   "trois",
+   "ثَلَاثَةٌ",
+   "n",
+   "trois"
+  ],
+  "أشخاص": [
+   "personnes",
+   "شَخْصٌ",
+   "n",
+   "personne"
+  ],
+  "ليسوا": [
+   "ne sont pas",
+   "لَيْسَ",
+   "v",
+   "ne pas être"
+  ],
+  "لصوصا": [
+   "voleurs",
+   "لِصٌّ",
+   "n",
+   "voleur"
+  ],
+  "أخذ": [
+   "a pris",
+   "أَخَذَ",
+   "v",
+   "prendre"
+  ],
+  "يبق": [
+   "reste",
+   "بَقِيَ",
+   "v",
+   "rester"
+  ],
+  "القط": [
+   "le chat",
+   "قِطٌّ",
+   "n",
+   "chat"
+  ],
+  "عاد": [
+   "retournèrent",
+   "عَادَ",
+   "v",
+   "revenir"
+  ],
+  "ونظرا": [
+   "et regardèrent",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "انحنت": [
+   "se pencha",
+   "اِنْحَنَى",
+   "v",
+   "se pencher"
+  ],
+  "وقربت": [
+   "et approcha",
+   "قَرَّبَ",
+   "v",
+   "approcher"
+  ],
+  "وجهها": [
+   "son visage",
+   "وَجْهٌ",
+   "n",
+   "visage"
+  ],
+  "البقعة": [
+   "la tache",
+   "بُقْعَةٌ",
+   "n",
+   "tache"
+  ],
+  "صاحت": [
+   "cria",
+   "صَاحَ",
+   "v",
+   "crier"
+  ],
+  "انظر": [
+   "regarde",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "آثار": [
+   "empreintes",
+   "أَثَرٌ",
+   "n",
+   "trace"
+  ],
+  "صغيرة": [
+   "petites",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "أثر": [
+   "empreinte",
+   "أَثَرٌ",
+   "n",
+   "trace"
+  ],
+  "خمس": [
+   "cinq",
+   "خَمْسٌ",
+   "n",
+   "cinq"
+  ],
+  "نقط": [
+   "points",
+   "نُقْطَةٌ",
+   "n",
+   "point"
+  ],
+  "أقدام": [
+   "pieds de",
+   "قَدَمٌ",
+   "n",
+   "pied"
+  ],
+  "إنسان": [
+   "homme",
+   "إِنْسَانٌ",
+   "n",
+   "être humain"
+  ],
+  "قط": [
+   "un chat",
+   "قِطٌّ",
+   "n",
+   "chat"
+  ],
+  "واتبعا": [
+   "et suivirent",
+   "اِتَّبَعَ",
+   "v",
+   "suivre"
+  ],
+  "الآثار": [
+   "les traces",
+   "أَثَرٌ",
+   "n",
+   "trace"
+  ],
+  "معا": [
+   "ensemble",
+   "مَعًا",
+   "d",
+   "ensemble"
+  ],
+  "تبدأ": [
+   "commençaient",
+   "بَدَأَ",
+   "v",
+   "commencer"
+  ],
+  "وتذهب": [
+   "et allaient",
+   "ذَهَبَ",
+   "v",
+   "aller"
+  ],
+  "تختفي": [
+   "disparaissaient",
+   "اِخْتَفَى",
+   "v",
+   "disparaître"
+  ],
+  "خلفها": [
+   "derrière elle",
+   "خَلْفٌ",
+   "n",
+   "arrière"
+  ],
+  "الظل": [
+   "l'ombre",
+   "ظِلٌّ",
+   "n",
+   "ombre"
+  ],
+  "تذكرت": [
+   "je me souviens",
+   "تَذَكَّرَ",
+   "v",
+   "se souvenir"
+  ],
+  "رأيت": [
+   "j'ai vu",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "لقط": [
+   "d'un chat",
+   "قِطٌّ",
+   "n",
+   "chat"
+  ],
+  "ينام": [
+   "dort",
+   "نَامَ",
+   "v",
+   "dormir"
+  ],
+  "إذن": [
+   "alors",
+   "إِذَنْ",
+   "d",
+   "alors"
+  ],
+  "سنذهب": [
+   "nous irons",
+   "ذَهَبَ",
+   "v",
+   "aller"
+  ],
+  "مرة": [
+   "fois",
+   "مَرَّةٌ",
+   "n",
+   "fois"
+  ],
+  "أخرى": [
+   "autre",
+   "آخَرُ",
+   "a",
+   "autre"
+  ]
+ },
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الْخَامِسُ: السَّائِحَةُ الْفُضُولِيَّةُ",
+   "titreFr": "Chapitre 5 : La touriste curieuse",
+   "p": [
+    [
+     {
+      "ar": "فِي الْقَاعَةِ وَقَفَتْ سَائِحَةٌ طَوِيلَةٌ أَمَامَ الْخِزَانَةِ.",
+      "fr": "Dans la salle, une grande touriste se tenait devant la vitrine.",
+      "g": {}
+     },
+     {
+      "ar": "كَانَتْ تَكْتُبُ شَيْئًا فِي دَفْتَرٍ أَزْرَقَ.",
+      "fr": "Elle écrivait quelque chose dans un carnet bleu.",
+      "g": {}
+     },
+     {
+      "ar": "اسْمُهَا لُورَا، وَهِيَ تَتَكَلَّمُ الْعَرَبِيَّةَ قَلِيلًا.",
+      "fr": "Elle s'appelle Laura, et elle parle un peu l'arabe.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "قَالَتْ مُنَى لِأَخِيهَا: «هِيَ تَكْتُبُ كُلَّ شَيْءٍ!»",
+      "fr": "Mona dit à son frère : « Elle écrit tout ! »",
+      "g": {}
+     },
+     {
+      "ar": "هَمَسَ كَرِيمٌ: «وَهِيَ تَنْظُرُ إِلَى الْخِزَانَةِ مُنْذُ سَاعَتَيْنِ.»",
+      "fr": "Karim chuchota : « Et elle regarde la vitrine depuis deux heures. »",
+      "g": {}
+     },
+     {
+      "ar": "رَأَتْ مُنَى فِي صَفْحَةِ الدَّفْتَرِ رَسْمًا صَغِيرًا.",
+      "fr": "Mona vit un petit dessin sur une page du carnet.",
+      "g": {}
+     },
+     {
+      "ar": "اقْتَرَبَ الْوَلَدَانِ مِنْهَا وَسَلَّمَا عَلَيْهَا.",
+      "fr": "Les enfants s'approchèrent d'elle et la saluèrent.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "سَأَلَتْ لُورَا: «مَا اسْمُ هَذِهِ الْآلَةِ؟»",
+      "fr": "Laura demanda : « Quel est le nom de cet instrument ? »",
+      "g": {
+       "ما": [
+        "quel",
+        "مَا",
+        "t"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ كَرِيمٌ: «هَذَا إِصْطُرْلَابٌ قَدِيمٌ جِدًّا، عُمْرُهُ أَكْثَرُ مِنْ أَلْفِ سَنَةٍ.»",
+      "fr": "Karim dit : « C'est un astrolabe très ancien ; il a plus de mille ans. »",
+      "g": {}
+     },
+     {
+      "ar": "سَأَلَتْهَا مُنَى: «هَلْ كُنْتِ هُنَا مَسَاءَ أَمْسِ؟»",
+      "fr": "Mona lui demanda : « Étiez-vous ici hier soir ? »",
+      "g": {}
+     },
+     {
+      "ar": "«نَعَمْ، حَتَّى السَّاعَةِ الْخَامِسَةِ، ثُمَّ ذَهَبْتُ إِلَى الْفُنْدُقِ.»",
+      "fr": "« Oui, jusqu'à cinq heures, puis je suis allée à l'hôtel. »",
+      "g": {}
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ السَّادِسُ: بُقْعَةٌ صَفْرَاءُ",
+   "titreFr": "Chapitre 6 : Une tache jaune",
+   "p": [
+    [
+     {
+      "ar": "قُرْبَ بَابِ الْقَاعَةِ وَقَفَ رَسَّامٌ شَابٌّ يَنْسَخُ لَوْحَةً قَدِيمَةً لِلنِّيلِ.",
+      "fr": "Près de la porte de la salle, un jeune peintre copiait un vieux tableau du Nil.",
+      "g": {}
+     },
+     {
+      "ar": "كَانَ يَنْظُرُ ثُمَّ يَرْسُمُ بِسُرْعَةٍ.",
+      "fr": "Il regardait, puis dessinait vite.",
+      "g": {}
+     },
+     {
+      "ar": "فِي يَدِهِ فُرْشَاةٌ، وَعَلَى ثَوْبِهِ أَلْوَانٌ كَثِيرَةٌ.",
+      "fr": "Dans sa main, il y a un pinceau, et sur sa blouse, beaucoup de couleurs.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "نَظَرَتْ مُنَى إِلَى الْأَرْضِ فَجْأَةً وَصَاحَتْ: «بُقْعَةٌ صَفْرَاءُ!»",
+      "fr": "Mona regarda soudain par terre et cria : « Une tache jaune ! »",
+      "g": {}
+     },
+     {
+      "ar": "كَانَتْ بُقْعَةٌ مِنَ الدِّهَانِ الْأَصْفَرِ بِجَانِبِ الْخِزَانَةِ.",
+      "fr": "Il y avait une tache de peinture jaune à côté de la vitrine.",
+      "g": {}
+     },
+     {
+      "ar": "قَالَ كَرِيمٌ: «هَذَا دِهَانُ الرَّسَّامِ! لَقَدْ كَانَ هُنَا.»",
+      "fr": "Karim dit : « C'est la peinture du peintre ! Il est venu ici. »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "اقْتَرَبَ الْوَلَدَانِ مِنَ الرَّسَّامِ، فَرَأَيَاهُ يُخْفِي وَرَقَةً خَلْفَ ظَهْرِهِ.",
+      "fr": "Les enfants s'approchèrent du peintre et le virent cacher une feuille derrière son dos.",
+      "g": {}
+     },
+     {
+      "ar": "سَأَلَهُ كَرِيمٌ: «هَلْ دَخَلْتَ قَاعَةَ الْعُلُومِ أَمْسِ؟»",
+      "fr": "Karim lui demanda : « Es-tu entré dans la salle des sciences hier ? »",
+      "g": {}
+     },
+     {
+      "ar": "احْمَرَّ وَجْهُ الرَّسَّامِ وَقَالَ: «أَنَا؟ لَا... نَعَمْ، قَلِيلًا.»",
+      "fr": "Le visage du peintre rougit et il dit : « Moi ? Non... oui, un peu. »",
+      "g": {}
+     },
+     {
+      "ar": "«اسْمِي يُوسُفُ، وَأَنَا لَمْ أَسْرِقْ شَيْئًا!»",
+      "fr": "« Je m'appelle Youssef, et je n'ai rien volé ! »",
+      "g": {}
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ السَّابِعُ: سِرُّ يُوسُفَ",
+   "titreFr": "Chapitre 7 : Le secret de Youssef",
+   "p": [
+    [
+     {
+      "ar": "جَلَسَ يُوسُفُ عَلَى كُرْسِيٍّ وَأَخْرَجَ الْوَرَقَةَ مِنْ خَلْفِهِ.",
+      "fr": "Youssef s'assit sur une chaise et sortit la feuille de derrière son dos.",
+      "g": {}
+     },
+     {
+      "ar": "كَانَتْ رَسْمًا جَمِيلًا لِلْإِصْطُرْلَابِ!",
+      "fr": "C'était un beau dessin de l'astrolabe !",
+      "g": {}
+     },
+     {
+      "ar": "قَالَ بِخَجَلٍ: «سَأُقَدِّمُ هَذَا الرَّسْمَ لِلْمُدِيرِ هَدِيَّةً.»",
+      "fr": "Il dit avec timidité : « Je l'offrirai au directeur en cadeau. »",
+      "g": {}
+     },
+     {
+      "ar": "«لِذَلِكَ جِئْتُ أَمْسِ لِأَرَى الْإِصْطُرْلَابَ.»",
+      "fr": "« C'est pourquoi je suis venu hier pour voir l'astrolabe. »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "سَأَلَتْهُ مُنَى: «وَالْبُقْعَةُ الصَّفْرَاءُ عِنْدَ الْخِزَانَةِ؟»",
+      "fr": "Mona lui demanda : « Et la tache jaune près de la vitrine ? »",
+      "g": {}
+     },
+     {
+      "ar": "نَظَرَ يُوسُفُ إِلَى حِذَائِهِ وَضَحِكَ: «هَذَا حِذَائِي!»",
+      "fr": "Youssef regarda sa chaussure et rit : « C'est ma chaussure ! »",
+      "g": {}
+     },
+     {
+      "ar": "«سَقَطَ مِنِّي دِهَانٌ أَمْسِ، وَلَمْ أَجِدْ قِطْعَةَ قُمَاشٍ.»",
+      "fr": "« De la peinture m'est tombée hier, et je n'ai pas trouvé de chiffon. »",
+      "g": {}
+     },
+     {
+      "ar": "«لَكِنَّنِي لَمْ آخُذِ الْمِفْتَاحَ. هَذَا صَحِيحٌ!»",
+      "fr": "« Mais je n'ai pas pris la clé. C'est la vérité ! »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "صَدَّقَ الْوَلَدَانِ يُوسُفَ، وَلَكِنَّ الْمُشْكِلَةَ بَقِيَتْ.",
+      "fr": "Les enfants crurent Youssef, mais le problème restait entier.",
+      "g": {}
+     },
+     {
+      "ar": "قَالَ كَرِيمٌ: «ثَلَاثَةُ أَشْخَاصٍ لَيْسُوا لُصُوصًا. فَمَنْ أَخَذَ الْمِفْتَاحَ؟»",
+      "fr": "Karim dit : « Trois personnes ne sont pas des voleurs. Alors qui a pris la clé ? »",
+      "g": {
+       "فمن": [
+        "alors qui",
+        "مَنْ",
+        "p"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتْ مُنَى: «لَمْ يَبْقَ إِلَّا الْقِطُّ!»",
+      "fr": "Mona dit : « Il ne reste que le chat ! »",
+      "g": {}
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّامِنُ: آثَارُ أَقْدَامٍ صَغِيرَةٍ",
+   "titreFr": "Chapitre 8 : Des petites empreintes",
+   "p": [
+    [
+     {
+      "ar": "عَادَ الْوَلَدَانِ إِلَى الْخِزَانَةِ وَنَظَرَا إِلَى الْأَرْضِ.",
+      "fr": "Les enfants retournèrent à la vitrine et regardèrent par terre.",
+      "g": {}
+     },
+     {
+      "ar": "انْحَنَتْ مُنَى وَقَرَّبَتْ وَجْهَهَا مِنَ الْبُقْعَةِ.",
+      "fr": "Mona se pencha et approcha son visage de la tache.",
+      "g": {}
+     },
+     {
+      "ar": "صَاحَتْ: «يَا كَرِيمُ، انْظُرْ! هُنَاكَ آثَارٌ صَغِيرَةٌ!»",
+      "fr": "Elle cria : « Regarde, Karim ! Il y a de petites empreintes ! »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "فِي كُلِّ أَثَرٍ خَمْسُ نُقَطٍ صَفْرَاءَ.",
+      "fr": "Dans chaque empreinte, il y a cinq points jaunes.",
+      "g": {}
+     },
+     {
+      "ar": "قَالَ كَرِيمٌ: «هَذِهِ لَيْسَتْ أَقْدَامَ إِنْسَانٍ!»",
+      "fr": "Karim dit : « Ce ne sont pas des pieds d'homme ! »",
+      "g": {}
+     },
+     {
+      "ar": "قَالَتْ مُنَى: «أَقْدَامُ قِطٍّ!» وَاتَّبَعَا الْآثَارَ مَعًا.",
+      "fr": "Mona dit : « Des pattes de chat ! » Et ils suivirent les traces ensemble.",
+      "g": {}
+     },
+     {
+      "ar": "كَانَتِ الْآثَارُ تَبْدَأُ مِنَ الْبُقْعَةِ وَتَذْهَبُ حَوْلَ الْخِزَانَةِ.",
+      "fr": "Les traces partaient de la tache et faisaient le tour de la vitrine.",
+      "g": {}
+     },
+     {
+      "ar": "ثُمَّ تَخْتَفِي خَلْفَهَا فِي الظِّلِّ.",
+      "fr": "Puis elles disparaissaient derrière elle, dans l'ombre.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "قَالَتْ مُنَى: «تَذَكَّرْتُ شَيْئًا! دَفْتَرُ لُورَا!»",
+      "fr": "Mona dit : « Je me souviens de quelque chose ! Le carnet de Laura ! »",
+      "g": {}
+     },
+     {
+      "ar": "«رَأَيْتُ فِيهِ رَسْمًا لِقِطٍّ يَنَامُ بِجَانِبِ الْخِزَانَةِ.»",
+      "fr": "« J'y ai vu le dessin d'un chat qui dort à côté de la vitrine. »",
+      "g": {}
+     },
+     {
+      "ar": "قَالَ كَرِيمٌ: «إِذَنْ سَنَذْهَبُ إِلَى لُورَا مَرَّةً أُخْرَى!»",
+      "fr": "Karim dit : « Alors nous irons voir Laura une autre fois ! »",
+      "g": {}
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,697 @@
+{
+  "id": "tx-b2-une-lettre-de-candidature",
+  "niveau": "B2",
+  "titre": "رِسَالَةُ طَلَبِ عَمَلٍ",
+  "titreFr": "Une lettre de candidature",
+  "phrases": [
+    {
+      "ar": "أَكْتُبُ إِلَيْكُمْ لِأَتَقَدَّمَ لِوَظِيفَةِ مُعَلِّمٍ لِلُّغَةِ الْعَرَبِيَّةِ فِي مَدْرَسَتِكُمُ الْمُحْتَرَمَةِ.",
+      "fr": "Je vous écris pour poser ma candidature au poste de professeur de langue arabe dans votre honorable école.",
+      "mots": [
+        {
+          "ar": "أَكْتُبُ",
+          "fr": "j'écris",
+          "role": "verbe",
+          "racine": "كتب",
+          "note": "inaccompli, 1re pers. (أَ)"
+        },
+        {
+          "ar": "إِلَيْكُمْ",
+          "fr": "à vous",
+          "role": "harf",
+          "racine": "",
+          "note": "إِلَى + ـكُمْ"
+        },
+        {
+          "ar": "لِأَتَقَدَّمَ",
+          "fr": "pour me présenter",
+          "role": "verbe",
+          "racine": "قدم",
+          "note": "forme V ; لِ de but + subjonctif"
+        },
+        {
+          "ar": "لِوَظِيفَةِ",
+          "fr": "à un poste de",
+          "role": "majrour",
+          "racine": "وظف",
+          "note": "génitif ; premier terme d'annexion"
+        },
+        {
+          "ar": "مُعَلِّمٍ",
+          "fr": "professeur",
+          "role": "moudaf-ilayh",
+          "racine": "علم",
+          "note": "participe actif de la forme II, génitif indéfini"
+        },
+        {
+          "ar": "لِلُّغَةِ",
+          "fr": "de la langue",
+          "role": "majrour",
+          "racine": "لغو",
+          "note": "لِ + ال → لِلـ"
+        },
+        {
+          "ar": "الْعَرَبِيَّةِ",
+          "fr": "arabe",
+          "role": "na3t",
+          "racine": "عرب",
+          "note": "génitif défini"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "مَدْرَسَتِكُمُ",
+          "fr": "votre école",
+          "role": "majrour",
+          "racine": "درس",
+          "note": "génitif ; ـكُمُ prend la damma devant l'alif de liaison"
+        },
+        {
+          "ar": "الْمُحْتَرَمَةِ",
+          "fr": "honorable",
+          "role": "na3t",
+          "racine": "حرم",
+          "note": "participe passif de la forme VIII, génitif"
+        }
+      ],
+      "remarque": "لِأَتَقَدَّمَ : لِ + subjonctif exprime le but ; مَدْرَسَتِكُمُ reçoit une damma devant l'alif de liaison de الْمُحْتَرَمَةِ."
+    },
+    {
+      "ar": "أَنَا خَرِّيجُ جَامِعَةٍ فِي الْآدَابِ وَأَمْلِكُ خِبْرَةً تَزِيدُ عَلَى خَمْسِ سَنَوَاتٍ فِي التَّدْرِيسِ.",
+      "fr": "Je suis diplômé en lettres et j'ai plus de cinq ans d'expérience dans l'enseignement.",
+      "mots": [
+        {
+          "ar": "أَنَا",
+          "fr": "je",
+          "role": "damir",
+          "racine": "",
+          "note": "pronom isolé, 1re pers."
+        },
+        {
+          "ar": "خَرِّيجُ",
+          "fr": "diplômé de",
+          "role": "khabar",
+          "racine": "خرج",
+          "note": "prédicat, nominatif ; schème فَعِّيلٌ"
+        },
+        {
+          "ar": "جَامِعَةٍ",
+          "fr": "université",
+          "role": "moudaf-ilayh",
+          "racine": "جمع",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "فِي",
+          "fr": "en",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْآدَابِ",
+          "fr": "lettres",
+          "role": "majrour",
+          "racine": "أدب",
+          "note": "génitif ; pluriel de أَدَبٌ"
+        },
+        {
+          "ar": "وَأَمْلِكُ",
+          "fr": "et je possède",
+          "role": "verbe",
+          "racine": "ملك",
+          "note": "inaccompli, 1re pers."
+        },
+        {
+          "ar": "خِبْرَةً",
+          "fr": "une expérience",
+          "role": "maf3oul",
+          "racine": "خبر",
+          "note": "accusatif indéfini"
+        },
+        {
+          "ar": "تَزِيدُ",
+          "fr": "qui dépasse",
+          "role": "na3t",
+          "racine": "زيد",
+          "note": "phrase épithète de خِبْرَةً"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "زَادَ عَلَى = dépasser"
+        },
+        {
+          "ar": "خَمْسِ",
+          "fr": "cinq",
+          "role": "majrour",
+          "racine": "خمس",
+          "note": "génitif ; premier terme d'annexion"
+        },
+        {
+          "ar": "سَنَوَاتٍ",
+          "fr": "ans",
+          "role": "moudaf-ilayh",
+          "racine": "سنو",
+          "note": "pluriel féminin sain, génitif"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "التَّدْرِيسِ",
+          "fr": "l'enseignement",
+          "role": "majrour",
+          "racine": "درس",
+          "note": "maṣdar de la forme II, génitif"
+        }
+      ],
+      "remarque": "تَزِيدُ عَلَى خَمْسِ سَنَوَاتٍ : « dépasse cinq ans » ; la phrase verbale décrit خِبْرَةً."
+    },
+    {
+      "ar": "دَرَّسْتُ الطُّلَّابَ فِي مَرْحَلَتَيْنِ مُخْتَلِفَتَيْنِ وَتَعَلَّمْتُ كَيْفَ أَجْعَلُ الدَّرْسَ مُمْتِعًا.",
+      "fr": "J'ai enseigné à des élèves de deux niveaux différents et appris à rendre le cours agréable.",
+      "mots": [
+        {
+          "ar": "دَرَّسْتُ",
+          "fr": "j'ai enseigné à",
+          "role": "verbe",
+          "racine": "درس",
+          "note": "forme II, 1re pers. (ـتُ)"
+        },
+        {
+          "ar": "الطُّلَّابَ",
+          "fr": "les élèves",
+          "role": "maf3oul",
+          "racine": "طلب",
+          "note": "accusatif"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "مَرْحَلَتَيْنِ",
+          "fr": "deux niveaux",
+          "role": "majrour",
+          "racine": "رحل",
+          "note": "duel génitif"
+        },
+        {
+          "ar": "مُخْتَلِفَتَيْنِ",
+          "fr": "différents",
+          "role": "na3t",
+          "racine": "خلف",
+          "note": "duel génitif, féminin"
+        },
+        {
+          "ar": "وَتَعَلَّمْتُ",
+          "fr": "et j'ai appris",
+          "role": "verbe",
+          "racine": "علم",
+          "note": "forme V"
+        },
+        {
+          "ar": "كَيْفَ",
+          "fr": "comment",
+          "role": "autre",
+          "racine": "",
+          "note": "mot interrogatif utilisé comme conjonction"
+        },
+        {
+          "ar": "أَجْعَلُ",
+          "fr": "je rends",
+          "role": "verbe",
+          "racine": "جعل",
+          "note": "inaccompli"
+        },
+        {
+          "ar": "الدَّرْسَ",
+          "fr": "le cours",
+          "role": "maf3oul",
+          "racine": "درس",
+          "note": "premier objet, accusatif"
+        },
+        {
+          "ar": "مُمْتِعًا",
+          "fr": "agréable",
+          "role": "maf3oul",
+          "racine": "متع",
+          "note": "second objet de جَعَلَ, accusatif"
+        }
+      ],
+      "remarque": "مَرْحَلَتَيْنِ مُخْتَلِفَتَيْنِ : duel au génitif (ـَيْنِ) et son adjectif au duel aussi."
+    },
+    {
+      "ar": "كَمَا أُجِيدُ اللُّغَتَيْنِ الْعَرَبِيَّةَ وَالْفَرَنْسِيَّةَ وَأَسْتَعْمِلُ الْوَسَائِلَ الْحَدِيثَةَ فِي الْفَصْلِ.",
+      "fr": "Je maîtrise aussi l'arabe et le français et j'utilise les moyens modernes en classe.",
+      "mots": [
+        {
+          "ar": "كَمَا",
+          "fr": "de même",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction : « de même que »"
+        },
+        {
+          "ar": "أُجِيدُ",
+          "fr": "je maîtrise",
+          "role": "verbe",
+          "racine": "جود",
+          "note": "forme IV"
+        },
+        {
+          "ar": "اللُّغَتَيْنِ",
+          "fr": "les deux langues",
+          "role": "maf3oul",
+          "racine": "لغو",
+          "note": "duel accusatif"
+        },
+        {
+          "ar": "الْعَرَبِيَّةَ",
+          "fr": "l'arabe",
+          "role": "na3t",
+          "racine": "عرب",
+          "note": "accusatif ; précise les langues"
+        },
+        {
+          "ar": "وَالْفَرَنْسِيَّةَ",
+          "fr": "et le français",
+          "role": "na3t",
+          "racine": "",
+          "note": "coordonné, accusatif"
+        },
+        {
+          "ar": "وَأَسْتَعْمِلُ",
+          "fr": "et j'utilise",
+          "role": "verbe",
+          "racine": "عمل",
+          "note": "forme X"
+        },
+        {
+          "ar": "الْوَسَائِلَ",
+          "fr": "les moyens",
+          "role": "maf3oul",
+          "racine": "وسل",
+          "note": "accusatif ; pluriel de وَسِيلَةٌ"
+        },
+        {
+          "ar": "الْحَدِيثَةَ",
+          "fr": "modernes",
+          "role": "na3t",
+          "racine": "حدث",
+          "note": "féminin singulier, accusatif"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْفَصْلِ",
+          "fr": "la classe",
+          "role": "majrour",
+          "racine": "فصل",
+          "note": "génitif"
+        }
+      ],
+      "remarque": "اللُّغَتَيْنِ : duel à l'accusatif (ـَيْنِ) ; الْعَرَبِيَّةَ وَالْفَرَنْسِيَّةَ en précisent les noms."
+    },
+    {
+      "ar": "وَأُؤْمِنُ بِأَنَّ الْمُعَلِّمَ الْجَيِّدَ يَبْنِي عَقْلَ الطَّالِبِ وَشَخْصِيَّتَهُ مَعًا.",
+      "fr": "Je crois qu'un bon professeur construit ensemble l'esprit et la personnalité de l'élève.",
+      "mots": [
+        {
+          "ar": "وَأُؤْمِنُ",
+          "fr": "et je crois",
+          "role": "verbe",
+          "racine": "أمن",
+          "note": "forme IV ; le deuxième hamza porte une damma"
+        },
+        {
+          "ar": "بِأَنَّ",
+          "fr": "en ce que",
+          "role": "harf",
+          "racine": "",
+          "note": "بِ + أَنَّ"
+        },
+        {
+          "ar": "الْمُعَلِّمَ",
+          "fr": "le professeur",
+          "role": "ism-inna",
+          "racine": "علم",
+          "note": "accusatif"
+        },
+        {
+          "ar": "الْجَيِّدَ",
+          "fr": "bon",
+          "role": "na3t",
+          "racine": "جود",
+          "note": "accusatif défini"
+        },
+        {
+          "ar": "يَبْنِي",
+          "fr": "construit",
+          "role": "khabar-inna",
+          "racine": "بني",
+          "note": "prédicat de أَنَّ"
+        },
+        {
+          "ar": "عَقْلَ",
+          "fr": "l'esprit de",
+          "role": "maf3oul",
+          "racine": "عقل",
+          "note": "accusatif"
+        },
+        {
+          "ar": "الطَّالِبِ",
+          "fr": "l'élève",
+          "role": "moudaf-ilayh",
+          "racine": "طلب",
+          "note": "génitif"
+        },
+        {
+          "ar": "وَشَخْصِيَّتَهُ",
+          "fr": "et sa personnalité",
+          "role": "maf3oul",
+          "racine": "شخص",
+          "note": "coordonné, accusatif"
+        },
+        {
+          "ar": "مَعًا",
+          "fr": "ensemble",
+          "role": "hal",
+          "racine": "معع",
+          "note": "complément d'état, accusatif"
+        }
+      ],
+      "remarque": "بِأَنَّ : أُؤْمِنُ se construit avec بِ, puis أَنَّ met son sujet à l'accusatif."
+    },
+    {
+      "ar": "يُسْعِدُنِي أَنْ أُسَاهِمَ فِي نَجَاحِ طُلَّابِكُمْ وَأَنْ أَتَعَاوَنَ مَعَ زُمَلَائِي بِإِخْلَاصٍ.",
+      "fr": "Cela me fait plaisir de contribuer à la réussite de vos élèves et de coopérer sincèrement avec mes collègues.",
+      "mots": [
+        {
+          "ar": "يُسْعِدُنِي",
+          "fr": "me rend heureux",
+          "role": "verbe",
+          "racine": "سعد",
+          "note": "forme IV ; ـنِي = moi"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction + subjonctif ; la proposition est le sujet"
+        },
+        {
+          "ar": "أُسَاهِمَ",
+          "fr": "contribuer",
+          "role": "verbe",
+          "racine": "سهم",
+          "note": "forme III, subjonctif"
+        },
+        {
+          "ar": "فِي",
+          "fr": "à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "نَجَاحِ",
+          "fr": "la réussite de",
+          "role": "majrour",
+          "racine": "نجح",
+          "note": "génitif ; premier terme d'annexion"
+        },
+        {
+          "ar": "طُلَّابِكُمْ",
+          "fr": "vos élèves",
+          "role": "moudaf-ilayh",
+          "racine": "طلب",
+          "note": "génitif ; ـكُمْ = votre"
+        },
+        {
+          "ar": "وَأَنْ",
+          "fr": "et de",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction + subjonctif"
+        },
+        {
+          "ar": "أَتَعَاوَنَ",
+          "fr": "coopérer",
+          "role": "verbe",
+          "racine": "عون",
+          "note": "forme VI, subjonctif"
+        },
+        {
+          "ar": "مَعَ",
+          "fr": "avec",
+          "role": "zarf",
+          "racine": "معع",
+          "note": "accusatif ; annexé au nom suivant"
+        },
+        {
+          "ar": "زُمَلَائِي",
+          "fr": "mes collègues",
+          "role": "moudaf-ilayh",
+          "racine": "زمل",
+          "note": "génitif ; ـِي = mes"
+        },
+        {
+          "ar": "بِإِخْلَاصٍ",
+          "fr": "avec sincérité",
+          "role": "majrour",
+          "racine": "خلص",
+          "note": "maṣdar de la forme IV, génitif"
+        }
+      ],
+      "remarque": "يُسْعِدُنِي أَنْ أُسَاهِمَ : le verbe après أَنْ est le sujet de يُسْعِدُ ; ـنِي = moi, objet."
+    },
+    {
+      "ar": "أَرْفَقْتُ بِهَذِهِ الرِّسَالَةِ سِيرَتِي الذَّاتِيَّةَ وَشَهَادَاتِي وَأَنَا مُسْتَعِدٌّ لِإِجْرَاءِ أَيِّ مُقَابَلَةٍ.",
+      "fr": "J'ai joint à cette lettre mon CV et mes diplômes, et je suis prêt à passer n'importe quel entretien.",
+      "mots": [
+        {
+          "ar": "أَرْفَقْتُ",
+          "fr": "j'ai joint",
+          "role": "verbe",
+          "racine": "رفق",
+          "note": "forme IV, 1re pers."
+        },
+        {
+          "ar": "بِهَذِهِ",
+          "fr": "à cette",
+          "role": "ism-ishara",
+          "racine": "",
+          "note": "بِ + هَذِهِ"
+        },
+        {
+          "ar": "الرِّسَالَةِ",
+          "fr": "lettre",
+          "role": "majrour",
+          "racine": "رسل",
+          "note": "génitif ; défini après هَذِهِ"
+        },
+        {
+          "ar": "سِيرَتِي",
+          "fr": "mon parcours",
+          "role": "maf3oul",
+          "racine": "سير",
+          "note": "accusatif ; ـِي = mon"
+        },
+        {
+          "ar": "الذَّاتِيَّةَ",
+          "fr": "personnel",
+          "role": "na3t",
+          "racine": "ذوت",
+          "note": "adjectif relatif, accusatif ; سِيرَةٌ ذَاتِيَّةٌ = CV"
+        },
+        {
+          "ar": "وَشَهَادَاتِي",
+          "fr": "et mes diplômes",
+          "role": "maf3oul",
+          "racine": "شهد",
+          "note": "coordonné, accusatif pluriel féminin sain"
+        },
+        {
+          "ar": "وَأَنَا",
+          "fr": "et je",
+          "role": "damir",
+          "racine": "",
+          "note": "pronom isolé, sujet"
+        },
+        {
+          "ar": "مُسْتَعِدٌّ",
+          "fr": "prêt",
+          "role": "khabar",
+          "racine": "عدد",
+          "note": "participe actif de la forme X, nominatif"
+        },
+        {
+          "ar": "لِإِجْرَاءِ",
+          "fr": "à passer",
+          "role": "majrour",
+          "racine": "جري",
+          "note": "maṣdar de la forme IV, génitif"
+        },
+        {
+          "ar": "أَيِّ",
+          "fr": "n'importe quel",
+          "role": "moudaf-ilayh",
+          "racine": "أيي",
+          "note": "génitif"
+        },
+        {
+          "ar": "مُقَابَلَةٍ",
+          "fr": "entretien",
+          "role": "moudaf-ilayh",
+          "racine": "قبل",
+          "note": "génitif indéfini"
+        }
+      ],
+      "remarque": "أَيِّ مُقَابَلَةٍ : أَيّ + nom indéfini = « n'importe quel » ; il reste annexé et suit le cas de sa fonction (génitif après لِإِجْرَاءِ)."
+    },
+    {
+      "ar": "وَأَشْكُرُكُمْ مُقَدَّمًا عَلَى وَقْتِكُمْ وَاهْتِمَامِكُمْ وَتَفَضَّلُوا بِقَبُولِ فَائِقِ الِاحْتِرَامِ.",
+      "fr": "Je vous remercie d'avance de votre temps et de votre attention, et veuillez agréer mes salutations distinguées.",
+      "mots": [
+        {
+          "ar": "وَأَشْكُرُكُمْ",
+          "fr": "et je vous remercie",
+          "role": "verbe",
+          "racine": "شكر",
+          "note": "inaccompli ; ـكُمْ = vous"
+        },
+        {
+          "ar": "مُقَدَّمًا",
+          "fr": "d'avance",
+          "role": "hal",
+          "racine": "قدم",
+          "note": "participe passif de la forme II, accusatif"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "pour",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "وَقْتِكُمْ",
+          "fr": "votre temps",
+          "role": "majrour",
+          "racine": "وقت",
+          "note": "génitif ; ـكُمْ = votre"
+        },
+        {
+          "ar": "وَاهْتِمَامِكُمْ",
+          "fr": "et votre attention",
+          "role": "majrour",
+          "racine": "همم",
+          "note": "maṣdar de la forme VIII, génitif"
+        },
+        {
+          "ar": "وَتَفَضَّلُوا",
+          "fr": "et veuillez",
+          "role": "verbe",
+          "racine": "فضل",
+          "note": "impératif de la forme V"
+        },
+        {
+          "ar": "بِقَبُولِ",
+          "fr": "agréer",
+          "role": "majrour",
+          "racine": "قبل",
+          "note": "بِ + maṣdar, génitif"
+        },
+        {
+          "ar": "فَائِقِ",
+          "fr": "les meilleures",
+          "role": "moudaf-ilayh",
+          "racine": "فوق",
+          "note": "participe actif, génitif"
+        },
+        {
+          "ar": "الِاحْتِرَامِ",
+          "fr": "du respect",
+          "role": "moudaf-ilayh",
+          "racine": "حرم",
+          "note": "maṣdar de la forme VIII, génitif"
+        }
+      ],
+      "remarque": "تَفَضَّلُوا بِقَبُولِ... : formule de politesse ; le verbe à l'impératif est suivi de بِ + maṣdar."
+    }
+  ],
+  "questions": [
+    {
+      "q": "لِأَيِّ وَظِيفَةٍ يَتَقَدَّمُ كَاتِبُ الرِّسَالَةِ؟",
+      "o": [
+        "وَظِيفَةِ مُعَلِّمِ اللُّغَةِ الْعَرَبِيَّةِ",
+        "وَظِيفَةِ طَبِيبٍ فِي الْمُسْتَشْفَى",
+        "وَظِيفَةِ مُهَنْدِسٍ فِي شَرِكَةٍ"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "Il pose sa candidature pour un poste de professeur de langue arabe."
+    },
+    {
+      "q": "كَمْ سَنَةً مِنَ الْخِبْرَةِ يَمْلِكُ؟",
+      "o": [
+        "أَكْثَرَ مِنْ خَمْسِ سَنَوَاتٍ",
+        "سَنَةً وَاحِدَةً",
+        "عَشْرَ سَنَوَاتٍ بِالضَّبْطِ"
+      ],
+      "i": "Regarde la deuxième phrase.",
+      "e": "Son expérience dépasse cinq ans (تَزِيدُ عَلَى خَمْسِ سَنَوَاتٍ)."
+    },
+    {
+      "q": "مَا اللُّغَاتُ الَّتِي يُجِيدُهَا؟",
+      "o": [
+        "الْعَرَبِيَّةُ وَالْفَرَنْسِيَّةُ",
+        "الْعَرَبِيَّةُ وَالْإِنْجِلِيزِيَّةُ",
+        "الْفَرَنْسِيَّةُ وَالْإِسْبَانِيَّةُ"
+      ],
+      "i": "Lis la quatrième phrase.",
+      "e": "Il maîtrise l'arabe et le français (اللُّغَتَيْنِ الْعَرَبِيَّةَ وَالْفَرَنْسِيَّةَ)."
+    },
+    {
+      "q": "مَاذَا أَرْفَقَ بِالرِّسَالَةِ؟",
+      "o": [
+        "سِيرَتَهُ الذَّاتِيَّةَ وَشَهَادَاتِهِ",
+        "صُوَرًا وَكُتُبًا",
+        "لَا شَيْءَ"
+      ],
+      "i": "Relis l'avant-dernière phrase.",
+      "e": "Il a joint son CV et ses diplômes."
+    },
+    {
+      "q": "بِمَاذَا يُؤْمِنُ الْكَاتِبُ؟",
+      "o": [
+        "أَنَّ الْمُعَلِّمَ الْجَيِّدَ يَبْنِي عَقْلَ الطَّالِبِ وَشَخْصِيَّتَهُ",
+        "أَنَّ الْمَالَ أَهَمُّ مِنَ الْعِلْمِ",
+        "أَنَّ الدَّرْسَ لَا يَحْتَاجُ إِلَى مُعَلِّمٍ"
+      ],
+      "i": "Regarde la cinquième phrase.",
+      "e": "Il croit qu'un bon professeur construit l'esprit et la personnalité de l'élève."
+    }
+  ]
+}

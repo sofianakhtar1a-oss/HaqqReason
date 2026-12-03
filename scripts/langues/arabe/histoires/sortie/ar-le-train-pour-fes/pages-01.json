@@ -1,0 +1,1680 @@
+{
+ "debut": 1,
+ "lexique": {},
+ "pages": [
+  {
+   "p": [
+    [
+     {
+      "ar": "فِي صَبَاحِ يَوْمِ سَبْتٍ جَمِيلٍ، وَصَلَتْ لِينَا إِلَى مَحَطَّةِ الرِّبَاطِ.",
+      "fr": "Un beau samedi matin, Lina arriva à la gare de Rabat.",
+      "g": {
+       "صباح": [
+        "un matin de",
+        "صَبَاحٌ",
+        "n",
+        "matin"
+       ],
+       "يوم": [
+        "un jour de",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "سبت": [
+        "samedi",
+        "سَبْتٌ",
+        "n",
+        "samedi"
+       ],
+       "جميل": [
+        "beau",
+        "جَمِيلٌ",
+        "a",
+        "beau"
+       ],
+       "وصلت": [
+        "arriva",
+        "وَصَلَ",
+        "v",
+        "arriver"
+       ],
+       "لينا": [
+        "Lina (prénom)",
+        "لِينَا",
+        "np"
+       ],
+       "محطة": [
+        "la gare de",
+        "مَحَطَّةٌ",
+        "n",
+        "gare"
+       ],
+       "الرباط": [
+        "Rabat",
+        "الرِّبَاطُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ الْجَوُّ لَطِيفًا، وَوَقَفَ النَّاسُ عَلَى الرَّصِيفِ يَنْتَظِرُونَ الْقِطَارَ.",
+      "fr": "Il faisait doux, et les gens se tenaient sur le quai en attendant le train.",
+      "g": {
+       "الجو": [
+        "le temps",
+        "جَوٌّ",
+        "n",
+        "air, temps"
+       ],
+       "لطيفا": [
+        "agréable",
+        "لَطِيفٌ",
+        "a",
+        "agréable"
+       ],
+       "ووقف": [
+        "et se tinrent",
+        "وَقَفَ",
+        "v",
+        "se tenir debout"
+       ],
+       "الناس": [
+        "les gens",
+        "نَاسٌ",
+        "n",
+        "gens"
+       ],
+       "الرصيف": [
+        "le quai",
+        "رَصِيفٌ",
+        "n",
+        "quai"
+       ],
+       "ينتظرون": [
+        "attendant",
+        "انْتَظَرَ",
+        "v",
+        "attendre"
+       ],
+       "القطار": [
+        "le train",
+        "قِطَارٌ",
+        "n",
+        "train"
+       ]
+      }
+     },
+     {
+      "ar": "عُمْرُ لِينَا ثَلَاثَ عَشْرَةَ سَنَةً، وَسَتُسَافِرُ وَحْدَهَا إِلَى فَاسَ.",
+      "fr": "Lina a treize ans, et elle voyagera seule jusqu'à Fès.",
+      "g": {
+       "عمر": [
+        "l'âge de",
+        "عُمْرٌ",
+        "n",
+        "âge"
+       ],
+       "لينا": [
+        "Lina (prénom)",
+        "لِينَا",
+        "np"
+       ],
+       "ثلاث": [
+        "treize (trois)",
+        "ثَلَاثَةٌ",
+        "n",
+        "trois"
+       ],
+       "عشرة": [
+        "treize (dix)",
+        "عَشْرَةٌ",
+        "n",
+        "dix"
+       ],
+       "سنة": [
+        "ans",
+        "سَنَةٌ",
+        "n",
+        "an, année"
+       ],
+       "وستسافر": [
+        "et elle voyagera",
+        "سَافَرَ",
+        "v",
+        "voyager"
+       ],
+       "وحدها": [
+        "seule",
+        "وَحْدٌ",
+        "n",
+        "seul"
+       ],
+       "فاس": [
+        "Fès",
+        "فَاسُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "سَتَقْضِي أُسْبُوعًا كَامِلًا عِنْدَ ابْنَةِ خَالَتِهَا سَلْمَى.",
+      "fr": "Elle passera une semaine entière chez sa cousine Salma.",
+      "g": {
+       "ستقضي": [
+        "elle passera",
+        "قَضَى",
+        "v",
+        "passer"
+       ],
+       "أسبوعا": [
+        "une semaine",
+        "أُسْبُوعٌ",
+        "n",
+        "semaine"
+       ],
+       "كاملا": [
+        "entière",
+        "كَامِلٌ",
+        "a",
+        "entier"
+       ],
+       "ابنة": [
+        "la fille de",
+        "ابْنَةٌ",
+        "n",
+        "fille"
+       ],
+       "خالتها": [
+        "sa tante maternelle",
+        "خَالَةٌ",
+        "n",
+        "tante maternelle"
+       ],
+       "سلمى": [
+        "Salma (prénom)",
+        "سَلْمَى",
+        "np"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "قَالَتِ الْأُمُّ: «خُذِي حَقِيبَتَكِ يَا لِينَا، وَلَا تَنْسَيْ تَذْكِرَتَكِ».",
+      "fr": "La mère dit : « Prends ton sac, Lina, et n'oublie pas ton billet. »",
+      "g": {
+       "قالت": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "الأم": [
+        "la mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "خذي": [
+        "prends",
+        "أَخَذَ",
+        "v",
+        "prendre"
+       ],
+       "حقيبتك": [
+        "ton sac",
+        "حَقِيبَةٌ",
+        "n",
+        "sac"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "ولا": [
+        "et ne… pas",
+        "لَا",
+        "x"
+       ],
+       "تنسي": [
+        "oublie",
+        "نَسِيَ",
+        "v",
+        "oublier"
+       ],
+       "تذكرتك": [
+        "ton billet",
+        "تَذْكِرَةٌ",
+        "n",
+        "billet"
+       ]
+      }
+     },
+     {
+      "ar": "ضَحِكَتْ لِينَا وَقَالَتْ: «لَنْ أَنْسَاهَا يَا أُمِّي».",
+      "fr": "Lina rit et dit : « Je ne l'oublierai pas, maman. »",
+      "g": {
+       "ضحكت": [
+        "rit",
+        "ضَحِكَ",
+        "v",
+        "rire"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "وقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "أنساها": [
+        "j'oublierai",
+        "نَسِيَ",
+        "v",
+        "oublier"
+       ],
+       "أمي": [
+        "maman",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَتْ حَقِيبَتُهَا زَرْقَاءَ، وَفِيهَا دَفْتَرٌ وَعُلْبَةُ حَلْوَى لِسَلْمَى.",
+      "fr": "Son sac était bleu, et il contenait un carnet et une boîte de pâtisseries pour Salma.",
+      "g": {
+       "حقيبتها": [
+        "son sac",
+        "حَقِيبَةٌ",
+        "n",
+        "sac"
+       ],
+       "زرقاء": [
+        "bleu",
+        "أَزْرَقُ",
+        "a",
+        "bleu"
+       ],
+       "وفيها": [
+        "et dedans (il y a)",
+        "فِي",
+        "r"
+       ],
+       "دفتر": [
+        "un carnet",
+        "دَفْتَرٌ",
+        "n",
+        "carnet"
+       ],
+       "وعلبة": [
+        "et une boîte de",
+        "عُلْبَةٌ",
+        "n",
+        "boîte"
+       ],
+       "حلوى": [
+        "pâtisseries",
+        "حَلْوَى",
+        "n",
+        "sucreries"
+       ],
+       "لسلمى": [
+        "pour Salma",
+        "سَلْمَى",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "عَانَقَتْهَا أُمُّهَا طَوِيلًا وَقَالَتْ: «كَلِّمِينِي مَسَاءً».",
+      "fr": "Sa mère la serra longuement dans ses bras et dit : « Appelle-moi ce soir. »",
+      "g": {
+       "عانقتها": [
+        "la serra dans ses bras",
+        "عَانَقَ",
+        "v",
+        "serrer dans les bras"
+       ],
+       "أمها": [
+        "sa mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "طويلا": [
+        "longuement",
+        "طَوِيلٌ",
+        "a",
+        "long"
+       ],
+       "وقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "كلميني": [
+        "parle-moi, appelle-moi",
+        "كَلَّمَ",
+        "v",
+        "parler à"
+       ],
+       "مساء": [
+        "le soir",
+        "مَسَاءٌ",
+        "n",
+        "soir"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ صَعِدَتْ لِينَا إِلَى الْقِطَارِ وَقَلْبُهَا يَدُقُّ بِسُرْعَةٍ.",
+      "fr": "Puis Lina monta dans le train, le cœur battant vite.",
+      "g": {
+       "صعدت": [
+        "monta",
+        "صَعِدَ",
+        "v",
+        "monter"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "القطار": [
+        "le train",
+        "قِطَارٌ",
+        "n",
+        "train"
+       ],
+       "وقلبها": [
+        "et son cœur",
+        "قَلْبٌ",
+        "n",
+        "cœur"
+       ],
+       "يدق": [
+        "battait",
+        "دَقَّ",
+        "v",
+        "battre, frapper"
+       ],
+       "بسرعة": [
+        "vite (avec rapidité)",
+        "سُرْعَةٌ",
+        "n",
+        "vitesse"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الْأَوَّلُ: فِي مَحَطَّةِ الرِّبَاطِ",
+   "titreFr": "Chapitre 1 : À la gare de Rabat"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "جَلَسَتْ لِينَا قُرْبَ النَّافِذَةِ وَوَضَعَتْ حَقِيبَتَهَا عَلَى الرَّفِّ فَوْقَ رَأْسِهَا.",
+      "fr": "Lina s'assit près de la fenêtre et posa son sac sur l'étagère au-dessus de sa tête.",
+      "g": {
+       "جلست": [
+        "s'assit",
+        "جَلَسَ",
+        "v",
+        "s'asseoir"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "قرب": [
+        "près de",
+        "قُرْبَ",
+        "r",
+        "près de"
+       ],
+       "النافذة": [
+        "la fenêtre",
+        "نَافِذَةٌ",
+        "n",
+        "fenêtre"
+       ],
+       "ووضعت": [
+        "et posa",
+        "وَضَعَ",
+        "v",
+        "poser"
+       ],
+       "حقيبتها": [
+        "son sac",
+        "حَقِيبَةٌ",
+        "n",
+        "sac"
+       ],
+       "الرف": [
+        "l'étagère",
+        "رَفٌّ",
+        "n",
+        "étagère"
+       ],
+       "رأسها": [
+        "sa tête",
+        "رَأْسٌ",
+        "n",
+        "tête"
+       ]
+      }
+     },
+     {
+      "ar": "تَحَرَّكَ الْقِطَارُ بِبُطْءٍ، ثُمَّ زَادَتْ سُرْعَتُهُ.",
+      "fr": "Le train démarra lentement, puis sa vitesse augmenta.",
+      "g": {
+       "تحرك": [
+        "démarra",
+        "تَحَرَّكَ",
+        "v",
+        "bouger"
+       ],
+       "القطار": [
+        "le train",
+        "قِطَارٌ",
+        "n",
+        "train"
+       ],
+       "ببطء": [
+        "lentement",
+        "بُطْءٌ",
+        "n",
+        "lenteur"
+       ],
+       "زادت": [
+        "augmenta",
+        "زَادَ",
+        "v",
+        "augmenter"
+       ],
+       "سرعته": [
+        "sa vitesse",
+        "سُرْعَةٌ",
+        "n",
+        "vitesse"
+       ]
+      }
+     },
+     {
+      "ar": "رَأَتْ مِنَ النَّافِذَةِ بُيُوتًا بَيْضَاءَ وَحُقُولًا خَضْرَاءَ وَأَشْجَارَ زَيْتُونٍ.",
+      "fr": "Par la fenêtre, elle vit des maisons blanches, des champs verts et des oliviers.",
+      "g": {
+       "رأت": [
+        "vit",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "النافذة": [
+        "la fenêtre",
+        "نَافِذَةٌ",
+        "n",
+        "fenêtre"
+       ],
+       "بيوتا": [
+        "des maisons",
+        "بَيْتٌ",
+        "n",
+        "maison"
+       ],
+       "بيضاء": [
+        "blanches",
+        "أَبْيَضُ",
+        "a",
+        "blanc"
+       ],
+       "وحقولا": [
+        "et des champs",
+        "حَقْلٌ",
+        "n",
+        "champ"
+       ],
+       "خضراء": [
+        "verts",
+        "أَخْضَرُ",
+        "a",
+        "vert"
+       ],
+       "وأشجار": [
+        "et des arbres de",
+        "شَجَرَةٌ",
+        "n",
+        "arbre"
+       ],
+       "زيتون": [
+        "olive",
+        "زَيْتُونٌ",
+        "n",
+        "olive, olivier"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "جَلَسَتْ أَمَامَهَا عَائِلَةٌ صَغِيرَةٌ: أَبٌ وَأُمٌّ وَرَضِيعٌ.",
+      "fr": "Une petite famille s'assit en face d'elle : un père, une mère et un bébé.",
+      "g": {
+       "جلست": [
+        "s'assit",
+        "جَلَسَ",
+        "v",
+        "s'asseoir"
+       ],
+       "أمامها": [
+        "devant elle",
+        "أَمَامَ",
+        "r",
+        "devant"
+       ],
+       "عائلة": [
+        "une famille",
+        "عَائِلَةٌ",
+        "n",
+        "famille"
+       ],
+       "صغيرة": [
+        "petite",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "أب": [
+        "un père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "وأم": [
+        "et une mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "ورضيع": [
+        "et un bébé",
+        "رَضِيعٌ",
+        "n",
+        "bébé"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ الرَّضِيعُ يَنْظُرُ إِلَى لِينَا وَيَضْحَكُ.",
+      "fr": "Le bébé regardait Lina et riait.",
+      "g": {
+       "الرضيع": [
+        "le bébé",
+        "رَضِيعٌ",
+        "n",
+        "bébé"
+       ],
+       "ينظر": [
+        "regardait",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "ويضحك": [
+        "et riait",
+        "ضَحِكَ",
+        "v",
+        "rire"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتِ الْأُمُّ: «هَذَا يُوسُفُ، عُمْرُهُ ثَمَانِيَةُ أَشْهُرٍ».",
+      "fr": "La mère dit : « Voici Youssef, il a huit mois. »",
+      "g": {
+       "قالت": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "الأم": [
+        "la mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "يوسف": [
+        "Youssef (prénom)",
+        "يُوسُفُ",
+        "np"
+       ],
+       "عمره": [
+        "son âge (il a)",
+        "عُمْرٌ",
+        "n",
+        "âge"
+       ],
+       "ثمانية": [
+        "huit",
+        "ثَمَانِيَةٌ",
+        "n",
+        "huit"
+       ],
+       "أشهر": [
+        "mois",
+        "شَهْرٌ",
+        "n",
+        "mois"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ جَاءَ الْمُرَاقِبُ وَقَالَ بِصَوْتٍ لَطِيفٍ: «تَذَاكِرُكُمْ مِنْ فَضْلِكُمْ».",
+      "fr": "Puis le contrôleur vint et dit d'une voix douce : « Vos billets, s'il vous plaît. »",
+      "g": {
+       "جاء": [
+        "vint",
+        "جَاءَ",
+        "v",
+        "venir"
+       ],
+       "المراقب": [
+        "le contrôleur",
+        "مُرَاقِبٌ",
+        "n",
+        "contrôleur"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "بصوت": [
+        "d'une voix",
+        "صَوْتٌ",
+        "n",
+        "voix"
+       ],
+       "لطيف": [
+        "douce",
+        "لَطِيفٌ",
+        "a",
+        "gentil"
+       ],
+       "تذاكركم": [
+        "vos billets",
+        "تَذْكِرَةٌ",
+        "n",
+        "billet"
+       ],
+       "فضلكم": [
+        "votre bonté (s'il vous plaît)",
+        "فَضْلٌ",
+        "n",
+        "faveur, bonté"
+       ]
+      }
+     },
+     {
+      "ar": "أَعْطَتْهُ لِينَا تَذْكِرَتَهَا، وَنَظَرَ إِلَيْهَا بِاهْتِمَامٍ.",
+      "fr": "Lina lui donna son billet, et il la regarda avec attention.",
+      "g": {
+       "أعطته": [
+        "lui donna",
+        "أَعْطَى",
+        "v",
+        "donner"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "تذكرتها": [
+        "son billet",
+        "تَذْكِرَةٌ",
+        "n",
+        "billet"
+       ],
+       "ونظر": [
+        "et regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "باهتمام": [
+        "avec attention",
+        "اهْتِمَامٌ",
+        "n",
+        "intérêt, attention"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ: «هَلْ تُسَافِرِينَ وَحْدَكِ؟ لَا تَخَافِي، سَأَكُونُ قَرِيبًا مِنْكِ».",
+      "fr": "Il dit : « Tu voyages seule ? N'aie pas peur, je serai près de toi. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "تسافرين": [
+        "voyages-tu",
+        "سَافَرَ",
+        "v",
+        "voyager"
+       ],
+       "وحدك": [
+        "seule",
+        "وَحْدٌ",
+        "n",
+        "seul"
+       ],
+       "تخافي": [
+        "aie peur (ne… pas)",
+        "خَافَ",
+        "v",
+        "avoir peur"
+       ],
+       "سأكون": [
+        "je serai",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "قريبا": [
+        "proche",
+        "قَرِيبٌ",
+        "a",
+        "proche"
+       ],
+       "منك": [
+        "de toi",
+        "مِنْ",
+        "r"
+       ]
+      }
+     },
+     {
+      "ar": "شَكَرَتْهُ لِينَا وَابْتَسَمَتْ لِأَنَّهَا أَحَسَّتْ بِالْأَمَانِ.",
+      "fr": "Lina le remercia et sourit, car elle se sentait en sécurité.",
+      "g": {
+       "شكرته": [
+        "le remercia",
+        "شَكَرَ",
+        "v",
+        "remercier"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "وابتسمت": [
+        "et sourit",
+        "ابْتَسَمَ",
+        "v",
+        "sourire"
+       ],
+       "لأنها": [
+        "parce qu'elle",
+        "لِأَنَّ",
+        "c"
+       ],
+       "أحست": [
+        "sentit",
+        "أَحَسَّ",
+        "v",
+        "sentir"
+       ],
+       "بالأمان": [
+        "la sécurité (de)",
+        "أَمَانٌ",
+        "n",
+        "sécurité"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الثَّانِي: فِي الْقِطَارِ",
+   "titreFr": "Chapitre 2 : Dans le train"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "كَانَ بِجَانِبِ لِينَا رَجُلٌ عَجُوزٌ يَلْبَسُ جَلَّابَةً بُنِّيَّةً.",
+      "fr": "À côté de Lina se trouvait un vieil homme en djellaba brune.",
+      "g": {
+       "بجانب": [
+        "à côté de",
+        "جَانِبٌ",
+        "n",
+        "côté"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "رجل": [
+        "un homme",
+        "رَجُلٌ",
+        "n",
+        "homme"
+       ],
+       "عجوز": [
+        "vieux",
+        "عَجُوزٌ",
+        "a",
+        "vieux"
+       ],
+       "يلبس": [
+        "portait",
+        "لَبِسَ",
+        "v",
+        "porter (un vêtement)"
+       ],
+       "جلابة": [
+        "une djellaba",
+        "جَلَّابَةٌ",
+        "n",
+        "djellaba"
+       ],
+       "بنية": [
+        "brune",
+        "بُنِّيٌّ",
+        "a",
+        "brun"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَتْ عَيْنَاهُ صَغِيرَتَيْنِ، وَلِحْيَتُهُ بَيْضَاءُ كَالثَّلْجِ.",
+      "fr": "Ses yeux étaient petits, et sa barbe blanche comme la neige.",
+      "g": {
+       "عيناه": [
+        "ses yeux",
+        "عَيْنٌ",
+        "n",
+        "œil"
+       ],
+       "صغيرتين": [
+        "petits",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "ولحيته": [
+        "et sa barbe",
+        "لِحْيَةٌ",
+        "n",
+        "barbe"
+       ],
+       "بيضاء": [
+        "blanche",
+        "أَبْيَضُ",
+        "a",
+        "blanc"
+       ],
+       "كالثلج": [
+        "comme la neige",
+        "ثَلْجٌ",
+        "n",
+        "neige"
+       ]
+      }
+     },
+     {
+      "ar": "سَأَلَهَا: «إِلَى أَيْنَ تَذْهَبِينَ يَا ابْنَتِي؟»",
+      "fr": "Il lui demanda : « Où vas-tu, ma fille ? »",
+      "g": {
+       "سألها": [
+        "lui demanda",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "تذهبين": [
+        "vas-tu",
+        "ذَهَبَ",
+        "v",
+        "aller"
+       ],
+       "ابنتي": [
+        "ma fille",
+        "ابْنَةٌ",
+        "n",
+        "fille"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتْ لِينَا: «إِلَى فَاسَ، سَأَزُورُ ابْنَةَ خَالَتِي سَلْمَى».",
+      "fr": "Lina dit : « À Fès, je rendrai visite à ma cousine Salma. »",
+      "g": {
+       "قالت": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "فاس": [
+        "Fès",
+        "فَاسُ",
+        "np"
+       ],
+       "سأزور": [
+        "je rendrai visite à",
+        "زَارَ",
+        "v",
+        "rendre visite"
+       ],
+       "ابنة": [
+        "la fille de",
+        "ابْنَةٌ",
+        "n",
+        "fille"
+       ],
+       "خالتي": [
+        "ma tante maternelle",
+        "خَالَةٌ",
+        "n",
+        "tante maternelle"
+       ],
+       "سلمى": [
+        "Salma (prénom)",
+        "سَلْمَى",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ الرَّجُلُ: «أَهْلًا بِكِ! أَنَا إِدْرِيسُ، وَأَنَا مِنْ فَاسَ».",
+      "fr": "L'homme dit : « Sois la bienvenue ! Je suis Idriss, et je viens de Fès. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "الرجل": [
+        "l'homme",
+        "رَجُلٌ",
+        "n",
+        "homme"
+       ],
+       "أهلا": [
+        "bienvenue",
+        "أَهْلًا",
+        "d",
+        "bienvenue"
+       ],
+       "بك": [
+        "pour toi",
+        "بِ",
+        "r"
+       ],
+       "إدريس": [
+        "Idriss (prénom)",
+        "إِدْرِيسُ",
+        "np"
+       ],
+       "وأنا": [
+        "et moi, je suis",
+        "أَنَا",
+        "p",
+        "moi"
+       ],
+       "فاس": [
+        "Fès",
+        "فَاسُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "وَأَضَافَ: «أَعْمَلُ فِي سُوقِ النَّحَّاسِينَ، وَأَصْنَعُ صَوَانِيَ مِنَ النُّحَاسِ».",
+      "fr": "Il ajouta : « Je travaille au souk des dinandiers, et je fabrique des plateaux en cuivre. »",
+      "g": {
+       "وأضاف": [
+        "et ajouta",
+        "أَضَافَ",
+        "v",
+        "ajouter"
+       ],
+       "أعمل": [
+        "je travaille",
+        "عَمِلَ",
+        "v",
+        "travailler"
+       ],
+       "سوق": [
+        "le souk de",
+        "سُوقٌ",
+        "n",
+        "marché"
+       ],
+       "النحاسين": [
+        "des dinandiers",
+        "نَحَّاسٌ",
+        "n",
+        "dinandier"
+       ],
+       "وأصنع": [
+        "et je fabrique",
+        "صَنَعَ",
+        "v",
+        "fabriquer"
+       ],
+       "صواني": [
+        "des plateaux",
+        "صِينِيَّةٌ",
+        "n",
+        "plateau"
+       ],
+       "النحاس": [
+        "le cuivre",
+        "نُحَاسٌ",
+        "n",
+        "cuivre"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ قَالَ: «فَاسُ مَدِينَةٌ قَدِيمَةٌ، وَأَنَا أَعْرِفُ حِكَايَاتٍ كَثِيرَةً عَنْهَا».",
+      "fr": "Puis il dit : « Fès est une ville ancienne, et je connais beaucoup d'histoires sur elle. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "فاس": [
+        "Fès",
+        "فَاسُ",
+        "np"
+       ],
+       "مدينة": [
+        "une ville",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ],
+       "قديمة": [
+        "ancienne",
+        "قَدِيمٌ",
+        "a",
+        "ancien"
+       ],
+       "وأنا": [
+        "et moi, je",
+        "أَنَا",
+        "p",
+        "moi"
+       ],
+       "أعرف": [
+        "connais",
+        "عَرَفَ",
+        "v",
+        "connaître"
+       ],
+       "حكايات": [
+        "des histoires",
+        "حِكَايَةٌ",
+        "n",
+        "histoire"
+       ],
+       "كثيرة": [
+        "nombreuses",
+        "كَثِيرٌ",
+        "a",
+        "nombreux"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتْ لِينَا: «هَلْ تَرْوِيهَا لِي؟ أَنَا أُحِبُّ الْحِكَايَاتِ».",
+      "fr": "Lina dit : « Vous me les racontez ? J'aime les histoires. »",
+      "g": {
+       "قالت": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "ترويها": [
+        "racontes-tu",
+        "رَوَى",
+        "v",
+        "raconter"
+       ],
+       "أحب": [
+        "j'aime",
+        "أَحَبَّ",
+        "v",
+        "aimer"
+       ],
+       "الحكايات": [
+        "les histoires",
+        "حِكَايَةٌ",
+        "n",
+        "histoire"
+       ]
+      }
+     },
+     {
+      "ar": "ضَحِكَ الرَّجُلُ وَقَالَ: «سَأَرْوِيهَا لَكِ، فَالطَّرِيقُ طَوِيلٌ».",
+      "fr": "L'homme rit et dit : « Je te les raconterai, car la route est longue. »",
+      "g": {
+       "ضحك": [
+        "rit",
+        "ضَحِكَ",
+        "v",
+        "rire"
+       ],
+       "الرجل": [
+        "l'homme",
+        "رَجُلٌ",
+        "n",
+        "homme"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "سأرويها": [
+        "je les raconterai",
+        "رَوَى",
+        "v",
+        "raconter"
+       ],
+       "فالطريق": [
+        "car la route",
+        "طَرِيقٌ",
+        "n",
+        "route"
+       ],
+       "طويل": [
+        "longue",
+        "طَوِيلٌ",
+        "a",
+        "long"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الثَّالِثُ: حِكَايَةُ فَاسَ",
+   "titreFr": "Chapitre 3 : L'histoire de Fès"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "بَدَأَ الْعَمُّ إِدْرِيسُ يَحْكِي: «بُنِيَتْ فَاسُ قَبْلَ أَكْثَرَ مِنْ أَلْفٍ وَمِئَتَيْ سَنَةٍ».",
+      "fr": "L'oncle Idriss commença à raconter : « Fès a été bâtie il y a plus de mille deux cents ans. »",
+      "g": {
+       "بدأ": [
+        "commença",
+        "بَدَأَ",
+        "v",
+        "commencer"
+       ],
+       "العم": [
+        "l'oncle (le vieil homme)",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "إدريس": [
+        "Idriss",
+        "إِدْرِيسُ",
+        "np"
+       ],
+       "يحكي": [
+        "à raconter",
+        "حَكَى",
+        "v",
+        "raconter"
+       ],
+       "بنيت": [
+        "fut bâtie",
+        "بَنَى",
+        "v",
+        "bâtir"
+       ],
+       "فاس": [
+        "Fès",
+        "فَاسُ",
+        "np"
+       ],
+       "أكثر": [
+        "plus",
+        "أَكْثَرُ",
+        "d",
+        "plus"
+       ],
+       "ألف": [
+        "mille",
+        "أَلْفٌ",
+        "n",
+        "mille"
+       ],
+       "ومئتي": [
+        "et deux cents",
+        "مِئَةٌ",
+        "n",
+        "cent"
+       ],
+       "سنة": [
+        "ans",
+        "سَنَةٌ",
+        "n",
+        "an, année"
+       ]
+      }
+     },
+     {
+      "ar": "«كَانَتْ فَاسُ صَغِيرَةً، ثُمَّ كَبِرَتْ وَصَارَتْ مَدِينَةَ الْعِلْمِ».",
+      "fr": "« Fès était petite, puis elle grandit et devint la ville du savoir. »",
+      "g": {
+       "فاس": [
+        "Fès",
+        "فَاسُ",
+        "np"
+       ],
+       "صغيرة": [
+        "petite",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "كبرت": [
+        "grandit",
+        "كَبِرَ",
+        "v",
+        "grandir"
+       ],
+       "وصارت": [
+        "et devint",
+        "صَارَ",
+        "v",
+        "devenir"
+       ],
+       "مدينة": [
+        "la ville de",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ],
+       "العلم": [
+        "le savoir",
+        "عِلْمٌ",
+        "n",
+        "science, savoir"
+       ]
+      }
+     },
+     {
+      "ar": "«جَاءَ إِلَيْهَا طُلَّابٌ وَعُلَمَاءُ مِنْ بِلَادٍ بَعِيدَةٍ».",
+      "fr": "« Des étudiants et des savants y vinrent de pays lointains. »",
+      "g": {
+       "جاء": [
+        "vinrent",
+        "جَاءَ",
+        "v",
+        "venir"
+       ],
+       "طلاب": [
+        "des étudiants",
+        "طَالِبٌ",
+        "n",
+        "étudiant"
+       ],
+       "وعلماء": [
+        "et des savants",
+        "عَالِمٌ",
+        "n",
+        "savant"
+       ],
+       "بلاد": [
+        "des pays",
+        "بَلَدٌ",
+        "n",
+        "pays"
+       ],
+       "بعيدة": [
+        "lointains",
+        "بَعِيدٌ",
+        "a",
+        "lointain"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "ثُمَّ سَأَلَ الْعَمُّ إِدْرِيسُ: «هَلْ سَمِعْتِ عَنْ فَاطِمَةَ الْفِهْرِيَّةِ؟»",
+      "fr": "Puis l'oncle Idriss demanda : « As-tu entendu parler de Fatima al-Fihriya ? »",
+      "g": {
+       "سأل": [
+        "demanda",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "العم": [
+        "l'oncle",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "إدريس": [
+        "Idriss",
+        "إِدْرِيسُ",
+        "np"
+       ],
+       "سمعت": [
+        "as-tu entendu",
+        "سَمِعَ",
+        "v",
+        "entendre"
+       ],
+       "فاطمة": [
+        "Fatima (prénom)",
+        "فَاطِمَةُ",
+        "np"
+       ],
+       "الفهرية": [
+        "al-Fihriya",
+        "الْفِهْرِيَّةُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتْ لِينَا: «لَا، لَمْ أَسْمَعْ بِهَا. مَنْ هِيَ؟»",
+      "fr": "Lina dit : « Non, je n'en ai jamais entendu parler. Qui est-ce ? »",
+      "g": {
+       "قالت": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "أسمع": [
+        "entendu (je n'ai pas)",
+        "سَمِعَ",
+        "v",
+        "entendre"
+       ],
+       "بها": [
+        "qui ?",
+        "مَنْ",
+        "p",
+        "qui"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ: «هِيَ امْرَأَةٌ ذَكِيَّةٌ وَكَرِيمَةٌ، وَكَانَ أَبُوهَا تَاجِرًا غَنِيًّا».",
+      "fr": "Il dit : « C'est une femme intelligente et généreuse, et son père était un riche commerçant. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "امرأة": [
+        "une femme",
+        "امْرَأَةٌ",
+        "n",
+        "femme"
+       ],
+       "ذكية": [
+        "intelligente",
+        "ذَكِيٌّ",
+        "a",
+        "intelligent"
+       ],
+       "وكريمة": [
+        "et généreuse",
+        "كَرِيمٌ",
+        "a",
+        "généreux"
+       ],
+       "وكان": [
+        "et était",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "أبوها": [
+        "son père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "تاجرا": [
+        "un commerçant",
+        "تَاجِرٌ",
+        "n",
+        "commerçant"
+       ],
+       "غنيا": [
+        "riche",
+        "غَنِيٌّ",
+        "a",
+        "riche"
+       ]
+      }
+     },
+     {
+      "ar": "«وَبَعْدَ مَوْتِ أَبِيهَا أَخَذَتْ مَالَهَا وَبَنَتْ مَسْجِدًا كَبِيرًا فِي فَاسَ».",
+      "fr": "« Après la mort de son père, elle prit son argent et bâtit une grande mosquée à Fès. »",
+      "g": {
+       "وبعد": [
+        "et après",
+        "بَعْدَ",
+        "r",
+        "après"
+       ],
+       "موت": [
+        "la mort de",
+        "مَوْتٌ",
+        "n",
+        "mort"
+       ],
+       "أبيها": [
+        "son père",
+        "أَبٌ",
+        "n",
+        "père"
+       ],
+       "أخذت": [
+        "prit",
+        "أَخَذَ",
+        "v",
+        "prendre"
+       ],
+       "مالها": [
+        "son argent",
+        "مَالٌ",
+        "n",
+        "argent"
+       ],
+       "وبنت": [
+        "et bâtit",
+        "بَنَى",
+        "v",
+        "bâtir"
+       ],
+       "مسجدا": [
+        "une mosquée",
+        "مَسْجِدٌ",
+        "n",
+        "mosquée"
+       ],
+       "كبيرا": [
+        "grande",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ],
+       "فاس": [
+        "Fès",
+        "فَاسُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "«وَاسْمُ هَذَا الْمَسْجِدِ جَامِعُ الْقَرَوِيِّينَ، وَفِيهِ جَامِعَةٌ قَدِيمَةٌ أَيْضًا».",
+      "fr": "« Cette mosquée s'appelle al-Qarawiyyīn, et elle abrite aussi une ancienne université. »",
+      "g": {
+       "واسم": [
+        "et le nom de",
+        "اسْمٌ",
+        "n",
+        "nom"
+       ],
+       "المسجد": [
+        "la mosquée",
+        "مَسْجِدٌ",
+        "n",
+        "mosquée"
+       ],
+       "جامع": [
+        "la grande mosquée de",
+        "جَامِعٌ",
+        "n",
+        "grande mosquée"
+       ],
+       "القرويين": [
+        "al-Qarawiyyīn",
+        "الْقَرَوِيُّونَ",
+        "np"
+       ],
+       "وفيه": [
+        "et en elle (il y a)",
+        "فِي",
+        "r"
+       ],
+       "جامعة": [
+        "une université",
+        "جَامِعَةٌ",
+        "n",
+        "université"
+       ],
+       "قديمة": [
+        "ancienne",
+        "قَدِيمٌ",
+        "a",
+        "ancien"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتْ لِينَا بِدَهْشَةٍ: «امْرَأَةٌ بَنَتْ جَامِعَةً قَبْلَ أَلْفِ سَنَةٍ!»",
+      "fr": "Lina dit avec étonnement : « Une femme a bâti une université il y a mille ans ! »",
+      "g": {
+       "قالت": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "لينا": [
+        "Lina",
+        "لِينَا",
+        "np"
+       ],
+       "بدهشة": [
+        "avec étonnement",
+        "دَهْشَةٌ",
+        "n",
+        "étonnement"
+       ],
+       "امرأة": [
+        "une femme",
+        "امْرَأَةٌ",
+        "n",
+        "femme"
+       ],
+       "بنت": [
+        "a bâti",
+        "بَنَى",
+        "v",
+        "bâtir"
+       ],
+       "جامعة": [
+        "une université",
+        "جَامِعَةٌ",
+        "n",
+        "université"
+       ],
+       "ألف": [
+        "mille",
+        "أَلْفٌ",
+        "n",
+        "mille"
+       ],
+       "سنة": [
+        "ans",
+        "سَنَةٌ",
+        "n",
+        "an, année"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الرَّابِعُ: امْرَأَةٌ بَنَتْ جَامِعَةً",
+   "titreFr": "Chapitre 4 : Une femme qui bâtit une université"
+  }
+ ]
+}

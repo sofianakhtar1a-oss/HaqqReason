@@ -1,0 +1,832 @@
+{
+ "ar-passif-faibles": [
+  {
+   "d": 1,
+   "q": "Quel verbe est le passif d'un verbe creux ?",
+   "o": [
+    "قِيلَ",
+    "قَالَ",
+    "يَقُولُ"
+   ],
+   "i": "Cherche la kasra sur la première lettre et le yā' long.",
+   "e": "قِيلَ est le passif de قَالَ."
+  },
+  {
+   "d": 1,
+   "q": "« Il est vendu » (inaccompli) se dit…",
+   "o": [
+    "يُبَاعُ",
+    "يَبِيعُ",
+    "بِيعَ"
+   ],
+   "i": "À l'inaccompli passif, un creux prend un alif long.",
+   "e": "يُبَاعُ : le passif de يَبِيعُ. بِيعَ est l'accompli."
+  },
+  {
+   "d": 1,
+   "q": "Le passif de رَدَّ (rendre) est…",
+   "o": [
+    "رُدَّ",
+    "رَدَّ",
+    "يَرُدُّ"
+   ],
+   "i": "Damma devant, et la chadda reste.",
+   "e": "رُدَّ : le passif du sourd رَدَّ."
+  },
+  {
+   "d": 1,
+   "q": "Écris le passif de زَارَ : « il a été visité ».",
+   "r": [
+    "زِيرَ",
+    "زير"
+   ],
+   "i": "Verbe creux : kasra, puis un yā' long.",
+   "e": "زِيرَ : زَارَ devient زِيرَ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe qui est au passif.",
+   "p": "فَتَحَ الْبَائِعُ الْمَتْجَرَ ثُمَّ *بِيعَ الْخُبْزُ.",
+   "i": "Cherche la kasra et le yā' long.",
+   "e": "بِيعَ : passif de بَاعَ ; فَتَحَ est à l'actif."
+  },
+  {
+   "d": 2,
+   "q": "« La marchandise a été rendue » se dit…",
+   "o": [
+    "رُدَّتِ الْبِضَاعَةُ",
+    "رَدَّتِ الْبِضَاعَةُ",
+    "رُدَّتِ الْبِضَاعَةَ"
+   ],
+   "i": "Le verbe est au passif et féminin ; ce qui subit est au nominatif.",
+   "e": "رُدَّتِ الْبِضَاعَةُ : passif féminin, sujet au nominatif."
+  },
+  {
+   "d": 2,
+   "q": "« Le directeur a été choisi » : ___ الْمُدِيرُ.",
+   "o": [
+    "اُخْتِيرَ",
+    "اِخْتَارَ",
+    "اِخْتِيرَ"
+   ],
+   "i": "Au passif, l'alif de liaison prend une damma.",
+   "e": "اُخْتِيرَ : damma sur l'alif de liaison. اِخْتَارَ est l'actif."
+  },
+  {
+   "d": 2,
+   "q": "Écris le passif de أَقَامَ : « il a été organisé ».",
+   "r": [
+    "أُقِيمَ",
+    "أقيم",
+    "اقيم",
+    "إقيم"
+   ],
+   "i": "Forme IV creuse : un yā' long remplace l'alif.",
+   "e": "أُقِيمَ : damma sur le hamza, kasra, yā' long."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « La voiture a été vendue hier. »",
+   "m": [
+    "بِيعَتِ",
+    "السَّيَّارَةُ",
+    "أَمْسِ"
+   ],
+   "fin": ".",
+   "alt": [
+    [
+     "أَمْسِ",
+     "بِيعَتِ",
+     "السَّيَّارَةُ"
+    ]
+   ],
+   "i": "Le verbe d'abord, puis ce qui subit, puis le moment.",
+   "e": "بِيعَتِ السَّيَّارَةُ أَمْسِ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "بُيِعَ الْبَيْتُ أَمْسِ.",
+   "r": [
+    "بِيعَ الْبَيْتُ أَمْسِ",
+    "بيع البيت أمس"
+   ],
+   "i": "Le verbe creux n'a qu'un yā', long, après le bā'.",
+   "e": "بِيعَ : kasra et yā' long, sans second yā'."
+  },
+  {
+   "d": 3,
+   "q": "Pourquoi écrit-on يُدْعَى avec une alif maqṣūra (ى) ?",
+   "o": [
+    "Parce que le verbe est défectueux (يَدْعُو)",
+    "Parce que le sujet est féminin",
+    "Parce que le verbe est au duel"
+   ],
+   "i": "Regarde la dernière lettre du verbe actif يَدْعُو.",
+   "e": "Le défectueux passif finit par une alif maqṣūra à l'inaccompli."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase dit « Le musée a été visité hier » ?",
+   "o": [
+    "زِيرَ الْمَتْحَفُ أَمْسِ",
+    "زُيِرَ الْمَتْحَفُ أَمْسِ",
+    "زَارَ الْمَتْحَفُ أَمْسِ"
+   ],
+   "i": "Verbe creux au passif : kasra, yā' long.",
+   "e": "زِيرَ الْمَتْحَفُ : passif d'un creux."
+  },
+  {
+   "d": 3,
+   "q": "Écris le passif de يَدْعُو : « il est invité ».",
+   "r": [
+    "يُدْعَى",
+    "يدعى",
+    "يدعي"
+   ],
+   "i": "Défectueux passif : la dernière lettre change.",
+   "e": "يُدْعَى : damma, fatha avant la fin, alif maqṣūra."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « Le directeur a été invité à la fête. »",
+   "m": [
+    "دُعِيَ",
+    "الْمُدِيرُ",
+    "إِلَى",
+    "الْحَفْلِ"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, puis le complément avec إِلَى.",
+   "e": "دُعِيَ الْمُدِيرُ إِلَى الْحَفْلِ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "يُدْعَا الطُّلَّابُ إِلَى الْقَاعَةِ.",
+   "r": [
+    "يُدْعَى الطُّلَّابُ إِلَى الْقَاعَةِ",
+    "يدعى الطلاب إلى القاعة",
+    "يدعي الطلاب إلى القاعة"
+   ],
+   "i": "Regarde la dernière lettre du verbe.",
+   "e": "يُدْعَى : alif maqṣūra, pas un alif ordinaire."
+  }
+ ],
+ "ar-noms-lieu-instrument": [
+  {
+   "d": 1,
+   "q": "Quel mot désigne un lieu ?",
+   "o": [
+    "مَكْتَبٌ",
+    "مِفْتَاحٌ",
+    "مِكْنَسَةٌ"
+   ],
+   "i": "Un lieu commence par un mīm avec fatha.",
+   "e": "مَكْتَبٌ : le lieu où l'on écrit."
+  },
+  {
+   "d": 1,
+   "q": "Quel mot désigne un outil ?",
+   "o": [
+    "مِبْرَدٌ",
+    "مَدْخَلٌ",
+    "مَوْعِدٌ"
+   ],
+   "i": "Un outil commence par un mīm avec kasra.",
+   "e": "مِبْرَدٌ : une lime, de بَرَدَ."
+  },
+  {
+   "d": 1,
+   "q": "Le nom de lieu de لَعِبَ يَلْعَبُ est…",
+   "o": [
+    "مَلْعَبٌ",
+    "مِلْعَبٌ",
+    "مَلْعِبٌ"
+   ],
+   "i": "L'inaccompli est en fatha : moule مَفْعَلٌ.",
+   "e": "مَلْعَبٌ : le terrain de jeu."
+  },
+  {
+   "d": 1,
+   "q": "Écris le lieu où l'on cuisine (de طَبَخَ) : « la cuisine ».",
+   "r": [
+    "مَطْبَخٌ",
+    "مطبخ"
+   ],
+   "i": "Mīm + racine ط ب خ.",
+   "e": "مَطْبَخٌ : moule مَفْعَلٌ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le nom de lieu.",
+   "p": "فَتَحَ الْمُعَلِّمُ الْبَابَ بِالْمِفْتَاحِ ثُمَّ دَخَلَ *الْمَكْتَبَ.",
+   "i": "Cherche le mot qui commence par مَ.",
+   "e": "الْمَكْتَبَ : le lieu ; الْمِفْتَاحِ est l'outil."
+  },
+  {
+   "d": 2,
+   "q": "« Le rendez-vous » (le moment promis, de وَعَدَ) se dit…",
+   "o": [
+    "مَوْعِدٌ",
+    "مَوْعَدٌ",
+    "مِوْعَدٌ"
+   ],
+   "i": "Verbe assimilé : وَعَدَ يَعِدُ, avec une kasra.",
+   "e": "مَوْعِدٌ : le wāw revient, avec la kasra de يَعِدُ."
+  },
+  {
+   "d": 2,
+   "q": "« Une machine à laver » se dit…",
+   "o": [
+    "غَسَّالَةٌ",
+    "مَغْسَلٌ",
+    "غَاسِلٌ"
+   ],
+   "i": "Le moule des appareils : فَعَّالَةٌ.",
+   "e": "غَسَّالَةٌ : l'appareil. مَغْسَلٌ est le lieu où l'on lave."
+  },
+  {
+   "d": 2,
+   "q": "Écris le nom d'instrument de طَرَقَ : « un marteau ».",
+   "r": [
+    "مِطْرَقَةٌ",
+    "مطرقة"
+   ],
+   "i": "Le moule est مِفْعَلَةٌ.",
+   "e": "مِطْرَقَةٌ : le marteau."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « J'ai ouvert la porte avec la clé. »",
+   "m": [
+    "فَتَحْتُ",
+    "الْبَابَ",
+    "بِالْمِفْتَاحِ"
+   ],
+   "fin": ".",
+   "i": "Le verbe, son complément, puis l'outil.",
+   "e": "فَتَحْتُ الْبَابَ بِالْمِفْتَاحِ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "الْمِكْنَسَةُ فِي الْمَطْبَاخِ.",
+   "r": [
+    "الْمِكْنَسَةُ فِي الْمَطْبَخِ",
+    "المكنسة في المطبخ"
+   ],
+   "i": "Un mot du lieu a une lettre de trop.",
+   "e": "الْمَطْبَخِ : moule مَفْعَلٌ, sans alif."
+  },
+  {
+   "d": 3,
+   "q": "Le pluriel de مِفْتَاحٌ est…",
+   "o": [
+    "مَفَاتِيحُ",
+    "مُفْتَاحَاتٌ",
+    "مِفْتَاحُونَ"
+   ],
+   "i": "Le pluriel de مِفْعَالٌ suit le moule مَفَاعِيلُ.",
+   "e": "مَفَاتِيحُ : les clés."
+  },
+  {
+   "d": 3,
+   "q": "Lequel s'écrit sur le moule فَعَّالَةٌ ?",
+   "o": [
+    "ثَلَّاجَةٌ",
+    "مِكْنَسَةٌ",
+    "مَكْتَبٌ"
+   ],
+   "i": "Cherche la chadda sur la deuxième lettre.",
+   "e": "ثَلَّاجَةٌ : فَعَّالَةٌ."
+  },
+  {
+   "d": 3,
+   "q": "Écris le nom de lieu de وَقَفَ يَقِفُ : « l'arrêt (de bus) ».",
+   "r": [
+    "مَوْقِفٌ",
+    "موقف"
+   ],
+   "i": "Verbe assimilé : le wāw revient, avec la kasra de يَقِفُ.",
+   "e": "مَوْقِفٌ : le lieu où l'on s'arrête."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « Le bureau du directeur est au deuxième étage. »",
+   "m": [
+    "مَكْتَبُ",
+    "الْمُدِيرِ",
+    "فِي",
+    "الطَّابِقِ",
+    "الثَّانِي"
+   ],
+   "fin": ".",
+   "i": "Le nom de lieu d'abord, son complément ensuite.",
+   "e": "مَكْتَبُ الْمُدِيرِ فِي الطَّابِقِ الثَّانِي."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "فَتَحَ الْوَلَدُ الْبَابَ بِمِفْتَاحَةٍ.",
+   "r": [
+    "فَتَحَ الْوَلَدُ الْبَابَ بِمِفْتَاحٍ",
+    "فتح الولد الباب بمفتاح"
+   ],
+   "i": "Un mot a une lettre de trop.",
+   "e": "مِفْتَاحٌ : sans tā' marbūṭa."
+  }
+ ],
+ "ar-adjectif-assimile": [
+  {
+   "d": 1,
+   "q": "Le mot كَرِيمٌ est…",
+   "o": [
+    "un adjectif assimilé : une qualité durable",
+    "un participe actif",
+    "un verbe"
+   ],
+   "i": "C'est un portrait, pas une action.",
+   "e": "كَرِيمٌ : moule فَعِيلٌ, une qualité installée."
+  },
+  {
+   "d": 1,
+   "q": "« Le ciel est bleu » : السَّمَاءُ ___.",
+   "o": [
+    "زَرْقَاءُ",
+    "أَزْرَقُ",
+    "زُرْقَةٌ"
+   ],
+   "i": "Le mot السَّمَاءُ est féminin.",
+   "e": "Féminin des couleurs : فَعْلَاءُ."
+  },
+  {
+   "d": 1,
+   "q": "« Le garçon a faim » : الْوَلَدُ ___.",
+   "o": [
+    "جَوْعَانُ",
+    "جَوْعَى",
+    "جَوْعَاءُ"
+   ],
+   "i": "Moule masculin de la faim : فَعْلَانُ.",
+   "e": "جَوْعَانُ ; جَوْعَى est le féminin."
+  },
+  {
+   "d": 1,
+   "q": "Écris le féminin de أَبْيَضُ : « blanche ».",
+   "r": [
+    "بَيْضَاءُ",
+    "بيضاء"
+   ],
+   "i": "Moule فَعْلَاءُ, racine ب ي ض.",
+   "e": "بَيْضَاءُ : le féminin de أَبْيَضُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche l'adjectif de couleur.",
+   "p": "اِشْتَرَتْ أُمِّي ثَوْبًا *أَخْضَرَ وَحِذَاءً جَدِيدًا.",
+   "i": "Cherche le moule أَفْعَلُ.",
+   "e": "أَخْضَرَ : vert. جَدِيدًا n'est pas une couleur."
+  },
+  {
+   "d": 2,
+   "q": "« Une voiture rouge » : سَيَّارَةٌ ___.",
+   "o": [
+    "حَمْرَاءُ",
+    "أَحْمَرُ",
+    "حُمْرٌ"
+   ],
+   "i": "Une voiture est féminine.",
+   "e": "حَمْرَاءُ : féminin de أَحْمَرُ. حُمْرٌ est un pluriel."
+  },
+  {
+   "d": 2,
+   "q": "Le féminin de غَضْبَانُ (en colère) est…",
+   "o": [
+    "غَضْبَى",
+    "غَضْبَاءُ",
+    "غَاضِبَانِ"
+   ],
+   "i": "Le féminin de فَعْلَانُ est فَعْلَى.",
+   "e": "غَضْبَى : féminin de غَضْبَانُ."
+  },
+  {
+   "d": 2,
+   "q": "Écris « très généreux », sur le moule مِفْعَالٌ de أَعْطَى.",
+   "r": [
+    "مِعْطَاءٌ",
+    "معطاء"
+   ],
+   "i": "مِ + racine ع ط و, alif long, hamza final.",
+   "e": "مِعْطَاءٌ : qui donne beaucoup."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « Notre voisin est patient et reconnaissant. »",
+   "m": [
+    "جَارُنَا",
+    "صَبُورٌ",
+    "وَشَكُورٌ"
+   ],
+   "fin": ".",
+   "i": "Le sujet d'abord, puis les deux adjectifs.",
+   "e": "جَارُنَا صَبُورٌ وَشَكُورٌ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "الْوَرْدَةُ أَحْمَرُ فِي الْحَدِيقَةِ.",
+   "r": [
+    "الْوَرْدَةُ حَمْرَاءُ فِي الْحَدِيقَةِ",
+    "الوردة حمراء في الحديقة"
+   ],
+   "i": "La rose est féminine : la couleur doit l'être aussi.",
+   "e": "حَمْرَاءُ : le féminin de أَحْمَرُ."
+  },
+  {
+   "d": 3,
+   "q": "Pourquoi écrit-on الْعَلَمُ أَحْمَرُ sans tanwîn ?",
+   "o": [
+    "Parce que أَحْمَرُ est diptote (مَمْنُوعٌ مِنَ الصَّرْفِ)",
+    "Parce qu'il est au pluriel",
+    "Parce qu'il est défini"
+   ],
+   "i": "Les moules أَفْعَلُ et فَعْلَانُ n'ont pas de tanwîn.",
+   "e": "Un diptote n'a jamais de tanwîn."
+  },
+  {
+   "d": 3,
+   "q": "Lequel dit un défaut du corps ?",
+   "o": [
+    "أَعْرَجُ (boiteux)",
+    "كَرِيمٌ",
+    "عَطْشَانُ"
+   ],
+   "i": "Couleurs et défauts partagent le même moule.",
+   "e": "أَعْرَجُ : moule أَفْعَلُ, comme أَحْمَرُ."
+  },
+  {
+   "d": 3,
+   "q": "Écris « boulanger » (celui qui fait du pain : خَبَزَ), moule فَعَّالٌ.",
+   "r": [
+    "خَبَّازٌ",
+    "خباز"
+   ],
+   "i": "Les métiers ont le moule des intensifs.",
+   "e": "خَبَّازٌ : celui qui fait du pain, beaucoup et toujours."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « L'enfant a soif depuis le matin. »",
+   "m": [
+    "الطِّفْلُ",
+    "عَطْشَانُ",
+    "مُنْذُ",
+    "الصَّبَاحِ"
+   ],
+   "fin": ".",
+   "i": "Le sujet, l'adjectif, puis la durée.",
+   "e": "الطِّفْلُ عَطْشَانُ مُنْذُ الصَّبَاحِ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "الْبِنْتُ جَوْعَانُ مُنْذُ الصَّبَاحِ.",
+   "r": [
+    "الْبِنْتُ جَوْعَى مُنْذُ الصَّبَاحِ",
+    "البنت جوعى منذ الصباح"
+   ],
+   "i": "La fille est féminine.",
+   "e": "جَوْعَى : féminin de جَوْعَانُ."
+  }
+ ],
+ "ar-masdar-mimi": [
+  {
+   "d": 1,
+   "q": "Quel mot est le nom d'une seule fois ?",
+   "o": [
+    "ضَرْبَةٌ",
+    "ضَرْبٌ",
+    "مَضْرِبٌ"
+   ],
+   "i": "Le moule est فَعْلَةٌ.",
+   "e": "ضَرْبَةٌ : un coup."
+  },
+  {
+   "d": 1,
+   "q": "Que dit le moule فِعْلَةٌ (comme جِلْسَةٌ) ?",
+   "o": [
+    "La manière de faire l'action",
+    "Le lieu de l'action",
+    "Un outil"
+   ],
+   "i": "Regarde la kasra.",
+   "e": "فِعْلَةٌ : le nom de manière."
+  },
+  {
+   "d": 1,
+   "q": "Le suffixe ـِيَّةٌ sert à fabriquer…",
+   "o": [
+    "un nom d'idée abstraite",
+    "un nom de lieu",
+    "un diminutif"
+   ],
+   "i": "Pense à إِنْسَانِيَّةٌ.",
+   "e": "ـِيَّةٌ : l'idée abstraite, comme « -ité » en français."
+  },
+  {
+   "d": 1,
+   "q": "Écris le nom d'une fois de نَظَرَ : « un regard ».",
+   "r": [
+    "نَظْرَةٌ",
+    "نظرة"
+   ],
+   "i": "Le moule est فَعْلَةٌ.",
+   "e": "نَظْرَةٌ : un regard."
+  },
+  {
+   "d": 1,
+   "q": "Touche le nom d'une fois.",
+   "p": "رَمَى الصَّيَّادُ حَجَرًا ثُمَّ نَظَرَ *نَظْرَةً سَرِيعَةً.",
+   "i": "Cherche la fatha, puis le soukoun, puis le tā' marbūṭa.",
+   "e": "نَظْرَةً : un seul regard."
+  },
+  {
+   "d": 2,
+   "q": "Le maṣdar mīmī de رَجَعَ (inaccompli يَرْجِعُ) est…",
+   "o": [
+    "مَرْجِعٌ",
+    "مِرْجِعٌ",
+    "مَرْجُوعٌ"
+   ],
+   "i": "Mīm avec fatha, puis la voyelle de l'inaccompli.",
+   "e": "مَرْجِعٌ ; مَرْجُوعٌ est un participe."
+  },
+  {
+   "d": 2,
+   "q": "Quelle phrase utilise un nom de manière ?",
+   "o": [
+    "مَشَى الشَّيْخُ مِشْيَةَ الْوَقُورِ",
+    "مَشَى الشَّيْخُ مَشْيَةً وَاحِدَةً",
+    "مَشَى الشَّيْخُ مَمْشَى الْوَقُورِ"
+   ],
+   "i": "« À la manière de » demande une kasra.",
+   "e": "مِشْيَةَ الْوَقُورِ : à la manière d'un homme digne."
+  },
+  {
+   "d": 2,
+   "q": "Écris « la liberté » (à partir de حُرٌّ).",
+   "r": [
+    "حُرِّيَّةٌ",
+    "حرية"
+   ],
+   "i": "Le nom + le suffixe ـِيَّةٌ.",
+   "e": "حُرِّيَّةٌ : l'état d'être libre."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « Le médecin a eu un petit sourire. »",
+   "m": [
+    "اِبْتَسَمَ",
+    "الطَّبِيبُ",
+    "اِبْتِسَامَةً",
+    "صَغِيرَةً"
+   ],
+   "fin": ".",
+   "i": "Le verbe, le sujet, puis le nom d'une fois et son adjectif.",
+   "e": "اِبْتَسَمَ الطَّبِيبُ اِبْتِسَامَةً صَغِيرَةً."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "الْحُرِّيُّ نِعْمَةٌ.",
+   "r": [
+    "الْحُرِّيَّةُ نِعْمَةٌ",
+    "الحرية نعمة"
+   ],
+   "i": "Le nom abstrait finit par un suffixe de quatre signes.",
+   "e": "الْحُرِّيَّةُ : حُرٌّ + ـِيَّةٌ."
+  },
+  {
+   "d": 3,
+   "q": "Quelle est la différence entre جَلْسَةٌ et جِلْسَةٌ ?",
+   "o": [
+    "Fatha : une fois ; kasra : la manière",
+    "Fatha : la manière ; kasra : une fois",
+    "Aucune : c'est le même mot"
+   ],
+   "i": "Une voyelle suffit à les séparer.",
+   "e": "جَلْسَةٌ : une séance ; جِلْسَةٌ : la posture."
+  },
+  {
+   "d": 3,
+   "q": "Quel mot est un maṣdar industriel ?",
+   "o": [
+    "وَطَنِيَّةٌ",
+    "وَطَنٌ",
+    "مَوْطِنٌ"
+   ],
+   "i": "Cherche le suffixe.",
+   "e": "وَطَنِيَّةٌ : le patriotisme, de وَطَنٌ."
+  },
+  {
+   "d": 3,
+   "q": "Écris le nom de manière de مَشَى : « la démarche ».",
+   "r": [
+    "مِشْيَةٌ",
+    "مشية"
+   ],
+   "i": "Le moule est فِعْلَةٌ.",
+   "e": "مِشْيَةٌ : la façon de marcher."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « Chaque étudiant a une porte d'entrée vers le savoir. »",
+   "m": [
+    "لِكُلِّ",
+    "طَالِبٍ",
+    "مَدْخَلٌ",
+    "إِلَى",
+    "الْعِلْمِ"
+   ],
+   "fin": ".",
+   "i": "Le complément avec لِـ d'abord.",
+   "e": "لِكُلِّ طَالِبٍ مَدْخَلٌ إِلَى الْعِلْمِ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "نَظَرَ الطِّفْلُ نَظْرَاةً وَاحِدَةً.",
+   "r": [
+    "نَظَرَ الطِّفْلُ نَظْرَةً وَاحِدَةً",
+    "نظر الطفل نظرة واحدة"
+   ],
+   "i": "Un mot a une lettre de trop.",
+   "e": "نَظْرَةً : sans alif."
+  }
+ ],
+ "ar-quadriliteres": [
+  {
+   "d": 1,
+   "q": "Combien de consonnes radicales a زَلْزَلَ ?",
+   "o": [
+    "Quatre",
+    "Trois",
+    "Deux"
+   ],
+   "i": "Compte : ز ل ز ل.",
+   "e": "زَلْزَلَ : quatre consonnes."
+  },
+  {
+   "d": 1,
+   "q": "Lequel de ces verbes est quadrilitère ?",
+   "o": [
+    "دَحْرَجَ",
+    "جَلَسَ",
+    "قَرَأَ"
+   ],
+   "i": "Il lui faut quatre consonnes.",
+   "e": "دَحْرَجَ : د ح ر ج."
+  },
+  {
+   "d": 1,
+   "q": "Le nom d'action de تَرْجَمَ est…",
+   "o": [
+    "تَرْجَمَةٌ",
+    "تَرْجِيمٌ",
+    "مُتَرْجِمٌ"
+   ],
+   "i": "Le moule est فَعْلَلَةٌ.",
+   "e": "تَرْجَمَةٌ : la traduction."
+  },
+  {
+   "d": 1,
+   "q": "Écris l'inaccompli de زَلْزَلَ : « il secoue ».",
+   "r": [
+    "يُزَلْزِلُ",
+    "يزلزل"
+   ],
+   "i": "Damma sur le préfixe, kasra avant la dernière lettre.",
+   "e": "يُزَلْزِلُ : moule يُفَعْلِلُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe quadrilitère.",
+   "p": "قَرَأَ الطَّالِبُ الدَّرْسَ ثُمَّ *تَرْجَمَ الْجُمْلَةَ.",
+   "i": "Il a quatre consonnes.",
+   "e": "تَرْجَمَ : ت ر ج م. قَرَأَ n'en a que trois."
+  },
+  {
+   "d": 2,
+   "q": "« Il rassure le malade » se dit…",
+   "o": [
+    "يُطَمْئِنُ الْمَرِيضَ",
+    "يَطْمَئِنُّ الْمَرِيضَ",
+    "يُطَمِّئُ الْمَرِيضَ"
+   ],
+   "i": "Le verbe est quadrilitère et transitif : يُفَعْلِلُ.",
+   "e": "يُطَمْئِنُ : rassurer. يَطْمَئِنُّ veut dire « se rassurer »."
+  },
+  {
+   "d": 2,
+   "q": "Le dérivé تَدَحْرَجَ veut dire…",
+   "o": [
+    "rouler (tout seul)",
+    "faire rouler",
+    "être roulé par quelqu'un"
+   ],
+   "i": "Le préfixe تَـ donne souvent un sens réfléchi.",
+   "e": "تَدَحْرَجَ : rouler de soi-même."
+  },
+  {
+   "d": 2,
+   "q": "Écris le maṣdar de طَمْأَنَ : « le fait de rassurer ».",
+   "r": [
+    "طَمْأَنَةٌ",
+    "طمأنة"
+   ],
+   "i": "Le moule est فَعْلَلَةٌ.",
+   "e": "طَمْأَنَةٌ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « Le médecin a rassuré le malade. »",
+   "m": [
+    "طَمْأَنَ",
+    "الطَّبِيبُ",
+    "الْمَرِيضَ"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, objet.",
+   "e": "طَمْأَنَ الطَّبِيبُ الْمَرِيضَ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "اِتْرَجَمَ الطَّالِبُ الْجُمْلَةَ.",
+   "r": [
+    "تَرْجَمَ الطَّالِبُ الْجُمْلَةَ",
+    "ترجم الطالب الجملة"
+   ],
+   "i": "Le verbe de base n'a rien devant ses quatre lettres.",
+   "e": "تَرْجَمَ : pas d'alif devant."
+  },
+  {
+   "d": 3,
+   "q": "Le maṣdar de اِطْمَأَنَّ (se rassurer) est…",
+   "o": [
+    "اِطْمِئْنَانٌ",
+    "طَمْأَنَةٌ",
+    "تَطَمْئُنٌ"
+   ],
+   "i": "Le dérivé a son propre moule, avec un alif long avant la fin.",
+   "e": "اِطْمِئْنَانٌ : la tranquillité. طَمْأَنَةٌ est le maṣdar de طَمْأَنَ."
+  },
+  {
+   "d": 3,
+   "q": "Comment distinguer يُدَرِّسُ de يُتَرْجِمُ ?",
+   "o": [
+    "Chadda sur la lettre du milieu pour le premier ; quatre consonnes pour le second",
+    "Les deux sont de forme II",
+    "Les deux sont quadrilitères"
+   ],
+   "i": "Regarde la chadda et le soukoun.",
+   "e": "يُدَرِّسُ : forme II, trois consonnes. يُتَرْجِمُ : quatre consonnes."
+  },
+  {
+   "d": 3,
+   "q": "Écris le pluriel masculin sain, au nominatif, de مُتَرْجِمٌ : « les traducteurs ».",
+   "r": [
+    "مُتَرْجِمُونَ",
+    "مترجمون"
+   ],
+   "i": "Terminaison du nominatif pluriel : ـُونَ.",
+   "e": "مُتَرْجِمُونَ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « Ce livre a été traduit en arabe. »",
+   "m": [
+    "تُرْجِمَ",
+    "هَذَا",
+    "الْكِتَابُ",
+    "إِلَى",
+    "الْعَرَبِيَّةِ"
+   ],
+   "fin": ".",
+   "i": "Le verbe passif d'abord.",
+   "e": "تُرْجِمَ هَذَا الْكِتَابُ إِلَى الْعَرَبِيَّةِ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "تَدَرْحَجَ الْحَجَرُ مِنَ الْجَبَلِ.",
+   "r": [
+    "تَدَحْرَجَ الْحَجَرُ مِنَ الْجَبَلِ",
+    "تدحرج الحجر من الجبل"
+   ],
+   "i": "L'ordre des quatre lettres est celui de دَحْرَجَ.",
+   "e": "تَدَحْرَجَ : تَ + د ح ر ج."
+  }
+ ]
+}

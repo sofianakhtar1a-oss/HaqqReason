@@ -102,3 +102,22 @@ doit finir sur « 0 problème(s) ». Il vérifie le format, les 20 dictées de 8
 les signes permis, les harakat, les soukouns qui se suivent, le piège et les doublons.
 Relis ensuite toi-même l'arabe (iʿrāb, hamzas, accords) : le contrôle ne voit pas les fautes de
 grammaire.
+
+## Les dictées longues
+
+À côté des 20 dictées courtes, chaque niveau a **10 dictées longues** : un **vrai texte suivi de
+15 phrases** (un récit, une lettre, un portrait, une scène, un petit article), où chaque phrase
+s'enchaîne avec la précédente. L'élève peut le réécouter en entier, plus lentement, ou morceau par
+morceau : c'est un entraînement d'endurance, plus proche d'une vraie dictée scolaire.
+
+- Fichier : `scripts/langues/arabe/dictees/sortie/longues/<niveau>.json`, même format que les
+  courtes (`niveau`, `dictees` avec `n` de 1 à 10, `titre`, `piege`, `phrases`), mais **15 phrases**
+  par dictée.
+- Les phrases gardent les longueurs du niveau ; le total de la dictée va de : A1 56 à 94 mots,
+  A2 75 à 122, B1 103 à 150, B2 112 à 169, C1 122 à 178, C2 131 à 188.
+- Un seul sujet et un seul fil du début à la fin (des personnages, des lieux, un moment) ; des
+  liaisons naturelles d'une phrase à l'autre (ثُمَّ، بَعْدَ ذَلِكَ، لِذَلِكَ، وَلَكِنَّ، عِنْدَئِذٍ…).
+- Sujets variés, différents des dictées courtes ; **aucune phrase reprise** d'une dictée courte
+  (le contrôle la refuse).
+- Contrôle : `npx tsx scripts/langues/arabe/dictees/valider.mts --longues <niveau>` doit finir sur
+  « 0 problème(s) ».

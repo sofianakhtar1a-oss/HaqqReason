@@ -1,0 +1,1263 @@
+{
+ "debut": 9,
+ "lexique": {
+  "وجد": [
+   "retrouvèrent",
+   "وَجَدَ",
+   "v",
+   "trouver"
+  ],
+  "الولدان": [
+   "les deux enfants",
+   "وَلَدٌ",
+   "n",
+   "enfant"
+  ],
+  "لورا": [
+   "Laura",
+   "لُورَا",
+   "np"
+  ],
+  "ترسم": [
+   "dessinant",
+   "رَسَمَ",
+   "v",
+   "dessiner"
+  ],
+  "القاعة": [
+   "la salle",
+   "قَاعَةٌ",
+   "n",
+   "salle"
+  ],
+  "جديد": [
+   "nouveau",
+   "جَدِيدٌ",
+   "a",
+   "nouveau"
+  ],
+  "قال": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "كريم": [
+   "Karim",
+   "كَرِيمٌ",
+   "np"
+  ],
+  "سمحت": [
+   "vous permettez",
+   "سَمَحَ",
+   "v",
+   "permettre"
+  ],
+  "سيدتي": [
+   "madame",
+   "سَيِّدَةٌ",
+   "n",
+   "dame"
+  ],
+  "نريد": [
+   "nous voulons",
+   "أَرَادَ",
+   "v",
+   "vouloir"
+  ],
+  "نرى": [
+   "voir",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "دفترك": [
+   "votre carnet",
+   "دَفْتَرٌ",
+   "n",
+   "carnet"
+  ],
+  "أعطتهما": [
+   "leur donna",
+   "أَعْطَى",
+   "v",
+   "donner"
+  ],
+  "الدفتر": [
+   "le carnet",
+   "دَفْتَرٌ",
+   "n",
+   "carnet"
+  ],
+  "بابتسامة": [
+   "avec un sourire",
+   "اِبْتِسَامَةٌ",
+   "n",
+   "sourire"
+  ],
+  "رسوم": [
+   "dessins",
+   "رَسْمٌ",
+   "n",
+   "dessin"
+  ],
+  "كثيرة": [
+   "nombreux",
+   "كَثِيرٌ",
+   "a",
+   "nombreux"
+  ],
+  "وجمل": [
+   "et des phrases",
+   "جُمْلَةٌ",
+   "n",
+   "phrase"
+  ],
+  "بعربية": [
+   "en arabe",
+   "عَرَبِيَّةٌ",
+   "n",
+   "arabe"
+  ],
+  "بسيطة": [
+   "simple",
+   "بَسِيطٌ",
+   "a",
+   "simple"
+  ],
+  "وفي": [
+   "et dans",
+   "فِي",
+   "r",
+   "dans"
+  ],
+  "صفحة": [
+   "page de",
+   "صَفْحَةٌ",
+   "n",
+   "page"
+  ],
+  "رسم": [
+   "dessin de",
+   "رَسْمٌ",
+   "n",
+   "dessin"
+  ],
+  "قط": [
+   "un chat",
+   "قِطٌّ",
+   "n",
+   "chat"
+  ],
+  "أبيض": [
+   "blancs",
+   "أَبْيَضُ",
+   "a",
+   "blanc"
+  ],
+  "وأسود": [
+   "et noir",
+   "أَسْوَدُ",
+   "a",
+   "noir"
+  ],
+  "الرسم": [
+   "le dessin",
+   "رَسْمٌ",
+   "n",
+   "dessin"
+  ],
+  "كتبت": [
+   "avait écrit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "القط": [
+   "le chat",
+   "قِطٌّ",
+   "n",
+   "chat"
+  ],
+  "يحب": [
+   "aime",
+   "أَحَبَّ",
+   "v",
+   "aimer"
+  ],
+  "الأشياء": [
+   "les choses",
+   "شَيْءٌ",
+   "n",
+   "chose"
+  ],
+  "اللامعة": [
+   "brillantes",
+   "لَامِعٌ",
+   "a",
+   "brillant"
+  ],
+  "وينام": [
+   "et dort",
+   "نَامَ",
+   "v",
+   "dormir"
+  ],
+  "سلته": [
+   "son panier",
+   "سَلَّةٌ",
+   "n",
+   "panier"
+  ],
+  "صاح": [
+   "s'écria",
+   "صَاحَ",
+   "v",
+   "crier"
+  ],
+  "والمفتاح": [
+   "et la clé",
+   "مِفْتَاحٌ",
+   "n",
+   "clé"
+  ],
+  "لامع": [
+   "brillante",
+   "لَامِعٌ",
+   "a",
+   "brillant"
+  ],
+  "قالت": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "منى": [
+   "Mona",
+   "مُنَى",
+   "np"
+  ],
+  "والصوت": [
+   "et le bruit",
+   "صَوْتٌ",
+   "n",
+   "bruit"
+  ],
+  "سمعه": [
+   "l'a entendu",
+   "سَمِعَ",
+   "v",
+   "entendre"
+  ],
+  "عم": [
+   "oncle",
+   "عَمٌّ",
+   "n",
+   "oncle"
+  ],
+  "صالح": [
+   "Saleh",
+   "صَالِحٌ",
+   "np"
+  ],
+  "رنين": [
+   "tintement de",
+   "رَنِينٌ",
+   "n",
+   "tintement"
+  ],
+  "المفتاح": [
+   "la clé",
+   "مِفْتَاحٌ",
+   "n",
+   "clé"
+  ],
+  "سألت": [
+   "demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "يحدث": [
+   "se passe",
+   "حَدَثَ",
+   "v",
+   "se passer"
+  ],
+  "تعرفين": [
+   "vous saurez",
+   "عَرَفَ",
+   "v",
+   "savoir"
+  ],
+  "غدا": [
+   "demain",
+   "غَدٌ",
+   "d",
+   "demain"
+  ],
+  "وركض": [
+   "et courut",
+   "رَكَضَ",
+   "v",
+   "courir"
+  ],
+  "الخزانة": [
+   "la vitrine",
+   "خِزَانَةٌ",
+   "n",
+   "vitrine, armoire"
+  ],
+  "بجانب": [
+   "à côté de",
+   "جَانِبٌ",
+   "n",
+   "côté"
+  ],
+  "الظل": [
+   "l'ombre",
+   "ظِلٌّ",
+   "n",
+   "ombre"
+  ],
+  "رأى": [
+   "virent",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "سلة": [
+   "un panier",
+   "سَلَّةٌ",
+   "n",
+   "panier"
+  ],
+  "صغيرة": [
+   "petites",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "القش": [
+   "la paille",
+   "قَشٌّ",
+   "n",
+   "paille"
+  ],
+  "السلة": [
+   "le panier",
+   "سَلَّةٌ",
+   "n",
+   "panier"
+  ],
+  "نائم": [
+   "endormi",
+   "نَائِمٌ",
+   "a",
+   "endormi"
+  ],
+  "همست": [
+   "chuchota",
+   "هَمَسَ",
+   "v",
+   "chuchoter"
+  ],
+  "مشمش": [
+   "Michmich",
+   "مِشْمِشٌ",
+   "np"
+  ],
+  "المتحف": [
+   "le musée",
+   "مُتْحَفٌ",
+   "n",
+   "musée"
+  ],
+  "مد": [
+   "tendit",
+   "مَدَّ",
+   "v",
+   "tendre"
+  ],
+  "يده": [
+   "sa main",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "بهدوء": [
+   "doucement",
+   "هُدُوءٌ",
+   "n",
+   "calme"
+  ],
+  "حرك": [
+   "remua",
+   "حَرَّكَ",
+   "v",
+   "remuer"
+  ],
+  "أذنه": [
+   "son oreille",
+   "أُذُنٌ",
+   "n",
+   "oreille"
+  ],
+  "ولم": [
+   "et pas",
+   "لَمْ",
+   "x",
+   "ne… pas"
+  ],
+  "يستيقظ": [
+   "se réveilla",
+   "اِسْتَيْقَظَ",
+   "v",
+   "se réveiller"
+  ],
+  "ذيله": [
+   "sa queue",
+   "ذَيْلٌ",
+   "n",
+   "queue"
+  ],
+  "لمع": [
+   "brilla",
+   "لَمَعَ",
+   "v",
+   "briller"
+  ],
+  "شيء": [
+   "chose",
+   "شَيْءٌ",
+   "n",
+   "chose"
+  ],
+  "صغير": [
+   "petit",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "النحاس": [
+   "le cuivre",
+   "نُحَاسٌ",
+   "n",
+   "cuivre"
+  ],
+  "همس": [
+   "chuchota",
+   "هَمَسَ",
+   "v",
+   "chuchoter"
+  ],
+  "معا": [
+   "ensemble",
+   "مَعًا",
+   "d",
+   "ensemble"
+  ],
+  "فتح": [
+   "ouvrit",
+   "فَتَحَ",
+   "v",
+   "ouvrir"
+  ],
+  "عينا": [
+   "un œil",
+   "عَيْنٌ",
+   "n",
+   "œil"
+  ],
+  "واحدة": [
+   "un seul",
+   "وَاحِدٌ",
+   "a",
+   "un"
+  ],
+  "ونظر": [
+   "et regarda",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "إليهما": [
+   "vers eux deux",
+   "إِلَى",
+   "r",
+   "vers"
+  ],
+  "وكأنه": [
+   "comme s'il",
+   "كَأَنَّ",
+   "c",
+   "comme si"
+  ],
+  "يقول": [
+   "disait",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "مفتاحي": [
+   "ma clé",
+   "مِفْتَاحٌ",
+   "n",
+   "clé"
+  ],
+  "ضحكت": [
+   "rit",
+   "ضَحِكَ",
+   "v",
+   "rire"
+  ],
+  "وقالت": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "سقط": [
+   "est tombée",
+   "سَقَطَ",
+   "v",
+   "tomber"
+  ],
+  "سلتك": [
+   "ton panier",
+   "سَلَّةٌ",
+   "n",
+   "panier"
+  ],
+  "أخذ": [
+   "a pris",
+   "أَخَذَ",
+   "v",
+   "prendre"
+  ],
+  "برفق": [
+   "avec douceur",
+   "رِفْقٌ",
+   "n",
+   "douceur"
+  ],
+  "ومد": [
+   "et étira",
+   "مَدَّ",
+   "v",
+   "étendre"
+  ],
+  "رجليه": [
+   "ses pattes",
+   "رِجْلٌ",
+   "n",
+   "patte"
+  ],
+  "وتثاءب": [
+   "et bâilla",
+   "تَثَاءَبَ",
+   "v",
+   "bâiller"
+  ],
+  "ركض": [
+   "coururent",
+   "رَكَضَ",
+   "v",
+   "courir"
+  ],
+  "أبيهما": [
+   "leur père",
+   "أَبٌ",
+   "n",
+   "père"
+  ],
+  "وهما": [
+   "et eux deux",
+   "هُمَا",
+   "p",
+   "eux deux"
+  ],
+  "يصيحان": [
+   "criant",
+   "صَاحَ",
+   "v",
+   "crier"
+  ],
+  "بفرح": [
+   "de joie",
+   "فَرَحٌ",
+   "n",
+   "joie"
+  ],
+  "وجدناه": [
+   "nous l'avons trouvée",
+   "وَجَدَ",
+   "v",
+   "trouver"
+  ],
+  "نظر": [
+   "regarda",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "الأب": [
+   "le père",
+   "أَبٌ",
+   "n",
+   "père"
+  ],
+  "بدهشة": [
+   "avec surprise",
+   "دَهْشَةٌ",
+   "n",
+   "surprise"
+  ],
+  "سأل": [
+   "demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "وضع": [
+   "posa",
+   "وَضَعَ",
+   "v",
+   "poser"
+  ],
+  "رأسه": [
+   "sa tête",
+   "رَأْسٌ",
+   "n",
+   "tête"
+  ],
+  "وقال": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "آه": [
+   "ah",
+   "آهٍ",
+   "x"
+  ],
+  "تذكرت": [
+   "je me souviens",
+   "تَذَكَّرَ",
+   "v",
+   "se souvenir"
+  ],
+  "أمس": [
+   "hier",
+   "أَمْسِ",
+   "d",
+   "hier"
+  ],
+  "وضعت": [
+   "j'ai posé",
+   "وَضَعَ",
+   "v",
+   "poser"
+  ],
+  "لأني": [
+   "parce que je",
+   "لِأَنَّ",
+   "c",
+   "parce que"
+  ],
+  "متعبا": [
+   "fatigué",
+   "مُتْعَبٌ",
+   "a",
+   "fatigué"
+  ],
+  "نسيته": [
+   "je l'ai oubliée",
+   "نَسِيَ",
+   "v",
+   "oublier"
+  ],
+  "وذهبت": [
+   "et je suis parti",
+   "ذَهَبَ",
+   "v",
+   "aller"
+  ],
+  "البيت": [
+   "la maison",
+   "بَيْتٌ",
+   "n",
+   "maison"
+  ],
+  "الليل": [
+   "la nuit",
+   "لَيْلٌ",
+   "n",
+   "nuit"
+  ],
+  "قفز": [
+   "a sauté",
+   "قَفَزَ",
+   "v",
+   "sauter"
+  ],
+  "ليلعب": [
+   "pour jouer",
+   "لَعِبَ",
+   "v",
+   "jouer"
+  ],
+  "بالمفتاح": [
+   "avec la clé",
+   "مِفْتَاحٌ",
+   "n",
+   "clé"
+  ],
+  "فسقط": [
+   "alors est tombée",
+   "سَقَطَ",
+   "v",
+   "tomber"
+  ],
+  "وهذا": [
+   "et voilà",
+   "هَذَا",
+   "t",
+   "ce"
+  ],
+  "الرنين": [
+   "le tintement",
+   "رَنِينٌ",
+   "n",
+   "tintement"
+  ],
+  "ضحك": [
+   "rit",
+   "ضَحِكَ",
+   "v",
+   "rire"
+  ],
+  "دمعت": [
+   "larmoyèrent",
+   "دَمَعَ",
+   "v",
+   "larmoyer"
+  ],
+  "عيناه": [
+   "ses yeux",
+   "عَيْنٌ",
+   "n",
+   "œil"
+  ],
+  "ضم": [
+   "serra dans ses bras",
+   "ضَمَّ",
+   "v",
+   "serrer"
+  ],
+  "كريما": [
+   "Karim",
+   "كَرِيمٌ",
+   "np"
+  ],
+  "ومنى": [
+   "et Mona",
+   "مُنَى",
+   "np"
+  ],
+  "أذكى": [
+   "plus malins",
+   "ذَكِيٌّ",
+   "a",
+   "intelligent"
+  ],
+  "الشرطة": [
+   "la police",
+   "شُرْطَةٌ",
+   "n",
+   "police"
+  ],
+  "الظهر": [
+   "midi",
+   "ظُهْرٌ",
+   "n",
+   "midi"
+  ],
+  "ذهب": [
+   "allèrent",
+   "ذَهَبَ",
+   "v",
+   "aller"
+  ],
+  "الأشخاص": [
+   "les personnes",
+   "شَخْصٌ",
+   "n",
+   "personne"
+  ],
+  "الثلاثة": [
+   "trois",
+   "ثَلَاثَةٌ",
+   "n",
+   "trois"
+  ],
+  "لعم": [
+   "à oncle",
+   "عَمٌّ",
+   "n",
+   "oncle"
+  ],
+  "آسفان": [
+   "désolés",
+   "آسِفٌ",
+   "a",
+   "désolé"
+  ],
+  "فكرنا": [
+   "nous avons pensé",
+   "فَكَّرَ",
+   "v",
+   "penser"
+  ],
+  "فيك": [
+   "à vous",
+   "فِي",
+   "r",
+   "dans"
+  ],
+  "أولا": [
+   "en premier",
+   "أَوَّلًا",
+   "d"
+  ],
+  "العجوز": [
+   "vieux",
+   "عَجُوزٌ",
+   "a",
+   "vieux"
+  ],
+  "فكرت": [
+   "j'ai pensé",
+   "فَكَّرَ",
+   "v",
+   "penser"
+  ],
+  "نفسي": [
+   "moi-même",
+   "نَفْسٌ",
+   "n",
+   "soi-même"
+  ],
+  "وشرب": [
+   "et but",
+   "شَرِبَ",
+   "v",
+   "boire"
+  ],
+  "الجميع": [
+   "tout le monde",
+   "جَمِيعٌ",
+   "n",
+   "tous"
+  ],
+  "الشاي": [
+   "le thé",
+   "شَايٌ",
+   "n",
+   "thé"
+  ],
+  "حديقة": [
+   "jardin de",
+   "حَدِيقَةٌ",
+   "n",
+   "jardin"
+  ],
+  "يوسف": [
+   "Youssef",
+   "يُوسُفُ",
+   "np"
+  ],
+  "مشمشا": [
+   "Michmich",
+   "مِشْمِشٌ",
+   "np"
+  ],
+  "نائما": [
+   "endormi",
+   "نَائِمٌ",
+   "a",
+   "endormi"
+  ],
+  "وكتبت": [
+   "et écrivit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "قصة": [
+   "histoire de",
+   "قِصَّةٌ",
+   "n",
+   "histoire"
+  ],
+  "دفترها": [
+   "son carnet",
+   "دَفْتَرٌ",
+   "n",
+   "carnet"
+  ],
+  "سأري": [
+   "je montrerai",
+   "أَرَى",
+   "v",
+   "montrer"
+  ],
+  "أصدقائي": [
+   "mes amis",
+   "صَدِيقٌ",
+   "n",
+   "ami"
+  ],
+  "فرنسا": [
+   "France",
+   "فَرَنْسَا",
+   "np"
+  ],
+  "القصة": [
+   "l'histoire",
+   "قِصَّةٌ",
+   "n",
+   "histoire"
+  ],
+  "يخرج": [
+   "sortit",
+   "خَرَجَ",
+   "v",
+   "sortir"
+  ],
+  "طوال": [
+   "pendant tout",
+   "طَوَالَ",
+   "r",
+   "durant"
+  ],
+  "اليوم": [
+   "la journée",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "المساء": [
+   "le soir",
+   "مَسَاءٌ",
+   "n",
+   "soir"
+  ],
+  "نظف": [
+   "nettoya",
+   "نَظَّفَ",
+   "v",
+   "nettoyer"
+  ],
+  "الإصطرلاب": [
+   "l'astrolabe",
+   "إِصْطُرْلَابٌ",
+   "n",
+   "astrolabe"
+  ],
+  "بقطعة": [
+   "avec un morceau de",
+   "قِطْعَةٌ",
+   "n",
+   "morceau"
+  ],
+  "قماش": [
+   "tissu",
+   "قُمَاشٌ",
+   "n",
+   "tissu"
+  ],
+  "ناعمة": [
+   "doux",
+   "نَاعِمٌ",
+   "a",
+   "doux"
+  ],
+  "سنفتح": [
+   "nous ouvrirons",
+   "فَتَحَ",
+   "v",
+   "ouvrir"
+  ],
+  "الضيوف": [
+   "les invités",
+   "ضَيْفٌ",
+   "n",
+   "invité"
+  ]
+ },
+ "pages": [
+  {
+   "titre": "الْفَصْلُ التَّاسِعُ: دَفْتَرُ لُورَا",
+   "titreFr": "Chapitre 9 : Le carnet de Laura",
+   "p": [
+    [
+     {
+      "ar": "وَجَدَ الْوَلَدَانِ لُورَا تَرْسُمُ فِي الْقَاعَةِ مِنْ جَدِيدٍ.",
+      "fr": "Les enfants retrouvèrent Laura en train de dessiner dans la salle.",
+      "g": {}
+     },
+     {
+      "ar": "قَالَ كَرِيمٌ: «لَوْ سَمَحْتِ يَا سَيِّدَتِي، نُرِيدُ أَنْ نَرَى دَفْتَرَكِ.»",
+      "fr": "Karim dit : « S'il vous plaît, madame, nous voulons voir votre carnet. »",
+      "g": {}
+     },
+     {
+      "ar": "أَعْطَتْهُمَا لُورَا الدَّفْتَرَ بِابْتِسَامَةٍ.",
+      "fr": "Laura leur donna le carnet avec un sourire.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "فِي الدَّفْتَرِ رُسُومٌ كَثِيرَةٌ وَجُمَلٌ بِعَرَبِيَّةٍ بَسِيطَةٍ.",
+      "fr": "Dans le carnet, il y a beaucoup de dessins et des phrases en arabe simple.",
+      "g": {}
+     },
+     {
+      "ar": "وَفِي صَفْحَةٍ مِنْهَا رَسْمُ قِطٍّ أَبْيَضَ وَأَسْوَدَ.",
+      "fr": "Sur une page, il y a le dessin d'un chat blanc et noir.",
+      "g": {}
+     },
+     {
+      "ar": "تَحْتَ الرَّسْمِ كَتَبَتْ لُورَا: «الْقِطُّ يُحِبُّ الْأَشْيَاءَ اللَّامِعَةَ وَيَنَامُ فِي سَلَّتِهِ.»",
+      "fr": "Sous le dessin, Laura avait écrit : « Le chat aime les choses brillantes et dort dans son panier. »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "صَاحَ كَرِيمٌ: «الْقِطُّ يُحِبُّ الْأَشْيَاءَ اللَّامِعَةَ! وَالْمِفْتَاحُ لَامِعٌ!»",
+      "fr": "Karim s'écria : « Le chat aime les choses brillantes ! Et la clé est brillante ! »",
+      "g": {}
+     },
+     {
+      "ar": "قَالَتْ مُنَى: «وَالصَّوْتُ الَّذِي سَمِعَهُ عَمُّ صَالِحٍ كَانَ رَنِينَ الْمِفْتَاحِ!»",
+      "fr": "Mona dit : « Et le bruit qu'a entendu oncle Saleh était le tintement de la clé ! »",
+      "g": {}
+     },
+     {
+      "ar": "سَأَلَتْ لُورَا: «مَاذَا يَحْدُثُ؟»",
+      "fr": "Laura demanda : « Que se passe-t-il ? »",
+      "g": {}
+     },
+     {
+      "ar": "قَالَ كَرِيمٌ: «سَوْفَ تَعْرِفِينَ غَدًا!» وَرَكَضَ إِلَى الْخِزَانَةِ.",
+      "fr": "Karim dit : « Vous le saurez demain ! » Et il courut vers la vitrine.",
+      "g": {}
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الْعَاشِرُ: سَلَّةُ الْقِطِّ",
+   "titreFr": "Chapitre 10 : Le panier du chat",
+   "p": [
+    [
+     {
+      "ar": "بِجَانِبِ الْخِزَانَةِ، فِي الظِّلِّ، رَأَى الْوَلَدَانِ سَلَّةً صَغِيرَةً مِنَ الْقَشِّ.",
+      "fr": "À côté de la vitrine, dans l'ombre, les enfants virent un petit panier de paille.",
+      "g": {}
+     },
+     {
+      "ar": "وَفِي السَّلَّةِ قِطٌّ أَبْيَضُ وَأَسْوَدُ نَائِمٌ!",
+      "fr": "Et dans le panier, un chat blanc et noir dormait !",
+      "g": {}
+     },
+     {
+      "ar": "هَمَسَتْ مُنَى: «هَذَا مِشْمِشٌ، قِطُّ الْمُتْحَفِ.»",
+      "fr": "Mona chuchota : « C'est Michmich, le chat du musée. »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "مَدَّ كَرِيمٌ يَدَهُ بِهُدُوءٍ.",
+      "fr": "Karim tendit la main doucement.",
+      "g": {}
+     },
+     {
+      "ar": "حَرَّكَ الْقِطُّ أُذُنَهُ وَلَمْ يَسْتَيْقِظْ.",
+      "fr": "Le chat remua l'oreille et ne se réveilla pas.",
+      "g": {}
+     },
+     {
+      "ar": "تَحْتَ ذَيْلِهِ لَمَعَ شَيْءٌ صَغِيرٌ مِنَ النُّحَاسِ!",
+      "fr": "Sous sa queue brilla un petit objet de cuivre !",
+      "g": {}
+     },
+     {
+      "ar": "«الْمِفْتَاحُ!» هَمَسَ الْوَلَدَانِ مَعًا.",
+      "fr": "« La clé ! » chuchotèrent les deux enfants ensemble.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "فَتَحَ الْقِطُّ عَيْنًا وَاحِدَةً وَنَظَرَ إِلَيْهِمَا.",
+      "fr": "Le chat ouvrit un œil et les regarda.",
+      "g": {}
+     },
+     {
+      "ar": "وَكَأَنَّهُ يَقُولُ: «هَذَا مِفْتَاحِي أَنَا!»",
+      "fr": "Comme s'il disait : « C'est ma clé à moi ! »",
+      "g": {}
+     },
+     {
+      "ar": "ضَحِكَتْ مُنَى وَقَالَتْ: «لَقَدْ سَقَطَ الْمِفْتَاحُ فِي سَلَّتِكَ!»",
+      "fr": "Mona rit et dit : « La clé est tombée dans ton panier ! »",
+      "g": {}
+     },
+     {
+      "ar": "أَخَذَ كَرِيمٌ الْمِفْتَاحَ بِرِفْقٍ، وَمَدَّ الْقِطُّ رِجْلَيْهِ وَتَثَاءَبَ.",
+      "fr": "Karim prit la clé avec douceur, et le chat étira ses pattes et bâilla.",
+      "g": {}
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الْحَادِيَ عَشَرَ: كَيْفَ سَقَطَ الْمِفْتَاحُ؟",
+   "titreFr": "Chapitre 11 : Comment la clé est-elle tombée ?",
+   "p": [
+    [
+     {
+      "ar": "رَكَضَ الْوَلَدَانِ إِلَى أَبِيهِمَا وَهُمَا يَصِيحَانِ بِفَرَحٍ: «وَجَدْنَاهُ! وَجَدْنَاهُ!»",
+      "fr": "Les enfants coururent vers leur père en criant de joie : « Nous l'avons trouvée ! »",
+      "g": {}
+     },
+     {
+      "ar": "نَظَرَ الْأَبُ إِلَى الْمِفْتَاحِ بِدَهْشَةٍ ثُمَّ سَأَلَ: «أَيْنَ كَانَ؟»",
+      "fr": "Le père regarda la clé avec surprise, puis demanda : « Où était-elle ? »",
+      "g": {}
+     },
+     {
+      "ar": "«فِي سَلَّةِ الْقِطِّ، بِجَانِبِ الْخِزَانَةِ!»",
+      "fr": "« Dans le panier du chat, à côté de la vitrine ! »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "وَضَعَ الْأَبُ يَدَهُ عَلَى رَأْسِهِ وَقَالَ: «آهٍ... تَذَكَّرْتُ.»",
+      "fr": "Le père mit la main sur sa tête et dit : « Ah... Je me souviens. »",
+      "g": {}
+     },
+     {
+      "ar": "«أَمْسِ وَضَعْتُ الْمِفْتَاحَ فَوْقَ الْخِزَانَةِ لِأَنِّي كُنْتُ مُتْعَبًا.»",
+      "fr": "« Hier, j'ai posé la clé sur la vitrine parce que j'étais fatigué. »",
+      "g": {
+       "كنت": [
+        "j'étais",
+        "كَانَ",
+        "v",
+        "être"
+       ]
+      }
+     },
+     {
+      "ar": "«ثُمَّ نَسِيتُهُ وَذَهَبْتُ إِلَى الْبَيْتِ.»",
+      "fr": "« Puis je l'ai oubliée et je suis rentré à la maison. »",
+      "g": {}
+     },
+     {
+      "ar": "قَالَتْ مُنَى: «وَفِي اللَّيْلِ قَفَزَ الْقِطُّ فَوْقَ الْخِزَانَةِ لِيَلْعَبَ بِالْمِفْتَاحِ.»",
+      "fr": "Mona dit : « Et la nuit, le chat a sauté sur la vitrine pour jouer avec la clé. »",
+      "g": {}
+     },
+     {
+      "ar": "قَالَ كَرِيمٌ: «فَسَقَطَ الْمِفْتَاحُ فِي سَلَّتِهِ، وَهَذَا هُوَ الرَّنِينُ!»",
+      "fr": "Karim dit : « Alors la clé est tombée dans son panier, et voilà le tintement ! »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "ضَحِكَ الْأَبُ حَتَّى دَمَعَتْ عَيْنَاهُ.",
+      "fr": "Le père rit jusqu'aux larmes.",
+      "g": {}
+     },
+     {
+      "ar": "ثُمَّ ضَمَّ كَرِيمًا وَمُنَى وَقَالَ: «أَنْتُمَا أَذْكَى مِنَ الشُّرْطَةِ!»",
+      "fr": "Puis il serra Karim et Mona dans ses bras et dit : « Vous êtes plus malins que la police ! »",
+      "g": {}
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّانِيَ عَشَرَ: شَايٌ لِلْجَمِيعِ",
+   "titreFr": "Chapitre 12 : Du thé pour tout le monde",
+   "p": [
+    [
+     {
+      "ar": "فِي الظُّهْرِ ذَهَبَ الْوَلَدَانِ إِلَى الْأَشْخَاصِ الثَّلَاثَةِ.",
+      "fr": "À midi, les enfants allèrent voir les trois personnes.",
+      "g": {}
+     },
+     {
+      "ar": "قَالَتْ مُنَى لِعَمِّ صَالِحٍ: «نَحْنُ آسِفَانِ، فَكَّرْنَا فِيكَ أَوَّلًا.»",
+      "fr": "Mona dit à oncle Saleh : « Nous sommes désolés, nous avons pensé à vous en premier. »",
+      "g": {}
+     },
+     {
+      "ar": "ضَحِكَ الْعَجُوزُ: «حَتَّى أَنَا فَكَّرْتُ فِي نَفْسِي!»",
+      "fr": "Le vieil homme rit : « Même moi, j'ai pensé à moi ! »",
+      "g": {}
+     },
+     {
+      "ar": "وَشَرِبَ الْجَمِيعُ الشَّايَ مَعًا فِي حَدِيقَةِ الْمُتْحَفِ.",
+      "fr": "Et tout le monde but du thé ensemble dans le jardin du musée.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "رَسَمَ يُوسُفُ مِشْمِشًا نَائِمًا فِي سَلَّتِهِ.",
+      "fr": "Youssef dessina Michmich endormi dans son panier.",
+      "g": {}
+     },
+     {
+      "ar": "وَكَتَبَتْ لُورَا قِصَّةَ الْمِفْتَاحِ فِي دَفْتَرِهَا.",
+      "fr": "Et Laura écrivit l'histoire de la clé dans son carnet.",
+      "g": {}
+     },
+     {
+      "ar": "وَقَالَتْ: «سَأُرِي أَصْدِقَائِي فِي فَرَنْسَا هَذِهِ الْقِصَّةَ.»",
+      "fr": "Elle dit : « Je montrerai cette histoire à mes amis en France. »",
+      "g": {}
+     },
+     {
+      "ar": "وَلَمْ يَخْرُجْ مِشْمِشٌ مِنْ سَلَّتِهِ طَوَالَ الْيَوْمِ.",
+      "fr": "Et Michmich ne sortit pas de son panier de toute la journée.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "فِي الْمَسَاءِ نَظَّفَ الْأَبُ الْإِصْطُرْلَابَ بِقِطْعَةِ قُمَاشٍ نَاعِمَةٍ.",
+      "fr": "Le soir, le père nettoya l'astrolabe avec un chiffon doux.",
+      "g": {}
+     },
+     {
+      "ar": "وَقَالَ: «غَدًا سَنَفْتَحُ الْخِزَانَةَ أَمَامَ الضُّيُوفِ.»",
+      "fr": "Et il dit : « Demain, nous ouvrirons la vitrine devant les invités. »",
+      "g": {}
+     }
+    ]
+   ]
+  }
+ ]
+}

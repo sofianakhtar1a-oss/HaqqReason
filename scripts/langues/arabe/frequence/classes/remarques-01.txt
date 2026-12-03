@@ -1,0 +1,5 @@
+865 | doublon quasi exact du rang 852 (طَبْعًا « bien sûr, naturellement ») : même sens, même emploi | remplacer par un autre mot (ex. بِالتَّأْكِيدِ est déjà au 864 ; prendre un mot encore absent)
+1161 | حَيٌّ « quartier » a exactement la même forme que 1300 حَيٌّ « vivant » : doublon (le sens « quartier » est un emploi de حَيٌّ, pluriel أَحْيَاءٌ) | supprimer 1161 et garder « vivant ; quartier » au rang 1300, ou remplacer 1161 par un autre mot
+1268 | حَادِثَةٌ presque doublon de 1267 حَادِثٌ (même racine, mêmes sens « événement, incident, accident ») | garder les deux seulement avec des sens distincts (حَادِثٌ « accident » ; حَادِثَةٌ « incident, fait ») ou remplacer l'un
+1353 | haraka fausse : le verbe est كَسَبَ (inaccompli يَكْسِبُ), pas كَسِبَ | كَسَبَ
+1436 | nature : « faux, vain » est un adjectif ; n'est un nom que pour « fausseté » | nature adj, sens « faux, vain, nul »

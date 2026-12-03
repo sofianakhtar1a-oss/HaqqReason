@@ -22,7 +22,7 @@ export const EMOTIONS = themeAr(
 غَضَبٌ | colère | n | A2 | ghaḍab | - | اِحْمَرَّ وَجْهُهُ مِنَ الْغَضَبِ. | Son visage est devenu rouge de colère.
 سَعَادَةٌ | bonheur | n | A2 | saʿāda | - | رَأَيْتُ السَّعَادَةَ عَلَى وُجُوهِ النَّاسِ. | J'ai vu le bonheur sur les visages des gens.
 أَمَلٌ | espoir | n | B1 | amal | آمَالٌ | عِنْدِي أَمَلٌ كَبِيرٌ فِي النَّجَاحِ. | J'ai un grand espoir de réussir.
-اِشْتَاقَ | avoir la nostalgie de, languir après | v | B1 | ishtāqa | يَشْتَاقُ · اِشْتِيَاقٌ | اِشْتَقْتُ إِلَى بَيْتِنَا. | Notre maison m'a manqué.
+اِشْتَاقَ | avoir la nostalgie de, languir après | v | B1 | ishtāqa | يَشْتَاقُ · اِشْتِيَاقٌ | اِشْتَقْتُ إِلَى بَيْتِنَا. | J'ai la nostalgie de notre maison.
 نَدِمَ | regretter | v | B1 | nadima | يَنْدَمُ · نَدَمٌ | نَدِمَ الرَّجُلُ عَلَى كَلَامِهِ. | L'homme a regretté ses paroles.
 خَجِلَ | avoir honte, être timide | v | B1 | khajila | يَخْجَلُ · خَجَلٌ | خَجِلَ الْوَلَدُ مِنْ أَخْطَائِهِ. | Le garçon a eu honte de ses erreurs.
 شَكَرَ | remercier | v | A2 | shakara | يَشْكُرُ · شُكْرٌ | شَكَرْتُ الْمُعَلِّمَ. | J'ai remercié le professeur.
@@ -45,7 +45,7 @@ export const EMOTIONS = themeAr(
 رَحْمَةٌ | miséricorde, compassion | n | B1 | raḥma | - | فِي قَلْبِهِ رَحْمَةٌ بِالنَّاسِ. | Il y a dans son cœur de la compassion pour les gens.
 حَنَانٌ | tendresse | n | B1 | ḥanān | - | تُعْطِينَا أُمُّنَا حَنَانًا كَبِيرًا. | Notre mère nous donne beaucoup de tendresse.
 رَاحَةٌ | repos, apaisement | n | A2 | rāḥa | - | أَشْعُرُ بِرَاحَةٍ بَعْدَ الصَّلَاةِ. | Je ressens de l'apaisement après la prière.
-أَمَانَةٌ | loyauté, dépôt confié | n | B1 | amāna | أَمَانَاتٌ | الْأَمَانَةُ مِنْ صِفَاتِ الْمُؤْمِنِ. | La loyauté fait partie des qualités du croyant.
+أَمَانَةٌ | honnêteté, loyauté, dépôt confié | n | B1 | amāna | أَمَانَاتٌ | الْأَمَانَةُ مِنْ صِفَاتِ الْمُؤْمِنِ. | L'honnêteté fait partie des qualités du croyant.
 حَيَاءٌ | pudeur, réserve | n | B1 | ḥayāʾ | - | الْحَيَاءُ جُزْءٌ مِنَ الْإِيمَانِ. | La pudeur est une part de la foi.
 خُلُقٌ | caractère, moralité | n | B1 | khuluq | أَخْلَاقٌ | خُلُقُ الْمُؤْمِنِ حَسَنٌ. | Le caractère du croyant est beau.
 ضَمِيرٌ | conscience | n | B2 | ḍamīr | ضَمَائِرُ | عِنْدَ الصَّادِقِ ضَمِيرٌ حَيٌّ. | L'homme sincère a une conscience vivante.

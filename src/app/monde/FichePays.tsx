@@ -389,7 +389,7 @@ export function FichePays({ code, onChoisir, onFermer, compacte = false }: { cod
           )}
         </dl>
         <Link href="/langues#vocabulaire/geographie" className="pt-lien pt-fiche-pont">
-          Les pays et le monde en anglais, dans Le Truchement
+          Les pays et le monde en anglais, dans Le Polyglotte
         </Link>
       </Rubrique>
 

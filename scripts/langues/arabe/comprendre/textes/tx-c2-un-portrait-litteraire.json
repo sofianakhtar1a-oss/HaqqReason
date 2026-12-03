@@ -1,0 +1,669 @@
+{
+  "phrases": [
+    {
+      "ar": "كَانَ الْأَدِيبُ رَجُلًا مَهِيبَ الطَّلْعَةِ، قَلِيلَ الْكَلَامِ، عَمِيقَ النَّظْرَةِ.",
+      "fr": "L'homme de lettres était un homme à l'allure imposante, avare de paroles, au regard profond.",
+      "mots": [
+        {
+          "ar": "كَانَ",
+          "fr": "était",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "verbe d'état"
+        },
+        {
+          "ar": "الْأَدِيبُ",
+          "fr": "l'homme de lettres",
+          "role": "ism-kana",
+          "racine": "أدب",
+          "note": "nominatif : sujet de كَانَ"
+        },
+        {
+          "ar": "رَجُلًا",
+          "fr": "un homme",
+          "role": "khabar-kana",
+          "racine": "رجل",
+          "note": "accusatif indéfini : prédicat"
+        },
+        {
+          "ar": "مَهِيبَ",
+          "fr": "imposant de",
+          "role": "na3t",
+          "racine": "هيب",
+          "note": "accusatif, premier terme d'annexion : « imposant par… »"
+        },
+        {
+          "ar": "الطَّلْعَةِ",
+          "fr": "allure",
+          "role": "moudaf-ilayh",
+          "racine": "طلع",
+          "note": "génitif : complément du nom"
+        },
+        {
+          "ar": "قَلِيلَ",
+          "fr": "peu",
+          "role": "na3t",
+          "racine": "قلل",
+          "note": "accusatif : adjectif en annexion"
+        },
+        {
+          "ar": "الْكَلَامِ",
+          "fr": "de paroles",
+          "role": "moudaf-ilayh",
+          "racine": "كلم",
+          "note": "génitif"
+        },
+        {
+          "ar": "عَمِيقَ",
+          "fr": "profond de",
+          "role": "na3t",
+          "racine": "عمق",
+          "note": "accusatif : adjectif en annexion"
+        },
+        {
+          "ar": "النَّظْرَةِ",
+          "fr": "regard",
+          "role": "moudaf-ilayh",
+          "racine": "نظر",
+          "note": "génitif"
+        }
+      ],
+      "remarque": "مَهِيبَ الطَّلْعَةِ، قَلِيلَ الْكَلَامِ، عَمِيقَ النَّظْرَةِ : trois adjectifs en annexion « impropre » (إِضَافَة غَيْر مَحْضَة) qualifiant رَجُلًا, à l'accusatif."
+    },
+    {
+      "ar": "إِذَا تَكَلَّمَ أَنْصَتَ لَهُ الْجَمِيعُ، وَإِذَا كَتَبَ أَدْهَشَ الْقُرَّاءَ بِدِقَّةِ عِبَارَتِهِ.",
+      "fr": "Quand il parlait, tous l'écoutaient ; quand il écrivait, il étonnait les lecteurs par la précision de son expression.",
+      "mots": [
+        {
+          "ar": "إِذَا",
+          "fr": "quand",
+          "role": "zarf",
+          "racine": "",
+          "note": "adverbe de condition"
+        },
+        {
+          "ar": "تَكَلَّمَ",
+          "fr": "il parlait",
+          "role": "verbe",
+          "racine": "كلم",
+          "note": "forme V ; accompli à valeur d'habitude"
+        },
+        {
+          "ar": "أَنْصَتَ",
+          "fr": "écoutait",
+          "role": "verbe",
+          "racine": "نصت",
+          "note": "forme IV : prêter l'oreille"
+        },
+        {
+          "ar": "لَهُ",
+          "fr": "à lui",
+          "role": "harf",
+          "racine": "",
+          "note": "لِ + ـهُ"
+        },
+        {
+          "ar": "الْجَمِيعُ",
+          "fr": "tous",
+          "role": "fa3il",
+          "racine": "جمع",
+          "note": "nominatif : sujet"
+        },
+        {
+          "ar": "وَإِذَا",
+          "fr": "et quand",
+          "role": "zarf",
+          "racine": "",
+          "note": "adverbe de condition"
+        },
+        {
+          "ar": "كَتَبَ",
+          "fr": "il écrivait",
+          "role": "verbe",
+          "racine": "كتب",
+          "note": "accompli à valeur d'habitude"
+        },
+        {
+          "ar": "أَدْهَشَ",
+          "fr": "il étonnait",
+          "role": "verbe",
+          "racine": "دهش",
+          "note": "forme IV : étonner"
+        },
+        {
+          "ar": "الْقُرَّاءَ",
+          "fr": "les lecteurs",
+          "role": "maf3oul",
+          "racine": "قرأ",
+          "note": "accusatif : pluriel brisé de قَارِئ"
+        },
+        {
+          "ar": "بِدِقَّةِ",
+          "fr": "par la précision de",
+          "role": "majrour",
+          "racine": "دقق",
+          "note": "génitif, premier terme d'annexion"
+        },
+        {
+          "ar": "عِبَارَتِهِ",
+          "fr": "son expression",
+          "role": "moudaf-ilayh",
+          "racine": "عبر",
+          "note": "génitif + ـهِ"
+        }
+      ],
+      "remarque": "إِذَا + accompli : l'accompli prend ici le sens d'un futur répété (« chaque fois que »)."
+    },
+    {
+      "ar": "وَكَانَتْ لَهُ مَكْتَبَةٌ عَامِرَةٌ يَقْضِي فِيهَا مُعْظَمَ يَوْمِهِ مُنْكَبًّا عَلَى كُتُبِهِ.",
+      "fr": "Il avait une bibliothèque bien fournie, où il passait la plus grande partie de sa journée, penché sur ses livres.",
+      "mots": [
+        {
+          "ar": "وَكَانَتْ",
+          "fr": "et il y avait",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "accompli féminin"
+        },
+        {
+          "ar": "لَهُ",
+          "fr": "à lui",
+          "role": "khabar-kana",
+          "racine": "",
+          "note": "prédicat avancé : لِ + ـهُ"
+        },
+        {
+          "ar": "مَكْتَبَةٌ",
+          "fr": "une bibliothèque",
+          "role": "ism-kana",
+          "racine": "كتب",
+          "note": "nominatif : sujet retardé de كَانَ"
+        },
+        {
+          "ar": "عَامِرَةٌ",
+          "fr": "bien fournie",
+          "role": "na3t",
+          "racine": "عمر",
+          "note": "nominatif féminin"
+        },
+        {
+          "ar": "يَقْضِي",
+          "fr": "passait",
+          "role": "verbe",
+          "racine": "قضي",
+          "note": "inaccompli défectif : verbe qui qualifie مَكْتَبَةٌ"
+        },
+        {
+          "ar": "فِيهَا",
+          "fr": "dans elle",
+          "role": "harf",
+          "racine": "",
+          "note": "فِي + ـهَا"
+        },
+        {
+          "ar": "مُعْظَمَ",
+          "fr": "la plus grande partie de",
+          "role": "maf3oul",
+          "racine": "عظم",
+          "note": "accusatif : premier terme d'annexion"
+        },
+        {
+          "ar": "يَوْمِهِ",
+          "fr": "sa journée",
+          "role": "moudaf-ilayh",
+          "racine": "يوم",
+          "note": "génitif + ـهِ"
+        },
+        {
+          "ar": "مُنْكَبًّا",
+          "fr": "penché",
+          "role": "hal",
+          "racine": "كبب",
+          "note": "forme VII : nom d'agent à l'accusatif"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "sur",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "كُتُبِهِ",
+          "fr": "ses livres",
+          "role": "majrour",
+          "racine": "كتب",
+          "note": "génitif + ـهِ"
+        }
+      ],
+      "remarque": "كَانَتْ لَهُ مَكْتَبَةٌ : lire « il avait » ; le prédicat avancé (لَهُ) précède le sujet indéfini."
+    },
+    {
+      "ar": "لَمْ يَكُنْ يَطْلُبُ الشُّهْرَةَ وَلَا يَسْعَى وَرَاءَ الْمَنَاصِبِ، فَجَاءَتْ إِلَيْهِ الشُّهْرَةُ وَهُوَ مُعْرِضٌ عَنْهَا.",
+      "fr": "Il ne recherchait pas la renommée et ne courait pas après les postes, mais la renommée vint à lui alors qu'il s'en détournait.",
+      "mots": [
+        {
+          "ar": "لَمْ",
+          "fr": "ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation du passé"
+        },
+        {
+          "ar": "يَكُنْ",
+          "fr": "n'était",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "apocopé"
+        },
+        {
+          "ar": "يَطْلُبُ",
+          "fr": "à chercher",
+          "role": "khabar-kana",
+          "racine": "طلب",
+          "note": "inaccompli : prédicat verbal"
+        },
+        {
+          "ar": "الشُّهْرَةَ",
+          "fr": "la renommée",
+          "role": "maf3oul",
+          "racine": "شهر",
+          "note": "accusatif ; article devant ش solaire"
+        },
+        {
+          "ar": "وَلَا",
+          "fr": "et ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation"
+        },
+        {
+          "ar": "يَسْعَى",
+          "fr": "courait",
+          "role": "verbe",
+          "racine": "سعي",
+          "note": "inaccompli ; ى sans voyelle"
+        },
+        {
+          "ar": "وَرَاءَ",
+          "fr": "derrière",
+          "role": "zarf",
+          "racine": "",
+          "note": "accusatif : adverbe de lieu"
+        },
+        {
+          "ar": "الْمَنَاصِبِ",
+          "fr": "les postes",
+          "role": "moudaf-ilayh",
+          "racine": "نصب",
+          "note": "pluriel de مَنْصِب, génitif"
+        },
+        {
+          "ar": "فَجَاءَتْ",
+          "fr": "et vint",
+          "role": "verbe",
+          "racine": "جيء",
+          "note": "accompli féminin"
+        },
+        {
+          "ar": "إِلَيْهِ",
+          "fr": "à lui",
+          "role": "harf",
+          "racine": "",
+          "note": "إِلَى + ـهِ"
+        },
+        {
+          "ar": "الشُّهْرَةُ",
+          "fr": "la renommée",
+          "role": "fa3il",
+          "racine": "شهر",
+          "note": "nominatif : sujet"
+        },
+        {
+          "ar": "وَهُوَ",
+          "fr": "alors qu'il",
+          "role": "mubtada",
+          "racine": "",
+          "note": "وَاو de l'état + pronom sujet"
+        },
+        {
+          "ar": "مُعْرِضٌ",
+          "fr": "se détournant",
+          "role": "khabar",
+          "racine": "عرض",
+          "note": "nom d'agent de la forme IV : nominatif"
+        },
+        {
+          "ar": "عَنْهَا",
+          "fr": "d'elle",
+          "role": "harf",
+          "racine": "",
+          "note": "عَنْ + ـهَا"
+        }
+      ],
+      "remarque": "وَهُوَ مُعْرِضٌ عَنْهَا : proposition d'état introduite par وَ et un pronom."
+    },
+    {
+      "ar": "وَكَانَ يَرَى أَنَّ الْأَدَبَ رِسَالَةٌ قَبْلَ أَنْ يَكُونَ زِينَةً، وَأَنَّ الْكَلِمَةَ مَسْؤُولِيَّةٌ لَا تُرْمَى جُزَافًا.",
+      "fr": "Il pensait que la littérature est une mission avant d'être un ornement, et que la parole est une responsabilité qu'on ne jette pas à la légère.",
+      "mots": [
+        {
+          "ar": "وَكَانَ",
+          "fr": "et il",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "accompli"
+        },
+        {
+          "ar": "يَرَى",
+          "fr": "pensait",
+          "role": "khabar-kana",
+          "racine": "رأي",
+          "note": "inaccompli : prédicat verbal"
+        },
+        {
+          "ar": "أَنَّ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule de l'accusatif"
+        },
+        {
+          "ar": "الْأَدَبَ",
+          "fr": "la littérature",
+          "role": "ism-inna",
+          "racine": "أدب",
+          "note": "accusatif : sujet de أَنَّ"
+        },
+        {
+          "ar": "رِسَالَةٌ",
+          "fr": "une mission",
+          "role": "khabar-inna",
+          "racine": "رسل",
+          "note": "nominatif : prédicat"
+        },
+        {
+          "ar": "قَبْلَ",
+          "fr": "avant",
+          "role": "zarf",
+          "racine": "قبل",
+          "note": "accusatif : adverbe"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule du subjonctif"
+        },
+        {
+          "ar": "يَكُونَ",
+          "fr": "elle soit",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "subjonctif"
+        },
+        {
+          "ar": "زِينَةً",
+          "fr": "un ornement",
+          "role": "khabar-kana",
+          "racine": "زين",
+          "note": "accusatif : prédicat de يَكُونَ"
+        },
+        {
+          "ar": "وَأَنَّ",
+          "fr": "et que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule de l'accusatif"
+        },
+        {
+          "ar": "الْكَلِمَةَ",
+          "fr": "la parole",
+          "role": "ism-inna",
+          "racine": "كلم",
+          "note": "accusatif"
+        },
+        {
+          "ar": "مَسْؤُولِيَّةٌ",
+          "fr": "une responsabilité",
+          "role": "khabar-inna",
+          "racine": "سأل",
+          "note": "nominatif ; hamza sur le وَاو"
+        },
+        {
+          "ar": "لَا",
+          "fr": "ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation"
+        },
+        {
+          "ar": "تُرْمَى",
+          "fr": "que l'on jette",
+          "role": "na3t",
+          "racine": "رمي",
+          "note": "inaccompli passif : verbe qualifiant مَسْؤُولِيَّةٌ"
+        },
+        {
+          "ar": "جُزَافًا",
+          "fr": "au hasard",
+          "role": "hal",
+          "racine": "جزف",
+          "note": "accusatif adverbial"
+        }
+      ],
+      "remarque": "وَأَنَّ الْكَلِمَةَ… : deuxième proposition en أَنَّ coordonnée à la première, sujet à l'accusatif, prédicat au nominatif."
+    },
+    {
+      "ar": "وَلَمَّا بَلَغَ الثَّمَانِينَ لَمْ تَضْعُفْ ذَاكِرَتُهُ وَلَمْ يَفْتُرْ حَمَاسُهُ لِلْقِرَاءَةِ.",
+      "fr": "Quand il atteignit quatre-vingts ans, sa mémoire ne faiblit pas et son ardeur pour la lecture ne se relâcha pas.",
+      "mots": [
+        {
+          "ar": "وَلَمَّا",
+          "fr": "et quand",
+          "role": "harf",
+          "racine": "",
+          "note": "لَمَّا + accompli"
+        },
+        {
+          "ar": "بَلَغَ",
+          "fr": "il atteignit",
+          "role": "verbe",
+          "racine": "بلغ",
+          "note": "accompli"
+        },
+        {
+          "ar": "الثَّمَانِينَ",
+          "fr": "quatre-vingts ans",
+          "role": "maf3oul",
+          "racine": "ثمن",
+          "note": "accusatif de ثَمَانُونَ : ـِينَ"
+        },
+        {
+          "ar": "لَمْ",
+          "fr": "ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation du passé"
+        },
+        {
+          "ar": "تَضْعُفْ",
+          "fr": "ne faiblit",
+          "role": "verbe",
+          "racine": "ضعف",
+          "note": "apocopé"
+        },
+        {
+          "ar": "ذَاكِرَتُهُ",
+          "fr": "sa mémoire",
+          "role": "fa3il",
+          "racine": "ذكر",
+          "note": "nominatif + ـهُ"
+        },
+        {
+          "ar": "وَلَمْ",
+          "fr": "et ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation du passé"
+        },
+        {
+          "ar": "يَفْتُرْ",
+          "fr": "se relâcha",
+          "role": "verbe",
+          "racine": "فتر",
+          "note": "apocopé"
+        },
+        {
+          "ar": "حَمَاسُهُ",
+          "fr": "son ardeur",
+          "role": "fa3il",
+          "racine": "حمس",
+          "note": "nominatif + ـهُ"
+        },
+        {
+          "ar": "لِلْقِرَاءَةِ",
+          "fr": "pour la lecture",
+          "role": "majrour",
+          "racine": "قرأ",
+          "note": "لِ + الْ ; génitif"
+        }
+      ],
+      "remarque": "لَمْ + apocopé : les deux verbes (تَضْعُفْ، يَفْتُرْ) portent un soukoun final ; الثَّمَانِينَ est à l'accusatif en ـِينَ."
+    },
+    {
+      "ar": "وَرَحَلَ عَنَّا هَادِئًا كَمَا عَاشَ، تَارِكًا وَرَاءَهُ كُتُبًا تَنْطِقُ بِاسْمِهِ.",
+      "fr": "Il nous a quittés paisiblement comme il avait vécu, laissant derrière lui des livres qui parlent en son nom.",
+      "mots": [
+        {
+          "ar": "وَرَحَلَ",
+          "fr": "et il partit",
+          "role": "verbe",
+          "racine": "رحل",
+          "note": "accompli"
+        },
+        {
+          "ar": "عَنَّا",
+          "fr": "de nous",
+          "role": "harf",
+          "racine": "",
+          "note": "عَنْ + نَا"
+        },
+        {
+          "ar": "هَادِئًا",
+          "fr": "paisiblement",
+          "role": "hal",
+          "racine": "هدأ",
+          "note": "accusatif : nom d'agent ; hamza sur le يَاء"
+        },
+        {
+          "ar": "كَمَا",
+          "fr": "comme",
+          "role": "harf",
+          "racine": "",
+          "note": "comparaison"
+        },
+        {
+          "ar": "عَاشَ",
+          "fr": "il avait vécu",
+          "role": "verbe",
+          "racine": "عيش",
+          "note": "accompli"
+        },
+        {
+          "ar": "تَارِكًا",
+          "fr": "laissant",
+          "role": "hal",
+          "racine": "ترك",
+          "note": "accusatif : nom d'agent"
+        },
+        {
+          "ar": "وَرَاءَهُ",
+          "fr": "derrière lui",
+          "role": "zarf",
+          "racine": "",
+          "note": "accusatif + ـهُ"
+        },
+        {
+          "ar": "كُتُبًا",
+          "fr": "des livres",
+          "role": "maf3oul",
+          "racine": "كتب",
+          "note": "accusatif indéfini"
+        },
+        {
+          "ar": "تَنْطِقُ",
+          "fr": "qui parlent",
+          "role": "na3t",
+          "racine": "نطق",
+          "note": "inaccompli féminin"
+        },
+        {
+          "ar": "بِاسْمِهِ",
+          "fr": "en son nom",
+          "role": "majrour",
+          "racine": "سمو",
+          "note": "بِ + اسْم : l'alif de liaison s'efface à l'écrit"
+        }
+      ],
+      "remarque": "تَارِكًا وَرَاءَهُ كُتُبًا : complément d'état à l'accusatif, qui gouverne كُتُبًا ; تَنْطِقُ qualifie كُتُبًا."
+    }
+  ],
+  "questions": [
+    {
+      "q": "كَيْفَ كَانَ الْأَدِيبُ؟",
+      "o": [
+        "قَلِيلَ الْكَلَامِ",
+        "كَثِيرَ الضَّحِكِ",
+        "سَرِيعَ الْغَضَبِ"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "Il était قَلِيلَ الْكَلَامِ, avare de paroles."
+    },
+    {
+      "q": "مِمَّ كَانَ الْقُرَّاءُ يَتَعَجَّبُونَ؟",
+      "o": [
+        "مِنْ دِقَّةِ عِبَارَتِهِ",
+        "مِنْ طُولِ كُتُبِهِ",
+        "مِنْ كَثْرَةِ مَالِهِ"
+      ],
+      "i": "Lis la deuxième phrase.",
+      "e": "Il étonnait les lecteurs par دِقَّةِ عِبَارَتِهِ, la précision de son expression."
+    },
+    {
+      "q": "أَيْنَ كَانَ يَقْضِي مُعْظَمَ يَوْمِهِ؟",
+      "o": [
+        "فِي مَكْتَبَتِهِ",
+        "فِي السُّوقِ",
+        "فِي الْحَقْلِ"
+      ],
+      "i": "Regarde la troisième phrase.",
+      "e": "Il passait la plus grande partie de sa journée dans sa bibliothèque."
+    },
+    {
+      "q": "مَاذَا كَانَ مَوْقِفُهُ مِنَ الشُّهْرَةِ؟",
+      "o": [
+        "لَمْ يَطْلُبْهَا",
+        "كَانَ يَسْعَى وَرَاءَهَا",
+        "كَانَ يَخَافُهَا"
+      ],
+      "i": "Lis la quatrième phrase.",
+      "e": "Il ne recherchait pas la renommée (لَمْ يَكُنْ يَطْلُبُ الشُّهْرَةَ)."
+    },
+    {
+      "q": "بِمَاذَا بَقِيَ الْأَدِيبُ حَاضِرًا بَعْدَ رَحِيلِهِ؟",
+      "o": [
+        "بِكُتُبٍ تَنْطِقُ بِاسْمِهِ",
+        "بِبَيْتٍ كَبِيرٍ",
+        "بِأَمْوَالٍ كَثِيرَةٍ"
+      ],
+      "i": "Lis la dernière phrase.",
+      "e": "Il laissa derrière lui des livres qui parlent en son nom."
+    }
+  ],
+  "id": "tx-c2-un-portrait-litteraire",
+  "niveau": "C2",
+  "titre": "صُورَةُ أَدِيبٍ",
+  "titreFr": "Portrait d'un homme de lettres"
+}

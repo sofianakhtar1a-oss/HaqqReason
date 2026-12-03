@@ -24,7 +24,7 @@ export const VOYAGE = themeAr(
 رِحْلَةٌ | voyage, excursion, vol | n | A2 | riḥla | رِحْلَاتٌ | مَتَى تَبْدَأُ الرِّحْلَةُ؟ | Quand commence le voyage ?
 زَارَ | visiter, rendre visite à | v | A2 | zāra | يَزُورُ · زِيَارَةٌ | زُرْنَا الْمَتْحَفَ أَمْسِ. | Nous avons visité le musée hier.
 مَتْحَفٌ | musée | n | A2 | matḥaf | مَتَاحِفُ | فِي الْمَتْحَفِ آثَارٌ قَدِيمَةٌ. | Il y a des vestiges anciens au musée.
-مَوْعِدٌ | rendez-vous, horaire | n | A2 | mawʿid | مَوَاعِيدُ | مَوْعِدُ الرِّحْلَةِ فِي الصَّبَاحِ. | L'horaire du vol est le matin.
+مَوْعِدٌ | rendez-vous, horaire | n | A2 | mawʿid | مَوَاعِيدُ | مَوْعِدُ الرِّحْلَةِ فِي الصَّبَاحِ. | Le vol est prévu le matin.
 شَاطِئٌ | plage, rivage | n | A2 | shāṭiʾ | شَوَاطِئُ | نَمْشِي عَلَى الشَّاطِئِ فِي الصَّبَاحِ. | Nous marchons sur la plage le matin.
 عَادَ | revenir, rentrer | v | A2 | ʿāda | يَعُودُ · عَوْدَةٌ | عُدْنَا إِلَى الْبَيْتِ بَعْدَ شَهْرٍ. | Nous sommes rentrés à la maison au bout d'un mois.
 خَيْمَةٌ | tente | n | A2 | khayma | خِيَامٌ | نَامَ الْأَوْلَادُ فِي الْخَيْمَةِ. | Les enfants ont dormi dans la tente.
@@ -38,9 +38,9 @@ export const VOYAGE = themeAr(
 سِيَاحَةٌ | tourisme | n | B1 | siyāḥa | - | تَشْتَهِرُ الْبِلَادُ بِالسِّيَاحَةِ. | Le pays est connu pour son tourisme.
 حُدُودٌ | frontière, limites | n | B1 | ḥudūd | - | عَبَرْنَا الْحُدُودَ فِي الْمَسَاءِ. | Nous avons franchi la frontière le soir.
 بَوَّابَةٌ | porte (d'embarquement), portail | n | B1 | bawwāba | بَوَّابَاتٌ | اِنْتَظَرْنَا الطَّائِرَةَ عِنْدَ الْبَوَّابَةِ. | Nous avons attendu l'avion à la porte d'embarquement.
-دَلِيلٌ | guide | n | B1 | dalīl | أَدِلَّةٌ · أَدِلَّاءُ | الدَّلِيلُ يَشْرَحُ تَارِيخَ الْمَكَانِ. | Le guide explique l'histoire du lieu.
+دَلِيلٌ | guide, preuve | n | B1 | dalīl | أَدِلَّاءُ · أَدِلَّةٌ | الدَّلِيلُ يَشْرَحُ تَارِيخَ الْمَكَانِ. | Le guide explique l'histoire du lieu.
 إِقَامَةٌ | séjour | n | B1 | iqāma | - | كَانَتْ إِقَامَتُنَا هُنَاكَ مُمْتِعَةً. | Notre séjour là-bas a été agréable.
-أُجْرَةٌ | tarif, prix du trajet | n | B1 | ujra | أُجُورٌ | أُجْرَةُ الطَّائِرَةِ غَالِيَةٌ. | Le tarif de l'avion est élevé.
+أُجْرَةٌ | tarif, prix du trajet | n | B1 | ujra | أُجُورٌ | أُجْرَةُ الْحَافِلَةِ رَخِيصَةٌ. | Le tarif du bus est bon marché.
 مُغَادَرَةٌ | départ | n | B1 | mughādara | - | مُغَادَرَةُ الْفُنْدُقِ فِي الْعَاشِرَةِ. | Le départ de l'hôtel est à dix heures.
 وُصُولٌ | arrivée | n | B1 | wuṣūl | - | كَانَ وُصُولُنَا مُتَأَخِّرًا. | Notre arrivée a été tardive.
 مُمْتِعٌ | agréable, passionnant | adj | B1 | mumtiʿ | مُمْتِعَةٌ · مُمْتِعُونَ | كَانَتْ زِيَارَتُنَا لِلْمَتْحَفِ مُمْتِعَةً. | Notre visite du musée a été passionnante.

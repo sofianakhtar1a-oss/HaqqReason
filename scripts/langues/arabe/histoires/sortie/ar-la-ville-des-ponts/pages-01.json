@@ -1,0 +1,2021 @@
+{
+ "debut": 1,
+ "pages": [
+  {
+   "p": [
+    [
+     {
+      "ar": "عِنْدَمَا انْعَطَفَتْ سَيَّارَةُ الْأُجْرَةِ عِنْدَ آخِرِ مُنْعَطَفٍ، ظَهَرَتْ قُسَنْطِينَةُ فَجْأَةً أَمَامَ يَاسِينٍ، مُعَلَّقَةً فَوْقَ صَخْرَتِهَا كَأَنَّهَا حُلْمٌ نَسِيَ أَنْ يَسْتَيْقِظَ.",
+      "fr": "Quand le taxi prit le dernier virage, Constantine apparut soudain devant Yacine, suspendue au-dessus de son rocher comme un rêve qui aurait oublié de se réveiller.",
+      "g": {
+       "انعطفت": [
+        "prit (un virage)",
+        "اِنْعَطَفَ",
+        "v",
+        "tourner"
+       ],
+       "سيارة": [
+        "le taxi (la voiture)",
+        "سَيَّارَةٌ",
+        "n",
+        "voiture"
+       ],
+       "الأجرة": [
+        "de location",
+        "أُجْرَةٌ",
+        "n",
+        "tarif, louage"
+       ],
+       "آخر": [
+        "dernier",
+        "آخِرٌ",
+        "a",
+        "dernier"
+       ],
+       "منعطف": [
+        "virage",
+        "مُنْعَطَفٌ",
+        "n",
+        "virage"
+       ],
+       "ظهرت": [
+        "apparut",
+        "ظَهَرَ",
+        "v",
+        "apparaître"
+       ],
+       "قسنطينة": [
+        "Constantine",
+        "قُسَنْطِينَةُ",
+        "np"
+       ],
+       "فجأة": [
+        "soudain",
+        "فَجْأَةً",
+        "d",
+        "soudain"
+       ],
+       "ياسين": [
+        "Yacine",
+        "يَاسِينٌ",
+        "np"
+       ],
+       "معلقة": [
+        "suspendue",
+        "مُعَلَّقٌ",
+        "a",
+        "suspendu"
+       ],
+       "صخرتها": [
+        "son rocher",
+        "صَخْرَةٌ",
+        "n",
+        "rocher"
+       ],
+       "كأنها": [
+        "comme si elle était",
+        "كَأَنَّ",
+        "x",
+        "comme si"
+       ],
+       "حلم": [
+        "un rêve",
+        "حُلْمٌ",
+        "n",
+        "rêve"
+       ],
+       "نسي": [
+        "avait oublié",
+        "نَسِيَ",
+        "v",
+        "oublier"
+       ],
+       "يستيقظ": [
+        "se réveiller",
+        "اِسْتَيْقَظَ",
+        "v",
+        "se réveiller"
+       ]
+      }
+     },
+     {
+      "ar": "لَمْ يَرَهَا مُنْذُ ثَمَانِي سَنَوَاتٍ، وَمَعَ ذَلِكَ بَدَا لَهُ أَنَّ الْمَدِينَةَ لَمْ تَتَحَرَّكْ مِنْ مَكَانِهَا، وَأَنَّ الْوَحِيدَ الَّذِي تَغَيَّرَ هُوَ نَفْسُهُ.",
+      "fr": "Il ne l'avait pas vue depuis huit ans, et pourtant il lui sembla que la ville n'avait pas bougé de sa place, et que le seul à avoir changé, c'était lui.",
+      "g": {
+       "يرها": [
+        "il la vit",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "ثماني": [
+        "huit",
+        "ثَمَانٍ",
+        "n",
+        "huit"
+       ],
+       "سنوات": [
+        "années",
+        "سَنَةٌ",
+        "n",
+        "année"
+       ],
+       "ومع": [
+        "et avec",
+        "مَعَ",
+        "r",
+        "avec"
+       ],
+       "ذلك": [
+        "cela",
+        "ذَلِكَ",
+        "t",
+        "cela"
+       ],
+       "بدا": [
+        "il sembla",
+        "بَدَا",
+        "v",
+        "sembler"
+       ],
+       "له": [
+        "à lui",
+        "لَهُ",
+        "r"
+       ],
+       "وأن": [
+        "et que",
+        "أَنَّ",
+        "c",
+        "que"
+       ],
+       "المدينة": [
+        "la ville",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ],
+       "تتحرك": [
+        "bouger",
+        "تَحَرَّكَ",
+        "v",
+        "bouger"
+       ],
+       "مكانها": [
+        "sa place",
+        "مَكَانٌ",
+        "n",
+        "lieu, place"
+       ],
+       "الوحيد": [
+        "le seul",
+        "وَحِيدٌ",
+        "a",
+        "seul"
+       ],
+       "تغير": [
+        "a changé",
+        "تَغَيَّرَ",
+        "v",
+        "changer"
+       ],
+       "نفسه": [
+        "lui-même",
+        "نَفْسٌ",
+        "n",
+        "soi-même"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَتِ الْجُسُورُ كَعَادَتِهَا تَمْتَدُّ فَوْقَ الْوَادِي، وَاحِدًا بَعْدَ الْآخَرِ، كَأَنَّ الْمَدِينَةَ تَخَافُ أَنْ تَنْقَطِعَ عَنْ نَفْسِهَا.",
+      "fr": "Les ponts s'étendaient, comme toujours, au-dessus de la vallée, l'un après l'autre, comme si la ville craignait de se couper d'elle-même.",
+      "g": {
+       "كانت": [
+        "étaient",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "الجسور": [
+        "les ponts",
+        "جِسْرٌ",
+        "n",
+        "pont"
+       ],
+       "كعادتها": [
+        "comme à son habitude",
+        "عَادَةٌ",
+        "n",
+        "habitude"
+       ],
+       "تمتد": [
+        "s'étendaient",
+        "اِمْتَدَّ",
+        "v",
+        "s'étendre"
+       ],
+       "الوادي": [
+        "la vallée",
+        "وَادٍ",
+        "n",
+        "vallée"
+       ],
+       "واحدا": [
+        "l'un",
+        "وَاحِدٌ",
+        "n",
+        "un"
+       ],
+       "الآخر": [
+        "l'autre",
+        "آخَرُ",
+        "n",
+        "autre"
+       ],
+       "كأن": [
+        "comme si",
+        "كَأَنَّ",
+        "x"
+       ],
+       "تخاف": [
+        "craignait",
+        "خَافَ",
+        "v",
+        "craindre"
+       ],
+       "تنقطع": [
+        "se couper",
+        "اِنْقَطَعَ",
+        "v",
+        "se couper"
+       ],
+       "نفسها": [
+        "elle-même",
+        "نَفْسٌ",
+        "n",
+        "soi-même"
+       ],
+       "المدينة": [
+        "la ville",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ]
+      }
+     },
+     {
+      "ar": "تَنَهَّدَ يَاسِينٌ؛ فَالْمَرْءُ يَعْرِفُ الْحَنِينَ حِينَ يَبْتَعِدُ، وَلَا يَعْرِفُ ثِقْلَهُ إِلَّا حِينَ يَعُودُ.",
+      "fr": "Yacine soupira : on connaît la nostalgie quand on s'éloigne, mais on n'en connaît le poids que lorsqu'on revient.",
+      "g": {
+       "تنهد": [
+        "soupira",
+        "تَنَهَّدَ",
+        "v",
+        "soupirer"
+       ],
+       "فالمرء": [
+        "car l'homme (on)",
+        "مَرْءٌ",
+        "n",
+        "homme, personne"
+       ],
+       "يعرف": [
+        "connaît",
+        "عَرَفَ",
+        "v",
+        "connaître"
+       ],
+       "الحنين": [
+        "la nostalgie",
+        "حَنِينٌ",
+        "n",
+        "nostalgie"
+       ],
+       "يبتعد": [
+        "s'éloigne",
+        "اِبْتَعَدَ",
+        "v",
+        "s'éloigner"
+       ],
+       "ولا": [
+        "et ne… pas",
+        "لَا",
+        "x"
+       ],
+       "ثقله": [
+        "son poids",
+        "ثِقْلٌ",
+        "n",
+        "poids"
+       ],
+       "يعود": [
+        "revient",
+        "عَادَ",
+        "v",
+        "revenir"
+       ],
+       "ياسين": [
+        "Yacine",
+        "يَاسِينٌ",
+        "np"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "كَانَتْ فِي جَيْبِهِ رِسَالَةٌ رَسْمِيَّةٌ تُعَيِّنُهُ مُشْرِفًا عَلَى تَرْمِيمِ الْجِسْرِ الْمُعَلَّقِ الْقَدِيمِ، ذَلِكَ الْجِسْرِ الَّذِي عَبَرَهُ طِفْلًا مِئَاتِ الْمَرَّاتِ دُونَ أَنْ يَنْظُرَ مَرَّةً وَاحِدَةً إِلَى الْهُوَّةِ تَحْتَهُ.",
+      "fr": "Dans sa poche se trouvait une lettre officielle le nommant responsable de la restauration du vieux pont suspendu, ce pont qu'enfant il avait traversé des centaines de fois sans jamais regarder le gouffre sous ses pieds.",
+      "g": {
+       "جيبه": [
+        "sa poche",
+        "جَيْبٌ",
+        "n",
+        "poche"
+       ],
+       "رسالة": [
+        "une lettre",
+        "رِسَالَةٌ",
+        "n",
+        "lettre"
+       ],
+       "رسمية": [
+        "officielle",
+        "رَسْمِيٌّ",
+        "a",
+        "officiel"
+       ],
+       "تعينه": [
+        "le nomme",
+        "عَيَّنَ",
+        "v",
+        "nommer"
+       ],
+       "مشرفا": [
+        "responsable",
+        "مُشْرِفٌ",
+        "n",
+        "superviseur"
+       ],
+       "ترميم": [
+        "la restauration",
+        "تَرْمِيمٌ",
+        "n",
+        "restauration"
+       ],
+       "الجسر": [
+        "le pont",
+        "جِسْرٌ",
+        "n",
+        "pont"
+       ],
+       "المعلق": [
+        "suspendu",
+        "مُعَلَّقٌ",
+        "a",
+        "suspendu"
+       ],
+       "القديم": [
+        "vieux",
+        "قَدِيمٌ",
+        "a",
+        "ancien"
+       ],
+       "الجسر#2": [
+        "pont",
+        "جِسْرٌ",
+        "n",
+        "pont"
+       ],
+       "عبره": [
+        "l'avait traversé",
+        "عَبَرَ",
+        "v",
+        "traverser"
+       ],
+       "طفلا": [
+        "enfant",
+        "طِفْلٌ",
+        "n",
+        "enfant"
+       ],
+       "مئات": [
+        "des centaines de",
+        "مِئَاتٌ",
+        "n",
+        "centaines"
+       ],
+       "المرات": [
+        "fois",
+        "مَرَّةٌ",
+        "n",
+        "fois"
+       ],
+       "ينظر": [
+        "regarder",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "مرة": [
+        "une fois",
+        "مَرَّةٌ",
+        "n",
+        "fois"
+       ],
+       "واحدة": [
+        "seule",
+        "وَاحِدٌ",
+        "a",
+        "un"
+       ],
+       "الهوة": [
+        "le gouffre",
+        "هُوَّةٌ",
+        "n",
+        "gouffre"
+       ],
+       "تحته": [
+        "sous lui",
+        "تَحْتَ",
+        "r",
+        "sous"
+       ]
+      }
+     },
+     {
+      "ar": "وَالْيَوْمَ، وَقَدْ صَارَ مُهَنْدِسًا فِي الثَّلَاثِينَ مِنْ عُمُرِهِ، عَادَ لِيُرَمِّمَ مَا كَانَ يَظُنُّهُ أَبَدِيًّا.",
+      "fr": "Et aujourd'hui, devenu ingénieur à trente ans, il revenait restaurer ce qu'il avait cru éternel.",
+      "g": {
+       "واليوم": [
+        "et aujourd'hui",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "وقد": [
+        "alors qu'il",
+        "قَدْ",
+        "x"
+       ],
+       "صار": [
+        "était devenu",
+        "صَارَ",
+        "v",
+        "devenir"
+       ],
+       "مهندسا": [
+        "ingénieur",
+        "مُهَنْدِسٌ",
+        "n",
+        "ingénieur"
+       ],
+       "الثلاثين": [
+        "trente (ans)",
+        "ثَلَاثُونَ",
+        "n",
+        "trente"
+       ],
+       "عمره": [
+        "son âge",
+        "عُمُرٌ",
+        "n",
+        "âge"
+       ],
+       "عاد": [
+        "revint",
+        "عَادَ",
+        "v",
+        "revenir"
+       ],
+       "ليرمم": [
+        "pour restaurer",
+        "رَمَّمَ",
+        "v",
+        "restaurer"
+       ],
+       "ما": [
+        "ce que",
+        "مَا",
+        "p"
+       ],
+       "يظنه": [
+        "le croyait",
+        "ظَنَّ",
+        "v",
+        "croire"
+       ],
+       "أبديا": [
+        "éternel",
+        "أَبَدِيٌّ",
+        "a",
+        "éternel"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ لِنَفْسِهِ إِنَّ الْأَمْرَ لَنْ يَكُونَ أَصْعَبَ مِنْ حِسَابِ الْأَحْمَالِ وَالْإِجْهَادَاتِ، وَلَمْ يَكُنْ يَدْرِي أَنَّ أَصْعَبَ الْحِسَابَاتِ هِيَ تِلْكَ الَّتِي لَا تَظْهَرُ عَلَى الشَّاشَاتِ.",
+      "fr": "Il se dit que l'affaire ne serait pas plus ardue qu'un calcul de charges et de contraintes, sans savoir que les calculs les plus difficiles sont ceux qui n'apparaissent pas sur les écrans.",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "لنفسه": [
+        "à lui-même",
+        "نَفْسٌ",
+        "n",
+        "soi-même"
+       ],
+       "الأمر": [
+        "l'affaire",
+        "أَمْرٌ",
+        "n",
+        "affaire"
+       ],
+       "أصعب": [
+        "plus difficile",
+        "أَصْعَبُ",
+        "a",
+        "plus difficile"
+       ],
+       "حساب": [
+        "un calcul de",
+        "حِسَابٌ",
+        "n",
+        "calcul"
+       ],
+       "الأحمال": [
+        "les charges",
+        "حِمْلٌ",
+        "n",
+        "charge"
+       ],
+       "والإجهادات": [
+        "et les contraintes",
+        "إِجْهَادٌ",
+        "n",
+        "contrainte"
+       ],
+       "ولم": [
+        "et ne… pas",
+        "لَمْ",
+        "x"
+       ],
+       "يكن": [
+        "était",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "يدري": [
+        "savait",
+        "دَرَى",
+        "v",
+        "savoir"
+       ],
+       "أصعب#2": [
+        "les plus difficiles",
+        "أَصْعَبُ",
+        "a",
+        "plus difficile"
+       ],
+       "الحسابات": [
+        "calculs",
+        "حِسَابٌ",
+        "n",
+        "calcul"
+       ],
+       "تظهر": [
+        "apparaissent",
+        "ظَهَرَ",
+        "v",
+        "apparaître"
+       ],
+       "الشاشات": [
+        "les écrans",
+        "شَاشَةٌ",
+        "n",
+        "écran"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الْأَوَّلُ: الْعَوْدَةُ",
+   "titreFr": "Chapitre 1 : Le retour"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "وَقَفَتِ السَّيَّارَةُ أَمَامَ بَيْتٍ قَدِيمٍ فِي حَيِّ السُّوَيْقَةِ، حَيْثُ تَتَسَلَّقُ الْأَزِقَّةُ الضَّيِّقَةُ الْمُنْحَدَرَ كَمَا يَتَسَلَّقُ الشَّيْخُ دَرَجَ الْمَسْجِدِ، بِبُطْءٍ وَعِنَادٍ.",
+      "fr": "Le taxi s'arrêta devant une vieille maison du quartier de la Souika, où les ruelles étroites escaladent la pente comme un vieillard monte les marches de la mosquée, avec lenteur et obstination.",
+      "g": {
+       "وقفت": [
+        "s'arrêta",
+        "وَقَفَ",
+        "v",
+        "s'arrêter"
+       ],
+       "السيارة": [
+        "le taxi (la voiture)",
+        "سَيَّارَةٌ",
+        "n",
+        "voiture"
+       ],
+       "بيت": [
+        "une maison",
+        "بَيْتٌ",
+        "n",
+        "maison"
+       ],
+       "قديم": [
+        "ancienne",
+        "قَدِيمٌ",
+        "a",
+        "ancien"
+       ],
+       "حي": [
+        "quartier",
+        "حَيٌّ",
+        "n",
+        "quartier"
+       ],
+       "السويقة": [
+        "de la Souika",
+        "السُّوَيْقَةُ",
+        "np"
+       ],
+       "حيث": [
+        "où",
+        "حَيْثُ",
+        "c",
+        "où"
+       ],
+       "تتسلق": [
+        "escaladent",
+        "تَسَلَّقَ",
+        "v",
+        "escalader"
+       ],
+       "الأزقة": [
+        "les ruelles",
+        "زُقَاقٌ",
+        "n",
+        "ruelle"
+       ],
+       "الضيقة": [
+        "étroites",
+        "ضَيِّقٌ",
+        "a",
+        "étroit"
+       ],
+       "المنحدر": [
+        "la pente",
+        "مُنْحَدَرٌ",
+        "n",
+        "pente"
+       ],
+       "كما": [
+        "comme",
+        "كَمَا",
+        "c"
+       ],
+       "يتسلق": [
+        "monte",
+        "تَسَلَّقَ",
+        "v",
+        "escalader"
+       ],
+       "الشيخ": [
+        "le vieillard",
+        "شَيْخٌ",
+        "n",
+        "vieillard"
+       ],
+       "درج": [
+        "les marches de",
+        "دَرَجٌ",
+        "n",
+        "marches"
+       ],
+       "المسجد": [
+        "la mosquée",
+        "مَسْجِدٌ",
+        "n",
+        "mosquée"
+       ],
+       "ببطء": [
+        "avec lenteur",
+        "بُطْءٌ",
+        "n",
+        "lenteur"
+       ],
+       "وعناد": [
+        "et obstination",
+        "عِنَادٌ",
+        "n",
+        "obstination"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَتْ أُمُّهُ خَدِيجَةُ وَاقِفَةً عَلَى الْعَتَبَةِ، تَمْسَحُ يَدَيْهَا فِي مِئْزَرِهَا وَتُحَاوِلُ أَنْ تُخْفِيَ دَمْعَةً لَمْ تُطِعْهَا.",
+      "fr": "Sa mère Khadija se tenait sur le seuil, s'essuyant les mains à son tablier et tentant de cacher une larme qui ne lui avait pas obéi.",
+      "g": {
+       "كانت": [
+        "était",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "أمه": [
+        "sa mère",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "خديجة": [
+        "Khadija",
+        "خَدِيجَةُ",
+        "np"
+       ],
+       "واقفة": [
+        "debout",
+        "وَاقِفٌ",
+        "a",
+        "debout"
+       ],
+       "العتبة": [
+        "le seuil",
+        "عَتَبَةٌ",
+        "n",
+        "seuil"
+       ],
+       "تمسح": [
+        "essuyant",
+        "مَسَحَ",
+        "v",
+        "essuyer"
+       ],
+       "يديها": [
+        "ses mains",
+        "يَدٌ",
+        "n",
+        "main"
+       ],
+       "مئزرها": [
+        "son tablier",
+        "مِئْزَرٌ",
+        "n",
+        "tablier"
+       ],
+       "وتحاول": [
+        "et tentant",
+        "حَاوَلَ",
+        "v",
+        "essayer"
+       ],
+       "تخفي": [
+        "cacher",
+        "أَخْفَى",
+        "v",
+        "cacher"
+       ],
+       "دمعة": [
+        "une larme",
+        "دَمْعَةٌ",
+        "n",
+        "larme"
+       ],
+       "تطعها": [
+        "lui avait obéi",
+        "أَطَاعَ",
+        "v",
+        "obéir"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "«لَقَدْ عُدْتَ بِلَهْجَةٍ لَا أَفْهَمُهَا يَا وَلَدِي، فَهَلْ نَسِيتَ كَلَامَ أَهْلِكَ؟»",
+      "fr": "« Tu es revenu avec un accent que je ne comprends pas, mon fils ; as-tu oublié le parler des tiens ? »",
+      "g": {
+       "عدت": [
+        "tu es revenu",
+        "عَادَ",
+        "v",
+        "revenir"
+       ],
+       "بلهجة": [
+        "avec un accent",
+        "لَهْجَةٌ",
+        "n",
+        "accent, parler"
+       ],
+       "أفهمها": [
+        "je la comprends",
+        "فَهِمَ",
+        "v",
+        "comprendre"
+       ],
+       "ولدي": [
+        "mon fils",
+        "وَلَدٌ",
+        "n",
+        "garçon, fils"
+       ],
+       "فهل": [
+        "alors est-ce que",
+        "هَلْ",
+        "x"
+       ],
+       "نسيت": [
+        "as oublié",
+        "نَسِيَ",
+        "v",
+        "oublier"
+       ],
+       "كلام": [
+        "le parler de",
+        "كَلَامٌ",
+        "n",
+        "parole"
+       ],
+       "أهلك": [
+        "les tiens",
+        "أَهْلٌ",
+        "n",
+        "famille, gens"
+       ]
+      }
+     },
+     {
+      "ar": "ضَحِكَ يَاسِينٌ وَقَبَّلَ رَأْسَهَا، ثُمَّ قَالَ: «لَمْ أَنْسَ شَيْئًا يَا أُمِّي، وَلَكِنَّ لِسَانِي تَعَوَّدَ الْغُرْبَةَ.»",
+      "fr": "Yacine rit et lui embrassa la tête, puis dit : « Je n'ai rien oublié, maman, mais ma langue s'est habituée à l'exil. »",
+      "g": {
+       "ضحك": [
+        "rit",
+        "ضَحِكَ",
+        "v",
+        "rire"
+       ],
+       "ياسين": [
+        "Yacine",
+        "يَاسِينٌ",
+        "np"
+       ],
+       "وقبل": [
+        "et embrassa",
+        "قَبَّلَ",
+        "v",
+        "embrasser"
+       ],
+       "رأسها": [
+        "sa tête",
+        "رَأْسٌ",
+        "n",
+        "tête"
+       ],
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "أنس": [
+        "j'ai oublié",
+        "نَسِيَ",
+        "v",
+        "oublier"
+       ],
+       "شيئا": [
+        "quelque chose",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ],
+       "أمي": [
+        "maman",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "ولكن": [
+        "mais",
+        "لَكِنَّ",
+        "x",
+        "mais"
+       ],
+       "لساني": [
+        "ma langue",
+        "لِسَانٌ",
+        "n",
+        "langue"
+       ],
+       "تعود": [
+        "s'est habitué à",
+        "تَعَوَّدَ",
+        "v",
+        "s'habituer"
+       ],
+       "الغربة": [
+        "l'exil",
+        "غُرْبَةٌ",
+        "n",
+        "exil"
+       ]
+      }
+     },
+     {
+      "ar": "«الْغُرْبَةُ تُشْفَى بِطَبَقٍ مِنَ الشَّخْشُوخَةِ السَّاخِنَةِ، فَتَعَالَ.»",
+      "fr": "« L'exil se guérit avec un plat de chakhchoukha bien chaude ; viens donc. »",
+      "g": {
+       "تشفى": [
+        "se guérit",
+        "شُفِيَ",
+        "v",
+        "guérir"
+       ],
+       "بطبق": [
+        "avec un plat",
+        "طَبَقٌ",
+        "n",
+        "plat"
+       ],
+       "من": [
+        "de",
+        "مِنْ",
+        "r"
+       ],
+       "الشخشوخة": [
+        "chakhchoukha (plat local)",
+        "شَخْشُوخَةٌ",
+        "n",
+        "chakhchoukha"
+       ],
+       "الساخنة": [
+        "chaude",
+        "سَاخِنٌ",
+        "a",
+        "chaud"
+       ],
+       "فتعال": [
+        "alors viens",
+        "تَعَالَ",
+        "v",
+        "venir"
+       ],
+       "الغربة": [
+        "l'exil",
+        "غُرْبَةٌ",
+        "n",
+        "exil"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "جَلَسَا حَوْلَ الْمَائِدَةِ، وَرَاحَتْ تَسْأَلُهُ عَنِ الطَّقْسِ وَالْقِطَارِ وَالْجِيرَانِ، وَتُؤَجِّلُ السُّؤَالَ الَّذِي تَحْمِلُهُ فِي صَدْرِهَا.",
+      "fr": "Ils s'assirent autour de la table, et elle se mit à l'interroger sur le temps, le train et les voisins, remettant à plus tard la question qu'elle portait dans sa poitrine.",
+      "g": {
+       "جلسا": [
+        "s'assirent",
+        "جَلَسَ",
+        "v",
+        "s'asseoir"
+       ],
+       "المائدة": [
+        "la table",
+        "مَائِدَةٌ",
+        "n",
+        "table"
+       ],
+       "وراحت": [
+        "et se mit à",
+        "رَاحَ",
+        "v",
+        "se mettre à"
+       ],
+       "تسأله": [
+        "l'interroger",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "عن": [
+        "sur",
+        "عَنْ",
+        "r"
+       ],
+       "الطقس": [
+        "le temps (météo)",
+        "طَقْسٌ",
+        "n",
+        "météo"
+       ],
+       "والقطار": [
+        "et le train",
+        "قِطَارٌ",
+        "n",
+        "train"
+       ],
+       "والجيران": [
+        "et les voisins",
+        "جَارٌ",
+        "n",
+        "voisin"
+       ],
+       "وتؤجل": [
+        "remettant à plus tard",
+        "أَجَّلَ",
+        "v",
+        "reporter"
+       ],
+       "السؤال": [
+        "la question",
+        "سُؤَالٌ",
+        "n",
+        "question"
+       ],
+       "تحمله": [
+        "elle portait",
+        "حَمَلَ",
+        "v",
+        "porter"
+       ],
+       "صدرها": [
+        "sa poitrine",
+        "صَدْرٌ",
+        "n",
+        "poitrine"
+       ]
+      }
+     },
+     {
+      "ar": "وَأَخِيرًا قَالَتْ وَهِيَ تَصُبُّ لَهُ الْقَهْوَةَ: «سَمِعْتُ أَنَّهُمْ سَيُوكِلُونَ إِلَيْكَ أَمْرَ الْجِسْرِ الْقَدِيمِ. اِحْذَرْ يَا يَاسِينُ، فَهَذَا الْجِسْرُ لَا يُحِبُّ الْغُرَبَاءَ.»",
+      "fr": "Enfin, tout en lui versant le café, elle dit : « J'ai entendu dire qu'on allait te confier le vieux pont. Prends garde, Yacine : ce pont n'aime pas les étrangers. »",
+      "g": {
+       "وأخيرا": [
+        "et enfin",
+        "أَخِيرًا",
+        "d",
+        "enfin"
+       ],
+       "قالت": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "وهي": [
+        "tandis qu'elle",
+        "هِيَ",
+        "p"
+       ],
+       "تصب": [
+        "versait",
+        "صَبَّ",
+        "v",
+        "verser"
+       ],
+       "القهوة": [
+        "le café",
+        "قَهْوَةٌ",
+        "n",
+        "café"
+       ],
+       "سمعت": [
+        "j'ai entendu",
+        "سَمِعَ",
+        "v",
+        "entendre"
+       ],
+       "أنهم": [
+        "qu'ils",
+        "أَنَّ",
+        "c",
+        "que"
+       ],
+       "سيوكلون": [
+        "ils confieront",
+        "أَوْكَلَ",
+        "v",
+        "confier"
+       ],
+       "إليك": [
+        "à toi",
+        "إِلَى",
+        "r"
+       ],
+       "أمر": [
+        "la charge de",
+        "أَمْرٌ",
+        "n",
+        "affaire"
+       ],
+       "الجسر": [
+        "du pont",
+        "جِسْرٌ",
+        "n",
+        "pont"
+       ],
+       "القديم": [
+        "vieux",
+        "قَدِيمٌ",
+        "a",
+        "ancien"
+       ],
+       "احذر": [
+        "prends garde",
+        "حَذِرَ",
+        "v",
+        "se méfier"
+       ],
+       "ياسين": [
+        "Yacine",
+        "يَاسِينٌ",
+        "np"
+       ],
+       "فهذا": [
+        "car ce",
+        "هَذَا",
+        "t"
+       ],
+       "الجسر#2": [
+        "pont",
+        "جِسْرٌ",
+        "n",
+        "pont"
+       ],
+       "يحب": [
+        "aime",
+        "أَحَبَّ",
+        "v",
+        "aimer"
+       ],
+       "الغرباء": [
+        "les étrangers",
+        "غَرِيبٌ",
+        "n",
+        "étranger"
+       ]
+      }
+     },
+     {
+      "ar": "«لَسْتُ غَرِيبًا يَا أُمِّي، أَنَا ابْنُ هَذِهِ الْمَدِينَةِ.» فَنَظَرَتْ إِلَيْهِ طَوِيلًا وَقَالَتْ لَهُ: «الْجِسْرُ يَا بُنَيَّ لَا يَسْأَلُ مِنْ أَيْنَ جِئْتَ، بَلْ مِنْ أَيْنَ تَنْظُرُ.»",
+      "fr": "« Je ne suis pas un étranger, maman, je suis un fils de cette ville. » Elle le regarda longuement et dit : « Le pont, mon petit, ne demande pas d'où tu viens, mais d'où tu regardes. »",
+      "g": {
+       "لست": [
+        "je ne suis pas",
+        "لَيْسَ",
+        "v",
+        "ne pas être"
+       ],
+       "غريبا": [
+        "étranger",
+        "غَرِيبٌ",
+        "n",
+        "étranger"
+       ],
+       "ابن": [
+        "fils",
+        "اِبْنٌ",
+        "n",
+        "fils"
+       ],
+       "المدينة": [
+        "ville",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ],
+       "فنظرت": [
+        "alors regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "طويلا": [
+        "longuement",
+        "طَوِيلٌ",
+        "a",
+        "long"
+       ],
+       "وقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "بني": [
+        "mon petit",
+        "اِبْنٌ",
+        "n",
+        "fils"
+       ],
+       "يسأل": [
+        "demande",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "جئت": [
+        "tu es venu",
+        "جَاءَ",
+        "v",
+        "venir"
+       ],
+       "بل": [
+        "mais plutôt",
+        "بَلْ",
+        "c"
+       ],
+       "تنظر": [
+        "tu regardes",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "أمي": [
+        "maman",
+        "أُمٌّ",
+        "n",
+        "mère"
+       ],
+       "الجسر": [
+        "le pont",
+        "جِسْرٌ",
+        "n",
+        "pont"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "فِي الصَّبَاحِ الْبَاكِرِ، وَقَفَ يَاسِينٌ عِنْدَ طَرَفِ الْجِسْرِ وَخُوذَتُهُ الْبَيْضَاءُ عَلَى رَأْسِهِ، يُتَابِعُ الْعُمَّالَ وَهُمْ يَنْصِبُونَ السَّقَالَاتِ تَحْتَ ضَوْءٍ رَمَادِيٍّ.",
+      "fr": "Au petit matin, Yacine se tint à l'extrémité du pont, son casque blanc sur la tête, regardant les ouvriers dresser les échafaudages sous une lumière grise.",
+      "g": {
+       "الصباح": [
+        "le matin",
+        "صَبَاحٌ",
+        "n",
+        "matin"
+       ],
+       "الباكر": [
+        "tôt",
+        "بَاكِرٌ",
+        "a",
+        "matinal"
+       ],
+       "وقف": [
+        "se tint",
+        "وَقَفَ",
+        "v",
+        "se tenir debout"
+       ],
+       "طرف": [
+        "l'extrémité de",
+        "طَرَفٌ",
+        "n",
+        "extrémité"
+       ],
+       "الجسر": [
+        "pont",
+        "جِسْرٌ",
+        "n",
+        "pont"
+       ],
+       "وخوذته": [
+        "son casque",
+        "خُوذَةٌ",
+        "n",
+        "casque"
+       ],
+       "البيضاء": [
+        "blanc",
+        "أَبْيَضُ",
+        "a",
+        "blanc"
+       ],
+       "رأسه": [
+        "sa tête",
+        "رَأْسٌ",
+        "n",
+        "tête"
+       ],
+       "يتابع": [
+        "suivant du regard",
+        "تَابَعَ",
+        "v",
+        "suivre"
+       ],
+       "العمال": [
+        "les ouvriers",
+        "عَامِلٌ",
+        "n",
+        "ouvrier"
+       ],
+       "وهم": [
+        "tandis qu'ils",
+        "هُمْ",
+        "p"
+       ],
+       "ينصبون": [
+        "dressent",
+        "نَصَبَ",
+        "v",
+        "dresser"
+       ],
+       "السقالات": [
+        "les échafaudages",
+        "سَقَالَةٌ",
+        "n",
+        "échafaudage"
+       ],
+       "ضوء": [
+        "une lumière",
+        "ضَوْءٌ",
+        "n",
+        "lumière"
+       ],
+       "رمادي": [
+        "grise",
+        "رَمَادِيٌّ",
+        "a",
+        "gris"
+       ],
+       "ياسين": [
+        "Yacine",
+        "يَاسِينٌ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ الْوَادِي يَهْدِرُ عَلَى عُمْقِ مِئَةِ مِتْرٍ تَحْتَ قَدَمَيْهِ، وَكَانَتِ الْكَوَابِلُ الْفُولَاذِيَّةُ تَئِنُّ كُلَّمَا مَرَّتْ بِهَا رِيحٌ، كَأَنَّهَا تَشْكُو إِلَيْهِ ثِقَلَ الْأَعْوَامِ.",
+      "fr": "La rivière grondait à cent mètres sous ses pieds, et les câbles d'acier gémissaient à chaque souffle de vent, comme pour lui confier le poids des années.",
+      "g": {
+       "الوادي": [
+        "la vallée (le ravin)",
+        "وَادٍ",
+        "n",
+        "vallée"
+       ],
+       "يهدر": [
+        "grondait",
+        "هَدَرَ",
+        "v",
+        "gronder"
+       ],
+       "عمق": [
+        "une profondeur de",
+        "عُمْقٌ",
+        "n",
+        "profondeur"
+       ],
+       "مئة": [
+        "cent",
+        "مِئَةٌ",
+        "n",
+        "cent"
+       ],
+       "متر": [
+        "mètres",
+        "مِتْرٌ",
+        "n",
+        "mètre"
+       ],
+       "قدميه": [
+        "ses pieds",
+        "قَدَمٌ",
+        "n",
+        "pied"
+       ],
+       "وكانت": [
+        "et étaient",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "الكوابل": [
+        "les câbles",
+        "كَابِلٌ",
+        "n",
+        "câble"
+       ],
+       "الفولاذية": [
+        "d'acier",
+        "فُولَاذِيٌّ",
+        "a",
+        "d'acier"
+       ],
+       "تئن": [
+        "gémissaient",
+        "أَنَّ",
+        "v",
+        "gémir"
+       ],
+       "كلما": [
+        "chaque fois que",
+        "كُلَّمَا",
+        "c"
+       ],
+       "مرت": [
+        "passait",
+        "مَرَّ",
+        "v",
+        "passer"
+       ],
+       "بها": [
+        "sur eux",
+        "بِـ",
+        "r"
+       ],
+       "ريح": [
+        "un vent",
+        "رِيحٌ",
+        "n",
+        "vent"
+       ],
+       "تشكو": [
+        "se plaindre",
+        "شَكَا",
+        "v",
+        "se plaindre"
+       ],
+       "ثقل": [
+        "le poids de",
+        "ثِقْلٌ",
+        "n",
+        "poids"
+       ],
+       "الأعوام": [
+        "années",
+        "عَامٌ",
+        "n",
+        "année"
+       ],
+       "كأنها": [
+        "comme si elle était",
+        "كَأَنَّ",
+        "x",
+        "comme si"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "وَعَلَى مَقْرُبَةٍ مِنْهُ، جَلَسَ شَيْخٌ نَحِيلٌ عَلَى حَجَرٍ مُسَطَّحٍ، يَتَأَمَّلُ الدَّعَامَةَ الْغَرْبِيَّةَ بِعَيْنَيْنِ لَا تَرْمُشَانِ، وَلَمْ يَكُنْ عَلَى رَأْسِهِ سِوَى طَاقِيَّةٍ بَيْضَاءَ مِنَ الصُّوفِ.",
+      "fr": "Tout près de lui, un vieil homme maigre était assis sur une pierre plate et contemplait le pilier ouest de ses yeux qui ne clignaient pas ; sur sa tête, rien d'autre qu'une calotte blanche en laine.",
+      "g": {
+       "وعلى": [
+        "et à",
+        "عَلَى",
+        "r"
+       ],
+       "مقربة": [
+        "proximité",
+        "مَقْرُبَةٌ",
+        "n",
+        "proximité"
+       ],
+       "منه": [
+        "de lui",
+        "مِنْ",
+        "r"
+       ],
+       "جلس": [
+        "était assis",
+        "جَلَسَ",
+        "v",
+        "s'asseoir"
+       ],
+       "شيخ": [
+        "un vieil homme",
+        "شَيْخٌ",
+        "n",
+        "vieillard"
+       ],
+       "نحيل": [
+        "maigre",
+        "نَحِيلٌ",
+        "a",
+        "mince"
+       ],
+       "حجر": [
+        "une pierre",
+        "حَجَرٌ",
+        "n",
+        "pierre"
+       ],
+       "مسطح": [
+        "plate",
+        "مُسَطَّحٌ",
+        "a",
+        "plat"
+       ],
+       "يتأمل": [
+        "contemplait",
+        "تَأَمَّلَ",
+        "v",
+        "contempler"
+       ],
+       "الدعامة": [
+        "le pilier",
+        "دِعَامَةٌ",
+        "n",
+        "pilier"
+       ],
+       "الغربية": [
+        "ouest",
+        "غَرْبِيٌّ",
+        "a",
+        "occidental"
+       ],
+       "بعينين": [
+        "de ses deux yeux",
+        "عَيْنٌ",
+        "n",
+        "œil"
+       ],
+       "ترمشان": [
+        "clignent",
+        "رَمَشَ",
+        "v",
+        "cligner"
+       ],
+       "ولم": [
+        "et ne… pas",
+        "لَمْ",
+        "x"
+       ],
+       "يكن": [
+        "y avait",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "رأسه": [
+        "sa tête",
+        "رَأْسٌ",
+        "n",
+        "tête"
+       ],
+       "سوى": [
+        "autre que",
+        "سِوَى",
+        "x"
+       ],
+       "طاقية": [
+        "une calotte",
+        "طَاقِيَّةٌ",
+        "n",
+        "calotte"
+       ],
+       "بيضاء": [
+        "blanche",
+        "أَبْيَضُ",
+        "a",
+        "blanc"
+       ],
+       "الصوف": [
+        "laine",
+        "صُوفٌ",
+        "n",
+        "laine"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ لَهُ الْمُقَاوِلُ هَامِسًا: «هَذَا عَمِّي سَعِيدٌ، أَقْدَمُ بَنَّاءٍ فِي الْمَدِينَةِ. بَنَى نِصْفَ مَا تَرَاهُ، وَرَمَّمَ النِّصْفَ الْآخَرَ، وَلَا يَسْمَعُ كَلَامَ أَحَدٍ.»",
+      "fr": "L'entrepreneur lui souffla : « Voici Ammi Saïd, le plus ancien maçon de la ville. Il a bâti la moitié de ce que tu vois, restauré l'autre moitié, et n'écoute personne. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "المقاول": [
+        "l'entrepreneur",
+        "مُقَاوِلٌ",
+        "n",
+        "entrepreneur"
+       ],
+       "هامسا": [
+        "en chuchotant",
+        "هَامِسٌ",
+        "a",
+        "chuchotant"
+       ],
+       "عمي": [
+        "Ammi (« mon oncle »)",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "سعيد": [
+        "Saïd",
+        "سَعِيدٌ",
+        "np"
+       ],
+       "أقدم": [
+        "le plus ancien",
+        "أَقْدَمُ",
+        "a",
+        "plus ancien"
+       ],
+       "بناء": [
+        "maçon",
+        "بَنَّاءٌ",
+        "n",
+        "maçon"
+       ],
+       "المدينة": [
+        "la ville",
+        "مَدِينَةٌ",
+        "n",
+        "ville"
+       ],
+       "بنى": [
+        "a bâti",
+        "بَنَى",
+        "v",
+        "bâtir"
+       ],
+       "نصف": [
+        "la moitié de",
+        "نِصْفٌ",
+        "n",
+        "moitié"
+       ],
+       "تراه": [
+        "tu vois",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "ورمم": [
+        "et a restauré",
+        "رَمَّمَ",
+        "v",
+        "restaurer"
+       ],
+       "النصف": [
+        "la moitié",
+        "نِصْفٌ",
+        "n",
+        "moitié"
+       ],
+       "الآخر": [
+        "autre",
+        "آخَرُ",
+        "a",
+        "autre"
+       ],
+       "يسمع": [
+        "écoute",
+        "سَمِعَ",
+        "v",
+        "entendre"
+       ],
+       "كلام": [
+        "la parole de",
+        "كَلَامٌ",
+        "n",
+        "parole"
+       ],
+       "أحد": [
+        "personne",
+        "أَحَدٌ",
+        "n",
+        "quelqu'un"
+       ],
+       "ولا": [
+        "et ne… pas",
+        "لَا",
+        "x"
+       ]
+      }
+     },
+     {
+      "ar": "اِقْتَرَبَ يَاسِينٌ وَمَدَّ يَدَهُ مُبْتَسِمًا، فَصَافَحَهُ الشَّيْخُ بِيَدٍ خَشِنَةٍ كَأَنَّهَا قِطْعَةٌ مِنَ الصَّخْرِ، دُونَ أَنْ يَرْفَعَ عَيْنَيْهِ عَنِ الدَّعَامَةِ.",
+      "fr": "Yacine s'approcha et tendit la main avec un sourire ; le vieux la serra d'une main rugueuse comme un morceau de roc, sans lever les yeux du pilier.",
+      "g": {
+       "اقترب": [
+        "s'approcha",
+        "اِقْتَرَبَ",
+        "v",
+        "s'approcher"
+       ],
+       "ياسين": [
+        "Yacine",
+        "يَاسِينٌ",
+        "np"
+       ],
+       "ومد": [
+        "et tendit",
+        "مَدَّ",
+        "v",
+        "tendre"
+       ],
+       "يده": [
+        "sa main",
+        "يَدٌ",
+        "n",
+        "main"
+       ],
+       "مبتسما": [
+        "en souriant",
+        "مُبْتَسِمٌ",
+        "a",
+        "souriant"
+       ],
+       "فصافحه": [
+        "alors lui serra la main",
+        "صَافَحَ",
+        "v",
+        "serrer la main"
+       ],
+       "الشيخ": [
+        "le vieux",
+        "شَيْخٌ",
+        "n",
+        "vieillard"
+       ],
+       "بيد": [
+        "d'une main",
+        "يَدٌ",
+        "n",
+        "main"
+       ],
+       "خشنة": [
+        "rugueuse",
+        "خَشِنٌ",
+        "a",
+        "rugueux"
+       ],
+       "كأنها": [
+        "comme si elle était",
+        "كَأَنَّ",
+        "x"
+       ],
+       "قطعة": [
+        "un morceau",
+        "قِطْعَةٌ",
+        "n",
+        "morceau"
+       ],
+       "الصخر": [
+        "le roc",
+        "صَخْرٌ",
+        "n",
+        "roc"
+       ],
+       "يرفع": [
+        "lever",
+        "رَفَعَ",
+        "v",
+        "lever"
+       ],
+       "عينيه": [
+        "ses yeux",
+        "عَيْنٌ",
+        "n",
+        "œil"
+       ],
+       "الدعامة": [
+        "pilier",
+        "دِعَامَةٌ",
+        "n",
+        "pilier"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "«أَهْلًا بِكَ يَا عَمِّي. أَنَا يَاسِينٌ، الْمُهَنْدِسُ الْجَدِيدُ.»",
+      "fr": "« Bonjour, Ammi. Je suis Yacine, le nouvel ingénieur. »",
+      "g": {
+       "أهلا": [
+        "bienvenue, bonjour",
+        "أَهْلًا",
+        "x"
+       ],
+       "بك": [
+        "à toi",
+        "بِـ",
+        "r"
+       ],
+       "عمي": [
+        "Ammi",
+        "عَمٌّ",
+        "n",
+        "oncle"
+       ],
+       "المهندس": [
+        "l'ingénieur",
+        "مُهَنْدِسٌ",
+        "n",
+        "ingénieur"
+       ],
+       "الجديد": [
+        "nouveau",
+        "جَدِيدٌ",
+        "a",
+        "nouveau"
+       ],
+       "ياسين": [
+        "Yacine",
+        "يَاسِينٌ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "أَجَابَ الشَّيْخُ دُونَ أَنْ يَلْتَفِتَ: «مُهَنْدِسٌ جَدِيدٌ؟ لَقَدْ رَأَيْتُ سَبْعَةً قَبْلَكَ، وَكُلُّهُمْ رَحَلُوا بِأَحْذِيَةٍ نَظِيفَةٍ.»",
+      "fr": "Le vieux répondit sans se retourner : « Un nouvel ingénieur ? J'en ai vu sept avant toi, et tous sont repartis avec des chaussures propres. »",
+      "g": {
+       "أجاب": [
+        "répondit",
+        "أَجَابَ",
+        "v",
+        "répondre"
+       ],
+       "يلتفت": [
+        "se retourner",
+        "اِلْتَفَتَ",
+        "v",
+        "se retourner"
+       ],
+       "مهندس": [
+        "un ingénieur",
+        "مُهَنْدِسٌ",
+        "n",
+        "ingénieur"
+       ],
+       "جديد": [
+        "nouveau",
+        "جَدِيدٌ",
+        "a",
+        "nouveau"
+       ],
+       "رأيت": [
+        "j'ai vu",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "سبعة": [
+        "sept",
+        "سَبْعَةٌ",
+        "n",
+        "sept"
+       ],
+       "قبلك": [
+        "avant toi",
+        "قَبْلَ",
+        "r",
+        "avant"
+       ],
+       "وكلهم": [
+        "et tous",
+        "كُلٌّ",
+        "n",
+        "tout"
+       ],
+       "رحلوا": [
+        "sont partis",
+        "رَحَلَ",
+        "v",
+        "partir"
+       ],
+       "بأحذية": [
+        "avec des chaussures",
+        "حِذَاءٌ",
+        "n",
+        "chaussure"
+       ],
+       "نظيفة": [
+        "propres",
+        "نَظِيفٌ",
+        "a",
+        "propre"
+       ],
+       "الشيخ": [
+        "le vieillard",
+        "شَيْخٌ",
+        "n",
+        "vieillard"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ أَشَارَ بِذَقْنِهِ إِلَى الشَّاشَةِ اللَّوْحِيَّةِ فِي يَدِ يَاسِينٍ وَأَضَافَ: «وَهَذِهِ الْأَرْقَامُ الَّتِي تَحْمِلُهَا، هَلْ تَعْرِفُ الصَّخْرَ؟ هَلْ صَافَحَتْهُ يَوْمًا؟»",
+      "fr": "Puis il désigna du menton la tablette dans la main de Yacine et ajouta : « Et ces chiffres que tu portes, connaissent-ils la pierre ? Lui ont-ils jamais serré la main ? »",
+      "g": {
+       "أشار": [
+        "désigna",
+        "أَشَارَ",
+        "v",
+        "désigner"
+       ],
+       "بذقنه": [
+        "du menton",
+        "ذَقْنٌ",
+        "n",
+        "menton"
+       ],
+       "الشاشة": [
+        "la tablette (l'écran)",
+        "شَاشَةٌ",
+        "n",
+        "écran"
+       ],
+       "اللوحية": [
+        "tactile",
+        "لَوْحِيٌّ",
+        "a",
+        "de tablette"
+       ],
+       "يد": [
+        "la main de",
+        "يَدٌ",
+        "n",
+        "main"
+       ],
+       "ياسين": [
+        "Yacine",
+        "يَاسِينٌ",
+        "np"
+       ],
+       "وأضاف": [
+        "et ajouta",
+        "أَضَافَ",
+        "v",
+        "ajouter"
+       ],
+       "وهذه": [
+        "et ces",
+        "هَذِهِ",
+        "t"
+       ],
+       "الأرقام": [
+        "chiffres",
+        "رَقْمٌ",
+        "n",
+        "chiffre"
+       ],
+       "تحملها": [
+        "tu portes",
+        "حَمَلَ",
+        "v",
+        "porter"
+       ],
+       "تعرف": [
+        "connaissent",
+        "عَرَفَ",
+        "v",
+        "connaître"
+       ],
+       "الصخر": [
+        "la pierre",
+        "صَخْرٌ",
+        "n",
+        "roc"
+       ],
+       "صافحته": [
+        "lui ont serré la main",
+        "صَافَحَ",
+        "v",
+        "serrer la main"
+       ],
+       "يوما": [
+        "jamais",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الثَّانِي: الْوَرْشَةُ",
+   "titreFr": "Chapitre 2 : Le chantier"
+  }
+ ]
+}

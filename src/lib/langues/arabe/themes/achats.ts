@@ -34,11 +34,11 @@ export const ACHATS = themeAr(
 كِيسٌ | sac (en plastique ou en papier) | n | A2 | kīs | أَكْيَاسٌ | أَعْطَانِي الْبَائِعُ كِيسًا. | Le vendeur m'a donné un sac.
 عُلْبَةٌ | boîte | n | A2 | ʿulba | عُلَبٌ | اِشْتَرَيْتُ عُلْبَةَ حَلِيبٍ. | J'ai acheté une boîte de lait.
 قَائِمَةٌ | liste | n | A2 | qāʾima | قَوَائِمُ | كَتَبْتُ قَائِمَةَ الْمُشْتَرَيَاتِ. | J'ai écrit la liste des achats.
-وَزْنٌ | poids | n | A2 | wazn | أَوْزَانٌ | وَزْنُ الْكِيسِ ثَقِيلٌ. | Le poids du sac est lourd.
+وَزْنٌ | poids | n | A2 | wazn | أَوْزَانٌ | وَزْنُ الْكِيسِ ثَقِيلٌ. | Le sac pèse lourd.
 نِصْفٌ | moitié | n | A1 | niṣf | أَنْصَافٌ | أَكَلْتُ نِصْفَ الْكَعْكَةِ. | J'ai mangé la moitié du gâteau.
 رُبْعٌ | quart | n | A2 | rubʿ | أَرْبَاعٌ | اِشْتَرَيْتُ رُبْعَ الْكَعْكَةِ. | J'ai acheté le quart du gâteau.
 دَيْنٌ | dette | n | B1 | dayn | دُيُونٌ | عَلَى الرَّجُلِ دَيْنٌ. | L'homme a une dette.
-رِبْحٌ | gain, bénéfice | n | B1 | ribḥ | أَرْبَاحٌ | رَبِحَ التَّاجِرُ رِبْحًا حَلَالًا. | Le commerçant a fait un gain licite.
+رِبْحٌ | gain, bénéfice | n | B1 | ribḥ | أَرْبَاحٌ | رَبِحَ التَّاجِرُ رِبْحًا حَلَالًا. | Le commerçant a réalisé un bénéfice licite.
 خَسَارَةٌ | perte | n | B2 | khasāra | خَسَائِرُ | تَحَمَّلَ التَّاجِرُ خَسَارَةً كَبِيرَةً. | Le commerçant a subi une grosse perte.
 بَاعَ | vendre | v | A1 | bāʿa | يَبِيعُ · بَيْعٌ | يَبِيعُ الرَّجُلُ الْخُضْرَوَاتِ. | L'homme vend les légumes.
 اِشْتَرَى | acheter | v | A1 | ishtarā | يَشْتَرِي · شِرَاءٌ | اِشْتَرَتْ أُمِّي خُبْزًا. | Ma mère a acheté du pain.

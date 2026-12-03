@@ -1,0 +1,312 @@
+{
+  "id": "tx-a1-ma-famille",
+  "niveau": "A1",
+  "titre": "أُسْرَتِي",
+  "titreFr": "Ma famille",
+  "phrases": [
+    {
+      "ar": "أُسْرَتِي صَغِيرَةٌ وَجَمِيلَةٌ.",
+      "fr": "Ma famille est petite et belle.",
+      "mots": [
+        {
+          "ar": "أُسْرَتِي",
+          "fr": "ma famille",
+          "role": "mubtada",
+          "racine": "أسر",
+          "note": "nom + pronom attaché ـِي (mon, ma) ; le cas est caché par la voyelle ـِ"
+        },
+        {
+          "ar": "صَغِيرَةٌ",
+          "fr": "petite",
+          "role": "khabar",
+          "racine": "صغر",
+          "note": "féminin, comme أُسْرَةٌ ; le tanwīn ـٌ marque le nominatif"
+        },
+        {
+          "ar": "وَجَمِيلَةٌ",
+          "fr": "et belle",
+          "role": "khabar",
+          "racine": "جمل",
+          "note": "وَ « et » + un second prédicat au même cas (ـٌ)"
+        }
+      ],
+      "remarque": "Une phrase nominale : en arabe, il n'y a pas de verbe « être » au présent ; le nom est suivi directement de ce qu'on en dit."
+    },
+    {
+      "ar": "أَبِي مُعَلِّمٌ فِي الْمَدْرَسَةِ.",
+      "fr": "Mon père est enseignant à l'école.",
+      "mots": [
+        {
+          "ar": "أَبِي",
+          "fr": "mon père",
+          "role": "mubtada",
+          "racine": "أبو",
+          "note": "أَبٌ + ـِي (mon) ; sujet, cas caché par ـِي"
+        },
+        {
+          "ar": "مُعَلِّمٌ",
+          "fr": "enseignant",
+          "role": "khabar",
+          "racine": "علم",
+          "note": "nom d'agent : « celui qui enseigne » ; nominatif ـٌ"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de lieu"
+        },
+        {
+          "ar": "الْمَدْرَسَةِ",
+          "fr": "l'école",
+          "role": "majrour",
+          "racine": "درس",
+          "note": "الْ « le, la » + tâ marbûta ; génitif ـِ après فِي"
+        }
+      ],
+      "remarque": "Après la préposition فِي, le nom prend le génitif : la kasra finale de الْمَدْرَسَةِ le montre."
+    },
+    {
+      "ar": "أُمِّي طَبِيبَةٌ فِي الْمُسْتَشْفَى.",
+      "fr": "Ma mère est médecin à l'hôpital.",
+      "mots": [
+        {
+          "ar": "أُمِّي",
+          "fr": "ma mère",
+          "role": "mubtada",
+          "racine": "أمم",
+          "note": "أُمٌّ + ـِي (ma) ; cas caché par ـِي"
+        },
+        {
+          "ar": "طَبِيبَةٌ",
+          "fr": "médecin (femme)",
+          "role": "khabar",
+          "racine": "طبب",
+          "note": "féminin en ـَةٌ ; nominatif ـٌ"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de lieu"
+        },
+        {
+          "ar": "الْمُسْتَشْفَى",
+          "fr": "l'hôpital",
+          "role": "majrour",
+          "racine": "شفي",
+          "note": "lieu où l'on cherche la guérison ; génitif non visible sur l'alif maqṣūra"
+        }
+      ],
+      "remarque": "Le métier s'accorde avec la personne : طَبِيبَةٌ est le féminin de طَبِيبٌ, avec la tâ marbûta."
+    },
+    {
+      "ar": "لِي أَخٌ وَأُخْتٌ.",
+      "fr": "J'ai un frère et une sœur.",
+      "mots": [
+        {
+          "ar": "لِي",
+          "fr": "à moi, j'ai",
+          "role": "majrour",
+          "racine": "",
+          "note": "لِ « à » + ـي « moi » ; ce groupe est placé avant le sujet"
+        },
+        {
+          "ar": "أَخٌ",
+          "fr": "un frère",
+          "role": "mubtada",
+          "racine": "أخو",
+          "note": "sujet placé après ; nominatif ـٌ"
+        },
+        {
+          "ar": "وَأُخْتٌ",
+          "fr": "et une sœur",
+          "role": "mubtada",
+          "racine": "أخو",
+          "note": "وَ « et » + féminin de أَخٌ ; nominatif ـٌ"
+        }
+      ],
+      "remarque": "L'arabe n'a pas de verbe « avoir » : on dit لِي « à moi (il y a) », puis ce qu'on possède."
+    },
+    {
+      "ar": "أَخِي كَبِيرٌ وَأُخْتِي صَغِيرَةٌ.",
+      "fr": "Mon frère est grand et ma sœur est petite.",
+      "mots": [
+        {
+          "ar": "أَخِي",
+          "fr": "mon frère",
+          "role": "mubtada",
+          "racine": "أخو",
+          "note": "أَخٌ + ـِي (mon) ; cas caché par ـِي"
+        },
+        {
+          "ar": "كَبِيرٌ",
+          "fr": "grand",
+          "role": "khabar",
+          "racine": "كبر",
+          "note": "masculin ; nominatif ـٌ"
+        },
+        {
+          "ar": "وَأُخْتِي",
+          "fr": "et ma sœur",
+          "role": "mubtada",
+          "racine": "أخو",
+          "note": "وَ + أُخْتٌ + ـِي (ma) ; cas caché"
+        },
+        {
+          "ar": "صَغِيرَةٌ",
+          "fr": "petite",
+          "role": "khabar",
+          "racine": "صغر",
+          "note": "féminin, comme أُخْتٌ ; nominatif ـٌ"
+        }
+      ],
+      "remarque": "L'adjectif s'accorde en genre : كَبِيرٌ (masculin) pour le frère, صَغِيرَةٌ (féminin) pour la sœur."
+    },
+    {
+      "ar": "نَأْكُلُ مَعًا فِي الْمَطْبَخِ.",
+      "fr": "Nous mangeons ensemble dans la cuisine.",
+      "mots": [
+        {
+          "ar": "نَأْكُلُ",
+          "fr": "nous mangeons",
+          "role": "verbe",
+          "racine": "أكل",
+          "note": "présent : نَـ « nous » ; ـُ final = indicatif"
+        },
+        {
+          "ar": "مَعًا",
+          "fr": "ensemble",
+          "role": "hal",
+          "racine": "",
+          "note": "adverbe à l'accusatif (tanwīn ـًا) : « d'un même ensemble »"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de lieu"
+        },
+        {
+          "ar": "الْمَطْبَخِ",
+          "fr": "la cuisine",
+          "role": "majrour",
+          "racine": "طبخ",
+          "note": "nom de lieu (مَفْعَلٌ) : le lieu où l'on cuisine ; génitif ـِ"
+        }
+      ],
+      "remarque": "Le préfixe نَـ du verbe veut dire « nous » : le sujet est déjà dans le verbe, on ne l'écrit pas."
+    },
+    {
+      "ar": "أُحِبُّ أُسْرَتِي كَثِيرًا.",
+      "fr": "J'aime beaucoup ma famille.",
+      "mots": [
+        {
+          "ar": "أُحِبُّ",
+          "fr": "j'aime",
+          "role": "verbe",
+          "racine": "حبب",
+          "note": "présent : أُ « je » ; la chadda double le ب"
+        },
+        {
+          "ar": "أُسْرَتِي",
+          "fr": "ma famille",
+          "role": "maf3oul",
+          "racine": "أسر",
+          "note": "objet de أُحِبُّ ; l'accusatif est caché par ـِي"
+        },
+        {
+          "ar": "كَثِيرًا",
+          "fr": "beaucoup",
+          "role": "autre",
+          "racine": "كثر",
+          "note": "adverbe de degré ; tanwīn ـًا = accusatif"
+        }
+      ],
+      "remarque": "Un adjectif à l'accusatif indéfini (كَثِيرًا) sert d'adverbe : « beaucoup »."
+    },
+    {
+      "ar": "هِيَ أُسْرَةٌ سَعِيدَةٌ.",
+      "fr": "C'est une famille heureuse.",
+      "mots": [
+        {
+          "ar": "هِيَ",
+          "fr": "elle, c'est",
+          "role": "mubtada",
+          "racine": "",
+          "note": "pronom isolé féminin singulier"
+        },
+        {
+          "ar": "أُسْرَةٌ",
+          "fr": "une famille",
+          "role": "khabar",
+          "racine": "أسر",
+          "note": "indéfini ; nominatif ـٌ"
+        },
+        {
+          "ar": "سَعِيدَةٌ",
+          "fr": "heureuse",
+          "role": "na3t",
+          "racine": "سعد",
+          "note": "adjectif féminin qui suit le nom, même cas (ـٌ)"
+        }
+      ],
+      "remarque": "Nom et adjectif s'accordent : tous deux indéfinis, féminins, au nominatif (ـٌ) : « une famille heureuse »."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Que fait le père ?",
+      "o": [
+        "Il est enseignant",
+        "Il est médecin",
+        "Il est cuisinier"
+      ],
+      "i": "Relis la deuxième phrase.",
+      "e": "أَبِي مُعَلِّمٌ : mon père est enseignant."
+    },
+    {
+      "q": "Où travaille la mère ?",
+      "o": [
+        "À l'hôpital",
+        "À l'école",
+        "Au marché"
+      ],
+      "i": "Relis la troisième phrase.",
+      "e": "أُمِّي طَبِيبَةٌ فِي الْمُسْتَشْفَى : elle est médecin à l'hôpital."
+    },
+    {
+      "q": "Qui y a-t-il dans la famille en plus des parents ?",
+      "o": [
+        "Un frère et une sœur",
+        "Deux frères",
+        "Trois sœurs"
+      ],
+      "i": "Regarde la phrase avec لِي.",
+      "e": "لِي أَخٌ وَأُخْتٌ : j'ai un frère et une sœur."
+    },
+    {
+      "q": "Qui est petit(e) ?",
+      "o": [
+        "La sœur",
+        "Le frère",
+        "Le père"
+      ],
+      "i": "Cherche صَغِيرَةٌ dans la cinquième phrase.",
+      "e": "وَأُخْتِي صَغِيرَةٌ : c'est la sœur qui est petite."
+    },
+    {
+      "q": "Où la famille mange-t-elle ?",
+      "o": [
+        "Dans la cuisine",
+        "À l'école",
+        "À l'hôpital"
+      ],
+      "i": "Relis la sixième phrase.",
+      "e": "نَأْكُلُ مَعًا فِي الْمَطْبَخِ : nous mangeons ensemble dans la cuisine."
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+3501 | اِعْتَرَضَ | s'opposer, objecter | v | 
+3502 | اِعْتَزَّ | être fier | v | 
+3503 | اِعْتَصَمَ | se réfugier (auprès de Dieu), faire un sit-in | v | 
+3504 | اِعْتَقَلَ | arrêter, incarcérer | v | 
+3505 | اِعْتَكَفَ | faire une retraite spirituelle | v | 
+3506 | اِعْتَمَرَ | faire la ʿumra | v | 
+3507 | اِغْتَالَ | assassiner | v | 
+3508 | اِغْتَسَلَ | se laver | v | 
+3509 | اِغْتَنَمَ | saisir (une occasion) | v | 
+3510 | اِفْتَتَحَ | inaugurer, ouvrir | v | 
+3511 | اِفْتَخَرَ | se glorifier | v | 
+3512 | اِفْتَرَضَ | supposer | v | 
+3513 | اِفْتَرَقَ | se séparer | v | 
+3514 | اِفْتَرَى | calomnier, inventer un mensonge | v | 
+3515 | اِفْتَقَدَ | regretter l'absence de | v | 
+3516 | اِفْتَقَرَ | manquer de | v | 
+3517 | اِقْتَبَسَ | citer, emprunter | v | 
+3518 | اِقْتَحَمَ | prendre d'assaut | v | 
+3519 | اِقْتَرَنَ | s'associer, se marier | v | 
+3520 | اِقْتَضَى | exiger, nécessiter | v | 
+3521 | اِقْتَنَى | acquérir | v | 
+3522 | اِقْتَسَمَ | se partager | v | 
+3523 | اِكْتَسَبَ | acquérir, gagner | v | 
+3524 | اِكْتَفَى | se contenter | v | 
+3525 | اِكْتَمَلَ | être complet | v | 
+3526 | اِلْتَبَسَ | être confus, ambigu | v | 
+3527 | اِلْتَحَقَ | s'inscrire, rejoindre | v | 
+3528 | اِلْتَفَتَ | se retourner, prêter attention | v | 
+3529 | اِلْتَقَطَ | ramasser, capter | v | 
+3530 | اِلْتَمَسَ | solliciter | v | 
+3531 | اِمْتَنَعَ | s'abstenir, refuser | v | 
+3532 | اِمْتَثَلَ | obtempérer | v | 
+3533 | اِمْتَحَنَ | examiner, mettre à l'épreuve | v | 
+3534 | اِمْتَازَ | se distinguer | v | 
+3535 | اِنْتَبَهَ | faire attention | v | 
+3536 | اِنْتَحَرَ | se suicider | v | 
+3537 | اِنْتَسَبَ | appartenir, s'affilier | v | 
+3538 | اِنْتَظَمَ | être en ordre, s'organiser | v | 
+3539 | اِنْتَعَشَ | se ranimer | v | 
+3540 | اِنْتَفَضَ | se soulever, tressaillir | v | 
+3541 | اِنْتَفَعَ | profiter | v | 
+3542 | اِنْتَهَجَ | adopter (une méthode) | v | 
+3543 | اِنْتَهَكَ | violer (un droit) | v | 
+3544 | اِنْجَذَبَ | être attiré | v | 
+3545 | اِنْحَازَ | prendre parti | v | 
+3546 | اِنْحَدَرَ | descendre, dériver | v | 
+3547 | اِنْحَسَرَ | se retirer, reculer | v | 
+3548 | اِنْدَفَعَ | se précipiter | v | 
+3549 | اِنْدَلَعَ | éclater (guerre, incendie) | v | 
+3550 | اِنْدَمَجَ | s'intégrer | v | 
+3551 | اِنْزَلَقَ | glisser | v | 
+3552 | اِنْشَغَلَ | être occupé | v | 
+3553 | اِنْشَقَّ | se fendre, faire sécession | v | 
+3554 | اِنْصَاعَ | obéir, se soumettre | v | 
+3555 | اِنْطَفَأَ | s'éteindre | v | 
+3556 | اِنْطَوَى | se replier, impliquer | v | 
+3557 | اِنْعَزَلَ | s'isoler | v | 
+3558 | اِنْعَكَسَ | se refléter | v | 
+3559 | اِنْغَمَسَ | s'immerger | v | 
+3560 | اِنْفَرَدَ | être seul, se singulariser | v | 
+3561 | اِنْفَعَلَ | s'émouvoir, s'énerver | v | 
+3562 | اِنْقَادَ | se laisser conduire | v | 
+3563 | اِنْقَسَمَ | se diviser | v | 
+3564 | اِنْقَضَى | s'écouler, expirer | v | 
+3565 | اِنْقَضَّ | fondre sur | v | 
+3566 | اِنْكَشَفَ | être dévoilé | v | 
+3567 | اِنْكَمَشَ | se contracter | v | 
+3568 | اِنْهَارَ | s'effondrer | v | 
+3569 | اِنْهَزَمَ | être vaincu | v | 
+3570 | اِنْهَمَرَ | tomber à verse | v | 
+3571 | اِسْتِعَارَةٌ | métaphore | n | 
+3572 | كِنَايَةٌ | métonymie, allusion | n | 
+3573 | مَجَازٌ | sens figuré | n | 
+3574 | سَجْعٌ | prose rimée | n | 
+3575 | قَافِيَةٌ | rime | n | 
+3576 | دِيوَانٌ | recueil de poèmes, administration | n | 
+3577 | مَدِيحٌ | éloge | n | 
+3578 | هِجَاءٌ | satire | n | 
+3579 | غَزَلٌ | poésie amoureuse | n | 
+3580 | حَمَاسَةٌ | enthousiasme, héroïsme | n | 
+3581 | نَظْمٌ | versification, mise en vers | n | 
+3582 | بَيِّنَةٌ | preuve évidente | n | 
+3583 | وَصِيَّةٌ | testament, recommandation | n | 
+3584 | وَكَالَةٌ | agence, procuration | n | 
+3585 | وَكِيلٌ | mandataire, agent | n | 
+3586 | كَفِيلٌ | garant | n | 
+3587 | ضَمَانٌ | garantie | n | 
+3588 | رَهْنٌ | gage | n | 
+3589 | بَيْعٌ | vente | n | 
+3590 | شِرَاءٌ | achat | n | 
+3591 | بُطْلَانٌ | nullité | n | 
+3592 | فَسْخٌ | résiliation, annulation | n | 
+3593 | اِسْتِئْنَافٌ | appel (juridique), reprise | n | 
+3594 | اِسْتِقْرَاءٌ | induction | n | 
+3595 | اِسْتِنْتَاجٌ | déduction, conclusion | n | 
+3596 | اِسْتِدْلَالٌ | raisonnement, argumentation | n | 
+3597 | قِيَاسٌ | mesure, analogie, syllogisme | n | 
+3598 | تَصَوُّرٌ | conception, représentation | n | 
+3599 | مَاهِيَّةٌ | essence | n | 
+3600 | جَوْهَرٌ | substance, joyau | n | 
+3601 | عَرَضٌ | accident, symptôme, offre | n | 
+3602 | كَيْفِيَّةٌ | manière, qualité | n | 
+3603 | عِلَّةٌ | cause, maladie | n | 
+3604 | شَرْطٌ | condition | n | 
+3605 | تَعْمِيمٌ | généralisation | n | 
+3606 | تَخْصِيصٌ | spécialisation, affectation | n | 
+3607 | تَجْرِيدٌ | abstraction | n | 
+3608 | تَرْكِيبٌ | composition, structure | n | 
+3609 | مُعَادَلَةٌ | équation | n | 
+3610 | عَادَةٌ | habitude, coutume | n | 
+3611 | عُرْفٌ | usage, coutume | n | 
+3612 | تَقَالِيدُ | traditions | n | 
+3613 | شَعِيرَةٌ | rite | n | 
+3614 | مَرَاسِمُ | cérémonial, protocole | n | 
+3615 | مَوْكِبٌ | cortège | n | 
+3616 | مَسِيرَةٌ | marche, parcours | n | 
+3617 | مِهْرَجَانٌ | festival | n | 
+3618 | فَرْدٌ | individu | n | 
+3619 | جَمَاعَةٌ | groupe, communauté | n | 
+3620 | جَمَاهِيرُ | foules, masses | n | 
+3621 | طَائِفَةٌ | communauté confessionnelle, groupe | n | 
+3622 | مِلَّةٌ | confession, communauté religieuse | n | 
+3623 | عِرْقٌ | race, veine | n | 
+3624 | سُلَالَةٌ | lignée, dynastie | n | 
+3625 | زَعِيمٌ | chef, leader | n | 
+3626 | أَعْيَانٌ | notables | n | 
+3627 | عَامَّةٌ | grand public, gens du commun | n | 
+3628 | نُخْبَةٌ | élite | n | 
+3629 | رَعِيَّةٌ | sujets, administrés | n | 
+3630 | رَاعٍ | berger, gardien | n | 
+3631 | سَيِّدٌ | monsieur, maître, seigneur | n | 
+3632 | سَيِّدَةٌ | madame, dame | n | 
+3633 | آنِسَةٌ | mademoiselle | n | 
+3634 | خَادِمٌ | serviteur | n | 
+3635 | خَادِمَةٌ | servante | n | 
+3636 | قَذَارَةٌ | saleté | n | 
+3637 | طَوَارِئُ | urgences | n | 
+3638 | اِصْطِدَامٌ | collision | n | 
+3639 | رُخْصَةٌ | permis, licence, dispense | n | 
+3640 | وَقُودٌ | carburant | n | 
+3641 | بَنْزِينٌ | essence | n | 
+3642 | مُحَرِّكٌ | moteur | n | 
+3643 | بَطَّارِيَّةٌ | batterie, pile | n | 
+3644 | بُرْكَانٌ | volcan | n | 
+3645 | فَيَضَانٌ | inondation | n | 
+3646 | جَفَافٌ | sécheresse | n | 
+3647 | قَحْطٌ | disette, famine | n | 
+3648 | إِعْصَارٌ | cyclone, ouragan | n | 
+3649 | نَسِيمٌ | brise | n | 
+3650 | شُعَاعٌ | rayon | n | 
+3651 | ضِيَاءٌ | clarté | n | 
+3652 | ظُلْمَةٌ | ténèbres | n | 
+3653 | غُرُوبٌ | coucher (du soleil) | n | 
+3654 | شُرُوقٌ | lever (du soleil) | n | 
+3655 | ظَهِيرَةٌ | plein midi | n | 
+3656 | أُفُقٌ | horizon | n | 
+3657 | مَدَارٌ | orbite, axe | n | 
+3658 | كُسُوفٌ | éclipse solaire | n | 
+3659 | خُسُوفٌ | éclipse lunaire | n | 
+3660 | شَفَقٌ | crépuscule | n | 
+3661 | هَيْئَةٌ | forme, organisme, comité | n | 
+3662 | هَيْكَلٌ | structure, squelette | n | 
+3663 | هَدِيرٌ | grondement | n | 
+3664 | هُجُومِيٌّ | offensif | adj | 
+3665 | هَجْرٌ | abandon, séparation | n | 
+3666 | هَدْمٌ | démolition | n | 
+3667 | هَرَبٌ | fuite | n | 
+3668 | هَزِيمَةٌ | défaite | n | 
+3669 | هَمْسٌ | chuchotement | n | 
+3670 | هَمٌّ | souci, préoccupation | n | 
+3671 | هَوًى | passion, penchant | n | 
+3672 | هَيْبَةٌ | prestige, crainte révérencielle | n | 
+3673 | وَاسِطَةٌ | intermédiaire, moyen | n | 
+3674 | وَافِدٌ | arrivant, délégué | n | 
+3675 | وَثِيقَةٌ | document | n | 
+3676 | وَجْدَانٌ | conscience, sentiment profond | n | 
+3677 | وَجْهَةُ نَظَرٍ | point de vue | n | 
+3678 | وَدِيعَةٌ | dépôt | n | 
+3679 | وَسِيطٌ | médiateur | n | 
+3680 | وَصِيٌّ | tuteur, exécuteur testamentaire | n | 
+3681 | وَضْعٌ | situation, position | n | 
+3682 | وَطْأَةٌ | poids, pression | n | 
+3683 | وَعْيٌ | conscience, prise de conscience | n | 
+3684 | وَفْدٌ | délégation | n | 
+3685 | وَفَاءٌ | fidélité, loyauté | n | 
+3686 | وُقُوعٌ | survenue, chute | n | 
+3687 | وَلَاءٌ | allégeance, loyauté | n | 
+3688 | وَلِيٌّ | tuteur, ami de Dieu, saint | n | 
+3689 | وَهْمٌ | illusion | n | 
+3690 | يَأْسٌ | désespoir | n | 
+3691 | يَقَظَةٌ | éveil, vigilance | n | 
+3692 | يُسْرٌ | facilité | n | 
+3693 | عُسْرٌ | difficulté | n | 
+3694 | أَلِيمٌ | douloureux, pénible | adj | 
+3695 | أَلِيفٌ | familier, domestique | adj | 
+3696 | أَنِيقٌ | élégant | adj | 
+3697 | أَهْلِيٌّ | civil, familial, privé | adj | 
+3698 | أَجْنَبِيٌّ | étranger | adj | 
+3699 | أَصِيلٌ | authentique, originel | adj | 
+3700 | أَسْمَرُ | brun, basané | adj | 
+3701 | أَشْقَرُ | blond | adj | 
+3702 | أَصَمُّ | sourd | adj | 
+3703 | أَعْمَى | aveugle | adj | 
+3704 | أَعْرَجُ | boiteux | adj | 
+3705 | أَخْرَسُ | muet | adj | 
+3706 | أَحْمَقُ | sot, imbécile | adj | 
+3707 | أُمِّيٌّ | analphabète | adj | 
+3708 | بَاسِلٌ | vaillant | adj | 
+3709 | بَارِعٌ | habile, brillant | adj | 
+3710 | بَارِزٌ | saillant, éminent | adj | 
+3711 | بَاهِرٌ | éblouissant | adj | 
+3712 | بَدِيعٌ | admirable, merveilleux | adj | 
+3713 | بَشِعٌ | hideux, atroce | adj | 
+3714 | بَلِيدٌ | lourdaud, stupide | adj | 
+3715 | بَلِيغٌ | éloquent | adj | 
+3716 | بَهِيجٌ | joyeux, splendide | adj | 
+3717 | تَافِهٌ | futile, insignifiant | adj | 
+3718 | تَامٌّ | complet, parfait | adj | 
+3719 | ثَابِتٌ | stable, constant | adj | 
+3720 | ثَرِيٌّ | riche, fortuné | adj | 
+3721 | ثَمِينٌ | précieux | adj | 
+3722 | جَامِدٌ | rigide, figé | adj | 
+3723 | جَذَّابٌ | attrayant, séduisant | adj | 
+3724 | جَرِيءٌ | audacieux | adj | 
+3725 | جَسِيمٌ | considérable, grave | adj | 
+3726 | جَلِيلٌ | auguste, éminent | adj | 
+3727 | جَلِيٌّ | clair, manifeste | adj | 
+3728 | جَوْهَرِيٌّ | essentiel | adj | 
+3729 | حَاقِدٌ | rancunier | adj | 
+3730 | حَرِجٌ | délicat, gênant | adj | 
+3731 | حَسَّاسٌ | sensible | adj | 
+3732 | حَصِينٌ | fortifié, imprenable | adj | 
+3733 | حَقِيرٌ | méprisable, minime | adj | 
+3734 | حَلِيمٌ | clément, patient | adj | 
+3735 | حَمِيدٌ | digne de louange | adj | 
+3736 | حَمِيمٌ | intime, chaleureux | adj | 
+3737 | حَنُونٌ | tendre, affectueux | adj | 
+3738 | حَيِيٌّ | pudique, réservé | adj | 
+3739 | خَاوٍ | vide | adj | 
+3740 | خَبِيثٌ | malfaisant, vil | adj | 
+3741 | خَجُولٌ | timide | adj | 
+3742 | خَشِنٌ | rugueux, rude | adj | 
+3743 | خَفِيٌّ | caché, discret | adj | 
+3744 | خَلَّاقٌ | créatif, créateur | adj | 
+3745 | خَالِدٌ | éternel, immortel | adj | 
+3746 | خَالِصٌ | pur, sincère | adj | 
+3747 | خَاشِعٌ | recueilli, humble devant Dieu | adj | 
+3748 | دَقِيقٌ | précis, fin | adj | 
+3749 | دَنِيءٌ | vil, bas | adj | 
+3750 | دَمِثٌ | affable | adj | 
+3751 | ذَلِيلٌ | humilié | adj | 
+3752 | رَاسِخٌ | solide, enraciné | adj | 
+3753 | رَاضٍ | satisfait | adj | 
+3754 | رَاقٍ | élevé, raffiné | adj | 
+3755 | رَصِينٌ | posé, solide | adj | 
+3756 | رَفِيعٌ | élevé, noble, fin | adj | 
+3757 | رَكِيكٌ | faible, maladroit | adj | 
+3758 | رَهِيبٌ | terrible, redoutable | adj | 
+3759 | رَشِيقٌ | svelte, gracieux | adj | 
+3760 | زَاهِرٌ | florissant | adj | 
+3761 | زَائِدٌ | excédentaire, en plus | adj | 
+3762 | زَائِفٌ | faux, falsifié | adj | 
+3763 | سَاخِنٌ | chaud, brûlant | adj | 
+3764 | سَاذَجٌ | naïf | adj | 
+3765 | سَاخِطٌ | mécontent | adj | 
+3766 | سَامٍ | élevé, sublime | adj | 
+3767 | سَخِيٌّ | généreux | adj | 
+3768 | سَقِيمٌ | malade, défectueux | adj | 
+3769 | سَلِسٌ | fluide, facile | adj | 
+3770 | سَمْحٌ | tolérant, généreux | adj | 
+3771 | سَوِيٌّ | droit, équilibré, normal | adj | 
+3772 | شَاسِعٌ | vaste, lointain | adj | 
+3773 | شَاقٌّ | pénible | adj | 
+3774 | شَامِخٌ | altier, élevé | adj | 
+3775 | شَامِلٌ | global, complet | adj | 
+3776 | شَاذٌّ | anormal, irrégulier | adj | 
+3777 | شَرِسٌ | féroce, agressif | adj | 
+3778 | شَرِيرٌ | méchant, mauvais | adj | 
+3779 | شَرِيفٌ | honorable, noble | adj | 
+3780 | شَرْعِيٌّ | légitime, légal, conforme à la loi religieuse | adj | 
+3781 | شَرْقِيٌّ | oriental | adj | 
+3782 | غَرْبِيٌّ | occidental | adj | 
+3783 | شَمَالِيٌّ | du nord | adj | 
+3784 | جَنُوبِيٌّ | du sud | adj | 
+3785 | شَفَّافٌ | transparent | adj | 
+3786 | شَقِيٌّ | malheureux, infortuné | adj | 
+3787 | شَهِيٌّ | appétissant | adj | 
+3788 | شَهِيرٌ | célèbre | adj | 
+3789 | صَارِمٌ | strict, rigoureux | adj | 
+3790 | صَافٍ | pur, limpide | adj | 
+3791 | صَامِتٌ | silencieux | adj | 
+3792 | صَبُورٌ | patient | adj | 
+3793 | صَرِيحٌ | franc, explicite | adj | 
+3794 | ضَئِيلٌ | minime, frêle | adj | 
+3795 | ضَالٌّ | égaré | adj | 
+3796 | ضَخْمٌ | énorme, volumineux | adj | 
+3797 | ضَرِيرٌ | aveugle | adj | 
+3798 | ضَنِينٌ | avare, réticent | adj | 
+3799 | طَامِعٌ | cupide, ambitieux | adj | 
+3800 | طَرِيفٌ | amusant, original | adj | 
+3801 | طَرِيٌّ | frais, tendre | adj | 
+3802 | طَفِيفٌ | léger, minime | adj | 
+3803 | طَلِيقٌ | libre, délié | adj | 
+3804 | طَمُوحٌ | ambitieux | adj | 
+3805 | طَوْعِيٌّ | volontaire | adj | 
+3806 | ظَاهِرِيٌّ | apparent, extérieur | adj | 
+3807 | ظَرِيفٌ | spirituel, amusant | adj | 
+3808 | ظَلُومٌ | très injuste | adj | 
+3809 | ظَنِّيٌّ | conjectural | adj | 
+3810 | عَابِرٌ | passager, transitoire | adj | 
+3811 | عَاجِزٌ | incapable, impuissant | adj | 
+3812 | عَاجِلٌ | urgent | adj | 
+3813 | عَارٍ | nu | adj | 
+3814 | عَارِضٌ | passager, accidentel | adj | 
+3815 | عَاطِفِيٌّ | sentimental, affectif | adj | 
+3816 | عَامِرٌ | prospère, peuplé | adj | 
+3817 | عَتِيقٌ | ancien, antique | adj | 
+3818 | عَدِيمٌ | dépourvu de | adj | 
+3819 | عَذْبٌ | doux, agréable (eau, voix) | adj | 
+3820 | عَرِيقٌ | de vieille souche, ancien | adj | 
+3821 | عَشْوَائِيٌّ | aléatoire, désordonné | adj | 
+3822 | عَصَبِيٌّ | nerveux | adj | 
+3823 | عَصْرِيٌّ | moderne | adj | 
+3824 | عَطُوفٌ | affectueux, compatissant | adj | 
+3825 | عَفِيفٌ | chaste, intègre | adj | 
+3826 | عَلَنِيٌّ | public, ouvert | adj | 
+3827 | عَلْمَانِيٌّ | laïque | adj | 
+3828 | عَنِيدٌ | têtu | adj | 
+3829 | عَنِيفٌ | violent | adj | 
+3830 | عَوِيصٌ | ardu, abstrus | adj | 
+3831 | عَيِيٌّ | maladroit à parler | adj | 
+3832 | غَامِضٌ | obscur, ambigu | adj | 
+3833 | غَرِيزِيٌّ | instinctif | adj | 
+3834 | غَزِيرٌ | abondant | adj | 
+3835 | غَضٌّ | frais, tendre | adj | 
+3836 | غَفُورٌ | très indulgent (qui pardonne) | adj | 
+3837 | غَلِيظٌ | épais, grossier | adj | 
+3838 | غَيُورٌ | jaloux, zélé | adj | 
+3839 | سَلْطَنَةٌ | sultanat | n | 
+3840 | قَبَلِيَّةٌ | tribalisme | n | 
+3841 | عُنْصُرِيَّةٌ | racisme | n | 
+3842 | طَائِفِيَّةٌ | sectarisme | n | 
+3843 | قَوْمِيَّةٌ | nationalisme | n | 
+3844 | وَطَنِيَّةٌ | patriotisme | n | 
+3845 | اِشْتِرَاكِيَّةٌ | socialisme | n | 
+3846 | رَأْسْمَالِيَّةٌ | capitalisme | n | 
+3847 | اِسْتِعْمَارٌ | colonisation | n | 
+3848 | اِسْتِبْدَادٌ | despotisme | n | 
+3849 | طُغْيَانٌ | tyrannie, démesure | n | 
+3850 | طَاغِيَةٌ | tyran | n | 
+3851 | اِضْطِهَادٌ | persécution | n | 
+3852 | قَمْعٌ | répression | n | 
+3853 | اِعْتِدَاءٌ | agression | n | 
+3854 | عُدْوَانٌ | agression, hostilité | n | 
+3855 | اِنْتِهَاكٌ | violation | n | 
+3856 | تَعْذِيبٌ | torture | n | 
+3857 | تَرْهِيبٌ | intimidation, terrorisation | n | 
+3858 | تَخْوِيفٌ | intimidation | n | 
+3859 | تَهْجِيرٌ | déplacement forcé | n | 
+3860 | نُزُوحٌ | exode | n | 
+3861 | لُجُوءٌ | asile, recours | n | 
+3862 | نَازِحٌ | déplacé | n | 
+3863 | مُخَيَّمٌ | camp | n | 
+3864 | مَجَاعَةٌ | famine | n | 
+3865 | كَارِثَةٌ | catastrophe | n | 
+3866 | مَأْسَاةٌ | tragédie | n | 
+3867 | مَجْزَرَةٌ | massacre | n | 
+3868 | إِبَادَةٌ | extermination | n | 
+3869 | مُقَاوَمَةٌ | résistance | n | 
+3870 | ثَائِرٌ | révolté, insurgé | n | 
+3871 | ثَوْرِيٌّ | révolutionnaire | adj | 
+3872 | مُنَاضِلٌ | militant | n | 
+3873 | مُؤَيِّدٌ | partisan | n | 
+3874 | مُعَارِضٌ | opposant | n | 
+3875 | خَصْمٌ | adversaire | n | 
+3876 | مُنَافِسٌ | concurrent | n | 
+3877 | حَلِيفٌ | allié | n | 
+3878 | عَمِيلٌ | agent, client | n | 
+3879 | جَاسُوسٌ | espion | n | 
+3880 | خَائِنٌ | traître | n | 
+3881 | لِصٌّ | voleur | n | 
+3882 | سَارِقٌ | voleur | n | 
+3883 | قَاتِلٌ | meurtrier | n | 
+3884 | مُهَرِّبٌ | contrebandier | n | 
+3885 | مُخَدِّرَاتٌ | stupéfiants | n | 
+3886 | عِصَابَةٌ | bande, gang | n | 
+3887 | مُسَاهَمَةٌ | contribution | n | 
+3888 | مَرَافِقُ | équipements, infrastructures | n | 
+3889 | خَصْخَصَةٌ | privatisation | n | 
+3890 | تَأْمِيمٌ | nationalisation | n | 
+3891 | كَسَادٌ | marasme, mévente | n | 
+3892 | حَصَادٌ | moisson, récolte | n | 
+3893 | بَذْرٌ | semence, semis | n | 
+3894 | سَمَادٌ | engrais | n | 
+3895 | رَيٌّ | irrigation | n | 
+3896 | مَاشِيَةٌ | bétail | n | 
+3897 | أَنْعَامٌ | bétail, troupeaux | n | 
+3898 | شِرْيَانٌ | artère | n | 
+3899 | وَرِيدٌ | veine | n | 
+3900 | جُمْجُمَةٌ | crâne | n | 
+3901 | ضِلْعٌ | côte, côté (d'une figure) | n | 
+3902 | كَفٌّ | paume, main | n | 
+3903 | مِعْصَمٌ | poignet | n | 
+3904 | ظُفْرٌ | ongle | n | 
+3905 | حَنْجَرَةٌ | larynx, gorge | n | 
+3906 | غُدَّةٌ | glande | n | 
+3907 | مَنَاعَةٌ | immunité | n | 
+3908 | اِلْتِهَابٌ | inflammation | n | 
+3909 | عَقِيمٌ | stérile | adj | 
+3910 | حَمْلٌ | grossesse, port | n | 
+3911 | جَنِينٌ | fœtus | n | 
+3912 | رَضَاعَةٌ | allaitement | n | 
+3913 | مُرَاهَقَةٌ | adolescence | n | 
+3914 | بُلُوغٌ | puberté, majorité | n | 
+3915 | إِعَاقَةٌ | handicap | n | 
+3916 | شَلَلٌ | paralysie | n | 
+3917 | صَمَمٌ | surdité | n | 
+3918 | جُنُونٌ | folie | n | 
+3919 | اِكْتِئَابٌ | dépression | n | 
+3920 | ذُعْرٌ | panique | n | 
+3921 | أَرَقٌ | insomnie | n | 
+3922 | غَيْبُوبَةٌ | coma | n | 
+3923 | إِغْمَاءٌ | évanouissement | n | 
+3924 | نَزِيفٌ | hémorragie | n | 
+3925 | جَبِيرَةٌ | attelle, plâtre | n | 
+3926 | تَخْدِيرٌ | anesthésie | n | 
+3927 | تَطْعِيمٌ | vaccination, greffe | n | 
+3928 | مُسَكِّنٌ | calmant | n | 
+3929 | مَرْهَمٌ | pommade | n | 
+3930 | شَرَابٌ | boisson, sirop | n | 
+3931 | قَطْرَةٌ | goutte | n | 
+3932 | أَثَاثٌ | mobilier | n | 
+3933 | قُفْلٌ | serrure, cadenas | n | 
+3934 | مِطْرَقَةٌ | marteau | n | 
+3935 | مِسْمَارٌ | clou | n | 
+3936 | مِنْشَارٌ | scie | n | 
+3937 | فَأْسٌ | hache | n | 
+3938 | مِعْوَلٌ | pioche | n | 
+3939 | مِجْرَفَةٌ | pelle | n | 
+3940 | سَلَّمٌ | échelle, escalier | n | 
+3941 | عَجَلَةٌ | roue, hâte | n | 
+3942 | دَرَّاجَةٌ نَارِيَّةٌ | moto | n | 
+3943 | شَاحِنَةٌ | camion | n | 
+3944 | قَارِبٌ | barque | n | 
+3945 | مَرْكِبٌ | bateau | n | 
+3946 | مَرْسًى | mouillage, ancrage | n | 
+3947 | مِرْسَاةٌ | ancre | n | 
+3948 | شِرَاعٌ | voile (de bateau) | n | 
+3949 | مِجْدَافٌ | rame | n | 
+3950 | مَلَّاحٌ | marin | n | 
+3951 | رُبَّانٌ | capitaine (de navire) | n | 
+3952 | صَيَّادٌ | chasseur, pêcheur | n | 
+3953 | سِنَّارَةٌ | canne à pêche | n | 
+3954 | عَوَّامَةٌ | bouée | n | 
+3955 | غَوَّاصٌ | plongeur | n | 
+3956 | غَوَّاصَةٌ | sous-marin | n | 
+3957 | مِنْظَارٌ | jumelles, télescope | n | 
+3958 | بُوصَلَةٌ | boussole | n | 
+3959 | مُرْشِدٌ | guide | n | 
+3960 | مُغَامِرٌ | aventurier | n | 
+3961 | مُسْتَكْشِفٌ | explorateur | n | 
+3962 | رَحَّالٌ | voyageur | n | 
+3963 | قَافِلَةٌ | caravane | n | 
+3964 | مَنْزِلَةٌ | rang, étape | n | 
+3965 | مِدْفَأَةٌ | cheminée, chauffage | n | 
+3966 | مُكَيِّفٌ | climatiseur | n | 
+3967 | بَوَّابٌ | portier | n | 
+3968 | حَارِسٌ | gardien | n | 
+3969 | حِرَاسَةٌ | garde, surveillance | n | 
+3970 | مُرَاقِبٌ | contrôleur, observateur | n | 
+3971 | مُرَاقَبَةٌ | surveillance, contrôle | n | 
+3972 | رَقِيبٌ | surveillant, sergent | n | 
+3973 | مُفَتِّشٌ | inspecteur | n | 
+3974 | مُحَقِّقٌ | enquêteur | n | 
+3975 | مُحَلِّلٌ | analyste | n | 
+3976 | بَاحِثٌ | chercheur | n | 
+3977 | مُكْتَشِفٌ | découvreur | n | 
+3978 | مُخْتَرِعٌ | inventeur | n | 
+3979 | مُفَكِّرٌ | penseur | n | 
+3980 | أَدِيبٌ | homme de lettres | n | 
+3981 | نَاقِدٌ | critique | n | 
+3982 | نَاسِخٌ | copiste | n | 
+3983 | خَطَّاطٌ | calligraphe | n | 
+3984 | رَسَّامٌ | peintre, dessinateur | n | 
+3985 | نَحَّاتٌ | sculpteur | n | 
+3986 | مُصَوِّرٌ | photographe | n | 
+3987 | عَازِفٌ | musicien | n | 
+3988 | مُطْرِبٌ | chanteur, artiste | n | 
+3989 | رَاقِصٌ | danseur | n | 
+3990 | مُهَرِّجٌ | clown | n | 
+3991 | سَاحِرٌ | sorcier, magicien | n | 
+3992 | كَاهِنٌ | prêtre, devin | n | 
+3993 | رَاهِبٌ | moine | n | 
+3994 | قِسِّيسٌ | prêtre (chrétien) | n | 
+3995 | أَبْدَى | manifester, exprimer | v | 
+3996 | أَبْقَى | garder, maintenir | v | 
+3997 | أَشْرَفَ | superviser, dominer, être sur le point de | v | 
+3998 | بَاتَ | passer la nuit, devenir | v | 
+3999 | تَفَاءَلَ | être optimiste | v | 
+4000 | دَارَ | tourner, se dérouler | v | 

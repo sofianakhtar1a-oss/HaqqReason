@@ -1,0 +1,326 @@
+1305 | أَنْفَقَ | dépenser | v | A2 | anfaqa | يُنْفِقُ · إِنْفَاقٌ | أَنْفَقَ الرَّجُلُ مَالَهُ فِي سَبِيلِ اللّٰهِ. | L'homme a dépensé son argent pour la cause de Dieu.
+1306 | أَنْكَرَ | nier, désavouer | v | A2 | ankara | يُنْكِرُ · إِنْكَارٌ | أَنْكَرَ الْمُتَّهَمُ التُّهْمَةَ. | L'accusé a nié l'accusation.
+1311 | اِبْتَعَدَ | s'éloigner | v | A2 | ibtaʿada | يَبْتَعِدُ · اِبْتِعَادٌ | اِبْتَعَدَ الْوَلَدُ عَنِ النَّارِ. | L'enfant s'est éloigné du feu.
+1313 | تَجَاوَزَ | dépasser, franchir | v | A2 | tajāwaza | يَتَجَاوَزُ · تَجَاوُزٌ | تَجَاوَزَتِ السَّيَّارَةُ الْحَافِلَةَ. | La voiture a dépassé le bus.
+1314 | تَجَنَّبَ | éviter | v | A2 | tajannaba | يَتَجَنَّبُ · تَجَنُّبٌ | تَجَنَّبَ الطَّالِبُ الْأَخْطَاءَ الْكَثِيرَةَ. | L'élève a évité les nombreuses fautes.
+1315 | تَعَامَلَ | traiter avec, se comporter | v | A2 | taʿāmala | يَتَعَامَلُ · تَعَامُلٌ | يَتَعَامَلُ الْمُعَلِّمُ مَعَ الطُّلَّابِ بِلُطْفٍ. | Le professeur se comporte avec les élèves avec gentillesse.
+1316 | تَفَاهَمَ | s'entendre, se comprendre | v | A2 | tafāhama | يَتَفَاهَمُ · تَفَاهُمٌ | تَفَاهَمَ الْجَارَانِ بَعْدَ حِوَارٍ طَوِيلٍ. | Les deux voisins se sont entendus après un long dialogue.
+1317 | جَاعَ | avoir faim | v | A2 | jāʿa | يَجُوعُ · جُوعٌ | جَاعَ الْوَلَدُ فَأَكَلَ خُبْزًا. | L'enfant a eu faim et a mangé du pain.
+1319 | خَالَفَ | contredire, enfreindre | v | A2 | khālafa | يُخَالِفُ · مُخَالَفَةٌ | مَنْ خَالَفَ الْقَانُونَ دَفَعَ غَرَامَةً. | Celui qui a enfreint la loi a payé une amende.
+1320 | دَامَ | durer, continuer d'être | v | A2 | dāma | يَدُومُ · دَوَامٌ | لَا شَيْءَ يَدُومُ إِلَى الْأَبَدِ. | Rien ne dure éternellement.
+1321 | دَفَنَ | enterrer | v | A2 | dafana | يَدْفِنُ · دَفْنٌ | دَفَنَ النَّاسُ الْمَيِّتَ فِي الْمَقْبَرَةِ. | Les gens ont enterré le défunt au cimetière.
+1322 | دَلَّ | indiquer, guider vers | v | A2 | dalla | يَدُلُّ · دَلَالَةٌ | دَلَّنِي رَجُلٌ عَلَى الطَّرِيقِ. | Un homme m'a indiqué le chemin.
+1323 | رَضِيَ | être satisfait, consentir | v | A2 | raḍiya | يَرْضَى · رِضًا | رَضِيَ الْأَبُ بِنَجَاحِ اِبْنِهِ. | Le père a été satisfait de la réussite de son fils.
+1324 | رَقَصَ | danser | v | A2 | raqaṣa | يَرْقُصُ · رَقْصٌ | رَقَصَتِ الْبِنْتُ فِي الْحَفْلَةِ. | La fille a dansé à la fête.
+1326 | زَعَمَ | prétendre | v | A2 | zaʿama | يَزْعُمُ · زَعْمٌ | زَعَمَ الرَّجُلُ أَنَّهُ يَعْرِفُ الْجَوَابَ. | L'homme a prétendu connaître la réponse.
+1329 | سَرَقَ | voler (dérober) | v | A2 | saraqa | يَسْرِقُ · سَرِقَةٌ | سَرَقَ اللِّصُّ الْحَقِيبَةَ. | Le voleur a volé le sac.
+1330 | سَعَى | s'efforcer, chercher à | v | A2 | saʿā | يَسْعَى · سَعْيٌ | يَسْعَى الطَّالِبُ إِلَى النَّجَاحِ. | L'élève s'efforce de réussir.
+1331 | سَكَتَ | se taire | v | A2 | sakata | يَسْكُتُ · سُكُوتٌ | سَكَتَ الْوَلَدُ وَلَمْ يُجِبْ. | L'enfant s'est tu et n'a pas répondu.
+1332 | سَهِرَ | veiller (la nuit) | v | A2 | sahira | يَسْهَرُ · سَهَرٌ | سَهِرْنَا اللَّيْلَ كُلَّهُ نَتَحَدَّثُ. | Nous avons veillé toute la nuit à bavarder.
+1333 | شَهِدَ | témoigner, assister à | v | A2 | shahida | يَشْهَدُ · شَهَادَةٌ | شَهِدَ الرَّجُلُ أَمَامَ الْقَاضِي. | L'homme a témoigné devant le juge.
+1334 | صَاحَ | crier | v | A2 | ṣāḥa | يَصِيحُ · صِيَاحٌ | صَاحَ الرَّجُلُ مِنَ الْأَلَمِ. | L'homme a crié de douleur.
+1335 | صَرَخَ | hurler | v | A2 | ṣarakha | يَصْرُخُ · صُرَاخٌ | صَرَخَ الطِّفْلُ خَوْفًا مِنَ الظَّلَامِ. | L'enfant a hurlé de peur à cause de l'obscurité.
+1336 | صَلَحَ | être convenable, être bon | v | A2 | ṣalaḥa | يَصْلُحُ · صَلَاحٌ | هٰذَا الْمَاءُ يَصْلُحُ لِلشُّرْبِ. | Cette eau est bonne à boire.
+1337 | ضَغَطَ | presser, faire pression | v | A2 | ḍaghaṭa | يَضْغَطُ · ضَغْطٌ | ضَغَطَ الطَّبِيبُ عَلَى الْجُرْحِ. | Le médecin a pressé la plaie.
+1338 | طَرَدَ | chasser, renvoyer | v | A2 | ṭarada | يَطْرُدُ · طَرْدٌ | طَرَدَ الْمُدِيرُ الْمُوَظَّفَ مِنَ الْعَمَلِ. | Le directeur a renvoyé l'employé du travail.
+1340 | عَاقَبَ | punir | v | A2 | ʿāqaba | يُعَاقِبُ · عِقَابٌ | عَاقَبَ الْمُعَلِّمُ التِّلْمِيذَ الْكَسُولَ. | Le professeur a puni l'élève paresseux.
+1342 | عَجَزَ | être incapable de | v | A2 | ʿajaza | يَعْجِزُ · عَجْزٌ | عَجَزَ الرَّجُلُ عَنْ رَفْعِ الصُّنْدُوقِ. | L'homme a été incapable de soulever la caisse.
+1343 | عَزَمَ | décider, résoudre | v | A2 | ʿazama | يَعْزِمُ · عَزْمٌ | عَزَمْتُ عَلَى السَّفَرِ غَدًا. | J'ai décidé de voyager demain.
+1344 | غَفَرَ | pardonner | v | A2 | ghafara | يَغْفِرُ · مَغْفِرَةٌ | يَغْفِرُ اللّٰهُ الذُّنُوبَ جَمِيعًا. | Dieu pardonne tous les péchés.
+1345 | غَلَبَ | vaincre, dominer | v | A2 | ghalaba | يَغْلِبُ · غَلَبَةٌ | غَلَبَ فَرِيقُنَا الْفَرِيقَ الْآخَرَ. | Notre équipe a vaincu l'autre équipe.
+1346 | فَقَدَ | perdre | v | A2 | faqada | يَفْقِدُ · فَقْدٌ | فَقَدَ الرَّجُلُ مِفْتَاحَهُ فِي السُّوقِ. | L'homme a perdu sa clé au marché.
+1348 | قَبَضَ | saisir, arrêter, toucher (de l'argent) | v | A2 | qabaḍa | يَقْبِضُ · قَبْضٌ | قَبَضَتِ الشُّرْطَةُ عَلَى اللِّصِّ. | La police a arrêté le voleur.
+1349 | قَدِمَ | arriver, venir | v | A2 | qadima | يَقْدَمُ · قُدُومٌ | قَدِمَ الضَّيْفُ مِنْ بَعِيدٍ. | L'invité est arrivé de loin.
+1350 | قَدَرَ | pouvoir, être capable | v | A2 | qadara | يَقْدِرُ · قُدْرَةٌ | لَا يَقْدِرُ الطِّفْلُ عَلَى حَمْلِ الْحَقِيبَةِ. | L'enfant ne peut pas porter le sac.
+1351 | كَادَ | faillir, être sur le point de | v | A2 | kāda | يَكَادُ | كَادَ الْوَلَدُ يَسْقُطُ. | L'enfant a failli tomber.
+1352 | كَثُرَ | être nombreux, se multiplier | v | A2 | kathura | يَكْثُرُ · كَثْرَةٌ | كَثُرَتِ الْأَمْطَارُ فِي الشِّتَاءِ. | Les pluies ont été nombreuses en hiver.
+1353 | كَسَبَ | gagner, acquérir | v | A2 | kasaba | يَكْسِبُ · كَسْبٌ | كَسَبَ الْعَامِلُ رِزْقَهُ بِعَرَقِ جَبِينِهِ. | L'ouvrier a gagné sa vie à la sueur de son front.
+1355 | لَجَأَ | se réfugier, recourir à | v | A2 | lajaʾa | يَلْجَأُ · لُجُوءٌ | لَجَأَ النَّاسُ إِلَى الْجَبَلِ هَرَبًا مِنَ الْفَيَضَانِ. | Les gens se sont réfugiés dans la montagne pour fuir l'inondation.
+1356 | لَحِقَ | rattraper, suivre | v | A2 | laḥiqa | يَلْحَقُ · لَحَاقٌ | أَسْرَعْتُ حَتَّى لَحِقْتُ بِالْحَافِلَةِ. | Je me suis dépêché jusqu'à rattraper le bus.
+1357 | لَقِيَ | rencontrer, trouver | v | A2 | laqiya | يَلْقَى · لِقَاءٌ | لَقِيتُ صَدِيقِي الْقَدِيمَ فِي الْمَدِينَةِ. | J'ai rencontré mon vieil ami en ville.
+1359 | مَضَى | s'écouler, partir | v | A2 | maḍā | يَمْضِي · مُضِيٌّ | مَضَى الْوَقْتُ بِسُرْعَةٍ. | Le temps s'est écoulé vite.
+1360 | مَنَحَ | accorder, octroyer | v | A2 | manaḥa | يَمْنَحُ · مَنْحٌ | مَنَحَتِ الْجَامِعَةُ الطَّالِبَ مِنْحَةً دِرَاسِيَّةً. | L'université a accordé une bourse d'études à l'étudiant.
+1361 | نَشَأَ | grandir, naître, apparaître | v | A2 | nashaʾa | يَنْشَأُ · نُشُوءٌ | نَشَأَ الْوَلَدُ فِي قَرْيَةٍ صَغِيرَةٍ. | L'enfant a grandi dans un petit village.
+1362 | نَصَحَ | conseiller | v | A2 | naṣaḥa | يَنْصَحُ · نَصِيحَةٌ | نَصَحَنِي الطَّبِيبُ بِتَرْكِ السُّكَّرِ. | Le médecin m'a conseillé d'arrêter le sucre.
+1363 | نَصَرَ | secourir, donner la victoire | v | A2 | naṣara | يَنْصُرُ · نَصْرٌ | نَصَرَ اللّٰهُ الْمُؤْمِنِينَ. | Dieu a donné la victoire aux croyants.
+1364 | نَطَقَ | prononcer, parler | v | A2 | naṭaqa | يَنْطِقُ · نُطْقٌ | نَطَقَ الطِّفْلُ كَلِمَتَهُ الْأُولَى. | L'enfant a prononcé son premier mot.
+1365 | نَفَعَ | être utile, profiter à | v | A2 | nafaʿa | يَنْفَعُ · نَفْعٌ | الْعِلْمُ يَنْفَعُ صَاحِبَهُ. | Le savoir profite à celui qui le possède.
+1366 | نَقَصَ | diminuer, manquer | v | A2 | naqaṣa | يَنْقُصُ · نَقْصٌ | نَقَصَ الْمَاءُ فِي الْبِئْرِ. | L'eau a diminué dans le puits.
+1367 | نَهَضَ | se lever, se redresser | v | A2 | nahaḍa | يَنْهَضُ · نُهُوضٌ | نَهَضْتُ مِنَ النَّوْمِ بَاكِرًا. | Je me suis levé tôt.
+1368 | نَوَى | avoir l'intention de | v | A2 | nawā | يَنْوِي · نِيَّةٌ | نَوَى الرَّجُلُ أَنْ يَحُجَّ هٰذَا الْعَامَ. | L'homme a eu l'intention de faire le pèlerinage cette année.
+1369 | هَدَمَ | démolir | v | A2 | hadama | يَهْدِمُ · هَدْمٌ | هَدَمُوا الْبَيْتَ الْقَدِيمَ. | Ils ont démoli la vieille maison.
+1372 | وَسَّعَ | élargir, agrandir | v | A2 | wassaʿa | يُوَسِّعُ · تَوْسِيعٌ | وَسَّعَتِ الْبَلَدِيَّةُ الشَّارِعَ. | La municipalité a élargi la rue.
+1377 | مُدَّةٌ | durée, période | n | A2 | mudda | مُدَدٌ | قَضَيْتُ فِي الْمَدِينَةِ مُدَّةً قَصِيرَةً. | J'ai passé une courte période en ville.
+1378 | مَوْسِمٌ | saison, période | n | A2 | mawsim | مَوَاسِمُ | مَوْسِمُ الْحَصَادِ قَرِيبٌ. | La saison des moissons est proche.
+1379 | ذِكْرَى | souvenir, commémoration | n | A2 | dhikrā | ذِكْرَيَاتٌ | عِنْدِي ذِكْرَى جَمِيلَةٌ مِنْ طُفُولَتِي. | J'ai un beau souvenir de mon enfance.
+1380 | بَشَرٌ | humains, mortels | n | A2 | bashar | - | جَمِيعُ الْبَشَرِ يَحْتَاجُونَ إِلَى الْمَاءِ. | Tous les humains ont besoin d'eau.
+1381 | رُوحٌ | esprit, âme | n | A2 | rūḥ | أَرْوَاحٌ | الصَّلَاةُ غِذَاءٌ لِلرُّوحِ. | La prière est une nourriture pour l'âme.
+1382 | جَسَدٌ | corps | n | A2 | jasad | أَجْسَادٌ | الرِّيَاضَةُ تُقَوِّي الْجَسَدَ. | Le sport fortifie le corps.
+1383 | عَقِيدَةٌ | croyance, doctrine | n | A2 | ʿaqīda | عَقَائِدُ | عَقِيدَةُ التَّوْحِيدِ أَسَاسُ الْإِسْلَامِ. | La croyance en l'unicité de Dieu est le fondement de l'islam.
+1384 | مَذْهَبٌ | école, doctrine | n | A2 | madhhab | مَذَاهِبُ | لِكُلِّ مَذْهَبٍ فِقْهِيٍّ عُلَمَاؤُهُ. | Chaque école juridique a ses savants.
+1386 | أُسْلُوبٌ | style, manière | n | A2 | uslūb | أَسَالِيبُ | أُسْلُوبُ الْكَاتِبِ سَهْلٌ وَجَمِيلٌ. | Le style de l'écrivain est simple et beau.
+1390 | مَصْدَرٌ | source, origine | n | A2 | maṣdar | مَصَادِرُ | مَصْدَرُ هٰذَا الْخَبَرِ غَيْرُ مَعْرُوفٍ. | La source de cette information n'est pas connue.
+1392 | أَسَاسٌ | base, fondement | n | A2 | asās | أُسُسٌ | الصِّدْقُ أَسَاسُ الصَّدَاقَةِ. | La sincérité est la base de l'amitié.
+1395 | مِعْيَارٌ | critère, norme | n | A2 | miʿyār | مَعَايِيرُ | لِلْجَوْدَةِ مَعَايِيرُ مُحَدَّدَةٌ. | La qualité obéit à des normes précises.
+1396 | حَدٌّ | limite | n | A2 | ḥadd | حُدُودٌ | لِكُلِّ شَيْءٍ حَدٌّ. | Toute chose a une limite.
+1397 | نِطَاقٌ | étendue, cadre | n | A2 | niṭāq | - | اِتَّسَعَ نِطَاقُ الْمَشْرُوعِ كَثِيرًا. | La portée du projet s'est beaucoup élargie.
+1399 | مَسَافَةٌ | distance | n | A2 | masāfa | مَسَافَاتٌ | الْمَسَافَةُ بَيْنَ الْمَدِينَتَيْنِ طَوِيلَةٌ. | La distance entre les deux villes est longue.
+1400 | اِتِّجَاهٌ | direction, tendance | n | A2 | ittijāh | اِتِّجَاهَاتٌ | سِرْنَا فِي اِتِّجَاهِ الشَّمَالِ. | Nous avons marché en direction du nord.
+1407 | كَافٍ | suffisant | adj | A2 | kāfin | كَافِيَةٌ | هٰذَا الْمَبْلَغُ كَافٍ لِلرِّحْلَةِ. | Cette somme suffit pour le voyage.
+1408 | لَازِمٌ | nécessaire | adj | A2 | lāzim | لَازِمَةٌ | الْمَاءُ لَازِمٌ لِكُلِّ كَائِنٍ حَيٍّ. | L'eau est nécessaire à tout être vivant.
+1409 | وَاضِحٌ | clair, évident | adj | A2 | wāḍiḥ | وَاضِحَةٌ | الْجَوَابُ وَاضِحٌ لِلْجَمِيعِ. | La réponse est claire pour tous.
+1410 | مَفْهُومٌ | compréhensible | adj | A2 | mafhūm | مَفْهُومَةٌ | كَلَامُ الْمُعَلِّمِ مَفْهُومٌ. | Les paroles du professeur sont compréhensibles.
+1411 | مُؤَكَّدٌ | certain, confirmé | adj | A2 | muʾakkad | مُؤَكَّدَةٌ | الْخَبَرُ مُؤَكَّدٌ مِنْ مَصَادِرَ كَثِيرَةٍ. | La nouvelle est confirmée par de nombreuses sources.
+1412 | مُحْتَمَلٌ | probable | adj | A2 | muḥtamal | مُحْتَمَلَةٌ | مِنَ الْمُحْتَمَلِ أَنْ تُمْطِرَ غَدًا. | Il est probable qu'il pleuve demain.
+1413 | جَاهِزٌ | prêt | adj | A2 | jāhiz | جَاهِزَةٌ | الْعَشَاءُ جَاهِزٌ عَلَى الْمَائِدَةِ. | Le dîner est prêt sur la table.
+1415 | مُتَاحٌ | disponible | adj | A2 | mutāḥ | مُتَاحَةٌ | الْكِتَابُ مُتَاحٌ لِلْجَمِيعِ عَلَى الشَّبَكَةِ. | Le livre est disponible pour tous sur le réseau.
+1416 | مَحْدُودٌ | limité | adj | A2 | maḥdūd | مَحْدُودَةٌ | الْوَقْتُ مَحْدُودٌ وَالْعَمَلُ كَثِيرٌ. | Le temps est limité et le travail est abondant.
+1417 | مُطْلَقٌ | absolu | adj | A2 | muṭlaq | مُطْلَقَةٌ | لَا أَحَدَ يَمْلِكُ الْحَقِيقَةَ الْمُطْلَقَةَ. | Personne ne détient la vérité absolue.
+1418 | كُلِّيٌّ | total, global | adj | A2 | kulliyy | كُلِّيَّةٌ | هُنَاكَ اِنْقِطَاعٌ كُلِّيٌّ لِلْكَهْرَبَاءِ. | Il y a une coupure totale d'électricité.
+1419 | جُزْئِيٌّ | partiel | adj | A2 | juzʾiyy | جُزْئِيَّةٌ | كَانَ الْحَلُّ جُزْئِيًّا. | La solution était partielle.
+1420 | نِسْبِيٌّ | relatif | adj | A2 | nisbiyy | نِسْبِيَّةٌ | الْجَمَالُ أَمْرٌ نِسْبِيٌّ. | La beauté est une chose relative.
+1421 | إِضَافِيٌّ | supplémentaire | adj | A2 | iḍāfiyy | إِضَافِيَّةٌ | نَحْتَاجُ إِلَى وَقْتٍ إِضَافِيٍّ. | Il nous faut du temps supplémentaire.
+1422 | عَادِيٌّ | ordinaire, normal | adj | A2 | ʿādiyy | عَادِيَّةٌ | كَانَ يَوْمًا عَادِيًّا. | C'était un jour ordinaire.
+1423 | مُعْتَادٌ | habituel | adj | A2 | muʿtād | مُعْتَادَةٌ | وَصَلَ الْقِطَارُ فِي مَوْعِدِهِ الْمُعْتَادِ. | Le train est arrivé à son heure habituelle.
+1424 | نَادِرٌ | rare | adj | A2 | nādir | نَادِرَةٌ | هٰذَا الطَّائِرُ نَادِرٌ فِي بِلَادِنَا. | Cet oiseau est rare dans notre pays.
+1425 | شَائِعٌ | répandu, courant | adj | A2 | shāʾiʿ | شَائِعَةٌ | هٰذَا الْمَرَضُ شَائِعٌ بَيْنَ النَّاسِ. | Cette maladie est répandue parmi les gens.
+1426 | يَوْمِيٌّ | quotidien | adj | A2 | yawmiyy | يَوْمِيَّةٌ | أَشْتَرِي الْجَرِيدَةَ الْيَوْمِيَّةَ كُلَّ صَبَاحٍ. | J'achète le journal quotidien chaque matin.
+1427 | شَهْرِيٌّ | mensuel | adj | A2 | shahriyy | شَهْرِيَّةٌ | أَقْبِضُ رَاتِبِي الشَّهْرِيَّ فِي آخِرِ الشَّهْرِ. | Je touche mon salaire mensuel à la fin du mois.
+1428 | سَنَوِيٌّ | annuel | adj | A2 | sanawiyy | سَنَوِيَّةٌ | لَنَا عُطْلَةٌ سَنَوِيَّةٌ فِي الصَّيْفِ. | Nous avons des congés annuels en été.
+1429 | أُسْبُوعِيٌّ | hebdomadaire | adj | A2 | usbūʿiyy | أُسْبُوعِيَّةٌ | نَقْرَأُ مَجَلَّةً أُسْبُوعِيَّةً. | Nous lisons une revue hebdomadaire.
+1430 | صَالِحٌ | bon, vertueux, valable | adj | A2 | ṣāliḥ | صَالِحَةٌ · صَالِحُونَ | كَانَ جَدِّي رَجُلًا صَالِحًا. | Mon grand-père était un homme vertueux.
+1431 | فَاسِدٌ | corrompu, pourri | adj | A2 | fāsid | فَاسِدَةٌ · فَاسِدُونَ | لَا تَأْكُلْ مِنَ الْفَاكِهَةِ الْفَاسِدَةِ. | Ne mange pas de fruits pourris.
+1432 | ظَالِمٌ | injuste, oppresseur | adj | A2 | ẓālim | ظَالِمَةٌ · ظَالِمُونَ | اللّٰهُ لَا يُحِبُّ الظَّالِمِينَ. | Dieu n'aime pas les injustes.
+1433 | عَادِلٌ | juste, équitable | adj | A2 | ʿādil | عَادِلَةٌ · عَادِلُونَ | كَانَ الْقَاضِي عَادِلًا فِي حُكْمِهِ. | Le juge était équitable dans son jugement.
+1434 | ظَاهِرٌ | apparent, évident | adj | A2 | ẓāhir | ظَاهِرَةٌ | الْخَطَأُ ظَاهِرٌ فِي الْجُمْلَةِ. | L'erreur est évidente dans la phrase.
+1435 | بَاطِنٌ | intérieur, caché | adj | A2 | bāṭin | بَاطِنَةٌ | ظَاهِرُ الْأَمْرِ حَسَنٌ وَبَاطِنُهُ سَيِّئٌ. | L'extérieur de l'affaire est bon, mais son intérieur est mauvais.
+1437 | مُبَارَكٌ | béni | adj | A2 | mubārak | مُبَارَكَةٌ | رَمَضَانُ شَهْرٌ مُبَارَكٌ. | Ramadan est un mois béni.
+1438 | طَاهِرٌ | pur | adj | A2 | ṭāhir | طَاهِرَةٌ | الْمَاءُ طَاهِرٌ لِلْوُضُوءِ. | L'eau est pure pour les ablutions.
+1439 | مُقَدَّسٌ | sacré | adj | A2 | muqaddas | مُقَدَّسَةٌ | مَكَّةُ مَدِينَةٌ مُقَدَّسَةٌ. | La Mecque est une ville sacrée.
+1440 | جَاهِلٌ | ignorant | adj | A2 | jāhil | جَاهِلَةٌ · جُهَّالٌ | لَا تُجَادِلِ الرَّجُلَ الْجَاهِلَ. | Ne discute pas avec l'homme ignorant.
+1444 | عَظِيمٌ | grand, immense | adj | A2 | ʿaẓīm | عَظِيمَةٌ · عِظَامٌ | اللّٰهُ رَبُّ الْعَرْشِ الْعَظِيمِ. | Dieu est le Seigneur du Trône immense.
+1445 | قَادِرٌ | capable, puissant | adj | A2 | qādir | قَادِرَةٌ · قَادِرُونَ | اللّٰهُ قَادِرٌ عَلَى كُلِّ شَيْءٍ. | Dieu est capable de tout.
+1446 | عَلِيمٌ | omniscient, très savant | adj | A2 | ʿalīm | عَلِيمَةٌ | اللّٰهُ سَمِيعٌ عَلِيمٌ. | Dieu est Celui qui entend, Celui qui sait tout.
+1447 | خَبِيرٌ | expert, bien informé | n | A2 | khabīr | خُبَرَاءُ | سَأَلَتِ الشَّرِكَةُ خَبِيرًا فِي الْمَالِ. | L'entreprise a consulté un expert en finance.
+1448 | بَصِيرٌ | clairvoyant | adj | A2 | baṣīr | بَصِيرَةٌ · بُصَرَاءُ | اللّٰهُ بَصِيرٌ بِالْعِبَادِ. | Dieu voit parfaitement Ses serviteurs.
+1449 | وَحِيدٌ | seul, unique | adj | A2 | waḥīd | وَحِيدَةٌ | كَانَ الطِّفْلُ وَحِيدًا فِي الْبَيْتِ. | L'enfant était seul à la maison.
+1450 | فَرِيدٌ | unique, singulier | adj | A2 | farīd | فَرِيدَةٌ | هٰذَا مَنْظَرٌ فَرِيدٌ. | C'est un paysage unique.
+1451 | عَجُوزٌ | vieille femme, vieillard | adj | A2 | ʿajūz | عَجَائِزُ | جَلَسَتِ الْعَجُوزُ تَحْتَ الشَّجَرَةِ. | La vieille femme s'est assise sous l'arbre.
+1452 | حَدِيثٌ | récent, moderne | adj | A2 | ḥadīth | حَدِيثَةٌ | بَنَيْنَا بَيْتًا حَدِيثًا. | Nous avons construit une maison moderne.
+1453 | مُعَاصِرٌ | contemporain | adj | A2 | muʿāṣir | مُعَاصِرَةٌ · مُعَاصِرُونَ | يَقْرَأُ كُتُبًا فِي الْأَدَبِ الْمُعَاصِرِ. | Il lit des livres sur la littérature contemporaine.
+1454 | مُتَقَدِّمٌ | avancé | adj | A2 | mutaqaddim | مُتَقَدِّمَةٌ | هٰذِهِ دَوْلَةٌ مُتَقَدِّمَةٌ فِي الصِّنَاعَةِ. | C'est un pays avancé dans l'industrie.
+1455 | مُتَأَخِّرٌ | en retard, tardif | adj | A2 | mutaʾakhkhir | مُتَأَخِّرَةٌ | وَصَلْتُ إِلَى الْعَمَلِ مُتَأَخِّرًا. | Je suis arrivé au travail en retard.
+1456 | سَابِقٌ | précédent, ancien | adj | A2 | sābiq | سَابِقَةٌ | هُوَ وَزِيرٌ سَابِقٌ. | C'est un ancien ministre.
+1457 | لَاحِقٌ | suivant, ultérieur | adj | A2 | lāḥiq | لَاحِقَةٌ | سَنَتَحَدَّثُ فِي وَقْتٍ لَاحِقٍ. | Nous en parlerons plus tard.
+1458 | حَالِيٌّ | actuel | adj | A2 | ḥāliyy | حَالِيَّةٌ | الْوَضْعُ الْحَالِيُّ صَعْبٌ. | La situation actuelle est difficile.
+1459 | مُقْبِلٌ | prochain, qui vient | adj | A2 | muqbil | مُقْبِلَةٌ | سَأُسَافِرُ الْأُسْبُوعَ الْمُقْبِلَ. | Je voyagerai la semaine prochaine.
+1460 | مُسْتَمِرٌّ | continu, persistant | adj | A2 | mustamirr | مُسْتَمِرَّةٌ | الْمَطَرُ مُسْتَمِرٌّ مُنْذُ الصَّبَاحِ. | La pluie continue depuis le matin.
+1461 | دَائِمٌ | permanent, durable | adj | A2 | dāʾim | دَائِمَةٌ | هٰذَا عَمَلٌ دَائِمٌ. | C'est un travail permanent.
+1462 | مُؤَقَّتٌ | provisoire | adj | A2 | muʾaqqat | مُؤَقَّتَةٌ | هٰذَا حَلٌّ مُؤَقَّتٌ. | C'est une solution provisoire.
+1463 | أَبَدِيٌّ | éternel | adj | A2 | abadiyy | أَبَدِيَّةٌ | الْجَنَّةُ حَيَاةٌ أَبَدِيَّةٌ. | Le paradis est une vie éternelle.
+1464 | فَوْرِيٌّ | immédiat | adj | A2 | fawriyy | فَوْرِيَّةٌ | نَحْتَاجُ إِلَى حَلٍّ فَوْرِيٍّ. | Nous avons besoin d'une solution immédiate.
+1465 | مُفَاجِئٌ | soudain, surprenant | adj | A2 | mufājiʾ | مُفَاجِئَةٌ | كَانَ الْخَبَرُ مُفَاجِئًا. | La nouvelle était surprenante.
+1466 | مُهَذَّبٌ | poli | adj | A2 | muhadhdhab | مُهَذَّبَةٌ | هُوَ طِفْلٌ مُهَذَّبٌ. | C'est un enfant poli.
+1467 | مُؤَدَّبٌ | bien élevé, poli | adj | A2 | muʾaddab | مُؤَدَّبَةٌ | الطَّالِبُ الْمُؤَدَّبُ يُحَيِّي مُعَلِّمَهُ. | L'élève bien élevé salue son professeur.
+1468 | مُحِبٌّ | aimant, amateur de | adj | A2 | muḥibb | مُحِبَّةٌ · مُحِبُّونَ | هُوَ مُحِبٌّ لِلْقِرَاءَةِ. | Il aime lire.
+1469 | مَحْبُوبٌ | aimé, apprécié | adj | A2 | maḥbūb | مَحْبُوبَةٌ | الْمُعَلِّمُ مَحْبُوبٌ عِنْدَ طُلَّابِهِ. | Le professeur est aimé de ses élèves.
+1470 | مَشْكُورٌ | remercié | adj | A2 | mashkūr | مَشْكُورَةٌ | جُهْدُكَ مَشْكُورٌ يَا أَخِي. | Ton effort est apprécié, mon frère.
+1471 | مَغْفُورٌ | pardonné | adj | A2 | maghfūr | مَغْفُورَةٌ | ذَنْبُهُ مَغْفُورٌ إِنْ شَاءَ اللّٰهُ. | Sa faute est pardonnée, si Dieu le veut.
+1472 | مَحْفُوظٌ | protégé, préservé | adj | A2 | maḥfūẓ | مَحْفُوظَةٌ | الْكِتَابُ مَحْفُوظٌ فِي الْمَكْتَبَةِ. | Le livre est conservé à la bibliothèque.
+1473 | مَمْنُوعٌ | interdit | adj | A2 | mamnūʿ | مَمْنُوعَةٌ | التَّدْخِينُ مَمْنُوعٌ هُنَا. | Fumer est interdit ici.
+1474 | مَسْمُوحٌ | permis | adj | A2 | masmūḥ | مَسْمُوحَةٌ | الدُّخُولُ مَسْمُوحٌ لِلْجَمِيعِ. | L'entrée est permise à tous.
+1475 | مَفْرُوضٌ | imposé, obligatoire | adj | A2 | mafrūḍ | مَفْرُوضَةٌ | الصِّيَامُ وَاجِبٌ مَفْرُوضٌ فِي رَمَضَانَ. | Le jeûne est un devoir prescrit pendant le ramadan.
+1476 | مَكْتُوبٌ | écrit | adj | A2 | maktūb | مَكْتُوبَةٌ | الدَّرْسُ مَكْتُوبٌ عَلَى السَّبُّورَةِ. | La leçon est écrite sur le tableau.
+1477 | مَعْلُومٌ | connu, su | adj | A2 | maʿlūm | مَعْلُومَةٌ | مِنَ الْمَعْلُومِ أَنَّ الْأَرْضَ كُرَوِيَّةٌ. | On sait que la Terre est sphérique.
+1478 | مَجْهُولٌ | inconnu | adj | A2 | majhūl | مَجْهُولَةٌ | هٰذَا الرَّجُلُ مَجْهُولٌ عِنْدَنَا. | Cet homme nous est inconnu.
+1479 | مَقْصُودٌ | voulu, intentionnel | adj | A2 | maqṣūd | مَقْصُودَةٌ | كَانَ الْخَطَأُ مَقْصُودًا. | L'erreur était voulue.
+1480 | مُنَاقَشَةٌ | discussion, débat | n | A2 | munāqasha | مُنَاقَشَاتٌ | كَانَتِ الْمُنَاقَشَةُ هَادِئَةً. | La discussion était calme.
+1481 | اِنْتِقَادٌ | critique | n | A2 | intiqād | اِنْتِقَادَاتٌ | قَبِلَ الْمُدِيرُ اِنْتِقَادَ الْمُوَظَّفِينَ. | Le directeur a accepté la critique des employés.
+1484 | اِحْتِجَاجٌ | protestation | n | A2 | iḥtijāj | اِحْتِجَاجَاتٌ | خَرَجَ النَّاسُ فِي اِحْتِجَاجٍ سِلْمِيٍّ. | Les gens sont sortis dans une protestation pacifique.
+1486 | إِضْرَابٌ | grève | n | A2 | iḍrāb | إِضْرَابَاتٌ | بَدَأَ الْعُمَّالُ إِضْرَابًا عَنِ الْعَمَلِ. | Les ouvriers ont commencé une grève.
+1488 | اِحْتِلَالٌ | occupation | n | A2 | iḥtilāl | - | عَانَى الشَّعْبُ سِنِينَ طَوِيلَةً مِنِ اِحْتِلَالٍ أَجْنَبِيٍّ. | Le peuple a souffert de longues années d'une occupation étrangère.
+1489 | سَيْطَرَةٌ | domination, contrôle | n | A2 | sayṭara | - | فَقَدَ السَّائِقُ السَّيْطَرَةَ عَلَى السَّيَّارَةِ. | Le conducteur a perdu le contrôle de la voiture.
+1490 | عُنْفٌ | violence | n | A2 | ʿunf | - | نَرْفُضُ الْعُنْفَ بِكُلِّ أَشْكَالِهِ. | Nous rejetons la violence sous toutes ses formes.
+1491 | إِرْهَابٌ | terrorisme | n | A2 | irhāb | - | الْإِرْهَابُ جَرِيمَةٌ فِي حَقِّ الْأَبْرِيَاءِ. | Le terrorisme est un crime contre les innocents.
+1492 | تَطَرُّفٌ | extrémisme | n | A2 | taṭarruf | - | الْجَهْلُ يُؤَدِّي إِلَى التَّطَرُّفِ. | L'ignorance mène à l'extrémisme.
+1493 | تَسَامُحٌ | tolérance | n | A2 | tasāmuḥ | - | الْإِسْلَامُ دِينُ التَّسَامُحِ وَالرَّحْمَةِ. | L'islam est la religion de la tolérance et de la miséricorde.
+1494 | وَحْدَةٌ | unité, solitude | n | A2 | waḥda | - | الْوَحْدَةُ بَيْنَ الْمُسْلِمِينَ وَاجِبَةٌ. | L'unité entre les musulmans est un devoir.
+1495 | اِنْقِسَامٌ | division | n | A2 | inqisām | اِنْقِسَامَاتٌ | يُضْعِفُ اِنْقِسَامُ الصَّفِّ الْجَمَاعَةَ. | La division des rangs affaiblit le groupe.
+1496 | خِلَافٌ | désaccord, divergence | n | A2 | khilāf | خِلَافَاتٌ | وَقَعَ خِلَافٌ بَيْنَ الْأَخَوَيْنِ. | Un désaccord a éclaté entre les deux frères.
+1497 | صِرَاعٌ | conflit, lutte | n | A2 | ṣirāʿ | صِرَاعَاتٌ | كَانَ بَيْنَهُمَا صِرَاعٌ طَوِيلٌ عَلَى الْأَرْضِ. | Il y eut entre eux une longue lutte pour la terre.
+1499 | هُدْنَةٌ | trêve | n | A2 | hudna | هُدَنٌ | أَعْلَنَ الطَّرَفَانِ هُدْنَةً مُؤَقَّتَةً. | Les deux parties ont annoncé une trêve provisoire.
+1500 | مُصَالَحَةٌ | réconciliation | n | A2 | muṣālaḥa | مُصَالَحَاتٌ | تَمَّتِ الْمُصَالَحَةُ بَيْنَ الْعَائِلَتَيْنِ. | La réconciliation a eu lieu entre les deux familles.
+1501 | أَقْبَلَ | venir vers, s'approcher | v | B1 | aqbala | يُقْبِلُ · إِقْبَالٌ | أَقْبَلَ الضُّيُوفُ إِلَى الْبَيْتِ. | Les invités sont venus vers la maison.
+1502 | أَصَرَّ | insister, persister | v | B1 | aṣarra | يُصِرُّ · إِصْرَارٌ | أَصَرَّ الطِّفْلُ عَلَى الذَّهَابِ مَعَنَا. | L'enfant a insisté pour venir avec nous.
+1504 | أَبْعَدَ | éloigner, écarter | v | B1 | abʿada | يُبْعِدُ · إِبْعَادٌ | أَبْعَدَتِ الْأُمُّ الطِّفْلَ عَنِ الْمَوْقِدِ. | La mère a écarté l'enfant du fourneau.
+1505 | أَحَسَّ | sentir, ressentir | v | B1 | aḥassa | يُحِسُّ · إِحْسَاسٌ | أَحَسَّ الْمَرِيضُ بِأَلَمٍ فِي صَدْرِهِ. | Le malade a ressenti une douleur dans la poitrine.
+1506 | أَرْشَدَ | guider, orienter | v | B1 | arshada | يُرْشِدُ · إِرْشَادٌ | أَرْشَدَنِي الشُّرْطِيُّ إِلَى الْمَحَطَّةِ. | Le policier m'a orienté vers la gare.
+1507 | أَنْذَرَ | avertir, mettre en garde | v | B1 | andhara | يُنْذِرُ · إِنْذَارٌ | أَنْذَرَتِ الْإِدَارَةُ النَّاسَ مِنْ خَطَرِ الْعَاصِفَةِ. | L'administration a mis les gens en garde contre le danger de la tempête.
+1508 | آوَى | abriter, héberger | v | B1 | āwā | يُؤْوِي · إِيوَاءٌ | آوَى الرَّجُلُ الْغَرِيبَ فِي بَيْتِهِ. | L'homme a hébergé l'étranger chez lui.
+1509 | اِبْتَدَأَ | commencer | v | B1 | ibtadaʾa | يَبْتَدِئُ · اِبْتِدَاءٌ | اِبْتَدَأَ الدَّرْسُ فِي الثَّامِنَةِ. | Le cours a commencé à huit heures.
+1510 | اِبْتَكَرَ | inventer, innover | v | B1 | ibtakara | يَبْتَكِرُ · اِبْتِكَارٌ | اِبْتَكَرَ الْمُهَنْدِسُ آلَةً جَدِيدَةً. | L'ingénieur a inventé une nouvelle machine.
+1511 | اِحْتَرَقَ | brûler, se consumer | v | B1 | iḥtaraqa | يَحْتَرِقُ · اِحْتِرَاقٌ | اِحْتَرَقَ الْبَيْتُ كُلُّهُ فِي اللَّيْلِ. | La maison a entièrement brûlé dans la nuit.
+1512 | اِخْتَصَرَ | abréger, résumer | v | B1 | ikhtaṣara | يَخْتَصِرُ · اِخْتِصَارٌ | اِخْتَصَرَ الْكَاتِبُ الْمَقَالَ فِي صَفْحَةٍ وَاحِدَةٍ. | L'auteur a résumé l'article en une seule page.
+1513 | اِرْتَدَّ | revenir, rebondir, apostasier | v | B1 | irtadda | يَرْتَدُّ · اِرْتِدَادٌ | اِرْتَدَّتِ الْكُرَةُ عَنِ الْحَائِطِ. | La balle a rebondi sur le mur.
+1515 | اِعْتَنَى | prendre soin de | v | B1 | iʿtanā | يَعْتَنِي · اِعْتِنَاءٌ | تَعْتَنِي الْأُمُّ بِأَوْلَادِهَا. | La mère prend soin de ses enfants.
+1516 | اِنْحَنَى | se pencher, s'incliner | v | B1 | inḥanā | يَنْحَنِي · اِنْحِنَاءٌ | اِنْحَنَى الرَّجُلُ لِيَلْتَقِطَ الْكِتَابَ. | L'homme s'est penché pour ramasser le livre.
+1517 | اِنْزَعَجَ | être gêné, s'agacer | v | B1 | inzaʿaja | يَنْزَعِجُ · اِنْزِعَاجٌ | اِنْزَعَجَ الْجَارُ مِنَ الضَّجِيجِ. | Le voisin s'est agacé du bruit.
+1518 | اِنْصَرَفَ | s'en aller, se détourner | v | B1 | inṣarafa | يَنْصَرِفُ · اِنْصِرَافٌ | اِنْصَرَفَ الطُّلَّابُ بَعْدَ الدَّرْسِ. | Les élèves s'en sont allés après le cours.
+1519 | اِنْفَصَلَ | se séparer | v | B1 | infaṣala | يَنْفَصِلُ · اِنْفِصَالٌ | اِنْفَصَلَتِ الْعَرَبَةُ عَنِ الْقِطَارِ. | Le wagon s'est détaché du train.
+1520 | تَبِعَ | suivre | v | B1 | tabiʿa | يَتْبَعُ · تَبَعٌ | تَبِعَ الْوَلَدُ أَبَاهُ إِلَى الْمَسْجِدِ. | L'enfant a suivi son père à la mosquée.
+1521 | تَرَدَّدَ | hésiter, fréquenter | v | B1 | taraddada | يَتَرَدَّدُ · تَرَدُّدٌ | تَرَدَّدَ الرَّجُلُ قَبْلَ أَنْ يُجِيبَ. | L'homme a hésité avant de répondre.
+1522 | تَشَاوَرَ | se consulter | v | B1 | tashāwara | يَتَشَاوَرُ · تَشَاوُرٌ | تَشَاوَرَ الْإِخْوَةُ فِي أَمْرِ الْمِيرَاثِ. | Les frères se sont consultés sur la question de l'héritage.
+1523 | تَفَرَّقَ | se disperser, se séparer | v | B1 | tafarraqa | يَتَفَرَّقُ · تَفَرُّقٌ | تَفَرَّقَ النَّاسُ بَعْدَ الصَّلَاةِ. | Les gens se sont dispersés après la prière.
+1524 | تَفَوَّقَ | exceller, surpasser | v | B1 | tafawwaqa | يَتَفَوَّقُ · تَفَوُّقٌ | تَفَوَّقَتِ الطَّالِبَةُ عَلَى زَمِيلَاتِهَا. | L'étudiante a surpassé ses camarades.
+1525 | تَقَابَلَ | se rencontrer, se faire face | v | B1 | taqābala | يَتَقَابَلُ · تَقَابُلٌ | تَقَابَلَ الصَّدِيقَانِ فِي الْمَقْهَى. | Les deux amis se sont rencontrés au café.
+1526 | تَكَرَّرَ | se répéter | v | B1 | takarrara | يَتَكَرَّرُ · تَكَرُّرٌ | تَكَرَّرَ الْخَطَأُ نَفْسُهُ مَرَّتَيْنِ. | La même erreur s'est répétée deux fois.
+1527 | تَنَاقَضَ | se contredire | v | B1 | tanāqaḍa | يَتَنَاقَضُ · تَنَاقُضٌ | تَنَاقَضَ كَلَامُهُ مَعَ أَفْعَالِهِ. | Ses paroles sont en contradiction avec ses actes.
+1528 | تَنَازَلَ | renoncer, céder | v | B1 | tanāzala | يَتَنَازَلُ · تَنَازُلٌ | تَنَازَلَ الرَّجُلُ عَنْ حَقِّهِ. | L'homme a renoncé à son droit.
+1530 | تَوَكَّلَ | s'en remettre à Dieu | v | B1 | tawakkala | يَتَوَكَّلُ · تَوَكُّلٌ | تَوَكَّلْتُ عَلَى اللّٰهِ. | Je m'en suis remis à Dieu.
+1531 | ثَارَ | se soulever, se révolter | v | B1 | thāra | يَثُورُ · ثَوْرَةٌ | ثَارَ الشَّعْبُ عَلَى الظُّلْمِ. | Le peuple s'est soulevé contre l'injustice.
+1532 | جَنَى | cueillir, récolter | v | B1 | janā | يَجْنِي · جَنْيٌ | جَنَى الْفَلَّاحُ الثِّمَارَ فِي الْخَرِيفِ. | L'agriculteur a cueilli les fruits en automne.
+1533 | جَهِلَ | ignorer | v | B1 | jahila | يَجْهَلُ · جَهْلٌ | جَهِلَ الطَّالِبُ الْجَوَابَ. | L'élève a ignoré la réponse.
+1535 | حَلَقَ | raser | v | B1 | ḥalaqa | يَحْلِقُ · حَلْقٌ | حَلَقَ الْحَلَّاقُ شَعْرَ الْوَلَدِ. | Le coiffeur a rasé les cheveux du garçon.
+1536 | حَلَمَ | rêver | v | B1 | ḥalama | يَحْلُمُ · حُلْمٌ | حَلَمْتُ أَنَّنِي أَطِيرُ فَوْقَ الْجِبَالِ. | J'ai rêvé que je volais au-dessus des montagnes.
+1537 | حَمِدَ | louer, remercier | v | B1 | ḥamida | يَحْمَدُ · حَمْدٌ | حَمِدَ الْمُسْلِمُ رَبَّهُ عَلَى نِعَمِهِ. | Le musulman a loué son Seigneur pour ses bienfaits.
+1538 | خَبَّأَ | cacher | v | B1 | khabbaʾa | يُخَبِّئُ · تَخْبِئَةٌ | خَبَّأَتِ الْأُمُّ الْحَلْوَى فِي الْخِزَانَةِ. | La mère a caché les bonbons dans l'armoire.
+1539 | خَتَمَ | sceller, clore, achever | v | B1 | khatama | يَخْتِمُ · خَتْمٌ | خَتَمَ الْوَلَدُ حِفْظَ الْقُرْآنِ فِي الصَّيْفِ. | L'enfant a achevé la mémorisation du Coran durant l'été.
+1541 | خَطَبَ | prononcer un sermon, demander en mariage | v | B1 | khaṭaba | يَخْطُبُ · خُطْبَةٌ | خَطَبَ الْإِمَامُ فِي النَّاسِ يَوْمَ الْجُمُعَةِ. | L'imam a prononcé un sermon devant les gens le vendredi.
+1542 | خَلَطَ | mélanger | v | B1 | khalaṭa | يَخْلِطُ · خَلْطٌ | خَلَطَ الطَّبَّاخُ الطَّحِينَ بِالْمَاءِ. | Le cuisinier a mélangé la farine avec l'eau.
+1543 | خَاصَمَ | se disputer avec | v | B1 | khāṣama | يُخَاصِمُ · خِصَامٌ | خَاصَمَ الرَّجُلُ جَارَهُ بِسَبَبِ الْحَائِطِ. | L'homme s'est disputé avec son voisin à cause du mur.
+1544 | ذَبَحَ | égorger, sacrifier | v | B1 | dhabaḥa | يَذْبَحُ · ذَبْحٌ | ذَبَحَ الْأَبُ كَبْشًا فِي عِيدِ الْأَضْحَى. | Le père a égorgé un bélier à l'Aïd al-Adha.
+1545 | رَاقَ | plaire, être limpide | v | B1 | rāqa | يَرُوقُ | رَاقَنِي مَنْظَرُ الْبَحْرِ. | La vue de la mer m'a plu.
+1547 | رَجَا | espérer, prier | v | B1 | rajā | يَرْجُو · رَجَاءٌ | نَرْجُو مِنَ اللّٰهِ الشِّفَاءَ. | Nous espérons de Dieu la guérison.
+1548 | رَزَقَ | pourvoir, accorder des biens | v | B1 | razaqa | يَرْزُقُ · رِزْقٌ | اللّٰهُ يَرْزُقُ مَنْ يَشَاءُ. | Dieu accorde ses biens à qui Il veut.
+1550 | زَلَّ | glisser, faire un faux pas | v | B1 | zalla | يَزِلُّ · زَلَلٌ | زَلَّتْ قَدَمُ الرَّجُلِ عَلَى الْجَلِيدِ. | Le pied de l'homme a glissé sur la glace.
+1551 | سَخِرَ | se moquer | v | B1 | sakhira | يَسْخَرُ · سُخْرِيَةٌ | سَخِرَ الْأَوْلَادُ مِنْ زَمِيلِهِمْ. | Les enfants se sont moqués de leur camarade.
+1552 | سَلِمَ | être sain et sauf | v | B1 | salima | يَسْلَمُ · سَلَامَةٌ | سَلِمَ الرُّكَّابُ مِنَ الْحَادِثِ. | Les passagers sont sortis sains et saufs de l'accident.
+1553 | شَاخَ | vieillir | v | B1 | shākha | يَشِيخُ · شَيْخُوخَةٌ | شَاخَ جَدِّي وَضَعُفَ بَصَرُهُ. | Mon grand-père a vieilli et sa vue a faibli.
+1554 | شَوَى | griller | v | B1 | shawā | يَشْوِي · شَيٌّ | شَوَى الرَّجُلُ اللَّحْمَ عَلَى الْفَحْمِ. | L'homme a grillé la viande sur le charbon.
+1555 | صَدَمَ | heurter, choquer | v | B1 | ṣadama | يَصْدِمُ · صَدْمٌ | صَدَمَتِ السَّيَّارَةُ الْجِدَارَ. | La voiture a heurté le mur.
+1556 | ضَحَّى | sacrifier | v | B1 | ḍaḥḥā | يُضَحِّي · تَضْحِيَةٌ | ضَحَّى الْأَبُ بِرَاحَتِهِ مِنْ أَجْلِ أَوْلَادِهِ. | Le père a sacrifié son confort pour ses enfants.
+1557 | ضَيَّقَ | rétrécir, resserrer | v | B1 | ḍayyaqa | يُضَيِّقُ · تَضْيِيقٌ | ضَيَّقَ الْخَيَّاطُ الْقَمِيصَ. | Le tailleur a rétréci la chemise.
+1558 | طَلَّقَ | répudier, divorcer | v | B1 | ṭallaqa | يُطَلِّقُ · طَلَاقٌ | طَلَّقَ الرَّجُلُ زَوْجَتَهُ. | L'homme a divorcé de sa femme.
+1559 | طَلَعَ | monter, se lever (astre) | v | B1 | ṭalaʿa | يَطْلُعُ · طُلُوعٌ | طَلَعَتِ الشَّمْسُ مِنَ الشَّرْقِ. | Le soleil s'est levé à l'est.
+1560 | عَادَى | être hostile à | v | B1 | ʿādā | يُعَادِي · مُعَادَاةٌ | لَا نُعَادِي أَحَدًا. | Nous ne sommes hostiles à personne.
+1563 | عَلَا | s'élever, dépasser | v | B1 | ʿalā | يَعْلُو · عُلُوٌّ | عَلَا صَوْتُ الْأَذَانِ مِنَ الْمَسْجِدِ. | La voix de l'appel à la prière s'est élevée de la mosquée.
+1564 | عَنَى | signifier, vouloir dire | v | B1 | ʿanā | يَعْنِي · مَعْنًى | مَاذَا تَعْنِي هٰذِهِ الْكَلِمَةُ؟ | Que signifie ce mot ?
+1565 | غَلِطَ | se tromper | v | B1 | ghaliṭa | يَغْلَطُ · غَلَطٌ | غَلِطَ الْمُحَاسِبُ فِي الْحِسَابِ. | Le comptable s'est trompé dans le calcul.
+1566 | فَاضَ | déborder | v | B1 | fāḍa | يَفِيضُ · فَيْضٌ | فَاضَ النَّهْرُ بَعْدَ الْأَمْطَارِ. | Le fleuve a débordé après les pluies.
+1567 | فَجَرَ | faire jaillir, vivre dans le vice | v | B1 | fajara | يَفْجُرُ · فَجْرٌ | فَجَرَ الْفَلَّاحُ الْمَاءَ مِنَ الْأَرْضِ بِحَفْرِ بِئْرٍ. | Le paysan a fait jaillir l'eau de la terre en creusant un puits.
+1569 | فَرَّ | fuir | v | B1 | farra | يَفِرُّ · فِرَارٌ | فَرَّ اللِّصُّ مِنَ الشُّرْطَةِ. | Le voleur a fui la police.
+1570 | فَرَّقَ | séparer, distinguer | v | B1 | farraqa | يُفَرِّقُ · تَفْرِيقٌ | لَا يُفَرِّقُ الْإِسْلَامُ بَيْنَ الْأَبْيَضِ وَالْأَسْوَدِ. | L'islam ne fait pas de distinction entre le blanc et le noir.
+1571 | فَسَدَ | se corrompre, pourrir | v | B1 | fasada | يَفْسُدُ · فَسَادٌ | فَسَدَ اللَّحْمُ لِأَنَّهُ بَقِيَ خَارِجَ الثَّلَّاجَةِ. | La viande s'est gâtée parce qu'elle est restée hors du frigo.
+1572 | فَقِهَ | comprendre, saisir | v | B1 | faqiha | يَفْقَهُ · فِقْهٌ | لَمْ يَفْقَهِ الطِّفْلُ كَلَامَ الْمُعَلِّمِ. | L'enfant n'a pas saisi les paroles du maître.
+1573 | فَكَّ | défaire, libérer | v | B1 | fakka | يَفُكُّ · فَكٌّ | فَكَّ الرَّجُلُ الْحَبْلَ عَنِ الْحِصَانِ. | L'homme a défait la corde du cheval.
+1574 | قَبَّلَ | embrasser | v | B1 | qabbala | يُقَبِّلُ · تَقْبِيلٌ | قَبَّلَتِ الْأُمُّ اِبْنَهَا عَلَى جَبِينِهِ. | La mère a embrassé son fils sur le front.
+1575 | قَرُبَ | être proche | v | B1 | qaruba | يَقْرُبُ · قُرْبٌ | قَرُبَ مَوْعِدُ السَّفَرِ. | La date du voyage s'est rapprochée.
+1576 | قَصَّ | raconter, couper | v | B1 | qaṣṣa | يَقُصُّ · قَصٌّ | قَصَّتِ الْجَدَّةُ عَلَيْنَا حِكَايَةً جَمِيلَةً. | Grand-mère nous a raconté une belle histoire.
+1577 | قَصَفَ | bombarder | v | B1 | qaṣafa | يَقْصِفُ · قَصْفٌ | قَصَفَتِ الطَّائِرَاتُ الْمَدِينَةَ. | Les avions ont bombardé la ville.
+1578 | قَطَفَ | cueillir | v | B1 | qaṭafa | يَقْطِفُ · قَطْفٌ | قَطَفَ الْوَلَدُ وَرْدَةً مِنَ الْحَدِيقَةِ. | L'enfant a cueilli une rose du jardin.
+1579 | قَفَزَ | sauter | v | B1 | qafaza | يَقْفِزُ · قَفْزٌ | قَفَزَ الْقِطُّ مِنَ النَّافِذَةِ. | Le chat a sauté de la fenêtre.
+1580 | قَلَبَ | retourner | v | B1 | qalaba | يَقْلِبُ · قَلْبٌ | قَلَبَ الطَّبَّاخُ السَّمَكَةَ فِي الْمِقْلَاةِ. | Le cuisinier a retourné le poisson dans la poêle.
+1581 | قَوِيَ | devenir fort | v | B1 | qawiya | يَقْوَى · قُوَّةٌ | قَوِيَ الْمَرِيضُ بَعْدَ أَيَّامٍ. | Le malade est devenu plus fort après quelques jours.
+1582 | كَبَّرَ | agrandir, dire « Allahou akbar » | v | B1 | kabbara | يُكَبِّرُ · تَكْبِيرٌ | كَبَّرَ الْإِمَامُ ثُمَّ رَكَعَ. | L'imam a dit « Allahou akbar » puis s'est incliné.
+1583 | كَتَمَ | taire, cacher | v | B1 | katama | يَكْتُمُ · كَتْمٌ | كَتَمَ الرَّجُلُ السِّرَّ. | L'homme a gardé le secret.
+1584 | كَفَلَ | garantir, prendre en charge | v | B1 | kafala | يَكْفُلُ · كَفَالَةٌ | كَفَلَ الرَّجُلُ يَتِيمًا فِي بَيْتِهِ. | L'homme a pris un orphelin en charge chez lui.
+1585 | كَمَّلَ | compléter | v | B1 | kammala | يُكَمِّلُ · تَكْمِيلٌ | كَمَّلَ الطَّالِبُ وَاجِبَهُ. | L'élève a complété son devoir.
+1586 | كَوَى | repasser, cautériser | v | B1 | kawā | يَكْوِي · كَيٌّ | كَوَتِ الْأُمُّ الْقَمِيصَ. | La mère a repassé la chemise.
+1587 | لَزِمَ | être nécessaire, rester attaché à | v | B1 | lazima | يَلْزَمُ · لُزُومٌ | يَلْزَمُنَا مَزِيدٌ مِنَ الْوَقْتِ. | Il nous faut davantage de temps.
+1588 | لَعَنَ | maudire | v | B1 | laʿana | يَلْعَنُ · لَعْنٌ | لَا تَلْعَنِ النَّاسَ. | Ne maudis pas les gens.
+1589 | لَمَعَ | briller | v | B1 | lamaʿa | يَلْمَعُ · لَمَعَانٌ | لَمَعَتِ النُّجُومُ فِي السَّمَاءِ. | Les étoiles ont brillé dans le ciel.
+1590 | مَزَجَ | mélanger | v | B1 | mazaja | يَمْزُجُ · مَزْجٌ | مَزَجَ الرَّسَّامُ اللَّوْنَيْنِ. | Le peintre a mélangé les deux couleurs.
+1591 | مَلَّ | s'ennuyer de, se lasser de | v | B1 | malla | يَمَلُّ · مَلَلٌ | مَلَّ الْوَلَدُ الْجُلُوسَ فِي الْبَيْتِ. | L'enfant s'est lassé de rester à la maison.
+1592 | مَيَّزَ | distinguer | v | B1 | mayyaza | يُمَيِّزُ · تَمْيِيزٌ | مَيَّزَ الطَّبِيبُ بَيْنَ الْمَرَضَيْنِ. | Le médecin a distingué les deux maladies.
+1593 | نَبَتَ | pousser (plante) | v | B1 | nabata | يَنْبُتُ · نَبَاتٌ | نَبَتَ الْعُشْبُ بَعْدَ الْمَطَرِ. | L'herbe a poussé après la pluie.
+1594 | نَبَعَ | jaillir | v | B1 | nabaʿa | يَنْبُعُ · نَبْعٌ | نَبَعَ الْمَاءُ مِنْ بَيْنِ الصُّخُورِ. | L'eau a jailli d'entre les rochers.
+1595 | نَزَعَ | arracher, enlever | v | B1 | nazaʿa | يَنْزِعُ · نَزْعٌ | نَزَعَ الرَّجُلُ حِذَاءَهُ عِنْدَ الْبَابِ. | L'homme a enlevé ses chaussures à la porte.
+1596 | نَزَفَ | saigner | v | B1 | nazafa | يَنْزِفُ · نَزْفٌ | نَزَفَ الْجُرْحُ كَثِيرًا. | La plaie a beaucoup saigné.
+1598 | هَبَّ | se lever, souffler (vent) | v | B1 | habba | يَهُبُّ · هُبُوبٌ | هَبَّتِ الرِّيحُ الْبَارِدَةُ مِنَ الشَّمَالِ. | Le vent froid a soufflé du nord.
+1599 | هَجَمَ | attaquer, envahir | v | B1 | hajama | يَهْجُمُ · هُجُومٌ | هَجَمَ الذِّئْبُ عَلَى الْغَنَمِ. | Le loup s'est jeté sur les moutons.
+1600 | هَدَأَ | se calmer | v | B1 | hadaʾa | يَهْدَأُ · هُدُوءٌ | هَدَأَ الْبَحْرُ بَعْدَ الْعَاصِفَةِ. | La mer s'est calmée après la tempête.
+1601 | هَزَّ | secouer | v | B1 | hazza | يَهُزُّ · هَزٌّ | هَزَّ الرَّجُلُ رَأْسَهُ مُوَافِقًا. | L'homme a hoché la tête en signe d'accord.
+1602 | وَطِئَ | fouler, piétiner | v | B1 | waṭiʾa | يَطَأُ · وَطْءٌ | وَطِئَ الْوَلَدُ الْعُشْبَ بِقَدَمَيْهِ. | L'enfant a foulé l'herbe de ses pieds.
+1603 | وَعَظَ | exhorter, prêcher | v | B1 | waʿaẓa | يَعِظُ · وَعْظٌ | وَعَظَ الشَّيْخُ النَّاسَ فِي الْمَسْجِدِ. | Le cheikh a exhorté les gens à la mosquée.
+1604 | وَقَى | protéger | v | B1 | waqā | يَقِي · وِقَايَةٌ | وَقَى اللّٰهُ الْعَبْدَ مِنَ الشَّرِّ. | Dieu a protégé le serviteur du mal.
+1605 | وَلِيَ | gouverner, être en charge de | v | B1 | waliya | يَلِي · وِلَايَةٌ | وَلِيَ الْمَلِكُ الْحُكْمَ بَعْدَ أَبِيهِ. | Le roi a pris le pouvoir après son père.
+1606 | يَسَّرَ | faciliter | v | B1 | yassara | يُيَسِّرُ · تَيْسِيرٌ | يَسَّرَ اللّٰهُ لَنَا الْأَمْرَ. | Dieu nous a facilité l'affaire.
+1607 | يَئِسَ | désespérer | v | B1 | yaʾisa | يَيْأَسُ · يَأْسٌ | لَا تَيْأَسْ مِنْ رَحْمَةِ اللّٰهِ. | Ne désespère pas de la miséricorde de Dieu.
+1608 | مُوَاطَنَةٌ | citoyenneté | n | B1 | muwāṭana | - | الْمُوَاطَنَةُ حَقٌّ وَوَاجِبٌ. | La citoyenneté est un droit et un devoir.
+1610 | هُوِيَّةٌ | identité | n | B1 | huwiyya | هُوِيَّاتٌ | يَحْمِلُ كُلُّ مُوَاطِنٍ بِطَاقَةَ هُوِيَّةٍ. | Chaque citoyen porte une carte d'identité.
+1612 | قَبِيلَةٌ | tribu | n | B1 | qabīla | قَبَائِلُ | تَسْكُنُ الْقَبِيلَةُ فِي الصَّحْرَاءِ. | La tribu habite dans le désert.
+1613 | عَشِيرَةٌ | clan | n | B1 | ʿashīra | عَشَائِرُ | اِجْتَمَعَتْ عَشِيرَةُ الرَّجُلِ فِي بَيْتِهِ. | Le clan de l'homme s'est réuni chez lui.
+1614 | طَبَقَةٌ | classe, couche | n | B1 | ṭabaqa | طَبَقَاتٌ | تَعِيشُ الطَّبَقَةُ الْفَقِيرَةُ فِي ظُرُوفٍ صَعْبَةٍ. | La classe pauvre vit dans des conditions difficiles.
+1615 | فِئَةٌ | catégorie, groupe | n | B1 | fiʾa | فِئَاتٌ | تَسْتَفِيدُ هٰذِهِ الْفِئَةُ مِنَ الْمُسَاعَدَةِ. | Cette catégorie bénéficie de l'aide.
+1617 | أَقَلِّيَّةٌ | minorité | n | B1 | aqalliyya | أَقَلِّيَّاتٌ | تَعِيشُ أَقَلِّيَّةٌ مُسْلِمَةٌ فِي هٰذِهِ الدَّوْلَةِ. | Une minorité musulmane vit dans ce pays.
+1619 | نِسَاءٌ | femmes | n | B1 | nisāʾ | - | ذَهَبَتِ النِّسَاءُ إِلَى السُّوقِ. | Les femmes sont allées au marché.
+1620 | شَبَابٌ | jeunesse, jeunes | n | B1 | shabāb | - | الشَّبَابُ أَمَلُ الْأُمَّةِ. | Les jeunes sont l'espoir de la nation.
+1621 | شَيْخُوخَةٌ | vieillesse | n | B1 | shaykhūkha | - | تَأْتِي الشَّيْخُوخَةُ بَعْدَ الشَّبَابِ. | La vieillesse vient après la jeunesse.
+1624 | طَلَاقٌ | divorce | n | B1 | ṭalāq | - | وَقَعَ الطَّلَاقُ بَيْنَ الزَّوْجَيْنِ. | Le divorce a eu lieu entre les deux époux.
+1627 | جَنَازَةٌ | funérailles | n | B1 | janāza | جَنَائِزُ | حَضَرَ كَثِيرٌ مِنَ النَّاسِ الْجَنَازَةَ. | Beaucoup de gens ont assisté aux funérailles.
+1628 | تَرِكَةٌ | succession | n | B1 | tarika | تَرِكَاتٌ | تُقْسَمُ التَّرِكَةُ بَيْنَ الْوَرَثَةِ. | La succession est partagée entre les héritiers.
+1629 | مَهْرٌ | dot | n | B1 | mahr | مُهُورٌ | دَفَعَ الْعَرِيسُ الْمَهْرَ لِزَوْجَتِهِ. | Le marié a versé la dot à son épouse.
+1631 | نَسَبٌ | filiation, lignée | n | B1 | nasab | أَنْسَابٌ | يَرْجِعُ نَسَبُهُ إِلَى قَبِيلَةٍ عَرِيقَةٍ. | Sa lignée remonte à une tribu ancienne.
+1632 | نَسْلٌ | descendance | n | B1 | nasl | أَنْسَالٌ | بَارَكَ اللّٰهُ فِي نَسْلِهِ. | Dieu a béni sa descendance.
+1636 | أَرْمَلَةٌ | veuve | n | B1 | armala | أَرَامِلُ | سَاعَدَ الْجِيرَانُ الْأَرْمَلَةَ وَأَوْلَادَهَا. | Les voisins ont aidé la veuve et ses enfants.
+1639 | خَطِيبٌ | fiancé, orateur | n | B1 | khaṭīb | خُطَبَاءُ | الْخَطِيبُ يَخْطُبُ يَوْمَ الْجُمُعَةِ. | L'orateur prononce le sermon le vendredi.
+1641 | حَفْلَةٌ | fête, soirée | n | B1 | ḥafla | حَفَلَاتٌ | حَضَرْنَا حَفْلَةَ الزَّوَاجِ مَسَاءً. | Nous avons assisté à la fête de mariage le soir.
+1645 | تَحِيَّةٌ | salutation | n | B1 | taḥiyya | تَحِيَّاتٌ | أَلْقَى الطَّالِبُ تَحِيَّةَ الصَّبَاحِ عَلَى الْمُعَلِّمِ. | L'élève a adressé le salut du matin au professeur.
+1646 | شُكْرٌ | remerciement | n | B1 | shukr | - | لَكَ مِنِّي كُلُّ الشُّكْرِ. | Tu as tous mes remerciements.
+1647 | اِعْتِذَارٌ | excuse | n | B1 | iʿtidhār | اِعْتِذَارَاتٌ | قَدَّمَ الْوَلَدُ اِعْتِذَارَهُ لِمُعَلِّمِهِ. | L'enfant a présenté ses excuses à son professeur.
+1649 | عَهْدٌ | pacte, engagement, époque | n | B1 | ʿahd | عُهُودٌ | وَفَّى الرَّجُلُ بِعَهْدِهِ. | L'homme a tenu son engagement.
+1650 | مِيثَاقٌ | charte, pacte | n | B1 | mīthāq | مَوَاثِيقُ | وَقَّعَتِ الدُّوَلُ الْمِيثَاقَ فِي الْعَاصِمَةِ. | Les États ont signé la charte dans la capitale.
+1651 | مُعَاهَدَةٌ | traité | n | B1 | muʿāhada | مُعَاهَدَاتٌ | وَقَّعَ الْبَلَدَانِ مُعَاهَدَةَ سَلَامٍ. | Les deux pays ont signé un traité de paix.
+1652 | صُلْحٌ | paix, réconciliation | n | B1 | ṣulḥ | - | عَقَدَ الْخَصْمَانِ صُلْحًا بَعْدَ نِزَاعٍ طَوِيلٍ. | Les deux adversaires ont conclu une réconciliation après un long litige.
+1653 | تَحَالُفٌ | alliance | n | B1 | taḥāluf | تَحَالُفَاتٌ | تَشَكَّلَ تَحَالُفٌ بَيْنَ الْحِزْبَيْنِ. | Une alliance s'est formée entre les deux partis.
+1654 | عَلَاقَاتٌ | relations | n | B1 | ʿalāqāt | - | عَلَاقَاتُنَا مَعَ الْجِيرَانِ طَيِّبَةٌ. | Nos relations avec les voisins sont bonnes.
+1656 | سَفَارَةٌ | ambassade | n | B1 | safāra | سَفَارَاتٌ | تَقَعُ السَّفَارَةُ فِي وَسَطِ الْمَدِينَةِ. | L'ambassade se trouve au centre-ville.
+1657 | قُنْصُلِيَّةٌ | consulat | n | B1 | qunṣuliyya | قُنْصُلِيَّاتٌ | ذَهَبْتُ إِلَى الْقُنْصُلِيَّةِ لِأَخْذِ التَّأْشِيرَةِ. | Je suis allé au consulat pour prendre le visa.
+1658 | جَوَازٌ | passeport, autorisation | n | B1 | jawāz | جَوَازَاتٌ | جَدَّدْتُ جَوَازَ سَفَرِي. | J'ai renouvelé mon passeport.
+1660 | جُمْرُكٌ | douane | n | B1 | jumruk | جَمَارِكُ | دَفَعَ التَّاجِرُ رَسْمَ الْجُمْرُكِ عَلَى الْبَضَائِعِ. | Le commerçant a payé les droits de douane sur les marchandises.
+1661 | مِينَاءٌ | port | n | B1 | mīnāʾ | مَوَانِئُ | وَصَلَتِ السَّفِينَةُ إِلَى الْمِينَاءِ. | Le navire est arrivé au port.
+1662 | مِيَاهٌ | eaux | n | B1 | miyāh | - | الْمِيَاهُ فِي الْبَحْرِ مَالِحَةٌ. | Les eaux de la mer sont salées.
+1663 | بَحْرِيٌّ | maritime | adj | B1 | baḥriyy | بَحْرِيَّةٌ | النَّقْلُ الْبَحْرِيُّ أَرْخَصُ مِنَ الْجَوِّيِّ. | Le transport maritime est moins cher que l'aérien.
+1664 | جَوِّيٌّ | aérien | adj | B1 | jawwiyy | جَوِّيَّةٌ | الرِّحْلَةُ الْجَوِّيَّةُ تَسْتَغْرِقُ سَاعَتَيْنِ. | Le vol dure deux heures.
+1665 | بَرِّيٌّ | terrestre | adj | B1 | barriyy | بَرِّيَّةٌ | الطَّرِيقُ الْبَرِّيُّ إِلَى الْمَدِينَةِ طَوِيلٌ. | La route terrestre vers la ville est longue.
+1666 | بَرٌّ | terre ferme, désert | n | B1 | barr | - | رَجَعَتِ السَّفِينَةُ إِلَى الْبَرِّ. | Le bateau est revenu sur la terre ferme.
+1672 | تَلَوُّثٌ | pollution | n | B1 | talawwuth | - | تَلَوُّثُ الْهَوَاءِ يُضِرُّ بِالصِّحَّةِ. | La pollution de l'air nuit à la santé.
+1673 | مَنَاخٌ | climat | n | B1 | manākh | - | مَنَاخُ الصَّحْرَاءِ حَارٌّ وَجَافٌّ. | Le climat du désert est chaud et sec.
+1674 | زِرَاعِيٌّ | agricole | adj | B1 | zirāʿiyy | زِرَاعِيَّةٌ | تَشْتَهِرُ الْمَنْطِقَةُ بِالْإِنْتَاجِ الزِّرَاعِيِّ. | La région est connue pour sa production agricole.
+1675 | صِنَاعِيٌّ | industriel | adj | B1 | ṣināʿiyy | صِنَاعِيَّةٌ | هٰذِهِ مَدِينَةٌ صِنَاعِيَّةٌ كَبِيرَةٌ. | C'est une grande ville industrielle.
+1676 | تِجَارِيٌّ | commercial | adj | B1 | tijāriyy | تِجَارِيَّةٌ | فِي الْمَدِينَةِ مَرْكَزٌ تِجَارِيٌّ كَبِيرٌ. | Il y a un grand centre commercial en ville.
+1677 | مَالِيٌّ | financier | adj | B1 | māliyy | مَالِيَّةٌ | عِنْدِي مُشْكِلَةٌ مَالِيَّةٌ. | J'ai un problème financier.
+1678 | مَادِّيٌّ | matériel | adj | B1 | māddiyy | مَادِّيَّةٌ | السَّعَادَةُ لَيْسَتْ فِي الْأَشْيَاءِ الْمَادِّيَّةِ فَقَطْ. | Le bonheur ne tient pas seulement aux choses matérielles.
+1679 | مَعْنَوِيٌّ | moral, immatériel | adj | B1 | maʿnawiyy | مَعْنَوِيَّةٌ | الْمُعَلِّمُ يُقَدِّمُ دَعْمًا مَعْنَوِيًّا لِطُلَّابِهِ. | Le professeur apporte un soutien moral à ses élèves.
+1680 | رُوحِيٌّ | spirituel | adj | B1 | rūḥiyy | رُوحِيَّةٌ | لِلصِّيَامِ فَوَائِدُ رُوحِيَّةٌ وَصِحِّيَّةٌ. | Le jeûne a des bienfaits spirituels et sanitaires.
+1681 | نَفْسِيٌّ | psychologique | adj | B1 | nafsiyy | نَفْسِيَّةٌ | يَحْتَاجُ الْمَرِيضُ إِلَى دَعْمٍ نَفْسِيٍّ. | Le malade a besoin d'un soutien psychologique.
+1682 | جَسَدِيٌّ | corporel | adj | B1 | jasadiyy | جَسَدِيَّةٌ | الرِّيَاضَةُ تُقَوِّي الصِّحَّةَ الْجَسَدِيَّةَ. | Le sport renforce la santé physique.
+1683 | عَقْلِيٌّ | mental, rationnel | adj | B1 | ʿaqliyy | عَقْلِيَّةٌ | الْقِرَاءَةُ تُنَمِّي الْقُدْرَةَ الْعَقْلِيَّةَ. | La lecture développe la capacité mentale.
+1684 | فِكْرِيٌّ | intellectuel | adj | B1 | fikriyy | فِكْرِيَّةٌ | الْكَاتِبُ صَاحِبُ مَشْرُوعٍ فِكْرِيٍّ. | L'auteur porte un projet intellectuel.
+1685 | أَدَبِيٌّ | littéraire | adj | B1 | adabiyy | أَدَبِيَّةٌ | قَرَأْتُ مَقَالًا أَدَبِيًّا فِي الْمَجَلَّةِ. | J'ai lu un article littéraire dans la revue.
+1686 | لُغَوِيٌّ | linguistique | adj | B1 | lughawiyy | لُغَوِيَّةٌ | يَدْرُسُ الطَّالِبُ الْعُلُومَ اللُّغَوِيَّةَ. | L'étudiant étudie les sciences linguistiques.
+1687 | تَعْلِيمِيٌّ | éducatif | adj | B1 | taʿlīmiyy | تَعْلِيمِيَّةٌ | هٰذَا بَرْنَامَجٌ تَعْلِيمِيٌّ لِلْأَطْفَالِ. | C'est un programme éducatif pour les enfants.
+1688 | تَرْبَوِيٌّ | pédagogique | adj | B1 | tarbawiyy | تَرْبَوِيَّةٌ | لِلْمُعَلِّمِ دَوْرٌ تَرْبَوِيٌّ كَبِيرٌ. | Le professeur a un grand rôle pédagogique.
+1689 | طِبِّيٌّ | médical | adj | B1 | ṭibbiyy | طِبِّيَّةٌ | يَحْتَاجُ الْمَرِيضُ إِلَى فَحْصٍ طِبِّيٍّ. | Le malade a besoin d'un examen médical.
+1691 | قَانُونِيٌّ | juridique, légal | adj | B1 | qānūniyy | قَانُونِيَّةٌ | هٰذَا الْعَقْدُ قَانُونِيٌّ وَصَحِيحٌ. | Ce contrat est légal et valide.
+1692 | دُسْتُورِيٌّ | constitutionnel | adj | B1 | dustūriyy | دُسْتُورِيَّةٌ | لِكُلِّ مُوَاطِنٍ حُقُوقٌ دُسْتُورِيَّةٌ. | Chaque citoyen a des droits constitutionnels.
+1693 | قَضَائِيٌّ | judiciaire | adj | B1 | qaḍāʾiyy | قَضَائِيَّةٌ | السُّلْطَةُ الْقَضَائِيَّةُ مُسْتَقِلَّةٌ. | Le pouvoir judiciaire est indépendant.
+1694 | إِدَارِيٌّ | administratif | adj | B1 | idāriyy | إِدَارِيَّةٌ | يَعْمَلُ أَخِي مُوَظَّفًا إِدَارِيًّا. | Mon frère travaille comme employé administratif.
+1695 | حُكُومِيٌّ | gouvernemental | adj | B1 | ḥukūmiyy | حُكُومِيَّةٌ | الْمَدَارِسُ الْحُكُومِيَّةُ مَجَّانِيَّةٌ. | Les écoles publiques sont gratuites.
+1696 | شَعْبِيٌّ | populaire | adj | B1 | shaʿbiyy | شَعْبِيَّةٌ | نُحِبُّ الْأَكْلَاتِ الشَّعْبِيَّةَ. | Nous aimons les plats populaires.
+1697 | مَدَنِيٌّ | civil | adj | B1 | madaniyy | مَدَنِيَّةٌ | الْمُجْتَمَعُ الْمَدَنِيُّ يَخْدِمُ النَّاسَ. | La société civile sert les gens.
+1699 | بَرْلَمَانٌ | parlement | n | B1 | barlamān | بَرْلَمَانَاتٌ | اِجْتَمَعَ الْبَرْلَمَانُ لِمُنَاقَشَةِ الْقَانُونِ. | Le parlement s'est réuni pour discuter la loi.
+1702 | تَصْوِيتٌ | vote | n | B1 | taṣwīt | - | بَدَأَ التَّصْوِيتُ فِي الصَّبَاحِ. | Le vote a commencé le matin.
+1704 | حَمْلَةٌ | campagne, offensive | n | B1 | ḥamla | حَمَلَاتٌ | أَطْلَقَتِ الْبَلَدِيَّةُ حَمْلَةً لِتَنْظِيفِ الشَّوَارِعِ. | La municipalité a lancé une campagne de nettoyage des rues.
+1705 | سِيَادَةٌ | souveraineté | n | B1 | siyāda | - | تُدَافِعُ الدَّوْلَةُ عَنْ سِيَادَتِهَا. | L'État défend sa souveraineté.
+1706 | شَرْعِيَّةٌ | légitimité | n | B1 | sharʿiyya | - | تَسْتَمِدُّ الْحُكُومَةُ شَرْعِيَّتَهَا مِنَ الشَّعْبِ. | Le gouvernement tire sa légitimité du peuple.
+1707 | مُوَافَقَةٌ | accord, approbation | n | B1 | muwāfaqa | مُوَافَقَاتٌ | أَخَذْتُ مُوَافَقَةَ وَالِدِي عَلَى السَّفَرِ. | J'ai obtenu l'accord de mon père pour voyager.
+1708 | رَفْضٌ | refus | n | B1 | rafḍ | - | كَانَ رَفْضُهُ وَاضِحًا. | Son refus était clair.
+1709 | قَبُولٌ | acceptation | n | B1 | qabūl | - | تَمَّ قَبُولُ الطَّالِبِ فِي الْجَامِعَةِ. | L'étudiant a été admis à l'université.
+1710 | مَنْعٌ | interdiction | n | B1 | manʿ | - | صَدَرَ قَرَارُ مَنْعِ الدُّخُولِ. | La décision d'interdire l'entrée a été publiée.
+1711 | إِذْنٌ | permission | n | B1 | idhn | - | دَخَلْتُ الْغُرْفَةَ بِإِذْنِ الْمُدِيرِ. | Je suis entré dans la pièce avec la permission du directeur.
+1712 | تَرْخِيصٌ | autorisation, licence | n | B1 | tarkhīṣ | تَرَاخِيصُ | حَصَلَ التَّاجِرُ عَلَى تَرْخِيصٍ لِلْمَحَلِّ. | Le commerçant a obtenu une licence pour le magasin.
+1715 | غُسْلٌ | lavage, grande ablution | n | B1 | ghusl | أَغْسَالٌ | الْغُسْلُ وَاجِبٌ بَعْدَ الْجَنَابَةِ. | La grande ablution est obligatoire après l'impureté majeure.
+1718 | رُكُوعٌ | inclinaison (dans la prière) | n | B1 | rukūʿ | - | الرُّكُوعُ رُكْنٌ مِنْ أَرْكَانِ الصَّلَاةِ. | L'inclinaison est un pilier de la prière.
+1720 | تَسْبِيحٌ | glorification de Dieu | n | B1 | tasbīḥ | - | بَعْدَ الصَّلَاةِ نَقُولُ التَّسْبِيحَ وَالتَّحْمِيدَ. | Après la prière, nous disons la glorification et la louange.
+1722 | اِسْتِغْفَارٌ | demande de pardon | n | B1 | istighfār | - | الْمُؤْمِنُ يُكْثِرُ مِنِ اِسْتِغْفَارِ رَبِّهِ. | Le croyant multiplie les demandes de pardon à son Seigneur.

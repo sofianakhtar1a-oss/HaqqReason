@@ -1,0 +1,340 @@
+{
+  "id": "tx-a1-notre-maison",
+  "niveau": "A1",
+  "titre": "بَيْتُنَا",
+  "titreFr": "Notre maison",
+  "phrases": [
+    {
+      "ar": "بَيْتُنَا كَبِيرٌ وَجَمِيلٌ.",
+      "fr": "Notre maison est grande et belle.",
+      "mots": [
+        {
+          "ar": "بَيْتُنَا",
+          "fr": "notre maison",
+          "role": "mubtada",
+          "racine": "بيت",
+          "note": "بَيْتٌ + ـنَا (notre) ; nominatif ـُ"
+        },
+        {
+          "ar": "كَبِيرٌ",
+          "fr": "grand",
+          "role": "khabar",
+          "racine": "كبر",
+          "note": "masculin comme بَيْتٌ ; nominatif ـٌ"
+        },
+        {
+          "ar": "وَجَمِيلٌ",
+          "fr": "et beau",
+          "role": "khabar",
+          "racine": "جمل",
+          "note": "وَ « et » + second prédicat, même cas (ـٌ)"
+        }
+      ],
+      "remarque": "Le pronom attaché ـنَا veut dire « notre » ; بَيْتُ garde ici sa damma de sujet, bien visible."
+    },
+    {
+      "ar": "فِي الْبَيْتِ أَرْبَعُ غُرَفٍ.",
+      "fr": "Dans la maison, il y a quatre pièces.",
+      "mots": [
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de lieu"
+        },
+        {
+          "ar": "الْبَيْتِ",
+          "fr": "la maison",
+          "role": "majrour",
+          "racine": "بيت",
+          "note": "génitif ـِ après فِي"
+        },
+        {
+          "ar": "أَرْبَعُ",
+          "fr": "quatre",
+          "role": "mubtada",
+          "racine": "ربع",
+          "note": "nombre ; sujet placé après le groupe de lieu ; nominatif ـُ (sans tanwīn : il est en annexion)"
+        },
+        {
+          "ar": "غُرَفٍ",
+          "fr": "pièces",
+          "role": "moudaf-ilayh",
+          "racine": "غرف",
+          "note": "pluriel brisé de غُرْفَةٌ ; génitif ـٍ après le nombre"
+        }
+      ],
+      "remarque": "Le groupe فِي الْبَيْتِ vient en premier, puis le sujet أَرْبَعُ ; après les nombres de 3 à 10, le nom est au pluriel et au génitif."
+    },
+    {
+      "ar": "غُرْفَةُ النَّوْمِ فِي الطَّابِقِ الْأَوَّلِ.",
+      "fr": "La chambre est au premier étage.",
+      "mots": [
+        {
+          "ar": "غُرْفَةُ",
+          "fr": "la pièce",
+          "role": "mubtada",
+          "racine": "غرف",
+          "note": "premier terme de l'annexion ; nominatif ـُ, sans الْ"
+        },
+        {
+          "ar": "النَّوْمِ",
+          "fr": "du sommeil",
+          "role": "moudaf-ilayh",
+          "racine": "نوم",
+          "note": "second terme ; génitif ـِ"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de lieu"
+        },
+        {
+          "ar": "الطَّابِقِ",
+          "fr": "l'étage",
+          "role": "majrour",
+          "racine": "طبق",
+          "note": "الْ devant ط (solaire : chadda) ; génitif ـِ"
+        },
+        {
+          "ar": "الْأَوَّلِ",
+          "fr": "le premier",
+          "role": "na3t",
+          "racine": "أول",
+          "note": "adjectif ; il reprend الْ et le génitif du nom"
+        }
+      ],
+      "remarque": "غُرْفَةُ النَّوْمِ est une annexion (iḍāfa) : « la pièce du sommeil ». Le premier nom ne prend ni الْ ni tanwīn."
+    },
+    {
+      "ar": "أُمِّي تَطْبُخُ فِي الْمَطْبَخِ.",
+      "fr": "Ma mère cuisine dans la cuisine.",
+      "mots": [
+        {
+          "ar": "أُمِّي",
+          "fr": "ma mère",
+          "role": "mubtada",
+          "racine": "أمم",
+          "note": "أُمٌّ + ـِي ; sujet placé en tête, cas caché"
+        },
+        {
+          "ar": "تَطْبُخُ",
+          "fr": "elle cuisine",
+          "role": "verbe",
+          "racine": "طبخ",
+          "note": "présent : تَـ « elle » ; ـُ final = indicatif"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de lieu"
+        },
+        {
+          "ar": "الْمَطْبَخِ",
+          "fr": "la cuisine",
+          "role": "majrour",
+          "racine": "طبخ",
+          "note": "nom de lieu ; génitif ـِ"
+        }
+      ],
+      "remarque": "Le verbe تَطْبُخُ commence par تَـ : c'est « elle » (3e personne féminine), accordé avec أُمِّي."
+    },
+    {
+      "ar": "أَمَامَ الْبَيْتِ حَدِيقَةٌ صَغِيرَةٌ.",
+      "fr": "Devant la maison, il y a un petit jardin.",
+      "mots": [
+        {
+          "ar": "أَمَامَ",
+          "fr": "devant",
+          "role": "zarf",
+          "racine": "أمم",
+          "note": "mot de lieu ; fatha = accusatif"
+        },
+        {
+          "ar": "الْبَيْتِ",
+          "fr": "la maison",
+          "role": "moudaf-ilayh",
+          "racine": "بيت",
+          "note": "complément de أَمَامَ ; génitif ـِ"
+        },
+        {
+          "ar": "حَدِيقَةٌ",
+          "fr": "un jardin",
+          "role": "mubtada",
+          "racine": "حدق",
+          "note": "indéfini, placé après le groupe de lieu ; nominatif ـٌ"
+        },
+        {
+          "ar": "صَغِيرَةٌ",
+          "fr": "petit",
+          "role": "na3t",
+          "racine": "صغر",
+          "note": "féminin comme حَدِيقَةٌ ; même cas (ـٌ)"
+        }
+      ],
+      "remarque": "أَمَامَ est un mot de lieu à l'accusatif (fatha) : il vient avant le sujet indéfini حَدِيقَةٌ."
+    },
+    {
+      "ar": "فِيهَا شَجَرَةٌ وَزُهُورٌ كَثِيرَةٌ.",
+      "fr": "Il y a dedans un arbre et beaucoup de fleurs.",
+      "mots": [
+        {
+          "ar": "فِيهَا",
+          "fr": "dedans, en elle",
+          "role": "majrour",
+          "racine": "",
+          "note": "فِي « dans » + هَا « elle » (le jardin) ; ce groupe vient avant les sujets"
+        },
+        {
+          "ar": "شَجَرَةٌ",
+          "fr": "un arbre",
+          "role": "mubtada",
+          "racine": "شجر",
+          "note": "indéfini ; nominatif ـٌ"
+        },
+        {
+          "ar": "وَزُهُورٌ",
+          "fr": "et des fleurs",
+          "role": "mubtada",
+          "racine": "زهر",
+          "note": "وَ + pluriel brisé de زَهْرَةٌ ; nominatif ـٌ"
+        },
+        {
+          "ar": "كَثِيرَةٌ",
+          "fr": "nombreuses",
+          "role": "na3t",
+          "racine": "كثر",
+          "note": "féminin singulier pour un pluriel de choses"
+        }
+      ],
+      "remarque": "زُهُورٌ est un pluriel de choses : l'adjectif qui le suit est au féminin singulier (كَثِيرَةٌ)."
+    },
+    {
+      "ar": "أَجْلِسُ فِي الْحَدِيقَةِ مَعَ أَبِي.",
+      "fr": "Je m'assois dans le jardin avec mon père.",
+      "mots": [
+        {
+          "ar": "أَجْلِسُ",
+          "fr": "je m'assois",
+          "role": "verbe",
+          "racine": "جلس",
+          "note": "présent : أَـ « je »"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de lieu"
+        },
+        {
+          "ar": "الْحَدِيقَةِ",
+          "fr": "le jardin",
+          "role": "majrour",
+          "racine": "حدق",
+          "note": "génitif ـِ"
+        },
+        {
+          "ar": "مَعَ",
+          "fr": "avec",
+          "role": "zarf",
+          "racine": "معع",
+          "note": "« avec » + génitif"
+        },
+        {
+          "ar": "أَبِي",
+          "fr": "mon père",
+          "role": "moudaf-ilayh",
+          "racine": "أبو",
+          "note": "أَبٌ + ـِي ; génitif caché"
+        }
+      ],
+      "remarque": "أَبِي est au génitif (complément de مَعَ), mais ـِي cache le cas : on ne voit que la kasra du pronom."
+    },
+    {
+      "ar": "نُحِبُّ بَيْتَنَا كَثِيرًا.",
+      "fr": "Nous aimons beaucoup notre maison.",
+      "mots": [
+        {
+          "ar": "نُحِبُّ",
+          "fr": "nous aimons",
+          "role": "verbe",
+          "racine": "حبب",
+          "note": "présent : نُـ « nous » ; la chadda double ب"
+        },
+        {
+          "ar": "بَيْتَنَا",
+          "fr": "notre maison",
+          "role": "maf3oul",
+          "racine": "بيت",
+          "note": "بَيْتٌ + ـنَا ; accusatif ـَ"
+        },
+        {
+          "ar": "كَثِيرًا",
+          "fr": "beaucoup",
+          "role": "autre",
+          "racine": "كثر",
+          "note": "adverbe de degré ; ـًا = accusatif"
+        }
+      ],
+      "remarque": "بَيْتَنَا est l'objet : sa fatha (accusatif) se voit ici, alors que dans la première phrase c'était une damma."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Combien de pièces y a-t-il dans la maison ?",
+      "o": [
+        "Quatre",
+        "Trois",
+        "Cinq"
+      ],
+      "i": "Relis la deuxième phrase.",
+      "e": "أَرْبَعُ غُرَفٍ : quatre pièces."
+    },
+    {
+      "q": "Où est la chambre ?",
+      "o": [
+        "Au premier étage",
+        "Au rez-de-chaussée",
+        "Dans le jardin"
+      ],
+      "i": "Relis la troisième phrase.",
+      "e": "فِي الطَّابِقِ الْأَوَّلِ : au premier étage."
+    },
+    {
+      "q": "Que fait la mère dans la cuisine ?",
+      "o": [
+        "Elle cuisine",
+        "Elle dort",
+        "Elle lit"
+      ],
+      "i": "Relis la quatrième phrase.",
+      "e": "تَطْبُخُ : elle cuisine."
+    },
+    {
+      "q": "Qu'y a-t-il devant la maison ?",
+      "o": [
+        "Un petit jardin",
+        "Une école",
+        "Un marché"
+      ],
+      "i": "Relis la cinquième phrase.",
+      "e": "حَدِيقَةٌ صَغِيرَةٌ : un petit jardin."
+    },
+    {
+      "q": "Avec qui le narrateur s'assoit-il dans le jardin ?",
+      "o": [
+        "Avec son père",
+        "Avec sa mère",
+        "Avec son frère"
+      ],
+      "i": "Relis l'avant-dernière phrase.",
+      "e": "مَعَ أَبِي : avec mon père."
+    }
+  ]
+}

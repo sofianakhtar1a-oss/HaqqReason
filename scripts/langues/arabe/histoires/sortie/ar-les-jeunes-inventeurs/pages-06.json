@@ -1,0 +1,611 @@
+{
+ "debut": 16,
+ "lexique": {},
+ "pages": [
+  {
+   "p": [
+    [
+     {
+      "ar": "مَرَّتِ الشُّهُورُ، وَجَاءَ الرَّبِيعُ إِلَى الْقَرْيَةِ.",
+      "fr": "Les mois passèrent, et le printemps vint au village.",
+      "g": {
+       "مرت": [
+        "passèrent",
+        "مَرَّ",
+        "v",
+        "passer"
+       ],
+       "الشهور": [
+        "les mois",
+        "شَهْرٌ",
+        "n",
+        "mois"
+       ],
+       "وجاء": [
+        "et vint",
+        "جَاءَ",
+        "v",
+        "venir"
+       ],
+       "الربيع": [
+        "le printemps",
+        "رَبِيعٌ",
+        "n",
+        "printemps"
+       ],
+       "القرية": [
+        "le village",
+        "قَرْيَةٌ",
+        "n",
+        "village"
+       ]
+      }
+     },
+     {
+      "ar": "صَارَتِ الْحَدِيقَةُ أَجْمَلَ مِمَّا كَانَتْ عَلَيْهِ، وَجَاءَ النَّاسُ مِنْ بَعِيدٍ لِيَرَوْهَا.",
+      "fr": "Le jardin devint plus beau qu'il ne l'avait jamais été, et les gens vinrent de loin pour le voir.",
+      "g": {
+       "صارت": [
+        "devint",
+        "صَارَ",
+        "v",
+        "devenir"
+       ],
+       "الحديقة": [
+        "le jardin",
+        "حَدِيقَةٌ",
+        "n",
+        "jardin"
+       ],
+       "أجمل": [
+        "plus beau",
+        "أَجْمَلُ",
+        "a",
+        "plus beau"
+       ],
+       "مما": [
+        "que ce qu'",
+        "مِمَّا",
+        "c",
+        "de ce que"
+       ],
+       "وجاء": [
+        "et vinrent",
+        "جَاءَ",
+        "v",
+        "venir"
+       ],
+       "الناس": [
+        "les gens",
+        "نَاسٌ",
+        "n",
+        "gens"
+       ],
+       "بعيد": [
+        "loin",
+        "بَعِيدٌ",
+        "a",
+        "loin"
+       ],
+       "ليروها": [
+        "pour le voir",
+        "رَأَى",
+        "v",
+        "voir"
+       ]
+      }
+     },
+     {
+      "ar": "وَفِي مَدَارِسَ كَثِيرَةٍ فِي الْوَاحَاتِ، كَانَتْ مِضَخَّاتٌ تُشْبِهُ مِضَخَّتَهُمْ تَدُورُ تَحْتَ الشَّمْسِ.",
+      "fr": "Dans de nombreuses écoles des oasis, des pompes semblables à la leur tournaient sous le soleil.",
+      "g": {
+       "وفي": [
+        "et dans",
+        "فِي",
+        "r",
+        "dans"
+       ],
+       "مدارس": [
+        "des écoles",
+        "مَدْرَسَةٌ",
+        "n",
+        "école"
+       ],
+       "كثيرة": [
+        "nombreuses",
+        "كَثِيرٌ",
+        "a",
+        "nombreux"
+       ],
+       "الواحات": [
+        "les oasis",
+        "وَاحَةٌ",
+        "n",
+        "oasis"
+       ],
+       "مضخات": [
+        "des pompes",
+        "مِضَخَّةٌ",
+        "n",
+        "pompe"
+       ],
+       "تشبه": [
+        "ressemblent à",
+        "أَشْبَهَ",
+        "v",
+        "ressembler"
+       ],
+       "مضختهم": [
+        "leur pompe",
+        "مِضَخَّةٌ",
+        "n",
+        "pompe"
+       ],
+       "تدور": [
+        "tournent",
+        "دَارَ",
+        "v",
+        "tourner"
+       ],
+       "الشمس": [
+        "le soleil",
+        "شَمْسٌ",
+        "n",
+        "soleil"
+       ]
+      }
+     },
+     {
+      "ar": "جَاءَ الْأَطْفَالُ مِنْ مَدَارِسَ بَعِيدَةٍ لِيَتَعَلَّمُوا مِنْ عَزِيزٍ وَرِيمٍ وَبِلَالٍ كَيْفَ يَبْنُونَ مِضَخَّتَهُمْ.",
+      "fr": "Des enfants vinrent d'écoles lointaines pour apprendre d'Aziz, de Rim et de Bilal comment construire leur propre pompe.",
+      "g": {
+       "جاء": [
+        "vinrent",
+        "جَاءَ",
+        "v",
+        "venir"
+       ],
+       "الأطفال": [
+        "les enfants",
+        "طِفْلٌ",
+        "n",
+        "enfant"
+       ],
+       "مدارس": [
+        "des écoles",
+        "مَدْرَسَةٌ",
+        "n",
+        "école"
+       ],
+       "بعيدة": [
+        "lointaines",
+        "بَعِيدٌ",
+        "a",
+        "loin"
+       ],
+       "ليتعلموا": [
+        "pour apprendre",
+        "تَعَلَّمَ",
+        "v",
+        "apprendre"
+       ],
+       "عزيز": [
+        "d'Aziz",
+        "عَزِيزٌ",
+        "np"
+       ],
+       "وريم": [
+        "et de Rim",
+        "رِيمٌ",
+        "np"
+       ],
+       "وبلال": [
+        "et de Bilal",
+        "بِلَالٌ",
+        "np"
+       ],
+       "يبنون": [
+        "construisent",
+        "بَنَى",
+        "v",
+        "construire"
+       ],
+       "مضختهم": [
+        "leur pompe",
+        "مِضَخَّةٌ",
+        "n",
+        "pompe"
+       ]
+      }
+     },
+     {
+      "ar": "وَذَاتَ صَبَاحٍ، سَأَلَتْ بِنْتٌ صَغِيرَةٌ رِيمًا: «هَلْ فُزْتُمْ فِي تُونُسَ؟»",
+      "fr": "Un matin, une petite fille demanda à Rim : « Avez-vous gagné à Tunis ? »",
+      "g": {
+       "وذات": [
+        "et un certain",
+        "ذَاتَ",
+        "n",
+        "un certain"
+       ],
+       "صباح": [
+        "matin",
+        "صَبَاحٌ",
+        "n",
+        "matin"
+       ],
+       "سألت": [
+        "demanda",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "بنت": [
+        "une fille",
+        "بِنْتٌ",
+        "n",
+        "fille"
+       ],
+       "صغيرة": [
+        "petite",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "ريما": [
+        "Rim",
+        "رِيمٌ",
+        "np"
+       ],
+       "فزتم": [
+        "avez gagné",
+        "فَازَ",
+        "v",
+        "gagner"
+       ],
+       "تونس": [
+        "Tunis",
+        "تُونُسُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "نَظَرَتْ رِيمٌ إِلَى صَدِيقَيْهَا، ثُمَّ إِلَى الْحَدِيقَةِ الْخَضْرَاءِ، وَابْتَسَمَتْ.",
+      "fr": "Rim regarda ses deux amis, puis le jardin vert, et sourit.",
+      "g": {
+       "نظرت": [
+        "regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "ريم": [
+        "Rim",
+        "رِيمٌ",
+        "np"
+       ],
+       "صديقيها": [
+        "ses deux amis",
+        "صَدِيقٌ",
+        "n",
+        "ami"
+       ],
+       "الحديقة": [
+        "le jardin",
+        "حَدِيقَةٌ",
+        "n",
+        "jardin"
+       ],
+       "الخضراء": [
+        "vert",
+        "أَخْضَرُ",
+        "a",
+        "vert"
+       ],
+       "وابتسمت": [
+        "et sourit",
+        "ابْتَسَمَ",
+        "v",
+        "sourire"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتْ: «لَمْ نَأْخُذِ الْكَأْسَ. لَكِنَّنَا وَجَدْنَا أَنَّ ثَلَاثَةَ أَصْدِقَاءَ مُخْتَلِفِينَ يَسْتَطِيعُونَ أَنْ يُغَيِّرُوا قَرْيَةً كَامِلَةً.»",
+      "fr": "Elle dit : « Nous n'avons pas pris la coupe. Mais nous avons découvert que trois amis très différents peuvent changer un village entier. »",
+      "g": {
+       "قالت": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "نأخذ": [
+        "nous prenons",
+        "أَخَذَ",
+        "v",
+        "prendre"
+       ],
+       "الكأس": [
+        "la coupe",
+        "كَأْسٌ",
+        "n",
+        "coupe"
+       ],
+       "لكننا": [
+        "mais nous",
+        "لَكِنَّ",
+        "c",
+        "mais"
+       ],
+       "وجدنا": [
+        "avons trouvé",
+        "وَجَدَ",
+        "v",
+        "trouver"
+       ],
+       "ثلاثة": [
+        "trois",
+        "ثَلَاثَةٌ",
+        "n",
+        "trois"
+       ],
+       "أصدقاء": [
+        "amis",
+        "صَدِيقٌ",
+        "n",
+        "ami"
+       ],
+       "مختلفين": [
+        "différents",
+        "مُخْتَلِفٌ",
+        "a",
+        "différent"
+       ],
+       "يستطيعون": [
+        "peuvent",
+        "اسْتَطَاعَ",
+        "v",
+        "pouvoir"
+       ],
+       "يغيروا": [
+        "changer",
+        "غَيَّرَ",
+        "v",
+        "changer"
+       ],
+       "قرية": [
+        "un village",
+        "قَرْيَةٌ",
+        "n",
+        "village"
+       ],
+       "كاملة": [
+        "entier",
+        "كَامِلٌ",
+        "a",
+        "entier"
+       ]
+      }
+     },
+     {
+      "ar": "وَفِي الْمَسَاءِ، جَلَسَ الثَّلَاثَةُ تَحْتَ شَجَرَةِ الرُّمَّانِ.",
+      "fr": "Le soir, les trois amis s'assirent sous le grenadier.",
+      "g": {
+       "وفي": [
+        "et dans",
+        "فِي",
+        "r",
+        "dans"
+       ],
+       "المساء": [
+        "le soir",
+        "مَسَاءٌ",
+        "n",
+        "soir"
+       ],
+       "جلس": [
+        "s'assirent",
+        "جَلَسَ",
+        "v",
+        "s'asseoir"
+       ],
+       "الثلاثة": [
+        "les trois",
+        "ثَلَاثَةٌ",
+        "n",
+        "trois"
+       ],
+       "شجرة": [
+        "l'arbre de",
+        "شَجَرَةٌ",
+        "n",
+        "arbre"
+       ],
+       "الرمان": [
+        "la grenade",
+        "رُمَّانٌ",
+        "n",
+        "grenade"
+       ]
+      }
+     },
+     {
+      "ar": "رَسَمَ عَزِيزٌ فِي دَفْتَرِهِ مُخَطَّطًا جَدِيدًا، وَقَرَأَ بِلَالٌ التَّعْلِيمَاتِ حَتَّى آخِرِهَا، وَكَتَبَتْ رِيمٌ فِي كُرَّاسَتِهَا: «الْمَشْرُوعُ الْقَادِمُ.»",
+      "fr": "Aziz dessina un nouveau plan dans son cahier, Bilal lut le mode d'emploi jusqu'à la dernière ligne, et Rim écrivit dans son carnet : « Le prochain projet. »",
+      "g": {
+       "رسم": [
+        "dessina",
+        "رَسَمَ",
+        "v",
+        "dessiner"
+       ],
+       "عزيز": [
+        "Aziz",
+        "عَزِيزٌ",
+        "np"
+       ],
+       "دفتره": [
+        "son cahier",
+        "دَفْتَرٌ",
+        "n",
+        "cahier"
+       ],
+       "مخططا": [
+        "un plan",
+        "مُخَطَّطٌ",
+        "n",
+        "plan"
+       ],
+       "جديدا": [
+        "nouveau",
+        "جَدِيدٌ",
+        "a",
+        "nouveau"
+       ],
+       "وقرأ": [
+        "et lut",
+        "قَرَأَ",
+        "v",
+        "lire"
+       ],
+       "بلال": [
+        "Bilal",
+        "بِلَالٌ",
+        "np"
+       ],
+       "التعليمات": [
+        "les instructions",
+        "تَعْلِيمَةٌ",
+        "n",
+        "instruction"
+       ],
+       "آخرها": [
+        "sa fin",
+        "آخِرٌ",
+        "n",
+        "fin"
+       ],
+       "وكتبت": [
+        "et écrivit",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ],
+       "ريم": [
+        "Rim",
+        "رِيمٌ",
+        "np"
+       ],
+       "كراستها": [
+        "son carnet",
+        "كُرَّاسَةٌ",
+        "n",
+        "carnet"
+       ],
+       "المشروع": [
+        "le projet",
+        "مَشْرُوعٌ",
+        "n",
+        "projet"
+       ],
+       "القادم": [
+        "prochain",
+        "قَادِمٌ",
+        "a",
+        "prochain"
+       ]
+      }
+     },
+     {
+      "ar": "وَهَكَذَا عَرَفُوا أَنَّ النَّجَاحَ الْحَقِيقِيَّ لَيْسَ كَأْسًا عَلَى رَفٍّ، بَلْ مَاءٌ يَجْرِي وَحَدِيقَةٌ تَعِيشُ وَأَصْدِقَاءُ يَعْمَلُونَ مَعًا.",
+      "fr": "Ainsi comprirent-ils que la vraie réussite n'est pas une coupe sur une étagère, mais de l'eau qui coule, un jardin qui vit et des amis qui travaillent ensemble.",
+      "g": {
+       "وهكذا": [
+        "et ainsi",
+        "هَكَذَا",
+        "d",
+        "ainsi"
+       ],
+       "عرفوا": [
+        "surent",
+        "عَرَفَ",
+        "v",
+        "savoir"
+       ],
+       "النجاح": [
+        "le succès",
+        "نَجَاحٌ",
+        "n",
+        "réussite"
+       ],
+       "الحقيقي": [
+        "véritable",
+        "حَقِيقِيٌّ",
+        "a",
+        "véritable"
+       ],
+       "كأسا": [
+        "une coupe",
+        "كَأْسٌ",
+        "n",
+        "coupe"
+       ],
+       "رف": [
+        "une étagère",
+        "رَفٌّ",
+        "n",
+        "étagère"
+       ],
+       "ماء": [
+        "de l'eau",
+        "مَاءٌ",
+        "n",
+        "eau"
+       ],
+       "يجري": [
+        "coule",
+        "جَرَى",
+        "v",
+        "couler"
+       ],
+       "وحديقة": [
+        "et un jardin",
+        "حَدِيقَةٌ",
+        "n",
+        "jardin"
+       ],
+       "تعيش": [
+        "vit",
+        "عَاشَ",
+        "v",
+        "vivre"
+       ],
+       "وأصدقاء": [
+        "et des amis",
+        "صَدِيقٌ",
+        "n",
+        "ami"
+       ],
+       "يعملون": [
+        "travaillent",
+        "عَمِلَ",
+        "v",
+        "travailler"
+       ],
+       "معا": [
+        "ensemble",
+        "مَعًا",
+        "d",
+        "ensemble"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ السَّادِسَ عَشَرَ: الْفَوْزُ الْحَقِيقِيُّ",
+   "titreFr": "Chapitre 16 : La vraie victoire"
+  }
+ ]
+}

@@ -1,0 +1,571 @@
+{
+ "ar-soeurs-de-laysa": [
+  {
+   "d": 1,
+   "q": "« Zayd n'est pas absent » : لَيْسَ زَيْدٌ ___",
+   "o": [
+    "غَائِبًا",
+    "غَائِبٌ",
+    "غَائِبٍ"
+   ],
+   "i": "Prédicat de لَيْسَ.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 1,
+   "q": "« L'enfant n'est pas endormi » : مَا الطِّفْلُ ___",
+   "o": [
+    "نَائِمًا",
+    "نَائِمٌ",
+    "نَائِمٍ"
+   ],
+   "i": "مَا se comporte comme لَيْسَ.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 1,
+   "q": "« Zayd n'est pas absent » avec بِـ : لَيْسَ زَيْدٌ ___",
+   "o": [
+    "بِغَائِبٍ",
+    "بِغَائِبًا",
+    "بِغَائِبٌ"
+   ],
+   "i": "Après le بِـ, génitif.",
+   "e": "بِغَائِبٍ."
+  },
+  {
+   "d": 1,
+   "q": "Quelle particule ne nie PAS ?",
+   "o": [
+    "إِنَّ",
+    "مَا",
+    "لَاتَ"
+   ],
+   "i": "L'une renforce.",
+   "e": "إِنَّ renforce."
+  },
+  {
+   "d": 1,
+   "q": "Touche le prédicat de مَا.",
+   "p": "مَا الطَّالِبُ *غَائِبًا، بَلْ هُوَ مَرِيضٌ.",
+   "i": "Il suit le sujet de مَا.",
+   "e": "غَائِبًا : accusatif."
+  },
+  {
+   "d": 2,
+   "q": "« Le garçon n'est qu'un étudiant » : مَا الْوَلَدُ إِلَّا ___",
+   "o": [
+    "طَالِبٌ",
+    "طَالِبٍ",
+    "طَالِبَ"
+   ],
+   "i": "إِلَّا coupe l'action de مَا.",
+   "e": "Nominatif."
+  },
+  {
+   "d": 2,
+   "q": "Quel petit mot s'ajoute devant le prédicat : مَا الْجَوُّ ___ جَمِيلٍ ?",
+   "o": [
+    "بِ",
+    "مِنْ",
+    "عَنْ"
+   ],
+   "i": "Il met le prédicat au génitif et insiste.",
+   "e": "بِ."
+  },
+  {
+   "d": 2,
+   "q": "Quand مَا ne fait-il PLUS comme لَيْسَ ?",
+   "o": [
+    "Quand إِلَّا s'intercale",
+    "Quand le sujet est un nom",
+    "Quand la phrase est au présent"
+   ],
+   "i": "Pense à ce qui coupe le fil.",
+   "e": "إِلَّا."
+  },
+  {
+   "d": 2,
+   "q": "Avec لَاتَ, on trouve seulement un mot…",
+   "o": [
+    "de temps (حِينَ، سَاعَةَ)",
+    "de lieu (بَيْتَ، سُوقَ)",
+    "de personne (رَجُلَ، وَلَدَ)"
+   ],
+   "i": "Pense à « il n'est plus temps ».",
+   "e": "Mot de temps."
+  },
+  {
+   "d": 2,
+   "q": "Écris « Zayd n'est pas absent » avec لَيْسَ et بِ.",
+   "r": [
+    "لَيْسَ زَيْدٌ بِغَائِبٍ",
+    "ليس زيد بغائب"
+   ],
+   "i": "لَيْسَ, sujet, بِ + prédicat.",
+   "e": "لَيْسَ زَيْدٌ بِغَائِبٍ."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase est correcte avec لَا qui fait comme لَيْسَ ?",
+   "o": [
+    "لَا رَجُلٌ حَاضِرًا",
+    "لَا الرَّجُلُ حَاضِرًا",
+    "لَا رَجُلًا حَاضِرًا"
+   ],
+   "i": "Noms indéfinis, sujet au nominatif.",
+   "e": "لَا + sujet nominatif + prédicat accusatif."
+  },
+  {
+   "d": 3,
+   "q": "« Il n'est qu'un étudiant » : إِنْ هُوَ إِلَّا ___",
+   "o": [
+    "طَالِبٌ",
+    "طَالِبًا",
+    "طَالِبٍ"
+   ],
+   "i": "Après إِلَّا, le fil est coupé.",
+   "e": "Nominatif."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : l'étudiant n'est pas absent.",
+   "m": [
+    "مَا",
+    "الطَّالِبُ",
+    "غَائِبًا"
+   ],
+   "fin": ".",
+   "i": "Particule, sujet, prédicat.",
+   "e": "مَا الطَّالِبُ غَائِبًا."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : l'étudiant n'est pas absent (avec بِ).",
+   "m": [
+    "لَيْسَ",
+    "الطَّالِبُ",
+    "بِغَائِبٍ"
+   ],
+   "fin": ".",
+   "i": "لَيْسَ, sujet, prédicat avec بِ.",
+   "e": "لَيْسَ الطَّالِبُ بِغَائِبٍ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : je ne suis qu'un étudiant.",
+   "m": [
+    "إِنْ",
+    "أَنَا",
+    "إِلَّا",
+    "طَالِبٌ"
+   ],
+   "fin": ".",
+   "i": "إِنْ, sujet, إِلَّا, prédicat.",
+   "e": "إِنْ أَنَا إِلَّا طَالِبٌ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : l'enfant n'est pas absent.",
+   "f": "لَيْسَ الْوَلَدُ غَائِبٍ.",
+   "r": [
+    "لَيْسَ الْوَلَدُ بِغَائِبٍ.",
+    "لَيْسَ الْوَلَدُ غَائِبًا.",
+    "ليس الولد بغائب.",
+    "ليس الولد غائبا."
+   ],
+   "i": "Un génitif a besoin de son بِ.",
+   "e": "Avec بِ au génitif, ou sans بِ à l'accusatif."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : le garçon n'est qu'un étudiant.",
+   "f": "مَا الْوَلَدُ إِلَّا طَالِبًا.",
+   "r": [
+    "مَا الْوَلَدُ إِلَّا طَالِبٌ.",
+    "ما الولد إلا طالب."
+   ],
+   "i": "إِلَّا coupe l'action de مَا.",
+   "e": "Nominatif."
+  }
+ ],
+ "ar-ishtighal": [
+  {
+   "d": 1,
+   "q": "Que veut dire الْكِتَابَ قَرَأْتُهُ ?",
+   "o": [
+    "Le livre, je l'ai lu",
+    "J'ai lu des livres",
+    "Le livre m'a lu"
+   ],
+   "i": "Le pronom هُ reprend le livre.",
+   "e": "Nom en tête + pronom de reprise."
+  },
+  {
+   "d": 1,
+   "q": "Touche le mot qui contient le pronom de reprise.",
+   "p": "الرِّسَالَةَ *كَتَبْتُهَا.",
+   "i": "Le pronom est attaché au verbe.",
+   "e": "كَتَبْتُهَا."
+  },
+  {
+   "d": 1,
+   "q": "« Si tu vois Khalid, salue-le » : إِنْ ___ رَأَيْتَهُ فَسَلِّمْ عَلَيْهِ.",
+   "o": [
+    "خَالِدًا",
+    "خَالِدٌ",
+    "خَالِدٍ"
+   ],
+   "i": "Après une condition, accusatif.",
+   "e": "Accusatif obligatoire."
+  },
+  {
+   "d": 1,
+   "q": "Écris « je l'ai lu » (le livre est repris).",
+   "r": [
+    "قَرَأْتُهُ",
+    "قرأته"
+   ],
+   "i": "Verbe + pronom « le ».",
+   "e": "قَرَأْتُهُ."
+  },
+  {
+   "d": 1,
+   "q": "Laquelle n'est PAS un اشتغال ?",
+   "o": [
+    "الْكِتَابَ قَرَأْتُ",
+    "الْكِتَابَ قَرَأْتُهُ",
+    "الْكِتَابُ قَرَأْتُهُ"
+   ],
+   "i": "Cherche la phrase sans pronom de reprise.",
+   "e": "Sans pronom, ce n'est qu'un complément avancé."
+  },
+  {
+   "d": 2,
+   "q": "« Quand tu trouves le livre, lis-le » : إِذَا ___ وَجَدْتَهُ فَاقْرَأْهُ.",
+   "o": [
+    "الْكِتَابَ",
+    "الْكِتَابُ",
+    "الْكِتَابِ"
+   ],
+   "i": "إِذَا de condition.",
+   "e": "Accusatif obligatoire."
+  },
+  {
+   "d": 2,
+   "q": "Forme préférée après un ordre : ___ اقْرَأْهُ (cette leçon)",
+   "o": [
+    "الدَّرْسَ",
+    "الدَّرْسُ",
+    "الدَّرْسِ"
+   ],
+   "i": "Après un ordre, accusatif préféré.",
+   "e": "الدَّرْسَ اقْرَأْهُ."
+  },
+  {
+   "d": 2,
+   "q": "Après هَلْ, l'accusatif s'impose : هَلْ ___ كَتَبْتَهُ ؟ (la leçon)",
+   "o": [
+    "الدَّرْسَ",
+    "الدَّرْسُ",
+    "الدَّرْسِ"
+   ],
+   "i": "هَلْ appelle un verbe.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 2,
+   "q": "Complète avec le pronom (la lettre, féminin) : الرِّسَالَةَ كَتَبْتُ___",
+   "r": [
+    "هَا",
+    "ها"
+   ],
+   "i": "Le pronom s'accorde avec « lettre ».",
+   "e": "كَتَبْتُهَا."
+  },
+  {
+   "d": 2,
+   "q": "Dans الْكِتَابُ قَرَأْتُهُ, الْكِتَابُ est…",
+   "o": [
+    "le thème de la phrase (مُبْتَدَأٌ), au nominatif",
+    "un complément d'objet à l'accusatif",
+    "un nom au génitif"
+   ],
+   "i": "Regarde sa voyelle.",
+   "e": "Nominatif : thème."
+  },
+  {
+   "d": 2,
+   "q": "Après quelle particule l'accusatif s'impose-t-il ?",
+   "o": [
+    "إِنْ (condition)",
+    "وَ",
+    "ثُمَّ"
+   ],
+   "i": "Une particule qui appelle un verbe.",
+   "e": "La condition."
+  },
+  {
+   "d": 3,
+   "q": "Pourquoi الْكِتَابَ est-il à l'accusatif dans الْكِتَابَ قَرَأْتُهُ ?",
+   "o": [
+    "Un verbe sous-entendu le gouverne",
+    "Parce qu'il est sujet",
+    "Parce que هُ est au génitif"
+   ],
+   "i": "Le verbe écrit est occupé par le pronom.",
+   "e": "Verbe sous-entendu."
+  },
+  {
+   "d": 3,
+   "q": "Écris « je suis passé par lui » (après زَيْدًا مَرَرْتُ…) : le mot final.",
+   "r": [
+    "بِهِ",
+    "به"
+   ],
+   "i": "Préposition + pronom.",
+   "e": "بِهِ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : si tu vois Khalid, salue-le.",
+   "m": [
+    "إِنْ",
+    "خَالِدًا",
+    "رَأَيْتَهُ",
+    "فَسَلِّمْ",
+    "عَلَيْهِ"
+   ],
+   "fin": ".",
+   "i": "Condition, nom, verbe + pronom, réponse.",
+   "e": "إِنْ خَالِدًا رَأَيْتَهُ فَسَلِّمْ عَلَيْهِ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : le poème, je l'ai appris il y a un an.",
+   "m": [
+    "الْقَصِيدَةَ",
+    "حَفِظْتُهَا",
+    "قَبْلَ",
+    "سَنَةٍ"
+   ],
+   "fin": ".",
+   "i": "Nom en tête, puis le verbe.",
+   "e": "الْقَصِيدَةَ حَفِظْتُهَا قَبْلَ سَنَةٍ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige pour que la lettre soit reprise par un pronom.",
+   "f": "الرِّسَالَةَ كَتَبْتُ.",
+   "r": [
+    "الرِّسَالَةَ كَتَبْتُهَا.",
+    "الرِّسَالَةُ كَتَبْتُهَا.",
+    "الرسالة كتبتها."
+   ],
+   "i": "Ajoute le pronom « la ».",
+   "e": "كَتَبْتُهَا."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : le livre, je l'ai lu.",
+   "f": "الْكِتَابَ قَرَأْتُهَا.",
+   "r": [
+    "الْكِتَابَ قَرَأْتُهُ.",
+    "الْكِتَابُ قَرَأْتُهُ.",
+    "الكتاب قرأته."
+   ],
+   "i": "Le pronom s'accorde avec « livre ».",
+   "e": "قَرَأْتُهُ."
+  }
+ ],
+ "ar-tahdhir-ighra": [
+  {
+   "d": 1,
+   "q": "« Garde-toi du mensonge » : إِيَّاكَ وَ___",
+   "o": [
+    "الْكَذِبَ",
+    "الْكَذِبُ",
+    "الْكَذِبِ"
+   ],
+   "i": "Le nom visé est à l'accusatif.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 1,
+   "q": "Que veut dire الْأَسَدَ الْأَسَدَ ?",
+   "o": [
+    "Attention, le lion !",
+    "Le lion est grand",
+    "Où est le lion ?"
+   ],
+   "i": "Nom répété à l'accusatif.",
+   "e": "Cri d'alerte."
+  },
+  {
+   "d": 1,
+   "q": "Que veut dire الصِّدْقَ الصِّدْقَ ?",
+   "o": [
+    "Tiens-toi à la sincérité !",
+    "Garde-toi de la sincérité !",
+    "La sincérité est partie"
+   ],
+   "i": "C'est un encouragement.",
+   "e": "الْإِغْرَاءُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le nom visé par l'avertissement.",
+   "p": "إِيَّاكَ *وَالْغِشَّ فِي الْعَمَلِ.",
+   "i": "Il suit إِيَّاكَ.",
+   "e": "الْغِشَّ."
+  },
+  {
+   "d": 1,
+   "q": "Quel est le mot d'alerte ?",
+   "o": [
+    "إِيَّاكَ",
+    "هُوَ",
+    "أَنْتَ"
+   ],
+   "i": "Il ouvre la mise en garde.",
+   "e": "إِيَّاكَ."
+  },
+  {
+   "d": 2,
+   "q": "« Nous, les étudiants, aimons le savoir » : نَحْنُ ___ نُحِبُّ الْعِلْمَ.",
+   "o": [
+    "الطُّلَّابَ",
+    "الطُّلَّابُ",
+    "الطُّلَّابِ"
+   ],
+   "i": "Spécification : accusatif.",
+   "e": "الِاخْتِصَاصُ."
+  },
+  {
+   "d": 2,
+   "q": "« Garde-toi d'être en retard » : إِيَّاكَ أَنْ ___",
+   "o": [
+    "تَتَأَخَّرَ",
+    "تَتَأَخَّرُ",
+    "تَتَأَخَّرُونَ"
+   ],
+   "i": "Après أَنْ, subjonctif.",
+   "e": "تَتَأَخَّرَ."
+  },
+  {
+   "d": 2,
+   "q": "Écris le mot d'alerte pour « Gardez-vous (vous tous) du mensonge » : ___ وَالْكَذِبَ",
+   "r": [
+    "إِيَّاكُمْ",
+    "اياكم",
+    "إياكم"
+   ],
+   "i": "Le pronom « vous » est كُمْ.",
+   "e": "إِيَّاكُمْ."
+  },
+  {
+   "d": 2,
+   "q": "Quel verbe est sous-entendu dans الصِّدْقَ الصِّدْقَ ?",
+   "o": [
+    "اِلْزَمْ (attache-toi à)",
+    "اِحْذَرْ (garde-toi de)",
+    "أَخُصُّ (je précise)"
+   ],
+   "i": "C'est un encouragement.",
+   "e": "اِلْزَمْ."
+  },
+  {
+   "d": 2,
+   "q": "Dans نَحْنُ الْعَرَبَ نُكْرِمُ الضَّيْفَ, pourquoi الْعَرَبَ est-il à l'accusatif ?",
+   "o": [
+    "Un verbe sous-entendu (« je précise ») le gouverne",
+    "Parce qu'il est le sujet",
+    "Parce qu'il suit une préposition"
+   ],
+   "i": "Il explique « nous ».",
+   "e": "Verbe sous-entendu."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase est une mise en garde ?",
+   "o": [
+    "إِيَّاكَ وَالْكَسَلَ",
+    "الْكَسَلُ سَيِّئٌ",
+    "نَحْنُ الطُّلَّابَ نَدْرُسُ"
+   ],
+   "i": "Cherche le mot d'alerte.",
+   "e": "إِيَّاكَ."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase est un encouragement (الْإِغْرَاءُ) ?",
+   "o": [
+    "الْجِدَّ الْجِدَّ",
+    "إِيَّاكَ وَالْغِشَّ",
+    "نَحْنُ الطُّلَّابَ نَجْتَهِدُ"
+   ],
+   "i": "Nom répété qui pousse à agir.",
+   "e": "Encouragement."
+  },
+  {
+   "d": 3,
+   "q": "Écris « Nous, les Arabes » en tête de phrase : نَحْنُ ___",
+   "r": [
+    "الْعَرَبَ",
+    "العرب"
+   ],
+   "i": "Le nom explicatif prend l'article.",
+   "e": "الْعَرَبَ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : garde-toi de la paresse dans les études !",
+   "m": [
+    "إِيَّاكَ",
+    "وَالْكَسَلَ",
+    "فِي",
+    "الدِّرَاسَةِ"
+   ],
+   "fin": "!",
+   "i": "Alerte, nom visé, complément.",
+   "e": "إِيَّاكَ وَالْكَسَلَ فِي الدِّرَاسَةِ !"
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : nous, les Arabes, honorons l'hôte.",
+   "m": [
+    "نَحْنُ",
+    "الْعَرَبَ",
+    "نُكْرِمُ",
+    "الضَّيْفَ"
+   ],
+   "fin": ".",
+   "i": "Pronom, nom, verbe, objet.",
+   "e": "نَحْنُ الْعَرَبَ نُكْرِمُ الضَّيْفَ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : garde-toi du mensonge.",
+   "f": "إِيَّاكَ الْكَذِبَ.",
+   "r": [
+    "إِيَّاكَ وَالْكَذِبَ.",
+    "إِيَّاكَ مِنَ الْكَذِبِ.",
+    "إياك والكذب.",
+    "إياك من الكذب."
+   ],
+   "i": "Il manque un petit mot de liaison.",
+   "e": "Avec وَ ou مِنْ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : garde-toi de mentir.",
+   "f": "إِيَّاكَ أَنْ تَكْذِبُونَ.",
+   "r": [
+    "إِيَّاكَ أَنْ تَكْذِبَ.",
+    "إياك أن تكذب."
+   ],
+   "i": "Singulier, et sans nûn après أَنْ.",
+   "e": "تَكْذِبَ."
+  }
+ ]
+}

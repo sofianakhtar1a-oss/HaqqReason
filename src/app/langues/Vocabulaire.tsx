@@ -33,6 +33,21 @@ export function useThemes(): Theme[] {
   return r?.themes ?? THEMES;
 }
 
+/** Les mots par fréquence (l'arabe), cent par cent ; aucun pour l'anglais. */
+export function useBandes(): Theme[] {
+  return useLangue().bandes ?? [];
+}
+
+/** Tous les mots de la langue, chacun une seule fois : ceux des thèmes, puis ceux des tranches de fréquence. */
+export function useToutesLesEntrees(): Entree[] {
+  const themes = useThemes();
+  const bandes = useBandes();
+  return useMemo(() => {
+    const vus = new Set<string>();
+    return [...themes, ...bandes].flatMap((t) => t.entrees).filter((e) => !vus.has(e.id) && !!vus.add(e.id));
+  }, [themes, bandes]);
+}
+
 export type Progres = { total: number; nouveau: number; enCours: number; appris: number; maitrise: number; dus: number };
 
 export function progresDe(ids: string[], cartes: Map<string, Carte>, maintenant = Date.now()): Progres {
@@ -78,8 +93,9 @@ type Props = { themeId: string | null; onOuvrir: (id: string | null) => void; la
 
 export function Vocabulaire({ themeId, onOuvrir, lancer }: Props) {
   const themes = useThemes();
+  const bandes = useBandes();
   if (themeId === "faux-amis") return <FauxAmis onRetour={() => onOuvrir(null)} />;
-  const theme = themeId ? themes.find((t) => t.id === themeId) : undefined;
+  const theme = themeId ? (themes.find((t) => t.id === themeId) ?? bandes.find((t) => t.id === themeId)) : undefined;
   if (theme) return <DetailTheme theme={theme} onRetour={() => onOuvrir(null)} lancer={lancer} />;
   return <Themes onOuvrir={onOuvrir} lancer={lancer} />;
 }
@@ -93,7 +109,8 @@ function Themes({ onOuvrir, lancer }: Pick<Props, "onOuvrir" | "lancer">) {
   const [niveaux, setNiveaux] = useState<Set<Niveau>>(() => new Set());
   const [affichage, setAffichage] = useState<Affichage>("tous");
 
-  const toutes = themes.flatMap((x) => x.entrees);
+  const toutes = useToutesLesEntrees();
+  const bandes = useBandes();
   const correspond = (e: Entree) => {
     if (niveaux.size && !niveaux.has(e.niveau)) return false;
     if (affichage === "tous") return true;
@@ -130,6 +147,8 @@ function Themes({ onOuvrir, lancer }: Pick<Props, "onOuvrir" | "lancer">) {
           </p>
         </div>
       </div>
+
+      {bandes.length > 0 && <ParFrequence bandes={bandes} onOuvrir={onOuvrir} />}
 
       {langue.code === "en" && (
       <button type="button" className="fa-bandeau" onClick={() => onOuvrir("faux-amis")}>
@@ -258,6 +277,82 @@ function Themes({ onOuvrir, lancer }: Pick<Props, "onOuvrir" | "lancer">) {
           );
         })}
       </ul>
+    </section>
+  );
+}
+
+/** Le niveau le plus représenté d'une liste de mots (« A1 », « B2 »…). */
+function niveauDominant(entrees: Entree[]): Niveau {
+  const n = new Map<Niveau, number>();
+  for (const e of entrees) n.set(e.niveau, (n.get(e.niveau) ?? 0) + 1);
+  return [...n.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? "A1";
+}
+
+/**
+ * Les mots par fréquence : du plus courant au plus rare, cent par cent. La première tranche pas encore
+ * apprise (moins de 80 % de mots appris) est proposée en premier ; chaque tranche s'ouvre comme un thème.
+ */
+function ParFrequence({ bandes, onOuvrir }: { bandes: Theme[]; onOuvrir: (id: string) => void }) {
+  const { cartes } = useDonnees();
+  const progres = bandes.map((b) =>
+    progresDe(
+      b.entrees.map((e) => e.id),
+      cartes,
+    ),
+  );
+  const total = progres.reduce((n, p) => n + p.total, 0);
+  const appris = progres.reduce((n, p) => n + p.appris + p.maitrise, 0);
+  const ici = Math.max(
+    0,
+    progres.findIndex((p) => p.appris + p.maitrise < p.total * 0.8),
+  );
+  const global: Progres = progres.reduce((a, p) => ({ total: a.total + p.total, nouveau: a.nouveau + p.nouveau, enCours: a.enCours + p.enCours, appris: a.appris + p.appris, maitrise: a.maitrise + p.maitrise, dus: a.dus + p.dus }), { total: 0, nouveau: 0, enCours: 0, appris: 0, maitrise: 0, dus: 0 });
+  const tuile = (k: number) => {
+    const b = bandes[k];
+    const p = progres[k];
+    const debut = bandes.slice(0, k).reduce((n, x) => n + x.entrees.length, 0) + 1;
+    return (
+      <li key={b.id}>
+        <button type="button" className="lg-freq-tuile" data-ici={k === ici || undefined} onClick={() => onOuvrir(b.id)} aria-label={`${b.nom}, niveau ${niveauDominant(b.entrees)}, ${p.appris + p.maitrise} appris sur ${p.total}`}>
+          <span className="lg-freq-rangs">
+            {debut}–{debut + b.entrees.length - 1}
+          </span>
+          <span className="lg-freq-niveau">{niveauDominant(b.entrees)}</span>
+          <BarreProgres p={p} fine />
+          {p.dus > 0 && <span className="lg-badge">{p.dus}</span>}
+        </button>
+      </li>
+    );
+  };
+  const proches = [ici, ici + 1, ici + 2].filter((k) => k < bandes.length);
+  return (
+    <section className="lg-freq" aria-labelledby="titre-frequence">
+      <div className="lg-freq-tete">
+        <Gauge className="size-6" aria-hidden="true" />
+        <div>
+          <h3 id="titre-frequence" className="lg-freq-titre">
+            Les {total.toLocaleString("fr-FR")} mots par fréquence
+          </h3>
+          <p className="lg-freq-texte">Du plus courant au plus rare, cent par cent. Les 1&nbsp;000 premiers suffisent pour l&apos;essentiel d&apos;un texte simple&nbsp;; avec les 4&nbsp;000 premiers, tu lis la presse.</p>
+        </div>
+      </div>
+      <div className="lg-freq-bilan">
+        <BarreProgres p={global} />
+        <span>
+          <strong>{appris.toLocaleString("fr-FR")}</strong> appris sur {total.toLocaleString("fr-FR")}
+        </span>
+      </div>
+      <button type="button" className="bouton bouton-principal lg-freq-continuer" onClick={() => onOuvrir(bandes[ici].id)}>
+        <Play className="size-4" fill="currentColor" aria-hidden="true" />
+        {appris ? "Continuer" : "Commencer"} : {bandes[ici].nom.toLowerCase()}
+      </button>
+      <ul className="lg-freq-tuiles" aria-label="Les tranches suivantes">
+        {proches.map(tuile)}
+      </ul>
+      <details className="lg-freq-toutes">
+        <summary>Toutes les tranches ({bandes.length}), du A1 au C2</summary>
+        <ul className="lg-freq-tuiles">{bandes.map((_, k) => tuile(k))}</ul>
+      </details>
     </section>
   );
 }

@@ -1,0 +1,665 @@
+{
+  "phrases": [
+    {
+      "ar": "قِيلَ قَدِيمًا: «الْوَقْتُ كَالسَّيْفِ، إِنْ لَمْ تَقْطَعْهُ قَطَعَكَ.»",
+      "fr": "On disait autrefois : « Le temps est comme l'épée : si tu ne le tranches pas, il te tranche. »",
+      "mots": [
+        {
+          "ar": "قِيلَ",
+          "fr": "on a dit",
+          "role": "verbe",
+          "racine": "قول",
+          "note": "passif de قَالَ : la voyelle de la première lettre est une kasra"
+        },
+        {
+          "ar": "قَدِيمًا",
+          "fr": "autrefois",
+          "role": "zarf",
+          "racine": "قدم",
+          "note": "accusatif adverbial : « anciennement »"
+        },
+        {
+          "ar": "الْوَقْتُ",
+          "fr": "le temps",
+          "role": "mubtada",
+          "racine": "وقت",
+          "note": "nominatif : sujet de la phrase citée"
+        },
+        {
+          "ar": "كَالسَّيْفِ",
+          "fr": "comme l'épée",
+          "role": "khabar",
+          "racine": "سيف",
+          "note": "كَ (comme) + السَّيْفِ, génitif ; prédicat sous forme de groupe prépositionnel"
+        },
+        {
+          "ar": "إِنْ",
+          "fr": "si",
+          "role": "harf",
+          "racine": "",
+          "note": "particule conditionnelle"
+        },
+        {
+          "ar": "لَمْ",
+          "fr": "ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation du passé : apocopé"
+        },
+        {
+          "ar": "تَقْطَعْهُ",
+          "fr": "tu le tranches",
+          "role": "verbe",
+          "racine": "قطع",
+          "note": "apocopé (soukoun) + ـهُ (le)"
+        },
+        {
+          "ar": "قَطَعَكَ",
+          "fr": "il te tranche",
+          "role": "verbe",
+          "racine": "قطع",
+          "note": "réponse à la condition : accompli + ـكَ (te)"
+        }
+      ],
+      "remarque": "قِيلَ est au passif : la citation entière tient lieu de sujet du passif. إِنْ… لَمْ… exprime la condition, avec deux verbes à l'accompli."
+    },
+    {
+      "ar": "وَمَعْنَى الْحِكْمَةِ أَنَّ الزَّمَنَ لَا يَنْتَظِرُ أَحَدًا فَمَنْ أَحْسَنَ اِسْتِعْمَالَهُ نَفَعَهُ وَمَنْ أَضَاعَهُ آذَاهُ.",
+      "fr": "Le sens de la maxime est que le temps n'attend personne : qui l'emploie bien en profite, qui le gaspille en est lésé.",
+      "mots": [
+        {
+          "ar": "وَمَعْنَى",
+          "fr": "et le sens de",
+          "role": "mubtada",
+          "racine": "عني",
+          "note": "nominatif : sujet, premier terme d'annexion"
+        },
+        {
+          "ar": "الْحِكْمَةِ",
+          "fr": "la maxime",
+          "role": "moudaf-ilayh",
+          "racine": "حكم",
+          "note": "génitif : complément du nom"
+        },
+        {
+          "ar": "أَنَّ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule de l'accusatif"
+        },
+        {
+          "ar": "الزَّمَنَ",
+          "fr": "le temps",
+          "role": "ism-inna",
+          "racine": "زمن",
+          "note": "accusatif : sujet de أَنَّ"
+        },
+        {
+          "ar": "لَا",
+          "fr": "ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation"
+        },
+        {
+          "ar": "يَنْتَظِرُ",
+          "fr": "n'attend",
+          "role": "khabar-inna",
+          "racine": "نظر",
+          "note": "forme VIII : attendre ; prédicat verbal de أَنَّ"
+        },
+        {
+          "ar": "أَحَدًا",
+          "fr": "personne",
+          "role": "maf3oul",
+          "racine": "أحد",
+          "note": "accusatif : complément"
+        },
+        {
+          "ar": "فَمَنْ",
+          "fr": "donc celui qui",
+          "role": "autre",
+          "racine": "",
+          "note": "فَ + nom conditionnel"
+        },
+        {
+          "ar": "أَحْسَنَ",
+          "fr": "a bien fait",
+          "role": "verbe",
+          "racine": "حسن",
+          "note": "forme IV : bien faire, bien user"
+        },
+        {
+          "ar": "اِسْتِعْمَالَهُ",
+          "fr": "son emploi",
+          "role": "maf3oul",
+          "racine": "عمل",
+          "note": "accusatif : nom d'action de la forme X ; ـهُ = du temps"
+        },
+        {
+          "ar": "نَفَعَهُ",
+          "fr": "lui a été utile",
+          "role": "verbe",
+          "racine": "نفع",
+          "note": "réponse à la condition ; ـهُ = lui"
+        },
+        {
+          "ar": "وَمَنْ",
+          "fr": "et celui qui",
+          "role": "autre",
+          "racine": "",
+          "note": "nom conditionnel"
+        },
+        {
+          "ar": "أَضَاعَهُ",
+          "fr": "l'a perdu",
+          "role": "verbe",
+          "racine": "ضيع",
+          "note": "forme IV : gaspiller"
+        },
+        {
+          "ar": "آذَاهُ",
+          "fr": "lui a nui",
+          "role": "verbe",
+          "racine": "أذي",
+          "note": "forme IV : faire du mal"
+        }
+      ],
+      "remarque": "وَمَعْنَى الْحِكْمَةِ أَنَّ… : le sujet (مَعْنَى) est suivi d'un prédicat qui est toute la proposition en أَنَّ ; مَنْ conditionnel est suivi de deux accomplis."
+    },
+    {
+      "ar": "وَإِنَّمَا شُبِّهَ بِالسَّيْفِ لِأَنَّهُ سَرِيعُ الْمُضِيِّ لَا يَعُودُ إِذَا مَضَى.",
+      "fr": "On l'a comparé à l'épée parce qu'il passe vite et ne revient pas une fois passé.",
+      "mots": [
+        {
+          "ar": "وَإِنَّمَا",
+          "fr": "et c'est seulement",
+          "role": "harf",
+          "racine": "",
+          "note": "إِنَّمَا : restriction (« seulement »)"
+        },
+        {
+          "ar": "شُبِّهَ",
+          "fr": "il fut comparé",
+          "role": "verbe",
+          "racine": "شبه",
+          "note": "forme II au passif"
+        },
+        {
+          "ar": "بِالسَّيْفِ",
+          "fr": "à l'épée",
+          "role": "majrour",
+          "racine": "سيف",
+          "note": "génitif"
+        },
+        {
+          "ar": "لِأَنَّهُ",
+          "fr": "parce qu'il",
+          "role": "ism-inna",
+          "racine": "",
+          "note": "لِ + أَنَّ + ـهُ : le pronom est à l'accusatif"
+        },
+        {
+          "ar": "سَرِيعُ",
+          "fr": "rapide à",
+          "role": "khabar-inna",
+          "racine": "سرع",
+          "note": "nominatif : prédicat, premier terme d'annexion"
+        },
+        {
+          "ar": "الْمُضِيِّ",
+          "fr": "passer",
+          "role": "moudaf-ilayh",
+          "racine": "مضي",
+          "note": "génitif : nom d'action de مَضَى"
+        },
+        {
+          "ar": "لَا",
+          "fr": "ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation"
+        },
+        {
+          "ar": "يَعُودُ",
+          "fr": "revient",
+          "role": "verbe",
+          "racine": "عود",
+          "note": "inaccompli"
+        },
+        {
+          "ar": "إِذَا",
+          "fr": "quand",
+          "role": "zarf",
+          "racine": "",
+          "note": "adverbe conditionnel"
+        },
+        {
+          "ar": "مَضَى",
+          "fr": "il est passé",
+          "role": "verbe",
+          "racine": "مضي",
+          "note": "accompli : ى sans voyelle"
+        }
+      ],
+      "remarque": "لِأَنَّهُ : لِ (parce que) + أَنَّ + ـهُ ; le pronom est le sujet de أَنَّ. سَرِيعُ الْمُضِيِّ est un prédicat en annexion."
+    },
+    {
+      "ar": "وَلَيْسَ الْعَاقِلُ مَنْ يَنْدَمُ عَلَى مَا فَاتَ، بَلْ مَنْ يَغْتَنِمُ مَا بَقِيَ.",
+      "fr": "Le sage n'est pas celui qui regrette ce qui est passé, mais celui qui saisit ce qui reste.",
+      "mots": [
+        {
+          "ar": "وَلَيْسَ",
+          "fr": "et n'est pas",
+          "role": "verbe",
+          "racine": "",
+          "note": "verbe de négation, il se conjugue comme كَانَ"
+        },
+        {
+          "ar": "الْعَاقِلُ",
+          "fr": "le sage",
+          "role": "ism-kana",
+          "racine": "عقل",
+          "note": "nominatif : sujet de لَيْسَ"
+        },
+        {
+          "ar": "مَنْ",
+          "fr": "celui qui",
+          "role": "khabar-kana",
+          "racine": "",
+          "note": "relatif invariable, en place d'accusatif : prédicat"
+        },
+        {
+          "ar": "يَنْدَمُ",
+          "fr": "regrette",
+          "role": "verbe",
+          "racine": "ندم",
+          "note": "inaccompli"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "sur",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "مَا",
+          "fr": "ce qui",
+          "role": "ism-mawsoul",
+          "racine": "",
+          "note": "relatif sans antécédent"
+        },
+        {
+          "ar": "فَاتَ",
+          "fr": "est passé",
+          "role": "verbe",
+          "racine": "فوت",
+          "note": "accompli : la voyelle longue est un ا"
+        },
+        {
+          "ar": "بَلْ",
+          "fr": "mais",
+          "role": "harf",
+          "racine": "",
+          "note": "rectification"
+        },
+        {
+          "ar": "مَنْ",
+          "fr": "celui qui",
+          "role": "ism-mawsoul",
+          "racine": "",
+          "note": "relatif"
+        },
+        {
+          "ar": "يَغْتَنِمُ",
+          "fr": "saisit",
+          "role": "verbe",
+          "racine": "غنم",
+          "note": "forme VIII : profiter de"
+        },
+        {
+          "ar": "مَا",
+          "fr": "ce qui",
+          "role": "ism-mawsoul",
+          "racine": "",
+          "note": "relatif sans antécédent"
+        },
+        {
+          "ar": "بَقِيَ",
+          "fr": "reste",
+          "role": "verbe",
+          "racine": "بقي",
+          "note": "accompli"
+        }
+      ],
+      "remarque": "مَنْ après لَيْسَ est un relatif invariable en position d'accusatif ; بَلْ مَنْ… complète la rectification."
+    },
+    {
+      "ar": "وَقَدْ كَانَ السَّلَفُ الصَّالِحُ أَحْرَصَ النَّاسِ عَلَى أَوْقَاتِهِمْ، يَعُدُّونَ سَاعَاتِهِمْ كَمَا يَعُدُّ الْبَخِيلُ دَرَاهِمَهُ.",
+      "fr": "Les anciens pieux étaient les plus soucieux des gens de leur temps, comptant leurs heures comme l'avare compte ses dirhams.",
+      "mots": [
+        {
+          "ar": "وَقَدْ",
+          "fr": "et déjà",
+          "role": "harf",
+          "racine": "",
+          "note": "قَدْ + accompli"
+        },
+        {
+          "ar": "كَانَ",
+          "fr": "étaient",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "verbe d'état"
+        },
+        {
+          "ar": "السَّلَفُ",
+          "fr": "les anciens",
+          "role": "ism-kana",
+          "racine": "سلف",
+          "note": "nominatif : sujet de كَانَ"
+        },
+        {
+          "ar": "الصَّالِحُ",
+          "fr": "pieux",
+          "role": "na3t",
+          "racine": "صلح",
+          "note": "nominatif : adjectif de السَّلَفُ"
+        },
+        {
+          "ar": "أَحْرَصَ",
+          "fr": "les plus soucieux de",
+          "role": "khabar-kana",
+          "racine": "حرص",
+          "note": "comparatif diptote à l'accusatif : prédicat"
+        },
+        {
+          "ar": "النَّاسِ",
+          "fr": "les gens",
+          "role": "moudaf-ilayh",
+          "racine": "نوس",
+          "note": "génitif : complément du comparatif"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition : حَرِيص عَلَى"
+        },
+        {
+          "ar": "أَوْقَاتِهِمْ",
+          "fr": "leur temps",
+          "role": "majrour",
+          "racine": "وقت",
+          "note": "pluriel féminin sain, génitif + ـهِمْ"
+        },
+        {
+          "ar": "يَعُدُّونَ",
+          "fr": "comptant",
+          "role": "hal",
+          "racine": "عدد",
+          "note": "inaccompli pluriel : proposition d'état"
+        },
+        {
+          "ar": "سَاعَاتِهِمْ",
+          "fr": "leurs heures",
+          "role": "maf3oul",
+          "racine": "سوع",
+          "note": "pluriel féminin sain, accusatif (kasra) + ـهِمْ"
+        },
+        {
+          "ar": "كَمَا",
+          "fr": "comme",
+          "role": "harf",
+          "racine": "",
+          "note": "كَ + مَا : comparaison"
+        },
+        {
+          "ar": "يَعُدُّ",
+          "fr": "compte",
+          "role": "verbe",
+          "racine": "عدد",
+          "note": "inaccompli"
+        },
+        {
+          "ar": "الْبَخِيلُ",
+          "fr": "l'avare",
+          "role": "fa3il",
+          "racine": "بخل",
+          "note": "nominatif : sujet"
+        },
+        {
+          "ar": "دَرَاهِمَهُ",
+          "fr": "ses dirhams",
+          "role": "maf3oul",
+          "racine": "درهم",
+          "note": "pluriel diptote à l'accusatif (fatha) + ـهُ"
+        }
+      ],
+      "remarque": "أَحْرَصَ est un comparatif (أَفْعَل) : diptote, il garde la fatha finale ; le complément du comparatif est au génitif."
+    },
+    {
+      "ar": "وَمَا أَجْمَلَ أَنْ يَخْتِمَ الْمَرْءُ نَهَارَهُ وَقَدْ أَدَّى فِيهِ مَا عَلَيْهِ.",
+      "fr": "Qu'il est beau que l'homme termine sa journée après avoir accompli ce qui lui incombait !",
+      "mots": [
+        {
+          "ar": "وَمَا",
+          "fr": "et comme !",
+          "role": "autre",
+          "racine": "",
+          "note": "مَا d'exclamation : « quel… ! »"
+        },
+        {
+          "ar": "أَجْمَلَ",
+          "fr": "est beau",
+          "role": "verbe",
+          "racine": "جمل",
+          "note": "forme d'exclamation : fatha sur la dernière lettre"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule du subjonctif"
+        },
+        {
+          "ar": "يَخْتِمَ",
+          "fr": "termine",
+          "role": "verbe",
+          "racine": "ختم",
+          "note": "subjonctif : fatha"
+        },
+        {
+          "ar": "الْمَرْءُ",
+          "fr": "l'homme",
+          "role": "fa3il",
+          "racine": "مرء",
+          "note": "nominatif : sujet"
+        },
+        {
+          "ar": "نَهَارَهُ",
+          "fr": "sa journée",
+          "role": "maf3oul",
+          "racine": "نهر",
+          "note": "accusatif + ـهُ"
+        },
+        {
+          "ar": "وَقَدْ",
+          "fr": "alors qu'il a",
+          "role": "harf",
+          "racine": "",
+          "note": "وَاو de l'état + قَدْ"
+        },
+        {
+          "ar": "أَدَّى",
+          "fr": "accompli",
+          "role": "verbe",
+          "racine": "أدي",
+          "note": "forme II : s'acquitter de"
+        },
+        {
+          "ar": "فِيهِ",
+          "fr": "en elle",
+          "role": "harf",
+          "racine": "",
+          "note": "فِي + ـهِ : dans la journée"
+        },
+        {
+          "ar": "مَا",
+          "fr": "ce que",
+          "role": "ism-mawsoul",
+          "racine": "",
+          "note": "relatif"
+        },
+        {
+          "ar": "عَلَيْهِ",
+          "fr": "lui incombait",
+          "role": "harf",
+          "racine": "",
+          "note": "عَلَى + ـهِ : ce qu'il lui doit"
+        }
+      ],
+      "remarque": "وَمَا أَجْمَلَ : forme d'exclamation (مَا أَفْعَلَ) ; le verbe est à la fatha et ce qu'on admire est à l'accusatif ou exprimé par une proposition en أَنْ."
+    },
+    {
+      "ar": "فَمَنْ عَرَفَ قِيمَةَ الْوَقْتِ عَرَفَ قِيمَةَ نَفْسِهِ وَقِيمَةَ عُمْرِهِ.",
+      "fr": "Qui connaît la valeur du temps connaît la valeur de lui-même et la valeur de sa vie.",
+      "mots": [
+        {
+          "ar": "فَمَنْ",
+          "fr": "donc celui qui",
+          "role": "autre",
+          "racine": "",
+          "note": "فَ + nom conditionnel"
+        },
+        {
+          "ar": "عَرَفَ",
+          "fr": "connaît",
+          "role": "verbe",
+          "racine": "عرف",
+          "note": "accompli à valeur conditionnelle"
+        },
+        {
+          "ar": "قِيمَةَ",
+          "fr": "la valeur de",
+          "role": "maf3oul",
+          "racine": "قوم",
+          "note": "accusatif, premier terme d'annexion"
+        },
+        {
+          "ar": "الْوَقْتِ",
+          "fr": "le temps",
+          "role": "moudaf-ilayh",
+          "racine": "وقت",
+          "note": "génitif"
+        },
+        {
+          "ar": "عَرَفَ",
+          "fr": "connaît",
+          "role": "verbe",
+          "racine": "عرف",
+          "note": "réponse à la condition"
+        },
+        {
+          "ar": "قِيمَةَ",
+          "fr": "la valeur de",
+          "role": "maf3oul",
+          "racine": "قوم",
+          "note": "accusatif"
+        },
+        {
+          "ar": "نَفْسِهِ",
+          "fr": "lui-même",
+          "role": "moudaf-ilayh",
+          "racine": "نفس",
+          "note": "génitif + ـهِ"
+        },
+        {
+          "ar": "وَقِيمَةَ",
+          "fr": "et la valeur de",
+          "role": "maf3oul",
+          "racine": "قوم",
+          "note": "accusatif coordonné"
+        },
+        {
+          "ar": "عُمْرِهِ",
+          "fr": "sa vie",
+          "role": "moudaf-ilayh",
+          "racine": "عمر",
+          "note": "génitif + ـهِ"
+        }
+      ],
+      "remarque": "مَنْ عَرَفَ… عَرَفَ… : la condition et sa réponse sont toutes deux à l'accompli, avec le même verbe répété."
+    }
+  ],
+  "questions": [
+    {
+      "q": "بِمَاذَا شُبِّهَ الْوَقْتُ فِي الْحِكْمَةِ؟",
+      "o": [
+        "بِالسَّيْفِ",
+        "بِالنَّهْرِ",
+        "بِالرِّيحِ"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "Le temps est comparé à السَّيْفِ, l'épée."
+    },
+    {
+      "q": "مَاذَا يَفْعَلُ الزَّمَنُ بِمَنْ لَا يَقْطَعُهُ؟",
+      "o": [
+        "يَقْطَعُهُ",
+        "يَنْتَظِرُهُ",
+        "يَحْمِيهِ"
+      ],
+      "i": "Regarde la fin de la première phrase.",
+      "e": "إِنْ لَمْ تَقْطَعْهُ قَطَعَكَ : si tu ne le tranches pas, il te tranche."
+    },
+    {
+      "q": "لِمَاذَا شُبِّهَ الْوَقْتُ بِالسَّيْفِ؟",
+      "o": [
+        "لِأَنَّهُ سَرِيعُ الْمُضِيِّ",
+        "لِأَنَّهُ ثَقِيلٌ",
+        "لِأَنَّهُ لَامِعٌ"
+      ],
+      "i": "Lis la troisième phrase.",
+      "e": "Parce qu'il passe vite et ne revient pas."
+    },
+    {
+      "q": "مَنْ هُوَ الْعَاقِلُ فِي النَّصِّ؟",
+      "o": [
+        "مَنْ يَغْتَنِمُ مَا بَقِيَ",
+        "مَنْ يَنْدَمُ عَلَى مَا فَاتَ",
+        "مَنْ لَا يَعْمَلُ"
+      ],
+      "i": "Lis la quatrième phrase après بَلْ.",
+      "e": "Le sage est celui qui saisit ce qui reste, non celui qui regrette le passé."
+    },
+    {
+      "q": "كَيْفَ كَانَ السَّلَفُ يَعُدُّونَ سَاعَاتِهِمْ؟",
+      "o": [
+        "كَمَا يَعُدُّ الْبَخِيلُ دَرَاهِمَهُ",
+        "كَمَا يَعُدُّ التَّاجِرُ بِضَاعَتَهُ",
+        "بِلَا اِهْتِمَامٍ"
+      ],
+      "i": "Regarde la cinquième phrase.",
+      "e": "Ils comptaient leurs heures comme l'avare compte ses dirhams."
+    },
+    {
+      "q": "مَاذَا يَعْرِفُ مَنْ عَرَفَ قِيمَةَ الْوَقْتِ؟",
+      "o": [
+        "قِيمَةَ نَفْسِهِ وَعُمْرِهِ",
+        "ثَمَنَ السَّيْفِ",
+        "أَسْمَاءَ الْأَيَّامِ"
+      ],
+      "i": "Lis la dernière phrase.",
+      "e": "Il connaît la valeur de lui-même et de sa vie."
+    }
+  ],
+  "id": "tx-c2-une-maxime-commentee",
+  "niveau": "C2",
+  "titre": "حِكْمَةٌ وَشَرْحُهَا",
+  "titreFr": "Une maxime et son commentaire"
+}

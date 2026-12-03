@@ -10,7 +10,7 @@ export const ADJECTIFS = themeAr(
 كَبِيرٌ | grand | adj | A1 | kabīr | كَبِيرَةٌ · كِبَارٌ | هٰذَا بَيْتٌ كَبِيرٌ. | C'est une grande maison.
 صَغِيرٌ | petit | adj | A1 | ṣaghīr | صَغِيرَةٌ · صِغَارٌ | عِنْدِي أَخٌ صَغِيرٌ. | J'ai un petit frère.
 جَدِيدٌ | nouveau, neuf | adj | A1 | jadīd | جَدِيدَةٌ · جُدُدٌ | عِنْدِي كِتَابٌ جَدِيدٌ. | J'ai un livre neuf.
-قَدِيمٌ | ancien, vieux | adj | A1 | qadīm | قَدِيمَةٌ | هٰذَا الْمَسْجِدُ قَدِيمٌ جِدًّا. | Cette mosquée est très ancienne.
+قَدِيمٌ | ancien, vieux | adj | A1 | qadīm | قَدِيمَةٌ · قُدَمَاءُ | هٰذَا الْمَسْجِدُ قَدِيمٌ جِدًّا. | Cette mosquée est très ancienne.
 جَمِيلٌ | beau | adj | A1 | jamīl | جَمِيلَةٌ | الْحَدِيقَةُ جَمِيلَةٌ فِي الرَّبِيعِ. | Le jardin est beau au printemps.
 قَبِيحٌ | laid | adj | A2 | qabīḥ | قَبِيحَةٌ · قِبَاحٌ | رَأَيْتُ مَنْظَرًا قَبِيحًا. | J'ai vu un spectacle laid.
 طَوِيلٌ | long, grand (taille) | adj | A1 | ṭawīl | طَوِيلَةٌ · طِوَالٌ | الطَّرِيقُ طَوِيلٌ. | La route est longue.
@@ -42,7 +42,7 @@ export const ADJECTIFS = themeAr(
 عَمِيقٌ | profond | adj | A2 | ʿamīq | عَمِيقَةٌ · عِمَاقٌ | الْبِئْرُ عَمِيقَةٌ. | Le puits est profond.
 رَخِيصٌ | bon marché | adj | A2 | rakhīṣ | رَخِيصَةٌ · رِخَاصٌ | هٰذَا الثَّوْبُ رَخِيصٌ. | Ce vêtement est bon marché.
 غَالٍ | cher, précieux | adj | A2 | ghālin | غَالِيَةٌ | هٰذَا الْكِتَابُ غَالٍ. | Ce livre est cher.
-حُلْوٌ | doux, sucré | adj | A1 | ḥulw | حُلْوَةٌ | الْعَسَلُ حُلْوٌ. | Le miel est doux.
+حُلْوٌ | sucré, doux | adj | A1 | ḥulw | حُلْوَةٌ | الْعَسَلُ حُلْوٌ. | Le miel est sucré.
 مُرٌّ | amer | adj | A2 | murr | مُرَّةٌ | الدَّوَاءُ مُرٌّ. | Le médicament est amer.
 كَثِيرٌ | nombreux, beaucoup | adj | A1 | kathīr | كَثِيرَةٌ | فِي الْمَدِينَةِ مَسَاجِدُ كَثِيرَةٌ. | Il y a beaucoup de mosquées dans la ville.
 قَلِيلٌ | peu nombreux, peu | adj | A1 | qalīl | قَلِيلَةٌ | عِنْدِي وَقْتٌ قَلِيلٌ. | J'ai peu de temps.

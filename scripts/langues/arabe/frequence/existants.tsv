@@ -1,0 +1,1691 @@
+id	arabe	français	nature	niveau
+ar:essentiels:as-salam-alaykum	السَّلَامُ عَلَيْكُمْ	que la paix soit sur vous (bonjour)	expression	A1
+ar:essentiels:wa-alaykum-as-salam	وَعَلَيْكُمُ السَّلَامُ	et sur vous la paix (réponse)	expression	A1
+ar:essentiels:marhaban	مَرْحَبًا	bonjour, bienvenue	expression	A1
+ar:essentiels:ahlan-wa-sahlan	أَهْلًا وَسَهْلًا	bienvenue	expression	A1
+ar:essentiels:sabah-al-khayr	صَبَاحُ الْخَيْرِ	bonjour (le matin)	expression	A1
+ar:essentiels:masa-al-khayr	مَسَاءُ الْخَيْرِ	bonsoir	expression	A1
+ar:essentiels:maa-as-salama	مَعَ السَّلَامَةِ	au revoir	expression	A1
+ar:essentiels:shukran	شُكْرًا	merci	expression	A1
+ar:essentiels:afwan	عَفْوًا	pardon, de rien	expression	A1
+ar:essentiels:min-fadlika	مِنْ فَضْلِكَ	s'il te plaît	expression	A1
+ar:essentiels:law-samahta	لَوْ سَمَحْتَ	s'il vous plaît, excusez-moi	expression	A1
+ar:essentiels:asif	آسِفٌ	désolé	adjectif	A1
+ar:essentiels:jazaka-allahu-khayran	جَزَاكَ اللّٰهُ خَيْرًا	que Dieu te récompense en bien (merci)	expression	A2
+ar:essentiels:in-shaa-allah	إِنْ شَاءَ اللّٰهُ	si Dieu le veut	expression	A1
+ar:essentiels:al-hamd-lillah	الْحَمْدُ لِلّٰهِ	louange à Dieu	expression	A1
+ar:essentiels:naam	نَعَمْ	oui	déterminant	A1
+ar:essentiels:la	لَا	non, ne pas	déterminant	A1
+ar:essentiels:hasanan	حَسَنًا	d'accord, bien	adverbe	A1
+ar:essentiels:laysa	لَيْسَ	ne pas être	verbe	A2
+ar:essentiels:man	مَنْ	qui	pronom	A1
+ar:essentiels:ma	مَا	quoi, quel	pronom	A1
+ar:essentiels:madha	مَاذَا	que, qu'est-ce que	pronom	A1
+ar:essentiels:ayna	أَيْنَ	où	adverbe	A1
+ar:essentiels:mata	مَتَى	quand	adverbe	A1
+ar:essentiels:kayfa	كَيْفَ	comment	adverbe	A1
+ar:essentiels:kam	كَمْ	combien	déterminant	A1
+ar:essentiels:limadha	لِمَاذَا	pourquoi	adverbe	A1
+ar:essentiels:hal	هَلْ	est-ce que (question oui/non)	déterminant	A1
+ar:essentiels:hadha	هٰذَا	ceci, ce (masculin)	pronom	A1
+ar:essentiels:hadhihi	هٰذِهِ	cette, ceci (féminin)	pronom	A1
+ar:essentiels:dhalika	ذٰلِكَ	cela, ce (masculin, éloigné)	pronom	A1
+ar:essentiels:tilka	تِلْكَ	cela, cette (féminin, éloigné)	pronom	A1
+ar:essentiels:huna	هُنَا	ici	adverbe	A1
+ar:essentiels:hunaka	هُنَاكَ	là-bas	adverbe	A1
+ar:essentiels:wa	وَ	et	conjonction	A1
+ar:essentiels:aw	أَوْ	ou	conjonction	A1
+ar:essentiels:lakin	لٰكِنْ	mais	conjonction	A1
+ar:essentiels:lianna	لِأَنَّ	parce que	conjonction	A2
+ar:essentiels:fi	فِي	dans, à	préposition	A1
+ar:essentiels:min	مِنْ	de, depuis	préposition	A1
+ar:essentiels:ila	إِلَى	vers, à	préposition	A1
+ar:essentiels:ala	عَلَى	sur	préposition	A1
+ar:essentiels:maa	مَعَ	avec	préposition	A1
+ar:essentiels:jiddan	جِدًّا	très	adverbe	A1
+ar:essentiels:aydan	أَيْضًا	aussi	adverbe	A1
+ar:essentiels:kathir	كَثِيرٌ	beaucoup, nombreux	adjectif	A1
+ar:essentiels:kull	كُلٌّ	chaque, tout	déterminant	A2
+ar:presentation:ana	أَنَا	je, moi	pronom	A1
+ar:presentation:anta	أَنْتَ	tu (masculin)	pronom	A1
+ar:presentation:anti	أَنْتِ	tu (féminin)	pronom	A1
+ar:presentation:huwa	هُوَ	il, lui	pronom	A1
+ar:presentation:hiya	هِيَ	elle	pronom	A1
+ar:presentation:nahnu	نَحْنُ	nous	pronom	A1
+ar:presentation:antum	أَنْتُمْ	vous (pluriel masculin)	pronom	A1
+ar:presentation:hum	هُمْ	ils, eux	pronom	A1
+ar:presentation:ism	اِسْمٌ	nom, prénom	nom	A1
+ar:presentation:laqab	لَقَبٌ	nom de famille	nom	A2
+ar:presentation:umr	عُمْرٌ	âge, vie	nom	A1
+ar:presentation:mawlid	مَوْلِدٌ	lieu ou date de naissance	nom	A2
+ar:presentation:unwan	عُنْوَانٌ	adresse	nom	A1
+ar:presentation:hatif	هَاتِفٌ	téléphone	nom	A1
+ar:presentation:mihna	مِهْنَةٌ	profession, métier	nom	A2
+ar:presentation:talib	طَالِبٌ	étudiant, élève	nom	A1
+ar:presentation:muallim	مُعَلِّمٌ	enseignant, instituteur	nom	A1
+ar:presentation:tabib	طَبِيبٌ	médecin	nom	A1
+ar:presentation:lugha	لُغَةٌ	langue	nom	A1
+ar:presentation:arabiyya	عَرَبِيَّةٌ	l'arabe (langue)	nom	A1
+ar:presentation:balad	بَلَدٌ	pays	nom	A1
+ar:presentation:watan	وَطَنٌ	patrie	nom	A2
+ar:presentation:madina	مَدِينَةٌ	ville	nom	A1
+ar:presentation:jinsiyya	جِنْسِيَّةٌ	nationalité	nom	A2
+ar:presentation:asl	أَصْلٌ	origine	nom	A2
+ar:presentation:sakana	سَكَنَ	habiter	verbe	A1
+ar:presentation:asha	عَاشَ	vivre	verbe	A2
+ar:presentation:takallama	تَكَلَّمَ	parler	verbe	A1
+ar:presentation:amila	عَمِلَ	travailler	verbe	A1
+ar:presentation:darasa	دَرَسَ	étudier	verbe	A1
+ar:presentation:wulida	وُلِدَ	naître	verbe	A2
+ar:presentation:taarrafa	تَعَرَّفَ	faire la connaissance (de)	verbe	B1
+ar:presentation:maghribi	مَغْرِبِيٌّ	marocain	adjectif	A1
+ar:presentation:jazairi	جَزَائِرِيٌّ	algérien	adjectif	A1
+ar:presentation:misri	مِصْرِيٌّ	égyptien	adjectif	A1
+ar:presentation:suri	سُورِيٌّ	syrien	adjectif	A1
+ar:presentation:faransi	فَرَنْسِيٌّ	français	adjectif	A1
+ar:presentation:turki	تُرْكِيٌّ	turc	adjectif	A1
+ar:presentation:arabi	عَرَبِيٌّ	arabe	adjectif	A1
+ar:presentation:muslim	مُسْلِمٌ	musulman	adjectif	A1
+ar:presentation:mutazawwij	مُتَزَوِّجٌ	marié	adjectif	A2
+ar:presentation:azab	أَعْزَبُ	célibataire	adjectif	A2
+ar:presentation:mutallaq	مُطَلَّقٌ	divorcé	adjectif	B1
+ar:presentation:fursa-saida	فُرْصَةٌ سَعِيدَةٌ	enchanté	expression	A2
+ar:famille:usra	أُسْرَةٌ	famille (foyer)	nom	A1
+ar:famille:aila	عَائِلَةٌ	famille (lignée)	nom	A1
+ar:famille:ahl	أَهْلٌ	proches, famille	nom	A1
+ar:famille:ab	أَبٌ	père	nom	A1
+ar:famille:umm	أُمٌّ	mère	nom	A1
+ar:famille:walid	وَالِدٌ	père, géniteur	nom	A2
+ar:famille:walida	وَالِدَةٌ	mère, génitrice	nom	A2
+ar:famille:walidan	وَالِدَانِ	parents (le père et la mère)	nom	A2
+ar:famille:ibn	اِبْنٌ	fils	nom	A1
+ar:famille:bint	بِنْتٌ	fille	nom	A1
+ar:famille:walad	وَلَدٌ	garçon, enfant	nom	A1
+ar:famille:tifl	طِفْلٌ	enfant (en bas âge)	nom	A1
+ar:famille:akh	أَخٌ	frère	nom	A1
+ar:famille:ukht	أُخْتٌ	sœur	nom	A1
+ar:famille:jadd	جَدٌّ	grand-père	nom	A1
+ar:famille:jadda	جَدَّةٌ	grand-mère	nom	A1
+ar:famille:hafid	حَفِيدٌ	petit-fils	nom	A2
+ar:famille:amm	عَمٌّ	oncle paternel	nom	A1
+ar:famille:amma	عَمَّةٌ	tante paternelle	nom	A1
+ar:famille:khal	خَالٌ	oncle maternel	nom	A1
+ar:famille:khala	خَالَةٌ	tante maternelle	nom	A1
+ar:famille:zawj	زَوْجٌ	époux, mari	nom	A1
+ar:famille:zawja	زَوْجَةٌ	épouse	nom	A1
+ar:famille:urs	عُرْسٌ	mariage, noces	nom	A2
+ar:famille:arus	عَرُوسٌ	mariée, jeune marié	nom	A2
+ar:famille:khitba	خِطْبَةٌ	fiançailles	nom	B1
+ar:famille:qarib	قَرِيبٌ	parent, proche (membre de la famille)	nom	A2
+ar:famille:tawam	تَوْأَمٌ	jumeau	nom	B1
+ar:famille:yatim	يَتِيمٌ	orphelin	nom	B1
+ar:famille:mawlud	مَوْلُودٌ	nouveau-né	nom	B1
+ar:famille:radi	رَضِيعٌ	nourrisson	nom	B2
+ar:famille:tufula	طُفُولَةٌ	enfance	nom	B1
+ar:famille:jil	جِيلٌ	génération	nom	B1
+ar:famille:rahim	رَحِمٌ	liens de parenté, matrice	nom	B2
+ar:famille:dhurriyya	ذُرِّيَّةٌ	descendance	nom	B2
+ar:famille:birr-al-walidayn	بِرُّ الْوَالِدَيْنِ	piété filiale, bonté envers ses parents	expression	B1
+ar:famille:tazawwaja	تَزَوَّجَ	se marier, épouser	verbe	A2
+ar:famille:anjaba	أَنْجَبَ	mettre au monde, avoir un enfant	verbe	B1
+ar:famille:rabba	رَبَّى	élever, éduquer	verbe	B1
+ar:famille:kabira	كَبِرَ	grandir, vieillir	verbe	A2
+ar:famille:zara	زَارَ	rendre visite	verbe	A1
+ar:famille:ahabba	أَحَبَّ	aimer	verbe	A1
+ar:famille:saada	سَاعَدَ	aider	verbe	A2
+ar:famille:ijtamaa	اِجْتَمَعَ	se réunir	verbe	B1
+ar:famille:aziz	عَزِيزٌ	cher, précieux	adjectif	A2
+ar:nombres:sifr	صِفْرٌ	zéro	nom	A1
+ar:nombres:wahid	وَاحِدٌ	un	déterminant	A1
+ar:nombres:ithnan	اِثْنَانِ	deux	déterminant	A1
+ar:nombres:thalatha	ثَلَاثَةٌ	trois	déterminant	A1
+ar:nombres:arbaa	أَرْبَعَةٌ	quatre	déterminant	A1
+ar:nombres:khamsa	خَمْسَةٌ	cinq	déterminant	A1
+ar:nombres:sitta	سِتَّةٌ	six	déterminant	A1
+ar:nombres:saba	سَبْعَةٌ	sept	déterminant	A1
+ar:nombres:thamaniya	ثَمَانِيَةٌ	huit	déterminant	A1
+ar:nombres:tisa	تِسْعَةٌ	neuf	déterminant	A1
+ar:nombres:ashara	عَشَرَةٌ	dix	déterminant	A1
+ar:nombres:ahada-ashar	أَحَدَ عَشَرَ	onze	déterminant	A2
+ar:nombres:ithna-ashar	اِثْنَا عَشَرَ	douze	déterminant	A2
+ar:nombres:thalatha-ashar	ثَلَاثَةَ عَشَرَ	treize	déterminant	A2
+ar:nombres:khamsa-ashar	خَمْسَةَ عَشَرَ	quinze	déterminant	A2
+ar:nombres:ishrun	عِشْرُونَ	vingt	déterminant	A1
+ar:nombres:thalathun	ثَلَاثُونَ	trente	déterminant	A1
+ar:nombres:arbaun	أَرْبَعُونَ	quarante	déterminant	A1
+ar:nombres:khamsun	خَمْسُونَ	cinquante	déterminant	A1
+ar:nombres:sittun	سِتُّونَ	soixante	déterminant	A2
+ar:nombres:sabun	سَبْعُونَ	soixante-dix	déterminant	A2
+ar:nombres:thamanun	ثَمَانُونَ	quatre-vingts	déterminant	A2
+ar:nombres:tisun	تِسْعُونَ	quatre-vingt-dix	déterminant	A2
+ar:nombres:mia	مِائَةٌ	cent	déterminant	A1
+ar:nombres:alf	أَلْفٌ	mille	déterminant	A1
+ar:nombres:milyun	مِلْيُونٌ	million	nom	A2
+ar:nombres:milyar	مِلْيَارٌ	milliard	nom	B1
+ar:nombres:awwal	أَوَّلُ	premier	adjectif	A1
+ar:nombres:thanin	ثَانٍ	deuxième, second	adjectif	A1
+ar:nombres:thalith	ثَالِثٌ	troisième	adjectif	A1
+ar:nombres:rabi	رَابِعٌ	quatrième	adjectif	A1
+ar:nombres:khamis	خَامِسٌ	cinquième	adjectif	A2
+ar:nombres:sadis	سَادِسٌ	sixième	adjectif	A2
+ar:nombres:sabi	سَابِعٌ	septième	adjectif	A2
+ar:nombres:thamin	ثَامِنٌ	huitième	adjectif	A2
+ar:nombres:tasi	تَاسِعٌ	neuvième	adjectif	A2
+ar:nombres:ashir	عَاشِرٌ	dixième	adjectif	A2
+ar:nombres:akhir	أَخِيرٌ	dernier	adjectif	A2
+ar:nombres:nisf	نِصْفٌ	moitié, demi	nom	A1
+ar:nombres:thulth	ثُلُثٌ	tiers	nom	A2
+ar:nombres:rub	رُبْعٌ	quart	nom	A2
+ar:nombres:dif	ضِعْفٌ	double	nom	B2
+ar:nombres:kasr	كَسْرٌ	fraction	nom	B1
+ar:nombres:adad	عَدَدٌ	nombre, quantité	nom	A1
+ar:nombres:raqm	رَقْمٌ	chiffre, numéro	nom	A1
+ar:nombres:marra	مَرَّةٌ	fois	nom	A1
+ar:nombres:adda	عَدَّ	compter	verbe	A2
+ar:nombres:jamaa	جَمَعَ	additionner, rassembler	verbe	A2
+ar:temps:yawm	يَوْمٌ	jour	nom	A1
+ar:temps:usbu	أُسْبُوعٌ	semaine	nom	A1
+ar:temps:shahr	شَهْرٌ	mois	nom	A1
+ar:temps:sana	سَنَةٌ	année, an	nom	A1
+ar:temps:am	عَامٌ	année (calendaire)	nom	A1
+ar:temps:al-ahad	الْأَحَدُ	dimanche	nom	A1
+ar:temps:al-ithnayn	الِاثْنَيْنِ	lundi	nom	A1
+ar:temps:ath-thulatha	الثُّلَاثَاءُ	mardi	nom	A1
+ar:temps:al-arbia	الْأَرْبِعَاءُ	mercredi	nom	A1
+ar:temps:al-khamis	الْخَمِيسُ	jeudi	nom	A1
+ar:temps:al-jumua	الْجُمُعَةُ	vendredi	nom	A1
+ar:temps:as-sabt	السَّبْتُ	samedi	nom	A1
+ar:temps:sabah	صَبَاحٌ	matin	nom	A1
+ar:temps:zuhr	ظُهْرٌ	midi	nom	A1
+ar:temps:asr	عَصْرٌ	après-midi	nom	A2
+ar:temps:masa	مَسَاءٌ	soir	nom	A1
+ar:temps:layl	لَيْلٌ	nuit	nom	A1
+ar:temps:nahar	نَهَارٌ	jour (journée, par opposition à la nuit)	nom	A1
+ar:temps:fajr	فَجْرٌ	aube	nom	A2
+ar:temps:saa	سَاعَةٌ	heure, montre	nom	A1
+ar:temps:daqiqa	دَقِيقَةٌ	minute	nom	A1
+ar:temps:thaniya	ثَانِيَةٌ	seconde	nom	A2
+ar:temps:waqt	وَقْتٌ	temps, moment	nom	A1
+ar:temps:al-yawm	الْيَوْمَ	aujourd'hui	adverbe	A1
+ar:temps:ghadan	غَدًا	demain	adverbe	A1
+ar:temps:ams	أَمْسِ	hier	adverbe	A1
+ar:temps:al-an	الْآنَ	maintenant	adverbe	A1
+ar:temps:daiman	دَائِمًا	toujours	adverbe	A2
+ar:temps:ahyanan	أَحْيَانًا	parfois	adverbe	A2
+ar:temps:fasl	فَصْلٌ	saison	nom	A1
+ar:temps:rabi	رَبِيعٌ	printemps	nom	A1
+ar:temps:sayf	صَيْفٌ	été	nom	A1
+ar:temps:kharif	خَرِيفٌ	automne	nom	A1
+ar:temps:shita	شِتَاءٌ	hiver	nom	A1
+ar:temps:muharram	مُحَرَّمٌ	Muharram (1er mois hégirien)	nom	A2
+ar:temps:safar	صَفَرٌ	Safar (2e mois)	nom	A2
+ar:temps:rabi-al-awwal	رَبِيعٌ الْأَوَّلُ	Rabi' al-awwal (3e mois)	nom	A2
+ar:temps:rabi-al-akhir	رَبِيعٌ الْآخِرُ	Rabi' ath-thani (4e mois)	nom	A2
+ar:temps:jumada-al-ula	جُمَادَى الْأُولَى	Joumada al-oula (5e mois)	nom	A2
+ar:temps:jumada-al-akhira	جُمَادَى الْآخِرَةُ	Joumada ath-thania (6e mois)	nom	A2
+ar:temps:rajab	رَجَبٌ	Rajab (7e mois)	nom	A2
+ar:temps:shaban	شَعْبَانُ	Cha'ban (8e mois)	nom	A2
+ar:temps:ramadan	رَمَضَانُ	Ramadan (9e mois)	nom	A1
+ar:temps:shawwal	شَوَّالٌ	Chawwal (10e mois)	nom	A2
+ar:temps:dhu-al-qada	ذُو الْقَعْدَةِ	Dhou al-qa'da (11e mois)	nom	A2
+ar:temps:dhu-al-hijja	ذُو الْحِجَّةِ	Dhou al-hijja (12e mois)	nom	A2
+ar:temps:yanayir	يَنَايِرُ	janvier	nom	B1
+ar:temps:abril	أَبْرِيلُ	avril	nom	B1
+ar:temps:disambar	دِيسَمْبَرُ	décembre	nom	B1
+ar:couleurs:lawn	لَوْنٌ	couleur	nom	A1
+ar:couleurs:abyad	أَبْيَضُ	blanc	adjectif	A1
+ar:couleurs:aswad	أَسْوَدُ	noir	adjectif	A1
+ar:couleurs:ahmar	أَحْمَرُ	rouge	adjectif	A1
+ar:couleurs:azraq	أَزْرَقُ	bleu	adjectif	A1
+ar:couleurs:akhdar	أَخْضَرُ	vert	adjectif	A1
+ar:couleurs:asfar	أَصْفَرُ	jaune	adjectif	A1
+ar:couleurs:burtuqali	بُرْتُقَالِيٌّ	orange	adjectif	A2
+ar:couleurs:bunni	بُنِّيٌّ	marron	adjectif	A2
+ar:couleurs:ramadi	رَمَادِيٌّ	gris	adjectif	A2
+ar:couleurs:wardi	وَرْدِيٌّ	rose	adjectif	A2
+ar:couleurs:dhahabi	ذَهَبِيٌّ	doré	adjectif	B1
+ar:couleurs:fiddi	فِضِّيٌّ	argenté	adjectif	B1
+ar:couleurs:fatih	فَاتِحٌ	clair	adjectif	A2
+ar:couleurs:ghamiq	غَامِقٌ	foncé	adjectif	A2
+ar:couleurs:shakl	شَكْلٌ	forme, aspect	nom	A1
+ar:couleurs:daira	دَائِرَةٌ	cercle	nom	A1
+ar:couleurs:murabba	مُرَبَّعٌ	carré	nom	A2
+ar:couleurs:mustatil	مُسْتَطِيلٌ	rectangle	nom	A2
+ar:couleurs:muthallath	مُثَلَّثٌ	triangle	nom	A2
+ar:couleurs:kura	كُرَةٌ	boule, ballon	nom	A1
+ar:couleurs:hilal	هِلَالٌ	croissant	nom	A2
+ar:couleurs:najma	نَجْمَةٌ	étoile (forme)	nom	A2
+ar:couleurs:khatt	خَطٌّ	ligne, trait	nom	A2
+ar:couleurs:nuqta	نُقْطَةٌ	point	nom	A2
+ar:couleurs:mustaqim	مُسْتَقِيمٌ	droit	adjectif	A2
+ar:couleurs:kabir	كَبِيرٌ	grand, gros	adjectif	A1
+ar:couleurs:saghir	صَغِيرٌ	petit	adjectif	A1
+ar:couleurs:tawil	طَوِيلٌ	long, grand (de taille)	adjectif	A1
+ar:couleurs:qasir	قَصِيرٌ	court, petit (de taille)	adjectif	A1
+ar:couleurs:arid	عَرِيضٌ	large	adjectif	A2
+ar:couleurs:dayyiq	ضَيِّقٌ	étroit	adjectif	A2
+ar:couleurs:wasi	وَاسِعٌ	vaste, spacieux	adjectif	A2
+ar:couleurs:thaqil	ثَقِيلٌ	lourd	adjectif	A1
+ar:couleurs:khafif	خَفِيفٌ	léger	adjectif	A1
+ar:couleurs:samik	سَمِيكٌ	épais	adjectif	A2
+ar:couleurs:raqiq	رَقِيقٌ	fin, mince, délicat	adjectif	A2
+ar:couleurs:khashab	خَشَبٌ	bois	nom	A1
+ar:couleurs:hadid	حَدِيدٌ	fer	nom	A1
+ar:couleurs:dhahab	ذَهَبٌ	or	nom	A1
+ar:couleurs:fidda	فِضَّةٌ	argent (métal)	nom	A1
+ar:couleurs:zujaj	زُجَاجٌ	verre	nom	A1
+ar:couleurs:waraq	وَرَقٌ	papier, feuilles	nom	A1
+ar:couleurs:hajar	حَجَرٌ	pierre	nom	A1
+ar:couleurs:qumash	قُمَاشٌ	tissu	nom	A2
+ar:couleurs:jild	جِلْدٌ	cuir, peau	nom	A2
+ar:couleurs:suf	صُوفٌ	laine	nom	A2
+ar:couleurs:qutn	قُطْنٌ	coton	nom	A2
+ar:couleurs:harir	حَرِيرٌ	soie	nom	B1
+ar:religion:islam	إِسْلَامٌ	islam	nom	A1
+ar:religion:muslim	مُسْلِمٌ	musulman	nom	A1
+ar:religion:allah	اللّٰهُ	Dieu, Allah	nom	A1
+ar:religion:salah	صَلَاةٌ	prière	nom	A1
+ar:religion:masjid	مَسْجِدٌ	mosquée	nom	A1
+ar:religion:salla	صَلَّى	prier	verbe	A1
+ar:religion:iman	إِيمَانٌ	foi	nom	A2
+ar:religion:wudu	وُضُوءٌ	ablution	nom	A2
+ar:religion:tawaddaa	تَوَضَّأَ	faire ses ablutions	verbe	A2
+ar:religion:raka	رَكْعَةٌ	rakʿa (unité de la prière)	nom	A2
+ar:religion:rakaa	رَكَعَ	s'incliner (dans la prière)	verbe	A2
+ar:religion:sajada	سَجَدَ	se prosterner	verbe	A2
+ar:religion:sujud	سُجُودٌ	prosternation	nom	B1
+ar:religion:qibla	قِبْلَةٌ	qibla (direction de la prière)	nom	A2
+ar:religion:adhan	أَذَانٌ	appel à la prière	nom	A2
+ar:religion:imam	إِمَامٌ	imam	nom	A2
+ar:religion:sawm	صَوْمٌ	jeûne	nom	A2
+ar:religion:sama	صَامَ	jeûner	verbe	A2
+ar:religion:zakah	زَكَاةٌ	zakât (aumône obligatoire)	nom	A2
+ar:religion:sadaqa	صَدَقَةٌ	aumône (volontaire)	nom	A2
+ar:religion:hajj	حَجٌّ	pèlerinage à La Mecque	nom	A2
+ar:religion:kaba	كَعْبَةٌ	Kaaba	nom	A2
+ar:religion:dua	دُعَاءٌ	invocation, supplication	nom	A2
+ar:religion:daa	دَعَا	invoquer, appeler	verbe	A2
+ar:religion:nabi	نَبِيٌّ	prophète	nom	A2
+ar:religion:rasul	رَسُولٌ	messager	nom	A2
+ar:religion:malak	مَلَكٌ	ange	nom	A2
+ar:religion:al-quran	الْقُرْآنُ	le Coran	nom	A2
+ar:religion:janna	جَنَّةٌ	paradis, jardin	nom	A2
+ar:religion:ibada	عِبَادَةٌ	adoration, acte d'adoration	nom	A2
+ar:religion:abada	عَبَدَ	adorer	verbe	A2
+ar:religion:fajr	فَجْرٌ	aube, prière de l'aube	nom	A2
+ar:religion:jumua	جُمُعَةٌ	vendredi	nom	A2
+ar:religion:rukn	رُكْنٌ	pilier	nom	A2
+ar:religion:ad-dunya	الدُّنْيَا	ici-bas, la vie présente	nom	B1
+ar:religion:al-akhira	الْآخِرَةُ	l'au-delà	nom	B1
+ar:religion:qiyama	قِيَامَةٌ	résurrection	nom	B1
+ar:religion:hisab	حِسَابٌ	compte, jugement	nom	B1
+ar:religion:jahannam	جَهَنَّمُ	Géhenne, Enfer	nom	B1
+ar:religion:shahada	شَهَادَةٌ	attestation de foi, témoignage	nom	B1
+ar:religion:dhikr	ذِكْرٌ	évocation de Dieu, rappel	nom	B1
+ar:religion:tawba	تَوْبَةٌ	repentir	nom	B1
+ar:religion:maghfira	مَغْفِرَةٌ	pardon	nom	B1
+ar:religion:tahara	طَهَارَةٌ	pureté rituelle	nom	B1
+ar:religion:khutba	خُطْبَةٌ	prêche, sermon	nom	B1
+ar:religion:qadar	قَدَرٌ	destin, décret divin	nom	B2
+ar:religion:tawhid	تَوْحِيدٌ	unicité de Dieu	nom	B2
+ar:religion:mihrab	مِحْرَابٌ	mihrab (niche de la mosquée)	nom	B2
+ar:religion:minbar	مِنْبَرٌ	minbar (chaire de la mosquée)	nom	B2
+ar:expressions:as-salam-alaykum	السَّلَامُ عَلَيْكُمْ	que la paix soit sur vous (salutation, à l'arrivée)	expression	A1
+ar:expressions:wa-alaykum-as-salam	وَعَلَيْكُمُ السَّلَامُ	et sur vous la paix (réponse à la salutation)	expression	A1
+ar:expressions:sabah-al-khayr	صَبَاحُ الْخَيْرِ	bonjour (le matin)	expression	A1
+ar:expressions:sabah-an-nur	صَبَاحُ النُّورِ	bonjour (réponse au souhait du matin)	expression	A1
+ar:expressions:masa-al-khayr	مَسَاءُ الْخَيْرِ	bonsoir	expression	A1
+ar:expressions:marhaban	مَرْحَبًا	bonjour, bienvenue	expression	A1
+ar:expressions:ahlan-wa-sahlan	أَهْلًا وَسَهْلًا	bienvenue (à un invité)	expression	A1
+ar:expressions:shukran	شُكْرًا	merci	expression	A1
+ar:expressions:afwan	عَفْوًا	je vous en prie (réponse à un merci) ; pardon	expression	A1
+ar:expressions:min-fadlik	مِنْ فَضْلِكَ	s'il te plaît	expression	A1
+ar:expressions:law-samahta	لَوْ سَمَحْتَ	s'il vous plaît, excusez-moi (pour interpeller)	expression	A1
+ar:expressions:maa-as-salama	مَعَ السَّلَامَةِ	au revoir (à celui qui part)	expression	A1
+ar:expressions:ila-al-liqa	إِلَى اللِّقَاءِ	à bientôt, au revoir	expression	A1
+ar:expressions:kayfa-haluk	كَيْفَ حَالُكَ	comment vas-tu ?	expression	A1
+ar:expressions:ana-bi-khayr	أَنَا بِخَيْرٍ	je vais bien	expression	A1
+ar:expressions:al-hamdu-lillah	الْحَمْدُ لِلّٰهِ	Dieu soit loué (après un bienfait, en réponse à « comment vas-tu ? »)	expression	A1
+ar:expressions:in-shaa-allah	إِنْ شَاءَ اللّٰهُ	si Dieu le veut (à propos de l'avenir)	expression	A1
+ar:expressions:ma-shaa-allah	مَا شَاءَ اللّٰهُ	ce que Dieu a voulu (devant une belle chose, pour s'en émerveiller)	expression	A1
+ar:expressions:bismi-allah	بِسْمِ اللّٰهِ	au nom de Dieu (avant de manger ou de commencer une action)	expression	A1
+ar:expressions:tafaddal	تَفَضَّلْ	je t'en prie, sers-toi, entre	expression	A1
+ar:expressions:la-mushkila	لَا مُشْكِلَةَ	pas de problème	expression	A2
+ar:expressions:la-bas	لَا بَأْسَ	ce n'est pas grave	expression	A2
+ar:expressions:ana-asif	أَنَا آسِفٌ	je suis désolé (pour s'excuser)	expression	A2
+ar:expressions:ahsanta	أَحْسَنْتَ	bravo (à un homme qui a bien fait)	expression	A2
+ar:expressions:tasharrafna	تَشَرَّفْنَا	enchantés (à la rencontre de quelqu'un)	expression	A2
+ar:expressions:bi-kulli-surur	بِكُلِّ سُرُورٍ	avec grand plaisir (en acceptant de rendre service)	expression	A2
+ar:expressions:kama-tasha	كَمَا تَشَاءُ	comme tu veux	expression	A2
+ar:expressions:la-shukra-ala-wajib	لَا شُكْرَ عَلَى وَاجِبٍ	il n'y a pas à me remercier, c'est la moindre des choses	expression	A2
+ar:expressions:hazzan-saidan	حَظًّا سَعِيدًا	bonne chance	expression	A2
+ar:expressions:id-mubarak	عِيدٌ مُبَارَكٌ	belle fête (aux deux Aïd)	expression	A2
+ar:expressions:tusbihu-ala-khayr	تُصْبِحُ عَلَى خَيْرٍ	bonne nuit (littéralement : puisses-tu te réveiller dans le bien)	expression	A2
+ar:expressions:subhana-allah	سُبْحَانَ اللّٰهِ	gloire à Dieu (louange, étonnement devant sa création)	expression	B1
+ar:expressions:allahu-akbar	اللّٰهُ أَكْبَرُ	Dieu est le plus grand (louange, appel à la prière, joie)	expression	B1
+ar:expressions:baraka-allahu-fik	بَارَكَ اللّٰهُ فِيكَ	que Dieu te bénisse (pour remercier, pour féliciter)	expression	B1
+ar:expressions:jazaka-allahu-khayran	جَزَاكَ اللّٰهُ خَيْرًا	que Dieu te récompense par le bien (pour remercier)	expression	B1
+ar:expressions:baraka-allahu-lakuma	بَارَكَ اللّٰهُ لَكُمَا	que Dieu vous bénisse (à un couple qui se marie)	expression	B1
+ar:expressions:hayyaka-allah	حَيَّاكَ اللّٰهُ	que Dieu te salue (pour accueillir quelqu'un)	expression	B1
+ar:expressions:kullu-am-wa-antum-bi-khayr	كُلُّ عَامٍ وَأَنْتُمْ بِخَيْرٍ	que chaque année vous trouve en bonne santé (vœux de fête)	expression	B1
+ar:expressions:ramadan-karim	رَمَضَانُ كَرِيمٌ	Ramadan est généreux (vœux au début du mois de Ramadan)	expression	B1
+ar:expressions:taqabbala-allah	تَقَبَّلَ اللّٰهُ	que Dieu l'accepte (vœu après la prière, le jeûne ou à la fête)	expression	B1
+ar:expressions:shafaka-allah	شَفَاكَ اللّٰهُ	que Dieu te guérisse (à un malade)	expression	B1
+ar:expressions:hafizaka-allah	حَفِظَكَ اللّٰهُ	que Dieu te garde (à quelqu'un qui part)	expression	B1
+ar:expressions:waffaqaka-allah	وَفَّقَكَ اللّٰهُ	que Dieu te donne la réussite	expression	B1
+ar:expressions:hanian	هَنِيئًا	que cela te soit heureux (pour féliciter d'un succès)	expression	B1
+ar:expressions:astaghfiru-allah	أَسْتَغْفِرُ اللّٰهَ	je demande pardon à Dieu (après une erreur ou une faute)	expression	B1
+ar:expressions:kaththara-allahu-khayrak	كَثَّرَ اللّٰهُ خَيْرَكَ	que Dieu multiplie tes bienfaits (pour remercier d'un cadeau)	expression	B1
+ar:expressions:rahimahu-allah	رَحِمَهُ اللّٰهُ	que Dieu lui fasse miséricorde (après le nom d'un défunt)	expression	B2
+ar:expressions:azzama-allahu-ajrak	عَظَّمَ اللّٰهُ أَجْرَكَ	que Dieu agrandisse ta récompense (condoléances)	expression	B2
+ar:expressions:la-hawla-wa-la-quwwata-illa-billah	لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ	il n'y a de force ni de puissance qu'en Dieu (dans l'épreuve)	expression	B2
+ar:maison:bayt	بَيْتٌ	maison	nom	A1
+ar:maison:manzil	مَنْزِلٌ	domicile, maison	nom	A1
+ar:maison:ghurfa	غُرْفَةٌ	pièce, chambre	nom	A1
+ar:maison:bab	بَابٌ	porte	nom	A1
+ar:maison:nafidha	نَافِذَةٌ	fenêtre	nom	A1
+ar:maison:matbakh	مَطْبَخٌ	cuisine	nom	A1
+ar:maison:hammam	حَمَّامٌ	salle de bain	nom	A1
+ar:maison:sarir	سَرِيرٌ	lit	nom	A1
+ar:maison:kursi	كُرْسِيٌّ	chaise	nom	A1
+ar:maison:tawila	طَاوِلَةٌ	table	nom	A1
+ar:maison:maktab	مَكْتَبٌ	bureau (meuble)	nom	A1
+ar:maison:jidar	جِدَارٌ	mur	nom	A2
+ar:maison:saqf	سَقْفٌ	plafond, toit	nom	A2
+ar:maison:ardiyya	أَرْضِيَّةٌ	sol	nom	A2
+ar:maison:daraj	دَرَجٌ	escalier, marches	nom	A2
+ar:maison:tabiq	طَابِقٌ	étage	nom	A2
+ar:maison:sath	سَطْحٌ	toit, terrasse	nom	A2
+ar:maison:hadiqa	حَدِيقَةٌ	jardin	nom	A1
+ar:maison:miftah	مِفْتَاحٌ	clé	nom	A1
+ar:maison:misbah	مِصْبَاحٌ	lampe	nom	A2
+ar:maison:sitara	سِتَارَةٌ	rideau	nom	B1
+ar:maison:firash	فِرَاشٌ	matelas, literie	nom	B1
+ar:maison:wisada	وِسَادَةٌ	oreiller, coussin	nom	A2
+ar:maison:battaniyya	بَطَّانِيَّةٌ	couverture	nom	B1
+ar:maison:khizana	خِزَانَةٌ	armoire, placard	nom	A2
+ar:maison:raff	رَفٌّ	étagère	nom	B1
+ar:maison:sajjada	سَجَّادَةٌ	tapis	nom	A2
+ar:maison:arika	أَرِيكَةٌ	canapé	nom	B1
+ar:maison:thallaja	ثَلَّاجَةٌ	réfrigérateur	nom	A2
+ar:maison:furn	فُرْنٌ	four	nom	B1
+ar:maison:mawqid	مَوْقِدٌ	réchaud, cuisinière	nom	B1
+ar:maison:ghassala	غَسَّالَةٌ	machine à laver	nom	B1
+ar:maison:miknasa	مِكْنَسَةٌ	balai	nom	B1
+ar:maison:mirwaha	مِرْوَحَةٌ	ventilateur, éventail	nom	B1
+ar:maison:tilfaz	تِلْفَازٌ	télévision	nom	A2
+ar:maison:hatif	هَاتِفٌ	téléphone	nom	A2
+ar:maison:sahn	صَحْنٌ	assiette	nom	A1
+ar:maison:minshafa	مِنْشَفَةٌ	serviette de toilette	nom	B1
+ar:maison:sabun	صَابُونٌ	savon	nom	A2
+ar:maison:sakana	سَكَنَ	habiter	verbe	A2
+ar:maison:kanasa	كَنَسَ	balayer	verbe	B1
+ar:maison:nazzafa	نَظَّفَ	nettoyer	verbe	A2
+ar:maison:ghasala	غَسَلَ	laver	verbe	A1
+ar:maison:fataha	فَتَحَ	ouvrir	verbe	A1
+ar:maison:aghlaqa	أَغْلَقَ	fermer	verbe	A1
+ar:maison:atfaa	أَطْفَأَ	éteindre	verbe	B1
+ar:manger-boire:taam	طَعَامٌ	nourriture, repas	nom	A1
+ar:manger-boire:khubz	خُبْزٌ	pain	nom	A1
+ar:manger-boire:ma	مَاءٌ	eau	nom	A1
+ar:manger-boire:halib	حَلِيبٌ	lait	nom	A1
+ar:manger-boire:qahwa	قَهْوَةٌ	café	nom	A1
+ar:manger-boire:shay	شَايٌ	thé	nom	A1
+ar:manger-boire:asir	عَصِيرٌ	jus	nom	A1
+ar:manger-boire:lahm	لَحْمٌ	viande	nom	A1
+ar:manger-boire:dajaj	دَجَاجٌ	poulet	nom	A1
+ar:manger-boire:samak	سَمَكٌ	poisson (aliment)	nom	A1
+ar:manger-boire:bayd	بَيْضٌ	œufs	nom	A1
+ar:manger-boire:jubn	جُبْنٌ	fromage	nom	A2
+ar:manger-boire:zubda	زُبْدَةٌ	beurre	nom	A2
+ar:manger-boire:urz	أُرْزٌ	riz	nom	A1
+ar:manger-boire:sukkar	سُكَّرٌ	sucre	nom	A1
+ar:manger-boire:milh	مِلْحٌ	sel	nom	A1
+ar:manger-boire:asal	عَسَلٌ	miel	nom	A2
+ar:manger-boire:fakiha	فَاكِهَةٌ	fruit, fruits	nom	A1
+ar:manger-boire:tuffah	تُفَّاحٌ	pommes	nom	A1
+ar:manger-boire:mawz	مَوْزٌ	bananes	nom	A1
+ar:manger-boire:burtuqal	بُرْتُقَالٌ	oranges	nom	A1
+ar:manger-boire:inab	عِنَبٌ	raisin	nom	A2
+ar:manger-boire:tamr	تَمْرٌ	dattes	nom	A1
+ar:manger-boire:tin	تِينٌ	figues	nom	B1
+ar:manger-boire:khudrawat	خُضْرَوَاتٌ	légumes	nom	A2
+ar:manger-boire:basal	بَصَلٌ	oignon	nom	A2
+ar:manger-boire:thum	ثُومٌ	ail	nom	B1
+ar:manger-boire:fulful	فُلْفُلٌ	poivre, piment	nom	B1
+ar:manger-boire:hasa	حَسَاءٌ	soupe	nom	B1
+ar:manger-boire:wajba	وَجْبَةٌ	repas	nom	A2
+ar:manger-boire:futur	فُطُورٌ	petit-déjeuner	nom	A1
+ar:manger-boire:ghada	غَدَاءٌ	déjeuner	nom	A1
+ar:manger-boire:asha	عَشَاءٌ	dîner	nom	A1
+ar:manger-boire:tabaq	طَبَقٌ	plat, assiette	nom	B1
+ar:manger-boire:kub	كُوبٌ	verre, tasse	nom	A1
+ar:manger-boire:milaqa	مِلْعَقَةٌ	cuillère	nom	A1
+ar:manger-boire:shawka	شَوْكَةٌ	fourchette	nom	A2
+ar:manger-boire:sikkin	سِكِّينٌ	couteau	nom	A2
+ar:manger-boire:akala	أَكَلَ	manger	verbe	A1
+ar:manger-boire:shariba	شَرِبَ	boire	verbe	A1
+ar:manger-boire:tabakha	طَبَخَ	cuisiner, cuire	verbe	A1
+ar:manger-boire:jai	جَائِعٌ	affamé	adjectif	A1
+ar:manger-boire:atshan	عَطْشَانُ	assoiffé	adjectif	A1
+ar:manger-boire:shaban	شَبْعَانُ	rassasié	adjectif	A2
+ar:manger-boire:ladhidh	لَذِيذٌ	délicieux	adjectif	A1
+ar:manger-boire:hulw	حُلْوٌ	sucré, doux	adjectif	A1
+ar:manger-boire:malih	مَالِحٌ	salé	adjectif	A2
+ar:manger-boire:harr	حَارٌّ	piquant, chaud	adjectif	A2
+ar:manger-boire:murr	مُرٌّ	amer	adjectif	B1
+ar:manger-boire:nadij	نَاضِجٌ	mûr, cuit	adjectif	B1
+ar:vetements:malabis	مَلَابِسُ	vêtements	nom	A1
+ar:vetements:thawb	ثَوْبٌ	robe longue, tunique, vêtement	nom	A1
+ar:vetements:qamis	قَمِيصٌ	chemise	nom	A1
+ar:vetements:sirwal	سِرْوَالٌ	pantalon	nom	A1
+ar:vetements:tannura	تَنُّورَةٌ	jupe	nom	A2
+ar:vetements:fustan	فُسْتَانٌ	robe (de femme)	nom	A1
+ar:vetements:hijab	حِجَابٌ	voile, foulard	nom	A1
+ar:vetements:abaa	عَبَاءَةٌ	abaya, ample manteau	nom	A2
+ar:vetements:khimar	خِمَارٌ	voile couvrant la tête	nom	B1
+ar:vetements:jilbab	جِلْبَابٌ	long vêtement ample	nom	B2
+ar:vetements:mitaf	مِعْطَفٌ	manteau	nom	A2
+ar:vetements:sutra	سُتْرَةٌ	veste	nom	A2
+ar:vetements:badla	بَدْلَةٌ	costume	nom	A2
+ar:vetements:qubbaa	قُبَّعَةٌ	chapeau	nom	A2
+ar:vetements:imama	عِمَامَةٌ	turban	nom	B1
+ar:vetements:hidha	حِذَاءٌ	chaussure	nom	A1
+ar:vetements:nal	نَعْلٌ	sandale, semelle	nom	A2
+ar:vetements:jawrab	جَوْرَبٌ	chaussette	nom	A2
+ar:vetements:quffaz	قُفَّازٌ	gant	nom	B1
+ar:vetements:wishah	وِشَاحٌ	écharpe	nom	B1
+ar:vetements:hizam	حِزَامٌ	ceinture	nom	A2
+ar:vetements:jayb	جَيْبٌ	poche	nom	A2
+ar:vetements:zirr	زِرٌّ	bouton	nom	B1
+ar:vetements:saa	سَاعَةٌ	montre	nom	A1
+ar:vetements:nazzara	نَظَّارَةٌ	lunettes	nom	A2
+ar:vetements:khatam	خَاتَمٌ	bague	nom	A2
+ar:vetements:iqd	عِقْدٌ	collier	nom	B1
+ar:vetements:haqiba	حَقِيبَةٌ	sac	nom	A1
+ar:vetements:libas	لِبَاسٌ	habit, tenue	nom	B1
+ar:vetements:qumash	قُمَاشٌ	tissu	nom	B1
+ar:vetements:qutn	قُطْنٌ	coton	nom	A2
+ar:vetements:suf	صُوفٌ	laine	nom	A2
+ar:vetements:harir	حَرِيرٌ	soie	nom	B1
+ar:vetements:khayyat	خَيَّاطٌ	tailleur, couturier	nom	B1
+ar:vetements:labisa	لَبِسَ	porter, mettre (un vêtement)	verbe	A1
+ar:vetements:khalaa	خَلَعَ	enlever (un vêtement)	verbe	A2
+ar:vetements:irtada	اِرْتَدَى	revêtir	verbe	B1
+ar:vetements:ghayyara	غَيَّرَ	changer	verbe	A2
+ar:vetements:jarraba	جَرَّبَ	essayer	verbe	A2
+ar:vetements:khata	خَاطَ	coudre	verbe	B1
+ar:vetements:dayyiq	ضَيِّقٌ	étroit	adjectif	A2
+ar:vetements:wasi	وَاسِعٌ	ample, large	adjectif	A2
+ar:vetements:tawil	طَوِيلٌ	long	adjectif	A1
+ar:vetements:qasir	قَصِيرٌ	court	adjectif	A1
+ar:corps:jism	جِسْمٌ	corps	nom	A1
+ar:corps:ras	رَأْسٌ	tête	nom	A1
+ar:corps:wajh	وَجْهٌ	visage	nom	A1
+ar:corps:shar	شَعْرٌ	cheveux	nom	A1
+ar:corps:ayn	عَيْنٌ	œil	nom	A1
+ar:corps:udhun	أُذُنٌ	oreille	nom	A1
+ar:corps:anf	أَنْفٌ	nez	nom	A1
+ar:corps:fam	فَمٌ	bouche	nom	A1
+ar:corps:sinn	سِنٌّ	dent	nom	A1
+ar:corps:lisan	لِسَانٌ	langue (organe)	nom	A1
+ar:corps:shafa	شَفَةٌ	lèvre	nom	B1
+ar:corps:jabha	جَبْهَةٌ	front	nom	A2
+ar:corps:khadd	خَدٌّ	joue	nom	B1
+ar:corps:lihya	لِحْيَةٌ	barbe	nom	A2
+ar:corps:raqaba	رَقَبَةٌ	cou	nom	A2
+ar:corps:katif	كَتِفٌ	épaule	nom	A2
+ar:corps:sadr	صَدْرٌ	poitrine	nom	A2
+ar:corps:zahr	ظَهْرٌ	dos	nom	A1
+ar:corps:batn	بَطْنٌ	ventre	nom	A1
+ar:corps:yad	يَدٌ	main, bras	nom	A1
+ar:corps:dhira	ذِرَاعٌ	avant-bras, bras	nom	A2
+ar:corps:isba	إِصْبَعٌ	doigt	nom	A1
+ar:corps:rijl	رِجْلٌ	jambe, pied	nom	A1
+ar:corps:rukba	رُكْبَةٌ	genou	nom	A2
+ar:corps:qadam	قَدَمٌ	pied	nom	A1
+ar:corps:qalb	قَلْبٌ	cœur	nom	A1
+ar:corps:dam	دَمٌ	sang	nom	A2
+ar:corps:azm	عَظْمٌ	os	nom	A2
+ar:corps:jild	جِلْدٌ	peau, cuir	nom	A2
+ar:corps:maida	مَعِدَةٌ	estomac	nom	B1
+ar:corps:ria	رِئَةٌ	poumon	nom	B2
+ar:corps:dimagh	دِمَاغٌ	cerveau	nom	B1
+ar:corps:hajib	حَاجِبٌ	sourcil	nom	B1
+ar:corps:basar	بَصَرٌ	vue	nom	B1
+ar:corps:sam	سَمْعٌ	ouïe	nom	B1
+ar:corps:raa	رَأَى	voir	verbe	A1
+ar:corps:samia	سَمِعَ	entendre	verbe	A1
+ar:corps:lamasa	لَمَسَ	toucher	verbe	A2
+ar:corps:shamma	شَمَّ	sentir (une odeur)	verbe	B1
+ar:corps:dhaqa	ذَاقَ	goûter	verbe	A2
+ar:corps:masha	مَشَى	marcher	verbe	A1
+ar:corps:ashara	أَشَارَ	indiquer, faire signe	verbe	B1
+ar:corps:saffaqa	صَفَّقَ	applaudir	verbe	B1
+ar:corps:ibtasama	اِبْتَسَمَ	sourire	verbe	A2
+ar:corps:baka	بَكَى	pleurer	verbe	A2
+ar:corps:dahika	ضَحِكَ	rire	verbe	A1
+ar:sante:marid	مَرِيضٌ	malade	adjectif	A1
+ar:sante:marad	مَرَضٌ	maladie	nom	A1
+ar:sante:sihha	صِحَّةٌ	santé	nom	A1
+ar:sante:tabib	طَبِيبٌ	médecin	nom	A1
+ar:sante:mumarrid	مُمَرِّضٌ	infirmier	nom	A2
+ar:sante:mustashfa	مُسْتَشْفًى	hôpital	nom	A1
+ar:sante:saydaliyya	صَيْدَلِيَّةٌ	pharmacie	nom	A1
+ar:sante:iyada	عِيَادَةٌ	cabinet médical	nom	A2
+ar:sante:dawa	دَوَاءٌ	médicament	nom	A1
+ar:sante:qurs	قُرْصٌ	comprimé	nom	B1
+ar:sante:ilaj	عِلَاجٌ	traitement	nom	A2
+ar:sante:wasfa	وَصْفَةٌ	ordonnance	nom	B1
+ar:sante:alam	أَلَمٌ	douleur	nom	A2
+ar:sante:waja	وَجَعٌ	mal, souffrance	nom	B1
+ar:sante:suda	صُدَاعٌ	mal de tête	nom	A2
+ar:sante:humma	حُمَّى	fièvre	nom	A2
+ar:sante:sual	سُعَالٌ	toux	nom	A2
+ar:sante:zukam	زُكَامٌ	rhume	nom	A2
+ar:sante:jurh	جُرْحٌ	blessure, plaie	nom	A2
+ar:sante:kasr	كَسْرٌ	fracture	nom	B1
+ar:sante:hasasiyya	حَسَاسِيَّةٌ	allergie	nom	B1
+ar:sante:adwa	عَدْوَى	contagion	nom	B1
+ar:sante:fahs	فَحْصٌ	examen	nom	B1
+ar:sante:huqna	حَقْنَةٌ	piqûre	nom	B1
+ar:sante:damad	ضَمَادٌ	pansement	nom	B2
+ar:sante:isaf	إِسْعَافٌ	secours, urgence	nom	B1
+ar:sante:shifa	شِفَاءٌ	guérison	nom	A2
+ar:sante:raha	رَاحَةٌ	repos	nom	A2
+ar:sante:nazafa	نَظَافَةٌ	propreté, hygiène	nom	B1
+ar:sante:marida	مَرِضَ	tomber malade	verbe	A1
+ar:sante:saala	سَعَلَ	tousser	verbe	B1
+ar:sante:atasa	عَطَسَ	éternuer	verbe	B1
+ar:sante:alaja	عَالَجَ	soigner, traiter	verbe	A2
+ar:sante:fahasa	فَحَصَ	examiner	verbe	B1
+ar:sante:taafa	تَعَافَى	se rétablir	verbe	B1
+ar:sante:irtaha	اِرْتَاحَ	se reposer	verbe	A2
+ar:sante:taallama	تَأَلَّمَ	souffrir, avoir mal	verbe	B1
+ar:sante:mutab	مُتْعَبٌ	fatigué	adjectif	A2
+ar:sante:salim	سَلِيمٌ	sain, en bonne santé	adjectif	B1
+ar:sante:sihhi	صِحِّيٌّ	sain, sanitaire	adjectif	B1
+ar:sante:khatir	خَطِيرٌ	grave, dangereux	adjectif	B1
+ar:achats:suq	سُوقٌ	marché	nom	A1
+ar:achats:matjar	مَتْجَرٌ	magasin	nom	A1
+ar:achats:dukkan	دُكَّانٌ	boutique	nom	A2
+ar:achats:bai	بَائِعٌ	vendeur	nom	A1
+ar:achats:zabun	زَبُونٌ	client	nom	A2
+ar:achats:tajir	تَاجِرٌ	commerçant	nom	A2
+ar:achats:tijara	تِجَارَةٌ	commerce	nom	A2
+ar:achats:sir	سِعْرٌ	prix	nom	A1
+ar:achats:thaman	ثَمَنٌ	prix, valeur	nom	A1
+ar:achats:ghali	غَالٍ	cher	adjectif	A1
+ar:achats:rakhis	رَخِيصٌ	bon marché	adjectif	A1
+ar:achats:mal	مَالٌ	argent, biens	nom	A1
+ar:achats:nuqud	نُقُودٌ	argent liquide, pièces	nom	A1
+ar:achats:mahfaza	مَحْفَظَةٌ	portefeuille	nom	A2
+ar:achats:umla	عُمْلَةٌ	monnaie, devise	nom	B1
+ar:achats:dirham	دِرْهَمٌ	dirham	nom	A2
+ar:achats:dinar	دِينَارٌ	dinar	nom	A2
+ar:achats:baqi	بَاقٍ	reste, monnaie rendue	nom	A2
+ar:achats:bitaqa	بِطَاقَةٌ	carte	nom	A2
+ar:achats:fatura	فَاتُورَةٌ	facture, note	nom	B1
+ar:achats:sunduq	صُنْدُوقٌ	caisse	nom	B1
+ar:achats:takhfid	تَخْفِيضٌ	réduction, rabais	nom	B1
+ar:achats:ard	عَرْضٌ	offre	nom	B1
+ar:achats:salla	سَلَّةٌ	panier	nom	A2
+ar:achats:kis	كِيسٌ	sac (en plastique ou en papier)	nom	A2
+ar:achats:ulba	عُلْبَةٌ	boîte	nom	A2
+ar:achats:qaima	قَائِمَةٌ	liste	nom	A2
+ar:achats:wazn	وَزْنٌ	poids	nom	A2
+ar:achats:nisf	نِصْفٌ	moitié	nom	A1
+ar:achats:rub	رُبْعٌ	quart	nom	A2
+ar:achats:dayn	دَيْنٌ	dette	nom	B1
+ar:achats:ribh	رِبْحٌ	gain, bénéfice	nom	B1
+ar:achats:khasara	خَسَارَةٌ	perte	nom	B2
+ar:achats:baa	بَاعَ	vendre	verbe	A1
+ar:achats:ishtara	اِشْتَرَى	acheter	verbe	A1
+ar:achats:dafaa	دَفَعَ	payer, verser	verbe	A1
+ar:achats:kallafa	كَلَّفَ	coûter	verbe	B1
+ar:achats:tasawwaqa	تَسَوَّقَ	faire des courses	verbe	A2
+ar:achats:sawama	سَاوَمَ	marchander	verbe	B1
+ar:achats:waffara	وَفَّرَ	économiser	verbe	B1
+ar:achats:iqtarada	اِقْتَرَضَ	emprunter	verbe	B2
+ar:achats:kam	كَمْ	combien	déterminant	A1
+ar:achats:kathir	كَثِيرٌ	beaucoup, nombreux	adjectif	A1
+ar:achats:qalil	قَلِيلٌ	peu, petit	adjectif	A1
+ar:ville:madina	مَدِينَةٌ	ville	nom	A1
+ar:ville:shari	شَارِعٌ	rue	nom	A1
+ar:ville:tariq	طَرِيقٌ	route, chemin	nom	A1
+ar:ville:maktaba	مَكْتَبَةٌ	bibliothèque, librairie	nom	A1
+ar:ville:masjid	مَسْجِدٌ	mosquée	nom	A1
+ar:ville:suq	سُوقٌ	marché	nom	A1
+ar:ville:sayyara	سَيَّارَةٌ	voiture	nom	A1
+ar:ville:qitar	قِطَارٌ	train	nom	A1
+ar:ville:hadiqa	حَدِيقَةٌ	jardin, parc	nom	A1
+ar:ville:mustashfa	مُسْتَشْفًى	hôpital	nom	A1
+ar:ville:qarya	قَرْيَةٌ	village	nom	A1
+ar:ville:matam	مَطْعَمٌ	restaurant	nom	A1
+ar:ville:mahatta	مَحَطَّةٌ	station, arrêt	nom	A2
+ar:ville:hafila	حَافِلَةٌ	bus, autocar	nom	A2
+ar:ville:darraja	دَرَّاجَةٌ	vélo, bicyclette	nom	A2
+ar:ville:jisr	جِسْرٌ	pont	nom	A2
+ar:ville:matjar	مَتْجَرٌ	magasin, boutique	nom	A2
+ar:ville:makhbaz	مَخْبَزٌ	boulangerie	nom	A2
+ar:ville:saydaliyya	صَيْدَلِيَّةٌ	pharmacie	nom	A2
+ar:ville:hayy	حَيٌّ	quartier	nom	A2
+ar:ville:unwan	عُنْوَانٌ	adresse	nom	A2
+ar:ville:kharita	خَرِيطَةٌ	carte, plan	nom	A2
+ar:ville:tadhkira	تَذْكِرَةٌ	billet, ticket	nom	A2
+ar:ville:binaya	بِنَايَةٌ	immeuble, bâtiment	nom	A2
+ar:ville:saiq	سَائِقٌ	chauffeur, conducteur	nom	A2
+ar:ville:masrif	مَصْرِفٌ	banque	nom	B1
+ar:ville:maydan	مَيْدَانٌ	place (publique)	nom	B1
+ar:ville:ishara	إِشَارَةٌ	signal, feu de signalisation	nom	B1
+ar:ville:rasif	رَصِيفٌ	trottoir, quai	nom	B1
+ar:ville:mawqif	مَوْقِفٌ	arrêt, parking	nom	B1
+ar:ville:ziham	زِحَامٌ	embouteillage, foule	nom	B1
+ar:ville:yamin	يَمِينٌ	droite	nom	A1
+ar:ville:yasar	يَسَارٌ	gauche	nom	A1
+ar:ville:amama	أَمَامَ	devant	préposition	A2
+ar:ville:khalfa	خَلْفَ	derrière	préposition	A2
+ar:ville:bijanib	بِجَانِبِ	à côté de	préposition	A2
+ar:ville:qarib	قَرِيبٌ	proche	adjectif	A1
+ar:ville:baid	بَعِيدٌ	loin, lointain	adjectif	A1
+ar:ville:mustaqim	مُسْتَقِيمٌ	droit, direct	adjectif	B1
+ar:ville:sara	سَارَ	marcher, avancer	verbe	A2
+ar:ville:rakiba	رَكِبَ	monter, prendre (un véhicule)	verbe	A2
+ar:ville:nazala	نَزَلَ	descendre	verbe	A2
+ar:ville:wasala	وَصَلَ	arriver	verbe	A2
+ar:ville:waqafa	وَقَفَ	s'arrêter, se tenir debout	verbe	A2
+ar:ville:qada	قَادَ	conduire	verbe	A2
+ar:ville:abara	عَبَرَ	traverser	verbe	B1
+ar:ville:inatafa	اِنْعَطَفَ	tourner	verbe	B1
+ar:voyage:safar	سَفَرٌ	voyage (le fait de voyager)	nom	A1
+ar:voyage:safara	سَافَرَ	voyager, partir en voyage	verbe	A1
+ar:voyage:matar	مَطَارٌ	aéroport	nom	A1
+ar:voyage:taira	طَائِرَةٌ	avion	nom	A1
+ar:voyage:haqiba	حَقِيبَةٌ	valise, sac	nom	A1
+ar:voyage:funduq	فُنْدُقٌ	hôtel	nom	A1
+ar:voyage:ghurfa	غُرْفَةٌ	chambre, pièce	nom	A1
+ar:voyage:balad	بَلَدٌ	pays	nom	A1
+ar:voyage:makan	مَكَانٌ	lieu, endroit	nom	A1
+ar:voyage:jawaz-as-safar	جَوَازُ السَّفَرِ	passeport	expression	A2
+ar:voyage:amtia	أَمْتِعَةٌ	bagages	nom	A2
+ar:voyage:miftah	مِفْتَاحٌ	clé	nom	A2
+ar:voyage:hajz	حَجْزٌ	réservation	nom	A2
+ar:voyage:hajaza	حَجَزَ	réserver	verbe	A2
+ar:voyage:rihla	رِحْلَةٌ	voyage, excursion, vol	nom	A2
+ar:voyage:zara	زَارَ	visiter, rendre visite à	verbe	A2
+ar:voyage:mathaf	مَتْحَفٌ	musée	nom	A2
+ar:voyage:mawid	مَوْعِدٌ	rendez-vous, horaire	nom	A2
+ar:voyage:shati	شَاطِئٌ	plage, rivage	nom	A2
+ar:voyage:ada	عَادَ	revenir, rentrer	verbe	A2
+ar:voyage:khayma	خَيْمَةٌ	tente	nom	A2
+ar:voyage:sura	صُورَةٌ	photo, image	nom	A2
+ar:voyage:dayf	ضَيْفٌ	invité, hôte (client)	nom	A2
+ar:voyage:musafir	مُسَافِرٌ	voyageur	nom	A2
+ar:voyage:raha	رَاحَةٌ	repos	nom	A2
+ar:voyage:taakhkhara	تَأَخَّرَ	être en retard, tarder	verbe	A2
+ar:voyage:tashira	تَأْشِيرَةٌ	visa	nom	B1
+ar:voyage:saih	سَائِحٌ	touriste	nom	B1
+ar:voyage:siyaha	سِيَاحَةٌ	tourisme	nom	B1
+ar:voyage:hudud	حُدُودٌ	frontière, limites	nom	B1
+ar:voyage:bawwaba	بَوَّابَةٌ	porte (d'embarquement), portail	nom	B1
+ar:voyage:dalil	دَلِيلٌ	guide	nom	B1
+ar:voyage:iqama	إِقَامَةٌ	séjour	nom	B1
+ar:voyage:ujra	أُجْرَةٌ	tarif, prix du trajet	nom	B1
+ar:voyage:mughadara	مُغَادَرَةٌ	départ	nom	B1
+ar:voyage:wusul	وُصُولٌ	arrivée	nom	B1
+ar:voyage:mumti	مُمْتِعٌ	agréable, passionnant	adjectif	B1
+ar:voyage:mutib	مُتْعِبٌ	fatigant	adjectif	B1
+ar:voyage:aqlaa	أَقْلَعَ	décoller	verbe	B1
+ar:voyage:habata	هَبَطَ	atterrir, descendre	verbe	B1
+ar:voyage:waddaa	وَدَّعَ	dire au revoir, faire ses adieux à	verbe	B1
+ar:voyage:istaraha	اِسْتَرَاحَ	se reposer	verbe	B1
+ar:voyage:ikhtara	اِخْتَارَ	choisir	verbe	B1
+ar:voyage:rahhaba	رَحَّبَ	accueillir, souhaiter la bienvenue	verbe	B1
+ar:voyage:taftish	تَفْتِيشٌ	contrôle, fouille	nom	B2
+ar:voyage:wijha	وِجْهَةٌ	destination	nom	B2
+ar:voyage:istajara	اِسْتَأْجَرَ	louer	verbe	B2
+ar:ecole:madrasa	مَدْرَسَةٌ	école	nom	A1
+ar:ecole:jamia	جَامِعَةٌ	université	nom	A1
+ar:ecole:talib	طَالِبٌ	étudiant, élève	nom	A1
+ar:ecole:tilmidh	تِلْمِيذٌ	élève, écolier	nom	A1
+ar:ecole:muallim	مُعَلِّمٌ	enseignant, maître	nom	A1
+ar:ecole:saff	صَفٌّ	classe, salle de classe	nom	A1
+ar:ecole:kitab	كِتَابٌ	livre	nom	A1
+ar:ecole:daftar	دَفْتَرٌ	cahier	nom	A1
+ar:ecole:qalam	قَلَمٌ	stylo, crayon	nom	A1
+ar:ecole:dars	دَرْسٌ	leçon, cours	nom	A1
+ar:ecole:sual	سُؤَالٌ	question	nom	A1
+ar:ecole:jawab	جَوَابٌ	réponse	nom	A1
+ar:ecole:lugha	لُغَةٌ	langue	nom	A1
+ar:ecole:darasa	دَرَسَ	étudier	verbe	A1
+ar:ecole:taallama	تَعَلَّمَ	apprendre	verbe	A1
+ar:ecole:qaraa	قَرَأَ	lire	verbe	A1
+ar:ecole:kataba	كَتَبَ	écrire	verbe	A1
+ar:ecole:fahima	فَهِمَ	comprendre	verbe	A1
+ar:ecole:dakhala	دَخَلَ	entrer	verbe	A1
+ar:ecole:sab	صَعْبٌ	difficile	adjectif	A1
+ar:ecole:sahl	سَهْلٌ	facile	adjectif	A1
+ar:ecole:ustadh	أُسْتَاذٌ	professeur	nom	A2
+ar:ecole:mistara	مِسْطَرَةٌ	règle	nom	A2
+ar:ecole:sabbura	سَبُّورَةٌ	tableau (noir)	nom	A2
+ar:ecole:wajib	وَاجِبٌ	devoir	nom	A2
+ar:ecole:imtihan	اِمْتِحَانٌ	examen	nom	A2
+ar:ecole:madda	مَادَّةٌ	matière	nom	A2
+ar:ecole:riyadiyyat	رِيَاضِيَّاتٌ	mathématiques	nom	A2
+ar:ecole:ulum	عُلُومٌ	sciences	nom	A2
+ar:ecole:tarikh	تَارِيخٌ	histoire	nom	A2
+ar:ecole:maqad	مَقْعَدٌ	banc, siège	nom	A2
+ar:ecole:najaha	نَجَحَ	réussir	verbe	A2
+ar:ecole:allama	عَلَّمَ	enseigner	verbe	A2
+ar:ecole:hafiza	حَفِظَ	mémoriser, apprendre par cœur	verbe	A2
+ar:ecole:sharaha	شَرَحَ	expliquer	verbe	A2
+ar:ecole:nasiya	نَسِيَ	oublier	verbe	A2
+ar:ecole:ilm	عِلْمٌ	science, savoir	nom	B1
+ar:ecole:tamrin	تَمْرِينٌ	exercice	nom	B1
+ar:ecole:fasl	فَصْلٌ	chapitre, trimestre, classe	nom	B1
+ar:ecole:shahada	شَهَادَةٌ	diplôme, certificat	nom	B1
+ar:ecole:saha	سَاحَةٌ	cour, esplanade	nom	B1
+ar:ecole:jaras	جَرَسٌ	cloche, sonnerie	nom	B1
+ar:ecole:bahth	بَحْثٌ	recherche, exposé	nom	B1
+ar:ecole:muhadara	مُحَاضَرَةٌ	cours magistral, conférence	nom	B1
+ar:ecole:mujtahid	مُجْتَهِدٌ	studieux, appliqué	adjectif	B1
+ar:ecole:rasaba	رَسَبَ	échouer, être recalé	verbe	B1
+ar:ecole:hadara	حَضَرَ	assister, être présent	verbe	B1
+ar:ecole:ghaba	غَابَ	être absent	verbe	B1
+ar:travail:amal	عَمَلٌ	travail, emploi	nom	A1
+ar:travail:amila	عَمِلَ	travailler, faire	verbe	A1
+ar:travail:maktab	مَكْتَبٌ	bureau	nom	A1
+ar:travail:tabib	طَبِيبٌ	médecin	nom	A1
+ar:travail:baa	بَاعَ	vendre	verbe	A1
+ar:travail:ishtara	اِشْتَرَى	acheter	verbe	A1
+ar:travail:wazifa	وَظِيفَةٌ	emploi, poste	nom	A2
+ar:travail:mihna	مِهْنَةٌ	profession, métier	nom	A2
+ar:travail:sharika	شَرِكَةٌ	entreprise, société	nom	A2
+ar:travail:masna	مَصْنَعٌ	usine	nom	A2
+ar:travail:muwazzaf	مُوَظَّفٌ	employé, fonctionnaire	nom	A2
+ar:travail:mudir	مُدِيرٌ	directeur, responsable	nom	A2
+ar:travail:ijtima	اِجْتِمَاعٌ	réunion	nom	A2
+ar:travail:ratib	رَاتِبٌ	salaire	nom	A2
+ar:travail:amil	عَامِلٌ	ouvrier, travailleur	nom	A2
+ar:travail:muhandis	مُهَنْدِسٌ	ingénieur	nom	A2
+ar:travail:tajir	تَاجِرٌ	commerçant, négociant	nom	A2
+ar:travail:fallah	فَلَّاحٌ	agriculteur, paysan	nom	A2
+ar:travail:shurti	شُرْطِيٌّ	policier	nom	A2
+ar:travail:hasub	حَاسُوبٌ	ordinateur	nom	A2
+ar:travail:hatif	هَاتِفٌ	téléphone	nom	A2
+ar:travail:risala	رِسَالَةٌ	message, lettre	nom	A2
+ar:travail:ijaza	إِجَازَةٌ	congé, vacances	nom	A2
+ar:travail:zamil	زَمِيلٌ	collègue	nom	A2
+ar:travail:saada	سَاعَدَ	aider	verbe	A2
+ar:travail:taiba	تَعِبَ	se fatiguer	verbe	A2
+ar:travail:muhimm	مُهِمٌّ	important	adjectif	A2
+ar:travail:mashghul	مَشْغُولٌ	occupé	adjectif	A2
+ar:travail:mumarrid	مُمَرِّضٌ	infirmier	nom	B1
+ar:travail:najjar	نَجَّارٌ	menuisier, charpentier	nom	B1
+ar:travail:khabbaz	خَبَّازٌ	boulanger	nom	B1
+ar:travail:muhasib	مُحَاسِبٌ	comptable	nom	B1
+ar:travail:khayyat	خَيَّاطٌ	tailleur, couturier	nom	B1
+ar:travail:saydali	صَيْدَلِيٌّ	pharmacien	nom	B1
+ar:travail:banna	بَنَّاءٌ	maçon	nom	B1
+ar:travail:khibra	خِبْرَةٌ	expérience	nom	B1
+ar:travail:muqabala	مُقَابَلَةٌ	entretien, rencontre	nom	B1
+ar:travail:aqd	عَقْدٌ	contrat	nom	B1
+ar:travail:zabun	زَبُونٌ	client	nom	B1
+ar:travail:mashru	مَشْرُوعٌ	projet	nom	B1
+ar:travail:dawam	دَوَامٌ	horaires de travail, présence	nom	B1
+ar:travail:talaba	طَلَبَ	demander, solliciter	verbe	B1
+ar:travail:anjaza	أَنْجَزَ	accomplir, achever	verbe	B1
+ar:travail:najih	نَاجِحٌ	réussi, prospère	adjectif	B1
+ar:travail:waqqaa	وَقَّعَ	signer	verbe	B2
+ar:travail:istaqala	اِسْتَقَالَ	démissionner	verbe	B2
+ar:travail:taqaada	تَقَاعَدَ	prendre sa retraite	verbe	B2
+ar:loisirs:riyada	رِيَاضَةٌ	sport	nom	A1
+ar:loisirs:laiba	لَعِبَ	jouer	verbe	A1
+ar:loisirs:luba	لُعْبَةٌ	jeu, jouet	nom	A1
+ar:loisirs:kura	كُرَةٌ	balle, ballon	nom	A1
+ar:loisirs:kurat-al-qadam	كُرَةُ الْقَدَمِ	football	expression	A1
+ar:loisirs:jara	جَرَى	courir	verbe	A1
+ar:loisirs:masha	مَشَى	marcher	verbe	A1
+ar:loisirs:qiraa	قِرَاءَةٌ	lecture	nom	A1
+ar:loisirs:qissa	قِصَّةٌ	histoire, récit	nom	A1
+ar:loisirs:qawi	قَوِيٌّ	fort	adjectif	A1
+ar:loisirs:sari	سَرِيعٌ	rapide	adjectif	A1
+ar:loisirs:fariq	فَرِيقٌ	équipe	nom	A2
+ar:loisirs:laib	لَاعِبٌ	joueur	nom	A2
+ar:loisirs:faza	فَازَ	gagner, l'emporter	verbe	A2
+ar:loisirs:khasira	خَسِرَ	perdre	verbe	A2
+ar:loisirs:hadaf	هَدَفٌ	but, objectif	nom	A2
+ar:loisirs:sabaha	سَبَحَ	nager	verbe	A2
+ar:loisirs:sibaha	سِبَاحَةٌ	natation	nom	A2
+ar:loisirs:nuzha	نُزْهَةٌ	promenade, sortie	nom	A2
+ar:loisirs:hiwaya	هِوَايَةٌ	passe-temps, loisir	nom	A2
+ar:loisirs:rasama	رَسَمَ	dessiner	verbe	A2
+ar:loisirs:malab	مَلْعَبٌ	terrain, stade	nom	A2
+ar:loisirs:utla	عُطْلَةٌ	vacances, jour de congé	nom	A2
+ar:loisirs:fariha	فَرِحَ	se réjouir	verbe	A2
+ar:loisirs:tabakha	طَبَخَ	cuisiner	verbe	A2
+ar:loisirs:zaraa	زَرَعَ	planter, cultiver	verbe	A2
+ar:loisirs:bati	بَطِيءٌ	lent	adjectif	A2
+ar:loisirs:musabaqa	مُسَابَقَةٌ	compétition, concours	nom	B1
+ar:loisirs:sibaq	سِبَاقٌ	course	nom	B1
+ar:loisirs:sajjala	سَجَّلَ	marquer, enregistrer	verbe	B1
+ar:loisirs:tasalluq	تَسَلُّقٌ	escalade, ascension	nom	B1
+ar:loisirs:sayd	صَيْدٌ	pêche, chasse	nom	B1
+ar:loisirs:shitranj	شِطْرَنْجٌ	échecs	nom	B1
+ar:loisirs:mushajji	مُشَجِّعٌ	supporter	nom	B1
+ar:loisirs:shajjaa	شَجَّعَ	encourager, soutenir	verbe	B1
+ar:loisirs:mudarrib	مُدَرِّبٌ	entraîneur	nom	B1
+ar:loisirs:tadrib	تَدْرِيبٌ	entraînement	nom	B1
+ar:loisirs:tamarrana	تَمَرَّنَ	s'entraîner	verbe	B1
+ar:loisirs:hakam	حَكَمٌ	arbitre	nom	B1
+ar:loisirs:fawz	فَوْزٌ	victoire	nom	B1
+ar:loisirs:khasara	خَسَارَةٌ	défaite, perte	nom	B1
+ar:loisirs:faiz	فَائِزٌ	gagnant, vainqueur	nom	B1
+ar:loisirs:jaiza	جَائِزَةٌ	prix, récompense	nom	B1
+ar:loisirs:faragh	فَرَاغٌ	temps libre, vide	nom	B1
+ar:loisirs:butula	بُطُولَةٌ	championnat, exploit	nom	B2
+ar:loisirs:taadul	تَعَادُلٌ	égalité, match nul	nom	B2
+ar:loisirs:mughamara	مُغَامَرَةٌ	aventure	nom	B2
+ar:nature:bahr	بَحْرٌ	mer	nom	A1
+ar:nature:jabal	جَبَلٌ	montagne	nom	A1
+ar:nature:shajara	شَجَرَةٌ	arbre	nom	A1
+ar:nature:zahra	زَهْرَةٌ	fleur	nom	A1
+ar:nature:sama	سَمَاءٌ	ciel	nom	A1
+ar:nature:shams	شَمْسٌ	soleil	nom	A1
+ar:nature:qamar	قَمَرٌ	lune	nom	A1
+ar:nature:matar	مَطَرٌ	pluie	nom	A1
+ar:nature:rih	رِيحٌ	vent	nom	A1
+ar:nature:nahr	نَهْرٌ	rivière, fleuve	nom	A1
+ar:nature:shita	شِتَاءٌ	hiver	nom	A1
+ar:nature:sayf	صَيْفٌ	été	nom	A1
+ar:nature:harr	حَارٌّ	chaud	adjectif	A1
+ar:nature:barid	بَارِدٌ	froid	adjectif	A1
+ar:nature:tabia	طَبِيعَةٌ	nature	nom	A2
+ar:nature:sahra	صَحْرَاءُ	désert	nom	A2
+ar:nature:warda	وَرْدَةٌ	rose, fleur (rose)	nom	A2
+ar:nature:najm	نَجْمٌ	étoile	nom	A2
+ar:nature:sahaba	سَحَابَةٌ	nuage	nom	A2
+ar:nature:hawa	هَوَاءٌ	air	nom	A2
+ar:nature:thalj	ثَلْجٌ	neige	nom	A2
+ar:nature:jaww	جَوٌّ	temps, atmosphère	nom	A2
+ar:nature:taqs	طَقْسٌ	météo, temps	nom	A2
+ar:nature:rabi	رَبِيعٌ	printemps	nom	A2
+ar:nature:kharif	خَرِيفٌ	automne	nom	A2
+ar:nature:ghaba	غَابَةٌ	forêt	nom	A2
+ar:nature:raml	رَمْلٌ	sable	nom	A2
+ar:nature:turab	تُرَابٌ	terre, poussière	nom	A2
+ar:nature:ushb	عُشْبٌ	herbe	nom	A2
+ar:nature:waraqa	وَرَقَةٌ	feuille	nom	A2
+ar:nature:dafi	دَافِئٌ	tiède, doux	adjectif	A2
+ar:nature:amtara	أَمْطَرَ	pleuvoir	verbe	A2
+ar:nature:harara	حَرَارَةٌ	chaleur, température	nom	B1
+ar:nature:mawja	مَوْجَةٌ	vague	nom	B1
+ar:nature:jazira	جَزِيرَةٌ	île	nom	B1
+ar:nature:sakhra	صَخْرَةٌ	rocher	nom	B1
+ar:nature:qimma	قِمَّةٌ	sommet	nom	B1
+ar:nature:barq	بَرْقٌ	éclair	nom	B1
+ar:nature:rad	رَعْدٌ	tonnerre	nom	B1
+ar:nature:asifa	عَاصِفَةٌ	tempête	nom	B1
+ar:nature:mushmis	مُشْمِسٌ	ensoleillé	adjectif	B1
+ar:nature:mumtir	مُمْطِرٌ	pluvieux	adjectif	B1
+ar:nature:ghaim	غَائِمٌ	nuageux	adjectif	B1
+ar:nature:ashraqa	أَشْرَقَ	se lever (soleil), rayonner	verbe	B1
+ar:nature:gharaba	غَرَبَ	se coucher (soleil)	verbe	B1
+ar:nature:waha	وَاحَةٌ	oasis	nom	B2
+ar:nature:dabab	ضَبَابٌ	brouillard	nom	B2
+ar:animaux:kalb	كَلْبٌ	chien	nom	A1
+ar:animaux:qitta	قِطَّةٌ	chatte, chat	nom	A1
+ar:animaux:hisan	حِصَانٌ	cheval	nom	A1
+ar:animaux:baqara	بَقَرَةٌ	vache	nom	A1
+ar:animaux:kharuf	خَرُوفٌ	mouton	nom	A1
+ar:animaux:himar	حِمَارٌ	âne	nom	A1
+ar:animaux:jamal	جَمَلٌ	chameau	nom	A1
+ar:animaux:naqa	نَاقَةٌ	chamelle	nom	A2
+ar:animaux:dajaja	دَجَاجَةٌ	poule	nom	A1
+ar:animaux:arnab	أَرْنَبٌ	lapin	nom	A1
+ar:animaux:asad	أَسَدٌ	lion	nom	A1
+ar:animaux:namir	نَمِرٌ	tigre, panthère	nom	A2
+ar:animaux:dhib	ذِئْبٌ	loup	nom	A2
+ar:animaux:thalab	ثَعْلَبٌ	renard	nom	A2
+ar:animaux:dubb	دُبٌّ	ours	nom	A2
+ar:animaux:fil	فِيلٌ	éléphant	nom	A1
+ar:animaux:qird	قِرْدٌ	singe	nom	A2
+ar:animaux:zarafa	زَرَافَةٌ	girafe	nom	A2
+ar:animaux:ghazal	غَزَالٌ	gazelle	nom	A2
+ar:animaux:far	فَأْرٌ	souris, rat	nom	A2
+ar:animaux:thuban	ثُعْبَانٌ	serpent	nom	A2
+ar:animaux:sulahfah	سُلَحْفَاةٌ	tortue	nom	A2
+ar:animaux:aqrab	عَقْرَبٌ	scorpion	nom	B1
+ar:animaux:timsah	تِمْسَاحٌ	crocodile	nom	B1
+ar:animaux:difda	ضِفْدَعٌ	grenouille	nom	B1
+ar:animaux:tair	طَائِرٌ	oiseau	nom	A1
+ar:animaux:usfur	عُصْفُورٌ	moineau, petit oiseau	nom	A2
+ar:animaux:hamama	حَمَامَةٌ	colombe, pigeon	nom	A2
+ar:animaux:nasr	نَسْرٌ	aigle, vautour	nom	A2
+ar:animaux:saqr	صَقْرٌ	faucon	nom	B1
+ar:animaux:batta	بَطَّةٌ	canard	nom	A2
+ar:animaux:ghurab	غُرَابٌ	corbeau	nom	B1
+ar:animaux:hudhud	هُدْهُدٌ	huppe	nom	B1
+ar:animaux:nahl	نَحْلٌ	abeilles	nom	A2
+ar:animaux:naml	نَمْلٌ	fourmis	nom	A2
+ar:animaux:dhubab	ذُبَابٌ	mouches	nom	B1
+ar:animaux:baud	بَعُوضٌ	moustiques	nom	B1
+ar:animaux:farasha	فَرَاشَةٌ	papillon	nom	A2
+ar:animaux:ankabut	عَنْكَبُوتٌ	araignée	nom	B1
+ar:animaux:jarad	جَرَادٌ	criquets, sauterelles	nom	B2
+ar:animaux:duda	دُودَةٌ	ver	nom	B1
+ar:animaux:samaka	سَمَكَةٌ	poisson	nom	A1
+ar:animaux:hut	حُوتٌ	baleine, gros poisson	nom	B1
+ar:animaux:dulfin	دُلْفِينٌ	dauphin	nom	A2
+ar:animaux:qirsh	قِرْشٌ	requin	nom	B1
+ar:verbes:kana	كَانَ	être	verbe	A1
+ar:verbes:qala	قَالَ	dire	verbe	A1
+ar:verbes:dhahaba	ذَهَبَ	aller, partir	verbe	A1
+ar:verbes:kataba	كَتَبَ	écrire	verbe	A1
+ar:verbes:jaa	جَاءَ	venir	verbe	A1
+ar:verbes:raa	رَأَى	voir	verbe	A1
+ar:verbes:akhadha	أَخَذَ	prendre	verbe	A1
+ar:verbes:arafa	عَرَفَ	connaître, savoir	verbe	A1
+ar:verbes:akala	أَكَلَ	manger	verbe	A1
+ar:verbes:shariba	شَرِبَ	boire	verbe	A1
+ar:verbes:nama	نَامَ	dormir	verbe	A1
+ar:verbes:fataha	فَتَحَ	ouvrir	verbe	A1
+ar:verbes:dakhala	دَخَلَ	entrer	verbe	A1
+ar:verbes:kharaja	خَرَجَ	sortir	verbe	A1
+ar:verbes:jalasa	جَلَسَ	s'asseoir	verbe	A1
+ar:verbes:waqafa	وَقَفَ	se tenir debout, s'arrêter	verbe	A2
+ar:verbes:wajada	وَجَدَ	trouver	verbe	A1
+ar:verbes:wasala	وَصَلَ	arriver	verbe	A1
+ar:verbes:waada	وَعَدَ	promettre	verbe	A2
+ar:verbes:qaraa	قَرَأَ	lire	verbe	A1
+ar:verbes:saala	سَأَلَ	demander, interroger	verbe	A1
+ar:verbes:amara	أَمَرَ	ordonner	verbe	A2
+ar:verbes:badaa	بَدَأَ	commencer	verbe	A2
+ar:verbes:qama	قَامَ	se lever	verbe	A1
+ar:verbes:baa	بَاعَ	vendre	verbe	A2
+ar:verbes:sara	سَارَ	marcher, avancer	verbe	A2
+ar:verbes:nazara	نَظَرَ	regarder	verbe	A1
+ar:verbes:samia	سَمِعَ	entendre	verbe	A1
+ar:verbes:fahima	فَهِمَ	comprendre	verbe	A1
+ar:verbes:darasa	دَرَسَ	étudier	verbe	A2
+ar:verbes:hamala	حَمَلَ	porter	verbe	A2
+ar:verbes:amila	عَمِلَ	travailler, faire	verbe	A1
+ar:verbes:dafaa	دَفَعَ	payer, pousser	verbe	A2
+ar:verbes:talaba	طَلَبَ	demander, solliciter	verbe	A2
+ar:verbes:faala	فَعَلَ	faire	verbe	A1
+ar:verbes:rajaa	رَجَعَ	revenir, rentrer	verbe	A1
+ar:verbes:nazala	نَزَلَ	descendre, tomber (pluie)	verbe	A2
+ar:verbes:saida	صَعِدَ	monter	verbe	A2
+ar:verbes:masha	مَشَى	marcher	verbe	A1
+ar:verbes:baka	بَكَى	pleurer	verbe	A2
+ar:verbes:daa	دَعَا	inviter, invoquer	verbe	B1
+ar:verbes:nasiya	نَسِيَ	oublier	verbe	A2
+ar:verbes:baqiya	بَقِيَ	rester	verbe	A2
+ar:verbes:rama	رَمَى	jeter, lancer	verbe	B1
+ar:verbes:madda	مَدَّ	tendre, étendre	verbe	B1
+ar:verbes:zanna	ظَنَّ	penser, supposer	verbe	B1
+ar:verbes:radda	رَدَّ	répondre, rendre	verbe	B1
+ar:verbes:malaa	مَلَأَ	remplir	verbe	B1
+ar:verbes-plus:allama	عَلَّمَ	enseigner	verbe	A2
+ar:verbes-plus:taallama	تَعَلَّمَ	apprendre	verbe	A2
+ar:verbes-plus:safara	سَافَرَ	voyager	verbe	A2
+ar:verbes-plus:arsala	أَرْسَلَ	envoyer	verbe	A2
+ar:verbes-plus:arada	أَرَادَ	vouloir	verbe	A2
+ar:verbes-plus:takallama	تَكَلَّمَ	parler	verbe	A2
+ar:verbes-plus:saada	سَاعَدَ	aider	verbe	A2
+ar:verbes-plus:intazara	اِنْتَظَرَ	attendre	verbe	A2
+ar:verbes-plus:istamala	اِسْتَعْمَلَ	utiliser	verbe	A2
+ar:verbes-plus:ijtamaa	اِجْتَمَعَ	se réunir	verbe	A2
+ar:verbes-plus:akhbara	أَخْبَرَ	informer, annoncer	verbe	A2
+ar:verbes-plus:ata	أَعْطَى	donner	verbe	A2
+ar:verbes-plus:adkhala	أَدْخَلَ	faire entrer, introduire	verbe	B1
+ar:verbes-plus:ajaba	أَجَابَ	répondre	verbe	A2
+ar:verbes-plus:aqama	أَقَامَ	résider, établir	verbe	B1
+ar:verbes-plus:ahdara	أَحْضَرَ	apporter, faire venir	verbe	B1
+ar:verbes-plus:aslama	أَسْلَمَ	embrasser l'islam, se soumettre	verbe	B1
+ar:verbes-plus:fakkara	فَكَّرَ	réfléchir, penser	verbe	A2
+ar:verbes-plus:qaddama	قَدَّمَ	présenter, offrir	verbe	B1
+ar:verbes-plus:ghayyara	غَيَّرَ	changer (qqch)	verbe	B1
+ar:verbes-plus:nazzafa	نَظَّفَ	nettoyer	verbe	A2
+ar:verbes-plus:sajjala	سَجَّلَ	enregistrer, inscrire	verbe	B1
+ar:verbes-plus:darrasa	دَرَّسَ	enseigner (une matière)	verbe	B1
+ar:verbes-plus:sharaka	شَارَكَ	participer	verbe	B1
+ar:verbes-plus:hawala	حَاوَلَ	essayer, tenter	verbe	B1
+ar:verbes-plus:qabala	قَابَلَ	rencontrer	verbe	B1
+ar:verbes-plus:naqasha	نَاقَشَ	discuter (d'un sujet)	verbe	B2
+ar:verbes-plus:shahada	شَاهَدَ	observer, regarder	verbe	B1
+ar:verbes-plus:tadhakkara	تَذَكَّرَ	se rappeler	verbe	B1
+ar:verbes-plus:taqaddama	تَقَدَّمَ	avancer, progresser	verbe	B1
+ar:verbes-plus:taghayyara	تَغَيَّرَ	changer (de lui-même)	verbe	B1
+ar:verbes-plus:taakhkhara	تَأَخَّرَ	être en retard	verbe	B1
+ar:verbes-plus:taawana	تَعَاوَنَ	coopérer	verbe	B1
+ar:verbes-plus:taarafa	تَعَارَفَ	faire connaissance	verbe	B2
+ar:verbes-plus:infataha	اِنْفَتَحَ	s'ouvrir	verbe	B1
+ar:verbes-plus:inkasara	اِنْكَسَرَ	se briser	verbe	B1
+ar:verbes-plus:inqataa	اِنْقَطَعَ	se couper, s'interrompre	verbe	B2
+ar:verbes-plus:ikhtara	اِخْتَارَ	choisir	verbe	B1
+ar:verbes-plus:ihtaja	اِحْتَاجَ	avoir besoin	verbe	B1
+ar:verbes-plus:ibtasama	اِبْتَسَمَ	sourire	verbe	B1
+ar:verbes-plus:iltaqa	اِلْتَقَى	se rencontrer, retrouver	verbe	B1
+ar:verbes-plus:ihmarra	اِحْمَرَّ	devenir rouge, rougir	verbe	B2
+ar:verbes-plus:istaqbala	اِسْتَقْبَلَ	accueillir, recevoir	verbe	B1
+ar:verbes-plus:istataa	اِسْتَطَاعَ	pouvoir, être capable	verbe	B1
+ar:verbes-plus:istamaa	اِسْتَمَعَ	écouter	verbe	B1
+ar:verbes-plus:istakhdama	اِسْتَخْدَمَ	employer, utiliser	verbe	B1
+ar:verbes-plus:istayqaza	اِسْتَيْقَظَ	se réveiller	verbe	B1
+ar:verbes-plus:istafada	اِسْتَفَادَ	profiter, tirer profit	verbe	B2
+ar:adjectifs:kabir	كَبِيرٌ	grand	adjectif	A1
+ar:adjectifs:saghir	صَغِيرٌ	petit	adjectif	A1
+ar:adjectifs:jadid	جَدِيدٌ	nouveau, neuf	adjectif	A1
+ar:adjectifs:qadim	قَدِيمٌ	ancien, vieux	adjectif	A1
+ar:adjectifs:jamil	جَمِيلٌ	beau	adjectif	A1
+ar:adjectifs:qabih	قَبِيحٌ	laid	adjectif	A2
+ar:adjectifs:tawil	طَوِيلٌ	long, grand (taille)	adjectif	A1
+ar:adjectifs:qasir	قَصِيرٌ	court, petit (taille)	adjectif	A1
+ar:adjectifs:sahl	سَهْلٌ	facile	adjectif	A1
+ar:adjectifs:sab	صَعْبٌ	difficile	adjectif	A1
+ar:adjectifs:thaqil	ثَقِيلٌ	lourd	adjectif	A1
+ar:adjectifs:khafif	خَفِيفٌ	léger	adjectif	A2
+ar:adjectifs:sari	سَرِيعٌ	rapide	adjectif	A1
+ar:adjectifs:bati	بَطِيءٌ	lent	adjectif	A2
+ar:adjectifs:harr	حَارٌّ	chaud	adjectif	A1
+ar:adjectifs:barid	بَارِدٌ	froid	adjectif	A1
+ar:adjectifs:ghaniyy	غَنِيٌّ	riche	adjectif	A2
+ar:adjectifs:faqir	فَقِيرٌ	pauvre	adjectif	A2
+ar:adjectifs:said	سَعِيدٌ	heureux	adjectif	A1
+ar:adjectifs:qawiyy	قَوِيٌّ	fort	adjectif	A1
+ar:adjectifs:daif	ضَعِيفٌ	faible	adjectif	A2
+ar:adjectifs:dhakiyy	ذَكِيٌّ	intelligent	adjectif	A2
+ar:adjectifs:ghabiyy	غَبِيٌّ	bête, peu intelligent	adjectif	B1
+ar:adjectifs:nazif	نَظِيفٌ	propre	adjectif	A1
+ar:adjectifs:qadhir	قَذِرٌ	sale	adjectif	A2
+ar:adjectifs:maftuh	مَفْتُوحٌ	ouvert	adjectif	A1
+ar:adjectifs:mughlaq	مُغْلَقٌ	fermé	adjectif	A1
+ar:adjectifs:qarib	قَرِيبٌ	proche	adjectif	A1
+ar:adjectifs:baid	بَعِيدٌ	loin, éloigné	adjectif	A1
+ar:adjectifs:alin	عَالٍ	haut, élevé	adjectif	A2
+ar:adjectifs:wasi	وَاسِعٌ	large, vaste	adjectif	A2
+ar:adjectifs:dayyiq	ضَيِّقٌ	étroit	adjectif	A2
+ar:adjectifs:amiq	عَمِيقٌ	profond	adjectif	A2
+ar:adjectifs:rakhis	رَخِيصٌ	bon marché	adjectif	A2
+ar:adjectifs:ghalin	غَالٍ	cher, précieux	adjectif	A2
+ar:adjectifs:hulw	حُلْوٌ	doux, sucré	adjectif	A1
+ar:adjectifs:murr	مُرٌّ	amer	adjectif	A2
+ar:adjectifs:kathir	كَثِيرٌ	nombreux, beaucoup	adjectif	A1
+ar:adjectifs:qalil	قَلِيلٌ	peu nombreux, peu	adjectif	A1
+ar:adjectifs:sahih	صَحِيحٌ	juste, correct, sain	adjectif	A1
+ar:adjectifs:khati	خَاطِئٌ	faux, erroné	adjectif	A2
+ar:adjectifs:abyad	أَبْيَضُ	blanc	adjectif	A1
+ar:adjectifs:aswad	أَسْوَدُ	noir	adjectif	A1
+ar:adjectifs:jai	جَائِعٌ	affamé	adjectif	A2
+ar:adjectifs:marid	مَرِيضٌ	malade	adjectif	A1
+ar:adjectifs:farigh	فَارِغٌ	vide	adjectif	A2
+ar:adjectifs:mumtali	مُمْتَلِئٌ	plein, rempli	adjectif	B1
+ar:adjectifs:jayyid	جَيِّدٌ	bon, de bonne qualité	adjectif	A1
+ar:adjectifs:sayyi	سَيِّئٌ	mauvais	adjectif	A1
+ar:liaison:fi	فِي	dans, en, à	préposition	A1
+ar:liaison:ala	عَلَى	sur, à (la charge de)	préposition	A1
+ar:liaison:min	مِنْ	de, depuis	préposition	A1
+ar:liaison:ila	إِلَى	vers, à, jusqu'à	préposition	A1
+ar:liaison:an	عَنْ	de, au sujet de	préposition	A1
+ar:liaison:maa	مَعَ	avec	préposition	A1
+ar:liaison:bayna	بَيْنَ	entre, parmi	préposition	A1
+ar:liaison:inda	عِنْدَ	chez, auprès de, près de	préposition	A1
+ar:liaison:qabla	قَبْلَ	avant	préposition	A1
+ar:liaison:bada	بَعْدَ	après	préposition	A1
+ar:liaison:tahta	تَحْتَ	sous	préposition	A1
+ar:liaison:fawqa	فَوْقَ	au-dessus de, sur	préposition	A1
+ar:liaison:amama	أَمَامَ	devant	préposition	A1
+ar:liaison:khalfa	خَلْفَ	derrière	préposition	A1
+ar:liaison:duna	دُونَ	sans, en dessous de	préposition	A2
+ar:liaison:mundhu	مُنْذُ	depuis	préposition	A2
+ar:liaison:hatta	حَتَّى	jusqu'à, même	préposition	A2
+ar:liaison:bi	بِ	avec, par, à l'aide de	préposition	A1
+ar:liaison:li	لِ	pour, à (appartenance)	préposition	A1
+ar:liaison:wa	وَ	et	conjonction	A1
+ar:liaison:fa	فَ	alors, et aussitôt	conjonction	A2
+ar:liaison:thumma	ثُمَّ	puis, ensuite	conjonction	A1
+ar:liaison:aw	أَوْ	ou	conjonction	A1
+ar:liaison:lakin	لٰكِنْ	mais	conjonction	A2
+ar:liaison:bal	بَلْ	mais plutôt, au contraire	conjonction	B1
+ar:liaison:lianna	لِأَنَّ	parce que	conjonction	A2
+ar:liaison:idha	إِذَا	si, quand (futur)	conjonction	A2
+ar:liaison:hina	حِينَ	quand, lorsque	conjonction	B1
+ar:liaison:indama	عِنْدَمَا	quand, lorsque	conjonction	A2
+ar:liaison:law	لَوْ	si (irréel)	conjonction	B1
+ar:liaison:illa	إِلَّا	sauf, excepté	conjonction	B1
+ar:liaison:jiddan	جِدًّا	très	adverbe	A1
+ar:liaison:aydan	أَيْضًا	aussi, également	adverbe	A1
+ar:liaison:daiman	دَائِمًا	toujours	adverbe	A2
+ar:liaison:ahyanan	أَحْيَانًا	parfois	adverbe	A2
+ar:liaison:abadan	أَبَدًا	jamais, absolument pas	adverbe	B1
+ar:liaison:faqat	فَقَطْ	seulement	adverbe	A1
+ar:liaison:al-ana	الْآنَ	maintenant	adverbe	A1
+ar:liaison:huna	هُنَا	ici	adverbe	A1
+ar:liaison:hunaka	هُنَاكَ	là-bas, il y a	adverbe	A1
+ar:liaison:maan	مَعًا	ensemble	adverbe	A2
+ar:liaison:fajatan	فَجْأَةً	soudain	adverbe	B1
+ar:liaison:la	لَا	non, ne... pas	déterminant	A1
+ar:liaison:ma	مَا	ne... pas (passé), ce que	déterminant	A2
+ar:liaison:lam	لَمْ	ne... pas (passé)	déterminant	A2
+ar:liaison:lan	لَنْ	ne... pas (futur)	déterminant	A2
+ar:liaison:laysa	لَيْسَ	n'être pas	déterminant	A1
+ar:emotions:qalb	قَلْبٌ	cœur	nom	A1
+ar:emotions:ahabba	أَحَبَّ	aimer	verbe	A1
+ar:emotions:kariha	كَرِهَ	détester	verbe	A2
+ar:emotions:shaara	شَعَرَ	ressentir, sentir	verbe	A2
+ar:emotions:farih	فَرِحٌ	content, joyeux	adjectif	A1
+ar:emotions:hazin	حَزِينٌ	triste	adjectif	A1
+ar:emotions:ghadib	غَاضِبٌ	en colère	adjectif	A2
+ar:emotions:khaif	خَائِفٌ	effrayé, qui a peur	adjectif	A2
+ar:emotions:qaliq	قَلِقٌ	inquiet	adjectif	B1
+ar:emotions:hadi	هَادِئٌ	calme	adjectif	A2
+ar:emotions:huzn	حُزْنٌ	tristesse, chagrin	nom	A2
+ar:emotions:khawf	خَوْفٌ	peur, crainte	nom	A2
+ar:emotions:ghadab	غَضَبٌ	colère	nom	A2
+ar:emotions:saada	سَعَادَةٌ	bonheur	nom	A2
+ar:emotions:amal	أَمَلٌ	espoir	nom	B1
+ar:emotions:ishtaqa	اِشْتَاقَ	avoir la nostalgie de, languir après	verbe	B1
+ar:emotions:nadima	نَدِمَ	regretter	verbe	B1
+ar:emotions:khajila	خَجِلَ	avoir honte, être timide	verbe	B1
+ar:emotions:shakara	شَكَرَ	remercier	verbe	A2
+ar:emotions:sabara	صَبَرَ	patienter, être patient	verbe	B1
+ar:emotions:afa	عَفَا	pardonner	verbe	B1
+ar:emotions:wathiqa	وَثِقَ	faire confiance	verbe	B1
+ar:emotions:hasada	حَسَدَ	envier, jalouser	verbe	B2
+ar:emotions:karim	كَرِيمٌ	généreux	adjectif	A2
+ar:emotions:bakhil	بَخِيلٌ	avare	adjectif	A2
+ar:emotions:shuja	شُجَاعٌ	courageux	adjectif	A2
+ar:emotions:jaban	جَبَانٌ	lâche	adjectif	B1
+ar:emotions:sadiq	صَادِقٌ	sincère, véridique	adjectif	A2
+ar:emotions:kadhib	كَاذِبٌ	menteur	adjectif	A2
+ar:emotions:latif	لَطِيفٌ	gentil, aimable	adjectif	A2
+ar:emotions:qasin	قَاسٍ	dur, cruel	adjectif	B1
+ar:emotions:rahim	رَحِيمٌ	miséricordieux	adjectif	B1
+ar:emotions:mutawadi	مُتَوَاضِعٌ	humble	adjectif	B1
+ar:emotions:mutakabbir	مُتَكَبِّرٌ	orgueilleux, arrogant	adjectif	B1
+ar:emotions:wafiyy	وَفِيٌّ	fidèle, loyal	adjectif	B1
+ar:emotions:rahma	رَحْمَةٌ	miséricorde, compassion	nom	B1
+ar:emotions:hanan	حَنَانٌ	tendresse	nom	B1
+ar:emotions:raha	رَاحَةٌ	repos, apaisement	nom	A2
+ar:emotions:amana	أَمَانَةٌ	loyauté, dépôt confié	nom	B1
+ar:emotions:haya	حَيَاءٌ	pudeur, réserve	nom	B1
+ar:emotions:khuluq	خُلُقٌ	caractère, moralité	nom	B1
+ar:emotions:damir	ضَمِيرٌ	conscience	nom	B2
+ar:emotions:tab	طَبْعٌ	tempérament, nature	nom	B2
+ar:emotions:atifa	عَاطِفَةٌ	sentiment, élan du cœur	nom	B2
+ar:emotions:hiqd	حِقْدٌ	rancune	nom	B2
+ar:fetes:id	عِيدٌ	fête	nom	A1
+ar:fetes:id-al-fitr	عِيدُ الْفِطْرِ	fête de la rupture du jeûne (Aïd el-Fitr)	nom	A1
+ar:fetes:id-al-adha	عِيدُ الْأَضْحَى	fête du sacrifice (Aïd el-Adha)	nom	A1
+ar:fetes:ramadan	رَمَضَانُ	Ramadan	nom	A1
+ar:fetes:dayf	ضَيْفٌ	invité, hôte de passage	nom	A1
+ar:fetes:jar	جَارٌ	voisin	nom	A1
+ar:fetes:hadiyya	هَدِيَّةٌ	cadeau	nom	A1
+ar:fetes:tamr	تَمْرٌ	dattes	nom	A1
+ar:fetes:taam	طَعَامٌ	nourriture, repas	nom	A1
+ar:fetes:aila	عَائِلَةٌ	famille	nom	A1
+ar:fetes:thiyab	ثِيَابٌ	vêtements	nom	A1
+ar:fetes:iftar	إِفْطَارٌ	rupture du jeûne	nom	A2
+ar:fetes:aftara	أَفْطَرَ	rompre le jeûne	verbe	A2
+ar:fetes:saim	صَائِمٌ	jeûneur	nom	A2
+ar:fetes:halwa	حَلْوَى	douceur, pâtisserie	nom	A2
+ar:fetes:dawa	دَعْوَةٌ	invitation	nom	A2
+ar:fetes:zara	زَارَ	rendre visite	verbe	A2
+ar:fetes:ziyara	زِيَارَةٌ	visite	nom	A2
+ar:fetes:qarib	قَرِيبٌ	parent, proche	nom	A2
+ar:fetes:urs	عُرْسٌ	noce	nom	A2
+ar:fetes:zawaj	زَوَاجٌ	mariage	nom	A2
+ar:fetes:tazawwaja	تَزَوَّجَ	se marier	verbe	A2
+ar:fetes:arus	عَرُوسٌ	mariée	nom	A2
+ar:fetes:wilada	وِلَادَةٌ	naissance, accouchement	nom	A2
+ar:fetes:wulida	وُلِدَ	naître	verbe	A2
+ar:fetes:karim	كَرِيمٌ	généreux	adjectif	A2
+ar:fetes:qahwa	قَهْوَةٌ	café	nom	A2
+ar:fetes:ijtamaa	اِجْتَمَعَ	se réunir	verbe	A2
+ar:fetes:farah	فَرَحٌ	joie	nom	A2
+ar:fetes:fariha	فَرِحَ	se réjouir	verbe	A2
+ar:fetes:sallama	سَلَّمَ	saluer	verbe	A2
+ar:fetes:udhiya	أُضْحِيَةٌ	bête sacrifiée pour l'Aïd	nom	B1
+ar:fetes:suhur	سُحُورٌ	repas avant l'aube (en Ramadan)	nom	B1
+ar:fetes:istaqbala	اِسْتَقْبَلَ	accueillir	verbe	B1
+ar:fetes:ahda	أَهْدَى	offrir (un cadeau)	verbe	B1
+ar:fetes:aris	عَرِيسٌ	marié	nom	B1
+ar:fetes:walima	وَلِيمَةٌ	banquet, repas de noces	nom	B1
+ar:fetes:mawlud	مَوْلُودٌ	nouveau-né	nom	B1
+ar:fetes:tahnia	تَهْنِئَةٌ	félicitations, vœux	nom	B1
+ar:fetes:hannaa	هَنَّأَ	féliciter	verbe	B1
+ar:fetes:aza	عَزَاءٌ	condoléances	nom	B1
+ar:fetes:wafah	وَفَاةٌ	décès	nom	B1
+ar:fetes:ada	عَادَ	rendre visite à un malade	verbe	B1
+ar:fetes:diyafa	ضِيَافَةٌ	hospitalité	nom	B1
+ar:fetes:karam	كَرَمٌ	générosité	nom	B1
+ar:fetes:maida	مَائِدَةٌ	table dressée	nom	B1
+ar:fetes:zina	زِينَةٌ	décoration, parure	nom	B1
+ar:fetes:rahim	رَحِمٌ	liens de parenté	nom	B2
+ar:fetes:aqiqa	عَقِيقَةٌ	sacrifice offert pour un nouveau-né	nom	B2
+ar:coran:yawm	يَوْمٌ	jour	nom	A1
+ar:coran:ard	أَرْضٌ	terre, sol	nom	A1
+ar:coran:sama	سَمَاءٌ	ciel	nom	A1
+ar:coran:ma	مَاءٌ	eau	nom	A1
+ar:coran:kitab	كِتَابٌ	livre	nom	A1
+ar:coran:qalb	قَلْبٌ	cœur	nom	A1
+ar:coran:nas	نَاسٌ	gens	nom	A1
+ar:coran:qala	قَالَ	dire	verbe	A1
+ar:coran:jaa	جَاءَ	venir	verbe	A1
+ar:coran:kana	كَانَ	être (au passé)	verbe	A1
+ar:coran:raa	رَأَى	voir	verbe	A1
+ar:coran:rabb	رَبٌّ	seigneur, maître	nom	A2
+ar:coran:qawm	قَوْمٌ	peuple, gens d'un même groupe	nom	A2
+ar:coran:aya	آيَةٌ	verset, signe	nom	A2
+ar:coran:nar	نَارٌ	feu	nom	A2
+ar:coran:ilm	عِلْمٌ	savoir, science	nom	A2
+ar:coran:haqq	حَقٌّ	vérité, droit	nom	A2
+ar:coran:khayr	خَيْرٌ	bien, bonté	nom	A2
+ar:coran:sharr	شَرٌّ	mal	nom	A2
+ar:coran:mawt	مَوْتٌ	mort	nom	A2
+ar:coran:hayah	حَيَاةٌ	vie	nom	A2
+ar:coran:nur	نُورٌ	lumière	nom	A2
+ar:coran:wad	وَعْدٌ	promesse	nom	A2
+ar:coran:rasul	رَسُولٌ	messager	nom	A2
+ar:coran:janna	جَنَّةٌ	paradis, jardin	nom	A2
+ar:coran:amana	آمَنَ	croire, avoir foi	verbe	A2
+ar:coran:alima	عَلِمَ	savoir	verbe	A2
+ar:coran:shakara	شَكَرَ	remercier	verbe	A2
+ar:coran:sabara	صَبَرَ	patienter, endurer	verbe	A2
+ar:coran:khalaqa	خَلَقَ	créer	verbe	A2
+ar:coran:rahma	رَحْمَةٌ	miséricorde	nom	B1
+ar:coran:adhab	عَذَابٌ	châtiment, tourment	nom	B1
+ar:coran:nafs	نَفْسٌ	âme, soi-même	nom	B1
+ar:coran:batil	بَاطِلٌ	faux, vain	nom	B1
+ar:coran:adl	عَدْلٌ	justice, équité	nom	B1
+ar:coran:sabil	سَبِيلٌ	voie, chemin	nom	B1
+ar:coran:abd	عَبْدٌ	serviteur	nom	B1
+ar:coran:ajr	أَجْرٌ	récompense, salaire	nom	B1
+ar:coran:huda	هُدًى	guidance, bonne direction	nom	B1
+ar:coran:hada	هَدَى	guider	verbe	B1
+ar:coran:kafara	كَفَرَ	ne pas croire ; être ingrat	verbe	B1
+ar:coran:zalama	ظَلَمَ	être injuste, opprimer	verbe	B1
+ar:coran:dhakara	ذَكَرَ	mentionner, rappeler	verbe	B1
+ar:coran:arsala	أَرْسَلَ	envoyer	verbe	B1
+ar:coran:sirat	صِرَاطٌ	chemin droit, voie	nom	B2
+ar:coran:taqwa	تَقْوَى	piété, crainte révérencielle de Dieu	nom	B2
+ar:coran:ittaqa	اِتَّقَى	craindre Dieu, se prémunir	verbe	B2
+ar:langue:kalima	كَلِمَةٌ	mot	nom	A1
+ar:langue:jumla	جُمْلَةٌ	phrase	nom	A2
+ar:langue:qaida	قَاعِدَةٌ	règle	nom	A2
+ar:langue:ism	اِسْمٌ	nom (classe de mots qui désigne un être, une chose ou une idée)	nom	A2
+ar:langue:fil	فِعْلٌ	verbe (classe de mots qui exprime une action ou un état dans le temps)	nom	A2
+ar:langue:harf	حَرْفٌ	lettre ; particule (mot-outil sans sens propre)	nom	A2
+ar:langue:haraka	حَرَكَةٌ	voyelle brève (fatha, damma ou kasra)	nom	A2
+ar:langue:fatha	فَتْحَةٌ	fatha (voyelle brève « a », tracée au-dessus de la lettre)	nom	A2
+ar:langue:damma	ضَمَّةٌ	damma (voyelle brève « ou », petit waw au-dessus de la lettre)	nom	A2
+ar:langue:kasra	كَسْرَةٌ	kasra (voyelle brève « i », tracée sous la lettre)	nom	A2
+ar:langue:sukun	سُكُونٌ	soukoun (signe qui indique l'absence de voyelle)	nom	A2
+ar:langue:shadda	شَدَّةٌ	chadda (signe qui indique une lettre doublée)	nom	A2
+ar:langue:jam	جَمْعٌ	pluriel	nom	A2
+ar:langue:mufrad	مُفْرَدٌ	singulier	nom	A2
+ar:langue:mudhakkar	مُذَكَّرٌ	masculin	nom	A2
+ar:langue:muannath	مُؤَنَّثٌ	féminin	nom	A2
+ar:langue:madi	مَاضٍ	accompli (temps du passé)	nom	A2
+ar:langue:mudari	مُضَارِعٌ	inaccompli (présent et futur)	nom	B1
+ar:langue:amr	أَمْرٌ	impératif ; ordre	nom	A2
+ar:langue:muthanna	مُثَنًّى	duel (deux êtres ou deux choses)	nom	B1
+ar:langue:nahw	نَحْوٌ	grammaire (syntaxe)	nom	B1
+ar:langue:sarf	صَرْفٌ	morphologie (formation des mots)	nom	B1
+ar:langue:jumla-ismiyya	جُمْلَةٌ اِسْمِيَّةٌ	phrase nominale (qui commence par un nom)	nom	B1
+ar:langue:jumla-filiyya	جُمْلَةٌ فِعْلِيَّةٌ	phrase verbale (qui commence par un verbe)	nom	B1
+ar:langue:fail	فَاعِلٌ	sujet du verbe (celui qui fait l'action)	nom	B1
+ar:langue:maful-bih	مَفْعُولٌ بِهِ	complément d'objet direct (ce sur quoi porte l'action)	nom	B1
+ar:langue:mubtada	مُبْتَدَأٌ	sujet de la phrase nominale	nom	B1
+ar:langue:khabar	خَبَرٌ	prédicat de la phrase nominale ; nouvelle	nom	B1
+ar:langue:mudaf	مُضَافٌ	premier terme d'une annexion	nom	B1
+ar:langue:mudaf-ilayh	مُضَافٌ إِلَيْهِ	complément du nom (second terme d'une annexion)	nom	B1
+ar:langue:idafa	إِضَافَةٌ	annexion (lien entre deux noms, comme « livre de l'élève »)	nom	B1
+ar:langue:harf-jarr	حَرْفُ جَرٍّ	préposition (particule qui met un nom au génitif)	nom	B1
+ar:langue:damir	ضَمِيرٌ	pronom	nom	B1
+ar:langue:sifa	صِفَةٌ	adjectif qualificatif ; qualité	nom	B1
+ar:langue:marifa	مَعْرِفَةٌ	défini	nom	B1
+ar:langue:nakira	نَكِرَةٌ	indéfini	nom	B1
+ar:langue:hamza	هَمْزَةٌ	hamza (coup de glotte)	nom	B1
+ar:langue:tanwin	تَنْوِينٌ	tanwîn (son « n » ajouté à la fin d'un nom indéfini)	nom	B1
+ar:langue:masdar	مَصْدَرٌ	nom verbal (nom d'action, maṣdar)	nom	B1
+ar:langue:jidhr	جِذْرٌ	racine (lettres de base d'un mot)	nom	B1
+ar:langue:wazn	وَزْنٌ	schème (moule qui donne la forme du mot)	nom	B1
+ar:langue:marfu	مَرْفُوعٌ	au nominatif (cas du sujet, marqué par la damma)	nom	B1
+ar:langue:mansub	مَنْصُوبٌ	à l'accusatif (cas du complément d'objet, marqué par la fatha)	nom	B1
+ar:langue:majrur	مَجْرُورٌ	au génitif (cas après une préposition, marqué par la kasra)	nom	B1
+ar:langue:majzum	مَجْزُومٌ	à l'apocopé (mode du verbe après « lam » ou dans l'interdiction)	nom	B2
+ar:langue:irab	إِعْرَابٌ	analyse grammaticale, marque du cas en fin de mot	nom	B2
+ar:langue:harf-illa	حَرْفُ عِلَّةٍ	lettre faible (alif, waw ou ya)	nom	B2
+ar:histoire:madina	مَدِينَةٌ	ville	nom	A1
+ar:histoire:madrasa	مَدْرَسَةٌ	école	nom	A1
+ar:histoire:zaman	زَمَنٌ	temps, époque	nom	A2
+ar:histoire:tarikh	تَارِيخٌ	histoire ; date	nom	A2
+ar:histoire:qarn	قَرْنٌ	siècle	nom	A2
+ar:histoire:asr	عَصْرٌ	époque, âge	nom	A2
+ar:histoire:dawla	دَوْلَةٌ	État ; dynastie	nom	A2
+ar:histoire:malik	مَلِكٌ	roi	nom	A2
+ar:histoire:qasr	قَصْرٌ	palais, château	nom	A2
+ar:histoire:jaysh	جَيْشٌ	armée	nom	A2
+ar:histoire:fataha	فَتَحَ	ouvrir ; conquérir	verbe	A2
+ar:histoire:asima	عَاصِمَةٌ	capitale	nom	A2
+ar:histoire:alim	عَالِمٌ	savant	nom	A2
+ar:histoire:maktaba	مَكْتَبَةٌ	bibliothèque	nom	A2
+ar:histoire:waraq	وَرَقٌ	papier	nom	A2
+ar:histoire:jamia	جَامِعَةٌ	université	nom	A2
+ar:histoire:rihla	رِحْلَةٌ	voyage	nom	A2
+ar:histoire:tijara	تِجَارَةٌ	commerce	nom	A2
+ar:histoire:shab	شَعْبٌ	peuple	nom	A2
+ar:histoire:jadd	جَدٌّ	grand-père ; aïeul	nom	A2
+ar:histoire:madi	مَاضٍ	passé	nom	A2
+ar:histoire:hijra	هِجْرَةٌ	émigration ; Hégire	nom	B1
+ar:histoire:hijri	هِجْرِيٌّ	de l'Hégire, hégirien	adjectif	B1
+ar:histoire:taqwim	تَقْوِيمٌ	calendrier	nom	B1
+ar:histoire:imbaraturiyya	إِمْبَرَاطُورِيَّةٌ	empire	nom	B1
+ar:histoire:khilafa	خِلَافَةٌ	califat	nom	B1
+ar:histoire:khalifa	خَلِيفَةٌ	calife	nom	B1
+ar:histoire:hakim	حَاكِمٌ	gouverneur, dirigeant	nom	B1
+ar:histoire:fath	فَتْحٌ	conquête ; ouverture	nom	B1
+ar:histoire:maraka	مَعْرَكَةٌ	bataille	nom	B1
+ar:histoire:hadara	حَضَارَةٌ	civilisation	nom	B1
+ar:histoire:muarrikh	مُؤَرِّخٌ	historien	nom	B1
+ar:histoire:makhtut	مَخْطُوطٌ	manuscrit	nom	B1
+ar:histoire:nasakha	نَسَخَ	copier (à la main)	verbe	B1
+ar:histoire:tarjama	تَرْجَمَةٌ	traduction	nom	B1
+ar:histoire:tibb	طِبٌّ	médecine	nom	B1
+ar:histoire:irth	إِرْثٌ	héritage	nom	B1
+ar:histoire:mustaqbal	مُسْتَقْبَلٌ	avenir	nom	B1
+ar:histoire:umma	أُمَّةٌ	communauté, nation	nom	B1
+ar:histoire:athar	أَثَرٌ	trace, vestige	nom	B1
+ar:histoire:intashara	اِنْتَشَرَ	se répandre	verbe	B1
+ar:histoire:warraq	وَرَّاقٌ	copiste, libraire de manuscrits	nom	B2
+ar:histoire:rahhala	رَحَّالَةٌ	grand voyageur	nom	B2
+ar:histoire:turath	تُرَاثٌ	patrimoine	nom	B2
+ar:histoire:hukm	حُكْمٌ	pouvoir, gouvernement	nom	B2
+ar:histoire:izdahara	اِزْدَهَرَ	prospérer, s'épanouir	verbe	B2
+ar:geographie:balad	بَلَدٌ	pays, contrée	nom	A2
+ar:geographie:madina	مَدِينَةٌ	ville	nom	A1
+ar:geographie:asima	عَاصِمَةٌ	capitale	nom	A2
+ar:geographie:qarra	قَارَّةٌ	continent	nom	A2
+ar:geographie:nahr	نَهْرٌ	fleuve, rivière	nom	A2
+ar:geographie:bahr	بَحْرٌ	mer	nom	A2
+ar:geographie:jabal	جَبَلٌ	montagne, mont	nom	A2
+ar:geographie:shamal	شَمَالٌ	nord	nom	A2
+ar:geographie:janub	جَنُوبٌ	sud	nom	A2
+ar:geographie:sharq	شَرْقٌ	est, orient	nom	A2
+ar:geographie:gharb	غَرْبٌ	ouest, occident	nom	A2
+ar:geographie:hudud	حُدُودٌ	frontières, limites	nom	B1
+ar:geographie:kharita	خَرِيطَةٌ	carte (géographique)	nom	B1
+ar:geographie:jazira	جَزِيرَةٌ	île	nom	B1
+ar:geographie:muhit	مُحِيطٌ	océan	nom	B1
+ar:geographie:sahra	صَحْرَاءُ	désert	nom	B1
+ar:geographie:sahil	سَاحِلٌ	côte, rivage	nom	B1
+ar:geographie:mintaqa	مِنْطَقَةٌ	région, zone	nom	B1
+ar:geographie:sukkan	سُكَّانٌ	habitants, population	nom	B1
+ar:geographie:munakh	مُنَاخٌ	climat	nom	B1
+ar:geographie:waqaa	وَقَعَ	se trouver, être situé, tomber	verbe	B1
+ar:geographie:jughrafiya	جُغْرَافِيَا	géographie	nom	B1
+ar:geographie:buhayra	بُحَيْرَةٌ	lac	nom	B1
+ar:geographie:waha	وَاحَةٌ	oasis	nom	B2
+ar:geographie:khalij	خَلِيجٌ	golfe	nom	B2
+ar:geographie:madiq	مَضِيقٌ	détroit	nom	B2
+ar:geographie:hadba	هَضْبَةٌ	plateau	nom	B2
+ar:geographie:iqlim	إِقْلِيمٌ	province, territoire	nom	B2
+ar:geographie:misaha	مِسَاحَةٌ	superficie	nom	B2
+ar:geographie:jawara	جَاوَرَ	être voisin de, border	verbe	B2
+ar:geographie:mujawir	مُجَاوِرٌ	voisin, limitrophe	adjectif	B2
+ar:geographie:imtadda	اِمْتَدَّ	s'étendre	verbe	B2
+ar:geographie:ifriqiya	إِفْرِيقِيَا	Afrique	nom	A2
+ar:geographie:asiya	آسِيَا	Asie	nom	A2
+ar:geographie:urubba	أُورُبَّا	Europe	nom	A2
+ar:geographie:amrika	أَمْرِيكَا	Amérique	nom	B1
+ar:geographie:misr	مِصْرُ	Égypte	nom	A2
+ar:geographie:suriya	سُورِيَا	Syrie	nom	B1
+ar:geographie:al-maghrib	الْمَغْرِبُ	Maroc, Maghreb	nom	B1
+ar:geographie:al-jazair	الْجَزَائِرُ	Algérie	nom	B1
+ar:geographie:tunus	تُونُسُ	Tunisie, Tunis	nom	B1
+ar:geographie:al-iraq	الْعِرَاقُ	Irak	nom	B1
+ar:geographie:lubnan	لُبْنَانُ	Liban	nom	B1
+ar:geographie:filastin	فِلَسْطِينُ	Palestine	nom	B1
+ar:geographie:as-suudiyya	السُّعُودِيَّةُ	Arabie saoudite	nom	B1
+ar:geographie:turkiya	تُرْكِيَا	Turquie	nom	B1
+ar:geographie:as-sin	الصِّينُ	Chine	nom	B1
+ar:geographie:faransa	فَرَنْسَا	France	nom	A2
+ar:medias:jarida	جَرِيدَةٌ	journal, quotidien	nom	A2
+ar:medias:khabar	خَبَرٌ	nouvelle, information	nom	A2
+ar:medias:tilfaz	تِلْفَازٌ	télévision	nom	A2
+ar:medias:hasub	حَاسُوبٌ	ordinateur	nom	A2
+ar:medias:hatif	هَاتِفٌ	téléphone	nom	A2
+ar:medias:risala	رِسَالَةٌ	message, lettre	nom	A2
+ar:medias:arsala	أَرْسَلَ	envoyer	verbe	A2
+ar:medias:shasha	شَاشَةٌ	écran	nom	A2
+ar:medias:safha	صَفْحَةٌ	page	nom	A2
+ar:medias:sura	صُورَةٌ	image, photo	nom	A2
+ar:medias:sahifa	صَحِيفَةٌ	journal, presse écrite	nom	B1
+ar:medias:maqal	مَقَالٌ	article	nom	B1
+ar:medias:sahafi	صَحَفِيٌّ	journaliste	nom	B1
+ar:medias:sahafa	صَحَافَةٌ	presse, journalisme	nom	B1
+ar:medias:qanah	قَنَاةٌ	chaîne (de télévision)	nom	B1
+ar:medias:idhaa	إِذَاعَةٌ	radio	nom	B1
+ar:medias:al-intarnit	الْإِنْتَرْنِتُ	internet	nom	B1
+ar:medias:mawqi	مَوْقِعٌ	site (web), emplacement	nom	B1
+ar:medias:shabaka	شَبَكَةٌ	réseau	nom	B1
+ar:medias:tatbiq	تَطْبِيقٌ	application	nom	B1
+ar:medias:nashara	نَشَرَ	publier	verbe	B1
+ar:medias:hammala	حَمَّلَ	télécharger	verbe	B1
+ar:medias:ittasala	اِتَّصَلَ	appeler, contacter	verbe	B1
+ar:medias:barnamaj	بَرْنَامَجٌ	émission, programme	nom	B1
+ar:medias:ilan	إِعْلَانٌ	publicité, annonce	nom	B1
+ar:medias:mushahid	مُشَاهِدٌ	téléspectateur	nom	B1
+ar:medias:qari	قَارِئٌ	lecteur	nom	B1
+ar:medias:unwan	عُنْوَانٌ	titre, adresse	nom	B1
+ar:medias:hisab	حِسَابٌ	compte (en ligne)	nom	B1
+ar:medias:malumat	مَعْلُومَاتٌ	informations, renseignements	nom	B1
+ar:medias:taliq	تَعْلِيقٌ	commentaire	nom	B1
+ar:medias:rabit	رَابِطٌ	lien	nom	B1
+ar:medias:baththa	بَثَّ	diffuser	verbe	B2
+ar:medias:ilam	إِعْلَامٌ	médias, information	nom	B2
+ar:medias:wasila	وَسِيلَةٌ	moyen, outil	nom	B2
+ar:medias:ishtaraka	اِشْتَرَكَ	s'abonner, participer	verbe	B2
+ar:medias:intashara	اِنْتَشَرَ	se répandre	verbe	B2
+ar:medias:raqmi	رَقْمِيٌّ	numérique	adjectif	B2
+ar:medias:bayanat	بَيَانَاتٌ	données	nom	B2
+ar:medias:tiqniyya	تِقْنِيَّةٌ	technologie, technique	nom	B2
+ar:medias:shaia	شَائِعَةٌ	rumeur	nom	B2
+ar:medias:muqabala	مُقَابَلَةٌ	interview, entretien	nom	B2
+ar:medias:mudawwana	مُدَوَّنَةٌ	blog	nom	B2
+ar:medias:khususiyya	خُصُوصِيَّةٌ	vie privée	nom	C1
+ar:medias:barmaja	بَرْمَجَ	programmer	verbe	C1
+ar:societe:salam	سَلَامٌ	paix	nom	A2
+ar:societe:harb	حَرْبٌ	guerre	nom	A2
+ar:societe:watan	وَطَنٌ	patrie, pays natal	nom	B1
+ar:societe:dawla	دَوْلَةٌ	État, pays	nom	B1
+ar:societe:hukuma	حُكُومَةٌ	gouvernement	nom	B1
+ar:societe:shab	شَعْبٌ	peuple	nom	B1
+ar:societe:qanun	قَانُونٌ	loi	nom	B1
+ar:societe:haqq	حَقٌّ	droit	nom	B1
+ar:societe:hurriyya	حُرِّيَّةٌ	liberté	nom	B1
+ar:societe:muwatin	مُوَاطِنٌ	citoyen	nom	B1
+ar:societe:wazir	وَزِيرٌ	ministre	nom	B1
+ar:societe:rais	رَئِيسٌ	président, chef	nom	B1
+ar:societe:majlis	مَجْلِسٌ	conseil, assemblée	nom	B1
+ar:societe:intikhab	اِنْتِخَابٌ	élection, vote	nom	B1
+ar:societe:sawwata	صَوَّتَ	voter	verbe	B1
+ar:societe:mujtama	مُجْتَمَعٌ	société	nom	B1
+ar:societe:masul	مَسْؤُولٌ	responsable, dirigeant	nom	B1
+ar:societe:adala	عَدَالَةٌ	justice	nom	B1
+ar:societe:mahkama	مَحْكَمَةٌ	tribunal	nom	B1
+ar:societe:hizb	حِزْبٌ	parti	nom	B1
+ar:societe:siyasa	سِيَاسَةٌ	politique	nom	B1
+ar:societe:qarar	قَرَارٌ	décision	nom	B1
+ar:societe:amn	أَمْنٌ	sécurité	nom	B1
+ar:societe:jaysh	جَيْشٌ	armée	nom	B1
+ar:societe:shurta	شُرْطَةٌ	police	nom	B1
+ar:societe:wajib	وَاجِبٌ	devoir, obligation	nom	B1
+ar:societe:zulm	ظُلْمٌ	injustice, oppression	nom	B1
+ar:societe:naib	نَائِبٌ	député	nom	B2
+ar:societe:murashshah	مُرَشَّحٌ	candidat	nom	B2
+ar:societe:islah	إِصْلَاحٌ	réforme	nom	B2
+ar:societe:dustur	دُسْتُورٌ	constitution	nom	B2
+ar:societe:nizam	نِظَامٌ	régime, système	nom	B2
+ar:societe:thawra	ثَوْرَةٌ	révolution	nom	B2
+ar:societe:sulta	سُلْطَةٌ	pouvoir, autorité	nom	B2
+ar:societe:qada	قَضَاءٌ	justice (institution), magistrature	nom	B2
+ar:societe:hakim	حَاكِمٌ	gouverneur, dirigeant	nom	B2
+ar:societe:muzahara	مُظَاهَرَةٌ	manifestation	nom	B2
+ar:societe:istiqlal	اِسْتِقْلَالٌ	indépendance	nom	B2
+ar:societe:ittifaq	اِتِّفَاقٌ	accord	nom	B2
+ar:societe:safir	سَفِيرٌ	ambassadeur	nom	B2
+ar:societe:laji	لَاجِئٌ	réfugié	nom	B2
+ar:societe:karama	كَرَامَةٌ	dignité	nom	B2
+ar:societe:dimuqratiyya	دِيمُقْرَاطِيَّةٌ	démocratie	nom	B2
+ar:societe:niza	نِزَاعٌ	conflit, litige	nom	B2
+ar:societe:silmi	سِلْمِيٌّ	pacifique	adjectif	B2
+ar:societe:muarada	مُعَارَضَةٌ	opposition	nom	C1
+ar:societe:mufawadat	مُفَاوَضَاتٌ	négociations	nom	C1
+ar:societe:aghlabiyya	أَغْلَبِيَّةٌ	majorité	nom	C1
+ar:societe:shura	شُورَى	consultation (chûrâ)	nom	C1
+ar:economie:tijara	تِجَارَةٌ	commerce	nom	A2
+ar:economie:suq	سُوقٌ	marché	nom	A2
+ar:economie:tajir	تَاجِرٌ	commerçant, négociant	nom	A2
+ar:economie:baa	بَاعَ	vendre	verbe	A2
+ar:economie:dafaa	دَفَعَ	payer, verser	verbe	A2
+ar:economie:mal	مَالٌ	argent, biens	nom	A2
+ar:economie:thaman	ثَمَنٌ	prix (payé), valeur	nom	A2
+ar:economie:rakhis	رَخِيصٌ	bon marché	adjectif	A2
+ar:economie:ghani	غَنِيٌّ	riche	adjectif	A2
+ar:economie:faqir	فَقِيرٌ	pauvre	adjectif	A2
+ar:economie:bai	بَائِعٌ	vendeur	nom	A2
+ar:economie:sir	سِعْرٌ	prix, cours, tarif	nom	B1
+ar:economie:ratib	رَاتِبٌ	salaire	nom	B1
+ar:economie:muwazzaf	مُوَظَّفٌ	employé, fonctionnaire	nom	B1
+ar:economie:sharika	شَرِكَةٌ	entreprise, société	nom	B1
+ar:economie:masna	مَصْنَعٌ	usine	nom	B1
+ar:economie:mashru	مَشْرُوعٌ	projet, entreprise	nom	B1
+ar:economie:masrif	مَصْرِفٌ	banque	nom	B1
+ar:economie:umla	عُمْلَةٌ	monnaie, devise	nom	B1
+ar:economie:qima	قِيمَةٌ	valeur	nom	B1
+ar:economie:sila	سِلْعَةٌ	marchandise, article	nom	B1
+ar:economie:ribh	رِبْحٌ	bénéfice, gain	nom	B1
+ar:economie:khasara	خَسَارَةٌ	perte	nom	B1
+ar:economie:iqtisad	اِقْتِصَادٌ	économie	nom	B1
+ar:economie:sinaa	صِنَاعَةٌ	industrie, artisanat	nom	B1
+ar:economie:ziraa	زِرَاعَةٌ	agriculture	nom	B1
+ar:economie:tharwa	ثَرْوَةٌ	richesse, fortune	nom	B1
+ar:economie:faqr	فَقْرٌ	pauvreté	nom	B1
+ar:economie:zakah	زَكَاةٌ	zakât, aumône légale	nom	B1
+ar:economie:talab	طَلَبٌ	demande	nom	B1
+ar:economie:irtafaa	اِرْتَفَعَ	augmenter, monter	verbe	B1
+ar:economie:batala	بَطَالَةٌ	chômage	nom	B2
+ar:economie:saddara	صَدَّرَ	exporter	verbe	B2
+ar:economie:istawrada	اِسْتَوْرَدَ	importer	verbe	B2
+ar:economie:istathmara	اِسْتَثْمَرَ	investir	verbe	B2
+ar:economie:qard	قَرْضٌ	prêt, emprunt	nom	B2
+ar:economie:dayn	دَيْنٌ	dette	nom	B2
+ar:economie:dariba	ضَرِيبَةٌ	impôt, taxe	nom	B2
+ar:economie:dakhl	دَخْلٌ	revenu	nom	B2
+ar:economie:iddakhara	اِدَّخَرَ	épargner	verbe	B2
+ar:economie:azma	أَزْمَةٌ	crise	nom	B2
+ar:economie:tanmiya	تَنْمِيَةٌ	développement	nom	B2
+ar:economie:ghala	غَلَاءٌ	cherté, vie chère	nom	B2
+ar:economie:mustahlik	مُسْتَهْلِكٌ	consommateur	nom	B2
+ar:economie:ard	عَرْضٌ	offre (économique)	nom	B2
+ar:economie:inkhafada	اِنْخَفَضَ	baisser, diminuer	verbe	B2
+ar:economie:tadakhkhum	تَضَخُّمٌ	inflation	nom	C1
+ar:economie:munafasa	مُنَافَسَةٌ	concurrence	nom	C1
+ar:economie:ihtikar	اِحْتِكَارٌ	monopole, accaparement	nom	C2
+ar:sciences:ilm	عِلْمٌ	science, savoir	nom	A2
+ar:sciences:tabib	طَبِيبٌ	médecin	nom	A2
+ar:sciences:dawa	دَوَاءٌ	médicament, remède	nom	A2
+ar:sciences:najm	نَجْمٌ	étoile, astre	nom	A2
+ar:sciences:alim	عَالِمٌ	savant, scientifique	nom	B1
+ar:sciences:ilmi	عِلْمِيٌّ	scientifique	adjectif	B1
+ar:sciences:bahatha	بَحَثَ	chercher, faire des recherches	verbe	B1
+ar:sciences:bahth	بَحْثٌ	recherche, étude	nom	B1
+ar:sciences:tajriba	تَجْرِبَةٌ	expérience, essai	nom	B1
+ar:sciences:mukhtabar	مُخْتَبَرٌ	laboratoire	nom	B1
+ar:sciences:riyadiyyat	رِيَاضِيَّاتٌ	mathématiques	nom	B1
+ar:sciences:fizya	فِيزْيَاءُ	physique	nom	B1
+ar:sciences:kimiya	كِيمْيَاءُ	chimie	nom	B1
+ar:sciences:tibb	طِبٌّ	médecine	nom	B1
+ar:sciences:marad	مَرَضٌ	maladie	nom	B1
+ar:sciences:fahasa	فَحَصَ	examiner, ausculter	verbe	B1
+ar:sciences:kawkab	كَوْكَبٌ	planète	nom	B1
+ar:sciences:ikhtaraa	اِخْتَرَعَ	inventer	verbe	B1
+ar:sciences:ala	آلَةٌ	machine, appareil	nom	B1
+ar:sciences:taqa	طَاقَةٌ	énergie	nom	B1
+ar:sciences:kahraba	كَهْرَبَاءُ	électricité	nom	B1
+ar:sciences:madda	مَادَّةٌ	matière, substance	nom	B1
+ar:sciences:daw	ضَوْءٌ	lumière	nom	B1
+ar:sciences:harara	حَرَارَةٌ	chaleur, température	nom	B1
+ar:sciences:natija	نَتِيجَةٌ	résultat, conséquence	nom	B1
+ar:sciences:marifa	مَعْرِفَةٌ	connaissance	nom	B1
+ar:sciences:iktishaf	اِكْتِشَافٌ	découverte	nom	B2
+ar:sciences:falak	فَلَكٌ	astronomie, orbite	nom	B2
+ar:sciences:nazariyya	نَظَرِيَّةٌ	théorie	nom	B2
+ar:sciences:dharra	ذَرَّةٌ	atome, particule	nom	B2
+ar:sciences:unsur	عُنْصُرٌ	élément	nom	B2
+ar:sciences:quwwa	قُوَّةٌ	force, puissance	nom	B2
+ar:sciences:fada	فَضَاءٌ	espace, cosmos	nom	B2
+ar:sciences:khaliyya	خَلِيَّةٌ	cellule	nom	B2
+ar:sciences:qasa	قَاسَ	mesurer	verbe	B2
+ar:sciences:hallala	حَلَّلَ	analyser	verbe	B2
+ar:sciences:rasada	رَصَدَ	observer, surveiller	verbe	B2
+ar:sciences:mulahaza	مُلَاحَظَةٌ	observation, remarque	nom	B2
+ar:sciences:tatawwur	تَطَوُّرٌ	évolution, progrès	nom	B2
+ar:sciences:bia	بِيئَةٌ	environnement	nom	B2
+ar:sciences:mijhar	مِجْهَرٌ	microscope	nom	B2
+ar:sciences:liqah	لِقَاحٌ	vaccin	nom	B2
+ar:sciences:jadhibiyya	جَاذِبِيَّةٌ	gravité, attraction	nom	B2
+ar:sciences:manhaj	مَنْهَجٌ	méthode, programme	nom	C1
+ar:sciences:jiraha	جِرَاحَةٌ	chirurgie	nom	C1
+ar:sciences:fardiyya	فَرْضِيَّةٌ	hypothèse	nom	C1
+ar:sciences:majarra	مَجَرَّةٌ	galaxie	nom	C1
+ar:sciences:ibtikar	اِبْتِكَارٌ	innovation	nom	C1
+ar:pensee:aql	عَقْلٌ	raison, intelligence	nom	B2
+ar:pensee:dalil	دَلِيلٌ	preuve, indice	nom	B2
+ar:pensee:hujja	حُجَّةٌ	argument	nom	B2
+ar:pensee:haqiqa	حَقِيقَةٌ	vérité, réalité	nom	B2
+ar:pensee:shakk	شَكٌّ	doute	nom	B2
+ar:pensee:yaqin	يَقِينٌ	certitude	nom	B2
+ar:pensee:mana	مَعْنًى	sens, signification	nom	B2
+ar:pensee:akhlaq	أَخْلَاقٌ	morale, éthique, mœurs	nom	B2
+ar:pensee:hukm	حُكْمٌ	jugement, verdict	nom	B2
+ar:pensee:ray	رَأْيٌ	opinion, avis	nom	B2
+ar:pensee:hikma	حِكْمَةٌ	sagesse	nom	B2
+ar:pensee:hakim	حَكِيمٌ	sage	adjectif	B2
+ar:pensee:fikr	فِكْرٌ	pensée, réflexion	nom	B2
+ar:pensee:fakkara	فَكَّرَ	penser, réfléchir	verbe	B2
+ar:pensee:masala	مَسْأَلَةٌ	question, problème	nom	B2
+ar:pensee:khata	خَطَأٌ	erreur, faute	nom	B2
+ar:pensee:hiwar	حِوَارٌ	dialogue, discussion	nom	B2
+ar:pensee:itaqada	اِعْتَقَدَ	croire, être convaincu	verbe	B2
+ar:pensee:iqtanaa	اِقْتَنَعَ	être convaincu	verbe	B2
+ar:pensee:athbata	أَثْبَتَ	prouver, établir	verbe	B2
+ar:pensee:tahaqqaqa	تَحَقَّقَ	vérifier, s'assurer	verbe	B2
+ar:pensee:falsafa	فَلْسَفَةٌ	philosophie	nom	B2
+ar:pensee:faylasuf	فَيْلَسُوفٌ	philosophe	nom	B2
+ar:pensee:mantiq	مَنْطِقٌ	logique	nom	B2
+ar:pensee:mantiqi	مَنْطِقِيٌّ	logique, raisonnable	adjectif	B2
+ar:pensee:damir	ضَمِيرٌ	conscience (morale)	nom	B2
+ar:pensee:adl	عَدْلٌ	équité, justice	nom	B2
+ar:pensee:sidq	صِدْقٌ	sincérité, véracité	nom	B2
+ar:pensee:mabda	مَبْدَأٌ	principe	nom	B2
+ar:pensee:qaida	قَاعِدَةٌ	règle	nom	B2
+ar:pensee:irada	إِرَادَةٌ	volonté	nom	B2
+ar:pensee:masuliyya	مَسْؤُولِيَّةٌ	responsabilité	nom	B2
+ar:pensee:mawqif	مَوْقِفٌ	position, attitude	nom	B2
+ar:pensee:jidal	جِدَالٌ	controverse, dispute	nom	C1
+ar:pensee:burhan	بُرْهَانٌ	démonstration, preuve décisive	nom	C1
+ar:pensee:istantaja	اِسْتَنْتَجَ	déduire, conclure	verbe	C1
+ar:pensee:taammala	تَأَمَّلَ	méditer, contempler	verbe	C1
+ar:pensee:mawdui	مَوْضُوعِيٌّ	objectif	adjectif	C1
+ar:pensee:fadila	فَضِيلَةٌ	vertu	nom	C1
+ar:pensee:munazara	مُنَاظَرَةٌ	débat, joute oratoire	nom	C1
+ar:pensee:tanaqud	تَنَاقُضٌ	contradiction	nom	C1
+ar:pensee:muqaddima	مُقَدِّمَةٌ	prémisse, introduction	nom	C2
+ar:pensee:mughalata	مُغَالَطَةٌ	sophisme, fausse logique	nom	C2
+ar:pensee:badihi	بَدِيهِيٌّ	évident, axiomatique	adjectif	C2
+ar:pensee:musallama	مُسَلَّمَةٌ	postulat, axiome	nom	C2
+ar:pensee:hads	حَدْسٌ	intuition	nom	C2

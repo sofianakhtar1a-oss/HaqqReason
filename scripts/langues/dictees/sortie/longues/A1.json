@@ -1,0 +1,675 @@
+{
+  "niveau": "A1",
+  "dictees": [
+    {
+      "n": 1,
+      "titre": "Ma chambre",
+      "piege": "« bedroom » : deux « o » et un « d » avant le « r » ; ne pas écrire « bedrom ».",
+      "phrases": [
+        {
+          "en": "I love my bedroom very much.",
+          "fr": "J'aime beaucoup ma chambre."
+        },
+        {
+          "en": "It is small, but it is bright.",
+          "fr": "Elle est petite, mais elle est lumineuse."
+        },
+        {
+          "en": "There is a bed next to the window.",
+          "fr": "Il y a un lit à côté de la fenêtre."
+        },
+        {
+          "en": "On the bed, there are three soft pillows.",
+          "fr": "Sur le lit, il y a trois oreillers doux."
+        },
+        {
+          "en": "My desk is under the big mirror.",
+          "fr": "Mon bureau est sous le grand miroir."
+        },
+        {
+          "en": "On the desk, there are my books.",
+          "fr": "Sur le bureau, il y a mes livres."
+        },
+        {
+          "en": "There is also a lamp and a clock.",
+          "fr": "Il y a aussi une lampe et une horloge."
+        },
+        {
+          "en": "The walls are blue, and the floor is brown.",
+          "fr": "Les murs sont bleus, et le sol est marron."
+        },
+        {
+          "en": "I have many posters of animals on the walls.",
+          "fr": "J'ai beaucoup d'affiches d'animaux sur les murs."
+        },
+        {
+          "en": "My favourite one is a picture of a whale.",
+          "fr": "Ma préférée est une image de baleine."
+        },
+        {
+          "en": "Every evening, I read a story in bed.",
+          "fr": "Chaque soir, je lis une histoire au lit."
+        },
+        {
+          "en": "Then I turn off the lamp.",
+          "fr": "Puis j'éteins la lampe."
+        },
+        {
+          "en": "The room is quiet and warm at night.",
+          "fr": "La chambre est calme et chaude la nuit."
+        },
+        {
+          "en": "Sometimes my cat comes in and sleeps there.",
+          "fr": "Parfois, mon chat entre et dort là."
+        },
+        {
+          "en": "I am happy in my little room.",
+          "fr": "Je suis heureux dans ma petite chambre."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "titre": "Un chat perdu",
+      "piege": "« neighbour » : « eigh » se prononce comme « ay », et « -our » est britannique.",
+      "phrases": [
+        {
+          "en": "My cat is not at home today.",
+          "fr": "Mon chat n'est pas à la maison aujourd'hui."
+        },
+        {
+          "en": "He usually sleeps on my bed.",
+          "fr": "D'habitude, il dort sur mon lit."
+        },
+        {
+          "en": "This morning, his bowl is still full.",
+          "fr": "Ce matin, sa gamelle est encore pleine."
+        },
+        {
+          "en": "I look in the kitchen and the garden.",
+          "fr": "Je regarde dans la cuisine et dans le jardin."
+        },
+        {
+          "en": "Then I ask my neighbour about him.",
+          "fr": "Puis je demande à mon voisin s'il l'a vu."
+        },
+        {
+          "en": "He sees a grey cat on the roof.",
+          "fr": "Il voit un chat gris sur le toit."
+        },
+        {
+          "en": "Is it my cat on the roof?",
+          "fr": "Est-ce mon chat sur le toit ?"
+        },
+        {
+          "en": "I run outside and call his name.",
+          "fr": "Je cours dehors et j'appelle son nom."
+        },
+        {
+          "en": "The cat looks down at me.",
+          "fr": "Le chat me regarde d'en haut."
+        },
+        {
+          "en": "He is afraid, so he cannot come down.",
+          "fr": "Il a peur, alors il ne peut pas descendre."
+        },
+        {
+          "en": "My dad brings a long ladder from the garage.",
+          "fr": "Mon père apporte une longue échelle du garage."
+        },
+        {
+          "en": "He climbs up slowly and takes the cat.",
+          "fr": "Il monte lentement et prend le chat."
+        },
+        {
+          "en": "The cat is warm and happy to see us.",
+          "fr": "Le chat est chaud et content de nous voir."
+        },
+        {
+          "en": "We go inside and give him some fish.",
+          "fr": "Nous rentrons et lui donnons du poisson."
+        },
+        {
+          "en": "Now he sleeps on my bed again.",
+          "fr": "Maintenant, il dort de nouveau sur mon lit."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "titre": "Au parc",
+      "piege": "« sandwiches » : après « ch », le pluriel prend « -es », et « bench » se termine par « -ch ».",
+      "phrases": [
+        {
+          "en": "On Sunday, we go to the park.",
+          "fr": "Le dimanche, nous allons au parc."
+        },
+        {
+          "en": "The park is big and very green.",
+          "fr": "Le parc est grand et très vert."
+        },
+        {
+          "en": "There are tall trees and many flowers.",
+          "fr": "Il y a de grands arbres et beaucoup de fleurs."
+        },
+        {
+          "en": "My little brother runs to the swings.",
+          "fr": "Mon petit frère court vers les balançoires."
+        },
+        {
+          "en": "I sit on a bench with Mum.",
+          "fr": "Je m'assois sur un banc avec maman."
+        },
+        {
+          "en": "She reads a book and drinks tea.",
+          "fr": "Elle lit un livre et boit du thé."
+        },
+        {
+          "en": "Near us, an old man feeds the birds.",
+          "fr": "Près de nous, un vieux monsieur nourrit les oiseaux."
+        },
+        {
+          "en": "The birds are brown, white and black.",
+          "fr": "Les oiseaux sont marron, blancs et noirs."
+        },
+        {
+          "en": "A little girl plays with a red ball.",
+          "fr": "Une petite fille joue avec un ballon rouge."
+        },
+        {
+          "en": "The ball goes into the water.",
+          "fr": "Le ballon tombe dans l'eau."
+        },
+        {
+          "en": "A kind boy gets it for her.",
+          "fr": "Un garçon gentil va le chercher pour elle."
+        },
+        {
+          "en": "She says thank you and smiles.",
+          "fr": "Elle dit merci et sourit."
+        },
+        {
+          "en": "At noon, we eat sandwiches on the grass.",
+          "fr": "À midi, nous mangeons des sandwichs sur l'herbe."
+        },
+        {
+          "en": "After lunch, we walk around the lake.",
+          "fr": "Après le déjeuner, nous marchons autour du lac."
+        },
+        {
+          "en": "The sun is warm, and everyone is happy.",
+          "fr": "Le soleil est chaud, et tout le monde est content."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "titre": "Mon meilleur ami",
+      "piege": "« friend » : « ie » (pas « ei ») puis « nd » ; le « ie » ne se prononce pas comme en français.",
+      "phrases": [
+        {
+          "en": "My best friend lives in the next street.",
+          "fr": "Mon meilleur ami habite dans la rue d'à côté."
+        },
+        {
+          "en": "He is eleven years old, like me.",
+          "fr": "Il a onze ans, comme moi."
+        },
+        {
+          "en": "He has short black hair and brown eyes.",
+          "fr": "Il a les cheveux courts et noirs et les yeux marron."
+        },
+        {
+          "en": "He is tall, and he wears glasses.",
+          "fr": "Il est grand, et il porte des lunettes."
+        },
+        {
+          "en": "He is very funny, and he laughs a lot.",
+          "fr": "Il est très drôle, et il rit beaucoup."
+        },
+        {
+          "en": "We go to the same school.",
+          "fr": "Nous allons à la même école."
+        },
+        {
+          "en": "In class, we sit at the same table.",
+          "fr": "En classe, nous sommes à la même table."
+        },
+        {
+          "en": "He is good at maths, but I am not.",
+          "fr": "Il est bon en maths, mais pas moi."
+        },
+        {
+          "en": "I am good at sport, so I help him.",
+          "fr": "Je suis bon en sport, alors je l'aide."
+        },
+        {
+          "en": "After school, we play games in his room.",
+          "fr": "Après l'école, nous jouons à des jeux dans sa chambre."
+        },
+        {
+          "en": "His mother makes us a snack.",
+          "fr": "Sa mère nous prépare un goûter."
+        },
+        {
+          "en": "On Saturday, we ride our bikes together.",
+          "fr": "Le samedi, nous faisons du vélo ensemble."
+        },
+        {
+          "en": "He never says bad things about other people.",
+          "fr": "Il ne dit jamais de mal des autres."
+        },
+        {
+          "en": "When I am sad, he listens to me.",
+          "fr": "Quand je suis triste, il m'écoute."
+        },
+        {
+          "en": "He is my best friend, and I am his.",
+          "fr": "Il est mon meilleur ami, et je suis le sien."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "titre": "Un gâteau pour la famille",
+      "piege": "« flour » se prononce comme « flower » (la fleur) : deux mots, un seul son.",
+      "phrases": [
+        {
+          "en": "Today, my sister and I make a cake.",
+          "fr": "Aujourd'hui, ma sœur et moi faisons un gâteau."
+        },
+        {
+          "en": "First, we wash our hands with soap.",
+          "fr": "D'abord, nous nous lavons les mains avec du savon."
+        },
+        {
+          "en": "Then we put flour in a big bowl.",
+          "fr": "Puis nous mettons de la farine dans un grand bol."
+        },
+        {
+          "en": "Mum gives us three eggs and some sugar.",
+          "fr": "Maman nous donne trois œufs et du sucre."
+        },
+        {
+          "en": "I break the eggs, but not very well.",
+          "fr": "Je casse les œufs, mais pas très bien."
+        },
+        {
+          "en": "A little piece of shell falls in.",
+          "fr": "Un petit morceau de coquille tombe dedans."
+        },
+        {
+          "en": "My sister laughs, and I take it out.",
+          "fr": "Ma sœur rit, et je l'enlève."
+        },
+        {
+          "en": "Next, we add milk and mix everything.",
+          "fr": "Ensuite, nous ajoutons du lait et mélangeons tout."
+        },
+        {
+          "en": "Dad turns on the oven.",
+          "fr": "Papa allume le four."
+        },
+        {
+          "en": "Dad puts the cake in the hot oven.",
+          "fr": "Papa met le gâteau dans le four chaud."
+        },
+        {
+          "en": "We wait for forty minutes.",
+          "fr": "Nous attendons quarante minutes."
+        },
+        {
+          "en": "The kitchen smells sweet and lovely.",
+          "fr": "La cuisine sent bon et le sucré."
+        },
+        {
+          "en": "At last, the cake is ready.",
+          "fr": "Enfin, le gâteau est prêt."
+        },
+        {
+          "en": "It is golden and very soft.",
+          "fr": "Il est doré et très moelleux."
+        },
+        {
+          "en": "We eat it with a cup of tea.",
+          "fr": "Nous le mangeons avec une tasse de thé."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "titre": "Un jour de neige",
+      "piege": "« scarves » : « scarf » devient « scarves » au pluriel (le « f » change en « v »).",
+      "phrases": [
+        {
+          "en": "This morning, I look out of the window.",
+          "fr": "Ce matin, je regarde par la fenêtre."
+        },
+        {
+          "en": "Everything is white, and snow falls slowly.",
+          "fr": "Tout est blanc, et la neige tombe doucement."
+        },
+        {
+          "en": "There is no school today.",
+          "fr": "Il n'y a pas d'école aujourd'hui."
+        },
+        {
+          "en": "I am so happy that I shout.",
+          "fr": "Je suis si content que je crie."
+        },
+        {
+          "en": "My brother and I put on our coats.",
+          "fr": "Mon frère et moi mettons nos manteaux."
+        },
+        {
+          "en": "We also wear hats, scarves and boots.",
+          "fr": "Nous portons aussi des bonnets, des écharpes et des bottes."
+        },
+        {
+          "en": "Outside, the air is cold and fresh.",
+          "fr": "Dehors, l'air est froid et frais."
+        },
+        {
+          "en": "The street is quiet because nobody drives.",
+          "fr": "La rue est calme parce que personne ne roule."
+        },
+        {
+          "en": "We make a big snowman in the garden.",
+          "fr": "Nous faisons un grand bonhomme de neige dans le jardin."
+        },
+        {
+          "en": "He has two stones for eyes.",
+          "fr": "Il a deux cailloux pour yeux."
+        },
+        {
+          "en": "A carrot is his long nose.",
+          "fr": "Une carotte est son long nez."
+        },
+        {
+          "en": "Our neighbour gives him an old hat.",
+          "fr": "Notre voisin lui donne un vieux chapeau."
+        },
+        {
+          "en": "Then we have a snowball fight.",
+          "fr": "Puis nous faisons une bataille de boules de neige."
+        },
+        {
+          "en": "Soon my hands are red and wet.",
+          "fr": "Bientôt, mes mains sont rouges et mouillées."
+        },
+        {
+          "en": "We go inside and drink hot chocolate.",
+          "fr": "Nous rentrons et buvons du chocolat chaud."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "titre": "À la bibliothèque",
+      "piege": "« library » : c'est la bibliothèque, pas la librairie ; écrire « -ary », pas « -airy ».",
+      "phrases": [
+        {
+          "en": "On Wednesday afternoon, I go to the library.",
+          "fr": "Le mercredi après-midi, je vais à la bibliothèque."
+        },
+        {
+          "en": "It is a big building near my school.",
+          "fr": "C'est un grand bâtiment près de mon école."
+        },
+        {
+          "en": "Inside, everything is quiet and clean.",
+          "fr": "À l'intérieur, tout est calme et propre."
+        },
+        {
+          "en": "There are many books on the shelves.",
+          "fr": "Il y a beaucoup de livres sur les étagères."
+        },
+        {
+          "en": "A kind woman works at the desk.",
+          "fr": "Une femme aimable travaille au comptoir."
+        },
+        {
+          "en": "She knows all the books very well.",
+          "fr": "Elle connaît très bien tous les livres."
+        },
+        {
+          "en": "Today I want a book about space.",
+          "fr": "Aujourd'hui, je veux un livre sur l'espace."
+        },
+        {
+          "en": "She shows me a shelf with big pictures.",
+          "fr": "Elle me montre une étagère avec de grandes images."
+        },
+        {
+          "en": "I take two books and find a table.",
+          "fr": "Je prends deux livres et je trouve une table."
+        },
+        {
+          "en": "A boy next to me reads a comic.",
+          "fr": "Un garçon à côté de moi lit une bande dessinée."
+        },
+        {
+          "en": "We must not speak loudly in the library.",
+          "fr": "Nous ne devons pas parler fort dans la bibliothèque."
+        },
+        {
+          "en": "I read about the moon and the sun.",
+          "fr": "Je lis des choses sur la lune et le soleil."
+        },
+        {
+          "en": "I learn that the sun is a star.",
+          "fr": "J'apprends que le soleil est une étoile."
+        },
+        {
+          "en": "Then I borrow the books for two weeks.",
+          "fr": "Puis j'emprunte les livres pour deux semaines."
+        },
+        {
+          "en": "I always return them on time.",
+          "fr": "Je les rends toujours à temps."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "titre": "Un dîner au restaurant",
+      "piege": "« delicious » : « -cious » se prononce « -chus » ; l'orthographe ne ressemble pas à « délicieux ».",
+      "phrases": [
+        {
+          "en": "On Friday evening, we go to a restaurant.",
+          "fr": "Vendredi soir, nous allons au restaurant."
+        },
+        {
+          "en": "It is small, and the waiter is friendly.",
+          "fr": "Il est petit, et le serveur est sympathique."
+        },
+        {
+          "en": "He gives us a table near the door.",
+          "fr": "Il nous donne une table près de la porte."
+        },
+        {
+          "en": "Dad asks for the menu, please.",
+          "fr": "Papa demande la carte, s'il vous plaît."
+        },
+        {
+          "en": "I want chicken and chips with a salad.",
+          "fr": "Je veux du poulet et des frites avec une salade."
+        },
+        {
+          "en": "My sister likes pasta with cheese.",
+          "fr": "Ma sœur aime les pâtes au fromage."
+        },
+        {
+          "en": "Mum has a bowl of soup.",
+          "fr": "Maman prend un bol de soupe."
+        },
+        {
+          "en": "The waiter writes everything on a small paper.",
+          "fr": "Le serveur note tout sur un petit papier."
+        },
+        {
+          "en": "We wait for about ten minutes.",
+          "fr": "Nous attendons environ dix minutes."
+        },
+        {
+          "en": "Then the food comes, and it smells great.",
+          "fr": "Puis le repas arrive, et il sent très bon."
+        },
+        {
+          "en": "My chicken is hot, and the chips are crispy.",
+          "fr": "Mon poulet est chaud, et les frites sont croustillantes."
+        },
+        {
+          "en": "My sister says her pasta is delicious.",
+          "fr": "Ma sœur dit que ses pâtes sont délicieuses."
+        },
+        {
+          "en": "For dessert, we share a big ice cream.",
+          "fr": "Comme dessert, nous partageons une grande glace."
+        },
+        {
+          "en": "Dad pays the bill and thanks the waiter.",
+          "fr": "Papa paie l'addition et remercie le serveur."
+        },
+        {
+          "en": "We leave the restaurant and walk home.",
+          "fr": "Nous quittons le restaurant et rentrons à pied."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "titre": "Chez grand-père à la ferme",
+      "piege": "« sheep » : même forme au singulier et au pluriel (« one sheep », « ten sheep »).",
+      "phrases": [
+        {
+          "en": "My grandpa has a farm near a small village.",
+          "fr": "Mon grand-père a une ferme près d'un petit village."
+        },
+        {
+          "en": "In summer, I stay there for two weeks.",
+          "fr": "En été, j'y reste deux semaines."
+        },
+        {
+          "en": "I get up early because the cows are hungry.",
+          "fr": "Je me lève tôt parce que les vaches ont faim."
+        },
+        {
+          "en": "Grandpa and I give them fresh grass.",
+          "fr": "Grand-père et moi leur donnons de l'herbe fraîche."
+        },
+        {
+          "en": "Then I look for eggs in the barn.",
+          "fr": "Puis je cherche des œufs dans la grange."
+        },
+        {
+          "en": "The hens are noisy, but I like them.",
+          "fr": "Les poules sont bruyantes, mais je les aime bien."
+        },
+        {
+          "en": "Sometimes I find six eggs in one nest.",
+          "fr": "Parfois, je trouve six œufs dans un seul nid."
+        },
+        {
+          "en": "At nine, we have breakfast with bread and jam.",
+          "fr": "À neuf heures, nous prenons le petit-déjeuner avec du pain et de la confiture."
+        },
+        {
+          "en": "After breakfast, Grandpa drives the big tractor.",
+          "fr": "Après le petit-déjeuner, grand-père conduit le gros tracteur."
+        },
+        {
+          "en": "I sit next to him and hold on.",
+          "fr": "Je m'assois à côté de lui et je m'accroche."
+        },
+        {
+          "en": "We stop at a field with ten sheep.",
+          "fr": "Nous nous arrêtons à un champ avec dix moutons."
+        },
+        {
+          "en": "One sheep is black, and the others are white.",
+          "fr": "Un mouton est noir, et les autres sont blancs."
+        },
+        {
+          "en": "In the afternoon, I help Grandpa in the garden.",
+          "fr": "L'après-midi, j'aide grand-père dans le jardin."
+        },
+        {
+          "en": "We pick beans, carrots and a few apples.",
+          "fr": "Nous cueillons des haricots, des carottes et quelques pommes."
+        },
+        {
+          "en": "In the evening, I am tired but very happy.",
+          "fr": "Le soir, je suis fatigué mais très heureux."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "titre": "Un week-end au camping",
+      "piege": "« sausages » : « au » se prononce « o », et le pluriel s'écrit « -es » (pas « sausiges »).",
+      "phrases": [
+        {
+          "en": "This weekend, we go camping near a lake.",
+          "fr": "Ce week-end, nous faisons du camping près d'un lac."
+        },
+        {
+          "en": "Dad puts up the big green tent.",
+          "fr": "Papa monte la grande tente verte."
+        },
+        {
+          "en": "I help him with the small ropes.",
+          "fr": "Je l'aide avec les petites cordes."
+        },
+        {
+          "en": "Mum makes a bed with warm blankets.",
+          "fr": "Maman fait un lit avec des couvertures chaudes."
+        },
+        {
+          "en": "My brother looks for wood for the fire.",
+          "fr": "Mon frère cherche du bois pour le feu."
+        },
+        {
+          "en": "The sky is blue, and the air is clean.",
+          "fr": "Le ciel est bleu, et l'air est pur."
+        },
+        {
+          "en": "We swim in the lake before lunch.",
+          "fr": "Nous nageons dans le lac avant le déjeuner."
+        },
+        {
+          "en": "The water is cold, but we love it.",
+          "fr": "L'eau est froide, mais nous l'adorons."
+        },
+        {
+          "en": "In the evening, we cook sausages on the fire.",
+          "fr": "Le soir, nous faisons cuire des saucisses sur le feu."
+        },
+        {
+          "en": "They are hot, and they taste really good.",
+          "fr": "Elles sont chaudes, et elles sont vraiment bonnes."
+        },
+        {
+          "en": "Then we sit around the fire and sing.",
+          "fr": "Puis nous nous asseyons autour du feu et chantons."
+        },
+        {
+          "en": "Above us, there are so many stars.",
+          "fr": "Au-dessus de nous, il y a tant d'étoiles."
+        },
+        {
+          "en": "I hear an owl in a tree.",
+          "fr": "J'entends une chouette dans un arbre."
+        },
+        {
+          "en": "At ten o'clock, we go into the tent.",
+          "fr": "À dix heures, nous entrons dans la tente."
+        },
+        {
+          "en": "I am tired, and I sleep very well.",
+          "fr": "Je suis fatigué, et je dors très bien."
+        }
+      ]
+    }
+  ]
+}

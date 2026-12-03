@@ -45,7 +45,7 @@ export const MAISON = themeAr(
 هَاتِفٌ | téléphone | n | A2 | hātif | هَوَاتِفُ | رَنَّ الْهَاتِفُ. | Le téléphone a sonné.
 صَحْنٌ | assiette | n | A1 | ṣaḥn | صُحُونٌ | غَسَلَ الْوَلَدُ الصُّحُونَ. | Le garçon a lavé les assiettes.
 مِنْشَفَةٌ | serviette de toilette | n | B1 | minshafa | مَنَاشِفُ | الْمِنْشَفَةُ نَظِيفَةٌ. | La serviette est propre.
-صَابُونٌ | savon | n | A2 | ṣābūn | - | أَغْسِلُ يَدِي بِالصَّابُونِ. | Je me lave la main avec du savon.
+صَابُونٌ | savon | n | A2 | ṣābūn | - | أَغْسِلُ يَدَيَّ بِالصَّابُونِ. | Je me lave les mains avec du savon.
 سَكَنَ | habiter | v | A2 | sakana | يَسْكُنُ · سُكْنَى | نَسْكُنُ فِي بَيْتٍ قَرِيبٍ مِنَ الْبَحْرِ. | Nous habitons dans une maison proche de la mer.
 كَنَسَ | balayer | v | B1 | kanasa | يَكْنُسُ · كَنْسٌ | كَنَسَتْ أُمِّي الْغُرْفَةَ. | Ma mère a balayé la pièce.
 نَظَّفَ | nettoyer | v | A2 | naẓẓafa | يُنَظِّفُ · تَنْظِيفٌ | نَظَّفْتُ الْمَطْبَخَ الْيَوْمَ. | J'ai nettoyé la cuisine aujourd'hui.

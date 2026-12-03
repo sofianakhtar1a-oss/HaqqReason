@@ -1,0 +1,368 @@
+{
+  "id": "tx-a1-au-marche",
+  "niveau": "A1",
+  "titre": "فِي السُّوقِ",
+  "titreFr": "Au marché",
+  "phrases": [
+    {
+      "ar": "أَذْهَبُ إِلَى السُّوقِ مَعَ أُمِّي.",
+      "fr": "Je vais au marché avec ma mère.",
+      "mots": [
+        {
+          "ar": "أَذْهَبُ",
+          "fr": "je vais",
+          "role": "verbe",
+          "racine": "ذهب",
+          "note": "présent : أَـ « je »"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "vers, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition ; elle gouverne le génitif"
+        },
+        {
+          "ar": "السُّوقِ",
+          "fr": "le marché",
+          "role": "majrour",
+          "racine": "سوق",
+          "note": "الْ devant س (solaire : chadda) ; génitif ـِ"
+        },
+        {
+          "ar": "مَعَ",
+          "fr": "avec",
+          "role": "zarf",
+          "racine": "معع",
+          "note": "« avec » + génitif"
+        },
+        {
+          "ar": "أُمِّي",
+          "fr": "ma mère",
+          "role": "moudaf-ilayh",
+          "racine": "أمم",
+          "note": "أُمٌّ + ـِي ; génitif caché"
+        }
+      ],
+      "remarque": "Après إِلَى comme après مَعَ, le nom est au génitif : السُّوقِ (kasra), أُمِّي (cas caché par ـِي)."
+    },
+    {
+      "ar": "فِي السُّوقِ خُبْزٌ وَفَاكِهَةٌ وَلَحْمٌ.",
+      "fr": "Au marché, il y a du pain, des fruits et de la viande.",
+      "mots": [
+        {
+          "ar": "فِي",
+          "fr": "dans, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de lieu"
+        },
+        {
+          "ar": "السُّوقِ",
+          "fr": "le marché",
+          "role": "majrour",
+          "racine": "سوق",
+          "note": "génitif ـِ"
+        },
+        {
+          "ar": "خُبْزٌ",
+          "fr": "du pain",
+          "role": "mubtada",
+          "racine": "خبز",
+          "note": "indéfini ; nominatif ـٌ"
+        },
+        {
+          "ar": "وَفَاكِهَةٌ",
+          "fr": "et des fruits",
+          "role": "mubtada",
+          "racine": "فكه",
+          "note": "وَ + فَاكِهَةٌ (fruit) ; nominatif ـٌ"
+        },
+        {
+          "ar": "وَلَحْمٌ",
+          "fr": "et de la viande",
+          "role": "mubtada",
+          "racine": "لحم",
+          "note": "وَ + لَحْمٌ ; nominatif ـٌ"
+        }
+      ],
+      "remarque": "Le lieu vient avant les choses : le groupe فِي السُّوقِ est le prédicat, et les noms indéfinis qui suivent sont les sujets."
+    },
+    {
+      "ar": "التُّفَّاحُ أَحْمَرُ وَلَذِيذٌ.",
+      "fr": "Les pommes sont rouges et délicieuses.",
+      "mots": [
+        {
+          "ar": "التُّفَّاحُ",
+          "fr": "les pommes",
+          "role": "mubtada",
+          "racine": "تفح",
+          "note": "nom collectif, accordé au masculin ; الْ devant ت (solaire : chadda)"
+        },
+        {
+          "ar": "أَحْمَرُ",
+          "fr": "rouge",
+          "role": "khabar",
+          "racine": "حمر",
+          "note": "schème أَفْعَلُ (couleur) ; diptote : ـُ sans tanwīn"
+        },
+        {
+          "ar": "وَلَذِيذٌ",
+          "fr": "et délicieux",
+          "role": "khabar",
+          "racine": "لذذ",
+          "note": "وَ + adjectif ; nominatif ـٌ"
+        }
+      ],
+      "remarque": "أَحْمَرُ est un « diptote » : il ne prend jamais de tanwīn, seulement la damma ـُ au nominatif."
+    },
+    {
+      "ar": "هَذِهِ الْبُرْتُقَالَةُ حُلْوَةٌ.",
+      "fr": "Cette orange est sucrée.",
+      "mots": [
+        {
+          "ar": "هَذِهِ",
+          "fr": "cette",
+          "role": "ism-ishara",
+          "racine": "",
+          "note": "démonstratif féminin singulier ; invariable"
+        },
+        {
+          "ar": "الْبُرْتُقَالَةُ",
+          "fr": "l'orange",
+          "role": "na3t",
+          "racine": "",
+          "note": "nom suivant le démonstratif, avec الْ ; nominatif ـُ (mot emprunté, sans racine utile)"
+        },
+        {
+          "ar": "حُلْوَةٌ",
+          "fr": "sucrée",
+          "role": "khabar",
+          "racine": "حلو",
+          "note": "féminin ; nominatif ـٌ"
+        }
+      ],
+      "remarque": "هَذِهِ (« cette ») désigne un nom féminin ; le nom qui suit prend الْ, et le prédicat حُلْوَةٌ reste féminin."
+    },
+    {
+      "ar": "كَمْ ثَمَنُ الْخُبْزِ؟",
+      "fr": "Combien coûte le pain ?",
+      "mots": [
+        {
+          "ar": "كَمْ",
+          "fr": "combien",
+          "role": "khabar",
+          "racine": "",
+          "note": "mot interrogatif, placé en tête"
+        },
+        {
+          "ar": "ثَمَنُ",
+          "fr": "le prix de",
+          "role": "mubtada",
+          "racine": "ثمن",
+          "note": "premier terme de l'annexion ; nominatif ـُ, sans الْ"
+        },
+        {
+          "ar": "الْخُبْزِ",
+          "fr": "du pain",
+          "role": "moudaf-ilayh",
+          "racine": "خبز",
+          "note": "second terme ; génitif ـِ"
+        }
+      ],
+      "remarque": "كَمْ ثَمَنُ… ? est la façon courante de demander le prix : « combien le prix de… ? ». الْخُبْزِ complète ثَمَنُ (annexion), donc au génitif."
+    },
+    {
+      "ar": "قَالَ الْبَائِعُ: ثَمَنُهُ دِينَارٌ وَاحِدٌ.",
+      "fr": "Le vendeur a dit : son prix est un dinar.",
+      "mots": [
+        {
+          "ar": "قَالَ",
+          "fr": "il a dit",
+          "role": "verbe",
+          "racine": "قول",
+          "note": "passé 3e personne masculin singulier"
+        },
+        {
+          "ar": "الْبَائِعُ",
+          "fr": "le vendeur",
+          "role": "fa3il",
+          "racine": "بيع",
+          "note": "nom d'agent (« celui qui vend ») ; nominatif ـُ"
+        },
+        {
+          "ar": "ثَمَنُهُ",
+          "fr": "son prix",
+          "role": "mubtada",
+          "racine": "ثمن",
+          "note": "ثَمَنٌ + ـهُ (son) ; nominatif ـُ"
+        },
+        {
+          "ar": "دِينَارٌ",
+          "fr": "un dinar",
+          "role": "khabar",
+          "racine": "",
+          "note": "monnaie (mot emprunté, sans racine utile) ; nominatif ـٌ"
+        },
+        {
+          "ar": "وَاحِدٌ",
+          "fr": "un",
+          "role": "na3t",
+          "racine": "وحد",
+          "note": "nombre qui suit le nom et s'accorde avec lui (ـٌ)"
+        }
+      ],
+      "remarque": "Après قَالَ et les deux points, on rapporte les paroles telles quelles. ـهُ (« son ») renvoie au pain."
+    },
+    {
+      "ar": "أَشْتَرِي تُفَّاحًا وَبُرْتُقَالًا.",
+      "fr": "J'achète des pommes et des oranges.",
+      "mots": [
+        {
+          "ar": "أَشْتَرِي",
+          "fr": "j'achète",
+          "role": "verbe",
+          "racine": "شري",
+          "note": "présent de la forme VIII (اِفْتَعَلَ) ; أَـ « je »"
+        },
+        {
+          "ar": "تُفَّاحًا",
+          "fr": "des pommes",
+          "role": "maf3oul",
+          "racine": "تفح",
+          "note": "indéfini ; tanwīn ـًا = accusatif"
+        },
+        {
+          "ar": "وَبُرْتُقَالًا",
+          "fr": "et des oranges",
+          "role": "maf3oul",
+          "racine": "",
+          "note": "وَ + mot emprunté ; même cas (ـًا)"
+        }
+      ],
+      "remarque": "Deux noms indéfinis à l'accusatif : le tanwīn ـًا est écrit sur la lettre avant l'alif."
+    },
+    {
+      "ar": "أُمِّي تَدْفَعُ الثَّمَنَ لِلْبَائِعِ.",
+      "fr": "Ma mère paie le prix au vendeur.",
+      "mots": [
+        {
+          "ar": "أُمِّي",
+          "fr": "ma mère",
+          "role": "mubtada",
+          "racine": "أمم",
+          "note": "sujet en tête ; cas caché par ـِي"
+        },
+        {
+          "ar": "تَدْفَعُ",
+          "fr": "elle paie",
+          "role": "verbe",
+          "racine": "دفع",
+          "note": "présent : تَـ « elle »"
+        },
+        {
+          "ar": "الثَّمَنَ",
+          "fr": "le prix",
+          "role": "maf3oul",
+          "racine": "ثمن",
+          "note": "الْ devant ث (solaire : chadda) ; accusatif ـَ"
+        },
+        {
+          "ar": "لِلْبَائِعِ",
+          "fr": "au vendeur",
+          "role": "majrour",
+          "racine": "بيع",
+          "note": "لِـ « à » + الْبَائِعِ ; génitif ـِ"
+        }
+      ],
+      "remarque": "لِلْبَائِعِ vient de لِـ « à » + الْبَائِعِ : le lâm de الْ reste écrit. Le nom prend le génitif."
+    },
+    {
+      "ar": "نَرْجِعُ إِلَى الْبَيْتِ فَرِحِينَ.",
+      "fr": "Nous rentrons à la maison, contents.",
+      "mots": [
+        {
+          "ar": "نَرْجِعُ",
+          "fr": "nous rentrons",
+          "role": "verbe",
+          "racine": "رجع",
+          "note": "présent : نَـ « nous »"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "vers, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْبَيْتِ",
+          "fr": "la maison",
+          "role": "majrour",
+          "racine": "بيت",
+          "note": "génitif ـِ"
+        },
+        {
+          "ar": "فَرِحِينَ",
+          "fr": "contents",
+          "role": "hal",
+          "racine": "فرح",
+          "note": "pluriel masculin sain, accusatif/génitif en ـِينَ"
+        }
+      ],
+      "remarque": "فَرِحِينَ décrit l'état dans lequel nous rentrons : c'est un pluriel masculin à l'accusatif, qui se termine par ـِينَ."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Avec qui le narrateur va-t-il au marché ?",
+      "o": [
+        "Avec sa mère",
+        "Avec son père",
+        "Avec son frère"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "مَعَ أُمِّي : avec ma mère."
+    },
+    {
+      "q": "Qu'y a-t-il au marché ?",
+      "o": [
+        "Du pain, des fruits et de la viande",
+        "Des livres et des stylos",
+        "Des voitures"
+      ],
+      "i": "Relis la deuxième phrase.",
+      "e": "خُبْزٌ وَفَاكِهَةٌ وَلَحْمٌ : du pain, des fruits et de la viande."
+    },
+    {
+      "q": "Quel est le prix du pain ?",
+      "o": [
+        "Un dinar",
+        "Deux dinars",
+        "Dix dinars"
+      ],
+      "i": "Cherche ce que dit le vendeur.",
+      "e": "ثَمَنُهُ دِينَارٌ وَاحِدٌ : son prix est un dinar."
+    },
+    {
+      "q": "Qu'achète le narrateur ?",
+      "o": [
+        "Des pommes et des oranges",
+        "Du pain et du lait",
+        "De la viande"
+      ],
+      "i": "Relis la septième phrase.",
+      "e": "أَشْتَرِي تُفَّاحًا وَبُرْتُقَالًا : j'achète des pommes et des oranges."
+    },
+    {
+      "q": "Comment rentrent-ils ?",
+      "o": [
+        "Contents",
+        "Fatigués",
+        "Tristes"
+      ],
+      "i": "Relis la dernière phrase.",
+      "e": "فَرِحِينَ veut dire « contents »."
+    }
+  ]
+}

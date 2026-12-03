@@ -1,0 +1,36 @@
+/* Généré par scripts/langues/arabe/comprendre/construire.mts : ne pas modifier à la main. */
+import type { TexteExplique } from "../types";
+
+/** Chaque texte se charge à la demande (le parcours reste léger). */
+export const TEXTES: Record<string, () => Promise<TexteExplique>> = {
+  "tx-a1-au-marche": () => import("./tx-a1-au-marche.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-a1-ma-famille": () => import("./tx-a1-ma-famille.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-a1-ma-journee": () => import("./tx-a1-ma-journee.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-a1-mon-ecole": () => import("./tx-a1-mon-ecole.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-a1-notre-maison": () => import("./tx-a1-notre-maison.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-a2-chez-le-medecin": () => import("./tx-a2-chez-le-medecin.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-a2-la-fete-de-l-aid": () => import("./tx-a2-la-fete-de-l-aid.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-a2-le-week-end-a-la-campagne": () => import("./tx-a2-le-week-end-a-la-campagne.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-a2-un-voyage-en-train": () => import("./tx-a2-un-voyage-en-train.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-a2-une-lettre-a-un-ami": () => import("./tx-a2-une-lettre-a-un-ami.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-b1-histoire-d-une-ville": () => import("./tx-b1-histoire-d-une-ville.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-b1-la-protection-de-l-eau": () => import("./tx-b1-la-protection-de-l-eau.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-b1-les-sports-au-college": () => import("./tx-b1-les-sports-au-college.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-b1-un-metier-d-autrefois": () => import("./tx-b1-un-metier-d-autrefois.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-b1-un-savant-musulman": () => import("./tx-b1-un-savant-musulman.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-b2-l-energie-solaire": () => import("./tx-b2-l-energie-solaire.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-b2-la-maison-de-la-sagesse": () => import("./tx-b2-la-maison-de-la-sagesse.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-b2-le-desert-et-ses-secrets": () => import("./tx-b2-le-desert-et-ses-secrets.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-b2-le-sommeil-et-la-sante": () => import("./tx-b2-le-sommeil-et-la-sante.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-b2-une-lettre-de-candidature": () => import("./tx-b2-une-lettre-de-candidature.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-c1-l-ethique-du-savant": () => import("./tx-c1-l-ethique-du-savant.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-c1-la-langue-arabe-et-ses-racines": () => import("./tx-c1-la-langue-arabe-et-ses-racines.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-c1-la-lecture-nourriture-de-l-esprit": () => import("./tx-c1-la-lecture-nourriture-de-l-esprit.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-c1-la-traduction-dans-l-histoire": () => import("./tx-c1-la-traduction-dans-l-histoire.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-c1-la-ville-et-la-memoire": () => import("./tx-c1-la-ville-et-la-memoire.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-c2-la-nuit-dans-le-desert": () => import("./tx-c2-la-nuit-dans-le-desert.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-c2-un-portrait-litteraire": () => import("./tx-c2-un-portrait-litteraire.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-c2-une-maxime-commentee": () => import("./tx-c2-une-maxime-commentee.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-c2-une-page-de-voyage": () => import("./tx-c2-une-page-de-voyage.json").then((m) => m.default as unknown as TexteExplique),
+  "tx-c2-une-reflexion-sur-le-temps": () => import("./tx-c2-une-reflexion-sur-le-temps.json").then((m) => m.default as unknown as TexteExplique),
+};

@@ -1,0 +1,500 @@
+501 | اِنْتَقَلَ | se déplacer, déménager, passer à | v | 
+502 | اِجْتَمَعَ | se réunir | v | ar:famille:ijtamaa
+503 | اِخْتَارَ | choisir | v | ar:voyage:ikhtara
+504 | اِسْتَقْبَلَ | accueillir, recevoir | v | ar:verbes-plus:istaqbala
+505 | أَجْرَى | effectuer, mener (une opération) | v | 
+506 | أَخْبَرَ | informer, annoncer à | v | ar:verbes-plus:akhbara
+507 | أَسْرَعَ | se dépêcher, accélérer | v | 
+508 | أَصْلَحَ | réparer, réformer | v | 
+509 | أَظْهَرَ | montrer, faire apparaître | v | 
+510 | أَعَادَ | rendre, refaire, répéter | v | 
+511 | أَقَامَ | établir, résider, dresser | v | ar:verbes-plus:aqama
+512 | أَكْمَلَ | achever, compléter | v | 
+513 | أَمْسَكَ | tenir, attraper | v | 
+514 | أَنْهَى | terminer, achever | v | 
+515 | أَوْقَفَ | arrêter, stopper | v | 
+516 | بَنَى | construire | v | 
+517 | تَابَعَ | suivre, continuer | v | 
+518 | تَرْجَمَ | traduire | v | 
+519 | تَمَنَّى | souhaiter, désirer | v | 
+520 | جَرَّبَ | essayer, tester | v | ar:vetements:jarraba
+521 | جَمَعَ | rassembler, additionner | v | ar:nombres:jamaa
+522 | حَافَظَ | préserver, garder | v | 
+523 | حَكَمَ | gouverner, juger | v | 
+524 | حَلَّ | résoudre, descendre, arriver | v | 
+525 | حَوَّلَ | transformer, convertir | v | 
+526 | خَسِرَ | perdre | v | ar:loisirs:khasira
+527 | خَلَقَ | créer | v | ar:coran:khalaqa
+528 | خَدَمَ | servir | v | 
+529 | دَعَا | appeler, invoquer, inviter | v | ar:religion:daa
+530 | دَعَمَ | soutenir, appuyer | v | 
+531 | رَبِحَ | gagner (un profit) | v | 
+532 | رَتَّبَ | ranger, organiser | v | 
+533 | رَفَضَ | refuser | v | 
+534 | رَفَعَ | lever, élever | v | 
+535 | زَادَ | augmenter, ajouter | v | 
+536 | سَارَ | marcher, avancer | v | ar:ville:sara
+537 | سَاهَمَ | contribuer | v | 
+538 | سَبَقَ | devancer, précéder | v | 
+539 | سَلَّمَ | saluer, remettre | v | ar:fetes:sallama
+540 | شَكَرَ | remercier | v | ar:emotions:shakara
+541 | صَنَعَ | fabriquer, faire | v | 
+542 | صَلَّى | prier | v | ar:religion:salla
+543 | صَامَ | jeûner | v | ar:religion:sama
+544 | ضَاعَ | se perdre | v | 
+545 | طَبَخَ | cuisiner, faire cuire | v | ar:manger-boire:tabakha
+546 | ظَهَرَ | apparaître | v | 
+547 | عَبَرَ | traverser | v | ar:ville:abara
+548 | عَبَّرَ | exprimer | v | 
+549 | عَقَدَ | conclure, tenir (une réunion), nouer | v | 
+550 | غَسَلَ | laver | v | ar:maison:ghasala
+551 | فَازَ | gagner, remporter | v | ar:loisirs:faza
+552 | فَشِلَ | échouer | v | 
+553 | فَضَّلَ | préférer | v | 
+554 | قَبِلَ | accepter | v | 
+555 | قَطَعَ | couper, parcourir | v | 
+556 | كَبُرَ | grandir, devenir grand | v | 
+557 | كَرِهَ | détester, haïr | v | ar:emotions:kariha
+558 | كَسَرَ | casser, briser | v | 
+559 | لَبِسَ | porter (un vêtement), s'habiller | v | ar:vetements:labisa
+560 | مَلَكَ | posséder | v | 
+561 | مَنَعَ | empêcher, interdire | v | 
+562 | نَشَرَ | publier, diffuser | v | ar:medias:nashara
+563 | نَظَّمَ | organiser | v | 
+564 | نَقَلَ | transporter, transmettre | v | 
+565 | هَاجَمَ | attaquer | v | 
+566 | هَرَبَ | s'enfuir | v | 
+567 | وَافَقَ | être d'accord, approuver | v | 
+568 | وَعَدَ | promettre | v | ar:verbes:waada
+569 | وَقَعَ | tomber, se produire, être situé | v | ar:geographie:waqaa
+570 | وَلَدَ | enfanter, engendrer | v | 
+571 | وُلِدَ | naître | v | ar:presentation:wulida
+572 | نَجَا | se sauver, échapper | v | 
+573 | جَدٌّ | grand-père | n | ar:famille:jadd
+574 | جَدَّةٌ | grand-mère | n | ar:famille:jadda
+575 | عَمٌّ | oncle paternel | n | ar:famille:amm
+576 | خَالٌ | oncle maternel | n | ar:famille:khal
+577 | جَارٌ | voisin | n | ar:fetes:jar
+578 | ضَيْفٌ | invité, hôte | n | ar:voyage:dayf
+579 | عَامِلٌ | ouvrier, travailleur | n | ar:travail:amil
+580 | مُوَظَّفٌ | employé, fonctionnaire | n | ar:travail:muwazzaf
+581 | تَاجِرٌ | commerçant | n | ar:achats:tajir
+582 | فَلَّاحٌ | paysan, agriculteur | n | ar:travail:fallah
+583 | كَاتِبٌ | écrivain, scribe | n | 
+584 | شَاعِرٌ | poète | n | 
+585 | مُهَنْدِسٌ | ingénieur | n | ar:travail:muhandis
+586 | مُحَامٍ | avocat | n | 
+587 | قَاضٍ | juge | n | 
+588 | جُنْدِيٌّ | soldat | n | 
+589 | مَلِكٌ | roi | n | ar:histoire:malik
+590 | أَمِيرٌ | prince, émir | n | 
+591 | وَزِيرٌ | ministre | n | ar:societe:wazir
+592 | سُلْطَانٌ | sultan, pouvoir | n | 
+593 | زَمِيلٌ | collègue, camarade | n | ar:travail:zamil
+594 | عَدُوٌّ | ennemi | n | 
+595 | رَاكِبٌ | passager, cavalier | n | 
+596 | سَائِقٌ | conducteur, chauffeur | n | ar:ville:saiq
+597 | مَطْعَمٌ | restaurant | n | ar:ville:matam
+598 | فُنْدُقٌ | hôtel | n | ar:voyage:funduq
+599 | مَكْتَبٌ | bureau | n | ar:maison:maktab
+600 | مَكْتَبَةٌ | bibliothèque, librairie | n | ar:ville:maktaba
+601 | مَحَطَّةٌ | station, gare | n | ar:ville:mahatta
+602 | مَطَارٌ | aéroport | n | ar:voyage:matar
+603 | قِطَارٌ | train | n | ar:ville:qitar
+604 | طَائِرَةٌ | avion | n | ar:voyage:taira
+605 | سَفِينَةٌ | navire, bateau | n | 
+606 | سَفَرٌ | voyage | n | ar:voyage:safar
+607 | رِحْلَةٌ | voyage, excursion, vol | n | ar:voyage:rihla
+608 | حَقِيبَةٌ | sac, valise | n | ar:vetements:haqiba
+609 | مِفْتَاحٌ | clé | n | ar:maison:miftah
+610 | نَافِذَةٌ | fenêtre | n | ar:maison:nafidha
+611 | سَقْفٌ | toit, plafond | n | ar:maison:saqf
+612 | جِدَارٌ | mur | n | ar:maison:jidar
+613 | حَدِيقَةٌ | jardin | n | ar:maison:hadiqa
+614 | مَطْبَخٌ | cuisine | n | ar:maison:matbakh
+615 | سَرِيرٌ | lit | n | ar:maison:sarir
+616 | كُرْسِيٌّ | chaise | n | ar:maison:kursi
+617 | طَاوِلَةٌ | table | n | ar:maison:tawila
+618 | كَأْسٌ | verre, coupe | n | 
+619 | فَاكِهَةٌ | fruit | n | ar:manger-boire:fakiha
+620 | قَهْوَةٌ | café | n | ar:manger-boire:qahwa
+621 | شَايٌ | thé | n | ar:manger-boire:shay
+622 | ثَوْبٌ | vêtement, robe | n | ar:vetements:thawb
+623 | مَسْأَلَةٌ | question, affaire, problème | n | ar:pensee:masala
+624 | قَضِيَّةٌ | cause, affaire, question | n | 
+625 | مَوْقِفٌ | position, attitude, arrêt | n | ar:ville:mawqif
+626 | مَوْقِعٌ | emplacement, site | n | ar:medias:mawqi
+627 | مَرْحَلَةٌ | étape, phase | n | 
+628 | مُسْتَوًى | niveau | n | 
+629 | مَجَالٌ | domaine, champ | n | 
+630 | مَصْلَحَةٌ | intérêt, service | n | 
+631 | مَسْؤُولٌ | responsable | n | ar:societe:masul
+632 | مَسْؤُولِيَّةٌ | responsabilité | n | ar:pensee:masuliyya
+633 | مَجْمُوعَةٌ | groupe, ensemble | n | 
+634 | مَشْرُوعٌ | projet | n | ar:travail:mashru
+635 | بَرْنَامَجٌ | programme | n | ar:medias:barnamaj
+636 | خُطَّةٌ | plan | n | 
+637 | قَرَارٌ | décision, résolution | n | ar:societe:qarar
+638 | اِتِّفَاقٌ | accord | n | ar:societe:ittifaq
+639 | اِجْتِمَاعٌ | réunion, sociologie | n | ar:travail:ijtima
+640 | مُؤْتَمَرٌ | conférence, congrès | n | 
+641 | لَجْنَةٌ | commission, comité | n | 
+642 | مُنَظَّمَةٌ | organisation | n | 
+643 | مُؤَسَّسَةٌ | institution, établissement | n | 
+644 | نِظَامٌ | système, ordre, régime | n | ar:societe:nizam
+645 | إِدَارَةٌ | administration, direction | n | 
+646 | وِزَارَةٌ | ministère | n | 
+647 | مَنْصِبٌ | poste, fonction | n | 
+648 | اِنْتِخَابَاتٌ | élections | n | 
+649 | حِزْبٌ | parti | n | ar:societe:hizb
+650 | سُلْطَةٌ | pouvoir, autorité | n | ar:societe:sulta
+651 | هُجُومٌ | attaque | n | 
+652 | دِفَاعٌ | défense | n | 
+653 | سِلَاحٌ | arme | n | 
+654 | خَطَرٌ | danger | n | 
+655 | أَزْمَةٌ | crise | n | ar:economie:azma
+656 | حَلٌّ | solution | n | 
+657 | دَوْرٌ | rôle, tour | n | 
+658 | أَثَرٌ | trace, effet | n | ar:histoire:athar
+659 | تَأْثِيرٌ | influence, effet | n | 
+660 | عَلَاقَةٌ | relation, lien | n | 
+661 | تَعَاوُنٌ | coopération | n | 
+662 | تَطَوُّرٌ | développement, évolution | n | ar:sciences:tatawwur
+663 | تَنْمِيَةٌ | développement (économique) | n | ar:economie:tanmiya
+664 | تَعْلِيمٌ | enseignement, éducation | n | 
+665 | تَرْبِيَةٌ | éducation, pédagogie | n | 
+666 | تَجْرِبَةٌ | expérience, essai | n | ar:sciences:tajriba
+667 | بَحْثٌ | recherche | n | ar:ecole:bahth
+668 | دِرَاسَةٌ | étude | n | 
+669 | مَعْلُومَةٌ | information | n | 
+670 | مَعْرِفَةٌ | connaissance | n | ar:sciences:marifa
+671 | فَهْمٌ | compréhension | n | 
+672 | رَأْيٌ | avis, opinion | n | ar:pensee:ray
+673 | نَظَرِيَّةٌ | théorie | n | ar:sciences:nazariyya
+674 | فِكْرٌ | pensée | n | ar:pensee:fikr
+675 | عَقْلٌ | raison, esprit | n | ar:pensee:aql
+676 | شَخْصٌ | personne, individu | n | 
+677 | شَخْصِيَّةٌ | personnalité, personnage | n | 
+678 | أُسْرَةٌ | famille, foyer | n | ar:famille:usra
+679 | جِيلٌ | génération | n | ar:famille:jil
+680 | عُمْرٌ | âge, vie | n | ar:presentation:umr
+681 | فَتْرَةٌ | période | n | 
+682 | لَحْظَةٌ | instant | n | 
+683 | دَقِيقَةٌ | minute | n | ar:temps:daqiqa
+684 | ثَانِيَةٌ | seconde | n | ar:temps:thaniya
+685 | صَيْفٌ | été | n | ar:temps:sayf
+686 | شِتَاءٌ | hiver | n | ar:temps:shita
+687 | رَبِيعٌ | printemps | n | ar:temps:rabi
+688 | خَرِيفٌ | automne | n | ar:temps:kharif
+689 | مَسَاءٌ | soir | n | ar:temps:masa
+690 | لَيْلَةٌ | nuit, soirée | n | 
+691 | عِيدٌ | fête | n | ar:fetes:id
+692 | عَرَبِيٌّ | arabe | adj | ar:presentation:arabi
+693 | إِسْلَامِيٌّ | islamique | adj | 
+694 | دُوَلِيٌّ | international | adj | 
+695 | عَالَمِيٌّ | mondial | adj | 
+696 | وَطَنِيٌّ | national, patriotique | adj | 
+697 | سِيَاسِيٌّ | politique | adj | 
+698 | اِقْتِصَادِيٌّ | économique | adj | 
+699 | اِجْتِمَاعِيٌّ | social | adj | 
+700 | ثَقَافِيٌّ | culturel | adj | 
+701 | عِلْمِيٌّ | scientifique | adj | ar:sciences:ilmi
+702 | تَارِيخِيٌّ | historique | adj | 
+703 | دِينِيٌّ | religieux | adj | 
+704 | رَسْمِيٌّ | officiel | adj | 
+705 | شَخْصِيٌّ | personnel | adj | 
+706 | عَسْكَرِيٌّ | militaire | adj | 
+707 | أَمْنِيٌّ | sécuritaire | adj | 
+708 | مَحَلِّيٌّ | local | adj | 
+709 | خَارِجِيٌّ | extérieur, externe | adj | 
+710 | دَاخِلِيٌّ | intérieur, interne | adj | 
+711 | طَبِيعِيٌّ | naturel, normal | adj | 
+712 | حَقِيقِيٌّ | réel, véritable | adj | 
+713 | أَسَاسِيٌّ | fondamental, essentiel | adj | 
+714 | رَئِيسِيٌّ | principal | adj | 
+715 | مُعَيَّنٌ | déterminé, précis, nommé | adj | 
+716 | مُتَعَدِّدٌ | multiple, nombreux | adj | 
+717 | مُتَوَسِّطٌ | moyen, intermédiaire | adj | 
+718 | مُسْتَقِلٌّ | indépendant | adj | 
+719 | مُنَاسِبٌ | convenable, approprié | adj | 
+720 | مَشْهُورٌ | célèbre | adj | 
+721 | مَعْرُوفٌ | connu | adj | 
+722 | مَطْلُوبٌ | demandé, requis | adj | 
+723 | مَقْبُولٌ | acceptable, accepté | adj | 
+724 | أَقْدَمَ | oser, s'engager (à) | v | 
+725 | اِتَّفَقَ | s'entendre, convenir | v | 
+726 | اِتَّخَذَ | prendre (une décision), adopter | v | 
+727 | اِجْتَازَ | franchir, réussir (un examen) | v | 
+728 | اِحْتَرَمَ | respecter | v | 
+729 | اِحْتَفَلَ | célébrer, fêter | v | 
+730 | اِخْتَلَفَ | différer, être en désaccord | v | 
+731 | اِدَّعَى | prétendre, affirmer | v | 
+732 | اِرْتَفَعَ | s'élever, augmenter | v | ar:economie:irtafaa
+733 | اِسْتَمَعَ | écouter | v | ar:verbes-plus:istamaa
+734 | اِسْتَقَرَّ | s'installer, se stabiliser | v | 
+735 | اِعْتَمَدَ | se baser sur, dépendre de | v | 
+736 | اِعْتَقَدَ | croire, penser | v | ar:pensee:itaqada
+737 | اِقْتَرَبَ | s'approcher | v | 
+738 | اِكْتَشَفَ | découvrir | v | 
+739 | اِنْتَصَرَ | vaincre, triompher | v | 
+740 | اِنْتَخَبَ | élire | v | 
+741 | اِنْتَشَرَ | se répandre | v | ar:histoire:intashara
+742 | اِنْطَلَقَ | partir, démarrer | v | 
+743 | اِنْفَجَرَ | exploser | v | 
+744 | تَأَخَّرَ | être en retard, tarder | v | ar:voyage:taakhkhara
+745 | تَحَرَّكَ | bouger, se mettre en mouvement | v | 
+746 | تَحَقَّقَ | se réaliser, s'accomplir | v | ≠
+747 | تَدَرَّبَ | s'entraîner | v | 
+748 | تَزَوَّجَ | se marier | v | ar:famille:tazawwaja
+749 | تَطَوَّرَ | se développer, évoluer | v | 
+750 | تَعَاوَنَ | coopérer | v | ar:verbes-plus:taawana
+751 | تَعَرَّفَ | faire la connaissance de, reconnaître | v | ar:presentation:taarrafa
+752 | تَعَلَّقَ | dépendre de, être lié à | v | 
+753 | تَقَدَّمَ | avancer, progresser | v | ar:verbes-plus:taqaddama
+754 | تَنَاوَلَ | prendre (un repas), traiter de | v | 
+755 | تَوَقَّفَ | s'arrêter | v | 
+756 | ثَبَتَ | être établi, rester ferme | v | 
+757 | جَاهَدَ | lutter, mener le jihad | v | 
+758 | جَرَى | couler, courir, se dérouler | v | ar:loisirs:jara
+759 | جَلَبَ | apporter | v | 
+760 | حَاسَبَ | demander des comptes, juger | v | 
+761 | حَذَّرَ | mettre en garde | v | 
+762 | حَرَصَ | tenir à, veiller à | v | 
+763 | حَمَى | protéger | v | 
+764 | خَلَا | être vide, être exempt de | v | 
+765 | دَرَّسَ | enseigner (une matière) | v | ar:verbes-plus:darrasa
+766 | ذَاقَ | goûter | v | ar:corps:dhaqa
+767 | رَاجَعَ | réviser, consulter | v | 
+768 | رَبَطَ | lier, attacher | v | 
+769 | رَسَمَ | dessiner, tracer | v | ar:loisirs:rasama
+770 | رَغِبَ | désirer, souhaiter | v | 
+771 | رَكَضَ | courir | v | 
+772 | رَوَى | raconter, rapporter | v | 
+773 | زَرَعَ | semer, planter | v | ar:loisirs:zaraa
+774 | سَبَّبَ | causer | v | 
+775 | سَجَّلَ | enregistrer, inscrire | v | ar:loisirs:sajjala
+776 | سَقَى | abreuver, arroser | v | 
+777 | سَلَكَ | suivre (un chemin) | v | 
+778 | سَمَحَ | permettre, autoriser | v | 
+779 | سَهُلَ | être facile | v | 
+780 | شَاءَ | vouloir | v | 
+781 | شَرَعَ | commencer, légiférer | v | 
+782 | شَغَلَ | occuper | v | 
+783 | شَفَى | guérir | v | 
+784 | صَدَّقَ | croire, confirmer | v | 
+785 | صَدَرَ | paraître, être publié, émaner | v | 
+786 | صَرَفَ | dépenser | v | 
+787 | صَعُبَ | être difficile | v | 
+788 | ضَمَّ | joindre, inclure | v | 
+789 | ضَمِنَ | garantir | v | 
+790 | طَارَ | voler | v | 
+791 | طَالَ | durer, s'allonger | v | 
+792 | عَدَّ | compter | v | ar:nombres:adda
+793 | عَالَجَ | soigner, traiter | v | ar:sante:alaja
+794 | عَامَلَ | traiter, se comporter avec | v | 
+795 | عَانَى | souffrir de | v | 
+796 | عَاهَدَ | s'engager envers | v | 
+797 | غَضِبَ | se fâcher | v | 
+798 | غَنَّى | chanter | v | 
+799 | فَاتَ | manquer, passer | v | 
+800 | فَتَّشَ | fouiller, inspecter | v | 
+801 | فَرَضَ | imposer, rendre obligatoire | v | 
+802 | فَصَلَ | séparer | v | 
+803 | قَاتَلَ | combattre | v | 
+804 | قَاسَ | mesurer | v | ar:sciences:qasa
+805 | قَصَدَ | viser, avoir l'intention de | v | 
+806 | قَضَى | passer (du temps), juger, décréter | v | 
+807 | قَلَّ | diminuer, être rare | v | 
+808 | كَذَبَ | mentir | v | 
+809 | كَشَفَ | révéler, découvrir | v | 
+810 | كَفَى | suffire | v | 
+811 | كَلَّفَ | charger, coûter | v | ar:achats:kallafa
+812 | لَاحَظَ | remarquer | v | 
+813 | مَثَّلَ | représenter, jouer (un rôle) | v | 
+814 | مَدَّ | étendre, tendre | v | ar:verbes:madda
+815 | مَسَحَ | essuyer, balayer | v | 
+816 | مَلَأَ | remplir | v | ar:verbes:malaa
+817 | نَاقَشَ | discuter, débattre | v | ar:verbes-plus:naqasha
+818 | نَبَّهَ | avertir, attirer l'attention | v | 
+819 | نَفَى | nier, exiler | v | 
+820 | نَفَذَ | pénétrer, être exécuté | v | 
+821 | نَمَا | croître | v | 
+822 | نَهَى | interdire | v | 
+823 | هَدَفَ | viser | v | 
+824 | هَزَمَ | vaincre | v | 
+825 | وَاجَهَ | affronter | v | 
+826 | وَثِقَ | avoir confiance | v | ar:emotions:wathiqa
+827 | وَرَدَ | arriver, être mentionné | v | 
+828 | وَرِثَ | hériter | v | 
+829 | وَسِعَ | contenir, englober | v | 
+830 | وَصَفَ | décrire | v | 
+831 | وَظَّفَ | employer, recruter | v | 
+832 | وَفَّرَ | procurer, économiser | v | ar:achats:waffara
+833 | وَقَّعَ | signer | v | ar:travail:waqqaa
+834 | يَبِسَ | sécher | v | 
+835 | جَمِيعٌ | tous, l'ensemble | n | 
+836 | عِدَّةٌ | plusieurs, nombre | n | 
+837 | مُعْظَمٌ | la plupart, la majeure partie | n | 
+838 | بَاقٍ | reste, restant | n | ar:achats:baqi
+839 | ذَاتٌ | essence, soi, même | n | 
+840 | صَاحِبٌ | compagnon, propriétaire | n | 
+841 | أَفْضَلُ | meilleur, préférable | adj | 
+842 | أَحْسَنُ | meilleur, plus beau | adj | 
+843 | أَهَمُّ | plus important | adj | 
+844 | أَسْوَأُ | pire | adj | 
+845 | خَاصَّةً | surtout, particulièrement | adv | 
+846 | حَالِيًّا | actuellement | adv | 
+847 | سَابِقًا | auparavant, précédemment | adv | 
+848 | غَالِبًا | souvent, la plupart du temps | adv | 
+849 | عَادَةً | habituellement | adv | 
+850 | تَمَامًا | tout à fait, complètement | adv | 
+851 | فِعْلًا | vraiment, effectivement | adv | 
+852 | طَبْعًا | bien sûr, naturellement | adv | 
+853 | مُبَاشَرَةً | directement | adv | 
+854 | جَمِيعًا | tous ensemble, tous | adv | 
+855 | مُؤَخَّرًا | récemment | adv | 
+856 | قَرِيبًا | bientôt, près | adv | 
+857 | حَقًّا | vraiment | adv | 
+858 | أَخِيرًا | enfin, finalement | adv | 
+859 | أَوَّلًا | d'abord, premièrement | adv | 
+860 | ثَانِيًا | deuxièmement | adv | 
+861 | خُصُوصًا | surtout, notamment | adv | 
+862 | أَصْلًا | à l'origine, du tout | adv | 
+863 | نَادِرًا | rarement | adv | 
+864 | بِالتَّأْكِيدِ | certainement, assurément | adv | 
+865 | بِالطَّبْعِ | naturellement, bien sûr | adv | 
+866 | فِي الْحَقِيقَةِ | en réalité | expr | 
+867 | عَلَى الْأَقَلِّ | au moins | expr | 
+868 | عَلَى الْفَوْرِ | tout de suite | expr | 
+869 | مِنْ جَدِيدٍ | de nouveau | expr | 
+870 | إِنْ شَاءَ اللّٰهُ | si Dieu le veut | expr | ar:essentiels:in-shaa-allah
+871 | بِسْمِ اللّٰهِ | au nom de Dieu | expr | ar:expressions:bismi-allah
+872 | الْحَمْدُ لِلّٰهِ | louange à Dieu | expr | ar:essentiels:al-hamd-lillah
+873 | سُبْحَانَ اللّٰهِ | gloire à Dieu | expr | ar:expressions:subhana-allah
+874 | شُكْرًا | merci | expr | ar:essentiels:shukran
+875 | عَفْوًا | je vous en prie, pardon | expr | ar:essentiels:afwan
+876 | مَعَ السَّلَامَةِ | au revoir | expr | ar:essentiels:maa-as-salama
+877 | صَبَاحَ الْخَيْرِ | bonjour (le matin) | expr | 
+878 | مَسَاءَ الْخَيْرِ | bonsoir | expr | 
+879 | تَفَضَّلْ | je vous en prie, tenez | expr | ar:expressions:tafaddal
+880 | لَوْ سَمَحْتَ | s'il te plaît | expr | ar:essentiels:law-samahta
+881 | بِدُونِ | sans | prep | 
+882 | حَسَبَ | selon, d'après | prep | 
+883 | بِجَانِبِ | à côté de | prep | ar:ville:bijanib
+884 | بِالْقُرْبِ مِنْ | près de | expr | 
+885 | مِنْ خِلَالِ | par le biais de, à travers | expr | 
+886 | فِي إِطَارِ | dans le cadre de | expr | 
+887 | فِي حِينِ | tandis que | conj | 
+888 | لِكَيْ | afin que | conj | 
+889 | بِمَا أَنَّ | puisque | conj | 
+890 | مَا دَامَ | tant que, puisque | conj | 
+891 | لِلْأَسَفِ | malheureusement | expr | 
+892 | لِحُسْنِ الْحَظِّ | heureusement | expr | 
+893 | فِي النِّهَايَةِ | à la fin, finalement | expr | 
+894 | فِي الْبِدَايَةِ | au début | expr | 
+895 | فِي الْمُسْتَقْبَلِ | à l'avenir | expr | 
+896 | فِي الْمَاضِي | autrefois | expr | 
+897 | مِنْ ثَمَّ | par conséquent | expr | 
+898 | أَيْ | c'est-à-dire | det | 
+899 | خِدْمَةٌ | service | n | 
+900 | مُنْتَجٌ | produit | n | 
+901 | صِنَاعَةٌ | industrie | n | ar:economie:sinaa
+902 | زِرَاعَةٌ | agriculture | n | ar:economie:ziraa
+903 | تِجَارَةٌ | commerce | n | ar:achats:tijara
+904 | مَصْنَعٌ | usine | n | ar:travail:masna
+905 | نَفْطٌ | pétrole | n | 
+906 | طَاقَةٌ | énergie | n | ar:sciences:taqa
+907 | كَهْرَبَاءُ | électricité | n | ar:sciences:kahraba
+908 | حَاسُوبٌ | ordinateur | n | ar:travail:hasub
+909 | هَاتِفٌ | téléphone | n | ar:presentation:hatif
+910 | إِعْلَامٌ | médias, information | n | ar:medias:ilam
+911 | صَحِيفَةٌ | journal | n | ar:medias:sahifa
+912 | مَجَلَّةٌ | revue, magazine | n | 
+913 | تِلْفَازٌ | télévision | n | ar:maison:tilfaz
+914 | إِذَاعَةٌ | radio | n | ar:medias:idhaa
+915 | مَقَالٌ | article | n | ar:medias:maqal
+916 | تَقْرِيرٌ | rapport | n | 
+917 | بَيَانٌ | communiqué, déclaration | n | 
+918 | تَصْرِيحٌ | déclaration | n | 
+919 | خِطَابٌ | discours, lettre | n | 
+920 | مُقَابَلَةٌ | entretien, rencontre | n | ar:travail:muqabala
+921 | حِوَارٌ | dialogue | n | ar:pensee:hiwar
+922 | حَفْلٌ | cérémonie, fête | n | 
+923 | مُبَارَاةٌ | match | n | 
+924 | فَرِيقٌ | équipe, groupe | n | ar:loisirs:fariq
+925 | لَاعِبٌ | joueur | n | ar:loisirs:laib
+926 | كُرَةٌ | balle, ballon | n | ar:couleurs:kura
+927 | مِنْطَقَةٌ | région, zone | n | ar:geographie:mintaqa
+928 | عَاصِمَةٌ | capitale | n | ar:histoire:asima
+929 | قَرْيَةٌ | village | n | ar:ville:qarya
+930 | حُدُودٌ | frontières, limites | n | ar:voyage:hudud
+931 | هَدَفٌ | but, objectif | n | ar:loisirs:hadaf
+932 | غَايَةٌ | but, fin | n | 
+933 | حَاجَةٌ | besoin | n | 
+934 | طَلَبٌ | demande | n | ar:economie:talab
+935 | عَرْضٌ | offre, présentation | n | ar:achats:ard
+936 | اِسْتِخْدَامٌ | utilisation | n | 
+937 | اِسْتِثْمَارٌ | investissement | n | 
+938 | تَكْلِفَةٌ | coût | n | 
+939 | رَاتِبٌ | salaire | n | ar:travail:ratib
+940 | ضَرِيبَةٌ | impôt, taxe | n | ar:economie:dariba
+941 | مَيْزَةٌ | avantage, qualité | n | 
+942 | مُشَارَكَةٌ | participation | n | 
+943 | مُسَاعَدَةٌ | aide | n | 
+944 | مُحَاوَلَةٌ | tentative | n | 
+945 | مُنَاسَبَةٌ | occasion | n | 
+946 | مُلَاحَظَةٌ | remarque, observation | n | ar:sciences:mulahaza
+947 | مُقَارَنَةٌ | comparaison | n | 
+948 | مُسَاوَاةٌ | égalité | n | 
+949 | مُحَافَظَةٌ | gouvernorat, préservation | n | 
+950 | مُوَاطِنٌ | citoyen | n | ar:societe:muwatin
+951 | مُهَاجِرٌ | émigré, migrant | n | 
+952 | لَاجِئٌ | réfugié | n | ar:societe:laji
+953 | ضَحِيَّةٌ | victime | n | 
+954 | جَرِيمَةٌ | crime | n | 
+955 | سِجْنٌ | prison | n | 
+956 | مَحْكَمَةٌ | tribunal | n | ar:societe:mahkama
+957 | حُكْمٌ | jugement, pouvoir | n | ar:histoire:hukm
+958 | اِتِّهَامٌ | accusation | n | 
+959 | شَهَادَةٌ | témoignage, diplôme | n | ar:religion:shahada
+960 | شَاهِدٌ | témoin | n | 
+961 | دَلِيلٌ | preuve, guide | n | ar:voyage:dalil
+962 | إِثْبَاتٌ | preuve, démonstration | n | 
+963 | نَفْيٌ | négation, démenti | n | 
+964 | اِعْتِرَافٌ | aveu, reconnaissance | n | 
+965 | عُقُوبَةٌ | sanction, peine | n | 
+966 | مُخَالَفَةٌ | infraction | n | 
+967 | إِصْلَاحٌ | réforme, réparation | n | ar:societe:islah
+968 | تَغْيِيرٌ | changement | n | 
+969 | تَقَدُّمٌ | progrès | n | 
+970 | نَجَاحٌ | réussite | n | 
+971 | فَشَلٌ | échec | n | 
+972 | تَحَدٍّ | défi | n | 
+973 | فُرْصَةٌ | occasion, chance | n | 
+974 | أَهَمِّيَّةٌ | importance | n | 
+975 | ضَرُورَةٌ | nécessité | n | 
+976 | إِمْكَانِيَّةٌ | possibilité | n | 
+977 | اِحْتِمَالٌ | probabilité | n | 
+978 | حَقِيقَةٌ | réalité, vérité | n | ar:pensee:haqiqa
+979 | وَاقِعٌ | réalité | n | 
+980 | خَيَالٌ | imagination | n | 
+981 | ذَاكِرَةٌ | mémoire | n | 
+982 | شُعُورٌ | sentiment | n | 
+983 | إِحْسَاسٌ | sensation, sentiment | n | 
+984 | رَغْبَةٌ | désir, envie | n | 
+985 | إِرَادَةٌ | volonté | n | ar:pensee:irada
+986 | قُدْرَةٌ | capacité, pouvoir | n | 
+987 | مَهَارَةٌ | compétence | n | 
+988 | خِبْرَةٌ | expérience, savoir-faire | n | ar:travail:khibra
+989 | مَوْهِبَةٌ | talent | n | 
+990 | مَوْعِدٌ | rendez-vous, échéance | n | ar:voyage:mawid
+991 | سَاحَةٌ | place, cour | n | ar:ecole:saha
+992 | مَنْزِلٌ | maison, demeure | n | ar:maison:manzil
+993 | شَقَّةٌ | appartement | n | 
+994 | ضَوْءٌ | lumière | n | ar:sciences:daw
+995 | ظِلٌّ | ombre | n | 
+996 | رِيحٌ | vent | n | ar:nature:rih
+997 | مَطَرٌ | pluie | n | ar:nature:matar
+998 | ثَلْجٌ | neige | n | ar:nature:thalj
+999 | سَحَابٌ | nuages | n | 
+1000 | جَوٌّ | atmosphère, temps (météo), climat | n | ar:nature:jaww

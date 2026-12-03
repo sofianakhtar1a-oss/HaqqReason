@@ -22,7 +22,7 @@ const NOMS_MAGASINS: Record<string, string> = {
   "calame-documents": "Document",
   "calame-versions": "Version",
   "calame-fichiers": "Fichier joint",
-  "langues-medias": "Média (Truchement)",
+  "langues-medias": "Média (Polyglotte)",
   transcriptions: "Transcription (Alambic)",
 };
 

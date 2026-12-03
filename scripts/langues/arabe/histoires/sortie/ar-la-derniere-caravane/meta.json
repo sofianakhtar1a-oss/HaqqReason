@@ -1,0 +1,132 @@
+{
+ "id": "ar-la-derniere-caravane",
+ "titre": "الْقَافِلَةُ الْأَخِيرَةُ",
+ "titreFr": "La dernière caravane",
+ "auteur": "HaqqReason",
+ "niveau": "C2",
+ "genre": "Récit",
+ "longue": true,
+ "resume": "Une nuit sous la tente, aux portes d'Agadez, un vieux caravanier raconte à son petit-fils venu de la ville la dernière grande caravane de sel qu'il a conduite jusqu'à Bilma : les chameaux choisis un à un, les puits rares, la faim, la soif, et un compagnon englouti par la tempête. Entre deux verres de thé, c'est tout un monde qui s'efface, et ce qu'il faut en transmettre.",
+ "questions": [
+  {
+   "q": "مَنْ هُوَ إِلْيَاسُ؟",
+   "o": [
+    "حَفِيدُ الشَّيْخِ مَحْمُودٍ",
+    "جَارُ الشَّيْخِ فِي أَغَادِيزَ",
+    "فَتًى ضَائِعٌ فِي الصَّحْرَاءِ"
+   ],
+   "i": "Relis le début de la première page.",
+   "e": "Ilyas est le petit-fils du cheikh Mahmoud ; il est venu de la ville passer la nuit sous la tente de son grand-père."
+  },
+  {
+   "q": "إِلَى أَيْنَ كَانَتِ الْقَافِلَةُ تَمْضِي؟",
+   "o": [
+    "إِلَى مَمَالِحِ بِلْمَا",
+    "إِلَى مَدِينَةِ نِيَامِي",
+    "إِلَى جِبَالِ الْهَقَّارِ"
+   ],
+   "i": "Relis la deuxième page.",
+   "e": "La caravane allait d'Agadez aux salines de Bilma, chercher le sel."
+  },
+  {
+   "q": "كَيْفَ حَصَلَ مَحْمُودٌ عَلَى الْأَشْهَبِ؟",
+   "o": [
+    "اشْتَرَاهُ بِثَلَاثِ نُوقٍ",
+    "وَرِثَهُ عَنْ أَبِيهِ",
+    "وَجَدَهُ تَائِهًا فِي الْبَرِّيَّةِ"
+   ],
+   "i": "Relis la troisième page, à la fin.",
+   "e": "Un parent de Mahmoud lui amena le chameau gris, et Mahmoud l'acheta contre trois chamelles."
+  },
+  {
+   "q": "مَاذَا قَالَ الشَّيْخُ عَنِ الْكَأْسِ الْأُولَى؟",
+   "o": [
+    "إِنَّهَا مُرَّةٌ كَالْحَيَاةِ",
+    "إِنَّهَا حُلْوَةٌ كَالْمَحَبَّةِ",
+    "إِنَّهَا لَطِيفَةٌ كَالْمَوْتِ"
+   ],
+   "i": "Relis la quatrième page : les trois verres de thé.",
+   "e": "Selon les gens du désert, le premier verre est amer comme la vie, le deuxième doux comme l'affection, le troisième tendre comme la mort."
+  },
+  {
+   "q": "مَاذَا تَعَلَّمَ مَحْمُودٌ مِنْ خَوْفِهِ؟",
+   "o": [
+    "أَنْ يَمْشِيَ وَخَوْفُهُ إِلَى جَانِبِهِ",
+    "أَنْ لَا يَخَافَ أَبَدًا",
+    "أَنْ يَعُودَ إِلَى الْبَيْتِ عِنْدَ أَوَّلِ خَطَرٍ"
+   ],
+   "i": "Relis la réponse de Mahmoud à la question d'Ilyas, page quatre.",
+   "e": "Mahmoud a eu peur bien des fois ; il a seulement appris à marcher avec sa peur à ses côtés."
+  },
+  {
+   "q": "بِمَ كَانَ الْقَائِدُ يَعْرِفُ مِنْ أَيْنَ تَهُبُّ الرِّيحُ؟",
+   "o": [
+    "بِاتِّجَاهِ انْحِدَارِ الْمَوْجَاتِ الرَّمْلِيَّةِ",
+    "بِمَا تَقُولُهُ الْخَرِيطَةُ",
+    "بِأَصْوَاتِ الْجِمَالِ"
+   ],
+   "i": "Relis la sixième page.",
+   "e": "Du sommet de la dune, Mahmoud lisait la pente des vagues de sable pour savoir d'où soufflait le vent dominant."
+  },
+  {
+   "q": "مَاذَا فَعَلَ الرِّجَالُ حِينَ وَجَدُوا الْبِئْرَ مَرْدُومَةً بِالرَّمْلِ؟",
+   "o": [
+    "حَفَرُوا بِأَيْدِيهِمْ حَتَّى ظَهَرَ الْمَاءُ",
+    "عَادُوا إِلَى أَغَادِيزَ",
+    "تَرَكُوا الْبِئْرَ وَمَضَوْا عَطْشَى"
+   ],
+   "i": "Relis la huitième page.",
+   "e": "Ils ont passé la journée à creuser de leurs mains et avec des pelles, jusqu'à ce qu'une humidité sombre apparaisse au fond du trou."
+  },
+  {
+   "q": "مَاذَا قَالَ مَحْمُودٌ عَنِ الْعَطَشِ؟",
+   "o": [
+    "إِنَّهُ لَا يَصْرُخُ بَلْ يَهْمِسُ",
+    "إِنَّهُ يَأْتِي مَعَ الْمَطَرِ",
+    "إِنَّهُ أَهْوَنُ مِنَ الْجُوعِ"
+   ],
+   "i": "Relis la neuvième page.",
+   "e": "Mahmoud dit que la soif est perfide : elle ne crie pas, elle chuchote, et elle dérobe les mots aux lèvres."
+  },
+  {
+   "q": "مَاذَا قَرَّرَ مَحْمُودٌ حِينَ ضَاعَ أَكْلِي؟",
+   "o": [
+    "أَنْ يَبْحَثَ عَنْهُ وَحْدَهُ عَلَى ظَهْرِ الْأَشْهَبِ",
+    "أَنْ يُتَابِعَ السَّيْرَ دُونَهُ",
+    "أَنْ يُرْسِلَ نِصْفَ الرِّجَالِ لِلْبَحْثِ عَنْهُ"
+   ],
+   "i": "Relis la douzième page.",
+   "e": "La caravane est restée près de la haute dune, et Mahmoud est parti seul sur le dos de l'Ashhab."
+  },
+  {
+   "q": "كَيْفَ عَثَرَ مَحْمُودٌ عَلَى أَكْلِي؟",
+   "o": [
+    "تَرَكَ الْأَشْهَبَ يَقُودُهُ إِلَى كَثِيبٍ، فَرَأَى طَرَفَ قُمَاشٍ أَزْرَقَ",
+    "رَأَى نَارًا فِي اللَّيْلِ",
+    "سَمِعَ صُرَاخَهُ مِنْ بَعِيدٍ"
+   ],
+   "i": "Relis la quatorzième page.",
+   "e": "Le chameau a dévié de lui-même, s'est arrêté au pied d'une dune, et Mahmoud a aperçu le bout d'une étoffe bleue qui dépassait du sable."
+  },
+  {
+   "q": "مَاذَا رَأَى الرِّجَالُ قُرْبَ دِيرْكُو فِي طَرِيقِ الْعَوْدَةِ؟",
+   "o": [
+    "شَاحِنَةً ضَخْمَةً مُحَمَّلَةً بِالْأَكْيَاسِ",
+    "قَافِلَةً أُخْرَى تَسِيرُ نَحْوَ الشَّمَالِ",
+    "نَخِيلًا وَبِئْرًا جَدِيدَةً"
+   ],
+   "i": "Relis la dix-septième page.",
+   "e": "Pour la première fois, ils ont vu passer un énorme camion, et ils se sont sentis comme à un cortège funèbre."
+  },
+  {
+   "q": "مَاذَا أَعْطَى مَحْمُودٌ حَفِيدَهُ عِنْدَ الْفَجْرِ؟",
+   "o": [
+    "قِطْعَةً مِنَ الْمِلْحِ مِنْ آخِرِ حِمْلٍ قَادَهُ",
+    "بُوصَلَةً قَدِيمَةً",
+    "خَرِيطَةً لِلصَّحْرَاءِ"
+   ],
+   "i": "Relis la dernière page.",
+   "e": "Mahmoud a donné à Ilyas un petit morceau de sel poli par les doigts, venu de sa dernière charge, en lui disant de le goûter quand son cœur faiblirait."
+  }
+ ]
+}

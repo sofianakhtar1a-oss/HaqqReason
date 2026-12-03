@@ -99,6 +99,9 @@
   border: 1px solid var(--trait);
   background: var(--surface);
 }
+.dc-carte > * {
+  min-width: 0;
+}
 .dc-ecoute {
   display: flex;
   flex-wrap: wrap;
@@ -220,7 +223,9 @@
   gap: 0.35rem;
 }
 .dc-points li {
-  width: 1.6rem;
+  /* Les points rétrécissent quand la dictée est longue (15 phrases) : jamais plus large que la carte. */
+  flex: 0 1 1.6rem;
+  min-width: 0.45rem;
   height: 0.4rem;
   border-radius: 999px;
   background: var(--surface-forte);
@@ -411,4 +416,133 @@
 }
 .dc-piege-bilan svg {
   color: var(--or);
+}
+
+/* ---------------------------------------------------------------------
+   La voix de la dictée : la vitesse, les morceaux, tout le texte.
+   --------------------------------------------------------------------- */
+.dc-outils-ecoute {
+  display: grid;
+  gap: 0.65rem;
+}
+.dc-vitesses {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.dc-vitesses legend {
+  float: left;
+  margin-right: 0.4rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--encre-douce);
+}
+.dc-vitesses label {
+  position: relative;
+  display: inline-flex;
+}
+.dc-vitesses input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  margin: 0;
+  cursor: pointer;
+}
+.dc-vitesses span {
+  padding: 0.32rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--encre-douce);
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+.dc-vitesses input:checked + span {
+  border-color: var(--hs-c);
+  background: color-mix(in srgb, var(--hs-c) 16%, var(--surface));
+  color: var(--encre);
+}
+.dc-vitesses input:focus-visible + span {
+  outline: 2px solid var(--hs-c);
+  outline-offset: 2px;
+}
+.dc-lectures {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.dc-lecture {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 0.5rem 0.45rem 0.8rem;
+  border-radius: 0.9rem;
+  background: color-mix(in srgb, var(--hs-c) 10%, var(--surface));
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--encre);
+}
+.dc-lecture-onde {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 1rem;
+}
+.dc-lecture-onde i {
+  width: 3px;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--hs-c);
+  transform-origin: bottom;
+  animation: dc-onde 0.9s ease-in-out infinite;
+}
+.dc-lecture-onde i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.dc-lecture-onde i:nth-child(3) {
+  animation-delay: 0.3s;
+}
+@keyframes dc-onde {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dc-lecture-onde i {
+    animation: none;
+    transform: scaleY(0.7);
+  }
+}
+/* Dans le bilan : la phrase que la voix lit en ce moment. */
+.dc-bilan-liste li[data-lue] {
+  background: color-mix(in srgb, var(--hs-c) 12%, transparent);
+  border-radius: 0.6rem;
+}
+.dc-bilan-liste .dc-reecouter {
+  margin-inline-start: 0.4rem;
+  vertical-align: middle;
+}
+
+/* Les dictées longues : la même liste, avec un liseré pour les distinguer. */
+.dc-longues-tete {
+  display: grid;
+  justify-content: stretch;
+  gap: 0.25rem;
+  margin-top: 1.8rem;
+}
+.dc-dictee-longue {
+  border-inline-start: 4px solid color-mix(in srgb, var(--hs-c) 55%, var(--trait));
 }

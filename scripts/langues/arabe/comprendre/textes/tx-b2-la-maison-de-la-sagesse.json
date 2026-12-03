@@ -1,0 +1,655 @@
+{
+  "id": "tx-b2-la-maison-de-la-sagesse",
+  "niveau": "B2",
+  "titre": "بَيْتُ الْحِكْمَةِ فِي بَغْدَادَ",
+  "titreFr": "La Maison de la sagesse à Bagdad",
+  "phrases": [
+    {
+      "ar": "أَسَّسَ الْخُلَفَاءُ الْعَبَّاسِيُّونَ فِي بَغْدَادَ مَكَانًا كَبِيرًا لِلْعِلْمِ يُسَمَّى بَيْتَ الْحِكْمَةِ.",
+      "fr": "Les califes abbassides ont fondé à Bagdad un grand lieu du savoir appelé la Maison de la sagesse.",
+      "mots": [
+        {
+          "ar": "أَسَّسَ",
+          "fr": "a fondé",
+          "role": "verbe",
+          "racine": "أسس",
+          "note": "forme II"
+        },
+        {
+          "ar": "الْخُلَفَاءُ",
+          "fr": "les califes",
+          "role": "fa3il",
+          "racine": "خلف",
+          "note": "sujet, nominatif ; pluriel de خَلِيفَةٌ (diptote)"
+        },
+        {
+          "ar": "الْعَبَّاسِيُّونَ",
+          "fr": "abbassides",
+          "role": "na3t",
+          "racine": "",
+          "note": "adjectif relatif au pluriel masculin sain, nominatif (ـُونَ)"
+        },
+        {
+          "ar": "فِي",
+          "fr": "à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "بَغْدَادَ",
+          "fr": "Bagdad",
+          "role": "majrour",
+          "racine": "",
+          "note": "nom de ville diptote : génitif en fatha"
+        },
+        {
+          "ar": "مَكَانًا",
+          "fr": "un lieu",
+          "role": "maf3oul",
+          "racine": "كون",
+          "note": "objet, accusatif indéfini"
+        },
+        {
+          "ar": "كَبِيرًا",
+          "fr": "grand",
+          "role": "na3t",
+          "racine": "كبر",
+          "note": "accusatif"
+        },
+        {
+          "ar": "لِلْعِلْمِ",
+          "fr": "pour le savoir",
+          "role": "majrour",
+          "racine": "علم",
+          "note": "لِ + ال, génitif"
+        },
+        {
+          "ar": "يُسَمَّى",
+          "fr": "appelé",
+          "role": "na3t",
+          "racine": "سمو",
+          "note": "passif ; phrase épithète de مَكَانًا"
+        },
+        {
+          "ar": "بَيْتَ",
+          "fr": "Maison de",
+          "role": "maf3oul",
+          "racine": "بيت",
+          "note": "second complément de يُسَمَّى, accusatif ; premier terme d'annexion"
+        },
+        {
+          "ar": "الْحِكْمَةِ",
+          "fr": "la sagesse",
+          "role": "moudaf-ilayh",
+          "racine": "حكم",
+          "note": "génitif"
+        }
+      ],
+      "remarque": "يُسَمَّى est un passif qui décrit مَكَانًا ; son second complément, بَيْتَ, reste à l'accusatif."
+    },
+    {
+      "ar": "جَمَعَ فِيهِ الْعُلَمَاءُ كُتُبًا مِنَ الْيُونَانِ وَالْهِنْدِ وَفَارِسَ وَتَرْجَمُوهَا إِلَى الْعَرَبِيَّةِ.",
+      "fr": "Les savants y ont rassemblé des livres venus de Grèce, d'Inde et de Perse et les ont traduits en arabe.",
+      "mots": [
+        {
+          "ar": "جَمَعَ",
+          "fr": "ont rassemblé",
+          "role": "verbe",
+          "racine": "جمع",
+          "note": "accompli, verbe placé avant son sujet : singulier"
+        },
+        {
+          "ar": "فِيهِ",
+          "fr": "en lui",
+          "role": "harf",
+          "racine": "",
+          "note": "فِي + ـهِ"
+        },
+        {
+          "ar": "الْعُلَمَاءُ",
+          "fr": "les savants",
+          "role": "fa3il",
+          "racine": "علم",
+          "note": "sujet, nominatif"
+        },
+        {
+          "ar": "كُتُبًا",
+          "fr": "des livres",
+          "role": "maf3oul",
+          "racine": "كتب",
+          "note": "accusatif indéfini"
+        },
+        {
+          "ar": "مِنَ",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "origine"
+        },
+        {
+          "ar": "الْيُونَانِ",
+          "fr": "la Grèce",
+          "role": "majrour",
+          "racine": "",
+          "note": "génitif ; nom de pays"
+        },
+        {
+          "ar": "وَالْهِنْدِ",
+          "fr": "et l'Inde",
+          "role": "majrour",
+          "racine": "",
+          "note": "coordonné, génitif"
+        },
+        {
+          "ar": "وَفَارِسَ",
+          "fr": "et la Perse",
+          "role": "majrour",
+          "racine": "",
+          "note": "diptote, génitif en fatha"
+        },
+        {
+          "ar": "وَتَرْجَمُوهَا",
+          "fr": "et les ont traduits",
+          "role": "verbe",
+          "racine": "ترجم",
+          "note": "quatre lettres ; ـُوا du pluriel, ـهَا = les"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "en",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْعَرَبِيَّةِ",
+          "fr": "arabe",
+          "role": "majrour",
+          "racine": "عرب",
+          "note": "génitif ; ici « la langue arabe »"
+        }
+      ],
+      "remarque": "فِيهِ renvoie à بَيْتَ الْحِكْمَةِ ; ـهَا dans تَرْجَمُوهَا reprend كُتُبًا (pluriel de chose : féminin singulier)."
+    },
+    {
+      "ar": "كَانَ الْمُتَرْجِمُونَ يَنَالُونَ مُكَافَأَةً كَبِيرَةً عَنْ كُلِّ كِتَابٍ يُنْجِزُونَهُ.",
+      "fr": "Les traducteurs recevaient une grande récompense pour chaque livre qu'ils achevaient.",
+      "mots": [
+        {
+          "ar": "كَانَ",
+          "fr": "étaient",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "verbe d'état"
+        },
+        {
+          "ar": "الْمُتَرْجِمُونَ",
+          "fr": "les traducteurs",
+          "role": "ism-kana",
+          "racine": "ترجم",
+          "note": "pluriel masculin sain, nominatif"
+        },
+        {
+          "ar": "يَنَالُونَ",
+          "fr": "recevaient",
+          "role": "khabar-kana",
+          "racine": "نيل",
+          "note": "inaccompli masc. pluriel"
+        },
+        {
+          "ar": "مُكَافَأَةً",
+          "fr": "une récompense",
+          "role": "maf3oul",
+          "racine": "كفأ",
+          "note": "accusatif ; maṣdar de la forme III"
+        },
+        {
+          "ar": "كَبِيرَةً",
+          "fr": "grande",
+          "role": "na3t",
+          "racine": "كبر",
+          "note": "féminin, accusatif"
+        },
+        {
+          "ar": "عَنْ",
+          "fr": "pour",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "كُلِّ",
+          "fr": "chaque",
+          "role": "majrour",
+          "racine": "كلل",
+          "note": "génitif ; premier terme d'annexion"
+        },
+        {
+          "ar": "كِتَابٍ",
+          "fr": "livre",
+          "role": "moudaf-ilayh",
+          "racine": "كتب",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "يُنْجِزُونَهُ",
+          "fr": "qu'ils achèvent",
+          "role": "na3t",
+          "racine": "نجز",
+          "note": "phrase épithète de كِتَابٍ ; ـهُ reprend كِتَابٍ"
+        }
+      ],
+      "remarque": "يَنَالُونَ مُكَافَأَةً : l'inaccompli après كَانَ exprime l'habitude passée ; يُنْجِزُونَهُ est une proposition décrivant كِتَابٍ."
+    },
+    {
+      "ar": "وَدَرَسَ الْعُلَمَاءُ هُنَاكَ الطِّبَّ وَالْفَلَكَ وَالرِّيَاضِيَّاتِ وَالْكِيمْيَاءَ.",
+      "fr": "Les savants y ont aussi étudié la médecine, l'astronomie, les mathématiques et la chimie.",
+      "mots": [
+        {
+          "ar": "وَدَرَسَ",
+          "fr": "et ont étudié",
+          "role": "verbe",
+          "racine": "درس",
+          "note": "accompli"
+        },
+        {
+          "ar": "الْعُلَمَاءُ",
+          "fr": "les savants",
+          "role": "fa3il",
+          "racine": "علم",
+          "note": "nominatif"
+        },
+        {
+          "ar": "هُنَاكَ",
+          "fr": "là-bas",
+          "role": "zarf",
+          "racine": "",
+          "note": "adverbe de lieu invariable"
+        },
+        {
+          "ar": "الطِّبَّ",
+          "fr": "la médecine",
+          "role": "maf3oul",
+          "racine": "طبب",
+          "note": "accusatif"
+        },
+        {
+          "ar": "وَالْفَلَكَ",
+          "fr": "et l'astronomie",
+          "role": "maf3oul",
+          "racine": "فلك",
+          "note": "coordonné, accusatif"
+        },
+        {
+          "ar": "وَالرِّيَاضِيَّاتِ",
+          "fr": "et les mathématiques",
+          "role": "maf3oul",
+          "racine": "روض",
+          "note": "pluriel féminin sain, accusatif en kasra"
+        },
+        {
+          "ar": "وَالْكِيمْيَاءَ",
+          "fr": "et la chimie",
+          "role": "maf3oul",
+          "racine": "",
+          "note": "mot emprunté ; diptote, fatha"
+        }
+      ],
+      "remarque": "Quatre objets coordonnés : الطِّبَّ وَالْفَلَكَ وَالرِّيَاضِيَّاتِ وَالْكِيمْيَاءَ, tous à l'accusatif."
+    },
+    {
+      "ar": "وَمِنْ هُنَاكَ خَرَجَتْ أَفْكَارٌ جَدِيدَةٌ غَيَّرَتْ طَرِيقَةَ التَّفْكِيرِ فِي الْعَالَمِ كُلِّهِ.",
+      "fr": "De là sont sorties des idées nouvelles qui ont changé la manière de penser dans le monde entier.",
+      "mots": [
+        {
+          "ar": "وَمِنْ",
+          "fr": "et de",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "هُنَاكَ",
+          "fr": "là",
+          "role": "zarf",
+          "racine": "",
+          "note": "adverbe de lieu invariable"
+        },
+        {
+          "ar": "خَرَجَتْ",
+          "fr": "sont sorties",
+          "role": "verbe",
+          "racine": "خرج",
+          "note": "accompli féminin"
+        },
+        {
+          "ar": "أَفْكَارٌ",
+          "fr": "des idées",
+          "role": "fa3il",
+          "racine": "فكر",
+          "note": "sujet, nominatif ; pluriel de فِكْرَةٌ"
+        },
+        {
+          "ar": "جَدِيدَةٌ",
+          "fr": "nouvelles",
+          "role": "na3t",
+          "racine": "جدد",
+          "note": "féminin singulier, nominatif"
+        },
+        {
+          "ar": "غَيَّرَتْ",
+          "fr": "qui ont changé",
+          "role": "na3t",
+          "racine": "غير",
+          "note": "forme II ; phrase épithète de أَفْكَارٌ"
+        },
+        {
+          "ar": "طَرِيقَةَ",
+          "fr": "la manière de",
+          "role": "maf3oul",
+          "racine": "طرق",
+          "note": "accusatif"
+        },
+        {
+          "ar": "التَّفْكِيرِ",
+          "fr": "penser",
+          "role": "moudaf-ilayh",
+          "racine": "فكر",
+          "note": "maṣdar de la forme II, génitif"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْعَالَمِ",
+          "fr": "le monde",
+          "role": "majrour",
+          "racine": "علم",
+          "note": "génitif"
+        },
+        {
+          "ar": "كُلِّهِ",
+          "fr": "tout entier",
+          "role": "autre",
+          "racine": "كلل",
+          "note": "renforcement du génitif الْعَالَمِ ; ـهِ le reprend"
+        }
+      ],
+      "remarque": "غَيَّرَتْ décrit أَفْكَارٌ (indéfini) sans relatif ; كُلِّهِ renforce الْعَالَمِ et suit son cas (génitif)."
+    },
+    {
+      "ar": "وَاشْتَهَرَ فِي بَيْتِ الْحِكْمَةِ عَالِمٌ رِيَاضِيٌّ وَضَعَ أُسُسَ عِلْمِ الْجَبْرِ.",
+      "fr": "Un mathématicien célèbre s'est distingué à la Maison de la sagesse et a posé les bases de l'algèbre.",
+      "mots": [
+        {
+          "ar": "وَاشْتَهَرَ",
+          "fr": "et s'est rendu célèbre",
+          "role": "verbe",
+          "racine": "شهر",
+          "note": "forme VIII"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "بَيْتِ",
+          "fr": "la Maison de",
+          "role": "majrour",
+          "racine": "بيت",
+          "note": "génitif ; premier terme d'annexion"
+        },
+        {
+          "ar": "الْحِكْمَةِ",
+          "fr": "la sagesse",
+          "role": "moudaf-ilayh",
+          "racine": "حكم",
+          "note": "génitif"
+        },
+        {
+          "ar": "عَالِمٌ",
+          "fr": "un savant",
+          "role": "fa3il",
+          "racine": "علم",
+          "note": "sujet, nominatif"
+        },
+        {
+          "ar": "رِيَاضِيٌّ",
+          "fr": "mathématicien",
+          "role": "na3t",
+          "racine": "روض",
+          "note": "adjectif relatif, nominatif"
+        },
+        {
+          "ar": "وَضَعَ",
+          "fr": "qui a posé",
+          "role": "na3t",
+          "racine": "وضع",
+          "note": "phrase épithète de عَالِمٌ"
+        },
+        {
+          "ar": "أُسُسَ",
+          "fr": "les bases de",
+          "role": "maf3oul",
+          "racine": "أسس",
+          "note": "accusatif ; pluriel de أَسَاسٌ"
+        },
+        {
+          "ar": "عِلْمِ",
+          "fr": "la science de",
+          "role": "moudaf-ilayh",
+          "racine": "علم",
+          "note": "génitif ; premier terme d'une nouvelle annexion"
+        },
+        {
+          "ar": "الْجَبْرِ",
+          "fr": "l'algèbre",
+          "role": "moudaf-ilayh",
+          "racine": "جبر",
+          "note": "génitif"
+        }
+      ],
+      "remarque": "L'ordre verbe + complément de lieu + sujet est courant : اشْتَهَرَ فِي ... عَالِمٌ."
+    },
+    {
+      "ar": "وَبَقِيَتْ كُتُبُهُ تُدَرَّسُ فِي جَامِعَاتِ أُورُوبَّا قُرُونًا طَوِيلَةً.",
+      "fr": "Ses livres sont restés enseignés dans les universités d'Europe pendant de longs siècles.",
+      "mots": [
+        {
+          "ar": "وَبَقِيَتْ",
+          "fr": "et sont restés",
+          "role": "verbe",
+          "racine": "بقي",
+          "note": "verbe d'état, accompli féminin"
+        },
+        {
+          "ar": "كُتُبُهُ",
+          "fr": "ses livres",
+          "role": "ism-kana",
+          "racine": "كتب",
+          "note": "sujet, nominatif ; ـهُ = son"
+        },
+        {
+          "ar": "تُدَرَّسُ",
+          "fr": "enseignés",
+          "role": "khabar-kana",
+          "racine": "درس",
+          "note": "passif de la forme II ; prédicat de بَقِيَتْ"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "جَامِعَاتِ",
+          "fr": "les universités de",
+          "role": "majrour",
+          "racine": "جمع",
+          "note": "génitif ; premier terme d'annexion"
+        },
+        {
+          "ar": "أُورُوبَّا",
+          "fr": "l'Europe",
+          "role": "moudaf-ilayh",
+          "racine": "",
+          "note": "diptote, génitif en fatha (alif final)"
+        },
+        {
+          "ar": "قُرُونًا",
+          "fr": "des siècles",
+          "role": "zarf",
+          "racine": "قرن",
+          "note": "accusatif de durée"
+        },
+        {
+          "ar": "طَوِيلَةً",
+          "fr": "longs",
+          "role": "na3t",
+          "racine": "طول",
+          "note": "féminin singulier, accusatif"
+        }
+      ],
+      "remarque": "قُرُونًا طَوِيلَةً : accusatif de durée (complément de temps sans préposition)."
+    },
+    {
+      "ar": "وَهَكَذَا صَارَ بَيْتُ الْحِكْمَةِ رَمْزًا لِحَضَارَةٍ تُحِبُّ الْعِلْمَ وَتَحْتَرِمُ الْعُلَمَاءَ.",
+      "fr": "Ainsi la Maison de la sagesse est devenue le symbole d'une civilisation qui aime la science et respecte les savants.",
+      "mots": [
+        {
+          "ar": "وَهَكَذَا",
+          "fr": "et ainsi",
+          "role": "autre",
+          "racine": "",
+          "note": "expression figée"
+        },
+        {
+          "ar": "صَارَ",
+          "fr": "est devenue",
+          "role": "verbe",
+          "racine": "صير",
+          "note": "sœur de كَانَ"
+        },
+        {
+          "ar": "بَيْتُ",
+          "fr": "la Maison de",
+          "role": "ism-kana",
+          "racine": "بيت",
+          "note": "sujet de صَارَ, nominatif"
+        },
+        {
+          "ar": "الْحِكْمَةِ",
+          "fr": "la sagesse",
+          "role": "moudaf-ilayh",
+          "racine": "حكم",
+          "note": "génitif"
+        },
+        {
+          "ar": "رَمْزًا",
+          "fr": "un symbole",
+          "role": "khabar-kana",
+          "racine": "رمز",
+          "note": "prédicat, accusatif"
+        },
+        {
+          "ar": "لِحَضَارَةٍ",
+          "fr": "d'une civilisation",
+          "role": "majrour",
+          "racine": "حضر",
+          "note": "لِ + génitif indéfini"
+        },
+        {
+          "ar": "تُحِبُّ",
+          "fr": "qui aime",
+          "role": "na3t",
+          "racine": "حبب",
+          "note": "phrase épithète de حَضَارَةٍ"
+        },
+        {
+          "ar": "الْعِلْمَ",
+          "fr": "la science",
+          "role": "maf3oul",
+          "racine": "علم",
+          "note": "accusatif"
+        },
+        {
+          "ar": "وَتَحْتَرِمُ",
+          "fr": "et respecte",
+          "role": "na3t",
+          "racine": "حرم",
+          "note": "forme VIII, coordonné"
+        },
+        {
+          "ar": "الْعُلَمَاءَ",
+          "fr": "les savants",
+          "role": "maf3oul",
+          "racine": "علم",
+          "note": "accusatif ; diptote : fatha, pas de tanwîn"
+        }
+      ],
+      "remarque": "صَارَ comme كَانَ : ism au nominatif (بَيْتُ), khabar à l'accusatif (رَمْزًا)."
+    }
+  ],
+  "questions": [
+    {
+      "q": "أَيْنَ أُسِّسَ بَيْتُ الْحِكْمَةِ؟",
+      "o": [
+        "فِي بَغْدَادَ",
+        "فِي دِمَشْقَ",
+        "فِي الْقَاهِرَةِ"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "La Maison de la sagesse a été fondée à Bagdad (فِي بَغْدَادَ)."
+    },
+    {
+      "q": "مِنْ أَيْنَ جَاءَتِ الْكُتُبُ الَّتِي تَرْجَمَهَا الْعُلَمَاءُ؟",
+      "o": [
+        "مِنَ الْيُونَانِ وَالْهِنْدِ وَفَارِسَ",
+        "مِنَ الصِّينِ وَالْيَابَانِ",
+        "مِنْ أَفْرِيقِيَا فَقَطْ"
+      ],
+      "i": "Regarde la deuxième phrase.",
+      "e": "Les livres venaient de Grèce, d'Inde et de Perse."
+    },
+    {
+      "q": "مَاذَا كَانَ يَنَالُ الْمُتَرْجِمُونَ؟",
+      "o": [
+        "مُكَافَأَةً كَبِيرَةً",
+        "بَيْتًا فِي الْقَصْرِ",
+        "لَا شَيْءَ"
+      ],
+      "i": "Cherche يَنَالُونَ dans la troisième phrase.",
+      "e": "Ils recevaient une grande récompense pour chaque livre achevé."
+    },
+    {
+      "q": "مَاذَا وَضَعَ الْعَالِمُ الرِّيَاضِيُّ؟",
+      "o": [
+        "أُسُسَ عِلْمِ الْجَبْرِ",
+        "أُسُسَ عِلْمِ الْفَلَكِ",
+        "أُسُسَ عِلْمِ الطِّبِّ"
+      ],
+      "i": "Lis la sixième phrase.",
+      "e": "Il a posé les bases de l'algèbre (عِلْمِ الْجَبْرِ)."
+    },
+    {
+      "q": "لِمَاذَا صَارَ بَيْتُ الْحِكْمَةِ رَمْزًا؟",
+      "o": [
+        "لِأَنَّهُ يُمَثِّلُ حَضَارَةً تُحِبُّ الْعِلْمَ",
+        "لِأَنَّهُ كَانَ أَكْبَرَ قَصْرٍ فِي الْعَالَمِ",
+        "لِأَنَّهُ بَنَاهُ الْأُورُوبِّيُّونَ"
+      ],
+      "i": "Relis la dernière phrase.",
+      "e": "Il est devenu le symbole d'une civilisation qui aime la science et respecte les savants."
+    }
+  ]
+}

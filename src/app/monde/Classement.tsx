@@ -174,7 +174,7 @@ export function Classement({ onRetour }: { onRetour: () => void }) {
           )}
           {moi && !moi.classement && (
             <div className="pt-rejoindre">
-              <p>Tu n&apos;apparais pas dans les classements. En les rejoignant, les autres verront ton prénom, l&apos;initiale de ton nom et ta photo Google (le même choix vaut pour le vocabulaire du Truchement).</p>
+              <p>Tu n&apos;apparais pas dans les classements. En les rejoignant, les autres verront ton prénom, l&apos;initiale de ton nom et ta photo Google (le même choix vaut pour le vocabulaire du Polyglotte).</p>
               <button type="button" className="bouton bouton-principal" disabled={envoi} onClick={() => rejoindre(true)}>
                 Rejoindre les classements
               </button>

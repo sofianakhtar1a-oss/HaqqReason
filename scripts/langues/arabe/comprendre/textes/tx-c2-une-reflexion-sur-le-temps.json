@@ -1,0 +1,658 @@
+{
+  "phrases": [
+    {
+      "ar": "مَا أَسْرَعَ مُرُورَ الْأَيَّامِ وَنَحْنُ فِي غَفْلَةٍ عَنْهَا!",
+      "fr": "Que la succession des jours est rapide, et nous sommes dans l'insouciance !",
+      "mots": [
+        {
+          "ar": "مَا",
+          "fr": "que !",
+          "role": "autre",
+          "racine": "",
+          "note": "مَا d'exclamation (« comme… ! »)"
+        },
+        {
+          "ar": "أَسْرَعَ",
+          "fr": "est rapide",
+          "role": "verbe",
+          "racine": "سرع",
+          "note": "forme d'exclamation : fatha finale"
+        },
+        {
+          "ar": "مُرُورَ",
+          "fr": "le passage de",
+          "role": "maf3oul",
+          "racine": "مرر",
+          "note": "accusatif : nom d'action, premier terme d'annexion"
+        },
+        {
+          "ar": "الْأَيَّامِ",
+          "fr": "les jours",
+          "role": "moudaf-ilayh",
+          "racine": "يوم",
+          "note": "génitif : pluriel brisé de يَوْم"
+        },
+        {
+          "ar": "وَنَحْنُ",
+          "fr": "et nous",
+          "role": "mubtada",
+          "racine": "",
+          "note": "وَاو de l'état + pronom sujet"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "غَفْلَةٍ",
+          "fr": "insouciance",
+          "role": "majrour",
+          "racine": "غفل",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "عَنْهَا",
+          "fr": "à son égard",
+          "role": "harf",
+          "racine": "",
+          "note": "عَنْ + ـهَا : à propos des jours"
+        }
+      ],
+      "remarque": "مَا أَسْرَعَ مُرُورَ الْأَيَّامِ : forme d'exclamation مَا أَفْعَلَ ; le verbe garde la fatha, et ce qui est admiré est à l'accusatif."
+    },
+    {
+      "ar": "نَرَى الطِّفْلَ يَلْعَبُ فِي الْحَارَةِ فَإِذَا هُوَ شَابٌّ، ثُمَّ إِذَا هُوَ شَيْخٌ يَتَوَكَّأُ عَلَى عَصَاهُ.",
+      "fr": "Nous voyons l'enfant jouer dans le quartier, et le voilà jeune homme, puis le voilà vieillard s'appuyant sur sa canne.",
+      "mots": [
+        {
+          "ar": "نَرَى",
+          "fr": "nous voyons",
+          "role": "verbe",
+          "racine": "رأي",
+          "note": "inaccompli : ى sans voyelle"
+        },
+        {
+          "ar": "الطِّفْلَ",
+          "fr": "l'enfant",
+          "role": "maf3oul",
+          "racine": "طفل",
+          "note": "accusatif"
+        },
+        {
+          "ar": "يَلْعَبُ",
+          "fr": "jouer",
+          "role": "hal",
+          "racine": "لعب",
+          "note": "inaccompli : proposition d'état"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْحَارَةِ",
+          "fr": "le quartier",
+          "role": "majrour",
+          "racine": "حور",
+          "note": "génitif"
+        },
+        {
+          "ar": "فَإِذَا",
+          "fr": "et voici que",
+          "role": "harf",
+          "racine": "",
+          "note": "إِذَا de surprise"
+        },
+        {
+          "ar": "هُوَ",
+          "fr": "il",
+          "role": "mubtada",
+          "racine": "",
+          "note": "pronom sujet"
+        },
+        {
+          "ar": "شَابٌّ",
+          "fr": "un jeune homme",
+          "role": "khabar",
+          "racine": "شبب",
+          "note": "nominatif : racine sourde, lettre doublée"
+        },
+        {
+          "ar": "ثُمَّ",
+          "fr": "puis",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction de succession"
+        },
+        {
+          "ar": "إِذَا",
+          "fr": "voici que",
+          "role": "harf",
+          "racine": "",
+          "note": "إِذَا de surprise"
+        },
+        {
+          "ar": "هُوَ",
+          "fr": "il",
+          "role": "mubtada",
+          "racine": "",
+          "note": "pronom sujet"
+        },
+        {
+          "ar": "شَيْخٌ",
+          "fr": "un vieillard",
+          "role": "khabar",
+          "racine": "شيخ",
+          "note": "nominatif indéfini"
+        },
+        {
+          "ar": "يَتَوَكَّأُ",
+          "fr": "s'appuyant",
+          "role": "hal",
+          "racine": "وكأ",
+          "note": "forme V : s'appuyer sur"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "sur",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "عَصَاهُ",
+          "fr": "sa canne",
+          "role": "majrour",
+          "racine": "عصو",
+          "note": "génitif + ـهُ ; l'alif maqṣūra devient alif"
+        }
+      ],
+      "remarque": "فَإِذَا هُوَ شَابٌّ : فَإِذَا de surprise suivi d'une phrase nominale (« et voici qu'il est… »)."
+    },
+    {
+      "ar": "وَلَعَلَّ سِرَّ الزَّمَنِ أَنَّهُ خَفِيٌّ لَا يُرَى، وَلَا يَظْهَرُ إِلَّا أَثَرُهُ فِي الْوُجُوهِ وَالْقُلُوبِ.",
+      "fr": "Peut-être le secret du temps est-il qu'il est invisible, et que seule sa trace paraît sur les visages et dans les cœurs.",
+      "mots": [
+        {
+          "ar": "وَلَعَلَّ",
+          "fr": "et peut-être",
+          "role": "harf",
+          "racine": "",
+          "note": "particule qui met son sujet à l'accusatif"
+        },
+        {
+          "ar": "سِرَّ",
+          "fr": "le secret de",
+          "role": "ism-inna",
+          "racine": "سرر",
+          "note": "accusatif, premier terme d'annexion"
+        },
+        {
+          "ar": "الزَّمَنِ",
+          "fr": "le temps",
+          "role": "moudaf-ilayh",
+          "racine": "زمن",
+          "note": "génitif"
+        },
+        {
+          "ar": "أَنَّهُ",
+          "fr": "qu'il",
+          "role": "khabar-inna",
+          "racine": "",
+          "note": "la proposition entière sert de prédicat à لَعَلَّ ; ـهُ est le sujet de أَنَّ"
+        },
+        {
+          "ar": "خَفِيٌّ",
+          "fr": "invisible",
+          "role": "khabar-inna",
+          "racine": "خفي",
+          "note": "nominatif : prédicat de أَنَّ"
+        },
+        {
+          "ar": "لَا",
+          "fr": "ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation"
+        },
+        {
+          "ar": "يُرَى",
+          "fr": "on le voit",
+          "role": "verbe",
+          "racine": "رأي",
+          "note": "passif : la voyelle de la première lettre est une damma"
+        },
+        {
+          "ar": "وَلَا",
+          "fr": "et ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation"
+        },
+        {
+          "ar": "يَظْهَرُ",
+          "fr": "apparaît",
+          "role": "verbe",
+          "racine": "ظهر",
+          "note": "inaccompli"
+        },
+        {
+          "ar": "إِلَّا",
+          "fr": "sinon",
+          "role": "harf",
+          "racine": "",
+          "note": "particule d'exception"
+        },
+        {
+          "ar": "أَثَرُهُ",
+          "fr": "sa trace",
+          "role": "fa3il",
+          "racine": "أثر",
+          "note": "nominatif : sujet après إِلَّا"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْوُجُوهِ",
+          "fr": "les visages",
+          "role": "majrour",
+          "racine": "وجه",
+          "note": "pluriel brisé de وَجْه"
+        },
+        {
+          "ar": "وَالْقُلُوبِ",
+          "fr": "et les cœurs",
+          "role": "majrour",
+          "racine": "قلب",
+          "note": "génitif coordonné"
+        }
+      ],
+      "remarque": "لَعَلَّ garde son sujet à l'accusatif (سِرَّ) ; son prédicat est ici toute la proposition en أَنَّهُ. إِلَّا après la négation exclut tout autre sujet."
+    },
+    {
+      "ar": "وَمَنْ تَأَمَّلَ أَدْرَكَ أَنَّ لِلْعُمْرِ مَوَاسِمَ كَمَوَاسِمِ الْأَرْضِ، فَمِنْهَا رَبِيعُ الصِّبَا وَخَرِيفُ الشَّيْخُوخَةِ.",
+      "fr": "Qui réfléchit comprend que la vie a des saisons comme celles de la terre : il y a le printemps de l'enfance et l'automne de la vieillesse.",
+      "mots": [
+        {
+          "ar": "وَمَنْ",
+          "fr": "et celui qui",
+          "role": "autre",
+          "racine": "",
+          "note": "nom conditionnel"
+        },
+        {
+          "ar": "تَأَمَّلَ",
+          "fr": "réfléchit",
+          "role": "verbe",
+          "racine": "أمل",
+          "note": "forme V"
+        },
+        {
+          "ar": "أَدْرَكَ",
+          "fr": "comprend",
+          "role": "verbe",
+          "racine": "درك",
+          "note": "forme IV : atteindre, comprendre"
+        },
+        {
+          "ar": "أَنَّ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule de l'accusatif"
+        },
+        {
+          "ar": "لِلْعُمْرِ",
+          "fr": "la vie a",
+          "role": "khabar-inna",
+          "racine": "عمر",
+          "note": "prédicat avancé : لِ + الْ"
+        },
+        {
+          "ar": "مَوَاسِمَ",
+          "fr": "des saisons",
+          "role": "ism-inna",
+          "racine": "وسم",
+          "note": "accusatif diptote : fatha"
+        },
+        {
+          "ar": "كَمَوَاسِمِ",
+          "fr": "comme les saisons de",
+          "role": "majrour",
+          "racine": "وسم",
+          "note": "كَ + génitif : premier terme d'annexion"
+        },
+        {
+          "ar": "الْأَرْضِ",
+          "fr": "la terre",
+          "role": "moudaf-ilayh",
+          "racine": "أرض",
+          "note": "génitif"
+        },
+        {
+          "ar": "فَمِنْهَا",
+          "fr": "il y a parmi elles",
+          "role": "khabar",
+          "racine": "",
+          "note": "مِنْ + ـهَا : prédicat avancé"
+        },
+        {
+          "ar": "رَبِيعُ",
+          "fr": "le printemps de",
+          "role": "mubtada",
+          "racine": "ربع",
+          "note": "nominatif : sujet retardé, premier terme d'annexion"
+        },
+        {
+          "ar": "الصِّبَا",
+          "fr": "l'enfance",
+          "role": "moudaf-ilayh",
+          "racine": "صبو",
+          "note": "génitif ; l'alif long est écrit sans voyelle"
+        },
+        {
+          "ar": "وَخَرِيفُ",
+          "fr": "et l'automne de",
+          "role": "mubtada",
+          "racine": "خرف",
+          "note": "nominatif coordonné"
+        },
+        {
+          "ar": "الشَّيْخُوخَةِ",
+          "fr": "la vieillesse",
+          "role": "moudaf-ilayh",
+          "racine": "شيخ",
+          "note": "génitif ; nom abstrait en ـُوخَة"
+        }
+      ],
+      "remarque": "فَمِنْهَا رَبِيعُ… : le prédicat avancé (مِنْهَا) précède le sujet ; les deux sujets sont au nominatif."
+    },
+    {
+      "ar": "فَمَنْ أَضَاعَ رَبِيعَهُ لَمْ يَجِدْ فِي خَرِيفِهِ إِلَّا الْحَسْرَةَ عَلَى مَا فَاتَ.",
+      "fr": "Qui a gâché son printemps ne trouvera dans son automne que le regret de ce qui est passé.",
+      "mots": [
+        {
+          "ar": "فَمَنْ",
+          "fr": "donc celui qui",
+          "role": "autre",
+          "racine": "",
+          "note": "nom conditionnel"
+        },
+        {
+          "ar": "أَضَاعَ",
+          "fr": "a gâché",
+          "role": "verbe",
+          "racine": "ضيع",
+          "note": "forme IV"
+        },
+        {
+          "ar": "رَبِيعَهُ",
+          "fr": "son printemps",
+          "role": "maf3oul",
+          "racine": "ربع",
+          "note": "accusatif + ـهُ"
+        },
+        {
+          "ar": "لَمْ",
+          "fr": "ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation du passé"
+        },
+        {
+          "ar": "يَجِدْ",
+          "fr": "trouve",
+          "role": "verbe",
+          "racine": "وجد",
+          "note": "apocopé"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "خَرِيفِهِ",
+          "fr": "son automne",
+          "role": "majrour",
+          "racine": "خرف",
+          "note": "génitif + ـهِ"
+        },
+        {
+          "ar": "إِلَّا",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule d'exception"
+        },
+        {
+          "ar": "الْحَسْرَةَ",
+          "fr": "le regret",
+          "role": "maf3oul",
+          "racine": "حسر",
+          "note": "accusatif"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "مَا",
+          "fr": "ce qui",
+          "role": "ism-mawsoul",
+          "racine": "",
+          "note": "relatif"
+        },
+        {
+          "ar": "فَاتَ",
+          "fr": "est passé",
+          "role": "verbe",
+          "racine": "فوت",
+          "note": "accompli"
+        }
+      ],
+      "remarque": "لَمْ يَجِدْ… إِلَّا الْحَسْرَةَ : l'exception après une négation ; le complément reste à l'accusatif."
+    },
+    {
+      "ar": "وَمَنْ عَمَّرَ أَيَّامَهُ بِالْخَيْرِ بَقِيَ ذِكْرُهُ بَعْدَ رَحِيلِهِ، فَالْعُمْرُ الْحَقِيقِيُّ يُقَاسُ بِمَا تَرَكْنَاهُ لَا بِمَا عِشْنَاهُ.",
+      "fr": "Qui remplit ses jours de bien voit son souvenir rester après son départ : la vraie vie se mesure à ce que nous laissons, non à ce que nous avons vécu.",
+      "mots": [
+        {
+          "ar": "وَمَنْ",
+          "fr": "et celui qui",
+          "role": "autre",
+          "racine": "",
+          "note": "nom conditionnel"
+        },
+        {
+          "ar": "عَمَّرَ",
+          "fr": "a rempli",
+          "role": "verbe",
+          "racine": "عمر",
+          "note": "forme II : faire prospérer"
+        },
+        {
+          "ar": "أَيَّامَهُ",
+          "fr": "ses jours",
+          "role": "maf3oul",
+          "racine": "يوم",
+          "note": "accusatif + ـهُ"
+        },
+        {
+          "ar": "بِالْخَيْرِ",
+          "fr": "de bien",
+          "role": "majrour",
+          "racine": "خير",
+          "note": "génitif"
+        },
+        {
+          "ar": "بَقِيَ",
+          "fr": "reste",
+          "role": "verbe",
+          "racine": "بقي",
+          "note": "accompli"
+        },
+        {
+          "ar": "ذِكْرُهُ",
+          "fr": "son souvenir",
+          "role": "fa3il",
+          "racine": "ذكر",
+          "note": "nominatif + ـهُ"
+        },
+        {
+          "ar": "بَعْدَ",
+          "fr": "après",
+          "role": "zarf",
+          "racine": "بعد",
+          "note": "accusatif : adverbe de temps"
+        },
+        {
+          "ar": "رَحِيلِهِ",
+          "fr": "son départ",
+          "role": "moudaf-ilayh",
+          "racine": "رحل",
+          "note": "génitif + ـهِ"
+        },
+        {
+          "ar": "فَالْعُمْرُ",
+          "fr": "la vie",
+          "role": "mubtada",
+          "racine": "عمر",
+          "note": "nominatif : sujet"
+        },
+        {
+          "ar": "الْحَقِيقِيُّ",
+          "fr": "véritable",
+          "role": "na3t",
+          "racine": "حقق",
+          "note": "nominatif : adjectif de relation"
+        },
+        {
+          "ar": "يُقَاسُ",
+          "fr": "se mesure",
+          "role": "khabar",
+          "racine": "قيس",
+          "note": "passif : prédicat verbal"
+        },
+        {
+          "ar": "بِمَا",
+          "fr": "à ce que",
+          "role": "majrour",
+          "racine": "",
+          "note": "بِ + مَا (relatif) : génitif de position"
+        },
+        {
+          "ar": "تَرَكْنَاهُ",
+          "fr": "nous avons laissé",
+          "role": "verbe",
+          "racine": "ترك",
+          "note": "accompli + نَا + ـهُ"
+        },
+        {
+          "ar": "لَا",
+          "fr": "et non",
+          "role": "harf",
+          "racine": "",
+          "note": "négation"
+        },
+        {
+          "ar": "بِمَا",
+          "fr": "à ce que",
+          "role": "majrour",
+          "racine": "",
+          "note": "بِ + مَا (relatif)"
+        },
+        {
+          "ar": "عِشْنَاهُ",
+          "fr": "nous avons vécu",
+          "role": "verbe",
+          "racine": "عيش",
+          "note": "accompli + نَا ; ـهُ reprend le relatif"
+        }
+      ],
+      "remarque": "يُقَاسُ est au passif ; بِمَا… لَا بِمَا… oppose deux compléments introduits par la même préposition."
+    }
+  ],
+  "questions": [
+    {
+      "q": "مَاذَا نَرَى الطِّفْلَ يَفْعَلُ فِي الْحَارَةِ؟",
+      "o": [
+        "يَلْعَبُ",
+        "يَدْرُسُ",
+        "يَنَامُ"
+      ],
+      "i": "Regarde la deuxième phrase.",
+      "e": "On voit l'enfant يَلْعَبُ, jouer dans le quartier."
+    },
+    {
+      "q": "لِمَاذَا يَبْدُو الزَّمَنُ خَفِيًّا؟",
+      "o": [
+        "لِأَنَّهُ لَا يُرَى",
+        "لِأَنَّهُ يَقِفُ",
+        "لِأَنَّهُ كَبِيرٌ"
+      ],
+      "i": "Relis la troisième phrase.",
+      "e": "Il est خَفِيٌّ لَا يُرَى : invisible, seule sa trace se voit."
+    },
+    {
+      "q": "أَيْنَ يَظْهَرُ أَثَرُ الزَّمَنِ؟",
+      "o": [
+        "فِي الْوُجُوهِ وَالْقُلُوبِ",
+        "فِي الْبِحَارِ",
+        "فِي الْأَسْوَاقِ"
+      ],
+      "i": "Regarde la fin de la troisième phrase.",
+      "e": "Sa trace paraît فِي الْوُجُوهِ وَالْقُلُوبِ, sur les visages et dans les cœurs."
+    },
+    {
+      "q": "بِمَاذَا شُبِّهَ الْعُمْرُ؟",
+      "o": [
+        "بِمَوَاسِمِ الْأَرْضِ",
+        "بِنَهْرٍ جَارٍ",
+        "بِسَيْفٍ قَاطِعٍ"
+      ],
+      "i": "Lis la quatrième phrase.",
+      "e": "La vie a des saisons comme celles de la terre (كَمَوَاسِمِ الْأَرْضِ)."
+    },
+    {
+      "q": "مَاذَا يَجِدُ مَنْ أَضَاعَ رَبِيعَهُ؟",
+      "o": [
+        "الْحَسْرَةَ",
+        "الرَّاحَةَ",
+        "الْأَصْدِقَاءَ"
+      ],
+      "i": "Lis la cinquième phrase.",
+      "e": "Il ne trouve dans son automne que الْحَسْرَةَ, le regret."
+    },
+    {
+      "q": "بِمَاذَا يُقَاسُ الْعُمْرُ الْحَقِيقِيُّ؟",
+      "o": [
+        "بِمَا تَرَكْنَاهُ",
+        "بِمَا عِشْنَاهُ",
+        "بِعَدَدِ السِّنِينَ"
+      ],
+      "i": "Lis la dernière phrase.",
+      "e": "La vraie vie se mesure à ce que nous laissons, non à ce que nous avons vécu."
+    }
+  ],
+  "id": "tx-c2-une-reflexion-sur-le-temps",
+  "niveau": "C2",
+  "titre": "تَأَمُّلٌ فِي الزَّمَنِ",
+  "titreFr": "Une réflexion sur le temps"
+}

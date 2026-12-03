@@ -1,0 +1,669 @@
+{
+  "id": "tx-b2-l-energie-solaire",
+  "niveau": "B2",
+  "titre": "الطَّاقَةُ الشَّمْسِيَّةُ",
+  "titreFr": "L'énergie solaire",
+  "phrases": [
+    {
+      "ar": "تُعَدُّ الطَّاقَةُ الشَّمْسِيَّةُ مِنْ أَنْظَفِ مَصَادِرِ الطَّاقَةِ الْمُتَجَدِّدَةِ فِي الْعَالَمِ.",
+      "fr": "L'énergie solaire est considérée comme l'une des sources d'énergie renouvelable les plus propres du monde.",
+      "mots": [
+        {
+          "ar": "تُعَدُّ",
+          "fr": "est comptée, est considérée",
+          "role": "verbe",
+          "racine": "عدد",
+          "note": "passif de عَدَّ ; verbe sourd"
+        },
+        {
+          "ar": "الطَّاقَةُ",
+          "fr": "l'énergie",
+          "role": "fa3il",
+          "racine": "طوق",
+          "note": "sujet du passif, nominatif"
+        },
+        {
+          "ar": "الشَّمْسِيَّةُ",
+          "fr": "solaire",
+          "role": "na3t",
+          "racine": "شمس",
+          "note": "adjectif relatif (ـِيَّةٌ), nominatif féminin"
+        },
+        {
+          "ar": "مِنْ",
+          "fr": "parmi",
+          "role": "harf",
+          "racine": "",
+          "note": "partitif"
+        },
+        {
+          "ar": "أَنْظَفِ",
+          "fr": "les plus propres",
+          "role": "majrour",
+          "racine": "نظف",
+          "note": "comparatif/superlatif (أَفْعَلُ), génitif après مِنْ"
+        },
+        {
+          "ar": "مَصَادِرِ",
+          "fr": "sources de",
+          "role": "moudaf-ilayh",
+          "racine": "صدر",
+          "note": "pluriel de مَصْدَرٌ, génitif ; le superlatif s'annexe à un pluriel"
+        },
+        {
+          "ar": "الطَّاقَةِ",
+          "fr": "l'énergie",
+          "role": "moudaf-ilayh",
+          "racine": "طوق",
+          "note": "génitif"
+        },
+        {
+          "ar": "الْمُتَجَدِّدَةِ",
+          "fr": "renouvelable",
+          "role": "na3t",
+          "racine": "جدد",
+          "note": "participe actif de la forme V, génitif, épithète de الطَّاقَةِ"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْعَالَمِ",
+          "fr": "le monde",
+          "role": "majrour",
+          "racine": "علم",
+          "note": "génitif"
+        }
+      ],
+      "remarque": "تُعَدُّ est au passif : الطَّاقَةُ en est le sujet (nā'ib al-fā'il) et reste au nominatif. مِنْ أَنْظَفِ مَصَادِرِ... : « parmi les plus propres sources »."
+    },
+    {
+      "ar": "تَعْتَمِدُ هَذِهِ التِّقْنِيَةُ عَلَى أَلْوَاحٍ خَاصَّةٍ تَمْتَصُّ أَشِعَّةَ الشَّمْسِ وَتُحَوِّلُهَا إِلَى كَهْرَبَاءَ.",
+      "fr": "Cette technologie repose sur des panneaux spéciaux qui absorbent les rayons du soleil et les transforment en électricité.",
+      "mots": [
+        {
+          "ar": "تَعْتَمِدُ",
+          "fr": "repose",
+          "role": "verbe",
+          "racine": "عمد",
+          "note": "forme VIII ; se construit avec عَلَى"
+        },
+        {
+          "ar": "هَذِهِ",
+          "fr": "cette",
+          "role": "ism-ishara",
+          "racine": "",
+          "note": "démonstratif féminin"
+        },
+        {
+          "ar": "التِّقْنِيَةُ",
+          "fr": "technologie",
+          "role": "fa3il",
+          "racine": "تقن",
+          "note": "sujet, nominatif ; défini après هَذِهِ"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "sur",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "أَلْوَاحٍ",
+          "fr": "des panneaux",
+          "role": "majrour",
+          "racine": "لوح",
+          "note": "génitif indéfini ; pluriel de لَوْحٌ"
+        },
+        {
+          "ar": "خَاصَّةٍ",
+          "fr": "spéciaux",
+          "role": "na3t",
+          "racine": "خصص",
+          "note": "féminin singulier (pluriel de chose), génitif"
+        },
+        {
+          "ar": "تَمْتَصُّ",
+          "fr": "qui absorbent",
+          "role": "na3t",
+          "racine": "مصص",
+          "note": "phrase verbale épithète de أَلْوَاحٍ ; verbe sourd"
+        },
+        {
+          "ar": "أَشِعَّةَ",
+          "fr": "les rayons de",
+          "role": "maf3oul",
+          "racine": "شعع",
+          "note": "accusatif ; pluriel de شُعَاعٌ"
+        },
+        {
+          "ar": "الشَّمْسِ",
+          "fr": "le soleil",
+          "role": "moudaf-ilayh",
+          "racine": "شمس",
+          "note": "génitif"
+        },
+        {
+          "ar": "وَتُحَوِّلُهَا",
+          "fr": "et les transforment",
+          "role": "verbe",
+          "racine": "حول",
+          "note": "forme II ; ـهَا = les (les rayons)"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "en",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "كَهْرَبَاءَ",
+          "fr": "électricité",
+          "role": "majrour",
+          "racine": "كهرب",
+          "note": "diptote (hamza après alif) : fatha au génitif ; racine de quatre lettres"
+        }
+      ],
+      "remarque": "Le verbe تَمْتَصُّ décrit أَلْوَاحٍ (indéfini) : une phrase verbale sert d'épithète à un nom indéfini, sans relatif."
+    },
+    {
+      "ar": "وَلَا تُسَبِّبُ هَذِهِ الطَّرِيقَةُ أَيَّ دُخَانٍ ضَارٍّ بِالْبِيئَةِ.",
+      "fr": "Cette méthode ne cause aucune fumée nuisible à l'environnement.",
+      "mots": [
+        {
+          "ar": "وَلَا",
+          "fr": "et ne ... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation de l'inaccompli"
+        },
+        {
+          "ar": "تُسَبِّبُ",
+          "fr": "cause",
+          "role": "verbe",
+          "racine": "سبب",
+          "note": "forme II ; féminin car le sujet suit et est féminin"
+        },
+        {
+          "ar": "هَذِهِ",
+          "fr": "cette",
+          "role": "ism-ishara",
+          "racine": "",
+          "note": "démonstratif féminin"
+        },
+        {
+          "ar": "الطَّرِيقَةُ",
+          "fr": "méthode",
+          "role": "fa3il",
+          "racine": "طرق",
+          "note": "sujet, nominatif"
+        },
+        {
+          "ar": "أَيَّ",
+          "fr": "aucune",
+          "role": "maf3oul",
+          "racine": "أيي",
+          "note": "accusatif ; annexé au nom suivant"
+        },
+        {
+          "ar": "دُخَانٍ",
+          "fr": "fumée",
+          "role": "moudaf-ilayh",
+          "racine": "دخن",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "ضَارٍّ",
+          "fr": "nuisible",
+          "role": "na3t",
+          "racine": "ضرر",
+          "note": "participe actif d'un verbe sourd, génitif"
+        },
+        {
+          "ar": "بِالْبِيئَةِ",
+          "fr": "à l'environnement",
+          "role": "majrour",
+          "racine": "بوأ",
+          "note": "بِ + génitif ; ici le complément de ضَارٍّ"
+        }
+      ],
+      "remarque": "أَيَّ + nom indéfini = « aucun » après une négation ; أَيَّ prend l'accusatif car il est l'objet."
+    },
+    {
+      "ar": "لِذَلِكَ بَدَأَتْ دُوَلٌ كَثِيرَةٌ تَبْنِي مَحَطَّاتٍ ضَخْمَةً فِي الصَّحَارِي الْمُشْمِسَةِ.",
+      "fr": "C'est pourquoi de nombreux pays ont commencé à construire d'énormes centrales dans les déserts ensoleillés.",
+      "mots": [
+        {
+          "ar": "لِذَلِكَ",
+          "fr": "c'est pourquoi",
+          "role": "ism-ishara",
+          "racine": "",
+          "note": "لِ + ذَلِكَ (cela)"
+        },
+        {
+          "ar": "بَدَأَتْ",
+          "fr": "ont commencé",
+          "role": "verbe",
+          "racine": "بدأ",
+          "note": "accompli féminin (ـَتْ)"
+        },
+        {
+          "ar": "دُوَلٌ",
+          "fr": "des pays",
+          "role": "fa3il",
+          "racine": "دول",
+          "note": "sujet, nominatif ; pluriel de دَوْلَةٌ"
+        },
+        {
+          "ar": "كَثِيرَةٌ",
+          "fr": "nombreux",
+          "role": "na3t",
+          "racine": "كثر",
+          "note": "féminin singulier, nominatif"
+        },
+        {
+          "ar": "تَبْنِي",
+          "fr": "à construire",
+          "role": "verbe",
+          "racine": "بني",
+          "note": "inaccompli ; complète بَدَأَتْ"
+        },
+        {
+          "ar": "مَحَطَّاتٍ",
+          "fr": "des centrales",
+          "role": "maf3oul",
+          "racine": "حطط",
+          "note": "accusatif pluriel féminin sain (kasra + tanwîn)"
+        },
+        {
+          "ar": "ضَخْمَةً",
+          "fr": "énormes",
+          "role": "na3t",
+          "racine": "ضخم",
+          "note": "féminin singulier, accusatif"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الصَّحَارِي",
+          "fr": "les déserts",
+          "role": "majrour",
+          "racine": "صحر",
+          "note": "diptote, défini : kasra (voyelle invisible, ي final)"
+        },
+        {
+          "ar": "الْمُشْمِسَةِ",
+          "fr": "ensoleillés",
+          "role": "na3t",
+          "racine": "شمس",
+          "note": "participe actif de la forme IV, féminin génitif"
+        }
+      ],
+      "remarque": "بَدَأَتْ دُوَلٌ... تَبْنِي : après بَدَأَ, le verbe à l'inaccompli (تَبْنِي) dit ce qu'on commence à faire."
+    },
+    {
+      "ar": "وَتُوَفِّرُ هَذِهِ الْمَحَطَّاتُ الْكَهْرَبَاءَ لِآلَافِ الْبُيُوتِ دُونَ أَنْ تَسْتَهْلِكَ الْوَقُودَ.",
+      "fr": "Ces centrales fournissent l'électricité à des milliers de foyers sans consommer de combustible.",
+      "mots": [
+        {
+          "ar": "وَتُوَفِّرُ",
+          "fr": "et fournissent",
+          "role": "verbe",
+          "racine": "وفر",
+          "note": "forme II"
+        },
+        {
+          "ar": "هَذِهِ",
+          "fr": "ces",
+          "role": "ism-ishara",
+          "racine": "",
+          "note": "démonstratif"
+        },
+        {
+          "ar": "الْمَحَطَّاتُ",
+          "fr": "centrales",
+          "role": "fa3il",
+          "racine": "حطط",
+          "note": "nominatif ; pluriel de مَحَطَّةٌ"
+        },
+        {
+          "ar": "الْكَهْرَبَاءَ",
+          "fr": "l'électricité",
+          "role": "maf3oul",
+          "racine": "كهرب",
+          "note": "accusatif ; diptote (fatha, pas de tanwîn)"
+        },
+        {
+          "ar": "لِآلَافِ",
+          "fr": "à des milliers de",
+          "role": "majrour",
+          "racine": "ألف",
+          "note": "لِ + génitif ; pluriel de أَلْفٌ"
+        },
+        {
+          "ar": "الْبُيُوتِ",
+          "fr": "foyers",
+          "role": "moudaf-ilayh",
+          "racine": "بيت",
+          "note": "génitif ; pluriel de بَيْتٌ"
+        },
+        {
+          "ar": "دُونَ",
+          "fr": "sans",
+          "role": "zarf",
+          "racine": "دون",
+          "note": "adverbe annexé à أَنْ + verbe"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction + subjonctif"
+        },
+        {
+          "ar": "تَسْتَهْلِكَ",
+          "fr": "elles consomment",
+          "role": "verbe",
+          "racine": "هلك",
+          "note": "forme X, subjonctif (ـَ)"
+        },
+        {
+          "ar": "الْوَقُودَ",
+          "fr": "le combustible",
+          "role": "maf3oul",
+          "racine": "وقد",
+          "note": "accusatif"
+        }
+      ],
+      "remarque": "دُونَ أَنْ تَسْتَهْلِكَ : « sans que / sans » + subjonctif ; دُونَ est ici un nom annexé à أَنْ + verbe."
+    },
+    {
+      "ar": "وَيَسْتَطِيعُ أَصْحَابُ الْمَنَازِلِ أَيْضًا تَرْكِيبَ أَلْوَاحٍ صَغِيرَةٍ فَوْقَ سُطُوحِهِمْ.",
+      "fr": "Les propriétaires de maisons peuvent aussi installer de petits panneaux sur leurs toits.",
+      "mots": [
+        {
+          "ar": "وَيَسْتَطِيعُ",
+          "fr": "et peuvent",
+          "role": "verbe",
+          "racine": "طوع",
+          "note": "forme X"
+        },
+        {
+          "ar": "أَصْحَابُ",
+          "fr": "les propriétaires de",
+          "role": "fa3il",
+          "racine": "صحب",
+          "note": "sujet, nominatif ; pluriel de صَاحِبٌ"
+        },
+        {
+          "ar": "الْمَنَازِلِ",
+          "fr": "les maisons",
+          "role": "moudaf-ilayh",
+          "racine": "نزل",
+          "note": "génitif ; pluriel de مَنْزِلٌ"
+        },
+        {
+          "ar": "أَيْضًا",
+          "fr": "aussi",
+          "role": "autre",
+          "racine": "أيض",
+          "note": "adverbe invariable, accusatif"
+        },
+        {
+          "ar": "تَرْكِيبَ",
+          "fr": "l'installation de",
+          "role": "maf3oul",
+          "racine": "ركب",
+          "note": "maṣdar de la forme II, accusatif"
+        },
+        {
+          "ar": "أَلْوَاحٍ",
+          "fr": "panneaux",
+          "role": "moudaf-ilayh",
+          "racine": "لوح",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "صَغِيرَةٍ",
+          "fr": "petits",
+          "role": "na3t",
+          "racine": "صغر",
+          "note": "féminin, génitif"
+        },
+        {
+          "ar": "فَوْقَ",
+          "fr": "au-dessus de",
+          "role": "zarf",
+          "racine": "فوق",
+          "note": "accusatif ; annexé au nom suivant"
+        },
+        {
+          "ar": "سُطُوحِهِمْ",
+          "fr": "leurs toits",
+          "role": "moudaf-ilayh",
+          "racine": "سطح",
+          "note": "génitif ; pluriel de سَطْحٌ"
+        }
+      ],
+      "remarque": "تَرْكِيبَ أَلْوَاحٍ : maṣdar (forme II) à l'accusatif, objet de يَسْتَطِيعُ, annexé à un pluriel au génitif."
+    },
+    {
+      "ar": "وَبِذَلِكَ تَنْخَفِضُ فَوَاتِيرُهُمْ وَيَقِلُّ تَلَوُّثُ الْهَوَاءِ فِي الْمُدُنِ.",
+      "fr": "Ainsi leurs factures baissent et la pollution de l'air diminue dans les villes.",
+      "mots": [
+        {
+          "ar": "وَبِذَلِكَ",
+          "fr": "et ainsi",
+          "role": "ism-ishara",
+          "racine": "",
+          "note": "بِ + ذَلِكَ (cela)"
+        },
+        {
+          "ar": "تَنْخَفِضُ",
+          "fr": "baissent",
+          "role": "verbe",
+          "racine": "خفض",
+          "note": "forme VII"
+        },
+        {
+          "ar": "فَوَاتِيرُهُمْ",
+          "fr": "leurs factures",
+          "role": "fa3il",
+          "racine": "",
+          "note": "nominatif ; mot emprunté, pluriel de فَاتُورَةٌ"
+        },
+        {
+          "ar": "وَيَقِلُّ",
+          "fr": "et diminue",
+          "role": "verbe",
+          "racine": "قلل",
+          "note": "verbe sourd à l'inaccompli"
+        },
+        {
+          "ar": "تَلَوُّثُ",
+          "fr": "la pollution de",
+          "role": "fa3il",
+          "racine": "لوث",
+          "note": "maṣdar de la forme V, nominatif"
+        },
+        {
+          "ar": "الْهَوَاءِ",
+          "fr": "l'air",
+          "role": "moudaf-ilayh",
+          "racine": "هوي",
+          "note": "génitif"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْمُدُنِ",
+          "fr": "les villes",
+          "role": "majrour",
+          "racine": "مدن",
+          "note": "génitif ; pluriel de مَدِينَةٌ"
+        }
+      ],
+      "remarque": "Les sujets sont des choses : فَوَاتِيرُهُمْ (pluriel de chose) prend un verbe au féminin singulier."
+    },
+    {
+      "ar": "غَيْرَ أَنَّ هَذِهِ الطَّاقَةَ لَا تَعْمَلُ فِي اللَّيْلِ وَتَحْتَاجُ إِلَى بَطَّارِيَّاتٍ قَوِيَّةٍ.",
+      "fr": "Cependant cette énergie ne fonctionne pas la nuit et a besoin de batteries puissantes.",
+      "mots": [
+        {
+          "ar": "غَيْرَ",
+          "fr": "cependant",
+          "role": "harf",
+          "racine": "",
+          "note": "accusatif, annexé à أَنَّ"
+        },
+        {
+          "ar": "أَنَّ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "met le sujet à l'accusatif"
+        },
+        {
+          "ar": "هَذِهِ",
+          "fr": "cette",
+          "role": "ism-ishara",
+          "racine": "",
+          "note": "démonstratif féminin"
+        },
+        {
+          "ar": "الطَّاقَةَ",
+          "fr": "énergie",
+          "role": "ism-inna",
+          "racine": "طوق",
+          "note": "accusatif"
+        },
+        {
+          "ar": "لَا",
+          "fr": "ne ... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation"
+        },
+        {
+          "ar": "تَعْمَلُ",
+          "fr": "fonctionne",
+          "role": "khabar-inna",
+          "racine": "عمل",
+          "note": "prédicat de أَنَّ"
+        },
+        {
+          "ar": "فِي",
+          "fr": "pendant",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "اللَّيْلِ",
+          "fr": "la nuit",
+          "role": "majrour",
+          "racine": "ليل",
+          "note": "génitif ; ال solaire devant ل"
+        },
+        {
+          "ar": "وَتَحْتَاجُ",
+          "fr": "et a besoin",
+          "role": "khabar-inna",
+          "racine": "حوج",
+          "note": "second prédicat de أَنَّ"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "بَطَّارِيَّاتٍ",
+          "fr": "batteries",
+          "role": "majrour",
+          "racine": "",
+          "note": "mot emprunté ; pluriel féminin sain au génitif (kasra + tanwîn)"
+        },
+        {
+          "ar": "قَوِيَّةٍ",
+          "fr": "puissantes",
+          "role": "na3t",
+          "racine": "قوي",
+          "note": "féminin, génitif"
+        }
+      ],
+      "remarque": "غَيْرَ أَنَّ : « toutefois que » ; le sujet de أَنَّ (الطَّاقَةَ) est à l'accusatif et ses deux prédicats sont des verbes."
+    }
+  ],
+  "questions": [
+    {
+      "q": "مَاذَا تَفْعَلُ الْأَلْوَاحُ الشَّمْسِيَّةُ؟",
+      "o": [
+        "تُحَوِّلُ أَشِعَّةَ الشَّمْسِ إِلَى كَهْرَبَاءَ",
+        "تَصْنَعُ الْوَقُودَ مِنَ الْمَاءِ",
+        "تُسَخِّنُ الْهَوَاءَ فِي الْبُيُوتِ"
+      ],
+      "i": "Relis la deuxième phrase.",
+      "e": "Les panneaux absorbent les rayons du soleil et les transforment en électricité."
+    },
+    {
+      "q": "لِمَاذَا تُعَدُّ هَذِهِ الطَّاقَةُ نَظِيفَةً؟",
+      "o": [
+        "لِأَنَّهَا لَا تُسَبِّبُ دُخَانًا ضَارًّا",
+        "لِأَنَّهَا تَعْمَلُ فِي اللَّيْلِ",
+        "لِأَنَّهَا رَخِيصَةٌ جِدًّا"
+      ],
+      "i": "Regarde la troisième phrase.",
+      "e": "Elle est propre car elle ne cause aucune fumée nuisible (لَا تُسَبِّبُ أَيَّ دُخَانٍ ضَارٍّ)."
+    },
+    {
+      "q": "أَيْنَ تَبْنِي الدُّوَلُ مَحَطَّاتِهَا الضَّخْمَةَ؟",
+      "o": [
+        "فِي الصَّحَارِي الْمُشْمِسَةِ",
+        "فِي وَسَطِ الْمُدُنِ",
+        "عَلَى ضِفَافِ الْأَنْهَارِ"
+      ],
+      "i": "Cherche الصَّحَارِي dans la quatrième phrase.",
+      "e": "Les centrales sont construites dans les déserts ensoleillés."
+    },
+    {
+      "q": "مَا فَائِدَةُ الْأَلْوَاحِ الصَّغِيرَةِ لِأَصْحَابِ الْمَنَازِلِ؟",
+      "o": [
+        "تَنْخَفِضُ فَوَاتِيرُهُمْ",
+        "يَشْتَرُونَ سَيَّارَةً جَدِيدَةً",
+        "يَسْكُنُونَ فِي الصَّحْرَاءِ"
+      ],
+      "i": "Lis les sixième et septième phrases.",
+      "e": "Leurs factures baissent (تَنْخَفِضُ فَوَاتِيرُهُمْ)."
+    },
+    {
+      "q": "مَا عَيْبُ هَذِهِ الطَّاقَةِ؟",
+      "o": [
+        "لَا تَعْمَلُ فِي اللَّيْلِ",
+        "تُسَبِّبُ التَّلَوُّثَ",
+        "لَا تَحْتَاجُ إِلَى شَيْءٍ"
+      ],
+      "i": "Relis la dernière phrase.",
+      "e": "Elle ne fonctionne pas la nuit et demande des batteries puissantes."
+    }
+  ]
+}

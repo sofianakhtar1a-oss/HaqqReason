@@ -51,7 +51,7 @@ export const TRAVAIL = themeAr(
 طَلَبَ | demander, solliciter | v | B1 | ṭalaba | يَطْلُبُ · طَلَبٌ | طَلَبْتُ مِنَ الْمُدِيرِ إِجَازَةً. | J'ai demandé un congé au directeur.
 أَنْجَزَ | accomplir, achever | v | B1 | anjaza | يُنْجِزُ · إِنْجَازٌ | أَنْجَزْنَا الْعَمَلَ قَبْلَ الْمَوْعِدِ. | Nous avons achevé le travail avant l'échéance.
 نَاجِحٌ | réussi, prospère | adj | B1 | nājiḥ | نَاجِحَةٌ · نَاجِحُونَ | هُوَ تَاجِرٌ نَاجِحٌ. | C'est un commerçant prospère.
-وَقَّعَ | signer | v | B2 | waqqaʿa | يُوَقِّعُ · تَوْقِيعٌ | وَقَّعَ الْمُدِيرُ الْوَرَقَةَ. | Le directeur a signé le document.
+وَقَّعَ | signer | v | B2 | waqqaʿa | يُوَقِّعُ · تَوْقِيعٌ | وَقَّعَ الْمُدِيرُ الْعَقْدَ. | Le directeur a signé le contrat.
 اِسْتَقَالَ | démissionner | v | B2 | istaqāla | يَسْتَقِيلُ · اِسْتِقَالَةٌ | اِسْتَقَالَ الْمُوَظَّفُ مِنَ الشَّرِكَةِ. | L'employé a démissionné de l'entreprise.
 تَقَاعَدَ | prendre sa retraite | v | B2 | taqāʿada | يَتَقَاعَدُ · تَقَاعُدٌ | تَقَاعَدَ جَدِّي مِنَ الْعَمَلِ مُنْذُ سَنَوَاتٍ. | Mon grand-père a pris sa retraite il y a des années.
 `,

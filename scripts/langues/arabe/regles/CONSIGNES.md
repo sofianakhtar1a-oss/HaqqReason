@@ -181,3 +181,31 @@ Pour chaque section (`conjugaison` ou `grammaire`) et chaque palier (`a` = A1-A2
    nombre de questions et d'exercices, la vocalisation de l'arabe, les morceaux colorés.
 2. Le contrôleur ne voit pas tout : **relis chaque phrase arabe deux fois** (harakat, iʿrāb, accords) et
    chaque question (la bonne réponse est-elle vraiment la seule bonne ?). En cas de doute, simplifie.
+
+## Les leçons ajoutées (« plus »)
+
+Pour rendre le parcours complet, on **ajoute** des leçons entre celles qui existent, sans rien retirer
+ni modifier. Elles vont dans des fichiers à part, pour chaque section et chaque palier :
+
+1. `src/lib/regles/arabe/<section>-plus-<palier>.ts` : une liste d'**ajouts** `{ apres, lecon }` :
+
+   ```ts
+   import type { Ajout } from "../types";
+   export const AR_CONJUGAISON_PLUS_A: Ajout[] = [
+     { apres: "ar-inaccompli", lecon: { id: "ar-voyelle-inaccompli", niveau: "A1", … } },
+   ];
+   ```
+
+   `apres` nomme la leçon (déjà là, ou ajoutée plus haut dans la même liste) **du même niveau** après
+   laquelle la nouvelle se place. Quand plusieurs leçons nouvelles se suivent, chaîne-les : la
+   deuxième se place après la première (`apres: "<id de la première>"`), sinon elles s'inverseraient.
+2. `src/lib/regles/cours/ar-<section>-plus-<palier>.ts` : `export const COURS: Record<string, Cours> = { … }`.
+3. `src/lib/regles/entrainement/ar-<section>-plus-<niveau>.json` : `{ "<id>": [ exercices… ] }`.
+
+Une leçon ajoutée a exactement la même forme qu'une autre (déclic, démonstration de 4 à 6 étapes, défi
+de 6 à 8 questions, secret, explication, au moins 15 exercices des cinq types avec `d`). Elle ne
+répète pas une leçon existante : lis d'abord les leçons du palier pour t'appuyer sur ce qui est déjà
+enseigné, et renvoie-y dans l'explication si utile.
+
+Contrôle : `npx tsx scripts/langues/arabe/regles/valider.mts <section> <palier> plus` doit finir sur
+« Tout est bon. ».

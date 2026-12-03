@@ -128,6 +128,7 @@ for (const id of ids) {
     mots,
     minutes: Math.max(5, Math.round(mots / (VITESSE[meta.niveau] ?? 55))),
     chapitres: pages.filter((p) => p.t).length,
+    ...(meta.longue ? { longue: true } : {}),
     version,
   });
   console.log(`OK ${id} : ${meta.niveau}, ${pages.length} pages, ${mots} mots, ${table.length} gloses, ${Math.round(Buffer.byteLength(texte) / 1024)} Ko`);

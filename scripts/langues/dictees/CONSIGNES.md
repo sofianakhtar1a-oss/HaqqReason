@@ -73,3 +73,21 @@ d'argent, pas de sujet religieux polémique, rien sur le poids ou les régimes.
 sur « 0 problème(s) ». Il vérifie le format, les 20 dictées de 8 phrases, les longueurs, les signes
 permis, les noms propres, le piège, les doublons, et signale (sans bloquer) les mots que les
 listes du module rangent au-dessus du niveau.
+
+## Les dictées longues
+
+À côté des 20 dictées courtes, chaque niveau a **10 dictées longues** : un **vrai texte suivi de
+15 phrases** (un récit, une lettre, un portrait, une scène, un petit article), où chaque phrase
+s'enchaîne avec la précédente. L'élève peut le réécouter en entier, plus lentement, ou morceau par
+morceau : c'est un entraînement d'endurance, plus proche d'une vraie dictée scolaire.
+
+- Fichier : `scripts/langues/dictees/sortie/longues/<niveau>.json`, même format que les courtes
+  (`niveau`, `dictees` avec `n` de 1 à 10, `titre`, `piege`, `phrases`), mais **15 phrases** par dictée.
+- Les phrases gardent les longueurs du niveau ; le total de la dictée va de : A1 84 à 128 mots,
+  A2 103 à 170, B1 140 à 206, B2 159 à 235, C1 178 à 262, C2 196 à 291.
+- Un seul sujet et un seul fil du début à la fin (des personnages, des lieux, un moment) ; des
+  liaisons naturelles d'une phrase à l'autre (then, later, however, because of that…).
+- Sujets variés, différents des dictées courtes ; **aucune phrase reprise** d'une dictée courte
+  (le contrôle la refuse).
+- Contrôle : `npx tsx scripts/langues/dictees/valider.mts --longues <niveau>` doit finir sur
+  « 0 problème(s) ».

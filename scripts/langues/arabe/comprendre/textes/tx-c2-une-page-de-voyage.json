@@ -1,0 +1,592 @@
+{
+  "phrases": [
+    {
+      "ar": "خَرَجْتُ مِنَ الْمَدِينَةِ عِنْدَ الْفَجْرِ وَالْقَافِلَةُ تَتَهَيَّأُ لِلرَّحِيلِ.",
+      "fr": "Je quittai la ville à l'aube, alors que la caravane se préparait au départ.",
+      "mots": [
+        {
+          "ar": "خَرَجْتُ",
+          "fr": "je sortis",
+          "role": "verbe",
+          "racine": "خرج",
+          "note": "accompli + ـتُ (je)"
+        },
+        {
+          "ar": "مِنَ",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "مِنْ avec fatha devant ال"
+        },
+        {
+          "ar": "الْمَدِينَةِ",
+          "fr": "la ville",
+          "role": "majrour",
+          "racine": "مدن",
+          "note": "génitif"
+        },
+        {
+          "ar": "عِنْدَ",
+          "fr": "à",
+          "role": "zarf",
+          "racine": "عند",
+          "note": "accusatif : adverbe de temps"
+        },
+        {
+          "ar": "الْفَجْرِ",
+          "fr": "l'aube",
+          "role": "moudaf-ilayh",
+          "racine": "فجر",
+          "note": "génitif : complément du nom"
+        },
+        {
+          "ar": "وَالْقَافِلَةُ",
+          "fr": "et la caravane",
+          "role": "mubtada",
+          "racine": "قفل",
+          "note": "وَاو de l'état + nominatif : sujet"
+        },
+        {
+          "ar": "تَتَهَيَّأُ",
+          "fr": "se préparait",
+          "role": "khabar",
+          "racine": "هيأ",
+          "note": "forme V : se préparer ; prédicat verbal"
+        },
+        {
+          "ar": "لِلرَّحِيلِ",
+          "fr": "au départ",
+          "role": "majrour",
+          "racine": "رحل",
+          "note": "لِ + الرَّ : لِلرَّ ; génitif"
+        }
+      ],
+      "remarque": "وَالْقَافِلَةُ تَتَهَيَّأُ : la proposition nominale introduite par وَ décrit les circonstances (proposition d'état)."
+    },
+    {
+      "ar": "كَانَ الطَّرِيقُ طَوِيلًا شَاقًّا، تَتَخَلَّلُهُ رِمَالٌ نَاعِمَةٌ وَجِبَالٌ شَامِخَةٌ.",
+      "fr": "La route était longue et pénible, entrecoupée de sables fins et de montagnes altières.",
+      "mots": [
+        {
+          "ar": "كَانَ",
+          "fr": "était",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "verbe d'état"
+        },
+        {
+          "ar": "الطَّرِيقُ",
+          "fr": "la route",
+          "role": "ism-kana",
+          "racine": "طرق",
+          "note": "nominatif : sujet de كَانَ"
+        },
+        {
+          "ar": "طَوِيلًا",
+          "fr": "longue",
+          "role": "khabar-kana",
+          "racine": "طول",
+          "note": "accusatif : prédicat"
+        },
+        {
+          "ar": "شَاقًّا",
+          "fr": "pénible",
+          "role": "khabar-kana",
+          "racine": "شقق",
+          "note": "accusatif : nom d'agent d'une racine sourde, tanwīn sur la lettre doublée"
+        },
+        {
+          "ar": "تَتَخَلَّلُهُ",
+          "fr": "l'entrecoupaient",
+          "role": "hal",
+          "racine": "خلل",
+          "note": "forme V ; ـهُ = la route"
+        },
+        {
+          "ar": "رِمَالٌ",
+          "fr": "des sables",
+          "role": "fa3il",
+          "racine": "رمل",
+          "note": "pluriel de رَمْل, nominatif indéfini"
+        },
+        {
+          "ar": "نَاعِمَةٌ",
+          "fr": "fins",
+          "role": "na3t",
+          "racine": "نعم",
+          "note": "nominatif féminin : adjectif d'un pluriel de choses"
+        },
+        {
+          "ar": "وَجِبَالٌ",
+          "fr": "et des montagnes",
+          "role": "fa3il",
+          "racine": "جبل",
+          "note": "pluriel brisé de جَبَل, nominatif"
+        },
+        {
+          "ar": "شَامِخَةٌ",
+          "fr": "altières",
+          "role": "na3t",
+          "racine": "شمخ",
+          "note": "nominatif féminin"
+        }
+      ],
+      "remarque": "Deux prédicats de كَانَ (طَوِيلًا شَاقًّا) à l'accusatif ; تَتَخَلَّلُهُ est une proposition d'état dont le sujet est placé après le verbe."
+    },
+    {
+      "ar": "وَكُنَّا نَسِيرُ لَيْلًا لِنَتَّقِيَ الْحَرَّ، وَنَسْتَرِيحُ نَهَارًا تَحْتَ ظِلِّ الْخِيَامِ.",
+      "fr": "Nous marchions de nuit pour éviter la chaleur et nous reposions de jour à l'ombre des tentes.",
+      "mots": [
+        {
+          "ar": "وَكُنَّا",
+          "fr": "et nous étions",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "accompli + نَا (nous)"
+        },
+        {
+          "ar": "نَسِيرُ",
+          "fr": "nous marchions",
+          "role": "khabar-kana",
+          "racine": "سير",
+          "note": "inaccompli : prédicat verbal de كَانَ"
+        },
+        {
+          "ar": "لَيْلًا",
+          "fr": "de nuit",
+          "role": "zarf",
+          "racine": "ليل",
+          "note": "accusatif adverbial"
+        },
+        {
+          "ar": "لِنَتَّقِيَ",
+          "fr": "pour éviter",
+          "role": "verbe",
+          "racine": "وقي",
+          "note": "forme VIII au subjonctif : لِ + fatha sur le يَاء"
+        },
+        {
+          "ar": "الْحَرَّ",
+          "fr": "la chaleur",
+          "role": "maf3oul",
+          "racine": "حرر",
+          "note": "accusatif ; lettre doublée avec chadda"
+        },
+        {
+          "ar": "وَنَسْتَرِيحُ",
+          "fr": "et nous nous reposions",
+          "role": "verbe",
+          "racine": "روح",
+          "note": "forme X : se reposer"
+        },
+        {
+          "ar": "نَهَارًا",
+          "fr": "de jour",
+          "role": "zarf",
+          "racine": "نهر",
+          "note": "accusatif adverbial"
+        },
+        {
+          "ar": "تَحْتَ",
+          "fr": "sous",
+          "role": "zarf",
+          "racine": "تحت",
+          "note": "accusatif : adverbe de lieu"
+        },
+        {
+          "ar": "ظِلِّ",
+          "fr": "l'ombre de",
+          "role": "moudaf-ilayh",
+          "racine": "ظلل",
+          "note": "génitif, premier terme d'annexion"
+        },
+        {
+          "ar": "الْخِيَامِ",
+          "fr": "les tentes",
+          "role": "moudaf-ilayh",
+          "racine": "خيم",
+          "note": "pluriel brisé de خَيْمَة, génitif"
+        }
+      ],
+      "remarque": "كُنَّا نَسِيرُ : كَانَ + inaccompli exprime l'habitude dans le passé ; لِنَتَّقِيَ est au subjonctif après لِ de but."
+    },
+    {
+      "ar": "وَذَاتَ مَسَاءٍ بَلَغْنَا وَاحَةً خَضْرَاءَ فَرَأَيْنَا نَخْلًا بَاسِقًا وَعَيْنًا تَجْرِي بَيْنَ الصُّخُورِ.",
+      "fr": "Un soir, nous atteignîmes une oasis verdoyante, où nous vîmes des palmiers élancés et une source coulant parmi les rochers.",
+      "mots": [
+        {
+          "ar": "وَذَاتَ",
+          "fr": "et un",
+          "role": "zarf",
+          "racine": "",
+          "note": "ذَاتَ مَسَاءٍ : « un soir » ; accusatif adverbial"
+        },
+        {
+          "ar": "مَسَاءٍ",
+          "fr": "soir",
+          "role": "moudaf-ilayh",
+          "racine": "مسي",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "بَلَغْنَا",
+          "fr": "nous atteignîmes",
+          "role": "verbe",
+          "racine": "بلغ",
+          "note": "accompli + نَا (nous)"
+        },
+        {
+          "ar": "وَاحَةً",
+          "fr": "une oasis",
+          "role": "maf3oul",
+          "racine": "",
+          "note": "accusatif indéfini"
+        },
+        {
+          "ar": "خَضْرَاءَ",
+          "fr": "verdoyante",
+          "role": "na3t",
+          "racine": "خضر",
+          "note": "accusatif diptote (fatha, sans tanwīn)"
+        },
+        {
+          "ar": "فَرَأَيْنَا",
+          "fr": "et nous vîmes",
+          "role": "verbe",
+          "racine": "رأي",
+          "note": "accompli + نَا"
+        },
+        {
+          "ar": "نَخْلًا",
+          "fr": "des palmiers",
+          "role": "maf3oul",
+          "racine": "نخل",
+          "note": "nom collectif, accusatif"
+        },
+        {
+          "ar": "بَاسِقًا",
+          "fr": "élancés",
+          "role": "na3t",
+          "racine": "بسق",
+          "note": "nom d'agent : accusatif, comme نَخْلًا"
+        },
+        {
+          "ar": "وَعَيْنًا",
+          "fr": "et une source",
+          "role": "maf3oul",
+          "racine": "عين",
+          "note": "accusatif indéfini"
+        },
+        {
+          "ar": "تَجْرِي",
+          "fr": "qui coulait",
+          "role": "na3t",
+          "racine": "جري",
+          "note": "inaccompli défectif : verbe qui qualifie عَيْنًا"
+        },
+        {
+          "ar": "بَيْنَ",
+          "fr": "parmi",
+          "role": "zarf",
+          "racine": "بين",
+          "note": "accusatif : adverbe de lieu"
+        },
+        {
+          "ar": "الصُّخُورِ",
+          "fr": "les rochers",
+          "role": "moudaf-ilayh",
+          "racine": "صخر",
+          "note": "pluriel brisé de صَخْر, génitif"
+        }
+      ],
+      "remarque": "ذَاتَ مَسَاءٍ : tournure figée pour « un soir » ; خَضْرَاءَ est diptote, donc sans tanwīn."
+    },
+    {
+      "ar": "نَزَلْنَا هُنَاكَ وَشَرِبْنَا مِنْ مَائِهَا الْعَذْبِ حَتَّى اِرْتَوَيْنَا، وَحَمِدْنَا اللَّهَ عَلَى نِعْمَتِهِ.",
+      "fr": "Nous nous arrêtâmes là, bûmes de son eau douce jusqu'à étancher notre soif, et louâmes Dieu pour son bienfait.",
+      "mots": [
+        {
+          "ar": "نَزَلْنَا",
+          "fr": "nous nous arrêtâmes",
+          "role": "verbe",
+          "racine": "نزل",
+          "note": "accompli + نَا"
+        },
+        {
+          "ar": "هُنَاكَ",
+          "fr": "là",
+          "role": "zarf",
+          "racine": "",
+          "note": "adverbe de lieu invariable"
+        },
+        {
+          "ar": "وَشَرِبْنَا",
+          "fr": "et nous bûmes",
+          "role": "verbe",
+          "racine": "شرب",
+          "note": "accompli + نَا"
+        },
+        {
+          "ar": "مِنْ",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "مَائِهَا",
+          "fr": "son eau",
+          "role": "majrour",
+          "racine": "موه",
+          "note": "génitif + ـهَا ; le hamza s'écrit sur le يَاء"
+        },
+        {
+          "ar": "الْعَذْبِ",
+          "fr": "douce",
+          "role": "na3t",
+          "racine": "عذب",
+          "note": "génitif : adjectif de مَاء"
+        },
+        {
+          "ar": "حَتَّى",
+          "fr": "jusqu'à ce que",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction de but"
+        },
+        {
+          "ar": "اِرْتَوَيْنَا",
+          "fr": "nous fûmes désaltérés",
+          "role": "verbe",
+          "racine": "روي",
+          "note": "forme VIII + نَا"
+        },
+        {
+          "ar": "وَحَمِدْنَا",
+          "fr": "et nous louâmes",
+          "role": "verbe",
+          "racine": "حمد",
+          "note": "accompli + نَا"
+        },
+        {
+          "ar": "اللَّهَ",
+          "fr": "Dieu",
+          "role": "maf3oul",
+          "racine": "",
+          "note": "accusatif"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "pour",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "نِعْمَتِهِ",
+          "fr": "son bienfait",
+          "role": "majrour",
+          "racine": "نعم",
+          "note": "génitif + ـهِ"
+        }
+      ],
+      "remarque": "حَتَّى + accompli : « jusqu'à ce que » ; le sujet est toujours nous (نَا) dans les trois verbes coordonnés."
+    },
+    {
+      "ar": "وَحِينَ أَرْخَى اللَّيْلُ سُدُولَهُ جَلَسْنَا حَوْلَ النَّارِ نَتَبَادَلُ الْحِكَايَاتِ.",
+      "fr": "Quand la nuit déploya ses voiles, nous nous assîmes autour du feu, échangeant des récits.",
+      "mots": [
+        {
+          "ar": "وَحِينَ",
+          "fr": "et quand",
+          "role": "zarf",
+          "racine": "حين",
+          "note": "accusatif : adverbe de temps"
+        },
+        {
+          "ar": "أَرْخَى",
+          "fr": "déploya",
+          "role": "verbe",
+          "racine": "رخو",
+          "note": "forme IV : laisser tomber"
+        },
+        {
+          "ar": "اللَّيْلُ",
+          "fr": "la nuit",
+          "role": "fa3il",
+          "racine": "ليل",
+          "note": "nominatif : sujet"
+        },
+        {
+          "ar": "سُدُولَهُ",
+          "fr": "ses voiles",
+          "role": "maf3oul",
+          "racine": "سدل",
+          "note": "pluriel de سِدْل, accusatif + ـهُ"
+        },
+        {
+          "ar": "جَلَسْنَا",
+          "fr": "nous nous assîmes",
+          "role": "verbe",
+          "racine": "جلس",
+          "note": "accompli + نَا"
+        },
+        {
+          "ar": "حَوْلَ",
+          "fr": "autour de",
+          "role": "zarf",
+          "racine": "حول",
+          "note": "accusatif : adverbe de lieu"
+        },
+        {
+          "ar": "النَّارِ",
+          "fr": "le feu",
+          "role": "moudaf-ilayh",
+          "racine": "نور",
+          "note": "génitif : complément du nom"
+        },
+        {
+          "ar": "نَتَبَادَلُ",
+          "fr": "échangeant",
+          "role": "hal",
+          "racine": "بدل",
+          "note": "forme VI : échanger mutuellement"
+        },
+        {
+          "ar": "الْحِكَايَاتِ",
+          "fr": "les récits",
+          "role": "maf3oul",
+          "racine": "حكي",
+          "note": "accusatif : pluriel féminin sain en ـاتِ"
+        }
+      ],
+      "remarque": "نَتَبَادَلُ est à l'inaccompli : il décrit une action simultanée (proposition d'état), sans conjonction."
+    },
+    {
+      "ar": "وَلَا أَزَالُ أَذْكُرُ تِلْكَ اللَّيْلَةَ وَأَشْتَاقُ إِلَى هُدُوئِهَا وَصَفَائِهَا.",
+      "fr": "Je me souviens encore de cette nuit et je languis de son calme et de sa pureté.",
+      "mots": [
+        {
+          "ar": "وَلَا",
+          "fr": "et ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation"
+        },
+        {
+          "ar": "أَزَالُ",
+          "fr": "je cesse",
+          "role": "verbe",
+          "racine": "زول",
+          "note": "1re personne : verbe d'état, négation de la cessation"
+        },
+        {
+          "ar": "أَذْكُرُ",
+          "fr": "de me souvenir",
+          "role": "khabar-kana",
+          "racine": "ذكر",
+          "note": "inaccompli : prédicat verbal"
+        },
+        {
+          "ar": "تِلْكَ",
+          "fr": "cette",
+          "role": "ism-ishara",
+          "racine": "",
+          "note": "démonstratif féminin éloigné"
+        },
+        {
+          "ar": "اللَّيْلَةَ",
+          "fr": "nuit",
+          "role": "maf3oul",
+          "racine": "ليل",
+          "note": "accusatif ; objet de أَذْكُرُ"
+        },
+        {
+          "ar": "وَأَشْتَاقُ",
+          "fr": "et je languis",
+          "role": "verbe",
+          "racine": "شوق",
+          "note": "forme VIII : avoir la nostalgie"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "هُدُوئِهَا",
+          "fr": "son calme",
+          "role": "majrour",
+          "racine": "هدأ",
+          "note": "génitif + ـهَا ; hamza sur le يَاء"
+        },
+        {
+          "ar": "وَصَفَائِهَا",
+          "fr": "et sa pureté",
+          "role": "majrour",
+          "racine": "صفو",
+          "note": "génitif coordonné + ـهَا"
+        }
+      ],
+      "remarque": "لَا أَزَالُ + inaccompli : « je continue à… » ; أَزَالُ est un verbe d'état qui exige un prédicat."
+    }
+  ],
+  "questions": [
+    {
+      "q": "مَتَى خَرَجَ الرَّاوِي مِنَ الْمَدِينَةِ؟",
+      "o": [
+        "عِنْدَ الْفَجْرِ",
+        "عِنْدَ الْمَسَاءِ",
+        "فِي الظَّهِيرَةِ"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "Il est sorti عِنْدَ الْفَجْرِ, à l'aube."
+    },
+    {
+      "q": "لِمَاذَا كَانُوا يَسِيرُونَ لَيْلًا؟",
+      "o": [
+        "لِيَتَّقُوا الْحَرَّ",
+        "لِيَصِيدُوا الطُّيُورَ",
+        "لِيَرَوْا النُّجُومَ"
+      ],
+      "i": "Lis la troisième phrase.",
+      "e": "Ils marchaient de nuit لِنَتَّقِيَ الْحَرَّ, pour éviter la chaleur."
+    },
+    {
+      "q": "مَاذَا رَأَوْا فِي الْوَاحَةِ؟",
+      "o": [
+        "نَخْلًا وَعَيْنًا",
+        "بَحْرًا وَسُفُنًا",
+        "جَبَلًا وَثَلْجًا"
+      ],
+      "i": "Regarde la quatrième phrase.",
+      "e": "Ils virent des palmiers (نَخْلًا) et une source (عَيْنًا)."
+    },
+    {
+      "q": "مَاذَا فَعَلُوا بَعْدَ أَنِ ارْتَوَوْا؟",
+      "o": [
+        "حَمِدُوا اللَّهَ",
+        "رَحَلُوا فَوْرًا",
+        "نَامُوا فِي الْحَالِ"
+      ],
+      "i": "Lis la cinquième phrase.",
+      "e": "Ils louèrent Dieu pour son bienfait (وَحَمِدْنَا اللَّهَ)."
+    },
+    {
+      "q": "مَاذَا كَانُوا يَفْعَلُونَ حَوْلَ النَّارِ؟",
+      "o": [
+        "يَتَبَادَلُونَ الْحِكَايَاتِ",
+        "يَقْرَءُونَ الْخَرَائِطَ",
+        "يُعِدُّونَ الطَّعَامَ"
+      ],
+      "i": "Regarde la sixième phrase.",
+      "e": "Ils échangeaient des récits (نَتَبَادَلُ الْحِكَايَاتِ)."
+    }
+  ],
+  "id": "tx-c2-une-page-de-voyage",
+  "niveau": "C2",
+  "titre": "صَفْحَةٌ مِنْ رِحْلَةٍ",
+  "titreFr": "Une page de voyage"
+}

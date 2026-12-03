@@ -7,7 +7,7 @@ import { TruchementArabe } from "./TruchementArabe";
 type Props = { searchParams: Promise<Record<string, string | string[] | undefined>> };
 
 export const metadata: Metadata = {
-  title: "Apprendre l'arabe · Le Truchement",
+  title: "Le Polyglotte, apprendre l'arabe",
   description:
     "L'alphabet lettre par lettre, avec la bouche en coupe qui montre où placer la langue ; du vocabulaire entièrement vocalisé, des séances de révision, la conjugaison, la grammaire, des dictées et des lectures, depuis le français.",
 };

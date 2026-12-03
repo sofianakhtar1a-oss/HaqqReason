@@ -1,0 +1,490 @@
+{
+  "id": "tx-a2-le-week-end-a-la-campagne",
+  "niveau": "A2",
+  "titre": "نِهَايَةُ الْأُسْبُوعِ فِي الرِّيفِ",
+  "titreFr": "Le week-end à la campagne",
+  "phrases": [
+    {
+      "ar": "فِي نِهَايَةِ الْأُسْبُوعِ ذَهَبْنَا إِلَى الرِّيفِ.",
+      "fr": "À la fin de la semaine, nous sommes allés à la campagne.",
+      "mots": [
+        {
+          "ar": "فِي",
+          "fr": "dans, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de temps"
+        },
+        {
+          "ar": "نِهَايَةِ",
+          "fr": "la fin de",
+          "role": "majrour",
+          "racine": "نهي",
+          "note": "premier terme d'annexion ; génitif ـِ, sans الْ"
+        },
+        {
+          "ar": "الْأُسْبُوعِ",
+          "fr": "la semaine",
+          "role": "moudaf-ilayh",
+          "racine": "سبع",
+          "note": "second terme ; génitif ـِ"
+        },
+        {
+          "ar": "ذَهَبْنَا",
+          "fr": "nous sommes allés",
+          "role": "verbe",
+          "racine": "ذهب",
+          "note": "passé : ـنَا = « nous »"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "vers, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الرِّيفِ",
+          "fr": "la campagne",
+          "role": "majrour",
+          "racine": "ريف",
+          "note": "الْ devant ر (solaire : chadda) ; génitif ـِ"
+        }
+      ],
+      "remarque": "نِهَايَةِ الْأُسْبُوعِ est une annexion : « la fin de la semaine », c'est-à-dire « le week-end ». Les deux noms sont au génitif."
+    },
+    {
+      "ar": "رَكِبْنَا السَّيَّارَةَ وَسَافَرْنَا سَاعَةً وَاحِدَةً.",
+      "fr": "Nous sommes montés en voiture et avons voyagé une heure.",
+      "mots": [
+        {
+          "ar": "رَكِبْنَا",
+          "fr": "nous sommes montés",
+          "role": "verbe",
+          "racine": "ركب",
+          "note": "passé : ـنَا = « nous »"
+        },
+        {
+          "ar": "السَّيَّارَةَ",
+          "fr": "la voiture",
+          "role": "maf3oul",
+          "racine": "سير",
+          "note": "nom de ce qui roule ; accusatif ـَ"
+        },
+        {
+          "ar": "وَسَافَرْنَا",
+          "fr": "et nous avons voyagé",
+          "role": "verbe",
+          "racine": "سفر",
+          "note": "وَ + forme III au passé ; ـنَا"
+        },
+        {
+          "ar": "سَاعَةً",
+          "fr": "une heure",
+          "role": "zarf",
+          "racine": "سوع",
+          "note": "durée ; accusatif ـً"
+        },
+        {
+          "ar": "وَاحِدَةً",
+          "fr": "une",
+          "role": "na3t",
+          "racine": "وحد",
+          "note": "féminin comme سَاعَةٌ ; même cas (ـً)"
+        }
+      ],
+      "remarque": "سَاعَةً وَاحِدَةً est à l'accusatif parce qu'il dit combien de temps dure l'action."
+    },
+    {
+      "ar": "بَيْتُ جَدِّي قَدِيمٌ وَحَوْلَهُ حُقُولٌ خَضْرَاءُ.",
+      "fr": "La maison de mon grand-père est ancienne et il y a des champs verts autour.",
+      "mots": [
+        {
+          "ar": "بَيْتُ",
+          "fr": "la maison de",
+          "role": "mubtada",
+          "racine": "بيت",
+          "note": "premier terme d'annexion ; nominatif ـُ"
+        },
+        {
+          "ar": "جَدِّي",
+          "fr": "mon grand-père",
+          "role": "moudaf-ilayh",
+          "racine": "جدد",
+          "note": "جَدٌّ + ـِي ; génitif caché"
+        },
+        {
+          "ar": "قَدِيمٌ",
+          "fr": "ancienne",
+          "role": "khabar",
+          "racine": "قدم",
+          "note": "nominatif ـٌ"
+        },
+        {
+          "ar": "وَحَوْلَهُ",
+          "fr": "et autour de lui",
+          "role": "zarf",
+          "racine": "حول",
+          "note": "وَ + حَوْلَ (autour) + ـهُ ; accusatif ـَ"
+        },
+        {
+          "ar": "حُقُولٌ",
+          "fr": "des champs",
+          "role": "mubtada",
+          "racine": "حقل",
+          "note": "pluriel brisé de حَقْلٌ ; nominatif ـٌ"
+        },
+        {
+          "ar": "خَضْرَاءُ",
+          "fr": "verts",
+          "role": "na3t",
+          "racine": "خضر",
+          "note": "féminin de أَخْضَرُ ; diptote, nominatif ـُ"
+        }
+      ],
+      "remarque": "خَضْرَاءُ est un féminin diptote : ـُ sans tanwīn au nominatif. Le pluriel de choses حُقُولٌ prend un adjectif féminin singulier."
+    },
+    {
+      "ar": "اِسْتَقْبَلَنَا جَدِّي وَجَدَّتِي عِنْدَ الْبَابِ.",
+      "fr": "Mon grand-père et ma grand-mère nous ont accueillis à la porte.",
+      "mots": [
+        {
+          "ar": "اِسْتَقْبَلَنَا",
+          "fr": "nous ont accueillis",
+          "role": "verbe",
+          "racine": "قبل",
+          "note": "forme X ; ـنَا = objet « nous »"
+        },
+        {
+          "ar": "جَدِّي",
+          "fr": "mon grand-père",
+          "role": "fa3il",
+          "racine": "جدد",
+          "note": "sujet ; nominatif caché par ـِي"
+        },
+        {
+          "ar": "وَجَدَّتِي",
+          "fr": "et ma grand-mère",
+          "role": "fa3il",
+          "racine": "جدد",
+          "note": "وَ + جَدَّةٌ + ـِي ; même cas que جَدِّي"
+        },
+        {
+          "ar": "عِنْدَ",
+          "fr": "chez, à",
+          "role": "zarf",
+          "racine": "عند",
+          "note": "mot de lieu ; accusatif ـَ"
+        },
+        {
+          "ar": "الْبَابِ",
+          "fr": "la porte",
+          "role": "moudaf-ilayh",
+          "racine": "بوب",
+          "note": "génitif ـِ"
+        }
+      ],
+      "remarque": "Le verbe est au masculin singulier car il vient avant ses sujets : le premier sujet suffit pour l'accord."
+    },
+    {
+      "ar": "شَرِبْنَا الْحَلِيبَ الْبَارِدَ وَأَكَلْنَا الْعَسَلَ.",
+      "fr": "Nous avons bu du lait frais et mangé du miel.",
+      "mots": [
+        {
+          "ar": "شَرِبْنَا",
+          "fr": "nous avons bu",
+          "role": "verbe",
+          "racine": "شرب",
+          "note": "passé : ـنَا = « nous »"
+        },
+        {
+          "ar": "الْحَلِيبَ",
+          "fr": "le lait",
+          "role": "maf3oul",
+          "racine": "حلب",
+          "note": "accusatif ـَ"
+        },
+        {
+          "ar": "الْبَارِدَ",
+          "fr": "frais, froid",
+          "role": "na3t",
+          "racine": "برد",
+          "note": "nom d'agent ; même cas que الْحَلِيبَ"
+        },
+        {
+          "ar": "وَأَكَلْنَا",
+          "fr": "et nous avons mangé",
+          "role": "verbe",
+          "racine": "أكل",
+          "note": "وَ + passé en ـنَا"
+        },
+        {
+          "ar": "الْعَسَلَ",
+          "fr": "le miel",
+          "role": "maf3oul",
+          "racine": "عسل",
+          "note": "accusatif ـَ"
+        }
+      ],
+      "remarque": "الْبَارِدَ qualifie الْحَلِيبَ : il reprend الْ et le même cas, l'accusatif (ـَ)."
+    },
+    {
+      "ar": "بَعْدَ الْغَدَاءِ مَشَيْنَا بَيْنَ الْأَشْجَارِ.",
+      "fr": "Après le déjeuner, nous avons marché entre les arbres.",
+      "mots": [
+        {
+          "ar": "بَعْدَ",
+          "fr": "après",
+          "role": "zarf",
+          "racine": "بعد",
+          "note": "complément de temps ; accusatif ـَ"
+        },
+        {
+          "ar": "الْغَدَاءِ",
+          "fr": "le déjeuner",
+          "role": "moudaf-ilayh",
+          "racine": "غدو",
+          "note": "génitif ـِ"
+        },
+        {
+          "ar": "مَشَيْنَا",
+          "fr": "nous avons marché",
+          "role": "verbe",
+          "racine": "مشي",
+          "note": "passé : le ي de la racine apparaît devant ـنَا"
+        },
+        {
+          "ar": "بَيْنَ",
+          "fr": "entre",
+          "role": "zarf",
+          "racine": "بين",
+          "note": "mot de lieu ; accusatif ـَ"
+        },
+        {
+          "ar": "الْأَشْجَارِ",
+          "fr": "les arbres",
+          "role": "moudaf-ilayh",
+          "racine": "شجر",
+          "note": "pluriel brisé de شَجَرَةٌ ; génitif ـِ"
+        }
+      ],
+      "remarque": "بَيْنَ est un mot de lieu à l'accusatif ; ce qui le suit est au génitif : الْأَشْجَارِ."
+    },
+    {
+      "ar": "سَمِعْنَا صَوْتَ الْعَصَافِيرِ وَرَأَيْنَا الْأَبْقَارَ وَالْأَغْنَامَ.",
+      "fr": "Nous avons entendu le chant des oiseaux et vu les vaches et les moutons.",
+      "mots": [
+        {
+          "ar": "سَمِعْنَا",
+          "fr": "nous avons entendu",
+          "role": "verbe",
+          "racine": "سمع",
+          "note": "passé : ـنَا = « nous »"
+        },
+        {
+          "ar": "صَوْتَ",
+          "fr": "le son de",
+          "role": "maf3oul",
+          "racine": "صوت",
+          "note": "premier terme d'annexion ; accusatif ـَ"
+        },
+        {
+          "ar": "الْعَصَافِيرِ",
+          "fr": "des oiseaux",
+          "role": "moudaf-ilayh",
+          "racine": "عصفر",
+          "note": "pluriel brisé de عُصْفُورٌ ; génitif ـِ"
+        },
+        {
+          "ar": "وَرَأَيْنَا",
+          "fr": "et nous avons vu",
+          "role": "verbe",
+          "racine": "رأي",
+          "note": "وَ + passé en ـنَا"
+        },
+        {
+          "ar": "الْأَبْقَارَ",
+          "fr": "les vaches",
+          "role": "maf3oul",
+          "racine": "بقر",
+          "note": "pluriel brisé de بَقَرَةٌ ; accusatif ـَ"
+        },
+        {
+          "ar": "وَالْأَغْنَامَ",
+          "fr": "et les moutons",
+          "role": "maf3oul",
+          "racine": "غنم",
+          "note": "وَ + الْ ; même cas que الْأَبْقَارَ"
+        }
+      ],
+      "remarque": "الْعَصَافِيرِ est un pluriel brisé de عُصْفُورٌ : le mot est un diptote, mais avec الْ il prend la kasra normale."
+    },
+    {
+      "ar": "لَعِبَ الْأَوْلَادُ بِالْكُرَةِ تَحْتَ شَجَرَةٍ كَبِيرَةٍ.",
+      "fr": "Les garçons ont joué au ballon sous un grand arbre.",
+      "mots": [
+        {
+          "ar": "لَعِبَ",
+          "fr": "a joué",
+          "role": "verbe",
+          "racine": "لعب",
+          "note": "passé au singulier devant le sujet"
+        },
+        {
+          "ar": "الْأَوْلَادُ",
+          "fr": "les garçons",
+          "role": "fa3il",
+          "racine": "ولد",
+          "note": "pluriel brisé de وَلَدٌ ; nominatif ـُ"
+        },
+        {
+          "ar": "بِالْكُرَةِ",
+          "fr": "avec le ballon",
+          "role": "majrour",
+          "racine": "كرو",
+          "note": "بِـ + الْ ; génitif ـِ"
+        },
+        {
+          "ar": "تَحْتَ",
+          "fr": "sous",
+          "role": "zarf",
+          "racine": "تحت",
+          "note": "mot de lieu ; accusatif ـَ"
+        },
+        {
+          "ar": "شَجَرَةٍ",
+          "fr": "un arbre",
+          "role": "moudaf-ilayh",
+          "racine": "شجر",
+          "note": "indéfini ; génitif ـٍ"
+        },
+        {
+          "ar": "كَبِيرَةٍ",
+          "fr": "grand",
+          "role": "na3t",
+          "racine": "كبر",
+          "note": "féminin ; même cas (ـٍ)"
+        }
+      ],
+      "remarque": "لَعِبَ بِـ veut dire « jouer avec (un objet) » : بِالْكُرَةِ, au génitif. تَحْتَ est un mot de lieu suivi d'un génitif."
+    },
+    {
+      "ar": "فِي الْمَسَاءِ رَجَعْنَا إِلَى الْمَدِينَةِ مُتْعَبِينَ وَسُعَدَاءَ.",
+      "fr": "Le soir, nous sommes rentrés en ville, fatigués mais heureux.",
+      "mots": [
+        {
+          "ar": "فِي",
+          "fr": "dans, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de temps"
+        },
+        {
+          "ar": "الْمَسَاءِ",
+          "fr": "le soir",
+          "role": "majrour",
+          "racine": "مسو",
+          "note": "génitif ـِ"
+        },
+        {
+          "ar": "رَجَعْنَا",
+          "fr": "nous sommes rentrés",
+          "role": "verbe",
+          "racine": "رجع",
+          "note": "passé : ـنَا = « nous »"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "vers",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْمَدِينَةِ",
+          "fr": "la ville",
+          "role": "majrour",
+          "racine": "مدن",
+          "note": "génitif ـِ"
+        },
+        {
+          "ar": "مُتْعَبِينَ",
+          "fr": "fatigués",
+          "role": "hal",
+          "racine": "تعب",
+          "note": "participe passif ; pluriel masculin accusatif ـِينَ"
+        },
+        {
+          "ar": "وَسُعَدَاءَ",
+          "fr": "et heureux",
+          "role": "hal",
+          "racine": "سعد",
+          "note": "pluriel brisé de سَعِيدٌ ; diptote, accusatif ـَ"
+        }
+      ],
+      "remarque": "Deux états au pluriel, à l'accusatif : مُتْعَبِينَ (pluriel sain en ـِينَ) et سُعَدَاءَ (pluriel brisé diptote en ـَ)."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Où sont-ils allés pour le week-end ?",
+      "o": [
+        "À la campagne",
+        "À la mer",
+        "À la montagne"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "إِلَى الرِّيفِ : à la campagne."
+    },
+    {
+      "q": "Combien de temps ont-ils voyagé ?",
+      "o": [
+        "Une heure",
+        "Trois heures",
+        "Dix minutes"
+      ],
+      "i": "Relis la deuxième phrase.",
+      "e": "سَاعَةً وَاحِدَةً : une heure."
+    },
+    {
+      "q": "Comment est la maison du grand-père ?",
+      "o": [
+        "Ancienne, entourée de champs verts",
+        "Neuve, dans la ville",
+        "Grande, près de la mer"
+      ],
+      "i": "Relis la troisième phrase.",
+      "e": "قَدِيمٌ وَحَوْلَهُ حُقُولٌ خَضْرَاءُ : ancienne, avec des champs verts autour."
+    },
+    {
+      "q": "Qu'ont-ils bu ?",
+      "o": [
+        "Du lait frais",
+        "Du jus",
+        "Du thé"
+      ],
+      "i": "Relis la cinquième phrase.",
+      "e": "الْحَلِيبَ الْبَارِدَ : le lait frais."
+    },
+    {
+      "q": "Qui a joué au ballon ?",
+      "o": [
+        "Les garçons",
+        "Les grands-parents",
+        "Les voisins"
+      ],
+      "i": "Relis l'avant-dernière phrase.",
+      "e": "لَعِبَ الْأَوْلَادُ بِالْكُرَةِ : les garçons ont joué au ballon."
+    },
+    {
+      "q": "Dans quel état rentrent-ils ?",
+      "o": [
+        "Fatigués mais heureux",
+        "Tristes",
+        "En colère"
+      ],
+      "i": "Relis la dernière phrase.",
+      "e": "مُتْعَبِينَ وَسُعَدَاءَ : fatigués et heureux."
+    }
+  ]
+}

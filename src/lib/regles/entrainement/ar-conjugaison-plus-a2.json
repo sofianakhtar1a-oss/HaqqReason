@@ -1,0 +1,677 @@
+{
+ "ar-subjonctif-an": [
+  {
+   "d": 1,
+   "q": "« Il veut jouer » se dit…",
+   "o": [
+    "يُرِيدُ أَنْ يَلْعَبَ",
+    "يُرِيدُ أَنْ يَلْعَبُ",
+    "يُرِيدُ أَنْ يَلْعَبْ"
+   ],
+   "i": "Après أَنْ, la fin du verbe est une fatha.",
+   "e": "أَنْ + subjonctif : يَلْعَبَ."
+  },
+  {
+   "d": 1,
+   "q": "« Nous voulons aller » se dit…",
+   "o": [
+    "نُرِيدُ أَنْ نَذْهَبَ",
+    "نُرِيدُ أَنْ نَذْهَبُ",
+    "نُرِيدُ أَنْ نَذْهَبْ"
+   ],
+   "i": "Le verbe de l'action est au subjonctif.",
+   "e": "نَذْهَبُ → أَنْ نَذْهَبَ."
+  },
+  {
+   "d": 1,
+   "q": "Écris « je veux étudier » (les harakat sont facultatives).",
+   "r": [
+    "أُرِيدُ أَنْ أَدْرُسَ",
+    "اريد ان ادرس",
+    "أريد أن أدرس"
+   ],
+   "i": "أُرِيدُ, puis أَنْ, puis le verbe de « je ».",
+   "e": "أُرِيدُ أَنْ أَدْرُسَ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe au subjonctif.",
+   "p": "يُرِيدُ الْوَلَدُ أَنْ *يَشْرَبَ الْمَاءَ.",
+   "i": "Il se termine par une fatha.",
+   "e": "يَشْرَبَ : subjonctif après أَنْ."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "أُرِيدُ",
+    "أَنْ",
+    "أَقْرَأَ",
+    "الْكِتَابَ"
+   ],
+   "fin": ".",
+   "i": "Commence par « je veux ».",
+   "e": "أُرِيدُ أَنْ أَقْرَأَ الْكِتَابَ : « je veux lire le livre »."
+  },
+  {
+   "d": 2,
+   "q": "« Je me suis assis pour lire » se dit…",
+   "o": [
+    "جَلَسْتُ لِأَقْرَأَ",
+    "جَلَسْتُ لِأَقْرَأُ",
+    "جَلَسْتُ لِأَقْرَأْ"
+   ],
+   "i": "Après لِـ, le verbe prend la fatha.",
+   "e": "لِـ + subjonctif : لِأَقْرَأَ."
+  },
+  {
+   "d": 2,
+   "q": "Que veut dire جَلَسْنَا كَيْ نَدْرُسَ ?",
+   "o": [
+    "Nous nous sommes assis pour étudier.",
+    "Nous nous sommes assis parce que nous étudions.",
+    "Nous ne nous sommes pas assis pour étudier."
+   ],
+   "i": "كَيْ dit le but.",
+   "e": "كَيْ + subjonctif = pour que, pour."
+  },
+  {
+   "d": 2,
+   "q": "Écris « ils veulent aller » (plusieurs garçons) (les harakat sont facultatives).",
+   "r": [
+    "يُرِيدُونَ أَنْ يَذْهَبُوا",
+    "يريدون أن يذهبوا"
+   ],
+   "i": "Le nûn de ـُونَ tombe après أَنْ.",
+   "e": "يَذْهَبُونَ → أَنْ يَذْهَبُوا."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : le verbe après أَنْ n'est pas bien formé.",
+   "f": "يُرِيدُ الْأَوْلَادُ أَنْ يَكْتُبُونَ الدَّرْسَ",
+   "r": [
+    "يُرِيدُ الْأَوْلَادُ أَنْ يَكْتُبُوا الدَّرْسَ",
+    "يريد الاولاد ان يكتبوا الدرس"
+   ],
+   "i": "Un nûn tombe après أَنْ.",
+   "e": "يَكْتُبُونَ → أَنْ يَكْتُبُوا."
+  },
+  {
+   "d": 2,
+   "q": "« Fatima veut étudier » se dit…",
+   "o": [
+    "تُرِيدُ فَاطِمَةُ أَنْ تَدْرُسَ",
+    "تُرِيدُ فَاطِمَةُ أَنْ تَدْرُسُ",
+    "تُرِيدُ فَاطِمَةُ أَنْ تَدْرُسْ"
+   ],
+   "i": "Le verbe après أَنْ est au subjonctif.",
+   "e": "تَدْرُسُ → أَنْ تَدْرُسَ."
+  },
+  {
+   "d": 3,
+   "q": "« Nous attendons que l'imam entre » se dit…",
+   "o": [
+    "نَنْتَظِرُ حَتَّى يَدْخُلَ الْإِمَامُ",
+    "نَنْتَظِرُ حَتَّى يَدْخُلُ الْإِمَامُ",
+    "نَنْتَظِرُ حَتَّى يَدْخُلُوا الْإِمَامُ"
+   ],
+   "i": "حَتَّى demande la fatha finale.",
+   "e": "حَتَّى + subjonctif : يَدْخُلَ."
+  },
+  {
+   "d": 3,
+   "q": "Quel verbe garde son nûn après أَنْ ?",
+   "o": [
+    "أَنْ يَكْتُبْنَ",
+    "أَنْ يَكْتُبُونَ",
+    "أَنْ يَكْتُبَانِ"
+   ],
+   "i": "Le nûn de « elles » fait partie du verbe.",
+   "e": "ـْنَ reste ; ـَانِ et ـُونَ perdent leur nûn."
+  },
+  {
+   "d": 3,
+   "q": "Écris « tu (fille) veux aller » (les harakat sont facultatives).",
+   "r": [
+    "تُرِيدِينَ أَنْ تَذْهَبِي",
+    "تريدين ان تذهبي"
+   ],
+   "i": "Le nûn de ـِينَ tombe après أَنْ.",
+   "e": "تَذْهَبِينَ → أَنْ تَذْهَبِي."
+  },
+  {
+   "d": 3,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "جِئْتُ",
+    "لِأَتَعَلَّمَ",
+    "الْعَرَبِيَّةَ"
+   ],
+   "fin": ".",
+   "i": "Commence par « je suis venu ».",
+   "e": "جِئْتُ لِأَتَعَلَّمَ الْعَرَبِيَّةَ : « je suis venu pour apprendre l'arabe »."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : « les deux garçons veulent écrire ».",
+   "f": "يُرِيدُ الْوَلَدَانِ أَنْ يَكْتُبَانِ",
+   "r": [
+    "يُرِيدُ الْوَلَدَانِ أَنْ يَكْتُبَا",
+    "يريد الولدان ان يكتبا"
+   ],
+   "i": "Le nûn de ـَانِ tombe après أَنْ.",
+   "e": "يَكْتُبَانِ → أَنْ يَكْتُبَا."
+  }
+ ],
+ "ar-qad": [
+  {
+   "d": 1,
+   "q": "« Il a déjà écrit » se dit…",
+   "o": [
+    "قَدْ كَتَبَ",
+    "قَدْ يَكْتُبُ",
+    "لَنْ يَكْتُبَ"
+   ],
+   "i": "Il faut l'accompli après قَدْ.",
+   "e": "قَدْ + accompli = déjà."
+  },
+  {
+   "d": 1,
+   "q": "« Il se peut qu'il aille » (ذَهَبَ) se dit…",
+   "o": [
+    "قَدْ يَذْهَبُ",
+    "قَدْ ذَهَبَ",
+    "قَدْ يَذْهَبَ"
+   ],
+   "i": "Il faut l'inaccompli, avec sa damma.",
+   "e": "قَدْ + inaccompli = peut-être."
+  },
+  {
+   "d": 1,
+   "q": "Écris « j'ai déjà mangé » (les harakat sont facultatives).",
+   "r": [
+    "قَدْ أَكَلْتُ",
+    "قد أكلت"
+   ],
+   "i": "قَدْ, puis l'accompli de « je ».",
+   "e": "قَدْ أَكَلْتُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche la particule qui dit « vraiment ».",
+   "p": "*لَقَدْ كَتَبَ الْوَلَدُ الدَّرْسَ.",
+   "i": "Elle commence par un lâm.",
+   "e": "لَقَدْ كَتَبَ : il a vraiment écrit."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "قَدْ",
+    "أَكَلْتُ",
+    "الطَّعَامَ"
+   ],
+   "fin": ".",
+   "i": "قَدْ vient en premier.",
+   "e": "قَدْ أَكَلْتُ الطَّعَامَ : « j'ai déjà mangé »."
+  },
+  {
+   "d": 2,
+   "q": "Que veut dire لَقَدْ كَبِرَ الْوَلَدُ كَثِيرًا ?",
+   "o": [
+    "Le garçon a vraiment beaucoup grandi.",
+    "Le garçon grandira peut-être.",
+    "Le garçon n'a pas grandi."
+   ],
+   "i": "Le verbe est à l'accompli ; لَقَدْ insiste.",
+   "e": "لَقَدْ + accompli = bel et bien."
+  },
+  {
+   "d": 2,
+   "q": "« Il se peut que le garçon joue ici » se dit…",
+   "o": [
+    "قَدْ يَلْعَبُ الْوَلَدُ هُنَا",
+    "قَدْ لَعِبَ الْوَلَدُ هُنَا",
+    "قَدْ يَلْعَبَ الْوَلَدُ هُنَا"
+   ],
+   "i": "Ici قَدْ exprime la possibilité, donc l'inaccompli.",
+   "e": "Avec l'accompli, ce serait « le garçon a déjà joué »."
+  },
+  {
+   "d": 2,
+   "q": "Écris « il se peut que nous partions » (ذَهَبَ) (les harakat sont facultatives).",
+   "r": [
+    "قَدْ نَذْهَبُ",
+    "قد نذهب"
+   ],
+   "i": "قَدْ, puis l'inaccompli de « nous ».",
+   "e": "قَدْ نَذْهَبُ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : « le garçon a déjà écrit la leçon ».",
+   "f": "قَدْ يَكْتُبُ الْوَلَدُ الدَّرْسَ",
+   "r": [
+    "قَدْ كَتَبَ الْوَلَدُ الدَّرْسَ",
+    "قد كتب الولد الدرس"
+   ],
+   "i": "Pour « déjà », il faut un verbe fini.",
+   "e": "قَدْ + accompli."
+  },
+  {
+   "d": 2,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "قَدْ",
+    "يَغِيبُ",
+    "الْمُعَلِّمُ",
+    "غَدًا"
+   ],
+   "fin": ".",
+   "i": "قَدْ vient en premier.",
+   "e": "قَدْ يَغِيبُ الْمُعَلِّمُ غَدًا : « le maître sera peut-être absent demain »."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase résume le mieux قَدْ ?",
+   "o": [
+    "قَدْ + accompli : déjà ; قَدْ + inaccompli : peut-être",
+    "قَدْ + accompli : peut-être ; قَدْ + inaccompli : déjà",
+    "قَدْ ne change jamais le sens du verbe"
+   ],
+   "i": "Regarde le temps du verbe qui suit.",
+   "e": "Le sens dépend du verbe : fini → déjà, en cours → peut-être."
+  },
+  {
+   "d": 3,
+   "q": "« Il a bel et bien réussi » se dit…",
+   "o": [
+    "لَقَدْ نَجَحَ",
+    "قَدْ يَنْجَحُ",
+    "لَنْ يَنْجَحَ"
+   ],
+   "i": "Il faut le préfixe لَـ et l'accompli.",
+   "e": "لَقَدْ + accompli."
+  },
+  {
+   "d": 3,
+   "q": "Écris « il se peut qu'il écrive » (les harakat sont facultatives).",
+   "r": [
+    "قَدْ يَكْتُبُ",
+    "قد يكتب"
+   ],
+   "i": "قَدْ, puis l'inaccompli de « il ».",
+   "e": "قَدْ يَكْتُبُ."
+  },
+  {
+   "d": 3,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "لَقَدْ",
+    "كَبِرَ",
+    "الْوَلَدُ",
+    "كَثِيرًا"
+   ],
+   "fin": ".",
+   "i": "Commence par la particule qui insiste.",
+   "e": "لَقَدْ كَبِرَ الْوَلَدُ كَثِيرًا : « le garçon a vraiment beaucoup grandi »."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : « Fatima sera peut-être absente ».",
+   "f": "قَدْ غَابَتْ فَاطِمَةُ",
+   "r": [
+    "قَدْ تَغِيبُ فَاطِمَةُ",
+    "قد تغيب فاطمة"
+   ],
+   "i": "Pour « peut-être », il faut un verbe en cours.",
+   "e": "قَدْ + inaccompli."
+  }
+ ],
+ "ar-six-portes": [
+  {
+   "d": 1,
+   "q": "« Il entend » (سَمِعَ) se dit…",
+   "o": [
+    "يَسْمَعُ",
+    "يَسْمُعُ",
+    "يَسْمِعُ"
+   ],
+   "i": "Le passé est en فَعِلَ : kasra au milieu.",
+   "e": "سَمِعَ → يَسْمَعُ : porte 4."
+  },
+  {
+   "d": 1,
+   "q": "« Il est petit » (صَغُرَ) se dit…",
+   "o": [
+    "يَصْغُرُ",
+    "يَصْغَرُ",
+    "يَصْغِرُ"
+   ],
+   "i": "Le passé est en فَعُلَ : damma au milieu.",
+   "e": "صَغُرَ → يَصْغُرُ : porte 5."
+  },
+  {
+   "d": 1,
+   "q": "Écris « il demande » (سَأَلَ) (les harakat sont facultatives).",
+   "r": [
+    "يَسْأَلُ",
+    "يسأل"
+   ],
+   "i": "Préfixe يَـ, puis la racine س أ ل.",
+   "e": "سَأَلَ → يَسْأَلُ : porte 3."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe de la porte فَعِلَ يَفْعَلُ.",
+   "p": "*فَهِمَ الْوَلَدُ الدَّرْسَ ثُمَّ كَتَبَ.",
+   "i": "Regarde la voyelle du milieu au passé.",
+   "e": "فَهِمَ : kasra puis fatha. كَتَبَ est de la porte 1."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "يَلْعَبُ",
+    "الْوَلَدُ",
+    "فِي",
+    "الْحَدِيقَةِ"
+   ],
+   "fin": ".",
+   "alt": [
+    [
+     "الْوَلَدُ",
+     "يَلْعَبُ",
+     "فِي",
+     "الْحَدِيقَةِ"
+    ]
+   ],
+   "i": "Le verbe vient d'abord.",
+   "e": "يَلْعَبُ الْوَلَدُ فِي الْحَدِيقَةِ : « le garçon joue dans le jardin »."
+  },
+  {
+   "d": 2,
+   "q": "« Il comprend » (فَهِمَ) se dit…",
+   "o": [
+    "يَفْهَمُ",
+    "يَفْهُمُ",
+    "يَفْهِمُ"
+   ],
+   "i": "Le passé est en فَعِلَ.",
+   "e": "فَهِمَ → يَفْهَمُ : porte 4."
+  },
+  {
+   "d": 2,
+   "q": "« Il est généreux » (كَرُمَ) se dit…",
+   "o": [
+    "يَكْرُمُ",
+    "يَكْرَمُ",
+    "يَكْرِمُ"
+   ],
+   "i": "Le passé est en فَعُلَ.",
+   "e": "فَعُلَ n'a qu'un présent : يَفْعُلُ."
+  },
+  {
+   "d": 2,
+   "q": "Écris « nous ouvrons » (فَتَحَ) (les harakat sont facultatives).",
+   "r": [
+    "نَفْتَحُ",
+    "نفتح"
+   ],
+   "i": "Préfixe de « nous », puis la racine ف ت ح.",
+   "e": "فَتَحَ → نَفْتَحُ : porte 3."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : le verbe ne va pas avec « je ».",
+   "f": "أَنَا تَشْرَبُ الشَّايَ",
+   "r": [
+    "أَنَا أَشْرَبُ الشَّايَ",
+    "أَشْرَبُ الشَّايَ",
+    "أنا أشرب الشاي",
+    "أشرب الشاي"
+   ],
+   "i": "Le préfixe de « je » est un alif avec hamza.",
+   "e": "« Je » demande أَ."
+  },
+  {
+   "d": 2,
+   "q": "Quelle paire appartient à la porte فَعَلَ يَفْعُلُ ?",
+   "o": [
+    "دَخَلَ ← يَدْخُلُ",
+    "فَهِمَ ← يَفْهَمُ",
+    "حَسِبَ ← يَحْسِبُ"
+   ],
+   "i": "Cherche fatha au passé et damma au présent.",
+   "e": "دَخَلَ → يَدْخُلُ : porte 1."
+  },
+  {
+   "d": 3,
+   "q": "Dans quelle porte se range شَرِبَ → يَشْرَبُ ?",
+   "o": [
+    "la quatrième",
+    "la sixième",
+    "la deuxième"
+   ],
+   "i": "Le passé a une kasra, le présent une fatha.",
+   "e": "Porte 4 : فَعِلَ يَفْعَلُ."
+  },
+  {
+   "d": 3,
+   "q": "Pour un verbe en فَعِلَ, quelle porte est de loin la plus fréquente ?",
+   "o": [
+    "la quatrième : يَفْعَلُ",
+    "la sixième : يَفْعِلُ",
+    "la cinquième : يَفْعُلُ"
+   ],
+   "i": "Pense à شَرِبَ → يَشْرَبُ.",
+   "e": "فَعِلَ → يَفْعَلُ est la porte 4."
+  },
+  {
+   "d": 3,
+   "q": "Écris « il pense » (حَسِبَ) (les harakat sont facultatives).",
+   "r": [
+    "يَحْسِبُ",
+    "يحسب"
+   ],
+   "i": "Préfixe يَـ, puis la racine ح س ب.",
+   "e": "حَسِبَ → يَحْسِبُ : porte 6, la plus rare."
+  },
+  {
+   "d": 3,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "يَكْبُرُ",
+    "الْوَلَدُ",
+    "كُلَّ",
+    "يَوْمٍ"
+   ],
+   "fin": ".",
+   "alt": [
+    [
+     "الْوَلَدُ",
+     "يَكْبُرُ",
+     "كُلَّ",
+     "يَوْمٍ"
+    ]
+   ],
+   "i": "Le verbe vient d'abord.",
+   "e": "يَكْبُرُ الْوَلَدُ كُلَّ يَوْمٍ : « le garçon grandit chaque jour »."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : le verbe ne va pas avec « nous ».",
+   "f": "نَحْنُ يَفْتَحُ الْبَابَ",
+   "r": [
+    "نَحْنُ نَفْتَحُ الْبَابَ",
+    "نَفْتَحُ الْبَابَ",
+    "نحن نفتح الباب",
+    "نفتح الباب"
+   ],
+   "i": "Le préfixe de « nous » est un nûn.",
+   "e": "« Nous » demande نَـ."
+  }
+ ],
+ "ar-pronoms-complements": [
+  {
+   "d": 1,
+   "q": "« Je l'ai vu » (lui) se dit…",
+   "o": [
+    "رَأَيْتُهُ",
+    "رَأَيْتُهَا",
+    "رَأَيْنَاهُ"
+   ],
+   "i": "Le verbe de « je » prend ـتُ, puis le pronom de « lui ».",
+   "e": "رَأَيْتُ + هُ."
+  },
+  {
+   "d": 1,
+   "q": "« Il aime la fille » : « il l'aime » se dit…",
+   "o": [
+    "يُحِبُّهَا",
+    "يُحِبُّهُ",
+    "يُحِبُّنِي"
+   ],
+   "i": "Le pronom doit être féminin.",
+   "e": "ـهَا = elle, la."
+  },
+  {
+   "d": 1,
+   "q": "Écris « je t'ai vu » (à un garçon) (les harakat sont facultatives).",
+   "r": [
+    "رَأَيْتُكَ",
+    "رأيتك"
+   ],
+   "i": "Le verbe à « je », puis le pronom de « toi ».",
+   "e": "رَأَيْتُ + كَ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe qui porte un pronom complément.",
+   "p": "الْمُعَلِّمَةُ تَكْتُبُ وَالْأَوْلَادُ *يُحِبُّونَهَا.",
+   "i": "Cherche la terminaison ـهَا.",
+   "e": "يُحِبُّونَهَا : « ils l'aiment »."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "أَنَا",
+    "كَتَبْتُهُ",
+    "أَمْسِ"
+   ],
+   "fin": ".",
+   "i": "Commence par « moi ».",
+   "e": "أَنَا كَتَبْتُهُ أَمْسِ : « moi, je l'ai écrit hier »."
+  },
+  {
+   "d": 2,
+   "q": "« Il m'aide » (يُسَاعِدُ) se dit…",
+   "o": [
+    "يُسَاعِدُنِي",
+    "يُسَاعِدُي",
+    "يُسَاعِدُنِ"
+   ],
+   "i": "Il faut le nûn de protection.",
+   "e": "يُسَاعِدُ + نِي."
+  },
+  {
+   "d": 2,
+   "q": "« Nous vous aimons » (plusieurs personnes) se dit…",
+   "o": [
+    "نُحِبُّكُمْ",
+    "نُحِبُّنِي",
+    "نُحِبُّهُمْ"
+   ],
+   "i": "Cherche le pronom de « vous ».",
+   "e": "ـكُمْ = vous."
+  },
+  {
+   "d": 2,
+   "q": "Écris « je l'ai ouvert » (فَتَحَ) (les harakat sont facultatives).",
+   "r": [
+    "فَتَحْتُهُ",
+    "فتحته"
+   ],
+   "i": "Le verbe à « je », puis le pronom de « lui ».",
+   "e": "فَتَحْتُ + هُ = فَتَحْتُهُ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : « les garçons l'ont ouvert ».",
+   "f": "الْأَوْلَادُ فَتَحُواهُ",
+   "r": [
+    "الْأَوْلَادُ فَتَحُوهُ",
+    "الاولاد فتحوه"
+   ],
+   "i": "Un alif ne s'écrit plus devant le pronom.",
+   "e": "فَتَحُوهُ : sans alif muet."
+  },
+  {
+   "d": 2,
+   "q": "« Aide-nous » se dit…",
+   "o": [
+    "سَاعِدْنَا",
+    "سَاعِدْنِي",
+    "سَاعِدْهُمْ"
+   ],
+   "i": "Cherche le pronom de « nous ».",
+   "e": "ـنَا = nous."
+  },
+  {
+   "d": 3,
+   "q": "« Ils m'ont aidé » se dit…",
+   "o": [
+    "سَاعَدُونِي",
+    "سَاعَدُوانِي",
+    "سَاعَدَنِي"
+   ],
+   "i": "Le verbe est à « ils », donc ـُوا, puis le nûn de protection.",
+   "e": "سَاعَدُوا + نِي = سَاعَدُونِي. سَاعَدَنِي = il m'a aidé."
+  },
+  {
+   "d": 3,
+   "q": "Quel mot contient le nûn de protection ?",
+   "o": [
+    "يَسْمَعُنِي",
+    "يَسْمَعُهَا",
+    "يَسْمَعُكَ"
+   ],
+   "i": "Pense au pronom « moi ».",
+   "e": "Seul « moi » demande le nûn de protection."
+  },
+  {
+   "d": 3,
+   "q": "Écris « elle l'a écrit » (les harakat sont facultatives).",
+   "r": [
+    "كَتَبَتْهُ",
+    "كتبته"
+   ],
+   "i": "La base de « elle » est كَتَبَتْ.",
+   "e": "كَتَبَتْ + هُ = كَتَبَتْهُ."
+  },
+  {
+   "d": 3,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "يُحِبُّنِي",
+    "أَبِي",
+    "كَثِيرًا"
+   ],
+   "fin": ".",
+   "i": "Le verbe vient d'abord.",
+   "e": "يُحِبُّنِي أَبِي كَثِيرًا : « mon père m'aime beaucoup »."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : le pronom est mal placé.",
+   "f": "أَحْمَدُ يُحِبُّ أَنَا",
+   "r": [
+    "أَحْمَدُ يُحِبُّنِي",
+    "احمد يحبني"
+   ],
+   "i": "Le pronom « moi » se colle au verbe.",
+   "e": "يُحِبُّ + نِي = يُحِبُّنِي."
+  }
+ ]
+}

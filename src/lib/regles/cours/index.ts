@@ -10,6 +10,12 @@ export const palierDe = (niveau: Niveau): Palier => (niveau.startsWith("A") ? "a
 
 type Fichier = { COURS: Record<string, Cours> };
 
+/** Deux fichiers d'explications chargés ensemble, comme un seul. */
+const reunir = async (a: Promise<Fichier>, b: Promise<Fichier>): Promise<Fichier> => {
+  const [x, y] = await Promise.all([a, b]);
+  return { COURS: { ...x.COURS, ...y.COURS } };
+};
+
 const FICHIERS: Record<Section["id"], Record<Palier, () => Promise<Fichier>>> = {
   conjugaison: {
     a: () => import("./conjugaison-a"),
@@ -21,15 +27,16 @@ const FICHIERS: Record<Section["id"], Record<Palier, () => Promise<Fichier>>> = 
     b: () => import("./grammaire-b"),
     c: () => import("./grammaire-c"),
   },
+  // L'arabe : les leçons de départ et les leçons ajoutées (« -plus »), réunies.
   "ar-conjugaison": {
-    a: () => import("./ar-conjugaison-a"),
-    b: () => import("./ar-conjugaison-b"),
-    c: () => import("./ar-conjugaison-c"),
+    a: () => reunir(import("./ar-conjugaison-a"), import("./ar-conjugaison-plus-a")),
+    b: () => reunir(import("./ar-conjugaison-b"), import("./ar-conjugaison-plus-b")),
+    c: () => reunir(import("./ar-conjugaison-c"), import("./ar-conjugaison-plus-c")),
   },
   "ar-grammaire": {
-    a: () => import("./ar-grammaire-a"),
-    b: () => import("./ar-grammaire-b"),
-    c: () => import("./ar-grammaire-c"),
+    a: () => reunir(import("./ar-grammaire-a"), import("./ar-grammaire-plus-a")),
+    b: () => reunir(import("./ar-grammaire-b"), import("./ar-grammaire-plus-b")),
+    c: () => reunir(import("./ar-grammaire-c"), import("./ar-grammaire-plus-c")),
   },
 };
 

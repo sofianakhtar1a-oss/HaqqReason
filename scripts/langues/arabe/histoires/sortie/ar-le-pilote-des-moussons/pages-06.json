@@ -1,0 +1,681 @@
+{
+ "debut": 16,
+ "lexique": {
+  "أبوه": [
+   "son père",
+   "أَبٌ",
+   "n",
+   "père"
+  ],
+  "أتعلم": [
+   "apprendre",
+   "تَعَلَّمَ",
+   "v",
+   "apprendre"
+  ],
+  "أربعين": [
+   "quarante",
+   "أَرْبَعُونَ",
+   "n",
+   "quarante"
+  ],
+  "أطباء": [
+   "les médecins de",
+   "طَبِيبٌ",
+   "n",
+   "médecin"
+  ],
+  "أعطاه": [
+   "lui donna",
+   "أَعْطَى",
+   "v",
+   "donner"
+  ],
+  "ابن": [
+   "fils de",
+   "ابْنٌ",
+   "n",
+   "fils"
+  ],
+  "ابني": [
+   "mon fils",
+   "ابْنٌ",
+   "n",
+   "fils"
+  ],
+  "البحر": [
+   "la mer",
+   "بَحْرٌ",
+   "n",
+   "mer"
+  ],
+  "الجرح": [
+   "la plaie",
+   "جُرْحٌ",
+   "n",
+   "plaie"
+  ],
+  "الحقيقي": [
+   "vrai",
+   "حَقِيقِيٌّ",
+   "a",
+   "vrai"
+  ],
+  "الخاص": [
+   "propre",
+   "خَاصٌّ",
+   "a",
+   "particulier"
+  ],
+  "الربان": [
+   "le pilote",
+   "رُبَّانٌ",
+   "n",
+   "pilote"
+  ],
+  "الرصيف": [
+   "le quai",
+   "رَصِيفٌ",
+   "n",
+   "quai"
+  ],
+  "الريح": [
+   "le vent",
+   "رِيحٌ",
+   "n",
+   "vent"
+  ],
+  "الساج": [
+   "teck",
+   "سَاجٌ",
+   "n",
+   "teck"
+  ],
+  "السفينة": [
+   "le navire",
+   "سَفِينَةٌ",
+   "n",
+   "navire"
+  ],
+  "السكان": [
+   "la barre",
+   "سُكَّانٌ",
+   "n",
+   "gouvernail"
+  ],
+  "الشرقي": [
+   "est",
+   "شَرْقِيٌّ",
+   "a",
+   "de l'est"
+  ],
+  "الشمال": [
+   "le nord",
+   "شَمَالٌ",
+   "n",
+   "nord"
+  ],
+  "القديم": [
+   "vieille",
+   "قَدِيمٌ",
+   "a",
+   "ancien"
+  ],
+  "القيادة": [
+   "la conduite",
+   "قِيَادَةٌ",
+   "n",
+   "conduite"
+  ],
+  "اللبان": [
+   "l'encens",
+   "لُبَانٌ",
+   "n",
+   "encens"
+  ],
+  "المرة": [
+   "fois",
+   "مَرَّةٌ",
+   "n",
+   "fois"
+  ],
+  "المركب": [
+   "le navire",
+   "مَرْكَبٌ",
+   "n",
+   "navire"
+  ],
+  "الميمونة": [
+   "la Bénie",
+   "مَيْمُونَةٌ",
+   "np",
+   "bénie"
+  ],
+  "الهند": [
+   "(de) l'Inde",
+   "هِنْدٌ",
+   "np"
+  ],
+  "باسمه": [
+   "par son nom",
+   "اسْمٌ",
+   "n",
+   "nom"
+  ],
+  "باع": [
+   "vendit",
+   "بَاعَ",
+   "v",
+   "vendre"
+  ],
+  "بالصبر": [
+   "par la patience",
+   "صَبْرٌ",
+   "n",
+   "patience"
+  ],
+  "بربح": [
+   "avec un bénéfice",
+   "رِبْحٌ",
+   "n",
+   "bénéfice"
+  ],
+  "تبحر": [
+   "reprenne la mer",
+   "أَبْحَرَ",
+   "v",
+   "prendre la mer"
+  ],
+  "تحولت": [
+   "tourna",
+   "تَحَوَّلَ",
+   "v",
+   "tourner"
+  ],
+  "تنتهي": [
+   "s'achève",
+   "انْتَهَى",
+   "v",
+   "finir"
+  ],
+  "تهب": [
+   "soufflait",
+   "هَبَّ",
+   "v",
+   "souffler"
+  ],
+  "جديدا": [
+   "neuve",
+   "جَدِيدٌ",
+   "a",
+   "neuf"
+  ],
+  "جلس": [
+   "s'assit",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "حمدان": [
+   "Hamdan",
+   "حَمْدَانُ",
+   "np"
+  ],
+  "خذه": [
+   "prends-le",
+   "أَخَذَ",
+   "v",
+   "prendre"
+  ],
+  "ذهب": [
+   "alla",
+   "ذَهَبَ",
+   "v",
+   "aller"
+  ],
+  "راشد": [
+   "Rachid",
+   "رَاشِدٌ",
+   "np"
+  ],
+  "راشدا": [
+   "Rachid",
+   "رَاشِدٌ",
+   "np"
+  ],
+  "ربانا": [
+   "pilote",
+   "رُبَّانٌ",
+   "n",
+   "pilote"
+  ],
+  "رجلا": [
+   "un homme",
+   "رَجُلٌ",
+   "n",
+   "homme"
+  ],
+  "رفعت": [
+   "hissa",
+   "رَفَعَ",
+   "v",
+   "lever"
+  ],
+  "سأبقى": [
+   "je resterai",
+   "بَقِيَ",
+   "v",
+   "rester"
+  ],
+  "سنة": [
+   "ans",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "شهرين": [
+   "deux mois",
+   "شَهْرٌ",
+   "n",
+   "mois"
+  ],
+  "صار": [
+   "était devenu",
+   "صَارَ",
+   "v",
+   "devenir"
+  ],
+  "صاف": [
+   "limpide",
+   "صَافٍ",
+   "a",
+   "clair"
+  ],
+  "صباح": [
+   "matin",
+   "صَبَاحٌ",
+   "n",
+   "matin"
+  ],
+  "صحار": [
+   "Sohar",
+   "صُحَارُ",
+   "np"
+  ],
+  "صدره": [
+   "sa poitrine",
+   "صَدْرٌ",
+   "n",
+   "poitrine"
+  ],
+  "صفحاته": [
+   "ses pages",
+   "صَفْحَةٌ",
+   "n",
+   "page"
+  ],
+  "صقلته": [
+   "l'avaient poli",
+   "صَقَلَ",
+   "v",
+   "polir"
+  ],
+  "ضمه": [
+   "le serra",
+   "ضَمَّ",
+   "v",
+   "serrer"
+  ],
+  "طويلة": [
+   "longues",
+   "طَوِيلٌ",
+   "a",
+   "long"
+  ],
+  "ظهرت": [
+   "apparut",
+   "ظَهَرَ",
+   "v",
+   "apparaître"
+  ],
+  "عالجت": [
+   "tu as soigné",
+   "عَالَجَ",
+   "v",
+   "soigner"
+  ],
+  "عمان": [
+   "Oman",
+   "عُمَانُ",
+   "np"
+  ],
+  "فلفلا": [
+   "du poivre",
+   "فُلْفُلٌ",
+   "n",
+   "poivre"
+  ],
+  "قلعا": [
+   "une voile",
+   "قِلْعٌ",
+   "n",
+   "voile"
+  ],
+  "كبير": [
+   "grande",
+   "كَبِيرٌ",
+   "a",
+   "grand"
+  ],
+  "كتابا": [
+   "un livre",
+   "كِتَابٌ",
+   "n",
+   "livre"
+  ],
+  "كما": [
+   "comme",
+   "كَمَا",
+   "c",
+   "comme"
+  ],
+  "كماله": [
+   "son kamal",
+   "كَمَالٌ",
+   "n",
+   "kamal"
+  ],
+  "لتلميذه": [
+   "à son élève",
+   "تِلْمِيذٌ",
+   "n",
+   "élève"
+  ],
+  "ليالي": [
+   "des nuits",
+   "لَيْلَةٌ",
+   "n",
+   "nuit"
+  ],
+  "مؤخرة": [
+   "l'arrière de",
+   "مُؤَخِّرَةٌ",
+   "n",
+   "arrière"
+  ],
+  "مفتوحا": [
+   "ouvert",
+   "مَفْتُوحٌ",
+   "a",
+   "ouvert"
+  ],
+  "ملونا": [
+   "colorées",
+   "مُلَوَّنٌ",
+   "a",
+   "coloré"
+  ],
+  "منصور": [
+   "Mansour",
+   "مَنْصُورٌ",
+   "np"
+  ],
+  "نجار": [
+   "charpentier de",
+   "نَجَّارٌ",
+   "n",
+   "charpentier"
+  ],
+  "نجوم": [
+   "étoiles",
+   "نَجْمٌ",
+   "n",
+   "étoile"
+  ],
+  "نزل": [
+   "descendit",
+   "نَزَلَ",
+   "v",
+   "descendre"
+  ],
+  "وأنت": [
+   "et toi",
+   "أَنْتَ",
+   "p",
+   "toi"
+  ],
+  "واشترى": [
+   "et acheta",
+   "اشْتَرَى",
+   "v",
+   "acheter"
+  ],
+  "والتمر": [
+   "et les dattes",
+   "تَمْرٌ",
+   "n",
+   "dattes"
+  ],
+  "وامرأة": [
+   "et une femme",
+   "امْرَأَةٌ",
+   "n",
+   "femme"
+  ],
+  "وبعد": [
+   "et après",
+   "بَعْدَ",
+   "r",
+   "après"
+  ],
+  "وترك": [
+   "laissant",
+   "تَرَكَ",
+   "v",
+   "laisser"
+  ],
+  "وحين": [
+   "et quand",
+   "حِينَ",
+   "c",
+   "quand"
+  ],
+  "وخشب": [
+   "et du bois de",
+   "خَشَبٌ",
+   "n",
+   "bois"
+  ],
+  "ودع": [
+   "fit ses adieux à",
+   "وَدَّعَ",
+   "v",
+   "dire adieu"
+  ],
+  "ورأى": [
+   "et vit",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "وصارت": [
+   "et se mit à",
+   "صَارَ",
+   "v",
+   "devenir"
+  ],
+  "وعاد": [
+   "et revint",
+   "عَادَ",
+   "v",
+   "revenir"
+  ],
+  "وعادت": [
+   "et reprit",
+   "عَادَ",
+   "v",
+   "revenir"
+  ],
+  "وفي": [
+   "et dans",
+   "فِي",
+   "r",
+   "dans"
+  ],
+  "وقاد": [
+   "et conduisit",
+   "قَادَ",
+   "v",
+   "conduire"
+  ],
+  "وقال": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "وقبل": [
+   "et avant",
+   "قَبْلَ",
+   "r",
+   "avant"
+  ],
+  "وقماشا": [
+   "et des étoffes",
+   "قُمَاشٌ",
+   "n",
+   "étoffe"
+  ],
+  "ونظر": [
+   "et regarda",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "ويقود": [
+   "et guide",
+   "قَادَ",
+   "v",
+   "conduire"
+  ],
+  "يخاف": [
+   "a peur",
+   "خَافَ",
+   "v",
+   "avoir peur"
+  ],
+  "يداه": [
+   "ses mains",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "يرفعان": [
+   "levaient",
+   "رَفَعَ",
+   "v",
+   "lever"
+  ],
+  "يعرف": [
+   "sut",
+   "عَرَفَ",
+   "v",
+   "savoir"
+  ],
+  "يقف": [
+   "se tient",
+   "وَقَفَ",
+   "v",
+   "se tenir"
+  ],
+  "يوسف": [
+   "Youssouf",
+   "يُوسُفُ",
+   "np"
+  ]
+ },
+ "pages": [
+  {
+   "p": [
+    [
+     {
+      "ar": "بَاعَ حَمْدَانُ اللُّبَانَ وَالتَّمْرَ بِرِبْحٍ كَبِيرٍ، وَاشْتَرَى فُلْفُلًا وَخَشَبَ السَّاجِ وَقُمَاشًا مُلَوَّنًا.",
+      "fr": "Hamdan vendit l'encens et les dattes avec un gros bénéfice, et il acheta du poivre, du bois de teck et des étoffes colorées."
+     },
+     {
+      "ar": "وَقَبْلَ أَنْ تُبْحِرَ الْمَيْمُونَةُ، وَدَّعَ يُوسُفُ رَاشِدًا وَقَالَ: «سَأَبْقَى هُنَا أَتَعَلَّمُ مِنْ أَطِبَّاءِ الْهِنْدِ. وَأَنْتَ يَا رَاشِدُ عَالَجْتَ الْبَحْرَ كَمَا عَالَجْتُ أَنَا الْجُرْحَ: بِالصَّبْرِ.»",
+      "fr": "Avant que la Bénie ne reprenne la mer, Youssouf fit ses adieux à Rachid et dit : « Je resterai ici pour apprendre auprès des médecins de l'Inde. Et toi, Rachid, tu as soigné la mer comme j'ai soigné la blessure : par la patience. »",
+      "g": {
+       "عالجت#2": [
+        "j'ai soigné",
+        "عَالَجَ",
+        "v",
+        "soigner"
+       ]
+      }
+     },
+     {
+      "ar": "وَبَعْدَ شَهْرَيْنِ، حِينَ تَحَوَّلَتِ الرِّيحُ وَصَارَتْ تَهُبُّ مِنَ الشَّمَالِ الشَّرْقِيِّ، رَفَعَتِ الْمَيْمُونَةُ قِلْعًا جَدِيدًا وَعَادَتْ نَحْوَ عُمَانَ.",
+      "fr": "Deux mois plus tard, quand le vent tourna et se mit à souffler du nord-est, la Bénie hissa une voile neuve et reprit le chemin d'Oman."
+     },
+     {
+      "ar": "هَذِهِ الْمَرَّةَ لَمْ يَقِفْ مَنْصُورٌ عِنْدَ السُّكَّانِ، بَلْ جَلَسَ عَلَى مُؤَخِّرَةِ السَّفِينَةِ وَتَرَكَ الْقِيَادَةَ لِتِلْمِيذِهِ.",
+      "fr": "Cette fois, Mansour ne se tint pas à la barre : il s'assit à l'arrière du navire et laissa la conduite à son élève."
+     },
+     {
+      "ar": "ثُمَّ أَعْطَاهُ كَمَالَهُ الْخَاصَّ، الْقَدِيمَ، الَّذِي صَقَلَتْهُ يَدَاهُ أَرْبَعِينَ سَنَةً، وَقَالَ: «خُذْهُ. الرُّبَّانُ الْحَقِيقِيُّ لَيْسَ مَنْ لَا يَخَافُ، بَلْ مَنْ يَخَافُ وَيَقُودُ.»",
+      "fr": "Puis il lui donna son propre kamal, ancien, poli par ses mains pendant quarante ans, et dit : « Prends-le. Le vrai pilote n'est pas celui qui n'a pas peur, mais celui qui a peur et qui guide quand même. »",
+      "g": {
+       "من": [
+        "celui qui",
+        "مَنْ",
+        "p",
+        "qui"
+       ],
+       "من#2": [
+        "celui qui",
+        "مَنْ",
+        "p",
+        "qui"
+       ]
+      }
+     },
+     {
+      "ar": "وَقَادَ رَاشِدٌ الْمَرْكَبَ لَيَالِيَ طَوِيلَةً تَحْتَ نُجُومٍ يَعْرِفُ كُلًّا مِنْهَا بِاسْمِهِ.",
+      "fr": "Rachid conduisit le navire pendant de longues nuits, sous des étoiles dont il connaissait chacune par son nom.",
+      "g": {
+       "كلا": [
+        "chacune",
+        "كُلٌّ",
+        "n",
+        "tout"
+       ]
+      }
+     },
+     {
+      "ar": "وَفِي صَبَاحٍ صَافٍ ظَهَرَتْ صُحَارُ، وَرَأَى رَاشِدٌ عَلَى الرَّصِيفِ رَجُلًا وَامْرَأَةً يَرْفَعَانِ أَيْدِيَهُمَا.",
+      "fr": "Par un matin limpide, Sohar apparut, et Rachid vit sur le quai un homme et une femme qui levaient les mains.",
+      "g": {
+       "أيديهما": [
+        "leurs mains",
+        "يَدٌ",
+        "n",
+        "main"
+       ]
+      }
+     },
+     {
+      "ar": "وَحِينَ نَزَلَ رَاشِدٌ، ضَمَّهُ أَبُوهُ إِلَى صَدْرِهِ وَقَالَ: «ابْنِي ذَهَبَ ابْنَ نَجَّارٍ وَعَادَ رُبَّانًا.»",
+      "fr": "Quand Rachid descendit, son père le serra contre sa poitrine et dit : « Mon fils est parti fils de charpentier et il revient pilote. »"
+     },
+     {
+      "ar": "وَنَظَرَ رَاشِدٌ إِلَى الْبَحْرِ الَّذِي صَارَ لَهُ كِتَابًا مَفْتُوحًا لَا تَنْتَهِي صَفَحَاتُهُ.",
+      "fr": "Et Rachid regarda la mer, devenue pour lui un livre ouvert dont les pages ne finissent jamais."
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الْعَاشِرُ: الْعَوْدَةُ",
+   "titreFr": "Chapitre 10 : Le retour"
+  }
+ ]
+}

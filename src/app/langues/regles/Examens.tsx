@@ -189,7 +189,7 @@ function Diplome({ section, niveau, juste, total }: { section: Section; niveau: 
   return (
     <div className="rg-diplome" role="img" aria-label={`Diplôme ${section.nom} ${niveau}`}>
       <Award className="rg-diplome-sceau" aria-hidden="true" />
-      <p className="rg-diplome-etiquette">Le Truchement · Diplôme</p>
+      <p className="rg-diplome-etiquette">Le Polyglotte · Diplôme</p>
       <p className="rg-diplome-niveau">
         {section.nom} {niveau}
       </p>

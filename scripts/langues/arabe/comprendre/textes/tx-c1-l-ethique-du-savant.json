@@ -1,0 +1,550 @@
+{
+  "phrases": [
+    {
+      "ar": "لِلْعَالِمِ أَخْلَاقٌ يَنْبَغِي أَنْ يَتَحَلَّى بِهَا قَبْلَ أَنْ يُعَلِّمَ غَيْرَهُ.",
+      "fr": "Le savant a des qualités qu'il doit acquérir avant d'enseigner autrui.",
+      "mots": [
+        {
+          "ar": "لِلْعَالِمِ",
+          "fr": "le savant a",
+          "role": "khabar",
+          "racine": "علم",
+          "note": "لِ (à) + nom d'agent au génitif : prédicat avancé"
+        },
+        {
+          "ar": "أَخْلَاقٌ",
+          "fr": "des qualités morales",
+          "role": "mubtada",
+          "racine": "خلق",
+          "note": "nominatif indéfini : sujet retardé ; pluriel de خُلُق"
+        },
+        {
+          "ar": "يَنْبَغِي",
+          "fr": "il convient",
+          "role": "verbe",
+          "racine": "بغي",
+          "note": "forme VII ; inaccompli dont le يَاء est long"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule du subjonctif"
+        },
+        {
+          "ar": "يَتَحَلَّى",
+          "fr": "il s'en pare",
+          "role": "verbe",
+          "racine": "حلي",
+          "note": "forme V ; subjonctif sur ى : fatha non visible"
+        },
+        {
+          "ar": "بِهَا",
+          "fr": "d'elles",
+          "role": "harf",
+          "racine": "",
+          "note": "بِ + ـهَا : se parer de"
+        },
+        {
+          "ar": "قَبْلَ",
+          "fr": "avant",
+          "role": "zarf",
+          "racine": "قبل",
+          "note": "accusatif : adverbe de temps"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule du subjonctif"
+        },
+        {
+          "ar": "يُعَلِّمَ",
+          "fr": "il enseigne",
+          "role": "verbe",
+          "racine": "علم",
+          "note": "forme II ; subjonctif : fatha"
+        },
+        {
+          "ar": "غَيْرَهُ",
+          "fr": "autrui",
+          "role": "maf3oul",
+          "racine": "غير",
+          "note": "accusatif + ـهُ : « un autre que lui »"
+        }
+      ],
+      "remarque": "لِلْعَالِمِ أَخْلَاقٌ : le prédicat (لِلْعَالِمِ) précède le sujet indéfini (أَخْلَاقٌ) ; c'est la façon arabe de dire « avoir »."
+    },
+    {
+      "ar": "أَوَّلُ الْأَخْلَاقِ الْإِخْلَاصُ لِلَّهِ فِي طَلَبِ الْعِلْمِ وَنَشْرِهِ.",
+      "fr": "La première est la sincérité envers Dieu dans la quête et la diffusion du savoir.",
+      "mots": [
+        {
+          "ar": "أَوَّلُ",
+          "fr": "le premier",
+          "role": "mubtada",
+          "racine": "أول",
+          "note": "nominatif : sujet, premier terme d'annexion"
+        },
+        {
+          "ar": "الْأَخْلَاقِ",
+          "fr": "des qualités",
+          "role": "moudaf-ilayh",
+          "racine": "خلق",
+          "note": "génitif : complément du nom"
+        },
+        {
+          "ar": "الْإِخْلَاصُ",
+          "fr": "la sincérité",
+          "role": "khabar",
+          "racine": "خلص",
+          "note": "nominatif : prédicat ; nom d'action de la forme IV"
+        },
+        {
+          "ar": "لِلَّهِ",
+          "fr": "envers Dieu",
+          "role": "majrour",
+          "racine": "",
+          "note": "لِ + اللَّهِ : génitif ; la préposition لِ (pour, envers)"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "طَلَبِ",
+          "fr": "la quête de",
+          "role": "majrour",
+          "racine": "طلب",
+          "note": "génitif, premier terme d'annexion"
+        },
+        {
+          "ar": "الْعِلْمِ",
+          "fr": "le savoir",
+          "role": "moudaf-ilayh",
+          "racine": "علم",
+          "note": "génitif : complément du nom"
+        },
+        {
+          "ar": "وَنَشْرِهِ",
+          "fr": "et sa diffusion",
+          "role": "majrour",
+          "racine": "نشر",
+          "note": "génitif coordonné à طَلَبِ ; ـهِ renvoie à الْعِلْمِ"
+        }
+      ],
+      "remarque": "أَوَّلُ est un nom de rang (« le premier ») : il est sujet, et la qualité elle-même (الْإِخْلَاصُ) est le prédicat."
+    },
+    {
+      "ar": "ثُمَّ التَّوَاضُعُ فَمَنْ ظَنَّ أَنَّهُ عَلِمَ كُلَّ شَيْءٍ فَقَدْ جَهِلَ حَقِيقَةَ نَفْسِهِ.",
+      "fr": "Puis l'humilité : celui qui croit avoir tout su ignore la vérité de lui-même.",
+      "mots": [
+        {
+          "ar": "ثُمَّ",
+          "fr": "puis",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction de succession"
+        },
+        {
+          "ar": "التَّوَاضُعُ",
+          "fr": "l'humilité",
+          "role": "mubtada",
+          "racine": "وضع",
+          "note": "nominatif ; nom d'action de la forme VI"
+        },
+        {
+          "ar": "فَمَنْ",
+          "fr": "car celui qui",
+          "role": "autre",
+          "racine": "",
+          "note": "فَ + nom conditionnel"
+        },
+        {
+          "ar": "ظَنَّ",
+          "fr": "a cru",
+          "role": "verbe",
+          "racine": "ظنن",
+          "note": "accompli ; verbe de pensée"
+        },
+        {
+          "ar": "أَنَّهُ",
+          "fr": "qu'il",
+          "role": "ism-inna",
+          "racine": "",
+          "note": "أَنَّ + ـهُ : le pronom est son sujet, à l'accusatif"
+        },
+        {
+          "ar": "عَلِمَ",
+          "fr": "a su",
+          "role": "khabar-inna",
+          "racine": "علم",
+          "note": "accompli : prédicat verbal de أَنَّ"
+        },
+        {
+          "ar": "كُلَّ",
+          "fr": "tout",
+          "role": "maf3oul",
+          "racine": "كلل",
+          "note": "accusatif, premier terme d'annexion"
+        },
+        {
+          "ar": "شَيْءٍ",
+          "fr": "chose",
+          "role": "moudaf-ilayh",
+          "racine": "شيء",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "فَقَدْ",
+          "fr": "alors certes",
+          "role": "harf",
+          "racine": "",
+          "note": "réponse à la condition"
+        },
+        {
+          "ar": "جَهِلَ",
+          "fr": "il a ignoré",
+          "role": "verbe",
+          "racine": "جهل",
+          "note": "accompli"
+        },
+        {
+          "ar": "حَقِيقَةَ",
+          "fr": "la vérité",
+          "role": "maf3oul",
+          "racine": "حقق",
+          "note": "accusatif, premier terme d'annexion"
+        },
+        {
+          "ar": "نَفْسِهِ",
+          "fr": "de lui-même",
+          "role": "moudaf-ilayh",
+          "racine": "نفس",
+          "note": "génitif + ـهِ"
+        }
+      ],
+      "remarque": "Phrase elliptique : « Puis [vient] l'humilité ». أَنَّهُ (« qu'il ») introduit ce que pense le sujet."
+    },
+    {
+      "ar": "وَالْعَالِمُ الصَّادِقُ يَقُولُ «لَا أَعْلَمُ» حِينَ لَا يَعْلَمُ، وَلَا يَخْجَلُ مِنْهُ.",
+      "fr": "Le savant sincère dit « Je ne sais pas » quand il ne sait pas, et n'en a pas honte.",
+      "mots": [
+        {
+          "ar": "وَالْعَالِمُ",
+          "fr": "et le savant",
+          "role": "mubtada",
+          "racine": "علم",
+          "note": "nominatif : sujet"
+        },
+        {
+          "ar": "الصَّادِقُ",
+          "fr": "sincère",
+          "role": "na3t",
+          "racine": "صدق",
+          "note": "nominatif : nom d'agent employé comme adjectif"
+        },
+        {
+          "ar": "يَقُولُ",
+          "fr": "dit",
+          "role": "khabar",
+          "racine": "قول",
+          "note": "inaccompli : prédicat verbal"
+        },
+        {
+          "ar": "لَا",
+          "fr": "ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation"
+        },
+        {
+          "ar": "أَعْلَمُ",
+          "fr": "je sais",
+          "role": "verbe",
+          "racine": "علم",
+          "note": "inaccompli, 1re personne"
+        },
+        {
+          "ar": "حِينَ",
+          "fr": "quand",
+          "role": "zarf",
+          "racine": "حين",
+          "note": "accusatif : adverbe de temps"
+        },
+        {
+          "ar": "لَا",
+          "fr": "ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation"
+        },
+        {
+          "ar": "يَعْلَمُ",
+          "fr": "il sait",
+          "role": "verbe",
+          "racine": "علم",
+          "note": "inaccompli, 3e personne"
+        },
+        {
+          "ar": "وَلَا",
+          "fr": "et ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation coordonnée"
+        },
+        {
+          "ar": "يَخْجَلُ",
+          "fr": "a honte",
+          "role": "verbe",
+          "racine": "خجل",
+          "note": "inaccompli"
+        },
+        {
+          "ar": "مِنْهُ",
+          "fr": "de cela",
+          "role": "harf",
+          "racine": "",
+          "note": "مِنْ + ـهُ : de ce aveu"
+        }
+      ],
+      "remarque": "Les paroles citées entre guillemets gardent leur forme : لَا أَعْلَمُ est une phrase complète, placée comme complément du verbe يَقُولُ."
+    },
+    {
+      "ar": "وَمِنْ أَمَانَتِهِ أَنْ يَنْسُبَ كُلَّ قَوْلٍ إِلَى قَائِلِهِ وَلَا يَدَّعِيَ لِنَفْسِهِ مَا لَيْسَ لَهُ.",
+      "fr": "Son honnêteté consiste aussi à attribuer chaque parole à son auteur et à ne pas s'attribuer ce qui n'est pas à lui.",
+      "mots": [
+        {
+          "ar": "وَمِنْ",
+          "fr": "et de",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "أَمَانَتِهِ",
+          "fr": "son honnêteté",
+          "role": "majrour",
+          "racine": "أمن",
+          "note": "génitif ; prédicat avancé"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule du subjonctif"
+        },
+        {
+          "ar": "يَنْسُبَ",
+          "fr": "il attribue",
+          "role": "verbe",
+          "racine": "نسب",
+          "note": "subjonctif : fatha"
+        },
+        {
+          "ar": "كُلَّ",
+          "fr": "chaque",
+          "role": "maf3oul",
+          "racine": "كلل",
+          "note": "accusatif, premier terme d'annexion"
+        },
+        {
+          "ar": "قَوْلٍ",
+          "fr": "parole",
+          "role": "moudaf-ilayh",
+          "racine": "قول",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "قَائِلِهِ",
+          "fr": "son auteur",
+          "role": "majrour",
+          "racine": "قول",
+          "note": "nom d'agent au génitif + ـهِ"
+        },
+        {
+          "ar": "وَلَا",
+          "fr": "et ne... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation"
+        },
+        {
+          "ar": "يَدَّعِيَ",
+          "fr": "s'attribue",
+          "role": "verbe",
+          "racine": "دعو",
+          "note": "forme VIII ; subjonctif (fatha sur le يَاء)"
+        },
+        {
+          "ar": "لِنَفْسِهِ",
+          "fr": "à lui-même",
+          "role": "majrour",
+          "racine": "نفس",
+          "note": "génitif + ـهِ"
+        },
+        {
+          "ar": "مَا",
+          "fr": "ce",
+          "role": "ism-mawsoul",
+          "racine": "",
+          "note": "relatif sans antécédent"
+        },
+        {
+          "ar": "لَيْسَ",
+          "fr": "n'est pas",
+          "role": "verbe",
+          "racine": "",
+          "note": "verbe négatif : il fonctionne comme كَانَ"
+        },
+        {
+          "ar": "لَهُ",
+          "fr": "à lui",
+          "role": "khabar-kana",
+          "racine": "",
+          "note": "لِ + ـهُ : prédicat de لَيْسَ"
+        }
+      ],
+      "remarque": "وَلَا يَدَّعِيَ : après أَنْ, le verbe coordonné est au subjonctif ; مِنْ أَمَانَتِهِ est le prédicat avancé, la proposition en أَنْ est le sujet."
+    },
+    {
+      "ar": "فَالْعِلْمُ أَمَانَةٌ فِي عُنُقِ حَامِلِهِ، وَسَيُسْأَلُ عَنْهُ يَوْمَ الْقِيَامَةِ.",
+      "fr": "Le savoir est un dépôt sacré au cou de qui le porte, et il en sera interrogé au Jour de la Résurrection.",
+      "mots": [
+        {
+          "ar": "فَالْعِلْمُ",
+          "fr": "le savoir",
+          "role": "mubtada",
+          "racine": "علم",
+          "note": "nominatif : sujet"
+        },
+        {
+          "ar": "أَمَانَةٌ",
+          "fr": "un dépôt",
+          "role": "khabar",
+          "racine": "أمن",
+          "note": "nominatif indéfini : prédicat"
+        },
+        {
+          "ar": "فِي",
+          "fr": "à, sur",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "عُنُقِ",
+          "fr": "le cou de",
+          "role": "majrour",
+          "racine": "عنق",
+          "note": "génitif, premier terme d'annexion"
+        },
+        {
+          "ar": "حَامِلِهِ",
+          "fr": "celui qui le porte",
+          "role": "moudaf-ilayh",
+          "racine": "حمل",
+          "note": "nom d'agent au génitif + ـهِ"
+        },
+        {
+          "ar": "وَسَيُسْأَلُ",
+          "fr": "et il sera interrogé",
+          "role": "verbe",
+          "racine": "سأل",
+          "note": "سَـ + inaccompli passif (ـُ ـَ)"
+        },
+        {
+          "ar": "عَنْهُ",
+          "fr": "à son sujet",
+          "role": "harf",
+          "racine": "",
+          "note": "عَنْ + ـهُ"
+        },
+        {
+          "ar": "يَوْمَ",
+          "fr": "le jour de",
+          "role": "zarf",
+          "racine": "يوم",
+          "note": "accusatif : complément de temps, premier terme d'annexion"
+        },
+        {
+          "ar": "الْقِيَامَةِ",
+          "fr": "la Résurrection",
+          "role": "moudaf-ilayh",
+          "racine": "قوم",
+          "note": "génitif : complément du nom"
+        }
+      ],
+      "remarque": "سَيُسْأَلُ : au passif, le sujet réel est caché (« il ») ; سَـ marque le futur proche."
+    }
+  ],
+  "questions": [
+    {
+      "q": "بِمَاذَا يَجِبُ أَنْ يَتَحَلَّى الْعَالِمُ؟",
+      "o": [
+        "بِالْأَخْلَاقِ",
+        "بِالْأَمْوَالِ",
+        "بِالْأَلْقَابِ"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "Le savant doit se parer d'une conduite morale (أَخْلَاق) avant d'enseigner."
+    },
+    {
+      "q": "مَا أَوَّلُ الْأَخْلَاقِ فِي النَّصِّ؟",
+      "o": [
+        "الْإِخْلَاصُ لِلَّهِ",
+        "التَّوَاضُعُ",
+        "الصَّبْرُ"
+      ],
+      "i": "Regarde la deuxième phrase.",
+      "e": "La première est الْإِخْلَاصُ لِلَّهِ ; l'humilité vient ensuite."
+    },
+    {
+      "q": "مَاذَا يَقُولُ الْعَالِمُ الصَّادِقُ حِينَ لَا يَعْلَمُ؟",
+      "o": [
+        "لَا أَعْلَمُ",
+        "أَعْرِفُ كُلَّ شَيْءٍ",
+        "لَا يَهُمُّنِي"
+      ],
+      "i": "Cherche les guillemets dans la quatrième phrase.",
+      "e": "Il dit « لَا أَعْلَمُ », je ne sais pas, sans honte."
+    },
+    {
+      "q": "إِلَى مَنْ يَنْسُبُ الْعَالِمُ الْأَمِينُ كُلَّ قَوْلٍ؟",
+      "o": [
+        "إِلَى قَائِلِهِ",
+        "إِلَى نَفْسِهِ",
+        "إِلَى تِلْمِيذِهِ"
+      ],
+      "i": "Regarde la cinquième phrase.",
+      "e": "Il attribue chaque parole à son auteur (قَائِلِهِ) et ne se l'attribue pas."
+    },
+    {
+      "q": "عَمَّ سَيُسْأَلُ حَامِلُ الْعِلْمِ؟",
+      "o": [
+        "عَنِ الْعِلْمِ",
+        "عَنِ الْمَالِ فَقَطْ",
+        "عَنْ لِبَاسِهِ"
+      ],
+      "i": "Lis la dernière phrase.",
+      "e": "Le savoir est un dépôt : son porteur en sera interrogé (سَيُسْأَلُ عَنْهُ)."
+    }
+  ],
+  "id": "tx-c1-l-ethique-du-savant",
+  "niveau": "C1",
+  "titre": "أَخْلَاقُ الْعَالِمِ",
+  "titreFr": "L'éthique du savant"
+}

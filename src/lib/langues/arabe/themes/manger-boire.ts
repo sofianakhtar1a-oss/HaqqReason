@@ -51,7 +51,7 @@ export const MANGER_BOIRE = themeAr(
 جَائِعٌ | affamé | adj | A1 | jāʾiʿ | جَائِعَةٌ · جِيَاعٌ | أَنَا جَائِعٌ. | J'ai faim.
 عَطْشَانُ | assoiffé | adj | A1 | ʿaṭshān | عَطْشَى · عِطَاشٌ | الطِّفْلُ عَطْشَانُ. | L'enfant a soif.
 شَبْعَانُ | rassasié | adj | A2 | shabʿān | شَبْعَى · شِبَاعٌ | لَا أَسْتَطِيعُ أَنْ آكُلَ لِأَنِّي شَبْعَانُ. | Je ne peux pas manger car je suis rassasié.
-لَذِيذٌ | délicieux | adj | A1 | ladhīdh | لَذِيذَةٌ · لَذِيذُونَ | هٰذَا الْخُبْزُ لَذِيذٌ. | Ce pain est délicieux.
+لَذِيذٌ | délicieux | adj | A1 | ladhīdh | لَذِيذَةٌ · لِذَاذٌ | هٰذَا الْخُبْزُ لَذِيذٌ. | Ce pain est délicieux.
 حُلْوٌ | sucré, doux | adj | A1 | ḥulw | حُلْوَةٌ · حُلْوُونَ | الشَّايُ حُلْوٌ. | Le thé est sucré.
 مَالِحٌ | salé | adj | A2 | māliḥ | مَالِحَةٌ · مَالِحُونَ | الْحَسَاءُ مَالِحٌ جِدًّا. | La soupe est très salée.
 حَارٌّ | piquant, chaud | adj | A2 | ḥārr | حَارَّةٌ · حَارُّونَ | الطَّعَامُ حَارٌّ. | La nourriture est épicée.

@@ -1,0 +1,686 @@
+{
+  "phrases": [
+    {
+      "ar": "إِذَا هَبَطَ اللَّيْلُ عَلَى الصَّحْرَاءِ سَكَنَتِ الرِّيَاحُ وَخَيَّمَ عَلَيْهَا صَمْتٌ مَهِيبٌ.",
+      "fr": "Quand la nuit descend sur le désert, les vents s'apaisent et un silence majestueux s'étend sur lui.",
+      "mots": [
+        {
+          "ar": "إِذَا",
+          "fr": "quand",
+          "role": "zarf",
+          "racine": "",
+          "note": "adverbe de temps"
+        },
+        {
+          "ar": "هَبَطَ",
+          "fr": "descend",
+          "role": "verbe",
+          "racine": "هبط",
+          "note": "accompli à valeur de présent après إِذَا"
+        },
+        {
+          "ar": "اللَّيْلُ",
+          "fr": "la nuit",
+          "role": "fa3il",
+          "racine": "ليل",
+          "note": "nominatif : sujet"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "sur",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الصَّحْرَاءِ",
+          "fr": "le désert",
+          "role": "majrour",
+          "racine": "صحر",
+          "note": "génitif"
+        },
+        {
+          "ar": "سَكَنَتِ",
+          "fr": "s'apaisent",
+          "role": "verbe",
+          "racine": "سكن",
+          "note": "accompli féminin ; kasra de liaison devant ال"
+        },
+        {
+          "ar": "الرِّيَاحُ",
+          "fr": "les vents",
+          "role": "fa3il",
+          "racine": "روح",
+          "note": "nominatif : pluriel brisé de رِيح"
+        },
+        {
+          "ar": "وَخَيَّمَ",
+          "fr": "et s'étend",
+          "role": "verbe",
+          "racine": "خيم",
+          "note": "forme II : planter la tente, s'étendre"
+        },
+        {
+          "ar": "عَلَيْهَا",
+          "fr": "sur lui",
+          "role": "harf",
+          "racine": "",
+          "note": "عَلَى + ـهَا : le désert est féminin"
+        },
+        {
+          "ar": "صَمْتٌ",
+          "fr": "un silence",
+          "role": "fa3il",
+          "racine": "صمت",
+          "note": "nominatif indéfini : sujet placé après le verbe"
+        },
+        {
+          "ar": "مَهِيبٌ",
+          "fr": "majestueux",
+          "role": "na3t",
+          "racine": "هيب",
+          "note": "nominatif : adjectif de صَمْتٌ"
+        }
+      ],
+      "remarque": "إِذَا هَبَطَ… سَكَنَتِ : la subordonnée temporelle précède la principale, toutes deux à l'accompli ; سَكَنَتِ prend une kasra devant l'article."
+    },
+    {
+      "ar": "وَتَبْدُو النُّجُومُ كَأَنَّهَا قَنَادِيلُ مُعَلَّقَةٌ فِي قُبَّةٍ سَوْدَاءَ لَا حَدَّ لَهَا.",
+      "fr": "Les étoiles apparaissent comme des lanternes suspendues dans une voûte noire sans limites.",
+      "mots": [
+        {
+          "ar": "وَتَبْدُو",
+          "fr": "et apparaissent",
+          "role": "verbe",
+          "racine": "بدو",
+          "note": "inaccompli féminin"
+        },
+        {
+          "ar": "النُّجُومُ",
+          "fr": "les étoiles",
+          "role": "fa3il",
+          "racine": "نجم",
+          "note": "nominatif : pluriel brisé de نَجْم"
+        },
+        {
+          "ar": "كَأَنَّهَا",
+          "fr": "comme si elles",
+          "role": "ism-inna",
+          "racine": "",
+          "note": "كَأَنَّ + ـهَا : comparaison ; le pronom est à l'accusatif"
+        },
+        {
+          "ar": "قَنَادِيلُ",
+          "fr": "des lanternes",
+          "role": "khabar-inna",
+          "racine": "قندل",
+          "note": "nominatif diptote : racine à quatre lettres"
+        },
+        {
+          "ar": "مُعَلَّقَةٌ",
+          "fr": "suspendues",
+          "role": "na3t",
+          "racine": "علق",
+          "note": "nom de patient de la forme II : nominatif féminin"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "قُبَّةٍ",
+          "fr": "une voûte",
+          "role": "majrour",
+          "racine": "قبب",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "سَوْدَاءَ",
+          "fr": "noire",
+          "role": "na3t",
+          "racine": "سود",
+          "note": "génitif diptote : fatha"
+        },
+        {
+          "ar": "لَا",
+          "fr": "aucune",
+          "role": "harf",
+          "racine": "",
+          "note": "négation totale"
+        },
+        {
+          "ar": "حَدَّ",
+          "fr": "limite",
+          "role": "mubtada",
+          "racine": "حدد",
+          "note": "sujet de la négation totale : fatha sans tanwīn"
+        },
+        {
+          "ar": "لَهَا",
+          "fr": "elle n'a",
+          "role": "khabar",
+          "racine": "",
+          "note": "لِ + ـهَا : prédicat"
+        }
+      ],
+      "remarque": "كَأَنَّهَا قَنَادِيلُ : après كَأَنَّ, le sujet est à l'accusatif (هَا) et le prédicat au nominatif ; لَا حَدَّ لَهَا est une négation totale (فتحة sans tanwīn)."
+    },
+    {
+      "ar": "وَيَشْتَدُّ الْبَرْدُ بَعْدَ مُنْتَصَفِ اللَّيْلِ حَتَّى يَلْتَحِفَ الْمُسَافِرُ بِكُلِّ مَا مَعَهُ.",
+      "fr": "Le froid devient vif après minuit, au point que le voyageur s'enveloppe de tout ce qu'il a.",
+      "mots": [
+        {
+          "ar": "وَيَشْتَدُّ",
+          "fr": "et devient vif",
+          "role": "verbe",
+          "racine": "شدد",
+          "note": "forme VIII : s'intensifier"
+        },
+        {
+          "ar": "الْبَرْدُ",
+          "fr": "le froid",
+          "role": "fa3il",
+          "racine": "برد",
+          "note": "nominatif"
+        },
+        {
+          "ar": "بَعْدَ",
+          "fr": "après",
+          "role": "zarf",
+          "racine": "بعد",
+          "note": "accusatif : adverbe de temps"
+        },
+        {
+          "ar": "مُنْتَصَفِ",
+          "fr": "le milieu de",
+          "role": "moudaf-ilayh",
+          "racine": "نصف",
+          "note": "nom de lieu ou de temps de la forme VIII, génitif"
+        },
+        {
+          "ar": "اللَّيْلِ",
+          "fr": "la nuit",
+          "role": "moudaf-ilayh",
+          "racine": "ليل",
+          "note": "génitif"
+        },
+        {
+          "ar": "حَتَّى",
+          "fr": "au point que",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction de conséquence"
+        },
+        {
+          "ar": "يَلْتَحِفَ",
+          "fr": "s'enveloppe",
+          "role": "verbe",
+          "racine": "لحف",
+          "note": "forme VIII ; subjonctif après حَتَّى"
+        },
+        {
+          "ar": "الْمُسَافِرُ",
+          "fr": "le voyageur",
+          "role": "fa3il",
+          "racine": "سفر",
+          "note": "nominatif : nom d'agent de la forme III"
+        },
+        {
+          "ar": "بِكُلِّ",
+          "fr": "de tout",
+          "role": "majrour",
+          "racine": "كلل",
+          "note": "génitif, premier terme d'annexion"
+        },
+        {
+          "ar": "مَا",
+          "fr": "ce",
+          "role": "ism-mawsoul",
+          "racine": "",
+          "note": "relatif sans antécédent"
+        },
+        {
+          "ar": "مَعَهُ",
+          "fr": "qu'il a",
+          "role": "zarf",
+          "racine": "",
+          "note": "accusatif : مَعَ + ـهُ"
+        }
+      ],
+      "remarque": "حَتَّى + subjonctif : « au point que » ; بِكُلِّ مَا مَعَهُ : مَا relatif dont le prédicat est le groupe مَعَهُ."
+    },
+    {
+      "ar": "أَمَّا الْحَادِي فَيَجْلِسُ بِجَانِبِ النَّارِ يُنْشِدُ أَبْيَاتًا قَدِيمَةً تُحَرِّكُ الْحَنِينَ فِي الصُّدُورِ.",
+      "fr": "Quant au chanteur de caravane, il s'assoit près du feu et récite d'anciens vers qui éveillent la nostalgie dans les poitrines.",
+      "mots": [
+        {
+          "ar": "أَمَّا",
+          "fr": "quant à",
+          "role": "harf",
+          "racine": "",
+          "note": "particule de détail"
+        },
+        {
+          "ar": "الْحَادِي",
+          "fr": "le chanteur de caravane",
+          "role": "mubtada",
+          "racine": "حدو",
+          "note": "nominatif défectif : nom d'agent"
+        },
+        {
+          "ar": "فَيَجْلِسُ",
+          "fr": "il s'assoit",
+          "role": "khabar",
+          "racine": "جلس",
+          "note": "فَ obligatoire après أَمَّا"
+        },
+        {
+          "ar": "بِجَانِبِ",
+          "fr": "à côté de",
+          "role": "majrour",
+          "racine": "جنب",
+          "note": "génitif, premier terme d'annexion"
+        },
+        {
+          "ar": "النَّارِ",
+          "fr": "le feu",
+          "role": "moudaf-ilayh",
+          "racine": "نور",
+          "note": "génitif"
+        },
+        {
+          "ar": "يُنْشِدُ",
+          "fr": "récitant",
+          "role": "hal",
+          "racine": "نشد",
+          "note": "forme IV : réciter des vers"
+        },
+        {
+          "ar": "أَبْيَاتًا",
+          "fr": "des vers",
+          "role": "maf3oul",
+          "racine": "بيت",
+          "note": "pluriel de بَيْت, accusatif indéfini"
+        },
+        {
+          "ar": "قَدِيمَةً",
+          "fr": "anciens",
+          "role": "na3t",
+          "racine": "قدم",
+          "note": "accusatif féminin : pluriel de choses"
+        },
+        {
+          "ar": "تُحَرِّكُ",
+          "fr": "qui éveillent",
+          "role": "na3t",
+          "racine": "حرك",
+          "note": "forme II : mettre en mouvement"
+        },
+        {
+          "ar": "الْحَنِينَ",
+          "fr": "la nostalgie",
+          "role": "maf3oul",
+          "racine": "حنن",
+          "note": "accusatif"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الصُّدُورِ",
+          "fr": "les poitrines",
+          "role": "majrour",
+          "racine": "صدر",
+          "note": "pluriel brisé de صَدْر"
+        }
+      ],
+      "remarque": "أَمَّا… فَ… : structure d'insistance ; le sujet est mis en tête (الْحَادِي), le prédicat est introduit par فَـ."
+    },
+    {
+      "ar": "وَمَا أَشَدَّ سُكُونَ الرِّمَالِ حِينَ يُنِيرُهَا الْقَمَرُ، فَتَبْدُو كَبَحْرٍ سَاكِنٍ مِنَ الْفِضَّةِ.",
+      "fr": "Quel calme que celui des sables quand la lune les éclaire : ils ressemblent à une mer tranquille d'argent !",
+      "mots": [
+        {
+          "ar": "وَمَا",
+          "fr": "et comme !",
+          "role": "autre",
+          "racine": "",
+          "note": "مَا d'exclamation"
+        },
+        {
+          "ar": "أَشَدَّ",
+          "fr": "est intense",
+          "role": "verbe",
+          "racine": "شدد",
+          "note": "forme d'exclamation : fatha finale"
+        },
+        {
+          "ar": "سُكُونَ",
+          "fr": "le calme de",
+          "role": "maf3oul",
+          "racine": "سكن",
+          "note": "accusatif : nom d'action, premier terme d'annexion"
+        },
+        {
+          "ar": "الرِّمَالِ",
+          "fr": "les sables",
+          "role": "moudaf-ilayh",
+          "racine": "رمل",
+          "note": "génitif : pluriel de رَمْل"
+        },
+        {
+          "ar": "حِينَ",
+          "fr": "quand",
+          "role": "zarf",
+          "racine": "حين",
+          "note": "accusatif : adverbe de temps"
+        },
+        {
+          "ar": "يُنِيرُهَا",
+          "fr": "l'éclaire",
+          "role": "verbe",
+          "racine": "نور",
+          "note": "forme IV : éclairer ; ـهَا = elles"
+        },
+        {
+          "ar": "الْقَمَرُ",
+          "fr": "la lune",
+          "role": "fa3il",
+          "racine": "قمر",
+          "note": "nominatif : sujet"
+        },
+        {
+          "ar": "فَتَبْدُو",
+          "fr": "et elles paraissent",
+          "role": "verbe",
+          "racine": "بدو",
+          "note": "inaccompli féminin"
+        },
+        {
+          "ar": "كَبَحْرٍ",
+          "fr": "comme une mer",
+          "role": "majrour",
+          "racine": "بحر",
+          "note": "كَ + génitif"
+        },
+        {
+          "ar": "سَاكِنٍ",
+          "fr": "tranquille",
+          "role": "na3t",
+          "racine": "سكن",
+          "note": "génitif : nom d'agent"
+        },
+        {
+          "ar": "مِنَ",
+          "fr": "d'",
+          "role": "harf",
+          "racine": "",
+          "note": "مِنْ avec fatha devant ال : matière"
+        },
+        {
+          "ar": "الْفِضَّةِ",
+          "fr": "argent",
+          "role": "majrour",
+          "racine": "فضض",
+          "note": "génitif : racine sourde"
+        }
+      ],
+      "remarque": "وَمَا أَشَدَّ سُكُونَ… : exclamation مَا أَفْعَلَ ; فَتَبْدُو enchaîne la conséquence avec فَ."
+    },
+    {
+      "ar": "وَفِي هُدُوءِ الْفَجْرِ يَسْتَيْقِظُ الْقَوْمُ فَيُؤَدُّونَ صَلَاتَهُمْ وَيَسْتَقْبِلُونَ يَوْمًا جَدِيدًا بِقُلُوبٍ مُطْمَئِنَّةٍ.",
+      "fr": "Dans le calme de l'aube, les gens se réveillent, accomplissent leur prière et accueillent un jour nouveau le cœur apaisé.",
+      "mots": [
+        {
+          "ar": "وَفِي",
+          "fr": "et dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "هُدُوءِ",
+          "fr": "le calme de",
+          "role": "majrour",
+          "racine": "هدأ",
+          "note": "génitif ; hamza sur la ligne après le وَاو long"
+        },
+        {
+          "ar": "الْفَجْرِ",
+          "fr": "l'aube",
+          "role": "moudaf-ilayh",
+          "racine": "فجر",
+          "note": "génitif"
+        },
+        {
+          "ar": "يَسْتَيْقِظُ",
+          "fr": "se réveillent",
+          "role": "verbe",
+          "racine": "يقظ",
+          "note": "forme X"
+        },
+        {
+          "ar": "الْقَوْمُ",
+          "fr": "les gens",
+          "role": "fa3il",
+          "racine": "قوم",
+          "note": "nominatif : sujet collectif"
+        },
+        {
+          "ar": "فَيُؤَدُّونَ",
+          "fr": "et accomplissent",
+          "role": "verbe",
+          "racine": "أدي",
+          "note": "forme II au pluriel masculin"
+        },
+        {
+          "ar": "صَلَاتَهُمْ",
+          "fr": "leur prière",
+          "role": "maf3oul",
+          "racine": "صلو",
+          "note": "accusatif + ـهُمْ"
+        },
+        {
+          "ar": "وَيَسْتَقْبِلُونَ",
+          "fr": "et accueillent",
+          "role": "verbe",
+          "racine": "قبل",
+          "note": "forme X : accueillir"
+        },
+        {
+          "ar": "يَوْمًا",
+          "fr": "un jour",
+          "role": "maf3oul",
+          "racine": "يوم",
+          "note": "accusatif indéfini"
+        },
+        {
+          "ar": "جَدِيدًا",
+          "fr": "nouveau",
+          "role": "na3t",
+          "racine": "جدد",
+          "note": "accusatif"
+        },
+        {
+          "ar": "بِقُلُوبٍ",
+          "fr": "le cœur",
+          "role": "majrour",
+          "racine": "قلب",
+          "note": "génitif : pluriel brisé de قَلْب"
+        },
+        {
+          "ar": "مُطْمَئِنَّةٍ",
+          "fr": "apaisé",
+          "role": "na3t",
+          "racine": "طمن",
+          "note": "nom d'agent d'une racine à quatre lettres, génitif"
+        }
+      ],
+      "remarque": "يُؤَدُّونَ : le pluriel de يُؤَدِّي (forme II), avec damma sur la lettre doublée ; بِقُلُوبٍ مُطْمَئِنَّةٍ complète l'état de ceux qui accueillent."
+    },
+    {
+      "ar": "وَهَكَذَا تَمْضِي لَيْلَةُ الصَّحْرَاءِ بَيْنَ رَهْبَةٍ وَطُمَأْنِينَةٍ، وَيَبْقَى أَثَرُهَا فِي النَّفْسِ طَوِيلًا.",
+      "fr": "Ainsi s'écoule la nuit du désert, entre crainte et sérénité, et sa trace reste longtemps dans l'âme.",
+      "mots": [
+        {
+          "ar": "وَهَكَذَا",
+          "fr": "et ainsi",
+          "role": "autre",
+          "racine": "",
+          "note": "adverbe de manière"
+        },
+        {
+          "ar": "تَمْضِي",
+          "fr": "s'écoule",
+          "role": "verbe",
+          "racine": "مضي",
+          "note": "inaccompli défectif"
+        },
+        {
+          "ar": "لَيْلَةُ",
+          "fr": "la nuit de",
+          "role": "fa3il",
+          "racine": "ليل",
+          "note": "nominatif, premier terme d'annexion"
+        },
+        {
+          "ar": "الصَّحْرَاءِ",
+          "fr": "le désert",
+          "role": "moudaf-ilayh",
+          "racine": "صحر",
+          "note": "génitif"
+        },
+        {
+          "ar": "بَيْنَ",
+          "fr": "entre",
+          "role": "zarf",
+          "racine": "بين",
+          "note": "accusatif : adverbe de lieu"
+        },
+        {
+          "ar": "رَهْبَةٍ",
+          "fr": "crainte",
+          "role": "moudaf-ilayh",
+          "racine": "رهب",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "وَطُمَأْنِينَةٍ",
+          "fr": "et sérénité",
+          "role": "moudaf-ilayh",
+          "racine": "طمن",
+          "note": "génitif coordonné"
+        },
+        {
+          "ar": "وَيَبْقَى",
+          "fr": "et reste",
+          "role": "verbe",
+          "racine": "بقي",
+          "note": "inaccompli : ى sans voyelle"
+        },
+        {
+          "ar": "أَثَرُهَا",
+          "fr": "sa trace",
+          "role": "fa3il",
+          "racine": "أثر",
+          "note": "nominatif + ـهَا"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "النَّفْسِ",
+          "fr": "l'âme",
+          "role": "majrour",
+          "racine": "نفس",
+          "note": "génitif"
+        },
+        {
+          "ar": "طَوِيلًا",
+          "fr": "longtemps",
+          "role": "zarf",
+          "racine": "طول",
+          "note": "accusatif adverbial"
+        }
+      ],
+      "remarque": "بَيْنَ… وَ… : l'adverbe بَيْنَ gouverne deux noms coordonnés, tous deux au génitif."
+    }
+  ],
+  "questions": [
+    {
+      "q": "مَاذَا يَحْدُثُ لِلرِّيَاحِ عِنْدَ هُبُوطِ اللَّيْلِ؟",
+      "o": [
+        "تَسْكُنُ",
+        "تَشْتَدُّ",
+        "تَرْتَفِعُ"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "Les vents s'apaisent (سَكَنَتِ الرِّيَاحُ) et un silence s'étend."
+    },
+    {
+      "q": "بِمَاذَا شُبِّهَتِ النُّجُومُ؟",
+      "o": [
+        "بِالْقَنَادِيلِ",
+        "بِالْأَشْجَارِ",
+        "بِالْأَنْهَارِ"
+      ],
+      "i": "Lis la deuxième phrase.",
+      "e": "Elles paraissent كَأَنَّهَا قَنَادِيلُ, comme des lanternes suspendues."
+    },
+    {
+      "q": "مَاذَا يَفْعَلُ الْمُسَافِرُ حِينَ يَشْتَدُّ الْبَرْدُ؟",
+      "o": [
+        "يَلْتَحِفُ بِكُلِّ مَا مَعَهُ",
+        "يَرْحَلُ فَوْرًا",
+        "يَسْبَحُ فِي النَّهْرِ"
+      ],
+      "i": "Regarde la troisième phrase.",
+      "e": "Le voyageur s'enveloppe de tout ce qu'il a."
+    },
+    {
+      "q": "مَاذَا يُنْشِدُ الْحَادِي؟",
+      "o": [
+        "أَبْيَاتًا قَدِيمَةً",
+        "أَخْبَارًا جَدِيدَةً",
+        "أَرْقَامًا كَثِيرَةً"
+      ],
+      "i": "Lis la quatrième phrase.",
+      "e": "Il récite أَبْيَاتًا قَدِيمَةً, d'anciens vers."
+    },
+    {
+      "q": "بِمَاذَا يَبْدُو الرَّمْلُ تَحْتَ الْقَمَرِ؟",
+      "o": [
+        "كَبَحْرٍ سَاكِنٍ مِنَ الْفِضَّةِ",
+        "كَنَارٍ مُشْتَعِلَةٍ",
+        "كَسَحَابٍ أَسْوَدَ"
+      ],
+      "i": "Regarde la cinquième phrase.",
+      "e": "Les sables paraissent comme une mer tranquille d'argent."
+    },
+    {
+      "q": "مَاذَا يَفْعَلُ الْقَوْمُ فِي الْفَجْرِ؟",
+      "o": [
+        "يُؤَدُّونَ صَلَاتَهُمْ",
+        "يَنَامُونَ طَوِيلًا",
+        "يَبْنُونَ بُيُوتًا"
+      ],
+      "i": "Lis la sixième phrase.",
+      "e": "Ils se réveillent et accomplissent leur prière."
+    }
+  ],
+  "id": "tx-c2-la-nuit-dans-le-desert",
+  "niveau": "C2",
+  "titre": "لَيْلٌ فِي الصَّحْرَاءِ",
+  "titreFr": "Une nuit dans le désert"
+}

@@ -1,0 +1,6814 @@
+[
+  {
+    "racine": "قول",
+    "sens": "dire, parler",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "قَالَ",
+        "fr": "dire",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "قَوْلٌ",
+        "fr": "parole, propos",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar : l'action de dire"
+      },
+      {
+        "ar": "قَائِلٌ",
+        "fr": "celui qui dit, auteur d'un propos",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui fait l'action"
+      },
+      {
+        "ar": "مَقَالَةٌ",
+        "fr": "article, essai",
+        "scheme": "مَفْعَلَةٌ",
+        "note": "ce qui est dit, mis par écrit"
+      },
+      {
+        "ar": "مَقُولَةٌ",
+        "fr": "maxime, dicton",
+        "scheme": "مَفْعُولَةٌ",
+        "note": "ce qui est dit (le patient)"
+      },
+      {
+        "ar": "أَقْوَالٌ",
+        "fr": "paroles, déclarations",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de قَوْلٌ"
+      }
+    ]
+  },
+  {
+    "racine": "قرأ",
+    "sens": "lire, réciter",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "قَرَأَ",
+        "fr": "lire",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "قِرَاءَةٌ",
+        "fr": "lecture",
+        "scheme": "فِعَالَةٌ",
+        "note": "maṣdar : l'action de lire"
+      },
+      {
+        "ar": "قَارِئٌ",
+        "fr": "lecteur",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui lit"
+      },
+      {
+        "ar": "مَقْرُوءٌ",
+        "fr": "lu, lisible",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est lu"
+      },
+      {
+        "ar": "قُرْآنٌ",
+        "fr": "le Coran, lecture récitée",
+        "scheme": "فُعْلَانٌ",
+        "note": "nom de ce qui est récité"
+      },
+      {
+        "ar": "أَقْرَأَ",
+        "fr": "faire lire, enseigner la lecture",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : faire lire"
+      },
+      {
+        "ar": "مُقْرِئٌ",
+        "fr": "maître de récitation",
+        "scheme": "مُفْعِلٌ",
+        "note": "celui qui fait lire"
+      },
+      {
+        "ar": "اِسْتَقْرَأَ",
+        "fr": "examiner, induire",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "chercher à lire de près, parcourir"
+      },
+      {
+        "ar": "اِسْتِقْرَاءٌ",
+        "fr": "induction, examen",
+        "scheme": "اِسْتِفْعَالٌ",
+        "note": "maṣdar de la forme X"
+      }
+    ]
+  },
+  {
+    "racine": "كتب",
+    "sens": "écrire",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "كَتَبَ",
+        "fr": "écrire",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "كِتَابٌ",
+        "fr": "livre",
+        "scheme": "فِعَالٌ",
+        "note": "ce qui est écrit"
+      },
+      {
+        "ar": "كَاتِبٌ",
+        "fr": "écrivain, scribe",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui écrit"
+      },
+      {
+        "ar": "مَكْتُوبٌ",
+        "fr": "écrit, lettre",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui a été écrit"
+      },
+      {
+        "ar": "مَكْتَبٌ",
+        "fr": "bureau",
+        "scheme": "مَفْعَلٌ",
+        "note": "le lieu où l'on écrit"
+      },
+      {
+        "ar": "مَكْتَبَةٌ",
+        "fr": "bibliothèque, librairie",
+        "scheme": "مَفْعَلَةٌ",
+        "note": "le lieu des livres"
+      },
+      {
+        "ar": "كِتَابَةٌ",
+        "fr": "écriture, rédaction",
+        "scheme": "فِعَالَةٌ",
+        "note": "maṣdar : l'art ou l'action d'écrire"
+      },
+      {
+        "ar": "كُتُبٌ",
+        "fr": "livres",
+        "scheme": "فُعُلٌ",
+        "note": "pluriel brisé de كِتَابٌ"
+      },
+      {
+        "ar": "كَاتَبَ",
+        "fr": "correspondre avec",
+        "scheme": "فَاعَلَ",
+        "note": "agir avec quelqu'un, réciprocité"
+      }
+    ]
+  },
+  {
+    "racine": "كون",
+    "sens": "être, exister",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "كَانَ",
+        "fr": "être",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "كَوْنٌ",
+        "fr": "univers, existence",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar : le fait d'être"
+      },
+      {
+        "ar": "مَكَانٌ",
+        "fr": "lieu, endroit",
+        "scheme": "مَفْعَلٌ",
+        "note": "le lieu où quelque chose est"
+      },
+      {
+        "ar": "كَائِنٌ",
+        "fr": "être, créature",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui existe"
+      },
+      {
+        "ar": "كَوَّنَ",
+        "fr": "former, constituer",
+        "scheme": "فَعَّلَ",
+        "note": "faire être, intensifier"
+      },
+      {
+        "ar": "تَكْوِينٌ",
+        "fr": "formation, constitution",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "تَكَوَّنَ",
+        "fr": "se former, se composer",
+        "scheme": "تَفَعَّلَ",
+        "note": "devenir, être formé"
+      },
+      {
+        "ar": "مُكَوِّنٌ",
+        "fr": "composant, constituant",
+        "scheme": "مُفَعِّلٌ",
+        "note": "celui qui forme"
+      },
+      {
+        "ar": "مُكَوَّنٌ",
+        "fr": "composé, constitué",
+        "scheme": "مُفَعَّلٌ",
+        "note": "ce qui a été formé"
+      }
+    ]
+  },
+  {
+    "racine": "فعل",
+    "sens": "faire, agir",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "فَعَلَ",
+        "fr": "faire",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "فِعْلٌ",
+        "fr": "acte, verbe",
+        "scheme": "فِعْلٌ",
+        "note": "ce qui est fait ; le verbe en grammaire"
+      },
+      {
+        "ar": "فَاعِلٌ",
+        "fr": "auteur, sujet du verbe",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui fait l'action"
+      },
+      {
+        "ar": "مَفْعُولٌ",
+        "fr": "objet, effet",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui subit l'action"
+      },
+      {
+        "ar": "فَعَّالٌ",
+        "fr": "efficace",
+        "scheme": "فَعَّالٌ",
+        "note": "qui agit beaucoup, intensité"
+      },
+      {
+        "ar": "اِنْفَعَلَ",
+        "fr": "s'émouvoir, réagir",
+        "scheme": "اِنْفَعَلَ",
+        "note": "subir l'action, réfléchi"
+      },
+      {
+        "ar": "اِنْفِعَالٌ",
+        "fr": "émotion, réaction",
+        "scheme": "اِنْفِعَالٌ",
+        "note": "maṣdar de la forme VII"
+      },
+      {
+        "ar": "تَفَاعُلٌ",
+        "fr": "interaction",
+        "scheme": "تَفَاعُلٌ",
+        "note": "action réciproque"
+      }
+    ]
+  },
+  {
+    "racine": "فتح",
+    "sens": "ouvrir, conquérir",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "فَتَحَ",
+        "fr": "ouvrir",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "فَتْحٌ",
+        "fr": "ouverture, conquête",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar : l'action d'ouvrir"
+      },
+      {
+        "ar": "فَاتِحٌ",
+        "fr": "conquérant ; clair (couleur)",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui ouvre"
+      },
+      {
+        "ar": "مَفْتُوحٌ",
+        "fr": "ouvert",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est ouvert"
+      },
+      {
+        "ar": "مِفْتَاحٌ",
+        "fr": "clé",
+        "scheme": "مِفْعَالٌ",
+        "note": "l'outil qui ouvre"
+      },
+      {
+        "ar": "فُتْحَةٌ",
+        "fr": "ouverture, trou ; voyelle fatha",
+        "scheme": "فُعْلَةٌ",
+        "note": "une ouverture"
+      },
+      {
+        "ar": "اِفْتَتَحَ",
+        "fr": "inaugurer, commencer",
+        "scheme": "اِفْتَعَلَ",
+        "note": "ouvrir pour soi, commencer"
+      },
+      {
+        "ar": "اِفْتِتَاحٌ",
+        "fr": "inauguration",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "اِنْفَتَحَ",
+        "fr": "s'ouvrir",
+        "scheme": "اِنْفَعَلَ",
+        "note": "être ouvert, réfléchi"
+      }
+    ]
+  },
+  {
+    "racine": "فهم",
+    "sens": "comprendre",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "فَهِمَ",
+        "fr": "comprendre",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "فَهْمٌ",
+        "fr": "compréhension",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar : l'action de comprendre"
+      },
+      {
+        "ar": "مَفْهُومٌ",
+        "fr": "compris ; notion, concept",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est compris"
+      },
+      {
+        "ar": "فَهَّمَ",
+        "fr": "faire comprendre",
+        "scheme": "فَعَّلَ",
+        "note": "faire faire : expliquer"
+      },
+      {
+        "ar": "تَفَاهَمَ",
+        "fr": "s'entendre",
+        "scheme": "تَفَاهَمَ",
+        "note": "comprendre ensemble : réciprocité"
+      },
+      {
+        "ar": "تَفَاهُمٌ",
+        "fr": "entente, compréhension mutuelle",
+        "scheme": "تَفَاهُمٌ",
+        "note": "maṣdar de la forme VI"
+      },
+      {
+        "ar": "اِسْتَفْهَمَ",
+        "fr": "demander des précisions",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "demander à : chercher à comprendre"
+      },
+      {
+        "ar": "اِسْتِفْهَامٌ",
+        "fr": "interrogation",
+        "scheme": "اِسْتِفْعَالٌ",
+        "note": "maṣdar de la forme X"
+      }
+    ]
+  },
+  {
+    "racine": "قدم",
+    "sens": "avancer, précéder, arriver",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "قَدِمَ",
+        "fr": "arriver, venir",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "قَادِمٌ",
+        "fr": "qui arrive, prochain",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui vient"
+      },
+      {
+        "ar": "قَدَمٌ",
+        "fr": "pied",
+        "scheme": "فَعَلٌ",
+        "note": "nom du membre qui avance"
+      },
+      {
+        "ar": "قَدِيمٌ",
+        "fr": "ancien",
+        "scheme": "فَعِيلٌ",
+        "note": "qualité : ce qui précède dans le temps"
+      },
+      {
+        "ar": "قَدَّمَ",
+        "fr": "présenter, offrir",
+        "scheme": "فَعَّلَ",
+        "note": "faire avancer"
+      },
+      {
+        "ar": "تَقَدَّمَ",
+        "fr": "avancer, progresser",
+        "scheme": "تَفَعَّلَ",
+        "note": "s'avancer de soi-même"
+      },
+      {
+        "ar": "تَقَدُّمٌ",
+        "fr": "progrès",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      },
+      {
+        "ar": "مُتَقَدِّمٌ",
+        "fr": "avancé, développé",
+        "scheme": "مُتَفَعِّلٌ",
+        "note": "celui qui avance"
+      },
+      {
+        "ar": "مُقَدِّمَةٌ",
+        "fr": "introduction, préambule",
+        "scheme": "مُفَعِّلَةٌ",
+        "note": "ce qui est placé en avant"
+      }
+    ]
+  },
+  {
+    "racine": "قوم",
+    "sens": "se lever, se tenir debout",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "قَامَ",
+        "fr": "se lever, se mettre debout",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "قِيَامٌ",
+        "fr": "le fait de se lever, station debout",
+        "scheme": "فِعَالٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "قَوْمٌ",
+        "fr": "peuple, gens",
+        "scheme": "فَعْلٌ",
+        "note": "ceux qui se tiennent ensemble"
+      },
+      {
+        "ar": "قَائِمٌ",
+        "fr": "debout, existant",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui se tient"
+      },
+      {
+        "ar": "أَقَامَ",
+        "fr": "demeurer, établir",
+        "scheme": "أَفْعَلَ",
+        "note": "faire se tenir : installer"
+      },
+      {
+        "ar": "إِقَامَةٌ",
+        "fr": "séjour, établissement",
+        "scheme": "إِفْعَالَةٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "مَقَامٌ",
+        "fr": "rang, station, demeure",
+        "scheme": "مَفْعَلٌ",
+        "note": "le lieu où l'on se tient"
+      },
+      {
+        "ar": "قِيمَةٌ",
+        "fr": "valeur",
+        "scheme": "فِعْلَةٌ",
+        "note": "ce que vaut une chose"
+      },
+      {
+        "ar": "مُسْتَقِيمٌ",
+        "fr": "droit, correct",
+        "scheme": "مُسْتَفْعِلٌ",
+        "note": "celui qui cherche à se tenir droit"
+      },
+      {
+        "ar": "مُقَاوَمَةٌ",
+        "fr": "résistance",
+        "scheme": "مُفَاعَلَةٌ",
+        "note": "maṣdar de la forme III : lutter contre"
+      }
+    ]
+  },
+  {
+    "racine": "قبل",
+    "sens": "accueillir, accepter, faire face",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "قَبِلَ",
+        "fr": "accepter",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "قَبُولٌ",
+        "fr": "acceptation",
+        "scheme": "فَعُولٌ",
+        "note": "maṣdar : l'action d'accepter"
+      },
+      {
+        "ar": "قَابِلٌ",
+        "fr": "prochain ; susceptible de",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui reçoit"
+      },
+      {
+        "ar": "قَبِيلَةٌ",
+        "fr": "tribu",
+        "scheme": "فَعِيلَةٌ",
+        "note": "groupe qui se fait face"
+      },
+      {
+        "ar": "قِبْلَةٌ",
+        "fr": "direction de la prière",
+        "scheme": "فِعْلَةٌ",
+        "note": "ce vers quoi l'on se tourne"
+      },
+      {
+        "ar": "أَقْبَلَ",
+        "fr": "s'approcher, venir vers",
+        "scheme": "أَفْعَلَ",
+        "note": "se diriger vers"
+      },
+      {
+        "ar": "قَابَلَ",
+        "fr": "rencontrer, accueillir",
+        "scheme": "فَاعَلَ",
+        "note": "se mettre face à quelqu'un"
+      },
+      {
+        "ar": "مُقَابَلَةٌ",
+        "fr": "entrevue, entretien",
+        "scheme": "مُفَاعَلَةٌ",
+        "note": "maṣdar de la forme III"
+      },
+      {
+        "ar": "اِسْتَقْبَلَ",
+        "fr": "accueillir, recevoir",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "aller au-devant de"
+      },
+      {
+        "ar": "مُسْتَقْبَلٌ",
+        "fr": "avenir",
+        "scheme": "مُسْتَفْعَلٌ",
+        "note": "ce qu'on s'apprête à rencontrer"
+      }
+    ]
+  },
+  {
+    "racine": "قرر",
+    "sens": "se fixer, décider",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "قَرَّ",
+        "fr": "rester, se fixer",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "قَرَّرَ",
+        "fr": "décider, établir",
+        "scheme": "فَعَّلَ",
+        "note": "rendre stable, intensifier"
+      },
+      {
+        "ar": "قَرَارٌ",
+        "fr": "décision ; stabilité",
+        "scheme": "فَعَالٌ",
+        "note": "ce qui est fixé"
+      },
+      {
+        "ar": "مَقَرٌّ",
+        "fr": "siège, résidence",
+        "scheme": "مَفْعَلٌ",
+        "note": "le lieu où l'on se fixe"
+      },
+      {
+        "ar": "تَقْرِيرٌ",
+        "fr": "rapport ; décision",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مُقَرَّرٌ",
+        "fr": "programme ; prescrit",
+        "scheme": "مُفَعَّلٌ",
+        "note": "ce qui a été fixé"
+      },
+      {
+        "ar": "أَقَرَّ",
+        "fr": "reconnaître, admettre",
+        "scheme": "أَفْعَلَ",
+        "note": "faire demeurer : confirmer"
+      },
+      {
+        "ar": "إِقْرَارٌ",
+        "fr": "aveu, reconnaissance",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "اِسْتَقَرَّ",
+        "fr": "s'installer, se stabiliser",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "chercher à se fixer"
+      },
+      {
+        "ar": "اِسْتِقْرَارٌ",
+        "fr": "stabilité",
+        "scheme": "اِسْتِفْعَالٌ",
+        "note": "maṣdar de la forme X"
+      }
+    ]
+  },
+  {
+    "racine": "كبر",
+    "sens": "être grand",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "كَبُرَ",
+        "fr": "grandir, être grand",
+        "scheme": "فَعُلَ",
+        "note": "le verbe d'état"
+      },
+      {
+        "ar": "كَبِيرٌ",
+        "fr": "grand, âgé",
+        "scheme": "فَعِيلٌ",
+        "note": "l'adjectif de qualité"
+      },
+      {
+        "ar": "كِبَارٌ",
+        "fr": "grands, aînés",
+        "scheme": "فِعَالٌ",
+        "note": "pluriel de كَبِيرٌ"
+      },
+      {
+        "ar": "أَكْبَرُ",
+        "fr": "plus grand",
+        "scheme": "أَفْعَلُ",
+        "note": "comparatif et superlatif"
+      },
+      {
+        "ar": "كِبَرٌ",
+        "fr": "grand âge",
+        "scheme": "فِعَلٌ",
+        "note": "nom de l'état de ce qui est grand"
+      },
+      {
+        "ar": "كَبَّرَ",
+        "fr": "agrandir ; dire « Allāhu akbar »",
+        "scheme": "فَعَّلَ",
+        "note": "rendre grand"
+      },
+      {
+        "ar": "تَكْبِيرٌ",
+        "fr": "agrandissement ; takbīr",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "تَكَبَّرَ",
+        "fr": "s'enorgueillir",
+        "scheme": "تَفَعَّلَ",
+        "note": "se faire grand soi-même"
+      }
+    ]
+  },
+  {
+    "racine": "كثر",
+    "sens": "être nombreux",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "كَثُرَ",
+        "fr": "être nombreux, abondant",
+        "scheme": "فَعُلَ",
+        "note": "le verbe d'état"
+      },
+      {
+        "ar": "كَثِيرٌ",
+        "fr": "beaucoup, nombreux",
+        "scheme": "فَعِيلٌ",
+        "note": "l'adjectif de qualité"
+      },
+      {
+        "ar": "كَثْرَةٌ",
+        "fr": "abondance",
+        "scheme": "فَعْلَةٌ",
+        "note": "nom de la quantité"
+      },
+      {
+        "ar": "أَكْثَرُ",
+        "fr": "plus nombreux, davantage",
+        "scheme": "أَفْعَلُ",
+        "note": "comparatif et superlatif"
+      },
+      {
+        "ar": "أَكْثَرِيَّةٌ",
+        "fr": "majorité",
+        "scheme": "أَفْعَلِيَّةٌ",
+        "note": "nom abstrait du superlatif"
+      },
+      {
+        "ar": "كَثَّرَ",
+        "fr": "multiplier",
+        "scheme": "فَعَّلَ",
+        "note": "rendre nombreux"
+      },
+      {
+        "ar": "تَكَاثَرَ",
+        "fr": "se multiplier",
+        "scheme": "تَفَاعَلَ",
+        "note": "être nombreux les uns avec les autres"
+      },
+      {
+        "ar": "تَكَاثُرٌ",
+        "fr": "multiplication, reproduction",
+        "scheme": "تَفَاعُلٌ",
+        "note": "maṣdar de la forme VI"
+      },
+      {
+        "ar": "اِسْتَكْثَرَ",
+        "fr": "trouver trop, juger beaucoup",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "considérer comme"
+      }
+    ]
+  },
+  {
+    "racine": "كلم",
+    "sens": "parler",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "كَلَّمَ",
+        "fr": "parler à",
+        "scheme": "فَعَّلَ",
+        "note": "faire parler, s'adresser à"
+      },
+      {
+        "ar": "تَكَلَّمَ",
+        "fr": "parler",
+        "scheme": "تَفَعَّلَ",
+        "note": "prendre la parole"
+      },
+      {
+        "ar": "كَلَامٌ",
+        "fr": "parole, discours",
+        "scheme": "فَعَالٌ",
+        "note": "ce qui est dit"
+      },
+      {
+        "ar": "كَلِمَةٌ",
+        "fr": "mot",
+        "scheme": "فَعِلَةٌ",
+        "note": "une unité de parole"
+      },
+      {
+        "ar": "مُتَكَلِّمٌ",
+        "fr": "locuteur",
+        "scheme": "مُتَفَعِّلٌ",
+        "note": "celui qui parle"
+      },
+      {
+        "ar": "مُكَالَمَةٌ",
+        "fr": "conversation, appel téléphonique",
+        "scheme": "مُفَاعَلَةٌ",
+        "note": "maṣdar de la forme III : dialogue"
+      }
+    ]
+  },
+  {
+    "racine": "لقي",
+    "sens": "rencontrer",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "لَقِيَ",
+        "fr": "rencontrer",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "لِقَاءٌ",
+        "fr": "rencontre",
+        "scheme": "فِعَالٌ",
+        "note": "maṣdar : l'action de rencontrer"
+      },
+      {
+        "ar": "لَاقَى",
+        "fr": "affronter, rencontrer",
+        "scheme": "فَاعَلَ",
+        "note": "rencontrer l'un l'autre"
+      },
+      {
+        "ar": "مُلَاقَاةٌ",
+        "fr": "rencontre, fait de se retrouver",
+        "scheme": "مُفَاعَلَةٌ",
+        "note": "maṣdar de la forme III"
+      },
+      {
+        "ar": "اِلْتَقَى",
+        "fr": "se rencontrer",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se rencontrer entre soi"
+      },
+      {
+        "ar": "اِلْتِقَاءٌ",
+        "fr": "rencontre, jonction",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "مُلْتَقًى",
+        "fr": "lieu de rencontre, forum",
+        "scheme": "مُفْتَعَلٌ",
+        "note": "le lieu où l'on se retrouve"
+      },
+      {
+        "ar": "تَلَقَّى",
+        "fr": "recevoir",
+        "scheme": "تَفَعَّلَ",
+        "note": "recevoir de quelqu'un"
+      },
+      {
+        "ar": "أَلْقَى",
+        "fr": "jeter ; prononcer (un discours)",
+        "scheme": "أَفْعَلَ",
+        "note": "faire rencontrer, lancer"
+      },
+      {
+        "ar": "إِلْقَاءٌ",
+        "fr": "lancement ; allocution",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      }
+    ]
+  },
+  {
+    "racine": "مثل",
+    "sens": "ressembler, être semblable",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "مَثَلٌ",
+        "fr": "exemple, proverbe",
+        "scheme": "فَعَلٌ",
+        "note": "ce qui sert de modèle"
+      },
+      {
+        "ar": "أَمْثَالٌ",
+        "fr": "exemples, proverbes",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de مَثَلٌ"
+      },
+      {
+        "ar": "مِثْلٌ",
+        "fr": "semblable, pareil",
+        "scheme": "فِعْلٌ",
+        "note": "ce qui est équivalent"
+      },
+      {
+        "ar": "مِثَالٌ",
+        "fr": "modèle, exemple",
+        "scheme": "فِعَالٌ",
+        "note": "ce sur quoi l'on se règle"
+      },
+      {
+        "ar": "مَثَّلَ",
+        "fr": "représenter, jouer un rôle",
+        "scheme": "فَعَّلَ",
+        "note": "faire ressembler"
+      },
+      {
+        "ar": "تَمْثِيلٌ",
+        "fr": "représentation, jeu d'acteur",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مُمَثِّلٌ",
+        "fr": "acteur, représentant",
+        "scheme": "مُفَعِّلٌ",
+        "note": "celui qui représente"
+      },
+      {
+        "ar": "تِمْثَالٌ",
+        "fr": "statue",
+        "scheme": "تِفْعَالٌ",
+        "note": "nom d'une image qui ressemble"
+      },
+      {
+        "ar": "مَاثَلَ",
+        "fr": "ressembler à",
+        "scheme": "فَاعَلَ",
+        "note": "rivaliser de ressemblance"
+      },
+      {
+        "ar": "اِمْتَثَلَ",
+        "fr": "se conformer à, obéir",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se mettre au modèle"
+      }
+    ]
+  },
+  {
+    "racine": "مرر",
+    "sens": "passer",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "مَرَّ",
+        "fr": "passer",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "مُرُورٌ",
+        "fr": "passage, circulation",
+        "scheme": "فُعُولٌ",
+        "note": "maṣdar : l'action de passer"
+      },
+      {
+        "ar": "مَارٌّ",
+        "fr": "passant",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui passe"
+      },
+      {
+        "ar": "مَمَرٌّ",
+        "fr": "couloir, passage",
+        "scheme": "مَفْعَلٌ",
+        "note": "le lieu par où l'on passe"
+      },
+      {
+        "ar": "مَرَّةٌ",
+        "fr": "fois",
+        "scheme": "فَعْلَةٌ",
+        "note": "nom d'unité : une fois"
+      },
+      {
+        "ar": "اِسْتَمَرَّ",
+        "fr": "continuer",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "chercher à passer outre : durer"
+      },
+      {
+        "ar": "اِسْتِمْرَارٌ",
+        "fr": "continuité",
+        "scheme": "اِسْتِفْعَالٌ",
+        "note": "maṣdar de la forme X"
+      },
+      {
+        "ar": "مُسْتَمِرٌّ",
+        "fr": "continu, permanent",
+        "scheme": "مُسْتَفْعِلٌ",
+        "note": "celui qui continue"
+      }
+    ]
+  },
+  {
+    "racine": "ملك",
+    "sens": "posséder, régner",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "مَلَكَ",
+        "fr": "posséder",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "مَالِكٌ",
+        "fr": "propriétaire",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui possède"
+      },
+      {
+        "ar": "مَلِكٌ",
+        "fr": "roi",
+        "scheme": "فَعِلٌ",
+        "note": "celui qui détient le pouvoir"
+      },
+      {
+        "ar": "مُلْكٌ",
+        "fr": "royauté, pouvoir",
+        "scheme": "فُعْلٌ",
+        "note": "nom de ce qu'on détient"
+      },
+      {
+        "ar": "مَمْلَكَةٌ",
+        "fr": "royaume",
+        "scheme": "مَفْعَلَةٌ",
+        "note": "le lieu où l'on règne"
+      },
+      {
+        "ar": "مِلْكِيَّةٌ",
+        "fr": "propriété",
+        "scheme": "فِعْلِيَّةٌ",
+        "note": "nom abstrait de ce qu'on possède"
+      },
+      {
+        "ar": "مَمْلُوكٌ",
+        "fr": "possédé ; esclave, mamelouk",
+        "scheme": "مَفْعُولٌ",
+        "note": "celui qui est possédé"
+      },
+      {
+        "ar": "أَمْلَاكٌ",
+        "fr": "biens, propriétés",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de مِلْكٌ"
+      },
+      {
+        "ar": "اِمْتَلَكَ",
+        "fr": "posséder, acquérir",
+        "scheme": "اِفْتَعَلَ",
+        "note": "prendre pour soi"
+      }
+    ]
+  },
+  {
+    "racine": "نظر",
+    "sens": "regarder, considérer",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "نَظَرَ",
+        "fr": "regarder",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "نَظْرَةٌ",
+        "fr": "regard, coup d'œil",
+        "scheme": "فَعْلَةٌ",
+        "note": "une seule fois"
+      },
+      {
+        "ar": "نَاظِرٌ",
+        "fr": "observateur, directeur",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui regarde"
+      },
+      {
+        "ar": "مَنْظَرٌ",
+        "fr": "spectacle, vue, paysage",
+        "scheme": "مَفْعَلٌ",
+        "note": "le lieu ou la chose qu'on regarde"
+      },
+      {
+        "ar": "مَنْظُورٌ",
+        "fr": "visé, envisagé",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est regardé"
+      },
+      {
+        "ar": "نَظَّارَةٌ",
+        "fr": "lunettes",
+        "scheme": "فَعَّالَةٌ",
+        "note": "l'instrument qui aide à voir"
+      },
+      {
+        "ar": "اِنْتَظَرَ",
+        "fr": "attendre",
+        "scheme": "اِفْتَعَلَ",
+        "note": "regarder venir pour soi"
+      },
+      {
+        "ar": "اِنْتِظَارٌ",
+        "fr": "attente",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "مُنَاظَرَةٌ",
+        "fr": "débat, controverse",
+        "scheme": "مُفَاعَلَةٌ",
+        "note": "maṣdar de la forme III : se regarder en face"
+      },
+      {
+        "ar": "نَظَرِيَّةٌ",
+        "fr": "théorie",
+        "scheme": "فَعَلِيَّةٌ",
+        "note": "nom abstrait : manière de considérer"
+      }
+    ]
+  },
+  {
+    "racine": "نفس",
+    "sens": "âme, souffle, soi-même",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "نَفْسٌ",
+        "fr": "âme, soi-même",
+        "scheme": "فَعْلٌ",
+        "note": "nom de ce qui anime"
+      },
+      {
+        "ar": "نُفُوسٌ",
+        "fr": "âmes, personnes",
+        "scheme": "فُعُولٌ",
+        "note": "pluriel brisé de نَفْسٌ"
+      },
+      {
+        "ar": "نَفَسٌ",
+        "fr": "souffle",
+        "scheme": "فَعَلٌ",
+        "note": "nom de la respiration"
+      },
+      {
+        "ar": "نَفِيسٌ",
+        "fr": "précieux",
+        "scheme": "فَعِيلٌ",
+        "note": "qualité : ce que l'âme désire"
+      },
+      {
+        "ar": "تَنَفَّسَ",
+        "fr": "respirer",
+        "scheme": "تَفَعَّلَ",
+        "note": "prendre son souffle"
+      },
+      {
+        "ar": "تَنَفُّسٌ",
+        "fr": "respiration",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      },
+      {
+        "ar": "تَنَافَسَ",
+        "fr": "rivaliser",
+        "scheme": "تَفَاعَلَ",
+        "note": "désirer à l'envi les uns des autres"
+      },
+      {
+        "ar": "مُنَافَسَةٌ",
+        "fr": "concurrence, compétition",
+        "scheme": "مُفَاعَلَةٌ",
+        "note": "maṣdar de la forme III"
+      },
+      {
+        "ar": "مُنَافِسٌ",
+        "fr": "concurrent, rival",
+        "scheme": "مُفَاعِلٌ",
+        "note": "celui qui rivalise"
+      },
+      {
+        "ar": "نَفْسِيٌّ",
+        "fr": "psychologique",
+        "scheme": "فَعْلِيٌّ",
+        "note": "relatif à l'âme"
+      }
+    ]
+  },
+  {
+    "racine": "نزل",
+    "sens": "descendre",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "نَزَلَ",
+        "fr": "descendre",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "نُزُولٌ",
+        "fr": "descente",
+        "scheme": "فُعُولٌ",
+        "note": "maṣdar : l'action de descendre"
+      },
+      {
+        "ar": "نَازِلٌ",
+        "fr": "qui descend",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui descend"
+      },
+      {
+        "ar": "مَنْزِلٌ",
+        "fr": "maison, étape",
+        "scheme": "مَفْعِلٌ",
+        "note": "le lieu où l'on descend, où l'on s'arrête"
+      },
+      {
+        "ar": "مَنْزِلَةٌ",
+        "fr": "rang, position",
+        "scheme": "مَفْعِلَةٌ",
+        "note": "le degré où l'on se trouve"
+      },
+      {
+        "ar": "نَزِيلٌ",
+        "fr": "hôte, pensionnaire",
+        "scheme": "فَعِيلٌ",
+        "note": "celui qui séjourne"
+      },
+      {
+        "ar": "أَنْزَلَ",
+        "fr": "faire descendre, révéler",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : faire descendre"
+      },
+      {
+        "ar": "نَزَّلَ",
+        "fr": "faire descendre peu à peu",
+        "scheme": "فَعَّلَ",
+        "note": "faire descendre par étapes"
+      },
+      {
+        "ar": "تَنْزِيلٌ",
+        "fr": "révélation ; téléchargement",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "تَنَزَّلَ",
+        "fr": "descendre graduellement",
+        "scheme": "تَفَعَّلَ",
+        "note": "descendre par étapes, de soi-même"
+      }
+    ]
+  },
+  {
+    "racine": "نقل",
+    "sens": "transporter, déplacer",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "نَقَلَ",
+        "fr": "transporter, transmettre",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "نَقْلٌ",
+        "fr": "transport, transmission",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar : l'action de transporter"
+      },
+      {
+        "ar": "نَاقِلٌ",
+        "fr": "transporteur, narrateur",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui transporte"
+      },
+      {
+        "ar": "مَنْقُولٌ",
+        "fr": "transmis ; mobile",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est transporté"
+      },
+      {
+        "ar": "نُقْلَةٌ",
+        "fr": "changement de lieu, transition",
+        "scheme": "فُعْلَةٌ",
+        "note": "un passage d'un lieu à l'autre"
+      },
+      {
+        "ar": "اِنْتَقَلَ",
+        "fr": "se déplacer, passer à",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se transporter soi-même"
+      },
+      {
+        "ar": "اِنْتِقَالٌ",
+        "fr": "déplacement, transfert",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "تَنَقَّلَ",
+        "fr": "voyager de lieu en lieu",
+        "scheme": "تَفَعَّلَ",
+        "note": "se déplacer à plusieurs reprises"
+      },
+      {
+        "ar": "تَنَقُّلٌ",
+        "fr": "déplacement, mobilité",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      }
+    ]
+  },
+  {
+    "racine": "نظم",
+    "sens": "ordonner, mettre en ordre",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "نَظَمَ",
+        "fr": "mettre en ordre ; composer en vers",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "نَظْمٌ",
+        "fr": "ordre ; poésie",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar : l'action de mettre en ordre"
+      },
+      {
+        "ar": "نِظَامٌ",
+        "fr": "système, régime",
+        "scheme": "فِعَالٌ",
+        "note": "ce qui est ordonné"
+      },
+      {
+        "ar": "أَنْظِمَةٌ",
+        "fr": "systèmes",
+        "scheme": "أَفْعِلَةٌ",
+        "note": "pluriel brisé de نِظَامٌ"
+      },
+      {
+        "ar": "نَظَّمَ",
+        "fr": "organiser",
+        "scheme": "فَعَّلَ",
+        "note": "mettre bien en ordre"
+      },
+      {
+        "ar": "تَنْظِيمٌ",
+        "fr": "organisation",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مُنَظَّمٌ",
+        "fr": "organisé ; organisation",
+        "scheme": "مُفَعَّلٌ",
+        "note": "ce qui a été organisé"
+      },
+      {
+        "ar": "مُنَظِّمٌ",
+        "fr": "organisateur",
+        "scheme": "مُفَعِّلٌ",
+        "note": "celui qui organise"
+      },
+      {
+        "ar": "اِنْتَظَمَ",
+        "fr": "être en ordre, être régulier",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se mettre en ordre"
+      },
+      {
+        "ar": "اِنْتِظَامٌ",
+        "fr": "régularité",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      }
+    ]
+  },
+  {
+    "racine": "وجد",
+    "sens": "trouver, exister",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "وَجَدَ",
+        "fr": "trouver",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "وُجُودٌ",
+        "fr": "existence",
+        "scheme": "فُعُولٌ",
+        "note": "maṣdar : le fait d'être trouvé"
+      },
+      {
+        "ar": "مَوْجُودٌ",
+        "fr": "existant, présent",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est trouvé"
+      },
+      {
+        "ar": "وِجْدَانٌ",
+        "fr": "conscience, sentiment intime",
+        "scheme": "فِعْلَانٌ",
+        "note": "nom de ce qu'on trouve en soi"
+      },
+      {
+        "ar": "وَاجِدٌ",
+        "fr": "qui trouve",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui trouve"
+      },
+      {
+        "ar": "أَوْجَدَ",
+        "fr": "créer, faire exister",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : faire exister"
+      },
+      {
+        "ar": "إِيجَادٌ",
+        "fr": "création, production",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "تَوَاجَدَ",
+        "fr": "être présent, se trouver",
+        "scheme": "تَفَاعَلَ",
+        "note": "se trouver ensemble"
+      },
+      {
+        "ar": "تَوَاجُدٌ",
+        "fr": "présence",
+        "scheme": "تَفَاعُلٌ",
+        "note": "maṣdar de la forme VI"
+      }
+    ]
+  },
+  {
+    "racine": "وصل",
+    "sens": "arriver, joindre",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "وَصَلَ",
+        "fr": "arriver, parvenir",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "وُصُولٌ",
+        "fr": "arrivée",
+        "scheme": "فُعُولٌ",
+        "note": "maṣdar : l'action d'arriver"
+      },
+      {
+        "ar": "وَصْلَةٌ",
+        "fr": "jonction, lien",
+        "scheme": "فَعْلَةٌ",
+        "note": "ce qui relie"
+      },
+      {
+        "ar": "مَوْصُولٌ",
+        "fr": "relié ; (pronom) relatif",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est relié"
+      },
+      {
+        "ar": "وَاصَلَ",
+        "fr": "continuer, poursuivre",
+        "scheme": "فَاعَلَ",
+        "note": "relier sans interruption"
+      },
+      {
+        "ar": "أَوْصَلَ",
+        "fr": "conduire, acheminer",
+        "scheme": "أَفْعَلَ",
+        "note": "faire arriver"
+      },
+      {
+        "ar": "تَوَاصَلَ",
+        "fr": "rester en contact",
+        "scheme": "تَفَاعَلَ",
+        "note": "se relier les uns aux autres"
+      },
+      {
+        "ar": "تَوَاصُلٌ",
+        "fr": "communication, contact",
+        "scheme": "تَفَاعُلٌ",
+        "note": "maṣdar de la forme VI"
+      },
+      {
+        "ar": "اِتَّصَلَ",
+        "fr": "contacter, être relié",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se joindre à"
+      },
+      {
+        "ar": "اِتِّصَالٌ",
+        "fr": "communication, contact",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      }
+    ]
+  },
+  {
+    "racine": "وضع",
+    "sens": "poser, placer",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "وَضَعَ",
+        "fr": "poser, mettre",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "وَضْعٌ",
+        "fr": "situation, position",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar : l'action de poser"
+      },
+      {
+        "ar": "مَوْضِعٌ",
+        "fr": "endroit, emplacement",
+        "scheme": "مَفْعِلٌ",
+        "note": "le lieu où l'on pose"
+      },
+      {
+        "ar": "مَوْضُوعٌ",
+        "fr": "sujet, thème",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est posé, le thème traité"
+      },
+      {
+        "ar": "مَوَاضِيعُ",
+        "fr": "sujets, thèmes",
+        "scheme": "مَفَاعِيلُ",
+        "note": "pluriel brisé de مَوْضُوعٌ"
+      },
+      {
+        "ar": "وَاضِعٌ",
+        "fr": "auteur, celui qui établit",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui pose"
+      },
+      {
+        "ar": "تَوَاضَعَ",
+        "fr": "être humble",
+        "scheme": "تَفَاعَلَ",
+        "note": "s'abaisser volontairement"
+      },
+      {
+        "ar": "تَوَاضُعٌ",
+        "fr": "humilité",
+        "scheme": "تَفَاعُلٌ",
+        "note": "maṣdar de la forme VI"
+      },
+      {
+        "ar": "مُتَوَاضِعٌ",
+        "fr": "humble, modeste",
+        "scheme": "مُتَفَاعِلٌ",
+        "note": "celui qui est humble"
+      }
+    ]
+  },
+  {
+    "racine": "وحد",
+    "sens": "être un, unique",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "وَحَّدَ",
+        "fr": "unifier",
+        "scheme": "فَعَّلَ",
+        "note": "rendre un"
+      },
+      {
+        "ar": "وَاحِدٌ",
+        "fr": "un, seul",
+        "scheme": "فَاعِلٌ",
+        "note": "le nombre un"
+      },
+      {
+        "ar": "وَحْدَةٌ",
+        "fr": "unité, solitude",
+        "scheme": "فَعْلَةٌ",
+        "note": "nom de ce qui est un"
+      },
+      {
+        "ar": "وَحِيدٌ",
+        "fr": "seul, unique",
+        "scheme": "فَعِيلٌ",
+        "note": "qualité : qui est seul"
+      },
+      {
+        "ar": "تَوْحِيدٌ",
+        "fr": "unification ; affirmation de l'unicité de Dieu",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مُوَحَّدٌ",
+        "fr": "unifié",
+        "scheme": "مُفَعَّلٌ",
+        "note": "ce qui a été unifié"
+      },
+      {
+        "ar": "اِتَّحَدَ",
+        "fr": "s'unir",
+        "scheme": "اِفْتَعَلَ",
+        "note": "devenir un"
+      },
+      {
+        "ar": "اِتِّحَادٌ",
+        "fr": "union, fédération",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "مُتَّحِدٌ",
+        "fr": "uni",
+        "scheme": "مُفْتَعِلٌ",
+        "note": "celui qui s'est uni"
+      },
+      {
+        "ar": "وَحْدَانِيَّةٌ",
+        "fr": "unicité",
+        "scheme": "فَعْلَانِيَّةٌ",
+        "note": "nom abstrait de l'unité"
+      }
+    ]
+  },
+  {
+    "racine": "وجه",
+    "sens": "visage, direction",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "وَجْهٌ",
+        "fr": "visage, face",
+        "scheme": "فَعْلٌ",
+        "note": "nom de la partie qui fait face"
+      },
+      {
+        "ar": "وُجُوهٌ",
+        "fr": "visages ; aspects",
+        "scheme": "فُعُولٌ",
+        "note": "pluriel brisé de وَجْهٌ"
+      },
+      {
+        "ar": "وِجْهَةٌ",
+        "fr": "destination, point de vue",
+        "scheme": "فِعْلَةٌ",
+        "note": "ce vers quoi l'on se tourne"
+      },
+      {
+        "ar": "وَاجِهَةٌ",
+        "fr": "façade",
+        "scheme": "فَاعِلَةٌ",
+        "note": "ce qui fait face"
+      },
+      {
+        "ar": "وَجَّهَ",
+        "fr": "diriger, orienter",
+        "scheme": "فَعَّلَ",
+        "note": "tourner vers"
+      },
+      {
+        "ar": "تَوْجِيهٌ",
+        "fr": "orientation, directive",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "وَاجَهَ",
+        "fr": "affronter",
+        "scheme": "فَاعَلَ",
+        "note": "se mettre face à face"
+      },
+      {
+        "ar": "مُوَاجَهَةٌ",
+        "fr": "confrontation",
+        "scheme": "مُفَاعَلَةٌ",
+        "note": "maṣdar de la forme III"
+      },
+      {
+        "ar": "اِتَّجَهَ",
+        "fr": "se diriger vers",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se tourner vers"
+      },
+      {
+        "ar": "اِتِّجَاهٌ",
+        "fr": "direction, tendance",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      }
+    ]
+  },
+  {
+    "racine": "ولد",
+    "sens": "enfanter, naître",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "وَلَدَ",
+        "fr": "enfanter",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "وَلَدٌ",
+        "fr": "enfant, garçon",
+        "scheme": "فَعَلٌ",
+        "note": "nom de celui qui est engendré"
+      },
+      {
+        "ar": "أَوْلَادٌ",
+        "fr": "enfants",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de وَلَدٌ"
+      },
+      {
+        "ar": "وِلَادَةٌ",
+        "fr": "naissance, accouchement",
+        "scheme": "فِعَالَةٌ",
+        "note": "maṣdar : le fait de naître"
+      },
+      {
+        "ar": "مَوْلِدٌ",
+        "fr": "lieu ou date de naissance",
+        "scheme": "مَفْعِلٌ",
+        "note": "le lieu et le moment où l'on naît"
+      },
+      {
+        "ar": "مَوْلُودٌ",
+        "fr": "nouveau-né",
+        "scheme": "مَفْعُولٌ",
+        "note": "celui qui est né"
+      },
+      {
+        "ar": "وَالِدٌ",
+        "fr": "père",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui engendre"
+      },
+      {
+        "ar": "وَالِدَةٌ",
+        "fr": "mère",
+        "scheme": "فَاعِلَةٌ",
+        "note": "celle qui enfante"
+      },
+      {
+        "ar": "تَوَلَّدَ",
+        "fr": "naître de, résulter",
+        "scheme": "تَفَعَّلَ",
+        "note": "se produire à partir de"
+      },
+      {
+        "ar": "مُوَلِّدٌ",
+        "fr": "générateur",
+        "scheme": "مُفَعِّلٌ",
+        "note": "celui qui produit"
+      }
+    ]
+  },
+  {
+    "racine": "وقف",
+    "sens": "s'arrêter, se tenir",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "وَقَفَ",
+        "fr": "s'arrêter, se tenir debout",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "وُقُوفٌ",
+        "fr": "arrêt, station debout",
+        "scheme": "فُعُولٌ",
+        "note": "maṣdar : l'action de s'arrêter"
+      },
+      {
+        "ar": "وَاقِفٌ",
+        "fr": "debout, arrêté",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui s'arrête"
+      },
+      {
+        "ar": "مَوْقِفٌ",
+        "fr": "arrêt, attitude, position",
+        "scheme": "مَفْعِلٌ",
+        "note": "le lieu où l'on s'arrête"
+      },
+      {
+        "ar": "وَقْفٌ",
+        "fr": "waqf, bien de mainmorte",
+        "scheme": "فَعْلٌ",
+        "note": "ce qui est immobilisé pour une œuvre"
+      },
+      {
+        "ar": "وَقْفَةٌ",
+        "fr": "pause",
+        "scheme": "فَعْلَةٌ",
+        "note": "un arrêt unique"
+      },
+      {
+        "ar": "أَوْقَفَ",
+        "fr": "arrêter (quelqu'un)",
+        "scheme": "أَفْعَلَ",
+        "note": "faire arrêter"
+      },
+      {
+        "ar": "تَوَقَّفَ",
+        "fr": "s'arrêter, cesser",
+        "scheme": "تَفَعَّلَ",
+        "note": "s'arrêter de soi-même"
+      },
+      {
+        "ar": "تَوَقُّفٌ",
+        "fr": "arrêt, interruption",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      },
+      {
+        "ar": "مَوْقُوفٌ",
+        "fr": "arrêté, suspendu",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est arrêté"
+      }
+    ]
+  },
+  {
+    "racine": "وسع",
+    "sens": "être vaste, contenir",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "وَسِعَ",
+        "fr": "contenir, être vaste",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "وَاسِعٌ",
+        "fr": "large, vaste",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui est vaste"
+      },
+      {
+        "ar": "وُسْعٌ",
+        "fr": "capacité, pouvoir",
+        "scheme": "فُعْلٌ",
+        "note": "nom de ce qu'on peut contenir"
+      },
+      {
+        "ar": "أَوْسَعُ",
+        "fr": "plus large",
+        "scheme": "أَفْعَلُ",
+        "note": "comparatif et superlatif"
+      },
+      {
+        "ar": "وَسَّعَ",
+        "fr": "élargir",
+        "scheme": "فَعَّلَ",
+        "note": "rendre vaste"
+      },
+      {
+        "ar": "تَوْسِيعٌ",
+        "fr": "élargissement",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "تَوَسَّعَ",
+        "fr": "s'étendre, se développer",
+        "scheme": "تَفَعَّلَ",
+        "note": "s'élargir de soi-même"
+      },
+      {
+        "ar": "تَوَسُّعٌ",
+        "fr": "expansion",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      },
+      {
+        "ar": "اِتَّسَعَ",
+        "fr": "s'élargir",
+        "scheme": "اِفْتَعَلَ",
+        "note": "devenir large"
+      },
+      {
+        "ar": "مَوْسُوعَةٌ",
+        "fr": "encyclopédie",
+        "scheme": "مَفْعُولَةٌ",
+        "note": "ce qui contient tout"
+      }
+    ]
+  },
+  {
+    "racine": "وقع",
+    "sens": "tomber, avoir lieu",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "وَقَعَ",
+        "fr": "tomber, avoir lieu",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "وُقُوعٌ",
+        "fr": "survenue, chute",
+        "scheme": "فُعُولٌ",
+        "note": "maṣdar : le fait de se produire"
+      },
+      {
+        "ar": "وَاقِعٌ",
+        "fr": "réalité",
+        "scheme": "فَاعِلٌ",
+        "note": "ce qui s'est produit"
+      },
+      {
+        "ar": "وَاقِعَةٌ",
+        "fr": "événement, fait",
+        "scheme": "فَاعِلَةٌ",
+        "note": "un événement qui survient"
+      },
+      {
+        "ar": "مَوْقِعٌ",
+        "fr": "site, emplacement",
+        "scheme": "مَفْعِلٌ",
+        "note": "le lieu où quelque chose tombe, se situe"
+      },
+      {
+        "ar": "تَوَقَّعَ",
+        "fr": "s'attendre à, prévoir",
+        "scheme": "تَفَعَّلَ",
+        "note": "attendre que cela arrive"
+      },
+      {
+        "ar": "تَوَقُّعٌ",
+        "fr": "prévision, attente",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      },
+      {
+        "ar": "مُتَوَقَّعٌ",
+        "fr": "attendu, prévu",
+        "scheme": "مُتَفَعَّلٌ",
+        "note": "ce qui est attendu"
+      },
+      {
+        "ar": "وَقَّعَ",
+        "fr": "signer",
+        "scheme": "فَعَّلَ",
+        "note": "faire tomber la marque"
+      },
+      {
+        "ar": "تَوْقِيعٌ",
+        "fr": "signature",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      }
+    ]
+  },
+  {
+    "racine": "ولي",
+    "sens": "être proche, gouverner",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "وَلِيَ",
+        "fr": "être proche de, diriger",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "وَلِيٌّ",
+        "fr": "allié, tuteur, ami de Dieu",
+        "scheme": "فَعِيلٌ",
+        "note": "celui qui est proche"
+      },
+      {
+        "ar": "أَوْلِيَاءُ",
+        "fr": "alliés, tuteurs",
+        "scheme": "أَفْعِلَاءُ",
+        "note": "pluriel brisé de وَلِيٌّ"
+      },
+      {
+        "ar": "وِلَايَةٌ",
+        "fr": "province ; tutelle",
+        "scheme": "فِعَالَةٌ",
+        "note": "nom de la charge de gouverner"
+      },
+      {
+        "ar": "وَالٍ",
+        "fr": "gouverneur",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui dirige"
+      },
+      {
+        "ar": "وَلَاءٌ",
+        "fr": "loyauté, fidélité",
+        "scheme": "فَعَالٌ",
+        "note": "nom du lien de proximité"
+      },
+      {
+        "ar": "أَوْلَى",
+        "fr": "plus digne, plus proche",
+        "scheme": "أَفْعَلُ",
+        "note": "comparatif et superlatif"
+      },
+      {
+        "ar": "تَوَلَّى",
+        "fr": "assumer, prendre en charge",
+        "scheme": "تَفَعَّلَ",
+        "note": "prendre à sa charge"
+      },
+      {
+        "ar": "تَوَالَى",
+        "fr": "se succéder",
+        "scheme": "تَفَاعَلَ",
+        "note": "se suivre de près"
+      },
+      {
+        "ar": "مُتَوَالٍ",
+        "fr": "successif",
+        "scheme": "مُتَفَاعِلٌ",
+        "note": "ce qui se suit"
+      }
+    ]
+  },
+  {
+    "racine": "وفق",
+    "sens": "s'accorder, convenir",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "وَافَقَ",
+        "fr": "approuver, être d'accord",
+        "scheme": "فَاعَلَ",
+        "note": "s'accorder avec quelqu'un"
+      },
+      {
+        "ar": "مُوَافَقَةٌ",
+        "fr": "accord, approbation",
+        "scheme": "مُفَاعَلَةٌ",
+        "note": "maṣdar de la forme III"
+      },
+      {
+        "ar": "مُوَافِقٌ",
+        "fr": "d'accord, conforme",
+        "scheme": "مُفَاعِلٌ",
+        "note": "celui qui est d'accord"
+      },
+      {
+        "ar": "وَفَّقَ",
+        "fr": "accorder le succès, concilier",
+        "scheme": "فَعَّلَ",
+        "note": "mettre en accord"
+      },
+      {
+        "ar": "تَوْفِيقٌ",
+        "fr": "réussite accordée, conciliation",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مُوَفَّقٌ",
+        "fr": "qui a réussi, heureux",
+        "scheme": "مُفَعَّلٌ",
+        "note": "celui à qui le succès a été accordé"
+      },
+      {
+        "ar": "تَوَافَقَ",
+        "fr": "concorder",
+        "scheme": "تَفَاعَلَ",
+        "note": "s'accorder les uns avec les autres"
+      },
+      {
+        "ar": "اِتَّفَقَ",
+        "fr": "convenir, s'entendre",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se mettre d'accord"
+      },
+      {
+        "ar": "اِتِّفَاقٌ",
+        "fr": "accord, entente",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "اِتِّفَاقِيَّةٌ",
+        "fr": "convention, traité",
+        "scheme": "اِفْتِعَالِيَّةٌ",
+        "note": "nom abstrait de l'accord"
+      }
+    ]
+  },
+  {
+    "racine": "وقت",
+    "sens": "temps, moment",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "وَقْتٌ",
+        "fr": "temps, moment",
+        "scheme": "فَعْلٌ",
+        "note": "nom du moment fixé"
+      },
+      {
+        "ar": "أَوْقَاتٌ",
+        "fr": "moments, heures",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de وَقْتٌ"
+      },
+      {
+        "ar": "وَقْتِيٌّ",
+        "fr": "temporaire",
+        "scheme": "فَعْلِيٌّ",
+        "note": "relatif au temps"
+      },
+      {
+        "ar": "مُؤَقَّتٌ",
+        "fr": "provisoire",
+        "scheme": "مُفَعَّلٌ",
+        "note": "ce qui est limité dans le temps"
+      },
+      {
+        "ar": "وَقَّتَ",
+        "fr": "fixer l'heure, chronométrer",
+        "scheme": "فَعَّلَ",
+        "note": "déterminer un moment"
+      },
+      {
+        "ar": "تَوْقِيتٌ",
+        "fr": "horaire, heure légale",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مِيقَاتٌ",
+        "fr": "rendez-vous, lieu et moment fixés",
+        "scheme": "مِفْعَالٌ",
+        "note": "moment déterminé"
+      },
+      {
+        "ar": "مَوْقُوتٌ",
+        "fr": "fixé à une heure précise",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est prescrit à un moment"
+      }
+    ]
+  },
+  {
+    "racine": "غير",
+    "sens": "changer, autre",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "غَيَّرَ",
+        "fr": "changer, modifier",
+        "scheme": "فَعَّلَ",
+        "note": "rendre autre"
+      },
+      {
+        "ar": "تَغْيِيرٌ",
+        "fr": "changement",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "تَغَيَّرَ",
+        "fr": "changer, se transformer",
+        "scheme": "تَفَعَّلَ",
+        "note": "devenir autre"
+      },
+      {
+        "ar": "تَغَيُّرٌ",
+        "fr": "variation",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      },
+      {
+        "ar": "مُتَغَيِّرٌ",
+        "fr": "variable, changeant",
+        "scheme": "مُتَفَعِّلٌ",
+        "note": "celui qui change"
+      },
+      {
+        "ar": "غَيْرٌ",
+        "fr": "autre, non",
+        "scheme": "فَعْلٌ",
+        "note": "nom de ce qui est différent"
+      },
+      {
+        "ar": "غَايَرَ",
+        "fr": "différer de",
+        "scheme": "فَاعَلَ",
+        "note": "être autre que, face à"
+      },
+      {
+        "ar": "مُغَايِرٌ",
+        "fr": "différent",
+        "scheme": "مُفَاعِلٌ",
+        "note": "celui qui diffère"
+      },
+      {
+        "ar": "غَيْرَةٌ",
+        "fr": "jalousie, zèle protecteur",
+        "scheme": "فَعْلَةٌ",
+        "note": "sentiment de défense de ce qui est sien"
+      },
+      {
+        "ar": "غَيُورٌ",
+        "fr": "jaloux, zélé",
+        "scheme": "فَعُولٌ",
+        "note": "qui a beaucoup de غَيْرَةٌ"
+      }
+    ]
+  },
+  {
+    "racine": "همم",
+    "sens": "se soucier, avoir à cœur",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "هَمَّ",
+        "fr": "préoccuper ; avoir l'intention",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "هَمٌّ",
+        "fr": "souci, préoccupation",
+        "scheme": "فَعْلٌ",
+        "note": "nom de ce qui préoccupe"
+      },
+      {
+        "ar": "هُمُومٌ",
+        "fr": "soucis",
+        "scheme": "فُعُولٌ",
+        "note": "pluriel brisé de هَمٌّ"
+      },
+      {
+        "ar": "هِمَّةٌ",
+        "fr": "ambition, ardeur",
+        "scheme": "فِعْلَةٌ",
+        "note": "élan de l'âme"
+      },
+      {
+        "ar": "مُهِمٌّ",
+        "fr": "important",
+        "scheme": "مُفْعِلٌ",
+        "note": "ce qui préoccupe, qui compte"
+      },
+      {
+        "ar": "أَهَمُّ",
+        "fr": "plus important",
+        "scheme": "أَفْعَلُ",
+        "note": "comparatif et superlatif"
+      },
+      {
+        "ar": "مُهِمَّةٌ",
+        "fr": "mission, tâche",
+        "scheme": "مُفْعِلَةٌ",
+        "note": "ce qui importe, à accomplir"
+      },
+      {
+        "ar": "اِهْتَمَّ",
+        "fr": "s'intéresser à",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se préoccuper de"
+      },
+      {
+        "ar": "اِهْتِمَامٌ",
+        "fr": "intérêt, attention",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "مُهْتَمٌّ",
+        "fr": "intéressé, soucieux",
+        "scheme": "مُفْتَعِلٌ",
+        "note": "celui qui s'intéresse"
+      }
+    ]
+  },
+  {
+    "racine": "هدي",
+    "sens": "guider, bien conduire",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "هَدَى",
+        "fr": "guider",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "هُدًى",
+        "fr": "bonne direction, guidance",
+        "scheme": "فُعَلٌ",
+        "note": "nom de ce qui guide"
+      },
+      {
+        "ar": "هِدَايَةٌ",
+        "fr": "guidance, orientation",
+        "scheme": "فِعَالَةٌ",
+        "note": "maṣdar : l'action de guider"
+      },
+      {
+        "ar": "هَادٍ",
+        "fr": "guide",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui guide"
+      },
+      {
+        "ar": "مَهْدِيٌّ",
+        "fr": "bien guidé",
+        "scheme": "مَفْعُولٌ",
+        "note": "celui qui est guidé"
+      },
+      {
+        "ar": "هَدِيَّةٌ",
+        "fr": "cadeau",
+        "scheme": "فَعِيلَةٌ",
+        "note": "ce qu'on offre"
+      },
+      {
+        "ar": "أَهْدَى",
+        "fr": "offrir",
+        "scheme": "أَفْعَلَ",
+        "note": "faire parvenir"
+      },
+      {
+        "ar": "إِهْدَاءٌ",
+        "fr": "don, dédicace",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "اِهْتَدَى",
+        "fr": "trouver son chemin",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se guider soi-même"
+      },
+      {
+        "ar": "مُهْتَدٍ",
+        "fr": "bien guidé",
+        "scheme": "مُفْتَعِلٌ",
+        "note": "celui qui a trouvé la voie"
+      }
+    ]
+  },
+  {
+    "racine": "فرق",
+    "sens": "séparer, distinguer",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "فَرَقَ",
+        "fr": "séparer, distinguer",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "فَرْقٌ",
+        "fr": "différence",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar : l'action de séparer"
+      },
+      {
+        "ar": "فَارِقٌ",
+        "fr": "qui distingue",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui sépare"
+      },
+      {
+        "ar": "فَرِيقٌ",
+        "fr": "équipe, groupe",
+        "scheme": "فَعِيلٌ",
+        "note": "ceux qui forment une part à part"
+      },
+      {
+        "ar": "فِرْقَةٌ",
+        "fr": "troupe, secte",
+        "scheme": "فِعْلَةٌ",
+        "note": "un groupe séparé"
+      },
+      {
+        "ar": "فَرَّقَ",
+        "fr": "disperser, séparer",
+        "scheme": "فَعَّلَ",
+        "note": "séparer en plusieurs"
+      },
+      {
+        "ar": "تَفَرَّقَ",
+        "fr": "se disperser",
+        "scheme": "تَفَعَّلَ",
+        "note": "se séparer en tous sens"
+      },
+      {
+        "ar": "فَارَقَ",
+        "fr": "quitter",
+        "scheme": "فَاعَلَ",
+        "note": "se séparer de quelqu'un"
+      },
+      {
+        "ar": "اِفْتَرَقَ",
+        "fr": "se séparer",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se quitter l'un l'autre"
+      },
+      {
+        "ar": "مُتَفَرِّقٌ",
+        "fr": "dispersé, divers",
+        "scheme": "مُتَفَعِّلٌ",
+        "note": "ce qui est séparé en plusieurs"
+      }
+    ]
+  },
+  {
+    "racine": "فكر",
+    "sens": "penser, réfléchir",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "فَكَّرَ",
+        "fr": "penser, réfléchir",
+        "scheme": "فَعَّلَ",
+        "note": "exercer sa pensée"
+      },
+      {
+        "ar": "فِكْرٌ",
+        "fr": "pensée",
+        "scheme": "فِعْلٌ",
+        "note": "nom de l'activité de l'esprit"
+      },
+      {
+        "ar": "فِكْرَةٌ",
+        "fr": "idée",
+        "scheme": "فِعْلَةٌ",
+        "note": "une pensée précise"
+      },
+      {
+        "ar": "أَفْكَارٌ",
+        "fr": "idées",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de فِكْرٌ"
+      },
+      {
+        "ar": "تَفْكِيرٌ",
+        "fr": "réflexion",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مُفَكِّرٌ",
+        "fr": "penseur",
+        "scheme": "مُفَعِّلٌ",
+        "note": "celui qui pense"
+      },
+      {
+        "ar": "تَفَكَّرَ",
+        "fr": "méditer",
+        "scheme": "تَفَعَّلَ",
+        "note": "réfléchir profondément"
+      },
+      {
+        "ar": "تَفَكُّرٌ",
+        "fr": "méditation",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      },
+      {
+        "ar": "فِكْرِيٌّ",
+        "fr": "intellectuel",
+        "scheme": "فِعْلِيٌّ",
+        "note": "relatif à la pensée"
+      }
+    ]
+  },
+  {
+    "racine": "فضل",
+    "sens": "surpasser, favoriser",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "فَضَلَ",
+        "fr": "surpasser ; rester en surplus",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "فَضْلٌ",
+        "fr": "faveur, mérite",
+        "scheme": "فَعْلٌ",
+        "note": "ce qui dépasse en bien"
+      },
+      {
+        "ar": "فَاضِلٌ",
+        "fr": "méritant, éminent",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui excelle"
+      },
+      {
+        "ar": "أَفْضَلُ",
+        "fr": "meilleur",
+        "scheme": "أَفْعَلُ",
+        "note": "comparatif et superlatif"
+      },
+      {
+        "ar": "فَضِيلَةٌ",
+        "fr": "vertu, mérite",
+        "scheme": "فَعِيلَةٌ",
+        "note": "qualité qui élève"
+      },
+      {
+        "ar": "فَضَائِلُ",
+        "fr": "vertus",
+        "scheme": "فَعَائِلُ",
+        "note": "pluriel brisé de فَضِيلَةٌ"
+      },
+      {
+        "ar": "فَضَّلَ",
+        "fr": "préférer",
+        "scheme": "فَعَّلَ",
+        "note": "donner la préférence"
+      },
+      {
+        "ar": "تَفْضِيلٌ",
+        "fr": "préférence",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "تَفَضَّلَ",
+        "fr": "daigner, faire la faveur de",
+        "scheme": "تَفَعَّلَ",
+        "note": "accorder gracieusement"
+      },
+      {
+        "ar": "مُفَضَّلٌ",
+        "fr": "préféré",
+        "scheme": "مُفَعَّلٌ",
+        "note": "ce qui est préféré"
+      }
+    ]
+  },
+  {
+    "racine": "فصل",
+    "sens": "séparer, trancher",
+    "importance": 1,
+    "mots": [
+      {
+        "ar": "فَصَلَ",
+        "fr": "séparer",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "فَصْلٌ",
+        "fr": "chapitre, saison, séparation",
+        "scheme": "فَعْلٌ",
+        "note": "ce qui sépare deux parties"
+      },
+      {
+        "ar": "فُصُولٌ",
+        "fr": "chapitres, saisons",
+        "scheme": "فُعُولٌ",
+        "note": "pluriel brisé de فَصْلٌ"
+      },
+      {
+        "ar": "فَاصِلٌ",
+        "fr": "séparateur, décisif",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui sépare"
+      },
+      {
+        "ar": "فَصِيلَةٌ",
+        "fr": "famille (biologique), classe",
+        "scheme": "فَعِيلَةٌ",
+        "note": "groupe détaché d'un ensemble"
+      },
+      {
+        "ar": "فَصَّلَ",
+        "fr": "détailler",
+        "scheme": "فَعَّلَ",
+        "note": "séparer point par point"
+      },
+      {
+        "ar": "تَفْصِيلٌ",
+        "fr": "détail",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مُفَصَّلٌ",
+        "fr": "détaillé",
+        "scheme": "مُفَعَّلٌ",
+        "note": "ce qui est détaillé"
+      },
+      {
+        "ar": "اِنْفَصَلَ",
+        "fr": "se séparer",
+        "scheme": "اِنْفَعَلَ",
+        "note": "être séparé"
+      },
+      {
+        "ar": "مَفْصِلٌ",
+        "fr": "articulation",
+        "scheme": "مَفْعِلٌ",
+        "note": "le lieu où deux os se séparent"
+      }
+    ]
+  },
+  {
+    "racine": "قدر",
+    "sens": "pouvoir, mesurer, décréter",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "قَدَرَ",
+        "fr": "pouvoir",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "قُدْرَةٌ",
+        "fr": "capacité, pouvoir",
+        "scheme": "فُعْلَةٌ",
+        "note": "nom de ce qu'on peut faire"
+      },
+      {
+        "ar": "قَادِرٌ",
+        "fr": "capable",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui peut"
+      },
+      {
+        "ar": "قَدِيرٌ",
+        "fr": "puissant",
+        "scheme": "فَعِيلٌ",
+        "note": "qualité : très capable"
+      },
+      {
+        "ar": "قَدَرٌ",
+        "fr": "destin, décret",
+        "scheme": "فَعَلٌ",
+        "note": "ce qui est mesuré d'avance"
+      },
+      {
+        "ar": "قَدَّرَ",
+        "fr": "estimer, apprécier",
+        "scheme": "فَعَّلَ",
+        "note": "évaluer avec soin"
+      },
+      {
+        "ar": "تَقْدِيرٌ",
+        "fr": "estimation, respect",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مِقْدَارٌ",
+        "fr": "quantité, mesure",
+        "scheme": "مِفْعَالٌ",
+        "note": "ce qui sert à mesurer"
+      },
+      {
+        "ar": "مَقْدُورٌ",
+        "fr": "possible ; décrété",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est à la portée ou décrété"
+      }
+    ]
+  },
+  {
+    "racine": "قصد",
+    "sens": "viser, avoir l'intention",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "قَصَدَ",
+        "fr": "viser, se diriger vers",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "قَصْدٌ",
+        "fr": "intention, but",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar : l'action de viser"
+      },
+      {
+        "ar": "مَقْصُودٌ",
+        "fr": "visé, voulu",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est visé"
+      },
+      {
+        "ar": "مَقَاصِدُ",
+        "fr": "buts, finalités",
+        "scheme": "مَفَاعِلُ",
+        "note": "pluriel brisé de مَقْصِدٌ (but, visée)"
+      },
+      {
+        "ar": "قَصِيدَةٌ",
+        "fr": "poème",
+        "scheme": "فَعِيلَةٌ",
+        "note": "nom de ce qui est composé avec dessein"
+      },
+      {
+        "ar": "اِقْتَصَدَ",
+        "fr": "économiser, être modéré",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se tenir au juste milieu"
+      },
+      {
+        "ar": "اِقْتِصَادٌ",
+        "fr": "économie",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      }
+    ]
+  },
+  {
+    "racine": "قلب",
+    "sens": "retourner, tourner",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "قَلَبَ",
+        "fr": "retourner",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "قَلْبٌ",
+        "fr": "cœur",
+        "scheme": "فَعْلٌ",
+        "note": "ce qui se retourne sans cesse"
+      },
+      {
+        "ar": "قُلُوبٌ",
+        "fr": "cœurs",
+        "scheme": "فُعُولٌ",
+        "note": "pluriel brisé de قَلْبٌ"
+      },
+      {
+        "ar": "مَقْلُوبٌ",
+        "fr": "renversé, inversé",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est retourné"
+      },
+      {
+        "ar": "تَقَلَّبَ",
+        "fr": "se retourner, changer",
+        "scheme": "تَفَعَّلَ",
+        "note": "se tourner de tous côtés"
+      },
+      {
+        "ar": "تَقَلُّبٌ",
+        "fr": "fluctuation",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      },
+      {
+        "ar": "اِنْقَلَبَ",
+        "fr": "se retourner, se transformer",
+        "scheme": "اِنْفَعَلَ",
+        "note": "être retourné"
+      },
+      {
+        "ar": "اِنْقِلَابٌ",
+        "fr": "renversement, coup d'État",
+        "scheme": "اِنْفِعَالٌ",
+        "note": "maṣdar de la forme VII"
+      }
+    ]
+  },
+  {
+    "racine": "قرب",
+    "sens": "être proche",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "قَرُبَ",
+        "fr": "être proche",
+        "scheme": "فَعُلَ",
+        "note": "le verbe d'état"
+      },
+      {
+        "ar": "قَرِيبٌ",
+        "fr": "proche",
+        "scheme": "فَعِيلٌ",
+        "note": "l'adjectif de qualité"
+      },
+      {
+        "ar": "قُرْبٌ",
+        "fr": "proximité",
+        "scheme": "فُعْلٌ",
+        "note": "nom de l'état de proximité"
+      },
+      {
+        "ar": "أَقْرَبُ",
+        "fr": "plus proche",
+        "scheme": "أَفْعَلُ",
+        "note": "comparatif et superlatif"
+      },
+      {
+        "ar": "قَرَّبَ",
+        "fr": "rapprocher",
+        "scheme": "فَعَّلَ",
+        "note": "rendre proche"
+      },
+      {
+        "ar": "تَقْرِيبٌ",
+        "fr": "approximation",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "اِقْتَرَبَ",
+        "fr": "s'approcher",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se rendre proche"
+      },
+      {
+        "ar": "قَرَابَةٌ",
+        "fr": "parenté",
+        "scheme": "فَعَالَةٌ",
+        "note": "nom du lien de proximité"
+      },
+      {
+        "ar": "أَقَارِبُ",
+        "fr": "proches, parents",
+        "scheme": "أَفَاعِلُ",
+        "note": "pluriel brisé de قَرِيبٌ"
+      }
+    ]
+  },
+  {
+    "racine": "قسم",
+    "sens": "diviser, partager",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "قَسَمَ",
+        "fr": "diviser, partager",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "قَسَّمَ",
+        "fr": "répartir",
+        "scheme": "فَعَّلَ",
+        "note": "diviser en plusieurs parts"
+      },
+      {
+        "ar": "قِسْمٌ",
+        "fr": "section, partie",
+        "scheme": "فِعْلٌ",
+        "note": "ce qui est divisé"
+      },
+      {
+        "ar": "أَقْسَامٌ",
+        "fr": "sections, parties",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de قِسْمٌ"
+      },
+      {
+        "ar": "قِسْمَةٌ",
+        "fr": "partage, division",
+        "scheme": "فِعْلَةٌ",
+        "note": "l'action de partager"
+      },
+      {
+        "ar": "تَقْسِيمٌ",
+        "fr": "division, répartition",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "اِنْقَسَمَ",
+        "fr": "se diviser",
+        "scheme": "اِنْفَعَلَ",
+        "note": "être divisé"
+      },
+      {
+        "ar": "قَسَمٌ",
+        "fr": "serment",
+        "scheme": "فَعَلٌ",
+        "note": "ce par quoi l'on partage la vérité du doute"
+      }
+    ]
+  },
+  {
+    "racine": "قطع",
+    "sens": "couper, trancher",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "قَطَعَ",
+        "fr": "couper",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "قَطْعٌ",
+        "fr": "coupure, rupture",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar : l'action de couper"
+      },
+      {
+        "ar": "قِطْعَةٌ",
+        "fr": "morceau",
+        "scheme": "فِعْلَةٌ",
+        "note": "ce qui est coupé"
+      },
+      {
+        "ar": "قَاطِعٌ",
+        "fr": "tranchant, catégorique",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui coupe"
+      },
+      {
+        "ar": "مَقْطَعٌ",
+        "fr": "syllabe, section",
+        "scheme": "مَفْعَلٌ",
+        "note": "le lieu de la coupure"
+      },
+      {
+        "ar": "مَقْطُوعٌ",
+        "fr": "coupé",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est coupé"
+      },
+      {
+        "ar": "قَطَّعَ",
+        "fr": "couper en morceaux",
+        "scheme": "فَعَّلَ",
+        "note": "couper à plusieurs reprises"
+      },
+      {
+        "ar": "تَقْطِيعٌ",
+        "fr": "découpage, scansion",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "اِنْقَطَعَ",
+        "fr": "cesser, être coupé",
+        "scheme": "اِنْفَعَلَ",
+        "note": "être coupé"
+      },
+      {
+        "ar": "اِنْقِطَاعٌ",
+        "fr": "interruption",
+        "scheme": "اِنْفِعَالٌ",
+        "note": "maṣdar de la forme VII"
+      }
+    ]
+  },
+  {
+    "racine": "لزم",
+    "sens": "être nécessaire, s'attacher à",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "لَزِمَ",
+        "fr": "être nécessaire, rester attaché",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "لُزُومٌ",
+        "fr": "nécessité",
+        "scheme": "فُعُولٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "لَازِمٌ",
+        "fr": "nécessaire ; (verbe) intransitif",
+        "scheme": "فَاعِلٌ",
+        "note": "ce qui reste attaché"
+      },
+      {
+        "ar": "أَلْزَمَ",
+        "fr": "obliger",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : rendre obligatoire"
+      },
+      {
+        "ar": "إِلْزَامٌ",
+        "fr": "obligation, contrainte",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "مُلْزِمٌ",
+        "fr": "contraignant",
+        "scheme": "مُفْعِلٌ",
+        "note": "celui qui oblige"
+      },
+      {
+        "ar": "اِلْتَزَمَ",
+        "fr": "s'engager, s'astreindre à",
+        "scheme": "اِفْتَعَلَ",
+        "note": "s'attacher volontairement"
+      },
+      {
+        "ar": "اِلْتِزَامٌ",
+        "fr": "engagement",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "مُلْتَزِمٌ",
+        "fr": "engagé, attaché à",
+        "scheme": "مُفْتَعِلٌ",
+        "note": "celui qui s'est engagé"
+      }
+    ]
+  },
+  {
+    "racine": "وزن",
+    "sens": "peser, mesurer",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "وَزَنَ",
+        "fr": "peser",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "وَزْنٌ",
+        "fr": "poids ; schème",
+        "scheme": "فَعْلٌ",
+        "note": "nom de ce qu'on pèse"
+      },
+      {
+        "ar": "أَوْزَانٌ",
+        "fr": "poids, schèmes",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de وَزْنٌ"
+      },
+      {
+        "ar": "مِيزَانٌ",
+        "fr": "balance",
+        "scheme": "مِفْعَالٌ",
+        "note": "l'instrument qui pèse"
+      },
+      {
+        "ar": "مَوْزُونٌ",
+        "fr": "pesé ; mesuré en vers",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est pesé"
+      },
+      {
+        "ar": "وَازَنَ",
+        "fr": "équilibrer, comparer",
+        "scheme": "فَاعَلَ",
+        "note": "peser l'un contre l'autre"
+      },
+      {
+        "ar": "مُوَازَنَةٌ",
+        "fr": "budget, comparaison",
+        "scheme": "مُفَاعَلَةٌ",
+        "note": "maṣdar de la forme III"
+      },
+      {
+        "ar": "تَوَازَنَ",
+        "fr": "être en équilibre",
+        "scheme": "تَفَاعَلَ",
+        "note": "s'équilibrer l'un l'autre"
+      },
+      {
+        "ar": "تَوَازُنٌ",
+        "fr": "équilibre",
+        "scheme": "تَفَاعُلٌ",
+        "note": "maṣdar de la forme VI"
+      },
+      {
+        "ar": "مُتَوَازِنٌ",
+        "fr": "équilibré",
+        "scheme": "مُتَفَاعِلٌ",
+        "note": "celui qui est en équilibre"
+      }
+    ]
+  },
+  {
+    "racine": "وفي",
+    "sens": "tenir sa parole, être complet",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "وَفَى",
+        "fr": "tenir sa promesse",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "وَفَاءٌ",
+        "fr": "fidélité",
+        "scheme": "فَعَالٌ",
+        "note": "nom de la loyauté"
+      },
+      {
+        "ar": "وَفِيٌّ",
+        "fr": "fidèle",
+        "scheme": "فَعِيلٌ",
+        "note": "qualité : celui qui tient parole"
+      },
+      {
+        "ar": "أَوْفِيَاءُ",
+        "fr": "fidèles",
+        "scheme": "أَفْعِلَاءُ",
+        "note": "pluriel brisé de وَفِيٌّ"
+      },
+      {
+        "ar": "وَافٍ",
+        "fr": "complet, suffisant",
+        "scheme": "فَاعِلٌ",
+        "note": "ce qui est entier"
+      },
+      {
+        "ar": "أَوْفَى",
+        "fr": "accomplir pleinement",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : s'acquitter"
+      },
+      {
+        "ar": "وَفَاةٌ",
+        "fr": "décès",
+        "scheme": "فَعَلَةٌ",
+        "note": "le terme de la vie accomplie"
+      },
+      {
+        "ar": "تَوَفَّى",
+        "fr": "rappeler à soi, faire mourir",
+        "scheme": "تَفَعَّلَ",
+        "note": "prendre entièrement"
+      }
+    ]
+  },
+  {
+    "racine": "وصف",
+    "sens": "décrire, qualifier",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "وَصَفَ",
+        "fr": "décrire",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "وَصْفٌ",
+        "fr": "description",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar : l'action de décrire"
+      },
+      {
+        "ar": "وَاصِفٌ",
+        "fr": "descripteur",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui décrit"
+      },
+      {
+        "ar": "مَوْصُوفٌ",
+        "fr": "décrit, qualifié",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est décrit"
+      },
+      {
+        "ar": "أَوْصَافٌ",
+        "fr": "qualités, traits",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de وَصْفٌ"
+      },
+      {
+        "ar": "وَصْفَةٌ",
+        "fr": "recette, ordonnance",
+        "scheme": "فَعْلَةٌ",
+        "note": "ce qui décrit une préparation"
+      },
+      {
+        "ar": "وَصَّفَ",
+        "fr": "prescrire, décrire en détail",
+        "scheme": "فَعَّلَ",
+        "note": "décrire avec précision"
+      },
+      {
+        "ar": "اِتَّصَفَ",
+        "fr": "se caractériser par",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se qualifier soi-même"
+      },
+      {
+        "ar": "اِتِّصَافٌ",
+        "fr": "caractérisation",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "مُتَّصِفٌ",
+        "fr": "doté de (une qualité)",
+        "scheme": "مُفْتَعِلٌ",
+        "note": "celui qui se caractérise par"
+      }
+    ]
+  },
+  {
+    "racine": "وعي",
+    "sens": "comprendre, avoir conscience",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "وَعَى",
+        "fr": "comprendre, retenir",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "وَعْيٌ",
+        "fr": "conscience",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar : l'état de conscience"
+      },
+      {
+        "ar": "وَاعٍ",
+        "fr": "conscient",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui est conscient"
+      },
+      {
+        "ar": "وِعَاءٌ",
+        "fr": "récipient",
+        "scheme": "فِعَالٌ",
+        "note": "ce qui contient"
+      },
+      {
+        "ar": "أَوْعِيَةٌ",
+        "fr": "récipients",
+        "scheme": "أَفْعِلَةٌ",
+        "note": "pluriel brisé de وِعَاءٌ"
+      },
+      {
+        "ar": "تَوْعِيَةٌ",
+        "fr": "sensibilisation",
+        "scheme": "تَفْعِلَةٌ",
+        "note": "maṣdar de la forme II : rendre conscient"
+      }
+    ]
+  },
+  {
+    "racine": "وجب",
+    "sens": "être obligatoire",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "وَجَبَ",
+        "fr": "être obligatoire",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "وُجُوبٌ",
+        "fr": "obligation",
+        "scheme": "فُعُولٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "وَاجِبٌ",
+        "fr": "devoir, obligatoire",
+        "scheme": "فَاعِلٌ",
+        "note": "ce qui est obligatoire"
+      },
+      {
+        "ar": "وَاجِبَاتٌ",
+        "fr": "devoirs",
+        "scheme": "فَاعِلَاتٌ",
+        "note": "pluriel sain de وَاجِبٌ"
+      },
+      {
+        "ar": "مُوجِبٌ",
+        "fr": "cause ; positif",
+        "scheme": "مُفْعِلٌ",
+        "note": "ce qui rend nécessaire"
+      },
+      {
+        "ar": "أَوْجَبَ",
+        "fr": "rendre obligatoire",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : imposer"
+      },
+      {
+        "ar": "إِيجَابٌ",
+        "fr": "affirmation, positivité",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "إِيجَابِيٌّ",
+        "fr": "positif",
+        "scheme": "إِفْعَالِيٌّ",
+        "note": "relatif à l'affirmation"
+      },
+      {
+        "ar": "اِسْتَوْجَبَ",
+        "fr": "mériter, nécessiter",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "chercher à rendre dû"
+      }
+    ]
+  },
+  {
+    "racine": "ورد",
+    "sens": "arriver, se présenter à",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "وَرَدَ",
+        "fr": "arriver, parvenir",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "وُرُودٌ",
+        "fr": "arrivée, mention",
+        "scheme": "فُعُولٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "وَارِدٌ",
+        "fr": "arrivant, importé",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui arrive"
+      },
+      {
+        "ar": "وَرْدَةٌ",
+        "fr": "rose, fleur",
+        "scheme": "فَعْلَةٌ",
+        "note": "une fleur"
+      },
+      {
+        "ar": "مَوْرِدٌ",
+        "fr": "source, ressource",
+        "scheme": "مَفْعِلٌ",
+        "note": "le lieu où l'on vient puiser"
+      },
+      {
+        "ar": "مَوَارِدُ",
+        "fr": "ressources",
+        "scheme": "مَفَاعِلُ",
+        "note": "pluriel brisé de مَوْرِدٌ"
+      },
+      {
+        "ar": "أَوْرَدَ",
+        "fr": "citer, importer",
+        "scheme": "أَفْعَلَ",
+        "note": "faire arriver"
+      },
+      {
+        "ar": "إِيرَادٌ",
+        "fr": "revenu ; citation",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "اِسْتَوْرَدَ",
+        "fr": "importer",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "faire venir à soi"
+      },
+      {
+        "ar": "اِسْتِيرَادٌ",
+        "fr": "importation",
+        "scheme": "اِسْتِفْعَالٌ",
+        "note": "maṣdar de la forme X"
+      }
+    ]
+  },
+  {
+    "racine": "وطن",
+    "sens": "patrie",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "وَطَنٌ",
+        "fr": "patrie",
+        "scheme": "فَعَلٌ",
+        "note": "le lieu où l'on s'établit"
+      },
+      {
+        "ar": "أَوْطَانٌ",
+        "fr": "patries",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de وَطَنٌ"
+      },
+      {
+        "ar": "وَطَنِيٌّ",
+        "fr": "national, patriote",
+        "scheme": "فَعَلِيٌّ",
+        "note": "relatif à la patrie"
+      },
+      {
+        "ar": "مَوْطِنٌ",
+        "fr": "pays d'origine, lieu de séjour",
+        "scheme": "مَفْعِلٌ",
+        "note": "le lieu où l'on demeure"
+      },
+      {
+        "ar": "مُوَاطِنٌ",
+        "fr": "citoyen",
+        "scheme": "مُفَاعِلٌ",
+        "note": "celui qui partage la patrie"
+      },
+      {
+        "ar": "مُوَاطَنَةٌ",
+        "fr": "citoyenneté",
+        "scheme": "مُفَاعَلَةٌ",
+        "note": "maṣdar de la forme III"
+      },
+      {
+        "ar": "وَطَّنَ",
+        "fr": "établir dans un pays",
+        "scheme": "فَعَّلَ",
+        "note": "faire demeurer"
+      },
+      {
+        "ar": "تَوَطَّنَ",
+        "fr": "s'établir, s'installer",
+        "scheme": "تَفَعَّلَ",
+        "note": "faire sa patrie de"
+      }
+    ]
+  },
+  {
+    "racine": "وسط",
+    "sens": "milieu",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "وَسَطٌ",
+        "fr": "milieu, centre",
+        "scheme": "فَعَلٌ",
+        "note": "nom du point central"
+      },
+      {
+        "ar": "وَسِيطٌ",
+        "fr": "intermédiaire",
+        "scheme": "فَعِيلٌ",
+        "note": "celui qui se tient au milieu"
+      },
+      {
+        "ar": "وَاسِطَةٌ",
+        "fr": "intermédiaire, moyen",
+        "scheme": "فَاعِلَةٌ",
+        "note": "ce qui est au milieu"
+      },
+      {
+        "ar": "وَسَاطَةٌ",
+        "fr": "médiation",
+        "scheme": "فَعَالَةٌ",
+        "note": "nom du rôle d'intermédiaire"
+      },
+      {
+        "ar": "أَوْسَطُ",
+        "fr": "moyen, central",
+        "scheme": "أَفْعَلُ",
+        "note": "superlatif : le plus central"
+      },
+      {
+        "ar": "وَسَطِيٌّ",
+        "fr": "modéré",
+        "scheme": "فَعَلِيٌّ",
+        "note": "qui tient le juste milieu"
+      },
+      {
+        "ar": "تَوَسَّطَ",
+        "fr": "s'interposer, se situer au milieu",
+        "scheme": "تَفَعَّلَ",
+        "note": "se placer au milieu"
+      },
+      {
+        "ar": "تَوَسُّطٌ",
+        "fr": "intervention, médiation",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      },
+      {
+        "ar": "مُتَوَسِّطٌ",
+        "fr": "moyen, méditerranéen",
+        "scheme": "مُتَفَعِّلٌ",
+        "note": "celui qui est au milieu"
+      },
+      {
+        "ar": "وُسْطَى",
+        "fr": "médiane, centrale (féminin)",
+        "scheme": "فُعْلَى",
+        "note": "féminin du superlatif"
+      }
+    ]
+  },
+  {
+    "racine": "نوع",
+    "sens": "espèce, sorte",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "نَوْعٌ",
+        "fr": "espèce, sorte",
+        "scheme": "فَعْلٌ",
+        "note": "nom de la catégorie"
+      },
+      {
+        "ar": "أَنْوَاعٌ",
+        "fr": "espèces, types",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de نَوْعٌ"
+      },
+      {
+        "ar": "نَوْعِيٌّ",
+        "fr": "qualitatif, spécifique",
+        "scheme": "فَعْلِيٌّ",
+        "note": "relatif à l'espèce"
+      },
+      {
+        "ar": "نَوَّعَ",
+        "fr": "diversifier",
+        "scheme": "فَعَّلَ",
+        "note": "rendre varié"
+      },
+      {
+        "ar": "تَنْوِيعٌ",
+        "fr": "diversification",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مُنَوَّعٌ",
+        "fr": "varié, divers",
+        "scheme": "مُفَعَّلٌ",
+        "note": "ce qui a été diversifié"
+      },
+      {
+        "ar": "تَنَوَّعَ",
+        "fr": "se diversifier",
+        "scheme": "تَفَعَّلَ",
+        "note": "devenir varié"
+      },
+      {
+        "ar": "تَنَوُّعٌ",
+        "fr": "diversité",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      }
+    ]
+  },
+  {
+    "racine": "نصر",
+    "sens": "secourir, donner la victoire",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "نَصَرَ",
+        "fr": "secourir, faire triompher",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "نَصْرٌ",
+        "fr": "victoire, secours",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "نَاصِرٌ",
+        "fr": "défenseur, partisan",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui secourt"
+      },
+      {
+        "ar": "نَصِيرٌ",
+        "fr": "allié, soutien",
+        "scheme": "فَعِيلٌ",
+        "note": "qualité : celui qui aide beaucoup"
+      },
+      {
+        "ar": "أَنْصَارٌ",
+        "fr": "partisans, auxiliaires",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de نَاصِرٌ ou نَصِيرٌ"
+      },
+      {
+        "ar": "نُصْرَةٌ",
+        "fr": "soutien, aide",
+        "scheme": "فُعْلَةٌ",
+        "note": "nom de l'aide apportée"
+      },
+      {
+        "ar": "مَنْصُورٌ",
+        "fr": "victorieux, aidé",
+        "scheme": "مَفْعُولٌ",
+        "note": "celui qui reçoit le secours"
+      },
+      {
+        "ar": "اِنْتَصَرَ",
+        "fr": "vaincre, triompher",
+        "scheme": "اِفْتَعَلَ",
+        "note": "prendre la victoire pour soi"
+      },
+      {
+        "ar": "اِنْتِصَارٌ",
+        "fr": "victoire, triomphe",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "اِسْتَنْصَرَ",
+        "fr": "demander secours",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "demander à : réclamer de l'aide"
+      }
+    ]
+  },
+  {
+    "racine": "نفع",
+    "sens": "être utile, profiter",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "نَفَعَ",
+        "fr": "être utile à",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "نَفْعٌ",
+        "fr": "utilité, profit",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "نَافِعٌ",
+        "fr": "utile",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui est utile"
+      },
+      {
+        "ar": "مَنْفَعَةٌ",
+        "fr": "avantage, intérêt",
+        "scheme": "مَفْعَلَةٌ",
+        "note": "le lieu d'où vient le profit"
+      },
+      {
+        "ar": "مَنَافِعُ",
+        "fr": "avantages, intérêts",
+        "scheme": "مَفَاعِلُ",
+        "note": "pluriel brisé de مَنْفَعَةٌ"
+      },
+      {
+        "ar": "اِنْتَفَعَ",
+        "fr": "tirer profit",
+        "scheme": "اِفْتَعَلَ",
+        "note": "prendre profit pour soi"
+      },
+      {
+        "ar": "اِنْتِفَاعٌ",
+        "fr": "usage, bénéfice",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "مُنْتَفِعٌ",
+        "fr": "bénéficiaire",
+        "scheme": "مُفْتَعِلٌ",
+        "note": "celui qui tire profit"
+      }
+    ]
+  },
+  {
+    "racine": "نشر",
+    "sens": "déployer, publier",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "نَشَرَ",
+        "fr": "publier, étaler, répandre",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "نَشْرٌ",
+        "fr": "publication, diffusion",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "نَاشِرٌ",
+        "fr": "éditeur",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui publie"
+      },
+      {
+        "ar": "مَنْشُورٌ",
+        "fr": "publié ; tract",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est publié"
+      },
+      {
+        "ar": "نَشْرَةٌ",
+        "fr": "bulletin",
+        "scheme": "فَعْلَةٌ",
+        "note": "un exemplaire publié"
+      },
+      {
+        "ar": "مِنْشَارٌ",
+        "fr": "scie",
+        "scheme": "مِفْعَالٌ",
+        "note": "l'outil qui divise"
+      },
+      {
+        "ar": "اِنْتَشَرَ",
+        "fr": "se répandre",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se propager de soi-même"
+      },
+      {
+        "ar": "اِنْتِشَارٌ",
+        "fr": "propagation, diffusion",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      }
+    ]
+  },
+  {
+    "racine": "نهي",
+    "sens": "interdire, finir",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "نَهَى",
+        "fr": "interdire",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "نَهْيٌ",
+        "fr": "interdiction",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "نَاهٍ",
+        "fr": "qui interdit",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui interdit"
+      },
+      {
+        "ar": "مَنْهِيٌّ",
+        "fr": "interdit",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est interdit"
+      },
+      {
+        "ar": "نِهَايَةٌ",
+        "fr": "fin, terme",
+        "scheme": "فِعَالَةٌ",
+        "note": "le point où l'on s'arrête"
+      },
+      {
+        "ar": "اِنْتَهَى",
+        "fr": "finir, s'achever",
+        "scheme": "اِفْتَعَلَ",
+        "note": "atteindre le terme"
+      },
+      {
+        "ar": "اِنْتِهَاءٌ",
+        "fr": "fin, achèvement",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "أَنْهَى",
+        "fr": "terminer",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : mener à terme"
+      },
+      {
+        "ar": "إِنْهَاءٌ",
+        "fr": "achèvement",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      }
+    ]
+  },
+  {
+    "racine": "نوي",
+    "sens": "avoir l'intention",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "نَوَى",
+        "fr": "avoir l'intention de",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "نِيَّةٌ",
+        "fr": "intention",
+        "scheme": "فِعْلَةٌ",
+        "note": "nom de ce qu'on vise en son cœur"
+      },
+      {
+        "ar": "نَاوٍ",
+        "fr": "qui a l'intention",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui projette"
+      },
+      {
+        "ar": "نَوَاةٌ",
+        "fr": "noyau",
+        "scheme": "فَعَلَةٌ",
+        "note": "le cœur d'où tout vient"
+      },
+      {
+        "ar": "نَوَوِيٌّ",
+        "fr": "nucléaire",
+        "scheme": "فَعَلِيٌّ",
+        "note": "relatif au noyau"
+      }
+    ]
+  },
+  {
+    "racine": "نحو",
+    "sens": "se diriger vers",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "نَحَا",
+        "fr": "se diriger vers",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "نَحْوٌ",
+        "fr": "direction ; grammaire",
+        "scheme": "فَعْلٌ",
+        "note": "la voie suivie en parlant"
+      },
+      {
+        "ar": "نَحْوِيٌّ",
+        "fr": "grammairien ; grammatical",
+        "scheme": "فَعْلِيٌّ",
+        "note": "relatif au نَحْوٌ"
+      },
+      {
+        "ar": "نَاحِيَةٌ",
+        "fr": "côté, région",
+        "scheme": "فَاعِلَةٌ",
+        "note": "ce vers quoi l'on se dirige"
+      },
+      {
+        "ar": "نَوَاحٍ",
+        "fr": "régions, côtés",
+        "scheme": "فَوَاعِلُ",
+        "note": "pluriel brisé de نَاحِيَةٌ"
+      },
+      {
+        "ar": "مَنْحًى",
+        "fr": "direction, manière",
+        "scheme": "مَفْعَلٌ",
+        "note": "le lieu vers lequel on va"
+      },
+      {
+        "ar": "اِنْتَحَى",
+        "fr": "se mettre à l'écart",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se diriger vers un côté"
+      }
+    ]
+  },
+  {
+    "racine": "نمو",
+    "sens": "croître",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "نَمَا",
+        "fr": "croître",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "نُمُوٌّ",
+        "fr": "croissance",
+        "scheme": "فُعُولٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "نَمَاءٌ",
+        "fr": "croissance, prospérité",
+        "scheme": "فَعَالٌ",
+        "note": "nom de ce qui croît"
+      },
+      {
+        "ar": "نَامٍ",
+        "fr": "en croissance, en développement",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui croît"
+      },
+      {
+        "ar": "نَمَّى",
+        "fr": "faire croître, développer",
+        "scheme": "فَعَّلَ",
+        "note": "faire pousser"
+      },
+      {
+        "ar": "تَنْمِيَةٌ",
+        "fr": "développement",
+        "scheme": "تَفْعِلَةٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "اِنْتَمَى",
+        "fr": "appartenir à",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se rattacher à"
+      },
+      {
+        "ar": "اِنْتِمَاءٌ",
+        "fr": "appartenance",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      }
+    ]
+  },
+  {
+    "racine": "نسب",
+    "sens": "attribuer, rapporter à",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "نَسَبَ",
+        "fr": "attribuer à",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "نَسَبٌ",
+        "fr": "filiation, lignée",
+        "scheme": "فَعَلٌ",
+        "note": "ce qui rattache à un ancêtre"
+      },
+      {
+        "ar": "نِسْبَةٌ",
+        "fr": "proportion, rapport",
+        "scheme": "فِعْلَةٌ",
+        "note": "le lien de comparaison"
+      },
+      {
+        "ar": "نِسْبِيٌّ",
+        "fr": "relatif",
+        "scheme": "فِعْلِيٌّ",
+        "note": "relatif à un rapport"
+      },
+      {
+        "ar": "نَاسَبَ",
+        "fr": "convenir à",
+        "scheme": "فَاعَلَ",
+        "note": "être en rapport avec"
+      },
+      {
+        "ar": "مُنَاسِبٌ",
+        "fr": "convenable",
+        "scheme": "مُفَاعِلٌ",
+        "note": "celui qui convient"
+      },
+      {
+        "ar": "مُنَاسَبَةٌ",
+        "fr": "occasion, circonstance",
+        "scheme": "مُفَاعَلَةٌ",
+        "note": "maṣdar de la forme III"
+      },
+      {
+        "ar": "اِنْتَسَبَ",
+        "fr": "s'affilier à",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se rattacher soi-même"
+      },
+      {
+        "ar": "اِنْتِسَابٌ",
+        "fr": "affiliation",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "تَنَاسُبٌ",
+        "fr": "proportion, harmonie",
+        "scheme": "تَفَاعُلٌ",
+        "note": "maṣdar de la forme VI"
+      }
+    ]
+  },
+  {
+    "racine": "نبأ",
+    "sens": "nouvelle, annoncer",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "نَبَأٌ",
+        "fr": "nouvelle, information",
+        "scheme": "فَعَلٌ",
+        "note": "ce qui est annoncé"
+      },
+      {
+        "ar": "أَنْبَاءٌ",
+        "fr": "nouvelles",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de نَبَأٌ"
+      },
+      {
+        "ar": "نَبَّأَ",
+        "fr": "informer",
+        "scheme": "فَعَّلَ",
+        "note": "faire savoir"
+      },
+      {
+        "ar": "أَنْبَأَ",
+        "fr": "annoncer, informer",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : faire connaître"
+      },
+      {
+        "ar": "تَنَبَّأَ",
+        "fr": "prédire",
+        "scheme": "تَفَعَّلَ",
+        "note": "annoncer ce qui viendra"
+      },
+      {
+        "ar": "تَنَبُّؤٌ",
+        "fr": "prédiction, prévision",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      },
+      {
+        "ar": "نَبِيٌّ",
+        "fr": "prophète",
+        "scheme": "فَعِيلٌ",
+        "note": "celui à qui Dieu fait connaître des nouvelles"
+      },
+      {
+        "ar": "أَنْبِيَاءُ",
+        "fr": "prophètes",
+        "scheme": "أَفْعِلَاءُ",
+        "note": "pluriel brisé de نَبِيٌّ"
+      }
+    ]
+  },
+  {
+    "racine": "نور",
+    "sens": "lumière, éclairer",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "نَوَّرَ",
+        "fr": "éclairer",
+        "scheme": "فَعَّلَ",
+        "note": "donner de la lumière"
+      },
+      {
+        "ar": "أَنَارَ",
+        "fr": "illuminer",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : faire briller"
+      },
+      {
+        "ar": "نُورٌ",
+        "fr": "lumière",
+        "scheme": "فُعْلٌ",
+        "note": "nom de ce qui éclaire"
+      },
+      {
+        "ar": "أَنْوَارٌ",
+        "fr": "lumières",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de نُورٌ"
+      },
+      {
+        "ar": "مُنِيرٌ",
+        "fr": "lumineux, éclairant",
+        "scheme": "مُفْعِلٌ",
+        "note": "celui qui éclaire"
+      },
+      {
+        "ar": "مَنَارَةٌ",
+        "fr": "minaret, phare",
+        "scheme": "مَفْعَلَةٌ",
+        "note": "le lieu d'où vient la lumière"
+      },
+      {
+        "ar": "تَنْوِيرٌ",
+        "fr": "éclairage, Lumières (mouvement)",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مُنَوَّرٌ",
+        "fr": "éclairé",
+        "scheme": "مُفَعَّلٌ",
+        "note": "ce qui est éclairé"
+      },
+      {
+        "ar": "اِسْتَنَارَ",
+        "fr": "s'éclairer, s'instruire",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "chercher la lumière"
+      }
+    ]
+  },
+  {
+    "racine": "نوم",
+    "sens": "dormir",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "نَامَ",
+        "fr": "dormir",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "نَوْمٌ",
+        "fr": "sommeil",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "نَائِمٌ",
+        "fr": "endormi",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui dort"
+      },
+      {
+        "ar": "مَنَامٌ",
+        "fr": "rêve ; dortoir",
+        "scheme": "مَفْعَلٌ",
+        "note": "ce qu'on voit pendant le sommeil"
+      },
+      {
+        "ar": "نَوَّمَ",
+        "fr": "endormir",
+        "scheme": "فَعَّلَ",
+        "note": "faire dormir"
+      },
+      {
+        "ar": "نَوْمَةٌ",
+        "fr": "somme",
+        "scheme": "فَعْلَةٌ",
+        "note": "un sommeil, une fois"
+      },
+      {
+        "ar": "نَوُومٌ",
+        "fr": "grand dormeur",
+        "scheme": "فَعُولٌ",
+        "note": "qui dort beaucoup"
+      }
+    ]
+  },
+  {
+    "racine": "هجر",
+    "sens": "quitter, émigrer",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "هَجَرَ",
+        "fr": "quitter, délaisser",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "هَجْرٌ",
+        "fr": "abandon",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "هِجْرَةٌ",
+        "fr": "émigration, hégire",
+        "scheme": "فِعْلَةٌ",
+        "note": "nom du départ d'un pays"
+      },
+      {
+        "ar": "هِجْرِيٌّ",
+        "fr": "de l'Hégire",
+        "scheme": "فِعْلِيٌّ",
+        "note": "relatif à l'hégire"
+      },
+      {
+        "ar": "هَاجَرَ",
+        "fr": "émigrer",
+        "scheme": "فَاعَلَ",
+        "note": "quitter un lieu pour un autre"
+      },
+      {
+        "ar": "مُهَاجِرٌ",
+        "fr": "émigré",
+        "scheme": "مُفَاعِلٌ",
+        "note": "celui qui émigre"
+      },
+      {
+        "ar": "مَهْجُورٌ",
+        "fr": "abandonné",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est délaissé"
+      },
+      {
+        "ar": "مَهْجَرٌ",
+        "fr": "terre d'émigration",
+        "scheme": "مَفْعَلٌ",
+        "note": "le lieu où l'on émigre"
+      },
+      {
+        "ar": "تَهْجِيرٌ",
+        "fr": "déplacement forcé",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      }
+    ]
+  },
+  {
+    "racine": "هدف",
+    "sens": "but, viser",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "هَدَفَ",
+        "fr": "viser",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "هَدَفٌ",
+        "fr": "but, objectif",
+        "scheme": "فَعَلٌ",
+        "note": "ce qu'on vise"
+      },
+      {
+        "ar": "أَهْدَافٌ",
+        "fr": "buts, objectifs",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de هَدَفٌ"
+      },
+      {
+        "ar": "هَادِفٌ",
+        "fr": "qui a un but, constructif",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui vise"
+      },
+      {
+        "ar": "هَدَّافٌ",
+        "fr": "buteur",
+        "scheme": "فَعَّالٌ",
+        "note": "celui qui marque souvent"
+      },
+      {
+        "ar": "اِسْتَهْدَفَ",
+        "fr": "viser, prendre pour cible",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "chercher à atteindre"
+      },
+      {
+        "ar": "مُسْتَهْدَفٌ",
+        "fr": "visé, ciblé",
+        "scheme": "مُسْتَفْعَلٌ",
+        "note": "ce qui est pris pour cible"
+      }
+    ]
+  },
+  {
+    "racine": "هلك",
+    "sens": "périr, se perdre",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "هَلَكَ",
+        "fr": "périr",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "هَلَاكٌ",
+        "fr": "perdition, mort",
+        "scheme": "فَعَالٌ",
+        "note": "nom de la ruine"
+      },
+      {
+        "ar": "هَالِكٌ",
+        "fr": "qui périt",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui périt"
+      },
+      {
+        "ar": "مَهْلَكَةٌ",
+        "fr": "péril, lieu de perdition",
+        "scheme": "مَفْعَلَةٌ",
+        "note": "le lieu où l'on périt"
+      },
+      {
+        "ar": "تَهْلُكَةٌ",
+        "fr": "perdition",
+        "scheme": "تَفْعُلَةٌ",
+        "note": "nom de ce qui mène à la perte"
+      },
+      {
+        "ar": "أَهْلَكَ",
+        "fr": "détruire, anéantir",
+        "scheme": "أَفْعَلَ",
+        "note": "faire périr"
+      },
+      {
+        "ar": "إِهْلَاكٌ",
+        "fr": "anéantissement",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "اِسْتَهْلَكَ",
+        "fr": "consommer, épuiser",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "chercher à user"
+      },
+      {
+        "ar": "اِسْتِهْلَاكٌ",
+        "fr": "consommation",
+        "scheme": "اِسْتِفْعَالٌ",
+        "note": "maṣdar de la forme X"
+      },
+      {
+        "ar": "مُسْتَهْلِكٌ",
+        "fr": "consommateur",
+        "scheme": "مُسْتَفْعِلٌ",
+        "note": "celui qui consomme"
+      }
+    ]
+  },
+  {
+    "racine": "هوي",
+    "sens": "aimer, tomber",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "هَوَى",
+        "fr": "tomber ; aimer",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "هَوًى",
+        "fr": "passion, penchant",
+        "scheme": "فَعَلٌ",
+        "note": "ce vers quoi l'âme penche"
+      },
+      {
+        "ar": "أَهْوَاءٌ",
+        "fr": "passions, désirs",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de هَوًى"
+      },
+      {
+        "ar": "هَوَاءٌ",
+        "fr": "air",
+        "scheme": "فَعَالٌ",
+        "note": "nom de ce qui est léger"
+      },
+      {
+        "ar": "هَاوٍ",
+        "fr": "amateur",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui aime une activité"
+      },
+      {
+        "ar": "هِوَايَةٌ",
+        "fr": "passe-temps, loisir",
+        "scheme": "فِعَالَةٌ",
+        "note": "nom de ce qu'on aime pratiquer"
+      },
+      {
+        "ar": "هَوَّى",
+        "fr": "aérer",
+        "scheme": "فَعَّلَ",
+        "note": "faire entrer de l'air"
+      },
+      {
+        "ar": "تَهْوِيَةٌ",
+        "fr": "aération",
+        "scheme": "تَفْعِلَةٌ",
+        "note": "maṣdar de la forme II"
+      }
+    ]
+  },
+  {
+    "racine": "هندس",
+    "sens": "concevoir, mesurer",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "هَنْدَسَ",
+        "fr": "concevoir, aménager",
+        "scheme": "فَعْلَلَ",
+        "note": "le verbe de base à quatre lettres"
+      },
+      {
+        "ar": "هَنْدَسَةٌ",
+        "fr": "ingénierie, géométrie",
+        "scheme": "فَعْلَلَةٌ",
+        "note": "maṣdar des verbes à quatre lettres"
+      },
+      {
+        "ar": "مُهَنْدِسٌ",
+        "fr": "ingénieur",
+        "scheme": "مُفَعْلِلٌ",
+        "note": "celui qui conçoit"
+      },
+      {
+        "ar": "هَنْدَسِيٌّ",
+        "fr": "géométrique",
+        "scheme": "فَعْلَلِيٌّ",
+        "note": "relatif à la géométrie"
+      },
+      {
+        "ar": "مُهَنْدَسٌ",
+        "fr": "conçu, aménagé",
+        "scheme": "مُفَعْلَلٌ",
+        "note": "ce qui a été conçu"
+      }
+    ]
+  },
+  {
+    "racine": "يوم",
+    "sens": "jour",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "يَوْمٌ",
+        "fr": "jour",
+        "scheme": "فَعْلٌ",
+        "note": "nom d'une journée"
+      },
+      {
+        "ar": "أَيَّامٌ",
+        "fr": "jours",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de يَوْمٌ"
+      },
+      {
+        "ar": "يَوْمِيٌّ",
+        "fr": "quotidien",
+        "scheme": "فَعْلِيٌّ",
+        "note": "relatif au jour"
+      },
+      {
+        "ar": "يَوْمِيَّةٌ",
+        "fr": "journal intime ; salaire journalier",
+        "scheme": "فَعْلِيَّةٌ",
+        "note": "ce qui est tenu jour après jour"
+      },
+      {
+        "ar": "يَوْمِيَّاتٌ",
+        "fr": "chroniques, journal",
+        "scheme": "فَعْلِيَّاتٌ",
+        "note": "pluriel sain de يَوْمِيَّةٌ"
+      }
+    ]
+  },
+  {
+    "racine": "يسر",
+    "sens": "être facile",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "يَسُرَ",
+        "fr": "être facile",
+        "scheme": "فَعُلَ",
+        "note": "le verbe d'état"
+      },
+      {
+        "ar": "يَسِيرٌ",
+        "fr": "facile, léger",
+        "scheme": "فَعِيلٌ",
+        "note": "l'adjectif de qualité"
+      },
+      {
+        "ar": "يُسْرٌ",
+        "fr": "facilité, aisance",
+        "scheme": "فُعْلٌ",
+        "note": "nom de ce qui est aisé"
+      },
+      {
+        "ar": "أَيْسَرُ",
+        "fr": "plus facile ; plus à gauche",
+        "scheme": "أَفْعَلُ",
+        "note": "comparatif et superlatif"
+      },
+      {
+        "ar": "يَسَارٌ",
+        "fr": "gauche ; aisance",
+        "scheme": "فَعَالٌ",
+        "note": "nom du côté gauche"
+      },
+      {
+        "ar": "يَسَّرَ",
+        "fr": "faciliter",
+        "scheme": "فَعَّلَ",
+        "note": "rendre facile"
+      },
+      {
+        "ar": "تَيْسِيرٌ",
+        "fr": "facilitation",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "تَيَسَّرَ",
+        "fr": "être facilité, être possible",
+        "scheme": "تَفَعَّلَ",
+        "note": "devenir aisé"
+      },
+      {
+        "ar": "مَيْسُورٌ",
+        "fr": "faisable, aisé",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est rendu facile"
+      },
+      {
+        "ar": "مُيَسَّرٌ",
+        "fr": "facilité, simplifié",
+        "scheme": "مُفَعَّلٌ",
+        "note": "ce qui a été facilité"
+      }
+    ]
+  },
+  {
+    "racine": "كفر",
+    "sens": "ne pas croire, cacher",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "كَفَرَ",
+        "fr": "ne pas croire ; couvrir, cacher",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "كُفْرٌ",
+        "fr": "incroyance, ingratitude",
+        "scheme": "فُعْلٌ",
+        "note": "nom de l'état de celui qui renie"
+      },
+      {
+        "ar": "كَافِرٌ",
+        "fr": "mécréant ; celui qui renie",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui renie"
+      },
+      {
+        "ar": "كُفَّارٌ",
+        "fr": "mécréants",
+        "scheme": "فُعَّالٌ",
+        "note": "pluriel brisé de كَافِرٌ"
+      },
+      {
+        "ar": "كَفَّرَ",
+        "fr": "expier ; déclarer mécréant",
+        "scheme": "فَعَّلَ",
+        "note": "effacer, couvrir une faute"
+      },
+      {
+        "ar": "كَفَّارَةٌ",
+        "fr": "expiation",
+        "scheme": "فَعَّالَةٌ",
+        "note": "ce qui couvre une faute"
+      },
+      {
+        "ar": "تَكْفِيرٌ",
+        "fr": "expiation ; excommunication",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      }
+    ]
+  },
+  {
+    "racine": "كرم",
+    "sens": "être généreux, noble",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "كَرُمَ",
+        "fr": "être généreux, noble",
+        "scheme": "فَعُلَ",
+        "note": "le verbe d'état"
+      },
+      {
+        "ar": "كَرِيمٌ",
+        "fr": "généreux, noble",
+        "scheme": "فَعِيلٌ",
+        "note": "l'adjectif de qualité"
+      },
+      {
+        "ar": "كَرَمٌ",
+        "fr": "générosité",
+        "scheme": "فَعَلٌ",
+        "note": "nom de la qualité"
+      },
+      {
+        "ar": "كَرَامَةٌ",
+        "fr": "dignité, honneur",
+        "scheme": "فَعَالَةٌ",
+        "note": "nom de l'état de noblesse"
+      },
+      {
+        "ar": "كِرَامٌ",
+        "fr": "nobles, généreux",
+        "scheme": "فِعَالٌ",
+        "note": "pluriel de كَرِيمٌ"
+      },
+      {
+        "ar": "أَكْرَمَ",
+        "fr": "honorer, traiter avec générosité",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : combler d'égards"
+      },
+      {
+        "ar": "إِكْرَامٌ",
+        "fr": "honneur rendu, générosité",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "تَكْرِيمٌ",
+        "fr": "hommage, distinction",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مُكَرَّمٌ",
+        "fr": "honoré, respecté",
+        "scheme": "مُفَعَّلٌ",
+        "note": "celui qui est honoré"
+      }
+    ]
+  },
+  {
+    "racine": "كمل",
+    "sens": "être complet",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "كَامِلٌ",
+        "fr": "complet, entier",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui est complet"
+      },
+      {
+        "ar": "كَمَالٌ",
+        "fr": "perfection",
+        "scheme": "فَعَالٌ",
+        "note": "nom de l'état de complétude"
+      },
+      {
+        "ar": "أَكْمَلَ",
+        "fr": "achever, compléter",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : mener à terme"
+      },
+      {
+        "ar": "إِكْمَالٌ",
+        "fr": "achèvement",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "كَمَّلَ",
+        "fr": "compléter",
+        "scheme": "فَعَّلَ",
+        "note": "rendre complet"
+      },
+      {
+        "ar": "تَكَامَلَ",
+        "fr": "se compléter, s'intégrer",
+        "scheme": "تَفَاعَلَ",
+        "note": "se compléter les uns les autres"
+      },
+      {
+        "ar": "تَكَامُلٌ",
+        "fr": "complémentarité, intégration",
+        "scheme": "تَفَاعُلٌ",
+        "note": "maṣdar de la forme VI"
+      },
+      {
+        "ar": "مُتَكَامِلٌ",
+        "fr": "intégré, complet",
+        "scheme": "مُتَفَاعِلٌ",
+        "note": "ce qui forme un tout"
+      },
+      {
+        "ar": "اِسْتَكْمَلَ",
+        "fr": "terminer, compléter",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "chercher à rendre complet"
+      }
+    ]
+  },
+  {
+    "racine": "كشف",
+    "sens": "découvrir, dévoiler",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "كَشَفَ",
+        "fr": "dévoiler, découvrir",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "كَشْفٌ",
+        "fr": "découverte, révélation, examen",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "كَاشِفٌ",
+        "fr": "qui dévoile ; détecteur",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui dévoile"
+      },
+      {
+        "ar": "مَكْشُوفٌ",
+        "fr": "découvert, à nu",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est dévoilé"
+      },
+      {
+        "ar": "كَشَّافٌ",
+        "fr": "éclaireur, scout ; projecteur",
+        "scheme": "فَعَّالٌ",
+        "note": "qui découvre souvent"
+      },
+      {
+        "ar": "اِكْتَشَفَ",
+        "fr": "découvrir (quelque chose)",
+        "scheme": "اِفْتَعَلَ",
+        "note": "découvrir pour soi"
+      },
+      {
+        "ar": "اِكْتِشَافٌ",
+        "fr": "découverte",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "اِنْكَشَفَ",
+        "fr": "se révéler, apparaître",
+        "scheme": "اِنْفَعَلَ",
+        "note": "être dévoilé"
+      }
+    ]
+  },
+  {
+    "racine": "كسب",
+    "sens": "gagner, acquérir",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "كَسَبَ",
+        "fr": "gagner, acquérir",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "كَسْبٌ",
+        "fr": "gain, profit",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "كَاسِبٌ",
+        "fr": "gagnant",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui gagne"
+      },
+      {
+        "ar": "مَكْسَبٌ",
+        "fr": "profit, acquis",
+        "scheme": "مَفْعَلٌ",
+        "note": "ce qu'on a gagné"
+      },
+      {
+        "ar": "اِكْتَسَبَ",
+        "fr": "acquérir",
+        "scheme": "اِفْتَعَلَ",
+        "note": "acquérir pour soi"
+      },
+      {
+        "ar": "اِكْتِسَابٌ",
+        "fr": "acquisition",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "مُكْتَسَبٌ",
+        "fr": "acquis",
+        "scheme": "مُفْتَعَلٌ",
+        "note": "ce qui a été acquis"
+      }
+    ]
+  },
+  {
+    "racine": "لعب",
+    "sens": "jouer",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "لَعِبَ",
+        "fr": "jouer",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "لُعْبَةٌ",
+        "fr": "jeu, jouet",
+        "scheme": "فُعْلَةٌ",
+        "note": "ce avec quoi l'on joue"
+      },
+      {
+        "ar": "أَلْعَابٌ",
+        "fr": "jeux",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de لُعْبَةٌ ou لَعِبٌ"
+      },
+      {
+        "ar": "لَاعِبٌ",
+        "fr": "joueur",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui joue"
+      },
+      {
+        "ar": "مَلْعَبٌ",
+        "fr": "terrain de jeu, stade",
+        "scheme": "مَفْعَلٌ",
+        "note": "le lieu où l'on joue"
+      },
+      {
+        "ar": "تَلَاعَبَ",
+        "fr": "se jouer de, manipuler",
+        "scheme": "تَفَاعَلَ",
+        "note": "jouer avec quelqu'un ou quelque chose"
+      }
+    ]
+  },
+  {
+    "racine": "لبس",
+    "sens": "porter (un vêtement)",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "لَبِسَ",
+        "fr": "porter, revêtir",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "لِبَاسٌ",
+        "fr": "vêtement",
+        "scheme": "فِعَالٌ",
+        "note": "ce dont on se couvre"
+      },
+      {
+        "ar": "مَلَابِسُ",
+        "fr": "vêtements",
+        "scheme": "مَفَاعِلُ",
+        "note": "pluriel brisé (sens de « habits »)"
+      },
+      {
+        "ar": "لَابِسٌ",
+        "fr": "vêtu",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui porte"
+      },
+      {
+        "ar": "أَلْبَسَ",
+        "fr": "habiller (quelqu'un)",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : faire porter"
+      },
+      {
+        "ar": "لَبْسٌ",
+        "fr": "confusion, ambiguïté",
+        "scheme": "فَعْلٌ",
+        "note": "ce qui recouvre le sens"
+      },
+      {
+        "ar": "اِلْتَبَسَ",
+        "fr": "être confus, ambigu",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se couvrir, devenir obscur"
+      },
+      {
+        "ar": "اِلْتِبَاسٌ",
+        "fr": "confusion, ambiguïté",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      }
+    ]
+  },
+  {
+    "racine": "لغو",
+    "sens": "langue, parole vaine",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "لُغَةٌ",
+        "fr": "langue",
+        "scheme": "فُعَلَةٌ",
+        "note": "nom de ce qu'on dit"
+      },
+      {
+        "ar": "لُغَاتٌ",
+        "fr": "langues",
+        "scheme": "فُعَلَاتٌ",
+        "note": "pluriel sain de لُغَةٌ"
+      },
+      {
+        "ar": "لُغَوِيٌّ",
+        "fr": "linguistique ; linguiste",
+        "scheme": "فُعَلِيٌّ",
+        "note": "relatif à la langue"
+      },
+      {
+        "ar": "لَغَا",
+        "fr": "dire des futilités",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "لَغْوٌ",
+        "fr": "propos futile",
+        "scheme": "فَعْلٌ",
+        "note": "nom de la parole vaine"
+      },
+      {
+        "ar": "أَلْغَى",
+        "fr": "annuler, abolir",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : rendre vain"
+      },
+      {
+        "ar": "إِلْغَاءٌ",
+        "fr": "annulation",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "مُلْغًى",
+        "fr": "annulé, aboli",
+        "scheme": "مُفْعَلٌ",
+        "note": "ce qui est annulé"
+      }
+    ]
+  },
+  {
+    "racine": "لون",
+    "sens": "couleur",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "لَوْنٌ",
+        "fr": "couleur",
+        "scheme": "فَعْلٌ",
+        "note": "nom de la teinte"
+      },
+      {
+        "ar": "أَلْوَانٌ",
+        "fr": "couleurs",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de لَوْنٌ"
+      },
+      {
+        "ar": "لَوَّنَ",
+        "fr": "colorer",
+        "scheme": "فَعَّلَ",
+        "note": "donner une couleur"
+      },
+      {
+        "ar": "تَلْوِينٌ",
+        "fr": "coloriage",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مُلَوَّنٌ",
+        "fr": "coloré",
+        "scheme": "مُفَعَّلٌ",
+        "note": "ce qui est coloré"
+      },
+      {
+        "ar": "تَلَوَّنَ",
+        "fr": "changer de couleur",
+        "scheme": "تَفَعَّلَ",
+        "note": "se colorer de soi-même"
+      },
+      {
+        "ar": "مُتَلَوِّنٌ",
+        "fr": "multicolore, changeant",
+        "scheme": "مُتَفَعِّلٌ",
+        "note": "celui qui change de couleur"
+      }
+    ]
+  },
+  {
+    "racine": "لحق",
+    "sens": "rattraper, rejoindre",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "لَحِقَ",
+        "fr": "rattraper, suivre",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "لَاحِقٌ",
+        "fr": "suivant, ultérieur",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui suit"
+      },
+      {
+        "ar": "لَاحِقَةٌ",
+        "fr": "suffixe",
+        "scheme": "فَاعِلَةٌ",
+        "note": "ce qui s'ajoute à la fin"
+      },
+      {
+        "ar": "مُلْحَقٌ",
+        "fr": "annexe, supplément",
+        "scheme": "مُفْعَلٌ",
+        "note": "ce qui est rattaché"
+      },
+      {
+        "ar": "أَلْحَقَ",
+        "fr": "rattacher, annexer",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : faire suivre"
+      },
+      {
+        "ar": "اِلْتَحَقَ",
+        "fr": "rejoindre, s'inscrire",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se rattacher à"
+      },
+      {
+        "ar": "اِلْتِحَاقٌ",
+        "fr": "inscription, adhésion",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "مُلَاحَقَةٌ",
+        "fr": "poursuite",
+        "scheme": "مُفَاعَلَةٌ",
+        "note": "maṣdar de la forme III : courir après"
+      }
+    ]
+  },
+  {
+    "racine": "مشي",
+    "sens": "marcher",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "مَشَى",
+        "fr": "marcher",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "مَشْيٌ",
+        "fr": "marche",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "مَاشٍ",
+        "fr": "marcheur, à pied",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui marche"
+      },
+      {
+        "ar": "مُشَاةٌ",
+        "fr": "piétons",
+        "scheme": "فُعَلَةٌ",
+        "note": "pluriel brisé de مَاشٍ"
+      },
+      {
+        "ar": "مَشَّى",
+        "fr": "faire marcher",
+        "scheme": "فَعَّلَ",
+        "note": "faire avancer"
+      },
+      {
+        "ar": "تَمَاشَى",
+        "fr": "marcher ensemble ; s'accorder avec",
+        "scheme": "تَفَاعَلَ",
+        "note": "aller du même pas"
+      }
+    ]
+  },
+  {
+    "racine": "منع",
+    "sens": "empêcher, interdire",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "مَنَعَ",
+        "fr": "empêcher",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "مَنْعٌ",
+        "fr": "interdiction, prévention",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "مَانِعٌ",
+        "fr": "obstacle",
+        "scheme": "فَاعِلٌ",
+        "note": "ce qui empêche"
+      },
+      {
+        "ar": "مَمْنُوعٌ",
+        "fr": "interdit",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est empêché"
+      },
+      {
+        "ar": "مَنِيعٌ",
+        "fr": "inaccessible, imprenable",
+        "scheme": "فَعِيلٌ",
+        "note": "qualité : très protégé"
+      },
+      {
+        "ar": "مَنَاعَةٌ",
+        "fr": "immunité",
+        "scheme": "فَعَالَةٌ",
+        "note": "nom de l'état de ce qui est protégé"
+      },
+      {
+        "ar": "اِمْتَنَعَ",
+        "fr": "s'abstenir, refuser",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se retenir soi-même"
+      },
+      {
+        "ar": "اِمْتِنَاعٌ",
+        "fr": "abstention, refus",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      }
+    ]
+  },
+  {
+    "racine": "مكن",
+    "sens": "pouvoir, être possible",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "أَمْكَنَ",
+        "fr": "être possible",
+        "scheme": "أَفْعَلَ",
+        "note": "rendre possible"
+      },
+      {
+        "ar": "مُمْكِنٌ",
+        "fr": "possible",
+        "scheme": "مُفْعِلٌ",
+        "note": "ce qui est possible"
+      },
+      {
+        "ar": "إِمْكَانٌ",
+        "fr": "possibilité",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "إِمْكَانِيَّةٌ",
+        "fr": "possibilité, potentiel",
+        "scheme": "إِفْعَالِيَّةٌ",
+        "note": "nom abstrait de la possibilité"
+      },
+      {
+        "ar": "مَكَّنَ",
+        "fr": "permettre, donner les moyens",
+        "scheme": "فَعَّلَ",
+        "note": "rendre capable"
+      },
+      {
+        "ar": "تَمْكِينٌ",
+        "fr": "autonomisation, renforcement",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "تَمَكَّنَ",
+        "fr": "parvenir à, maîtriser",
+        "scheme": "تَفَعَّلَ",
+        "note": "devenir capable"
+      },
+      {
+        "ar": "تَمَكُّنٌ",
+        "fr": "maîtrise",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      },
+      {
+        "ar": "مَكَانَةٌ",
+        "fr": "statut, rang",
+        "scheme": "فَعَالَةٌ",
+        "note": "nom de la position solide"
+      },
+      {
+        "ar": "مَكِينٌ",
+        "fr": "solide, ferme",
+        "scheme": "فَعِيلٌ",
+        "note": "qualité : bien établi"
+      }
+    ]
+  },
+  {
+    "racine": "موت",
+    "sens": "mourir",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "مَاتَ",
+        "fr": "mourir",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "مَوْتٌ",
+        "fr": "mort",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "مَيِّتٌ",
+        "fr": "mort, défunt",
+        "scheme": "فَيْعِلٌ",
+        "note": "celui qui est mort"
+      },
+      {
+        "ar": "مَمَاتٌ",
+        "fr": "trépas, mort",
+        "scheme": "مَفْعَلٌ",
+        "note": "le moment de la mort"
+      },
+      {
+        "ar": "مَوْتَى",
+        "fr": "morts",
+        "scheme": "فَعْلَى",
+        "note": "pluriel brisé de مَيِّتٌ"
+      },
+      {
+        "ar": "أَمَاتَ",
+        "fr": "faire mourir",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : donner la mort"
+      },
+      {
+        "ar": "مُمِيتٌ",
+        "fr": "mortel, qui fait mourir",
+        "scheme": "مُفْعِلٌ",
+        "note": "celui qui fait mourir"
+      }
+    ]
+  },
+  {
+    "racine": "مدد",
+    "sens": "étendre, prolonger",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "مَدَّ",
+        "fr": "étendre",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "مَدٌّ",
+        "fr": "extension ; marée haute",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "مَدَدٌ",
+        "fr": "aide, renfort",
+        "scheme": "فَعَلٌ",
+        "note": "ce qui s'ajoute pour soutenir"
+      },
+      {
+        "ar": "مُدَّةٌ",
+        "fr": "durée, période",
+        "scheme": "فُعْلَةٌ",
+        "note": "nom de ce qui s'étend dans le temps"
+      },
+      {
+        "ar": "أَمَدَّ",
+        "fr": "fournir, appuyer",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : apporter du renfort"
+      },
+      {
+        "ar": "إِمْدَادٌ",
+        "fr": "approvisionnement",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "تَمْدِيدٌ",
+        "fr": "prolongation",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مَمْدُودٌ",
+        "fr": "étendu, allongé",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est étendu"
+      },
+      {
+        "ar": "اِمْتَدَّ",
+        "fr": "s'étendre",
+        "scheme": "اِفْتَعَلَ",
+        "note": "s'étirer de soi-même"
+      },
+      {
+        "ar": "اِمْتِدَادٌ",
+        "fr": "extension, étendue",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      }
+    ]
+  },
+  {
+    "racine": "ميز",
+    "sens": "distinguer",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "مَيَّزَ",
+        "fr": "distinguer",
+        "scheme": "فَعَّلَ",
+        "note": "séparer avec précision"
+      },
+      {
+        "ar": "تَمْيِيزٌ",
+        "fr": "distinction, discrimination",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مُمَيَّزٌ",
+        "fr": "distingué, excellent",
+        "scheme": "مُفَعَّلٌ",
+        "note": "ce qui est distingué"
+      },
+      {
+        "ar": "مَيْزَةٌ",
+        "fr": "trait distinctif, avantage",
+        "scheme": "فَعْلَةٌ",
+        "note": "ce qui distingue"
+      },
+      {
+        "ar": "تَمَيَّزَ",
+        "fr": "se distinguer",
+        "scheme": "تَفَعَّلَ",
+        "note": "devenir distinct"
+      },
+      {
+        "ar": "مُتَمَيِّزٌ",
+        "fr": "remarquable",
+        "scheme": "مُتَفَعِّلٌ",
+        "note": "celui qui se distingue"
+      },
+      {
+        "ar": "اِمْتَازَ",
+        "fr": "exceller, se distinguer",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se mettre à part"
+      },
+      {
+        "ar": "اِمْتِيَازٌ",
+        "fr": "privilège ; mention",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      }
+    ]
+  },
+  {
+    "racine": "مول",
+    "sens": "richesse, argent",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "مَالٌ",
+        "fr": "argent, richesse",
+        "scheme": "فَعَلٌ",
+        "note": "nom de ce qu'on possède"
+      },
+      {
+        "ar": "أَمْوَالٌ",
+        "fr": "biens, fonds",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de مَالٌ"
+      },
+      {
+        "ar": "مَوَّلَ",
+        "fr": "financer",
+        "scheme": "فَعَّلَ",
+        "note": "fournir des fonds"
+      },
+      {
+        "ar": "تَمْوِيلٌ",
+        "fr": "financement",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مُمَوِّلٌ",
+        "fr": "bailleur de fonds",
+        "scheme": "مُفَعِّلٌ",
+        "note": "celui qui finance"
+      },
+      {
+        "ar": "مُمَوَّلٌ",
+        "fr": "financé",
+        "scheme": "مُفَعَّلٌ",
+        "note": "ce qui est financé"
+      },
+      {
+        "ar": "تَمَوَّلَ",
+        "fr": "s'enrichir",
+        "scheme": "تَفَعَّلَ",
+        "note": "devenir riche"
+      }
+    ]
+  },
+  {
+    "racine": "وعد",
+    "sens": "promettre",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "وَعَدَ",
+        "fr": "promettre",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "وَعْدٌ",
+        "fr": "promesse",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "وَاعِدٌ",
+        "fr": "prometteur",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui promet"
+      },
+      {
+        "ar": "مَوْعِدٌ",
+        "fr": "rendez-vous, échéance",
+        "scheme": "مَفْعِلٌ",
+        "note": "le moment ou le lieu promis"
+      },
+      {
+        "ar": "مِيعَادٌ",
+        "fr": "rendez-vous, délai",
+        "scheme": "مِفْعَالٌ",
+        "note": "moment convenu"
+      },
+      {
+        "ar": "مَوْعُودٌ",
+        "fr": "promis",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est promis"
+      },
+      {
+        "ar": "وَعِيدٌ",
+        "fr": "menace, avertissement",
+        "scheme": "فَعِيلٌ",
+        "note": "promesse d'un malheur"
+      },
+      {
+        "ar": "تَوَاعَدَ",
+        "fr": "se donner rendez-vous",
+        "scheme": "تَفَاعَلَ",
+        "note": "se promettre mutuellement"
+      }
+    ]
+  },
+  {
+    "racine": "غرب",
+    "sens": "se coucher (soleil), s'éloigner",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "غَرَبَ",
+        "fr": "se coucher (soleil)",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "غُرُوبٌ",
+        "fr": "coucher du soleil",
+        "scheme": "فُعُولٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "غَرْبٌ",
+        "fr": "ouest",
+        "scheme": "فَعْلٌ",
+        "note": "le côté où le soleil se couche"
+      },
+      {
+        "ar": "غَرْبِيٌّ",
+        "fr": "occidental",
+        "scheme": "فَعْلِيٌّ",
+        "note": "relatif à l'ouest"
+      },
+      {
+        "ar": "مَغْرِبٌ",
+        "fr": "couchant, Maghreb",
+        "scheme": "مَفْعِلٌ",
+        "note": "le lieu où le soleil se couche"
+      },
+      {
+        "ar": "غَرِيبٌ",
+        "fr": "étranger ; étrange",
+        "scheme": "فَعِيلٌ",
+        "note": "celui qui est loin de chez lui"
+      },
+      {
+        "ar": "غُرْبَةٌ",
+        "fr": "exil, éloignement",
+        "scheme": "فُعْلَةٌ",
+        "note": "nom de l'état d'étranger"
+      },
+      {
+        "ar": "اِغْتَرَبَ",
+        "fr": "s'expatrier",
+        "scheme": "اِفْتَعَلَ",
+        "note": "s'éloigner de son pays"
+      },
+      {
+        "ar": "اِغْتِرَابٌ",
+        "fr": "expatriation, aliénation",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "مُغْتَرِبٌ",
+        "fr": "expatrié",
+        "scheme": "مُفْتَعِلٌ",
+        "note": "celui qui vit à l'étranger"
+      }
+    ]
+  },
+  {
+    "racine": "غني",
+    "sens": "être riche, se suffire",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "غَنِيَ",
+        "fr": "être riche",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "غِنًى",
+        "fr": "richesse, suffisance",
+        "scheme": "فِعَلٌ",
+        "note": "nom de l'état de celui qui n'a besoin de rien"
+      },
+      {
+        "ar": "غَنِيٌّ",
+        "fr": "riche",
+        "scheme": "فَعِيلٌ",
+        "note": "l'adjectif de qualité"
+      },
+      {
+        "ar": "أَغْنِيَاءُ",
+        "fr": "riches",
+        "scheme": "أَفْعِلَاءُ",
+        "note": "pluriel brisé de غَنِيٌّ"
+      },
+      {
+        "ar": "أَغْنَى",
+        "fr": "enrichir ; être plus riche",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : enrichir"
+      },
+      {
+        "ar": "إِغْنَاءٌ",
+        "fr": "enrichissement",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "اِسْتَغْنَى",
+        "fr": "se passer de",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "se considérer comme n'ayant pas besoin"
+      },
+      {
+        "ar": "اِسْتِغْنَاءٌ",
+        "fr": "renoncement, indépendance",
+        "scheme": "اِسْتِفْعَالٌ",
+        "note": "maṣdar de la forme X"
+      },
+      {
+        "ar": "مُسْتَغْنٍ",
+        "fr": "qui se passe de",
+        "scheme": "مُسْتَفْعِلٌ",
+        "note": "celui qui n'a pas besoin"
+      }
+    ]
+  },
+  {
+    "racine": "غفر",
+    "sens": "pardonner, couvrir",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "غَفَرَ",
+        "fr": "pardonner",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "غُفْرَانٌ",
+        "fr": "pardon",
+        "scheme": "فُعْلَانٌ",
+        "note": "nom du pardon accordé"
+      },
+      {
+        "ar": "مَغْفِرَةٌ",
+        "fr": "pardon, absolution",
+        "scheme": "مَفْعِلَةٌ",
+        "note": "nom de l'acte de pardonner"
+      },
+      {
+        "ar": "غَافِرٌ",
+        "fr": "qui pardonne",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui pardonne"
+      },
+      {
+        "ar": "غَفُورٌ",
+        "fr": "très clément",
+        "scheme": "فَعُولٌ",
+        "note": "qui pardonne beaucoup"
+      },
+      {
+        "ar": "غَفَّارٌ",
+        "fr": "grand pardonneur",
+        "scheme": "فَعَّالٌ",
+        "note": "qui pardonne sans cesse"
+      },
+      {
+        "ar": "مَغْفُورٌ",
+        "fr": "pardonné",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est pardonné"
+      },
+      {
+        "ar": "اِسْتَغْفَرَ",
+        "fr": "demander pardon",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "demander à : demander le pardon"
+      },
+      {
+        "ar": "اِسْتِغْفَارٌ",
+        "fr": "demande de pardon",
+        "scheme": "اِسْتِفْعَالٌ",
+        "note": "maṣdar de la forme X"
+      }
+    ]
+  },
+  {
+    "racine": "غضب",
+    "sens": "se mettre en colère",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "غَضِبَ",
+        "fr": "se fâcher",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "غَضَبٌ",
+        "fr": "colère",
+        "scheme": "فَعَلٌ",
+        "note": "nom de l'état de colère"
+      },
+      {
+        "ar": "غَاضِبٌ",
+        "fr": "en colère",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui est fâché"
+      },
+      {
+        "ar": "غَضْبَانُ",
+        "fr": "fâché, furieux",
+        "scheme": "فَعْلَانُ",
+        "note": "adjectif de l'état"
+      },
+      {
+        "ar": "أَغْضَبَ",
+        "fr": "mettre en colère",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : irriter"
+      },
+      {
+        "ar": "مَغْضُوبٌ",
+        "fr": "objet de colère",
+        "scheme": "مَفْعُولٌ",
+        "note": "celui contre qui l'on est irrité"
+      },
+      {
+        "ar": "غَضُوبٌ",
+        "fr": "colérique",
+        "scheme": "فَعُولٌ",
+        "note": "qui se met souvent en colère"
+      }
+    ]
+  },
+  {
+    "racine": "غلب",
+    "sens": "vaincre, l'emporter",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "غَلَبَ",
+        "fr": "vaincre, dominer",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "غَلَبَةٌ",
+        "fr": "victoire, domination",
+        "scheme": "فَعَلَةٌ",
+        "note": "nom de la victoire"
+      },
+      {
+        "ar": "غَالِبٌ",
+        "fr": "vainqueur ; majoritaire",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui l'emporte"
+      },
+      {
+        "ar": "مَغْلُوبٌ",
+        "fr": "vaincu",
+        "scheme": "مَفْعُولٌ",
+        "note": "celui qui est vaincu"
+      },
+      {
+        "ar": "غَالَبَ",
+        "fr": "lutter contre",
+        "scheme": "فَاعَلَ",
+        "note": "s'opposer pour vaincre"
+      },
+      {
+        "ar": "تَغَلَّبَ",
+        "fr": "surmonter, triompher de",
+        "scheme": "تَفَعَّلَ",
+        "note": "prendre le dessus"
+      },
+      {
+        "ar": "تَغَلُّبٌ",
+        "fr": "domination, dépassement",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      },
+      {
+        "ar": "أَغْلَبُ",
+        "fr": "le plus fréquent, majeur",
+        "scheme": "أَفْعَلُ",
+        "note": "superlatif"
+      },
+      {
+        "ar": "أَغْلَبِيَّةٌ",
+        "fr": "majorité",
+        "scheme": "أَفْعَلِيَّةٌ",
+        "note": "nom abstrait du superlatif"
+      }
+    ]
+  },
+  {
+    "racine": "غسل",
+    "sens": "laver",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "غَسَلَ",
+        "fr": "laver",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "غَسْلٌ",
+        "fr": "lavage",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "غُسْلٌ",
+        "fr": "ablution complète",
+        "scheme": "فُعْلٌ",
+        "note": "nom de la purification du corps entier"
+      },
+      {
+        "ar": "غَسِيلٌ",
+        "fr": "linge lavé",
+        "scheme": "فَعِيلٌ",
+        "note": "ce qui est lavé"
+      },
+      {
+        "ar": "غَاسِلٌ",
+        "fr": "qui lave",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui lave"
+      },
+      {
+        "ar": "غَسَّالَةٌ",
+        "fr": "machine à laver",
+        "scheme": "فَعَّالَةٌ",
+        "note": "l'instrument qui lave"
+      },
+      {
+        "ar": "مَغْسَلٌ",
+        "fr": "lavabo, lavoir",
+        "scheme": "مَفْعَلٌ",
+        "note": "le lieu où l'on lave"
+      },
+      {
+        "ar": "اِغْتَسَلَ",
+        "fr": "se laver, faire le ghusl",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se laver soi-même"
+      },
+      {
+        "ar": "اِغْتِسَالٌ",
+        "fr": "lavage du corps, bain",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      }
+    ]
+  },
+  {
+    "racine": "غيب",
+    "sens": "être absent, caché",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "غَابَ",
+        "fr": "être absent, disparaître",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "غِيَابٌ",
+        "fr": "absence",
+        "scheme": "فِعَالٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "غَائِبٌ",
+        "fr": "absent",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui est absent"
+      },
+      {
+        "ar": "غَيْبٌ",
+        "fr": "l'invisible, l'inconnaissable",
+        "scheme": "فَعْلٌ",
+        "note": "ce qui est caché"
+      },
+      {
+        "ar": "غَيَّبَ",
+        "fr": "faire disparaître, cacher",
+        "scheme": "فَعَّلَ",
+        "note": "rendre absent"
+      },
+      {
+        "ar": "مُغَيَّبٌ",
+        "fr": "caché, absent",
+        "scheme": "مُفَعَّلٌ",
+        "note": "ce qui est rendu invisible"
+      },
+      {
+        "ar": "تَغَيَّبَ",
+        "fr": "s'absenter",
+        "scheme": "تَفَعَّلَ",
+        "note": "se rendre absent"
+      },
+      {
+        "ar": "تَغَيُّبٌ",
+        "fr": "absentéisme",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      },
+      {
+        "ar": "اِغْتَابَ",
+        "fr": "médire de",
+        "scheme": "اِفْتَعَلَ",
+        "note": "parler de quelqu'un en son absence"
+      },
+      {
+        "ar": "غِيبَةٌ",
+        "fr": "médisance",
+        "scheme": "فِعْلَةٌ",
+        "note": "le fait de parler d'un absent"
+      }
+    ]
+  },
+  {
+    "racine": "فرح",
+    "sens": "se réjouir",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "فَرِحَ",
+        "fr": "se réjouir",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "فَرَحٌ",
+        "fr": "joie",
+        "scheme": "فَعَلٌ",
+        "note": "nom de la joie"
+      },
+      {
+        "ar": "فَرِحٌ",
+        "fr": "joyeux",
+        "scheme": "فَعِلٌ",
+        "note": "celui qui se réjouit"
+      },
+      {
+        "ar": "فَرْحَانُ",
+        "fr": "joyeux, ravi",
+        "scheme": "فَعْلَانُ",
+        "note": "adjectif de l'état"
+      },
+      {
+        "ar": "فَرْحَةٌ",
+        "fr": "joie, allégresse",
+        "scheme": "فَعْلَةٌ",
+        "note": "une joie vive"
+      },
+      {
+        "ar": "أَفْرَاحٌ",
+        "fr": "réjouissances, mariages",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de فَرَحٌ"
+      },
+      {
+        "ar": "أَفْرَحَ",
+        "fr": "réjouir",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : rendre joyeux"
+      },
+      {
+        "ar": "مُفْرِحٌ",
+        "fr": "réjouissant",
+        "scheme": "مُفْعِلٌ",
+        "note": "ce qui réjouit"
+      }
+    ]
+  },
+  {
+    "racine": "فسر",
+    "sens": "expliquer",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "فَسَّرَ",
+        "fr": "expliquer, interpréter",
+        "scheme": "فَعَّلَ",
+        "note": "dévoiler le sens"
+      },
+      {
+        "ar": "تَفْسِيرٌ",
+        "fr": "explication, exégèse",
+        "scheme": "تَفْعِيلٌ",
+        "note": "maṣdar de la forme II"
+      },
+      {
+        "ar": "مُفَسِّرٌ",
+        "fr": "exégète, commentateur",
+        "scheme": "مُفَعِّلٌ",
+        "note": "celui qui explique"
+      },
+      {
+        "ar": "مُفَسَّرٌ",
+        "fr": "expliqué",
+        "scheme": "مُفَعَّلٌ",
+        "note": "ce qui est expliqué"
+      },
+      {
+        "ar": "تَفْسِيرِيٌّ",
+        "fr": "explicatif",
+        "scheme": "تَفْعِيلِيٌّ",
+        "note": "relatif à l'explication"
+      },
+      {
+        "ar": "اِسْتَفْسَرَ",
+        "fr": "demander des explications",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "demander à : s'enquérir"
+      },
+      {
+        "ar": "اِسْتِفْسَارٌ",
+        "fr": "demande d'explication",
+        "scheme": "اِسْتِفْعَالٌ",
+        "note": "maṣdar de la forme X"
+      }
+    ]
+  },
+  {
+    "racine": "فقد",
+    "sens": "perdre",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "فَقَدَ",
+        "fr": "perdre",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "فَقْدٌ",
+        "fr": "perte",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "فُقْدَانٌ",
+        "fr": "perte, disparition",
+        "scheme": "فُعْلَانٌ",
+        "note": "nom de la perte"
+      },
+      {
+        "ar": "فَاقِدٌ",
+        "fr": "qui a perdu",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui perd"
+      },
+      {
+        "ar": "مَفْقُودٌ",
+        "fr": "perdu, disparu",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est perdu"
+      },
+      {
+        "ar": "فَقِيدٌ",
+        "fr": "défunt regretté",
+        "scheme": "فَعِيلٌ",
+        "note": "celui qu'on a perdu"
+      },
+      {
+        "ar": "أَفْقَدَ",
+        "fr": "faire perdre",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : priver de"
+      },
+      {
+        "ar": "اِفْتَقَدَ",
+        "fr": "regretter l'absence de",
+        "scheme": "اِفْتَعَلَ",
+        "note": "chercher ce qu'on a perdu"
+      },
+      {
+        "ar": "تَفَقَّدَ",
+        "fr": "s'enquérir de, inspecter",
+        "scheme": "تَفَعَّلَ",
+        "note": "chercher à savoir si rien ne manque"
+      },
+      {
+        "ar": "تَفَقُّدٌ",
+        "fr": "inspection, visite d'inspection",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      }
+    ]
+  },
+  {
+    "racine": "فقه",
+    "sens": "comprendre en profondeur, droit musulman",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "فَقِهَ",
+        "fr": "comprendre, saisir",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "فِقْهٌ",
+        "fr": "jurisprudence, compréhension",
+        "scheme": "فِعْلٌ",
+        "note": "nom de la science du droit"
+      },
+      {
+        "ar": "فَقِيهٌ",
+        "fr": "juriste, jurisconsulte",
+        "scheme": "فَعِيلٌ",
+        "note": "celui qui connaît le fiqh"
+      },
+      {
+        "ar": "فُقَهَاءُ",
+        "fr": "juristes",
+        "scheme": "فُعَلَاءُ",
+        "note": "pluriel brisé de فَقِيهٌ"
+      },
+      {
+        "ar": "فِقْهِيٌّ",
+        "fr": "juridique",
+        "scheme": "فِعْلِيٌّ",
+        "note": "relatif au fiqh"
+      },
+      {
+        "ar": "تَفَقَّهَ",
+        "fr": "étudier le fiqh",
+        "scheme": "تَفَعَّلَ",
+        "note": "s'appliquer à comprendre"
+      },
+      {
+        "ar": "فَقَّهَ",
+        "fr": "enseigner la compréhension",
+        "scheme": "فَعَّلَ",
+        "note": "faire comprendre"
+      }
+    ]
+  },
+  {
+    "racine": "فقر",
+    "sens": "être pauvre",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "فَقُرَ",
+        "fr": "être pauvre",
+        "scheme": "فَعُلَ",
+        "note": "le verbe d'état"
+      },
+      {
+        "ar": "فَقْرٌ",
+        "fr": "pauvreté",
+        "scheme": "فَعْلٌ",
+        "note": "nom de l'état de pauvreté"
+      },
+      {
+        "ar": "فَقِيرٌ",
+        "fr": "pauvre",
+        "scheme": "فَعِيلٌ",
+        "note": "l'adjectif de qualité"
+      },
+      {
+        "ar": "فُقَرَاءُ",
+        "fr": "pauvres",
+        "scheme": "فُعَلَاءُ",
+        "note": "pluriel brisé de فَقِيرٌ"
+      },
+      {
+        "ar": "أَفْقَرُ",
+        "fr": "plus pauvre",
+        "scheme": "أَفْعَلُ",
+        "note": "comparatif et superlatif"
+      },
+      {
+        "ar": "أَفْقَرَ",
+        "fr": "appauvrir",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : rendre pauvre"
+      },
+      {
+        "ar": "إِفْقَارٌ",
+        "fr": "appauvrissement",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "اِفْتَقَرَ",
+        "fr": "avoir besoin de",
+        "scheme": "اِفْتَعَلَ",
+        "note": "se trouver démuni"
+      },
+      {
+        "ar": "اِفْتِقَارٌ",
+        "fr": "besoin, manque",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "مُفْتَقِرٌ",
+        "fr": "qui a besoin de",
+        "scheme": "مُفْتَعِلٌ",
+        "note": "celui qui manque de"
+      }
+    ]
+  },
+  {
+    "racine": "فرض",
+    "sens": "imposer, rendre obligatoire",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "فَرَضَ",
+        "fr": "imposer",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "فَرْضٌ",
+        "fr": "obligation ; hypothèse",
+        "scheme": "فَعْلٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "فَرِيضَةٌ",
+        "fr": "obligation religieuse",
+        "scheme": "فَعِيلَةٌ",
+        "note": "ce qui est imposé"
+      },
+      {
+        "ar": "فُرُوضٌ",
+        "fr": "obligations ; devoirs",
+        "scheme": "فُعُولٌ",
+        "note": "pluriel brisé de فَرْضٌ"
+      },
+      {
+        "ar": "فَرَائِضُ",
+        "fr": "obligations rituelles",
+        "scheme": "فَعَائِلُ",
+        "note": "pluriel brisé de فَرِيضَةٌ"
+      },
+      {
+        "ar": "مَفْرُوضٌ",
+        "fr": "imposé, obligatoire",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce qui est imposé"
+      },
+      {
+        "ar": "اِفْتَرَضَ",
+        "fr": "supposer",
+        "scheme": "اِفْتَعَلَ",
+        "note": "poser comme hypothèse"
+      },
+      {
+        "ar": "اِفْتِرَاضٌ",
+        "fr": "hypothèse",
+        "scheme": "اِفْتِعَالٌ",
+        "note": "maṣdar de la forme VIII"
+      },
+      {
+        "ar": "مُفْتَرَضٌ",
+        "fr": "supposé, présumé",
+        "scheme": "مُفْتَعَلٌ",
+        "note": "ce qui est supposé"
+      }
+    ]
+  },
+  {
+    "racine": "فنن",
+    "sens": "art, sorte",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "فَنٌّ",
+        "fr": "art, technique",
+        "scheme": "فَعْلٌ",
+        "note": "nom d'un domaine"
+      },
+      {
+        "ar": "فُنُونٌ",
+        "fr": "arts",
+        "scheme": "فُعُولٌ",
+        "note": "pluriel brisé de فَنٌّ"
+      },
+      {
+        "ar": "فَنِّيٌّ",
+        "fr": "artistique, technique",
+        "scheme": "فَعْلِيٌّ",
+        "note": "relatif à l'art"
+      },
+      {
+        "ar": "فَنَّانٌ",
+        "fr": "artiste",
+        "scheme": "فَعَّالٌ",
+        "note": "celui qui pratique un art"
+      },
+      {
+        "ar": "تَفَنَّنَ",
+        "fr": "exceller, faire preuve d'art",
+        "scheme": "تَفَعَّلَ",
+        "note": "s'adonner à l'art"
+      }
+    ]
+  },
+  {
+    "racine": "فرد",
+    "sens": "être seul, unique",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "فَرْدٌ",
+        "fr": "individu",
+        "scheme": "فَعْلٌ",
+        "note": "nom de l'un seul"
+      },
+      {
+        "ar": "أَفْرَادٌ",
+        "fr": "individus, membres",
+        "scheme": "أَفْعَالٌ",
+        "note": "pluriel brisé de فَرْدٌ"
+      },
+      {
+        "ar": "فَرْدِيٌّ",
+        "fr": "individuel",
+        "scheme": "فَعْلِيٌّ",
+        "note": "relatif à l'individu"
+      },
+      {
+        "ar": "فَرِيدٌ",
+        "fr": "unique, singulier",
+        "scheme": "فَعِيلٌ",
+        "note": "qualité : sans pareil"
+      },
+      {
+        "ar": "مُفْرَدٌ",
+        "fr": "singulier ; mot isolé",
+        "scheme": "مُفْعَلٌ",
+        "note": "ce qui est pris seul"
+      },
+      {
+        "ar": "مُفْرَدَاتٌ",
+        "fr": "vocabulaire",
+        "scheme": "مُفْعَلَاتٌ",
+        "note": "pluriel sain de مُفْرَدٌ"
+      },
+      {
+        "ar": "أَفْرَدَ",
+        "fr": "isoler, consacrer",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : mettre à part"
+      },
+      {
+        "ar": "اِنْفَرَدَ",
+        "fr": "être seul, se distinguer",
+        "scheme": "اِنْفَعَلَ",
+        "note": "être mis à part"
+      },
+      {
+        "ar": "مُنْفَرِدٌ",
+        "fr": "seul, isolé",
+        "scheme": "مُنْفَعِلٌ",
+        "note": "celui qui est à part"
+      },
+      {
+        "ar": "تَفَرَّدَ",
+        "fr": "se singulariser",
+        "scheme": "تَفَعَّلَ",
+        "note": "devenir unique"
+      }
+    ]
+  },
+  {
+    "racine": "فتي",
+    "sens": "jeunesse, avis juridique",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "فَتًى",
+        "fr": "jeune homme",
+        "scheme": "فَعَلٌ",
+        "note": "nom de celui qui est jeune"
+      },
+      {
+        "ar": "فِتْيَانٌ",
+        "fr": "jeunes gens",
+        "scheme": "فِعْلَانٌ",
+        "note": "pluriel brisé de فَتًى"
+      },
+      {
+        "ar": "فَتَاةٌ",
+        "fr": "jeune fille",
+        "scheme": "فَعَلَةٌ",
+        "note": "féminin de فَتًى"
+      },
+      {
+        "ar": "فَتَيَاتٌ",
+        "fr": "jeunes filles",
+        "scheme": "فَعَلَاتٌ",
+        "note": "pluriel sain de فَتَاةٌ"
+      },
+      {
+        "ar": "فُتُوَّةٌ",
+        "fr": "jeunesse, vaillance",
+        "scheme": "فُعُولَةٌ",
+        "note": "nom de la qualité du jeune"
+      },
+      {
+        "ar": "أَفْتَى",
+        "fr": "donner un avis juridique",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : éclairer sur le droit"
+      },
+      {
+        "ar": "فَتْوَى",
+        "fr": "fatwa, avis juridique",
+        "scheme": "فَعْلَى",
+        "note": "nom de l'avis rendu"
+      },
+      {
+        "ar": "فَتَاوَى",
+        "fr": "fatwas",
+        "scheme": "فَعَالَى",
+        "note": "pluriel brisé de فَتْوَى"
+      },
+      {
+        "ar": "مُفْتٍ",
+        "fr": "mufti",
+        "scheme": "مُفْعِلٌ",
+        "note": "celui qui rend des fatwas"
+      },
+      {
+        "ar": "اِسْتَفْتَى",
+        "fr": "demander un avis juridique",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "demander à : consulter"
+      }
+    ]
+  },
+  {
+    "racine": "فصح",
+    "sens": "être éloquent, clair",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "فَصُحَ",
+        "fr": "être éloquent",
+        "scheme": "فَعُلَ",
+        "note": "le verbe d'état"
+      },
+      {
+        "ar": "فَصِيحٌ",
+        "fr": "éloquent, clair",
+        "scheme": "فَعِيلٌ",
+        "note": "l'adjectif de qualité"
+      },
+      {
+        "ar": "فَصَاحَةٌ",
+        "fr": "éloquence",
+        "scheme": "فَعَالَةٌ",
+        "note": "nom de la clarté de langage"
+      },
+      {
+        "ar": "فُصَحَاءُ",
+        "fr": "orateurs éloquents",
+        "scheme": "فُعَلَاءُ",
+        "note": "pluriel brisé de فَصِيحٌ"
+      },
+      {
+        "ar": "أَفْصَحُ",
+        "fr": "plus éloquent",
+        "scheme": "أَفْعَلُ",
+        "note": "comparatif et superlatif"
+      },
+      {
+        "ar": "أَفْصَحَ",
+        "fr": "s'exprimer clairement",
+        "scheme": "أَفْعَلَ",
+        "note": "rendre clair, exprimer"
+      },
+      {
+        "ar": "إِفْصَاحٌ",
+        "fr": "expression claire, divulgation",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "فُصْحَى",
+        "fr": "arabe littéral (le plus clair)",
+        "scheme": "فُعْلَى",
+        "note": "féminin du superlatif"
+      }
+    ]
+  },
+  {
+    "racine": "فطر",
+    "sens": "créer, rompre le jeûne",
+    "importance": 2,
+    "mots": [
+      {
+        "ar": "فَطَرَ",
+        "fr": "créer ; rompre le jeûne",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "فِطْرَةٌ",
+        "fr": "nature innée",
+        "scheme": "فِعْلَةٌ",
+        "note": "nom de la création première"
+      },
+      {
+        "ar": "فَاطِرٌ",
+        "fr": "créateur",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui crée"
+      },
+      {
+        "ar": "فِطْرٌ",
+        "fr": "rupture du jeûne",
+        "scheme": "فِعْلٌ",
+        "note": "nom de la fin du jeûne"
+      },
+      {
+        "ar": "أَفْطَرَ",
+        "fr": "rompre le jeûne",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : entrer dans l'état de non-jeûne"
+      },
+      {
+        "ar": "إِفْطَارٌ",
+        "fr": "repas de rupture du jeûne",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "فُطُورٌ",
+        "fr": "petit-déjeuner",
+        "scheme": "فُعُولٌ",
+        "note": "le repas qui rompt le jeûne de la nuit"
+      }
+    ]
+  },
+  {
+    "racine": "يقظ",
+    "sens": "être éveillé",
+    "importance": 3,
+    "mots": [
+      {
+        "ar": "يَقِظَ",
+        "fr": "être éveillé",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "يَقَظَةٌ",
+        "fr": "éveil, vigilance",
+        "scheme": "فَعَلَةٌ",
+        "note": "nom de l'état d'éveil"
+      },
+      {
+        "ar": "يَقِظٌ",
+        "fr": "vigilant",
+        "scheme": "فَعِلٌ",
+        "note": "qualité : celui qui est attentif"
+      },
+      {
+        "ar": "يَقْظَانُ",
+        "fr": "éveillé",
+        "scheme": "فَعْلَانُ",
+        "note": "adjectif de l'état"
+      },
+      {
+        "ar": "أَيْقَظَ",
+        "fr": "réveiller",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : faire s'éveiller"
+      },
+      {
+        "ar": "إِيقَاظٌ",
+        "fr": "réveil",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "اِسْتَيْقَظَ",
+        "fr": "se réveiller",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "devenir éveillé"
+      },
+      {
+        "ar": "اِسْتِيقَاظٌ",
+        "fr": "réveil",
+        "scheme": "اِسْتِفْعَالٌ",
+        "note": "maṣdar de la forme X"
+      },
+      {
+        "ar": "مُسْتَيْقِظٌ",
+        "fr": "réveillé",
+        "scheme": "مُسْتَفْعِلٌ",
+        "note": "celui qui s'est réveillé"
+      },
+      {
+        "ar": "تَيَقَّظَ",
+        "fr": "être vigilant",
+        "scheme": "تَفَعَّلَ",
+        "note": "se tenir en éveil"
+      }
+    ]
+  },
+  {
+    "racine": "يقن",
+    "sens": "être certain",
+    "importance": 3,
+    "mots": [
+      {
+        "ar": "يَقِينٌ",
+        "fr": "certitude",
+        "scheme": "فَعِيلٌ",
+        "note": "nom de la conviction ferme"
+      },
+      {
+        "ar": "يَقِينِيٌّ",
+        "fr": "certain",
+        "scheme": "فَعِيلِيٌّ",
+        "note": "relatif à la certitude"
+      },
+      {
+        "ar": "أَيْقَنَ",
+        "fr": "être certain, croire fermement",
+        "scheme": "أَفْعَلَ",
+        "note": "acquérir la certitude"
+      },
+      {
+        "ar": "إِيقَانٌ",
+        "fr": "conviction",
+        "scheme": "إِفْعَالٌ",
+        "note": "maṣdar de la forme IV"
+      },
+      {
+        "ar": "مُوقِنٌ",
+        "fr": "convaincu",
+        "scheme": "مُفْعِلٌ",
+        "note": "celui qui a la certitude"
+      },
+      {
+        "ar": "تَيَقَّنَ",
+        "fr": "s'assurer, être sûr",
+        "scheme": "تَفَعَّلَ",
+        "note": "parvenir à la certitude"
+      },
+      {
+        "ar": "تَيَقُّنٌ",
+        "fr": "vérification, certitude",
+        "scheme": "تَفَعُّلٌ",
+        "note": "maṣdar de la forme V"
+      },
+      {
+        "ar": "مُتَيَقِّنٌ",
+        "fr": "sûr, certain",
+        "scheme": "مُتَفَعِّلٌ",
+        "note": "celui qui s'est assuré"
+      }
+    ]
+  },
+  {
+    "racine": "يئس",
+    "sens": "désespérer",
+    "importance": 3,
+    "mots": [
+      {
+        "ar": "يَئِسَ",
+        "fr": "désespérer",
+        "scheme": "فَعِلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "يَأْسٌ",
+        "fr": "désespoir",
+        "scheme": "فَعْلٌ",
+        "note": "nom de l'état de celui qui désespère"
+      },
+      {
+        "ar": "يَائِسٌ",
+        "fr": "désespéré",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui désespère"
+      },
+      {
+        "ar": "مَيْئُوسٌ",
+        "fr": "sans espoir",
+        "scheme": "مَفْعُولٌ",
+        "note": "ce dont on désespère"
+      },
+      {
+        "ar": "أَيْأَسَ",
+        "fr": "désespérer quelqu'un",
+        "scheme": "أَفْعَلَ",
+        "note": "faire faire : décourager"
+      },
+      {
+        "ar": "اِسْتَيْأَسَ",
+        "fr": "perdre tout espoir",
+        "scheme": "اِسْتَفْعَلَ",
+        "note": "s'enfoncer dans le désespoir"
+      }
+    ]
+  },
+  {
+    "racine": "غدو",
+    "sens": "matin",
+    "importance": 3,
+    "mots": [
+      {
+        "ar": "غَدَا",
+        "fr": "aller le matin ; devenir",
+        "scheme": "فَعَلَ",
+        "note": "le verbe de base"
+      },
+      {
+        "ar": "غَدٌ",
+        "fr": "demain",
+        "scheme": "فَعْلٌ",
+        "note": "nom du jour qui vient"
+      },
+      {
+        "ar": "غُدْوَةٌ",
+        "fr": "matin",
+        "scheme": "فُعْلَةٌ",
+        "note": "nom du début de journée"
+      },
+      {
+        "ar": "غَدَاةٌ",
+        "fr": "matinée",
+        "scheme": "فَعَلَةٌ",
+        "note": "nom de la matinée"
+      },
+      {
+        "ar": "غَدَاءٌ",
+        "fr": "déjeuner",
+        "scheme": "فَعَالٌ",
+        "note": "le repas de la matinée"
+      },
+      {
+        "ar": "غُدُوٌّ",
+        "fr": "départ matinal",
+        "scheme": "فُعُولٌ",
+        "note": "maṣdar du verbe"
+      },
+      {
+        "ar": "غَادٍ",
+        "fr": "qui part le matin",
+        "scheme": "فَاعِلٌ",
+        "note": "celui qui part tôt"
+      },
+      {
+        "ar": "تَغَدَّى",
+        "fr": "déjeuner",
+        "scheme": "تَفَعَّلَ",
+        "note": "prendre son repas"
+      }
+    ]
+  }
+]

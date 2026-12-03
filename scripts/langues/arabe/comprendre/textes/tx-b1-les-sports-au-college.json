@@ -1,0 +1,522 @@
+{
+  "id": "tx-b1-les-sports-au-college",
+  "niveau": "B1",
+  "titre": "الرِّيَاضَةُ فِي الْمَدْرَسَةِ الْإِعْدَادِيَّةِ",
+  "titreFr": "Les sports au collège",
+  "phrases": [
+    {
+      "ar": "فِي مَدْرَسَتِنَا الْإِعْدَادِيَّةِ حِصَّتَانِ لِلرِّيَاضَةِ كُلَّ أُسْبُوعٍ.",
+      "fr": "Dans notre collège, il y a deux séances de sport chaque semaine.",
+      "mots": [
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "مَدْرَسَتِنَا",
+          "fr": "notre école",
+          "role": "majrour",
+          "racine": "درس",
+          "note": "génitif ; ـنَا = notre"
+        },
+        {
+          "ar": "الْإِعْدَادِيَّةِ",
+          "fr": "préparatoire (collège)",
+          "role": "na3t",
+          "racine": "عدد",
+          "note": "adjectif relatif (ـِيَّةٌ) au génitif"
+        },
+        {
+          "ar": "حِصَّتَانِ",
+          "fr": "deux séances",
+          "role": "mubtada",
+          "racine": "حصص",
+          "note": "duel nominatif (ـَانِ)"
+        },
+        {
+          "ar": "لِلرِّيَاضَةِ",
+          "fr": "de sport",
+          "role": "majrour",
+          "racine": "روض",
+          "note": "لِ + ال → لِلـ ; génitif"
+        },
+        {
+          "ar": "كُلَّ",
+          "fr": "chaque",
+          "role": "zarf",
+          "racine": "كلل",
+          "note": "accusatif de temps"
+        },
+        {
+          "ar": "أُسْبُوعٍ",
+          "fr": "semaine",
+          "role": "moudaf-ilayh",
+          "racine": "سبع",
+          "note": "génitif ; de سَبْعَةٌ (sept jours)"
+        }
+      ],
+      "remarque": "فِي مَدْرَسَتِنَا ... حِصَّتَانِ : le khabar (le lieu) précède le mubtada, ici un duel au nominatif (ـَانِ)."
+    },
+    {
+      "ar": "يَلْعَبُ التَّلَامِيذُ كُرَةَ الْقَدَمِ وَكُرَةَ السَّلَّةِ فِي الْمَلْعَبِ.",
+      "fr": "Les élèves jouent au football et au basket dans le terrain de sport.",
+      "mots": [
+        {
+          "ar": "يَلْعَبُ",
+          "fr": "jouent",
+          "role": "verbe",
+          "racine": "لعب",
+          "note": "inaccompli ; verbe au singulier car le sujet le suit"
+        },
+        {
+          "ar": "التَّلَامِيذُ",
+          "fr": "les élèves",
+          "role": "fa3il",
+          "racine": "تلمذ",
+          "note": "racine de quatre lettres ; sujet, nominatif"
+        },
+        {
+          "ar": "كُرَةَ",
+          "fr": "au ballon de",
+          "role": "maf3oul",
+          "racine": "كور",
+          "note": "accusatif ; premier terme d'annexion"
+        },
+        {
+          "ar": "الْقَدَمِ",
+          "fr": "le pied",
+          "role": "moudaf-ilayh",
+          "racine": "قدم",
+          "note": "génitif ; كُرَةُ الْقَدَمِ = football"
+        },
+        {
+          "ar": "وَكُرَةَ",
+          "fr": "et au ballon de",
+          "role": "maf3oul",
+          "racine": "كور",
+          "note": "coordonné, accusatif"
+        },
+        {
+          "ar": "السَّلَّةِ",
+          "fr": "le panier",
+          "role": "moudaf-ilayh",
+          "racine": "سلل",
+          "note": "génitif ; كُرَةُ السَّلَّةِ = basket"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْمَلْعَبِ",
+          "fr": "le terrain",
+          "role": "majrour",
+          "racine": "لعب",
+          "note": "nom de lieu (مَفْعَلٌ), génitif"
+        }
+      ],
+      "remarque": "كُرَةُ الْقَدَمِ et كُرَةُ السَّلَّةِ sont des annexions : le deuxième terme est au génitif."
+    },
+    {
+      "ar": "وَتُفَضِّلُ الْبَنَاتُ الْجَرْيَ وَالسِّبَاحَةَ فِي الْمَسْبَحِ.",
+      "fr": "Les filles préfèrent la course et la natation à la piscine.",
+      "mots": [
+        {
+          "ar": "وَتُفَضِّلُ",
+          "fr": "et préfèrent",
+          "role": "verbe",
+          "racine": "فضل",
+          "note": "forme II ; féminin car le sujet est féminin"
+        },
+        {
+          "ar": "الْبَنَاتُ",
+          "fr": "les filles",
+          "role": "fa3il",
+          "racine": "بنو",
+          "note": "pluriel de بِنْتٌ, nominatif"
+        },
+        {
+          "ar": "الْجَرْيَ",
+          "fr": "la course",
+          "role": "maf3oul",
+          "racine": "جري",
+          "note": "maṣdar, accusatif"
+        },
+        {
+          "ar": "وَالسِّبَاحَةَ",
+          "fr": "et la natation",
+          "role": "maf3oul",
+          "racine": "سبح",
+          "note": "coordonné, accusatif"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْمَسْبَحِ",
+          "fr": "la piscine",
+          "role": "majrour",
+          "racine": "سبح",
+          "note": "nom de lieu (مَفْعَلٌ), génitif"
+        }
+      ],
+      "remarque": "الْبَنَاتُ est un pluriel de personnes : ici le verbe, placé avant, reste au singulier."
+    },
+    {
+      "ar": "يَقُولُ الْمُعَلِّمُ إِنَّ الرِّيَاضَةَ تُقَوِّي الْجِسْمَ وَتُنَشِّطُ الْعَقْلَ.",
+      "fr": "Le professeur dit que le sport fortifie le corps et stimule l'esprit.",
+      "mots": [
+        {
+          "ar": "يَقُولُ",
+          "fr": "dit",
+          "role": "verbe",
+          "racine": "قول",
+          "note": "inaccompli ; verbe creux"
+        },
+        {
+          "ar": "الْمُعَلِّمُ",
+          "fr": "le professeur",
+          "role": "fa3il",
+          "racine": "علم",
+          "note": "participe actif de la forme II"
+        },
+        {
+          "ar": "إِنَّ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule qui met le sujet à l'accusatif"
+        },
+        {
+          "ar": "الرِّيَاضَةَ",
+          "fr": "le sport",
+          "role": "ism-inna",
+          "racine": "روض",
+          "note": "accusatif"
+        },
+        {
+          "ar": "تُقَوِّي",
+          "fr": "fortifie",
+          "role": "khabar-inna",
+          "racine": "قوي",
+          "note": "forme II ; verbe défectueux"
+        },
+        {
+          "ar": "الْجِسْمَ",
+          "fr": "le corps",
+          "role": "maf3oul",
+          "racine": "جسم",
+          "note": "accusatif"
+        },
+        {
+          "ar": "وَتُنَشِّطُ",
+          "fr": "et stimule",
+          "role": "khabar-inna",
+          "racine": "نشط",
+          "note": "forme II, coordonné"
+        },
+        {
+          "ar": "الْعَقْلَ",
+          "fr": "l'esprit",
+          "role": "maf3oul",
+          "racine": "عقل",
+          "note": "accusatif"
+        }
+      ],
+      "remarque": "إِنَّ الرِّيَاضَةَ : après يَقُولُ, إِنَّ met le sujet à l'accusatif et son prédicat est la phrase verbale."
+    },
+    {
+      "ar": "قَبْلَ كُلِّ حِصَّةٍ نَلْبَسُ ثِيَابًا خَفِيفَةً وَحِذَاءً رِيَاضِيًّا.",
+      "fr": "Avant chaque séance, nous mettons des vêtements légers et des chaussures de sport.",
+      "mots": [
+        {
+          "ar": "قَبْلَ",
+          "fr": "avant",
+          "role": "zarf",
+          "racine": "قبل",
+          "note": "accusatif de temps"
+        },
+        {
+          "ar": "كُلِّ",
+          "fr": "chaque",
+          "role": "moudaf-ilayh",
+          "racine": "كلل",
+          "note": "génitif"
+        },
+        {
+          "ar": "حِصَّةٍ",
+          "fr": "séance",
+          "role": "moudaf-ilayh",
+          "racine": "حصص",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "نَلْبَسُ",
+          "fr": "nous mettons",
+          "role": "verbe",
+          "racine": "لبس",
+          "note": "inaccompli ; ن = nous"
+        },
+        {
+          "ar": "ثِيَابًا",
+          "fr": "des vêtements",
+          "role": "maf3oul",
+          "racine": "ثوب",
+          "note": "accusatif ; pluriel de ثَوْبٌ"
+        },
+        {
+          "ar": "خَفِيفَةً",
+          "fr": "légers",
+          "role": "na3t",
+          "racine": "خفف",
+          "note": "féminin singulier, accusatif"
+        },
+        {
+          "ar": "وَحِذَاءً",
+          "fr": "et des chaussures",
+          "role": "maf3oul",
+          "racine": "حذو",
+          "note": "pas d'alif de plus : le tanwîn se pose sur la hamza"
+        },
+        {
+          "ar": "رِيَاضِيًّا",
+          "fr": "de sport",
+          "role": "na3t",
+          "racine": "روض",
+          "note": "adjectif relatif, accusatif"
+        }
+      ],
+      "remarque": "Un pluriel de choses (ثِيَابًا) reçoit un adjectif au féminin singulier (خَفِيفَةً)."
+    },
+    {
+      "ar": "ثُمَّ نَبْدَأُ بِتَمَارِينِ الْإِحْمَاءِ حَتَّى تَسْخُنَ عَضَلَاتُنَا.",
+      "fr": "Puis nous commençons par des exercices d'échauffement pour que nos muscles chauffent.",
+      "mots": [
+        {
+          "ar": "ثُمَّ",
+          "fr": "puis",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction d'ordre"
+        },
+        {
+          "ar": "نَبْدَأُ",
+          "fr": "nous commençons",
+          "role": "verbe",
+          "racine": "بدأ",
+          "note": "inaccompli"
+        },
+        {
+          "ar": "بِتَمَارِينِ",
+          "fr": "par des exercices de",
+          "role": "majrour",
+          "racine": "مرن",
+          "note": "diptote, mais génitif en kasra car il est premier terme d'annexion"
+        },
+        {
+          "ar": "الْإِحْمَاءِ",
+          "fr": "l'échauffement",
+          "role": "moudaf-ilayh",
+          "racine": "حمو",
+          "note": "maṣdar de la forme IV, génitif"
+        },
+        {
+          "ar": "حَتَّى",
+          "fr": "pour que",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction + subjonctif"
+        },
+        {
+          "ar": "تَسْخُنَ",
+          "fr": "chauffent",
+          "role": "verbe",
+          "racine": "سخن",
+          "note": "subjonctif (ـَ)"
+        },
+        {
+          "ar": "عَضَلَاتُنَا",
+          "fr": "nos muscles",
+          "role": "fa3il",
+          "racine": "عضل",
+          "note": "sujet, nominatif ; pluriel féminin sain"
+        }
+      ],
+      "remarque": "حَتَّى تَسْخُنَ : حَتَّى + subjonctif (fatha) donne « pour que, jusqu'à ce que »."
+    },
+    {
+      "ar": "وَفِي نِهَايَةِ السَّنَةِ تُنَظِّمُ الْمَدْرَسَةُ مُسَابَقَةً بَيْنَ الْأَقْسَامِ.",
+      "fr": "À la fin de l'année, l'école organise un concours entre les classes.",
+      "mots": [
+        {
+          "ar": "وَفِي",
+          "fr": "et à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "نِهَايَةِ",
+          "fr": "la fin de",
+          "role": "majrour",
+          "racine": "نهي",
+          "note": "génitif ; premier terme d'annexion"
+        },
+        {
+          "ar": "السَّنَةِ",
+          "fr": "l'année",
+          "role": "moudaf-ilayh",
+          "racine": "سنو",
+          "note": "génitif"
+        },
+        {
+          "ar": "تُنَظِّمُ",
+          "fr": "organise",
+          "role": "verbe",
+          "racine": "نظم",
+          "note": "forme II"
+        },
+        {
+          "ar": "الْمَدْرَسَةُ",
+          "fr": "l'école",
+          "role": "fa3il",
+          "racine": "درس",
+          "note": "sujet féminin, nominatif"
+        },
+        {
+          "ar": "مُسَابَقَةً",
+          "fr": "un concours",
+          "role": "maf3oul",
+          "racine": "سبق",
+          "note": "accusatif indéfini"
+        },
+        {
+          "ar": "بَيْنَ",
+          "fr": "entre",
+          "role": "zarf",
+          "racine": "بين",
+          "note": "complément de lieu, accusatif"
+        },
+        {
+          "ar": "الْأَقْسَامِ",
+          "fr": "les classes",
+          "role": "moudaf-ilayh",
+          "racine": "قسم",
+          "note": "génitif ; pluriel de قِسْمٌ"
+        }
+      ],
+      "remarque": "نِهَايَةِ السَّنَةِ : annexion ; le premier terme est ici au génitif après فِي."
+    },
+    {
+      "ar": "فَيَفْرَحُ الْفَائِزُونَ وَيَتَعَلَّمُ الْآخَرُونَ رُوحَ الْفَرِيقِ.",
+      "fr": "Les gagnants se réjouissent et les autres apprennent l'esprit d'équipe.",
+      "mots": [
+        {
+          "ar": "فَيَفْرَحُ",
+          "fr": "alors se réjouissent",
+          "role": "verbe",
+          "racine": "فرح",
+          "note": "inaccompli"
+        },
+        {
+          "ar": "الْفَائِزُونَ",
+          "fr": "les gagnants",
+          "role": "fa3il",
+          "racine": "فوز",
+          "note": "participe actif, pluriel masculin sain"
+        },
+        {
+          "ar": "وَيَتَعَلَّمُ",
+          "fr": "et apprennent",
+          "role": "verbe",
+          "racine": "علم",
+          "note": "forme V"
+        },
+        {
+          "ar": "الْآخَرُونَ",
+          "fr": "les autres",
+          "role": "fa3il",
+          "racine": "أخر",
+          "note": "pluriel masculin sain"
+        },
+        {
+          "ar": "رُوحَ",
+          "fr": "l'esprit de",
+          "role": "maf3oul",
+          "racine": "روح",
+          "note": "accusatif ; premier terme d'annexion"
+        },
+        {
+          "ar": "الْفَرِيقِ",
+          "fr": "l'équipe",
+          "role": "moudaf-ilayh",
+          "racine": "فرق",
+          "note": "génitif"
+        }
+      ],
+      "remarque": "الْفَائِزُونَ et الْآخَرُونَ : pluriels masculins sains, nominatif en ـُونَ."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Combien de séances de sport y a-t-il par semaine ?",
+      "o": [
+        "Deux",
+        "Quatre",
+        "Une"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "حِصَّتَانِ est un duel : deux séances."
+    },
+    {
+      "q": "Quel sport les filles préfèrent-elles ?",
+      "o": [
+        "La course et la natation",
+        "Le football et le basket",
+        "La boxe"
+      ],
+      "i": "Regarde la troisième phrase.",
+      "e": "تُفَضِّلُ الْبَنَاتُ الْجَرْيَ وَالسِّبَاحَةَ."
+    },
+    {
+      "q": "Selon le professeur, que fait le sport ?",
+      "o": [
+        "Il fortifie le corps et stimule l'esprit",
+        "Il fatigue les élèves",
+        "Il remplace les cours"
+      ],
+      "i": "Cherche تُقَوِّي et تُنَشِّطُ.",
+      "e": "الرِّيَاضَةُ تُقَوِّي الْجِسْمَ وَتُنَشِّطُ الْعَقْلَ."
+    },
+    {
+      "q": "Pourquoi commence-t-on par l'échauffement ?",
+      "o": [
+        "Pour que les muscles chauffent",
+        "Pour se reposer",
+        "Pour compter les points"
+      ],
+      "i": "Cherche حَتَّى dans la sixième phrase.",
+      "e": "حَتَّى تَسْخُنَ عَضَلَاتُنَا : pour que nos muscles chauffent."
+    },
+    {
+      "q": "Que fait l'école à la fin de l'année ?",
+      "o": [
+        "Un concours entre les classes",
+        "Un voyage en montagne",
+        "Une fête de fin d'études"
+      ],
+      "i": "Relis la septième phrase.",
+      "e": "تُنَظِّمُ الْمَدْرَسَةُ مُسَابَقَةً بَيْنَ الْأَقْسَامِ."
+    }
+  ]
+}

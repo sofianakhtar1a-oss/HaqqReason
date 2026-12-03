@@ -1,0 +1,122 @@
+{
+ "id": "ar-le-pilote-des-moussons",
+ "titre": "رُبَّانُ الْمَوَاسِمِ",
+ "titreFr": "Le pilote des moussons",
+ "auteur": "HaqqReason",
+ "niveau": "B2",
+ "genre": "Aventure",
+ "longue": true,
+ "resume": "Au XVe siècle, à Sohar, Rachid, seize ans et fils d'un charpentier de navires, rêve de prendre la mer. Un vieux pilote lui apprend à lire les étoiles, les vents, les couleurs de l'eau et le vol des oiseaux, puis le boutre met le cap sur Calicut, avec à son bord un passager mystérieux. Mais quand la tempête frappe et que le pilote tombe, qui guidera le navire dans la nuit ?",
+ "questions": [
+  {
+   "q": "مَا مِهْنَةُ أَبِي رَاشِدٍ؟",
+   "o": [
+    "نَجَّارُ سُفُنٍ",
+    "رُبَّانٌ",
+    "تَاجِرُ لُبَانٍ"
+   ],
+   "i": "Relis le début de la première page.",
+   "e": "Souleymane, le père de Rachid, est charpentier de navires : il coud les planches avec des cordes de fibre."
+  },
+  {
+   "q": "عَمَّ سَأَلَ مَنْصُورٌ رَاشِدًا فِي أَوَّلِ لِقَاءٍ؟",
+   "o": [
+    "عَمَّا رَآهُ فِي الْمِينَاءِ",
+    "عَنْ أَسْمَاءِ النُّجُومِ",
+    "عَنْ ثَمَنِ السَّفَرِ"
+   ],
+   "i": "Pense à la rencontre dans la maison de terre.",
+   "e": "Mansour demande à Rachid ce qu'il a vu au port, et lui reproche de n'avoir vu que les choses, sans les signes."
+  },
+  {
+   "q": "أَيُّ أَدَاةٍ أَعْطَاهَا مَنْصُورٌ لِرَاشِدٍ لِيَقِيسَ ارْتِفَاعَ النَّجْمِ؟",
+   "o": [
+    "لَوْحٌ خَشَبِيٌّ فِيهِ حَبْلٌ مَعْقُودٌ",
+    "خَرِيطَةٌ كَبِيرَةٌ",
+    "عَصًا طَوِيلَةٌ"
+   ],
+   "i": "Elle se tient avec les dents.",
+   "e": "C'est le kamal : une petite tablette de bois traversée d'une corde à nœuds, qu'on tient entre les dents."
+  },
+  {
+   "q": "مَا حُمُولَةُ «الْمَيْمُونَةِ» عِنْدَ خُرُوجِهَا مِنْ صُحَارَ؟",
+   "o": [
+    "لُبَانٌ وَتَمْرٌ",
+    "فُلْفُلٌ وَقُمَاشٌ",
+    "خَشَبٌ وَحِبَالٌ"
+   ],
+   "i": "Regarde ce que chargent les ouvriers au chapitre 5.",
+   "e": "Le navire part chargé de sacs d'encens de Dhofar et de paniers de dattes ; le poivre et les étoffes seront achetés au retour."
+  },
+  {
+   "q": "مَاذَا وَجَدَ الْبَحَّارَةُ فِي صُنْدُوقِ يُوسُفَ؟",
+   "o": [
+    "قَوَارِيرَ وَأَعْشَابًا وَأَدَوَاتٍ نُحَاسِيَّةً",
+    "ذَهَبًا وَجَوَاهِرَ",
+    "خَرَائِطَ سِرِّيَّةً"
+   ],
+   "i": "Le coffre est ouvert au moment de la tempête.",
+   "e": "Youssouf est médecin : son coffre contient des flacons, des herbes séchées et des instruments de cuivre, pas un trésor."
+  },
+  {
+   "q": "مَاذَا حَدَثَ لِمَنْصُورٍ أَثْنَاءَ الْعَاصِفَةِ؟",
+   "o": [
+    "ضَرَبَتْهُ الْخَشَبَةُ الَّتِي تَحْمِلُ الْقِلْعَ",
+    "سَقَطَ فِي الْمَاءِ",
+    "لَدَغَتْهُ حَيَّةٌ"
+   ],
+   "i": "Une corde se défait au-dessus de lui.",
+   "e": "La pièce de bois qui porte la voile s'abat sur l'épaule et la tête de Mansour, qui perd connaissance."
+  },
+  {
+   "q": "مَاذَا كَانَ يَنْقُصُ رَاشِدًا لِيَقْرَأَ الطَّرِيقَ فِي أَوَّلِ اللَّيْلِ؟",
+   "o": [
+    "النُّجُومُ، فَقَدْ حَجَبَتْهَا الْغُيُومُ",
+    "الْكَمَالُ، فَقَدْ ضَاعَ فِي الْعَاصِفَةِ",
+    "الْخَرِيطَةُ الَّتِي أَعْطَاهُ إِيَّاهَا يُوسُفُ"
+   ],
+   "i": "Regarde le ciel au début du chapitre 8.",
+   "e": "Le ciel est noir : les nuages cachent toutes les étoiles, et Rachid ne peut donc ni trouver l'étoile polaire ni utiliser son kamal."
+  },
+  {
+   "q": "بِمَاذَا اسْتَعَانَ رَاشِدٌ لِيُحَافِظَ عَلَى الِاتِّجَاهِ قَبْلَ ظُهُورِ النُّجُومِ؟",
+   "o": [
+    "بِاتِّجَاهِ الْمَوْجِ الطَّوِيلِ",
+    "بِصَوْتِ الطُّيُورِ",
+    "بِضَوْءِ الْقَمَرِ"
+   ],
+   "i": "Souviens-toi d'une phrase de Mansour sur la houle.",
+   "e": "Rachid garde la longue houle sous le même angle derrière le navire, car, comme le disait Mansour, la houle ne ment pas."
+  },
+  {
+   "q": "مَا الْعَلَامَاتُ الَّتِي أَعْلَنَتْ لِرَاشِدٍ قُرْبَ الْيَابِسَةِ؟",
+   "o": [
+    "حَيَّاتُ الْبَحْرِ وَالْمَاءُ الْأَخْضَرُ الْعَكِرُ",
+    "رِيحٌ بَارِدَةٌ",
+    "مَطَرٌ غَزِيرٌ"
+   ],
+   "i": "Ces signes apparaissent au lever du soleil.",
+   "e": "L'eau devient verte et trouble, des branches flottent et des serpents de mer nagent près du navire : la terre est proche."
+  },
+  {
+   "q": "عَنْ أَيِّ شَيْءٍ كَانَ يُوسُفُ يَبْحَثُ فِي قَالِيقُوطَ؟",
+   "o": [
+    "عَنْ جَذْرٍ يُهَدِّئُ الْحُمَّى",
+    "عَنْ كَنْزٍ قَدِيمٍ",
+    "عَنْ سَفِينَةٍ جَدِيدَةٍ"
+   ],
+   "i": "Il le dit sur le marché aux épices.",
+   "e": "Youssouf, médecin, cherchait une racine qui apaise la fièvre, dont il avait lu la description dans les livres des médecins."
+  },
+  {
+   "q": "كَيْفَ عَرَّفَ مَنْصُورٌ الرُّبَّانَ الْحَقِيقِيَّ؟",
+   "o": [
+    "هُوَ مَنْ يَخَافُ وَيَقُودُ",
+    "هُوَ مَنْ لَا يَخَافُ أَبَدًا",
+    "هُوَ مَنْ يَمْلِكُ أَكْبَرَ سَفِينَةٍ"
+   ],
+   "i": "Relis ses paroles quand il offre son kamal.",
+   "e": "Pour Mansour, le vrai pilote n'est pas celui qui n'a jamais peur, mais celui qui a peur et qui guide malgré tout."
+  }
+ ]
+}

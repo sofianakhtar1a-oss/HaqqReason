@@ -1,0 +1,1655 @@
+{
+ "debut": 10,
+ "lexique": {
+  "قال": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "المدينة": [
+   "la ville",
+   "مَدِينَةٌ",
+   "n",
+   "ville"
+  ],
+  "الماء": [
+   "l'eau",
+   "مَاءٌ",
+   "n",
+   "eau"
+  ],
+  "وكانت": [
+   "et étaient",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "وكان": [
+   "et était",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "هند": [
+   "Hind (prénom)",
+   "هِنْدٌ",
+   "np"
+  ],
+  "كل": [
+   "chaque",
+   "كُلٌّ",
+   "n",
+   "tout, chaque"
+  ],
+  "وفي": [
+   "et dans",
+   "فِي",
+   "r",
+   "dans"
+  ],
+  "ولا": [
+   "et ne... pas",
+   "لَا",
+   "x"
+  ],
+  "الصباح": [
+   "le matin",
+   "صَبَاحٌ",
+   "n",
+   "matin"
+  ],
+  "الخزانة": [
+   "la pharmacie",
+   "خِزَانَةٌ",
+   "n",
+   "armoire, dépôt"
+  ],
+  "أصابعه": [
+   "ses doigts",
+   "إِصْبَعٌ",
+   "n",
+   "doigt"
+  ],
+  "ولكن": [
+   "mais",
+   "لَكِنْ",
+   "c",
+   "mais"
+  ],
+  "وهو": [
+   "et il",
+   "هُوَ",
+   "p"
+  ],
+  "فقال": [
+   "alors dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "الرازي": [
+   "al-Rāzī",
+   "رَازِيٌّ",
+   "np"
+  ],
+  "ولم": [
+   "et ne... pas",
+   "لَمْ",
+   "x"
+  ],
+  "يوسف": [
+   "Yūsuf (prénom)",
+   "يُوسُفُ",
+   "np"
+  ],
+  "أيام": [
+   "jours",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "واحد": [
+   "seule",
+   "وَاحِدٌ",
+   "a",
+   "un, seul"
+  ],
+  "قارورة": [
+   "une fiole",
+   "قَارُورَةٌ",
+   "n",
+   "fiole"
+  ],
+  "بصوت": [
+   "d'une voix",
+   "صَوْتٌ",
+   "n",
+   "voix"
+  ],
+  "كما": [
+   "comme",
+   "كَمَا",
+   "c"
+  ],
+  "ماء": [
+   "l'eau de",
+   "مَاءٌ",
+   "n",
+   "eau"
+  ],
+  "وأن": [
+   "et que",
+   "أَنَّ",
+   "c",
+   "que"
+  ],
+  "وقال": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "آخر": [
+   "d'autre",
+   "آخَرُ",
+   "a",
+   "autre"
+  ],
+  "نعرفه": [
+   "nous connaissons",
+   "عَرَفَ",
+   "v",
+   "connaître"
+  ],
+  "أسرة": [
+   "famille",
+   "أُسْرَةٌ",
+   "n",
+   "famille"
+  ],
+  "حيث": [
+   "là où",
+   "حَيْثُ",
+   "c",
+   "où"
+  ],
+  "التالي": [
+   "suivant",
+   "تَالٍ",
+   "a",
+   "suivant"
+  ],
+  "الأزقة": [
+   "les ruelles",
+   "زُقَاقٌ",
+   "n",
+   "ruelle"
+  ],
+  "هندا": [
+   "Hind",
+   "هِنْدٌ",
+   "np"
+  ],
+  "يومين": [
+   "deux jours",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "أما": [
+   "quant à",
+   "أَمَّا",
+   "x"
+  ],
+  "فلم": [
+   "alors ne... pas",
+   "لَمْ",
+   "x"
+  ],
+  "الدفتر": [
+   "le cahier",
+   "دَفْتَرٌ",
+   "n",
+   "cahier"
+  ],
+  "المساء": [
+   "le soir",
+   "مَسَاءٌ",
+   "n",
+   "soir"
+  ],
+  "حافة": [
+   "le bord de",
+   "حَافَّةٌ",
+   "n",
+   "bord"
+  ],
+  "البركة": [
+   "le bassin",
+   "بِرْكَةٌ",
+   "n",
+   "bassin"
+  ],
+  "سبع": [
+   "sept",
+   "سَبْعٌ",
+   "n",
+   "sept"
+  ],
+  "وعشرون": [
+   "et vingt",
+   "عِشْرُونَ",
+   "n",
+   "vingt"
+  ],
+  "اليوم": [
+   "le jour",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "يمرض": [
+   "était tombé malade",
+   "مَرِضَ",
+   "v",
+   "tomber malade"
+  ],
+  "كبيرة": [
+   "grande",
+   "كَبِيرٌ",
+   "a",
+   "grand"
+  ],
+  "صغيرة": [
+   "petite",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "وضعت": [
+   "posa",
+   "وَضَعَ",
+   "v",
+   "poser"
+  ],
+  "السبيل": [
+   "la fontaine",
+   "سَبِيلٌ",
+   "n",
+   "fontaine publique"
+  ],
+  "عادا": [
+   "retournèrent",
+   "عَادَ",
+   "v",
+   "revenir"
+  ],
+  "بسؤال": [
+   "avec une question",
+   "سُؤَالٌ",
+   "n",
+   "question"
+  ],
+  "تأخذون": [
+   "tirez-vous",
+   "أَخَذَ",
+   "v",
+   "prendre"
+  ],
+  "ماءكم": [
+   "votre eau",
+   "مَاءٌ",
+   "n",
+   "eau"
+  ],
+  "وبعد": [
+   "et après",
+   "بَعْدَ",
+   "r",
+   "après"
+  ],
+  "عمودان": [
+   "deux colonnes",
+   "عَمُودٌ",
+   "n",
+   "colonne"
+  ],
+  "للأسر": [
+   "pour les familles",
+   "أُسْرَةٌ",
+   "n",
+   "famille"
+  ],
+  "تستقي": [
+   "puisent",
+   "اسْتَقَى",
+   "v",
+   "puiser"
+  ],
+  "وآخر": [
+   "et l'autre",
+   "آخَرُ",
+   "n",
+   "autre"
+  ],
+  "بئر": [
+   "un puits",
+   "بِئْرٌ",
+   "n",
+   "puits"
+  ],
+  "صهريج": [
+   "une citerne",
+   "صِهْرِيجٌ",
+   "n",
+   "citerne"
+  ],
+  "بيتها": [
+   "sa maison",
+   "بَيْتٌ",
+   "n",
+   "maison"
+  ],
+  "وحين": [
+   "et quand",
+   "حِينَ",
+   "c",
+   "quand"
+  ],
+  "جمعت": [
+   "eut additionné",
+   "جَمَعَ",
+   "v",
+   "rassembler, additionner"
+  ],
+  "الأعداد": [
+   "les nombres",
+   "عَدَدٌ",
+   "n",
+   "nombre"
+  ],
+  "ذهلت": [
+   "resta stupéfaite",
+   "ذَهِلَ",
+   "v",
+   "être stupéfait"
+  ],
+  "إحدى": [
+   "une (trente et une)",
+   "إِحْدَى",
+   "n",
+   "une"
+  ],
+  "وثلاثين": [
+   "et trente",
+   "ثَلَاثُونَ",
+   "n",
+   "trente"
+  ],
+  "تشرب": [
+   "buvait",
+   "شَرِبَ",
+   "v",
+   "boire"
+  ],
+  "مرضت": [
+   "étaient tombées malades",
+   "مَرِضَ",
+   "v",
+   "tomber malade"
+  ],
+  "الأسر": [
+   "les familles",
+   "أُسْرَةٌ",
+   "n",
+   "famille"
+  ],
+  "الخمس": [
+   "cinq",
+   "خَمْسٌ",
+   "n",
+   "cinq"
+  ],
+  "والعشرون": [
+   "et vingt",
+   "عِشْرُونَ",
+   "n",
+   "vingt"
+  ],
+  "آبارها": [
+   "ses puits",
+   "بِئْرٌ",
+   "n",
+   "puits"
+  ],
+  "وصهاريجها": [
+   "et ses citernes",
+   "صِهْرِيجٌ",
+   "n",
+   "citerne"
+  ],
+  "تمرض": [
+   "était atteinte",
+   "مَرِضَ",
+   "v",
+   "tomber malade"
+  ],
+  "واحدة": [
+   "une seule",
+   "وَاحِدٌ",
+   "a",
+   "un, seul"
+  ],
+  "أربع": [
+   "quatre",
+   "أَرْبَعٌ",
+   "n",
+   "quatre"
+  ],
+  "أسر": [
+   "familles",
+   "أُسْرَةٌ",
+   "n",
+   "famille"
+  ],
+  "نفسرها": [
+   "nous ne les expliquons",
+   "فَسَّرَ",
+   "v",
+   "expliquer"
+  ],
+  "فنحن": [
+   "alors nous",
+   "نَحْنُ",
+   "p"
+  ],
+  "نخفي": [
+   "cachons",
+   "أَخْفَى",
+   "v",
+   "cacher"
+  ],
+  "الأرقام": [
+   "les chiffres",
+   "رَقْمٌ",
+   "n",
+   "chiffre"
+  ],
+  "تعجبنا": [
+   "nous plaisent",
+   "أَعْجَبَ",
+   "v",
+   "plaire"
+  ],
+  "ومشيا": [
+   "et marchèrent",
+   "مَشَى",
+   "v",
+   "marcher"
+  ],
+  "أخرى": [
+   "une autre",
+   "آخَرُ",
+   "a",
+   "autre"
+  ],
+  "ثلاث": [
+   "trois",
+   "ثَلَاثٌ",
+   "n",
+   "trois"
+  ],
+  "أقاربها": [
+   "ses parents",
+   "قَرِيبٌ",
+   "n",
+   "parent"
+  ],
+  "الغوطة": [
+   "la Ghouta (oasis de Damas)",
+   "الْغُوطَةُ",
+   "np"
+  ],
+  "أسبوع": [
+   "une semaine",
+   "أُسْبُوعٌ",
+   "n",
+   "semaine"
+  ],
+  "الرابعة": [
+   "la quatrième",
+   "رَابِعٌ",
+   "a",
+   "quatrième"
+  ],
+  "فقالت": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "ربة": [
+   "la maîtresse de",
+   "رَبَّةٌ",
+   "n",
+   "maîtresse"
+  ],
+  "البيت": [
+   "la maison",
+   "بَيْتٌ",
+   "n",
+   "maison"
+  ],
+  "ضاحكة": [
+   "en riant",
+   "ضَاحِكٌ",
+   "a",
+   "riant"
+  ],
+  "نشرب": [
+   "nous buvons",
+   "شَرِبَ",
+   "v",
+   "boire"
+  ],
+  "نفد": [
+   "est épuisée",
+   "نَفِدَ",
+   "v",
+   "s'épuiser"
+  ],
+  "الجرة": [
+   "la jarre",
+   "جَرَّةٌ",
+   "n",
+   "jarre"
+  ],
+  "انظري": [
+   "regardez",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "المستثنيات": [
+   "les exceptions",
+   "مُسْتَثْنًى",
+   "n",
+   "exception"
+  ],
+  "تشهد": [
+   "témoignent",
+   "شَهِدَ",
+   "v",
+   "témoigner"
+  ],
+  "تفرحي": [
+   "vous réjouissez",
+   "فَرِحَ",
+   "v",
+   "se réjouir"
+  ],
+  "كثيرا": [
+   "trop",
+   "كَثِيرٌ",
+   "a",
+   "beaucoup"
+  ],
+  "فالأسر": [
+   "car les familles",
+   "أُسْرَةٌ",
+   "n",
+   "famille"
+  ],
+  "سلمت": [
+   "ont été épargnées",
+   "سَلِمَ",
+   "v",
+   "être sain et sauf"
+  ],
+  "لسبب": [
+   "pour une raison",
+   "سَبَبٌ",
+   "n",
+   "cause, raison"
+  ],
+  "جلس": [
+   "s'assit",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "وحكى": [
+   "et raconta",
+   "حَكَى",
+   "v",
+   "raconter"
+  ],
+  "لهند": [
+   "à Hind",
+   "هِنْدٌ",
+   "np"
+  ],
+  "يروى": [
+   "on rapporte",
+   "رَوَى",
+   "v",
+   "rapporter"
+  ],
+  "طلب": [
+   "on demanda",
+   "طَلَبَ",
+   "v",
+   "demander"
+  ],
+  "اختيار": [
+   "le choix de",
+   "اخْتِيَارٌ",
+   "n",
+   "choix"
+  ],
+  "موضع": [
+   "un emplacement",
+   "مَوْضِعٌ",
+   "n",
+   "emplacement"
+  ],
+  "لبيمارستان": [
+   "pour l'hôpital de",
+   "بِيمَارِسْتَانٌ",
+   "n",
+   "hôpital"
+  ],
+  "بغداد": [
+   "Bagdad",
+   "بَغْدَادُ",
+   "np"
+  ],
+  "علق": [
+   "suspendit",
+   "عَلَّقَ",
+   "v",
+   "suspendre"
+  ],
+  "قطعا": [
+   "des morceaux",
+   "قِطْعَةٌ",
+   "n",
+   "morceau"
+  ],
+  "اللحم": [
+   "viande",
+   "لَحْمٌ",
+   "n",
+   "viande"
+  ],
+  "نواح": [
+   "endroits",
+   "نَاحِيَةٌ",
+   "n",
+   "région, endroit"
+  ],
+  "مختلفة": [
+   "divers",
+   "مُخْتَلِفٌ",
+   "a",
+   "différent"
+  ],
+  "بنى": [
+   "bâtit",
+   "بَنَى",
+   "v",
+   "bâtir"
+  ],
+  "تأخر": [
+   "tarda",
+   "تَأَخَّرَ",
+   "v",
+   "tarder"
+  ],
+  "النجوم": [
+   "les astres",
+   "نَجْمٌ",
+   "n",
+   "astre"
+  ],
+  "الكتب": [
+   "les livres",
+   "كِتَابٌ",
+   "n",
+   "livre"
+  ],
+  "سأل": [
+   "interrogea",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "واللحم": [
+   "et la viande",
+   "لَحْمٌ",
+   "n",
+   "viande"
+  ],
+  "يجامل": [
+   "flatte",
+   "جَامَلَ",
+   "v",
+   "flatter"
+  ],
+  "أحدا": [
+   "personne",
+   "أَحَدٌ",
+   "n",
+   "quelqu'un"
+  ],
+  "ونحن": [
+   "et nous",
+   "نَحْنُ",
+   "p"
+  ],
+  "نسأل": [
+   "nous interrogeons",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "نقول": [
+   "nous dirons",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "فاسد": [
+   "gâtée",
+   "فَاسِدٌ",
+   "a",
+   "gâté"
+  ],
+  "لأننا": [
+   "parce que nous",
+   "أَنَّ",
+   "c",
+   "que"
+  ],
+  "نريد": [
+   "voulons",
+   "أَرَادَ",
+   "v",
+   "vouloir"
+  ],
+  "سنتبعه": [
+   "nous le suivrons",
+   "تَبِعَ",
+   "v",
+   "suivre"
+  ],
+  "بنفسه": [
+   "lui-même",
+   "نَفْسٌ",
+   "n",
+   "soi-même"
+  ],
+  "فجر": [
+   "l'aube de",
+   "فَجْرٌ",
+   "n",
+   "aube"
+  ],
+  "وقفا": [
+   "se postèrent",
+   "وَقَفَ",
+   "v",
+   "s'arrêter"
+  ],
+  "ورأيا": [
+   "et virent",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "أنبوب": [
+   "une conduite",
+   "أُنْبُوبٌ",
+   "n",
+   "tuyau, conduite"
+  ],
+  "الفخار": [
+   "terre cuite",
+   "فَخَّارٌ",
+   "n",
+   "terre cuite"
+  ],
+  "مدفون": [
+   "enterrée",
+   "مَدْفُونٌ",
+   "a",
+   "enterré"
+  ],
+  "الأرض": [
+   "la terre",
+   "أَرْضٌ",
+   "n",
+   "terre"
+  ],
+  "يأتي": [
+   "venue",
+   "أَتَى",
+   "v",
+   "venir"
+  ],
+  "جهة": [
+   "côté de",
+   "جِهَةٌ",
+   "n",
+   "côté"
+  ],
+  "النهر": [
+   "la rivière",
+   "نَهْرٌ",
+   "n",
+   "fleuve, rivière"
+  ],
+  "سنمشي": [
+   "nous marcherons",
+   "مَشَى",
+   "v",
+   "marcher"
+  ],
+  "الأنبوب": [
+   "la conduite",
+   "أُنْبُوبٌ",
+   "n",
+   "tuyau, conduite"
+  ],
+  "تدلهما": [
+   "leur indiquaient",
+   "دَلَّ",
+   "v",
+   "indiquer"
+  ],
+  "مساره": [
+   "son tracé",
+   "مَسَارٌ",
+   "n",
+   "tracé"
+  ],
+  "أغطية": [
+   "des dalles",
+   "غِطَاءٌ",
+   "n",
+   "couvercle, dalle"
+  ],
+  "حجرية": [
+   "de pierre",
+   "حَجَرِيٌّ",
+   "a",
+   "de pierre"
+  ],
+  "ترى": [
+   "visibles",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "عشرين": [
+   "vingt",
+   "عِشْرُونَ",
+   "n",
+   "vingt"
+  ],
+  "خطوة": [
+   "pas",
+   "خُطْوَةٌ",
+   "n",
+   "pas"
+  ],
+  "تقريبا": [
+   "environ",
+   "تَقْرِيبٌ",
+   "n",
+   "approximation"
+  ],
+  "مشيا": [
+   "marchèrent",
+   "مَشَى",
+   "v",
+   "marcher"
+  ],
+  "ساعة": [
+   "une heure",
+   "سَاعَةٌ",
+   "n",
+   "heure"
+  ],
+  "والشمس": [
+   "et le soleil",
+   "شَمْسٌ",
+   "n",
+   "soleil"
+  ],
+  "تصعد": [
+   "montant",
+   "صَعِدَ",
+   "v",
+   "monter"
+  ],
+  "اقترب": [
+   "s'approche",
+   "اقْتَرَبَ",
+   "v",
+   "s'approcher"
+  ],
+  "رائحة": [
+   "l'odeur de",
+   "رَائِحَةٌ",
+   "n",
+   "odeur"
+  ],
+  "الدباغة": [
+   "tanneries",
+   "دِبَاغَةٌ",
+   "n",
+   "tannerie"
+  ],
+  "الحادة": [
+   "âcre",
+   "حَادٌّ",
+   "a",
+   "aigu, âcre"
+  ],
+  "وهناك": [
+   "et là",
+   "هُنَاكَ",
+   "d",
+   "là"
+  ],
+  "منعطف": [
+   "un tournant",
+   "مُنْعَطَفٌ",
+   "n",
+   "tournant"
+  ],
+  "يمر": [
+   "passe",
+   "مَرَّ",
+   "v",
+   "passer"
+  ],
+  "بمحاذاة": [
+   "le long de",
+   "مُحَاذَاةٌ",
+   "n",
+   "alignement"
+  ],
+  "حفرة": [
+   "une fosse",
+   "حُفْرَةٌ",
+   "n",
+   "fosse"
+  ],
+  "تلقى": [
+   "sont jetés",
+   "أَلْقَى",
+   "v",
+   "jeter"
+  ],
+  "فضلات": [
+   "les déchets de",
+   "فَضْلَةٌ",
+   "n",
+   "déchet"
+  ],
+  "الدباغين": [
+   "les tanneurs",
+   "دَبَّاغٌ",
+   "n",
+   "tanneur"
+  ],
+  "وغيرهم": [
+   "et d'autres",
+   "غَيْرٌ",
+   "n",
+   "autre"
+  ],
+  "توقف": [
+   "s'arrêta",
+   "تَوَقَّفَ",
+   "v",
+   "s'arrêter"
+  ],
+  "فجأة": [
+   "net",
+   "فَجْأَةً",
+   "d",
+   "soudain"
+  ],
+  "غطاء": [
+   "la dalle de",
+   "غِطَاءٌ",
+   "n",
+   "couvercle, dalle"
+  ],
+  "الحجر": [
+   "pierre",
+   "حَجَرٌ",
+   "n",
+   "pierre"
+  ],
+  "منكسرا": [
+   "brisée",
+   "مُنْكَسِرٌ",
+   "a",
+   "brisé"
+  ],
+  "تحته": [
+   "en dessous",
+   "تَحْتَ",
+   "r",
+   "sous"
+  ],
+  "مشقوقا": [
+   "fendue",
+   "مَشْقُوقٌ",
+   "a",
+   "fendu"
+  ],
+  "شقا": [
+   "d'une fente",
+   "شَقٌّ",
+   "n",
+   "fente"
+  ],
+  "حوله": [
+   "alentour",
+   "حَوْلَ",
+   "r",
+   "autour de"
+  ],
+  "رطبة": [
+   "humide",
+   "رَطْبٌ",
+   "a",
+   "humide"
+  ],
+  "سوداء": [
+   "noire",
+   "أَسْوَدُ",
+   "a",
+   "noir"
+  ],
+  "ومن": [
+   "et de",
+   "مِنْ",
+   "r",
+   "de"
+  ],
+  "الحفرة": [
+   "la fosse",
+   "حُفْرَةٌ",
+   "n",
+   "fosse"
+  ],
+  "يرشح": [
+   "suintait",
+   "رَشَحَ",
+   "v",
+   "suinter"
+  ],
+  "سائل": [
+   "un liquide",
+   "سَائِلٌ",
+   "n",
+   "liquide"
+  ],
+  "كدر": [
+   "trouble",
+   "كَدِرٌ",
+   "a",
+   "trouble"
+  ],
+  "يتسرب": [
+   "s'infiltrait",
+   "تَسَرَّبَ",
+   "v",
+   "s'infiltrer"
+  ],
+  "الشق": [
+   "la fente",
+   "شَقٌّ",
+   "n",
+   "fente"
+  ],
+  "يشرب": [
+   "boit",
+   "شَرِبَ",
+   "v",
+   "boire"
+  ],
+  "يقل": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "رفعا": [
+   "soulevèrent",
+   "رَفَعَ",
+   "v",
+   "lever"
+  ],
+  "حجريا": [
+   "de pierre",
+   "حَجَرِيٌّ",
+   "a",
+   "de pierre"
+  ],
+  "الكسر": [
+   "la cassure",
+   "كَسْرٌ",
+   "n",
+   "cassure"
+  ],
+  "بعشرين": [
+   "de vingt",
+   "عِشْرُونَ",
+   "n",
+   "vingt"
+  ],
+  "وغرفا": [
+   "et y puisèrent",
+   "غَرَفَ",
+   "v",
+   "puiser"
+  ],
+  "مائه": [
+   "son eau",
+   "مَاءٌ",
+   "n",
+   "eau"
+  ],
+  "وسداها": [
+   "et la scellèrent",
+   "سَدَّ",
+   "v",
+   "boucher"
+  ],
+  "بالشمع": [
+   "à la cire",
+   "شَمْعٌ",
+   "n",
+   "cire"
+  ],
+  "طريق": [
+   "le chemin de",
+   "طَرِيقٌ",
+   "n",
+   "chemin"
+  ],
+  "العودة": [
+   "retour",
+   "عَوْدَةٌ",
+   "n",
+   "retour"
+  ],
+  "ملآ": [
+   "emplirent",
+   "مَلَأَ",
+   "v",
+   "remplir"
+  ],
+  "ثانية": [
+   "seconde",
+   "ثَانٍ",
+   "a",
+   "second"
+  ],
+  "القارورتين": [
+   "les deux fioles",
+   "قَارُورَةٌ",
+   "n",
+   "fiole"
+  ],
+  "رف": [
+   "étagère",
+   "رَفٌّ",
+   "n",
+   "étagère"
+  ],
+  "وكتبت": [
+   "et inscrivit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "منهما": [
+   "d'elles deux",
+   "مِنْ",
+   "r",
+   "de"
+  ],
+  "مكانها": [
+   "son lieu",
+   "مَكَانٌ",
+   "n",
+   "lieu"
+  ],
+  "ويومها": [
+   "et son jour",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "ننتظر": [
+   "nous attendons",
+   "انْتَظَرَ",
+   "v",
+   "attendre"
+  ],
+  "نحكم": [
+   "nous jugeons",
+   "حَكَمَ",
+   "v",
+   "juger"
+  ],
+  "الوقت": [
+   "l'heure",
+   "وَقْتٌ",
+   "n",
+   "temps, moment"
+  ],
+  "ثلاثة": [
+   "trois",
+   "ثَلَاثَةٌ",
+   "n",
+   "trois"
+  ],
+  "الأولى": [
+   "la première",
+   "أَوَّلُ",
+   "a",
+   "premier"
+  ],
+  "تزال": [
+   "restait",
+   "زَالَ",
+   "v",
+   "cesser (لَا يَزَالُ : toujours)"
+  ],
+  "صافية": [
+   "limpide",
+   "صَافٍ",
+   "a",
+   "limpide"
+  ],
+  "كالزجاج": [
+   "comme du verre",
+   "زُجَاجٌ",
+   "n",
+   "verre"
+  ],
+  "الثانية": [
+   "la seconde",
+   "ثَانٍ",
+   "a",
+   "second"
+  ],
+  "تعكرت": [
+   "s'était troublée",
+   "تَعَكَّرَ",
+   "v",
+   "se troubler"
+  ],
+  "وترسب": [
+   "et s'était déposé",
+   "تَرَسَّبَ",
+   "v",
+   "se déposer"
+  ],
+  "قاعها": [
+   "son fond",
+   "قَاعٌ",
+   "n",
+   "fond"
+  ],
+  "طمي": [
+   "un dépôt",
+   "طَمْيٌ",
+   "n",
+   "limon, dépôt"
+  ],
+  "داكن": [
+   "sombre",
+   "دَاكِنٌ",
+   "a",
+   "sombre"
+  ],
+  "وخرجت": [
+   "et s'échappa",
+   "خَرَجَ",
+   "v",
+   "sortir"
+  ],
+  "جعلت": [
+   "fit",
+   "جَعَلَ",
+   "v",
+   "faire"
+  ],
+  "تشيح": [
+   "détourner",
+   "أَشَاحَ",
+   "v",
+   "détourner"
+  ],
+  "بوجهها": [
+   "son visage",
+   "وَجْهٌ",
+   "n",
+   "visage"
+  ],
+  "أعرف": [
+   "je sais",
+   "عَرَفَ",
+   "v",
+   "savoir"
+  ],
+  "أدعي": [
+   "je prétends",
+   "ادَّعَى",
+   "v",
+   "prétendre"
+  ],
+  "أنني": [
+   "que je",
+   "أَنَّ",
+   "c",
+   "que"
+  ],
+  "يتغير": [
+   "change",
+   "تَغَيَّرَ",
+   "v",
+   "changer"
+  ],
+  "بذلك": [
+   "par cet",
+   "ذَلِكَ",
+   "t",
+   "cela"
+  ],
+  "المكان": [
+   "endroit",
+   "مَكَانٌ",
+   "n",
+   "lieu"
+  ],
+  "يشربه": [
+   "la boivent",
+   "شَرِبَ",
+   "v",
+   "boire"
+  ]
+ },
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الْعَاشِرُ: مَنْ شَرِبَ وَمَنْ لَمْ يَشْرَبْ",
+   "titreFr": "Chapitre 10 : Ceux qui ont bu, ceux qui n'ont pas bu",
+   "p": [
+    [
+     {
+      "ar": "فِي الصَّبَاحِ التَّالِي عَادَا إِلَى الْأَزِقَّةِ بِسُؤَالٍ وَاحِدٍ: «مِنْ أَيْنَ تَأْخُذُونَ مَاءَكُمْ؟»",
+      "fr": "Le lendemain matin, ils retournèrent dans les ruelles avec une seule question : « D'où tirez-vous votre eau ? »"
+     },
+     {
+      "ar": "وَبَعْدَ يَوْمَيْنِ كَانَ فِي الدَّفْتَرِ عَمُودَانِ: وَاحِدٌ لِلْأُسَرِ الَّتِي تَسْتَقِي مِنَ السَّبِيلِ، وَآخَرُ لِلْأُسَرِ الَّتِي لَهَا بِئْرٌ أَوْ صِهْرِيجٌ فِي بَيْتِهَا.",
+      "fr": "Deux jours plus tard, le cahier comptait deux colonnes : l'une pour les familles qui puisent à la fontaine, l'autre pour celles qui ont un puits ou une citerne dans leur maison.",
+      "g": {
+       "واحد": [
+        "l'une",
+        "وَاحِدٌ",
+        "a",
+        "un, seul"
+       ]
+      }
+     },
+     {
+      "ar": "وَحِينَ جَمَعَتْ هِنْدٌ الْأَعْدَادَ ذَهِلَتْ: مِنْ إِحْدَى وَثَلَاثِينَ أُسْرَةً تَشْرَبُ مِنَ السَّبِيلِ، مَرِضَتْ سَبْعٌ وَعِشْرُونَ.",
+      "fr": "Quand Hind eut additionné les chiffres, elle resta stupéfaite : sur trente et une familles qui buvaient à la fontaine, vingt-sept étaient tombées malades."
+     },
+     {
+      "ar": "أَمَّا الْأُسَرُ الْخَمْسُ وَالْعِشْرُونَ الَّتِي تَشْرَبُ مِنْ آبَارِهَا وَصَهَارِيجِهَا، فَلَمْ تَمْرَضْ وَاحِدَةٌ مِنْهَا.",
+      "fr": "Quant aux vingt-cinq familles qui buvaient l'eau de leurs puits et de leurs citernes, pas une seule n'avait été atteinte."
+     }
+    ],
+    [
+     {
+      "ar": "قَالَ يُوسُفُ وَهُوَ يَعُدُّ عَلَى أَصَابِعِهِ: «بَقِيَتْ أَرْبَعُ أُسَرٍ تَشْرَبُ مِنَ السَّبِيلِ وَلَمْ تَمْرَضْ. إِنْ لَمْ نُفَسِّرْهَا فَنَحْنُ نُخْفِي الْأَرْقَامَ الَّتِي لَا تُعْجِبُنَا».",
+      "fr": "Yūsuf dit en comptant sur ses doigts : « Il reste quatre familles qui boivent à la fontaine et ne sont pas tombées malades. Si nous ne les expliquons pas, nous cachons les chiffres qui ne nous plaisent pas. »",
+      "g": {
+       "يعد": [
+        "en comptant",
+        "عَدَّ",
+        "v",
+        "compter"
+       ],
+       "بقيت": [
+        "il reste",
+        "بَقِيَ",
+        "v",
+        "rester"
+       ]
+      }
+     },
+     {
+      "ar": "وَمَشَيَا إِلَيْهَا وَاحِدَةً بَعْدَ أُخْرَى. ثَلَاثٌ مِنْهَا كَانَتْ عِنْدَ أَقَارِبِهَا فِي الْغُوطَةِ مُنْذُ أُسْبُوعٍ، أَمَّا الرَّابِعَةُ فَقَالَتْ رَبَّةُ الْبَيْتِ ضَاحِكَةً: «نَحْنُ لَا نَشْرَبُ مِنَ السَّبِيلِ إِلَّا إِذَا نَفِدَ مَاءُ الْجَرَّةِ».",
+      "fr": "Ils allèrent les voir l'une après l'autre. Trois d'entre elles étaient chez des parents dans la Ghouta depuis une semaine ; quant à la quatrième, la maîtresse de maison dit en riant : « Nous ne buvons à la fontaine que lorsque la jarre est vide. »"
+     },
+     {
+      "ar": "ابْتَسَمَ يُوسُفُ وَقَالَ: «انْظُرِي، حَتَّى الْمُسْتَثْنَيَاتُ تَشْهَدُ لَنَا. وَلَكِنْ لَا تَفْرَحِي كَثِيرًا؛ فَالْأُسَرُ الْخَمْسُ وَالْعِشْرُونَ قَدْ تَكُونُ سَلِمَتْ لِسَبَبٍ آخَرَ لَا نَعْرِفُهُ».",
+      "fr": "Yūsuf sourit : « Regardez, même les exceptions témoignent pour nous. Mais ne vous réjouissez pas trop ; les vingt-cinq familles ont pu être épargnées pour une autre raison que nous ignorons. »",
+      "g": {
+       "ابتسم": [
+        "sourit",
+        "ابْتَسَمَ",
+        "v",
+        "sourire"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الْحَادِي عَشَرَ: عَلَى طَرِيقِ الْمَاءِ",
+   "titreFr": "Chapitre 11 : Sur la route de l'eau",
+   "p": [
+    [
+     {
+      "ar": "فِي الْمَسَاءِ جَلَسَ يُوسُفُ عَلَى حَافَّةِ الْبِرْكَةِ وَحَكَى لِهِنْدٍ مَا يُرْوَى عَنِ الرَّازِيِّ حِينَ طُلِبَ مِنْهُ اخْتِيَارُ مَوْضِعٍ لِبِيمَارِسْتَانِ بَغْدَادَ: عَلَّقَ قِطَعًا مِنَ اللَّحْمِ فِي نَوَاحٍ مُخْتَلِفَةٍ مِنَ الْمَدِينَةِ، ثُمَّ بَنَى حَيْثُ تَأَخَّرَ فَسَادُ اللَّحْمِ.",
+      "fr": "Le soir, assis au bord du bassin, Yūsuf raconta à Hind ce que l'on rapporte d'al-Rāzī quand on lui demanda de choisir l'emplacement de l'hôpital de Bagdad : il suspendit des morceaux de viande en divers endroits de la ville, puis bâtit là où la viande mit le plus de temps à se gâter.",
+      "g": {
+       "فساد": [
+        "la décomposition de",
+        "فَسَادٌ",
+        "n",
+        "corruption"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ قَالَ: «لَمْ يَسْأَلِ النُّجُومَ وَلَا الْكُتُبَ، بَلْ سَأَلَ اللَّحْمَ. وَاللَّحْمُ لَا يُجَامِلُ أَحَدًا».",
+      "fr": "Puis il dit : « Il n'interrogea ni les astres ni les livres ; il interrogea la viande. Et la viande ne flatte personne. »",
+      "g": {
+       "يسأل": [
+        "interrogea",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ]
+      }
+     },
+     {
+      "ar": "فَقَالَتْ هِنْدٌ: «وَنَحْنُ نَسْأَلُ مَاءَ السَّبِيلِ. لَنْ نَقُولَ إِنَّهُ فَاسِدٌ لِأَنَّنَا نُرِيدُ ذَلِكَ، بَلْ سَنَتْبَعُهُ حَتَّى يَقُولَ هُوَ ذَلِكَ بِنَفْسِهِ».",
+      "fr": "Hind dit : « Et nous, nous interrogerons l'eau de la fontaine. Nous ne dirons pas qu'elle est gâtée parce que nous le voulons ; nous la suivrons jusqu'à ce qu'elle le dise elle-même. »",
+      "g": {
+       "يقول": [
+        "dise",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "إنه": [
+        "qu'elle",
+        "إِنَّ",
+        "c",
+        "que"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "فِي فَجْرِ الْيَوْمِ التَّالِي وَقَفَا عِنْدَ السَّبِيلِ، وَرَأَيَا أَنَّ الْمَاءَ يَنْزِلُ إِلَيْهِ مِنْ أُنْبُوبٍ مِنَ الْفَخَّارِ مَدْفُونٍ تَحْتَ الْأَرْضِ، يَأْتِي مِنْ جِهَةِ النَّهْرِ.",
+      "fr": "À l'aube suivante, ils se postèrent devant la fontaine et virent que l'eau y arrivait par une conduite de terre cuite enterrée, venue du côté de la rivière.",
+      "g": {
+       "ينزل": [
+        "arrivait",
+        "نَزَلَ",
+        "v",
+        "descendre"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ يُوسُفُ: «سَنَمْشِي مَعَ الْأُنْبُوبِ». وَكَانَتْ أَغْطِيَةٌ حَجَرِيَّةٌ صَغِيرَةٌ، تُرَى عَلَى الْأَرْضِ كُلَّ عِشْرِينَ خُطْوَةً تَقْرِيبًا، تَدُلُّهُمَا عَلَى مَسَارِهِ.",
+      "fr": "Yūsuf dit : « Nous suivrons la conduite. » De petites dalles de pierre, visibles au sol tous les vingt pas environ, leur en indiquaient le tracé.",
+      "g": {
+       "وكانت": [
+        "et il y avait",
+        "كَانَ",
+        "v",
+        "être"
+       ]
+      }
+     },
+     {
+      "ar": "مَشَيَا نَحْوَ سَاعَةٍ، وَالشَّمْسُ تَصْعَدُ، حَتَّى اقْتَرَبَ الْأُنْبُوبُ مِنْ حَيٍّ تَفُوحُ مِنْهُ رَائِحَةُ الدِّبَاغَةِ الْحَادَّةُ.",
+      "fr": "Ils marchèrent environ une heure, le soleil montant, jusqu'à ce que la conduite s'approche d'un quartier d'où montait l'odeur âcre des tanneries.",
+      "g": {
+       "تفوح": [
+        "se dégageait",
+        "فَاحَ",
+        "v",
+        "exhaler"
+       ],
+       "حي": [
+        "un quartier",
+        "حَيٌّ",
+        "n",
+        "quartier"
+       ]
+      }
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّانِي عَشَرَ: الشَّقُّ فِي الْأُنْبُوبِ",
+   "titreFr": "Chapitre 12 : La fente dans la conduite",
+   "p": [
+    [
+     {
+      "ar": "وَهُنَاكَ، عِنْدَ مُنْعَطَفٍ يَمُرُّ فِيهِ الْأُنْبُوبُ بِمُحَاذَاةِ حُفْرَةٍ كَبِيرَةٍ تُلْقَى فِيهَا فَضَلَاتُ الدَّبَّاغِينَ وَغَيْرِهِمْ، تَوَقَّفَ يُوسُفُ فَجْأَةً.",
+      "fr": "Et là, à un tournant où la conduite longe une grande fosse dans laquelle les tanneurs et d'autres jettent leurs déchets, Yūsuf s'arrêta net."
+     },
+     {
+      "ar": "كَانَ غِطَاءُ الْحَجَرِ مُنْكَسِرًا، وَكَانَ الْأُنْبُوبُ تَحْتَهُ مَشْقُوقًا شَقًّا طَوِيلًا، وَكَانَتِ الْأَرْضُ حَوْلَهُ رَطْبَةً سَوْدَاءَ، وَمِنَ الْحُفْرَةِ يَرْشَحُ سَائِلٌ كَدِرٌ يَتَسَرَّبُ إِلَى الشَّقِّ كَمَا يَشْرَبُ الثَّوْبُ الْمَاءَ.",
+      "fr": "La dalle était brisée, la conduite fendue sur une longue ligne en dessous, la terre alentour humide et noire, et de la fosse suintait un liquide trouble qui s'infiltrait dans la fente comme un tissu boit l'eau.",
+      "g": {
+       "الثوب": [
+        "le tissu",
+        "ثَوْبٌ",
+        "n",
+        "vêtement, tissu"
+       ],
+       "طويلا": [
+        "longue",
+        "طَوِيلٌ",
+        "a",
+        "long"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "لَمْ يَقُلْ يُوسُفُ شَيْئًا. ثُمَّ رَفَعَا غِطَاءً حَجَرِيًّا قَبْلَ الْكَسْرِ بِعِشْرِينَ خُطْوَةً، وَغَرَفَا قَارُورَةً مِنْ مَائِهِ، وَسَدَّاهَا بِالشَّمْعِ، وَفِي طَرِيقِ الْعَوْدَةِ مَلَآ قَارُورَةً ثَانِيَةً مِنَ السَّبِيلِ.",
+      "fr": "Yūsuf ne dit rien. Puis ils soulevèrent une dalle vingt pas avant la cassure, y puisèrent une fiole d'eau et la scellèrent à la cire ; au retour, ils emplirent une seconde fiole à la fontaine.",
+      "g": {
+       "شيئا": [
+        "rien",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ]
+      }
+     },
+     {
+      "ar": "وَفِي الْخِزَانَةِ وَضَعَتْ هِنْدٌ الْقَارُورَتَيْنِ عَلَى رَفٍّ وَاحِدٍ، وَكَتَبَتْ عَلَى كُلٍّ مِنْهُمَا مَكَانَهَا وَيَوْمَهَا، فَقَالَ يُوسُفُ: «نَنْتَظِرُ، وَلَا نَحْكُمُ قَبْلَ الْوَقْتِ».",
+      "fr": "À la pharmacie, Hind posa les deux fioles sur la même étagère et inscrivit sur chacune son lieu et son jour ; Yūsuf dit : « Nous attendons, et nous ne jugeons pas avant l'heure. »",
+      "g": {
+       "واحد": [
+        "même",
+        "وَاحِدٌ",
+        "a",
+        "un, seul"
+       ]
+      }
+     },
+     {
+      "ar": "وَبَعْدَ ثَلَاثَةِ أَيَّامٍ كَانَتِ الْأُولَى لَا تَزَالُ صَافِيَةً كَالزُّجَاجِ، أَمَّا الثَّانِيَةُ فَقَدْ تَعَكَّرَتْ، وَتَرَسَّبَ فِي قَاعِهَا طَمْيٌ دَاكِنٌ، وَخَرَجَتْ مِنْهَا حِينَ فُتِحَتْ رَائِحَةٌ جَعَلَتْ هِنْدًا تُشِيحُ بِوَجْهِهَا.",
+      "fr": "Trois jours plus tard, la première était encore limpide comme du verre, tandis que la seconde s'était troublée ; un dépôt sombre s'était formé au fond, et quand on l'ouvrit il s'en échappa une odeur qui fit détourner le visage à Hind.",
+      "g": {
+       "فقد": [
+        "en revanche",
+        "قَدْ",
+        "x"
+       ],
+       "فتحت": [
+        "on l'ouvrit",
+        "فُتِحَ",
+        "v",
+        "ouvrir"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ يُوسُفُ بِصَوْتٍ هَادِئٍ: «لَا أَعْرِفُ مَا الَّذِي فِي هَذَا الْمَاءِ، وَلَا أَدَّعِي أَنَّنِي أَعْرِفُ. أَعْرِفُ فَقَطْ أَنَّهُ يَتَغَيَّرُ حِينَ يَمُرُّ بِذَلِكَ الْمَكَانِ، وَأَنَّ مَنْ يَشْرَبُهُ يَمْرَضُ».",
+      "fr": "Yūsuf dit d'un ton posé : « Je ne sais pas ce qu'il y a dans cette eau, et je ne prétends pas le savoir. Je sais seulement qu'elle change quand elle passe par cet endroit, et que ceux qui la boivent tombent malades. »",
+      "g": {
+       "هادئ": [
+        "posé",
+        "هَادِئٌ",
+        "a",
+        "calme"
+       ],
+       "أنه": [
+        "qu'elle",
+        "أَنَّ",
+        "c",
+        "que"
+       ],
+       "من": [
+        "celui qui",
+        "مَنْ",
+        "p",
+        "qui"
+       ]
+      }
+     }
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,675 @@
+{
+  "niveau": "A1",
+  "dictees": [
+    {
+      "n": 1,
+      "titre": "Mon petit frère",
+      "piege": "« الصَّبَاحِ » : le lām de l'article ne s'entend pas devant le ṣād (lettre solaire), mais on l'écrit.",
+      "phrases": [
+        {
+          "ar": "لِي أَخٌ صَغِيرٌ.",
+          "fr": "J'ai un petit frère."
+        },
+        {
+          "ar": "عُمْرُهُ خَمْسُ سَنَوَاتٍ.",
+          "fr": "Il a cinq ans."
+        },
+        {
+          "ar": "شَعْرُهُ أَسْوَدُ وَعَيْنَاهُ كَبِيرَتَانِ.",
+          "fr": "Ses cheveux sont noirs et ses yeux sont grands."
+        },
+        {
+          "ar": "هُوَ يُحِبُّ اللَّعِبَ كَثِيرًا.",
+          "fr": "Il aime beaucoup jouer."
+        },
+        {
+          "ar": "يَلْعَبُ بِالْكُرَةِ فِي الْبَيْتِ.",
+          "fr": "Il joue au ballon dans la maison."
+        },
+        {
+          "ar": "أُمِّي تُحِبُّهُ وَأَنَا أُحِبُّهُ أَيْضًا.",
+          "fr": "Maman l'aime et moi aussi je l'aime."
+        },
+        {
+          "ar": "فِي الصَّبَاحِ يَأْكُلُ الْخُبْزَ وَالتَّمْرَ.",
+          "fr": "Le matin, il mange du pain et des dattes."
+        },
+        {
+          "ar": "ثُمَّ يَشْرَبُ الْحَلِيبَ الدَّافِئَ.",
+          "fr": "Puis il boit le lait tiède."
+        },
+        {
+          "ar": "بَعْدَ ذَلِكَ يَذْهَبُ إِلَى الْحَدِيقَةِ.",
+          "fr": "Après cela, il va au jardin."
+        },
+        {
+          "ar": "أَنَا أَذْهَبُ مَعَهُ فِي الْمَسَاءِ.",
+          "fr": "Moi, j'y vais avec lui le soir."
+        },
+        {
+          "ar": "هُوَ يَرْكُضُ وَأَنَا أَرْكُضُ خَلْفَهُ.",
+          "fr": "Il court et je cours derrière lui."
+        },
+        {
+          "ar": "أَحْيَانًا يَقَعُ عَلَى الْأَرْضِ.",
+          "fr": "Parfois il tombe par terre."
+        },
+        {
+          "ar": "لَكِنَّهُ لَا يَبْكِي.",
+          "fr": "Mais il ne pleure pas."
+        },
+        {
+          "ar": "هُوَ وَلَدٌ شُجَاعٌ وَمَرِحٌ.",
+          "fr": "C'est un garçon courageux et joyeux."
+        },
+        {
+          "ar": "أَخِي هَدِيَّةٌ جَمِيلَةٌ فِي حَيَاتِي.",
+          "fr": "Mon frère est un beau cadeau dans ma vie."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "titre": "Le premier jour d'école",
+      "piege": "« وَحِذَاءً » : la hamza finale suit un alif long, donc le tanwīn fatḥ se pose sans second alif.",
+      "phrases": [
+        {
+          "ar": "هَذَا أَوَّلُ يَوْمٍ فِي الْمَدْرَسَةِ.",
+          "fr": "C'est le premier jour à l'école."
+        },
+        {
+          "ar": "أَلْبَسُ ثَوْبًا جَدِيدًا وَحِذَاءً أَبْيَضَ.",
+          "fr": "Je mets un habit neuf et des chaussures blanches."
+        },
+        {
+          "ar": "أَحْمِلُ حَقِيبَةً صَغِيرَةً عَلَى ظَهْرِي.",
+          "fr": "Je porte un petit cartable sur le dos."
+        },
+        {
+          "ar": "أَبِي يَمْشِي مَعِي إِلَى الْبَابِ.",
+          "fr": "Papa marche avec moi jusqu'à la porte."
+        },
+        {
+          "ar": "هُنَاكَ أَطْفَالٌ كَثِيرُونَ فِي السَّاحَةِ.",
+          "fr": "Il y a beaucoup d'enfants dans la cour."
+        },
+        {
+          "ar": "الْمُعَلِّمَةُ تَبْتَسِمُ لَنَا.",
+          "fr": "La maîtresse nous sourit."
+        },
+        {
+          "ar": "تَقُولُ لَنَا صَبَاحَ الْخَيْرِ.",
+          "fr": "Elle nous dit bonjour."
+        },
+        {
+          "ar": "أَجْلِسُ بِجَانِبِ وَلَدٍ جَدِيدٍ.",
+          "fr": "Je m'assois à côté d'un nouveau garçon."
+        },
+        {
+          "ar": "هُوَ خَجُولٌ وَلَا يَتَكَلَّمُ.",
+          "fr": "Il est timide et ne parle pas."
+        },
+        {
+          "ar": "أَقُولُ لَهُ مَرْحَبًا فَيَضْحَكُ.",
+          "fr": "Je lui dis bonjour et il rit."
+        },
+        {
+          "ar": "نَكْتُبُ أَسْمَاءَنَا عَلَى الْوَرَقَةِ.",
+          "fr": "Nous écrivons nos noms sur la feuille."
+        },
+        {
+          "ar": "بَعْدَ ذَلِكَ نَرْسُمُ بَيْتًا وَشَمْسًا.",
+          "fr": "Ensuite, nous dessinons une maison et un soleil."
+        },
+        {
+          "ar": "عِنْدَ الظُّهْرِ نَأْكُلُ فِي السَّاحَةِ.",
+          "fr": "À midi, nous mangeons dans la cour."
+        },
+        {
+          "ar": "عِنْدَ الْعَصْرِ يَأْتِي أَبِي.",
+          "fr": "Vers la fin de l'après-midi, papa arrive."
+        },
+        {
+          "ar": "أَنَا أُحِبُّ مَدْرَسَتِي الْجَدِيدَةَ.",
+          "fr": "J'aime ma nouvelle école."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "titre": "Une lettre à mon ami",
+      "piege": "« لَكِنَّنِي » : on entend « lākinnanī », mais le premier mot s'écrit sans alif long (لَكِنَّ) et le nūn porte une chadda.",
+      "phrases": [
+        {
+          "ar": "أَهْلًا يَا صَدِيقِي، كَيْفَ حَالُكَ؟",
+          "fr": "Bonjour, mon ami, comment vas-tu ?"
+        },
+        {
+          "ar": "أَنَا بِخَيْرٍ وَأُسْرَتِي بِخَيْرٍ.",
+          "fr": "Je vais bien et ma famille va bien."
+        },
+        {
+          "ar": "أَكْتُبُ لَكَ مِنْ بَيْتِي الْجَدِيدِ.",
+          "fr": "Je t'écris de ma nouvelle maison."
+        },
+        {
+          "ar": "بَيْتِي فِي مَدِينَةٍ كَبِيرَةٍ.",
+          "fr": "Ma maison est dans une grande ville."
+        },
+        {
+          "ar": "فِي الْمَدِينَةِ نَهْرٌ جَمِيلٌ وَوَاسِعٌ.",
+          "fr": "Dans la ville, il y a un beau et large fleuve."
+        },
+        {
+          "ar": "مَدْرَسَتِي قَرِيبَةٌ مِنَ الْبَيْتِ.",
+          "fr": "Mon école est proche de la maison."
+        },
+        {
+          "ar": "فِي الْفَصْلِ أَصْدِقَاءُ جُدُدٌ.",
+          "fr": "Dans la classe, il y a de nouveaux amis."
+        },
+        {
+          "ar": "لَكِنَّنِي لَا أَنْسَاكَ أَبَدًا.",
+          "fr": "Mais je ne t'oublie jamais."
+        },
+        {
+          "ar": "أَتَذَكَّرُ الْحَدِيقَةَ وَالْكُرَةَ.",
+          "fr": "Je me souviens du jardin et du ballon."
+        },
+        {
+          "ar": "هَلْ تَزُورُنِي فِي الصَّيْفِ؟",
+          "fr": "Viendras-tu me voir en été ?"
+        },
+        {
+          "ar": "أُمِّي تَقُولُ أَهْلًا بِكَ.",
+          "fr": "Maman te souhaite la bienvenue."
+        },
+        {
+          "ar": "عِنْدِي غُرْفَةٌ جَمِيلَةٌ لَكَ.",
+          "fr": "J'ai une belle chambre pour toi."
+        },
+        {
+          "ar": "سَلِّمْ عَلَى أُسْرَتِكَ مِنِّي.",
+          "fr": "Salue ta famille de ma part."
+        },
+        {
+          "ar": "اُكْتُبْ لِي رِسَالَةً قَرِيبًا.",
+          "fr": "Écris-moi bientôt une lettre."
+        },
+        {
+          "ar": "مَعَ السَّلَامَةِ يَا صَدِيقِي.",
+          "fr": "Au revoir, mon ami."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "titre": "Mon chat",
+      "piege": "« قِطَّةٌ » : le ṭāʾ est doublé mais écrit une seule fois (chadda), et le mot finit par une tāʾ marbūṭa (ة).",
+      "phrases": [
+        {
+          "ar": "عِنْدَنَا فِي الْبَيْتِ قِطَّةٌ بَيْضَاءُ.",
+          "fr": "Nous avons à la maison une chatte blanche."
+        },
+        {
+          "ar": "هِيَ صَغِيرَةٌ وَنَاعِمَةٌ وَجَمِيلَةٌ.",
+          "fr": "Elle est petite, douce et belle."
+        },
+        {
+          "ar": "عَيْنَاهَا زَرْقَاوَانِ كَالسَّمَاءِ.",
+          "fr": "Ses yeux sont bleus comme le ciel."
+        },
+        {
+          "ar": "تَنَامُ الْقِطَّةُ عَلَى الْكُرْسِيِّ.",
+          "fr": "La chatte dort sur la chaise."
+        },
+        {
+          "ar": "تَلْعَبُ بِالْكُرَةِ الْحَمْرَاءِ.",
+          "fr": "Elle joue avec la balle rouge."
+        },
+        {
+          "ar": "تُحِبُّ الْحَلِيبَ وَالسَّمَكَ كَثِيرًا.",
+          "fr": "Elle aime beaucoup le lait et le poisson."
+        },
+        {
+          "ar": "أُعْطِيهَا الْمَاءَ فِي الصَّبَاحِ.",
+          "fr": "Je lui donne de l'eau le matin."
+        },
+        {
+          "ar": "هِيَ تَنْظُرُ إِلَيَّ بِفَرَحٍ.",
+          "fr": "Elle me regarde avec joie."
+        },
+        {
+          "ar": "أَحْيَانًا تَصْعَدُ إِلَى السَّطْحِ.",
+          "fr": "Parfois elle monte sur le toit."
+        },
+        {
+          "ar": "تَرَى طَائِرًا فِي الشَّجَرَةِ.",
+          "fr": "Elle voit un oiseau dans l'arbre."
+        },
+        {
+          "ar": "لَكِنَّ الطَّائِرَ يَطِيرُ بَعِيدًا.",
+          "fr": "Mais l'oiseau s'envole au loin."
+        },
+        {
+          "ar": "فَتَنْزِلُ الْقِطَّةُ حَزِينَةً.",
+          "fr": "Alors la chatte redescend, triste."
+        },
+        {
+          "ar": "فِي اللَّيْلِ تَنَامُ قُرْبَ سَرِيرِي.",
+          "fr": "La nuit, elle dort près de mon lit."
+        },
+        {
+          "ar": "أَسْمَعُ صَوْتَهَا الْهَادِئَ قُرْبِي.",
+          "fr": "J'entends sa voix tranquille près de moi."
+        },
+        {
+          "ar": "أَنَا أُحِبُّ قِطَّتِي كَثِيرًا.",
+          "fr": "J'aime beaucoup ma chatte."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "titre": "Au jardin public",
+      "piege": "« الْأَحَدِ » : la hamza de « aḥad » s'écrit sur l'alif (أ) après l'article et se prononce bien.",
+      "phrases": [
+        {
+          "ar": "يَوْمُ الْأَحَدِ عُطْلَةٌ جَمِيلَةٌ.",
+          "fr": "Le dimanche est un beau jour de congé."
+        },
+        {
+          "ar": "نَذْهَبُ إِلَى الْحَدِيقَةِ الْعَامَّةِ.",
+          "fr": "Nous allons au jardin public."
+        },
+        {
+          "ar": "أَبِي يَحْمِلُ سَلَّةَ الطَّعَامِ.",
+          "fr": "Papa porte le panier de nourriture."
+        },
+        {
+          "ar": "وَأُمِّي تَحْمِلُ الْمَاءَ الْبَارِدَ.",
+          "fr": "Et maman porte l'eau fraîche."
+        },
+        {
+          "ar": "الْجَوُّ جَمِيلٌ وَالسَّمَاءُ صَافِيَةٌ.",
+          "fr": "Il fait beau et le ciel est dégagé."
+        },
+        {
+          "ar": "تَحْتَ الشَّجَرَةِ نَجْلِسُ عَلَى الْعُشْبِ.",
+          "fr": "Sous l'arbre, nous nous asseyons sur l'herbe."
+        },
+        {
+          "ar": "أُخْتِي الصَّغِيرَةُ تَجْرِي خَلْفَ فَرَاشَةٍ.",
+          "fr": "Ma petite sœur court derrière un papillon."
+        },
+        {
+          "ar": "وَأَخِي يَرْكَبُ دَرَّاجَتَهُ.",
+          "fr": "Et mon frère fait du vélo."
+        },
+        {
+          "ar": "أَنَا أَقْرَأُ كِتَابًا قَصِيرًا.",
+          "fr": "Moi, je lis un court livre."
+        },
+        {
+          "ar": "ثُمَّ نَأْكُلُ الْخُبْزَ وَالْجُبْنَ وَالْفَاكِهَةَ.",
+          "fr": "Puis nous mangeons du pain, du fromage et des fruits."
+        },
+        {
+          "ar": "أَشْرَبُ عَصِيرَ الْبُرْتُقَالِ.",
+          "fr": "Je bois du jus d'orange."
+        },
+        {
+          "ar": "بَعْدَ الْأَكْلِ نَلْعَبُ بِالْكُرَةِ.",
+          "fr": "Après le repas, nous jouons au ballon."
+        },
+        {
+          "ar": "الْجَمِيعُ يَضْحَكُونَ وَيَلْعَبُونَ.",
+          "fr": "Tout le monde rit et joue."
+        },
+        {
+          "ar": "عِنْدَ الْمَغْرِبِ نَرْجِعُ إِلَى الْبَيْتِ.",
+          "fr": "Au coucher du soleil, nous rentrons à la maison."
+        },
+        {
+          "ar": "مَا أَجْمَلَ هَذَا الْيَوْمَ!",
+          "fr": "Que cette journée est belle !"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "titre": "Quand il pleut",
+      "piege": "« مُبْتَلٌّ » : le lām est doublé mais écrit une seule fois ; la chadda porte aussi le tanwīn damm.",
+      "phrases": [
+        {
+          "ar": "الْيَوْمَ السَّمَاءُ رَمَادِيَّةٌ وَحَزِينَةٌ.",
+          "fr": "Aujourd'hui, le ciel est gris et triste."
+        },
+        {
+          "ar": "الْغُيُومُ كَثِيرَةٌ وَالرِّيحُ بَارِدَةٌ.",
+          "fr": "Les nuages sont nombreux et le vent est froid."
+        },
+        {
+          "ar": "يَنْزِلُ الْمَطَرُ عَلَى الْمَدِينَةِ.",
+          "fr": "La pluie tombe sur la ville."
+        },
+        {
+          "ar": "أَنَا فِي الْبَيْتِ مَعَ أُسْرَتِي.",
+          "fr": "Je suis à la maison avec ma famille."
+        },
+        {
+          "ar": "أَنْظُرُ مِنَ النَّافِذَةِ كَثِيرًا.",
+          "fr": "Je regarde souvent par la fenêtre."
+        },
+        {
+          "ar": "الشَّارِعُ مُبْتَلٌّ وَالنَّاسُ يَرْكُضُونَ.",
+          "fr": "La rue est mouillée et les gens courent."
+        },
+        {
+          "ar": "رَجُلٌ يَحْمِلُ مِظَلَّةً سَوْدَاءَ.",
+          "fr": "Un homme porte un parapluie noir."
+        },
+        {
+          "ar": "وَوَلَدٌ يَلْبَسُ مِعْطَفًا أَصْفَرَ.",
+          "fr": "Et un garçon porte un manteau jaune."
+        },
+        {
+          "ar": "أُمِّي تَصْنَعُ الشَّايَ السَّاخِنَ.",
+          "fr": "Maman prépare du thé chaud."
+        },
+        {
+          "ar": "نَشْرَبُهُ مَعَ الْخُبْزِ وَالْعَسَلِ.",
+          "fr": "Nous le buvons avec du pain et du miel."
+        },
+        {
+          "ar": "أَخِي يَرْسُمُ قَوْسَ قُزَحَ.",
+          "fr": "Mon frère dessine un arc-en-ciel."
+        },
+        {
+          "ar": "بَعْدَ سَاعَةٍ تَظْهَرُ الشَّمْسُ.",
+          "fr": "Une heure plus tard, le soleil apparaît."
+        },
+        {
+          "ar": "أَلْبَسُ حِذَائِي وَأَخْرُجُ إِلَى الشَّارِعِ.",
+          "fr": "Je mets mes chaussures et je sors dans la rue."
+        },
+        {
+          "ar": "أَقْفِزُ فِي الْمَاءِ وَأَضْحَكُ.",
+          "fr": "Je saute dans l'eau et je ris."
+        },
+        {
+          "ar": "أُحِبُّ الشِّتَاءَ وَالْمَطَرَ.",
+          "fr": "J'aime l'hiver et la pluie."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "titre": "À la boulangerie",
+      "piege": "« الْخَبَّازُ » : le bāʾ est doublé mais écrit une seule fois (chadda), puis vient un alif long.",
+      "phrases": [
+        {
+          "ar": "أَذْهَبُ مَعَ جَدِّي إِلَى الْمَخْبَزِ.",
+          "fr": "Je vais à la boulangerie avec mon grand-père."
+        },
+        {
+          "ar": "الْمَخْبَزُ قَرِيبٌ مِنْ بَيْتِنَا.",
+          "fr": "La boulangerie est proche de chez nous."
+        },
+        {
+          "ar": "رَائِحَةُ الْخُبْزِ لَذِيذَةٌ.",
+          "fr": "L'odeur du pain est délicieuse."
+        },
+        {
+          "ar": "الْخَبَّازُ رَجُلٌ طَيِّبٌ.",
+          "fr": "Le boulanger est un homme gentil."
+        },
+        {
+          "ar": "هُوَ يَقُولُ لَنَا أَهْلًا وَسَهْلًا.",
+          "fr": "Il nous dit bienvenue."
+        },
+        {
+          "ar": "عَلَى الرَّفِّ خُبْزٌ سَاخِنٌ.",
+          "fr": "Sur l'étagère, il y a du pain chaud."
+        },
+        {
+          "ar": "وَهُنَاكَ كَعْكٌ بِالسُّكَّرِ.",
+          "fr": "Et il y a des gâteaux au sucre."
+        },
+        {
+          "ar": "جَدِّي يَطْلُبُ رَغِيفَيْنِ كَبِيرَيْنِ.",
+          "fr": "Mon grand-père demande deux grands pains."
+        },
+        {
+          "ar": "وَأَنَا أَطْلُبُ قِطْعَةَ حَلْوَى.",
+          "fr": "Et moi, je demande un morceau de confiserie."
+        },
+        {
+          "ar": "الْخَبَّازُ يَضَعُ الْخُبْزَ فِي كِيسٍ.",
+          "fr": "Le boulanger met le pain dans un sac."
+        },
+        {
+          "ar": "جَدِّي يُعْطِيهِ النُّقُودَ.",
+          "fr": "Mon grand-père lui donne l'argent."
+        },
+        {
+          "ar": "ثُمَّ نَرْجِعُ إِلَى الْبَيْتِ.",
+          "fr": "Puis nous rentrons à la maison."
+        },
+        {
+          "ar": "جَدَّتِي تُحَضِّرُ الشَّايَ.",
+          "fr": "Ma grand-mère prépare le thé."
+        },
+        {
+          "ar": "نَأْكُلُ الْخُبْزَ مَعَ الزُّبْدَةِ.",
+          "fr": "Nous mangeons le pain avec du beurre."
+        },
+        {
+          "ar": "مَا أَلَذَّ الْخُبْزَ السَّاخِنَ!",
+          "fr": "Que le pain chaud est délicieux !"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "titre": "La course",
+      "piege": "« الْمُعَلِّمُ » : le ʿayn (ع) ne se confond pas avec la hamza, et le lām porte une chadda (une seule lettre écrite).",
+      "phrases": [
+        {
+          "ar": "فِي سَاحَةِ الْمَدْرَسَةِ سِبَاقٌ الْيَوْمَ.",
+          "fr": "Dans la cour de l'école, il y a une course aujourd'hui."
+        },
+        {
+          "ar": "الْأَوْلَادُ وَاقِفُونَ عِنْدَ الْخَطِّ.",
+          "fr": "Les garçons sont debout près de la ligne."
+        },
+        {
+          "ar": "الْمُعَلِّمُ يَحْمِلُ صَفَّارَةً صَغِيرَةً.",
+          "fr": "Le maître tient un petit sifflet."
+        },
+        {
+          "ar": "أَنَا بِجَانِبِ صَدِيقِي الطَّوِيلِ.",
+          "fr": "Je suis à côté de mon grand ami."
+        },
+        {
+          "ar": "قَلْبِي يَدُقُّ بِسُرْعَةٍ.",
+          "fr": "Mon cœur bat vite."
+        },
+        {
+          "ar": "يَنْفُخُ الْمُعَلِّمُ فِي الصَّفَّارَةِ.",
+          "fr": "Le maître souffle dans le sifflet."
+        },
+        {
+          "ar": "فَنَرْكُضُ جَمِيعًا نَحْوَ الْعَلَمِ.",
+          "fr": "Alors nous courons tous vers le drapeau."
+        },
+        {
+          "ar": "صَدِيقِي سَرِيعٌ جِدًّا.",
+          "fr": "Mon ami est très rapide."
+        },
+        {
+          "ar": "أَنَا أَرْكُضُ خَلْفَهُ بِسُرْعَةٍ.",
+          "fr": "Je cours derrière lui à toute vitesse."
+        },
+        {
+          "ar": "الْأَصْدِقَاءُ يَصْرُخُونَ وَيُصَفِّقُونَ.",
+          "fr": "Les amis crient et applaudissent."
+        },
+        {
+          "ar": "أَنَا مُتْعَبٌ وَلَكِنَّنِي لَا أَقِفُ.",
+          "fr": "Je suis fatigué, mais je ne m'arrête pas."
+        },
+        {
+          "ar": "فِي النِّهَايَةِ يَصِلُ صَدِيقِي أَوَّلًا.",
+          "fr": "À la fin, mon ami arrive premier."
+        },
+        {
+          "ar": "وَأَصِلُ أَنَا ثَانِيًا.",
+          "fr": "Et moi, j'arrive deuxième."
+        },
+        {
+          "ar": "الْمُعَلِّمُ يُعْطِينَا مَاءً بَارِدًا.",
+          "fr": "Le maître nous donne de l'eau fraîche."
+        },
+        {
+          "ar": "نَحْنُ سُعَدَاءُ جِدًّا الْيَوْمَ.",
+          "fr": "Nous sommes très heureux aujourd'hui."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "titre": "Chez ma tante",
+      "piege": "« عَمَّتِي » : le mīm est doublé (chadda) et la dernière lettre avant le possessif est une vraie tāʾ ouverte (ت), non une tāʾ marbūṭa.",
+      "phrases": [
+        {
+          "ar": "غَدًا نُسَافِرُ إِلَى بَيْتِ عَمَّتِي.",
+          "fr": "Demain, nous partons chez ma tante."
+        },
+        {
+          "ar": "بَيْتُهَا فِي قَرْيَةٍ بَعِيدَةٍ.",
+          "fr": "Sa maison est dans un village lointain."
+        },
+        {
+          "ar": "نَرْكَبُ السَّيَّارَةَ فِي الصَّبَاحِ.",
+          "fr": "Nous montons dans la voiture le matin."
+        },
+        {
+          "ar": "أَبِي يَسُوقُ وَأُمِّي بِجَانِبِهِ.",
+          "fr": "Papa conduit et maman est à côté de lui."
+        },
+        {
+          "ar": "أَجْلِسُ فِي الْخَلْفِ مَعَ أُخْتِي.",
+          "fr": "Je m'assois derrière avec ma sœur."
+        },
+        {
+          "ar": "الطَّرِيقُ طَوِيلٌ وَجَمِيلٌ.",
+          "fr": "La route est longue et belle."
+        },
+        {
+          "ar": "أَرَى جِبَالًا وَأَنْهَارًا وَحُقُولًا.",
+          "fr": "Je vois des montagnes, des rivières et des champs."
+        },
+        {
+          "ar": "هُنَاكَ غَنَمٌ تَأْكُلُ الْعُشْبَ.",
+          "fr": "Il y a des moutons qui mangent l'herbe."
+        },
+        {
+          "ar": "أُخْتِي تَنَامُ عَلَى كَتِفِي.",
+          "fr": "Ma sœur dort sur mon épaule."
+        },
+        {
+          "ar": "نَقِفُ عِنْدَ مَطْعَمٍ صَغِيرٍ.",
+          "fr": "Nous nous arrêtons devant un petit restaurant."
+        },
+        {
+          "ar": "نَأْكُلُ وَنَشْرَبُ وَنَرْتَاحُ.",
+          "fr": "Nous mangeons, nous buvons et nous nous reposons."
+        },
+        {
+          "ar": "بَعْدَ سَاعَتَيْنِ نَصِلُ إِلَى الْقَرْيَةِ.",
+          "fr": "Au bout de deux heures, nous arrivons au village."
+        },
+        {
+          "ar": "عَمَّتِي وَاقِفَةٌ أَمَامَ الْبَابِ.",
+          "fr": "Ma tante est debout devant la porte."
+        },
+        {
+          "ar": "هِيَ تَفْتَحُ ذِرَاعَيْهَا وَتَبْتَسِمُ.",
+          "fr": "Elle ouvre les bras et sourit."
+        },
+        {
+          "ar": "مَا أَجْمَلَ لِقَاءَ الْأَهْلِ!",
+          "fr": "Que les retrouvailles en famille sont belles !"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "titre": "Un anniversaire",
+      "piege": "« هَدِيَّةً » : le yāʾ est doublé (chadda) et, après la tāʾ marbūṭa, le tanwīn fatḥ ne prend pas d'alif.",
+      "phrases": [
+        {
+          "ar": "الْيَوْمَ عِيدُ مِيلَادِ أُخْتِي.",
+          "fr": "Aujourd'hui, c'est l'anniversaire de ma sœur."
+        },
+        {
+          "ar": "هِيَ فِي الثَّامِنَةِ مِنْ عُمْرِهَا.",
+          "fr": "Elle a huit ans."
+        },
+        {
+          "ar": "أُمِّي تَصْنَعُ كَعْكَةً كَبِيرَةً.",
+          "fr": "Maman prépare un grand gâteau."
+        },
+        {
+          "ar": "وَأَبِي يُعَلِّقُ أَوْرَاقًا مُلَوَّنَةً.",
+          "fr": "Et papa accroche des papiers colorés."
+        },
+        {
+          "ar": "أَنَا أَكْتُبُ بِطَاقَةً جَمِيلَةً.",
+          "fr": "Moi, j'écris une belle carte."
+        },
+        {
+          "ar": "يَأْتِي الْأَقَارِبُ وَالْجِيرَانُ.",
+          "fr": "Les proches et les voisins viennent."
+        },
+        {
+          "ar": "كُلُّ وَاحِدٍ يَحْمِلُ هَدِيَّةً.",
+          "fr": "Chacun porte un cadeau."
+        },
+        {
+          "ar": "الْغُرْفَةُ مَلِيئَةٌ بِالضَّحِكِ.",
+          "fr": "La pièce est pleine de rires."
+        },
+        {
+          "ar": "نُغَنِّي لَهَا أُغْنِيَةً جَمِيلَةً.",
+          "fr": "Nous lui chantons une belle chanson."
+        },
+        {
+          "ar": "ثُمَّ تَنْفُخُ أُخْتِي الشُّمُوعَ.",
+          "fr": "Puis ma sœur souffle les bougies."
+        },
+        {
+          "ar": "الْجَمِيعُ يُصَفِّقُونَ وَيَفْرَحُونَ.",
+          "fr": "Tout le monde applaudit et se réjouit."
+        },
+        {
+          "ar": "أُعْطِيهَا كِتَابًا وَقَلَمًا.",
+          "fr": "Je lui donne un livre et un stylo."
+        },
+        {
+          "ar": "هِيَ تَقُولُ لِي شُكْرًا يَا أَخِي.",
+          "fr": "Elle me dit merci, mon frère."
+        },
+        {
+          "ar": "نَأْكُلُ الْكَعْكَةَ وَنَشْرَبُ الْعَصِيرَ.",
+          "fr": "Nous mangeons le gâteau et buvons le jus."
+        },
+        {
+          "ar": "هَذَا يَوْمٌ سَعِيدٌ جِدًّا.",
+          "fr": "C'est un jour très heureux."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,754 @@
+{
+ "ar-signes-secondaires": [
+  {
+   "d": 1,
+   "q": "Quel est le duel de كِتَابٌ au nominatif ?",
+   "o": [
+    "كِتَابَانِ",
+    "كِتَابَيْنِ",
+    "كُتُبٌ"
+   ],
+   "i": "Le duel au nominatif se termine par ـَانِ.",
+   "e": "كِتَابَانِ : ـَانِ au nominatif, ـَيْنِ à l'accusatif et au génitif."
+  },
+  {
+   "d": 1,
+   "q": "Quel est le duel de كِتَابٌ à l'accusatif ?",
+   "o": [
+    "كِتَابَيْنِ",
+    "كِتَابَانِ",
+    "كُتُبًا"
+   ],
+   "i": "À l'accusatif, le duel prend ـَيْنِ.",
+   "e": "كِتَابَيْنِ : ـَيْنِ à l'accusatif comme au génitif."
+  },
+  {
+   "d": 1,
+   "q": "« Les enseignants sont venus » : جَاءَ ___",
+   "o": [
+    "الْمُعَلِّمُونَ",
+    "الْمُعَلِّمِينَ",
+    "الْمُعَلِّمَاتُ"
+   ],
+   "i": "Sujet : nominatif du pluriel masculin sain.",
+   "e": "Nominatif : ـُونَ."
+  },
+  {
+   "d": 1,
+   "q": "« J'ai vu les enseignants » : رَأَيْتُ ___",
+   "o": [
+    "الْمُعَلِّمِينَ",
+    "الْمُعَلِّمُونَ",
+    "الْمُعَلِّمَيْنِ"
+   ],
+   "i": "Complément d'objet : accusatif.",
+   "e": "Accusatif du pluriel masculin sain : ـِينَ. الْمُعَلِّمَيْنِ serait un duel."
+  },
+  {
+   "d": 1,
+   "q": "Quel mot est un diptote ?",
+   "o": [
+    "مَسَاجِدُ",
+    "مَدْرَسَةٌ",
+    "كِتَابٌ"
+   ],
+   "i": "Cherche le pluriel irrégulier de forme مَفَاعِلُ.",
+   "e": "مَسَاجِدُ est un diptote : jamais de tanwîn."
+  },
+  {
+   "d": 2,
+   "q": "« Je suis passé devant des mosquées » : مَرَرْتُ بِ___",
+   "o": [
+    "مَسَاجِدَ",
+    "مَسَاجِدٍ",
+    "مَسَاجِدُ"
+   ],
+   "i": "Un diptote n'a pas de tanwîn.",
+   "e": "Génitif d'un diptote : fatha, sans tanwîn."
+  },
+  {
+   "d": 2,
+   "q": "Écris le pluriel masculin sain de مُهَنْدِسٌ (ingénieur), au nominatif.",
+   "r": [
+    "مُهَنْدِسُونَ",
+    "مهندسون"
+   ],
+   "i": "Ajoute ـُونَ.",
+   "e": "مُهَنْدِسُونَ."
+  },
+  {
+   "d": 2,
+   "q": "« Les élèves ne comprendront pas » : لَنْ ___ الدَّرْسَ.",
+   "o": [
+    "يَفْهَمُوا",
+    "يَفْهَمُونَ",
+    "يَفْهَمَا"
+   ],
+   "i": "Après لَنْ, le nûn des cinq verbes tombe.",
+   "e": "يَفْهَمُوا : sans nûn, avec un alif muet."
+  },
+  {
+   "d": 2,
+   "q": "« Il n'a pas marché » : لَمْ ___ الْوَلَدُ إِلَى الْبَيْتِ.",
+   "o": [
+    "يَمْشِ",
+    "يَمْشِي",
+    "يَمْشِيَ"
+   ],
+   "i": "À l'apocopé, la lettre faible tombe.",
+   "e": "لَمْ يَمْشِ : le ي tombe."
+  },
+  {
+   "d": 2,
+   "q": "Touche le verbe dont la lettre faible est tombée.",
+   "p": "لَمْ *يَدْعُ أَحَدًا إِلَى الْحَفْلِ.",
+   "i": "Cherche le verbe après لَمْ.",
+   "e": "يَدْعُ : le و de يَدْعُو tombe à l'apocopé."
+  },
+  {
+   "d": 3,
+   "q": "« Il n'appellera personne » : لَنْ ___ أَحَدًا. (verbe يَدْعُو)",
+   "o": [
+    "يَدْعُوَ",
+    "يَدْعُو",
+    "يَدْعُ"
+   ],
+   "i": "Au subjonctif, le و reste et prend la fatha.",
+   "e": "لَنْ يَدْعُوَ."
+  },
+  {
+   "d": 3,
+   "q": "« Tu (féminin) n'écriras pas la lettre » : لَنْ ___ الرِّسَالَةَ.",
+   "o": [
+    "تَكْتُبِي",
+    "تَكْتُبِينَ",
+    "تَكْتُبُوا"
+   ],
+   "i": "Le féminin singulier perd son nûn, mais garde ي.",
+   "e": "تَكْتُبِينَ perd son nûn : تَكْتُبِي."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : ils (deux) n'écriront pas la leçon.",
+   "m": [
+    "لَنْ",
+    "يَكْتُبَا",
+    "الدَّرْسَ"
+   ],
+   "fin": ".",
+   "i": "La particule d'abord, puis le verbe au duel sans nûn.",
+   "e": "لَنْ يَكْتُبَا الدَّرْسَ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : j'ai vu des enseignantes à l'école.",
+   "m": [
+    "رَأَيْتُ",
+    "مُعَلِّمَاتٍ",
+    "فِي",
+    "الْمَدْرَسَةِ"
+   ],
+   "fin": ".",
+   "i": "Verbe, objet, lieu.",
+   "e": "رَأَيْتُ مُعَلِّمَاتٍ فِي الْمَدْرَسَةِ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : les élèves n'écriront pas la leçon.",
+   "f": "لَنْ يَكْتُبُونَ الدَّرْسَ.",
+   "r": [
+    "لَنْ يَكْتُبُوا الدَّرْسَ.",
+    "لن يكتبوا الدرس."
+   ],
+   "i": "Après لَنْ, le nûn des cinq verbes tombe.",
+   "e": "لَنْ يَكْتُبُوا : sans nûn, avec alif muet."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : l'enfant n'a pas marché.",
+   "f": "لَمْ يَمْشِي الْوَلَدُ.",
+   "r": [
+    "لَمْ يَمْشِ الْوَلَدُ.",
+    "لم يمش الولد."
+   ],
+   "i": "À l'apocopé, la lettre faible tombe.",
+   "e": "لَمْ يَمْشِ."
+  },
+  {
+   "d": 3,
+   "q": "Écris le duel de مُعَلِّمٌ à l'accusatif.",
+   "r": [
+    "مُعَلِّمَيْنِ",
+    "معلمين"
+   ],
+   "i": "Ajoute ـَيْنِ.",
+   "e": "مُعَلِّمَيْنِ."
+  }
+ ],
+ "ar-idafa-avancee": [
+  {
+   "d": 1,
+   "q": "Quelle expression est une annexion « verbale » ?",
+   "o": [
+    "حَسَنُ الْوَجْهِ",
+    "غُلَامُ الرَّجُلِ",
+    "بَيْتٌ كَبِيرٌ"
+   ],
+   "i": "Le premier terme est un adjectif.",
+   "e": "حَسَنُ الْوَجْهِ : adjectif annexé à son complément."
+  },
+  {
+   "d": 1,
+   "q": "« La porte de la maison est ouverte » : ___ الْبَيْتِ مَفْتُوحٌ.",
+   "o": [
+    "بَابُ",
+    "الْبَابُ",
+    "بَابٌ"
+   ],
+   "i": "Le premier terme d'une annexion n'a ni article ni tanwîn.",
+   "e": "بَابُ الْبَيْتِ."
+  },
+  {
+   "d": 1,
+   "q": "« Chaque élève est présent » : ___ طَالِبٍ حَاضِرٌ.",
+   "o": [
+    "كُلُّ",
+    "كُلًّا",
+    "كُلٍّ"
+   ],
+   "i": "كُلُّ est sujet : nominatif, annexé.",
+   "e": "كُلُّ طَالِبٍ."
+  },
+  {
+   "d": 1,
+   "q": "« Certains élèves sont absents » : ___ الطُّلَّابِ غَائِبُونَ.",
+   "o": [
+    "بَعْضُ",
+    "بَعْضَ",
+    "بَعْضٍ"
+   ],
+   "i": "C'est le sujet de la phrase.",
+   "e": "بَعْضُ الطُّلَّابِ : nominatif annexé."
+  },
+  {
+   "d": 1,
+   "q": "« J'ai voyagé le même jour » : سَافَرْتُ فِي ___ الْيَوْمِ.",
+   "o": [
+    "نَفْسِ",
+    "نَفْسُ",
+    "نَفْسَ"
+   ],
+   "i": "Après فِي, génitif.",
+   "e": "فِي نَفْسِ الْيَوْمِ."
+  },
+  {
+   "d": 2,
+   "q": "« J'ai vu un grand parleur » : رَأَيْتُ رَجُلًا ___ الْكَلَامِ.",
+   "o": [
+    "كَثِيرَ",
+    "كَثِيرٌ",
+    "كَثِيرِ"
+   ],
+   "i": "L'adjectif annexé suit le cas de رَجُلًا.",
+   "e": "Accusatif : كَثِيرَ."
+  },
+  {
+   "d": 2,
+   "q": "« C'est une chose impossible » : هَذَا أَمْرٌ ___ مُمْكِنٍ.",
+   "o": [
+    "غَيْرُ",
+    "غَيْرَ",
+    "غَيْرِ"
+   ],
+   "i": "غَيْرُ suit أَمْرٌ (nominatif).",
+   "e": "غَيْرُ مُمْكِنٍ."
+  },
+  {
+   "d": 2,
+   "q": "« Il est comme son frère en taille » : هُوَ ___ أَخِيهِ فِي الطُّولِ.",
+   "o": [
+    "مِثْلُ",
+    "مِثْلَ",
+    "مِثْلِ"
+   ],
+   "i": "C'est le prédicat de هُوَ.",
+   "e": "Nominatif : مِثْلُ أَخِيهِ."
+  },
+  {
+   "d": 2,
+   "q": "Quelle phrase dit « J'ai ouvert la porte du bureau du directeur » ?",
+   "o": [
+    "فَتَحْتُ بَابَ مَكْتَبِ الْمُدِيرِ",
+    "فَتَحْتُ الْبَابَ مَكْتَبِ الْمُدِيرِ",
+    "فَتَحْتُ بَابَ الْمَكْتَبِ الْمُدِيرِ"
+   ],
+   "i": "Seul le dernier mot de la chaîne porte الْـ.",
+   "e": "Premier terme nu, ensuite des génitifs, article seulement au dernier."
+  },
+  {
+   "d": 2,
+   "q": "Touche l'adjectif qui qualifie le directeur (et non la porte).",
+   "p": "رَأَيْتُ بَابَ الْمُدِيرِ *الْجَدِيدِ.",
+   "i": "Regarde la voyelle finale.",
+   "e": "الْجَدِيدِ : génitif, comme الْمُدِيرِ."
+  },
+  {
+   "d": 3,
+   "q": "Dans جَاءَ كِتَابُ الطَّالِبِ الْجَدِيدُ, qui est nouveau ?",
+   "o": [
+    "Le livre",
+    "L'élève",
+    "Les deux"
+   ],
+   "i": "L'adjectif est au nominatif.",
+   "e": "الْجَدِيدُ est au nominatif comme كِتَابُ : le livre est nouveau."
+  },
+  {
+   "d": 3,
+   "q": "Dans قَابَلْتُ أَخَا الْمُعَلِّمِ الْجَدِيدِ, qui est nouveau ?",
+   "o": [
+    "Le maître",
+    "Le frère",
+    "On ne peut pas savoir"
+   ],
+   "i": "أَخَا est à l'accusatif, الْجَدِيدِ au génitif.",
+   "e": "Génitif : il se rattache à الْمُعَلِّمِ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : j'ai ouvert la porte de la maison du directeur.",
+   "m": [
+    "فَتَحْتُ",
+    "بَابَ",
+    "بَيْتِ",
+    "الْمُدِيرِ"
+   ],
+   "fin": ".",
+   "i": "Verbe, puis la chaîne.",
+   "e": "فَتَحْتُ بَابَ بَيْتِ الْمُدِيرِ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : j'ai vu un grand parleur.",
+   "m": [
+    "رَأَيْتُ",
+    "رَجُلًا",
+    "كَثِيرَ",
+    "الْكَلَامِ"
+   ],
+   "fin": ".",
+   "i": "Verbe, objet, adjectif annexé.",
+   "e": "رَأَيْتُ رَجُلًا كَثِيرَ الْكَلَامِ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : j'ai ouvert la porte de la maison du directeur.",
+   "f": "فَتَحْتُ الْبَابَ بَيْتِ الْمُدِيرِ.",
+   "r": [
+    "فَتَحْتُ بَابَ بَيْتِ الْمُدِيرِ.",
+    "فتحت باب بيت المدير."
+   ],
+   "i": "Le premier terme n'a pas d'article.",
+   "e": "بَابَ بَيْتِ الْمُدِيرِ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : chaque élève est présent.",
+   "f": "كُلُّ الطَّالِبِ حَاضِرٌ.",
+   "r": [
+    "كُلُّ طَالِبٍ حَاضِرٌ.",
+    "كل طالب حاضر."
+   ],
+   "i": "« Chaque » demande un nom indéfini.",
+   "e": "كُلُّ طَالِبٍ."
+  },
+  {
+   "d": 3,
+   "q": "Écris « lui-même » avec نَفْسُ + pronom : جَاءَ الْمُدِيرُ ___",
+   "r": [
+    "نَفْسُهُ",
+    "نفسه"
+   ],
+   "i": "Ajoute le pronom attaché « il ».",
+   "e": "نَفْسُهُ."
+  }
+ ],
+ "ar-hasr": [
+  {
+   "d": 1,
+   "q": "Quel mot veut dire « ne… que » (en un seul mot) ?",
+   "o": [
+    "إِنَّمَا",
+    "إِنَّ",
+    "لَعَلَّ"
+   ],
+   "i": "Il commence comme إِنَّ.",
+   "e": "إِنَّمَا."
+  },
+  {
+   "d": 1,
+   "q": "« Seul Omar est venu » : مَا حَضَرَ إِلَّا ___",
+   "o": [
+    "عُمَرُ",
+    "عُمَرَ",
+    "عُمَرٍ"
+   ],
+   "i": "Le mot retenu est le sujet.",
+   "e": "Nominatif."
+  },
+  {
+   "d": 1,
+   "q": "« Je n'ai lu qu'un livre » : مَا قَرَأْتُ إِلَّا ___ وَاحِدًا.",
+   "o": [
+    "كِتَابًا",
+    "كِتَابٌ",
+    "كِتَابٍ"
+   ],
+   "i": "Le mot retenu est l'objet.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 1,
+   "q": "Quelle phrase veut dire « Je ne suis qu'un étudiant » ?",
+   "o": [
+    "إِنَّمَا أَنَا طَالِبٌ",
+    "إِنَّ أَنَا طَالِبٌ",
+    "مَا أَنَا طَالِبٌ"
+   ],
+   "i": "Il faut le mot de restriction.",
+   "e": "إِنَّمَا restreint ; مَا sans إِلَّا nie."
+  },
+  {
+   "d": 1,
+   "q": "Touche le seul mot retenu.",
+   "p": "مَا نَجَحَ إِلَّا *الْمُجْتَهِدُ.",
+   "i": "Il suit إِلَّا.",
+   "e": "الْمُجْتَهِدُ."
+  },
+  {
+   "d": 2,
+   "q": "« Ce n'est qu'un exemple » : لَيْسَ هَذَا إِلَّا ___",
+   "o": [
+    "مِثَالًا",
+    "مِثَالٍ",
+    "مِثَالَ"
+   ],
+   "i": "Après لَيْسَ, accusatif.",
+   "e": "مِثَالًا."
+  },
+  {
+   "d": 2,
+   "q": "« Ne dis que du bien » : لَا تَقُلْ إِلَّا ___",
+   "o": [
+    "خَيْرًا",
+    "خَيْرٌ",
+    "خَيْرٍ"
+   ],
+   "i": "Le mot retenu est l'objet.",
+   "e": "Accusatif."
+  },
+  {
+   "d": 2,
+   "q": "« Seul l'élève sérieux réussit » : لَا يَنْجَحُ إِلَّا ___",
+   "o": [
+    "الْمُجْتَهِدُ",
+    "الْمُجْتَهِدَ",
+    "الْمُجْتَهِدِ"
+   ],
+   "i": "Sujet de يَنْجَحُ.",
+   "e": "Nominatif."
+  },
+  {
+   "d": 2,
+   "q": "Quelle phrase ne restreint PAS ?",
+   "o": [
+    "إِنَّ هَذَا مِثَالٌ",
+    "إِنَّمَا هَذَا مِثَالٌ",
+    "مَا هَذَا إِلَّا مِثَالٌ"
+   ],
+   "i": "L'une affirme seulement avec insistance.",
+   "e": "إِنَّ renforce sans restreindre."
+  },
+  {
+   "d": 2,
+   "q": "« Je ne suis passé que par Ali » : مَا مَرَرْتُ إِلَّا بِ___",
+   "o": [
+    "عَلِيٍّ",
+    "عَلِيًّا",
+    "عَلِيٌّ"
+   ],
+   "i": "La préposition بِ règle le cas.",
+   "e": "Génitif après بِ."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase met « avec le stylo » en relief ?",
+   "o": [
+    "بِالْقَلَمِ أَكْتُبُ",
+    "أَكْتُبُ بِالْقَلَمِ",
+    "أَنَا أَكْتُبُ بِالْقَلَمِ"
+   ],
+   "i": "Le mot à souligner passe en premier.",
+   "e": "Complément en tête."
+  },
+  {
+   "d": 3,
+   "q": "Écris le mot de restriction : ___ يَنْجَحُ الْمُجْتَهِدُ (seul l'élève sérieux réussit).",
+   "r": [
+    "إِنَّمَا",
+    "انما",
+    "إنما"
+   ],
+   "i": "Un seul mot, qui ressemble à إِنَّ.",
+   "e": "إِنَّمَا."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : seul l'élève sérieux a réussi.",
+   "m": [
+    "مَا",
+    "نَجَحَ",
+    "إِلَّا",
+    "الْمُجْتَهِدُ"
+   ],
+   "fin": ".",
+   "i": "La négation, le verbe, إِلَّا, le mot retenu.",
+   "e": "مَا نَجَحَ إِلَّا الْمُجْتَهِدُ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : seul l'élève sérieux réussit.",
+   "m": [
+    "إِنَّمَا",
+    "يَنْجَحُ",
+    "الْمُجْتَهِدُ"
+   ],
+   "fin": ".",
+   "i": "Le mot retenu est le dernier.",
+   "e": "إِنَّمَا يَنْجَحُ الْمُجْتَهِدُ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : ce n'est qu'un exemple.",
+   "m": [
+    "لَيْسَ",
+    "هَذَا",
+    "إِلَّا",
+    "مِثَالًا"
+   ],
+   "fin": ".",
+   "i": "لَيْسَ, sujet, إِلَّا, prédicat.",
+   "e": "لَيْسَ هَذَا إِلَّا مِثَالًا."
+  },
+  {
+   "d": 3,
+   "q": "Corrige (n'utilise qu'un seul outil) : je ne suis qu'un étudiant.",
+   "f": "إِنَّمَا أَنَا إِلَّا طَالِبٌ.",
+   "r": [
+    "إِنَّمَا أَنَا طَالِبٌ.",
+    "مَا أَنَا إِلَّا طَالِبٌ.",
+    "إنما أنا طالب.",
+    "ما أنا إلا طالب."
+   ],
+   "i": "Deux outils dans une phrase, c'est un de trop.",
+   "e": "On choisit إِنَّمَا ou مَا… إِلَّا."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : seul l'élève sérieux a réussi.",
+   "f": "مَا نَجَحَ الْمُجْتَهِدُ.",
+   "r": [
+    "مَا نَجَحَ إِلَّا الْمُجْتَهِدُ.",
+    "ما نجح إلا المجتهد."
+   ],
+   "i": "Il manque le tamis.",
+   "e": "Sans إِلَّا, c'est une simple négation."
+  }
+ ],
+ "ar-sens-de-ma": [
+  {
+   "d": 1,
+   "q": "Dans مَا ذَهَبْتُ إِلَى السُّوقِ, que fait مَا ?",
+   "o": [
+    "Il nie",
+    "Il interroge",
+    "Il relie (« ce que »)"
+   ],
+   "i": "Traduis la phrase.",
+   "e": "Négation."
+  },
+  {
+   "d": 1,
+   "q": "Dans فَهِمْتُ مَا قُلْتَهُ, مَا veut dire…",
+   "o": [
+    "ce que",
+    "ne… pas",
+    "quoi ?"
+   ],
+   "i": "Le pronom هُ le reprend.",
+   "e": "Relatif."
+  },
+  {
+   "d": 1,
+   "q": "Que veut dire مَا هَذَا ؟",
+   "o": [
+    "Qu'est-ce que c'est ?",
+    "Ce n'est pas cela",
+    "Ce que c'est"
+   ],
+   "i": "Question en tête de phrase.",
+   "e": "Interrogatif."
+  },
+  {
+   "d": 1,
+   "q": "Que veut dire مَا أَجْمَلَ الْبَحْرَ !",
+   "o": [
+    "Que la mer est belle !",
+    "La mer n'est pas belle",
+    "Qu'est-ce qui est beau, la mer ?"
+   ],
+   "i": "Accusatif après أَجْمَلَ et point d'exclamation.",
+   "e": "Exclamation."
+  },
+  {
+   "d": 1,
+   "q": "Touche le mot interrogatif.",
+   "p": "هَذَا كِتَابٌ جَدِيدٌ، *مَا اسْمُهُ؟",
+   "i": "C'est le mot qui ouvre la question.",
+   "e": "مَا interroge."
+  },
+  {
+   "d": 2,
+   "q": "« Que la lune est belle ! » : مَا أَجْمَلَ ___ !",
+   "o": [
+    "الْقَمَرَ",
+    "الْقَمَرُ",
+    "الْقَمَرِ"
+   ],
+   "i": "La chose admirée est à l'accusatif.",
+   "e": "Objet de أَجْمَلَ."
+  },
+  {
+   "d": 2,
+   "q": "Comment s'écrit « de ce que » (مِنْ + مَا) ?",
+   "o": [
+    "مِمَّا",
+    "مِنْمَا",
+    "مَمَّا"
+   ],
+   "i": "Il y a une chadda.",
+   "e": "مِمَّا."
+  },
+  {
+   "d": 2,
+   "q": "Comment s'écrit « de ce que » avec عَنْ + مَا ?",
+   "o": [
+    "عَمَّا",
+    "عَنَّا",
+    "عَنْمَا"
+   ],
+   "i": "Le nûn s'assimile au mīm.",
+   "e": "عَمَّا."
+  },
+  {
+   "d": 2,
+   "q": "« Je me suis réjoui de ce que tu as dit » : فَرِحْتُ ___ قُلْتَ.",
+   "o": [
+    "بِمَا",
+    "بِمَ",
+    "بِمَنْ"
+   ],
+   "i": "Le relatif garde son alif.",
+   "e": "بِمَا."
+  },
+  {
+   "d": 2,
+   "q": "« Pourquoi ? » = لِ + مَا interrogatif, qui s'écrit…",
+   "o": [
+    "لِمَ",
+    "لِمَا",
+    "لَمَّا"
+   ],
+   "i": "L'interrogatif perd son alif.",
+   "e": "لِمَ."
+  },
+  {
+   "d": 3,
+   "q": "Que veut dire أَعْجَبَنِي مَا فَعَلْتَ ?",
+   "o": [
+    "Ce que tu as fait m'a plu",
+    "Tu n'as pas fait ce qui m'a plu",
+    "Qu'as-tu fait qui m'a plu ?"
+   ],
+   "i": "مَا + verbe = ton acte.",
+   "e": "Maṣdar."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase contient un مَا de négation ?",
+   "o": [
+    "مَا كَتَبْتُ الرِّسَالَةَ",
+    "مَا أَحْسَنَ الْخَطَّ",
+    "مَا هَذِهِ الرِّسَالَةُ؟"
+   ],
+   "i": "Un verbe à l'accompli suit مَا.",
+   "e": "Négation du passé."
+  },
+  {
+   "d": 3,
+   "q": "Écris « de ce que » (مِنْ + مَا) en un seul mot.",
+   "r": [
+    "مِمَّا",
+    "مما"
+   ],
+   "i": "Chadda sur le mīm.",
+   "e": "مِمَّا."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : j'ai compris ce que tu as dit.",
+   "m": [
+    "فَهِمْتُ",
+    "مَا",
+    "قُلْتَهُ"
+   ],
+   "fin": ".",
+   "i": "Verbe, مَا, proposition.",
+   "e": "فَهِمْتُ مَا قُلْتَهُ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : que le jardin est beau !",
+   "m": [
+    "مَا",
+    "أَجْمَلَ",
+    "الْحَدِيقَةَ"
+   ],
+   "fin": "!",
+   "i": "مَا, أَفْعَلَ, accusatif.",
+   "e": "مَا أَجْمَلَ الْحَدِيقَةَ !"
+  },
+  {
+   "d": 3,
+   "q": "Corrige : je me suis réjoui de ce que tu as dit.",
+   "f": "فَرِحْتُ بِمَ قُلْتَ.",
+   "r": [
+    "فَرِحْتُ بِمَا قُلْتَ.",
+    "فرحت بما قلت."
+   ],
+   "i": "Le relatif garde son alif.",
+   "e": "بِمَا."
+  },
+  {
+   "d": 3,
+   "q": "Corrige : j'ai appris de ce que j'ai lu.",
+   "f": "تَعَلَّمْتُ مِنْ مَا قَرَأْتُ.",
+   "r": [
+    "تَعَلَّمْتُ مِمَّا قَرَأْتُ.",
+    "تعلمت مما قرأت."
+   ],
+   "i": "Le nûn et le mīm se soudent.",
+   "e": "مِمَّا."
+  }
+ ]
+}

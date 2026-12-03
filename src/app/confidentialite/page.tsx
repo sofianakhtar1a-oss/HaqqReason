@@ -20,7 +20,7 @@ const SECTIONS: SectionTexte[] = [
   {
     titre: "Ce que le site reçoit de Google",
     paragraphes: [
-      "Le mode utilisateur (Le Calame, L'Alambic, Le Truchement, tes favoris) s'ouvre avec ton compte Google. Google transmet au site quatre informations seulement : un identifiant de compte, ton nom, ton adresse e-mail et l'adresse de ta photo de profil.",
+      "Le mode utilisateur (Le Calame, L'Alambic, Le Polyglotte, tes favoris) s'ouvre avec ton compte Google. Google transmet au site quatre informations seulement : un identifiant de compte, ton nom, ton adresse e-mail et l'adresse de ta photo de profil.",
       "Le site n'a accès ni à tes e-mails, ni à tes fichiers Google, ni à ton carnet d'adresses, et il ne connaît jamais ton mot de passe.",
     ],
   },
@@ -34,7 +34,7 @@ const SECTIONS: SectionTexte[] = [
   {
     titre: "Les points et le classement du vocabulaire",
     paragraphes: [
-      "Dans Le Truchement, chaque bonne réponse d'une séance de vocabulaire te rapporte des points. Ils sont calculés par le serveur et gardés sur ton compte, avec ta série de bonnes réponses et tes jours d'affilée.",
+      "Dans Le Polyglotte, chaque bonne réponse d'une séance de vocabulaire te rapporte des points. Ils sont calculés par le serveur et gardés sur ton compte, avec ta série de bonnes réponses et tes jours d'affilée.",
       "Tu n'apparais dans le classement que si tu le rejoins toi-même. Les autres apprenants connectés voient alors ton prénom suivi de l'initiale de ton nom, ta photo Google, tes points et tes jours d'affilée, jamais ton adresse e-mail. Tu peux quitter le classement à tout moment (« Comment gagner des points ? », puis « Quitter le classement ») : tu en disparais aussitôt, et tes points restent visibles de toi seul.",
     ],
   },
@@ -42,7 +42,7 @@ const SECTIONS: SectionTexte[] = [
     titre: "Où sont gardées tes données",
     paragraphes: [
       "Le site est hébergé par Vercel. Les comptes et leurs données sont gardés dans une base de données et un espace de stockage privé chez Supabase. Le navigateur ne lit jamais ces tables directement : seul le serveur du site y accède.",
-      "Quand tu demandes une transcription, une traduction ou une analyse de texte dans L'Alambic ou Le Truchement, le son ou le texte concerné est envoyé au service Groq le temps du traitement, puis le résultat t'est rendu.",
+      "Quand tu demandes une transcription, une traduction ou une analyse de texte dans L'Alambic ou Le Polyglotte, le son ou le texte concerné est envoyé au service Groq le temps du traitement, puis le résultat t'est rendu.",
     ],
   },
   {

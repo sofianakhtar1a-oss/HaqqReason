@@ -1,0 +1,132 @@
+{
+  "id": "ar-la-cle-du-musee",
+  "titre": "مِفْتَاحُ الْمُتْحَفِ",
+  "titreFr": "La clé du musée",
+  "auteur": "HaqqReason",
+  "niveau": "A2",
+  "genre": "Enquête",
+  "longue": true,
+  "resume": "Au Caire, Karim et Mona passent les vacances au musée où travaille leur père. Un matin, la petite clé de la vitrine d'un astrolabe ancien a disparu, la veille d'une visite importante. Un vieux gardien, une touriste curieuse, un jeune peintre… et un chat qui dort sous les vitrines : qui l'a prise ?",
+  "questions": [
+    {
+      "q": "Quel âge a Karim ?",
+      "o": [
+        "Douze ans",
+        "Dix ans",
+        "Quatorze ans"
+      ],
+      "i": "Relis la première page.",
+      "e": "Karim est un garçon intelligent de douze ans ; sa sœur Mona en a dix."
+    },
+    {
+      "q": "Quel est le métier du père de Karim et Mona ?",
+      "o": [
+        "Gardien de la salle des sciences",
+        "Directeur du musée",
+        "Peintre"
+      ],
+      "i": "Relis la première page.",
+      "e": "Leur père est le gardien de la salle des sciences, où se trouve l'astrolabe."
+    },
+    {
+      "q": "Qu'est-ce qui a disparu un matin ?",
+      "o": [
+        "La petite clé de la vitrine de l'astrolabe",
+        "L'astrolabe lui-même",
+        "Le carnet de Laura"
+      ],
+      "i": "Relis la deuxième page.",
+      "e": "Le père ne trouve plus la petite clé de la vitrine, la veille d'une visite importante."
+    },
+    {
+      "q": "Qu'a entendu le vieux gardien de nuit vers deux heures ?",
+      "o": [
+        "Un bruit métallique, puis un miaulement",
+        "Des pas dans le couloir",
+        "Une porte qui claque"
+      ],
+      "i": "Relis la quatrième page.",
+      "e": "Oncle Saleh a entendu un bruit comme le tintement du métal, puis un court miaulement."
+    },
+    {
+      "q": "Que fait la touriste Laura dans la salle ?",
+      "o": [
+        "Elle écrit et dessine dans son carnet",
+        "Elle prend des photos de la clé",
+        "Elle copie un tableau"
+      ],
+      "i": "Relis la cinquième page.",
+      "e": "Laura note tout dans un carnet bleu, parce qu'elle aime les choses anciennes."
+    },
+    {
+      "q": "Pourquoi Youssef cache-t-il une feuille derrière son dos ?",
+      "o": [
+        "C'est un dessin de l'astrolabe, cadeau pour le directeur",
+        "C'est un plan du musée",
+        "C'est un message secret"
+      ],
+      "i": "Relis la septième page.",
+      "e": "Youssef prépare en secret un beau dessin de l'astrolabe pour l'offrir au directeur."
+    },
+    {
+      "q": "Que remarque Mona par terre, près de la vitrine ?",
+      "o": [
+        "Des empreintes jaunes de pattes de chat",
+        "Des gouttes d'eau",
+        "Un morceau de verre"
+      ],
+      "i": "Relis la huitième page.",
+      "e": "Les petites empreintes jaunes ont cinq points : ce sont des pattes de chat, pas des pieds d'homme."
+    },
+    {
+      "q": "Que dit le carnet de Laura au sujet du chat ?",
+      "o": [
+        "Il aime les choses brillantes et dort dans son panier",
+        "Il déteste les enfants",
+        "Il sait ouvrir les portes"
+      ],
+      "i": "Relis la neuvième page.",
+      "e": "Laura a écrit que le chat aime les choses brillantes et dort dans son panier."
+    },
+    {
+      "q": "Où les enfants retrouvent-ils la clé ?",
+      "o": [
+        "Sous la queue du chat, dans son panier",
+        "Dans la poche de Youssef",
+        "Derrière le tableau du Nil"
+      ],
+      "i": "Relis la dixième page.",
+      "e": "Michmich dort dans son panier, à côté de la vitrine, et la clé brille sous sa queue."
+    },
+    {
+      "q": "Comment la clé est-elle arrivée dans le panier ?",
+      "o": [
+        "Le père l'avait posée sur la vitrine et le chat a sauté dessus",
+        "Le gardien l'y a cachée",
+        "Laura l'a prise puis rendue"
+      ],
+      "i": "Relis la onzième page.",
+      "e": "Le père a posé la clé sur la vitrine et l'a oubliée ; la nuit, le chat a joué avec elle et elle est tombée."
+    },
+    {
+      "q": "Que donne le directeur à Karim et à Mona ?",
+      "o": [
+        "Deux petits astrolabes en bois",
+        "Deux livres anciens",
+        "Deux clés en cuivre"
+      ],
+      "i": "Relis la treizième page.",
+      "e": "Le directeur leur offre deux petits astrolabes en bois."
+    },
+    {
+      "q": "À quoi servait l'astrolabe ?",
+      "o": [
+        "À mesurer la hauteur du soleil et des étoiles",
+        "À ouvrir les vitrines",
+        "À dessiner des cartes de la ville"
+      ],
+      "i": "Relis la dernière page.",
+      "e": "Les savants mesuraient avec lui la hauteur du soleil et des étoiles pour connaître l'heure et la direction."
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+4 | أَنَّ | que | conj | A1 | anna | - | عَلِمْتُ أَنَّ الْمَدْرَسَةَ مُغْلَقَةٌ. | J'ai appris que l'école est fermée.
+6 | أَنْ | que, de (devant un verbe au subjonctif) | conj | A1 | an | - | أُرِيدُ أَنْ أَقْرَأَ كِتَابًا. | Je veux lire un livre.
+13 | الَّذِي | qui, que (relatif masculin) | pron | A1 | alladhī | - | هٰذَا هُوَ الرَّجُلُ الَّذِي سَاعَدَنِي. | Voici l'homme qui m'a aidé.
+24 | قَدْ | déjà, peut-être | det | A1 | qad | - | قَدْ وَصَلَ الْوَلَدُ إِلَى الْبَيْتِ. | Le garçon est déjà arrivé à la maison.
+33 | كَمَا | comme, de même que | conj | A1 | kamā | - | كَمَا قُلْتُ لَكَ، الْوَقْتُ مُهِمٌّ. | Comme je te l'ai dit, le temps est important.
+43 | النَّاسُ | les gens, les hommes | n | A1 | an-nās | - | النَّاسُ يَذْهَبُونَ إِلَى السُّوقِ صَبَاحًا. | Les gens vont au marché le matin.
+46 | آخَرُ | autre | adj | A1 | ākhar | أُخْرَى · آخَرُونَ | أُرِيدُ كِتَابًا آخَرَ. | Je veux un autre livre.
+51 | كَ | comme | prep | A1 | ka | - | هُوَ طَوِيلٌ كَأَبِيهِ. | Il est grand comme son père.
+53 | إِنَّ | certes, en vérité | det | A1 | inna | - | إِنَّ اللّٰهَ غَفُورٌ رَحِيمٌ. | Certes, Allah est Pardonneur et Miséricordieux.
+54 | إِنْ | si (condition) | conj | A1 | in | - | إِنْ تَدْرُسْ تَنْجَحْ. | Si tu étudies, tu réussiras.
+55 | غَيْرٌ | autre que, non-, sans | n | A1 | ghayr | - | هٰذَا الْحَلُّ غَيْرُ مُمْكِنٍ. | Cette solution n'est pas possible.
+56 | بَعْضٌ | quelques-uns, une partie de | n | A1 | baʿḍ | - | بَعْضُ النَّاسِ يَسْكُنُونَ فِي الْقُرَى. | Certaines personnes habitent dans les villages.
+57 | أَكْثَرُ | plus, la plupart | adj | A1 | akthar | - | أَكْثَرُ النَّاسِ يُحِبُّونَ الْقَهْوَةَ. | La plupart des gens aiment le café.
+59 | لَقَدْ | certes, déjà | det | A1 | laqad | - | لَقَدْ كَتَبَ الْوَلَدُ رِسَالَةً طَوِيلَةً. | Le garçon a bel et bien écrit une longue lettre.
+61 | حَيْثُ | où, là où | adv | A1 | ḥaythu | - | ذَهَبْتُ حَيْثُ يَعْمَلُ أَبِي. | Je suis allé là où travaille mon père.
+64 | بَيْنَمَا | tandis que, pendant que | conj | A1 | baynamā | - | بَيْنَمَا كُنْتُ أَقْرَأُ، دَخَلَ أَخِي. | Pendant que je lisais, mon frère est entré.
+66 | خِلَالَ | pendant, au cours de | prep | A1 | khilāl | - | سَافَرْنَا خِلَالَ الصَّيْفِ. | Nous avons voyagé pendant l'été.
+74 | هٰؤُلَاءِ | ces, ceux-ci | pron | A1 | hāʾulāʾ | - | هٰؤُلَاءِ الطُّلَّابُ مُجْتَهِدُونَ. | Ces étudiants sont studieux.
+75 | أُولٰئِكَ | ceux-là | pron | A1 | ulāʾik | - | أُولٰئِكَ الْعُمَّالُ يَعْمَلُونَ بِجِدٍّ. | Ces ouvriers-là travaillent avec zèle.
+76 | الَّتِي | qui, que (relatif féminin) | pron | A1 | allatī | - | هٰذِهِ هِيَ السَّيَّارَةُ الَّتِي اِشْتَرَيْتُهَا. | Voici la voiture que j'ai achetée.
+77 | الَّذِينَ | qui, ceux qui (pluriel masculin) | pron | A1 | alladhīn | - | الَّذِينَ يَدْرُسُونَ بِجِدٍّ يَنْجَحُونَ. | Ceux qui étudient avec sérieux réussissent.
+85 | أَيُّ | quel, lequel | pron | A1 | ayy | - | أَيَّ كِتَابٍ تُرِيدُ؟ | Quel livre veux-tu ?
+87 | لِذٰلِكَ | c'est pourquoi, donc | conj | A1 | lidhālik | - | كُنْتُ مَرِيضًا، لِذٰلِكَ بَقِيتُ فِي الْبَيْتِ. | J'étais malade, c'est pourquoi je suis resté à la maison.
+90 | هُنَّ | elles | pron | A1 | hunna | - | هُنَّ يَدْرُسْنَ فِي الْمَكْتَبَةِ. | Elles étudient à la bibliothèque.
+96 | دَاخِلَ | à l'intérieur de | prep | A1 | dākhil | - | الْأَطْفَالُ يَلْعَبُونَ دَاخِلَ الْبَيْتِ. | Les enfants jouent à l'intérieur de la maison.
+97 | خَارِجَ | à l'extérieur de | prep | A1 | khārij | - | يَنْتَظِرُنِي أَخِي خَارِجَ الْمَدْرَسَةِ. | Mon frère m'attend à l'extérieur de l'école.
+98 | حَوْلَ | autour de, au sujet de | prep | A1 | ḥawl | - | يَجْلِسُ الْأَوْلَادُ حَوْلَ الطَّاوِلَةِ. | Les garçons sont assis autour de la table.
+99 | ضِدَّ | contre | prep | A1 | ḍidd | - | يَلْعَبُ فَرِيقُنَا ضِدَّ فَرِيقٍ قَوِيٍّ. | Notre équipe joue contre une équipe forte.
+100 | نَحْوَ | vers, environ | prep | A1 | naḥw | - | ذَهَبْنَا نَحْوَ الْبَحْرِ. | Nous sommes allés vers la mer.
+101 | لَدَى | auprès de, chez | prep | A1 | ladā | - | لَدَى أَخِي كُتُبٌ كَثِيرَةٌ. | Mon frère a beaucoup de livres.
+102 | سِوَى | sauf, hormis, autre que | prep | A1 | siwā | - | لَمْ يَحْضُرْ سِوَى طَالِبٍ وَاحِدٍ. | Seul un étudiant est venu.
+103 | عَبْرَ | à travers, par | prep | A1 | ʿabr | - | نَتَحَدَّثُ عَبْرَ الْهَاتِفِ. | Nous parlons par téléphone.
+104 | مِثْلٌ | semblable, pareil, comme | n | A1 | mithl | - | عِنْدِي سَيَّارَةٌ مِثْلُ سَيَّارَتِكَ. | J'ai une voiture comme la tienne.
+105 | أَحَدٌ | quelqu'un, un, aucun | n | A1 | aḥad | - | هَلْ جَاءَ أَحَدٌ؟ | Quelqu'un est-il venu ?
+106 | شَيْءٌ | chose, quelque chose | n | A1 | shayʾ | أَشْيَاءُ | أُرِيدُ أَنْ أَقُولَ لَكَ شَيْئًا. | Je veux te dire quelque chose.
+107 | أَمْرٌ | affaire, ordre, chose | n | A1 | amr | أُمُورٌ | هٰذَا أَمْرٌ مُهِمٌّ جِدًّا لِلْجَمِيعِ. | C'est une affaire très importante pour tous.
+121 | أَصْبَحَ | devenir, se retrouver au matin | v | A1 | aṣbaḥa | يُصْبِحُ · إِصْبَاحٌ | أَصْبَحَ الْجَوُّ بَارِدًا. | Le temps est devenu froid.
+122 | صَارَ | devenir | v | A1 | ṣāra | يَصِيرُ · صَيْرُورَةٌ | صَارَ الْوَلَدُ طَبِيبًا. | Le garçon est devenu médecin.
+123 | ظَلَّ | rester, continuer à être | v | A1 | ẓalla | يَظَلُّ | ظَلَّ الْبَابُ مَفْتُوحًا. | La porte est restée ouverte.
+131 | جَعَلَ | faire, rendre, mettre | v | A1 | jaʿala | يَجْعَلُ · جَعْلٌ | جَعَلَتِ الْأُمُّ الْغُرْفَةَ نَظِيفَةً. | La mère a rendu la chambre propre.
+137 | حَدَثَ | se produire, arriver | v | A1 | ḥadatha | يَحْدُثُ · حُدُوثٌ | مَاذَا حَدَثَ فِي الْمَدِينَةِ؟ | Que s'est-il passé dans la ville ?
+138 | مَاتَ | mourir | v | A1 | māta | يَمُوتُ · مَوْتٌ | مَاتَ الشَّيْخُ بَعْدَ مَرَضٍ طَوِيلٍ. | Le vieillard est mort après une longue maladie.
+149 | رَجُلٌ | homme | n | A1 | rajul | رِجَالٌ | جَاءَ رَجُلٌ إِلَى بَيْتِنَا. | Un homme est venu chez nous.
+150 | اِمْرَأَةٌ | femme | n | A1 | imraʾa | نِسَاءٌ · نِسْوَةٌ | تَقِفُ اِمْرَأَةٌ أَمَامَ الْبَابِ. | Une femme se tient devant la porte.
+165 | جَانِبٌ | côté | n | A1 | jānib | جَوَانِبُ | جَلَسَ أَخِي إِلَى جَانِبِي. | Mon frère s'est assis à côté de moi.
+168 | نَوْعٌ | sorte, genre | n | A1 | nawʿ | أَنْوَاعٌ | أَيَّ نَوْعٍ مِنَ الْفَاكِهَةِ تُحِبُّ؟ | Quelle sorte de fruit aimes-tu ?
+169 | حَالٌ | état, situation | n | A1 | ḥāl | أَحْوَالٌ | كَيْفَ حَالُكَ يَا أَخِي؟ | Comment vas-tu, mon frère ?
+170 | سَبَبٌ | cause, raison | n | A1 | sabab | أَسْبَابٌ | مَا سَبَبُ تَأَخُّرِكَ؟ | Quelle est la raison de ton retard ?
+172 | عَالَمٌ | monde | n | A1 | ʿālam | عَوَالِمُ | يَعِيشُ فِي هٰذَا الْعَالَمِ مَلَايِينُ النَّاسِ. | Des millions de gens vivent dans ce monde.
+173 | دِينٌ | religion | n | A1 | dīn | أَدْيَانٌ | الْإِسْلَامُ دِينُ السَّلَامِ. | L'islam est la religion de la paix.
+174 | قُرْآنٌ | Coran | n | A1 | qurʾān | - | أَقْرَأُ الْقُرْآنَ كُلَّ يَوْمٍ. | Je lis le Coran chaque jour.
+187 | آخِرٌ | dernier | adj | A1 | ākhir | آخِرَةٌ · آخِرُونَ | هٰذَا آخِرُ يَوْمٍ فِي الشَّهْرِ. | C'est le dernier jour du mois.
+188 | كَامِلٌ | complet, entier | adj | A1 | kāmil | كَامِلَةٌ · كَامِلُونَ | قَرَأْتُ الْكِتَابَ كَامِلًا فِي يَوْمٍ وَاحِدٍ. | J'ai lu le livre en entier en un seul jour.
+189 | عَامٌّ | général, public | adj | A1 | ʿāmm | عَامَّةٌ | الْحَدِيقَةُ الْعَامَّةُ مَفْتُوحَةٌ لِلْجَمِيعِ. | Le jardin public est ouvert à tous.
+190 | خَاصٌّ | particulier, privé | adj | A1 | khāṣṣ | خَاصَّةٌ | لِكُلِّ طَالِبٍ مِفْتَاحٌ خَاصٌّ. | Chaque étudiant a une clé personnelle.
+201 | إِنْسَانٌ | être humain, homme | n | A1 | insān | أُنَاسٌ | الْإِنْسَانُ يَتَعَلَّمُ مِنْ أَخْطَائِهِ. | L'être humain apprend de ses erreurs.
+230 | وَضَعَ | poser, mettre | v | A1 | waḍaʿa | يَضَعُ · وَضْعٌ | وَضَعَتِ الْأُمُّ الْخُبْزَ عَلَى الطَّاوِلَةِ. | La mère a posé le pain sur la table.
+231 | تَرَكَ | laisser, quitter | v | A1 | taraka | يَتْرُكُ · تَرْكٌ | تَرَكَ الطَّالِبُ كِتَابَهُ فِي الْبَيْتِ. | L'étudiant a laissé son livre à la maison.
+243 | سَقَطَ | tomber | v | A1 | saqaṭa | يَسْقُطُ · سُقُوطٌ | سَقَطَ الطِّفْلُ عَلَى الْأَرْضِ. | L'enfant est tombé par terre.
+245 | مَرَّ | passer | v | A1 | marra | يَمُرُّ · مُرُورٌ | مَرَّ الْوَقْتُ بِسُرْعَةٍ. | Le temps est passé vite.
+249 | قَتَلَ | tuer | v | A1 | qatala | يَقْتُلُ · قَتْلٌ | قَتَلَ الْأَسَدُ الْغَزَالَةَ. | Le lion a tué la gazelle.
+250 | ضَرَبَ | frapper | v | A1 | ḍaraba | يَضْرِبُ · ضَرْبٌ | ضَرَبَ اللَّاعِبُ الْكُرَةَ بِقَدَمِهِ. | Le joueur a frappé le ballon du pied.
+251 | خَافَ | avoir peur, craindre | v | A1 | khāfa | يَخَافُ · خَوْفٌ | يَخَافُ الطِّفْلُ مِنَ الظَّلَامِ. | L'enfant a peur de l'obscurité.
+257 | سَمَّى | nommer, appeler | v | A1 | sammā | يُسَمِّي · تَسْمِيَةٌ | سَمَّى الرَّجُلُ اِبْنَهُ عُمَرَ. | L'homme a appelé son fils Omar.
+264 | وَجَبَ | être obligatoire, devoir | v | A1 | wajaba | يَجِبُ · وُجُوبٌ | وَجَبَ عَلَى الْمُسْلِمِ أَنْ يَصُومَ رَمَضَانَ. | Il est obligatoire pour le musulman de jeûner le mois de Ramadan.
+273 | صَدِيقٌ | ami | n | A1 | ṣadīq | أَصْدِقَاءُ | صَدِيقِي يَسْكُنُ بِجَانِبِ الْمَسْجِدِ. | Mon ami habite à côté de la mosquée.
+275 | شَابٌّ | jeune homme | n | A1 | shābb | شَبَابٌ · شُبَّانٌ | الشَّابُّ يَعْمَلُ فِي الْمَصْنَعِ. | Le jeune homme travaille à l'usine.
+276 | شَيْخٌ | cheikh, vieillard | n | A1 | shaykh | شُيُوخٌ · مَشَايِخُ | جَلَسَ الشَّيْخُ فِي الْمَسْجِدِ بَعْدَ الصَّلَاةِ. | Le cheikh s'est assis dans la mosquée après la prière.
+297 | حَيَوَانٌ | animal | n | A1 | ḥayawān | حَيَوَانَاتٌ | الْأَسَدُ حَيَوَانٌ قَوِيٌّ. | Le lion est un animal fort.
+300 | صَوْتٌ | voix, son | n | A1 | ṣawt | أَصْوَاتٌ | سَمِعْتُ صَوْتًا قَوِيًّا فِي اللَّيْلِ. | J'ai entendu un bruit fort dans la nuit.
+325 | شَدِيدٌ | intense, violent, fort | adj | A1 | shadīd | شَدِيدَةٌ · أَشِدَّاءُ | هُنَاكَ بَرْدٌ شَدِيدٌ فِي الشِّتَاءِ. | Il y a un froid intense en hiver.
+326 | حُرٌّ | libre | adj | A1 | ḥurr | حُرَّةٌ · أَحْرَارٌ | الطَّائِرُ حُرٌّ فِي السَّمَاءِ. | L'oiseau est libre dans le ciel.
+329 | مَوْجُودٌ | présent, existant | adj | A1 | mawjūd | مَوْجُودَةٌ · مَوْجُودُونَ | الْمُدِيرُ مَوْجُودٌ فِي مَكْتَبِهِ. | Le directeur est présent dans son bureau.
+330 | مُمْكِنٌ | possible | adj | A1 | mumkin | مُمْكِنَةٌ · مُمْكِنُونَ | هَلْ مِنَ الْمُمْكِنِ أَنْ أَدْخُلَ؟ | Est-il possible que j'entre ?
+331 | ضَرُورِيٌّ | nécessaire | adj | A1 | ḍarūrī | ضَرُورِيَّةٌ · ضَرُورِيُّونَ | الْمَاءُ ضَرُورِيٌّ لِلْحَيَاةِ. | L'eau est nécessaire à la vie.
+332 | مُخْتَلِفٌ | différent | adj | A1 | mukhtalif | مُخْتَلِفَةٌ · مُخْتَلِفُونَ | النَّاسُ مُخْتَلِفُونَ فِي طِبَاعِهِمْ. | Les gens sont différents par leur caractère.
+351 | كَثِيرًا | beaucoup, souvent | adv | A1 | kathīran | - | يُسَافِرُ أَبِي كَثِيرًا. | Mon père voyage souvent.
+352 | قَلِيلًا | un peu, peu | adv | A1 | qalīlan | - | أَنَامُ قَلِيلًا فِي النَّهَارِ. | Je dors un peu pendant la journée.
+354 | بَعْدَ ذٰلِكَ | ensuite, après cela | adv | A1 | baʿda dhālik | - | صَلَّيْنَا، وَبَعْدَ ذٰلِكَ أَكَلْنَا. | Nous avons prié, et après cela nous avons mangé.
+355 | ثَمَّةَ | il y a, il existe | adv | A1 | thamma | - | ثَمَّةَ مُشْكِلَةٌ فِي الْجِهَازِ. | Il y a un problème dans l'appareil.
+356 | تَقْرِيبًا | environ, presque | adv | A1 | taqrīban | - | وَصَلْنَا بَعْدَ سَاعَتَيْنِ تَقْرِيبًا. | Nous sommes arrivés après environ deux heures.
+364 | مُشْكِلَةٌ | problème | n | A1 | mushkila | مَشَاكِلُ · مُشْكِلَاتٌ | عِنْدِي مُشْكِلَةٌ فِي الْعَمَلِ. | J'ai un problème au travail.
+367 | فِكْرَةٌ | idée | n | A1 | fikra | أَفْكَارٌ | عِنْدِي فِكْرَةٌ جَيِّدَةٌ لِلرِّحْلَةِ. | J'ai une bonne idée pour le voyage.
+368 | مَوْضُوعٌ | sujet | n | A1 | mawḍūʿ | مَوَاضِيعُ · مَوْضُوعَاتٌ | مَا مَوْضُوعُ الدَّرْسِ الْيَوْمَ؟ | Quel est le sujet du cours aujourd'hui ?
+380 | حَاضِرٌ | présent | n | A1 | ḥāḍir | - | نَعِيشُ فِي الْحَاضِرِ وَنَتَعَلَّمُ مِنَ الْمَاضِي. | Nous vivons dans le présent et nous apprenons du passé.
+381 | بِدَايَةٌ | début | n | A1 | bidāya | بِدَايَاتٌ | فِي بِدَايَةِ الْعَامِ نَبْدَأُ دُرُوسًا جَدِيدَةً. | Au début de l'année, nous commençons de nouveaux cours.
+382 | نِهَايَةٌ | fin | n | A1 | nihāya | نِهَايَاتٌ | نَصِلُ إِلَى الْمَدِينَةِ فِي نِهَايَةِ الْأُسْبُوعِ. | Nous arrivons en ville à la fin de la semaine.
+383 | وَسَطٌ | milieu, centre | n | A1 | wasaṭ | أَوْسَاطٌ | الْمَسْجِدُ فِي وَسَطِ الْقَرْيَةِ. | La mosquée est au centre du village.
+384 | جُزْءٌ | partie | n | A1 | juzʾ | أَجْزَاءٌ | قَرَأْتُ جُزْءًا مِنَ الْكِتَابِ. | J'ai lu une partie du livre.
+390 | فَرْقٌ | différence | n | A1 | farq | فُرُوقٌ | مَا الْفَرْقُ بَيْنَ الْكَلِمَتَيْنِ؟ | Quelle est la différence entre les deux mots ?
+391 | مِثَالٌ | exemple, modèle | n | A1 | mithāl | أَمْثِلَةٌ | أَعْطِنِي مِثَالًا مِنَ الْحَيَاةِ. | Donne-moi un exemple tiré de la vie.
+392 | طَرِيقَةٌ | méthode, manière | n | A1 | ṭarīqa | طَرَائِقُ · طُرُقٌ | هٰذِهِ طَرِيقَةٌ سَهْلَةٌ لِلْحِفْظِ. | C'est une méthode facile pour mémoriser.
+394 | حَرَكَةٌ | mouvement | n | A1 | ḥaraka | حَرَكَاتٌ | لَاحَظْتُ حَرَكَةً غَرِيبَةً خَلْفَ الشَّجَرَةِ. | J'ai remarqué un mouvement étrange derrière l'arbre.
+404 | حُقُوقٌ | droits | n | A1 | ḥuqūq | - | لِكُلِّ إِنْسَانٍ حُقُوقٌ وَوَاجِبَاتٌ. | Tout être humain a des droits et des devoirs.
+408 | ثَقَافَةٌ | culture | n | A1 | thaqāfa | ثَقَافَاتٌ | لِكُلِّ بَلَدٍ ثَقَافَتُهُ الْخَاصَّةُ. | Chaque pays a sa propre culture.
+411 | فَنٌّ | art | n | A1 | fann | فُنُونٌ | أُحِبُّ فَنَّ الْخَطِّ الْعَرَبِيِّ. | J'aime l'art de la calligraphie arabe.
+412 | مُوسِيقَى | musique | n | A1 | mūsīqā | - | تَدْرُسُ أُخْتِي الْمُوسِيقَى فِي الْجَامِعَةِ. | Ma sœur étudie la musique à l'université.
+419 | تَعَبٌ | fatigue | n | A1 | taʿab | - | أَشْعُرُ بِتَعَبٍ شَدِيدٍ بَعْدَ الْعَمَلِ. | Je ressens une grande fatigue après le travail.
+420 | حُبٌّ | amour | n | A1 | ḥubb | - | حُبُّ الْأُمِّ لِأَوْلَادِهَا كَبِيرٌ. | L'amour d'une mère pour ses enfants est grand.
+424 | حُلْمٌ | rêve | n | A1 | ḥulm | أَحْلَامٌ | حُلْمُ أَخِي أَنْ يَصِيرَ طَبِيبًا. | Le rêve de mon frère est de devenir médecin.
+425 | سِرٌّ | secret | n | A1 | sirr | أَسْرَارٌ | أَنَا أَحْفَظُ سِرَّ صَدِيقِي. | Je garde le secret de mon ami.
+435 | مُؤْمِنٌ | croyant | n | A1 | muʾmin | مُؤْمِنُونَ | الْمُؤْمِنُ يُحِبُّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ. | Le croyant aime pour son frère ce qu'il aime pour lui-même.
+436 | كَافِرٌ | mécréant, infidèle | n | A1 | kāfir | كَافِرُونَ · كُفَّارٌ | الْكَافِرُ ضِدُّ الْمُؤْمِنِ. | Le mécréant est l'opposé du croyant.
+439 | شَيْطَانٌ | Satan, démon | n | A1 | shayṭān | شَيَاطِينُ | نَسْتَعِيذُ بِاللّٰهِ مِنَ الشَّيْطَانِ الرَّجِيمِ. | Nous cherchons refuge auprès d'Allah contre Satan le maudit.
+440 | ذَنْبٌ | péché, faute | n | A1 | dhanb | ذُنُوبٌ | يَغْفِرُ اللّٰهُ الذُّنُوبَ لِمَنْ تَابَ. | Allah pardonne les péchés à celui qui se repent.
+444 | سُورَةٌ | sourate | n | A1 | sūra | سُوَرٌ | أَحْفَظُ سُورَةَ الْفَاتِحَةِ. | Je connais par cœur la sourate al-Fātiḥa.
+445 | حَدِيثٌ | hadith, discours, propos | n | A1 | ḥadīth | أَحَادِيثُ | قَرَأْنَا حَدِيثًا عَنِ الصِّدْقِ. | Nous avons lu un hadith sur la sincérité.
+448 | صِيَامٌ | jeûne | n | A1 | ṣiyām | - | الصِّيَامُ رُكْنٌ مِنْ أَرْكَانِ الْإِسْلَامِ. | Le jeûne est l'un des piliers de l'islam.
+453 | ضَلَالٌ | égarement | n | A1 | ḍalāl | - | نَسْأَلُ اللّٰهَ أَنْ يَحْفَظَنَا مِنَ الضَّلَالِ. | Nous demandons à Allah de nous préserver de l'égarement.
+455 | شَرِيعَةٌ | loi religieuse, charia | n | A1 | sharīʿa | شَرَائِعُ | تَقُومُ الشَّرِيعَةُ عَلَى الْعَدْلِ وَالرَّحْمَةِ. | La loi religieuse repose sur la justice et la miséricorde.
+456 | وَحْيٌ | révélation | n | A1 | waḥy | - | نَزَلَ الْوَحْيُ عَلَى النَّبِيِّ فِي غَارِ حِرَاءٍ. | La révélation est descendue sur le Prophète dans la grotte de Hira.
+459 | إِذْ | quand, alors que, puisque | conj | A1 | idh | - | جَلَسْتُ فِي الْحَدِيقَةِ إِذْ جَاءَ صَدِيقِي. | J'étais assis au jardin quand mon ami est venu.
+460 | كَيْ | afin de, pour que | conj | A1 | kay | - | دَرَسْتُ كَيْ أَنْجَحَ. | J'ai étudié pour réussir.
+461 | لَعَلَّ | peut-être, il se peut que | det | A1 | laʿalla | - | لَعَلَّ الطَّقْسَ جَمِيلٌ غَدًا. | Peut-être que le temps sera beau demain.
+462 | رُبَّمَا | peut-être | adv | A1 | rubbamā | - | رُبَّمَا أَزُورُكَ غَدًا. | Peut-être te rendrai-je visite demain.
+463 | كَأَنَّ | comme si | conj | A1 | kaʾanna | - | يَتَكَلَّمُ كَأَنَّهُ يَعْرِفُ كُلَّ شَيْءٍ. | Il parle comme s'il savait tout.
+464 | أَمَّا | quant à | conj | A1 | ammā | - | أَمَّا أَنَا فَأُحِبُّ الْقَهْوَةَ. | Quant à moi, j'aime le café.
+465 | إِذًا | donc, alors | adv | A1 | idhan | - | أَنْتَ مَرِيضٌ، إِذًا اِبْقَ فِي الْبَيْتِ. | Tu es malade, donc reste à la maison.
+466 | كَذٰلِكَ | de même, ainsi | adv | A1 | kadhālik | - | أَنَا مُتْعَبٌ وَكَذٰلِكَ أَخِي. | Je suis fatigué, et mon frère aussi.
+467 | هٰكَذَا | ainsi, de cette manière | adv | A1 | hākadhā | - | هٰكَذَا نَكْتُبُ الْكَلِمَةَ. | C'est ainsi que nous écrivons le mot.
+468 | لَمَّا | quand, lorsque | conj | A1 | lammā | - | لَمَّا وَصَلْتُ، كَانَ الْجَمِيعُ نَائِمِينَ. | Quand je suis arrivé, tout le monde dormait.
+469 | كُلَّمَا | chaque fois que, plus... plus | conj | A1 | kullamā | - | كُلَّمَا قَرَأْتُ تَعَلَّمْتُ أَكْثَرَ. | Chaque fois que je lis, j'apprends davantage.
+470 | بَعْدَمَا | après que | conj | A1 | baʿdamā | - | أَكَلْنَا بَعْدَمَا صَلَّيْنَا. | Nous avons mangé après avoir prié.
+471 | مَهْمَا | quoi que, quel que soit | det | A1 | mahmā | - | مَهْمَا قَالَ النَّاسُ، سَأَصْبِرُ. | Quoi que disent les gens, je patienterai.
+472 | رَغْمَ | malgré | prep | A1 | raghm | - | سَافَرْنَا رَغْمَ الْمَطَرِ الشَّدِيدِ. | Nous avons voyagé malgré la forte pluie.
+473 | وَرَاءَ | derrière, au-delà de | prep | A1 | warāʾ | - | يَقِفُ الْوَلَدُ وَرَاءَ الْبَابِ. | Le garçon se tient derrière la porte.
+474 | أَثْنَاءَ | pendant, au cours de | prep | A1 | athnāʾ | - | أَثْنَاءَ الرِّحْلَةِ نَظَرْنَا إِلَى الْجِبَالِ. | Pendant le voyage, nous avons regardé les montagnes.
+475 | طِوَالَ | tout au long de, durant | prep | A1 | ṭiwāl | - | عَمِلَ أَبِي طِوَالَ النَّهَارِ. | Mon père a travaillé toute la journée.
+476 | بِسَبَبِ | à cause de | prep | A1 | bisabab | - | تَأَخَّرْنَا بِسَبَبِ الزِّحَامِ. | Nous avons été en retard à cause de la foule.
+477 | بِوَاسِطَةِ | au moyen de, par l'intermédiaire de | prep | A1 | biwāsiṭa | - | نُرْسِلُ الرِّسَالَةَ بِوَاسِطَةِ الْبَرِيدِ. | Nous envoyons la lettre par la poste.
+478 | عَلَى الرَّغْمِ مِنْ | malgré | expr | A1 | ʿalā ar-raghm min | - | خَرَجْنَا عَلَى الرَّغْمِ مِنَ الْبَرْدِ. | Nous sommes sortis malgré le froid.
+479 | مِنْ أَجْلِ | pour, à cause de | expr | A1 | min ajl | - | أَعْمَلُ مِنْ أَجْلِ أُسْرَتِي. | Je travaille pour ma famille.
+480 | بِالنِّسْبَةِ إِلَى | par rapport à, quant à | expr | A1 | bin-nisba ilā | - | بِالنِّسْبَةِ إِلَيَّ، الْعِلْمُ أَهَمُّ مِنَ الْمَالِ. | Pour moi, le savoir est plus important que l'argent.
+481 | بِالْإِضَافَةِ إِلَى | en plus de, outre | expr | A1 | bil-iḍāfa ilā | - | بِالْإِضَافَةِ إِلَى الْعَرَبِيَّةِ، أَتَعَلَّمُ الْإِنْجِلِيزِيَّةَ. | En plus de l'arabe, j'apprends l'anglais.
+482 | حَصَلَ | obtenir, se produire | v | A1 | ḥaṣala | يَحْصُلُ · حُصُولٌ | حَصَلَ الطَّالِبُ عَلَى شَهَادَةٍ. | L'étudiant a obtenu un diplôme.
+483 | تَمَّ | s'achever, être accompli | v | A1 | tamma | يَتِمُّ · تَمَامٌ | تَمَّ الْعَمَلُ فِي الْوَقْتِ الْمُحَدَّدِ. | Le travail a été achevé dans le temps fixé.
+484 | اِنْتَهَى | finir, se terminer | v | A1 | intahā | يَنْتَهِي · اِنْتِهَاءٌ | اِنْتَهَى الْحَفْلُ مُتَأَخِّرًا. | La fête s'est terminée tard.
+485 | اِسْتَمَرَّ | continuer, durer | v | A1 | istamarra | يَسْتَمِرُّ · اِسْتِمْرَارٌ | اِسْتَمَرَّ الْمَطَرُ ثَلَاثَةَ أَيَّامٍ. | La pluie a duré trois jours.
+486 | أَعْلَنَ | annoncer, déclarer | v | A1 | aʿlana | يُعْلِنُ · إِعْلَانٌ | أَعْلَنَتِ الْمَدْرَسَةُ مَوْعِدَ الرِّحْلَةِ. | L'école a annoncé la date du voyage.
+487 | تَحَدَّثَ | parler, s'entretenir | v | A1 | taḥaddatha | يَتَحَدَّثُ · تَحَدُّثٌ | تَحَدَّثَ الْمُعَلِّمُ عَنِ الصِّدْقِ. | L'enseignant a parlé de la sincérité.
+489 | قَرَّرَ | décider | v | A1 | qarrara | يُقَرِّرُ · تَقْرِيرٌ | قَرَّرْتُ أَنْ أَدْرُسَ الطِّبَّ. | J'ai décidé d'étudier la médecine.
+490 | أَكَّدَ | confirmer, affirmer | v | A1 | akkada | يُؤَكِّدُ · تَأْكِيدٌ | أَكَّدَ الطَّبِيبُ أَنَّ الْمَرِيضَ بِخَيْرٍ. | Le médecin a confirmé que le malade va bien.
+491 | اِعْتَبَرَ | considérer | v | A1 | iʿtabara | يَعْتَبِرُ · اِعْتِبَارٌ | اِعْتَبَرْتُ صَدِيقِي أَخًا لِي. | J'ai considéré mon ami comme un frère.
+493 | أَضَافَ | ajouter | v | A1 | aḍāfa | يُضِيفُ · إِضَافَةٌ | أَضَافَتْ أُمِّي مِلْحًا إِلَى الطَّعَامِ. | Ma mère a ajouté du sel à la nourriture.
+494 | بَيَّنَ | montrer, expliquer | v | A1 | bayyana | يُبَيِّنُ · تَبْيِينٌ | بَيَّنَ الطَّبِيبُ لِلْمَرِيضِ طَرِيقَةَ الْعِلَاجِ. | Le médecin a expliqué au malade la manière de se soigner.
+496 | عَرَضَ | présenter, exposer | v | A1 | ʿaraḍa | يَعْرِضُ · عَرْضٌ | عَرَضَ التَّاجِرُ بِضَاعَتَهُ فِي السُّوقِ. | Le commerçant a exposé sa marchandise au marché.
+497 | أَصَابَ | atteindre, frapper, avoir raison | v | A1 | aṣāba | يُصِيبُ · إِصَابَةٌ | أَصَابَ السَّهْمُ الْهَدَفَ. | La flèche a atteint la cible.
+501 | اِنْتَقَلَ | se déplacer, déménager, passer à | v | A1 | intaqala | يَنْتَقِلُ · اِنْتِقَالٌ | اِنْتَقَلَتْ عَائِلَتُنَا إِلَى مَدِينَةٍ أُخْرَى. | Notre famille a déménagé dans une autre ville.
+505 | أَجْرَى | effectuer, mener (une opération) | v | A1 | ajrā | يُجْرِي · إِجْرَاءٌ | أَجْرَى الطَّبِيبُ عَمَلِيَّةً نَاجِحَةً. | Le médecin a effectué une opération réussie.
+507 | أَسْرَعَ | se dépêcher, accélérer | v | A1 | asraʿa | يُسْرِعُ · إِسْرَاعٌ | أَسْرَعَ الْوَلَدُ إِلَى الْمَدْرَسَةِ. | Le garçon s'est dépêché d'aller à l'école.
+508 | أَصْلَحَ | réparer, réformer | v | A1 | aṣlaḥa | يُصْلِحُ · إِصْلَاحٌ | أَصْلَحَ أَبِي الدَّرَّاجَةَ. | Mon père a réparé le vélo.
+509 | أَظْهَرَ | montrer, faire apparaître | v | A1 | aẓhara | يُظْهِرُ · إِظْهَارٌ | أَظْهَرَ الْوَلَدُ شَجَاعَةً كَبِيرَةً. | Le garçon a montré un grand courage.
+510 | أَعَادَ | rendre, refaire, répéter | v | A1 | aʿāda | يُعِيدُ · إِعَادَةٌ | أَعَادَ الطَّالِبُ الْكِتَابَ إِلَى الْمَكْتَبَةِ. | L'étudiant a rendu le livre à la bibliothèque.
+512 | أَكْمَلَ | achever, compléter | v | A1 | akmala | يُكْمِلُ · إِكْمَالٌ | أَكْمَلْنَا الْعَمَلَ قَبْلَ الْمَسَاءِ. | Nous avons terminé le travail avant le soir.
+513 | أَمْسَكَ | tenir, attraper | v | A1 | amsaka | يُمْسِكُ · إِمْسَاكٌ | أَمْسَكَتِ الْبِنْتُ يَدَ أُمِّهَا. | La fille a tenu la main de sa mère.
+514 | أَنْهَى | terminer, achever | v | A1 | anhā | يُنْهِي · إِنْهَاءٌ | أَنْهَى الطَّالِبُ وَاجِبَهُ. | L'élève a terminé son devoir.
+515 | أَوْقَفَ | arrêter, stopper | v | A1 | awqafa | يُوقِفُ · إِيقَافٌ | أَوْقَفَ السَّائِقُ السَّيَّارَةَ أَمَامَ الْمَسْجِدِ. | Le chauffeur a arrêté la voiture devant la mosquée.
+516 | بَنَى | construire | v | A1 | banā | يَبْنِي · بِنَاءٌ | بَنَى الْعُمَّالُ بَيْتًا جَدِيدًا. | Les ouvriers ont construit une maison neuve.
+517 | تَابَعَ | suivre, continuer | v | A1 | tābaʿa | يُتَابِعُ · مُتَابَعَةٌ | تَابَعَ الْوَلَدُ دُرُوسَهُ بِجِدٍّ. | Le garçon a suivi ses cours avec sérieux.
+518 | تَرْجَمَ | traduire | v | A1 | tarjama | يُتَرْجِمُ · تَرْجَمَةٌ | تَرْجَمَ الْكَاتِبُ الْكِتَابَ إِلَى الْفَرَنْسِيَّةِ. | L'auteur a traduit le livre en français.
+519 | تَمَنَّى | souhaiter, désirer | v | A1 | tamannā | يَتَمَنَّى · تَمَنٍّ | تَمَنَّيْتُ لَكَ النَّجَاحَ. | Je t'ai souhaité la réussite.
+522 | حَافَظَ | préserver, garder | v | A1 | ḥāfaẓa | يُحَافِظُ · مُحَافَظَةٌ | حَافَظْنَا عَلَى نَظَافَةِ الْمَدْرَسَةِ. | Nous avons préservé la propreté de l'école.
+523 | حَكَمَ | gouverner, juger | v | A1 | ḥakama | يَحْكُمُ · حُكْمٌ | حَكَمَ الْقَاضِي بِالْعَدْلِ. | Le juge a jugé avec équité.
+524 | حَلَّ | résoudre, descendre, arriver | v | A1 | ḥalla | يَحُلُّ · حَلٌّ | حَلَّ الطَّالِبُ الْمَسْأَلَةَ بِسُهُولَةٍ. | L'élève a résolu le problème facilement.
+525 | حَوَّلَ | transformer, convertir | v | A1 | ḥawwala | يُحَوِّلُ · تَحْوِيلٌ | حَوَّلَ الْمُهَنْدِسُ الْمَخْزَنَ إِلَى مَكْتَبَةٍ. | L'ingénieur a transformé l'entrepôt en bibliothèque.
+528 | خَدَمَ | servir | v | A1 | khadama | يَخْدُمُ · خِدْمَةٌ | خَدَمَ الرَّجُلُ وَطَنَهُ بِإِخْلَاصٍ. | L'homme a servi sa patrie avec sincérité.
+530 | دَعَمَ | soutenir, appuyer | v | A1 | daʿama | يَدْعَمُ · دَعْمٌ | دَعَمَ الْأَبُ اِبْنَهُ فِي دِرَاسَتِهِ. | Le père a soutenu son fils dans ses études.
+531 | رَبِحَ | gagner (un profit) | v | A1 | rabiḥa | يَرْبَحُ · رِبْحٌ | رَبِحَ التَّاجِرُ مَالًا كَثِيرًا. | Le commerçant a gagné beaucoup d'argent.
+532 | رَتَّبَ | ranger, organiser | v | A1 | rattaba | يُرَتِّبُ · تَرْتِيبٌ | رَتَّبَتِ الْبِنْتُ كُتُبَهَا عَلَى الْمَكْتَبِ. | La fille a rangé ses livres sur le bureau.
+533 | رَفَضَ | refuser | v | A1 | rafaḍa | يَرْفُضُ · رَفْضٌ | رَفَضَ الْوَلَدُ أَنْ يَأْكُلَ. | Le garçon a refusé de manger.
+534 | رَفَعَ | lever, élever | v | A1 | rafaʿa | يَرْفَعُ · رَفْعٌ | رَفَعَ الطَّالِبُ يَدَهُ لِيَسْأَلَ. | L'élève a levé la main pour poser une question.
+535 | زَادَ | augmenter, ajouter | v | A1 | zāda | يَزِيدُ · زِيَادَةٌ | زَادَ سِعْرُ الْخُبْزِ هٰذَا الشَّهْرَ. | Le prix du pain a augmenté ce mois-ci.
+537 | سَاهَمَ | contribuer | v | A1 | sāhama | يُسَاهِمُ · مُسَاهَمَةٌ | سَاهَمَ الْجَمِيعُ فِي بِنَاءِ الْمَسْجِدِ. | Tous ont contribué à la construction de la mosquée.
+538 | سَبَقَ | devancer, précéder | v | A1 | sabaqa | يَسْبِقُ · سَبْقٌ | سَبَقَ أَخِي الْجَمِيعَ فِي السِّبَاقِ. | Mon frère a devancé tout le monde dans la course.
+541 | صَنَعَ | fabriquer, faire | v | A1 | ṣanaʿa | يَصْنَعُ · صُنْعٌ | صَنَعَ النَّجَّارُ طَاوِلَةً مِنَ الْخَشَبِ. | Le menuisier a fabriqué une table en bois.
+544 | ضَاعَ | se perdre | v | A1 | ḍāʿa | يَضِيعُ · ضَيَاعٌ | ضَاعَ مِفْتَاحِي فِي الْمَدْرَسَةِ. | Ma clé s'est perdue à l'école.
+546 | ظَهَرَ | apparaître | v | A1 | ẓahara | يَظْهَرُ · ظُهُورٌ | ظَهَرَ الْقَمَرُ بَعْدَ الْغُرُوبِ. | La lune est apparue après le coucher du soleil.
+548 | عَبَّرَ | exprimer | v | A1 | ʿabbara | يُعَبِّرُ · تَعْبِيرٌ | عَبَّرَ الطِّفْلُ عَنْ فَرَحِهِ بِكَلِمَاتٍ بَسِيطَةٍ. | L'enfant a exprimé sa joie avec des mots simples.
+549 | عَقَدَ | conclure, tenir (une réunion), nouer | v | A1 | ʿaqada | يَعْقِدُ · عَقْدٌ | عَقَدَتِ الشَّرِكَةُ صَفْقَةً جَدِيدَةً. | L'entreprise a conclu un nouveau marché.
+552 | فَشِلَ | échouer | v | A1 | fashila | يَفْشَلُ · فَشَلٌ | فَشِلَ الْمَشْرُوعُ بِسَبَبِ نَقْصِ الْمَالِ. | Le projet a échoué par manque d'argent.
+553 | فَضَّلَ | préférer | v | A1 | faḍḍala | يُفَضِّلُ · تَفْضِيلٌ | فَضَّلْتُ الشَّايَ عَلَى الْقَهْوَةِ. | J'ai préféré le thé au café.
+554 | قَبِلَ | accepter | v | A1 | qabila | يَقْبَلُ · قَبُولٌ | قَبِلَ الْوَلَدُ الْهَدِيَّةَ شَاكِرًا. | Le garçon a accepté le cadeau avec reconnaissance.
+555 | قَطَعَ | couper, parcourir | v | A1 | qaṭaʿa | يَقْطَعُ · قَطْعٌ | قَطَعَتِ الْأُمُّ الْخُبْزَ بِالسِّكِّينِ. | La mère a coupé le pain avec le couteau.
+556 | كَبُرَ | grandir, devenir grand | v | A1 | kabura | يَكْبُرُ · كِبَرٌ | كَبُرَ الْوَلَدُ وَصَارَ رَجُلًا. | Le garçon a grandi et est devenu un homme.
+558 | كَسَرَ | casser, briser | v | A1 | kasara | يَكْسِرُ · كَسْرٌ | كَسَرَ الطِّفْلُ الْكُوبَ. | L'enfant a cassé le gobelet.
+560 | مَلَكَ | posséder | v | A1 | malaka | يَمْلِكُ · مِلْكٌ | مَلَكَ الرَّجُلُ أَرْضًا وَاسِعَةً. | L'homme possédait une vaste terre.
+561 | مَنَعَ | empêcher, interdire | v | A1 | manaʿa | يَمْنَعُ · مَنْعٌ | مَنَعَ الْمَطَرُ النَّاسَ مِنَ الْخُرُوجِ. | La pluie a empêché les gens de sortir.
+563 | نَظَّمَ | organiser | v | A1 | naẓẓama | يُنَظِّمُ · تَنْظِيمٌ | نَظَّمَتِ الْمَدْرَسَةُ رِحْلَةً إِلَى الْجَبَلِ. | L'école a organisé une excursion à la montagne.
+564 | نَقَلَ | transporter, transmettre | v | A1 | naqala | يَنْقُلُ · نَقْلٌ | نَقَلَ الْعُمَّالُ الْأَثَاثَ إِلَى الْبَيْتِ الْجَدِيدِ. | Les ouvriers ont transporté les meubles dans la nouvelle maison.
+565 | هَاجَمَ | attaquer | v | A1 | hājama | يُهَاجِمُ · مُهَاجَمَةٌ | هَاجَمَ الذِّئْبُ الْغَنَمَ. | Le loup a attaqué les moutons.
+566 | هَرَبَ | s'enfuir | v | A1 | haraba | يَهْرُبُ · هُرُوبٌ | هَرَبَ اللِّصُّ مِنَ السِّجْنِ. | Le voleur s'est enfui de la prison.
+567 | وَافَقَ | être d'accord, approuver | v | A1 | wāfaqa | يُوَافِقُ · مُوَافَقَةٌ | وَافَقَ أَبِي عَلَى السَّفَرِ. | Mon père a approuvé le voyage.
+570 | وَلَدَ | enfanter, engendrer | v | A1 | walada | يَلِدُ · وِلَادَةٌ | وَلَدَتِ الْمَرْأَةُ بِنْتًا. | La femme a mis au monde une fille.
+572 | نَجَا | se sauver, échapper | v | A1 | najā | يَنْجُو · نَجَاةٌ | نَجَا الرَّجُلُ مِنَ الْحَرِيقِ. | L'homme a échappé à l'incendie.
+583 | كَاتِبٌ | écrivain, scribe | n | A1 | kātib | كُتَّابٌ · كَتَبَةٌ | قَرَأْتُ كِتَابًا لِكَاتِبٍ مَشْهُورٍ. | J'ai lu un livre d'un écrivain célèbre.
+584 | شَاعِرٌ | poète | n | A1 | shāʿir | شُعَرَاءُ | الشَّاعِرُ يَكْتُبُ قَصِيدَةً عَنِ الْوَطَنِ. | Le poète écrit un poème sur la patrie.
+586 | مُحَامٍ | avocat | n | A1 | muḥām | مُحَامُونَ | الْمُحَامِي يُدَافِعُ عَنْ مُوَكِّلِهِ أَمَامَ الْقَاضِي. | L'avocat défend son client devant le juge.
+587 | قَاضٍ | juge | n | A1 | qāḍ | قُضَاةٌ | اِحْتَرَمَ النَّاسُ الْقَاضِيَ لِعَدْلِهِ. | Les gens ont respecté le juge pour sa justice.
+588 | جُنْدِيٌّ | soldat | n | A1 | jundī | جُنُودٌ | يَحْرُسُ الْجُنْدِيُّ الْحُدُودَ. | Le soldat garde les frontières.
+590 | أَمِيرٌ | prince, émir | n | A1 | amīr | أُمَرَاءُ | زَارَ الْأَمِيرُ الْمَدِينَةَ. | Le prince a visité la ville.
+592 | سُلْطَانٌ | sultan, pouvoir | n | A1 | sulṭān | سَلَاطِينُ | حَكَمَ السُّلْطَانُ الْبِلَادَ بِالْعَدْلِ. | Le sultan a gouverné le pays avec justice.
+594 | عَدُوٌّ | ennemi | n | A1 | ʿaduww | أَعْدَاءٌ | الشَّيْطَانُ عَدُوٌّ لِلْإِنْسَانِ. | Satan est un ennemi pour l'homme.
+595 | رَاكِبٌ | passager, cavalier | n | A1 | rākib | رُكَّابٌ · رَاكِبُونَ | صَعِدَ الرَّاكِبُ إِلَى الْقِطَارِ. | Le passager est monté dans le train.
+605 | سَفِينَةٌ | navire, bateau | n | A1 | safīna | سُفُنٌ | تَسِيرُ السَّفِينَةُ فِي الْبَحْرِ. | Le navire avance sur la mer.
+618 | كَأْسٌ | verre, coupe | n | A1 | kaʾs | كُؤُوسٌ | شَرِبْتُ كَأْسًا مِنَ الْمَاءِ. | J'ai bu un verre d'eau.
+624 | قَضِيَّةٌ | cause, affaire, question | n | A1 | qaḍiyya | قَضَايَا | هٰذِهِ قَضِيَّةٌ مُهِمَّةٌ لِلْأُمَّةِ. | C'est une question importante pour la communauté.
+627 | مَرْحَلَةٌ | étape, phase | n | A1 | marḥala | مَرَاحِلُ | نَحْنُ فِي مَرْحَلَةٍ جَدِيدَةٍ مِنَ الْحَيَاةِ. | Nous sommes dans une nouvelle étape de la vie.
+628 | مُسْتَوًى | niveau | n | A1 | mustawā | مُسْتَوَيَاتٌ | مُسْتَوَى الطُّلَّابِ جَيِّدٌ. | Le niveau des étudiants est bon.
+629 | مَجَالٌ | domaine, champ | n | A1 | majāl | مَجَالَاتٌ | يَعْمَلُ أَخِي فِي مَجَالِ الطِّبِّ. | Mon frère travaille dans le domaine de la médecine.
+630 | مَصْلَحَةٌ | intérêt, service | n | A1 | maṣlaḥa | مَصَالِحُ | مَصْلَحَةُ الْجَمِيعِ أَهَمُّ مِنْ مَصْلَحَتِي. | L'intérêt de tous est plus important que mon intérêt.
+633 | مَجْمُوعَةٌ | groupe, ensemble | n | A1 | majmūʿa | مَجْمُوعَاتٌ | جَاءَتْ مَجْمُوعَةٌ مِنَ الطُّلَّابِ إِلَى الْمَكْتَبَةِ. | Un groupe d'étudiants est venu à la bibliothèque.
+636 | خُطَّةٌ | plan | n | A1 | khuṭṭa | خُطَطٌ | وَضَعْنَا خُطَّةً لِلسَّفَرِ. | Nous avons établi un plan pour le voyage.
+640 | مُؤْتَمَرٌ | conférence, congrès | n | A1 | muʾtamar | مُؤْتَمَرَاتٌ | يَحْضُرُ الْعُلَمَاءُ الْمُؤْتَمَرَ فِي الْعَاصِمَةِ. | Les savants assistent à la conférence dans la capitale.
+641 | لَجْنَةٌ | commission, comité | n | A1 | lajna | لِجَانٌ | شَكَّلَتِ الْمَدْرَسَةُ لَجْنَةً لِلنَّظَافَةِ. | L'école a formé un comité pour la propreté.
+642 | مُنَظَّمَةٌ | organisation | n | A1 | munaẓẓama | مُنَظَّمَاتٌ | تُسَاعِدُ هٰذِهِ الْمُنَظَّمَةُ الْفُقَرَاءَ. | Cette organisation aide les pauvres.
+643 | مُؤَسَّسَةٌ | institution, établissement | n | A1 | muʾassasa | مُؤَسَّسَاتٌ | تَعْمَلُ أُخْتِي فِي مُؤَسَّسَةٍ كَبِيرَةٍ. | Ma sœur travaille dans une grande institution.
+645 | إِدَارَةٌ | administration, direction | n | A1 | idāra | إِدَارَاتٌ | إِدَارَةُ الْمَدْرَسَةِ فِي الطَّابِقِ الْأَوَّلِ. | La direction de l'école est au premier étage.
+646 | وِزَارَةٌ | ministère | n | A1 | wizāra | وِزَارَاتٌ | تَعْمَلُ أُمِّي فِي وِزَارَةِ التَّعْلِيمِ. | Ma mère travaille au ministère de l'Éducation.
+647 | مَنْصِبٌ | poste, fonction | n | A1 | manṣib | مَنَاصِبُ | نَالَ الرَّجُلُ مَنْصِبًا رَفِيعًا. | L'homme a obtenu un poste élevé.
+648 | اِنْتِخَابَاتٌ | élections | n | A1 | intikhābāt | - | تَبْدَأُ اِنْتِخَابَاتُ الْبَلَدِيَّةِ غَدًا. | Les élections municipales commencent demain.
+651 | هُجُومٌ | attaque | n | A1 | hujūm | - | كَانَ هُجُومُ الْفَرِيقِ قَوِيًّا. | L'attaque de l'équipe était forte.
+652 | دِفَاعٌ | défense | n | A1 | difāʿ | - | الدِّفَاعُ عَنِ النَّفْسِ حَقٌّ لِكُلِّ إِنْسَانٍ. | La défense de soi est un droit pour tout être humain.
+653 | سِلَاحٌ | arme | n | A1 | silāḥ | أَسْلِحَةٌ | حَمَلَ الْجُنْدِيُّ سِلَاحَهُ. | Le soldat a porté son arme.
+654 | خَطَرٌ | danger | n | A1 | khaṭar | أَخْطَارٌ | الطَّرِيقُ مُظْلِمٌ وَفِيهِ خَطَرٌ. | La route est sombre, et il y a du danger.
+656 | حَلٌّ | solution | n | A1 | ḥall | حُلُولٌ | وَجَدْنَا حَلًّا لِلْمُشْكِلَةِ. | Nous avons trouvé une solution au problème.
+657 | دَوْرٌ | rôle, tour | n | A1 | dawr | أَدْوَارٌ | لِلْمُعَلِّمِ دَوْرٌ كَبِيرٌ فِي حَيَاتِنَا. | L'enseignant a un grand rôle dans notre vie.
+659 | تَأْثِيرٌ | influence, effet | n | A1 | taʾthīr | تَأْثِيرَاتٌ | لِلْكِتَابِ تَأْثِيرٌ كَبِيرٌ فِي الْقَارِئِ. | Le livre a une grande influence sur le lecteur.
+660 | عَلَاقَةٌ | relation, lien | n | A1 | ʿalāqa | عَلَاقَاتٌ | بَيْنِي وَبَيْنَهُ عَلَاقَةٌ جَيِّدَةٌ. | Il y a entre lui et moi une bonne relation.
+661 | تَعَاوُنٌ | coopération | n | A1 | taʿāwun | - | التَّعَاوُنُ بَيْنَ الْجِيرَانِ جَمِيلٌ. | La coopération entre voisins est belle.
+664 | تَعْلِيمٌ | enseignement, éducation | n | A1 | taʿlīm | - | التَّعْلِيمُ حَقٌّ لِكُلِّ طِفْلٍ. | L'enseignement est un droit pour chaque enfant.
+665 | تَرْبِيَةٌ | éducation, pédagogie | n | A1 | tarbiya | - | تَرْبِيَةُ الْأَطْفَالِ مَسْؤُولِيَّةٌ كَبِيرَةٌ. | L'éducation des enfants est une grande responsabilité.
+668 | دِرَاسَةٌ | étude | n | A1 | dirāsa | دِرَاسَاتٌ | دِرَاسَةُ اللُّغَةِ تَحْتَاجُ إِلَى صَبْرٍ. | L'étude d'une langue demande de la patience.
+669 | مَعْلُومَةٌ | information | n | A1 | maʿlūma | مَعْلُومَاتٌ | أَعْطَانِي صَدِيقِي مَعْلُومَةً مُفِيدَةً. | Mon ami m'a donné une information utile.
+671 | فَهْمٌ | compréhension | n | A1 | fahm | - | فَهْمُ الدَّرْسِ أَهَمُّ مِنْ حِفْظِهِ. | Comprendre la leçon est plus important que la mémoriser.
+676 | شَخْصٌ | personne, individu | n | A1 | shakhṣ | أَشْخَاصٌ | دَخَلَ شَخْصٌ غَرِيبٌ إِلَى الْمَتْجَرِ. | Une personne inconnue est entrée dans le magasin.
+677 | شَخْصِيَّةٌ | personnalité, personnage | n | A1 | shakhṣiyya | شَخْصِيَّاتٌ | لِصَدِيقِي شَخْصِيَّةٌ قَوِيَّةٌ. | Mon ami a une forte personnalité.
+681 | فَتْرَةٌ | période | n | A1 | fatra | فَتَرَاتٌ | مَرَّتْ فَتْرَةٌ طَوِيلَةٌ بَعْدَ سَفَرِهِ. | Une longue période s'est écoulée depuis son départ.
+682 | لَحْظَةٌ | instant | n | A1 | laḥẓa | لَحَظَاتٌ | اِنْتَظِرْ لَحْظَةً مِنْ فَضْلِكَ. | Attends un instant, s'il te plaît.
+690 | لَيْلَةٌ | nuit, soirée | n | A1 | layla | لَيَالٍ | قَضَيْنَا لَيْلَةً جَمِيلَةً فِي الْقَرْيَةِ. | Nous avons passé une belle soirée au village.
+693 | إِسْلَامِيٌّ | islamique | adj | A1 | islāmī | إِسْلَامِيَّةٌ · إِسْلَامِيُّونَ | زُرْنَا مَتْحَفًا لِلْفَنِّ الْإِسْلَامِيِّ. | Nous avons visité un musée d'art islamique.
+694 | دُوَلِيٌّ | international | adj | A1 | duwalī | دُوَلِيَّةٌ | هٰذَا مَطَارٌ دُوَلِيٌّ كَبِيرٌ. | C'est un grand aéroport international.
+695 | عَالَمِيٌّ | mondial | adj | A1 | ʿālamī | عَالَمِيَّةٌ | شَارَكَ الْفَرِيقُ فِي بُطُولَةٍ عَالَمِيَّةٍ. | L'équipe a participé à un championnat mondial.
+696 | وَطَنِيٌّ | national, patriotique | adj | A1 | waṭanī | وَطَنِيَّةٌ · وَطَنِيُّونَ | نَحْتَفِلُ بِالْعِيدِ الْوَطَنِيِّ كُلَّ عَامٍ. | Nous célébrons la fête nationale chaque année.
+697 | سِيَاسِيٌّ | politique | adj | A1 | siyāsī | سِيَاسِيَّةٌ · سِيَاسِيُّونَ | قَرَأْتُ مَقَالًا سِيَاسِيًّا فِي الْجَرِيدَةِ. | J'ai lu un article politique dans le journal.
+698 | اِقْتِصَادِيٌّ | économique | adj | A1 | iqtiṣādī | اِقْتِصَادِيَّةٌ · اِقْتِصَادِيُّونَ | تَمُرُّ الْبِلَادُ بِأَزْمَةٍ اِقْتِصَادِيَّةٍ. | Le pays traverse une crise économique.
+699 | اِجْتِمَاعِيٌّ | social | adj | A1 | ijtimāʿī | اِجْتِمَاعِيَّةٌ · اِجْتِمَاعِيُّونَ | لِلْمُسْلِمِ حَيَاةٌ اِجْتِمَاعِيَّةٌ نَشِيطَةٌ. | Le musulman a une vie sociale active.
+700 | ثَقَافِيٌّ | culturel | adj | A1 | thaqāfī | ثَقَافِيَّةٌ · ثَقَافِيُّونَ | أُحِبُّ الْمَهْرَجَانَاتِ الثَّقَافِيَّةَ. | J'aime les festivals culturels.
+702 | تَارِيخِيٌّ | historique | adj | A2 | tārīkhī | تَارِيخِيَّةٌ | زُرْنَا مَوْقِعًا تَارِيخِيًّا قَدِيمًا. | Nous avons visité un ancien site historique.
+703 | دِينِيٌّ | religieux | adj | A2 | dīnī | دِينِيَّةٌ · دِينِيُّونَ | نَحْضُرُ دَرْسًا دِينِيًّا كُلَّ جُمُعَةٍ. | Nous assistons à un cours religieux chaque vendredi.
+704 | رَسْمِيٌّ | officiel | adj | A2 | rasmī | رَسْمِيَّةٌ | هٰذَا خِطَابٌ رَسْمِيٌّ مِنَ الْوِزَارَةِ. | C'est une lettre officielle du ministère.
+705 | شَخْصِيٌّ | personnel | adj | A2 | shakhṣī | شَخْصِيَّةٌ · شَخْصِيُّونَ | هٰذَا رَأْيِي الشَّخْصِيُّ. | C'est mon opinion personnelle.
+706 | عَسْكَرِيٌّ | militaire | adj | A2 | ʿaskarī | عَسْكَرِيَّةٌ · عَسْكَرِيُّونَ | يَلْبَسُ الْجُنْدِيُّ زِيًّا عَسْكَرِيًّا. | Le soldat porte un uniforme militaire.
+707 | أَمْنِيٌّ | sécuritaire | adj | A2 | amnī | أَمْنِيَّةٌ | شَدَّدَتِ الْمَدِينَةُ الْإِجْرَاءَاتِ الْأَمْنِيَّةَ. | La ville a renforcé les mesures de sécurité.
+708 | مَحَلِّيٌّ | local | adj | A2 | maḥallī | مَحَلِّيَّةٌ | أُفَضِّلُ الْمُنْتَجَاتِ الْمَحَلِّيَّةَ. | Je préfère les produits locaux.
+709 | خَارِجِيٌّ | extérieur, externe | adj | A2 | khārijī | خَارِجِيَّةٌ | تَرَكْتُ الْبَابَ الْخَارِجِيَّ مَفْتُوحًا. | J'ai laissé la porte extérieure ouverte.
+710 | دَاخِلِيٌّ | intérieur, interne | adj | A2 | dākhilī | دَاخِلِيَّةٌ | هٰذِهِ غُرْفَةٌ دَاخِلِيَّةٌ بِلَا نَافِذَةٍ. | C'est une pièce intérieure sans fenêtre.
+711 | طَبِيعِيٌّ | naturel, normal | adj | A2 | ṭabīʿī | طَبِيعِيَّةٌ | مِنَ الطَّبِيعِيِّ أَنْ يَخَافَ الطِّفْلُ. | Il est normal que l'enfant ait peur.
+712 | حَقِيقِيٌّ | réel, véritable | adj | A2 | ḥaqīqī | حَقِيقِيَّةٌ · حَقِيقِيُّونَ | الصِّدْقُ صِفَةُ الصَّدِيقِ الْحَقِيقِيِّ. | La sincérité est la qualité du véritable ami.
+713 | أَسَاسِيٌّ | fondamental, essentiel | adj | A2 | asāsī | أَسَاسِيَّةٌ | الْمَاءُ حَاجَةٌ أَسَاسِيَّةٌ لِلْجَمِيعِ. | L'eau est un besoin fondamental pour tous.
+714 | رَئِيسِيٌّ | principal | adj | A2 | raʾīsī | رَئِيسِيَّةٌ | يَقَعُ الْمَتْجَرُ فِي الشَّارِعِ الرَّئِيسِيِّ. | Le magasin se trouve dans la rue principale.
+715 | مُعَيَّنٌ | déterminé, précis, nommé | adj | A2 | muʿayyan | مُعَيَّنَةٌ · مُعَيَّنُونَ | لِكُلِّ عَمَلٍ وَقْتٌ مُعَيَّنٌ. | Chaque travail a un moment déterminé.
+716 | مُتَعَدِّدٌ | multiple, nombreux | adj | A2 | mutaʿaddid | مُتَعَدِّدَةٌ · مُتَعَدِّدُونَ | لِهٰذِهِ الْكَلِمَةِ مَعَانٍ مُتَعَدِّدَةٌ. | Ce mot a plusieurs sens.
+717 | مُتَوَسِّطٌ | moyen, intermédiaire | adj | A2 | mutawassiṭ | مُتَوَسِّطَةٌ · مُتَوَسِّطُونَ | هُوَ طَالِبٌ ذُو مُسْتَوًى مُتَوَسِّطٍ. | C'est un étudiant de niveau moyen.
+718 | مُسْتَقِلٌّ | indépendant | adj | A2 | mustaqill | مُسْتَقِلَّةٌ · مُسْتَقِلُّونَ | أُرِيدُ أَنْ أَعِيشَ حَيَاةً مُسْتَقِلَّةً. | Je veux vivre une vie indépendante.
+719 | مُنَاسِبٌ | convenable, approprié | adj | A2 | munāsib | مُنَاسِبَةٌ · مُنَاسِبُونَ | هٰذَا الْوَقْتُ مُنَاسِبٌ لِلزِّيَارَةِ. | Ce moment est approprié pour la visite.
+720 | مَشْهُورٌ | célèbre | adj | A2 | mashhūr | مَشْهُورَةٌ · مَشْهُورُونَ | هٰذِهِ الْمَدِينَةُ مَشْهُورَةٌ بِمَسَاجِدِهَا. | Cette ville est célèbre pour ses mosquées.
+721 | مَعْرُوفٌ | connu | adj | A2 | maʿrūf | مَعْرُوفَةٌ · مَعْرُوفُونَ | هُوَ طَبِيبٌ مَعْرُوفٌ فِي الْقَرْيَةِ. | C'est un médecin connu dans le village.
+722 | مَطْلُوبٌ | demandé, requis | adj | A2 | maṭlūb | مَطْلُوبَةٌ · مَطْلُوبُونَ | الْمَبْلَغُ الْمَطْلُوبُ كَبِيرٌ. | La somme demandée est grande.
+723 | مَقْبُولٌ | acceptable, accepté | adj | A2 | maqbūl | مَقْبُولَةٌ · مَقْبُولُونَ | هٰذَا الْعُذْرُ غَيْرُ مَقْبُولٍ. | Cette excuse n'est pas acceptable.
+724 | أَقْدَمَ | oser, s'engager (à) | v | A2 | aqdama | يُقْدِمُ · إِقْدَامٌ | أَقْدَمَ الشَّابُّ عَلَى عَمَلٍ شُجَاعٍ. | Le jeune homme s'est lancé dans un acte courageux.
+725 | اِتَّفَقَ | s'entendre, convenir | v | A2 | ittafaqa | يَتَّفِقُ · اِتِّفَاقٌ | اِتَّفَقَ الْجِيرَانُ عَلَى تَنْظِيفِ الشَّارِعِ. | Les voisins sont convenus de nettoyer la rue.
+726 | اِتَّخَذَ | prendre (une décision), adopter | v | A2 | ittakhadha | يَتَّخِذُ · اِتِّخَاذٌ | اِتَّخَذَ الْمُدِيرُ قَرَارًا مُهِمًّا. | Le directeur a pris une décision importante.
+727 | اِجْتَازَ | franchir, réussir (un examen) | v | A2 | ijtāza | يَجْتَازُ · اِجْتِيَازٌ | اِجْتَازَ الْوَلَدُ النَّهْرَ سِبَاحَةً. | Le garçon a traversé la rivière à la nage.
+728 | اِحْتَرَمَ | respecter | v | A2 | iḥtarama | يَحْتَرِمُ · اِحْتِرَامٌ | اِحْتَرَمَ الْوَلَدُ مُعَلِّمَهُ. | Le garçon a respecté son enseignant.
+729 | اِحْتَفَلَ | célébrer, fêter | v | A2 | iḥtafala | يَحْتَفِلُ · اِحْتِفَالٌ | اِحْتَفَلَ الْمُسْلِمُونَ بِالْعِيدِ. | Les musulmans ont fêté l'Aïd.
+730 | اِخْتَلَفَ | différer, être en désaccord | v | A2 | ikhtalafa | يَخْتَلِفُ · اِخْتِلَافٌ | اِخْتَلَفَ الطُّلَّابُ فِي الرَّأْيِ. | Les étudiants ont divergé d'opinion.
+731 | اِدَّعَى | prétendre, affirmer | v | A2 | iddaʿā | يَدَّعِي · اِدِّعَاءٌ | اِدَّعَى الرَّجُلُ أَنَّهُ غَنِيٌّ. | L'homme a prétendu qu'il était riche.
+734 | اِسْتَقَرَّ | s'installer, se stabiliser | v | A2 | istaqarra | يَسْتَقِرُّ · اِسْتِقْرَارٌ | اِسْتَقَرَّ أَبِي فِي هٰذِهِ الْمَدِينَةِ. | Mon père s'est installé dans cette ville.
+735 | اِعْتَمَدَ | se baser sur, dépendre de | v | A2 | iʿtamada | يَعْتَمِدُ · اِعْتِمَادٌ | اِعْتَمَدَ الطَّالِبُ عَلَى نَفْسِهِ. | L'étudiant a compté sur lui-même.
+737 | اِقْتَرَبَ | s'approcher | v | A2 | iqtaraba | يَقْتَرِبُ · اِقْتِرَابٌ | اِقْتَرَبَ الْقِطَارُ مِنَ الْمَحَطَّةِ. | Le train s'est approché de la gare.
+738 | اِكْتَشَفَ | découvrir | v | A2 | iktashafa | يَكْتَشِفُ · اِكْتِشَافٌ | اِكْتَشَفَ الْعَالِمُ دَوَاءً جَدِيدًا. | Le savant a découvert un nouveau remède.
+739 | اِنْتَصَرَ | vaincre, triompher | v | A2 | intaṣara | يَنْتَصِرُ · اِنْتِصَارٌ | اِنْتَصَرَ فَرِيقُنَا فِي الْمُبَارَاةِ. | Notre équipe a gagné le match.
+740 | اِنْتَخَبَ | élire | v | A2 | intakhaba | يَنْتَخِبُ · اِنْتِخَابٌ | اِنْتَخَبَ النَّاسُ رَئِيسًا جَدِيدًا. | Les gens ont élu un nouveau président.
+742 | اِنْطَلَقَ | partir, démarrer | v | A2 | inṭalaqa | يَنْطَلِقُ · اِنْطِلَاقٌ | اِنْطَلَقَتِ الْحَافِلَةُ فِي الصَّبَاحِ. | Le bus est parti le matin.
+743 | اِنْفَجَرَ | exploser | v | A2 | infajara | يَنْفَجِرُ · اِنْفِجَارٌ | اِنْفَجَرَ إِطَارُ السَّيَّارَةِ فِي الطَّرِيقِ. | Le pneu de la voiture a éclaté en route.
+745 | تَحَرَّكَ | bouger, se mettre en mouvement | v | A2 | taḥarraka | يَتَحَرَّكُ · تَحَرُّكٌ | تَحَرَّكَتِ السَّفِينَةُ بِبُطْءٍ. | Le navire s'est mis en mouvement lentement.
+746 | تَحَقَّقَ | se réaliser, s'accomplir | v | A2 | taḥaqqaqa | يَتَحَقَّقُ · تَحَقُّقٌ | تَحَقَّقَ حُلْمُ الْفَتَى. | Le rêve du jeune homme s'est réalisé.
+747 | تَدَرَّبَ | s'entraîner | v | A2 | tadarraba | يَتَدَرَّبُ · تَدَرُّبٌ | تَدَرَّبَ اللَّاعِبُونَ سَاعَتَيْنِ. | Les joueurs se sont entraînés pendant deux heures.
+749 | تَطَوَّرَ | se développer, évoluer | v | A2 | taṭawwara | يَتَطَوَّرُ · تَطَوُّرٌ | تَطَوَّرَتِ الْمَدِينَةُ بِسُرْعَةٍ. | La ville s'est développée rapidement.
+752 | تَعَلَّقَ | dépendre de, être lié à | v | A2 | taʿallaqa | يَتَعَلَّقُ · تَعَلُّقٌ | تَعَلَّقَ نَجَاحُنَا بِالطَّقْسِ. | Notre réussite dépendait de la météo.
+754 | تَنَاوَلَ | prendre (un repas), traiter de | v | A2 | tanāwala | يَتَنَاوَلُ · تَنَاوُلٌ | تَنَاوَلْنَا الْعَشَاءَ مَعًا. | Nous avons pris le dîner ensemble.
+755 | تَوَقَّفَ | s'arrêter | v | A2 | tawaqqafa | يَتَوَقَّفُ · تَوَقُّفٌ | تَوَقَّفَتِ السَّيَّارَةُ أَمَامَ الْبَابِ. | La voiture s'est arrêtée devant la porte.
+756 | ثَبَتَ | être établi, rester ferme | v | A2 | thabata | يَثْبُتُ · ثُبُوتٌ | ثَبَتَ الْجُنْدِيُّ فِي مَكَانِهِ. | Le soldat est resté ferme à sa place.
+757 | جَاهَدَ | lutter, mener le jihad | v | A2 | jāhada | يُجَاهِدُ · جِهَادٌ | جَاهَدَ الْمُسْلِمُ نَفْسَهُ عَلَى الصَّبْرِ. | Le musulman a lutté contre son âme pour rester patient.
+759 | جَلَبَ | apporter | v | A2 | jalaba | يَجْلِبُ · جَلْبٌ | جَلَبَ الْوَلَدُ الْمَاءَ إِلَى أُمِّهِ. | Le garçon a apporté de l'eau à sa mère.
+760 | حَاسَبَ | demander des comptes, juger | v | A2 | ḥāsaba | يُحَاسِبُ · مُحَاسَبَةٌ | يُحَاسِبُ اللّٰهُ النَّاسَ يَوْمَ الْقِيَامَةِ. | Allah demandera des comptes aux gens le jour de la Résurrection.
+761 | حَذَّرَ | mettre en garde | v | A2 | ḥadhdhara | يُحَذِّرُ · تَحْذِيرٌ | حَذَّرَ الطَّبِيبُ الْمَرِيضَ مِنَ السُّكَّرِ. | Le médecin a mis le malade en garde contre le sucre.
+762 | حَرَصَ | tenir à, veiller à | v | A2 | ḥaraṣa | يَحْرِصُ · حِرْصٌ | حَرَصَ الطَّالِبُ عَلَى الْحُضُورِ. | L'étudiant a tenu à être présent.
+763 | حَمَى | protéger | v | A2 | ḥamā | يَحْمِي · حِمَايَةٌ | حَمَى الْجُنْدِيُّ الْقَرْيَةَ. | Le soldat a protégé le village.
+764 | خَلَا | être vide, être exempt de | v | A2 | khalā | يَخْلُو · خُلُوٌّ | خَلَا الْمَسْجِدُ مِنَ الْمُصَلِّينَ. | La mosquée était vide de fidèles.
+767 | رَاجَعَ | réviser, consulter | v | A2 | rājaʿa | يُرَاجِعُ · مُرَاجَعَةٌ | رَاجَعَ الطَّالِبُ دُرُوسَهُ قَبْلَ النَّوْمِ. | L'élève a révisé ses leçons avant de dormir.
+768 | رَبَطَ | lier, attacher | v | A2 | rabaṭa | يَرْبِطُ · رَبْطٌ | رَبَطَ الرَّجُلُ الْحِصَانَ بِالشَّجَرَةِ. | L'homme a attaché le cheval à l'arbre.
+770 | رَغِبَ | désirer, souhaiter | v | A2 | raghiba | يَرْغَبُ · رَغْبَةٌ | رَغِبَ الْوَلَدُ فِي زِيَارَةِ جَدِّهِ. | Le garçon a désiré rendre visite à son grand-père.
+771 | رَكَضَ | courir | v | A2 | rakaḍa | يَرْكُضُ · رَكْضٌ | رَكَضَ الطِّفْلُ إِلَى أُمِّهِ. | L'enfant a couru vers sa mère.
+772 | رَوَى | raconter, rapporter | v | A2 | rawā | يَرْوِي · رِوَايَةٌ | رَوَى الْجَدُّ قِصَّةً جَمِيلَةً. | Le grand-père a raconté une belle histoire.
+774 | سَبَّبَ | causer | v | A2 | sabbaba | يُسَبِّبُ · تَسْبِيبٌ | سَبَّبَ الْمَطَرُ فَيَضَانًا فِي الْقَرْيَةِ. | La pluie a causé une inondation dans le village.
+776 | سَقَى | abreuver, arroser | v | A2 | saqā | يَسْقِي · سَقْيٌ | سَقَى الْفَلَّاحُ الْأَشْجَارَ. | L'agriculteur a arrosé les arbres.
+777 | سَلَكَ | suivre (un chemin) | v | A2 | salaka | يَسْلُكُ · سُلُوكٌ | سَلَكْنَا طَرِيقًا قَصِيرًا إِلَى الْمَدْرَسَةِ. | Nous avons pris un chemin court vers l'école.
+778 | سَمَحَ | permettre, autoriser | v | A2 | samaḥa | يَسْمَحُ · سَمَاحٌ | سَمَحَ لِي أَبِي بِالسَّفَرِ. | Mon père m'a permis de voyager.
+779 | سَهُلَ | être facile | v | A2 | sahula | يَسْهُلُ · سُهُولَةٌ | سَهُلَ الدَّرْسُ عَلَى الطُّلَّابِ. | La leçon a été facile pour les étudiants.
+780 | شَاءَ | vouloir | v | A2 | shāʾa | يَشَاءُ · مَشِيئَةٌ | سَأَزُورُكَ غَدًا إِنْ شَاءَ اللّٰهُ. | Je te rendrai visite demain, si Allah le veut.
+781 | شَرَعَ | commencer, légiférer | v | A2 | sharaʿa | يَشْرَعُ · شُرُوعٌ | شَرَعَ الطَّالِبُ فِي الْكِتَابَةِ. | L'étudiant s'est mis à écrire.
+782 | شَغَلَ | occuper | v | A2 | shaghala | يَشْغَلُ · شُغْلٌ | شَغَلَنِي الْعَمَلُ عَنِ الْقِرَاءَةِ. | Le travail m'a détourné de la lecture.
+783 | شَفَى | guérir | v | A2 | shafā | يَشْفِي · شِفَاءٌ | شَفَى اللّٰهُ الْمَرِيضَ. | Allah a guéri le malade.
+784 | صَدَّقَ | croire, confirmer | v | A2 | ṣaddaqa | يُصَدِّقُ · تَصْدِيقٌ | صَدَّقْتُ كَلَامَ صَدِيقِي. | J'ai cru les paroles de mon ami.
+785 | صَدَرَ | paraître, être publié, émaner | v | A2 | ṣadara | يَصْدُرُ · صُدُورٌ | صَدَرَ الْكِتَابُ الْجَدِيدُ هٰذَا الشَّهْرَ. | Le nouveau livre est paru ce mois-ci.
+786 | صَرَفَ | dépenser | v | A2 | ṣarafa | يَصْرِفُ · صَرْفٌ | صَرَفَ الرَّجُلُ مَالَهُ عَلَى أُسْرَتِهِ. | L'homme a dépensé son argent pour sa famille.
+787 | صَعُبَ | être difficile | v | A2 | ṣaʿuba | يَصْعُبُ · صُعُوبَةٌ | صَعُبَتِ الْمَسْأَلَةُ عَلَى الطُّلَّابِ. | Le problème a été difficile pour les étudiants.
+788 | ضَمَّ | joindre, inclure | v | A2 | ḍamma | يَضُمُّ · ضَمٌّ | ضَمَّ الْمُعَلِّمُ الطَّالِبَ إِلَى الصَّفِّ الْجَدِيدِ. | Le professeur a intégré l'élève à la nouvelle classe.
+789 | ضَمِنَ | garantir | v | A2 | ḍamina | يَضْمَنُ · ضَمَانٌ | ضَمِنَ التَّاجِرُ جَوْدَةَ الْبِضَاعَةِ. | Le commerçant a garanti la qualité de la marchandise.
+790 | طَارَ | voler | v | A2 | ṭāra | يَطِيرُ · طَيَرَانٌ | طَارَ الطَّائِرُ فَوْقَ الْجَبَلِ. | L'oiseau a volé au-dessus de la montagne.
+791 | طَالَ | durer, s'allonger | v | A2 | ṭāla | يَطُولُ · طُولٌ | طَالَ اللَّيْلُ فِي الشِّتَاءِ. | La nuit s'est allongée en hiver.
+794 | عَامَلَ | traiter, se comporter avec | v | A2 | ʿāmala | يُعَامِلُ · مُعَامَلَةٌ | عَامَلَ الْمُعَلِّمُ الطُّلَّابَ بِلُطْفٍ. | L'enseignant a traité les élèves avec gentillesse.
+795 | عَانَى | souffrir de | v | A2 | ʿānā | يُعَانِي · مُعَانَاةٌ | عَانَى الْمَرِيضُ مِنَ الْأَلَمِ. | Le malade a souffert de la douleur.
+796 | عَاهَدَ | s'engager envers | v | A2 | ʿāhada | يُعَاهِدُ · مُعَاهَدَةٌ | عَاهَدَ الْوَلَدُ أُمَّهُ عَلَى الصِّدْقِ. | Le garçon a promis à sa mère d'être sincère.
+797 | غَضِبَ | se fâcher | v | A2 | ghaḍiba | يَغْضَبُ · غَضَبٌ | غَضِبَ الْأَبُ مِنَ الْكَذِبِ. | Le père s'est fâché à cause du mensonge.

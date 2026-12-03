@@ -1,0 +1,356 @@
+{
+ "ar-voyelle-inaccompli": [
+  {
+   "d": 1,
+   "q": "« Il sort » (خَرَجَ) se dit…",
+   "o": [
+    "يَخْرُجُ",
+    "يَخْرِجُ",
+    "يَخْرَجُ"
+   ],
+   "i": "Pense au verbe كَتَبَ.",
+   "e": "خَرَجَ → يَخْرُجُ : damma."
+  },
+  {
+   "d": 1,
+   "q": "« Il descend » (نَزَلَ) se dit…",
+   "o": [
+    "يَنْزِلُ",
+    "يَنْزُلُ",
+    "يَنْزَلُ"
+   ],
+   "i": "Pense au verbe جَلَسَ.",
+   "e": "نَزَلَ → يَنْزِلُ : kasra."
+  },
+  {
+   "d": 1,
+   "q": "Écris « il étudie » (دَرَسَ) (les harakat sont facultatives).",
+   "r": [
+    "يَدْرُسُ",
+    "يدرس"
+   ],
+   "i": "Préfixe يَـ, puis la racine د ر س.",
+   "e": "دَرَسَ → يَدْرُسُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe dont la voyelle du milieu est une fatha.",
+   "p": "*يَفْتَحُ الْوَلَدُ الْبَابَ وَيَدْخُلُ.",
+   "i": "Regarde la voyelle de la deuxième lettre de la racine.",
+   "e": "يَفْتَحُ : fatha ; يَدْخُلُ : damma."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "يَخْرُجُ",
+    "الرَّجُلُ",
+    "مِنَ",
+    "الْبَيْتِ"
+   ],
+   "fin": ".",
+   "alt": [
+    [
+     "الرَّجُلُ",
+     "يَخْرُجُ",
+     "مِنَ",
+     "الْبَيْتِ"
+    ]
+   ],
+   "i": "Le verbe est le premier mot.",
+   "e": "يَخْرُجُ الرَّجُلُ مِنَ الْبَيْتِ : « l'homme sort de la maison »."
+  },
+  {
+   "d": 2,
+   "q": "« Il boit » (شَرِبَ) se dit…",
+   "o": [
+    "يَشْرَبُ",
+    "يَشْرُبُ",
+    "يَشْرِبُ"
+   ],
+   "i": "Le passé est en فَعِلَ : kasra au milieu.",
+   "e": "شَرِبَ → يَشْرَبُ : fatha."
+  },
+  {
+   "d": 2,
+   "q": "« Il rentre » (رَجَعَ) se dit…",
+   "o": [
+    "يَرْجِعُ",
+    "يَرْجُعُ",
+    "يَرْجَعُ"
+   ],
+   "i": "Malgré la lettre de gorge ع, le verbe suit la kasra.",
+   "e": "رَجَعَ → يَرْجِعُ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : le verbe ne va pas avec « je ».",
+   "f": "أَنَا يَشْرَبُ الْمَاءَ",
+   "r": [
+    "أَنَا أَشْرَبُ الْمَاءَ",
+    "أَشْرَبُ الْمَاءَ",
+    "أنا أشرب الماء",
+    "أشرب الماء"
+   ],
+   "i": "Change le préfixe pour qu'il aille avec « je ».",
+   "e": "« Je » demande le préfixe أَ."
+  },
+  {
+   "d": 2,
+   "q": "Écris « nous entrons » (دَخَلَ) (les harakat sont facultatives).",
+   "r": [
+    "نَدْخُلُ",
+    "ندخل"
+   ],
+   "i": "Préfixe de « nous », puis la racine د خ ل.",
+   "e": "دَخَلَ → نَدْخُلُ : damma, bien que خ soit une lettre de gorge."
+  },
+  {
+   "d": 2,
+   "q": "Si le passé est فَعِلَ (comme شَرِبَ et فَهِمَ), la voyelle du présent est presque toujours…",
+   "o": [
+    "la fatha : يَفْعَلُ",
+    "la damma : يَفْعُلُ",
+    "la kasra : يَفْعِلُ"
+   ],
+   "i": "Pense à يَشْرَبُ et يَفْهَمُ.",
+   "e": "فَعِلَ → يَفْعَلُ dans la grande majorité des cas."
+  },
+  {
+   "d": 3,
+   "q": "« Il comprend » (فَهِمَ) se dit…",
+   "o": [
+    "يَفْهَمُ",
+    "يَفْهُمُ",
+    "يَفْهِمُ"
+   ],
+   "i": "Le passé est une forme en فَعِلَ.",
+   "e": "فَهِمَ → يَفْهَمُ."
+  },
+  {
+   "d": 3,
+   "q": "Où trouve-t-on avec certitude la voyelle du présent d'un verbe ?",
+   "o": [
+    "Dans le dictionnaire, ou en apprenant la paire passé-présent",
+    "Dans la dernière lettre du verbe",
+    "Dans le préfixe يَـ"
+   ],
+   "i": "Il n'existe pas de règle à cent pour cent.",
+   "e": "On apprend le verbe avec son présent ; le dictionnaire le note."
+  },
+  {
+   "d": 3,
+   "q": "Écris « je descends » (نَزَلَ) (les harakat sont facultatives).",
+   "r": [
+    "أَنْزِلُ",
+    "أنزل"
+   ],
+   "i": "Préfixe de « je » + la racine ن ز ل.",
+   "e": "نَزَلَ → أَنْزِلُ."
+  },
+  {
+   "d": 3,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "تَرْجِعُ",
+    "فَاطِمَةُ",
+    "إِلَى",
+    "الْبَيْتِ"
+   ],
+   "fin": ".",
+   "alt": [
+    [
+     "فَاطِمَةُ",
+     "تَرْجِعُ",
+     "إِلَى",
+     "الْبَيْتِ"
+    ]
+   ],
+   "i": "Le verbe vient d'abord.",
+   "e": "تَرْجِعُ فَاطِمَةُ إِلَى الْبَيْتِ : « Fatima rentre à la maison »."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : le verbe ne va pas avec « nous ».",
+   "f": "نَحْنُ يَدْخُلُ الْمَسْجِدَ",
+   "r": [
+    "نَحْنُ نَدْخُلُ الْمَسْجِدَ",
+    "نَدْخُلُ الْمَسْجِدَ",
+    "نحن ندخل المسجد",
+    "ندخل المسجد"
+   ],
+   "i": "Le préfixe de « nous » est un nûn.",
+   "e": "« Nous » demande نَـ."
+  }
+ ],
+ "ar-verbes-creux-courants": [
+  {
+   "d": 1,
+   "q": "« Nous avons dit » se dit…",
+   "o": [
+    "قُلْنَا",
+    "قَالْنَا",
+    "قَالُوا"
+   ],
+   "i": "Devant ـنَا, l'alif long tombe.",
+   "e": "قَالَ → قُلْنَا."
+  },
+  {
+   "d": 1,
+   "q": "« Tu (garçon) étais » se dit…",
+   "o": [
+    "كُنْتَ",
+    "كَانْتَ",
+    "كُنْتِ"
+   ],
+   "i": "L'alif de كَانَ tombe devant ـتَ.",
+   "e": "كَانَ → كُنْتَ ; كُنْتِ s'adresse à une fille."
+  },
+  {
+   "d": 1,
+   "q": "Écris « j'ai dormi » (نَامَ) (les harakat sont facultatives).",
+   "r": [
+    "نِمْتُ",
+    "نمت"
+   ],
+   "i": "L'alif tombe devant ـتُ ; la voyelle est une kasra.",
+   "e": "نِمْتُ : نِمْ + تُ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe qui dit « j'ai vendu ».",
+   "p": "زُرْتُ جَدِّي ثُمَّ *بِعْتُ الْكِتَابَ.",
+   "i": "Cherche la forme de بَاعَ sans alif long.",
+   "e": "بِعْتُ : بَاعَ devant ـتُ."
+  },
+  {
+   "d": 1,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "كُنْتُ",
+    "فِي",
+    "الْمَسْجِدِ",
+    "أَمْسِ"
+   ],
+   "fin": ".",
+   "i": "Le verbe est le premier mot.",
+   "e": "كُنْتُ فِي الْمَسْجِدِ أَمْسِ : « j'étais à la mosquée hier »."
+  },
+  {
+   "d": 2,
+   "q": "« Elle a dit » se dit…",
+   "o": [
+    "قَالَتْ",
+    "قُلْتُ",
+    "قَالْتْ"
+   ],
+   "i": "Devant ـَتْ (elle), l'alif reste.",
+   "e": "قَالَتْ = elle a dit ; قُلْتُ = j'ai dit."
+  },
+  {
+   "d": 2,
+   "q": "Que veut dire زُرْنَا ?",
+   "o": [
+    "nous avons rendu visite",
+    "ils ont rendu visite",
+    "j'ai rendu visite"
+   ],
+   "i": "La terminaison est ـنَا.",
+   "e": "زُرْنَا : زُرْ + نَا."
+  },
+  {
+   "d": 2,
+   "q": "Écris « j'ai vendu » (بَاعَ) (les harakat sont facultatives).",
+   "r": [
+    "بِعْتُ",
+    "بعت"
+   ],
+   "i": "La voyelle courte est une kasra, puis ـتُ.",
+   "e": "بَاعَ → بِعْتُ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase : « j'ai dormi tôt ».",
+   "f": "نَامْتُ مُبَكِّرًا",
+   "r": [
+    "نِمْتُ مُبَكِّرًا",
+    "نمت مبكرا"
+   ],
+   "i": "Devant ـتُ, il ne reste pas d'alif long.",
+   "e": "نَامَ → نِمْتُ."
+  },
+  {
+   "d": 2,
+   "q": "« Tu (fille) as vendu » se dit…",
+   "o": [
+    "بِعْتِ",
+    "بِعْتَ",
+    "بِعْتُ"
+   ],
+   "i": "Pour une fille, le tâ prend une kasra.",
+   "e": "بِعْتِ : بِعْ + تِ."
+  },
+  {
+   "d": 3,
+   "q": "« Ils ont dormi » se dit…",
+   "o": [
+    "نَامُوا",
+    "نِمُوا",
+    "نَامْتُمْ"
+   ],
+   "i": "Devant ـُوا, l'alif long reste.",
+   "e": "نَامَ + ـُوا = نَامُوا."
+  },
+  {
+   "d": 3,
+   "q": "Quelle forme garde son alif long ?",
+   "o": [
+    "قَالَتْ",
+    "قُلْتُ",
+    "قُلْنَا"
+   ],
+   "i": "Cherche la terminaison de « elle ».",
+   "e": "Devant ـَتْ, l'alif reste ; devant ـتُ et ـنَا, il tombe."
+  },
+  {
+   "d": 3,
+   "q": "Écris « nous étions » (كَانَ) (les harakat sont facultatives).",
+   "r": [
+    "كُنَّا",
+    "كنا"
+   ],
+   "i": "Le nûn du verbe et celui de « nous » se fondent.",
+   "e": "كُنَّا : un nûn à chadda."
+  },
+  {
+   "d": 3,
+   "q": "Remets les mots dans l'ordre.",
+   "m": [
+    "زَارَتْ",
+    "فَاطِمَةُ",
+    "جَدَّتَهَا"
+   ],
+   "fin": ".",
+   "alt": [
+    [
+     "فَاطِمَةُ",
+     "زَارَتْ",
+     "جَدَّتَهَا"
+    ]
+   ],
+   "i": "Le verbe vient d'abord, à la forme de « elle ».",
+   "e": "زَارَتْ فَاطِمَةُ جَدَّتَهَا : « Fatima a rendu visite à sa grand-mère »."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase : « j'ai vendu la voiture ».",
+   "f": "بَاعْتُ السَّيَّارَةَ",
+   "r": [
+    "بِعْتُ السَّيَّارَةَ",
+    "بعت السيارة"
+   ],
+   "i": "L'alif tombe devant ـتُ.",
+   "e": "بَاعَ → بِعْتُ."
+  }
+ ]
+}

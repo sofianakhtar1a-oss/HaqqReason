@@ -11,6 +11,11 @@ export const NIVEAUX = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
 export type NiveauDictee = (typeof NIVEAUX)[number];
 export const PAR_NIVEAU = 20;
 export const PHRASES = 8;
+/** Les dictées longues : 10 par niveau, de 15 phrases qui se suivent (un vrai texte suivi). */
+export const PAR_NIVEAU_LONGUES = 10;
+export const PHRASES_LONGUES = 15;
+/** Où se trouve le fichier d'un niveau (série courte ou longue). */
+export const cheminSortie = (niveau: string, longues = false) => `${DOSSIER}/sortie/${longues ? "longues/" : ""}${niveau}.json`;
 
 export type PhraseSource = { ar: string; fr: string };
 export type DicteeSource = { n: number; titre: string; piege: string; phrases: PhraseSource[] };
@@ -26,14 +31,26 @@ export const LONGUEURS: Record<NiveauDictee, { phrase: [number, number]; dictee:
   C2: { phrase: [7, 14], dictee: [70, 100] },
 };
 
+/** Mots par dictée longue (15 phrases), selon le niveau ; les phrases gardent les longueurs ci-dessus. */
+export const LONGUEURS_LONGUES: Record<NiveauDictee, [number, number]> = {
+  A1: [56, 94],
+  A2: [75, 122],
+  B1: [103, 150],
+  B2: [112, 169],
+  C1: [122, 178],
+  C2: [131, 188],
+};
+
 /** Les lettres arabes, les harakat, l'espace, la virgule arabe ; un seul signe final. */
 const PERMIS = /^[ء-غف-يً-ٰٟٱ ،]+[.؟!]$/u;
 const motsDe = (s: string) => s.split(/\s+/).filter(Boolean);
 
-export function controlerNiveau(niveau: NiveauDictee): { problemes: string[]; avertissements: string[]; fichier?: FichierDictees } {
+export function controlerNiveau(niveau: NiveauDictee, longues = false): { problemes: string[]; avertissements: string[]; fichier?: FichierDictees } {
   const problemes: string[] = [];
   const avertissements: string[] = [];
-  const chemin = `${DOSSIER}/sortie/${niveau}.json`;
+  const chemin = cheminSortie(niveau, longues);
+  const NOMBRE = longues ? PAR_NIVEAU_LONGUES : PAR_NIVEAU;
+  const N_PHRASES = longues ? PHRASES_LONGUES : PHRASES;
   if (!existsSync(chemin)) return { problemes: [`${chemin} n'existe pas`], avertissements };
   let fichier: FichierDictees;
   try {
@@ -43,9 +60,16 @@ export function controlerNiveau(niveau: NiveauDictee): { problemes: string[]; av
   }
   if (fichier.niveau !== niveau) problemes.push(`niveau : « ${fichier.niveau} » au lieu de « ${niveau} »`);
   if (!Array.isArray(fichier.dictees)) return { problemes: [...problemes, "« dictees » doit être une liste"], avertissements };
-  if (fichier.dictees.length !== PAR_NIVEAU) problemes.push(`${fichier.dictees.length} dictées au lieu de ${PAR_NIVEAU}`);
-  const L = LONGUEURS[niveau];
+  if (fichier.dictees.length !== NOMBRE) problemes.push(`${fichier.dictees.length} dictées au lieu de ${NOMBRE}`);
+  const L = longues ? { phrase: LONGUEURS[niveau].phrase, dictee: LONGUEURS_LONGUES[niveau] } : LONGUEURS[niveau];
   const vues = new Map<string, string>();
+  // Une dictée longue ne reprend aucune phrase de la série courte du même niveau.
+  if (longues && existsSync(cheminSortie(niveau)))
+    try {
+      for (const d of (JSON.parse(readFileSync(cheminSortie(niveau), "utf8")) as FichierDictees).dictees ?? []) for (const ph of d.phrases ?? []) vues.set(formeArabe(ph.ar ?? ""), `dictée courte ${d.n}`);
+    } catch {
+      /* la série courte illisible est signalée par son propre contrôle */
+    }
   fichier.dictees.forEach((d, k) => {
     const ou = `dictée ${d?.n ?? k + 1}`;
     if (d.n !== k + 1) problemes.push(`${ou} : numéro ${d.n} au lieu de ${k + 1}`);
@@ -58,8 +82,8 @@ export function controlerNiveau(niveau: NiveauDictee): { problemes: string[]; av
       if (!cites.length) problemes.push(`${ou} : le piège doit citer entre « » un mot arabe de la dictée`);
       else if (!cites.some((c) => motsDe(formeArabe(c)).every((m) => texte.has(m)))) problemes.push(`${ou} : aucun mot cité dans le piège (${cites.join(", ")}) ne figure dans la dictée`);
     }
-    if (!Array.isArray(d.phrases) || d.phrases.length !== PHRASES) {
-      problemes.push(`${ou} : ${d.phrases?.length ?? 0} phrases au lieu de ${PHRASES}`);
+    if (!Array.isArray(d.phrases) || d.phrases.length !== N_PHRASES) {
+      problemes.push(`${ou} : ${d.phrases?.length ?? 0} phrases au lieu de ${N_PHRASES}`);
       return;
     }
     let total = 0;

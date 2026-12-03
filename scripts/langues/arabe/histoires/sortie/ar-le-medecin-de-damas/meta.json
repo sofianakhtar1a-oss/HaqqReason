@@ -1,0 +1,122 @@
+{
+ "id": "ar-le-medecin-de-damas",
+ "titre": "طَبِيبُ دِمَشْقَ",
+ "titreFr": "Le médecin de Damas",
+ "auteur": "HaqqReason",
+ "niveau": "C1",
+ "genre": "Histoire",
+ "longue": true,
+ "resume": "Damas, au XIIᵉ siècle. À la pharmacie du grand hôpital fondé par Nūr ad-Dīn, Hind, fille de médecin, pèse chaque remède deux fois ; Yūsuf, jeune médecin, doute de tout. Quand une fièvre mystérieuse envahit un quartier de la ville, ils interrogent les familles, dessinent une carte et remontent le cours de l'eau, malgré un maître célèbre qui n'aime pas qu'on le contredise. Une histoire de patience, de méthode et d'obstination.",
+ "questions": [
+  {
+   "q": "فِي أَيِّ مَكَانٍ مِنَ الْبِيمَارِسْتَانِ تَعْمَلُ هِنْدٌ؟",
+   "o": [
+    "فِي خِزَانَةِ الْأَدْوِيَةِ",
+    "فِي قَاعَةِ الْجِرَاحَةِ",
+    "فِي جَنَاحِ الْعُيُونِ"
+   ],
+   "i": "Relis le chapitre 1.",
+   "e": "Hind est l'assistante du pharmacien Manṣūr : elle pèse et prépare les remèdes à la pharmacie de l'hôpital."
+  },
+  {
+   "q": "مَاذَا سَأَلَ يُوسُفُ هِنْدًا قَبْلَ أَنْ تُحَضِّرَ الْمَعْجُونَ؟",
+   "o": [
+    "مَنْ أَثْبَتَ أَنَّ هَذَا الْمِقْدَارَ هُوَ الصَّوَابُ",
+    "كَمْ يَبْلُغُ ثَمَنُ الدَّوَاءِ",
+    "مَتَى يَنْتَهِي عَمَلُهَا فِي الْخِزَانَةِ"
+   ],
+   "i": "Relis le chapitre 2, la scène de leur première rencontre.",
+   "e": "Avant de laisser préparer la dose prescrite, Yūsuf demande qui a prouvé qu'elle était la bonne : c'est sa façon de ne rien croire sans preuve."
+  },
+  {
+   "q": "بِمَاذَا فَسَّرَ الْحَكِيمُ أَبُو الْقَاسِمِ الْحُمَّى؟",
+   "o": [
+    "بِفَسَادِ الْهَوَاءِ وَأَبْخِرَةِ الْمُسْتَنْقَعَاتِ",
+    "بِمَاءِ السَّبِيلِ الْعَكِرِ",
+    "بِالْخُبْزِ الْفَاسِدِ"
+   ],
+   "i": "Relis le chapitre 4.",
+   "e": "Selon le maître, c'est une corruption de l'air venue des marécages, aggravée par la conjonction de deux astres, comme l'ont écrit les Anciens."
+  },
+  {
+   "q": "لِمَاذَا لَمْ يَكُنِ الْخُبْزُ هُوَ السَّبَبَ؟",
+   "o": [
+    "لِأَنَّ أُسَرًا سَلِيمَةً كَثِيرَةً اشْتَرَتْ مِنَ الْفُرْنِ نَفْسِهِ",
+    "لِأَنَّ الْفُرْنَ كَانَ مُغْلَقًا",
+    "لِأَنَّ الْمَرْضَى لَمْ يَأْكُلُوا خُبْزًا"
+   ],
+   "i": "Relis le chapitre 9, début.",
+   "e": "Les familles saines achetaient elles aussi leur pain au four du fils du forgeron : le pain ne distinguait donc pas les malades des bien-portants."
+  },
+  {
+   "q": "مَاذَا ظَهَرَ عَلَى الْخَرِيطَةِ حِينَ وَضَعَتْ هِنْدٌ النِّقَاطَ الْحَمْرَاءَ؟",
+   "o": [
+    "اجْتَمَعَتِ النِّقَاطُ فِي دَائِرَةٍ حَوْلَ السَّبِيلِ",
+    "انْتَشَرَتِ النِّقَاطُ قُرْبَ الْمُسْتَنْقَعَاتِ",
+    "تَرَكَّزَتِ النِّقَاطُ حَوْلَ الْمَسْجِدِ"
+   ],
+   "i": "Relis la fin du chapitre 9.",
+   "e": "Les points rouges s'amassaient en un cercle net dont le centre exact était la fontaine publique."
+  },
+  {
+   "q": "مَا عَدَدُ الْأُسَرِ الَّتِي مَرِضَتْ مِنْ بَيْنِ إِحْدَى وَثَلَاثِينَ أُسْرَةً تَشْرَبُ مِنَ السَّبِيلِ؟",
+   "o": [
+    "سَبْعٌ وَعِشْرُونَ أُسْرَةً",
+    "خَمْسُ أُسَرٍ",
+    "إِحْدَى وَثَلَاثُونَ أُسْرَةً"
+   ],
+   "i": "Relis le chapitre 10.",
+   "e": "Sur trente et une familles qui buvaient à la fontaine, vingt-sept sont tombées malades ; aucune des vingt-cinq familles qui avaient leur propre puits ou citerne ne l'a été."
+  },
+  {
+   "q": "مَاذَا وَجَدَ يُوسُفُ وَهِنْدٌ عِنْدَ مُنْعَطَفِ الْأُنْبُوبِ؟",
+   "o": [
+    "أُنْبُوبًا مَشْقُوقًا قُرْبَ حُفْرَةِ الْفَضَلَاتِ",
+    "بِئْرًا جَافَّةً",
+    "مُسْتَنْقَعًا كَبِيرًا"
+   ],
+   "i": "Relis le chapitre 12.",
+   "e": "À un tournant, la dalle était brisée et la conduite fendue au bord de la fosse des tanneurs : un liquide trouble s'infiltrait dans l'eau de la fontaine."
+  },
+  {
+   "q": "مَا حُجَّةُ الْحَكِيمِ حِينَ عَرَضَا عَلَيْهِ الْأَرْقَامَ؟",
+   "o": [
+    "أَنَّ السَّبِيلَ فِي وَسَطِ الْحَيِّ، فَمِنَ الطَّبِيعِيِّ أَنْ يَكْثُرَ الْمَرْضَى حَوْلَهُ",
+    "أَنَّ الْأَرْقَامَ مُزَوَّرَةٌ",
+    "أَنَّ الْمَرْضَى جَاءُوا مِنْ مَدِينَةٍ أُخْرَى"
+   ],
+   "i": "Relis le chapitre 13.",
+   "e": "Le maître parle de coïncidence : la fontaine étant au centre du quartier, il serait naturel que les malades l'entourent."
+  },
+  {
+   "q": "مَا الِاخْتِبَارُ الَّذِي اقْتَرَحَهُ النَّاظِرُ؟",
+   "o": [
+    "إِغْلَاقُ السَّبِيلِ ثَلَاثَةَ أَيَّامٍ مَعَ كِتَابَةِ كُلِّ فَرِيقٍ تَوَقُّعَهُ",
+    "حَفْرُ بِئْرٍ جَدِيدَةٍ فِي الشَّاغُورِ",
+    "نَقْلُ الْمَرْضَى إِلَى الْغُوطَةِ"
+   ],
+   "i": "Relis le chapitre 16.",
+   "e": "Le directeur décide de fermer la fontaine trois jours, d'apporter de l'eau pure, et de faire sceller à la cire la prédiction écrite de chaque camp."
+  },
+  {
+   "q": "لِمَاذَا ظَهَرَ مَرْضَى جُدُدٌ فِي أَوَّلِ يَوْمَيْنِ بَعْدَ إِغْلَاقِ السَّبِيلِ؟",
+   "o": [
+    "لِأَنَّهُمْ شَرِبُوا مِنْهُ قَبْلَ إِغْلَاقِهِ، وَالْمَرَضُ يَحْتَاجُ إِلَى أَيَّامٍ لِيَظْهَرَ",
+    "لِأَنَّ الْمَاءَ النَّقِيَّ كَانَ فَاسِدًا",
+    "لِأَنَّ النَّاظِرَ فَتَحَ السَّبِيلَ مِنْ جَدِيدٍ"
+   ],
+   "i": "Relis le chapitre 17, début.",
+   "e": "Hind montre dans son cahier que tous les nouveaux malades avaient bu à la fontaine avant sa fermeture : le mal met quelques jours à paraître."
+  },
+  {
+   "q": "مَاذَا نَصَحَ يُوسُفُ التِّلْمِيذَ الْجَدِيدَ فِي نِهَايَةِ الْقِصَّةِ؟",
+   "o": [
+    "أَنْ يُلَاحِظَ وَيَقِيسَ وَيُقَارِنَ وَلَا يَجْزِمَ بِلَا دَلِيلٍ",
+    "أَنْ يَحْفَظَ كُلَّ مَا قَالَهُ الشُّيُوخُ",
+    "أَنْ يَتْرُكَ الْأَسْئِلَةَ لِلْمُعَلِّمِينَ"
+   ],
+   "i": "Relis le chapitre 18, la dernière page.",
+   "e": "Yūsuf lui apprend à ne rien croire sur la seule parole d'un maître : observer, mesurer, comparer, et n'affirmer rien sans preuve."
+  }
+ ]
+}

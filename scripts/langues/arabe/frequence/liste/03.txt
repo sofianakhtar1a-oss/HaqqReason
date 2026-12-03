@@ -1,0 +1,500 @@
+1001 | أَدَّى | accomplir, entraîner, remplir (un devoir) | v | 
+1002 | أَدَارَ | diriger, gérer, faire tourner | v | 
+1003 | أَدْخَلَ | faire entrer, introduire | v | ar:verbes-plus:adkhala
+1004 | أَخْرَجَ | faire sortir, extraire | v | 
+1005 | أَثَّرَ | influencer, avoir un effet | v | 
+1006 | أَحْضَرَ | apporter, amener | v | ar:verbes-plus:ahdara
+1007 | أَحَاطَ | entourer, englober | v | 
+1008 | أَحْرَزَ | remporter, obtenir | v | 
+1009 | أَزَالَ | enlever, supprimer | v | 
+1010 | أَسَاءَ | faire du mal, mal agir | v | 
+1011 | أَسْعَدَ | rendre heureux | v | 
+1012 | أَسْقَطَ | faire tomber, renverser | v | 
+1013 | أَشْعَلَ | allumer, enflammer | v | 
+1014 | أَطْلَقَ | lancer, libérer, tirer | v | 
+1015 | أَعَانَ | aider, assister | v | 
+1016 | أَعْجَبَ | plaire | v | 
+1017 | أَعْدَّ | préparer | v | 
+1018 | أَفَادَ | informer, être utile | v | 
+1019 | أَفْسَدَ | gâter, corrompre | v | 
+1020 | أَقْنَعَ | convaincre | v | 
+1021 | أَلْقَى | jeter, prononcer (un discours) | v | 
+1022 | أَلْغَى | annuler, abolir | v | 
+1023 | أَمْكَنَ | être possible | v | 
+1024 | أَنْجَزَ | accomplir, réaliser | v | ar:travail:anjaza
+1025 | أَنْشَأَ | fonder, créer | v | 
+1026 | أَنْقَذَ | sauver | v | 
+1027 | أَهْمَلَ | négliger | v | 
+1028 | أَوْضَحَ | clarifier, expliquer | v | 
+1029 | أَوْصَى | recommander, léguer | v | 
+1030 | أَيَّدَ | soutenir, appuyer | v | 
+1031 | بَلَّغَ | transmettre, informer | v | 
+1032 | بَشَّرَ | annoncer une bonne nouvelle | v | 
+1033 | بَرَّرَ | justifier | v | 
+1034 | جَدَّدَ | renouveler | v | 
+1035 | حَدَّدَ | déterminer, fixer | v | 
+1036 | حَرَّرَ | libérer, rédiger | v | 
+1037 | حَضَّرَ | préparer | v | 
+1038 | حَقَّقَ | réaliser, accomplir, enquêter | v | 
+1039 | حَلَّلَ | analyser | v | ar:sciences:hallala
+1040 | خَطَّطَ | planifier | v | 
+1041 | خَفَّضَ | réduire, baisser | v | 
+1042 | خَلَّصَ | délivrer, achever | v | 
+1043 | دَمَّرَ | détruire | v | 
+1044 | ذَكَّرَ | rappeler | v | 
+1045 | رَحَّبَ | accueillir, souhaiter la bienvenue | v | ar:voyage:rahhaba
+1046 | رَكَّزَ | concentrer | v | 
+1047 | زَيَّنَ | orner, embellir | v | 
+1048 | سَاوَى | égaler, valoir | v | 
+1049 | شَجَّعَ | encourager | v | ar:loisirs:shajjaa
+1050 | شَكَّلَ | former, constituer | v | 
+1051 | صَحَّحَ | corriger, rectifier | v | 
+1052 | صَنَّفَ | classer, classifier | v | 
+1053 | طَوَّرَ | développer, perfectionner | v | 
+1054 | عَدَّلَ | modifier, amender | v | 
+1055 | عَرَّفَ | faire connaître, définir | v | 
+1056 | عَزَّزَ | renforcer | v | 
+1057 | عَلَّقَ | suspendre, commenter | v | 
+1058 | غَطَّى | couvrir | v | 
+1059 | فَجَّرَ | faire exploser | v | 
+1060 | فَسَّرَ | expliquer, interpréter | v | 
+1061 | فَصَّلَ | détailler, séparer | v | 
+1062 | قَدَّرَ | estimer, apprécier, décréter | v | 
+1063 | قَرَّبَ | rapprocher | v | 
+1064 | قَسَّمَ | diviser, partager | v | 
+1065 | كَرَّرَ | répéter | v | 
+1066 | كَوَّنَ | former, constituer | v | 
+1067 | لَخَّصَ | résumer | v | 
+1068 | مَهَّدَ | préparer le terrain, aplanir | v | 
+1069 | نَفَّذَ | exécuter, mettre en œuvre | v | 
+1070 | هَنَّأَ | féliciter | v | ar:fetes:hannaa
+1071 | وَحَّدَ | unifier, proclamer l'unicité | v | 
+1072 | وَزَّعَ | distribuer | v | 
+1073 | وَصَّلَ | relier, transmettre | v | 
+1074 | وَضَّحَ | clarifier, expliquer | v | 
+1075 | بَارَكَ | bénir | v | 
+1076 | بَادَرَ | prendre l'initiative | v | 
+1077 | جَادَلَ | débattre, discuter | v | 
+1078 | حَارَبَ | combattre, faire la guerre à | v | 
+1079 | حَاصَرَ | assiéger, encercler | v | 
+1080 | خَاطَبَ | s'adresser à | v | 
+1081 | رَاقَبَ | surveiller, contrôler | v | 
+1082 | سَابَقَ | rivaliser, concourir | v | 
+1083 | صَافَحَ | serrer la main | v | 
+1084 | طَالَبَ | réclamer, exiger | v | 
+1085 | غَادَرَ | quitter, partir de | v | 
+1086 | فَاجَأَ | surprendre | v | 
+1087 | قَارَنَ | comparer | v | 
+1088 | كَافَحَ | lutter | v | 
+1089 | نَاضَلَ | militer, lutter | v | 
+1090 | نَافَسَ | concurrencer | v | 
+1091 | نَاسَبَ | convenir | v | 
+1092 | هَاجَرَ | émigrer | v | 
+1093 | وَاصَلَ | poursuivre, continuer | v | 
+1094 | تَأَثَّرَ | être influencé, être touché | v | 
+1095 | تَحَدَّى | défier | v | 
+1096 | تَحَسَّنَ | s'améliorer | v | 
+1097 | تَخَرَّجَ | être diplômé | v | 
+1098 | تَرَاجَعَ | reculer, revenir sur | v | 
+1099 | تَصَرَّفَ | agir, se comporter | v | 
+1100 | تَضَمَّنَ | contenir, comprendre | v | 
+1101 | تَعَرَّضَ | être exposé à, subir | v | 
+1102 | تَعَهَّدَ | s'engager | v | 
+1103 | تَقَاعَدَ | prendre sa retraite | v | ar:travail:taqaada
+1104 | تَمَكَّنَ | parvenir à, être capable de | v | 
+1105 | تَنَفَّسَ | respirer | v | 
+1106 | تَوَاصَلَ | rester en contact, se poursuivre | v | 
+1107 | تَوَلَّى | assumer (une fonction), prendre en charge | v | 
+1108 | تَوَقَّعَ | s'attendre à, prévoir | v | 
+1109 | تَوَجَّهَ | se diriger vers | v | 
+1110 | تَوَفَّرَ | être disponible | v | 
+1111 | تَوَفَّى | décéder, mourir | v | 
+1112 | اِنْقَطَعَ | s'interrompre, cesser | v | ar:verbes-plus:inqataa
+1113 | اِنْقَلَبَ | se retourner, basculer | v | 
+1114 | اِنْخَفَضَ | baisser, diminuer | v | ar:economie:inkhafada
+1115 | اِنْسَحَبَ | se retirer | v | 
+1116 | اِنْضَمَّ | rejoindre, adhérer | v | 
+1117 | اِنْعَقَدَ | se tenir, avoir lieu | v | 
+1118 | اِنْكَسَرَ | se casser | v | ar:verbes-plus:inkasara
+1119 | اِتَّصَلَ | téléphoner, être en contact | v | ar:medias:ittasala
+1120 | اِتَّبَعَ | suivre | v | 
+1121 | اِتَّهَمَ | accuser | v | 
+1122 | اِحْتَلَّ | occuper | v | 
+1123 | اِحْتَوَى | contenir | v | 
+1124 | اِخْتَفَى | disparaître | v | 
+1125 | اِخْتَبَرَ | tester, éprouver | v | 
+1126 | اِزْدَادَ | augmenter, s'accroître | v | 
+1127 | اِشْتَرَكَ | participer, s'associer | v | ar:medias:ishtaraka
+1128 | اِشْتَغَلَ | travailler, s'occuper | v | 
+1129 | اِشْتَدَّ | s'intensifier | v | 
+1130 | اِعْتَادَ | avoir l'habitude de | v | 
+1131 | اِعْتَذَرَ | s'excuser | v | 
+1132 | اِعْتَرَفَ | avouer, reconnaître | v | 
+1133 | اِقْتَرَحَ | proposer | v | 
+1134 | اِقْتَصَرَ | se limiter à | v | 
+1135 | اِلْتَزَمَ | s'engager, respecter | v | 
+1136 | اِمْتَدَّ | s'étendre | v | ar:geographie:imtadda
+1137 | اِمْتَلَكَ | posséder | v | 
+1138 | اِنْتَقَدَ | critiquer | v | 
+1139 | اِنْتَمَى | appartenir | v | 
+1140 | اِسْتَثْمَرَ | investir, exploiter | v | ar:economie:istathmara
+1141 | اِسْتَجَابَ | répondre favorablement, exaucer | v | 
+1142 | اِسْتَحَقَّ | mériter | v | 
+1143 | اِسْتَرَاحَ | se reposer | v | ar:voyage:istaraha
+1144 | اِسْتَقَالَ | démissionner | v | ar:travail:istaqala
+1145 | اِسْتَلَمَ | recevoir | v | 
+1146 | اِسْتَهْدَفَ | viser, cibler | v | 
+1147 | اِسْتَوْرَدَ | importer | v | ar:economie:istawrada
+1148 | اِسْتَيْقَظَ | se réveiller | v | ar:verbes-plus:istayqaza
+1149 | اِسْتَفَادَ | profiter, tirer avantage | v | ar:verbes-plus:istafada
+1150 | اِسْتَعَدَّ | se préparer | v | 
+1151 | اِسْتَنْتَجَ | conclure, déduire | v | ar:pensee:istantaja
+1152 | اِسْتَهْلَكَ | consommer | v | 
+1153 | اِسْتَدْعَى | convoquer, requérir | v | 
+1154 | اِسْتَشَارَ | consulter | v | 
+1155 | اِسْتَقَلَّ | devenir indépendant | v | 
+1156 | اِسْتَأْذَنَ | demander la permission | v | 
+1157 | اِسْتَغْفَرَ | demander pardon à Dieu | v | 
+1158 | اِسْتَعَانَ | demander de l'aide | v | 
+1159 | اِسْتَغَلَّ | exploiter | v | 
+1160 | مَرْكَزٌ | centre | n | 
+1161 | حَيٌّ | quartier | n | ar:ville:hayy
+1162 | مَبْنًى | bâtiment | n | 
+1163 | بُرْجٌ | tour | n | 
+1164 | جِسْرٌ | pont | n | ar:ville:jisr
+1165 | قَصْرٌ | palais, château | n | ar:histoire:qasr
+1166 | قَلْعَةٌ | forteresse, citadelle | n | 
+1167 | مَقْبَرَةٌ | cimetière | n | 
+1168 | مَسْرَحٌ | théâtre, scène | n | 
+1169 | مَعْرِضٌ | exposition, salon | n | 
+1170 | مَصْرِفٌ | banque | n | ar:ville:masrif
+1171 | صَيْدَلِيَّةٌ | pharmacie | n | ar:sante:saydaliyya
+1172 | بَرِيدٌ | courrier, poste | n | 
+1173 | مَيْدَانٌ | place, champ | n | ar:ville:maydan
+1174 | زَاوِيَةٌ | coin, angle | n | 
+1175 | وَرَقَةٌ | feuille, papier | n | ar:nature:waraqa
+1176 | قَلَمٌ | stylo, plume | n | ar:ecole:qalam
+1177 | دَفْتَرٌ | cahier | n | ar:ecole:daftar
+1178 | خَرِيطَةٌ | carte (géographique) | n | ar:ville:kharita
+1179 | شَاشَةٌ | écran | n | ar:medias:shasha
+1180 | آلَةٌ | machine, instrument | n | ar:sciences:ala
+1181 | أَدَاةٌ | outil, instrument | n | 
+1182 | جِهَازٌ | appareil, dispositif | n | 
+1183 | سِلْعَةٌ | marchandise | n | ar:economie:sila
+1184 | مَتْجَرٌ | magasin, boutique | n | ar:achats:matjar
+1185 | حِسَابٌ | compte, calcul | n | ar:religion:hisab
+1186 | فَاتُورَةٌ | facture | n | ar:achats:fatura
+1187 | عُمْلَةٌ | monnaie, devise | n | ar:achats:umla
+1188 | ذَهَبٌ | or | n | ar:couleurs:dhahab
+1189 | فِضَّةٌ | argent (métal) | n | ar:couleurs:fidda
+1190 | حَدِيدٌ | fer | n | ar:couleurs:hadid
+1191 | خَشَبٌ | bois | n | ar:couleurs:khashab
+1192 | زُجَاجٌ | verre | n | ar:couleurs:zujaj
+1193 | حَجَرٌ | pierre | n | ar:couleurs:hajar
+1194 | تُرَابٌ | terre, poussière | n | ar:nature:turab
+1195 | رَمْلٌ | sable | n | ar:nature:raml
+1196 | جَزِيرَةٌ | île | n | ar:nature:jazira
+1197 | صَحْرَاءُ | désert | n | ar:nature:sahra
+1198 | غَابَةٌ | forêt | n | ar:nature:ghaba
+1199 | وَادٍ | vallée, oued | n | 
+1200 | شَاطِئٌ | rivage, plage | n | ar:voyage:shati
+1201 | طَقْسٌ | temps (météo) | n | ar:nature:taqs
+1202 | حَرَارَةٌ | chaleur, température | n | ar:nature:harara
+1203 | بَرْدٌ | froid | n | 
+1204 | نُورٌ | lumière | n | ar:coran:nur
+1205 | ظَلَامٌ | obscurité | n | 
+1206 | نَجْمٌ | étoile | n | ar:nature:najm
+1207 | كَوْكَبٌ | planète | n | ar:sciences:kawkab
+1208 | زَهْرَةٌ | fleur | n | ar:nature:zahra
+1209 | نَبَاتٌ | plante, végétation | n | 
+1210 | ثَمَرَةٌ | fruit | n | 
+1211 | جَذْرٌ | racine | n | 
+1212 | طَائِرٌ | oiseau | n | ar:animaux:tair
+1213 | حِصَانٌ | cheval | n | ar:animaux:hisan
+1214 | جَمَلٌ | chameau | n | ar:animaux:jamal
+1215 | بَقَرَةٌ | vache | n | ar:animaux:baqara
+1216 | خَرُوفٌ | mouton | n | ar:animaux:kharuf
+1217 | أَسَدٌ | lion | n | ar:animaux:asad
+1218 | ذِئْبٌ | loup | n | ar:animaux:dhib
+1219 | كَلْبٌ | chien | n | ar:animaux:kalb
+1220 | قِطَّةٌ | chatte, chat | n | ar:animaux:qitta
+1221 | حِمَارٌ | âne | n | ar:animaux:himar
+1222 | فَأْرٌ | souris, rat | n | ar:animaux:far
+1223 | ثُعْبَانٌ | serpent | n | ar:animaux:thuban
+1224 | سَمَكَةٌ | poisson | n | ar:animaux:samaka
+1225 | حَشَرَةٌ | insecte | n | 
+1226 | ظَهْرٌ | dos | n | ar:corps:zahr
+1227 | بَطْنٌ | ventre | n | ar:corps:batn
+1228 | صَدْرٌ | poitrine | n | ar:corps:sadr
+1229 | رَقَبَةٌ | cou | n | ar:corps:raqaba
+1230 | كَتِفٌ | épaule | n | ar:corps:katif
+1231 | ذِرَاعٌ | bras, coudée | n | ar:corps:dhira
+1232 | إِصْبَعٌ | doigt | n | ar:corps:isba
+1233 | سِنٌّ | dent, âge | n | ar:corps:sinn
+1234 | لِسَانٌ | langue (organe), langage | n | ar:corps:lisan
+1235 | جِلْدٌ | peau, cuir | n | ar:couleurs:jild
+1236 | عَظْمٌ | os | n | ar:corps:azm
+1237 | دَمٌ | sang | n | ar:corps:dam
+1238 | رُكْبَةٌ | genou | n | ar:corps:rukba
+1239 | جَبْهَةٌ | front | n | ar:corps:jabha
+1240 | خَدٌّ | joue | n | ar:corps:khadd
+1241 | شَفَةٌ | lèvre | n | ar:corps:shafa
+1242 | سُلُوكٌ | comportement | n | 
+1243 | خُلُقٌ | caractère, morale | n | ar:emotions:khuluq
+1244 | أَدَبٌ | politesse, littérature | n | 
+1245 | أَخْلَاقٌ | morale, mœurs | n | ar:pensee:akhlaq
+1246 | كَرَمٌ | générosité | n | ar:fetes:karam
+1247 | صَبْرٌ | patience | n | 
+1248 | صِدْقٌ | sincérité, vérité | n | ar:pensee:sidq
+1249 | كَذِبٌ | mensonge | n | 
+1250 | أَمَانَةٌ | dépôt, loyauté | n | ar:emotions:amana
+1251 | ثِقَةٌ | confiance | n | 
+1252 | شَجَاعَةٌ | courage | n | 
+1253 | حِكْمَةٌ | sagesse | n | ar:pensee:hikma
+1254 | ظُلْمٌ | injustice, oppression | n | ar:societe:zulm
+1255 | غَضَبٌ | colère | n | ar:emotions:ghadab
+1256 | حُزْنٌ | tristesse | n | ar:emotions:huzn
+1257 | سَعَادَةٌ | bonheur | n | ar:emotions:saada
+1258 | قَلَقٌ | inquiétude | n | 
+1259 | رَاحَةٌ | repos, confort | n | ar:sante:raha
+1260 | نَوْمٌ | sommeil | n | 
+1261 | جُوعٌ | faim | n | 
+1262 | عَطَشٌ | soif | n | 
+1263 | أَلَمٌ | douleur | n | ar:sante:alam
+1264 | شِفَاءٌ | guérison | n | ar:sante:shifa
+1265 | عِلَاجٌ | traitement, soin | n | ar:sante:ilaj
+1266 | جُرْحٌ | blessure | n | ar:sante:jurh
+1267 | حَادِثٌ | événement, accident | n | 
+1268 | حَادِثَةٌ | incident, accident | n | 
+1269 | حَرِيقٌ | incendie | n | 
+1270 | زِلْزَالٌ | tremblement de terre | n | 
+1271 | غَرِيبٌ | étrange, étranger | adj | 
+1272 | عَجِيبٌ | étonnant, merveilleux | adj | 
+1273 | لَطِيفٌ | gentil, aimable | adj | ar:emotions:latif
+1274 | طَيِّبٌ | bon, agréable | adj | 
+1275 | سَيِّئٌ | mauvais | adj | ar:adjectifs:sayyi
+1276 | نَظِيفٌ | propre | adj | ar:adjectifs:nazif
+1277 | وَسِخٌ | sale | adj | 
+1278 | مُمْتَلِئٌ | plein, rempli | adj | ar:adjectifs:mumtali
+1279 | فَارِغٌ | vide | adj | ar:adjectifs:farigh
+1280 | مُزْدَحِمٌ | bondé, encombré | adj | 
+1281 | هَادِئٌ | calme | adj | ar:emotions:hadi
+1282 | مُرِيحٌ | reposant, confortable | adj | 
+1283 | مُتْعَبٌ | fatigué | adj | ar:sante:mutab
+1284 | نَشِيطٌ | actif, dynamique | adj | 
+1285 | كَسُولٌ | paresseux | adj | 
+1286 | ذَكِيٌّ | intelligent | adj | ar:adjectifs:dhakiyy
+1287 | شُجَاعٌ | courageux | adj | ar:emotions:shuja
+1288 | جَبَانٌ | lâche, peureux | adj | ar:emotions:jaban
+1289 | كَرِيمٌ | généreux | adj | ar:emotions:karim
+1290 | بَخِيلٌ | avare | adj | ar:emotions:bakhil
+1291 | صَادِقٌ | sincère, véridique | adj | ar:emotions:sadiq
+1292 | كَاذِبٌ | menteur | adj | ar:emotions:kadhib
+1293 | أَمِينٌ | digne de confiance, loyal | adj | 
+1294 | عَاقِلٌ | raisonnable, sensé | adj | 
+1295 | مَجْنُونٌ | fou | adj | 
+1296 | مُحْتَرَمٌ | respecté, respectable | adj | 
+1297 | عَزِيزٌ | cher, puissant | adj | ar:famille:aziz
+1298 | حَبِيبٌ | aimé, bien-aimé | adj | 
+1299 | جَائِعٌ | affamé | adj | ar:manger-boire:jai
+1300 | حَيٌّ | vivant | adj | 
+1301 | مَيِّتٌ | mort | adj | 
+1302 | نَائِمٌ | endormi | adj | 
+1303 | مُسْتَيْقِظٌ | éveillé | adj | 
+1304 | أَدْرَكَ | comprendre, atteindre, rattraper | v | 
+1305 | أَنْفَقَ | dépenser | v | 
+1306 | أَنْكَرَ | nier, désapprouver | v | 
+1307 | أَثْبَتَ | prouver, établir | v | ar:pensee:athbata
+1308 | أَمَرَ | ordonner | v | ar:verbes:amara
+1309 | آمَنَ | croire | v | ar:coran:amana
+1310 | اِبْتَسَمَ | sourire | v | ar:corps:ibtasama
+1311 | اِبْتَعَدَ | s'éloigner | v | 
+1312 | تَذَكَّرَ | se souvenir | v | ar:verbes-plus:tadhakkara
+1313 | تَجَاوَزَ | dépasser, franchir | v | 
+1314 | تَجَنَّبَ | éviter | v | 
+1315 | تَعَامَلَ | traiter avec, se comporter | v | 
+1316 | تَفَاهَمَ | s'entendre, se comprendre | v | 
+1317 | جَاعَ | avoir faim | v | 
+1318 | حَفِظَ | garder, mémoriser, protéger | v | ar:ecole:hafiza
+1319 | خَالَفَ | contredire, enfreindre | v | 
+1320 | دَامَ | durer, continuer d'être | v | 
+1321 | دَفَنَ | enterrer | v | 
+1322 | دَلَّ | indiquer, guider vers | v | 
+1323 | رَضِيَ | être satisfait, consentir | v | 
+1324 | رَقَصَ | danser | v | 
+1325 | رَمَى | jeter, lancer | v | ar:verbes:rama
+1326 | زَعَمَ | prétendre | v | 
+1327 | سَبَحَ | nager | v | ar:loisirs:sabaha
+1328 | سَجَدَ | se prosterner | v | ar:religion:sajada
+1329 | سَرَقَ | voler (dérober) | v | 
+1330 | سَعَى | s'efforcer, chercher à | v | 
+1331 | سَكَتَ | se taire | v | 
+1332 | سَهِرَ | veiller (la nuit) | v | 
+1333 | شَهِدَ | témoigner, assister à | v | 
+1334 | صَاحَ | crier | v | 
+1335 | صَرَخَ | hurler | v | 
+1336 | صَلَحَ | être convenable, être bon | v | 
+1337 | ضَغَطَ | presser, faire pression | v | 
+1338 | طَرَدَ | chasser, renvoyer | v | 
+1339 | ظَلَمَ | opprimer, être injuste envers | v | ar:coran:zalama
+1340 | عَاقَبَ | punir | v | 
+1341 | عَبَدَ | adorer | v | ar:religion:abada
+1342 | عَجَزَ | être incapable de | v | 
+1343 | عَزَمَ | décider, résoudre | v | 
+1344 | غَفَرَ | pardonner | v | 
+1345 | غَلَبَ | vaincre, dominer | v | 
+1346 | فَقَدَ | perdre | v | 
+1347 | قَادَ | conduire, diriger | v | ar:ville:qada
+1348 | قَبَضَ | saisir, arrêter, toucher (de l'argent) | v | 
+1349 | قَدِمَ | arriver, venir | v | 
+1350 | قَدِرَ | pouvoir, être capable | v | 
+1351 | كَادَ | faillir, être sur le point de | v | 
+1352 | كَثُرَ | être nombreux, se multiplier | v | 
+1353 | كَسِبَ | gagner, acquérir | v | 
+1354 | كَفَرَ | ne pas croire, renier | v | ar:coran:kafara
+1355 | لَجَأَ | se réfugier, recourir à | v | 
+1356 | لَحِقَ | rattraper, suivre | v | 
+1357 | لَقِيَ | rencontrer, trouver | v | 
+1358 | مَرِضَ | tomber malade | v | ar:sante:marida
+1359 | مَضَى | s'écouler, partir | v | 
+1360 | مَنَحَ | accorder, octroyer | v | 
+1361 | نَشَأَ | grandir, naître, apparaître | v | 
+1362 | نَصَحَ | conseiller | v | 
+1363 | نَصَرَ | secourir, donner la victoire | v | 
+1364 | نَطَقَ | prononcer, parler | v | 
+1365 | نَفَعَ | être utile, profiter à | v | 
+1366 | نَقَصَ | diminuer, manquer | v | 
+1367 | نَهَضَ | se lever, se redresser | v | 
+1368 | نَوَى | avoir l'intention de | v | 
+1369 | هَدَمَ | démolir | v | 
+1370 | هَدَى | guider, mettre sur la bonne voie | v | ar:coran:hada
+1371 | وَدَّعَ | dire adieu | v | ar:voyage:waddaa
+1372 | وَسَّعَ | élargir, agrandir | v | 
+1373 | عَصْرٌ | époque, après-midi | n | ar:temps:asr
+1374 | زَمَنٌ | temps, époque | n | ar:histoire:zaman
+1375 | قَرْنٌ | siècle, corne | n | ar:histoire:qarn
+1376 | عَقْدٌ | décennie, contrat | n | ar:travail:aqd
+1377 | مُدَّةٌ | durée, période | n | 
+1378 | مَوْسِمٌ | saison, période | n | 
+1379 | ذِكْرَى | souvenir, commémoration | n | 
+1380 | بَشَرٌ | humains, mortels | n | 
+1381 | رُوحٌ | esprit, âme | n | 
+1382 | جَسَدٌ | corps | n | 
+1383 | عَقِيدَةٌ | croyance, doctrine | n | 
+1384 | مَذْهَبٌ | école, doctrine | n | 
+1385 | مَنْهَجٌ | méthode, programme | n | ar:sciences:manhaj
+1386 | أُسْلُوبٌ | style, manière | n | 
+1387 | صِفَةٌ | qualité, attribut, adjectif | n | ar:langue:sifa
+1388 | عُنْصُرٌ | élément | n | ar:sciences:unsur
+1389 | مَادَّةٌ | matière, article (de loi) | n | ar:ecole:madda
+1390 | مَصْدَرٌ | source, origine | n | ≠
+1391 | أَصْلٌ | origine, racine | n | ar:presentation:asl
+1392 | أَسَاسٌ | base, fondement | n | 
+1393 | مَبْدَأٌ | principe | n | ar:pensee:mabda
+1394 | قَاعِدَةٌ | règle, base | n | ar:langue:qaida
+1395 | مِعْيَارٌ | critère, norme | n | 
+1396 | حَدٌّ | limite | n | 
+1397 | نِطَاقٌ | étendue, cadre | n | 
+1398 | مِسَاحَةٌ | superficie, espace | n | ar:geographie:misaha
+1399 | مَسَافَةٌ | distance | n | 
+1400 | اِتِّجَاهٌ | direction, tendance | n | 
+1401 | شَرْقٌ | est, orient | n | ar:geographie:sharq
+1402 | غَرْبٌ | ouest, occident | n | ar:geographie:gharb
+1403 | شَمَالٌ | nord | n | ar:geographie:shamal
+1404 | جَنُوبٌ | sud | n | ar:geographie:janub
+1405 | يَمِينٌ | droite, serment | n | ar:ville:yamin
+1406 | يَسَارٌ | gauche | n | ar:ville:yasar
+1407 | كَافٍ | suffisant | adj | 
+1408 | لَازِمٌ | nécessaire | adj | 
+1409 | وَاضِحٌ | clair, évident | adj | 
+1410 | مَفْهُومٌ | compréhensible | adj | 
+1411 | مُؤَكَّدٌ | certain, confirmé | adj | 
+1412 | مُحْتَمَلٌ | probable | adj | 
+1413 | جَاهِزٌ | prêt | adj | 
+1414 | مَشْغُولٌ | occupé | adj | ar:travail:mashghul
+1415 | مُتَاحٌ | disponible | adj | 
+1416 | مَحْدُودٌ | limité | adj | 
+1417 | مُطْلَقٌ | absolu | adj | 
+1418 | كُلِّيٌّ | total, global | adj | 
+1419 | جُزْئِيٌّ | partiel | adj | 
+1420 | نِسْبِيٌّ | relatif | adj | 
+1421 | إِضَافِيٌّ | supplémentaire | adj | 
+1422 | عَادِيٌّ | ordinaire, normal | adj | 
+1423 | مُعْتَادٌ | habituel | adj | 
+1424 | نَادِرٌ | rare | adj | 
+1425 | شَائِعٌ | répandu, courant | adj | 
+1426 | يَوْمِيٌّ | quotidien | adj | 
+1427 | شَهْرِيٌّ | mensuel | adj | 
+1428 | سَنَوِيٌّ | annuel | adj | 
+1429 | أُسْبُوعِيٌّ | hebdomadaire | adj | 
+1430 | صَالِحٌ | bon, vertueux, valable | adj | 
+1431 | فَاسِدٌ | corrompu, pourri | adj | 
+1432 | ظَالِمٌ | injuste, oppresseur | adj | 
+1433 | عَادِلٌ | juste, équitable | adj | 
+1434 | ظَاهِرٌ | apparent, évident | adj | 
+1435 | بَاطِنٌ | intérieur, caché | adj | 
+1436 | بَاطِلٌ | faux, vain, fausseté | n | ar:coran:batil
+1437 | مُبَارَكٌ | béni | adj | 
+1438 | طَاهِرٌ | pur | adj | 
+1439 | مُقَدَّسٌ | sacré | adj | 
+1440 | جَاهِلٌ | ignorant | adj | 
+1441 | عَالِمٌ | savant | n | ar:histoire:alim
+1442 | حَكِيمٌ | sage | adj | ar:pensee:hakim
+1443 | رَحِيمٌ | miséricordieux | adj | ar:emotions:rahim
+1444 | عَظِيمٌ | grand, immense | adj | 
+1445 | قَادِرٌ | capable, puissant | adj | 
+1446 | عَلِيمٌ | omniscient, très savant | adj | 
+1447 | خَبِيرٌ | expert, bien informé | n | 
+1448 | بَصِيرٌ | clairvoyant | adj | 
+1449 | وَحِيدٌ | seul, unique | adj | 
+1450 | فَرِيدٌ | unique, singulier | adj | 
+1451 | عَجُوزٌ | vieux, vieille personne | n | 
+1452 | حَدِيثٌ | récent, moderne | adj | 
+1453 | مُعَاصِرٌ | contemporain | adj | 
+1454 | مُتَقَدِّمٌ | avancé | adj | 
+1455 | مُتَأَخِّرٌ | en retard, tardif | adj | 
+1456 | سَابِقٌ | précédent, ancien | adj | 
+1457 | لَاحِقٌ | suivant, ultérieur | adj | 
+1458 | حَالِيٌّ | actuel | adj | 
+1459 | مُقْبِلٌ | prochain, qui vient | adj | 
+1460 | مُسْتَمِرٌّ | continu, persistant | adj | 
+1461 | دَائِمٌ | permanent, durable | adj | 
+1462 | مُؤَقَّتٌ | provisoire | adj | 
+1463 | أَبَدِيٌّ | éternel | adj | 
+1464 | فَوْرِيٌّ | immédiat | adj | 
+1465 | مُفَاجِئٌ | soudain, surprenant | adj | 
+1466 | مُهَذَّبٌ | poli | adj | 
+1467 | مُؤَدَّبٌ | bien élevé, poli | adj | 
+1468 | مُحِبٌّ | aimant, amateur de | adj | 
+1469 | مَحْبُوبٌ | aimé, apprécié | adj | 
+1470 | مَشْكُورٌ | remercié | adj | 
+1471 | مَغْفُورٌ | pardonné | adj | 
+1472 | مَحْفُوظٌ | protégé, préservé | adj | 
+1473 | مَمْنُوعٌ | interdit | adj | 
+1474 | مَسْمُوحٌ | permis | adj | 
+1475 | مَفْرُوضٌ | imposé, obligatoire | adj | 
+1476 | مَكْتُوبٌ | écrit | adj | 
+1477 | مَعْلُومٌ | connu, su | adj | 
+1478 | مَجْهُولٌ | inconnu | adj | 
+1479 | مَقْصُودٌ | voulu, intentionnel | adj | 
+1480 | مُنَاقَشَةٌ | discussion, débat | n | 
+1481 | اِنْتِقَادٌ | critique | n | 
+1482 | مُعَارَضَةٌ | opposition | n | ar:societe:muarada
+1483 | ثَوْرَةٌ | révolution | n | ar:societe:thawra
+1484 | اِحْتِجَاجٌ | protestation | n | 
+1485 | مُظَاهَرَةٌ | manifestation | n | ar:societe:muzahara
+1486 | إِضْرَابٌ | grève | n | 
+1487 | اِسْتِقْلَالٌ | indépendance | n | ar:societe:istiqlal
+1488 | اِحْتِلَالٌ | occupation | n | 
+1489 | سَيْطَرَةٌ | domination, contrôle | n | 
+1490 | عُنْفٌ | violence | n | 
+1491 | إِرْهَابٌ | terrorisme | n | 
+1492 | تَطَرُّفٌ | extrémisme | n | 
+1493 | تَسَامُحٌ | tolérance | n | 
+1494 | وَحْدَةٌ | unité, solitude | n | 
+1495 | اِنْقِسَامٌ | division | n | 
+1496 | خِلَافٌ | désaccord, divergence | n | 
+1497 | صِرَاعٌ | conflit, lutte | n | 
+1498 | نِزَاعٌ | litige, dispute | n | ar:societe:niza
+1499 | هُدْنَةٌ | trêve | n | 
+1500 | مُصَالَحَةٌ | réconciliation | n | 

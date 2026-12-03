@@ -12,10 +12,10 @@ export const LANGUE = themeAr(
 قَاعِدَةٌ | règle | n | A2 | qāʿida | قَوَاعِدُ | هٰذِهِ قَاعِدَةٌ سَهْلَةٌ. | C'est une règle facile.
 اِسْمٌ | nom (classe de mots qui désigne un être, une chose ou une idée) | n | A2 | ism | أَسْمَاءٌ | الْوَلَدُ وَالْبَيْتُ اِسْمَانِ. | Le garçon et la maison sont des noms.
 فِعْلٌ | verbe (classe de mots qui exprime une action ou un état dans le temps) | n | A2 | fiʿl | أَفْعَالٌ | الْفِعْلُ يَدُلُّ عَلَى حَدَثٍ فِي زَمَنٍ. | Le verbe indique un événement situé dans le temps.
-حَرْفٌ | lettre ; particule (mot-outil sans sens propre) | n | A2 | ḥarf | حُرُوفٌ | الْأَلِفُ حَرْفٌ مِنْ حُرُوفِ الْهِجَاءِ. | Le alif est une lettre de l'alphabet.
+حَرْفٌ | lettre ; particule (mot-outil sans sens propre) | n | A2 | ḥarf | حُرُوفٌ | الْأَلِفُ حَرْفٌ مِنْ حُرُوفِ الْهِجَاءِ. | L'alif est une lettre de l'alphabet.
 حَرَكَةٌ | voyelle brève (fatha, damma ou kasra) | n | A2 | haraka | حَرَكَاتٌ | الْفَتْحَةُ وَالضَّمَّةُ وَالْكَسْرَةُ حَرَكَاتٌ. | La fatha, la damma et la kasra sont des voyelles brèves.
 فَتْحَةٌ | fatha (voyelle brève « a », tracée au-dessus de la lettre) | n | A2 | fatḥa | فَتَحَاتٌ | الْفَتْحَةُ حَرَكَةٌ قَصِيرَةٌ تُكْتَبُ فَوْقَ الْحَرْفِ. | La fatha est une voyelle brève qui s'écrit au-dessus de la lettre.
-ضَمَّةٌ | damma (voyelle brève « ou », petit waw au-dessus de la lettre) | n | A2 | ḍamma | ضَمَّاتٌ | الضَّمَّةُ تُشْبِهُ وَاوًا صَغِيرَةً فَوْقَ الْحَرْفِ. | La damma ressemble à un petit waw au-dessus de la lettre.
+ضَمَّةٌ | damma (voyelle brève « ou », petit wāw au-dessus de la lettre) | n | A2 | ḍamma | ضَمَّاتٌ | الضَّمَّةُ تُشْبِهُ وَاوًا صَغِيرَةً فَوْقَ الْحَرْفِ. | La damma ressemble à un petit wāw au-dessus de la lettre.
 كَسْرَةٌ | kasra (voyelle brève « i », tracée sous la lettre) | n | A2 | kasra | كَسَرَاتٌ | الْكَسْرَةُ تُكْتَبُ تَحْتَ الْحَرْفِ. | La kasra s'écrit sous la lettre.
 سُكُونٌ | soukoun (signe qui indique l'absence de voyelle) | n | A2 | sukūn | - | السُّكُونُ يَعْنِي أَنَّ الْحَرْفَ بِلَا حَرَكَةٍ. | Le soukoun signifie que la lettre n'a pas de voyelle.
 شَدَّةٌ | chadda (signe qui indique une lettre doublée) | n | A2 | shadda | شَدَّاتٌ | الشَّدَّةُ تَدُلُّ عَلَى حَرْفٍ مُكَرَّرٍ. | La chadda indique une lettre doublée.
@@ -43,7 +43,7 @@ export const LANGUE = themeAr(
 صِفَةٌ | adjectif qualificatif ; qualité | n | B1 | ṣifa | صِفَاتٌ | الصِّفَةُ تُوَافِقُ مَا قَبْلَهَا فِي الْجِنْسِ وَالْعَدَدِ. | L'adjectif s'accorde avec ce qui le précède en genre et en nombre.
 مَعْرِفَةٌ | défini | n | B1 | maʿrifa | - | الْكِتَابُ مَعْرِفَةٌ وَكِتَابٌ نَكِرَةٌ. | « Le livre » est défini et « un livre » est indéfini.
 نَكِرَةٌ | indéfini | n | B1 | nakira | - | الْقَلَمُ مَعْرِفَةٌ وَقَلَمٌ نَكِرَةٌ. | « Le stylo » est défini et « un stylo » est indéfini.
-هَمْزَةٌ | hamza (coup de glotte) | n | B1 | hamza | هَمَزَاتٌ | تُكْتَبُ الْهَمْزَةُ عَلَى الْأَلِفِ أَوْ تَحْتَهُ. | La hamza s'écrit sur le alif ou sous lui.
+هَمْزَةٌ | hamza (coup de glotte) | n | B1 | hamza | هَمَزَاتٌ | تُكْتَبُ الْهَمْزَةُ عَلَى الْأَلِفِ أَوْ تَحْتَهُ. | La hamza s'écrit sur l'alif ou sous lui.
 تَنْوِينٌ | tanwîn (son « n » ajouté à la fin d'un nom indéfini) | n | B1 | tanwīn | - | التَّنْوِينُ نُونٌ سَاكِنَةٌ فِي آخِرِ الْكَلِمَةِ. | Le tanwîn est un « n » sans voyelle à la fin du mot.
 مَصْدَرٌ | nom verbal (nom d'action, maṣdar) | n | B1 | maṣdar | مَصَادِرُ | مَصْدَرُ كَتَبَ هُوَ كِتَابَةٌ. | Le nom d'action du verbe « écrire » est « écriture ».
 جِذْرٌ | racine (lettres de base d'un mot) | n | B1 | jidhr | جُذُورٌ | لِكُلِّ كَلِمَةٍ عَرَبِيَّةٍ جِذْرٌ مِنْ ثَلَاثَةِ حُرُوفٍ غَالِبًا. | Chaque mot arabe a le plus souvent une racine de trois lettres.
@@ -52,7 +52,7 @@ export const LANGUE = themeAr(
 مَنْصُوبٌ | à l'accusatif (cas du complément d'objet, marqué par la fatha) | n | B1 | manṣūb | - | الْمَفْعُولُ بِهِ مَنْصُوبٌ وَعَلَامَتُهُ الْفَتْحَةُ. | Le complément d'objet direct est à l'accusatif, marqué par la fatha.
 مَجْرُورٌ | au génitif (cas après une préposition, marqué par la kasra) | n | B1 | majrūr | - | كُلُّ اِسْمٍ بَعْدَ حَرْفِ الْجَرِّ مَجْرُورٌ. | Tout nom après une préposition est au génitif.
 مَجْزُومٌ | à l'apocopé (mode du verbe après « lam » ou dans l'interdiction) | n | B2 | majzūm | - | الْفِعْلُ بَعْدَ لَمْ مَجْزُومٌ وَعَلَامَتُهُ السُّكُونُ. | Le verbe après lam est à l'apocopé, marqué par le soukoun.
-إِعْرَابٌ | analyse grammaticale, marque du cas en fin de mot | n | B2 | iʿrāb | - | تَعَلَّمَ الطَّالِبُ الْإِعْرَابَ. | L'élève a appris l'analyse des fins de mots.
-حَرْفُ عِلَّةٍ | lettre faible (alif, waw ou ya) | n | B2 | ḥarf ʿilla | حُرُوفُ عِلَّةٍ | الْأَلِفُ وَالْوَاوُ وَالْيَاءُ حُرُوفُ عِلَّةٍ. | Le alif, le waw et le ya sont des lettres faibles.
+إِعْرَابٌ | flexion casuelle (désinences), analyse grammaticale | n | B2 | iʿrāb | - | تَعَلَّمَ الطَّالِبُ الْإِعْرَابَ. | L'élève a appris la flexion casuelle.
+حَرْفُ عِلَّةٍ | lettre faible (alif, wāw ou yāʾ) | n | B2 | ḥarf ʿilla | حُرُوفُ عِلَّةٍ | الْأَلِفُ وَالْوَاوُ وَالْيَاءُ حُرُوفُ عِلَّةٍ. | L'alif, le wāw et le yāʾ sont des lettres faibles.
 `,
 );

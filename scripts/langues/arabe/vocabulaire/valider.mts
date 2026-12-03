@@ -14,7 +14,7 @@ import type { Theme } from "../../../../src/lib/langues/types";
 const dossier = new URL("../../../../src/lib/langues/arabe/themes/", import.meta.url).pathname;
 const demandes = process.argv.slice(2).map((f) => basename(f));
 const fichiers = readdirSync(dossier)
-  .filter((f) => f.endsWith(".ts") && !["outil.ts", "index.ts"].includes(f))
+  .filter((f) => f.endsWith(".ts") && !["outil.ts", "index.ts", "frequence.ts"].includes(f))
   .filter((f) => !demandes.length || demandes.includes(f));
 
 let erreurs = 0;

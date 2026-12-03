@@ -242,7 +242,7 @@ export function Truchement() {
           {arabe ? "Arabe › français" : t("tete.langues")}
         </Link>
         <span className="flex-1" />
-        <nav className="lg-onglets" aria-label="Le Truchement">
+        <nav className="lg-onglets" aria-label="Le Polyglotte">
           {ONGLETS.map(({ id, nom, Icone }) => (
             <button key={id} type="button" className="lg-onglet" aria-current={route.onglet === id ? "page" : undefined} onClick={(e) => versOnglet(id, e)}>
               <Icone className="size-4" aria-hidden="true" />
@@ -260,7 +260,7 @@ export function Truchement() {
       </header>
 
       <main ref={scene} className="lg-scene">
-        <h1 className="sr-only">{arabe ? "Le Truchement, apprendre l'arabe" : t("meta.titre")}</h1>
+        <h1 className="sr-only">{arabe ? "Le Polyglotte, apprendre l'arabe" : t("meta.titre")}</h1>
         {erreur && (
           <p className="lg-erreur" role="alert">
             {erreur}
@@ -281,7 +281,7 @@ export function Truchement() {
         )}
       </main>
 
-      <nav className="lg-barre-bas sans-impression" aria-label="Le Truchement" style={{ gridTemplateColumns: `repeat(${ONGLETS.length}, 1fr)` }}>
+      <nav className="lg-barre-bas sans-impression" aria-label="Le Polyglotte" style={{ gridTemplateColumns: `repeat(${ONGLETS.length}, 1fr)` }}>
         {ONGLETS.map(({ id, nom, court, Icone }) => (
           <button key={id} type="button" aria-current={route.onglet === id ? "page" : undefined} aria-label={court ? nom : undefined} onClick={(e) => versOnglet(id, e)}>
             <Icone className="size-5" strokeWidth={route.onglet === id ? 2.2 : 1.7} aria-hidden="true" />

@@ -1,0 +1,445 @@
+{
+  "id": "tx-b1-la-protection-de-l-eau",
+  "niveau": "B1",
+  "titre": "حِمَايَةُ الْمَاءِ",
+  "titreFr": "La protection de l'eau",
+  "phrases": [
+    {
+      "ar": "الْمَاءُ أَسَاسُ الْحَيَاةِ لِلنَّاسِ وَالنَّبَاتِ وَالْحَيَوَانَاتِ.",
+      "fr": "L'eau est la base de la vie pour les gens, les plantes et les animaux.",
+      "mots": [
+        {
+          "ar": "الْمَاءُ",
+          "fr": "l'eau",
+          "role": "mubtada",
+          "racine": "موه",
+          "note": "sujet de la phrase nominale, nominatif"
+        },
+        {
+          "ar": "أَسَاسُ",
+          "fr": "base de",
+          "role": "khabar",
+          "racine": "أسس",
+          "note": "prédicat, nominatif ; premier terme d'annexion"
+        },
+        {
+          "ar": "الْحَيَاةِ",
+          "fr": "la vie",
+          "role": "moudaf-ilayh",
+          "racine": "حيي",
+          "note": "génitif : complément du nom"
+        },
+        {
+          "ar": "لِلنَّاسِ",
+          "fr": "pour les gens",
+          "role": "majrour",
+          "racine": "نوس",
+          "note": "لِ + ال : on écrit لِلنَّاسِ (un seul lām plus la chadda)"
+        },
+        {
+          "ar": "وَالنَّبَاتِ",
+          "fr": "et les plantes",
+          "role": "majrour",
+          "racine": "نبت",
+          "note": "coordonné, génitif"
+        },
+        {
+          "ar": "وَالْحَيَوَانَاتِ",
+          "fr": "et les animaux",
+          "role": "majrour",
+          "racine": "حيي",
+          "note": "pluriel féminin sain, génitif en kasra"
+        }
+      ],
+      "remarque": "Phrase nominale : الْمَاءُ (mubtada) أَسَاسُ (khabar), tous deux au nominatif, sans verbe « être »."
+    },
+    {
+      "ar": "وَلَكِنَّ كَثِيرًا مِنَ النَّاسِ يُهْدِرُونَ الْمَاءَ كُلَّ يَوْمٍ.",
+      "fr": "Mais beaucoup de gens gaspillent l'eau chaque jour.",
+      "mots": [
+        {
+          "ar": "وَلَكِنَّ",
+          "fr": "mais",
+          "role": "harf",
+          "racine": "",
+          "note": "sœur de إِنَّ : met le sujet à l'accusatif"
+        },
+        {
+          "ar": "كَثِيرًا",
+          "fr": "beaucoup",
+          "role": "ism-inna",
+          "racine": "كثر",
+          "note": "accusatif, sujet de لَكِنَّ"
+        },
+        {
+          "ar": "مِنَ",
+          "fr": "parmi",
+          "role": "harf",
+          "racine": "",
+          "note": "مِنْ partitif"
+        },
+        {
+          "ar": "النَّاسِ",
+          "fr": "les gens",
+          "role": "majrour",
+          "racine": "نوس",
+          "note": "génitif"
+        },
+        {
+          "ar": "يُهْدِرُونَ",
+          "fr": "gaspillent",
+          "role": "khabar-inna",
+          "racine": "هدر",
+          "note": "inaccompli masc. pluriel ; prédicat de لَكِنَّ"
+        },
+        {
+          "ar": "الْمَاءَ",
+          "fr": "l'eau",
+          "role": "maf3oul",
+          "racine": "موه",
+          "note": "objet, accusatif"
+        },
+        {
+          "ar": "كُلَّ",
+          "fr": "chaque",
+          "role": "zarf",
+          "racine": "كلل",
+          "note": "adverbe de temps à l'accusatif"
+        },
+        {
+          "ar": "يَوْمٍ",
+          "fr": "jour",
+          "role": "moudaf-ilayh",
+          "racine": "يوم",
+          "note": "génitif indéfini"
+        }
+      ],
+      "remarque": "كَثِيرًا مِنَ النَّاسِ : après وَلَكِنَّ, le sujet كَثِيرًا est à l'accusatif."
+    },
+    {
+      "ar": "تَسْتَطِيعُ أَنْ تُغْلِقَ الصُّنْبُورَ عِنْدَمَا تَغْسِلُ أَسْنَانَكَ.",
+      "fr": "Tu peux fermer le robinet quand tu te laves les dents.",
+      "mots": [
+        {
+          "ar": "تَسْتَطِيعُ",
+          "fr": "tu peux",
+          "role": "verbe",
+          "racine": "طوع",
+          "note": "forme X, indicatif"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule qui met le verbe au subjonctif"
+        },
+        {
+          "ar": "تُغْلِقَ",
+          "fr": "fermer",
+          "role": "verbe",
+          "racine": "غلق",
+          "note": "subjonctif (ـَ) après أَنْ"
+        },
+        {
+          "ar": "الصُّنْبُورَ",
+          "fr": "le robinet",
+          "role": "maf3oul",
+          "racine": "صنبر",
+          "note": "objet, accusatif"
+        },
+        {
+          "ar": "عِنْدَمَا",
+          "fr": "quand",
+          "role": "zarf",
+          "racine": "عند",
+          "note": "عِنْدَ + مَا : complément de temps"
+        },
+        {
+          "ar": "تَغْسِلُ",
+          "fr": "tu laves",
+          "role": "verbe",
+          "racine": "غسل",
+          "note": "indicatif"
+        },
+        {
+          "ar": "أَسْنَانَكَ",
+          "fr": "tes dents",
+          "role": "maf3oul",
+          "racine": "سنن",
+          "note": "accusatif ; ـكَ = ton"
+        }
+      ],
+      "remarque": "تَسْتَطِيعُ أَنْ تُغْلِقَ : après أَنْ, le verbe est au subjonctif (fatha finale)."
+    },
+    {
+      "ar": "وَيُمْكِنُكَ أَنْ تَجْمَعَ مَاءَ الْمَطَرِ لِسَقْيِ الْحَدِيقَةِ.",
+      "fr": "Il t'est aussi possible de recueillir l'eau de pluie pour arroser le jardin.",
+      "mots": [
+        {
+          "ar": "وَيُمْكِنُكَ",
+          "fr": "et il t'est possible",
+          "role": "verbe",
+          "racine": "مكن",
+          "note": "forme IV ; ـكَ = à toi"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "subjonctif à suivre"
+        },
+        {
+          "ar": "تَجْمَعَ",
+          "fr": "recueillir",
+          "role": "verbe",
+          "racine": "جمع",
+          "note": "subjonctif (ـَ)"
+        },
+        {
+          "ar": "مَاءَ",
+          "fr": "l'eau de",
+          "role": "maf3oul",
+          "racine": "موه",
+          "note": "accusatif ; premier terme d'annexion"
+        },
+        {
+          "ar": "الْمَطَرِ",
+          "fr": "la pluie",
+          "role": "moudaf-ilayh",
+          "racine": "مطر",
+          "note": "génitif"
+        },
+        {
+          "ar": "لِسَقْيِ",
+          "fr": "pour arroser",
+          "role": "majrour",
+          "racine": "سقي",
+          "note": "لِ + maṣdar au génitif"
+        },
+        {
+          "ar": "الْحَدِيقَةِ",
+          "fr": "le jardin",
+          "role": "moudaf-ilayh",
+          "racine": "حدق",
+          "note": "génitif"
+        }
+      ],
+      "remarque": "وَيُمْكِنُكَ أَنْ : « il t'est possible de » ; ـكَ est l'objet de يُمْكِنُ."
+    },
+    {
+      "ar": "وَلَا نَرْمِي الْأَوْسَاخَ فِي الْأَنْهَارِ وَلَا فِي الْبِحَارِ.",
+      "fr": "Et nous ne jetons pas les saletés dans les fleuves ni dans les mers.",
+      "mots": [
+        {
+          "ar": "وَلَا",
+          "fr": "et ne ... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation de l'inaccompli"
+        },
+        {
+          "ar": "نَرْمِي",
+          "fr": "nous jetons",
+          "role": "verbe",
+          "racine": "رمي",
+          "note": "inaccompli ; verbe défectueux"
+        },
+        {
+          "ar": "الْأَوْسَاخَ",
+          "fr": "les saletés",
+          "role": "maf3oul",
+          "racine": "وسخ",
+          "note": "objet, accusatif ; pluriel de وَسَخٌ"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْأَنْهَارِ",
+          "fr": "les fleuves",
+          "role": "majrour",
+          "racine": "نهر",
+          "note": "génitif ; pluriel de نَهْرٌ"
+        },
+        {
+          "ar": "وَلَا",
+          "fr": "ni",
+          "role": "harf",
+          "racine": "",
+          "note": "répétition de la négation"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition répétée"
+        },
+        {
+          "ar": "الْبِحَارِ",
+          "fr": "les mers",
+          "role": "majrour",
+          "racine": "بحر",
+          "note": "génitif ; pluriel de بَحْرٌ"
+        }
+      ],
+      "remarque": "وَلَا ... وَلَا : la négation répétée donne « ni ... ni » ; ici elle porte sur la préposition."
+    },
+    {
+      "ar": "الْمَاءُ النَّظِيفُ نِعْمَةٌ عَظِيمَةٌ فَلْنَحْمِهِ جَمِيعًا.",
+      "fr": "L'eau propre est un grand bienfait ; protégeons-la donc tous ensemble.",
+      "mots": [
+        {
+          "ar": "الْمَاءُ",
+          "fr": "l'eau",
+          "role": "mubtada",
+          "racine": "موه",
+          "note": "sujet, nominatif"
+        },
+        {
+          "ar": "النَّظِيفُ",
+          "fr": "propre",
+          "role": "na3t",
+          "racine": "نظف",
+          "note": "nominatif défini"
+        },
+        {
+          "ar": "نِعْمَةٌ",
+          "fr": "un bienfait",
+          "role": "khabar",
+          "racine": "نعم",
+          "note": "prédicat, nominatif indéfini"
+        },
+        {
+          "ar": "عَظِيمَةٌ",
+          "fr": "grand",
+          "role": "na3t",
+          "racine": "عظم",
+          "note": "féminin comme نِعْمَةٌ"
+        },
+        {
+          "ar": "فَلْنَحْمِهِ",
+          "fr": "alors protégeons-le",
+          "role": "verbe",
+          "racine": "حمي",
+          "note": "فَ + لْ d'ordre + نَحْمِ apocopé ; ـهِ = lui"
+        },
+        {
+          "ar": "جَمِيعًا",
+          "fr": "tous ensemble",
+          "role": "hal",
+          "racine": "جمع",
+          "note": "complément d'état, accusatif"
+        }
+      ],
+      "remarque": "فَلْنَحْمِهِ : لِ de l'ordre + verbe à l'apocopé (la voyelle longue finale tombe : نَحْمِي devient نَحْمِ)."
+    },
+    {
+      "ar": "وَالْمُحَافَظَةُ عَلَيْهِ مَسْؤُولِيَّةُ كُلِّ وَاحِدٍ مِنَّا.",
+      "fr": "Veiller sur elle est la responsabilité de chacun d'entre nous.",
+      "mots": [
+        {
+          "ar": "وَالْمُحَافَظَةُ",
+          "fr": "et la préservation",
+          "role": "mubtada",
+          "racine": "حفظ",
+          "note": "maṣdar de la forme III, nominatif"
+        },
+        {
+          "ar": "عَلَيْهِ",
+          "fr": "sur elle",
+          "role": "harf",
+          "racine": "",
+          "note": "عَلَى + ـهِ ; la phrase reprend الْمَاءُ"
+        },
+        {
+          "ar": "مَسْؤُولِيَّةُ",
+          "fr": "la responsabilité de",
+          "role": "khabar",
+          "racine": "سأل",
+          "note": "prédicat, nominatif ; premier terme d'annexion"
+        },
+        {
+          "ar": "كُلِّ",
+          "fr": "chacun",
+          "role": "moudaf-ilayh",
+          "racine": "كلل",
+          "note": "génitif, premier terme de l'annexion suivante"
+        },
+        {
+          "ar": "وَاحِدٍ",
+          "fr": "un",
+          "role": "moudaf-ilayh",
+          "racine": "وحد",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "مِنَّا",
+          "fr": "d'entre nous",
+          "role": "harf",
+          "racine": "",
+          "note": "مِنْ + نَا"
+        }
+      ],
+      "remarque": "مَسْؤُولِيَّةُ كُلِّ وَاحِدٍ : deux annexions de suite ; chaque terme second est au génitif."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Qu'est-ce que l'eau pour les gens, les plantes et les animaux ?",
+      "o": [
+        "La base de la vie",
+        "Un simple jeu",
+        "Un danger"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "الْمَاءُ أَسَاسُ الْحَيَاةِ : l'eau est la base de la vie."
+    },
+    {
+      "q": "Quand peut-on fermer le robinet ?",
+      "o": [
+        "Quand on se lave les dents",
+        "Quand on boit du thé",
+        "Quand on dort"
+      ],
+      "i": "Regarde عِنْدَمَا dans la troisième phrase.",
+      "e": "عِنْدَمَا تَغْسِلُ أَسْنَانَكَ : quand tu te laves les dents."
+    },
+    {
+      "q": "À quoi sert l'eau de pluie recueillie ?",
+      "o": [
+        "À arroser le jardin",
+        "À faire la cuisine",
+        "À remplir les rivières"
+      ],
+      "i": "Lis la quatrième phrase.",
+      "e": "لِسَقْيِ الْحَدِيقَةِ : pour arroser le jardin."
+    },
+    {
+      "q": "Que ne faut-il pas jeter dans les fleuves et les mers ?",
+      "o": [
+        "Les saletés",
+        "Les poissons",
+        "Les pierres"
+      ],
+      "i": "Cherche الْأَوْسَاخَ.",
+      "e": "وَلَا نَرْمِي الْأَوْسَاخَ فِي الْأَنْهَارِ وَلَا فِي الْبِحَارِ."
+    },
+    {
+      "q": "Selon le texte, qui doit protéger l'eau ?",
+      "o": [
+        "Chacun d'entre nous",
+        "Seulement l'État",
+        "Seulement les écoles"
+      ],
+      "i": "Relis la dernière phrase.",
+      "e": "مَسْؤُولِيَّةُ كُلِّ وَاحِدٍ مِنَّا : la responsabilité de chacun d'entre nous."
+    }
+  ]
+}

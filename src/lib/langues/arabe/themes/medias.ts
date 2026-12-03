@@ -14,7 +14,7 @@ export const MEDIAS = themeAr(
 هَاتِفٌ | téléphone | n | A2 | hātif | هَوَاتِفُ | أَيْنَ هَاتِفِي الْمَحْمُولُ؟ | Où est mon téléphone portable ?
 رِسَالَةٌ | message, lettre | n | A2 | risāla | رَسَائِلُ | وَصَلَتْنِي رِسَالَةٌ مِنْ صَدِيقِي. | J'ai reçu un message de mon ami.
 أَرْسَلَ | envoyer | v | A2 | arsala | يُرْسِلُ · إِرْسَالٌ | أَرْسَلْتُ رِسَالَةً إِلَى أُمِّي. | J'ai envoyé un message à ma mère.
-شَاشَةٌ | écran | n | A2 | shāsha | شَاشَاتٌ | أُغْلِقُ الشَّاشَةَ قَبْلَ النَّوْمِ. | J'éteins l'écran avant de dormir.
+شَاشَةٌ | écran | n | A2 | shāsha | شَاشَاتٌ | أُطْفِئُ الشَّاشَةَ قَبْلَ النَّوْمِ. | J'éteins l'écran avant de dormir.
 صَفْحَةٌ | page | n | A2 | ṣafḥa | صَفَحَاتٌ · صِفَاحٌ | فَتَحْتُ الصَّفْحَةَ الْأُولَى. | J'ai ouvert la première page.
 صُورَةٌ | image, photo | n | A2 | ṣūra | صُوَرٌ | هٰذِهِ صُورَةٌ جَمِيلَةٌ لِلْمَدِينَةِ. | C'est une belle image de la ville.
 صَحِيفَةٌ | journal, presse écrite | n | B1 | ṣaḥīfa | صُحُفٌ | نَشَرَتِ الصَّحِيفَةُ الْخَبَرَ أَمْسِ. | Le journal a publié la nouvelle hier.
@@ -23,7 +23,7 @@ export const MEDIAS = themeAr(
 صَحَافَةٌ | presse, journalisme | n | B1 | ṣaḥāfa | - | يَدْرُسُ أَخِي الصَّحَافَةَ. | Mon frère étudie le journalisme.
 قَنَاةٌ | chaîne (de télévision) | n | B1 | qanāh | قَنَوَاتٌ | أُشَاهِدُ قَنَاةً إِخْبَارِيَّةً. | Je regarde une chaîne d'information.
 إِذَاعَةٌ | radio | n | B1 | idhāʿa | إِذَاعَاتٌ | أَسْمَعُ الْإِذَاعَةَ فِي السَّيَّارَةِ. | J'écoute la radio dans la voiture.
-الْإِنْتَرْنِتُ | internet | n | B1 | al-intarnit | - | أَبْحَثُ عَنْ مَعْلُومَاتٍ فِي الْإِنْتَرْنِتِ. | Je cherche des informations sur internet.
+الْإِنْتَرْنِتُ | internet | n | B1 | al-intarnit | - | أَبْحَثُ عَنْ مَعْلُومَاتٍ عَلَى الْإِنْتَرْنِتِ. | Je cherche des informations sur internet.
 مَوْقِعٌ | site (web), emplacement | n | B1 | mawqiʿ | مَوَاقِعُ | هٰذَا الْمَوْقِعُ مُفِيدٌ جِدًّا. | Ce site est très utile.
 شَبَكَةٌ | réseau | n | B1 | shabaka | شَبَكَاتٌ | الشَّبَكَةُ ضَعِيفَةٌ فِي هٰذَا الْمَكَانِ. | Le réseau est faible à cet endroit.
 تَطْبِيقٌ | application | n | B1 | taṭbīq | تَطْبِيقَاتٌ | هٰذَا التَّطْبِيقُ يُسَهِّلُ الْحَيَاةَ. | Cette application facilite la vie.
@@ -34,7 +34,7 @@ export const MEDIAS = themeAr(
 إِعْلَانٌ | publicité, annonce | n | B1 | iʿlān | إِعْلَانَاتٌ | ظَهَرَ إِعْلَانٌ جَدِيدٌ عَلَى الشَّاشَةِ. | Une nouvelle publicité est apparue à l'écran.
 مُشَاهِدٌ | téléspectateur | n | B1 | mushāhid | مُشَاهِدُونَ | الْمُشَاهِدُونَ يَنْتَظِرُونَ الْبَرْنَامَجَ. | Les téléspectateurs attendent l'émission.
 قَارِئٌ | lecteur | n | B1 | qāriʾ | قُرَّاءُ | يُحِبُّ الْقُرَّاءُ هٰذِهِ الصَّحِيفَةَ. | Les lecteurs aiment ce journal.
-عُنْوَانٌ | titre, adresse | n | B1 | ʿunwān | عَنَاوِينُ | عُنْوَانُ الْخَبَرِ مُثِيرٌ. | Le titre de l'article est accrocheur.
+عُنْوَانٌ | titre, adresse | n | B1 | ʿunwān | عَنَاوِينُ | عُنْوَانُ الْخَبَرِ مُثِيرٌ. | Le titre de la nouvelle est accrocheur.
 حِسَابٌ | compte (en ligne) | n | B1 | ḥisāb | حِسَابَاتٌ | فَتَحْتُ حِسَابًا جَدِيدًا. | J'ai ouvert un nouveau compte.
 مَعْلُومَاتٌ | informations, renseignements | n | B1 | maʿlūmāt | - | تَنْفَعُ الْمَعْلُومَاتُ الصَّحِيحَةُ النَّاسَ. | Les informations exactes sont utiles aux gens.
 تَعْلِيقٌ | commentaire | n | B1 | taʿlīq | تَعْلِيقَاتٌ | كَتَبْتُ تَعْلِيقًا عَلَى الْمَقَالِ. | J'ai écrit un commentaire sur l'article.

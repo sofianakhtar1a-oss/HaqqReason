@@ -1,0 +1,466 @@
+{
+  "id": "tx-b1-un-savant-musulman",
+  "niveau": "B1",
+  "titre": "عَالِمٌ مُسْلِمٌ",
+  "titreFr": "Un savant musulman",
+  "phrases": [
+    {
+      "ar": "عَاشَ عَالِمٌ مُسْلِمٌ مَشْهُورٌ قَبْلَ أَلْفِ سَنَةٍ.",
+      "fr": "Un savant musulman célèbre a vécu il y a mille ans.",
+      "mots": [
+        {
+          "ar": "عَاشَ",
+          "fr": "a vécu",
+          "role": "verbe",
+          "racine": "عيش",
+          "note": "accompli 3e pers. masc. ; racine creuse (le ي médian devient alif)"
+        },
+        {
+          "ar": "عَالِمٌ",
+          "fr": "un savant",
+          "role": "fa3il",
+          "racine": "علم",
+          "note": "sujet placé après le verbe, nominatif"
+        },
+        {
+          "ar": "مُسْلِمٌ",
+          "fr": "musulman",
+          "role": "na3t",
+          "racine": "سلم",
+          "note": "épithète, même cas et même état que عَالِمٌ"
+        },
+        {
+          "ar": "مَشْهُورٌ",
+          "fr": "célèbre",
+          "role": "na3t",
+          "racine": "شهر",
+          "note": "participe passif : « rendu célèbre »"
+        },
+        {
+          "ar": "قَبْلَ",
+          "fr": "avant, il y a",
+          "role": "zarf",
+          "racine": "قبل",
+          "note": "complément de temps à l'accusatif"
+        },
+        {
+          "ar": "أَلْفِ",
+          "fr": "mille",
+          "role": "moudaf-ilayh",
+          "racine": "ألف",
+          "note": "génitif : complément du nom de قَبْلَ"
+        },
+        {
+          "ar": "سَنَةٍ",
+          "fr": "an",
+          "role": "moudaf-ilayh",
+          "racine": "سنو",
+          "note": "singulier génitif après أَلْفِ"
+        }
+      ],
+      "remarque": "عَالِمٌ مُسْلِمٌ مَشْهُورٌ : le nom et ses deux adjectifs sont tous au nominatif indéfini."
+    },
+    {
+      "ar": "أَحَبَّ الْقِرَاءَةَ وَالْأَرْقَامَ وَالنُّجُومَ مُنْذُ صِغَرِهِ.",
+      "fr": "Dès son enfance, il a aimé la lecture, les chiffres et les étoiles.",
+      "mots": [
+        {
+          "ar": "أَحَبَّ",
+          "fr": "a aimé",
+          "role": "verbe",
+          "racine": "حبب",
+          "note": "forme IV, racine sourde (le deuxième et le troisième ب sont fondus)"
+        },
+        {
+          "ar": "الْقِرَاءَةَ",
+          "fr": "la lecture",
+          "role": "maf3oul",
+          "racine": "قرأ",
+          "note": "objet, accusatif ; maṣdar de قَرَأَ"
+        },
+        {
+          "ar": "وَالْأَرْقَامَ",
+          "fr": "et les chiffres",
+          "role": "maf3oul",
+          "racine": "رقم",
+          "note": "coordonné, accusatif ; pluriel de رَقْمٌ"
+        },
+        {
+          "ar": "وَالنُّجُومَ",
+          "fr": "et les étoiles",
+          "role": "maf3oul",
+          "racine": "نجم",
+          "note": "coordonné, accusatif ; pluriel de نَجْمٌ"
+        },
+        {
+          "ar": "مُنْذُ",
+          "fr": "depuis",
+          "role": "harf",
+          "racine": "",
+          "note": "point de départ dans le passé"
+        },
+        {
+          "ar": "صِغَرِهِ",
+          "fr": "sa petitesse (enfance)",
+          "role": "majrour",
+          "racine": "صغر",
+          "note": "génitif après مُنْذُ ; ـهِ = son"
+        }
+      ],
+      "remarque": "Les trois objets sont coordonnés par وَ et restent tous à l'accusatif."
+    },
+    {
+      "ar": "سَافَرَ إِلَى مُدُنٍ كَثِيرَةٍ لِيَتَعَلَّمَ مِنْ عُلَمَاءِ كُلِّ بَلَدٍ.",
+      "fr": "Il a voyagé dans de nombreuses villes pour apprendre auprès des savants de chaque pays.",
+      "mots": [
+        {
+          "ar": "سَافَرَ",
+          "fr": "a voyagé",
+          "role": "verbe",
+          "racine": "سفر",
+          "note": "forme III"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "vers, dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "مُدُنٍ",
+          "fr": "des villes",
+          "role": "majrour",
+          "racine": "مدن",
+          "note": "génitif indéfini ; pluriel de مَدِينَةٌ"
+        },
+        {
+          "ar": "كَثِيرَةٍ",
+          "fr": "nombreuses",
+          "role": "na3t",
+          "racine": "كثر",
+          "note": "féminin, génitif"
+        },
+        {
+          "ar": "لِيَتَعَلَّمَ",
+          "fr": "pour apprendre",
+          "role": "verbe",
+          "racine": "علم",
+          "note": "لِ de but + subjonctif (ـَ final)"
+        },
+        {
+          "ar": "مِنْ",
+          "fr": "auprès de",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "عُلَمَاءِ",
+          "fr": "les savants de",
+          "role": "majrour",
+          "racine": "علم",
+          "note": "génitif après مِنْ ; premier terme d'annexion"
+        },
+        {
+          "ar": "كُلِّ",
+          "fr": "chaque",
+          "role": "moudaf-ilayh",
+          "racine": "كلل",
+          "note": "génitif ; كُلّ + nom singulier = chaque"
+        },
+        {
+          "ar": "بَلَدٍ",
+          "fr": "pays",
+          "role": "moudaf-ilayh",
+          "racine": "بلد",
+          "note": "génitif indéfini"
+        }
+      ],
+      "remarque": "لِيَتَعَلَّمَ : لِ + inaccompli au subjonctif (fatha finale) exprime le but."
+    },
+    {
+      "ar": "كَتَبَ كُتُبًا كَثِيرَةً عَنِ الضَّوْءِ وَالْعَيْنِ وَالْمَرَايَا.",
+      "fr": "Il a écrit de nombreux livres sur la lumière, l'œil et les miroirs.",
+      "mots": [
+        {
+          "ar": "كَتَبَ",
+          "fr": "a écrit",
+          "role": "verbe",
+          "racine": "كتب",
+          "note": "accompli"
+        },
+        {
+          "ar": "كُتُبًا",
+          "fr": "des livres",
+          "role": "maf3oul",
+          "racine": "كتب",
+          "note": "accusatif indéfini ; pluriel de كِتَابٌ"
+        },
+        {
+          "ar": "كَثِيرَةً",
+          "fr": "nombreux",
+          "role": "na3t",
+          "racine": "كثر",
+          "note": "féminin singulier, accusatif"
+        },
+        {
+          "ar": "عَنِ",
+          "fr": "sur",
+          "role": "harf",
+          "racine": "",
+          "note": "عَنْ + ال : kasra pour éviter deux soukouns"
+        },
+        {
+          "ar": "الضَّوْءِ",
+          "fr": "la lumière",
+          "role": "majrour",
+          "racine": "ضوء",
+          "note": "génitif ; ال solaire (chadda sur ض)"
+        },
+        {
+          "ar": "وَالْعَيْنِ",
+          "fr": "et l'œil",
+          "role": "majrour",
+          "racine": "عين",
+          "note": "coordonné, génitif"
+        },
+        {
+          "ar": "وَالْمَرَايَا",
+          "fr": "et les miroirs",
+          "role": "majrour",
+          "racine": "رأي",
+          "note": "génitif (voyelle invisible : alif final) ; pluriel de مِرْآةٌ"
+        }
+      ],
+      "remarque": "Un pluriel de choses (كُتُبًا) prend l'adjectif au féminin singulier (كَثِيرَةً)."
+    },
+    {
+      "ar": "وَشَرَحَ كَيْفَ يَرَى الْإِنْسَانُ الْأَشْيَاءَ بِعَيْنَيْهِ.",
+      "fr": "Et il a expliqué comment l'être humain voit les choses avec ses deux yeux.",
+      "mots": [
+        {
+          "ar": "وَشَرَحَ",
+          "fr": "et a expliqué",
+          "role": "verbe",
+          "racine": "شرح",
+          "note": "accompli"
+        },
+        {
+          "ar": "كَيْفَ",
+          "fr": "comment",
+          "role": "autre",
+          "racine": "",
+          "note": "mot interrogatif utilisé ici comme conjonction"
+        },
+        {
+          "ar": "يَرَى",
+          "fr": "voit",
+          "role": "verbe",
+          "racine": "رأي",
+          "note": "inaccompli ; verbe défectueux (alif maqsûra)"
+        },
+        {
+          "ar": "الْإِنْسَانُ",
+          "fr": "l'être humain",
+          "role": "fa3il",
+          "racine": "أنس",
+          "note": "sujet, nominatif"
+        },
+        {
+          "ar": "الْأَشْيَاءَ",
+          "fr": "les choses",
+          "role": "maf3oul",
+          "racine": "شيء",
+          "note": "objet, accusatif ; diptote : pas de tanwîn"
+        },
+        {
+          "ar": "بِعَيْنَيْهِ",
+          "fr": "avec ses deux yeux",
+          "role": "majrour",
+          "racine": "عين",
+          "note": "duel au génitif (ـَيْنِ) ; ـهِ = son"
+        }
+      ],
+      "remarque": "الْأَشْيَاءَ est un diptote : fatha au lieu de la kasra ou du tanwîn."
+    },
+    {
+      "ar": "كَانَ يُجَرِّبُ أَفْكَارَهُ بِنَفْسِهِ وَلَا يَقْبَلُ كَلَامًا بِلَا دَلِيلٍ.",
+      "fr": "Il testait ses idées lui-même et n'acceptait aucune parole sans preuve.",
+      "mots": [
+        {
+          "ar": "كَانَ",
+          "fr": "avait l'habitude",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "verbe d'état ; sujet caché (lui)"
+        },
+        {
+          "ar": "يُجَرِّبُ",
+          "fr": "testait",
+          "role": "khabar-kana",
+          "racine": "جرب",
+          "note": "forme II, inaccompli ; prédicat de كَانَ"
+        },
+        {
+          "ar": "أَفْكَارَهُ",
+          "fr": "ses idées",
+          "role": "maf3oul",
+          "racine": "فكر",
+          "note": "accusatif ; pluriel de فِكْرَةٌ"
+        },
+        {
+          "ar": "بِنَفْسِهِ",
+          "fr": "lui-même",
+          "role": "majrour",
+          "racine": "نفس",
+          "note": "génitif ; بِنَفْسِهِ = par lui-même"
+        },
+        {
+          "ar": "وَلَا",
+          "fr": "et ne ... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation de l'inaccompli"
+        },
+        {
+          "ar": "يَقْبَلُ",
+          "fr": "accepte",
+          "role": "verbe",
+          "racine": "قبل",
+          "note": "inaccompli indicatif (ـُ)"
+        },
+        {
+          "ar": "كَلَامًا",
+          "fr": "une parole",
+          "role": "maf3oul",
+          "racine": "كلم",
+          "note": "objet, accusatif indéfini"
+        },
+        {
+          "ar": "بِلَا",
+          "fr": "sans",
+          "role": "harf",
+          "racine": "",
+          "note": "بِ + لَا : « sans »"
+        },
+        {
+          "ar": "دَلِيلٍ",
+          "fr": "preuve",
+          "role": "majrour",
+          "racine": "دلل",
+          "note": "génitif indéfini"
+        }
+      ],
+      "remarque": "بِلَا دَلِيلٍ : « sans preuve » ; le nom après بِلَا est au génitif."
+    },
+    {
+      "ar": "لِذَلِكَ يَحْتَرِمُهُ الطُّلَّابُ حَتَّى الْيَوْمِ وَيَقْرَؤُونَ كُتُبَهُ.",
+      "fr": "C'est pourquoi les étudiants le respectent jusqu'à aujourd'hui et lisent ses livres.",
+      "mots": [
+        {
+          "ar": "لِذَلِكَ",
+          "fr": "c'est pourquoi",
+          "role": "ism-ishara",
+          "racine": "",
+          "note": "لِ + ذَلِكَ (cela)"
+        },
+        {
+          "ar": "يَحْتَرِمُهُ",
+          "fr": "le respecte",
+          "role": "verbe",
+          "racine": "حرم",
+          "note": "forme VIII ; ـهُ = lui"
+        },
+        {
+          "ar": "الطُّلَّابُ",
+          "fr": "les étudiants",
+          "role": "fa3il",
+          "racine": "طلب",
+          "note": "sujet, nominatif ; pluriel de طَالِبٌ"
+        },
+        {
+          "ar": "حَتَّى",
+          "fr": "jusqu'à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْيَوْمِ",
+          "fr": "aujourd'hui",
+          "role": "majrour",
+          "racine": "يوم",
+          "note": "génitif après حَتَّى"
+        },
+        {
+          "ar": "وَيَقْرَؤُونَ",
+          "fr": "et lisent",
+          "role": "verbe",
+          "racine": "قرأ",
+          "note": "inaccompli masc. pluriel ; la hamza s'écrit sur un wâw"
+        },
+        {
+          "ar": "كُتُبَهُ",
+          "fr": "ses livres",
+          "role": "maf3oul",
+          "racine": "كتب",
+          "note": "accusatif ; ـهُ = son"
+        }
+      ],
+      "remarque": "لِذَلِكَ = « à cause de cela » ; le démonstratif ذَلِكَ est au génitif après لِ."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Quand ce savant a-t-il vécu ?",
+      "o": [
+        "Il y a mille ans",
+        "Il y a cent ans",
+        "Il y a dix ans"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "قَبْلَ أَلْفِ سَنَةٍ : il y a mille ans."
+    },
+    {
+      "q": "Qu'a-t-il aimé depuis son enfance ?",
+      "o": [
+        "La lecture, les chiffres et les étoiles",
+        "Le sport et la chasse",
+        "Les voyages en mer"
+      ],
+      "i": "Regarde la deuxième phrase.",
+      "e": "أَحَبَّ الْقِرَاءَةَ وَالْأَرْقَامَ وَالنُّجُومَ."
+    },
+    {
+      "q": "Pourquoi a-t-il voyagé dans de nombreuses villes ?",
+      "o": [
+        "Pour apprendre auprès des savants",
+        "Pour vendre ses livres",
+        "Pour fuir une guerre"
+      ],
+      "i": "Cherche لِيَتَعَلَّمَ.",
+      "e": "لِيَتَعَلَّمَ مِنْ عُلَمَاءِ كُلِّ بَلَدٍ : pour apprendre auprès des savants de chaque pays."
+    },
+    {
+      "q": "Sur quels sujets a-t-il écrit ?",
+      "o": [
+        "La lumière, l'œil et les miroirs",
+        "L'agriculture et le commerce",
+        "La grammaire arabe"
+      ],
+      "i": "Lis la quatrième phrase.",
+      "e": "كَتَبَ كُتُبًا كَثِيرَةً عَنِ الضَّوْءِ وَالْعَيْنِ وَالْمَرَايَا."
+    },
+    {
+      "q": "Que refusait-il d'accepter ?",
+      "o": [
+        "Une parole sans preuve",
+        "Un cadeau d'un étudiant",
+        "Un travail d'un autre savant"
+      ],
+      "i": "Regarde بِلَا دَلِيلٍ.",
+      "e": "وَلَا يَقْبَلُ كَلَامًا بِلَا دَلِيلٍ : il n'accepte pas une parole sans preuve."
+    }
+  ]
+}

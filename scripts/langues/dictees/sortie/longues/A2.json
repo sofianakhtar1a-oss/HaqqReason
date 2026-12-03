@@ -1,0 +1,675 @@
+{
+  "niveau": "A2",
+  "dictees": [
+    {
+      "n": 1,
+      "titre": "Un vélo neuf",
+      "piege": "« bought » : « ough » se prononce « aut » ; le passé de « buy » ne ressemble pas à « buyed ».",
+      "phrases": [
+        {
+          "en": "For my eleventh birthday, my parents gave me a new bike.",
+          "fr": "Pour mes onze ans, mes parents m'ont offert un vélo neuf."
+        },
+        {
+          "en": "It was red and shiny, and it had a small bell.",
+          "fr": "Il était rouge et brillant, et il avait une petite sonnette."
+        },
+        {
+          "en": "I could not wait to try it.",
+          "fr": "J'avais hâte de l'essayer."
+        },
+        {
+          "en": "After breakfast, Dad took me to the empty car park.",
+          "fr": "Après le petit-déjeuner, papa m'a emmené sur le parking vide."
+        },
+        {
+          "en": "At first, I was afraid and I fell twice.",
+          "fr": "Au début, j'avais peur et je suis tombé deux fois."
+        },
+        {
+          "en": "Dad held the bike and ran behind me.",
+          "fr": "Papa tenait le vélo et courait derrière moi."
+        },
+        {
+          "en": "Then he let go, and I rode alone!",
+          "fr": "Puis il m'a lâché, et j'ai roulé tout seul !"
+        },
+        {
+          "en": "I was so proud that I shouted with joy.",
+          "fr": "J'étais si fier que j'ai crié de joie."
+        },
+        {
+          "en": "Later, we cycled along the river to the village.",
+          "fr": "Plus tard, nous avons roulé le long de la rivière jusqu'au village."
+        },
+        {
+          "en": "There was a lot of wind, but it did not matter.",
+          "fr": "Il y avait beaucoup de vent, mais cela n'avait pas d'importance."
+        },
+        {
+          "en": "We stopped at a small shop and bought some juice.",
+          "fr": "Nous nous sommes arrêtés dans une petite boutique et avons acheté du jus."
+        },
+        {
+          "en": "A man looked at my bike and said it was beautiful.",
+          "fr": "Un homme a regardé mon vélo et a dit qu'il était magnifique."
+        },
+        {
+          "en": "On the way home, my legs were very tired.",
+          "fr": "Sur le chemin du retour, mes jambes étaient très fatiguées."
+        },
+        {
+          "en": "In the evening, I cleaned the bike with a cloth.",
+          "fr": "Le soir, j'ai nettoyé le vélo avec un chiffon."
+        },
+        {
+          "en": "It was the best present I have ever had.",
+          "fr": "C'était le plus beau cadeau que j'aie jamais eu."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "titre": "Un premier jour d'école",
+      "piege": "« answered » : le « w » est muet, et on double le « r » seulement s'il y en a deux : « answer », « answered ».",
+      "phrases": [
+        {
+          "en": "Last September, we moved to a new town.",
+          "fr": "En septembre dernier, nous avons déménagé dans une nouvelle ville."
+        },
+        {
+          "en": "On Monday, I started at a new school.",
+          "fr": "Le lundi, j'ai commencé dans une nouvelle école."
+        },
+        {
+          "en": "I was nervous because I did not know anyone.",
+          "fr": "J'étais nerveux parce que je ne connaissais personne."
+        },
+        {
+          "en": "My mum walked with me to the gate.",
+          "fr": "Ma mère m'a accompagné à pied jusqu'au portail."
+        },
+        {
+          "en": "A teacher with a kind smile welcomed me.",
+          "fr": "Une enseignante au sourire bienveillant m'a accueilli."
+        },
+        {
+          "en": "She showed me my classroom and my desk.",
+          "fr": "Elle m'a montré ma salle de classe et mon bureau."
+        },
+        {
+          "en": "Next to me, there was a girl who spoke very quietly.",
+          "fr": "À côté de moi, il y avait une fille qui parlait très doucement."
+        },
+        {
+          "en": "At break, she asked me to play with her group.",
+          "fr": "À la récréation, elle m'a proposé de jouer avec son groupe."
+        },
+        {
+          "en": "We talked about music, films and our favourite food.",
+          "fr": "Nous avons parlé de musique, de films et de notre nourriture préférée."
+        },
+        {
+          "en": "In the afternoon, we had a science lesson.",
+          "fr": "L'après-midi, nous avons eu un cours de sciences."
+        },
+        {
+          "en": "I answered a question, and everybody clapped.",
+          "fr": "J'ai répondu à une question, et tout le monde a applaudi."
+        },
+        {
+          "en": "After school, I was tired, but I felt much better.",
+          "fr": "Après l'école, j'étais fatigué, mais je me sentais bien mieux."
+        },
+        {
+          "en": "Mum waited for me outside the gate.",
+          "fr": "Maman m'attendait devant le portail."
+        },
+        {
+          "en": "I told her about my day, and she smiled.",
+          "fr": "Je lui ai raconté ma journée, et elle a souri."
+        },
+        {
+          "en": "That night, I slept well and dreamed of my new friends.",
+          "fr": "Cette nuit-là, j'ai bien dormi et j'ai rêvé de mes nouveaux amis."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "titre": "Une randonnée en montagne",
+      "piege": "« climb » : le « b » final est muet, comme dans « lamb » ou « thumb ».",
+      "phrases": [
+        {
+          "en": "Last summer, we spent a week in the mountains.",
+          "fr": "L'été dernier, nous avons passé une semaine à la montagne."
+        },
+        {
+          "en": "On the second day, we decided to climb a hill.",
+          "fr": "Le deuxième jour, nous avons décidé de grimper sur une colline."
+        },
+        {
+          "en": "We left early with sandwiches, water and warm jackets.",
+          "fr": "Nous sommes partis tôt avec des sandwichs, de l'eau et des vestes chaudes."
+        },
+        {
+          "en": "The path was narrow and covered with small stones.",
+          "fr": "Le sentier était étroit et couvert de petites pierres."
+        },
+        {
+          "en": "After an hour, my brother wanted to go back.",
+          "fr": "Au bout d'une heure, mon frère voulait faire demi-tour."
+        },
+        {
+          "en": "Dad told him that the top was not far.",
+          "fr": "Papa lui a dit que le sommet n'était pas loin."
+        },
+        {
+          "en": "We walked slowly and stopped to look at the view.",
+          "fr": "Nous avons marché lentement et nous nous sommes arrêtés pour admirer la vue."
+        },
+        {
+          "en": "Below us, the green valley looked very small.",
+          "fr": "En dessous de nous, la vallée verte paraissait toute petite."
+        },
+        {
+          "en": "A few cows were drinking from a stream.",
+          "fr": "Quelques vaches buvaient dans un ruisseau."
+        },
+        {
+          "en": "At last, we reached the top at noon.",
+          "fr": "Enfin, nous avons atteint le sommet à midi."
+        },
+        {
+          "en": "It was colder there, and the wind was strong.",
+          "fr": "Il faisait plus froid là-haut, et le vent était fort."
+        },
+        {
+          "en": "We ate our lunch behind a big rock.",
+          "fr": "Nous avons mangé notre déjeuner derrière un gros rocher."
+        },
+        {
+          "en": "Then clouds arrived, so we hurried down.",
+          "fr": "Puis des nuages sont arrivés, alors nous sommes redescendus vite."
+        },
+        {
+          "en": "Our legs hurt, but we were all very proud.",
+          "fr": "Nos jambes nous faisaient mal, mais nous étions tous très fiers."
+        },
+        {
+          "en": "That night, I slept for ten hours.",
+          "fr": "Cette nuit-là, j'ai dormi dix heures."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "titre": "Un cadeau pour grand-mère",
+      "piege": "« photos » : « ph » se prononce « f » ; on ne l'écrit pas « fotos ».",
+      "phrases": [
+        {
+          "en": "Last month, my grandma had a birthday.",
+          "fr": "Le mois dernier, c'était l'anniversaire de ma grand-mère."
+        },
+        {
+          "en": "My sister and I wanted to give her something special.",
+          "fr": "Ma sœur et moi voulions lui offrir quelque chose de spécial."
+        },
+        {
+          "en": "We did not have much money, so we made a plan.",
+          "fr": "Nous n'avions pas beaucoup d'argent, alors nous avons fait un plan."
+        },
+        {
+          "en": "First, we looked for old photos of our family.",
+          "fr": "D'abord, nous avons cherché de vieilles photos de notre famille."
+        },
+        {
+          "en": "Mum found a lot of pictures in a box.",
+          "fr": "Maman a trouvé beaucoup d'images dans une boîte."
+        },
+        {
+          "en": "We chose the best ones and put them in an album.",
+          "fr": "Nous avons choisi les meilleures et les avons mises dans un album."
+        },
+        {
+          "en": "Then I wrote a short message on each page.",
+          "fr": "Puis j'ai écrit un court message sur chaque page."
+        },
+        {
+          "en": "My sister drew small flowers around the photos.",
+          "fr": "Ma sœur a dessiné de petites fleurs autour des photos."
+        },
+        {
+          "en": "It took us three evenings to finish.",
+          "fr": "Il nous a fallu trois soirées pour finir."
+        },
+        {
+          "en": "On Saturday, we went to my grandma's house.",
+          "fr": "Le samedi, nous sommes allés chez ma grand-mère."
+        },
+        {
+          "en": "She was making tea when we arrived.",
+          "fr": "Elle préparait du thé quand nous sommes arrivés."
+        },
+        {
+          "en": "We gave her the album and waited quietly.",
+          "fr": "Nous lui avons donné l'album et avons attendu en silence."
+        },
+        {
+          "en": "She opened it slowly and looked at every page.",
+          "fr": "Elle l'a ouvert lentement et a regardé chaque page."
+        },
+        {
+          "en": "Her eyes were wet, but she was smiling.",
+          "fr": "Ses yeux étaient humides, mais elle souriait."
+        },
+        {
+          "en": "She said it was the nicest gift she had ever received.",
+          "fr": "Elle a dit que c'était le plus beau cadeau qu'elle ait jamais reçu."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "titre": "Le concert de l'école",
+      "piege": "« orchestra » : le « ch » se prononce « k », comme dans « Christmas ».",
+      "phrases": [
+        {
+          "en": "Last Thursday, our school organised a concert for parents.",
+          "fr": "Jeudi dernier, notre école a organisé un concert pour les parents."
+        },
+        {
+          "en": "I played the violin in the school orchestra.",
+          "fr": "Je jouais du violon dans l'orchestre de l'école."
+        },
+        {
+          "en": "For two weeks, we practised every lunchtime.",
+          "fr": "Pendant deux semaines, nous nous sommes entraînés chaque midi."
+        },
+        {
+          "en": "I was very nervous on the day of the concert.",
+          "fr": "J'étais très nerveux le jour du concert."
+        },
+        {
+          "en": "My hands were shaking when we walked onto the stage.",
+          "fr": "Mes mains tremblaient quand nous sommes montés sur scène."
+        },
+        {
+          "en": "The hall was full, and the lights were bright.",
+          "fr": "La salle était pleine, et les lumières étaient vives."
+        },
+        {
+          "en": "I looked for my family and saw them in the third row.",
+          "fr": "J'ai cherché ma famille et je l'ai vue au troisième rang."
+        },
+        {
+          "en": "Then the teacher raised her arms, and the music began.",
+          "fr": "Puis l'enseignante a levé les bras, et la musique a commencé."
+        },
+        {
+          "en": "At the start, I made one mistake, but nobody noticed.",
+          "fr": "Au début, j'ai fait une erreur, mais personne ne l'a remarquée."
+        },
+        {
+          "en": "After that, I relaxed and enjoyed the music.",
+          "fr": "Après cela, je me suis détendu et j'ai profité de la musique."
+        },
+        {
+          "en": "The last song was my favourite one.",
+          "fr": "Le dernier morceau était mon préféré."
+        },
+        {
+          "en": "When it finished, everyone stood up and clapped.",
+          "fr": "Quand il s'est terminé, tout le monde s'est levé et a applaudi."
+        },
+        {
+          "en": "My little sister shouted my name from her seat.",
+          "fr": "Ma petite sœur a crié mon nom depuis son siège."
+        },
+        {
+          "en": "Afterwards, Dad hugged me and said he was proud.",
+          "fr": "Ensuite, papa m'a serré dans ses bras et a dit qu'il était fier."
+        },
+        {
+          "en": "We celebrated with pizza and lemonade at home.",
+          "fr": "Nous avons fêté ça avec une pizza et de la limonade à la maison."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "titre": "Une panne d'électricité",
+      "piege": "« lights » : le « gh » est muet, comme dans « night » et « right ».",
+      "phrases": [
+        {
+          "en": "Last winter, there was a big storm at night.",
+          "fr": "L'hiver dernier, il y a eu une grosse tempête la nuit."
+        },
+        {
+          "en": "Suddenly, all the lights in our house went out.",
+          "fr": "Soudain, toutes les lumières de notre maison se sont éteintes."
+        },
+        {
+          "en": "My little brother woke up and started to cry.",
+          "fr": "Mon petit frère s'est réveillé et a commencé à pleurer."
+        },
+        {
+          "en": "Dad found a torch in the kitchen drawer.",
+          "fr": "Papa a trouvé une lampe de poche dans le tiroir de la cuisine."
+        },
+        {
+          "en": "Mum lit some candles and put them on the table.",
+          "fr": "Maman a allumé des bougies et les a posées sur la table."
+        },
+        {
+          "en": "We could not use the television or the computer.",
+          "fr": "Nous ne pouvions utiliser ni la télévision ni l'ordinateur."
+        },
+        {
+          "en": "So we sat together and played a card game.",
+          "fr": "Alors nous nous sommes assis ensemble et avons joué aux cartes."
+        },
+        {
+          "en": "Outside, the wind was loud, and the rain hit the windows.",
+          "fr": "Dehors, le vent était bruyant, et la pluie frappait les fenêtres."
+        },
+        {
+          "en": "After an hour, the house became very cold.",
+          "fr": "Au bout d'une heure, la maison est devenue très froide."
+        },
+        {
+          "en": "Dad put on his coat and made a hot drink.",
+          "fr": "Papa a mis son manteau et a préparé une boisson chaude."
+        },
+        {
+          "en": "We wrapped ourselves in blankets and told old stories.",
+          "fr": "Nous nous sommes enveloppés dans des couvertures et avons raconté de vieilles histoires."
+        },
+        {
+          "en": "My brother fell asleep on the sofa.",
+          "fr": "Mon frère s'est endormi sur le canapé."
+        },
+        {
+          "en": "Later, the lights came back, and the fridge started again.",
+          "fr": "Plus tard, la lumière est revenue, et le frigo a redémarré."
+        },
+        {
+          "en": "In the morning, we found branches all over the garden.",
+          "fr": "Le matin, nous avons trouvé des branches partout dans le jardin."
+        },
+        {
+          "en": "Honestly, I preferred the quiet evening without screens.",
+          "fr": "Franchement, j'ai préféré la soirée tranquille sans écrans."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "titre": "Une journée au parc d'attractions",
+      "piege": "« queue » : la file d'attente s'écrit avec « ueue » et se prononce « kyou », comme la lettre « Q ».",
+      "phrases": [
+        {
+          "en": "Last Saturday, my cousins and I went to a theme park.",
+          "fr": "Samedi dernier, mes cousins et moi sommes allés dans un parc d'attractions."
+        },
+        {
+          "en": "We arrived at ten, and there was already a long queue.",
+          "fr": "Nous sommes arrivés à dix heures, et il y avait déjà une longue file d'attente."
+        },
+        {
+          "en": "While we waited, we looked at the map of the park.",
+          "fr": "Pendant que nous attendions, nous avons regardé le plan du parc."
+        },
+        {
+          "en": "The first ride we chose was the big wooden roller coaster.",
+          "fr": "Le premier manège que nous avons choisi était les grandes montagnes russes en bois."
+        },
+        {
+          "en": "My cousin screamed all the way, but I laughed.",
+          "fr": "Mon cousin a crié tout le long, mais moi, j'ai ri."
+        },
+        {
+          "en": "Then we had lunch in a noisy restaurant.",
+          "fr": "Puis nous avons déjeuné dans un restaurant bruyant."
+        },
+        {
+          "en": "I ate a burger, and my cousin spilled his drink.",
+          "fr": "J'ai mangé un hamburger, et mon cousin a renversé sa boisson."
+        },
+        {
+          "en": "In the afternoon, we tried the water ride.",
+          "fr": "L'après-midi, nous avons essayé le manège aquatique."
+        },
+        {
+          "en": "We got completely wet, and we had to dry our clothes.",
+          "fr": "Nous avons été complètement trempés, et nous avons dû faire sécher nos vêtements."
+        },
+        {
+          "en": "After that, we visited a small zoo inside the park.",
+          "fr": "Après cela, nous avons visité un petit zoo à l'intérieur du parc."
+        },
+        {
+          "en": "A friendly monkey took a hat from a tourist.",
+          "fr": "Un singe sympathique a pris le chapeau d'un touriste."
+        },
+        {
+          "en": "Everyone laughed, even the owner of the hat.",
+          "fr": "Tout le monde a ri, même le propriétaire du chapeau."
+        },
+        {
+          "en": "At six o'clock, we were exhausted.",
+          "fr": "À dix-huit heures, nous étions épuisés."
+        },
+        {
+          "en": "We bought an ice cream and sat near the gate.",
+          "fr": "Nous avons acheté une glace et nous nous sommes assis près de l'entrée."
+        },
+        {
+          "en": "On the bus home, all of us fell asleep.",
+          "fr": "Dans le bus du retour, nous nous sommes tous endormis."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "titre": "Le jardin de la voisine",
+      "piege": "« biscuits » : le « u » est muet, et le mot se prononce « biskits ».",
+      "phrases": [
+        {
+          "en": "Last spring, our neighbour asked us to help in her garden.",
+          "fr": "Au printemps dernier, notre voisine nous a demandé de l'aider dans son jardin."
+        },
+        {
+          "en": "She was too old to carry heavy things.",
+          "fr": "Elle était trop âgée pour porter des choses lourdes."
+        },
+        {
+          "en": "On Saturday morning, my dad and I went to her house.",
+          "fr": "Le samedi matin, mon père et moi sommes allés chez elle."
+        },
+        {
+          "en": "The garden was full of weeds and dry leaves.",
+          "fr": "Le jardin était plein de mauvaises herbes et de feuilles sèches."
+        },
+        {
+          "en": "First, we cleaned the ground with big rakes.",
+          "fr": "D'abord, nous avons nettoyé le sol avec de grands râteaux."
+        },
+        {
+          "en": "Then we dug small holes in straight lines.",
+          "fr": "Puis nous avons creusé de petits trous en lignes droites."
+        },
+        {
+          "en": "My neighbour gave me a bag of tomato seeds.",
+          "fr": "Ma voisine m'a donné un sachet de graines de tomates."
+        },
+        {
+          "en": "I put one seed in each hole and covered it.",
+          "fr": "J'ai mis une graine dans chaque trou et je l'ai recouverte."
+        },
+        {
+          "en": "After that, we watered everything with a green can.",
+          "fr": "Après cela, nous avons tout arrosé avec un arrosoir vert."
+        },
+        {
+          "en": "It was hard work, but the time went quickly.",
+          "fr": "C'était un travail dur, mais le temps est passé vite."
+        },
+        {
+          "en": "At noon, she brought us cold lemonade and biscuits.",
+          "fr": "À midi, elle nous a apporté de la limonade fraîche et des biscuits."
+        },
+        {
+          "en": "We sat in the shade and looked at the garden.",
+          "fr": "Nous nous sommes assis à l'ombre et avons regardé le jardin."
+        },
+        {
+          "en": "She told us the garden was once very beautiful.",
+          "fr": "Elle nous a dit que le jardin avait été autrefois très beau."
+        },
+        {
+          "en": "Two months later, we picked our first tomatoes.",
+          "fr": "Deux mois plus tard, nous avons cueilli nos premières tomates."
+        },
+        {
+          "en": "They were red, sweet and absolutely delicious.",
+          "fr": "Elles étaient rouges, sucrées et absolument délicieuses."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "titre": "Un voyage scolaire en Écosse",
+      "piege": "« castle » : le « t » est muet, comme dans « listen » et « Christmas ».",
+      "phrases": [
+        {
+          "en": "Last month, our class went to Scotland for four days.",
+          "fr": "Le mois dernier, notre classe est partie quatre jours en Écosse."
+        },
+        {
+          "en": "We travelled by coach, and the journey took nine hours.",
+          "fr": "Nous avons voyagé en car, et le trajet a duré neuf heures."
+        },
+        {
+          "en": "On the way, we sang songs and played word games.",
+          "fr": "En chemin, nous avons chanté des chansons et joué à des jeux de mots."
+        },
+        {
+          "en": "The hotel was near a lake surrounded by mountains.",
+          "fr": "L'hôtel était près d'un lac entouré de montagnes."
+        },
+        {
+          "en": "In the morning, a guide took us on a long walk.",
+          "fr": "Le matin, un guide nous a emmenés faire une longue promenade."
+        },
+        {
+          "en": "She explained how the valleys were made by ice.",
+          "fr": "Elle a expliqué comment les vallées avaient été creusées par la glace."
+        },
+        {
+          "en": "I have never seen such a beautiful place.",
+          "fr": "Je n'ai jamais vu un endroit aussi beau."
+        },
+        {
+          "en": "We saw red deer and many different birds.",
+          "fr": "Nous avons vu des cerfs et beaucoup d'oiseaux différents."
+        },
+        {
+          "en": "In the afternoon, we visited an old castle.",
+          "fr": "L'après-midi, nous avons visité un vieux château."
+        },
+        {
+          "en": "Inside, there were dark rooms and heavy wooden doors.",
+          "fr": "À l'intérieur, il y avait des pièces sombres et de lourdes portes en bois."
+        },
+        {
+          "en": "The guide told us stories about the kings who lived there.",
+          "fr": "Le guide nous a raconté des histoires sur les rois qui y avaient vécu."
+        },
+        {
+          "en": "Some of my classmates were a little scared.",
+          "fr": "Certains de mes camarades avaient un peu peur."
+        },
+        {
+          "en": "In the evening, we had hot soup and fresh bread.",
+          "fr": "Le soir, nous avons mangé de la soupe chaude et du pain frais."
+        },
+        {
+          "en": "I have written a long message to my parents.",
+          "fr": "J'ai écrit un long message à mes parents."
+        },
+        {
+          "en": "I think it has been the best trip of my life.",
+          "fr": "Je crois que c'est le meilleur voyage de ma vie."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "titre": "Une journée pour nettoyer la plage",
+      "piege": "« rubbish » : mot britannique (« trash » en américain), avec « bb » doublé.",
+      "phrases": [
+        {
+          "en": "Last Sunday, our town organised a day to clean the beach.",
+          "fr": "Dimanche dernier, notre ville a organisé une journée de nettoyage de la plage."
+        },
+        {
+          "en": "More than a hundred people came with gloves and bags.",
+          "fr": "Plus d'une centaine de personnes sont venues avec des gants et des sacs."
+        },
+        {
+          "en": "I joined a group with my neighbour and her two sons.",
+          "fr": "J'ai rejoint un groupe avec ma voisine et ses deux fils."
+        },
+        {
+          "en": "We walked slowly along the sand and picked up rubbish.",
+          "fr": "Nous avons marché lentement sur le sable et ramassé des déchets."
+        },
+        {
+          "en": "We found plastic bottles, old shoes and broken toys.",
+          "fr": "Nous avons trouvé des bouteilles en plastique, de vieilles chaussures et des jouets cassés."
+        },
+        {
+          "en": "One of the boys discovered a fishing net in the rocks.",
+          "fr": "L'un des garçons a découvert un filet de pêche dans les rochers."
+        },
+        {
+          "en": "It was so heavy that three adults had to pull it.",
+          "fr": "Il était si lourd que trois adultes ont dû le tirer."
+        },
+        {
+          "en": "By noon, we filled forty bags.",
+          "fr": "À midi, nous avions rempli quarante sacs."
+        },
+        {
+          "en": "The mayor thanked everyone and gave us free sandwiches.",
+          "fr": "Le maire a remercié tout le monde et nous a offert des sandwichs."
+        },
+        {
+          "en": "We ate on the beach, and the sea looked cleaner.",
+          "fr": "Nous avons mangé sur la plage, et la mer paraissait plus propre."
+        },
+        {
+          "en": "A small crab walked past my foot.",
+          "fr": "Un petit crabe est passé près de mon pied."
+        },
+        {
+          "en": "I have never felt so useful.",
+          "fr": "Je ne me suis jamais senti aussi utile."
+        },
+        {
+          "en": "I have not dropped any rubbish since then.",
+          "fr": "Je n'ai plus jeté le moindre déchet depuis ce jour."
+        },
+        {
+          "en": "My friends and I want to do it again next year.",
+          "fr": "Mes amis et moi voulons recommencer l'année prochaine."
+        },
+        {
+          "en": "Hopefully, more people will join us.",
+          "fr": "Avec un peu de chance, plus de gens se joindront à nous."
+        }
+      ]
+    }
+  ]
+}

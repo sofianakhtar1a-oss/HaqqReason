@@ -9,6 +9,11 @@ export const DOSSIER = "scripts/langues/dictees";
 export const NIVEAUX = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
 export const NOMBRE_DICTEES = 20;
 export const PHRASES_PAR_DICTEE = 8;
+/** Les dictées longues : 10 par niveau, de 15 phrases qui se suivent (un vrai texte suivi). */
+export const NOMBRE_LONGUES = 10;
+export const PHRASES_PAR_LONGUE = 15;
+/** Où se trouve le fichier d'un niveau (série courte ou longue). */
+export const cheminSortie = (niveau: string, longues = false) => `${DOSSIER}/sortie/${longues ? "longues/" : ""}${niveau}.json`;
 
 export type PhraseDicteeSource = { en: string; fr: string };
 export type DicteeSource = { n: number; titre: string; piege: string; phrases: PhraseDicteeSource[] };
@@ -22,6 +27,16 @@ export const LONGUEURS: Record<string, { phrase: [number, number]; dictee: [numb
   B2: { phrase: [9, 17], dictee: [85, 125] },
   C1: { phrase: [10, 19], dictee: [95, 140] },
   C2: { phrase: [11, 21], dictee: [105, 155] },
+};
+
+/** Mots par dictée longue (15 phrases), selon le niveau ; les phrases gardent les longueurs ci-dessus. */
+export const LONGUEURS_LONGUES: Record<string, [number, number]> = {
+  A1: [84, 128],
+  A2: [103, 170],
+  B1: [140, 206],
+  B2: [159, 235],
+  C1: [178, 262],
+  C2: [196, 291],
 };
 
 /** Les majuscules permises au milieu d'une phrase (pas de nom de personne). */
@@ -46,10 +61,12 @@ export const compter = (en: string) => motsDe(en).filter(estMot).length;
 /** Les mots d'une phrase, sans la ponctuation qui les entoure. */
 const mots = (en: string) => en.split(/\s+/).map((m) => m.replace(/^[^A-Za-z']+|[^A-Za-z']+$/g, ""));
 
-export function controlerNiveau(niveau: string, donnees?: FichierDictees): { problemes: string[]; avis: string[]; dictees: number; phrases: number; mots: number } {
+export function controlerNiveau(niveau: string, donnees?: FichierDictees, longues = false): { problemes: string[]; avis: string[]; dictees: number; phrases: number; mots: number } {
   const p: string[] = [];
   const avis: string[] = [];
-  const chemin = `${DOSSIER}/sortie/${niveau}.json`;
+  const chemin = cheminSortie(niveau, longues);
+  const NOMBRE = longues ? NOMBRE_LONGUES : NOMBRE_DICTEES;
+  const PHRASES = longues ? PHRASES_PAR_LONGUE : PHRASES_PAR_DICTEE;
   let f: FichierDictees | undefined = donnees;
   if (!f) {
     if (!existsSync(chemin)) return { problemes: [`${niveau} : ${chemin} absent`], avis, dictees: 0, phrases: 0, mots: 0 };
@@ -59,20 +76,28 @@ export function controlerNiveau(niveau: string, donnees?: FichierDictees): { pro
       return { problemes: [`${niveau} : JSON illisible (${(e as Error).message})`], avis, dictees: 0, phrases: 0, mots: 0 };
     }
   }
-  const L = LONGUEURS[niveau];
+  const base = LONGUEURS[niveau];
+  const L = base && longues ? { phrase: base.phrase, dictee: LONGUEURS_LONGUES[niveau] } : base;
   if (!L) return { problemes: [`niveau inconnu « ${niveau} »`], avis, dictees: 0, phrases: 0, mots: 0 };
   if (f.niveau !== niveau) p.push(`${niveau} : « niveau » vaut « ${f.niveau} »`);
   if (!Array.isArray(f.dictees)) return { problemes: [...p, `${niveau} : « dictees » doit être une liste`], avis, dictees: 0, phrases: 0, mots: 0 };
-  if (f.dictees.length !== NOMBRE_DICTEES) p.push(`${niveau} : ${f.dictees.length} dictées au lieu de ${NOMBRE_DICTEES}`);
+  if (f.dictees.length !== NOMBRE) p.push(`${niveau} : ${f.dictees.length} dictées au lieu de ${NOMBRE}`);
   const vues = new Map<string, number>();
+  // Une dictée longue ne reprend aucune phrase de la série courte du même niveau.
+  if (longues && existsSync(cheminSortie(niveau)))
+    try {
+      for (const d of (JSON.parse(readFileSync(cheminSortie(niveau), "utf8")) as FichierDictees).dictees ?? []) for (const ph of d.phrases ?? []) vues.set(ph.en.toLowerCase(), -d.n);
+    } catch {
+      /* la série courte illisible est signalée par son propre contrôle */
+    }
   let total = 0;
   let phrases = 0;
   f.dictees.forEach((d, k) => {
     const ou = `${niveau} n° ${d?.n ?? k + 1}`;
     if (d?.n !== k + 1) p.push(`${ou} : « n » doit valoir ${k + 1}`);
     if (typeof d?.titre !== "string" || !d.titre.trim() || d.titre.length > 40 || /[.]$/.test(d.titre)) p.push(`${ou} : titre manquant, trop long ou terminé par un point`);
-    if (!Array.isArray(d?.phrases) || d.phrases.length !== PHRASES_PAR_DICTEE) {
-      p.push(`${ou} : il faut exactement ${PHRASES_PAR_DICTEE} phrases`);
+    if (!Array.isArray(d?.phrases) || d.phrases.length !== PHRASES) {
+      p.push(`${ou} : il faut exactement ${PHRASES} phrases`);
       return;
     }
     let motsDictee = 0;
@@ -95,7 +120,7 @@ export function controlerNiveau(niveau: string, donnees?: FichierDictees): { pro
         });
       for (const m of mots(en)) if (m) texte.add(m.toLowerCase());
       const cle = en.toLowerCase();
-      if (vues.has(cle)) p.push(`${ici} : la même phrase existe déjà (dictée n° ${vues.get(cle)})`);
+      if (vues.has(cle)) p.push(`${ici} : la même phrase existe déjà (${vues.get(cle)! < 0 ? `dictée courte n° ${-vues.get(cle)!}` : `dictée n° ${vues.get(cle)}`})`);
       else vues.set(cle, d.n);
       if (ph.fr.trim() === en.trim()) p.push(`${ici} : la traduction recopie l'anglais`);
     });

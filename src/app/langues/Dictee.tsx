@@ -1,9 +1,9 @@
 "use client";
 
-import { ArrowLeft, ArrowRight, Check, Ear, Lightbulb, List, LoaderCircle, Play, RotateCcw, Shuffle, Turtle, Volume2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, AudioLines, BookOpenText, Check, Ear, Lightbulb, List, LoaderCircle, Play, RotateCcw, Shuffle, Square, Turtle, Volume2 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { MarquePremium } from "@/components/premium/MarquePremium";
-import { chargerDictee, chargerDictees, chargerSurprise, DICTEES_PAR_NIVEAU, type DicteeNumerotee, DicteeReservee, type LangueDictee, serieDicteeNumero, type TitreDictee } from "@/lib/langues/dictees";
+import { chargerDictee, chargerDictees, chargerSurprise, DICTEES_LONGUES_PAR_NIVEAU, DICTEES_PAR_NIVEAU, type DicteeNumerotee, DicteeReservee, type LangueDictee, serieDicteeNumero, type TitreDictee } from "@/lib/langues/dictees";
 import { NOMBRE_PHRASES as PHRASES_SURPRISE } from "@/lib/langues/dictees/surprise";
 import { motsDe } from "@/lib/langues/histoires/texte";
 import { NIVEAUX, type Niveau } from "@/lib/langues/types";
@@ -38,7 +38,145 @@ type Resultat = { ecrit: string; justes: number; total: number };
 const CLE_NIVEAU = "truchement:dictees:niveau";
 const cleNiveau = (langue: LangueDictee) => (langue === "ar" ? `${CLE_NIVEAU}:ar` : CLE_NIVEAU);
 
-export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: Niveau; numero?: number; onFermer: () => void; onOuvrirNumero?: (n: number) => void }) {
+/** Les vitesses de lecture de la dictée (la dernière choisie est gardée sur l'appareil). */
+const VITESSES = [
+  { id: "normale", nom: "Normale", taux: 0.9 },
+  { id: "lente", nom: "Lente", taux: 0.68 },
+  { id: "tres-lente", nom: "Très lente", taux: 0.5 },
+] as const;
+type Vitesse = (typeof VITESSES)[number]["id"];
+const CLE_VITESSE = "truchement:dictees:vitesse";
+
+function vitesseGardee(): Vitesse {
+  try {
+    const v = localStorage.getItem(CLE_VITESSE);
+    if (VITESSES.some((x) => x.id === v)) return v as Vitesse;
+  } catch {
+    // stockage indisponible : la vitesse normale
+  }
+  return "normale";
+}
+
+/**
+ * Les morceaux d'une phrase, comme les lit un professeur qui dicte : des groupes de deux à quatre
+ * mots, coupés aux virgules ; un dernier mot tout seul rejoint le morceau d'avant.
+ */
+export function morceaux(phrase: string, taille = 4): string[] {
+  const groupes: string[][] = [];
+  let g: string[] = [];
+  for (const m of phrase.trim().split(/\s+/).filter(Boolean)) {
+    g.push(m);
+    if (/[,،;؛:]$/.test(m) || g.length >= taille) {
+      groupes.push(g);
+      g = [];
+    }
+  }
+  if (g.length) {
+    if (g.length === 1 && groupes.length) groupes[groupes.length - 1].push(...g);
+    else groupes.push(g);
+  }
+  return groupes.map((x) => x.join(" "));
+}
+
+type Lecture = { sorte: "morceaux" | "texte"; i: number; total: number };
+
+/**
+ * La voix de la dictée : une phrase (à la vitesse choisie, ou plus lentement), la phrase par
+ * morceaux avec le temps d'écrire entre deux, ou tout le texte d'un trait. Une nouvelle lecture
+ * interrompt la précédente.
+ */
+function useLecteur() {
+  const [vitesse, setVitesse] = useState<Vitesse>(vitesseGardee);
+  const [lecture, setLecture] = useState<Lecture | null>(null);
+  const jeton = useRef(0);
+  const taux = VITESSES.find((v) => v.id === vitesse)?.taux ?? 0.9;
+  useEffect(() => {
+    const j = jeton;
+    return () => {
+      j.current++;
+      taire();
+    };
+  }, []);
+  const choisirVitesse = (v: Vitesse) => {
+    setVitesse(v);
+    try {
+      localStorage.setItem(CLE_VITESSE, v);
+    } catch {
+      // stockage indisponible : le choix vaut pour cette visite
+    }
+  };
+  const arreter = () => {
+    jeton.current++;
+    setLecture(null);
+    taire();
+  };
+  const lire = (texte: string, plusLent = false) => {
+    jeton.current++;
+    setLecture(null);
+    void parler(texte, plusLent ? Math.max(0.4, taux - 0.22) : taux);
+  };
+  const enchainer = async (sorte: Lecture["sorte"], bouts: string[]) => {
+    const moi = ++jeton.current;
+    for (let i = 0; i < bouts.length; i++) {
+      if (jeton.current !== moi) return;
+      setLecture({ sorte, i, total: bouts.length });
+      await parler(bouts[i], taux);
+      if (jeton.current !== moi) return;
+      // Par morceaux : le temps d'écrire le morceau (plus long si la voix est lente) ; le texte entier : un souffle.
+      const pause = sorte === "morceaux" ? (900 + 380 * bouts[i].split(/\s+/).length) / taux : 650;
+      if (i < bouts.length - 1) await new Promise((r) => setTimeout(r, pause));
+    }
+    if (jeton.current === moi) setLecture(null);
+  };
+  return { vitesse, choisirVitesse, lecture, lire, arreter, parMorceaux: (phrase: string) => void enchainer("morceaux", morceaux(phrase)), toutLeTexte: (phrases: string[]) => void enchainer("texte", phrases) };
+}
+type Lecteur = ReturnType<typeof useLecteur>;
+
+/** Les boutons de la voix : la vitesse, les morceaux, tout le texte, et ce qui se lit en ce moment. */
+function OutilsEcoute({ lecteur, phrase, texte, voix }: { lecteur: Lecteur; phrase: string; texte: string[]; voix: boolean }) {
+  const { vitesse, choisirVitesse, lecture, arreter, parMorceaux, toutLeTexte } = lecteur;
+  return (
+    <div className="dc-outils-ecoute">
+      <fieldset className="dc-vitesses">
+        <legend>Vitesse de la voix</legend>
+        {VITESSES.map((v) => (
+          <label key={v.id}>
+            <input type="radio" name="dc-vitesse" value={v.id} checked={vitesse === v.id} onChange={() => choisirVitesse(v.id)} />
+            <span>{v.nom}</span>
+          </label>
+        ))}
+      </fieldset>
+      <div className="dc-lectures">
+        <button type="button" className="bouton bouton-petit" onClick={() => parMorceaux(phrase)} disabled={!voix}>
+          <AudioLines className="size-4" aria-hidden="true" />
+          Par morceaux
+        </button>
+        {texte.length > 1 && (
+          <button type="button" className="bouton bouton-petit" onClick={() => toutLeTexte(texte)} disabled={!voix}>
+            <BookOpenText className="size-4" aria-hidden="true" />
+            Tout le texte
+          </button>
+        )}
+      </div>
+      {lecture && (
+        <p className="dc-lecture" role="status">
+          <span className="dc-lecture-onde" aria-hidden="true">
+            <i />
+            <i />
+            <i />
+          </span>
+          <span className="flex-1">{lecture.sorte === "morceaux" ? `Morceau ${lecture.i + 1} sur ${lecture.total}` : `Tout le texte : phrase ${lecture.i + 1} sur ${lecture.total}`}</span>
+          <button type="button" className="bouton bouton-petit" onClick={arreter}>
+            <Square className="size-3.5" fill="currentColor" aria-hidden="true" />
+            Arrêter
+          </button>
+        </p>
+      )}
+    </div>
+  );
+}
+
+export function Dictee({ niveau, numero, longue = false, onFermer, onOuvrirNumero }: { niveau: Niveau; numero?: number; longue?: boolean; onFermer: () => void; onOuvrirNumero?: (n: number) => void }) {
   const [phrases, setPhrases] = useState<PhraseDictee[] | null>(null);
   const [fiche, setFiche] = useState<DicteeNumerotee | null>(null);
   const [voirPiege, setVoirPiege] = useState(false);
@@ -55,6 +193,7 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
   const voixArabe = useVoixArabe();
   const [clavier] = useClavierOuvert();
   const voix = arabe ? voixDisponible() && voixArabe : voixDisponible();
+  const lecteur = useLecteur();
   // La fermeture, gardée à part : la changer ne doit pas relancer le chargement (ni recompter une dictée).
   const fermer = useRef(onFermer);
   useEffect(() => {
@@ -71,7 +210,7 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
     };
     if (numero) {
       // Une dictée numérotée : toujours le même texte, choisi dans la liste du niveau.
-      chargerDictee(niveau, numero, langue).then(
+      chargerDictee(niveau, numero, langue, longue).then(
         (d) => {
           if (!vivant) return;
           setFiche(d);
@@ -88,10 +227,10 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
       vivant = false;
       taire();
     };
-  }, [niveau, numero, tour, langue]);
+  }, [niveau, numero, tour, langue, longue]);
 
   const phrase = phrases?.[n];
-  const ecouter = (lent = false) => phrase && void parler(phrase.en, lent ? 0.62 : 0.88);
+  const ecouter = (lent = false) => phrase && lecteur.lire(phrase.en, lent);
   const fini = termine;
 
   const verifier = () => {
@@ -103,7 +242,7 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
     setCorrige(true);
     if (n === (phrases?.length ?? 0) - 1) {
       const tous = [...resultats, { ecrit: valeur, justes, total }];
-      enregistrerSerie(numero ? serieDicteeNumero(niveau, numero, langue) : serieDictee(niveau, langue), { juste: tous.reduce((s, x) => s + x.justes, 0), total: tous.reduce((s, x) => s + x.total, 0) });
+      enregistrerSerie(numero ? serieDicteeNumero(niveau, numero, langue, longue) : serieDictee(niveau, langue), { juste: tous.reduce((s, x) => s + x.justes, 0), total: tous.reduce((s, x) => s + x.total, 0) });
     }
   };
 
@@ -117,7 +256,7 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
     setCorrige(false);
     // Le geste qui passe à la phrase suivante lance aussi la voix (les navigateurs l'exigent).
     const p = phrases?.[n + 1];
-    if (p) void parler(p.en, 0.88);
+    if (p) lecteur.lire(p.en);
     setTimeout(() => champ.current?.focus(), 50);
   };
 
@@ -130,7 +269,7 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
       <div className="dc-tete" data-niveau={niveau}>
         <Ear className="size-7" aria-hidden="true" />
         <div>
-          <p className="dc-niveau">{numero ? `Dictée n° ${numero}${fiche ? ` · ${fiche.titre}` : ""} · niveau ${niveau}` : `Dictée surprise · niveau ${niveau}`}</p>
+          <p className="dc-niveau">{numero ? `Dictée ${longue ? "longue " : ""}n° ${numero}${fiche ? ` · ${fiche.titre}` : ""} · niveau ${niveau}` : `Dictée surprise · niveau ${niveau}`}</p>
           <h2 id="titre-dictee" className="dc-titre">
             {fini ? "Ta dictée est finie" : phrases ? `Phrase ${n + 1} sur ${phrases.length}` : "La dictée se prépare"}
           </h2>
@@ -162,7 +301,10 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
           resultats={resultats}
           numero={numero}
           piege={fiche?.piege}
-          onSuivante={numero && numero < DICTEES_PAR_NIVEAU && onOuvrirNumero ? () => onOuvrirNumero(numero + 1) : undefined}
+          onSuivante={numero && numero < (longue ? DICTEES_LONGUES_PAR_NIVEAU : DICTEES_PAR_NIVEAU) && onOuvrirNumero ? () => onOuvrirNumero(numero + 1) : undefined}
+          longue={longue}
+          lecteur={lecteur}
+          voix={voix}
           onRecommencer={() => {
             setPhrases(null);
             setResultats([]);
@@ -186,6 +328,7 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
               Plus lentement
             </button>
           </div>
+          <OutilsEcoute lecteur={lecteur} phrase={phrase.en} texte={phrases.map((p) => p.en)} voix={voix} />
           <form
             className="dc-formulaire"
             onSubmit={(e) => {
@@ -241,7 +384,7 @@ export function Dictee({ niveau, numero, onFermer, onOuvrirNumero }: { niveau: N
           </ol>
         </div>
       )}
-      {phrases && !fini && n === 0 && !corrige && !valeur && voix && <p className="dc-astuce">Touche « Écouter » autant de fois que tu veux : la dictée ne compte que ce que tu écris.</p>}
+      {phrases && !fini && n === 0 && !corrige && !valeur && voix && <p className="dc-astuce">Touche « Écouter » autant de fois que tu veux : la dictée ne compte que ce que tu écris. « Tout le texte » le lit d&apos;un trait, comme un professeur avant de dicter ; « Par morceaux » laisse le temps d&apos;écrire.</p>}
     </section>
   );
 }
@@ -280,7 +423,7 @@ function Correction({ ecrit, phrase, resultat, onEcouter }: { ecrit: string; phr
   );
 }
 
-function Bilan({ phrases, resultats, numero, piege, onSuivante, onRecommencer, onFermer }: { phrases: PhraseDictee[]; resultats: Resultat[]; numero?: number; piege?: string; onSuivante?: () => void; onRecommencer: () => void; onFermer: () => void }) {
+function Bilan({ phrases, resultats, numero, piege, longue, lecteur, voix, onSuivante, onRecommencer, onFermer }: { phrases: PhraseDictee[]; resultats: Resultat[]; numero?: number; piege?: string; longue?: boolean; lecteur: Lecteur; voix: boolean; onSuivante?: () => void; onRecommencer: () => void; onFermer: () => void }) {
   const cible = useCible();
   const arabe = useLangueDictee() === "ar";
   const justes = resultats.reduce((s, r) => s + r.justes, 0);
@@ -308,10 +451,31 @@ function Bilan({ phrases, resultats, numero, piege, onSuivante, onRecommencer, o
           {piege}
         </p>
       )}
+      {voix && (
+        <div className="dc-lectures">
+          <button type="button" className="bouton bouton-petit" onClick={() => lecteur.toutLeTexte(phrases.map((p) => p.en))}>
+            <BookOpenText className="size-4" aria-hidden="true" />
+            Réécouter tout le texte
+          </button>
+          {lecteur.lecture && (
+            <button type="button" className="bouton bouton-petit" onClick={lecteur.arreter}>
+              <Square className="size-3.5" fill="currentColor" aria-hidden="true" />
+              Arrêter
+            </button>
+          )}
+        </div>
+      )}
       <ol className="dc-bilan-liste">
         {phrases.map((p, k) => (
-          <li key={k} data-parfait={resultats[k]?.justes === resultats[k]?.total || undefined}>
-            <span {...cible(p.en)}>{p.en}</span>
+          <li key={k} data-parfait={resultats[k]?.justes === resultats[k]?.total || undefined} data-lue={(lecteur.lecture?.sorte === "texte" && lecteur.lecture.i === k) || undefined}>
+            <span {...cible(p.en)}>
+              {p.en}
+              {voix && (
+                <button type="button" className="dc-reecouter" aria-label={`Réécouter la phrase ${k + 1}`} onClick={() => lecteur.lire(p.en)}>
+                  <Play className="size-3.5" fill="currentColor" aria-hidden="true" />
+                </button>
+              )}
+            </span>
             <small>
               {resultats[k]?.justes ?? 0}/{resultats[k]?.total ?? 0} · {p.fr}
             </small>
@@ -323,7 +487,7 @@ function Bilan({ phrases, resultats, numero, piege, onSuivante, onRecommencer, o
           <>
             {onSuivante && (
               <button type="button" className="bouton bouton-principal" onClick={onSuivante}>
-                Dictée n° {numero + 1}
+                Dictée {longue ? "longue " : ""}n° {numero + 1}
                 <ArrowRight className="size-4" aria-hidden="true" />
               </button>
             )}
@@ -369,11 +533,12 @@ const pourcent = (r?: { meilleur: number; total: number }) => (r ? Math.round((r
  * Le choix d'une dictée, en tête de l'onglet Écouter : un niveau, puis n'importe laquelle de ses
  * 20 dictées (aucune n'attend que les précédentes soient faites), ou la dictée surprise.
  */
-export function ChoixDictee({ onOuvrir, niveauTest }: { onOuvrir: (niveau: Niveau, numero?: number) => void; niveauTest?: string }) {
+export function ChoixDictee({ onOuvrir, niveauTest }: { onOuvrir: (niveau: Niveau, numero?: number, longue?: boolean) => void; niveauTest?: string }) {
   const { series } = useSuivi();
   const langue = useLangueDictee();
   const [niveau, setNiveau] = useState<Niveau>(() => niveauDeDepart(niveauTest, langue));
   const [liste, setListe] = useState<TitreDictee[] | null>(null);
+  const [longues, setLongues] = useState<{ niveau: Niveau; liste: TitreDictee[] } | null>(null);
   const [vue, setVue] = useState<Niveau | null>(null);
 
   useEffect(() => {
@@ -389,6 +554,11 @@ export function ChoixDictee({ onOuvrir, niveauTest }: { onOuvrir: (niveau: Nivea
         setListe([]);
         setVue(niveau);
       },
+    );
+    // Les dictées longues du niveau (s'il y en a) : chargées à part, elles s'ajoutent sous les autres.
+    chargerDictees(niveau, langue, true).then(
+      (l) => vivant && setLongues({ niveau, liste: l }),
+      () => vivant && setLongues({ niveau, liste: [] }),
     );
     return () => {
       vivant = false;
@@ -448,7 +618,7 @@ export function ChoixDictee({ onOuvrir, niveauTest }: { onOuvrir: (niveau: Nivea
       ) : (
         <ol className="dc-liste" aria-label={`Les ${liste.length} dictées du niveau ${niveau}`}>
           {liste.map((d) => {
-            const r = series[serieDicteeNumero(niveau, d.n)];
+            const r = series[serieDicteeNumero(niveau, d.n, langue)];
             const pct = pourcent(r);
             return (
               <li key={d.n}>
@@ -470,6 +640,37 @@ export function ChoixDictee({ onOuvrir, niveauTest }: { onOuvrir: (niveau: Nivea
             );
           })}
         </ol>
+      )}
+      {longues?.niveau === niveau && longues.liste.length > 0 && (
+        <>
+          <div className="dc-liste-tete dc-longues-tete">
+            <h4 className="dc-liste-titre">Les dictées longues · {niveau}</h4>
+            <p className="dc-choix-texte">Un vrai texte de 15 phrases qui se suivent&nbsp;: écoute-le d&apos;abord en entier, puis écris-le phrase par phrase, plus lentement ou par morceaux si tu veux.</p>
+          </div>
+          <ol className="dc-liste dc-liste-longues" aria-label={`Les ${longues.liste.length} dictées longues du niveau ${niveau}`}>
+            {longues.liste.map((d) => {
+              const pct = pourcent(series[serieDicteeNumero(niveau, d.n, langue, true)]);
+              return (
+                <li key={d.n}>
+                  <button
+                    type="button"
+                    className="dc-dictee dc-dictee-longue"
+                    data-niveau={niveau}
+                    data-etat={pct === null ? undefined : pct >= 95 ? "parfaite" : "faite"}
+                    onClick={() => onOuvrir(niveau, d.n, true)}
+                    aria-label={`Dictée longue ${d.n} : ${d.titre}${pct === null ? ", pas encore faite" : `, record ${pct} %`}`}
+                  >
+                    <span className="dc-dictee-n" aria-hidden="true">
+                      {d.n}
+                    </span>
+                    <span className="dc-dictee-titre">{d.titre}</span>
+                    <span className="dc-dictee-etat">{pct === null ? "15 phrases" : `${pct} %`}</span>
+                  </button>
+                </li>
+              );
+            })}
+          </ol>
+        </>
       )}
     </section>
   );

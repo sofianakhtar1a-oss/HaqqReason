@@ -70,7 +70,10 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
   const vus = new Set<string>();
   for (const s of SECTIONS_AR) {
     assert.equal(sectionDe(s.id), s);
-    assert.equal(s.lecons.length, 30, `${s.id} : ${s.lecons.length} leçons`);
+    // 30 leçons de départ par section, plus les leçons ajoutées ; le parcours reste dans l'ordre A1 → C2.
+    assert.ok(s.lecons.length >= 50, `${s.id} : ${s.lecons.length} leçons`);
+    const rangs = s.lecons.map((l) => ["A1", "A2", "B1", "B2", "C1", "C2"].indexOf(l.niveau));
+    assert.ok(rangs.every((r, i) => i === 0 || r >= rangs[i - 1]), `${s.id} : parcours hors de l'ordre des niveaux`);
     for (const l of s.lecons) {
       assert.ok(l.id.startsWith("ar-"), l.id);
       assert.ok(!vus.has(l.id), `leçon en double : ${l.id}`);
@@ -153,7 +156,17 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
     for (const d of l) for (const [ar] of d.phrases) assert.deepEqual(motsMalVocalises(ar.replace(/[.؟!،]/g, " ")), [], ar);
   }
   ok("dictées : 120 dictées arabes vocalisées, 20 par niveau");
-  assert.equal(HISTOIRES_AR.length, 10);
+  for (const niveau of ["A1", "A2", "B1", "B2", "C1", "C2"]) {
+    const l = JSON.parse(readFileSync(`donnees/langues/arabe/dictees/longues/${niveau}.json`, "utf8")) as { phrases: [string, string][] }[];
+    assert.equal(l.length, 10, `longues ${niveau}`);
+    for (const d of l) {
+      assert.equal(d.phrases.length, 15);
+      for (const [ar] of d.phrases) assert.deepEqual(motsMalVocalises(ar.replace(/[.؟!،]/g, " ")), [], ar);
+    }
+  }
+  ok("dictées longues : 60 textes arabes de 15 phrases, 10 par niveau");
+  assert.ok(HISTOIRES_AR.length >= 22, `${HISTOIRES_AR.length} histoires`);
+  assert.ok(HISTOIRES_AR.filter((h) => h.longue).length >= 12, "histoires longues");
   assert.equal(histoiresDe("ar"), HISTOIRES_AR);
   assert.equal(histoiresDe("en"), HISTOIRES);
   for (const h of HISTOIRES_AR) {

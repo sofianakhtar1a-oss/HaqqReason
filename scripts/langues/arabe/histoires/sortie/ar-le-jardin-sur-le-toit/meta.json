@@ -1,0 +1,132 @@
+{
+  "id": "ar-le-jardin-sur-le-toit",
+  "titre": "حَدِيقَةٌ عَلَى السَّطْحِ",
+  "titreFr": "Le jardin sur le toit",
+  "auteur": "HaqqReason",
+  "niveau": "A1",
+  "genre": "Tranche de vie",
+  "longue": true,
+  "resume": "Nour, huit ans, rêve d'un jardin sur le toit de son immeuble, à Amman. Avec sa grand-mère, elle plante, arrose et attend. Mais un jour, le vent renverse tout : les voisins viendront-ils l'aider ?",
+  "questions": [
+    {
+      "q": "Quel âge a Nour ?",
+      "o": [
+        "Huit ans",
+        "Dix ans",
+        "Cinq ans"
+      ],
+      "i": "Relis la première page.",
+      "e": "Nour a huit ans : elle est petite, mais pleine d'idées."
+    },
+    {
+      "q": "Quelle idée Nour a-t-elle ?",
+      "o": [
+        "Faire un jardin sur le toit",
+        "Partir à la mer",
+        "Acheter un chat"
+      ],
+      "i": "Relis la fin de la première page.",
+      "e": "Nour dit : « Je veux un jardin sur le toit ! »"
+    },
+    {
+      "q": "Qu'achètent Nour et sa grand-mère au marché ?",
+      "o": [
+        "Des pots, de la terre et des graines",
+        "Du pain et des fruits",
+        "Des livres et des stylos"
+      ],
+      "i": "Relis la deuxième page.",
+      "e": "Elles achètent cinq pots, de la terre noire et des graines de tomates et de menthe."
+    },
+    {
+      "q": "Quand Nour arrose-t-elle les graines ?",
+      "o": [
+        "Chaque matin",
+        "Chaque soir",
+        "Une fois par semaine"
+      ],
+      "i": "Relis la quatrième page.",
+      "e": "Chaque matin, Nour se réveille tôt, prend l'eau et arrose les pots."
+    },
+    {
+      "q": "Que voit Nour après dix jours ?",
+      "o": [
+        "Une petite plante verte",
+        "Une tomate rouge",
+        "Une grande fleur"
+      ],
+      "i": "Relis la cinquième page.",
+      "e": "Nour voit une petite plante verte avec deux feuilles."
+    },
+    {
+      "q": "Que donne l'oncle Youssef à Nour ?",
+      "o": [
+        "Une petite pelle",
+        "Un arrosoir",
+        "Un livre"
+      ],
+      "i": "Relis la sixième page.",
+      "e": "L'oncle Youssef revient avec une petite pelle et la donne à Nour."
+    },
+    {
+      "q": "Qui sont Karim et Khaled ?",
+      "o": [
+        "Deux frères qui habitent au deuxième étage",
+        "Deux cousins de Nour",
+        "Deux marchands du marché"
+      ],
+      "i": "Relis la septième page.",
+      "e": "Karim et Khaled sont deux frères, voisins de Nour, au deuxième étage."
+    },
+    {
+      "q": "Que donne Madame Layla à Nour ?",
+      "o": [
+        "Du basilic et une rose",
+        "Du pain et du thé",
+        "Des tomates"
+      ],
+      "i": "Relis la huitième page.",
+      "e": "Madame Layla apporte deux pots : du basilic et une rose rouge."
+    },
+    {
+      "q": "Que fait le vent ?",
+      "o": [
+        "Il renverse les pots et la terre",
+        "Il casse la fenêtre",
+        "Il apporte la pluie"
+      ],
+      "i": "Relis la neuvième page.",
+      "e": "Le vent est fort : les pots sont par terre et la terre est partout."
+    },
+    {
+      "q": "Que propose Karim pour protéger les plantes du vent ?",
+      "o": [
+        "Mettre les pots près du mur",
+        "Les rentrer dans la maison",
+        "Les donner à Layla"
+      ],
+      "i": "Relis la dixième page.",
+      "e": "Karim propose de mettre les pots près du mur, car le vent n'y entre pas."
+    },
+    {
+      "q": "De quelle couleur est la première tomate ?",
+      "o": [
+        "Rouge",
+        "Verte",
+        "Jaune"
+      ],
+      "i": "Relis la onzième page.",
+      "e": "Après deux semaines, Nour voit une tomate rouge."
+    },
+    {
+      "q": "Quand les voisins mangent-ils ensemble ?",
+      "o": [
+        "Au coucher du soleil",
+        "Au lever du soleil",
+        "À midi"
+      ],
+      "i": "Relis la dernière page.",
+      "e": "Au coucher du soleil, tout le monde se réunit sur le toit pour dîner."
+    }
+  ]
+}

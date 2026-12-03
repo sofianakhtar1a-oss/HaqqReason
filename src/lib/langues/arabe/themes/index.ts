@@ -1,4 +1,6 @@
 /* Les thèmes de vocabulaire arabe du Truchement (arabe → français), dans l'ordre d'affichage. */
+import { FREQUENCE_AR } from "./frequence";
+import { bandesFrequence } from "./outil";
 import type { Entree, Theme } from "../../types";
 import { ACHATS } from "./achats";
 import { ADJECTIFS } from "./adjectifs";
@@ -76,4 +78,16 @@ export const THEMES_AR: Theme[] = [
   PENSEE,
 ];
 
-export const TOUTES_LES_ENTREES_AR: Entree[] = THEMES_AR.flatMap((t) => t.entrees);
+const ENTREES_DES_THEMES: Entree[] = THEMES_AR.flatMap((t) => t.entrees);
+
+/**
+ * Les mots par fréquence, du plus courant au plus rare, cent par cent. Un mot déjà rangé dans un thème
+ * y est repris tel quel (même identifiant : ses progrès comptent des deux côtés).
+ */
+export const BANDES_AR: Theme[] = bandesFrequence(FREQUENCE_AR, new Map(ENTREES_DES_THEMES.map((e) => [e.id, e])));
+
+/** Tous les mots arabes, chacun une seule fois : ceux des thèmes, puis les mots nouveaux de la liste de fréquence. */
+export const TOUTES_LES_ENTREES_AR: Entree[] = (() => {
+  const vus = new Set<string>();
+  return [...ENTREES_DES_THEMES, ...BANDES_AR.flatMap((b) => b.entrees)].filter((e) => !vus.has(e.id) && !!vus.add(e.id));
+})();

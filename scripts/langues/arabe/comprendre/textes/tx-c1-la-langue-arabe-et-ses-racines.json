@@ -1,0 +1,571 @@
+{
+  "phrases": [
+    {
+      "ar": "تَقُومُ اللُّغَةُ الْعَرَبِيَّةُ عَلَى نِظَامٍ بَدِيعٍ يُسَمَّى نِظَامَ الْجُذُورِ وَالْأَوْزَانِ.",
+      "fr": "La langue arabe repose sur un système admirable, appelé le système des racines et des schèmes.",
+      "mots": [
+        {
+          "ar": "تَقُومُ",
+          "fr": "repose",
+          "role": "verbe",
+          "racine": "قوم",
+          "note": "inaccompli féminin : le sujet est féminin"
+        },
+        {
+          "ar": "اللُّغَةُ",
+          "fr": "la langue",
+          "role": "fa3il",
+          "racine": "لغو",
+          "note": "nominatif ; article devant ل solaire : لَّ"
+        },
+        {
+          "ar": "الْعَرَبِيَّةُ",
+          "fr": "arabe",
+          "role": "na3t",
+          "racine": "عرب",
+          "note": "nominatif féminin : adjectif de relation"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "sur",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "نِظَامٍ",
+          "fr": "un système",
+          "role": "majrour",
+          "racine": "نظم",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "بَدِيعٍ",
+          "fr": "admirable",
+          "role": "na3t",
+          "racine": "بدع",
+          "note": "génitif : adjectif de la forme فَعِيل"
+        },
+        {
+          "ar": "يُسَمَّى",
+          "fr": "qui est appelé",
+          "role": "verbe",
+          "racine": "سمو",
+          "note": "forme II au passif ; ى sans voyelle visible"
+        },
+        {
+          "ar": "نِظَامَ",
+          "fr": "système de",
+          "role": "maf3oul",
+          "racine": "نظم",
+          "note": "accusatif : second complément du verbe passif"
+        },
+        {
+          "ar": "الْجُذُورِ",
+          "fr": "les racines",
+          "role": "moudaf-ilayh",
+          "racine": "جذر",
+          "note": "génitif : complément du nom"
+        },
+        {
+          "ar": "وَالْأَوْزَانِ",
+          "fr": "et les schèmes",
+          "role": "moudaf-ilayh",
+          "racine": "وزن",
+          "note": "génitif coordonné ; pluriel brisé de وَزْن"
+        }
+      ],
+      "remarque": "يُسَمَّى est au passif et prend deux compléments : le sujet caché (le système) et نِظَامَ, accusatif, qui est le nom qu'on lui donne."
+    },
+    {
+      "ar": "فَالْجَذْرُ ثَلَاثَةُ حُرُوفٍ أَصْلِيَّةٍ تَحْمِلُ الْمَعْنَى الْعَامَّ لِلْكَلِمَةِ.",
+      "fr": "La racine est un groupe de trois lettres de base qui porte le sens général du mot.",
+      "mots": [
+        {
+          "ar": "فَالْجَذْرُ",
+          "fr": "la racine",
+          "role": "mubtada",
+          "racine": "جذر",
+          "note": "nominatif : sujet"
+        },
+        {
+          "ar": "ثَلَاثَةُ",
+          "fr": "trois",
+          "role": "khabar",
+          "racine": "ثلث",
+          "note": "nominatif : prédicat, premier terme d'annexion"
+        },
+        {
+          "ar": "حُرُوفٍ",
+          "fr": "lettres",
+          "role": "moudaf-ilayh",
+          "racine": "حرف",
+          "note": "pluriel brisé de حَرْف, génitif indéfini"
+        },
+        {
+          "ar": "أَصْلِيَّةٍ",
+          "fr": "de base",
+          "role": "na3t",
+          "racine": "أصل",
+          "note": "génitif, comme حُرُوفٍ ; adjectif de relation"
+        },
+        {
+          "ar": "تَحْمِلُ",
+          "fr": "qui porte",
+          "role": "na3t",
+          "racine": "حمل",
+          "note": "inaccompli féminin : le pluriel de choses s'accorde au féminin"
+        },
+        {
+          "ar": "الْمَعْنَى",
+          "fr": "le sens",
+          "role": "maf3oul",
+          "racine": "عني",
+          "note": "accusatif ; ى sans voyelle visible"
+        },
+        {
+          "ar": "الْعَامَّ",
+          "fr": "général",
+          "role": "na3t",
+          "racine": "عمم",
+          "note": "accusatif : la lettre doublée porte la chadda"
+        },
+        {
+          "ar": "لِلْكَلِمَةِ",
+          "fr": "du mot",
+          "role": "majrour",
+          "racine": "كلم",
+          "note": "لِ + الْ : لِلْـ ; génitif"
+        }
+      ],
+      "remarque": "ثَلَاثَةُ حُرُوفٍ : les nombres de trois à dix sont au genre opposé du nom (ثَلَاثَةُ avec حُرُوف, masculin) et suivis du génitif pluriel."
+    },
+    {
+      "ar": "وَالْوَزْنُ هُوَ الصُّورَةُ الَّتِي تُصَاغُ عَلَيْهَا الْكَلِمَةُ مِنَ الْجَذْرِ.",
+      "fr": "Le schème est la forme sur laquelle le mot est construit à partir de la racine.",
+      "mots": [
+        {
+          "ar": "وَالْوَزْنُ",
+          "fr": "le schème",
+          "role": "mubtada",
+          "racine": "وزن",
+          "note": "nominatif : sujet"
+        },
+        {
+          "ar": "هُوَ",
+          "fr": "il est",
+          "role": "damir",
+          "racine": "",
+          "note": "pronom de séparation entre sujet et prédicat"
+        },
+        {
+          "ar": "الصُّورَةُ",
+          "fr": "la forme",
+          "role": "khabar",
+          "racine": "صور",
+          "note": "nominatif : prédicat"
+        },
+        {
+          "ar": "الَّتِي",
+          "fr": "sur laquelle",
+          "role": "ism-mawsoul",
+          "racine": "",
+          "note": "relatif féminin singulier"
+        },
+        {
+          "ar": "تُصَاغُ",
+          "fr": "est construite",
+          "role": "verbe",
+          "racine": "صوغ",
+          "note": "inaccompli passif : damma initiale, fatha avant l’alif"
+        },
+        {
+          "ar": "عَلَيْهَا",
+          "fr": "sur elle",
+          "role": "harf",
+          "racine": "",
+          "note": "عَلَى + ـهَا : reprend الصُّورَة"
+        },
+        {
+          "ar": "الْكَلِمَةُ",
+          "fr": "le mot",
+          "role": "fa3il",
+          "racine": "كلم",
+          "note": "nominatif : sujet du passif"
+        },
+        {
+          "ar": "مِنَ",
+          "fr": "à partir de",
+          "role": "harf",
+          "racine": "",
+          "note": "مِنْ avec fatha devant ال"
+        },
+        {
+          "ar": "الْجَذْرِ",
+          "fr": "la racine",
+          "role": "majrour",
+          "racine": "جذر",
+          "note": "génitif"
+        }
+      ],
+      "remarque": "هُوَ est ici un pronom de séparation : il relie le sujet au prédicat et évite la confusion avec une épithète."
+    },
+    {
+      "ar": "فَمِنْ جَذْرِ «كَتَبَ» نَأْخُذُ الْكَاتِبَ وَالْمَكْتُوبَ وَالْكِتَابَ وَالْمَكْتَبَةَ.",
+      "fr": "De la racine « écrire » nous tirons l'écrivain, l'écrit, le livre et la bibliothèque.",
+      "mots": [
+        {
+          "ar": "فَمِنْ",
+          "fr": "ainsi de",
+          "role": "harf",
+          "racine": "",
+          "note": "فَ + préposition"
+        },
+        {
+          "ar": "جَذْرِ",
+          "fr": "la racine",
+          "role": "majrour",
+          "racine": "جذر",
+          "note": "génitif, premier terme d'annexion"
+        },
+        {
+          "ar": "كَتَبَ",
+          "fr": "« écrire »",
+          "role": "moudaf-ilayh",
+          "racine": "كتب",
+          "note": "mot cité : on le laisse tel quel"
+        },
+        {
+          "ar": "نَأْخُذُ",
+          "fr": "nous tirons",
+          "role": "verbe",
+          "racine": "أخذ",
+          "note": "inaccompli 1re personne du pluriel"
+        },
+        {
+          "ar": "الْكَاتِبَ",
+          "fr": "l'écrivain",
+          "role": "maf3oul",
+          "racine": "كتب",
+          "note": "accusatif : nom d'agent (فَاعِل)"
+        },
+        {
+          "ar": "وَالْمَكْتُوبَ",
+          "fr": "et l'écrit",
+          "role": "maf3oul",
+          "racine": "كتب",
+          "note": "accusatif : nom de patient (مَفْعُول)"
+        },
+        {
+          "ar": "وَالْكِتَابَ",
+          "fr": "et le livre",
+          "role": "maf3oul",
+          "racine": "كتب",
+          "note": "accusatif : nom de forme فِعَال"
+        },
+        {
+          "ar": "وَالْمَكْتَبَةَ",
+          "fr": "et la bibliothèque",
+          "role": "maf3oul",
+          "racine": "كتب",
+          "note": "accusatif : nom de lieu (مَفْعَلَة)"
+        }
+      ],
+      "remarque": "Le mot cité entre guillemets (كَتَبَ) reste inchangé ; les quatre noms tirés de lui sont à l'accusatif, compléments de نَأْخُذُ."
+    },
+    {
+      "ar": "وَهَكَذَا يُدْرِكُ الدَّارِسُ أَنَّ حِفْظَ الْجَذْرِ يَفْتَحُ لَهُ بَابًا إِلَى مِئَاتِ الْكَلِمَاتِ.",
+      "fr": "Ainsi l'étudiant comprend que retenir la racine lui ouvre une porte vers des centaines de mots.",
+      "mots": [
+        {
+          "ar": "وَهَكَذَا",
+          "fr": "et ainsi",
+          "role": "autre",
+          "racine": "",
+          "note": "adverbe de manière"
+        },
+        {
+          "ar": "يُدْرِكُ",
+          "fr": "comprend",
+          "role": "verbe",
+          "racine": "درك",
+          "note": "forme IV : atteindre, saisir"
+        },
+        {
+          "ar": "الدَّارِسُ",
+          "fr": "l'étudiant",
+          "role": "fa3il",
+          "racine": "درس",
+          "note": "nominatif : nom d'agent"
+        },
+        {
+          "ar": "أَنَّ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule de l'accusatif"
+        },
+        {
+          "ar": "حِفْظَ",
+          "fr": "retenir",
+          "role": "ism-inna",
+          "racine": "حفظ",
+          "note": "accusatif : nom d'action, premier terme d'annexion"
+        },
+        {
+          "ar": "الْجَذْرِ",
+          "fr": "la racine",
+          "role": "moudaf-ilayh",
+          "racine": "جذر",
+          "note": "génitif : complément du nom"
+        },
+        {
+          "ar": "يَفْتَحُ",
+          "fr": "ouvre",
+          "role": "khabar-inna",
+          "racine": "فتح",
+          "note": "inaccompli : prédicat verbal de أَنَّ"
+        },
+        {
+          "ar": "لَهُ",
+          "fr": "à lui",
+          "role": "harf",
+          "racine": "",
+          "note": "لِ + ـهُ : bénéficiaire"
+        },
+        {
+          "ar": "بَابًا",
+          "fr": "une porte",
+          "role": "maf3oul",
+          "racine": "بوب",
+          "note": "accusatif indéfini"
+        },
+        {
+          "ar": "إِلَى",
+          "fr": "vers",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "مِئَاتِ",
+          "fr": "des centaines de",
+          "role": "majrour",
+          "racine": "مئي",
+          "note": "pluriel de مِائَة, génitif, premier terme d'annexion"
+        },
+        {
+          "ar": "الْكَلِمَاتِ",
+          "fr": "mots",
+          "role": "moudaf-ilayh",
+          "racine": "كلم",
+          "note": "génitif : pluriel féminin sain"
+        }
+      ],
+      "remarque": "L'ordre des mots dans أَنَّ حِفْظَ الْجَذْرِ يَفْتَحُ… : sujet à l'accusatif, prédicat verbal, puis compléments ; لَهُ renvoie à الدَّارِسُ."
+    },
+    {
+      "ar": "لَيْسَتِ الْمُفْرَدَاتُ الْعَرَبِيَّةُ أَكْوَامًا مُبَعْثَرَةً بَلْ هِيَ شَجَرَةٌ وَاحِدَةٌ تَتَفَرَّعُ أَغْصَانُهَا.",
+      "fr": "Les mots arabes ne sont pas des tas épars, mais un seul arbre dont les branches se ramifient.",
+      "mots": [
+        {
+          "ar": "لَيْسَتِ",
+          "fr": "ne sont pas",
+          "role": "verbe",
+          "racine": "",
+          "note": "verbe de négation féminin ; kasra devant ال"
+        },
+        {
+          "ar": "الْمُفْرَدَاتُ",
+          "fr": "les mots",
+          "role": "ism-kana",
+          "racine": "فرد",
+          "note": "nominatif : pluriel féminin sain de مُفْرَدَة"
+        },
+        {
+          "ar": "الْعَرَبِيَّةُ",
+          "fr": "arabes",
+          "role": "na3t",
+          "racine": "عرب",
+          "note": "nominatif féminin"
+        },
+        {
+          "ar": "أَكْوَامًا",
+          "fr": "des tas",
+          "role": "khabar-kana",
+          "racine": "كوم",
+          "note": "accusatif : prédicat de لَيْسَ ; pluriel de كَوْم"
+        },
+        {
+          "ar": "مُبَعْثَرَةً",
+          "fr": "éparpillés",
+          "role": "na3t",
+          "racine": "بعثر",
+          "note": "nom de patient d'un verbe à quatre lettres"
+        },
+        {
+          "ar": "بَلْ",
+          "fr": "mais",
+          "role": "harf",
+          "racine": "",
+          "note": "rectification"
+        },
+        {
+          "ar": "هِيَ",
+          "fr": "elles sont",
+          "role": "damir",
+          "racine": "",
+          "note": "pronom sujet de la nouvelle phrase"
+        },
+        {
+          "ar": "شَجَرَةٌ",
+          "fr": "un arbre",
+          "role": "khabar",
+          "racine": "شجر",
+          "note": "nominatif : prédicat"
+        },
+        {
+          "ar": "وَاحِدَةٌ",
+          "fr": "un seul",
+          "role": "na3t",
+          "racine": "وحد",
+          "note": "nominatif féminin"
+        },
+        {
+          "ar": "تَتَفَرَّعُ",
+          "fr": "se ramifient",
+          "role": "verbe",
+          "racine": "فرع",
+          "note": "forme V : se diviser en branches"
+        },
+        {
+          "ar": "أَغْصَانُهَا",
+          "fr": "ses branches",
+          "role": "fa3il",
+          "racine": "غصن",
+          "note": "pluriel brisé de غُصْن + ـهَا : nominatif"
+        }
+      ],
+      "remarque": "لَيْسَتِ met son sujet au nominatif (الْمُفْرَدَاتُ) et son prédicat à l'accusatif (أَكْوَامًا) ; après بَلْ, la nouvelle phrase est nominale."
+    },
+    {
+      "ar": "وَكُلَّمَا اِزْدَادَتْ مَعْرِفَتُكَ بِالْجُذُورِ اِزْدَادَتْ مُتْعَتُكَ بِقِرَاءَةِ النُّصُوصِ.",
+      "fr": "Et plus ta connaissance des racines augmente, plus ton plaisir de lire les textes augmente.",
+      "mots": [
+        {
+          "ar": "وَكُلَّمَا",
+          "fr": "et chaque fois que",
+          "role": "harf",
+          "racine": "",
+          "note": "كُلَّ + مَا : adverbe de répétition"
+        },
+        {
+          "ar": "اِزْدَادَتْ",
+          "fr": "augmente",
+          "role": "verbe",
+          "racine": "زيد",
+          "note": "forme VIII (اِزْدَادَ) : augmenter"
+        },
+        {
+          "ar": "مَعْرِفَتُكَ",
+          "fr": "ta connaissance",
+          "role": "fa3il",
+          "racine": "عرف",
+          "note": "nominatif + ـكَ (ta)"
+        },
+        {
+          "ar": "بِالْجُذُورِ",
+          "fr": "des racines",
+          "role": "majrour",
+          "racine": "جذر",
+          "note": "génitif"
+        },
+        {
+          "ar": "اِزْدَادَتْ",
+          "fr": "augmente",
+          "role": "verbe",
+          "racine": "زيد",
+          "note": "même verbe, réponse"
+        },
+        {
+          "ar": "مُتْعَتُكَ",
+          "fr": "ton plaisir",
+          "role": "fa3il",
+          "racine": "متع",
+          "note": "nominatif + ـكَ"
+        },
+        {
+          "ar": "بِقِرَاءَةِ",
+          "fr": "de la lecture",
+          "role": "majrour",
+          "racine": "قرأ",
+          "note": "génitif : nom d'action de قَرَأَ, premier terme d'annexion"
+        },
+        {
+          "ar": "النُّصُوصِ",
+          "fr": "des textes",
+          "role": "moudaf-ilayh",
+          "racine": "نصص",
+          "note": "génitif : pluriel brisé de نَصّ"
+        }
+      ],
+      "remarque": "كُلَّمَا… ازْدَادَتْ… ازْدَادَتْ… : la structure « plus… plus… » répète le même verbe dans les deux propositions."
+    }
+  ],
+  "questions": [
+    {
+      "q": "عَلَى أَيِّ نِظَامٍ تَقُومُ اللُّغَةُ الْعَرَبِيَّةُ؟",
+      "o": [
+        "نِظَامِ الْجُذُورِ وَالْأَوْزَانِ",
+        "نِظَامِ الْحُرُوفِ فَقَطْ",
+        "نِظَامِ الْأَرْقَامِ"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "Elle repose sur un système appelé نِظَامَ الْجُذُورِ وَالْأَوْزَانِ."
+    },
+    {
+      "q": "كَمْ حَرْفًا فِي الْجَذْرِ غَالِبًا؟",
+      "o": [
+        "ثَلَاثَةُ حُرُوفٍ",
+        "حَرْفَانِ",
+        "عَشَرَةُ حُرُوفٍ"
+      ],
+      "i": "Regarde la deuxième phrase.",
+      "e": "La racine est ثَلَاثَةُ حُرُوفٍ qui portent le sens général."
+    },
+    {
+      "q": "مَا الْوَزْنُ؟",
+      "o": [
+        "صُورَةٌ تُصَاغُ عَلَيْهَا الْكَلِمَةُ",
+        "حَرْفٌ مِنَ الْجَذْرِ",
+        "اسْمٌ لِلْكِتَابِ"
+      ],
+      "i": "Lis la troisième phrase.",
+      "e": "Le schème est la forme sur laquelle le mot est construit à partir de la racine."
+    },
+    {
+      "q": "أَيُّ كَلِمَةٍ مِنْ جَذْرِ «كَتَبَ» ذُكِرَتْ فِي النَّصِّ؟",
+      "o": [
+        "الْمَكْتَبَةُ",
+        "الْمَدْرَسَةُ",
+        "الْمَسْجِدُ"
+      ],
+      "i": "Relis la quatrième phrase.",
+      "e": "Le texte cite الْكَاتِبَ وَالْمَكْتُوبَ وَالْكِتَابَ وَالْمَكْتَبَةَ."
+    },
+    {
+      "q": "بِمَاذَا شُبِّهَتِ الْمُفْرَدَاتُ الْعَرَبِيَّةُ؟",
+      "o": [
+        "بِشَجَرَةٍ وَاحِدَةٍ",
+        "بِأَكْوَامٍ مُبَعْثَرَةٍ",
+        "بِنَهْرٍ طَوِيلٍ"
+      ],
+      "i": "Cherche بَلْ dans la sixième phrase.",
+      "e": "Ce ne sont pas des tas épars, mais شَجَرَةٌ وَاحِدَةٌ, un seul arbre."
+    }
+  ],
+  "id": "tx-c1-la-langue-arabe-et-ses-racines",
+  "niveau": "C1",
+  "titre": "اللُّغَةُ الْعَرَبِيَّةُ وَجُذُورُهَا",
+  "titreFr": "La langue arabe et ses racines"
+}

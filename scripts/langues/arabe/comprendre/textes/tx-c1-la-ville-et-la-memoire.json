@@ -1,0 +1,522 @@
+{
+  "phrases": [
+    {
+      "ar": "لِكُلِّ مَدِينَةٍ ذَاكِرَةٌ تَحْفَظُ فِي حِجَارَتِهَا وَأَزِقَّتِهَا قِصَصَ سُكَّانِهَا.",
+      "fr": "Chaque ville a une mémoire qui garde, dans ses pierres et ses ruelles, les histoires de ses habitants.",
+      "mots": [
+        {
+          "ar": "لِكُلِّ",
+          "fr": "chaque",
+          "role": "khabar",
+          "racine": "كلل",
+          "note": "لِ + كُلّ : prédicat avancé, premier terme d'annexion"
+        },
+        {
+          "ar": "مَدِينَةٍ",
+          "fr": "ville",
+          "role": "moudaf-ilayh",
+          "racine": "مدن",
+          "note": "génitif indéfini : complément de كُلّ"
+        },
+        {
+          "ar": "ذَاكِرَةٌ",
+          "fr": "une mémoire",
+          "role": "mubtada",
+          "racine": "ذكر",
+          "note": "nominatif indéfini : sujet retardé ; nom d'agent féminin"
+        },
+        {
+          "ar": "تَحْفَظُ",
+          "fr": "qui garde",
+          "role": "na3t",
+          "racine": "حفظ",
+          "note": "inaccompli féminin : verbe qui qualifie ذَاكِرَةٌ"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "حِجَارَتِهَا",
+          "fr": "ses pierres",
+          "role": "majrour",
+          "racine": "حجر",
+          "note": "génitif ; pluriel de حَجَر + ـهَا (sa ville)"
+        },
+        {
+          "ar": "وَأَزِقَّتِهَا",
+          "fr": "et ses ruelles",
+          "role": "majrour",
+          "racine": "زقق",
+          "note": "pluriel brisé de زُقَاق, génitif coordonné"
+        },
+        {
+          "ar": "قِصَصَ",
+          "fr": "les histoires de",
+          "role": "maf3oul",
+          "racine": "قصص",
+          "note": "accusatif, premier terme d'annexion"
+        },
+        {
+          "ar": "سُكَّانِهَا",
+          "fr": "ses habitants",
+          "role": "moudaf-ilayh",
+          "racine": "سكن",
+          "note": "pluriel brisé de سَاكِن + ـهَا : génitif"
+        }
+      ],
+      "remarque": "لِكُلِّ مَدِينَةٍ ذَاكِرَةٌ : prédicat avancé (لِكُلِّ مَدِينَةٍ) puis sujet indéfini ; تَحْفَظُ qualifie ذَاكِرَةٌ."
+    },
+    {
+      "ar": "يَمْشِي الزَّائِرُ فِي أَسْوَاقِهَا الْقَدِيمَةِ فَيَشْعُرُ أَنَّ الْمَاضِيَ يُحَدِّثُهُ.",
+      "fr": "Le visiteur marche dans ses vieux marchés et sent que le passé lui parle.",
+      "mots": [
+        {
+          "ar": "يَمْشِي",
+          "fr": "marche",
+          "role": "verbe",
+          "racine": "مشي",
+          "note": "inaccompli défectif : le يَاء est long"
+        },
+        {
+          "ar": "الزَّائِرُ",
+          "fr": "le visiteur",
+          "role": "fa3il",
+          "racine": "زور",
+          "note": "nominatif : nom d'agent"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "أَسْوَاقِهَا",
+          "fr": "ses marchés",
+          "role": "majrour",
+          "racine": "سوق",
+          "note": "pluriel brisé de سُوق + ـهَا ; génitif"
+        },
+        {
+          "ar": "الْقَدِيمَةِ",
+          "fr": "vieux",
+          "role": "na3t",
+          "racine": "قدم",
+          "note": "génitif féminin : adjectif d'un pluriel de choses"
+        },
+        {
+          "ar": "فَيَشْعُرُ",
+          "fr": "et sent",
+          "role": "verbe",
+          "racine": "شعر",
+          "note": "فَ de succession + inaccompli"
+        },
+        {
+          "ar": "أَنَّ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule de l'accusatif"
+        },
+        {
+          "ar": "الْمَاضِيَ",
+          "fr": "le passé",
+          "role": "ism-inna",
+          "racine": "مضي",
+          "note": "accusatif défectif : fatha sur le يَاء"
+        },
+        {
+          "ar": "يُحَدِّثُهُ",
+          "fr": "lui parle",
+          "role": "khabar-inna",
+          "racine": "حدث",
+          "note": "forme II : raconter à ; ـهُ = lui"
+        }
+      ],
+      "remarque": "Après أَنَّ, le sujet est à l'accusatif (الْمَاضِيَ) ; le mot est défectif : fatha visible sur le يَاء final."
+    },
+    {
+      "ar": "فَكُلُّ بَابٍ مَنْقُوشٍ يَرْوِي حِكَايَةَ صَانِعٍ أَتْقَنَ عَمَلَهُ، وَكُلُّ مِحْرَابٍ يَشْهَدُ لِإِيمَانِ أُمَّةٍ.",
+      "fr": "Chaque porte sculptée raconte l'histoire d'un artisan qui a soigné son travail, et chaque mihrab témoigne de la foi d'une communauté.",
+      "mots": [
+        {
+          "ar": "فَكُلُّ",
+          "fr": "et chaque",
+          "role": "mubtada",
+          "racine": "كلل",
+          "note": "nominatif : sujet, premier terme d'annexion"
+        },
+        {
+          "ar": "بَابٍ",
+          "fr": "porte",
+          "role": "moudaf-ilayh",
+          "racine": "بوب",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "مَنْقُوشٍ",
+          "fr": "sculptée",
+          "role": "na3t",
+          "racine": "نقش",
+          "note": "nom de patient (مَفْعُول) au génitif"
+        },
+        {
+          "ar": "يَرْوِي",
+          "fr": "raconte",
+          "role": "khabar",
+          "racine": "روي",
+          "note": "inaccompli défectif : prédicat verbal"
+        },
+        {
+          "ar": "حِكَايَةَ",
+          "fr": "l'histoire de",
+          "role": "maf3oul",
+          "racine": "حكي",
+          "note": "accusatif, premier terme d'annexion"
+        },
+        {
+          "ar": "صَانِعٍ",
+          "fr": "un artisan",
+          "role": "moudaf-ilayh",
+          "racine": "صنع",
+          "note": "nom d'agent au génitif indéfini"
+        },
+        {
+          "ar": "أَتْقَنَ",
+          "fr": "qui a perfectionné",
+          "role": "na3t",
+          "racine": "تقن",
+          "note": "forme IV : verbe qui qualifie صَانِع"
+        },
+        {
+          "ar": "عَمَلَهُ",
+          "fr": "son travail",
+          "role": "maf3oul",
+          "racine": "عمل",
+          "note": "accusatif + ـهُ"
+        },
+        {
+          "ar": "وَكُلُّ",
+          "fr": "et chaque",
+          "role": "mubtada",
+          "racine": "كلل",
+          "note": "nominatif : sujet"
+        },
+        {
+          "ar": "مِحْرَابٍ",
+          "fr": "mihrab",
+          "role": "moudaf-ilayh",
+          "racine": "حرب",
+          "note": "génitif indéfini"
+        },
+        {
+          "ar": "يَشْهَدُ",
+          "fr": "témoigne",
+          "role": "khabar",
+          "racine": "شهد",
+          "note": "inaccompli : prédicat"
+        },
+        {
+          "ar": "لِإِيمَانِ",
+          "fr": "de la foi de",
+          "role": "majrour",
+          "racine": "أمن",
+          "note": "génitif ; نِ de إِيمَان, nom d'action de la forme IV"
+        },
+        {
+          "ar": "أُمَّةٍ",
+          "fr": "une communauté",
+          "role": "moudaf-ilayh",
+          "racine": "أمم",
+          "note": "génitif indéfini"
+        }
+      ],
+      "remarque": "Deux phrases nominales coordonnées (وَكُلُّ…) ; les verbes يَرْوِي et يَشْهَدُ sont leurs prédicats."
+    },
+    {
+      "ar": "وَحِينَ تُهْدَمُ الْأَبْنِيَةُ الْعَتِيقَةُ تَضِيعُ مَعَهَا صَفَحَاتٌ مِنْ ذَاكِرَةِ النَّاسِ.",
+      "fr": "Quand les anciens bâtiments sont détruits, des pages de la mémoire des gens se perdent avec eux.",
+      "mots": [
+        {
+          "ar": "وَحِينَ",
+          "fr": "et quand",
+          "role": "zarf",
+          "racine": "حين",
+          "note": "accusatif : adverbe de temps"
+        },
+        {
+          "ar": "تُهْدَمُ",
+          "fr": "sont détruits",
+          "role": "verbe",
+          "racine": "هدم",
+          "note": "passif : damma puis fatha"
+        },
+        {
+          "ar": "الْأَبْنِيَةُ",
+          "fr": "les bâtiments",
+          "role": "fa3il",
+          "racine": "بني",
+          "note": "pluriel brisé de بِنَاء, nominatif : sujet du passif"
+        },
+        {
+          "ar": "الْعَتِيقَةُ",
+          "fr": "anciens",
+          "role": "na3t",
+          "racine": "عتق",
+          "note": "nominatif féminin : adjectif d'un pluriel de choses"
+        },
+        {
+          "ar": "تَضِيعُ",
+          "fr": "se perdent",
+          "role": "verbe",
+          "racine": "ضيع",
+          "note": "inaccompli"
+        },
+        {
+          "ar": "مَعَهَا",
+          "fr": "avec elles",
+          "role": "zarf",
+          "racine": "",
+          "note": "accusatif : مَعَ + ـهَا"
+        },
+        {
+          "ar": "صَفَحَاتٌ",
+          "fr": "des pages",
+          "role": "fa3il",
+          "racine": "صفح",
+          "note": "pluriel féminin sain, nominatif indéfini"
+        },
+        {
+          "ar": "مِنْ",
+          "fr": "de",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "ذَاكِرَةِ",
+          "fr": "la mémoire de",
+          "role": "majrour",
+          "racine": "ذكر",
+          "note": "génitif, premier terme d'annexion"
+        },
+        {
+          "ar": "النَّاسِ",
+          "fr": "les gens",
+          "role": "moudaf-ilayh",
+          "racine": "نوس",
+          "note": "génitif : complément du nom"
+        }
+      ],
+      "remarque": "تُهْدَمُ est au passif : الْأَبْنِيَةُ est un sujet du passif (نَائِب فَاعِل), au nominatif."
+    },
+    {
+      "ar": "وَمِنْ ثَمَّ يَحْرِصُ الْمُخْلِصُونَ لِبِلَادِهِمْ عَلَى صَوْنِ تُرَاثِهَا وَتَرْمِيمِ آثَارِهَا.",
+      "fr": "Aussi ceux qui sont fidèles à leur pays veillent à protéger son patrimoine et à restaurer ses vestiges.",
+      "mots": [
+        {
+          "ar": "وَمِنْ",
+          "fr": "et de",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "ثَمَّ",
+          "fr": "là, de là",
+          "role": "majrour",
+          "racine": "",
+          "note": "adverbe : مِنْ ثَمَّ = « de là, par conséquent »"
+        },
+        {
+          "ar": "يَحْرِصُ",
+          "fr": "veillent",
+          "role": "verbe",
+          "racine": "حرص",
+          "note": "inaccompli"
+        },
+        {
+          "ar": "الْمُخْلِصُونَ",
+          "fr": "les fidèles",
+          "role": "fa3il",
+          "racine": "خلص",
+          "note": "nom d'agent de la forme IV, pluriel en ـُونَ : nominatif"
+        },
+        {
+          "ar": "لِبِلَادِهِمْ",
+          "fr": "à leur pays",
+          "role": "majrour",
+          "racine": "بلد",
+          "note": "génitif ; بِلَاد : pays, ـهِمْ : leur"
+        },
+        {
+          "ar": "عَلَى",
+          "fr": "à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition : حَرَصَ عَلَى = veiller à"
+        },
+        {
+          "ar": "صَوْنِ",
+          "fr": "la protection de",
+          "role": "majrour",
+          "racine": "صون",
+          "note": "nom d'action, génitif"
+        },
+        {
+          "ar": "تُرَاثِهَا",
+          "fr": "son patrimoine",
+          "role": "moudaf-ilayh",
+          "racine": "ورث",
+          "note": "génitif + ـهَا"
+        },
+        {
+          "ar": "وَتَرْمِيمِ",
+          "fr": "et la restauration de",
+          "role": "majrour",
+          "racine": "رمم",
+          "note": "nom d'action de la forme II, génitif coordonné"
+        },
+        {
+          "ar": "آثَارِهَا",
+          "fr": "ses vestiges",
+          "role": "moudaf-ilayh",
+          "racine": "أثر",
+          "note": "pluriel brisé de أَثَر + ـهَا : génitif"
+        }
+      ],
+      "remarque": "عَلَى صَوْنِ تُرَاثِهَا وَتَرْمِيمِ آثَارِهَا : deux noms d'action coordonnés au génitif après la préposition عَلَى."
+    },
+    {
+      "ar": "فَالْمَدِينَةُ الَّتِي تَنْسَى مَاضِيَهَا تَفْقِدُ هُوِيَّتَهَا وَتُصْبِحُ بِلَا جُذُورٍ.",
+      "fr": "La ville qui oublie son passé perd son identité et se retrouve sans racines.",
+      "mots": [
+        {
+          "ar": "فَالْمَدِينَةُ",
+          "fr": "la ville",
+          "role": "mubtada",
+          "racine": "مدن",
+          "note": "nominatif : sujet"
+        },
+        {
+          "ar": "الَّتِي",
+          "fr": "qui",
+          "role": "ism-mawsoul",
+          "racine": "",
+          "note": "relatif féminin, invariable"
+        },
+        {
+          "ar": "تَنْسَى",
+          "fr": "oublie",
+          "role": "verbe",
+          "racine": "نسي",
+          "note": "inaccompli : ى sans voyelle visible"
+        },
+        {
+          "ar": "مَاضِيَهَا",
+          "fr": "son passé",
+          "role": "maf3oul",
+          "racine": "مضي",
+          "note": "accusatif défectif (fatha sur ي) + ـهَا"
+        },
+        {
+          "ar": "تَفْقِدُ",
+          "fr": "perd",
+          "role": "khabar",
+          "racine": "فقد",
+          "note": "inaccompli : prédicat verbal"
+        },
+        {
+          "ar": "هُوِيَّتَهَا",
+          "fr": "son identité",
+          "role": "maf3oul",
+          "racine": "هوي",
+          "note": "accusatif + ـهَا"
+        },
+        {
+          "ar": "وَتُصْبِحُ",
+          "fr": "et devient",
+          "role": "verbe",
+          "racine": "صبح",
+          "note": "inaccompli"
+        },
+        {
+          "ar": "بِلَا",
+          "fr": "sans",
+          "role": "harf",
+          "racine": "",
+          "note": "بِ + لَا : « sans »"
+        },
+        {
+          "ar": "جُذُورٍ",
+          "fr": "racines",
+          "role": "majrour",
+          "racine": "جذر",
+          "note": "pluriel brisé de جَذْر, génitif indéfini"
+        }
+      ],
+      "remarque": "الَّتِي relatif féminin singulier : il renvoie à الْمَدِينَةُ ; la proposition qui le suit lui sert d'adjectif."
+    }
+  ],
+  "questions": [
+    {
+      "q": "أَيْنَ تَحْفَظُ الْمَدِينَةُ قِصَصَ سُكَّانِهَا؟",
+      "o": [
+        "فِي حِجَارَتِهَا وَأَزِقَّتِهَا",
+        "فِي كُتُبِهَا فَقَطْ",
+        "فِي أَنْهَارِهَا"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "La mémoire garde les histoires dans ses pierres et ses ruelles (حِجَارَتِهَا وَأَزِقَّتِهَا)."
+    },
+    {
+      "q": "مَاذَا يَشْعُرُ الزَّائِرُ فِي الْأَسْوَاقِ الْقَدِيمَةِ؟",
+      "o": [
+        "أَنَّ الْمَاضِيَ يُحَدِّثُهُ",
+        "أَنَّهُ تَائِهٌ",
+        "أَنَّ الْمَكَانَ جَدِيدٌ"
+      ],
+      "i": "Regarde la deuxième phrase.",
+      "e": "Il sent que le passé lui parle (أَنَّ الْمَاضِيَ يُحَدِّثُهُ)."
+    },
+    {
+      "q": "مَاذَا يَرْوِي الْبَابُ الْمَنْقُوشُ؟",
+      "o": [
+        "حِكَايَةَ صَانِعٍ",
+        "أَخْبَارَ الْمُلُوكِ",
+        "أَسْعَارَ السُّوقِ"
+      ],
+      "i": "Lis le début de la troisième phrase.",
+      "e": "Chaque porte sculptée raconte l'histoire d'un artisan (حِكَايَةَ صَانِعٍ)."
+    },
+    {
+      "q": "مَاذَا يَضِيعُ حِينَ تُهْدَمُ الْأَبْنِيَةُ الْعَتِيقَةُ؟",
+      "o": [
+        "صَفَحَاتٌ مِنْ ذَاكِرَةِ النَّاسِ",
+        "أَسْمَاءُ الشَّوَارِعِ فَقَطْ",
+        "أَثْمَانُ الْبُيُوتِ"
+      ],
+      "i": "Regarde la quatrième phrase.",
+      "e": "Des pages de la mémoire des gens se perdent avec les vieux bâtiments."
+    },
+    {
+      "q": "مَاذَا تَفْقِدُ الْمَدِينَةُ الَّتِي تَنْسَى مَاضِيَهَا؟",
+      "o": [
+        "هُوِيَّتَهَا",
+        "سُكَّانَهَا",
+        "أَسْوَاقَهَا"
+      ],
+      "i": "Lis la dernière phrase.",
+      "e": "Elle perd son identité (هُوِيَّتَهَا) et se retrouve sans racines."
+    }
+  ],
+  "id": "tx-c1-la-ville-et-la-memoire",
+  "niveau": "C1",
+  "titre": "الْمَدِينَةُ وَالذَّاكِرَةُ",
+  "titreFr": "La ville et la mémoire"
+}

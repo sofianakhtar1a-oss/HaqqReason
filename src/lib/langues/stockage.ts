@@ -167,7 +167,7 @@ export async function exporterTout(): Promise<Sauvegarde> {
 /** Fusionne une sauvegarde : ce qui existe déjà est remplacé par la version du fichier. */
 export async function importerTout(s: unknown): Promise<{ mots: number; cartes: number }> {
   const x = s as Partial<Sauvegarde>;
-  if (x?.format !== "haqqreason-truchement") throw new Error("Ce fichier n'est pas une sauvegarde du Truchement.");
+  if (x?.format !== "haqqreason-truchement") throw new Error("Ce fichier n'est pas une sauvegarde du Polyglotte (ou du Truchement).");
   const tableau = <T>(v: unknown) => (Array.isArray(v) ? (v as T[]) : []);
   const cartes = tableau<Carte>(x.cartes).filter((c) => c && typeof c.id === "string" && typeof c.echeance === "number");
   const mots = tableau<MotPerso>(x.dictionnaire).filter((m) => m && typeof m.id === "string" && typeof m.en === "string");

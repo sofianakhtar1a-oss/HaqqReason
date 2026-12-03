@@ -1,0 +1,132 @@
+{
+  "id": "ar-la-ville-des-ponts",
+  "titre": "مَدِينَةُ الْجُسُورِ",
+  "titreFr": "La ville des ponts",
+  "auteur": "HaqqReason",
+  "niveau": "C1",
+  "genre": "Roman",
+  "longue": true,
+  "resume": "Yacine, ingénieur de trente ans, revient à Constantine pour restaurer un vieux pont suspendu au-dessus des gorges du Rhummel. Face à lui, Ammi Saïd, un vieux maçon qui connaît chaque pierre et se méfie des plans sur ordinateur. Une fissure inconnue, des archives oubliées et un orage les obligeront à s'écouter.",
+  "questions": [
+    {
+      "q": "مَا الْمُهِمَّةُ الَّتِي عَادَ مِنْ أَجْلِهَا يَاسِينٌ إِلَى قُسَنْطِينَةَ؟",
+      "o": [
+        "تَرْمِيمُ الْجِسْرِ الْمُعَلَّقِ الْقَدِيمِ",
+        "بِنَاءُ مَسْجِدٍ جَدِيدٍ",
+        "تَدْرِيسُ الْهَنْدَسَةِ فِي الْجَامِعَةِ"
+      ],
+      "i": "Relis la première page.",
+      "e": "Yacine, ingénieur, revient pour diriger la restauration du vieux pont suspendu."
+    },
+    {
+      "q": "بِمَاذَا حَذَّرَتْ خَدِيجَةُ ابْنَهَا؟",
+      "o": [
+        "بِأَنَّ الْجِسْرَ لَا يُحِبُّ الْغُرَبَاءَ",
+        "بِأَنَّ الْعَمَلَ سَيَكُونُ قَصِيرًا",
+        "بِأَنَّ الْمَطَرَ سَيَأْتِي قَرِيبًا"
+      ],
+      "i": "Relis la deuxième page, à la fin du repas.",
+      "e": "Khadija lui dit de prendre garde : le pont n'aime pas les étrangers, ce que Yacine refuse d'être."
+    },
+    {
+      "q": "مَاذَا قَالَ عَمِّي سَعِيدٌ لِيَاسِينٍ عَنِ الدَّعَامَةِ الْغَرْبِيَّةِ؟",
+      "o": [
+        "أَلَّا يَحْفِرَ عِنْدَهَا قَبْلَ أَنْ يُصْغِيَ إِلَى الْحَجَرِ",
+        "أَنْ يَهْدِمَهَا فَوْرًا",
+        "أَنْ يَطْلِيَهَا بِلَوْنٍ جَدِيدٍ"
+      ],
+      "i": "Relis la quatrième page.",
+      "e": "Saïd conseille de ne pas creuser près du pilier ouest avant d'avoir écouté la pierre : dessous, il y a quelque chose que les machines ne voient pas."
+    },
+    {
+      "q": "مَاذَا اكْتَشَفَ رَشِيدٌ عِنْدَ قَاعِدَةِ الدَّعَامَةِ؟",
+      "o": [
+        "شَقًّا رَفِيعًا لَمْ يَكُنْ فِي أَيِّ مُخَطَّطٍ",
+        "كَنْزًا قَدِيمًا",
+        "دَفْتَرًا مَنْسِيًّا"
+      ],
+      "i": "Relis la cinquième page.",
+      "e": "En nettoyant la base du pilier, Rachid découvre une fissure fine qui ne figurait sur aucun plan."
+    },
+    {
+      "q": "مَنْ هِيَ مَرْيَمُ؟",
+      "o": [
+        "طَالِبَةٌ فِي قِسْمِ التَّارِيخِ تَبْحَثُ فِي الْأَرْشِيفِ",
+        "مُهَنْدِسَةٌ تَعْمَلُ فِي الْوَرْشَةِ",
+        "صُحُفِيَّةٌ جَاءَتْ مِنَ الْعَاصِمَةِ"
+      ],
+      "i": "Relis la septième page.",
+      "e": "Meriem est étudiante au département d'histoire et elle a passé trois mois dans les archives de la mairie."
+    },
+    {
+      "q": "مَاذَا كَتَبَ الْمُعَلِّمُ مَسْعُودٌ فِي دَفْتَرِهِ؟",
+      "o": [
+        "أَنَّهُ حَفَرَ قَنَاةً تُصَرِّفُ الْعَيْنَ إِلَى الْوَادِي",
+        "أَنَّهُ بَنَى الْجِسْرَ وَحْدَهُ فِي سَنَةٍ",
+        "أَنَّهُ يَخَافُ مِنَ الْعَاصِفَةِ"
+      ],
+      "i": "Relis la huitième page.",
+      "e": "Maître Messaoud explique avoir creusé sous le pilier un canal qui évacue la source ; si le canal se bouche, la pierre pleurera."
+    },
+    {
+      "q": "مَا الشَّرْطُ الَّذِي وَضَعَهُ سَعِيدٌ لِيُرِيَ يَاسِينًا الْقَنَاةَ؟",
+      "o": [
+        "أَنْ يَنْزِلَ مَعَهُ عِنْدَ الْفَجْرِ دُونَ حَاسُوبٍ وَلَا آلَةٍ",
+        "أَنْ يَدْفَعَ لَهُ مَالًا كَثِيرًا",
+        "أَنْ يَعْتَذِرَ أَمَامَ الْعُمَّالِ جَمِيعًا"
+      ],
+      "i": "Relis la neuvième page.",
+      "e": "Saïd exige que Yacine descende avec lui à l'aube, sans ordinateur ni machine, pour écouter la pierre."
+    },
+    {
+      "q": "كَيْفَ يُمَيِّزُ سَعِيدٌ الْحَجَرَ السَّلِيمَ مِنَ الْحَجَرِ الْمُتْعَبِ؟",
+      "o": [
+        "بِالطَّرْقِ عَلَيْهِ وَالْإِصْغَاءِ إِلَى صَوْتِهِ",
+        "بِقِيَاسِ وَزْنِهِ",
+        "بِلَوْنِهِ فَقَطْ"
+      ],
+      "i": "Relis la dixième page.",
+      "e": "Il frappe la pierre avec une clé : un son plein et clair signale une pierre saine, un son étouffé une pierre fatiguée."
+    },
+    {
+      "q": "مَاذَا فَعَلَ الثَّلَاثَةُ لِيَفْتَحُوا بَابَ التَّصْرِيفِ الْعَالِقَ؟",
+      "o": [
+        "دَفَعُوهُ ثُمَّ رَفَعُوهُ",
+        "كَسَرُوهُ بِالْفُؤُوسِ",
+        "شَدُّوهُ بِالرَّافِعَةِ"
+      ],
+      "i": "Relis la quatorzième page.",
+      "e": "Tirer ne servait à rien ; Saïd leur dit de pousser puis de soulever, comme son grand-père, et la vanne s'ouvrit."
+    },
+    {
+      "q": "مَاذَا أَظْهَرَتْ أَجْهِزَةُ الْقِيَاسِ بَعْدَ الْعَاصِفَةِ؟",
+      "o": [
+        "أَنَّ الشَّقَّ تَوَقَّفَ عَنِ الِاتِّسَاعِ",
+        "أَنَّ الشَّقَّ صَارَ أَكْبَرَ",
+        "أَنَّ الْجِسْرَ مَالَ إِلَى الْأَمَامِ"
+      ],
+      "i": "Relis la quinzième page.",
+      "e": "Grâce au canal rouvert, la fissure a cessé de s'élargir."
+    },
+    {
+      "q": "مَنْ قَصَّ الشَّرِيطَ فِي حَفْلِ الِافْتِتَاحِ؟",
+      "o": [
+        "رَشِيدٌ وَيَاسِينٌ وَسَعِيدٌ مَعًا",
+        "الْوَالِي وَحْدَهُ",
+        "خَدِيجَةُ وَمَرْيَمُ"
+      ],
+      "i": "Relis la dix-septième page.",
+      "e": "Saïd refuse les ciseaux et demande qu'on les mette dans la main du plus jeune ; Rachid, Yacine et Saïd les tiennent ensemble."
+    },
+    {
+      "q": "مَاذَا يَنْتَظِرُ سَعِيدٌ يَوْمَ الِاثْنَيْنِ؟",
+      "o": [
+        "وُصُولَ ابْنِهِ كَرِيمٍ",
+        "زِيَارَةَ الْوَالِي",
+        "افْتِتَاحَ مَقْهًى جَدِيدٍ"
+      ],
+      "i": "Relis la dernière page.",
+      "e": "Karim, le fils de Saïd, arrive lundi pour traverser le pont à pied, d'une rive à l'autre."
+    }
+  ]
+}

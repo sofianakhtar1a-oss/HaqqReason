@@ -31,7 +31,7 @@ export const LOISIRS = themeAr(
 مَلْعَبٌ | terrain, stade | n | A2 | malʿab | مَلَاعِبُ | الْمَلْعَبُ مَلِيءٌ بِالنَّاسِ. | Le stade est plein de monde.
 عُطْلَةٌ | vacances, jour de congé | n | A2 | ʿuṭla | عُطَلٌ | عُطْلَةُ الصَّيْفِ طَوِيلَةٌ. | Les vacances d'été sont longues.
 فَرِحَ | se réjouir | v | A2 | fariḥa | يَفْرَحُ · فَرَحٌ | فَرِحَ الْأَوْلَادُ بِالْفَوْزِ. | Les garçons se sont réjouis de la victoire.
-طَبَخَ | cuisiner | v | A2 | ṭabakha | يَطْبُخُ · طَبْخٌ | طَبَخَتْ أُمِّي الْغَدَاءَ. | Ma mère a préparé le déjeuner.
+طَبَخَ | cuisiner | v | A2 | ṭabakha | يَطْبُخُ · طَبْخٌ | طَبَخَتْ أُمِّي الْغَدَاءَ. | Ma mère a cuisiné le déjeuner.
 زَرَعَ | planter, cultiver | v | A2 | zaraʿa | يَزْرَعُ · زَرْعٌ | زَرَعْنَا وَرْدَةً فِي الْحَدِيقَةِ. | Nous avons planté une rose dans le jardin.
 بَطِيءٌ | lent | adj | A2 | baṭīʾ | بَطِيئَةٌ · بِطَاءٌ | هٰذَا اللَّاعِبُ بَطِيءٌ. | Ce joueur est lent.
 مُسَابَقَةٌ | compétition, concours | n | B1 | musābaqa | مُسَابَقَاتٌ | شَارَكْتُ فِي مُسَابَقَةٍ فِي الرَّسْمِ. | J'ai participé à un concours de dessin.
@@ -52,7 +52,7 @@ export const LOISIRS = themeAr(
 جَائِزَةٌ | prix, récompense | n | B1 | jāʾiza | جَوَائِزُ | حَصَلَ أَخِي عَلَى جَائِزَةٍ كَبِيرَةٍ. | Mon frère a obtenu un grand prix.
 فَرَاغٌ | temps libre, vide | n | B1 | farāgh | - | أَقْرَأُ فِي وَقْتِ الْفَرَاغِ. | Je lis pendant mon temps libre.
 بُطُولَةٌ | championnat, exploit | n | B2 | buṭūla | بُطُولَاتٌ | تَبْدَأُ الْبُطُولَةُ فِي الصَّيْفِ. | Le championnat commence en été.
-تَعَادُلٌ | égalité, match nul | n | B2 | taʿādul | - | اِنْتَهَى اللَّعِبُ بِالتَّعَادُلِ. | Le jeu s'est terminé sur un match nul.
+تَعَادُلٌ | égalité, match nul | n | B2 | taʿādul | - | اِنْتَهَتِ الْمُبَارَاةُ بِالتَّعَادُلِ. | Le match s'est terminé sur une égalité.
 مُغَامَرَةٌ | aventure | n | B2 | mughāmara | مُغَامَرَاتٌ | كَانَتِ الرِّحْلَةُ مُغَامَرَةً جَمِيلَةً. | Le voyage a été une belle aventure.
 `,
 );

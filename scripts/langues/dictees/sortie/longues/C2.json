@@ -1,0 +1,675 @@
+{
+  "niveau": "C2",
+  "dictees": [
+    {
+      "n": 1,
+      "titre": "Le jardin abandonné",
+      "piege": "« tenacious » : la finale se prononce « -cious » (« chess »), et non « -tious ».",
+      "phrases": [
+        {
+          "en": "Behind the crumbling wall, the garden had been left to itself for so long that it had forgotten its design.",
+          "fr": "Derrière le mur qui s'effritait, le jardin était resté livré à lui-même si longtemps qu'il avait oublié son dessin."
+        },
+        {
+          "en": "Brambles had swallowed the flower beds, and the gravel paths survived only as pale ribbons in the grass.",
+          "fr": "Les ronces avaient englouti les plates-bandes, et les allées de gravier ne subsistaient que comme de pâles rubans dans l'herbe."
+        },
+        {
+          "en": "An ancient pear tree, bent almost double beneath its own weight, still bore fruit every autumn out of sheer habit.",
+          "fr": "Un très vieux poirier, courbé presque en deux sous son propre poids, donnait encore des fruits chaque automne par pure habitude."
+        },
+        {
+          "en": "Nobody came to gather it, so the pears fell, split and rotted, and drew clouds of drowsy wasps.",
+          "fr": "Personne ne venait les cueillir, si bien que les poires tombaient, éclataient et pourrissaient, attirant des nuées de guêpes engourdies."
+        },
+        {
+          "en": "In the far corner, a stone bench had sunk so deeply into the moss that it seemed to have grown there.",
+          "fr": "Dans le coin le plus reculé, un banc de pierre s'était si profondément enfoncé dans la mousse qu'il semblait y avoir poussé."
+        },
+        {
+          "en": "I sat on it one afternoon and was struck by how loud the silence was, thick with insects and leaves.",
+          "fr": "Je m'y suis assis un après-midi et j'ai été frappé par le bruit du silence, épais d'insectes et de feuilles."
+        },
+        {
+          "en": "It occurred to me that wildness is not the absence of order but an order that no one has imposed.",
+          "fr": "Il m'est venu à l'esprit que la nature sauvage n'est pas l'absence d'ordre, mais un ordre que personne n'a imposé."
+        },
+        {
+          "en": "Every plant had fought for its share of light, and the victors were the most tenacious, not the most beautiful.",
+          "fr": "Chaque plante s'était battue pour sa part de lumière, et les vainqueurs étaient les plus tenaces, non les plus beaux."
+        },
+        {
+          "en": "A previous owner, remembered by the villagers only as a recluse, had apparently planted roses along the southern wall.",
+          "fr": "Un ancien propriétaire, dont les villageois ne gardaient que le souvenir d'un reclus, avait apparemment planté des rosiers le long du mur sud."
+        },
+        {
+          "en": "They had long since reverted to the wild, yet each June they still produced a few defiant blossoms.",
+          "fr": "Ils étaient retournés depuis longtemps à l'état sauvage, et pourtant chaque mois de juin ils produisaient encore quelques fleurs frondeuses."
+        },
+        {
+          "en": "I found it strangely moving that something so neglected should go on giving without hope of notice.",
+          "fr": "J'ai trouvé étrangement émouvant que quelque chose de si négligé continue de donner sans espoir d'être remarqué."
+        },
+        {
+          "en": "As the sun sank behind the poplars, the whole place was bathed in a honeyed light that softened every ruin.",
+          "fr": "Tandis que le soleil sombrait derrière les peupliers, tout l'endroit baignait dans une lumière mielleuse qui adoucissait chaque ruine."
+        },
+        {
+          "en": "Swifts screamed overhead, and the air smelled of warm earth, crushed mint and the faint sweetness of overripe fruit.",
+          "fr": "Des martinets criaient au-dessus de moi, et l'air sentait la terre chaude, la menthe écrasée et la douceur ténue des fruits trop mûrs."
+        },
+        {
+          "en": "I left reluctantly, closing the rusty gate behind me with the tenderness one reserves for a sleeping child.",
+          "fr": "Je suis parti à regret, refermant la grille rouillée derrière moi avec la tendresse que l'on réserve à un enfant endormi."
+        },
+        {
+          "en": "Perhaps, I thought, the true purpose of a garden is not to be tamed but to be remembered.",
+          "fr": "Peut-être, me suis-je dit, le véritable but d'un jardin n'est-il pas d'être dompté, mais d'être gardé en mémoire."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "titre": "Le gardien du phare",
+      "piege": "« lighthouse » : le groupe « gh » de « light » est muet, comme dans « night ».",
+      "phrases": [
+        {
+          "en": "For nearly a century, the lighthouse has stood on its black rock, indifferent to the fury of the sea.",
+          "fr": "Depuis près d'un siècle, le phare se dresse sur son rocher noir, indifférent à la fureur de la mer."
+        },
+        {
+          "en": "Its keeper, who was relieved of his duties when the lamp became automatic, still lives in the cottage below.",
+          "fr": "Son gardien, relevé de ses fonctions lorsque la lampe est devenue automatique, vit encore dans la maisonnette en contrebas."
+        },
+        {
+          "en": "He climbs the spiral staircase every evening, not out of necessity but out of a loyalty that he cannot explain.",
+          "fr": "Il gravit l'escalier en colimaçon chaque soir, non par nécessité mais par une fidélité qu'il ne saurait expliquer."
+        },
+        {
+          "en": "Two hundred and forty steps wind upward into the dim, and he counts them still, as in his youth.",
+          "fr": "Deux cent quarante marches montent en spirale dans la pénombre, et il les compte encore, comme dans sa jeunesse."
+        },
+        {
+          "en": "At the summit, the great lens glimmers like a frozen sun, waiting for the darkness to give it purpose.",
+          "fr": "Au sommet, la grande lentille luit comme un soleil gelé, attendant que l'obscurité lui donne un sens."
+        },
+        {
+          "en": "He recalls nights when the gales shook the tower so violently that the teacups danced across the table.",
+          "fr": "Il se souvient des nuits où les tempêtes secouaient la tour si violemment que les tasses de thé dansaient sur la table."
+        },
+        {
+          "en": "On such nights, he says, one learns that the sea has no malice, only an immense and impartial indifference.",
+          "fr": "Par de telles nuits, dit-il, on apprend que la mer n'a aucune malice, seulement une immense et impartiale indifférence."
+        },
+        {
+          "en": "Ships passed in the dark, and he never met the sailors whose lives depended upon his vigilance.",
+          "fr": "Des navires passaient dans le noir, et il ne rencontrait jamais les marins dont la vie dépendait de sa vigilance."
+        },
+        {
+          "en": "That strange intimacy with the unknown struck him, in retrospect, as the finest part of the work.",
+          "fr": "Cette étrange intimité avec l'inconnu lui apparaît, avec le recul, comme la plus belle part du métier."
+        },
+        {
+          "en": "Now the beam sweeps the waves without human supervision, as regular as a pulse and a good deal more reliable.",
+          "fr": "Aujourd'hui, le faisceau balaie les vagues sans surveillance humaine, régulier comme un pouls et bien plus fiable."
+        },
+        {
+          "en": "Nobody can doubt the efficiency of the machines, yet something has gone out of the coastline with the old keepers.",
+          "fr": "Nul ne peut douter de l'efficacité des machines, et pourtant quelque chose a quitté la côte avec les anciens gardiens."
+        },
+        {
+          "en": "Tourists photograph the tower, buy postcards at the kiosk and rarely wonder who once tended the flame.",
+          "fr": "Les touristes photographient la tour, achètent des cartes postales au kiosque et se demandent rarement qui entretenait jadis la flamme."
+        },
+        {
+          "en": "The old man does not resent them, for he is not given to complaint.",
+          "fr": "Le vieil homme ne leur en veut pas, car il n'est pas homme à se plaindre."
+        },
+        {
+          "en": "He merely lingers a little longer at the window, watching the first stars appear above the restless water.",
+          "fr": "Il s'attarde simplement un peu plus longtemps à la fenêtre, regardant les premières étoiles surgir au-dessus de l'eau agitée."
+        },
+        {
+          "en": "Duty, he seems to suggest, does not cease when it ceases to be required.",
+          "fr": "Le devoir, semble-t-il suggérer, ne cesse pas quand il cesse d'être exigé."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "titre": "Le passage des oiseaux",
+      "piege": "« scent » : le « sc » se prononce « s », et le mot sonne comme « sent ».",
+      "phrases": [
+        {
+          "en": "Each October, long before the first frost, the sky above the estuary begins to fill with restless wings.",
+          "fr": "Chaque octobre, bien avant les premières gelées, le ciel au-dessus de l'estuaire commence à se remplir d'ailes agitées."
+        },
+        {
+          "en": "Geese arrive in vast skeins, calling to one another in a harsh and strangely cheerful chorus.",
+          "fr": "Les oies arrivent en vastes lignes, s'appelant les unes les autres dans un chœur rauque et étrangement joyeux."
+        },
+        {
+          "en": "Behind them come the waders, which wheel and turn in unison like a single shimmering creature.",
+          "fr": "Derrière elles viennent les échassiers, qui virevoltent à l'unisson comme une seule créature chatoyante."
+        },
+        {
+          "en": "Watching them, one wonders by what means such small and fragile beings can navigate across entire continents.",
+          "fr": "En les regardant, on se demande par quel moyen des êtres si petits et si fragiles peuvent traverser des continents entiers."
+        },
+        {
+          "en": "Scientists have long argued that birds read the stars, the scent of the wind and the very magnetism of the earth.",
+          "fr": "Les scientifiques soutiennent depuis longtemps que les oiseaux lisent les étoiles, l'odeur du vent et le magnétisme même de la terre."
+        },
+        {
+          "en": "Yet no theory, however ingenious, has entirely dispelled the sense of mystery that surrounds the journey.",
+          "fr": "Pourtant, aucune théorie, si ingénieuse soit-elle, n'a entièrement dissipé le mystère qui entoure ce voyage."
+        },
+        {
+          "en": "Young birds, which have never made the crossing, nevertheless set off with an unerring sense of direction.",
+          "fr": "Les jeunes oiseaux, qui n'ont jamais fait la traversée, partent néanmoins avec un sens infaillible de la direction."
+        },
+        {
+          "en": "Many of them perish on the way, exhausted by headwinds or lost in storms far from any shore.",
+          "fr": "Beaucoup périssent en chemin, épuisés par les vents contraires ou perdus dans des tempêtes loin de tout rivage."
+        },
+        {
+          "en": "The survivors descend upon the mudflats like a blessing, feeding greedily to rebuild their depleted strength.",
+          "fr": "Les survivants s'abattent sur la vasière comme une bénédiction, se nourrissant avidement pour reconstituer leurs forces épuisées."
+        },
+        {
+          "en": "For a few weeks, the estuary becomes the busiest lodging house on the whole coast.",
+          "fr": "Pendant quelques semaines, l'estuaire devient la pension la plus animée de toute la côte."
+        },
+        {
+          "en": "Local enthusiasts gather at dawn in anoraks and muddy boots, armed with binoculars and flasks of tea.",
+          "fr": "Des passionnés du coin se rassemblent à l'aube en anoraks et bottes boueuses, munis de jumelles et de thermos de thé."
+        },
+        {
+          "en": "They speak in hushed voices, as though a careless word might shatter the spell.",
+          "fr": "Ils parlent à voix basse, comme si un mot imprudent risquait de briser le charme."
+        },
+        {
+          "en": "Then, one frosty morning, the mudflats are suddenly empty, and the silence feels almost like an accusation.",
+          "fr": "Puis, un matin de gel, la vasière est soudain vide, et le silence ressemble presque à une accusation."
+        },
+        {
+          "en": "The birds have moved on, driven by an instinct older than any human memory.",
+          "fr": "Les oiseaux sont repartis, poussés par un instinct plus ancien que toute mémoire humaine."
+        },
+        {
+          "en": "We remain behind, rooted to our familiar ground, and envy them, just a little, their magnificent restlessness.",
+          "fr": "Nous restons derrière, enracinés dans notre terrain familier, et leur envions un peu leur magnifique agitation."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "titre": "Un vieux théâtre",
+      "piege": "« theatre » : en anglais britannique, la finale est « -re » (theatre), pas « -er ».",
+      "phrases": [
+        {
+          "en": "The old theatre stands at the end of a narrow street, its gilded stucco peeling in long and melancholy strips.",
+          "fr": "Le vieux théâtre se dresse au bout d'une rue étroite, son stuc doré s'écaillant en longues bandes mélancoliques."
+        },
+        {
+          "en": "Inside, the red velvet seats have faded to the colour of dried roses, and the air smells of dust and varnish.",
+          "fr": "À l'intérieur, les sièges de velours rouge ont pâli jusqu'à la couleur des roses séchées, et l'air sent la poussière et le vernis."
+        },
+        {
+          "en": "A single bulb, left burning on the bare stage, keeps vigil over the empty rows through the night.",
+          "fr": "Une seule ampoule, laissée allumée sur la scène nue, veille toute la nuit sur les rangées vides."
+        },
+        {
+          "en": "Superstitious actors claim that it is lit for the ghosts, so that they may rehearse in peace.",
+          "fr": "Les acteurs superstitieux prétendent qu'elle brûle pour les fantômes, afin qu'ils puissent répéter en paix."
+        },
+        {
+          "en": "The caretaker, a laconic man who has worked there since boyhood, neither confirms nor denies the story.",
+          "fr": "Le gardien, un homme laconique qui travaille là depuis son enfance, ne confirme ni ne dément l'histoire."
+        },
+        {
+          "en": "He has swept those boards for half a century and knows every creak as one knows a familiar cough.",
+          "fr": "Il balaie ces planches depuis un demi-siècle et connaît chaque craquement comme on connaît une toux familière."
+        },
+        {
+          "en": "Once, he says, the house was packed every evening, and audiences wept, applauded and stamped their feet with equal fervour.",
+          "fr": "Jadis, dit-il, la salle était pleine chaque soir, et le public pleurait, applaudissait et tapait des pieds avec la même ferveur."
+        },
+        {
+          "en": "Then the cinema arrived, and later the television, and the crowds thinned until they dwindled to a faithful handful.",
+          "fr": "Puis le cinéma est arrivé, et plus tard la télévision, et la foule s'est clairsemée jusqu'à se réduire à une poignée de fidèles."
+        },
+        {
+          "en": "Several times the council has threatened to close the building, citing its leaking roof and unsafe wiring.",
+          "fr": "À plusieurs reprises, la municipalité a menacé de fermer le bâtiment, invoquant son toit qui fuit et son installation électrique dangereuse."
+        },
+        {
+          "en": "Each time, a small army of devoted amateurs has rallied to raise the necessary funds.",
+          "fr": "Chaque fois, une petite armée d'amateurs dévoués s'est mobilisée pour réunir les fonds nécessaires."
+        },
+        {
+          "en": "They stage comedies, pantomimes and the occasional ambitious tragedy, performed with more passion than polish.",
+          "fr": "Ils montent des comédies, des spectacles de Noël et, à l'occasion, une tragédie ambitieuse, jouée avec plus de passion que de finition."
+        },
+        {
+          "en": "Nobody pretends that the results are flawless, and perhaps that is precisely what makes the evenings so endearing.",
+          "fr": "Personne ne prétend que le résultat soit sans défaut, et c'est peut-être précisément ce qui rend ces soirées si attachantes."
+        },
+        {
+          "en": "On opening night, as the curtain trembles and the murmur of the audience dies away, something extraordinary occurs.",
+          "fr": "Le soir de la première, quand le rideau frémit et que le murmure du public s'éteint, quelque chose d'extraordinaire se produit."
+        },
+        {
+          "en": "The shabby room is transformed into a place where anything may happen, and everyone present believes it.",
+          "fr": "La salle défraîchie se transforme en un lieu où tout peut arriver, et chacun des présents le croit."
+        },
+        {
+          "en": "A theatre, after all, survives not by its walls but by the willingness of strangers to imagine together.",
+          "fr": "Un théâtre, après tout, survit non par ses murs mais par la disposition d'inconnus à imaginer ensemble."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "titre": "Une nuit dans le désert",
+      "piege": "« desert » : un seul « s » pour le désert, alors que « dessert » (le dessert) en prend deux.",
+      "phrases": [
+        {
+          "en": "No traveller who has crossed the desert at night ever quite forgets the immensity of the sky.",
+          "fr": "Aucun voyageur ayant traversé le désert de nuit n'oublie jamais tout à fait l'immensité du ciel."
+        },
+        {
+          "en": "By day, the heat hammers the dunes into a blinding sheet of gold, and the horizon trembles like water.",
+          "fr": "Le jour, la chaleur martèle les dunes en une nappe d'or aveuglante, et l'horizon tremble comme de l'eau."
+        },
+        {
+          "en": "Caravans once rested at noon beneath awnings of woven wool, waiting for the sun to relent.",
+          "fr": "Les caravanes se reposaient jadis à midi sous des auvents de laine tissée, attendant que le soleil se calme."
+        },
+        {
+          "en": "Only as the light waned did they resume their progress, guided by constellations that their ancestors had named.",
+          "fr": "Ce n'est que lorsque la lumière déclinait qu'elles reprenaient leur marche, guidées par des constellations que leurs ancêtres avaient nommées."
+        },
+        {
+          "en": "The cold that followed dusk was as merciless as the heat, and the sand surrendered its warmth within an hour.",
+          "fr": "Le froid qui suivait le crépuscule était aussi impitoyable que la chaleur, et le sable rendait sa tiédeur en moins d'une heure."
+        },
+        {
+          "en": "Wrapped in coarse blankets, the travellers listened to the wind sculpting the dunes with infinite patience.",
+          "fr": "Enveloppés dans de grossières couvertures, les voyageurs écoutaient le vent sculpter les dunes avec une patience infinie."
+        },
+        {
+          "en": "Water, which in our cities flows unnoticed from every tap, became there the most precious of treasures.",
+          "fr": "L'eau, qui dans nos villes coule sans qu'on y prête attention de chaque robinet, devenait là le plus précieux des trésors."
+        },
+        {
+          "en": "Each drop was measured, shared and defended, and generosity was judged by the readiness to give it away.",
+          "fr": "Chaque goutte était mesurée, partagée et défendue, et la générosité se jugeait à la promptitude à la donner."
+        },
+        {
+          "en": "Such hardship breeds a peculiar clarity, for the superfluous is stripped away with ruthless economy.",
+          "fr": "Une telle rudesse engendre une clarté singulière, car le superflu est retranché avec une économie impitoyable."
+        },
+        {
+          "en": "A man learns what he truly needs when he is obliged to carry it upon his back.",
+          "fr": "On apprend ce dont on a vraiment besoin quand on est obligé de le porter sur son dos."
+        },
+        {
+          "en": "Those who live in the desert speak little, perhaps because the vastness leaves little to be added.",
+          "fr": "Ceux qui vivent dans le désert parlent peu, peut-être parce que l'immensité laisse peu à ajouter."
+        },
+        {
+          "en": "Their hospitality, however, is lavish, and a stranger is welcomed with tea, bread and unhurried conversation.",
+          "fr": "Leur hospitalité, pourtant, est généreuse, et l'étranger est accueilli avec du thé, du pain et une conversation sans hâte."
+        },
+        {
+          "en": "It is a lesson in proportion to meet people who possess so little and give so freely.",
+          "fr": "C'est une leçon de mesure que de rencontrer des gens qui possèdent si peu et donnent si librement."
+        },
+        {
+          "en": "Returning to the city, one is struck by its din, its haste and its prodigious accumulation of objects.",
+          "fr": "De retour en ville, on est frappé par son vacarme, sa hâte et son accumulation prodigieuse d'objets."
+        },
+        {
+          "en": "The desert, strangely, does not fade from memory but follows the traveller like a patient and luminous shadow.",
+          "fr": "Le désert, curieusement, ne s'efface pas de la mémoire mais suit le voyageur comme une ombre patiente et lumineuse."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "titre": "L'automne en forêt",
+      "piege": "« squirrels » : « squ- » se prononce « skw », et le mot se termine par « -els ».",
+      "phrases": [
+        {
+          "en": "In late October, the forest puts on its most extravagant costume before surrendering to the winter.",
+          "fr": "Fin octobre, la forêt revêt son costume le plus extravagant avant de s'abandonner à l'hiver."
+        },
+        {
+          "en": "Beeches burn copper, maples blaze scarlet, and the birches shiver in coins of pale and trembling gold.",
+          "fr": "Les hêtres brûlent de cuivre, les érables flamboient d'écarlate, et les bouleaux frissonnent en pièces d'or pâles et tremblantes."
+        },
+        {
+          "en": "Underfoot, the fallen leaves form a damp and fragrant carpet that muffles every step.",
+          "fr": "Sous les pieds, les feuilles tombées forment un tapis humide et parfumé qui étouffe chaque pas."
+        },
+        {
+          "en": "A morning mist hangs between the trunks, so that the whole wood seems to hold its breath.",
+          "fr": "Une brume matinale flotte entre les troncs, si bien que tout le bois semble retenir son souffle."
+        },
+        {
+          "en": "Mushrooms push through the mould in sudden and improbable profusion, and the foragers appear with their baskets and knives.",
+          "fr": "Les champignons percent l'humus en une profusion soudaine et improbable, et les cueilleurs apparaissent avec leurs paniers et leurs couteaux."
+        },
+        {
+          "en": "Squirrels work with feverish diligence, burying acorns they will frequently forget and so unwittingly plant tomorrow's oaks.",
+          "fr": "Les écureuils travaillent avec une diligence fiévreuse, enterrant des glands qu'ils oublieront souvent et plantant ainsi, sans le savoir, les chênes de demain."
+        },
+        {
+          "en": "It strikes me as a wonderful irony that the forgetfulness of one creature should secure the future of an entire wood.",
+          "fr": "Je trouve merveilleusement ironique que l'étourderie d'une créature puisse assurer l'avenir de tout un bois."
+        },
+        {
+          "en": "Overhead, the geese pass in ragged formation, and their cries carry a note of both farewell and urgency.",
+          "fr": "Au-dessus, les oies passent en formation désordonnée, et leurs cris portent une note à la fois d'adieu et d'urgence."
+        },
+        {
+          "en": "The light grows thinner and more oblique, as if the sun had begun to economise its warmth.",
+          "fr": "La lumière devient plus mince et plus oblique, comme si le soleil avait commencé à économiser sa chaleur."
+        },
+        {
+          "en": "People tend to call this season melancholy, yet I find it curiously consoling.",
+          "fr": "On a tendance à dire cette saison mélancolique, et pourtant je la trouve curieusement consolante."
+        },
+        {
+          "en": "Nothing in the forest is hidden or hurried, and every decline is accomplished with such grace that it resembles a celebration.",
+          "fr": "Rien dans la forêt n'est caché ni précipité, et chaque déclin s'accomplit avec tant de grâce qu'il ressemble à une fête."
+        },
+        {
+          "en": "The leaves do not cling in despair but let go, one by one, with a kind of serene consent.",
+          "fr": "Les feuilles ne s'accrochent pas avec désespoir mais se détachent une à une, avec une sorte de consentement serein."
+        },
+        {
+          "en": "There is wisdom in that gesture, which we, with our fear of loss, are slow to imitate.",
+          "fr": "Il y a de la sagesse dans ce geste, que nous, avec notre peur de perdre, sommes lents à imiter."
+        },
+        {
+          "en": "We cling to our possessions, our habits and our grievances as though releasing them were a kind of death.",
+          "fr": "Nous nous accrochons à nos biens, à nos habitudes et à nos rancœurs comme si les lâcher était une sorte de mort."
+        },
+        {
+          "en": "The forest, meanwhile, goes on quietly teaching that every ending is also the preparation of a spring.",
+          "fr": "La forêt, pendant ce temps, continue d'enseigner discrètement que toute fin est aussi la préparation d'un printemps."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "titre": "Éloge des ruines",
+      "piege": "« civilisation » : en anglais britannique, on écrit « -isation » (civilisation), pas « -ization ».",
+      "phrases": [
+        {
+          "en": "There is a peculiar beauty in ruins, and it has nothing to do with sadness.",
+          "fr": "Il y a une beauté singulière dans les ruines, et elle n'a rien à voir avec la tristesse."
+        },
+        {
+          "en": "A broken arch against the evening sky seems to say more than any intact monument could.",
+          "fr": "Une arche brisée contre le ciel du soir semble en dire plus que n'importe quel monument intact."
+        },
+        {
+          "en": "Stone, left to the elements, slowly returns to the landscape that once surrendered it.",
+          "fr": "La pierre, laissée aux éléments, retourne lentement au paysage qui l'avait autrefois cédée."
+        },
+        {
+          "en": "Ivy climbs the shattered walls, swallows nest in the empty windows, and wildflowers claim the fallen floors.",
+          "fr": "Le lierre grimpe sur les murs fracassés, les hirondelles nichent dans les fenêtres vides, et les fleurs sauvages réclament les sols effondrés."
+        },
+        {
+          "en": "What was built to defy time is ironically most eloquent once time has finished with it.",
+          "fr": "Ce qui fut bâti pour défier le temps est, par ironie, le plus éloquent une fois que le temps en a fini avec lui."
+        },
+        {
+          "en": "Visitors wander among the fragments with that reverent hush which only vanished splendour can command.",
+          "fr": "Les visiteurs errent parmi les fragments avec ce silence révérencieux que seule une splendeur disparue peut imposer."
+        },
+        {
+          "en": "They try to picture the rooms, the voices and the banquets that once filled the silent halls.",
+          "fr": "Ils tentent d'imaginer les salles, les voix et les banquets qui emplissaient jadis ces halls silencieux."
+        },
+        {
+          "en": "Imagination, indeed, is the true restorer of ruins, for it completes in a moment what masons could never rebuild.",
+          "fr": "L'imagination, en vérité, est le véritable restaurateur des ruines, car elle achève en un instant ce que les maçons ne pourraient jamais rebâtir."
+        },
+        {
+          "en": "Poets of the nineteenth century understood this, and they travelled to crumbling castles in search of a sublime melancholy.",
+          "fr": "Les poètes du dix-neuvième siècle l'avaient compris, et ils voyageaient jusqu'à des châteaux en ruine en quête d'une mélancolie sublime."
+        },
+        {
+          "en": "Their descendants are the tourists who queue patiently for a glimpse of a toppled column.",
+          "fr": "Leurs descendants sont les touristes qui font patiemment la queue pour entrevoir une colonne renversée."
+        },
+        {
+          "en": "It is tempting to smile at such enthusiasm, yet it springs from a profound and universal instinct.",
+          "fr": "Il est tentant de sourire d'un tel enthousiasme, et pourtant il naît d'un instinct profond et universel."
+        },
+        {
+          "en": "We are moved by ruins because they remind us, gently and without reproach, that nothing endures unchanged.",
+          "fr": "Les ruines nous émeuvent parce qu'elles nous rappellent, doucement et sans reproche, que rien ne dure sans changer."
+        },
+        {
+          "en": "Every civilisation has believed itself eternal, and every one has left behind a handful of stones as its answer.",
+          "fr": "Toute civilisation s'est crue éternelle, et chacune a laissé derrière elle une poignée de pierres pour réponse."
+        },
+        {
+          "en": "Far from depressing us, this knowledge can lend our own brief efforts a certain tenderness and urgency.",
+          "fr": "Loin de nous abattre, cette connaissance peut prêter à nos propres efforts éphémères une certaine tendresse et une certaine urgence."
+        },
+        {
+          "en": "We build, therefore, knowing that we build for ruins, and that is no reason to build badly.",
+          "fr": "Nous bâtissons donc en sachant que nous bâtissons pour les ruines, et ce n'est pas une raison pour mal bâtir."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "titre": "Le charme des lettres",
+      "piege": "« correspondence » : deux « r » et la finale « -ence », jamais « -ance ».",
+      "phrases": [
+        {
+          "en": "There was a time when a letter was an event, awaited for days and reread until it fell apart.",
+          "fr": "Il fut un temps où une lettre était un événement, attendue pendant des jours et relue jusqu'à tomber en morceaux."
+        },
+        {
+          "en": "The postman, whose footsteps one could recognise from the end of the street, was the most welcome of visitors.",
+          "fr": "Le facteur, dont on reconnaissait les pas depuis le bout de la rue, était le plus bienvenu des visiteurs."
+        },
+        {
+          "en": "Writing, moreover, was a deliberate act, for a sentence once inked could not be erased without leaving a scar.",
+          "fr": "Écrire, en outre, était un acte délibéré, car une phrase une fois encrée ne pouvait s'effacer sans laisser de cicatrice."
+        },
+        {
+          "en": "Correspondents therefore weighed their words, and the best letters possess a candour and a grace that are rarely matched today.",
+          "fr": "Les correspondants pesaient donc leurs mots, et les meilleures lettres possèdent une franchise et une grâce rarement égalées aujourd'hui."
+        },
+        {
+          "en": "Today messages cross the globe in a heartbeat, and their abundance has made them oddly weightless.",
+          "fr": "Aujourd'hui, les messages traversent le globe en un battement de cœur, et leur abondance les a rendus étrangement légers."
+        },
+        {
+          "en": "We reply instantly, without reflection, and we forget what we have said almost as quickly as we said it.",
+          "fr": "Nous répondons instantanément, sans réfléchir, et nous oublions ce que nous avons dit presque aussitôt que nous l'avons dit."
+        },
+        {
+          "en": "I do not wish to be unjust to the new habits, which have undeniably brought distant people closer.",
+          "fr": "Je ne veux pas être injuste envers les nouvelles habitudes, qui ont indéniablement rapproché les gens éloignés."
+        },
+        {
+          "en": "A mother abroad can now hear her son's voice while he is cooking supper, and that is no small miracle.",
+          "fr": "Une mère à l'étranger peut désormais entendre la voix de son fils pendant qu'il prépare le dîner, et ce n'est pas un mince miracle."
+        },
+        {
+          "en": "Nevertheless, something precious has been lost in the exchange, and it is not merely a matter of nostalgia.",
+          "fr": "Néanmoins, quelque chose de précieux s'est perdu dans l'échange, et ce n'est pas qu'une affaire de nostalgie."
+        },
+        {
+          "en": "A letter, being slow, obliges writer and reader to share a patience, and that shared slowness is a form of tenderness.",
+          "fr": "Une lettre, étant lente, oblige l'auteur et le lecteur à partager une patience, et cette lenteur partagée est une forme de tendresse."
+        },
+        {
+          "en": "In my attic lies a bundle of old letters tied with ribbon, and I would not exchange it for a library.",
+          "fr": "Dans mon grenier repose une liasse de vieilles lettres nouées d'un ruban, et je ne l'échangerais pas contre une bibliothèque."
+        },
+        {
+          "en": "The handwriting, the stains and the hurried postscripts bring the writers back more vividly than any photograph.",
+          "fr": "L'écriture, les taches et les post-scriptum hâtifs ramènent leurs auteurs plus vivement que n'importe quelle photographie."
+        },
+        {
+          "en": "Some enthusiasts have begun to revive the custom, buying stationery and sealing their envelopes with wax.",
+          "fr": "Certains passionnés ont commencé à faire revivre cette coutume, achetant du papier à lettres et cachetant leurs enveloppes à la cire."
+        },
+        {
+          "en": "Their gesture may seem quaint, yet it expresses a legitimate longing for things that take time.",
+          "fr": "Leur geste peut sembler désuet, mais il exprime un désir légitime pour les choses qui prennent du temps."
+        },
+        {
+          "en": "Perhaps the future of correspondence lies not in speed but in a deliberate and affectionate return to patience.",
+          "fr": "L'avenir de la correspondance réside peut-être non dans la vitesse, mais dans un retour délibéré et affectueux à la patience."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "titre": "L'art de la politesse",
+      "piege": "« courtesy » : le « our » se prononce « eur » (« keur-te-si »), comme dans « journey ».",
+      "phrases": [
+        {
+          "en": "Politeness is often dismissed as a mere varnish, a thin and slightly hypocritical coating laid over our real feelings.",
+          "fr": "On rejette souvent la politesse comme un simple vernis, une mince couche légèrement hypocrite posée sur nos véritables sentiments."
+        },
+        {
+          "en": "I have come to regard it, on the contrary, as one of the quiet foundations of civilised life.",
+          "fr": "J'en suis venu à la considérer, au contraire, comme l'un des fondements discrets de la vie civilisée."
+        },
+        {
+          "en": "Consider the simple exchange of greetings between strangers on a staircase, which costs nothing and yet smooths the day.",
+          "fr": "Songez au simple échange de saluts entre inconnus dans un escalier, qui ne coûte rien et pourtant adoucit la journée."
+        },
+        {
+          "en": "Such rituals tell us that the other person exists, that he is acknowledged and that he need not fear us.",
+          "fr": "Ces rituels nous disent que l'autre existe, qu'il est reconnu et qu'il n'a pas à nous craindre."
+        },
+        {
+          "en": "Their absence is felt at once, as anyone who has endured a rude shop assistant will readily confirm.",
+          "fr": "Leur absence se fait sentir aussitôt, comme le confirmera volontiers quiconque a subi un vendeur grossier."
+        },
+        {
+          "en": "Critics object that courtesy conceals more than it reveals, and that frankness is the nobler virtue.",
+          "fr": "Les détracteurs objectent que la courtoisie cache plus qu'elle ne révèle, et que la franchise est la plus noble des vertus."
+        },
+        {
+          "en": "There is some force in this, for polite phrases can indeed be used to evade an uncomfortable truth.",
+          "fr": "Il y a quelque force dans cet argument, car les formules polies peuvent en effet servir à esquiver une vérité gênante."
+        },
+        {
+          "en": "Yet candour without kindness is rarely candour at all, but merely cruelty that has found an excuse.",
+          "fr": "Pourtant, la franchise sans bonté est rarement de la franchise, mais simplement de la cruauté qui a trouvé une excuse."
+        },
+        {
+          "en": "The skilled speaker knows that a hard message may be delivered gently without losing any of its substance.",
+          "fr": "L'orateur habile sait qu'un message dur peut être délivré avec douceur sans rien perdre de sa substance."
+        },
+        {
+          "en": "Manners differ widely from one country to another, and the traveller who forgets this risks giving offence unawares.",
+          "fr": "Les usages diffèrent largement d'un pays à l'autre, et le voyageur qui l'oublie risque d'offenser sans le savoir."
+        },
+        {
+          "en": "What passes for warmth in one place may seem intrusive in the next, and a silence may be respectful or hostile.",
+          "fr": "Ce qui passe pour de la chaleur à un endroit peut sembler indiscret à l'endroit suivant, et un silence peut être respectueux ou hostile."
+        },
+        {
+          "en": "To master such subtleties requires attention, humility and a certain imaginative effort.",
+          "fr": "Maîtriser de telles subtilités exige de l'attention, de l'humilité et un certain effort d'imagination."
+        },
+        {
+          "en": "It is precisely this effort that makes politeness a form of generosity rather than a mere habit.",
+          "fr": "C'est précisément cet effort qui fait de la politesse une forme de générosité plutôt qu'une simple habitude."
+        },
+        {
+          "en": "In an age of hurried messages and abrupt replies, the gracious word has acquired a rare and unexpected value.",
+          "fr": "À une époque de messages hâtifs et de réponses abruptes, la parole aimable a acquis une valeur rare et inattendue."
+        },
+        {
+          "en": "Let us therefore be courteous, not out of fear of censure, but out of respect for those around us.",
+          "fr": "Soyons donc courtois, non par crainte du blâme, mais par respect pour ceux qui nous entourent."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "titre": "Le luxe de l'inutile",
+      "piege": "« efficient » : deux « f », puis « -cient » avec « ie », comme dans « ancient ».",
+      "phrases": [
+        {
+          "en": "We are taught from childhood to value what is useful, and to regard everything else with polite suspicion.",
+          "fr": "On nous apprend dès l'enfance à valoriser ce qui est utile, et à regarder tout le reste avec une méfiance polie."
+        },
+        {
+          "en": "A tool that saves time is praised, whereas a pastime that merely fills it is considered almost indecent.",
+          "fr": "Un outil qui fait gagner du temps est loué, alors qu'un passe-temps qui se contente de le remplir est jugé presque indécent."
+        },
+        {
+          "en": "Yet the things that make life worth living are seldom the things that make it efficient.",
+          "fr": "Pourtant, les choses qui rendent la vie digne d'être vécue sont rarement celles qui la rendent efficace."
+        },
+        {
+          "en": "Nobody sings, paints or gazes at the sea in the expectation of a measurable profit.",
+          "fr": "Personne ne chante, ne peint ou ne contemple la mer dans l'espoir d'un profit mesurable."
+        },
+        {
+          "en": "These idle pursuits answer a hunger that no balance sheet can record, and which no machine can feed.",
+          "fr": "Ces occupations oisives répondent à une faim qu'aucun bilan comptable ne peut consigner, et qu'aucune machine ne peut nourrir."
+        },
+        {
+          "en": "Philosophers have long suspected that leisure, far from being the enemy of seriousness, is its secret source.",
+          "fr": "Les philosophes soupçonnent depuis longtemps que le loisir, loin d'être l'ennemi du sérieux, en est la source secrète."
+        },
+        {
+          "en": "The thinkers of antiquity, who understood the matter rather well, reserved their finest praise for the free hours of a citizen.",
+          "fr": "Les penseurs de l'Antiquité, qui comprenaient assez bien la question, réservaient leurs plus beaux éloges aux heures libres du citoyen."
+        },
+        {
+          "en": "Our own age, by contrast, has turned even rest into a task, to be scheduled, optimised and reported.",
+          "fr": "Notre époque, en revanche, a fait du repos lui-même une tâche, à planifier, à optimiser et à déclarer."
+        },
+        {
+          "en": "We apologise for daydreaming, hide our novels at the office and confess to a walk as though to a crime.",
+          "fr": "Nous nous excusons de rêvasser, cachons nos romans au bureau et avouons une promenade comme on avoue un crime."
+        },
+        {
+          "en": "This anxiety is not merely absurd but impoverishing, for it leaves no room for the unplanned encounter.",
+          "fr": "Cette anxiété n'est pas seulement absurde mais appauvrissante, car elle ne laisse aucune place à la rencontre imprévue."
+        },
+        {
+          "en": "Most great discoveries began as a wandering thought in a mind that was supposedly doing nothing.",
+          "fr": "La plupart des grandes découvertes ont commencé comme une pensée vagabonde dans un esprit censé ne rien faire."
+        },
+        {
+          "en": "The impatient, who insist that every hour should bear fruit, usually harvest very little.",
+          "fr": "Les impatients, qui exigent que chaque heure porte ses fruits, récoltent généralement très peu."
+        },
+        {
+          "en": "I do not propose that we abandon work, which gives shape and dignity to our days.",
+          "fr": "Je ne propose pas que nous abandonnions le travail, qui donne forme et dignité à nos journées."
+        },
+        {
+          "en": "I merely suggest that we should leave a corner of the week for pursuits that justify themselves.",
+          "fr": "Je suggère simplement que nous laissions un coin de la semaine à des occupations qui se justifient d'elles-mêmes."
+        },
+        {
+          "en": "A life without superfluity may be perfectly efficient, but it will certainly be a little poorer.",
+          "fr": "Une vie sans superflu peut être parfaitement efficace, mais elle sera certainement un peu plus pauvre."
+        }
+      ]
+    }
+  ]
+}

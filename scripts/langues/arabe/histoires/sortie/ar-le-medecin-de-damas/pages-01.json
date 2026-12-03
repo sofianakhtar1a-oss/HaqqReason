@@ -1,0 +1,1780 @@
+{
+ "debut": 1,
+ "lexique": {
+  "الأدوية": [
+   "les remèdes",
+   "دَوَاءٌ",
+   "n",
+   "remède"
+  ],
+  "دخل": [
+   "entra",
+   "دَخَلَ",
+   "v",
+   "entrer"
+  ],
+  "قال": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "قالت": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "دمشق": [
+   "Damas",
+   "دِمَشْقُ",
+   "np"
+  ],
+  "خلال": [
+   "durant",
+   "خِلَالَ",
+   "r"
+  ],
+  "القرن": [
+   "le siècle",
+   "قَرْنٌ",
+   "n",
+   "siècle"
+  ],
+  "السادس": [
+   "sixième",
+   "سَادِسٌ",
+   "a",
+   "sixième"
+  ],
+  "للهجرة": [
+   "de l'Hégire",
+   "هِجْرَةٌ",
+   "n",
+   "émigration, Hégire"
+  ],
+  "أهل": [
+   "les habitants de",
+   "أَهْلٌ",
+   "n",
+   "gens, famille"
+  ],
+  "المدينة": [
+   "la ville",
+   "مَدِينَةٌ",
+   "n",
+   "ville"
+  ],
+  "يتحدثون": [
+   "parlaient",
+   "تَحَدَّثَ",
+   "v",
+   "parler"
+  ],
+  "بفخر": [
+   "avec fierté",
+   "فَخْرٌ",
+   "n",
+   "fierté"
+  ],
+  "بيمارستان": [
+   "d'un hôpital",
+   "بِيمَارِسْتَانٌ",
+   "n",
+   "hôpital"
+  ],
+  "بناه": [
+   "avait fait bâtir",
+   "بَنَى",
+   "v",
+   "bâtir"
+  ],
+  "الملك": [
+   "le roi",
+   "مَلِكٌ",
+   "n",
+   "roi"
+  ],
+  "العادل": [
+   "le juste",
+   "عَادِلٌ",
+   "a",
+   "juste"
+  ],
+  "نور": [
+   "Nūr (« lumière de »)",
+   "نُورٌ",
+   "n",
+   "lumière"
+  ],
+  "الدين": [
+   "la foi",
+   "دِينٌ",
+   "n",
+   "religion, foi"
+  ],
+  "أروقته": [
+   "ses galeries",
+   "رِوَاقٌ",
+   "n",
+   "galerie"
+  ],
+  "تطل": [
+   "donnaient",
+   "أَطَلَّ",
+   "v",
+   "surplomber, donner sur"
+  ],
+  "فناء": [
+   "une cour",
+   "فِنَاءٌ",
+   "n",
+   "cour"
+  ],
+  "واسع": [
+   "vaste",
+   "وَاسِعٌ",
+   "a",
+   "vaste"
+  ],
+  "تتوسطه": [
+   "occupait son centre",
+   "تَوَسَّطَ",
+   "v",
+   "se placer au milieu"
+  ],
+  "بركة": [
+   "un bassin",
+   "بِرْكَةٌ",
+   "n",
+   "bassin"
+  ],
+  "يجري": [
+   "coulait",
+   "جَرَى",
+   "v",
+   "couler"
+  ],
+  "الماء": [
+   "l'eau",
+   "مَاءٌ",
+   "n",
+   "eau"
+  ],
+  "نهر": [
+   "du fleuve",
+   "نَهْرٌ",
+   "n",
+   "fleuve"
+  ],
+  "بردى": [
+   "Baradā (le fleuve de Damas)",
+   "بَرَدَى",
+   "np"
+  ],
+  "وكانت": [
+   "et étaient",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "قاعاته": [
+   "ses salles",
+   "قَاعَةٌ",
+   "n",
+   "salle"
+  ],
+  "موزعة": [
+   "réparties",
+   "مُوَزَّعٌ",
+   "a",
+   "réparti"
+  ],
+  "بحسب": [
+   "selon",
+   "حَسَبٌ",
+   "n",
+   "mesure, selon"
+  ],
+  "الأمراض": [
+   "les maladies",
+   "مَرَضٌ",
+   "n",
+   "maladie"
+  ],
+  "قاعة": [
+   "la salle de",
+   "قَاعَةٌ",
+   "n",
+   "salle"
+  ],
+  "للجراحة": [
+   "pour la chirurgie",
+   "جِرَاحَةٌ",
+   "n",
+   "chirurgie"
+  ],
+  "وقاعة": [
+   "et une salle",
+   "قَاعَةٌ",
+   "n",
+   "salle"
+  ],
+  "لأمراض": [
+   "pour les maladies de",
+   "مَرَضٌ",
+   "n",
+   "maladie"
+  ],
+  "العيون": [
+   "les yeux",
+   "عَيْنٌ",
+   "n",
+   "œil"
+  ],
+  "للحميات": [
+   "pour les fièvres",
+   "حُمَّى",
+   "n",
+   "fièvre"
+  ],
+  "وجناح": [
+   "et un pavillon",
+   "جَنَاحٌ",
+   "n",
+   "aile, pavillon"
+  ],
+  "للنساء": [
+   "pour les femmes",
+   "امْرَأَةٌ",
+   "n",
+   "femme"
+  ],
+  "وكان": [
+   "et était",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "الدخول": [
+   "l'entrée",
+   "دُخُولٌ",
+   "n",
+   "entrée"
+  ],
+  "مجانا": [
+   "gratuite",
+   "مَجَّانٌ",
+   "a",
+   "gratuit"
+  ],
+  "لكل": [
+   "pour tout",
+   "كُلٌّ",
+   "n",
+   "tout, chaque"
+  ],
+  "جاء": [
+   "venait",
+   "جَاءَ",
+   "v",
+   "venir"
+  ],
+  "غنيا": [
+   "riche",
+   "غَنِيٌّ",
+   "a",
+   "riche"
+  ],
+  "فقيرا": [
+   "pauvre",
+   "فَقِيرٌ",
+   "a",
+   "pauvre"
+  ],
+  "غريبا": [
+   "étranger",
+   "غَرِيبٌ",
+   "a",
+   "étranger, étrange"
+  ],
+  "ابن": [
+   "enfant de",
+   "ابْنٌ",
+   "n",
+   "fils"
+  ],
+  "بلد": [
+   "pays, ville natale",
+   "بَلَدٌ",
+   "n",
+   "pays"
+  ],
+  "أوقافا": [
+   "des fondations pieuses",
+   "وَقْفٌ",
+   "n",
+   "fondation pieuse (waqf)"
+  ],
+  "سخية": [
+   "généreuses",
+   "سَخِيٌّ",
+   "a",
+   "généreux"
+  ],
+  "تنفق": [
+   "finançaient",
+   "أَنْفَقَ",
+   "v",
+   "dépenser"
+  ],
+  "الأسرة": [
+   "les lits",
+   "سَرِيرٌ",
+   "n",
+   "lit"
+  ],
+  "والأغذية": [
+   "la nourriture",
+   "غِذَاءٌ",
+   "n",
+   "aliment"
+  ],
+  "والأدوية": [
+   "les remèdes",
+   "دَوَاءٌ",
+   "n",
+   "remède"
+  ],
+  "وأجور": [
+   "et les honoraires de",
+   "أَجْرٌ",
+   "n",
+   "salaire"
+  ],
+  "الأطباء": [
+   "les médecins",
+   "طَبِيبٌ",
+   "n",
+   "médecin"
+  ],
+  "صباح": [
+   "un matin",
+   "صَبَاحٌ",
+   "n",
+   "matin"
+  ],
+  "بارد": [
+   "froid",
+   "بَارِدٌ",
+   "a",
+   "froid"
+  ],
+  "أواخر": [
+   "la fin de",
+   "آخِرٌ",
+   "n",
+   "fin"
+  ],
+  "الخريف": [
+   "l'automne",
+   "خَرِيفٌ",
+   "n",
+   "automne"
+  ],
+  "دخلت": [
+   "entra",
+   "دَخَلَ",
+   "v",
+   "entrer"
+  ],
+  "هند": [
+   "Hind (prénom)",
+   "هِنْدٌ",
+   "np"
+  ],
+  "بنت": [
+   "fille de",
+   "بِنْتٌ",
+   "n",
+   "fille"
+  ],
+  "الطبيب": [
+   "le médecin",
+   "طَبِيبٌ",
+   "n",
+   "médecin"
+  ],
+  "سعيد": [
+   "Saʿīd (prénom)",
+   "سَعِيدٌ",
+   "np"
+  ],
+  "الباب": [
+   "la porte",
+   "بَابٌ",
+   "n",
+   "porte"
+  ],
+  "الجانبي": [
+   "latérale",
+   "جَانِبِيٌّ",
+   "a",
+   "latéral"
+  ],
+  "وهي": [
+   "et elle",
+   "هِيَ",
+   "p"
+  ],
+  "تضم": [
+   "serrait",
+   "ضَمَّ",
+   "v",
+   "serrer"
+  ],
+  "صدرها": [
+   "sa poitrine",
+   "صَدْرٌ",
+   "n",
+   "poitrine"
+  ],
+  "سلة": [
+   "un panier",
+   "سَلَّةٌ",
+   "n",
+   "panier"
+  ],
+  "مليئة": [
+   "pleine",
+   "مَلِيءٌ",
+   "a",
+   "plein"
+  ],
+  "بالأعشاب": [
+   "d'herbes",
+   "عُشْبٌ",
+   "n",
+   "herbe"
+  ],
+  "المجففة": [
+   "séchées",
+   "مُجَفَّفٌ",
+   "a",
+   "séché"
+  ],
+  "أبوها": [
+   "son père",
+   "أَبٌ",
+   "n",
+   "père"
+  ],
+  "مات": [
+   "était mort",
+   "مَاتَ",
+   "v",
+   "mourir"
+  ],
+  "سنتين": [
+   "deux ans",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "قضى": [
+   "avoir passé",
+   "قَضَى",
+   "v",
+   "passer (le temps), décider"
+  ],
+  "عمره": [
+   "sa vie",
+   "عُمْرٌ",
+   "n",
+   "vie, âge"
+  ],
+  "يداوي": [
+   "à soigner",
+   "دَاوَى",
+   "v",
+   "soigner"
+  ],
+  "الفقراء": [
+   "les pauvres",
+   "فَقِيرٌ",
+   "n",
+   "pauvre"
+  ],
+  "حارة": [
+   "un quartier",
+   "حَارَةٌ",
+   "n",
+   "quartier"
+  ],
+  "حارات": [
+   "quartiers de",
+   "حَارَةٌ",
+   "n",
+   "quartier"
+  ],
+  "وترك": [
+   "et laissa",
+   "تَرَكَ",
+   "v",
+   "laisser"
+  ],
+  "خير": [
+   "meilleur",
+   "خَيْرٌ",
+   "n",
+   "bien, meilleur"
+  ],
+  "المال": [
+   "l'argent",
+   "مَالٌ",
+   "n",
+   "argent"
+  ],
+  "عينا": [
+   "un œil",
+   "عَيْنٌ",
+   "n",
+   "œil"
+  ],
+  "تميز": [
+   "qui distingue",
+   "مَيَّزَ",
+   "v",
+   "distinguer"
+  ],
+  "النبتة": [
+   "la plante",
+   "نَبْتَةٌ",
+   "n",
+   "plante"
+  ],
+  "أختها": [
+   "sa sœur",
+   "أُخْتٌ",
+   "n",
+   "sœur"
+  ],
+  "الشبيهة": [
+   "ressemblante",
+   "شَبِيهٌ",
+   "a",
+   "semblable"
+  ],
+  "ويدا": [
+   "et une main",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "ترتجف": [
+   "tremble",
+   "ارْتَجَفَ",
+   "v",
+   "trembler"
+  ],
+  "تزن": [
+   "elle pèse",
+   "وَزَنَ",
+   "v",
+   "peser"
+  ],
+  "ولذلك": [
+   "et c'est pourquoi",
+   "ذَلِكَ",
+   "t",
+   "cela"
+  ],
+  "قبلها": [
+   "l'accepta",
+   "قَبِلَ",
+   "v",
+   "accepter"
+  ],
+  "الصيدلاني": [
+   "le pharmacien",
+   "صَيْدَلَانِيٌّ",
+   "n",
+   "pharmacien"
+  ],
+  "منصور": [
+   "Manṣūr (prénom)",
+   "مَنْصُورٌ",
+   "np"
+  ],
+  "كبير": [
+   "chef de",
+   "كَبِيرٌ",
+   "a",
+   "grand, chef"
+  ],
+  "الصيادلة": [
+   "les pharmaciens",
+   "صَيْدَلَانِيٌّ",
+   "n",
+   "pharmacien"
+  ],
+  "مساعدة": [
+   "comme assistante",
+   "مُسَاعِدَةٌ",
+   "n",
+   "assistante"
+  ],
+  "خزانة": [
+   "la pharmacie",
+   "خِزَانَةٌ",
+   "n",
+   "armoire, dépôt"
+  ],
+  "وإن": [
+   "même si",
+   "إِنْ",
+   "c",
+   "si"
+  ],
+  "أمرا": [
+   "une chose",
+   "أَمْرٌ",
+   "n",
+   "chose, affaire"
+  ],
+  "مألوف": [
+   "habituelle",
+   "مَأْلُوفٌ",
+   "a",
+   "habituel"
+  ],
+  "الأيام": [
+   "les jours",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "غرفة": [
+   "une pièce",
+   "غُرْفَةٌ",
+   "n",
+   "pièce"
+  ],
+  "طويلة": [
+   "longue",
+   "طَوِيلٌ",
+   "a",
+   "long"
+  ],
+  "تفوح": [
+   "s'exhalaient",
+   "فَاحَ",
+   "v",
+   "exhaler (un parfum)"
+  ],
+  "روائح": [
+   "des parfums",
+   "رَائِحَةٌ",
+   "n",
+   "odeur"
+  ],
+  "الورد": [
+   "de rose",
+   "وَرْدٌ",
+   "n",
+   "rose"
+  ],
+  "والصمغ": [
+   "de gomme",
+   "صَمْغٌ",
+   "n",
+   "gomme"
+  ],
+  "والكافور": [
+   "et de camphre",
+   "كَافُورٌ",
+   "n",
+   "camphre"
+  ],
+  "وتصطف": [
+   "et s'alignaient",
+   "اصْطَفَّ",
+   "v",
+   "s'aligner"
+  ],
+  "رفوفها": [
+   "ses étagères",
+   "رَفٌّ",
+   "n",
+   "étagère"
+  ],
+  "قوارير": [
+   "des flacons",
+   "قَارُورَةٌ",
+   "n",
+   "flacon"
+  ],
+  "الزجاج": [
+   "de verre",
+   "زُجَاجٌ",
+   "n",
+   "verre"
+  ],
+  "وأواني": [
+   "et des pots de",
+   "إِنَاءٌ",
+   "n",
+   "récipient"
+  ],
+  "الخزف": [
+   "céramique",
+   "خَزَفٌ",
+   "n",
+   "céramique"
+  ],
+  "وقد": [
+   "et après avoir",
+   "قَدْ",
+   "x"
+  ],
+  "كتب": [
+   "a écrit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "كل": [
+   "chaque",
+   "كُلٌّ",
+   "n",
+   "tout, chaque"
+  ],
+  "اسم": [
+   "le nom de",
+   "اسْمٌ",
+   "n",
+   "nom"
+  ],
+  "بخط": [
+   "d'une écriture",
+   "خَطٌّ",
+   "n",
+   "écriture, ligne"
+  ],
+  "واضح": [
+   "nette",
+   "وَاضِحٌ",
+   "a",
+   "clair"
+  ],
+  "وفي": [
+   "et dans",
+   "فِي",
+   "r",
+   "dans"
+  ],
+  "وسطها": [
+   "son milieu",
+   "وَسَطٌ",
+   "n",
+   "milieu"
+  ],
+  "منضدة": [
+   "une table",
+   "مَنْضَدَةٌ",
+   "n",
+   "table"
+  ],
+  "عريضة": [
+   "large",
+   "عَرِيضٌ",
+   "a",
+   "large"
+  ],
+  "الخشب": [
+   "bois",
+   "خَشَبٌ",
+   "n",
+   "bois"
+  ],
+  "الموازين": [
+   "les balances",
+   "مِيزَانٌ",
+   "n",
+   "balance"
+  ],
+  "النحاسية": [
+   "de cuivre",
+   "نُحَاسِيٌّ",
+   "a",
+   "de cuivre"
+  ],
+  "والهواوين": [
+   "et les mortiers",
+   "هَاوُونٌ",
+   "n",
+   "mortier"
+  ],
+  "الحجرية": [
+   "de pierre",
+   "حَجَرِيٌّ",
+   "a",
+   "de pierre"
+  ],
+  "وإلى": [
+   "et à",
+   "إِلَى",
+   "r",
+   "vers, à"
+  ],
+  "جانبها": [
+   "côté d'elle",
+   "جَانِبٌ",
+   "n",
+   "côté"
+  ],
+  "دفتر": [
+   "un registre",
+   "دَفْتَرٌ",
+   "n",
+   "cahier, registre"
+  ],
+  "ضخم": [
+   "énorme",
+   "ضَخْمٌ",
+   "a",
+   "énorme"
+  ],
+  "يسجل": [
+   "était consigné",
+   "سَجَّلَ",
+   "v",
+   "consigner"
+  ],
+  "دواء": [
+   "un remède",
+   "دَوَاءٌ",
+   "n",
+   "remède"
+  ],
+  "يخرج": [
+   "qui sortait",
+   "خَرَجَ",
+   "v",
+   "sortir"
+  ],
+  "ومقاديره": [
+   "et ses doses",
+   "مِقْدَارٌ",
+   "n",
+   "quantité, dose"
+  ],
+  "واسم": [
+   "et le nom de",
+   "اسْمٌ",
+   "n",
+   "nom"
+  ],
+  "وصفه": [
+   "l'avait prescrit",
+   "وَصَفَ",
+   "v",
+   "décrire, prescrire"
+  ],
+  "الشيخ": [
+   "le maître",
+   "شَيْخٌ",
+   "n",
+   "cheikh, maître"
+  ],
+  "يقول": [
+   "disait",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "مساعد": [
+   "assistant",
+   "مُسَاعِدٌ",
+   "n",
+   "assistant"
+  ],
+  "جديد": [
+   "nouveau",
+   "جَدِيدٌ",
+   "a",
+   "nouveau"
+  ],
+  "الدواء": [
+   "le remède",
+   "دَوَاءٌ",
+   "n",
+   "remède"
+  ],
+  "والسم": [
+   "et le poison",
+   "سُمٌّ",
+   "n",
+   "poison"
+  ],
+  "أخوان": [
+   "deux frères",
+   "أَخٌ",
+   "n",
+   "frère"
+  ],
+  "بني": [
+   "mon petit",
+   "ابْنٌ",
+   "n",
+   "fils"
+  ],
+  "والميزان": [
+   "et la balance",
+   "مِيزَانٌ",
+   "n",
+   "balance"
+  ],
+  "يفرق": [
+   "distingue",
+   "فَرَّقَ",
+   "v",
+   "séparer, distinguer"
+  ],
+  "بينهما": [
+   "entre les deux",
+   "بَيْنَ",
+   "r",
+   "entre"
+  ],
+  "فكانت": [
+   "et elle",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "مقدار": [
+   "dose",
+   "مِقْدَارٌ",
+   "n",
+   "quantité, dose"
+  ],
+  "مرتين": [
+   "deux fois",
+   "مَرَّةٌ",
+   "n",
+   "fois"
+  ],
+  "وتقرأ": [
+   "et lisait",
+   "قَرَأَ",
+   "v",
+   "lire"
+  ],
+  "وصفة": [
+   "ordonnance",
+   "وَصْفَةٌ",
+   "n",
+   "ordonnance"
+  ],
+  "ولا": [
+   "et ne... pas",
+   "لَا",
+   "x"
+  ],
+  "تسلم": [
+   "remettait",
+   "سَلَّمَ",
+   "v",
+   "remettre"
+  ],
+  "تتيقن": [
+   "elle fût certaine",
+   "تَيَقَّنَ",
+   "v",
+   "être certain"
+  ],
+  "أنه": [
+   "qu'il",
+   "أَنَّ",
+   "c",
+   "que"
+  ],
+  "أراده": [
+   "avait voulu",
+   "أَرَادَ",
+   "v",
+   "vouloir"
+  ],
+  "الصباح": [
+   "le matin",
+   "صَبَاحٌ",
+   "n",
+   "matin"
+  ],
+  "الخزانة": [
+   "la pharmacie",
+   "خِزَانَةٌ",
+   "n",
+   "armoire, dépôt"
+  ],
+  "شاب": [
+   "un jeune homme",
+   "شَابٌّ",
+   "n",
+   "jeune homme"
+  ],
+  "طويل": [
+   "grand de",
+   "طَوِيلٌ",
+   "a",
+   "long, grand"
+  ],
+  "القامة": [
+   "taille",
+   "قَامَةٌ",
+   "n",
+   "taille"
+  ],
+  "مغبر": [
+   "poussiéreux de",
+   "مُغْبَرٌّ",
+   "a",
+   "poussiéreux"
+  ],
+  "الثوب": [
+   "vêtement",
+   "ثَوْبٌ",
+   "n",
+   "vêtement"
+  ],
+  "يحمل": [
+   "tenait",
+   "حَمَلَ",
+   "v",
+   "porter"
+  ],
+  "ورقة": [
+   "un feuillet",
+   "وَرَقَةٌ",
+   "n",
+   "feuille"
+  ],
+  "ويقلبها": [
+   "et la tournait",
+   "قَلَّبَ",
+   "v",
+   "retourner"
+  ],
+  "أصابعه": [
+   "ses doigts",
+   "إِصْبَعٌ",
+   "n",
+   "doigt"
+  ],
+  "كمن": [
+   "comme celui qui",
+   "مَنْ",
+   "p",
+   "qui"
+  ],
+  "يشك": [
+   "doute",
+   "شَكَّ",
+   "v",
+   "douter"
+  ],
+  "صحتها": [
+   "son exactitude",
+   "صِحَّةٌ",
+   "n",
+   "santé, exactitude"
+  ],
+  "تحية": [
+   "salutation",
+   "تَحِيَّةٌ",
+   "n",
+   "salutation"
+  ],
+  "أحتاج": [
+   "j'ai besoin",
+   "احْتَاجَ",
+   "v",
+   "avoir besoin"
+  ],
+  "المعجون": [
+   "de cet électuaire",
+   "مَعْجُونٌ",
+   "n",
+   "électuaire, pâte"
+  ],
+  "لمريض": [
+   "pour le malade de",
+   "مَرِيضٌ",
+   "n",
+   "malade"
+  ],
+  "السرير": [
+   "lit",
+   "سَرِيرٌ",
+   "n",
+   "lit"
+  ],
+  "التاسع": [
+   "neuvième",
+   "تَاسِعٌ",
+   "a",
+   "neuvième"
+  ],
+  "ولكن": [
+   "mais",
+   "لَكِنْ",
+   "c",
+   "mais"
+  ],
+  "تحضريه": [
+   "vous le prépariez",
+   "حَضَّرَ",
+   "v",
+   "préparer"
+  ],
+  "قولي": [
+   "dites",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "أثبت": [
+   "a prouvé",
+   "أَثْبَتَ",
+   "v",
+   "prouver"
+  ],
+  "المقدار": [
+   "la dose",
+   "مِقْدَارٌ",
+   "n",
+   "quantité, dose"
+  ],
+  "الصواب": [
+   "le juste",
+   "صَوَابٌ",
+   "n",
+   "justesse, vérité"
+  ],
+  "رفعت": [
+   "leva",
+   "رَفَعَ",
+   "v",
+   "lever"
+  ],
+  "حاجبيها": [
+   "ses sourcils",
+   "حَاجِبٌ",
+   "n",
+   "sourcil"
+  ],
+  "وأجابت": [
+   "et répondit",
+   "أَجَابَ",
+   "v",
+   "répondre"
+  ],
+  "بهدوء": [
+   "avec calme",
+   "هُدُوءٌ",
+   "n",
+   "calme"
+  ],
+  "شيء": [
+   "un peu, quelque chose",
+   "شَيْءٌ",
+   "n",
+   "chose"
+  ],
+  "السخرية": [
+   "ironie",
+   "سُخْرِيَةٌ",
+   "n",
+   "ironie, moquerie"
+  ],
+  "الحكيم": [
+   "le maître",
+   "حَكِيمٌ",
+   "n",
+   "sage, médecin"
+  ],
+  "أبو": [
+   "Abū (« père de »)",
+   "أَبٌ",
+   "n",
+   "père"
+  ],
+  "القاسم": [
+   "al-Qāsim",
+   "قَاسِمٌ",
+   "np"
+  ],
+  "كتبه": [
+   "l'a écrit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "وهو": [
+   "et il",
+   "هُوَ",
+   "p"
+  ],
+  "أشهر": [
+   "le plus célèbre",
+   "أَشْهَرُ",
+   "a",
+   "plus célèbre"
+  ],
+  "أطباء": [
+   "médecins de",
+   "طَبِيبٌ",
+   "n",
+   "médecin"
+  ],
+  "أظن": [
+   "je pense",
+   "ظَنَّ",
+   "v",
+   "penser"
+  ],
+  "يكفي": [
+   "suffit",
+   "كَفَى",
+   "v",
+   "suffire"
+  ],
+  "الشاب": [
+   "le jeune homme",
+   "شَابٌّ",
+   "n",
+   "jeune homme"
+  ],
+  "فقال": [
+   "alors dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "ابتسم": [
+   "souri",
+   "ابْتَسَمَ",
+   "v",
+   "sourire"
+  ],
+  "لأول": [
+   "pour la première",
+   "أَوَّلُ",
+   "a",
+   "premier"
+  ],
+  "مرة": [
+   "fois",
+   "مَرَّةٌ",
+   "n",
+   "fois"
+  ],
+  "فقد": [
+   "car",
+   "قَدْ",
+   "x"
+  ],
+  "الرازي": [
+   "al-Rāzī",
+   "رَازِيٌّ",
+   "np"
+  ],
+  "كتابا": [
+   "un livre",
+   "كِتَابٌ",
+   "n",
+   "livre"
+  ],
+  "كاملا": [
+   "entier",
+   "كَامِلٌ",
+   "a",
+   "entier"
+  ],
+  "الشكوك": [
+   "les doutes",
+   "شَكٌّ",
+   "n",
+   "doute"
+  ],
+  "جالينوس": [
+   "Galien",
+   "جَالِينُوسُ",
+   "np"
+  ],
+  "ولم": [
+   "et ne... pas",
+   "لَمْ",
+   "x"
+  ],
+  "يغضب": [
+   "s'est fâché",
+   "غَضِبَ",
+   "v",
+   "se fâcher"
+  ],
+  "أحد": [
+   "personne",
+   "أَحَدٌ",
+   "n",
+   "quelqu'un, personne"
+  ],
+  "يخافون": [
+   "craignaient",
+   "خَافَ",
+   "v",
+   "craindre"
+  ],
+  "الأسئلة": [
+   "les questions",
+   "سُؤَالٌ",
+   "n",
+   "question"
+  ],
+  "ضحكت": [
+   "rit",
+   "ضَحِكَ",
+   "v",
+   "rire"
+  ],
+  "رغما": [
+   "malgré",
+   "رَغْمٌ",
+   "n",
+   "contrainte"
+  ],
+  "العبارة": [
+   "la formule",
+   "عِبَارَةٌ",
+   "n",
+   "expression, formule"
+  ],
+  "نفسها": [
+   "même",
+   "نَفْسٌ",
+   "n",
+   "soi, âme"
+  ],
+  "يسأل": [
+   "demande",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "يظن": [
+   "croit",
+   "ظَنَّ",
+   "v",
+   "croire, penser"
+  ],
+  "يعلم": [
+   "sait",
+   "عَلِمَ",
+   "v",
+   "savoir"
+  ],
+  "سأحضره": [
+   "je le préparerai",
+   "حَضَّرَ",
+   "v",
+   "préparer"
+  ],
+  "بالمقدار": [
+   "à la dose",
+   "مِقْدَارٌ",
+   "n",
+   "quantité, dose"
+  ],
+  "المكتوب": [
+   "écrite",
+   "مَكْتُوبٌ",
+   "a",
+   "écrit"
+  ],
+  "فالمريض": [
+   "car le malade",
+   "مَرِيضٌ",
+   "n",
+   "malade"
+  ],
+  "ينتظر": [
+   "attend",
+   "انْتَظَرَ",
+   "v",
+   "attendre"
+  ],
+  "جواب": [
+   "la réponse de",
+   "جَوَابٌ",
+   "n",
+   "réponse"
+  ],
+  "الفلاسفة": [
+   "les philosophes",
+   "فَيْلَسُوفٌ",
+   "n",
+   "philosophe"
+  ],
+  "شئت": [
+   "tu le veux",
+   "شَاءَ",
+   "v",
+   "vouloir"
+  ],
+  "فاسأل": [
+   "alors interroge",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "الظهر": [
+   "midi",
+   "ظُهْرٌ",
+   "n",
+   "midi"
+  ],
+  "وقف": [
+   "s'arrêta",
+   "وَقَفَ",
+   "v",
+   "s'arrêter"
+  ],
+  "لحظة": [
+   "un instant",
+   "لَحْظَةٌ",
+   "n",
+   "instant"
+  ],
+  "اسمي": [
+   "mon nom",
+   "اسْمٌ",
+   "n",
+   "nom"
+  ],
+  "يوسف": [
+   "Yūsuf (prénom)",
+   "يُوسُفُ",
+   "np"
+  ],
+  "وأعمل": [
+   "et je travaille",
+   "عَمِلَ",
+   "v",
+   "travailler"
+  ],
+  "شهرين": [
+   "deux mois",
+   "شَهْرٌ",
+   "n",
+   "mois"
+  ],
+  "طبيبا": [
+   "comme médecin",
+   "طَبِيبٌ",
+   "n",
+   "médecin"
+  ],
+  "شابا": [
+   "jeune",
+   "شَابٌّ",
+   "a",
+   "jeune"
+  ],
+  "الحميات": [
+   "des fièvres",
+   "حُمَّى",
+   "n",
+   "fièvre"
+  ],
+  "وأنت": [
+   "et vous",
+   "أَنْتَ",
+   "p"
+  ],
+  "أزن": [
+   "je pèse",
+   "وَزَنَ",
+   "v",
+   "peser"
+  ],
+  "يصفه": [
+   "prescrivent",
+   "وَصَفَ",
+   "v",
+   "décrire, prescrire"
+  ],
+  "وأحتفظ": [
+   "et je garde",
+   "احْتَفَظَ",
+   "v",
+   "garder"
+  ],
+  "بآرائي": [
+   "mes opinions",
+   "رَأْيٌ",
+   "n",
+   "opinion"
+  ],
+  "لنفسي": [
+   "pour moi",
+   "نَفْسٌ",
+   "n",
+   "soi"
+  ],
+  "وخرج": [
+   "et sortit",
+   "خَرَجَ",
+   "v",
+   "sortir"
+  ],
+  "حاملا": [
+   "emportant",
+   "حَامِلٌ",
+   "a",
+   "qui porte"
+  ],
+  "تدر": [
+   "savait",
+   "دَرَى",
+   "v",
+   "savoir"
+  ],
+  "بقيت": [
+   "resta",
+   "بَقِيَ",
+   "v",
+   "rester"
+  ],
+  "تفكر": [
+   "à penser",
+   "فَكَّرَ",
+   "v",
+   "penser"
+  ],
+  "سؤاله": [
+   "sa question",
+   "سُؤَالٌ",
+   "n",
+   "question"
+  ],
+  "طوال": [
+   "durant",
+   "طَوَالَ",
+   "r"
+  ],
+  "النهار": [
+   "la journée",
+   "نَهَارٌ",
+   "n",
+   "jour (journée)"
+  ],
+  "تكن": [
+   "elle n'était pas",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "تعلم": [
+   "savait",
+   "عَلِمَ",
+   "v",
+   "savoir"
+  ],
+  "السؤال": [
+   "la question",
+   "سُؤَالٌ",
+   "n",
+   "question"
+  ],
+  "سيقودها": [
+   "la conduirait",
+   "قَادَ",
+   "v",
+   "conduire"
+  ],
+  "أيام": [
+   "jours",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "أزقة": [
+   "ruelles de",
+   "زُقَاقٌ",
+   "n",
+   "ruelle"
+  ],
+  "الشاغور": [
+   "Shāghūr (quartier de Damas)",
+   "الشَّاغُورُ",
+   "np"
+  ],
+  "مواجهة": [
+   "un affrontement",
+   "مُوَاجَهَةٌ",
+   "n",
+   "affrontement"
+  ]
+ },
+ "pages": [
+  {
+   "titre": "الْفَصْلُ الْأَوَّلُ: بِيمَارِسْتَانُ نُورِ الدِّينِ",
+   "titreFr": "Chapitre 1 : L'hôpital de Nūr ad-Dīn",
+   "p": [
+    [
+     {
+      "ar": "فِي دِمَشْقَ، خِلَالَ الْقَرْنِ السَّادِسِ لِلْهِجْرَةِ، كَانَ أَهْلُ الْمَدِينَةِ يَتَحَدَّثُونَ بِفَخْرٍ عَنْ بِيمَارِسْتَانٍ بَنَاهُ الْمَلِكُ الْعَادِلُ نُورُ الدِّينِ.",
+      "fr": "À Damas, au sixième siècle de l'Hégire, les habitants de la ville parlaient avec fierté d'un hôpital que le roi juste Nūr ad-Dīn avait fait bâtir."
+     },
+     {
+      "ar": "كَانَتْ أَرْوِقَتُهُ تُطِلُّ عَلَى فِنَاءٍ وَاسِعٍ تَتَوَسَّطُهُ بِرْكَةٌ يَجْرِي إِلَيْهَا الْمَاءُ مِنْ نَهْرِ بَرَدَى، وَكَانَتْ قَاعَاتُهُ مُوَزَّعَةً بِحَسَبِ الْأَمْرَاضِ: قَاعَةٌ لِلْجِرَاحَةِ، وَقَاعَةٌ لِأَمْرَاضِ الْعُيُونِ، وَقَاعَةٌ لِلْحُمَّيَاتِ، وَجَنَاحٌ لِلنِّسَاءِ.",
+      "fr": "Ses galeries donnaient sur une vaste cour que ornait en son centre un bassin, où coulait l'eau du Baradā ; ses salles étaient réparties selon les maladies : une pour la chirurgie, une pour les maladies des yeux, une pour les fièvres, et un pavillon pour les femmes."
+     },
+     {
+      "ar": "وَكَانَ الدُّخُولُ إِلَيْهِ مَجَّانًا لِكُلِّ مَنْ جَاءَ، غَنِيًّا كَانَ أَوْ فَقِيرًا، غَرِيبًا أَوِ ابْنَ بَلَدٍ، لِأَنَّ أَوْقَافًا سَخِيَّةً كَانَتْ تُنْفِقُ عَلَى الْأَسِرَّةِ وَالْأَغْذِيَةِ وَالْأَدْوِيَةِ وَأُجُورِ الْأَطِبَّاءِ.",
+      "fr": "On y entrait gratuitement, riche ou pauvre, étranger ou enfant du pays, car de généreuses fondations pieuses finançaient les lits, la nourriture, les remèdes et les honoraires des médecins.",
+      "g": {
+       "من": [
+        "celui qui",
+        "مَنْ",
+        "p",
+        "qui"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "فِي صَبَاحٍ بَارِدٍ مِنْ أَوَاخِرِ الْخَرِيفِ، دَخَلَتْ هِنْدٌ بِنْتُ الطَّبِيبِ سَعِيدٍ مِنَ الْبَابِ الْجَانِبِيِّ، وَهِيَ تَضُمُّ إِلَى صَدْرِهَا سَلَّةً مَلِيئَةً بِالْأَعْشَابِ الْمُجَفَّفَةِ.",
+      "fr": "Par un froid matin de fin d'automne, Hind, fille du médecin Saʿīd, entra par la porte latérale en serrant contre sa poitrine un panier plein d'herbes séchées."
+     },
+     {
+      "ar": "كَانَ أَبُوهَا قَدْ مَاتَ قَبْلَ سَنَتَيْنِ، بَعْدَ أَنْ قَضَى عُمْرَهُ يُدَاوِي الْفُقَرَاءَ فِي حَارَةٍ مِنْ حَارَاتِ الْمَدِينَةِ، وَتَرَكَ لَهَا مَا هُوَ خَيْرٌ مِنَ الْمَالِ: عَيْنًا تُمَيِّزُ النَّبْتَةَ مِنْ أُخْتِهَا الشَّبِيهَةِ بِهَا، وَيَدًا لَا تَرْتَجِفُ حِينَ تَزِنُ.",
+      "fr": "Son père était mort deux ans plus tôt, après avoir passé sa vie à soigner les pauvres dans un quartier de la ville, et il lui avait laissé mieux que de l'argent : un œil qui distinguait une plante de sa sœur jumelle, et une main qui ne tremblait pas quand elle pesait."
+     },
+     {
+      "ar": "وَلِذَلِكَ قَبِلَهَا الصَّيْدَلَانِيُّ مَنْصُورٌ، كَبِيرُ الصَّيَادِلَةِ، مُسَاعِدَةً لَهُ فِي خِزَانَةِ الْأَدْوِيَةِ، وَإِنْ كَانَ ذَلِكَ أَمْرًا غَيْرَ مَأْلُوفٍ فِي تِلْكَ الْأَيَّامِ.",
+      "fr": "C'est pourquoi le pharmacien Manṣūr, chef des pharmaciens, l'accepta comme assistante à la pharmacie, même si la chose n'avait rien d'habituel en ce temps-là."
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّانِي: خِزَانَةُ الْأَدْوِيَةِ",
+   "titreFr": "Chapitre 2 : La pharmacie",
+   "p": [
+    [
+     {
+      "ar": "كَانَتْ خِزَانَةُ الْأَدْوِيَةِ غُرْفَةً طَوِيلَةً تَفُوحُ مِنْهَا رَوَائِحُ الْوَرْدِ وَالصَّمْغِ وَالْكَافُورِ، وَتَصْطَفُّ عَلَى رُفُوفِهَا قَوَارِيرُ الزُّجَاجِ وَأَوَانِي الْخَزَفِ، وَقَدْ كُتِبَ عَلَى كُلٍّ مِنْهَا اسْمُ مَا فِيهِ بِخَطٍّ وَاضِحٍ.",
+      "fr": "La pharmacie était une longue pièce d'où montaient des parfums de rose, de gomme et de camphre ; sur ses étagères s'alignaient des flacons de verre et des pots de céramique, chacun portant, d'une écriture nette, le nom de son contenu.",
+      "g": {
+       "وقد": [
+        "et",
+        "قَدْ",
+        "x"
+       ],
+       "كتب": [
+        "était écrit",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ]
+      }
+     },
+     {
+      "ar": "وَفِي وَسَطِهَا مَنْضَدَةٌ عَرِيضَةٌ مِنَ الْخَشَبِ، عَلَيْهَا الْمَوَازِينُ النُّحَاسِيَّةُ وَالْهَوَاوِينُ الْحَجَرِيَّةُ، وَإِلَى جَانِبِهَا دَفْتَرٌ ضَخْمٌ يُسَجَّلُ فِيهِ كُلُّ دَوَاءٍ يَخْرُجُ، وَمَقَادِيرُهُ، وَاسْمُ الطَّبِيبِ الَّذِي وَصَفَهُ.",
+      "fr": "Au milieu trônait une large table de bois portant les balances de cuivre et les mortiers de pierre ; à côté, un énorme registre où l'on consignait chaque remède sorti, ses doses et le nom du médecin qui l'avait prescrit."
+     },
+     {
+      "ar": "كَانَ الشَّيْخُ مَنْصُورٌ يَقُولُ لِكُلِّ مُسَاعِدٍ جَدِيدٍ: «الدَّوَاءُ وَالسُّمُّ أَخَوَانِ يَا بُنَيَّ، وَالْمِيزَانُ هُوَ الَّذِي يُفَرِّقُ بَيْنَهُمَا».",
+      "fr": "Le maître Manṣūr disait à tout nouvel assistant : « Le remède et le poison sont deux frères, mon enfant, et c'est la balance qui les distingue. »"
+     },
+     {
+      "ar": "فَكَانَتْ هِنْدٌ تَزِنُ كُلَّ مَقْدَارٍ مَرَّتَيْنِ، وَتَقْرَأُ كُلَّ وَصْفَةٍ مَرَّتَيْنِ، وَلَا تُسَلِّمُ دَوَاءً حَتَّى تَتَيَقَّنَ أَنَّهُ هُوَ مَا أَرَادَهُ الطَّبِيبُ.",
+      "fr": "Aussi Hind pesait-elle chaque dose deux fois, lisait chaque ordonnance deux fois, et ne remettait un remède qu'une fois certaine qu'il était bien ce que le médecin avait voulu."
+     }
+    ],
+    [
+     {
+      "ar": "وَفِي ذَلِكَ الصَّبَاحِ دَخَلَ الْخِزَانَةَ شَابٌّ طَوِيلُ الْقَامَةِ، مُغْبَرُّ الثَّوْبِ، يَحْمِلُ وَرَقَةً وَيُقَلِّبُهَا بَيْنَ أَصَابِعِهِ كَمَنْ يَشُكُّ فِي صِحَّتِهَا.",
+      "fr": "Ce matin-là entra dans la pharmacie un jeune homme de haute taille, au vêtement poudreux, qui tenait un feuillet et le tournait entre ses doigts comme on le fait d'un document dont on doute."
+     },
+     {
+      "ar": "قَالَ دُونَ تَحِيَّةٍ: «أَحْتَاجُ إِلَى هَذَا الْمَعْجُونِ لِمَرِيضِ السَّرِيرِ التَّاسِعِ. وَلَكِنْ قَبْلَ أَنْ تُحَضِّرِيهِ، قُولِي لِي: مَنْ أَثْبَتَ أَنَّ هَذَا الْمِقْدَارَ هُوَ الصَّوَابُ؟»",
+      "fr": "Il dit, sans un salut : « Il me faut cet électuaire pour le malade du neuvième lit. Mais avant de le préparer, dites-moi : qui a prouvé que cette dose est la bonne ? »",
+      "g": {
+       "من": [
+        "qui ?",
+        "مَنْ",
+        "p"
+       ]
+      }
+     },
+     {
+      "ar": "رَفَعَتْ هِنْدٌ حَاجِبَيْهَا، وَأَجَابَتْ بِهُدُوءٍ فِيهِ شَيْءٌ مِنَ السُّخْرِيَةِ: «الْحَكِيمُ أَبُو الْقَاسِمِ كَتَبَهُ، وَهُوَ أَشْهَرُ أَطِبَّاءِ دِمَشْقَ. أَظُنُّ أَنَّ هَذَا يَكْفِي».",
+      "fr": "Hind haussa les sourcils et répondit avec un calme où perçait un peu d'ironie : « C'est le maître Abū l-Qāsim qui l'a écrit, et il est le plus célèbre médecin de Damas. Je pense que cela suffit. »"
+     }
+    ]
+   ]
+  },
+  {
+   "titre": "الْفَصْلُ الثَّالِثُ: الشَّابُّ الَّذِي يَشُكُّ",
+   "titreFr": "Chapitre 3 : Le jeune homme qui doute",
+   "p": [
+    [
+     {
+      "ar": "فَقَالَ الشَّابُّ، وَقَدِ ابْتَسَمَ لِأَوَّلِ مَرَّةٍ: «لَا يَكْفِي. فَقَدْ كَتَبَ الرَّازِيُّ كِتَابًا كَامِلًا فِي الشُّكُوكِ عَلَى جَالِينُوسَ، وَلَمْ يَغْضَبْ مِنْهُ أَحَدٌ إِلَّا الَّذِينَ كَانُوا يَخَافُونَ مِنَ الْأَسْئِلَةِ».",
+      "fr": "Le jeune homme dit alors, souriant pour la première fois : « Cela ne suffit pas. Al-Rāzī a écrit un livre entier de doutes contre Galien, et nul ne s'en est fâché, sauf ceux qui avaient peur des questions. »"
+     },
+     {
+      "ar": "ضَحِكَتْ هِنْدٌ رَغْمًا عَنْهَا، فَقَدْ كَانَ أَبُوهَا يَقُولُ الْعِبَارَةَ نَفْسَهَا: «مَنْ لَا يَسْأَلُ يَظُنُّ أَنَّهُ يَعْلَمُ».",
+      "fr": "Hind rit malgré elle, car son père disait exactement la même chose : « Qui ne demande pas croit savoir. »",
+      "g": {
+       "من": [
+        "celui qui",
+        "مَنْ",
+        "p",
+        "qui"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتْ: «سَأُحَضِّرُهُ لَكَ بِالْمِقْدَارِ الْمَكْتُوبِ، فَالْمَرِيضُ لَا يَنْتَظِرُ جَوَابَ الْفَلَاسِفَةِ. وَإِنْ شِئْتَ فَاسْأَلِ الْحَكِيمَ بَعْدَ الظُّهْرِ».",
+      "fr": "Elle dit : « Je vous le préparerai à la dose écrite, car le malade n'attend pas la réponse des philosophes. Et si vous le désirez, interrogez le maître après midi. »"
+     }
+    ],
+    [
+     {
+      "ar": "وَقَفَ الشَّابُّ لَحْظَةً، ثُمَّ قَالَ: «اسْمِي يُوسُفُ، وَأَعْمَلُ مُنْذُ شَهْرَيْنِ طَبِيبًا شَابًّا فِي قَاعَةِ الْحُمَّيَاتِ. وَأَنْتِ؟»",
+      "fr": "Le jeune homme resta un instant immobile, puis dit : « Je m'appelle Yūsuf, et je travaille depuis deux mois comme jeune médecin à la salle des fièvres. Et vous ? »"
+     },
+     {
+      "ar": "«هِنْدٌ بِنْتُ سَعِيدٍ. أَزِنُ مَا يَصِفُهُ الْأَطِبَّاءُ، وَأَحْتَفِظُ بِآرَائِي لِنَفْسِي».",
+      "fr": "« Hind, fille de Saʿīd. Je pèse ce que prescrivent les médecins, et je garde mes opinions pour moi. »"
+     },
+     {
+      "ar": "وَخَرَجَ يُوسُفُ حَامِلًا الْمَعْجُونَ، وَلَمْ تَدْرِ هِنْدٌ لِمَاذَا بَقِيَتْ تُفَكِّرُ فِي سُؤَالِهِ طَوَالَ النَّهَارِ.",
+      "fr": "Yūsuf sortit en emportant l'électuaire, et Hind ne sut pas pourquoi elle continua de penser à sa question toute la journée."
+     }
+    ],
+    [
+     {
+      "ar": "لَمْ تَكُنْ تَعْلَمُ أَنَّ ذَلِكَ السُّؤَالَ سَيَقُودُهَا بَعْدَ أَيَّامٍ إِلَى أَزِقَّةِ الشَّاغُورِ، وَإِلَى مُوَاجَهَةٍ مَعَ أَشْهَرِ أَطِبَّاءِ الْمَدِينَةِ.",
+      "fr": "Elle ne savait pas que cette question la mènerait, quelques jours plus tard, dans les ruelles du Shāghūr, et jusqu'à un affrontement avec le plus célèbre des médecins de la ville."
+     }
+    ]
+   ]
+  }
+ ]
+}

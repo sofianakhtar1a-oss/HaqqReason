@@ -50,7 +50,11 @@ const ARABE = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEF
  * Prononce un texte (anglais par défaut ; un texte écrit en lettres arabes se lit avec une voix arabe).
  * Renvoie une promesse résolue à la fin (ou tout de suite si impossible).
  */
-export function parler(texte: string, vitesse = 0.95, langue?: string): Promise<void> {
+/**
+ * Lit un texte à voix haute. `auDebut` est appelé quand la voix commence vraiment (la bouche en coupe
+ * s'y cale pour que le geste et le son aillent ensemble).
+ */
+export function parler(texte: string, vitesse = 0.95, langue?: string, options?: { auDebut?: () => void }): Promise<void> {
   if (!voixDisponible() || !texte.trim()) return Promise.resolve();
   const code = langue ?? (ARABE.test(texte) ? "ar" : "en");
   const s = window.speechSynthesis;
@@ -62,6 +66,7 @@ export function parler(texte: string, vitesse = 0.95, langue?: string): Promise<
     u.lang = v?.lang ?? (code === "ar" ? "ar-SA" : "en-GB");
     // L'arabe vocalisé se suit mieux un peu plus lentement.
     u.rate = code === "ar" ? Math.min(vitesse, 0.85) : vitesse;
+    if (options?.auDebut) u.onstart = () => options.auDebut?.();
     u.onend = () => resolve();
     u.onerror = () => resolve();
     s.speak(u);

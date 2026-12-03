@@ -26,7 +26,7 @@ export const CORPS = themeAr(
 صَدْرٌ | poitrine | n | A2 | ṣadr | صُدُورٌ | وَضَعَ يَدَهُ عَلَى صَدْرِهِ. | Il a posé sa main sur sa poitrine.
 ظَهْرٌ | dos | n | A1 | ẓahr | ظُهُورٌ | ظَهْرُ الْجَمَلِ عَالٍ. | Le dos du chameau est haut.
 بَطْنٌ | ventre | n | A1 | baṭn | بُطُونٌ | بَطْنِي مُمْتَلِئٌ. | Mon ventre est plein.
-يَدٌ | main, bras | n | A1 | yad | أَيْدٍ | أَغْسِلُ يَدِي قَبْلَ الْأَكْلِ. | Je me lave la main avant de manger.
+يَدٌ | main | n | A1 | yad | أَيْدٍ | أَغْسِلُ يَدَيَّ قَبْلَ الْأَكْلِ. | Je me lave les mains avant de manger.
 ذِرَاعٌ | avant-bras, bras | n | A2 | dhirāʿ | أَذْرُعٌ | رَفَعَ الْوَلَدُ ذِرَاعَهُ. | Le garçon a levé le bras.
 إِصْبَعٌ | doigt | n | A1 | iṣbaʿ | أَصَابِعُ | جَرَحْتُ إِصْبَعِي بِالسِّكِّينِ. | Je me suis coupé le doigt avec le couteau.
 رِجْلٌ | jambe, pied | n | A1 | rijl | أَرْجُلٌ | رِجْلِي تُؤْلِمُنِي. | Ma jambe me fait mal.
@@ -41,7 +41,7 @@ export const CORPS = themeAr(
 دِمَاغٌ | cerveau | n | B1 | dimāgh | أَدْمِغَةٌ | الدِّمَاغُ مَرْكَزُ الْفِكْرِ. | Le cerveau est le centre de la pensée.
 حَاجِبٌ | sourcil | n | B1 | ḥājib | حَوَاجِبُ | حَاجِبُهُ أَسْوَدُ. | Son sourcil est noir.
 بَصَرٌ | vue | n | B1 | baṣar | أَبْصَارٌ | بَصَرُ جَدِّي ضَعِيفٌ. | La vue de mon grand-père est faible.
-سَمْعٌ | ouïe | n | B1 | samʿ | أَسْمَاعٌ | سَمْعُ الْقِطَّةِ قَوِيٌّ. | L'ouïe du chat est fine.
+سَمْعٌ | ouïe | n | B1 | samʿ | أَسْمَاعٌ | سَمْعُ الْقِطَّةِ قَوِيٌّ. | L'ouïe de la chatte est fine.
 رَأَى | voir | v | A1 | raʾā | يَرَى · رُؤْيَةٌ | رَأَيْتُ الْقَمَرَ بِعَيْنِي. | J'ai vu la lune de mes yeux.
 سَمِعَ | entendre | v | A1 | samiʿa | يَسْمَعُ · سَمْعٌ | سَمِعَ الْوَلَدُ صَوْتَ أُمِّهِ. | Le garçon a entendu la voix de sa mère.
 لَمَسَ | toucher | v | A2 | lamasa | يَلْمِسُ · لَمْسٌ | لَمَسَ الطِّفْلُ الْمَاءَ بِيَدِهِ. | L'enfant a touché l'eau de sa main.

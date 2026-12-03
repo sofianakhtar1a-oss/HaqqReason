@@ -12,7 +12,7 @@ const PORTES: Record<string, { titre: string; sur: string; accent: string }> = {
   "/explorer": { titre: "Les preuves de la véracité de l'islam", sur: "La bibliothèque", accent: "emeraude" },
   "/ecrire": { titre: "Le Calame", sur: "Atelier d'écriture", accent: "or" },
   "/alambic": { titre: "L'Alambic", sur: "Studio de fichiers", accent: "amethyste" },
-  "/langues": { titre: "Le Truchement", sur: "Apprendre les langues", accent: "azur" },
+  "/langues": { titre: "Le Polyglotte", sur: "Apprendre les langues", accent: "azur" },
   "/monde": { titre: "Le Portulan", sur: "Apprendre la géographie", accent: "safran" },
   "/corps": { titre: "L'Écorché", sur: "Apprendre l'anatomie", accent: "carmin" },
 };

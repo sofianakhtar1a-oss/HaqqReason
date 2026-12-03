@@ -1,0 +1,212 @@
+[
+ {
+  "id": "tx-a1-au-marche",
+  "niveau": "A1",
+  "titre": "فِي السُّوقِ",
+  "titreFr": "Au marché",
+  "phrases": 9
+ },
+ {
+  "id": "tx-a1-ma-famille",
+  "niveau": "A1",
+  "titre": "أُسْرَتِي",
+  "titreFr": "Ma famille",
+  "phrases": 8
+ },
+ {
+  "id": "tx-a1-ma-journee",
+  "niveau": "A1",
+  "titre": "يَوْمِي",
+  "titreFr": "Ma journée",
+  "phrases": 8
+ },
+ {
+  "id": "tx-a1-mon-ecole",
+  "niveau": "A1",
+  "titre": "مَدْرَسَتِي",
+  "titreFr": "Mon école",
+  "phrases": 8
+ },
+ {
+  "id": "tx-a1-notre-maison",
+  "niveau": "A1",
+  "titre": "بَيْتُنَا",
+  "titreFr": "Notre maison",
+  "phrases": 8
+ },
+ {
+  "id": "tx-a2-chez-le-medecin",
+  "niveau": "A2",
+  "titre": "عِنْدَ الطَّبِيبِ",
+  "titreFr": "Chez le médecin",
+  "phrases": 10
+ },
+ {
+  "id": "tx-a2-la-fete-de-l-aid",
+  "niveau": "A2",
+  "titre": "عِيدُ الْفِطْرِ",
+  "titreFr": "La fête de l'Aïd",
+  "phrases": 9
+ },
+ {
+  "id": "tx-a2-le-week-end-a-la-campagne",
+  "niveau": "A2",
+  "titre": "نِهَايَةُ الْأُسْبُوعِ فِي الرِّيفِ",
+  "titreFr": "Le week-end à la campagne",
+  "phrases": 9
+ },
+ {
+  "id": "tx-a2-un-voyage-en-train",
+  "niveau": "A2",
+  "titre": "رِحْلَةٌ بِالْقِطَارِ",
+  "titreFr": "Un voyage en train",
+  "phrases": 9
+ },
+ {
+  "id": "tx-a2-une-lettre-a-un-ami",
+  "niveau": "A2",
+  "titre": "رِسَالَةٌ إِلَى صَدِيقٍ",
+  "titreFr": "Une lettre à un ami",
+  "phrases": 10
+ },
+ {
+  "id": "tx-b1-histoire-d-une-ville",
+  "niveau": "B1",
+  "titre": "تَارِيخُ مَدِينَةٍ",
+  "titreFr": "Histoire d'une ville",
+  "phrases": 8
+ },
+ {
+  "id": "tx-b1-la-protection-de-l-eau",
+  "niveau": "B1",
+  "titre": "حِمَايَةُ الْمَاءِ",
+  "titreFr": "La protection de l'eau",
+  "phrases": 7
+ },
+ {
+  "id": "tx-b1-les-sports-au-college",
+  "niveau": "B1",
+  "titre": "الرِّيَاضَةُ فِي الْمَدْرَسَةِ الْإِعْدَادِيَّةِ",
+  "titreFr": "Les sports au collège",
+  "phrases": 8
+ },
+ {
+  "id": "tx-b1-un-metier-d-autrefois",
+  "niveau": "B1",
+  "titre": "مِهْنَةٌ قَدِيمَةٌ",
+  "titreFr": "Un métier d'autrefois",
+  "phrases": 8
+ },
+ {
+  "id": "tx-b1-un-savant-musulman",
+  "niveau": "B1",
+  "titre": "عَالِمٌ مُسْلِمٌ",
+  "titreFr": "Un savant musulman",
+  "phrases": 7
+ },
+ {
+  "id": "tx-b2-l-energie-solaire",
+  "niveau": "B2",
+  "titre": "الطَّاقَةُ الشَّمْسِيَّةُ",
+  "titreFr": "L'énergie solaire",
+  "phrases": 8
+ },
+ {
+  "id": "tx-b2-la-maison-de-la-sagesse",
+  "niveau": "B2",
+  "titre": "بَيْتُ الْحِكْمَةِ فِي بَغْدَادَ",
+  "titreFr": "La Maison de la sagesse à Bagdad",
+  "phrases": 8
+ },
+ {
+  "id": "tx-b2-le-desert-et-ses-secrets",
+  "niveau": "B2",
+  "titre": "أَسْرَارُ الصَّحْرَاءِ",
+  "titreFr": "Le désert et ses secrets",
+  "phrases": 8
+ },
+ {
+  "id": "tx-b2-le-sommeil-et-la-sante",
+  "niveau": "B2",
+  "titre": "النَّوْمُ وَالصِّحَّةُ",
+  "titreFr": "Le sommeil et la santé",
+  "phrases": 8
+ },
+ {
+  "id": "tx-b2-une-lettre-de-candidature",
+  "niveau": "B2",
+  "titre": "رِسَالَةُ طَلَبِ عَمَلٍ",
+  "titreFr": "Une lettre de candidature",
+  "phrases": 8
+ },
+ {
+  "id": "tx-c1-l-ethique-du-savant",
+  "niveau": "C1",
+  "titre": "أَخْلَاقُ الْعَالِمِ",
+  "titreFr": "L'éthique du savant",
+  "phrases": 6
+ },
+ {
+  "id": "tx-c1-la-langue-arabe-et-ses-racines",
+  "niveau": "C1",
+  "titre": "اللُّغَةُ الْعَرَبِيَّةُ وَجُذُورُهَا",
+  "titreFr": "La langue arabe et ses racines",
+  "phrases": 7
+ },
+ {
+  "id": "tx-c1-la-lecture-nourriture-de-l-esprit",
+  "niveau": "C1",
+  "titre": "الْقِرَاءَةُ غِذَاءُ الْعَقْلِ",
+  "titreFr": "La lecture, nourriture de l'esprit",
+  "phrases": 7
+ },
+ {
+  "id": "tx-c1-la-traduction-dans-l-histoire",
+  "niveau": "C1",
+  "titre": "التَّرْجَمَةُ فِي التَّارِيخِ",
+  "titreFr": "La traduction dans l'histoire",
+  "phrases": 7
+ },
+ {
+  "id": "tx-c1-la-ville-et-la-memoire",
+  "niveau": "C1",
+  "titre": "الْمَدِينَةُ وَالذَّاكِرَةُ",
+  "titreFr": "La ville et la mémoire",
+  "phrases": 6
+ },
+ {
+  "id": "tx-c2-la-nuit-dans-le-desert",
+  "niveau": "C2",
+  "titre": "لَيْلٌ فِي الصَّحْرَاءِ",
+  "titreFr": "Une nuit dans le désert",
+  "phrases": 7
+ },
+ {
+  "id": "tx-c2-un-portrait-litteraire",
+  "niveau": "C2",
+  "titre": "صُورَةُ أَدِيبٍ",
+  "titreFr": "Portrait d'un homme de lettres",
+  "phrases": 7
+ },
+ {
+  "id": "tx-c2-une-maxime-commentee",
+  "niveau": "C2",
+  "titre": "حِكْمَةٌ وَشَرْحُهَا",
+  "titreFr": "Une maxime et son commentaire",
+  "phrases": 7
+ },
+ {
+  "id": "tx-c2-une-page-de-voyage",
+  "niveau": "C2",
+  "titre": "صَفْحَةٌ مِنْ رِحْلَةٍ",
+  "titreFr": "Une page de voyage",
+  "phrases": 7
+ },
+ {
+  "id": "tx-c2-une-reflexion-sur-le-temps",
+  "niveau": "C2",
+  "titre": "تَأَمُّلٌ فِي الزَّمَنِ",
+  "titreFr": "Une réflexion sur le temps",
+  "phrases": 6
+ }
+]

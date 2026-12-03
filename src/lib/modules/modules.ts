@@ -76,7 +76,7 @@ const ACCUEIL: DefModule = {
       champs: [
         { cle: "titre", libelle: "Titre", defaut: "Par où veux-tu commencer ?" },
         { cle: "intro", libelle: "Introduction", defaut: "Sept espaces : écrire, transformer tes fichiers, apprendre une langue, parcourir le monde, découvrir le corps humain, lire, et comprendre l'islam en vidéo. Tu passes de l'un à l'autre quand tu veux.", long: true },
-        { cle: "meta.description", libelle: "Description pour Google", defaut: "Sept espaces : Le Calame pour écrire, L'Alambic pour convertir ses fichiers, Le Truchement pour apprendre une langue, Le Portulan pour apprendre la géographie, L'Écorché pour apprendre l'anatomie, la bibliothèque des preuves de la véracité de l'islam, et L'Islam authentique en vidéos.", long: true },
+        { cle: "meta.description", libelle: "Description pour Google", defaut: "Sept espaces : Le Calame pour écrire, L'Alambic pour convertir ses fichiers, Le Polyglotte pour apprendre les langues (l'anglais et l'arabe), Le Portulan pour apprendre la géographie, L'Écorché pour apprendre l'anatomie, la bibliothèque des preuves de la véracité de l'islam, et L'Islam authentique en vidéos.", long: true },
       ],
     },
   ],
@@ -90,7 +90,7 @@ const ACCUEIL: DefModule = {
         { cle: "marque", libelle: "Petit mot en haut à droite" },
         { cle: "soustitre", libelle: "Sur-titre" },
         { cle: "titre", libelle: "Titre" },
-        { cle: "texte", libelle: "Texte", long: true, aide: "Dans la carte du Truchement, {mots} et {themes} sont remplacés par les nombres réels du vocabulaire ; dans celle du Portulan, {pays} par le nombre de pays et territoires." },
+        { cle: "texte", libelle: "Texte", long: true, aide: "Dans la carte du Polyglotte, {mots} et {themes} sont remplacés par les nombres réels du vocabulaire ; dans celle du Portulan, {pays} par le nombre de pays et territoires." },
       ],
       elements: [
         {
@@ -114,10 +114,10 @@ const ACCUEIL: DefModule = {
         {
           id: "langues",
           valeurs: {
-            titre: "Le Truchement",
+            titre: "Le Polyglotte",
             soustitre: "Apprendre les langues",
             marque: "Apprendre",
-            texte: "L'anglais pour commencer : {mots} mots en {themes} thèmes, du niveau A1 au C2, révisés au bon moment, des vidéos et des PDF où chaque mot se traduit d'un toucher, et ton propre dictionnaire. Ta progression te suit sur tous tes appareils avec ton compte.",
+            texte: "L'anglais et l'arabe, du niveau A1 au C2 : {mots} mots d'anglais et des milliers de mots d'arabe vocalisés, révisés au bon moment, des histoires et des dictées, la grammaire et la conjugaison, et pour l'arabe l'alphabet et une méthode pour apprendre à lire. Ta progression te suit sur tous tes appareils avec ton compte.",
           },
         },
         {
@@ -287,8 +287,8 @@ const ALAMBIC: DefModule = {
 
 const LANGUES: DefModule = {
   id: "langues",
-  nom: "Le Truchement",
-  description: "L'espace pour apprendre l'anglais : ses textes, ses onglets, l'objectif du jour, et tout le vocabulaire (thèmes et mots).",
+  nom: "Le Polyglotte",
+  description: "L'espace pour apprendre les langues (l'anglais et l'arabe) : ses textes, ses onglets, l'objectif du jour, et tout le vocabulaire anglais (thèmes et mots).",
   // L'anglais vit à /langues/anglais (/langues est le choix de la langue) : c'est là que s'affiche l'aperçu.
   adresse: "/langues/anglais",
   accent: "azur",
@@ -297,7 +297,7 @@ const LANGUES: DefModule = {
     {
       titre: "Présentation",
       champs: [
-        { cle: "meta.titre", libelle: "Titre de l'onglet du navigateur", defaut: "Le Truchement, apprendre l'anglais" },
+        { cle: "meta.titre", libelle: "Titre de l'onglet du navigateur", defaut: "Le Polyglotte, apprendre l'anglais" },
         {
           cle: "meta.description",
           libelle: "Description pour Google",
@@ -305,7 +305,7 @@ const LANGUES: DefModule = {
           aide: "{mots} et {themes} sont remplacés par les nombres réels.",
           long: true,
         },
-        { cle: "tete.titre", libelle: "Nom dans la barre du haut", defaut: "Le Truchement" },
+        { cle: "tete.titre", libelle: "Nom dans la barre du haut", defaut: "Le Polyglotte" },
         { cle: "tete.langues", libelle: "Pastille des langues", defaut: "Anglais › français" },
         { cle: "objectif", libelle: "Objectif de révisions par jour", defaut: "20", nombre: { min: 5, max: 200 } },
       ],
@@ -537,7 +537,7 @@ const ENTREE: DefModule = {
     {
       id: "textes",
       titre: "Les textes sous le titre",
-      aide: "Change chaque texte, masque-le ou supprime-le : un texte supprimé va dans la corbeille du module, d'où tu peux le rétablir. Dans un texte, {mots} est remplacé par le nombre réel de mots du Truchement.",
+      aide: "Change chaque texte, masque-le ou supprime-le : un texte supprimé va dans la corbeille du module, d'où tu peux le rétablir. Dans un texte, {mots} est remplacé par le nombre réel de mots du Polyglotte.",
       nom: "nom",
       champs: [{ cle: "texte", libelle: "Texte", long: true }],
       elements: [

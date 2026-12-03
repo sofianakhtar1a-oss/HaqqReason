@@ -20,8 +20,8 @@ export const TEMPS = themeAr(
 الْجُمُعَةُ | vendredi | n | A1 | al-jumuʿa | - | نُصَلِّي صَلَاةَ الْجُمُعَةِ فِي الْمَسْجِدِ. | Nous faisons la prière du vendredi à la mosquée.
 السَّبْتُ | samedi | n | A1 | as-sabt | - | لَا أَعْمَلُ يَوْمَ السَّبْتِ. | Je ne travaille pas le samedi.
 صَبَاحٌ | matin | n | A1 | ṣabāḥ | - | أَشْرَبُ الشَّايَ فِي الصَّبَاحِ. | Je bois du thé le matin.
-ظُهْرٌ | midi | n | A1 | ẓuhr | - | نَأْكُلُ بَعْدَ الظُّهْرِ. | Nous mangeons après midi.
-عَصْرٌ | après-midi | n | A2 | ʿaṣr | - | نَلْعَبُ الْكُرَةَ بَعْدَ الْعَصْرِ. | Nous jouons au ballon en fin d'après-midi.
+ظُهْرٌ | midi | n | A1 | ẓuhr | - | نَأْكُلُ الْغَدَاءَ عِنْدَ الظُّهْرِ. | Nous déjeunons à midi.
+عَصْرٌ | après-midi, fin d'après-midi | n | A2 | ʿaṣr | - | نَلْعَبُ الْكُرَةَ بَعْدَ الْعَصْرِ. | Nous jouons au ballon en fin d'après-midi.
 مَسَاءٌ | soir | n | A1 | masāʾ | أَمْسِيَةٌ | أَقْرَأُ فِي الْمَسَاءِ. | Je lis le soir.
 لَيْلٌ | nuit | n | A1 | layl | - | الْقَمَرُ يَظْهَرُ فِي اللَّيْلِ. | La lune apparaît la nuit.
 نَهَارٌ | jour (journée, par opposition à la nuit) | n | A1 | nahār | - | نَعْمَلُ فِي النَّهَارِ. | Nous travaillons pendant la journée.
@@ -44,9 +44,9 @@ export const TEMPS = themeAr(
 مُحَرَّمٌ | Muharram (1er mois hégirien) | n | A2 | muḥarram | - | مُحَرَّمٌ أَوَّلُ شُهُورِ السَّنَةِ الْهِجْرِيَّةِ. | Muharram est le premier mois de l'année hégirienne.
 صَفَرٌ | Safar (2e mois) | n | A2 | ṣafar | - | صَفَرٌ هُوَ الشَّهْرُ الثَّانِي. | Safar est le deuxième mois.
 رَبِيعٌ الْأَوَّلُ | Rabi' al-awwal (3e mois) | n | A2 | rabīʿ al-awwal | - | رَبِيعٌ الْأَوَّلُ هُوَ الشَّهْرُ الثَّالِثُ. | Rabi' al-awwal est le troisième mois.
-رَبِيعٌ الْآخِرُ | Rabi' ath-thani (4e mois) | n | A2 | rabīʿ al-ākhir | - | رَبِيعٌ الْآخِرُ بَعْدَ رَبِيعٍ الْأَوَّلِ. | Rabi' ath-thani vient après Rabi' al-awwal.
+رَبِيعٌ الْآخِرُ | Rabi' al-akhir (4e mois) | n | A2 | rabīʿ al-ākhir | - | رَبِيعٌ الْآخِرُ بَعْدَ رَبِيعٍ الْأَوَّلِ. | Rabi' al-akhir vient après Rabi' al-awwal.
 جُمَادَى الْأُولَى | Joumada al-oula (5e mois) | n | A2 | jumādā al-ūlā | - | الشَّهْرُ الْخَامِسُ هُوَ جُمَادَى الْأُولَى. | Le cinquième mois est Joumada al-oula.
-جُمَادَى الْآخِرَةُ | Joumada ath-thania (6e mois) | n | A2 | jumādā al-ākhira | - | الشَّهْرُ السَّادِسُ هُوَ جُمَادَى الْآخِرَةُ. | Le sixième mois est Joumada ath-thania.
+جُمَادَى الْآخِرَةُ | Joumada al-akhira (6e mois) | n | A2 | jumādā al-ākhira | - | الشَّهْرُ السَّادِسُ هُوَ جُمَادَى الْآخِرَةُ. | Le sixième mois est Joumada al-akhira.
 رَجَبٌ | Rajab (7e mois) | n | A2 | rajab | - | رَجَبٌ مِنَ الْأَشْهُرِ الْحُرُمِ. | Rajab est l'un des mois sacrés.
 شَعْبَانُ | Cha'ban (8e mois) | n | A2 | shaʿbān | - | يَأْتِي شَعْبَانُ قَبْلَ رَمَضَانَ. | Cha'ban vient avant Ramadan.
 رَمَضَانُ | Ramadan (9e mois) | n | A1 | ramaḍān | - | نَصُومُ فِي شَهْرِ رَمَضَانَ. | Nous jeûnons pendant le mois de Ramadan.

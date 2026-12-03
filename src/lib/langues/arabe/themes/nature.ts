@@ -37,7 +37,7 @@ export const NATURE = themeAr(
 تُرَابٌ | terre, poussière | n | A2 | turāb | أَتْرِبَةٌ | الْوَلَدُ يَلْعَبُ بِالتُّرَابِ. | Le garçon joue avec la terre.
 عُشْبٌ | herbe | n | A2 | ʿushb | أَعْشَابٌ | الْغَنَمُ تَأْكُلُ الْعُشْبَ. | Les moutons mangent l'herbe.
 وَرَقَةٌ | feuille | n | A2 | waraqa | أَوْرَاقٌ | سَقَطَتْ وَرَقَةٌ صَفْرَاءُ. | Une feuille jaune est tombée.
-دَافِئٌ | tiède, doux | adj | A2 | dāfiʾ | دَافِئَةٌ | الطَّقْسُ دَافِئٌ فِي الرَّبِيعِ. | Le temps est doux au printemps.
+دَافِئٌ | doux, tiède | adj | A2 | dāfiʾ | دَافِئَةٌ | الطَّقْسُ دَافِئٌ فِي الرَّبِيعِ. | Le temps est doux au printemps.
 أَمْطَرَ | pleuvoir | v | A2 | amṭara | يُمْطِرُ · إِمْطَارٌ | أَمْطَرَتِ السَّمَاءُ كَثِيرًا أَمْسِ. | Il a beaucoup plu hier.
 حَرَارَةٌ | chaleur, température | n | B1 | ḥarāra | - | دَرَجَةُ الْحَرَارَةِ مُرْتَفِعَةٌ. | La température est élevée.
 مَوْجَةٌ | vague | n | B1 | mawja | أَمْوَاجٌ | الْمَوْجَةُ عَالِيَةٌ. | La vague est haute.

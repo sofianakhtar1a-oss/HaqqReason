@@ -150,3 +150,24 @@ les harakat, les soukouns qui se suivent, les pages et les questions. Pendant l'
 contrôler un seul lot : `npx tsx scripts/langues/arabe/histoires/valider.mts <id> pages-02.json`.
 Relis ensuite toi-même l'arabe (iʿrāb, accords, hamzas) : le contrôle ne voit pas les fautes de
 grammaire.
+
+## Les histoires longues
+
+La bibliothèque a aussi des **histoires longues**, pour les élèves qui veulent un vrai livre :
+plus de chapitres, une intrigue plus riche (plusieurs personnages, une énigme ou une quête, des
+retournements), mais des pages de la même longueur que les autres (elles se lisent sur un
+téléphone). Dans `meta.json`, ajoute `"longue": true`.
+
+| Niveau | Pages | Mots par page |
+|---|---|---|
+| A1 | 12 | 45 à 95 |
+| A2 | 14 | 65 à 125 |
+| B1 | 16 | 85 à 160 |
+| B2 | 16 | 100 à 185 |
+| C1 | 18 | 115 à 210 |
+| C2 | 18 | 130 à 230 |
+
+- 8 à 12 questions de compréhension, réparties sur toute l'histoire.
+- Lots de 3 pages au plus (4 en A1 et A2), avec le bon `debut`.
+- Le reste ne change pas : chaque mot glosé, tout vocalisé, le contrôle doit finir sur
+  « 0 problème(s) ».

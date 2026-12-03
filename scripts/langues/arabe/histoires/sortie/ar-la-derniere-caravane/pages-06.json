@@ -1,0 +1,2093 @@
+{
+ "debut": 16,
+ "pages": [
+  {
+   "p": [
+    [
+     {
+      "ar": "«وَفِي الْيَوْمِ السَّابِعِ وَالثَّلَاثِينَ، فِي ضُحًى بَارِدٍ، لَاحَتْ لَنَا النَّخِيلُ؛ خُضْرَةٌ دَاكِنَةٌ بَعْدَ أَسَابِيعَ لَمْ نَرَ فِيهَا إِلَّا الْأَصْفَرَ وَالرَّمَادِيَّ.»",
+      "fr": "« Le trente-septième jour, par un matin froid, les palmiers se dessinèrent devant nous : un vert sombre après des semaines où nous n'avions vu que du jaune et du gris. »",
+      "g": {
+       "وفي": [
+        "et dans",
+        "فِي",
+        "r",
+        "dans"
+       ],
+       "اليوم": [
+        "le jour",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "السابع": [
+        "le septième",
+        "سَابِعٌ",
+        "a",
+        "septième"
+       ],
+       "والثلاثين": [
+        "et trente",
+        "ثَلَاثُونَ",
+        "n",
+        "trente"
+       ],
+       "ضحى": [
+        "un matin",
+        "ضُحًى",
+        "n",
+        "matinée"
+       ],
+       "بارد": [
+        "froid",
+        "بَارِدٌ",
+        "a",
+        "froid"
+       ],
+       "لاحت": [
+        "apparurent",
+        "لَاحَ",
+        "v",
+        "apparaître"
+       ],
+       "النخيل": [
+        "les palmiers",
+        "نَخِيلٌ",
+        "n",
+        "palmiers"
+       ],
+       "خضرة": [
+        "une verdure",
+        "خُضْرَةٌ",
+        "n",
+        "verdure"
+       ],
+       "داكنة": [
+        "sombre",
+        "دَاكِنٌ",
+        "a",
+        "sombre"
+       ],
+       "أسابيع": [
+        "semaines",
+        "أُسْبُوعٌ",
+        "n",
+        "semaine"
+       ],
+       "نر": [
+        "nous vîmes",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "الأصفر": [
+        "le jaune",
+        "أَصْفَرُ",
+        "a",
+        "jaune"
+       ],
+       "والرمادي": [
+        "et le gris",
+        "رَمَادِيٌّ",
+        "a",
+        "gris"
+       ]
+      }
+     },
+     {
+      "ar": "«وَتَحْتَ النَّخِيلِ كَانَتْ تَمْتَدُّ الْأَحْوَاضُ، مِئَاتُ الْمَرَايَا الصَّغِيرَةِ الْمُتَجَاوِرَةِ، وَكُلُّ مِرْآةٍ مِنْهَا بِلَوْنٍ: أَبْيَضُ كَالْعَظْمِ، وَوَرْدِيٌّ كَالْفَجْرِ، وَرَمَادِيٌّ كَالْحَمَامِ.»",
+      "fr": "« Sous les palmiers s'étendaient les bassins, des centaines de petits miroirs côte à côte, chacun d'une couleur : blanc comme l'os, rose comme l'aube, gris comme la colombe. »",
+      "g": {
+       "وتحت": [
+        "et sous",
+        "تَحْتَ",
+        "r",
+        "sous"
+       ],
+       "النخيل": [
+        "les palmiers",
+        "نَخِيلٌ",
+        "n",
+        "palmiers"
+       ],
+       "تمتد": [
+        "s'étendent",
+        "امْتَدَّ",
+        "v",
+        "s'étendre"
+       ],
+       "الأحواض": [
+        "les bassins",
+        "حَوْضٌ",
+        "n",
+        "bassin"
+       ],
+       "مئات": [
+        "des centaines",
+        "مِئَةٌ",
+        "n",
+        "centaine"
+       ],
+       "المرايا": [
+        "les miroirs",
+        "مِرْآةٌ",
+        "n",
+        "miroir"
+       ],
+       "الصغيرة": [
+        "petits",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "المتجاورة": [
+        "contigus",
+        "مُتَجَاوِرٌ",
+        "a",
+        "contigu"
+       ],
+       "وكل": [
+        "et chaque",
+        "كُلٌّ",
+        "n",
+        "chaque, tout"
+       ],
+       "مرآة": [
+        "miroir",
+        "مِرْآةٌ",
+        "n",
+        "miroir"
+       ],
+       "بلون": [
+        "d'une couleur",
+        "لَوْنٌ",
+        "n",
+        "couleur"
+       ],
+       "أبيض": [
+        "blanc",
+        "أَبْيَضُ",
+        "a",
+        "blanc"
+       ],
+       "كالعظم": [
+        "comme l'os",
+        "عَظْمٌ",
+        "n",
+        "os"
+       ],
+       "ووردي": [
+        "et rose",
+        "وَرْدِيٌّ",
+        "a",
+        "rose"
+       ],
+       "كالفجر": [
+        "comme l'aube",
+        "فَجْرٌ",
+        "n",
+        "aube"
+       ],
+       "ورمادي": [
+        "et gris",
+        "رَمَادِيٌّ",
+        "a",
+        "gris"
+       ],
+       "كالحمام": [
+        "comme la colombe",
+        "حَمَامٌ",
+        "n",
+        "colombe"
+       ]
+      }
+     },
+     {
+      "ar": "«وَكَانَ الْهَوَاءُ مُشْبَعًا بِرَائِحَةٍ حَادَّةٍ نَظِيفَةٍ، كَأَنَّ الدُّنْيَا غُسِلَتْ بِدَمْعَةٍ ضَخْمَةٍ ثُمَّ تُرِكَتْ لِتَجِفَّ.»",
+      "fr": "« L'air était saturé d'une odeur vive et propre, comme si le monde avait été lavé d'une larme énorme puis laissé à sécher. »",
+      "g": {
+       "وكان": [
+        "et était",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "الهواء": [
+        "l'air",
+        "هَوَاءٌ",
+        "n",
+        "air"
+       ],
+       "مشبعا": [
+        "saturé",
+        "مُشْبَعٌ",
+        "a",
+        "saturé"
+       ],
+       "برائحة": [
+        "d'une odeur",
+        "رَائِحَةٌ",
+        "n",
+        "odeur"
+       ],
+       "حادة": [
+        "vive",
+        "حَادٌّ",
+        "a",
+        "vif, aigu"
+       ],
+       "نظيفة": [
+        "propre",
+        "نَظِيفٌ",
+        "a",
+        "propre"
+       ],
+       "كأن": [
+        "comme si",
+        "كَأَنَّ",
+        "c",
+        "comme si"
+       ],
+       "الدنيا": [
+        "le monde",
+        "دُنْيَا",
+        "n",
+        "monde"
+       ],
+       "غسلت": [
+        "fut lavé",
+        "غَسَلَ",
+        "v",
+        "laver"
+       ],
+       "بدمعة": [
+        "d'une larme",
+        "دَمْعَةٌ",
+        "n",
+        "larme"
+       ],
+       "ضخمة": [
+        "énorme",
+        "ضَخْمٌ",
+        "a",
+        "énorme"
+       ],
+       "تركت": [
+        "fut laissé",
+        "تَرَكَ",
+        "v",
+        "laisser"
+       ],
+       "لتجف": [
+        "pour qu'il sèche",
+        "جَفَّ",
+        "v",
+        "sécher"
+       ]
+      }
+     },
+     {
+      "ar": "«وَرَأَيْنَا الْعُمَّالَ، رِجَالًا نَحِيلِينَ شَقَّ الْمِلْحُ جُلُودَهُمْ، يَقِفُونَ فِي الْحُفَرِ إِلَى رُكَبِهِمْ، وَيَطْرُقُونَ الْمِلْحَ فِي قَوَالِبَ مِنَ الطِّينِ طَرْقًا مُنْتَظِمًا كَنَبْضِ قَلْبٍ.»",
+      "fr": "« Nous vîmes les ouvriers, des hommes maigres dont le sel avait fendu la peau, debout dans les fosses jusqu'aux genoux, battant le sel dans des moules d'argile d'un martèlement régulier comme un pouls. »",
+      "g": {
+       "ورأينا": [
+        "et nous vîmes",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "العمال": [
+        "les ouvriers",
+        "عَامِلٌ",
+        "n",
+        "ouvrier"
+       ],
+       "رجالا": [
+        "des hommes",
+        "رَجُلٌ",
+        "n",
+        "homme"
+       ],
+       "نحيلين": [
+        "maigres",
+        "نَحِيلٌ",
+        "a",
+        "maigre"
+       ],
+       "شق": [
+        "a fendu",
+        "شَقَّ",
+        "v",
+        "fendre"
+       ],
+       "الملح": [
+        "le sel",
+        "مِلْحٌ",
+        "n",
+        "sel"
+       ],
+       "جلودهم": [
+        "leur peau",
+        "جِلْدٌ",
+        "n",
+        "peau"
+       ],
+       "يقفون": [
+        "se tiennent",
+        "وَقَفَ",
+        "v",
+        "se tenir debout"
+       ],
+       "الحفر": [
+        "les fosses",
+        "حُفْرَةٌ",
+        "n",
+        "fosse"
+       ],
+       "ركبهم": [
+        "leurs genoux",
+        "رُكْبَةٌ",
+        "n",
+        "genou"
+       ],
+       "ويطرقون": [
+        "et battent",
+        "طَرَقَ",
+        "v",
+        "frapper, battre"
+       ],
+       "الملح#2": [
+        "le sel",
+        "مِلْحٌ",
+        "n",
+        "sel"
+       ],
+       "قوالب": [
+        "des moules",
+        "قَالَبٌ",
+        "n",
+        "moule"
+       ],
+       "الطين": [
+        "l'argile",
+        "طِينٌ",
+        "n",
+        "argile"
+       ],
+       "طرقا": [
+        "un martèlement",
+        "طَرْقٌ",
+        "n",
+        "martèlement"
+       ],
+       "منتظما": [
+        "régulier",
+        "مُنْتَظِمٌ",
+        "a",
+        "régulier"
+       ],
+       "كنبض": [
+        "comme le pouls",
+        "نَبْضٌ",
+        "n",
+        "pouls"
+       ],
+       "قلب": [
+        "d'un cœur",
+        "قَلْبٌ",
+        "n",
+        "cœur"
+       ]
+      }
+     },
+     {
+      "ar": "«وَكَانَتِ الْقَوَالِبُ الْبَيْضَاءُ تُرَصُّ تَحْتَ الشَّمْسِ مَخَارِيطَ صَغِيرَةً كَأَهْرَامٍ مُصَغَّرَةٍ، وَيَتَلَأْلَأُ عَلَيْهَا الضَّوْءُ حَتَّى تُؤْلِمَ الْعُيُونَ.»",
+      "fr": "« Les pains blancs s'alignaient au soleil en petits cônes, comme des pyramides miniatures, et la lumière y scintillait au point de faire mal aux yeux. »",
+      "g": {
+       "وكانت": [
+        "et étaient",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "القوالب": [
+        "les pains",
+        "قَالَبٌ",
+        "n",
+        "moule, pain"
+       ],
+       "البيضاء": [
+        "blancs",
+        "أَبْيَضُ",
+        "a",
+        "blanc"
+       ],
+       "ترص": [
+        "s'alignent",
+        "رَصَّ",
+        "v",
+        "aligner"
+       ],
+       "الشمس": [
+        "le soleil",
+        "شَمْسٌ",
+        "n",
+        "soleil"
+       ],
+       "مخاريط": [
+        "des cônes",
+        "مَخْرُوطٌ",
+        "n",
+        "cône"
+       ],
+       "صغيرة": [
+        "petits",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "كأهرام": [
+        "comme des pyramides",
+        "هَرَمٌ",
+        "n",
+        "pyramide"
+       ],
+       "مصغرة": [
+        "miniatures",
+        "مُصَغَّرٌ",
+        "a",
+        "miniature"
+       ],
+       "ويتلألأ": [
+        "et scintille",
+        "تَلَأْلَأَ",
+        "v",
+        "scintiller"
+       ],
+       "الضوء": [
+        "la lumière",
+        "ضَوْءٌ",
+        "n",
+        "lumière"
+       ],
+       "تؤلم": [
+        "fasse mal",
+        "آلَمَ",
+        "v",
+        "faire mal"
+       ],
+       "العيون": [
+        "les yeux",
+        "عَيْنٌ",
+        "n",
+        "œil"
+       ]
+      }
+     },
+     {
+      "ar": "«وَوَقَفَ أَكْلِي، وَقَدْ عَادَتْ إِلَى وَجْهِهِ حُمْرَةٌ خَفِيفَةٌ، أَمَامَ هَذَا كُلِّهِ صَامِتًا، وَهُوَ الَّذِي لَمْ يَسْكُتْ يَوْمًا، ثُمَّ هَمَسَ: هَذَا هُوَ الْمَكَانُ الَّذِي كَانَ جَدِّي يُحَدِّثُنِي عَنْهُ.»",
+      "fr": "« Akli se tint devant tout cela, muet, lui qui ne s'était jamais tu, une légère rougeur revenue sur son visage ; puis il souffla : voici l'endroit dont mon grand-père me parlait. »",
+      "g": {
+       "ووقف": [
+        "et se tint",
+        "وَقَفَ",
+        "v",
+        "se tenir debout"
+       ],
+       "أكلي": [
+        "Akli",
+        "أَكْلِي",
+        "np"
+       ],
+       "وقد": [
+        "et déjà",
+        "قَدْ",
+        "x",
+        "déjà"
+       ],
+       "عادت": [
+        "est revenue",
+        "عَادَ",
+        "v",
+        "revenir"
+       ],
+       "وجهه": [
+        "son visage",
+        "وَجْهٌ",
+        "n",
+        "visage"
+       ],
+       "حمرة": [
+        "une rougeur",
+        "حُمْرَةٌ",
+        "n",
+        "rougeur"
+       ],
+       "خفيفة": [
+        "légère",
+        "خَفِيفٌ",
+        "a",
+        "léger"
+       ],
+       "كله": [
+        "tout",
+        "كُلٌّ",
+        "n",
+        "tout"
+       ],
+       "صامتا": [
+        "muet",
+        "صَامِتٌ",
+        "a",
+        "silencieux"
+       ],
+       "وهو": [
+        "et lui",
+        "هُوَ",
+        "p",
+        "lui"
+       ],
+       "يسكت": [
+        "s'est tu",
+        "سَكَتَ",
+        "v",
+        "se taire"
+       ],
+       "يوما": [
+        "un jour",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "همس": [
+        "souffla",
+        "هَمَسَ",
+        "v",
+        "chuchoter"
+       ],
+       "المكان": [
+        "le lieu",
+        "مَكَانٌ",
+        "n",
+        "lieu"
+       ],
+       "جدي": [
+        "mon grand-père",
+        "جَدٌّ",
+        "n",
+        "grand-père"
+       ],
+       "يحدثني": [
+        "me parlait",
+        "حَدَّثَ",
+        "v",
+        "parler à"
+       ]
+      }
+     },
+     {
+      "ar": "«وَبَعْدَ الصَّفْقَةِ، حِينَ صَارَ كُلُّ بَعِيرٍ يَحْمِلُ حِمْلَيْنِ مِنَ الْمِلْحِ مَرْبُوطَيْنِ بِالْحِبَالِ، رَفَعْنَا الْأَيْدِيَ إِلَى السَّمَاءِ وَشَكَرْنَا اللَّهَ عَلَى أَنَّنَا بَلَغْنَا.»",
+      "fr": "« Après le marché conclu, quand chaque chameau porta deux charges de sel liées de cordes, nous levâmes les mains vers le ciel et remerciâmes Dieu d'être arrivés. »",
+      "g": {
+       "وبعد": [
+        "et après",
+        "بَعْدَ",
+        "r",
+        "après"
+       ],
+       "الصفقة": [
+        "le marché conclu",
+        "صَفْقَةٌ",
+        "n",
+        "marché conclu"
+       ],
+       "صار": [
+        "devint",
+        "صَارَ",
+        "v",
+        "devenir"
+       ],
+       "بعير": [
+        "chameau",
+        "بَعِيرٌ",
+        "n",
+        "chameau"
+       ],
+       "يحمل": [
+        "porte",
+        "حَمَلَ",
+        "v",
+        "porter"
+       ],
+       "حملين": [
+        "deux charges",
+        "حِمْلٌ",
+        "n",
+        "charge"
+       ],
+       "الملح": [
+        "le sel",
+        "مِلْحٌ",
+        "n",
+        "sel"
+       ],
+       "مربوطين": [
+        "liées",
+        "مَرْبُوطٌ",
+        "a",
+        "attaché"
+       ],
+       "بالحبال": [
+        "avec les cordes",
+        "حَبْلٌ",
+        "n",
+        "corde"
+       ],
+       "رفعنا": [
+        "nous levâmes",
+        "رَفَعَ",
+        "v",
+        "lever"
+       ],
+       "الأيدي": [
+        "les mains",
+        "يَدٌ",
+        "n",
+        "main"
+       ],
+       "السماء": [
+        "le ciel",
+        "سَمَاءٌ",
+        "n",
+        "ciel"
+       ],
+       "وشكرنا": [
+        "et nous remerciâmes",
+        "شَكَرَ",
+        "v",
+        "remercier"
+       ],
+       "على": [
+        "pour le fait",
+        "عَلَى",
+        "r",
+        "sur"
+       ],
+       "أننا": [
+        "que nous",
+        "أَنَّ",
+        "c",
+        "que"
+       ],
+       "بلغنا": [
+        "nous atteignîmes",
+        "بَلَغَ",
+        "v",
+        "atteindre"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "مَمَالِحُ بِلْمَا",
+   "titreFr": "Chapitre 16 : Les salines de Bilma"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "«كَانَ طَرِيقُ الْعَوْدَةِ أَثْقَلَ مِنَ الذَّهَابِ، فَالْمِلْحُ يُحْنِي الظُّهُورَ وَالْقَلْبَ مَعًا، وَلَكِنَّ فِي الْعَوْدَةِ طُمَأْنِينَةً لَا يَعْرِفُهَا مَنْ لَمْ يَبْلُغْ.»",
+      "fr": "« Le chemin du retour était plus lourd que l'aller, car le sel courbe à la fois les dos et le cœur ; mais il y a dans le retour une quiétude que ne connaît pas celui qui n'est pas arrivé. »",
+      "g": {
+       "طريق": [
+        "la route",
+        "طَرِيقٌ",
+        "n",
+        "route"
+       ],
+       "العودة": [
+        "le retour",
+        "عَوْدَةٌ",
+        "n",
+        "retour"
+       ],
+       "أثقل": [
+        "plus lourd",
+        "ثَقِيلٌ",
+        "a",
+        "lourd"
+       ],
+       "الذهاب": [
+        "l'aller",
+        "ذَهَابٌ",
+        "n",
+        "aller"
+       ],
+       "فالملح": [
+        "car le sel",
+        "مِلْحٌ",
+        "n",
+        "sel"
+       ],
+       "يحني": [
+        "courbe",
+        "أَحْنَى",
+        "v",
+        "courber"
+       ],
+       "الظهور": [
+        "les dos",
+        "ظَهْرٌ",
+        "n",
+        "dos"
+       ],
+       "والقلب": [
+        "et le cœur",
+        "قَلْبٌ",
+        "n",
+        "cœur"
+       ],
+       "معا": [
+        "ensemble",
+        "مَعًا",
+        "d",
+        "ensemble"
+       ],
+       "ولكن": [
+        "mais",
+        "لَكِنَّ",
+        "c",
+        "mais"
+       ],
+       "العودة#2": [
+        "le retour",
+        "عَوْدَةٌ",
+        "n",
+        "retour"
+       ],
+       "طمأنينة": [
+        "une quiétude",
+        "طُمَأْنِينَةٌ",
+        "n",
+        "quiétude"
+       ],
+       "يعرفها": [
+        "la connaît",
+        "عَرَفَ",
+        "v",
+        "connaître"
+       ],
+       "من#2": [
+        "celui qui",
+        "مَنْ",
+        "p",
+        "qui"
+       ],
+       "يبلغ": [
+        "est arrivé",
+        "بَلَغَ",
+        "v",
+        "atteindre"
+       ]
+      }
+     },
+     {
+      "ar": "«وَفِي مَنْزِلٍ قَرِيبٍ مِنْ دِيرْكُو سَمِعْنَا لِأَوَّلِ مَرَّةٍ ذَلِكَ الصَّوْتَ: هَدِيرٌ بَعِيدٌ كَأَنَّ الْأَرْضَ تَسْعُلُ، ثُمَّ ظَهَرَ عَلَى الْأُفُقِ غُبَارٌ يَتَقَدَّمُ بِلَا فَرَسٍ وَلَا جَمَلٍ.»",
+      "fr": "« À une étape proche de Dirkou, nous entendîmes pour la première fois ce bruit : un grondement lointain, comme si la terre toussait ; puis une poussière parut à l'horizon, avançant sans cheval et sans chameau. »",
+      "g": {
+       "وفي": [
+        "et dans",
+        "فِي",
+        "r",
+        "dans"
+       ],
+       "منزل": [
+        "une étape",
+        "مَنْزِلٌ",
+        "n",
+        "étape, halte"
+       ],
+       "قريب": [
+        "proche",
+        "قَرِيبٌ",
+        "a",
+        "proche"
+       ],
+       "ديركو": [
+        "Dirkou",
+        "دِيرْكُو",
+        "np"
+       ],
+       "سمعنا": [
+        "nous entendîmes",
+        "سَمِعَ",
+        "v",
+        "entendre"
+       ],
+       "لأول": [
+        "pour la première",
+        "أَوَّلُ",
+        "a",
+        "premier"
+       ],
+       "مرة": [
+        "fois",
+        "مَرَّةٌ",
+        "n",
+        "fois"
+       ],
+       "الصوت": [
+        "le bruit",
+        "صَوْتٌ",
+        "n",
+        "bruit"
+       ],
+       "هدير": [
+        "un grondement",
+        "هَدِيرٌ",
+        "n",
+        "grondement"
+       ],
+       "بعيد": [
+        "lointain",
+        "بَعِيدٌ",
+        "a",
+        "lointain"
+       ],
+       "كأن": [
+        "comme si",
+        "كَأَنَّ",
+        "c",
+        "comme si"
+       ],
+       "الأرض": [
+        "la terre",
+        "أَرْضٌ",
+        "n",
+        "terre"
+       ],
+       "تسعل": [
+        "tousse",
+        "سَعَلَ",
+        "v",
+        "tousser"
+       ],
+       "ظهر": [
+        "apparut",
+        "ظَهَرَ",
+        "v",
+        "apparaître"
+       ],
+       "الأفق": [
+        "l'horizon",
+        "أُفُقٌ",
+        "n",
+        "horizon"
+       ],
+       "غبار": [
+        "une poussière",
+        "غُبَارٌ",
+        "n",
+        "poussière"
+       ],
+       "يتقدم": [
+        "avance",
+        "تَقَدَّمَ",
+        "v",
+        "avancer"
+       ],
+       "بلا": [
+        "sans",
+        "لَا",
+        "r",
+        "sans"
+       ],
+       "فرس": [
+        "cheval",
+        "فَرَسٌ",
+        "n",
+        "cheval"
+       ],
+       "ولا": [
+        "et ni",
+        "لَا",
+        "x",
+        "ni"
+       ],
+       "جمل": [
+        "chameau",
+        "جَمَلٌ",
+        "n",
+        "chameau"
+       ]
+      }
+     },
+     {
+      "ar": "«ثُمَّ مَرَّتْ بِنَا عَلَى بُعْدِ مِئَةِ خُطْوَةٍ شَاحِنَةٌ ضَخْمَةٌ مُحَمَّلَةٌ بِالْأَكْيَاسِ، وَخَلْفَهَا سَحَابَةٌ صَفْرَاءُ، وَرَجُلٌ يَجْلِسُ فَوْقَ الْحِمْلِ وَيُلَوِّحُ لَنَا كَمَا يُلَوِّحُ لِلْأَطْفَالِ.»",
+      "fr": "« Puis passa près de nous, à cent pas, un énorme camion chargé de sacs, avec derrière lui un nuage jaune, et un homme assis sur la charge qui nous faisait signe comme on fait signe aux enfants. »",
+      "g": {
+       "مرت": [
+        "passa",
+        "مَرَّ",
+        "v",
+        "passer"
+       ],
+       "بنا": [
+        "par nous",
+        "بِ",
+        "r",
+        "par"
+       ],
+       "بعد": [
+        "à distance",
+        "بُعْدٌ",
+        "n",
+        "distance"
+       ],
+       "مئة": [
+        "cent",
+        "مِئَةٌ",
+        "n",
+        "cent"
+       ],
+       "خطوة": [
+        "pas",
+        "خُطْوَةٌ",
+        "n",
+        "pas"
+       ],
+       "شاحنة": [
+        "un camion",
+        "شَاحِنَةٌ",
+        "n",
+        "camion"
+       ],
+       "ضخمة": [
+        "énorme",
+        "ضَخْمٌ",
+        "a",
+        "énorme"
+       ],
+       "محملة": [
+        "chargé",
+        "مُحَمَّلٌ",
+        "a",
+        "chargé"
+       ],
+       "بالأكياس": [
+        "de sacs",
+        "كِيسٌ",
+        "n",
+        "sac"
+       ],
+       "وخلفها": [
+        "et derrière lui",
+        "خَلْفَ",
+        "r",
+        "derrière"
+       ],
+       "سحابة": [
+        "un nuage",
+        "سَحَابَةٌ",
+        "n",
+        "nuage"
+       ],
+       "صفراء": [
+        "jaune",
+        "أَصْفَرُ",
+        "a",
+        "jaune"
+       ],
+       "ورجل": [
+        "et un homme",
+        "رَجُلٌ",
+        "n",
+        "homme"
+       ],
+       "يجلس": [
+        "est assis",
+        "جَلَسَ",
+        "v",
+        "s'asseoir"
+       ],
+       "الحمل": [
+        "la charge",
+        "حِمْلٌ",
+        "n",
+        "charge"
+       ],
+       "ويلوح": [
+        "et fait signe",
+        "لَوَّحَ",
+        "v",
+        "faire signe"
+       ],
+       "كما": [
+        "comme",
+        "كَمَا",
+        "c",
+        "comme"
+       ],
+       "يلوح": [
+        "fait signe",
+        "لَوَّحَ",
+        "v",
+        "faire signe"
+       ],
+       "للأطفال": [
+        "aux enfants",
+        "طِفْلٌ",
+        "n",
+        "enfant"
+       ]
+      }
+     },
+     {
+      "ar": "«وَقَفْنَا جَمِيعًا نَنْظُرُ إِلَيْهَا، أَرْبَعُونَ رَجُلًا وَثَلَاثُمِئَةِ بَعِيرٍ، كَأَنَّنَا نَشْهَدُ مَوْكِبَ جِنَازَةٍ لَا نَعْرِفُ مَنِ الْمَيِّتُ فِيهِ.»",
+      "fr": "« Nous restâmes tous à la regarder, quarante hommes et trois cents chameaux, comme si nous assistions à un cortège funèbre sans savoir qui y était le mort. »",
+      "g": {
+       "وقفنا": [
+        "nous nous tînmes",
+        "وَقَفَ",
+        "v",
+        "se tenir debout"
+       ],
+       "جميعا": [
+        "tous",
+        "جَمِيعًا",
+        "d",
+        "tous ensemble"
+       ],
+       "ننظر": [
+        "nous regardons",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "أربعون": [
+        "quarante",
+        "أَرْبَعُونَ",
+        "n",
+        "quarante"
+       ],
+       "رجلا": [
+        "hommes",
+        "رَجُلٌ",
+        "n",
+        "homme"
+       ],
+       "وثلاثمئة": [
+        "et trois cents",
+        "ثَلَاثُمِئَةٍ",
+        "n",
+        "trois cents"
+       ],
+       "بعير": [
+        "chameau",
+        "بَعِيرٌ",
+        "n",
+        "chameau"
+       ],
+       "كأننا": [
+        "comme si nous",
+        "كَأَنَّ",
+        "c",
+        "comme si"
+       ],
+       "نشهد": [
+        "assistons",
+        "شَهِدَ",
+        "v",
+        "assister, témoigner"
+       ],
+       "موكب": [
+        "un cortège",
+        "مَوْكِبٌ",
+        "n",
+        "cortège"
+       ],
+       "جنازة": [
+        "funéraire",
+        "جِنَازَةٌ",
+        "n",
+        "funérailles"
+       ],
+       "نعرف": [
+        "nous savons",
+        "عَرَفَ",
+        "v",
+        "savoir"
+       ],
+       "من": [
+        "qui",
+        "مَنْ",
+        "p",
+        "qui"
+       ],
+       "الميت": [
+        "le mort",
+        "مَيِّتٌ",
+        "n",
+        "mort"
+       ]
+      }
+     },
+     {
+      "ar": "«وَقَالَ لِي رَجُلٌ مِنْ بَيْنِ الصُّفُوفِ، بِصَوْتٍ خَافِتٍ لَا يُرِيدُ أَنْ يَسْمَعَهُ الْجِمَالُ: هَذَا هُوَ الْعَصْرُ الْجَدِيدُ يَا مَحْمُودُ، وَلَنْ يَحْتَاجَ أَحَدٌ بَعْدَ الْيَوْمِ إِلَى مَنْ يَقْرَأُ الرَّمْلَ.»",
+      "fr": "« Un homme des rangs me dit, d'une voix sourde, pour que les bêtes ne l'entendent pas : voici l'ère nouvelle, Mahmoud, et plus personne n'aura désormais besoin de qui sait lire le sable. »",
+      "g": {
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "رجل": [
+        "un homme",
+        "رَجُلٌ",
+        "n",
+        "homme"
+       ],
+       "الصفوف": [
+        "les rangs",
+        "صَفٌّ",
+        "n",
+        "rang"
+       ],
+       "بصوت": [
+        "d'une voix",
+        "صَوْتٌ",
+        "n",
+        "voix"
+       ],
+       "خافت": [
+        "sourde",
+        "خَافِتٌ",
+        "a",
+        "sourd, étouffé"
+       ],
+       "يريد": [
+        "veut",
+        "أَرَادَ",
+        "v",
+        "vouloir"
+       ],
+       "يسمعه": [
+        "entende",
+        "سَمِعَ",
+        "v",
+        "entendre"
+       ],
+       "الجمال": [
+        "les chameaux",
+        "جَمَلٌ",
+        "n",
+        "chameau"
+       ],
+       "العصر": [
+        "l'ère",
+        "عَصْرٌ",
+        "n",
+        "époque, ère"
+       ],
+       "الجديد": [
+        "nouvelle",
+        "جَدِيدٌ",
+        "a",
+        "nouveau"
+       ],
+       "محمود": [
+        "Mahmoud",
+        "مَحْمُودٌ",
+        "np"
+       ],
+       "ولن": [
+        "et ne … pas",
+        "لَنْ",
+        "x",
+        "ne pas"
+       ],
+       "يحتاج": [
+        "aura besoin",
+        "احْتَاجَ",
+        "v",
+        "avoir besoin"
+       ],
+       "أحد": [
+        "personne",
+        "أَحَدٌ",
+        "n",
+        "quelqu'un"
+       ],
+       "اليوم": [
+        "le jour",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "من#2": [
+        "celui qui",
+        "مَنْ",
+        "p",
+        "qui"
+       ],
+       "يقرأ": [
+        "lit",
+        "قَرَأَ",
+        "v",
+        "lire"
+       ],
+       "الرمل": [
+        "le sable",
+        "رَمْلٌ",
+        "n",
+        "sable"
+       ]
+      }
+     },
+     {
+      "ar": "«وَأَحْسَسْتُ وَأَنَا أَنْظُرُ إِلَى الْغُبَارِ الَّذِي يَتَلَاشَى أَنَّ دَرْبًا عُمْرُهُ أَلْفُ عَامٍ يُغْلَقُ خَلْفَنَا كَمَا يُغْلَقُ كِتَابٌ.»",
+      "fr": "« Et je sentis, en regardant la poussière se dissiper, qu'une piste vieille de mille ans se fermait derrière nous comme se ferme un livre. »",
+      "g": {
+       "وأحسست": [
+        "et je sentis",
+        "أَحَسَّ",
+        "v",
+        "sentir"
+       ],
+       "وأنا": [
+        "et moi",
+        "أَنَا",
+        "p",
+        "moi"
+       ],
+       "أنظر": [
+        "je regarde",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "الغبار": [
+        "la poussière",
+        "غُبَارٌ",
+        "n",
+        "poussière"
+       ],
+       "يتلاشى": [
+        "se dissipe",
+        "تَلَاشَى",
+        "v",
+        "se dissiper"
+       ],
+       "دربا": [
+        "une piste",
+        "دَرْبٌ",
+        "n",
+        "piste"
+       ],
+       "عمره": [
+        "son âge",
+        "عُمْرٌ",
+        "n",
+        "âge"
+       ],
+       "ألف": [
+        "mille",
+        "أَلْفٌ",
+        "n",
+        "mille"
+       ],
+       "عام": [
+        "an",
+        "عَامٌ",
+        "n",
+        "année"
+       ],
+       "يغلق": [
+        "se ferme",
+        "أَغْلَقَ",
+        "v",
+        "fermer"
+       ],
+       "خلفنا": [
+        "derrière nous",
+        "خَلْفَ",
+        "r",
+        "derrière"
+       ],
+       "كما": [
+        "comme",
+        "كَمَا",
+        "c",
+        "comme"
+       ],
+       "يغلق#2": [
+        "se ferme",
+        "أَغْلَقَ",
+        "v",
+        "fermer"
+       ],
+       "كتاب": [
+        "un livre",
+        "كِتَابٌ",
+        "n",
+        "livre"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "نِهَايَةُ عَالَمٍ",
+   "titreFr": "Chapitre 17 : La fin d'un monde"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "سَكَتَ الشَّيْخُ، وَهَدَأَتْ حِكَايَتُهُ كَمَا يَهْدَأُ الْبَعِيرُ حِينَ يَبْرُكُ بَعْدَ يَوْمٍ طَوِيلٍ؛ وَفِي الْخَارِجِ كَانَ الْفَجْرُ قَدْ فَتَحَ صَفْحَتَهُ الْأُولَى.",
+      "fr": "Le vieil homme se tut ; son récit s'apaisa comme s'apaise le chameau qui s'agenouille après une longue journée, et dehors l'aube avait ouvert sa première page.",
+      "g": {
+       "سكت": [
+        "se tut",
+        "سَكَتَ",
+        "v",
+        "se taire"
+       ],
+       "الشيخ": [
+        "le cheikh",
+        "شَيْخٌ",
+        "n",
+        "cheikh"
+       ],
+       "وهدأت": [
+        "et s'apaisa",
+        "هَدَأَ",
+        "v",
+        "s'apaiser"
+       ],
+       "حكايته": [
+        "son récit",
+        "حِكَايَةٌ",
+        "n",
+        "récit"
+       ],
+       "كما": [
+        "comme",
+        "كَمَا",
+        "c",
+        "comme"
+       ],
+       "يهدأ": [
+        "s'apaise",
+        "هَدَأَ",
+        "v",
+        "s'apaiser"
+       ],
+       "البعير": [
+        "le chameau",
+        "بَعِيرٌ",
+        "n",
+        "chameau"
+       ],
+       "يبرك": [
+        "s'agenouille",
+        "بَرَكَ",
+        "v",
+        "s'agenouiller"
+       ],
+       "يوم": [
+        "un jour",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "طويل": [
+        "long",
+        "طَوِيلٌ",
+        "a",
+        "long"
+       ],
+       "وفي": [
+        "et dans",
+        "فِي",
+        "r",
+        "dans"
+       ],
+       "الخارج": [
+        "l'extérieur",
+        "خَارِجٌ",
+        "n",
+        "extérieur"
+       ],
+       "الفجر": [
+        "l'aube",
+        "فَجْرٌ",
+        "n",
+        "aube"
+       ],
+       "فتح": [
+        "avait ouvert",
+        "فَتَحَ",
+        "v",
+        "ouvrir"
+       ],
+       "صفحته": [
+        "sa page",
+        "صَفْحَةٌ",
+        "n",
+        "page"
+       ],
+       "الأولى": [
+        "la première",
+        "أَوَّلُ",
+        "a",
+        "premier"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ نَهَضَ بِبُطْءٍ وَقَالَ لِحَفِيدِهِ: «تَعَالَ.»",
+      "fr": "Puis il se leva lentement et dit à son petit-fils : « Viens. »",
+      "g": {
+       "نهض": [
+        "se leva",
+        "نَهَضَ",
+        "v",
+        "se lever"
+       ],
+       "ببطء": [
+        "avec lenteur",
+        "بُطْءٌ",
+        "n",
+        "lenteur"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "لحفيده": [
+        "à son petit-fils",
+        "حَفِيدٌ",
+        "n",
+        "petit-fils"
+       ],
+       "تعال": [
+        "viens",
+        "تَعَالَ",
+        "v",
+        "venir"
+       ]
+      }
+     },
+     {
+      "ar": "وَخَرَجَا مَعًا، فَرَأَى إِلْيَاسُ الصَّحْرَاءَ كَمَا لَمْ يَرَهَا قَطُّ: لَيْسَتْ مُوحِشَةً وَلَا خَالِيَةً، بَلْ مَمْلُوءَةً بِضَوْءٍ وَرْدِيٍّ يَنْسَكِبُ عَلَى الْكُثْبَانِ كَالْعَسَلِ.",
+      "fr": "Ils sortirent ensemble, et Ilyas vit le désert comme il ne l'avait jamais vu : ni sinistre ni vide, mais emplie d'une lumière rose qui se répandait sur les dunes comme du miel.",
+      "g": {
+       "وخرجا": [
+        "et sortirent",
+        "خَرَجَ",
+        "v",
+        "sortir"
+       ],
+       "معا": [
+        "ensemble",
+        "مَعًا",
+        "d",
+        "ensemble"
+       ],
+       "فرأى": [
+        "alors vit",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "إلياس": [
+        "Ilyas",
+        "إِلْيَاسُ",
+        "np"
+       ],
+       "الصحراء": [
+        "le désert",
+        "صَحْرَاءُ",
+        "n",
+        "désert"
+       ],
+       "كما": [
+        "comme",
+        "كَمَا",
+        "c",
+        "comme"
+       ],
+       "يرها": [
+        "il l'a vue",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "قط": [
+        "jamais",
+        "قَطُّ",
+        "d",
+        "jamais"
+       ],
+       "موحشة": [
+        "sinistre",
+        "مُوحِشٌ",
+        "a",
+        "sinistre, désolé"
+       ],
+       "ولا": [
+        "et ni",
+        "لَا",
+        "x",
+        "ni"
+       ],
+       "خالية": [
+        "vide",
+        "خَالٍ",
+        "a",
+        "vide"
+       ],
+       "مملوءة": [
+        "emplie",
+        "مَمْلُوءٌ",
+        "a",
+        "rempli"
+       ],
+       "بضوء": [
+        "d'une lumière",
+        "ضَوْءٌ",
+        "n",
+        "lumière"
+       ],
+       "وردي": [
+        "rose",
+        "وَرْدِيٌّ",
+        "a",
+        "rose"
+       ],
+       "ينسكب": [
+        "se répand",
+        "انْسَكَبَ",
+        "v",
+        "se répandre"
+       ],
+       "الكثبان": [
+        "les dunes",
+        "كَثِيبٌ",
+        "n",
+        "dune"
+       ],
+       "كالعسل": [
+        "comme le miel",
+        "عَسَلٌ",
+        "n",
+        "miel"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ الْجَدُّ، وَهُوَ يُشِيرُ إِلَى الْأُفُقِ: «لَا أَبْكِي عَلَى الْقَوَافِلِ يَا إِلْيَاسُ، فَمَنْ يَبْكِي عَلَى الطَّرِيقِ يَنْسَى أَنْ يَمْشِيَ.»",
+      "fr": "Le grand-père dit, en montrant l'horizon : « Je ne pleure pas sur les caravanes, Ilyas ; qui pleure sur la route oublie de marcher. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "الجد": [
+        "le grand-père",
+        "جَدٌّ",
+        "n",
+        "grand-père"
+       ],
+       "وهو": [
+        "et lui",
+        "هُوَ",
+        "p",
+        "lui"
+       ],
+       "يشير": [
+        "montre",
+        "أَشَارَ",
+        "v",
+        "montrer"
+       ],
+       "الأفق": [
+        "l'horizon",
+        "أُفُقٌ",
+        "n",
+        "horizon"
+       ],
+       "أبكي": [
+        "je pleure",
+        "بَكَى",
+        "v",
+        "pleurer"
+       ],
+       "القوافل": [
+        "les caravanes",
+        "قَافِلَةٌ",
+        "n",
+        "caravane"
+       ],
+       "إلياس": [
+        "Ilyas",
+        "إِلْيَاسُ",
+        "np"
+       ],
+       "فمن": [
+        "car qui",
+        "مَنْ",
+        "p",
+        "qui"
+       ],
+       "يبكي": [
+        "pleure",
+        "بَكَى",
+        "v",
+        "pleurer"
+       ],
+       "الطريق": [
+        "la route",
+        "طَرِيقٌ",
+        "n",
+        "route"
+       ],
+       "ينسى": [
+        "oublie",
+        "نَسِيَ",
+        "v",
+        "oublier"
+       ],
+       "يمشي": [
+        "il marche",
+        "مَشَى",
+        "v",
+        "marcher"
+       ]
+      }
+     },
+     {
+      "ar": "«الْمِلْحُ صَارَ يُنْقَلُ بِالشَّاحِنَاتِ، فَلْيَكُنْ؛ وَلَكِنَّ الَّذِي لَا تَحْمِلُهُ شَاحِنَةٌ هُوَ الصَّبْرُ، وَالْإِصْغَاءُ، وَأَنْ تَعْرِفَ مِنْ أَيْنَ جِئْتَ.»",
+      "fr": "« Le sel se transporte désormais en camion, soit ; mais ce qu'aucun camion ne porte, c'est la patience, l'écoute, et le fait de savoir d'où l'on vient. »",
+      "g": {
+       "الملح": [
+        "le sel",
+        "مِلْحٌ",
+        "n",
+        "sel"
+       ],
+       "صار": [
+        "est devenu",
+        "صَارَ",
+        "v",
+        "devenir"
+       ],
+       "ينقل": [
+        "est transporté",
+        "نَقَلَ",
+        "v",
+        "transporter"
+       ],
+       "بالشاحنات": [
+        "par les camions",
+        "شَاحِنَةٌ",
+        "n",
+        "camion"
+       ],
+       "فليكن": [
+        "soit",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "ولكن": [
+        "mais",
+        "لَكِنَّ",
+        "c",
+        "mais"
+       ],
+       "تحمله": [
+        "porte",
+        "حَمَلَ",
+        "v",
+        "porter"
+       ],
+       "شاحنة": [
+        "un camion",
+        "شَاحِنَةٌ",
+        "n",
+        "camion"
+       ],
+       "الصبر": [
+        "la patience",
+        "صَبْرٌ",
+        "n",
+        "patience"
+       ],
+       "والإصغاء": [
+        "et l'écoute",
+        "إِصْغَاءٌ",
+        "n",
+        "écoute"
+       ],
+       "وأن": [
+        "et que",
+        "أَنْ",
+        "c",
+        "que"
+       ],
+       "تعرف": [
+        "tu saches",
+        "عَرَفَ",
+        "v",
+        "savoir"
+       ],
+       "جئت": [
+        "tu es venu",
+        "جَاءَ",
+        "v",
+        "venir"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ مَدَّ يَدَهُ إِلَى جَيْبِ جُبَّتِهِ وَأَخْرَجَ قِطْعَةً صَغِيرَةً مِنَ الْمِلْحِ، بَيْضَاءَ نَاعِمَةً كَحَجَرٍ كَرِيمٍ، قَدْ صَقَلَتْهَا الْأَصَابِعُ عَلَى مَرِّ السِّنِينَ.",
+      "fr": "Puis il glissa la main dans la poche de sa tunique et en sortit un petit morceau de sel, blanc, lisse comme une pierre précieuse, que les doigts avaient poli au fil des années.",
+      "g": {
+       "مد": [
+        "tendit",
+        "مَدَّ",
+        "v",
+        "tendre"
+       ],
+       "يده": [
+        "sa main",
+        "يَدٌ",
+        "n",
+        "main"
+       ],
+       "جيب": [
+        "la poche",
+        "جَيْبٌ",
+        "n",
+        "poche"
+       ],
+       "جبته": [
+        "sa tunique",
+        "جُبَّةٌ",
+        "n",
+        "tunique"
+       ],
+       "وأخرج": [
+        "et sortit",
+        "أَخْرَجَ",
+        "v",
+        "sortir"
+       ],
+       "قطعة": [
+        "un morceau",
+        "قِطْعَةٌ",
+        "n",
+        "morceau"
+       ],
+       "صغيرة": [
+        "petit",
+        "صَغِيرٌ",
+        "a",
+        "petit"
+       ],
+       "الملح": [
+        "le sel",
+        "مِلْحٌ",
+        "n",
+        "sel"
+       ],
+       "بيضاء": [
+        "blanc",
+        "أَبْيَضُ",
+        "a",
+        "blanc"
+       ],
+       "ناعمة": [
+        "lisse",
+        "نَاعِمٌ",
+        "a",
+        "lisse, doux"
+       ],
+       "كحجر": [
+        "comme une pierre",
+        "حَجَرٌ",
+        "n",
+        "pierre"
+       ],
+       "كريم": [
+        "précieuse",
+        "كَرِيمٌ",
+        "a",
+        "précieux, noble"
+       ],
+       "صقلتها": [
+        "a poli",
+        "صَقَلَ",
+        "v",
+        "polir"
+       ],
+       "الأصابع": [
+        "les doigts",
+        "إِصْبَعٌ",
+        "n",
+        "doigt"
+       ],
+       "مر": [
+        "le cours",
+        "مَرٌّ",
+        "n",
+        "cours, passage"
+       ],
+       "السنين": [
+        "les années",
+        "سَنَةٌ",
+        "n",
+        "année"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ: «هَذِهِ مِنْ آخِرِ حِمْلٍ قُدْتُهُ. لَا أُرِيدُ أَنْ تَحْفَظَهَا فِي خِزَانَةٍ؛ ذُقْهَا إِذَا ضَعُفَ قَلْبُكَ، وَتَذَكَّرْ أَنَّ أَثْقَلَ مَا نَحْمِلُ لَا يُوزَنُ.»",
+      "fr": "Il dit : « Elle vient de la dernière charge que j'ai conduite. Je ne veux pas que tu la gardes dans une armoire ; goûte-la quand ton cœur faiblira, et rappelle-toi que le plus lourd de ce que nous portons ne se pèse pas. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "آخر": [
+        "dernière",
+        "آخِرٌ",
+        "a",
+        "dernier"
+       ],
+       "حمل": [
+        "une charge",
+        "حِمْلٌ",
+        "n",
+        "charge"
+       ],
+       "قدته": [
+        "je l'ai conduite",
+        "قَادَ",
+        "v",
+        "conduire"
+       ],
+       "أريد": [
+        "je veux",
+        "أَرَادَ",
+        "v",
+        "vouloir"
+       ],
+       "تحفظها": [
+        "tu la gardes",
+        "حَفِظَ",
+        "v",
+        "garder"
+       ],
+       "خزانة": [
+        "une armoire",
+        "خِزَانَةٌ",
+        "n",
+        "armoire"
+       ],
+       "ذقها": [
+        "goûte-la",
+        "ذَاقَ",
+        "v",
+        "goûter"
+       ],
+       "ضعف": [
+        "faiblit",
+        "ضَعُفَ",
+        "v",
+        "faiblir"
+       ],
+       "قلبك": [
+        "ton cœur",
+        "قَلْبٌ",
+        "n",
+        "cœur"
+       ],
+       "وتذكر": [
+        "et rappelle-toi",
+        "تَذَكَّرَ",
+        "v",
+        "se rappeler"
+       ],
+       "أثقل": [
+        "le plus lourd",
+        "ثَقِيلٌ",
+        "a",
+        "lourd"
+       ],
+       "ما": [
+        "ce que",
+        "مَا",
+        "p",
+        "ce que"
+       ],
+       "نحمل": [
+        "nous portons",
+        "حَمَلَ",
+        "v",
+        "porter"
+       ],
+       "يوزن": [
+        "se pèse",
+        "وَزَنَ",
+        "v",
+        "peser"
+       ]
+      }
+     },
+     {
+      "ar": "أَخَذَ إِلْيَاسُ قِطْعَةَ الْمِلْحِ وَأَغْلَقَ عَلَيْهَا أَصَابِعَهُ، وَفِي الْأُفُقِ انْفَصَلَتِ الشَّمْسُ عَنِ الرَّمْلِ كَمَا يَنْفَصِلُ الْوَجْهُ عَنْ مِرْآةٍ، وَعَرَفَ أَنَّ الْحِكَايَةَ لَمْ تَنْتَهِ؛ إِنَّهَا فَقَطْ غَيَّرَتْ حَامِلَهَا.",
+      "fr": "Ilyas prit le morceau de sel et referma ses doigts dessus ; à l'horizon, le soleil se détacha du sable comme un visage se détache d'un miroir, et il comprit que l'histoire n'était pas finie : elle avait seulement changé de porteur.",
+      "g": {
+       "أخذ": [
+        "prit",
+        "أَخَذَ",
+        "v",
+        "prendre"
+       ],
+       "إلياس": [
+        "Ilyas",
+        "إِلْيَاسُ",
+        "np"
+       ],
+       "قطعة": [
+        "le morceau",
+        "قِطْعَةٌ",
+        "n",
+        "morceau"
+       ],
+       "الملح": [
+        "le sel",
+        "مِلْحٌ",
+        "n",
+        "sel"
+       ],
+       "وأغلق": [
+        "et referma",
+        "أَغْلَقَ",
+        "v",
+        "fermer"
+       ],
+       "أصابعه": [
+        "ses doigts",
+        "إِصْبَعٌ",
+        "n",
+        "doigt"
+       ],
+       "وفي": [
+        "et dans",
+        "فِي",
+        "r",
+        "dans"
+       ],
+       "الأفق": [
+        "l'horizon",
+        "أُفُقٌ",
+        "n",
+        "horizon"
+       ],
+       "انفصلت": [
+        "se détacha",
+        "انْفَصَلَ",
+        "v",
+        "se détacher"
+       ],
+       "الشمس": [
+        "le soleil",
+        "شَمْسٌ",
+        "n",
+        "soleil"
+       ],
+       "الرمل": [
+        "le sable",
+        "رَمْلٌ",
+        "n",
+        "sable"
+       ],
+       "كما": [
+        "comme",
+        "كَمَا",
+        "c",
+        "comme"
+       ],
+       "ينفصل": [
+        "se détache",
+        "انْفَصَلَ",
+        "v",
+        "se détacher"
+       ],
+       "الوجه": [
+        "le visage",
+        "وَجْهٌ",
+        "n",
+        "visage"
+       ],
+       "مرآة": [
+        "un miroir",
+        "مِرْآةٌ",
+        "n",
+        "miroir"
+       ],
+       "وعرف": [
+        "et il comprit",
+        "عَرَفَ",
+        "v",
+        "savoir, comprendre"
+       ],
+       "الحكاية": [
+        "l'histoire",
+        "حِكَايَةٌ",
+        "n",
+        "histoire"
+       ],
+       "تنته": [
+        "est finie",
+        "انْتَهَى",
+        "v",
+        "finir"
+       ],
+       "إنها": [
+        "certes elle",
+        "إِنَّ",
+        "c",
+        "certes"
+       ],
+       "غيرت": [
+        "a changé",
+        "غَيَّرَ",
+        "v",
+        "changer"
+       ],
+       "حاملها": [
+        "son porteur",
+        "حَامِلٌ",
+        "n",
+        "porteur"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَجْرُ",
+   "titreFr": "Chapitre 18 : L'aube"
+  }
+ ]
+}

@@ -1,0 +1,521 @@
+{
+ "debut": 16,
+ "lexique": {
+  "الجدة": [
+   "la grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "نجاة": [
+   "Najat",
+   "نَجَاةُ",
+   "np"
+  ],
+  "سمير": [
+   "Samir",
+   "سَمِيرٌ",
+   "np"
+  ],
+  "ياسمين": [
+   "Yasmine",
+   "يَاسْمِينُ",
+   "np"
+  ],
+  "الصحون": [
+   "les assiettes",
+   "صَحْنٌ",
+   "n",
+   "assiette"
+  ],
+  "وصفة": [
+   "recette",
+   "وَصْفَةٌ",
+   "n"
+  ],
+  "الدفتر": [
+   "le carnet",
+   "دَفْتَرٌ",
+   "n",
+   "carnet"
+  ],
+  "المطبخ": [
+   "la cuisine",
+   "مَطْبَخٌ",
+   "n"
+  ],
+  "قالت": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "ذهب": [
+   "est parti",
+   "ذَهَبَ",
+   "v",
+   "aller"
+  ],
+  "جلست": [
+   "s'assit",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "أمي": [
+   "ma mère",
+   "أُمٌّ",
+   "n",
+   "mère"
+  ],
+  "أخذت": [
+   "prit",
+   "أَخَذَ",
+   "v",
+   "prendre"
+  ],
+  "قال": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "فتحت": [
+   "ouvrit",
+   "فَتَحَ",
+   "v",
+   "ouvrir"
+  ],
+  "اليوم": [
+   "aujourd'hui",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "العائلة": [
+   "la famille",
+   "عَائِلَةٌ",
+   "n",
+   "famille"
+  ],
+  "بهدوء": [
+   "doucement",
+   "هُدُوءٌ",
+   "n",
+   "calme"
+  ],
+  "وقف": [
+   "s'arrêta",
+   "وَقَفَ",
+   "v",
+   "s'arrêter"
+  ],
+  "الملح": [
+   "le sel",
+   "مِلْحٌ",
+   "n",
+   "sel"
+  ],
+  "طاولة": [
+   "table de",
+   "طَاوِلَةٌ",
+   "n",
+   "table"
+  ],
+  "صوت": [
+   "la voix de",
+   "صَوْتٌ",
+   "n",
+   "voix"
+  ],
+  "وضحكت": [
+   "et rit",
+   "ضَحِكَ",
+   "v",
+   "rire"
+  ],
+  "نظرت": [
+   "regarda",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "السر": [
+   "le secret",
+   "سِرٌّ",
+   "n",
+   "secret"
+  ],
+  "الناس": [
+   "les gens",
+   "نَاسٌ",
+   "n",
+   "gens"
+  ],
+  "الوقت": [
+   "le moment",
+   "وَقْتٌ",
+   "n",
+   "temps"
+  ],
+  "أنني": [
+   "que je",
+   "أَنَّ",
+   "c"
+  ],
+  "طويلا": [
+   "longuement",
+   "طَوِيلٌ",
+   "a",
+   "long"
+  ],
+  "صفحة": [
+   "page",
+   "صَفْحَةٌ",
+   "n",
+   "page"
+  ],
+  "بكت": [
+   "pleura",
+   "بَكَى",
+   "v",
+   "pleurer"
+  ],
+  "نفسه": [
+   "même",
+   "نَفْسٌ",
+   "n",
+   "soi"
+  ],
+  "واحتضنت": [
+   "et serra dans ses bras",
+   "اِحْتَضَنَ",
+   "v",
+   "serrer dans les bras"
+  ],
+  "صديقتها": [
+   "son amie",
+   "صَدِيقَةٌ",
+   "n",
+   "amie"
+  ],
+  "كلهم": [
+   "tous",
+   "كُلٌّ",
+   "n",
+   "tout"
+  ],
+  "يصفقون": [
+   "applaudir",
+   "صَفَّقَ",
+   "v",
+   "applaudir"
+  ],
+  "وبعضهم": [
+   "et certains",
+   "بَعْضٌ",
+   "n",
+   "certains"
+  ],
+  "يمسح": [
+   "essuyaient",
+   "مَسَحَ",
+   "v",
+   "essuyer"
+  ],
+  "دموعه": [
+   "leurs larmes",
+   "دَمْعَةٌ",
+   "n",
+   "larme"
+  ],
+  "للجميع": [
+   "à tous",
+   "جَمِيعٌ",
+   "n",
+   "tous"
+  ],
+  "ظننت": [
+   "j'ai cru",
+   "ظَنَّ",
+   "v",
+   "penser"
+  ],
+  "فقدت": [
+   "avoir perdu",
+   "فَقَدَ",
+   "v",
+   "perdre"
+  ],
+  "واليوم": [
+   "et aujourd'hui",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "عرفت": [
+   "j'ai compris",
+   "عَرَفَ",
+   "v",
+   "savoir"
+  ],
+  "أنه": [
+   "qu'elle",
+   "أَنَّ",
+   "c"
+  ],
+  "قلوب": [
+   "cœurs de",
+   "قَلْبٌ",
+   "n",
+   "cœur"
+  ],
+  "أحبهم": [
+   "que j'aime",
+   "أَحَبَّ",
+   "v",
+   "aimer"
+  ],
+  "حفيديها": [
+   "ses petits-enfants",
+   "حَفِيدٌ",
+   "n",
+   "petit-fils"
+  ],
+  "وأنتما": [
+   "et vous deux",
+   "أَنْتُمَا",
+   "p"
+  ],
+  "حفظتما": [
+   "avez gardé",
+   "حَفِظَ",
+   "v",
+   "garder"
+  ],
+  "أصعب": [
+   "plus dur",
+   "صَعْبٌ",
+   "a",
+   "difficile"
+  ],
+  "غسل": [
+   "laver",
+   "غَسْلٌ",
+   "n",
+   "lavage"
+  ],
+  "المساء": [
+   "le soir",
+   "مَسَاءٌ",
+   "n",
+   "soir"
+  ],
+  "الضيوف": [
+   "les invités",
+   "ضَيْفٌ",
+   "n",
+   "invité"
+  ],
+  "بيضاء": [
+   "blanche",
+   "أَبْيَضُ",
+   "a",
+   "blanc"
+  ],
+  "آخره": [
+   "sa fin",
+   "آخِرٌ",
+   "n",
+   "fin"
+  ],
+  "وأعطت": [
+   "et donna",
+   "أَعْطَى",
+   "v",
+   "donner"
+  ],
+  "قلما": [
+   "un stylo",
+   "قَلَمٌ",
+   "n",
+   "stylo"
+  ],
+  "اكتبي": [
+   "écris",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "وحدي": [
+   "à moi seule",
+   "وَحْدٌ",
+   "n",
+   "seul"
+  ],
+  "القلم": [
+   "le stylo",
+   "قَلَمٌ",
+   "n",
+   "stylo"
+  ],
+  "وكتبت": [
+   "et écrivit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "أعلى": [
+   "le haut de",
+   "أَعْلَى",
+   "n",
+   "haut"
+  ],
+  "الصفحة": [
+   "la page",
+   "صَفْحَةٌ",
+   "n",
+   "page"
+  ],
+  "بالحب": [
+   "avec amour",
+   "حُبٌّ",
+   "n",
+   "amour"
+  ],
+  "والصبر": [
+   "et patience",
+   "صَبْرٌ",
+   "n",
+   "patience"
+  ],
+  "وقليل": [
+   "et un peu",
+   "قَلِيلٌ",
+   "a",
+   "peu"
+  ],
+  "ابتسمت": [
+   "sourit",
+   "اِبْتَسَمَ",
+   "v",
+   "sourire"
+  ],
+  "وهمست": [
+   "et murmura",
+   "هَمَسَ",
+   "v",
+   "chuchoter"
+  ],
+  "أصبح": [
+   "est devenu",
+   "أَصْبَحَ",
+   "v",
+   "devenir"
+  ],
+  "دفترنا": [
+   "notre carnet",
+   "دَفْتَرٌ",
+   "n",
+   "carnet"
+  ],
+  "جميعا": [
+   "tous ensemble",
+   "جَمِيعٌ",
+   "n",
+   "tous"
+  ],
+  "لياسمين": [
+   "à Yasmine",
+   "يَاسْمِينُ",
+   "np"
+  ]
+ },
+ "pages": [
+  {
+   "p": [
+    [
+     {
+      "ar": "بَكَتْ نَجَاةُ وَضَحِكَتْ فِي الْوَقْتِ نَفْسِهِ، وَاحْتَضَنَتْ صَدِيقَتَهَا طَوِيلًا.",
+      "fr": "Najat pleura et rit en même temps, et elle serra longuement son amie dans ses bras.",
+      "g": {}
+     },
+     {
+      "ar": "وَقَفَ النَّاسُ كُلُّهُمْ يُصَفِّقُونَ، وَبَعْضُهُمْ يَمْسَحُ دُمُوعَهُ.",
+      "fr": "Tout le monde se leva pour applaudir, et certains essuyaient leurs larmes.",
+      "g": {
+       "وقف": [
+        "se leva",
+        "وَقَفَ",
+        "v",
+        "se lever"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتِ الْجَدَّةُ لِلْجَمِيعِ: «ظَنَنْتُ أَنَّنِي فَقَدْتُ صَوْتَ أُمِّي، وَالْيَوْمَ عَرَفْتُ أَنَّهُ فِي قُلُوبِ كُلِّ مَنْ أُحِبُّهُمْ.»",
+      "fr": "La grand-mère dit à tous : « Je croyais avoir perdu la voix de ma mère, et aujourd'hui j'ai compris qu'elle est dans le cœur de tous ceux que j'aime. »",
+      "g": {
+       "من": [
+        "ceux que",
+        "مَنْ",
+        "p",
+        "qui"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "ثُمَّ نَظَرَتْ إِلَى حَفِيدَيْهَا: «وَأَنْتُمَا، كَيْفَ حَفِظْتُمَا هَذَا السِّرَّ؟»",
+      "fr": "Puis elle regarda ses petits-enfants : « Et vous deux, comment avez-vous gardé ce secret ? »",
+      "g": {}
+     },
+     {
+      "ar": "قَالَ سَمِيرٌ: «كَانَ أَصْعَبَ مِنْ غَسْلِ كُلِّ الصُّحُونِ!»",
+      "fr": "Samir dit : « C'était plus dur que de laver toutes les assiettes ! »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "فِي الْمَسَاءِ، بَعْدَ أَنْ ذَهَبَ الضُّيُوفُ، جَلَسَتِ الْعَائِلَةُ حَوْلَ طَاوِلَةٍ فِي الْمَطْبَخِ.",
+      "fr": "Le soir, après le départ des invités, la famille s'assit autour d'une table dans la cuisine.",
+      "g": {
+       "طاولة": [
+        "une table",
+        "طَاوِلَةٌ",
+        "n",
+        "table"
+       ]
+      }
+     },
+     {
+      "ar": "فَتَحَتْ نَجَاةُ الدَّفْتَرَ عَلَى صَفْحَةٍ بَيْضَاءَ فِي آخِرِهِ، وَأَعْطَتْ يَاسْمِينَ قَلَمًا.",
+      "fr": "Najat ouvrit le carnet sur une page blanche, tout à la fin, et donna un stylo à Yasmine.",
+      "g": {}
+     },
+     {
+      "ar": "قَالَتْ لِيَاسْمِينَ: «اكْتُبِي يَا يَاسْمِينُ. مِنَ الْيَوْمِ، هَذَا الدَّفْتَرُ لَيْسَ لِي وَحْدِي.»",
+      "fr": "Elle dit : « Écris, Yasmine. À partir d'aujourd'hui, ce carnet n'est plus seulement à moi. »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "أَخَذَتْ يَاسْمِينُ الْقَلَمَ وَكَتَبَتْ فِي أَعْلَى الصَّفْحَةِ: «وَصْفَةُ الْعَائِلَةِ: بِالْحُبِّ وَالصَّبْرِ وَقَلِيلٍ مِنَ الْمِلْحِ.»",
+      "fr": "Yasmine prit le stylo et écrivit en haut de la page : « La recette de la famille : avec de l'amour, de la patience et un peu de sel. »",
+      "g": {}
+     },
+     {
+      "ar": "ابْتَسَمَتِ الْجَدَّةُ وَهَمَسَتْ بِهُدُوءٍ: «الْآنَ أَصْبَحَ الدَّفْتَرُ دَفْتَرَنَا جَمِيعًا.»",
+      "fr": "La grand-mère sourit et murmura : « Maintenant, le carnet est devenu le carnet de nous tous. »",
+      "g": {}
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ السَّادِسَ عَشَرَ: الصَّفْحَةُ الْجَدِيدَةُ",
+   "titreFr": "Chapitre 16 : La page nouvelle"
+  }
+ ]
+}

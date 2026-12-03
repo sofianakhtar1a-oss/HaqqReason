@@ -18,7 +18,7 @@ export const ANIMAUX = themeAr(
 دَجَاجَةٌ | poule | n | A1 | dajāja | دَجَاجَاتٌ | تَبِيضُ الدَّجَاجَةُ بَيْضَةً كُلَّ يَوْمٍ. | La poule pond un œuf chaque jour.
 أَرْنَبٌ | lapin | n | A1 | arnab | أَرَانِبُ | يَأْكُلُ الْأَرْنَبُ الْجَزَرَ. | Le lapin mange des carottes.
 أَسَدٌ | lion | n | A1 | asad | أُسُودٌ | الْأَسَدُ مَلِكُ الْغَابَةِ. | Le lion est le roi de la forêt.
-نَمِرٌ | tigre, panthère | n | A2 | namir | نُمُورٌ | النَّمِرُ سَرِيعٌ جِدًّا. | Le tigre est très rapide.
+نَمِرٌ | tigre, léopard | n | A2 | namir | نُمُورٌ | النَّمِرُ سَرِيعٌ جِدًّا. | Le tigre est très rapide.
 ذِئْبٌ | loup | n | A2 | dhiʾb | ذِئَابٌ | الذِّئْبُ يَعِيشُ فِي الْغَابَةِ. | Le loup vit dans la forêt.
 ثَعْلَبٌ | renard | n | A2 | thaʿlab | ثَعَالِبُ | الثَّعْلَبُ حَيَوَانٌ ذَكِيٌّ. | Le renard est un animal intelligent.
 دُبٌّ | ours | n | A2 | dubb | أَدْبَابٌ · دِبَبَةٌ | يَنَامُ الدُّبُّ فِي الشِّتَاءِ. | L'ours dort en hiver.
@@ -33,7 +33,7 @@ export const ANIMAUX = themeAr(
 تِمْسَاحٌ | crocodile | n | B1 | timsāḥ | تَمَاسِيحُ | يَعِيشُ التِّمْسَاحُ فِي النِّيلِ. | Le crocodile vit dans le Nil.
 ضِفْدَعٌ | grenouille | n | B1 | ḍifdaʿ | ضَفَادِعُ | يَقْفِزُ الضِّفْدَعُ فِي الْمَاءِ. | La grenouille saute dans l'eau.
 طَائِرٌ | oiseau | n | A1 | ṭāʾir | طُيُورٌ | يَطِيرُ الطَّائِرُ فِي السَّمَاءِ. | L'oiseau vole dans le ciel.
-عُصْفُورٌ | moineau, petit oiseau | n | A2 | ʿuṣfūr | عَصَافِيرُ | يُغَنِّي الْعُصْفُورُ فِي الصَّبَاحِ. | Le moineau chante le matin.
+عُصْفُورٌ | moineau, petit oiseau | n | A2 | ʿuṣfūr | عَصَافِيرُ | يُغَرِّدُ الْعُصْفُورُ فِي الصَّبَاحِ. | Le moineau chante le matin.
 حَمَامَةٌ | colombe, pigeon | n | A2 | ḥamāma | حَمَامٌ | الْحَمَامَةُ رَمْزُ السَّلَامِ. | La colombe est le symbole de la paix.
 نَسْرٌ | aigle, vautour | n | A2 | nasr | نُسُورٌ | يَعِيشُ النَّسْرُ فِي الْجِبَالِ. | L'aigle vit dans les montagnes.
 صَقْرٌ | faucon | n | B1 | ṣaqr | صُقُورٌ | يَصِيدُ الصَّقْرُ الْفَأْرَ. | Le faucon chasse la souris.

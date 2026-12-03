@@ -26,7 +26,7 @@ export const ECOLE = themeAr(
 كَتَبَ | écrire | v | A1 | kataba | يَكْتُبُ · كِتَابَةٌ | كَتَبَتِ الْبِنْتُ اِسْمَهَا. | La fille a écrit son nom.
 فَهِمَ | comprendre | v | A1 | fahima | يَفْهَمُ · فَهْمٌ | فَهِمْتُ الدَّرْسَ جَيِّدًا. | J'ai bien compris la leçon.
 دَخَلَ | entrer | v | A1 | dakhala | يَدْخُلُ · دُخُولٌ | دَخَلَ الْمُعَلِّمُ الصَّفَّ. | L'enseignant est entré en classe.
-صَعْبٌ | difficile | adj | A1 | ṣaʿb | صَعْبَةٌ | السُّؤَالُ صَعْبٌ. | La question est difficile.
+صَعْبٌ | difficile | adj | A1 | ṣaʿb | صَعْبَةٌ · صِعَابٌ | السُّؤَالُ صَعْبٌ. | La question est difficile.
 سَهْلٌ | facile | adj | A1 | sahl | سَهْلَةٌ | التَّمْرِينُ سَهْلٌ. | L'exercice est facile.
 أُسْتَاذٌ | professeur | n | A2 | ustādh | أَسَاتِذَةٌ | الْأُسْتَاذُ فِي الْجَامِعَةِ رَجُلٌ عَالِمٌ. | Le professeur de l'université est un homme savant.
 مِسْطَرَةٌ | règle | n | A2 | misṭara | مَسَاطِرُ | أَرْسُمُ خَطًّا بِالْمِسْطَرَةِ. | Je trace une ligne avec la règle.
@@ -41,11 +41,11 @@ export const ECOLE = themeAr(
 نَجَحَ | réussir | v | A2 | najaḥa | يَنْجَحُ · نَجَاحٌ | نَجَحَ أَخِي فَفَرِحْنَا كَثِيرًا. | Mon frère a réussi, alors nous nous sommes beaucoup réjouis.
 عَلَّمَ | enseigner | v | A2 | ʿallama | يُعَلِّمُ · تَعْلِيمٌ | عَلَّمَتْنِي جَدَّتِي الْقُرْآنَ. | Ma grand-mère m'a enseigné le Coran.
 حَفِظَ | mémoriser, apprendre par cœur | v | A2 | ḥafiẓa | يَحْفَظُ · حِفْظٌ | حَفِظْتُ سُورَةً قَصِيرَةً. | J'ai mémorisé une courte sourate.
-شَرَحَ | expliquer | v | A2 | sharaḥa | يَشْرَحُ · شَرْحٌ | شَرَحَ الْأُسْتَاذُ الدَّرْسَ مَرَّةً أُخْرَى. | Le professeur a expliqué la leçon une autre fois.
+شَرَحَ | expliquer | v | A2 | sharaḥa | يَشْرَحُ · شَرْحٌ | شَرَحَ الْأُسْتَاذُ الدَّرْسَ مَرَّةً أُخْرَى. | Le professeur a expliqué la leçon de nouveau.
 نَسِيَ | oublier | v | A2 | nasiya | يَنْسَى · نِسْيَانٌ | نَسِيتُ كِتَابِي فِي الْبَيْتِ. | J'ai oublié mon livre à la maison.
 عِلْمٌ | science, savoir | n | B1 | ʿilm | عُلُومٌ | الْعِلْمُ نُورٌ. | Le savoir est une lumière.
 تَمْرِينٌ | exercice | n | B1 | tamrīn | تَمَارِينُ | حَلَلْتُ التَّمْرِينَ بِسُهُولَةٍ. | J'ai résolu l'exercice facilement.
-فَصْلٌ | chapitre, trimestre, classe | n | B1 | faṣl | فُصُولٌ | أَنْهَيْنَا الْفَصْلَ الْأَوَّلَ مِنَ الْكِتَابِ. | Nous avons terminé le premier chapitre du livre.
+فَصْلٌ | chapitre, saison, semestre | n | B1 | faṣl | فُصُولٌ | أَنْهَيْنَا الْفَصْلَ الْأَوَّلَ مِنَ الْكِتَابِ. | Nous avons terminé le premier chapitre du livre.
 شَهَادَةٌ | diplôme, certificat | n | B1 | shahāda | شَهَادَاتٌ | حَصَلَ عَمِّي عَلَى شَهَادَةٍ جَامِعِيَّةٍ. | Mon oncle a obtenu un diplôme universitaire.
 سَاحَةٌ | cour, esplanade | n | B1 | sāḥa | سَاحَاتٌ | يَلْعَبُ التَّلَامِيذُ فِي سَاحَةِ الْمَدْرَسَةِ. | Les élèves jouent dans la cour de l'école.
 جَرَسٌ | cloche, sonnerie | n | B1 | jaras | أَجْرَاسٌ | سَمِعْنَا الْجَرَسَ فِي الصَّبَاحِ. | Nous avons entendu la sonnerie le matin.

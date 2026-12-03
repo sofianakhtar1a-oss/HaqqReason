@@ -1,0 +1,675 @@
+{
+  "niveau": "C1",
+  "dictees": [
+    {
+      "n": 1,
+      "titre": "Le potier du village",
+      "piege": "La chadda de « الْخَزَّافُ » et celle de « جَرَّةً » : la lettre doublée ne s'écrit qu'une fois, mais on l'entend deux fois.",
+      "phrases": [
+        {
+          "ar": "كَانَ فِي قَرْيَتِنَا خَزَّافٌ عَجُوزٌ يَسْكُنُ بَيْتًا مُتَوَاضِعًا عِنْدَ مَدْخَلِ الْوَادِي.",
+          "fr": "Il y avait dans notre village un vieux potier qui habitait une maison modeste à l'entrée de la vallée."
+        },
+        {
+          "ar": "وَكَانَ يَنْهَضُ قَبْلَ الْفَجْرِ لِيَجْمَعَ الطِّينَ مِنْ ضِفَّةِ النَّهْرِ.",
+          "fr": "Il se levait avant l'aube pour ramasser l'argile sur la berge du fleuve."
+        },
+        {
+          "ar": "ثُمَّ يَعْجِنُهُ بِيَدَيْهِ سَاعَاتٍ طَوِيلَةً حَتَّى يَلِينَ وَيَصِيرَ طَيِّعًا.",
+          "fr": "Puis il le pétrissait des heures durant, jusqu'à ce qu'il s'assouplisse et devienne docile."
+        },
+        {
+          "ar": "وَكُنَّا، نَحْنُ الصِّبْيَانَ، نَقِفُ عَلَى الْبَابِ نُرَاقِبُ عَجَلَتَهُ وَهِيَ تَدُورُ بِلَا كَلَلٍ.",
+          "fr": "Et nous, les garçons, nous restions sur le seuil à observer son tour qui tournait sans relâche."
+        },
+        {
+          "ar": "فَإِذَا الْكُتْلَةُ الْهَامِدَةُ تَنْتَصِبُ بَيْنَ أَصَابِعِهِ جَرَّةً رَشِيقَةً ذَاتَ عُنُقٍ طَوِيلٍ.",
+          "fr": "Et voilà que la masse inerte se dressait entre ses doigts en une jarre gracieuse au long col."
+        },
+        {
+          "ar": "وَكَانَ يَقُولُ لَنَا إِنَّ الطِّينَ يَشْعُرُ بِمَنْ يَلْمِسُهُ، فَلَا يُطِيعُ الْعَجُولَ.",
+          "fr": "Il nous disait que l'argile sent celui qui la touche et n'obéit pas à l'impatient."
+        },
+        {
+          "ar": "وَبَعْدَ أَنْ تَجِفَّ الْأَوَانِي فِي الظِّلِّ كَانَ يَرُصُّهَا دَاخِلَ الْفُرْنِ بِعِنَايَةٍ فَائِقَةٍ.",
+          "fr": "Une fois les récipients séchés à l'ombre, il les rangeait dans le four avec un soin extrême."
+        },
+        {
+          "ar": "وَيُوقِدُ النَّارَ لَيْلَةً كَامِلَةً وَلَا يَنَامُ خَشْيَةَ أَنْ يَنْكَسِرَ شَيْءٌ مِنْ عَمَلِهِ.",
+          "fr": "Il allumait le feu une nuit entière sans dormir, de peur que quelque chose de son travail ne se brise."
+        },
+        {
+          "ar": "وَفِي الصَّبَاحِ يَفْتَحُ الْبَابَ فَيَنْبَعِثُ حَرٌّ شَدِيدٌ، وَتَلُوحُ الْجِرَارُ حُمْرًا لَامِعَةً.",
+          "fr": "Au matin il ouvrait la porte ; une chaleur intense s'en dégageait et les jarres apparaissaient rouges et luisantes."
+        },
+        {
+          "ar": "وَكَانَ التُّجَّارُ يَأْتُونَ مِنَ الْمُدُنِ الْبَعِيدَةِ لِيَشْتَرُوا مِنْهُ، فَيُسَاوِمُونَهُ طَوِيلًا.",
+          "fr": "Les marchands venaient de villes lointaines pour lui acheter, et marchandaient longuement."
+        },
+        {
+          "ar": "غَيْرَ أَنَّهُ كَانَ يَرْفُضُ أَنْ يَخْفِضَ الثَّمَنَ إِذَا رَأَى أَنَّ الْجَوْدَةَ تُظْلَمُ.",
+          "fr": "Mais il refusait de baisser le prix quand il estimait qu'on faisait tort à la qualité."
+        },
+        {
+          "ar": "وَمَاتَ الْخَزَّافُ الْعَجُوزُ ذَاتَ شِتَاءٍ، فَحَزِنَتِ الْقَرْيَةُ كُلُّهَا عَلَى فِرَاقِهِ.",
+          "fr": "Le vieux potier mourut un hiver, et tout le village pleura sa disparition."
+        },
+        {
+          "ar": "وَلَمْ يَتْرُكْ وَلَدًا يَرِثُ حِرْفَتَهُ، فَانْطَفَأَ الْفُرْنُ وَسَكَتَتِ الْعَجَلَةُ.",
+          "fr": "Il ne laissa aucun fils pour hériter de son métier ; le four s'éteignit et le tour se tut."
+        },
+        {
+          "ar": "أَمَّا أَنَا فَمَا زِلْتُ أَحْتَفِظُ بِجَرَّةٍ مِنْ صُنْعِهِ أَضَعُ فِيهَا الْمَاءَ كُلَّ صَيْفٍ.",
+          "fr": "Moi, je garde encore une jarre de sa façon où je mets de l'eau chaque été."
+        },
+        {
+          "ar": "وَكُلَّمَا مَلَأْتُهَا تَذَكَّرْتُ أَنَّ الْإِتْقَانَ صَبْرٌ يَتَحَوَّلُ إِلَى جَمَالٍ.",
+          "fr": "Chaque fois que je la remplis, je me rappelle que la perfection est une patience qui se change en beauté."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "titre": "Les astronomes d'autrefois",
+      "piege": "L'alif de liaison de « اسْتَطَاعُوا » se lit sans s'entendre, et l'alif muet après le wāw du pluriel ne se prononce pas non plus.",
+      "phrases": [
+        {
+          "ar": "اعْتَنَى الْعَرَبُ قَدِيمًا بِرَصْدِ النُّجُومِ لِأَنَّ حَيَاتَهُمْ فِي الصَّحْرَاءِ كَانَتْ تَتَوَقَّفُ عَلَيْهَا.",
+          "fr": "Les Arabes ont, depuis longtemps, pris soin d'observer les étoiles parce que leur vie dans le désert en dépendait."
+        },
+        {
+          "ar": "فَالْمُسَافِرُ لَيْلًا يَهْتَدِي بِالْكَوَاكِبِ، وَالرَّاعِي يَعْرِفُ مِنْ مَطَالِعِهَا مَوَاعِيدَ الْمَطَرِ.",
+          "fr": "Le voyageur nocturne se guide sur les astres, et le berger connaît par leur lever les dates de la pluie."
+        },
+        {
+          "ar": "وَلَمَّا اتَّسَعَتِ الدَّوْلَةُ أَرَادَ الْخُلَفَاءُ أَنْ يَضْبِطُوا اتِّجَاهَ الْقِبْلَةِ وَأَوْقَاتَ الصَّلَاةِ بِدِقَّةٍ.",
+          "fr": "Lorsque l'empire s'étendit, les califes voulurent déterminer avec précision la direction de la qibla et les heures de la prière."
+        },
+        {
+          "ar": "فَأَنْشَأُوا مَرَاصِدَ فَسِيحَةً وَجَلَبُوا إِلَيْهَا أَمْهَرَ الْعُلَمَاءِ مِنْ جَمِيعِ الْأَقْطَارِ.",
+          "fr": "Ils fondèrent de vastes observatoires et y firent venir les savants les plus habiles de toutes les contrées."
+        },
+        {
+          "ar": "وَكَانُوا يَقِيسُونَ ارْتِفَاعَ الْكَوَاكِبِ بِآلَةٍ تُسَمَّى الْأَسْطُرْلَابَ، وَهِيَ قُرْصٌ مِنَ النُّحَاسِ.",
+          "fr": "Ils mesuraient la hauteur des astres avec un instrument appelé astrolabe, qui est un disque de cuivre."
+        },
+        {
+          "ar": "وَبِفَضْلِ جَدَاوِلِهِمُ الدَّقِيقَةِ اسْتَطَاعُوا أَنْ يَحْسِبُوا مَوَاعِيدَ كُسُوفِ الشَّمْسِ وَخُسُوفِ الْقَمَرِ.",
+          "fr": "Grâce à leurs tables précises, ils purent calculer les dates des éclipses de soleil et de lune."
+        },
+        {
+          "ar": "وَصَحَّحُوا أَخْطَاءً قَدِيمَةً وَرِثُوهَا عَنِ الْيُونَانِ، فَلَمْ يَكْتَفُوا بِالنَّقْلِ بَلْ زَادُوا وَنَقَدُوا.",
+          "fr": "Ils corrigèrent d'anciennes erreurs héritées des Grecs : ils ne se contentèrent pas de transmettre, mais ajoutèrent et critiquèrent."
+        },
+        {
+          "ar": "وَقَدْ نَقَلَتْ أُورُوبَّا عَنْهُمْ كَثِيرًا مِنْ أَسْمَاءِ النُّجُومِ، وَلَا تَزَالُ مُسْتَعْمَلَةً إِلَى الْيَوْمِ.",
+          "fr": "L'Europe leur a emprunté beaucoup de noms d'étoiles, qui sont encore en usage aujourd'hui."
+        },
+        {
+          "ar": "وَلَمْ يَكُنْ هَذَا الْعِلْمُ تَرَفًا فِكْرِيًّا، بَلْ كَانَ يَخْدُمُ الْمَلَّاحَ وَالْفَلَّاحَ وَالْقَاضِيَ جَمِيعًا.",
+          "fr": "Cette science n'était pas un luxe intellectuel : elle servait ensemble le marin, le paysan et le juge."
+        },
+        {
+          "ar": "فَالْمَلَّاحُ يُحَدِّدُ مَوْقِعَهُ فِي الْبَحْرِ، وَالْفَلَّاحُ يَخْتَارُ وَقْتَ الْبَذْرِ، وَالْقَاضِي يُثْبِتُ دُخُولَ الشَّهْرِ.",
+          "fr": "Le marin situe sa position en mer, le paysan choisit le moment des semailles, le juge constate l'entrée du mois."
+        },
+        {
+          "ar": "وَكَانَ الْعَالِمُ آنَذَاكَ يَقْضِي لَيَالِيَ طَوِيلَةً سَاهِرًا فَوْقَ سَطْحِ الْمَرْصَدِ يُدَوِّنُ مَا يَرَى.",
+          "fr": "Le savant passait alors de longues nuits éveillé sur la terrasse de l'observatoire, notant ce qu'il voyait."
+        },
+        {
+          "ar": "وَلَمْ يَكُنْ يَمْلِكُ مِنْ أَدَوَاتِ الْيَوْمِ شَيْئًا، سِوَى عَيْنَيْنِ يَقِظَتَيْنِ وَصَبْرٍ لَا يَنْفَدُ.",
+          "fr": "Il ne possédait rien des outils d'aujourd'hui, hormis deux yeux vigilants et une patience inépuisable."
+        },
+        {
+          "ar": "وَمَعَ ذَلِكَ بَلَغَ مِنَ الدِّقَّةِ مَبْلَغًا يُدْهِشُ الْبَاحِثِينَ الْمُعَاصِرِينَ حَتَّى الْيَوْمَ.",
+          "fr": "Pourtant il atteignit une précision qui étonne encore les chercheurs contemporains."
+        },
+        {
+          "ar": "فَإِذَا نَظَرْتَ إِلَى السَّمَاءِ لَيْلًا فَتَذَكَّرْ أَنَّ أُنَاسًا قَبْلَكَ سَأَلُوهَا مِثْلَ سُؤَالِكَ.",
+          "fr": "Si tu regardes le ciel la nuit, souviens-toi que des gens avant toi l'ont interrogé comme tu le fais."
+        },
+        {
+          "ar": "وَذَلِكَ هُوَ الْخَيْطُ الَّذِي يَصِلُ بَيْنَ الْعُلَمَاءِ عَلَى مَرِّ الْعُصُورِ.",
+          "fr": "Tel est le fil qui relie les savants à travers les siècles."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "titre": "Le train de nuit",
+      "piege": "La hamza de « سَأَلْتُهُ » repose sur un alif, et la tāʾ ouverte de « لَاحَتْ » marque le féminin du verbe.",
+      "phrases": [
+        {
+          "ar": "غَادَرَ الْقِطَارُ الْمَحَطَّةَ مَعَ غُرُوبِ الشَّمْسِ، وَأَنَا جَالِسٌ إِلَى النَّافِذَةِ أَتَأَمَّلُ الْأُفُقَ.",
+          "fr": "Le train quitta la gare au coucher du soleil, alors que j'étais assis près de la fenêtre à contempler l'horizon."
+        },
+        {
+          "ar": "كَانَتِ الْحُقُولُ تَتَوَارَى شَيْئًا فَشَيْئًا، وَتَحُلُّ مَحَلَّهَا ظُلْمَةٌ زَرْقَاءُ تَبْتَلِعُ الْقُرَى.",
+          "fr": "Les champs disparaissaient peu à peu, remplacés par une obscurité bleutée qui engloutissait les villages."
+        },
+        {
+          "ar": "وَجَلَسَ قُبَالَتِي رَجُلٌ مُسِنٌّ يَحْمِلُ حَقِيبَةً جِلْدِيَّةً وَيَشُدُّهَا إِلَى صَدْرِهِ كَأَنَّهَا كَنْزٌ.",
+          "fr": "Face à moi s'assit un homme âgé portant une valise de cuir qu'il serrait contre sa poitrine comme un trésor."
+        },
+        {
+          "ar": "فَلَمَّا سَأَلْتُهُ عَنْ وِجْهَتِهِ قَالَ إِنَّهُ عَائِدٌ إِلَى مَدِينَةٍ غَادَرَهَا مُنْذُ أَرْبَعِينَ سَنَةً.",
+          "fr": "Lorsque je l'interrogeai sur sa destination, il dit qu'il retournait dans une ville quittée voilà quarante ans."
+        },
+        {
+          "ar": "وَأَضَافَ أَنَّهُ كَانَ يَظُنُّ الْمَسَافَةَ أَطْوَلَ، وَأَنَّ الْعَوْدَةَ أَصْعَبُ مِنَ الرَّحِيلِ.",
+          "fr": "Il ajouta qu'il croyait la distance plus longue, et le retour plus dur que le départ."
+        },
+        {
+          "ar": "ثُمَّ سَكَتَ وَنَظَرَ إِلَى الظَّلَامِ كَمَنْ يَبْحَثُ فِيهِ عَنْ وُجُوهٍ غَابَتْ.",
+          "fr": "Puis il se tut et regarda l'obscurité comme quelqu'un qui y chercherait des visages disparus."
+        },
+        {
+          "ar": "وَرُحْتُ أَتَخَيَّلُ الْأَزِقَّةَ الَّتِي سَيَمْشِي فِيهَا غَدًا وَالْبُيُوتَ الَّتِي لَنْ يَجِدَهَا كَمَا تَرَكَهَا.",
+          "fr": "J'imaginais les ruelles où il marcherait demain et les maisons qu'il ne retrouverait pas comme il les avait laissées."
+        },
+        {
+          "ar": "وَفِي مُنْتَصَفِ اللَّيْلِ مَرَّ الْعَامِلُ بِعَرَبَةِ الشَّايِ، فَانْتَشَرَتْ فِي الْمَقْصُورَةِ رَائِحَةُ النَّعْنَاعِ.",
+          "fr": "Au milieu de la nuit, l'employé passa avec son chariot de thé, et une odeur de menthe se répandit dans le compartiment."
+        },
+        {
+          "ar": "فَتَنَاوَلْنَا كُوبَيْنِ سَاخِنَيْنِ وَتَجَاذَبْنَا أَطْرَافَ الْحَدِيثِ عَنِ الْمُدُنِ الَّتِي رَأَيْنَاهَا.",
+          "fr": "Nous prîmes deux verres chauds et échangeâmes des propos sur les villes que nous avions vues."
+        },
+        {
+          "ar": "وَقَالَ لِي إِنَّ أَجْمَلَ الرِّحْلَاتِ تِلْكَ الَّتِي لَا يَدْرِي صَاحِبُهَا أَيْنَ تَنْتَهِي بِهِ.",
+          "fr": "Il me dit que les plus beaux voyages sont ceux dont le voyageur ne sait pas où ils le mèneront."
+        },
+        {
+          "ar": "وَلَمْ نَشْعُرْ بِالسَّاعَاتِ وَهِيَ تَمْضِي، حَتَّى أَطَلَّ الْفَجْرُ مِنْ وَرَاءِ التِّلَالِ.",
+          "fr": "Nous ne sentîmes pas passer les heures, jusqu'à ce que l'aube pointe derrière les collines."
+        },
+        {
+          "ar": "وَعِنْدَئِذٍ اعْتَدَلَ الرَّجُلُ فِي مَقْعَدِهِ وَأَخَذَ يَتَطَلَّعُ إِلَى الْأُفُقِ بِلَهْفَةِ طِفْلٍ.",
+          "fr": "Alors l'homme se redressa sur son siège et se mit à scruter l'horizon avec l'impatience d'un enfant."
+        },
+        {
+          "ar": "وَبَعْدَ قَلِيلٍ لَاحَتْ مِنْ بَعِيدٍ قِبَابٌ وَمَآذِنُ يَكْسُوهَا ضَوْءٌ وَرْدِيٌّ نَاعِمٌ.",
+          "fr": "Peu après apparurent au loin des coupoles et des minarets que revêtait une douce lumière rose."
+        },
+        {
+          "ar": "فَأَغْمَضَ عَيْنَيْهِ لَحْظَةً، وَتَمْتَمَ بِكَلِمَاتٍ لَمْ أَسْمَعْهَا وَقَدْ تَرَقْرَقَتْ فِي مُقْلَتَيْهِ دَمْعَةٌ.",
+          "fr": "Il ferma les yeux un instant et murmura des mots que je n'entendis pas, une larme perlant dans son regard."
+        },
+        {
+          "ar": "وَحِينَ تَوَقَّفَ الْقِطَارُ أَدْرَكْتُ أَنَّ بَعْضَ الرِّحْلَاتِ لَا تَقْطَعُ الْأَمْيَالَ بَلْ تَقْطَعُ السِّنِينَ.",
+          "fr": "Quand le train s'arrêta, je compris que certains voyages ne franchissent pas des milles mais des années."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "titre": "La racine et les schèmes",
+      "piege": "L'alif de liaison de « الِاشْتِقَاقِ » s'écrit après l'article sans s'entendre, et la chadda de « عَلَّمَ » ne s'écrit qu'une fois.",
+      "phrases": [
+        {
+          "ar": "تَقُومُ اللُّغَةُ الْعَرَبِيَّةُ فِي بِنَائِهَا عَلَى فِكْرَةٍ بَدِيعَةٍ هِيَ فِكْرَةُ الْجَذْرِ.",
+          "fr": "La langue arabe repose dans sa construction sur une idée ingénieuse : celle de la racine."
+        },
+        {
+          "ar": "فَأَغْلَبُ الْكَلِمَاتِ تَرْجِعُ إِلَى ثَلَاثَةِ حُرُوفٍ أَصْلِيَّةٍ تَحْمِلُ الْمَعْنَى الْعَامَّ.",
+          "fr": "La plupart des mots remontent à trois lettres radicales qui portent le sens général."
+        },
+        {
+          "ar": "فَمِنَ الْجَذْرِ الَّذِي يَدُلُّ عَلَى الْكِتَابَةِ نَشْتَقُّ الْكِتَابَ وَالْكَاتِبَ وَالْمَكْتَبَ وَالْمَكْتَبَةَ.",
+          "fr": "Du radical qui désigne l'écriture, nous dérivons le livre, l'écrivain, le bureau et la bibliothèque."
+        },
+        {
+          "ar": "وَلِكُلِّ وَزْنٍ صَرْفِيٍّ دَلَالَةٌ خَاصَّةٌ، فَوَزْنُ الْفَاعِلِ يُشِيرُ إِلَى مَنْ يَقُومُ بِالْفِعْلِ.",
+          "fr": "Chaque schème morphologique a une valeur propre : celui du participe actif désigne qui accomplit l'action."
+        },
+        {
+          "ar": "وَيَدُلُّ وَزْنُ الْمَفْعُولِ عَلَى مَا وَقَعَ عَلَيْهِ الْفِعْلُ، كَمَا فِي مَكْتُوبٍ وَمَقْرُوءٍ.",
+          "fr": "Le schème du participe passif désigne ce sur quoi l'action s'exerce, comme dans « écrit » et « lu »."
+        },
+        {
+          "ar": "أَمَّا صِيَغُ الْمُبَالَغَةِ فَتُضَخِّمُ الْمَعْنَى، فَالصَّبُورُ أَبْلَغُ مِنَ الصَّابِرِ.",
+          "fr": "Quant aux formes intensives, elles amplifient le sens : « très patient » est plus fort que « patient »."
+        },
+        {
+          "ar": "وَهَذَا النِّظَامُ يُتِيحُ لِلْمُتَكَلِّمِ أَنْ يَفْهَمَ كَلِمَةً لَمْ يَسْمَعْهَا إِذَا عَرَفَ أَصْلَهَا وَوَزْنَهَا.",
+          "fr": "Ce système permet au locuteur de comprendre un mot qu'il n'a jamais entendu s'il en connaît la racine et le schème."
+        },
+        {
+          "ar": "وَلِذَلِكَ كَانَ الْقُدَمَاءُ يُسَمُّونَ هَذَا الْعِلْمَ عِلْمَ الِاشْتِقَاقِ وَيَعُدُّونَهُ مِفْتَاحَ الْمُعْجَمِ.",
+          "fr": "C'est pourquoi les Anciens appelaient cette science celle de la dérivation et la tenaient pour la clé du dictionnaire."
+        },
+        {
+          "ar": "غَيْرَ أَنَّ الْجَذْرَ لَيْسَ قَيْدًا، فَالْعَرَبِيَّةُ تَسْتَعِيرُ مِنَ اللُّغَاتِ وَتُطَوِّعُ مَا تَأْخُذُ.",
+          "fr": "Mais la racine n'est pas une entrave : l'arabe emprunte aux autres langues et plie ce qu'il prend."
+        },
+        {
+          "ar": "وَقَدْ أَخَذَتْ مِنَ الْفَارِسِيَّةِ وَالْيُونَانِيَّةِ أَلْفَاظًا كَثِيرَةً صَارَتْ بَعْدَ حِينٍ جُزْءًا مِنْ نَسِيجِهَا.",
+          "fr": "Elle a pris au persan et au grec de nombreux termes devenus, avec le temps, une part de son tissu."
+        },
+        {
+          "ar": "وَمَنْ أَرَادَ إِتْقَانَ هَذِهِ اللُّغَةِ فَعَلَيْهِ أَنْ يُصَاحِبَ الْكُتُبَ الْجَيِّدَةَ وَيَتَذَوَّقَ أَسَالِيبَهَا.",
+          "fr": "Qui veut maîtriser cette langue doit fréquenter les bons livres et goûter leurs styles."
+        },
+        {
+          "ar": "فَالْقَوَاعِدُ وَحْدَهَا لَا تُنْشِئُ ذَوْقًا، وَالذَّوْقُ وَحْدَهُ لَا يَحْمِي مِنَ الزَّلَلِ.",
+          "fr": "Les règles seules ne créent pas le goût, et le goût seul ne protège pas de la faute."
+        },
+        {
+          "ar": "وَلْيَعْلَمْ طَالِبُ الْعَرَبِيَّةِ أَنَّ كُلَّ حَرْفٍ فِي الْكَلِمَةِ قَدْ يُغَيِّرُ الْمَعْنَى تَغْيِيرًا كَامِلًا.",
+          "fr": "Que l'étudiant d'arabe sache que chaque lettre d'un mot peut changer entièrement le sens."
+        },
+        {
+          "ar": "فَبَيْنَ عَلِمَ وَعَلَّمَ، وَبَيْنَ سَمِعَ وَاسْتَمَعَ، فَرْقٌ لَا يُدْرِكُهُ إِلَّا مَنْ أَصْغَى جَيِّدًا.",
+          "fr": "Entre « savoir » et « enseigner », entre « entendre » et « écouter », il y a une différence que seul perçoit celui qui a bien prêté l'oreille."
+        },
+        {
+          "ar": "وَهَكَذَا تَظَلُّ هَذِهِ اللُّغَةُ بَحْرًا لَا يَبْلُغُ أَحَدٌ قَرَارَهُ، وَلَكِنَّ الْإِبْحَارَ فِيهِ مُتْعَةٌ.",
+          "fr": "Ainsi cette langue reste une mer dont nul n'atteint le fond, mais y naviguer est un plaisir."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "titre": "Le mensonge et la confiance",
+      "piege": "La hamza finale de « الْخَطَأِ » suit la voyelle de la lettre qui la précède (fatha) : elle repose donc sur un alif.",
+      "phrases": [
+        {
+          "ar": "لَيْسَ فِي الْأَخْلَاقِ خَصْلَةٌ أَسْرَعُ إِفْسَادًا لِلْحَيَاةِ الْمُشْتَرَكَةِ مِنَ الْكَذِبِ.",
+          "fr": "Il n'est dans la morale aucun défaut qui corrompe plus vite la vie commune que le mensonge."
+        },
+        {
+          "ar": "فَالْكَاذِبُ لَا يَخْدَعُ مُحَدِّثَهُ فَحَسْبُ، بَلْ يَهْدِمُ الْجِسْرَ الَّذِي يَصِلُ بَيْنَ النَّاسِ.",
+          "fr": "Le menteur ne trompe pas seulement son interlocuteur : il détruit le pont qui relie les gens."
+        },
+        {
+          "ar": "فَإِذَا انْكَشَفَتْ كِذْبَةٌ وَاحِدَةٌ تَسَرَّبَ الشَّكُّ إِلَى كُلِّ مَا قَالَهُ صَاحِبُهَا قَبْلَهَا وَبَعْدَهَا.",
+          "fr": "Si un seul mensonge est découvert, le doute s'infiltre dans tout ce que son auteur a dit avant et après."
+        },
+        {
+          "ar": "وَالثِّقَةُ، شَأْنُهَا شَأْنُ الزُّجَاجِ، إِذَا انْكَسَرَتْ يَصْعُبُ أَنْ تَعُودَ كَمَا كَانَتْ.",
+          "fr": "La confiance, comme le verre, une fois brisée, a peine à redevenir ce qu'elle était."
+        },
+        {
+          "ar": "وَقَدْ يَتَعَلَّلُ بَعْضُهُمْ بِأَنَّ الْكِذْبَةَ الصَّغِيرَةَ تَدْفَعُ حَرَجًا أَوْ تُجَامِلُ خَاطِرًا.",
+          "fr": "Certains arguent qu'un petit mensonge évite un embarras ou ménage une susceptibilité."
+        },
+        {
+          "ar": "وَلَكِنَّ الصِّدْقَ الرَّفِيقَ يَسْتَطِيعُ أَنْ يَقُولَ الْحَقِيقَةَ نَفْسَهَا بِلُطْفٍ دُونَ أَنْ يَجْرَحَ.",
+          "fr": "Mais une franchise délicate peut dire la même vérité avec douceur sans blesser."
+        },
+        {
+          "ar": "فَالْمَطْلُوبُ لَيْسَ الْقَسْوَةَ فِي الْعِبَارَةِ، وَإِنَّمَا الْأَمَانَةُ فِي الْمَضْمُونِ.",
+          "fr": "Ce que l'on demande n'est pas la dureté de l'expression, mais la loyauté sur le fond."
+        },
+        {
+          "ar": "وَيُرْوَى عَنْ حَكِيمٍ قَدِيمٍ أَنَّ اللِّسَانَ مِيزَانُ الرَّجُلِ، فَمَنْ زَلَّ لِسَانُهُ سَقَطَ قَدْرُهُ.",
+          "fr": "On rapporte d'un sage ancien que la langue est la balance de l'homme : celui dont la langue dérape voit sa valeur chuter."
+        },
+        {
+          "ar": "وَمِنَ الْخَطَأِ أَنْ نَظُنَّ الْكَذِبَ مُقْتَصِرًا عَلَى الْأَقْوَالِ، فَقَدْ يَكُونُ بِالصَّمْتِ وَالْإِيحَاءِ أَيْضًا.",
+          "fr": "Il est erroné de croire que le mensonge se limite aux paroles : il peut aussi passer par le silence et l'allusion."
+        },
+        {
+          "ar": "فَمَنْ يَسْكُتُ عَنْ عَيْبٍ فِي بِضَاعَتِهِ يَكْذِبُ عَلَى مُشْتَرِيهِ وَإِنْ لَمْ يَنْطِقْ بِكَلِمَةٍ.",
+          "fr": "Celui qui se tait sur un défaut de sa marchandise ment à son acheteur, même sans dire un mot."
+        },
+        {
+          "ar": "وَالْمُجْتَمَعُ الَّذِي يَتَسَاهَلُ فِي هَذَا الْبَابِ يَدْفَعُ ثَمَنَهُ غَالِيًا مِنْ أَمْنِهِ وَتَعَاوُنِ أَبْنَائِهِ.",
+          "fr": "La société qui se montre laxiste en ce domaine en paie le prix fort, en sécurité et en entraide."
+        },
+        {
+          "ar": "أَمَّا حِينَ يَسُودُ الصِّدْقُ فَإِنَّ الْعُقُودَ تَقِلُّ حَاجَتُهَا إِلَى الشُّهُودِ وَالْحُرَّاسِ.",
+          "fr": "Mais quand règne la sincérité, les contrats ont moins besoin de témoins et de gardiens."
+        },
+        {
+          "ar": "وَيَتَنَفَّسُ النَّاسُ مِلْءَ صُدُورِهِمْ لِأَنَّهُمْ لَا يَتَرَقَّبُونَ خِيَانَةً وَلَا غَدْرًا.",
+          "fr": "Les gens respirent à pleins poumons parce qu'ils n'attendent ni trahison ni perfidie."
+        },
+        {
+          "ar": "وَمِنْ هُنَا كَانَتْ تَرْبِيَةُ الطِّفْلِ عَلَى الصِّدْقِ أَنْفَعَ اسْتِثْمَارٍ يَقُومُ بِهِ الْوَالِدَانِ.",
+          "fr": "De là, éduquer l'enfant à la sincérité est le meilleur placement que puissent faire les parents."
+        },
+        {
+          "ar": "فَلْنَجْعَلْ مِنَ الصِّدْقِ عَادَةً يَوْمِيَّةً، وَلْنَتَذَكَّرْ أَنَّ الْكَلِمَةَ الْأَمِينَةَ أَمَانَةٌ فِي أَعْنَاقِنَا.",
+          "fr": "Faisons de la sincérité une habitude quotidienne, et rappelons-nous que la parole loyale est un dépôt qui pèse sur nous."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "titre": "La forêt de cèdres",
+      "piege": "L'alif maqṣūra de « عَلَى » et de « يَرَى » s'écrit sans points, alors que le yāʾ de « فِي » est pointé.",
+      "phrases": [
+        {
+          "ar": "عَلَى سُفُوحِ الْجِبَالِ تَمْتَدُّ غَابَةُ أَرْزٍ عَرِيقَةٌ يَفُوقُ عُمْرُ بَعْضِ أَشْجَارِهَا أَلْفَ سَنَةٍ.",
+          "fr": "Sur les flancs des montagnes s'étend une antique forêt de cèdres, dont certains arbres dépassent mille ans."
+        },
+        {
+          "ar": "وَمَنْ يَدْخُلْهَا يَشْعُرْ كَأَنَّهُ دَخَلَ قَاعَةً أَعْمِدَتُهَا مِنْ خَشَبٍ وَسَقْفُهَا مِنَ الْغُيُومِ.",
+          "fr": "Quiconque y entre a le sentiment d'entrer dans une salle dont les colonnes sont de bois et le plafond de nuages."
+        },
+        {
+          "ar": "فَالْجُذُوعُ الضَّخْمَةُ تَنْتَصِبُ بِلَا اعْوِجَاجٍ، وَالْأَغْصَانُ تَفْتَرِشُ الْفَضَاءَ كَأَذْرُعٍ مَبْسُوطَةٍ.",
+          "fr": "Les troncs massifs se dressent sans courbure, et les branches s'étalent dans l'espace comme des bras tendus."
+        },
+        {
+          "ar": "وَيَنْبَعِثُ مِنَ الْخَشَبِ عِطْرٌ ثَقِيلٌ يُذَكِّرُ الزَّائِرَ بِبُيُوتِ أَجْدَادِهِ وَصَنَادِيقِهِمُ الْعَتِيقَةِ.",
+          "fr": "Du bois s'exhale un parfum lourd qui rappelle au visiteur les maisons de ses aïeux et leurs vieux coffres."
+        },
+        {
+          "ar": "وَقَدِ اتَّخَذَ الْأَقْدَمُونَ مِنَ الْأَشْجَارِ سُفُنًا تَشُقُّ الْبَحْرَ وَسُقُوفًا تَصْمُدُ لِلزَّمَانِ.",
+          "fr": "Les Anciens ont tiré de ces arbres des navires fendant la mer et des toits défiant le temps."
+        },
+        {
+          "ar": "وَلَكِنَّ الْقَطْعَ الْجَائِرَ عَلَى مَرِّ الْقُرُونِ أَتَى عَلَى مُعْظَمِ تِلْكَ الْغَابَاتِ الْمَهِيبَةِ.",
+          "fr": "Mais l'abattage excessif au fil des siècles a eu raison de la plupart de ces forêts majestueuses."
+        },
+        {
+          "ar": "فَلَمْ يَبْقَ مِنْهَا إِلَّا جُزُرٌ خَضْرَاءُ مُتَنَاثِرَةٌ تُحِيطُ بِهَا الصُّخُورُ الْجَرْدَاءُ.",
+          "fr": "Il n'en reste que des îlots verts dispersés, cernés par les rochers nus."
+        },
+        {
+          "ar": "وَالْأَرْزَةُ شَجَرَةٌ بَطِيئَةُ النُّمُوِّ، تَحْتَاجُ إِلَى عَقْدٍ كَامِلٍ لِتَرْتَفِعَ بِضْعَةَ أَمْتَارٍ.",
+          "fr": "Le cèdre est un arbre à croissance lente, qui demande une décennie entière pour s'élever de quelques mètres."
+        },
+        {
+          "ar": "وَلِذَلِكَ يُعَدُّ كُلُّ جِذْعٍ شَامِخٍ ذَاكِرَةً حَيَّةً لِلْمُنَاخِ، تَحْفَظُ فِي حَلَقَاتِهَا سِجِلَّ السِّنِينَ.",
+          "fr": "C'est pourquoi chaque tronc altier passe pour une mémoire vivante du climat, gardant dans ses cernes le registre des années."
+        },
+        {
+          "ar": "فَإِذَا شَقَقْتَهُ وَجَدْتَ حَلَقَاتِ سِنِينِ الْجَفَافِ رَفِيعَةً وَحَلَقَاتِ سِنِينِ الْخِصْبِ عَرِيضَةً.",
+          "fr": "Si tu le fends, tu trouves des cernes fins pour les années de sécheresse et larges pour les années d'abondance."
+        },
+        {
+          "ar": "وَيَقُولُ الْحَطَّابُ إِنَّ لِلْغَابَةِ نَفَسًا يُحَسُّ وَلَا يُرَى، فَمَنْ أَصْغَى إِلَيْهِ سَكَنَ قَلْبُهُ.",
+          "fr": "Le bûcheron dit que la forêt a un souffle qu'on sent sans le voir, et que celui qui l'écoute sent son cœur s'apaiser."
+        },
+        {
+          "ar": "وَقَدْ بَدَأَتْ جَمْعِيَّاتٌ كَثِيرَةٌ تَغْرِسُ الْأَشْتَالَ وَتَحْمِيهَا مِنَ الْمَاعِزِ الْجَائِعَةِ.",
+          "fr": "De nombreuses associations ont commencé à planter de jeunes plants et à les protéger des chèvres affamées."
+        },
+        {
+          "ar": "وَيَعْمَلُ الشَّبَابُ الْمُتَطَوِّعُونَ جَنْبًا إِلَى جَنْبٍ مَعَ الشُّيُوخِ الَّذِينَ عَرَفُوا الْغَابَةَ فِي صِبَاهُمْ.",
+          "fr": "Les jeunes volontaires travaillent côte à côte avec les anciens qui ont connu la forêt dans leur jeunesse."
+        },
+        {
+          "ar": "وَهُمْ يَعْلَمُونَ أَنَّ مَنْ يَغْرِسُ أَرْزَةً الْيَوْمَ لَنْ يَرَى ظِلَّهَا، وَلَكِنَّهُ يَغْرِسُهَا لِلْأَحْفَادِ.",
+          "fr": "Ils savent que celui qui plante un cèdre aujourd'hui n'en verra pas l'ombre, mais qu'il le plante pour ses petits-enfants."
+        },
+        {
+          "ar": "فَالْغَابَةُ وَصِيَّةٌ تَنْتَقِلُ مِنْ جِيلٍ إِلَى جِيلٍ، وَمَنْ ضَيَّعَهَا ضَيَّعَ نَفْسَهُ.",
+          "fr": "La forêt est un testament qui passe de génération en génération ; qui la perd se perd lui-même."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "titre": "Le vieux port",
+      "piege": "La hamza de « مَوَانِئَ » repose sur un yāʾ sans points : la kasra qui la précède l'emporte sur sa propre fatha.",
+      "phrases": [
+        {
+          "ar": "كَانَ الْمِينَاءُ الْقَدِيمُ فِي تِلْكَ الْمَدِينَةِ الْعَرِيقَةِ شِرْيَانَ حَيَاتِهَا وَمَصْدَرَ ثَرْوَتِهَا طَوَالَ قُرُونٍ.",
+          "fr": "Le vieux port de cette cité antique fut l'artère de sa vie et la source de sa richesse pendant des siècles."
+        },
+        {
+          "ar": "فَإِلَيْهِ كَانَتِ السُّفُنُ تَصِلُ مُحَمَّلَةً بِالْحَرِيرِ وَالتَّوَابِلِ وَالْخَشَبِ الثَّمِينِ.",
+          "fr": "C'est vers lui qu'arrivaient les navires chargés de soie, d'épices et de bois précieux."
+        },
+        {
+          "ar": "وَكَانَ الْبَحَّارَةُ يَرْسُونَ عِنْدَ الْأَرْصِفَةِ الْحَجَرِيَّةِ، فَتَضِجُّ الْمَدِينَةُ بِلُغَاتٍ لَا حَصْرَ لَهَا.",
+          "fr": "Les marins accostaient aux quais de pierre, et la ville résonnait de langues innombrables."
+        },
+        {
+          "ar": "وَكَانَتْ عَلَى الْأَطْرَافِ أَبْرَاجٌ عَالِيَةٌ تُوقَدُ فِي أَعْلَاهَا نَارٌ لِتَهْدِيَ السُّفُنَ لَيْلًا.",
+          "fr": "Il y avait aux extrémités de hautes tours au sommet desquelles on allumait un feu pour guider les navires la nuit."
+        },
+        {
+          "ar": "وَقَرِيبًا مِنَ الرَّصِيفِ قَامَ سُوقٌ تُبَاعُ فِيهِ الْبَضَائِعُ بِأَسْعَارٍ يَضْبِطُهَا مُوَظَّفٌ مُخْتَصٌّ.",
+          "fr": "Près du quai s'élevait un marché où l'on vendait les marchandises à des prix fixés par un fonctionnaire spécialisé."
+        },
+        {
+          "ar": "وَكَانَ فِي كُلِّ زُقَاقٍ مَخْزَنٌ يَفُوحُ مِنْهُ عِطْرُ الْبُنِّ أَوْ رَائِحَةُ الْجِلْدِ الْمَدْبُوغِ.",
+          "fr": "Dans chaque ruelle se trouvait un entrepôt d'où s'exhalait le parfum du café ou l'odeur du cuir tanné."
+        },
+        {
+          "ar": "ثُمَّ جَاءَتْ سَنَوَاتٌ عِجَافٌ فَتَرَاكَمَ الطَّمْيُ فِي الْمَرْفَأِ حَتَّى عَجَزَتِ السُّفُنُ عَنِ الدُّخُولِ.",
+          "fr": "Puis vinrent des années maigres : la vase s'accumula dans le port jusqu'à ce que les navires ne puissent plus y entrer."
+        },
+        {
+          "ar": "فَتَحَوَّلَتِ التِّجَارَةُ إِلَى مَوَانِئَ أُخْرَى أَقْدَرَ عَلَى اسْتِقْبَالِ السُّفُنِ الضَّخْمَةِ.",
+          "fr": "Le commerce se déplaça vers d'autres ports mieux à même d'accueillir les gros navires."
+        },
+        {
+          "ar": "وَشَيْئًا فَشَيْئًا هَجَرَ التُّجَّارُ الْأَسْوَاقَ، وَأُغْلِقَتِ الْمَخَازِنُ، وَسَكَنَ الصَّخَبُ الَّذِي طَالَمَا مَلَأَ الْمَكَانَ.",
+          "fr": "Peu à peu les marchands désertèrent les marchés, les entrepôts furent fermés, et le vacarme qui avait si longtemps rempli les lieux s'apaisa."
+        },
+        {
+          "ar": "غَيْرَ أَنَّ الْمَدِينَةَ لَمْ تَمُتْ، فَقَدْ ظَلَّتْ بُيُوتُهَا الْعَتِيقَةُ شَاهِدَةً عَلَى أَمْجَادِهَا الْغَابِرَةِ.",
+          "fr": "Mais la ville n'est pas morte : ses vieilles demeures sont restées témoins de ses gloires passées."
+        },
+        {
+          "ar": "وَفِي أَيَّامِنَا هَذِهِ عَادَ إِلَيْهَا الزُّوَّارُ يَتَجَوَّلُونَ فِي أَزِقَّتِهَا وَيَلْتَقِطُونَ الصُّوَرَ عِنْدَ بَوَّابَاتِهَا.",
+          "fr": "De nos jours, les visiteurs y sont revenus, parcourant ses ruelles et prenant des photos près de ses portes."
+        },
+        {
+          "ar": "وَقَدْ رُمِّمَتِ الْأَرْصِفَةُ وَأُعِيدَ بِنَاءُ الْمَنَارَةِ الَّتِي هَدَمَتْهَا الْعَوَاصِفُ ذَاتَ شِتَاءٍ قَاسٍ.",
+          "fr": "On a restauré les quais et reconstruit le phare que les tempêtes avaient détruit un hiver rigoureux."
+        },
+        {
+          "ar": "وَيَجْلِسُ الصَّيَّادُونَ الْيَوْمَ عَلَى الْحِجَارَةِ نَفْسِهَا يُصْلِحُونَ شِبَاكَهُمْ، كَمَا فَعَلَ آبَاؤُهُمْ.",
+          "fr": "Aujourd'hui les pêcheurs s'assoient sur les mêmes pierres pour réparer leurs filets, comme leurs pères."
+        },
+        {
+          "ar": "وَإِذَا أَصْغَيْتَ إِلَى صَوْتِ الْمَوْجِ وَهُوَ يَرْتَطِمُ بِالْجِدَارِ سَمِعْتَ أَصْدَاءَ قُرُونٍ مَضَتْ.",
+          "fr": "Si tu écoutes le bruit des vagues heurtant le mur, tu entends les échos de siècles révolus."
+        },
+        {
+          "ar": "فَالْمَدِينَةُ الَّتِي كَانَتْ تَسْتَقْبِلُ الْعَالَمَ تَعَلَّمَتْ أَنْ تَسْتَقْبِلَ الذَّاكِرَةَ.",
+          "fr": "La ville qui accueillait le monde a appris à accueillir la mémoire."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "titre": "L'invention du papier",
+      "piege": "« أُولَئِكَ » s'écrit avec un wāw muet et une hamza sur yāʾ, alors qu'on prononce « oulāʾika ».",
+      "phrases": [
+        {
+          "ar": "قَبْلَ أَنْ يَعْرِفَ النَّاسُ الْوَرَقَ كَانُوا يَكْتُبُونَ عَلَى الْجُلُودِ وَالْعِظَامِ وَأَلْوَاحِ الطِّينِ.",
+          "fr": "Avant que les gens ne connaissent le papier, ils écrivaient sur des peaux, des os et des tablettes d'argile."
+        },
+        {
+          "ar": "وَكَانَتْ هَذِهِ الْمَوَادُّ غَالِيَةً، فَبَقِيَتِ الْمَعْرِفَةُ حِكْرًا عَلَى فِئَةٍ قَلِيلَةٍ.",
+          "fr": "Ces matériaux étaient coûteux, si bien que le savoir resta le privilège d'un petit nombre."
+        },
+        {
+          "ar": "ثُمَّ انْتَقَلَتْ صِنَاعَةُ الْوَرَقِ مِنَ الصِّينِ إِلَى سَمَرْقَنْدَ، وَمِنْهَا اتَّجَهَتْ نَحْوَ بَغْدَادَ.",
+          "fr": "Puis l'art de fabriquer le papier passa de Chine à Samarcande, et de là gagna Bagdad."
+        },
+        {
+          "ar": "وَهُنَاكَ أُقِيمَتِ الْمَصَانِعُ الَّتِي كَانَتْ تَسْحَقُ الْخِرَقَ وَتُحَوِّلُهَا إِلَى عَجِينٍ نَاعِمٍ.",
+          "fr": "Là furent bâties des fabriques qui broyaient les chiffons et les transformaient en une pâte fine."
+        },
+        {
+          "ar": "ثُمَّ يُبْسَطُ الْعَجِينُ عَلَى غِرْبَالٍ وَيُتْرَكُ لِيَجِفَّ تَحْتَ الشَّمْسِ، فَيَخْرُجُ الْوَرَقُ رَقِيقًا مَتِينًا.",
+          "fr": "Puis la pâte est étalée sur un tamis et laissée à sécher au soleil : le papier en sort fin et résistant."
+        },
+        {
+          "ar": "وَلَمْ يَمْضِ قَرْنٌ حَتَّى كَثُرَتِ الدَّكَاكِينُ الَّتِي يَبِيعُ فِيهَا الْوَرَّاقُونَ الْكُتُبَ وَالْأَقْلَامَ.",
+          "fr": "Il ne s'écoula pas un siècle avant que se multiplient les boutiques où les papetiers vendaient livres et calames."
+        },
+        {
+          "ar": "فَانْخَفَضَ ثَمَنُ الْكِتَابِ انْخِفَاضًا كَبِيرًا، وَصَارَ فِي مُتَنَاوَلِ الطَّالِبِ وَالتَّاجِرِ وَالْحِرَفِيِّ.",
+          "fr": "Le prix du livre baissa fortement, et il fut à la portée de l'étudiant, du commerçant et de l'artisan."
+        },
+        {
+          "ar": "وَعَلَى الْفَوْرِ ازْدَهَرَتِ التَّرْجَمَةُ وَالتَّأْلِيفُ، وَتَضَاعَفَ عَدَدُ الْمَكْتَبَاتِ فِي الْحَوَاضِرِ الْكُبْرَى.",
+          "fr": "Aussitôt la traduction et la composition fleurirent, et le nombre des bibliothèques se multiplia dans les grandes métropoles."
+        },
+        {
+          "ar": "وَلَمْ يَعُدِ الْعَالِمُ مُضْطَرًّا إِلَى حِفْظِ كُلِّ شَيْءٍ، فَصَارَ يَدَّخِرُ جُهْدَهُ لِلتَّفْكِيرِ وَالنَّقْدِ.",
+          "fr": "Le savant n'était plus obligé de tout retenir par cœur : il réservait son effort à la réflexion et à la critique."
+        },
+        {
+          "ar": "وَظَهَرَتْ فُنُونٌ جَدِيدَةٌ كَالْخَطِّ وَالتَّذْهِيبِ وَتَجْلِيدِ الْكُتُبِ، وَتَنَافَسَ الْخَطَّاطُونَ فِي إِتْقَانِهَا.",
+          "fr": "De nouveaux arts apparurent, comme la calligraphie, la dorure et la reliure, et les calligraphes rivalisèrent pour les perfectionner."
+        },
+        {
+          "ar": "أَمَّا الْحِبْرُ فَكَانَ يُصْنَعُ مِنَ السُّخَامِ وَالصَّمْغِ، وَيُحْفَظُ فِي دَوَاةٍ أَنِيقَةٍ تُرَافِقُ الْكَاتِبَ.",
+          "fr": "Quant à l'encre, on la faisait de suie et de gomme, et on la gardait dans un bel encrier qui accompagnait le scribe."
+        },
+        {
+          "ar": "وَكَانَ بَعْضُهُمْ يُقَدِّرُ الْكِتَابَ، فَيَعُدُّهُ أَنِيسًا لَا يَمَلُّ وَصَاحِبًا لَا يَخُونُ.",
+          "fr": "Certains tenaient le livre en grande estime, y voyant un compagnon qui ne lasse pas et un ami qui ne trahit pas."
+        },
+        {
+          "ar": "وَلَا يَزَالُ الْوَرَقُ، بَعْدَ أَلْفِ سَنَةٍ، يُنَافِسُ الشَّاشَاتِ بِرَائِحَتِهِ وَمَلْمَسِهِ وَهُدُوئِهِ.",
+          "fr": "Aujourd'hui encore, après mille ans, le papier rivalise avec les écrans par son odeur, son toucher et sa quiétude."
+        },
+        {
+          "ar": "وَمَهْمَا بَلَغَتِ التِّقْنِيَاتُ مِنْ تَطَوُّرٍ فَسَتَظَلُّ الْفِكْرَةُ جَوْهَرَ الْأَمْرِ، وَالْوَسِيلَةُ خَادِمَةً لَهَا.",
+          "fr": "Quel que soit le développement des techniques, l'idée restera l'essentiel, et le moyen son servant."
+        },
+        {
+          "ar": "فَلْنَذْكُرْ بِالْفَضْلِ أُولَئِكَ الصُّنَّاعَ الْمَجْهُولِينَ الَّذِينَ جَعَلُوا الْعِلْمَ يَطِيرُ عَلَى أَجْنِحَةٍ مِنْ وَرَقٍ.",
+          "fr": "Souvenons-nous avec reconnaissance de ces artisans inconnus qui ont fait voler le savoir sur des ailes de papier."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "titre": "Le voisinage aujourd'hui",
+      "piege": "Le hāʾ de « جَارِهِ » est un pronom (son voisin), alors que « عِمَارَةً » finit par une tāʾ marbūṭa.",
+      "phrases": [
+        {
+          "ar": "فِي الْأَحْيَاءِ الْقَدِيمَةِ كَانَ الْجَارُ يَعْرِفُ جَارَهُ مِنْ خُطُوَاتِهِ عَلَى الدَّرَجِ.",
+          "fr": "Dans les vieux quartiers, le voisin reconnaissait son voisin au bruit de ses pas dans l'escalier."
+        },
+        {
+          "ar": "وَكَانَتِ الْأَبْوَابُ تُتْرَكُ مَفْتُوحَةً نَهَارًا وَتَتَبَادَلُ الْبُيُوتُ الصُّحُونَ وَالسَّلَامَ وَالْأَخْبَارَ.",
+          "fr": "Les portes restaient ouvertes le jour, et les maisons s'échangeaient plats, salutations et nouvelles."
+        },
+        {
+          "ar": "أَمَّا الْيَوْمَ فَقَدْ يَسْكُنُ الْمَرْءُ عِمَارَةً كَبِيرَةً وَلَا يَعْرِفُ مَنْ يُقَابِلُهُ فِي الْمِصْعَدِ.",
+          "fr": "Aujourd'hui, on peut habiter un grand immeuble sans connaître celui qu'on croise dans l'ascenseur."
+        },
+        {
+          "ar": "وَيَعُودُ ذَلِكَ إِلَى إِيقَاعِ الْعَمَلِ السَّرِيعِ وَإِلَى مَا يُسَمَّى عُزْلَةَ الشَّاشَاتِ.",
+          "fr": "Cela tient au rythme rapide du travail et à ce qu'on appelle l'isolement des écrans."
+        },
+        {
+          "ar": "فَالنَّاسُ يَعُودُونَ مُنْهَكِينَ مَسَاءً، فَيُغْلِقُونَ أَبْوَابَهُمْ وَيَنْشَغِلُونَ بِهَوَاتِفِهِمْ عَنْ جِيرَانِهِمْ.",
+          "fr": "Les gens rentrent épuisés le soir, ferment leurs portes et s'absorbent dans leurs téléphones, loin de leurs voisins."
+        },
+        {
+          "ar": "غَيْرَ أَنَّ الْوَحْدَةَ فِي قَلْبِ الزِّحَامِ شُعُورٌ مُؤْلِمٌ يَعْرِفُهُ كَثِيرُونَ.",
+          "fr": "Mais la solitude au cœur de la foule est un sentiment pénible que beaucoup connaissent."
+        },
+        {
+          "ar": "وَقَدْ أَثْبَتَتْ دِرَاسَاتٌ أَنَّ الْعَلَاقَاتِ الطَّيِّبَةَ بَيْنَ الْجِيرَانِ تُخَفِّفُ الْقَلَقَ وَتُقَوِّي الشُّعُورَ بِالْأَمَانِ.",
+          "fr": "Des études ont montré que de bonnes relations entre voisins atténuent l'inquiétude et renforcent le sentiment de sécurité."
+        },
+        {
+          "ar": "فَالْجَارُ الَّذِي يَسْأَلُ عَنْ جَارِهِ الْمَرِيضِ يَصْنَعُ مَا لَا تَصْنَعُهُ الْمُؤَسَّسَاتُ.",
+          "fr": "Le voisin qui prend des nouvelles de son voisin malade fait ce que les institutions ne font pas."
+        },
+        {
+          "ar": "وَمِنَ الْمُبَادَرَاتِ الْجَمِيلَةِ أَنْ يَجْتَمِعَ سُكَّانُ الْعِمَارَةِ مَرَّةً فِي الشَّهْرِ عَلَى مَائِدَةٍ مُشْتَرَكَةٍ.",
+          "fr": "Parmi les belles initiatives figure celle de réunir les habitants de l'immeuble une fois par mois autour d'une table commune."
+        },
+        {
+          "ar": "فَيَتَعَارَفُ الصِّغَارُ وَالْكِبَارُ، وَتَنْشَأُ بَيْنَهُمْ صَدَاقَاتٌ لَمْ يَكُنْ أَحَدٌ يَتَوَقَّعُهَا.",
+          "fr": "Petits et grands font connaissance, et des amitiés naissent entre eux que nul n'attendait."
+        },
+        {
+          "ar": "وَتَنْتَقِلُ الْعَدْوَى الْحَسَنَةُ إِلَى بَقِيَّةِ الْأَحْيَاءِ، فَتَتَّسِعُ دَائِرَةُ الْمَوَدَّةِ شَيْئًا فَشَيْئًا.",
+          "fr": "La bonne contagion gagne les autres quartiers, et le cercle de l'affection s'élargit peu à peu."
+        },
+        {
+          "ar": "وَلَيْسَ الْأَمْرُ حِكْرًا عَلَى الْأَغْنِيَاءِ، فَالسَّلَامُ كَلِمَةٌ مَجَّانِيَّةٌ يَقْدِرُ عَلَيْهَا الْجَمِيعُ.",
+          "fr": "Ce n'est pas l'apanage des riches : le salut est un mot gratuit à la portée de tous."
+        },
+        {
+          "ar": "وَالْمُجْتَمَعُ الْمُتَمَاسِكُ يَبْدَأُ بِابْتِسَامَةٍ عَلَى الدَّرَجِ وَبِبَابٍ يُطْرَقُ فِي الْمُنَاسَبَاتِ.",
+          "fr": "Une société solidaire commence par un sourire dans l'escalier et par une porte à laquelle on frappe aux occasions."
+        },
+        {
+          "ar": "وَمِنْ أَنْفَعِ مَا نُوَرِّثُهُ أَبْنَاءَنَا حَيٌّ يَعْرِفُ فِيهِ الْجِيرَانُ بَعْضُهُمْ بَعْضًا.",
+          "fr": "Parmi ce qu'il y a de plus utile à léguer à nos enfants figure un quartier où les voisins se connaissent."
+        },
+        {
+          "ar": "فَلْنَطْرُقْ بَابَ جَارِنَا الْيَوْمَ، وَلْنَبْدَأْ بِتَحِيَّةٍ بَسِيطَةٍ تُعِيدُ إِلَى الْمَكَانِ إِنْسَانِيَّتَهُ.",
+          "fr": "Frappons aujourd'hui à la porte de notre voisin, et commençons par un simple salut qui rend au lieu son humanité."
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "titre": "Liberté et responsabilité",
+      "piege": "La hamza de « الْمَسْؤُولِيَّةُ » repose sur un wāw : la damma de la hamza l'emporte sur le soukoun qui la précède.",
+      "phrases": [
+        {
+          "ar": "يَظُنُّ كَثِيرُونَ أَنَّ الْحُرِّيَّةَ أَنْ يَفْعَلَ الْمَرْءُ مَا يَشَاءُ دُونَ أَنْ يُحَاسِبَهُ أَحَدٌ.",
+          "fr": "Beaucoup pensent que la liberté consiste à faire ce qu'on veut sans que personne ne demande de comptes."
+        },
+        {
+          "ar": "وَلَكِنَّ الْفَيْلَسُوفَ الْمُتَأَمِّلَ يَرَى فِي هَذَا الْفَهْمِ سَرَابًا يَخْدَعُ صَاحِبَهُ.",
+          "fr": "Mais le philosophe réfléchi voit dans cette conception un mirage qui trompe celui qui s'y fie."
+        },
+        {
+          "ar": "فَمَنْ أَطَاعَ كُلَّ رَغْبَةٍ تَمُرُّ بِهِ لَمْ يَكُنْ حُرًّا، بَلْ كَانَ عَبْدًا لِأَهْوَائِهِ.",
+          "fr": "Qui obéit à chaque désir qui le traverse n'est pas libre : il est l'esclave de ses passions."
+        },
+        {
+          "ar": "وَالْحُرُّ الْحَقُّ مَنْ يَمْلِكُ نَفْسَهُ، فَيَسْتَطِيعُ أَنْ يَقُولَ لَا حِينَ يَقْتَضِي الْأَمْرُ ذَلِكَ.",
+          "fr": "Le vrai homme libre est celui qui se possède, et qui peut dire non quand la situation l'exige."
+        },
+        {
+          "ar": "فَالْحُرِّيَّةُ إِذَنْ لَيْسَتْ غِيَابَ الْقُيُودِ، بَلْ هِيَ الْقُدْرَةُ عَلَى اخْتِيَارِ الْقَيْدِ الَّذِي نَرْتَضِيهِ.",
+          "fr": "La liberté n'est donc pas l'absence de contraintes, mais le pouvoir de choisir la contrainte que nous acceptons."
+        },
+        {
+          "ar": "وَمِنْ هَذَا الْمُنْطَلَقِ تَتَوَلَّدُ الْمَسْؤُولِيَّةُ، فَكُلُّ اخْتِيَارٍ يَتْرُكُ أَثَرًا يَتَحَمَّلُهُ صَاحِبُهُ.",
+          "fr": "De là naît la responsabilité : tout choix laisse une trace dont son auteur répond."
+        },
+        {
+          "ar": "وَلَا يَنْفَعُ الْمُتَهَرِّبَ أَنْ يُلْقِيَ اللَّوْمَ عَلَى الظُّرُوفِ أَوْ عَلَى الْآخَرِينَ.",
+          "fr": "Il ne sert à rien à celui qui se dérobe de rejeter le blâme sur les circonstances ou sur autrui."
+        },
+        {
+          "ar": "فَالظُّرُوفُ قَدْ تُضَيِّقُ الْمَجَالَ، غَيْرَ أَنَّ هَامِشًا يَبْقَى لِلْإِنْسَانِ مَهْمَا اشْتَدَّ الْحِصَارُ.",
+          "fr": "Les circonstances peuvent rétrécir le champ, mais une marge de choix demeure à l'homme, si fort que se resserre l'étau."
+        },
+        {
+          "ar": "وَقَدْ يَخْتَارُ أَحَدُهُمُ الصَّبْرَ وَالْكَرَامَةَ فِي ظَرْفٍ يَسْتَسْلِمُ فِيهِ غَيْرُهُ.",
+          "fr": "Il arrive que l'un choisisse la patience et la dignité dans une situation où un autre se rend."
+        },
+        {
+          "ar": "وَيَنْبَغِي أَلَّا نَخْلِطَ بَيْنَ الْمَسْؤُولِيَّةِ وَالذَّنْبِ، فَالْأُولَى طَرِيقٌ لِلنُّضْجِ وَالثَّانِي عِبْءٌ يُرْهِقُ.",
+          "fr": "Il ne faut pas confondre responsabilité et faute : la première est un chemin vers la maturité, la seconde un fardeau qui épuise."
+        },
+        {
+          "ar": "فَمَنْ أَدْرَكَ مَسْؤُولِيَّتَهُ نَظَرَ إِلَى أَخْطَائِهِ كَمَا يَنْظُرُ التِّلْمِيذُ إِلَى دَرْسٍ يَسْتَحِقُّ الْمُرَاجَعَةَ.",
+          "fr": "Qui a pris conscience de sa responsabilité regarde ses erreurs comme l'élève regarde une leçon qui mérite d'être révisée."
+        },
+        {
+          "ar": "وَفِي الْجَمَاعَةِ تَتَضَاعَفُ الْمَسْؤُولِيَّةُ، فَلِلْحُرِّيَّةِ الْفَرْدِيَّةِ حَدٌّ يَقِفُ عِنْدَ حُرِّيَّةِ الْآخَرِينَ.",
+          "fr": "Dans le groupe la responsabilité se multiplie, car la liberté individuelle a une limite qui s'arrête à la liberté d'autrui."
+        },
+        {
+          "ar": "فَالْقَانُونُ وَالْأَخْلَاقُ لَا يُقَيِّدَانِ الْحُرِّيَّةَ، وَإِنَّمَا يَصُونَانِهَا مِنْ طُغْيَانِ الْأَقْوَى.",
+          "fr": "La loi et la morale ne brident pas la liberté, mais la protègent de la tyrannie du plus fort."
+        },
+        {
+          "ar": "وَلِذَلِكَ قِيلَ إِنَّ الْإِنْسَانَ يُولَدُ حُرًّا، وَلَكِنَّهُ يَصِيرُ إِنْسَانًا حِينَ يَتَحَمَّلُ مَسْؤُولِيَّتَهُ.",
+          "fr": "C'est pourquoi on dit que l'homme naît libre, mais ne devient pleinement homme que lorsqu'il assume sa responsabilité."
+        },
+        {
+          "ar": "فَلْنَتَذَكَّرْ أَنَّ أَعْظَمَ الْحُرِّيَّاتِ هِيَ تِلْكَ الَّتِي تَعْرِفُ كَيْفَ تَحْمِلُ ثِقَلَهَا بِرِضًا وَشَجَاعَةٍ.",
+          "fr": "Souvenons-nous que les plus grandes libertés sont celles qui savent porter leur poids avec contentement et courage."
+        }
+      ]
+    }
+  ]
+}

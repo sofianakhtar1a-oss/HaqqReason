@@ -1,0 +1,490 @@
+{
+  "id": "tx-a2-une-lettre-a-un-ami",
+  "niveau": "A2",
+  "titre": "رِسَالَةٌ إِلَى صَدِيقٍ",
+  "titreFr": "Une lettre à un ami",
+  "phrases": [
+    {
+      "ar": "كَيْفَ حَالُكَ يَا صَدِيقِي؟",
+      "fr": "Comment vas-tu, mon ami ?",
+      "mots": [
+        {
+          "ar": "كَيْفَ",
+          "fr": "comment",
+          "role": "khabar",
+          "racine": "",
+          "note": "mot interrogatif, placé en tête"
+        },
+        {
+          "ar": "حَالُكَ",
+          "fr": "ton état",
+          "role": "mubtada",
+          "racine": "حول",
+          "note": "حَالٌ + ـكَ (ton) ; nominatif ـُ"
+        },
+        {
+          "ar": "يَا",
+          "fr": "ô",
+          "role": "harf",
+          "racine": "",
+          "note": "particule d'appel"
+        },
+        {
+          "ar": "صَدِيقِي",
+          "fr": "mon ami",
+          "role": "mounada",
+          "racine": "صدق",
+          "note": "صَدِيقٌ + ـِي ; cas caché par ـِي"
+        }
+      ],
+      "remarque": "كَيْفَ حَالُكَ ? : « comment ton état ? ». يَا introduit celui à qui l'on s'adresse (le mounādā)."
+    },
+    {
+      "ar": "أَكْتُبُ إِلَيْكَ هَذِهِ الرِّسَالَةَ مِنْ مَدِينَتِي.",
+      "fr": "Je t'écris cette lettre depuis ma ville.",
+      "mots": [
+        {
+          "ar": "أَكْتُبُ",
+          "fr": "j'écris",
+          "role": "verbe",
+          "racine": "كتب",
+          "note": "présent : أَـ « je »"
+        },
+        {
+          "ar": "إِلَيْكَ",
+          "fr": "à toi",
+          "role": "majrour",
+          "racine": "",
+          "note": "إِلَى + ـكَ « toi »"
+        },
+        {
+          "ar": "هَذِهِ",
+          "fr": "cette",
+          "role": "ism-ishara",
+          "racine": "",
+          "note": "démonstratif féminin ; invariable"
+        },
+        {
+          "ar": "الرِّسَالَةَ",
+          "fr": "la lettre",
+          "role": "maf3oul",
+          "racine": "رسل",
+          "note": "objet de أَكْتُبُ, qui suit le démonstratif ; accusatif ـَ"
+        },
+        {
+          "ar": "مِنْ",
+          "fr": "de, depuis",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "مَدِينَتِي",
+          "fr": "ma ville",
+          "role": "majrour",
+          "racine": "مدن",
+          "note": "مَدِينَةٌ + ـِي ; génitif caché"
+        }
+      ],
+      "remarque": "إِلَيْكَ = إِلَى « à » + كَ « toi » ; devant un pronom, إِلَى devient إِلَيْ."
+    },
+    {
+      "ar": "أَنَا بِخَيْرٍ وَصِحَّتِي جَيِّدَةٌ.",
+      "fr": "Je vais bien et ma santé est bonne.",
+      "mots": [
+        {
+          "ar": "أَنَا",
+          "fr": "moi, je",
+          "role": "mubtada",
+          "racine": "",
+          "note": "pronom isolé de la 1re personne"
+        },
+        {
+          "ar": "بِخَيْرٍ",
+          "fr": "bien",
+          "role": "majrour",
+          "racine": "خير",
+          "note": "بِـ « avec » + خَيْرٌ ; génitif ـٍ, il sert de prédicat"
+        },
+        {
+          "ar": "وَصِحَّتِي",
+          "fr": "et ma santé",
+          "role": "mubtada",
+          "racine": "صحح",
+          "note": "وَ + صِحَّةٌ + ـِي ; cas caché"
+        },
+        {
+          "ar": "جَيِّدَةٌ",
+          "fr": "bonne",
+          "role": "khabar",
+          "racine": "جود",
+          "note": "féminin ; nominatif ـٌ"
+        }
+      ],
+      "remarque": "بِخَيْرٍ : « avec du bien » ; c'est la façon de dire « je vais bien ». Le prédicat est ici un groupe avec préposition."
+    },
+    {
+      "ar": "سَكَنْتُ فِي بَيْتٍ جَدِيدٍ قُرْبَ الْجَامِعَةِ.",
+      "fr": "Je me suis installé dans une nouvelle maison près de l'université.",
+      "mots": [
+        {
+          "ar": "سَكَنْتُ",
+          "fr": "je me suis installé",
+          "role": "verbe",
+          "racine": "سكن",
+          "note": "passé : ـتُ = « je »"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "بَيْتٍ",
+          "fr": "une maison",
+          "role": "majrour",
+          "racine": "بيت",
+          "note": "indéfini ; génitif ـٍ"
+        },
+        {
+          "ar": "جَدِيدٍ",
+          "fr": "nouvelle",
+          "role": "na3t",
+          "racine": "جدد",
+          "note": "même cas que بَيْتٍ (ـٍ)"
+        },
+        {
+          "ar": "قُرْبَ",
+          "fr": "près de",
+          "role": "zarf",
+          "racine": "قرب",
+          "note": "mot de lieu ; accusatif ـَ"
+        },
+        {
+          "ar": "الْجَامِعَةِ",
+          "fr": "l'université",
+          "role": "moudaf-ilayh",
+          "racine": "جمع",
+          "note": "nom d'agent féminin (ce qui rassemble) ; génitif ـِ"
+        }
+      ],
+      "remarque": "Le passé 1re personne du singulier se forme avec ـتُ : سَكَنْتُ = « j'ai habité, je me suis installé »."
+    },
+    {
+      "ar": "أَدْرُسُ كُلَّ يَوْمٍ ثُمَّ أَقْرَأُ كِتَابًا.",
+      "fr": "J'étudie chaque jour, puis je lis un livre.",
+      "mots": [
+        {
+          "ar": "أَدْرُسُ",
+          "fr": "j'étudie",
+          "role": "verbe",
+          "racine": "درس",
+          "note": "présent : أَـ « je »"
+        },
+        {
+          "ar": "كُلَّ",
+          "fr": "chaque",
+          "role": "zarf",
+          "racine": "كلل",
+          "note": "mot de temps ici ; accusatif ـَ"
+        },
+        {
+          "ar": "يَوْمٍ",
+          "fr": "jour",
+          "role": "moudaf-ilayh",
+          "racine": "يوم",
+          "note": "indéfini ; génitif ـٍ"
+        },
+        {
+          "ar": "ثُمَّ",
+          "fr": "puis",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction de succession"
+        },
+        {
+          "ar": "أَقْرَأُ",
+          "fr": "je lis",
+          "role": "verbe",
+          "racine": "قرأ",
+          "note": "présent : أَـ « je »"
+        },
+        {
+          "ar": "كِتَابًا",
+          "fr": "un livre",
+          "role": "maf3oul",
+          "racine": "كتب",
+          "note": "ـًا = accusatif"
+        }
+      ],
+      "remarque": "كُلَّ suivi d'un nom indéfini au singulier veut dire « chaque » : كُلَّ يَوْمٍ."
+    },
+    {
+      "ar": "لَمْ أَنْسَ أَيَّامَنَا الْجَمِيلَةَ فِي الْمَدْرَسَةِ.",
+      "fr": "Je n'ai pas oublié nos beaux jours à l'école.",
+      "mots": [
+        {
+          "ar": "لَمْ",
+          "fr": "ne… pas (passé)",
+          "role": "harf",
+          "racine": "",
+          "note": "négation du passé ; verbe à l'apocopé"
+        },
+        {
+          "ar": "أَنْسَ",
+          "fr": "j'ai oublié",
+          "role": "verbe",
+          "racine": "نسي",
+          "note": "apocopé de أَنْسَى : la voyelle longue tombe"
+        },
+        {
+          "ar": "أَيَّامَنَا",
+          "fr": "nos jours",
+          "role": "maf3oul",
+          "racine": "يوم",
+          "note": "pluriel brisé de يَوْمٌ + ـنَا ; accusatif ـَ"
+        },
+        {
+          "ar": "الْجَمِيلَةَ",
+          "fr": "beaux",
+          "role": "na3t",
+          "racine": "جمل",
+          "note": "féminin singulier (pluriel de choses) ; accusatif ـَ"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "الْمَدْرَسَةِ",
+          "fr": "l'école",
+          "role": "majrour",
+          "racine": "درس",
+          "note": "génitif ـِ"
+        }
+      ],
+      "remarque": "لَمْ met le verbe à l'apocopé : أَنْسَى perd son alif maqṣūra et devient أَنْسَ. Le sens est un passé négatif."
+    },
+    {
+      "ar": "هَلْ سَتَزُورُنِي فِي الصَّيْفِ؟",
+      "fr": "Viendras-tu me rendre visite en été ?",
+      "mots": [
+        {
+          "ar": "هَلْ",
+          "fr": "est-ce que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule de question"
+        },
+        {
+          "ar": "سَتَزُورُنِي",
+          "fr": "tu me rendras visite",
+          "role": "verbe",
+          "racine": "زور",
+          "note": "سَـ (futur) + تَزُورُ (tu) + نِي (moi) ; le ن protège la voyelle du verbe"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans, en",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de temps"
+        },
+        {
+          "ar": "الصَّيْفِ",
+          "fr": "l'été",
+          "role": "majrour",
+          "racine": "صيف",
+          "note": "الْ devant ص (solaire : chadda) ; génitif ـِ"
+        }
+      ],
+      "remarque": "هَلْ ouvre une question qui attend « oui » ou « non ». سَـ devant le présent annonce le futur."
+    },
+    {
+      "ar": "سَأَنْتَظِرُكَ فِي الْمَحَطَّةِ بِفَارِغِ الصَّبْرِ.",
+      "fr": "Je t'attendrai à la gare avec impatience.",
+      "mots": [
+        {
+          "ar": "سَأَنْتَظِرُكَ",
+          "fr": "je t'attendrai",
+          "role": "verbe",
+          "racine": "نظر",
+          "note": "سَـ (futur) + أَنْتَظِرُ (forme VIII) + كَ (toi)"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition de lieu"
+        },
+        {
+          "ar": "الْمَحَطَّةِ",
+          "fr": "la gare",
+          "role": "majrour",
+          "racine": "حطط",
+          "note": "génitif ـِ"
+        },
+        {
+          "ar": "بِفَارِغِ",
+          "fr": "avec le vide de",
+          "role": "majrour",
+          "racine": "فرغ",
+          "note": "بِـ + nom d'agent ; génitif ـِ, premier terme d'annexion"
+        },
+        {
+          "ar": "الصَّبْرِ",
+          "fr": "la patience",
+          "role": "moudaf-ilayh",
+          "racine": "صبر",
+          "note": "second terme ; génitif ـِ"
+        }
+      ],
+      "remarque": "بِفَارِغِ الصَّبْرِ : littéralement « avec la patience vide » ; c'est l'expression courante pour « avec impatience »."
+    },
+    {
+      "ar": "أَرْجُو أَنْ تَكْتُبَ لِي قَرِيبًا.",
+      "fr": "J'espère que tu m'écriras bientôt.",
+      "mots": [
+        {
+          "ar": "أَرْجُو",
+          "fr": "j'espère",
+          "role": "verbe",
+          "racine": "رجو",
+          "note": "présent : أَـ « je »"
+        },
+        {
+          "ar": "أَنْ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "particule qui met le verbe au subjonctif"
+        },
+        {
+          "ar": "تَكْتُبَ",
+          "fr": "tu écrives",
+          "role": "verbe",
+          "racine": "كتب",
+          "note": "subjonctif ـَ après أَنْ"
+        },
+        {
+          "ar": "لِي",
+          "fr": "à moi",
+          "role": "majrour",
+          "racine": "",
+          "note": "لِ « à » + ـي « moi »"
+        },
+        {
+          "ar": "قَرِيبًا",
+          "fr": "bientôt",
+          "role": "zarf",
+          "racine": "قرب",
+          "note": "adverbe de temps ; accusatif ـًا"
+        }
+      ],
+      "remarque": "أَنْ met le verbe au subjonctif : تَكْتُبُ devient تَكْتُبَ (fatha à la place de la damma)."
+    },
+    {
+      "ar": "مَعَ السَّلَامَةِ يَا صَدِيقِي.",
+      "fr": "Au revoir, mon ami.",
+      "mots": [
+        {
+          "ar": "مَعَ",
+          "fr": "avec",
+          "role": "zarf",
+          "racine": "معع",
+          "note": "« avec » + génitif"
+        },
+        {
+          "ar": "السَّلَامَةِ",
+          "fr": "la sécurité",
+          "role": "moudaf-ilayh",
+          "racine": "سلم",
+          "note": "génitif ـِ"
+        },
+        {
+          "ar": "يَا",
+          "fr": "ô",
+          "role": "harf",
+          "racine": "",
+          "note": "particule d'appel"
+        },
+        {
+          "ar": "صَدِيقِي",
+          "fr": "mon ami",
+          "role": "mounada",
+          "racine": "صدق",
+          "note": "cas caché par ـِي"
+        }
+      ],
+      "remarque": "مَعَ السَّلَامَةِ : « avec la sécurité », formule d'adieu. Elle se termine par le même appel que la première phrase."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Que fait l'auteur ?",
+      "o": [
+        "Il écrit une lettre à un ami",
+        "Il lit un livre",
+        "Il visite un ami"
+      ],
+      "i": "Relis la deuxième phrase.",
+      "e": "أَكْتُبُ إِلَيْكَ هَذِهِ الرِّسَالَةَ : je t'écris cette lettre."
+    },
+    {
+      "q": "Comment va l'auteur ?",
+      "o": [
+        "Il va bien",
+        "Il est malade",
+        "Il est fatigué"
+      ],
+      "i": "Relis la troisième phrase.",
+      "e": "أَنَا بِخَيْرٍ : je vais bien."
+    },
+    {
+      "q": "Où habite-t-il maintenant ?",
+      "o": [
+        "Près de l'université",
+        "Près de l'école",
+        "À la campagne"
+      ],
+      "i": "Relis la quatrième phrase.",
+      "e": "قُرْبَ الْجَامِعَةِ : près de l'université."
+    },
+    {
+      "q": "Qu'est-ce qu'il n'a pas oublié ?",
+      "o": [
+        "Les beaux jours à l'école",
+        "Le nom de la ville",
+        "Le prix du livre"
+      ],
+      "i": "Relis la sixième phrase.",
+      "e": "لَمْ أَنْسَ أَيَّامَنَا الْجَمِيلَةَ : je n'ai pas oublié nos beaux jours."
+    },
+    {
+      "q": "Quand invite-t-il son ami ?",
+      "o": [
+        "En été",
+        "En hiver",
+        "Au printemps"
+      ],
+      "i": "Relis la septième phrase.",
+      "e": "فِي الصَّيْفِ : en été."
+    },
+    {
+      "q": "Que demande-t-il à la fin ?",
+      "o": [
+        "D'écrire bientôt",
+        "De venir demain",
+        "D'envoyer un cadeau"
+      ],
+      "i": "Relis l'avant-dernière phrase.",
+      "e": "أَرْجُو أَنْ تَكْتُبَ لِي قَرِيبًا : j'espère que tu m'écriras bientôt."
+    }
+  ]
+}

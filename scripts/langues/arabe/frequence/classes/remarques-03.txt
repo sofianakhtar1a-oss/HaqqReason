@@ -1,0 +1,19 @@
+3846 | haraka : sukûn fautif sur le sîn de رَأْسْمَالِيَّةٌ | رَأْسَمَالِيَّةٌ
+3257 | doublon avec le rang 1673 (مَنَاخٌ, même sens « climat ») ; la forme correcte est مُنَاخٌ | supprimer le rang 1673 (ou le remplacer par un autre mot) et garder 3257
+3156 | doublon avec le rang 2095 (خِزَانَةٌ, « armoire ») ; خِزَانَةٌ est la forme usuelle | supprimer 3156 ou remplacer par un autre mot
+3945 | doublon avec le rang 3045 (مَرْكَبٌ, « navire, véhicule ») ; même mot, vocalisation incertaine | supprimer 3945 (garder مَرْكَبٌ au rang 3045)
+3210 | quasi-doublon avec le rang 1211 (جَذْرٌ, « racine ») | garder un seul des deux, en distinguant les sens (racine d'un mot / racine mathématique)
+3110 | nature : مَا négatif classée « det », et même mot qu'au rang 8 (مَا pronom) | nature « part » (particule) ou fusionner avec le rang 8
+3373 | sens : حَصَّلَ (forme II) double حَصَلَ du rang 482 (« obtenir ») ; l'emploi courant est حَصَلَ عَلَى | retirer ou garder seulement le sens « acquérir, recueillir (des fonds, des connaissances) »
+3280 | forme : l'article est collé au mot-vedette (الْإِنْتَرْنِتُ) | إِنْتَرْنِتُ (sans article) ou « الْإِنْتَرْنِت » en expression
+3853 | doublon de sens avec 3854 (اِعْتِدَاءٌ et عُدْوَانٌ, tous deux « agression ») | 3853 : « attaque, agression (acte) » ; 3854 : « hostilité, agressivité »
+3857 | doublon de sens avec 3858 (تَرْهِيبٌ / تَخْوِيفٌ, « intimidation ») | 3857 : « terrorisation, terreur exercée » ; 3858 : « fait d'effrayer »
+3881 | doublon de sens avec 3882 (لِصٌّ / سَارِقٌ, « voleur ») | 3881 : « brigand, larron » ; 3882 : « voleur (celui qui vole) »
+3703 | doublon de sens avec 3797 (أَعْمَى / ضَرِيرٌ, « aveugle ») | 3797 : « non-voyant (registre soutenu) »
+3801 | doublon de sens avec 3835 (طَرِيٌّ / غَضٌّ, « frais, tendre ») | 3835 : « tendre, frais (jeune pousse), vert »
+3313 | doublon de sens avec 3331 (تَسَلَّمَ / تَلَقَّى, « recevoir ») | 3313 : « prendre en charge, réceptionner » ; 3331 : « recevoir, accueillir (un enseignement)»
+4402 | doublon de sens avec 4574 (جُهْدٌ / مَجْهُودٌ, « effort ») | garder les deux en distinguant, ou supprimer 4574
+4514 | doublon de sens avec 4515 (عَطَاءٌ / عَطِيَّةٌ, « don ») | 4514 : « don, générosité » ; 4515 : « cadeau, présent »
+4493 | doublon de sens avec 4494 (ضَجَّةٌ / ضَجِيجٌ, « tapage / bruit ») | 4493 : « tapage, esclandre » ; 4494 : « vacarme, bruit continu »
+4120 | doublon de sens avec 4148 (بُشْرَى / بَشَارَةٌ, « bonne nouvelle ») | 4148 : « annonce de bonne nouvelle (action) »
+3580 | doublon de sens avec 4411 (حَمَاسَةٌ / حَمَاسٌ, « enthousiasme ») | garder un seul des deux

@@ -1,0 +1,500 @@
+1 | فِي | dans, en | prep | ar:essentiels:fi
+2 | مِنْ | de, depuis, parmi | prep | ar:essentiels:min
+3 | عَلَى | sur, à | prep | ar:essentiels:ala
+4 | أَنَّ | que | conj | 
+5 | إِلَى | vers, à, jusqu'à | prep | ar:essentiels:ila
+6 | أَنْ | que, de (devant un verbe au subjonctif) | conj | 
+7 | لَا | non, ne... pas | det | ar:essentiels:la
+8 | مَا | ce que, ce qui, quoi | pron | ar:essentiels:ma
+9 | عَنْ | de, au sujet de, loin de | prep | ar:liaison:an
+10 | هٰذَا | ce, ceci (masculin) | pron | ar:essentiels:hadha
+11 | كَانَ | être, exister | v | ar:verbes:kana
+12 | قَالَ | dire | v | ar:verbes:qala
+13 | الَّذِي | qui, que (relatif masculin) | pron | 
+14 | هُوَ | il, lui | pron | ar:presentation:huwa
+15 | هِيَ | elle | pron | ar:presentation:hiya
+16 | كُلٌّ | chaque, tout | det | ar:essentiels:kull
+17 | بَعْدَ | après | prep | ar:liaison:bada
+18 | لَمْ | ne... pas (passé) | det | ar:liaison:lam
+19 | مَعَ | avec | prep | ar:essentiels:maa
+20 | بَيْنَ | entre, parmi | prep | ar:liaison:bayna
+21 | أَوْ | ou | conj | ar:essentiels:aw
+22 | ثُمَّ | puis, ensuite | conj | ar:liaison:thumma
+23 | إِذَا | si, quand | conj | ar:liaison:idha
+24 | قَدْ | déjà, peut-être | det | 
+25 | لَيْسَ | n'être pas | v | ar:essentiels:laysa
+26 | هٰذِهِ | cette, ceci (féminin) | pron | ar:essentiels:hadhihi
+27 | ذٰلِكَ | cela, ce (éloigné) | pron | ar:essentiels:dhalika
+28 | عِنْدَ | chez, auprès de, au moment de | prep | ar:liaison:inda
+29 | حَتَّى | jusqu'à, même, afin que | prep | ar:liaison:hatta
+30 | أَيْضًا | aussi, également | adv | ar:essentiels:aydan
+31 | لٰكِنْ | mais | conj | ar:essentiels:lakin
+32 | قَبْلَ | avant | prep | ar:liaison:qabla
+33 | كَمَا | comme, de même que | conj | 
+34 | مَنْ | qui | pron | ar:essentiels:man
+35 | هُمْ | ils, eux | pron | ar:presentation:hum
+36 | نَحْنُ | nous | pron | ar:presentation:nahnu
+37 | أَنَا | je, moi | pron | ar:presentation:ana
+38 | أَنْتَ | tu (masculin) | pron | ar:presentation:anta
+39 | هُنَاكَ | là-bas, il y a | adv | ar:essentiels:hunaka
+40 | اللّٰهُ | Dieu, Allah | n | ar:religion:allah
+41 | يَوْمٌ | jour | n | ar:temps:yawm
+42 | سَنَةٌ | année | n | ar:temps:sana
+43 | النَّاسُ | les gens, les hommes | n | 
+44 | كَبِيرٌ | grand, âgé | adj | ar:couleurs:kabir
+45 | جَدِيدٌ | nouveau | adj | ar:adjectifs:jadid
+46 | آخَرُ | autre | adj | 
+47 | بِ | avec, par, à, au moyen de | prep | ar:liaison:bi
+48 | لِ | pour, à (appartenance) | prep | ar:liaison:li
+49 | وَ | et | conj | ar:essentiels:wa
+50 | فَ | alors, et (conséquence) | conj | ar:liaison:fa
+51 | كَ | comme | prep | 
+52 | لَنْ | ne... pas (futur) | det | ar:liaison:lan
+53 | إِنَّ | certes, en vérité | det | 
+54 | إِنْ | si (condition) | conj | 
+55 | غَيْرٌ | autre que, non-, sans | n | 
+56 | بَعْضٌ | quelques-uns, une partie de | n | 
+57 | أَكْثَرُ | plus, la plupart | adj | 
+58 | بَلْ | mais plutôt, au contraire | conj | ar:liaison:bal
+59 | لَقَدْ | certes, déjà | det | 
+60 | إِلَّا | sauf, excepté | conj | ar:liaison:illa
+61 | حَيْثُ | où, là où | adv | 
+62 | عِنْدَمَا | quand, lorsque | conj | ar:liaison:indama
+63 | حِينَ | lorsque, quand | conj | ar:liaison:hina
+64 | بَيْنَمَا | tandis que, pendant que | conj | 
+65 | مُنْذُ | depuis | prep | ar:liaison:mundhu
+66 | خِلَالَ | pendant, au cours de | prep | 
+67 | دُونَ | sans, en dessous de | prep | ar:liaison:duna
+68 | نَفْسٌ | âme, soi-même, personne | n | ar:coran:nafs
+69 | هُنَا | ici | adv | ar:essentiels:huna
+70 | الْآنَ | maintenant | adv | ar:temps:al-an
+71 | جِدًّا | très | adv | ar:essentiels:jiddan
+72 | فَقَطْ | seulement | adv | ar:liaison:faqat
+73 | تِلْكَ | cela, cette (féminin, éloigné) | pron | ar:essentiels:tilka
+74 | هٰؤُلَاءِ | ces, ceux-ci | pron | 
+75 | أُولٰئِكَ | ceux-là | pron | 
+76 | الَّتِي | qui, que (relatif féminin) | pron | 
+77 | الَّذِينَ | qui, ceux qui (pluriel masculin) | pron | 
+78 | مَاذَا | que, qu'est-ce que | pron | ar:essentiels:madha
+79 | لِمَاذَا | pourquoi | adv | ar:essentiels:limadha
+80 | كَيْفَ | comment | adv | ar:essentiels:kayfa
+81 | أَيْنَ | où | adv | ar:essentiels:ayna
+82 | مَتَى | quand | adv | ar:essentiels:mata
+83 | كَمْ | combien | det | ar:essentiels:kam
+84 | هَلْ | est-ce que | det | ar:essentiels:hal
+85 | أَيُّ | quel, lequel | pron | 
+86 | لِأَنَّ | parce que | conj | ar:essentiels:lianna
+87 | لِذٰلِكَ | c'est pourquoi, donc | conj | 
+88 | أَنْتِ | tu (féminin) | pron | ar:presentation:anti
+89 | أَنْتُمْ | vous (pluriel masculin) | pron | ar:presentation:antum
+90 | هُنَّ | elles | pron | 
+91 | نَعَمْ | oui | det | ar:essentiels:naam
+92 | أَمَامَ | devant | prep | ar:ville:amama
+93 | خَلْفَ | derrière | prep | ar:ville:khalfa
+94 | تَحْتَ | sous | prep | ar:liaison:tahta
+95 | فَوْقَ | au-dessus de, sur | prep | ar:liaison:fawqa
+96 | دَاخِلَ | à l'intérieur de | prep | 
+97 | خَارِجَ | à l'extérieur de | prep | 
+98 | حَوْلَ | autour de, au sujet de | prep | 
+99 | ضِدَّ | contre | prep | 
+100 | نَحْوَ | vers, environ | prep | 
+101 | لَدَى | auprès de, chez | prep | 
+102 | سِوَى | sauf, hormis, autre que | prep | 
+103 | عَبْرَ | à travers, par | prep | 
+104 | مِثْلٌ | semblable, pareil, comme | n | 
+105 | أَحَدٌ | quelqu'un, un, aucun | n | 
+106 | شَيْءٌ | chose, quelque chose | n | 
+107 | أَمْرٌ | affaire, ordre, chose | n | ≠
+108 | ذَهَبَ | aller, partir | v | ar:verbes:dhahaba
+109 | جَاءَ | venir | v | ar:verbes:jaa
+110 | أَرَادَ | vouloir | v | ar:verbes-plus:arada
+111 | عَمِلَ | travailler, faire | v | ar:presentation:amila
+112 | رَأَى | voir | v | ar:corps:raa
+113 | أَخَذَ | prendre | v | ar:verbes:akhadha
+114 | أَعْطَى | donner | v | ar:verbes-plus:ata
+115 | وَجَدَ | trouver | v | ar:verbes:wajada
+116 | عَرَفَ | connaître | v | ar:verbes:arafa
+117 | عَلِمَ | savoir | v | ar:coran:alima
+118 | كَتَبَ | écrire | v | ar:ecole:kataba
+119 | قَرَأَ | lire | v | ar:ecole:qaraa
+120 | فَعَلَ | faire | v | ar:verbes:faala
+121 | أَصْبَحَ | devenir, se retrouver au matin | v | 
+122 | صَارَ | devenir | v | 
+123 | ظَلَّ | rester, continuer à être | v | 
+124 | بَقِيَ | rester, demeurer | v | ar:verbes:baqiya
+125 | دَخَلَ | entrer | v | ar:ecole:dakhala
+126 | خَرَجَ | sortir | v | ar:verbes:kharaja
+127 | رَجَعَ | revenir, retourner | v | ar:verbes:rajaa
+128 | وَصَلَ | arriver, atteindre | v | ar:ville:wasala
+129 | بَدَأَ | commencer | v | ar:verbes:badaa
+130 | قَامَ | se lever, accomplir | v | ar:verbes:qama
+131 | جَعَلَ | faire, rendre, mettre | v | 
+132 | سَمِعَ | entendre | v | ar:corps:samia
+133 | طَلَبَ | demander, chercher | v | ar:travail:talaba
+134 | تَكَلَّمَ | parler | v | ar:presentation:takallama
+135 | أَحَبَّ | aimer | v | ar:famille:ahabba
+136 | ظَنَّ | penser, supposer | v | ar:verbes:zanna
+137 | حَدَثَ | se produire, arriver | v | 
+138 | مَاتَ | mourir | v | 
+139 | عَاشَ | vivre | v | ar:presentation:asha
+140 | قَدَّمَ | présenter, offrir | v | ar:verbes-plus:qaddama
+141 | أَرْسَلَ | envoyer | v | ar:verbes-plus:arsala
+142 | اِسْتَطَاعَ | pouvoir, être capable de | v | ar:verbes-plus:istataa
+143 | وَقْتٌ | temps, moment | n | ar:temps:waqt
+144 | مَرَّةٌ | fois | n | ar:nombres:marra
+145 | بَلَدٌ | pays | n | ar:presentation:balad
+146 | دَوْلَةٌ | État, pays | n | ar:histoire:dawla
+147 | حَيَاةٌ | vie | n | ar:coran:hayah
+148 | عَمَلٌ | travail, action | n | ar:travail:amal
+149 | رَجُلٌ | homme | n | 
+150 | اِمْرَأَةٌ | femme | n | 
+151 | وَلَدٌ | garçon, enfant | n | ar:famille:walad
+152 | بَيْتٌ | maison | n | ar:maison:bayt
+153 | مَدِينَةٌ | ville | n | ar:presentation:madina
+154 | مَاءٌ | eau | n | ar:manger-boire:ma
+155 | يَدٌ | main | n | ar:corps:yad
+156 | عَيْنٌ | œil, source | n | ar:corps:ayn
+157 | رَأْسٌ | tête | n | ar:corps:ras
+158 | قَلْبٌ | cœur | n | ar:corps:qalb
+159 | وَجْهٌ | visage, face | n | ar:corps:wajh
+160 | كَلِمَةٌ | mot, parole | n | ar:langue:kalima
+161 | كِتَابٌ | livre | n | ar:ecole:kitab
+162 | عِلْمٌ | science, savoir | n | ar:ecole:ilm
+163 | مَالٌ | argent, richesse | n | ar:achats:mal
+164 | اِسْمٌ | nom | n | ar:presentation:ism
+165 | جَانِبٌ | côté | n | 
+166 | مَكَانٌ | lieu, endroit | n | ar:voyage:makan
+167 | طَرِيقٌ | chemin, route | n | ar:ville:tariq
+168 | نَوْعٌ | sorte, genre | n | 
+169 | حَالٌ | état, situation | n | 
+170 | سَبَبٌ | cause, raison | n | 
+171 | أَهْلٌ | famille, gens | n | ar:famille:ahl
+172 | عَالَمٌ | monde | n | 
+173 | دِينٌ | religion | n | 
+174 | قُرْآنٌ | Coran | n | 
+175 | صَغِيرٌ | petit | adj | ar:couleurs:saghir
+176 | كَثِيرٌ | nombreux, beaucoup | adj | ar:essentiels:kathir
+177 | قَلِيلٌ | peu nombreux, peu | adj | ar:achats:qalil
+178 | طَوِيلٌ | long, grand | adj | ar:couleurs:tawil
+179 | قَصِيرٌ | court, petit | adj | ar:couleurs:qasir
+180 | جَمِيلٌ | beau | adj | ar:adjectifs:jamil
+181 | قَدِيمٌ | ancien, vieux | adj | ar:adjectifs:qadim
+182 | جَيِّدٌ | bon | adj | ar:adjectifs:jayyid
+183 | صَحِيحٌ | juste, correct, sain | adj | ar:adjectifs:sahih
+184 | أَوَّلُ | premier | adj | ar:nombres:awwal
+185 | ثَانٍ | deuxième, second | adj | ar:nombres:thanin
+186 | ثَالِثٌ | troisième | adj | ar:nombres:thalith
+187 | آخِرٌ | dernier | adj | 
+188 | كَامِلٌ | complet, entier | adj | 
+189 | عَامٌّ | général, public | adj | 
+190 | خَاصٌّ | particulier, privé | adj | 
+191 | مُهِمٌّ | important | adj | ar:travail:muhimm
+192 | سَهْلٌ | facile | adj | ar:ecole:sahl
+193 | صَعْبٌ | difficile | adj | ar:ecole:sab
+194 | قَرِيبٌ | proche | adj | ar:ville:qarib
+195 | بَعِيدٌ | loin, lointain | adj | ar:ville:baid
+196 | وَاسِعٌ | vaste, large | adj | ar:couleurs:wasi
+197 | حَقٌّ | vérité, droit | n | ar:coran:haqq
+198 | رَبٌّ | seigneur, maître | n | ar:coran:rabb
+199 | نَبِيٌّ | prophète | n | ar:religion:nabi
+200 | رَسُولٌ | messager | n | ar:religion:rasul
+201 | إِنْسَانٌ | être humain, homme | n | 
+202 | أَرْضٌ | terre, sol | n | ar:coran:ard
+203 | سَمَاءٌ | ciel | n | ar:nature:sama
+204 | لَيْلٌ | nuit | n | ar:temps:layl
+205 | نَهَارٌ | jour (journée) | n | ar:temps:nahar
+206 | صَبَاحٌ | matin | n | ar:temps:sabah
+207 | شَهْرٌ | mois | n | ar:temps:shahr
+208 | أُسْبُوعٌ | semaine | n | ar:temps:usbu
+209 | سَاعَةٌ | heure, montre | n | ar:temps:saa
+210 | جَلَسَ | s'asseoir | v | ar:verbes:jalasa
+211 | نَامَ | dormir | v | ar:verbes:nama
+212 | أَكَلَ | manger | v | ar:manger-boire:akala
+213 | شَرِبَ | boire | v | ar:manger-boire:shariba
+214 | فَتَحَ | ouvrir | v | ar:maison:fataha
+215 | أَغْلَقَ | fermer | v | ar:maison:aghlaqa
+216 | سَأَلَ | demander, interroger | v | ar:verbes:saala
+217 | أَجَابَ | répondre | v | ar:verbes-plus:ajaba
+218 | فَهِمَ | comprendre | v | ar:ecole:fahima
+219 | تَعَلَّمَ | apprendre | v | ar:ecole:taallama
+220 | عَلَّمَ | enseigner | v | ar:ecole:allama
+221 | دَرَسَ | étudier | v | ar:presentation:darasa
+222 | لَعِبَ | jouer | v | ar:loisirs:laiba
+223 | مَشَى | marcher | v | ar:corps:masha
+224 | رَكِبَ | monter (sur), prendre (un véhicule) | v | ar:ville:rakiba
+225 | سَافَرَ | voyager | v | ar:voyage:safara
+226 | اِشْتَرَى | acheter | v | ar:achats:ishtara
+227 | بَاعَ | vendre | v | ar:achats:baa
+228 | دَفَعَ | payer, pousser | v | ar:achats:dafaa
+229 | سَكَنَ | habiter, demeurer | v | ar:presentation:sakana
+230 | وَضَعَ | poser, mettre | v | 
+231 | تَرَكَ | laisser, quitter | v | 
+232 | نَظَرَ | regarder | v | ar:verbes:nazara
+233 | شَاهَدَ | voir, regarder, observer | v | ar:verbes-plus:shahada
+234 | ذَكَرَ | mentionner, citer, se souvenir | v | ar:coran:dhakara
+235 | نَسِيَ | oublier | v | ar:ecole:nasiya
+236 | فَكَّرَ | penser, réfléchir | v | ar:verbes-plus:fakkara
+237 | حَاوَلَ | essayer, tenter | v | ar:verbes-plus:hawala
+238 | اِحْتَاجَ | avoir besoin | v | ar:verbes-plus:ihtaja
+239 | سَاعَدَ | aider | v | ar:famille:saada
+240 | اِسْتَعْمَلَ | utiliser | v | ar:verbes-plus:istamala
+241 | اِسْتَخْدَمَ | utiliser, employer | v | ar:verbes-plus:istakhdama
+242 | وَقَفَ | se tenir debout, s'arrêter | v | ar:ville:waqafa
+243 | سَقَطَ | tomber | v | 
+244 | عَادَ | revenir, retourner | v | ar:voyage:ada
+245 | مَرَّ | passer | v | 
+246 | نَزَلَ | descendre | v | ar:ville:nazala
+247 | صَعِدَ | monter | v | ar:verbes:saida
+248 | حَمَلَ | porter | v | ar:verbes:hamala
+249 | قَتَلَ | tuer | v | 
+250 | ضَرَبَ | frapper | v | 
+251 | خَافَ | avoir peur, craindre | v | 
+252 | فَرِحَ | se réjouir | v | ar:loisirs:fariha
+253 | بَكَى | pleurer | v | ar:corps:baka
+254 | ضَحِكَ | rire | v | ar:corps:dahika
+255 | اِنْتَظَرَ | attendre | v | ar:verbes-plus:intazara
+256 | زَارَ | rendre visite, visiter | v | ar:famille:zara
+257 | سَمَّى | nommer, appeler | v | 
+258 | قَابَلَ | rencontrer, affronter | v | ar:verbes-plus:qabala
+259 | اِلْتَقَى | rencontrer, se rencontrer | v | ar:verbes-plus:iltaqa
+260 | شَعَرَ | sentir, ressentir | v | ar:emotions:shaara
+261 | حَضَرَ | assister, venir, être présent | v | ar:ecole:hadara
+262 | غَابَ | être absent, disparaître | v | ar:ecole:ghaba
+263 | بَحَثَ | chercher, examiner | v | ar:sciences:bahatha
+264 | وَجَبَ | être obligatoire, devoir | v | 
+265 | أَبٌ | père | n | ar:famille:ab
+266 | أُمٌّ | mère | n | ar:famille:umm
+267 | اِبْنٌ | fils | n | ar:famille:ibn
+268 | بِنْتٌ | fille | n | ar:famille:bint
+269 | أَخٌ | frère | n | ar:famille:akh
+270 | أُخْتٌ | sœur | n | ar:famille:ukht
+271 | زَوْجٌ | époux, mari, paire | n | ar:famille:zawj
+272 | زَوْجَةٌ | épouse | n | ar:famille:zawja
+273 | صَدِيقٌ | ami | n | 
+274 | طِفْلٌ | enfant | n | ar:famille:tifl
+275 | شَابٌّ | jeune homme | n | 
+276 | شَيْخٌ | cheikh, vieillard | n | 
+277 | مُعَلِّمٌ | enseignant | n | ar:presentation:muallim
+278 | طَالِبٌ | étudiant, élève | n | ar:presentation:talib
+279 | مَدْرَسَةٌ | école | n | ar:ecole:madrasa
+280 | جَامِعَةٌ | université | n | ar:ecole:jamia
+281 | مَسْجِدٌ | mosquée | n | ar:religion:masjid
+282 | سُوقٌ | marché | n | ar:achats:suq
+283 | شَارِعٌ | rue | n | ar:ville:shari
+284 | بَابٌ | porte | n | ar:maison:bab
+285 | غُرْفَةٌ | chambre, pièce | n | ar:maison:ghurfa
+286 | سَيَّارَةٌ | voiture | n | ar:ville:sayyara
+287 | طَعَامٌ | nourriture, repas | n | ar:manger-boire:taam
+288 | خُبْزٌ | pain | n | ar:manger-boire:khubz
+289 | لَحْمٌ | viande | n | ar:manger-boire:lahm
+290 | حَلِيبٌ | lait | n | ar:manger-boire:halib
+291 | شَمْسٌ | soleil | n | ar:nature:shams
+292 | قَمَرٌ | lune | n | ar:nature:qamar
+293 | بَحْرٌ | mer | n | ar:nature:bahr
+294 | جَبَلٌ | montagne | n | ar:nature:jabal
+295 | نَهْرٌ | fleuve, rivière | n | ar:nature:nahr
+296 | شَجَرَةٌ | arbre | n | ar:nature:shajara
+297 | حَيَوَانٌ | animal | n | 
+298 | قَدَمٌ | pied | n | ar:corps:qadam
+299 | جِسْمٌ | corps | n | ar:corps:jism
+300 | صَوْتٌ | voix, son | n | 
+301 | فَمٌ | bouche | n | ar:corps:fam
+302 | أُذُنٌ | oreille | n | ar:corps:udhun
+303 | أَنْفٌ | nez | n | ar:corps:anf
+304 | شَعْرٌ | cheveux, poil | n | ar:corps:shar
+305 | لَوْنٌ | couleur | n | ar:couleurs:lawn
+306 | أَبْيَضُ | blanc | adj | ar:couleurs:abyad
+307 | أَسْوَدُ | noir | adj | ar:couleurs:aswad
+308 | أَحْمَرُ | rouge | adj | ar:couleurs:ahmar
+309 | أَخْضَرُ | vert | adj | ar:couleurs:akhdar
+310 | أَزْرَقُ | bleu | adj | ar:couleurs:azraq
+311 | أَصْفَرُ | jaune | adj | ar:couleurs:asfar
+312 | حَارٌّ | chaud | adj | ar:manger-boire:harr
+313 | بَارِدٌ | froid | adj | ar:nature:barid
+314 | سَرِيعٌ | rapide | adj | ar:loisirs:sari
+315 | بَطِيءٌ | lent | adj | ar:loisirs:bati
+316 | ثَقِيلٌ | lourd | adj | ar:couleurs:thaqil
+317 | خَفِيفٌ | léger | adj | ar:couleurs:khafif
+318 | غَنِيٌّ | riche | adj | ar:adjectifs:ghaniyy
+319 | فَقِيرٌ | pauvre | adj | ar:adjectifs:faqir
+320 | سَعِيدٌ | heureux | adj | ar:adjectifs:said
+321 | حَزِينٌ | triste | adj | ar:emotions:hazin
+322 | مَرِيضٌ | malade | adj | ar:sante:marid
+323 | قَوِيٌّ | fort, puissant | adj | ar:loisirs:qawi
+324 | ضَعِيفٌ | faible | adj | ar:adjectifs:daif
+325 | شَدِيدٌ | intense, violent, fort | adj | 
+326 | حُرٌّ | libre | adj | 
+327 | مَفْتُوحٌ | ouvert | adj | ar:adjectifs:maftuh
+328 | مُغْلَقٌ | fermé | adj | ar:adjectifs:mughlaq
+329 | مَوْجُودٌ | présent, existant | adj | 
+330 | مُمْكِنٌ | possible | adj | 
+331 | ضَرُورِيٌّ | nécessaire | adj | 
+332 | مُخْتَلِفٌ | différent | adj | 
+333 | وَاحِدٌ | un, seul | det | ar:nombres:wahid
+334 | اِثْنَانِ | deux | det | ar:nombres:ithnan
+335 | ثَلَاثَةٌ | trois | det | ar:nombres:thalatha
+336 | أَرْبَعَةٌ | quatre | det | ar:nombres:arbaa
+337 | خَمْسَةٌ | cinq | det | ar:nombres:khamsa
+338 | سِتَّةٌ | six | det | ar:nombres:sitta
+339 | سَبْعَةٌ | sept | det | ar:nombres:saba
+340 | ثَمَانِيَةٌ | huit | det | ar:nombres:thamaniya
+341 | تِسْعَةٌ | neuf | det | ar:nombres:tisa
+342 | عَشَرَةٌ | dix | det | ar:nombres:ashara
+343 | مِائَةٌ | cent | det | ar:nombres:mia
+344 | أَلْفٌ | mille | det | ar:nombres:alf
+345 | غَدًا | demain | adv | ar:temps:ghadan
+346 | أَمْسِ | hier | adv | ar:temps:ams
+347 | دَائِمًا | toujours | adv | ar:temps:daiman
+348 | أَبَدًا | jamais, à jamais | adv | ar:liaison:abadan
+349 | أَحْيَانًا | parfois | adv | ar:temps:ahyanan
+350 | مَعًا | ensemble | adv | ar:liaison:maan
+351 | كَثِيرًا | beaucoup, souvent | adv | 
+352 | قَلِيلًا | un peu, peu | adv | 
+353 | الْيَوْمَ | aujourd'hui | adv | ar:temps:al-yawm
+354 | بَعْدَ ذٰلِكَ | ensuite, après cela | adv | 
+355 | ثَمَّةَ | il y a, il existe | adv | 
+356 | تَقْرِيبًا | environ, presque | adv | 
+357 | رَئِيسٌ | président, chef | n | ar:societe:rais
+358 | حُكُومَةٌ | gouvernement | n | ar:societe:hukuma
+359 | شَعْبٌ | peuple | n | ar:histoire:shab
+360 | مُجْتَمَعٌ | société | n | ar:societe:mujtama
+361 | عَائِلَةٌ | famille | n | ar:famille:aila
+362 | شَرِكَةٌ | société, entreprise | n | ar:travail:sharika
+363 | مُدِيرٌ | directeur | n | ar:travail:mudir
+364 | مُشْكِلَةٌ | problème | n | 
+365 | سُؤَالٌ | question | n | ar:ecole:sual
+366 | جَوَابٌ | réponse | n | ar:ecole:jawab
+367 | فِكْرَةٌ | idée | n | 
+368 | مَوْضُوعٌ | sujet | n | 
+369 | مَعْنًى | sens, signification | n | ar:pensee:mana
+370 | لُغَةٌ | langue | n | ar:presentation:lugha
+371 | صُورَةٌ | image, photo | n | ar:voyage:sura
+372 | خَبَرٌ | nouvelle, information | n | ar:langue:khabar
+373 | رِسَالَةٌ | lettre, message, mission | n | ar:travail:risala
+374 | قِصَّةٌ | histoire, récit | n | ar:loisirs:qissa
+375 | دَرْسٌ | leçon, cours | n | ar:ecole:dars
+376 | صَفٌّ | classe, rang | n | ar:ecole:saff
+377 | اِمْتِحَانٌ | examen | n | ar:ecole:imtihan
+378 | مُسْتَقْبَلٌ | avenir | n | ar:histoire:mustaqbal
+379 | مَاضٍ | passé | n | ar:langue:madi
+380 | حَاضِرٌ | présent | n | 
+381 | بِدَايَةٌ | début | n | 
+382 | نِهَايَةٌ | fin | n | 
+383 | وَسَطٌ | milieu, centre | n | 
+384 | جُزْءٌ | partie | n | 
+385 | عَدَدٌ | nombre | n | ar:nombres:adad
+386 | نِصْفٌ | moitié | n | ar:nombres:nisf
+387 | سِعْرٌ | prix | n | ar:achats:sir
+388 | قِيمَةٌ | valeur | n | ar:economie:qima
+389 | نَتِيجَةٌ | résultat, conséquence | n | ar:sciences:natija
+390 | فَرْقٌ | différence | n | 
+391 | مِثَالٌ | exemple, modèle | n | 
+392 | طَرِيقَةٌ | méthode, manière | n | 
+393 | شَكْلٌ | forme, aspect | n | ar:couleurs:shakl
+394 | حَرَكَةٌ | mouvement | n | ≠
+395 | قُوَّةٌ | force, puissance | n | ar:sciences:quwwa
+396 | حَرْبٌ | guerre | n | ar:societe:harb
+397 | سَلَامٌ | paix, salut | n | ar:societe:salam
+398 | أَمْنٌ | sécurité | n | ar:societe:amn
+399 | جَيْشٌ | armée | n | ar:histoire:jaysh
+400 | شُرْطَةٌ | police | n | ar:societe:shurta
+401 | قَانُونٌ | loi | n | ar:societe:qanun
+402 | عَدْلٌ | justice, équité | n | ar:coran:adl
+403 | حُرِّيَّةٌ | liberté | n | ar:societe:hurriyya
+404 | حُقُوقٌ | droits | n | 
+405 | وَاجِبٌ | devoir | n | ar:ecole:wajib
+406 | اِقْتِصَادٌ | économie | n | ar:economie:iqtisad
+407 | سِيَاسَةٌ | politique | n | ar:societe:siyasa
+408 | ثَقَافَةٌ | culture | n | 
+409 | تَارِيخٌ | histoire, date | n | ar:ecole:tarikh
+410 | حَضَارَةٌ | civilisation | n | ar:histoire:hadara
+411 | فَنٌّ | art | n | 
+412 | مُوسِيقَى | musique | n | 
+413 | رِيَاضَةٌ | sport | n | ar:loisirs:riyada
+414 | صِحَّةٌ | santé | n | ar:sante:sihha
+415 | طَبِيبٌ | médecin | n | ar:presentation:tabib
+416 | مُسْتَشْفًى | hôpital | n | ar:sante:mustashfa
+417 | دَوَاءٌ | médicament | n | ar:sante:dawa
+418 | مَرَضٌ | maladie | n | ar:sante:marad
+419 | تَعَبٌ | fatigue | n | 
+420 | حُبٌّ | amour | n | 
+421 | خَوْفٌ | peur | n | ar:emotions:khawf
+422 | فَرَحٌ | joie | n | ar:fetes:farah
+423 | أَمَلٌ | espoir | n | ar:emotions:amal
+424 | حُلْمٌ | rêve | n | 
+425 | سِرٌّ | secret | n | 
+426 | خَيْرٌ | bien, bonheur, meilleur | n | ar:coran:khayr
+427 | شَرٌّ | mal | n | ar:coran:sharr
+428 | مَوْتٌ | mort | n | ar:coran:mawt
+429 | جَنَّةٌ | paradis, jardin | n | ar:religion:janna
+430 | نَارٌ | feu, enfer | n | ar:coran:nar
+431 | صَلَاةٌ | prière | n | ar:religion:salah
+432 | إِيمَانٌ | foi | n | ar:religion:iman
+433 | إِسْلَامٌ | islam | n | ar:religion:islam
+434 | مُسْلِمٌ | musulman | n | ar:religion:muslim
+435 | مُؤْمِنٌ | croyant | n | 
+436 | كَافِرٌ | mécréant, infidèle | n | 
+437 | عَبْدٌ | serviteur, esclave | n | ar:coran:abd
+438 | مَلَكٌ | ange | n | ar:religion:malak
+439 | شَيْطَانٌ | Satan, démon | n | 
+440 | ذَنْبٌ | péché, faute | n | 
+441 | رَحْمَةٌ | miséricorde | n | ar:emotions:rahma
+442 | عَذَابٌ | châtiment, tourment | n | ar:coran:adhab
+443 | آيَةٌ | verset, signe | n | ar:coran:aya
+444 | سُورَةٌ | sourate | n | 
+445 | حَدِيثٌ | hadith, discours, propos | n | 
+446 | دُعَاءٌ | invocation, supplication | n | ar:religion:dua
+447 | زَكَاةٌ | aumône légale, zakat | n | ar:religion:zakah
+448 | صِيَامٌ | jeûne | n | 
+449 | حَجٌّ | pèlerinage | n | ar:religion:hajj
+450 | قِبْلَةٌ | qibla | n | ar:religion:qibla
+451 | تَقْوَى | piété, crainte de Dieu | n | ar:coran:taqwa
+452 | هُدًى | guidance, direction | n | ar:coran:huda
+453 | ضَلَالٌ | égarement | n | 
+454 | عِبَادَةٌ | adoration, culte | n | ar:religion:ibada
+455 | شَرِيعَةٌ | loi religieuse, charia | n | 
+456 | وَحْيٌ | révélation | n | 
+457 | أُمَّةٌ | communauté, nation | n | ar:histoire:umma
+458 | لَوْ | si (irréel) | conj | ar:liaison:law
+459 | إِذْ | quand, alors que, puisque | conj | 
+460 | كَيْ | afin de, pour que | conj | 
+461 | لَعَلَّ | peut-être, il se peut que | det | 
+462 | رُبَّمَا | peut-être | adv | 
+463 | كَأَنَّ | comme si | conj | 
+464 | أَمَّا | quant à | conj | 
+465 | إِذًا | donc, alors | adv | 
+466 | كَذٰلِكَ | de même, ainsi | adv | 
+467 | هٰكَذَا | ainsi, de cette manière | adv | 
+468 | لَمَّا | quand, lorsque | conj | 
+469 | كُلَّمَا | chaque fois que, plus... plus | conj | 
+470 | بَعْدَمَا | après que | conj | 
+471 | مَهْمَا | quoi que, quel que soit | det | 
+472 | رَغْمَ | malgré | prep | 
+473 | وَرَاءَ | derrière, au-delà de | prep | 
+474 | أَثْنَاءَ | pendant, au cours de | prep | 
+475 | طِوَالَ | tout au long de, durant | prep | 
+476 | بِسَبَبِ | à cause de | prep | 
+477 | بِوَاسِطَةِ | au moyen de, par l'intermédiaire de | prep | 
+478 | عَلَى الرَّغْمِ مِنْ | malgré | expr | 
+479 | مِنْ أَجْلِ | pour, à cause de | expr | 
+480 | بِالنِّسْبَةِ إِلَى | par rapport à, quant à | expr | 
+481 | بِالْإِضَافَةِ إِلَى | en plus de, outre | expr | 
+482 | حَصَلَ | obtenir, se produire | v | 
+483 | تَمَّ | s'achever, être accompli | v | 
+484 | اِنْتَهَى | finir, se terminer | v | 
+485 | اِسْتَمَرَّ | continuer, durer | v | 
+486 | أَعْلَنَ | annoncer, déclarer | v | 
+487 | تَحَدَّثَ | parler, s'entretenir | v | 
+488 | شَارَكَ | participer | v | ar:verbes-plus:sharaka
+489 | قَرَّرَ | décider | v | 
+490 | أَكَّدَ | confirmer, affirmer | v | 
+491 | اِعْتَبَرَ | considérer | v | 
+492 | أَشَارَ | indiquer, faire signe | v | ar:corps:ashara
+493 | أَضَافَ | ajouter | v | 
+494 | بَيَّنَ | montrer, expliquer | v | 
+495 | شَرَحَ | expliquer | v | ar:ecole:sharaha
+496 | عَرَضَ | présenter, exposer | v | 
+497 | أَصَابَ | atteindre, frapper, avoir raison | v | 
+498 | تَغَيَّرَ | changer, se transformer | v | ar:verbes-plus:taghayyara
+499 | غَيَّرَ | changer, modifier | v | ar:vetements:ghayyara
+500 | نَجَحَ | réussir | v | ar:ecole:najaha

@@ -30,7 +30,7 @@ export const VILLE = themeAr(
 عُنْوَانٌ | adresse | n | A2 | ʿunwān | عَنَاوِينُ | مَا عُنْوَانُكَ؟ | Quelle est ton adresse ?
 خَرِيطَةٌ | carte, plan | n | A2 | kharīṭa | خَرَائِطُ | أَنْظُرُ إِلَى الْخَرِيطَةِ. | Je regarde la carte.
 تَذْكِرَةٌ | billet, ticket | n | A2 | tadhkira | تَذَاكِرُ | أُرِيدُ تَذْكِرَةً إِلَى الْمَدِينَةِ. | Je veux un billet pour la ville.
-بِنَايَةٌ | immeuble, bâtiment | n | A2 | bināya | بِنَايَاتٌ | نَسْكُنُ فِي بِنَايَةٍ عَالِيَةٍ. | Nous habitons dans un immeuble élevé.
+بِنَايَةٌ | immeuble, bâtiment | n | A2 | bināya | بِنَايَاتٌ | نَسْكُنُ فِي بِنَايَةٍ عَالِيَةٍ. | Nous habitons dans un immeuble haut.
 سَائِقٌ | chauffeur, conducteur | n | A2 | sāʾiq | سَائِقُونَ | السَّائِقُ رَجُلٌ لَطِيفٌ. | Le chauffeur est un homme aimable.
 مَصْرِفٌ | banque | n | B1 | maṣrif | مَصَارِفُ | الْمَصْرِفُ مُغْلَقٌ يَوْمَ الْأَحَدِ. | La banque est fermée le dimanche.
 مَيْدَانٌ | place (publique) | n | B1 | maydān | مَيَادِينُ | يَجْتَمِعُ النَّاسُ فِي الْمَيْدَانِ. | Les gens se rassemblent sur la place.

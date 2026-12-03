@@ -1,0 +1,500 @@
+{
+ "ar-temps-composes": [
+  {
+   "d": 1,
+   "q": "« Il avait écrit » (plus-que-parfait) se dit…",
+   "o": [
+    "كَانَ قَدْ كَتَبَ",
+    "سَيَكُونُ قَدْ كَتَبَ",
+    "كَانَ سَيَكْتُبُ"
+   ],
+   "i": "Le passé de كَانَ, puis قَدْ et l'accompli.",
+   "e": "كَانَ قَدْ كَتَبَ."
+  },
+  {
+   "d": 1,
+   "q": "« Il écrit toujours » se dit…",
+   "o": [
+    "مَا زَالَ يَكْتُبُ",
+    "كَانَ قَدْ كَتَبَ",
+    "سَيَكُونُ قَدْ كَتَبَ"
+   ],
+   "i": "Il faut un verbe qui nie l'arrêt.",
+   "e": "مَا زَالَ يَكْتُبُ."
+  },
+  {
+   "d": 1,
+   "q": "Dans كَانَ قَدْ كَتَبَ, le verbe qui suit قَدْ est à…",
+   "o": [
+    "l'accompli",
+    "l'inaccompli",
+    "l'impératif"
+   ],
+   "i": "L'action est finie avant un autre moment du passé.",
+   "e": "قَدْ + accompli : déjà fait."
+  },
+  {
+   "d": 1,
+   "q": "Complète : « Il aura écrit » : ___ قَدْ كَتَبَ.",
+   "r": [
+    "سَيَكُونُ",
+    "سيكون"
+   ],
+   "i": "Le futur de كَانَ.",
+   "e": "سَيَكُونُ قَدْ كَتَبَ."
+  },
+  {
+   "d": 1,
+   "q": "Touche l'auxiliaire qui annonce un futur antérieur.",
+   "p": "*سَيَكُونُ الطَّبِيبُ قَدْ وَصَلَ قَبْلَ الْمَرِيضِ.",
+   "i": "Cherche le mot en سَـ.",
+   "e": "سَيَكُونُ : l'auxiliaire au futur."
+  },
+  {
+   "d": 2,
+   "q": "« Il allait voyager (mais il n'a pas voyagé) » se dit…",
+   "o": [
+    "كَانَ سَيُسَافِرُ",
+    "كَانَ قَدْ سَافَرَ",
+    "مَا زَالَ يُسَافِرُ"
+   ],
+   "i": "Futur dans le passé : سَـ après كَانَ.",
+   "e": "كَانَ سَيُسَافِرُ."
+  },
+  {
+   "d": 2,
+   "q": "« J'étudie toujours » : ___ أَدْرُسُ.",
+   "o": [
+    "مَا زِلْتُ",
+    "مَا زَالَ",
+    "مَا زِلْنَا"
+   ],
+   "i": "La terminaison de « je ».",
+   "e": "مَا زِلْتُ أَدْرُسُ."
+  },
+  {
+   "d": 2,
+   "q": "Complète : لَمْ ___ الْأُسْتَاذُ قَدْ وَصَلَ (« Le professeur n'était pas encore arrivé »).",
+   "r": [
+    "يَكُنِ",
+    "يكن"
+   ],
+   "i": "L'apocopé de كَانَ.",
+   "e": "لَمْ يَكُنِ : le wāw de يَكُونُ tombe."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « Mon père sera rentré avant le dîner. »",
+   "m": [
+    "سَيَكُونُ",
+    "أَبِي",
+    "قَدْ",
+    "رَجَعَ",
+    "قَبْلَ",
+    "الْعَشَاءِ"
+   ],
+   "fin": ".",
+   "i": "L'auxiliaire, le sujet, قَدْ, l'accompli, puis le moment.",
+   "e": "سَيَكُونُ أَبِي قَدْ رَجَعَ قَبْلَ الْعَشَاءِ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "كَانَ الْوَلَدُ قَدْ يَكْتُبُ الدَّرْسَ قَبْلَ الْعَشَاءِ.",
+   "r": [
+    "كَانَ الْوَلَدُ قَدْ كَتَبَ الدَّرْسَ قَبْلَ الْعَشَاءِ",
+    "كان الولد قد كتب الدرس قبل العشاء"
+   ],
+   "i": "Pour « avait déjà écrit », le verbe qui suit قَدْ change de temps.",
+   "e": "قَدْ + accompli."
+  },
+  {
+   "d": 3,
+   "q": "Que veut dire كَانَ سَيَكْتُبُ لَكِنَّهُ مَرِضَ ?",
+   "o": [
+    "Il allait écrire, mais il est tombé malade.",
+    "Il avait déjà écrit, puis il est tombé malade.",
+    "Il écrira demain."
+   ],
+   "i": "Le futur dans le passé annonce une intention.",
+   "e": "كَانَ سَيَكْتُبُ : il allait écrire."
+  },
+  {
+   "d": 3,
+   "q": "Quelle phrase est correcte ?",
+   "o": [
+    "ظَلَّ الْأَطْفَالُ يَلْعَبُونَ",
+    "ظَلُّوا الْأَطْفَالُ يَلْعَبُونَ",
+    "ظَلَّ الْأَطْفَالُ لَعِبُوا"
+   ],
+   "i": "Le verbe placé devant son sujet reste au singulier.",
+   "e": "ظَلَّ الْأَطْفَالُ يَلْعَبُونَ."
+  },
+  {
+   "d": 3,
+   "q": "Complète avec l'inaccompli de زَالَ : لَا ___ الطُّلَّابُ يَدْرُسُونَ.",
+   "r": [
+    "يَزَالُ",
+    "يزال"
+   ],
+   "i": "Après لَا, l'inaccompli de زَالَ.",
+   "e": "لَا يَزَالُ الطُّلَّابُ يَدْرُسُونَ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « Je suis toujours en train de lire ce livre. »",
+   "m": [
+    "مَا زِلْتُ",
+    "أَقْرَأُ",
+    "هَذَا",
+    "الْكِتَابَ"
+   ],
+   "fin": ".",
+   "i": "L'auxiliaire, le verbe, puis l'objet.",
+   "e": "مَا زِلْتُ أَقْرَأُ هَذَا الْكِتَابَ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "سَكَانَ الْوَلَدُ قَدْ كَتَبَ الدَّرْسَ.",
+   "r": [
+    "سَيَكُونُ الْوَلَدُ قَدْ كَتَبَ الدَّرْسَ",
+    "سيكون الولد قد كتب الدرس"
+   ],
+   "i": "Le futur de كَانَ se fait avec l'inaccompli.",
+   "e": "سَيَكُونُ : سَـ + يَكُونُ."
+  }
+ ],
+ "ar-formes-rares": [
+  {
+   "d": 1,
+   "q": "Lequel de ces verbes est de forme IX ?",
+   "o": [
+    "اِصْفَرَّ",
+    "اِسْتَخْرَجَ",
+    "اِنْكَسَرَ"
+   ],
+   "i": "Cherche la chadda sur la dernière lettre.",
+   "e": "اِصْفَرَّ : اِفْعَلَّ."
+  },
+  {
+   "d": 1,
+   "q": "اِخْضَرَّ veut dire…",
+   "o": [
+    "devenir vert",
+    "peindre en vert",
+    "chercher le vert"
+   ],
+   "i": "La forme IX dit « devenir ».",
+   "e": "اِخْضَرَّ : reverdir."
+  },
+  {
+   "d": 1,
+   "q": "Le maṣdar de اِصْفَرَّ est…",
+   "o": [
+    "اِصْفِرَارٌ",
+    "تَصْفِيرٌ",
+    "إِصْفَارٌ"
+   ],
+   "i": "Forme IX : اِفْعِلَالٌ.",
+   "e": "اِصْفِرَارٌ."
+  },
+  {
+   "d": 1,
+   "q": "Écris « il est devenu noir » (forme IX de س و د).",
+   "r": [
+    "اِسْوَدَّ",
+    "اسود",
+    "اسودّ",
+    "إسود"
+   ],
+   "i": "اِ + racine, dernière lettre doublée.",
+   "e": "اِسْوَدَّ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le verbe de forme IX.",
+   "p": "*اِحْمَرَّ وَجْهُ الطِّفْلِ لَمَّا دَخَلَ الْمُعَلِّمُ.",
+   "i": "Cherche la chadda sur la dernière lettre.",
+   "e": "اِحْمَرَّ : l'enfant a rougi."
+  },
+  {
+   "d": 2,
+   "q": "Pourquoi dit-on اِحْمَرَرْتُ et non اِحْمَرَّتُ ?",
+   "o": [
+    "Devant ـتُ, les deux lettres identiques se séparent",
+    "Parce que c'est un passif",
+    "Parce que c'est un pluriel"
+   ],
+   "i": "Pense aux verbes sourds.",
+   "e": "Devant une terminaison qui commence par une consonne, les deux lettres identiques du sourd se séparent : اِحْمَرَرْتُ."
+  },
+  {
+   "d": 2,
+   "q": "Sur quel moule est اِحْلَوْلَى ?",
+   "o": [
+    "اِفْعَوْعَلَ (forme XII)",
+    "اِفْعَالَّ (forme XI)",
+    "اِفْعَنْلَى (forme XV)"
+   ],
+   "i": "Cherche un wāw au milieu.",
+   "e": "اِحْلَوْلَى : XII, sur une racine défectueuse."
+  },
+  {
+   "d": 2,
+   "q": "Écris l'inaccompli de اِخْضَرَّ : « il verdit ».",
+   "r": [
+    "يَخْضَرُّ",
+    "يخضر",
+    "يخضرّ"
+   ],
+   "i": "Préfixe يَ, fatha sur la deuxième consonne.",
+   "e": "يَخْضَرُّ : moule يَفْعَلُّ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « Les feuilles ont jauni en automne. »",
+   "m": [
+    "اِصْفَرَّتِ",
+    "الْأَوْرَاقُ",
+    "فِي",
+    "الْخَرِيفِ"
+   ],
+   "fin": ".",
+   "i": "Le verbe, le sujet, puis le moment.",
+   "e": "اِصْفَرَّتِ الْأَوْرَاقُ فِي الْخَرِيفِ."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "اِحْمَرَرَ وَجْهُهُ خَجَلًا.",
+   "r": [
+    "اِحْمَرَّ وَجْهُهُ خَجَلًا",
+    "احمر وجهه خجلا"
+   ],
+   "i": "Au masculin singulier, les deux dernières lettres se joignent.",
+   "e": "اِحْمَرَّ."
+  },
+  {
+   "d": 3,
+   "q": "Lequel est de la forme XV (اِفْعَنْلَى) ?",
+   "o": [
+    "اِسْلَنْقَى",
+    "اِحْرَنْجَمَ",
+    "اِحْمَارَّ"
+   ],
+   "i": "Cherche l'alif maqṣūra final et un nûn caché.",
+   "e": "اِسْلَنْقَى : XV. اِحْرَنْجَمَ est XIV."
+  },
+  {
+   "d": 3,
+   "q": "Quelle forme est la plus rare, à reconnaître seulement ?",
+   "o": [
+    "اِحْمَارَّ",
+    "اِحْمَرَّ",
+    "اِصْفَرَّ"
+   ],
+   "i": "Compte les alifs.",
+   "e": "اِحْمَارَّ : forme XI."
+  },
+  {
+   "d": 3,
+   "q": "Écris la forme XII de خَشُنَ (être rude) : « il s'est endurci ».",
+   "r": [
+    "اِخْشَوْشَنَ",
+    "اخشوشن"
+   ],
+   "i": "اِفْعَوْعَلَ : la deuxième et la troisième lettres sont répétées avec un wāw.",
+   "e": "اِخْشَوْشَنَ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « L'enfant s'est allongé sur le dos. »",
+   "m": [
+    "اِسْلَنْقَى",
+    "الطِّفْلُ",
+    "عَلَى",
+    "ظَهْرِهِ"
+   ],
+   "fin": ".",
+   "i": "Le verbe, le sujet, puis le complément.",
+   "e": "اِسْلَنْقَى الطِّفْلُ عَلَى ظَهْرِهِ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "اِحْلَوْلَا الْعَسَلُ.",
+   "r": [
+    "اِحْلَوْلَى الْعَسَلُ",
+    "احلولى العسل",
+    "احلولي العسل"
+   ],
+   "i": "Regarde la dernière lettre du verbe.",
+   "e": "اِحْلَوْلَى : alif maqṣūra."
+  }
+ ],
+ "ar-diminutif": [
+  {
+   "d": 1,
+   "q": "Le diminutif de نَهْرٌ (fleuve) est…",
+   "o": [
+    "نُهَيْرٌ",
+    "نَهِيرٌ",
+    "نُهُورٌ"
+   ],
+   "i": "Damma, fatha, yā' avec soukoun.",
+   "e": "نُهَيْرٌ : petit fleuve. نُهُورٌ est un pluriel."
+  },
+  {
+   "d": 1,
+   "q": "Lequel est un diminutif ?",
+   "o": [
+    "كُلَيْبٌ",
+    "كَلِيبٌ",
+    "كَالِبٌ"
+   ],
+   "i": "Cherche la damma, la fatha et le yā'.",
+   "e": "كُلَيْبٌ : petit chien, de كَلْبٌ."
+  },
+  {
+   "d": 1,
+   "q": "Le diminutif exprime souvent…",
+   "o": [
+    "la petitesse, la tendresse ou le mépris",
+    "le pluriel",
+    "le passé"
+   ],
+   "i": "Pense à la loupe à l'envers.",
+   "e": "Le diminutif change la taille ou le regard sur la chose."
+  },
+  {
+   "d": 1,
+   "q": "Écris le diminutif de بَيْتٌ : « une petite maison ».",
+   "r": [
+    "بُيَيْتٌ",
+    "بييت"
+   ],
+   "i": "Le yā' de la racine reste ; on ajoute le yā' de diminution.",
+   "e": "بُيَيْتٌ : فُعَيْلٌ."
+  },
+  {
+   "d": 1,
+   "q": "Touche le diminutif.",
+   "p": "سَمِعْتُ *عُصَيْفِيرًا عَلَى الشَّجَرَةِ فَنَظَرْتُ إِلَيْهِ.",
+   "i": "Cherche un yā' avec soukoun après une fatha.",
+   "e": "عُصَيْفِيرًا : petit moineau."
+  },
+  {
+   "d": 2,
+   "q": "Le diminutif de دِرْهَمٌ est…",
+   "o": [
+    "دُرَيْهِمٌ",
+    "دُرَيْهَمٌ",
+    "دُرَهِيمٌ"
+   ],
+   "i": "Quatre lettres : la lettre qui suit le yā' prend une kasra.",
+   "e": "دُرَيْهِمٌ : فُعَيْعِلٌ."
+  },
+  {
+   "d": 2,
+   "q": "Le diminutif de بَابٌ est…",
+   "o": [
+    "بُوَيْبٌ",
+    "بُيَيْبٌ",
+    "بُبَيْبٌ"
+   ],
+   "i": "L'alif creux revient à sa lettre d'origine.",
+   "e": "بُوَيْبٌ : l'alif de بَابٌ vient d'un wāw."
+  },
+  {
+   "d": 2,
+   "q": "Écris le diminutif de مِفْتَاحٌ : « une petite clé ».",
+   "r": [
+    "مُفَيْتِيحٌ",
+    "مفيتيح"
+   ],
+   "i": "Le moule est فُعَيْعِيلٌ : la lettre longue devient yā'.",
+   "e": "مُفَيْتِيحٌ."
+  },
+  {
+   "d": 2,
+   "q": "Remets dans l'ordre : « Ma petite fille a lu une brochure. »",
+   "m": [
+    "قَرَأَتْ",
+    "بُنَيَّتِي",
+    "كُتَيِّبًا"
+   ],
+   "fin": ".",
+   "i": "Verbe, sujet, objet.",
+   "e": "قَرَأَتْ بُنَيَّتِي كُتَيِّبًا."
+  },
+  {
+   "d": 2,
+   "q": "Corrige la phrase.",
+   "f": "هَذِهِ شُمَيْسٌ جَمِيلَةٌ.",
+   "r": [
+    "هَذِهِ شُمَيْسَةٌ جَمِيلَةٌ",
+    "هذه شميسة جميلة"
+   ],
+   "i": "Le nom est féminin : un signe revient.",
+   "e": "شُمَيْسَةٌ : le tā' marbūṭa revient."
+  },
+  {
+   "d": 3,
+   "q": "Que veut dire بُعَيْدَ الْعَصْرِ ?",
+   "o": [
+    "Peu après l'heure du ʿaṣr",
+    "Peu avant l'heure du ʿaṣr",
+    "Longtemps après le ʿaṣr"
+   ],
+   "i": "C'est le diminutif de بَعْدَ.",
+   "e": "بُعَيْدَ : « un peu après »."
+  },
+  {
+   "d": 3,
+   "q": "Dans « قَالَ ذَلِكَ رُجَيْلٌ لَا يَعْرِفُهُ أَحَدٌ », le diminutif exprime…",
+   "o": [
+    "le mépris",
+    "la tendresse",
+    "le temps"
+   ],
+   "i": "Qui est cet homme ?",
+   "e": "رُجَيْلٌ : un petit bonhomme sans importance."
+  },
+  {
+   "d": 3,
+   "q": "Écris le diminutif de شَاعِرٌ : « un rimailleur ».",
+   "r": [
+    "شُوَيْعِرٌ",
+    "شويعر"
+   ],
+   "i": "L'alif de فَاعِلٌ devient un wāw.",
+   "e": "شُوَيْعِرٌ."
+  },
+  {
+   "d": 3,
+   "q": "Remets dans l'ordre : « Mon petit, applique-toi dans tes leçons. »",
+   "m": [
+    "يَا",
+    "بُنَيَّ",
+    "اِجْتَهِدْ",
+    "فِي",
+    "دُرُوسِكَ"
+   ],
+   "fin": ".",
+   "i": "L'appel d'abord.",
+   "e": "يَا بُنَيَّ اِجْتَهِدْ فِي دُرُوسِكَ."
+  },
+  {
+   "d": 3,
+   "q": "Corrige la phrase.",
+   "f": "قَرَأَ الْوَلَدُ كُتَيْيِبًا مُفِيدًا.",
+   "r": [
+    "قَرَأَ الْوَلَدُ كُتَيِّبًا مُفِيدًا",
+    "قرأ الولد كتيبا مفيدا"
+   ],
+   "i": "Un yā' est de trop : le yā' redoublé porte une chadda.",
+   "e": "كُتَيِّبًا : yā' avec chadda."
+  }
+ ]
+}

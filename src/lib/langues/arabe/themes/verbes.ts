@@ -22,7 +22,7 @@ export const VERBES = themeAr(
 دَخَلَ | entrer | v | A1 | dakhala | يَدْخُلُ · دُخُولٌ | دَخَلَ الطَّالِبُ الْفَصْلَ. | L'élève est entré dans la classe.
 خَرَجَ | sortir | v | A1 | kharaja | يَخْرُجُ · خُرُوجٌ | خَرَجَ أَبِي مِنَ الْبَيْتِ. | Mon père est sorti de la maison.
 جَلَسَ | s'asseoir | v | A1 | jalasa | يَجْلِسُ · جُلُوسٌ | جَلَسَ الضَّيْفُ عَلَى الْكُرْسِيِّ. | L'invité s'est assis sur la chaise.
-وَقَفَ | se tenir debout, s'arrêter | v | A2 | waqafa | يَقِفُ · وُقُوفٌ | وَقَفَ النَّاسُ فِي الصَّفِّ. | Les gens se sont tenus en rang.
+وَقَفَ | se tenir debout, s'arrêter | v | A2 | waqafa | يَقِفُ · وُقُوفٌ | وَقَفَ النَّاسُ فِي الصَّفِّ. | Les gens se sont mis en rang.
 وَجَدَ | trouver | v | A1 | wajada | يَجِدُ · وُجُودٌ | وَجَدَ الْوَلَدُ مِفْتَاحًا. | Le garçon a trouvé une clé.
 وَصَلَ | arriver | v | A1 | waṣala | يَصِلُ · وُصُولٌ | وَصَلَ الْقِطَارُ مُتَأَخِّرًا. | Le train est arrivé en retard.
 وَعَدَ | promettre | v | A2 | waʿada | يَعِدُ · وَعْدٌ | وَعَدَنِي أَبِي بِهَدِيَّةٍ. | Mon père m'a promis un cadeau.

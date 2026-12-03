@@ -1,0 +1,1520 @@
+{
+ "debut": 7,
+ "lexique": {
+  "المطعم": [
+   "le restaurant",
+   "مَطْعَمٌ",
+   "n",
+   "restaurant"
+  ],
+  "الجدة": [
+   "la grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "سمير": [
+   "Samir",
+   "سَمِيرٌ",
+   "np"
+  ],
+  "وأخته": [
+   "et sa sœur",
+   "أُخْتٌ",
+   "n",
+   "sœur"
+  ],
+  "ياسمين": [
+   "Yasmine",
+   "يَاسْمِينُ",
+   "np"
+  ],
+  "وبعد": [
+   "et après",
+   "بَعْدَ",
+   "r"
+  ],
+  "دفتر": [
+   "un carnet",
+   "دَفْتَرٌ",
+   "n",
+   "carnet"
+  ],
+  "وهي": [
+   "et elle",
+   "هِيَ",
+   "p"
+  ],
+  "الدفتر": [
+   "le carnet",
+   "دَفْتَرٌ",
+   "n",
+   "carnet"
+  ],
+  "أكثر": [
+   "plus",
+   "أَكْثَرُ",
+   "d",
+   "plus"
+  ],
+  "شيء": [
+   "chose",
+   "شَيْءٌ",
+   "n"
+  ],
+  "أي": [
+   "n'importe quel",
+   "أَيٌّ",
+   "p",
+   "quel"
+  ],
+  "وهو": [
+   "et il",
+   "هُوَ",
+   "p"
+  ],
+  "صباح": [
+   "matin",
+   "صَبَاحٌ",
+   "n"
+  ],
+  "يوم": [
+   "jour",
+   "يَوْمٌ",
+   "n"
+  ],
+  "جدتي": [
+   "ma grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "قالت": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "وقالت": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "بصوت": [
+   "d'une voix",
+   "صَوْتٌ",
+   "n",
+   "voix"
+  ],
+  "ذهب": [
+   "est parti",
+   "ذَهَبَ",
+   "v",
+   "aller"
+  ],
+  "ولم": [
+   "et ne… pas",
+   "لَمْ",
+   "x"
+  ],
+  "أخته": [
+   "sa sœur",
+   "أُخْتٌ",
+   "n",
+   "sœur"
+  ],
+  "المقادير": [
+   "les mesures",
+   "مِقْدَارٌ",
+   "n",
+   "quantité"
+  ],
+  "وضعت": [
+   "a posé",
+   "وَضَعَ",
+   "v",
+   "poser"
+  ],
+  "وقال": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "وكانت": [
+   "et il y avait",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "كثيرة": [
+   "nombreuses",
+   "كَثِيرٌ",
+   "a",
+   "nombreux"
+  ],
+  "ربما": [
+   "peut-être",
+   "رُبَّمَا",
+   "d"
+  ],
+  "الصندوق": [
+   "la caisse",
+   "صُنْدُوقٌ",
+   "n",
+   "caisse"
+  ],
+  "قديمة": [
+   "vieilles",
+   "قَدِيمٌ",
+   "a",
+   "ancien"
+  ],
+  "ثقيلة": [
+   "lourde",
+   "ثَقِيلٌ",
+   "a",
+   "lourd"
+  ],
+  "انظر": [
+   "regarde",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "محطة": [
+   "gare de",
+   "مَحَطَّةٌ",
+   "n",
+   "gare"
+  ],
+  "كوليت": [
+   "Colette",
+   "كُولِيتُ",
+   "np"
+  ],
+  "أعرف": [
+   "je sais",
+   "عَرَفَ",
+   "v",
+   "savoir"
+  ],
+  "يجب": [
+   "il faut",
+   "وَجَبَ",
+   "v",
+   "falloir"
+  ],
+  "أحدا": [
+   "quelqu'un",
+   "أَحَدٌ",
+   "n",
+   "un"
+  ],
+  "السيد": [
+   "Monsieur",
+   "سَيِّدٌ",
+   "n",
+   "monsieur"
+  ],
+  "سألته": [
+   "lui demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "سيدي": [
+   "monsieur",
+   "سَيِّدٌ",
+   "n",
+   "monsieur"
+  ],
+  "فكر": [
+   "réfléchit",
+   "فَكَّرَ",
+   "v",
+   "réfléchir"
+  ],
+  "قال": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "تعرف": [
+   "connaissait",
+   "عَرَفَ",
+   "v",
+   "connaître"
+  ],
+  "طاولات": [
+   "tables",
+   "طَاوِلَةٌ",
+   "n",
+   "table"
+  ],
+  "دخلت": [
+   "je suis entré",
+   "دَخَلَ",
+   "v",
+   "entrer"
+  ],
+  "كتب": [
+   "écrivit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "شارع": [
+   "rue",
+   "شَارِعٌ",
+   "n",
+   "rue"
+  ],
+  "رقم": [
+   "numéro",
+   "رَقْمٌ",
+   "n",
+   "numéro"
+  ],
+  "الحافلة": [
+   "le bus",
+   "حَافِلَةٌ",
+   "n",
+   "bus"
+  ],
+  "كبيرة": [
+   "grand",
+   "كَبِيرٌ",
+   "a",
+   "grand"
+  ],
+  "اختفى": [
+   "avait disparu",
+   "اِخْتَفَى",
+   "v",
+   "disparaître"
+  ],
+  "إنه": [
+   "c'est",
+   "إِنَّ",
+   "x"
+  ],
+  "ودفتر": [
+   "et le carnet de",
+   "دَفْتَرٌ",
+   "n",
+   "carnet"
+  ],
+  "إذن": [
+   "alors",
+   "إِذَنْ",
+   "d"
+  ],
+  "الريف": [
+   "la campagne",
+   "رِيفٌ",
+   "n",
+   "campagne"
+  ],
+  "شيئا": [
+   "rien",
+   "شَيْءٌ",
+   "n",
+   "chose"
+  ],
+  "جلس": [
+   "s'assit",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "ووضع": [
+   "et posa",
+   "وَضَعَ",
+   "v",
+   "poser"
+  ],
+  "عندنا": [
+   "nous avions",
+   "عِنْدَ",
+   "r",
+   "chez"
+  ],
+  "الكبة": [
+   "le kibbé",
+   "كِبَّةٌ",
+   "n",
+   "kibbé"
+  ],
+  "الجمعة": [
+   "vendredi",
+   "جُمُعَةٌ",
+   "n",
+   "vendredi"
+  ],
+  "تكنس": [
+   "balayait",
+   "كَنَسَ",
+   "v",
+   "balayer"
+  ],
+  "أرض": [
+   "le sol de",
+   "أَرْضٌ",
+   "n",
+   "sol"
+  ],
+  "وسمير": [
+   "et Samir",
+   "سَمِيرٌ",
+   "np"
+  ],
+  "يرتب": [
+   "rangeait",
+   "رَتَّبَ",
+   "v",
+   "ranger"
+  ],
+  "الكراسي": [
+   "les chaises",
+   "كُرْسِيٌّ",
+   "n",
+   "chaise"
+  ],
+  "فجأة": [
+   "soudain",
+   "فَجْأَةً",
+   "d"
+  ],
+  "وقف": [
+   "s'arrêta",
+   "وَقَفَ",
+   "v",
+   "s'arrêter"
+  ],
+  "أتذكرين": [
+   "te souviens-tu",
+   "ذَكَرَ",
+   "v",
+   "se souvenir"
+  ],
+  "حملته": [
+   "j'ai portée",
+   "حَمَلَ",
+   "v",
+   "porter"
+  ],
+  "السيارة": [
+   "la voiture",
+   "سَيَّارَةٌ",
+   "n",
+   "voiture"
+  ],
+  "السبت": [
+   "samedi",
+   "سَبْتٌ",
+   "n",
+   "samedi"
+  ],
+  "الماضي": [
+   "dernier",
+   "مَاضٍ",
+   "a",
+   "passé"
+  ],
+  "تريد": [
+   "voulait",
+   "أَرَادَ",
+   "v",
+   "vouloir"
+  ],
+  "تبيع": [
+   "vendre",
+   "بَاعَ",
+   "v",
+   "vendre"
+  ],
+  "كتبا": [
+   "des livres",
+   "كِتَابٌ",
+   "n",
+   "livre"
+  ],
+  "سوق": [
+   "marché de",
+   "سُوقٌ",
+   "n",
+   "marché"
+  ],
+  "الخردة": [
+   "aux puces",
+   "خُرْدَةٌ",
+   "n",
+   "bric-à-brac"
+  ],
+  "بالخطأ": [
+   "par erreur",
+   "خَطَأٌ",
+   "n",
+   "erreur"
+  ],
+  "خافت": [
+   "faible",
+   "خَافِتٌ",
+   "a",
+   "faible"
+  ],
+  "مغلقا": [
+   "fermée",
+   "مُغْلَقٌ",
+   "a",
+   "fermé"
+  ],
+  "أفتحه": [
+   "ai ouverte",
+   "فَتَحَ",
+   "v",
+   "ouvrir"
+  ],
+  "شعر": [
+   "sentit",
+   "شَعَرَ",
+   "v",
+   "sentir"
+  ],
+  "بالذنب": [
+   "de la culpabilité",
+   "ذَنْبٌ",
+   "n",
+   "faute"
+  ],
+  "وأحس": [
+   "et eut l'impression",
+   "أَحَسَّ",
+   "v",
+   "ressentir"
+  ],
+  "قلبه": [
+   "son cœur",
+   "قَلْبٌ",
+   "n",
+   "cœur"
+  ],
+  "ينزل": [
+   "descendait",
+   "نَزَلَ",
+   "v",
+   "descendre"
+  ],
+  "قدميه": [
+   "ses pieds",
+   "قَدَمٌ",
+   "n",
+   "pied"
+  ],
+  "بحزم": [
+   "avec fermeté",
+   "حَزْمٌ",
+   "n",
+   "fermeté"
+  ],
+  "تحزن": [
+   "sois triste",
+   "حَزِنَ",
+   "v",
+   "être triste"
+  ],
+  "غدا": [
+   "demain",
+   "غَدٌ",
+   "d",
+   "demain"
+  ],
+  "وسيكون": [
+   "et sera",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "مفتوحا": [
+   "ouvert",
+   "مَفْتُوحٌ",
+   "a",
+   "ouvert"
+  ],
+  "سنذهب": [
+   "nous irons",
+   "ذَهَبَ",
+   "v",
+   "aller"
+  ],
+  "معا": [
+   "ensemble",
+   "مَعًا",
+   "d"
+  ],
+  "اللحظة": [
+   "le moment",
+   "لَحْظَةٌ",
+   "n",
+   "moment"
+  ],
+  "تحمل": [
+   "portant",
+   "حَمَلَ",
+   "v",
+   "porter"
+  ],
+  "سلة": [
+   "un panier de",
+   "سَلَّةٌ",
+   "n",
+   "panier"
+  ],
+  "خضار": [
+   "légumes",
+   "خُضَارٌ",
+   "n",
+   "légumes"
+  ],
+  "بكما": [
+   "chez vous deux",
+   "بِ",
+   "r"
+  ],
+  "وجوهكما": [
+   "vos visages",
+   "وَجْهٌ",
+   "n",
+   "visage"
+  ],
+  "متعبة": [
+   "fatigués",
+   "مُتْعَبٌ",
+   "a",
+   "fatigué"
+  ],
+  "تبتسم": [
+   "souriant",
+   "اِبْتَسَمَ",
+   "v",
+   "sourire"
+  ],
+  "نبحث": [
+   "nous cherchons",
+   "بَحَثَ",
+   "v",
+   "chercher"
+  ],
+  "وسنجده": [
+   "et nous le trouverons",
+   "وَجَدَ",
+   "v",
+   "trouver"
+  ],
+  "قريبا": [
+   "bientôt",
+   "قَرِيبٌ",
+   "a",
+   "proche"
+  ],
+  "السلة": [
+   "le panier",
+   "سَلَّةٌ",
+   "n",
+   "panier"
+  ],
+  "حاولت": [
+   "j'ai essayé",
+   "حَاوَلَ",
+   "v",
+   "essayer"
+  ],
+  "أكتب": [
+   "écrire",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "الوصفات": [
+   "les recettes",
+   "وَصْفَةٌ",
+   "n",
+   "recette"
+  ],
+  "ذاكرتي": [
+   "ma mémoire",
+   "ذَاكِرَةٌ",
+   "n",
+   "mémoire"
+  ],
+  "لكني": [
+   "mais je",
+   "لَكِنَّ",
+   "x"
+  ],
+  "أنسى": [
+   "j'oublie",
+   "نَسِيَ",
+   "v",
+   "oublier"
+  ],
+  "ملعقة": [
+   "cuillère",
+   "مِلْعَقَةٌ",
+   "n",
+   "cuillère"
+  ],
+  "الملح": [
+   "le sel",
+   "مِلْحٌ",
+   "n",
+   "sel"
+  ],
+  "أتذكر": [
+   "je me souviens",
+   "تَذَكَّرَ",
+   "v",
+   "se souvenir"
+  ],
+  "الأخ": [
+   "le frère",
+   "أَخٌ",
+   "n",
+   "frère"
+  ],
+  "ضفة": [
+   "rive de",
+   "ضِفَّةٌ",
+   "n",
+   "rive"
+  ],
+  "النهر": [
+   "du fleuve",
+   "نَهْرٌ",
+   "n",
+   "fleuve"
+  ],
+  "السوق": [
+   "le marché",
+   "سُوقٌ",
+   "n",
+   "marché"
+  ],
+  "مزدحما": [
+   "bondé",
+   "مُزْدَحِمٌ",
+   "a",
+   "bondé"
+  ],
+  "وفيه": [
+   "et il y avait",
+   "فِي",
+   "r",
+   "dans"
+  ],
+  "ساعات": [
+   "montres",
+   "سَاعَةٌ",
+   "n",
+   "montre"
+  ],
+  "وأطباق": [
+   "et assiettes",
+   "طَبَقٌ",
+   "n",
+   "assiette"
+  ],
+  "وكتب": [
+   "et livres",
+   "كِتَابٌ",
+   "n",
+   "livre"
+  ],
+  "الطاولة": [
+   "la table",
+   "طَاوِلَةٌ",
+   "n",
+   "table"
+  ],
+  "الأولى": [
+   "première",
+   "أَوَّلُ",
+   "a",
+   "premier"
+  ],
+  "مارسيل": [
+   "Marcel",
+   "مَارْسِيلُ",
+   "np"
+  ],
+  "يبيع": [
+   "vend",
+   "بَاعَ",
+   "v",
+   "vendre"
+  ],
+  "الكتب": [
+   "les livres",
+   "كِتَابٌ",
+   "n",
+   "livre"
+  ],
+  "القديمة": [
+   "anciens",
+   "قَدِيمٌ",
+   "a",
+   "ancien"
+  ],
+  "ويصلحها": [
+   "et les répare",
+   "أَصْلَحَ",
+   "v",
+   "réparer"
+  ],
+  "سأله": [
+   "lui demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "بقلق": [
+   "avec inquiétude",
+   "قَلَقٌ",
+   "n",
+   "inquiétude"
+  ],
+  "بعت": [
+   "as vendu",
+   "بَاعَ",
+   "v",
+   "vendre"
+  ],
+  "صندوقا": [
+   "une caisse",
+   "صُنْدُوقٌ",
+   "n",
+   "caisse"
+  ],
+  "الرجل": [
+   "l'homme",
+   "رَجُلٌ",
+   "n",
+   "homme"
+  ],
+  "أخذه": [
+   "l'a pris",
+   "أَخَذَ",
+   "v",
+   "prendre"
+  ],
+  "مدرس": [
+   "un professeur",
+   "مُدَرِّسٌ",
+   "n",
+   "professeur"
+  ],
+  "لمدرسته": [
+   "pour son école",
+   "مَدْرَسَةٌ",
+   "n",
+   "école"
+  ],
+  "مدرسية": [
+   "scolaires",
+   "مَدْرَسِيٌّ",
+   "a",
+   "scolaire"
+  ],
+  "أر": [
+   "ai vu",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "تنفس": [
+   "respira",
+   "تَنَفَّسَ",
+   "v",
+   "respirer"
+  ],
+  "بارتياح": [
+   "soulagé",
+   "اِرْتِيَاحٌ",
+   "n",
+   "soulagement"
+  ],
+  "أضيع": [
+   "perdu",
+   "ضَيَّعَ",
+   "v",
+   "perdre"
+  ],
+  "بيدي": [
+   "de mes mains",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "تنظر": [
+   "regardait",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "آخر": [
+   "autre",
+   "آخَرُ",
+   "a",
+   "autre"
+  ],
+  "طرف": [
+   "bord de",
+   "طَرَفٌ",
+   "n",
+   "bord"
+  ],
+  "طاولة": [
+   "table de",
+   "طَاوِلَةٌ",
+   "n",
+   "table"
+  ],
+  "جلد": [
+   "du cuir",
+   "جِلْدٌ",
+   "n",
+   "cuir"
+  ],
+  "أخضر": [
+   "vert",
+   "أَخْضَرُ",
+   "a",
+   "vert"
+  ],
+  "جديد": [
+   "neuf",
+   "جَدِيدٌ",
+   "a",
+   "nouveau"
+  ],
+  "وعليه": [
+   "et dessus",
+   "عَلَى",
+   "r",
+   "sur"
+  ],
+  "أرزة": [
+   "un cèdre",
+   "أَرْزَةٌ",
+   "n",
+   "cèdre"
+  ],
+  "ذهبية": [
+   "dorée",
+   "ذَهَبِيٌّ",
+   "a",
+   "doré"
+  ],
+  "همست": [
+   "chuchota",
+   "هَمَسَ",
+   "v",
+   "chuchoter"
+  ],
+  "مطعمنا": [
+   "notre restaurant",
+   "مَطْعَمٌ",
+   "n",
+   "restaurant"
+  ],
+  "سألت": [
+   "demanda",
+   "سَأَلَ",
+   "v",
+   "demander"
+  ],
+  "لمن": [
+   "à qui ?",
+   "مَنْ",
+   "p",
+   "qui ?"
+  ],
+  "الجلد": [
+   "le cuir",
+   "جِلْدٌ",
+   "n",
+   "cuir"
+  ],
+  "ارتبك": [
+   "se troubla",
+   "اِرْتَبَكَ",
+   "v",
+   "se troubler"
+  ],
+  "يده": [
+   "sa main",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "طلب": [
+   "une commande",
+   "طَلَبٌ",
+   "n",
+   "demande"
+  ],
+  "سري": [
+   "secrète",
+   "سِرِّيٌّ",
+   "a",
+   "secret"
+  ],
+  "زبونة": [
+   "cliente",
+   "زَبُونَةٌ",
+   "n",
+   "cliente"
+  ],
+  "أستطيع": [
+   "je peux",
+   "اِسْتَطَاعَ",
+   "v",
+   "pouvoir"
+  ],
+  "أقول": [
+   "dire",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "ابتعد": [
+   "s'éloigna",
+   "اِبْتَعَدَ",
+   "v",
+   "s'éloigner"
+  ],
+  "ووقفا": [
+   "et s'arrêtèrent",
+   "وَقَفَ",
+   "v",
+   "s'arrêter"
+  ],
+  "شجرة": [
+   "arbre",
+   "شَجَرَةٌ",
+   "n",
+   "arbre"
+  ],
+  "وعيناها": [
+   "et ses yeux",
+   "عَيْنٌ",
+   "n",
+   "œil"
+  ],
+  "تلمعان": [
+   "brillent",
+   "لَمَعَ",
+   "v",
+   "briller"
+  ],
+  "وأرزة": [
+   "et un cèdre",
+   "أَرْزَةٌ",
+   "n",
+   "cèdre"
+  ],
+  "وسر": [
+   "et un secret",
+   "سِرٌّ",
+   "n",
+   "secret"
+  ],
+  "يوجد": [
+   "il y a",
+   "وَجَدَ",
+   "v",
+   "trouver"
+  ],
+  "سارق": [
+   "un voleur",
+   "سَارِقٌ",
+   "n",
+   "voleur"
+  ],
+  "شخص": [
+   "une personne",
+   "شَخْصٌ",
+   "n",
+   "personne"
+  ],
+  "يحب": [
+   "aime",
+   "أَحَبَّ",
+   "v",
+   "aimer"
+  ],
+  "أخذ": [
+   "a pris",
+   "أَخَذَ",
+   "v",
+   "prendre"
+  ],
+  "لكي": [
+   "afin de",
+   "كَيْ",
+   "c"
+  ],
+  "يعيده": [
+   "le rende",
+   "أَعَادَ",
+   "v",
+   "rendre"
+  ],
+  "جميلا": [
+   "beau",
+   "جَمِيلٌ",
+   "a",
+   "beau"
+  ],
+  "فرح": [
+   "se réjouit",
+   "فَرِحَ",
+   "v",
+   "se réjouir"
+  ],
+  "صديق": [
+   "ami",
+   "صَدِيقٌ",
+   "n",
+   "ami"
+  ],
+  "عادت": [
+   "est revenue",
+   "عَادَ",
+   "v",
+   "revenir"
+  ],
+  "تخبر": [
+   "prévenir",
+   "أَخْبَرَ",
+   "v",
+   "informer"
+  ],
+  "أخرج": [
+   "sortit",
+   "أَخْرَجَ",
+   "v",
+   "sortir"
+  ],
+  "هاتفه": [
+   "son téléphone",
+   "هَاتِفٌ",
+   "n",
+   "téléphone"
+  ],
+  "ليتصل": [
+   "pour appeler",
+   "اِتَّصَلَ",
+   "v",
+   "appeler"
+  ],
+  "بجدته": [
+   "sa grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "منعته": [
+   "l'en empêcha",
+   "مَنَعَ",
+   "v",
+   "empêcher"
+  ],
+  "سرا": [
+   "un secret",
+   "سِرٌّ",
+   "n",
+   "secret"
+  ],
+  "فلا": [
+   "alors ne… pas",
+   "لَا",
+   "x"
+  ],
+  "اتصلت": [
+   "appela",
+   "اِتَّصَلَ",
+   "v",
+   "appeler"
+  ],
+  "بسعاد": [
+   "Souad",
+   "سُعَادُ",
+   "np"
+  ],
+  "دقيقة": [
+   "minute",
+   "دَقِيقَةٌ",
+   "n",
+   "minute"
+  ],
+  "كتبت": [
+   "écrivit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "ورقة": [
+   "papier",
+   "وَرَقَةٌ",
+   "n",
+   "feuille"
+  ],
+  "التفاح": [
+   "des Pommiers",
+   "تُفَّاحٌ",
+   "n",
+   "pomme"
+  ],
+  "اثني": [
+   "deux (dans « douze »)",
+   "اِثْنَانِ",
+   "n",
+   "deux"
+  ],
+  "عشر": [
+   "dix (dans « douze »)",
+   "عَشَرَةٌ",
+   "n",
+   "dix"
+  ],
+  "الغداء": [
+   "le déjeuner",
+   "غَدَاءٌ",
+   "n",
+   "déjeuner"
+  ],
+  "وقت": [
+   "de temps",
+   "وَقْتٌ",
+   "n",
+   "temps"
+  ],
+  "ركضا": [
+   "coururent",
+   "رَكَضَ",
+   "v",
+   "courir"
+  ]
+ },
+ "pages": [
+  {
+   "p": [
+    [
+     {
+      "ar": "فِي صَبَاحِ يَوْمِ الْجُمُعَةِ كَانَتْ يَاسْمِينُ تَكْنُسُ أَرْضَ الْمَطْعَمِ، وَسَمِيرٌ يُرَتِّبُ الْكَرَاسِيَّ.",
+      "fr": "Le vendredi matin, Yasmine balayait le sol du restaurant, et Samir rangeait les chaises.",
+      "g": {}
+     },
+     {
+      "ar": "فَجْأَةً وَقَفَ سَمِيرٌ وَقَالَ: «يَاسْمِينُ! أَتَذْكُرِينَ الصُّنْدُوقَ الَّذِي حَمَلْتُهُ إِلَى السَّيَّارَةِ يَوْمَ السَّبْتِ الْمَاضِي؟",
+      "fr": "Tout à coup, Samir s'arrêta et dit : « Yasmine ! Tu te souviens de la caisse que j'ai portée jusqu'à la voiture samedi dernier ?",
+      "g": {}
+     },
+     {
+      "ar": "كَانَتْ جَدَّتِي تُرِيدُ أَنْ تَبِيعَ كُتُبًا قَدِيمَةً فِي سُوقِ الْخُرْدَةِ.»",
+      "fr": "Mamie voulait vendre de vieux livres au marché aux puces. »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "سَأَلَتْهُ يَاسْمِينُ: «هَلْ وَضَعْتَ الدَّفْتَرَ فِي الصُّنْدُوقِ بِالْخَطَأِ؟»",
+      "fr": "Yasmine lui demanda : « As-tu mis le carnet dans la caisse par erreur ? »",
+      "g": {
+       "وضعت": [
+        "as mis",
+        "وَضَعَ",
+        "v",
+        "poser"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ سَمِيرٌ بِصَوْتٍ خَافِتٍ: «لَا أَعْرِفُ. كَانَ الصُّنْدُوقُ مُغْلَقًا، وَلَمْ أَفْتَحْهُ.»",
+      "fr": "Samir dit d'une voix faible : « Je ne sais pas. La caisse était fermée et je ne l'ai pas ouverte. »",
+      "g": {}
+     },
+     {
+      "ar": "شَعَرَ بِالذَّنْبِ، وَأَحَسَّ أَنَّ قَلْبَهُ يَنْزِلُ إِلَى قَدَمَيْهِ.",
+      "fr": "Il se sentit coupable, et il eut l'impression que son cœur tombait dans ses pieds.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "قَالَتْ أُخْتُهُ بِحَزْمٍ: «لَا تَحْزَنْ. غَدًا هُوَ السَّبْتُ، وَسَيَكُونُ سُوقُ الْخُرْدَةِ مَفْتُوحًا. سَنَذْهَبُ إِلَيْهِ مَعًا.»",
+      "fr": "Sa sœur dit avec fermeté : « Ne sois pas triste. Demain, c'est samedi, et le marché aux puces sera ouvert. Nous irons ensemble. »",
+      "g": {}
+     },
+     {
+      "ar": "فِي تِلْكَ اللَّحْظَةِ دَخَلَتِ الْجَدَّةُ، وَهِيَ تَحْمِلُ سَلَّةَ خُضَارٍ ثَقِيلَةً.",
+      "fr": "À ce moment-là, la grand-mère entra, portant un lourd panier de légumes.",
+      "g": {
+       "دخلت": [
+        "entra",
+        "دَخَلَ",
+        "v",
+        "entrer"
+       ]
+      }
+     },
+     {
+      "ar": "«مَاذَا بِكُمَا؟ وُجُوهُكُمَا مُتْعَبَةٌ!»",
+      "fr": "« Qu'avez-vous tous les deux ? Vos visages sont fatigués ! »",
+      "g": {
+       "بكما": [
+        "à vous deux",
+        "بِ",
+        "r"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتْ يَاسْمِينُ وَهِيَ تَبْتَسِمُ: «لَا شَيْءَ يَا جَدَّتِي، فَقَطْ نَبْحَثُ عَنِ الدَّفْتَرِ، وَسَنَجِدُهُ قَرِيبًا.»",
+      "fr": "Yasmine dit en souriant : « Rien, mamie, nous cherchons simplement le carnet, et nous le retrouverons bientôt. »",
+      "g": {
+       "شيء": [
+        "rien",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "وَضَعَتِ الْجَدَّةُ السَّلَّةَ وَقَالَتْ: «حَاوَلْتُ أَنْ أَكْتُبَ الْوَصْفَاتِ مِنْ ذَاكِرَتِي، لَكِنِّي أَنْسَى الْمَقَادِيرَ.",
+      "fr": "La grand-mère posa le panier et dit : « J'ai essayé d'écrire les recettes de mémoire, mais j'oublie les quantités.",
+      "g": {}
+     },
+     {
+      "ar": "كَمْ مِلْعَقَةً مِنَ الْمِلْحِ فِي الْكِبَّةِ؟ لَا أَتَذَكَّرُ!»",
+      "fr": "Combien de cuillères de sel dans le kibbé ? Je ne m'en souviens plus ! »",
+      "g": {}
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ السَّابِعُ: صُنْدُوقُ الْكُتُبِ",
+   "titreFr": "Chapitre 7 : La caisse de livres"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "فِي صَبَاحِ السَّبْتِ ذَهَبَ الْأَخُ وَأُخْتُهُ إِلَى سُوقِ الْخُرْدَةِ عَلَى ضِفَّةِ النَّهْرِ.",
+      "fr": "Le samedi matin, le frère et la sœur allèrent au marché aux puces, au bord du fleuve.",
+      "g": {}
+     },
+     {
+      "ar": "كَانَ السُّوقُ مُزْدَحِمًا، وَفِيهِ طَاوِلَاتٌ كَثِيرَةٌ عَلَيْهَا سَاعَاتٌ قَدِيمَةٌ وَأَطْبَاقٌ وَكُتُبٌ.",
+      "fr": "Le marché était bondé, avec beaucoup de tables chargées de vieilles montres, d'assiettes et de livres.",
+      "g": {}
+     },
+     {
+      "ar": "عِنْدَ الطَّاوِلَةِ الْأُولَى جَلَسَ السَّيِّدُ مَارْسِيلُ، وَهُوَ يَبِيعُ الْكُتُبَ الْقَدِيمَةَ وَيُصْلِحُهَا.",
+      "fr": "À la première table était assis Monsieur Marcel, qui vend de vieux livres et les répare.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "سَأَلَهُ سَمِيرٌ بِقَلَقٍ: «هَلْ بِعْتَ صُنْدُوقًا مِنَ الْكُتُبِ الْقَدِيمَةِ يَوْمَ السَّبْتِ الْمَاضِي؟»",
+      "fr": "Samir lui demanda avec inquiétude : « Avez-vous vendu une caisse de vieux livres samedi dernier ? »",
+      "g": {}
+     },
+     {
+      "ar": "قَالَ الرَّجُلُ: «نَعَمْ، أَخَذَهُ مُدَرِّسٌ لِمَدْرَسَتِهِ، وَكَانَتْ فِيهِ كُتُبٌ مَدْرَسِيَّةٌ فَقَطْ. لَمْ أَرَ فِيهِ أَيَّ دَفْتَرٍ.»",
+      "fr": "L'homme répondit : « Oui, un professeur l'a prise pour son école, et il n'y avait que des livres de classe. Je n'y ai vu aucun carnet. »",
+      "g": {
+       "كتب": [
+        "des livres",
+        "كِتَابٌ",
+        "n",
+        "livre"
+       ],
+       "أي": [
+        "aucun",
+        "أَيٌّ",
+        "p",
+        "quel"
+       ]
+      }
+     },
+     {
+      "ar": "تَنَفَّسَ سَمِيرٌ بِارْتِيَاحٍ: «إِذَنْ لَمْ أُضَيِّعِ الدَّفْتَرَ بِيَدِي!»",
+      "fr": "Samir respira, soulagé : « Alors je n'ai pas perdu le carnet de mes propres mains ! »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "لَكِنَّ يَاسْمِينَ كَانَتْ تَنْظُرُ إِلَى شَيْءٍ آخَرَ.",
+      "fr": "Mais Yasmine regardait autre chose.",
+      "g": {}
+     },
+     {
+      "ar": "عَلَى طَرَفِ طَاوِلَةِ مَارْسِيلَ كَانَ جِلْدٌ أَخْضَرُ جَدِيدٌ، وَعَلَيْهِ أَرْزَةٌ ذَهَبِيَّةٌ.",
+      "fr": "Au bord de la table de Marcel se trouvait un morceau de cuir vert tout neuf, avec un cèdre doré dessus.",
+      "g": {
+       "كان": [
+        "il y avait",
+        "كَانَ",
+        "v",
+        "être"
+       ]
+      }
+     },
+     {
+      "ar": "هَمَسَتْ: «سَمِيرُ، انْظُرْ! هَذِهِ هِيَ أَرْزَةُ مَطْعَمِنَا!»",
+      "fr": "Elle chuchota : « Samir, regarde ! C'est le cèdre de notre restaurant ! »",
+      "g": {
+       "أرزة": [
+        "le cèdre de",
+        "أَرْزَةٌ",
+        "n",
+        "cèdre"
+       ]
+      }
+     },
+     {
+      "ar": "سَأَلَتِ الرَّجُلَ: «لِمَنْ هَذَا الْجِلْدُ يَا سَيِّدِي؟»",
+      "fr": "Elle demanda à l'homme : « À qui est ce cuir, monsieur ? »",
+      "g": {}
+     },
+     {
+      "ar": "ارْتَبَكَ مَارْسِيلُ وَوَضَعَ يَدَهُ فَوْقَ الْجِلْدِ وَقَالَ: «إِنَّهُ طَلَبٌ سِرِّيٌّ مِنْ زَبُونَةٍ. لَا أَسْتَطِيعُ أَنْ أَقُولَ أَكْثَرَ.»",
+      "fr": "Marcel se troubla, posa la main sur le cuir et dit : « C'est une commande secrète d'une cliente. Je ne peux pas en dire plus. »",
+      "g": {}
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الثَّامِنُ: سُوقُ الْخُرْدَةِ",
+   "titreFr": "Chapitre 8 : Le marché aux puces"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "ابْتَعَدَ الْأَخُ وَأُخْتُهُ عَنِ الطَّاوِلَةِ وَوَقَفَا تَحْتَ شَجَرَةٍ كَبِيرَةٍ.",
+      "fr": "Le frère et la sœur s'éloignèrent de la table et s'arrêtèrent sous un grand arbre.",
+      "g": {}
+     },
+     {
+      "ar": "قَالَتْ يَاسْمِينُ وَعَيْنَاهَا تَلْمَعَانِ: «فَكِّرْ يَا سَمِيرُ. جِلْدٌ أَخْضَرُ، وَأَرْزَةٌ ذَهَبِيَّةٌ، وَسِرٌّ، وَدَفْتَرٌ اخْتَفَى.",
+      "fr": "Yasmine dit, les yeux brillants : « Réfléchis, Samir. Un cuir vert, un cèdre doré, un secret, et un carnet qui a disparu.",
+      "g": {
+       "فكر": [
+        "réfléchis",
+        "فَكَّرَ",
+        "v",
+        "réfléchir"
+       ],
+       "ودفتر": [
+        "et un carnet",
+        "دَفْتَرٌ",
+        "n",
+        "carnet"
+       ]
+      }
+     },
+     {
+      "ar": "لَا يُوجَدُ سَارِقٌ! شَخْصٌ يُحِبُّ جَدَّتِي أَخَذَ الدَّفْتَرَ لِكَيْ يُعِيدَهُ إِلَيْهَا جَمِيلًا.»",
+      "fr": "Il n'y a pas de voleur ! Quelqu'un qui aime mamie a pris le carnet pour le lui rendre plus beau. »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "فَرِحَ سَمِيرٌ وَقَالَ: «إِذَنْ نَحْنُ نَبْحَثُ عَنْ صَدِيقٍ، لَا عَنْ سَارِقٍ! لَكِنْ مَنْ هُوَ؟»",
+      "fr": "Samir se réjouit et dit : « Alors nous cherchons un ami, pas un voleur ! Mais qui est-ce ? »",
+      "g": {
+       "من": [
+        "qui ?",
+        "مَنْ",
+        "p"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَتْ يَاسْمِينُ: «رُبَّمَا عَادَتْ كُولِيتُ مِنَ الرِّيفِ دُونَ أَنْ تُخْبِرَ أَحَدًا.»",
+      "fr": "Yasmine dit : « Peut-être que Colette est revenue de la campagne sans prévenir personne. »",
+      "g": {
+       "أحدا": [
+        "personne",
+        "أَحَدٌ",
+        "n",
+        "un"
+       ]
+      }
+     },
+     {
+      "ar": "أَخْرَجَ سَمِيرٌ هَاتِفَهُ لِيَتَّصِلَ بِجَدَّتِهِ، لَكِنَّ أُخْتَهُ مَنَعَتْهُ: «لَا! إِذَا كَانَ سِرًّا فَلَا يَجِبُ أَنْ تَعْرِفَ جَدَّتِي شَيْئًا الْآنَ.»",
+      "fr": "Samir sortit son téléphone pour appeler sa grand-mère, mais sa sœur l'en empêcha : « Non ! Si c'est un secret, mamie ne doit rien savoir pour l'instant. »",
+      "g": {
+       "تعرف": [
+        "sache",
+        "عَرَفَ",
+        "v",
+        "savoir"
+       ]
+      }
+     }
+    ],
+    [
+     {
+      "ar": "اتَّصَلَتْ يَاسْمِينُ بِسُعَادَ، وَبَعْدَ دَقِيقَةٍ كَتَبَتْ عَلَى وَرَقَةٍ: «شَارِعُ التُّفَّاحِ، رَقْمُ اثْنَيْ عَشَرَ.»",
+      "fr": "Yasmine appela Souad et, une minute plus tard, écrivit sur un papier : « Rue des Pommiers, numéro douze. »",
+      "g": {}
+     },
+     {
+      "ar": "قَالَ سَمِيرٌ: «الْغَدَاءُ غَدًا يَا يَاسْمِينُ! لَيْسَ عِنْدَنَا وَقْتٌ!»",
+      "fr": "Samir dit : « Le déjeuner, c'est demain, Yasmine ! Nous n'avons pas de temps à perdre ! »",
+      "g": {
+       "عندنا": [
+        "nous avons",
+        "عِنْدَ",
+        "r",
+        "chez"
+       ]
+      }
+     },
+     {
+      "ar": "رَكَضَا مَعًا نَحْوَ مَحَطَّةِ الْحَافِلَةِ.",
+      "fr": "Ils coururent ensemble vers l'arrêt de bus.",
+      "g": {
+       "محطة": [
+        "l'arrêt de",
+        "مَحَطَّةٌ",
+        "n",
+        "station"
+       ],
+       "الحافلة": [
+        "du bus",
+        "حَافِلَةٌ",
+        "n",
+        "bus"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ التَّاسِعُ: أَرْزَةٌ مِنْ ذَهَبٍ",
+   "titreFr": "Chapitre 9 : Un cèdre d'or"
+  }
+ ]
+}

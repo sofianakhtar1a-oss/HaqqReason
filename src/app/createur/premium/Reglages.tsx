@@ -220,7 +220,7 @@ export function ReglagesPremium({ config, modules, fonctions }: Props) {
         </p>
         <label className="mt-4 grid gap-1.5">
           <span className="etiquette">Phrase d&apos;accroche de la page Premium</span>
-          <input className="champ" maxLength={240} value={accroche} placeholder="Tout HaqqReason, sans limite : chaque histoire, chaque dictée, chaque outil, et les diplômes du Truchement." onChange={(e) => setAccroche(e.target.value)} />
+          <input className="champ" maxLength={240} value={accroche} placeholder="Tout HaqqReason, sans limite : chaque histoire, chaque dictée, chaque outil, et les diplômes du Polyglotte." onChange={(e) => setAccroche(e.target.value)} />
         </label>
       </section>
 

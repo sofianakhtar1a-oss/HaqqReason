@@ -1,0 +1,536 @@
+{
+  "id": "tx-b1-un-metier-d-autrefois",
+  "niveau": "B1",
+  "titre": "مِهْنَةٌ قَدِيمَةٌ",
+  "titreFr": "Un métier d'autrefois",
+  "phrases": [
+    {
+      "ar": "كَانَ جَدِّي حَدَّادًا فِي سُوقِ الْقَرْيَةِ.",
+      "fr": "Mon grand-père était forgeron au marché du village.",
+      "mots": [
+        {
+          "ar": "كَانَ",
+          "fr": "était",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "verbe d'état à l'accompli"
+        },
+        {
+          "ar": "جَدِّي",
+          "fr": "mon grand-père",
+          "role": "ism-kana",
+          "racine": "جدد",
+          "note": "sujet de كَانَ, nominatif ; ـِي = mon"
+        },
+        {
+          "ar": "حَدَّادًا",
+          "fr": "forgeron",
+          "role": "khabar-kana",
+          "racine": "حدد",
+          "note": "prédicat de كَانَ, accusatif ; schème فَعَّالٌ (métier)"
+        },
+        {
+          "ar": "فِي",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition"
+        },
+        {
+          "ar": "سُوقِ",
+          "fr": "le marché de",
+          "role": "majrour",
+          "racine": "سوق",
+          "note": "génitif ; premier terme d'annexion"
+        },
+        {
+          "ar": "الْقَرْيَةِ",
+          "fr": "le village",
+          "role": "moudaf-ilayh",
+          "racine": "قري",
+          "note": "génitif"
+        }
+      ],
+      "remarque": "كَانَ rend la phrase nominale passée : le sujet (جَدِّي) reste au nominatif, le prédicat (حَدَّادًا) passe à l'accusatif."
+    },
+    {
+      "ar": "كَانَ يَسْتَيْقِظُ قَبْلَ الْفَجْرِ وَيَفْتَحُ دُكَّانَهُ الصَّغِيرَ.",
+      "fr": "Il se réveillait avant l'aube et ouvrait sa petite boutique.",
+      "mots": [
+        {
+          "ar": "كَانَ",
+          "fr": "avait l'habitude",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "verbe d'état"
+        },
+        {
+          "ar": "يَسْتَيْقِظُ",
+          "fr": "de se réveiller",
+          "role": "khabar-kana",
+          "racine": "يقظ",
+          "note": "forme X, inaccompli"
+        },
+        {
+          "ar": "قَبْلَ",
+          "fr": "avant",
+          "role": "zarf",
+          "racine": "قبل",
+          "note": "complément de temps, accusatif"
+        },
+        {
+          "ar": "الْفَجْرِ",
+          "fr": "l'aube",
+          "role": "moudaf-ilayh",
+          "racine": "فجر",
+          "note": "génitif"
+        },
+        {
+          "ar": "وَيَفْتَحُ",
+          "fr": "et d'ouvrir",
+          "role": "khabar-kana",
+          "racine": "فتح",
+          "note": "second prédicat de كَانَ, coordonné"
+        },
+        {
+          "ar": "دُكَّانَهُ",
+          "fr": "sa boutique",
+          "role": "maf3oul",
+          "racine": "",
+          "note": "objet, accusatif ; mot d'origine persane"
+        },
+        {
+          "ar": "الصَّغِيرَ",
+          "fr": "petit",
+          "role": "na3t",
+          "racine": "صغر",
+          "note": "accusatif défini, comme دُكَّانَهُ"
+        }
+      ],
+      "remarque": "كَانَ + inaccompli : l'habitude dans le passé. Les deux verbes sont les prédicats de كَانَ."
+    },
+    {
+      "ar": "كَانَ يُشْعِلُ النَّارَ وَيَضَعُ الْحَدِيدَ فِيهَا حَتَّى يَحْمَرَّ.",
+      "fr": "Il allumait le feu et y mettait le fer jusqu'à ce qu'il devienne rouge.",
+      "mots": [
+        {
+          "ar": "كَانَ",
+          "fr": "avait l'habitude",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "verbe d'état"
+        },
+        {
+          "ar": "يُشْعِلُ",
+          "fr": "d'allumer",
+          "role": "khabar-kana",
+          "racine": "شعل",
+          "note": "forme IV"
+        },
+        {
+          "ar": "النَّارَ",
+          "fr": "le feu",
+          "role": "maf3oul",
+          "racine": "نور",
+          "note": "accusatif ; ن + ا + ر"
+        },
+        {
+          "ar": "وَيَضَعُ",
+          "fr": "et de mettre",
+          "role": "khabar-kana",
+          "racine": "وضع",
+          "note": "inaccompli ; le و initial tombe à l'inaccompli"
+        },
+        {
+          "ar": "الْحَدِيدَ",
+          "fr": "le fer",
+          "role": "maf3oul",
+          "racine": "حدد",
+          "note": "accusatif"
+        },
+        {
+          "ar": "فِيهَا",
+          "fr": "dedans",
+          "role": "harf",
+          "racine": "",
+          "note": "فِي + ـهَا ; reprend النَّارَ"
+        },
+        {
+          "ar": "حَتَّى",
+          "fr": "jusqu'à ce que",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction + subjonctif"
+        },
+        {
+          "ar": "يَحْمَرَّ",
+          "fr": "il devienne rouge",
+          "role": "verbe",
+          "racine": "حمر",
+          "note": "forme IX (couleur), subjonctif"
+        }
+      ],
+      "remarque": "حَتَّى + subjonctif : « jusqu'à ce que » ; يَحْمَرَّ est au subjonctif (fatha sur la lettre doublée)."
+    },
+    {
+      "ar": "ثُمَّ كَانَ يَضْرِبُهُ بِالْمِطْرَقَةِ وَيَصْنَعُ مِنْهُ سَكَاكِينَ وَمَحَارِيثَ.",
+      "fr": "Puis il le frappait au marteau et en fabriquait des couteaux et des charrues.",
+      "mots": [
+        {
+          "ar": "ثُمَّ",
+          "fr": "puis",
+          "role": "harf",
+          "racine": "",
+          "note": "conjonction d'ordre"
+        },
+        {
+          "ar": "كَانَ",
+          "fr": "avait l'habitude",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "verbe d'état"
+        },
+        {
+          "ar": "يَضْرِبُهُ",
+          "fr": "de le frapper",
+          "role": "khabar-kana",
+          "racine": "ضرب",
+          "note": "ـهُ = lui (le fer)"
+        },
+        {
+          "ar": "بِالْمِطْرَقَةِ",
+          "fr": "avec le marteau",
+          "role": "majrour",
+          "racine": "طرق",
+          "note": "بِ d'instrument + génitif ; nom d'instrument (مِفْعَلَةٌ)"
+        },
+        {
+          "ar": "وَيَصْنَعُ",
+          "fr": "et d'en fabriquer",
+          "role": "khabar-kana",
+          "racine": "صنع",
+          "note": "coordonné"
+        },
+        {
+          "ar": "مِنْهُ",
+          "fr": "de lui",
+          "role": "harf",
+          "racine": "",
+          "note": "مِنْ + ـهُ"
+        },
+        {
+          "ar": "سَكَاكِينَ",
+          "fr": "des couteaux",
+          "role": "maf3oul",
+          "racine": "سكن",
+          "note": "diptote, accusatif ; pluriel de سِكِّينٌ"
+        },
+        {
+          "ar": "وَمَحَارِيثَ",
+          "fr": "et des charrues",
+          "role": "maf3oul",
+          "racine": "حرث",
+          "note": "diptote, accusatif ; pluriel de مِحْرَاثٌ"
+        }
+      ],
+      "remarque": "سَكَاكِينَ et مَحَارِيثَ sont des diptotes : fatha à l'accusatif, jamais de tanwîn."
+    },
+    {
+      "ar": "كَانَ الْفَلَّاحُونَ يَأْتُونَ إِلَيْهِ لِإِصْلَاحِ أَدَوَاتِهِمْ.",
+      "fr": "Les paysans venaient chez lui pour réparer leurs outils.",
+      "mots": [
+        {
+          "ar": "كَانَ",
+          "fr": "avaient l'habitude",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "verbe d'état"
+        },
+        {
+          "ar": "الْفَلَّاحُونَ",
+          "fr": "les paysans",
+          "role": "ism-kana",
+          "racine": "فلح",
+          "note": "pluriel masculin sain, nominatif (ـُونَ)"
+        },
+        {
+          "ar": "يَأْتُونَ",
+          "fr": "de venir",
+          "role": "khabar-kana",
+          "racine": "أتي",
+          "note": "inaccompli masc. pluriel"
+        },
+        {
+          "ar": "إِلَيْهِ",
+          "fr": "chez lui",
+          "role": "harf",
+          "racine": "",
+          "note": "إِلَى + ـهِ"
+        },
+        {
+          "ar": "لِإِصْلَاحِ",
+          "fr": "pour réparer",
+          "role": "majrour",
+          "racine": "صلح",
+          "note": "لِ + maṣdar de la forme IV, génitif"
+        },
+        {
+          "ar": "أَدَوَاتِهِمْ",
+          "fr": "leurs outils",
+          "role": "moudaf-ilayh",
+          "racine": "أدو",
+          "note": "génitif ; pluriel de أَدَاةٌ ; ـهِمْ = leur"
+        }
+      ],
+      "remarque": "لِإِصْلَاحِ : لِ + maṣdar au génitif exprime le but (« pour réparer »)."
+    },
+    {
+      "ar": "لَمْ يَكُنْ يَأْخُذُ مَالًا كَثِيرًا لِأَنَّهُ يُحِبُّ مُسَاعَدَةَ النَّاسِ.",
+      "fr": "Il ne prenait pas beaucoup d'argent parce qu'il aimait aider les gens.",
+      "mots": [
+        {
+          "ar": "لَمْ",
+          "fr": "ne ... pas",
+          "role": "harf",
+          "racine": "",
+          "note": "négation du passé, met l'apocopé"
+        },
+        {
+          "ar": "يَكُنْ",
+          "fr": "était",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "apocopé : le و médian disparaît"
+        },
+        {
+          "ar": "يَأْخُذُ",
+          "fr": "prenait",
+          "role": "khabar-kana",
+          "racine": "أخذ",
+          "note": "prédicat de يَكُنْ"
+        },
+        {
+          "ar": "مَالًا",
+          "fr": "de l'argent",
+          "role": "maf3oul",
+          "racine": "مول",
+          "note": "objet, accusatif indéfini"
+        },
+        {
+          "ar": "كَثِيرًا",
+          "fr": "beaucoup",
+          "role": "na3t",
+          "racine": "كثر",
+          "note": "accusatif"
+        },
+        {
+          "ar": "لِأَنَّهُ",
+          "fr": "parce qu'il",
+          "role": "harf",
+          "racine": "",
+          "note": "لِ + أَنَّ + ـهُ : le pronom est le sujet de أَنَّ"
+        },
+        {
+          "ar": "يُحِبُّ",
+          "fr": "aime",
+          "role": "khabar-inna",
+          "racine": "حبب",
+          "note": "prédicat de أَنَّ ; verbe sourd"
+        },
+        {
+          "ar": "مُسَاعَدَةَ",
+          "fr": "aider",
+          "role": "maf3oul",
+          "racine": "سعد",
+          "note": "maṣdar de la forme III, accusatif"
+        },
+        {
+          "ar": "النَّاسِ",
+          "fr": "les gens",
+          "role": "moudaf-ilayh",
+          "racine": "نوس",
+          "note": "génitif"
+        }
+      ],
+      "remarque": "لَمْ + inaccompli apocopé : يَكُنْ (sans voyelle finale) exprime la négation du passé."
+    },
+    {
+      "ar": "وَكَانَ أَهْلُ الْقَرْيَةِ يَقُولُونَ إِنَّ يَدَيْهِ مِنْ ذَهَبٍ.",
+      "fr": "Les gens du village disaient que ses mains étaient en or.",
+      "mots": [
+        {
+          "ar": "وَكَانَ",
+          "fr": "et",
+          "role": "verbe",
+          "racine": "كون",
+          "note": "verbe d'état"
+        },
+        {
+          "ar": "أَهْلُ",
+          "fr": "les gens de",
+          "role": "ism-kana",
+          "racine": "أهل",
+          "note": "sujet, nominatif ; premier terme d'annexion"
+        },
+        {
+          "ar": "الْقَرْيَةِ",
+          "fr": "le village",
+          "role": "moudaf-ilayh",
+          "racine": "قري",
+          "note": "génitif"
+        },
+        {
+          "ar": "يَقُولُونَ",
+          "fr": "disaient",
+          "role": "khabar-kana",
+          "racine": "قول",
+          "note": "inaccompli masc. pluriel"
+        },
+        {
+          "ar": "إِنَّ",
+          "fr": "que",
+          "role": "harf",
+          "racine": "",
+          "note": "après يَقُولُ, on utilise إِنَّ (avec kasra)"
+        },
+        {
+          "ar": "يَدَيْهِ",
+          "fr": "ses mains",
+          "role": "ism-inna",
+          "racine": "يدي",
+          "note": "duel à l'accusatif (ـَيْ) ; ـهِ = son"
+        },
+        {
+          "ar": "مِنْ",
+          "fr": "en",
+          "role": "harf",
+          "racine": "",
+          "note": "matière"
+        },
+        {
+          "ar": "ذَهَبٍ",
+          "fr": "or",
+          "role": "majrour",
+          "racine": "ذهب",
+          "note": "génitif indéfini"
+        }
+      ],
+      "remarque": "يَدَيْهِ مِنْ ذَهَبٍ : image pour dire « très habile ». يَدَانِ au duel devient يَدَيْ à l'accusatif."
+    },
+    {
+      "ar": "وَالْيَوْمَ نَشْتَرِي الْأَدَوَاتِ مِنَ الْمَحَلَّاتِ وَنَنْسَى هَذِهِ الْمِهْنَةَ.",
+      "fr": "Aujourd'hui nous achetons les outils dans les magasins et nous oublions ce métier.",
+      "mots": [
+        {
+          "ar": "وَالْيَوْمَ",
+          "fr": "et aujourd'hui",
+          "role": "zarf",
+          "racine": "يوم",
+          "note": "accusatif de temps"
+        },
+        {
+          "ar": "نَشْتَرِي",
+          "fr": "nous achetons",
+          "role": "verbe",
+          "racine": "شري",
+          "note": "forme VIII ; verbe défectueux"
+        },
+        {
+          "ar": "الْأَدَوَاتِ",
+          "fr": "les outils",
+          "role": "maf3oul",
+          "racine": "أدو",
+          "note": "accusatif pluriel féminin sain (ـَاتِ)"
+        },
+        {
+          "ar": "مِنَ",
+          "fr": "dans",
+          "role": "harf",
+          "racine": "",
+          "note": "مِنْ avant ال"
+        },
+        {
+          "ar": "الْمَحَلَّاتِ",
+          "fr": "les magasins",
+          "role": "majrour",
+          "racine": "حلل",
+          "note": "génitif ; pluriel de مَحَلٌّ"
+        },
+        {
+          "ar": "وَنَنْسَى",
+          "fr": "et nous oublions",
+          "role": "verbe",
+          "racine": "نسي",
+          "note": "inaccompli ; verbe défectueux"
+        },
+        {
+          "ar": "هَذِهِ",
+          "fr": "cette",
+          "role": "ism-ishara",
+          "racine": "",
+          "note": "démonstratif féminin"
+        },
+        {
+          "ar": "الْمِهْنَةَ",
+          "fr": "métier",
+          "role": "maf3oul",
+          "racine": "مهن",
+          "note": "objet, accusatif ; défini après هَذِهِ"
+        }
+      ],
+      "remarque": "Après هَذِهِ, le nom prend le cas de sa fonction : الْمِهْنَةَ est à l'accusatif car il est l'objet."
+    }
+  ],
+  "questions": [
+    {
+      "q": "Quel était le métier du grand-père ?",
+      "o": [
+        "Forgeron",
+        "Boulanger",
+        "Berger"
+      ],
+      "i": "Relis la première phrase.",
+      "e": "كَانَ جَدِّي حَدَّادًا : mon grand-père était forgeron."
+    },
+    {
+      "q": "Que faisait-il avec le fer et le feu ?",
+      "o": [
+        "Il chauffait le fer jusqu'à ce qu'il devienne rouge",
+        "Il faisait cuire le pain",
+        "Il fondait de l'argent"
+      ],
+      "i": "Lis la troisième phrase.",
+      "e": "حَتَّى يَحْمَرَّ : jusqu'à ce qu'il devienne rouge."
+    },
+    {
+      "q": "Qui venait le voir ?",
+      "o": [
+        "Les paysans",
+        "Les touristes",
+        "Les enfants de l'école"
+      ],
+      "i": "Regarde la cinquième phrase.",
+      "e": "كَانَ الْفَلَّاحُونَ يَأْتُونَ إِلَيْهِ."
+    },
+    {
+      "q": "Pourquoi ne prenait-il pas beaucoup d'argent ?",
+      "o": [
+        "Parce qu'il aimait aider les gens",
+        "Parce qu'il était très riche",
+        "Parce que le métier était facile"
+      ],
+      "i": "Cherche لِأَنَّهُ dans la sixième phrase.",
+      "e": "لِأَنَّهُ يُحِبُّ مُسَاعَدَةَ النَّاسِ : parce qu'il aime aider les gens."
+    },
+    {
+      "q": "Que veut dire « ses mains sont en or » ?",
+      "o": [
+        "Qu'il était très habile",
+        "Qu'il était très riche",
+        "Qu'il portait des bijoux"
+      ],
+      "i": "Pense à l'image : des mains qui réussissent tout.",
+      "e": "C'est une image pour dire que quelqu'un est très habile de ses mains."
+    }
+  ]
+}

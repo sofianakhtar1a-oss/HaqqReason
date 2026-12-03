@@ -1,0 +1,1397 @@
+{
+ "debut": 13,
+ "lexique": {
+  "ليون": [
+   "Lyon",
+   "لِيُونُ",
+   "np"
+  ],
+  "المطعم": [
+   "le restaurant",
+   "مَطْعَمٌ",
+   "n",
+   "restaurant"
+  ],
+  "صغيرة": [
+   "petite",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "الجدة": [
+   "la grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "نجاة": [
+   "Najat",
+   "نَجَاةُ",
+   "np"
+  ],
+  "أربعين": [
+   "quarante",
+   "أَرْبَعُونَ",
+   "n"
+  ],
+  "سنة": [
+   "ans",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "سمير": [
+   "Samir",
+   "سَمِيرٌ",
+   "np"
+  ],
+  "وأخته": [
+   "et sa sœur",
+   "أُخْتٌ",
+   "n",
+   "sœur"
+  ],
+  "الصحون": [
+   "les assiettes",
+   "صَحْنٌ",
+   "n",
+   "assiette"
+  ],
+  "كبير": [
+   "grand",
+   "كَبِيرٌ",
+   "a"
+  ],
+  "المرضى": [
+   "les malades",
+   "مَرِيضٌ",
+   "n",
+   "malade"
+  ],
+  "وهي": [
+   "et elle",
+   "هِيَ",
+   "p"
+  ],
+  "الدفتر": [
+   "le carnet",
+   "دَفْتَرٌ",
+   "n",
+   "carnet"
+  ],
+  "وهو": [
+   "et il",
+   "هُوَ",
+   "p"
+  ],
+  "يوم": [
+   "jour",
+   "يَوْمٌ",
+   "n"
+  ],
+  "المطبخ": [
+   "la cuisine",
+   "مَطْبَخٌ",
+   "n"
+  ],
+  "وكان": [
+   "et était",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "جدتي": [
+   "ma grand-mère",
+   "جَدَّةٌ",
+   "n",
+   "grand-mère"
+  ],
+  "قالت": [
+   "dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "وقالت": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "بصوت": [
+   "d'une voix",
+   "صَوْتٌ",
+   "n",
+   "voix"
+  ],
+  "بسرعة": [
+   "vite",
+   "سُرْعَةٌ",
+   "n",
+   "vitesse"
+  ],
+  "وضعت": [
+   "a posé",
+   "وَضَعَ",
+   "v",
+   "poser"
+  ],
+  "الأحد": [
+   "dimanche",
+   "أَحَدٌ",
+   "n",
+   "dimanche"
+  ],
+  "وقال": [
+   "et dit",
+   "قَالَ",
+   "v",
+   "dire"
+  ],
+  "وياسمين": [
+   "et Yasmine",
+   "يَاسْمِينُ",
+   "np"
+  ],
+  "الصندوق": [
+   "la caisse",
+   "صُنْدُوقٌ",
+   "n",
+   "caisse"
+  ],
+  "عيناها": [
+   "ses yeux",
+   "عَيْنٌ",
+   "n",
+   "œil"
+  ],
+  "كوليت": [
+   "Colette",
+   "كُولِيتُ",
+   "np"
+  ],
+  "صديقتي": [
+   "mon amie",
+   "صَدِيقَةٌ",
+   "n",
+   "amie"
+  ],
+  "السيد": [
+   "Monsieur",
+   "سَيِّدٌ",
+   "n",
+   "monsieur"
+  ],
+  "هنري": [
+   "Henri",
+   "هَنْرِي",
+   "np"
+  ],
+  "بالفرنسية": [
+   "en français",
+   "فَرَنْسِيَّةٌ",
+   "n",
+   "français"
+  ],
+  "فتحت": [
+   "ouvrit",
+   "فَتَحَ",
+   "v",
+   "ouvrir"
+  ],
+  "صغيرا": [
+   "petit",
+   "صَغِيرٌ",
+   "a",
+   "petit"
+  ],
+  "الشارع": [
+   "la rue",
+   "شَارِعٌ",
+   "n",
+   "rue"
+  ],
+  "طاولات": [
+   "tables",
+   "طَاوِلَةٌ",
+   "n",
+   "table"
+  ],
+  "كنت": [
+   "j'étais",
+   "كَانَ",
+   "v",
+   "être"
+  ],
+  "أول": [
+   "première",
+   "أَوَّلُ",
+   "a",
+   "premier"
+  ],
+  "طعام": [
+   "repas",
+   "طَعَامٌ",
+   "n",
+   "nourriture"
+  ],
+  "اليوم": [
+   "aujourd'hui",
+   "يَوْمٌ",
+   "n",
+   "jour"
+  ],
+  "كتب": [
+   "écrivit",
+   "كَتَبَ",
+   "v",
+   "écrire"
+  ],
+  "وقد": [
+   "et",
+   "قَدْ",
+   "x"
+  ],
+  "الباب": [
+   "la porte",
+   "بَابٌ",
+   "n",
+   "porte"
+  ],
+  "بدأت": [
+   "se mit à",
+   "بَدَأَ",
+   "v",
+   "commencer"
+  ],
+  "أمها": [
+   "sa mère",
+   "أُمٌّ",
+   "n",
+   "mère"
+  ],
+  "ضحكت": [
+   "rit",
+   "ضَحِكَ",
+   "v",
+   "rire"
+  ],
+  "تأكل": [
+   "a mangé",
+   "أَكَلَ",
+   "v",
+   "manger"
+  ],
+  "بجانبها": [
+   "à côté d'elle",
+   "جَانِبٌ",
+   "n",
+   "côté"
+  ],
+  "أمامها": [
+   "devant elle",
+   "أَمَامَ",
+   "r",
+   "devant"
+  ],
+  "بهدوء": [
+   "doucement",
+   "هُدُوءٌ",
+   "n",
+   "calme"
+  ],
+  "بيدين": [
+   "avec deux mains",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "جديدة": [
+   "nouvelle",
+   "جَدِيدٌ",
+   "a",
+   "nouveau"
+  ],
+  "الكبة": [
+   "le kibbé",
+   "كِبَّةٌ",
+   "n",
+   "kibbé"
+  ],
+  "ولكن": [
+   "mais",
+   "لَكِنَّ",
+   "x"
+  ],
+  "اللحظة": [
+   "le moment",
+   "لَحْظَةٌ",
+   "n",
+   "moment"
+  ],
+  "تحمل": [
+   "portant",
+   "حَمَلَ",
+   "v",
+   "porter"
+  ],
+  "الوصفات": [
+   "les recettes",
+   "وَصْفَةٌ",
+   "n",
+   "recette"
+  ],
+  "الملح": [
+   "le sel",
+   "مِلْحٌ",
+   "n",
+   "sel"
+  ],
+  "الأخ": [
+   "le frère",
+   "أَخٌ",
+   "n",
+   "frère"
+  ],
+  "الطاولة": [
+   "la table",
+   "طَاوِلَةٌ",
+   "n",
+   "table"
+  ],
+  "مارسيل": [
+   "Marcel",
+   "مَارْسِيلُ",
+   "np"
+  ],
+  "صندوقا": [
+   "une caisse",
+   "صُنْدُوقٌ",
+   "n",
+   "caisse"
+  ],
+  "أستطيع": [
+   "je peux",
+   "اِسْتَطَاعَ",
+   "v",
+   "pouvoir"
+  ],
+  "الظهر": [
+   "midi",
+   "ظُهْرٌ",
+   "n",
+   "midi"
+  ],
+  "بيتا": [
+   "une maison",
+   "بَيْتٌ",
+   "n",
+   "maison"
+  ],
+  "وفجأة": [
+   "et soudain",
+   "فَجْأَةً",
+   "d"
+  ],
+  "انفتح": [
+   "s'ouvrit",
+   "اِنْفَتَحَ",
+   "v",
+   "s'ouvrir"
+  ],
+  "سيدة": [
+   "une dame",
+   "سَيِّدَةٌ",
+   "n",
+   "dame"
+  ],
+  "عجوز": [
+   "âgée",
+   "عَجُوزٌ",
+   "a",
+   "vieux"
+  ],
+  "كثيرا": [
+   "beaucoup",
+   "كَثِيرٌ",
+   "a",
+   "beaucoup"
+  ],
+  "رائحة": [
+   "une odeur de",
+   "رَائِحَةٌ",
+   "n",
+   "odeur"
+  ],
+  "الأخضر": [
+   "vert",
+   "أَخْضَرُ",
+   "a",
+   "vert"
+  ],
+  "نظرت": [
+   "regarda",
+   "نَظَرَ",
+   "v",
+   "regarder"
+  ],
+  "طويلة": [
+   "long",
+   "طَوِيلٌ",
+   "a",
+   "long"
+  ],
+  "بدأ": [
+   "a commencé",
+   "بَدَأَ",
+   "v",
+   "commencer"
+  ],
+  "جاء": [
+   "sont venus",
+   "جَاءَ",
+   "v",
+   "venir"
+  ],
+  "الطاولات": [
+   "les tables",
+   "طَاوِلَةٌ",
+   "n",
+   "table"
+  ],
+  "ببطء": [
+   "lentement",
+   "بُطْءٌ",
+   "n",
+   "lenteur"
+  ],
+  "وعلى": [
+   "et sur",
+   "عَلَى",
+   "r"
+  ],
+  "سنوات": [
+   "des années",
+   "سَنَةٌ",
+   "n",
+   "année"
+  ],
+  "هدية": [
+   "un cadeau",
+   "هَدِيَّةٌ",
+   "n",
+   "cadeau"
+  ],
+  "الوقت": [
+   "le moment",
+   "وَقْتٌ",
+   "n",
+   "temps"
+  ],
+  "وابتسمت": [
+   "et sourit",
+   "اِبْتَسَمَ",
+   "v",
+   "sourire"
+  ],
+  "ابتسامة": [
+   "un sourire",
+   "اِبْتِسَامَةٌ",
+   "n",
+   "sourire"
+  ],
+  "استيقظ": [
+   "se réveilla",
+   "اِسْتَيْقَظَ",
+   "v",
+   "se réveiller"
+  ],
+  "البصل": [
+   "de l'oignon",
+   "بَصَلٌ",
+   "n",
+   "oignon"
+  ],
+  "والثوم": [
+   "et de l'ail",
+   "ثُومٌ",
+   "n",
+   "ail"
+  ],
+  "الفجر": [
+   "l'aube",
+   "فَجْرٌ",
+   "n",
+   "aube"
+  ],
+  "لبست": [
+   "avait mis",
+   "لَبِسَ",
+   "v",
+   "porter"
+  ],
+  "مئزرها": [
+   "son tablier",
+   "مِئْزَرٌ",
+   "n",
+   "tablier"
+  ],
+  "الأبيض": [
+   "blanc",
+   "أَبْيَضُ",
+   "a",
+   "blanc"
+  ],
+  "قدر": [
+   "une marmite",
+   "قِدْرٌ",
+   "n",
+   "marmite"
+  ],
+  "جبال": [
+   "des montagnes",
+   "جَبَلٌ",
+   "n",
+   "montagne"
+  ],
+  "الخضار": [
+   "de légumes",
+   "خُضَارٌ",
+   "n",
+   "légumes"
+  ],
+  "هادئ": [
+   "calme",
+   "هَادِئٌ",
+   "a",
+   "calme"
+  ],
+  "بدون": [
+   "sans",
+   "دُونَ",
+   "r",
+   "sans"
+  ],
+  "سأطبخ": [
+   "je cuisinerai",
+   "طَبَخَ",
+   "v",
+   "cuisiner"
+  ],
+  "قلبي": [
+   "mon cœur",
+   "قَلْبٌ",
+   "n",
+   "cœur"
+  ],
+  "كما": [
+   "comme",
+   "كَمَا",
+   "c"
+  ],
+  "أفعل": [
+   "je faisais",
+   "فَعَلَ",
+   "v",
+   "faire"
+  ],
+  "صعبا": [
+   "difficile",
+   "صَعْبٌ",
+   "a",
+   "difficile"
+  ],
+  "يسكتا": [
+   "se taire",
+   "سَكَتَ",
+   "v",
+   "se taire"
+  ],
+  "تقطع": [
+   "hacher",
+   "قَطَّعَ",
+   "v",
+   "couper"
+  ],
+  "البقدونس": [
+   "le persil",
+   "بَقْدُونِسٌ",
+   "n",
+   "persil"
+  ],
+  "للتبولة": [
+   "pour le taboulé",
+   "تَبُّولَةٌ",
+   "n",
+   "taboulé"
+  ],
+  "ويداها": [
+   "et ses mains",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "تتحركان": [
+   "bougeant",
+   "تَحَرَّكَ",
+   "v",
+   "bouger"
+  ],
+  "توقفت": [
+   "s'arrêta",
+   "تَوَقَّفَ",
+   "v",
+   "s'arrêter"
+  ],
+  "ملعقتان": [
+   "deux cuillères",
+   "مِلْعَقَةٌ",
+   "n",
+   "cuillère"
+  ],
+  "تذكرت": [
+   "je me suis souvenue",
+   "تَذَكَّرَ",
+   "v",
+   "se souvenir"
+  ],
+  "أظن": [
+   "je croyais",
+   "ظَنَّ",
+   "v",
+   "penser"
+  ],
+  "أنني": [
+   "que je",
+   "أَنَّ",
+   "c"
+  ],
+  "الطبخ": [
+   "cuisiner",
+   "طَبْخٌ",
+   "n",
+   "cuisine"
+  ],
+  "يدي": [
+   "mes mains",
+   "يَدٌ",
+   "n",
+   "main"
+  ],
+  "طوال": [
+   "pendant tout",
+   "طَوَالَ",
+   "r"
+  ],
+  "بساعة": [
+   "d'une heure",
+   "سَاعَةٌ",
+   "n",
+   "heure"
+  ],
+  "دق": [
+   "frappa",
+   "دَقَّ",
+   "v",
+   "frapper"
+  ],
+  "ضيف": [
+   "invité",
+   "ضَيْفٌ",
+   "n",
+   "invité"
+  ],
+  "امتلأ": [
+   "s'était rempli",
+   "اِمْتَلَأَ",
+   "v",
+   "se remplir"
+  ],
+  "بالناس": [
+   "de monde",
+   "نَاسٌ",
+   "n",
+   "gens"
+  ],
+  "الجيران": [
+   "les voisins",
+   "جَارٌ",
+   "n",
+   "voisin"
+  ],
+  "والأصدقاء": [
+   "et les amis",
+   "صَدِيقٌ",
+   "n",
+   "ami"
+  ],
+  "وجاء": [
+   "et vint",
+   "جَاءَ",
+   "v",
+   "venir"
+  ],
+  "وسعاد": [
+   "et Souad",
+   "سُعَادُ",
+   "np"
+  ],
+  "يبتسم": [
+   "souriant",
+   "اِبْتَسَمَ",
+   "v",
+   "sourire"
+  ],
+  "غامضة": [
+   "mystérieux",
+   "غَامِضٌ",
+   "a",
+   "mystérieux"
+  ],
+  "تملأ": [
+   "remplissaient",
+   "مَلَأَ",
+   "v",
+   "remplir"
+  ],
+  "كبة": [
+   "du kibbé",
+   "كِبَّةٌ",
+   "n",
+   "kibbé"
+  ],
+  "وتبولة": [
+   "et du taboulé",
+   "تَبُّولَةٌ",
+   "n",
+   "taboulé"
+  ],
+  "وحمص": [
+   "et du houmous",
+   "حُمُّصٌ",
+   "n",
+   "houmous"
+  ],
+  "وورق": [
+   "et des feuilles de",
+   "وَرَقٌ",
+   "n",
+   "feuille"
+  ],
+  "عنب": [
+   "vigne",
+   "عِنَبٌ",
+   "n",
+   "raisin"
+  ],
+  "ومناقيش": [
+   "et des manakish",
+   "مَنْقُوشَةٌ",
+   "n",
+   "manakish"
+  ],
+  "ساخنة": [
+   "chauds",
+   "سَاخِنٌ",
+   "a",
+   "chaud"
+  ],
+  "لطيفة": [
+   "aimable",
+   "لَطِيفٌ",
+   "a",
+   "aimable"
+  ],
+  "آكل": [
+   "ai mangé",
+   "أَكَلَ",
+   "v",
+   "manger"
+  ],
+  "بهذا": [
+   "avec ce",
+   "هَذَا",
+   "t",
+   "ce"
+  ],
+  "الطعم": [
+   "goût",
+   "طَعْمٌ",
+   "n",
+   "goût"
+  ],
+  "رجل": [
+   "un homme",
+   "رَجُلٌ",
+   "n",
+   "homme"
+  ],
+  "يشعرني": [
+   "me donne l'impression",
+   "أَشْعَرَ",
+   "v",
+   "faire sentir"
+  ],
+  "بأنني": [
+   "que je suis",
+   "أَنَّ",
+   "c"
+  ],
+  "بيت": [
+   "maison de",
+   "بَيْتٌ",
+   "n",
+   "maison"
+  ],
+  "حولها": [
+   "autour d'elle",
+   "حَوْلَ",
+   "r",
+   "autour"
+  ],
+  "بفخر": [
+   "avec fierté",
+   "فَخْرٌ",
+   "n",
+   "fierté"
+  ],
+  "جدكما": [
+   "votre grand-père",
+   "جَدٌّ",
+   "n",
+   "grand-père"
+  ],
+  "لفرح": [
+   "il serait heureux",
+   "فَرِحَ",
+   "v",
+   "se réjouir"
+  ],
+  "الجميع": [
+   "tout le monde",
+   "جَمِيعٌ",
+   "n",
+   "tous"
+  ],
+  "يأكلون": [
+   "manger",
+   "أَكَلَ",
+   "v",
+   "manger"
+  ],
+  "الحلوى": [
+   "le dessert",
+   "حَلْوَى",
+   "n",
+   "dessert"
+  ],
+  "وقفت": [
+   "se leva",
+   "وَقَفَ",
+   "v",
+   "se lever"
+  ],
+  "رئيسة": [
+   "la présidente de",
+   "رَئِيسَةٌ",
+   "n",
+   "présidente"
+  ],
+  "الجمعية": [
+   "l'association",
+   "جَمْعِيَّةٌ",
+   "n",
+   "association"
+  ],
+  "شكرا": [
+   "merci",
+   "شُكْرٌ",
+   "n",
+   "remerciement"
+  ],
+  "لنجاة": [
+   "à Najat",
+   "نَجَاةُ",
+   "np"
+  ],
+  "ولعائلتها": [
+   "et à sa famille",
+   "عَائِلَةٌ",
+   "n",
+   "famille"
+  ],
+  "جمعنا": [
+   "nous avons récolté",
+   "جَمَعَ",
+   "v",
+   "rassembler"
+  ],
+  "مالا": [
+   "de l'argent",
+   "مَالٌ",
+   "n",
+   "argent"
+  ],
+  "للأطفال": [
+   "pour les enfants",
+   "طِفْلٌ",
+   "n",
+   "enfant"
+  ],
+  "فصفق": [
+   "et applaudit",
+   "صَفَّقَ",
+   "v",
+   "applaudir"
+  ],
+  "طويلا": [
+   "longuement",
+   "طَوِيلٌ",
+   "a",
+   "long"
+  ],
+  "باب": [
+   "porte de",
+   "بَابٌ",
+   "n",
+   "porte"
+  ],
+  "ودخلت": [
+   "et entra",
+   "دَخَلَ",
+   "v",
+   "entrer"
+  ],
+  "خشبيا": [
+   "en bois",
+   "خَشَبِيٌّ",
+   "a",
+   "en bois"
+  ],
+  "سكت": [
+   "se tut",
+   "سَكَتَ",
+   "v",
+   "se taire"
+  ],
+  "مكانها": [
+   "sa place",
+   "مَكَانٌ",
+   "n",
+   "endroit"
+  ],
+  "واتسعت": [
+   "et s'écarquillèrent",
+   "اِتَّسَعَ",
+   "v",
+   "s'élargir"
+  ],
+  "اجلسي": [
+   "assieds-toi",
+   "جَلَسَ",
+   "v",
+   "s'asseoir"
+  ],
+  "فضلك": [
+   "ta bonté",
+   "فَضْلٌ",
+   "n",
+   "faveur"
+  ],
+  "نادت": [
+   "appela",
+   "نَادَى",
+   "v",
+   "appeler"
+  ],
+  "سميرا": [
+   "Samir",
+   "سَمِيرٌ",
+   "np"
+  ],
+  "فوقفا": [
+   "et se placèrent",
+   "وَقَفَ",
+   "v",
+   "se tenir debout"
+  ],
+  "وأخرجت": [
+   "et sortit",
+   "أَخْرَجَ",
+   "v",
+   "sortir"
+  ],
+  "مرتجفتين": [
+   "tremblantes",
+   "مُرْتَجِفٌ",
+   "a",
+   "tremblant"
+  ],
+  "ووضعته": [
+   "et le posa",
+   "وَضَعَ",
+   "v",
+   "poser"
+  ],
+  "دفترك": [
+   "ton carnet",
+   "دَفْتَرٌ",
+   "n",
+   "carnet"
+  ],
+  "أصلحناه": [
+   "nous l'avons réparé",
+   "أَصْلَحَ",
+   "v",
+   "réparer"
+  ],
+  "وجملناه": [
+   "et embelli",
+   "جَمَّلَ",
+   "v",
+   "embellir"
+  ],
+  "ليعيش": [
+   "pour qu'il vive",
+   "عَاشَ",
+   "v",
+   "vivre"
+  ],
+  "أخرى": [
+   "de plus",
+   "آخَرُ",
+   "a",
+   "autre"
+  ],
+  "تتكلم": [
+   "parla",
+   "تَكَلَّمَ",
+   "v",
+   "parler"
+  ],
+  "الغلاف": [
+   "la couverture",
+   "غِلَافٌ",
+   "n",
+   "couverture"
+  ],
+  "ولمست": [
+   "et toucha",
+   "لَمَسَ",
+   "v",
+   "toucher"
+  ],
+  "بأصابعها": [
+   "du bout des doigts",
+   "إِصْبَعٌ",
+   "n",
+   "doigt"
+  ],
+  "خط": [
+   "l'écriture de",
+   "خَطٌّ",
+   "n",
+   "écriture"
+  ],
+  "القديم": [
+   "ancienne",
+   "قَدِيمٌ",
+   "a",
+   "ancien"
+  ],
+  "رأت": [
+   "vit",
+   "رَأَى",
+   "v",
+   "voir"
+  ],
+  "صفحة": [
+   "page",
+   "صَفْحَةٌ",
+   "n",
+   "page"
+  ],
+  "والعربية": [
+   "et en arabe",
+   "عَرَبِيَّةٌ",
+   "n",
+   "arabe"
+  ],
+  "جعلت": [
+   "a fait",
+   "جَعَلَ",
+   "v",
+   "faire"
+  ],
+  "ومني": [
+   "et de moi",
+   "مِنْ",
+   "r",
+   "de"
+  ],
+  "أختا": [
+   "une sœur",
+   "أُخْتٌ",
+   "n",
+   "sœur"
+  ]
+ },
+ "pages": [
+  {
+   "p": [
+    [
+     {
+      "ar": "اسْتَيْقَظَ سَمِيرٌ يَوْمَ الْأَحَدِ عَلَى رَائِحَةِ الْبَصَلِ وَالثُّومِ.",
+      "fr": "Le dimanche, Samir se réveilla à l'odeur de l'oignon et de l'ail.",
+      "g": {}
+     },
+     {
+      "ar": "كَانَتِ الْجَدَّةُ فِي الْمَطْبَخِ مُنْذُ الْفَجْرِ، وَقَدْ لَبِسَتْ مِئْزَرَهَا الْأَبْيَضَ.",
+      "fr": "La grand-mère était dans la cuisine depuis l'aube, et elle avait mis son tablier blanc.",
+      "g": {}
+     },
+     {
+      "ar": "أَمَامَهَا قِدْرٌ كَبِيرٌ، وَعَلَى الطَّاوِلَةِ جِبَالٌ مِنَ الْخُضَارِ.",
+      "fr": "Devant elle, il y avait une grande marmite, et sur la table, des montagnes de légumes.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "قَالَتْ بِصَوْتٍ هَادِئٍ: «بِدُونِ الدَّفْتَرِ، سَأَطْبُخُ مِنْ قَلْبِي كَمَا كُنْتُ أَفْعَلُ دَائِمًا.»",
+      "fr": "Elle dit d'une voix calme : « Sans le carnet, je cuisinerai avec mon cœur, comme je l'ai toujours fait. »",
+      "g": {}
+     },
+     {
+      "ar": "وَكَانَ صَعْبًا جِدًّا عَلَى الْأَخِ وَأُخْتِهِ أَنْ يَسْكُتَا.",
+      "fr": "Et il était très difficile pour le frère et la sœur de se taire.",
+      "g": {}
+     },
+     {
+      "ar": "بَدَأَتِ الْجَدَّةُ تُقَطِّعُ الْبَقْدُونِسَ لِلتَّبُّولَةِ، وَيَدَاهَا تَتَحَرَّكَانِ بِسُرْعَةٍ.",
+      "fr": "La grand-mère se mit à hacher le persil pour le taboulé, ses mains bougeant vite.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "وَفَجْأَةً تَوَقَّفَتْ وَابْتَسَمَتْ: «مِلْعَقَتَانِ مِنَ الْمِلْحِ فِي الْكِبَّةِ! لَقَدْ تَذَكَّرْتُ!»",
+      "fr": "Soudain, elle s'arrêta et sourit : « Deux cuillères de sel dans le kibbé ! Je m'en souviens ! »",
+      "g": {}
+     },
+     {
+      "ar": "ضَحِكَتْ: «كُنْتُ أَظُنُّ أَنَّنِي لَا أَسْتَطِيعُ الطَّبْخَ دُونَ الدَّفْتَرِ، وَلَكِنَّ الْوَصْفَاتِ كَانَتْ فِي يَدَيَّ طَوَالَ الْوَقْتِ!»",
+      "fr": "Elle rit : « Je croyais ne pas pouvoir cuisiner sans le carnet, mais les recettes étaient dans mes mains depuis toujours ! »",
+      "g": {
+       "الوقت": [
+        "le temps",
+        "وَقْتٌ",
+        "n",
+        "temps"
+       ]
+      }
+     },
+     {
+      "ar": "قَبْلَ الظُّهْرِ بِسَاعَةٍ دَقَّ أَوَّلُ ضَيْفٍ الْبَابَ.",
+      "fr": "Une heure avant midi, le premier invité frappa à la porte.",
+      "g": {
+       "أول": [
+        "premier",
+        "أَوَّلُ",
+        "a",
+        "premier"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الثَّالِثَ عَشَرَ: صَبَاحُ الْأَحَدِ",
+   "titreFr": "Chapitre 13 : Dimanche matin"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "عِنْدَ الظُّهْرِ امْتَلَأَ الْمَطْعَمُ بِالنَّاسِ، حَتَّى وُضِعَتْ طَاوِلَاتٌ جَدِيدَةٌ فِي الشَّارِعِ.",
+      "fr": "À midi, le restaurant s'était rempli de monde, au point qu'on dut installer de nouvelles tables dans la rue.",
+      "g": {
+       "وضعت": [
+        "ont été installées",
+        "وَضَعَ",
+        "v",
+        "poser"
+       ],
+       "جديدة": [
+        "nouvelles",
+        "جَدِيدٌ",
+        "a",
+        "nouveau"
+       ]
+      }
+     },
+     {
+      "ar": "جَاءَ الْجِيرَانُ وَالْأَصْدِقَاءُ، وَجَاءَ السَّيِّدُ هَنْرِي وَسُعَادُ، وَجَاءَ مَارْسِيلُ وَهُوَ يَبْتَسِمُ ابْتِسَامَةً غَامِضَةً.",
+      "fr": "Les voisins et les amis vinrent, Monsieur Henri et Souad vinrent, et Marcel vint aussi, avec un sourire mystérieux.",
+      "g": {}
+     },
+     {
+      "ar": "كَانَتِ الصُّحُونُ تَمْلَأُ الطَّاوِلَاتِ: كِبَّةٌ وَتَبُّولَةٌ وَحُمُّصٌ وَوَرَقُ عِنَبٍ وَمَنَاقِيشُ سَاخِنَةٌ.",
+      "fr": "Les assiettes remplissaient les tables : kibbé, taboulé, houmous, feuilles de vigne farcies et manakish chauds.",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "قَالَتْ سَيِّدَةٌ لَطِيفَةٌ وَهِيَ تَأْكُلُ: «لَمْ آكُلْ كِبَّةً بِهَذَا الطَّعْمِ مُنْذُ سَنَوَاتٍ طَوِيلَةٍ!»",
+      "fr": "Une dame aimable dit en mangeant : « Je n'ai pas mangé de kibbé avec un tel goût depuis de longues années ! »",
+      "g": {
+       "تأكل": [
+        "mangeant",
+        "أَكَلَ",
+        "v",
+        "manger"
+       ],
+       "طويلة": [
+        "longues",
+        "طَوِيلٌ",
+        "a",
+        "long"
+       ]
+      }
+     },
+     {
+      "ar": "وَقَالَ رَجُلٌ عَجُوزٌ: «هَذَا طَعَامٌ يُشْعِرُنِي بِأَنَّنِي فِي بَيْتِ جَدَّتِي.»",
+      "fr": "Et un vieil homme dit : « Cette cuisine me donne l'impression d'être chez ma grand-mère. »",
+      "g": {
+       "عجوز": [
+        "âgé",
+        "عَجُوزٌ",
+        "a",
+        "vieux"
+       ]
+      }
+     },
+     {
+      "ar": "نَظَرَتِ الْجَدَّةُ حَوْلَهَا بِفَخْرٍ، وَقَالَتْ بِهُدُوءٍ: «لَوْ كَانَ جَدُّكُمَا هُنَا لَفَرِحَ كَثِيرًا.»",
+      "fr": "La grand-mère regarda autour d'elle avec fierté et dit doucement : « Si votre grand-père était ici, il serait si heureux. »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "عِنْدَمَا بَدَأَ الْجَمِيعُ يَأْكُلُونَ الْحَلْوَى، وَقَفَتْ رَئِيسَةُ الْجَمْعِيَّةِ وَقَالَتْ: «شُكْرًا لِنَجَاةَ وَلِعَائِلَتِهَا!",
+      "fr": "Quand tout le monde commença à manger le dessert, la présidente de l'association se leva et dit : « Merci à Najat et à sa famille !",
+      "g": {}
+     },
+     {
+      "ar": "جَمَعْنَا الْيَوْمَ مَالًا كَثِيرًا لِلْأَطْفَالِ الْمَرْضَى.»",
+      "fr": "Nous avons récolté aujourd'hui beaucoup d'argent pour les enfants malades. »",
+      "g": {}
+     },
+     {
+      "ar": "فَصَفَّقَ الْجَمِيعُ طَوِيلًا.",
+      "fr": "Et tout le monde applaudit longuement.",
+      "g": {}
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الرَّابِعَ عَشَرَ: الْغَدَاءُ الْكَبِيرُ",
+   "titreFr": "Chapitre 14 : Le grand déjeuner"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "فِي تِلْكَ اللَّحْظَةِ انْفَتَحَ بَابُ الْمَطْعَمِ، وَدَخَلَتْ سَيِّدَةٌ عَجُوزٌ تَحْمِلُ صُنْدُوقًا خَشَبِيًّا صَغِيرًا.",
+      "fr": "À ce moment-là, la porte du restaurant s'ouvrit, et une vieille dame entra, portant une petite boîte en bois.",
+      "g": {
+       "صندوقا": [
+        "une boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ]
+      }
+     },
+     {
+      "ar": "سَكَتَ الْجَمِيعُ. وَقَفَتْ نَجَاةُ مِنْ مَكَانِهَا، وَاتَّسَعَتْ عَيْنَاهَا.",
+      "fr": "Tout le monde se tut. Najat se leva de sa place, les yeux écarquillés.",
+      "g": {}
+     },
+     {
+      "ar": "«كُولِيتُ؟ هَلْ هَذِهِ أَنْتِ؟»",
+      "fr": "« Colette ? Est-ce vraiment toi ? »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "ضَحِكَتْ كُولِيتُ وَقَالَتْ: «يَا نَجَاةُ، اجْلِسِي مِنْ فَضْلِكِ. عِنْدِي لَكِ هَدِيَّةٌ صَغِيرَةٌ.»",
+      "fr": "Colette rit et dit : « Najat, assieds-toi, s'il te plaît. J'ai un petit cadeau pour toi. »",
+      "g": {}
+     },
+     {
+      "ar": "نَادَتْ كُولِيتُ سَمِيرًا وَيَاسْمِينَ، فَوَقَفَا بِجَانِبِهَا.",
+      "fr": "Colette appela Samir et Yasmine, qui se placèrent à côté d'elle.",
+      "g": {}
+     },
+     {
+      "ar": "فَتَحَتْ كُولِيتُ الصُّنْدُوقَ وَأَخْرَجَتِ الدَّفْتَرَ بِيَدَيْنِ مُرْتَجِفَتَيْنِ، وَوَضَعَتْهُ بَيْنَ يَدَيْ نَجَاةَ.",
+      "fr": "Colette ouvrit la boîte, sortit le carnet de ses mains tremblantes et le posa entre les mains de Najat.",
+      "g": {
+       "الصندوق": [
+        "la boîte",
+        "صُنْدُوقٌ",
+        "n",
+        "boîte"
+       ],
+       "يدي": [
+        "les mains de",
+        "يَدٌ",
+        "n",
+        "main"
+       ]
+      }
+     },
+     {
+      "ar": "«دَفْتَرُكِ يَا صَدِيقَتِي. لَقَدْ أَصْلَحْنَاهُ وَجَمَّلْنَاهُ لِيَعِيشَ أَرْبَعِينَ سَنَةً أُخْرَى.»",
+      "fr": "« Ton carnet, mon amie. Nous l'avons réparé et embelli pour qu'il vive quarante ans de plus. »",
+      "g": {}
+     }
+    ],
+    [
+     {
+      "ar": "لَمْ تَتَكَلَّمْ نَجَاةُ. فَتَحَتِ الْغِلَافَ الْأَخْضَرَ بِبُطْءٍ، وَلَمَسَتْ بِأَصَابِعِهَا خَطَّ أُمِّهَا الْقَدِيمَ.",
+      "fr": "Najat ne dit rien. Elle ouvrit lentement la couverture verte et toucha du bout des doigts l'ancienne écriture de sa mère.",
+      "g": {}
+     },
+     {
+      "ar": "ثُمَّ رَأَتْ صَفْحَةً جَدِيدَةً فِي أَوَّلِ الدَّفْتَرِ، كُتِبَ عَلَيْهَا بِالْفَرَنْسِيَّةِ وَالْعَرَبِيَّةِ:",
+      "fr": "Puis elle vit une page nouvelle au début du carnet, sur laquelle on avait écrit en français et en arabe :",
+      "g": {
+       "كتب": [
+        "a été écrit",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ],
+       "أول": [
+        "le début de",
+        "أَوَّلُ",
+        "n",
+        "début"
+       ]
+      }
+     },
+     {
+      "ar": "«إِلَى نَجَاةَ، الَّتِي جَعَلَتْ مِنْ لِيُونَ بَيْتًا، وَمِنِّي أُخْتًا.»",
+      "fr": "« À Najat, qui a fait de Lyon une maison, et de moi une sœur. »",
+      "g": {}
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الْخَامِسَ عَشَرَ: هَدِيَّةُ كُولِيتَ",
+   "titreFr": "Chapitre 15 : Le cadeau de Colette"
+  }
+ ]
+}

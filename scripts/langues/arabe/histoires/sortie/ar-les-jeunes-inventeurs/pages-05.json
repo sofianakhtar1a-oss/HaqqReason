@@ -1,0 +1,1914 @@
+{
+ "debut": 13,
+ "lexique": {},
+ "pages": [
+  {
+   "p": [
+    [
+     {
+      "ar": "جَلَسَ أَعْضَاءُ اللَّجْنَةِ خَلْفَ طَاوِلَةٍ طَوِيلَةٍ: مُهَنْدِسٌ شَيْخٌ، وَأُسْتَاذَةٌ شَابَّةٌ، وَامْرَأَةٌ تَلْبَسُ مِعْطَفًا أَبْيَضَ.",
+      "fr": "Les membres du jury s'assirent derrière une longue table : un vieil ingénieur, une jeune professeure et une femme en blouse blanche.",
+      "g": {
+       "جلس": [
+        "s'assirent",
+        "جَلَسَ",
+        "v",
+        "s'asseoir"
+       ],
+       "أعضاء": [
+        "les membres de",
+        "عُضْوٌ",
+        "n",
+        "membre"
+       ],
+       "اللجنة": [
+        "le jury",
+        "لَجْنَةٌ",
+        "n",
+        "commission"
+       ],
+       "طاولة": [
+        "une table",
+        "طَاوِلَةٌ",
+        "n",
+        "table"
+       ],
+       "طويلة": [
+        "longue",
+        "طَوِيلٌ",
+        "a",
+        "long"
+       ],
+       "مهندس": [
+        "un ingénieur",
+        "مُهَنْدِسٌ",
+        "n",
+        "ingénieur"
+       ],
+       "شيخ": [
+        "âgé",
+        "شَيْخٌ",
+        "n",
+        "vieil homme"
+       ],
+       "وأستاذة": [
+        "et une professeure",
+        "أُسْتَاذَةٌ",
+        "n",
+        "professeure"
+       ],
+       "شابة": [
+        "jeune",
+        "شَابٌّ",
+        "a",
+        "jeune"
+       ],
+       "وامرأة": [
+        "et une femme",
+        "امْرَأَةٌ",
+        "n",
+        "femme"
+       ],
+       "تلبس": [
+        "porte",
+        "لَبِسَ",
+        "v",
+        "porter"
+       ],
+       "معطفا": [
+        "une blouse",
+        "مِعْطَفٌ",
+        "n",
+        "manteau"
+       ],
+       "أبيض": [
+        "blanche",
+        "أَبْيَضُ",
+        "a",
+        "blanc"
+       ]
+      }
+     },
+     {
+      "ar": "بَدَأَتْ رِيمٌ الْكَلَامَ، وَكَانَ صَوْتُهَا يَرْتَجِفُ فِي الْأَوَّلِ، ثُمَّ صَارَ ثَابِتًا.",
+      "fr": "Rim prit la parole ; sa voix tremblait au début, puis elle devint ferme.",
+      "g": {
+       "بدأت": [
+        "commença",
+        "بَدَأَ",
+        "v",
+        "commencer"
+       ],
+       "ريم": [
+        "Rim",
+        "رِيمٌ",
+        "np"
+       ],
+       "الكلام": [
+        "la parole",
+        "كَلَامٌ",
+        "n",
+        "parole"
+       ],
+       "وكان": [
+        "et était",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "صوتها": [
+        "sa voix",
+        "صَوْتٌ",
+        "n",
+        "voix"
+       ],
+       "يرتجف": [
+        "tremble",
+        "ارْتَجَفَ",
+        "v",
+        "trembler"
+       ],
+       "الأول": [
+        "le début",
+        "أَوَّلٌ",
+        "n",
+        "début"
+       ],
+       "صار": [
+        "devint",
+        "صَارَ",
+        "v",
+        "devenir"
+       ],
+       "ثابتا": [
+        "ferme",
+        "ثَابِتٌ",
+        "a",
+        "stable"
+       ]
+      }
+     },
+     {
+      "ar": "«فِي مَدْرَسَتِنَا حَدِيقَةٌ كَادَتْ تَمُوتُ لِأَنَّ الْبِئْرَ عَمِيقَةٌ وَمِضَخَّتَهَا مُعَطَّلَةٌ، وَلَا تَسْتَطِيعُ الْقَرْيَةُ أَنْ تَدْفَعَ ثَمَنَ مِضَخَّةٍ جَدِيدَةٍ.»",
+      "fr": "« Dans notre école, il y a un jardin qui a failli mourir, parce que le puits est profond et sa pompe en panne, et le village ne peut pas payer une pompe neuve. »",
+      "g": {
+       "مدرستنا": [
+        "notre école",
+        "مَدْرَسَةٌ",
+        "n",
+        "école"
+       ],
+       "حديقة": [
+        "un jardin",
+        "حَدِيقَةٌ",
+        "n",
+        "jardin"
+       ],
+       "كادت": [
+        "a failli",
+        "كَادَ",
+        "v",
+        "faillir"
+       ],
+       "تموت": [
+        "mourir",
+        "مَاتَ",
+        "v",
+        "mourir"
+       ],
+       "البئر": [
+        "le puits",
+        "بِئْرٌ",
+        "n",
+        "puits"
+       ],
+       "عميقة": [
+        "profond",
+        "عَمِيقٌ",
+        "a",
+        "profond"
+       ],
+       "ومضختها": [
+        "et sa pompe",
+        "مِضَخَّةٌ",
+        "n",
+        "pompe"
+       ],
+       "معطلة": [
+        "en panne",
+        "مُعَطَّلٌ",
+        "a",
+        "en panne"
+       ],
+       "ولا": [
+        "et ne… pas",
+        "لَا",
+        "x",
+        "ne… pas"
+       ],
+       "تستطيع": [
+        "peut",
+        "اسْتَطَاعَ",
+        "v",
+        "pouvoir"
+       ],
+       "القرية": [
+        "le village",
+        "قَرْيَةٌ",
+        "n",
+        "village"
+       ],
+       "تدفع": [
+        "payer",
+        "دَفَعَ",
+        "v",
+        "payer"
+       ],
+       "ثمن": [
+        "le prix de",
+        "ثَمَنٌ",
+        "n",
+        "prix"
+       ],
+       "مضخة": [
+        "une pompe",
+        "مِضَخَّةٌ",
+        "n",
+        "pompe"
+       ],
+       "جديدة": [
+        "neuve",
+        "جَدِيدٌ",
+        "a",
+        "nouveau"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ أَخَذَ عَزِيزٌ الْكَلِمَةَ وَفَتَحَ دَفْتَرَهُ: «هَذِهِ رُسُومُنَا. تَرَوْنَ كَيْفَ تَصْنَعُ الشَّمْسُ الْكَهْرَبَاءَ، وَكَيْفَ تَرْفَعُ الْكَهْرَبَاءُ الْمَاءَ.»",
+      "fr": "Puis Aziz prit la parole et ouvrit son cahier : « Voici nos dessins. Vous voyez comment le soleil produit l'électricité, et comment l'électricité fait monter l'eau. »",
+      "g": {
+       "أخذ": [
+        "prit",
+        "أَخَذَ",
+        "v",
+        "prendre"
+       ],
+       "عزيز": [
+        "Aziz",
+        "عَزِيزٌ",
+        "np"
+       ],
+       "الكلمة": [
+        "la parole",
+        "كَلِمَةٌ",
+        "n",
+        "mot"
+       ],
+       "وفتح": [
+        "et ouvrit",
+        "فَتَحَ",
+        "v",
+        "ouvrir"
+       ],
+       "دفتره": [
+        "son cahier",
+        "دَفْتَرٌ",
+        "n",
+        "cahier"
+       ],
+       "رسومنا": [
+        "nos dessins",
+        "رَسْمٌ",
+        "n",
+        "dessin"
+       ],
+       "ترون": [
+        "vous voyez",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "تصنع": [
+        "produit",
+        "صَنَعَ",
+        "v",
+        "fabriquer"
+       ],
+       "الشمس": [
+        "le soleil",
+        "شَمْسٌ",
+        "n",
+        "soleil"
+       ],
+       "الكهرباء": [
+        "l'électricité",
+        "كَهْرَبَاءُ",
+        "n",
+        "électricité"
+       ],
+       "وكيف": [
+        "et comment",
+        "كَيْفَ",
+        "d",
+        "comment"
+       ],
+       "ترفع": [
+        "fait monter",
+        "رَفَعَ",
+        "v",
+        "lever"
+       ],
+       "الكهرباء#2": [
+        "l'électricité",
+        "كَهْرَبَاءُ",
+        "n",
+        "électricité"
+       ],
+       "الماء": [
+        "l'eau",
+        "مَاءٌ",
+        "n",
+        "eau"
+       ]
+      }
+     },
+     {
+      "ar": "وَأَخِيرًا وَقَفَ بِلَالٌ بِجَانِبِ الْمِضَخَّةِ وَقَالَ بِصَوْتٍ عَالٍ: «سَنُرِيكُمُ الْآنَ كَيْفَ تَعْمَلُ!»",
+      "fr": "Enfin, Bilal se tint à côté de la pompe et dit d'une voix forte : « Nous allons vous montrer maintenant comment elle marche ! »",
+      "g": {
+       "وأخيرا": [
+        "et enfin",
+        "أَخِيرًا",
+        "d",
+        "enfin"
+       ],
+       "وقف": [
+        "se tint",
+        "وَقَفَ",
+        "v",
+        "s'arrêter"
+       ],
+       "بلال": [
+        "Bilal",
+        "بِلَالٌ",
+        "np"
+       ],
+       "بجانب": [
+        "à côté de",
+        "جَانِبٌ",
+        "n",
+        "côté"
+       ],
+       "المضخة": [
+        "la pompe",
+        "مِضَخَّةٌ",
+        "n",
+        "pompe"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "بصوت": [
+        "d'une voix",
+        "صَوْتٌ",
+        "n",
+        "voix"
+       ],
+       "عال": [
+        "haute",
+        "عَالٍ",
+        "a",
+        "haut"
+       ],
+       "سنريكم": [
+        "nous vous montrerons",
+        "أَرَى",
+        "v",
+        "montrer"
+       ],
+       "تعمل": [
+        "elle marche",
+        "عَمِلَ",
+        "v",
+        "travailler"
+       ]
+      }
+     },
+     {
+      "ar": "وَضَعُوا الْأُنْبُوبَ فِي حَوْضٍ كَبِيرٍ مِنَ الْمَاءِ، وَسَلَّطَ مِصْبَاحٌ قَوِيٌّ ضَوْءًا عَلَى اللَّوْحَةِ، وَفَتَحَ عَزِيزٌ الْغِطَاءَ الَّذِي يُشْبِهُ سَعَفَةَ نَخْلَةٍ.",
+      "fr": "Ils plongèrent le tuyau dans un grand bassin d'eau ; une lampe puissante dirigea sa lumière sur le panneau, et Aziz ouvrit le couvercle qui ressemble à une palme de dattier.",
+      "g": {
+       "وضعوا": [
+        "posèrent",
+        "وَضَعَ",
+        "v",
+        "poser"
+       ],
+       "الأنبوب": [
+        "le tuyau",
+        "أُنْبُوبٌ",
+        "n",
+        "tuyau"
+       ],
+       "حوض": [
+        "un bassin",
+        "حَوْضٌ",
+        "n",
+        "bassin"
+       ],
+       "كبير": [
+        "grand",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ],
+       "الماء": [
+        "l'eau",
+        "مَاءٌ",
+        "n",
+        "eau"
+       ],
+       "وسلط": [
+        "et dirigea",
+        "سَلَّطَ",
+        "v",
+        "diriger"
+       ],
+       "مصباح": [
+        "une lampe",
+        "مِصْبَاحٌ",
+        "n",
+        "lampe"
+       ],
+       "قوي": [
+        "puissante",
+        "قَوِيٌّ",
+        "a",
+        "fort"
+       ],
+       "ضوءا": [
+        "une lumière",
+        "ضَوْءٌ",
+        "n",
+        "lumière"
+       ],
+       "اللوحة": [
+        "le panneau",
+        "لَوْحَةٌ",
+        "n",
+        "panneau"
+       ],
+       "وفتح": [
+        "et ouvrit",
+        "فَتَحَ",
+        "v",
+        "ouvrir"
+       ],
+       "عزيز": [
+        "Aziz",
+        "عَزِيزٌ",
+        "np"
+       ],
+       "الغطاء": [
+        "le couvercle",
+        "غِطَاءٌ",
+        "n",
+        "couvercle"
+       ],
+       "يشبه": [
+        "ressemble à",
+        "أَشْبَهَ",
+        "v",
+        "ressembler"
+       ],
+       "سعفة": [
+        "une palme de",
+        "سَعَفَةٌ",
+        "n",
+        "palme"
+       ],
+       "نخلة": [
+        "un palmier",
+        "نَخْلَةٌ",
+        "n",
+        "palmier"
+       ]
+      }
+     },
+     {
+      "ar": "ارْتَفَعَ الْمَاءُ فِي الْأُنْبُوبِ وَسَالَ بِقُوَّةٍ، وَصَفَّقَ بَعْضُ الْحَاضِرِينَ!",
+      "fr": "L'eau monta dans le tuyau et jaillit avec force, et plusieurs personnes dans la salle applaudirent !",
+      "g": {
+       "ارتفع": [
+        "monta",
+        "ارْتَفَعَ",
+        "v",
+        "monter"
+       ],
+       "الماء": [
+        "l'eau",
+        "مَاءٌ",
+        "n",
+        "eau"
+       ],
+       "الأنبوب": [
+        "le tuyau",
+        "أُنْبُوبٌ",
+        "n",
+        "tuyau"
+       ],
+       "وسال": [
+        "et coula",
+        "سَالَ",
+        "v",
+        "couler"
+       ],
+       "بقوة": [
+        "avec force",
+        "قُوَّةٌ",
+        "n",
+        "force"
+       ],
+       "وصفق": [
+        "et applaudirent",
+        "صَفَّقَ",
+        "v",
+        "applaudir"
+       ],
+       "الحاضرين": [
+        "les présents",
+        "حَاضِرٌ",
+        "n",
+        "présent"
+       ]
+      }
+     },
+     {
+      "ar": "سَأَلَتِ الْمَرْأَةُ ذَاتُ الْمِعْطَفِ الْأَبْيَضِ: «وَمَاذَا يَحْدُثُ لِلْمِضَخَّةِ عِنْدَمَا تَهُبُّ عَاصِفَةٌ رَمْلِيَّةٌ؟»",
+      "fr": "La femme en blouse blanche demanda : « Et que se passe-t-il pour la pompe quand souffle une tempête de sable ? »",
+      "g": {
+       "سألت": [
+        "demanda",
+        "سَأَلَ",
+        "v",
+        "demander"
+       ],
+       "المرأة": [
+        "la femme",
+        "امْرَأَةٌ",
+        "n",
+        "femme"
+       ],
+       "ذات": [
+        "celle en",
+        "ذَاتُ",
+        "n",
+        "celle qui a"
+       ],
+       "المعطف": [
+        "la blouse",
+        "مِعْطَفٌ",
+        "n",
+        "manteau"
+       ],
+       "الأبيض": [
+        "blanche",
+        "أَبْيَضُ",
+        "a",
+        "blanc"
+       ],
+       "وماذا": [
+        "et que",
+        "مَاذَا",
+        "p",
+        "que"
+       ],
+       "يحدث": [
+        "se passe",
+        "حَدَثَ",
+        "v",
+        "se produire"
+       ],
+       "للمضخة": [
+        "pour la pompe",
+        "مِضَخَّةٌ",
+        "n",
+        "pompe"
+       ],
+       "تهب": [
+        "souffle",
+        "هَبَّ",
+        "v",
+        "souffler"
+       ],
+       "عاصفة": [
+        "une tempête",
+        "عَاصِفَةٌ",
+        "n",
+        "tempête"
+       ],
+       "رملية": [
+        "de sable",
+        "رَمْلِيٌّ",
+        "a",
+        "sableux"
+       ]
+      }
+     },
+     {
+      "ar": "ابْتَسَمَ بِلَالٌ وَقَالَ: «لَقَدْ جَرَّبْنَا ذَلِكَ فِعْلًا! حَطَّمَتْ عَاصِفَةٌ نِصْفَ لَوْحَتِنَا، وَمُنْذُ ذَلِكَ الْيَوْمِ صَارَ لِمِضَخَّتِنَا غِطَاءٌ يُغْلَقُ مِثْلَ سَعَفَةٍ، وَمَرَايَا تُعَوِّضُ مَا فَقَدْنَاهُ.»",
+      "fr": "Bilal sourit et dit : « Nous l'avons vraiment vécu ! Une tempête a brisé la moitié de notre panneau, et depuis ce jour, notre pompe a un couvercle qui se ferme comme une palme, et des miroirs qui compensent ce que nous avons perdu. »",
+      "g": {
+       "ابتسم": [
+        "sourit",
+        "ابْتَسَمَ",
+        "v",
+        "sourire"
+       ],
+       "بلال": [
+        "Bilal",
+        "بِلَالٌ",
+        "np"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "جربنا": [
+        "nous avons essayé",
+        "جَرَّبَ",
+        "v",
+        "essayer"
+       ],
+       "فعلا": [
+        "vraiment",
+        "فِعْلًا",
+        "d",
+        "en effet"
+       ],
+       "حطمت": [
+        "brisa",
+        "حَطَّمَ",
+        "v",
+        "briser"
+       ],
+       "عاصفة": [
+        "une tempête",
+        "عَاصِفَةٌ",
+        "n",
+        "tempête"
+       ],
+       "نصف": [
+        "la moitié de",
+        "نِصْفٌ",
+        "n",
+        "moitié"
+       ],
+       "لوحتنا": [
+        "notre panneau",
+        "لَوْحَةٌ",
+        "n",
+        "panneau"
+       ],
+       "ومنذ": [
+        "et depuis",
+        "مُنْذُ",
+        "r",
+        "depuis"
+       ],
+       "اليوم": [
+        "le jour",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "صار": [
+        "devint",
+        "صَارَ",
+        "v",
+        "devenir"
+       ],
+       "لمضختنا": [
+        "pour notre pompe",
+        "مِضَخَّةٌ",
+        "n",
+        "pompe"
+       ],
+       "غطاء": [
+        "un couvercle",
+        "غِطَاءٌ",
+        "n",
+        "couvercle"
+       ],
+       "يغلق": [
+        "se ferme",
+        "أَغْلَقَ",
+        "v",
+        "fermer"
+       ],
+       "سعفة": [
+        "une palme",
+        "سَعَفَةٌ",
+        "n",
+        "palme"
+       ],
+       "ومرايا": [
+        "et des miroirs",
+        "مِرْآةٌ",
+        "n",
+        "miroir"
+       ],
+       "تعوض": [
+        "compensent",
+        "عَوَّضَ",
+        "v",
+        "compenser"
+       ],
+       "فقدناه": [
+        "avons perdu",
+        "فَقَدَ",
+        "v",
+        "perdre"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الثَّالِثَ عَشَرَ: أَمَامَ اللَّجْنَةِ",
+   "titreFr": "Chapitre 13 : Devant le jury"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "فِي نِهَايَةِ النَّهَارِ، اجْتَمَعَ الْجَمِيعُ فِي الْقَاعَةِ الْكُبْرَى لِسَمَاعِ النَّتَائِجِ.",
+      "fr": "À la fin de la journée, tout le monde se réunit dans la grande salle pour entendre les résultats.",
+      "g": {
+       "نهاية": [
+        "la fin de",
+        "نِهَايَةٌ",
+        "n",
+        "fin"
+       ],
+       "النهار": [
+        "la journée",
+        "نَهَارٌ",
+        "n",
+        "jour"
+       ],
+       "اجتمع": [
+        "se réunit",
+        "اجْتَمَعَ",
+        "v",
+        "se réunir"
+       ],
+       "الجميع": [
+        "tout le monde",
+        "جَمِيعٌ",
+        "n",
+        "tous"
+       ],
+       "القاعة": [
+        "la salle",
+        "قَاعَةٌ",
+        "n",
+        "salle"
+       ],
+       "الكبرى": [
+        "grande",
+        "كُبْرَى",
+        "a",
+        "plus grand"
+       ],
+       "لسماع": [
+        "pour entendre",
+        "سَمَاعٌ",
+        "n",
+        "écoute"
+       ],
+       "النتائج": [
+        "les résultats",
+        "نَتِيجَةٌ",
+        "n",
+        "résultat"
+       ]
+      }
+     },
+     {
+      "ar": "أُعْلِنَ اسْمُ الْفَرِيقِ الْفَائِزِ بِالْمَرْكَزِ الْأَوَّلِ: «فَرِيقُ صَفَاقِسَ، عَنْ مَشْرُوعِ الرُّوبُوتِ الزِّرَاعِيِّ!»",
+      "fr": "On annonça le nom de l'équipe gagnante de la première place : « L'équipe de Sfax, pour son projet de robot agricole ! »",
+      "g": {
+       "أعلن": [
+        "fut annoncé",
+        "أَعْلَنَ",
+        "v",
+        "annoncer"
+       ],
+       "اسم": [
+        "le nom de",
+        "اسْمٌ",
+        "n",
+        "nom"
+       ],
+       "الفريق": [
+        "l'équipe",
+        "فَرِيقٌ",
+        "n",
+        "équipe"
+       ],
+       "الفائز": [
+        "gagnante",
+        "فَائِزٌ",
+        "a",
+        "gagnant"
+       ],
+       "بالمركز": [
+        "de la place",
+        "مَرْكَزٌ",
+        "n",
+        "place"
+       ],
+       "الأول": [
+        "première",
+        "أَوَّلُ",
+        "a",
+        "premier"
+       ],
+       "فريق": [
+        "l'équipe de",
+        "فَرِيقٌ",
+        "n",
+        "équipe"
+       ],
+       "صفاقس": [
+        "Sfax",
+        "صَفَاقِسُ",
+        "np"
+       ],
+       "مشروع": [
+        "le projet de",
+        "مَشْرُوعٌ",
+        "n",
+        "projet"
+       ],
+       "الروبوت": [
+        "le robot",
+        "رُوبُوتٌ",
+        "n",
+        "robot"
+       ],
+       "الزراعي": [
+        "agricole",
+        "زِرَاعِيٌّ",
+        "a",
+        "agricole"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ جَاءَ الْمَرْكَزُ الثَّانِي وَالثَّالِثُ، وَلَمْ يُذْكَرِ اسْمُ قَرْيَتِهِمْ.",
+      "fr": "Puis vinrent les deuxième et troisième places, et le nom de leur village ne fut pas cité.",
+      "g": {
+       "جاء": [
+        "vint",
+        "جَاءَ",
+        "v",
+        "venir"
+       ],
+       "المركز": [
+        "la place",
+        "مَرْكَزٌ",
+        "n",
+        "place"
+       ],
+       "الثاني": [
+        "deuxième",
+        "ثَانٍ",
+        "a",
+        "deuxième"
+       ],
+       "والثالث": [
+        "et la troisième",
+        "ثَالِثٌ",
+        "a",
+        "troisième"
+       ],
+       "ولم": [
+        "et ne… pas",
+        "لَمْ",
+        "x",
+        "ne… pas"
+       ],
+       "يذكر": [
+        "fut cité",
+        "ذَكَرَ",
+        "v",
+        "mentionner"
+       ],
+       "اسم": [
+        "le nom de",
+        "اسْمٌ",
+        "n",
+        "nom"
+       ],
+       "قريتهم": [
+        "leur village",
+        "قَرْيَةٌ",
+        "n",
+        "village"
+       ]
+      }
+     },
+     {
+      "ar": "أَطْرَقَ عَزِيزٌ، وَنَظَرَتْ رِيمٌ إِلَى الْأَرْضِ، أَمَّا بِلَالٌ فَعَضَّ شَفَتَهُ وَقَالَ: «تَعِبْنَا كَثِيرًا وَلَمْ نَرْبَحْ شَيْئًا.»",
+      "fr": "Aziz baissa la tête, Rim regarda le sol, et Bilal se mordit la lèvre et dit : « Nous avons tant peiné, et nous n'avons rien gagné. »",
+      "g": {
+       "أطرق": [
+        "baissa la tête",
+        "أَطْرَقَ",
+        "v",
+        "baisser la tête"
+       ],
+       "عزيز": [
+        "Aziz",
+        "عَزِيزٌ",
+        "np"
+       ],
+       "ونظرت": [
+        "et regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "ريم": [
+        "Rim",
+        "رِيمٌ",
+        "np"
+       ],
+       "الأرض": [
+        "le sol",
+        "أَرْضٌ",
+        "n",
+        "terre"
+       ],
+       "أما": [
+        "quant à",
+        "أَمَّا",
+        "x",
+        "quant à"
+       ],
+       "بلال": [
+        "Bilal",
+        "بِلَالٌ",
+        "np"
+       ],
+       "فعض": [
+        "alors mordit",
+        "عَضَّ",
+        "v",
+        "mordre"
+       ],
+       "شفته": [
+        "sa lèvre",
+        "شَفَةٌ",
+        "n",
+        "lèvre"
+       ],
+       "وقال": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "تعبنا": [
+        "nous avons peiné",
+        "تَعِبَ",
+        "v",
+        "se fatiguer"
+       ],
+       "كثيرا": [
+        "beaucoup",
+        "كَثِيرٌ",
+        "a",
+        "nombreux"
+       ],
+       "ولم": [
+        "et ne… pas",
+        "لَمْ",
+        "x",
+        "ne… pas"
+       ],
+       "نربح": [
+        "gagnons",
+        "رَبِحَ",
+        "v",
+        "gagner"
+       ],
+       "شيئا": [
+        "rien",
+        "شَيْءٌ",
+        "n",
+        "chose"
+       ]
+      }
+     },
+     {
+      "ar": "وَبَعْدَ الْحَفْلِ، اقْتَرَبَتِ الْمَرْأَةُ ذَاتُ الْمِعْطَفِ الْأَبْيَضِ مِنْهُمْ وَقَالَتْ: «أَنَا الدُّكْتُورَةُ هَيْفَاءُ.»",
+      "fr": "Après la cérémonie, la femme en blouse blanche s'approcha d'eux et dit : « Je suis la docteure Haïfa. »",
+      "g": {
+       "وبعد": [
+        "et après",
+        "بَعْدَ",
+        "r",
+        "après"
+       ],
+       "الحفل": [
+        "la cérémonie",
+        "حَفْلٌ",
+        "n",
+        "cérémonie"
+       ],
+       "اقتربت": [
+        "s'approcha",
+        "اقْتَرَبَ",
+        "v",
+        "s'approcher"
+       ],
+       "المرأة": [
+        "la femme",
+        "امْرَأَةٌ",
+        "n",
+        "femme"
+       ],
+       "ذات": [
+        "celle en",
+        "ذَاتُ",
+        "n",
+        "celle qui a"
+       ],
+       "المعطف": [
+        "la blouse",
+        "مِعْطَفٌ",
+        "n",
+        "manteau"
+       ],
+       "الأبيض": [
+        "blanche",
+        "أَبْيَضُ",
+        "a",
+        "blanc"
+       ],
+       "منهم": [
+        "d'eux",
+        "مِنْ",
+        "r",
+        "de"
+       ],
+       "وقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "الدكتورة": [
+        "la docteure",
+        "دُكْتُورَةٌ",
+        "n",
+        "docteure"
+       ],
+       "هيفاء": [
+        "Haïfa",
+        "هَيْفَاءُ",
+        "np"
+       ]
+      }
+     },
+     {
+      "ar": "«أَعْمَلُ مَعَ الْمَدَارِسِ فِي الْوَاحَاتِ، وَفِي كَثِيرٍ مِنْهَا حَدَائِقُ عَطْشَى مِثْلُ حَدِيقَتِكُمْ.»",
+      "fr": "« Je travaille avec les écoles des oasis, et dans beaucoup d'entre elles, il y a des jardins assoiffés comme le vôtre. »",
+      "g": {
+       "أعمل": [
+        "je travaille",
+        "عَمِلَ",
+        "v",
+        "travailler"
+       ],
+       "المدارس": [
+        "les écoles",
+        "مَدْرَسَةٌ",
+        "n",
+        "école"
+       ],
+       "الواحات": [
+        "les oasis",
+        "وَاحَةٌ",
+        "n",
+        "oasis"
+       ],
+       "وفي": [
+        "et dans",
+        "فِي",
+        "r",
+        "dans"
+       ],
+       "كثير": [
+        "beaucoup",
+        "كَثِيرٌ",
+        "a",
+        "nombreux"
+       ],
+       "حدائق": [
+        "des jardins",
+        "حَدِيقَةٌ",
+        "n",
+        "jardin"
+       ],
+       "عطشى": [
+        "assoiffés",
+        "عَطْشَانُ",
+        "a",
+        "assoiffé"
+       ],
+       "حديقتكم": [
+        "votre jardin",
+        "حَدِيقَةٌ",
+        "n",
+        "jardin"
+       ]
+      }
+     },
+     {
+      "ar": "«هَلْ تَسْمَحُونَ لِي بِأَنْ أَسْتَعْمِلَ مُخَطَّطَكُمْ فِي عَشْرِ مَدَارِسَ؟»",
+      "fr": "« Me permettez-vous d'utiliser votre plan dans dix écoles ? »",
+      "g": {
+       "تسمحون": [
+        "permettez",
+        "سَمَحَ",
+        "v",
+        "permettre"
+       ],
+       "بأن": [
+        "que",
+        "أَنْ",
+        "c",
+        "que"
+       ],
+       "أستعمل": [
+        "j'utilise",
+        "اسْتَعْمَلَ",
+        "v",
+        "utiliser"
+       ],
+       "مخططكم": [
+        "votre plan",
+        "مُخَطَّطٌ",
+        "n",
+        "plan"
+       ],
+       "عشر": [
+        "dix",
+        "عَشَرَةٌ",
+        "n",
+        "dix"
+       ],
+       "مدارس": [
+        "écoles",
+        "مَدْرَسَةٌ",
+        "n",
+        "école"
+       ]
+      }
+     },
+     {
+      "ar": "نَظَرَ الثَّلَاثَةُ بَعْضُهُمْ إِلَى بَعْضٍ، وَلَمْ يَسْتَطِيعُوا الْكَلَامَ مِنَ الْفَرَحِ.",
+      "fr": "Les trois amis se regardèrent, incapables de parler tant ils étaient heureux.",
+      "g": {
+       "بعض": [
+        "les autres",
+        "بَعْضٌ",
+        "n",
+        "autre"
+       ],
+       "نظر": [
+        "regarda",
+        "نَظَرَ",
+        "v",
+        "regarder"
+       ],
+       "الثلاثة": [
+        "les trois",
+        "ثَلَاثَةٌ",
+        "n",
+        "trois"
+       ],
+       "بعضهم": [
+        "les uns",
+        "بَعْضٌ",
+        "n",
+        "certains"
+       ],
+       "ولم": [
+        "et ne… pas",
+        "لَمْ",
+        "x",
+        "ne… pas"
+       ],
+       "يستطيعوا": [
+        "purent",
+        "اسْتَطَاعَ",
+        "v",
+        "pouvoir"
+       ],
+       "الكلام": [
+        "la parole",
+        "كَلَامٌ",
+        "n",
+        "parole"
+       ],
+       "الفرح": [
+        "la joie",
+        "فَرَحٌ",
+        "n",
+        "joie"
+       ]
+      }
+     },
+     {
+      "ar": "ثُمَّ قَالَ بِلَالٌ وَهُوَ يَضْحَكُ: «تَفَضَّلِي! لَكِنَّنَا سَنَكْتُبُ فِي أَوَّلِ الصَّفْحَةِ: اقْرَأُوا التَّعْلِيمَاتِ!»",
+      "fr": "Puis Bilal dit en riant : « Avec plaisir ! Mais nous écrirons en haut de la page : lisez le mode d'emploi ! »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "بلال": [
+        "Bilal",
+        "بِلَالٌ",
+        "np"
+       ],
+       "وهو": [
+        "et il",
+        "هُوَ",
+        "p",
+        "il"
+       ],
+       "يضحك": [
+        "rit",
+        "ضَحِكَ",
+        "v",
+        "rire"
+       ],
+       "تفضلي": [
+        "faites donc",
+        "تَفَضَّلَ",
+        "v",
+        "daigner"
+       ],
+       "لكننا": [
+        "mais nous",
+        "لَكِنَّ",
+        "c",
+        "mais"
+       ],
+       "سنكتب": [
+        "nous écrirons",
+        "كَتَبَ",
+        "v",
+        "écrire"
+       ],
+       "أول": [
+        "le début de",
+        "أَوَّلٌ",
+        "n",
+        "début"
+       ],
+       "الصفحة": [
+        "la page",
+        "صَفْحَةٌ",
+        "n",
+        "page"
+       ],
+       "اقرأوا": [
+        "lisez",
+        "قَرَأَ",
+        "v",
+        "lire"
+       ],
+       "التعليمات": [
+        "les instructions",
+        "تَعْلِيمَةٌ",
+        "n",
+        "instruction"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الرَّابِعَ عَشَرَ: النَّتِيجَةُ",
+   "titreFr": "Chapitre 14 : Le résultat"
+  },
+  {
+   "p": [
+    [
+     {
+      "ar": "عَادُوا إِلَى الْقَرْيَةِ فِي الْيَوْمِ التَّالِي، وَكَانُوا مُتْعَبِينَ وَحَزِينِينَ قَلِيلًا.",
+      "fr": "Ils rentrèrent au village le lendemain, fatigués et un peu tristes.",
+      "g": {
+       "عادوا": [
+        "revinrent",
+        "عَادَ",
+        "v",
+        "revenir"
+       ],
+       "القرية": [
+        "le village",
+        "قَرْيَةٌ",
+        "n",
+        "village"
+       ],
+       "اليوم": [
+        "le jour",
+        "يَوْمٌ",
+        "n",
+        "jour"
+       ],
+       "التالي": [
+        "suivant",
+        "تَالٍ",
+        "a",
+        "suivant"
+       ],
+       "وكانوا": [
+        "et ils étaient",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "متعبين": [
+        "fatigués",
+        "مُتْعَبٌ",
+        "a",
+        "fatigué"
+       ],
+       "وحزينين": [
+        "et tristes",
+        "حَزِينٌ",
+        "a",
+        "triste"
+       ],
+       "قليلا": [
+        "un peu",
+        "قَلِيلٌ",
+        "a",
+        "peu"
+       ]
+      }
+     },
+     {
+      "ar": "لَكِنَّ الْحَافِلَةَ لَمْ تَكَدْ تَقِفُ حَتَّى رَأَوْا أَهْلَ الْقَرْيَةِ كُلَّهُمْ فِي السَّاحَةِ، يَحْمِلُونَ لَافِتَةً كَبِيرَةً: «أَبْطَالُ الْحَدِيقَةِ».",
+      "fr": "L'autocar avait à peine fini de s'arrêter qu'ils virent tous les villageois sur la place, portant une grande banderole : « Les héros du jardin ».",
+      "g": {
+       "الحافلة": [
+        "l'autocar",
+        "حَافِلَةٌ",
+        "n",
+        "autocar"
+       ],
+       "تكد": [
+        "ne… presque pas",
+        "كَادَ",
+        "v",
+        "faillir"
+       ],
+       "تقف": [
+        "s'arrêter",
+        "وَقَفَ",
+        "v",
+        "s'arrêter"
+       ],
+       "رأوا": [
+        "virent",
+        "رَأَى",
+        "v",
+        "voir"
+       ],
+       "أهل": [
+        "les gens de",
+        "أَهْلٌ",
+        "n",
+        "gens"
+       ],
+       "القرية": [
+        "le village",
+        "قَرْيَةٌ",
+        "n",
+        "village"
+       ],
+       "كلهم": [
+        "eux tous",
+        "كُلٌّ",
+        "n",
+        "tout"
+       ],
+       "الساحة": [
+        "la place",
+        "سَاحَةٌ",
+        "n",
+        "place"
+       ],
+       "يحملون": [
+        "portent",
+        "حَمَلَ",
+        "v",
+        "porter"
+       ],
+       "لافتة": [
+        "une banderole",
+        "لَافِتَةٌ",
+        "n",
+        "banderole"
+       ],
+       "كبيرة": [
+        "grande",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ],
+       "أبطال": [
+        "les héros de",
+        "بَطَلٌ",
+        "n",
+        "héros"
+       ],
+       "الحديقة": [
+        "le jardin",
+        "حَدِيقَةٌ",
+        "n",
+        "jardin"
+       ]
+      }
+     },
+     {
+      "ar": "رَكَضَ الْأَطْفَالُ نَحْوَهُمْ، وَقَالَتْ جَدَّةُ بِلَالٍ وَهِيَ تَبْكِي مِنَ الْفَرَحِ: «لَمْ تَرْبَحُوا الْكَأْسَ، لَكِنَّكُمْ أَعَدْتُمُ الْحَيَاةَ إِلَى حَدِيقَتِنَا.»",
+      "fr": "Les enfants coururent vers eux, et la grand-mère de Bilal dit en pleurant de joie : « Vous n'avez pas gagné la coupe, mais vous avez rendu la vie à notre jardin. »",
+      "g": {
+       "ركض": [
+        "coururent",
+        "رَكَضَ",
+        "v",
+        "courir"
+       ],
+       "الأطفال": [
+        "les enfants",
+        "طِفْلٌ",
+        "n",
+        "enfant"
+       ],
+       "نحوهم": [
+        "vers eux",
+        "نَحْوَ",
+        "r",
+        "vers"
+       ],
+       "وقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "جدة": [
+        "la grand-mère de",
+        "جَدَّةٌ",
+        "n",
+        "grand-mère"
+       ],
+       "بلال": [
+        "Bilal",
+        "بِلَالٌ",
+        "np"
+       ],
+       "وهي": [
+        "et elle",
+        "هِيَ",
+        "p",
+        "elle"
+       ],
+       "تبكي": [
+        "pleure",
+        "بَكَى",
+        "v",
+        "pleurer"
+       ],
+       "الفرح": [
+        "la joie",
+        "فَرَحٌ",
+        "n",
+        "joie"
+       ],
+       "تربحوا": [
+        "vous avez gagné",
+        "رَبِحَ",
+        "v",
+        "gagner"
+       ],
+       "الكأس": [
+        "la coupe",
+        "كَأْسٌ",
+        "n",
+        "coupe"
+       ],
+       "لكنكم": [
+        "mais vous",
+        "لَكِنَّ",
+        "c",
+        "mais"
+       ],
+       "أعدتم": [
+        "vous avez rendu",
+        "أَعَادَ",
+        "v",
+        "rendre"
+       ],
+       "الحياة": [
+        "la vie",
+        "حَيَاةٌ",
+        "n",
+        "vie"
+       ],
+       "حديقتنا": [
+        "notre jardin",
+        "حَدِيقَةٌ",
+        "n",
+        "jardin"
+       ]
+      }
+     },
+     {
+      "ar": "ذَهَبُوا جَمِيعًا إِلَى الْمَدْرَسَةِ، وَوَقَفَ الثَّلَاثَةُ عِنْدَ الْبَابِ مَذْهُولِينَ.",
+      "fr": "Tous allèrent à l'école, et les trois amis restèrent stupéfaits à la porte.",
+      "g": {
+       "ذهبوا": [
+        "allèrent",
+        "ذَهَبَ",
+        "v",
+        "aller"
+       ],
+       "جميعا": [
+        "tous ensemble",
+        "جَمِيعٌ",
+        "n",
+        "tous"
+       ],
+       "المدرسة": [
+        "l'école",
+        "مَدْرَسَةٌ",
+        "n",
+        "école"
+       ],
+       "ووقف": [
+        "et se tinrent",
+        "وَقَفَ",
+        "v",
+        "s'arrêter"
+       ],
+       "الثلاثة": [
+        "les trois",
+        "ثَلَاثَةٌ",
+        "n",
+        "trois"
+       ],
+       "الباب": [
+        "la porte",
+        "بَابٌ",
+        "n",
+        "porte"
+       ],
+       "مذهولين": [
+        "stupéfaits",
+        "مَذْهُولٌ",
+        "a",
+        "stupéfait"
+       ]
+      }
+     },
+     {
+      "ar": "لَقَدْ تَغَيَّرَتِ الْحَدِيقَةُ!",
+      "fr": "Le jardin avait changé !",
+      "g": {
+       "تغيرت": [
+        "a changé",
+        "تَغَيَّرَ",
+        "v",
+        "changer"
+       ],
+       "الحديقة": [
+        "le jardin",
+        "حَدِيقَةٌ",
+        "n",
+        "jardin"
+       ]
+      }
+     },
+     {
+      "ar": "ظَهَرَتْ بَرَاعِمُ خَضْرَاءُ عَلَى الْأَغْصَانِ، وَتَفَتَّحَتْ أَزْهَارٌ حَمْرَاءُ تَحْتَ شَجَرَةِ الرُّمَّانِ.",
+      "fr": "Des bourgeons verts étaient apparus sur les branches, et des fleurs rouges s'étaient ouvertes sous le grenadier.",
+      "g": {
+       "ظهرت": [
+        "apparurent",
+        "ظَهَرَ",
+        "v",
+        "apparaître"
+       ],
+       "براعم": [
+        "des bourgeons",
+        "بُرْعُمٌ",
+        "n",
+        "bourgeon"
+       ],
+       "خضراء": [
+        "vertes",
+        "أَخْضَرُ",
+        "a",
+        "vert"
+       ],
+       "الأغصان": [
+        "les branches",
+        "غُصْنٌ",
+        "n",
+        "branche"
+       ],
+       "وتفتحت": [
+        "et s'ouvrirent",
+        "تَفَتَّحَ",
+        "v",
+        "s'épanouir"
+       ],
+       "أزهار": [
+        "des fleurs",
+        "زَهْرَةٌ",
+        "n",
+        "fleur"
+       ],
+       "حمراء": [
+        "rouges",
+        "أَحْمَرُ",
+        "a",
+        "rouge"
+       ],
+       "شجرة": [
+        "l'arbre de",
+        "شَجَرَةٌ",
+        "n",
+        "arbre"
+       ],
+       "الرمان": [
+        "la grenade",
+        "رُمَّانٌ",
+        "n",
+        "grenade"
+       ]
+      }
+     },
+     {
+      "ar": "كَانَ الْأُسْتَاذُ مُنِيرٌ وَتَلَامِيذُ الصَّفِّ يَفْتَحُونَ الْغِطَاءَ كُلَّ صَبَاحٍ وَيُغْلِقُونَهُ كُلَّ مَسَاءٍ، وَكَانَتِ الْمِضَخَّةُ الْكَبِيرَةُ تَعْمَلُ بِلَا تَعَبٍ.",
+      "fr": "Le professeur Mounir et les élèves de la classe ouvraient le couvercle chaque matin et le refermaient chaque soir, et la grande pompe travaillait sans relâche.",
+      "g": {
+       "الأستاذ": [
+        "le professeur",
+        "أُسْتَاذٌ",
+        "n",
+        "professeur"
+       ],
+       "منير": [
+        "Mounir",
+        "مُنِيرٌ",
+        "np"
+       ],
+       "وتلاميذ": [
+        "et les élèves",
+        "تِلْمِيذٌ",
+        "n",
+        "élève"
+       ],
+       "الصف": [
+        "la classe",
+        "صَفٌّ",
+        "n",
+        "classe"
+       ],
+       "يفتحون": [
+        "ouvrent",
+        "فَتَحَ",
+        "v",
+        "ouvrir"
+       ],
+       "الغطاء": [
+        "le couvercle",
+        "غِطَاءٌ",
+        "n",
+        "couvercle"
+       ],
+       "صباح": [
+        "matin",
+        "صَبَاحٌ",
+        "n",
+        "matin"
+       ],
+       "ويغلقونه": [
+        "et le ferment",
+        "أَغْلَقَ",
+        "v",
+        "fermer"
+       ],
+       "مساء": [
+        "soir",
+        "مَسَاءٌ",
+        "n",
+        "soir"
+       ],
+       "وكانت": [
+        "et était",
+        "كَانَ",
+        "v",
+        "être"
+       ],
+       "المضخة": [
+        "la pompe",
+        "مِضَخَّةٌ",
+        "n",
+        "pompe"
+       ],
+       "الكبيرة": [
+        "grande",
+        "كَبِيرٌ",
+        "a",
+        "grand"
+       ],
+       "تعمل": [
+        "travaille",
+        "عَمِلَ",
+        "v",
+        "travailler"
+       ],
+       "بلا": [
+        "sans",
+        "بِلَا",
+        "r",
+        "sans"
+       ],
+       "تعب": [
+        "fatigue",
+        "تَعَبٌ",
+        "n",
+        "fatigue"
+       ]
+      }
+     },
+     {
+      "ar": "جَلَسَ عَزِيزٌ وَرِيمٌ وَبِلَالٌ عَلَى الْعُشْبِ وَشَمُّوا رَائِحَةَ الْأَرْضِ الرَّطْبَةِ.",
+      "fr": "Aziz, Rim et Bilal s'assirent sur l'herbe et respirèrent l'odeur de la terre humide.",
+      "g": {
+       "جلس": [
+        "s'assit",
+        "جَلَسَ",
+        "v",
+        "s'asseoir"
+       ],
+       "عزيز": [
+        "Aziz",
+        "عَزِيزٌ",
+        "np"
+       ],
+       "وريم": [
+        "et Rim",
+        "رِيمٌ",
+        "np"
+       ],
+       "وبلال": [
+        "et Bilal",
+        "بِلَالٌ",
+        "np"
+       ],
+       "العشب": [
+        "l'herbe",
+        "عُشْبٌ",
+        "n",
+        "herbe"
+       ],
+       "وشموا": [
+        "et sentirent",
+        "شَمَّ",
+        "v",
+        "sentir"
+       ],
+       "رائحة": [
+        "l'odeur de",
+        "رَائِحَةٌ",
+        "n",
+        "odeur"
+       ],
+       "الأرض": [
+        "la terre",
+        "أَرْضٌ",
+        "n",
+        "terre"
+       ],
+       "الرطبة": [
+        "humide",
+        "رَطْبٌ",
+        "a",
+        "humide"
+       ]
+      }
+     },
+     {
+      "ar": "قَالَ بِلَالٌ: «هَذِهِ أَجْمَلُ رَائِحَةٍ فِي الْعَالَمِ.»",
+      "fr": "Bilal dit : « C'est la plus belle odeur du monde. »",
+      "g": {
+       "قال": [
+        "dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "بلال": [
+        "Bilal",
+        "بِلَالٌ",
+        "np"
+       ],
+       "أجمل": [
+        "la plus belle",
+        "أَجْمَلُ",
+        "a",
+        "plus beau"
+       ],
+       "رائحة": [
+        "odeur",
+        "رَائِحَةٌ",
+        "n",
+        "odeur"
+       ],
+       "العالم": [
+        "le monde",
+        "عَالَمٌ",
+        "n",
+        "monde"
+       ]
+      }
+     },
+     {
+      "ar": "فَقَالَتْ رِيمٌ: «إِنَّهَا رَائِحَةُ مَا صَنَعْنَاهُ مَعًا.»",
+      "fr": "Et Rim répondit : « C'est l'odeur de ce que nous avons fait ensemble. »",
+      "g": {
+       "فقالت": [
+        "et dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ],
+       "ريم": [
+        "Rim",
+        "رِيمٌ",
+        "np"
+       ],
+       "إنها": [
+        "c'est",
+        "إِنَّ",
+        "x",
+        "certes"
+       ],
+       "رائحة": [
+        "l'odeur de",
+        "رَائِحَةٌ",
+        "n",
+        "odeur"
+       ],
+       "صنعناه": [
+        "nous avons fait",
+        "صَنَعَ",
+        "v",
+        "fabriquer"
+       ],
+       "معا": [
+        "ensemble",
+        "مَعًا",
+        "d",
+        "ensemble"
+       ]
+      }
+     }
+    ]
+   ],
+   "titre": "الْفَصْلُ الْخَامِسَ عَشَرَ: الْعَوْدَةُ",
+   "titreFr": "Chapitre 15 : Le retour"
+  }
+ ]
+}

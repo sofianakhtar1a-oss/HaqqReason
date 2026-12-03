@@ -18,7 +18,7 @@ export const PRESENTATION = themeAr(
 اِسْمٌ | nom, prénom | n | A1 | ism | أَسْمَاءٌ | اِسْمِي مُحَمَّدٌ. | Je m'appelle Muhammad.
 لَقَبٌ | nom de famille | n | A2 | laqab | أَلْقَابٌ | مَا لَقَبُكَ؟ | Quel est ton nom de famille ?
 عُمْرٌ | âge, vie | n | A1 | ʿumr | أَعْمَارٌ | كَمْ عُمْرُكَ؟ | Quel âge as-tu ?
-مَوْلِدٌ | lieu ou date de naissance | n | A2 | mawlid | مَوَالِدُ | مَوْلِدِي فِي وَهْرَانَ. | Je suis né à Oran.
+مَوْلِدٌ | lieu ou date de naissance | n | A2 | mawlid | مَوَالِدُ | مَوْلِدِي فِي وَهْرَانَ. | Mon lieu de naissance est Oran.
 عُنْوَانٌ | adresse | n | A1 | ʿunwān | عَنَاوِينُ | مَا عُنْوَانُكَ؟ | Quelle est ton adresse ?
 هَاتِفٌ | téléphone | n | A1 | hātif | هَوَاتِفُ | أَيْنَ هَاتِفُكَ؟ | Où est ton téléphone ?
 مِهْنَةٌ | profession, métier | n | A2 | mihna | مِهَنٌ | مَا مِهْنَتُكَ؟ | Quelle est ta profession ?

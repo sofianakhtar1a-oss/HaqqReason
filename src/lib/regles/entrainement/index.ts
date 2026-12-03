@@ -8,6 +8,11 @@ import type { Exercice, Lecon, Niveau, Section } from "../types";
 
 type Lot = Record<string, Exercice[]>;
 const lot = (m: { default: unknown }) => m.default as Lot;
+/** Deux fichiers d'exercices chargés ensemble, comme un seul (l'arabe : leçons de départ et leçons ajoutées). */
+const reunir = async (a: Promise<{ default: unknown }>, b: Promise<{ default: unknown }>): Promise<Lot> => {
+  const [x, y] = await Promise.all([a, b]);
+  return { ...lot(x), ...lot(y) };
+};
 
 const FICHIERS: Record<Section["id"], Record<Niveau, () => Promise<Lot>>> = {
   conjugaison: {
@@ -27,20 +32,20 @@ const FICHIERS: Record<Section["id"], Record<Niveau, () => Promise<Lot>>> = {
     C2: () => import("./grammaire-c2.json").then(lot),
   },
   "ar-conjugaison": {
-    A1: () => import("./ar-conjugaison-a1.json").then(lot),
-    A2: () => import("./ar-conjugaison-a2.json").then(lot),
-    B1: () => import("./ar-conjugaison-b1.json").then(lot),
-    B2: () => import("./ar-conjugaison-b2.json").then(lot),
-    C1: () => import("./ar-conjugaison-c1.json").then(lot),
-    C2: () => import("./ar-conjugaison-c2.json").then(lot),
+    A1: () => reunir(import("./ar-conjugaison-a1.json"), import("./ar-conjugaison-plus-a1.json")),
+    A2: () => reunir(import("./ar-conjugaison-a2.json"), import("./ar-conjugaison-plus-a2.json")),
+    B1: () => reunir(import("./ar-conjugaison-b1.json"), import("./ar-conjugaison-plus-b1.json")),
+    B2: () => reunir(import("./ar-conjugaison-b2.json"), import("./ar-conjugaison-plus-b2.json")),
+    C1: () => reunir(import("./ar-conjugaison-c1.json"), import("./ar-conjugaison-plus-c1.json")),
+    C2: () => reunir(import("./ar-conjugaison-c2.json"), import("./ar-conjugaison-plus-c2.json")),
   },
   "ar-grammaire": {
-    A1: () => import("./ar-grammaire-a1.json").then(lot),
-    A2: () => import("./ar-grammaire-a2.json").then(lot),
-    B1: () => import("./ar-grammaire-b1.json").then(lot),
-    B2: () => import("./ar-grammaire-b2.json").then(lot),
-    C1: () => import("./ar-grammaire-c1.json").then(lot),
-    C2: () => import("./ar-grammaire-c2.json").then(lot),
+    A1: () => reunir(import("./ar-grammaire-a1.json"), import("./ar-grammaire-plus-a1.json")),
+    A2: () => reunir(import("./ar-grammaire-a2.json"), import("./ar-grammaire-plus-a2.json")),
+    B1: () => reunir(import("./ar-grammaire-b1.json"), import("./ar-grammaire-plus-b1.json")),
+    B2: () => reunir(import("./ar-grammaire-b2.json"), import("./ar-grammaire-plus-b2.json")),
+    C1: () => reunir(import("./ar-grammaire-c1.json"), import("./ar-grammaire-plus-c1.json")),
+    C2: () => reunir(import("./ar-grammaire-c2.json"), import("./ar-grammaire-plus-c2.json")),
   },
 };
 

@@ -10,7 +10,7 @@ import { useTextes } from "@/lib/modules/textes-client";
 import { Journee } from "../Accueil";
 import { useDonnees } from "../donnees";
 import type { Lancement } from "../Seance";
-import { BarreProgres, ICONES_THEMES, progresDe, useThemes } from "../Vocabulaire";
+import { BarreProgres, ICONES_THEMES, progresDe, useBandes, useThemes, useToutesLesEntrees } from "../Vocabulaire";
 import { Ecouter } from "./outils";
 import "./arabe.css";
 
@@ -39,11 +39,13 @@ export function AccueilArabe({ lancer, aller }: Props) {
   const [maintenant] = useState(() => Date.now());
   const t = useTextes("langues");
   const themes = useThemes();
-  const toutes = useMemo(() => themes.flatMap((x) => x.entrees), [themes]);
+  const bandes = useBandes();
+  // Tous les mots, chacun une fois : ceux des thèmes et ceux de la liste par fréquence.
+  const toutes = useToutesLesEntrees();
   const mot = motDuJour(maintenant, toutes);
   const elements = useMemo(() => [...toutes.map(elementDEntree), ...mots.filter((m) => !m.passage).map(elementDe)], [mots, toutes]);
   const dus = elements.filter((e) => estDue(cartes.get(e.id), maintenant)).length;
-  const enCours = themes
+  const enCours = [...themes, ...bandes]
     .map((x) => ({ t: x, p: progresDe(x.entrees.map((e) => e.id), cartes, maintenant) }))
     .sort((a, b) => b.p.dus - a.p.dus || b.p.total - b.p.nouveau - (a.p.total - a.p.nouveau))
     .slice(0, 4);

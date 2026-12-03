@@ -1,6 +1,8 @@
 /*
  * Contrôle des leçons arabes des Règles.
- *   npx tsx scripts/langues/arabe/regles/valider.mts <conjugaison|grammaire> <a|b|c>
+ *   npx tsx scripts/langues/arabe/regles/valider.mts <conjugaison|grammaire> <a|b|c> [plus]
+ * « plus » : les leçons ajoutées (src/lib/regles/arabe/<section>-plus-<palier>.ts, une liste d'Ajout { apres, lecon }),
+ * leurs explications (cours/ar-<section>-plus-<palier>.ts) et leurs exercices (entrainement/ar-<section>-plus-<niveau>.json).
  * Lit src/lib/regles/arabe/<section>-<palier>.ts, src/lib/regles/cours/ar-<section>-<palier>.ts et
  * src/lib/regles/entrainement/ar-<section>-<niveau>.json. Sortie non nulle s'il reste une erreur.
  */
@@ -8,9 +10,11 @@ import { existsSync, readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { contientArabe } from "../../../../src/lib/langues/langue";
 import { estHaraka, motsMalVocalises, soukounsQuiSeSuivent } from "../../../../src/lib/langues/arabe/ecriture";
-import type { Cours, Exercice, Lecon } from "../../../../src/lib/regles/types";
+import type { Ajout, Cours, Exercice, Lecon } from "../../../../src/lib/regles/types";
 
-const [section, palier] = process.argv.slice(2);
+const [section, palier, mode] = process.argv.slice(2);
+const plus = mode === "plus";
+const suffixe = plus ? "-plus" : "";
 if (!["conjugaison", "grammaire"].includes(section) || !["a", "b", "c"].includes(palier)) {
   console.log("Usage : valider.mts <conjugaison|grammaire> <a|b|c>");
   process.exit(2);
@@ -66,11 +70,28 @@ function question(ou: string, x: Exercice) {
   } else err(ou, "type de question inconnu");
 }
 
-const fichierLecons = `${racine}src/lib/regles/arabe/${section}-${palier}.ts`;
-const nomExport = `AR_${section.toUpperCase()}_${palier.toUpperCase()}`;
+const fichierLecons = `${racine}src/lib/regles/arabe/${section}${suffixe}-${palier}.ts`;
+const nomExport = `AR_${section.toUpperCase()}${plus ? "_PLUS" : ""}_${palier.toUpperCase()}`;
 if (!existsSync(fichierLecons)) err(section, `fichier manquant : ${fichierLecons}`);
-const lecons: Lecon[] = existsSync(fichierLecons) ? (((await import(pathToFileURL(fichierLecons).href)) as Record<string, Lecon[]>)[nomExport] ?? []) : [];
+const brut = existsSync(fichierLecons) ? ((await import(pathToFileURL(fichierLecons).href)) as Record<string, unknown>)[nomExport] : undefined;
+const ajouts = plus ? ((brut ?? []) as Ajout[]) : [];
+const lecons: Lecon[] = plus ? ajouts.map((a) => a.lecon) : ((brut ?? []) as Lecon[]);
 if (existsSync(fichierLecons) && !lecons.length) err(section, `l'export ${nomExport} est vide ou absent`);
+
+// Les leçons déjà là (les trois paliers de la section) : un ajout se place après l'une d'elles, sans reprendre son identifiant.
+const existantes = new Map<string, Lecon>();
+if (plus)
+  for (const pal of ["a", "b", "c"]) {
+    const f = `${racine}src/lib/regles/arabe/${section}-${pal}.ts`;
+    const l = ((await import(pathToFileURL(f).href)) as Record<string, Lecon[]>)[`AR_${section.toUpperCase()}_${pal.toUpperCase()}`] ?? [];
+    for (const x of l) existantes.set(x.id, x);
+  }
+for (const a of ajouts) {
+  const avant = existantes.get(a.apres) ?? lecons.find((x) => x.id === a.apres);
+  if (!a.apres || !avant) err(`${a.lecon?.id}`, `« apres » doit nommer une leçon existante (« ${a.apres} »)`);
+  else if (avant.niveau !== a.lecon.niveau) err(`${a.lecon?.id}`, `« apres » (${a.apres}) est de niveau ${avant.niveau}, la leçon de niveau ${a.lecon.niveau}`);
+  if (existantes.has(a.lecon?.id)) err(`${a.lecon?.id}`, "cet identifiant existe déjà dans le parcours");
+}
 
 const ids = new Set<string>();
 for (const l of lecons) {
@@ -95,7 +116,7 @@ for (const l of lecons) {
   arabe(`${ou} secret`, l.secret?.formule);
 }
 
-const fichierCours = `${racine}src/lib/regles/cours/ar-${section}-${palier}.ts`;
+const fichierCours = `${racine}src/lib/regles/cours/ar-${section}${suffixe}-${palier}.ts`;
 const cours: Record<string, Cours> = existsSync(fichierCours) ? (((await import(pathToFileURL(fichierCours).href)) as { COURS: Record<string, Cours> }).COURS ?? {}) : {};
 if (!existsSync(fichierCours)) err(section, `fichier manquant : ${fichierCours}`);
 for (const l of lecons) {
@@ -124,7 +145,7 @@ for (const l of lecons) {
 for (const id of Object.keys(cours)) if (!ids.has(id)) err(`${id} (cours)`, "aucune leçon ne porte cet identifiant");
 
 for (const niveau of niveaux) {
-  const f = `${racine}src/lib/regles/entrainement/ar-${section}-${niveau.toLowerCase()}.json`;
+  const f = `${racine}src/lib/regles/entrainement/ar-${section}${suffixe}-${niveau.toLowerCase()}.json`;
   if (!existsSync(f)) {
     err(section, `fichier manquant : ${f}`);
     continue;
@@ -147,6 +168,6 @@ for (const niveau of niveaux) {
   for (const id of Object.keys(lot)) if (!ids.has(id)) err(`${id} (entraînement ${niveau})`, "aucune leçon ne porte cet identifiant");
 }
 
-console.log(`\n${section} ${palier} : ${lecons.length} leçons, ${Object.keys(cours).length} explications.`);
+console.log(`\n${section} ${palier}${plus ? " (ajouts)" : ""} : ${lecons.length} leçons, ${Object.keys(cours).length} explications.`);
 console.log(erreurs ? `${erreurs} erreur(s).` : "Tout est bon.");
 process.exit(erreurs ? 1 : 0);

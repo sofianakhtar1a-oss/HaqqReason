@@ -33,7 +33,7 @@ export type DefFonction = {
 };
 
 export const MODULES_PREMIUM: DefModulePremium[] = [
-  { id: "truchement", nom: "Le Truchement", adresse: "/langues", resume: "L'anglais du A1 au C2 : vocabulaire, histoires, dictées, immersion, règles." },
+  { id: "truchement", nom: "Le Polyglotte", adresse: "/langues", resume: "L'anglais et l'arabe du A1 au C2 : vocabulaire, histoires, dictées, immersion, règles ; l'alphabet et la lecture de l'arabe." },
   { id: "alambic", nom: "L'Alambic", adresse: "/alambic", resume: "Convertir, assembler et transformer ses fichiers." },
   { id: "calame", nom: "Le Calame", adresse: "/ecrire", resume: "Écrire, mettre en page et exporter ses documents." },
   { id: "portulan", nom: "Le Portulan", adresse: "/monde", resume: "La géographie du monde en jouant." },
@@ -62,7 +62,7 @@ export const FONCTIONS: DefFonction[] = [
   { id: "truchement.dictee-surprise", module: "truchement", nom: "Dictée surprise", unite: u("dictée", "dictées"), defaut: L(1, "jour"), verrou: "serveur" },
   { id: "truchement.immersion", module: "truchement", nom: "Écouter : vidéos et sons en immersion", unite: u("vidéo ou son", "vidéos ou sons"), distinct: true, defaut: L(3, "semaine"), verrou: "appareil" },
   { id: "truchement.lire", module: "truchement", nom: "Lire : PDF et livres traduits au mot", unite: u("livre", "livres"), distinct: true, defaut: L(3, "semaine"), verrou: "appareil" },
-  { id: "truchement.regles", module: "truchement", nom: "Les leçons des règles de l'anglais", unite: u("leçon", "leçons"), defaut: LIBRE, verrou: "appareil" },
+  { id: "truchement.regles", module: "truchement", nom: "Les leçons de grammaire et de conjugaison", unite: u("leçon", "leçons"), defaut: LIBRE, verrou: "appareil" },
   { id: "truchement.examens", module: "truchement", nom: "Examens de niveau et diplômes", unite: u("examen", "examens"), defaut: L(1, "mois"), verrou: "appareil" },
   { id: "truchement.positionnement", module: "truchement", nom: "Test de positionnement", unite: u("test", "tests"), defaut: LIBRE, verrou: "appareil" },
   { id: "truchement.dictionnaire", module: "truchement", nom: "Le dictionnaire personnel", unite: u("mot", "mots"), defaut: LIBRE, verrou: "appareil" },
@@ -154,7 +154,7 @@ export const ESSAI_MAX = 30;
 export const LIMITE_MAX = 999;
 export const OFFERTS_MAX = 500;
 export const VERSION_CGV_DEFAUT = "2026-11-23";
-export const ACCROCHE_DEFAUT = "Tout HaqqReason, sans limite : chaque histoire, chaque dictée, chaque outil, et les diplômes du Truchement.";
+export const ACCROCHE_DEFAUT = "Tout HaqqReason, sans limite : chaque histoire, chaque dictée, chaque outil, et les diplômes du Polyglotte.";
 
 export const VENDEUR_VIDE: Vendeur = { nom: "", forme: "", siret: "", adresse: "", email: "", tva: "", mediateur: "" };
 

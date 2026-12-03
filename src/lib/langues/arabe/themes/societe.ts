@@ -42,7 +42,7 @@ export const SOCIETE = themeAr(
 ثَوْرَةٌ | révolution | n | B2 | thawra | ثَوْرَاتٌ | قَامَتِ الثَّوْرَةُ ضِدَّ الظُّلْمِ. | La révolution a éclaté contre l'injustice.
 سُلْطَةٌ | pouvoir, autorité | n | B2 | sulṭa | سُلُطَاتٌ | السُّلْطَةُ فِي يَدِ الشَّعْبِ. | Le pouvoir est entre les mains du peuple.
 قَضَاءٌ | justice (institution), magistrature | n | B2 | qaḍāʾ | - | يَجِبُ أَنْ يَكُونَ الْقَضَاءُ مُسْتَقِلًّا. | La justice doit être indépendante.
-حَاكِمٌ | gouverneur, dirigeant | n | B2 | ḥākim | حُكَّامٌ | يُحِبُّ النَّاسُ الْحَاكِمَ الْعَادِلَ. | Les gens aiment le dirigeant juste.
+حَاكِمٌ | dirigeant, gouverneur | n | B2 | ḥākim | حُكَّامٌ | يُحِبُّ النَّاسُ الْحَاكِمَ الْعَادِلَ. | Les gens aiment le dirigeant juste.
 مُظَاهَرَةٌ | manifestation | n | B2 | muẓāhara | مُظَاهَرَاتٌ | خَرَجَ النَّاسُ فِي مُظَاهَرَةٍ كَبِيرَةٍ. | Les gens sont sortis dans une grande manifestation.
 اِسْتِقْلَالٌ | indépendance | n | B2 | istiqlāl | - | نَالَتِ الْبِلَادُ اسْتِقْلَالَهَا. | Le pays a obtenu son indépendance.
 اِتِّفَاقٌ | accord | n | B2 | ittifāq | اِتِّفَاقَاتٌ | وَقَّعَ الْبَلَدَانِ اتِّفَاقًا جَدِيدًا. | Les deux pays ont signé un nouvel accord.
@@ -55,6 +55,6 @@ export const SOCIETE = themeAr(
 مُعَارَضَةٌ | opposition | n | C1 | muʿāraḍa | - | تُرَاقِبُ الْمُعَارَضَةُ عَمَلَ الْحُكُومَةِ. | L'opposition surveille l'action du gouvernement.
 مُفَاوَضَاتٌ | négociations | n | C1 | mufāwaḍāt | - | بَدَأَتِ الْمُفَاوَضَاتُ بَيْنَ الطَّرَفَيْنِ. | Les négociations ont commencé entre les deux parties.
 أَغْلَبِيَّةٌ | majorité | n | C1 | aghlabiyya | - | فَازَ الْحِزْبُ بِالْأَغْلَبِيَّةِ. | Le parti a remporté la majorité.
-شُورَى | consultation (chûrâ) | n | C1 | shūrā | - | الشُّورَى مَبْدَأٌ مَعْرُوفٌ فِي الْإِسْلَامِ. | La consultation est un principe connu en islam.
+شُورَى | consultation mutuelle, concertation (shūrā) | n | C1 | shūrā | - | الشُّورَى مَبْدَأٌ مَعْرُوفٌ فِي الْإِسْلَامِ. | La consultation est un principe connu en islam.
 `,
 );

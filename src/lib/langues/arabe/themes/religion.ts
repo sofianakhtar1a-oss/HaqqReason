@@ -10,7 +10,7 @@ export const RELIGION = themeAr(
 إِسْلَامٌ | islam | n | A1 | islām | - | الْإِسْلَامُ دِينُ الرَّحْمَةِ. | L'islam est la religion de la miséricorde.
 مُسْلِمٌ | musulman | n | A1 | muslim | مُسْلِمُونَ | الْمُسْلِمُ يُصَلِّي فِي الْمَسْجِدِ. | Le musulman prie à la mosquée.
 اللّٰهُ | Dieu, Allah | n | A1 | allāh | - | اللّٰهُ وَاحِدٌ. | Dieu est unique.
-صَلَاةٌ | prière | n | A1 | ṣalāh | صَلَوَاتٌ | الصَّلَاةُ عِبَادَةٌ عَظِيمَةٌ. | La prière est un grand acte d'adoration.
+صَلَاةٌ | prière | n | A1 | ṣalāh | صَلَوَاتٌ | نُصَلِّي خَمْسَ صَلَوَاتٍ فِي الْيَوْمِ. | Nous faisons cinq prières par jour.
 مَسْجِدٌ | mosquée | n | A1 | masjid | مَسَاجِدُ | الْمَسْجِدُ قَرِيبٌ مِنْ بَيْتِنَا. | La mosquée est proche de notre maison.
 صَلَّى | prier | v | A1 | ṣallā | يُصَلِّي · صَلَاةٌ | صَلَّى أَبِي الْفَجْرَ فِي الْمَسْجِدِ. | Mon père a accompli la prière de l'aube à la mosquée.
 إِيمَانٌ | foi | n | A2 | īmān | - | الْإِيمَانُ فِي الْقَلْبِ. | La foi est dans le cœur.
@@ -41,18 +41,18 @@ export const RELIGION = themeAr(
 فَجْرٌ | aube, prière de l'aube | n | A2 | fajr | - | نَسْتَيْقِظُ لِصَلَاةِ الْفَجْرِ. | Nous nous réveillons pour la prière de l'aube.
 جُمُعَةٌ | vendredi | n | A2 | jumuʿa | جُمُعَاتٌ | نَذْهَبُ إِلَى الْمَسْجِدِ يَوْمَ الْجُمُعَةِ. | Nous allons à la mosquée le vendredi.
 رُكْنٌ | pilier | n | A2 | rukn | أَرْكَانٌ | لِلْإِسْلَامِ خَمْسَةُ أَرْكَانٍ. | L'islam a cinq piliers.
-الدُّنْيَا | ici-bas, la vie présente | n | B1 | ad-dunyā | - | الدُّنْيَا دَارُ اِمْتِحَانٍ. | Ici-bas est une demeure d'épreuve.
-الْآخِرَةُ | l'au-delà | n | B1 | al-ākhira | - | الدُّنْيَا فَانِيَةٌ وَالْآخِرَةُ بَاقِيَةٌ. | Ici-bas est éphémère et l'au-delà est durable.
-قِيَامَةٌ | résurrection | n | B1 | qiyāma | - | تُحَاسَبُ كُلُّ نَفْسٍ يَوْمَ الْقِيَامَةِ. | Chaque âme sera jugée le jour de la résurrection.
-حِسَابٌ | compte, jugement | n | B1 | ḥisāb | - | يَخَافُ الْمُؤْمِنُ يَوْمَ الْحِسَابِ. | Le croyant craint le jour du jugement.
+الدُّنْيَا | ici-bas, la vie présente | n | B1 | ad-dunyā | - | الدُّنْيَا دَارُ اِمْتِحَانٍ. | La vie d'ici-bas est une demeure d'épreuve.
+الْآخِرَةُ | l'au-delà | n | B1 | al-ākhira | - | الدُّنْيَا فَانِيَةٌ وَالْآخِرَةُ بَاقِيَةٌ. | La vie d'ici-bas est éphémère et l'au-delà est durable.
+قِيَامَةٌ | résurrection, Jour de la Résurrection | n | B1 | qiyāma | - | تُحَاسَبُ كُلُّ نَفْسٍ يَوْمَ الْقِيَامَةِ. | Chaque âme sera jugée le jour de la résurrection.
+حِسَابٌ | compte, calcul ; jugement des actes | n | B1 | ḥisāb | - | يَخَافُ الْمُؤْمِنُ يَوْمَ الْحِسَابِ. | Le croyant craint le jour du jugement.
 جَهَنَّمُ | Géhenne, Enfer | n | B1 | jahannam | - | نَخَافُ عَذَابَ جَهَنَّمَ. | Nous craignons le châtiment de la Géhenne.
-شَهَادَةٌ | attestation de foi, témoignage | n | B1 | shahāda | شَهَادَاتٌ | الشَّهَادَةُ هِيَ أَوَّلُ رُكْنٍ فِي الْإِسْلَامِ. | L'attestation de foi est le premier pilier de l'islam.
+شَهَادَةٌ | témoignage ; attestation de foi | n | B1 | shahāda | شَهَادَاتٌ | الشَّهَادَةُ هِيَ أَوَّلُ رُكْنٍ فِي الْإِسْلَامِ. | L'attestation de foi est le premier pilier de l'islam.
 ذِكْرٌ | évocation de Dieu, rappel | n | B1 | dhikr | أَذْكَارٌ | يُحِبُّ الْمُسْلِمُ ذِكْرَ اللّٰهِ صَبَاحًا وَمَسَاءً. | Le musulman aime évoquer Dieu matin et soir.
 تَوْبَةٌ | repentir | n | B1 | tawba | تَوْبَاتٌ | يَقْبَلُ اللّٰهُ التَّوْبَةَ مِنْ عِبَادِهِ. | Dieu accepte le repentir de ses serviteurs.
 مَغْفِرَةٌ | pardon | n | B1 | maghfira | - | نَطْلُبُ مِنَ اللّٰهِ الْمَغْفِرَةَ. | Nous demandons à Dieu le pardon.
 طَهَارَةٌ | pureté rituelle | n | B1 | ṭahāra | - | الطَّهَارَةُ شَرْطٌ لِصِحَّةِ الصَّلَاةِ. | La pureté rituelle est une condition de validité de la prière.
 خُطْبَةٌ | prêche, sermon | n | B1 | khuṭba | خُطَبٌ | يَسْمَعُ النَّاسُ خُطْبَةَ الْإِمَامِ. | Les gens écoutent le prêche de l'imam.
-قَدَرٌ | destin, décret divin | n | B2 | qadar | أَقْدَارٌ | نُؤْمِنُ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ. | Nous croyons au décret divin, qu'il soit bon ou mauvais.
+قَدَرٌ | décret divin, destinée | n | B2 | qadar | أَقْدَارٌ | نُؤْمِنُ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ. | Nous croyons au décret divin, qu'il soit bon ou mauvais.
 تَوْحِيدٌ | unicité de Dieu | n | B2 | tawḥīd | - | التَّوْحِيدُ أَصْلُ الْإِسْلَامِ. | L'unicité de Dieu est le fondement de l'islam.
 مِحْرَابٌ | mihrab (niche de la mosquée) | n | B2 | miḥrāb | مَحَارِيبُ | يَقِفُ الْإِمَامُ أَمَامَ الْمِحْرَابِ. | L'imam se tient devant le mihrab.
 مِنْبَرٌ | minbar (chaire de la mosquée) | n | B2 | minbar | مَنَابِرُ | يَصْعَدُ الْخَطِيبُ إِلَى الْمِنْبَرِ. | Le prédicateur monte sur le minbar.

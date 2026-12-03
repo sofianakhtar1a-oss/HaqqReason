@@ -1,0 +1,24 @@
+{
+  "id": "ar-le-train-pour-fes",
+  "titre": "الْقِطَارُ إِلَى فَاسَ",
+  "titreFr": "Le train pour Fès",
+  "auteur": "HaqqReason",
+  "niveau": "A2",
+  "genre": "Voyage",
+  "longue": true,
+  "resume": "Lina a treize ans et prend seule le train de Rabat à Fès, pour une semaine chez sa cousine Salma. Entre un vieil homme qui raconte l'histoire de la ville, une mosquée fondée par une femme exceptionnelle et le tintement des marteaux du souk, son sac a disparu : saura-t-elle le retrouver ?",
+  "questions": [
+    { "q": "Où Lina va-t-elle passer une semaine ?", "o": ["Chez sa cousine Salma, à Fès", "Chez sa grand-mère, à Rabat", "Chez son oncle, à Casablanca"], "i": "Relis la première page.", "e": "Lina part seule de Rabat pour passer une semaine à Fès chez sa cousine Salma." },
+    { "q": "Où Lina pose-t-elle son sac dans le train ?", "o": ["Sur l'étagère au-dessus de sa tête", "Sous son siège", "Sur ses genoux"], "i": "Pense à la deuxième page, juste après qu'elle s'est assise.", "e": "Elle pose son sac sur l'étagère, au-dessus de sa tête, près de la fenêtre." },
+    { "q": "Comment s'appelle le bébé de la famille assise en face de Lina ?", "o": ["Youssef", "Karim", "Idriss"], "i": "Sa mère le présente à Lina.", "e": "Le bébé s'appelle Youssef et il a huit mois." },
+    { "q": "Que fait le vieil homme dans la vie ?", "o": ["Il fabrique des plateaux en cuivre", "Il vend du cuir", "Il est contrôleur dans le train"], "i": "Il parle du souk des dinandiers.", "e": "Il travaille au souk des dinandiers et fabrique des plateaux en cuivre." },
+    { "q": "Que fit Fatima al-Fihriya de l'argent de son père ?", "o": ["Elle bâtit une mosquée et une université", "Elle ouvrit une boutique de cuir", "Elle partit voyager"], "i": "Le vieil homme raconte son histoire dans le train.", "e": "Après la mort de son père, elle utilisa son argent pour bâtir la mosquée d'al-Qarawiyyīn, qui abrite aussi une université." },
+    { "q": "Que remarque Lina en arrivant à la gare de Fès ?", "o": ["Elle a oublié son sac dans le train", "Elle a perdu son billet", "Salma n'est pas venue"], "i": "Elle regarde ses mains et crie.", "e": "Lina s'aperçoit qu'elle a oublié son sac dans le train, qui repart déjà." },
+    { "q": "À qui Lina et Salma décrivent-elles le sac ?", "o": ["À Karim, l'employé des objets trouvés", "Au contrôleur du train", "Au vieil homme"], "i": "Elles vont au bureau des objets trouvés.", "e": "Elles décrivent le sac à Karim, qui travaille au bureau des objets trouvés de la gare." },
+    { "q": "Que donne le vendeur aux filles sur la terrasse des tanneries ?", "o": ["Une feuille de menthe", "Un verre de thé", "Un morceau de cuir"], "i": "C'est à cause de l'odeur.", "e": "Il donne à chacune une feuille de menthe à mettre près du nez, à cause de l'odeur forte du cuir." },
+    { "q": "Pourquoi Lina est-elle triste à la mosquée d'al-Qarawiyyīn ?", "o": ["Son carnet, où elle voulait écrire, est perdu", "Elle est très fatiguée", "Elle a perdu Salma dans la foule"], "i": "Elle voulait noter tout ce qu'elle apprend.", "e": "Lina voulait écrire dans son carnet ce qu'elle apprenait, mais le carnet est dans le sac perdu." },
+    { "q": "Qui a trouvé le sac, et où ?", "o": ["Le vieil homme, dans le train", "Karim, sur le quai", "Salma, à la maison"], "i": "Il le range sur une étagère de sa boutique.", "e": "L'oncle Idriss a trouvé le sac dans le train après le départ de Lina, et l'a gardé dans sa boutique." },
+    { "q": "Pourquoi personne n'a-t-il répondu quand Salma a rappelé le numéro inconnu ?", "o": ["La batterie du téléphone du vieil homme était vide", "Il dormait déjà", "Il avait perdu le numéro"], "i": "Le vieil homme l'explique dans sa boutique.", "e": "Après un premier appel manqué, la batterie du téléphone de l'oncle Idriss s'était vidée." },
+    { "q": "Quel cadeau l'oncle Idriss offre-t-il à Lina ?", "o": ["Un petit plateau en cuivre", "Une grande théière", "Un sac neuf"], "i": "C'est pour qu'elle se souvienne de Fès.", "e": "Il lui offre un petit plateau en cuivre pour qu'elle se souvienne de Fès." }
+  ]
+}
