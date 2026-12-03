@@ -172,7 +172,7 @@ const absent = (v: Verset, mot: number, regle: IdRegle) => assert.ok(!surMot(v, 
 /* ---------- Les leçons, la banque d'exemples et les points ---------- */
 {
   const b = banque as unknown as BanqueTajwid;
-  assert.equal(LECONS_TAJWID.length, 23);
+  assert.equal(LECONS_TAJWID.length, 25);
   assert.ok(b.exemples.length > 1500);
   for (const id of Object.keys(REGLES) as IdRegle[]) {
     assert.ok(b.exemples.some((e) => e.r === id), `aucun exemple pour ${id}`);

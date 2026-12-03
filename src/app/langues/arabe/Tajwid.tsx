@@ -12,7 +12,7 @@ import { enregistrerSerie, useSuivi } from "@/lib/regles/suivi";
 import { Classement } from "../Classement";
 
 /*
- * Le tajwīd (lecture de Ḥafṣ) : un parcours de 23 leçons, à part de « Apprendre à lire ».
+ * Le tajwīd (lecture de Ḥafṣ) : un parcours de leçons (LECONS_TAJWID), à part de « Apprendre à lire ».
  * Chaque leçon explique ses règles avec des passages du Coran colorés comme dans un muṣḥaf de tajwīd,
  * leur prononciation écrite et la durée de chaque allongement en « temps » ; puis un entraînement de
  * dix questions (quelle règle ? combien de temps ? lourd ou léger ? lis puis vérifie), corrigées et

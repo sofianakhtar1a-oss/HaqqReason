@@ -13,7 +13,8 @@ import { sansHarakat } from "./ecriture";
 
 /* ---------- Les grappes : une lettre et ses signes ---------- */
 
-const MARQUE = /[ً-ٰٟ]/;
+/** Les signes qui se posent sur une lettre : harakat, chadda, soukoun, tanwīn, petit alif, et les petits signes du muṣḥaf (soukoun rond, petits wāw et yāʾ, lettre muette…). */
+const MARQUE = /[\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E8\u06EA-\u06ED\u08F0-\u08F2]/;
 export const FATHA = "َ";
 export const DAMMA = "ُ";
 export const KASRA = "ِ";
@@ -43,16 +44,42 @@ const LATIN: Record<string, string> = {
 /** Les lettres solaires : après l'article, le lām s'efface et la lettre se double. */
 const SOLAIRES = new Set([..."تثدذرزسشصضطظلن"]);
 
-function voyelleDe(signes: string): "a" | "i" | "u" | "an" | "in" | "un" | "ā" | "" {
+/** Les petits signes du muṣḥaf : le petit wāw (ـُۥ, « ū »), le petit yāʾ (ـِۦ, « ī »), la lettre qu'on ne dit pas (۟) et le soukoun rond (ۡ). */
+const PETIT_WAW = "\u06E5";
+const PETIT_YA = "\u06E6";
+const MUETTE = "\u06DF";
+const SOUKOUN_ROND = "\u06E1";
+
+function voyelleDe(signes: string): "a" | "i" | "u" | "an" | "in" | "un" | "ā" | "ū" | "ī" | "" {
   if (signes.includes(TANWIN_A)) return "an";
   if (signes.includes(TANWIN_I)) return "in";
   if (signes.includes(TANWIN_U)) return "un";
+  if (signes.includes(PETIT_WAW)) return "ū";
+  if (signes.includes(PETIT_YA)) return "ī";
+  // Un petit alif, même avec une fatha (مَٰلِكِ) : la voyelle est longue.
+  if (signes.includes(ALIF_SUSCRIT)) return "ā";
   if (signes.includes(FATHA)) return "a";
   if (signes.includes(KASRA)) return "i";
   if (signes.includes(DAMMA)) return "u";
-  if (signes.includes(ALIF_SUSCRIT)) return "ā";
   return "";
 }
+
+/** Une grappe vue par la lecture : l'alif de liaison ٱ devient un alif (en gardant la trace), le soukoun rond un soukoun. */
+type GrappeLue = Grappe & { wasl?: boolean };
+function logique(g: GrappeLue[]): GrappeLue[] {
+  return g.map((x) => {
+    let lettre = x.lettre;
+    const wasl = x.wasl || lettre === "ٱ";
+    if (lettre === "ٱ") lettre = "ا";
+    const signes = x.signes.split(SOUKOUN_ROND).join(SOUKOUN);
+    // Un ى qui porte une voyelle ou une chadda (أَىِّ) est un vrai yāʾ.
+    if (lettre === "ى" && /[\u064E-\u0652]/.test(signes)) lettre = "ي";
+    return { lettre, signes, wasl };
+  });
+}
+
+/** Le nom d'Allah (ٱللَّهِ, لِلَّهِ, بِٱللَّهِ…) : le second lām porte un « ā » que l'écriture du muṣḥaf ne note pas toujours. */
+const ALLAH = /^(?:(?:[وفبت]?ا)?لله|[وف]?لله)$/;
 
 /**
  * L'article collé à une particule : وَالْ, فَالْ (et, alors), بِالْ (avec), كَالْ (comme), وَبِالْ…, et لِلْ
@@ -78,22 +105,36 @@ function lamInterne(g: Grappe[]): number {
 /** Le rôle de chaque grappe d'un mot : une consonne qui se prononce, une voyelle longue, une lettre muette. */
 type Role = { sorte: "consonne" | "longue" | "muette"; latin: string; voyelle: string; double: boolean };
 
-function roles(g: Grappe[], debutDePhrase: boolean): Role[] {
+function roles(brut: GrappeLue[], debutDePhrase: boolean): Role[] {
+  const g = logique(brut);
   const r: Role[] = [];
   const article = g.length > 2 && g[0].lettre === "ا" && g[1].lettre === "ل" && !voyelleDe(g[0].signes);
   const interne = article ? -1 : lamInterne(g);
+  // Le nom d'Allah, et les mots écrits dans le muṣḥaf (alif de liaison ٱ, petits signes) : un آ après une fatha y est un « ā » long.
+  const bare = g.map((x) => x.lettre).join("");
+  const mushaf = brut.some((x) => x.wasl || x.lettre === "ٱ" || /[\u06D6-\u06ED]/.test(x.signes)) || (g[0].lettre === "ء" && g[1]?.lettre === "ا");
   for (let i = 0; i < g.length; i++) {
     const { lettre, signes } = g[i];
     const v = voyelleDe(signes);
     const avant = r[i - 1];
     const voyelleAvant = i > 0 ? voyelleDe(g[i - 1].signes) : "";
     const double = signes.includes(CHADDA);
+    // Une lettre marquée d'un petit zéro (وا۟ ا۟) ne se dit pas.
+    if (signes.includes(MUETTE)) {
+      r.push({ sorte: "muette", latin: "", voyelle: "", double: false });
+      continue;
+    }
     // L'article : l'alif de liaison (prononcé « a » en début de phrase), puis le lām (muet devant une solaire).
     if (article && i === 0) {
       r.push({ sorte: debutDePhrase ? "consonne" : "muette", latin: "", voyelle: debutDePhrase ? "a" : "", double: false });
       continue;
     }
     if (article && i === 1) {
+      // ٱلَّذِينَ : le lām de l'article et celui du mot ne font qu'un lām doublé (« al-ladhīna »).
+      if (double) {
+        r.push({ sorte: "consonne", latin: "l", voyelle: v, double: true });
+        continue;
+      }
       const solaire = g[2] && SOLAIRES.has(g[2].lettre) && g[2].signes.includes(CHADDA);
       r.push({ sorte: solaire ? "muette" : "consonne", latin: solaire ? "" : "l", voyelle: "", double: false });
       continue;
@@ -109,22 +150,30 @@ function roles(g: Grappe[], debutDePhrase: boolean): Role[] {
       continue;
     }
     if (lettre === "ا") {
-      if (i === 0 && v) r.push({ sorte: "consonne", latin: "", voyelle: debutDePhrase ? v : "", double: false });
+      // Un alif de liaison ٱ au milieu d'un mot (وَٱهْدِنَا) ne se dit jamais.
+      if (g[i].wasl && i > 0) r.push({ sorte: "muette", latin: "", voyelle: "", double: false });
+      // ٱهْدِنَا au début : on prononce « i » (ou « u » si la voyelle de la troisième lettre est une damma).
+      else if (i === 0 && !v && g[i].wasl && debutDePhrase) r.push({ sorte: "consonne", latin: "", voyelle: g[2]?.signes.includes(DAMMA) ? "u" : "i", double: false });
+      else if (i === 0 && v) r.push({ sorte: "consonne", latin: "", voyelle: debutDePhrase ? v : "", double: false });
       else if (i === 0 || (avant && avant.voyelle === "an") || voyelleAvant === "an") r.push({ sorte: "muette", latin: "", voyelle: "", double: false });
       else if (i === g.length - 1 && g[i - 1]?.lettre === "و" && avant?.sorte === "longue") r.push({ sorte: "muette", latin: "", voyelle: "", double: false });
       else r.push({ sorte: "longue", latin: "ā", voyelle: "", double: false });
       continue;
     }
     if (lettre === "آ") {
-      r.push({ sorte: "consonne", latin: i === 0 ? "" : "ʾ", voyelle: "ā", double: false });
+      // Dans le muṣḥaf, آ après une fatha n'est que le « ā » long (ٱلضَّآلِّينَ, ٱلسَّمَآءِ) : la hamza vient après.
+      if (mushaf && voyelleAvant === "a") r.push({ sorte: "longue", latin: "ā", voyelle: "", double: false });
+      else r.push({ sorte: "consonne", latin: i === 0 ? "" : "ʾ", voyelle: "ā", double: false });
       continue;
     }
     if (lettre === "ى") {
-      r.push(voyelleAvant === "an" ? { sorte: "muette", latin: "", voyelle: "", double: false } : { sorte: "longue", latin: "ā", voyelle: "", double: false });
+      // Après un tanwīn, il se tait ; après une kasra (فِى, ٱلَّذِى), c'est un « ī » ; sinon un « ā » (عَلَى).
+      r.push(voyelleAvant === "an" ? { sorte: "muette", latin: "", voyelle: "", double: false } : { sorte: "longue", latin: voyelleAvant === "i" ? "ī" : "ā", voyelle: "", double: false });
       continue;
     }
     if ((lettre === "و" && voyelleAvant === "u") || (lettre === "ي" && voyelleAvant === "i")) {
-      if (!signes) {
+      // Le signe de madda (ٓ) éventuel ne change rien : وٓ reste un « ū » long.
+      if (!signes.replace(/[\u0653\u0654\u0655]/g, "")) {
         r.push({ sorte: "longue", latin: lettre === "و" ? "ū" : "ī", voyelle: "", double: false });
         continue;
       }
@@ -138,8 +187,10 @@ function roles(g: Grappe[], debutDePhrase: boolean): Role[] {
       r.push({ sorte: "muette", latin: "", voyelle: "", double: false });
       continue;
     }
+    // Le second lām de « Allāh » : un « ā » que le muṣḥaf n'écrit pas toujours (ٱللَّهِ, لِلَّهِ).
+    const longueAllah = lettre === "ل" && double && v === "a" && g[i + 1]?.lettre === "ه" && i + 2 === g.length && ALLAH.test(bare);
     // Pas de hamza écrite au tout début du mot (akala, islām).
-    r.push({ sorte: "consonne", latin: i === 0 && "أإء".includes(lettre) ? "" : latin, voyelle: v, double });
+    r.push({ sorte: "consonne", latin: i === 0 && "أإء".includes(lettre) ? "" : latin, voyelle: longueAllah ? "ā" : v, double });
   }
   return r;
 }
@@ -149,7 +200,7 @@ const allonger = (s: string, longue: string) => s.replace(/[aiu]$/, "") + longue
 
 /** La translittération d'un mot (pause : sans la voyelle de la fin, la tāʾ marbūṭa en « a », le tanwīn « an » en « ā »). */
 export function translitMot(mot: string, options: { debutDePhrase?: boolean; pause?: boolean } = {}): string {
-  const g = grappes(mot.replace(/[^\u0621-\u064A\u064B-\u065F\u0670\u0671\u0622\u0623\u0625]/g, ""));
+  const g = logique(grappes(mot.replace(/[^\u0621-\u064A\u064B-\u065F\u0670\u0671\u0622\u0623\u0625\u06D6-\u06DC\u06DF-\u06E8\u06EA-\u06ED]/g, "")));
   const r = roles(g, options.debutDePhrase ?? true);
   const article = g.length > 2 && g[0].lettre === "ا" && g[1].lettre === "ل" && !voyelleDe(g[0].signes);
   const interne = article ? -1 : lamInterne(g);
@@ -168,7 +219,12 @@ export function translitMot(mot: string, options: { debutDePhrase?: boolean; pau
       s = allonger(s, x.latin);
       return;
     }
-    if (article && i === 2) {
+    if (article && i === 1 && x.double) {
+      // « al-ladhīna » : le lām de l'article et le lām du mot.
+      s += `l-l${x.voyelle}`;
+      return;
+    }
+    if (article && i === 2 && !r[1].double) {
       // Devant une solaire, le lām s'efface et la lettre se double : « ash-shamsu » ; sinon « al-qamaru ».
       if (r[1].sorte === "muette") {
         s += `${x.latin}-${x.latin}${x.voyelle}`;
@@ -184,7 +240,8 @@ export function translitMot(mot: string, options: { debutDePhrase?: boolean; pau
     while (k > 0 && r[k].sorte === "muette") k--;
     const derniere = r[k];
     if (derniere?.sorte === "consonne") {
-      if (g[k].lettre === "ة") s = s.replace(/t(un|in|an|u|i|a)$/, "");
+      // La tāʾ marbūṭa se dit comme un hāʾ léger, même avec un tanwīn « an » : madrasah, shajarah.
+      if (g[k].lettre === "ة") s = s.replace(/t(un|in|an|u|i|a)$/, "h");
       else if (derniere.voyelle === "an") s = s.replace(/an$/, "ā");
       else if (["un", "in", "u", "i", "a"].includes(derniere.voyelle)) s = s.slice(0, s.length - derniere.voyelle.length);
     }
@@ -216,7 +273,7 @@ export function syllabes(mot: string, debutDePhrase = true): Syllabe[] {
     const courante = sortie[sortie.length - 1];
     if (ouvre || !courante) {
       if (role.double && courante) courante.tr += role.latin;
-      const v = role.voyelle.startsWith("a") || role.voyelle === "ā" ? "a" : role.voyelle.startsWith("i") ? "i" : role.voyelle.startsWith("u") ? "u" : "";
+      const v = role.voyelle.startsWith("a") || role.voyelle === "ā" ? "a" : role.voyelle.startsWith("i") || role.voyelle === "ī" ? "i" : role.voyelle.startsWith("u") || role.voyelle === "ū" ? "u" : "";
       sortie.push({ ar: x.lettre + x.signes, tr: role.sorte === "muette" ? "" : role.latin + role.voyelle, voyelle: v });
     } else {
       courante.ar += x.lettre + x.signes;
@@ -334,6 +391,23 @@ export function avecArticle(nom: string): string | null {
 
 const v = (lettre: string, ...signes: string[]) => signes.map((s) => lettre + s);
 
+/** La Fātiḥa, verset par verset, telle qu'elle est écrite dans le texte du Coran du module (scripts/langues/arabe/tajwid/coran.txt). */
+export const FATIHA: string[] = [
+  "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+  "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+  "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+  "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+  "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+  "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+];
+
+/** Une lettre avec ses trois voyelles derrière l'article : « al- » devant une lunaire, la lettre doublée devant une solaire. */
+const LUNAIRES = [..."أبجحخعغفقكمهوي"];
+const SOLAIRES_ORDRE = [..."تثدذرزسشصضطظلن"];
+const articleLunaire = (lettre: string) => BREVES.map((b) => `الْ${lettre === "أ" && b === KASRA ? "إ" : lettre}${b}`.normalize("NFC"));
+const articleSolaire = (lettre: string) => BREVES.map((b) => `ال${lettre}${CHADDA}${b}`.normalize("NFC"));
+
 export const ETAPES_LECTURE: EtapeLecture[] = [
   {
     id: "fatha",
@@ -437,7 +511,9 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     idee: "Une voyelle doublée à la fin du mot ajoute un « n » : كِتَابٌ « kitābun ».",
     blocs: [
       { texte: "À la fin d'un nom, la voyelle est parfois écrite deux fois : on la prononce suivie d'un « n ». C'est le tanwīn, la marque de l'indéfini (« un livre ») : ـٌ « un », ـٍ « in », ـً « an ».", exemples: ["بٌ", "بٍ", "بًا", "وَلَدٌ", "وَلَدٍ", "وَلَدًا"] },
-      { titre: "Le tanwīn « an » et son alif", texte: "Le tanwīn « an » s'écrit avec un alif après la lettre (وَلَدًا), sauf après la tāʾ marbūṭa (ـةً) et après une hamza précédée d'alif (مَاءً). Cet alif ne se prononce pas.", exemples: ["قَلَمًا", "بَابًا", "شَجَرَةً"] },
+      { titre: "Le tanwīn « an » et son alif", texte: "Le tanwīn « an » s'écrit avec un alif après la lettre (وَلَدًا) : cet alif n'est qu'un support d'écriture, il ne se prononce pas. Mais il y a quatre cas où on ne l'écrit pas, juste après.", exemples: ["قَلَمًا", "بَابًا", "كِتَابًا"] },
+      { titre: "Quatre cas sans alif", texte: "Le tanwīn « an » se pose directement sur la dernière lettre, sans alif, dans quatre cas. 1. Après une tāʾ marbūṭa : مَدْرَسَةً « madrasatan ». 2. Après une hamza précédée d'un alif long : سَمَاءً « samāʾan » (ciel). 3. Quand le mot se termine déjà par un alif, écrit ى : هُدًى « hudan » (une guidance), مُسْتَشْفًى « mustashfan » (un hôpital). 4. Après une hamza posée sur un alif : خَطَأً « khaṭaʾan » (une erreur), مَبْدَأً « mabdaʾan » (un principe).", exemples: ["مَدْرَسَةً", "سَمَاءً", "هُدًى", "مُسْتَشْفًى", "خَطَأً", "مَبْدَأً"] },
+      { titre: "Quand l'alif revient", texte: "Une hamza posée seule sur la ligne, après une lettre qui se lie, monte sur un yāʾ sans points (ـئـ) et le tanwīn « an » reprend son alif : شَيْءٌ « shayʾun » devient شَيْئًا « shayʾan ». Après une lettre qui ne se lie pas, la hamza reste sur la ligne et l'alif s'écrit aussi : جُزْءٌ devient جُزْءًا « juzʾan ».", exemples: ["شَيْءٌ", "شَيْئًا", "جُزْءٌ", "جُزْءًا"] },
     ],
     items: (m, h) => [...v("ب", TANWIN_U, TANWIN_I), "بًا", "وَلَدٌ", "وَلَدٍ", "وَلَدًا", ...vraisMots(m, ["tanwin"], ["tanwin"], h, 10, 5), ...inventes(PREMIERES, "CVCٌ", 4, h)],
   },
@@ -451,6 +527,8 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     blocs: [
       { texte: "Après une fatha, l'alif (ا) allonge le « a » : بَا « bā ». Après une damma, le wāw sans signe allonge le « u » : بُو « bū ». Après une kasra, le yāʾ sans signe allonge le « i » : بِي « bī ». On tient la voyelle deux fois plus longtemps.", exemples: ["بَا", "بُو", "بِي", "نَا", "نُو", "نِي"] },
       { titre: "Court ou long : le sens change", texte: "كَتَبَ « il a écrit », كَاتَبَ « il a correspondu » ; قَلَمٌ « un stylo », كِتَابٌ « un livre ». Écoute bien la longueur.", exemples: ["كِتَابٌ", "نُورٌ", "كَبِيرٌ", "بَابٌ", "قَالَ"] },
+      { titre: "Sur و et ي eux-mêmes", texte: "Le wāw et le yāʾ sont des consonnes comme les autres : ils peuvent porter une voyelle brève ou être suivis de leur propre prolongation. On écrit alors deux fois la même lettre : وَا « wā », وِي « wī », وُو « wū », يَا « yā », يِي « yī », يُو « yū ». Le second و ou ي n'a pas de signe : c'est lui qui allonge.", exemples: ["وَا", "وِي", "وُو", "يَا", "يِي", "يُو"] },
+      { titre: "Jamais au début d'un mot", texte: "Une lettre de prolongation vient toujours après une voyelle brève : elle ne commence jamais un mot. Au début, ا porte une hamza (أَنَا), et و et ي sont des consonnes (وَلَدٌ « waladun », يَدٌ « yadun »).", exemples: ["أَنَا", "وَلَدٌ", "يَدٌ", "وُجُوهٌ"] },
     ],
     items: (m, h) => [...v("ب", "َا", "ُو", "ِي"), ...vraisMots(m, ["tanwin"], ["longue"], h, 12, 6), ...inventes(PREMIERES, "CَاCِي", 3, h), ...inventes(PREMIERES, "CُوCَا", 3, h)],
   },
@@ -464,8 +542,9 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     blocs: [
       { texte: "Une voyelle brève (fatha, kasra, damma) se dit vite ; une voyelle longue (ا, ي, و) se tient deux fois plus longtemps. Écoute la différence.", exemples: ["بَ", "بَا", "بِ", "بِي", "بُ", "بُو"] },
       { titre: "Un mot change", texte: "كَتَبَ « kataba » (il a écrit) et كَاتَبَ « kātaba » (il a écrit à quelqu'un) ; جَمَلٌ « jamalun » (un chameau) et جَمَالٌ « jamālun » (la beauté) ; عَلِمَ « ʿalima » (il a su) et عَالِمٌ « ʿālimun » (un savant).", exemples: ["كَتَبَ", "كَاتَبَ", "جَمَلٌ", "جَمَالٌ", "عَلِمَ", "عَالِمٌ"] },
+      { titre: "Des paires à ne pas confondre", texte: "Un seul allongement et le mot n'est plus le même : رَحِيمٌ « raḥīmun » (miséricordieux) et رَحِمٌ « raḥimun » (le sein maternel, les liens de parenté) ; بَارِدٌ « bāridun » (froid) et بَرِيدٌ « barīdun » (le courrier) ; مَلِكٌ « malikun » (un roi) et مَالِكٌ « mālikun » (un propriétaire). Raccourcir une voyelle longue est une vraie faute : elle change le sens.", exemples: ["رَحِيمٌ", "رَحِمٌ", "بَارِدٌ", "بَرِيدٌ", "مَلِكٌ", "مَالِكٌ"] },
     ],
-    items: (m, h) => ["بَا", "بِي", "بُو", "كَتَبَ", "كَاتَبَ", "جَمَلٌ", "جَمَالٌ", "عَلِمَ", "عَالِمٌ", "سَمِعَ", "سَامِعٌ", "حَمَلَ", "حَامِلٌ", ...vraisMots(m, ["tanwin"], ["longue"], h, 8, 5)],
+    items: (m, h) => ["بَا", "بِي", "بُو", "كَتَبَ", "كَاتَبَ", "جَمَلٌ", "جَمَالٌ", "عَلِمَ", "عَالِمٌ", "سَمِعَ", "سَامِعٌ", "حَمَلَ", "حَامِلٌ", "رَحِيمٌ", "رَحِمٌ", "بَارِدٌ", "بَرِيدٌ", "مَلِكٌ", "مَالِكٌ", ...vraisMots(m, ["tanwin"], ["longue"], h, 8, 5)],
   },
   {
     id: "soukoun",
@@ -477,6 +556,8 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     blocs: [
       { texte: "Le soukoun (ـْ), un petit rond, dit qu'il n'y a pas de voyelle : la lettre s'accroche à la syllabe d'avant. مِنْ se lit « min » (une seule syllabe), قُلْ « qul », لَمْ « lam ».", exemples: ["مِنْ", "عَنْ", "قُلْ", "لَمْ", "هَلْ"] },
       { titre: "Des syllabes fermées", texte: "يَكْتُبُ se lit « yak-tu-bu » : le kāf sans voyelle ferme la première syllabe. Découpe le mot en syllabes, puis enchaîne-les.", exemples: ["يَكْتُبُ", "تَشْرَبُ", "نَذْهَبُ", "بَحْرٌ"] },
+      { titre: "Une syllabe fermée par n'importe quelle lettre", texte: "Toutes les lettres peuvent porter un soukoun : أَبْ « ab », إِنْ « in », أُمْ « um ». Lis d'abord la voyelle, puis la lettre sans voyelle, d'un seul souffle.", exemples: ["أَبْ", "إِبْ", "أُبْ", "أَنْ", "إِنْ", "أُمْ"] },
+      { titre: "Jamais au début d'un mot", texte: "En arabe, un mot ne commence jamais par une lettre sans voyelle : la première lettre porte toujours une voyelle (بِسْمِ « bismi »), ou c'est un alif de liaison qui s'appuie sur elle (اِسْمٌ « ismun »). Si tu crois voir un soukoun en tête de mot, relis : tu as mal découpé.", exemples: ["بِسْمِ", "كَيْفَ", "اِسْمٌ", "أَنْتَ"] },
     ],
     items: (m, h) => ["مِنْ", "عَنْ", "قُلْ", "لَمْ", "هَلْ", "بَلْ", "يَكْتُبُ", "تَشْرَبُ", ...vraisMots(m, ["tanwin", "longue"], ["soukoun"], h, 10, 6), ...inventes(PREMIERES, "CَC0CُCُ", 4, h)],
   },
@@ -504,8 +585,25 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
       { texte: "La chadda (ـّ) double la lettre : la première fois sans voyelle (elle ferme la syllabe d'avant), la seconde avec sa voyelle. رَبَّ se lit « rab-ba », أُمٌّ « um-mun », مُحَمَّدٌ « mu-ḥam-ma-dun ». Appuie sur la lettre.", exemples: ["رَبَّ", "أُمٌّ", "جَدَّ", "مُحَمَّدٌ"] },
       { titre: "Chadda et voyelle", texte: "La voyelle se lit avec la chadda : la fatha et la damma au-dessus d'elle, la kasra au-dessous de la lettre (ou sous la chadda, selon l'imprimerie) : مَرَّ « marra », سُكَّرٌ « sukkarun », بِرٌّ « birrun ».", exemples: ["مَرَّ", "سُكَّرٌ", "بِرٌّ", "سَيَّارَةٌ"] },
       { titre: "Sans chadda, un autre mot", texte: "دَرَسَ « il a étudié », دَرَّسَ « il a enseigné » : une seule chadda change le sens.", exemples: ["دَرَسَ", "دَرَّسَ", "عَلِمَ", "عَلَّمَ"] },
+      { titre: "Sans exagérer", texte: "Double la lettre, rien de plus : on appuie un peu sur la consonne, on ne rallonge pas la voyelle et on ne crie pas. رَبٌّ se dit « rab-bun » d'un mouvement régulier, pas « rrrabbbbun ».", exemples: ["رَبٌّ", "حَقٌّ", "مُرٌّ"] },
     ],
     items: (m, h) => ["رَبَّ", "جَدَّ", "مَرَّ", "دَرَّسَ", "عَلَّمَ", ...vraisMots(m, ["tanwin", "longue", "soukoun", "diphtongue", "marbouta"], ["chadda"], h, 12, 7)],
+  },
+  {
+    id: "passif",
+    titre: "Le passif : كُتِبَ « il a été écrit »",
+    notion: "الْفِعْلُ الْمَبْنِيُّ لِلْمَجْهُولِ",
+    icone: "🪶",
+    couleur: "azur",
+    idee: "Damma, kasra, fatha : كُتِبَ « il a été écrit ». Les voyelles changent, et le verbe ne fait plus l'action : il la subit.",
+    blocs: [
+      { texte: "Au passé, le passif se reconnaît à ses voyelles : une damma sur la première lettre, une kasra sur l'avant-dernière, une fatha sur la dernière (فُعِلَ). Il dit ce qui est arrivé sans dire qui l'a fait : كَتَبَ « il a écrit », mais كُتِبَ « il a été écrit ». Lis chaque signe l'un après l'autre : ce sont eux, et eux seuls, qui font la différence.", exemples: ["كَتَبَ", "كُتِبَ", "فَتَحَ", "فُتِحَ", "خَلَقَ", "خُلِقَ"] },
+      { titre: "Quelques verbes au passif", texte: "ذُكِرَ « dhukira » (il a été mentionné), ضُرِبَ « ḍuriba » (il a été frappé), قُتِلَ « qutila » (il a été tué), نُصِرَ « nuṣira » (il a été secouru), غُفِرَ « ghufira » (il a été pardonné), وُلِدَ « wulida » (il est né : littéralement, il a été mis au monde), عُلِّمَ « ʿullima » (il a été enseigné ; la chadda double le lām).", exemples: ["ذُكِرَ", "ضُرِبَ", "قُتِلَ", "نُصِرَ", "غُفِرَ", "وُلِدَ", "عُلِّمَ"] },
+      { titre: "Au présent : يُفْعَلُ", texte: "Au présent, la lettre de tête (ي, ت, ن) prend une damma, la première lettre du verbe un soukoun, la deuxième une fatha : يَكْتُبُ « il écrit » devient يُكْتَبُ « yuktabu » (il est écrit), يَفْتَحُ « il ouvre » devient يُفْتَحُ « yuftaḥu » (il est ouvert), يَقْتُلُ devient يُقْتَلُ « yuqtalu » (il est tué).", exemples: ["يَكْتُبُ", "يُكْتَبُ", "يَفْتَحُ", "يُفْتَحُ", "يَقْتُلُ", "يُقْتَلُ", "يُعْبَدُ", "يُحْمَدُ"] },
+      { titre: "Le passif des verbes à voyelle longue", texte: "Quand le verbe a un alif au milieu (قَالَ « il a dit », بَاعَ « il a vendu »), le passif prend une kasra suivie d'un yāʾ long : قِيلَ « qīla » (il a été dit), بِيعَ « bīʿa » (il a été vendu), كِيلَ « kīla » (il a été mesuré). Ici, pas de damma : lis la kasra, puis le yāʾ.", exemples: ["قَالَ", "قِيلَ", "بَاعَ", "بِيعَ", "كَالَ", "كِيلَ"] },
+      { titre: "Passif, actif ou pluriel ?", texte: "Les mêmes consonnes, trois lectures : كَتَبَ « kataba » (il a écrit), كُتِبَ « kutiba » (il a été écrit), كُتُبٌ « kutubun » (des livres). Regarde les signes avant de lire.", exemples: ["كَتَبَ", "كُتِبَ", "كُتُبٌ"] },
+    ],
+    items: (_m, h) => melanger(["كَتَبَ", "كُتِبَ", "كُتُبٌ", "فُتِحَ", "خُلِقَ", "ذُكِرَ", "وُلِدَ", "ضُرِبَ", "قُتِلَ", "نُصِرَ", "غُفِرَ", "رُحِمَ", "عُلِّمَ", "قِيلَ", "بِيعَ", "كِيلَ", "يُكْتَبُ", "يُفْتَحُ", "يُقْتَلُ", "يُذْكَرُ", "يُعْبَدُ", "يُحْمَدُ", "تُكْتَبُ", "يُنْصَرُ"], h),
   },
   {
     id: "article-lunaire",
@@ -566,6 +664,21 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     },
   },
   {
+    id: "article-lettres",
+    titre: "L'article devant chaque lettre",
+    notion: "الْ مَعَ كُلِّ حَرْفٍ",
+    icone: "🎛️",
+    couleur: "or",
+    idee: "الْ + une lettre + une voyelle : « al- » devant une lunaire, la lettre doublée devant une solaire.",
+    blocs: [
+      { titre: "Devant une lunaire : on dit « al- »", texte: "Devant chacune des lunaires, on dit « al », puis la lettre avec sa voyelle : الْبَ « al-ba », الْبِ « al-bi », الْبُ « al-bu ». Lis la même lettre avec les trois voyelles, puis passe à la suivante.", exemples: [...articleLunaire("ب"), ...articleLunaire("ع"), ...articleLunaire("ق"), ...articleLunaire("ه")] },
+      { titre: "Devant une solaire : la lettre se double", texte: "Devant une solaire, le lām se tait et la lettre se double : الشَّ « ash-sha », الشِّ « ash-shi », الشُّ « ash-shu ». La chadda te le dit : dès que tu la vois juste après الـ, ne dis pas « al ». Devant un lām, c'est le lām qui se double : اللَّ « al-la ».", exemples: [...articleSolaire("ش"), ...articleSolaire("ن"), ...articleSolaire("ر"), ...articleSolaire("ل")] },
+      { titre: "La hamza, le wāw et le yāʾ", texte: "La hamza, le wāw et le yāʾ sont lunaires : الْأَ « al-ʾa », الْإِ « al-ʾi », الْأُ « al-ʾu » ; الْوَ « al-wa » ; الْيَ « al-ya ».", exemples: [...articleLunaire("أ"), "الْوَ", "الْيَ"] },
+      { titre: "Trois lettres qui naissent au même endroit", texte: "ج, ش et ي sortent du milieu de la langue, mais une seule est solaire : ش. On dit الشَّ « ash-sha » avec la chadda, mais الْجَ « al-ja » et الْيَ « al-ya » avec « al ».", exemples: ["الشَّ", "الْجَ", "الْيَ", "الصَّ", "الضَّ", "الْغَ"] },
+    ],
+    items: (_m, h) => [...melanger(LUNAIRES.flatMap(articleLunaire), h).slice(0, 8), ...melanger(SOLAIRES_ORDRE.flatMap(articleSolaire), h).slice(0, 8)],
+  },
+  {
     id: "marbouta",
     titre: "La tāʾ marbūṭa (ة) : le féminin",
     notion: "التَّاءُ الْمَرْبُوطَةُ",
@@ -573,7 +686,7 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     couleur: "rose",
     idee: "Un hāʾ coiffé de deux points : « t » quand on enchaîne, « a » quand on s'arrête.",
     blocs: [
-      { texte: "La tāʾ marbūṭa (ة, ـة) termine la plupart des noms féminins : مَدْرَسَةٌ « une école ». Avec sa voyelle, elle se lit « t » : « madrasatun ». Quand on s'arrête sur le mot, elle devient un simple « a » (ou un léger « h ») : « madrasa ».", exemples: ["مَدْرَسَةٌ", "شَجَرَةٌ", "سَيَّارَةٌ", "مَدِينَةٌ"] },
+      { texte: "La tāʾ marbūṭa (ة, ـة) termine la plupart des noms féminins : مَدْرَسَةٌ « une école ». Avec sa voyelle, elle se lit « t » : « madrasatun ». Quand on s'arrête sur le mot, elle devient un hāʾ très léger : on dit « -ah », avec un « h » à peine soufflé : « madrasah ».", exemples: ["مَدْرَسَةٌ", "شَجَرَةٌ", "سَيَّارَةٌ", "مَدِينَةٌ"] },
       { titre: "Ne pas la confondre", texte: "La tāʾ ouverte (ت) se prononce toujours « t » ; le hāʾ (ه) toujours « h ». La tāʾ marbūṭa ne vient qu'à la fin d'un mot.", exemples: ["بِنْتٌ", "وَجْهٌ", "غُرْفَةٌ", "الْمَدْرَسَةُ"] },
     ],
     items: (m, h) => ["مَدْرَسَةٌ", "شَجَرَةٌ", ...vraisMots(m, ["tanwin", "longue", "soukoun", "diphtongue", "chadda", "article"], ["marbouta"], h, 14, 7)],
@@ -586,7 +699,7 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     couleur: "emeraude",
     idee: "Un yāʾ sans points à la fin du mot : il se lit comme un alif, « ā ».",
     blocs: [
-      { texte: "À la fin de certains mots, le « ā » long s'écrit avec un yāʾ sans points : ى. عَلَى « ʿalā » (sur), إِلَى « ilā » (vers), مُوسَى « Mūsā », هُدًى « hudan » (une guidée).", exemples: ["عَلَى", "إِلَى", "مَتَى", "هُدًى"] },
+      { texte: "À la fin de certains mots, le « ā » long s'écrit avec un yāʾ sans points : ى. عَلَى « ʿalā » (sur), إِلَى « ilā » (vers), مُوسَى « Mūsā », هُدًى « hudan » (une guidance).", exemples: ["عَلَى", "إِلَى", "مَتَى", "هُدًى"] },
       { titre: "ى ou ي ?", texte: "Avec ses deux points, ي est un yāʾ (« y » ou « ī ») : فِي « fī ». Sans points, en fin de mot, ى est un alif : عَلَى « ʿalā ».", exemples: ["فِي", "عَلَى", "بَنَى", "مَشَى"] },
     ],
     items: (m, h) => ["عَلَى", "إِلَى", "مَتَى", "بَنَى", "مَشَى", "فِي", ...vraisMots(m, ["tanwin", "longue", "soukoun", "diphtongue", "chadda", "marbouta", "hamza", "article"], ["maqsoura"], h, 10, 6)],
@@ -605,6 +718,26 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     items: (m, h) => ["أَكَلَ", "سَأَلَ", "أَبٌ", "أَنَا", ...vraisMots(m, ["tanwin", "longue", "soukoun", "diphtongue", "chadda", "marbouta", "maqsoura", "article"], ["hamza"], h, 14, 6)],
   },
   {
+    id: "hamza-supports",
+    titre: "Sur quoi pose-t-on la hamza ?",
+    notion: "كُرْسِيُّ الْهَمْزَةِ",
+    icone: "🪑",
+    couleur: "or",
+    idee: "Au début : toujours un alif. Au milieu ou à la fin : la voyelle la plus forte choisit le support (ئ, ؤ ou أ).",
+    blocs: [
+      { titre: "Le son ne change pas", texte: "Quel que soit son support, la hamza se dit toujours de la même façon : un petit arrêt de la gorge. Le support (alif, wāw, yāʾ sans points, ou rien) n'est qu'une question d'écriture, et il suit une règle. La comprendre aide à lire et à écrire.", exemples: ["سَأَلَ", "مُؤْمِنٌ", "بِئْرٌ", "سَمَاءٌ"] },
+      { titre: "Au début du mot : toujours l'alif", texte: "Au début, la hamza est toujours posée sur un alif. Sa voyelle décide de la place du signe : fatha ou damma, la hamza est au-dessus (أَ, أُ) ; kasra, elle est au-dessous (إِ).", exemples: ["أَ", "إِ", "أُ", "أَكَلَ", "إِنْسَانٌ"] },
+      { titre: "Au milieu : la voyelle la plus forte choisit", texte: "Classe les voyelles de la plus forte à la plus faible : la kasra, puis la damma, puis la fatha, puis le soukoun. Compare la voyelle de la hamza avec celle de la lettre qui la précède : la plus forte décide du support. Le yāʾ sans points (ئ) va avec la kasra, le wāw (ؤ) avec la damma, l'alif (أ) avec la fatha.", exemples: ["بِئْرٌ", "مُؤْمِنٌ", "سَأَلَ"] },
+      { titre: "Si une kasra est en jeu : ئ", texte: "Dès qu'il y a une kasra, d'un côté ou de l'autre, la hamza monte sur un yāʾ sans points : بِئْرٌ « biʾrun » (un puits : la kasra est avant la hamza), سُئِلَ « suʾila » (il a été interrogé : la kasra est sur la hamza), فِئَةٌ « fiʾatun » (un groupe), سَئِمَ « saʾima » (il s'est lassé).", exemples: ["بِئْرٌ", "سُئِلَ", "فِئَةٌ", "سَئِمَ", "هَيْئَةٌ"] },
+      { titre: "Sinon, si une damma est en jeu : ؤ", texte: "Sans kasra, mais avec une damma, la hamza monte sur un wāw : مُؤْمِنٌ « muʾminun » (un croyant), فُؤَادٌ « fuʾādun » (un cœur), رُؤُوسٌ « ruʾūsun » (des têtes), مَسْئُولٌ « masʾūlun » (responsable).", exemples: ["مُؤْمِنٌ", "فُؤَادٌ", "رُؤُوسٌ", "مَسْئُولٌ"] },
+      { titre: "Sinon, la fatha : أ", texte: "Avec une fatha seulement (ou un soukoun avant la hamza), la hamza reste sur un alif : سَأَلَ « saʾala » (il a demandé), مَسْأَلَةٌ « masʾalatun » (une question), يَأْكُلُ « yaʾkulu » (il mange).", exemples: ["سَأَلَ", "مَسْأَلَةٌ", "يَأْكُلُ"] },
+      { titre: "Après une voyelle longue : seule sur la ligne", texte: "Après un alif long, la hamza se pose seule sur la ligne : سَمَاءٌ « samāʾun » (le ciel), جَاءَ « jāʾa » (il est venu), مَاءٌ « māʾun » (de l'eau), دُعَاءٌ « duʿāʾun » (une invocation), تَسَاءَلُونَ « tasāʾalūna » (vous vous interrogez). Même chose après un wāw ou un yāʾ qui allongent ou qui n'ont pas de voyelle : مُرُوءَةٌ « muruʾatun » (la noblesse), سَوْءَةٌ « sawʾatun » (une honte), بَرِيءٌ « barīʾun » (innocent).", exemples: ["سَمَاءٌ", "جَاءَ", "مَاءٌ", "دُعَاءٌ", "تَسَاءَلُونَ", "مُرُوءَةٌ", "سَوْءَةٌ", "بَرِيءٌ"] },
+      { titre: "À la fin du mot : seule la lettre d'avant compte", texte: "À la fin, la voyelle de la hamza change avec la grammaire (un, in, a…) : on ne la regarde pas, on regarde la lettre d'avant. Après une fatha : أ — قَرَأَ « qaraʾa » (il a lu), بَدَأَ « badaʾa » (il a commencé). Après une kasra : ئ — شَاطِئٌ « shāṭiʾun » (un rivage), قُرِئَ « quriʾa » (il a été lu). Après une damma : ؤ — لُؤْلُؤٌ « luʾluʾun » (une perle), جَرُؤَ « jaruʾa » (il a osé). Après un soukoun ou une voyelle longue : seule sur la ligne — شَيْءٌ « shayʾun » (une chose), جُزْءٌ « juzʾun » (une partie).", exemples: ["قَرَأَ", "بَدَأَ", "شَاطِئٌ", "قُرِئَ", "لُؤْلُؤٌ", "جَرُؤَ", "شَيْءٌ", "جُزْءٌ"] },
+      { titre: "La hamza qui n'a pas de voyelle", texte: "Quand la hamza porte un soukoun, on marque un petit arrêt de la gorge avant la lettre suivante, sans glisser de voyelle entre les deux : مُؤْمِنٌ « muʾ-mi-nun », يَأْكُلُ « yaʾ-ku-lu », بِئْسَ « biʾ-sa » (quel mauvais), يُؤْمِنُ « yuʾ-mi-nu » (il croit). Le support se choisit avec la voyelle de la lettre d'avant.", exemples: ["مُؤْمِنٌ", "يَأْكُلُ", "بِئْسَ", "يُؤْمِنُ", "لُؤْلُؤٌ"] },
+    ],
+    items: (_m, h) => melanger(["أَكَلَ", "أَخَذَ", "أُمٌّ", "إِنْسَانٌ", "سَأَلَ", "مَسْأَلَةٌ", "يَأْكُلُ", "رُؤُوسٌ", "فُؤَادٌ", "مُؤْمِنٌ", "يُؤْمِنُ", "بِئْرٌ", "بِئْسَ", "سُئِلَ", "فِئَةٌ", "سَئِمَ", "مَسْئُولٌ", "هَيْئَةٌ", "قَرَأَ", "بَدَأَ", "شَاطِئٌ", "قُرِئَ", "لُؤْلُؤٌ", "جَرُؤَ", "شَيْءٌ", "جُزْءٌ", "سَمَاءٌ", "جَاءَ", "مَاءٌ", "دُعَاءٌ", "تَسَاءَلُونَ", "بَرِيءٌ", "سَوْءَةٌ", "مُرُوءَةٌ"], h),
+  },
+  {
     id: "madda",
     titre: "La madda (آ) : hamza et « ā » long",
     notion: "الْمَدَّةُ",
@@ -613,6 +746,8 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     idee: "Une vague sur l'alif : « ʾā », un coup de glotte suivi d'un « a » long.",
     blocs: [
       { texte: "La madda (آ) réunit deux alifs : une hamza et un « ā » long. آمَنَ se lit « āmana » (il a cru), قُرْآنٌ « qurʾānun » (le Coran), آخَرُ « ākharu » (un autre).", exemples: ["آمَنَ", "قُرْآنٌ", "آخَرُ", "آلَةٌ"] },
+      { titre: "Hamza avec une voyelle longue", texte: "La hamza peut aussi s'allonger avec le yāʾ ou le wāw : إِي « ʾī » et أُو « ʾū ». Seule la madda آ s'écrit d'un trait, pour « ʾā ».", exemples: ["آ", "إِي", "أُو", "إِيمَانٌ", "أُولَى"] },
+      { titre: "Plus long que deux temps", texte: "Dans le Coran, le trait ondulé ٓ signale souvent une prolongation plus longue que les deux temps ordinaires : quatre, cinq ou six temps selon le cas, que le tajwīd précise. Exemple : ٱلضَّآلِّينَ (1:7), « les égarés », la prolongation la plus longue du texte.", exemples: ["ٱلضَّآلِّينَ"] },
     ],
     items: (m, h) => ["آمَنَ", "قُرْآنٌ", "آخَرُ", "آلَةٌ", ...vraisMots(m, ["tanwin", "longue", "soukoun", "diphtongue", "chadda", "marbouta", "maqsoura", "hamza", "article"], ["madda"], h, 10, 7)],
   },
@@ -637,9 +772,25 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     idee: "Quand le lām rencontre l'alif, ils s'écrivent ensemble : لا, « lā ».",
     blocs: [
       { texte: "Le lām suivi d'un alif ne s'écrit pas ل puis ا : les deux lettres s'enlacent en لا. لَا « lā » (non), سَلَامٌ « salāmun » (la paix), أَهْلًا « ahlan ».", exemples: ["لَا", "سَلَامٌ", "أَهْلًا", "لَأَ", "لِإِ"] },
-      { titre: "Avec la hamza", texte: "La ligature garde la hamza de l'alif : لأ, لإ, لآ.", exemples: ["لِأَنَّ", "سُؤَالٌ", "لِإِخْوَتِهِ"] },
+      { titre: "Avec la hamza", texte: "La ligature garde la hamza de l'alif : لأ, لإ, لآ. Dans لِأَنَّ « li-anna » (car), لَأَنْتَ « la-anta » (certes toi), لِإِخْوَتِهِ « li-ikhwatihi » (pour ses frères) et لَآخِرَةٌ « la-ākhiratun » (certes la vie dernière), la hamza se dit après le lām.", exemples: ["لِأَنَّ", "لَأَنْتَ", "لِإِخْوَتِهِ", "لَآخِرَةٌ"] },
+      { titre: "Lier ou ne pas lier", texte: "Après une lettre qui se lie, la ligature s'accroche à elle : كَلَامٌ « kalāmun », حَلَالٌ « ḥalālun », طَلَاقٌ « ṭalāqun ». Après une lettre qui ne se lie pas (ا د ذ ر ز و), elle reste seule : إِلَّا « illā », أَذْلَالٌ « adhlālun ». Tu lis la même chose : seule l'écriture change.", exemples: ["كَلَامٌ", "حَلَالٌ", "طَلَاقٌ", "إِلَّا", "أَذْلَالٌ"] },
     ],
     items: (m, h) => ["لَا", "سَلَامٌ", "أَهْلًا", "لِأَنَّ", ...vraisMots(m, ["tanwin", "longue", "soukoun", "diphtongue", "chadda", "marbouta", "maqsoura", "hamza", "article", "madda"], ["lamAlif"], h, 12, 7)],
+  },
+  {
+    id: "noms-allah",
+    titre: "Les beaux noms d'Allah : lunaires et solaires",
+    notion: "أَسْمَاءُ اللّٰهِ الْحُسْنَى",
+    icone: "🕌",
+    couleur: "emeraude",
+    idee: "Presque tous commencent par الْ : écoute si le lām se dit ou s'il s'efface.",
+    blocs: [
+      { texte: "« Allah a les plus beaux noms : invoquez-Le par eux » (7:180). Presque tous portent l'article : ce sont de beaux textes pour t'exercer aux lunaires et aux solaires.", exemples: ["وَلِلَّهِ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ فَٱدْعُوهُ بِهَا"] },
+      { titre: "Lunaires : « al- » se dit", texte: "الْمَلِكُ « al-maliku » (le Roi), الْقُدُّوسُ « al-quddūsu » (le Très Saint), الْعَزِيزُ « al-ʿazīzu » (le Tout-Puissant), الْخَالِقُ « al-khāliqu » (le Créateur), الْعَلِيمُ « al-ʿalīmu » (l'Omniscient), الْغَفُورُ « al-ghafūru » (le Très Pardonneur), الْكَرِيمُ « al-karīmu » (le Généreux), الْحَكِيمُ « al-ḥakīmu » (le Sage), الْوَاحِدُ « al-wāḥidu » (l'Unique), الْحَيُّ « al-ḥayyu » (le Vivant), الْهَادِي « al-hādī » (le Guide).", exemples: ["الْمَلِكُ", "الْقُدُّوسُ", "الْعَزِيزُ", "الْخَالِقُ", "الْعَلِيمُ", "الْغَفُورُ", "الْكَرِيمُ", "الْحَكِيمُ", "الْوَاحِدُ", "الْحَيُّ", "الْهَادِي"] },
+      { titre: "Solaires : le lām s'efface", texte: "الرَّحْمٰنُ « ar-raḥmānu » (le Tout Miséricordieux : un petit alif note le « ā »), الرَّحِيمُ « ar-raḥīmu » (le Très Miséricordieux), السَّلَامُ « as-salāmu » (la Paix), السَّمِيعُ « as-samīʿu » (celui qui entend tout), الرَّزَّاقُ « ar-razzāqu » (le Grand Pourvoyeur), اللَّطِيفُ « al-laṭīfu » (le Subtil, le Bienveillant : le lām se double), الشَّكُورُ « ash-shakūru » (le Très Reconnaissant), الصَّمَدُ « aṣ-ṣamadu » (le Soutien absolu), النُّورُ « an-nūru » (la Lumière), التَّوَّابُ « at-tawwābu » (celui qui accueille le repentir).", exemples: ["الرَّحْمٰنُ", "الرَّحِيمُ", "السَّلَامُ", "السَّمِيعُ", "الرَّزَّاقُ", "اللَّطِيفُ", "الشَّكُورُ", "الصَّمَدُ", "النُّورُ", "التَّوَّابُ"] },
+      { titre: "Trois noms à surveiller", texte: "الْمُؤْمِنُ « al-muʾminu » (celui qui donne la sécurité) : une hamza sur un wāw, avec un soukoun. الْأَوَّلُ « al-awwalu » (le Premier) : une hamza lunaire, puis un wāw doublé par la chadda. الْآخِرُ « al-ākhiru » (le Dernier) : la madda.", exemples: ["الْمُؤْمِنُ", "الْأَوَّلُ", "الْآخِرُ"] },
+    ],
+    items: (_m, h) => melanger(["الْمَلِكُ", "الْقُدُّوسُ", "الْعَزِيزُ", "الْخَالِقُ", "الْعَلِيمُ", "الْغَفُورُ", "الْكَرِيمُ", "الْحَكِيمُ", "الْوَاحِدُ", "الْحَيُّ", "الْهَادِي", "الْمُؤْمِنُ", "الْأَوَّلُ", "الْآخِرُ", "الرَّحْمٰنُ", "الرَّحِيمُ", "السَّلَامُ", "السَّمِيعُ", "الرَّزَّاقُ", "اللَّطِيفُ", "الشَّكُورُ", "الصَّمَدُ", "النُّورُ", "التَّوَّابُ", "الْوَهَّابُ", "الظَّاهِرُ", "الْبَاطِنُ"], h),
   },
   {
     id: "non-liantes",
@@ -676,9 +827,10 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     idee: "Quand on s'arrête sur un mot, sa dernière voyelle tombe : كِتَابٌ → « kitāb ».",
     blocs: [
       { texte: "On écrit toutes les voyelles, mais quand on s'arrête (à la fin d'une phrase, ou en lisant un mot seul), on ne prononce pas la dernière voyelle brève ni le tanwīn : كِتَابٌ « kitāb », الْبَيْتِ « al-bayt ».", exemples: ["كِتَابٌ", "الْبَيْتُ", "قَلَمٌ"] },
-      { titre: "Deux cas particuliers", texte: "Le tanwīn « an » devient un « ā » long : كِتَابًا → « kitābā ». La tāʾ marbūṭa devient un « a » (ou un léger « h ») : مَدْرَسَةٌ → « madrasa ».", exemples: ["كِتَابًا", "مَدْرَسَةٌ", "شُكْرًا"] },
+      { titre: "Deux cas particuliers", texte: "Le tanwīn « an » devient un « ā » long : كِتَابًا → « kitābā ». La tāʾ marbūṭa devient un hāʾ très léger : on dit « -ah » : مَدْرَسَةٌ → « madrasah ».", exemples: ["كِتَابًا", "مَدْرَسَةٌ", "شُكْرًا"] },
+      { titre: "La tāʾ marbūṭa avec le tanwīn « an »", texte: "Même quand la tāʾ marbūṭa porte le tanwīn « an » (ـةً), on dit « -ah » à la pause, et non « -ā » : شَجَرَةً → « shajarah », سَاعَةً → « sāʿah ». Le « ā » n'est que pour les autres lettres : كِتَابًا → « kitābā ».", exemples: ["شَجَرَةً", "سَاعَةً", "لَيْلَةً", "كِتَابًا"] },
     ],
-    items: (m, h) => ["كِتَابٌ", "كِتَابًا", "مَدْرَسَةٌ", "شُكْرًا", ...vraisMots(m, ["longue", "soukoun", "diphtongue", "chadda", "marbouta", "hamza"], ["tanwin"], h, 12, 6)],
+    items: (m, h) => ["كِتَابٌ", "كِتَابًا", "مَدْرَسَةٌ", "شُكْرًا", "شَجَرَةً", "سَاعَةً", "لَيْلَةً", ...vraisMots(m, ["longue", "soukoun", "diphtongue", "chadda", "marbouta", "hamza"], ["tanwin"], h, 12, 6)],
   },
   {
     id: "fins-de-mots",
@@ -749,6 +901,48 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
       { titre: "Le contexte aide", texte: "علم peut se lire عِلْمٌ (la science), عَلَمٌ (un drapeau) ou عَلِمَ (il a su) : c'est la phrase qui tranche. Lis d'abord les mots que tu connais, et devine les autres.", exemples: ["عِلْمٌ", "عَلَمٌ", "عَلِمَ"] },
     ],
     items: (m, h) => vraisMots(m, ["tanwin", "longue", "soukoun", "diphtongue", "chadda", "marbouta", "maqsoura", "hamza"], [], h, 14, 6).filter((x) => x.length > 3),
+  },
+  {
+    id: "mushaf",
+    titre: "Lire le muṣḥaf : l'écriture du Coran",
+    notion: "رَسْمُ الْمُصْحَفِ",
+    icone: "📕",
+    couleur: "amethyste",
+    idee: "Le muṣḥaf garde quelques écritures anciennes et de petits signes : on les reconnaît, et on les lit comme avant.",
+    blocs: [
+      { texte: "Le texte du Coran est écrit dans une orthographe ancienne, le rasm ʿuthmānī, avec des signes de lecture ajoutés plus tard. Elle diffère un peu de l'arabe des livres modernes. Ce n'est pas du tajwīd (les règles de la récitation) : c'est de l'orthographe à reconnaître. Les versets de cette étape sont ceux du Coran selon Ḥafṣ ʿan ʿĀṣim, dans l'écriture de Médine ; les petits signes varient un peu d'un muṣḥaf à l'autre." },
+      { titre: "Le petit alif, le petit wāw, le petit yāʾ", texte: "Le petit alif dressé (ـٰ) note un « ā » long qu'on n'écrit pas en entier : ٱلْعَٰلَمِينَ « al-ʿālamīna », ذَٰلِكَ « dhālika ». Un petit wāw (ـُۥ) ou un petit yāʾ (ـِۦ) posé derrière le pronom « lui » (ـهُ, ـهِ) dit de le prolonger de deux temps : بِهِۦ « bihī » et إِنَّهُۥ « innahū ». Voir 100:4, « soulevant ainsi un nuage de poussière », et 100:7, « et lui-même en est certes témoin ».", exemples: ["فَأَثَرْنَ بِهِۦ نَقْعًا", "وَإِنَّهُۥ عَلَىٰ ذَٰلِكَ لَشَهِيدٌ"] },
+      { titre: "L'alif de liaison ٱ", texte: "Dans le muṣḥaf, l'alif de liaison s'écrit ٱ pour le distinguer de l'alif de la hamza (أ). Il se dit seulement au début de la lecture ; au milieu, il s'efface (58:16, « ils ont pris leurs serments pour bouclier »).", exemples: ["ٱتَّخَذُوٓا۟ أَيْمَٰنَهُمْ جُنَّةً"] },
+      { titre: "Le soukoun rond et la lettre qu'on ne dit pas", texte: "Dans le muṣḥaf, le soukoun a souvent la forme d'un petit rond ouvert (ـۡ), comme la tête d'un خ sans point : ٱلۡحَمۡدُ. Il se lit comme le soukoun ordinaire. Un petit zéro (ـ۟) posé sur une lettre veut dire qu'on ne la dit pas : وَقَالُوا۟ « waqālū » (2:285, « et ils dirent : nous avons entendu »), لِتُؤْمِنُوا۟ « lituʾminū » (58:4, « pour que vous croyiez en Allah »). L'alif final est écrit, mais ne se prononce pas.", exemples: ["وَقَالُوا۟ سَمِعْنَا وَأَطَعْنَا", "لِتُؤْمِنُوا۟ بِٱللَّهِ"] },
+      { titre: "Deux écritures du tanwīn", texte: "Dans l'écriture de Médine, le tanwīn s'écrit de deux façons. Les deux signes sont superposés quand on entend nettement le « n » : عَذَابٌ أَلِيمٌ (58:4, « un châtiment douloureux »). Ils sont placés l'un à côté de l'autre quand le « n » se fond dans la lettre suivante : عَذَابٌ مُّهِينٌ (58:16, « un châtiment humiliant »). Selon l'édition, tu verras l'une ou l'autre forme : tu lis la voyelle écrite, avec son « n ». Les règles de fusion s'apprennent dans le tajwīd.", exemples: ["وَلِلْكَٰفِرِينَ عَذَابٌ أَلِيمٌ"] },
+      { titre: "La hamza suivie d'un alif, et la madda", texte: "Dans les livres modernes, آ note une hamza suivie d'un « ā » long. Le muṣḥaf l'écrit autrement : une hamza, puis un alif : ءَادَمَ « ādama », ءَامَنَ « āmana ». Le trait ondulé (ٓ) y garde un autre emploi : il marque une prolongation de plus de deux temps, que le tajwīd précise : ٱلْأَسْمَآءَ, ٱلسَّمَآءِ. Voir 2:31, « et Il apprit à Adam tous les noms » ; 2:285, « le Messager a cru » ; 85:1, « par le ciel aux constellations ».", exemples: ["وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا", "ءَامَنَ ٱلرَّسُولُ", "وَٱلسَّمَآءِ ذَاتِ ٱلْبُرُوجِ"] },
+      { titre: "La hamza après l'article", texte: "Après l'article, la hamza s'écrit de deux façons : au-dessus de l'alif (ٱلْأَرْضِ « al-ʾarḍi », 86:12, « par la terre qui se fend »), ou sur la ligne, suivie d'un alif (ٱلْءَاخِرَةُ « al-ʾākhiratu », 87:17, « alors que l'au-delà est meilleur »). Dans les deux cas, on entend la hamza.", exemples: ["وَٱلْأَرْضِ ذَاتِ ٱلصَّدْعِ", "وَٱلْءَاخِرَةُ خَيْرٌ"] },
+      { titre: "Le yāʾ sans points", texte: "À la fin d'un mot, le muṣḥaf écrit souvent le yāʾ sans points (ى), même quand on lit « ī » : ٱلَّذِى « alladhī », فِى « fī ». C'est la voyelle de la lettre d'avant qui te le dit : après une kasra, ى se lit « ī » ; après une fatha, il se lit « ā » (أَتَىٰكَ « atāka »). Voir 67:3, « celui qui a créé », et 88:1, « t'est-il parvenu le récit de l'Enveloppante ? ». Quelques lettres ont aussi une forme particulière dans l'écriture de Médine : ce sont des détails de calligraphie, qui ne changent pas la lecture.", exemples: ["ٱلَّذِى خَلَقَ", "هَلْ أَتَىٰكَ حَدِيثُ ٱلْغَٰشِيَةِ"] },
+    ],
+    items: (_m, h) => melanger(["ٱلْعَٰلَمِينَ", "ءَادَمَ", "ءَامَنَ ٱلرَّسُولُ", "وَٱلسَّمَآءِ ذَاتِ ٱلْبُرُوجِ", "وَٱلْأَرْضِ ذَاتِ ٱلصَّدْعِ", "وَٱلْءَاخِرَةُ خَيْرٌ", "ٱلَّذِى خَلَقَ", "هَلْ أَتَىٰكَ حَدِيثُ ٱلْغَٰشِيَةِ", "وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا", "فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ"], h),
+  },
+  {
+    id: "fatiha",
+    titre: "Test de lecture : la Fātiḥa",
+    notion: "قِرَاءَةُ سُورَةِ الْفَاتِحَةِ",
+    icone: "🕋",
+    couleur: "or",
+    idee: "Tout ce que tu as appris, dans la sourate qu'on lit à chaque prière : lis-la verset par verset.",
+    blocs: [
+      { texte: "La Fātiḥa, « l'Ouverture », est la première sourate du Coran : on la lit dans chaque prière. Voici son texte, tel qu'il est écrit dans le muṣḥaf. Lis chaque verset à voix haute, puis cherche dans chaque mot les notions que tu as apprises. Tu sais tout lire ici." },
+      { titre: "Verset 1 (la basmala)", texte: "« Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux. » À repérer : le soukoun de بِسْمِ ; l'alif de liaison ٱ, qui s'efface après la kasra ; ٱللَّهِ, avec sa chadda et son « ā » ; deux articles solaires ٱلرَّحْمَٰنِ et ٱلرَّحِيمِ (le lām se tait, le rāʾ se double) ; le petit alif de ٱلرَّحْمَٰنِ ; le « ī » long de ٱلرَّحِيمِ.", exemples: [FATIHA[0]] },
+      { titre: "Verset 2", texte: "« Louange à Allah, Seigneur des mondes. » À repérer : l'article lunaire devant ح (on dit « al-ḥamdu ») ; le soukoun du ل et du م ; لِلَّهِ : لِ + ٱللَّهِ, l'alif tombe et le lām est doublé ; la chadda de رَبِّ ; ٱلْعَٰلَمِينَ, article lunaire, petit alif et « ī » long.", exemples: [FATIHA[1]] },
+      { titre: "Verset 3", texte: "« Le Tout Miséricordieux, le Très Miséricordieux. » Les deux mêmes noms : deux articles solaires. Au milieu, l'alif de liaison de ٱلرَّحِيمِ s'efface : on enchaîne « ar-raḥmāni r-raḥīmi ».", exemples: [FATIHA[2]] },
+      { titre: "Verset 4", texte: "« Maître du Jour de la rétribution. » À repérer : le petit alif de مَٰلِكِ (« mā ») ; la diphtongue « aw » de يَوْمِ (fatha + wāw avec soukoun) ; ٱلدِّينِ, article solaire (le دّ est doublé) et « ī » long.", exemples: [FATIHA[3]] },
+      { titre: "Verset 5", texte: "« C'est Toi que nous adorons, et c'est Toi dont nous implorons le secours. » À repérer : la hamza de إِيَّاكَ, avec sa kasra sous l'alif ; la chadda sur le yāʾ, puis l'alif long (« iy-yā-ka ») ; le soukoun de نَعْبُدُ (ع) et de نَسْتَعِينُ (س) ; le « ī » long de نَسْتَعِينُ.", exemples: [FATIHA[4]] },
+      { titre: "Verset 6", texte: "« Guide-nous dans le droit chemin. » À repérer : ٱهْدِنَا commence par un alif de liaison, qu'on dit « i » ici, puisqu'on commence la lecture par ce mot ; le soukoun du ه ; le « ā » long de نَا ; ٱلصِّرَٰطَ, article solaire (ص doublé) avec un petit alif ; ٱلْمُسْتَقِيمَ, article lunaire, soukoun sur س, « ī » long.", exemples: [FATIHA[5]] },
+      { titre: "Verset 7", texte: "« Le chemin de ceux que Tu as comblés de faveurs, non pas de ceux qui ont encouru Ta colère, ni des égarés. » À repérer : ٱلَّذِينَ, où le lām de l'article et celui du mot ne font qu'un lām doublé (« al-ladhīna ») ; أَنْعَمْتَ : hamza et soukoun sur ع et م ; عَلَيْهِمْ et غَيْرِ : la diphtongue « ay » ; ٱلْمَغْضُوبِ, article lunaire, deux soukouns de suite et un « ū » long ; وَلَا : alif long ; ٱلضَّآلِّينَ : article solaire, chadda, alif long marqué du trait ondulé (sa prolongation est la plus longue du texte), puis « ī » long.", exemples: [FATIHA[6]] },
+      { titre: "À toi de jouer", texte: "Entraîne-toi sur les morceaux de la sourate, puis récite-la en entier, en suivant les syllabes. Quand tu la lis sans hésiter, tu as les bases pour lire le Coran : il reste à apprendre le tajwīd, l'art de bien réciter." },
+    ],
+    items: () => {
+      const mots = (verset: number, de: number, a: number) => FATIHA[verset].split(" ").slice(de, a).join(" ");
+      return [mots(0, 0, 2), mots(0, 2, 4), mots(1, 0, 2), mots(1, 2, 4), FATIHA[2], FATIHA[3], mots(4, 0, 2), mots(4, 2, 4), FATIHA[5], mots(6, 0, 4), mots(6, 4, 7), mots(6, 7, 9)];
+    },
   },
 ];
 
@@ -855,7 +1049,7 @@ export function variantes(mot: string, hasard: () => number, n = 3): string[] {
   const ecrire = (x: Grappe[]) => x.map((c) => c.lettre + c.signes).join("").normalize("NFC");
   const VOISINES: Record<string, string> = { ب: "تن", ت: "بث", ث: "تب", ن: "بت", ج: "حخ", ح: "جخ", خ: "حج", د: "ذ", ذ: "د", ر: "ز", ز: "ر", س: "ش", ش: "س", ص: "ض", ض: "ص", ط: "ظ", ظ: "ط", ع: "غ", غ: "ع", ف: "ق", ق: "فك", ك: "ق", ه: "ة", ة: "ه", ي: "ى", ى: "ي", م: "ن", ل: "ن" };
   // L'alif et le lām de l'article restent intacts (un leurre « انشَّمْسُ » ne tromperait personne).
-  const debut = g.length > 2 && g[0].lettre === "ا" && g[1].lettre === "ل" ? 2 : 0;
+  const debut = g.length > 2 && (g[0].lettre === "ا" || g[0].lettre === "ٱ") && g[1].lettre === "ل" ? 2 : 0;
   for (let essai = 0; essai < 40 && sortie.size < n; essai++) {
     const x = g.map((c) => ({ ...c }));
     const i = debut + Math.floor(hasard() * (x.length - debut));

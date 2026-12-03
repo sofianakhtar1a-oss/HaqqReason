@@ -14,7 +14,7 @@ import { SansVoixArabe, useVoixArabe } from "./outils";
 import { TexteMixte } from "./Tajwid";
 
 /*
- * « Apprendre à lire » : vingt-neuf étapes, de la première syllabe (بَ « ba ») à la lecture sans
+ * « Apprendre à lire » : trente-cinq étapes, de la première syllabe (بَ « ba ») à la lecture sans
  * voyelles. Chaque étape : une notion expliquée avec des exemples qu'on écoute (les syllabes
  * s'allument au rythme de la voix, chacune de la couleur de sa voyelle), puis un entraînement de dix
  * questions (lire et choisir la prononciation, écouter et retrouver le mot, construire le mot syllabe

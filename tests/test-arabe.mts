@@ -465,6 +465,54 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
   const soleil = expliquerMot("الشَّمْسُ");
   assert.ok(soleil.some((x) => x.includes("solaire")) && !soleil.some((x) => x.includes("chadda")), "l'article solaire explique sa chadda");
   assert.ok(expliquerMot("بَيْتٌ").every((x) => !x.includes("soukoun")), "la diphtongue explique son soukoun");
+  // Les étapes ajoutées sont à leur place dans le parcours.
+  const apres = (id: string, avant: string) => assert.equal(ids.indexOf(id), ids.indexOf(avant) + 1, `${id} juste après ${avant}`);
+  apres("passif", "chadda");
+  apres("article-lettres", "article-regles");
+  apres("hamza-supports", "hamza");
+  apres("noms-allah", "lam-alif");
+  apres("mushaf", "sans-voyelles");
+  apres("fatiha", "mushaf");
+  // La lecture de nouveaux cas : l'alif de liaison ٱ, le petit alif après une fatha, le lām doublé, les petits signes du muṣḥaf.
+  const lecturesMushaf: [string, string][] = [
+    ["بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ", "bismi l-lāhi r-raḥmāni r-raḥīmi"],
+    ["ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ", "al-ḥamdu lillāhi rabbi l-ʿālamīna"],
+    ["مَٰلِكِ يَوْمِ ٱلدِّينِ", "māliki yawmi d-dīni"],
+    ["ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ", "ihdinā ṣ-ṣirāṭa l-mustaqīma"],
+    ["صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ", "ṣirāṭa l-ladhīna anʿamta ʿalayhim ghayri l-maghḍūbi ʿalayhim walā ḍ-ḍāllīna"],
+    ["وَإِنَّهُۥ عَلَىٰ ذَٰلِكَ لَشَهِيدٌ", "waʾinnahū ʿalā dhālika lashahīdun"],
+    ["لِتُؤْمِنُوا۟ بِٱللَّهِ", "lituʾminū bil-lāhi"],
+    ["وَٱلسَّمَآءِ ذَاتِ ٱلْبُرُوجِ", "was-samāʾi dhāti l-burūji"],
+    ["ٱلَّذِى خَلَقَ", "al-ladhī khalaqa"],
+    ["الَّذِينَ", "al-ladhīna"],
+    ["مُؤْمِنٌ", "muʾminun"],
+    ["بِئْرٌ", "biʾrun"],
+    ["كُتِبَ", "kutiba"],
+    ["قِيلَ", "qīla"],
+    ["يُكْتَبُ", "yuktabu"],
+  ];
+  for (const [ar, lu] of lecturesMushaf) assert.equal(translitterer(ar), lu, ar);
+  // À la pause, la tāʾ marbūṭa se dit « -ah », même avec le tanwīn « an » ; les autres tanwīn « an » font « ā ».
+  assert.equal(translitterer("مَدْرَسَةٌ", true), "madrasah");
+  assert.equal(translitterer("شَجَرَةً", true), "shajarah");
+  assert.equal(translitterer("كِتَابًا", true), "kitābā");
+  // La Fātiḥa est copiée telle quelle du texte du Coran, un verset par ligne.
+  const coran = readFileSync(new URL("../scripts/langues/arabe/tajwid/coran.txt", import.meta.url), "utf8")
+    .split("\n")
+    .filter((l) => l && !l.startsWith("#"))
+    .map((l) => l.split("|") as [string, string, string]);
+  const fatiha = coran.filter((l) => l[0] === "1").map((l) => l[2]);
+  assert.equal(fatiha.length, 7);
+  const { FATIHA } = await import("../src/lib/langues/arabe/lecture");
+  assert.deepEqual(FATIHA, fatiha, "la Fātiḥa, verset par verset, comme dans coran.txt");
+  const texteCoran = coran.map((l) => l[2]).join("\n").normalize("NFC");
+  const fiche = (id: string) => ETAPES_LECTURE.find((e) => e.id === id)!;
+  // Chaque extrait coranique des étapes « muṣḥaf » et « Fātiḥa » est un morceau exact du texte du Coran.
+  for (const id of ["mushaf", "fatiha"]) {
+    for (const b of fiche(id).blocs) for (const x of b.exemples ?? []) assert.ok(texteCoran.includes(x.normalize("NFC")), `${id} : ${x} est dans le Coran`);
+    for (const x of fiche(id).items(TOUTES_LES_ENTREES_AR, h)) assert.ok(texteCoran.includes(x.normalize("NFC")), `${id} : ${x} (entraînement) est dans le Coran`);
+  }
+  assert.deepEqual(fiche("fatiha").blocs.filter((b) => b.exemples).map((b) => b.exemples![0]), FATIHA, "un verset par bloc, dans l'ordre");
   ok(`lecture : ${ETAPES_LECTURE.length} étapes, l'article après une particule, « Lis tout seul » de 2 à 5 lettres et plus`);
 }
 
