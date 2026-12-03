@@ -1,0 +1,14 @@
+# طَاقِمٌ (ṭāqim) a un kasra sur le qāf, comme dans la fiche voisine ar:voyage:taqim
+ar:arts:taqam-taswir | ar | طَاقِمُ تَصْوِيرٍ
+ar:arts:taqam-taswir | api | ṭāqim taṣwīr
+ar:arts:taqam-taswir | exAr | وَصَلَ طَاقِمُ التَّصْوِيرِ مُبَكِّرًا.
+# الضَّغْطُ السِّيَاسِيُّ est la pression politique ; le lobbying se dit جَمَاعَاتُ الضَّغْطِ
+ar:societe:ad-daght-as-siyasi | fr | pression politique
+ar:societe:ad-daght-as-siyasi | exFr | Les entreprises exercent une pression politique.
+# طُحْلُبٌ est l'algue, pas la mousse (حَزَازٌ) : l'adjectif veut dire couvert d'algues
+ar:nature:tuhlubi | fr | algal, couvert d'algues
+ar:nature:tuhlubi | exFr | La pierre couverte d'algues est glissante après la pluie.
+# بُعْدٌ veut d'abord dire distance, éloignement
+ar:pensee:bud | fr | distance, éloignement ; dimension, aspect
+# صَيْحَةٌ فِي وَادٍ est un nom : un cri dans le désert ; le français était une locution verbale
+ar:expressions:sayha-fi-wad | fr | cri dans le désert, parole sans écho (litt. un cri dans la vallée)

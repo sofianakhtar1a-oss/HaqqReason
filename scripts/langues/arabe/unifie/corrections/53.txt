@@ -1,0 +1,5 @@
+# « navigateur aérien » se dit مَلَّاحٌ جَوِّيٌّ (mallāḥ) ; مُلَاحٌ n'existe pas
+ar:metiers:mulah-jawwi | ar | مَلَّاحٌ جَوِّيٌّ
+ar:metiers:mulah-jawwi | api | mallāḥ jawwī
+ar:metiers:mulah-jawwi | formes | مَلَّاحُونَ جَوِّيُّونَ
+ar:metiers:mulah-jawwi | exAr | دَرَّبَ الْمَلَّاحُ الْجَوِّيُّ الْمُتَدَرِّبِينَ عَلَى الطَّيَرَانِ.

@@ -232,6 +232,8 @@ export function translitMot(mot: string, options: { debutDePhrase?: boolean; pau
       }
       s += "-";
     }
+    // Un hāʾ juste après un s, un k, un t ou un d sans voyelle : un trait évite de lire ش, خ, ث ou ذ (tas-hīl, nak-ha).
+    if (x.latin.startsWith("h") && /[sktd]$/.test(s)) s += "-";
     s += (x.double ? x.latin : "") + x.latin + x.voyelle;
   });
   if (options.pause) {

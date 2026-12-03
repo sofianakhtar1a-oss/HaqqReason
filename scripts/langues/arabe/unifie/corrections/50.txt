@@ -1,0 +1,6 @@
+# قَنَّنَ veut d'abord dire codifier (de قَانُونٌ) ; le rationnement est un sens secondaire
+ar:environnement:qannana | fr | codifier, réglementer par la loi ; rationner
+# قُطْرِيٌّ : « national, d'un pays (قُطْرٌ) » est le sens courant ; diagonal en géométrie
+ar:adjectifs:qutri | fr | national, régional (d'un pays) ; diagonal
+# قُطْرٌ désigne aussi le pays (arabe), la région
+ar:nombres:qutr | fr | diamètre ; pays, contrée (monde arabe)

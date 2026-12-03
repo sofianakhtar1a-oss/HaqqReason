@@ -561,7 +561,7 @@ ar:sante:kulajin | كُولَاجِينٌ | collagène | n | C2 | kūlājīn | -
 ar:sante:ilaj-nafsiyy | عِلَاجٌ نَفْسِيٌّ | psychothérapie | n | C2 | ʿilāj nafsī | - | بَدَأَتِ الْمَرْأَةُ عِلَاجًا نَفْسِيًّا بَعْدَ وَفَاةِ أَبِيهَا. | La femme a commencé une psychothérapie après la mort de son père.
 ar:sante:tibb-al-asab | طِبُّ الْأَعْصَابِ | neurologie | n | C2 | ṭibb al-aʿṣāb | - | يَعْمَلُ الطَّبِيبُ فِي قِسْمِ طِبِّ الْأَعْصَابِ. | Le médecin travaille au service de neurologie.
 ar:sante:ziraat-al-ada | زِرَاعَةُ الْأَعْضَاءِ | transplantation d'organes | n | C2 | zirāʿat al-aʿḍāʾ | - | أُجْرِيَتْ لَهُ عَمَلِيَّةُ زِرَاعَةِ الْأَعْضَاءِ بِنَجَاحٍ. | Sa transplantation d'organes a été réussie.
-ar:sante:istinaiyy | اِصْطِنَاعِيٌّ | artificiel, prosthétique | adj | C2 | iṣṭināʿī | اِصْطِنَاعِيَّةٌ | رَكَّبَ الطَّبِيبُ لَهُ طَرَفًا اصْطِنَاعِيًّا. | Le médecin lui a posé un membre artificiel.
+ar:sante:istinaiyy | اِصْطِنَاعِيٌّ | artificiel, factice | adj | C2 | iṣṭināʿī | اِصْطِنَاعِيَّةٌ | رَكَّبَ الطَّبِيبُ لَهُ طَرَفًا اصْطِنَاعِيًّا. | Le médecin lui a posé un membre artificiel.
 ar:sante:muwallid-ad-didd | مُوَلِّدُ الضِّدِّ | antigène | n | C2 | muwallid aḍ-ḍidd | مُوَلِّدَاتُ الضِّدِّ | يُحَفِّزُ مُوَلِّدُ الضِّدِّ جِهَازَ الْمَنَاعَةِ. | L'antigène stimule le système immunitaire.
 ar:sante:ikhtilaj | اِخْتِلَاجٌ | tic, spasme nerveux | n | C2 | ikhtilāj | - | يُصِيبُ الِاخْتِلَاجُ عَيْنَ الطِّفْلِ كُلَّمَا قَلِقَ. | Un tic touche l'œil de l'enfant chaque fois qu'il s'inquiète.
 ar:sante:iltihab-as-sahaya | اِلْتِهَابُ السَّحَايَا | méningite | n | C2 | iltihāb as-saḥāyā | - | اِلْتِهَابُ السَّحَايَا مَرَضٌ خَطِيرٌ يُصِيبُ الْأَطْفَالَ. | La méningite est une maladie grave qui touche les enfants.

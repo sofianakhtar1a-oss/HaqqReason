@@ -121,7 +121,7 @@ ar:sciences:iftiradi | اِفْتِرَاضِيٌّ | virtuel ; hypothétique | 
 ar:sciences:mustashir | مُسْتَشْعِرٌ | capteur | n | B2 | mustashʿir | مُسْتَشْعِرَاتٌ | يَقِيسُ الْمُسْتَشْعِرُ دَرَجَةَ الْحَرَارَةِ. | Le capteur mesure la température.
 ar:sciences:nitaq-arid | نِطَاقٌ عَرِيضٌ | haut débit | n | B2 | niṭāq ʿarīḍ | - | اِشْتَرَكْنَا فِي إِنْتَرْنِتٍ بِنِطَاقٍ عَرِيضٍ. | Nous avons souscrit à un internet à haut débit.
 ar:sciences:qursan | قُرْصَانٌ | pirate (informatique ou de la mer) ; boucanier | n | B2 | qurṣān | قَرَاصِنَةٌ | اِخْتَرَقَ الْقُرْصَانُ مَوْقِعَ الشَّرِكَةِ. | Le pirate a piraté le site de l'entreprise.
-ar:sciences:hamd-nawawi | حَمْضٌ نَوَوِيٌّ | ADN, acide nucléique | n | B2 | ḥamḍ nawawī | أَحْمَاضٌ نَوَوِيَّةٌ | يَحْمِلُ الْحَمْضُ النَّوَوِيُّ الصِّفَاتِ الْوِرَاثِيَّةَ. | L'ADN porte les caractères héréditaires.
+ar:sciences:hamd-nawawi | حَمْضٌ نَوَوِيٌّ | acide nucléique (ADN, ARN) | n | B2 | ḥamḍ nawawī | أَحْمَاضٌ نَوَوِيَّةٌ | يَحْمِلُ الْحَمْضُ النَّوَوِيُّ الصِّفَاتِ الْوِرَاثِيَّةَ. | L'acide nucléique porte les caractères héréditaires.
 ar:sciences:hafriyya | حَفْرِيَّةٌ | fossile | n | B2 | ḥafriyya | حَفْرِيَّاتٌ | وَجَدَ الْعُلَمَاءُ حَفْرِيَّةً لِسَمَكَةٍ قَدِيمَةٍ. | Les savants ont trouvé le fossile d'un ancien poisson.
 ar:sciences:markaz-abhath | مَرْكَزُ أَبْحَاثٍ | centre de recherche | n | B2 | markaz abḥāth | مَرَاكِزُ أَبْحَاثٍ | يَعْمَلُ أَخِي فِي مَرْكَزِ أَبْحَاثٍ طِبِّيٍّ. | Mon frère travaille dans un centre de recherche médicale.
 ar:sciences:tahlil-bayanat | تَحْلِيلُ بَيَانَاتٍ | analyse de données | n | B2 | taḥlīl bayānāt | - | يَحْتَاجُ الْبَحْثُ إِلَى تَحْلِيلِ بَيَانَاتٍ دَقِيقٍ. | La recherche nécessite une analyse de données précise.
@@ -129,7 +129,7 @@ ar:sciences:takhzin-sahabi | تَخْزِينٌ سَحَابِيٌّ | stockage 
 ar:sciences:markaba-fadaiyya | مَرْكَبَةٌ فَضَائِيَّةٌ | vaisseau spatial | n | B2 | markaba faḍāʾiyya | مَرْكَبَاتٌ فَضَائِيَّةٌ | هَبَطَتِ الْمَرْكَبَةُ الْفَضَائِيَّةُ عَلَى الْقَمَرِ. | Le vaisseau spatial s'est posé sur la lune.
 ar:sciences:ilm-al-falak | عِلْمُ الْفَلَكِ | astronomie | n | B2 | ʿilm al-falak | - | أُحِبُّ عِلْمَ الْفَلَكِ مُنْذُ الصِّغَرِ. | J'aime l'astronomie depuis l'enfance.
 ar:sciences:fizyai | فِيزْيَائِيٌّ | physicien | n | B2 | fīzyāʾī | فِيزْيَائِيُّونَ | شَرَحَ الْفِيزْيَائِيُّ قَانُونَ الْجَاذِبِيَّةِ. | Le physicien a expliqué la loi de la gravité.
-ar:sciences:kimyai | كِيمْيَائِيٌّ | chimiste | n | B2 | kīmyāʾī | كِيمْيَائِيُّونَ | يَعْمَلُ الْكِيمْيَائِيُّ فِي مُخْتَبَرٍ كَبِيرٍ. | Le chimiste travaille dans un grand laboratoire.
+ar:sciences:kimyai | كِيمْيَائِيٌّ | chimiste ; chimique | n | B2 | kīmyāʾī | كِيمْيَائِيُّونَ | يَعْمَلُ الْكِيمْيَائِيُّ فِي مُخْتَبَرٍ كَبِيرٍ. | Le chimiste travaille dans un grand laboratoire.
 ar:sciences:alim-ahya | عَالِمُ أَحْيَاءٍ | biologiste | n | B2 | ʿālim aḥyāʾ | عُلَمَاءُ أَحْيَاءٍ | دَرَسَ عَالِمُ الْأَحْيَاءِ حَيَاةَ الْأَسْمَاكِ. | Le biologiste a étudié la vie des poissons.
 ar:sciences:alim-riyadiyyat | عَالِمُ رِيَاضِيَّاتٍ | mathématicien | n | B2 | ʿālim riyāḍiyyāt | عُلَمَاءُ رِيَاضِيَّاتٍ | حَلَّ عَالِمُ الرِّيَاضِيَّاتِ الْمَسْأَلَةَ الصَّعْبَةَ. | Le mathématicien a résolu le problème difficile.
 ar:sciences:jabr | جَبْرٌ | algèbre | n | B2 | jabr | - | وَضَعَ الْخَوَارِزْمِيُّ أُسُسَ عِلْمِ الْجَبْرِ. | Al-Khwârizmî a posé les bases de l'algèbre.
@@ -278,7 +278,7 @@ ar:sciences:minassat-itlaq | مِنَصَّةُ إِطْلَاقٍ | pas de tir,
 ar:sciences:ilm-as-sukkan | عِلْمُ السُّكَّانِ | démographie | n | C1 | ʿilm as-sukkān | - | يَدْرُسُ عِلْمُ السُّكَّانِ نُمُوَّ الشُّعُوبِ وَهِجْرَتَهَا. | La démographie étudie la croissance des peuples et leurs migrations.
 ar:sciences:kawkaba | كَوْكَبَةٌ | constellation | n | C1 | kawkaba | كَوْكَبَاتٌ | تُشِيرُ الْكَوْكَبَةُ إِلَى الشَّمَالِ لَيْلًا. | La constellation indique le nord la nuit.
 ar:sciences:tamthil-dawi | تَمْثِيلٌ ضَوْئِيٌّ | photosynthèse | n | C1 | tamthīl ḍawʾī | - | تُنْتِجُ النَّبَاتَاتُ غِذَاءَهَا بِالتَّمْثِيلِ الضَّوْئِيِّ. | Les plantes fabriquent leur nourriture par la photosynthèse.
-ar:sciences:talqih | تَلْقِيحٌ | pollinisation, fécondation | n | C1 | talqīḥ | - | تَقُومُ النَّحْلَةُ بِتَلْقِيحِ الْأَزْهَارِ. | L'abeille assure la pollinisation des fleurs.
+ar:sciences:talqih | تَلْقِيحٌ | pollinisation, fécondation ; vaccination | n | C1 | talqīḥ | - | تَقُومُ النَّحْلَةُ بِتَلْقِيحِ الْأَزْهَارِ. | L'abeille assure la pollinisation des fleurs.
 ar:sciences:yakhdur | يَخْضُورٌ | chlorophylle | n | C1 | yakhḍūr | - | يُعْطِي الْيَخْضُورُ الْأَوْرَاقَ لَوْنَهَا الْأَخْضَرَ. | La chlorophylle donne aux feuilles leur couleur verte.
 ar:sciences:abbara | أَبَّرَ | polliniser, féconder (un palmier) | v | C1 | abbara | يُؤَبِّرُ · تَأْبِيرٌ | أَبَّرَ الْفَلَّاحُ النَّخِيلَ فِي الرَّبِيعِ. | Le paysan a pollinisé les palmiers au printemps.
 ar:sciences:tafil | تَفْعِيلٌ | activation | n | C1 | tafʿīl | - | تَمَّ تَفْعِيلُ الْحِسَابِ الْجَدِيدِ. | L'activation du nouveau compte a été faite.
@@ -511,7 +511,7 @@ ar:sciences:rasdiyy | رَصْدِيٌّ | d'observation | adj | C2 | raṣdī |
 ar:sciences:najmiyy | نَجْمِيٌّ | stellaire, astral | adj | C2 | najmī | نَجْمِيَّةٌ | يَدْرُسُ الْفَلَكِيُّونَ الْأَجْرَامَ النَّجْمِيَّةَ فِي الْمَجَرَّةِ. | Les astronomes étudient les corps stellaires de la galaxie.
 ar:sciences:luzuja | لُزُوجَةٌ | viscosité | n | C2 | luzūja | - | لُزُوجَةُ الْعَسَلِ أَكْبَرُ مِنْ لُزُوجَةِ الْمَاءِ. | La viscosité du miel est plus grande que celle de l'eau.
 ar:sciences:takhtitiyy | تَخْطِيطِيٌّ | schématique | adj | C2 | takhṭīṭī | تَخْطِيطِيَّةٌ | رَسَمَ الْمُعَلِّمُ رَسْمًا تَخْطِيطِيًّا لِلدَّارَةِ الْكَهْرَبَائِيَّةِ. | Le professeur a dessiné un schéma du circuit électrique.
-ar:sciences:fawq-sawtiyy | فَوْقَ صَوْتِيٌّ | ultrasonique | adj | C2 | fawq ṣawtī | فَوْقَ صَوْتِيَّةٌ | يَسْتَخْدِمُ الطَّبِيبُ مَوْجَاتٍ فَوْقَ صَوْتِيَّةٍ لِفَحْصِ الْجَنِينِ. | Le médecin utilise des ondes ultrasoniques pour examiner le fœtus.
+ar:sciences:fawq-sawtiyy | فَوْقَ صَوْتِيٍّ | ultrasonique, ultrasonore | adj | C2 | fawq ṣawtī | فَوْقَ صَوْتِيَّةٍ | يَسْتَخْدِمُ الطَّبِيبُ مَوْجَاتٍ فَوْقَ صَوْتِيَّةٍ لِفَحْصِ الْجَنِينِ. | Le médecin utilise des ondes ultrasoniques pour examiner le fœtus.
 ar:sciences:ilm-at-tasnif | عِلْمُ التَّصْنِيفِ | taxonomie, classification | n | C2 | ʿilm at-taṣnīf | - | يَقُومُ عِلْمُ التَّصْنِيفِ عَلَى تَرْتِيبِ الْكَائِنَاتِ فِي مَجْمُوعَاتٍ. | La taxonomie consiste à ranger les êtres vivants en groupes.
 ar:sciences:siluluz | سِيلُولُوزٌ | cellulose | n | C2 | sīlūlūz | - | تَتَكَوَّنُ جُدْرَانُ الْخَلَايَا النَّبَاتِيَّةِ مِنَ السِّيلُولُوزِ. | Les parois des cellules végétales sont faites de cellulose.
 ar:sciences:kuwark | كُوَارْكٌ | quark | n | C2 | kuwārk | كُوَارْكَاتٌ | يَتَكَوَّنُ الْبُرُوتُونُ مِنْ ثَلَاثَةِ كُوَارْكَاتٍ. | Le proton est composé de trois quarks.

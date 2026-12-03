@@ -89,7 +89,7 @@ ar:animaux:qirsh | قِرْشٌ | requin | n | B1 | qirsh | قُرُوشٌ | ي�
 ar:animaux:aqrab | عَقْرَبٌ | scorpion | n | B1 | ʿaqrab | عَقَارِبُ | لَدَغَ الْعَقْرَبُ الرَّجُلَ. | Le scorpion a piqué l'homme.
 ar:animaux:timsah | تِمْسَاحٌ | crocodile | n | B1 | timsāḥ | تَمَاسِيحُ | يَعِيشُ التِّمْسَاحُ فِي النِّيلِ. | Le crocodile vit dans le Nil.
 ar:animaux:difda | ضِفْدَعٌ | grenouille | n | B1 | ḍifdaʿ | ضَفَادِعُ | يَقْفِزُ الضِّفْدَعُ فِي الْمَاءِ. | La grenouille saute dans l'eau.
-ar:animaux:hudhud | هُدْهُدٌ | huppe | n | B1 | hudhud | هَدَاهِدُ | جَاءَ الْهُدْهُدُ إِلَى سُلَيْمَانَ بِخَبَرٍ. | La huppe vint auprès de Sulaymān avec une nouvelle.
+ar:animaux:hudhud | هُدْهُدٌ | huppe | n | B1 | hud-hud | هَدَاهِدُ | جَاءَ الْهُدْهُدُ إِلَى سُلَيْمَانَ بِخَبَرٍ. | La huppe vint auprès de Sulaymān avec une nouvelle.
 ar:animaux:baud | بَعُوضٌ | moustiques | n | B1 | baʿūḍ | - | لَدَغَنِي الْبَعُوضُ فِي اللَّيْلِ. | Les moustiques m'ont piqué dans la nuit.
 ar:animaux:ankabut | عَنْكَبُوتٌ | araignée | n | B1 | ʿankabūt | عَنَاكِبُ | بَنَى الْعَنْكَبُوتُ بَيْتًا صَغِيرًا. | L'araignée a construit une petite maison.
 ar:animaux:thawr | ثَوْرٌ | taureau | n | B1 | thawr | ثِيرَانٌ | رَكَضَ الثَّوْرُ خَلْفَ الْوَلَدِ. | Le taureau a couru derrière le garçon.
@@ -167,7 +167,7 @@ ar:animaux:rutayla | رُتَيْلَاءُ | mygale, tarentule | n | B1 | rutay
 ar:animaux:khinzir-saghir | خِنْزِيرٌ صَغِيرٌ | porcelet | n | B1 | khinzīr ṣaghīr | خَنَازِيرُ صَغِيرَةٌ | رَأَى الطِّفْلُ خِنْزِيرًا صَغِيرًا فِي الْمَزْرَعَةِ. | L'enfant a vu un porcelet à la ferme.
 ar:animaux:milaf-at-tuyur | مِعْلَفُ الطُّيُورِ | mangeoire à oiseaux | n | B1 | miʿlaf aṭ-ṭuyūr | مَعَالِفُ الطُّيُورِ | عَلَّقَ جَدِّي مِعْلَفَ الطُّيُورِ فِي الْحَدِيقَةِ. | Mon grand-père a accroché une mangeoire à oiseaux dans le jardin.
 ar:frequence:hashara | حَشَرَةٌ | insecte | n | B2 | ḥashara | حَشَرَاتٌ | رَأَيْتُ حَشَرَةً صَغِيرَةً. | J'ai vu un petit insecte.
-ar:frequence:faras | فَرَسٌ | jument, cheval | n | B2 | faras | أَفْرَاسٌ | رَكِبَ الْفَارِسُ فَرَسًا سَرِيعَةً. | Le cavalier a monté une jument rapide.
+ar:frequence:faras | فَرَسٌ | cheval, jument | n | B2 | faras | أَفْرَاسٌ | رَكِبَ الْفَارِسُ فَرَسًا سَرِيعَةً. | Le cavalier a monté une jument rapide.
 ar:frequence:wahsh | وَحْشٌ | bête sauvage, monstre | n | B2 | waḥsh | وُحُوشٌ | يَعِيشُ الْوَحْشُ فِي الْغَابَةِ. | La bête sauvage vit dans la forêt.
 ar:animaux:jarad | جَرَادٌ | criquets, sauterelles | n | B2 | jarād | - | أَكَلَ الْجَرَادُ الزَّرْعَ. | Les criquets ont dévoré les cultures.
 ar:animaux:kabsh | كَبْشٌ | bélier, mouton (mâle) | n | B2 | kabsh | كِبَاشٌ | ذَبَحَ الْأَبُ كَبْشًا فِي الْعِيدِ. | Le père a sacrifié un mouton pendant la fête.
@@ -296,7 +296,7 @@ ar:animaux:qitta-mukhattata | قِطَّةٌ مُخَطَّطَةٌ | chat tigr�
 ar:animaux:arada | أَرَضَةٌ | termite | n | C1 | araḍa | أَرَضٌ | أَكَلَتِ الْأَرَضَةُ الْبَابَ الْخَشَبِيَّ. | Les termites ont rongé la porte en bois.
 ar:animaux:hadala | هَدَلَ | roucouler | v | C1 | hadala | يَهْدِلُ · هَدِيلٌ | هَدَلَ الْحَمَامُ عَلَى السَّطْحِ. | Le pigeon a roucoulé sur le toit.
 ar:animaux:muhra | مُهْرَةٌ | pouliche | n | C1 | muhra | مُهَرَاتٌ | تَرْكُضُ الْمُهْرَةُ بِجَانِبِ أُمِّهَا. | La pouliche court à côté de sa mère.
-ar:animaux:hayawaniyy | حَيَوَانِيٌّ | zoologique, animalier | adj | C1 | ḥayawānī | حَيَوَانِيَّةٌ · حَيَوَانِيُّونَ | زُرْنَا الْمُتَنَزَّهَ الْحَيَوَانِيَّ فِي الْمَدِينَةِ. | Nous avons visité le parc zoologique de la ville.
+ar:animaux:hayawaniyy | حَيَوَانِيٌّ | animal, zoologique | adj | C1 | ḥayawānī | حَيَوَانِيَّةٌ · حَيَوَانِيُّونَ | زُرْنَا الْمُتَنَزَّهَ الْحَيَوَانِيَّ فِي الْمَدِينَةِ. | Nous avons visité le parc zoologique de la ville.
 ar:animaux:jathama | جَثَمَ | se percher, se tapir | v | C1 | jathama | يَجْثِمُ · جُثُومٌ | جَثَمَ الطَّائِرُ عَلَى الْغُصْنِ لِيَنَامَ. | L'oiseau s'est perché sur la branche pour dormir.
 ar:animaux:hisan-asil | حِصَانٌ أَصِيلٌ | pur-sang | n | C1 | ḥiṣān aṣīl | أَحْصِنَةٌ أَصِيلَةٌ | فَازَ الْحِصَانُ الْأَصِيلُ فِي السِّبَاقِ. | Le pur-sang a gagné la course.
 ar:animaux:dhakar-al-iwazz | ذَكَرُ الْإِوَزِّ | jars | n | C1 | dhakar al-iwazz | ذُكُورُ الْإِوَزِّ | يَحْرُسُ ذَكَرُ الْإِوَزِّ الْمَزْرَعَةَ. | Le jars garde la ferme.

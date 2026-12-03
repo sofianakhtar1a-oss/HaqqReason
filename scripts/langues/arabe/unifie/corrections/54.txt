@@ -1,0 +1,4 @@
+# لِوَاءٌ veut d'abord dire bannière, étendard ; brigade est le sens militaire (l'exemple reste juste)
+ar:societe:liwa | fr | brigade ; bannière, étendard
+# groupe nominal (nom + adjectif), comme les autres « déchets … » : nature n
+ar:environnement:nifayat-khatira | nature | n

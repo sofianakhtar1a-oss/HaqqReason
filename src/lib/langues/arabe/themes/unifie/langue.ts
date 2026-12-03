@@ -52,7 +52,7 @@ ar:langue:sifa | صِفَةٌ | adjectif qualificatif ; qualité | n | B1 | ṣi
 ar:langue:fail | فَاعِلٌ | sujet du verbe (celui qui fait l'action) | n | B1 | fāʿil | - | مَنْ فَعَلَ الْفِعْلَ فَهُوَ الْفَاعِلُ. | Celui qui accomplit l'action est le sujet du verbe.
 ar:langue:nahw | نَحْوٌ | grammaire (syntaxe) | n | B1 | naḥw | - | نَدْرُسُ النَّحْوَ كُلَّ يَوْمٍ. | Nous étudions la grammaire chaque jour.
 ar:frequence:faqra | فَقْرَةٌ | paragraphe, rubrique | n | B1 | faqra | فَقَرَاتٌ | أَعْجَبَتْنِي الْفَقْرَةُ الْأَخِيرَةُ مِنَ الْبَرْنَامَجِ. | La dernière rubrique de l'émission m'a plu.
-ar:frequence:maful | مَفْعُولٌ | objet, complément | n | B1 | mafʿūl | مَفَاعِيلُ | الْمَفْعُولُ بِهِ يَكُونُ مَنْصُوبًا. | Le complément d'objet est à l'accusatif.
+ar:frequence:maful | مَفْعُولٌ | complément (grammaire) ; effet | n | B1 | mafʿūl | مَفَاعِيلُ | الْمَفْعُولُ بِهِ يَكُونُ مَنْصُوبًا. | Le complément d'objet est à l'accusatif.
 ar:langue:sarf | صَرْفٌ | morphologie (formation des mots) | n | B1 | ṣarf | - | عِلْمُ الصَّرْفِ يَدْرُسُ بِنَاءَ الْكَلِمَاتِ. | La morphologie étudie la construction des mots.
 ar:frequence:balagha-eloquence | بَلَاغَةٌ | éloquence, rhétorique | n | B1 | balāgha | - | اُشْتُهِرَ الْخَطِيبُ بِبَلَاغَتِهِ. | L'orateur est devenu célèbre pour son éloquence.
 ar:frequence:mutarjim | مُتَرْجِمٌ | traducteur | n | B1 | mutarjim | مُتَرْجِمُونَ | تَرْجَمَ الْمُتَرْجِمُ الْكِتَابَ إِلَى الْفَرَنْسِيَّةِ. | Le traducteur a traduit le livre en français.

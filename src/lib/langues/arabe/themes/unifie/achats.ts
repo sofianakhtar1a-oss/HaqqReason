@@ -105,7 +105,7 @@ ar:achats:ribh | رِبْحٌ | gain, bénéfice | n | B1 | ribḥ | أَرْب�
 ar:achats:dayn | دَيْنٌ | dette | n | B1 | dayn | دُيُونٌ | عَلَى الرَّجُلِ دَيْنٌ. | L'homme a une dette.
 ar:achats:sunduq | صُنْدُوقٌ | caisse | n | B1 | ṣundūq | صَنَادِيقُ | أَدْفَعُ عِنْدَ الصُّنْدُوقِ. | Je paie à la caisse.
 ar:frequence:sarafa | صَرَفَ | dépenser | v | B1 | ṣarafa | يَصْرِفُ · صَرْفٌ | صَرَفَ الرَّجُلُ مَالَهُ عَلَى أُسْرَتِهِ. | L'homme a dépensé son argent pour sa famille.
-ar:achats:kallafa | كَلَّفَ | coûter | v | B1 | kallafa | يُكَلِّفُ · تَكْلِيفٌ | يُكَلِّفُنِي الْكِتَابُ كَثِيرًا. | Le livre me coûte cher.
+ar:achats:kallafa | كَلَّفَ | coûter ; charger (quelqu'un d'une tâche) | v | B1 | kallafa | يُكَلِّفُ · تَكْلِيفٌ | يُكَلِّفُنِي الْكِتَابُ كَثِيرًا. | Le livre me coûte cher.
 ar:achats:umla | عُمْلَةٌ | monnaie, devise | n | B1 | ʿumla | عُمْلَاتٌ | مَا اسْمُ الْعُمْلَةِ فِي هٰذَا الْبَلَدِ؟ | Comment s'appelle la monnaie dans ce pays ?
 ar:frequence:anfaqa | أَنْفَقَ | dépenser | v | B1 | anfaqa | يُنْفِقُ · إِنْفَاقٌ | أَنْفَقَ الرَّجُلُ مَالَهُ فِي سَبِيلِ اللّٰهِ. | L'homme a dépensé son argent pour la cause de Dieu.
 ar:achats:takhfid | تَخْفِيضٌ | réduction, rabais | n | B1 | takhfīḍ | تَخْفِيضَاتٌ | فِي الْمَتْجَرِ تَخْفِيضٌ كَبِيرٌ. | Il y a une grosse réduction au magasin.
@@ -284,7 +284,7 @@ ar:achats:fi-atraf-al-madina | فِي أَطْرَافِ الْمَدِينَة�
 ar:achats:laqa-rawajan | لَاقَى رَوَاجًا | connaître un grand succès, très bien se vendre | expr | B2 | lāqā rawājan | - | لَاقَتِ السِّلْعَةُ الْجَدِيدَةُ رَوَاجًا كَبِيرًا. | Le nouvel article a connu un grand succès.
 ar:achats:matjar-al-khumur | مَتْجَرُ الْخُمُورِ | magasin de vins et spiritueux | n | B2 | matjar al-khumūr | مَتَاجِرُ الْخُمُورِ | لَا يَدْخُلُ الْمُسْلِمُ مَتْجَرَ الْخُمُورِ. | Le musulman n'entre pas dans un magasin de vins et spiritueux.
 ar:achats:tashkila-wasia | تَشْكِيلَةٌ وَاسِعَةٌ | large éventail, grand choix | n | B2 | tashkīla wāsiʿa | تَشْكِيلَاتٌ وَاسِعَةٌ | يَعْرِضُ الْمَتْجَرُ تَشْكِيلَةً وَاسِعَةً مِنَ الْأَحْذِيَةِ. | Le magasin propose un large choix de chaussures.
-ar:achats:khayar-idafi | خَيَارٌ إِضَافِيٌّ | option payante, option supplémentaire | n | B2 | khayār iḍāfī | خَيَارَاتٌ إِضَافِيَّةٌ | سِعْرُ الْخَيَارِ الْإِضَافِيِّ مُرْتَفِعٌ. | Le prix de l'option supplémentaire est élevé.
+ar:achats:khayar-idafi | خِيَارٌ إِضَافِيٌّ | option payante, option supplémentaire | n | B2 | khiyār iḍāfī | خِيَارَاتٌ إِضَافِيَّةٌ | سِعْرُ الْخِيَارِ الْإِضَافِيِّ مُرْتَفِعٌ. | Le prix de l'option supplémentaire est élevé.
 ar:achats:yustamal-marratan-wahida | يُسْتَعْمَلُ مَرَّةً وَاحِدَةً | jetable | adj | B2 | yustaʿmal marratan wāḥida | - | هٰذَا الْكُوبُ يُسْتَعْمَلُ مَرَّةً وَاحِدَةً. | Ce gobelet est jetable.
 ar:achats:jawlat-shira | جَوْلَةُ شِرَاءٍ | virée shopping | n | B2 | jawlat shirāʾ | جَوْلَاتُ شِرَاءٍ | ذَهَبْنَا فِي جَوْلَةِ شِرَاءٍ إِلَى السُّوقِ. | Nous sommes allés faire une virée shopping au marché.
 ar:achats:qard-aqari | قَرْضٌ عَقَارِيٌّ | prêt immobilier | n | B2 | qarḍ ʿaqārī | قُرُوضٌ عَقَارِيَّةٌ | أَخَذَ أَبِي قَرْضًا عَقَارِيًّا لِشِرَاءِ شَقَّةٍ. | Mon père a pris un prêt immobilier pour acheter un appartement.
@@ -318,7 +318,7 @@ ar:achats:shira-indifai | شِرَاءٌ انْدِفَاعِيٌّ | achat impu
 ar:achats:jaddada-l-makhzun | جَدَّدَ الْمَخْزُونَ | réapprovisionner | expr | C1 | jaddada l-makhzūn | - | جَدَّدَ التَّاجِرُ الْمَخْزُونَ قَبْلَ رَمَضَانَ. | Le commerçant a réapprovisionné son stock avant le Ramadan.
 ar:achats:alat-tasjil-an-naqd | آلَةُ تَسْجِيلِ النَّقْدِ | caisse enregistreuse | n | C1 | ālat tasjīl an-naqd | آلَاتُ تَسْجِيلِ النَّقْدِ | ضَغَطَ الْبَائِعُ عَلَى زِرِّ آلَةِ تَسْجِيلِ النَّقْدِ. | Le vendeur a appuyé sur le bouton de la caisse enregistreuse.
 ar:achats:sunduq-ad-daf-adh-dhati | صُنْدُوقُ الدَّفْعِ الذَّاتِيِّ | caisse automatique | n | C1 | ṣundūq ad-dafʿ adh-dhātī | صَنَادِيقُ الدَّفْعِ الذَّاتِيِّ | دَفَعْتُ ثَمَنَ الْخُبْزِ عِنْدَ صُنْدُوقِ الدَّفْعِ الذَّاتِيِّ. | J'ai payé le pain à la caisse automatique.
-ar:achats:muddat-as-salahiyya | مُدَّةُ الصَّلَاحِيَّةِ | durée de conservation | n | C1 | muddat aṣ-ṣalāḥiyya | - | مُدَّةُ الصَّلَاحِيَّةِ سَنَةٌ وَاحِدَةٌ. | La durée de conservation est d'un an.
+ar:achats:muddat-as-salahiyya | مُدَّةُ الصَّلَاحِيَّةِ | durée de validité, durée de conservation | n | C1 | muddat aṣ-ṣalāḥiyya | - | مُدَّةُ الصَّلَاحِيَّةِ سَنَةٌ وَاحِدَةٌ. | La durée de validité est d'un an.
 ar:achats:ghayr-mabi | غَيْرُ مَبِيعٍ | invendu | adj | C1 | ghayr mabīʿ | غَيْرُ مَبِيعَةٍ | بَقِيَتِ الْبَضَائِعُ غَيْرَ مَبِيعَةٍ حَتَّى آخِرِ الشَّهْرِ. | Les marchandises sont restées invendues jusqu'à la fin du mois.
 ar:achats:sir-at-tasfiya | سِعْرُ التَّصْفِيَةِ | prix sacrifié | n | C1 | siʿr at-taṣfiya | أَسْعَارُ التَّصْفِيَةِ | بِعْتُ السَّيَّارَةَ بِسِعْرِ التَّصْفِيَةِ. | J'ai vendu la voiture à prix sacrifié.
 ar:achats:muntajat-mushtaqqa | مُنْتَجَاتٌ مُشْتَقَّةٌ | produits dérivés, merchandising | n | C1 | muntajāt mushtaqqa | - | بَاعَ النَّادِي مُنْتَجَاتٍ مُشْتَقَّةً بِشِعَارِهِ. | Le club a vendu des produits dérivés à son effigie.

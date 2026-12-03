@@ -1,0 +1,11 @@
+# le mot est خِيَارٌ (kasra sur le khāʾ), pas خَيَارٌ ; arabe, translittération, pluriel et exemple alignés
+ar:achats:khayar-idafi | ar | خِيَارٌ إِضَافِيٌّ
+ar:achats:khayar-idafi | api | khiyār iḍāfī
+ar:achats:khayar-idafi | formes | خِيَارَاتٌ إِضَافِيَّةٌ
+ar:achats:khayar-idafi | exAr | سِعْرُ الْخِيَارِ الْإِضَافِيِّ مُرْتَفِعٌ.
+# fosse septique : groupe nominal, pas une expression figée
+ar:environnement:khazzan-at-tafin | nature | n
+# aquifère : nom, pas une expression
+ar:nature:khazzan-jawfi | nature | n
+# fonte des calottes glaciaires : groupe nominal
+ar:environnement:dhawaban-al-qalansuwat-al-jalidiyya | nature | n

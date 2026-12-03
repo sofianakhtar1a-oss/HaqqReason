@@ -1,0 +1,10 @@
+# سَلَّمَ : « concéder » n'est pas un sens courant ; sens usuels : saluer, remettre, livrer
+ar:fetes:sallama | fr | saluer ; remettre, livrer
+# سَهْمٌ : le sens premier est la flèche, l'action boursière vient ensuite
+ar:frequence:sahm | fr | flèche ; action (boursière)
+# سَنَدٌ : le sens courant est l'appui, le soutien ; la chaîne de transmission est un sens technique
+ar:frequence:sanad | fr | appui, soutien ; chaîne de transmission (hadith)
+# صَفٌّ : sens premier absent, le rang, la rangée
+ar:ecole:saff | fr | classe, salle de classe ; rang, rangée
+# شَحْمٌ : sens premier la graisse (animale), la graisse mécanique n'est qu'un emploi
+ar:voyage:shahm | fr | graisse, suif ; graisse (mécanique)

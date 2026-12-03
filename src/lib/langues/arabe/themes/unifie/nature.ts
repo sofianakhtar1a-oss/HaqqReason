@@ -366,7 +366,7 @@ ar:nature:humam-burkaniyya | حُمَمٌ بُرْكَانِيَّةٌ | lave | 
 ar:nature:fuwwaha-burkaniyya | فُوَّهَةٌ بُرْكَانِيَّةٌ | cratère | n | B2 | fuwwaha burkāniyya | فُوَّهَاتٌ بُرْكَانِيَّةٌ | يَصْعَدُ السُّيَّاحُ إِلَى الْفُوَّهَةِ الْبُرْكَانِيَّةِ. | Les touristes montent jusqu'au cratère.
 ar:nature:jidh-maqtu | جِذْعٌ مَقْطُوعٌ | souche, tronc coupé | n | B2 | jidhʿ maqṭūʿ | - | جَلَسَ الْوَلَدُ عَلَى جِذْعٍ مَقْطُوعٍ يَسْتَرِيحُ. | Le garçon s'est assis sur une souche pour se reposer.
 ar:nature:mushajjar | مُشَجَّرٌ | boisé, planté d'arbres | adj | B2 | mushajjar | مُشَجَّرَةٌ | الْمُنْحَدَرُ مُشَجَّرٌ بِالصَّنَوْبَرِ. | La pente est boisée de pins.
-ar:nature:tuhlubi | طُحْلُبِيٌّ | moussu, couvert de mousse | adj | B2 | ṭuḥlubī | طُحْلُبِيَّةٌ | الْحَجَرُ الطُّحْلُبِيُّ زَلِقٌ بَعْدَ الْمَطَرِ. | La pierre moussue est glissante après la pluie.
+ar:nature:tuhlubi | طُحْلُبِيٌّ | algal, couvert d'algues | adj | B2 | ṭuḥlubī | طُحْلُبِيَّةٌ | الْحَجَرُ الطُّحْلُبِيُّ زَلِقٌ بَعْدَ الْمَطَرِ. | La pierre couverte d'algues est glissante après la pluie.
 ar:nature:thara-al-burkan | ثَارَ الْبُرْكَانُ | entrer en éruption (volcan) | expr | B2 | thāra al-burkān | - | ثَارَ الْبُرْكَانُ بَعْدَ سُكُونٍ طَوِيلٍ. | Le volcan est entré en éruption après un long repos.
 ar:nature:tusunami | تُسُونَامِي | tsunami | n | B2 | tusūnāmī | - | ضَرَبَ التُّسُونَامِي الشَّوَاطِئَ بَعْدَ الزِّلْزَالِ. | Le tsunami a frappé les plages après le séisme.
 ar:nature:laylak | لَيْلَكٌ | lilas | n | B2 | laylak | - | يُزْهِرُ اللَّيْلَكُ فِي أَوَاخِرِ الرَّبِيعِ. | Le lilas fleurit à la fin du printemps.
@@ -400,7 +400,7 @@ ar:nature:qasab | قَصَبٌ | roseau, canne | n | C1 | qaṣab | - | يَنْ
 ar:nature:ghusayn | غُصَيْنٌ | brindille, petite branche | n | C1 | ghuṣayn | غُصَيْنَاتٌ | كَسَرَ الْوَلَدُ غُصَيْنًا يَابِسًا. | Le garçon a cassé une brindille sèche.
 ar:nature:hawr | حَوْرٌ | peuplier | n | C1 | ḥawr | - | اِصْطَفَّتْ أَشْجَارُ الْحَوْرِ عَلَى جَانِبَيِ الطَّرِيقِ. | Des peupliers étaient alignés des deux côtés de la route.
 ar:nature:shaqq | شَقٌّ | fissure, crevasse | n | C1 | shaqq | شُقُوقٌ | ظَهَرَ شَقٌّ عَمِيقٌ فِي الْجِدَارِ. | Une profonde fissure est apparue dans le mur.
-ar:nature:ghar | غَارٌ | laurier (le même mot signifie aussi « grotte ») | n | C1 | ghār | - | وَرَقُ الْغَارِ يُضَافُ إِلَى الطَّبْخِ. | La feuille de laurier s'ajoute à la cuisine.
+ar:nature:ghar | غَارٌ | grotte ; laurier | n | C1 | ghār | - | وَرَقُ الْغَارِ يُضَافُ إِلَى الطَّبْخِ. | La feuille de laurier s'ajoute à la cuisine.
 ar:nature:ratinaj | رَاتِينَجٌ | résine | n | C1 | rātīnaj | - | يَسِيلُ الرَّاتِينَجُ مِنْ جِذْعِ الصَّنَوْبَرِ. | La résine coule du tronc du pin.
 ar:nature:jamr | جَمْرٌ | braise | n | C1 | jamr | - | بَقِيَ الْجَمْرُ مُشْتَعِلًا فِي الْمَوْقِدِ. | La braise est restée allumée dans le foyer.
 ar:nature:barriyya | بَرِّيَّةٌ | étendue sauvage, désert | n | C1 | barriyya | بَرَارِيُّ | تَاهَ الْمُسَافِرُ فِي الْبَرِّيَّةِ. | Le voyageur s'est perdu dans l'étendue sauvage.
@@ -558,8 +558,8 @@ ar:nature:samad-hayawani-sail | سَمَادٌ حَيَوَانِيٌّ سَائ
 ar:nature:harq-al-qashsh | حَرْقُ الْقَشِّ | brûlage des chaumes | expr | C2 | ḥarq al-qashsh | - | يُلَوِّثُ حَرْقُ الْقَشِّ هَوَاءَ الْقُرَى. | Le brûlage des chaumes pollue l'air des villages.
 ar:nature:ziraat-al-qat-wa-al-harq | زِرَاعَةُ الْقَطْعِ وَالْحَرْقِ | culture sur brûlis | expr | C2 | zirāʿat al-qaṭʿ wa-al-ḥarq | - | تَقُومُ زِرَاعَةُ الْقَطْعِ وَالْحَرْقِ عَلَى إِحْرَاقِ الْغَابَةِ. | La culture sur brûlis consiste à brûler la forêt.
 ar:nature:ziraa-uhadiyya | زِرَاعَةٌ أُحَادِيَّةٌ | monoculture | expr | C2 | zirāʿa uḥādiyya | - | تُضْعِفُ الزِّرَاعَةُ الْأُحَادِيَّةُ التُّرْبَةَ مَعَ السَّنَوَاتِ. | La monoculture appauvrit le sol au fil des ans.
-ar:nature:khazzan-jawfi | خَزَّانٌ جَوْفِيٌّ | aquifère | expr | C2 | khazzān jawfī | خَزَّانَاتٌ جَوْفِيَّةٌ | يُغَذِّي الْخَزَّانُ الْجَوْفِيُّ آبَارَ الْقَرْيَةِ. | L'aquifère alimente les puits du village.
-ar:nature:istislah-al-aradi | اِسْتِصْلَاحُ الْأَرَاضِي | mise en valeur de terres, remise en culture de terres incultes | expr | C2 | istiṣlāḥ al-arāḍī | - | اِسْتِصْلَاحُ الْأَرَاضِي يَزِيدُ الْمِسَاحَةَ الزِّرَاعِيَّةَ. | La mise en valeur des terres augmente la surface cultivable.
+ar:nature:khazzan-jawfi | خَزَّانٌ جَوْفِيٌّ | aquifère | n | C2 | khazzān jawfī | خَزَّانَاتٌ جَوْفِيَّةٌ | يُغَذِّي الْخَزَّانُ الْجَوْفِيُّ آبَارَ الْقَرْيَةِ. | L'aquifère alimente les puits du village.
+ar:nature:istislah-al-aradi | اِسْتِصْلَاحُ الْأَرَاضِي | mise en valeur de terres, remise en culture de terres incultes | n | C2 | istiṣlāḥ al-arāḍī | - | اِسْتِصْلَاحُ الْأَرَاضِي يَزِيدُ الْمِسَاحَةَ الزِّرَاعِيَّةَ. | La mise en valeur des terres augmente la surface cultivable.
 ar:nature:tajfif-al-aradi | تَجْفِيفُ الْأَرَاضِي | drainage, assèchement de terrains | expr | C2 | tajfīf al-arāḍī | - | تَمَّ تَجْفِيفُ الْأَرَاضِي الرَّطْبَةِ لِزِرَاعَتِهَا. | Les terrains humides ont été asséchés pour être cultivés.
 `,
 );

@@ -63,7 +63,7 @@ ar:manger-boire:tahliya | تَحْلِيَةٌ | dessert | n | A1 | taḥliya | 
 ar:manger-boire:tanawala-al-futur | تَنَاوَلَ الْفُطُورَ | prendre le petit déjeuner | expr | A1 | tanāwala al-fuṭūr | - | تَنَاوَلْنَا الْفُطُورَ مَعًا فِي الْحَدِيقَةِ. | Nous avons pris le petit déjeuner ensemble dans le jardin.
 ar:manger-boire:haddara-al-asha | حَضَّرَ الْعَشَاءَ | préparer le dîner | expr | A1 | ḥaḍḍara al-ʿashāʾ | - | حَضَّرَتْ أُمِّي الْعَشَاءَ لِلْعَائِلَةِ. | Ma mère a préparé le dîner pour la famille.
 ar:manger-boire:khiyar | خِيَارٌ | concombre | n | A1 | khiyār | - | أُحِبُّ الْخِيَارَ فِي السَّلَطَةِ. | J'aime le concombre dans la salade.
-ar:manger-boire:harr | حَارٌّ | piquant, chaud | adj | A2 | ḥārr | حَارَّةٌ · حَارُّونَ | الطَّعَامُ حَارٌّ. | La nourriture est épicée.
+ar:manger-boire:harr | حَارٌّ | chaud ; piquant, épicé | adj | A2 | ḥārr | حَارَّةٌ · حَارُّونَ | الطَّعَامُ حَارٌّ. | La nourriture est épicée.
 ar:frequence:ghidha | غِذَاءٌ | nourriture, aliment | n | A2 | ghidhāʾ | أَغْذِيَةٌ | يَحْتَاجُ الطِّفْلُ إِلَى غِذَاءٍ صِحِّيٍّ. | L'enfant a besoin d'une alimentation saine.
 ar:manger-boire:wajba | وَجْبَةٌ | repas | n | A2 | wajba | وَجَبَاتٌ | الْعَشَاءُ وَجْبَةٌ خَفِيفَةٌ. | Le dîner est un repas léger.
 ar:manger-boire:sikkin | سِكِّينٌ | couteau | n | A2 | sikkīn | سَكَاكِينُ | السِّكِّينُ حَادَّةٌ. | Le couteau est tranchant.
@@ -444,7 +444,7 @@ ar:manger-boire:muhaddir-at-taam | مُحَضِّرُ الطَّعَامِ | rob
 ar:manger-boire:khaffaqa | خَفَّاقَةٌ | batteur, mixeur à main | n | B1 | khaffāqa | خَفَّاقَاتٌ | أَخْفِقُ الْبَيْضَ بِالْخَفَّاقَةِ. | Je bats les œufs avec le batteur.
 ar:manger-boire:khalin-mina-as-sukkar | خَالٍ مِنَ السُّكَّرِ | sans sucre | adj | B1 | khālin mina as-sukkar | - | هٰذَا الْعَصِيرُ خَالٍ مِنَ السُّكَّرِ. | Ce jus est sans sucre.
 ar:manger-boire:qalil-ad-dasam | قَلِيلُ الدَّسَمِ | allégé, pauvre en matières grasses | adj | B1 | qalīl ad-dasam | - | أَشْرَبُ حَلِيبًا قَلِيلَ الدَّسَمِ. | Je bois du lait allégé.
-ar:manger-boire:nisf-nadij | نِصْفُ نَاضِجٍ | saignant, à moitié cuit | adj | B1 | niṣf nāḍij | - | يَطْلُبُ أَبِي اللَّحْمَ نِصْفَ نَاضِجٍ. | Mon père commande la viande saignante.
+ar:manger-boire:nisf-nadij | نِصْفُ نَاضِجٍ | à moitié cuit, saignant | adj | B1 | niṣf nāḍij | - | يَطْلُبُ أَبِي اللَّحْمَ نِصْفَ نَاضِجٍ. | Mon père commande la viande saignante.
 ar:manger-boire:qahwa-murashshaha | قَهْوَةٌ مُرَشَّحَةٌ | café filtre | n | B1 | qahwa murashshaḥa | - | تُحَضِّرُ أُمِّي قَهْوَةً مُرَشَّحَةً فِي الصَّبَاحِ. | Ma mère prépare du café filtre le matin.
 ar:manger-boire:qaima-thabitat-as-sir | قَائِمَةٌ ثَابِتَةُ السِّعْرِ | menu à prix fixe | n | B1 | qāʾima thābitat as-siʿr | - | اِخْتَرْنَا قَائِمَةً ثَابِتَةَ السِّعْرِ فِي الْمَطْعَمِ. | Nous avons choisi un menu à prix fixe au restaurant.
 ar:manger-boire:matbakh-mahalli | مَطْبَخٌ مَحَلِّيٌّ | cuisine locale | n | B1 | maṭbakh maḥallī | - | أُحِبُّ تَجْرِبَةَ الْمَطْبَخِ الْمَحَلِّيِّ أَثْنَاءَ السَّفَرِ. | J'aime goûter la cuisine locale en voyage.
@@ -604,7 +604,7 @@ ar:manger-boire:fujl-harr | فُجْلٌ حَارٌّ | raifort | n | B2 | fujl 
 ar:manger-boire:malfuf-mukhallal | مَلْفُوفٌ مُخَلَّلٌ | choucroute | n | B2 | malfūf mukhallal | - | يَأْكُلُ الْأَلْمَانُ الْمَلْفُوفَ الْمُخَلَّلَ. | Les Allemands mangent de la choucroute.
 ar:manger-boire:suda-al-khabz | صُودَا الْخَبْزِ | bicarbonate de soude | n | B2 | ṣūdā al-khabz | - | أَضَافَتِ الْأُمُّ صُودَا الْخَبْزِ إِلَى الْعَجِينِ. | La mère a ajouté du bicarbonate à la pâte.
 ar:manger-boire:tatbil | تَتْبِيلٌ | assaisonnement | n | B2 | tatbīl | - | يَحْتَاجُ اللَّحْمُ إِلَى تَتْبِيلٍ جَيِّدٍ. | La viande a besoin d'un bon assaisonnement.
-ar:manger-boire:nakha | نَكْهَةٌ | saveur, arôme | n | B2 | nakha | نَكَهَاتٌ | لِلْقَهْوَةِ نَكْهَةٌ قَوِيَّةٌ. | Le café a un arôme fort.
+ar:manger-boire:nakha | نَكْهَةٌ | saveur, arôme | n | B2 | nak-ha | نَكَهَاتٌ | لِلْقَهْوَةِ نَكْهَةٌ قَوِيَّةٌ. | Le café a un arôme fort.
 ar:manger-boire:qawam | قَوَامٌ | consistance, texture | n | B2 | qawām | - | قَوَامُ الْحَسَاءِ سَمِيكٌ جِدًّا. | La consistance de la soupe est très épaisse.
 ar:manger-boire:futat | فُتَاتٌ | miettes | n | B2 | futāt | - | سَقَطَ فُتَاتُ الْخُبْزِ عَلَى الْأَرْضِ. | Les miettes de pain sont tombées par terre.
 ar:manger-boire:tabaq-janibi | طَبَقٌ جَانِبِيٌّ | accompagnement | n | B2 | ṭabaq jānibī | أَطْبَاقٌ جَانِبِيَّةٌ | يُقَدَّمُ الْأُرْزُ مَعَ طَبَقٍ جَانِبِيٍّ. | Le riz est servi avec un accompagnement.
@@ -627,7 +627,7 @@ ar:manger-boire:taha-ala-nar-hadia | طَهَا عَلَى نَارٍ هَادِ
 ar:manger-boire:zayt-an-nakhil | زَيْتُ النَّخِيلِ | huile de palme | n | B2 | zayt an-nakhīl | - | يَدْخُلُ زَيْتُ النَّخِيلِ فِي صِنَاعَةِ كَثِيرٍ مِنَ الْأَطْعِمَةِ. | L'huile de palme entre dans la fabrication de beaucoup d'aliments.
 ar:manger-boire:tahana | طَحَنَ | moudre, broyer | v | B2 | ṭaḥana | يَطْحَنُ · طَحْنٌ | طَحَنَ الْفَلَّاحُ الْقَمْحَ. | Le paysan a moulu le blé.
 ar:manger-boire:mufrit-an-nudj | مُفْرِطُ النُّضْجِ | trop mûr, blet | adj | B2 | mufriṭ an-nuḍj | - | اِشْتَرَيْتُ مَوْزًا مُفْرِطَ النُّضْجِ. | J'ai acheté des bananes trop mûres.
-ar:manger-boire:ghani-bi-n-nakha | غَنِيٌّ بِالنَّكْهَةِ | riche en saveur, très savoureux | adj | B2 | ghanī bi-n-nakha | غَنِيَّةٌ بِالنَّكْهَةِ | هٰذَا الطَّبَقُ غَنِيٌّ بِالنَّكْهَةِ وَالتَّوَابِلِ. | Ce plat est très savoureux, plein d'épices.
+ar:manger-boire:ghani-bi-n-nakha | غَنِيٌّ بِالنَّكْهَةِ | riche en saveur, très savoureux | adj | B2 | ghanī bi-n-nak-ha | غَنِيَّةٌ بِالنَّكْهَةِ | هٰذَا الطَّبَقُ غَنِيٌّ بِالنَّكْهَةِ وَالتَّوَابِلِ. | Ce plat est très savoureux, plein d'épices.
 ar:manger-boire:muqabbilat-isbaniyya | مُقَبِّلَاتٌ إِسْبَانِيَّةٌ | tapas | n | B2 | muqabbilāt isbāniyya | - | تَذَوَّقْنَا مُقَبِّلَاتٍ إِسْبَانِيَّةً فِي الْمَطْعَمِ. | Nous avons goûté des tapas au restaurant.
 ar:manger-boire:mata-jua | مَاتَ جُوعًا | mourir de faim | expr | B2 | māta jūʿā | - | مَاتَ الرَّجُلُ جُوعًا فِي الصَّحْرَاءِ. | L'homme est mort de faim dans le désert.
 ar:manger-boire:muhibb-al-halwa | مُحِبُّ الْحَلْوَى | gourmand, qui aime les sucreries | expr | B2 | muḥibb al-ḥalwā | - | أَخِي مُحِبُّ الْحَلْوَى مُنْذُ الطُّفُولَةِ. | Mon frère aime les sucreries depuis l'enfance.

@@ -105,7 +105,7 @@ ar:frequence:namat | نَمَطٌ | mode, type | n | A2 | namaṭ | أَنْمَ
 ar:frequence:khutwa | خُطْوَةٌ | pas, démarche | n | A2 | khuṭwa | خُطُوَاتٌ | كُلُّ نَجَاحٍ يَبْدَأُ بِخُطْوَةٍ صَغِيرَةٍ. | Toute réussite commence par un petit pas.
 ar:frequence:khiyar | خِيَارٌ | choix, option | n | A2 | khiyār | خِيَارَاتٌ | لَيْسَ أَمَامَنَا خِيَارٌ آخَرُ. | Nous n'avons pas d'autre choix.
 ar:frequence:radd | رَدٌّ | réponse, réaction | n | A2 | radd | رُدُودٌ | اِنْتَظَرْتُ رَدَّكَ أُسْبُوعًا. | J'ai attendu ta réponse une semaine.
-ar:frequence:arad | عَرَضٌ | accident (philosophie), symptôme, offre | n | A2 | ʿaraḍ | أَعْرَاضٌ | الْحُمَّى عَرَضٌ لِمَرَضٍ آخَرَ. | La fièvre est le symptôme d'une autre maladie.
+ar:frequence:arad | عَرَضٌ | symptôme ; accident (philosophie) ; bien matériel éphémère | n | A2 | ʿaraḍ | أَعْرَاضٌ | الْحُمَّى عَرَضٌ لِمَرَضٍ آخَرَ. | La fièvre est le symptôme d'une autre maladie.
 ar:frequence:shart | شَرْطٌ | condition | n | A2 | sharṭ | شُرُوطٌ | الصِّدْقُ شَرْطٌ أَسَاسِيٌّ لِلنَّجَاحِ. | L'honnêteté est une condition essentielle de la réussite.
 ar:frequence:masira | مَسِيرَةٌ | marche, parcours | n | A2 | masīra | مَسِيرَاتٌ | اِنْطَلَقَتِ الْمَسِيرَةُ مِنَ السَّاحَةِ. | La marche est partie de la place.
 ar:frequence:wajhat-nazar | وَجْهَةُ نَظَرٍ | point de vue | n | A2 | wajhat naẓar | - | أَحْتَرِمُ وَجْهَةَ نَظَرِكَ وَإِنِ اخْتَلَفْتُ مَعَكَ. | Je respecte ton point de vue même si je suis en désaccord avec toi.
@@ -132,7 +132,7 @@ ar:frequence:inhiraf | اِنْحِرَافٌ | déviation ; perversion, déform
 ar:frequence:inikas | اِنْعِكَاسٌ | reflet, répercussion | n | B1 | inʿikās | اِنْعِكَاسَاتٌ | لِلْأَزْمَةِ انْعِكَاسٌ سَيِّئٌ عَلَى الْأَسْعَارِ. | La crise a une mauvaise répercussion sur les prix.
 ar:frequence:inqita | اِنْقِطَاعٌ | interruption | n | B1 | inqiṭāʿ | - | حَدَثَ انْقِطَاعٌ فِي الْكَهْرَبَاءِ. | Il y a eu une coupure d'électricité.
 ar:frequence:tahaffuz | تَحَفُّظٌ | réserve | n | B1 | taḥaffuẓ | تَحَفُّظَاتٌ | عَبَّرَ الْوَفْدُ عَنْ تَحَفُّظِهِ عَلَى الْقَرَارِ. | La délégation a exprimé sa réserve sur la décision.
-ar:frequence:tashil | تَسْهِيلٌ | facilitation | n | B1 | tashīl | تَسْهِيلَاتٌ | يَهْدِفُ الْقَرَارُ إِلَى تَسْهِيلِ الْإِجْرَاءَاتِ. | La décision vise à faciliter les démarches.
+ar:frequence:tashil | تَسْهِيلٌ | facilitation | n | B1 | tas-hīl | تَسْهِيلَاتٌ | يَهْدِفُ الْقَرَارُ إِلَى تَسْهِيلِ الْإِجْرَاءَاتِ. | La décision vise à faciliter les démarches.
 ar:frequence:tashabuh | تَشَابُهٌ | ressemblance | n | B1 | tashābuh | - | هُنَاكَ تَشَابُهٌ كَبِيرٌ بَيْنَ الْأَخَوَيْنِ. | Il y a une grande ressemblance entre les deux frères.
 ar:frequence:hazz | حَظٌّ | chance, part | n | B1 | ḥaẓẓ | حُظُوظٌ | أَتَمَنَّى لَكَ حَظًّا سَعِيدًا. | Je te souhaite bonne chance.
 ar:frequence:khalfiyya | خَلْفِيَّةٌ | arrière-plan, contexte | n | B1 | khalfiyya | خَلْفِيَّاتٌ | هَلْ تَعْرِفُ خَلْفِيَّةَ الْقِصَّةِ؟ | Connais-tu le contexte de l'histoire ?
@@ -194,7 +194,7 @@ ar:frequence:istintaj | اِسْتِنْتَاجٌ | déduction, conclusion ; in
 ar:frequence:qiyas | قِيَاسٌ | mesure, analogie, syllogisme | n | B2 | qiyās | أَقْيِسَةٌ | أَخَذَ الْخَيَّاطُ قِيَاسَ الْقَمِيصِ. | Le tailleur a pris la mesure de la chemise.
 ar:frequence:jawhar | جَوْهَرٌ | substance, essence, joyau | n | B2 | jawhar | جَوَاهِرُ | جَوْهَرُ هٰذِهِ الْمَسْأَلَةِ وَاضِحٌ جِدًّا. | L'essence de ce problème est très claire.
 ar:frequence:tamim | تَعْمِيمٌ | généralisation | n | B2 | taʿmīm | تَعْمِيمَاتٌ | التَّعْمِيمُ فِي الْأَحْكَامِ خَطَأٌ. | Généraliser dans les jugements est une erreur.
-ar:frequence:takhsis | تَخْصِيصٌ | spécialisation, affectation | n | B2 | takhṣīṣ | - | طَلَبَ الْمُدِيرُ تَخْصِيصَ مَبْلَغٍ لِلْمَشْرُوعِ. | Le directeur a demandé l'affectation d'une somme au projet.
+ar:frequence:takhsis | تَخْصِيصٌ | affectation, allocation | n | B2 | takhṣīṣ | - | طَلَبَ الْمُدِيرُ تَخْصِيصَ مَبْلَغٍ لِلْمَشْرُوعِ. | Le directeur a demandé l'affectation d'une somme au projet.
 ar:frequence:wahm | وَهْمٌ | illusion | n | B2 | wahm | أَوْهَامٌ | مَا رَآهُ كَانَ وَهْمًا فَقَطْ. | Ce qu'il a vu n'était qu'une illusion.
 ar:frequence:aqiba-consequence | عَاقِبَةٌ | conséquence, issue | n | B2 | ʿāqiba | عَوَاقِبُ | عَاقِبَةُ الْكَسَلِ الْفَشَلُ. | La conséquence de la paresse est l'échec.
 ar:frequence:maqasid | مَقَاصِدُ | finalités, objectifs | n | B2 | maqāṣid | - | مَقَاصِدُ الشَّرِيعَةِ حِفْظُ الدِّينِ وَالنَّفْسِ. | Les finalités de la Loi sont la préservation de la religion et de la vie.
@@ -236,7 +236,7 @@ ar:pensee:jidda | جِدَّةٌ | nouveauté | n | B2 | jidda | - | أَعْج�
 ar:pensee:sawab | صَوَابٌ | exactitude, justesse | n | B2 | ṣawāb | - | أَكَّدَ الْمُعَلِّمُ صَوَابَ إِجَابَتِي. | Le professeur a confirmé la justesse de ma réponse.
 ar:pensee:takahhana | تَكَهَّنَ | faire des prédictions, conjecturer (à l'origine : pratiquer la divination) | v | B2 | takahhana | يَتَكَهَّنُ · تَكَهُّنٌ | تَكَهَّنَ الْمُحَلِّلُونَ بِنَتِيجَةِ الِانْتِخَابَاتِ. | Les analystes ont fait des prédictions sur le résultat des élections.
 ar:pensee:khariq-li-t-tabia | خَارِقٌ لِلطَّبِيعَةِ | surnaturel | adj | B2 | khāriq li-ṭ-ṭabīʿa | خَارِقَةٌ لِلطَّبِيعَةِ | يَرْوِي الْكِتَابُ قِصَّةً عَنْ قُوًى خَارِقَةٍ لِلطَّبِيعَةِ. | Le livre raconte une histoire de forces surnaturelles.
-ar:pensee:bud | بُعْدٌ | dimension, aspect | n | B2 | buʿd | أَبْعَادٌ | لِلْمُشْكِلَةِ بُعْدٌ اجْتِمَاعِيٌّ مُهِمٌّ. | Le problème a une dimension sociale importante.
+ar:pensee:bud | بُعْدٌ | distance, éloignement ; dimension, aspect | n | B2 | buʿd | أَبْعَادٌ | لِلْمُشْكِلَةِ بُعْدٌ اجْتِمَاعِيٌّ مُهِمٌّ. | Le problème a une dimension sociale importante.
 ar:pensee:istantaja | اِسْتَنْتَجَ | déduire, conclure | v | C1 | istantaja | يَسْتَنْتِجُ · اِسْتِنْتَاجٌ | اِسْتَنْتَجَ الْبَاحِثُ أَنَّ الْفَرْضِيَّةَ صَحِيحَةٌ. | Le chercheur a conclu que l'hypothèse est juste.
 ar:pensee:taammala | تَأَمَّلَ | méditer, contempler | v | C1 | taʾammala | يَتَأَمَّلُ · تَأَمُّلٌ | تَأَمَّلَ الرَّجُلُ فِي الْمَسْأَلَةِ طَوِيلًا. | L'homme a longuement médité sur la question.
 ar:pensee:mawdui | مَوْضُوعِيٌّ | objectif | adj | C1 | mawḍūʿī | مَوْضُوعِيَّةٌ | يَجِبُ أَنْ يَكُونَ الْحُكْمُ مَوْضُوعِيًّا. | Le jugement doit être objectif.
@@ -453,9 +453,9 @@ ar:pensee:irafa | عِرَافَةٌ | divination | n | C2 | ʿirāfa | - | حَ
 ar:pensee:fiziyaiyya | فِيزِيَائِيَّةٌ | physicalisme | n | C2 | fīziyāʾiyya | - | تَرَى الْفِيزِيَائِيَّةُ أَنَّ كُلَّ شَيْءٍ مَادِّيٌّ. | Le physicalisme considère que tout est matériel.
 ar:pensee:anawiyya | أَنَوِيَّةٌ | solipsisme | n | C2 | anawiyya | - | تُنْكِرُ الْأَنَوِيَّةُ وُجُودَ عُقُولٍ غَيْرِ عَقْلِي. | Le solipsisme nie l'existence d'esprits autres que le mien.
 ar:pensee:husn-at-tadbir | حُسْنُ التَّدْبِيرِ | bonne gestion, intendance | n | C2 | ḥusn at-tadbīr | - | يَقُومُ نَجَاحُ الْبَلَدِ عَلَى حُسْنِ التَّدْبِيرِ. | La réussite du pays repose sur une bonne gestion.
-ar:pensee:taali | تَعَالٍ | transcendance | n | C2 | taʿālī | - | آمَنَ الْفَيْلَسُوفُ بِتَعَالِي اللّٰهِ عَنْ خَلْقِهِ. | Le philosophe croyait en la transcendance de Dieu par rapport à sa création.
+ar:pensee:taali | تَعَالٍ | transcendance ; arrogance, hauteur | n | C2 | taʿālī | - | آمَنَ الْفَيْلَسُوفُ بِتَعَالِي اللّٰهِ عَنْ خَلْقِهِ. | Le philosophe croyait en la transcendance de Dieu par rapport à sa création.
 ar:pensee:muhayith | مُحَايِثٌ | immanent | adj | C2 | muḥāyith | مُحَايِثَةٌ | يَرَى بَعْضُ الْفَلَاسِفَةِ أَنَّ الْإِلٰهَ مُحَايِثٌ لِلْعَالَمِ. | Certains philosophes pensent que Dieu est immanent au monde.
-ar:pensee:tasalsul | تَسَلْسُلٌ | régression à l'infini, enchaînement sans fin | n | C2 | tasalsul | - | يَرْفُضُ الْمُتَكَلِّمُونَ التَّسَلْسُلَ فِي سِلْسِلَةِ الْأَسْبَابِ. | Les théologiens rejettent la régression à l'infini dans la chaîne des causes.
+ar:pensee:tasalsul | تَسَلْسُلٌ | enchaînement, série ; régression à l'infini | n | C2 | tasalsul | - | يَرْفُضُ الْمُتَكَلِّمُونَ التَّسَلْسُلَ فِي سِلْسِلَةِ الْأَسْبَابِ. | Les théologiens rejettent la régression à l'infini dans la chaîne des causes.
 ar:pensee:ilm-al-akhira | عِلْمُ الْآخِرَةِ | eschatologie | n | C2 | ʿilm al-ākhira | - | يَبْحَثُ عِلْمُ الْآخِرَةِ فِي مَصِيرِ الْإِنْسَانِ بَعْدَ الْمَوْتِ. | L'eschatologie étudie le destin de l'homme après la mort.
 ar:pensee:tajsim | تَجْسِيمٌ | anthropomorphisme (attribuer un corps à Dieu) | n | C2 | tajsīm | - | رَفَضَ الْعُلَمَاءُ التَّجْسِيمَ فِي صِفَاتِ اللّٰهِ. | Les savants ont rejeté l'anthropomorphisme dans les attributs de Dieu.
 ar:pensee:sijal | سِجَالٌ | polémique, joute verbale | n | C2 | sijāl | - | دَارَ سِجَالٌ حَادٌّ بَيْنَ الْكَاتِبَيْنِ فِي الصُّحُفِ. | Une vive polémique opposa les deux auteurs dans les journaux.

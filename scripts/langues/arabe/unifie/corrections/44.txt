@@ -1,0 +1,25 @@
+# حَلَقَةٌ (fatha sur le lām) est le pluriel collectif ; le singulier est حَلْقَةٌ
+ar:frequence:halaqa | ar | حَلْقَةٌ
+ar:frequence:halaqa | api | ḥalqa
+ar:frequence:halaqa | exAr | نَجْلِسُ فِي حَلْقَةِ الْعِلْمِ بَعْدَ الْمَغْرِبِ.
+# جِنِّيَّةٌ est d'abord la djinnia (génie féminin) ; « fée » seul est trop restrictif
+ar:arts:jinniyya | fr | djinnia (génie féminin) ; fée
+ar:arts:jinniyya | exFr | Dans le conte, la djinnia (la fée) possède une baguette magique.
+# وَجِيهٌ : le sens courant est notable, éminent ; « pertinent » est secondaire
+ar:adjectifs:wajih | fr | notable, éminent ; pertinent, valable
+# جَنَائِزِيٌّ = relatif aux funérailles ; « macabre » est un faux sens
+ar:adjectifs:janaizi | fr | funèbre, funéraire
+ar:adjectifs:janaizi | exFr | L'ambiance était funèbre.
+# حَارَّ = être perplexe, ne savoir que faire (pas « se tourmenter »)
+ar:emotions:hara-fi-amrih | fr | être perplexe, ne savoir que faire
+# حَارٌّ = chaud d'abord ; piquant est le sens dérivé
+ar:manger-boire:harr | fr | chaud ; piquant, épicé
+# حَمْضٌ نَوَوِيٌّ = acide nucléique (ADN n'en est qu'un type)
+ar:sciences:hamd-nawawi | fr | acide nucléique (ADN, ARN)
+ar:sciences:hamd-nawawi | exFr | L'acide nucléique porte les caractères héréditaires.
+# حُورِيَّةٌ = d'abord la houri du Paradis
+ar:arts:huriyya | fr | houri (du Paradis) ; nymphe
+# حَيَوَانِيٌّ = animal (de l'animal) d'abord
+ar:animaux:hayawaniyy | fr | animal, zoologique
+# جَمَعَ = rassembler d'abord, additionner ensuite
+ar:nombres:jamaa | fr | rassembler, réunir ; additionner

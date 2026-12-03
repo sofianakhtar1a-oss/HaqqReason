@@ -428,7 +428,7 @@ ar:frequence:taghiya | طَاغِيَةٌ | tyran | n | C1 | ṭāghiya | طُغ
 ar:frequence:mustadaf | مُسْتَضْعَفٌ | opprimé, faible | adj | C1 | mustaḍʿaf | مُسْتَضْعَفُونَ | يَجِبُ أَنْ نَنْصُرَ الْمُسْتَضْعَفِينَ. | Nous devons soutenir les opprimés.
 ar:frequence:sayyasa | سَيَّسَ | politiser | v | C1 | sayyasa | يُسَيِّسُ · تَسْيِيسٌ | سَيَّسَ بَعْضُ النَّاسِ الْقَضِيَّةَ. | Certains ont politisé l'affaire.
 ar:frequence:fawj | فَوْجٌ | groupe, détachement ; régiment | n | C1 | fawj | أَفْوَاجٌ | جَاءَ فَوْجٌ مِنَ السُّيَّاحِ إِلَى الْمُتْحَفِ. | Un groupe de touristes est venu au musée.
-ar:societe:ad-daght-as-siyasi | الضَّغْطُ السِّيَاسِيُّ | lobbying, pression politique | n | C1 | aḍ-ḍaghṭ as-siyāsī | - | تُمَارِسُ الشَّرِكَاتُ الضَّغْطَ السِّيَاسِيَّ. | Les entreprises font du lobbying.
+ar:societe:ad-daght-as-siyasi | الضَّغْطُ السِّيَاسِيُّ | pression politique | n | C1 | aḍ-ḍaghṭ as-siyāsī | - | تُمَارِسُ الشَّرِكَاتُ الضَّغْطَ السِّيَاسِيَّ. | Les entreprises exercent une pression politique.
 ar:societe:munshaqq | مُنْشَقٌّ | dissident | n | C1 | munshaqq | مُنْشَقُّونَ | اِنْضَمَّ مُنْشَقٌّ إِلَى الْمُعَارَضَةِ. | Un dissident a rejoint l'opposition.
 ar:societe:tahaddur | تَحَضُّرٌ | urbanisation, vie citadine | n | C1 | taḥaḍḍur | - | يَزْدَادُ التَّحَضُّرُ فِي الدُّوَلِ النَّامِيَةِ. | L'urbanisation progresse dans les pays en développement.
 ar:societe:hamish | هَامِشٌ | marge, périphérie | n | C1 | hāmish | هَوَامِشُ | يَعِيشُ كَثِيرٌ مِنَ النَّاسِ عَلَى هَامِشِ الْمَدِينَةِ. | Beaucoup de gens vivent en marge de la ville.
@@ -498,8 +498,8 @@ ar:societe:bahth-wa-inqadh | بَحْثٌ وَإِنْقَاذٌ | recherche et 
 ar:societe:hasilat-al-qatla | حَصِيلَةُ الْقَتْلَى | bilan des morts | n | C1 | ḥaṣīlat al-qatlā | - | اِرْتَفَعَتْ حَصِيلَةُ الْقَتْلَى بَعْدَ الْفَيَضَانِ. | Le bilan des morts s'est alourdi après l'inondation.
 ar:societe:ghurfa-amina | غُرْفَةٌ آمِنَةٌ | pièce sécurisée, pièce refuge | n | C1 | ghurfa āmina | غُرَفٌ آمِنَةٌ | لَجَأَتِ الْأُسْرَةُ إِلَى غُرْفَةٍ آمِنَةٍ فِي الْبَيْتِ. | La famille s'est réfugiée dans une pièce sécurisée de la maison.
 ar:societe:amir-al-bahr | أَمِيرُ الْبَحْرِ | amiral | n | C1 | amīr al-baḥr | أُمَرَاءُ الْبَحْرِ | قَادَ أَمِيرُ الْبَحْرِ الْأُسْطُولَ إِلَى الْمَعْرَكَةِ. | L'amiral a conduit la flotte au combat.
-ar:societe:mushah | مُشَاةٌ | infanterie | n | C1 | mushāh | - | تَقَدَّمَتِ الْمُشَاةُ خَلْفَ الدَّبَّابَاتِ. | L'infanterie a avancé derrière les chars.
-ar:societe:liwa | لِوَاءٌ | brigade | n | C1 | liwāʾ | أَلْوِيَةٌ | قَادَ الْقَائِدُ لِوَاءً مِنَ الْجُنُودِ. | Le chef a commandé une brigade de soldats.
+ar:societe:mushah | مُشَاةٌ | infanterie ; piétons | n | C1 | mushāh | - | تَقَدَّمَتِ الْمُشَاةُ خَلْفَ الدَّبَّابَاتِ. | L'infanterie a avancé derrière les chars.
+ar:societe:liwa | لِوَاءٌ | brigade ; bannière, étendard | n | C1 | liwāʾ | أَلْوِيَةٌ | قَادَ الْقَائِدُ لِوَاءً مِنَ الْجُنُودِ. | Le chef a commandé une brigade de soldats.
 ar:societe:mushir | مُشِيرٌ | maréchal | n | C1 | mushīr | مُشِيرُونَ | حَضَرَ الْمُشِيرُ الِاحْتِفَالَ الْعَسْكَرِيَّ. | Le maréchal a assisté à la cérémonie militaire.
 ar:societe:katiba | كَتِيبَةٌ | bataillon | n | C1 | katība | كَتَائِبُ | دَخَلَتِ الْكَتِيبَةُ الْمَدِينَةَ فَجْرًا. | Le bataillon est entré dans la ville à l'aube.
 ar:societe:dinamit | دِينَامِيتٌ | dynamite | n | C1 | dīnāmīt | - | يَسْتَعْمِلُ الْعُمَّالُ الدِّينَامِيتَ فِي شَقِّ الصُّخُورِ. | Les ouvriers utilisent la dynamite pour fendre les rochers.
@@ -596,7 +596,7 @@ ar:societe:hashd | حَشْدٌ | foule compacte, attroupement | n | C2 | ḥash
 ar:societe:azlam | أَزْلَامٌ | sbires, hommes de main (pluriel ; à l'origine, flèches de divination) | n | C2 | azlām | - | جَمَعَ الظَّالِمُ أَزْلَامَهُ حَوْلَهُ. | Le tyran a rassemblé ses sbires autour de lui.
 ar:societe:tabi-dhalil | تَابِعٌ ذَلِيلٌ | laquais, valet servile | n | C2 | tābiʿ dhalīl | - | لَيْسَ الْمُوَظَّفُ تَابِعًا ذَلِيلًا لِأَحَدٍ. | L'employé n'est le laquais de personne.
 ar:societe:qabali | قَبَلِيٌّ | membre d'une tribu, tribal | n | C2 | qabalī | قَبَلِيُّونَ | الْقَبَلِيُّ يَفْخَرُ بِنَسَبِهِ. | Le membre de la tribu est fier de sa lignée.
-ar:societe:radd-fil-ghadib | رَدُّ فِعْلٍ غَاضِبٌ | réaction hostile, levée de boucliers | n | C2 | radd fiʿl ghāḍib | رُدُودُ فِعْلٍ غَاضِبَةٌ | أَثَارَ الْقَرَارُ رَدَّ فِعْلٍ غَاضِبًا فِي الشَّارِعِ. | La décision a provoqué une levée de boucliers dans la rue.
+ar:societe:radd-fil-ghadib | رَدُّ فِعْلٍ غَاضِبٌ | réaction de colère, réaction hostile | n | C2 | radd fiʿl ghāḍib | رُدُودُ فِعْلٍ غَاضِبَةٌ | أَثَارَ الْقَرَارُ رَدَّ فِعْلٍ غَاضِبًا فِي الشَّارِعِ. | La décision a provoqué une vive réaction de colère dans la rue.
 ar:societe:tandid | تَنْدِيدٌ | condamnation publique, dénonciation | n | C2 | tandīd | - | صَدَرَ تَنْدِيدٌ وَاسِعٌ بِالْهُجُومِ. | Une large condamnation de l'attaque s'est fait entendre.
 ar:societe:shuhra-sayyia | شُهْرَةٌ سَيِّئَةٌ | notoriété négative, mauvaise réputation | n | C2 | shuhra sayyiʾa | - | نَالَ الْمُجْرِمُ شُهْرَةً سَيِّئَةً فِي الْمَدِينَةِ. | Le criminel s'est fait une mauvaise réputation dans la ville.
 ar:societe:jahiziyya | جَاهِزِيَّةٌ | état de préparation | n | C2 | jāhiziyya | - | رَفَعَ الْجَيْشُ جَاهِزِيَّتَهُ لِلدِّفَاعِ. | L'armée a élevé son état de préparation pour la défense.
@@ -633,7 +633,7 @@ ar:societe:aqd-ijtimaiyy | عَقْدٌ اجْتِمَاعِيٌّ | contrat soc
 ar:societe:muhabat-al-aqarib | مُحَابَاةُ الْأَقَارِبِ | népotisme | n | C2 | muḥābāt al-aqārib | - | تُفْسِدُ مُحَابَاةُ الْأَقَارِبِ الْإِدَارَةَ. | Le népotisme corrompt l'administration.
 ar:societe:daira-intikhabiyya | دَائِرَةٌ انْتِخَابِيَّةٌ | circonscription | n | C2 | dāʾira intikhābiyya | دَوَائِرُ انْتِخَابِيَّةٌ | يُمَثِّلُ النَّائِبُ دَائِرَةً انْتِخَابِيَّةً فِي الْجَنُوبِ. | Le député représente une circonscription du sud.
 ar:societe:wasma | وَصْمَةٌ | stigmate, flétrissure, opprobre | n | C2 | waṣma | وَصَمَاتٌ | تُلَاحِقُ وَصْمَةُ الْعَارِ الْمُجْرِمَ بَعْدَ خُرُوجِهِ. | L'opprobre poursuit le criminel après sa sortie.
-ar:societe:tathir | تَطْهِيرٌ | purge, épuration | n | C2 | taṭhīr | - | أَمَرَ الْحَاكِمُ بِتَطْهِيرِ الْجَيْشِ مِنَ الْخَوَنَةِ. | Le dirigeant a ordonné la purge de l'armée des traîtres.
+ar:societe:tathir | تَطْهِيرٌ | purification, nettoyage ; purge, épuration | n | C2 | taṭhīr | - | أَمَرَ الْحَاكِمُ بِتَطْهِيرِ الْجَيْشِ مِنَ الْخَوَنَةِ. | Le dirigeant a ordonné la purge de l'armée des traîtres.
 ar:societe:libraliyya | لِيبْرَالِيَّةٌ | libéralisme | n | C2 | lībrāliyya | - | تَدْعُو اللِّيبْرَالِيَّةُ إِلَى حُرِّيَّةِ الْفَرْدِ. | Le libéralisme prône la liberté de l'individu.
 ar:societe:amana-amma | أَمَانَةٌ عَامَّةٌ | secrétariat | n | C2 | amāna ʿāmma | - | تُدِيرُ الْأَمَانَةُ الْعَامَّةُ شُؤُونَ الْمُنَظَّمَةِ. | Le secrétariat général gère les affaires de l'organisation.
 ar:societe:muhafaza-siyasiyya | مُحَافَظَةٌ سِيَاسِيَّةٌ | conservatisme | n | C2 | muḥāfaẓa siyāsiyya | - | يَدْعَمُ الْحِزْبُ الْمُحَافَظَةَ السِّيَاسِيَّةَ. | Le parti soutient le conservatisme politique.

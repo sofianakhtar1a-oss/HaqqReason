@@ -1,0 +1,7 @@
+# فَرَسٌ désigne d'abord le cheval (masculin ou féminin) ; jument n'est que le sens restreint
+ar:frequence:faras | fr | cheval, jument
+# سَطْحٌ veut d'abord dire surface (سَطْحُ الْمَاءِ) ; toit en est le sens dérivé
+ar:maison:sath | fr | surface ; toit, terrasse
+# غَاضِبٌ = en colère ; « hostile » et « levée de boucliers » ne rendent pas la colère
+ar:societe:radd-fil-ghadib | fr | réaction de colère, réaction hostile
+ar:societe:radd-fil-ghadib | exFr | La décision a provoqué une vive réaction de colère dans la rue.

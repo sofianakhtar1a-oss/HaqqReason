@@ -112,7 +112,7 @@ ar:frequence:sahir | سَاحِرٌ | sorcier, magicien | n | B2 | sāḥir | س
 ar:frequence:tayyar-pilote | طَيَّارٌ | pilote | n | B2 | ṭayyār | طَيَّارُونَ | يَقُودُ الطَّيَّارُ الطَّائِرَةَ فَوْقَ السَّحَابِ. | Le pilote conduit l'avion au-dessus des nuages.
 ar:frequence:muzari | مُزَارِعٌ | agriculteur, fermier | n | B2 | muzāriʿ | مُزَارِعُونَ | يَبِيعُ الْمُزَارِعُ الْخُضَارَ فِي السُّوقِ. | L'agriculteur vend les légumes au marché.
 ar:metiers:amil-siyana | عَامِلُ صِيَانَةٍ | homme à tout faire, agent d'entretien | n | B2 | ʿāmil ṣiyāna | - | اِسْتَدْعَيْنَا عَامِلَ صِيَانَةٍ لِإِصْلَاحِ الْبَابِ. | Nous avons appelé un agent d'entretien pour réparer la porte.
-ar:metiers:amin-as-sunduq | أَمِينُ الصُّنْدُوقِ | guichetier, caissier | n | B2 | amīn aṣ-ṣundūq | أُمَنَاءُ الصُّنْدُوقِ | سَلَّمْتُ النُّقُودَ إِلَى أَمِينِ الصُّنْدُوقِ. | J'ai remis l'argent au caissier.
+ar:metiers:amin-as-sunduq | أَمِينُ الصُّنْدُوقِ | trésorier, caissier | n | B2 | amīn aṣ-ṣundūq | أُمَنَاءُ الصُّنْدُوقِ | سَلَّمْتُ النُّقُودَ إِلَى أَمِينِ الصُّنْدُوقِ. | J'ai remis l'argent au caissier.
 ar:metiers:bai-mutajawwil | بَائِعٌ مُتَجَوِّلٌ | vendeur ambulant | n | B2 | bāʾiʿ mutajawwil | بَاعَةٌ مُتَجَوِّلُونَ | يَمُرُّ الْبَائِعُ الْمُتَجَوِّلُ بِحَيِّنَا كُلَّ صَبَاحٍ. | Le vendeur ambulant passe dans notre quartier chaque matin.
 ar:metiers:mudif | مُضِيفٌ | steward, hôte de l'air | n | B2 | muḍīf | مُضِيفُونَ | قَدَّمَ الْمُضِيفُ الْمَاءَ لِلرُّكَّابِ. | Le steward a servi de l'eau aux passagers.
 ar:metiers:wakil-sayyarat | وَكِيلُ سَيَّارَاتٍ | concessionnaire automobile | n | B2 | wakīl sayyārāt | وُكَلَاءُ سَيَّارَاتٍ | اِشْتَرَيْتُ سَيَّارَتِي مِنْ وَكِيلِ سَيَّارَاتٍ. | J'ai acheté ma voiture chez un concessionnaire.
@@ -191,7 +191,7 @@ ar:metiers:haris-hadiqa-al-hayawan | حَارِسُ حَدِيقَةِ الْح�
 ar:metiers:raiya | رَاعِيَةٌ | bergère | n | B2 | rāʿiya | رَاعِيَاتٌ | تَقُودُ الرَّاعِيَةُ الْغَنَمَ إِلَى الْمَرْعَى. | La bergère mène les moutons au pâturage.
 ar:metiers:sayyad-bi-s-sinnara | صَيَّادٌ بِالسِّنَّارَةِ | pêcheur à la ligne | n | B2 | ṣayyād bi-s-sinnāra | - | جَلَسَ صَيَّادٌ بِالسِّنَّارَةِ عِنْدَ النَّهْرِ. | Un pêcheur à la ligne s'est assis au bord de la rivière.
 ar:metiers:rais-tanfidhi | رَئِيسٌ تَنْفِيذِيٌّ | PDG, directeur général | n | B2 | raʾīs tanfīdhī | رُؤَسَاءُ تَنْفِيذِيُّونَ | أَعْلَنَ الرَّئِيسُ التَّنْفِيذِيُّ لِلشَّرِكَةِ عَنْ خُطَّةٍ جَدِيدَةٍ. | Le PDG de l'entreprise a annoncé un nouveau plan.
-ar:metiers:mutadawil-ashum | مُتَدَاوِلُ أَسْهُمٍ | trader, opérateur de marché | n | B2 | mutadāwil ashum | مُتَدَاوِلُو أَسْهُمٍ | يُتَابِعُ مُتَدَاوِلُ الْأَسْهُمِ الْأَسْعَارَ طَوَالَ الْيَوْمِ. | Le trader suit les cours toute la journée.
+ar:metiers:mutadawil-ashum | مُتَدَاوِلُ أَسْهُمٍ | trader, opérateur de marché | n | B2 | mutadāwil as-hum | مُتَدَاوِلُو أَسْهُمٍ | يُتَابِعُ مُتَدَاوِلُ الْأَسْهُمِ الْأَسْعَارَ طَوَالَ الْيَوْمِ. | Le trader suit les cours toute la journée.
 ar:metiers:mushrif-shababi | مُشْرِفٌ شَبَابِيٌّ | animateur jeunesse | n | B2 | mushrif shabābī | مُشْرِفُونَ شَبَابِيُّونَ | يُنَظِّمُ الْمُشْرِفُ الشَّبَابِيُّ أَنْشِطَةً لِلْمُرَاهِقِينَ. | L'animateur jeunesse organise des activités pour les adolescents.
 ar:metiers:muhandis-barmajiyyat | مُهَنْدِسُ بَرْمَجِيَّاتٍ | ingénieur logiciel | n | B2 | muhandis barmajiyyāt | - | يَعْمَلُ مُهَنْدِسُ الْبَرْمَجِيَّاتِ عَلَى تَطْبِيقٍ جَدِيدٍ. | L'ingénieur logiciel travaille sur une nouvelle application.
 ar:metiers:istishari | اِسْتِشَارِيٌّ | consultant, expert-conseil ; consultatif | n | B2 | istishārī | اِسْتِشَارِيُّونَ | طَلَبَتِ الشَّرِكَةُ رَأْيَ اسْتِشَارِيٍّ مَاهِرٍ. | L'entreprise a demandé l'avis d'un consultant compétent.
@@ -273,7 +273,7 @@ ar:metiers:mushrifa-at-tamrid | مُشْرِفَةُ التَّمْرِيضِ | 
 ar:metiers:amil-tajmi | عَامِلُ تَجْمِيعٍ | monteur, ajusteur | n | C1 | ʿāmil tajmīʿ | - | يَعْمَلُ عَامِلُ التَّجْمِيعِ فِي مَصْنَعِ السَّيَّارَاتِ. | Le monteur travaille dans l'usine d'automobiles.
 ar:metiers:munshi | مُنْشِئٌ | constructeur, bâtisseur | n | C1 | munshiʾ | مُنْشِئُونَ | أَشْرَفَ الْمُنْشِئُ عَلَى بِنَاءِ الْجِسْرِ. | Le constructeur a supervisé la construction du pont.
 ar:metiers:alim-lughawiyyat | عَالِمُ لُغَوِيَّاتٍ | linguiste | n | C1 | ʿālim lughawiyyāt | - | يَدْرُسُ عَالِمُ اللُّغَوِيَّاتِ تَطَوُّرَ اللُّغَاتِ. | Le linguiste étudie l'évolution des langues.
-ar:metiers:mulah-jawwi | مُلَاحٌ جَوِّيٌّ | navigateur aérien, navigant | n | C1 | mulāḥ jawwī | مُلَاحُونَ جَوِّيُّونَ | دَرَّبَ الْمُلَاحُ الْجَوِّيُّ الْمُتَدَرِّبِينَ عَلَى الطَّيَرَانِ. | Le navigateur aérien a formé les stagiaires au vol.
+ar:metiers:mulah-jawwi | مَلَّاحٌ جَوِّيٌّ | navigateur aérien, navigant | n | C1 | mallāḥ jawwī | مَلَّاحُونَ جَوِّيُّونَ | دَرَّبَ الْمَلَّاحُ الْجَوِّيُّ الْمُتَدَرِّبِينَ عَلَى الطَّيَرَانِ. | Le navigateur aérien a formé les stagiaires au vol.
 ar:frequence:minshar | مِنْشَارٌ | scie | n | C2 | minshār | مَنَاشِيرُ | يَقْطَعُ النَّجَّارُ الْخَشَبَ بِالْمِنْشَارِ. | Le menuisier coupe le bois avec la scie.
 ar:frequence:fas | فَأْسٌ | hache | n | C2 | faʾs | فُؤُوسٌ | يَشُقُّ الْحَطَّابُ الْجِذْعَ بِالْفَأْسِ. | Le bûcheron fend le tronc avec la hache.
 ar:metiers:mumaris | مُمَارِسٌ | praticien | n | C2 | mumāris | مُمَارِسُونَ | يَحْتَاجُ الْمَرِيضُ إِلَى مُمَارِسٍ ذِي خِبْرَةٍ. | Le malade a besoin d'un praticien expérimenté.

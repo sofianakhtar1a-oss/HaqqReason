@@ -1,0 +1,19 @@
+# لَا أَحَدَ يَدْرِي = « personne ne sait » ; « on ne sait jamais » se dirait autrement
+ar:expressions:la-ahad-yadri | fr | personne ne sait, qui sait
+ar:expressions:la-ahad-yadri | exFr | Personne ne sait ce que demain apportera.
+# أَتْلَفَ = détruire, ruiner (sens courant absent)
+ar:verbes-plus:atlafa | fr | détruire, endommager, détériorer
+# ازْدِرَاء = mépris, dédain ; « de façon cynique » est un faux sens
+ar:liaison:bi-zdira | fr | avec mépris, avec dédain
+# اِزْدِوَاجِيَّةٌ = dualité, double discours ; « duplicité » est un faux ami
+ar:caractere:izdiwajiyya | fr | dualité, double discours
+ar:caractere:izdiwajiyya | exFr | Les gens ont découvert le double discours de l'homme politique.
+# groupe nominal : nature n et non expr
+ar:maison:alat-hilaqa-kahrabaiyya | nature | n
+# nom (masdar) et non expression
+ar:environnement:ibyidad-ash-shiab-al-marjaniyya | nature | n
+ar:environnement:ithra-ghidhai | nature | n
+ar:environnement:ihtijaz-al-karbun | nature | n
+ar:environnement:izdihar-at-tahalib | nature | n
+ar:histoire:izdihar-wa-idmihlal | nature | n
+ar:nature:istislah-al-aradi | nature | n

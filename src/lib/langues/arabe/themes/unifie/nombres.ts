@@ -45,7 +45,7 @@ ar:nombres:kilu | كِيلُو | kilo | n | A1 | kīlū | - | اِشْتَرَي
 ar:nombres:qita | قِطْعَةٌ | morceau, pièce | n | A1 | qiṭʿa | قِطَعٌ | أَكَلَ الْوَلَدُ قِطْعَةً مِنَ الْخُبْزِ. | Le garçon a mangé un morceau de pain.
 ar:nombres:akthar-min | أَكْثَرُ مِنْ | plus de, plus que | expr | A1 | akthar min | - | فِي الْمَدْرَسَةِ أَكْثَرُ مِنْ مِائَةِ طَالِبٍ. | Il y a plus de cent élèves dans l'école.
 ar:nombres:aqall-min | أَقَلُّ مِنْ | moins de, moins que | expr | A1 | aqall min | - | فِي الْفَصْلِ أَقَلُّ مِنْ عِشْرِينَ طَالِبًا. | Il y a moins de vingt élèves dans la classe.
-ar:nombres:jamaa | جَمَعَ | additionner, rassembler | v | A2 | jamaʿa | يَجْمَعُ · جَمْعٌ | جَمَعَ الْوَلَدُ الْعَدَدَيْنِ. | Le garçon a additionné les deux nombres.
+ar:nombres:jamaa | جَمَعَ | rassembler, réunir ; additionner | v | A2 | jamaʿa | يَجْمَعُ · جَمْعٌ | جَمَعَ الْوَلَدُ الْعَدَدَيْنِ. | Le garçon a additionné les deux nombres.
 ar:nombres:milyun | مِلْيُونٌ | million | n | A2 | milyūn | مَلَايِينُ | يَسْكُنُ فِي الْمَدِينَةِ مِلْيُونُ شَخْصٍ. | Un million de personnes vivent dans la ville.
 ar:nombres:akhir | أَخِيرٌ | dernier | adj | A2 | akhīr | أَخِيرَةٌ · أَخِيرُونَ | هٰذَا هُوَ الدَّرْسُ الْأَخِيرُ. | C'est la dernière leçon.
 ar:frequence:masafa | مَسَافَةٌ | distance | n | A2 | masāfa | مَسَافَاتٌ | الْمَسَافَةُ بَيْنَ الْمَدِينَتَيْنِ طَوِيلَةٌ. | La distance entre les deux villes est longue.
@@ -133,9 +133,9 @@ ar:nombres:mitriyy | مِتْرِيٌّ | métrique | adj | B2 | mitrī | مِت
 ar:nombres:sumk | سُمْكٌ | épaisseur | n | B2 | sumk | - | سُمْكُ الْجِدَارِ نِصْفُ مِتْرٍ. | L'épaisseur du mur est d'un demi-mètre.
 ar:nombres:add-tanazuliyy | عَدٌّ تَنَازُلِيٌّ | compte à rebours | n | B2 | ʿadd tanāzulī | - | بَدَأَ الْعَدُّ التَّنَازُلِيُّ لِإِطْلَاقِ الصَّارُوخِ. | Le compte à rebours pour le lancement de la fusée a commencé.
 ar:nombres:darb | ضَرْبٌ | multiplication | n | B2 | ḍarb | - | تَعَلَّمَ التَّلَامِيذُ جَدْوَلَ الضَّرْبِ. | Les élèves ont appris la table de multiplication.
-ar:nombres:tirilyun | تِرِلْيُونٌ | mille milliards (billion anglais) | n | B2 | tirilyūn | تِرِلْيُونَاتٌ | يَبْلُغُ الدَّيْنُ تِرِلْيُونَ دُولَارٍ. | La dette atteint mille milliards de dollars.
+ar:nombres:tirilyun | تِرِلْيُونٌ | mille milliards (un billion en français) | n | B2 | tirilyūn | تِرِلْيُونَاتٌ | يَبْلُغُ الدَّيْنُ تِرِلْيُونَ دُولَارٍ. | La dette atteint mille milliards de dollars.
 ar:nombres:faqada-al-add | فَقَدَ الْعَدَّ | perdre le compte | expr | B2 | faqada al-ʿadd | - | فَقَدْتُ الْعَدَّ مِنْ كَثْرَةِ الْأَرْقَامِ. | J'ai perdu le compte à cause du nombre de chiffres.
-ar:nombres:qutr | قُطْرٌ | diamètre | n | C1 | quṭr | أَقْطَارٌ | قُطْرُ الدَّائِرَةِ عَشَرَةُ سَنْتِيمِتْرَاتٍ. | Le diamètre du cercle est de dix centimètres.
+ar:nombres:qutr | قُطْرٌ | diamètre ; pays, contrée (monde arabe) | n | C1 | quṭr | أَقْطَارٌ | قُطْرُ الدَّائِرَةِ عَشَرَةُ سَنْتِيمِتْرَاتٍ. | Le diamètre du cercle est de dix centimètres.
 ar:nombres:taqrib | تَقْرِيبٌ | approximation | n | C2 | taqrīb | تَقْرِيبَاتٌ | اِكْتَفَى الْعَالِمُ بِتَقْرِيبٍ لِلنَّتِيجَةِ. | Le savant s'est contenté d'une approximation du résultat.
 ar:nombres:muhit-ad-daira | مُحِيطُ الدَّائِرَةِ | circonférence | n | C2 | muḥīṭ ad-dāʾira | - | مُحِيطُ الدَّائِرَةِ أَطْوَلُ مِنْ قُطْرِهَا. | La circonférence du cercle est plus longue que son diamètre.
 ar:nombres:mudd | مُدٌّ | mudd (ancienne mesure de capacité, environ trois quarts de litre) | n | C2 | mudd | أَمْدَادٌ | كَالَ الْبَائِعُ مُدًّا مِنَ الْقَمْحِ. | Le vendeur a mesuré un mudd de blé.

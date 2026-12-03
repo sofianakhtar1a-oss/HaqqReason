@@ -24,8 +24,12 @@ l'arabe et que l'arabe traduit bien le français ; corriger chaque erreur. Pour 
   لْتَـ prend sa kasra (اِلْتَفَتَ). La voix enchaîne le tanwīn sur l'alif de liaison (« ṭabaqatuni
   jtimāʿiyya ») et dit « i » devant اسْمٌ, ابْنٌ, امْرَأَةٌ, اثْنَانِ. Mots d'emprunt avec hamza : إِسْتِرَاتِيجِيّ,
   إِسْكُتْلَنْدِيّ, إِسْتُودْيُو (lot `31.txt`).
-- [ ] Seconde lecture du sens, par la traduction inverse (10) : pour chaque fiche, le mot qu'on attendrait
-  à partir du français seul, et le sens qu'on attendrait à partir de l'arabe seul ; chaque écart revu.
+- [x] Seconde lecture du sens, par la traduction inverse (10) : pour chaque fiche, le mot qu'on attendrait
+  à partir du français seul, et le sens qu'on attendrait à partir de l'arabe seul ; les fiches triées par
+  squelette arabe, pour que chaque sens aille avec sa vocalisation (عَرَضٌ symptôme / عَرْضٌ offre). Lots
+  `40.txt` à `54.txt` (89 corrections), puis `55.txt` : les doutes des relecteurs tranchés (50 corrections,
+  dont la translittération qui sépare d'un trait un hāʾ après s, k, t, d : tas-hīl, nak-ha, comme le fait
+  désormais `translitMot`).
 - [x] Les autres mots du module (5) : alphabet, lecture, jeux, conjugueur, prononcer, et les 2 842 mots
   des racines de « Comprendre ».
 - [ ] Vérifications et mise en ligne (10).
@@ -41,3 +45,7 @@ l'arabe et que l'arabe traduit bien le français ; corriger chaque erreur. Pour 
 - 4 déc. 00 h 25 — Seconde vérification des harakat : l'alif de liaison écrit comme il se dit dans
   414 fiches, 9 histoires, 5 textes de « Comprendre » et 25 exemples de grammaire ; la voix enchaîne le
   tanwīn ; mots d'emprunt avec hamza. Plan repondéré (une seconde lecture du sens ajoutée) : 80 %.
+- 4 déc. 00 h 45 — Seconde lecture du sens par la traduction inverse (15 relecteurs, 17 107 fiches) :
+  89 corrections, presque toutes des sens courants qui manquaient ou des natures ; quelques mots arabes
+  faux (مَلَّاحٌ جَوِّيٌّ, خِيَارٌ, حَلْقَةٌ, طَاقِمٌ). Doutes tranchés (lot 55) ; شَهِيدٌ « témoin ; martyr » dans
+  les racines. 90 %.

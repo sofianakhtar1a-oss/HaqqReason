@@ -224,7 +224,7 @@ ar:frequence:hazil | هَزِيلٌ | maigre, chétif | adj | C1 | hazīl | هَ
 ar:frequence:juththa | جُثَّةٌ | cadavre | n | C1 | juththa | جُثَثٌ | عَثَرَتِ الشُّرْطَةُ عَلَى جُثَّةٍ قُرْبَ النَّهْرِ. | La police a trouvé un cadavre près de la rivière.
 ar:frequence:hidn | حِضْنٌ | giron, étreinte | n | C1 | ḥiḍn | أَحْضَانٌ | نَامَ الطِّفْلُ فِي حِضْنِ أُمِّهِ. | L'enfant s'est endormi dans les bras de sa mère.
 ar:corps:bashara | بَشَرَةٌ | peau, teint | n | C1 | bashara | بَشَرَاتٌ | تَحْمِي الْكَرِيمَاتُ الْبَشَرَةَ مِنَ الشَّمْسِ. | Les crèmes protègent la peau du soleil.
-ar:corps:watar | وَتَرٌ | tendon | n | C1 | watar | أَوْتَارٌ | اِلْتَهَبَ وَتَرُ الْعَدَّاءِ بَعْدَ السِّبَاقِ. | Le tendon du coureur s'est enflammé après la course.
+ar:corps:watar | وَتَرٌ | tendon ; corde | n | C1 | watar | أَوْتَارٌ | اِلْتَهَبَ وَتَرُ الْعَدَّاءِ بَعْدَ السِّبَاقِ. | Le tendon du coureur s'est enflammé après la course.
 ar:corps:burum-dhawqiyy | بُرْعُمٌ ذَوْقِيٌّ | papille gustative | n | C1 | burʿum dhawqī | بَرَاعِمُ ذَوْقِيَّةٌ | عَلَى اللِّسَانِ بَرَاعِمُ ذَوْقِيَّةٌ كَثِيرَةٌ. | Il y a beaucoup de papilles gustatives sur la langue.
 ar:corps:shahma-al-udhun | شَحْمَةُ الْأُذُنِ | lobe de l'oreille | n | C1 | shaḥma al-udhun | - | عَلَّقَتِ الْبِنْتُ قُرْطًا فِي شَحْمَةِ أُذُنِهَا. | La fille a accroché une boucle d'oreille à son lobe.
 ar:corps:akhmas-al-qadam | أَخْمَصُ الْقَدَمِ | plante du pied | n | C1 | akhmaṣ al-qadam | أَخَامِصُ الْقَدَمِ | جُرِحَ أَخْمَصُ قَدَمِي بِقِطْعَةِ زُجَاجٍ. | La plante de mon pied a été coupée par un morceau de verre.
@@ -263,7 +263,7 @@ ar:corps:muktaniz | مُكْتَنِزٌ | trapu, râblé ; potelé | adj | C1 |
 ar:corps:qarniyya | قَرْنِيَّةٌ | cornée | n | C1 | qarniyya | قَرْنِيَّاتٌ | أُجْرِيَتْ لَهُ عَمَلِيَّةُ زَرْعِ قَرْنِيَّةٍ. | On lui a fait une greffe de cornée.
 ar:corps:hijab-hajiz | حِجَابٌ حَاجِزٌ | diaphragme | n | C1 | ḥijāb ḥājiz | - | يُسَاعِدُ الْحِجَابُ الْحَاجِزُ عَلَى التَّنَفُّسِ. | Le diaphragme aide à respirer.
 ar:corps:ghudda-daraqiyya | غُدَّةٌ دَرَقِيَّةٌ | thyroïde | n | C1 | ghudda daraqiyya | غُدَدٌ دَرَقِيَّةٌ | تُنَظِّمُ الْغُدَّةُ الدَّرَقِيَّةُ نَشَاطَ الْجِسْمِ. | La thyroïde régule l'activité du corps.
-ar:corps:marara | مَرَارَةٌ | vésicule biliaire | n | C1 | marāra | مَرَارَاتٌ | أُجْرِيَتْ لَهُ عَمَلِيَّةٌ لِاسْتِئْصَالِ الْمَرَارَةِ. | On l'a opéré pour retirer la vésicule biliaire.
+ar:corps:marara | مَرَارَةٌ | vésicule biliaire ; amertume | n | C1 | marāra | مَرَارَاتٌ | أُجْرِيَتْ لَهُ عَمَلِيَّةٌ لِاسْتِئْصَالِ الْمَرَارَةِ. | On l'a opéré pour retirer la vésicule biliaire.
 ar:corps:azm-al-qass | عَظْمُ الْقَصِّ | sternum | n | C1 | ʿaẓm al-qaṣṣ | - | يَحْمِي عَظْمُ الْقَصِّ الْقَلْبَ وَالرِّئَتَيْنِ. | Le sternum protège le cœur et les poumons.
 ar:corps:watar-urqubi | وَتَرٌ عُرْقُوبِيٌّ | tendon d'Achille | n | C1 | watar ʿurqūbī | أَوْتَارٌ عُرْقُوبِيَّةٌ | اِلْتَهَبَ الْوَتَرُ الْعُرْقُوبِيُّ عِنْدَ الْعَدَّاءِ. | Le tendon d'Achille du coureur s'est enflammé.
 ar:corps:dirs | ضِرْسٌ | molaire | n | C1 | ḍirs | أَضْرَاسٌ | أَشْعُرُ بِأَلَمٍ فِي ضِرْسِي. | J'ai mal à une molaire.

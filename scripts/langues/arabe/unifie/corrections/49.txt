@@ -1,0 +1,4 @@
+# عَرَضٌ (vocalisé ainsi) ne veut pas dire « offre » (c'est عَرْضٌ) : symptôme, accident, bien matériel éphémère
+ar:frequence:arad | fr | symptôme ; accident (philosophie) ; bien matériel éphémère
+# le sens courant de غَارٌ est « grotte » ; le laurier vient ensuite
+ar:nature:ghar | fr | grotte ; laurier

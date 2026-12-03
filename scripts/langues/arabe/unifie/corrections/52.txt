@@ -1,0 +1,13 @@
+# مُدَّةُ الصَّلَاحِيَّةِ est la durée de validité (de péremption), pas la conservation
+ar:achats:muddat-as-salahiyya | fr | durée de validité
+ar:achats:muddat-as-salahiyya | exFr | La durée de validité est d'un an.
+# لَمْسَةٌ est d'abord la touche (de toucher) ; « nuance » est un autre mot
+ar:couleurs:lamsa | fr | touche, pointe
+# مُشَاةٌ (pluriel de مَاشٍ) désigne d'abord les piétons, aussi l'infanterie
+ar:societe:mushah | fr | infanterie ; piétons
+# مَفْعُولٌ : sens courant « effet » absent ; « objet » seul est ambigu
+ar:frequence:maful | fr | complément (grammaire) ; effet
+# مَفْهُومٌ est aussi le concept, sens très courant
+ar:frequence:mafhum | fr | compréhensible ; concept
+# مَرَارَةٌ est d'abord l'amertume, aussi la vésicule biliaire
+ar:corps:marara | fr | vésicule biliaire ; amertume

@@ -1,0 +1,75 @@
+# Décisions sur les fiches que les relecteurs ont laissées en doute, et dernières harmonisations.
+# جَوَازٌ seul se dit couramment du passeport (جَوَازِي, مَكْتَبُ الْجَوَازَاتِ) ; on garde ce sens en tête et l'exemple.
+ar:frequence:jawaz | fr | passeport ; autorisation, laissez-passer ; licéité
+# مُدَّةُ الصَّلَاحِيَّةِ : validité d'un document ou conservation d'un produit.
+ar:achats:muddat-as-salahiyya | fr | durée de validité, durée de conservation
+# Adverbes en tanwīn « an » : la translittération le garde, comme ghadan, dāʾiman.
+ar:frequence:masa | api | masāʾan
+ar:frequence:yawmiyy-quotidiennement | api | yawmiyyan
+ar:frequence:sanawiyy | api | sanawiyyan
+ar:frequence:shahriyy | api | shahriyyan
+# مُكْتَظٌّ : bondé.
+ar:voyage:muktazz-bi-as-suyyah | fr | bondé de touristes, envahi par les touristes
+# نَتَجَ عَنْ : résulter, découler (« naître » n'en est pas un sens).
+ar:frequence:nataja | fr | résulter, découler
+# كَلَّفَ : coûter, et charger quelqu'un d'une tâche.
+ar:achats:kallafa | fr | coûter ; charger (quelqu'un d'une tâche)
+# أَهْبَطَ : d'abord faire descendre.
+ar:sport:ahbata | fr | faire descendre ; reléguer (dans une division inférieure)
+# تَدْلِيلٌ : aussi l'argumentation (دَلَّلَ عَلَى).
+ar:famille:tadlil | fr | fait de dorloter, de gâter (un enfant) ; argumentation
+# اِحْتَسَبَ : aussi compter, accorder (un but, une faute).
+ar:frequence:ihtasaba | fr | escompter la récompense de Dieu (pour une épreuve) ; compter, accorder (un but, une faute)
+# أَجَلْ : particule d'assentiment, comme l'adverbe « oui ».
+ar:frequence:ajal | nature | adv
+# وُقُوفٌ : d'abord l'arrêt, la station debout.
+ar:ville:wuquf | fr | stationnement ; arrêt, station debout
+# قَصُّ الشَّعْرِ est un nom : la coupe de cheveux.
+ar:maison:qass-ash-shar | fr | coupe de cheveux, fait de se faire couper les cheveux
+ar:maison:qass-ash-shar | nature | n
+# أَمِينُ الصُّنْدُوقِ : le trésorier, le caissier (pas le guichetier).
+ar:metiers:amin-as-sunduq | fr | trésorier, caissier
+# مُسْتَهْجَنٌ : choquant, réprouvé.
+ar:adjectifs:mustahjan | fr | choquant, réprouvé, inconvenant
+# قَابِلٌ لِلتَّحْدِيدِ : qu'on peut déterminer.
+ar:adjectifs:qabil-lit-tahdid | fr | déterminable, identifiable
+# تَعَالٍ : aussi l'arrogance, la hauteur.
+ar:pensee:taali | fr | transcendance ; arrogance, hauteur
+# جَدَلِيٌّ : aussi dialectique, controversé (مَسْأَلَةٌ جَدَلِيَّةٌ).
+ar:caractere:jadali | fr | ergoteur, qui aime discuter ; dialectique, controversé
+# جَزَعٌ : l'angoisse de celui qui perd patience devant l'épreuve (le contraire du صَبْرٌ).
+ar:emotions:jaza | fr | angoisse, désarroi (manque de patience devant l'épreuve)
+ar:emotions:jaza | exFr | L'angoisse a gagné le village après l'inondation.
+# جَزَاءٌ : la rétribution, récompense ou sanction.
+ar:frequence:jaza | fr | rétribution (récompense ou sanction)
+# اِعْتِقَالٌ تَعَسُّفِيٌّ : le terme juridique est « arbitraire ».
+ar:droit:itiqal-taassufi | fr | arrestation arbitraire, abusive
+ar:droit:itiqal-taassufi | exFr | L'organisation a condamné l'arrestation arbitraire.
+# نِصْفُ نَاضِجٍ : d'abord « à moitié cuit ».
+ar:manger-boire:nisf-nadij | fr | à moitié cuit, saignant
+# فَوْقَ est suivi du génitif, comme فَوْقَ بَنَفْسَجِيٍّ.
+ar:sciences:fawq-sawtiyy | ar | فَوْقَ صَوْتِيٍّ
+ar:sciences:fawq-sawtiyy | formes | فَوْقَ صَوْتِيَّةٍ
+ar:sciences:fawq-sawtiyy | fr | ultrasonique, ultrasonore
+# حِذَاءُ تَزَلُّجٍ seul ne distingue pas les patins des chaussures de ski (l'autre fiche) : on écrit le mot entier.
+ar:sport:hidha-tazalluj | ar | حِذَاءُ تَزَلُّجٍ عَلَى الْجَلِيدِ
+ar:sport:hidha-tazalluj | api | ḥidhāʾ tazalluj ʿalā al-jalīd
+ar:sport:hidha-tazalluj | formes | أَحْذِيَةُ تَزَلُّجٍ عَلَى الْجَلِيدِ
+# Translittération : un hāʾ après un s, k, t ou d sans voyelle se sépare d'un trait, sinon on lirait ش, خ, ث ou ذ (comme is-hāl).
+ar:animaux:hudhud | api | hud-hud
+ar:frequence:mudhish | api | mud-hish
+ar:frequence:adhasha | api | ad-hasha
+ar:emotions:khanaqathu-al-abra | api | khanaqat-hu al-ʿabra
+ar:expressions:al-qawl-ashal-mina-l-fil | api | al-qawl as-hal mina l-fiʿl
+ar:expressions:ashal-min-shurb-al-ma | api | as-hal min shurb al-māʾ
+ar:liaison:bi-ishab | api | bi-is-hāb
+ar:liaison:bi-shakl-mudhish | api | bi-shakl mud-hish
+ar:maison:radha | api | rad-ha
+ar:manger-boire:nakha | api | nak-ha
+ar:manger-boire:ghani-bi-n-nakha | api | ghanī bi-n-nak-ha
+ar:metiers:mutadawil-ashum | api | mutadāwil as-hum
+ar:frequence:tashil | api | tas-hīl
+ar:frequence:ashama | api | as-hama
+ar:verbes-plus:ashaba-fi | api | as-haba fī
+ar:voyage:fatathu-al-hafila | api | fātat-hu al-ḥāfila
+ar:voyage:radhat-al-funduq | api | rad-hat al-funduq

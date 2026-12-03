@@ -120,7 +120,7 @@ ar:voyage:daraja-siyahiyya | دَرَجَةٌ سِيَاحِيَّةٌ | classe 
 ar:voyage:rihla-yawm-wahid | رِحْلَةُ يَوْمٍ وَاحِدٍ | sortie à la journée | n | A2 | riḥla yawm wāḥid | - | قَضَيْنَا رِحْلَةَ يَوْمٍ وَاحِدٍ عَلَى الشَّاطِئِ. | Nous avons passé une sortie d'une journée à la plage.
 ar:voyage:kharaja-fi-jawla-bis-sayyara | خَرَجَ فِي جَوْلَةٍ بِالسَّيَّارَةِ | faire un tour en voiture | expr | A2 | kharaja fī jawla bis-sayyāra | - | خَرَجْنَا فِي جَوْلَةٍ بِالسَّيَّارَةِ بَعْدَ الْعَصْرِ. | Nous avons fait un tour en voiture en fin d'après-midi.
 ar:voyage:dhahaba-ila-al-amal-bi-as-sayyara | ذَهَبَ إِلَى الْعَمَلِ بِالسَّيَّارَةِ | aller au travail en voiture | expr | A2 | dhahaba ilā al-ʿamal bi-as-sayyāra | - | يَذْهَبُ عَمِّي إِلَى الْعَمَلِ بِالسَّيَّارَةِ. | Mon oncle va au travail en voiture.
-ar:voyage:fatathu-al-hafila | فَاتَتْهُ الْحَافِلَةُ | rater le bus | expr | A2 | fātathu al-ḥāfila | - | فَاتَتْهُ الْحَافِلَةُ لِأَنَّهُ تَأَخَّرَ. | Il a raté le bus parce qu'il était en retard.
+ar:voyage:fatathu-al-hafila | فَاتَتْهُ الْحَافِلَةُ | rater le bus | expr | A2 | fātat-hu al-ḥāfila | - | فَاتَتْهُ الْحَافِلَةُ لِأَنَّهُ تَأَخَّرَ. | Il a raté le bus parce qu'il était en retard.
 ar:voyage:shati-al-bahr | شَاطِئُ الْبَحْرِ | bord de mer, plage | n | A2 | shāṭiʾ al-baḥr | - | نَتَمَشَّى عَلَى شَاطِئِ الْبَحْرِ فِي الْمَسَاءِ. | Nous nous promenons au bord de la mer le soir.
 ar:voyage:itlala-ala-al-bahr | إِطْلَالَةٌ عَلَى الْبَحْرِ | vue sur la mer | n | A2 | iṭlāla ʿalā al-baḥr | - | لِغُرْفَتِنَا إِطْلَالَةٌ عَلَى الْبَحْرِ. | Notre chambre a vue sur la mer.
 ar:voyage:muntaja-at-tazalluj | مُنْتَجَعُ التَّزَلُّجِ | station de ski | n | A2 | muntajaʿ at-tazalluj | - | قَضَيْنَا الْعُطْلَةَ فِي مُنْتَجَعِ التَّزَلُّجِ. | Nous avons passé les vacances dans une station de ski.
@@ -132,7 +132,7 @@ ar:voyage:asa-as-silfi | عَصَا السِّيلْفِي | perche à selfie | 
 ar:voyage:nadin-siyahiyy | نَادٍ سِيَاحِيٌّ | club de vacances | n | A2 | nādin siyāḥī | - | أَقَمْنَا فِي نَادٍ سِيَاحِيٍّ عَلَى الشَّاطِئِ. | Nous avons séjourné dans un club de vacances sur la plage.
 ar:voyage:thallajat-al-ghurfa | ثَلَّاجَةُ الْغُرْفَةِ | minibar, petit réfrigérateur de chambre | n | A2 | thallājat al-ghurfa | - | وَجَدْنَا عَصِيرًا فِي ثَلَّاجَةِ الْغُرْفَةِ. | Nous avons trouvé du jus dans le minibar de la chambre.
 ar:voyage:yurja-adam-al-izaj | يُرْجَى عَدَمُ الْإِزْعَاجِ | ne pas déranger | expr | A2 | yurjā ʿadam al-izʿāj | - | يَقُولُ الْإِعْلَانُ عَلَى الْبَابِ: يُرْجَى عَدَمُ الْإِزْعَاجِ. | L'écriteau sur la porte dit : ne pas déranger.
-ar:voyage:radhat-al-funduq | رَدْهَةُ الْفُنْدُقِ | hall d'hôtel | n | A2 | radhat al-funduq | - | اِنْتَظَرْنَا فِي رَدْهَةِ الْفُنْدُقِ. | Nous avons attendu dans le hall de l'hôtel.
+ar:voyage:radhat-al-funduq | رَدْهَةُ الْفُنْدُقِ | hall d'hôtel | n | A2 | rad-hat al-funduq | - | اِنْتَظَرْنَا فِي رَدْهَةِ الْفُنْدُقِ. | Nous avons attendu dans le hall de l'hôtel.
 ar:voyage:mawid-ikhla-al-ghurfa | مَوْعِدُ إِخْلَاءِ الْغُرْفَةِ | heure de libération de la chambre | n | A2 | mawʿid ikhlāʾ al-ghurfa | - | مَوْعِدُ إِخْلَاءِ الْغُرْفَةِ هُوَ الظُّهْرُ. | L'heure de libération de la chambre est midi.
 ar:voyage:nuzul-rifiyy | نُزُلٌ رِيفِيٌّ | gîte, auberge rurale | n | A2 | nuzul rīfī | - | قَضَيْنَا عُطْلَتَنَا فِي نُزُلٍ رِيفِيٍّ هَادِئٍ. | Nous avons passé nos vacances dans un gîte rural tranquille.
 ar:voyage:hazama-haqaibah | حَزَمَ حَقَائِبَهُ | faire ses bagages | expr | A2 | ḥazama ḥaqāʾibah | - | حَزَمَ الْمُسَافِرُ حَقَائِبَهُ لَيْلًا. | Le voyageur a fait ses bagages pendant la nuit.
@@ -159,7 +159,7 @@ ar:frequence:tara | طَارَ | voler | v | B1 | ṭāra | يَطِيرُ · ط
 ar:voyage:rahhaba | رَحَّبَ | accueillir, souhaiter la bienvenue | v | B1 | raḥḥaba | يُرَحِّبُ · تَرْحِيبٌ | رَحَّبَ صَاحِبُ الْفُنْدُقِ بِنَا. | Le propriétaire de l'hôtel nous a accueillis.
 ar:frequence:hajara | هَاجَرَ | émigrer ; immigrer | v | B1 | hājara | يُهَاجِرُ · هِجْرَةٌ | هَاجَرَ الْمُسْلِمُونَ الْأَوَائِلُ إِلَى الْمَدِينَةِ. | Les premiers musulmans ont émigré à Médine.
 ar:voyage:istaraha | اِسْتَرَاحَ | se reposer ; faire une pause | v | B1 | istarāḥa | يَسْتَرِيحُ · اِسْتِرَاحَةٌ | اِسْتَرَحْنَا فِي الْفُنْدُقِ سَاعَةً. | Nous nous sommes reposés une heure à l'hôtel.
-ar:frequence:jawaz | جَوَازٌ | passeport, autorisation | n | B1 | jawāz | جَوَازَاتٌ | جَدَّدْتُ جَوَازَ سَفَرِي. | J'ai renouvelé mon passeport.
+ar:frequence:jawaz | جَوَازٌ | passeport ; autorisation, laissez-passer ; licéité | n | B1 | jawāz | جَوَازَاتٌ | جَدَّدْتُ جَوَازَ سَفَرِي. | J'ai renouvelé mon passeport.
 ar:voyage:saih | سَائِحٌ | touriste | n | B1 | sāʾiḥ | سُيَّاحٌ | يَزُورُ السُّيَّاحُ الْمَدِينَةَ الْقَدِيمَةَ. | Les touristes visitent la vieille ville.
 ar:voyage:habata | هَبَطَ | atterrir, descendre | v | B1 | habaṭa | يَهْبِطُ · هُبُوطٌ | هَبَطَتِ الطَّائِرَةُ فِي الْمَطَارِ. | L'avion a atterri à l'aéroport.
 ar:voyage:mutib | مُتْعِبٌ | fatigant | adj | B1 | mutʿib | مُتْعِبَةٌ · مُتْعِبُونَ | كَانَتِ الرِّحْلَةُ مُتْعِبَةً. | Le voyage était fatigant.
@@ -401,7 +401,7 @@ ar:voyage:miftah-an-bud | مِفْتَاحٌ عَنْ بُعْدٍ | clé à dis
 ar:voyage:hajiz-waq | حَاجِزٌ وَاقٍ | glissière de sécurité | n | B2 | ḥājiz wāq | - | رَكَّبُوا حَاجِزًا وَاقِيًا عَلَى جَانِبِ الطَّرِيقِ. | Ils ont installé une glissière de sécurité au bord de la route.
 ar:voyage:kamira-as-sayyara | كَامِيرَا السَّيَّارَةِ | caméra embarquée | n | B2 | kāmīrā as-sayyāra | - | سَجَّلَتْ كَامِيرَا السَّيَّارَةِ الْحَادِثَ. | La caméra embarquée a enregistré l'accident.
 ar:voyage:dhira-al-mikbah | ذِرَاعُ الْمِكْبَحِ | levier de frein | n | B2 | dhirāʿ al-mikbaḥ | - | شَدَدْتُ ذِرَاعَ الْمِكْبَحِ بِقُوَّةٍ. | J'ai tiré fort sur le levier de frein.
-ar:voyage:shahm | شَحْمٌ | graisse (mécanique), suif | n | B2 | shaḥm | شُحُومٌ | مَسَحَ الْمَيْكَانِيكِيُّ الشَّحْمَ عَنْ يَدَيْهِ. | Le mécanicien s'est essuyé les mains de la graisse.
+ar:voyage:shahm | شَحْمٌ | graisse, suif ; graisse (mécanique) | n | B2 | shaḥm | شُحُومٌ | مَسَحَ الْمَيْكَانِيكِيُّ الشَّحْمَ عَنْ يَدَيْهِ. | Le mécanicien s'est essuyé les mains de la graisse.
 ar:voyage:iltifaf | اِلْتِفَافٌ | détour, contournement | n | B2 | iltifāf | اِلْتِفَافَاتٌ | قُمْنَا بِالْتِفَافٍ طَوِيلٍ حَوْلَ الْجَبَلِ. | Nous avons fait un long détour autour de la montagne.
 ar:voyage:badlat-ghaws | بَدْلَةُ غَوْصٍ | combinaison de plongée | n | B2 | badlat ghawṣ | بَدْلَاتُ غَوْصٍ | لَبِسَ الْغَوَّاصُ بَدْلَةَ الْغَوْصِ قَبْلَ النُّزُولِ. | Le plongeur a mis sa combinaison de plongée avant de descendre.
 ar:voyage:yakht | يَخْتٌ | yacht | n | B2 | yakht | يُخُوتٌ | يَمْلِكُ الرَّجُلُ الثَّرِيُّ يَخْتًا فَاخِرًا. | L'homme riche possède un yacht luxueux.
@@ -443,7 +443,7 @@ ar:voyage:wazn-masmuh-bih | وَزْنٌ مَسْمُوحٌ بِهِ | franchise
 ar:voyage:taqim-at-taira | طَاقِمُ الطَّائِرَةِ | personnel de bord | n | B2 | ṭāqim aṭ-ṭāʾira | - | رَحَّبَ طَاقِمُ الطَّائِرَةِ بِالرُّكَّابِ. | Le personnel de bord a accueilli les passagers.
 ar:voyage:bi-hammam-khass | بِحَمَّامٍ خَاصٍّ | avec salle de bains privée | expr | B2 | bi ḥammām khāṣṣ | - | حَجَزْنَا غُرْفَةً بِحَمَّامٍ خَاصٍّ. | Nous avons réservé une chambre avec salle de bains privée.
 ar:voyage:mawsim-adh-dhurwa | مَوْسِمُ الذُّرْوَةِ | haute saison | n | B2 | mawsim adh-dhurwa | - | تَزْدَحِمُ الْفَنَادِقُ فِي مَوْسِمِ الذُّرْوَةِ. | Les hôtels sont bondés en haute saison.
-ar:voyage:muktazz-bi-as-suyyah | مُكْتَظٌّ بِالسُّيَّاحِ | trop touristique, envahi de touristes | adj | B2 | muktaẓẓ bi as-suyyāḥ | - | الشَّاطِئُ مُكْتَظٌّ بِالسُّيَّاحِ فِي الصَّيْفِ. | La plage est envahie de touristes en été.
+ar:voyage:muktazz-bi-as-suyyah | مُكْتَظٌّ بِالسُّيَّاحِ | bondé de touristes, envahi par les touristes | adj | B2 | muktaẓẓ bi as-suyyāḥ | - | الشَّاطِئُ مُكْتَظٌّ بِالسُّيَّاحِ فِي الصَّيْفِ. | La plage est envahie de touristes en été.
 ar:voyage:rihla-khatifa | رِحْلَةٌ خَاطِفَةٌ | voyage éclair, escapade | n | B2 | riḥla khāṭifa | رِحْلَاتٌ خَاطِفَةٌ | قُمْنَا بِرِحْلَةٍ خَاطِفَةٍ إِلَى الْجَبَلِ. | Nous avons fait une escapade à la montagne.
 ar:voyage:takhyim-fakhir | تَخْيِيمٌ فَاخِرٌ | camping de luxe | n | B2 | takhyīm fākhir | - | يُحِبُّ بَعْضُ النَّاسِ التَّخْيِيمَ الْفَاخِرَ فِي الصَّحْرَاءِ. | Certaines personnes aiment le camping de luxe dans le désert.
 ar:voyage:limuzin | لِيمُوزِينٌ | limousine | n | B2 | līmūzīn | لِيمُوزِينَاتٌ | وَصَلَ الْعَرِيسُ فِي لِيمُوزِينٍ بَيْضَاءَ. | Le marié est arrivé dans une limousine blanche.

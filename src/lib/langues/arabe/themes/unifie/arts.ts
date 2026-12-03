@@ -12,7 +12,7 @@ ar:loisirs:qissa | قِصَّةٌ | histoire, récit | n | A1 | qiṣṣa | قِ
 ar:arts:ghitar | غِيتَارٌ | guitare | n | A1 | ghītār | غِيتَارَاتٌ | يَعْزِفُ أَخِي عَلَى الْغِيتَارِ كُلَّ مَسَاءٍ. | Mon frère joue de la guitare chaque soir.
 ar:arts:biyanu | بِيَانُو | piano | n | A1 | biyānū | - | تَتَعَلَّمُ أُخْتِي الْعَزْفَ عَلَى الْبِيَانُو. | Ma sœur apprend à jouer du piano.
 ar:arts:dars-musiqa | دَرْسُ مُوسِيقَى | cours de musique | n | A1 | dars mūsīqā | دُرُوسُ مُوسِيقَى | عِنْدِي دَرْسُ مُوسِيقَى يَوْمَ السَّبْتِ. | J'ai cours de musique le samedi.
-ar:arts:jinniyya | جِنِّيَّةٌ | fée | n | A1 | jinniyya | جِنِّيَّاتٌ | تَمْلِكُ الْجِنِّيَّةُ فِي الْحِكَايَةِ عَصًا سِحْرِيَّةً. | Dans le conte, la fée possède une baguette magique.
+ar:arts:jinniyya | جِنِّيَّةٌ | djinnia (génie féminin) ; fée | n | A1 | jinniyya | جِنِّيَّاتٌ | تَمْلِكُ الْجِنِّيَّةُ فِي الْحِكَايَةِ عَصًا سِحْرِيَّةً. | Dans le conte, la djinnia (la fée) possède une baguette magique.
 ar:frequence:thaqafa | ثَقَافَةٌ | culture | n | A2 | thaqāfa | ثَقَافَاتٌ | لِكُلِّ بَلَدٍ ثَقَافَتُهُ الْخَاصَّةُ. | Chaque pays a sa propre culture.
 ar:frequence:fann | فَنٌّ | art | n | A2 | fann | فُنُونٌ | أُحِبُّ فَنَّ الْخَطِّ الْعَرَبِيِّ. | J'aime l'art de la calligraphie arabe.
 ar:frequence:musiqa | مُوسِيقَى | musique | n | A2 | mūsīqā | - | تَدْرُسُ أُخْتِي الْمُوسِيقَى فِي الْجَامِعَةِ. | Ma sœur étudie la musique à l'université.
@@ -121,7 +121,7 @@ ar:arts:hamil-nuta | حَامِلُ نُوتَةٍ | pupitre | n | B1 | ḥāmil
 ar:arts:duff | دُفٌّ | tambourin (daff) | n | B1 | duff | دُفُوفٌ | يَضْرِبُ الْأَطْفَالُ عَلَى الدُّفِّ فِي الْعِيدِ. | Les enfants battent le tambourin pendant la fête.
 ar:arts:istudyu-tasjil | إِسْتُودْيُو تَسْجِيلٍ | studio d'enregistrement | n | B1 | istūdyū tasjīl | - | سَجَّلَ الْمُنْشِدُ الْأُنْشُودَةَ فِي إِسْتُودْيُو تَسْجِيلٍ. | Le chanteur a enregistré le chant dans un studio.
 ar:arts:mawqi-taswir | مَوْقِعُ تَصْوِيرٍ | plateau de tournage, lieu de tournage | n | B1 | mawqiʿ taṣwīr | - | زُرْنَا مَوْقِعَ تَصْوِيرِ الْفِيلْمِ. | Nous avons visité le lieu de tournage du film.
-ar:arts:taqam-taswir | طَاقَمُ تَصْوِيرٍ | équipe de tournage | n | B1 | ṭāqam taṣwīr | - | وَصَلَ طَاقَمُ التَّصْوِيرِ مُبَكِّرًا. | L'équipe de tournage est arrivée tôt.
+ar:arts:taqam-taswir | طَاقِمُ تَصْوِيرٍ | équipe de tournage | n | B1 | ṭāqim taṣwīr | - | وَصَلَ طَاقِمُ التَّصْوِيرِ مُبَكِّرًا. | L'équipe de tournage est arrivée tôt.
 ar:arts:hafl-tawqi-kitab | حَفْلُ تَوْقِيعِ كِتَابٍ | séance de dédicaces | n | B1 | ḥafl tawqīʿ kitāb | - | حَضَرْتُ حَفْلَ تَوْقِيعِ كِتَابِ الشَّاعِرِ. | J'ai assisté à la séance de dédicaces du livre du poète.
 ar:arts:ud | عُودٌ | luth (oud) | n | B1 | ʿūd | عِيدَانٌ | يَعْزِفُ الْفَنَّانُ عَلَى الْعُودِ لَحْنًا حَزِينًا. | L'artiste joue un air triste au luth.
 ar:arts:tabl | طَبْلٌ | tambour | n | B1 | ṭabl | طُبُولٌ | ضَرَبَ الْجُنْدِيُّ عَلَى الطَّبْلِ. | Le soldat a battu le tambour.
@@ -314,7 +314,7 @@ ar:arts:subranu | سُوبْرَانُو | soprano | n | C1 | sūbrānū | - | �
 ar:arts:fahm-ar-rasm | فَحْمُ الرَّسْمِ | fusain | n | C1 | faḥm ar-rasm | - | رَسَمَ الطَّالِبُ الْوَجْهَ بِفَحْمِ الرَّسْمِ. | L'élève a dessiné le visage au fusain.
 ar:arts:naqara-ala-al-awtar | نَقَرَ عَلَى الْأَوْتَارِ | pincer les cordes | expr | C1 | naqara ʿalā al-awtār | - | نَقَرَ الْعَازِفُ عَلَى الْأَوْتَارِ بِرِفْقٍ. | Le musicien a pincé doucement les cordes.
 ar:arts:arabisk | أَرَابِيسْكٌ | arabesque | n | C1 | arābīsk | - | يُزَيِّنُ الْأَرَابِيسْكُ جُدْرَانَ الْمَسْجِدِ. | L'arabesque orne les murs de la mosquée.
-ar:arts:tashkhisiyy | تَشْخِيصِيٌّ | figuratif | adj | C1 | tashkhīṣī | تَشْخِيصِيَّةٌ · تَشْخِيصِيُّونَ | يَمِيلُ الرَّسَّامُ إِلَى الْفَنِّ التَّشْخِيصِيِّ. | Le peintre préfère l'art figuratif.
+ar:arts:tashkhisiyy | تَشْخِيصِيٌّ | figuratif ; diagnostique | adj | C1 | tashkhīṣī | تَشْخِيصِيَّةٌ · تَشْخِيصِيُّونَ | يَمِيلُ الرَّسَّامُ إِلَى الْفَنِّ التَّشْخِيصِيِّ. | Le peintre préfère l'art figuratif.
 ar:arts:intibaiyya | اِنْطِبَاعِيَّةٌ | impressionnisme | n | C1 | inṭibāʿiyya | - | ظَهَرَتِ الِانْطِبَاعِيَّةُ فِي فَرَنْسَا. | L'impressionnisme est apparu en France.
 ar:arts:intibaiyy | اِنْطِبَاعِيٌّ | impressionniste | adj | C1 | inṭibāʿī | اِنْطِبَاعِيَّةٌ · اِنْطِبَاعِيُّونَ | رَسَمَ الْفَنَّانُ لَوْحَةً انْطِبَاعِيَّةً. | L'artiste a peint un tableau impressionniste.
 ar:arts:takibiyya | تَكْعِيبِيَّةٌ | cubisme | n | C1 | takʿībiyya | - | اِشْتُهِرَ بِيكَاسُو بِالتَّكْعِيبِيَّةِ. | Picasso est devenu célèbre grâce au cubisme.
@@ -328,7 +328,7 @@ ar:arts:rai-al-funun | رَاعِي الْفُنُونِ | mécène | n | C1 | r
 ar:arts:malhama | مَلْحَمَةٌ | épopée | n | C1 | malḥama | مَلَاحِمُ | قَرَأْنَا مَلْحَمَةً قَدِيمَةً عَنِ الْأَبْطَالِ. | Nous avons lu une ancienne épopée sur les héros.
 ar:arts:batal-al-qissa | بَطَلُ الْقِصَّةِ | protagoniste | n | C1 | baṭal al-qiṣṣa | أَبْطَالُ الْقِصَّةِ | بَطَلُ الْقِصَّةِ فَتًى شُجَاعٌ. | Le protagoniste de l'histoire est un garçon courageux.
 ar:arts:khasm-al-batal | خَصْمُ الْبَطَلِ | antagoniste | n | C1 | khaṣm al-baṭal | - | خَصْمُ الْبَطَلِ فِي الْفِيلْمِ سَاحِرٌ شِرِّيرٌ. | L'antagoniste du film est un sorcier maléfique.
-ar:arts:taqdim | تَقْدِيمٌ | avant-propos | n | C1 | taqdīm | - | كَتَبَ الْمُؤَلِّفُ تَقْدِيمًا قَصِيرًا لِلْكِتَابِ. | L'auteur a écrit un court avant-propos pour le livre.
+ar:arts:taqdim | تَقْدِيمٌ | présentation ; avant-propos | n | C1 | taqdīm | - | كَتَبَ الْمُؤَلِّفُ تَقْدِيمًا قَصِيرًا لِلْكِتَابِ. | L'auteur a écrit un court avant-propos pour le livre.
 ar:arts:tamhid | تَمْهِيدٌ | prologue, préambule | n | C1 | tamhīd | تَمْهِيدَاتٌ | بَدَأَتِ الرِّوَايَةُ بِتَمْهِيدٍ شَيِّقٍ. | Le roman a commencé par un prologue captivant.
 ar:arts:mukhtarat-adabiyya | مُخْتَارَاتٌ أَدَبِيَّةٌ | anthologie | n | C1 | mukhtārāt adabiyya | - | صَدَرَتْ مُخْتَارَاتٌ أَدَبِيَّةٌ مِنْ شِعْرِ الْأَنْدَلُسِ. | Une anthologie de la poésie andalouse a paru.
 ar:arts:kunshirtu | كُونْشِيرْتُو | concerto | n | C1 | kūnshīrtū | - | عَزَفَ الْفَنَّانُ كُونْشِيرْتُو لِلْبِيَانُو. | L'artiste a joué un concerto pour piano.
@@ -435,7 +435,7 @@ ar:arts:mahara-faiqa | مَهَارَةٌ فَائِقَةٌ | virtuosité, maî
 ar:arts:mutanaghim | مُتَنَاغِمٌ | harmonique, harmonieux | adj | C2 | mutanāghim | مُتَنَاغِمَةٌ | عَزَفَتِ الْفِرْقَةُ أَنْغَامًا مُتَنَاغِمَةً. | Le groupe a joué des airs harmonieux.
 ar:arts:shir-rakik | شِعْرٌ رَكِيكٌ | vers de mirliton, poésie médiocre | n | C2 | shiʿr rakīk | - | قَرَأْنَا شِعْرًا رَكِيكًا لَا يَسْتَحِقُّ النَّشْرَ. | Nous avons lu des vers de mirliton qui ne méritent pas la publication.
 ar:arts:ma-bad-al-hadatha | مَا بَعْدَ الْحَدَاثَةِ | postmoderne | expr | C2 | mā baʿd al-ḥadātha | - | تَحَدَّثَ الْأُسْتَاذُ عَنْ فَنِّ مَا بَعْدَ الْحَدَاثَةِ. | Le professeur a parlé de l'art postmoderne.
-ar:arts:huriyya | حُورِيَّةٌ | nymphe | n | C2 | ḥūriyya | حُورِيَّاتٌ | تَقُولُ الْأُسْطُورَةُ إِنَّ حُورِيَّةً تَسْكُنُ الْبُحَيْرَةَ. | La légende dit qu'une nymphe habite le lac.
+ar:arts:huriyya | حُورِيَّةٌ | houri (du Paradis) ; nymphe | n | C2 | ḥūriyya | حُورِيَّاتٌ | تَقُولُ الْأُسْطُورَةُ إِنَّ حُورِيَّةً تَسْكُنُ الْبُحَيْرَةَ. | La légende dit qu'une nymphe habite le lac.
 ar:arts:kaliduskub | كَالِيدُوسْكُوبٌ | kaléidoscope | n | C2 | kālīdūskūb | - | نَظَرَ الطِّفْلُ فِي الْكَالِيدُوسْكُوبِ بِدَهْشَةٍ. | L'enfant a regardé dans le kaléidoscope avec étonnement.
 ar:arts:ard-dakhm | عَرْضٌ ضَخْمٌ | grand spectacle | n | C2 | ʿarḍ ḍakhm | عُرُوضٌ ضَخْمَةٌ | قُدِّمَ عَرْضٌ ضَخْمٌ فِي الْمَلْعَبِ. | Un grand spectacle a été présenté dans le stade.
 ar:arts:mujassam | مُجَسَّمٌ | effigie, figure sculptée | n | C2 | mujassam | مُجَسَّمَاتٌ | أَحْرَقَ الْمُتَظَاهِرُونَ مُجَسَّمًا لِلْمَلِكِ. | Les manifestants ont brûlé une effigie du roi.

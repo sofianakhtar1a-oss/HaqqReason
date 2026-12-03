@@ -149,7 +149,7 @@ ar:ville:markaz-tajmil | مَرْكَزُ تَجْمِيلٍ | institut de beaut
 ar:ville:salun-azafir | صَالُونُ أَظَافِرَ | bar à ongles | n | B1 | ṣālūn aẓāfir | - | اِفْتَتَحَتْ سَيِّدَةٌ صَالُونَ أَظَافِرَ جَدِيدًا. | Une dame a ouvert un nouveau bar à ongles.
 ar:ville:fi-al-bayt-al-mujawir | فِي الْبَيْتِ الْمُجَاوِرِ | à côté, chez le voisin | expr | B1 | fī al-bayt al-mujāwir | - | يَسْكُنُ صَدِيقِي فِي الْبَيْتِ الْمُجَاوِرِ. | Mon ami habite à côté, chez le voisin.
 ar:ville:qarib-jiddan | قَرِيبٌ جِدًّا | tout près | expr | B1 | qarīb jiddan | - | بَيْتُنَا قَرِيبٌ جِدًّا مِنَ الْمَسْجِدِ. | Notre maison est tout près de la mosquée.
-ar:ville:wuquf | وُقُوفٌ | stationnement | n | B1 | wuqūf | - | يُمْنَعُ وُقُوفُ السَّيَّارَاتِ أَمَامَ الْمَدْرَسَةِ. | Le stationnement des voitures est interdit devant l'école.
+ar:ville:wuquf | وُقُوفٌ | stationnement ; arrêt, station debout | n | B1 | wuqūf | - | يُمْنَعُ وُقُوفُ السَّيَّارَاتِ أَمَامَ الْمَدْرَسَةِ. | Le stationnement des voitures est interdit devant l'école.
 ar:ville:mirhad-an-nisa | مِرْحَاضُ النِّسَاءِ | toilettes pour dames | n | B1 | mirḥāḍ an-nisāʾ | مَرَاحِيضُ النِّسَاءِ | اِتَّجَهَتِ الْمَرْأَةُ إِلَى مِرْحَاضِ النِّسَاءِ. | La femme s'est dirigée vers les toilettes pour dames.
 ar:ville:mirhad-ar-rijal | مِرْحَاضُ الرِّجَالِ | toilettes pour hommes | n | B1 | mirḥāḍ ar-rijāl | مَرَاحِيضُ الرِّجَالِ | مِرْحَاضُ الرِّجَالِ فِي نِهَايَةِ الْمَمَرِّ. | Les toilettes pour hommes sont au bout du couloir.
 ar:ville:mirhad-li-dhawi-al-iaqa | مِرْحَاضٌ لِذَوِي الْإِعَاقَةِ | toilettes pour personnes handicapées | n | B1 | mirḥāḍ li dhawī al-iʿāqa | مَرَاحِيضُ لِذَوِي الْإِعَاقَةِ | فِي الْمَحَطَّةِ مِرْحَاضٌ لِذَوِي الْإِعَاقَةِ. | Il y a dans la gare des toilettes pour personnes handicapées.

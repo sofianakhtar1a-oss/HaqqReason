@@ -193,7 +193,7 @@ ar:frequence:tamayyaza | تَمَيَّزَ | se distinguer | v | A2 | tamayyaza
 ar:frequence:tawassaa | تَوَسَّعَ | s'étendre | v | A2 | tawassaʿa | يَتَوَسَّعُ · تَوَسُّعٌ | تَوَسَّعَتِ الْمَدِينَةُ نَحْوَ الشَّمَالِ. | La ville s'est étendue vers le nord.
 ar:frequence:hassana | حَسَّنَ | améliorer | v | A2 | ḥassana | يُحَسِّنُ · تَحْسِينٌ | حَسَّنَ الطَّالِبُ خَطَّهُ بِالتَّدْرِيبِ. | L'élève a amélioré son écriture en s'exerçant.
 ar:frequence:athara-soulever | أَثَارَ | soulever, provoquer, exciter | v | A2 | athāra | يُثِيرُ · إِثَارَةٌ | أَثَارَ الْخَبَرُ غَضَبَ النَّاسِ. | La nouvelle a provoqué la colère des gens.
-ar:frequence:ashama | أَسْهَمَ | contribuer, participer | v | A2 | ashama | يُسْهِمُ · إِسْهَامٌ | أَسْهَمَ الْجَمِيعُ فِي بِنَاءِ الْمَدْرَسَةِ. | Tous ont contribué à la construction de l'école.
+ar:frequence:ashama | أَسْهَمَ | contribuer, participer | v | A2 | as-hama | يُسْهِمُ · إِسْهَامٌ | أَسْهَمَ الْجَمِيعُ فِي بِنَاءِ الْمَدْرَسَةِ. | Tous ont contribué à la construction de l'école.
 ar:frequence:aqarra | أَقَرَّ | reconnaître, admettre, approuver | v | A2 | aqarra | يُقِرُّ · إِقْرَارٌ | أَقَرَّ الْمُتَّهَمُ بِذَنْبِهِ أَمَامَ الْقَاضِي. | L'accusé a reconnu sa faute devant le juge.
 ar:frequence:akthara | أَكْثَرَ | faire beaucoup de | v | A2 | akthara | يُكْثِرُ · إِكْثَارٌ | أَكْثَرَ الطَّالِبُ مِنَ الْقِرَاءَةِ. | L'étudiant a beaucoup lu.
 ar:frequence:ihtafaza | اِحْتَفَظَ | conserver, garder | v | A2 | iḥtafaẓa | يَحْتَفِظُ · اِحْتِفَاظٌ | اِحْتَفَظَ جَدِّي بِرَسَائِلِهِ الْقَدِيمَةِ. | Mon grand-père a gardé ses vieilles lettres.
@@ -404,7 +404,7 @@ ar:verbes-plus:amla | أَمْلَى | dicter | v | B1 | amlā | يُمْلِي 
 ar:verbes-plus:takhassasa | تَخَصَّصَ | se spécialiser | v | B1 | takhaṣṣaṣa | يَتَخَصَّصُ · تَخَصُّصٌ | تَخَصَّصَ أَخِي فِي طِبِّ الْأَطْفَالِ. | Mon frère s'est spécialisé en pédiatrie.
 ar:verbes-plus:dhakara | ذَاكَرَ | réviser, étudier (ses leçons) | v | B1 | dhākara | يُذَاكِرُ · مُذَاكَرَةٌ | ذَاكَرَ الطَّالِبُ دُرُوسَهُ لَيْلًا. | L'étudiant a révisé ses leçons la nuit.
 ar:verbes-plus:arbaka | أَرْبَكَ | embrouiller, déconcerter ; laisser perplexe | v | B1 | arbaka | يُرْبِكُ · إِرْبَاكٌ | أَرْبَكَنِي السُّؤَالُ الْمُفَاجِئُ. | La question inattendue m'a déconcerté.
-ar:verbes-plus:atlafa | أَتْلَفَ | endommager, détériorer | v | B1 | atlafa | يُتْلِفُ · إِتْلَافٌ | أَتْلَفَ الْمَاءُ الْكُتُبَ الْقَدِيمَةَ. | L'eau a endommagé les vieux livres.
+ar:verbes-plus:atlafa | أَتْلَفَ | détruire, endommager, détériorer | v | B1 | atlafa | يُتْلِفُ · إِتْلَافٌ | أَتْلَفَ الْمَاءُ الْكُتُبَ الْقَدِيمَةَ. | L'eau a endommagé les vieux livres.
 ar:verbes-plus:addada | عَدَّدَ | énumérer | v | B1 | ʿaddada | يُعَدِّدُ · تَعْدِيدٌ | عَدَّدَ الْمُعَلِّمُ فَوَائِدَ الْقِرَاءَةِ. | Le maître a énuméré les bienfaits de la lecture.
 ar:verbes-plus:intaqa | اِنْتَقَى | sélectionner, choisir avec soin | v | B1 | intaqā | يَنْتَقِي · اِنْتِقَاءٌ | اِنْتَقَى الْمُدَرِّبُ أَفْضَلَ اللَّاعِبِينَ. | L'entraîneur a sélectionné les meilleurs joueurs.
 ar:verbes-plus:alsaqa | أَلْصَقَ | coller | v | B1 | alṣaqa | يُلْصِقُ · إِلْصَاقٌ | أَلْصَقْتُ الصُّورَةَ فِي الدَّفْتَرِ. | J'ai collé la photo dans le cahier.
@@ -754,7 +754,7 @@ ar:frequence:istatlaa | اِسْتَطْلَعَ | explorer, sonder, s'enquérir
 ar:frequence:istaqama | اِسْتَقَامَ | être droit, se redresser, s'arranger | v | C1 | istaqāma | يَسْتَقِيمُ · اِسْتِقَامَةٌ | اِسْتَقَامَ الْأَمْرُ بَعْدَ الْفَوْضَى. | Les choses se sont arrangées après le désordre.
 ar:frequence:istahana | اِسْتَهَانَ | mépriser, sous-estimer | v | C1 | istahāna | يَسْتَهِينُ · اِسْتِهَانَةٌ | لَا تَسْتَهِنْ بِعَدُوِّكَ مَهْمَا كَانَ ضَعِيفًا. | Ne sous-estime pas ton ennemi, même s'il est faible.
 ar:frequence:istawa | اِسْتَوَى | être égal, être droit, s'établir | v | C1 | istawā | يَسْتَوِي · اِسْتِوَاءٌ | لَا يَسْتَوِي الْعَالِمُ وَالْجَاهِلُ. | Le savant et l'ignorant ne sont pas égaux.
-ar:frequence:ishtabaha | اِشْتَبَهَ | soupçonner, ressembler | v | C1 | ishtabaha | يَشْتَبِهُ · اِشْتِبَاهٌ | اِشْتَبَهَ الشُّرْطِيُّ بِالرَّجُلِ الْغَرِيبِ. | Le policier a soupçonné l'homme étrange.
+ar:frequence:ishtabaha | اِشْتَبَهَ | soupçonner ; être confus, s'embrouiller | v | C1 | ishtabaha | يَشْتَبِهُ · اِشْتِبَاهٌ | اِشْتَبَهَ الشُّرْطِيُّ بِالرَّجُلِ الْغَرِيبِ. | Le policier a soupçonné l'homme étrange.
 ar:frequence:istalaha | اِصْطَلَحَ | convenir, se réconcilier | v | C1 | iṣṭalaḥa | يَصْطَلِحُ · اِصْطِلَاحٌ | اِصْطَلَحَ الْأَخَوَانِ بَعْدَ خِصَامٍ. | Les deux frères se sont réconciliés après une brouille.
 ar:frequence:itasama | اِعْتَصَمَ | se réfugier (auprès de Dieu), s'attacher à, faire un sit-in | v | C1 | iʿtaṣama | يَعْتَصِمُ · اِعْتِصَامٌ | اِعْتَصَمَ الْمُؤْمِنُ بِحَبْلِ اللّٰهِ. | Le croyant s'est attaché solidement à la corde de Dieu.
 ar:frequence:ightanama | اِغْتَنَمَ | saisir (une occasion) | v | C1 | ightanama | يَغْتَنِمُ · اِغْتِنَامٌ | اِغْتَنَمَ الطَّالِبُ الْعُطْلَةَ لِلْقِرَاءَةِ. | L'étudiant a saisi les vacances pour lire.
@@ -777,7 +777,7 @@ ar:frequence:akhla | أَخْلَى | évacuer, vider | v | C1 | akhlā | يُخ
 ar:frequence:tajarraa | تَجَرَّأَ | oser | v | C1 | tajarraʾa | يَتَجَرَّأُ · تَجَرُّؤٌ | لَمْ يَتَجَرَّأْ أَحَدٌ عَلَى الْكَلَامِ. | Personne n'a osé parler.
 ar:frequence:tashabbatha | تَشَبَّثَ | s'accrocher, tenir à | v | C1 | tashabbatha | يَتَشَبَّثُ · تَشَبُّثٌ | تَشَبَّثَ الطِّفْلُ بِيَدِ أُمِّهِ. | L'enfant s'est accroché à la main de sa mère.
 ar:frequence:tafakhara | تَفَاخَرَ | se vanter | v | C1 | tafākhara | يَتَفَاخَرُ · تَفَاخُرٌ | تَفَاخَرَ الْأَغْنِيَاءُ بِبُيُوتِهِمْ. | Les riches se sont vantés de leurs maisons.
-ar:frequence:takabbara | تَكَبَّرَ | s'enorgueillir | v | C1 | takabbara | يَتَكَبَّرُ · تَكَبُّرٌ | لَا يَتَكَبَّرُ الْعَالِمُ عَلَى النَّاسِ. | Le savant ne s'enorgueillit pas face aux gens.
+ar:frequence:takabbara | تَكَبَّرَ | se montrer arrogant, s'enorgueillir | v | C1 | takabbara | يَتَكَبَّرُ · تَكَبُّرٌ | لَا يَتَكَبَّرُ الْعَالِمُ عَلَى النَّاسِ. | Le savant ne s'enorgueillit pas face aux gens.
 ar:frequence:tamada | تَمَادَى | persister, aller trop loin | v | C1 | tamādā | يَتَمَادَى · تَمَادٍ | تَمَادَى الْوَلَدُ فِي الْكَذِبِ. | Le garçon a persisté dans le mensonge.
 ar:frequence:khammana | خَمَّنَ | conjecturer, estimer ; deviner | v | C1 | khammana | يُخَمِّنُ · تَخْمِينٌ | خَمَّنَ الطِّفْلُ الْجَوَابَ وَأَصَابَ. | L'enfant a deviné la réponse et il a eu juste.
 ar:frequence:khayyama | خَيَّمَ | camper, planer sur ; faire du camping | v | C1 | khayyama | يُخَيِّمُ · تَخْيِيمٌ | خَيَّمَ الصَّمْتُ عَلَى الْقَاعَةِ. | Le silence a plané sur la salle.
@@ -985,7 +985,7 @@ ar:verbes-plus:istala-ala | اِسْتَعْلَى عَلَى | traiter avec con
 ar:verbes-plus:taqataa | تَقَاطَعَ | se croiser, se couper | v | C2 | taqāṭaʿa | يَتَقَاطَعُ · تَقَاطُعٌ | تَقَاطَعَ الطَّرِيقَانِ عِنْدَ الْجِسْرِ. | Les deux routes se sont croisées près du pont.
 ar:verbes-plus:naddada-bi | نَدَّدَ بِ | fustiger, dénoncer | v | C2 | naddada bi | يُنَدِّدُ · تَنْدِيدٌ | نَدَّدَ الْخَطِيبُ بِالظُّلْمِ فِي كَلِمَتِهِ. | L'orateur a fustigé l'injustice dans son discours.
 ar:verbes-plus:inqadda-ala | اِنْقَضَّ عَلَى | assaillir, fondre sur | v | C2 | inqaḍḍa ʿalā | يَنْقَضُّ · اِنْقِضَاضٌ | اِنْقَضَّ النَّسْرُ عَلَى فَرِيسَتِهِ. | L'aigle a fondu sur sa proie.
-ar:verbes-plus:ashaba-fi | أَسْهَبَ فِي | s'étendre sur, développer longuement | v | C2 | ashaba fī | يُسْهِبُ · إِسْهَابٌ | أَسْهَبَ الْمُحَاضِرُ فِي شَرْحِ الْفِكْرَةِ. | Le conférencier s'est longuement étendu sur l'explication de l'idée.
+ar:verbes-plus:ashaba-fi | أَسْهَبَ فِي | s'étendre sur, développer longuement | v | C2 | as-haba fī | يُسْهِبُ · إِسْهَابٌ | أَسْهَبَ الْمُحَاضِرُ فِي شَرْحِ الْفِكْرَةِ. | Le conférencier s'est longuement étendu sur l'explication de l'idée.
 ar:verbes-plus:qallala-min-shan | قَلَّلَ مِنْ شَأْنِ | rabaisser, minimiser, faire peu de cas de | expr | C2 | qallala min shaʾn | - | قَلَّلَ الْحَاسِدُ مِنْ شَأْنِ نَجَاحِي. | Le jaloux a minimisé l'importance de ma réussite.
 ar:verbes-plus:qarraa | قَرَّعَ | réprimander sévèrement, accabler de reproches | v | C2 | qarraʿa | يُقَرِّعُ · تَقْرِيعٌ | قَرَّعَ الْمُدِيرُ الْمُوَظَّفَ الْمُهْمِلَ. | Le directeur a sévèrement réprimandé l'employé négligent.
 ar:verbes-plus:tafaddala-bi | تَفَضَّلَ بِ | daigner, avoir l'obligeance de | v | C2 | tafaḍḍala bi | يَتَفَضَّلُ · تَفَضُّلٌ | تَفَضَّلَ الْأَمِيرُ بِقَبُولِ دَعْوَتِنَا. | L'émir a daigné accepter notre invitation.

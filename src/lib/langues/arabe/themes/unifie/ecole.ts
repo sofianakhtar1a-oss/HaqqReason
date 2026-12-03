@@ -24,7 +24,7 @@ ar:frequence:jamiiyy | جَامِعِيٌّ | universitaire | adj | A1 | jāmiʿ
 ar:frequence:daraja | دَرَجَةٌ | degré, note, échelon | n | A1 | daraja | دَرَجَاتٌ | حَصَلْتُ عَلَى دَرَجَةٍ عَالِيَةٍ فِي الرِّيَاضِيَّاتِ. | J'ai obtenu une bonne note en mathématiques.
 ar:ecole:jawab | جَوَابٌ | réponse | n | A1 | jawāb | أَجْوِبَةٌ | الْجَوَابُ صَحِيحٌ. | La réponse est juste.
 ar:ecole:dars | دَرْسٌ | leçon, cours | n | A1 | dars | دُرُوسٌ | نَبْدَأُ الدَّرْسَ بَعْدَ قَلِيلٍ. | Nous commençons la leçon dans un instant.
-ar:ecole:saff | صَفٌّ | classe, salle de classe | n | A1 | ṣaff | صُفُوفٌ | الصَّفُّ كَبِيرٌ وَنَظِيفٌ. | La classe est grande et propre.
+ar:ecole:saff | صَفٌّ | classe, salle de classe ; rang, rangée | n | A1 | ṣaff | صُفُوفٌ | الصَّفُّ كَبِيرٌ وَنَظِيفٌ. | La classe est grande et propre.
 ar:ecole:tilmidh | تِلْمِيذٌ | élève, écolier | n | A1 | tilmīdh | تَلَامِيذُ | التِّلْمِيذُ يَجْلِسُ فِي الصَّفِّ. | L'élève est assis en classe.
 ar:ecole:qalam | قَلَمٌ | stylo, crayon | n | A1 | qalam | أَقْلَامٌ | أَيْنَ قَلَمِي؟ | Où est mon stylo ?
 ar:ecole:daftar | دَفْتَرٌ | cahier | n | A1 | daftar | دَفَاتِرُ | كَتَبْتُ الْوَاجِبَ فِي الدَّفْتَرِ. | J'ai écrit le devoir dans le cahier.
@@ -141,7 +141,7 @@ ar:ecole:jaras | جَرَسٌ | cloche, sonnerie | n | B1 | jaras | أَجْرَ
 ar:ecole:mujtahid | مُجْتَهِدٌ | studieux, appliqué | adj | B1 | mujtahid | مُجْتَهِدَةٌ · مُجْتَهِدُونَ | هُوَ طَالِبٌ مُجْتَهِدٌ. | C'est un étudiant appliqué.
 ar:frequence:minhaj | مِنْهَاجٌ | programme, voie | n | B1 | minhāj | مَنَاهِجُ | يَتْبَعُ الْمُعَلِّمُ مِنْهَاجًا وَاضِحًا. | Le professeur suit un programme clair.
 ar:frequence:hissa | حِصَّةٌ | part, séance, cours | n | B1 | ḥiṣṣa | حِصَصٌ | تَبْدَأُ حِصَّةُ الْعُلُومِ بَعْدَ الظُّهْرِ. | Le cours de sciences commence après midi.
-ar:frequence:halaqa | حَلَقَةٌ | cercle, anneau, séance | n | B1 | ḥalaqa | حَلَقَاتٌ | نَجْلِسُ فِي حَلَقَةِ الْعِلْمِ بَعْدَ الْمَغْرِبِ. | Nous nous asseyons dans le cercle d'étude après la prière du Maghrib.
+ar:frequence:halaqa | حَلْقَةٌ | cercle, anneau, séance | n | B1 | ḥalqa | حَلَقَاتٌ | نَجْلِسُ فِي حَلْقَةِ الْعِلْمِ بَعْدَ الْمَغْرِبِ. | Nous nous asseyons dans le cercle d'étude après la prière du Maghrib.
 ar:frequence:khulasa | خُلَاصَةٌ | résumé, essentiel | n | B1 | khulāṣa | خُلَاصَاتٌ | اُكْتُبْ خُلَاصَةَ الدَّرْسِ. | Écris le résumé de la leçon.
 ar:frequence:iltahaqa | اِلْتَحَقَ | s'inscrire, rejoindre | v | B1 | iltaḥaqa | يَلْتَحِقُ · اِلْتِحَاقٌ | اِلْتَحَقَ الشَّابُّ بِالْجَامِعَةِ هٰذَا الْعَامَ. | Le jeune homme s'est inscrit à l'université cette année.
 ar:frequence:takhassus | تَخَصُّصٌ | spécialité | n | B1 | takhaṣṣuṣ | تَخَصُّصَاتٌ | مَا تَخَصُّصُكَ فِي الْجَامِعَةِ؟ | Quelle est ta spécialité à l'université ?

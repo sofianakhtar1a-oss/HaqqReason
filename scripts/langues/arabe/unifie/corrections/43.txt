@@ -1,0 +1,18 @@
+# تَطْهِيرٌ : le sens premier est la purification, le nettoyage ; purge/épuration vient ensuite
+ar:societe:tathir | fr | purification, nettoyage ; purge, épuration
+# تَقْدِيمٌ : sens premier présentation (offre) ; avant-propos est un sens dérivé
+ar:arts:taqdim | fr | présentation ; avant-propos
+# تَكَبَّرَ : être arrogant (s'enorgueillir seul est trop faible / sens de افتخر)
+ar:frequence:takabbara | fr | se montrer arrogant, s'enorgueillir
+# تَكْبِيرٌ : doublon « agrandissement » ; sens premier agrandissement
+ar:frequence:takbir | fr | agrandissement, grossissement ; takbīr (formule « Allahou akbar »)
+# تَكَتُّلٌ اقْتِصَادِيٌّ est un bloc/regroupement économique, pas un conglomérat (مَجْمُوعَةٌ)
+ar:economie:takattul-iqtisadi | fr | bloc économique, regroupement économique
+# تَلْقِيحٌ : sens courant absent, la vaccination
+ar:sciences:talqih | fr | pollinisation, fécondation ; vaccination
+# تَعْلِيمٌ دِينِيٌّ : « catéchisme » est un terme chrétien, le sens est enseignement religieux
+ar:religion:talim-dini | fr | enseignement religieux
+# جَذْلَانُ : joyeux, ravi (pas « triomphant »)
+ar:emotions:jadhlan | fr | joyeux, ravi, exultant
+# جِلْدٌ : le sens premier est la peau ; cuir ensuite
+ar:couleurs:jild | fr | peau, cuir

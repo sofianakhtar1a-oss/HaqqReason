@@ -39,7 +39,7 @@ ar:couleurs:mustaqim | مُسْتَقِيمٌ | droit ; direct | adj | A2 | must
 ar:couleurs:nuqta | نُقْطَةٌ | point | n | A2 | nuqṭa | نُقَطٌ | ضَعْ نُقْطَةً فَوْقَ الْحَرْفِ. | Mets un point au-dessus de la lettre.
 ar:couleurs:raqiq | رَقِيقٌ | fin, mince, délicat | adj | A2 | raqīq | رَقِيقَةٌ · رِقَاقٌ | هٰذِهِ الْوَرَقَةُ رَقِيقَةٌ. | Cette feuille est fine.
 ar:frequence:mukhattat | مُخَطَّطٌ | planifié, rayé | adj | A2 | mukhaṭṭaṭ | مُخَطَّطَةٌ | كَانَ كُلُّ شَيْءٍ مُخَطَّطًا مِنْ قَبْلُ. | Tout était planifié à l'avance.
-ar:couleurs:jild | جِلْدٌ | cuir, peau | n | A2 | jild | جُلُودٌ | حِذَائِي مِنْ جِلْدٍ. | Mes chaussures sont en cuir.
+ar:couleurs:jild | جِلْدٌ | peau, cuir | n | A2 | jild | جُلُودٌ | حِذَائِي مِنْ جِلْدٍ. | Mes chaussures sont en cuir.
 ar:couleurs:murabba | مُرَبَّعٌ | carré | n | A2 | murabbaʿ | مُرَبَّعَاتٌ | رَسَمَ الْوَلَدُ مُرَبَّعًا. | Le garçon a dessiné un carré.
 ar:couleurs:muthallath | مُثَلَّثٌ | triangle | n | A2 | muthallath | مُثَلَّثَاتٌ | رَسَمْتُ مُثَلَّثًا عَلَى الْوَرَقَةِ. | J'ai dessiné un triangle sur la feuille.
 ar:couleurs:burtuqali | بُرْتُقَالِيٌّ | orange | adj | A2 | burtuqālī | بُرْتُقَالِيَّةٌ | لَبِسَ الْوَلَدُ قَمِيصًا بُرْتُقَالِيًّا. | Le garçon a mis une chemise orange.
@@ -125,7 +125,7 @@ ar:couleurs:masha | مَسْحَةٌ | teinte légère, touche de couleur | n | 
 ar:couleurs:handasiyy | هَنْدَسِيٌّ | géométrique | adj | C1 | handasī | هَنْدَسِيَّةٌ | رَسَمَ الطِّفْلُ أَشْكَالًا هَنْدَسِيَّةً. | L'enfant a dessiné des formes géométriques.
 ar:couleurs:mutanazir | مُتَنَاظِرٌ | symétrique | adj | C1 | mutanāẓir | مُتَنَاظِرَةٌ | جَنَاحَا الْفَرَاشَةِ مُتَنَاظِرَانِ. | Les deux ailes du papillon sont symétriques.
 ar:couleurs:amudiyy | عَمُودِيٌّ | perpendiculaire, vertical | adj | C2 | ʿamūdī | عَمُودِيَّةٌ | يَرْسُمُ الْمُهَنْدِسُ خَطًّا عَمُودِيًّا عَلَى الْمُسْتَقِيمِ. | L'ingénieur trace une droite perpendiculaire à la droite.
-ar:couleurs:lamsa | لَمْسَةٌ | nuance, pointe | n | C2 | lamsa | لَمَسَاتٌ | أَضَافَتْ لَمْسَةً مِنَ الْحُزْنِ إِلَى كَلَامِهَا. | Elle a ajouté une pointe de tristesse à ses paroles.
+ar:couleurs:lamsa | لَمْسَةٌ | touche, pointe | n | C2 | lamsa | لَمَسَاتٌ | أَضَافَتْ لَمْسَةً مِنَ الْحُزْنِ إِلَى كَلَامِهَا. | Elle a ajouté une pointe de tristesse à ses paroles.
 ar:couleurs:rub-ad-daira | رُبْعُ الدَّائِرَةِ | quadrant, quart de cercle | n | C2 | rubʿ ad-dāʾira | - | رَسَمَ الْمُدَرِّسُ رُبْعَ الدَّائِرَةِ عَلَى السَّبُّورَةِ. | Le professeur a dessiné un quart de cercle au tableau.
 ar:couleurs:muhaddab | مُحَدَّبٌ | convexe | adj | C2 | muḥaddab | مُحَدَّبَةٌ | الْعَدَسَةُ الْمُحَدَّبَةُ تَجْمَعُ الضَّوْءَ. | La lentille convexe concentre la lumière.
 ar:couleurs:inhina | اِنْحِنَاءٌ | courbure, incurvation | n | C2 | inḥināʾ | - | يَظْهَرُ انْحِنَاءُ الْأَرْضِ مِنَ الْفَضَاءِ. | La courbure de la Terre se voit depuis l'espace.

@@ -75,12 +75,12 @@ ar:frequence:layla | لَيْلَةٌ | nuit, soirée | n | A2 | layla | لَي�
 ar:temps:asr | عَصْرٌ | après-midi, fin d'après-midi | n | A2 | ʿaṣr | - | نَلْعَبُ الْكُرَةَ بَعْدَ الْعَصْرِ. | Nous jouons au ballon en fin d'après-midi.
 ar:frequence:mudda | مُدَّةٌ | durée, période | n | A2 | mudda | مُدَدٌ | قَضَيْتُ فِي الْمَدِينَةِ مُدَّةً قَصِيرَةً. | J'ai passé une courte période en ville.
 ar:temps:fajr | فَجْرٌ | aube ; prière de l'aube | n | A2 | fajr | - | أَسْتَيْقِظُ قَبْلَ الْفَجْرِ. | Je me réveille avant l'aube.
-ar:frequence:masa | مَسَاءً | le soir | adv | A2 | masāʾ | - | يَعُودُ أَبِي مِنَ الْعَمَلِ مَسَاءً. | Mon père rentre du travail le soir.
+ar:frequence:masa | مَسَاءً | le soir | adv | A2 | masāʾan | - | يَعُودُ أَبِي مِنَ الْعَمَلِ مَسَاءً. | Mon père rentre du travail le soir.
 ar:frequence:sabah | صَبَاحًا | le matin | adv | A2 | ṣabāḥ | - | أَشْرَبُ الْقَهْوَةَ صَبَاحًا. | Je bois du café le matin.
 ar:frequence:layl | لَيْلًا | de nuit | adv | A2 | layl | - | تَظْهَرُ النُّجُومُ لَيْلًا. | Les étoiles apparaissent la nuit.
-ar:frequence:yawmiyy-quotidiennement | يَوْمِيًّا | quotidiennement | adv | A2 | yawmī | - | أَقْرَأُ الْقُرْآنَ يَوْمِيًّا. | Je lis le Coran quotidiennement.
-ar:frequence:sanawiyy | سَنَوِيًّا | annuellement | adv | A2 | sanawī | - | تُقَامُ الْمُسَابَقَةُ سَنَوِيًّا فِي الْمَدِينَةِ. | Le concours a lieu chaque année dans la ville.
-ar:frequence:shahriyy | شَهْرِيًّا | mensuellement | adv | A2 | shahrī | - | يَقْبِضُ الْعَامِلُ أَجْرَهُ شَهْرِيًّا. | L'ouvrier touche son salaire mensuellement.
+ar:frequence:yawmiyy-quotidiennement | يَوْمِيًّا | quotidiennement | adv | A2 | yawmiyyan | - | أَقْرَأُ الْقُرْآنَ يَوْمِيًّا. | Je lis le Coran quotidiennement.
+ar:frequence:sanawiyy | سَنَوِيًّا | annuellement | adv | A2 | sanawiyyan | - | تُقَامُ الْمُسَابَقَةُ سَنَوِيًّا فِي الْمَدِينَةِ. | Le concours a lieu chaque année dans la ville.
+ar:frequence:shahriyy | شَهْرِيًّا | mensuellement | adv | A2 | shahriyyan | - | يَقْبِضُ الْعَامِلُ أَجْرَهُ شَهْرِيًّا. | L'ouvrier touche son salaire mensuellement.
 ar:frequence:intizar | اِنْتِظَارٌ | attente | n | A2 | intiẓār | - | طَالَ انْتِظَارُنَا أَمَامَ الْبَابِ. | Notre attente devant la porte s'est prolongée.
 ar:frequence:intiha | اِنْتِهَاءٌ | fin, achèvement | n | A2 | intihāʾ | - | بَعْدَ انْتِهَاءِ الدَّرْسِ خَرَجْنَا إِلَى السَّاحَةِ. | Après la fin du cours, nous sommes sortis dans la cour.
 ar:frequence:istimrar | اِسْتِمْرَارٌ | continuité | n | A2 | istimrār | - | نَجَاحُ الْعَمَلِ يَحْتَاجُ إِلَى الِاسْتِمْرَارِ. | La réussite du travail demande de la continuité.

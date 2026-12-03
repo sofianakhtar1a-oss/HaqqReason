@@ -372,7 +372,7 @@ ar:caractere:narjisiyya | نَرْجِسِيَّةٌ | narcissisme | n | C1 | na
 ar:caractere:khafif-az-zill | خَفِيفُ الظِّلِّ | sympathique, agréable | adj | C1 | khafīf aẓ-ẓill | - | زَمِيلِي خَفِيفُ الظِّلِّ يُحِبُّهُ الْجَمِيعُ. | Mon collègue est sympathique, tout le monde l'aime.
 ar:caractere:muntaish | مُنْتَعِشٌ | guilleret, plein d'entrain | adj | C1 | muntaʿish | مُنْتَعِشَةٌ · مُنْتَعِشُونَ | رَأَيْتُ جَارَتَنَا مُنْتَعِشَةً صَبَاحًا. | J'ai vu notre voisine pleine d'entrain ce matin.
 ar:caractere:hamaqa | حَمَاقَةٌ | idiotie, sottise | n | C1 | ḥamāqa | - | اِعْتَرَفَ الرَّجُلُ بِحَمَاقَتِهِ بَعْدَ فَوَاتِ الْأَوَانِ. | L'homme a reconnu sa sottise, mais trop tard.
-ar:caractere:jadali | جَدَلِيٌّ | ergoteur, qui aime discuter | adj | C1 | jadalī | جَدَلِيَّةٌ · جَدَلِيُّونَ | هُوَ جَدَلِيٌّ يُجَادِلُ فِي كُلِّ صَغِيرَةٍ وَكَبِيرَةٍ. | Il aime ergoter, il discute de tout.
+ar:caractere:jadali | جَدَلِيٌّ | ergoteur, qui aime discuter ; dialectique, controversé | adj | C1 | jadalī | جَدَلِيَّةٌ · جَدَلِيُّونَ | هُوَ جَدَلِيٌّ يُجَادِلُ فِي كُلِّ صَغِيرَةٍ وَكَبِيرَةٍ. | Il aime ergoter, il discute de tout.
 ar:caractere:qudra-ala-at-takayyuf | قُدْرَةٌ عَلَى التَّكَيُّفِ | adaptabilité | n | C1 | qudra ʿalā at-takayyuf | - | نَجَاحُ الْمُهَاجِرِ يَعْتَمِدُ عَلَى قُدْرَتِهِ عَلَى التَّكَيُّفِ. | La réussite de l'émigré dépend de sa capacité d'adaptation.
 ar:caractere:ghayr-jadir-bi-th-thiqa | غَيْرُ جَدِيرٍ بِالثِّقَةِ | indigne de confiance | adj | C1 | ghayr jadīr bi-th-thiqa | - | هٰذَا الرَّجُلُ غَيْرُ جَدِيرٍ بِالثِّقَةِ. | Cet homme n'est pas digne de confiance.
 ar:caractere:hasan-an-niyya | حَسَنُ النِّيَّةِ | bien intentionné | adj | C1 | ḥasan an-niyya | - | كَانَ حَسَنَ النِّيَّةِ لٰكِنَّهُ أَخْطَأَ. | Il était bien intentionné, mais il s'est trompé.
@@ -478,7 +478,7 @@ ar:caractere:masul-al-kalam | مَعْسُولُ الْكَلَامِ | mielleux
 ar:caractere:mutaqashshif | مُتَقَشِّفٌ | sobre, frugal | adj | C2 | mutaqashshif | مُتَقَشِّفَةٌ · مُتَقَشِّفُونَ | عَاشَ الزَّاهِدُ حَيَاةً مُتَقَشِّفَةً. | L'ascète a mené une vie frugale.
 ar:caractere:salit | سَلِيطٌ | acariâtre, à la langue acerbe | adj | C2 | salīṭ | سَلِيطَةٌ | هِيَ امْرَأَةٌ سَلِيطَةٌ تَصْرُخُ عَلَى الْجَمِيعِ. | C'est une femme acariâtre qui crie sur tout le monde.
 ar:caractere:dajjal | دَجَّالٌ | charlatan, imposteur | n | C2 | dajjāl | دَجَّالُونَ | خَدَعَ الدَّجَّالُ النَّاسَ بِوُعُودٍ كَاذِبَةٍ. | Le charlatan a trompé les gens par de fausses promesses.
-ar:caractere:izdiwajiyya | اِزْدِوَاجِيَّةٌ | duplicité, double jeu | n | C2 | izdiwājiyya | - | كَشَفَ النَّاسُ ازْدِوَاجِيَّةَ السِّيَاسِيِّ. | Les gens ont découvert le double jeu de l'homme politique.
+ar:caractere:izdiwajiyya | اِزْدِوَاجِيَّةٌ | dualité, double discours | n | C2 | izdiwājiyya | - | كَشَفَ النَّاسُ ازْدِوَاجِيَّةَ السِّيَاسِيِّ. | Les gens ont découvert le double discours de l'homme politique.
 ar:caractere:khuyala | خُيَلَاءُ | air fanfaron, fierté arrogante | n | C2 | khuyalāʾ | - | يَمْشِي الْمُتَكَبِّرُ بِخُيَلَاءَ بَيْنَ النَّاسِ. | L'orgueilleux marche d'un air arrogant parmi les gens.
 ar:caractere:hadhiq | حَاذِقٌ | avisé, habile | adj | C2 | ḥādhiq | حَاذِقَةٌ · حَاذِقُونَ | كَانَ التَّاجِرُ حَاذِقًا فِي الْبَيْعِ وَالشِّرَاءِ. | Le commerçant était avisé dans la vente et l'achat.
 ar:caractere:wahshiyya | وَحْشِيَّةٌ | sauvagerie, barbarie | n | C2 | waḥshiyya | - | أَدَانَ الْعَالَمُ وَحْشِيَّةَ الْحَرْبِ. | Le monde a condamné la sauvagerie de la guerre.

@@ -20,7 +20,7 @@ ar:fetes:am-said | عَامٌ سَعِيدٌ | bonne année | expr | A1 | ʿām 
 ar:fetes:dawa | دَعْوَةٌ | invitation | n | A2 | daʿwa | دَعَوَاتٌ | وَصَلَتْنِي دَعْوَةٌ إِلَى الْعُرْسِ. | Une invitation à la noce m'est parvenue.
 ar:fetes:ziyara | زِيَارَةٌ | visite | n | A2 | ziyāra | زِيَارَاتٌ | زِيَارَةُ الْأَقَارِبِ جَمِيلَةٌ فِي الْعِيدِ. | Rendre visite aux proches est beau pendant la fête.
 ar:fetes:farah | فَرَحٌ | joie | n | A2 | faraḥ | أَفْرَاحٌ | الْفَرَحُ فِي وُجُوهِ الْأَطْفَالِ. | La joie est sur le visage des enfants.
-ar:fetes:sallama | سَلَّمَ | saluer ; concéder | v | A2 | sallama | يُسَلِّمُ · تَسْلِيمٌ | سَلَّمَ الْوَلَدُ عَلَى ضُيُوفِ أَبِيهِ. | Le garçon a salué les invités de son père.
+ar:fetes:sallama | سَلَّمَ | saluer ; remettre, livrer | v | A2 | sallama | يُسَلِّمُ · تَسْلِيمٌ | سَلَّمَ الْوَلَدُ عَلَى ضُيُوفِ أَبِيهِ. | Le garçon a salué les invités de son père.
 ar:frequence:ihtafala | اِحْتَفَلَ | célébrer, fêter | v | A2 | iḥtafala | يَحْتَفِلُ · اِحْتِفَالٌ | اِحْتَفَلَ الْمُسْلِمُونَ بِالْعِيدِ. | Les musulmans ont fêté l'Aïd.
 ar:frequence:hafl | حَفْلٌ | cérémonie, fête | n | A2 | ḥafl | حَفَلَاتٌ | حَضَرْنَا حَفْلَ الزَّوَاجِ. | Nous avons assisté à la cérémonie de mariage.
 ar:fetes:zawaj | زَوَاجٌ | mariage | n | A2 | zawāj | - | فَرِحَتِ الْعَائِلَةُ بِالزَّوَاجِ. | La famille s'est réjouie du mariage.

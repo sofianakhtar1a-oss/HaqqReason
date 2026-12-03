@@ -1,0 +1,4 @@
+# اِشْتَبَهَ ne veut pas dire « ressembler » (c'est تَشَابَهَ) : il signifie soupçonner (اشتبه فيه) ou être confus (اشتبه الأمر)
+ar:frequence:ishtabaha | fr | soupçonner ; être confus, s'embrouiller
+# اِصْطِنَاعِيٌّ = artificiel, factice ; « prosthétique » est un sens faux (prothèse se dit تَعْوِيضِيٌّ)
+ar:sante:istinaiyy | fr | artificiel, factice

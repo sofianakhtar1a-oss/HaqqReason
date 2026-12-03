@@ -46,7 +46,7 @@ ar:frequence:zada | زَادَ | augmenter, ajouter | v | A1 | zāda | يَزِ�
 ar:frequence:zahara | ظَهَرَ | apparaître | v | A1 | ẓahara | يَظْهَرُ · ظُهُورٌ | ظَهَرَ الْقَمَرُ بَعْدَ الْغُرُوبِ. | La lune est apparue après le coucher du soleil.
 ar:frequence:balagha | بَلَغَ | atteindre, parvenir à ; s'élever à (un montant) | v | A1 | balagha | يَبْلُغُ · بُلُوغٌ | بَلَغَ الْوَلَدُ الْعَاشِرَةَ مِنْ عُمُرِهِ. | Le garçon a atteint l'âge de dix ans.
 ar:frequence:taraha | طَرَحَ | proposer, soumettre, jeter ; soustraire | v | A1 | ṭaraḥa | يَطْرَحُ · طَرْحٌ | طَرَحَ الطَّالِبُ فِكْرَةً جَدِيدَةً فِي الْجَلْسَةِ. | L'étudiant a proposé une idée nouvelle pendant la séance.
-ar:frequence:nataja | نَتَجَ | résulter, naître | v | A1 | nataja | يَنْتُجُ · نُتُوجٌ | نَتَجَ الْحَادِثُ عَنْ سُرْعَةِ السَّائِقِ. | L'accident a résulté de la vitesse du conducteur.
+ar:frequence:nataja | نَتَجَ | résulter, découler | v | A1 | nataja | يَنْتُجُ · نُتُوجٌ | نَتَجَ الْحَادِثُ عَنْ سُرْعَةِ السَّائِقِ. | L'accident a résulté de la vitesse du conducteur.
 ar:frequence:ata | أَتَى | venir | v | A1 | atā | يَأْتِي · إِتْيَانٌ | أَتَى الضَّيْفُ مِنْ بَعِيدٍ. | L'invité est venu de loin.
 ar:frequence:dara | دَارَ | tourner, se dérouler | v | A1 | dāra | يَدُورُ · دَوَرَانٌ | تَدُورُ الْأَرْضُ حَوْلَ الشَّمْسِ. | La Terre tourne autour du soleil.
 ar:verbes:nama | نَامَ | dormir | v | A1 | nāma | يَنَامُ · نَوْمٌ | نَامَ الطِّفْلُ فِي سَرِيرِهِ. | L'enfant a dormi dans son lit.

@@ -173,7 +173,7 @@ ar:frequence:indaidh | عِنْدَئِذٍ | alors, à ce moment-là | adv | A2
 ar:frequence:anif | آنِفًا | tout à l'heure, précédemment | adv | A2 | ānifan | - | ذَكَرْتُ آنِفًا أَنَّ الْوَقْتَ ضَيِّقٌ. | J'ai mentionné tout à l'heure que le temps est court.
 ar:frequence:bi-but | بِبُطْءٍ | lentement | adv | A2 | bi-buṭʾ | - | يَتَكَلَّمُ الشَّيْخُ بِبُطْءٍ لِيَفْهَمَهُ الصِّغَارُ. | Le cheikh parle lentement pour que les petits le comprennent.
 ar:frequence:mutaakhkhir | مُتَأَخِّرًا | tard, en retard | adv | A2 | mutaʾakhkhiran | - | وَصَلَ الْقِطَارُ مُتَأَخِّرًا. | Le train est arrivé en retard.
-ar:frequence:ajal | أَجَلْ | oui, en effet | det | A2 | ajal | - | هَلْ أَنْتَ جَاهِزٌ؟ أَجَلْ، أَنَا جَاهِزٌ. | Es-tu prêt ? Oui, je suis prêt.
+ar:frequence:ajal | أَجَلْ | oui, en effet | adv | A2 | ajal | - | هَلْ أَنْتَ جَاهِزٌ؟ أَجَلْ، أَنَا جَاهِزٌ. | Es-tu prêt ? Oui, je suis prêt.
 ar:frequence:kalla | كَلَّا | non, certes pas | det | A2 | kallā | - | هَلْ سَتَتْرُكُ دِرَاسَتَكَ؟ كَلَّا، لَنْ أَفْعَلَ ذٰلِكَ. | Vas-tu abandonner tes études ? Certainement pas, je ne ferai pas cela.
 ar:frequence:la-siyyama | لَا سِيَّمَا | surtout, notamment | conj | A2 | lā siyyamā | - | أُحِبُّ الْفَوَاكِهَ، لَا سِيَّمَا التُّفَّاحَ. | J'aime les fruits, surtout les pommes.
 ar:frequence:ada | عَدَا | excepté | prep | A2 | ʿadā | - | حَضَرَ الطُّلَّابُ جَمِيعًا عَدَا وَاحِدًا. | Tous les élèves sont venus, sauf un.
@@ -389,9 +389,9 @@ ar:liaison:atifiyya | عَاطِفِيًّا | affectivement, émotionnellement 
 ar:liaison:maliyya | مَالِيًّا | financièrement | adv | B2 | māliyyā | - | سَاعَدَنِي أَخِي مَالِيًّا. | Mon frère m'a aidé financièrement.
 ar:liaison:qanuniyya | قَانُونِيًّا | légalement, juridiquement | adv | B2 | qānūniyyā | - | هٰذَا الْعَقْدُ صَحِيحٌ قَانُونِيًّا. | Ce contrat est valable légalement.
 ar:liaison:taqniyya | تَقْنِيًّا | techniquement | adv | B2 | taqniyyā | - | الْمُشْكِلَةُ بَسِيطَةٌ تَقْنِيًّا. | Le problème est simple techniquement.
-ar:liaison:bi-ishab | بِإِسْهَابٍ | longuement, en détail | adv | B2 | bi-ishāb | - | تَحَدَّثَ الْوَزِيرُ بِإِسْهَابٍ عَنِ الْمَشْرُوعِ. | Le ministre a parlé longuement du projet.
+ar:liaison:bi-ishab | بِإِسْهَابٍ | longuement, en détail | adv | B2 | bi-is-hāb | - | تَحَدَّثَ الْوَزِيرُ بِإِسْهَابٍ عَنِ الْمَشْرُوعِ. | Le ministre a parlé longuement du projet.
 ar:liaison:bi-lahfa | بِلَهْفَةٍ | fébrilement, avec impatience | adv | B2 | bi-lahfa | - | اِنْتَظَرَ الْأَطْفَالُ الْعِيدَ بِلَهْفَةٍ. | Les enfants ont attendu l'Aïd avec impatience.
-ar:liaison:bi-shakl-mudhish | بِشَكْلٍ مُدْهِشٍ | de façon étonnante, étonnamment | adv | B2 | bi-shakl mudhish | - | تَحَسَّنَتْ حَالَةُ الْمَرِيضِ بِشَكْلٍ مُدْهِشٍ. | L'état du malade s'est amélioré de façon étonnante.
+ar:liaison:bi-shakl-mudhish | بِشَكْلٍ مُدْهِشٍ | de façon étonnante, étonnamment | adv | B2 | bi-shakl mud-hish | - | تَحَسَّنَتْ حَالَةُ الْمَرِيضِ بِشَكْلٍ مُدْهِشٍ. | L'état du malade s'est amélioré de façon étonnante.
 ar:liaison:bi-shakl-munasib | بِشَكْلٍ مُنَاسِبٍ | de façon appropriée, convenablement | adv | B2 | bi-shakl munāsib | - | تَصَرَّفَ الضَّيْفُ بِشَكْلٍ مُنَاسِبٍ. | L'invité s'est comporté de façon appropriée.
 ar:liaison:istinaiyya | اِصْطِنَاعِيًّا | artificiellement | adv | B2 | iṣṭināʿiyyā | - | يُنْتَجُ هٰذَا الْعِطْرُ اصْطِنَاعِيًّا فِي الْمَصْنَعِ. | Ce parfum est fabriqué artificiellement à l'usine.
 ar:liaison:bi-intibah | بِانْتِبَاهٍ | attentivement, avec attention | adv | B2 | bi-intibāh | - | اِسْتَمَعَ الطُّلَّابُ إِلَى الْمُعَلِّمِ بِانْتِبَاهٍ. | Les élèves ont écouté le maître attentivement.
@@ -642,7 +642,7 @@ ar:liaison:bi-la-mubala | بِلَا مُبَالَاةٍ | avec indifférence, 
 ar:liaison:akhlaqiyya | أَخْلَاقِيًّا | éthiquement, moralement | adv | C1 | akhlāqiyyā | - | هٰذَا التَّصَرُّفُ مَرْفُوضٌ أَخْلَاقِيًّا. | Ce comportement est inacceptable sur le plan éthique.
 ar:liaison:bi-sukhriyya | بِسُخْرِيَّةٍ | avec ironie | adv | C1 | bi-sukhriyya | - | اِبْتَسَمَ الْأُسْتَاذُ بِسُخْرِيَّةٍ. | Le professeur a souri avec ironie.
 ar:liaison:dakhiliyya | دَاخِلِيًّا | sur le plan intérieur, en interne | adv | C1 | dākhiliyyā | - | اِزْدَادَ الْإِنْتَاجُ دَاخِلِيًّا. | La production a augmenté sur le plan intérieur.
-ar:liaison:bi-zdira | بِازْدِرَاءٍ | avec mépris, avec dédain ; de façon cynique | adv | C1 | bi-zdirāʾ | - | تَحَدَّثَ عَنِ الْفُقَرَاءِ بِازْدِرَاءٍ. | Il a parlé des pauvres avec mépris.
+ar:liaison:bi-zdira | بِازْدِرَاءٍ | avec mépris, avec dédain | adv | C1 | bi-zdirāʾ | - | تَحَدَّثَ عَنِ الْفُقَرَاءِ بِازْدِرَاءٍ. | Il a parlé des pauvres avec mépris.
 ar:liaison:bi-taassub | بِتَعَصُّبٍ | fanatiquement | adv | C1 | bi-taʿaṣṣub | - | يُشَجِّعُ الْمُشَجِّعُ فَرِيقَهُ بِتَعَصُّبٍ. | Le supporter encourage son équipe avec fanatisme.
 ar:liaison:bi-sura-khariqa | بِصُورَةٍ خَارِقَةٍ | phénoménalement, de façon prodigieuse | adv | C1 | bi-ṣūra khāriqa | - | نَجَحَ الْمَشْرُوعُ بِصُورَةٍ خَارِقَةٍ. | Le projet a réussi de façon phénoménale.
 ar:liaison:infijariyya | اِنْفِجَارِيًّا | de façon explosive | adv | C1 | infijāriyyā | - | اِزْدَادَ عَدَدُ الْمُسْتَخْدِمِينَ انْفِجَارِيًّا. | Le nombre d'utilisateurs a augmenté de façon explosive.

@@ -200,7 +200,7 @@ ar:famille:warith | وَارِثٌ | héritier | n | B2 | wārith | وَرَثَ
 ar:famille:tarbiyat-al-abna | تَرْبِيَةُ الْأَبْنَاءِ | éducation des enfants | n | B2 | tarbiyat al-abnāʾ | - | تَرْبِيَةُ الْأَبْنَاءِ مَسْؤُولِيَّةٌ كَبِيرَةٌ. | Éduquer ses enfants est une grande responsabilité.
 ar:famille:ukhuwwa | أُخُوَّةٌ | fraternité | n | B2 | ukhuwwa | - | تَجْمَعُ الْأُخُوَّةُ بَيْنَ الْمُسْلِمِينَ. | La fraternité unit les musulmans.
 ar:famille:barr | بَارٌّ | pieux envers ses parents, respectueux | adj | B2 | bārr | بَارَّةٌ · بَرَرَةٌ | هُوَ ابْنٌ بَارٌّ بِوَالِدَيْهِ. | C'est un fils respectueux envers ses parents.
-ar:famille:tadlil | تَدْلِيلٌ | fait de dorloter, de gâter (un enfant) | n | B2 | tadlīl | - | تُحِبُّ الْجَدَّةُ تَدْلِيلَ أَحْفَادِهَا. | La grand-mère aime chouchouter ses petits-enfants.
+ar:famille:tadlil | تَدْلِيلٌ | fait de dorloter, de gâter (un enfant) ; argumentation | n | B2 | tadlīl | - | تُحِبُّ الْجَدَّةُ تَدْلِيلَ أَحْفَادِهَا. | La grand-mère aime chouchouter ses petits-enfants.
 ar:famille:sharik-sabiq | شَرِيكٌ سَابِقٌ | ex-partenaire | n | B2 | sharīk sābiq | شُرَكَاءُ سَابِقُونَ | لَا تَتَحَدَّثْ عَنْ شَرِيكِكَ السَّابِقِ أَمَامَ زَوْجَتِكَ. | Ne parle pas de ton ex-partenaire devant ta femme.
 ar:famille:tawassala-ila-hall-wasat | تَوَصَّلَ إِلَى حَلٍّ وَسَطٍ | trouver un compromis, un terrain d'entente | expr | B2 | tawaṣṣala ilā ḥall wasaṭ | - | تَوَصَّلَ الزَّوْجَانِ إِلَى حَلٍّ وَسَطٍ. | Les époux ont trouvé un terrain d'entente.
 ar:famille:hamimiyya | حَمِيمِيَّةٌ | intimité | n | B2 | ḥamīmiyya | - | تَقُومُ الصَّدَاقَةُ عَلَى الثِّقَةِ وَالْحَمِيمِيَّةِ. | L'amitié repose sur la confiance et l'intimité.

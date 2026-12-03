@@ -172,7 +172,7 @@ ar:frequence:maqbul | مَقْبُولٌ | acceptable, accepté | adj | B1 | maq
 ar:frequence:ajib | عَجِيبٌ | étonnant, merveilleux | adj | B1 | ʿajīb | عَجِيبَةٌ | رَأَيْتُ مَنْظَرًا عَجِيبًا. | J'ai vu un spectacle étonnant.
 ar:frequence:tayyib | طَيِّبٌ | bon, agréable | adj | B1 | ṭayyib | طَيِّبَةٌ · طَيِّبُونَ | هٰذَا طَعَامٌ طَيِّبٌ. | C'est une bonne nourriture.
 ar:frequence:murih | مُرِيحٌ | reposant, confortable | adj | B1 | murīḥ | مُرِيحَةٌ | هٰذَا الْكُرْسِيُّ مُرِيحٌ. | Cette chaise est confortable.
-ar:frequence:mafhum | مَفْهُومٌ | compréhensible | adj | B1 | mafhūm | مَفْهُومَةٌ | كَلَامُ الْمُعَلِّمِ مَفْهُومٌ. | Les paroles du professeur sont compréhensibles.
+ar:frequence:mafhum | مَفْهُومٌ | compréhensible ; concept | adj | B1 | mafhūm | مَفْهُومَةٌ | كَلَامُ الْمُعَلِّمِ مَفْهُومٌ. | Les paroles du professeur sont compréhensibles.
 ar:frequence:muakkad | مُؤَكَّدٌ | certain, confirmé | adj | B1 | muʾakkad | مُؤَكَّدَةٌ | الْخَبَرُ مُؤَكَّدٌ مِنْ مَصَادِرَ كَثِيرَةٍ. | La nouvelle est confirmée par de nombreuses sources.
 ar:frequence:muhtamal | مُحْتَمَلٌ | probable | adj | B1 | muḥtamal | مُحْتَمَلَةٌ | مِنَ الْمُحْتَمَلِ أَنْ تُمْطِرَ غَدًا. | Il est probable qu'il pleuve demain.
 ar:frequence:jahiz | جَاهِزٌ | prêt | adj | B1 | jāhiz | جَاهِزَةٌ | الْعَشَاءُ جَاهِزٌ عَلَى الْمَائِدَةِ. | Le dîner est prêt sur la table.
@@ -378,7 +378,7 @@ ar:adjectifs:awwali | أَوَّلِيٌّ | initial, préliminaire | adj | B2 |
 ar:adjectifs:wajiz | وَجِيزٌ | bref, concis | adj | B2 | wajīz | وَجِيزَةٌ | أَلْقَى الْمُدِيرُ كَلِمَةً وَجِيزَةً. | Le directeur a prononcé quelques mots brefs.
 ar:adjectifs:la-yantahi | لَا يَنْتَهِي | interminable, sans fin | adj | B2 | lā yantahī | - | اِنْتَظَرْنَا فِي طَابُورٍ لَا يَنْتَهِي. | Nous avons attendu dans une file interminable.
 ar:adjectifs:musaghghar | مُصَغَّرٌ | miniature, réduit | adj | B2 | muṣaghghar | مُصَغَّرَةٌ | اِشْتَرَى الْوَلَدُ نَمُوذَجًا مُصَغَّرًا لِلسَّيَّارَةِ. | Le garçon a acheté un modèle réduit de voiture.
-ar:adjectifs:wajih | وَجِيهٌ | pertinent, valable | adj | B2 | wajīh | وَجِيهَةٌ | طَرَحَ الطَّالِبُ سُؤَالًا وَجِيهًا. | L'étudiant a posé une question pertinente.
+ar:adjectifs:wajih | وَجِيهٌ | notable, éminent ; pertinent, valable | adj | B2 | wajīh | وَجِيهَةٌ | طَرَحَ الطَّالِبُ سُؤَالًا وَجِيهًا. | L'étudiant a posé une question pertinente.
 ar:adjectifs:ghayr-wadih | غَيْرُ وَاضِحٍ | peu clair, indistinct | adj | B2 | ghayr wāḍiḥ | - | كَانَ الْخَطُّ فِي الْوَرَقَةِ غَيْرَ وَاضِحٍ. | L'écriture sur la feuille n'était pas claire.
 ar:adjectifs:tadriji | تَدْرِيجِيٌّ | progressif, graduel | adj | B2 | tadrījī | تَدْرِيجِيَّةٌ | نَلْحَظُ تَحَسُّنًا تَدْرِيجِيًّا فِي الْحَالَةِ. | Nous constatons une amélioration progressive de l'état.
 ar:adjectifs:taqribi | تَقْرِيبِيٌّ | approximatif | adj | B2 | taqrībī | تَقْرِيبِيَّةٌ | هٰذَا عَدَدٌ تَقْرِيبِيٌّ فَقَطْ. | Ce n'est qu'un nombre approximatif.
@@ -615,7 +615,7 @@ ar:adjectifs:mufrit | مُفْرِطٌ | excessif | adj | C1 | mufriṭ | مُف
 ar:adjectifs:salih-lil-akl | صَالِحٌ لِلْأَكْلِ | comestible | adj | C1 | ṣāliḥ lil-akl | صَالِحَةٌ لِلْأَكْلِ | هٰذَا الْفِطْرُ صَالِحٌ لِلْأَكْلِ. | Ce champignon est comestible.
 ar:adjectifs:ghayr-salih-lil-akl | غَيْرُ صَالِحٍ لِلْأَكْلِ | immangeable, non comestible | adj | C1 | ghayr ṣāliḥ lil-akl | غَيْرُ صَالِحَةٍ لِلْأَكْلِ | الْخُبْزُ الْعَفِنُ غَيْرُ صَالِحٍ لِلْأَكْلِ. | Le pain moisi est immangeable.
 ar:adjectifs:ghayr-insani | غَيْرُ إِنْسَانِيٍّ | inhumain | adj | C1 | ghayr insānī | غَيْرُ إِنْسَانِيَّةٍ | رَفَضْنَا مُعَامَلَةً غَيْرَ إِنْسَانِيَّةٍ. | Nous avons refusé un traitement inhumain.
-ar:adjectifs:qutri | قُطْرِيٌّ | diagonal | adj | C1 | quṭrī | قُطْرِيَّةٌ | رَسَمَ الْمُعَلِّمُ خَطًّا قُطْرِيًّا فِي الْمُرَبَّعِ. | Le professeur a tracé une ligne diagonale dans le carré.
+ar:adjectifs:qutri | قُطْرِيٌّ | national, régional (d'un pays) ; diagonal | adj | C1 | quṭrī | قُطْرِيَّةٌ | رَسَمَ الْمُعَلِّمُ خَطًّا قُطْرِيًّا فِي الْمُرَبَّعِ. | Le professeur a tracé une ligne diagonale dans le carré.
 ar:adjectifs:amthal | أَمْثَلُ | optimal, idéal | adj | C1 | amthal | مُثْلَى | اِخْتَرْنَا الطَّرِيقَةَ الْمُثْلَى لِلْحَلِّ. | Nous avons choisi la méthode optimale pour la solution.
 ar:adjectifs:jar | جَارٍ | en cours | adj | C1 | jār | جَارِيَةٌ | تَسِيرُ الْأَعْمَالُ الْجَارِيَةُ حَسَبَ الْخُطَّةِ. | Les travaux en cours avancent selon le plan.
 ar:adjectifs:muhaymin | مُهَيْمِنٌ | dominant | adj | C1 | muhaymin | مُهَيْمِنَةٌ · مُهَيْمِنُونَ | الْعَرَبِيَّةُ هِيَ اللُّغَةُ الْمُهَيْمِنَةُ فِي الْمِنْطَقَةِ. | L'arabe est la langue dominante dans la région.
@@ -653,7 +653,7 @@ ar:adjectifs:mail-ila-l-humra | مَائِلٌ إِلَى الْحُمْرَةِ
 ar:adjectifs:mail-ila-s-sufra | مَائِلٌ إِلَى الصُّفْرَةِ | jaunâtre | adj | C1 | māʾil ilā ṣ-ṣufra | مَائِلَةٌ إِلَى الصُّفْرَةِ | أَوْرَاقُ الشَّجَرَةِ مَائِلَةٌ إِلَى الصُّفْرَةِ. | Les feuilles de l'arbre sont jaunâtres.
 ar:adjectifs:qabil-lil-idara | قَابِلٌ لِلْإِدَارَةِ | gérable | adj | C1 | qābil lil-idāra | قَابِلَةٌ لِلْإِدَارَةِ | الْمَشْرُوعُ صَغِيرٌ وَقَابِلٌ لِلْإِدَارَةِ. | Le projet est petit et gérable.
 ar:adjectifs:ghayr-qabil-lil-idara | غَيْرُ قَابِلٍ لِلْإِدَارَةِ | ingérable | adj | C1 | ghayr qābil lil-idāra | غَيْرُ قَابِلَةٍ لِلْإِدَارَةِ | صَارَتِ الْمُشْكِلَةُ غَيْرَ قَابِلَةٍ لِلْإِدَارَةِ. | Le problème est devenu ingérable.
-ar:adjectifs:qabil-lit-tahdid | قَابِلٌ لِلتَّحْدِيدِ | identifiable | adj | C1 | qābil lit-taḥdīd | قَابِلَةٌ لِلتَّحْدِيدِ | الْمَصْدَرُ قَابِلٌ لِلتَّحْدِيدِ بِسُهُولَةٍ. | La source est facilement identifiable.
+ar:adjectifs:qabil-lit-tahdid | قَابِلٌ لِلتَّحْدِيدِ | déterminable, identifiable | adj | C1 | qābil lit-taḥdīd | قَابِلَةٌ لِلتَّحْدِيدِ | الْمَصْدَرُ قَابِلٌ لِلتَّحْدِيدِ بِسُهُولَةٍ. | La source est facilement identifiable.
 ar:adjectifs:munhik | مُنْهِكٌ | exténuant, éreintant | adj | C1 | munhik | مُنْهِكَةٌ | كَانَ الطَّرِيقُ طَوِيلًا وَمُنْهِكًا. | Le chemin était long et éreintant.
 ar:adjectifs:tawdihi | تَوْضِيحِيٌّ | explicatif | adj | C1 | tawḍīḥī | تَوْضِيحِيَّةٌ | رَسَمَ الْمُدَرِّسُ شَكْلًا تَوْضِيحِيًّا. | Le professeur a dessiné un schéma explicatif.
 ar:adjectifs:shabahi | شَبَحِيٌّ | fantomatique | adj | C1 | shabaḥī | شَبَحِيَّةٌ | رَأَيْنَا ظِلًّا شَبَحِيًّا فِي الظَّلَامِ. | Nous avons vu une ombre fantomatique dans l'obscurité.
@@ -665,7 +665,7 @@ ar:adjectifs:binyawi | بِنْيَوِيٌّ | structurel | adj | C1 | binyawī
 ar:adjectifs:ghayr-shakhsi | غَيْرُ شَخْصِيٍّ | impersonnel | adj | C1 | ghayr shakhṣī | غَيْرُ شَخْصِيَّةٍ | كَانَتِ الرِّسَالَةُ غَيْرَ شَخْصِيَّةٍ. | La lettre était impersonnelle.
 ar:adjectifs:ghayr-muqni | غَيْرُ مُقْنِعٍ | peu convaincant | adj | C1 | ghayr muqniʿ | غَيْرُ مُقْنِعَةٍ | كَانَ الدَّلِيلُ غَيْرَ مُقْنِعٍ. | La preuve n'était pas convaincante.
 ar:adjectifs:nahim | نَهِمٌ | vorace, glouton | adj | C1 | nahim | نَهِمَةٌ · نَهِمُونَ | الْأَسَدُ حَيَوَانٌ نَهِمٌ. | Le lion est un animal vorace.
-ar:adjectifs:janaizi | جَنَائِزِيٌّ | macabre, funèbre | adj | C1 | janāʾizī | جَنَائِزِيَّةٌ | كَانَ الْجَوُّ جَنَائِزِيًّا. | L'ambiance était macabre.
+ar:adjectifs:janaizi | جَنَائِزِيٌّ | funèbre, funéraire | adj | C1 | janāʾizī | جَنَائِزِيَّةٌ | كَانَ الْجَوُّ جَنَائِزِيًّا. | L'ambiance était funèbre.
 ar:adjectifs:muhin | مُهِينٌ | dégradant, humiliant | adj | C1 | muhīn | مُهِينَةٌ | رَفَضَ مُعَامَلَةً مُهِينَةً. | Il a refusé un traitement dégradant.
 ar:adjectifs:muh | مُوحٍ | évocateur, qui rappelle | adj | C1 | mūḥ | مُوحِيَةٌ | لِلَّوْحَةِ عُنْوَانٌ مُوحٍ. | Le tableau a un titre évocateur.
 ar:adjectifs:ghazir-al-intaj | غَزِيرُ الْإِنْتَاجِ | prolifique | adj | C1 | ghazīr al-intāj | غَزِيرَةُ الْإِنْتَاجِ | هُوَ كَاتِبٌ غَزِيرُ الْإِنْتَاجِ. | C'est un écrivain prolifique.
@@ -897,7 +897,7 @@ ar:adjectifs:qabil-li-t-tatabbu | قَابِلٌ لِلتَّتَبُّعِ | tr
 ar:adjectifs:mutaaddid-al-abad | مُتَعَدِّدُ الْأَبْعَادِ | multidimensionnel | adj | C2 | mutaʿaddid al-abʿād | مُتَعَدِّدَةُ الْأَبْعَادِ | الْفَقْرُ مُشْكِلَةٌ مُتَعَدِّدَةُ الْأَبْعَادِ. | La pauvreté est un problème multidimensionnel.
 ar:adjectifs:zujaji | زُجَاجِيٌّ | vitreux, de verre | adj | C2 | zujājī | زُجَاجِيَّةٌ | نَظَرَ إِلَيْنَا بِعَيْنَيْنِ زُجَاجِيَّتَيْنِ. | Il nous a regardés avec des yeux vitreux.
 ar:adjectifs:ghariq-fi | غَارِقٌ فِي | inondé de, noyé dans | adj | C2 | ghāriq fī | غَارِقَةٌ فِي | كَانَتِ الْأَسْوَاقُ غَارِقَةً فِي السِّلَعِ الرَّخِيصَةِ. | Les marchés regorgeaient de marchandises bon marché.
-ar:adjectifs:mustahjan | مُسْتَهْجَنٌ | inadmissible, répugnant | adj | C2 | mustahjan | مُسْتَهْجَنَةٌ | هٰذَا سُلُوكٌ مُسْتَهْجَنٌ فِي حَقِّ الضُّيُوفِ. | C'est une conduite inadmissible envers les invités.
+ar:adjectifs:mustahjan | مُسْتَهْجَنٌ | choquant, réprouvé, inconvenant | adj | C2 | mustahjan | مُسْتَهْجَنَةٌ | هٰذَا سُلُوكٌ مُسْتَهْجَنٌ فِي حَقِّ الضُّيُوفِ. | C'est une conduite inadmissible envers les invités.
 ar:adjectifs:mughal | مُغَالٍ | exagéré, outrancier | adj | C2 | mughāl | مُغَالِيَةٌ | طَلَبَ التَّاجِرُ سِعْرًا مُغَالِيًا. | Le commerçant a demandé un prix outrancier.
 ar:adjectifs:shahwani | شَهْوَانِيٌّ | sensuel, voluptueux | adj | C2 | shahwānī | شَهْوَانِيَّةٌ | حَذَّرَ الْوَاعِظُ مِنَ الْمَيْلِ الشَّهْوَانِيِّ. | Le prédicateur a mis en garde contre le penchant sensuel.
 ar:adjectifs:ihtirazi | اِحْتِرَازِيٌّ | de prudence, préventif | adj | C2 | iḥtirāzī | اِحْتِرَازِيَّةٌ | اِتَّخَذَتِ الْمَدْرَسَةُ إِجْرَاءً احْتِرَازِيًّا. | L'école a pris une mesure de précaution.

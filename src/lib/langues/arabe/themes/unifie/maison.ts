@@ -39,7 +39,7 @@ ar:maison:sarraha-sharah | سَرَّحَ شَعْرَهُ | se coiffer, se peig
 ar:maison:shahada-at-tilfaz | شَاهَدَ التِّلْفَازَ | regarder la télé | expr | A1 | shāhada at-tilfāz | - | نُشَاهِدُ التِّلْفَازَ بَعْدَ الْعَشَاءِ. | Nous regardons la télévision après le dîner.
 ar:frequence:adah | أَدَاةٌ | outil, instrument | n | A2 | adāh | أَدَوَاتٌ | أَحْتَاجُ إِلَى أَدَاةٍ لِفَتْحِ الصُّنْدُوقِ. | J'ai besoin d'un outil pour ouvrir la caisse.
 ar:frequence:jihaz | جِهَازٌ | appareil, dispositif | n | A2 | jihāz | أَجْهِزَةٌ | هٰذَا الْجِهَازُ جَدِيدٌ. | Cet appareil est neuf.
-ar:maison:sath | سَطْحٌ | toit, terrasse | n | A2 | saṭḥ | أَسْطُحٌ · سُطُوحٌ | نَنْشُرُ الْغَسِيلَ عَلَى السَّطْحِ. | Nous étendons le linge sur le toit.
+ar:maison:sath | سَطْحٌ | surface ; toit, terrasse | n | A2 | saṭḥ | أَسْطُحٌ · سُطُوحٌ | نَنْشُرُ الْغَسِيلَ عَلَى السَّطْحِ. | Nous étendons le linge sur le toit.
 ar:frequence:sala | صَالَةٌ | salle, salon | n | A2 | ṣāla | صَالَاتٌ | جَلَسْنَا فِي صَالَةِ الْبَيْتِ. | Nous nous sommes assis dans le salon de la maison.
 ar:maison:ardiyya | أَرْضِيَّةٌ | sol | n | A2 | arḍiyya | أَرْضِيَّاتٌ | الْأَرْضِيَّةُ نَظِيفَةٌ. | Le sol est propre.
 ar:maison:tabiq | طَابِقٌ | étage | n | A2 | ṭābiq | طَوَابِقُ | غُرْفَتِي فِي الطَّابِقِ الثَّانِي. | Ma chambre est au deuxième étage.
@@ -106,7 +106,7 @@ ar:maison:hadiqa-khalfiyya | حَدِيقَةٌ خَلْفِيَّةٌ | jardin 
 ar:maison:raff-al-kutub | رَفُّ الْكُتُبِ | étagère à livres | n | A2 | raff al-kutub | - | اِشْتَرَى أَبِي رَفَّ الْكُتُبِ مِنَ السُّوقِ. | Mon père a acheté l'étagère à livres au marché.
 ar:maison:misbah-al-maktab | مِصْبَاحُ الْمَكْتَبِ | lampe de bureau | n | A2 | miṣbāḥ al-maktab | - | أَشْعَلْتُ مِصْبَاحَ الْمَكْتَبِ لِأُذَاكِرَ. | J'ai allumé la lampe de bureau pour réviser.
 ar:maison:tasrih-ash-shar | تَسْرِيحُ الشَّعْرِ | se coiffer, coiffure | expr | A2 | tasrīḥ ash-shaʿr | - | تَسْرِيحُ الشَّعْرِ يَأْخُذُ مِنْهَا وَقْتًا طَوِيلًا. | Se coiffer lui prend beaucoup de temps.
-ar:maison:qass-ash-shar | قَصُّ الشَّعْرِ | se faire couper les cheveux | expr | A2 | qaṣṣ ash-shaʿr | - | يَذْهَبُ أَبِي إِلَى الْحَلَّاقِ لِقَصِّ الشَّعْرِ. | Mon père va chez le coiffeur pour se faire couper les cheveux.
+ar:maison:qass-ash-shar | قَصُّ الشَّعْرِ | coupe de cheveux, fait de se faire couper les cheveux | n | A2 | qaṣṣ ash-shaʿr | - | يَذْهَبُ أَبِي إِلَى الْحَلَّاقِ لِقَصِّ الشَّعْرِ. | Mon père va chez le coiffeur pour se faire couper les cheveux.
 ar:maison:khal-al-malabis | خَلْعُ الْمَلَابِسِ | se déshabiller | expr | A2 | khalʿ al-malābis | - | بَعْدَ خَلْعِ الْمَلَابِسِ دَخَلَ الْحَمَّامَ. | Après s'être déshabillé, il est entré dans la salle de bain.
 ar:maison:mughadara-al-bayt | مُغَادَرَةُ الْبَيْتِ | quitter la maison | expr | A2 | mughādara al-bayt | - | مُغَادَرَةُ الْبَيْتِ مُبَكِّرًا تُجَنِّبُنَا الزِّحَامَ. | Quitter la maison tôt nous évite les embouteillages.
 ar:maison:asis | أَصِيصٌ | pot de fleurs | n | A2 | aṣīṣ | - | زَرَعَتِ الْجَدَّةُ النَّعْنَاعَ فِي أَصِيصٍ. | La grand-mère a planté de la menthe dans un pot.
@@ -267,7 +267,7 @@ ar:maison:jazzaza-al-ushb | جَزَّازَةُ الْعُشْبِ | tondeuse �
 ar:maison:silk-tamdid | سِلْكُ تَمْدِيدٍ | rallonge électrique | n | B1 | silk tamdīd | - | وَصَلْتُ الْمِصْبَاحَ بِسِلْكِ تَمْدِيدٍ. | J'ai branché la lampe à une rallonge.
 ar:maison:maqbas | مَقْبَسٌ | prise de courant | n | B1 | maqbas | مَقَابِسُ | أَدْخَلْتُ الشَّاحِنَ فِي الْمَقْبَسِ. | J'ai branché le chargeur dans la prise.
 ar:maison:qarura | قَارُورَةٌ | flacon, bouteille | n | B1 | qārūra | قَوَارِيرُ | تَحْتَوِي الْقَارُورَةُ عَلَى مَاءِ الْوَرْدِ. | Le flacon contient de l'eau de rose.
-ar:maison:radha | رَدْهَةٌ | hall d'entrée | n | B1 | radha | رَدَهَاتٌ | اِنْتَظَرَنَا الضَّيْفُ فِي رَدْهَةِ الْفُنْدُقِ. | L'invité nous a attendus dans le hall de l'hôtel.
+ar:maison:radha | رَدْهَةٌ | hall d'entrée | n | B1 | rad-ha | رَدَهَاتٌ | اِنْتَظَرَنَا الضَّيْفُ فِي رَدْهَةِ الْفُنْدُقِ. | L'invité nous a attendus dans le hall de l'hôtel.
 ar:maison:fina | فِنَاءٌ | cour intérieure | n | B1 | fināʾ | أَفْنِيَةٌ | يَلْعَبُ الْأَطْفَالُ فِي فِنَاءِ الْبَيْتِ. | Les enfants jouent dans la cour de la maison.
 ar:maison:maghsalat-malabis | مَغْسَلَةُ مَلَابِسَ | laverie | n | B1 | maghsalat malābis | - | غَسَلْتُ الْأَغْطِيَةَ فِي مَغْسَلَةِ مَلَابِسَ. | J'ai lavé les couvertures à la laverie.
 ar:maison:fanus | فَانُوسٌ | lanterne | n | B1 | fānūs | فَوَانِيسُ | عَلَّقَ الْوَلَدُ فَانُوسًا فِي الشُّرْفَةِ. | Le garçon a accroché une lanterne au balcon.
@@ -480,7 +480,7 @@ ar:maison:rashsha-bi-al-khurtum | رَشَّ بِالْخُرْطُومِ | arro
 ar:maison:lami-min-an-nazafa | لَامِعٌ مِنَ النَّظَافَةِ | étincelant de propreté | adj | B2 | lāmiʿ min an-naẓāfa | - | كَانَ الْمَطْبَخُ لَامِعًا مِنَ النَّظَافَةِ. | La cuisine était étincelante de propreté.
 ar:maison:lusyun | لُوسْيُونٌ | lotion | n | B2 | lūsyūn | - | وَضَعَتِ الْمَرْأَةُ لُوسْيُونًا عَلَى وَجْهِهَا. | La femme a mis de la lotion sur son visage.
 ar:maison:al-inaya-bi-al-bashara | الْعِنَايَةُ بِالْبَشَرَةِ | soins de la peau | expr | B2 | al-ʿināya bi-al-bashara | - | تَبْدَأُ الْعِنَايَةُ بِالْبَشَرَةِ بِغَسْلِ الْوَجْهِ. | Les soins de la peau commencent par le lavage du visage.
-ar:maison:alat-hilaqa-kahrabaiyya | آلَةُ حِلَاقَةٍ كَهْرَبَائِيَّةٌ | rasoir électrique | expr | B2 | ālat ḥilāqa kahrabāʾiyya | - | اِشْتَرَى لِي أَخِي آلَةَ حِلَاقَةٍ كَهْرَبَائِيَّةً. | Mon frère m'a acheté un rasoir électrique.
+ar:maison:alat-hilaqa-kahrabaiyya | آلَةُ حِلَاقَةٍ كَهْرَبَائِيَّةٌ | rasoir électrique | n | B2 | ālat ḥilāqa kahrabāʾiyya | - | اِشْتَرَى لِي أَخِي آلَةَ حِلَاقَةٍ كَهْرَبَائِيَّةً. | Mon frère m'a acheté un rasoir électrique.
 ar:maison:milqat-al-hawajib | مِلْقَطُ الْحَوَاجِبِ | pince à épiler | expr | B2 | milqaṭ al-ḥawājib | - | نَتَفَتِ الْفَتَاةُ شَعْرَةً بِمِلْقَطِ الْحَوَاجِبِ. | La fille a arraché un poil avec la pince à épiler.
 ar:maison:sabuni | صَابُونِيٌّ | savonneux | adj | B2 | ṣābūnī | صَابُونِيَّةٌ | غَسَلْتُ الْأَطْبَاقَ بِمَاءٍ صَابُونِيٍّ. | J'ai lavé les assiettes avec de l'eau savonneuse.
 ar:maison:mulammi-al-athath | مُلَمِّعُ الْأَثَاثِ | encaustique, produit pour les meubles | expr | B2 | mulammiʿ al-athāth | - | مَسَحَ الْعَامِلُ الْمَكْتَبَ بِمُلَمِّعِ الْأَثَاثِ. | L'ouvrier a frotté le bureau avec du produit pour les meubles.

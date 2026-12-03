@@ -70,7 +70,7 @@ ar:sport:musaraa | مُصَارَعَةٌ | lutte | n | A2 | muṣāraʿa | - | 
 ar:sport:adda | عَدَّاءٌ | coureur | n | A2 | ʿaddāʾ | عَدَّاؤُونَ | اِنْطَلَقَ الْعَدَّاءُ مِنْ خَطِّ الْبِدَايَةِ. | Le coureur est parti de la ligne de départ.
 ar:sport:mutasabiq | مُتَسَابِقٌ | concurrent, coureur | n | A2 | mutasābiq | مُتَسَابِقُونَ | فَازَ الْمُتَسَابِقُ الْأَوَّلُ بِالْجَائِزَةِ. | Le premier concurrent a remporté le prix.
 ar:sport:mudafi | مُدَافِعٌ | défenseur | n | A2 | mudāfiʿ | مُدَافِعُونَ | وَقَفَ الْمُدَافِعُ أَمَامَ الْمُهَاجِمِ. | Le défenseur s'est placé devant l'attaquant.
-ar:sport:hidha-tazalluj | حِذَاءُ تَزَلُّجٍ | patins à glace | n | A2 | ḥidhāʾ tazalluj | أَحْذِيَةُ تَزَلُّجٍ | يَلْبَسُ الْوَلَدُ حِذَاءَ التَّزَلُّجِ عَلَى الْجَلِيدِ. | Le garçon met ses patins pour aller sur la glace.
+ar:sport:hidha-tazalluj | حِذَاءُ تَزَلُّجٍ عَلَى الْجَلِيدِ | patins à glace | n | A2 | ḥidhāʾ tazalluj ʿalā al-jalīd | أَحْذِيَةُ تَزَلُّجٍ عَلَى الْجَلِيدِ | يَلْبَسُ الْوَلَدُ حِذَاءَ التَّزَلُّجِ عَلَى الْجَلِيدِ. | Le garçon met ses patins pour aller sur la glace.
 ar:sport:darraj | دَرَّاجٌ | cycliste | n | A2 | darrāj | دَرَّاجُونَ | سَبَقَ الدَّرَّاجُ جَمِيعَ الْمُتَسَابِقِينَ. | Le cycliste a devancé tous les concurrents.
 ar:sport:raya | رَايَةٌ | drapeau, fanion | n | A2 | rāya | رَايَاتٌ | رَفَعَ الْأَطْفَالُ الرَّايَةَ فِي الْمَلْعَبِ. | Les enfants ont levé le drapeau dans le stade.
 ar:sport:ulimbi | أُولِمْبِيٌّ | olympique | adj | A2 | ūlimbī | أُولِمْبِيَّةٌ · أُولِمْبِيُّونَ | يَحْلُمُ الْعَدَّاءُ بِالْفَوْزِ فِي الْأَلْعَابِ الْأُولِمْبِيَّةِ. | Le coureur rêve de gagner aux Jeux olympiques.
@@ -339,7 +339,7 @@ ar:sport:sabaqa-bi-fariq-dail | سَبَقَ بِفَارِقٍ ضَئِيلٍ |
 ar:sport:qama-bi-at-taskhin | قَامَ بِالتَّسْخِينِ | s'échauffer | expr | C1 | qāma bi at-taskhīn | - | قَامَ اللَّاعِبُونَ بِالتَّسْخِينِ قَبْلَ الْمُبَارَاةِ. | Les joueurs se sont échauffés avant le match.
 ar:sport:bahlawani | بَهْلَوَانِيٌّ | acrobatique | adj | C2 | bahlawānī | بَهْلَوَانِيَّةٌ · بَهْلَوَانِيُّونَ | قَامَ اللَّاعِبُ بِحَرَكَةٍ بَهْلَوَانِيَّةٍ مُدْهِشَةٍ. | Le joueur a fait un mouvement acrobatique étonnant.
 ar:sport:qat-al-kura | قَطْعُ الْكُرَةِ | interception (du ballon) | n | C2 | qaṭʿ al-kura | - | نَجَحَ الْمُدَافِعُ فِي قَطْعِ الْكُرَةِ. | Le défenseur a réussi l'interception.
-ar:sport:ahbata | أَهْبَطَ | reléguer (dans une division inférieure) | v | C2 | ahbaṭa | يُهْبِطُ · إِهْبَاطٌ | أَهْبَطَتِ الْهَزِيمَةُ الْفَرِيقَ إِلَى الدَّرَجَةِ الثَّانِيَةِ. | La défaite a relégué l'équipe en deuxième division.
+ar:sport:ahbata | أَهْبَطَ | faire descendre ; reléguer (dans une division inférieure) | v | C2 | ahbaṭa | يُهْبِطُ · إِهْبَاطٌ | أَهْبَطَتِ الْهَزِيمَةُ الْفَرِيقَ إِلَى الدَّرَجَةِ الثَّانِيَةِ. | La défaite a relégué l'équipe en deuxième division.
 ar:sport:alab-bahlawaniyya | أَلْعَابٌ بَهْلَوَانِيَّةٌ | acrobaties | n | C2 | alʿāb bahlawāniyya | - | شَاهَدْنَا أَلْعَابًا بَهْلَوَانِيَّةً فِي السِّيرْكِ. | Nous avons vu des acrobaties au cirque.
 ar:sport:al-wazn-al-mutawassit | الْوَزْنُ الْمُتَوَسِّطُ | poids moyen (boxe) | n | C2 | al-wazn al-mutawassiṭ | - | يَنْتَمِي الْمُلَاكِمُ إِلَى فِئَةِ الْوَزْنِ الْمُتَوَسِّطِ. | Le boxeur appartient à la catégorie des poids moyens.
 ar:sport:sibaq-al-qawarib | سِبَاقُ الْقَوَارِبِ | régate, course de bateaux | n | C2 | sibāq al-qawārib | - | يُقَامُ سِبَاقُ الْقَوَارِبِ كُلَّ صَيْفٍ. | La régate a lieu chaque été.

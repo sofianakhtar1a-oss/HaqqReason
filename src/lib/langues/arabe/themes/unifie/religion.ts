@@ -156,7 +156,7 @@ ar:frequence:hamd | حَمْدٌ | louange | n | B1 | ḥamd | - | نَبْدَ�
 ar:frequence:waliyy | وَلِيٌّ | tuteur, ami de Dieu, saint | n | B1 | walī | أَوْلِيَاءُ | حَضَرَ وَلِيُّ التِّلْمِيذِ إِلَى الْمَدْرَسَةِ. | Le tuteur de l'élève est venu à l'école.
 ar:frequence:itiqad | اِعْتِقَادٌ | conviction, fait de croire | n | B1 | iʿtiqād | اِعْتِقَادَاتٌ | نَحْتَرِمُ اعْتِقَادَ كُلِّ إِنْسَانٍ. | Nous respectons la croyance de chaque personne.
 ar:frequence:ajal-terme | أَجَلٌ | terme, échéance, heure de la mort | n | B1 | ajal | آجَالٌ | لِكُلِّ إِنْسَانٍ أَجَلٌ مَعْلُومٌ. | Chaque être humain a un terme fixé.
-ar:frequence:jaza | جَزَاءٌ | rétribution, récompense | n | B1 | jazāʾ | - | جَزَاءُ الْإِحْسَانِ الْإِحْسَانُ. | La récompense du bien est le bien.
+ar:frequence:jaza | جَزَاءٌ | rétribution (récompense ou sanction) | n | B1 | jazāʾ | - | جَزَاءُ الْإِحْسَانِ الْإِحْسَانُ. | La récompense du bien est le bien.
 ar:frequence:hidaya | هِدَايَةٌ | guidance | n | B1 | hidāya | - | نَسْأَلُ اللّٰهَ الْهِدَايَةَ. | Nous demandons à Dieu la guidance.
 ar:frequence:nubuwwa | نُبُوَّةٌ | prophétie | n | B1 | nubuwwa | نُبُوَّاتٌ | خُتِمَتِ النُّبُوَّةُ بِمُحَمَّدٍ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ. | La prophétie a été scellée par Muhammad, que la prière et la paix de Dieu soient sur lui.
 ar:frequence:mujiza | مُعْجِزَةٌ | miracle | n | B1 | muʿjiza | مُعْجِزَاتٌ | الْقُرْآنُ مُعْجِزَةُ النَّبِيِّ الْخَالِدَةُ. | Le Coran est le miracle éternel du Prophète.
@@ -243,7 +243,7 @@ ar:frequence:mashia | مَشِيئَةٌ | volonté (divine) | n | B2 | mashīʾ
 ar:frequence:khushu | خُشُوعٌ | recueillement | n | B2 | khushūʿ | - | يُصَلِّي الْمُؤْمِنُ بِخُشُوعٍ. | Le croyant prie avec recueillement.
 ar:frequence:tawakkul | تَوَكُّلٌ | confiance en Dieu | n | B2 | tawakkul | - | التَّوَكُّلُ عَلَى اللّٰهِ يَمْنَحُ الْقَلْبَ سَكِينَةً. | S'en remettre à Dieu donne au cœur la sérénité.
 ar:frequence:zuhd | زُهْدٌ | renoncement | n | B2 | zuhd | - | عَاشَ الْعَالِمُ فِي زُهْدٍ وَتَوَاضُعٍ. | Le savant a vécu dans le renoncement et l'humilité.
-ar:frequence:takbir | تَكْبِيرٌ | formule « Allahou akbar » ; agrandissement ; grossissement, agrandissement | n | B2 | takbīr | تَكْبِيرَاتٌ | يَبْدَأُ الْمُصَلِّي الصَّلَاةَ بِالتَّكْبِيرِ. | Le fidèle commence la prière par le takbîr.
+ar:frequence:takbir | تَكْبِيرٌ | agrandissement, grossissement ; takbīr (formule « Allahou akbar ») | n | B2 | takbīr | تَكْبِيرَاتٌ | يَبْدَأُ الْمُصَلِّي الصَّلَاةَ بِالتَّكْبِيرِ. | Le fidèle commence la prière par le takbîr.
 ar:frequence:manasik | مَنَاسِكُ | rites (du pèlerinage) | n | B2 | manāsik | - | تَعَلَّمَ الْحُجَّاجُ مَنَاسِكَ الْحَجِّ. | Les pèlerins ont appris les rites du pèlerinage.
 ar:frequence:kaffara | كَفَّارَةٌ | expiation | n | B2 | kaffāra | كَفَّارَاتٌ | كَفَّارَةُ الْيَمِينِ إِطْعَامُ عَشَرَةِ مَسَاكِينَ. | L'expiation du serment consiste à nourrir dix pauvres.
 ar:frequence:nadhr | نَذْرٌ | vœu | n | B2 | nadhr | نُذُورٌ | وَفَّى الرَّجُلُ بِنَذْرِهِ. | L'homme a tenu son vœu.
@@ -253,7 +253,7 @@ ar:frequence:mushrik | مُشْرِكٌ | associateur, polythéiste | n | B2 | m
 ar:frequence:qudwa | قُدْوَةٌ | modèle à suivre | n | B2 | qudwa | - | الْأَبُ قُدْوَةٌ لِأَوْلَادِهِ. | Le père est un modèle pour ses enfants.
 ar:frequence:imama | إِمَامَةٌ | imamat, direction de la prière | n | B2 | imāma | - | تَوَلَّى الشَّيْخُ إِمَامَةَ الْمَسْجِدِ. | Le cheikh a pris en charge la direction de la prière à la mosquée.
 ar:frequence:furu | فُرُوعٌ | branches, ramifications | n | B2 | furūʿ | - | لِلشَّجَرَةِ فُرُوعٌ كَثِيرَةٌ. | L'arbre a de nombreuses branches.
-ar:frequence:sanad | سَنَدٌ | chaîne de transmission, appui | n | B2 | sanad | أَسْنَادٌ | سَنَدُ هٰذَا الْحَدِيثِ صَحِيحٌ. | La chaîne de transmission de ce hadith est authentique.
+ar:frequence:sanad | سَنَدٌ | appui, soutien ; chaîne de transmission (hadith) | n | B2 | sanad | أَسْنَادٌ | سَنَدُ هٰذَا الْحَدِيثِ صَحِيحٌ. | La chaîne de transmission de ce hadith est authentique.
 ar:frequence:khalas | خَلَاصٌ | salut, délivrance | n | B2 | khalāṣ | - | وَجَدَ الْأَسِيرُ الْخَلَاصَ أَخِيرًا. | Le prisonnier a enfin trouvé la délivrance.
 ar:religion:silat-ar-rahim | صِلَةُ الرَّحِمِ | maintien des liens de parenté | n | B2 | ṣilat ar-raḥim | - | صِلَةُ الرَّحِمِ وَاجِبَةٌ فِي الْإِسْلَامِ. | Maintenir les liens de parenté est un devoir en islam.
 ar:religion:basmala | بَسْمَلَ | dire « bismillah » | v | B2 | basmala | يُبَسْمِلُ · بَسْمَلَةٌ | بَسْمَلَ الْوَلَدُ قَبْلَ الْأَكْلِ. | Le garçon a dit « bismillah » avant de manger.
@@ -378,7 +378,7 @@ ar:religion:mamudiyya | مَعْمُودِيَّةٌ | baptême | n | C1 | maʿm
 ar:religion:qiddis | قِدِّيسٌ | saint (dans le christianisme) | n | C1 | qiddīs | قِدِّيسُونَ | تَحْمِلُ هٰذِهِ الْكَنِيسَةُ اسْمَ قِدِّيسٍ قَدِيمٍ. | Cette église porte le nom d'un ancien saint.
 ar:religion:taabbada | تَعَبَّدَ | s'adonner à l'adoration | v | C1 | taʿabbada | يَتَعَبَّدُ · تَعَبُّدٌ | يَتَعَبَّدُ الرَّجُلُ فِي اللَّيْلِ. | L'homme s'adonne à l'adoration pendant la nuit.
 ar:frequence:ibtahala | اِبْتَهَلَ | supplier | v | C2 | ibtahala | يَبْتَهِلُ · اِبْتِهَالٌ | اِبْتَهَلَ الْعَبْدُ إِلَى رَبِّهِ. | Le serviteur a supplié son Seigneur.
-ar:frequence:ihtasaba | اِحْتَسَبَ | escompter la récompense divine | v | C2 | iḥtasaba | يَحْتَسِبُ · اِحْتِسَابٌ | اِحْتَسَبَ الصَّابِرُ أَجْرَهُ عِنْدَ اللّٰهِ. | Le patient a espéré sa récompense auprès de Dieu.
+ar:frequence:ihtasaba | اِحْتَسَبَ | escompter la récompense de Dieu (pour une épreuve) ; compter, accorder (un but, une faute) | v | C2 | iḥtasaba | يَحْتَسِبُ · اِحْتِسَابٌ | اِحْتَسَبَ الصَّابِرُ أَجْرَهُ عِنْدَ اللّٰهِ. | Le patient a espéré sa récompense auprès de Dieu.
 ar:frequence:inaba | إِنَابَةٌ | retour repentant vers Dieu | n | C2 | ināba | - | تَابَ الرَّجُلُ إِلَى رَبِّهِ فِي إِنَابَةٍ صَادِقَةٍ. | L'homme s'est repenti auprès de son Seigneur dans un retour sincère.
 ar:frequence:qunut | قُنُوتٌ | dévotion, invocation dans la prière | n | C2 | qunūt | - | دَعَا الْإِمَامُ بِالْقُنُوتِ فِي الْوِتْرِ. | L'imam a fait l'invocation du qunût dans le witr.
 ar:frequence:tahmid | تَحْمِيدٌ | louange (alhamdulillah) | n | C2 | taḥmīd | - | قَالَ الْإِمَامُ التَّحْمِيدَ بَعْدَ الرُّكُوعِ. | L'imam a prononcé la louange après l'inclinaison.
@@ -433,7 +433,7 @@ ar:religion:taqsi | طَقْسِيٌّ | liturgique, rituel | adj | C2 | ṭaqs�
 ar:religion:salib | صَلِيبٌ | croix, crucifix | n | C2 | ṣalīb | صُلْبَانٌ | عُلِّقَ صَلِيبٌ كَبِيرٌ عَلَى جِدَارِ الْكَنِيسَةِ. | Un grand crucifix était accroché au mur de l'église.
 ar:religion:babawiyya | بَابَوِيَّةٌ | papauté | n | C2 | bābawiyya | - | اِنْتَقَلَتِ الْبَابَوِيَّةُ إِلَى رُومَا قَدِيمًا. | La papauté s'est établie à Rome autrefois.
 ar:religion:kahina | كَاهِنَةٌ | prêtresse | n | C2 | kāhina | كَاهِنَاتٌ | خَدَمَتِ الْكَاهِنَةُ فِي مَعْبَدِ الْآلِهَةِ الْقَدِيمِ. | La prêtresse servait dans le temple des anciens dieux.
-ar:religion:talim-dini | تَعْلِيمٌ دِينِيٌّ | catéchisme, enseignement religieux | expr | C2 | taʿlīm dīnī | - | حَضَرَ الْأَوْلَادُ دَرْسَ التَّعْلِيمِ الدِّينِيِّ كُلَّ أُسْبُوعٍ. | Les enfants assistaient au catéchisme chaque semaine.
+ar:religion:talim-dini | تَعْلِيمٌ دِينِيٌّ | enseignement religieux | expr | C2 | taʿlīm dīnī | - | حَضَرَ الْأَوْلَادُ دَرْسَ التَّعْلِيمِ الدِّينِيِّ كُلَّ أُسْبُوعٍ. | Les enfants assistaient au catéchisme chaque semaine.
 ar:religion:sawmaa | صَوْمَعَةٌ | ermitage, cellule d'ermite | n | C2 | ṣawmaʿa | صَوَامِعُ | سَكَنَ الرَّاهِبُ فِي صَوْمَعَةٍ عَلَى الْجَبَلِ. | Le moine vivait dans un ermitage sur la montagne.
 ar:religion:kahanuti | كَهَنُوتِيٌّ | sacerdotal | adj | C2 | kahanūtī | كَهَنُوتِيَّةٌ | لَبِسَ الْأُسْقُفُ الثَّوْبَ الْكَهَنُوتِيَّ. | L'évêque a revêtu l'habit sacerdotal.
 ar:religion:risala-rasuliyya | رِسَالَةٌ رَسُولِيَّةٌ | épître | expr | C2 | risāla rasūliyya | رَسَائِلُ رَسُولِيَّةٌ | كَتَبَ الرَّسُولُ رِسَالَةً رَسُولِيَّةً إِلَى الْكَنِيسَةِ. | L'apôtre a écrit une épître à l'Église.

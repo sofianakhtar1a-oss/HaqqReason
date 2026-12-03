@@ -1,0 +1,12 @@
+# تَخْصِيصٌ est l'affectation, l'allocation ; la spécialisation se dit تَخَصُّصٌ (autre fiche)
+ar:frequence:takhsis | fr | affectation, allocation
+# تَثْبِيتُ الْأَسْعَارِ veut aussi dire blocage, gel des prix (sens courant absent)
+ar:economie:tathbit-al-asar | fr | entente sur les prix ; blocage des prix
+# وَتَرٌ : sens courant « corde » absent
+ar:corps:watar | fr | tendon ; corde
+# billion anglais est faux : le trillion anglais vaut mille milliards, soit un billion en français
+ar:nombres:tirilyun | fr | mille milliards (un billion en français)
+# تَسَلْسُلٌ : sens courant « enchaînement, série » absent
+ar:pensee:tasalsul | fr | enchaînement, série ; régression à l'infini
+# تَشْخِيصِيٌّ : sens courant « diagnostique » absent
+ar:arts:tashkhisiyy | fr | figuratif ; diagnostique
