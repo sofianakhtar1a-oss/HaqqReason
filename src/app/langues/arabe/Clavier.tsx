@@ -52,9 +52,9 @@ const SIGNES: { c: string; nom: string }[] = [
   { c: "ُ", nom: "damma" },
   { c: "ْ", nom: "soukoun" },
   { c: "ّ", nom: "chadda" },
-  { c: "ً", nom: "tanwin an" },
-  { c: "ٍ", nom: "tanwin in" },
-  { c: "ٌ", nom: "tanwin oun" },
+  { c: "ً", nom: "tanwīn an" },
+  { c: "ٍ", nom: "tanwīn in" },
+  { c: "ٌ", nom: "tanwīn un" },
 ];
 
 type Champ = HTMLInputElement | HTMLTextAreaElement;

@@ -101,7 +101,7 @@ function AccueilAlphabet({ onOuvrir }: { onOuvrir: Ouvrir }) {
             L&apos;alphabet
           </h2>
           <p className="lg-chapo">
-            Vingt-huit lettres qui s&apos;écrivent de droite à gauche, et autant de sons à placer au bon endroit de la bouche. Pour chacune : son dessin, son nom, son son, et la bouche en coupe qui montre le geste.
+            Vingt-huit lettres, plus la hamza, qui s&apos;écrivent de droite à gauche, et autant de sons à placer au bon endroit de la bouche. Pour chacune : son dessin, son nom, son son, et la bouche en coupe qui montre le geste.
           </p>
         </div>
         <div className="ar-compteur" role="img" aria-label={`${apprises} lettres apprises sur ${LETTRES.length}`}>
@@ -313,7 +313,7 @@ function FicheLettre({ lettre, onOuvrir }: { lettre: Lettre; onOuvrir: Ouvrir })
         </ul>
         <ul className="ar-badges">
           {!lettre.lieeApres && lettre.id !== "hamza" && <li>Ne se lie jamais à la lettre suivante</li>}
-          {lettre.id !== "alif" && lettre.id !== "hamza" && <li>{lettre.solaire ? "Lettre solaire : الـ s'efface devant elle (الشَّمْسُ)" : "Lettre lunaire : on prononce الْـ devant elle (الْقَمَرُ)"}</li>}
+          {lettre.id !== "alif" && lettre.id !== "hamza" && <li>{lettre.solaire ? "Lettre solaire : le lām de الـ s'efface devant elle (الشَّمْسُ)" : "Lettre lunaire : le lām de الْـ se prononce devant elle (الْقَمَرُ)"}</li>}
         </ul>
       </section>
 
@@ -510,7 +510,7 @@ function Etape({ n, onOuvrir }: { n: string; onOuvrir: Ouvrir }) {
           </ul>
           {etape.signes && (
             <>
-              <h3 className="lg-sous-titre">Et un signe</h3>
+              <h3 className="lg-sous-titre">{etape.signes.length > 1 ? "Et des signes" : "Et un signe"}</h3>
               <ul className="ar-signes">
                 {etape.signes.map((sid) => {
                   const s = signeDe(sid)!;

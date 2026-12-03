@@ -271,7 +271,7 @@ function Planche({ lettre, onOuvrir }: { lettre: Lettre; onOuvrir: Ouvrir }) {
       </div>
       {score !== null && (
         <p className="ar-ecrire-score" role="status" data-etoiles={etoiles}>
-          {score >= 85 ? "Très beau tracé" : score >= 65 ? "Bien" : score >= 45 ? "C'est la bonne forme, encore un peu de précision" : "Suis bien le modèle, sans en sortir"} : modèle recouvert à {score} %.
+          {score >= 85 ? "Très beau tracé" : score >= 65 ? "Bien" : score >= 45 ? "C'est la bonne forme, encore un peu de précision" : "Suis bien le modèle, sans en sortir"} : modèle recouvert à {score} %.
         </p>
       )}
       <nav className="ar-lec-voisines" aria-label="Formes et lettres suivantes">

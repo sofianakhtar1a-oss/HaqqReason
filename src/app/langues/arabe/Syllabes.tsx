@@ -22,7 +22,7 @@ const ecouter = (texte: string, lent = false) => void parler(texte, lent ? 0.5 :
 const COLONNES = [
   { v: "a", nom: "a" },
   { v: "i", nom: "i" },
-  { v: "u", nom: "ou" },
+  { v: "u", nom: "u" },
 ] as const;
 const serie = (s: SorteSyllabe) => `l:ar:syllabes-${s}`;
 
@@ -55,7 +55,7 @@ export function Syllabes({ onOuvrir }: { onOuvrir: Ouvrir }) {
       <h2 id="titre-syllabes" className="lg-titre">
         Toutes les syllabes
       </h2>
-      <p className="lg-chapo">Chaque lettre avec chaque voyelle, comme dans les cahiers de lecture. Touche une case pour l&apos;entendre, une lettre pour entendre toute sa ligne. Rouge pour « a », bleu pour « i », vert pour « ou ».</p>
+      <p className="lg-chapo">Chaque lettre avec chaque voyelle, comme dans les cahiers de lecture. Touche une case pour l&apos;entendre, une lettre pour entendre toute sa ligne. Rouge pour « a », bleu pour « i », vert pour « u » (dit « ou », comme dans « loup »).</p>
       <SansVoixArabe />
       <div className="ar-syl-sortes" role="tablist" aria-label="Les sortes de syllabes">
         {SORTES_SYLLABES.map((s) => (

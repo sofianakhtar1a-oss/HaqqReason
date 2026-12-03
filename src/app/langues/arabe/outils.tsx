@@ -22,7 +22,7 @@ export function useVoixArabe(): boolean {
 }
 
 /**
- * Le bouton « écouter » d'un texte arabe (lu lentement). Un mot seul se dit comme on le cite (à la
+ * Le bouton « écouter » d'un texte arabe (lu posément, ou lentement). Un mot seul se dit comme on le cite (à la
  * pause), une phrase en entier ; « complet » fait entendre chaque voyelle écrite, tanwīn compris.
  */
 export function Ecouter({ texte, libelle, petit = false, lent = false, lecture }: { texte: string; libelle?: string; petit?: boolean; lent?: boolean; lecture?: FaconDeLire }) {

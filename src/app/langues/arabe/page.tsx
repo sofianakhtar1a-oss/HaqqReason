@@ -9,7 +9,7 @@ type Props = { searchParams: Promise<Record<string, string | string[] | undefine
 export const metadata: Metadata = {
   title: "Le Polyglotte, apprendre l'arabe",
   description:
-    "L'alphabet lettre par lettre, avec la bouche en coupe qui montre où placer la langue ; du vocabulaire entièrement vocalisé, des séances de révision, la conjugaison, la grammaire, des dictées et des lectures, depuis le français.",
+    "L'alphabet lettre par lettre, avec la bouche en coupe qui montre où placer la langue ; du vocabulaire entièrement vocalisé, des séances de révision, la conjugaison, la grammaire, le tajwīd, des dictées et des lectures, depuis le français.",
 };
 
 export default async function PageArabe({ searchParams }: Props) {

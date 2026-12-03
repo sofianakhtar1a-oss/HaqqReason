@@ -103,8 +103,8 @@ export function AccueilArabe({ lancer, aller }: Props) {
             <Mic className="size-6 text-accent" aria-hidden="true" />
             <span className="min-w-0 flex-1">
               <span className="lg-progresser-etiquette">Lis tout seul</span>
-              <span className="lg-element-titre">Des mots de 2 à 5 lettres</span>
-              <span className="lg-element-infos">De vrais mots (5 lettres et plus au dernier niveau) : lis-les à voix haute, puis touche un bouton pour entendre comment ils se lisent.</span>
+              <span className="lg-element-titre">Des mots de 2 à 5 lettres et plus</span>
+              <span className="lg-element-infos">De vrais mots, du plus court au plus long : lis-les à voix haute, puis touche un bouton pour entendre comment ils se lisent.</span>
             </span>
             <ArrowRight className="size-4" aria-hidden="true" />
           </button>

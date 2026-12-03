@@ -53,7 +53,7 @@ export function Prononciation({ lettre }: { lettre: Lettre }) {
         {geste.dessus && (
           <div className="ar-dessus">
             <VueDessus type={geste.dessus} />
-            <p>{geste.dessus === "cotes" ? "Vue de dessus : la pointe touche la gencive, l'air passe par les deux côtés." : "Vue de dessus : un bord de la langue glisse le long des molaires."}</p>
+            <p>{geste.dessus === "cotes" ? "Vue de dessus : la pointe touche la gencive, l'air passe par les deux côtés." : "Vue de dessus : un bord de la langue s'appuie le long des molaires du haut."}</p>
           </div>
         )}
       </div>
