@@ -130,7 +130,7 @@ export function expliquer(ex: ExempleTajwid): string {
     case "madd-lazim-harfi":
       return `Le nom de la lettre, « ${ex.n} », a trois lettres avec une voyelle longue au milieu : 6 temps.`;
     case "madd-lin-lazim":
-      return "« ʿayn » se dit avec un yāʾ de līn : 4 ou 6 temps (6 de préférence).";
+      return "« ʿayn » se dit avec un yāʾ de līn : 4 ou 6 temps, 6 de préférence (la Shāṭibiyya : « وَالطُّولُ فُضِّلَا »), et la même durée dans les deux sourates.";
     case "madd-harfi-tabii":
       return `Le nom de la lettre, « ${ex.n} », n'a que deux lettres : 2 temps.`;
     case "voyelle-ecourtee":

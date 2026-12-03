@@ -12,7 +12,7 @@ export type Cellule = { ar: string; tr: string; voyelle: "a" | "i" | "u" | "" };
 export type Ligne = { id: IdLettre; lettre: string; nom: string; cellules: Cellule[] };
 
 export const SORTES_SYLLABES: { id: SorteSyllabe; nom: string; idee: string }[] = [
-  { id: "breves", nom: "Voyelles brèves", idee: "Fatha, kasra, damma : « ba », « bi », « bou », un seul temps." },
+  { id: "breves", nom: "Voyelles brèves", idee: "Fatha, kasra, damma : « ba », « bi », « bu » (dit « bou »), un seul temps." },
   { id: "longues", nom: "Voyelles longues", idee: "La voyelle suivie de sa lettre (ا après a, ي après i, و après u) : deux temps, « bā », « bī », « bū »." },
   { id: "tanwin", nom: "Tanwīn", idee: "La voyelle doublée ajoute un « n » : « ban », « bin », « bun » (l'accusatif prend un alif : بًا)." },
   { id: "seul", nom: "Sans voyelle", idee: "La lettre avec soukoun, après une hamza : le son seul de la lettre, comme on l'apprend en tajwīd (أَبْ « ab »)." },

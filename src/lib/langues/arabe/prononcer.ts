@@ -344,6 +344,7 @@ export const BIEN_PRONONCER: Record<IdLettre, BienPrononcer> = {
     erreurs: [
       "Le dire « v » : وَلَدٌ (enfant) se dit « walad ».",
       "Changer la diphtongue en « ô » : يَوْمٌ se dit « yawm », pas « yôm ».",
+      "Lire وُو comme un seul « ou » : le premier و est la consonne « w », le second n'a pas de signe et allonge la voyelle : وُو « wū », وَا « wā », وِي « wī ».",
     ],
     astuce: "Le « ou » de « oui », lèvres arrondies en avant. Consonne avec une voyelle (وَ « wa ») ; voyelle longue après une damma (نُور « nūr »).",
   },
@@ -355,6 +356,7 @@ export const BIEN_PRONONCER: Record<IdLettre, BienPrononcer> = {
     erreurs: [
       "Changer la diphtongue en « é » : بَيْتٌ se dit « bayt », pas « bét ».",
       "Confondre la consonne (يَدٌ « yad ») et la voyelle longue (كَبِيرٌ « kabīr »).",
+      "Lire يِي comme un simple « i » : le premier ي est la consonne « y », le second allonge la kasra : يِي « yī », يَا « yā », يُو « yū ».",
     ],
     astuce: "Le « y » de « yoga ». Consonne avec une voyelle (يَ « ya ») ; voyelle longue après une kasra (فِيلٌ « fīl »).",
   },
@@ -365,6 +367,7 @@ export const BIEN_PRONONCER: Record<IdLettre, BienPrononcer> = {
       "L'oublier au milieu d'un mot : سَأَلَ (il a demandé) se dit « saʾala », pas « saala ».",
       "La confondre avec le ʿayn (ع), qui serre et vibre.",
       "La laisser tomber en fin de mot : سَمَاءٌ « samāʾ », le petit arrêt doit s'entendre.",
+      "Glisser une voyelle quand elle porte un soukoun : مُؤْمِنٌ « muʾ-minun », يَأْكُلُ « yaʾ-kulu » ; on coupe net, sans voyelle entre la hamza et la lettre suivante.",
     ],
     astuce: "C'est le petit arrêt de la gorge entre les deux « a » de « Ah ! Ah ! », ou au milieu de « uh-oh ».",
   },

@@ -148,8 +148,7 @@ export const AR_GRAMMAIRE_PLUS_A: Ajout[] = [
           { p: "[a:قَدْ] [v:نَجَحَ] · [a:سَ][v:يَنْجَحُ] · [a:سَوْفَ] [v:يَنْجَحُ] · [a:لَمْ] [v:يَنْجَحْ].", n: "Quatre signes du verbe, placés devant lui : قَدْ (déjà, vraiment), سَـ et سَوْفَ (le futur), لَمْ (la négation du passé). Ce sont eux-mêmes de petites particules, qui n'entrent que devant un verbe." },
           { p: "[v:جَلَسَ][a:تْ] [n:فَاطِمَةُ] · [n:مَدْرَسَةٌ].", n: "Après le verbe, le signe est le tâ' muet du féminin (تَاءُ التَّأْنِيثِ السَّاكِنَةُ) : un ت avec un soukoun, qui dit qu'une femme agit. Ne le confonds pas avec la ة de مَدْرَسَةٌ : celle-ci termine un nom, et porte un tanwîn." },
           { p: "[k:هَلْ] [v:نَجَحَ] [n:أَخُوكَ]؟", n: "Ton frère a-t-il réussi ? هَلْ est une particule : seule, elle ne dit rien ; il lui faut la phrase qu'elle introduit. Elle n'a ni les signes du nom (pas d'article, pas de tanwîn), ni ceux du verbe." },
-          { p: "[a:قَدْ] [v:أَفْلَحَ] [d:الْ][n:مُؤْمِنُونَ].", n: "Coran 23:1 : les croyants ont assurément réussi. قَدْ est le signe qui annonce le verbe أَفْلَحَ ; الْمُؤْمِنُونَ, avec l'article, est un nom." },
-          { p: "[a:لَمْ] [v:يَلِدْ] وَ[a:لَمْ] [v:يُولَدْ].", n: "Coran 112:3 : Il n'a pas engendré et n'a pas été engendré. Deux fois لَمْ, deux fois un verbe juste derrière : le signe et le verbe vont ensemble." },
+          { p: "[a:قَدْ] [v:أَفْلَحَ] [d:الْ][n:مُؤْمِنُونَ]. · [a:لَمْ] [v:يَلِدْ] وَ[a:لَمْ] [v:يُولَدْ].", n: "Coran 23:1 : les croyants ont assurément réussi. قَدْ est le signe qui annonce le verbe أَفْلَحَ ; الْمُؤْمِنُونَ, avec l'article, est un nom. Coran 112:3 : Il n'a pas engendré et n'a pas été engendré. Deux fois لَمْ, deux fois un verbe juste derrière : le signe et le verbe vont ensemble." },
         ],
       },
       defi: [
@@ -187,9 +186,9 @@ export const AR_GRAMMAIRE_PLUS_A: Ajout[] = [
         legende: { k: "la préposition", o: "le pronom attaché", x: "la lettre qui change", n: "le nom", d: "l'article الْـ", s: "le sujet" },
         etapes: [
           { p: "[k:لِ][o:ي] · [k:لَ][o:كَ] · [k:لَ][o:هُ] · [k:لَ][o:نَا]", n: "À moi, à toi, à lui, à nous. لِـ devient لَـ devant tous les pronoms, sauf ي (لِي)." },
-          { p: "[k:مِنِّ][o:ي] · [k:عَنِّ][o:ي] · [k:مِنَّا] · [k:عَنَّا]", n: "De moi, de moi (au sujet de moi), de nous, de nous : مِنْ et عَنْ doublent leur nûn devant ي et نَا." },
+          { p: "[k:مِنِّ][o:ي] · [k:عَنِّ][o:ي] · [k:مِنَّا] · [k:عَنَّا]", n: "De moi, à mon sujet, de nous, à notre sujet : مِنْ et عَنْ doublent leur nûn devant ي et نَا." },
           { p: "[k:عَلَيْ][o:هِ] · [k:إِلَيْ][o:كَ] · [k:لَدَيْ][o:هِ] · [k:عَلَيَّ]", n: "Sur lui, vers toi, auprès de lui, sur moi : le ى devient يْ (et يَّ devant ي)." },
-          { p: "[k:بِ][o:هِ] · [k:فِي][o:هِ] · [k:بِ][o:هَا] · [k:فِي][o:هَا]", n: "Avec lui, en lui, avec elle, en elle : après une kasra ou un yâ, ـهُ devient ـهِ ; ـهَا ne change pas." },
+          { p: "[k:بِ][o:هِ] · [k:فِي][o:هِ] · [k:بِ][o:هَا] · [k:فِي][o:هَا]", n: "Par lui, en lui, par elle, en elle : après une kasra ou un yâ, ـهُ devient ـهِ ; ـهَا ne change pas." },
           { p: "[k:مَعَ][o:هُ] · [k:مَعَ][o:هُمْ] · [k:مِنْ][o:هُمْ] · [k:بِ][o:هِمْ]", n: "Avec lui, avec eux, d'eux, par eux : après fatha ou soukoun, ـهُمْ reste ـهُمْ ; après kasra, il devient ـهِمْ." },
           { p: "[k:عَلَيْ][o:هَا] [s:كِتَابٌ]. · [d:الْ][s:كِتَابُ] [k:مَعِ][o:ي].", n: "Sur elle (la table), il y a un livre. Le livre est avec moi : مَعَ devient مَعِي." },
         ],
@@ -200,7 +199,7 @@ export const AR_GRAMMAIRE_PLUS_A: Ajout[] = [
         { q: "Écris « avec eux ».", r: ["مَعَهُمْ", "معهم"], i: "مَعَ + le pronom de « eux ».", e: "مَعَهُمْ : après une fatha, ـهُمْ reste tel quel." },
         { q: "Écris « vers toi » (à un homme).", r: ["إِلَيْكَ", "اليك", "إليك"], i: "إِلَى + ـكَ : le ى devient يْ.", e: "إِلَيْكَ : vers toi." },
         { q: "Touche la forme qui veut dire « en lui ».", p: "*فِيهِ وَمَعَهُ وَمِنْهُ", i: "Cherche la préposition فِي.", e: "فِيهِ : en lui ; مَعَهُ : avec lui ; مِنْهُ : de lui." },
-        { q: "« Avec lui » (par, au moyen de lui) se dit…", o: ["بِهِ", "بِهُ", "بَهِ"], i: "Une kasra sur le bâ, donc ـهِ.", e: "بِهِ : ـهُ prend la kasra après la kasra du bâ." },
+        { q: "« Par lui » (au moyen de lui) se dit…", o: ["بِهِ", "بِهُ", "بَهِ"], i: "Une kasra sur le bâ, donc ـهِ.", e: "بِهِ : ـهُ prend la kasra après la kasra du bâ." },
         { q: "« À nous » se dit…", o: ["لَنَا", "لِنَا", "لَنَّا"], i: "Devant un pronom (sauf ي), لِـ devient لَـ.", e: "لَنَا : à nous." },
         { q: "« Sur moi » se dit…", o: ["عَلَيَّ", "عَلَيْهِ", "عَلَيْكَ"], i: "عَلَى + ي : le ى devient يَّ.", e: "عَلَيَّ : sur moi ; عَلَيْهِ : sur lui ; عَلَيْكَ : sur toi." },
       ],
@@ -222,10 +221,10 @@ export const AR_GRAMMAIRE_PLUS_A: Ajout[] = [
       declic: {
         scene: "⬆️ ⬇️ ➡️ ⬅️",
         image: "Ces mots sont des panneaux de route : chacun reste planté à la même place, avec sa fatha, et montre le nom qui le suit, qui baisse la tête.",
-        sens: "Les mots de lieu (فَوْقَ au-dessus, تَحْتَ sous, أَمَامَ devant, خَلْفَ derrière, بَيْنَ entre, عِنْدَ chez) et de temps (قَبْلَ avant, بَعْدَ après, أَثْنَاءَ pendant) se placent devant un nom. Ils sont toujours à la fatha, et le nom qui suit est au génitif : فَوْقَ الطَّاوِلَةِ. D'autres mots vivent seuls : الْآنَ (maintenant), هُنَا (ici), أَمْسِ (hier), غَدًا (demain).",
+        sens: "Les mots de lieu (فَوْقَ au-dessus, تَحْتَ sous, أَمَامَ devant, خَلْفَ derrière, بَيْنَ entre, عِنْدَ chez) et de temps (قَبْلَ avant, بَعْدَ après, أَثْنَاءَ pendant) se placent devant un nom. Employés seuls dans la phrase, ils sont à la fatha, et le nom qui suit est au génitif : فَوْقَ الطَّاوِلَةِ. D'autres mots vivent seuls : الْآنَ (maintenant), هُنَا (ici), أَمْسِ (hier), غَدًا (demain).",
       },
       demo: {
-        legende: { k: "le mot de lieu ou de temps (toujours à la fatha)", c: "le nom qui suit (au génitif)", n: "le sujet", d: "l'article الْـ", o: "le pronom attaché" },
+        legende: { k: "le mot de lieu ou de temps (à la fatha)", c: "le nom qui suit (au génitif)", n: "le sujet", d: "l'article الْـ", o: "le pronom attaché" },
         etapes: [
           { p: "[d:الْ][n:كِتَابُ] [k:فَوْقَ] [d:ال][c:طَّاوِلَةِ]. · [d:الْ][n:قِطَّةُ] [k:تَحْتَ] [d:ال][c:طَّاوِلَةِ].", n: "Le livre est sur la table (au-dessus) ; le chat est sous la table. Le mot de lieu garde sa fatha, la table prend la kasra." },
           { p: "[d:الْ][n:وَلَدُ] [k:أَمَامَ] [d:الْ][c:بَابِ]. · [d:الْ][n:بِنْتُ] [k:خَلْفَ] [d:الْ][c:بَابِ].", n: "Le garçon est devant la porte ; la fille est derrière la porte." },
@@ -246,7 +245,7 @@ export const AR_GRAMMAIRE_PLUS_A: Ajout[] = [
       ],
       secret: {
         titre: "Fatha devant, kasra derrière",
-        texte: "Ces mots n'ont jamais d'article ni de tanwîn : فَوْقَ, pas الْفَوْقُ. Ils gardent la fatha et le nom qui les suit prend la kasra. Un seul cas où ils prennent eux-mêmes la kasra : après une préposition, ils deviennent génitifs (مِنْ تَحْتِ الطَّاوِلَةِ, de sous la table).",
+        texte: "Ces mots n'ont jamais d'article ni de tanwîn : فَوْقَ, pas الْفَوْقُ. Ils gardent la fatha et le nom qui les suit prend la kasra. Une seule exception, où ils prennent eux-mêmes la kasra : après une préposition, ils deviennent génitifs (مِنْ تَحْتِ الطَّاوِلَةِ, de sous la table).",
         formule: "فَوْقَ الطَّاوِلَةِ · قَبْلَ الدَّرْسِ · مِنْ تَحْتِ الطَّاوِلَةِ",
       },
     },
@@ -270,8 +269,8 @@ export const AR_GRAMMAIRE_PLUS_A: Ajout[] = [
           { p: "[r:مِصْرِ][t:يٌّ] · [r:فَرَنْسِ][t:يٌّ] · [r:عَرَبِ][t:يٌّ]", n: "Égyptien, français, arabe. De مِصْرُ, فَرَنْسَا, الْعَرَبُ : on retire l'article, la damma ou l'alif final, puis on ajoute une kasra et يٌّ." },
           { p: "[r:مَكِّ][t:يٌّ] · [r:مَغْرِبِ][t:يٌّ] · [r:إِسْلَامِ][t:يٌّ]", n: "Mecquois, marocain, islamique. De مَكَّةُ, الْمَغْرِبُ, الْإِسْلَامُ : la ة et l'article disparaissent." },
           { p: "[d:الْ][n:مُعَلِّمُ] [j:مِصْرِيٌّ] · [d:الْ][n:مُعَلِّمَةُ] [j:مِصْرِيَّةٌ]", n: "Le professeur est égyptien ; la professeure est égyptienne. Le féminin : ـِيَّةٌ." },
-          { p: "[n:مِصْرِيَّانِ] · [n:مِصْرِيَّتَانِ]", n: "Deux Égyptiens, deux Égyptiennes : le duel se fait sur la base du masculin ـِيَّانِ ou du féminin ـِيَّتَانِ." },
-          { p: "[n:مِصْرِيُّونَ] · [n:مِصْرِيَّاتٌ]", n: "Des Égyptiens, des Égyptiennes : pluriel masculin en ـِيُّونَ, pluriel féminin en ـِيَّاتٌ." },
+          { p: "[n:مِصْرِيَّانِ] · [n:مِصْرِيَّتَانِ] · [n:مِصْرِيُّونَ] · [n:مِصْرِيَّاتٌ]", n: "Deux Égyptiens, deux Égyptiennes, des Égyptiens, des Égyptiennes : duel en ـِيَّانِ et ـِيَّتَانِ, pluriel masculin en ـِيُّونَ, pluriel féminin en ـِيَّاتٌ." },
+          { p: "[r:ذَهَبِ][t:يٌّ] · [r:وَرْدِ][t:يٌّ] · [r:فِضِّ][t:يٌّ] · [n:سَيَّارَةٌ] [j:ذَهَبِيَّةٌ]", n: "Doré, rose, argenté ; une voiture dorée. Beaucoup de couleurs sont des nisba tirés d'un nom : ذَهَبٌ (or), وَرْدٌ (rose, la fleur), فِضَّةٌ (argent, la ة tombe et le ضّ garde sa chadda). Elles s'accordent comme tout nisba : ـِيَّةٌ au féminin." },
           { p: "[d:ال][n:لُّغَةُ] [d:الْ][j:عَرَبِيَّةُ]", n: "La langue arabe : لُغَةٌ est féminin, le nisba prend ـِيَّةٌ ; avec الْـ, on a الْعَرَبِيَّةُ." },
         ],
       },

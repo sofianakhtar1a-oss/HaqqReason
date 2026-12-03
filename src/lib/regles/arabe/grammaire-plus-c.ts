@@ -47,7 +47,7 @@ export const AR_GRAMMAIRE_PLUS_C: Ajout[] = [
       ],
       secret: {
         titre: "D'abord la famille, ensuite le signe",
-        texte: "Avant de choisir une désinence, demande-toi dans quelle famille est le mot. Duel : ـَانِ puis ـَيْنِ. Pluriel masculin sain : ـُونَ puis ـِينَ. Pluriel féminin sain : une seule forme, mais l'accusatif prend la kasra. Diptote : jamais de tanwîn, et le génitif prend la fatha. Cinq noms : ـُو ـَا ـِي. Verbes : le nûn des cinq verbes tombe après لَنْ et لَمْ ; la lettre faible tombe à l'apocopé et reprend la fatha au subjonctif.",
+        texte: "Avant de choisir une désinence, demande-toi dans quelle famille est le mot. Duel : ـَانِ puis ـَيْنِ. Pluriel masculin sain : ـُونَ puis ـِينَ. Pluriel féminin sain : une seule forme, mais l'accusatif prend la kasra. Diptote : jamais de tanwîn, et le génitif prend la fatha. Cinq noms : ـُو ـَا ـِي. Verbes : le nûn des cinq verbes tombe après لَنْ et لَمْ ; la lettre faible finale tombe à l'apocopé ; au subjonctif, le و et le ي reçoivent la fatha.",
         formule: "كِتَابَانِ / كِتَابَيْنِ · مُعَلِّمُونَ / مُعَلِّمِينَ · مُعَلِّمَاتٍ · مَسَاجِدَ · لَمْ يَكْتُبُوا",
       },
     },

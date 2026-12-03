@@ -51,7 +51,10 @@
   {"d":3,"q":"Corrige cette phrase.","f":"الْمُعَلِّمَةُ مِصْرِيٌّ","r":["الْمُعَلِّمَةُ مِصْرِيَّةٌ","المعلمة مصرية"],"i":"Le nisba est un adjectif : il s'accorde.","e":"مُعَلِّمَةٌ est féminin : مِصْرِيَّةٌ."},
   {"d":3,"q":"Quel est le nisba de الْإِسْلَامُ ?","o":["إِسْلَامِيٌّ","أَسْلَمِيٌّ","مُسْلِمِيٌّ"],"i":"On garde les lettres du nom : إِسْلَام + يٌّ.","e":"إِسْلَامِيٌّ : islamique."},
   {"d":3,"q":"Remets dans l'ordre : « Le garçon est algérien ».","m":["الْوَلَدُ","جَزَائِرِيٌّ"],"fin":".","i":"Sujet défini, puis khabar.","e":"الْوَلَدُ جَزَائِرِيٌّ."},
-  {"d":3,"q":"Touche le nisba féminin.","p":"هِيَ *فَرَنْسِيَّةٌ وَهُوَ مِصْرِيٌّ","i":"Il finit par ـِيَّةٌ.","e":"فَرَنْسِيَّةٌ : française ; مِصْرِيٌّ est masculin."}
+  {"d":3,"q":"Touche le nisba féminin.","p":"هِيَ *فَرَنْسِيَّةٌ وَهُوَ مِصْرِيٌّ","i":"Il finit par ـِيَّةٌ.","e":"فَرَنْسِيَّةٌ : française ; مِصْرِيٌّ est masculin."},
+  {"d":2,"q":"Écris la couleur « doré » (masculin), d'après ذَهَبٌ (l'or).","r":["ذَهَبِيٌّ","ذهبي"],"i":"Kasra sur la dernière lettre, puis يٌّ.","e":"ذَهَبِيٌّ : doré, nisba tiré du nom ذَهَبٌ."},
+  {"d":2,"q":"« Une voiture dorée » se dit…","o":["سَيَّارَةٌ ذَهَبِيَّةٌ","سَيَّارَةٌ ذَهَبِيٌّ","سَيَّارَةٌ ذَهْبَاءُ"],"i":"سَيَّارَةٌ est féminin, et ذَهَبِيٌّ est un nisba.","e":"Le nisba s'accorde : ذَهَبِيَّةٌ. ذَهْبَاءُ n'existe pas, car cette couleur ne suit pas le moule فَعْلَاءُ."},
+  {"d":3,"q":"Écris la couleur « argenté » (masculin), d'après فِضَّةٌ (l'argent).","r":["فِضِّيٌّ","فضي"],"i":"La ة tombe, la chadda reste, le ض prend une kasra.","e":"فِضِّيٌّ : argenté."}
 ],
 "ar-ordinaux-heure": [
   {"d":1,"q":"« Le troisième » (masculin) se dit…","o":["الثَّالِثُ","الثَّالِثَةُ","ثَلَاثَةٌ"],"i":"Ordinal masculin : pas de ـَةٌ.","e":"الثَّالِثُ (masculin) ; الثَّالِثَةُ (féminin) ; ثَلَاثَةٌ (trois)."},
@@ -87,6 +90,6 @@
   {"d":3,"q":"Écris « notre école ».","r":["مَدْرَسَتُنَا","مدرستنا"],"i":"مَدْرَسَةٌ + نَا.","e":"مَدْرَسَتُنَا."},
   {"d":3,"q":"« Mon hôpital » se dit…","o":["مُسْتَشْفَايَ","مُسْتَشْفَيْيَ","مُسْتَشْفَى يَ"],"i":"Dans un nom, ى devient ا devant le pronom, même devant ي.","e":"مُسْتَشْفَايَ : ا + يَ."},
   {"d":3,"q":"Remets dans l'ordre : « Son hôpital est loin ».","m":["مُسْتَشْفَاهُ","بَعِيدٌ"],"fin":".","i":"Sujet, puis khabar.","e":"مُسْتَشْفَاهُ بَعِيدٌ."},
-  {"d":3,"q":"Pourquoi dit-on فِيهِ et non « فِاهُ » ?","o":["Parce que فِي finit par un vrai yâ, qui ne change jamais","Parce que فِي finit par un alif maqsûra, qui devient ا","Parce que فِي finit par une tâ marbûta, qui devient ت"],"i":"فِي finit par un vrai yâ.","e":"ي ne se transforme pas devant un pronom : فِيهِ."}
+  {"d":3,"q":"Pourquoi dit-on فِيهِ et non « فِاهُ » ?","o":["Parce que فِي finit par un vrai yâ, qui ne change jamais","Parce que فِي finit par un alif maqsûra, qui devient ا","Parce que فِي finit par une tâ marbûta, qui devient ت"],"i":"فِي finit par un vrai yâ.","e":"Le ي de فِي ne se transforme pas devant un pronom : فِيهِ."}
 ]
 }

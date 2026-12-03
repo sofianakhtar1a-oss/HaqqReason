@@ -72,6 +72,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "Cachée : le lām d'Allah alourdi", ar: "بِسْمِ ٱللَّهِ", texte: "Après la kasra du mīm, le lām d'Allah doit rester léger (1:1) ; l'alourdir est une faute cachée." },
           { titre: "Cachée : une lettre lourde allégée", ar: "ٱلْمُسْتَقِيمَ", texte: "Le qāf (1:6), comme le ṭāʾ et le ṣād de ٱلصِّرَٰطَ, reste lourd même avec une kasra : l'alléger est une faute cachée." },
           { titre: "Cachée : le mīm caché", ar: "عَلَيْهِمْ وَلَا", texte: "Devant le wāw (1:7), on ferme les lèvres sur le mīm sans le cacher : le cacher est une faute cachée." },
+          { titre: "Cachée : l'ikhfāʾ oublié", ar: "بِمَآ أُنزِلَ", texte: "Dans بِمَآ أُنزِلَ (2:4), le nūn de أُنزِلَ se cache devant le zāy, avec 2 temps de ghunna ; le dire net, comme devant une lettre de la gorge, est une faute cachée." },
         ],
       },
       {
@@ -83,6 +84,17 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "La faute cachée", texte: "Les savants divergent : la plupart la jugent déconseillée (makrūh), d'autres l'interdisent, surtout quand on la fait en connaissance de cause. L'élève la corrige par l'entraînement, avec patience." },
           { titre: "Le verset de l'ordre", ar: "وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا", texte: "« Et psalmodie le Coran avec ordre et lenteur. » (al-Muzzammil, 73:4)" },
           { titre: "Réciter comme il convient", ar: "يَتْلُونَهُۥ حَقَّ تِلَاوَتِهِۦٓ", texte: "« Ceux à qui Nous avons donné le Livre et qui le récitent comme il doit l'être… » (al-Baqara, 121). De nombreux savants y voient le devoir de réciter le Coran comme il convient, et de le mettre en pratique." },
+        ],
+      },
+      {
+        sorte: "cartes",
+        titre: "Les quatre piliers du tajwīd, et un Coran préservé",
+        cartes: [
+          { titre: "1. Les points de sortie", ar: "مَخَارِجُ الْحُرُوفِ", texte: "Savoir d'où sort chaque lettre (leçon « D'où sortent les lettres »)." },
+          { titre: "2. Les caractéristiques", ar: "صِفَاتُ الْحُرُوفِ", texte: "Savoir comment la lettre se dit : soufflée ou non, lourde ou légère, avec rebond ou non…" },
+          { titre: "3. Les règles", ar: "الْأَحْكَامُ", texte: "Savoir ce qui arrive aux lettres quand elles se rencontrent : fusion, nasalisation, allongement, arrêt…" },
+          { titre: "4. Un maître qualifié", ar: "الْمُشَافَهَةُ", texte: "Les trois premiers se lisent ; le quatrième ne s'acquiert qu'en récitant devant quelqu'un qui récite bien et qui a reçu sa lecture de maître en maître." },
+          { titre: "Pourquoi tant de soin ?", ar: "إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ", texte: "« C'est Nous qui avons fait descendre le Rappel, et c'est Nous qui en sommes les gardiens. » (al-Ḥijr, 15:9). Allah a préservé le Coran, à l'écrit et par la récitation transmise de bouche en bouche." },
         ],
       },
       {
@@ -130,7 +142,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
         sorte: "texte",
         titre: "Comment apprendre",
         texte:
-          "Le tajwīd se reçoit d'abord par l'oreille : écoute un récitant posé (par exemple al-Ḥuṣarī, récitation d'enseignement), lis lentement (tartīl), puis fais-toi écouter par quelqu'un qui récite bien. Ces leçons t'expliquent chaque règle et t'entraînent à la repérer dans le texte ; la voix du maître fait le reste.",
+          "Le tajwīd se reçoit d'abord par l'oreille : écoute un récitant posé (par exemple al-Ḥuṣarī, récitation d'enseignement), lis lentement (tartīl), puis fais-toi écouter par quelqu'un qui récite bien. Commence par al-Fātiḥa, que tu récites dans chaque prière, puis par les sourates que tu récites en priant. Ces leçons t'expliquent chaque règle et t'entraînent à la repérer dans le texte ; la voix du maître fait le reste.",
       },
     ],
     regles: [],
@@ -149,6 +161,9 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { q: "Dire un sīn au lieu du ṣād de ٱلصِّرَٰطَ est…", ar: "ٱلصِّرَٰطَ", options: ["Une faute claire", "Une faute cachée", "Permis", "Une façon de réciter de Ḥafṣ"], bonne: 0, explication: "On prononce une autre lettre : le mot change, c'est une faute claire." },
       { q: "Réduire à 2 temps le madd de ٱلضَّآلِّينَ est…", ar: "ٱلضَّآلِّينَ", options: ["Une faute cachée : le mot reste le même, la règle est négligée", "Une faute claire", "Permis en lecture rapide", "Permis à l'arrêt"], bonne: 0, explication: "Le madd lāzim dure 6 temps à toute allure et à l'arrêt ; l'écourter est une faute cachée." },
       { q: "En ḥadr, que peut-on faire d'un madd ʿāriḍ ?", options: ["Le réduire à 2 temps, sans supprimer la règle", "Le supprimer", "Le porter à 6 temps obligatoirement", "L'ignorer"], bonne: 0, explication: "Le ḥadr abrège dans ce qui est permis : le madd ʿāriḍ se fait à 2 temps ; aucune règle ne disparaît." },
+      { q: "Lequel de ces éléments n'est PAS l'un des quatre piliers du tajwīd ?", options: ["Réciter le plus vite possible", "Les points de sortie des lettres", "Les caractéristiques des lettres", "L'étude auprès d'un maître qualifié"], bonne: 0, explication: "Les quatre piliers : les points de sortie, les caractéristiques, les règles, et l'étude auprès d'un maître. La vitesse n'en fait pas partie." },
+      { q: "Dire net le nūn de أُنزِلَ (2:4), au lieu de le cacher, est…", ar: "بِمَآ أُنزِلَ", options: ["Une faute cachée", "Une faute claire", "Permis", "Une façon de réciter de Ḥafṣ"], bonne: 0, explication: "Le nūn sākin devant le zāy se cache dans une ghunna de 2 temps (ikhfāʾ) : le dire net néglige une règle sans changer le mot." },
+      { q: "Quel verset dit qu'Allah garde lui-même le Rappel ?", ar: "إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ", options: ["Al-Ḥijr, 15:9", "Al-Qamar, 54:17", "Al-Muzzammil, 73:4", "An-Naḥl, 16:98"], bonne: 0, explication: "Al-Ḥijr, 9 : Allah a fait descendre le Rappel et Il le garde." },
     ],
   },
 
@@ -278,6 +293,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "Il est à ta portée", ar: "وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ", texte: "« Nous avons rendu le Coran facile à retenir et à méditer. Y a-t-il quelqu'un pour s'en souvenir ? » (al-Qamar, 54:17). On avance pas à pas." },
           { titre: "Même si tu bégaies", texte: "Le Prophète ﷺ a dit : « Celui qui est habile dans la récitation du Coran sera avec les nobles anges scribes ; et celui qui le récite en bafouillant, avec peine, aura une double récompense. » (Bukhārī et Muslim, d'après ʿĀʾisha)" },
           { titre: "Le meilleur d'entre vous", texte: "« Le meilleur d'entre vous est celui qui apprend le Coran et l'enseigne. » (Bukhārī, d'après ʿUthmān)" },
+          { titre: "Un livre gardé", ar: "إِنَّا نَحْنُ نَزَّلْنَا ٱلذِّكْرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ", texte: "« C'est Nous qui avons fait descendre le Rappel, et c'est Nous qui en sommes les gardiens. » (al-Ḥijr, 15:9). Chaque récitant fidèle prend part à cette transmission." },
         ],
       },
       {
@@ -306,6 +322,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "Une invocation d'élève", ar: "وَلَا تَعْجَلْ بِٱلْقُرْءَانِ مِن قَبْلِ أَن يُقْضَىٰٓ إِلَيْكَ وَحْيُهُۥ وَقُل رَّبِّ زِدْنِى عِلْمًا", texte: "« Ne te hâte pas avec le Coran avant que sa révélation ne te soit achevée, et dis : Seigneur, accrois ma science. » (Ṭā-Hā, 114)" },
           { titre: "Écouter d'abord, répéter ensuite", ar: "فَإِذَا قَرَأْنَٰهُ فَٱتَّبِعْ قُرْءَانَهُۥ", texte: "Quand Jibrīl récitait, le Prophète ﷺ se hâtait de répéter ; Allah lui a ordonné d'écouter d'abord, puis de suivre la récitation (al-Qiyāma, 16-19 ; Bukhārī, d'après Ibn ʿAbbās)." },
           { titre: "Par petites portions", ar: "لِتَقْرَأَهُۥ عَلَى ٱلنَّاسِ عَلَىٰ مُكْثٍ", texte: "Le Coran est descendu « avec lenteur », par morceaux (al-Isrāʾ, 106). De même on l'apprend par petites portions. Des Compagnons, dont ʿUthmān et Ibn Masʿūd, ont rapporté qu'on apprenait du Prophète ﷺ dix versets à la fois, sans passer aux suivants avant d'en avoir appris le sens et la pratique. (rapporté par Aḥmad et aṭ-Ṭabarī)" },
+          { titre: "Commencer par le facile", texte: "Ibn ʿAbbās a dit qu'il avait appris le Mufaṣṣal, les sourates courtes de la fin du Coran, du vivant du Prophète ﷺ (Bukhārī). On débute de même par les petites sourates, que l'on connaît déjà en grande partie par la prière." },
           { titre: "Pas à toute vitesse", texte: "Le Prophète ﷺ a dit : « Ne comprend pas le Coran celui qui le récite en entier en moins de trois jours. » (Abū Dāwūd et at-Tirmidhī, d'après ʿAbd Allāh ibn ʿAmr)" },
         ],
       },
@@ -317,6 +334,8 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "Le but de la révélation", ar: "كِتَٰبٌ أَنزَلْنَٰهُ إِلَيْكَ مُبَٰرَكٌ لِّيَدَّبَّرُوٓا۟ ءَايَٰتِهِۦ وَلِيَتَذَكَّرَ أُو۟لُوا۟ ٱلْأَلْبَٰبِ", texte: "« Un Livre béni que Nous t'avons révélé, pour qu'ils en méditent les versets et que les gens doués d'intelligence réfléchissent. » (Ṣād, 29)" },
           { titre: "Réagir au sens", texte: "Dans sa prière de nuit, le Prophète ﷺ récitait posément : devant un verset de glorification, il glorifiait Allah ; devant une demande, il demandait ; devant un verset de refuge, il cherchait refuge. (Muslim, d'après Ḥudhayfa)" },
           { titre: "Les gens du Coran", texte: "Le jour de la résurrection, le Coran viendra avec ceux qui le mettaient en pratique. (Muslim, d'après an-Nawwās ibn Samʿān)" },
+          { titre: "Répondre au verset", ar: "سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَى", texte: "Ibn ʿAbbās rapporte qu'en récitant ce verset (al-Aʿlā, 87:1), le Prophète ﷺ disait : « Subḥāna rabbiya l-aʿlā » (« Gloire à mon Seigneur, le Très Haut »). (Abū Dāwūd)" },
+          { titre: "Répéter un verset", ar: "إِن تُعَذِّبْهُمْ فَإِنَّهُمْ عِبَادُكَ وَإِن تَغْفِرْ لَهُمْ فَإِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ", texte: "Abū Dharr rapporte que le Prophète ﷺ a passé une nuit de prière à répéter ce seul verset (al-Māʾida, 5:118) jusqu'au matin. (Aḥmad et Ibn Māja) Mieux vaut un verset réfléchi qu'une longue récitation distraite." },
         ],
       },
       {
@@ -328,6 +347,15 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "Avec des allongements", texte: "Interrogé sur la récitation du Prophète ﷺ, Anas répondit qu'elle était allongée, puis il récita la basmala en allongeant bismi, ar-raḥmān et ar-raḥīm. (Bukhārī) Le hadith ne fixe aucune durée : pour Ḥafṣ, ce sont les durées du tajwīd que ces leçons enseignent." },
           { titre: "Lis, monte, psalmodie", texte: "« Il sera dit au compagnon du Coran : Lis, monte et psalmodie comme tu psalmodiais dans la vie ici-bas, car ta demeure sera au dernier verset que tu réciteras. » (Abū Dāwūd et at-Tirmidhī)" },
           { titre: "Le mérite de chaque lettre", texte: "« Celui qui lit une lettre du Livre d'Allah a une bonne action, et la bonne action vaut dix fois autant. Je ne dis pas qu'« Alif Lām Mīm » est une lettre, mais « alif » est une lettre, « lām » une lettre et « mīm » une lettre. » (at-Tirmidhī, d'après Ibn Masʿūd)" },
+        ],
+      },
+      {
+        sorte: "cartes",
+        titre: "Les idées qui découragent",
+        cartes: [
+          { titre: "« C'est trop difficile »", ar: "يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ", texte: "« Allah veut pour vous la facilité, Il ne veut pas pour vous la difficulté. » (al-Baqara, 185). Avec le verset de la facilité (54:17), on avance pas à pas." },
+          { titre: "« Plus vite, c'est mieux »", texte: "La vitesse ne remplace ni la justesse ni le sens : voir le hadith des trois jours plus haut." },
+          { titre: "« Je dois d'abord tout mémoriser »", texte: "Comprendre et mettre en pratique ce que l'on connaît déjà fait partie de l'étude dès le début : on n'attend pas d'avoir tout retenu." },
         ],
       },
       {
@@ -360,6 +388,9 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { q: "Quel est le premier ordre de la révélation ?", ar: "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ", options: ["ٱقْرَأْ : lis", "قُمْ : lève-toi", "ٱسْجُدْ : prosterne-toi", "سَبِّحْ : glorifie"], bonne: 0, explication: "Al-ʿAlaq, 1 : « Lis, au nom de ton Seigneur qui a créé »." },
       { q: "Combien vaut une bonne action pour chaque lettre lue, d'après le hadith d'Ibn Masʿūd ?", options: ["Dix fois autant", "Une seule fois", "Cent fois", "Elle ne compte pas sans le sens"], bonne: 0, explication: "« La bonne action vaut dix fois autant » (at-Tirmidhī)." },
       { q: "Quel est l'ordre d'apprentissage résumé dans le plan de la leçon ?", options: ["Écouter, répéter, te faire corriger, comprendre, pratiquer, réviser", "Mémoriser, oublier, recommencer", "Lire vite, réciter vite, finir vite", "Lire seul, sans jamais écouter"], bonne: 0, explication: "On commence par l'oreille, puis la répétition corrigée, le sens, la pratique, et la révision régulière." },
+      { q: "Que disait le Prophète ﷺ après ce verset, d'après Ibn ʿAbbās ?", ar: "سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَى", options: ["Subḥāna rabbiya l-aʿlā", "Allāhu akbar", "Al-ḥamdu li-llāh", "Astaghfiru llāh"], bonne: 0, explication: "Al-Aʿlā, 1 : « Glorifie le nom de ton Seigneur, le Très Haut » ; il répondait : « Gloire à mon Seigneur, le Très Haut » (Abū Dāwūd)." },
+      { q: "Quel verset Abū Dharr a-t-il vu le Prophète ﷺ répéter toute une nuit ?", options: ["Al-Māʾida, 5:118 : إِن تُعَذِّبْهُمْ…", "Al-Ikhlāṣ, 112:1", "Āyat al-kursī, 2:255", "Al-Fātiḥa, 1:2"], bonne: 0, explication: "Il a répété jusqu'au matin ce verset (Aḥmad, Ibn Māja) : le sens se vit en répétant." },
+      { q: "Quelle partie du Coran Ibn ʿAbbās dit-il avoir apprise du vivant du Prophète ﷺ ?", options: ["Le Mufaṣṣal, les sourates courtes de la fin", "Tout le Coran", "Seulement al-Baqara", "Seulement la sourate Yūsuf"], bonne: 0, explication: "Bukhārī rapporte qu'il avait appris le Mufaṣṣal : on commence par le plus court et le plus facile." },
     ],
   },
 
@@ -375,16 +406,24 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { sorte: "texte", texte: "Les savants comptent cinq zones et, selon Ibn al-Jazarī, dix-sept points de sortie. La page « La bouche en coupe » de l'alphabet montre chaque lettre à sa place ; voici l'essentiel." },
       {
         sorte: "cartes",
+        titre: "Deux définitions",
+        cartes: [
+          { titre: "La lettre (ḥarf)", ar: "الْحَرْفُ", texte: "Un son qui s'appuie sur un point précis de la bouche ou de la gorge (ou sur un point que l'on estime, comme pour les voyelles longues)." },
+          { titre: "Le point de sortie (makhraj)", ar: "الْمَخْرَجُ", texte: "L'endroit d'où sort la lettre, là où le son s'appuie ou s'arrête quand on la prononce." },
+        ],
+      },
+      {
+        sorte: "cartes",
         titre: "Les cinq zones",
         cartes: [
-          { titre: "La cavité (al-jawf)", ar: "ا و ي", texte: "Les trois voyelles longues : l'alif après une fatha, le wāw sākin après une damma, le yāʾ sākin après une kasra (نُوحِيهَا). Le son se prolonge dans l'air de la bouche et de la gorge, jusqu'à la fin du souffle." },
+          { titre: "La cavité (al-jawf)", ar: "ا و ي", texte: "Les trois voyelles longues : l'alif après une fatha, le wāw sākin après une damma, le yāʾ sākin après une kasra (نُوحِيهَا). Le son se prolonge dans l'air de la bouche et de la gorge, jusqu'à la fin du souffle. Le nez n'intervient pas : on les appelle aussi les lettres « de l'air » (hawāʾiyya)." },
           { titre: "La gorge (al-ḥalq)", ar: "ء ه · ع ح · غ خ", texte: "Trois étages : le fond de la gorge (ء, ه), le milieu (ع, ح), le haut, près de la bouche (غ, خ)." },
           { titre: "La langue (al-lisān)", ar: "ق ك ج ش ي ض ل ن ر ط د ت ظ ذ ث ص ز س", texte: "Dix-huit lettres : le fond de la langue (ق, puis ك un peu plus en avant), le milieu (ج ش ي), les bords contre les molaires (ض), la pointe (ل ن ر ; ط د ت ; ظ ذ ث ; ص ز س)." },
           { titre: "Les lèvres (ash-shafatān)", ar: "ف و ب م", texte: "ف : le bord des incisives du haut sur la lèvre du bas. و, ب, م : les deux lèvres (arrondies pour و, fermées pour ب et م)." },
           { titre: "Le nez (al-khayshūm)", ar: "نّ مّ", texte: "La ghunna : le son nasal du nūn et du mīm, qui résonne dans le nez." },
         ],
       },
-      { sorte: "lettres", titre: "Les lettres de la gorge", lettres: "ء ه ع ح غ خ", texte: "Ce sont aussi les six lettres de l'iẓhār : devant elles, le nūn sākin se prononce clairement." },
+      { sorte: "lettres", titre: "Les lettres de la gorge", lettres: "ء ه ع ح غ خ", texte: "Ce sont aussi les six lettres de l'iẓhār : devant elles, le nūn sākin se prononce clairement. Les trois étages de la gorge se retrouvent dans cette règle : le fond (ء ه), le milieu (ع ح), le haut (غ خ)." },
       {
         sorte: "cartes",
         titre: "Trouver le point de sortie d'une lettre",
@@ -404,6 +443,8 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { q: "D'où sort la lettre ض ?", options: ["D'un bord (ou des deux) de la langue contre les molaires", "De la pointe de la langue", "Des lèvres", "Du fond de la gorge"], bonne: 0, explication: "Le ḍād sort du bord de la langue, contre les molaires du haut : c'est la lettre qui donne son nom à l'arabe, « la langue du ḍād »." },
       { q: "Laquelle sort le plus au fond de la gorge ?", options: ["ء", "خ", "ع", "ق"], bonne: 0, explication: "La hamza (avec le hāʾ) sort du fond de la gorge ; خ du haut ; ق est déjà une lettre de la langue." },
       { q: "Pour trouver le point de sortie d'une lettre, on…", options: ["la dit sans voyelle après une hamza voyellée (أَبْ) et on note où le son s'arrête", "la dit le plus fort possible", "la dit en fermant le nez", "la répète sans voyelle ni hamza"], bonne: 0, explication: "Avec أَبْ, أَتْ, أَقْ, أَمْ, l'endroit où le son s'arrête est le point de sortie." },
+      { q: "Qu'est-ce que le makhraj d'une lettre ?", options: ["L'endroit où le son de la lettre s'appuie ou s'arrête", "Sa durée en temps", "Sa voyelle", "Son nom dans l'alphabet"], bonne: 0, explication: "Le makhraj est le point de sortie de la lettre ; on le trouve en la disant sans voyelle après une hamza." },
+      { q: "Le nez intervient-il dans les trois lettres de la cavité (ا و ي) ?", options: ["Non : le son court dans l'air de la bouche et de la gorge", "Oui, comme pour la ghunna", "Oui, pour le yāʾ seulement", "Elles sortent des lèvres"], bonne: 0, explication: "Ces lettres sont dites « de l'air » (hawāʾiyya) : seul le nūn et le mīm font résonner le nez." },
     ],
   },
 
@@ -435,9 +476,25 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "Le rebond (al-qalqala)", ar: "قُطْبُ جَدٍ", texte: "ق ط ب ج د : sans voyelle, elles rebondissent. Une leçon entière lui est consacrée." },
           { titre: "La douceur (al-līn)", ar: "خَوْفٌ · بَيْتٌ", texte: "Le wāw et le yāʾ sākin après une fatha : ils se disent sans effort." },
           { titre: "La déviation (al-inḥirāf)", ar: "ل ر", texte: "Le son dévie de son point : vers les bords de la langue pour ل, vers le dos de la langue pour ر." },
-          { titre: "La répétition (at-takrīr)", ar: "ر", texte: "La langue est prête à vibrer pour le rāʾ : on le sait pour éviter de le rouler." },
+          { titre: "La répétition (at-takrīr)", ar: "ر", texte: "La langue est prête à vibrer pour le rāʾ : on le sait pour éviter de le rouler. Sur un rāʾ doublé, on ne donne qu'un seul contact de la langue." },
           { titre: "La diffusion (at-tafashshī)", ar: "ش", texte: "Le souffle se répand dans la bouche avec le shīn." },
           { titre: "L'allongement (al-istiṭāla)", ar: "ض", texte: "Le son du ḍād glisse le long du bord de la langue." },
+        ],
+      },
+      {
+        sorte: "cartes",
+        titre: "À quoi servent les caractéristiques ?",
+        cartes: [
+          { titre: "Distinguer des lettres qui sortent du même endroit", ar: "ط د ت", texte: "Le ṭāʾ, le dāl et le tāʾ sortent du même point de la langue ; on les distingue par leurs caractéristiques (le ṭāʾ est lourd, plaqué ; le tāʾ est soufflé ; le dāl est sonore)." },
+          { titre: "Savoir si une lettre est lourde ou légère", texte: "Cela décide de règles comme la ghunna de l'ikhfāʾ, l'alif lourd ou léger, le rāʾ." },
+          { titre: "Perfectionner la prononciation", texte: "Un kāf dit avec trop de souffle se rapproche du tāʾ : la lettre change, c'est une faute claire." },
+        ],
+      },
+      {
+        sorte: "cartes",
+        titre: "Une règle sur l'idhlāq",
+        cartes: [
+          { titre: "Un mot long contient une lettre facile", ar: "كَمَثَلِ ٱلْعَنكَبُوتِ", texte: "Un mot arabe de quatre ou cinq lettres de base contient au moins une lettre d'idhlāq (ف ر م ن ل ب). Dans ٱلْعَنكَبُوتِ (al-ʿAnkabūt, 29:41), ce sont le nūn et le bāʾ ; dans قِرْطَاسٍ, le rāʾ. Les lettres d'iṣmāt, plus « lourdes » à articuler, ne suffisent pas à former un tel mot." },
         ],
       },
       {
@@ -459,6 +516,9 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { q: "Quelles sont les quatre lettres où la langue se plaque au palais (al-iṭbāq) ?", options: ["ص ض ط ظ", "خ غ ق ك", "ء ه ع ح", "ل ن ر م"], bonne: 0, explication: "Ce sont les plus lourdes de toutes : ṣād, ḍād, ṭāʾ, ẓāʾ." },
       { q: "Le souffle s'échappe avec quelle lettre ?", options: ["ه", "ب", "د", "ق"], bonne: 0, explication: "Le hāʾ fait partie des dix lettres soufflées (فَحَثَّهُ شَخْصٌ سَكَتْ)." },
       { q: "Le tāʾ de تَبَّتْ doit-il être soufflé fortement ?", ar: "تَبَّتْ", options: ["Non : trop de souffle le ferait tourner en sīn", "Oui, plus que toute autre lettre", "Oui, comme un hāʾ", "Il n'a pas de souffle du tout"], bonne: 0, explication: "Le tāʾ fait partie des lettres soufflées, mais avec mesure : il se dit net, avec un léger souffle." },
+      { q: "Un mot de quatre ou cinq lettres de base contient forcément…", options: ["Au moins une lettre d'idhlāq (ف ر م ن ل ب)", "Une lettre de qalqala", "Une lettre lourde", "Une lettre soufflée"], bonne: 0, explication: "C'est la règle de l'idhlāq : les lettres d'iṣmāt seules ne forment pas un mot de quatre ou cinq lettres de base." },
+      { q: "Quelle lettre d'idhlāq contient قِرْطَاسٍ ?", ar: "قِرْطَاسٍ", options: ["ر", "ق", "ط", "س"], bonne: 0, explication: "Le rāʾ fait partie de فَرَّ مِنْ لُبٍّ ; le qāf, le ṭāʾ et le sīn sont des lettres d'iṣmāt." },
+      { q: "La lettre ن est…", options: ["Entre les deux : ni bloquée, ni coulante (tawassuṭ, لِنْ عُمَرْ)", "Une lettre de shidda", "Une lettre de qalqala", "Une lettre lourde"], bonne: 0, explication: "ل ن ع م ر ont la caractéristique intermédiaire (at-tawassuṭ)." },
     ],
   },
 
@@ -513,7 +573,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "avec une fatha ou une damma", ar: "رَبِّ · رُسُلٌ · رِزْقًا", texte: "رَ et رُ (et leurs tanwīns) sont lourds ; le rāʾ de رِزْقًا, avec une kasra, est léger." },
           { titre: "sākin après une fatha ou une damma", ar: "يَرْجِعُونَ · ٱلْقُرْءَانُ", texte: "La voyelle d'avant décide : fatha ou damma, il est lourd." },
           { titre: "sākin après une kasra qui n'est pas d'origine", ar: "ٱرْجِعُوٓا۟", texte: "La kasra de l'alif de liaison ne compte pas : il est lourd." },
-          { titre: "sākin après une kasra, suivi d'une lettre lourde", ar: "قِرْطَاسٍ · فِرْقَةٍ · مِرْصَادًا", texte: "La lettre lourde qui suit dans le même mot, sans kasra, le garde lourd. Dans فِرْقٍ (ash-Shuʿarāʾ, 63), la lettre lourde porte une kasra : les deux lectures, lourde et légère, sont permises." },
+          { titre: "sākin après une kasra, suivi d'une lettre lourde", ar: "قِرْطَاسٍ · فِرْقَةٍ · مِرْصَادًا", texte: "La lettre lourde qui suit dans le même mot, sans kasra, le garde lourd. Dans فِرْقٍ (ash-Shuʿarāʾ, 63), la lettre lourde porte une kasra : en enchaînant, les deux lectures, lourde et légère, sont permises ; à l'arrêt, le qāf devient sākin : beaucoup de maîtres ne lisent alors que le rāʾ lourd, d'autres gardent les deux lectures." },
         ],
       },
       {
@@ -529,7 +589,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       {
         sorte: "texte",
         titre: "À l'arrêt",
-        texte: "Quand on s'arrête sur un rāʾ, il devient sākin : on regarde la lettre d'avant, et si elle est sākina (autre qu'un yāʾ), celle d'avant encore. ٱلْقَدْرِ se dit « al-qadr », lourd (fatha sur le qāf) ; ٱلذِّكْرِ « adh-dhikr », léger (kasra sur le dhāl). Pour مِصْرَ et ٱلْقِطْرِ, les deux sont permis : on préfère lourd pour مِصْرَ et léger pour ٱلْقِطْرِ, comme quand on enchaîne.",
+        texte: "Quand on s'arrête sur un rāʾ, il devient sākin : on regarde la lettre d'avant, et si elle est sākina (autre qu'un yāʾ), celle d'avant encore. ٱلْقَدْرِ se dit « al-qadr », lourd (fatha sur le qāf) ; ٱلذِّكْرِ « adh-dhikr », léger (kasra sur le dhāl). Pour مِصْرَ (Yūsuf, 99) et ٱلْقِطْرِ (Saba', 12), les deux sont permis : on préfère lourd pour مِصْرَ et léger pour ٱلْقِطْرِ, comme quand on enchaîne.",
       },
       {
         sorte: "cartes",
@@ -551,7 +611,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "At-Tawba, 122", ar: "فِرْقَةٍ", texte: "Le qāf lourd porte une fatha.", regle: "ra-lourd" },
           { titre: "An-Naba', 21", ar: "مِرْصَادًا", texte: "Le ṣād lourd porte une fatha.", regle: "ra-lourd" },
           { titre: "Al-Fajr, 14", ar: "لَبِٱلْمِرْصَادِ", texte: "Le ṣād lourd porte une fatha.", regle: "ra-lourd" },
-          { titre: "Si la lettre lourde porte une kasra", ar: "فِرْقٍ", texte: "Dans فِرْقٍ (ash-Shuʿarāʾ, 63), le qāf porte une kasra : c'est pourquoi les deux lectures sont permises." },
+          { titre: "Si la lettre lourde porte une kasra", ar: "فِرْقٍ", texte: "Dans فِرْقٍ (ash-Shuʿarāʾ, 63), le qāf porte une kasra : c'est pourquoi les deux lectures sont permises en enchaînant. À l'arrêt, le qāf n'a plus de kasra, il est sākin : la plupart des maîtres lisent alors le rāʾ lourd, comme dans فِرْقَةٍ, et certains gardent les deux lectures." },
         ],
       },
       {
@@ -563,6 +623,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "يَسْرِ", ar: "يَسْرِ", texte: "Al-Fajr, 4 : même cas, le yāʾ est tombé. À l'arrêt, le rāʾ se dit léger ou lourd (rāʾ sākin après un sīn sākin, lui-même après une fatha)." },
         ],
       },
+      { sorte: "texte", titre: "Sentir la différence", texte: "Le rāʾ lourd se dit la bouche pleine, la langue creusée et la bouche plus haute que large, un peu comme un « o » ; le rāʾ léger se dit la bouche plus plate et plus large, comme un « i ». Une fois que tu sais si un rāʾ est lourd ou léger, garde le même choix chaque fois que la situation se reproduit : on ne lit pas le même mot tantôt lourd, tantôt léger, sauf là où les deux lectures sont permises." },
       { sorte: "exemples", titre: "Rāʾ lourds", regle: "ra-lourd", nombre: 6 },
       { sorte: "exemples", titre: "Rāʾ légers", regle: "ra-leger", nombre: 6 },
     ],
@@ -576,6 +637,8 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { q: "Combien de mots ont un rāʾ sākin lourd après une kasra devant une lettre lourde sans kasra ?", options: ["Cinq", "Un seul", "Dix", "Aucun"], bonne: 0, explication: "قِرْطَاسٍ, إِرْصَادًا, فِرْقَةٍ, مِرْصَادًا et لَبِٱلْمِرْصَادِ." },
       { q: "À l'arrêt sur حِجْرٍ, le rāʾ est…", ar: "حِجْرٍ", options: ["léger : jīm sākin léger après une kasra", "lourd : il est sākin", "lourd : il suit une fatha", "muet"], bonne: 0, explication: "On regarde la lettre d'avant (jīm sākin, légère) puis celle d'avant encore (kasra) : le rāʾ est léger." },
       { q: "À l'arrêt sur نُذُرِ (al-Qamar, 18), que permet-on ?", ar: "وَنُذُرِ", options: ["Le rāʾ léger ou lourd", "Seulement lourd", "Seulement léger", "Un rāʾ doublé"], bonne: 0, explication: "Le yāʾ final est tombé : léger si l'on garde la kasra en tête, lourd si l'on regarde la damma d'avant." },
+      { q: "À l'arrêt sur فِرْقٍ (26:63), comment lit-on le plus souvent le rāʾ ?", ar: "فِرْقٍ", options: ["lourd : le qāf devient sākin", "léger : le rāʾ suit une kasra", "muet", "avec une voyelle"], bonne: 0, explication: "En enchaînant, les deux lectures sont permises (le qāf a une kasra). À l'arrêt, le qāf est sākin, lettre lourde : la plupart des maîtres lisent le rāʾ lourd, certains gardent encore les deux lectures." },
+      { q: "Dans مِصْرَ (12:99) et ٱلْقِطْرِ (34:12), le rāʾ à l'arrêt…", ar: "مِصْرَ · ٱلْقِطْرِ", options: ["admet les deux lectures : on préfère lourd pour مِصْرَ et léger pour ٱلْقِطْرِ", "est toujours lourd", "est toujours léger", "ne se prononce pas"], bonne: 0, explication: "Le rāʾ suit une lettre lourde sākina, elle-même après une kasra : les deux sont permis ; ces préférences sont celles que donnent ces leçons." },
     ],
   },
 
@@ -675,7 +738,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "Le nūn clair, caché ou fondu", texte: "Iẓhār : la pointe de la langue touche son point de sortie et le nūn s'entend net. Ikhfāʾ : la langue ne touche pas le palais, le nūn se tient dans le nez. Idghām : le nūn disparaît dans la lettre suivante. Quelle que soit la règle, c'est le nez qui porte la ghunna : on ne nasalise ni la voyelle précédente ni la lettre suivante." },
         ],
       },
-      { sorte: "lettres", titre: "1. L'iẓhār (ḥalqī) : le nūn se prononce clairement", lettres: "ء ه ع ح غ خ", texte: "Devant les six lettres de la gorge (أَخِي هَاكَ عِلْمًا حَازَهُ غَيْرُ خَاسِرِ), on dit le nūn net, sans prolonger le son du nez : مَنْ ءَامَنَ, عَذَابٌ أَلِيمٌ.", regle: "izhar-halqi" },
+      { sorte: "lettres", titre: "1. L'iẓhār (ḥalqī) : le nūn se prononce clairement", lettres: "ء ه ع ح غ خ", texte: "Devant les six lettres de la gorge (أَخِي هَاكَ عِلْمًا حَازَهُ غَيْرُ خَاسِرِ), on dit le nūn net, sans prolonger le son du nez : مَنْ ءَامَنَ, عَذَابٌ أَلِيمٌ. Les trois étages de la gorge sont concernés : le fond (ء ه), le milieu (ع ح), le haut (غ خ).", regle: "izhar-halqi" },
       { sorte: "exemples", regle: "izhar-halqi", nombre: 4 },
       { sorte: "lettres", titre: "2. L'idghām : le nūn se fond dans la lettre suivante", lettres: "ي ر م ل و ن", texte: "Les six lettres de يَرْمَلُونَ, au début du mot suivant. Avec ghunna (2 temps) devant ي ن م و (يَنْمُو) : مَن يَقُولُ « may-yaqūlu », مِن نِّعْمَةٍ. Sans ghunna devant ل et ر : مِن رَّبِّهِمْ « mir-rabbihim », هُدًى لِّلْمُتَّقِينَ « hudal-lil-muttaqīn ».", regle: "idgham-ghunna" },
       { sorte: "exemples", titre: "Idghām avec ghunna", regle: "idgham-ghunna", nombre: 4 },
@@ -698,7 +761,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "La pause brève", ar: "مَنْ ۜ رَاقٍ", texte: "Al-Qiyāma, 27 : la sakta sépare le nūn du rāʾ : le nūn se prononce donc clairement, sans se fondre." },
         ],
       },
-      { sorte: "lettres", titre: "3. L'iqlāb : le nūn devient mīm", lettres: "ب", texte: "Devant ب, le nūn se change en un mīm caché, lèvres à peine jointes, avec une ghunna de 2 temps : مِنۢ بَعْدِ « mim-baʿdi », سَمِيعٌۢ بَصِيرٌ « samīʿum-baṣīr ».", regle: "iqlab" },
+      { sorte: "lettres", titre: "3. L'iqlāb : le nūn devient mīm", lettres: "ب", texte: "Devant ب, le nūn se change en un mīm caché, lèvres à peine jointes, avec une ghunna de 2 temps : مِنۢ بَعْدِ « mim-baʿdi », سَمِيعٌۢ بَصِيرٌ « samīʿum-baṣīr ». On l'appelle al-qalb, « le retournement » : le nūn est retourné en mīm, lettre qui lui ressemble par la ghunna et qui rejoint le bāʾ sur les lèvres.", regle: "iqlab" },
       {
         sorte: "cartes",
         titre: "L'iqlāb dans un même mot",
@@ -726,6 +789,10 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { q: "Dans أَنۢبِئْهُم, le nūn devant le bāʾ…", ar: "أَنۢبِئْهُم", options: ["se change en mīm (iqlāb), même dans un seul mot", "reste net (iẓhār)", "se fond dans le bāʾ", "se cache sans changer"], bonne: 0, explication: "L'iqlāb concerne le nūn devant ب, que les deux lettres soient dans un ou deux mots." },
       { q: "Devant quelles lettres l'idghām du nūn garde-t-il sa ghunna ?", options: ["ي ن م و", "ل et ر", "ء ه ع ح غ خ", "ب seulement"], bonne: 0, explication: "Devant ي ن م و (يَنْمُو) on garde 2 temps de ghunna ; devant ل et ر, le nūn se fond sans ghunna." },
       { q: "Pourquoi n'y a-t-il pas d'idghām dans ٱلدُّنْيَا ?", ar: "ٱلدُّنْيَا", options: ["Le nūn et le yāʾ sont dans le même mot", "Le yāʾ n'est pas une lettre d'idghām", "Il y a une sakta", "C'est une lettre lunaire"], bonne: 0, explication: "L'idghām ne se fait qu'entre deux mots ; dans un même mot, c'est l'iẓhār muṭlaq." },
+      { q: "Pourquoi appelle-t-on l'iqlāb « al-qalb » ?", options: ["Le nūn est retourné en mīm", "Le bāʾ est retourné en nūn", "Le tanwīn tombe", "La voyelle change"], bonne: 0, explication: "Devant le bāʾ, le nūn devient un mīm caché, avec une ghunna de 2 temps." },
+      { q: "Combien de lettres provoquent l'iẓhār ḥalqī ?", options: ["6", "4", "15", "1"], bonne: 0, explication: "Les six lettres de la gorge : ء ه ع ح غ خ (أَخِي هَاكَ عِلْمًا حَازَهُ غَيْرُ خَاسِرِ)." },
+      { q: "Dans le muṣḥaf, que signale un soukoun sur un nūn ?", ar: "مِنْ عِلْمٍ", options: ["L'iẓhār : le nūn se dit net", "L'ikhfāʾ", "L'iqlāb", "L'idghām"], bonne: 0, explication: "Le soukoun signale le nūn net ; pour l'ikhfāʾ et l'idghām, le nūn n'a aucun signe ; pour l'iqlāb, un petit mīm." },
+      { q: "Pour مَنْ ءَامَنَ, la langue touche-t-elle le point du nūn ?", ar: "مَنْ ءَامَنَ", options: ["Oui : devant ء, le nūn est net (iẓhār)", "Non : c'est un ikhfāʾ", "Non : c'est un idghām", "Non : c'est un iqlāb"], bonne: 0, explication: "Le nūn sākin devant la hamza, lettre de la gorge, se dit clairement." },
     ],
   },
 
@@ -740,8 +807,17 @@ export const LECONS_TAJWID: LeconTajwid[] = [
     blocs: [
       { sorte: "lettres", titre: "1. L'ikhfāʾ shafawī, devant ب", lettres: "ب", texte: "Les lèvres se touchent à peine, la ghunna dure 2 temps : هُم بِمُؤْمِنِينَ, تَرْمِيهِم بِحِجَارَةٍ.", regle: "ikhfa-shafawi" },
       { sorte: "exemples", regle: "ikhfa-shafawi", nombre: 4 },
+      {
+        sorte: "cartes",
+        titre: "Deux façons permises pour l'ikhfāʾ shafawī",
+        cartes: [
+          { titre: "Lèvres jointes sans appuyer", ar: "هُم بِمُؤْمِنِينَ", texte: "On pose les lèvres l'une contre l'autre, sans les serrer, et la ghunna dure 2 temps ; le bāʾ qui suit reste net." },
+          { titre: "Un très léger écart", texte: "On laisse un écart minuscule entre les lèvres : la ghunna dure aussi 2 temps. Dans les deux cas, on ne serre pas les lèvres sur le mīm." },
+        ],
+      },
       { sorte: "lettres", titre: "2. L'idghām shafawī, devant م", lettres: "م", texte: "Les deux mīm se fondent en un mīm doublé, avec une ghunna de 2 temps : لَهُم مَّا, قُلُوبِهِم مَّرَضٌ.", regle: "idgham-shafawi" },
       { sorte: "exemples", regle: "idgham-shafawi", nombre: 4 },
+      { sorte: "texte", titre: "Le signe de l'idghām shafawī", texte: "Le second mīm porte une chadda : c'est le signe de l'idghām, car aucun mot arabe ne commence par une lettre doublée. Dans لَهُم مَّا, le mīm sākin n'a pas de signe et le mīm suivant est doublé." },
       { sorte: "texte", titre: "3. L'iẓhār shafawī, devant les autres lettres", texte: "Les 26 autres lettres : on ferme les lèvres sur le mīm, sans prolonger la ghunna : عَلَيْهِمْ غَيْرِ, أَنْعَمْتَ. Attention devant و et ف, si proches des lèvres qu'on serait tenté de cacher le mīm : عَلَيْهِمْ وَلَا, هُمْ فِيهَا." },
       { sorte: "exemples", regle: "izhar-shafawi", nombre: 4 },
     ],
@@ -749,6 +825,9 @@ export const LECONS_TAJWID: LeconTajwid[] = [
     sortes: ["regle", "lis"],
     questions: [
       { q: "Devant quelles lettres faut-il veiller particulièrement à l'iẓhār du mīm ?", options: ["و et ف", "ب et م", "ء et ه", "ق et ك"], bonne: 0, explication: "Le wāw et le fāʾ sortent des lèvres, comme le mīm : le risque de le cacher y est le plus grand." },
+      { q: "Que signale la chadda sur le second mīm de لَهُم مَّا ?", ar: "لَهُم مَّا", options: ["L'idghām shafawī : les deux mīm se fondent", "L'iqlāb", "Un madd de 6 temps", "Une qalqala"], bonne: 0, explication: "Le mīm sākin se fond dans le mīm qui suit : un mīm doublé avec 2 temps de ghunna." },
+      { q: "Que fait-on du mīm sākin devant un bāʾ, dans هُم بِمُؤْمِنِينَ ?", ar: "هُم بِمُؤْمِنِينَ", options: ["On le cache : lèvres jointes sans appuyer, ghunna de 2 temps", "On le dit net, sans ghunna", "On le fond dans le bāʾ", "On l'allonge de 6 temps"], bonne: 0, explication: "C'est l'ikhfāʾ shafawī." },
+      { q: "Devant quelle lettre le mīm sākin se dit-il net (iẓhār shafawī) ?", options: ["ك", "ب", "م", "Aucune"], bonne: 0, explication: "Devant ب, ikhfāʾ ; devant م, idghām ; devant toutes les autres lettres, dont ك, iẓhār." },
     ],
   },
 
@@ -763,6 +842,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
     blocs: [
       { sorte: "lettres", titre: "Le nūn et le mīm doublés", lettres: "نّ مّ", texte: "إِنَّ, ثُمَّ, ٱلنَّاسِ, أَمَّا : on tient le son du nez 2 temps, la bouche immobile, avant de passer à la voyelle.", regle: "ghunna" },
       { sorte: "texte", titre: "Complète ou incomplète", texte: "La ghunna est complète (2 temps tenus) quand elle est l'essentiel du son : nūn et mīm doublés, idghām avec ghunna, ikhfāʾ, iqlāb. Elle est incomplète (naturelle, courte) quand le nūn ou le mīm se prononcent clairement. Elle vient toujours du nez : on ne nasalise pas les autres lettres, ni les voyelles qui précèdent." },
+      { sorte: "texte", titre: "D'où vient le nūn doublé ?", texte: "Un nūn ou un mīm doublé vient de deux lettres : l'une sākina, l'autre voyellée ; la première est fondue dans la seconde. Le son du nez qui reste dure 2 temps." },
       { sorte: "exemples", regle: "ghunna", nombre: 5 },
       {
         sorte: "cartes",
@@ -781,6 +861,8 @@ export const LECONS_TAJWID: LeconTajwid[] = [
     questions: [
       { q: "Combien de temps dure la ghunna de إِنَّ ?", ar: "إِنَّ", options: ["2 temps", "1 temps", "4 temps", "6 temps"], bonne: 0, explication: "Le nūn doublé porte une ghunna complète de 2 temps." },
       { q: "Où la ghunna est-elle la plus pleine ?", options: ["Sur le nūn ou le mīm doublé", "Dans l'ikhfāʾ", "Sur un nūn avec voyelle", "Dans l'iẓhār"], bonne: 0, explication: "Le nūn et le mīm doublés ont la ghunna la plus complète ; puis l'idghām, puis l'ikhfāʾ." },
+      { q: "Un nūn doublé (نّ) vient…", options: ["De deux nūn dont le premier est fondu dans le second", "D'un nūn et d'un alif", "D'un nūn et d'une hamza", "D'un seul nūn allongé"], bonne: 0, explication: "Le nūn doublé réunit un nūn sākin et un nūn voyellé : d'où ses 2 temps de ghunna." },
+      { q: "La ghunna sort…", options: ["Du nez, jamais des autres lettres", "Du fond de la gorge", "Des lèvres", "De toutes les lettres"], bonne: 0, explication: "Elle vient du nez (khayshūm) et ne concerne que le nūn et le mīm : on ne nasalise pas les autres lettres." },
     ],
   },
 
@@ -806,6 +888,9 @@ export const LECONS_TAJWID: LeconTajwid[] = [
         titre: "Quand la fusion est interdite",
         cartes: [
           { titre: "Après une lettre de prolongation", ar: "قَالُوا۟ وَهُمْ · فِى يَوْمٍ", texte: "Le wāw de prolongation de قَالُوا۟ et le yāʾ de فِى ne se fondent pas dans le wāw et le yāʾ qui suivent : on les prononce chacun, sinon on perdrait la voyelle longue." },
+          { titre: "Lām devant nūn", ar: "قُلْ نَعَمْ", texte: "Dans قُلْ نَعَمْ (aṣ-Ṣāffāt, 18), le lām sākin reste net devant le nūn : on ne dit pas « qun-naʿam »." },
+          { titre: "Lām devant tāʾ", ar: "فَٱلْتَقَمَهُ", texte: "Dans فَٱلْتَقَمَهُ ٱلْحُوتُ (aṣ-Ṣāffāt, 142), le lām sākin du verbe reste net devant le tāʾ." },
+          { titre: "Deux lettres de la gorge voisines", ar: "فَسَبِّحْهُ · لَا تُزِغْ قُلُوبَنَا · أَفْرِغْ عَلَيْنَا · لَا تُطِعْهُ", texte: "Le ḥāʾ ne se fond pas dans le hāʾ (50:40), le ghayn ne se fond ni dans le qāf (3:8) ni dans le ʿayn (2:250), le ʿayn ne se fond pas dans le hāʾ (96:19) : on dit chaque lettre." },
           { titre: "Devant une sakta", ar: "مَالِيَهْ هَلَكَ", texte: "Dans مَالِيَهْ ۜ هَلَكَ, le premier hāʾ (hāʾ de pause) se prononce sākin, et la pause brève le sépare du hāʾ suivant : il ne s'y fond pas (la fusion des deux hāʾ est l'autre façon permise, sans sakta)." },
         ],
       },
@@ -817,6 +902,8 @@ export const LECONS_TAJWID: LeconTajwid[] = [
     sortes: ["regle", "lis"],
     questions: [
       { q: "Dans بَسَطتَ, la fusion du ṭāʾ dans le tāʾ est…", ar: "بَسَطتَ", options: ["incomplète : le ṭāʾ garde son poids", "complète", "absente", "avec ghunna"], bonne: 0, explication: "Le ṭāʾ entre dans le tāʾ mais garde sa lourdeur (iṭbāq) : idghām incomplet." },
+      { q: "Dans قُلْ نَعَمْ (37:18), que fait le lām ?", ar: "قُلْ نَعَمْ", options: ["Il reste net : pas de fusion dans le nūn", "Il se fond dans le nūn, avec ghunna", "Il se fond dans le nūn, sans ghunna", "Il s'allonge"], bonne: 0, explication: "Seuls ل devant ر et ق devant ك se fondent obligatoirement ; le lām devant le nūn reste net." },
+      { q: "Le ghayn de لَا تُزِغْ قُلُوبَنَا (3:8) se fond-il dans le qāf ?", ar: "لَا تُزِغْ قُلُوبَنَا", options: ["Non : les deux lettres se disent nettement", "Oui, avec ghunna", "Oui, sans ghunna", "Seulement à l'arrêt"], bonne: 0, explication: "Deux lettres de la gorge voisines ne se fondent pas." },
     ],
   },
 
@@ -881,6 +968,13 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "Le madd tamkīn", ar: "حُيِّيتُم", texte: "Un yāʾ doublé avec kasra suivi d'un yāʾ sākin : on marque bien les deux yāʾ, 2 temps." },
         ],
       },
+      {
+        sorte: "cartes",
+        titre: "Des mots écrits sans alif",
+        cartes: [
+          { titre: "Une voyelle longue notée par un petit signe, ou pas écrite", ar: "هَٰذَا · ذَٰلِكَ · كَذَٰلِكَ · إِلَٰهٌ · ٱلسَّمَٰوَٰتِ · دَاوُۥدُ · ٱللَّهُ", texte: "Dans ces mots, la voyelle longue est notée par un petit alif (un petit wāw pour le second « ū » de دَاوُۥدُ), ou n'est pas écrite du tout (ٱللَّهُ). On la dit pourtant 2 temps : « hādhā », « dhālika », « ilāh », « as-samāwāt », « Allāh »." },
+        ],
+      },
       { sorte: "exemples", regle: "madd-badal", nombre: 3 },
       { sorte: "exemples", regle: "madd-sila-sughra", nombre: 3 },
       { sorte: "texte", titre: "La voyelle longue qui s'écourte", texte: "Une voyelle longue en fin de mot, devant un alif de liaison, ne se prolonge pas : deux soukouns se rencontreraient. فِى ٱلْأَرْضِ se dit « fi l-arḍi », قَالُوا۟ ٱتَّخَذَ « qālu ttakhadha ». On ne la reprend que si l'on s'arrête sur le mot." },
@@ -891,6 +985,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
     questions: [
       { q: "Quelles sont les trois lettres de prolongation ?", options: ["ا و ي", "ء ه ع", "ن م ل", "ق ط ب"], bonne: 0, explication: "L'alif, le wāw et le yāʾ, réunis dans نُوحِيهَا." },
       { q: "Comment se dit فِى ٱلْأَرْضِ ?", ar: "فِى ٱلْأَرْضِ", options: ["fi l-arḍi", "fī al-arḍi", "fīl-arḍi en allongeant le « ī »", "fi arḍi"], bonne: 0, explication: "Le « ī » de فِى s'écourte devant l'alif de liaison, qui se tait : « fi l-arḍi »." },
+      { q: "Combien de temps dure le « ā » de ذَٰلِكَ, écrit avec un petit alif ?", ar: "ذَٰلِكَ", options: ["2 temps", "1 temps", "4 ou 5 temps", "6 temps"], bonne: 0, explication: "Le petit alif note une voyelle longue naturelle : « dhālika », 2 temps." },
     ],
   },
 
@@ -906,7 +1001,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { sorte: "texte", texte: "Dans le muṣḥaf, la madda posée sur la lettre de prolongation (جَآءَ, قَالُوٓا۟) annonce un allongement de plus de 2 temps." },
       { sorte: "lettres", titre: "Le muttaṣil (obligatoire)", lettres: "جَآءَ · ٱلسَّمَآءِ · سُوٓءَ", texte: "La voyelle longue et la hamza sont dans le même mot : 4 ou 5 temps, toujours. Si l'on s'arrête sur la hamza (يَشَآءُ à la fin d'un verset), on peut aller jusqu'à 6.", regle: "madd-muttasil" },
       { sorte: "exemples", regle: "madd-muttasil", nombre: 4 },
-      { sorte: "lettres", titre: "Le munfaṣil (permis)", lettres: "بِمَآ أُنزِلَ · قُوٓا۟ أَنفُسَكُمْ · فِىٓ أَنفُسِكُمْ", texte: "La voyelle longue finit un mot, la hamza commence le suivant : 4 ou 5 temps. يَٰٓأَيُّهَا, هَٰٓؤُلَآءِ, هَٰٓأَنتُمْ comptent comme munfaṣil : le « yā » de l'appel et le « hā » d'attention sont des mots à part. Par la Shāṭibiyya, le munfaṣil ne se fait jamais à 2 temps : ce choix n'existe que par la voie de la Ṭayyiba, que ces leçons ne suivent pas.", regle: "madd-munfasil" },
+      { sorte: "lettres", titre: "Le munfaṣil (permis)", lettres: "بِمَآ أُنزِلَ · قُوٓا۟ أَنفُسَكُمْ · فِىٓ أَنفُسِكُمْ", texte: "La voyelle longue finit un mot, la hamza commence le suivant : 4 ou 5 temps. يَٰٓأَيُّهَا, هَٰٓؤُلَآءِ, هَٰٓأَنتُمْ comptent comme munfaṣil : le « yā » de l'appel et le « hā » d'attention sont des mots à part. Par la Shāṭibiyya, le munfaṣil ne se fait jamais à 2 temps.", regle: "madd-munfasil" },
       { sorte: "exemples", regle: "madd-munfasil", nombre: 4 },
       { sorte: "lettres", titre: "La ṣila majeure", lettres: "بِهِۦٓ أَحَدًا · مَالَهُۥٓ أَخْلَدَهُۥ", texte: "La ṣila du pronom (« hū / hī ») suivie d'une hamza : 4 ou 5 temps, comme le munfaṣil.", regle: "madd-sila-kubra" },
       { sorte: "exemples", regle: "madd-sila-kubra", nombre: 3 },
@@ -933,6 +1028,16 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { sorte: "texte", titre: "Le madd al-farq", texte: "ءَآلذَّكَرَيْنِ (al-Anʿām 143 et 144), ءَآللَّهُ (Yūnus 59, an-Naml 59), ءَآلْـَٰٔنَ : la hamza de question devant l'article ; la hamza de l'article devient un alif long de 6 temps, qui distingue la question de l'affirmation (c'est un madd lāzim : avec chadda dans ءَآلذَّكَرَيْنِ et ءَآللَّهُ, avec soukoun dans ءَآلْـَٰٔنَ). La Shāṭibiyya permet aussi d'adoucir cette seconde hamza, entre hamza et alif (tas-hīl), sans l'allonger." },
       { sorte: "lettres", titre: "Le madd ʿāriḍ : 2, 4 ou 6 temps", lettres: "ٱلْعَٰلَمِينَ · نَسْتَعِينُ · ٱلرَّحِيمِ", texte: "On s'arrête sur la lettre qui suit la voyelle longue : elle devient sākina, et l'on choisit 2, 4 ou 6 temps. En enchaînant, ce n'est qu'un madd naturel de 2 temps.", regle: "madd-arid" },
       { sorte: "exemples", regle: "madd-arid", nombre: 4 },
+      {
+        sorte: "cartes",
+        titre: "Le madd ʿāriḍ selon l'allure (un conseil, pas une obligation)",
+        cartes: [
+          { titre: "Ḥadr : 2 temps", texte: "En récitation rapide, on choisit volontiers la durée courte. Les trois durées restent permises à toute allure." },
+          { titre: "Tadwīr : 4 temps", texte: "À l'allure moyenne, la durée moyenne s'accorde bien." },
+          { titre: "Taḥqīq : 6 temps", texte: "En récitation lente, pour l'étude, on choisit volontiers la durée longue. Quelle que soit la durée choisie, on la garde à chaque arrêt." },
+        ],
+      },
+      { sorte: "texte", titre: "ٱلْـَٰٔنَ sans question : un simple badal", texte: "Dans ءَآلْـَٰٔنَ (Yūnus, 51 et 91), l'alif long après la hamza de question est un madd lāzim de 6 temps : il porte aussi le nom de madd al-farq, car il distingue la question de l'affirmation. Mais dans ٱلْـَٰٔنَ de Yūsuf, 51 (ٱلْـَٰٔنَ حَصْحَصَ ٱلْحَقُّ), il n'y a pas de question : la hamza précède simplement l'alif, c'est un madd badal de 2 temps." },
       { sorte: "lettres", titre: "Le madd līn : 2, 4 ou 6 temps", lettres: "قُرَيْشٍ · خَوْفٍ · ٱلْبَيْتِ", texte: "Un wāw ou un yāʾ sākin après une fatha, juste avant la lettre où l'on s'arrête : 2, 4 ou 6 temps. En enchaînant, il ne s'allonge pas.", regle: "madd-lin" },
       { sorte: "exemples", regle: "madd-lin", nombre: 4 },
     ],
@@ -941,6 +1046,8 @@ export const LECONS_TAJWID: LeconTajwid[] = [
     questions: [
       { q: "Combien de temps dure le madd de ٱلضَّآلِّينَ ?", ar: "ٱلضَّآلِّينَ", options: ["6 temps", "2 temps", "4 ou 5 temps", "2, 4 ou 6 temps"], bonne: 0, explication: "Le lām doublé qui suit impose le madd lāzim : 6 temps." },
       { q: "En enchaînant ٱلرَّحِيمِ avec le verset suivant, combien de temps pour le « ī » ?", ar: "ٱلرَّحِيمِ", options: ["2 temps", "6 temps", "4 temps", "Il disparaît"], bonne: 0, explication: "Sans arrêt, il n'y a pas de soukoun après le « ī » : c'est un madd naturel de 2 temps." },
+      { q: "Quelle durée du madd ʿāriḍ s'accorde le mieux au taḥqīq, la récitation lente ?", options: ["6 temps", "1 temps", "Aucune", "8 temps"], bonne: 0, explication: "On conseille 2 temps au ḥadr, 4 au tadwīr, 6 au taḥqīq ; les trois durées restent permises, et l'on garde celle qu'on a choisie à chaque arrêt." },
+      { q: "Quelle durée pour le « ā » de ٱلْـَٰٔنَ dans Yūsuf, 51 ?", ar: "ٱلْـَٰٔنَ حَصْحَصَ", options: ["2 temps : un madd badal, sans question", "6 temps : un madd lāzim", "4 ou 5 temps", "Aucune"], bonne: 0, explication: "Sans hamza de question, ٱلْـَٰٔنَ n'a qu'une hamza avant la voyelle longue : badal, 2 temps." },
     ],
   },
 
@@ -960,8 +1067,17 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "1. Lāzim", temps: "6", texte: "Toujours 6 temps." },
           { titre: "2. Muttaṣil", temps: "4 ou 5", texte: "Jusqu'à 6 à l'arrêt sur la hamza." },
           { titre: "3. ʿĀriḍ li-s-sukūn", temps: "2, 4 ou 6", texte: "Seulement à l'arrêt." },
-          { titre: "4. Munfaṣil", temps: "4 ou 5", texte: "Par la voie de la Shāṭibiyya : jamais 2 temps (cela n'existe que par la Ṭayyiba)." },
+          { titre: "4. Munfaṣil", temps: "4 ou 5", texte: "Par la voie de la Shāṭibiyya : jamais 2 temps." },
           { titre: "5. Badal", temps: "2", texte: "La hamza avant la voyelle longue." },
+        ],
+      },
+      {
+        sorte: "cartes",
+        titre: "Deux familles",
+        texte: "Selon le classement le plus courant, les allongements se rangent en deux familles.",
+        cartes: [
+          { titre: "L'allongement originel (aṣlī)", ar: "الْمَدُّ الْأَصْلِيُّ", texte: "La voyelle longue se suffit : ni hamza ni soukoun ne la prolonge. 2 temps : le naturel, le badal, le ʿiwaḍ, la ṣila mineure, le tamkīn." },
+          { titre: "L'allongement dérivé (farʿī)", ar: "الْمَدُّ الْفَرْعِيُّ", texte: "Une cause, hamza ou soukoun, vient s'ajouter après la voyelle longue : le muttaṣil, le munfaṣil, la ṣila majeure (hamza) ; le lāzim, le ʿāriḍ, le līn (soukoun) ; le madd al-farq." },
         ],
       },
       { sorte: "texte", titre: "Le plus fort l'emporte", texte: "Si une même voyelle longue réunit deux causes, on lui donne la durée de la plus forte. يَشَآءُ à l'arrêt : muttaṣil et ʿāriḍ, on peut aller jusqu'à 6. مَـَٔابٍ à l'arrêt : badal et ʿāriḍ, c'est le ʿāriḍ qui décide (2, 4 ou 6)." },
@@ -973,6 +1089,8 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { q: "Quel allongement est le plus fort ?", options: ["Le lāzim", "Le munfaṣil", "Le badal", "Le ʿāriḍ"], bonne: 0, explication: "L'ordre : lāzim, muttaṣil, ʿāriḍ, munfaṣil, badal." },
       { q: "Tu as lu le munfaṣil à 4 temps. Pour le muttaṣil, tu peux choisir…", options: ["4 ou 5 temps, jamais moins de 4", "2 temps", "3 temps", "6 temps seulement"], bonne: 0, explication: "Le muttaṣil, plus fort, n'est jamais plus court que le munfaṣil." },
       { q: "À l'arrêt sur مَـَٔابٍ, quelle règle décide ?", ar: "مَـَٔابٍ", options: ["Le ʿāriḍ : 2, 4 ou 6 temps", "Le badal : 2 temps", "Le lāzim : 6 temps", "Le munfaṣil"], bonne: 0, explication: "Badal et ʿāriḍ se rencontrent : le ʿāriḍ, plus fort, l'emporte." },
+      { q: "Le madd badal fait partie…", options: ["De la famille originelle (aṣlī) : 2 temps", "Du muttaṣil", "Du lāzim", "Du ʿāriḍ"], bonne: 0, explication: "La hamza vient avant la voyelle longue : rien ne la prolonge, elle reste de 2 temps." },
+      { q: "Le madd muttaṣil fait partie…", options: ["De la famille dérivée (farʿī), à cause de la hamza", "De la famille originelle", "Du madd naturel", "Du madd badal"], bonne: 0, explication: "Une hamza suit la voyelle longue : cette cause supplémentaire l'allonge à 4 ou 5 temps." },
     ],
   },
 
@@ -1032,7 +1150,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
     couleur: "pourpre",
     idee: "Vingt-neuf sourates commencent par des lettres qu'on lit par leur nom : 6 temps pour نَقَصَ عَسَلُكُمْ, 2 temps pour حَيْ طَهُرَ, rien pour l'alif.",
     blocs: [
-      { sorte: "lettres", titre: "6 temps : le madd lāzim ḥarfī", lettres: "ن ق ص ع س ل ك م", texte: "نَقَصَ عَسَلُكُمْ : leur nom a trois lettres avec une voyelle longue au milieu (« mīm », « qāf », « ṣād ») : 6 temps. Le ʿayn, dont le milieu est un yāʾ de līn (« ʿayn »), se lit à 4 ou 6 temps (6 de préférence).", regle: "madd-lazim-harfi" },
+      { sorte: "lettres", titre: "6 temps : le madd lāzim ḥarfī", lettres: "ن ق ص ع س ل ك م", texte: "نَقَصَ عَسَلُكُمْ : leur nom a trois lettres avec une voyelle longue au milieu (« mīm », « qāf », « ṣād ») : 6 temps. Le ʿayn, dont le milieu est un yāʾ de līn (« ʿayn »), se lit à 4 ou 6 temps, 6 de préférence (« وَالطُّولُ فُضِّلَا », dit la Shāṭibiyya) ; on garde la même durée dans كٓهيعٓصٓ et dans حمٓ عٓسٓقٓ.", regle: "madd-lazim-harfi" },
       { sorte: "lettres", titre: "2 temps : le madd ṭabīʿī ḥarfī", lettres: "ح ي ط ه ر", texte: "حَيْ طَهُرَ : leur nom a deux lettres (« ḥā », « yā », « ṭā », « hā », « rā ») : 2 temps.", regle: "madd-harfi-tabii" },
       { sorte: "texte", titre: "L'alif", texte: "Son nom, « alif », n'a pas de voyelle longue au milieu : pas d'allongement. الٓمٓ se lit « alif-lāaaam-mīiiim »." },
       {
@@ -1043,9 +1161,10 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "Ikhfāʾ", ar: "عٓسٓقٓ · كٓهيعٓصٓ", texte: "Le nūn de « sīn » se cache devant le qāf, celui de « ʿayn » devant le ṣād." },
           { titre: "Iẓhār", ar: "يسٓ وَٱلْقُرْءَانِ · نٓ وَٱلْقَلَمِ", texte: "Ḥafṣ prononce clairement le nūn devant le wāw." },
           { titre: "Āl ʿImrān, 1-2 : trois façons", ar: "الٓمٓ ٱللَّهُ", texte: "Le mīm sākin de الٓمٓ rencontre l'alif de liaison d'« Allāh » : on lui donne une fatha, non une kasra, pour que le lām d'Allāh reste lourd. En enchaînant, le madd du mīm dure 2 ou 6 temps ; si l'on s'arrête sur الٓمٓ, 6 temps, puis on reprend par « Allāhu »." },
-          { titre: "Mukhaffaf ou muthaqqal", ar: "نٓ · قٓ · يسٓ · الٓمٓ · طسٓمٓ", texte: "Le madd lāzim ḥarfī est mukhaffaf (allégé) quand la dernière lettre du nom n'est pas fondue : نٓ « nūn », قٓ « qāf », يسٓ « sīn ». Il est muthaqqal (alourdi) quand elle se fond dans la lettre suivante : الٓمٓ « lām-mīm », طسٓمٓ « sīn-mīm ». La durée est la même, 6 temps.", regle: "madd-lazim-harfi" },
+          { titre: "Mukhaffaf ou muthaqqal", ar: "نٓ · قٓ · يسٓ · الٓمٓ · طسٓمٓ", texte: "Le madd lāzim ḥarfī est mukhaffaf (allégé) quand la dernière lettre du nom n'est pas fondue : نٓ « nūn » (68:1), قٓ « qāf » (50:1), يسٓ « sīn » (36:1). Il est muthaqqal (alourdi) quand elle se fond dans la lettre suivante : الٓمٓ « lām-mīm » (2:1), طسٓمٓ « sīn-mīm » (26:1). La durée est la même, 6 temps.", regle: "madd-lazim-harfi" },
         ],
       },
+      { sorte: "texte", titre: "Les quatorze combinaisons", texte: "الٓمٓ (2:1), الٓمٓصٓ (7:1), الٓر (10:1), الٓمٓر (13:1), كٓهيعٓصٓ (19:1), طه (20:1), طسٓمٓ (26:1), طسٓ (27:1), يسٓ (36:1), صٓ (38:1), حمٓ (40:1), عٓسٓقٓ (42:2), قٓ (50:1), نٓ (68:1). Elles forment quatorze lettres différentes en tout : ا ل م ص ر ك ه ي ع ط س ح ق ن." },
       { sorte: "exemples", regle: "madd-lazim-harfi", nombre: 6 },
       { sorte: "exemples", regle: "madd-harfi-tabii", nombre: 4 },
     ],
@@ -1057,6 +1176,8 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { q: "Combien de temps pour le « mīm » de الٓمٓ ?", ar: "الٓمٓ", options: ["6 temps", "2 temps", "4 temps", "Aucun"], bonne: 0, explication: "« Mīm » : trois lettres, une voyelle longue au milieu : madd lāzim ḥarfī, 6 temps." },
       { q: "Combien de temps pour le « hā » de طه ?", ar: "طه", options: ["2 temps", "6 temps", "4 ou 5 temps", "Aucun"], bonne: 0, explication: "« Hā » n'a que deux lettres : 2 temps (حَيْ طَهُرَ)." },
       { q: "Combien de sourates commencent par des lettres isolées ?", options: ["29", "14", "7", "114"], bonne: 0, explication: "Vingt-neuf sourates, avec quatorze lettres différentes." },
+      { q: "Dans quelle sourate les lettres isolées sont-elles au verset 2, après حمٓ au verset 1 ?", ar: "عٓسٓقٓ", options: ["Ash-Shūrā (42)", "Maryam (19)", "Yā-Sīn (36)", "Al-Qalam (68)"], bonne: 0, explication: "Ash-Shūrā commence par حمٓ (verset 1) puis عٓسٓقٓ (verset 2)." },
+      { q: "Le ʿayn des lettres isolées se lit…", ar: "كٓهيعٓصٓ", options: ["à 4 ou 6 temps, 6 de préférence, avec la même durée partout", "toujours 2 temps", "toujours 6 temps, sans autre choix", "sans allongement"], bonne: 0, explication: "Le milieu de « ʿayn » est un yāʾ de līn : 4 ou 6 temps sont permis, et la Shāṭibiyya préfère 6 (« وَالطُّولُ فُضِّلَا ») ; on garde la durée choisie." },
     ],
   },
 
@@ -1145,6 +1266,16 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { sorte: "texte", titre: "Le bon et le mauvais arrêt", texte: "L'arrêt complet (tāmm) tombe là où le sens est fini ; l'arrêt suffisant (kāfī) là où la phrase est complète mais le sens se poursuit ; l'arrêt bon (ḥasan) laisse une phrase compréhensible ; l'arrêt laid (qabīḥ) coupe le sens ou le fausse — par exemple s'arrêter sur لَا تَقْرَبُوا۟ ٱلصَّلَوٰةَ. On ne s'y arrête que par nécessité (souffle, éternuement), puis on reprend un peu avant. Le texte de ces leçons ne porte pas les signes d'arrêt : ils figurent dans ton muṣḥaf." },
       {
         sorte: "cartes",
+        titre: "Quatre arrêts, quatre exemples",
+        cartes: [
+          { titre: "Tāmm : le sens est fini", ar: "وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ ⏸ إِنَّ ٱلَّذِينَ كَفَرُوا۟", texte: "Fin d'al-Baqara 5 : la phrase est complète, et la suite (verset 6) ouvre un autre sujet. On peut s'arrêter, puis reprendre directement." },
+          { titre: "Kāfī : la phrase est complète, le sens continue", ar: "لَا يُؤْمِنُونَ ⏸ خَتَمَ ٱللَّهُ عَلَىٰ قُلُوبِهِمْ", texte: "Fin d'al-Baqara 6 : la phrase est complète, mais la suite en est liée par le sens, non par la grammaire. On reprend directement." },
+          { titre: "Ḥasan : compris, mais lié par la grammaire", ar: "ٱلْحَمْدُ لِلَّهِ ⏸ رَبِّ ٱلْعَٰلَمِينَ", texte: "Au milieu d'al-Fātiḥa 2, l'arrêt laisse un sens, mais « rabb al-ʿālamīn » dépend grammaticalement de ce qui précède : on peut s'arrêter, mais on ne reprend pas à رَبِّ ; on revient en arrière. À la fin du verset, on peut reprendre au verset suivant." },
+          { titre: "Qabīḥ : le sens est faussé", ar: "لَا تَقْرَبُوا۟ ٱلصَّلَوٰةَ", texte: "Al-Nisāʾ 43 : s'arrêter ici donne l'inverse du sens voulu (la suite : « alors que vous êtes ivres »). On n'y est contraint que par nécessité." },
+        ],
+      },
+      {
+        sorte: "cartes",
         titre: "L'arrêt en trois temps : le sens, le lien, la reprise",
         cartes: [
           { titre: "Le sens d'abord", ar: "ٱلْحَمْدُ لِلَّهِ", texte: "Avant de s'arrêter, on regarde si la phrase est comprise. S'arrêter sur « louange à Allāh » laisse un sens, mais la phrase continue : c'est permis, non idéal." },
@@ -1163,6 +1294,8 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { q: "Que signifie le signe لا au-dessus d'un mot ?", options: ["Ne pas s'arrêter ici", "Arrêt obligatoire", "Arrêt au choix", "Pause brève"], bonne: 0, explication: "« Lā » : ne pas s'arrêter ici, sauf à la fin d'un verset." },
       { q: "Que signifie le signe مـ ?", options: ["Arrêt nécessaire", "Ne pas s'arrêter", "Enchaîner est préférable", "Allongement de 6 temps"], bonne: 0, explication: "Le mīm marque l'arrêt nécessaire : enchaîner pourrait fausser le sens." },
       { q: "À l'arrêt sur عَلِيمًا, on dit…", ar: "عَلِيمًا", options: ["ʿalīmā", "ʿalīman", "ʿalīm", "ʿalīmah"], bonne: 0, explication: "Le tanwīn fatha devient un « ā » de 2 temps : madd ʿiwaḍ." },
+      { q: "Après un arrêt ḥasan au milieu d'un verset, comme ٱلْحَمْدُ لِلَّهِ, où reprend-on ?", ar: "ٱلْحَمْدُ لِلَّهِ ⏸ رَبِّ ٱلْعَٰلَمِينَ", options: ["Un peu avant, à ٱلْحَمْدُ", "Directement à رَبِّ", "Au verset suivant, toujours", "On ne reprend jamais"], bonne: 0, explication: "Le lien grammatical impose de reprendre en arrière, sauf à la fin d'un verset." },
+      { q: "S'arrêter après لَا يُؤْمِنُونَ (2:6) est un arrêt…", ar: "لَا يُؤْمِنُونَ", options: ["Suffisant (kāfī) : on reprend directement", "Laid (qabīḥ)", "Interdit", "Obligatoire"], bonne: 0, explication: "La phrase est complète ; la suite n'en dépend que par le sens." },
     ],
   },
 
@@ -1187,6 +1320,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       },
       { sorte: "texte", titre: "Deux sakta au choix", texte: "Al-Ḥāqqa, 28-29 : مَالِيَهْ ۜ هَلَكَ, sakta ou fusion des deux hāʾ. Et entre al-Anfāl et at-Tawba, la sakta est l'une des trois façons permises." },
       { sorte: "texte", titre: "Sakta, waqf, waṣl", texte: "La sakta n'est ni un arrêt, ni une liaison : on coupe le son, sans reprendre son souffle, environ 2 temps. Elle est transmise à ces endroits seulement, que le muṣḥaf marque d'un petit sīn ou d'un signe de pause : ne la fais jamais ailleurs." },
+      { sorte: "texte", titre: "Respirer ou non ?", texte: "Pour عِوَجَا ۜ قَيِّمًا (18:1) et مِن مَّرْقَدِنَا ۜ هَٰذَا (36:52), on peut aussi s'arrêter franchement et reprendre son souffle, à la place de la sakta. Pour مَنْ ۜ رَاقٍ (75:27) et بَلْ ۜ رَانَ (83:14), on ne s'arrête pas pour respirer : on fait la sakta, sans respirer, pour empêcher la fusion." },
       { sorte: "exemples", regle: "sakta", nombre: 3 },
     ],
     regles: ["sakta"],
@@ -1197,6 +1331,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { q: "Sans la sakta, que deviendrait بَلْ رَانَ ?", ar: "بَلْ ۜ رَانَ", options: ["« barrāna » : le lām se fondrait dans le rāʾ", "« bal rāna », rien ne change", "« balrāna » avec un lām lourd", "« ba-rāna »"], bonne: 0, explication: "Le lām de بَلْ se fond normalement dans le rāʾ ; la sakta l'empêche." },
       { q: "La sakta est-elle un arrêt avec reprise du souffle ?", options: ["Non : on coupe le son sans respirer", "Oui, comme un waqf", "Oui, mais courte", "Elle remplace le madd"], bonne: 0, explication: "La sakta est une coupure de 2 temps environ, sans reprendre son souffle ; reprendre son souffle serait un waqf." },
       { q: "Combien de sakta obligatoires compte Ḥafṣ (par la Shāṭibiyya) ?", options: ["4", "2", "7", "1"], bonne: 0, explication: "Al-Kahf 1, Yā-Sīn 52, al-Qiyāma 27, al-Muṭaffifīn 14." },
+      { q: "Peut-on s'arrêter et respirer sur مَنْ de مَنْ ۜ رَاقٍ (75:27) ?", ar: "مَنْ ۜ رَاقٍ", options: ["Non : on fait la sakta, sans respirer", "Oui, c'est obligatoire", "Oui, mais seulement à voix basse", "On allonge 6 temps"], bonne: 0, explication: "Pour 75:27 et 83:14, la pause brève empêche la fusion ; pour 18:1 et 36:52, on peut aussi s'arrêter et respirer." },
     ],
   },
 
@@ -1223,6 +1358,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "Deux ṣila particulières", ar: "فِيهِۦ مُهَانًا · يَرْضَهُ لَكُمْ", texte: "Al-Furqān, 69 : ṣila malgré le yāʾ d'avant. Az-Zumar, 7 : pas de ṣila malgré les deux voyelles." },
         ],
       },
+      { sorte: "texte", titre: "Des sons « entre deux »", texte: "Quatre cas de Ḥafṣ sont des sons intermédiaires, entre deux points d'articulation : l'imāla (entre « ā » et « ī », مَجْر۪ىٰهَا, Hūd 41), le tas-hīl (entre hamza et alif, ءَا۬عْجَمِىٌّ, Fuṣṣilat 44), l'ishmām (lèvres arrondies pendant le nūn, تَأْمَ۫نَّا, Yūsuf 11) et le lām lourd d'Allah (وَمَا ٱللَّهُ بِغَٰفِلٍ, al-Baqara 85). Dans le muṣḥaf de Médine, un petit signe les annonce : ۪ pour l'imāla, ۫ pour l'ishmām, ۬ pour le tas-hīl." },
       { sorte: "exemples", regle: "lettre-muette", nombre: 4 },
     ],
     regles: ["lettre-muette"],
@@ -1235,6 +1371,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { q: "Comment se dit أَنَا۠ au milieu d'une phrase ?", ar: "أَنَا۠", options: ["ana, sans allonger", "anā, en allongeant", "an", "anan"], bonne: 0, explication: "L'alif au petit zéro rectangulaire ne se dit qu'à l'arrêt." },
       { q: "Que fait-on pendant la fusion des deux nūn de تَأْمَ۫نَّا ?", ar: "تَأْمَ۫نَّا", options: ["On arrondit les lèvres (ishmām)", "On allonge 6 temps", "On fait une qalqala", "On s'arrête"], bonne: 0, explication: "L'ishmām : arrondir les lèvres comme pour une damma, sans la prononcer." },
       { q: "Dans نُۨجِى, combien de nūn se lisent ?", ar: "نُۨجِى", options: ["Deux : « nunjī »", "Un seul : « nujī »", "Aucun", "Trois"], bonne: 0, explication: "Le second nūn, écrit petit, se cache devant le jīm : « nunjī »." },
+      { q: "Que marque le petit signe sous le rāʾ de مَجْر۪ىٰهَا ?", ar: "مَجْر۪ىٰهَا", options: ["L'imāla", "Le tas-hīl", "L'ishmām", "La sakta"], bonne: 0, explication: "Ce signe annonce l'imāla : le « ā » penche vers le « ī », « majrēhā »." },
     ],
   },
 
@@ -1250,6 +1387,9 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { sorte: "texte", texte: "Lis le verset lentement, en pensant à chaque règle : les nūn et mīm sākin, les ghunna, les allongements et leurs temps, les rāʾ, l'arrêt à la fin. Puis touche « Vérifier » : chaque règle s'affiche, avec la prononciation du verset entier." },
       { sorte: "verset", titre: "Al-Fātiḥa, 7", ref: "1:7", texte: "Toutes les règles du dernier verset de la Fātiḥa." },
       { sorte: "verset", titre: "Al-Ikhlāṣ, 4", ref: "112:4", texte: "Idghām sans ghunna, ṣila, iẓhār du tanwīn, qalqala kubrā." },
+      { sorte: "verset", titre: "Al-Falaq, 1", ref: "113:1", texte: "Rāʾ lourd de بِرَبِّ, lām lunaire, qalqala kubrā à l'arrêt sur le qāf." },
+      { sorte: "verset", titre: "An-Nās, 4", ref: "114:4", texte: "Ikhfāʾ du nūn de مِن devant le shīn, rāʾ léger, ghunna de ٱلْخَنَّاسِ et madd ʿāriḍ à l'arrêt." },
+      { sorte: "verset", titre: "An-Nās, 6", ref: "114:6", texte: "Ghunna du nūn doublé de ٱلْجِنَّةِ, lām solaire de وَٱلنَّاسِ, madd ʿāriḍ à l'arrêt." },
       { sorte: "verset", titre: "Al-Falaq, 5", ref: "113:5", texte: "Iẓhār, qalqala, madd, et l'arrêt sur un dāl." },
       { sorte: "verset", titre: "Al-Masad, 1", ref: "111:1", texte: "Qalqala, lettre doublée à l'arrêt, madd naturel." },
     ],

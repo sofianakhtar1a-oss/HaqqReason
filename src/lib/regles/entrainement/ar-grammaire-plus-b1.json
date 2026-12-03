@@ -73,7 +73,7 @@
 {"d": 1, "q": "Quel est le nom d'unité de تَمْرٌ (des dattes) ?", "o": ["تَمْرَةٌ", "تَمَرَاتٌ", "تُمُورٌ"], "i": "On ajoute ـَةٌ au collectif.", "e": "تَمْرَةٌ : une datte. تَمَرَاتٌ est le petit pluriel de l'unité."},
 {"d": 1, "q": "Touche l'attribut.", "p": "الْكُتُبُ الْجَدِيدَةُ *مُفِيدَةٌ.", "i": "C'est le dernier mot : il dit comment sont les livres.", "e": "مُفِيدَةٌ est l'attribut ; الْجَدِيدَةُ est l'adjectif épithète."},
 {"d": 1, "q": "Remets la phrase dans l'ordre : les nouveaux livres sont utiles.", "m": ["الْكُتُبُ", "الْجَدِيدَةُ", "مُفِيدَةٌ"], "fin": ".", "i": "Le nom, l'adjectif, puis l'attribut.", "e": "الْكُتُبُ الْجَدِيدَةُ مُفِيدَةٌ : les deux sont au féminin singulier."},
-{"d": 2, "q": "Complète : « الْأَوْرَاقُ ___ مِنَ الشَّجَرَةِ » (sont tombées)", "o": ["سَقَطَتْ", "سَقَطُوا", "سَقَطْنَ"], "i": "Le verbe suit un pluriel de choses.", "e": "Féminin singulier : سَقَطَتْ."},
+{"d": 2, "q": "Complète : « الْأَوْرَاقُ ___ مِنَ الشَّجَرَةِ » (sont tombées)", "o": ["سَقَطَتْ", "سَقَطُوا", "سَقَطَ"], "i": "Le verbe suit un pluriel de choses.", "e": "Féminin singulier : سَقَطَتْ."},
 {"d": 2, "q": "Complète : « ___ الْكُتُبُ مُفِيدَةٌ » (ces)", "o": ["هَذِهِ", "هَؤُلَاءِ", "هَذَا"], "i": "Le démonstratif suit le même accord.", "e": "هَذِهِ : « cette », pour un pluriel de choses."},
 {"d": 2, "q": "Écris le nom d'unité de تُفَّاحٌ (des pommes).", "r": ["تُفَّاحَةٌ", "تفاحة"], "i": "On ajoute ـَةٌ.", "e": "تُفَّاحَةٌ : une pomme."},
 {"d": 2, "q": "Touche le nom collectif.", "p": "فِي الْحَدِيقَةِ *شَجَرٌ كَثِيرٌ وَشَجَرَةٌ وَاحِدَةٌ عَالِيَةٌ.", "i": "Le collectif n'a pas de ـَةٌ.", "e": "شَجَرٌ : des arbres en général. شَجَرَةٌ : un arbre."},

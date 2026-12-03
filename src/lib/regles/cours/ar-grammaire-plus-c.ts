@@ -206,7 +206,7 @@ export const COURS: Record<string, Cours> = {
       "Le français emploie l'impératif (« Attention au lion ! », « Courage ! ») ou une interjection. L'arabe garde seulement le nom, à l'accusatif : le verbe est devenu inutile. La spécification, elle, ressemble à « nous autres étudiants » : le nom explicatif est à l'accusatif et ne joue aucun rôle de sujet. Le piège est de mettre ce nom au nominatif, comme s'il était sujet.",
     pieges: [
       { faux: "[x:إِيَّاكَ الْكَذِبَ]", juste: "[o:إِيَّاكَ] [k:وَ][n:الْكَذِبَ]", pourquoi: "Après إِيَّاكَ, le nom s'ajoute avec وَ (ou avec مِنْ : إِيَّاكَ مِنَ الْكَذِبِ)." },
-      { faux: "[x:نَحْنُ الْعَرَبُ نُكْرِمُ الضَّيْفَ]", juste: "[o:نَحْنُ] [n:الْعَرَبَ] [v:نُكْرِمُ] الضَّيْفَ", pourquoi: "Dans la spécification, le nom explicatif est à l'accusatif." },
+      { faux: "[x:نَحْنُ الْعَرَبُ نُكْرِمُ الضَّيْفَ]", juste: "[o:نَحْنُ] [n:الْعَرَبَ] [v:نُكْرِمُ] الضَّيْفَ", pourquoi: "Dans la spécification, le nom explicatif est à l'accusatif. Au nominatif, ce serait un autre tour : le nom deviendrait l'attribut de نَحْنُ ou une apposition, et non plus une précision introduite par un verbe sous-entendu." },
       { faux: "[x:الْأَسَدُ الْأَسَدُ]", juste: "[n:الْأَسَدَ] [n:الْأَسَدَ]", pourquoi: "Le nom d'alerte est à l'accusatif, car un verbe est sous-entendu." },
     ],
     retenir: "Un nom à l'accusatif sans verbe, seul, répété ou après إِيَّاكَ ou après un pronom, signale une mise en garde, un encouragement ou une spécification.",

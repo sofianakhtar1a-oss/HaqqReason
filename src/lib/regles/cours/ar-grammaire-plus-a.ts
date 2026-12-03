@@ -16,7 +16,7 @@ export const COURS: Record<string, Cours> = {
       { quand: "Qui et quoi", en: "[a:مَنْ] [s:أَنْتَ]؟ · [a:مَا] [s:اسْمُكَ]؟", fr: "Qui es-tu ? Comment t'appelles-tu ? (littéralement : quel est ton nom ?)" },
       { quand: "Qu'y a-t-il ?", en: "[a:مَاذَا] [c:فِي الْحَقِيبَةِ]؟", fr: "Qu'y a-t-il dans le sac ? (la structure « il y a » est vue dans une leçon voisine)" },
       { quand: "Combien", en: "[a:كَمْ] [n:كِتَابًا] [c:فِي الْحَقِيبَةِ]؟", fr: "Combien de livres y a-t-il dans le sac ?" },
-      { quand: "Quel, quelle", en: "[a:أَيُّ] [n:بَيْتٍ] [s:بَيْتُكَ]؟", fr: "Laquelle est ta maison ?" },
+      { quand: "Quel, quelle", en: "[a:أَيُّ] [n:بَيْتٍ] [s:بَيْتُكَ]؟", fr: "Quelle maison est la tienne ?" },
       { quand: "Pourquoi et parce que", en: "[a:لِمَاذَا] [d:الْ][s:بَابُ] [c:مَفْتُوحٌ]؟ [k:لِأَنَّ] [d:الْ][s:جَوَّ] [c:حَارٌّ].", fr: "Pourquoi la porte est-elle ouverte ? Parce qu'il fait chaud." },
       { quand: "Contredire une question négative", en: "[a:أَلَسْتَ] [c:طَالِبًا]؟ [k:بَلَى]، [s:أَنَا] [c:طَالِبٌ].", fr: "N'es-tu pas étudiant ? Si, je le suis." },
     ],
@@ -99,8 +99,8 @@ export const COURS: Record<string, Cours> = {
       { quand: "Posséder ou appartenir", en: "[k:لِ][o:ي] [n:أَخٌ] · [k:لَ][o:هُ] [n:سَيَّارَةٌ]", fr: "J'ai un frère ; il a une voiture." },
       { quand: "L'origine", en: "[d:الْ][n:هَدِيَّةُ] [k:مِنِّ][o:ي].", fr: "Le cadeau vient de moi." },
       { quand: "Le support", en: "[k:عَلَيْ][o:هَا] [n:كِتَابٌ].", fr: "Sur elle (la table), il y a un livre." },
-      { quand: "Le but", en: "[n:كَتَبْتُ] [n:رِسَالَةً] [k:إِلَيْ][o:كَ].", fr: "J'ai écrit une lettre pour toi (vers toi)." },
-      { quand: "Le contenu et le moyen", en: "[k:فِي][o:هِ] [n:مَاءٌ] · [n:كَتَبْتُ] [k:بِ][o:هِ].", fr: "Il y a de l'eau dedans ; j'ai écrit avec lui." },
+      { quand: "Le but", en: "[v:كَتَبْتُ] [n:رِسَالَةً] [k:إِلَيْ][o:كَ].", fr: "J'ai écrit une lettre pour toi (vers toi)." },
+      { quand: "Le contenu et le moyen", en: "[k:فِي][o:هِ] [n:مَاءٌ] · [v:كَتَبْتُ] [k:بِ][o:هِ].", fr: "Il y a de l'eau dedans ; j'ai écrit avec lui." },
       { quand: "La compagnie", en: "[d:الْ][n:مُعَلِّمُ] [k:مَعَ][o:هُمْ].", fr: "Le professeur est avec eux." },
     ],
     francais:
@@ -116,7 +116,7 @@ export const COURS: Record<string, Cours> = {
 
   "ar-adverbes-lieu-temps": {
     regle:
-      "Les mots de lieu et de temps (الظَّرْفُ) se placent devant un nom. Lieu : فَوْقَ (au-dessus), تَحْتَ (sous), أَمَامَ (devant), خَلْفَ (derrière), بَيْنَ (entre), عِنْدَ (chez, près de). Temps : قَبْلَ (avant), بَعْدَ (après), أَثْنَاءَ (pendant). Ils sont toujours à l'accusatif (fatha), sans article ni tanwîn, et le nom qui les suit est au génitif, comme dans une annexion : فَوْقَ الطَّاوِلَةِ. Avec un pronom, il se colle : فَوْقَهُ, أَمَامَنَا, بَعْدَهُ. بَيْنَ demande deux termes reliés par وَ ; avec des pronoms, on répète بَيْنَ : بَيْنِي وَبَيْنَكَ. Après une préposition, ces mots passent au génitif : مِنْ تَحْتِ الطَّاوِلَةِ (de sous la table). Enfin, quatre mots vivent seuls : الْآنَ (maintenant), هُنَا (ici), أَمْسِ (hier), غَدًا (demain).",
+      "Les mots de lieu et de temps (الظَّرْفُ) se placent devant un nom. Lieu : فَوْقَ (au-dessus), تَحْتَ (sous), أَمَامَ (devant), خَلْفَ (derrière), بَيْنَ (entre), عِنْدَ (chez, près de). Temps : قَبْلَ (avant), بَعْدَ (après), أَثْنَاءَ (pendant). Employés seuls dans la phrase, ils sont à l'accusatif (fatha), sans article ni tanwîn, et le nom qui les suit est au génitif, comme dans une annexion : فَوْقَ الطَّاوِلَةِ. Avec un pronom, il se colle : فَوْقَهُ, أَمَامَنَا, بَعْدَهُ. بَيْنَ demande deux termes reliés par وَ ; avec des pronoms, on répète بَيْنَ : بَيْنِي وَبَيْنَكَ. Après une préposition, ces mots passent au génitif : مِنْ تَحْتِ الطَّاوِلَةِ (de sous la table). Enfin, quatre mots vivent seuls : الْآنَ (maintenant), هُنَا (ici), أَمْسِ (hier), غَدًا (demain).",
     forme: [
       { nom: "Lieu", modele: "mot de lieu (fatha) + nom au génitif", exemple: "[k:فَوْقَ] [d:ال][c:طَّاوِلَةِ]" },
       { nom: "Temps", modele: "mot de temps (fatha) + nom au génitif", exemple: "[k:قَبْلَ] [d:ال][c:دَّرْسِ]" },
@@ -143,7 +143,7 @@ export const COURS: Record<string, Cours> = {
 
   "ar-nisba": {
     regle:
-      "L'adjectif de relation (النِّسْبَةُ) dit « de tel lieu, de tel groupe ». On le fabrique en quatre gestes : 1. on retire l'article, la ة ou l'alif final ; 2. on met une kasra sur la dernière lettre qui reste ; 3. on ajoute يٌّ (ي avec chadda et tanwîn) ; 4. le tout s'accorde comme un adjectif. Exemples : مِصْرُ ➜ مِصْرِيٌّ ; الْعَرَبُ ➜ عَرَبِيٌّ ; فَرَنْسَا ➜ فَرَنْسِيٌّ ; مَكَّةُ ➜ مَكِّيٌّ. Au féminin, ـِيَّةٌ (مِصْرِيَّةٌ) ; au duel, ـِيَّانِ et ـِيَّتَانِ ; au pluriel, ـِيُّونَ au nominatif et ـِيِّينَ à l'accusatif et au génitif pour les hommes, ـِيَّاتٌ pour les femmes. On forme aussi des nisba à partir de noms communs : دِينٌ ➜ دِينِيٌّ (religieux), عِلْمٌ ➜ عِلْمِيٌّ (scientifique), يَوْمٌ ➜ يَوْمِيٌّ (quotidien).",
+      "L'adjectif de relation (النِّسْبَةُ) dit « de tel lieu, de tel groupe ». On le fabrique en quatre gestes : 1. on retire l'article, la ة ou l'alif final ; 2. on met une kasra sur la dernière lettre qui reste ; 3. on ajoute يٌّ (ي avec chadda et tanwîn) ; 4. le tout s'accorde comme un adjectif. Exemples : مِصْرُ ➜ مِصْرِيٌّ ; الْعَرَبُ ➜ عَرَبِيٌّ ; فَرَنْسَا ➜ فَرَنْسِيٌّ ; مَكَّةُ ➜ مَكِّيٌّ. Au féminin, ـِيَّةٌ (مِصْرِيَّةٌ) ; au duel, ـِيَّانِ et ـِيَّتَانِ ; au pluriel, ـِيُّونَ au nominatif et ـِيِّينَ à l'accusatif et au génitif pour les hommes, ـِيَّاتٌ pour les femmes. On forme aussi des nisba à partir de noms communs : دِينٌ ➜ دِينِيٌّ (religieux), عِلْمٌ ➜ عِلْمِيٌّ (scientifique), يَوْمٌ ➜ يَوْمِيٌّ (quotidien). Beaucoup de couleurs se forment ainsi, à partir d'un nom : ذَهَبٌ ➜ ذَهَبِيٌّ (doré), فِضَّةٌ ➜ فِضِّيٌّ (argenté), وَرْدٌ ➜ وَرْدِيٌّ (rose), بُرْتُقَالٌ ➜ بُرْتُقَالِيٌّ (orange), بَنَفْسَجٌ ➜ بَنَفْسَجِيٌّ (violet), رَمَادٌ ➜ رَمَادِيٌّ (gris), بُنٌّ ➜ بُنِّيٌّ (marron). Elles ne suivent pas le moule أَفْعَلُ / فَعْلَاءُ des couleurs de base (أَحْمَرُ / حَمْرَاءُ) : au féminin, elles font simplement ـِيَّةٌ.",
     forme: [
       { nom: "Masculin singulier", modele: "base + kasra + يٌّ", exemple: "[r:مِصْرِ][t:يٌّ]" },
       { nom: "Féminin singulier", modele: "base + kasra + يَّةٌ", exemple: "[r:مِصْرِ][t:يَّةٌ]" },
@@ -155,6 +155,7 @@ export const COURS: Record<string, Cours> = {
       { quand: "Nationalité, féminin", en: "[s:هِيَ] [j:مِصْرِيَّةٌ] · [d:الْ][n:مُعَلِّمَةُ] [j:مَغْرِبِيَّةٌ].", fr: "Elle est égyptienne ; la professeure est marocaine." },
       { quand: "Pluriel", en: "[n:طُلَّابٌ] [j:مِصْرِيُّونَ] · [n:طَالِبَاتٌ] [j:تُونُسِيَّاتٌ]", fr: "Des étudiants égyptiens ; des étudiantes tunisiennes." },
       { quand: "Une ville", en: "[n:رَجُلٌ] [j:مَكِّيٌّ].", fr: "Un homme de La Mecque." },
+      { quand: "Une couleur tirée d'un nom", en: "[n:سَيَّارَةٌ] [j:ذَهَبِيَّةٌ] · [n:سَاعَةٌ] [j:فِضِّيَّةٌ] · [n:قَلَمٌ] [j:وَرْدِيٌّ]", fr: "Une voiture dorée ; une montre argentée ; un stylo rose." },
       { quand: "Une langue, un adjectif de nom commun", en: "[d:ال][n:لُّغَةُ] [d:الْ][j:عَرَبِيَّةُ] · [n:دَرْسٌ] [j:دِينِيٌّ]", fr: "La langue arabe ; un cours de religion." },
     ],
     francais:
@@ -163,8 +164,9 @@ export const COURS: Record<string, Cours> = {
       { faux: "الْمُعَلِّمَةُ [x:مِصْرِيٌّ]", juste: "[d:الْ][n:مُعَلِّمَةُ] [j:مِصْرِيَّةٌ]", pourquoi: "Le nisba est un adjectif : il s'accorde en genre avec le nom." },
       { faux: "[x:مِصْرُيٌّ]", juste: "[r:مِصْرِ][t:يٌّ]", pourquoi: "Avant يٌّ, la dernière lettre prend une kasra, pas une damma." },
       { faux: "[x:مَكَّةِيٌّ]", juste: "[r:مَكِّ][t:يٌّ]", pourquoi: "On retire la ة (et sa voyelle) avant d'ajouter ـِيٌّ : مَكَّةُ ➜ مَكِّيٌّ." },
+      { faux: "[x:سَيَّارَةٌ بُرْتُقَالَاءُ]", juste: "[n:سَيَّارَةٌ] [j:بُرْتُقَالِيَّةٌ]", pourquoi: "Les couleurs tirées d'un nom (بُرْتُقَالٌ, ذَهَبٌ, وَرْدٌ) sont des nisba : pas de فَعْلَاءُ, mais ـِيَّةٌ au féminin." },
     ],
-    retenir: "ـِيٌّ au masculin, ـِيَّةٌ au féminin ; on nettoie le nom de base (article, ة, alif final) avant d'ajouter la kasra et يّ.",
+    retenir: "ـِيٌّ au masculin, ـِيَّةٌ au féminin ; les couleurs tirées d'un nom (ذَهَبِيٌّ, وَرْدِيٌّ) suivent la même règle ; on nettoie le nom de base (article, ة, alif final) avant d'ajouter la kasra et يّ.",
   },
 
   "ar-ordinaux-heure": {
@@ -196,7 +198,7 @@ export const COURS: Record<string, Cours> = {
 
   "ar-ta-marbuta-alif-maqsura": {
     regle:
-      "Quatre lettres se ressemblent et se confondent. 1. La tâ marbûta ة n'apparaît qu'à la fin d'un nom ou d'un adjectif, surtout au féminin singulier ; on la lit -a à la pause (مَدْرَسَةٌ, madrasa) et -t- quand on continue (مَدْرَسَةُ الْوَلَدِ). 2. La tâ ouverte ت s'écrit au milieu du mot, à la fin des verbes (كَتَبَتْ), dans les pluriels en ـَاتٌ (مُعَلِّمَاتٌ) et dans quelques noms qui se lisent -t à la pause (بِنْتٌ, أُخْتٌ, بَيْتٌ). Quand on ajoute un pronom attaché à un nom en ة, elle devient ت : مَدْرَسَةٌ ➜ مَدْرَسَتُهُ, سَيَّارَةٌ ➜ سَيَّارَتُنَا. 3. L'alif maqsûra ى se lit -â, n'a pas de points, et ne se trouve qu'en fin de mot (عَلَى, إِلَى, الْمُسْتَشْفَى). Devant un pronom, il devient ا dans un nom (مُسْتَشْفَاهُ, مَعْنَاهُ) et يْ dans une préposition (عَلَيْهِ, إِلَيْكَ). 4. Le yâ ي a deux points, se lit -î ou -y, et ne change pas devant un pronom (فِيهِ, بِهِ). Les verbes en ى retrouvent leur ي devant le sujet : مَشَى ➜ مَشَيْتُ.",
+      "Quatre lettres se ressemblent et se confondent. 1. La tâ marbûta ة n'apparaît qu'à la fin d'un nom ou d'un adjectif, surtout au féminin singulier ; on la lit -a à la pause (مَدْرَسَةٌ, madrasa) et -t- quand on continue (مَدْرَسَةُ الْوَلَدِ). 2. La tâ ouverte ت s'écrit au milieu du mot, à la fin des verbes (كَتَبَتْ), dans les pluriels en ـَاتٌ (مُعَلِّمَاتٌ) et dans quelques noms qui se lisent -t à la pause (بِنْتٌ, أُخْتٌ, بَيْتٌ). Quand on ajoute un pronom attaché à un nom en ة, elle devient ت : مَدْرَسَةٌ ➜ مَدْرَسَتُهُ, سَيَّارَةٌ ➜ سَيَّارَتُنَا. 3. L'alif maqsûra ى se lit -â, n'a pas de points, et ne se trouve qu'en fin de mot (عَلَى, إِلَى, الْمُسْتَشْفَى). Devant un pronom, il devient ا dans un nom (مُسْتَشْفَاهُ, مَعْنَاهُ) et يْ dans une préposition (عَلَيْهِ, إِلَيْكَ). 4. Le yâ ي a deux points, se lit -î ou -y, et ne change pas devant un pronom (فِيهِ, كُرْسِيُّهُ). Les verbes en ى retrouvent leur ي devant le sujet : مَشَى ➜ مَشَيْتُ.",
     forme: [
       { nom: "ة devant un pronom", modele: "ة ➜ ت", exemple: "[r:مَدْرَسَ][x:تُ][o:هُ] · [r:سَيَّارَ][x:تُ][o:نَا]" },
       { nom: "Pluriel féminin sain", modele: "on retire ة, puis ـَاتٌ", exemple: "[r:مُعَلِّمَ][t:اتٌ]" },
@@ -224,7 +226,7 @@ export const COURS: Record<string, Cours> = {
 
   "ar-ism-fil-harf": {
     regle:
-      "Tout mot arabe appartient à l'une de trois familles. Le nom (اِسْمٌ) désigne un être, une chose ou une idée : رَجُلٌ, بَيْتٌ, عِلْمٌ ; l'adjectif et le pronom comptent eux aussi parmi les noms. Le verbe (فِعْلٌ) dit une action ou un état situé dans le temps : كَتَبَ, يَكْتُبُ, اُكْتُبْ. La particule (حَرْفٌ) est un petit mot-outil qui n'a de sens qu'avec un autre mot : فِي, مِنْ, هَلْ, لَمْ, وَ. Plutôt que de deviner d'après le sens, on reconnaît chaque famille à des signes. Le nom accepte l'article الْـ, le tanwîn, ou une préposition devant lui (فِي, مِنْ, عَلَى, بِـ, لِـ…). Le verbe accepte قَدْ, سَـ, سَوْفَ ou لَمْ devant lui, ou le tâ' muet du féminin (تَاءُ التَّأْنِيثِ السَّاكِنَةُ) après lui : كَتَبَتْ. La particule n'a aucun de ces signes.",
+      "Tout mot arabe appartient à l'une de trois familles. Le nom (اِسْمٌ) désigne un être, une chose ou une idée : رَجُلٌ, بَيْتٌ, عِلْمٌ ; l'adjectif et le pronom comptent eux aussi parmi les noms. Le verbe (فِعْلٌ) dit une action ou un état situé dans le temps : كَتَبَ, يَكْتُبُ, اُكْتُبْ. La particule (حَرْفٌ) est un petit mot-outil qui n'a de sens qu'avec un autre mot : فِي, مِنْ, هَلْ, لَمْ, وَ. Plutôt que de deviner d'après le sens, on reconnaît chaque famille à des signes. Le nom accepte l'article الْـ, le tanwîn, ou une préposition devant lui (فِي, مِنْ, عَلَى, بِـ, لِـ…). Le verbe accepte قَدْ, سَـ, سَوْفَ ou لَمْ devant lui, ou le tâ' muet du féminin (تَاءُ التَّأْنِيثِ السَّاكِنَةُ) après lui : كَتَبَتْ ; le tâ' du sujet (كَتَبْتُ, « j'ai écrit ») est un autre signe du verbe. La particule n'a aucun de ces signes.",
     forme: [
       { nom: "Signes du nom", modele: "l'article الْـ au début · le tanwîn à la fin · une préposition devant", exemple: "[d:الْ][n:كِتَابُ] · [n:كِتَابٌ] · [k:فِي] [n:بَيْتٍ]" },
       { nom: "Signes du verbe, devant lui", modele: "قَدْ · سَـ · سَوْفَ · لَمْ, puis le verbe", exemple: "[a:قَدْ] [v:أَفْلَحَ] · [a:سَ][v:يَذْهَبُ] · [a:سَوْفَ] [v:يَذْهَبُ] · [a:لَمْ] [v:يَذْهَبْ]" },
