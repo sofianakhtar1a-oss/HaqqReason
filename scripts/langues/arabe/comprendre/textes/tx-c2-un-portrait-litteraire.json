@@ -68,7 +68,7 @@
           "note": "génitif"
         }
       ],
-      "remarque": "مَهِيبَ الطَّلْعَةِ، قَلِيلَ الْكَلَامِ، عَمِيقَ النَّظْرَةِ : trois adjectifs en annexion « impropre » (إِضَافَة غَيْر مَحْضَة) qualifiant رَجُلًا, à l'accusatif."
+      "remarque": "مَهِيبَ الطَّلْعَةِ، قَلِيلَ الْكَلَامِ، عَمِيقَ النَّظْرَةِ : trois adjectifs en annexion « impropre » (إِضَافَةٌ غَيْرُ مَحْضَةٍ) qualifiant رَجُلًا, à l'accusatif."
     },
     {
       "ar": "إِذَا تَكَلَّمَ أَنْصَتَ لَهُ الْجَمِيعُ، وَإِذَا كَتَبَ أَدْهَشَ الْقُرَّاءَ بِدِقَّةِ عِبَارَتِهِ.",
@@ -604,7 +604,7 @@
           "fr": "en son nom",
           "role": "majrour",
           "racine": "سمو",
-          "note": "بِ + اسْم : l'alif de liaison s'efface à l'écrit"
+          "note": "بِ + اسْم : l'alif de liaison reste écrit (il ne tombe que dans بِسْمِ)"
         }
       ],
       "remarque": "تَارِكًا وَرَاءَهُ كُتُبًا : complément d'état à l'accusatif, qui gouverne كُتُبًا ; تَنْطِقُ qualifie كُتُبًا."

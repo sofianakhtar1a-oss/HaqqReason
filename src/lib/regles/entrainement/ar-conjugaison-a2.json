@@ -111,14 +111,14 @@
   },
   {
    "d": 3,
-   "q": "Que veut dire سَوْفَ نَزُورُ جَدِّي ?",
+   "q": "Que veut dire سَوْفَ نَزُورُ جَدَّنَا ?",
    "o": [
-    "Nous rendrons visite à mon grand-père.",
-    "Nous avons rendu visite à mon grand-père.",
+    "Nous rendrons visite à notre grand-père.",
+    "Nous avons rendu visite à notre grand-père.",
     "Je rendrai visite à mon grand-père."
    ],
    "i": "Cherche le futur et le pronom « nous ».",
-   "e": "سَوْفَ + نَزُورُ = nous rendrons visite."
+   "e": "سَوْفَ + نَزُورُ = nous rendrons visite (futur, « nous »)."
   },
   {
    "d": 3,

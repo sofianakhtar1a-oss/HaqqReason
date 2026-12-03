@@ -1424,7 +1424,15 @@
      },
      {
       "ar": "كَانَ الْأُسْتَاذُ إِبْرَاهِيمُ يَشْرَبُ الشَّايَ الْأَخْضَرَ وَيَقْرَأُ رِسَالَةً وَصَلَتْهُ مِنْ بَارِيسَ.",
-      "fr": "Monsieur Ibrahim buvait du thé vert et lisait une lettre qui lui était parvenue de Paris."
+      "fr": "Monsieur Ibrahim buvait du thé vert et lisait une lettre qui lui était parvenue de Paris.",
+      "g": {
+       "رسالة": [
+        "une lettre",
+        "رِسَالَةٌ",
+        "n",
+        "lettre"
+       ]
+      }
      },
      {
       "ar": "«أُسْتَاذِي، فِي هَذَا الْمَخْطُوطِ صَفْحَةٌ مَفْقُودَةٌ!»، قَالَتْ أَمِينَةُ وَهِيَ تَلْهَثُ.",
@@ -1432,7 +1440,15 @@
      },
      {
       "ar": "رَفَعَ الْمُدِيرُ عَيْنَيْهِ عَنِ الرِّسَالَةِ، وَقَالَ بِصَوْتٍ هَادِئٍ: «أَتَظُنِّينَ أَنَّ أَحَدًا سَرَقَهَا؟»",
-      "fr": "Le directeur leva les yeux de la lettre et dit d'une voix calme : « Penses-tu que quelqu'un l'ait volée ? »"
+      "fr": "Le directeur leva les yeux de la lettre et dit d'une voix calme : « Penses-tu que quelqu'un l'ait volée ? »",
+      "g": {
+       "الرسالة": [
+        "la lettre",
+        "رِسَالَةٌ",
+        "n",
+        "lettre"
+       ]
+      }
      },
      {
       "ar": "«لَا يَا أُسْتَاذُ، فَلَا أَثَرَ لِقَصٍّ حَدِيثٍ، وَكَأَنَّ الْوَرَقَةَ غَابَتْ مُنْذُ زَمَنٍ بَعِيدٍ.»",
@@ -1442,7 +1458,15 @@
     [
      {
       "ar": "تَنَهَّدَ الْمُدِيرُ وَأَشَارَ إِلَى الرِّسَالَةِ الَّتِي كَانَ يَقْرَؤُهَا: «هَذِهِ مِنَ الدُّكْتُورَةِ كِلِيرَ، عَالِمَةِ الْفَلَكِ الْقَدِيمِ فِي بَارِيسَ.»",
-      "fr": "Le directeur soupira et montra la lettre qu'il lisait : « Celle-ci vient du docteur Claire, spécialiste de l'astronomie ancienne à Paris. »"
+      "fr": "Le directeur soupira et montra la lettre qu'il lisait : « Celle-ci vient du docteur Claire, spécialiste de l'astronomie ancienne à Paris. »",
+      "g": {
+       "الرسالة": [
+        "la lettre",
+        "رِسَالَةٌ",
+        "n",
+        "lettre"
+       ]
+      }
      },
      {
       "ar": "«سَتَصِلُ بَعْدَ أُسْبُوعٍ لِتَدْرُسَ هَذِهِ الرِّسَالَةَ، وَسَتَقْطَعُ آلَافَ الْكِيلُومِتْرَاتِ مِنْ أَجْلِهَا.»",

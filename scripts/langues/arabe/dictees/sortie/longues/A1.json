@@ -158,7 +158,7 @@
         },
         {
           "ar": "فِي الْمَدِينَةِ نَهْرٌ جَمِيلٌ وَوَاسِعٌ.",
-          "fr": "Dans la ville, il y a un beau et large fleuve."
+          "fr": "Dans la ville, il y a un fleuve beau et large."
         },
         {
           "ar": "مَدْرَسَتِي قَرِيبَةٌ مِنَ الْبَيْتِ.",
@@ -308,7 +308,7 @@
         },
         {
           "ar": "أَنَا أَقْرَأُ كِتَابًا قَصِيرًا.",
-          "fr": "Moi, je lis un court livre."
+          "fr": "Moi, je lis un livre court."
         },
         {
           "ar": "ثُمَّ نَأْكُلُ الْخُبْزَ وَالْجُبْنَ وَالْفَاكِهَةَ.",
@@ -426,7 +426,7 @@
         },
         {
           "ar": "هُوَ يَقُولُ لَنَا أَهْلًا وَسَهْلًا.",
-          "fr": "Il nous dit bienvenue."
+          "fr": "Il nous souhaite la bienvenue."
         },
         {
           "ar": "عَلَى الرَّفِّ خُبْزٌ سَاخِنٌ.",
@@ -489,7 +489,7 @@
         },
         {
           "ar": "أَنَا بِجَانِبِ صَدِيقِي الطَّوِيلِ.",
-          "fr": "Je suis à côté de mon grand ami."
+          "fr": "Je suis à côté de mon ami, le grand."
         },
         {
           "ar": "قَلْبِي يَدُقُّ بِسُرْعَةٍ.",
@@ -559,8 +559,8 @@
           "fr": "Papa conduit et maman est à côté de lui."
         },
         {
-          "ar": "أَجْلِسُ فِي الْخَلْفِ مَعَ أُخْتِي.",
-          "fr": "Je m'assois derrière avec ma sœur."
+          "ar": "أَجْلِسُ خَلْفَ أَبِي مَعَ أُخْتِي.",
+          "fr": "Je m'assois derrière papa avec ma sœur."
         },
         {
           "ar": "الطَّرِيقُ طَوِيلٌ وَجَمِيلٌ.",
@@ -580,7 +580,7 @@
         },
         {
           "ar": "نَقِفُ عِنْدَ مَطْعَمٍ صَغِيرٍ.",
-          "fr": "Nous nous arrêtons devant un petit restaurant."
+          "fr": "Nous nous arrêtons près d'un petit restaurant."
         },
         {
           "ar": "نَأْكُلُ وَنَشْرَبُ وَنَرْتَاحُ.",

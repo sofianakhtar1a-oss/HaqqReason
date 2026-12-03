@@ -18,7 +18,7 @@ export const COURS: Record<string, Cours> = {
     usages: [
       { quand: "Une action finie, à la première personne", en: "[r:ذَهَبْ][t:تُ] إِلَى السُّوقِ.", fr: "Je suis allé au marché." },
       { quand: "Un récit : plusieurs verbes d'affilée, à « ils »", en: "[r:دَخَلُ][t:وا] ثُمَّ [r:جَلَسُ][t:وا].", fr: "Ils sont entrés, puis ils se sont assis." },
-      { quand: "Une fille qui parle d'elle ou de toi", en: "[r:فَتَحَ][t:تِ] الْبِنْتُ الْبَابَ.", fr: "La fille a ouvert la porte." },
+      { quand: "« Elle », devant un mot qui commence par الْـ (le tâ prend une kasra)", en: "[r:فَتَحَ][t:تِ] الْبِنْتُ الْبَابَ.", fr: "La fille a ouvert la porte." },
     ],
     francais:
       "Le français utilise un auxiliaire (« j'ai », « nous avons ») et le participe, avec un pronom devant. L'arabe fait tout avec un seul mot, dont la fin porte la personne. Le verbe arabe ne distingue pas le passé composé du passé simple : كَتَبْتُ peut se traduire par « j'ai écrit » ou « j'écrivis ». En revanche, il garde toujours la trace du genre à « tu » (ـتَ ou ـتِ), ce que le français ne fait pas.",
@@ -63,7 +63,7 @@ export const COURS: Record<string, Cours> = {
     usages: [
       { quand: "Une action qui se déroule maintenant", en: "[a:تَ][r:دْرُسُ] فَاطِمَةُ الْآنَ.", fr: "Fatima étudie maintenant." },
       { quand: "Une habitude", en: "[a:نَ][r:ذْهَبُ] إِلَى الْمَسْجِدِ كُلَّ يَوْمٍ.", fr: "Nous allons à la mosquée chaque jour." },
-      { quand: "Une vérité générale", en: "[a:يَ][r:شْرَبُ] الْوَلَدُ الْمَاءَ.", fr: "Le garçon boit de l'eau." },
+      { quand: "Un fait présenté sans précision de moment", en: "[a:يَ][r:شْرَبُ] الْوَلَدُ الْمَاءَ.", fr: "Le garçon boit de l'eau." },
     ],
     francais:
       "Le français a un présent d'un côté et un futur de l'autre. L'arabe n'a qu'une seule forme, l'inaccompli, qui n'exprime pas le temps mais l'inachevé : le contexte, ou une particule (سَـ), précise si c'est le présent ou l'avenir. Contrairement au français, le verbe de l'inaccompli met sa marque de personne au début (préfixe) et non à la fin ; la fin ne sert qu'au nombre, au genre et à la fonction du verbe dans la phrase.",
@@ -89,7 +89,7 @@ export const COURS: Record<string, Cours> = {
     francais:
       "Le français nie en deux temps (« ne… pas ») autour du verbe. L'arabe n'utilise qu'une particule, placée avant le verbe, ce qui est plus économe. Pour le sens, le choix entre لَا et مَا suit le temps, comme en français on choisit entre « je ne mange pas » et « je n'ai pas mangé ». Dans les débuts, retiens cette règle simple ; d'autres particules plus fines (لَمْ, لَنْ) existent pour des nuances que tu verras ensuite.",
     pieges: [
-      { faux: "[x:لَا كَتَبَ] الْوَلَدُ الدَّرْسَ.", juste: "[a:مَا] [v:كَتَبَ] الْوَلَدُ الدَّرْسَ.", pourquoi: "Pour nier un fait passé avec l'accompli, on utilise مَا. لَا devant un accompli ne s'emploie que pour un souhait ou une prière." },
+      { faux: "[x:لَا كَتَبَ] الْوَلَدُ الدَّرْسَ.", juste: "[a:مَا] [v:كَتَبَ] الْوَلَدُ الدَّرْسَ.", pourquoi: "Pour nier un fait passé avec l'accompli, on utilise مَا. لَا devant un accompli ne s'emploie que dans des tournures particulières (souhait, prière, répétition)." },
       { faux: "[x:لَا يَكْتُبُ] الْوَلَدُ الدَّرْسَ أَمْسِ.", juste: "[a:مَا] [v:كَتَبَ] الْوَلَدُ الدَّرْسَ أَمْسِ.", pourquoi: "Avec أَمْسِ (hier), on parle du passé : on prend مَا + accompli, et non لَا + inaccompli." },
     ],
     retenir: "Présent : لَا + يَكْتُبُ. Passé : مَا + كَتَبَ. Le verbe ne change pas.",
@@ -184,7 +184,7 @@ export const COURS: Record<string, Cours> = {
 
   "ar-kana-passe": {
     regle:
-      "كَانَ (il était) est un verbe qui, devant un autre verbe, sert à placer l'action dans le passé. Suivi de l'inaccompli, il donne l'imparfait : une action qui durait ou qui se répétait (كَانَ يَكْتُبُ, « il écrivait »). Suivi de قَدْ et de l'accompli, il donne le plus-que-parfait : une action déjà terminée avant une autre (كَانَ قَدْ كَتَبَ, « il avait écrit »). كَانَ se conjugue comme un accompli ordinaire et s'accorde avec le sujet : كَانَتْ, كُنْتُ, كُنَّا, كَانُوا.",
+      "كَانَ (il était) est un verbe qui, devant un autre verbe, sert à placer l'action dans le passé. Suivi de l'inaccompli, il donne l'imparfait : une action qui durait ou qui se répétait (كَانَ يَكْتُبُ, « il écrivait »). Suivi de قَدْ et de l'accompli, il donne le plus-que-parfait : une action déjà terminée avant une autre (كَانَ قَدْ كَتَبَ, « il avait écrit »). كَانَ se conjugue à l'accompli et s'accorde avec le sujet : كَانَتْ, كُنْتُ, كُنَّا, كَانُوا. Devant les terminaisons à soukoun (ـتُ, ـنَا), sa voyelle longue s'abrège : كُنْتُ, كُنَّا.",
     forme: [
       { nom: "L'imparfait", modele: "كَانَ + inaccompli", exemple: "[a:كَانَ] [v:يَكْتُبُ]" },
       { nom: "Le plus-que-parfait", modele: "كَانَ + قَدْ + accompli", exemple: "[a:كَانَ] [a:قَدْ] [v:كَتَبَ]" },
@@ -192,13 +192,13 @@ export const COURS: Record<string, Cours> = {
     ],
     usages: [
       { quand: "Une habitude passée", en: "[a:كَانَ] [v:يَذْهَبُ] إِلَى الْمَسْجِدِ كُلَّ يَوْمٍ.", fr: "Il allait à la mosquée chaque jour." },
-      { quand: "Une action qui durait", en: "[a:كَانَتْ] [v:تَدْرُسُ] فَاطِمَةُ.", fr: "Fatima étudiait." },
+      { quand: "Une action qui durait", en: "[a:كَانَتْ] فَاطِمَةُ [v:تَدْرُسُ].", fr: "Fatima étudiait." },
       { quand: "Une action antérieure à une autre", en: "[a:كُنَّا] [a:قَدْ] [v:وَصَلْنَا] قَبْلَ الصَّلَاةِ.", fr: "Nous étions déjà arrivés avant la prière." },
     ],
     francais:
       "Le français a un imparfait (« il écrivait ») et un plus-que-parfait (« il avait écrit ») avec des formes propres. L'arabe les construit avec deux verbes : le premier (كَانَ) indique le passé, le second (l'action) la manière. Il ressemble à « il était en train d'écrire », sauf qu'en arabe cette construction est la façon normale de s'exprimer. Le français a aussi une distinction entre passé simple et imparfait : l'arabe utilise l'accompli simple pour l'un, كَانَ + inaccompli pour l'autre.",
     pieges: [
-      { faux: "[x:كَانَ كَتَبَ] الرِّسَالَةَ.", juste: "[a:كَانَ] [a:قَدْ] [v:كَتَبَ] الرِّسَالَةَ.", pourquoi: "Devant un accompli, كَانَ demande قَدْ pour former le plus-que-parfait." },
+      { faux: "[x:كَانَ كَتَبَ] الرِّسَالَةَ.", juste: "[a:كَانَ] [a:قَدْ] [v:كَتَبَ] الرِّسَالَةَ.", pourquoi: "Pour le plus-que-parfait, on place قَدْ entre كَانَ et l'accompli : c'est la forme normale, que l'on apprend d'abord." },
       { faux: "[x:كُنْتُ يَكْتُبُ] الدَّرْسَ.", juste: "[a:كُنْتُ] [v:أَكْتُبُ] الدَّرْسَ.", pourquoi: "Les deux verbes doivent s'accorder avec « je » : كُنْتُ, puis le préfixe أَ." },
     ],
     retenir: "كَانَ + présent = il écrivait ; كَانَ قَدْ + accompli = il avait écrit.",

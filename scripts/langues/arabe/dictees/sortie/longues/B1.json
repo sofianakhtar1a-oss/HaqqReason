@@ -130,7 +130,7 @@
           "fr": "Salue de ma part tes parents et tes frères, et dis-leur que je vais bien."
         },
         {
-          "ar": "إِلَى اللِّقَاءِ قَرِيبًا بِإِذْنِ اللَّهِ، وَتَقَبَّلْ تَحِيَّاتِي الصَّادِقَةَ.",
+          "ar": "إِلَى اللِّقَاءِ قَرِيبًا بِإِذْنِ اللّٰهِ، وَتَقَبَّلْ تَحِيَّاتِي الصَّادِقَةَ.",
           "fr": "À bientôt, si Dieu le veut, et reçois mes sincères salutations."
         }
       ]
@@ -208,11 +208,11 @@
       "piege": "« الْأُمْسِيَةَ » : la hamza de أُمْسِيَةٌ s'écrit sur un alif (أُ), même après l'article ال.",
       "phrases": [
         {
-          "ar": "كُنْتُ أُذَاكِرُ دُرُوسِي فِي غُرْفَتِي عِنْدَمَا انْطَفَأَتِ الْأَنْوَارُ فَجْأَةً.",
+          "ar": "كُنْتُ أُرَاجِعُ دُرُوسِي فِي غُرْفَتِي عِنْدَمَا انْطَفَأَتِ الْأَنْوَارُ فَجْأَةً.",
           "fr": "J'étais en train de réviser mes leçons dans ma chambre quand les lumières se sont soudain éteintes."
         },
         {
-          "ar": "ظَنَنْتُ فِي الْبِدَايَةِ أَنَّ الْمِصْبَاحَ تَعَطَّلَ، لَكِنَّ الْحَيَّ كُلَّهُ كَانَ مُظْلِمًا.",
+          "ar": "ظَنَنْتُ فِي الْبِدَايَةِ أَنَّ الْمِصْبَاحَ احْتَرَقَ، لَكِنَّ الْحَيَّ كُلَّهُ كَانَ مُظْلِمًا.",
           "fr": "Au début, j'ai cru que l'ampoule était grillée, mais tout le quartier était dans le noir."
         },
         {
@@ -224,11 +224,11 @@
           "fr": "Une minute plus tard, mon père est venu, portant une petite bougie et une lampe de poche."
         },
         {
-          "ar": "جَلَسْنَا جَمِيعًا فِي الصَّالَةِ وَأَضَأْنَا الشَّمْعَةَ عَلَى الطَّاوِلَةِ.",
+          "ar": "جَلَسْنَا جَمِيعًا فِي غُرْفَةِ الْجُلُوسِ وَأَضَأْنَا الشَّمْعَةَ عَلَى الطَّاوِلَةِ.",
           "fr": "Nous nous sommes tous assis dans le salon et nous avons allumé la bougie sur la table."
         },
         {
-          "ar": "قَالَ أَبِي إِنَّ الْعَطَلَ حَدَثَ بِسَبَبِ الْعَاصِفَةِ الَّتِي هَبَّتْ فِي الْمَسَاءِ.",
+          "ar": "قَالَ أَبِي إِنَّ الْعُطْلَ حَدَثَ بِسَبَبِ الْعَاصِفَةِ الَّتِي هَبَّتْ فِي الْمَسَاءِ.",
           "fr": "Mon père a dit que la panne s'était produite à cause de la tempête qui s'est levée dans la soirée."
         },
         {
@@ -307,8 +307,8 @@
           "fr": "Il écrivit un énorme livre en sept parties, où il expliqua ce qu'il avait découvert."
         },
         {
-          "ar": "وَطَلَبَ مِنْ قُرَّائِهِ أَنْ يَشُكُّوا فِي كُلِّ شَيْءٍ حَتَّى يَصِلُوا لِلْحَقِيقَةِ.",
-          "fr": "Il demanda à ses lecteurs de douter de tout jusqu'à atteindre la vérité."
+          "ar": "وَطَلَبَ مِنْ قُرَّائِهِ أَنْ يَشُكُّوا فِي كُلِّ شَيْءٍ لِيَبْلُغُوا الْحَقِيقَةَ.",
+          "fr": "Il demanda à ses lecteurs de douter de tout pour atteindre la vérité."
         },
         {
           "ar": "كَانَ يَقُولُ إِنَّ الْبَاحِثَ الصَّادِقَ يَتَّبِعُ الدَّلِيلَ وَلَوْ خَالَفَ رَأْيَهُ.",
@@ -476,7 +476,7 @@
       "piege": "« ضِفَّتَيِ » : le duel perd son nūn à l'état construit (ضِفَّتَيْنِ devient ضِفَّتَيِ), et le ḍād ne se confond pas avec le dāl.",
       "phrases": [
         {
-          "ar": "تَجْرِي فِي طَرَفِ مَدِينَتِنَا نَهْرٌ صَغِيرٌ كَانَ مَاؤُهُ صَافِيًا قَدِيمًا.",
+          "ar": "يَجْرِي فِي طَرَفِ مَدِينَتِنَا نَهْرٌ صَغِيرٌ كَانَ مَاؤُهُ صَافِيًا قَدِيمًا.",
           "fr": "À la lisière de notre ville coule une petite rivière dont l'eau était limpide autrefois."
         },
         {
@@ -599,7 +599,7 @@
           "fr": "Et il faut boire beaucoup d'eau quand il fait chaud."
         },
         {
-          "ar": "إِنَّ الْعِنَايَةَ بِالْجِسْمِ نِعْمَةٌ نَشْكُرُ اللَّهَ عَلَيْهَا بِأَنْ نُحَافِظَ عَلَى صِحَّتِنَا.",
+          "ar": "إِنَّ الْعِنَايَةَ بِالْجِسْمِ نِعْمَةٌ نَشْكُرُ اللّٰهَ عَلَيْهَا بِأَنْ نُحَافِظَ عَلَى صِحَّتِنَا.",
           "fr": "Prendre soin de son corps est un bienfait dont nous remercions Dieu en préservant notre santé."
         }
       ]

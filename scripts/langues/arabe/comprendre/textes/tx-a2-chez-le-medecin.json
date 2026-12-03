@@ -131,7 +131,7 @@
       "remarque": "ذَهَبَ بِـ veut dire « emmener » : ذَهَبْنَا بِهِ = « nous sommes allés avec lui », donc « nous l'avons emmené »."
     },
     {
-      "ar": "فَحَصَ الطَّبِيبُ حَلْقَهُ وَسَمِعَ صَدْرَهُ.",
+      "ar": "فَحَصَ الطَّبِيبُ حَلْقَهُ وَاسْتَمَعَ إِلَى صَدْرِهِ.",
       "fr": "Le médecin a examiné sa gorge et a ausculté sa poitrine.",
       "mots": [
         {
@@ -156,21 +156,28 @@
           "note": "حَلْقٌ + ـهُ ; accusatif ـَ"
         },
         {
-          "ar": "وَسَمِعَ",
+          "ar": "وَاسْتَمَعَ",
           "fr": "et a écouté",
           "role": "verbe",
           "racine": "سمع",
-          "note": "وَ + passé ; ici « ausculter »"
+          "note": "وَ + forme VIII au passé ; ici « ausculter »"
         },
         {
-          "ar": "صَدْرَهُ",
+          "ar": "إِلَى",
+          "fr": "vers, à",
+          "role": "harf",
+          "racine": "",
+          "note": "préposition ; اِسْتَمَعَ إِلَى = écouter"
+        },
+        {
+          "ar": "صَدْرِهِ",
           "fr": "sa poitrine",
-          "role": "maf3oul",
+          "role": "majrour",
           "racine": "صدر",
-          "note": "صَدْرٌ + ـهُ ; accusatif ـَ"
+          "note": "صَدْرٌ + ـهِ ; génitif ـِ après إِلَى"
         }
       ],
-      "remarque": "Les deux compléments d'objet sont à l'accusatif (ـَ) avec ـهُ « son » : حَلْقَهُ, صَدْرَهُ."
+      "remarque": "حَلْقَهُ est l'objet de فَحَصَ, donc à l'accusatif (ـَ) ; اِسْتَمَعَ se construit avec إِلَى, d'où le génitif : صَدْرِهِ, avec ـهِ « son »."
     },
     {
       "ar": "قَالَ الطَّبِيبُ: إِنَّهُ مُصَابٌ بِبَرْدٍ شَدِيدٍ.",

@@ -63,18 +63,18 @@ export const COURS: Record<string, Cours> = {
     ],
     usages: [
       { quand: "Le relatif est sujet : pas de rappel", en: "الرَّجُلُ [a:الَّذِي] سَافَرَ هُنَا.", fr: "L'homme qui a voyagé est ici." },
-      { quand: "Le relatif est objet : rappel obligatoire", en: "الْكِتَابُ [a:الَّذِي] قَرَأْتُ[o:هُ].", fr: "Le livre que j'ai lu." },
+      { quand: "Le relatif est objet : on garde le rappel", en: "الْكِتَابُ [a:الَّذِي] قَرَأْتُ[o:هُ].", fr: "Le livre que j'ai lu." },
       { quand: "Rappel avec une préposition", en: "الْبَيْتُ [a:الَّذِي] سَكَنْتُ [o:فِيهِ].", fr: "La maison dans laquelle j'ai habité." },
       { quand: "Le pluriel de choses", en: "الْكُتُبُ [a:الَّتِي] اِشْتَرَيْتُ[o:هَا].", fr: "Les livres que j'ai achetés." },
     ],
     francais:
       "Le français a « qui », « que », « dont », « où », qui changent selon la fonction. L'arabe, lui, s'accorde en genre et en nombre avec le nom, et utilise le même relatif quelle que soit la fonction ; pour dire « que » (objet), il garde le pronom de rappel : « le livre que je l'ai lu ». Autre différence : le relatif n'existe qu'après un nom défini.",
     pieges: [
-      { faux: "الْكِتَابُ الَّذِي [x:قَرَأْتُ].", juste: "الْكِتَابُ الَّذِي [o:قَرَأْتُهُ].", pourquoi: "Quand le nom relié est l'objet, le pronom de rappel est obligatoire." },
+      { faux: "الْكِتَابُ الَّذِي [x:قَرَأْتُ].", juste: "الْكِتَابُ الَّذِي [o:قَرَأْتُهُ].", pourquoi: "Quand le nom relié est l'objet, on garde le pronom de rappel (seul un style soutenu l'omet parfois ; après une préposition, il est toujours obligatoire)." },
       { faux: "الْبِنْتُ [x:الَّذِي] جَاءَتْ.", juste: "الْبِنْتُ [a:الَّتِي] جَاءَتْ.", pourquoi: "Le relatif s'accorde avec le nom : féminin singulier." },
       { faux: "كِتَابٌ [x:الَّذِي] قَرَأْتُهُ.", juste: "كِتَابٌ قَرَأْتُهُ.", pourquoi: "Après un nom indéfini, on n'emploie pas de relatif." },
     ],
-    retenir: "Relatif accordé avec le nom défini ; rappel obligatoire s'il est complément ; مَنْ pour une personne, مَا pour une chose.",
+    retenir: "Relatif accordé avec le nom défini ; rappel à garder s'il est complément (obligatoire après une préposition) ; مَنْ pour une personne, مَا pour une chose.",
   },
 
   "ar-kana-soeurs": {
@@ -165,7 +165,7 @@ export const COURS: Record<string, Cours> = {
       { quand: "Un état exprimé par une phrase", en: "[v:جِئْتُ] [j:وَالْبَابُ مَفْتُوحٌ].", fr: "Je suis venu alors que la porte était ouverte." },
     ],
     francais:
-      "Le français rend le حَالٌ par un gérondif (« en riant »), un adjectif (« content »), ou « alors que ». L'arabe l'exprime par un mot unique, à l'accusatif. Attention : l'adjectif français « il est venu content » ne s'accorde pas toujours, alors que le حَالٌ arabe s'accorde toujours en genre et en nombre.",
+      "Le français rend le حَالٌ par un gérondif (« en riant »), un adjectif (« content »), ou « alors que ». L'arabe l'exprime par un mot unique, à l'accusatif. Attention : le حَالٌ arabe s'accorde toujours en genre et en nombre avec le nom qu'il décrit, et il se met toujours à l'accusatif.",
     pieges: [
       { faux: "جَاءَ الْوَلَدُ [x:الضَّاحِكَ].", juste: "جَاءَ الْوَلَدُ [j:ضَاحِكًا].", pourquoi: "Le حَالٌ est indéfini : pas d'article." },
       { faux: "جَاءَتِ الْبِنْتُ [x:ضَاحِكًا].", juste: "جَاءَتِ الْبِنْتُ [j:ضَاحِكَةً].", pourquoi: "Le حَالٌ s'accorde avec celle qu'il décrit : féminin." },
@@ -186,7 +186,7 @@ export const COURS: Record<string, Cours> = {
       { quand: "Après un nombre", en: "اِشْتَرَيْتُ ثَلَاثِينَ [n:قَلَمًا].", fr: "J'ai acheté trente stylos." },
       { quand: "Après كَمْ", en: "كَمْ [n:سَاعَةً] نِمْتَ؟", fr: "Combien d'heures as-tu dormi ?" },
       { quand: "Pour préciser une mesure", en: "شَرِبْتُ كُوبًا [n:حَلِيبًا].", fr: "J'ai bu un verre de lait." },
-      { quand: "Pour préciser une phrase", en: "طَابَ الرَّجُلُ [n:نَفْسًا].", fr: "L'homme a retrouvé le calme." },
+      { quand: "Pour préciser une phrase", en: "طَابَ الرَّجُلُ [n:نَفْسًا].", fr: "L'homme a le cœur apaisé." },
     ],
     francais:
       "Le français emploie « de » : « vingt de livres » n'existe pas, on dit « vingt livres » ; mais pour une mesure : « un litre d'eau », « un verre de lait ». L'arabe n'a pas besoin de « de » : le nom suit, à l'accusatif. Enfin, ne confonds pas avec le حَالٌ : le حَالٌ décrit un état (adjectif), le تَمْيِيزٌ précise une quantité ou une matière (nom).",

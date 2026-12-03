@@ -472,10 +472,11 @@
    "q": "Écris « il pense » (حَسِبَ) (les harakat sont facultatives).",
    "r": [
     "يَحْسِبُ",
-    "يحسب"
+    "يحسب",
+    "يَحْسَبُ"
    ],
    "i": "Préfixe يَـ, puis la racine ح س ب.",
-   "e": "حَسِبَ → يَحْسِبُ : porte 6, la plus rare."
+   "e": "حَسِبَ → يَحْسِبُ : porte 6, la plus rare. On entend aussi يَحْسَبُ (porte 4)."
   },
   {
    "d": 3,
@@ -659,6 +660,13 @@
     "كَثِيرًا"
    ],
    "fin": ".",
+   "alt": [
+    [
+     "أَبِي",
+     "يُحِبُّنِي",
+     "كَثِيرًا"
+    ]
+   ],
    "i": "Le verbe vient d'abord.",
    "e": "يُحِبُّنِي أَبِي كَثِيرًا : « mon père m'aime beaucoup »."
   },

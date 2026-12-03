@@ -89,7 +89,7 @@ export const AR_CONJUGAISON_PLUS_A: Ajout[] = [
             "Dans le préfixe du verbe",
             "Dans la terminaison du sujet",
           ],
-          i: "Aucune des trois lettres du préfixe ne la contient.",
+          i: "Ni le préfixe ni la terminaison ne la contiennent.",
           e: "Le dictionnaire l'indique ; il n'y a pas de règle sûre à cent pour cent.",
         },
         {
@@ -446,7 +446,7 @@ export const AR_CONJUGAISON_PLUS_A: Ajout[] = [
           },
           {
             p: "[r:حَ][x:سِ][r:بَ] الْوَلَدُ ذَلِكَ أَمْسِ، وَ[a:يَ][r:حْ][x:سِ][r:بُ] ذَلِكَ الْيَوْمَ.",
-            n: "Porte 6 : فَعِلَ يَفْعِلُ (kasra puis kasra) : la plus rare. حَسِبَ يَحْسِبُ (penser, croire) en fait partie.",
+            n: "Porte 6 : فَعِلَ يَفْعِلُ (kasra puis kasra) : la plus rare. حَسِبَ يَحْسِبُ (penser, croire) en fait partie ; on entend aussi يَحْسَبُ.",
           },
         ],
       },

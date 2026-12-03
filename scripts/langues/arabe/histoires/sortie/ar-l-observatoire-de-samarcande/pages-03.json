@@ -1567,7 +1567,7 @@
       "fr": "Jamal se réveilla avant l'aube, courut à la fenêtre et vit un ciel gris et lourd."
      },
      {
-      "ar": "كَانَتِ الْغُيُومُ تَغْطِي التَّلَّ كُلَّهُ كَأَنَّهَا غِطَاءٌ سَمِيكٌ، وَالْهَوَاءُ رَطْبٌ وَبَارِدٌ.",
+      "ar": "كَانَتِ الْغُيُومُ تُغَطِّي التَّلَّ كُلَّهُ كَأَنَّهَا غِطَاءٌ سَمِيكٌ، وَالْهَوَاءُ رَطْبٌ وَبَارِدٌ.",
       "fr": "Les nuages couvraient toute la colline comme une épaisse couverture, et l'air était humide et froid."
      },
      {
@@ -1643,7 +1643,7 @@
       "fr": "Sur le bord du disque lumineux apparut un petit point noir, comme si quelqu'un avait croqué un morceau de pain."
      },
      {
-      "ar": "صَرَخَ الْأَطْفَالُ فَرَحًا، وَرَفَعَتِ الْجَدَّةُ يَدَيْهَا إِلَى السَّمَاءِ وَهَمَسَتْ: «سُبْحَانَ اللَّهِ.»",
+      "ar": "صَرَخَ الْأَطْفَالُ فَرَحًا، وَرَفَعَتِ الْجَدَّةُ يَدَيْهَا إِلَى السَّمَاءِ وَهَمَسَتْ: «سُبْحَانَ اللّٰهِ.»",
       "fr": "Les enfants poussèrent des cris de joie, et la grand-mère leva les mains vers le ciel et murmura : « Gloire à Dieu. »"
      },
      {
@@ -1696,8 +1696,21 @@
       "fr": "Gulnar saisit le bras de Jamal sans parler, les yeux rivés sur la feuille."
      },
      {
-      "ar": "وَعِنْدَ ذِرْوَةِ الْكُسُوفِ، فِي الدَّقِيقَةِ الَّتِي كَتَبَهَا جَمَالٌ بِالْحِبْرِ الْأَحْمَرِ، لَمْ يَبْقَ مِنَ الشَّمْسِ إِلَّا قَوْسٌ رَفِيعٌ يُشْبِهُ ابْتِسَامَةً.",
-      "fr": "Au maximum de l'éclipse, à la minute que Jamal avait écrite à l'encre rouge, il ne restait du soleil qu'un fin arc qui ressemblait à un sourire."
+      "ar": "وَعِنْدَ ذِرْوَةِ الْكُسُوفِ، فِي الدَّقِيقَةِ الَّتِي كَتَبَهَا جَمَالٌ بِالْحِبْرِ الْأَحْمَرِ، لَمْ يَبْقَ مِنَ الشَّمْسِ إِلَّا قَوْسٌ رَفِيعَةٌ تُشْبِهُ ابْتِسَامَةً.",
+      "fr": "Au maximum de l'éclipse, à la minute que Jamal avait écrite à l'encre rouge, il ne restait du soleil qu'un fin arc qui ressemblait à un sourire.",
+      "g": {
+       "رفيعة": [
+        "fin",
+        "رَفِيعٌ",
+        "a"
+       ],
+       "تشبه": [
+        "ressemble à",
+        "أَشْبَهَ",
+        "v",
+        "ressembler"
+       ]
+      }
      },
      {
       "ar": "سَادَ صَمْتٌ كَامِلٌ دَامَ بِضْعَ ثَوَانٍ، ثُمَّ تَفَجَّرَ التَّصْفِيقُ مِنْ كُلِّ جِهَةٍ.",

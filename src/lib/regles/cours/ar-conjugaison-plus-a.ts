@@ -271,7 +271,7 @@ export const COURS: Record<string, Cours> = {
       },
       {
         nom: "Porte 6 : فَعِلَ يَفْعِلُ",
-        modele: "حَسِبَ (rare)",
+        modele: "حَسِبَ (rare ; on dit aussi يَحْسَبُ)",
         exemple: "[r:حَسِبَ] → [a:يَ][r:حْ][x:سِ][r:بُ]",
       },
     ],

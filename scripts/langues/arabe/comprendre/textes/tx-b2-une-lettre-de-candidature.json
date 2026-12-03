@@ -83,7 +83,7 @@
     },
     {
       "ar": "أَنَا خَرِّيجُ جَامِعَةٍ فِي الْآدَابِ وَأَمْلِكُ خِبْرَةً تَزِيدُ عَلَى خَمْسِ سَنَوَاتٍ فِي التَّدْرِيسِ.",
-      "fr": "Je suis diplômé en lettres et j'ai plus de cinq ans d'expérience dans l'enseignement.",
+      "fr": "Je suis diplômé d'une université en lettres et j'ai plus de cinq ans d'expérience dans l'enseignement.",
       "mots": [
         {
           "ar": "أَنَا",
@@ -342,7 +342,7 @@
           "fr": "et je crois",
           "role": "verbe",
           "racine": "أمن",
-          "note": "forme IV ; le deuxième hamza porte une damma"
+          "note": "forme IV ; la deuxième hamza porte une damma"
         },
         {
           "ar": "بِأَنَّ",

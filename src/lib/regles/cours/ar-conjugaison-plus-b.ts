@@ -20,11 +20,11 @@ export const COURS: Record<string, Cours> = {
       { quand: "Contacter (و ص ل)", en: "[s:الْأَبُ] [v:يَتَّصِلُ] بِالْمُعَلِّمِ.", fr: "Le père contacte le professeur." },
     ],
     francais:
-      "Le français fait la même chose sans le dire : « in-possible » devient « impossible » et « in-lisible » reste « illisible » pour que le mot se prononce bien. L'arabe écrit ces changements, et il faut les défaire en pensée pour trouver la racine dans le dictionnaire.",
+      "Le français fait la même chose sans le dire : « in-possible » devient « impossible » et « in-lisible » devient « illisible » pour que le mot se prononce bien. L'arabe écrit ces changements, et il faut les défaire en pensée pour trouver la racine dans le dictionnaire.",
     pieges: [
       { faux: "[x:اِصْتَدَمَ] السَّائِقُ بِالْجِدَارِ.", juste: "[v:اِصْطَدَمَ] [s:السَّائِقُ] بِالْجِدَارِ.", pourquoi: "Après le ṣād, le tâ du moule devient ṭā'." },
       { faux: "[x:اِذْتَخَرَ] الْأَبُ مَالًا.", juste: "[v:اِدَّخَرَ] [s:الْأَبُ] مَالًا.", pourquoi: "Après le dhāl, le tâ devient dāl, puis les deux lettres voisines se fondent." },
-      { faux: "[x:اِأْتَخَذَ] الطَّالِبُ قَرَارًا.", juste: "[v:اِتَّخَذَ] [s:الطَّالِبُ] قَرَارًا.", pourquoi: "Le hamza initial de أَخَذَ devient tâ et se fond dans le tâ du moule." },
+      { faux: "[x:اِئْتَخَذَ] الطَّالِبُ قَرَارًا.", juste: "[v:اِتَّخَذَ] [s:الطَّالِبُ] قَرَارًا.", pourquoi: "Le hamza initial de أَخَذَ devient tâ et se fond dans le tâ du moule." },
     ],
     retenir: "Forme VIII : le tâ devient ط après ص ض ط ظ, د après ز د ذ, et se fond avec و ou ء initial (اِتَّصَلَ, اِتَّخَذَ).",
   },
@@ -43,7 +43,7 @@ export const COURS: Record<string, Cours> = {
       { quand: "Indicatif : l'action en cours ou habituelle", en: "[s:الْمُسْلِمُ] [v:يَصُومُ] فِي رَمَضَانَ.", fr: "Le musulman jeûne pendant le Ramadan." },
       { quand: "Subjonctif après أَنْ (vouloir, pouvoir)", en: "[v:أُرِيدُ] [a:أَنْ] [v:أَتَعَلَّمَ] الْعَرَبِيَّةَ.", fr: "Je veux apprendre l'arabe." },
       { quand: "Subjonctif après لِكَيْ (le but)", en: "[v:يَدْرُسُ] لِ[a:كَيْ] [v:يَنْجَحَ].", fr: "Il étudie pour réussir." },
-      { quand: "Subjonctif après حَتَّى (jusqu'à ce que)", en: "[v:اِنْتَظَرْتُ] [a:حَتَّى] [v:يَصِلَ] الْأَبُ.", fr: "J'ai attendu que le père arrive." },
+      { quand: "Subjonctif après حَتَّى (jusqu'à ce que)", en: "[v:اِنْتَظَرْتُ] [a:حَتَّى] [v:يَصِلَ] الْأَبُ.", fr: "J'ai attendu jusqu'à ce que le père arrive." },
       { quand: "Apocopé après لَا de défense", en: "[a:لَا] [v:تَكْذِبْ].", fr: "Ne mens pas." },
     ],
     francais:
@@ -74,7 +74,7 @@ export const COURS: Record<string, Cours> = {
       { quand: "Aboutir à (اِنْتَهَى إِلَى)", en: "[v:اِنْتَهَى] [s:الْبَحْثُ] [k:إِلَى] نَتِيجَةٍ.", fr: "La recherche a abouti à un résultat." },
     ],
     francais:
-      "Le français a le même phénomène : « penser à », « penser de », « penser que » changent de sens. Mais l'arabe n'utilise pas les mêmes prépositions : on « cherche » avec « de » (عَنْ), on « obtient » avec « sur » (عَلَى), on « compte » avec « sur » (عَلَى).",
+      "Le français a le même phénomène : « penser à », « penser de », « penser que » changent de sens. Mais l'arabe n'utilise pas les mêmes prépositions : on « cherche » avec « de » (عَنْ), alors que le français dit « chercher » sans préposition ; on « obtient » avec « sur » (عَلَى), alors que le français n'a aucune préposition pour « obtenir ».",
     pieges: [
       { faux: "[x:بَحَثَ] الْأَبُ عَمَلًا.", juste: "[v:بَحَثَ] [s:الْأَبُ] [k:عَنْ] عَمَلٍ.", pourquoi: "Pour « chercher », la préposition عَنْ est obligatoire." },
       { faux: "حَصَلَ أَخِي [x:مِنْ] شَهَادَةٍ.", juste: "[v:حَصَلَ] [s:أَخِي] [k:عَلَى] شَهَادَةٍ.", pourquoi: "On obtient avec عَلَى, pas avec مِنْ." },
@@ -125,8 +125,8 @@ export const COURS: Record<string, Cours> = {
     usages: [
       { quand: "Dire la vérité (creux)", en: "[v:قُلِ] الْحَقَّ.", fr: "Dis la vérité." },
       { quand: "Féminin d'un creux", en: "[v:نَامِي] [k:يَا] [s:فَاطِمَةُ].", fr: "Dors, Fatima." },
-      { quand: "Pluriel d'un défectueux", en: "[v:اُدْعُوا] الضُّيُوفَ.", fr: "Invitez les invités." },
-      { quand: "Pluriel d'un hamzé", en: "[v:كُلُوا] مِنَ الطَّعَامِ.", fr: "Mangez de ce repas." },
+      { quand: "Pluriel d'un défectueux", en: "[v:اُدْعُوا] الضُّيُوفَ.", fr: "Invitez les hôtes." },
+      { quand: "Pluriel d'un hamzé", en: "[v:كُلُوا] مِنَ الطَّعَامِ.", fr: "Mangez de la nourriture." },
       { quand: "Retenir (verbe وَعَى)", en: "[v:عِ] الدَّرْسَ.", fr: "Retiens la leçon." },
     ],
     francais:
@@ -145,7 +145,7 @@ export const COURS: Record<string, Cours> = {
     forme: [
       { nom: "Pas encore", modele: "لَمَّا + يَفْعَلْ", exemple: "[a:لَمَّا] [v:يَصِلِ] [s:الضُّيُوفُ]." },
       { nom: "Ordre à la 3e personne", modele: "لِ + يَفْعَلْ", exemple: "[a:لِ][v:يَكْتُبْ] [s:كُلُّ طَالِبٍ] دَرْسَهُ." },
-      { nom: "Ordre à « nous »", modele: "فَلْ + نَفْعَلْ", exemple: "[k:فَ][a:لْ][v:نَبْدَأْ] بِاسْمِ اللَّهِ." },
+      { nom: "Ordre à « nous »", modele: "فَلْ + نَفْعَلْ", exemple: "[k:فَ][a:لْ][v:نَبْدَأْ] بِاسْمِ اللّٰهِ." },
       { nom: "Réponse à un ordre", modele: "افْعَلْ + تَفْعَلْ", exemple: "[v:اُدْرُسْ] [v:تَنْجَحْ]." },
     ],
     usages: [

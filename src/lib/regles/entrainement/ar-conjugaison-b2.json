@@ -283,7 +283,7 @@
     "هِبْ",
     "وَهَبْ"
    ],
-   "i": "La dernière radicale est une lettre gutturale.",
+   "i": "La 2e radicale ه est une lettre gutturale.",
    "e": "وَهَبَ → يَهَبُ → هَبْ."
   },
   {
@@ -324,7 +324,7 @@
     "لَمْ يَجِدِ الْوَلَدُ الْمِفْتَاحَ."
    ],
    "i": "Le wâw tombe aussi après لَمْ.",
-   "e": "لَمْ يَجِدْ : sans wâw."
+   "e": "لَمْ يَجِدِ : sans wâw, avec une kasra finale devant الْـ."
   }
  ],
  "ar-verbe-creux": [
@@ -747,7 +747,7 @@
   },
   {
    "d": 2,
-   "q": "Corrige la phrase : il y a une lettre en trop.",
+   "q": "Corrige la phrase : le verbe est mal formé.",
    "f": "مَدَّتُ يَدِي لِلضَّيْفِ.",
    "r": [
     "مَدَدْتُ يَدِي لِلضَّيْفِ."
@@ -772,7 +772,8 @@
    "r": [
     "لَمْ يَرُدَّ",
     "لم يرد",
-    "لَمْ يَرْدُدْ"
+    "لَمْ يَرْدُدْ",
+    "لم يردد"
    ],
    "i": "La chadda reste, avec une fatha.",
    "e": "لَمْ يَرُدَّ."

@@ -19,18 +19,31 @@ toutes les 20 minutes ; tests, typage, lint, build ; commit et mise en ligne de 
 
 ## Tâches (poids sur 100)
 
-- [ ] La voix des lettres : ce que reçoit la voix pour une lettre ou une syllabe seule, le choix de
+- [x] La voix des lettres : ce que reçoit la voix pour une lettre ou une syllabe seule, le choix de
       la voix, le qāf, le rāʾ et toutes les lettres — 10
-- [ ] Pour chaque lettre, comment bien la prononcer : point de sortie, caractéristiques, la lettre
+- [x] Pour chaque lettre, comment bien la prononcer : point de sortie, caractéristiques, la lettre
       avec chaque voyelle (lourde ou légère), erreurs des francophones, astuces — 10
-- [ ] Analyse des neuf PDF : inventaire complet de leur contenu, comparé au module — 10
-- [ ] Tajwīd : revue complète, puis tout ce qui manque (leçons, exercices, couleurs, animations) — 20
-- [ ] Vocabulaire : les sens français du module anglais absents de l'arabe (≈ 9 700 sens à traiter) — 25
+- [x] Analyse des neuf PDF : inventaire complet de leur contenu, comparé au module — 10
+- [x] Tajwīd : revue complète, puis tout ce qui manque (leçons, exercices, couleurs, animations) — 20
+- [x] Vocabulaire : les sens français du module anglais absents de l'arabe (≈ 9 700 sens à traiter) — 25
 - [ ] Compléments tirés des PDF : alphabet, lecture, grammaire, vocabulaire du Coran, pédagogie — 15
-- [ ] Revue au peigne fin du reste du module (règles, dictées, histoires, conjugaison…) — 5
+- [x] Revue au peigne fin du reste du module (règles, dictées, histoires, conjugaison…) — 5
 - [ ] Vérifications et mise en ligne — 5
 
 ## Journal
 
 - 3 déc. 17 h 55 — Début. Les 9 PDF extraits (787 pages) ; l'écart du vocabulaire mesuré : 9 689 sens
   français du module anglais sans mot arabe.
+- 3 déc. 18 h 01 à 18 h 36 — La voix d'une lettre seule (522dd37) ; « Prononcer juste » pour les 29 lettres
+  (c5f00d6) ; « Toutes les syllabes » (0ec7344) ; corrections du tajwīd et des caractéristiques (e63bdfc) ;
+  « Écrire les lettres » (2ad0a96) ; le tajwīd en 25 leçons et la lecture en 35 étapes (0ef8325).
+- 3 déc. 19 h 42 — Vocabulaire : lots 17 à 40 écrits puis relus par un second rédacteur (661 corrections,
+  167 lignes retirées) ; 16 964 mots, 413 sens ajoutés à des mots existants ; homographes admis par une
+  liste ; nisba en « -ī » (7fea941).
+- 3 déc. 20 h 15 — Lot 41 : 145 mots des livres (Comprendre 80 % du Coran, Assahaba), versets vérifiés sur
+  le texte du Coran du dépôt : 17 109 mots. Sept leçons de grammaire nouvelles (nom, verbe, particule ;
+  préposition + مَا ; les quatre états ; ذُو, أُولُو, أَهْلٌ, آلٌ ; le lām d'insistance ; كَلَّا, أَيَّانَ, أَنَّى ;
+  les schèmes d'intensité). Conjugueur : 152 verbes, forme IX. Jeux de lettres (ordre, grille, lettres
+  détachées, écrire lié, dictée). Revue au peigne fin de tout le module (grammaire, conjugaison, dictées,
+  histoires, textes, racines, tajwīd et son moteur, lecture, alphabet) ; les corrections des fichiers
+  rangés reportées dans leurs sources (histoires, dictées, textes, racines), reconstruites à l'identique.

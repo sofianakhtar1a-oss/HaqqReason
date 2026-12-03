@@ -222,7 +222,7 @@ export const AR_CONJUGAISON_C: Lecon[] = [
     ],
     secret: {
       titre: "Deux plateaux, une charnière",
-      texte: "Regarde d'abord l'outil. إِنْ : deux apocopés (ou deux accomplis). إِذَا : des accomplis. لَوْ : deux accomplis, et la réponse prend لَـ. Ensuite regarde la réponse : si elle n'est ni un accompli ni un apocopé (impératif, نَفْي avec لَنْ, nominale, سَوْفَ, قَدْ), pose une فَـ devant.",
+      texte: "Regarde d'abord l'outil. إِنْ : deux apocopés (ou deux accomplis). إِذَا : des accomplis. لَوْ : deux accomplis, et la réponse prend لَـ. Ensuite regarde la réponse : si elle n'est ni un accompli ni un apocopé (impératif, négation avec لَنْ, phrase nominale, سَوْفَ, قَدْ), pose une فَـ devant.",
       formule: "إِنْ تَدْرُسْ تَنْجَحْ · إِذَا دَرَسْتَ نَجَحْتَ · لَوْ دَرَسْتَ لَنَجَحْتَ",
     },
   },
@@ -235,12 +235,12 @@ export const AR_CONJUGAISON_C: Lecon[] = [
     declic: {
       scene: "🔨 🪶 🤝",
       image: "Le nûn d'insistance, c'est un coup de marteau sur la phrase : « je le ferai, sans faute ». Il en existe deux, un lourd (نَّ) et un léger (نْ), comme un marteau et une plume.",
-      sens: "On ajoute نَّ (lourd) ou نْ (léger) à la fin d'un verbe pour insister : لَأَكْتُبَنَّ (j'écrirai, sans faute), لَا تَكْذِبَنَّ (ne mens jamais). Il se met seulement à l'inaccompli (avec un sens de futur) et à l'impératif, jamais à l'accompli. Le verbe prend alors une fatha avant lui, comme si on le « construisait » sur la fatha.",
+      sens: "On ajoute نَّ (lourd) ou نْ (léger) à la fin d'un verbe pour insister : لَأَكْتُبَنَّ (j'écrirai, sans faute), لَا تَكْذِبَنَّ (ne mens jamais). Il se met seulement à l'inaccompli (avec un sens de futur) et à l'impératif, jamais à l'accompli. Au singulier masculin, la dernière lettre du verbe prend alors une fatha avant le nûn, comme si le verbe était « construit » sur la fatha.",
     },
     demo: {
       legende: { k: "le lām du serment ou le mot du serment", a: "le préfixe de l'inaccompli ou la particule", r: "les lettres de la racine", t: "le nûn d'insistance", s: "le sujet" },
       etapes: [
-        { p: "[k:وَاللَّهِ] [k:لَ][a:أَ][r:كْتُبَ][t:نَّ] الرِّسَالَةَ.", n: "Le serment appelle لَـ et le nûn lourd : par Dieu, j'écrirai la lettre, sans faute. Le verbe finit par fatha + نَّ." },
+        { p: "[k:وَاللّٰهِ] [k:لَ][a:أَ][r:كْتُبَ][t:نَّ] الرِّسَالَةَ.", n: "Le serment appelle لَـ et le nûn lourd : par Dieu, j'écrirai la lettre, sans faute. Le verbe finit par fatha + نَّ." },
         { p: "[a:لَا] [a:تَ][r:كْذِبَ][t:نَّ].", n: "Interdiction appuyée : لَا تَكْذِبُ devient لَا تَكْذِبَنَّ, « ne mens jamais »." },
         { p: "[a:لَا] [a:تَ][r:كْذِبَ][t:نْ].", n: "Le nûn léger : même sens, un peu moins appuyé. À l'arrêt, on le prononce comme un alif." },
         { p: "[a:لَا] [a:تَ][r:كْذِبُ][t:نَّ] يَا أَصْدِقَائِي.", n: "Au pluriel masculin : le wāw tombe, la damma reste. Ne mentez jamais, mes amis." },
@@ -248,12 +248,12 @@ export const AR_CONJUGAISON_C: Lecon[] = [
       ],
     },
     defi: [
-      { q: "« Je t'aiderai sans faute » avec le nûn lourd : وَاللَّهِ …", o: ["لَأُسَاعِدَنَّكَ", "لَأُسَاعِدُنَّكَ", "لَأُسَاعِدَكَ"], i: "Fatha, puis نَّ.", e: "لَأُسَاعِدَنَّكَ : la dernière lettre du verbe prend une fatha avant le nûn." },
+      { q: "« Je t'aiderai sans faute » avec le nûn lourd : وَاللّٰهِ …", o: ["لَأُسَاعِدَنَّكَ", "لَأُسَاعِدُنَّكَ", "لَأُسَاعِدَكَ"], i: "Fatha, puis نَّ.", e: "لَأُسَاعِدَنَّكَ : la dernière lettre du verbe prend une fatha avant le nûn." },
       { q: "Avant le nûn d'insistance, le verbe au singulier masculin finit par…", o: ["une fatha", "une damma", "un soukoun"], i: "Le verbe est « construit » sur une voyelle.", e: "La fatha : لَا تَكْتُبَنَّ." },
       { q: "Au pluriel masculin (أَنْتُمْ), « ne mentez jamais » :", o: ["لَا تَكْذِبُنَّ", "لَا تَكْذِبُونَنَّ", "لَا تَكْذِبُوا"], i: "Le wāw du pluriel tombe devant le nûn, pas la damma.", e: "لَا تَكْذِبُنَّ : wāw supprimé, damma gardée." },
-      { q: "Écris « ne mens jamais » (tu, masculin) avec le nûn lourd, verbe كَذَبَ.", r: ["لَا تَكْذِبَنَّ", "لا تكذبن", "لَا تَكْذِبَنْ"], i: "لَا + تَكْذِبَ + نَّ.", e: "لَا تَكْذِبَنَّ." },
+      { q: "Écris « ne mens jamais » (tu, masculin) avec le nûn lourd, verbe كَذَبَ.", r: ["لَا تَكْذِبَنَّ", "لا تكذبن"], i: "لَا + تَكْذِبَ + نَّ.", e: "لَا تَكْذِبَنَّ." },
       { q: "Écris le féminin singulier : « Sarah, ne mens jamais » : لَا ___ يَا سَارَةُ.", r: ["تَكْذِبِنَّ", "تكذبن"], i: "Le yā' du féminin tombe, la kasra reste.", e: "تَكْذِبِنَّ : kasra puis نَّ." },
-      { q: "Touche le verbe qui porte le nûn d'insistance.", p: "وَاللَّهِ *لَأَزُورَنَّكَ غَدًا إِنْ شَاءَ اللَّهُ.", i: "Cherche le verbe qui commence par لَـ et finit par نَّ + pronom.", e: "لَأَزُورَنَّكَ : « je te rendrai visite, sans faute »." },
+      { q: "Touche le verbe qui porte le nûn d'insistance.", p: "وَاللّٰهِ *لَأَزُورَنَّكَ غَدًا إِنْ شَاءَ اللّٰهُ.", i: "Cherche le verbe qui commence par لَـ et finit par نَّ + pronom.", e: "لَأَزُورَنَّكَ : « je te rendrai visite, sans faute »." },
       { q: "Le nûn d'insistance ne s'attache pas…", o: ["à un accompli (كَتَبَ)", "à un inaccompli à valeur de futur", "à un impératif"], i: "Il appuie un ordre, une interdiction, un serment sur l'avenir.", e: "Pas de nûn d'insistance sur l'accompli." },
     ],
     secret: {
@@ -278,7 +278,7 @@ export const AR_CONJUGAISON_C: Lecon[] = [
       etapes: [
         { p: "[a:نِعْمَ] [d:ال][s:صَّدِيقُ] [n:الْكِتَابُ].", n: "Le sujet de نِعْمَ est un nom défini par الْـ, puis vient le nom qu'on loue." },
         { p: "[a:بِئْسَ] [d:الْ][s:خُلُقُ] [n:الْكَذِبُ].", n: "Même schéma pour blâmer : quel vilain trait de caractère, le mensonge !" },
-        { p: "[a:عَسَى] [s:اللَّهُ] [k:أَنْ] [v:يَشْفِيَهُ].", n: "عَسَى, l'espoir : « peut-être que Dieu le guérira ». Ensuite vient أَنْ + le subjonctif." },
+        { p: "[a:عَسَى] [s:اللّٰهُ] [k:أَنْ] [v:يَشْفِيَهُ].", n: "عَسَى, l'espoir : « peut-être que Dieu le guérira ». Ensuite vient أَنْ + le subjonctif." },
         { p: "[a:عَسَى] [k:أَنْ] [v:تَنْجَحَ] هَذِهِ السَّنَةَ.", n: "Sans nom après عَسَى, le verbe en أَنْ suffit." },
         { p: "[a:لَسْتُ] [j:جَائِعًا].", n: "لَيْسَ se conjugue comme un accompli (لَسْتُ, لَسْتَ, لَسْنَا). L'attribut est à l'accusatif." },
         { p: "[a:لَيْسَتِ] [s:الْمَدْرَسَةُ] [j:بَعِيدَةً].", n: "Le verbe s'accorde en genre avec le sujet qui le suit, et l'attribut prend l'accusatif." },
@@ -295,7 +295,7 @@ export const AR_CONJUGAISON_C: Lecon[] = [
     ],
     secret: {
       titre: "Un verbe sans passé ni futur",
-      texte: "Retiens leur rôle plus que leur conjugaison. نِعْمَ et بِئْسَ ne changent jamais : un nom défini, puis le nom précisé. عَسَى ouvre sur أَنْ + le subjonctif. Seul لَيْسَ se conjugue (comme un accompli) et il nie toujours le présent d'une phrase sans verbe.",
+      texte: "Retiens leur rôle plus que leur conjugaison. نِعْمَ et بِئْسَ ne changent jamais : un nom défini, puis le nom précisé. عَسَى ouvre sur أَنْ + le subjonctif. Seul لَيْسَ se conjugue pleinement (comme un accompli : لَسْتُ, لَسْنَا) et il sert à nier une phrase sans verbe.",
       formule: "نِعْمَ الْخُلُقُ الصِّدْقُ · بِئْسَ الْخُلُقُ الْكَذِبُ · عَسَى أَنْ يَنْجَحَ · لَسْتُ جَائِعًا",
     },
   },

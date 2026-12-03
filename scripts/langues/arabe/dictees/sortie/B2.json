@@ -51,7 +51,7 @@
         },
         {
           "ar": "وَقَدِ انْضَمَمْتُ إِلَى إِحْدَاهَا مُنْذُ عَامٍ كَامِلٍ بَعْدَ أَنْ سَمِعْتُ عَنْهَا.",
-          "fr": "Je me suis joint à l'une d'elles il y a une année entière, après en avoir entendu parler."
+          "fr": "Je me suis joint à l'une d'elles il y a un an entier, après en avoir entendu parler."
         },
         {
           "ar": "نَجْتَمِعُ كُلَّ سَبْتٍ لِنُوَزِّعَ الطَّعَامَ وَالثِّيَابَ عَلَى الْأُسَرِ الْفَقِيرَةِ.",
@@ -70,7 +70,7 @@
           "fr": "Quand les efforts s'unissent, on atteint des objectifs qui paraissaient impossibles."
         },
         {
-          "ar": "وَلَا يَنْتَظِرُ الْمُتَطَوِّعُونَ مُقَابِلًا مَادِّيًّا وَإِنَّمَا يَطْلُبُونَ رِضَا اللَّهِ.",
+          "ar": "وَلَا يَنْتَظِرُ الْمُتَطَوِّعُونَ مُقَابِلًا مَادِّيًّا وَإِنَّمَا يَطْلُبُونَ رِضَا اللّٰهِ.",
           "fr": "Les volontaires n'attendent aucune contrepartie matérielle : ils recherchent seulement l'agrément de Dieu."
         },
         {
@@ -98,7 +98,7 @@
         },
         {
           "ar": "يَتِمُّ جَمْعُ هَذِهِ الْمَوَادِّ ثُمَّ تُنْقَلُ إِلَى مَصْنَعٍ يُعِيدُ تَصْنِيعَهَا.",
-          "fr": "Ces matières sont collectées puis transportées vers une usine qui les retransforme."
+          "fr": "Ces matières sont collectées puis transportées vers une usine qui les refabrique."
         },
         {
           "ar": "وَهَكَذَا تَتَحَوَّلُ زُجَاجَةٌ قَدِيمَةٌ إِلَى زُجَاجَةٍ جَدِيدَةٍ بِلَا حَاجَةٍ إِلَى مَوَادَّ أَوَّلِيَّةٍ.",
@@ -192,7 +192,7 @@
         },
         {
           "ar": "وَسَيَعُودُ إِلَى وَطَنِهِ بَعْدَ التَّخَرُّجِ لِيَنْقُلَ مَا تَعَلَّمَهُ إِلَى أَبْنَاءِ بَلَدِهِ.",
-          "fr": "Il retournera dans son pays après l'obtention de son diplôme pour transmettre ce qu'il a appris aux enfants de son pays."
+          "fr": "Il retournera dans son pays après l'obtention de son diplôme pour transmettre ce qu'il a appris à ses compatriotes."
         }
       ]
     },
@@ -309,7 +309,7 @@
         },
         {
           "ar": "وَالْيَوْمَ نَقْرَأُ الْكُتُبَ عَلَى الشَّاشَاتِ وَلَكِنَّ الْوَرَقَ لَا يَزَالُ عَزِيزًا عَلَيْنَا.",
-          "fr": "Aujourd'hui, nous lisons des livres sur des écrans, mais le papier nous reste cher."
+          "fr": "Aujourd'hui, nous lisons des livres sur des écrans, mais le papier nous reste précieux."
         }
       ]
     },
@@ -379,7 +379,7 @@
         },
         {
           "ar": "وَإِذَا انْتَشَرَتْ إِشَاعَةٌ كَاذِبَةٌ وَجَبَ عَلَيْنَا أَلَّا نُصَدِّقَهَا وَلَا نُرَدِّدَهَا.",
-          "fr": "Et si une rumeur mensongère se répand, nous devons ne pas y croire et ne pas la répéter."
+          "fr": "Et si une rumeur mensongère se répand, nous ne devons ni y croire ni la répéter."
         },
         {
           "ar": "إِنَّ الْقَارِئَ الْوَاعِيَ يُقَارِنُ بَيْنَ عِدَّةِ مَصَادِرَ قَبْلَ أَنْ يُكَوِّنَ رَأْيَهُ.",
@@ -418,7 +418,7 @@
         },
         {
           "ar": "وَلِذَلِكَ يَنْبَغِي قِرَاءَةُ آرَاءِ الزَّبَائِنِ السَّابِقِينَ قَبْلَ اتِّخَاذِ أَيِّ قَرَارٍ.",
-          "fr": "Il convient donc de lire l'avis des clients précédents avant de prendre toute décision."
+          "fr": "Il convient donc de lire les avis des clients précédents avant de prendre toute décision."
         },
         {
           "ar": "وَإِذَا كَانَ الْبَائِعُ غَيْرَ مَعْرُوفٍ فَمِنَ الْأَفْضَلِ أَنْ نَتَرَدَّدَ قَلِيلًا.",
@@ -558,7 +558,7 @@
         },
         {
           "ar": "يَغْتَسِلُونَ وَيَلْبَسُونَ أَنْظَفَ ثِيَابِهِمْ وَيَتَطَيَّبُونَ احْتِرَامًا لِهَذَا الْيَوْمِ.",
-          "fr": "Ils font leurs ablutions, portent leurs vêtements les plus propres et se parfument par respect pour ce jour."
+          "fr": "Ils se lavent entièrement, portent leurs vêtements les plus propres et se parfument par respect pour ce jour."
         },
         {
           "ar": "وَقَبْلَ الصَّلَاةِ يَصْعَدُ الْخَطِيبُ الْمِنْبَرَ وَيُوجِّهُ إِلَى النَّاسِ كَلِمَةً نَافِعَةً.",
@@ -636,7 +636,7 @@
         },
         {
           "ar": "اشْتَرَى لَهُ أَبِي مِنْظَارًا فَلَكِيًّا فَصَارَ يَصْعَدُ بِهِ إِلَى السَّطْحِ.",
-          "fr": "Mon père lui a acheté un télescope, et il s'est mis à monter avec sur le toit."
+          "fr": "Mon père lui a acheté un télescope, et il s'est mis à monter sur le toit avec cet instrument."
         },
         {
           "ar": "يَقُولُ إِنَّ السَّمَاءَ الصَّافِيَةَ بَعِيدًا عَنْ أَضْوَاءِ الْمَدِينَةِ كِتَابٌ مَفْتُوحٌ.",

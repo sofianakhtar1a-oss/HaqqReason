@@ -284,7 +284,7 @@ export const LETTRES_ISOLEES: Record<string, { nom: string; ar: string; temps: "
   ن: { nom: "nūn", ar: "نُونْ", temps: "6" },
 };
 
-/** Les quatre pauses brèves (sakta) de Ḥafṣ par la voie de la Shāṭibiyya : sourate:verset:mot. */
+/** Les pauses brèves (sakta) de Ḥafṣ par la voie de la Shāṭibiyya qui tombent à l'intérieur d'un verset : sourate:verset:mot (la quatrième, après عِوَجًا en 18:1, est à la fin du verset). */
 const SAKTAS = new Set(["36:52:5", "75:27:1", "83:14:1"]);
 
 /** Les verbes dont l'alif de liaison se dit « i » malgré la damma de leur troisième lettre (voyelle non d'origine). */
@@ -364,6 +364,8 @@ export function analyser(v: Verset): Marque[] {
         const apres = mot[i + 1];
         if (g.m.includes(SOUKOUN) && !LETTRES_SOLAIRES.has(apres.l)) marques.push({ regle: "lam-qamariyya", mot: w, de: i, a: i + 1, lettre: apres.l });
         else if (!g.m && apres.m.includes(CHADDA)) marques.push({ regle: "lam-shamsiyya", mot: w, de: i, a: i + 1, lettre: apres.l });
+        // Le lām de l'article se fond dans le lām du mot : une seule lettre écrite, doublée (ٱلَّذِينَ, ٱلَّيْلِ, لِلَّذِينَ).
+        else if (g.m.includes(CHADDA)) marques.push({ regle: "lam-shamsiyya", mot: w, de: i, a: i, lettre: g.l });
       }
 
       // La qalqala.
@@ -434,7 +436,7 @@ function estLamArticle(mot: Grappe[], i: number): boolean {
   const avant = mot[i - 1];
   if (g?.l !== "ل" || !avant || !mot[i + 1]) return false;
   if (g.m.includes(SOUKOUN) && LETTRES_SOLAIRES.has(mot[i + 1].l)) return false;
-  if (avant.l === ALIF_WASL) return i === 1 || (i <= 4 && mot.slice(0, i - 1).every((x) => "وفبكتأ".includes(x.l) && voyelle(x)));
+  if (avant.l === ALIF_WASL) return i === 1 || (i <= 4 && mot.slice(0, i - 1).every((x) => "وفبكتأل".includes(x.l) && voyelle(x)));
   if (avant.l === "ل" && voyelle(avant) === "i") return i === 1 || (i === 2 && "وف".includes(mot[0].l));
   if (avant.l === "ا" && avant.m.includes(MADDA) && estHamza(mot[i - 2]?.l)) return true;
   return false;
@@ -457,6 +459,8 @@ function allongement(v: Verset, w: number, i: number): Marque | null {
   const suscrit = alifSuscrit(g);
   const pauseALif = g.m.includes(MUETTE_LIAISON) && w === v.mots.length - 1 && i === mot.length - 1 && voyelle(mot[i - 1]) === "a";
   if (!p && !suscrit && !pauseALif) return null;
+  // L'alif au zéro rectangulaire (أَنَا۠, ٱلظُّنُونَا۠) ne se dit qu'à l'arrêt : en lisant d'une traite, il n'y a pas de madd.
+  if (g.m.includes(MUETTE_LIAISON) && !pauseALif) return null;
   const de = p || pauseALif ? i - 1 : i;
   const s = suivante(v, w, i);
   const memeMot = s?.w === w;
@@ -752,7 +756,7 @@ export function prononcer(v: Verset, de: number, a: number, fin: "arret" | "suit
       if (lat === undefined) continue;
       let vv: string = voyelle(g);
       // Au début du passage, une lettre doublée par le mot d'avant (non lu) se dit une fois.
-      const debut = w === de && !s.replace(/^[aiu]/, "");
+      const debut = w === de && !s;
       const double = g.m.includes(CHADDA) && !sansDouble && !debut;
       sansDouble = false;
       if (auBout && i === finMot) {

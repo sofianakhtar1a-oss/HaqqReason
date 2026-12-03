@@ -38,7 +38,7 @@ export const MAKHARIJ: Makhraj[] = [
   { id: "gorge-fond", region: "gorge", nom: "Le fond de la gorge", nomAr: "أَقْصَى الْحَلْقِ", ou: "Tout en bas de la gorge, au niveau des cordes vocales." },
   { id: "gorge-milieu", region: "gorge", nom: "Le milieu de la gorge", nomAr: "وَسَطُ الْحَلْقِ", ou: "Le milieu de la gorge : la racine de la langue recule vers la paroi du fond." },
   { id: "gorge-haut", region: "gorge", nom: "Le haut de la gorge", nomAr: "أَدْنَى الْحَلْقِ", ou: "Le haut de la gorge, tout près de la bouche, juste en dessous du point du qāf." },
-  { id: "langue-luette", region: "langue", nom: "L'arrière de la langue et la luette", nomAr: "أَقْصَى اللِّسَانِ", ou: "Le tout fond de la langue se colle contre la luette et le voile du palais." },
+  { id: "langue-luette", region: "langue", nom: "L'arrière de la langue et la luette", nomAr: "أَقْصَى اللِّسَانِ", ou: "Le tout fond de la langue se colle contre le voile du palais, du côté de la luette." },
   { id: "langue-voile", region: "langue", nom: "L'arrière de la langue et le voile du palais", nomAr: "أَقْصَى اللِّسَانِ مِمَّا يَلِي الْفَمَ", ou: "Un peu plus en avant que le qāf : l'arrière de la langue contre le palais mou." },
   { id: "langue-milieu", region: "langue", nom: "Le milieu de la langue et le palais", nomAr: "وَسَطُ اللِّسَانِ", ou: "Le milieu de la langue monte vers le palais dur, le haut de la bouche." },
   { id: "langue-bord-molaires", region: "langue", nom: "Le bord de la langue et les molaires", nomAr: "حَافَّةُ اللِّسَانِ", ou: "Un bord de la langue (souvent le gauche) s'appuie le long des molaires du haut." },
@@ -278,7 +278,7 @@ export const LETTRES: Lettre[] = [
     sifat: ["jahr", "shidda", "istifal", "infitah", "ismat", "qalqala"],
     commeEn: "Le « d » de « dent ».",
     geste: ["Pose le bout de la langue contre la racine des incisives du haut.", "Fais vibrer la gorge.", "Relâche d'un coup ; avec un soukoun, laisse un léger rebond."],
-    conseil: "Il ne se lie jamais à la lettre suivante : د s'écrit pareil au début et à la fin d'un mot. Ne le confonds pas avec le ḍād (ض), lourd.",
+    conseil: "Il ne se lie jamais à la lettre suivante : il se lie seulement à celle d'avant, et s'écrit donc pareil seul ou en début de mot. Ne le confonds pas avec le ḍād (ض), lourd.",
     exemples: [
       { ar: "دَرْسٌ", translit: "dars", fr: "leçon" },
       { ar: "مَدْرَسَةٌ", translit: "madrasa", fr: "école" },
@@ -401,7 +401,7 @@ export const LETTRES: Lettre[] = [
     solaire: true,
     makhraj: "langue-bout-incisives-bas",
     sifat: ["hams", "rakhawa", "istila", "itbaq", "ismat", "safir"],
-    commeEn: "Un « s » lourd, la bouche creusée, comme dans « sol » dit d'une voix grave.",
+    commeEn: "Un « s » lourd : le « s » de « sa », mais la bouche creusée et la voix pleine, avec un « a » sombre comme dans « pâte ».",
     geste: ["Place la langue comme pour le sīn, le bout près des incisives du bas.", "Creuse-la en cuillère : son dos se lève vers le palais.", "Souffle sans vibration ; la voyelle qui suit sonne pleine et sombre, comme le « a » de « pâte », sans devenir « o »."],
     conseil: "Tout est dans la voyelle : après ص, la fatha s'assombrit. صَيْفٌ (été) et سَيْفٌ (épée) ne diffèrent que par cette lourdeur.",
     exemples: [
@@ -547,8 +547,8 @@ export const LETTRES: Lettre[] = [
     solaire: false,
     makhraj: "langue-luette",
     sifat: ["jahr", "shidda", "istila", "infitah", "ismat", "qalqala"],
-    commeEn: "Un « k » tout au fond, contre la luette.",
-    geste: ["Colle le tout fond de la langue contre la luette, plus loin que pour le kāf.", "Ferme complètement le passage.", "Relâche : un son profond ; la voyelle sonne pleine, comme le « a » de « pâte » (jamais « qo »)."],
+    commeEn: "Un « k » profond : le fond de la langue contre le voile du palais, vers la luette.",
+    geste: ["Colle le tout fond de la langue contre le voile du palais, du côté de la luette, bien plus en arrière que pour le kāf.", "Ferme complètement le passage.", "Relâche : un son profond ; la voyelle sonne pleine, comme le « a » de « pâte » (jamais « qo »)."],
     conseil: "Recule-le autant que possible : قَلْبٌ (cœur) n'est pas كَلْبٌ (chien) ! Dans la récitation, il compte parmi les lettres voisées et rebondit avec un soukoun.",
     exemples: [
       { ar: "قَلَمٌ", translit: "qalam", fr: "stylo, calame" },
@@ -631,7 +631,7 @@ export const LETTRES: Lettre[] = [
     sifat: ["jahr", "tawassut", "istifal", "infitah", "idhlaq", "ghunna"],
     commeEn: "Le « n » de « nuit ».",
     geste: ["Pose le bout de la langue contre la gencive du haut.", "Fais vibrer la gorge et laisse l'air passer par le nez.", "Avec une chadda (نّ), tiens la résonance du nez deux temps."],
-    conseil: "Facile pour un francophone. Le tanwîn (ـٌ ـٍ ـً) est un nūn qu'on entend sans l'écrire : كِتَابٌ se dit « kitābun ».",
+    conseil: "Facile pour un francophone. Le tanwīn (ـٌ ـٍ ـً) est un nūn qu'on entend sans l'écrire : كِتَابٌ se dit « kitābun ».",
     exemples: [
       { ar: "نُورٌ", translit: "nūr", fr: "lumière" },
       { ar: "جَنَّةٌ", translit: "janna", fr: "jardin, paradis" },
@@ -762,8 +762,8 @@ export const SIGNES: Signe[] = [
   { id: "tanwin", montre: "بٌ", nom: "تَنْوِينٌ", nomLatin: "tanwīn", son: "« -oun », « -in », « -an »", explication: "La voyelle doublée sur la dernière lettre d'un nom indéfini : ـٌ « -un », ـٍ « -in », ـً « -an » (avec un alif en plus : كِتَابًا). C'est un nūn qu'on entend sans l'écrire ; il disparaît quand le nom prend l'article.", exemples: [{ ar: "كِتَابٌ", translit: "kitābun", fr: "un livre" }, { ar: "بَيْتًا", translit: "baytan", fr: "une maison (complément)" }] },
   { id: "madd", montre: "بَا بُو بِي", nom: "مَدٌّ", nomLatin: "madd", son: "voyelle longue", explication: "Une voyelle suivie de sa lettre de prolongation s'allonge à deux temps : fatha + alif = « ā », damma + wāw = « ū », kasra + yāʾ = « ī ».", exemples: [{ ar: "نُورٌ", translit: "nūr", fr: "lumière" }, { ar: "كَبِيرٌ", translit: "kabīr", fr: "grand" }] },
   { id: "madda", montre: "آ", nom: "مَدَّةٌ", nomLatin: "madda", son: "« ʾā »", explication: "Le trait ondulé sur l'alif (آ) : une hamza suivie d'un « ā » long. On l'écrit au lieu de أَا.", exemples: [{ ar: "قُرْآنٌ", translit: "qurʾān", fr: "Coran" }, { ar: "آمَنَ", translit: "āmana", fr: "il a cru" }] },
-  { id: "wasla", montre: "ٱ", nom: "أَلِفُ الْوَصْلِ", nomLatin: "alif al-waṣl", son: "muet quand on enchaîne", explication: "L'alif de liaison, au début de l'article et de certains mots (اِسْمٌ، اِبْنٌ) : il se prononce en début de phrase, mais disparaît quand on enchaîne avec le mot d'avant. Les mushafs le marquent d'un petit ṣād (ٱ).", exemples: [{ ar: "بِسْمِ اللّٰهِ", translit: "bismi llāh", fr: "au nom d'Allah" }, { ar: "فِي الْبَيْتِ", translit: "fi l-bayt", fr: "dans la maison" }] },
-  { id: "marbouta", montre: "ة", nom: "تَاءٌ مَرْبُوطَةٌ", nomLatin: "tāʾ marbūṭa", son: "« a » (ou « t » en liaison)", explication: "Le « tāʾ noué », marque habituelle du féminin, toujours en fin de mot : on dit « -a » à la pause, « -at » quand on enchaîne (مَدْرَسَةُ الْبَنَاتِ : madrasatu l-banāt).", exemples: [{ ar: "مَدْرَسَةٌ", translit: "madrasa", fr: "école" }, { ar: "شَجَرَةٌ", translit: "shajara", fr: "arbre" }] },
+  { id: "wasla", montre: "ٱ", nom: "أَلِفُ الْوَصْلِ", nomLatin: "alif al-waṣl", son: "muet quand on enchaîne", explication: "L'alif de liaison, au début de l'article et de certains mots (اِسْمٌ، اِبْنٌ) : il se prononce en début de phrase, mais disparaît quand on enchaîne avec le mot d'avant. Les mushafs le marquent d'un petit ṣād (ٱ).", exemples: [{ ar: "بِسْمِ اللّٰهِ", translit: "bismi llāh", fr: "au nom d'Allah" }, { ar: "فِي الْبَيْتِ", translit: "fī l-bayt", fr: "dans la maison" }] },
+  { id: "marbouta", montre: "ة", nom: "تَاءٌ مَرْبُوطَةٌ", nomLatin: "tāʾ marbūṭa", son: "« a » (ou « t » en liaison)", explication: "Le « tāʾ noué », marque habituelle du féminin, toujours en fin de mot : on dit « -a » (avec un hāʾ à peine soufflé : « madrasah ») à la pause, « -at » quand on enchaîne (مَدْرَسَةُ الْبَنَاتِ : madrasatu l-banāt).", exemples: [{ ar: "مَدْرَسَةٌ", translit: "madrasa", fr: "école" }, { ar: "شَجَرَةٌ", translit: "shajara", fr: "arbre" }] },
   { id: "maqsoura", montre: "ى", nom: "أَلِفٌ مَقْصُورَةٌ", nomLatin: "alif maqṣūra", son: "« ā » long", explication: "Un yāʾ sans points, en fin de mot, qui se prononce comme un alif : « ā ».", exemples: [{ ar: "عَلَى", translit: "ʿalā", fr: "sur" }, { ar: "مُوسَى", translit: "mūsā", fr: "Moïse" }] },
   { id: "lamalif", montre: "لا", nom: "لَامُ أَلِفٍ", nomLatin: "lām-alif", son: "« lā »", explication: "Le lām suivi d'un alif s'écrit toujours avec cette ligature : لا. On la lit « lā ».", exemples: [{ ar: "لَا", translit: "lā", fr: "non" }, { ar: "سَلَامٌ", translit: "salām", fr: "paix" }] },
 ];

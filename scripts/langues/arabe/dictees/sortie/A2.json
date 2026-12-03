@@ -113,7 +113,7 @@
           "fr": "Avant le coucher du soleil, j'ai embrassé sa main et je lui ai dit au revoir."
         },
         {
-          "ar": "سَأَزُورُهَا مَرَّةً أُخْرَى قَرِيبًا إِنْ شَاءَ اللَّهُ.",
+          "ar": "سَأَزُورُهَا مَرَّةً أُخْرَى قَرِيبًا إِنْ شَاءَ اللّٰهُ.",
           "fr": "Je lui rendrai visite une autre fois bientôt, si Dieu le veut."
         }
       ]
@@ -266,7 +266,7 @@
         },
         {
           "ar": "سَنَأْكُلُ طَعَامًا فَرَنْسِيًّا لَذِيذًا.",
-          "fr": "Nous mangerons de la nourriture française délicieuse."
+          "fr": "Nous mangerons un délicieux repas français."
         },
         {
           "ar": "أَنَا مُتَشَوِّقٌ جِدًّا إِلَى هَذِهِ الرِّحْلَةِ.",
@@ -335,8 +335,8 @@
           "fr": "Elle m'a donné deux beaux livres avec des images en couleurs."
         },
         {
-          "ar": "جَلَسْتُ عَلَى كُرْسِيٍّ هَادِئٍ وَقَرَأْتُ سَاعَتَيْنِ.",
-          "fr": "Je me suis assis sur une chaise tranquille et j'ai lu pendant deux heures."
+          "ar": "جَلَسْتُ فِي زَاوِيَةٍ هَادِئَةٍ وَقَرَأْتُ سَاعَتَيْنِ.",
+          "fr": "Je me suis assis dans un coin tranquille et j'ai lu pendant deux heures."
         },
         {
           "ar": "عَرَفْتُ أَنَّ الْقَمَرَ أَصْغَرُ مِنَ الْأَرْضِ.",
@@ -370,7 +370,7 @@
           "fr": "Le médecin a mis le thermomètre sous ma langue."
         },
         {
-          "ar": "فَحَصَ حَلْقِي وَسَمِعَ صَدْرِي.",
+          "ar": "فَحَصَ حَلْقِي وَاسْتَمَعَ إِلَى صَدْرِي.",
           "fr": "Il a examiné ma gorge et ausculté ma poitrine."
         },
         {
@@ -386,7 +386,7 @@
           "fr": "J'ai beaucoup dormi et je ne suis pas allé à l'école."
         },
         {
-          "ar": "الْيَوْمَ أَنَا أَحْسَنُ وَسَأَعُودُ إِلَى صَفِّي.",
+          "ar": "الْيَوْمَ أَنَا أَحْسَنُ حَالًا وَسَأَعُودُ إِلَى صَفِّي.",
           "fr": "Aujourd'hui, je vais mieux et je retournerai en classe."
         }
       ]
@@ -441,7 +441,7 @@
         },
         {
           "ar": "اجْتَمَعَ اللَّاعِبُونَ فِي الْمَلْعَبِ بَعْدَ الظُّهْرِ.",
-          "fr": "Les joueurs se sont réunis sur le terrain après midi."
+          "fr": "Les joueurs se sont réunis sur le terrain dans l'après-midi."
         },
         {
           "ar": "لَبِسَ فَرِيقُنَا قُمْصَانًا زَرْقَاءَ وَلَبِسَ الْفَرِيقُ الْآخَرُ قُمْصَانًا حَمْرَاءَ.",
@@ -461,7 +461,7 @@
         },
         {
           "ar": "فَازُوا بِالْمُبَارَاةِ لَكِنَّنَا لَمْ نَحْزَنْ.",
-          "fr": "Ils ont gagné le match, mais nous ne nous sommes pas attristés."
+          "fr": "Ils ont gagné le match, mais nous n'avons pas été tristes."
         },
         {
           "ar": "صَافَحْنَا الْفَرِيقَ الْآخَرَ وَشَكَرْنَا الْحَكَمَ.",
@@ -487,7 +487,7 @@
           "fr": "Je lirai beaucoup de livres et je ne me fatiguerai pas vite."
         },
         {
-          "ar": "سَأُسَاعِدُ الْمَرْضَى وَأَسْمَعُ إِلَيْهِمْ بِصَبْرٍ.",
+          "ar": "سَأُسَاعِدُ الْمَرْضَى وَأَسْتَمِعُ إِلَيْهِمْ بِصَبْرٍ.",
           "fr": "J'aiderai les malades et je les écouterai avec patience."
         },
         {
@@ -737,7 +737,7 @@
           "fr": "L'hôtesse nous a servi un repas et du jus."
         },
         {
-          "ar": "هَبَطَتِ الطَّائِرَةُ بِسَلَامٍ فَحَمِدْنَا اللَّهَ.",
+          "ar": "هَبَطَتِ الطَّائِرَةُ بِسَلَامٍ فَحَمِدْنَا اللّٰهَ.",
           "fr": "L'avion a atterri sans encombre et nous avons loué Dieu."
         }
       ]

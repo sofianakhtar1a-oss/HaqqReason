@@ -149,7 +149,7 @@ export const BIEN_PRONONCER: Record<IdLettre, BienPrononcer> = {
       "Le rouler longtemps (« rrr ») : un seul battement, même avec une chadda (الرَّحْمٰنُ). Les maîtres du tajwīd demandent de cacher sa répétition.",
       "L'avaler en fin de mot : قَمَرٌ « qamar », le « r » doit s'entendre.",
     ],
-    astuce: "Le « r » de l'espagnol « pero » ou de l'italien « caro » : un seul petit coup du bout de la langue derrière les dents du haut. Pour le trouver, dis vite « téda, téda » : le « d » entre deux voyelles devient presque ce rāʾ.",
+    astuce: "Le « r » de l'espagnol « pero » ou de l'italien « caro » : un seul petit coup du bout de la langue derrière les dents du haut. Pour le trouver, touche la gencive du haut d'un coup très bref du bout de la langue, comme un « d » léger et rapide entre deux voyelles.",
   },
   zay: {
     sonSeul: "أَزْ",
@@ -215,7 +215,7 @@ export const BIEN_PRONONCER: Record<IdLettre, BienPrononcer> = {
       "Le confondre avec le tāʾ léger (ت) : طِينٌ (argile) n'est pas تِينٌ (figue), طَابَ (être bon) n'est pas تَابَ (se repentir).",
       "Laisser un souffle après lui : le ṭāʾ se ferme sans laisser passer d'air.",
     ],
-    astuce: "Dis « t » la langue plaquée en cuillère contre le palais, sans souffle. C'est la lettre la plus forte de l'arabe : sans voyelle, elle rebondit nettement (أَطْ).",
+    astuce: "Dis « t » la langue plaquée en cuillère contre le palais, sans souffle. C'est l'une des lettres les plus fortes de l'arabe : sans voyelle, elle rebondit nettement (أَطْ).",
   },
   dha: {
     sonSeul: "أَظْ",
@@ -277,7 +277,7 @@ export const BIEN_PRONONCER: Record<IdLettre, BienPrononcer> = {
       "Le dire comme une hamza (Égypte, Levant : « ʾalb ») ou comme un « g » (Golfe : « galb ») : en arabe littéraire et dans le Coran, jamais.",
       "Le frotter comme le ghayn : le qāf ferme complètement le passage, puis éclate.",
     ],
-    astuce: "C'est un « k » grave. Dis « k », puis recule le point de contact, encore et encore, jusqu'à toucher la luette tout au fond : le son devient sourd et profond, comme un « croa » de corbeau dit du fond de la gorge. La voyelle qui suit sonne pleine.",
+    astuce: "C'est un « k » grave. Dis « k », puis recule le point de contact, encore et encore, jusqu'à toucher le voile du palais tout au fond, du côté de la luette : le son devient sourd et profond, comme un « croa » de corbeau dit du fond de la gorge. La voyelle qui suit sonne pleine.",
   },
   kaf: {
     sonSeul: "أَكْ",

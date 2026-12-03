@@ -44,7 +44,7 @@
           "fr": "admirable",
           "role": "na3t",
           "racine": "بدع",
-          "note": "génitif : adjectif de la forme فَعِيل"
+          "note": "génitif : adjectif de la forme فَعِيلٌ"
         },
         {
           "ar": "يُسَمَّى",
@@ -247,28 +247,28 @@
           "fr": "l'écrivain",
           "role": "maf3oul",
           "racine": "كتب",
-          "note": "accusatif : nom d'agent (فَاعِل)"
+          "note": "accusatif : nom d'agent (فَاعِلٌ)"
         },
         {
           "ar": "وَالْمَكْتُوبَ",
           "fr": "et l'écrit",
           "role": "maf3oul",
           "racine": "كتب",
-          "note": "accusatif : nom de patient (مَفْعُول)"
+          "note": "accusatif : nom de patient (مَفْعُولٌ)"
         },
         {
           "ar": "وَالْكِتَابَ",
           "fr": "et le livre",
           "role": "maf3oul",
           "racine": "كتب",
-          "note": "accusatif : nom de forme فِعَال"
+          "note": "accusatif : nom de forme فِعَالٌ"
         },
         {
           "ar": "وَالْمَكْتَبَةَ",
           "fr": "et la bibliothèque",
           "role": "maf3oul",
           "racine": "كتب",
-          "note": "accusatif : nom de lieu (مَفْعَلَة)"
+          "note": "accusatif : nom de lieu (مَفْعَلَةٌ)"
         }
       ],
       "remarque": "Le mot cité entre guillemets (كَتَبَ) reste inchangé ; les quatre noms tirés de lui sont à l'accusatif, compléments de نَأْخُذُ."

@@ -62,7 +62,7 @@
     },
     {
       "ar": "يَلْعَبُ التَّلَامِيذُ كُرَةَ الْقَدَمِ وَكُرَةَ السَّلَّةِ فِي الْمَلْعَبِ.",
-      "fr": "Les élèves jouent au football et au basket dans le terrain de sport.",
+      "fr": "Les élèves jouent au football et au basket sur le terrain de sport.",
       "mots": [
         {
           "ar": "يَلْعَبُ",
@@ -82,7 +82,7 @@
           "ar": "كُرَةَ",
           "fr": "au ballon de",
           "role": "maf3oul",
-          "racine": "كور",
+          "racine": "كرو",
           "note": "accusatif ; premier terme d'annexion"
         },
         {
@@ -96,7 +96,7 @@
           "ar": "وَكُرَةَ",
           "fr": "et au ballon de",
           "role": "maf3oul",
-          "racine": "كور",
+          "racine": "كرو",
           "note": "coordonné, accusatif"
         },
         {

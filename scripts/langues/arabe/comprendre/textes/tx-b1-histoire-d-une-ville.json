@@ -539,7 +539,7 @@
   ],
   "questions": [
     {
-      "q": "Sur quelle rive la ville a-t-elle été bâtie ?",
+      "q": "Où la ville a-t-elle été bâtie ?",
       "o": [
         "Au bord d'un grand fleuve",
         "Au bord de la mer",

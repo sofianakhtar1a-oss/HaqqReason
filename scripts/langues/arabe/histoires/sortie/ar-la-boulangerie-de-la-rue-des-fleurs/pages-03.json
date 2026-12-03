@@ -1097,7 +1097,7 @@
       }
      },
      {
-      "ar": "جَلَسَتِ الْجَدَّةُ عَلَى كُرْسِيٍّ وَقَالَتْ بِهُدُوءٍ: «لَا تَحْزَنُوا، فَالْخَيْرُ فِيمَا يَخْتَارُهُ اللَّهُ.»",
+      "ar": "جَلَسَتِ الْجَدَّةُ عَلَى كُرْسِيٍّ وَقَالَتْ بِهُدُوءٍ: «لَا تَحْزَنُوا، فَالْخَيْرُ فِيمَا يَخْتَارُهُ اللّٰهُ.»",
       "fr": "La grand-mère s'assit sur une chaise et dit calmement : « Ne soyez pas tristes : le bien est dans ce que Dieu choisit. »"
      },
      {
@@ -1177,8 +1177,8 @@
       }
      },
      {
-      "ar": "وَجَاءَ الْأَوْلَادُ الصِّغَارُ مِنَ الشَّارِعِ، فَصَارَ لِكُلِّ وَاحِدٍ مِنْهُمْ قِطْعَةُ عَجِينٍ يُشَكِّلُهَا بِيَدَيْهِ.",
-      "fr": "Les petits du quartier arrivèrent, et chacun eut un morceau de pâte à façonner de ses mains.",
+      "ar": "وَجَاءَ الْأَوْلَادُ الصِّغَارُ مِنَ الشَّارِعِ، فَأَخَذَ كُلُّ وَاحِدٍ مِنْهُمْ قِطْعَةَ عَجِينٍ يُشَكِّلُهَا بِيَدَيْهِ.",
+      "fr": "Les petits du quartier arrivèrent, et chacun d'eux prit un morceau de pâte qu'il façonna de ses mains.",
       "g": {
        "واحد": [
         "un",
@@ -1191,6 +1191,18 @@
         "قِطْعَةٌ",
         "n",
         "morceau"
+       ],
+       "فأخذ": [
+        "et prit",
+        "أَخَذَ",
+        "v",
+        "prendre"
+       ],
+       "كل": [
+        "chacun",
+        "كُلٌّ",
+        "n",
+        "chacun"
        ]
       }
      },

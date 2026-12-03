@@ -8,17 +8,125 @@
   "longue": true,
   "resume": "À Fès, maître Idris, vieux calligraphe dont la main commence à trembler, accepte pour une saison une apprentie pressée et brillante, Kenza, étudiante en architecture. Entre le roseau à tailler, l'encre à patienter et l'alif qui refuse de se tenir droit, elle apprend peu à peu ce que le temps demande à ceux qui veulent le beau. Mais une dispute, un départ et une inscription inachevée mettront à l'épreuve ce que chacun croit transmettre.",
   "questions": [
-    { "q": "مَاذَا قَالَ الْمُعَلِّمُ لِكَنْزَةَ حِينَ عَرَضَتْ أَنْ تَدْفَعَ مَا يَشَاءُ؟", "o": ["لَيْسَ الْوَقْتُ مِمَّا يُشْتَرَى", "إِنَّ الثَّمَنَ مُرْتَفِعٌ جِدًّا", "تَعَالَيْ غَدًا بِالنُّقُودِ"], "i": "Relis la fin de la première page, juste avant que la porte se referme.", "e": "Maître Idris répond que le temps ne s'achète pas, puis referme doucement la porte : Kenza croyait pouvoir payer ce qui ne se paie pas." },
-    { "q": "كَمْ مِنَ الْوَقْتِ وَعَدَ الْمُعَلِّمُ بِأَنْ يُعَلِّمَ كَنْزَةَ؟", "o": ["مَوْسِمًا وَاحِدًا، حَتَّى يُزْهِرَ اللَّوْزُ", "سَنَةً كَامِلَةً", "أُسْبُوعًا وَاحِدًا"], "i": "Relis le chapitre 2, quand le maître pose ses conditions.", "e": "Il lui offre une saison, depuis ce jour jusqu'à la floraison des amandiers, sans téléphone et sans parler sauf si on l'interroge." },
-    { "q": "لِمَاذَا رَدَّ الْمُعَلِّمُ الْقَصَبَةَ الصَّفْرَاءَ اللَّامِعَةَ؟", "o": ["لِأَنَّهَا لَمْ تَشْرَبِ الشَّمْسَ بِمَا يَكْفِي", "لِأَنَّهَا كَانَتْ مَكْسُورَةً", "لِأَنَّهَا كَانَتْ طَوِيلَةً جِدًّا"], "i": "Relis le chapitre 3, quand Kenza choisit son premier roseau.", "e": "Le roseau était joli mais encore vert : il n'avait pas bu assez de soleil. Le maître lui dit que la première beauté trompe." },
-    { "q": "مَاذَا كَانَ الْمُعَلِّمُ يَفْعَلُ بِكُلِّ حِبْرٍ تَصْنَعُهُ كَنْزَةُ؟", "o": ["يَفْرُكُ قَطْرَةً مِنْهُ وَيَشُمُّهَا وَيُهْمِلُهَا بِلَا كَلِمَةٍ", "يَكْتُبُ بِهِ فِي الْحَالِ", "يَخْلِطُهُ بِحِبْرِهِ الْقَدِيمِ"], "i": "Relis le chapitre 4, après la première encre ratée.", "e": "Il frottait une goutte entre l'index et le pouce, la sentait puis l'écartait sans un mot, jusqu'à la troisième semaine où il dit enfin : « De l'encre. »" },
-    { "q": "فِي رَأْيِ الْمُعَلِّمِ، لِمَاذَا لَا تَقِفُ أَلِفُ كَنْزَةَ؟", "o": ["لِأَنَّهَا تُرِيدُ أَنْ تَسْتَعْرِضَ وُقُوفَهَا وَلَا تَنْسَى أَنَّهَا تَكْتُبُ", "لِأَنَّ الْقَلَمَ كَانَ مَكْسُورًا", "لِأَنَّ الْوَرَقَ كَانَ مُبَلَّلًا"], "i": "Relis la dernière phrase du chapitre 5.", "e": "L'alif ne se dresse pas pour qui le fait parader : il se dresse quand celle qui écrit oublie qu'elle écrit." },
-    { "q": "مَاذَا قَالَ الْحَاجُّ عَبْدُ السَّلَامِ لِتِلْمِيذِهِ عَنِ الْحَرْفِ الَّذِي أَخْطَأَ فِيهِ؟", "o": ["أَمَرَهُ أَنْ يَتْرُكَهُ كَمَا هُوَ", "أَمَرَهُ أَنْ يَمْحُوَهُ وَيُعِيدَهُ", "طَلَبَ مِنْهُ أَنْ يَكْتُبَ الشَّرِيطَ كُلَّهُ مِنْ جَدِيدٍ"], "i": "Relis le chapitre 8, le jour de l'inauguration de la mosquée.", "e": "Hadj Abdeslam lui dit de le laisser : une œuvre sans défaut dit que son auteur a oublié qu'il était un homme." },
-    { "q": "مَاذَا وَجَدَتْ كَنْزَةُ فِي دُرْجِ الْمُعَلِّمِ؟", "o": ["وَرَقَةَ طَبِيبٍ تَتَحَدَّثُ عَنْ رِعْشَةِ يَدِهِ", "رِسَالَةً قَدِيمَةً مِنْ أُمِّهَا", "نُقُودًا كَثِيرَةً"], "i": "Relis le début du chapitre 9.", "e": "Elle y trouve une ordonnance de médecin : le tremblement de la main du maître augmente, et il le sait depuis longtemps." },
-    { "q": "مَاذَا قَالَ الْمُعَلِّمُ عَنْ أَلِفِ الْحَاسُوبِ؟", "o": ["إِنَّهَا صَحِيحَةٌ، لَكِنَّهَا لَا تُخْطِئُ، وَمَنْ لَا يُخْطِئُ لَا يُسَامَحُ", "إِنَّهَا أَجْمَلُ مِنْ أَلِفِهِ", "إِنَّهَا مُزْعِجَةٌ وَيَجِبُ مَحْوُهَا"], "i": "Relis la fin du chapitre 10, quand il se tait longuement.", "e": "Il ne rejette pas la machine, mais note que cet alif ne peut pas se tromper, et que celui qui ne se trompe pas ne peut être pardonné." },
-    { "q": "مَنِ الَّذِي أَخْبَرَ كَنْزَةَ بِسُقُوطِ الْمُعَلِّمِ؟", "o": ["الْحَاجُّ مُصْطَفَى، بَائِعُ الشَّايِ", "أُسْتَاذُهَا الْعَجُوزُ", "أَبُوهَا"], "i": "Relis le chapitre 13, quand son téléphone vibre devant le jury.", "e": "C'est le voisin du maître, Hadj Mustapha, le marchand de thé, qui a trouvé son numéro sur un papier resté accroché à un clou dans l'atelier." },
-    { "q": "لِمَاذَا لَمْ تَمْحُ كَنْزَةُ الْأَلِفَ الْمَائِلَةَ؟", "o": ["لِأَنَّهَا رَأَتْ أَنَّ مَيْلَهَا يَصِلُ كَلِمَتَهَا بِكَلِمَةِ الْمُعَلِّمِ", "لِأَنَّ الْإِسْفَنْجَةَ كَانَتْ جَافَّةً", "لِأَنَّ الْمُعَلِّمَ أَمَرَهَا بِذَلِكَ"], "i": "Relis le chapitre 17 : le maître a refusé de décider à sa place.", "e": "Le maître lui a laissé le choix en fermant les yeux ; Kenza a vu que l'inclinaison conduisait l'œil de son mot à elle, comme un pont, et l'a laissée." },
-    { "q": "مَاذَا كُتِبَ فِي سَطْرِ التَّوْقِيعِ أَسْفَلَ اللَّوْحَةِ؟", "o": ["كَتَبَهُ إِدْرِيسُ، وَأَتَمَّتْهُ كَنْزَةُ", "كَتَبَتْهُ كَنْزَةُ وَحْدَهَا", "تُرِكَتِ اللَّوْحَةُ بِلَا تَوْقِيعٍ"], "i": "Relis le chapitre 18, après la remarque de la fillette.", "e": "La ligne de signature, en petits caractères, dit : « Écrit par Idris, et achevé par Kenza. »" },
-    { "q": "مَاذَا قَالَ الْمُعَلِّمُ لِكَنْزَةَ فِي الصَّبَاحِ التَّالِي؟", "o": ["الْأَلِفُ لَنْ تَسْتَقِيمَ أَبَدًا، وَلِهَذَا نَعُودُ إِلَيْهَا كُلَّ صَبَاحٍ", "قَدِ انْتَهَى كُلُّ شَيْءٍ، فَلْتَذْهَبِي", "لَنْ أُعَلِّمَ أَحَدًا بَعْدَ الْيَوْمِ"], "i": "Relis les dernières phrases de l'histoire.", "e": "Le lendemain de l'inauguration, il lui dit que l'alif ne se dressera jamais tout à fait, et que c'est pour cela qu'on y revient chaque matin." }
+    {
+      "q": "مَاذَا قَالَ الْمُعَلِّمُ لِكَنْزَةَ حِينَ عَرَضَتْ أَنْ تَدْفَعَ مَا يَشَاءُ؟",
+      "o": [
+        "لَيْسَ الْوَقْتُ مِمَّا يُشْتَرَى",
+        "إِنَّ الثَّمَنَ مُرْتَفِعٌ جِدًّا",
+        "تَعَالَيْ غَدًا بِالنُّقُودِ"
+      ],
+      "i": "Relis la fin de la première page, juste avant que la porte se referme.",
+      "e": "Maître Idris répond que le temps ne s'achète pas, puis referme doucement la porte : Kenza croyait pouvoir payer ce qui ne se paie pas."
+    },
+    {
+      "q": "كَمْ مِنَ الْوَقْتِ وَعَدَ الْمُعَلِّمُ بِأَنْ يُعَلِّمَ كَنْزَةَ؟",
+      "o": [
+        "مَوْسِمًا وَاحِدًا، حَتَّى يُزْهِرَ اللَّوْزُ",
+        "سَنَةً كَامِلَةً",
+        "أُسْبُوعًا وَاحِدًا"
+      ],
+      "i": "Relis le chapitre 2, quand le maître pose ses conditions.",
+      "e": "Il lui offre une saison, depuis ce jour jusqu'à la floraison des amandiers, sans téléphone et sans parler sauf si on l'interroge."
+    },
+    {
+      "q": "لِمَاذَا رَدَّ الْمُعَلِّمُ الْقَصَبَةَ الصَّفْرَاءَ اللَّامِعَةَ؟",
+      "o": [
+        "لِأَنَّهَا لَمْ تَشْرَبِ الشَّمْسَ بِمَا يَكْفِي",
+        "لِأَنَّهَا كَانَتْ مَكْسُورَةً",
+        "لِأَنَّهَا كَانَتْ طَوِيلَةً جِدًّا"
+      ],
+      "i": "Relis le chapitre 3, quand Kenza choisit son premier roseau.",
+      "e": "Le roseau était joli mais encore vert : il n'avait pas bu assez de soleil. Le maître lui dit que la première beauté trompe."
+    },
+    {
+      "q": "مَاذَا كَانَ الْمُعَلِّمُ يَفْعَلُ بِكُلِّ حِبْرٍ تَصْنَعُهُ كَنْزَةُ؟",
+      "o": [
+        "يَفْرُكُ قَطْرَةً مِنْهُ وَيَشُمُّهَا وَيُهْمِلُهَا بِلَا كَلِمَةٍ",
+        "يَكْتُبُ بِهِ فِي الْحَالِ",
+        "يَخْلِطُهُ بِحِبْرِهِ الْقَدِيمِ"
+      ],
+      "i": "Relis le chapitre 4, après la première encre ratée.",
+      "e": "Il frottait une goutte entre l'index et le pouce, la sentait puis l'écartait sans un mot, jusqu'à la troisième semaine où il dit enfin : « De l'encre. »"
+    },
+    {
+      "q": "فِي رَأْيِ الْمُعَلِّمِ، لِمَاذَا لَا تَقِفُ أَلِفُ كَنْزَةَ؟",
+      "o": [
+        "لِأَنَّهَا تُرِيدُ أَنْ تَسْتَعْرِضَ وُقُوفَهَا وَلَا تَنْسَى أَنَّهَا تَكْتُبُ",
+        "لِأَنَّ الْقَلَمَ كَانَ مَكْسُورًا",
+        "لِأَنَّ الْوَرَقَ كَانَ مُبَلَّلًا"
+      ],
+      "i": "Relis la dernière phrase du chapitre 5.",
+      "e": "L'alif ne se dresse pas pour qui le fait parader : il se dresse quand celle qui écrit oublie qu'elle écrit."
+    },
+    {
+      "q": "مَاذَا قَالَ الْحَاجُّ عَبْدُ السَّلَامِ لِتِلْمِيذِهِ عَنِ الْحَرْفِ الَّذِي أَخْطَأَ فِيهِ؟",
+      "o": [
+        "أَمَرَهُ أَنْ يَتْرُكَهُ كَمَا هُوَ",
+        "أَمَرَهُ أَنْ يَمْحُوَهُ وَيُعِيدَهُ",
+        "طَلَبَ مِنْهُ أَنْ يَكْتُبَ الشَّرِيطَ كُلَّهُ مِنْ جَدِيدٍ"
+      ],
+      "i": "Relis le chapitre 8, le jour de l'inauguration de la mosquée.",
+      "e": "Hadj Abdeslam lui dit de le laisser : une œuvre sans défaut dit que son auteur a oublié qu'il était un homme."
+    },
+    {
+      "q": "مَاذَا وَجَدَتْ كَنْزَةُ فِي دُرْجِ الْمُعَلِّمِ؟",
+      "o": [
+        "وَرَقَةَ طَبِيبٍ تَتَحَدَّثُ عَنْ رِعْشَةِ يَدِهِ",
+        "رِسَالَةً قَدِيمَةً مِنْ أُمِّهَا",
+        "نُقُودًا كَثِيرَةً"
+      ],
+      "i": "Relis le début du chapitre 9.",
+      "e": "Elle y trouve une ordonnance de médecin : le tremblement de la main du maître augmente, et il le sait depuis longtemps."
+    },
+    {
+      "q": "مَاذَا قَالَ الْمُعَلِّمُ عَنْ أَلِفِ الْحَاسُوبِ؟",
+      "o": [
+        "إِنَّهَا صَحِيحَةٌ، لَكِنَّهَا لَا تُخْطِئُ، وَمَنْ لَا يُخْطِئُ لَا يُسَامَحُ",
+        "إِنَّهَا أَجْمَلُ مِنْ أَلِفِهِ",
+        "إِنَّهَا مُزْعِجَةٌ وَيَجِبُ مَحْوُهَا"
+      ],
+      "i": "Relis la fin du chapitre 10, quand il se tait longuement.",
+      "e": "Il ne rejette pas la machine, mais note que cet alif ne peut pas se tromper, et que celui qui ne se trompe pas ne peut être pardonné."
+    },
+    {
+      "q": "مَنِ الَّذِي أَخْبَرَ كَنْزَةَ بِسُقُوطِ الْمُعَلِّمِ؟",
+      "o": [
+        "الْحَاجُّ مُصْطَفَى، بَائِعُ الشَّايِ",
+        "أُسْتَاذُهَا الْعَجُوزُ",
+        "أَبُوهَا"
+      ],
+      "i": "Relis le chapitre 13, quand son téléphone vibre devant le jury.",
+      "e": "C'est le voisin du maître, Hadj Mustapha, le marchand de thé, qui a trouvé son numéro sur un papier resté accroché à un clou dans l'atelier."
+    },
+    {
+      "q": "لِمَاذَا لَمْ تَمْحُ كَنْزَةُ الْأَلِفَ الْمَائِلَةَ؟",
+      "o": [
+        "لِأَنَّهَا رَأَتْ أَنَّ مَيْلَهَا يَصِلُ كَلِمَتَهَا بِكَلِمَةِ الْمُعَلِّمِ",
+        "لِأَنَّ الْإِسْفَنْجَةَ كَانَتْ جَافَّةً",
+        "لِأَنَّ الْمُعَلِّمَ أَمَرَهَا بِذَلِكَ"
+      ],
+      "i": "Relis le chapitre 17 : le maître a refusé de décider à sa place.",
+      "e": "Le maître lui a laissé le choix en fermant les yeux ; Kenza a vu que l'inclinaison conduisait l'œil du mot du maître au sien, comme un pont, et l'a laissée."
+    },
+    {
+      "q": "مَاذَا كُتِبَ فِي سَطْرِ التَّوْقِيعِ أَسْفَلَ اللَّوْحَةِ؟",
+      "o": [
+        "كَتَبَهُ إِدْرِيسُ، وَأَتَمَّتْهُ كَنْزَةُ",
+        "كَتَبَتْهُ كَنْزَةُ وَحْدَهَا",
+        "تُرِكَتِ اللَّوْحَةُ بِلَا تَوْقِيعٍ"
+      ],
+      "i": "Relis le chapitre 18, après la remarque de la fillette.",
+      "e": "La ligne de signature, en petits caractères, dit : « Écrit par Idris, et achevé par Kenza. »"
+    },
+    {
+      "q": "مَاذَا قَالَ الْمُعَلِّمُ لِكَنْزَةَ فِي الصَّبَاحِ التَّالِي؟",
+      "o": [
+        "الْأَلِفُ لَنْ تَسْتَقِيمَ أَبَدًا، وَلِهَذَا نَعُودُ إِلَيْهَا كُلَّ صَبَاحٍ",
+        "قَدِ انْتَهَى كُلُّ شَيْءٍ، فَلْتَذْهَبِي",
+        "لَنْ أُعَلِّمَ أَحَدًا بَعْدَ الْيَوْمِ"
+      ],
+      "i": "Relis les dernières phrases de l'histoire.",
+      "e": "Le lendemain de l'inauguration, il lui dit que l'alif ne se dressera jamais tout à fait, et que c'est pour cela qu'on y revient chaque matin."
+    }
   ]
 }

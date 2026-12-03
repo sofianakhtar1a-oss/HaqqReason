@@ -53,9 +53,9 @@ const RA: Record<string, string> = {
   "arret-a": "À l'arrêt, le rāʾ devient sākin ; la lettre d'avant porte une fatha : il est lourd.",
   "arret-u": "À l'arrêt, le rāʾ devient sākin ; la lettre d'avant porte une damma : il est lourd.",
   "arret-i": "À l'arrêt, le rāʾ devient sākin ; la lettre d'avant porte une kasra : il est léger.",
-  "arret-sakin-a": "À l'arrêt, le rāʾ devient sākin ; par-dessus la lettre sākina d'avant, on trouve une fatha : il est lourd.",
-  "arret-sakin-u": "À l'arrêt, le rāʾ devient sākin ; par-dessus la lettre sākina d'avant, on trouve une damma : il est lourd.",
-  "arret-sakin-i": "À l'arrêt, le rāʾ devient sākin ; par-dessus la lettre sākina d'avant, on trouve une kasra : il est léger.",
+  "arret-sakin-a": "À l'arrêt, le rāʾ devient sākin ; la lettre sākina d'avant est précédée d'une fatha : il est lourd.",
+  "arret-sakin-u": "À l'arrêt, le rāʾ devient sākin ; la lettre sākina d'avant est précédée d'une damma : il est lourd.",
+  "arret-sakin-i": "À l'arrêt, le rāʾ devient sākin ; la lettre sākina d'avant est précédée d'une kasra : il est léger.",
 };
 const ALLAH: Record<string, string> = {
   debut: "On commence par le nom d'Allah (l'alif de liaison se dit « a ») : le lām est lourd.",
@@ -142,7 +142,7 @@ export function expliquer(ex: ExempleTajwid): string {
     case "allah-leger":
       return ALLAH[ex.n ?? ""] ?? (ex.r === "allah-lourd" ? "Le lām d'Allah est lourd." : "Le lām d'Allah est léger.");
     case "idgham-mithlayn":
-      return `La même lettre, sans voyelle puis doublée : elles se fondent (idghām de deux lettres identiques).`;
+      return `Deux lettres identiques se suivent, la première sans voyelle : elles se fondent en une lettre doublée (idghām de deux lettres identiques).`;
     case "idgham-mutajanisayn":
       return `${lettre(g?.l)} et ${lettre(l)} sortent du même point : la première se fond dans la seconde${g?.l === "ط" && l === "ت" ? ", en gardant son poids (fusion incomplète)" : ""}.`;
     case "idgham-mutaqaribayn":

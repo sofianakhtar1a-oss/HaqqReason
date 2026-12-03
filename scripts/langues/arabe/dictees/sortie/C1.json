@@ -12,7 +12,7 @@
         },
         {
           "ar": "وَيَرْجِعُ ذَلِكَ إِلَى تَضَافُرِ عِدَّةِ عَوَامِلَ، مِنْهَا تَغَيُّرُ الْمُنَاخِ وَارْتِفَاعُ عَدَدِ السُّكَّانِ.",
-          "fr": "Cela tient à la conjonction de plusieurs facteurs, dont le changement climatique et la hausse de la population."
+          "fr": "Cela tient à la conjonction de plusieurs facteurs, dont le changement climatique et l'augmentation du nombre d'habitants."
         },
         {
           "ar": "فَالْأَنْهَارُ الَّتِي كَانَتْ تَفِيضُ بِالْخَيْرِ أَصْبَحَتْ تَشْكُو الْجَفَافَ فِي أَوَاخِرِ الصَّيْفِ.",
@@ -55,7 +55,7 @@
         },
         {
           "ar": "وَلَا يَخْفَى مَا يَنْجُمُ عَنْ ذَلِكَ مِنْ تَلَوُّثٍ لِلْهَوَاءِ وَإِرْهَاقٍ لِلْأَعْصَابِ.",
-          "fr": "On devine assez ce qui en résulte : pollution de l'air et fatigue nerveuse."
+          "fr": "Nul n'ignore ce qui en résulte : pollution de l'air et fatigue nerveuse."
         },
         {
           "ar": "لِذَلِكَ بَدَأَتْ بَلَدِيَّاتٌ كَثِيرَةٌ تَشُقُّ خُطُوطَ الْمِتْرُو وَتُخَصِّصُ مَسَارَاتٍ لِلْحَافِلَاتِ.",
@@ -86,7 +86,7 @@
       "phrases": [
         {
           "ar": "أَتَاحَتِ التِّقْنِيَةُ لِكَثِيرٍ مِنَ الْمُوَظَّفِينَ أَنْ يُؤَدُّوا أَعْمَالَهُمْ مِنْ مَنَازِلِهِمْ.",
-          "fr": "Les techniques modernes ont permis à beaucoup d'employés d'accomplir leur travail depuis chez eux."
+          "fr": "La technologie a permis à beaucoup d'employés d'accomplir leur travail depuis chez eux."
         },
         {
           "ar": "وَلَا شَكَّ أَنَّ هَذَا النِّظَامَ وَفَّرَ عَلَيْهِمْ وَقْتًا ثَمِينًا كَانَ يَضِيعُ فِي الطُّرُقِ.",
@@ -511,14 +511,14 @@
     {
       "n": 14,
       "titre": "Le Ramadan et la solidarité",
-      "piege": "« شَيْءٍ » : la hamza s'écrit sur la ligne, après le yāʾ, et le tanwīn kasra n'a pas d'alif ; « لِلَّهِ » s'écrit avec deux lām (le premier est la préposition).",
+      "piege": "« شَيْءٍ » : la hamza s'écrit sur la ligne, après le yāʾ, et le tanwīn kasra n'a pas d'alif ; « لِلّٰهِ » s'écrit avec deux lām (le premier est la préposition).",
       "phrases": [
         {
           "ar": "يَسْتَقْبِلُ الْمُسْلِمُونَ شَهْرَ رَمَضَانَ بِفَرَحٍ وَخُشُوعٍ، وَتَتَبَدَّلُ فِيهِ عَادَاتُ الْبُيُوتِ وَالْأَسْوَاقِ.",
           "fr": "Les musulmans accueillent le mois de Ramadan avec joie et recueillement, et les habitudes des foyers et des marchés changent."
         },
         {
-          "ar": "فَيُمْسِكُونَ عَنِ الطَّعَامِ وَالشَّرَابِ مِنَ الْفَجْرِ إِلَى الْمَغْرِبِ، طَاعَةً لِلَّهِ وَتَهْذِيبًا لِلنَّفْسِ.",
+          "ar": "فَيُمْسِكُونَ عَنِ الطَّعَامِ وَالشَّرَابِ مِنَ الْفَجْرِ إِلَى الْمَغْرِبِ، طَاعَةً لِلّٰهِ وَتَهْذِيبًا لِلنَّفْسِ.",
           "fr": "Ils s'abstiennent de manger et de boire de l'aube au coucher du soleil, par obéissance à Dieu et pour discipliner l'âme."
         },
         {

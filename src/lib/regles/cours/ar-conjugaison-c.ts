@@ -67,10 +67,10 @@ export const COURS: Record<string, Cours> = {
       { nom: "Forme IV", modele: "إِفْعَالٌ", exemple: "[p:إِ][r:رْسَ][p:ا][r:لُ] الرِّسَالَةِ سَهْلٌ." },
       { nom: "Formes V, VI", modele: "تَفَعُّلٌ · تَفَاعُلٌ", exemple: "[p:تَ][r:عَ][r:لُّمُ] الْعَرَبِيَّةِ مُمْتِعٌ." },
       { nom: "Formes VII, VIII, X", modele: "اِنْفِعَالٌ · اِفْتِعَالٌ · اِسْتِفْعَالٌ", exemple: "[p:اِسْتِ][r:خْدَ][p:ا][r:مُ] الْهَاتِفِ مُفِيدٌ." },
-      { nom: "Maṣdar mīmī", modele: "مَفْعَلٌ (مَفْعِلٌ si le verbe commence par و)", exemple: "[p:مَ][r:دْخَ][r:لُ] الْمَدْرَسَةِ قَرِيبٌ." },
+      { nom: "Maṣdar mīmī", modele: "مَفْعَلٌ (مَفْعِلٌ si le verbe est de type يَفْعِلُ ou commence par و)", exemple: "[p:مَ][r:دْخَ][r:لُ] الْمَدْرَسَةِ قَرِيبٌ." },
     ],
     usages: [
-      { quand: "Comme sujet : l'action vue comme une chose", en: "[d:الْ][n:كِتَابَةُ] تُحَسِّنُ الْخَطَّ.", fr: "L'écriture améliore l'écriture manuscrite." },
+      { quand: "Comme sujet : l'action vue comme une chose", en: "[d:الْ][n:كِتَابَةُ] تُحَسِّنُ الْخَطَّ.", fr: "L'écriture améliore la calligraphie." },
       { quand: "Comme objet, après un verbe comme « aimer »", en: "أُحِبُّ [d:الْ][n:قِرَاءَةَ].", fr: "J'aime lire." },
       { quand: "En annexion avec son complément", en: "[n:اِسْتِخْدَامُ] الْهَاتِفِ فِي الْمَسْجِدِ مَمْنُوعٌ.", fr: "L'usage du téléphone dans la mosquée est interdit." },
       { quand: "Pour insister sur le verbe, à l'accusatif (complément absolu)", en: "أَشْكُرُكَ [n:شُكْرًا] جَزِيلًا.", fr: "Je te remercie vivement." },
@@ -103,8 +103,8 @@ export const COURS: Record<string, Cours> = {
       "Le français marque la personne par une terminaison (« ils écrivent », « vous écrivez »), mais n'a pas de nûn qui disparaît avec une conjonction. En arabe, le nûn est un véritable interrupteur d'humeur : présent à l'indicatif, absent au subjonctif et à l'apocopé. La chute du nûn est donc, aussi, un indice de grammaire à guetter dans le texte.",
     pieges: [
       { faux: "لَنْ [x:يَكْتُبُونَ] الدَّرْسَ.", juste: "لَنْ [a:يَ][r:كْتُبُ][t:و][m:ا] الدَّرْسَ.", pourquoi: "Après لَنْ, le nûn des cinq verbes tombe, et on ajoute l'alif muet." },
-      { faux: "لَنْ [x:يَكْتُبُوْا] الدَّرْسَ.", juste: "لَنْ [a:يَ][r:كْتُبُ][t:و][m:ا] الدَّرْسَ.", pourquoi: "L'alif après le wāw du pluriel ne porte aucune haraka." },
-      { faux: "لَنْ [x:يَكْتُبْنَ] الْأَوْلَادُ الدَّرْسَ.", juste: "لَنْ [a:يَ][r:كْتُبُ][t:و][m:ا] الدَّرْسَ.", pourquoi: "يَكْتُبْنَ est le féminin pluriel : son nûn est un pronom, il ne tombe jamais." },
+      { faux: "لَنْ [x:يَكْتُبُوْا] الدَّرْسَ.", juste: "لَنْ [a:يَ][r:كْتُبُ][t:و][m:ا] الدَّرْسَ.", pourquoi: "Le wāw du pluriel ne porte pas de soukoun, et l'alif muet qui le suit ne porte aucune haraka : يَكْتُبُوا." },
+      { faux: "الْبَنَاتُ لَنْ [x:يَكْتُبُوا] الدَّرْسَ.", juste: "الْبَنَاتُ لَنْ [a:يَ][r:كْتُبْ][t:نَ] الدَّرْسَ.", pourquoi: "Pour les filles, le verbe est يَكْتُبْنَ : son nûn est le pronom lui-même, il ne tombe jamais ; le wāw est réservé aux garçons." },
     ],
     retenir: "Les cinq verbes gardent leur nûn à l'indicatif ; il tombe au subjonctif et à l'apocopé.",
   },
@@ -162,7 +162,7 @@ export const COURS: Record<string, Cours> = {
 
   "ar-nun-insistance": {
     regle:
-      "Le nûn d'insistance (نُونُ التَّوْكِيدِ) renforce un verbe : il y en a un lourd (نَّ, avec chadda) et un léger (نْ, avec soukoun). Il se place à la fin d'un inaccompli à valeur de futur ou d'un impératif, jamais d'un accompli. Il est fréquent après un serment (وَاللَّهِ لَأَفْعَلَنَّ), dans l'interdiction (لَا تَفْعَلَنَّ), l'ordre, la question ou le souhait. Le verbe prend alors une fatha au singulier masculin ; au pluriel masculin le wāw tombe et la damma reste ; au féminin singulier le yā' tombe et la kasra reste.",
+      "Le nûn d'insistance (نُونُ التَّوْكِيدِ) renforce un verbe : il y en a un lourd (نَّ, avec chadda) et un léger (نْ, avec soukoun). Il se place à la fin d'un inaccompli à valeur de futur ou d'un impératif, jamais d'un accompli. Il est fréquent après un serment (وَاللّٰهِ لَأَفْعَلَنَّ), dans l'interdiction (لَا تَفْعَلَنَّ), l'ordre, la question ou le souhait. Le verbe prend alors une fatha au singulier masculin ; au pluriel masculin le wāw tombe et la damma reste ; au féminin singulier le yā' tombe et la kasra reste.",
     forme: [
       { nom: "Singulier (je, tu, il)", modele: "يَفْعَلُ ← يَفْعَلَنَّ", exemple: "[k:لَ][a:أَ][r:كْتُبَ][t:نَّ] الرِّسَالَةَ." },
       { nom: "Pluriel masculin", modele: "تَفْعَلُونَ ← تَفْعَلُنَّ", exemple: "[a:لَا] [a:تَ][r:كْذِبُ][t:نَّ]." },
@@ -171,7 +171,7 @@ export const COURS: Record<string, Cours> = {
       { nom: "Le nûn léger", modele: "يَفْعَلَنْ (pas au duel ni au féminin pluriel)", exemple: "[a:لَا] [a:تَ][r:كْذِبَ][t:نْ]." },
     ],
     usages: [
-      { quand: "Après un serment", en: "وَاللَّهِ [k:لَ][a:أَ][r:زُورَ][t:نَّ][o:كَ] غَدًا.", fr: "Par Dieu, je te rendrai visite demain, sans faute." },
+      { quand: "Après un serment", en: "وَاللّٰهِ [k:لَ][a:أَ][r:زُورَ][t:نَّ][o:كَ] غَدًا.", fr: "Par Dieu, je te rendrai visite demain, sans faute." },
       { quand: "Interdiction appuyée", en: "[a:لَا] [a:تَ][r:تْرُكَ][t:نَّ] الصَّلَاةَ.", fr: "Ne délaisse jamais la prière." },
       { quand: "S'adresser à plusieurs personnes", en: "[a:لَا] [a:تَ][r:كْذِبُ][t:نَّ] يَا أَصْدِقَائِي.", fr: "Ne mentez jamais, mes amis." },
       { quand: "S'adresser à une femme", en: "[a:لَا] [a:تَ][r:كْذِبِ][t:نَّ] يَا سَارَةُ.", fr: "Ne mens jamais, Sarah." },
@@ -179,7 +179,7 @@ export const COURS: Record<string, Cours> = {
     francais:
       "Le français insiste avec des adverbes (« absolument », « sans faute », « jamais »). L'arabe insiste dans la forme même du verbe, par une lettre ajoutée. Le nûn lourd pèse plus que le léger, mais le sens reste le même : c'est une question de style.",
     pieges: [
-      { faux: "وَاللَّهِ لَأَكْتُبُ[x:نَّ] الرِّسَالَةَ.", juste: "وَاللَّهِ [k:لَ][a:أَ][r:كْتُبَ][t:نَّ] الرِّسَالَةَ.", pourquoi: "Au singulier, la dernière lettre du verbe prend une fatha avant le nûn." },
+      { faux: "وَاللّٰهِ لَأَكْتُبُ[x:نَّ] الرِّسَالَةَ.", juste: "وَاللّٰهِ [k:لَ][a:أَ][r:كْتُبَ][t:نَّ] الرِّسَالَةَ.", pourquoi: "Au singulier, la dernière lettre du verbe prend une fatha avant le nûn." },
       { faux: "لَا [x:تَكْذِبُونَنَّ].", juste: "لَا [a:تَ][r:كْذِبُ][t:نَّ].", pourquoi: "Au pluriel masculin, le wāw tombe devant le nûn d'insistance." },
       { faux: "[x:كَتَبَنَّ] الرِّسَالَةَ.", juste: "[a:لَ][a:أَ][r:كْتُبَ][t:نَّ] الرِّسَالَةَ.", pourquoi: "On n'ajoute pas ce nûn à un accompli." },
     ],
@@ -199,7 +199,7 @@ export const COURS: Record<string, Cours> = {
     usages: [
       { quand: "Louer une personne", en: "[a:نِعْمَ] [d:ال][s:رَّجُلُ] [n:يُوسُفُ].", fr: "Quel excellent homme, Youssef !" },
       { quand: "Blâmer un défaut", en: "[a:بِئْسَ] [d:الْ][s:خُلُقُ] [n:الْكَذِبُ].", fr: "Quel vilain trait de caractère, le mensonge !" },
-      { quand: "Un souhait, un espoir", en: "[a:عَسَى] [s:اللَّهُ] [k:أَنْ] [v:يَشْفِيَهُ].", fr: "Peut-être que Dieu le guérira." },
+      { quand: "Un souhait, un espoir", en: "[a:عَسَى] [s:اللّٰهُ] [k:أَنْ] [v:يَشْفِيَهُ].", fr: "Peut-être que Dieu le guérira." },
       { quand: "Dire « je n'ai pas »", en: "[a:لَيْسَ] عِنْدِي [n:وَقْتٌ].", fr: "Je n'ai pas le temps." },
     ],
     francais:
@@ -222,7 +222,7 @@ export const COURS: Record<string, Cours> = {
       { nom: "Avec أَشَدَّ", modele: "مَا أَشَدَّ + maṣdar", exemple: "[a:مَا] [v:أَشَدَّ] [c:بَيَاضَ] [c:الثَّلْجِ]!" },
     ],
     usages: [
-      { quand: "Admirer", en: "[a:مَا] [v:أَجْمَلَ] [c:خَلْقَ] [c:اللَّهِ]!", fr: "Que la création de Dieu est belle !" },
+      { quand: "Admirer", en: "[a:مَا] [v:أَجْمَلَ] [c:خَلْقَ] [c:اللّٰهِ]!", fr: "Que la création de Dieu est belle !" },
       { quand: "S'étonner du temps qui passe", en: "[a:مَا] [v:أَسْرَعَ] [c:الْوَقْتَ]!", fr: "Que le temps passe vite !" },
       { quand: "Admirer en parlant d'une personne", en: "[v:أَكْرِمْ] [k:بِ][o:هِ]!", fr: "Qu'il est généreux !" },
       { quand: "Un cri sur une couleur", en: "[a:مَا] [v:أَشَدَّ] [c:سَوَادَ] [c:اللَّيْلِ]!", fr: "Que la nuit est noire !" },

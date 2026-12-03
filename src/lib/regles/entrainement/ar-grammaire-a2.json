@@ -34,7 +34,7 @@
   {"d":3,"q":"Remets la phrase dans l'ordre : « Les professeurs travailleurs sont à l'école ».","m":["الْمُعَلِّمُونَ","الْمُجْتَهِدُونَ","فِي","الْمَدْرَسَةِ"],"fin":".","i":"Nom, adjectif, lieu.","e":"Pluriel de personnes."}
 ],
 "ar-prepositions": [
-  {"d":1,"q":"« Dans » se dit…","o":["فِي","عَلَى","مِنْ"],"i":"La plus courte.","e":"فِي."},
+  {"d":1,"q":"« Dans » se dit…","o":["فِي","عَلَى","مِنْ"],"i":"Elle commence par la lettre ف.","e":"فِي."},
   {"d":1,"q":"« Sur » se dit…","o":["عَلَى","إِلَى","عَنْ"],"i":"Sur.","e":"عَلَى."},
   {"d":1,"q":"« Vers » se dit…","o":["إِلَى","مِنْ","فِي"],"i":"Un but.","e":"إِلَى."},
   {"d":1,"q":"Écris « de, depuis ». Les harakat sont facultatives.","r":["مِنْ","من"],"i":"Provenance.","e":"مِنْ."},

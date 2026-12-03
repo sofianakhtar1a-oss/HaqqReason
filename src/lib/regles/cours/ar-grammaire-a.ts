@@ -30,7 +30,7 @@ export const COURS: Record<string, Cours> = {
 
   "ar-article": {
     regle:
-      "L'arabe n'a pas de mot pour « un » : un nom indéfini porte le tanwîn, une voyelle doublée sur sa dernière lettre (ـٌ nominatif, ـً accusatif, ـٍ génitif). Pour « le, la, les », on ajoute devant le mot l'article الْـ, le même pour tous les genres et tous les nombres ; le nom perd alors son tanwîn et garde une voyelle simple (كِتَابٌ → الْكِتَابُ). Devant les 14 lettres solaires (ت ث د ذ ر ز س ش ص ض ط ظ ل ن), le lâm de l'article s'écrit mais ne se prononce pas : la lettre suivante prend la chadda (الشَّمْسُ). Devant les 14 lettres lunaires, il se prononce (الْقَمَرُ). Au tanwîn de l'accusatif, on ajoute en général un alif muet (قَلَمًا), sauf après ة ou ء (مَدْرَسَةً, سَمَاءً).",
+      "L'arabe n'a pas de mot pour « un » : un nom indéfini porte le tanwîn, une voyelle doublée sur sa dernière lettre (ـٌ nominatif, ـً accusatif, ـٍ génitif). Pour « le, la, les », on ajoute devant le mot l'article الْـ, le même pour tous les genres et tous les nombres ; le nom perd alors son tanwîn et garde une voyelle simple (كِتَابٌ → الْكِتَابُ). Devant les 14 lettres solaires (ت ث د ذ ر ز س ش ص ض ط ظ ل ن), le lâm de l'article s'écrit mais ne se prononce pas : la lettre suivante prend la chadda (الشَّمْسُ). Devant les 14 lettres lunaires, il se prononce (الْقَمَرُ). Au tanwîn de l'accusatif, on ajoute en général un alif muet (قَلَمًا), sauf après ة et après un ء précédé d'un alif (مَدْرَسَةً, سَمَاءً).",
     forme: [
       { nom: "Indéfini", modele: "nom + tanwîn", exemple: "[n:كِتَابٌ] · [n:قَلَمًا] · [n:بَيْتٍ]" },
       { nom: "Défini, lettre lunaire", modele: "الْ + nom + voyelle simple", exemple: "[d:الْ][n:قَمَرُ] · [d:الْ][n:بَابُ]" },
@@ -90,7 +90,7 @@ export const COURS: Record<string, Cours> = {
       { quand: "Des choses au pluriel", en: "[a:هٰذِهِ] [d:الْ][n:كُتُبُ] [j:جَدِيدَةٌ].", fr: "Ces livres sont nouveaux." },
     ],
     francais:
-      "Le français a « ce / cet / cette / ces » devant le nom et « celui-ci, celui-là » pour distinguer. L'arabe a la même idée, mais le nom qui suit a toujours l'article (« ce le livre »). Autre différence : un pluriel de choses n'utilise pas هٰؤُلَاءِ (réservé aux personnes) mais هٰذِهِ.",
+      "Le français a « ce / cet / cette / ces » devant le nom et « celui-ci, celui-là » pour distinguer. L'arabe a la même idée, mais, quand le démonstratif accompagne un nom, ce nom prend l'article (« ce le livre »). Autre différence : un pluriel de choses n'utilise pas هٰؤُلَاءِ (réservé aux personnes) mais هٰذِهِ.",
     pieges: [
       { faux: "[x:هٰذَا] الْبِنْتُ صَغِيرَةٌ", juste: "[a:هٰذِهِ] [d:الْ][n:بِنْتُ] [j:صَغِيرَةٌ]", pourquoi: "Le démonstratif s'accorde en genre avec le nom : fille = féminin." },
       { faux: "[x:هٰؤُلَاءِ] الْكُتُبُ جَدِيدَةٌ", juste: "[a:هٰذِهِ] [d:الْ][n:كُتُبُ] [j:جَدِيدَةٌ]", pourquoi: "هٰؤُلَاءِ ne s'emploie que pour des personnes." },
@@ -114,7 +114,7 @@ export const COURS: Record<string, Cours> = {
       { quand: "Un nom féminin avec un pronom", en: "[n:مَدْرَسَتُ][o:نَا] كَبِيرَةٌ.", fr: "Notre école est grande." },
     ],
     francais:
-      "Le français place « mon, ton, son » devant le nom et accorde avec le possesseur (« son livre » à lui comme à elle). L'arabe place l'étiquette derrière le nom et distingue « à lui » de « à elle » : كِتَابُهُ et كِتَابُهَا. Le français a aussi besoin de « avoir » ; l'arabe dit « chez moi » (عِنْدِي) ou « à moi » (لِي).",
+      "Le français place « mon, ton, son » devant le nom et accorde avec la chose possédée (« son livre » se dit pareil à lui comme à elle). L'arabe place l'étiquette derrière le nom et distingue « à lui » de « à elle » : كِتَابُهُ et كِتَابُهَا. Le français a aussi besoin de « avoir » ; l'arabe dit « chez moi » (عِنْدِي) ou « à moi » (لِي).",
     pieges: [
       { faux: "[x:الْكِتَابُهُ] جَدِيدٌ", juste: "[n:كِتَابُ][o:هُ] جَدِيدٌ", pourquoi: "Un nom avec pronom attaché n'a pas d'article." },
       { faux: "[x:مَدْرَسَةُنَا]", juste: "[n:مَدْرَسَتُ][o:نَا]", pourquoi: "Devant un pronom attaché, ة redevient ت." },

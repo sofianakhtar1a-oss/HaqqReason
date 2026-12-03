@@ -606,8 +606,8 @@
       }
      },
      {
-      "ar": "كَتَبَ ذَلِكَ الرَّجُلُ يَقُولُ إِنَّ اسْمَهُ كَرِيمٌ، وَإِنَّهُ حَفِيدُ الْمُعَلِّمِ مَسْعُودٍ، وَإِنَّهُ لَا يَعْرِفُ كَيْفَ يَطْرُقُ بَابَ أَبِيهِ بَعْدَ كُلِّ هَذِهِ السِّنِينَ.",
-      "fr": "Cet homme écrivit qu'il s'appelait Karim, qu'il était le petit-fils de Maître Messaoud, et qu'il ne savait pas comment frapper à la porte de son père après toutes ces années.",
+      "ar": "كَتَبَ ذَلِكَ الرَّجُلُ يَقُولُ إِنَّ اسْمَهُ كَرِيمٌ، وَإِنَّهُ سَلِيلُ الْمُعَلِّمِ مَسْعُودٍ، وَإِنَّهُ لَا يَعْرِفُ كَيْفَ يَطْرُقُ بَابَ أَبِيهِ بَعْدَ كُلِّ هَذِهِ السِّنِينَ.",
+      "fr": "Cet homme écrivit qu'il s'appelait Karim, qu'il était un descendant de Maître Messaoud, et qu'il ne savait pas comment frapper à la porte de son père après toutes ces années.",
       "g": {
        "كتب": [
         "écrivit",
@@ -642,12 +642,6 @@
         "et qu'il",
         "إِنَّ",
         "x"
-       ],
-       "حفيد": [
-        "le petit-fils de",
-        "حَفِيدٌ",
-        "n",
-        "petit-fils"
        ],
        "المعلم": [
         "Maître",
@@ -700,6 +694,12 @@
         "سَنَةٌ",
         "n",
         "année"
+       ],
+       "سليل": [
+        "un descendant de",
+        "سَلِيلٌ",
+        "n",
+        "descendant"
        ]
       }
      },

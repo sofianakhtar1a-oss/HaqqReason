@@ -163,7 +163,7 @@
           "fr": "sculptée",
           "role": "na3t",
           "racine": "نقش",
-          "note": "nom de patient (مَفْعُول) au génitif"
+          "note": "nom de patient (مَفْعُولٌ) au génitif"
         },
         {
           "ar": "يَرْوِي",
@@ -226,7 +226,7 @@
           "fr": "de la foi de",
           "role": "majrour",
           "racine": "أمن",
-          "note": "génitif ; نِ de إِيمَان, nom d'action de la forme IV"
+          "note": "لِ + إِيمَان : nom d'action de la forme IV ; génitif, premier terme d'annexion"
         },
         {
           "ar": "أُمَّةٍ",
@@ -313,7 +313,7 @@
           "note": "génitif : complément du nom"
         }
       ],
-      "remarque": "تُهْدَمُ est au passif : الْأَبْنِيَةُ est un sujet du passif (نَائِب فَاعِل), au nominatif."
+      "remarque": "تُهْدَمُ est au passif : الْأَبْنِيَةُ est un sujet du passif (نَائِبُ فَاعِلٍ), au nominatif."
     },
     {
       "ar": "وَمِنْ ثَمَّ يَحْرِصُ الْمُخْلِصُونَ لِبِلَادِهِمْ عَلَى صَوْنِ تُرَاثِهَا وَتَرْمِيمِ آثَارِهَا.",

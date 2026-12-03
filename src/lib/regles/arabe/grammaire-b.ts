@@ -97,7 +97,7 @@ export const AR_GRAMMAIRE_B: Lecon[] = [
       legende: { a: "le pronom relatif", o: "le pronom de rappel (عَائِدٌ), qui reprend le nom" },
       etapes: [
         { p: "جَاءَ الرَّجُلُ [a:الَّذِي] سَافَرَ أَمْسِ.", n: "الَّذِي (masculin singulier) : le relatif est le sujet de سَافَرَ, pas de rappel." },
-        { p: "قَرَأْتُ الْكِتَابَ [a:الَّذِي] اِشْتَرَيْتُ[o:هُ].", n: "Le livre est l'objet de اِشْتَرَيْتُ : le pronom ـهُ le reprend, il est obligatoire." },
+        { p: "قَرَأْتُ الْكِتَابَ [a:الَّذِي] اِشْتَرَيْتُ[o:هُ].", n: "Le livre est l'objet de اِشْتَرَيْتُ : le pronom ـهُ le reprend, et on le garde (avec une préposition, il est toujours obligatoire)." },
         { p: "ذَهَبْتُ إِلَى الْمَدْرَسَةِ [a:الَّتِي] تَعَلَّمْتُ [o:فِيهَا].", n: "الَّتِي (féminin singulier) ; le rappel peut être une préposition + pronom : فِيهَا." },
         { p: "الْكُتُبُ [a:الَّتِي] قَرَأْتُ[o:هَا] مُفِيدَةٌ.", n: "Un pluriel de choses est un féminin singulier : الَّتِي et ـهَا." },
         { p: "جَاءَ الطَّالِبَانِ [a:اللَّذَانِ] نَجَحَا، وَالطَّالِبَتَانِ [a:اللَّتَانِ] اِجْتَهَدَتَا.", n: "Les duels : اللَّذَانِ (masculin) et اللَّتَانِ (féminin) au nominatif." },
@@ -106,7 +106,7 @@ export const AR_GRAMMAIRE_B: Lecon[] = [
     },
     defi: [
       { q: "Complète : « الْبِنْتُ ___ جَاءَتْ ».", o: ["الَّتِي", "الَّذِي", "الَّذِينَ"], i: "La fille est féminin singulier.", e: "Le relatif s'accorde avec le nom : الَّتِي pour le féminin singulier." },
-      { q: "Complète : « قَرَأْتُ الْكِتَابَ الَّذِي ___ ».", o: ["اِشْتَرَيْتُهُ", "اِشْتَرَيْتُ", "اِشْتَرَيْتُهَا"], i: "Le livre est l'objet du verbe : il faut le reprendre, au masculin.", e: "Le pronom de rappel ـهُ reprend « le livre » (masculin singulier)." },
+      { q: "Complète : « قَرَأْتُ الْكِتَابَ الَّذِي ___ ».", o: ["اِشْتَرَيْتُهُ", "اِشْتَرَيْتُهُمْ", "اِشْتَرَيْتُهَا"], i: "Le livre est l'objet du verbe : il faut le reprendre, au masculin.", e: "Le pronom de rappel ـهُ reprend « le livre » (masculin singulier)." },
       { q: "Complète : « الطَّالِبَانِ ___ نَجَحَا ».", o: ["اللَّذَانِ", "الَّذِينَ", "اللَّتَانِ"], i: "Deux garçons : duel masculin.", e: "اللَّذَانِ : relatif du duel masculin au nominatif." },
       { q: "Complète : « الطَّالِبَاتُ ___ نَجَحْنَ ».", o: ["اللَّاتِي", "اللَّذَانِ", "الَّذِي"], i: "Des filles, au pluriel : quel relatif féminin pluriel ?", e: "اللَّاتِي est le relatif du pluriel féminin de personnes." },
       { q: "Touche le mot qui contient le pronom de rappel.", p: "الْكِتَابُ الَّذِي *قَرَأْتُهُ مُفِيدٌ.", i: "Cherche le pronom collé à la fin du verbe.", e: "قَرَأْتُهُ : le ـهُ final reprend الْكِتَابُ." },
@@ -214,8 +214,8 @@ export const AR_GRAMMAIRE_B: Lecon[] = [
       etapes: [
         { p: "جَاءَ [a:ثَلَاثَةُ] [n:رِجَالٍ].", n: "Trois hommes : رَجُلٌ est masculin, donc le nombre prend ـَةُ ; le compté est un pluriel au génitif." },
         { p: "رَأَيْتُ [a:ثَلَاثَ] [n:سَيَّارَاتٍ] فِي الشَّارِعِ.", n: "Trois voitures : سَيَّارَةٌ est féminin, donc le nombre perd son ـَة. Le nombre décline : ici accusatif." },
-        { p: "عِنْدِي [a:أَحَدَ عَشَرَ] [n:كِتَابًا].", n: "Onze livres : les nombres 11 à 19 gardent la fatha, et le compté devient singulier accusatif." },
-        { p: "فِي الْفَصْلِ [a:خَمْسَةَ عَشَرَ] [n:طَالِبًا] وَ[a:خَمْسَ عَشْرَةَ] [n:طَالِبَةً].", n: "Quinze élèves et quinze élèves filles : l'unité est inversée, le dix s'accorde (عَشَرَ / عَشْرَةَ)." },
+        { p: "عِنْدِي [a:أَحَدَ عَشَرَ] [n:كِتَابًا].", n: "Onze livres : les nombres de 11 à 19 (sauf 12) gardent la fatha, et le compté devient singulier accusatif." },
+        { p: "فِي الْفَصْلِ [a:خَمْسَةَ عَشَرَ] [n:طَالِبًا] وَ[a:خَمْسَ عَشْرَةَ] [n:طَالِبَةً].", n: "Quinze étudiants et quinze étudiantes : l'unité est inversée, le dix s'accorde (عَشَرَ / عَشْرَةَ)." },
         { p: "جَاءَ [a:خَمْسَةٌ] وَ[a:عِشْرُونَ] [n:طَالِبًا].", n: "Vingt-cinq : l'unité s'inverse, les dizaines ne changent pas de genre ; le compté est un singulier accusatif." },
         { p: "فِي الْمَكْتَبَةِ [a:مِائَةُ] [n:كِتَابٍ].", n: "Cent : le compté est un singulier au génitif (même chose pour أَلْفٌ)." },
       ],
@@ -232,7 +232,7 @@ export const AR_GRAMMAIRE_B: Lecon[] = [
     ],
     secret: {
       titre: "Le contre-pied de 3 à 10",
-      texte: "Seulement entre 3 et 10 : le nombre fait le contraire du compté. Masculin compté : nombre en ـَة. Féminin compté : nombre sans ـَة. Pour 1 et 2, au contraire, le nombre s'accorde (كِتَابٌ وَاحِدٌ, سَيَّارَةٌ وَاحِدَةٌ). Ensuite, pour savoir quel compté : jusqu'à 10, pluriel génitif ; de 11 à 99, singulier accusatif ; à partir de 100, singulier génitif.",
+      texte: "Seulement entre 3 et 10 : le nombre fait le contraire du compté. Masculin compté : nombre en ـَة. Féminin compté : nombre sans ـَة. Pour 1 et 2, au contraire, le nombre s'accorde (كِتَابٌ وَاحِدٌ, سَيَّارَةٌ وَاحِدَةٌ). Ensuite, pour savoir quel compté : de 3 à 10, pluriel génitif ; de 11 à 99, singulier accusatif ; à partir de 100, singulier génitif.",
       formule: "ثَلَاثَةُ رِجَالٍ · ثَلَاثُ نِسَاءٍ",
     },
   },
@@ -329,7 +329,7 @@ export const AR_GRAMMAIRE_B: Lecon[] = [
         { p: "هُوَ [j:أَكْبَرُ] [n:وَلَدٍ] فِي الْفَصْلِ.", n: "Superlatif par annexion : أَفْعَلُ + nom indéfini singulier au génitif." },
         { p: "الْأَسَدُ [j:أَقْوَى] [n:الْحَيَوَانَاتِ].", n: "Superlatif par annexion : أَفْعَلُ + nom défini pluriel au génitif." },
         { p: "جَاءَ الْأَخُ [j:الْأَكْبَرُ].", n: "Avec l'article, l'adjectif s'accorde : masculin الْأَكْبَرُ." },
-        { p: "جَاءَتِ الْأُخْتُ [j:الْكُبْرَى].", n: "Féminin : الْفُعْلَى, soit الْكُبْرَى (la plus grande, l'aînée)." },
+        { p: "جَاءَتِ الْأُخْتُ [j:الْكُبْرَى].", n: "Féminin : le modèle فُعْلَى, soit الْكُبْرَى (la plus grande, l'aînée)." },
       ],
     },
     defi: [

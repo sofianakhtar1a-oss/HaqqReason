@@ -479,11 +479,11 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "Le rāʾ", ar: "ر", texte: "Lourd ou léger selon sa voyelle et celle qui le précède : la leçon suivante." },
           { titre: "Le lām du nom d'Allah", ar: "اللّٰه", texte: "Lourd après une fatha ou une damma, léger après une kasra." },
           { titre: "L'alif", ar: "قَالَ · كَانَ", texte: "Il suit la lettre d'avant : lourd après une lettre lourde (قَالَ, طَالَ), léger après une lettre légère (كَانَ, بَابٌ)." },
-          { titre: "La ghunna de l'ikhfāʾ", ar: "مِن قَبْلِ · مِن بَعْدِ", texte: "Elle prend la couleur de la lettre qui suit : lourde devant ق ص ض ط ظ, légère devant les autres." },
+          { titre: "La ghunna de l'ikhfāʾ", ar: "مِن قَبْلِ · مِن تَحْتِهَا", texte: "Elle prend la couleur de la lettre qui suit : lourde devant ق ص ض ط ظ, légère devant les autres." },
         ],
       },
       { sorte: "texte", titre: "La voyelle avec une lettre lourde", texte: "Avec une lettre lourde, la bouche se creuse et la voyelle devient plus sombre : la fatha de قَ sonne plus pleine que celle de كَ, et la kasra de قِ reste un « i », un peu plus bas que celle de كِ. On ne change jamais la nature de la voyelle : une fatha ne devient pas une damma, ni une kasra une fatha." },
-      { sorte: "texte", titre: "Toutes les autres lettres sont légères", texte: "Attention à ne pas alourdir une lettre légère sous l'influence d'une lettre lourde voisine : le alif de كَانَ, le lām de لَا, la hamza, le tāʾ de تَابَ restent légers." },
+      { sorte: "texte", titre: "Toutes les autres lettres sont légères", texte: "Attention à ne pas alourdir une lettre légère sous l'influence d'une lettre lourde voisine : l'alif de كَانَ, le lām de لَا, la hamza, le tāʾ de تَابَ restent légers." },
     ],
     regles: [],
     sortes: [],
@@ -520,7 +520,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
         sorte: "cartes",
         titre: "Le rāʾ est léger…",
         cartes: [
-          { titre: "avec une kasra", ar: "رِجَالٌ · ٱلْغَارِمِينَ", texte: "Quelle que soit la lettre d'avant." },
+          { titre: "avec une kasra", ar: "رِجَالٌ · ٱلْغَٰرِمِينَ", texte: "Quelle que soit la lettre d'avant." },
           { titre: "sākin après une kasra d'origine, dans le même mot", ar: "فِرْعَوْنَ · مِرْيَةٍ", texte: "Et aucune lettre lourde ne le suit." },
           { titre: "à l'arrêt, après un yāʾ sākin", ar: "خَيْرٌ · بَصِيرٌ · قَدِيرٌ", texte: "« khayr », « baṣīr », « qadīr » : le yāʾ allège le rāʾ." },
           { titre: "le rāʾ de l'imāla", ar: "مَجْر۪ىٰهَا", texte: "Hūd, 41 : seul mot avec imāla chez Ḥafṣ, « majrēhā »." },
@@ -616,7 +616,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
     couleur: "ambre",
     idee: "Le lām de l'article se prononce devant les quatorze lettres lunaires, et se fond dans les quatorze lettres solaires, qui se doublent.",
     blocs: [
-      { sorte: "lettres", titre: "Les lettres lunaires : le lām se prononce", lettres: "ا ب غ ح ج ك و خ ف ع ق ي م ه", texte: "Elles forment la phrase ٱبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ. Le lām porte un soukoun : ٱلْقَمَرُ « al-qamaru », ٱلْكِتَابُ « al-kitābu ».", regle: "lam-qamariyya" },
+      { sorte: "lettres", titre: "Les lettres lunaires : le lām se prononce", lettres: "ا ب غ ح ج ك و خ ف ع ق ي م ه", texte: "Elles forment la phrase ٱبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ. Le lām porte un soukoun : ٱلْقَمَرُ « al-qamaru », ٱلْكِتَٰبُ « al-kitābu ».", regle: "lam-qamariyya" },
       { sorte: "lettres", titre: "Les lettres solaires : le lām se fond", lettres: "ط ث ص ر ت ض ذ ن د س ظ ز ش ل", texte: "Ce sont les premières lettres des mots de ce vers : طِبْ ثُمَّ صِلْ رَحِمًا تَفُزْ ضِفْ ذَا نِعَمْ دَعْ سُوءَ ظَنٍّ زُرْ شَرِيفًا لِلْكَرَمْ. Le lām n'a pas de signe et la lettre suivante porte la chadda : ٱلشَّمْسُ « ash-shamsu ».", regle: "lam-shamsiyya" },
       {
         sorte: "cartes",
@@ -665,7 +665,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
     couleur: "emeraude",
     idee: "Un nūn sans voyelle, écrit (مِنْ) ou caché dans le tanwīn (بًا, بٌ, بٍ), se prononce de quatre façons selon la lettre qui le suit.",
     blocs: [
-      { sorte: "texte", texte: "Le tanwīn est un nūn sākin qu'on entend sans l'écrire : كِتَابٌ se dit « kitābun ». Les quatre règles valent donc pour les deux. Dans le muṣḥaf, le signe du nūn indique déjà la règle : soukoun pour l'iẓhār, aucun signe pour l'ikhfāʾ et l'idghām (la lettre suivante porte la chadda quand il y a idghām), petit mīm pour l'iqlāb (مِنۢ بَعْدِ)." },
+      { sorte: "texte", texte: "Le tanwīn est un nūn sākin qu'on entend sans l'écrire : كِتَابٌ se dit « kitābun ». Les quatre règles valent donc pour les deux. Dans le muṣḥaf, le signe du nūn indique déjà la règle : soukoun pour l'iẓhār, aucun signe pour l'ikhfāʾ et l'idghām (la lettre suivante porte la chadda quand l'idghām est complet, devant ل ر م ن ; devant ي et و, elle n'en porte pas), petit mīm pour l'iqlāb (مِنۢ بَعْدِ)." },
       {
         sorte: "cartes",
         titre: "Le tanwīn, et trois façons de dire le nūn",
@@ -695,7 +695,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
         cartes: [
           { titre: "Dans un même mot : iẓhār muṭlaq", ar: "ٱلدُّنْيَا · بُنْيَٰنٌ · صِنْوَانٌ · قِنْوَانٌ", texte: "Le nūn et le yāʾ ou le wāw sont dans le même mot : on prononce le nūn clairement, pour ne pas confondre avec un mot doublé.", regle: "izhar-mutlaq" },
           { titre: "Les lettres isolées", ar: "يسٓ وَٱلْقُرْءَانِ · نٓ وَٱلْقَلَمِ", texte: "Ḥafṣ prononce clairement le nūn de « sīn » et de « nūn » devant le wāw." },
-          { titre: "La pause brève", ar: "مَنْ ۜ رَاقٍ", texte: "Al-Qiyāma, 27 : la sakta sépare le nūn du rāʾ, qui se prononce donc clairement." },
+          { titre: "La pause brève", ar: "مَنْ ۜ رَاقٍ", texte: "Al-Qiyāma, 27 : la sakta sépare le nūn du rāʾ : le nūn se prononce donc clairement, sans se fondre." },
         ],
       },
       { sorte: "lettres", titre: "3. L'iqlāb : le nūn devient mīm", lettres: "ب", texte: "Devant ب, le nūn se change en un mīm caché, lèvres à peine jointes, avec une ghunna de 2 temps : مِنۢ بَعْدِ « mim-baʿdi », سَمِيعٌۢ بَصِيرٌ « samīʿum-baṣīr ».", regle: "iqlab" },
@@ -797,7 +797,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
         sorte: "cartes",
         cartes: [
           { titre: "Deux lettres identiques (mithlayn)", ar: "ٱضْرِب بِّعَصَاكَ · قُل لَّكُمْ · رَبِحَت تِّجَٰرَتُهُمْ", texte: "La première, sans voyelle, entre toujours dans la seconde, qui se double. Sauf si la première est une voyelle longue : قَالُوا۟ وَهُمْ.", regle: "idgham-mithlayn" },
-          { titre: "Deux lettres sœurs (mutajānisayn)", ar: "قَد تَّبَيَّنَ · قَالَت طَّآئِفَةٌ · إِذ ظَّلَمُوٓا۟ · يَلْهَث ذَّٰلِكَ · ٱرْكَب مَّعَنَا", texte: "Même point de sortie, caractéristiques différentes : د/ت, ت/ط, ت/د, ذ/ظ, ث/ذ, ب/م. Dans بَسَطتَ, أَحَطتُ, فَرَّطتُمْ, la fusion est incomplète : le ṭāʾ garde son poids.", regle: "idgham-mutajanisayn" },
+          { titre: "Deux lettres sœurs (mutajānisayn)", ar: "قَد تَّبَيَّنَ · قَالَت طَّآئِفَةٌ · إِذ ظَّلَمُوٓا۟ · يَلْهَث ذَّٰلِكَ · ٱرْكَب مَّعَنَا", texte: "Même point de sortie, caractéristiques différentes : د/ت, ت/ط, ت/د (أَثْقَلَت دَّعَوَا), ذ/ظ, ث/ذ, ب/م. Dans بَسَطتَ, أَحَطتُ, فَرَّطتُمْ, la fusion est incomplète : le ṭāʾ garde son poids.", regle: "idgham-mutajanisayn" },
           { titre: "Deux lettres voisines (mutaqāribayn)", ar: "قُل رَّبِّ · بَل رَّفَعَهُ · أَلَمْ نَخْلُقكُّم", texte: "ل dans ر ; ق dans ك (al-Mursalāt, 20 : les maîtres divergent sur le degré de la fusion).", regle: "idgham-mutaqaribayn" },
         ],
       },
@@ -806,7 +806,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
         titre: "Quand la fusion est interdite",
         cartes: [
           { titre: "Après une lettre de prolongation", ar: "قَالُوا۟ وَهُمْ · فِى يَوْمٍ", texte: "Le wāw de prolongation de قَالُوا۟ et le yāʾ de فِى ne se fondent pas dans le wāw et le yāʾ qui suivent : on les prononce chacun, sinon on perdrait la voyelle longue." },
-          { titre: "Devant une sakta", ar: "مَالِيَهْ هَلَكَ", texte: "Dans مَالِيَهْ ۜ هَلَكَ, le hāʾ est muet mais il ne se fond pas dans le hāʾ suivant : la pause brève les sépare." },
+          { titre: "Devant une sakta", ar: "مَالِيَهْ هَلَكَ", texte: "Dans مَالِيَهْ ۜ هَلَكَ, le premier hāʾ (hāʾ de pause) se prononce sākin, et la pause brève le sépare du hāʾ suivant : il ne s'y fond pas (la fusion des deux hāʾ est l'autre façon permise, sans sakta)." },
         ],
       },
       { sorte: "exemples", regle: "idgham-mithlayn", nombre: 3 },
@@ -906,7 +906,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
       { sorte: "texte", texte: "Dans le muṣḥaf, la madda posée sur la lettre de prolongation (جَآءَ, قَالُوٓا۟) annonce un allongement de plus de 2 temps." },
       { sorte: "lettres", titre: "Le muttaṣil (obligatoire)", lettres: "جَآءَ · ٱلسَّمَآءِ · سُوٓءَ", texte: "La voyelle longue et la hamza sont dans le même mot : 4 ou 5 temps, toujours. Si l'on s'arrête sur la hamza (يَشَآءُ à la fin d'un verset), on peut aller jusqu'à 6.", regle: "madd-muttasil" },
       { sorte: "exemples", regle: "madd-muttasil", nombre: 4 },
-      { sorte: "lettres", titre: "Le munfaṣil (permis)", lettres: "بِمَآ أُنزِلَ · قُوٓا۟ أَنفُسَكُمْ · فِىٓ أَنفُسِكُمْ", texte: "La voyelle longue finit un mot, la hamza commence le suivant : 4 ou 5 temps. يَٰٓأَيُّهَا, هَٰٓؤُلَآءِ, هَٰٓأَنتُمْ comptent comme munfaṣil : le « yā » de l'appel et le « hā » d'attention sont des mots à part.", regle: "madd-munfasil" },
+      { sorte: "lettres", titre: "Le munfaṣil (permis)", lettres: "بِمَآ أُنزِلَ · قُوٓا۟ أَنفُسَكُمْ · فِىٓ أَنفُسِكُمْ", texte: "La voyelle longue finit un mot, la hamza commence le suivant : 4 ou 5 temps. يَٰٓأَيُّهَا, هَٰٓؤُلَآءِ, هَٰٓأَنتُمْ comptent comme munfaṣil : le « yā » de l'appel et le « hā » d'attention sont des mots à part. Par la Shāṭibiyya, le munfaṣil ne se fait jamais à 2 temps : ce choix n'existe que par la voie de la Ṭayyiba, que ces leçons ne suivent pas.", regle: "madd-munfasil" },
       { sorte: "exemples", regle: "madd-munfasil", nombre: 4 },
       { sorte: "lettres", titre: "La ṣila majeure", lettres: "بِهِۦٓ أَحَدًا · مَالَهُۥٓ أَخْلَدَهُۥ", texte: "La ṣila du pronom (« hū / hī ») suivie d'une hamza : 4 ou 5 temps, comme le munfaṣil.", regle: "madd-sila-kubra" },
       { sorte: "exemples", regle: "madd-sila-kubra", nombre: 3 },
@@ -960,7 +960,7 @@ export const LECONS_TAJWID: LeconTajwid[] = [
           { titre: "1. Lāzim", temps: "6", texte: "Toujours 6 temps." },
           { titre: "2. Muttaṣil", temps: "4 ou 5", texte: "Jusqu'à 6 à l'arrêt sur la hamza." },
           { titre: "3. ʿĀriḍ li-s-sukūn", temps: "2, 4 ou 6", texte: "Seulement à l'arrêt." },
-          { titre: "4. Munfaṣil", temps: "4 ou 5", texte: "Par la voie de la Shāṭibiyya." },
+          { titre: "4. Munfaṣil", temps: "4 ou 5", texte: "Par la voie de la Shāṭibiyya : jamais 2 temps (cela n'existe que par la Ṭayyiba)." },
           { titre: "5. Badal", temps: "2", texte: "La hamza avant la voyelle longue." },
         ],
       },

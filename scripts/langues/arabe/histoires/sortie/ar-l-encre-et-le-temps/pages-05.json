@@ -1952,7 +1952,15 @@
      },
      {
       "ar": "ثُمَّ قَالَ: «كُنْتِ مُخْطِئَةً فِي نِصْفِ مَا قُلْتِ، وَكُنْتُ مُخْطِئًا فِي نِصْفِ مَا قُلْتُ؛ وَالنِّصْفَانِ الصَّحِيحَانِ يَكْفِيَانِ لِنَبْدَأَ.»",
-      "fr": "Puis il dit : « Tu avais tort pour la moitié de ce que tu as dit, et j'avais tort pour la moitié de ce que j'ai dit ; les deux moitiés justes suffisent pour commencer. »"
+      "fr": "Puis il dit : « Tu avais tort pour la moitié de ce que tu as dit, et j'avais tort pour la moitié de ce que j'ai dit ; les deux moitiés justes suffisent pour commencer. »",
+      "g": {
+       "قلت#2": [
+        "j'ai dit",
+        "قَالَ",
+        "v",
+        "dire"
+       ]
+      }
      }
     ],
     [

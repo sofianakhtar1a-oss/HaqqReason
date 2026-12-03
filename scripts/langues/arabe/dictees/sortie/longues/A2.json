@@ -99,7 +99,7 @@
         },
         {
           "ar": "حَمَلْتُ إِلَيْهِمْ طَبَقًا مِنَ الْحَلْوَى.",
-          "fr": "Je leur ai apporté un plat de douceurs."
+          "fr": "Je leur ai apporté un plat de sucreries."
         },
         {
           "ar": "فَتَحَتِ الْجَارَةُ الْبَابَ وَابْتَسَمَتْ.",
@@ -185,7 +185,7 @@
           "fr": "Nous n'avons pas touché les pièces, car elles sont précieuses."
         },
         {
-          "ar": "فِي الظُّهْرِ جَلَسْنَا فِي حَدِيقَةِ الْمَتْحَفِ.",
+          "ar": "عِنْدَ الظُّهْرِ جَلَسْنَا فِي حَدِيقَةِ الْمَتْحَفِ.",
           "fr": "À midi, nous nous sommes assis dans le jardin du musée."
         },
         {
@@ -370,7 +370,7 @@
           "fr": "J'ai remis la lettre à l'employé."
         },
         {
-          "ar": "وَزَنَهَا ثُمَّ لَصَقَ عَلَيْهَا طَابِعًا.",
+          "ar": "وَزَنَهَا ثُمَّ أَلْصَقَ عَلَيْهَا طَابِعًا.",
           "fr": "Il l'a pesée, puis y a collé un timbre."
         },
         {
@@ -540,7 +540,7 @@
     {
       "n": 9,
       "titre": "Une panne en route",
-      "piege": "« لِلَّهِ » : l'alif de « Allāh » est prononcé mais ne s'écrit pas ; il est suscrit sur le deuxième lām.",
+      "piege": "« لِلّٰهِ » : l'alif de « Allāh » est prononcé mais ne s'écrit pas ; il est suscrit sur le deuxième lām.",
       "phrases": [
         {
           "ar": "كُنَّا فِي طَرِيقِنَا إِلَى بَيْتِ جَدِّي.",
@@ -599,7 +599,7 @@
           "fr": "Nous sommes arrivés en retard chez mon grand-père."
         },
         {
-          "ar": "قَالَتْ جَدَّتِي الْحَمْدُ لِلَّهِ عَلَى سَلَامَتِكُمْ.",
+          "ar": "قَالَتْ جَدَّتِي الْحَمْدُ لِلّٰهِ عَلَى سَلَامَتِكُمْ.",
           "fr": "Ma grand-mère a dit : louange à Dieu pour votre sécurité."
         }
       ]
@@ -611,7 +611,7 @@
       "phrases": [
         {
           "ar": "كَانَ يَوْمًا حَارًّا مِنْ أَيَّامِ الصَّيْفِ.",
-          "fr": "C'était une journée chaude, un jour d'été."
+          "fr": "C'était une chaude journée d'été."
         },
         {
           "ar": "لَعِبْتُ مَعَ أَصْدِقَائِي فِي الْحَقْلِ.",

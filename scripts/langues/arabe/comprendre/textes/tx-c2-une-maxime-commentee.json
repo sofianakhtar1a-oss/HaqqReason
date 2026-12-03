@@ -338,7 +338,7 @@
     },
     {
       "ar": "وَقَدْ كَانَ السَّلَفُ الصَّالِحُ أَحْرَصَ النَّاسِ عَلَى أَوْقَاتِهِمْ، يَعُدُّونَ سَاعَاتِهِمْ كَمَا يَعُدُّ الْبَخِيلُ دَرَاهِمَهُ.",
-      "fr": "Les anciens pieux étaient les plus soucieux des gens de leur temps, comptant leurs heures comme l'avare compte ses dirhams.",
+      "fr": "Les pieux prédécesseurs étaient, parmi les gens, les plus attentifs à leur temps, comptant leurs heures comme l'avare compte ses dirhams.",
       "mots": [
         {
           "ar": "وَقَدْ",
@@ -394,7 +394,7 @@
           "fr": "leur temps",
           "role": "majrour",
           "racine": "وقت",
-          "note": "pluriel féminin sain, génitif + ـهِمْ"
+          "note": "pluriel brisé de وَقْتٌ, génitif + ـهِمْ"
         },
         {
           "ar": "يَعُدُّونَ",
@@ -439,7 +439,7 @@
           "note": "pluriel diptote à l'accusatif (fatha) + ـهُ"
         }
       ],
-      "remarque": "أَحْرَصَ est un comparatif (أَفْعَل) : diptote, il garde la fatha finale ; le complément du comparatif est au génitif."
+      "remarque": "أَحْرَصَ est un comparatif (أَفْعَلُ) : diptote, il garde la fatha finale ; le complément du comparatif est au génitif."
     },
     {
       "ar": "وَمَا أَجْمَلَ أَنْ يَخْتِمَ الْمَرْءُ نَهَارَهُ وَقَدْ أَدَّى فِيهِ مَا عَلَيْهِ.",

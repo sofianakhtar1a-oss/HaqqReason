@@ -302,7 +302,7 @@
       "remarque": "ذَاتَ مَسَاءٍ : tournure figée pour « un soir » ; خَضْرَاءَ est diptote, donc sans tanwīn."
     },
     {
-      "ar": "نَزَلْنَا هُنَاكَ وَشَرِبْنَا مِنْ مَائِهَا الْعَذْبِ حَتَّى اِرْتَوَيْنَا، وَحَمِدْنَا اللَّهَ عَلَى نِعْمَتِهِ.",
+      "ar": "نَزَلْنَا هُنَاكَ وَشَرِبْنَا مِنْ مَائِهَا الْعَذْبِ حَتَّى اِرْتَوَيْنَا، وَحَمِدْنَا اللّٰهَ عَلَى نِعْمَتِهِ.",
       "fr": "Nous nous arrêtâmes là, bûmes de son eau douce jusqu'à étancher notre soif, et louâmes Dieu pour son bienfait.",
       "mots": [
         {
@@ -338,7 +338,7 @@
           "fr": "son eau",
           "role": "majrour",
           "racine": "موه",
-          "note": "génitif + ـهَا ; le hamza s'écrit sur le يَاء"
+          "note": "génitif + ـهَا ; la hamza s'écrit sur le يَاء"
         },
         {
           "ar": "الْعَذْبِ",
@@ -369,7 +369,7 @@
           "note": "accompli + نَا"
         },
         {
-          "ar": "اللَّهَ",
+          "ar": "اللّٰهَ",
           "fr": "Dieu",
           "role": "maf3oul",
           "racine": "",
@@ -567,18 +567,18 @@
     {
       "q": "مَاذَا فَعَلُوا بَعْدَ أَنِ ارْتَوَوْا؟",
       "o": [
-        "حَمِدُوا اللَّهَ",
+        "حَمِدُوا اللّٰهَ",
         "رَحَلُوا فَوْرًا",
         "نَامُوا فِي الْحَالِ"
       ],
       "i": "Lis la cinquième phrase.",
-      "e": "Ils louèrent Dieu pour son bienfait (وَحَمِدْنَا اللَّهَ)."
+      "e": "Ils louèrent Dieu pour son bienfait (وَحَمِدْنَا اللّٰهَ)."
     },
     {
       "q": "مَاذَا كَانُوا يَفْعَلُونَ حَوْلَ النَّارِ؟",
       "o": [
         "يَتَبَادَلُونَ الْحِكَايَاتِ",
-        "يَقْرَءُونَ الْخَرَائِطَ",
+        "يَقْرَؤُونَ الْخَرَائِطَ",
         "يُعِدُّونَ الطَّعَامَ"
       ],
       "i": "Regarde la sixième phrase.",

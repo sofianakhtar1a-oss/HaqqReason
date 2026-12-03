@@ -26,7 +26,7 @@ export const AR_CONJUGAISON_A: Lecon[] = [
       ],
     },
     defi: [
-      { q: "« J'ai écrit » se dit…", o: ["كَتَبْتُ", "كَتَبَتْ", "كَتَبَ"], i: "Cherche la terminaison ـتُ.", e: "ـتُ (tu) = je ; ـَتْ (tat) = elle ; كَتَبَ sans rien = il." },
+      { q: "« J'ai écrit » se dit…", o: ["كَتَبْتُ", "كَتَبَتْ", "كَتَبَ"], i: "Cherche la terminaison ـتُ.", e: "ـتُ (-tu) = je ; ـَتْ (-at) = elle ; كَتَبَ sans rien = il." },
       { q: "Écris « nous avons écrit » (les harakat sont facultatives).", r: ["كَتَبْنَا", "كتبنا"], i: "La terminaison de « nous » est ـنَا.", e: "كَتَبْنَا : soukoun sur le bâ, puis ـنَا." },
       { q: "Touche le verbe qui dit « elle a écrit ».", p: "*كَتَبَتْ فَاطِمَةُ رِسَالَةً.", i: "Le verbe se termine par un tâ avec soukoun.", e: "كَتَبَتْ : ـَتْ marque « elle »." },
       { q: "« Tu as écrit » (à un garçon) se dit…", o: ["كَتَبْتَ", "كَتَبْتِ", "كَتَبْتُ"], i: "Pour « tu » au masculin, le tâ porte une fatha.", e: "ـتَ = tu (garçon) ; ـتِ = tu (fille) ; ـتُ = je." },
@@ -221,7 +221,7 @@ export const AR_CONJUGAISON_A: Lecon[] = [
     ],
     secret: {
       titre: "Le futur n'est qu'un présent avec un élan",
-      texte: "Ne cherche pas de nouvelle conjugaison : prends le présent de la personne voulue et pose سَـ devant (collé) ou سَوْفَ (séparé). Le verbe garde sa damma finale. Pour la négation du futur, ce n'est plus سَـ qu'on utilise mais لَنْ, qui change la fin du verbe : tu le verras dans la leçon suivante.",
+      texte: "Ne cherche pas de nouvelle conjugaison : prends le présent de la personne voulue et pose سَـ devant (collé) ou سَوْفَ (séparé). Le verbe garde sa damma finale. Pour la négation du futur, ce n'est plus سَـ qu'on utilise mais لَنْ, qui change la fin du verbe : tu le verras dans une leçon suivante.",
       formule: "سَـ + يَكْتُبُ = سَيَكْتُبُ · سَوْفَ + يَكْتُبُ",
     },
   },
@@ -313,8 +313,8 @@ export const AR_CONJUGAISON_A: Lecon[] = [
     demo: {
       legende: { a: "كَانَ (et قَدْ) : la machine à remonter le temps", v: "le verbe de l'action" },
       etapes: [
-        { p: "[a:كَانَ] [v:يَكْتُبُ] الْوَلَدُ كُلَّ يَوْمٍ.", n: "Le garçon écrivait chaque jour : habitude dans le passé." },
-        { p: "[a:كَانَتْ] [v:تَقْرَأُ] فَاطِمَةُ الْكِتَابَ.", n: "Fatima lisait le livre : كَانَ s'accorde en genre (كَانَتْ), le verbe suit." },
+        { p: "[a:كَانَ] الْوَلَدُ [v:يَكْتُبُ] كُلَّ يَوْمٍ.", n: "Le garçon écrivait chaque jour : habitude dans le passé." },
+        { p: "[a:كَانَتْ] فَاطِمَةُ [v:تَقْرَأُ] الْكِتَابَ.", n: "Fatima lisait le livre : كَانَ s'accorde en genre (كَانَتْ), le verbe suit." },
         { p: "[a:كُنْتُ] [v:أَلْعَبُ] فِي الْحَدِيقَةِ.", n: "Je jouais dans le jardin : كُنْتُ est كَانَ conjugué à « je »." },
         { p: "[a:كُنَّا] [v:نَذْهَبُ] إِلَى الْمَسْجِدِ.", n: "Nous allions à la mosquée : كُنَّا est كَانَ à « nous »." },
         { p: "[a:كَانَ] [a:قَدْ] [v:كَتَبَ] الرِّسَالَةَ.", n: "Il avait écrit la lettre : كَانَ قَدْ + accompli." },

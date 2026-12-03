@@ -1835,7 +1835,15 @@
     [
      {
       "ar": "بَقِيَتْ كَنْزَةُ بِلَا حَرَاكٍ وَالْقَلَمُ مُعَلَّقٌ فِي يَدِهَا، وَقَدْ مَلَأَتْ أُذُنَيْهَا أَصْوَاتُ الْمَاضِي كُلُّهَا: «هَذِهِ لَيْسَتْ أَلِفًا»، «تَقِفُ حِينَ تَنْسَيْنَ»، «دَعْهُ».",
-      "fr": "Kenza resta immobile, le calame suspendu dans sa main, les oreilles pleines de toutes les voix du passé : « Ceci n'est pas un alif », « Il se dresse quand tu oublies », « Laisse-le »."
+      "fr": "Kenza resta immobile, le calame suspendu dans sa main, les oreilles pleines de toutes les voix du passé : « Ceci n'est pas un alif », « Il se dresse quand tu oublies », « Laisse-le ».",
+      "g": {
+       "بقيت": [
+        "resta",
+        "بَقِيَ",
+        "v",
+        "rester"
+       ]
+      }
      },
      {
       "ar": "وَمَدَّتْ يَدَهَا، لَا إِلَى الْأَلِفِ، بَلْ إِلَى الْإِسْفَنْجَةِ الْمُبَلَّلَةِ الَّتِي تُوضَعُ عَادَةً بِجَانِبِ الدَّوَاةِ لِمِثْلِ هَذِهِ اللَّحَظَاتِ.",
@@ -1853,7 +1861,7 @@
      },
      {
       "ar": "كَانَ الْمَيْلُ يَقُودُ الْعَيْنَ مِنْ كَلِمَتِهِ إِلَى كَلِمَتِهَا، فَلَا يَبْدُو بَيْنَ الْيَدَيْنِ انْقِطَاعٌ، بَلْ جِسْرٌ يَعْبُرُ عَلَيْهِ الزَّمَنُ.",
-      "fr": "L'inclinaison conduisait l'œil de son mot à elle à son propre mot, de sorte qu'on ne voyait pas de rupture entre les deux mains, mais un pont sur lequel passait le temps."
+      "fr": "L'inclinaison conduisait l'œil du mot du maître à celui de Kenza, de sorte qu'on ne voyait pas de rupture entre les deux mains, mais un pont sur lequel passait le temps."
      },
      {
       "ar": "تَرَكَتِ الْأَلِفَ كَمَا هِيَ، لَا لِأَنَّ الْمُعَلِّمَ عَلَّمَهَا أَنْ تَتْرُكَ، بَلْ لِأَنَّهَا رَأَتْ.",

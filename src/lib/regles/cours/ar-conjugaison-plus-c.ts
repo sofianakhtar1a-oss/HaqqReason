@@ -26,8 +26,8 @@ export const COURS: Record<string, Cours> = {
     francais:
       "En français, le passif garde le même verbe (« vendre ») avec « être » et un participe : la forme du verbe ne dépend pas de sa « faiblesse ». En arabe, la lettre faible se déguise, et il faut savoir quelle lettre revient. Autre piège : sans voyelles, certains passifs se confondent avec l'actif (رَدَّ et رُدَّ s'écrivent tous deux رد), alors que قَالَ et قِيلَ restent distincts à l'écrit (قال, قيل).",
     pieges: [
-      { faux: "[x:بُيِعَ] الْبَيْتُ أَمْسِ.", juste: "[v:بِيعَ] [s:الْبَيْتُ] أَمْسِ.", pourquoi: "Le creux ne garde pas trois lettres au passif : une kasra, puis un yā' long à la place de l'alif." },
-      { faux: "[x:يُدْعَا] الطُّلَّابُ إِلَى الْقَاعَةِ.", juste: "[v:يُدْعَى] [s:الطُّلَّابُ] إِلَى الْقَاعَةِ.", pourquoi: "La dernière lettre du défectueux passif est une alif maqṣūra, écrite sans points." },
+      { faux: "[x:بُيِعَ] الْبَيْتُ أَمْسِ.", juste: "[v:بِيعَ] [s:الْبَيْتُ] أَمْسِ.", pourquoi: "Le creux passif ne se conjugue pas comme un verbe sain : une kasra sur la première lettre, puis un yā' long à la place de l'alif." },
+      { faux: "[x:يُدْعَا] الطُّلَّابُ إِلَى الْقَاعَةِ.", juste: "[v:يُدْعَى] [s:الطُّلَّابُ] إِلَى الْقَاعَةِ.", pourquoi: "La dernière lettre du défectueux passif est un alif maqṣūra, écrit sans points." },
       { faux: "[x:رُدِدَ] الْكِتَابُ إِلَى صَاحِبِهِ.", juste: "[v:رُدَّ] [s:الْكِتَابُ] إِلَى صَاحِبِهِ.", pourquoi: "Au masculin singulier, les deux lettres identiques du sourd se joignent en une chadda." },
       { faux: "[x:أُقَامَ] الْمَعْرِضُ فِي الْمَدِينَةِ.", juste: "[v:أُقِيمَ] [s:الْمَعْرِضُ] فِي الْمَدِينَةِ.", pourquoi: "À l'accompli, le creux passif prend un yā' long, pas un alif ; l'alif est pour l'inaccompli (يُقَامُ)." },
     ],
@@ -135,7 +135,7 @@ export const COURS: Record<string, Cours> = {
     francais:
       "Le français n'a pas d'équivalent : un verbe a toujours « sa » longueur, sans catégorie à part. En arabe, savoir compter les consonnes de la racine permet de choisir la bonne conjugaison. Un quadrilitère se conjugue comme un verbe de forme IV pour son préfixe (يُـ avec damma), mais n'a pas de hamza initial à l'accompli, et il porte un soukoun là où le verbe de forme II porte une chadda.",
     pieges: [
-      { faux: "[x:يَتَرْجِمُ] الْمُعَلِّمُ الْجُمْلَةَ.", juste: "[a:يُ][r:تَرْجِمُ] [s:الْمُعَلِّمُ] الْجُمْلَةَ.", pourquoi: "Le quadrilitère de base prend la damma sur le préfixe : يُتَرْجِمُ, pas يَتَرْجَمُ." },
+      { faux: "[x:يَتَرْجِمُ] الْمُعَلِّمُ الْجُمْلَةَ.", juste: "[a:يُ][r:تَرْجِمُ] [s:الْمُعَلِّمُ] الْجُمْلَةَ.", pourquoi: "Le quadrilitère de base prend la damma sur le préfixe : يُتَرْجِمُ, pas يَتَرْجِمُ." },
       { faux: "[x:تَرْجَمْ] هَذِهِ الْجُمْلَةَ.", juste: "[r:تَرْجِمْ] هَذِهِ الْجُمْلَةَ.", pourquoi: "L'impératif garde la kasra avant la dernière lettre : فَعْلِلْ." },
       { faux: "[x:اِتْرَجَمَ] الطَّالِبُ الْجُمْلَةَ.", juste: "[r:تَرْجَمَ] [s:الطَّالِبُ] الْجُمْلَةَ.", pourquoi: "Le verbe de base n'a rien devant ses quatre lettres : pas d'alif de liaison." },
     ],

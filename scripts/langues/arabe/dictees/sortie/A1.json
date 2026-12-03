@@ -35,7 +35,7 @@
           "fr": "Nous aimons beaucoup notre maison."
         },
         {
-          "ar": "الْأُسْرَةُ هَدِيَّةٌ جَمِيلَةٌ مِنَ اللَّهِ.",
+          "ar": "الْأُسْرَةُ هَدِيَّةٌ جَمِيلَةٌ مِنَ اللّٰهِ.",
           "fr": "La famille est un beau cadeau de Dieu."
         }
       ]
@@ -63,7 +63,7 @@
         },
         {
           "ar": "صَدِيقِي يَقْرَأُ كِتَابًا جَدِيدًا.",
-          "fr": "Mon ami lit un livre nouveau."
+          "fr": "Mon ami lit un nouveau livre."
         },
         {
           "ar": "الْمُعَلِّمُ يَسْأَلُنِي سُؤَالًا سَهْلًا.",
@@ -93,7 +93,7 @@
           "fr": "Dans la maison, il y a quatre pièces."
         },
         {
-          "ar": "الْمَطْبَخُ قَرِيبٌ مِنَ الصَّالَةِ.",
+          "ar": "الْمَطْبَخُ قَرِيبٌ مِنْ غُرْفَةِ الْجُلُوسِ.",
           "fr": "La cuisine est près du salon."
         },
         {
@@ -417,11 +417,11 @@
           "fr": "L'imam récite le Coran d'une belle voix."
         },
         {
-          "ar": "نَسْمَعُ ثُمَّ نَرْكَعُ وَنَسْجُدُ لِلَّهِ.",
+          "ar": "نَسْمَعُ ثُمَّ نَرْكَعُ وَنَسْجُدُ لِلّٰهِ.",
           "fr": "Nous écoutons, puis nous nous inclinons et nous nous prosternons devant Dieu."
         },
         {
-          "ar": "بَعْدَ الصَّلَاةِ نَدْعُو اللَّهَ.",
+          "ar": "بَعْدَ الصَّلَاةِ نَدْعُو اللّٰهَ.",
           "fr": "Après la prière, nous invoquons Dieu."
         },
         {
@@ -460,7 +460,7 @@
           "fr": "Je bois de l'eau et ma sœur boit du lait."
         },
         {
-          "ar": "الْغَدَاءُ لَذِيذٌ وَالْحَمْدُ لِلَّهِ.",
+          "ar": "الْغَدَاءُ لَذِيذٌ وَالْحَمْدُ لِلّٰهِ.",
           "fr": "Le déjeuner est délicieux, louange à Dieu."
         },
         {
@@ -713,8 +713,8 @@
           "fr": "Ramadan est un mois béni."
         },
         {
-          "ar": "نَصُومُ مِنَ الصَّبَاحِ إِلَى الْمَسَاءِ.",
-          "fr": "Nous jeûnons du matin au soir."
+          "ar": "نَصُومُ مِنَ الْفَجْرِ إِلَى الْمَغْرِبِ.",
+          "fr": "Nous jeûnons de l'aube au coucher du soleil."
         },
         {
           "ar": "نُفْطِرُ مَعَ الْأُسْرَةِ عِنْدَ الْغُرُوبِ.",

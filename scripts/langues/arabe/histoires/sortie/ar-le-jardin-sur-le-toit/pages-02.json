@@ -677,38 +677,40 @@
     [
      {
       "ar": "بَعْدَ عَشَرَةِ أَيَّامٍ تَصْعَدُ نُورٌ كَالْعَادَةِ.",
-      "fr": "Après dix jours, Nour monte comme d'habitude.",
-      "g": {}
+      "fr": "Après dix jours, Nour monte comme d'habitude."
      },
      {
       "ar": "فَجْأَةً تَرَى شَيْئًا أَخْضَرَ!",
-      "fr": "Soudain, elle voit quelque chose de vert !",
-      "g": {}
+      "fr": "Soudain, elle voit quelque chose de vert !"
      },
      {
       "ar": "تَصْرُخُ نُورٌ: «جَدَّتِي! جَدَّتِي! تَعَالَيْ!»",
-      "fr": "Nour crie : « Grand-mère ! Grand-mère ! Viens ! »",
-      "g": {}
+      "fr": "Nour crie : « Grand-mère ! Grand-mère ! Viens ! »"
      }
     ],
     [
      {
       "ar": "تَصْعَدُ الْجَدَّةُ بِسُرْعَةٍ.",
-      "fr": "La grand-mère monte vite.",
-      "g": {}
+      "fr": "La grand-mère monte vite."
      },
      {
       "ar": "تَنْظُرُ إِلَى الْأَصِيصِ وَتَضْحَكُ.",
       "fr": "Elle regarde le pot et rit.",
-      "g": {}
+      "g": {
+       "الأصيص": [
+        "le pot",
+        "أَصِيصٌ",
+        "n",
+        "pot"
+       ]
+      }
      },
      {
       "ar": "تَقُولُ: «هَذِهِ نَبْتَةٌ صَغِيرَةٌ يَا نُورُ!»",
-      "fr": "Elle dit : « C'est une petite plante, Nour ! »",
-      "g": {}
+      "fr": "Elle dit : « C'est une petite plante, Nour ! »"
      },
      {
-      "ar": "«مَا شَاءَ اللَّهُ!»",
+      "ar": "«مَا شَاءَ اللّٰهُ!»",
       "fr": "« Quelle merveille ! »",
       "g": {
        "ما": [
@@ -722,28 +724,23 @@
     [
      {
       "ar": "لِلنَّبْتَةِ وَرَقَتَانِ خَضْرَاوَانِ.",
-      "fr": "La plante a deux feuilles vertes.",
-      "g": {}
+      "fr": "La plante a deux feuilles vertes."
      },
      {
       "ar": "تَقِيسُ نُورٌ النَّبْتَةَ بِإِصْبَعِهَا.",
-      "fr": "Nour mesure la plante avec son doigt.",
-      "g": {}
+      "fr": "Nour mesure la plante avec son doigt."
      },
      {
       "ar": "هِيَ صَغِيرَةٌ جِدًّا.",
-      "fr": "Elle est très petite.",
-      "g": {}
+      "fr": "Elle est très petite."
      },
      {
       "ar": "النَّعْنَاعُ أَيْضًا يَنْمُو.",
-      "fr": "La menthe pousse aussi.",
-      "g": {}
+      "fr": "La menthe pousse aussi."
      },
      {
       "ar": "تَقُولُ نُورٌ: «غَدًا تَكْبُرُ!»",
-      "fr": "Nour dit : « Demain, elle grandira ! »",
-      "g": {}
+      "fr": "Nour dit : « Demain, elle grandira ! »"
      }
     ]
    ]
@@ -755,67 +752,55 @@
     [
      {
       "ar": "فِي الْعِمَارَةِ جَارٌ عَجُوزٌ.",
-      "fr": "Dans l'immeuble, il y a un vieux voisin.",
-      "g": {}
+      "fr": "Dans l'immeuble, il y a un vieux voisin."
      },
      {
       "ar": "اِسْمُهُ الْعَمُّ يُوسُفُ.",
-      "fr": "Il s'appelle oncle Youssef.",
-      "g": {}
+      "fr": "Il s'appelle oncle Youssef."
      },
      {
       "ar": "يَسْكُنُ فِي الطَّابِقِ الرَّابِعِ.",
-      "fr": "Il habite au quatrième étage.",
-      "g": {}
+      "fr": "Il habite au quatrième étage."
      }
     ],
     [
      {
       "ar": "يَصْعَدُ الْعَمُّ يُوسُفُ إِلَى السَّطْحِ.",
-      "fr": "Oncle Youssef monte sur le toit.",
-      "g": {}
+      "fr": "Oncle Youssef monte sur le toit."
      },
      {
       "ar": "يَرَى الْحَدِيقَةَ الصَّغِيرَةَ.",
-      "fr": "Il voit le petit jardin.",
-      "g": {}
+      "fr": "Il voit le petit jardin."
      },
      {
       "ar": "يَقُولُ: «صَبَاحُ الْخَيْرِ يَا نُورُ!»",
-      "fr": "Il dit : « Bonjour, Nour ! »",
-      "g": {}
+      "fr": "Il dit : « Bonjour, Nour ! »"
      },
      {
       "ar": "«حَدِيقَتُكِ جَمِيلَةٌ جِدًّا.»",
-      "fr": "« Ton jardin est très beau. »",
-      "g": {}
+      "fr": "« Ton jardin est très beau. »"
      },
      {
       "ar": "تَقُولُ نُورٌ: «شُكْرًا يَا عَمِّي!»",
-      "fr": "Nour dit : « Merci, mon oncle ! »",
-      "g": {}
+      "fr": "Nour dit : « Merci, mon oncle ! »"
      }
     ],
     [
      {
       "ar": "يَقُولُ الْعَمُّ يُوسُفُ: «النَّبَاتَاتُ تُحِبُّ الشَّمْسَ.»",
-      "fr": "Oncle Youssef dit : « Les plantes aiment le soleil. »",
-      "g": {}
+      "fr": "Oncle Youssef dit : « Les plantes aiment le soleil. »"
      },
      {
       "ar": "«وَتُحِبُّ الْمَاءَ فِي الصَّبَاحِ.»",
-      "fr": "« Et elles aiment l'eau le matin. »",
-      "g": {}
+      "fr": "« Et elles aiment l'eau le matin. »"
      },
      {
       "ar": "ثُمَّ يَنْزِلُ وَيَرْجِعُ بِمِجْرَفَةٍ صَغِيرَةٍ.",
-      "fr": "Puis il descend et revient avec une petite pelle.",
-      "g": {}
+      "fr": "Puis il descend et revient avec une petite pelle."
      },
      {
       "ar": "تَأْخُذُ نُورٌ الْمِجْرَفَةَ وَتَقُولُ: «شُكْرًا جَزِيلًا!»",
-      "fr": "Nour prend la pelle et dit : « Merci beaucoup ! »",
-      "g": {}
+      "fr": "Nour prend la pelle et dit : « Merci beaucoup ! »"
      }
     ]
    ]
@@ -827,25 +812,21 @@
     [
      {
       "ar": "فِي الطَّابِقِ الثَّانِي وَلَدَانِ.",
-      "fr": "Au deuxième étage, il y a deux garçons.",
-      "g": {}
+      "fr": "Au deuxième étage, il y a deux garçons."
      },
      {
       "ar": "هُمَا أَخَوَانِ.",
-      "fr": "Ce sont deux frères.",
-      "g": {}
+      "fr": "Ce sont deux frères."
      },
      {
       "ar": "اِسْمُ الْكَبِيرِ كَرِيمٌ، وَاسْمُ الصَّغِيرِ خَالِدٌ.",
-      "fr": "Le grand s'appelle Karim, et le petit s'appelle Khaled.",
-      "g": {}
+      "fr": "Le grand s'appelle Karim, et le petit s'appelle Khaled."
      }
     ],
     [
      {
       "ar": "يَصْعَدُ الْأَخَوَانِ إِلَى السَّطْحِ.",
-      "fr": "Les deux frères montent sur le toit.",
-      "g": {}
+      "fr": "Les deux frères montent sur le toit."
      },
      {
       "ar": "يَقُولُ كَرِيمٌ: «مَا هَذَا؟»",
@@ -860,45 +841,37 @@
      },
      {
       "ar": "تَقُولُ نُورٌ: «هَذِهِ حَدِيقَتِي.»",
-      "fr": "Nour dit : « C'est mon jardin. »",
-      "g": {}
+      "fr": "Nour dit : « C'est mon jardin. »"
      },
      {
       "ar": "يَقُولُ خَالِدٌ: «هَلْ نُسَاعِدُكِ؟»",
-      "fr": "Khaled dit : « On t'aide ? »",
-      "g": {}
+      "fr": "Khaled dit : « On t'aide ? »"
      },
      {
       "ar": "تَقُولُ نُورٌ: «نَعَمْ، شُكْرًا!»",
-      "fr": "Nour dit : « Oui, merci ! »",
-      "g": {}
+      "fr": "Nour dit : « Oui, merci ! »"
      }
     ],
     [
      {
       "ar": "يَحْمِلُ كَرِيمٌ الْمَاءَ.",
-      "fr": "Karim porte l'eau.",
-      "g": {}
+      "fr": "Karim porte l'eau."
      },
      {
       "ar": "يَسْقِي خَالِدٌ النَّعْنَاعَ.",
-      "fr": "Khaled arrose la menthe.",
-      "g": {}
+      "fr": "Khaled arrose la menthe."
      },
      {
       "ar": "تَسْقِي نُورٌ الطَّمَاطِمَ.",
-      "fr": "Nour arrose les tomates.",
-      "g": {}
+      "fr": "Nour arrose les tomates."
      },
      {
       "ar": "هُمْ يَعْمَلُونَ مَعًا.",
-      "fr": "Ils travaillent ensemble.",
-      "g": {}
+      "fr": "Ils travaillent ensemble."
      },
      {
       "ar": "تَقُولُ الْجَدَّةُ: «شُكْرًا يَا أَوْلَادُ!»",
-      "fr": "La grand-mère dit : « Merci, les enfants ! »",
-      "g": {}
+      "fr": "La grand-mère dit : « Merci, les enfants ! »"
      }
     ]
    ]
@@ -910,62 +883,67 @@
     [
      {
       "ar": "جَارَةٌ أُخْرَى تَسْكُنُ فِي الطَّابِقِ الْأَوَّلِ.",
-      "fr": "Une autre voisine habite au premier étage.",
-      "g": {}
+      "fr": "Une autre voisine habite au premier étage."
      },
      {
       "ar": "اِسْمُهَا السَّيِّدَةُ لَيْلَى.",
-      "fr": "Elle s'appelle Madame Layla.",
-      "g": {}
+      "fr": "Elle s'appelle Madame Layla."
      },
      {
       "ar": "عِنْدَهَا نَبَاتَاتٌ كَثِيرَةٌ فِي الشُّرْفَةِ.",
-      "fr": "Elle a beaucoup de plantes sur son balcon.",
-      "g": {}
+      "fr": "Elle a beaucoup de plantes sur son balcon."
      }
     ],
     [
      {
       "ar": "تَصْعَدُ لَيْلَى وَمَعَهَا أَصِيصَانِ.",
       "fr": "Layla monte, avec deux pots.",
-      "g": {}
+      "g": {
+       "أصيصان": [
+        "deux pots",
+        "أَصِيصٌ",
+        "n",
+        "pot"
+       ]
+      }
      },
      {
       "ar": "تَقُولُ: «هَذَا رَيْحَانٌ، وَهَذِهِ وَرْدَةٌ.»",
-      "fr": "Elle dit : « Voici du basilic, et voici une rose. »",
-      "g": {}
+      "fr": "Elle dit : « Voici du basilic, et voici une rose. »"
      },
      {
       "ar": "«الْوَرْدَةُ حَمْرَاءُ وَجَمِيلَةٌ.»",
-      "fr": "« La rose est rouge et belle. »",
-      "g": {}
+      "fr": "« La rose est rouge et belle. »"
      },
      {
       "ar": "تَقُولُ نُورٌ: «شُكْرًا يَا خَالَتِي!»",
-      "fr": "Nour dit : « Merci, tata ! »",
-      "g": {}
+      "fr": "Nour dit : « Merci, tata ! »"
      }
     ],
     [
      {
       "ar": "تَضَعُ نُورٌ الْأَصِيصَيْنِ تَحْتَ الشَّمْسِ.",
       "fr": "Nour met les deux pots au soleil.",
-      "g": {}
+      "g": {
+       "الأصيصين": [
+        "les deux pots",
+        "أَصِيصٌ",
+        "n",
+        "pot"
+       ]
+      }
      },
      {
       "ar": "الْآنَ السَّطْحُ أَخْضَرُ وَجَمِيلٌ.",
-      "fr": "Maintenant, le toit est vert et beau.",
-      "g": {}
+      "fr": "Maintenant, le toit est vert et beau."
      },
      {
       "ar": "فِيهِ نَعْنَاعٌ وَطَمَاطِمُ وَرَيْحَانٌ وَوَرْدَةٌ.",
-      "fr": "Il y a de la menthe, des tomates, du basilic et une rose.",
-      "g": {}
+      "fr": "Il y a de la menthe, des tomates, du basilic et une rose."
      },
      {
       "ar": "تَقُولُ الْجَدَّةُ: «هَذِهِ حَدِيقَةٌ حَقِيقِيَّةٌ!»",
-      "fr": "La grand-mère dit : « Ça, c'est un vrai jardin ! »",
-      "g": {}
+      "fr": "La grand-mère dit : « Ça, c'est un vrai jardin ! »"
      }
     ]
    ]

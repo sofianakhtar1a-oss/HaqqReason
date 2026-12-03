@@ -747,8 +747,16 @@
             "fr": "Le puits est de nouveau plein !"
           },
           {
-            "ar": "يَقُولُ الْأَطْفَالُ: «الْحَمْدُ لِلَّهِ!»",
-            "fr": "Les enfants disent : « Louange à Dieu ! »"
+            "ar": "يَقُولُ الْأَطْفَالُ: «الْحَمْدُ لِلّٰهِ!»",
+            "fr": "Les enfants disent : « Louange à Dieu ! »",
+            "g": {
+              "لله": [
+                "à Dieu",
+                "لِلّٰهِ",
+                "r",
+                "à Dieu"
+              ]
+            }
           }
         ]
       ]

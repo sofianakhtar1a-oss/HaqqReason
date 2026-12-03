@@ -16,7 +16,7 @@
           "fr": "nourriture",
           "role": "khabar",
           "racine": "غذو",
-          "note": "prédicat au nominatif, premier terme d'une annexion (إِضَافَة)"
+          "note": "prédicat au nominatif, premier terme d'une annexion (إِضَافَةٌ)"
         },
         {
           "ar": "الْعَقْلِ",
@@ -212,7 +212,7 @@
           "fr": "le lecteur",
           "role": "mubtada",
           "racine": "قرأ",
-          "note": "فَ (donc, or) + nom d'agent (فَاعِل), nominatif"
+          "note": "فَ (donc, or) + nom d'agent (فَاعِلٌ), nominatif"
         },
         {
           "ar": "الْحَقِيقِيُّ",
@@ -457,7 +457,7 @@
           "fr": "une table (garnie)",
           "role": "majrour",
           "racine": "ميد",
-          "note": "génitif indéfini (tanwīn kasra) ; le hamza s'écrit sur le يَاء"
+          "note": "génitif indéfini (tanwīn kasra) ; la hamza s'écrit sur le يَاء"
         },
         {
           "ar": "لَا",
@@ -474,7 +474,7 @@
           "note": "inaccompli féminin ; verbe qui qualifie مَائِدَة"
         }
       ],
-      "remarque": "فَقَدْ introduit la conséquence d'une proposition conditionnelle déjà « tombée » ; مِنْ après حَرَمَ marque ce dont on est privé."
+      "remarque": "فَقَدْ introduit la réponse à la condition (فَمَنْ لَمْ يَقْرَأْ) ; مِنْ après حَرَمَ marque ce dont on est privé."
     }
   ],
   "questions": [

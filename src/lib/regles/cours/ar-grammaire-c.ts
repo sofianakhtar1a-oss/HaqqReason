@@ -4,7 +4,7 @@ import type { Cours } from "../types";
 export const COURS: Record<string, Cours> = {
   "ar-cinq-noms": {
     regle:
-      "Cinq noms, appelés الْأَسْمَاءُ الْخَمْسَةُ (les cinq noms), ont une déclinaison à part quand ils sont annexés à un nom ou à un pronom (sauf « mon ») : أَبٌ (père), أَخٌ (frère), حَمٌ (beau-parent), فَمٌ (bouche, qui devient فُو) et ذُو (possesseur de). Au lieu de la damma, de la fatha et de la kasra, la dernière lettre devient une voyelle longue : ـُو au nominatif, ـَا à l'accusatif, ـِي au génitif. Il n'y a jamais de tanwîn devant un nom annexé. Le nom du cas se lit donc dans la lettre finale.",
+      "Cinq noms, appelés الْأَسْمَاءُ الْخَمْسَةُ (les cinq noms), ont une déclinaison à part quand ils sont annexés à un nom ou à un pronom (sauf « mon ») : أَبٌ (père), أَخٌ (frère), حَمٌ (beau-parent), فَمٌ (bouche, qui devient فُو) et ذُو (possesseur de). Au lieu de la damma, de la fatha et de la kasra, la dernière lettre devient une voyelle longue : ـُو au nominatif, ـَا à l'accusatif, ـِي au génitif. Il n'y a jamais de tanwîn devant un nom annexé. Cette déclinaison ne vaut qu'au singulier (le pluriel est ordinaire : آبَاءٌ, إِخْوَةٌ). Le cas se lit donc dans la lettre finale.",
     forme: [
       { nom: "Nominatif", modele: "nom + ـُو + complément au génitif", exemple: "[n:أَبُ][t:و] [c:مُحَمَّدٍ]" },
       { nom: "Accusatif", modele: "nom + ـَا + complément au génitif", exemple: "[n:أَبَ][t:ا] [c:مُحَمَّدٍ]" },
@@ -14,7 +14,7 @@ export const COURS: Record<string, Cours> = {
     usages: [
       { quand: "Le père ou le frère de quelqu'un, sujet", en: "[v:جَاءَ] [n:أَخُ][t:و] [c:خَالِدٍ].", fr: "Le frère de Khalid est venu." },
       { quand: "Complément d'objet", en: "[v:رَأَيْتُ] [n:أَبَ][t:ا] [c:سَعِيدٍ].", fr: "J'ai vu le père de Saïd." },
-      { quand: "Après une préposition", en: "[v:سَلَّمْتُ] عَلَى [n:أَخِ][t:ي] [c:عَلِيٍّ].", fr: "J'ai salué le frère de Ali." },
+      { quand: "Après une préposition", en: "[v:سَلَّمْتُ] عَلَى [n:أَخِ][t:ي] [c:عَلِيٍّ].", fr: "J'ai salué le frère d'Ali." },
       { quand: "Qui possède une qualité (ذُو)", en: "هُوَ رَجُلٌ [n:ذُ][t:و] [c:عِلْمٍ].", fr: "C'est un homme de science." },
       { quand: "La bouche avec un pronom", en: "[v:فَتَحَ] الطِّفْلُ [n:فَ][t:ا][o:هُ].", fr: "L'enfant a ouvert la bouche." },
     ],
@@ -22,7 +22,7 @@ export const COURS: Record<string, Cours> = {
       "En français, « père » et « frère » ne changent jamais, quel que soit leur rôle. En arabe, ces cinq noms gardent une trace du rôle dans leur lettre finale, mais seulement quand ils sont annexés. ذُو n'existe que de cette façon : on l'emploie à la place de « de » dans « un homme de savoir ». Le piège est donc d'écrire أَبٌ avec tanwîn devant un nom annexé, ou d'appliquer la règle à « mon père » (أَبِي), qui ne change pas.",
     pieges: [
       { faux: "[x:رَأَيْتُ أَبُو خَالِدٍ]", juste: "[v:رَأَيْتُ] [n:أَبَ][t:ا] [c:خَالِدٍ]", pourquoi: "Complément d'objet : accusatif, donc ـَا." },
-      { faux: "[x:هَذَا أَبٌ خَالِدٍ]", juste: "هَذَا [n:أَبُ][t:و] [c:خَالِدٍ]", pourquoi: "Un nom annexé n'a pas de tanwîn : on met la voyelle longue." },
+      { faux: "[x:هٰذَا أَبٌ خَالِدٍ]", juste: "هٰذَا [n:أَبُ][t:و] [c:خَالِدٍ]", pourquoi: "Un nom annexé n'a pas de tanwîn : on met la voyelle longue." },
       { faux: "[x:جَاءَ أَبُوي]", juste: "[v:جَاءَ] [n:أَبِ][o:ي]", pourquoi: "Avec « mon » (ـِي), le mot ne varie plus : on écrit toujours أَبِي." },
     ],
     retenir: "Annexés, أَبٌ, أَخٌ, حَمٌ, فُو et ذُو prennent ـُو au nominatif, ـَا à l'accusatif et ـِي au génitif.",
@@ -81,10 +81,10 @@ export const COURS: Record<string, Cours> = {
 
   "ar-vocatif": {
     regle:
-      "L'appel (النِّدَاءُ) se fait avec la particule يَا. L'appelé seul (un nom propre) prend la damma sans tanwîn : يَا خَالِدُ. Si l'appelé est annexé à un autre mot, il est à l'accusatif : يَا عَبْدَ اللَّهِ. Un nom avec الْـ ne s'appelle pas directement : on utilise un mot-pont, أَيُّهَا au masculin et أَيَّتُهَا au féminin, et le nom suit au nominatif : يَا أَيُّهَا الطَّالِبُ.",
+      "L'appel (النِّدَاءُ) se fait avec la particule يَا. L'appelé seul (un nom propre) prend la damma sans tanwîn : يَا خَالِدُ. Si l'appelé est annexé à un autre mot, il est à l'accusatif : يَا عَبْدَ اللّٰهِ. Un nom avec الْـ ne s'appelle pas directement : on utilise un mot-pont, أَيُّهَا au masculin et أَيَّتُهَا au féminin, et le nom suit au nominatif : يَا أَيُّهَا الطَّالِبُ.",
     forme: [
       { nom: "Appelé seul", modele: "يَا + nom sans tanwîn, damma", exemple: "[a:يَا] [n:خَالِدُ]" },
-      { nom: "Appelé annexé", modele: "يَا + nom à l'accusatif + complément au génitif", exemple: "[a:يَا] [c:عَبْدَ] اللَّهِ" },
+      { nom: "Appelé annexé", modele: "يَا + nom à l'accusatif + complément au génitif", exemple: "[a:يَا] [c:عَبْدَ] اللّٰهِ" },
       { nom: "Nom avec الْـ (masculin)", modele: "يَا + أَيُّهَا + nom au nominatif", exemple: "[a:يَا] [k:أَيُّهَا] [j:الطَّالِبُ]" },
       { nom: "Nom avec الْـ (féminin)", modele: "يَا + أَيَّتُهَا + nom au nominatif", exemple: "[a:يَا] [k:أَيَّتُهَا] [j:الطَّالِبَةُ]" },
     ],
@@ -99,7 +99,7 @@ export const COURS: Record<string, Cours> = {
       "Le français appelle avec « ô » ou simplement le nom. L'arabe fait varier le nom appelé : la damma sans tanwîn, ou l'accusatif s'il est annexé. Le piège est de mettre le tanwîn sur l'appelé (يَا خَالِدٌ) ou de dire يَا الطَّالِبُ sans mot-pont.",
     pieges: [
       { faux: "[x:يَا خَالِدٌ]", juste: "[a:يَا] [n:خَالِدُ]", pourquoi: "L'appelé seul porte la damma sans tanwîn." },
-      { faux: "[x:يَا عَبْدُ اللَّهِ]", juste: "[a:يَا] [c:عَبْدَ] اللَّهِ", pourquoi: "L'appelé annexé est à l'accusatif." },
+      { faux: "[x:يَا عَبْدُ اللّٰهِ]", juste: "[a:يَا] [c:عَبْدَ] اللّٰهِ", pourquoi: "L'appelé annexé est à l'accusatif." },
       { faux: "[x:يَا الطَّالِبُ]", juste: "[a:يَا] [k:أَيُّهَا] [j:الطَّالِبُ]", pourquoi: "Un nom avec الْـ s'appelle avec أَيُّهَا." },
     ],
     retenir: "Seul : damma sans tanwîn ; annexé : accusatif ; avec الْـ : أَيُّهَا ou أَيَّتُهَا.",
@@ -107,7 +107,7 @@ export const COURS: Record<string, Cours> = {
 
   "ar-tawabi": {
     regle:
-      "Les suivants (التَّوَابِعُ) sont les mots qui copient le cas du mot qui précède. Il y en a quatre, avec l'épithète déjà vue ; ici, on retient trois. L'apposition (بَدَلٌ) précise ou remplace le mot précédent (أَخُوكَ خَالِدٌ). Le renforcement (تَوْكِيدٌ) insiste, avec نَفْسٌ, عَيْنٌ ou كُلٌّ suivis d'un pronom qui reprend le mot renforcé. La coordination (عَطْفٌ) ajoute un mot avec وَ, فَ, ثُمَّ, أَوْ, لَكِنْ, بَلْ.",
+      "Les suivants (التَّوَابِعُ) sont les mots qui copient le cas du mot qui précède. Il y en a quatre, avec l'épithète déjà vue ; ici, on retient trois. L'apposition (بَدَلٌ) précise ou remplace le mot précédent (أَخُوكَ خَالِدٌ). Le renforcement (تَوْكِيدٌ) insiste, avec نَفْسٌ, عَيْنٌ ou كُلٌّ suivis d'un pronom qui reprend le mot renforcé. La coordination (عَطْفٌ) ajoute un mot avec وَ, فَ, ثُمَّ, أَوْ, لٰكِنْ, بَلْ.",
     forme: [
       { nom: "Apposition", modele: "mot + précision au même cas", exemple: "[n:أَخَاكَ] [c:خَالِدًا]" },
       { nom: "Renforcement", modele: "mot + نَفْسٌ / عَيْنٌ + pronom, même cas", exemple: "[n:الْمُدِيرَ] [c:نَفْسَهُ]" },
@@ -132,7 +132,7 @@ export const COURS: Record<string, Cours> = {
 
   "ar-la-absolue": {
     regle:
-      "لَا de la négation absolue (لَا النَّافِيَةُ لِلْجِنْسِ) nie tout un genre : لَا رَجُلَ فِي الْبَيْتِ (aucun homme). Le nom qui le suit est indéfini ; il est construit sur la fatha et n'a pas de tanwîn. Si le nom est annexé, il prend l'accusatif (لَا صَاحِبَ مَتْجَرٍ) ; le duel et le pluriel masculin sain se construisent sur ـَيْنِ et ـِينَ. Le prédicat est au nominatif, ou sous-entendu quand il est évident.",
+      "لَا de la négation absolue (لَا النَّافِيَةُ لِلْجِنْسِ) nie tout un genre : لَا رَجُلَ فِي الْبَيْتِ (aucun homme). Le nom qui le suit est indéfini ; il est construit sur la fatha et n'a pas de tanwîn. Si le nom est annexé, il prend l'accusatif (لَا صَاحِبَ مَتْجَرٍ) ; le duel et le pluriel masculin sain se construisent sur ـَيْنِ et ـِينَ, et le pluriel féminin sain sur la kasra (لَا مُعَلِّمَاتِ). Le prédicat est au nominatif, ou sous-entendu quand il est évident.",
     forme: [
       { nom: "Singulier", modele: "لَا + nom indéfini sur la fatha, sans tanwîn", exemple: "[a:لَا] [n:رَجُلَ] فِي الْبَيْتِ" },
       { nom: "Pluriel irrégulier", modele: "لَا + pluriel irrégulier sur la fatha", exemple: "[a:لَا] [n:طُلَّابَ] فِي الْفَصْلِ" },
@@ -140,7 +140,7 @@ export const COURS: Record<string, Cours> = {
       { nom: "Pluriel sain", modele: "لَا + pluriel masculin sain sur ـِينَ", exemple: "[a:لَا] [n:مُعَلِّمِينَ] فِي الْغُرْفَةِ" },
     ],
     usages: [
-      { quand: "Aucun doute", en: "[a:لَا] [n:شَكَّ] فِي ذَلِكَ.", fr: "Il n'y a aucun doute à ce sujet." },
+      { quand: "Aucun doute", en: "[a:لَا] [n:شَكَّ] فِي ذٰلِكَ.", fr: "Il n'y a aucun doute à ce sujet." },
       { quand: "Il faut absolument", en: "[a:لَا] [n:بُدَّ] مِنَ الصَّبْرِ.", fr: "Il faut de la patience." },
       { quand: "Pas de chambre", en: "[a:لَا] [n:غُرْفَةَ] فَارِغَةٌ فِي الْفُنْدُقِ.", fr: "Aucune chambre n'est libre dans l'hôtel." },
       { quand: "Aucun élève", en: "[a:لَا] [n:طَالِبَ] فِي الْفَصْلِ.", fr: "Il n'y a aucun élève dans la classe." },
@@ -226,24 +226,24 @@ export const COURS: Record<string, Cours> = {
 
   "ar-serment": {
     regle:
-      "Le serment (الْقَسَمُ) s'exprime avec une particule suivie du nom jure, au génitif : وَ (وَاللَّهِ), تَ (تَاللَّهِ, seulement avec اللَّهِ) ou بِ (بِاللَّهِ). La phrase qui répond (جَوَابُ الْقَسَمِ) porte une marque : لَـ + nûn d'insistance avec shadda pour le futur positif (لَأَجْتَهِدَنَّ), لَقَدْ pour le passé positif, مَا pour la négation du passé, لَا pour celle du présent. On ne jure que par Allah.",
+      "Le serment (الْقَسَمُ) s'exprime avec une particule suivie du nom juré, au génitif : وَ (وَاللّٰهِ), تَ (تَاللّٰهِ, seulement avec اللّٰهِ) ou بِ (بِاللّٰهِ). La phrase qui répond (جَوَابُ الْقَسَمِ) porte une marque : لَـ + nûn d'insistance avec shadda pour le futur positif (لَأَجْتَهِدَنَّ), لَقَدْ pour le passé positif, مَا pour la négation du passé, لَا pour celle du présent. On ne jure que par Allah.",
     forme: [
-      { nom: "Futur positif", modele: "serment + لَـ + inaccompli + ـَنَّ", exemple: "[a:وَ][n:اللَّهِ] [p:لَ][v:أَجْتَهِدَ][t:نَّ]" },
-      { nom: "Passé positif", modele: "serment + لَقَدْ + accompli", exemple: "[a:وَ][n:اللَّهِ] [p:لَقَدْ] [v:نَجَحْتُ]" },
-      { nom: "Passé négatif", modele: "serment + مَا + accompli", exemple: "[a:وَ][n:اللَّهِ] [k:مَا] [v:كَذَبْتُ]" },
-      { nom: "Présent négatif", modele: "serment + لَا + inaccompli", exemple: "[a:وَ][n:اللَّهِ] [k:لَا] [v:أَكْذِبُ]" },
+      { nom: "Futur positif", modele: "serment + لَـ + inaccompli + ـَنَّ", exemple: "[a:وَ][n:اللّٰهِ] [p:لَ][v:أَجْتَهِدَ][t:نَّ]" },
+      { nom: "Passé positif", modele: "serment + لَقَدْ + accompli", exemple: "[a:وَ][n:اللّٰهِ] [p:لَقَدْ] [v:نَجَحْتُ]" },
+      { nom: "Passé négatif", modele: "serment + مَا + accompli", exemple: "[a:وَ][n:اللّٰهِ] [k:مَا] [v:كَذَبْتُ]" },
+      { nom: "Présent négatif", modele: "serment + لَا + inaccompli", exemple: "[a:وَ][n:اللّٰهِ] [k:لَا] [v:أَكْذِبُ]" },
     ],
     usages: [
-      { quand: "S'engager à l'avenir", en: "[a:وَ][n:اللَّهِ] [p:لَ][v:أَصْبِرَ][t:نَّ].", fr: "Par Allah, je serai patient." },
-      { quand: "Affirmer le passé", en: "[a:وَ][n:اللَّهِ] [p:لَقَدْ] [v:نَجَحْتُ].", fr: "Par Allah, j'ai bel et bien réussi." },
-      { quand: "Nier le passé", en: "[a:وَ][n:اللَّهِ] [k:مَا] [v:كَذَبْتُ].", fr: "Par Allah, je n'ai pas menti." },
-      { quand: "Nier l'avenir", en: "[a:تَ][n:اللَّهِ] [k:لَا] [v:أَكْذِبُ].", fr: "Par Allah, je ne mens pas." },
+      { quand: "S'engager à l'avenir", en: "[a:وَ][n:اللّٰهِ] [p:لَ][v:أَصْبِرَ][t:نَّ].", fr: "Par Allah, je serai patient." },
+      { quand: "Affirmer le passé", en: "[a:وَ][n:اللّٰهِ] [p:لَقَدْ] [v:نَجَحْتُ].", fr: "Par Allah, j'ai bel et bien réussi." },
+      { quand: "Nier le passé", en: "[a:وَ][n:اللّٰهِ] [k:مَا] [v:كَذَبْتُ].", fr: "Par Allah, je n'ai pas menti." },
+      { quand: "Nier l'avenir", en: "[a:تَ][n:اللّٰهِ] [k:لَا] [v:أَكْذِبُ].", fr: "Par Allah, je ne mentirai pas." },
     ],
     francais:
-      "En français, « par Dieu » ouvre la phrase et le reste ne change pas. En arabe, la réponse porte une marque précise. Le piège est de répondre sans marque (وَاللَّهِ أَصْبِرُ) ou de nier le passé avec لَا au lieu de مَا.",
+      "En français, « par Dieu » ouvre la phrase et le reste ne change pas. En arabe, la réponse porte une marque précise. Le piège est de répondre sans marque (وَاللّٰهِ أَصْبِرُ) ou de nier le passé avec لَا au lieu de مَا.",
     pieges: [
-      { faux: "[x:وَاللَّهِ أَصْبِرُ]", juste: "[a:وَ][n:اللَّهِ] [p:لَ][v:أَصْبِرَ][t:نَّ]", pourquoi: "Le futur positif demande لَـ et la nûn d'insistance." },
-      { faux: "[x:وَاللَّهِ لَا كَذَبْتُ]", juste: "[a:وَ][n:اللَّهِ] [k:مَا] [v:كَذَبْتُ]", pourquoi: "Passé négatif : مَا." },
+      { faux: "[x:وَاللّٰهِ أَصْبِرُ]", juste: "[a:وَ][n:اللّٰهِ] [p:لَ][v:أَصْبِرَ][t:نَّ]", pourquoi: "Le futur positif demande لَـ et la nûn d'insistance." },
+      { faux: "[x:وَاللّٰهِ لَا كَذَبْتُ]", juste: "[a:وَ][n:اللّٰهِ] [k:مَا] [v:كَذَبْتُ]", pourquoi: "Passé négatif : مَا." },
     ],
     retenir: "Une réponse de serment porte toujours sa marque : لَـ + nûn, لَقَدْ, مَا ou لَا.",
   },

@@ -132,7 +132,7 @@
   },
   {
    "d": 3,
-   "q": "Touche le verbe au passif.",
+   "q": "Touche le verbe passif à l'inaccompli (le premier est à l'accompli).",
    "p": "فُتِحَ الْمَتْجَرُ، وَالْخُبْزُ *يُبَاعُ فِيهِ.",
    "i": "Cherche la damma sur le préfixe يُـ.",
    "e": "يُبَاعُ est au passif ; فُتِحَ l'est aussi, mais il est à l'accompli : ici on cherche l'inaccompli."
@@ -718,8 +718,7 @@
    "q": "Écris « il n'est pas venu » : لَمْ ___ (جَاءَ).",
    "r": [
     "يَجِئْ",
-    "يجئ",
-    "يجيء"
+    "يجئ"
    ],
    "i": "Apocopé de يَجِيءُ.",
    "e": "لَمْ يَجِئْ."
@@ -763,8 +762,7 @@
    "q": "Écris l'impératif de جَاءَ : « viens ! ».",
    "r": [
     "جِئْ",
-    "جئ",
-    "جيء"
+    "جئ"
    ],
    "i": "Il suit l'apocopé de يَجِيءُ.",
    "e": "جِئْ."

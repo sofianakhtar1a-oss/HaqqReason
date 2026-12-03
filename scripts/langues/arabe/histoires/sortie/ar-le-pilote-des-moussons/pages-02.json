@@ -1430,7 +1430,15 @@
      },
      {
       "ar": "«ثُمَّ تَعُدُّ الْعُقَدَ، فَكُلُّ عُقْدَةٍ تُعْطِيكَ ارْتِفَاعَ النَّجْمِ فَوْقَ الْأُفُقِ. وَمِنْ هَذَا الِارْتِفَاعِ تَعْرِفُ مَوْقِعَكَ بَيْنَ الشَّمَالِ وَالْجَنُوبِ.»",
-      "fr": "« Ensuite tu comptes les nœuds : chaque nœud te donne la hauteur de l'étoile au-dessus de l'horizon. Et, grâce à cette hauteur, tu sais où tu te trouves entre le nord et le sud. »"
+      "fr": "« Ensuite tu comptes les nœuds : chaque nœud te donne la hauteur de l'étoile au-dessus de l'horizon. Et, grâce à cette hauteur, tu sais où tu te trouves entre le nord et le sud. »",
+      "g": {
+       "تعد": [
+        "tu comptes",
+        "عَدَّ",
+        "v",
+        "compter"
+       ]
+      }
      }
     ]
    ],
@@ -1479,6 +1487,12 @@
         "إِنْ",
         "c",
         "si"
+       ],
+       "يعد": [
+        "revenir",
+        "عَادَ",
+        "v",
+        "revenir"
        ]
       }
      },

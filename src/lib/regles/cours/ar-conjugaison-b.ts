@@ -138,7 +138,7 @@ export const COURS: Record<string, Cours> = {
     forme: [
       { nom: "Inaccompli (il)", modele: "يَ + أْ + radicales", exemple: "[s:الْوَلَدُ] [a:يَ][r:أْكُلُ] الْخُبْزَ." },
       { nom: "Inaccompli (je)", modele: "أَ + أْ → آ", exemple: "[o:أَنَا] [a:آ][r:كُلُ] الْخُبْزَ." },
-      { nom: "Impératif de أَكَلَ", modele: "كُلْ", exemple: "[v:كُلْ] [k:يَا] [s:وَلَدُ] الْخُبْزَ." },
+      { nom: "Impératif de أَكَلَ", modele: "كُلْ", exemple: "[v:كُلْ] [k:يَا] [s:وَلَدُ]." },
       { nom: "Impératif de أَخَذَ", modele: "خُذْ", exemple: "[v:خُذْ] [n:كِتَابَكَ]." },
       { nom: "Impératif de قَرَأَ", modele: "اِقْرَأْ", exemple: "[v:اِقْرَأِ] [n:الْقِصَّةَ]." },
     ],
@@ -149,7 +149,7 @@ export const COURS: Record<string, Cours> = {
       { quand: "Ordonner à quelqu'un de prendre", en: "[v:خُذِ] الْقَلَمَ [k:مِنْ] هُنَا.", fr: "Prends le stylo d'ici." },
     ],
     francais:
-      "En français, « manger » et « prendre » donnent « mange ! » et « prends ! » sans rien de spécial : en arabe, كُلْ et خُذْ sont de même plus courts que le verbe, car le hamza initial tombe. Pour tout le reste, le hamza est un consonne ordinaire.",
+      "En français, « manger » et « prendre » donnent « mange ! » et « prends ! » sans rien de spécial : en arabe aussi, كُلْ et خُذْ sont plus courts que le verbe, car le hamza initial tombe. Pour tout le reste, le hamza est une consonne ordinaire.",
     pieges: [
       { faux: "[x:أُكُلْ] الْخُبْزَ.", juste: "[v:كُلِ] الْخُبْزَ.", pourquoi: "À l'impératif de أَكَلَ, le hamza tombe : كُلْ." },
       { faux: "[o:أَنَا] [x:أَأْكُلُ] الْخُبْزَ.", juste: "[o:أَنَا] [a:آ][r:كُلُ] الْخُبْزَ.", pourquoi: "Les deux hamzas se fondent en un alif madda." },
@@ -160,7 +160,7 @@ export const COURS: Record<string, Cours> = {
 
   "ar-verbe-assimile": {
     regle:
-      "Un verbe assimilé a un wâw pour 1re radicale : وَصَلَ, وَجَدَ, وَضَعَ, وَقَفَ. À l'accompli, il se conjugue comme un verbe sain. À l'inaccompli et à l'impératif, le wâw tombe : يَصِلُ, يَجِدُ, يَضَعُ ; صِلْ, جِدْ, ضَعْ, قِفْ. La voyelle de la 2e radicale est presque toujours une kasra (يَصِلُ) ; avec une lettre gutturale en dernière position, c'est une fatha (يَضَعُ, يَدَعُ). Le maṣdar peut garder le wâw (وُصُولٌ) ou le perdre (عِدَةٌ).",
+      "Un verbe assimilé a un wâw pour 1re radicale : وَصَلَ, وَجَدَ, وَضَعَ, وَقَفَ. À l'accompli, il se conjugue comme un verbe sain. À l'inaccompli et à l'impératif, le wâw tombe : يَصِلُ, يَجِدُ, يَضَعُ ; صِلْ, جِدْ, ضَعْ, قِفْ. La voyelle de la 2e radicale est le plus souvent une kasra (يَصِلُ) ; avec une lettre gutturale (ء ه ع ح غ خ) en 2e ou en 3e position, c'est en général une fatha (يَضَعُ, يَدَعُ, يَقَعُ). Le maṣdar peut garder le wâw (وُصُولٌ) ou le perdre (عِدَةٌ).",
     forme: [
       { nom: "Accompli", modele: "وَفَعَلَ", exemple: "[v:وَصَلَ] [s:الْقِطَارُ] إِلَى الْمَحَطَّةِ." },
       { nom: "Inaccompli", modele: "يَ + فِعُ (sans wâw)", exemple: "[s:الْقِطَارُ] [a:يَ][r:صِلُ] غَدًا." },
@@ -185,7 +185,7 @@ export const COURS: Record<string, Cours> = {
 
   "ar-verbe-creux": {
     regle:
-      "Un verbe creux a une lettre faible (wâw ou yâ) comme 2e radicale : قَالَ (ق و ل), بَاعَ (ب ي ع), نَامَ (ن و م). Quand la terminaison ne commence pas par une consonne sans voyelle, l'alif long reste (قَالَ, قَالَتْ, قَالُوا). Quand le verbe prend un soukoun (ـتُ, ـتَ, ـتِ, ـنَا, ـنَ), la voyelle se raccourcit : قُلْتُ, بِعْتُ, نِمْتُ. Cette voyelle courte est une damma pour une racine en wâw, une kasra pour une racine en yâ (ou pour نَامَ). À l'apocopé et à l'impératif, la voyelle longue se raccourcit aussi : لَمْ يَقُلْ, لَمْ يَبِعْ, لَمْ يَنَمْ ; قُلْ, بِعْ, نَمْ.",
+      "Un verbe creux a une lettre faible (wâw ou yâ) comme 2e radicale : قَالَ (ق و ل), بَاعَ (ب ي ع), نَامَ (ن و م). Quand la terminaison ne commence pas par une consonne sans voyelle, l'alif long reste (قَالَ, قَالَتْ, قَالُوا). Quand le verbe prend un soukoun (ـتُ, ـتَ, ـتِ, ـنَا, ـنَ), la voyelle se raccourcit : قُلْتُ, بِعْتُ, نِمْتُ. Cette voyelle courte reprend celle de l'inaccompli : damma pour يَقُولُ (قُلْتُ), kasra pour يَبِيعُ (بِعْتُ) et pour يَنَامُ (نِمْتُ). À l'apocopé et à l'impératif, la voyelle longue se raccourcit aussi : لَمْ يَقُلْ, لَمْ يَبِعْ, لَمْ يَنَمْ ; قُلْ, بِعْ, نَمْ.",
     forme: [
       { nom: "Accompli (il)", modele: "فَالَ", exemple: "[v:قَالَ] [s:الْمُعَلِّمُ] الْحَقَّ." },
       { nom: "Accompli (je)", modele: "فُلْتُ / فِلْتُ", exemple: "[o:أَنَا] [r:قُلْ][t:تُ] الْحَقِيقَةَ." },
@@ -200,7 +200,7 @@ export const COURS: Record<string, Cours> = {
       { quand: "Nier au passé", en: "[a:لَمْ] [a:يَ][r:قُلِ] [s:الْوَلَدُ] شَيْئًا.", fr: "L'enfant n'a rien dit." },
     ],
     francais:
-      "Le français a lui aussi des verbes dont la voyelle change selon la terminaison (je veux, nous voulons). En arabe, la logique est régulière : alif long devant une voyelle, voyelle courte devant un soukoun. Pour savoir quelle voyelle courte, remonte à la racine : wâw → damma, yâ → kasra.",
+      "Le français a lui aussi des verbes dont la voyelle change selon la terminaison (je veux, nous voulons). En arabe, la logique est régulière : alif long devant une voyelle, voyelle courte devant un soukoun. Pour savoir quelle voyelle courte, regarde l'inaccompli : يَقُولُ → damma ; يَبِيعُ et يَنَامُ → kasra.",
     pieges: [
       { faux: "[x:قَالْتُ] الْحَقِيقَةَ.", juste: "[r:قُلْ][t:تُ] الْحَقِيقَةَ.", pourquoi: "Devant ـتُ, l'alif tombe : قُلْتُ." },
       { faux: "[a:لَمْ] [x:يَقُولْ] الْوَلَدُ.", juste: "[a:لَمْ] [a:يَ][r:قُلِ] الْوَلَدُ.", pourquoi: "À l'apocopé, la voyelle longue se raccourcit : لَمْ يَقُلْ." },
@@ -225,7 +225,7 @@ export const COURS: Record<string, Cours> = {
       { quand: "Nier au passé", en: "[a:لَمْ] [a:يَ][r:دْعُ] [s:الْأَبُ] أَحَدًا.", fr: "Le père n'a invité personne." },
     ],
     francais:
-      "L'alif final de دَعَا et رَمَى se prononce de même, mais s'écrit différemment selon la racine (alif pour le wâw, alif maqṣūra pour le yâ). C'est un peu comme les verbes français en -er/-ir : il faut connaître la racine pour retrouver la lettre qui réapparaît.",
+      "L'alif final de دَعَا et رَمَى se prononce de même, mais s'écrit différemment selon la racine (alif pour le wâw, alif maqṣūra pour le yâ). Il faut donc connaître la racine pour retrouver la lettre qui réapparaît devant ـتُ.",
     pieges: [
       { faux: "[a:لَمْ] [x:يَدْعُو] الْأَبُ أَحَدًا.", juste: "[a:لَمْ] [a:يَ][r:دْعُ] الْأَبُ أَحَدًا.", pourquoi: "Après لَمْ, la lettre faible finale tombe : لَمْ يَدْعُ." },
       { faux: "[x:دَعَاتُ] صَدِيقِي.", juste: "[r:دَعَوْ][t:تُ] صَدِيقِي.", pourquoi: "Devant ـتُ, la vraie lettre faible (wâw) réapparaît." },
@@ -251,7 +251,7 @@ export const COURS: Record<string, Cours> = {
       { quand: "Nier au passé", en: "[a:لَمْ] [a:يَ][r:رُدَّ] [s:الطَّالِبُ] الْكِتَابَ.", fr: "L'élève n'a pas rendu le livre." },
     ],
     francais:
-      "La chadda joue le rôle d'un redoublement : مَدَّ est un seul mot court, comme « tendre » en français. Quand on ajoute je, tu, nous, le mot « s'ouvre » et laisse voir les deux lettres : مَدَدْتُ. C'est le seul cas où il faut penser à la racine pour conjuguer.",
+      "La chadda joue le rôle d'un redoublement : مَدَّ est un seul mot court, comme « tendre » en français. Quand on ajoute je, tu, nous, le mot « s'ouvre » et laisse voir les deux lettres : مَدَدْتُ. Ici, il faut penser à la racine pour retrouver les deux lettres.",
     pieges: [
       { faux: "[x:مَدَّتُ] الْحَبْلَ.", juste: "[r:مَدَدْ][t:تُ] الْحَبْلَ.", pourquoi: "Devant ـتُ, il faut séparer les deux lettres avec un soukoun sur la première." },
       { faux: "[a:لَمْ] [x:يَمُدُّ] الْوَلَدُ يَدَهُ.", juste: "[a:لَمْ] [a:يَ][r:مُدَّ] الْوَلَدُ يَدَهُ.", pourquoi: "À l'apocopé, la chadda porte une fatha." },

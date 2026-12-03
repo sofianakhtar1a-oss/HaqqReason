@@ -89,7 +89,7 @@
           "fr": "Ma mère est allée au marché parce que le réfrigérateur était vide."
         },
         {
-          "ar": "اشْتَرَتْ تُفَّاحًا وَبُرْتُقَالًا وَخَضْرَوَاتٍ طَازَجَةً مِنْ بَائِعٍ مَعْرُوفٍ.",
+          "ar": "اشْتَرَتْ تُفَّاحًا وَبُرْتُقَالًا وَخُضْرَوَاتٍ طَازَجَةً مِنْ بَائِعٍ مَعْرُوفٍ.",
           "fr": "Elle a acheté des pommes, des oranges et des légumes frais chez un marchand connu."
         },
         {
@@ -97,7 +97,7 @@
           "fr": "Le marchand lui a dit que les prix avaient augmenté cette semaine."
         },
         {
-          "ar": "فَتَفَاوَضَتْ مَعَهُ طَوِيلًا حَتَّى قَبِلَ أَنْ يُخَفِّضَ الثَّمَنَ.",
+          "ar": "فَسَاوَمَتْهُ طَوِيلًا حَتَّى قَبِلَ أَنْ يُخَفِّضَ الثَّمَنَ.",
           "fr": "Elle a longuement marchandé avec lui jusqu'à ce qu'il accepte de baisser le prix."
         },
         {
@@ -300,7 +300,7 @@
           "fr": "Il a dit que j'avais un rhume et que la maladie n'était pas grave."
         },
         {
-          "ar": "كَتَبَ لِي دَوَاءً يَجِبُ أَنْ أَتَنَاوَلَهُ ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ.",
+          "ar": "وَصَفَ لِي دَوَاءً يَجِبُ أَنْ أَتَنَاوَلَهُ ثَلَاثَ مَرَّاتٍ فِي الْيَوْمِ.",
           "fr": "Il m'a prescrit un médicament que je dois prendre trois fois par jour."
         },
         {
@@ -476,7 +476,7 @@
       "phrases": [
         {
           "ar": "اشْتَرَيْتُ هَاتِفًا ذَكِيًّا جَدِيدًا لِأَنَّ الْقَدِيمَ لَمْ يَعُدْ يَعْمَلُ.",
-          "fr": "J'ai acheté un nouveau téléphone intelligent parce que l'ancien ne fonctionnait plus."
+          "fr": "J'ai acheté un nouveau smartphone parce que l'ancien ne fonctionnait plus."
         },
         {
           "ar": "أَسْتَعْمِلُهُ كُلَّ يَوْمٍ لِأَتَوَاصَلَ مَعَ أَهْلِي وَأَصْدِقَائِي.",
@@ -518,7 +518,7 @@
           "fr": "Ma grand-mère aime m'apprendre comment préparer le couscous."
         },
         {
-          "ar": "أَوَّلًا نَغْسِلُ الْخُضَرَ الَّتِي اشْتَرَيْنَاهَا ثُمَّ نُقَطِّعُهَا قِطَعًا صَغِيرَةً.",
+          "ar": "أَوَّلًا نَغْسِلُ الْخُضْرَوَاتِ الَّتِي اشْتَرَيْنَاهَا ثُمَّ نُقَطِّعُهَا قِطَعًا صَغِيرَةً.",
           "fr": "D'abord nous lavons les légumes que nous avons achetés, puis nous les coupons en petits morceaux."
         },
         {
@@ -566,7 +566,7 @@
         },
         {
           "ar": "جَلَسْنَا عَلَى الْعُشْبِ وَأَكَلْنَا مَا أَحْضَرَتْهُ أُمِّي مِنَ الطَّعَامِ.",
-          "fr": "Nous nous sommes assis sur l'herbe et avons mangé ce que ma mère avait apporté à manger."
+          "fr": "Nous nous sommes assis sur l'herbe et avons mangé ce que ma mère avait apporté comme nourriture."
         },
         {
           "ar": "رَأَيْنَا سِنْجَابًا يَقْفِزُ بَيْنَ الْأَغْصَانِ وَيَحْمِلُ حَبَّةَ جَوْزٍ.",
@@ -644,11 +644,11 @@
         },
         {
           "ar": "رَأَيْنَا سُيُوفًا قَدِيمَةً وَخَرَائِطَ رُسِمَتْ قَبْلَ قُرُونٍ طَوِيلَةٍ.",
-          "fr": "Nous avons vu d'anciennes épées et des cartes dessinées il y a de longs siècles."
+          "fr": "Nous avons vu d'anciennes épées et des cartes dessinées il y a bien des siècles."
         },
         {
           "ar": "وَقَفْتُ طَوِيلًا أَمَامَ مَخْطُوطٍ كُتِبَ بِخَطٍّ جَمِيلٍ.",
-          "fr": "Je suis resté longtemps devant un manuscrit écrit d'une belle calligraphie."
+          "fr": "Je suis resté longtemps devant un manuscrit écrit dans une belle calligraphie."
         },
         {
           "ar": "سَأَلْتُ الْمُرْشِدَ عَنِ الْحِبْرِ الَّذِي اسْتَعْمَلَهُ الْكُتَّابُ.",
@@ -695,7 +695,7 @@
         },
         {
           "ar": "بَعْدَ الظُّهْرِ جَلَسْنَا تَحْتَ الْمِظَلَّةِ نَسْتَمِعُ إِلَى صَوْتِ الْأَمْوَاجِ.",
-          "fr": "Après midi, nous nous sommes assis sous le parasol à écouter le bruit des vagues."
+          "fr": "Dans l'après-midi, nous nous sommes assis sous le parasol à écouter le bruit des vagues."
         },
         {
           "ar": "غَابَتِ الشَّمْسُ فَرَجَعْنَا إِلَى الْبَيْتِ وَقَدِ احْمَرَّتْ وُجُوهُنَا.",
