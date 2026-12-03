@@ -264,7 +264,8 @@ function motUsuel(mot: string, debut: boolean): string {
   // lettre porte une damma (اُكْتُبْ) ; sans quoi une voix lirait الْتَفَتَ comme l'article (« al-tafata »).
   // L'article reste tel quel : son lām est sans voyelle devant une lettre lunaire, la solaire suivante est chaddée.
   const voyelleDeLiaison = () => (g[2]?.m.includes("\u064F") ? "\u064F" : "\u0650");
-  const article = g[1]?.l === "ل" && (g[1].m === "" || g[1].m === SOUKOUN) && !(g[1].m === SOUKOUN && "تثدذرزسشصضطظلن".includes(g[2]?.l ?? "") && !g[2].m.includes(CHADDA));
+  const troisieme = g[2];
+  const article = g[1]?.l === "ل" && (g[1].m === "" || g[1].m === SOUKOUN) && !(g[1].m === SOUKOUN && troisieme !== undefined && "تثدذرزسشصضطظلن".includes(troisieme.l) && !troisieme.m.includes(CHADDA));
   g = g.map((x, i) => {
     if (i > 0 && x.l === "\u0671") return { l: "ا", m: "" };
     if (i !== 0 || (x.l !== "\u0671" && x.l !== "ا")) return x;

@@ -368,6 +368,9 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
     ["الْقَمَرُ", "الْقَمَرُ"],
     ["التَّاجِرُ", "التَّاجِرُ"],
     ["ثُمَّ الْتَفَتَ", "ثُمَّ الْتَفَتَ"],
+    ["قُلْ هُوَ اللَّهُ أَحَدٌ", "قُلْ هُوَ اللَّهُ أَحَدٌ"],
+    ["(كُلْ، خُذْ، مُرْ)", "(كُلْ، خُذْ، مُرْ)"],
+    ["أَلْ", "أَلْ"],
   ];
   for (const [texte, attendu] of usuels) assert.equal(ecritureUsuelle(texte).normalize("NFC"), attendu.normalize("NFC"), texte);
   // La chadda avant la voyelle, dans l'ordre où l'on tape l'arabe.
