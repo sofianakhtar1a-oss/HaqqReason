@@ -552,8 +552,8 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     idee: "Deux familles de quatorze lettres, et quelques cas à connaître : l'article après une voyelle, après بِ et لِ, devant ل, et dans le nom d'Allah.",
     blocs: [
       { titre: "Retenir les deux familles", texte: "Les quatorze lunaires (le lām se prononce) tiennent dans la phrase اِبْغِ حَجَّكَ وَخَفْ عَقِيمَهُ : ا, ب, غ, ح, ج, ك, و, خ, ف, ع, ق, ي, م, ه. Les quatorze solaires (le lām se tait, la lettre se double) sont les premières lettres des mots de طِبْ ثُمَّ صِلْ رُحْمًا تَفُزْ ضِفْ ذَا نِعَمْ دَعْ سُوءَ ظَنٍّ زُرْ شَرِيفًا لِلْكَرَمْ : ط, ث, ص, ر, ت, ض, ذ, ن, د, س, ظ, ز, ش, ل.", exemples: ["الْقَمَرُ", "الشَّمْسُ"] },
-      { titre: "Pourquoi le lām s'efface", texte: "Les lettres solaires se prononcent avec l'avant de la langue, tout près de l'endroit où se dit le lām : il se fond en elles. Les lunaires sortent d'ailleurs (la gorge, les lèvres, le milieu ou le fond de la langue) : le lām reste net." },
-      { titre: "Après une voyelle, l'alif se tait", texte: "Au milieu d'une phrase, l'alif de l'article ne se prononce pas : on enchaîne avec la voyelle d'avant. فِي الْبَيْتِ s'écrit « fī l-bayti » et se dit « fi l-bayti » (le « ī » se raccourcit devant le lām) ; وَالشَّمْسُ se lit « wash-shamsu ».", exemples: ["فِي الْبَيْتِ", "وَالشَّمْسُ", "وَالْقَمَرُ"] },
+      { titre: "Pourquoi le lām s'efface", texte: "La plupart des lettres solaires se prononcent avec le bout ou le devant de la langue, tout près de l'endroit où se dit le lām : il se fond en elles. ش, qui naît au milieu de la langue, s'étale jusque-là : son souffle se répand dans la bouche. Les lunaires sortent plus loin (la gorge, les lèvres, le milieu ou le fond de la langue, comme ج, ي, ك, ق) : le lām reste net." },
+      { titre: "Après une voyelle, l'alif se tait", texte: "Au milieu d'une phrase, l'alif de l'article ne se prononce pas : on enchaîne avec la voyelle d'avant. فِي الْبَيْتِ se translittère « fī l-bayti », mais le « ī » se raccourcit devant le lām : on dit « fi l-bayti ». وَالشَّمْسُ se lit « wash-shamsu ».", exemples: ["فِي الْبَيْتِ", "وَالشَّمْسُ", "وَالْقَمَرُ"] },
       { titre: "Avec بِ et لِ", texte: "La particule بِ (avec) suivie de l'article s'écrit بِالْ : بِالْقَلَمِ « bil-qalami », avec le stylo. La particule لِ (pour) suivie de l'article perd l'alif, même à l'écrit : لِلْبَيْتِ « lil-bayti », pour la maison ; لِلنَّاسِ « lin-nāsi », pour les gens.", exemples: ["بِالْقَلَمِ", "لِلْبَيْتِ", "لِلنَّاسِ"] },
       { titre: "Devant un ل", texte: "Le lām est lui-même solaire : اللَّيْلُ « al-laylu » s'écrit avec deux lām, la chadda sur le second.", exemples: ["اللَّيْلُ", "اللُّغَةُ"] },
       { titre: "Le nom d'Allah", texte: "اللّٰهُ s'écrit avec deux lām, la chadda et un petit alif : « Allāh ». Son lām est lourd après « a » ou « u » (قَالَ اللّٰهُ), léger après « i » (بِسْمِ اللّٰهِ).", exemples: ["اللّٰهُ", "بِسْمِ اللّٰهِ"] },
@@ -707,7 +707,7 @@ export const ETAPES_LECTURE: EtapeLecture[] = [
     idee: "Un long mot n'est qu'une suite de syllabes : coupe-le à chaque voyelle, lis chaque morceau, puis tout d'un trait.",
     blocs: [
       { texte: "يَتَعَلَّمُونَ « ya-ta-ʿal-la-mū-na » (ils apprennent) : chaque consonne avec sa voyelle ouvre une syllabe ; une lettre sans voyelle ou une voyelle longue la ferme ; la chadda ferme une syllabe et ouvre la suivante.", exemples: ["يَتَعَلَّمُونَ", "مُسْتَشْفًى", "اِسْتَقْبَلَ"] },
-      { titre: "Ce qui s'ajoute devant et derrière", texte: "Beaucoup de longs mots sont un mot court avec des ajouts : وَ (et), فَ (alors), بِ (avec), لِ (pour), سَـ (bientôt), الْ (le) devant ; ـهُ (son), ـهَا (sa), ـهُمْ (leur), ـنَا (notre), ـكُمْ (votre) derrière. Repère d'abord le cœur du mot.", exemples: ["وَبِالْقَلَمِ", "كِتَابُهُمْ", "وَسَيَكْتُبُونَهَا"] },
+      { titre: "Ce qui s'ajoute devant et derrière", texte: "Beaucoup de longs mots sont un mot court avec des ajouts : وَ (et), فَ (alors), بِ (avec), لِ (pour), سَـ (bientôt), الْ (le) devant ; ـهُ (son, sa, ses : à lui), ـهَا (son, sa, ses : à elle), ـهُمْ (leur, leurs), ـنَا (notre, nos), ـكُمْ (votre, vos) derrière. Repère d'abord le cœur du mot.", exemples: ["وَبِالْقَلَمِ", "كِتَابُهُمْ", "وَسَيَكْتُبُونَهَا"] },
     ],
     items: (m, h) => {
       const longs = melanger(
@@ -758,7 +758,9 @@ export const serieLecture = (id: string) => `l:ar:${id}`;
 
 /**
  * Les autres fins d'un mot (l'iʿrāb) : الْكِتَابُ → الْكِتَابَ, الْكِتَابِ ; كِتَابٌ → كِتَابٍ, كِتَابًا.
- * L'accusatif indéfini prend un alif d'appui (كِتَابًا), sauf après ة et ء (مَدْرَسَةً, سَمَاءً).
+ * L'accusatif indéfini prend un alif d'appui (كِتَابًا), sauf après ة, ى, une hamza sur alif (مَبْدَأً)
+ * et un ء précédé d'un alif (سَمَاءً). Après un ء précédé d'une autre lettre, l'alif s'écrit : la hamza
+ * reste sur la ligne après une lettre qui ne se lie pas (جُزْءًا), elle monte sur une dent sinon (شَيْئًا).
  */
 export function autresFins(mot: string): string[] {
   const fin = mot.normalize("NFC").match(/^(.*?)([\u064B-\u0652]+)(ا?)$/u);
@@ -769,14 +771,21 @@ export function autresFins(mot: string): string[] {
   const famille = [TANWINS, BREVES_FIN].find((f) => f.some((x) => signes.includes(x)));
   if (!famille || !corps) return [];
   const actuelle = famille.find((x) => signes.includes(x))!;
-  const derniere = sansHarakat(corps).slice(-1);
+  const nu = sansHarakat(corps);
+  const derniere = nu.slice(-1);
+  const avant = nu.slice(-2, -1);
   return famille
     .filter((x) => x !== actuelle)
     .map((x) => {
-      const appui = x === TANWIN_A && !"ةءى".includes(derniere) ? "ا" : "";
-      return (corps + signes.replace(actuelle, x) + appui).normalize("NFC");
+      if (x !== TANWIN_A || "ةىأ".includes(derniere) || (derniere === "ء" && "اآ".includes(avant))) return (corps + signes.replace(actuelle, x)).normalize("NFC");
+      // Une hamza sur la ligne après une lettre qui se lie monte sur une dent : شَيْءٌ → شَيْئًا.
+      const base = derniere === "ء" && avant && !NON_LIANTES.has(avant) ? corps.replace(/ء$/u, "ئ") : corps;
+      return (base + signes.replace(actuelle, x) + "ا").normalize("NFC");
     });
 }
+
+/** Les lettres qui ne se lient pas à la suivante. */
+const NON_LIANTES = new Set([..."اأإآٱدذرزوؤةء"]);
 
 /* ---------- « Lis tout seul » : des mots de 2, 3, 4, 5 lettres et plus ---------- */
 
@@ -826,10 +835,10 @@ export function expliquerMot(mot: string): string[] {
   if (traits.diphtongue(m)) notes.push("و ou ي sans voyelle après une fatha : « aw » ou « ay », d'une seule émission.");
   if (traits.tanwin(m)) notes.push("Le tanwīn (le signe doublé) à la fin : on ajoute un « n » à la voyelle : « -un », « -in », « -an ».");
   if (traits.marbouta(m)) notes.push("La tāʾ marbūṭa ة : « t » avec sa voyelle, « a » quand on s'arrête.");
-  if (traits.maqsoura(m)) notes.push("Le ى final, sans points : il se lit « ā ».");
+  if (traits.maqsoura(m)) notes.push(/\u064B[\u0651\u0652]*\u0649$/u.test(m) ? "Le ى final, sans points, ne se prononce pas ici : on lit le tanwīn « -an » (هُدًى « hudan »)." : "Le ى final, sans points : il se lit « ā ».");
   if (traits.madda(m)) notes.push("La madda آ : une hamza suivie d'un « ā » long.");
   if (traits.suscrit(m)) notes.push("Le petit alif ـٰ : un « ā » long, écrit en petit au-dessus de la lettre.");
-  if (traits.hamza(m)) notes.push("La hamza ء : un arrêt net dans la gorge, comme entre les deux « o » de « oh oh ! ».");
+  if (traits.hamza(m)) notes.push("La hamza ء : un coup de glotte, comme entre les deux « a » de « Ah ! Ah ! ».");
   if (traits.lamAlif(m)) notes.push("Le lām-alif لا : un lām suivi d'un alif, enlacés.");
   if (/^ا[ِ]?[^لا]/.test(m) && !traits.article(m) && !/^[أإآ]/.test(m)) notes.push("L'alif de liaison au début : il se dit seulement quand on commence par ce mot.");
   if (!notes.length) notes.push("Chaque lettre porte sa voyelle : lis-les une par une, puis d'un trait.");

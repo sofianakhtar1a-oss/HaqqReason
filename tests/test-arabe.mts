@@ -423,6 +423,13 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
   assert.deepEqual(autresFins("كِتَابًا"), ["كِتَابٌ", "كِتَابٍ"].map((x) => x.normalize("NFC")));
   assert.deepEqual(autresFins("حُبٌّ"), ["حُبٍّ", "حُبًّا"].map((x) => x.normalize("NFC")));
   assert.deepEqual(autresFins("عَلَى"), []);
+  // L'alif d'appui et la hamza finale.
+  assert.ok(autresFins("سَمَاءٌ").includes("سَمَاءً".normalize("NFC")));
+  assert.ok(autresFins("جُزْءٌ").includes("جُزْءًا".normalize("NFC")));
+  assert.ok(autresFins("شَيْءٌ").includes("شَيْئًا".normalize("NFC")));
+  assert.ok(autresFins("مَبْدَأٌ").includes("مَبْدَأً".normalize("NFC")));
+  assert.ok(autresFins("شَاطِئٌ").includes("شَاطِئًا".normalize("NFC")));
+  assert.ok(expliquerMot("هُدًى").some((x) => x.includes("ne se prononce pas")), "le ى après un tanwīn se tait");
   const soleil = expliquerMot("الشَّمْسُ");
   assert.ok(soleil.some((x) => x.includes("solaire")) && !soleil.some((x) => x.includes("chadda")), "l'article solaire explique sa chadda");
   assert.ok(expliquerMot("بَيْتٌ").every((x) => !x.includes("soukoun")), "la diphtongue explique son soukoun");
