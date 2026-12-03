@@ -3,18 +3,31 @@
 import { ArrowLeft, Search } from "lucide-react";
 import { useMemo, useState } from "react";
 import { formeArabe } from "@/lib/langues/arabe/ecriture";
-import { apocopeSepare, citation, conjuguer, ecrite, FAMILLES, type Famille, FORMES, idVerbe, NOMS_TEMPS, personnesDe, type Temps, tempsDe, VERBES } from "@/lib/langues/arabe/conjugaison";
+import { apocopeSepare, citation, conjuguer, ecrite, FAMILLES, type Famille, FORMES, genreDe, idVerbe, NOMS_TEMPS, personnesDe, type Temps, tempsDe, VERBES } from "@/lib/langues/arabe/conjugaison";
 import { contientArabe } from "@/lib/langues/langue";
 import { normaliser } from "@/lib/langues/verification";
 import { Ecouter, SansVoixArabe } from "../arabe/outils";
 
 /*
- * Le conjugueur de l'arabe : un verbe (sain, dérivé ou faible), un temps, et toutes les personnes,
+ * Le conjugueur de l'arabe : un verbe (sain, dérivé, quadrilitère, hamzé ou faible), un temps, et toutes les personnes,
  * entièrement vocalisées. Le préfixe en violet, le radical en bleu, la terminaison en or : on voit
  * ce qui change d'une personne à l'autre. Le subjonctif et l'apocopé se montrent avec leur particule.
  */
 
-const ORDRE_FAMILLES: Famille[] = ["sain", "derive", "assimile", "creux", "defectueux", "sourd"];
+/** Un texte français semé d'arabe : chaque passage arabe est isolé, pour que la phrase garde l'ordre du français (قَالَ → قُلْتُ). */
+function Mixte({ texte }: { texte: string }) {
+  return texte.split(/([\u0600-\u06FF](?:[\u0600-\u06FF\s]*[\u0600-\u06FF])?)/).map((m, i) =>
+    i % 2 ? (
+      <span key={i} lang="ar" dir="rtl">
+        {m}
+      </span>
+    ) : (
+      m
+    ),
+  );
+}
+
+const ORDRE_FAMILLES: Famille[] = ["sain", "derive", "quadri", "hamze", "assimile", "creux", "defectueux", "sourd", "doublement", "derive-faible"];
 
 export function PageConjugueur({ onRetour }: { onRetour: () => void }) {
   const [id, setId] = useState(idVerbe(VERBES[0]));
@@ -49,7 +62,7 @@ export function PageConjugueur({ onRetour }: { onRetour: () => void }) {
             Le conjugueur
           </h2>
           <p className="lg-chapo">
-            {VERBES.length} verbes, sains, dérivés et faibles, à toutes les personnes et à tous les temps, entièrement vocalisés. Le préfixe est en violet, le radical en bleu, la terminaison en or : regarde ce qui change d&apos;une personne à l&apos;autre.
+            {VERBES.length} verbes, sains, dérivés, quadrilitères, hamzés et faibles, à toutes les personnes et à tous les temps, passif compris, entièrement vocalisés. Le préfixe est en violet, le radical en bleu, la terminaison en or : regarde ce qui change d&apos;une personne à l&apos;autre.
           </p>
         </div>
       </div>
@@ -67,7 +80,9 @@ export function PageConjugueur({ onRetour }: { onRetour: () => void }) {
             return (
               <div key={f} className="ar-conj-famille">
                 <p className="ar-conj-famille-nom">{FAMILLES[f].nom}</p>
-                <p className="ar-conj-famille-idee">{FAMILLES[f].idee}</p>
+                <p className="ar-conj-famille-idee">
+                  <Mixte texte={FAMILLES[f].idee} />
+                </p>
                 <ul className="ar-conj-puces">
                   {liste.map((x) => {
                     const c = citation(x);
@@ -104,7 +119,16 @@ export function PageConjugueur({ onRetour }: { onRetour: () => void }) {
                 </>
               )}
             </p>
-            {verbe.forme > 1 && <p className="ar-conj-idee">{FORMES[verbe.forme].idee}</p>}
+            {verbe.forme > 1 && (
+              <p className="ar-conj-idee">
+                <Mixte texte={FORMES[verbe.forme].idee} />
+              </p>
+            )}
+            {verbe.note && (
+              <p className="ar-conj-idee">
+                <Mixte texte={verbe.note} />
+              </p>
+            )}
           </header>
 
           <div className="ar-conj-temps" role="tablist" aria-label="Le temps">
@@ -115,7 +139,9 @@ export function PageConjugueur({ onRetour }: { onRetour: () => void }) {
               </button>
             ))}
           </div>
-          <p className="ar-conj-aide">{NOMS_TEMPS[tempsMontre].aide}</p>
+          <p className="ar-conj-aide">
+            <Mixte texte={NOMS_TEMPS[tempsMontre].aide} />
+          </p>
 
           <ul className="ar-conj-lignes" role="tabpanel">
             {personnesDe(tempsMontre).map((p, k) => {
@@ -138,7 +164,7 @@ export function PageConjugueur({ onRetour }: { onRetour: () => void }) {
               );
             })}
           </ul>
-          {verbe.famille === "sourd" && tempsMontre === "apocope" && (
+          {genreDe(verbe) === "sourd" && tempsMontre === "apocope" && (
             <p className="ar-conj-note">
               L&apos;apocopé du verbe sourd a deux formes : <span lang="ar">لَمْ {ecrite(conjuguer(verbe, "apocope", "3ms"))}</span>, la plus courante (montrée ici), et <span lang="ar">لَمْ {apocopeSepare(verbe)}</span>, les deux lettres séparées.
             </p>

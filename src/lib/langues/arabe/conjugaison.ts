@@ -1,8 +1,10 @@
 /*
  * Le conjugueur arabe : un verbe, toutes les personnes, entièrement vocalisé.
- * Les formes sont fabriquées par des règles (pas recopiées) : le verbe sain aux formes I à X,
- * l'assimilé (و initial), le creux (lettre du milieu faible), le défectueux (dernière lettre faible)
- * et le sourd (deuxième et troisième lettres identiques), à la forme I.
+ * Les formes sont fabriquées par des règles (pas recopiées) : le verbe sain aux formes I à X et le
+ * quadrilitère ; l'assimilé (و initial), le creux (lettre du milieu faible), le défectueux (dernière
+ * lettre faible) et le sourd (deuxième et troisième lettres identiques), à la forme I comme aux formes
+ * dérivées ; le hamzé (la hamza change de support selon les voyelles qui l'entourent) et les
+ * doublement faibles (les deux règles ensemble). Le passif suit les mêmes règles (قِيلَ, دُعِيَ, مُدَّ).
  * Chaque forme sort en trois morceaux, pour les couleurs : le préfixe, le radical (avec la voyelle
  * de sa dernière lettre : on ne sépare jamais une lettre de sa haraka) et la terminaison.
  */
@@ -41,6 +43,9 @@ export const PERSONNES: { id: Personne; ar: string; fr: string }[] = [
 ];
 export const PERSONNES_IMPERATIF: Personne[] = ["2ms", "2fs", "2mp", "2fp", "2d"];
 
+/** Les personnes de l'accompli dont la terminaison commence par une voyelle (la dernière lettre garde sa voyelle). */
+const ACCOMPLI_VOYELLE: Personne[] = ["3ms", "3fs", "3md", "3fd", "3mp"];
+
 /** La classe d'une personne pour les terminaisons de l'inaccompli. */
 type Classe = "sing" | "2fs" | "duel" | "mp" | "fp";
 function classe(p: Personne): Classe {
@@ -60,13 +65,14 @@ function prefixe(p: Personne): string {
 
 /* ---------- Les verbes ---------- */
 
-export type Famille = "sain" | "derive" | "assimile" | "creux" | "defectueux" | "sourd";
+export type Famille = "sain" | "derive" | "quadri" | "hamze" | "assimile" | "creux" | "defectueux" | "sourd" | "doublement" | "derive-faible";
 export type Forme = 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 10;
 
 export type Verbe = {
-  /** Les trois lettres de la racine. */
-  racine: [string, string, string];
+  /** Les lettres de la racine : trois, ou quatre pour un quadrilitère. */
+  racine: string[];
   forme: Forme;
+  /** La famille, pour ranger les verbes (les règles, elles, se lisent dans la racine). */
   famille: Famille;
   /** Forme I : la voyelle de la 2e lettre à l'accompli et à l'inaccompli. */
   passe?: Voyelle;
@@ -75,8 +81,14 @@ export type Verbe = {
   sens: string;
   /** Le passif a un sens (verbe transitif). */
   transitif?: boolean;
-  /** Défectueux : l'accompli (دَعَا : « aw », رَمَى : « ay », نَسِيَ : « iy »). */
+  /** Défectueux à la forme I : l'accompli (دَعَا : « aw », رَمَى : « ay », نَسِيَ : « iy »). */
   finale?: "aw" | "ay" | "iy";
+  /** L'impératif court de أَكَلَ, أَخَذَ et أَمَرَ : كُلْ, خُذْ, مُرْ. */
+  imperatifCourt?: boolean;
+  /** رَأَى : la hamza tombe à l'inaccompli et à l'impératif (يَرَى, يُرَى, رَ). */
+  sansHamza?: boolean;
+  /** Ce qu'il faut remarquer sur ce verbe. */
+  note?: string;
 };
 
 export type Morceaux = { prefixe: string; radical: string; terminaison: string; particule?: string };
@@ -88,8 +100,8 @@ export const NOMS_TEMPS: Record<Temps, { nom: string; ar: string; aide: string; 
   subjonctif: { nom: "Subjonctif", ar: "الْمَنْصُوبُ", aide: "Après أَنْ (que, de), لَنْ (ne… pas, au futur), لِـ et كَيْ (pour que) : la voyelle finale devient fatha, et le ن des terminaisons longues tombe.", particule: "لَنْ" },
   apocope: { nom: "Apocopé", ar: "الْمَجْزُومُ", aide: "Après لَمْ (ne… pas, au passé) et لَا de la défense : la dernière lettre prend un soukoun (ou la voyelle longue tombe).", particule: "لَمْ" },
   imperatif: { nom: "Impératif", ar: "الْأَمْرُ", aide: "L'ordre, à la deuxième personne : on part de l'apocopé, on ôte le préfixe, et on ajoute un alif d'appui si le mot commencerait par un soukoun." },
-  "passif-accompli": { nom: "Passif accompli", ar: "الْمَاضِي الْمَجْهُولُ", aide: "« Il a été écrit » : la première voyelle devient damma, l'avant-dernière kasra." },
-  "passif-inaccompli": { nom: "Passif inaccompli", ar: "الْمُضَارِعُ الْمَجْهُولُ", aide: "« Il est écrit » : le préfixe prend une damma, l'avant-dernière voyelle devient fatha." },
+  "passif-accompli": { nom: "Passif accompli", ar: "الْمَاضِي الْمَجْهُولُ", aide: "« Il a été écrit » : la première voyelle devient damma, l'avant-dernière kasra (كُتِبَ). Les verbes faibles gardent leurs règles : قِيلَ, دُعِيَ, مُدَّ, وُجِدَ." },
+  "passif-inaccompli": { nom: "Passif inaccompli", ar: "الْمُضَارِعُ الْمَجْهُولُ", aide: "« Il est écrit » : le préfixe prend une damma, l'avant-dernière voyelle devient fatha (يُكْتَبُ). Chez les faibles : يُقَالُ, يُدْعَى, يُمَدُّ, يُوجَدُ." },
 };
 
 /** Les formes dérivées : leur moule et l'idée qu'elles ajoutent. */
@@ -108,13 +120,19 @@ export const FORMES: Record<Forme, { moule: string; idee: string }> = {
 export const FAMILLES: Record<Famille, { nom: string; singulier: string; idee: string }> = {
   sain: { nom: "Les verbes sains", singulier: "verbe sain", idee: "Trois consonnes solides : le modèle de toutes les conjugaisons." },
   derive: { nom: "Les formes dérivées", singulier: "forme dérivée", idee: "La même racine dans un moule (formes II à X) : un nouveau sens, une conjugaison régulière." },
+  quadri: { nom: "Les quadrilitères", singulier: "verbe quadrilitère", idee: "Quatre lettres à la racine, un seul moule (فَعْلَلَ) : l'inaccompli prend une damma au préfixe, comme la forme II (تَرْجَمَ → يُتَرْجِمُ)." },
+  hamze: { nom: "Les hamzés", singulier: "verbe hamzé", idee: "Une lettre de la racine est une hamza : elle change de support (أ, ؤ, ئ, ء) selon les voyelles qui l'entourent (سَأَلَ, سُئِلَ, يَقْرَؤُونَ)." },
   assimile: { nom: "Les assimilés", singulier: "verbe assimilé", idee: "La racine commence par و : il disparaît à l'inaccompli (وَصَلَ → يَصِلُ)." },
   creux: { nom: "Les creux", singulier: "verbe creux", idee: "La lettre du milieu est faible : voyelle longue devant une voyelle, brève devant un soukoun (قَالَ → قُلْتُ, يَقُولُ → لَمْ يَقُلْ)." },
   defectueux: { nom: "Les défectueux", singulier: "verbe défectueux", idee: "La dernière lettre est faible : elle change avec la terminaison (دَعَا → دَعَوْتُ, يَرْمِي → لَمْ يَرْمِ)." },
   sourd: { nom: "Les sourds", singulier: "verbe sourd", idee: "Les deux dernières lettres sont les mêmes : elles fusionnent (مَدَّ), et se séparent devant un soukoun (مَدَدْتُ)." },
+  doublement: { nom: "Les doublement faibles", singulier: "verbe doublement faible", idee: "Deux lettres faibles, ou une hamza et une lettre faible : les deux règles jouent ensemble (وَقَى → يَقِي → قِ, رَأَى → يَرَى, جَاءَ → جِئْتُ)." },
+  "derive-faible": { nom: "Les formes dérivées des verbes faibles", singulier: "forme dérivée d'un verbe faible", idee: "La lettre faible garde ses règles dans les formes dérivées : أَقَامَ → أَقَمْتُ, أَعْطَى → يُعْطِي, أَحَبَّ → أَحْبَبْتُ, وَصَلَ → اِتَّصَلَ." },
 };
 
-const v = (racine: string, forme: Forme, famille: Famille, sens: string, o: Partial<Verbe> = {}): Verbe => ({ racine: [...racine] as [string, string, string], forme, famille, sens, ...o });
+const v = (racine: string, forme: Forme, famille: Famille, sens: string, o: Partial<Verbe> = {}): Verbe => ({ racine: [...racine], forme, famille, sens, ...o });
+
+const NOTE_COURT = "L'impératif est court : la hamza tombe, avec l'alif d'appui (كُلْ, خُذْ, مُرْ). Les trois verbes font de même.";
 
 export const VERBES: Verbe[] = [
   // Sains, forme I
@@ -158,6 +176,26 @@ export const VERBES: Verbe[] = [
   v("سمع", 8, "derive", "écouter (attentivement)"),
   v("خدم", 10, "derive", "utiliser", { transitif: true }),
   v("قبل", 10, "derive", "accueillir, recevoir", { transitif: true }),
+  // Quadrilitères
+  v("ترجم", 1, "quadri", "traduire", { transitif: true }),
+  v("دحرج", 1, "quadri", "faire rouler", { transitif: true }),
+  v("زلزل", 1, "quadri", "ébranler, faire trembler", { transitif: true }),
+  v("طمأن", 1, "quadri", "rassurer", { transitif: true }),
+  v("سيطر", 1, "quadri", "dominer, contrôler"),
+  v("وسوس", 1, "quadri", "chuchoter, insinuer"),
+  // Hamzés
+  v("أكل", 1, "hamze", "manger", { passe: "a", present: "u", transitif: true, imperatifCourt: true, note: NOTE_COURT }),
+  v("أخذ", 1, "hamze", "prendre", { passe: "a", present: "u", transitif: true, imperatifCourt: true, note: NOTE_COURT }),
+  v("أمر", 1, "hamze", "ordonner", { passe: "a", present: "u", transitif: true, imperatifCourt: true, note: NOTE_COURT }),
+  v("أذن", 1, "hamze", "permettre, autoriser", { passe: "i", present: "a", note: "Deux hamzas qui se suivent font une voyelle longue : أَأْذَنُ s'écrit آذَنُ. À l'impératif, la hamza se pose sur ئ après l'alif d'appui : اِئْذَنْ." }),
+  v("سأل", 1, "hamze", "demander, interroger", { passe: "a", present: "a", transitif: true }),
+  v("قرأ", 1, "hamze", "lire", { passe: "a", present: "a", transitif: true }),
+  v("بدأ", 1, "hamze", "commencer", { passe: "a", present: "a", transitif: true }),
+  v("أدي", 2, "hamze", "accomplir, s'acquitter de", { transitif: true, note: "Hamzé et défectueux : la hamza se pose sur و après la damma du préfixe (يُؤَدِّي), la fin suit celle de يُسَمِّي." }),
+  v("أمن", 4, "hamze", "croire (en)", { note: "Deux hamzas qui se suivent font une voyelle longue : أَأْمَنَ s'écrit آمَنَ, et أُؤْمِنُ s'écrit أُومِنُ." }),
+  v("أكد", 5, "hamze", "s'assurer, vérifier"),
+  v("سأل", 6, "hamze", "se demander, s'interroger", { note: "Après la voyelle longue ā, la hamza qui porte une fatha se pose sur la ligne : تَسَاءَلَ." }),
+  v("أنف", 10, "hamze", "reprendre, recommencer", { transitif: true }),
   // Assimilés (و initial)
   v("وصل", 1, "assimile", "arriver", { passe: "a", present: "i" }),
   v("وجد", 1, "assimile", "trouver", { passe: "a", present: "i", transitif: true }),
@@ -165,44 +203,135 @@ export const VERBES: Verbe[] = [
   v("وقف", 1, "assimile", "s'arrêter, se tenir debout", { passe: "a", present: "i" }),
   v("وضع", 1, "assimile", "poser, mettre", { passe: "a", present: "a", transitif: true }),
   // Creux : passe = voyelle brève de l'accompli devant soukoun ; present = voyelle de l'inaccompli
-  v("قول", 1, "creux", "dire", { passe: "u", present: "u" }),
+  v("قول", 1, "creux", "dire", { passe: "u", present: "u", transitif: true }),
   v("كون", 1, "creux", "être", { passe: "u", present: "u" }),
-  v("زور", 1, "creux", "rendre visite", { passe: "u", present: "u" }),
+  v("زور", 1, "creux", "rendre visite", { passe: "u", present: "u", transitif: true }),
   v("عود", 1, "creux", "revenir", { passe: "u", present: "u" }),
   v("صوم", 1, "creux", "jeûner", { passe: "u", present: "u" }),
-  v("بيع", 1, "creux", "vendre", { passe: "i", present: "i" }),
+  v("بيع", 1, "creux", "vendre", { passe: "i", present: "i", transitif: true }),
   v("سير", 1, "creux", "marcher, avancer", { passe: "i", present: "i" }),
   v("طير", 1, "creux", "voler (dans l'air)", { passe: "i", present: "i" }),
   v("نوم", 1, "creux", "dormir", { passe: "i", present: "a" }),
-  v("خوف", 1, "creux", "avoir peur", { passe: "i", present: "a" }),
+  v("خوف", 1, "creux", "avoir peur", { passe: "i", present: "a", transitif: true }),
   // Défectueux
-  v("دعو", 1, "defectueux", "appeler, invoquer", { finale: "aw", present: "u" }),
+  v("دعو", 1, "defectueux", "appeler, invoquer", { finale: "aw", present: "u", transitif: true }),
   v("مشي", 1, "defectueux", "marcher", { finale: "ay", present: "i" }),
-  v("بني", 1, "defectueux", "construire", { finale: "ay", present: "i" }),
-  v("رمي", 1, "defectueux", "jeter, lancer", { finale: "ay", present: "i" }),
+  v("بني", 1, "defectueux", "construire", { finale: "ay", present: "i", transitif: true }),
+  v("رمي", 1, "defectueux", "jeter, lancer", { finale: "ay", present: "i", transitif: true }),
   v("سعي", 1, "defectueux", "s'efforcer", { finale: "ay", present: "a" }),
-  v("نسي", 1, "defectueux", "oublier", { finale: "iy", present: "a" }),
+  v("نسي", 1, "defectueux", "oublier", { finale: "iy", present: "a", transitif: true }),
   v("بقي", 1, "defectueux", "rester", { finale: "iy", present: "a" }),
-  v("لقي", 1, "defectueux", "rencontrer", { finale: "iy", present: "a" }),
+  v("لقي", 1, "defectueux", "rencontrer", { finale: "iy", present: "a", transitif: true }),
   // Sourds : passe = voyelle qui sépare les deux lettres devant soukoun
-  v("مدد", 1, "sourd", "tendre, étendre", { passe: "a", present: "u" }),
-  v("ردد", 1, "sourd", "répondre, rendre", { passe: "a", present: "u" }),
-  v("دلل", 1, "sourd", "indiquer, guider", { passe: "a", present: "u" }),
-  v("ظنن", 1, "sourd", "penser, supposer", { passe: "a", present: "u" }),
+  v("مدد", 1, "sourd", "tendre, étendre", { passe: "a", present: "u", transitif: true }),
+  v("ردد", 1, "sourd", "répondre, rendre", { passe: "a", present: "u", transitif: true }),
+  v("دلل", 1, "sourd", "indiquer, guider", { passe: "a", present: "u", transitif: true }),
+  v("ظنن", 1, "sourd", "penser, supposer", { passe: "a", present: "u", transitif: true }),
   v("فرر", 1, "sourd", "fuir", { passe: "a", present: "i" }),
+  // Doublement faibles
+  v("رأي", 1, "doublement", "voir", { finale: "ay", present: "a", transitif: true, sansHamza: true, note: "Hamzé et défectueux : la hamza tombe à l'inaccompli et à l'impératif (يَرَى, لَمْ يَرَ, رَ), et reste à l'accompli (رَأَيْتُ)." }),
+  v("أتي", 1, "doublement", "venir, arriver", { finale: "ay", present: "i", note: "Hamzé et défectueux : أَأْتِي s'écrit آتِي, et l'impératif s'appuie sur un alif : اِئْتِ." }),
+  v("جيء", 1, "doublement", "venir", { passe: "i", present: "i", note: "Creux et hamzé : après une voyelle longue, la hamza finale se pose sur la ligne (جَاءَ, يَجِيءُ) ; devant un soukoun, la voyelle raccourcit et la hamza change de support (جِئْتُ)." }),
+  v("شيء", 1, "doublement", "vouloir", { passe: "i", present: "a" }),
+  v("وقي", 1, "doublement", "protéger, préserver", { finale: "ay", present: "i", transitif: true, note: "Assimilé et défectueux : le و tombe à l'inaccompli, la fin suit يَرْمِي. L'impératif tient en une lettre : قِ." }),
+  v("روي", 1, "doublement", "raconter, rapporter", { finale: "ay", present: "i", transitif: true }),
+  // Formes dérivées des verbes faibles : creux
+  v("قوم", 4, "derive-faible", "établir, organiser ; séjourner", { transitif: true }),
+  v("رود", 4, "derive-faible", "vouloir", { transitif: true }),
+  v("جوب", 4, "derive-faible", "répondre", { transitif: true }),
+  v("خير", 8, "derive-faible", "choisir", { transitif: true }),
+  v("حوج", 8, "derive-faible", "avoir besoin (de)"),
+  v("زيد", 8, "derive-faible", "augmenter, s'accroître", { note: "Après ز, le ت de la forme VIII devient د : اِزْدَادَ." }),
+  v("طوع", 10, "derive-faible", "pouvoir, être capable de", { transitif: true }),
+  v("فيد", 10, "derive-faible", "profiter, tirer profit (de)"),
+  v("قوم", 10, "derive-faible", "être droit, se redresser"),
+  // … défectueux
+  v("سمو", 2, "derive-faible", "nommer", { transitif: true }),
+  v("ربو", 2, "derive-faible", "élever, éduquer", { transitif: true }),
+  v("ندو", 3, "derive-faible", "appeler, interpeller", { transitif: true }),
+  v("لقي", 3, "derive-faible", "rencontrer, affronter", { transitif: true }),
+  v("عطو", 4, "derive-faible", "donner", { transitif: true }),
+  v("لقي", 4, "derive-faible", "jeter ; prononcer (un discours)", { transitif: true }),
+  v("مني", 5, "derive-faible", "souhaiter", { transitif: true }),
+  v("لقي", 5, "derive-faible", "recevoir", { transitif: true }),
+  v("نهي", 8, "derive-faible", "finir, se terminer"),
+  v("شري", 8, "derive-faible", "acheter", { transitif: true }),
+  v("دعو", 10, "derive-faible", "convoquer, faire venir", { transitif: true }),
+  // … sourds
+  v("حبب", 4, "derive-faible", "aimer", { transitif: true }),
+  v("عدد", 4, "derive-faible", "préparer", { transitif: true }),
+  v("ضمم", 7, "derive-faible", "se joindre (à), adhérer"),
+  v("همم", 8, "derive-faible", "s'intéresser (à), se soucier (de)"),
+  v("حلل", 8, "derive-faible", "occuper (un lieu)", { transitif: true }),
+  v("مرر", 10, "derive-faible", "continuer, se poursuivre"),
+  // … assimilés
+  v("وصل", 4, "derive-faible", "faire parvenir, conduire", { transitif: true }),
+  v("وصل", 8, "derive-faible", "contacter, se mettre en relation", { note: "Le و de la racine se fond dans le ت de la forme VIII : اِوْتَصَلَ devient اِتَّصَلَ." }),
+  v("وفق", 8, "derive-faible", "se mettre d'accord"),
+  v("أخذ", 8, "derive-faible", "prendre, adopter (une décision)", { transitif: true, note: "Le أ de أَخَذَ se fond dans le ت de la forme VIII, comme un و : اِتَّخَذَ." }),
 ];
 
 /** L'identifiant d'un verbe (sa racine et sa forme). */
 export const idVerbe = (x: Verbe) => `${x.racine.join("")}-${x.forme}`;
+
+/* ---------- La racine et ses règles ---------- */
+
+const HAMZAS = new Set([..."ءأإؤئ"]);
+const estFaible = (l: string) => l === "و" || l === "ي";
+
+/** La racine, chaque hamza écrite ء (son support se choisit à la fin, d'après les voyelles). */
+const racineDe = (x: Verbe) => x.racine.map((l) => (HAMZAS.has(l) ? "ء" : l));
+
+export type Genre = "sain" | "creux" | "defectueux" | "sourd";
+const FORMES_FUSION: Forme[] = [1, 4, 7, 8, 10];
+
+/**
+ * La règle qui s'applique, lue dans la racine : la dernière lettre faible (défectueux), celle du milieu
+ * (creux, aux formes où elle porte une voyelle seule), ou les deux dernières identiques (sourd).
+ * Aux formes II, III, V et VI, la lettre du milieu est doublée ou suivie d'un alif : elle reste solide.
+ */
+export function genreDe(x: Verbe): Genre {
+  const r = racineDe(x);
+  if (r.length === 4) return "sain";
+  const [, a, l] = r;
+  if (estFaible(l)) return "defectueux";
+  if (estFaible(a) && FORMES_FUSION.includes(x.forme)) return "creux";
+  if (a === l && FORMES_FUSION.includes(x.forme)) return "sourd";
+  return "sain";
+}
+
+/**
+ * La forme VIII : la 1re lettre et le ت ajouté, sans la voyelle du ت. Le ت s'assimile à certaines
+ * lettres : اِتَّصَلَ (و), اِتَّخَذَ (أ de أَخَذَ), اِصْطَبَرَ, اِطَّلَعَ, اِدَّعَى, اِدَّخَرَ, اِزْدَادَ.
+ */
+function huitieme(r: string[]): string {
+  const [f] = r;
+  if (estFaible(f) || f === "ت" || (f === "ء" && r.join("") === "ءخذ")) return "ت" + SH;
+  if (f === "ط" || f === "ث") return f + SH;
+  if (f === "ص" || f === "ض" || f === "ظ") return f + S + "ط";
+  if (f === "د" || f === "ذ") return "د" + SH;
+  if (f === "ز") return f + S + "د";
+  return f + S + "ت";
+}
 
 /* ---------- La fabrique ---------- */
 
 const nfc = (m: Morceaux): Morceaux => ({ prefixe: m.prefixe.normalize("NFC"), radical: m.radical.normalize("NFC"), terminaison: m.terminaison.normalize("NFC"), particule: m.particule });
 const M = (prefixe: string, radical: string, terminaison: string): Morceaux => nfc({ prefixe, radical, terminaison });
 
-/** Le radical de l'accompli sans la voyelle de sa dernière lettre (le verbe sain et dérivé). */
+type Mode = "indicatif" | "subjonctif" | "apocope";
+const modeDe = (t: Temps): Mode => (t === "subjonctif" ? "subjonctif" : t === "apocope" || t === "imperatif" ? "apocope" : "indicatif");
+const estPassif = (t: Temps) => t === "passif-accompli" || t === "passif-inaccompli";
+const estAccompli = (t: Temps) => t === "accompli" || t === "passif-accompli";
+
+/** Le radical de l'accompli dans le moule sain, sans la voyelle de sa dernière lettre. */
 function radicalAccompli(x: Verbe, passif = false): string {
-  const [f, a, l] = x.racine;
+  const r = racineDe(x);
+  if (r.length === 4) {
+    const [f, a, l, q] = r;
+    return passif ? f + U + a + S + l + I + q : f + A + a + S + l + A + q;
+  }
+  const [f, a, l] = r;
   switch (x.forme) {
     case 1:
       return passif ? f + U + a + I + l : f + A + a + V[x.passe ?? "a"] + l;
@@ -219,16 +348,21 @@ function radicalAccompli(x: Verbe, passif = false): string {
     case 7:
       return "ا" + I + "ن" + S + f + A + a + A + l;
     case 8:
-      return passif ? "ا" + U + f + S + "ت" + U + a + I + l : "ا" + I + f + S + "ت" + A + a + A + l;
+      return passif ? "ا" + U + huitieme(r) + U + a + I + l : "ا" + I + huitieme(r) + A + a + A + l;
     case 10:
       return passif ? "ا" + U + "س" + S + "ت" + U + f + S + a + I + l : "ا" + I + "س" + S + "ت" + A + f + S + a + A + l;
   }
 }
 
-/** Le radical de l'inaccompli sans la voyelle de sa dernière lettre, et la voyelle du préfixe. */
+/** Le radical de l'inaccompli dans le moule sain, sans la voyelle de sa dernière lettre, et la voyelle du préfixe. */
 function radicalInaccompli(x: Verbe, passif = false): { radical: string; voyellePrefixe: string } {
-  const [f, a, l] = x.racine;
+  const r = racineDe(x);
   const pv = passif ? U : A;
+  if (r.length === 4) {
+    const [f, a, l, q] = r;
+    return { radical: f + A + a + S + l + (passif ? A : I) + q, voyellePrefixe: U };
+  }
+  const [f, a, l] = r;
   switch (x.forme) {
     case 1:
       return { radical: f + S + a + (passif ? A : V[x.present ?? "u"]) + l, voyellePrefixe: pv };
@@ -245,7 +379,7 @@ function radicalInaccompli(x: Verbe, passif = false): { radical: string; voyelle
     case 7:
       return { radical: "ن" + S + f + A + a + (passif ? A : I) + l, voyellePrefixe: pv };
     case 8:
-      return { radical: f + S + "ت" + A + a + (passif ? A : I) + l, voyellePrefixe: pv };
+      return { radical: huitieme(r) + A + a + (passif ? A : I) + l, voyellePrefixe: pv };
     case 10:
       return { radical: "س" + S + "ت" + A + f + S + a + (passif ? A : I) + l, voyellePrefixe: pv };
   }
@@ -284,7 +418,7 @@ function accompliRegulier(radical: string, p: Personne): Morceaux {
 }
 
 /** L'inaccompli régulier aux trois modes. */
-function inaccompliRegulier(radical: string, voyellePrefixe: string, p: Personne, mode: "indicatif" | "subjonctif" | "apocope"): Morceaux {
+function inaccompliRegulier(radical: string, voyellePrefixe: string, p: Personne, mode: Mode): Morceaux {
   const pre = prefixe(p) + voyellePrefixe;
   switch (classe(p)) {
     case "sing":
@@ -305,8 +439,9 @@ function imperatifDe(apocope: Morceaux, appui: string): Morceaux {
   return M(appui, apocope.radical, apocope.terminaison);
 }
 
-/** L'alif d'appui de l'impératif (forme I saine : sa voyelle suit celle de l'inaccompli). */
+/** L'alif d'appui de l'impératif (forme I : sa voyelle suit celle de l'inaccompli). */
 function appuiImperatif(x: Verbe): string {
+  if (x.racine.length === 4) return "";
   switch (x.forme) {
     case 1:
       return x.present === "u" ? "اُ" : "اِ";
@@ -321,50 +456,100 @@ function appuiImperatif(x: Verbe): string {
   }
 }
 
-/* ---------- Les familles faibles ---------- */
+/* ---------- Le sain (et l'assimilé, le quadrilitère, le hamzé) ---------- */
 
-function assimile(x: Verbe, temps: Temps, p: Personne): Morceaux {
-  const [, a, l] = x.racine;
-  if (temps === "accompli") return accompliRegulier(radicalAccompli(x), p);
-  // Le و tombe : يَصِلُ, يَضَعُ ; l'impératif n'a pas besoin d'appui (صِلْ, ضَعْ).
-  const radical = a + V[x.present ?? "i"] + l;
-  const mode = temps === "inaccompli" ? "indicatif" : temps === "subjonctif" ? "subjonctif" : "apocope";
-  const f = inaccompliRegulier(radical, A, p, mode);
-  return temps === "imperatif" ? imperatifDe(f, "") : f;
-}
-
-function creux(x: Verbe, temps: Temps, p: Personne): Morceaux {
-  const [f, , l] = x.racine;
-  const pv = x.present ?? "u";
-  if (temps === "accompli") {
-    // Devant une voyelle : قَالَ ; devant un soukoun : قُلْتُ (la voyelle brève de la famille).
-    const long = f + A + "ا" + l;
-    const bref = f + V[x.passe ?? "u"] + l;
-    const r = accompliRegulier(long, p);
-    return ["3ms", "3fs", "3md", "3fd", "3mp"].includes(p) ? r : accompliRegulier(bref, p);
+function sain(x: Verbe, temps: Temps, p: Personne): Morceaux {
+  const r = racineDe(x);
+  if (estAccompli(temps)) return accompliRegulier(radicalAccompli(x, estPassif(temps)), p);
+  const mode = modeDe(temps);
+  // L'assimilé : le و tombe à l'inaccompli actif de la forme I (يَصِلُ, يَضَعُ) ; l'impératif n'a pas besoin d'appui (صِلْ, ضَعْ).
+  if (x.forme === 1 && r.length === 3 && r[0] === "و" && temps !== "passif-inaccompli") {
+    const f = inaccompliRegulier(r[1] + V[x.present ?? "i"] + r[2], A, p, mode);
+    return temps === "imperatif" ? imperatifDe(f, "") : f;
   }
-  const long = f + V[pv] + LONGUE[pv] + l;
-  const bref = f + V[pv] + l;
-  const mode = temps === "inaccompli" ? "indicatif" : temps === "subjonctif" ? "subjonctif" : "apocope";
-  // La voyelle longue reste tant que la dernière lettre porte une voyelle ; elle tombe devant un soukoun.
-  const sansVoyelle = classe(p) === "fp" || (classe(p) === "sing" && mode === "apocope");
-  const r = inaccompliRegulier(sansVoyelle ? bref : long, A, p, mode);
-  return temps === "imperatif" ? imperatifDe(r, "") : r;
+  const { radical, voyellePrefixe } = radicalInaccompli(x, temps === "passif-inaccompli");
+  const f = inaccompliRegulier(radical, voyellePrefixe, p, mode);
+  if (temps !== "imperatif") return f;
+  // كُلْ, خُذْ, مُرْ : la hamza tombe avec l'alif d'appui.
+  if (x.imperatifCourt) return imperatifDe(inaccompliRegulier(r[1] + V[x.present ?? "u"] + r[2], A, p, "apocope"), "");
+  return imperatifDe(f, appuiImperatif(x));
 }
 
+/* ---------- Le creux ---------- */
+
+/** Le creux : ce qui précède la voyelle longue (la consonne qui la porte comprise, sans sa voyelle). */
+function avantCreux(x: Verbe, passif: boolean, accompli: boolean): string {
+  const r = racineDe(x);
+  const f = r[0];
+  if (accompli)
+    switch (x.forme) {
+      case 4:
+        return "أ" + (passif ? U : A) + f;
+      case 7:
+        return "ا" + I + "ن" + S + f;
+      case 8:
+        return "ا" + (passif ? U : I) + huitieme(r);
+      case 10:
+        return "ا" + (passif ? U : I) + "س" + S + "ت" + (passif ? U : A) + f;
+      default:
+        return f;
+    }
+  switch (x.forme) {
+    case 7:
+      return "ن" + S + f;
+    case 8:
+      return huitieme(r);
+    case 10:
+      return "س" + S + "ت" + A + f;
+    default:
+      return f;
+  }
+}
+
+/**
+ * La lettre du milieu s'efface : une voyelle longue quand la dernière lettre porte une voyelle (قَالَ,
+ * يَقُولُ, أَقَامَ, يُقِيمُ, اِخْتَارَ, قِيلَ, يُقَالُ), une brève devant un soukoun (قُلْتُ, أَقَمْتُ, لَمْ يَخْتَرْ).
+ */
+function creux(x: Verbe, temps: Temps, p: Personne): Morceaux {
+  const l = racineDe(x)[2];
+  const passif = estPassif(temps);
+  if (estAccompli(temps)) {
+    const avant = avantCreux(x, passif, true);
+    const longue = avant + (passif ? I + "ي" : A + "ا") + l;
+    // Forme I : la voyelle brève de la famille (قُلْتُ, بِعْتُ, نِمْتُ) ; ailleurs une fatha (أَقَمْتُ).
+    const breve = avant + (passif ? I : x.forme === 1 ? V[x.passe ?? "u"] : A) + l;
+    return accompliRegulier(ACCOMPLI_VOYELLE.includes(p) ? longue : breve, p);
+  }
+  // La voyelle longue de l'inaccompli : celle de la famille à la forme I, ī aux formes IV et X, ā ailleurs et au passif.
+  const q: Voyelle = passif ? "a" : x.forme === 1 ? (x.present ?? "u") : x.forme === 4 || x.forme === 10 ? "i" : "a";
+  const avant = avantCreux(x, passif, false);
+  const mode = modeDe(temps);
+  const c = classe(p);
+  const sansVoyelle = c === "fp" || (c === "sing" && mode === "apocope");
+  const r = inaccompliRegulier(avant + V[q] + (sansVoyelle ? "" : LONGUE[q]) + l, passif || x.forme === 4 ? U : A, p, mode);
+  return temps === "imperatif" ? imperatifDe(r, x.forme === 1 ? "" : appuiImperatif(x)) : r;
+}
+
+/* ---------- Le défectueux ---------- */
+
+/** La dernière lettre faible change avec la terminaison (رَمَى, رَمَيْتُ, رَمَوْا ; يَرْمِي, يَرْمُونَ, لَمْ يَرْمِ). */
 function defectueux(x: Verbe, temps: Temps, p: Personne): Morceaux {
-  const [f, a] = x.racine;
-  const fin = x.finale ?? "ay";
-  if (temps === "accompli") {
+  const r = racineDe(x);
+  const passif = estPassif(temps);
+  if (estAccompli(temps)) {
+    // Le moule jusqu'à la 2e lettre, sans sa voyelle : رَمـ, سَمَّـ, أَعْطـ, اِنْتَهـ ; au passif رُمـ, سُمِّـ, أُعْطـ.
+    const tige = radicalAccompli(x, passif).slice(0, -2);
+    // Les formes dérivées font toutes comme رَمَى (سَمَّى, أَعْطَى) ; le passif, comme نَسِيَ (دُعِيَ, أُعْطِيَ).
+    const fin = passif ? "iy" : x.forme === 1 ? (x.finale ?? "ay") : "ay";
     if (fin === "iy") {
       // نَسِيَ : la kasra et le yāʾ restent, sauf devant le wāw du pluriel (نَسُوا).
-      const base = f + A + a + I;
+      const base = tige + I;
       const sorties: Record<Personne, [string, string]> = {
         "3ms": [base + "يَ", ""],
         "3fs": [base + "يَ", "تْ"],
         "3md": [base + "يَ", "ا"],
         "3fd": [base + "يَ", "تَا"],
-        "3mp": [f + A + a + U, "وا"],
+        "3mp": [tige + U, "وا"],
         "3fp": [base + "ي", "نَ"],
         "2ms": [base + "ي", "تَ"],
         "2fs": [base + "ي", "تِ"],
@@ -378,7 +563,7 @@ function defectueux(x: Verbe, temps: Temps, p: Personne): Morceaux {
     }
     // دَعَا / رَمَى : la dernière lettre devient alif (ou alif maqsûra) seule, s'efface devant ـتْ et ـوْا.
     const faible = fin === "aw" ? "و" : "ي";
-    const base = f + A + a + A;
+    const base = tige + A;
     const sorties: Record<Personne, [string, string]> = {
       "3ms": [base + (fin === "aw" ? "ا" : "ى"), ""],
       "3fs": [base, "تْ"],
@@ -396,65 +581,170 @@ function defectueux(x: Verbe, temps: Temps, p: Personne): Morceaux {
     };
     return M("", sorties[p][0], sorties[p][1]);
   }
-  const pv = x.present ?? "i";
-  const tige = f + S + a; // دْعـ, رْمـ, نْسـ
-  const pre = prefixe(p) + A;
+  const { radical, voyellePrefixe } = radicalInaccompli(x, passif);
+  // La tige, sans la voyelle de la 2e lettre : دْعـ, رْمـ, سَمِّـ, عْطـ, تَمَنَّـ, نْتَهـ.
+  let tige = radical.slice(0, -2);
+  if (x.forme === 1 && !passif && r[0] === "و") tige = r[1]; // وَقَى → يَقِي : le و tombe aussi
+  if (x.sansHamza) tige = r[0]; // رَأَى → يَرَى : la hamza tombe
+  // يَدْعُو (u), يَرْمِي (i), يَنْسَى (a) ; les formes V et VI et tout le passif font comme يَنْسَى.
+  const pv: Voyelle = passif ? "a" : x.forme === 1 ? (x.present ?? "i") : x.forme === 5 || x.forme === 6 ? "a" : "i";
+  const pre = prefixe(p) + voyellePrefixe;
   const c = classe(p);
-  const mode = temps === "inaccompli" ? "indicatif" : temps === "subjonctif" ? "subjonctif" : "apocope";
-  let r: Morceaux;
+  const mode = modeDe(temps);
+  let f: Morceaux;
   if (pv === "u") {
     // يَدْعُو
-    if (c === "sing") r = mode === "indicatif" ? M(pre, tige + U, "و") : mode === "subjonctif" ? M(pre, tige + U, "وَ") : M(pre, tige + U, "");
-    else if (c === "2fs") r = M(pre, tige + I, mode === "indicatif" ? "ينَ" : "ي");
-    else if (c === "duel") r = M(pre, tige + U, mode === "indicatif" ? "وَانِ" : "وَا");
-    else if (c === "mp") r = M(pre, tige + U, mode === "indicatif" ? "ونَ" : "وا");
-    else r = M(pre, tige + U, "ونَ");
+    if (c === "sing") f = mode === "indicatif" ? M(pre, tige + U, "و") : mode === "subjonctif" ? M(pre, tige + U, "وَ") : M(pre, tige + U, "");
+    else if (c === "2fs") f = M(pre, tige + I, mode === "indicatif" ? "ينَ" : "ي");
+    else if (c === "duel") f = M(pre, tige + U, mode === "indicatif" ? "وَانِ" : "وَا");
+    else if (c === "mp") f = M(pre, tige + U, mode === "indicatif" ? "ونَ" : "وا");
+    else f = M(pre, tige + U, "ونَ");
   } else if (pv === "i") {
     // يَرْمِي
-    if (c === "sing") r = mode === "indicatif" ? M(pre, tige + I, "ي") : mode === "subjonctif" ? M(pre, tige + I, "يَ") : M(pre, tige + I, "");
-    else if (c === "2fs") r = M(pre, tige + I, mode === "indicatif" ? "ينَ" : "ي");
-    else if (c === "duel") r = M(pre, tige + I, mode === "indicatif" ? "يَانِ" : "يَا");
-    else if (c === "mp") r = M(pre, tige + U, mode === "indicatif" ? "ونَ" : "وا");
-    else r = M(pre, tige + I, "ينَ");
+    if (c === "sing") f = mode === "indicatif" ? M(pre, tige + I, "ي") : mode === "subjonctif" ? M(pre, tige + I, "يَ") : M(pre, tige + I, "");
+    else if (c === "2fs") f = M(pre, tige + I, mode === "indicatif" ? "ينَ" : "ي");
+    else if (c === "duel") f = M(pre, tige + I, mode === "indicatif" ? "يَانِ" : "يَا");
+    else if (c === "mp") f = M(pre, tige + U, mode === "indicatif" ? "ونَ" : "وا");
+    else f = M(pre, tige + I, "ينَ");
   } else {
     // يَنْسَى
-    if (c === "sing") r = mode === "apocope" ? M(pre, tige + A, "") : M(pre, tige + A, "ى");
-    else if (c === "2fs") r = M(pre, tige + A, mode === "indicatif" ? "يْنَ" : "يْ");
-    else if (c === "duel") r = M(pre, tige + A, mode === "indicatif" ? "يَانِ" : "يَا");
-    else if (c === "mp") r = M(pre, tige + A, mode === "indicatif" ? "وْنَ" : "وْا");
-    else r = M(pre, tige + A, "يْنَ");
+    if (c === "sing") f = mode === "apocope" ? M(pre, tige + A, "") : M(pre, tige + A, "ى");
+    else if (c === "2fs") f = M(pre, tige + A, mode === "indicatif" ? "يْنَ" : "يْ");
+    else if (c === "duel") f = M(pre, tige + A, mode === "indicatif" ? "يَانِ" : "يَا");
+    else if (c === "mp") f = M(pre, tige + A, mode === "indicatif" ? "وْنَ" : "وْا");
+    else f = M(pre, tige + A, "يْنَ");
   }
-  return temps === "imperatif" ? imperatifDe(r, pv === "u" ? "اُ" : "اِ") : r;
+  if (temps !== "imperatif") return f;
+  // L'alif d'appui seulement si la tige commence par un soukoun (اُدْعُ, اِرْمِ ; mais قِ, رَ).
+  return imperatifDe(f, x.forme === 1 && tige[1] !== S ? "" : appuiImperatif(x));
 }
 
+/* ---------- Le sourd ---------- */
+
+/** Les deux dernières lettres fusionnent : leur voyelle passe à la lettre d'avant si elle n'en a pas (أَحْبَبَ → أَحَبَّ). */
+function fusion(separe: string): string {
+  const c2 = separe.at(-3) as string;
+  const voyelle = separe.at(-2) as string;
+  let avant = separe.slice(0, -3);
+  if (avant.endsWith(S)) avant = avant.slice(0, -1) + voyelle;
+  return avant + c2 + SH;
+}
+
+/** Fusion devant une voyelle (مَدَّ, يُحِبُّ), lettres séparées devant un soukoun (مَدَدْتُ, يَمْدُدْنَ, أَحْبَبْتُ). */
 function sourd(x: Verbe, temps: Temps, p: Personne): Morceaux {
-  const [f, a] = x.racine;
-  const pv = x.present ?? "u";
-  if (temps === "accompli") {
-    // مَدَّ (fusion) devant une voyelle ; مَدَدْتُ (séparées) devant un soukoun.
-    const fusion = f + A + a + SH;
-    const separe = f + A + a + V[x.passe ?? "a"] + a;
-    return ["3ms", "3fs", "3md", "3fd", "3mp"].includes(p) ? accompliRegulier(fusion, p) : accompliRegulier(separe, p);
+  const passif = estPassif(temps);
+  if (estAccompli(temps)) {
+    const separe = radicalAccompli(x, passif);
+    return accompliRegulier(ACCOMPLI_VOYELLE.includes(p) ? fusion(separe) : separe, p);
   }
-  const fusion = f + V[pv] + a + SH; // مُدّ
-  const separe = f + S + a + V[pv] + a; // مْدُد
-  const mode = temps === "inaccompli" ? "indicatif" : temps === "subjonctif" ? "subjonctif" : "apocope";
-  const c = classe(p);
-  if (c === "fp") {
-    const r = inaccompliRegulier(separe, A, p, mode);
-    return temps === "imperatif" ? imperatifDe(r, pv === "u" ? "اُ" : "اِ") : r;
+  const { radical: separe, voyellePrefixe } = radicalInaccompli(x, passif);
+  const mode = modeDe(temps);
+  if (classe(p) === "fp") {
+    const r = inaccompliRegulier(separe, voyellePrefixe, p, mode);
+    return temps === "imperatif" ? imperatifDe(r, appuiImperatif(x)) : r;
   }
-  // L'apocopé usuel garde la fusion avec une fatha (لَمْ يَمُدَّ), comme le subjonctif.
-  const r = inaccompliRegulier(fusion, A, p, mode === "apocope" ? "subjonctif" : mode);
-  return temps === "imperatif" ? imperatifDe(r, "") : r;
+  // L'apocopé usuel garde la fusion avec une fatha (لَمْ يَمُدَّ, لَمْ يُحِبَّ), comme le subjonctif.
+  const r = inaccompliRegulier(fusion(separe), voyellePrefixe, p, mode === "apocope" ? "subjonctif" : mode);
+  return temps === "imperatif" ? imperatifDe(r, x.forme === 1 ? "" : appuiImperatif(x)) : r;
+}
+
+/* ---------- L'écriture : les prolongations et le support de la hamza ---------- */
+
+const MARQUE = /[ً-ْٰ]/;
+type Jeton = { l: string; s: string; m: number };
+
+/** Le mot, lettre par lettre (chaque lettre avec ses signes et le morceau d'où elle vient). */
+function enJetons(f: Morceaux): Jeton[] {
+  const j: Jeton[] = [];
+  [f.prefixe, f.radical, f.terminaison].forEach((t, m) => {
+    for (const c of t) {
+      if (MARQUE.test(c) && j.length) j[j.length - 1].s += c;
+      else j.push({ l: c, s: "", m });
+    }
+  });
+  return j;
+}
+
+function deJetons(j: Jeton[]): Morceaux {
+  const t = ["", "", ""];
+  for (const x of j) t[x.m] += x.l + x.s;
+  return M(t[0], t[1], t[2]);
+}
+
+const voyelleDe = (s: string): Voyelle | "0" => (s.includes(I) ? "i" : s.includes(U) ? "u" : s.includes(A) ? "a" : "0");
+
+/** La lettre est-elle une voyelle longue (ا après fatha, و après damma, ي après kasra, sans signe) ? */
+function prolongation(j: Jeton[], i: number): Voyelle | "" {
+  const x = j[i];
+  const avant = j[i - 1];
+  if (!avant || x.s) return "";
+  const va = voyelleDe(avant.s);
+  if (x.l === "ا" && va === "a") return "a";
+  if (x.l === "و" && va === "u") return "u";
+  if (x.l === "ي" && va === "i") return "i";
+  return "";
+}
+
+/** Le support de la hamza, d'après sa voyelle et celle de la lettre d'avant (la plus forte l'emporte : i, puis u, puis a). */
+function support(j: Jeton[], i: number): string {
+  const propre = voyelleDe(j[i].s);
+  if (i === 0) return propre === "i" ? "إ" : "أ";
+  const avant = j[i - 1];
+  const longue = prolongation(j, i - 1);
+  const va = longue ? "0" : voyelleDe(avant.s);
+  // En fin de mot, seule compte la voyelle d'avant : قَرَأَ, قُرِئَ, جَاءَ, يَجِيءُ.
+  if (i === j.length - 1) return longue || va === "0" ? "ء" : va === "i" ? "ئ" : va === "u" ? "ؤ" : "أ";
+  // Après ā : sur la ligne avec une fatha (تَسَاءَلَ, يَشَاءَانِ), sinon selon sa voyelle (يَشَاؤُونَ, تَشَائِينَ).
+  if (longue === "a") return propre === "i" ? "ئ" : propre === "u" ? "ؤ" : "ء";
+  if (longue === "u") return propre === "i" ? "ئ" : "ء";
+  if (longue === "i" || (avant.l === "ي" && va === "0")) return "ئ";
+  const ordre = ["i", "u", "a", "0"];
+  const forte = ordre.indexOf(va) < ordre.indexOf(propre) ? va : propre;
+  return forte === "i" ? "ئ" : forte === "u" ? "ؤ" : "أ";
+}
+
+/**
+ * Écrit le mot comme on l'écrit vraiment : la prolongation sans soukoun (يُوصِلُ, pas يُوْصِلُ), et pour
+ * un hamzé, chaque hamza sur son support. Deux hamzas qui se suivent, la seconde sans voyelle, font une
+ * voyelle longue (أَأْكُلُ → آكُلُ, أُؤْمِنُ → أُومِنُ) ; une hamza avec fatha devant un alif fait آ (قَرَآ).
+ */
+function ecrire(f: Morceaux, hamze: boolean): Morceaux {
+  const j = enJetons(f);
+  for (let i = 1; i < j.length; i++) {
+    const va = voyelleDe(j[i - 1].s);
+    if (j[i].s === S && ((j[i].l === "و" && va === "u") || (j[i].l === "ي" && va === "i"))) j[i].s = "";
+  }
+  // Deux lettres pareilles, la première sans voyelle, s'écrivent une fois avec une chadda (كُنْنَا → كُنَّا, آمَنْنَا → آمَنَّا).
+  for (let i = 0; i + 1 < j.length; i++)
+    if (j[i].l === j[i + 1].l && j[i].s === S && voyelleDe(j[i + 1].s) !== "0" && !HAMZAS.has(j[i].l)) {
+      j[i] = { l: j[i].l, s: SH + j[i + 1].s, m: j[i].m };
+      j.splice(i + 1, 1);
+    }
+  if (hamze) {
+    for (let i = 0; i + 1 < j.length; i++) {
+      if (!HAMZAS.has(j[i].l) || !HAMZAS.has(j[i + 1].l) || j[i + 1].s !== S) continue;
+      const va = voyelleDe(j[i].s);
+      if (va === "a") {
+        j[i] = { l: "آ", s: "", m: j[i].m };
+        j.splice(i + 1, 1);
+      } else if (va !== "0") j[i + 1] = { l: va === "u" ? "و" : "ي", s: "", m: j[i + 1].m };
+    }
+    for (let i = 0; i < j.length; i++) if (HAMZAS.has(j[i].l)) j[i] = { ...j[i], l: support(j, i) };
+    for (let i = 0; i + 1 < j.length; i++)
+      if (j[i].l === "أ" && voyelleDe(j[i].s) === "a" && j[i + 1].l === "ا" && !j[i + 1].s) {
+        j[i] = { l: "آ", s: "", m: j[i].m };
+        j.splice(i + 1, 1);
+      }
+  }
+  return deJetons(j);
 }
 
 /* ---------- Le conjugueur ---------- */
 
-/** Les temps qu'un verbe propose (le passif : verbes sains et dérivés transitifs). */
+/** Les temps qu'un verbe propose (le passif : les verbes transitifs). */
 export function tempsDe(x: Verbe): Temps[] {
   const base: Temps[] = ["accompli", "inaccompli", "subjonctif", "apocope", "imperatif"];
-  return x.transitif && (x.famille === "sain" || x.famille === "derive") ? [...base, "passif-accompli", "passif-inaccompli"] : base;
+  return x.transitif ? [...base, "passif-accompli", "passif-inaccompli"] : base;
 }
 
 /** Les personnes d'un temps (l'impératif n'a que la deuxième personne). */
@@ -463,18 +753,9 @@ export const personnesDe = (temps: Temps) => (temps === "imperatif" ? PERSONNES.
 /** La forme d'un verbe, à un temps et une personne, en morceaux colorables. */
 export function conjuguer(x: Verbe, temps: Temps, p: Personne): Morceaux {
   if (temps === "imperatif" && !PERSONNES_IMPERATIF.includes(p)) throw new Error("L'impératif n'existe qu'à la deuxième personne.");
-  let r: Morceaux;
-  if (x.famille === "assimile") r = assimile(x, temps, p);
-  else if (x.famille === "creux") r = creux(x, temps, p);
-  else if (x.famille === "defectueux") r = defectueux(x, temps, p);
-  else if (x.famille === "sourd") r = sourd(x, temps, p);
-  else if (temps === "accompli" || temps === "passif-accompli") r = accompliRegulier(radicalAccompli(x, temps === "passif-accompli"), p);
-  else {
-    const { radical, voyellePrefixe } = radicalInaccompli(x, temps === "passif-inaccompli");
-    const mode = temps === "subjonctif" ? "subjonctif" : temps === "apocope" || temps === "imperatif" ? "apocope" : "indicatif";
-    r = inaccompliRegulier(radical, voyellePrefixe, p, mode);
-    if (temps === "imperatif") r = imperatifDe(r, appuiImperatif(x));
-  }
+  const g = genreDe(x);
+  const brut = g === "creux" ? creux(x, temps, p) : g === "defectueux" ? defectueux(x, temps, p) : g === "sourd" ? sourd(x, temps, p) : sain(x, temps, p);
+  const r = ecrire(brut, racineDe(x).includes("ء"));
   // Le subjonctif et l'apocopé se montrent avec leur particule (لَنْ يَكْتُبَ, لَمْ يَكْتُبْ).
   const particule = NOMS_TEMPS[temps].particule;
   return particule ? { ...r, particule } : r;
@@ -486,8 +767,8 @@ export const ecrite = (m: Morceaux) => `${m.prefixe}${m.radical}${m.terminaison}
 /** Le verbe tel qu'on le cite : l'accompli et l'inaccompli à la 3e personne (كَتَبَ يَكْتُبُ). */
 export const citation = (x: Verbe) => ({ accompli: ecrite(conjuguer(x, "accompli", "3ms")), inaccompli: ecrite(conjuguer(x, "inaccompli", "3ms")) });
 
-/** L'autre apocopé du verbe sourd, les deux lettres séparées (لَمْ يَمْدُدْ), à la 3e personne. */
+/** L'autre apocopé du verbe sourd, les deux lettres séparées (لَمْ يَمْدُدْ, لَمْ يُحْبِبْ), à la 3e personne. */
 export function apocopeSepare(x: Verbe): string {
-  const [f, a] = x.racine;
-  return `يَ${f}${S}${a}${V[x.present ?? "u"]}${a}${S}`.normalize("NFC");
+  const { radical, voyellePrefixe } = radicalInaccompli(x, false);
+  return `ي${voyellePrefixe}${radical}${S}`.normalize("NFC");
 }

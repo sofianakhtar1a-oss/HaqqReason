@@ -7,7 +7,7 @@ import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
 import { carteLettre, formes, LETTRES, PAIRES, PARCOURS_ALPHABET, SIGNES } from "../src/lib/langues/arabe/alphabet";
 import { GESTES } from "../src/lib/langues/arabe/articulation";
-import { conjuguer, ecrite, idVerbe, PERSONNES, tempsDe, VERBES } from "../src/lib/langues/arabe/conjugaison";
+import { apocopeSepare, conjuguer, ecrite, idVerbe, PERSONNES, tempsDe, VERBES } from "../src/lib/langues/arabe/conjugaison";
 import { formeArabe, motsMalVocalises, soukounsQuiSeSuivent, verifierArabe } from "../src/lib/langues/arabe/ecriture";
 import { THEMES_AR, TOUTES_LES_ENTREES_AR } from "../src/lib/langues/arabe/themes/index";
 import { idMot } from "../src/lib/langues/dictionnaire";
@@ -133,8 +133,114 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
     ["سعد-3", "inaccompli", "3ms", "يُسَاعِدُ"],
     ["جمع-8", "accompli", "3ms", "اِجْتَمَعَ"],
     ["خدم-10", "inaccompli", "3ms", "يَسْتَخْدِمُ"],
+    // Deux lettres pareilles s'écrivent une fois, avec une chadda.
+    ["كون-1", "accompli", "1p", "كُنَّا"],
+    ["كون-1", "inaccompli", "3fp", "يَكُنَّ"],
+    ["ظنن-1", "accompli", "1p", "ظَنَنَّا"],
+    // Le passif des verbes faibles.
+    ["قول-1", "passif-accompli", "3ms", "قِيلَ"],
+    ["قول-1", "passif-accompli", "1s", "قِلْتُ"],
+    ["قول-1", "passif-inaccompli", "3ms", "يُقَالُ"],
+    ["دعو-1", "passif-accompli", "3ms", "دُعِيَ"],
+    ["دعو-1", "passif-accompli", "3mp", "دُعُوا"],
+    ["دعو-1", "passif-inaccompli", "3ms", "يُدْعَى"],
+    ["مدد-1", "passif-accompli", "3ms", "مُدَّ"],
+    ["مدد-1", "passif-inaccompli", "3ms", "يُمَدُّ"],
+    ["وجد-1", "passif-accompli", "3ms", "وُجِدَ"],
+    ["وجد-1", "passif-inaccompli", "3ms", "يُوجَدُ"],
+    // Les quadrilitères.
+    ["ترجم-1", "accompli", "1s", "تَرْجَمْتُ"],
+    ["ترجم-1", "inaccompli", "3ms", "يُتَرْجِمُ"],
+    ["ترجم-1", "imperatif", "2ms", "تَرْجِمْ"],
+    ["ترجم-1", "passif-accompli", "3ms", "تُرْجِمَ"],
+    ["طمأن-1", "inaccompli", "3ms", "يُطَمْئِنُ"],
+    // Les hamzés : le support de la hamza.
+    ["أكل-1", "inaccompli", "3ms", "يَأْكُلُ"],
+    ["أكل-1", "inaccompli", "1s", "آكُلُ"],
+    ["أكل-1", "imperatif", "2ms", "كُلْ"],
+    ["أخذ-1", "imperatif", "2mp", "خُذُوا"],
+    ["أمر-1", "imperatif", "2ms", "مُرْ"],
+    ["أكل-1", "passif-inaccompli", "3ms", "يُؤْكَلُ"],
+    ["أذن-1", "imperatif", "2ms", "اِئْذَنْ"],
+    ["أذن-1", "accompli", "1p", "أَذِنَّا"],
+    ["سأل-1", "inaccompli", "3ms", "يَسْأَلُ"],
+    ["سأل-1", "imperatif", "2ms", "اِسْأَلْ"],
+    ["سأل-1", "passif-accompli", "3ms", "سُئِلَ"],
+    ["قرأ-1", "accompli", "3md", "قَرَآ"],
+    ["قرأ-1", "accompli", "3mp", "قَرَؤُوا"],
+    ["قرأ-1", "inaccompli", "2fs", "تَقْرَئِينَ"],
+    ["قرأ-1", "inaccompli", "3md", "يَقْرَآنِ"],
+    ["قرأ-1", "imperatif", "2ms", "اِقْرَأْ"],
+    ["قرأ-1", "passif-accompli", "3ms", "قُرِئَ"],
+    ["أمن-4", "accompli", "3ms", "آمَنَ"],
+    ["أمن-4", "accompli", "1p", "آمَنَّا"],
+    ["أمن-4", "inaccompli", "3ms", "يُؤْمِنُ"],
+    ["أمن-4", "inaccompli", "1s", "أُومِنُ"],
+    ["أدي-2", "inaccompli", "3ms", "يُؤَدِّي"],
+    ["أدي-2", "imperatif", "2ms", "أَدِّ"],
+    ["سأل-6", "accompli", "3ms", "تَسَاءَلَ"],
+    // Les doublement faibles.
+    ["رأي-1", "accompli", "1s", "رَأَيْتُ"],
+    ["رأي-1", "inaccompli", "3ms", "يَرَى"],
+    ["رأي-1", "inaccompli", "3mp", "يَرَوْنَ"],
+    ["رأي-1", "apocope", "3ms", "يَرَ"],
+    ["رأي-1", "imperatif", "2ms", "رَ"],
+    ["رأي-1", "passif-accompli", "3ms", "رُئِيَ"],
+    ["رأي-1", "passif-inaccompli", "3ms", "يُرَى"],
+    ["أتي-1", "inaccompli", "3ms", "يَأْتِي"],
+    ["أتي-1", "inaccompli", "1s", "آتِي"],
+    ["أتي-1", "imperatif", "2ms", "اِئْتِ"],
+    ["جيء-1", "accompli", "3ms", "جَاءَ"],
+    ["جيء-1", "accompli", "1s", "جِئْتُ"],
+    ["جيء-1", "inaccompli", "3ms", "يَجِيءُ"],
+    ["جيء-1", "apocope", "3ms", "يَجِئْ"],
+    ["شيء-1", "inaccompli", "3ms", "يَشَاءُ"],
+    ["شيء-1", "accompli", "1s", "شِئْتُ"],
+    ["وقي-1", "inaccompli", "3ms", "يَقِي"],
+    ["وقي-1", "imperatif", "2ms", "قِ"],
+    ["وقي-1", "imperatif", "2mp", "قُوا"],
+    ["روي-1", "inaccompli", "3mp", "يَرْوُونَ"],
+    // Les formes dérivées des verbes faibles.
+    ["قوم-4", "accompli", "1s", "أَقَمْتُ"],
+    ["قوم-4", "inaccompli", "3ms", "يُقِيمُ"],
+    ["قوم-4", "apocope", "3ms", "يُقِمْ"],
+    ["قوم-4", "imperatif", "2ms", "أَقِمْ"],
+    ["قوم-4", "passif-accompli", "3ms", "أُقِيمَ"],
+    ["قوم-4", "passif-inaccompli", "3ms", "يُقَامُ"],
+    ["خير-8", "accompli", "3ms", "اِخْتَارَ"],
+    ["خير-8", "accompli", "1s", "اِخْتَرْتُ"],
+    ["خير-8", "passif-accompli", "3ms", "اُخْتِيرَ"],
+    ["زيد-8", "inaccompli", "3ms", "يَزْدَادُ"],
+    ["طوع-10", "inaccompli", "3ms", "يَسْتَطِيعُ"],
+    ["طوع-10", "apocope", "3ms", "يَسْتَطِعْ"],
+    ["سمو-2", "inaccompli", "3ms", "يُسَمِّي"],
+    ["سمو-2", "passif-accompli", "3ms", "سُمِّيَ"],
+    ["ندو-3", "passif-accompli", "3ms", "نُودِيَ"],
+    ["عطو-4", "accompli", "1s", "أَعْطَيْتُ"],
+    ["عطو-4", "inaccompli", "3mp", "يُعْطُونَ"],
+    ["عطو-4", "imperatif", "2ms", "أَعْطِ"],
+    ["عطو-4", "passif-inaccompli", "3ms", "يُعْطَى"],
+    ["مني-5", "inaccompli", "3ms", "يَتَمَنَّى"],
+    ["مني-5", "imperatif", "2ms", "تَمَنَّ"],
+    ["نهي-8", "inaccompli", "3ms", "يَنْتَهِي"],
+    ["شري-8", "passif-inaccompli", "3ms", "يُشْتَرَى"],
+    ["حبب-4", "accompli", "3ms", "أَحَبَّ"],
+    ["حبب-4", "accompli", "1s", "أَحْبَبْتُ"],
+    ["حبب-4", "inaccompli", "3ms", "يُحِبُّ"],
+    ["حبب-4", "inaccompli", "3fp", "يُحْبِبْنَ"],
+    ["حبب-4", "imperatif", "2ms", "أَحِبَّ"],
+    ["مرر-10", "accompli", "1s", "اِسْتَمْرَرْتُ"],
+    ["مرر-10", "inaccompli", "3ms", "يَسْتَمِرُّ"],
+    ["همم-8", "accompli", "3ms", "اِهْتَمَّ"],
+    ["وصل-8", "accompli", "3ms", "اِتَّصَلَ"],
+    ["وصل-8", "inaccompli", "3ms", "يَتَّصِلُ"],
+    ["أخذ-8", "accompli", "3ms", "اِتَّخَذَ"],
+    ["وصل-4", "inaccompli", "3ms", "يُوصِلُ"],
   ];
   for (const [id, t, p, attendu] of attendus) assert.equal(f(id, t, p), attendu.normalize("NFC"), `${id} ${t} ${p}`);
+  assert.equal(new Set(VERBES.map(idVerbe)).size, VERBES.length, "deux verbes ont le même identifiant");
+  assert.equal(apocopeSepare(v("حبب-4")), "يُحْبِبْ".normalize("NFC"));
+  assert.equal(apocopeSepare(v("مدد-1")), "يَمْدُدْ".normalize("NFC"));
   // Chaque forme de chaque verbe est entièrement vocalisée.
   let n = 0;
   for (const x of VERBES)

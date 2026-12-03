@@ -159,7 +159,7 @@ function Portes({ onOuvrir }: { onOuvrir: (chemin: string) => void }) {
           <Clock className="size-6 shrink-0" aria-hidden="true" />
           <span>
             <strong>Le conjugueur</strong>
-            <span>Choisis un verbe arabe et vois-le à toutes les personnes : l&apos;accompli, l&apos;inaccompli, le subjonctif, l&apos;apocopé et l&apos;impératif, entièrement vocalisés, la racine en couleur.</span>
+            <span>Choisis un verbe arabe, sain, faible, hamzé ou quadrilitère, et vois-le à toutes les personnes : l&apos;accompli, l&apos;inaccompli, le subjonctif, l&apos;apocopé, l&apos;impératif et le passif, entièrement vocalisés, la racine en couleur.</span>
           </span>
         </button>
       ) : (
