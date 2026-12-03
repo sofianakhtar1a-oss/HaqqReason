@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, BookMarked, BookOpen, Ear, GraduationCap, Sparkles } from "lucide-react";
+import { ArrowRight, AudioLines, BookMarked, BookOpen, Ear, GraduationCap, Mic, Sparkles } from "lucide-react";
 import { useMemo, useState } from "react";
 import { carteLettre, lettreDe, LETTRES, PARCOURS_ALPHABET } from "@/lib/langues/arabe/alphabet";
 import { elementDe, elementDEntree } from "@/lib/langues/dictionnaire";
@@ -17,7 +17,8 @@ import "./arabe.css";
 /*
  * « Aujourd'hui » dans la maison de l'arabe : le mot du jour (vocalisé, lu à voix haute), la journée
  * (objectif, série, séance), l'alphabet (les lettres apprises, l'étape à reprendre), de quoi progresser
- * (règles, dictées, lectures), les thèmes en cours et le dictionnaire.
+ * (apprendre à lire, lire tout seul, le tajwīd, règles, dictées, lectures), les thèmes en cours et le
+ * dictionnaire.
  */
 
 type Props = { lancer: (l: Lancement) => void; aller: (hash: string) => void };
@@ -89,6 +90,33 @@ export function AccueilArabe({ lancer, aller }: Props) {
           Pour progresser
         </h2>
         <div className="lg-progresser-grille">
+          <button type="button" className="lg-progresser-carte" onClick={() => aller("alphabet/lire")}>
+            <GraduationCap className="size-6 text-accent" aria-hidden="true" />
+            <span className="min-w-0 flex-1">
+              <span className="lg-progresser-etiquette">Apprendre à lire</span>
+              <span className="lg-element-titre">Syllabe après syllabe</span>
+              <span className="lg-element-infos">Voyelles, soukoun, chadda, lettres lunaires et solaires : chaque étape s&apos;écoute, puis s&apos;entraîne.</span>
+            </span>
+            <ArrowRight className="size-4" aria-hidden="true" />
+          </button>
+          <button type="button" className="lg-progresser-carte" onClick={() => aller("alphabet/lire/seul")}>
+            <Mic className="size-6 text-accent" aria-hidden="true" />
+            <span className="min-w-0 flex-1">
+              <span className="lg-progresser-etiquette">Lis tout seul</span>
+              <span className="lg-element-titre">Des mots de 2 à 5 lettres</span>
+              <span className="lg-element-infos">De vrais mots (5 lettres et plus au dernier niveau) : lis-les à voix haute, puis touche un bouton pour entendre comment ils se lisent.</span>
+            </span>
+            <ArrowRight className="size-4" aria-hidden="true" />
+          </button>
+          <button type="button" className="lg-progresser-carte" onClick={() => aller("alphabet/tajwid")}>
+            <AudioLines className="size-6 text-accent" aria-hidden="true" />
+            <span className="min-w-0 flex-1">
+              <span className="lg-progresser-etiquette">Le tajwīd</span>
+              <span className="lg-element-titre">Réciter le Coran selon Ḥafṣ</span>
+              <span className="lg-element-infos">Toutes les règles, en couleurs, avec les temps d&apos;allongement et des exercices tirés du Coran.</span>
+            </span>
+            <ArrowRight className="size-4" aria-hidden="true" />
+          </button>
           <button type="button" className="lg-progresser-carte" onClick={() => aller("regles")}>
             <Sparkles className="size-6 text-accent" aria-hidden="true" />
             <span className="min-w-0 flex-1">
