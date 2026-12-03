@@ -1,11 +1,12 @@
 "use client";
 
-import { ArrowLeft, Award, Clock, Compass, NotebookPen, Play, Sparkles, Star, Trophy } from "lucide-react";
+import { ArrowLeft, Award, Clock, Compass, NotebookPen, Play, Sparkles, Sprout, Star, Trophy } from "lucide-react";
 import { sectionDe, NOMS_NIVEAUX, sectionsDe } from "@/lib/regles";
 import { type Resultat, useProgression } from "@/lib/regles/progression";
 import { lireRef, seriePositionnement, serieExamen, useSuivi } from "@/lib/regles/suivi";
 import { useLangue } from "../contexte";
 import { Carnet } from "./Carnet";
+import { Comprendre } from "../arabe/Comprendre";
 import { PageConjugueur } from "./Conjugueur";
 import { diplome, Examens } from "./Examens";
 import { NIVEAUX, type Section } from "@/lib/regles/types";
@@ -29,6 +30,9 @@ export function Regles({ detail, onOuvrir, onRemplacer }: Props) {
   const [sId, lId] = (detail ?? "").split("/");
   if (sId === "machine") return <PageMachine onRetour={() => onOuvrir(null)} />;
   if (sId === "conjugueur") return <PageConjugueur onRetour={() => onOuvrir(null)} />;
+  // Comprendre l'arabe : les racines, les schèmes, les textes expliqués (#regles/comprendre/…).
+  if (sId === "comprendre")
+    return <Comprendre chemin={(detail ?? "").split("/").slice(1)} onOuvrir={(c) => onOuvrir(c ? `comprendre/${c}` : "comprendre")} onRetour={() => onOuvrir(null)} />;
   if (sId === "carnet") return <Carnet onRetour={() => onOuvrir(null)} onLecon={(chemin) => onRemplacer(chemin)} />;
   if (sId === "examens") return <Examens onRetour={() => onOuvrir(null)} onLecon={(chemin) => onRemplacer(chemin)} />;
   if (sId === "positionnement")
@@ -139,6 +143,16 @@ function Portes({ onOuvrir }: { onOuvrir: (chemin: string) => void }) {
       </div>
 
       <Outils onOuvrir={onOuvrir} />
+
+      {arabe && (
+        <button type="button" className="rg-bandeau-machine rg-bandeau-comprendre" onClick={() => onOuvrir("comprendre")}>
+          <Sprout className="size-6 shrink-0" aria-hidden="true" />
+          <span>
+            <strong>Comprendre l&apos;arabe</strong>
+            <span>Les racines et leurs familles de mots, les schèmes qui fabriquent les mots, et des textes expliqués mot à mot, du A1 au C2.</span>
+          </span>
+        </button>
+      )}
 
       {arabe ? (
         <button type="button" className="rg-bandeau-machine" onClick={() => onOuvrir("conjugueur")}>
