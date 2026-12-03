@@ -21,7 +21,7 @@ toutes les 20 minutes ; tests, typage, lint, build ; commit et mise en ligne de 
 - [x] Tajwid (Hafs) : leçons, règles toutes, exercices tirés du Coran et vérifiés par un moteur de
       règles — 30
 - [x] Vocabulaire unifié : une seule section, 42 thèmes, plus de 10 000 mots relus — 30
-- [ ] Vérifications et mise en ligne — 5
+- [x] Vérifications et mise en ligne — 5
 
 ## Journal
 
@@ -40,4 +40,10 @@ toutes les 20 minutes ; tests, typage, lint, build ; commit et mise en ligne de 
   classement pour chaque réponse ; l'article après une particule bien lu (وَالشَّمْسُ « wash-shamsu »,
   104 lectures du vocabulaire corrigées) ; l'arabe isolé dans les textes français.
 
-Avancement : 95 % (reste : vérifications finales et mise en ligne).
+- 3 déc. 16 h 51 — Accueil de l'arabe : cartes « Apprendre à lire », « Lis tout seul », « Le tajwīd »
+  (4ef5085).
+- 3 déc. 16 h 56 — Relecture indépendante de la lecture, corrections : alif d'appui (جُزْءًا, شَيْئًا),
+  ى après tanwīn, pronoms suffixes, pourquoi le lām s'efface (27ee164). Les 19 séries de tests, le lint
+  et le build passent ; captures sur téléphone vérifiées ; mises en ligne réussies.
+
+Avancement : 100 %.
