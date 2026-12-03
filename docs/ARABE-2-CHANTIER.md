@@ -21,7 +21,7 @@ les 20 minutes ; tests, typage, lint, build ; commit et mise en ligne de chaque 
 - [x] Méthode de lecture : des syllabes aux phrases sans harakat, animée, colorée, exercices sans fin — 18
 - [x] Comprendre l'arabe : racines et schèmes, textes à comprendre — 8
 - [x] Vocabulaire : plus de 4 000 mots par fréquence, vérifiés — 14
-- [ ] Vérifications et mise en ligne — 5
+- [x] Vérifications et mise en ligne — 5
 
 ## Journal
 
@@ -39,3 +39,7 @@ les 20 minutes ; tests, typage, lint, build ; commit et mise en ligne de chaque 
   faibles (رَأَى, أَتَى, وَقَى, رَوَى, جَاءَ, شَاءَ) ; quadrilitères ; dérivés des faibles (أَقَامَ,
   اِخْتَارَ, أَعْطَى, أَحَبَّ, اِتَّصَلَ, اِتَّخَذَ…) ; passif des faibles. Correction : كُنَّا, يَكُنَّ, ظَنَنَّا
   (deux lettres pareilles, une chadda). Les 4 339 formes déjà là sont identiques, sauf ces 27-là.
+- 3 déc. 13 h 58 — Fin du chantier (100 %). Les 18 suites de tests passent, typage et lint sans
+  erreur, build réussi ; captures sur téléphone (Comprendre l'arabe, conjugueur, fiche de lettre avec
+  la bouche, dictée longue, étape de lecture, porte des langues) ; les trois mises en ligne de l'après-midi
+  sont déployées.
