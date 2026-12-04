@@ -19,6 +19,8 @@ export type AEnregistrer = {
   /** Comment le dire, en clair (« ba », « le nom de la lettre »…). */
   aide: string;
   groupe: GroupeStudio;
+  /** La façon de lire que l'application demande pour ce texte (pour le faire entendre à l'identique). */
+  options?: { lecture?: FaconDeLire; translit?: string };
 };
 
 export const GROUPES_STUDIO = ["Lettres et voyelles", "Noms des lettres", "Signes", "Syllabes", "Prononcer juste", "Mots d'exemple"] as const;
@@ -51,7 +53,7 @@ export function aEnregistrer(): AEnregistrer[] {
     const cle = empreinteSon(dit);
     if (vus.has(cle)) return;
     vus.add(cle);
-    liste.push({ cle, dit, texte, aide, groupe });
+    liste.push({ cle, dit, texte, aide, groupe, options });
   };
   for (const l of LETTRES) {
     for (const [v, , son] of VOYELLES) {

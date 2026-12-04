@@ -23,7 +23,7 @@ affiché, ou si une oreille qualifiée (le créateur) l'a validé. Tout le reste
   WAV mono 24 kHz, réécoute, garder ou jeter, raccourcis clavier ; l'espace public des sons se crée
   seul — 15
 - [x] La file de validation : ✓ / ✗ avec commentaire, séries de 50, compteurs ; « tous les sons » — 10
-- [x] Le Coran : minutage quran-align (CC BY 4.0) ; 808 mots et passages du pont sur 986 dits par
+- [x] Le Coran : minutage quran-align (CC BY 4.0) ; 757 mots et passages du pont sur 986 dits par
   al-Ḥuṣarī, chacun là où il se dit sans liaison avec ses voisins, avec la lecture qu'on y entend — 15
 - [x] « Les vrais sons » : ce qui parle, d'où ça vient, licences et liens — 5
 - [ ] La voix générée pour le vocabulaire et les phrases : moteur choisi, génération prête, sons

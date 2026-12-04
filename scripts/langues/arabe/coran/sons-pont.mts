@@ -80,8 +80,13 @@ function bornes(k: string, de: number, a: number): [number, number] | null {
 }
 
 const ALIF_WASLA = "ٱ";
-/** Le mot `i` se dit-il seul, sans que le mot suivant change sa fin ? */
-const finLibre = (v: Verset, i: number) => i === v.mots.length - 1 || prononcer(v, i, i, "suite") === prononcer(v, i, i, "coupe");
+/**
+ * Le mot `i` se dit-il seul, sans que le mot suivant change sa fin ? Devant un alif de liaison, la
+ * première consonne du mot suivant s'accroche à la dernière syllabe (« rabbi‿r-ḥamhumā ») : la coupe
+ * en garderait un morceau, on n'y coupe donc pas.
+ */
+const finLibre = (v: Verset, i: number) =>
+  i === v.mots.length - 1 || (!v.textes[i + 1].startsWith(ALIF_WASLA) && prononcer(v, i, i, "suite") === prononcer(v, i, i, "coupe"));
 /** Le début du mot `i` est-il intact (début du verset, ou rien du mot d'avant ne s'y attache) ? */
 const debutLibre = (v: Verset, i: number) => i === 0 || (!v.textes[i].startsWith(ALIF_WASLA) && finLibre(v, i - 1));
 

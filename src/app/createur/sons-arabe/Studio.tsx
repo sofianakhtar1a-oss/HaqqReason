@@ -360,14 +360,16 @@ function Enregistrer({ liste, sons, base, surGarde }: { liste: AEnregistrer[]; s
               <ChevronLeft className="size-5" aria-hidden="true" />
               Précédent
             </button>
-            <button type="button" className="text-sm underline" onClick={() => void parler(element.texte, 0.8, "ar", { lecture: undefined })}>
-              Entendre la voix du téléphone (pour comparer)
-            </button>
             <button type="button" className="bouton" onClick={() => aller(1)} disabled={index >= visibles.length - 1 || etat === "enregistre"}>
               Suivant
               <ChevronRight className="size-5" aria-hidden="true" />
             </button>
           </div>
+          <p className="mt-4 text-center">
+            <button type="button" className="text-sm underline" onClick={() => void parler(element.texte, 0.8, "ar", element.options)}>
+              Entendre ce que l&apos;élève entend aujourd&apos;hui
+            </button>
+          </p>
           <p className="mt-4 text-center text-sm text-encre-douce">Clavier : Espace pour enregistrer ou arrêter, Entrée pour garder, flèches pour passer.</p>
         </div>
       )}
