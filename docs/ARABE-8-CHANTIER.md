@@ -55,3 +55,4 @@ l'alphabet, puis peut-être les mots, demanderaient une clé et des crédits : r
 - 12 h 50 : test exhaustif (91 467 textes : s'y ajoutent conjugueur, cours, « Lis tout seul », jeux de
   lettres, familles de mots, lignes de syllabes) ; sansLatin pour la translittération entre parenthèses.
 - 12 h 55 : typage, lint et construction bons.
+- 12 h 55 : commit 1273766 en ligne (déploiement réussi).
