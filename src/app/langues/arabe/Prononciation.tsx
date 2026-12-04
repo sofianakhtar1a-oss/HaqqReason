@@ -4,6 +4,7 @@ import { Eye, Gauge, Tags, Volume2 } from "lucide-react";
 import { useMemo, useState } from "react";
 import { type IdLettre, type IdSifa, type Lettre, MAKHARIJ, SIFAT } from "@/lib/langues/arabe/alphabet";
 import { type Geste, GESTES, RELACHE } from "@/lib/langues/arabe/articulation";
+import { syllabeLettre } from "@/lib/langues/arabe/sons/a-enregistrer";
 import { Bouche, useSonEtGeste, VueDessus } from "./Bouche";
 import { SansVoixArabe } from "./outils";
 
@@ -23,9 +24,8 @@ const VOYELLES: { cle: keyof typeof RELACHE; nom: string; signe: string }[] = [
  * seul (il allonge la voyelle d'avant) : on dit son nom, et rien d'autre (jamais « آ », qui ajoute une hamza).
  */
 export function syllabe(l: Pick<Lettre, "id" | "lettre">, voyelle: keyof typeof RELACHE | null): string {
-  if (l.id === "alif") return "أَلِفْ";
-  if (l.id === "hamza") return voyelle === "i" ? "إِ" : voyelle === "u" ? "أُ" : "أَ";
-  return `${l.lettre}${voyelle === "i" ? "ِ" : voyelle === "u" ? "ُ" : "َ"}`;
+  // Une seule définition, partagée avec le studio d'enregistrement (même texte, même son enregistré).
+  return syllabeLettre(l, voyelle);
 }
 
 export function description(l: Lettre, geste: Geste): string {

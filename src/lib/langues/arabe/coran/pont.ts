@@ -67,6 +67,18 @@ export type ElementPont = {
   c?: string;
 };
 
+/**
+ * Un mot ou un passage du pont dit par al-Ḥuṣarī (récitation d'enseignement d'EveryAyah) : sourate,
+ * verset, début et fin dans le fichier du verset (millisecondes), et la lecture qu'on y entend.
+ * Construit par scripts/langues/arabe/coran/sons-pont.mts (minutage quran-align, CC BY 4.0).
+ */
+export type SonPont = [s: number, v: number, debut: number, fin: number, lu: string];
+
+export type SonsPont = { source: string; recitation: string; sons: Record<string, SonPont> };
+
+/** La clé d'un élément du pont dans sons-pont.json. */
+export const cleSonPont = (palier: string, el: Pick<ElementPont, "t" | "s" | "v" | "d" | "a">) => `${palier}|${el.s}:${el.v}|${el.d ?? ""}-${el.a ?? ""}|${el.t}`;
+
 export type BanquePont = {
   source: string;
   paliers: Record<Exclude<IdPalier, "sourates" | "page">, ElementPont[]>;

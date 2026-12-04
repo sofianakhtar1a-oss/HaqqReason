@@ -29,7 +29,8 @@
     "test:videos": "tsx tests/test-videos.mts",
     "test:arabe": "tsx tests/test-arabe.mts",
     "test:tajwid": "tsx tests/test-tajwid.mts",
-    "test:coran": "tsx tests/test-coran.mts"
+    "test:coran": "tsx tests/test-coran.mts",
+    "test:sons": "tsx tests/test-sons.mts"
   },
   "dependencies": {
     "@cantoo/pdf-lib": "^2.11.1",

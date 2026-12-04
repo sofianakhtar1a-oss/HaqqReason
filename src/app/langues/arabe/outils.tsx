@@ -1,8 +1,10 @@
 "use client";
 
 import { Check, Volume2 } from "lucide-react";
-import { useState, useSyncExternalStore } from "react";
-import { type FaconDeLire, parler, retenirVoixArabe, voixArabeActuelle, voixArabes, voixDisponible, voixPour } from "@/lib/langues/voix";
+import { useEffect, useState, useSyncExternalStore } from "react";
+import { prechargerPour } from "@/lib/langues/arabe/sons/lecteur";
+import type { SonJouable } from "@/lib/langues/arabe/sons/registre";
+import { type FaconDeLire, parler, retenirVoixArabe, texteArabeDit, voixArabeActuelle, voixArabes, voixDisponible, voixPour } from "@/lib/langues/voix";
 
 /* Petites pièces communes de la maison de l'arabe : écouter, colorer une lettre dans un mot. */
 
@@ -26,22 +28,31 @@ export function useVoixArabe(): boolean {
  * pause), une phrase en entier ; « complet » fait entendre chaque voyelle écrite, tanwīn compris. Avec la
  * translittération montrée à côté, la voix dit exactement ce qu'elle montre (« kitābun », « kitāb »).
  */
-export function Ecouter({ texte, libelle, petit = false, lent = false, lecture, translit }: { texte: string; libelle?: string; petit?: boolean; lent?: boolean; lecture?: FaconDeLire; translit?: string }) {
+export function Ecouter({ texte, libelle, petit = false, lent = false, lecture, translit, son }: { texte: string; libelle?: string; petit?: boolean; lent?: boolean; lecture?: FaconDeLire; translit?: string; son?: SonJouable | null }) {
   const [joue, setJoue] = useState(false);
+  // Vrai quand c'est la voix du téléphone qui a parlé (aucun enregistrement vérifié pour ce texte).
+  const [synthese, setSynthese] = useState(false);
+  // Le vrai son de ce texte se prépare dès que le bouton s'affiche : au toucher, il part sans attendre.
+  useEffect(() => {
+    if (!son) prechargerPour(texteArabeDit(texte, { lecture, translit }));
+  }, [texte, lecture, translit, son]);
   return (
     <button
       type="button"
       className="ar-ecouter"
       data-petit={petit || undefined}
       data-joue={joue || undefined}
+      data-synthese={synthese || undefined}
+      title={synthese ? "Voix de synthèse du téléphone : ce texte n'a pas encore d'enregistrement vérifié" : undefined}
       aria-label={libelle ? `Écouter : ${libelle}` : `Écouter ${texte}`}
       onClick={() => {
         setJoue(true);
-        void parler(texte, lent ? 0.6 : 0.8, "ar", { lecture, translit }).finally(() => setJoue(false));
+        void parler(texte, lent ? 0.6 : 0.8, "ar", { lecture, translit, son, surSource: (s) => setSynthese(s === "synthese") }).finally(() => setJoue(false));
       }}
     >
       <Volume2 className={petit ? "size-4" : "size-5"} aria-hidden="true" />
       {libelle && <span>{libelle}</span>}
+      {synthese && <span className="sr-only"> (voix de synthèse du téléphone)</span>}
     </button>
   );
 }

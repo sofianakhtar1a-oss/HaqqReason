@@ -2,7 +2,8 @@
 
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { tiroir } from "@/lib/client/compte";
-import type { BanquePont } from "@/lib/langues/arabe/coran/pont";
+import { cleSonPont, type BanquePont, type ElementPont, type SonsPont } from "@/lib/langues/arabe/coran/pont";
+import type { SonJouable } from "@/lib/langues/arabe/sons/registre";
 import { basmalaAvant, type IdRecitateur, RECITATEURS, urlVerset } from "@/lib/langues/arabe/coran/recitation";
 import { lireVerset, prononcer } from "@/lib/langues/arabe/tajwid/moteur";
 
@@ -33,6 +34,34 @@ export function useBanquePont(): BanquePont | null {
     };
   }, []);
   return b;
+}
+
+/* ---------- Les mots et les passages dits par al-Ḥuṣarī ---------- */
+
+let sonsEnCache: SonsPont | null = null;
+let sonsEnRoute: Promise<SonsPont> | null = null;
+/** Les passages du récitateur pour les éléments du pont (chargés une fois, à la demande). */
+export function useSonsPont(): SonsPont | null {
+  const [s, setS] = useState<SonsPont | null>(sonsEnCache);
+  useEffect(() => {
+    if (sonsEnCache) return;
+    let vivant = true;
+    sonsEnRoute ??= import("@/lib/langues/arabe/coran/sons-pont.json").then((m) => (sonsEnCache = m.default as unknown as SonsPont));
+    void sonsEnRoute.then((x) => {
+      if (vivant) setS(x);
+    });
+    return () => {
+      vivant = false;
+    };
+  }, []);
+  return s;
+}
+
+/** Le son d'un élément du pont, s'il a un passage propre chez le récitateur : le fichier du verset, découpé. */
+export function sonDuPont(sons: SonsPont | null, palier: string, el: Pick<ElementPont, "t" | "s" | "v" | "d" | "a">): { son: SonJouable; lu: string } | null {
+  const x = sons?.sons[cleSonPont(palier, el)];
+  if (!x) return null;
+  return { son: { src: urlVerset("husary-muallim", x[0], x[1]), debut: x[2] / 1000, fin: x[3] / 1000 }, lu: x[4] };
 }
 
 /* ---------- Le texte, par juzʾ ---------- */

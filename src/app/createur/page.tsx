@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BarChart3, BookOpen, BookOpenText, Compass, Crown, Eye, Feather, FlaskConical, Languages, LayoutTemplate, Lightbulb, ShieldAlert, ShieldCheck, SlidersHorizontal, Smartphone, Wrench, PersonStanding } from "lucide-react";
+import { ArrowRight, BarChart3, BookOpen, BookOpenText, Compass, Crown, Eye, Feather, FlaskConical, Languages, LayoutTemplate, Lightbulb, Mic, ShieldAlert, ShieldCheck, SlidersHorizontal, Smartphone, Wrench, PersonStanding } from "lucide-react";
 import { listerAppareils } from "@/lib/appareils";
 import { etatContributions } from "@/lib/contributions/donnees";
 import { resumeModules } from "@/lib/modules/donnees";
@@ -173,6 +173,13 @@ export default async function EspaceCreateur() {
           <Link href="/createur/outils" className="verre flex items-center gap-4 rounded-3xl p-5 font-semibold hover:border-or">
             <Wrench className="size-6 text-or" aria-hidden="true" />
             Importer, sauvegarder, synonymes
+          </Link>
+          <Link href="/createur/sons-arabe" className="verre flex items-center gap-4 rounded-3xl p-5 font-semibold hover:border-or">
+            <Mic className="size-6 text-or" aria-hidden="true" />
+            <span>
+              Les vrais sons de l&apos;arabe
+              <span className="block text-sm font-normal text-encre-douce">Studio d&apos;enregistrement, file de validation</span>
+            </span>
           </Link>
           <Link href="/createur/contributions" className="verre flex items-center gap-4 rounded-3xl p-5 font-semibold hover:border-or">
             <Lightbulb className="size-6 text-or" aria-hidden="true" />

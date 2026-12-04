@@ -32,6 +32,7 @@ import { BienPrononcer } from "./BienPrononcer";
 import { QuizAlphabet } from "./QuizAlphabet";
 import { Syllabes } from "./Syllabes";
 import { Symboles } from "./Symboles";
+import { SonsCredits } from "./SonsCredits";
 import { EcrireLettres } from "./Ecrire";
 import { JeuxLettres } from "./JeuxLettres";
 import { LeconTajwidVue, ParcoursTajwid } from "./Tajwid";
@@ -74,6 +75,8 @@ export function Alphabet({ detail, onOuvrir }: { detail: string | null; onOuvrir
   if (genre === "bouche") return <Explorateur onOuvrir={onOuvrir} />;
   // Les symboles de la translittération (« symboles ») : ṭ, ḥ, ʿ, ā… et un décodeur.
   if (genre === "symboles") return <Symboles onOuvrir={onOuvrir} />;
+  // Les vrais sons (« sons ») : ce qui parle, d'où ça vient, sous quelle licence.
+  if (genre === "sons") return <SonsCredits onOuvrir={onOuvrir} />;
   // Le tajwīd : le parcours (« tajwid ») et chacune de ses leçons (« tajwid/nun »).
   if (genre === "tajwid" && id && leconTajwid(id)) return <LeconTajwidVue key={id} id={id} onOuvrir={onOuvrir} />;
   if (genre === "tajwid") return <ParcoursTajwid onOuvrir={onOuvrir} />;
@@ -219,6 +222,13 @@ function AccueilAlphabet({ onOuvrir }: { onOuvrir: Ouvrir }) {
           <span>
             <strong>Les symboles</strong>
             <span>ṭ, ḥ, ʿ, ā… ce que veut dire chaque signe de la translittération</span>
+          </span>
+        </button>
+        <button type="button" className="ar-raccourci" onClick={() => onOuvrir("sons")}>
+          <Volume2 className="size-6" aria-hidden="true" />
+          <span>
+            <strong>Les vrais sons</strong>
+            <span>Enregistrements vérifiés, récitateurs, d&apos;où viennent les sons</span>
           </span>
         </button>
         <button type="button" className="ar-raccourci" onClick={() => onOuvrir("paires")}>

@@ -1,8 +1,12 @@
 "use client";
 
+import { arreterSon, jouerSon, sonVerifie } from "./arabe/sons/lecteur";
+import type { SonJouable } from "./arabe/sons/registre";
+
 /*
  * La voix du navigateur (synthèse vocale), pour entendre un mot ou une phrase en anglais ou en arabe.
  * Gratuite et hors ligne sur la plupart des appareils ; on choisit la meilleure voix disponible pour la langue.
+ * Pour l'arabe, un vrai son vérifié (enregistrement, récitation) passe avant elle : voir parler().
  */
 
 const choisies = new Map<string, SpeechSynthesisVoice | null>();
@@ -503,13 +507,60 @@ export function texteArabeDit(brut: string, options?: { lecture?: FaconDeLire; t
   return versLaVoix(guide.texte, guide.lecture ?? (mots > 1 ? "phrase" : "pause"));
 }
 
+/** Comment lire : `auDebut` est appelé quand le son commence vraiment (la bouche en coupe s'y cale). */
+export type OptionsParler = {
+  auDebut?: () => void;
+  lecture?: FaconDeLire;
+  translit?: string;
+  /** Un son d'autorité précis pour ce texte (un mot du Coran par son récitateur). */
+  son?: SonJouable | null;
+  /** Prévenu de ce qui a parlé : un vrai son vérifié, ou la voix de synthèse du téléphone. */
+  surSource?: (source: "son" | "synthese") => void;
+};
+
 /**
- * Lit un texte à voix haute. `auDebut` est appelé quand la voix commence vraiment (la bouche en coupe
- * s'y cale pour que le geste et le son aillent ensemble).
+ * Lit un texte à voix haute. Pour l'arabe, un vrai son vérifié passe toujours avant la voix du
+ * téléphone : celui qu'on fournit (un mot du Coran par son récitateur), sinon celui du registre
+ * (enregistré puis validé). Une suite de syllabes (« بَ بِ بُ ») se dit syllabe par syllabe quand
+ * chacune a son vrai son. Sans vrai son, ou s'il ne se lit pas, la voix du téléphone prend le relais.
  */
-export function parler(texte: string, vitesse = 0.95, langue?: string, options?: { auDebut?: () => void; lecture?: FaconDeLire; translit?: string }): Promise<void> {
-  if (!voixDisponible() || !texte.trim()) return Promise.resolve();
+export function parler(texte: string, vitesse = 0.95, langue?: string, options?: OptionsParler): Promise<void> {
+  if (typeof window === "undefined" || !texte.trim()) return Promise.resolve();
   const code = langue ?? (ARABE.test(texte) ? "ar" : "en");
+  if (code === "ar") {
+    const son = options?.son ?? sonVerifie(texteArabeDit(texte, options));
+    if (son) {
+      if (voixDisponible()) window.speechSynthesis.cancel();
+      options?.surSource?.("son");
+      return jouerSon(son, { lent: vitesse < 0.7, auDebut: options?.auDebut }).then((ok) => (ok ? undefined : direAvecLaVoix(texte, vitesse, code, options)));
+    }
+    const suite = options?.lecture === "complet" ? sonsEnSuite(texte) : null;
+    if (suite) {
+      if (voixDisponible()) window.speechSynthesis.cancel();
+      options?.surSource?.("son");
+      return suite.reduce<Promise<boolean>>(
+        (avant, s, i) => avant.then((ok) => (ok ? (i ? attendre(320) : Promise.resolve()).then(() => jouerSon(s, { lent: vitesse < 0.7, auDebut: i ? undefined : options?.auDebut })) : false)),
+        Promise.resolve(true),
+      ).then((ok) => (ok ? undefined : direAvecLaVoix(texte, vitesse, code, options)));
+    }
+  }
+  return direAvecLaVoix(texte, vitesse, code, options);
+}
+
+const attendre = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
+
+/** Les syllabes d'une suite (« بَ بِ بُ »), chacune avec son vrai son ; null s'il en manque un. */
+function sonsEnSuite(texte: string): SonJouable[] | null {
+  const parts = texte.trim().split(/\s+/);
+  if (parts.length < 2 || parts.some((p) => [...p].filter(estLettre).length > 3)) return null;
+  const sons = parts.map((p) => sonVerifie(texteArabeDit(p, { lecture: "complet" })));
+  return sons.every(Boolean) ? (sons as SonJouable[]) : null;
+}
+
+/** La voix de synthèse du téléphone (le secours quand aucun vrai son n'existe). */
+function direAvecLaVoix(texte: string, vitesse: number, code: string, options?: OptionsParler): Promise<void> {
+  if (!voixDisponible()) return Promise.resolve();
+  options?.surSource?.("synthese");
   const s = window.speechSynthesis;
   s.cancel();
   const dit = code === "ar" ? texteArabeDit(texte, options) : texte;
@@ -530,5 +581,6 @@ export function parler(texte: string, vitesse = 0.95, langue?: string, options?:
 }
 
 export function taire() {
+  arreterSon();
   if (voixDisponible()) window.speechSynthesis.cancel();
 }

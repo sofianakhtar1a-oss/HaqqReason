@@ -10,7 +10,7 @@ import { eclat, pluieDeLettres } from "@/lib/langues/feux";
 import { envoyerReponse } from "@/lib/langues/points-client";
 import { taire } from "@/lib/langues/voix";
 import { enregistrerSerie, useSuivi } from "@/lib/regles/suivi";
-import { syllabesLatines, useBanquePont, useRecitation } from "./coran-client";
+import { sonDuPont, syllabesLatines, useBanquePont, useRecitation, useSonsPont } from "./coran-client";
 import { BoutonRecitateur, ChoixRecitateur, Chrono, finDeVerset, Miroir } from "./OutilsCoran";
 import { AccueilPages, ChoixSourate } from "./LecteurCoran";
 import { Ecouter } from "./outils";
@@ -353,12 +353,15 @@ function SeancePont({ palier, banque, graine, onFin, onRejouer, onSuivant }: { p
   const [rates, setRates] = useState<number[]>([]);
   const [fini, setFini] = useState(false);
   const recitation = useRecitation();
+  const sonsPont = useSonsPont();
   const carte = useRef<HTMLDivElement>(null);
   const bilan = useRef<HTMLElement>(null);
   const titre = useRef<HTMLHeadingElement>(null);
   const i = indices[k];
   const el = liste[i];
   const sorte = palier.sorte;
+  // Le mot ou le passage dit par al-Ḥuṣarī, quand le Coran en offre un passage propre (sinon : la voix du téléphone).
+  const parLeRecitateur = el && (sorte === "mot" || sorte === "groupe") ? sonDuPont(sonsPont, id, el) : null;
   const lectures = useMemo(() => (el && sorte === "verset" ? lectureParMot(el) : null), [el, sorte]);
   const parSouffles = useMemo(() => (el && (id === "versets" || id === "longs") ? souffles(el) : null), [el, id]);
   const eclair = id === "eclairs";
@@ -551,8 +554,18 @@ function SeancePont({ palier, banque, graine, onFin, onRejouer, onSuivant }: { p
             )}
             {el.n && sorte !== "verset" && <p className="ar-pont-compte">{el.n > 1 ? `Écrit ainsi, on le trouve ${el.n.toLocaleString("fr-FR")} fois dans le Coran.` : "Écrit ainsi, on ne le trouve qu'une fois dans le Coran."}</p>}
             <div className="ar-pont-outils">
-              {sorte === "mot" && <Ecouter texte={el.t} translit={el.f} libelle={`Écouter ${el.f ?? el.p}`} />}
-              {sorte === "groupe" && <Ecouter texte={el.t} translit={el.p} libelle="Écouter (voix du téléphone)" />}
+              {sorte === "mot" &&
+                (parLeRecitateur ? (
+                  <Ecouter texte={el.t} translit={parLeRecitateur.lu} son={parLeRecitateur.son} libelle={`Écouter « ${parLeRecitateur.lu} » (al-Ḥuṣarī)`} />
+                ) : (
+                  <Ecouter texte={el.t} translit={el.f} libelle={`Écouter ${el.f ?? el.p}`} />
+                ))}
+              {sorte === "groupe" &&
+                (parLeRecitateur ? (
+                  <Ecouter texte={el.t} translit={parLeRecitateur.lu} son={parLeRecitateur.son} libelle={`Écouter « ${parLeRecitateur.lu} » (al-Ḥuṣarī)`} />
+                ) : (
+                  <Ecouter texte={el.t} translit={el.p} libelle="Écouter (voix du téléphone)" />
+                ))}
               {sorte !== "mot" && <BoutonRecitateur refs={[refVerset]} libelle={sorte === "groupe" ? "Le verset entier, récité" : "Écouter le récitateur"} recitation={recitation} />}
             </div>
             {recitation.erreur && <p className="ar-pont-erreur">{recitation.erreur}</p>}
