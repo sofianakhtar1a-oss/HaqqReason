@@ -168,6 +168,51 @@ const ok = (m: string) => console.log(`OK ${m}`);
   ok(`à générer : ${liste.length} textes dits (sans l'alphabet ni le Coran), rangés du parcours de lecture aux histoires`);
 }
 
+/* ---------- La liste que lit le serveur du studio est à jour ---------- */
+{
+  const { aGenerer, listeDepot, CHEMIN_DEPOT } = await import("../scripts/langues/arabe/sons/inventaire.mts");
+  const depot = JSON.parse(readFileSync(CHEMIN_DEPOT, "utf8"));
+  assert.deepEqual(depot, listeDepot(await aGenerer()), "a-generer.json n'est plus à jour : npx tsx scripts/langues/arabe/sons/inventaire.mts --depot");
+  ok("liste du studio à jour (a-generer.json)");
+}
+
+/* ---------- La voix générée : demandes, essais, prix ---------- */
+{
+  const { corpsDemande, prixEstime, TEXTES_ESSAI, VOIX_GENEREES, voixGeneree } = await import("../src/lib/langues/arabe/sons/voix-generees");
+  const ids = VOIX_GENEREES.map((v) => v.id);
+  assert.equal(new Set(ids).size, ids.length);
+  for (const v of VOIX_GENEREES) {
+    assert.match(v.modele, /^[a-z-]+\/[a-z0-9.-]+$/, v.id);
+    assert.ok(v.format === "mp3" || v.format === "wav");
+    const c = corpsDemande(v, "قَلْبٌ");
+    assert.equal(c.text, "قَلْبٌ");
+    assert.equal(c.outputFormat, v.format);
+    if (v.voix) assert.equal(c.voice, v.voix);
+  }
+  // Une voix choisie par son identifiant remplace la voix par défaut (et la langue ne la choisit plus).
+  const mai = voixGeneree("mai-voice-2")!;
+  assert.equal(corpsDemande(mai, "بَ").language, "ar");
+  assert.deepEqual([corpsDemande(mai, "بَ", "ar-SA-Voix").voice, corpsDemande(mai, "بَ", "ar-SA-Voix").language], ["ar-SA-Voix", undefined]);
+  assert.equal(prixEstime(voixGeneree("elevenlabs-v2")!, 1000), 0.08);
+  assert.equal(prixEstime(voixGeneree("gemini-tts")!, 1000), null);
+  assert.equal(TEXTES_ESSAI.length, 8);
+  for (const t of TEXTES_ESSAI) assert.ok(/[\u064B-\u0652]/.test(t), t);
+  ok(`voix générée : ${VOIX_GENEREES.length} voix, demandes conformes, huit textes d'essai`);
+}
+
+/* ---------- Un professeur pour chaque lettre ---------- */
+{
+  const { LECONS_VIDEO } = await import("../src/lib/langues/arabe/sons/lecons-video");
+  for (const l of LETTRES) {
+    const x = LECONS_VIDEO[l.id];
+    assert.ok(x, l.id);
+    assert.match(x.url, /^https:\/\/learning\.aljazeera\.net\/fr\//, l.id);
+    assert.ok(x.n >= 1 && x.n <= 28, l.id);
+  }
+  assert.equal(new Set(Object.values(LECONS_VIDEO).map((x) => x.n)).size, 28, "28 leçons, l'alif et la hamza partagent la première");
+  ok(`leçons vidéo : les ${LETTRES.length} lettres ont leur professeur`);
+}
+
 /* ---------- Les sources et leurs licences ---------- */
 {
   const ids = new Set<string>();

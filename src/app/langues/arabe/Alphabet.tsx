@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeft, ArrowRight, Ear, GraduationCap, Grid3x3, Languages, Mic2, PenLine, Puzzle, Sparkles, Volume2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, Ear, ExternalLink, GraduationCap, Grid3x3, Languages, Mic2, PenLine, Puzzle, Sparkles, Video, Volume2 } from "lucide-react";
 import { useMemo, useState } from "react";
 import {
   carteLettre,
@@ -33,6 +33,7 @@ import { QuizAlphabet } from "./QuizAlphabet";
 import { Syllabes } from "./Syllabes";
 import { Symboles } from "./Symboles";
 import { SonsCredits } from "./SonsCredits";
+import { LECONS_VIDEO } from "@/lib/langues/arabe/sons/lecons-video";
 import { EcrireLettres } from "./Ecrire";
 import { JeuxLettres } from "./JeuxLettres";
 import { LeconTajwidVue, ParcoursTajwid } from "./Tajwid";
@@ -342,6 +343,15 @@ function FicheLettre({ lettre, onOuvrir }: { lettre: Lettre; onOuvrir: Ouvrir })
           <div className="ar-ecoutes">
             <Ecouter texte={lettre.nom} libelle={`Écouter la lettre : ${lettre.nomLatin}`} lecture="pause" />
           </div>
+          {/* Un professeur qui la prononce et l'explique, en français (Al Jazeera Learning ; rien n'est copié). */}
+          <a className="ar-lecon-video" href={LECONS_VIDEO[lettre.id].url} target="_blank" rel="noopener noreferrer">
+            <Video className="size-5" aria-hidden="true" />
+            <span>
+              <strong>Un professeur la prononce</strong>
+              <span>Leçon vidéo n° {LECONS_VIDEO[lettre.id].n}, Al Jazeera Learning (en français)</span>
+            </span>
+            <ExternalLink className="size-4" aria-hidden="true" />
+          </a>
         </div>
       </header>
 

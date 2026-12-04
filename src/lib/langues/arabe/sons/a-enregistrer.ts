@@ -4,7 +4,7 @@
  * Les lignes de syllabes (« بَ بِ بُ ») ne s'enregistrent pas : elles se disent syllabe par syllabe.
  */
 import { texteArabeDit, type FaconDeLire } from "../../voix";
-import { LETTRES, PAIRES, SIGNES, type Lettre } from "../alphabet";
+import { LETTRES, PAIRES, SIGNES, type IdLettre, type Lettre } from "../alphabet";
 import { BIEN_PRONONCER } from "../prononcer";
 import { grille, SORTES_SYLLABES } from "../syllabes";
 import { empreinteSon } from "./registre";
@@ -21,6 +21,8 @@ export type AEnregistrer = {
   groupe: GroupeStudio;
   /** La façon de lire que l'application demande pour ce texte (pour le faire entendre à l'identique). */
   options?: { lecture?: FaconDeLire; translit?: string };
+  /** La lettre travaillée, quand il y en a une (pour ouvrir la leçon du professeur). */
+  lettre?: IdLettre;
 };
 
 export const GROUPES_STUDIO = ["Lettres et voyelles", "Noms des lettres", "Signes", "Syllabes", "Prononcer juste", "Mots d'exemple"] as const;
@@ -47,36 +49,36 @@ const VOYELLES = [
 export function aEnregistrer(): AEnregistrer[] {
   const liste: AEnregistrer[] = [];
   const vus = new Set<string>();
-  const ajouter = (texte: string, options: { lecture?: FaconDeLire; translit?: string } | undefined, aide: string, groupe: GroupeStudio) => {
+  const ajouter = (texte: string, options: { lecture?: FaconDeLire; translit?: string } | undefined, aide: string, groupe: GroupeStudio, lettre?: IdLettre) => {
     if (!texte || !/[ء-ي]/.test(texte)) return;
     const dit = texteArabeDit(texte, options);
     const cle = empreinteSon(dit);
     if (vus.has(cle)) return;
     vus.add(cle);
-    liste.push({ cle, dit, texte, aide, groupe, options });
+    liste.push({ cle, dit, texte, aide, groupe, options, lettre });
   };
   for (const l of LETTRES) {
     for (const [v, , son] of VOYELLES) {
       const s = syllabeLettre(l, v);
-      ajouter(s, { lecture: "complet" }, l.id === "alif" ? "« alif », le nom de la lettre" : `${l.nomLatin} avec « ${son} »`, "Lettres et voyelles");
+      ajouter(s, { lecture: "complet" }, l.id === "alif" ? "« alif », le nom de la lettre" : `${l.nomLatin} avec « ${son} »`, "Lettres et voyelles", l.id);
     }
   }
-  for (const l of LETTRES) ajouter(l.nom, { lecture: "pause" }, `${l.nomLatin} : le nom de la lettre, à la pause`, "Noms des lettres");
+  for (const l of LETTRES) ajouter(l.nom, { lecture: "pause" }, `${l.nomLatin} : le nom de la lettre, à la pause`, "Noms des lettres", l.id);
   for (const s of SIGNES) {
     ajouter(s.dit ?? s.montre, s.dit ? undefined : { lecture: "complet" }, `Le signe « ${s.nom} »`, "Signes");
     // Une suite de syllabes (« بَا بُو بِي ») se dit syllabe par syllabe : chacune s'enregistre seule.
     for (const p of s.montre.split(/\s+/)) if (p !== s.montre) ajouter(p, { lecture: "complet" }, `Le signe « ${s.nom} » : ${p}`, "Signes");
   }
   for (const so of SORTES_SYLLABES)
-    for (const li of grille(so.id)) for (const c of li.cellules) ajouter(c.ar, { lecture: "complet" }, `Syllabe (${so.nom.toLowerCase()})`, "Syllabes");
+    for (const li of grille(so.id)) for (const c of li.cellules) ajouter(c.ar, { lecture: "complet" }, `« ${c.tr} » (${so.nom.toLowerCase()})`, "Syllabes", li.id);
   for (const l of LETTRES) {
     const p = BIEN_PRONONCER[l.id];
     if (!p) continue;
-    if (p.sonSeul) ajouter(p.sonSeul, { lecture: "complet" }, `${l.nomLatin} : le son seul${p.sonSeulDit ? `, ${p.sonSeulDit}` : ""}`, "Prononcer juste");
+    if (p.sonSeul) ajouter(p.sonSeul, { lecture: "complet" }, `${l.nomLatin} : le son seul${p.sonSeulDit ? `, ${p.sonSeulDit}` : ""}`, "Prononcer juste", l.id);
     if (p.voyelles)
-      for (const [v, signe] of VOYELLES) ajouter(l.id === "hamza" ? syllabeLettre(l, v) : `${l.lettre}${signe}`, { lecture: "complet" }, `${l.nomLatin} : ${p.voyelles[v]}`, "Prononcer juste");
+      for (const [v, signe] of VOYELLES) ajouter(l.id === "hamza" ? syllabeLettre(l, v) : `${l.lettre}${signe}`, { lecture: "complet" }, `${l.nomLatin} : ${p.voyelles[v]}`, "Prononcer juste", l.id);
   }
-  for (const l of LETTRES) for (const x of l.exemples) ajouter(x.ar, { translit: x.translit }, `« ${x.translit} »`, "Mots d'exemple");
+  for (const l of LETTRES) for (const x of l.exemples) ajouter(x.ar, { translit: x.translit }, `« ${x.translit} »`, "Mots d'exemple", l.id);
   for (const s of SIGNES) for (const x of s.exemples) ajouter(x.ar, { translit: x.translit }, `« ${x.translit} »`, "Mots d'exemple");
   for (const p of PAIRES) for (const m of p.mots) ajouter(m.ar, { translit: m.translit }, `« ${m.translit} »`, "Mots d'exemple");
   return liste;

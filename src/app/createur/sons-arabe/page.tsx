@@ -3,7 +3,7 @@ import { FilAriane } from "@/components/FilAriane";
 import { basePublique, lireRegistre } from "@/lib/langues/arabe/sons/serveur";
 import { exigerCreateur } from "@/lib/session";
 import { EnTeteCreateur } from "../_composants/EnTeteCreateur";
-import { Studio, type SonStudio } from "./Studio";
+import { Studio, type Comptes, type SonStudio } from "./Studio";
 
 export const metadata: Metadata = { title: "Les vrais sons de l'arabe", robots: { index: false } };
 
@@ -15,8 +15,14 @@ export const metadata: Metadata = { title: "Les vrais sons de l'arabe", robots: 
 export default async function SonsArabe() {
   await exigerCreateur();
   const registre = await lireRegistre();
+  // Seuls les sons enregistrés partent avec la page (l'alphabet) ; les sons générés, bien plus
+  // nombreux, se lisent par pages dans la file de validation.
   const sons: Record<string, SonStudio> = {};
-  for (const [cle, x] of Object.entries(registre.sons)) sons[cle] = { t: x.t, c: x.c, s: x.s, o: x.o, n: x.n, m: x.m, q: x.q };
+  const comptes: Comptes = { valide: 0, "a-valider": 0, refuse: 0 };
+  for (const [cle, x] of Object.entries(registre.sons)) {
+    comptes[x.s]++;
+    if (x.o !== "generation") sons[cle] = { t: x.t, c: x.c, s: x.s, o: x.o, n: x.n, m: x.m, q: x.q };
+  }
   return (
     <>
       <EnTeteCreateur />
@@ -27,7 +33,7 @@ export default async function SonsArabe() {
           La voix du téléphone se trompe parfois. Chaque son enregistré ici, réécouté puis gardé, la remplace aussitôt pour tous les élèves.
           Enregistre dans une pièce calme, le téléphone à une main de la bouche, et dis chaque son comme à un élève : net, à vitesse posée.
         </p>
-        <Studio sonsInitiaux={sons} base={basePublique()} />
+        <Studio sonsInitiaux={sons} base={basePublique()} comptesInitiaux={comptes} />
       </main>
     </>
   );

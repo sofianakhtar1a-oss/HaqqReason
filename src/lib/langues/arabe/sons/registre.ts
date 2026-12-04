@@ -30,6 +30,8 @@ export type EntreeSon = {
   n?: string;
   /** Dernière modification (ISO). */
   m: string;
+  /** Rang de priorité pour la validation (1 : parcours de lecture… 7 : histoires). */
+  p?: number;
 };
 
 export type Registre = { v: number; sons: Record<string, EntreeSon> };

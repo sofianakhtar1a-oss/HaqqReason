@@ -4,6 +4,8 @@
  * vocabulaire A1, A2, et le reste. Sert au test de vocalisation (test-arabe) et à la liste des sons
  * à générer, par ce script lancé seul (le fichier produit, ~6 Mo, ne se garde pas dans le dépôt) :
  *   npx tsx scripts/langues/arabe/sons/inventaire.mts [sortie.json]
+ * et la liste rangée que lit le serveur du studio (src/lib/langues/arabe/sons/a-generer.json) :
+ *   npx tsx scripts/langues/arabe/sons/inventaire.mts --depot
  *
  * L'alphabet (le studio, voix humaine) et les mots du Coran (al-Ḥuṣarī) ont leur propre source :
  * ils sont marqués et jamais confiés à une voix générée.
@@ -143,7 +145,20 @@ export async function aGenerer(): Promise<AGenerer[]> {
   return [...choisis.values()].sort((a, b) => a[2] - b[2] || a[0].localeCompare(b[0]));
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+/** La liste rangée pour le serveur (le studio génère dans cet ordre) : textes dits, par priorité. */
+export type ListeDepot = { v: 1; p: Record<string, string[]> };
+export function listeDepot(liste: AGenerer[]): ListeDepot {
+  const p: Record<string, string[]> = {};
+  for (const [, dit, rang] of liste) (p[String(rang)] ??= []).push(dit);
+  return { v: 1, p };
+}
+export const CHEMIN_DEPOT = new URL("src/lib/langues/arabe/sons/a-generer.json", RACINE);
+
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1] && process.argv[2] === "--depot") {
+  // La liste que lit le serveur du studio (régénérée quand le contenu change ; test-sons le vérifie).
+  writeFileSync(CHEMIN_DEPOT, JSON.stringify(listeDepot(await aGenerer())) + "\n");
+  console.log(`liste du studio écrite : ${fileURLToPath(CHEMIN_DEPOT)}`);
+} else if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const liste = await aGenerer();
   const sortie = process.argv[2] ?? join(tmpdir(), "a-generer.json");
   writeFileSync(sortie, JSON.stringify({ priorites: PRIORITES, sons: liste }) + "\n");

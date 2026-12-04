@@ -3,13 +3,15 @@
 import { Check, ChevronLeft, ChevronRight, Mic, Play, RotateCcw, Square, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { aEnregistrer, GROUPES_STUDIO, type AEnregistrer, type GroupeStudio } from "@/lib/langues/arabe/sons/a-enregistrer";
+import { LECONS_VIDEO } from "@/lib/langues/arabe/sons/lecons-video";
+import { prixEstime, VOIX_GENEREES, type IdVoixGeneree } from "@/lib/langues/arabe/sons/voix-generees";
 import type { OrigineSon, StatutSon } from "@/lib/langues/arabe/sons/registre";
 import { parler } from "@/lib/langues/voix";
 import { garderPrise, preparerPrise, statuer } from "./actions";
 
 export type SonStudio = { t: string; c: string; s: StatutSon; o: OrigineSon; n?: string; m: string; q?: string };
 
-type Onglet = "enregistrer" | "valider" | "registre";
+type Onglet = "enregistrer" | "generer" | "valider" | "registre";
 
 /* ---------- Le son : nettoyer la prise (silences, volume) et l'écrire en WAV ---------- */
 
@@ -101,13 +103,19 @@ function formatEnregistreur(): string | undefined {
 
 /* ---------- Le studio ---------- */
 
-export function Studio({ sonsInitiaux, base }: { sonsInitiaux: Record<string, SonStudio>; base: string }) {
+export type Comptes = { valide: number; "a-valider": number; refuse: number };
+
+export function Studio({ sonsInitiaux, base, comptesInitiaux }: { sonsInitiaux: Record<string, SonStudio>; base: string; comptesInitiaux: Comptes }) {
   const [sons, setSons] = useState(sonsInitiaux);
+  const [comptes, setComptes] = useState(comptesInitiaux);
   const [onglet, setOnglet] = useState<Onglet>("enregistrer");
   const liste = useMemo(() => aEnregistrer(), []);
   const faits = liste.filter((x) => sons[x.cle]?.s === "valide").length;
-  const aValider = Object.entries(sons).filter(([, x]) => x.s === "a-valider");
-  const valides = Object.values(sons).filter((x) => x.s === "valide").length;
+  // Un statut change : on ajuste les compteurs sans tout recharger.
+  const surStatut = (cle: string, avant: StatutSon | undefined, x: SonStudio) => {
+    setSons((s) => (s[cle] || x.o !== "generation" ? { ...s, [cle]: x } : s));
+    setComptes((c) => ({ ...c, ...(avant ? { [avant]: c[avant] - 1 } : {}), [x.s]: c[x.s] + 1 - (avant === x.s ? 1 : 0) }));
+  };
 
   return (
     <div className="mt-8">
@@ -120,11 +128,11 @@ export function Studio({ sonsInitiaux, base }: { sonsInitiaux: Record<string, So
         </div>
         <div className="verre rounded-3xl p-5">
           <dt className="text-sm text-encre-douce">À valider</dt>
-          <dd className="mt-1 font-display text-3xl font-bold">{aValider.length}</dd>
+          <dd className="mt-1 font-display text-3xl font-bold">{comptes["a-valider"]}</dd>
         </div>
         <div className="verre rounded-3xl p-5">
           <dt className="text-sm text-encre-douce">Sons validés (tous)</dt>
-          <dd className="mt-1 font-display text-3xl font-bold">{valides}</dd>
+          <dd className="mt-1 font-display text-3xl font-bold">{comptes.valide}</dd>
         </div>
       </dl>
 
@@ -132,7 +140,8 @@ export function Studio({ sonsInitiaux, base }: { sonsInitiaux: Record<string, So
         {(
           [
             ["enregistrer", "Enregistrer l'alphabet"],
-            ["valider", `File de validation (${aValider.length})`],
+            ["generer", "Voix générée"],
+            ["valider", `File de validation (${comptes["a-valider"]})`],
             ["registre", "Tous les sons"],
           ] as const
         ).map(([id, nom]) => (
@@ -142,9 +151,21 @@ export function Studio({ sonsInitiaux, base }: { sonsInitiaux: Record<string, So
         ))}
       </div>
 
-      {onglet === "enregistrer" && <Enregistrer liste={liste} sons={sons} base={base} surGarde={(cle, x) => setSons((s) => ({ ...s, [cle]: x }))} />}
-      {onglet === "valider" && <FileValidation sons={sons} base={base} surStatut={(cle, x) => setSons((s) => ({ ...s, [cle]: x }))} />}
-      {onglet === "registre" && <Registre sons={sons} base={base} surStatut={(cle, x) => setSons((s) => ({ ...s, [cle]: x }))} />}
+      {onglet === "enregistrer" && (
+        <Enregistrer
+          liste={liste}
+          sons={sons}
+          base={base}
+          surGarde={(cle, x) => {
+            const avant = sons[cle]?.s;
+            setSons((s) => ({ ...s, [cle]: x }));
+            setComptes((c) => ({ ...c, ...(avant ? { [avant]: c[avant] - 1 } : {}), valide: c.valide + 1 - (avant === "valide" ? 1 : 0) }));
+          }}
+        />
+      )}
+      {onglet === "generer" && <Generer surLot={(n) => setComptes((c) => ({ ...c, "a-valider": c["a-valider"] + n }))} />}
+      {onglet === "valider" && <ListeSons statutFixe="a-valider" base={base} surStatut={surStatut} />}
+      {onglet === "registre" && <ListeSons base={base} surStatut={surStatut} />}
     </div>
   );
 }
@@ -311,6 +332,13 @@ function Enregistrer({ liste, sons, base, surGarde }: { liste: AEnregistrer[]; s
             {element.texte}
           </p>
           <p className="mt-3 text-center text-lg">{element.aide}</p>
+          {element.lettre && (
+            <p className="mt-2 text-center text-sm">
+              <a className="underline" href={LECONS_VIDEO[element.lettre].url} target="_blank" rel="noopener noreferrer">
+                Écouter d&apos;abord le professeur (leçon vidéo n° {LECONS_VIDEO[element.lettre].n}, Al Jazeera Learning)
+              </a>
+            </p>
+          )}
           {element.dit !== element.texte && (
             <p className="mt-1 text-center text-sm text-encre-douce">
               À dire exactement : <span lang="ar" dir="rtl" className="font-arabe text-xl">{element.dit}</span>
@@ -380,7 +408,7 @@ function Enregistrer({ liste, sons, base, surGarde }: { liste: AEnregistrer[]; s
   );
 }
 
-function LigneSon({ cle, x, base, surStatut }: { cle: string; x: SonStudio; base: string; surStatut: (cle: string, x: SonStudio) => void }) {
+function LigneSon({ cle, x, base, surStatut }: { cle: string; x: SonStudio; base: string; surStatut: (cle: string, avant: StatutSon | undefined, x: SonStudio) => void }) {
   const [commentaire, setCommentaire] = useState(x.n ?? "");
   const [occupe, setOccupe] = useState(false);
   const [erreur, setErreur] = useState("");
@@ -390,22 +418,25 @@ function LigneSon({ cle, x, base, surStatut }: { cle: string; x: SonStudio; base
     const r = await statuer({ cle, statut, commentaire });
     setOccupe(false);
     if (!r.ok) return setErreur(r.message);
-    surStatut(cle, { ...x, s: statut, n: commentaire.trim() || undefined, m: new Date().toISOString() });
+    surStatut(cle, x.s, { ...x, s: statut, n: commentaire.trim() || undefined, m: new Date().toISOString() });
   }
   return (
-    <li className="verre flex flex-wrap items-center gap-3 rounded-2xl p-4">
+    <li className="verre flex flex-wrap items-center gap-3 rounded-2xl p-4" data-statut={x.s}>
       <button type="button" className="bouton" onClick={() => void new Audio(`${base}${x.c}`).play()} aria-label={`Écouter ${x.t}`}>
         <Play className="size-5" aria-hidden="true" />
       </button>
       <span lang="ar" dir="rtl" className="font-arabe min-w-24 flex-1 text-2xl">
         {x.t}
       </span>
-      <span className="text-sm text-encre-douce">{x.o === "enregistrement" ? "Enregistré" : x.o === "generation" ? "Voix générée" : "Source"}</span>
+      <span className="text-sm text-encre-douce">
+        {x.o === "enregistrement" ? "Enregistré" : x.o === "generation" ? (x.q ?? "Voix générée") : "Source"}
+        {x.s === "valide" ? " · validé" : x.s === "refuse" ? " · refusé" : ""}
+      </span>
       <input className="champ min-w-40 flex-1" placeholder="Commentaire (facultatif)" value={commentaire} onChange={(e) => setCommentaire(e.target.value)} aria-label="Commentaire" />
-      <button type="button" className="bouton" data-actif={x.s === "valide" || undefined} disabled={occupe} onClick={() => void decider("valide")} aria-label="Valider : la prononciation est juste">
+      <button type="button" className="bouton" data-actif={x.s === "valide" || undefined} disabled={occupe} onClick={() => void decider("valide")} aria-label="Valider : la prononciation est parfaitement juste">
         <Check className="size-5 text-emeraude" aria-hidden="true" />
       </button>
-      <button type="button" className="bouton" data-actif={x.s === "refuse" || undefined} disabled={occupe} onClick={() => void decider("refuse")} aria-label="Refuser : la prononciation est fausse">
+      <button type="button" className="bouton" data-actif={x.s === "refuse" || undefined} disabled={occupe} onClick={() => void decider("refuse")} aria-label="Refuser : il y a une faute">
         <X className="size-5 text-danger" aria-hidden="true" />
       </button>
       {erreur && <span className="w-full text-sm">{erreur}</span>}
@@ -413,70 +444,239 @@ function LigneSon({ cle, x, base, surStatut }: { cle: string; x: SonStudio; base
   );
 }
 
-function FileValidation({ sons, base, surStatut }: { sons: Record<string, SonStudio>; base: string; surStatut: (cle: string, x: SonStudio) => void }) {
-  const [serie, setSerie] = useState(0);
-  const file = Object.entries(sons).filter(([, x]) => x.s === "a-valider");
-  const morceau = file.slice(serie * 50, serie * 50 + 50);
-  if (!file.length)
-    return <p className="verre mt-6 rounded-3xl p-6">Rien à valider pour l&apos;instant. Les sons générés par une voix de synthèse arriveront ici : ✓ s&apos;ils sont justes, ✗ sinon.</p>;
+type PageSons = { total: number; page: number; parPage: number; sons: (SonStudio & { cle: string })[] };
+
+/** Une liste de sons lue par pages de 50 : la file de validation, ou tous les sons (filtrables). */
+function ListeSons({ statutFixe, base, surStatut }: { statutFixe?: StatutSon; base: string; surStatut: (cle: string, avant: StatutSon | undefined, x: SonStudio) => void }) {
+  const [filtre, setFiltre] = useState<StatutSon | "tout">(statutFixe ?? "tout");
+  const [page, setPage] = useState(0);
+  const [donnees, setDonnees] = useState<PageSons | null>(null);
+  const [erreur, setErreur] = useState("");
+  const [version, setVersion] = useState(0);
+  useEffect(() => {
+    let vivant = true;
+    fetch(`/api/createur/sons-arabe/file?statut=${filtre}&page=${page}`, { cache: "no-store" })
+      .then(async (r) => {
+        const x = (await r.json()) as PageSons & { message?: string };
+        if (!vivant) return;
+        if (!r.ok) setErreur(x.message ?? "La liste n'a pas pu se charger.");
+        else {
+          setErreur("");
+          setDonnees(x);
+        }
+      })
+      .catch(() => vivant && setErreur("La liste n'a pas pu se charger."));
+    return () => {
+      vivant = false;
+    };
+  }, [filtre, page, version]);
+  const pages = donnees ? Math.max(1, Math.ceil(donnees.total / donnees.parPage)) : 1;
   return (
-    <section className="mt-6" aria-label="File de validation">
-      <p className="text-encre-douce">
-        Série {serie + 1} sur {Math.ceil(file.length / 50)} : écoute chaque son ; ✓ s&apos;il est parfaitement juste, ✗ s&apos;il y a la moindre faute (dis laquelle en commentaire).
-      </p>
-      <ul className="mt-4 grid gap-2">
-        {morceau.map(([cle, x]) => (
-          <LigneSon key={cle} cle={cle} x={x} base={base} surStatut={surStatut} />
-        ))}
-      </ul>
-      <div className="mt-4 flex gap-3">
-        <button type="button" className="bouton" disabled={serie === 0} onClick={() => setSerie((s) => s - 1)}>
+    <section className="mt-6" aria-label={statutFixe === "a-valider" ? "File de validation" : "Tous les sons"}>
+      {statutFixe === "a-valider" ? (
+        <p className="text-encre-douce">
+          Écoute chaque son : ✓ s&apos;il est parfaitement juste, ✗ à la moindre faute (dis laquelle en commentaire). Dans l&apos;ordre : parcours de lecture, A1, A2, puis le reste.
+        </p>
+      ) : (
+        <label className="flex items-center gap-2 text-sm">
+          Montrer
+          <select className="champ" value={filtre} onChange={(e) => { setFiltre(e.target.value as StatutSon | "tout"); setPage(0); }}>
+            <option value="tout">Tout</option>
+            <option value="valide">Validés</option>
+            <option value="a-valider">À valider</option>
+            <option value="refuse">Refusés</option>
+          </select>
+        </label>
+      )}
+      {erreur && <p className="verre mt-4 rounded-3xl p-5">{erreur}</p>}
+      {donnees && !donnees.sons.length && !erreur && (
+        <p className="verre mt-6 rounded-3xl p-6">{statutFixe === "a-valider" ? "Rien à valider pour l'instant. Les sons de la voix générée arriveront ici." : "Aucun son ici pour l'instant."}</p>
+      )}
+      {donnees && donnees.sons.length > 0 && (
+        <>
+          <p className="mt-4 text-sm text-encre-douce">
+            {donnees.total.toLocaleString("fr-FR")} son{donnees.total > 1 ? "s" : ""} · série {page + 1} sur {pages}
+          </p>
+          <ul className="mt-2 grid gap-2">
+            {donnees.sons.map((x) => (
+              <LigneSon key={`${x.cle}-${x.m}`} cle={x.cle} x={x} base={base} surStatut={surStatut} />
+            ))}
+          </ul>
+        </>
+      )}
+      <div className="mt-4 flex flex-wrap gap-3">
+        <button type="button" className="bouton" disabled={page === 0} onClick={() => setPage((s) => s - 1)}>
           Série précédente
         </button>
-        <button type="button" className="bouton" disabled={(serie + 1) * 50 >= file.length} onClick={() => setSerie((s) => s + 1)}>
+        <button type="button" className="bouton" disabled={page + 1 >= pages} onClick={() => setPage((s) => s + 1)}>
           Série suivante
+        </button>
+        <button type="button" className="bouton" onClick={() => setVersion((v) => v + 1)}>
+          <RotateCcw className="size-5" aria-hidden="true" />
+          Recharger
         </button>
       </div>
     </section>
   );
 }
 
-function Registre({ sons, base, surStatut }: { sons: Record<string, SonStudio>; base: string; surStatut: (cle: string, x: SonStudio) => void }) {
-  const [filtre, setFiltre] = useState<StatutSon | "tout">("tout");
-  const [page, setPage] = useState(0);
-  const tous = Object.entries(sons)
-    .filter(([, x]) => filtre === "tout" || x.s === filtre)
-    .sort((a, b) => b[1].m.localeCompare(a[1].m));
-  const morceau = tous.slice(page * 50, page * 50 + 50);
+type EtatGeneration = { acces: boolean; total: number; restants: number; caracteres: number; parRang: { p: number; nom: string; n: number; c: number }[]; generes: number };
+const dollars = (n: number | null) => (n === null ? "selon le son produit" : n < 0.01 ? "moins d'un centime" : `${n.toLocaleString("fr-FR", { maximumFractionDigits: 2, minimumFractionDigits: n < 10 ? 2 : 0 })} $`);
+
+/** La voix générée : essayer les voix sur huit textes difficiles, puis générer par lots, prix affiché avant. */
+function Generer({ surLot }: { surLot: (n: number) => void }) {
+  const [etat, setEtat] = useState<EtatGeneration | null>(null);
+  const [voix, setVoix] = useState<IdVoixGeneree>("elevenlabs-v2");
+  const [voixPerso, setVoixPerso] = useState("");
+  const [essais, setEssais] = useState<{ texte: string; url?: string; message?: string }[] | null>(null);
+  const [occupe, setOccupe] = useState<"" | "essai" | "lot" | "suite">("");
+  const [message, setMessage] = useState("");
+  const continuer = useRef(false);
+  const choisie = VOIX_GENEREES.find((v) => v.id === voix)!;
+
+  const charger = () =>
+    fetch("/api/createur/sons-arabe/generer", { cache: "no-store" })
+      .then(async (r) => {
+        const x = (await r.json()) as EtatGeneration & { message?: string };
+        if (r.ok) setEtat(x);
+        else setMessage(x.message ?? "L'état de la génération n'a pas pu se charger.");
+      })
+      .catch(() => setMessage("L'état de la génération n'a pas pu se charger."));
+  useEffect(() => {
+    void charger();
+  }, []);
+
+  async function demander(corps: Record<string, unknown>) {
+    const r = await fetch("/api/createur/sons-arabe/generer", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ voix, voixPerso: voixPerso.trim() || undefined, ...corps }) });
+    const x = (await r.json().catch(() => ({}))) as { message?: string; essais?: { texte: string; url?: string; message?: string }[]; faits?: number; restants?: number; erreurs?: string[]; arret?: string | null };
+    return { ok: r.ok, ...x };
+  }
+
+  async function essayer() {
+    setOccupe("essai");
+    setMessage("Essai en cours (huit textes)…");
+    const x = await demander({ essai: true });
+    setOccupe("");
+    if (!x.ok) return setMessage(x.message ?? "L'essai a échoué.");
+    setEssais(x.essais ?? []);
+    setMessage("Écoute les huit essais ; si la voix est juste, lance la génération.");
+  }
+
+  async function lot(enContinu: boolean) {
+    continuer.current = enContinu;
+    setOccupe(enContinu ? "suite" : "lot");
+    let total = 0;
+    do {
+      setMessage(`Génération… ${total ? `${total} sons faits.` : ""}`);
+      const x = await demander({ combien: 40 });
+      if (!x.ok) {
+        setMessage(x.message ?? "La génération a échoué.");
+        break;
+      }
+      total += x.faits ?? 0;
+      surLot(x.faits ?? 0);
+      if (x.arret) {
+        setMessage(x.arret);
+        break;
+      }
+      if (x.erreurs?.length) setMessage(`${total} sons faits. Certains ont échoué : ${x.erreurs[0]}`);
+      if (!x.restants || !x.faits) {
+        setMessage(x.restants ? `${total} sons faits ; la suite a échoué.` : `Terminé : ${total} sons faits, tous dans la file de validation.`);
+        break;
+      }
+    } while (continuer.current);
+    if (!continuer.current) setMessage((m) => (m.startsWith("Génération") ? `${total} sons faits, en attente de validation.` : m));
+    continuer.current = false;
+    setOccupe("");
+    void charger();
+  }
+
+  const premiers = etat ? etat.parRang.filter((x) => x.p <= 3).reduce((s, x) => s + x.c, 0) : 0;
   return (
-    <section className="mt-6" aria-label="Tous les sons">
-      <label className="flex items-center gap-2 text-sm">
-        Montrer
-        <select className="champ" value={filtre} onChange={(e) => { setFiltre(e.target.value as StatutSon | "tout"); setPage(0); }}>
-          <option value="tout">Tout ({Object.keys(sons).length})</option>
-          <option value="valide">Validés</option>
-          <option value="a-valider">À valider</option>
-          <option value="refuse">Refusés</option>
-        </select>
-      </label>
-      {!tous.length ? (
-        <p className="verre mt-6 rounded-3xl p-6">Aucun son ici pour l&apos;instant.</p>
-      ) : (
-        <ul className="mt-4 grid gap-2">
-          {morceau.map(([cle, x]) => (
-            <LigneSon key={cle} cle={cle} x={x} base={base} surStatut={surStatut} />
+    <section className="mt-6" aria-label="Voix générée">
+      <p className="max-w-3xl text-encre-douce">
+        Pour ce qu&apos;aucune voix humaine ne couvre (vocabulaire, phrases), une voix générée par l&apos;AI Gateway de Vercel. Chaque son généré entre dans la file de validation et ne joue
+        pour l&apos;élève qu&apos;après ton ✓. La dépense passe par le compte Vercel du site, au caractère.
+      </p>
+      <fieldset className="mt-5 grid gap-3">
+        <legend className="font-semibold">La voix</legend>
+        {VOIX_GENEREES.map((v) => (
+          <label key={v.id} className="verre flex gap-3 rounded-2xl p-4">
+            <input type="radio" name="voix" checked={voix === v.id} onChange={() => { setVoix(v.id); setEssais(null); }} />
+            <span>
+              <strong>{v.nom}</strong>
+              <span className="block text-sm text-encre-douce">
+                {v.detail} {v.prixCaractere !== null ? `${(v.prixCaractere * 1000).toLocaleString("fr-FR")} $ les mille caractères.` : ""}
+              </span>
+            </span>
+          </label>
+        ))}
+      </fieldset>
+      {choisie.voixLibre && (
+        <label className="mt-3 flex max-w-xl flex-col gap-1 text-sm">
+          Identifiant d&apos;une autre voix (facultatif)
+          <input className="champ" value={voixPerso} onChange={(e) => setVoixPerso(e.target.value)} placeholder={choisie.voix ?? "voix par défaut de la langue"} />
+        </label>
+      )}
+      {etat && (
+        <div className="verre mt-5 rounded-3xl p-5">
+          <p>
+            <strong>{etat.restants.toLocaleString("fr-FR")}</strong> textes sans son sur {etat.total.toLocaleString("fr-FR")} ({etat.caracteres.toLocaleString("fr-FR")} caractères). Prix estimé :
+            parcours de lecture, A1 et A2 : <strong>{dollars(prixEstime(choisie, premiers))}</strong> ; tout : <strong>{dollars(prixEstime(choisie, etat.caracteres))}</strong>.
+          </p>
+          <ul className="mt-3 grid gap-1 text-sm text-encre-douce">
+            {etat.parRang.map((x) => (
+              <li key={x.p}>
+                {x.p}. {x.nom} : {x.n.toLocaleString("fr-FR")} textes, {dollars(prixEstime(choisie, x.c))}
+              </li>
+            ))}
+          </ul>
+          {!etat.acces && (
+            <p className="mt-3">
+              Ce serveur n&apos;a pas d&apos;accès à l&apos;AI Gateway de Vercel : il lui faut le jeton OIDC que Vercel donne au projet, ou une clé AI_GATEWAY_API_KEY. Sur une copie locale du
+              site, c&apos;est normal.
+            </p>
+          )}
+        </div>
+      )}
+      <div className="mt-5 flex flex-wrap gap-3">
+        <button type="button" className="bouton" disabled={!!occupe} onClick={() => void essayer()}>
+          <Play className="size-5" aria-hidden="true" />
+          Essayer sur huit textes (quelques centimes)
+        </button>
+        <button type="button" className="bouton bouton-principal" disabled={!!occupe} onClick={() => void lot(false)}>
+          Générer les 40 suivants
+        </button>
+        {occupe !== "suite" ? (
+          <button type="button" className="bouton" disabled={!!occupe} onClick={() => void lot(true)}>
+            Générer en continu
+          </button>
+        ) : (
+          <button type="button" className="bouton" onClick={() => (continuer.current = false)}>
+            <Square className="size-5" aria-hidden="true" />
+            Arrêter après ce lot
+          </button>
+        )}
+      </div>
+      <p role="status" aria-live="polite" className="mt-4 min-h-6">
+        {message}
+      </p>
+      {essais && (
+        <ul className="mt-3 grid gap-2">
+          {essais.map((e) => (
+            <li key={e.texte} className="verre flex flex-wrap items-center gap-3 rounded-2xl p-3">
+              {e.url ? (
+                <button type="button" className="bouton" onClick={() => void new Audio(e.url).play()} aria-label={`Écouter ${e.texte}`}>
+                  <Play className="size-5" aria-hidden="true" />
+                </button>
+              ) : null}
+              <span lang="ar" dir="rtl" className="font-arabe text-2xl">
+                {e.texte}
+              </span>
+              {e.message && <span className="text-sm">{e.message}</span>}
+            </li>
           ))}
         </ul>
-      )}
-      {tous.length > 50 && (
-        <div className="mt-4 flex gap-3">
-          <button type="button" className="bouton" disabled={page === 0} onClick={() => setPage((s) => s - 1)}>
-            Précédents
-          </button>
-          <button type="button" className="bouton" disabled={(page + 1) * 50 >= tous.length} onClick={() => setPage((s) => s + 1)}>
-            Suivants
-          </button>
-        </div>
       )}
     </section>
   );

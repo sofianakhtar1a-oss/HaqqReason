@@ -107,6 +107,13 @@ export async function lienEnvoiSon(chemin: string): Promise<{ url: string } | nu
   return { url: data.signedUrl };
 }
 
+/** Envoie un son produit par le serveur (voix générée) dans l'espace public. */
+export async function envoyerSon(chemin: string, octets: Uint8Array, type: string): Promise<boolean> {
+  if (!(await assurerEspaceSons())) return false;
+  const { error } = await dbAdmin().storage.from(ESPACE_SONS).upload(chemin, new Blob([new Uint8Array(octets)], { type }), { contentType: type, cacheControl: "31536000", upsert: true });
+  return !error;
+}
+
 /** Le fichier existe-t-il bien, et pèse-t-il quelque chose ? */
 export async function fichierPresent(chemin: string): Promise<boolean> {
   const dossier = chemin.slice(0, chemin.lastIndexOf("/"));

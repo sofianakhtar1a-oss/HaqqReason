@@ -26,23 +26,28 @@ affiché, ou si une oreille qualifiée (le créateur) l'a validé. Tout le reste
 - [x] Le Coran : minutage quran-align (CC BY 4.0) ; 757 mots et passages du pont sur 986 dits par
   al-Ḥuṣarī, chacun là où il se dit sans liaison avec ses voisins, avec la lecture qu'on y entend — 15
 - [x] « Les vrais sons » : ce qui parle, d'où ça vient, licences et liens — 5
-- [~] La voix générée pour le vocabulaire et les phrases : la liste est prête (65 454 textes dits,
-  1 847 572 caractères, rangés par priorité, scripts/langues/arabe/sons/inventaire.mts), les moteurs et
-  leurs prix comparés ; la génération elle-même attend une décision (voir plus bas) — 10 (5 faits)
-- [x] Tests : test-sons (empreintes, registre, studio complet, Coran, liste à générer, sources) — 10
+- [x] La voix générée pour le vocabulaire et les phrases : liste rangée par priorité (65 454 textes
+  dits, 1 847 572 caractères), onglet « Voix générée » du studio : trois voix de l'AI Gateway de Vercel
+  (ElevenLabs, Microsoft, Google), essai sur huit textes difficiles, génération par lots de 40, prix
+  affiché avant, sons rangés « à valider » dans l'ordre parcours de lecture, A1, A2… ; appel direct de
+  l'API REST documentée (jeton OIDC de Vercel ou clé), sans nouveau paquet — 10
+- [x] Un professeur pour chaque lettre : la leçon vidéo d'Al Jazeera Learning (en français) sur chaque
+  fiche de lettre et dans le studio, pour écouter le modèle avant d'enregistrer — en plus
+- [x] Tests : test-sons (empreintes, registre, studio complet, Coran, liste à générer et liste du
+  studio à jour, voix générées, leçons vidéo, sources) — 10
 - [x] Vérifications : typage, lint, construction, captures (studio, « Les vrais sons », pont), mise en
   ligne — 5
 
-Avancement : 95 %.
+Avancement : 100 % de ce qui se construit.
 
-## En attente d'une décision
+## Ce que seule une personne peut faire
 
-La voix générée passe par un moteur payant (au caractère). Pour la brancher, il fallait ajouter le SDK
-de Vercel (paquet « ai ») et faire générer les sons par le serveur : l'installation du paquet a été
-bloquée par un contrôle de sécurité de l'environnement de travail. Rien n'a été dépensé. Il faut l'accord
-explicite de l'utilisateur sur le moteur et le montant (rangs 1 à 3 : environ 1 à 7 $ selon le moteur ;
-tout : 28 à 148 $), après quoi le branchement prend une heure : bouton « Générer » dans le studio, sons
-rangés « à valider », jamais joués avant un ✓.
+Le système est complet ; trois gestes humains le remplissent, et rien ne joue sans eux :
+- enregistrer les 411 sons de l'alphabet dans le studio (une voix qualifiée, environ 45 minutes) ;
+  copier la voix d'une vidéo YouTube est interdit (conditions de YouTube, droit d'auteur) ;
+- dans l'onglet « Voix générée », essayer les voix puis lancer la génération (la dépense se décide là,
+  prix affiché : parcours de lecture, A1 et A2 de 1,2 à 6,6 $ ; tout de 28 à 148 $ selon la voix) ;
+- écouter et valider (✓ / ✗) les sons générés, dans l'ordre de la file.
 
 ## Journal
 
@@ -58,3 +63,7 @@ rangés « à valider », jamais joués avant un ✓.
   pages web ouvertes ; rapport des sources écrit à partir de ce qui avait été vérifié.
 - 19 h 30 : liste de ce qui reste à générer (65 454 textes) ; installation du paquet « ai » bloquée par
   un contrôle de sécurité : la génération attend une décision.
+- 19 h 32 : l'utilisateur veut 100 % : une leçon vidéo par lettre (Al Jazeera Learning, 28 leçons,
+  lien seulement) sur chaque fiche et dans le studio ; la voix générée branchée sans nouveau paquet
+  (API REST de l'AI Gateway, jeton OIDC) ; file et registre lus par pages ; tests, typage, lint,
+  construction et captures bons.
