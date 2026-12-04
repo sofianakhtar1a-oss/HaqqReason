@@ -94,10 +94,12 @@ export type Lettre = {
   id: IdLettre;
   /** La lettre seule (forme isolée). */
   lettre: string;
-  /** Son nom, vocalisé. */
+  /** Son nom, vocalisé, tel qu'on le dit (بَا, رَا : sans la hamza finale, comme le Coran dit ses lettres isolées). */
   nom: string;
   /** Son nom en lettres latines. */
   nomLatin: string;
+  /** Son nom complet, quand on le dit couramment sans sa hamza finale (بَاءٌ « bāʾ »). */
+  nomComplet?: { ar: string; latin: string };
   /** La translittération du son. */
   translit: string;
   /** Le son en alphabet phonétique international. */
@@ -144,8 +146,9 @@ export const LETTRES: Lettre[] = [
   {
     id: "ba",
     lettre: "ب",
-    nom: "بَاءْ",
-    nomLatin: "bāʾ",
+    nom: "بَا",
+    nomLatin: "bā",
+    nomComplet: { ar: "بَاءٌ", latin: "bāʾ" },
     translit: "b",
     api: "b",
     lieeApres: true,
@@ -164,8 +167,9 @@ export const LETTRES: Lettre[] = [
   {
     id: "ta",
     lettre: "ت",
-    nom: "تَاءْ",
-    nomLatin: "tāʾ",
+    nom: "تَا",
+    nomLatin: "tā",
+    nomComplet: { ar: "تَاءٌ", latin: "tāʾ" },
     translit: "t",
     api: "t",
     lieeApres: true,
@@ -185,8 +189,9 @@ export const LETTRES: Lettre[] = [
   {
     id: "tha",
     lettre: "ث",
-    nom: "ثَاءْ",
-    nomLatin: "thāʾ",
+    nom: "ثَا",
+    nomLatin: "thā",
+    nomComplet: { ar: "ثَاءٌ", latin: "thāʾ" },
     translit: "th",
     api: "θ",
     lieeApres: true,
@@ -226,8 +231,9 @@ export const LETTRES: Lettre[] = [
   {
     id: "hha",
     lettre: "ح",
-    nom: "حَاءْ",
-    nomLatin: "ḥāʾ",
+    nom: "حَا",
+    nomLatin: "ḥā",
+    nomComplet: { ar: "حَاءٌ", latin: "ḥāʾ" },
     translit: "ḥ",
     api: "ħ",
     lieeApres: true,
@@ -247,8 +253,9 @@ export const LETTRES: Lettre[] = [
   {
     id: "kha",
     lettre: "خ",
-    nom: "خَاءْ",
-    nomLatin: "khāʾ",
+    nom: "خَا",
+    nomLatin: "khā",
+    nomComplet: { ar: "خَاءٌ", latin: "khāʾ" },
     translit: "kh",
     api: "x",
     lieeApres: true,
@@ -310,8 +317,9 @@ export const LETTRES: Lettre[] = [
   {
     id: "ra",
     lettre: "ر",
-    nom: "رَاءْ",
-    nomLatin: "rāʾ",
+    nom: "رَا",
+    nomLatin: "rā",
+    nomComplet: { ar: "رَاءٌ", latin: "rāʾ" },
     translit: "r",
     api: "r",
     lieeApres: false,
@@ -435,8 +443,9 @@ export const LETTRES: Lettre[] = [
   {
     id: "tta",
     lettre: "ط",
-    nom: "طَاءْ",
-    nomLatin: "ṭāʾ",
+    nom: "طَا",
+    nomLatin: "ṭā",
+    nomComplet: { ar: "طَاءٌ", latin: "ṭāʾ" },
     translit: "ṭ",
     api: "tˤ",
     lieeApres: true,
@@ -456,8 +465,9 @@ export const LETTRES: Lettre[] = [
   {
     id: "dha",
     lettre: "ظ",
-    nom: "ظَاءْ",
-    nomLatin: "ẓāʾ",
+    nom: "ظَا",
+    nomLatin: "ẓā",
+    nomComplet: { ar: "ظَاءٌ", latin: "ẓāʾ" },
     translit: "ẓ",
     api: "ðˤ",
     lieeApres: true,
@@ -519,8 +529,9 @@ export const LETTRES: Lettre[] = [
   {
     id: "fa",
     lettre: "ف",
-    nom: "فَاءْ",
-    nomLatin: "fāʾ",
+    nom: "فَا",
+    nomLatin: "fā",
+    nomComplet: { ar: "فَاءٌ", latin: "fāʾ" },
     translit: "f",
     api: "f",
     lieeApres: true,
@@ -641,8 +652,9 @@ export const LETTRES: Lettre[] = [
   {
     id: "ha",
     lettre: "ه",
-    nom: "هَاءْ",
-    nomLatin: "hāʾ",
+    nom: "هَا",
+    nomLatin: "hā",
+    nomComplet: { ar: "هَاءٌ", latin: "hāʾ" },
     translit: "h",
     api: "h",
     lieeApres: true,
@@ -671,7 +683,7 @@ export const LETTRES: Lettre[] = [
     makhraj: "levres",
     sifat: ["jahr", "rakhawa", "istifal", "infitah", "ismat", "lin"],
     commeEn: "Le « w » de « oui » ; après une damma, le « ou » long de « four ».",
-    geste: ["Arrondis les lèvres en avant, sans les fermer.", "Lève l'arrière de la langue vers le voile.", "Fais vibrer la gorge : « w », ou « ou » tenu deux temps (نُور)."],
+    geste: ["Arrondis les lèvres en avant, sans les fermer.", "Lève l'arrière de la langue vers le voile.", "Fais vibrer la gorge : « w », ou « ou » tenu deux temps (نُورٌ)."],
     conseil: "Consonne (وَلَدٌ) ou voyelle longue (نُورٌ) : la damma avant lui le dit. Il ne se lie jamais à la lettre suivante.",
     exemples: [
       { ar: "وَرْدَةٌ", translit: "warda", fr: "rose, fleur" },
@@ -682,8 +694,9 @@ export const LETTRES: Lettre[] = [
   {
     id: "ya",
     lettre: "ي",
-    nom: "يَاءْ",
-    nomLatin: "yāʾ",
+    nom: "يَا",
+    nomLatin: "yā",
+    nomComplet: { ar: "يَاءٌ", latin: "yāʾ" },
     translit: "y / ī",
     api: "j, iː",
     lieeApres: true,
@@ -691,12 +704,12 @@ export const LETTRES: Lettre[] = [
     makhraj: "langue-milieu",
     sifat: ["jahr", "rakhawa", "istifal", "infitah", "ismat", "lin"],
     commeEn: "Le « y » de « yeux » ; après une kasra, le « i » long de « lire ».",
-    geste: ["Monte le milieu de la langue vers le palais dur, sans le toucher.", "Fais vibrer la gorge : l'air glisse.", "Consonne « y », ou « i » tenu deux temps (كَبِير)."],
+    geste: ["Monte le milieu de la langue vers le palais dur, sans le toucher.", "Fais vibrer la gorge : l'air glisse.", "Consonne « y », ou « i » tenu deux temps (كَبِيرٌ)."],
     conseil: "Consonne (يَدٌ) ou voyelle longue (كَبِيرٌ) : la kasra avant lui le dit. En fin de mot, ses deux points le distinguent de l'alif maqsūra (ى).",
     exemples: [
       { ar: "يَدٌ", translit: "yad", fr: "main" },
       { ar: "بَيْتٌ", translit: "bayt", fr: "maison" },
-      { ar: "كُرْسِيٌّ", translit: "kursiyy", fr: "chaise" },
+      { ar: "كُرْسِيٌّ", translit: "kursī", fr: "chaise" },
     ],
   },
   {

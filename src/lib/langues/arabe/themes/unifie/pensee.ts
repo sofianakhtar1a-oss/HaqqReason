@@ -217,7 +217,7 @@ ar:pensee:shidda | شِدَّةٌ | intensité, force, rigueur | n | B2 | shidda
 ar:pensee:nuqtat-tahawwul | نُقْطَةُ تَحَوُّلٍ | tournant, moment décisif | n | B2 | nuqṭat taḥawwul | نِقَاطُ تَحَوُّلٍ | كَانَ ذٰلِكَ اللِّقَاءُ نُقْطَةَ تَحَوُّلٍ فِي حَيَاتِهِ. | Cette rencontre a été un tournant dans sa vie.
 ar:pensee:mudila | مُعْضِلَةٌ | dilemme, problème épineux | n | B2 | muʿḍila | مُعْضِلَاتٌ | وَقَعَ الطَّبِيبُ فِي مُعْضِلَةٍ أَخْلَاقِيَّةٍ. | Le médecin s'est trouvé devant un dilemme moral.
 ar:pensee:mufaraqa | مُفَارَقَةٌ | paradoxe, ironie du sort | n | B2 | mufāraqa | مُفَارَقَاتٌ | مِنَ الْمُفَارَقَاتِ أَنَّ الْغَنِيَّ قَدْ يَكُونُ حَزِينًا. | Il est paradoxal que le riche puisse être triste.
-ar:pensee:fan | فَانٍ | mortel, périssable | adj | B2 | fān | فَانِيَةٌ · فَانُونَ | الْإِنْسَانُ فَانٍ وَالْعَمَلُ الصَّالِحُ بَاقٍ. | L'homme est mortel, et la bonne action demeure.
+ar:pensee:fan | فَانٍ | mortel, périssable | adj | B2 | fānī | فَانِيَةٌ · فَانُونَ | الْإِنْسَانُ فَانٍ وَالْعَمَلُ الصَّالِحُ بَاقٍ. | L'homme est mortel, et la bonne action demeure.
 ar:pensee:taammul | تَأَمُّلٌ | méditation, contemplation | n | B2 | taʾammul | - | يَجِدُ الْحَكِيمُ رَاحَتَهُ فِي التَّأَمُّلِ. | Le sage trouve son repos dans la méditation.
 ar:pensee:dhati | ذَاتِيٌّ | subjectif | adj | B2 | dhātī | ذَاتِيَّةٌ | رَأْيُ النَّاقِدِ ذَاتِيٌّ وَلَيْسَ عِلْمِيًّا. | L'avis du critique est subjectif et non scientifique.
 ar:pensee:mujarrad | مُجَرَّدٌ | abstrait | adj | B2 | mujarrad | مُجَرَّدَةٌ | الْحُرِّيَّةُ فِكْرَةٌ مُجَرَّدَةٌ. | La liberté est une idée abstraite.
@@ -245,7 +245,7 @@ ar:pensee:jidal | جِدَالٌ | controverse, dispute | n | C1 | jidāl | - | 
 ar:pensee:burhan | بُرْهَانٌ | démonstration, preuve décisive | n | C1 | burhān | بَرَاهِينُ | لَا بُرْهَانَ عَلَى هٰذَا الْكَلَامِ. | Il n'y a aucune preuve de ces propos.
 ar:pensee:fadila | فَضِيلَةٌ | vertu | n | C1 | faḍīla | فَضَائِلُ | الْأَمَانَةُ فَضِيلَةٌ عَظِيمَةٌ. | La loyauté est une grande vertu.
 ar:pensee:munazara | مُنَاظَرَةٌ | débat, joute oratoire | n | C1 | munāẓara | مُنَاظَرَاتٌ | حَضَرْنَا مُنَاظَرَةً بَيْنَ عَالِمَيْنِ. | Nous avons assisté à un débat entre deux savants.
-ar:frequence:dain | دَاعٍ | qui appelle ; motif, raison | n | C1 | dāʿin | دُعَاةٌ | لَا دَاعِيَ لِلْقَلَقِ. | Il n'y a pas de raison de s'inquiéter.
+ar:frequence:dain | دَاعٍ | qui appelle ; motif, raison | n | C1 | dāʿī | دُعَاةٌ | لَا دَاعِيَ لِلْقَلَقِ. | Il n'y a pas de raison de s'inquiéter.
 ar:frequence:zalla-faux | زَلَّةٌ | faux pas, faute | n | C1 | zalla | زَلَّاتٌ | سَامَحْتُ صَدِيقِي عَلَى زَلَّتِهِ. | J'ai pardonné à mon ami sa faute.
 ar:frequence:ayqana | أَيْقَنَ | être certain | v | C1 | ayqana | يُوقِنُ · إِيقَانٌ | أَيْقَنْتُ أَنَّ الصَّبْرَ مِفْتَاحُ الْفَرَجِ. | J'ai su avec certitude que la patience est la clé du soulagement.
 ar:frequence:istidlal | اِسْتِدْلَالٌ | raisonnement, argumentation | n | C1 | istidlāl | - | اِسْتِدْلَالُكَ فِي هٰذِهِ الْمَسْأَلَةِ ضَعِيفٌ. | Ton raisonnement sur cette question est faible.
@@ -272,7 +272,7 @@ ar:pensee:madina-fadila | مَدِينَةٌ فَاضِلَةٌ | cité idéale,
 ar:pensee:mihna | مِحْنَةٌ | adversité, épreuve douloureuse | n | C1 | miḥna | مِحَنٌ | صَبَرَ الْمُؤْمِنُ عَلَى الْمِحْنَةِ. | Le croyant a supporté l'épreuve avec patience.
 ar:pensee:ruya-kawniyya | رُؤْيَةٌ كَوْنِيَّةٌ | vision du monde | n | C1 | ruʾya kawniyya | - | لِكُلِّ فَيْلَسُوفٍ رُؤْيَةٌ كَوْنِيَّةٌ خَاصَّةٌ. | Chaque philosophe a sa propre vision du monde.
 ar:pensee:aqlaniyya | عَقْلَانِيَّةٌ | rationalité, rationalisme | n | C1 | ʿaqlāniyya | - | يَدْعُو الْفَيْلَسُوفُ إِلَى الْعَقْلَانِيَّةِ فِي الْحُكْمِ عَلَى الْأُمُورِ. | Le philosophe appelle à la rationalité dans le jugement des choses.
-ar:pensee:la-adriyya | لَاأَدْرِيَّةٌ | agnosticisme | n | C1 | lā adriyya | - | تَقِفُ اللَّاأَدْرِيَّةُ مَوْقِفَ الشَّكِّ مِنْ وُجُودِ اللّٰهِ. | L'agnosticisme adopte une position de doute quant à l'existence de Dieu.
+ar:pensee:la-adriyya | لَاأَدْرِيَّةٌ | agnosticisme | n | C1 | lā-adriyya | - | تَقِفُ اللَّاأَدْرِيَّةُ مَوْقِفَ الشَّكِّ مِنْ وُجُودِ اللّٰهِ. | L'agnosticisme adopte une position de doute quant à l'existence de Dieu.
 ar:pensee:maddiyya | مَادِّيَّةٌ | matérialisme | n | C1 | māddiyya | - | تَرَى الْمَادِّيَّةُ أَنَّ الْمَادَّةَ هِيَ أَصْلُ كُلِّ شَيْءٍ. | Le matérialisme considère que la matière est l'origine de toute chose.
 ar:pensee:mitafiziqa | مِيتَافِيزِيقَا | métaphysique | n | C1 | mītāfīzīqā | - | تَبْحَثُ الْمِيتَافِيزِيقَا فِي طَبِيعَةِ الْوُجُودِ. | La métaphysique étudie la nature de l'être.
 ar:pensee:sababiyya | سَبَبِيَّةٌ | causalité | n | C1 | sababiyya | - | يَقُومُ الْعِلْمُ عَلَى مَبْدَأِ السَّبَبِيَّةِ. | La science repose sur le principe de causalité.
@@ -306,7 +306,7 @@ ar:pensee:fannada | فَنَّدَ | réfuter | v | C1 | fannada | يُفَنِ�
 ar:pensee:hurriyyat-al-irada | حُرِّيَّةُ الْإِرَادَةِ | libre arbitre | n | C1 | ḥurriyyat al-irāda | - | نَاقَشَ الْعُلَمَاءُ حُرِّيَّةَ الْإِرَادَةِ وَالْقَدَرَ. | Les savants ont débattu du libre arbitre et du destin.
 ar:pensee:thunaiyya | ثُنَائِيَّةٌ | dualisme ; dichotomie | n | C1 | thunāʾiyya | - | تَقُولُ الثُّنَائِيَّةُ إِنَّ لِلْعَالَمِ أَصْلَيْنِ. | Le dualisme affirme que le monde a deux principes.
 ar:pensee:aqida-jamida | عَقِيدَةٌ جَامِدَةٌ | doctrine figée, dogmatisme | n | C1 | ʿaqīda jāmida | عَقَائِدُ جَامِدَةٌ | رَفَضَ الْفَيْلَسُوفُ كُلَّ عَقِيدَةٍ جَامِدَةٍ. | Le philosophe a rejeté toute doctrine figée.
-ar:pensee:la-adri | لَاأَدْرِيٌّ | agnostique | adj | C1 | lā adrī | لَاأَدْرِيَّةٌ · لَاأَدْرِيُّونَ | قَالَ الرَّجُلُ اللَّاأَدْرِيُّ إِنَّهُ لَا يَعْرِفُ. | L'homme agnostique a dit qu'il ne savait pas.
+ar:pensee:la-adri | لَاأَدْرِيٌّ | agnostique | adj | C1 | lā-adrī | لَاأَدْرِيَّةٌ · لَاأَدْرِيُّونَ | قَالَ الرَّجُلُ اللَّاأَدْرِيُّ إِنَّهُ لَا يَعْرِفُ. | L'homme agnostique a dit qu'il ne savait pas.
 ar:pensee:illa-ula | عِلَّةٌ أُولَى | cause première | n | C1 | ʿilla ūlā | - | يَرَى بَعْضُ الْفَلَاسِفَةِ أَنَّ لِلْكَوْنِ عِلَّةً أُولَى. | Certains philosophes pensent que l'univers a une cause première.
 ar:pensee:ib-al-ithbat | عِبْءُ الْإِثْبَاتِ | charge de la preuve | n | C1 | ʿibʾ al-ithbāt | - | يَقَعُ عِبْءُ الْإِثْبَاتِ عَلَى الْمُدَّعِي. | La charge de la preuve incombe au demandeur.
 ar:pensee:ghayr-aqlani | غَيْرُ عَقْلَانِيٍّ | irrationnel | adj | C1 | ghayr ʿaqlānī | - | كَانَ خَوْفُهُ غَيْرَ عَقْلَانِيٍّ. | Sa peur était irrationnelle.

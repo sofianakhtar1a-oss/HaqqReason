@@ -120,7 +120,7 @@ ar:sport:sala-riyadiyya | صَالَةٌ رِيَاضِيَّةٌ | gymnase, sal
 ar:sport:marathun | مَارَاثُونٌ | marathon | n | B1 | mārāthūn | - | يَسْتَعِدُّ أَخِي لِسِبَاقِ الْمَارَاثُونِ. | Mon frère se prépare à la course du marathon.
 ar:sport:jaddafa | جَدَّفَ | ramer | v | B1 | jaddafa | يُجَدِّفُ · تَجْدِيفٌ | يُجَدِّفُ الصَّيَّادُ بِالْمِجْدَافِ فِي النَّهْرِ. | Le pêcheur rame avec l'aviron sur le fleuve.
 ar:sport:rukub-ad-darrajat | رُكُوبُ الدَّرَّاجَاتِ | cyclisme | n | B1 | rukūb ad-darrājāt | - | رُكُوبُ الدَّرَّاجَاتِ رِيَاضَةٌ مُفِيدَةٌ لِلْقَلْبِ. | Le cyclisme est un sport bon pour le cœur.
-ar:sport:haw | هَاوٍ | amateur ; dilettante | n | B1 | hāw | هُوَاةٌ | هُوَ لَاعِبٌ هَاوٍ يَلْعَبُ فِي نَادِي الْحَيِّ. | C'est un joueur amateur qui joue dans le club du quartier.
+ar:sport:haw | هَاوٍ | amateur ; dilettante | n | B1 | hāwī | هُوَاةٌ | هُوَ لَاعِبٌ هَاوٍ يَلْعَبُ فِي نَادِي الْحَيِّ. | C'est un joueur amateur qui joue dans le club du quartier.
 ar:sport:qafz-bi-l-mizallat | قَفْزٌ بِالْمِظَلَّاتِ | parachutisme | n | B1 | qafz bi-l-miẓallāt | - | الْقَفْزُ بِالْمِظَلَّاتِ رِيَاضَةٌ خَطِيرَةٌ. | Le parachutisme est un sport dangereux.
 ar:sport:funun-qitaliyya | فُنُونٌ قِتَالِيَّةٌ | arts martiaux | n | B1 | funūn qitāliyya | - | يَتَعَلَّمُ الشَّابُّ الْفُنُونَ الْقِتَالِيَّةَ لِيُدَافِعَ عَنْ نَفْسِهِ. | Le jeune homme apprend les arts martiaux pour se défendre.
 ar:sport:alab-al-quwa | أَلْعَابُ الْقُوَى | athlétisme | n | B1 | alʿāb al-quwā | - | يُشَارِكُ أَخِي فِي بُطُولَةِ أَلْعَابِ الْقُوَى. | Mon frère participe au championnat d'athlétisme.
@@ -188,7 +188,7 @@ ar:sport:tazalluj-ala-al-jalid | تَزَلُّجٌ عَلَى الْجَلِي�
 ar:sport:faris | فَارِسٌ | cavalier ; chevalier | n | B1 | fāris | فُرْسَانٌ | رَكِبَ الْفَارِسُ حِصَانَهُ وَانْطَلَقَ. | Le cavalier a monté son cheval et s'est élancé.
 ar:sport:hutaf | هُتَافٌ | acclamation, cri de soutien | n | B1 | hutāf | هُتَافَاتٌ | عَلَا هُتَافُ الْجُمْهُورِ فِي الْمَلْعَبِ. | Les cris du public ont retenti dans le stade.
 ar:sport:zamil-fariq | زَمِيلُ فَرِيقٍ | coéquipier | n | B1 | zamīl farīq | زُمَلَاءُ فَرِيقٍ | مَرَّرَ اللَّاعِبُ الْكُرَةَ إِلَى زَمِيلِهِ فِي الْفَرِيقِ. | Le joueur a passé le ballon à son coéquipier.
-ar:sport:ram | رَامٍ | tireur, archer | n | B1 | rām | رُمَاةٌ | أَصَابَ الرَّامِي الْهَدَفَ مِنْ بَعِيدٍ. | L'archer a touché la cible de loin.
+ar:sport:ram | رَامٍ | tireur, archer | n | B1 | rāmī | رُمَاةٌ | أَصَابَ الرَّامِي الْهَدَفَ مِنْ بَعِيدٍ. | L'archer a touché la cible de loin.
 ar:sport:mutazallij | مُتَزَلِّجٌ | skieur, patineur | n | B1 | mutazallij | مُتَزَلِّجُونَ | نَزَلَ الْمُتَزَلِّجُ الْجَبَلَ بِسُرْعَةٍ كَبِيرَةٍ. | Le skieur a descendu la montagne à grande vitesse.
 ar:sport:tamrira | تَمْرِيرَةٌ | passe | n | B1 | tamrīra | تَمْرِيرَاتٌ | كَانَتِ التَّمْرِيرَةُ دَقِيقَةً. | La passe était précise.
 ar:sport:tazalluj-ala-lawh | تَزَلُّجٌ عَلَى لَوْحٍ | snowboard | n | B1 | tazalluj ʿalā lawḥ | - | يُحِبُّ أَخِي التَّزَلُّجَ عَلَى لَوْحٍ فِي الْجِبَالِ الْبَيْضَاءِ. | Mon frère aime le snowboard dans les montagnes blanches.
@@ -204,7 +204,7 @@ ar:sport:barashut | بَارَاشُوتٌ | parachute | n | B1 | bārāshūt | 
 ar:sport:tawq-riyadi | طَوْقٌ رِيَاضِيٌّ | cerceau, hula hoop | n | B1 | ṭawq riyāḍī | أَطْوَاقٌ رِيَاضِيَّةٌ | دَوَّرَتِ الْبِنْتُ الطَّوْقَ الرِّيَاضِيَّ حَوْلَ خَصْرِهَا. | La fille a fait tourner le cerceau autour de sa taille.
 ar:sport:kartingh | كَارْتِينْغ | karting | n | B1 | kārtīngh | - | سَابَقْنَا أَخِي فِي الْكَارْتِينْغ. | Nous avons fait la course contre mon frère au karting.
 ar:sport:al-julf-al-musaghghar | الْجُولْفُ الْمُصَغَّرُ | minigolf | n | B1 | al-jūlf al-muṣaghghar | - | لَعِبَ الْأَطْفَالُ الْجُولْفَ الْمُصَغَّرَ فِي الْحَدِيقَةِ. | Les enfants ont joué au minigolf dans le parc.
-ar:sport:baynt-bul | بَيْنْتْبُولْ | paintball | n | B1 | baynt būl | - | لَعِبْنَا بَيْنْتْبُولْ فِي الْغَابَةِ. | Nous avons joué au paintball dans la forêt.
+ar:sport:baynt-bul | بَيْنْتْبُولْ | paintball | n | B1 | bayntbūl | - | لَعِبْنَا بَيْنْتْبُولْ فِي الْغَابَةِ. | Nous avons joué au paintball dans la forêt.
 ar:sport:riyadat-khatira | رِيَاضَاتٌ خَطِرَةٌ | sports extrêmes, sports à risque | n | B1 | riyāḍāt khaṭira | - | يُحِبُّ بَعْضُ الشَّبَابِ الرِّيَاضَاتِ الْخَطِرَةَ. | Certains jeunes aiment les sports extrêmes.
 ar:sport:bisbul | بِيسْبُولٌ | base-ball | n | B1 | bīsbūl | - | يَلْعَبُ الْأَمْرِيكِيُّونَ الْبِيسْبُولَ فِي الصَّيْفِ. | Les Américains jouent au base-ball l'été.
 ar:sport:midrab-al-julf | مِضْرَبُ الْجُولْفِ | club de golf | n | B1 | miḍrab al-jūlf | مَضَارِبُ الْجُولْفِ | ضَرَبَ اللَّاعِبُ الْكُرَةَ بِمِضْرَبِ الْجُولْفِ. | Le joueur a frappé la balle avec son club de golf.

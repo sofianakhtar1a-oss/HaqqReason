@@ -105,7 +105,7 @@ ar:histoire:mustawtin | مُسْتَوْطِنٌ | colon (qui s'établit sur une
 ar:histoire:zaman-al-harb | زَمَنُ الْحَرْبِ | temps de guerre | n | B2 | zaman al-ḥarb | - | يَقِلُّ الطَّعَامُ فِي زَمَنِ الْحَرْبِ. | La nourriture se raréfie en temps de guerre.
 ar:histoire:imbaraturi | إِمْبَرَاطُورِيٌّ | impérial | adj | B2 | imbarāṭūrī | إِمْبَرَاطُورِيَّةٌ | سَكَنَتِ الْعَائِلَةُ الْإِمْبَرَاطُورِيَّةُ فِي قَصْرٍ ضَخْمٍ. | La famille impériale habitait dans un immense palais.
 ar:histoire:miqsala | مِقْصَلَةٌ | guillotine | n | B2 | miqṣala | مَقَاصِلُ | نُفِّذَ الْإِعْدَامُ بِالْمِقْصَلَةِ فِي ذٰلِكَ الْعَصْرِ. | L'exécution se faisait à la guillotine à cette époque.
-ar:histoire:ghaz | غَازٍ | envahisseur, conquérant | n | B2 | ghāz | غُزَاةٌ | قَاوَمَ الشَّعْبُ الْغَازِيَ سَنَوَاتٍ طَوِيلَةً. | Le peuple a résisté à l'envahisseur pendant de longues années.
+ar:histoire:ghaz | غَازٍ | envahisseur, conquérant | n | B2 | ghāzī | غُزَاةٌ | قَاوَمَ الشَّعْبُ الْغَازِيَ سَنَوَاتٍ طَوِيلَةً. | Le peuple a résisté à l'envahisseur pendant de longues années.
 ar:histoire:shanna | شَنَّ | lancer (une guerre, une attaque) | v | B2 | shanna | يَشُنُّ · شَنٌّ | شَنَّ الْمَلِكُ حَرْبًا عَلَى جِيرَانِهِ. | Le roi a lancé une guerre contre ses voisins.
 ar:histoire:ghazwa | غَزْوَةٌ | expédition militaire (du temps du Prophète) | n | B2 | ghazwa | غَزَوَاتٌ | شَارَكَ الصَّحَابِيُّ فِي غَزْوَةِ بَدْرٍ. | Le compagnon a participé à la bataille de Badr.
 ar:histoire:hiqba | حِقْبَةٌ | période, époque | n | B2 | ḥiqba | حِقَبٌ | تُمَثِّلُ هٰذِهِ الْحِقْبَةُ مَرْحَلَةً مُهِمَّةً مِنَ التَّارِيخِ. | Cette période représente une étape importante de l'histoire.

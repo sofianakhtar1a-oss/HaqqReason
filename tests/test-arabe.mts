@@ -8,7 +8,8 @@ import { existsSync, readFileSync } from "node:fs";
 import { carteLettre, formes, LETTRES, PAIRES, PARCOURS_ALPHABET, SIGNES } from "../src/lib/langues/arabe/alphabet";
 import { GESTES } from "../src/lib/langues/arabe/articulation";
 import { apocopeSepare, conjuguer, ecrite, idVerbe, PERSONNES, tempsDe, VERBES } from "../src/lib/langues/arabe/conjugaison";
-import { ecritureUsuelle, versLaVoix } from "../src/lib/langues/voix";
+import { ecritureUsuelle, texteArabeDit, versLaVoix } from "../src/lib/langues/voix";
+import { translitMot } from "../src/lib/langues/arabe/lecture";
 import { alifsDeLiaison, formeArabe, motsMalVocalises, soukounsQuiSeSuivent, verifierArabe } from "../src/lib/langues/arabe/ecriture";
 import { BANDES_AR, THEMES_AR, TOUTES_LES_ENTREES_AR } from "../src/lib/langues/arabe/themes/index";
 import { ANCIENNES_ENTREES_AR } from "../src/lib/langues/arabe/themes/anciens";
@@ -318,25 +319,71 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
     ["كِتَابًا", "complet", "كِتَابَنْ"],
     ["هُدًى", "complet", "هُدَنْ"],
     ["مَدْرَسَةً", "complet", "مَدْرَسَةَنْ"],
-    // Le mot cité seul, comme dans un dictionnaire.
+    // Le mot cité seul, comme le donne sa translittération : sans voyelle de cas, la tāʾ marbūṭa sans « h »,
+    // le tanwīn « an » gardé (شُكْرًا « shukran »), la fatha d'un verbe gardée, pas celle d'un mot à article.
     ["وَلَدٌ", "pause", "وَلَدْ"],
-    ["كِتَابًا", "pause", "كِتَابَا"],
-    ["مَدْرَسَةٌ", "pause", "مَدْرَسَهْ"],
+    ["كِتَابًا", "pause", "كِتَابَنْ"],
+    ["شُكْرًا", "pause", "شُكْرَنْ"],
+    ["عَادَةً", "pause", "عَادَةَنْ"],
+    ["مَدْرَسَةٌ", "pause", "مَدْرَسَة"],
     ["قَافٌ", "pause", "قَافْ"],
     ["كَتَبَ", "pause", "كَتَبَ"],
-    // La phrase : en entier, le dernier mot à la pause.
-    ["ذَهَبَ الْوَلَدُ إِلَى الْمَدْرَسَةِ.", "phrase", "ذَهَبَ الْوَلَدُ إِلَى الْمَدْرَسَهْ."],
+    ["أَيْنَ", "pause", "أَيْنَ"],
+    ["الْآنَ", "pause", "الْآنْ"],
+    ["الْيَوْمَ", "pause", "الْيَوْمْ"],
+    ["وَالْآنَ", "pause", "وَالْآنْ"],
+    ["الْتَفَتَ", "pause", "اِلْتَفَتَ"],
+    ["عَرَبِيٌّ", "pause", "عَرَبِي"],
+    ["عَرَبِيًّا", "pause", "عَرَبِيَّنْ"],
+    // La phrase : en entier, le dernier mot à la pause (« an » devient « ā » devant le point) ; une expression
+    // sans point finit comme un mot cité.
+    ["ذَهَبَ الْوَلَدُ إِلَى الْمَدْرَسَةِ.", "phrase", "ذَهَبَ الْوَلَدُ إِلَى الْمَدْرَسَة."],
     ["هٰذَا كِتَابٌ جَمِيلٌ.", "phrase", "هَاذَا كِتَابُنْ جَمِيلْ."],
-    // Une lettre seule ne se lit ni par son nom ni sans sa voyelle : قَ « qa(h) », رِ « ri(h) », بْ « ab ».
-    ["قَ", "complet", "قَهْ"],
-    ["قِ", "pause", "قِهْ"],
-    ["رُ", "phrase", "رُهْ"],
+    ["رَأَيْتُ كِتَابًا.", "phrase", "رَأَيْتُ كِتَابَا."],
+    ["أَنَا فِي الْبَيْتِ الْآنَ.", "phrase", "أَنَا فِي الْبَيْتِ الْآنْ."],
+    ["هَلْ هِيَ مَدْرَسَةٌ؟", "phrase", "هَلْ هِيَ مَدْرَسَة؟"],
+    ["شُكْرًا جَزِيلًا", "phrase", "شُكْرَنْ جَزِيلَنْ"],
+    // Une lettre seule se dit avec sa voyelle, sans « h » ajouté : قَ « qa », رِ « ri » ; sans voyelle ou
+    // doublée, après une hamza : بْ « ab », بَّ « abba ».
+    ["قَ", "complet", "قَ"],
+    ["قِ", "pause", "قِ"],
+    ["رُ", "phrase", "رُ"],
     ["بْ", "complet", "أَبْ"],
-    ["بَّ", "complet", "أَبَّهْ"],
-    ["بَ تَ ثَ", "complet", "بَهْ تَهْ ثَهْ"],
+    ["بَّ", "complet", "أَبَّ"],
+    ["بَ تَ ثَ", "complet", "بَ تَ ثَ"],
   ];
   for (const [texte, facon, attendu] of cas) assert.equal(versLaVoix(texte, facon).normalize("NFC"), attendu.normalize("NFC"), `${facon} : ${texte}`);
-  ok("voix : le tanwīn et la kasra se disent en toutes lettres ; le mot cité seul se dit à la pause ; une lettre seule se dit avec sa voyelle");
+  ok("voix : le tanwīn et la kasra se disent en toutes lettres ; le mot cité seul se dit comme sa translittération ; une lettre seule se dit avec sa voyelle, sans « h »");
+
+  // Quand la translittération est montrée, la voix dit exactement ce qu'elle montre.
+  const guides: [string, string, string][] = [
+    ["كِتَابٌ", "kitābun", "كِتَابُنْ"],
+    ["كِتَابٌ", "kitāb", "كِتَابْ"],
+    ["زَمَنٌ", "zaman", "زَمَنْ"],
+    ["زَمَنٌ", "zamanun", "زَمَنُنْ"],
+    ["شُكْرًا", "shukran", "شُكْرَنْ"],
+    ["هُدًى", "hudā", "هُدَى"],
+    ["خِلْسَةً", "khilsa", "خِلْسَة"],
+    ["غَالٍ", "ghālī", "غَالِي"],
+    ["مُغَنٍّ", "mughannī", "مُغَنِّي"],
+    ["مُنْتَهٍ", "muntah", "مُنْتَهْ"],
+    ["كَتَبَ", "kataba", "كَتَبَ"],
+    ["أَجْمَعُونَ", "ajmaʿūn", "أَجْمَعُونْ"],
+    ["الْآنَ", "al-ān", "الْآنْ"],
+    ["ثَمَّةَ", "thamma", "ثَمَّة"],
+    ["هٰذِهِ", "hādhihi", "هَاذِهِ"],
+    ["مَدْرَسَةٌ", "madrasa", "مَدْرَسَة"],
+    ["شُكْرًا جَزِيلًا", "shukran jazīlan", "شُكْرَنْ جَزِيلَنْ"],
+  ];
+  for (const [texte, tr, attendu] of guides) assert.equal(texteArabeDit(texte, { translit: tr }).normalize("NFC"), attendu.normalize("NFC"), `${texte} « ${tr} »`);
+  // Et tout le vocabulaire : chaque mot seul sonne comme sa translittération (aux graphies près que les voix
+  // connaissent : أُولٰئِكَ, مِائَةٌ, l'alif de liaison après بِ).
+  const entendu = (dit: string) => dit.split(/\s+/).map((m) => translitMot(m.replace(/[^\u0621-\u0652\u0670]/g, ""))).join(" ");
+  const simple = (s: string) => s.toLowerCase().normalize("NFC").replace(/[«»"!?.,:;()’'ʾ-]/g, "").replace(/ah\b/g, "a").replace(/\s+/g, " ").trim();
+  const connus = /^(?:بِا|أُولُ|أُولٰ|مِائَ|بِالْمِائَ|تَاللّٰ|بِالِا|الِا|دِلْتَا|سَافَانَا|مَانْتَرَا|نُمُوٌّ)/;
+  const ecarts = TOUTES_LES_ENTREES_AR.filter((e) => e.en.split(/\s+/).length === 1 && !connus.test(e.en) && simple(entendu(texteArabeDit(e.en, { translit: e.api }))) !== simple(e.api ?? ""));
+  assert.deepEqual(ecarts.map((e) => `${e.en} « ${e.api} »`), [], "mots seuls dont la voix ne suit pas la translittération");
+  ok("voix guidée : un mot montré avec sa translittération se dit comme elle (kitābun, kitāb, ghālī, al-ān) ; tout le vocabulaire");
 
   // L'écriture que les voix savent lire : le petit alif écrit en toutes lettres, le nom d'Allah dans sa
   // graphie courante, les signes du muṣḥaf ramenés à ce qui se prononce, l'alif de liaison muet au milieu.

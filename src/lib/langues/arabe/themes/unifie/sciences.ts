@@ -410,7 +410,7 @@ ar:sciences:luduna | لُدُونَةٌ | malléabilité, souplesse ; plasticit�
 ar:sciences:yud | يُودٌ | iode | n | C2 | yūd | - | يُسَاعِدُ الْيُودُ الْغُدَّةَ الدَّرَقِيَّةَ. | L'iode aide la glande thyroïde.
 ar:sciences:majarri | مَجَرِّيٌّ | galactique | adj | C2 | majarrī | مَجَرِّيَّةٌ | يَدْرُسُ الْفَلَكِيُّونَ الْمَجْمُوعَاتِ الْمَجَرِّيَّةَ. | Les astronomes étudient les amas galactiques.
 ar:sciences:mikbas | مِكْبَسٌ | piston, presse | n | C2 | mikbas | مَكَابِسُ | يَتَحَرَّكُ الْمِكْبَسُ دَاخِلَ الْأُسْطُوَانَةِ. | Le piston se déplace à l'intérieur du cylindre.
-ar:sciences:mutanahh | مُتَنَحٍّ | récessif | adj | C2 | mutanaḥḥ | مُتَنَحِّيَةٌ | الْجِينُ الْمُتَنَحِّي لَا يَظْهَرُ دَائِمًا. | Le gène récessif n'apparaît pas toujours.
+ar:sciences:mutanahh | مُتَنَحٍّ | récessif | adj | C2 | mutanaḥḥī | مُتَنَحِّيَةٌ | الْجِينُ الْمُتَنَحِّي لَا يَظْهَرُ دَائِمًا. | Le gène récessif n'apparaît pas toujours.
 ar:sciences:haraki | حَرَكِيٌّ | cinétique | adj | C2 | ḥarakī | حَرَكِيَّةٌ | لِلْجِسْمِ الْمُتَحَرِّكِ طَاقَةٌ حَرَكِيَّةٌ. | Le corps en mouvement possède une énergie cinétique.
 ar:sciences:marifi | مَعْرِفِيٌّ | cognitif | adj | C2 | maʿrifī | مَعْرِفِيَّةٌ | يَدْرُسُ عِلْمُ النَّفْسِ النُّمُوَّ الْمَعْرِفِيَّ لِلطِّفْلِ. | La psychologie étudie le développement cognitif de l'enfant.
 ar:sciences:jurthumi | جُرْثُومِيٌّ | microbien | adj | C2 | jurthūmī | جُرْثُومِيَّةٌ | سَبَبُ الْمَرَضِ الْتِهَابٌ جُرْثُومِيٌّ. | La cause de la maladie est une infection microbienne.

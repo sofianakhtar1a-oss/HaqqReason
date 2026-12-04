@@ -157,7 +157,7 @@ ar:langue:inghimas | اِنْغِمَاسٌ | immersion | n | C1 | inghimās | -
 ar:langue:tanghim | تَنْغِيمٌ | intonation | n | C1 | tanghīm | - | يَتَغَيَّرُ مَعْنَى الْجُمْلَةِ بِتَغَيُّرِ التَّنْغِيمِ. | Le sens de la phrase change avec l'intonation.
 ar:langue:siyaqi | سِيَاقِيٌّ | contextuel | adj | C1 | siyāqī | سِيَاقِيَّةٌ | لِلْكَلِمَةِ مَعْنًى سِيَاقِيٌّ يَتَغَيَّرُ مِنْ جُمْلَةٍ إِلَى أُخْرَى. | Le mot a un sens contextuel qui change d'une phrase à l'autre.
 ar:langue:ithbati | إِثْبَاتِيٌّ | affirmatif | adj | C1 | ithbātī | إِثْبَاتِيَّةٌ | هٰذِهِ جُمْلَةٌ إِثْبَاتِيَّةٌ وَلَيْسَتْ مَنْفِيَّةً. | C'est une phrase affirmative et non négative.
-ar:langue:mutaadd | مُتَعَدٍّ | transitif (verbe qui a un complément d'objet) | adj | C1 | mutaʿadd | - | الْفِعْلُ «كَتَبَ» فِعْلٌ مُتَعَدٍّ. | Le verbe « écrire » est un verbe transitif.
+ar:langue:mutaadd | مُتَعَدٍّ | transitif (verbe qui a un complément d'objet) | adj | C1 | mutaʿaddī | - | الْفِعْلُ «كَتَبَ» فِعْلٌ مُتَعَدٍّ. | Le verbe « écrire » est un verbe transitif.
 ar:langue:ilm-al-mustalah | عِلْمُ الْمُصْطَلَحِ | terminologie | n | C1 | ʿilm al-muṣṭalaḥ | - | يَهْتَمُّ عِلْمُ الْمُصْطَلَحِ بِالْمَصْطَلَحَاتِ الْعِلْمِيَّةِ. | La terminologie s'occupe des termes scientifiques.
 ar:langue:sharti | شَرْطِيٌّ | conditionnel | adj | C1 | sharṭī | شَرْطِيَّةٌ | «إِنْ» أَدَاةٌ شَرْطِيَّةٌ. | « Si » est une particule conditionnelle.
 ar:langue:ishtiqaq | اِشْتِقَاقٌ | dérivation, étymologie | n | C1 | ishtiqāq | - | يَدْرُسُ عِلْمُ الِاشْتِقَاقِ أَصْلَ الْكَلِمَاتِ. | La science de la dérivation étudie l'origine des mots.

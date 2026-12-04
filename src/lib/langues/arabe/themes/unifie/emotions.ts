@@ -33,7 +33,7 @@ ar:emotions:ghadib | غَاضِبٌ | en colère | adj | A2 | ghāḍib | غَا
 ar:emotions:mundahish | مُنْدَهِشٌ | surpris, étonné | adj | A2 | mundahish | مُنْدَهِشَةٌ · مُنْدَهِشُونَ | كَانَتْ أُمِّي مُنْدَهِشَةً مِنَ الْهَدِيَّةِ. | Ma mère était surprise par le cadeau.
 ar:emotions:mufajaa | مُفَاجَأَةٌ | surprise | n | A2 | mufājaʾa | مُفَاجَآتٌ | أَعَدَّتْ لِي أُخْتِي مُفَاجَأَةً جَمِيلَةً. | Ma sœur m'a préparé une belle surprise.
 ar:emotions:dajir | ضَجِرٌ | qui s'ennuie, las | adj | A2 | ḍajir | ضَجِرَةٌ · ضَجِرُونَ | كَانَ الْوَلَدُ ضَجِرًا أَثْنَاءَ الرِّحْلَةِ الطَّوِيلَةِ. | Le garçon s'ennuyait pendant le long voyage.
-ar:emotions:mustarkh | مُسْتَرْخٍ | détendu, relâché | adj | A2 | mustarkh | مُسْتَرْخِيَةٌ · مُسْتَرْخُونَ | جَلَسَ جَدِّي مُسْتَرْخِيًا عَلَى الْأَرِيكَةِ. | Mon grand-père s'est assis, détendu, sur le canapé.
+ar:emotions:mustarkh | مُسْتَرْخٍ | détendu, relâché | adj | A2 | mustarkhī | مُسْتَرْخِيَةٌ · مُسْتَرْخُونَ | جَلَسَ جَدِّي مُسْتَرْخِيًا عَلَى الْأَرِيكَةِ. | Mon grand-père s'est assis, détendu, sur le canapé.
 ar:emotions:hair | حَائِرٌ | perplexe, désemparé | adj | A2 | ḥāʾir | حَائِرَةٌ · حَيَارَى | وَقَفَ الطَّالِبُ حَائِرًا أَمَامَ السُّؤَالِ. | L'élève est resté perplexe devant la question.
 ar:emotions:fi-mizaj-jayyid | فِي مِزَاجٍ جَيِّدٍ | de bonne humeur | expr | A2 | fī mizāj jayyid | - | أَبِي فِي مِزَاجٍ جَيِّدٍ الْيَوْمَ. | Mon père est de bonne humeur aujourd'hui.
 ar:emotions:fi-mizaj-sayyi | فِي مِزَاجٍ سَيِّئٍ | de mauvaise humeur | expr | A2 | fī mizāj sayyiʾ | - | لَا تُكَلِّمْهُ الْآنَ فَهُوَ فِي مِزَاجٍ سَيِّئٍ. | Ne lui parle pas maintenant, il est de mauvaise humeur.
@@ -106,13 +106,13 @@ ar:emotions:tara-farahan | طَارَ فَرَحًا | être transporté de joie
 ar:emotions:faqada-al-amal | فَقَدَ الْأَمَلَ | perdre espoir | expr | B1 | faqada al-amal | - | فَقَدَ الْمَرِيضُ الْأَمَلَ فِي الشِّفَاءِ. | Le malade a perdu l'espoir de guérir.
 ar:emotions:rafaa-sawtahu | رَفَعَ صَوْتَهُ | hausser le ton, élever la voix | expr | B1 | rafaʿa ṣawtahu | - | رَفَعَ الْمُدِيرُ صَوْتَهُ غَاضِبًا. | Le directeur a haussé le ton, en colère.
 ar:emotions:mula | مُولَعٌ | passionné, fou de | adj | B1 | mūlaʿ | مُولَعَةٌ · مُولَعُونَ | أَخِي مُولَعٌ بِكُرَةِ الْقَدَمِ. | Mon frère est fou de football.
-ar:emotions:bak | بَاكٍ | en larmes, qui pleure | adj | B1 | bāk | بَاكِيَةٌ · بَاكُونَ | خَرَجَتِ الطِّفْلَةُ مِنَ الْغُرْفَةِ بَاكِيَةً. | La petite fille est sortie de la pièce en pleurs.
+ar:emotions:bak | بَاكٍ | en larmes, qui pleure | adj | B1 | bākī | بَاكِيَةٌ · بَاكُونَ | خَرَجَتِ الطِّفْلَةُ مِنَ الْغُرْفَةِ بَاكِيَةً. | La petite fille est sortie de la pièce en pleurs.
 ar:emotions:irtiyah | اِرْتِيَاحٌ | soulagement, aise | n | B1 | irtiyāḥ | - | تَنَفَّسْتُ بِارْتِيَاحٍ بَعْدَ الِامْتِحَانِ. | J'ai respiré de soulagement après l'examen.
 ar:emotions:muhbit | مُحْبِطٌ | décourageant, déprimant | adj | B1 | muḥbiṭ | مُحْبِطَةٌ · مُحْبِطُونَ | كَانَتِ النَّتِيجَةُ مُحْبِطَةً لِلْفَرِيقِ. | Le résultat était décourageant pour l'équipe.
 ar:emotions:mubtasim | مُبْتَسِمٌ | souriant | adj | B1 | mubtasim | مُبْتَسِمَةٌ · مُبْتَسِمُونَ | دَخَلَ الطَّبِيبُ الْغُرْفَةَ مُبْتَسِمًا. | Le médecin est entré dans la pièce en souriant.
 ar:emotions:irtibak | اِرْتِبَاكٌ | trouble, confusion, embarras | n | B1 | irtibāk | - | أَصَابَهُ ارْتِبَاكٌ حِينَ سَمِعَ السُّؤَالَ. | Il a été troublé en entendant la question.
 ar:emotions:riba | رِيبَةٌ | soupçon, méfiance | n | B1 | rība | رِيَبٌ | أَثَارَ تَصَرُّفُهُ رِيبَةَ الْحَارِسِ. | Son comportement a éveillé les soupçons du gardien.
-ar:emotions:mutasall | مُتَسَلٍّ | amusé, diverti | adj | B1 | mutasall | مُتَسَلِّيَةٌ · مُتَسَلُّونَ | كَانَ الْأَطْفَالُ مُتَسَلِّينَ بِاللُّعْبَةِ. | Les enfants s'amusaient avec le jeu.
+ar:emotions:mutasall | مُتَسَلٍّ | amusé, diverti | adj | B1 | mutasallī | مُتَسَلِّيَةٌ · مُتَسَلُّونَ | كَانَ الْأَطْفَالُ مُتَسَلِّينَ بِاللُّعْبَةِ. | Les enfants s'amusaient avec le jeu.
 ar:emotions:tanaffasa-as-suada | تَنَفَّسَ الصُّعَدَاءَ | être soulagé, pousser un soupir de soulagement | expr | B1 | tanaffasa aṣ-ṣuʿadāʾ | - | تَنَفَّسَتِ الْأُمُّ الصُّعَدَاءَ حِينَ عَادَ ابْنُهَا سَالِمًا. | La mère a poussé un soupir de soulagement quand son fils est rentré sain et sauf.
 ar:emotions:mushtaq-ila-al-watan | مُشْتَاقٌ إِلَى الْوَطَنِ | qui a le mal du pays | adj | B1 | mushtāq ilā al-waṭan | مُشْتَاقَةٌ إِلَى الْوَطَنِ | عَاشَ فِي الْغُرْبَةِ وَهُوَ مُشْتَاقٌ إِلَى الْوَطَنِ. | Il a vécu à l'étranger avec le mal du pays.
 ar:emotions:qafaza-farahan | قَفَزَ فَرَحًا | sauter de joie | expr | B1 | qafaza faraḥan | - | قَفَزَ الطِّفْلُ فَرَحًا حِينَ رَأَى الْهَدِيَّةَ. | L'enfant a sauté de joie en voyant le cadeau.
@@ -136,7 +136,7 @@ ar:frequence:itazza | اِعْتَزَّ | être fier | v | B2 | iʿtazza | يَ
 ar:frequence:iftakhara | اِفْتَخَرَ | se glorifier, être fier | v | B2 | iftakhara | يَفْتَخِرُ · اِفْتِخَارٌ | اِفْتَخَرَ الْأَبُ بِابْنِهِ الطَّبِيبِ. | Le père a été fier de son fils médecin.
 ar:frequence:hawa-passion | هَوًى | passion, penchant | n | B2 | hawā | أَهْوَاءٌ | لَا تَتَّبِعِ الْهَوَى فَيُضِلَّكَ عَنِ الْحَقِّ. | Ne suis pas ta passion, sinon elle t'égarera de la vérité.
 ar:frequence:yas | يَأْسٌ | désespoir | n | B2 | yaʾs | - | لَا تَسْتَسْلِمْ لِلْيَأْسِ مَهْمَا طَالَ الطَّرِيقُ. | Ne cède pas au désespoir, aussi long que soit le chemin.
-ar:frequence:radin | رَاضٍ | satisfait | adj | B2 | rāḍin | رَاضِيَةٌ · رَاضُونَ | كَانَ الْأَبُ رَاضِيًا عَنْ أَوْلَادِهِ. | Le père était satisfait de ses enfants.
+ar:frequence:radin | رَاضٍ | satisfait | adj | B2 | rāḍī | رَاضِيَةٌ · رَاضُونَ | كَانَ الْأَبُ رَاضِيًا عَنْ أَوْلَادِهِ. | Le père était satisfait de ses enfants.
 ar:frequence:tafaala-etre | تَفَاءَلَ | être optimiste | v | B2 | tafāʾala | يَتَفَاءَلُ · تَفَاؤُلٌ | تَفَاءَلَ النَّاسُ بِقُدُومِ الرَّبِيعِ. | Les gens se sont montrés optimistes à l'arrivée du printemps.
 ar:frequence:masrur | مَسْرُورٌ | ravi | adj | B2 | masrūr | مَسْرُورَةٌ · مَسْرُورُونَ | كَانَتْ أُمِّي مَسْرُورَةً بِزِيَارَتِكُمْ. | Ma mère était ravie de votre visite.
 ar:frequence:umniya | أُمْنِيَّةٌ | souhait | n | B2 | umniyya | أَمَانِيُّ | أُمْنِيَّتِي أَنْ أَزُورَ مَكَّةَ. | Mon souhait est de visiter La Mecque.
@@ -372,7 +372,7 @@ ar:emotions:ibtihaj | اِبْتِهَاجٌ | allégresse | n | C2 | ibtihāj |
 ar:emotions:jadhlan | جَذْلَانُ | joyeux, ravi, exultant | adj | C2 | jadhlān | جَذْلَى | عَادَ الْفَائِزُ جَذْلَانَ بِكَأْسِهِ. | Le vainqueur est rentré exultant avec sa coupe.
 ar:emotions:kabt | كَبْتٌ | inhibition, refoulement | n | C2 | kabt | - | يُعَانِي الطِّفْلُ مِنَ الْكَبْتِ وَالْخَجَلِ. | L'enfant souffre d'inhibition et de timidité.
 ar:emotions:ijtarra | اِجْتَرَّ | ruminer, ressasser (ses peines) | v | C2 | ijtarra | يَجْتَرُّ · اِجْتِرَارٌ | اِجْتَرَّ الْعَجُوزُ ذِكْرَيَاتِهِ الْحَزِينَةَ وَحِيدًا. | Le vieil homme a ressassé seul ses tristes souvenirs.
-ar:emotions:muntashin | مُنْتَشٍ | euphorique | adj | C2 | muntashin | مُنْتَشِيَةٌ · مُنْتَشُونَ | خَرَجَ الْمُشَجِّعُونَ مُنْتَشِينَ مِنَ الْمَلْعَبِ. | Les supporters sont sortis euphoriques du stade.
+ar:emotions:muntashin | مُنْتَشٍ | euphorique | adj | C2 | muntashī | مُنْتَشِيَةٌ · مُنْتَشُونَ | خَرَجَ الْمُشَجِّعُونَ مُنْتَشِينَ مِنَ الْمَلْعَبِ. | Les supporters sont sortis euphoriques du stade.
 ar:emotions:awil | عَوِيلٌ | lamentation | n | C2 | ʿawīl | - | سُمِعَ عَوِيلُ النِّسَاءِ فِي الْبَيْتِ. | On entendait les lamentations des femmes dans la maison.
 ar:emotions:histiri | هِسْتِيرِيٌّ | hystérique | adj | C2 | histīrī | هِسْتِيرِيَّةٌ · هِسْتِيرِيُّونَ | ضَحِكَتْ ضَحِكًا هِسْتِيرِيًّا. | Elle a ri d'un rire hystérique.
 ar:emotions:nadim | نَادِمٌ | plein de remords, repentant | adj | C2 | nādim | نَادِمَةٌ · نَادِمُونَ | وَقَفَ الْمُذْنِبُ نَادِمًا أَمَامَ الْقَاضِي. | Le coupable s'est tenu repentant devant le juge.

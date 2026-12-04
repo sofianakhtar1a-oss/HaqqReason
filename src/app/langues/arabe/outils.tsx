@@ -23,9 +23,10 @@ export function useVoixArabe(): boolean {
 
 /**
  * Le bouton « écouter » d'un texte arabe (lu posément, ou lentement). Un mot seul se dit comme on le cite (à la
- * pause), une phrase en entier ; « complet » fait entendre chaque voyelle écrite, tanwīn compris.
+ * pause), une phrase en entier ; « complet » fait entendre chaque voyelle écrite, tanwīn compris. Avec la
+ * translittération montrée à côté, la voix dit exactement ce qu'elle montre (« kitābun », « kitāb »).
  */
-export function Ecouter({ texte, libelle, petit = false, lent = false, lecture }: { texte: string; libelle?: string; petit?: boolean; lent?: boolean; lecture?: FaconDeLire }) {
+export function Ecouter({ texte, libelle, petit = false, lent = false, lecture, translit }: { texte: string; libelle?: string; petit?: boolean; lent?: boolean; lecture?: FaconDeLire; translit?: string }) {
   const [joue, setJoue] = useState(false);
   return (
     <button
@@ -36,7 +37,7 @@ export function Ecouter({ texte, libelle, petit = false, lent = false, lecture }
       aria-label={libelle ? `Écouter : ${libelle}` : `Écouter ${texte}`}
       onClick={() => {
         setJoue(true);
-        void parler(texte, lent ? 0.6 : 0.8, "ar", { lecture }).finally(() => setJoue(false));
+        void parler(texte, lent ? 0.6 : 0.8, "ar", { lecture, translit }).finally(() => setJoue(false));
       }}
     >
       <Volume2 className={petit ? "size-4" : "size-5"} aria-hidden="true" />

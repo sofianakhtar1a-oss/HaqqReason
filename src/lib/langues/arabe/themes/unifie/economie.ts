@@ -201,7 +201,7 @@ ar:economie:iflas | إِفْلَاسٌ | faillite | n | B2 | iflās | - | أَع
 ar:economie:intiash | اِنْتِعَاشٌ | reprise, redressement | n | B2 | intiʿāsh | - | يَشْهَدُ الِاقْتِصَادُ انْتِعَاشًا بَعْدَ الرُّكُودِ. | L'économie connaît une reprise après la récession.
 ar:economie:awlama | عَوْلَمَةٌ | mondialisation | n | B2 | ʿawlama | - | قَرَّبَتِ الْعَوْلَمَةُ بَيْنَ الْأَسْوَاقِ. | La mondialisation a rapproché les marchés.
 ar:economie:ijmali | إِجْمَالِيٌّ | total, brut | adj | B2 | ijmālī | إِجْمَالِيَّةٌ | الْمَبْلَغُ الْإِجْمَالِيُّ أَلْفُ دِينَارٍ. | Le montant total est de mille dinars.
-ar:economie:nam | نَامٍ | en développement | adj | B2 | nām | نَامِيَةٌ | تَسْعَى الدُّوَلُ النَّامِيَةُ إِلَى تَطْوِيرِ اقْتِصَادِهَا. | Les pays en développement cherchent à développer leur économie.
+ar:economie:nam | نَامٍ | en développement | adj | B2 | nāmī | نَامِيَةٌ | تَسْعَى الدُّوَلُ النَّامِيَةُ إِلَى تَطْوِيرِ اقْتِصَادِهَا. | Les pays en développement cherchent à développer leur économie.
 ar:economie:muzawwid | مُزَوِّدٌ | fournisseur (de services), prestataire | n | B2 | muzawwid | مُزَوِّدُونَ | اِتَّصَلْتُ بِمُزَوِّدِ خِدْمَةِ الْإِنْتَرْنِتِ. | J'ai appelé mon fournisseur d'accès à internet.
 ar:economie:saqf-al-itiman | سَقْفُ الِائْتِمَانِ | plafond de crédit | n | B2 | saqf al-iʾtimān | - | بَلَغَ الزَّبُونُ سَقْفَ الِائْتِمَانِ الْمُحَدَّدَ. | Le client a atteint son plafond de crédit.
 ar:economie:taqdir-taqribi | تَقْدِيرٌ تَقْرِيبِيٌّ | estimation approximative | n | B2 | taqdīr taqrībī | - | هٰذَا مُجَرَّدُ تَقْدِيرٍ تَقْرِيبِيٍّ لِلتَّكْلِفَةِ. | Ce n'est qu'une estimation approximative du coût.

@@ -80,7 +80,7 @@ ar:famille:zawjan | زَوْجَانِ | mari et femme, les époux | n | A2 | za
 ar:famille:ahfad | أَحْفَادٌ | petits-enfants | n | A2 | aḥfād | - | يَزُورُ الْأَحْفَادُ جَدَّهُمْ كُلَّ جُمُعَةٍ. | Les petits-enfants rendent visite à leur grand-père chaque vendredi.
 ar:famille:afrad-al-usra | أَفْرَادُ الْأُسْرَةِ | membres de la famille | n | A2 | afrād al-usra | - | يَجْتَمِعُ أَفْرَادُ الْأُسْرَةِ عَلَى الْعَشَاءِ. | Les membres de la famille se réunissent pour le dîner.
 ar:famille:zara-al-aqarib | زَارَ الْأَقَارِبَ | rendre visite à la famille | expr | A2 | zāra al-aqārib | - | زُرْنَا الْأَقَارِبَ فِي الْعِيدِ. | Nous avons rendu visite à la famille pour la fête.
-ar:famille:haya-usariyya | حَيَاةٌ أُسَرِيَّةٌ | vie de famille | n | A2 | ḥayā usariyya | - | تَحْتَاجُ الْحَيَاةُ الْأُسَرِيَّةُ إِلَى الصَّبْرِ وَالْمَحَبَّةِ. | La vie de famille demande de la patience et de l'affection.
+ar:famille:haya-usariyya | حَيَاةٌ أُسَرِيَّةٌ | vie de famille | n | A2 | ḥayāt usariyya | - | تَحْتَاجُ الْحَيَاةُ الْأُسَرِيَّةُ إِلَى الصَّبْرِ وَالْمَحَبَّةِ. | La vie de famille demande de la patience et de l'affection.
 ar:famille:arraba | عَرَّابَةٌ | marraine | n | A2 | ʿarrāba | عَرَّابَاتٌ | حَضَرَتِ الْعَرَّابَةُ حَفْلَ التَّعْمِيدِ. | La marraine a assisté à la fête du baptême.
 ar:famille:kawwana-sadaqat | كَوَّنَ صَدَاقَاتٍ | se faire des amis, nouer des amitiés | expr | A2 | kawwana ṣadāqāt | - | كَوَّنَ الطَّالِبُ صَدَاقَاتٍ جَدِيدَةً فِي الْمَدْرَسَةِ. | L'élève s'est fait de nouveaux amis à l'école.
 ar:famille:id-al-milad-ath-thamin-ashar | عِيدُ الْمِيلَادِ الثَّامِنَ عَشَرَ | dix-huitième anniversaire | n | A2 | ʿīd al-mīlād ath-thāmin ʿashar | - | اِحْتَفَلَ سَامِي بِعِيدِ مِيلَادِهِ الثَّامِنَ عَشَرَ. | Sami a fêté son dix-huitième anniversaire.
@@ -106,7 +106,7 @@ ar:famille:sihr | صِهْرٌ | gendre, beau-frère, parent par alliance | n | 
 ar:famille:zawjat-al-ab | زَوْجَةُ الْأَبِ | belle-mère (épouse du père) | n | B1 | zawjat al-ab | زَوْجَاتُ الْآبَاءِ | تُعَامِلُنِي زَوْجَةُ أَبِي بِلُطْفٍ. | La femme de mon père me traite avec gentillesse.
 ar:famille:zawj-al-umm | زَوْجُ الْأُمِّ | beau-père (mari de la mère) | n | B1 | zawj al-umm | أَزْوَاجُ الْأُمَّهَاتِ | أَحْتَرِمُ زَوْجَ أُمِّي كَثِيرًا. | Je respecte beaucoup le mari de ma mère.
 ar:famille:kanna | كَنَّةٌ | belle-fille (épouse du fils), bru | n | B1 | kanna | كَنَائِنُ | تُحِبُّ الْحَمَاةُ كَنَّتَهَا. | La belle-mère aime sa belle-fille.
-ar:famille:hama | حَمَاةٌ | belle-mère (mère de l'épouse ou de l'époux) | n | B1 | ḥamā | حَمَوَاتٌ | زَارَتْنَا حَمَاتِي أَمْسِ. | Ma belle-mère nous a rendu visite hier.
+ar:famille:hama | حَمَاةٌ | belle-mère (mère de l'épouse ou de l'époux) | n | B1 | ḥamāh | حَمَوَاتٌ | زَارَتْنَا حَمَاتِي أَمْسِ. | Ma belle-mère nous a rendu visite hier.
 ar:famille:shajarat-al-aila | شَجَرَةُ الْعَائِلَةِ | arbre généalogique | n | B1 | shajarat al-ʿāʾila | - | رَسَمْنَا شَجَرَةَ الْعَائِلَةِ فِي الْمَدْرَسَةِ. | Nous avons dessiné l'arbre généalogique à l'école.
 ar:famille:shaqiq | شَقِيقٌ | frère (de mêmes parents) | n | B1 | shaqīq | شَقِيقَةٌ · أَشِقَّاءُ | هُمَا شَقِيقَانِ يَسْكُنَانِ فِي بَيْتٍ وَاحِدٍ. | Ce sont deux frères qui habitent dans la même maison.
 ar:famille:lamm-ash-shaml | لَمُّ الشَّمْلِ | réunion de famille, retrouvailles | n | B1 | lamm ash-shaml | - | فَرِحَتِ الْأُسْرَةُ بِلَمِّ الشَّمْلِ فِي الْعِيدِ. | La famille s'est réjouie des retrouvailles pour la fête.

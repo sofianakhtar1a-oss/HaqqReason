@@ -314,7 +314,7 @@ ar:animaux:naw-fari | نَوْعٌ فَرْعِيٌّ | sous-espèce | n | C2 | 
 ar:animaux:harba | حَرْبَةٌ | harpon, lance | n | C2 | ḥarba | حِرَابٌ | رَمَى الصَّيَّادُ الْحَرْبَةَ نَحْوَ السَّمَكَةِ الْكَبِيرَةِ. | Le pêcheur a lancé le harpon vers le gros poisson.
 ar:animaux:mafqas | مَفْقَسٌ | couvoir, écloserie | n | C2 | mafqas | مَفَاقِسُ | تُوضَعُ الْبُيُوضُ فِي الْمَفْقَسِ حَتَّى تَفْقِسَ. | On met les œufs dans le couvoir jusqu'à ce qu'ils éclosent.
 ar:animaux:baqari | بَقَرِيٌّ | bovin, de bœuf | adj | C2 | baqarī | بَقَرِيَّةٌ | يُبَاعُ اللَّحْمُ الْبَقَرِيُّ فِي هٰذَا الْمَحَلِّ. | La viande bovine est vendue dans ce magasin.
-ar:animaux:dir-as-sulahfa | دِرْعُ السُّلَحْفَاةِ | carapace (de la tortue) | n | C2 | dirʿ as-sulaḥfā | - | يَحْمِي دِرْعُ السُّلَحْفَاةِ جِسْمَهَا. | La carapace de la tortue protège son corps.
+ar:animaux:dir-as-sulahfa | دِرْعُ السُّلَحْفَاةِ | carapace (de la tortue) | n | C2 | dirʿ as-sulaḥfāh | - | يَحْمِي دِرْعُ السُّلَحْفَاةِ جِسْمَهَا. | La carapace de la tortue protège son corps.
 ar:animaux:rish | رِيشٌ | plumage, plumes | n | C2 | rīsh | أَرْيَاشٌ | رِيشُ الطَّاوُوسِ جَمِيلٌ جِدًّا. | Le plumage du paon est très beau.
 ar:animaux:mujtarr | مُجْتَرٌّ | ruminant | n | C2 | mujtarr | مُجْتَرَّاتٌ | الْغَنَمُ وَالْبَقَرُ مِنَ الْمُجْتَرَّاتِ. | Les moutons et les vaches sont des ruminants.
 ar:animaux:sayd-al-hitan | صَيْدُ الْحِيتَانِ | chasse à la baleine | n | C2 | ṣayd al-ḥītān | - | مُنِعَ صَيْدُ الْحِيتَانِ فِي كَثِيرٍ مِنَ الْبُلْدَانِ. | La chasse à la baleine est interdite dans beaucoup de pays.

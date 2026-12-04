@@ -62,7 +62,7 @@ ar:maison:tamashshata | تَمَشَّطَ | se peigner | v | A2 | tamashshaṭa
 ar:maison:qaylula | قَيْلُولَةٌ | sieste | n | A2 | qaylūla | - | يَأْخُذُ جَدِّي قَيْلُولَةً بَعْدَ الظُّهْرِ. | Mon grand-père fait la sieste dans l'après-midi.
 ar:maison:munabbih | مُنَبِّهٌ | réveil | n | A2 | munabbih | مُنَبِّهَاتٌ | رَنَّ الْمُنَبِّهُ فِي السَّاعَةِ الْخَامِسَةِ. | Le réveil a sonné à cinq heures.
 ar:maison:istiraha | اِسْتِرَاحَةٌ | pause, moment de repos | n | A2 | istirāḥa | اِسْتِرَاحَاتٌ | نَأْخُذُ اسْتِرَاحَةً قَصِيرَةً بَعْدَ الدَّرْسِ. | Nous faisons une courte pause après le cours.
-ar:maison:haya-yawmiyya | حَيَاةٌ يَوْمِيَّةٌ | vie quotidienne | n | A2 | ḥayā yawmiyya | - | تَتَغَيَّرُ الْحَيَاةُ الْيَوْمِيَّةُ فِي رَمَضَانَ. | La vie quotidienne change pendant le Ramadan.
+ar:maison:haya-yawmiyya | حَيَاةٌ يَوْمِيَّةٌ | vie quotidienne | n | A2 | ḥayāt yawmiyya | - | تَتَغَيَّرُ الْحَيَاةُ الْيَوْمِيَّةُ فِي رَمَضَانَ. | La vie quotidienne change pendant le Ramadan.
 ar:maison:amal-manziliyya | أَعْمَالٌ مَنْزِلِيَّةٌ | tâches ménagères | n | A2 | aʿmāl manziliyya | - | تُسَاعِدُ الْبِنْتُ أُمَّهَا فِي الْأَعْمَالِ الْمَنْزِلِيَّةِ. | La fille aide sa mère dans les tâches ménagères.
 ar:maison:miknasa-kahrabaiyya | مِكْنَسَةٌ كَهْرَبَائِيَّةٌ | aspirateur | n | A2 | miknasa kahrabāʾiyya | - | نَظَّفَتِ الْأُمُّ السَّجَّادَةَ بِالْمِكْنَسَةِ الْكَهْرَبَائِيَّةِ. | La mère a nettoyé le tapis avec l'aspirateur.
 ar:maison:sharit-lasiq | شَرِيطٌ لَاصِقٌ | ruban adhésif | n | A2 | sharīṭ lāṣiq | - | أَغْلَقَ الْعَامِلُ الصُّنْدُوقَ بِالشَّرِيطِ اللَّاصِقِ. | L'ouvrier a fermé la caisse avec du ruban adhésif.
@@ -86,7 +86,7 @@ ar:maison:salla-al-muhmalat | سَلَّةُ الْمُهْمَلَاتِ | poub
 ar:maison:ghurfa-al-alab | غُرْفَةُ الْأَلْعَابِ | salle de jeux | n | A2 | ghurfa al-alʿāb | - | يَلْعَبُ الْأَطْفَالُ فِي غُرْفَةِ الْأَلْعَابِ. | Les enfants jouent dans la salle de jeux.
 ar:maison:isfanja | إِسْفَنْجَةٌ | éponge | n | A2 | isfanja | إِسْفَنْجَاتٌ | غَسَلْتُ الصُّحُونَ بِإِسْفَنْجَةٍ. | J'ai lavé la vaisselle avec une éponge.
 ar:maison:khirqa | خِرْقَةٌ | chiffon | n | A2 | khirqa | خِرَقٌ | مَسَحَتِ الْأُمُّ الطَّاوِلَةَ بِخِرْقَةٍ نَظِيفَةٍ. | La mère a essuyé la table avec un chiffon propre.
-ar:maison:fursha-al-asnan | فُرْشَاةُ الْأَسْنَانِ | brosse à dents | n | A2 | furshā al-asnān | - | تُوجَدُ فُرْشَاةُ الْأَسْنَانِ فِي الْحَمَّامِ. | La brosse à dents est dans la salle de bain.
+ar:maison:fursha-al-asnan | فُرْشَاةُ الْأَسْنَانِ | brosse à dents | n | A2 | furshāt al-asnān | - | تُوجَدُ فُرْشَاةُ الْأَسْنَانِ فِي الْحَمَّامِ. | La brosse à dents est dans la salle de bain.
 ar:maison:majun-al-asnan | مَعْجُونُ الْأَسْنَانِ | dentifrice | n | A2 | maʿjūn al-asnān | - | نَفِدَ مَعْجُونُ الْأَسْنَانِ مِنَ الْبَيْتِ. | Il n'y a plus de dentifrice à la maison.
 ar:maison:shambu | شَامْبُو | shampooing | n | A2 | shāmbū | - | غَسَلَتِ الْبِنْتُ شَعْرَهَا بِالشَّامْبُو. | La fille s'est lavé les cheveux avec du shampooing.
 ar:maison:waraq-al-mirhad | وَرَقُ الْمِرْحَاضِ | papier toilette | n | A2 | waraq al-mirḥāḍ | - | اِشْتَرَيْنَا وَرَقَ الْمِرْحَاضِ مِنَ الْبَقَّالَةِ. | Nous avons acheté du papier toilette à l'épicerie.
@@ -135,7 +135,7 @@ ar:maison:ala-al-qahwa | آلَةُ الْقَهْوَةِ | cafetière électri
 ar:maison:mizan-al-matbakh | مِيزَانُ الْمَطْبَخِ | balance de cuisine | n | A2 | mīzān al-maṭbakh | مَوَازِينُ الْمَطْبَخِ | وَزَنَتْ أُمِّي الطَّحِينَ بِمِيزَانِ الْمَطْبَخِ. | Ma mère a pesé la farine avec la balance de cuisine.
 ar:maison:itana-bil-hadiqa | اِعْتَنَى بِالْحَدِيقَةِ | jardiner, s'occuper du jardin | expr | A2 | iʿtanā bil-ḥadīqa | - | يَعْتَنِي جَدِّي بِالْحَدِيقَةِ كُلَّ صَبَاحٍ. | Mon grand-père s'occupe du jardin chaque matin.
 ar:maison:istakhdama-as-sullam | اِسْتَخْدَمَ السُّلَّمَ | prendre l'escalier | expr | A2 | istakhdama as-sullam | - | اِسْتَخْدَمْنَا السُّلَّمَ لِأَنَّ الْمِصْعَدَ مُعَطَّلٌ. | Nous avons pris l'escalier parce que l'ascenseur est en panne.
-ar:maison:nazzafa-bi-al-fursha | نَظَّفَ بِالْفُرْشَاةِ | brosser | expr | A2 | naẓẓafa bi-al-furshā | - | نَظَّفَ الْوَلَدُ الْحِذَاءَ بِالْفُرْشَاةِ. | Le garçon a brossé la chaussure.
+ar:maison:nazzafa-bi-al-fursha | نَظَّفَ بِالْفُرْشَاةِ | brosser | expr | A2 | naẓẓafa bi-l-furshāh | - | نَظَّفَ الْوَلَدُ الْحِذَاءَ بِالْفُرْشَاةِ. | Le garçon a brossé la chaussure.
 ar:maison:ghassalat-suhun | غَسَّالَةُ صُحُونٍ | lave-vaisselle | n | A2 | ghassālat ṣuḥūn | - | اِشْتَرَيْنَا غَسَّالَةَ صُحُونٍ جَدِيدَةً لِلْمَطْبَخِ. | Nous avons acheté un nouveau lave-vaisselle pour la cuisine.
 ar:maison:mindil-waraqi | مِنْدِيلٌ وَرَقِيٌّ | mouchoir en papier | n | A2 | mindīl waraqī | مَنَادِيلُ وَرَقِيَّةٌ | أَخْرَجَتْ أُمِّي مِنْدِيلًا وَرَقِيًّا مِنْ حَقِيبَتِهَا. | Ma mère a sorti un mouchoir en papier de son sac.
 ar:maison:malabis-muttasikha | مَلَابِسُ مُتَّسِخَةٌ | linge sale | n | A2 | malābis muttasikha | - | ضَعِ الْمَلَابِسَ الْمُتَّسِخَةَ فِي السَّلَّةِ. | Mets le linge sale dans le panier.
@@ -179,7 +179,7 @@ ar:maison:istaka | اِسْتَاكَ | se nettoyer les dents avec le siwāk | v
 ar:maison:nawm-amiq | نَوْمٌ عَمِيقٌ | sommeil profond | n | B1 | nawm ʿamīq | - | نَامَ الطِّفْلُ نَوْمًا عَمِيقًا بَعْدَ يَوْمٍ طَوِيلٍ. | L'enfant a dormi d'un sommeil profond après une longue journée.
 ar:maison:wallaa | وَلَّاعَةٌ | briquet | n | B1 | wallāʿa | وَلَّاعَاتٌ | أَشْعَلَ الْأَبُ الشَّمْعَةَ بِوَلَّاعَةٍ. | Le père a allumé la bougie avec un briquet.
 ar:maison:mihmasa-al-khubz | مِحْمَصَةُ الْخُبْزِ | grille-pain | n | B1 | miḥmaṣa al-khubz | مَحَامِصُ الْخُبْزِ | اِشْتَرَتْ أُمِّي مِحْمَصَةَ خُبْزٍ جَدِيدَةً. | Ma mère a acheté un nouveau grille-pain.
-ar:maison:miqla | مِقْلَاةٌ | poêle à frire | n | B1 | miqlā | مَقَالٍ | قَلَتْ أُمِّي السَّمَكَ فِي الْمِقْلَاةِ. | Ma mère a fait frire le poisson dans la poêle.
+ar:maison:miqla | مِقْلَاةٌ | poêle à frire | n | B1 | miqlāh | مَقَالٍ | قَلَتْ أُمِّي السَّمَكَ فِي الْمِقْلَاةِ. | Ma mère a fait frire le poisson dans la poêle.
 ar:maison:sunbur | صُنْبُورٌ | robinet | n | B1 | ṣunbūr | صَنَابِيرُ | أَغْلِقِ الصُّنْبُورَ لِتُوَفِّرَ الْمَاءَ. | Ferme le robinet pour économiser l'eau.
 ar:maison:illiyya | عِلِّيَّةٌ | grenier, mansarde | n | B1 | ʿilliyya | - | نَحْفَظُ الْأَغْرَاضَ الْقَدِيمَةَ فِي الْعِلِّيَّةِ. | Nous gardons les vieilles affaires au grenier.
 ar:maison:qabw | قَبْوٌ | sous-sol, cave voûtée | n | B1 | qabw | أَقْبِيَةٌ | تَرَكْنَا الدَّرَّاجَةَ فِي الْقَبْوِ. | Nous avons laissé le vélo au sous-sol.
@@ -202,7 +202,7 @@ ar:maison:mashuq-al-ghasil | مَسْحُوقُ الْغَسِيلِ | lessive e
 ar:maison:sail-ghasl-as-suhun | سَائِلُ غَسْلِ الصُّحُونِ | liquide vaisselle | n | B1 | sāʾil ghasl aṣ-ṣuḥūn | - | نَفِدَ سَائِلُ غَسْلِ الصُّحُونِ مِنَ الْمَطْبَخِ. | Il n'y a plus de liquide vaisselle dans la cuisine.
 ar:maison:mishbak-al-ghasil | مِشْبَكُ الْغَسِيلِ | pince à linge | n | B1 | mishbak al-ghasīl | - | مِشْبَكُ الْغَسِيلِ مَصْنُوعٌ مِنَ الْخَشَبِ. | La pince à linge est en bois.
 ar:maison:tawila-al-kayy | طَاوِلَةُ الْكَيِّ | planche à repasser | n | B1 | ṭāwila al-kayy | - | وَضَعْتُ الْقَمِيصَ عَلَى طَاوِلَةِ الْكَيِّ. | J'ai posé la chemise sur la planche à repasser.
-ar:maison:mikwa | مِكْوَاةٌ | fer à repasser | n | B1 | mikwā | مَكَاوٍ | سَخَّنَتِ الْأُمُّ الْمِكْوَاةَ لِكَيِّ الْقَمِيصِ. | La mère a chauffé le fer pour repasser la chemise.
+ar:maison:mikwa | مِكْوَاةٌ | fer à repasser | n | B1 | mikwāh | مَكَاوٍ | سَخَّنَتِ الْأُمُّ الْمِكْوَاةَ لِكَيِّ الْقَمِيصِ. | La mère a chauffé le fer pour repasser la chemise.
 ar:maison:mibrad | مِبْرَدٌ | lime | n | B1 | mibrad | مَبَارِدُ | بَرَدَ النَّجَّارُ الْخَشَبَ بِمِبْرَدٍ. | Le menuisier a limé le bois avec une lime.
 ar:maison:manshar-al-ghasil | مَنْشَرُ الْغَسِيلِ | étendoir à linge | n | B1 | manshar al-ghasīl | - | نَشَرْتُ الْمَلَابِسَ عَلَى مَنْشَرِ الْغَسِيلِ. | J'ai étendu les vêtements sur l'étendoir à linge.
 ar:maison:muzil-al-buqa | مُزِيلُ الْبُقَعِ | détachant | n | B1 | muzīl al-buqaʿ | - | صَبَّتِ الْأُمُّ مُزِيلَ الْبُقَعِ عَلَى الْقَمِيصِ. | La mère a versé du détachant sur la chemise.
@@ -248,7 +248,7 @@ ar:maison:kursi-hazzaz | كُرْسِيٌّ هَزَّازٌ | fauteuil à bascu
 ar:maison:habl-al-ghasil | حَبْلُ الْغَسِيلِ | corde à linge | n | B1 | ḥabl al-ghasīl | - | نَشَرَتِ الْأُمُّ الثِّيَابَ عَلَى حَبْلِ الْغَسِيلِ. | La mère a étendu les vêtements sur la corde à linge.
 ar:maison:takhzin | تَخْزِينٌ | stockage, rangement | n | B1 | takhzīn | - | يَحْتَاجُ الطَّعَامُ إِلَى تَخْزِينٍ جَيِّدٍ. | La nourriture a besoin d'un bon stockage.
 ar:maison:kis-al-ma-as-sakhin | كِيسُ الْمَاءِ السَّاخِنِ | bouillotte | n | B1 | kīs al-māʾ as-sākhin | - | وَضَعَتِ الْجَدَّةُ كِيسَ الْمَاءِ السَّاخِنِ عَلَى قَدَمَيْهَا. | La grand-mère a posé la bouillotte sur ses pieds.
-ar:maison:mitwa | مِطْوَاةٌ | canif | n | B1 | miṭwā | مَطَاوٍ | قَشَّرَ الْجَدُّ التُّفَّاحَةَ بِمِطْوَاةٍ. | Le grand-père a épluché la pomme avec un canif.
+ar:maison:mitwa | مِطْوَاةٌ | canif | n | B1 | miṭwāh | مَطَاوٍ | قَشَّرَ الْجَدُّ التُّفَّاحَةَ بِمِطْوَاةٍ. | Le grand-père a épluché la pomme avec un canif.
 ar:maison:minshafa-al-matbakh | مِنْشَفَةُ الْمَطْبَخِ | torchon | n | B1 | minshafa al-maṭbakh | - | جَفَّفَتِ الْأُمُّ الْكُوبَ بِمِنْشَفَةِ الْمَطْبَخِ. | La mère a essuyé le verre avec le torchon.
 ar:maison:quffaz-mattati | قُفَّازٌ مَطَّاطِيٌّ | gant en caoutchouc | n | B1 | quffāz maṭṭāṭī | - | تَلْبَسُ الْعَامِلَةُ قُفَّازَيْنِ مَطَّاطِيَّيْنِ أَثْنَاءَ التَّنْظِيفِ. | L'ouvrière porte des gants en caoutchouc pendant le nettoyage.
 ar:maison:manadil-muballala | مَنَادِيلُ مُبَلَّلَةٌ | lingettes | n | B1 | manādīl muballala | - | أَحْتَفِظُ بِمَنَادِيلَ مُبَلَّلَةٍ فِي الْحَقِيبَةِ. | Je garde des lingettes dans mon sac.

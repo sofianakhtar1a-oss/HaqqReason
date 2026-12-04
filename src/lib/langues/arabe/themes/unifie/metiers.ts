@@ -11,8 +11,8 @@ ar:travail:amil | عَامِلٌ | ouvrier, travailleur | n | A2 | ʿāmil | ع�
 ar:frequence:katib | كَاتِبٌ | écrivain, scribe | n | A2 | kātib | كُتَّابٌ · كَتَبَةٌ | قَرَأْتُ كِتَابًا لِكَاتِبٍ مَشْهُورٍ. | J'ai lu un livre d'un écrivain célèbre.
 ar:frequence:shair | شَاعِرٌ | poète | n | A2 | shāʿir | شُعَرَاءُ | الشَّاعِرُ يَكْتُبُ قَصِيدَةً عَنِ الْوَطَنِ. | Le poète écrit un poème sur la patrie.
 ar:travail:muhandis | مُهَنْدِسٌ | ingénieur | n | A2 | muhandis | مُهَنْدِسُونَ | أَخِي مُهَنْدِسٌ فِي شَرِكَةِ بِنَاءٍ. | Mon frère est ingénieur dans une entreprise de construction.
-ar:frequence:muham | مُحَامٍ | avocat | n | A2 | muḥām | مُحَامُونَ | الْمُحَامِي يُدَافِعُ عَنْ مُوَكِّلِهِ أَمَامَ الْقَاضِي. | L'avocat défend son client devant le juge.
-ar:frequence:qad-juge | قَاضٍ | juge | n | A2 | qāḍ | قُضَاةٌ | اِحْتَرَمَ النَّاسُ الْقَاضِيَ لِعَدْلِهِ. | Les gens ont respecté le juge pour sa justice.
+ar:frequence:muham | مُحَامٍ | avocat | n | A2 | muḥāmī | مُحَامُونَ | الْمُحَامِي يُدَافِعُ عَنْ مُوَكِّلِهِ أَمَامَ الْقَاضِي. | L'avocat défend son client devant le juge.
+ar:frequence:qad-juge | قَاضٍ | juge | n | A2 | qāḍī | قُضَاةٌ | اِحْتَرَمَ النَّاسُ الْقَاضِيَ لِعَدْلِهِ. | Les gens ont respecté le juge pour sa justice.
 ar:frequence:jundi | جُنْدِيٌّ | soldat | n | A2 | jundī | جُنُودٌ | يَحْرُسُ الْجُنْدِيُّ الْحُدُودَ. | Le soldat garde les frontières.
 ar:frequence:mudarris | مُدَرِّسٌ | enseignant | n | A2 | mudarris | مُدَرِّسُونَ | الْمُدَرِّسُ يَشْرَحُ الدَّرْسَ لِلطُّلَّابِ. | L'enseignant explique la leçon aux étudiants.
 ar:frequence:mumaththil | مُمَثِّلٌ | acteur, représentant | n | A2 | mumaththil | مُمَثِّلُونَ | هٰذَا الْمُمَثِّلُ مَشْهُورٌ فِي كُلِّ الْبِلَادِ. | Cet acteur est célèbre dans tout le pays.
@@ -83,7 +83,7 @@ ar:metiers:fanni | فَنِّيٌّ | technicien | n | B1 | fannī | فَنِّ�
 ar:metiers:musaid-tamrid | مُسَاعِدُ تَمْرِيضٍ | aide-soignant | n | B1 | musāʿid tamrīḍ | مُسَاعِدُو تَمْرِيضٍ | يُسَاعِدُ مُسَاعِدُ التَّمْرِيضِ الْمَرْضَى فِي الْمُسْتَشْفَى. | L'aide-soignant aide les malades à l'hôpital.
 ar:metiers:mudarrib-liyaqa | مُدَرِّبُ لِيَاقَةٍ | moniteur de fitness | n | B1 | mudarrib liyāqa | مُدَرِّبُو لِيَاقَةٍ | يُعَلِّمُنَا مُدَرِّبُ اللِّيَاقَةِ تَمَارِينَ جَدِيدَةً. | Le moniteur de fitness nous apprend de nouveaux exercices.
 ar:metiers:amin-makhzan | أَمِينُ مَخْزَنٍ | magasinier | n | B1 | amīn makhzan | أُمَنَاءُ مَخَازِنَ | يُسَجِّلُ أَمِينُ الْمَخْزَنِ الْبَضَائِعَ الْجَدِيدَةَ. | Le magasinier enregistre les nouvelles marchandises.
-ar:metiers:sa | سَاعٍ | messager, coursier | n | B1 | sāʿ | سُعَاةٌ | حَمَلَ السَّاعِي الرِّسَالَةَ إِلَى الْمَدِينَةِ. | Le coursier a porté la lettre jusqu'à la ville.
+ar:metiers:sa | سَاعٍ | messager, coursier | n | B1 | sāʿī | سُعَاةٌ | حَمَلَ السَّاعِي الرِّسَالَةَ إِلَى الْمَدِينَةِ. | Le coursier a porté la lettre jusqu'à la ville.
 ar:metiers:akhissai-basariyyat | أَخِصَّائِيُّ بَصَرِيَّاتٍ | opticien | n | B1 | akhiṣṣāʾī baṣariyyāt | أَخِصَّائِيُّو بَصَرِيَّاتٍ | صَنَعَ لِي أَخِصَّائِيُّ الْبَصَرِيَّاتِ نَظَّارَةً جَدِيدَةً. | L'opticien m'a fabriqué de nouvelles lunettes.
 ar:metiers:saiq-shahina | سَائِقُ شَاحِنَةٍ | chauffeur de camion | n | B1 | sāʾiq shāḥina | سَائِقُو شَاحِنَاتٍ | يَقُودُ سَائِقُ الشَّاحِنَةِ مَسَافَاتٍ طَوِيلَةً. | Le chauffeur de camion parcourt de longues distances.
 ar:metiers:amil-tawsil | عَامِلُ تَوْصِيلٍ | livreur | n | B1 | ʿāmil tawṣīl | عُمَّالُ تَوْصِيلٍ | جَاءَ عَامِلُ التَّوْصِيلِ بِالْعَشَاءِ. | Le livreur est venu avec le dîner.

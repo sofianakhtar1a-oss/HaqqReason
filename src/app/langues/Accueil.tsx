@@ -62,7 +62,7 @@ export function Accueil({ lancer, aller }: Props) {
           <span lang="en">{mot.api}</span>
           <span>{mot.nature}</span>
           {voixDisponible() && (
-            <button type="button" className="lg-ecoute" aria-label={`Écouter « ${mot.en} »`} onClick={() => void parler(mot.en)}>
+            <button type="button" className="lg-ecoute" aria-label={`Écouter « ${mot.en} »`} onClick={() => void parler(mot.en, undefined, undefined, { translit: mot.api })}>
               <Volume2 className="size-4" aria-hidden="true" />
             </button>
           )}

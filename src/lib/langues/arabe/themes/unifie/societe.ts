@@ -376,7 +376,7 @@ ar:societe:muaddal-al-mawalid | مُعَدَّلُ الْمَوَالِيدِ | 
 ar:societe:muaddal-al-wafayat | مُعَدَّلُ الْوَفَيَاتِ | taux de mortalité | n | B2 | muʿaddal al-wafayāt | - | اِرْتَفَعَ مُعَدَّلُ الْوَفَيَاتِ بَيْنَ كِبَارِ السِّنِّ. | Le taux de mortalité a augmenté chez les personnes âgées.
 ar:societe:fajwa-al-ajyal | فَجْوَةُ الْأَجْيَالِ | fossé des générations | n | B2 | fajwa al-ajyāl | - | تَزْدَادُ فَجْوَةُ الْأَجْيَالِ مَعَ مُرُورِ الزَّمَنِ. | Le fossé des générations se creuse avec le temps.
 ar:societe:muhasaba | مُحَاسَبَةٌ | reddition de comptes, comptabilité | n | B2 | muḥāsaba | - | مُحَاسَبَةُ الْمَسْؤُولِينَ ضَرُورِيَّةٌ فِي كُلِّ دَوْلَةٍ. | Demander des comptes aux responsables est nécessaire dans chaque État.
-ar:societe:wal | وَالٍ | wali, gouverneur de province | n | B2 | wāl | وُلَاةٌ | عَيَّنَ الْخَلِيفَةُ وَالِيًا عَلَى الْمَدِينَةِ. | Le calife a nommé un gouverneur sur la ville.
+ar:societe:wal | وَالٍ | wali, gouverneur de province | n | B2 | wālī | وُلَاةٌ | عَيَّنَ الْخَلِيفَةُ وَالِيًا عَلَى الْمَدِينَةِ. | Le calife a nommé un gouverneur sur la ville.
 ar:societe:itisam | اِعْتِصَامٌ | sit-in, occupation pacifique | n | B2 | iʿtiṣām | اِعْتِصَامَاتٌ | نَظَّمَ الْعُمَّالُ اعْتِصَامًا أَمَامَ الْمَصْنَعِ. | Les ouvriers ont organisé un sit-in devant l'usine.
 ar:societe:tarashshaha | تَرَشَّحَ | se porter candidat | v | B2 | tarashshaḥa | يَتَرَشَّحُ · تَرَشُّحٌ | تَرَشَّحَ الطَّبِيبُ لِلِانْتِخَابَاتِ الْبَلَدِيَّةِ. | Le médecin s'est porté candidat aux élections municipales.
 ar:societe:al-aghlabiyya-al-uzma | الْأَغْلَبِيَّةُ الْعُظْمَى | l'écrasante majorité | n | B2 | al-aghlabiyya al-ʿuẓmā | - | رَفَضَتِ الْأَغْلَبِيَّةُ الْعُظْمَى الِاقْتِرَاحَ. | L'écrasante majorité a rejeté la proposition.
@@ -560,7 +560,7 @@ ar:societe:qamiyy | قَمْعِيٌّ | répressif | adj | C1 | qamʿī | قَ�
 ar:societe:dain-ila-as-silm | دَاعٍ إِلَى السِّلْمِ | pacifiste | n | C1 | dāʿin ilā as-silm | دُعَاةٌ إِلَى السِّلْمِ | كَانَ جَدِّي دَاعِيًا إِلَى السِّلْمِ فِي شَبَابِهِ. | Mon grand-père était pacifiste dans sa jeunesse.
 ar:societe:la-unfiyy | لَا عُنْفِيٌّ | non violent | adj | C1 | lā ʿunfī | لَا عُنْفِيَّةٌ | نَظَّمَ الْمُتَظَاهِرُونَ احْتِجَاجًا لَا عُنْفِيًّا. | Les manifestants ont organisé une protestation non violente.
 ar:societe:karih-lil-ajanib | كَارِهٌ لِلْأَجَانِبِ | xénophobe | adj | C1 | kārih lil-ajānib | كَارِهَةٌ لِلْأَجَانِبِ | رَفَضَ الْمُجْتَمَعُ الْخِطَابَ الْكَارِهَ لِلْأَجَانِبِ. | La société a rejeté le discours xénophobe.
-ar:societe:taghin | طَاغٍ | tyrannique | adj | C1 | ṭāghin | طَاغِيَةٌ | سَقَطَ النِّظَامُ الطَّاغِي بَعْدَ سَنَوَاتٍ طَوِيلَةٍ. | Le régime tyrannique est tombé après de longues années.
+ar:societe:taghin | طَاغٍ | tyrannique | adj | C1 | ṭāghī | طَاغِيَةٌ | سَقَطَ النِّظَامُ الطَّاغِي بَعْدَ سَنَوَاتٍ طَوِيلَةٍ. | Le régime tyrannique est tombé après de longues années.
 ar:societe:barlaman-muallaq | بَرْلَمَانٌ مُعَلَّقٌ | parlement sans majorité | n | C1 | barlamān muʿallaq | - | نَتَجَ عَنِ الِانْتِخَابَاتِ بَرْلَمَانٌ مُعَلَّقٌ. | Les élections ont donné un parlement sans majorité.
 ar:societe:naib-adiyy | نَائِبٌ عَادِيٌّ | simple député | n | C1 | nāʾib ʿādī | نُوَّابٌ عَادِيُّونَ | بَقِيَ نَائِبًا عَادِيًّا طَوَالَ حَيَاتِهِ السِّيَاسِيَّةِ. | Il est resté simple député toute sa vie politique.
 ar:societe:intikhabat-fariyya | اِنْتِخَابَاتٌ فَرْعِيَّةٌ | élection partielle | n | C1 | intikhābāt farʿiyya | - | تُجْرَى انْتِخَابَاتٌ فَرْعِيَّةٌ لِمَلْءِ الْمَقْعَدِ الشَّاغِرِ. | Une élection partielle a lieu pour pourvoir le siège vacant.
@@ -661,7 +661,7 @@ ar:societe:jalsa-amma | جَلْسَةٌ عَامَّةٌ | séance plénière |
 ar:societe:lamarkaziyya | لَامَرْكَزِيَّةٌ | décentralisation | n | C2 | lāmarkaziyya | - | تُعْطِي اللَّامَرْكَزِيَّةُ الْمَنَاطِقَ صَلَاحِيَّاتٍ أَوْسَعَ. | La décentralisation donne aux régions des pouvoirs plus larges.
 ar:societe:iada-ila-al-watan | إِعَادَةٌ إِلَى الْوَطَنِ | rapatriement | n | C2 | iʿāda ilā al-waṭan | - | تَمَّتْ إِعَادَةُ الْمُوَاطِنِينَ إِلَى الْوَطَنِ بِطَائِرَةٍ خَاصَّةٍ. | Le rapatriement des citoyens s'est fait par avion spécial.
 ar:societe:muamala-bil-mithl | مُعَامَلَةٌ بِالْمِثْلِ | réciprocité | n | C2 | muʿāmala bil-mithl | - | تَقُومُ الْعَلَاقَاتُ الدَّوْلِيَّةُ عَلَى الْمُعَامَلَةِ بِالْمِثْلِ. | Les relations internationales reposent sur la réciprocité.
-ar:societe:muwalin | مُوَالٍ | loyaliste | n | C2 | muwālin | مُوَالُونَ | بَقِيَ الْمُوَالِي وَفِيًّا لِلْمَلِكِ. | Le loyaliste est resté fidèle au roi.
+ar:societe:muwalin | مُوَالٍ | loyaliste | n | C2 | muwālī | مُوَالُونَ | بَقِيَ الْمُوَالِي وَفِيًّا لِلْمَلِكِ. | Le loyaliste est resté fidèle au roi.
 ar:societe:takhrib-siyasiyy | تَخْرِيبٌ سِيَاسِيٌّ | subversion | n | C2 | takhrīb siyāsī | - | اُتُّهِمَ الْحِزْبُ بِالتَّخْرِيبِ السِّيَاسِيِّ. | Le parti a été accusé de subversion politique.
 ar:societe:mansib-al-muhafiz | مَنْصِبُ الْمُحَافِظِ | poste de gouverneur | n | C2 | manṣib al-muḥāfiẓ | - | تَوَلَّى مَنْصِبَ الْمُحَافِظِ سَنَتَيْنِ. | Il a occupé le poste de gouverneur pendant deux ans.
 ar:societe:karih-lin-nisa | كَارِهٌ لِلنِّسَاءِ | misogyne | adj | C2 | kārih lin-nisāʾ | كَارِهَةٌ لِلنِّسَاءِ | نَقَدَ الْكَاتِبُ الْخِطَابَ الْكَارِهَ لِلنِّسَاءِ. | L'écrivain a critiqué le discours misogyne.

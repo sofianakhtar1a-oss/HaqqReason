@@ -364,7 +364,7 @@ ar:manger-boire:rahat-al-hulqum | رَاحَةُ الْحُلْقُومِ | louk
 ar:manger-boire:shawarma | شَاوَرْمَا | chawarma | n | B1 | shāwarmā | - | نَأْكُلُ الشَّاوَرْمَا فِي الْمَطْعَمِ. | Nous mangeons du chawarma au restaurant.
 ar:manger-boire:ilk | عِلْكٌ | chewing-gum | n | B1 | ʿilk | - | لَا تَمْضَغِ الْعِلْكَ فِي الصَّفِّ. | Ne mâche pas de chewing-gum en classe.
 ar:manger-boire:salsa | صَلْصَةٌ | sauce | n | B1 | ṣalṣa | صَلْصَاتٌ | صَلْصَةُ الطَّمَاطِمِ لَذِيذَةٌ مَعَ الْمَكَرُونَةِ. | La sauce tomate est délicieuse avec les pâtes.
-ar:manger-boire:mughadhdh | مُغَذٍّ | nourrissant, nutritif | adj | B1 | mughadhdh | مُغَذِّيَةٌ | الْحَلِيبُ غِذَاءٌ مُغَذٍّ لِلطِّفْلِ. | Le lait est un aliment nutritif pour l'enfant.
+ar:manger-boire:mughadhdh | مُغَذٍّ | nourrissant, nutritif | adj | B1 | mughadhdhī | مُغَذِّيَةٌ | الْحَلِيبُ غِذَاءٌ مُغَذٍّ لِلطِّفْلِ. | Le lait est un aliment nutritif pour l'enfant.
 ar:manger-boire:mahshuww | مَحْشُوٌّ | farci | adj | B1 | maḥshuww | مَحْشُوَّةٌ | تُقَدِّمُ جَدَّتِي الْبَاذِنْجَانَ الْمَحْشُوَّ. | Ma grand-mère sert des aubergines farcies.
 ar:manger-boire:mukaab-maraq | مُكَعَّبُ مَرَقٍ | cube de bouillon | n | B1 | mukaʿʿab maraq | مُكَعَّبَاتُ مَرَقٍ | أَضَعُ مُكَعَّبَ مَرَقٍ فِي الْمَاءِ السَّاخِنِ. | Je mets un cube de bouillon dans l'eau chaude.
 ar:manger-boire:mukhallalat | مُخَلَّلَاتٌ | cornichons, légumes marinés | n | B1 | mukhallalāt | - | نَأْكُلُ الْمُخَلَّلَاتِ مَعَ الشَّاوَرْمَا. | Nous mangeons des légumes marinés avec le chawarma.
@@ -543,7 +543,7 @@ ar:manger-boire:adawat-al-maida | أَدَوَاتُ الْمَائِدَةِ | 
 ar:manger-boire:mihras | مِهْرَاسٌ | mortier | n | B2 | mihrās | مَهَارِيسُ | دَقَّتِ الْجَدَّةُ الثُّومَ فِي الْمِهْرَاسِ. | La grand-mère a pilé l'ail dans le mortier.
 ar:manger-boire:kassara-al-mukassarat | كَسَّارَةُ الْمُكَسَّرَاتِ | casse-noix | n | B2 | kassāra al-mukassarāt | - | كَسَرَ الطِّفْلُ الْجَوْزَ بِكَسَّارَةِ الْمُكَسَّرَاتِ. | L'enfant a cassé les noix avec le casse-noix.
 ar:manger-boire:ud-asnan | عُودُ أَسْنَانٍ | cure-dent | n | B2 | ʿūd asnān | أَعْوَادُ أَسْنَانٍ | تُوجَدُ أَعْوَادُ أَسْنَانٍ عَلَى الْمَائِدَةِ. | Il y a des cure-dents sur la table.
-ar:manger-boire:miqla-kahrabaiyya | مِقْلَاةٌ كَهْرَبَائِيَّةٌ | friteuse | n | B2 | miqlā kahrabāʾiyya | - | تَقْلِي الْأُمُّ الْبَطَاطَا فِي مِقْلَاةٍ كَهْرَبَائِيَّةٍ. | La mère fait frire les pommes de terre dans une friteuse.
+ar:manger-boire:miqla-kahrabaiyya | مِقْلَاةٌ كَهْرَبَائِيَّةٌ | friteuse | n | B2 | miqlāt kahrabāʾiyya | - | تَقْلِي الْأُمُّ الْبَطَاطَا فِي مِقْلَاةٍ كَهْرَبَائِيَّةٍ. | La mère fait frire les pommes de terre dans une friteuse.
 ar:manger-boire:rumman | رُمَّانٌ | grenade (fruit) | n | B2 | rummān | رُمَّانَةٌ | يَحْتَوِي الرُّمَّانُ عَلَى حَبَّاتٍ حَمْرَاءَ. | La grenade contient des grains rouges.
 ar:manger-boire:fustuq | فُسْتُقٌ | pistache | n | B2 | fustuq | - | تُحْشَى الْبَقْلَاوَةُ بِالْفُسْتُقِ. | On garnit le baklava de pistaches.
 ar:manger-boire:kurrath | كُرَّاثٌ | poireau | n | B2 | kurrāth | - | الْكُرَّاثُ يَدْخُلُ فِي الْحَسَاءِ. | Le poireau entre dans la soupe.
@@ -573,7 +573,7 @@ ar:manger-boire:qishriyyat | قِشْرِيَّاتٌ | crustacés | n | B2 | qi
 ar:manger-boire:tazaja | طَزَاجَةٌ | fraîcheur | n | B2 | ṭazāja | - | تَظْهَرُ طَزَاجَةُ السَّمَكِ فِي لَوْنِ عَيْنَيْهِ. | La fraîcheur du poisson se voit à la couleur de ses yeux.
 ar:manger-boire:nana | نَعْنَاعٌ | menthe | n | B2 | naʿnāʿ | - | نَشْرَبُ الشَّايَ بِالنَّعْنَاعِ. | Nous buvons le thé à la menthe.
 ar:manger-boire:shamar | شَمَارٌ | fenouil | n | B2 | shamār | - | نَشْرَبُ مَنْقُوعَ الشَّمَارِ بَعْدَ الْأَكْلِ. | Nous buvons une infusion de fenouil après le repas.
-ar:manger-boire:muhall | مُحَلٍّ | édulcorant | n | B2 | muḥall | مُحَلِّيَاتٌ | يَسْتَعْمِلُ الْمَرِيضُ مُحَلِّيًا بَدَلَ السُّكَّرِ. | Le malade utilise un édulcorant à la place du sucre.
+ar:manger-boire:muhall | مُحَلٍّ | édulcorant | n | B2 | muḥallī | مُحَلِّيَاتٌ | يَسْتَعْمِلُ الْمَرِيضُ مُحَلِّيًا بَدَلَ السُّكَّرِ. | Le malade utilise un édulcorant à la place du sucre.
 ar:manger-boire:tatbila | تَتْبِيلَةٌ | marinade, assaisonnement | n | B2 | tatbīla | تَتْبِيلَاتٌ | تَرَكْتُ اللَّحْمَ فِي التَّتْبِيلَةِ لَيْلَةً. | J'ai laissé la viande dans la marinade une nuit.
 ar:manger-boire:muqarmish | مُقَرْمِشٌ | croustillant | adj | B2 | muqarmish | مُقَرْمِشَةٌ | الْبَطَاطَا الْمَقْلِيَّةُ مُقَرْمِشَةٌ. | Les frites sont croustillantes.
 ar:manger-boire:mujaffaf | مُجَفَّفٌ | séché | adj | B2 | mujaffaf | مُجَفَّفَةٌ | التِّينُ الْمُجَفَّفُ طَعَامٌ مُفِيدٌ. | La figue séchée est un aliment bon pour la santé.

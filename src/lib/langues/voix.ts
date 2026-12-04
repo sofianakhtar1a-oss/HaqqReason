@@ -92,12 +92,18 @@ function choisir(langue: string): SpeechSynthesisVoice | null {
 
 /**
  * Comment lire un texte arabe :
- *   « complet » : chaque mot avec toutes ses voyelles, tanwīn compris (وَلَدٍ « waladin ») ;
- *   « pause »   : le mot cité seul, comme dans un dictionnaire (وَلَدٌ « walad », كِتَابًا « kitābā »,
- *                 مَدْرَسَةٌ « madrasah » ; la fatha d'un verbe ou d'une particule reste : كَتَبَ « kataba ») ;
- *   « phrase »  : tout en entier, sauf le dernier mot avant un point, dit à la pause (sans sa voyelle).
+ *   « complet » : chaque mot avec toutes ses voyelles, tanwīn compris (وَلَدٍ « waladin ») : la lecture
+ *                 des syllabes et des exercices de lecture ;
+ *   « pause »   : le mot cité seul, comme le donne sa translittération (كِتَابٌ « kitāb », الْآنَ « al-ān »,
+ *                 مَدْرَسَةٌ « madrasa », شُكْرًا « shukran » ; la fatha d'un verbe ou d'une particule reste :
+ *                 كَتَبَ « kataba ») ;
+ *   « phrase »  : tout en entier, sauf le dernier mot avant un point, dit à la pause (sans sa voyelle) ;
+ *   « coupe »   : le mot seul sans sa voyelle finale, même un verbe (quand sa translittération l'omet :
+ *                 أَجْمَعُونَ « ajmaʿūn »).
+ * Sans précision, un mot seul se lit à la pause et plusieurs mots comme une phrase ; quand on montre la
+ * translittération, la voix suit ce qu'elle montre (selonTranslit).
  */
-export type FaconDeLire = "complet" | "pause" | "phrase";
+export type FaconDeLire = "complet" | "pause" | "phrase" | "coupe";
 
 const MARQUES = /[\u064B-\u065F\u0670]/;
 const TANWIN_VERS_VOYELLE: Record<string, string> = { "\u064B": "\u064E", "\u064C": "\u064F", "\u064D": "\u0650" };
@@ -140,23 +146,48 @@ function motComplet(mot: string): string {
   return texteDe(sortie);
 }
 
+/** Le mot commence-t-il par l'article (après وَ, فَ, بِ, كَ, ou لِلْ) ? Le verbe الْتَفَتَ n'en a pas. */
+function commenceParLArticle(g: Grappe[]): boolean {
+  let i = 0;
+  if ("وف".includes(g[0]?.l ?? "-") && g[0].m === "\u064E" && g.length > 3) i++;
+  if ("بك".includes(g[i]?.l ?? "-") && /^[\u064E\u0650]$/.test(g[i].m) && g.length > i + 3) i++;
+  if (g[i]?.l === "ل" && g[i].m === "\u0650" && g[i + 1]?.l === "ل") return true;
+  const [a, l, n] = [g[i], g[i + 1], g[i + 2]];
+  if (!a || !l || !n || (a.l !== "ا" && a.l !== "\u0671") || VOYELLE_BREVE.test(a.m) || l.l !== "ل") return false;
+  if (l.m.includes(CHADDA)) return true;
+  if (l.m && l.m !== SOUKOUN) return false;
+  return n.m.includes(CHADDA) || !"تثدذرزسشصضطظلن".includes(n.l);
+}
+
 /**
- * Le mot à la pause : la voyelle brève de la fin tombe, « an » devient « ā », la tāʾ marbūṭa se dit
- * « h ». Un mot cité seul garde sa fatha finale (le verbe كَتَبَ se cite « kataba », أَيْنَ « ayna »).
+ * Le mot à la pause, comme on le dit seul ou en fin de phrase : la voyelle brève de la fin tombe
+ * (كِتَابٌ « kitāb », الْآنَ « al-ān »), la tāʾ marbūṭa se dit « a », sans « h » (مَدْرَسَةٌ « madrasa »), et la
+ * nisba « ī » (عَرَبِيٌّ « ʿarabī »).
+ * Cité seul (citer), le mot garde ce que garde sa translittération : la fatha d'un verbe ou d'une
+ * particule (كَتَبَ « kataba », أَيْنَ « ayna »), et le tanwīn « an » (شُكْرًا « shukran », عَادَةً « ʿādatan ») ;
+ * en fin de phrase, « an » devient « ā » (رَأَيْتُ كِتَابًا. « kitābā »).
  */
-function motPause(mot: string, garderFatha = false): string {
+function motPause(mot: string, citer = false): string {
   const g = enGrappes(mot);
   let k = g.length - 1;
   while (k >= 0 && !estLettre(g[k].l)) k--;
   if (k < 0) return mot;
   const fin = g[k];
+  const alifDuTanwin = (fin.l === "ا" || fin.l === "ى") && !fin.m && k > 0 && g[k - 1].m.includes("\u064B");
+  // Cité seul, « an » s'entend (شُكْرًا « shukran »), sauf sur l'alif maqṣūra (هُدًى « hudā »).
+  if (citer && ((alifDuTanwin && fin.l === "ا") || fin.m.includes("\u064B"))) return motComplet(mot);
   // كِتَابًا, هُدًى : l'alif (ou alif maqṣūra) de la fin, après un tanwīn fatha, s'entend « ā ».
-  if ((fin.l === "ا" || fin.l === "ى") && !fin.m && k > 0 && g[k - 1].m.includes("\u064B")) {
+  if (alifDuTanwin) {
     g[k - 1].m = g[k - 1].m.replace("\u064B", "\u064E");
     return texteDe(g);
   }
   if (fin.l === "ة") {
-    g[k] = { l: "ه", m: SOUKOUN };
+    g[k] = { l: "ة", m: "" };
+    return texteDe(g);
+  }
+  // عَرَبِيٌّ, كُرْسِيٌّ : à la pause, le yāʾ doublé de la nisba se dit « ī » (« ʿarabī », « kursī »).
+  if (fin.l === "ي" && fin.m.includes(CHADDA) && k > 0 && g[k - 1].m.includes("\u0650")) {
+    g[k].m = "";
     return texteDe(g);
   }
   if (fin.m.includes("\u064B")) {
@@ -165,7 +196,7 @@ function motPause(mot: string, garderFatha = false): string {
     g.splice(k + 1, 0, { l: "ا", m: "" });
     return texteDe(g);
   }
-  if (/[\u064C-\u0650]/.test(fin.m) && !(garderFatha && fin.m.includes("\u064E"))) {
+  if (/[\u064C-\u0650]/.test(fin.m) && !(citer && fin.m.includes("\u064E") && !commenceParLArticle(g))) {
     const reste = fin.m.replace(/[\u064C-\u0650]/g, "");
     g[k].m = reste.includes(CHADDA) ? reste : reste + SOUKOUN;
   }
@@ -173,17 +204,16 @@ function motPause(mot: string, garderFatha = false): string {
 }
 
 /**
- * Une lettre seule (une syllabe : قَ، رِ، بُ, ou une lettre sans voyelle : بْ). Les voix lisent une lettre
- * isolée comme un sigle, par son nom (« qāf », « rāʾ »), ou laissent tomber sa voyelle à la fin de la
- * phrase. On la dit donc comme les maîtres de la récitation : la voyelle tenue par un hāʾ de pause
- * (هَاءُ السَّكْتِ : قَ → قَهْ « qa(h) »), et la lettre sans voyelle après une hamza (بْ → أَبْ « ab »),
- * la façon traditionnelle d'entendre une lettre seule, d'où elle sort.
+ * Une lettre seule (une syllabe : قَ، رِ، بُ, ou une lettre sans voyelle : بْ). La syllabe se dit telle
+ * quelle, avec sa voyelle (رَ « ra ») : sans hāʾ de pause, qui ferait entendre un « h » à la fin. La lettre
+ * sans voyelle se dit après une hamza (بْ → أَبْ « ab »), comme l'enseignent les maîtres du tajwīd ; la
+ * lettre doublée aussi (بَّ → أَبَّ « abba »).
  */
 function lettreSeule(mot: string): string | null {
   const g = enGrappes(mot);
   if (g.length !== 1 || !estLettre(g[0].l) || !g[0].m) return null;
   const { l, m } = g[0];
-  if (/[\u064E-\u0650]/.test(m)) return m.includes(CHADDA) ? `أَ${l}${m}هْ` : `${l}${m}هْ`;
+  if (/[\u064E-\u0650]/.test(m)) return m.includes(CHADDA) ? `أَ${l}${m}` : `${l}${m}`;
   if (m.includes(SOUKOUN) || m.includes(CHADDA)) return `أَ${l}${m.includes(SOUKOUN) ? m : m + SOUKOUN}`;
   return null;
 }
@@ -333,10 +363,10 @@ function lireSelon(texte: string, facon: FaconDeLire): string {
     if (attendu || /[.؟!؛:?]["»)]*$/.test(m)) derniers.add(i);
     attendu = false;
   }
-  // Le mot suivant commence par un alif de liaison, muet ici (\u0627\u0633\u0652\u0645\u064F\u0647\u064F, \u0627\u0644\u0652\u0628\u064E\u064A\u0652\u062A\u0650) : il faut encha\u00EEner.
+  // Le mot suivant commence par un alif de liaison, muet ici (اسْمُهُ, الْبَيْتِ) : il faut enchaîner.
   const liaisonApres = (i: number) => {
     const g = enGrappes(morceaux[i + 2] ?? "");
-    return g[0]?.l === "\u0627" && !g[0].m && !!g[1] && (g[1].l === "\u0644" || g[1].m.includes(SOUKOUN) || g[1].m.includes(CHADDA));
+    return g[0]?.l === "ا" && !g[0].m && !!g[1] && (g[1].l === "ل" || g[1].m.includes(SOUKOUN) || g[1].m.includes(CHADDA));
   };
   return morceaux
     .map((m, i) => {
@@ -346,10 +376,12 @@ function lireSelon(texte: string, facon: FaconDeLire): string {
       const seule = lettreSeule(coeur);
       if (seule) return seule + ponct;
       if (facon === "pause") return motPause(coeur, true) + ponct;
-      if (facon === "phrase" && derniers.has(i)) return motPause(coeur) + ponct;
+      if (facon === "coupe") return motPause(coeur) + ponct;
+      // Le dernier mot : à la pause d'une phrase s'il est suivi d'un point, cité s'il finit une expression.
+      if (facon === "phrase" && derniers.has(i)) return motPause(coeur, !/[.؟!؛:?]["»)]*$/.test(m)) + ponct;
       const lu = motComplet(coeur);
-      // Le n\u016Bn du tanw\u012Bn prend une kasra devant l'alif de liaison : \u0637\u064E\u0628\u064E\u0642\u064E\u0629\u064C \u0627\u062C\u0652\u062A\u0650\u0645\u064E\u0627\u0639\u0650\u064A\u064E\u0651\u0629\u064C \u00AB \u1E6Dabaqatuni jtim\u0101\u02BFiyya \u00BB.
-      return (!ponct && /[\u064B-\u064D]/.test(coeur) && liaisonApres(i) ? lu.replace(/\u0646\u0652$/, "\u0646\u0650") : lu) + ponct;
+      // Le nūn du tanwīn prend une kasra devant l'alif de liaison : طَبَقَةٌ اجْتِمَاعِيَّةٌ « ṭabaqatuni jtimāʿiyya ».
+      return (!ponct && /[\u064B-\u064D]/.test(coeur) && liaisonApres(i) ? lu.replace(/نْ$/, "نِ") : lu) + ponct;
     })
     .join("");
 }
@@ -358,6 +390,41 @@ if (voixDisponible()) {
   window.speechSynthesis.addEventListener?.("voiceschanged", () => {
     choisies.clear();
   });
+}
+
+/**
+ * Pour un mot seul dont on montre la translittération, ce que la voix doit lire pour la faire entendre
+ * telle quelle : « kitābun » (le tanwīn dit), « kitāb » (la pause), « kataba » (la voyelle finale
+ * gardée), « al-ān » (la voyelle finale tombée), « ghālī » (غَالٍ, le yāʾ rendu). Plusieurs mots : la
+ * phrase, lue d'un trait.
+ */
+export function selonTranslit(texte: string, translit: string): { texte: string; lecture?: FaconDeLire } {
+  const mots = texte.trim().split(/\s+/).filter((m) => [...m].some(estLettre));
+  const t = (translit.trim().split(/\s+/).pop() ?? "").toLowerCase().replace(/[^\p{L}]/gu, "");
+  if (mots.length !== 1 || !t) return { texte };
+  const g = enGrappes(mots[0].replace(/[^\u0621-\u0652\u0670\u0671]/g, ""));
+  let k = g.length - 1;
+  while (k >= 0 && !estLettre(g[k].l)) k--;
+  if (k < 0) return { texte };
+  const fin = g[k];
+  const alifDuTanwin = (fin.l === "ا" || fin.l === "ى") && !fin.m && k > 0 && g[k - 1].m.includes("\u064B");
+  if (alifDuTanwin || /[\u064B-\u064D]/.test(fin.m)) {
+    // Le tanwīn s'entend si la translittération finit par lui (« kitābun », mais pas « zaman » pour زَمَنٌ).
+    const derniere = alifDuTanwin ? g[k - 1].l : fin.l;
+    if ((derniere === "ن" ? /n[aiu]n$/ : /[aiu]n$/).test(t)) return { texte, lecture: "complet" };
+    // غَالٍ « ghālī », مُغَنٍّ « mughannī » : le yāʾ tombé revient, la chadda reste sur sa lettre.
+    if (fin.m.includes("\u064D") && t.endsWith("ī")) {
+      g[k] = { l: fin.l, m: fin.m.replace("\u064D", "\u0650") };
+      g.splice(k + 1, 0, { l: "ي", m: "" });
+      return { texte: texteDe(g), lecture: "complet" };
+    }
+    // Sans le tanwīn : خِلْسَةً « khilsa », هُدًى « hudā », صَبَاحٌ « ṣabāḥ ».
+    return { texte, lecture: "coupe" };
+  }
+  const v = fin.m.includes("\u064E") ? "a" : fin.m.includes("\u0650") ? "i" : fin.m.includes("\u064F") ? "u" : "";
+  if (!v) return { texte, lecture: "pause" };
+  // Le « a » final de ثَمَّةَ « thamma » est la tāʾ marbūṭa à la pause, pas sa fatha : il faut « -ta ».
+  return { texte, lecture: (fin.l === "ة" ? t.endsWith(`t${v}`) : t.endsWith(v)) ? "complet" : "coupe" };
 }
 
 /** Une voix pour cette langue existe-t-elle sur l'appareil ? (« en », « ar ») */
@@ -374,17 +441,26 @@ const ARABE = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEF
  * Renvoie une promesse résolue à la fin (ou tout de suite si impossible).
  */
 /**
+ * Ce que reçoit la voix pour un texte arabe. Un mot seul se dit comme le donne sa translittération quand
+ * on la montre (selonTranslit), sinon à la pause (الْآنَ « al-ān ») ; plusieurs mots, comme une phrase lue
+ * d'un trait ; les syllabes et les exercices de lecture demandent « complet ».
+ */
+export function texteArabeDit(texte: string, options?: { lecture?: FaconDeLire; translit?: string }): string {
+  const guide = !options?.lecture && options?.translit ? selonTranslit(texte, options.translit) : { texte, lecture: options?.lecture };
+  const mots = texte.split(/\s+/).filter((m) => [...m].some(estLettre)).length;
+  return versLaVoix(guide.texte, guide.lecture ?? (mots > 1 ? "phrase" : "pause"));
+}
+
+/**
  * Lit un texte à voix haute. `auDebut` est appelé quand la voix commence vraiment (la bouche en coupe
  * s'y cale pour que le geste et le son aillent ensemble).
  */
-export function parler(texte: string, vitesse = 0.95, langue?: string, options?: { auDebut?: () => void; lecture?: FaconDeLire }): Promise<void> {
+export function parler(texte: string, vitesse = 0.95, langue?: string, options?: { auDebut?: () => void; lecture?: FaconDeLire; translit?: string }): Promise<void> {
   if (!voixDisponible() || !texte.trim()) return Promise.resolve();
   const code = langue ?? (ARABE.test(texte) ? "ar" : "en");
   const s = window.speechSynthesis;
   s.cancel();
-  // L'arabe : dit tel qu'il est écrit, chaque voyelle et chaque tanwīn compris (كِتَابٌ « kitābun »), pour
-  // que l'oreille entende exactement ce que l'œil lit ; la pause seulement quand on la demande.
-  const dit = code === "ar" ? versLaVoix(texte, options?.lecture ?? "complet") : texte;
+  const dit = code === "ar" ? texteArabeDit(texte, options) : texte;
   return new Promise((resolve) => {
     const u = new SpeechSynthesisUtterance(dit);
     const v = choisir(code);

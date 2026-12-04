@@ -62,8 +62,8 @@ ar:temps:al-usbu-al-qadim | الْأُسْبُوعَ الْقَادِمَ | la s
 ar:temps:al-usbu-al-madi | الْأُسْبُوعَ الْمَاضِيَ | la semaine dernière | expr | A1 | al-usbūʿ al-māḍī | - | زُرْتُ الْمَدِينَةَ الْأُسْبُوعَ الْمَاضِيَ. | J'ai visité la ville la semaine dernière.
 ar:temps:al-am-al-madi | الْعَامَ الْمَاضِيَ | l'année dernière | expr | A1 | al-ʿām al-māḍī | - | سَافَرْنَا إِلَى الْمَغْرِبِ الْعَامَ الْمَاضِيَ. | Nous avons voyagé au Maroc l'année dernière.
 ar:temps:al-am-al-qadim | الْعَامَ الْقَادِمَ | l'année prochaine | expr | A1 | al-ʿām al-qādim | - | سَأَدْرُسُ فِي الْجَامِعَةِ الْعَامَ الْقَادِمَ. | J'étudierai à l'université l'année prochaine.
-ar:temps:wa-an-nisf | وَالنِّصْفُ | et demie | expr | A1 | wa an-niṣf | - | وَصَلَ الْقِطَارُ فِي السَّاعَةِ الثَّالِثَةِ وَالنِّصْفِ. | Le train est arrivé à trois heures et demie.
-ar:temps:wa-ar-rub | وَالرُّبْعُ | et quart | expr | A1 | wa ar-rubʿ | - | بَدَأَ الدَّرْسُ فِي السَّاعَةِ التَّاسِعَةِ وَالرُّبْعِ. | Le cours a commencé à neuf heures et quart.
+ar:temps:wa-an-nisf | وَالنِّصْفُ | et demie | expr | A1 | wa-n-niṣf | - | وَصَلَ الْقِطَارُ فِي السَّاعَةِ الثَّالِثَةِ وَالنِّصْفِ. | Le train est arrivé à trois heures et demie.
+ar:temps:wa-ar-rub | وَالرُّبْعُ | et quart | expr | A1 | wa-r-rubʿ | - | بَدَأَ الدَّرْسُ فِي السَّاعَةِ التَّاسِعَةِ وَالرُّبْعِ. | Le cours a commencé à neuf heures et quart.
 ar:temps:illa-ruban | إِلَّا رُبْعًا | moins le quart | expr | A1 | illā rubʿan | - | السَّاعَةُ الْآنَ الْخَامِسَةُ إِلَّا رُبْعًا. | Il est maintenant cinq heures moins le quart.
 ar:temps:mutaakhkhir-an | مُتَأَخِّرٌ عَنْ | en retard pour, en retard à | adj | A1 | mutaʾakhkhir ʿan | - | كَانَ الطَّالِبُ مُتَأَخِّرًا عَنِ الدَّرْسِ. | L'élève était en retard au cours.
 ar:temps:daiman | دَائِمًا | toujours | adv | A2 | dāʾiman | - | أَقُومُ دَائِمًا مُبَكِّرًا. | Je me lève toujours tôt.
@@ -76,8 +76,8 @@ ar:temps:asr | عَصْرٌ | après-midi, fin d'après-midi | n | A2 | ʿaṣr 
 ar:frequence:mudda | مُدَّةٌ | durée, période | n | A2 | mudda | مُدَدٌ | قَضَيْتُ فِي الْمَدِينَةِ مُدَّةً قَصِيرَةً. | J'ai passé une courte période en ville.
 ar:temps:fajr | فَجْرٌ | aube ; prière de l'aube | n | A2 | fajr | - | أَسْتَيْقِظُ قَبْلَ الْفَجْرِ. | Je me réveille avant l'aube.
 ar:frequence:masa | مَسَاءً | le soir | adv | A2 | masāʾan | - | يَعُودُ أَبِي مِنَ الْعَمَلِ مَسَاءً. | Mon père rentre du travail le soir.
-ar:frequence:sabah | صَبَاحًا | le matin | adv | A2 | ṣabāḥ | - | أَشْرَبُ الْقَهْوَةَ صَبَاحًا. | Je bois du café le matin.
-ar:frequence:layl | لَيْلًا | de nuit | adv | A2 | layl | - | تَظْهَرُ النُّجُومُ لَيْلًا. | Les étoiles apparaissent la nuit.
+ar:frequence:sabah | صَبَاحًا | le matin | adv | A2 | ṣabāḥan | - | أَشْرَبُ الْقَهْوَةَ صَبَاحًا. | Je bois du café le matin.
+ar:frequence:layl | لَيْلًا | de nuit | adv | A2 | laylan | - | تَظْهَرُ النُّجُومُ لَيْلًا. | Les étoiles apparaissent la nuit.
 ar:frequence:yawmiyy-quotidiennement | يَوْمِيًّا | quotidiennement | adv | A2 | yawmiyyan | - | أَقْرَأُ الْقُرْآنَ يَوْمِيًّا. | Je lis le Coran quotidiennement.
 ar:frequence:sanawiyy | سَنَوِيًّا | annuellement | adv | A2 | sanawiyyan | - | تُقَامُ الْمُسَابَقَةُ سَنَوِيًّا فِي الْمَدِينَةِ. | Le concours a lieu chaque année dans la ville.
 ar:frequence:shahriyy | شَهْرِيًّا | mensuellement | adv | A2 | shahriyyan | - | يَقْبِضُ الْعَامِلُ أَجْرَهُ شَهْرِيًّا. | L'ouvrier touche son salaire mensuellement.
@@ -125,10 +125,10 @@ ar:frequence:fawriyy | فَوْرِيٌّ | immédiat | adj | B1 | fawrī | فَ
 ar:frequence:mubkir | مُبْكِرٌ | précoce, tôt | adj | B1 | mubkir | مُبْكِرَةٌ · مُبْكِرُونَ | وَصَلْنَا فِي سَاعَةٍ مُبْكِرَةٍ مِنَ الصَّبَاحِ. | Nous sommes arrivés très tôt le matin.
 ar:frequence:takrar | تَكْرَارٌ | répétition ; duplication | n | B1 | takrār | - | تَكْرَارُ الْكَلِمَةِ يُسَاعِدُ عَلَى حِفْظِهَا. | La répétition du mot aide à le mémoriser.
 ar:frequence:tawqit | تَوْقِيتٌ | heure, horaire ; moment choisi, minutage | n | B1 | tawqīt | تَوْقِيتَاتٌ | حَدَّدَ الْمُدِيرُ تَوْقِيتَ الرِّحْلَةِ. | Le directeur a fixé l'horaire du voyage.
-ar:frequence:nahar | نَهَارًا | de jour | adv | B1 | nahār | - | نَعْمَلُ نَهَارًا وَنَرْتَاحُ لَيْلًا. | Nous travaillons le jour et nous nous reposons la nuit.
-ar:frequence:zuhr | ظُهْرًا | à midi | adv | B1 | ẓuhr | - | نَتَغَدَّى ظُهْرًا فِي الْبَيْتِ. | Nous déjeunons à midi à la maison.
-ar:frequence:hal-tout | حَالًا | tout de suite | adv | B1 | ḥāl | - | اِتَّصِلْ بِي حَالًا. | Appelle-moi tout de suite.
-ar:frequence:bakir | بَاكِرًا | tôt | adv | B1 | bākir | - | يَسْتَيْقِظُ أَبِي بَاكِرًا كُلَّ يَوْمٍ. | Mon père se lève tôt chaque jour.
+ar:frequence:nahar | نَهَارًا | de jour | adv | B1 | nahāran | - | نَعْمَلُ نَهَارًا وَنَرْتَاحُ لَيْلًا. | Nous travaillons le jour et nous nous reposons la nuit.
+ar:frequence:zuhr | ظُهْرًا | à midi | adv | B1 | ẓuhran | - | نَتَغَدَّى ظُهْرًا فِي الْبَيْتِ. | Nous déjeunons à midi à la maison.
+ar:frequence:hal-tout | حَالًا | tout de suite | adv | B1 | ḥālan | - | اِتَّصِلْ بِي حَالًا. | Appelle-moi tout de suite.
+ar:frequence:bakir | بَاكِرًا | tôt | adv | B1 | bākiran | - | يَسْتَيْقِظُ أَبِي بَاكِرًا كُلَّ يَوْمٍ. | Mon père se lève tôt chaque jour.
 ar:frequence:miad | مِيعَادٌ | rendez-vous, délai | n | B1 | mīʿād | مَوَاعِيدُ | وَصَلْتُ قَبْلَ الْمِيعَادِ بِسَاعَةٍ. | Je suis arrivé une heure avant le rendez-vous.
 ar:frequence:dawriyy | دَوْرِيٌّ | périodique ; cyclique | adj | B1 | dawrī | دَوْرِيَّةٌ · دَوْرِيُّونَ | يُصْدِرُ الْمَعْهَدُ مَجَلَّةً دَوْرِيَّةً. | L'institut publie une revue périodique.
 ar:temps:yanayir | يَنَايِرُ | janvier | n | B1 | yanāyir | - | يَنَايِرُ هُوَ الشَّهْرُ الْأَوَّلُ فِي السَّنَةِ الْمِيلَادِيَّةِ. | Janvier est le premier mois de l'année grégorienne.

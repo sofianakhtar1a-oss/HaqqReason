@@ -81,7 +81,7 @@ ar:couleurs:akhdar-nanai | أَخْضَرُ نَعْنَاعِيٌّ | vert ment
 ar:couleurs:bunni-dakin | بُنِّيٌّ دَاكِنٌ | brun foncé, marron chocolat | adj | B1 | bunnī dākin | بُنِّيَّةٌ دَاكِنَةٌ | عَيْنَاهُ بُنِّيَّتَانِ دَاكِنَتَانِ. | Ses yeux sont brun foncé.
 ar:couleurs:abyad-aji | أَبْيَضُ عَاجِيٌّ | blanc cassé, ivoire | adj | B1 | abyaḍ ʿājī | بَيْضَاءُ عَاجِيَّةٌ | جُدْرَانُ الْبَيْتِ بَيْضَاءُ عَاجِيَّةٌ. | Les murs de la maison sont blanc cassé.
 ar:couleurs:mustatil-ash-shakl | مُسْتَطِيلُ الشَّكْلِ | rectangulaire | adj | B1 | mustaṭīl ash-shakl | مُسْتَطِيلَةُ الشَّكْلِ | الطَّاوِلَةُ مُسْتَطِيلَةُ الشَّكْلِ. | La table est rectangulaire.
-ar:frequence:munhani | مُنْحَنٍ | courbé, incurvé | adj | B2 | munḥan | مُنْحَنِيَةٌ | الطَّرِيقُ مُنْحَنٍ قُرْبَ الْجَبَلِ. | La route est en courbe près de la montagne.
+ar:frequence:munhani | مُنْحَنٍ | courbé, incurvé | adj | B2 | munḥanī | مُنْحَنِيَةٌ | الطَّرِيقُ مُنْحَنٍ قُرْبَ الْجَبَلِ. | La route est en courbe près de la montagne.
 ar:frequence:mustadir | مُسْتَدِيرٌ | rond | adj | B2 | mustadīr | مُسْتَدِيرَةٌ | الْقَمَرُ مُسْتَدِيرٌ هٰذِهِ اللَّيْلَةَ. | La lune est ronde cette nuit.
 ar:frequence:lawwana | لَوَّنَ | colorer ; colorier | v | B2 | lawwana | يُلَوِّنُ · تَلْوِينٌ | لَوَّنَ الطِّفْلُ الرَّسْمَ بِالْأَقْلَامِ. | L'enfant a colorié le dessin avec des crayons.
 ar:couleurs:makhrut | مَخْرُوطٌ | cône | n | B2 | makhrūṭ | مَخَارِيطُ | شَكْلُ الْخَيْمَةِ يُشْبِهُ الْمَخْرُوطَ. | La forme de la tente ressemble à un cône.
@@ -102,7 +102,7 @@ ar:couleurs:unnabi | عُنَّابِيٌّ | bordeaux, grenat | adj | B2 | ʿun
 ar:couleurs:bayad | بَيَاضٌ | blancheur, blanc | n | B2 | bayāḍ | - | يُدْهِشُنِي بَيَاضُ الثَّلْجِ. | La blancheur de la neige m'émerveille.
 ar:couleurs:fusfuri | فُسْفُورِيٌّ | fluo, phosphorescent | adj | B2 | fusfūrī | فُسْفُورِيَّةٌ | يَلْبَسُ الْعُمَّالُ سُتَرًا فُسْفُورِيَّةً. | Les ouvriers portent des gilets fluo.
 ar:couleurs:urjuwani | أُرْجُوَانِيٌّ | pourpre | adj | B2 | urjuwānī | أُرْجُوَانِيَّةٌ | لَبِسَ الْمَلِكُ عَبَاءَةً أُرْجُوَانِيَّةً. | Le roi a porté un manteau pourpre.
-ar:couleurs:zah | زَاهٍ | vif, éclatant | adj | B2 | zāh | زَاهِيَةٌ | تُحِبُّ الْفَتَاةُ الْأَلْوَانَ الزَّاهِيَةَ. | La fille aime les couleurs vives.
+ar:couleurs:zah | زَاهٍ | vif, éclatant | adj | B2 | zāhī | زَاهِيَةٌ | تُحِبُّ الْفَتَاةُ الْأَلْوَانَ الزَّاهِيَةَ. | La fille aime les couleurs vives.
 ar:couleurs:muzakhraf | مُزَخْرَفٌ | orné, décoré | adj | B2 | muzakhraf | مُزَخْرَفَةٌ | الْبَابُ الْقَدِيمُ مُزَخْرَفٌ بِنُقُوشٍ جَمِيلَةٍ. | La vieille porte est ornée de beaux motifs.
 ar:couleurs:rukham | رُخَامٌ | marbre | n | B2 | rukhām | - | بُنِيَ الْمَحْرَابُ مِنَ الرُّخَامِ الْأَبْيَضِ. | Le mihrab a été construit en marbre blanc.
 ar:couleurs:yaqut | يَاقُوتٌ | rubis (pierre précieuse) | n | B2 | yāqūt | يَوَاقِيتُ | فِي الْخَاتَمِ حَجَرٌ مِنَ الْيَاقُوتِ. | La bague est ornée d'un rubis.

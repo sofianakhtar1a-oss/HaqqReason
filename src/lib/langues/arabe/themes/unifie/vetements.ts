@@ -109,7 +109,7 @@ ar:vetements:tasriha | تَسْرِيحَةٌ | coiffure | n | B1 | tasrīḥa |
 ar:vetements:dhayl-al-hisan | ذَيْلُ الْحِصَانِ | queue de cheval (coiffure) | n | B1 | dhayl al-ḥiṣān | - | رَبَطَتِ الْبِنْتُ شَعْرَهَا عَلَى شَكْلِ ذَيْلِ الْحِصَانِ. | La fille a attaché ses cheveux en queue de cheval.
 ar:vetements:musa-hilaqa | مُوسَى حِلَاقَةٍ | rasoir | n | B1 | mūsā ḥilāqa | - | يَسْتَعْمِلُ أَبِي كُلَّ صَبَاحٍ مُوسَى حِلَاقَةٍ. | Mon père utilise un rasoir chaque matin.
 ar:vetements:baliya | بَلِيَ | s'user (vêtement), être usé | v | B1 | baliya | يَبْلَى · بِلًى | بَلِيَ الْحِذَاءُ مِنْ كَثْرَةِ الْمَشْيِ. | Les chaussures se sont usées à force de marcher.
-ar:vetements:bal | بَالٍ | usé, élimé | adj | B1 | bāl | بَالِيَةٌ | هٰذَا الْقَمِيصُ بَالٍ، فَلْنَشْتَرِ غَيْرَهُ. | Cette chemise est usée, achetons-en une autre.
+ar:vetements:bal | بَالٍ | usé, élimé | adj | B1 | bālī | بَالِيَةٌ | هٰذَا الْقَمِيصُ بَالٍ، فَلْنَشْتَرِ غَيْرَهُ. | Cette chemise est usée, achetons-en une autre.
 ar:vetements:mutanasiq | مُتَنَاسِقٌ | assorti, harmonieux | adj | B1 | mutanāsiq | مُتَنَاسِقَةٌ | أَلْوَانُ الْمَلَابِسِ مُتَنَاسِقَةٌ. | Les couleurs des vêtements sont assorties.
 ar:vetements:muqawim-lil-ma | مُقَاوِمٌ لِلْمَاءِ | imperméable, étanche | adj | B1 | muqāwim lil-māʾ | مُقَاوِمَةٌ لِلْمَاءِ | هٰذَا الْمِعْطَفُ مُقَاوِمٌ لِلْمَاءِ. | Ce manteau est imperméable.
 ar:vetements:qubbaa-sufiyya | قُبَّعَةٌ صُوفِيَّةٌ | bonnet (de laine) | n | B1 | qubbaʿa ṣūfiyya | قُبَّعَاتٌ صُوفِيَّةٌ | لَبِسَ الطِّفْلُ قُبَّعَةً صُوفِيَّةً فِي الْبَرْدِ. | L'enfant a mis un bonnet de laine dans le froid.
@@ -236,7 +236,7 @@ ar:vetements:qatifa-mudallaa | قَطِيفَةٌ مُضَلَّعَةٌ | velou
 ar:vetements:halqa-al-bantal | حَلْقَةُ الْبَنْطَالِ | passant (de pantalon) | n | B2 | ḥalqa al-banṭāl | حَلَقَاتُ الْبَنْطَالِ | أَدْخَلَ الرَّجُلُ الْحِزَامَ فِي حَلَقَاتِ الْبَنْطَالِ. | L'homme a passé la ceinture dans les passants du pantalon.
 ar:frequence:halaqa-raser | حَلَقَ | raser | v | C1 | ḥalaqa | يَحْلِقُ · حَلْقٌ | حَلَقَ الْحَلَّاقُ شَعْرَ الْوَلَدِ. | Le coiffeur a rasé les cheveux du garçon.
 ar:frequence:albasa | أَلْبَسَ | habiller, revêtir | v | C1 | albasa | يُلْبِسُ · إِلْبَاسٌ | أَلْبَسَتِ الْأُمُّ طِفْلَهَا مِعْطَفًا. | La mère a fait enfiler un manteau à son enfant.
-ar:frequence:arin | عَارٍ | nu ; dévêtu | adj | C1 | ʿārin | عَارِيَةٌ · عُرَاةٌ | مَشَى الْوَلَدُ عَارِيَ الْقَدَمَيْنِ عَلَى الرَّمْلِ. | Le garçon a marché pieds nus sur le sable.
+ar:frequence:arin | عَارٍ | nu ; dévêtu | adj | C1 | ʿārī | عَارِيَةٌ · عُرَاةٌ | مَشَى الْوَلَدُ عَارِيَ الْقَدَمَيْنِ عَلَى الرَّمْلِ. | Le garçon a marché pieds nus sur le sable.
 ar:frequence:sabagha | صَبَغَ | teindre | v | C1 | ṣabagha | يَصْبُغُ · صَبْغٌ | صَبَغَتِ الْمَرْأَةُ الثَّوْبَ بِاللَّوْنِ الْأَزْرَقِ. | La femme a teint le vêtement en bleu.
 ar:frequence:kasa | كَسَا | vêtir | v | C1 | kasā | يَكْسُو · كِسْوَةٌ | كَسَا الرَّجُلُ الْفَقِيرَ ثَوْبًا جَدِيدًا. | L'homme a vêtu le pauvre d'un habit neuf.
 ar:frequence:rida-manteau | رِدَاءٌ | manteau, vêtement du haut | n | C1 | ridāʾ | أَرْدِيَةٌ | لَبِسَ الْحَاجُّ رِدَاءً أَبْيَضَ. | Le pèlerin a revêtu un vêtement blanc.

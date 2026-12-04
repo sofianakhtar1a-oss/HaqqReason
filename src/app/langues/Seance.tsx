@@ -132,7 +132,7 @@ export function Seance({ lancement, onFermer }: { lancement: Lancement; onFermer
     (el: Element, r: Resultat, attendu: string, donne?: string, indices?: number) => {
       compter(el, r, undefined, envoiDe(exRef.current, donne, indices));
       setRetour({ resultat: r, attendu, donne });
-      if (r !== "juste") void parler(el.en);
+      if (r !== "juste") void parler(el.en, undefined, undefined, { translit: el.api });
     },
     [compter],
   );
@@ -306,7 +306,7 @@ function Decouverte({ el, onSuivant }: { el: Element; onSuivant: () => void }) {
     window.addEventListener("keydown", t);
     return () => window.removeEventListener("keydown", t);
   }, [onSuivant]);
-  useEffect(() => void parler(el.en), [el.en]);
+  useEffect(() => void parler(el.en, undefined, undefined, { translit: el.api }), [el.en, el.api]);
   return (
     <>
       <p className="lg-consigne">Nouveau mot</p>
@@ -346,7 +346,7 @@ function CarteMemoire({ el, onNote }: { el: Element; onNote: (n: Note) => void }
     window.addEventListener("keydown", t);
     return () => window.removeEventListener("keydown", t);
   }, [onNote, retournee]);
-  useEffect(() => void parler(el.en), [el.en]);
+  useEffect(() => void parler(el.en, undefined, undefined, { translit: el.api }), [el.en, el.api]);
   const cible = useCible();
   return (
     <>
@@ -573,7 +573,7 @@ function Paires({ els, onFini }: { els: Element[]; onFini: (erreurs: Set<string>
               data-secoue={secoue?.split("|")[0] === el.id || undefined}
               onClick={() => {
                 setGauche(el.id);
-                void parler(el.en);
+                void parler(el.en, undefined, undefined, { translit: el.api });
               }}
             >
               {el.en}

@@ -290,6 +290,15 @@ function FicheLettre({ lettre, onOuvrir }: { lettre: Lettre; onOuvrir: Ouvrir })
             Son : <strong>{lettre.translit}</strong> · <span className="ar-api">/{lettre.api}/</span>
           </p>
           <p className="ar-fiche-comme">{lettre.commeEn}</p>
+          {lettre.nomComplet && (
+            <p className="ar-fiche-comme">
+              Nom complet :{" "}
+              <span lang="ar" dir="rtl">
+                {lettre.nomComplet.ar}
+              </span>{" "}
+              ({lettre.nomComplet.latin}). On dit couramment « {lettre.nomLatin} », sans la hamza finale, comme le Coran lit ses lettres isolées (طه : « ṭā-hā »).
+            </p>
+          )}
           {/* La lettre seule, rien d'autre : son nom, dit comme en arabe littéraire (qāf, alif, hamza). */}
           <div className="ar-ecoutes">
             <Ecouter texte={lettre.nom} libelle={`Écouter la lettre : ${lettre.nomLatin}`} lecture="pause" />
@@ -341,7 +350,7 @@ function FicheLettre({ lettre, onOuvrir }: { lettre: Lettre; onOuvrir: Ouvrir })
               <span className="ar-exemple-sens">
                 <em>{e.translit}</em>, {e.fr}
               </span>
-              <Ecouter texte={e.ar} libelle={e.translit} petit />
+              <Ecouter texte={e.ar} libelle={e.translit} translit={e.translit} petit />
             </li>
           ))}
         </ul>
@@ -376,7 +385,7 @@ function FicheLettre({ lettre, onOuvrir }: { lettre: Lettre; onOuvrir: Ouvrir })
                   <span>
                     {m.translit}, {m.fr}
                   </span>
-                  <Ecouter texte={m.ar} libelle={m.translit} petit />
+                  <Ecouter texte={m.ar} libelle={m.translit} translit={m.translit} petit />
                 </span>
               ))}
               <p className="ar-paire-astuce">{p.astuce}</p>
@@ -457,7 +466,7 @@ function FicheSigne({ id, onOuvrir }: { id: string; onOuvrir: Ouvrir }) {
             <span className="ar-exemple-sens">
               <em>{e.translit}</em>, {e.fr}
             </span>
-            <Ecouter texte={e.ar} libelle={e.translit} petit />
+            <Ecouter texte={e.ar} libelle={e.translit} translit={e.translit} petit />
           </li>
         ))}
       </ul>
@@ -615,7 +624,7 @@ function PagePaires({ onOuvrir }: { onOuvrir: Ouvrir }) {
                   <span>
                     {m.translit}, {m.fr}
                   </span>
-                  <Ecouter texte={m.ar} libelle={m.translit} petit />
+                  <Ecouter texte={m.ar} libelle={m.translit} translit={m.translit} petit />
                 </span>
               ))}
               <p className="ar-paire-astuce">{p.astuce}</p>

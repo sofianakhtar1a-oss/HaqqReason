@@ -236,7 +236,7 @@ ar:corps:qasaba-hawaiyya | قَصَبَةٌ هَوَائِيَّةٌ | trachée 
 ar:corps:bankiriyas | بَنْكِرِيَاسٌ | pancréas | n | C1 | bankiriyās | - | يُنْتِجُ الْبَنْكِرِيَاسُ الْإِنْسُولِينَ. | Le pancréas produit l'insuline.
 ar:corps:thaniyya | ثَنِيَّةٌ | incisive | n | C1 | thaniyya | ثَنَايَا | نَبَتَتْ لِلطِّفْلِ ثَنِيَّةٌ جَدِيدَةٌ. | Une nouvelle incisive a poussé chez l'enfant.
 ar:corps:batniyy | بَطْنِيٌّ | abdominal | adj | C1 | baṭnī | بَطْنِيَّةٌ | تُقَوِّي هٰذِهِ التَّمَارِينُ الْعَضَلَاتِ الْبَطْنِيَّةَ. | Ces exercices renforcent les muscles abdominaux.
-ar:corps:multah | مُلْتَحٍ | barbu | adj | C1 | multaḥ | مُلْتَحِيَةٌ · مُلْتَحُونَ | دَخَلَ رَجُلٌ مُلْتَحٍ إِلَى الْمَسْجِدِ. | Un homme barbu est entré dans la mosquée.
+ar:corps:multah | مُلْتَحٍ | barbu | adj | C1 | multaḥī | مُلْتَحِيَةٌ · مُلْتَحُونَ | دَخَلَ رَجُلٌ مُلْتَحٍ إِلَى الْمَسْجِدِ. | Un homme barbu est entré dans la mosquée.
 ar:corps:habl-surriyy | حَبْلٌ سُرِّيٌّ | cordon ombilical | n | C1 | ḥabl surrī | حِبَالٌ سُرِّيَّةٌ | قَطَعَتِ الْقَابِلَةُ الْحَبْلَ السُّرِّيَّ. | La sage-femme a coupé le cordon ombilical.
 ar:corps:bala | بَالَ | uriner | v | C1 | bāla | يَبُولُ · بَوْلٌ | بَالَ الطِّفْلُ الصَّغِيرُ فِي ثِيَابِهِ. | Le petit enfant a uriné dans ses vêtements.
 ar:corps:butayn | بُطَيْنٌ | ventricule | n | C1 | buṭayn | بُطَيْنَاتٌ | لِلْقَلْبِ بُطَيْنَانِ وَأُذَيْنَانِ. | Le cœur a deux ventricules et deux oreillettes.

@@ -12,7 +12,7 @@ ar:nombres:awwal | أَوَّلُ | premier | adj | A1 | awwal | أُولَى ·
 ar:nombres:wahid | وَاحِدٌ | un | det | A1 | wāḥid | - | اللّٰهُ وَاحِدٌ. | Dieu est unique.
 ar:nombres:adad | عَدَدٌ | nombre, quantité | n | A1 | ʿadad | أَعْدَادٌ | مَا عَدَدُ الطُّلَّابِ؟ | Quel est le nombre d'élèves ?
 ar:frequence:idda | عِدَّةٌ | plusieurs, nombre | n | A1 | ʿidda | - | حَضَرَتْ عِدَّةُ أَشْخَاصٍ. | Plusieurs personnes sont venues.
-ar:nombres:thanin | ثَانٍ | deuxième, second | adj | A1 | thānin | ثَانِيَةٌ | هُوَ الْوَلَدُ الثَّانِي فِي الْأُسْرَةِ. | C'est le deuxième enfant de la famille.
+ar:nombres:thanin | ثَانٍ | deuxième, second | adj | A1 | thānī | ثَانِيَةٌ | هُوَ الْوَلَدُ الثَّانِي فِي الْأُسْرَةِ. | C'est le deuxième enfant de la famille.
 ar:nombres:thalith | ثَالِثٌ | troisième | adj | A1 | thālith | ثَالِثَةٌ | أَسْكُنُ فِي الطَّابِقِ الثَّالِثِ. | J'habite au troisième étage.
 ar:nombres:ithnan | اِثْنَانِ | deux | det | A1 | ithnān | - | عِنْدِي أَخَوَانِ اثْنَانِ. | J'ai deux frères.
 ar:nombres:thalatha | ثَلَاثَةٌ | trois | det | A1 | thalātha | - | فِي الْبَيْتِ ثَلَاثَةُ رِجَالٍ. | Il y a trois hommes dans la maison.
@@ -90,7 +90,7 @@ ar:nombres:kilumitr-fi-s-saa | كِيلُومِتْرٌ فِي السَّاعَ�
 ar:nombres:hadiya-ashar | حَادِيَ عَشَرَ | onzième | adj | A2 | ḥādiya ʿashar | - | هٰذَا هُوَ الْبَابُ الْحَادِيَ عَشَرَ مِنَ الْكِتَابِ. | C'est le onzième chapitre du livre.
 ar:nombres:thaniya-ashar | ثَانِيَ عَشَرَ | douzième | adj | A2 | thāniya ʿashar | - | الشَّهْرُ الثَّانِيَ عَشَرَ هُوَ دِيسَمْبَرُ. | Le douzième mois est décembre.
 ar:nombres:jadwal-ad-darb | جَدْوَلُ الضَّرْبِ | table de multiplication | n | A2 | jadwal aḍ-ḍarb | - | حَفِظْتُ جَدْوَلَ الضَّرْبِ كُلَّهُ. | J'ai appris toute la table de multiplication.
-ar:nombres:bi-al-mia | بِالْمِائَةِ | pour cent | expr | A2 | bi al-miʾa | - | نَجَحَ تِسْعُونَ بِالْمِائَةِ مِنَ الطُّلَّابِ. | Quatre-vingt-dix pour cent des élèves ont réussi.
+ar:nombres:bi-al-mia | بِالْمِائَةِ | pour cent | expr | A2 | bi-l-miʾa | - | نَجَحَ تِسْعُونَ بِالْمِائَةِ مِنَ الطُّلَّابِ. | Quatre-vingt-dix pour cent des élèves ont réussi.
 ar:nombres:al-ishrun | الْعِشْرُونَ | vingtième | adj | A2 | al-ʿishrūn | - | هٰذَا هُوَ الْيَوْمُ الْعِشْرُونَ مِنَ الشَّهْرِ. | C'est le vingtième jour du mois.
 ar:nombres:ath-thalathun | الثَّلَاثُونَ | trentième | adj | A2 | ath-thalāthūn | - | هٰذَا هُوَ الْيَوْمُ الثَّلَاثُونَ مِنَ الرِّحْلَةِ. | C'est le trentième jour du voyage.
 ar:nombres:milyar | مِلْيَارٌ | milliard | n | B1 | milyār | مِلْيَارَاتٌ | عَدَدُ الْمُسْلِمِينَ أَكْثَرُ مِنْ مِلْيَارٍ. | Le nombre des musulmans dépasse le milliard.

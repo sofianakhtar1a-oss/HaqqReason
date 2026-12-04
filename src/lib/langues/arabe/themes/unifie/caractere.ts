@@ -65,7 +65,7 @@ ar:frequence:mutahammis | مُتَحَمِّسٌ | enthousiaste | adj | B1 | mut
 ar:frequence:mutaraddid | مُتَرَدِّدٌ | hésitant | adj | B1 | mutaraddid | مُتَرَدِّدَةٌ · مُتَرَدِّدُونَ | كُنْتُ مُتَرَدِّدًا فِي قَبُولِ الْعَرْضِ. | J'hésitais à accepter l'offre.
 ar:frequence:mukhlis | مُخْلِصٌ | sincère, loyal | adj | B1 | mukhliṣ | مُخْلِصَةٌ · مُخْلِصُونَ | هُوَ صَدِيقٌ مُخْلِصٌ فِي السَّرَّاءِ وَالضَّرَّاءِ. | C'est un ami loyal dans le bonheur comme dans l'adversité.
 ar:emotions:sabara | صَبَرَ | patienter, être patient | v | B1 | ṣabara | يَصْبِرُ · صَبْرٌ | صَبَرَ الْفَلَّاحُ حَتَّى جَاءَ الْمَطَرُ. | Le paysan a patienté jusqu'à l'arrivée de la pluie.
-ar:emotions:qasin | قَاسٍ | dur, cruel | adj | B1 | qāsin | قَاسِيَةٌ · قُسَاةٌ | كَانَ الْمُدِيرُ قَاسِيًا. | Le directeur était dur.
+ar:emotions:qasin | قَاسٍ | dur, cruel | adj | B1 | qāsī | قَاسِيَةٌ · قُسَاةٌ | كَانَ الْمُدِيرُ قَاسِيًا. | Le directeur était dur.
 ar:frequence:hila | حِيلَةٌ | ruse, astuce | n | B1 | ḥīla | حِيَلٌ | لَجَأَ الثَّعْلَبُ إِلَى حِيلَةٍ ذَكِيَّةٍ. | Le renard a eu recours à une ruse habile.
 ar:frequence:dhaka | ذَكَاءٌ | intelligence | n | B1 | dhakāʾ | - | يَتَمَيَّزُ الطِّفْلُ بِذَكَاءٍ كَبِيرٍ. | L'enfant se distingue par une grande intelligence.
 ar:frequence:wathiq | وَاثِقٌ | confiant | adj | B1 | wāthiq | وَاثِقَةٌ · وَاثِقُونَ | أَنَا وَاثِقٌ مِنْ نَجَاحِكَ. | Je suis sûr de ta réussite.
@@ -142,8 +142,8 @@ ar:frequence:ghurur | غُرُورٌ | orgueil, illusion | n | B2 | ghurūr | - 
 ar:frequence:fudul | فُضُولٌ | curiosité | n | B2 | fuḍūl | - | دَفَعَهُ الْفُضُولُ إِلَى فَتْحِ الصُّنْدُوقِ. | La curiosité l'a poussé à ouvrir le coffre.
 ar:frequence:qaswa | قَسْوَةٌ | dureté, cruauté | n | B2 | qaswa | - | بَكَى الْوَلَدُ مِنْ قَسْوَةِ الْمُعَامَلَةِ. | L'enfant a pleuré à cause de la dureté du traitement.
 ar:frequence:himma | هِمَّةٌ | ardeur, détermination | n | B2 | himma | هِمَمٌ | عَمِلَ الشَّابُّ بِهِمَّةٍ عَالِيَةٍ. | Le jeune homme a travaillé avec une grande ardeur.
-ar:caractere:mutafan | مُتَفَانٍ | dévoué, qui se donne tout entier | adj | B2 | mutafān | مُتَفَانِيَةٌ · مُتَفَانُونَ | هُوَ مُوَظَّفٌ مُتَفَانٍ فِي عَمَلِهِ. | C'est un employé dévoué à son travail.
-ar:caractere:tafan | تَفَانٍ | dévouement | n | B2 | tafān | - | عَمِلَ بِتَفَانٍ كَبِيرٍ. | Il a travaillé avec un grand dévouement.
+ar:caractere:mutafan | مُتَفَانٍ | dévoué, qui se donne tout entier | adj | B2 | mutafānī | مُتَفَانِيَةٌ · مُتَفَانُونَ | هُوَ مُوَظَّفٌ مُتَفَانٍ فِي عَمَلِهِ. | C'est un employé dévoué à son travail.
+ar:caractere:tafan | تَفَانٍ | dévouement | n | B2 | tafānī | - | عَمِلَ بِتَفَانٍ كَبِيرٍ. | Il a travaillé avec un grand dévouement.
 ar:caractere:mutafahhim | مُتَفَهِّمٌ | compréhensif | adj | B2 | mutafahhim | مُتَفَهِّمَةٌ · مُتَفَهِّمُونَ | أَبِي مُتَفَهِّمٌ وَيَسْمَعُ لَنَا. | Mon père est compréhensif et nous écoute.
 ar:caractere:daim | دَاعِمٌ | qui soutient, d'un grand soutien | adj | B2 | dāʿim | دَاعِمَةٌ · دَاعِمُونَ | هُوَ زَوْجٌ دَاعِمٌ لِزَوْجَتِهِ. | C'est un mari qui soutient son épouse.
 ar:caractere:taish | طَائِشٌ | irréfléchi, étourdi | adj | B2 | ṭāʾish | طَائِشَةٌ · طَائِشُونَ | اِتَّخَذَ قَرَارًا طَائِشًا. | Il a pris une décision irréfléchie.
@@ -172,7 +172,7 @@ ar:caractere:dayyiq-al-ufuq | ضَيِّقُ الْأُفُقِ | étroit d'espr
 ar:caractere:ananiyya | أَنَانِيَّةٌ | égoïsme | n | B2 | anāniyya | - | الْأَنَانِيَّةُ تُبْعِدُ النَّاسَ عَنْ صَاحِبِهَا. | L'égoïsme éloigne les gens de celui qui en fait preuve.
 ar:caractere:kasal | كَسَلٌ | paresse | n | B2 | kasal | - | الْكَسَلُ عَدُوُّ النَّجَاحِ. | La paresse est l'ennemie de la réussite.
 ar:caractere:jasur | جَسُورٌ | audacieux, intrépide | adj | B2 | jasūr | جَسُورَةٌ · جَسُورُونَ | كَانَ الْقَائِدُ جَسُورًا فِي الْمَعْرَكَةِ. | Le chef était intrépide dans la bataille.
-ar:caractere:as | عَاصٍ | désobéissant, rebelle | adj | B2 | ʿāṣ | عَاصِيَةٌ · عُصَاةٌ | الْوَلَدُ الْعَاصِي لَا يَسْمَعُ كَلَامَ أَبِيهِ. | Le garçon désobéissant n'écoute pas son père.
+ar:caractere:as | عَاصٍ | désobéissant, rebelle | adj | B2 | ʿāṣī | عَاصِيَةٌ · عُصَاةٌ | الْوَلَدُ الْعَاصِي لَا يَسْمَعُ كَلَامَ أَبِيهِ. | Le garçon désobéissant n'écoute pas son père.
 ar:caractere:diblumasi | دِبْلُومَاسِيٌّ | diplomatique, diplomate, plein de tact | adj | B2 | diblūmāsī | دِبْلُومَاسِيَّةٌ · دِبْلُومَاسِيُّونَ | أَجَابَ الْوَزِيرُ بِطَرِيقَةٍ دِبْلُومَاسِيَّةٍ. | Le ministre a répondu de manière diplomatique.
 ar:caractere:ghayr-masul | غَيْرُ مَسْؤُولٍ | irresponsable | adj | B2 | ghayr masʾūl | - | تَصَرُّفُهُ غَيْرُ مَسْؤُولٍ. | Sa conduite est irresponsable.
 ar:caractere:mundafi | مُنْدَفِعٌ | impulsif, fonceur | adj | B2 | mundafiʿ | مُنْدَفِعَةٌ · مُنْدَفِعُونَ | الشَّابُّ مُنْدَفِعٌ يَتَكَلَّمُ قَبْلَ أَنْ يُفَكِّرَ. | Le jeune homme est impulsif et parle avant de réfléchir.
@@ -439,7 +439,7 @@ ar:caractere:mayl | مَيْلٌ | penchant, inclination | n | C2 | mayl | مُ�
 ar:caractere:tatafful | تَطَفُّلٌ | indiscrétion, intrusion | n | C2 | taṭafful | - | أَزْعَجَنِي تَطَفُّلُ الْجَارِ عَلَى حَيَاتِي. | L'indiscrétion du voisin dans ma vie m'a dérangé.
 ar:caractere:hujum-ladhi | هُجُومٌ لَاذِعٌ | diatribe, attaque virulente | n | C2 | hujūm lādhiʿ | - | شَنَّ الْكَاتِبُ هُجُومًا لَاذِعًا عَلَى الْفَسَادِ. | L'écrivain a lancé une attaque virulente contre la corruption.
 ar:caractere:mutamalliq | مُتَمَلِّقٌ | flagorneur, flatteur ; mielleux | adj | C2 | mutamalliq | مُتَمَلِّقَةٌ · مُتَمَلِّقُونَ | لَا أُحِبُّ الشَّخْصَ الْمُتَمَلِّقَ. | Je n'aime pas la personne flagorneuse.
-ar:caractere:mutaal | مُتَعَالٍ | condescendant, hautain | adj | C2 | mutaʿāl | مُتَعَالِيَةٌ | تَحَدَّثَ الْمُدِيرُ بِأُسْلُوبٍ مُتَعَالٍ. | Le directeur a parlé sur un ton condescendant.
+ar:caractere:mutaal | مُتَعَالٍ | condescendant, hautain | adj | C2 | mutaʿālī | مُتَعَالِيَةٌ | تَحَدَّثَ الْمُدِيرُ بِأُسْلُوبٍ مُتَعَالٍ. | Le directeur a parlé sur un ton condescendant.
 ar:caractere:abith | عَابِثٌ | frivole, léger | adj | C2 | ʿābith | عَابِثَةٌ · عَابِثُونَ | كَانَ كَلَامُهُ عَابِثًا لَا يَلِيقُ بِالْمُنَاسَبَةِ. | Ses propos étaient frivoles et ne convenaient pas à l'occasion.
 ar:caractere:mizaji | مِزَاجِيٌّ | fantasque, capricieux, lunatique | adj | C2 | mizājī | مِزَاجِيَّةٌ | الْمُدِيرُ رَجُلٌ مِزَاجِيٌّ يَصْعُبُ إِرْضَاؤُهُ. | Le directeur est un homme fantasque, difficile à satisfaire.
 ar:caractere:barid-al-asab | بَارِدُ الْأَعْصَابِ | flegmatique, impassible | adj | C2 | bārid al-aʿṣāb | - | كَانَ الْحَارِسُ بَارِدَ الْأَعْصَابِ أَمَامَ الْمَوْقِفِ. | Le gardien est resté flegmatique face à la situation.
@@ -453,13 +453,13 @@ ar:caractere:jud | جُودٌ | munificence, grande générosité | n | C2 | jū
 ar:caractere:mustahtir | مُسْتَهْتِرٌ | nonchalant, désinvolte | adj | C2 | mustahtir | مُسْتَهْتِرَةٌ · مُسْتَهْتِرُونَ | هُوَ شَابٌّ مُسْتَهْتِرٌ لَا يُبَالِي بِدُرُوسِهِ. | C'est un jeune désinvolte qui ne se soucie pas de ses cours.
 ar:caractere:inhilal-khuluqi | اِنْحِلَالٌ خُلُقِيٌّ | dépravation, décadence des mœurs | n | C2 | inḥilāl khuluqī | - | حَذَّرَ الْعُلَمَاءُ مِنَ الِانْحِلَالِ الْخُلُقِيِّ. | Les savants ont mis en garde contre la décadence des mœurs.
 ar:caractere:taraffu | تَرَفُّعٌ | snobisme, dédain hautain | n | C2 | taraffuʿ | - | اِشْتَكَى النَّاسُ مِنْ تَرَفُّعِ الْمَسْؤُولِ. | Les gens se sont plaints de la hauteur du responsable.
-ar:caractere:mutabahin | مُتَبَاهٍ | m'as-tu-vu, qui fait étalage | adj | C2 | mutabāhin | مُتَبَاهِيَةٌ · مُتَبَاهُونَ | لَا يُحِبُّ النَّاسُ الرَّجُلَ الْمُتَبَاهِيَ. | Les gens n'aiment pas l'homme qui fait étalage de lui-même.
+ar:caractere:mutabahin | مُتَبَاهٍ | m'as-tu-vu, qui fait étalage | adj | C2 | mutabāhī | مُتَبَاهِيَةٌ · مُتَبَاهُونَ | لَا يُحِبُّ النَّاسُ الرَّجُلَ الْمُتَبَاهِيَ. | Les gens n'aiment pas l'homme qui fait étalage de lui-même.
 ar:caractere:samut | صَمُوتٌ | taciturne | adj | C2 | ṣamūt | - | كَانَ جَدِّي رَجُلًا صَمُوتًا. | Mon grand-père était un homme taciturne.
 ar:caractere:qahri | قَهْرِيٌّ | compulsif | adj | C2 | qahrī | - | يُعَانِي الْمَرِيضُ مِنْ وَسْوَاسٍ قَهْرِيٍّ. | Le malade souffre d'une obsession compulsive.
 ar:caractere:mutaanniq | مُتَأَنِّقٌ | dandy, élégant recherché | adj | C2 | mutaʾanniq | مُتَأَنِّقَةٌ · مُتَأَنِّقُونَ | كَانَ الْأَمِيرُ شَابًّا مُتَأَنِّقًا فِي لِبَاسِهِ. | L'émir était un jeune homme recherché dans sa tenue.
 ar:caractere:rahafat-al-hiss | رَهَافَةُ الْحِسِّ | sensibilité, délicatesse de sentiment | n | C2 | rahāfat al-ḥiss | - | تَظْهَرُ رَهَافَةُ الْحِسِّ فِي شِعْرِهِ. | La délicatesse de sentiment se voit dans sa poésie.
 ar:caractere:sadi | سَادِيٌّ | sadique | adj | C2 | sādī | سَادِيَّةٌ · سَادِيُّونَ | كَانَ الْحَاكِمُ رَجُلًا سَادِيًّا. | Le gouverneur était un homme sadique.
-ar:caractere:mutarawwin | مُتَرَوٍّ | circonspect, réfléchi | adj | C2 | mutarawwin | مُتَرَوِّيَةٌ · مُتَرَوُّونَ | الْقَاضِي رَجُلٌ مُتَرَوٍّ لَا يَحْكُمُ بِسُرْعَةٍ. | Le juge est un homme circonspect qui ne tranche pas vite.
+ar:caractere:mutarawwin | مُتَرَوٍّ | circonspect, réfléchi | adj | C2 | mutarawwī | مُتَرَوِّيَةٌ · مُتَرَوُّونَ | الْقَاضِي رَجُلٌ مُتَرَوٍّ لَا يَحْكُمُ بِسُرْعَةٍ. | Le juge est un homme circonspect qui ne tranche pas vite.
 ar:caractere:liyaqa | لِيَاقَةٌ | bienséance, savoir-vivre | n | C2 | liyāqa | - | تَقْتَضِي اللِّيَاقَةُ أَنْ نَشْكُرَ الْمُضِيفَ. | La bienséance veut que nous remercions l'hôte.
 ar:caractere:ijlal | إِجْلَالٌ | déférence, grand respect | n | C2 | ijlāl | - | وَقَفَ الطُّلَّابُ إِجْلَالًا لِلْمُعَلِّمِ. | Les élèves se sont levés par déférence pour le maître.
 ar:caractere:dughmai | دُغْمَائِيٌّ | dogmatique | adj | C2 | dughmāʾī | دُغْمَائِيَّةٌ · دُغْمَائِيُّونَ | يَرْفُضُ الْمُفَكِّرُ الدُّغْمَائِيُّ كُلَّ نِقَاشٍ. | Le penseur dogmatique refuse toute discussion.

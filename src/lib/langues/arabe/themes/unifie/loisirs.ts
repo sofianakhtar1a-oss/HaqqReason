@@ -109,7 +109,7 @@ ar:loisirs:kashshaf | كَشَّافٌ | scout | n | B1 | kashshāf | كَشَّ
 ar:loisirs:luba-lawhiyya | لُعْبَةٌ لَوْحِيَّةٌ | jeu de société (de plateau) | n | B1 | luʿba lawḥiyya | أَلْعَابٌ لَوْحِيَّةٌ | نَلْعَبُ لُعْبَةً لَوْحِيَّةً مَعَ الْعَائِلَةِ. | Nous jouons à un jeu de société en famille.
 ar:loisirs:uhjiyya | أُحْجِيَّةٌ | devinette, casse-tête | n | B1 | uḥjiyya | أَحَاجِيُّ | حَلَّ الطِّفْلُ الْأُحْجِيَّةَ بِسُرْعَةٍ. | L'enfant a résolu la devinette rapidement.
 ar:loisirs:tarfih | تَرْفِيهٌ | divertissement | n | B1 | tarfīh | - | فِي هٰذِهِ الْمَدِينَةِ أَمَاكِنُ لِلتَّرْفِيهِ. | Dans cette ville il y a des lieux de divertissement.
-ar:loisirs:musall | مُسَلٍّ | divertissant, amusant | adj | B1 | musall | مُسَلِّيَةٌ · مُسَلُّونَ | هٰذَا الْكِتَابُ مُسَلٍّ لِلْأَطْفَالِ. | Ce livre est divertissant pour les enfants.
+ar:loisirs:musall | مُسَلٍّ | divertissant, amusant | adj | B1 | musallī | مُسَلِّيَةٌ · مُسَلُّونَ | هٰذَا الْكِتَابُ مُسَلٍّ لِلْأَطْفَالِ. | Ce livre est divertissant pour les enfants.
 ar:loisirs:kalimat-mutaqatia | كَلِمَاتٌ مُتَقَاطِعَةٌ | mots croisés | n | B1 | kalimāt mutaqāṭiʿa | - | يَحُلُّ أَبِي الْكَلِمَاتِ الْمُتَقَاطِعَةَ كُلَّ صَبَاحٍ. | Mon père fait les mots croisés chaque matin.
 ar:loisirs:ashghal-yadawiyya | أَشْغَالٌ يَدَوِيَّةٌ | bricolage, travaux manuels | n | B1 | ashghāl yadawiyya | - | يُحِبُّ جَدِّي الْأَشْغَالَ الْيَدَوِيَّةَ فِي وَقْتِ الْفَرَاغِ. | Mon grand-père aime les travaux manuels pendant son temps libre.
 ar:loisirs:qatala-al-waqt | قَتَلَ الْوَقْتَ | tuer le temps | expr | B1 | qatala al-waqt | - | قَتَلَ الْمُسَافِرُ الْوَقْتَ بِقِرَاءَةِ كِتَابٍ. | Le voyageur a tué le temps en lisant un livre.

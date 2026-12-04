@@ -110,7 +110,7 @@ export function QuizAlphabet({ lettres, longueur = 12, paires = false, onFin }: 
   const ecouter = useCallback(() => {
     if (!q) return;
     if (q.type === "son") void parler(q.lettre.nom, 0.8, "ar");
-    if (q.type === "paire") void parler(q.paire.mots[q.dit].ar, 0.75, "ar");
+    if (q.type === "paire") void parler(q.paire.mots[q.dit].ar, 0.75, "ar", { translit: q.paire.mots[q.dit].translit });
   }, [q]);
   // Une question d'écoute se fait entendre d'elle-même.
   useEffect(() => {

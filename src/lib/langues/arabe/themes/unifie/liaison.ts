@@ -283,7 +283,7 @@ ar:liaison:ala-akmal-wajh | عَلَى أَكْمَلِ وَجْهٍ | parfaitem
 ar:liaison:bi-s-sudfa | بِالصُّدْفَةِ | par hasard, accidentellement | adv | B1 | bi-ṣ-ṣudfa | - | اِلْتَقَيْتُ بِصَدِيقِي الْقَدِيمِ بِالصُّدْفَةِ. | J'ai rencontré mon vieil ami par hasard.
 ar:liaison:ila-l-wara | إِلَى الْوَرَاءِ | en arrière, vers l'arrière | adv | B1 | ilā l-warāʾ | - | اِبْتَعَدَ الْوَلَدُ خُطْوَةً إِلَى الْوَرَاءِ. | L'enfant a reculé d'un pas.
 ar:liaison:ila-l-amam | إِلَى الْأَمَامِ | en avant, vers l'avant ; tout droit | adv | B1 | ilā l-amām | - | تَقَدَّمَ الْجُنْدِيُّ خُطْوَةً إِلَى الْأَمَامِ. | Le soldat a avancé d'un pas.
-ar:liaison:mada-al-haya | مَدَى الْحَيَاةِ | à vie, toute la vie | adv | B1 | madā al-ḥayā | - | سَأَذْكُرُ هٰذَا الْيَوْمَ مَدَى الْحَيَاةِ. | Je me souviendrai de ce jour toute ma vie.
+ar:liaison:mada-al-haya | مَدَى الْحَيَاةِ | à vie, toute la vie | adv | B1 | madā al-ḥayāh | - | سَأَذْكُرُ هٰذَا الْيَوْمَ مَدَى الْحَيَاةِ. | Je me souviendrai de ce jour toute ma vie.
 ar:liaison:bi-salasa | بِسَلَاسَةٍ | sans à-coups, en douceur | adv | B1 | bi-salāsa | - | سَارَتِ الْأُمُورُ بِسَلَاسَةٍ. | Les choses se sont déroulées sans accroc.
 ar:liaison:bi-qalaq | بِقَلَقٍ | avec inquiétude, anxieusement | adv | B1 | bi-qalaq | - | اِنْتَظَرَتِ الْأُمُّ ابْنَهَا بِقَلَقٍ. | La mère a attendu son fils avec inquiétude.
 ar:liaison:bi-shakl-rai | بِشَكْلٍ رَائِعٍ | magnifiquement, admirablement | adv | B1 | bi-shakl rāʾiʿ | - | غَنَّى الطِّفْلُ بِشَكْلٍ رَائِعٍ. | L'enfant a chanté de façon admirable.
@@ -638,7 +638,7 @@ ar:liaison:bi-burud | بِبُرُودٍ | froidement | adv | C1 | bi-burūd | -
 ar:liaison:bi-shakl-mashrut | بِشَكْلٍ مَشْرُوطٍ | sous condition | adv | C1 | bi-shakl mashrūṭ | - | قُبِلَ الطَّالِبُ بِشَكْلٍ مَشْرُوطٍ. | L'étudiant a été admis sous condition.
 ar:liaison:bi-darawa | بِضَرَاوَةٍ | farouchement, férocement | adv | C1 | bi-ḍarāwa | - | دَافَعَ الْجُنُودُ عَنِ الْحِصْنِ بِضَرَاوَةٍ. | Les soldats ont défendu la forteresse farouchement.
 ar:liaison:bi-wafra | بِوَفْرَةٍ | amplement, en abondance | adv | C1 | bi-wafra | - | تَنْمُو الْأَعْشَابُ بِوَفْرَةٍ فِي الرَّبِيعِ. | Les herbes poussent en abondance au printemps.
-ar:liaison:bi-la-mubala | بِلَا مُبَالَاةٍ | avec indifférence, avec insouciance | adv | C1 | bi-lā mubāla | - | عَبَرَ الشَّابُّ الشَّارِعَ بِلَا مُبَالَاةٍ. | Le jeune homme a traversé la rue avec insouciance.
+ar:liaison:bi-la-mubala | بِلَا مُبَالَاةٍ | avec indifférence, avec insouciance | adv | C1 | bi-lā mubālāh | - | عَبَرَ الشَّابُّ الشَّارِعَ بِلَا مُبَالَاةٍ. | Le jeune homme a traversé la rue avec insouciance.
 ar:liaison:akhlaqiyya | أَخْلَاقِيًّا | éthiquement, moralement | adv | C1 | akhlāqiyyā | - | هٰذَا التَّصَرُّفُ مَرْفُوضٌ أَخْلَاقِيًّا. | Ce comportement est inacceptable sur le plan éthique.
 ar:liaison:bi-sukhriyya | بِسُخْرِيَّةٍ | avec ironie | adv | C1 | bi-sukhriyya | - | اِبْتَسَمَ الْأُسْتَاذُ بِسُخْرِيَّةٍ. | Le professeur a souri avec ironie.
 ar:liaison:dakhiliyya | دَاخِلِيًّا | sur le plan intérieur, en interne | adv | C1 | dākhiliyyā | - | اِزْدَادَ الْإِنْتَاجُ دَاخِلِيًّا. | La production a augmenté sur le plan intérieur.
@@ -679,7 +679,7 @@ ar:liaison:sahwa | سَهْوًا | par inadvertance, par mégarde | adv | C1 | 
 ar:liaison:ala-hisab | عَلَى حِسَابِ | au détriment de, aux dépens de | expr | C1 | ʿalā ḥisāb | - | لَا تَنْجَحْ عَلَى حِسَابِ غَيْرِكَ. | Ne réussis pas aux dépens des autres.
 ar:liaison:bi-al-ishtirak-maa | بِالِاشْتِرَاكِ مَعَ | conjointement avec, en association avec | prep | C1 | bi al-ishtirāk maʿa | - | نُظِّمَ الْمُؤْتَمَرُ بِالِاشْتِرَاكِ مَعَ الْجَامِعَةِ. | Le colloque a été organisé conjointement avec l'université.
 ar:liaison:fi-ghiyab | فِي غِيَابِ | en l'absence de | prep | C1 | fī ghiyāb | - | تَأَجَّلَ الِاجْتِمَاعُ فِي غِيَابِ الْمُدِيرِ. | La réunion a été reportée en l'absence du directeur.
-ar:liaison:bi-mathaba | بِمَثَابَةِ | en guise de, tenant lieu de | prep | C1 | bi mathāba | - | قَدَّمَ لَهَا وَرْدَةً بِمَثَابَةِ هَدِيَّةٍ. | Il lui a offert une rose en guise de cadeau.
+ar:liaison:bi-mathaba | بِمَثَابَةِ | en guise de, tenant lieu de | prep | C1 | bi-mathāba | - | قَدَّمَ لَهَا وَرْدَةً بِمَثَابَةِ هَدِيَّةٍ. | Il lui a offert une rose en guise de cadeau.
 ar:liaison:ila-ayyi-madan | إِلَى أَيِّ مَدًى | dans quelle mesure, jusqu'à quel point | expr | C1 | ilā ayyi madan | - | لَا أَعْرِفُ إِلَى أَيِّ مَدًى يَصِحُّ هٰذَا الْكَلَامُ. | Je ne sais pas dans quelle mesure ces propos sont justes.
 ar:liaison:bi-shiqq-al-anfus | بِشِقِّ الْأَنْفُسِ | à grand-peine, tant bien que mal | adv | C1 | bi shiqq al-anfus | - | وَصَلْنَا إِلَى الْقَرْيَةِ بِشِقِّ الْأَنْفُسِ. | Nous avons atteint le village à grand-peine.
 ar:liaison:ayyana | أَيَّانَ | quand ? (pour une échéance à venir) | adv | C1 | ayyāna | - | أَيَّانَ يَوْمُ الدِّينِ؟ | Quand viendra le jour de la rétribution (Coran 51:12) ?

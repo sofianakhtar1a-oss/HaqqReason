@@ -199,7 +199,7 @@ ar:nature:halaba-al-baqara | حَلَبَ الْبَقَرَةَ | traire une va
 ar:nature:saha-al-mazraa | سَاحَةُ الْمَزْرَعَةِ | cour de ferme | n | B1 | sāḥa al-mazraʿa | - | تَتَجَوَّلُ الدَّجَاجَاتُ فِي سَاحَةِ الْمَزْرَعَةِ. | Les poules se promènent dans la cour de la ferme.
 ar:nature:hazira-al-khanazir | حَظِيرَةُ الْخَنَازِيرِ | porcherie | n | B1 | ḥaẓīra al-khanāzīr | - | نَظَّفَ الْمُزَارِعُ حَظِيرَةَ الْخَنَازِيرِ. | Le fermier a nettoyé la porcherie.
 ar:nature:maqtura | مَقْطُورَةٌ | remorque | n | B1 | maqṭūra | مَقْطُورَاتٌ | جَرَّتِ الْجَرَّارَةُ مَقْطُورَةً مَلِيئَةً بِالْقَمْحِ. | Le tracteur a tiré une remorque pleine de blé.
-ar:nature:haya-rifiyya | حَيَاةٌ رِيفِيَّةٌ | vie à la campagne | n | B1 | ḥayā rīfiyya | - | تُعْجِبُنِي الْحَيَاةُ الرِّيفِيَّةُ الْهَادِئَةُ. | J'aime la vie tranquille à la campagne.
+ar:nature:haya-rifiyya | حَيَاةٌ رِيفِيَّةٌ | vie à la campagne | n | B1 | ḥayāt rīfiyya | - | تُعْجِبُنِي الْحَيَاةُ الرِّيفِيَّةُ الْهَادِئَةُ. | J'aime la vie tranquille à la campagne.
 ar:nature:qatf-ath-thimar | قَطْفُ الثِّمَارِ | cueillette des fruits | n | B1 | qaṭf ath-thimār | - | يَبْدَأُ قَطْفُ الثِّمَارِ فِي الْخَرِيفِ. | La cueillette des fruits commence en automne.
 ar:nature:ard-ziraiyya | أَرْضٌ زِرَاعِيَّةٌ | terre agricole | n | B1 | arḍ zirāʿiyya | أَرَاضٍ زِرَاعِيَّةٌ | تَمْتَدُّ الْأَرْضُ الزِّرَاعِيَّةُ حَوْلَ الْقَرْيَةِ. | La terre agricole s'étend autour du village.
 ar:nature:qitaf-at-tut | قِطَافُ التُّوتِ | cueillette de mûres, de baies | n | B1 | qiṭāf at-tūt | - | قَضَيْنَا الصَّبَاحَ فِي قِطَافِ التُّوتِ. | Nous avons passé la matinée à cueillir des baies.
@@ -374,7 +374,7 @@ ar:nature:sabir | صَبِرٌ | aloe vera, aloès | n | B2 | ṣabir | - | يُ
 ar:nature:kalibtus | كَالِيبْتُوسٌ | eucalyptus | n | B2 | kālībtūs | - | يَنْمُو الْكَالِيبْتُوسُ بِسُرْعَةٍ فِي الْأَرْضِ الدَّافِئَةِ. | L'eucalyptus pousse vite en terre chaude.
 ar:nature:marj-muzhir | مَرْجٌ مُزْهِرٌ | prairie fleurie | n | B2 | marj muzhir | مُرُوجٌ مُزْهِرَةٌ | رَكَضَ الْأَطْفَالُ فِي الْمَرْجِ الْمُزْهِرِ. | Les enfants ont couru dans la prairie fleurie.
 ar:nature:ala-daw-al-qamar | عَلَى ضَوْءِ الْقَمَرِ | au clair de lune | adv | B2 | ʿalā ḍawʾ al-qamar | - | مَشَيْنَا عَلَى ضَوْءِ الْقَمَرِ عَلَى الشَّاطِئِ. | Nous avons marché au clair de lune sur la plage.
-ar:nature:sah | صَاحٍ | sans nuages, dégagé | adj | B2 | ṣāḥ | صَاحِيَةٌ | الْجَوُّ صَاحٍ وَالسَّمَاءُ زَرْقَاءُ. | Le temps est dégagé et le ciel est bleu.
+ar:nature:sah | صَاحٍ | sans nuages, dégagé | adj | B2 | ṣāḥī | صَاحِيَةٌ | الْجَوُّ صَاحٍ وَالسَّمَاءُ زَرْقَاءُ. | Le temps est dégagé et le ciel est bleu.
 ar:nature:mutadil-al-harara | مُعْتَدِلُ الْحَرَارَةِ | tempéré | adj | B2 | muʿtadil al-ḥarāra | - | الْمُنَاخُ هُنَا مُعْتَدِلُ الْحَرَارَةِ فِي الرَّبِيعِ. | Le climat ici est tempéré au printemps.
 ar:nature:matar-ghazir | مَطَرٌ غَزِيرٌ | pluie abondante, forte averse | n | B2 | maṭar ghazīr | - | أَغْرَقَ مَطَرٌ غَزِيرٌ شَوَارِعَ الْمَدِينَةِ. | Une forte pluie a inondé les rues de la ville.
 ar:nature:daght-jawwi-murtafi | ضَغْطٌ جَوِّيٌّ مُرْتَفِعٌ | haute pression | n | B2 | ḍaghṭ jawwī murtafiʿ | - | يَدُلُّ الضَّغْطُ الْجَوِّيُّ الْمُرْتَفِعُ عَلَى طَقْسٍ صَافٍ. | Une haute pression annonce un temps clair.

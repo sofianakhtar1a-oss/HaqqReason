@@ -131,7 +131,7 @@ export const BIEN_PRONONCER: Record<IdLettre, BienPrononcer> = {
     erreurs: [
       "Le dire « z » : ذَهَبَ (il est allé) se dit « dhahaba », pas « zahaba ».",
       "Le dire « d ».",
-      "Le confondre avec le ẓāʾ lourd (ظ) : ذَلَّ (être humble) n'est pas ظَلَّ (demeurer).",
+      "Le confondre avec le ẓāʾ lourd (ظ) : ذَلَّ (être humilié) n'est pas ظَلَّ (demeurer).",
     ],
     astuce: "Comme pour le thāʾ, le bout de la langue entre les dents, mais la gorge vibre : le « th » de l'anglais « this ».",
   },
@@ -346,7 +346,7 @@ export const BIEN_PRONONCER: Record<IdLettre, BienPrononcer> = {
       "Changer la diphtongue en « ô » : يَوْمٌ se dit « yawm », pas « yôm ».",
       "Lire وُو comme un seul « ou » : le premier و est la consonne « w », le second n'a pas de signe et allonge la voyelle : وُو « wū », وَا « wā », وِي « wī ».",
     ],
-    astuce: "Le « ou » de « oui », lèvres arrondies en avant. Consonne avec une voyelle (وَ « wa ») ; voyelle longue après une damma (نُور « nūr »).",
+    astuce: "Le « ou » de « oui », lèvres arrondies en avant. Consonne avec une voyelle (وَ « wa ») ; voyelle longue après une damma (نُورٌ « nūr »).",
   },
   ya: {
     sonSeul: "أَيْ",

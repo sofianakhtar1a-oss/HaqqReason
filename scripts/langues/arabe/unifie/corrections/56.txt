@@ -1,0 +1,119 @@
+# Lot 56 (ARABE-6) : la translittération montrée est ce que la voix dit, mot pour mot.
+# Les adverbes de temps en ـًا se disent avec leur tanwīn (« ṣabāḥan », « le matin »).
+ar:frequence:sabah | api | ṣabāḥan
+ar:frequence:layl | api | laylan
+ar:frequence:nahar | api | nahāran
+ar:frequence:zuhr | api | ẓuhran
+ar:frequence:hal-tout | api | ḥālan
+ar:frequence:bakir | api | bākiran
+# ـاة : « -āh » à la pause (comme ṣalāh, ḥayāh), « -āt » quand un mot suit ; l'annexion garde son « t ».
+ar:animaux:dir-as-sulahfa | api | dirʿ as-sulaḥfāh
+ar:arts:fursha-ar-rasm | api | furshāt ar-rasm
+ar:arts:darbat-fursha | api | ḍarbat furshāh
+ar:arts:muhaka-sakhira | api | muḥākāt sākhira
+ar:arts:bad-al-wafa | api | baʿd al-wafāh
+ar:droit:haqiba-naja | api | ḥaqībat najāh
+ar:droit:zawraq-naja | api | zawraq najāh
+ar:droit:tawq-naja | api | ṭawq najāh
+ar:droit:tahqiq-fi-sabab-al-wafa | api | taḥqīq fī sabab al-wafāh
+ar:ecole:mibra | api | mibrāh
+ar:ecole:at-taallum-mada-al-haya | api | at-taʿallum madā al-ḥayāh
+ar:expressions:masala-haya-aw-mawt | api | masʾalat ḥayāt aw mawt
+ar:expressions:ala-qadam-al-musawa | api | ʿalā qadam al-musāwāh
+ar:famille:haya-usariyya | api | ḥayāt usariyya
+ar:famille:hama | api | ḥamāh
+ar:liaison:mada-al-haya | api | madā al-ḥayāh
+ar:liaison:bi-la-mubala | api | bi-lā mubālāh
+ar:maison:haya-yawmiyya | api | ḥayāt yawmiyya
+ar:maison:fursha-al-asnan | api | furshāt al-asnān
+ar:maison:nazzafa-bi-al-fursha | api | naẓẓafa bi-l-furshāh
+ar:maison:miqla | api | miqlāh
+ar:maison:mikwa | api | mikwāh
+ar:maison:mitwa | api | miṭwāh
+ar:manger-boire:miqla-kahrabaiyya | api | miqlāt kahrabāʾiyya
+ar:nature:haya-rifiyya | api | ḥayāt rīfiyya
+ar:sante:namat-haya | api | namaṭ ḥayāh
+ar:sante:muhaddid-li-al-haya | api | muhaddid lil-ḥayāh
+ar:sante:munqidh-li-al-haya | api | munqidh lil-ḥayāh
+ar:travail:al-musawa-fi-al-ujur | api | al-musāwāt fī al-ujūr
+ar:travail:tawazun-bayna-al-amal-wa-l-haya | api | tawāzun bayna al-ʿamal wa-l-ḥayāh
+# Les proclitiques et l'article s'attachent par un trait d'union, comme partout ailleurs.
+ar:liaison:bi-mathaba | api | bi-mathāba
+ar:nombres:bi-al-mia | api | bi-l-miʾa
+ar:pensee:la-adriyya | api | lā-adriyya
+ar:pensee:la-adri | api | lā-adrī
+ar:temps:wa-an-nisf | api | wa-n-niṣf
+ar:temps:wa-ar-rub | api | wa-r-rubʿ
+ar:sport:baynt-bul | api | bayntbūl
+# Le nom en ـٍ qui a perdu son yāʾ (qāḍin) se cite en « -ī » (qāḍī), comme on l'entend et comme
+# avec l'article (al-qāḍī) ; la voix rend ce yāʾ. On n'avait ni l'une ni l'autre forme partout.
+ar:frequence:kafin | api | kāfī
+ar:adjectifs:alin | api | ʿālī
+ar:adjectifs:muntah | api | muntahī
+ar:frequence:muwazin | api | muwāzī
+ar:frequence:safin | api | ṣāfī
+ar:frequence:raqin | api | rāqī
+ar:frequence:samin | api | sāmī
+ar:adjectifs:muwat | api | muwātī
+ar:adjectifs:murd | api | murḍī
+ar:adjectifs:mutatal | api | mutatālī
+ar:adjectifs:multaw | api | multawī
+ar:adjectifs:mujd | api | mujdī
+ar:adjectifs:haf | api | ḥāfī
+ar:adjectifs:mutabaqq | api | mutabaqqī
+ar:adjectifs:mughr | api | mughrī
+ar:adjectifs:jar | api | jārī
+ar:adjectifs:muh | api | mūḥī
+ar:adjectifs:muzr | api | muzrī
+ar:adjectifs:dam | api | dāmī
+ar:adjectifs:taf | api | ṭāfī
+ar:frequence:khawin | api | khāwī
+ar:adjectifs:mudaww | api | mudawwī
+ar:adjectifs:mutanam | api | mutanāmī
+ar:adjectifs:mutalaq | api | mutalāqī
+ar:adjectifs:mughal | api | mughālī
+ar:adjectifs:mutafashshin | api | mutafashshī
+ar:adjectifs:musawin | api | musāwī
+ar:emotions:qasin | api | qāsī
+ar:caractere:mutafan | api | mutafānī
+ar:caractere:tafan | api | tafānī
+ar:caractere:as | api | ʿāṣī
+ar:caractere:mutaal | api | mutaʿālī
+ar:caractere:mutabahin | api | mutabāhī
+ar:caractere:mutarawwin | api | mutarawwī
+ar:corps:multah | api | multaḥī
+ar:frequence:munhani | api | munḥanī
+ar:couleurs:zah | api | zāhī
+ar:droit:naj | api | nājī
+ar:droit:waq | api | wāqī
+ar:droit:mudda | api | muddaʿī
+ar:droit:mutad | api | muʿtadī
+ar:droit:jan | api | jānī
+ar:droit:taadd | api | taʿaddī
+ar:economie:nam | api | nāmī
+ar:emotions:mustarkh | api | mustarkhī
+ar:emotions:bak | api | bākī
+ar:emotions:mutasall | api | mutasallī
+ar:frequence:radin | api | rāḍī
+ar:emotions:muntashin | api | muntashī
+ar:histoire:ghaz | api | ghāzī
+ar:langue:mutaadd | api | mutaʿaddī
+ar:loisirs:musall | api | musallī
+ar:manger-boire:mughadhdh | api | mughadhdhī
+ar:manger-boire:muhall | api | muḥallī
+ar:medias:muhak | api | muḥākī
+ar:frequence:muham | api | muḥāmī
+ar:frequence:qad-juge | api | qāḍī
+ar:metiers:sa | api | sāʿī
+ar:nature:sah | api | ṣāḥī
+ar:nombres:thanin | api | thānī
+ar:pensee:fan | api | fānī
+ar:frequence:dain | api | dāʿī
+ar:sciences:mutanahh | api | mutanaḥḥī
+ar:societe:wal | api | wālī
+ar:societe:taghin | api | ṭāghī
+ar:societe:muwalin | api | muwālī
+ar:sport:haw | api | hāwī
+ar:sport:ram | api | rāmī
+ar:vetements:bal | api | bālī
+ar:frequence:arin | api | ʿārī

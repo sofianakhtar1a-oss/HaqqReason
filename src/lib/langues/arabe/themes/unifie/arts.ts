@@ -57,7 +57,7 @@ ar:arts:rassama | رَسَّامَةٌ | peintre, dessinatrice | n | A2 | rassā
 ar:arts:katiba | كَاتِبَةٌ | écrivaine | n | A2 | kātiba | كَاتِبَاتٌ | الْكَاتِبَةُ تُوَقِّعُ كُتُبَهَا لِلْقُرَّاءِ. | L'écrivaine dédicace ses livres aux lecteurs.
 ar:arts:azifa | عَازِفَةٌ | musicienne | n | A2 | ʿāzifa | عَازِفَاتٌ | الْعَازِفَةُ تَجْلِسُ أَمَامَ الْبِيَانُو. | La musicienne est assise devant le piano.
 ar:arts:hikaya-khayaliyya | حِكَايَةٌ خَيَالِيَّةٌ | conte de fées, récit imaginaire | n | A2 | ḥikāya khayāliyya | حِكَايَاتٌ خَيَالِيَّةٌ | أَحَبَّتِ الطِّفْلَةُ حِكَايَةً خَيَالِيَّةً عَنِ الْأَمِيرَةِ. | La fillette a aimé un conte de fées sur la princesse.
-ar:arts:fursha-ar-rasm | فُرْشَاةُ الرَّسْمِ | pinceau | n | A2 | furshā ar-rasm | فُرَشُ الرَّسْمِ | غَسَلَ الرَّسَّامُ فُرْشَاةَ الرَّسْمِ بِالْمَاءِ. | Le peintre a lavé son pinceau à l'eau.
+ar:arts:fursha-ar-rasm | فُرْشَاةُ الرَّسْمِ | pinceau | n | A2 | furshāt ar-rasm | فُرَشُ الرَّسْمِ | غَسَلَ الرَّسَّامُ فُرْشَاةَ الرَّسْمِ بِالْمَاءِ. | Le peintre a lavé son pinceau à l'eau.
 ar:arts:saksufun | سَاكْسُوفُونٌ | saxophone | n | A2 | sāksūfūn | سَاكْسُوفُونَاتٌ | يَعْزِفُ أَخِي عَلَى السَّاكْسُوفُونِ فِي الْفِرْقَةِ. | Mon frère joue du saxophone dans le groupe.
 ar:arts:dumya-khuyut | دُمْيَةُ خُيُوطٍ | marionnette | n | A2 | dumya khuyūṭ | دُمَى خُيُوطٍ | حَرَّكَ الْفَنَّانُ دُمْيَةَ الْخُيُوطِ بِمَهَارَةٍ. | L'artiste a manié la marionnette avec habileté.
 ar:arts:musiqa-al-bub | مُوسِيقَى الْبُوبِ | pop (musique) | n | A2 | mūsīqā al-būb | - | تُحِبُّ سَارَةُ مُوسِيقَى الْبُوبِ. | Sara aime la musique pop.
@@ -293,7 +293,7 @@ ar:arts:maqama | مَقَامَةٌ | maqāma (récit en prose rimée) | n | C1 
 ar:arts:muwashshah | مُوَشَّحٌ | muwashshaḥ (poème strophique andalou) | n | C1 | muwashshaḥ | مُوَشَّحَاتٌ | اِشْتَهَرَ الْأَنْدَلُسُ بِالْمُوَشَّحَاتِ. | L'Andalousie est célèbre pour ses muwashshaḥāt.
 ar:arts:bahr-shiri | بَحْرٌ شِعْرِيٌّ | mètre poétique | n | C1 | baḥr shiʿrī | بُحُورٌ شِعْرِيَّةٌ | لِلشِّعْرِ الْعَرَبِيِّ بُحُورٌ شِعْرِيَّةٌ كَثِيرَةٌ. | La poésie arabe a de nombreux mètres.
 ar:arts:ritha | رِثَاءٌ | élégie, poème de deuil | n | C1 | rithāʾ | - | كَتَبَ الشَّاعِرُ قَصِيدَةَ رِثَاءٍ لِأُمِّهِ. | Le poète a écrit une élégie pour sa mère.
-ar:arts:darbat-fursha | ضَرْبَةُ فُرْشَاةٍ | coup de pinceau | n | C1 | ḍarbat furshā | ضَرَبَاتُ فُرْشَاةٍ | رَسَمَ الْفَنَّانُ اللَّوْحَةَ بِضَرَبَاتِ فُرْشَاةٍ سَرِيعَةٍ. | L'artiste a peint le tableau à coups de pinceau rapides.
+ar:arts:darbat-fursha | ضَرْبَةُ فُرْشَاةٍ | coup de pinceau | n | C1 | ḍarbat furshāh | ضَرَبَاتُ فُرْشَاةٍ | رَسَمَ الْفَنَّانُ اللَّوْحَةَ بِضَرَبَاتِ فُرْشَاةٍ سَرِيعَةٍ. | L'artiste a peint le tableau à coups de pinceau rapides.
 ar:arts:naqsh-bariz | نَقْشٌ بَارِزٌ | bas-relief | n | C1 | naqsh bāriz | نُقُوشٌ بَارِزَةٌ | عَلَى الْجِدَارِ نَقْشٌ بَارِزٌ قَدِيمٌ. | Sur le mur il y a un ancien bas-relief.
 ar:arts:waqiiyya | وَاقِعِيَّةٌ | réalisme | n | C1 | wāqiʿiyya | - | تَمِيلُ هٰذِهِ الرِّوَايَةُ إِلَى الْوَاقِعِيَّةِ. | Ce roman penche vers le réalisme.
 ar:arts:suriyaliyya | سُورِيَالِيَّةٌ | surréalisme | n | C1 | sūriyāliyya | - | تَأَثَّرَ الرَّسَّامُ بِالسُّورِيَالِيَّةِ. | Le peintre a été influencé par le surréalisme.
@@ -334,7 +334,7 @@ ar:arts:mukhtarat-adabiyya | مُخْتَارَاتٌ أَدَبِيَّةٌ | a
 ar:arts:kunshirtu | كُونْشِيرْتُو | concerto | n | C1 | kūnshīrtū | - | عَزَفَ الْفَنَّانُ كُونْشِيرْتُو لِلْبِيَانُو. | L'artiste a joué un concerto pour piano.
 ar:arts:jamaliyyat | جَمَالِيَّاتٌ | esthétique | n | C1 | jamāliyyāt | - | دَرَسَ الطَّالِبُ جَمَالِيَّاتِ الْفَنِّ الْإِسْلَامِيِّ. | L'étudiant a étudié l'esthétique de l'art islamique.
 ar:arts:ibara-mubtadhala | عِبَارَةٌ مُبْتَذَلَةٌ | cliché, expression banale | n | C1 | ʿibāra mubtadhala | عِبَارَاتٌ مُبْتَذَلَةٌ | كَرَّرَ الْخَطِيبُ عِبَارَةً مُبْتَذَلَةً. | L'orateur a répété un cliché.
-ar:arts:muhaka-sakhira | مُحَاكَاةٌ سَاخِرَةٌ | parodie | n | C1 | muḥākā sākhira | - | كَتَبَ الْكَاتِبُ مُحَاكَاةً سَاخِرَةً لِلْقِصَّةِ. | L'écrivain a écrit une parodie de l'histoire.
+ar:arts:muhaka-sakhira | مُحَاكَاةٌ سَاخِرَةٌ | parodie | n | C1 | muḥākāt sākhira | - | كَتَبَ الْكَاتِبُ مُحَاكَاةً سَاخِرَةً لِلْقِصَّةِ. | L'écrivain a écrit une parodie de l'histoire.
 ar:arts:mahara-fanniyya | مَهَارَةٌ فَنِّيَّةٌ | talent artistique, habileté d'artiste | n | C1 | mahāra fanniyya | - | أُعْجِبَ النَّاسُ بِمَهَارَتِهِ الْفَنِّيَّةِ. | Les gens ont admiré son talent artistique.
 ar:arts:katib-maqalat | كَاتِبُ مَقَالَاتٍ | essayiste | n | C1 | kātib maqālāt | كُتَّابُ مَقَالَاتٍ | يَكْتُبُ كَاتِبُ الْمَقَالَاتِ فِي الْجَرِيدَةِ. | L'essayiste écrit dans le journal.
 ar:arts:sunita | سُونِيتَةٌ | sonnet | n | C1 | sūnīta | سُونِيتَاتٌ | كَتَبَ الشَّاعِرُ سُونِيتَةً عَنِ الْبَحْرِ. | Le poète a écrit un sonnet sur la mer.
@@ -423,7 +423,7 @@ ar:arts:mazij-min-al-alhan | مَزِيجٌ مِنَ الْأَلْحَانِ | 
 ar:arts:lahni | لَحْنِيٌّ | mélodique | adj | C2 | laḥnī | لَحْنِيَّةٌ | فِي هٰذِهِ الْمَقْطُوعَةِ جَمَالٌ لَحْنِيٌّ. | Ce morceau a une beauté mélodique.
 ar:arts:marthiyya | مَرْثِيَّةٌ | élégie, chant funèbre | n | C2 | marthiyya | مَرَاثٍ | كَتَبَ الشَّاعِرُ مَرْثِيَّةً فِي صَدِيقِهِ. | Le poète a écrit une élégie pour son ami.
 ar:arts:mahzala | مَهْزَلَةٌ | mascarade, farce | n | C2 | mahzala | مَهَازِلُ | وَصَفُوا الْحَفْلَ بِأَنَّهُ مَهْزَلَةٌ. | Ils ont qualifié la fête de mascarade.
-ar:arts:bad-al-wafa | بَعْدَ الْوَفَاةِ | à titre posthume, après la mort | expr | C2 | baʿd al-wafā | - | نُشِرَتْ بَعْدَ الْوَفَاةِ أَشْعَارٌ كَثِيرَةٌ لِلشَّاعِرِ. | De nombreux poèmes du poète ont été publiés après sa mort.
+ar:arts:bad-al-wafa | بَعْدَ الْوَفَاةِ | à titre posthume, après la mort | expr | C2 | baʿd al-wafāh | - | نُشِرَتْ بَعْدَ الْوَفَاةِ أَشْعَارٌ كَثِيرَةٌ لِلشَّاعِرِ. | De nombreux poèmes du poète ont été publiés après sa mort.
 ar:arts:azif-al-urghun | عَازِفُ الْأُرْغُنِ | organiste | n | C2 | ʿāzif al-urghun | - | عَازِفُ الْأُرْغُنِ يَجْلِسُ أَمَامَ الْآلَةِ الْكَبِيرَةِ. | L'organiste est assis devant le grand instrument.
 ar:arts:khumasiyya | خُمَاسِيَّةٌ | quintette | n | C2 | khumāsiyya | خُمَاسِيَّاتٌ | عَزَفَتِ الْخُمَاسِيَّةُ مَقْطُوعَةً جَمِيلَةً. | Le quintette a joué un beau morceau.
 ar:arts:ard-nahari | عَرْضٌ نَهَارِيٌّ | séance de l'après-midi, matinée | n | C2 | ʿarḍ nahārī | عُرُوضٌ نَهَارِيَّةٌ | حَضَرْنَا الْعَرْضَ النَّهَارِيَّ لِلْمَسْرَحِيَّةِ. | Nous avons assisté à la séance de l'après-midi de la pièce.

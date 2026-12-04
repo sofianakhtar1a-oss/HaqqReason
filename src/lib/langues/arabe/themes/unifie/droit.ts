@@ -161,7 +161,7 @@ ar:droit:silah-al-jaww | سِلَاحُ الْجَوِّ | armée de l'air | n |
 ar:droit:kalb-ash-shurta | كَلْبُ الشُّرْطَةِ | chien policier | n | B1 | kalb ash-shurṭa | كِلَابُ الشُّرْطَةِ | وَجَدَ كَلْبُ الشُّرْطَةِ الْحَقِيبَةَ الْمَخْبُوءَةَ. | Le chien policier a trouvé le sac caché.
 ar:droit:tajawuz-as-sura | تَجَاوُزُ السُّرْعَةِ | excès de vitesse | n | B1 | tajāwuz as-surʿa | - | غَرَامَةُ تَجَاوُزِ السُّرْعَةِ كَبِيرَةٌ. | L'amende pour excès de vitesse est élevée.
 ar:droit:sariqa-sayyara | سَرِقَةُ سَيَّارَةٍ | vol de voiture | n | B1 | sariqa sayyāra | - | وَقَعَتْ سَرِقَةُ سَيَّارَةٍ أَمَامَ الْمَدْرَسَةِ. | Un vol de voiture a eu lieu devant l'école.
-ar:droit:haqiba-naja | حَقِيبَةُ نَجَاةٍ | kit de survie | n | B1 | ḥaqība najā | حَقَائِبُ نَجَاةٍ | حَمَلَ الْمُسَافِرُ حَقِيبَةَ نَجَاةٍ. | Le voyageur portait un kit de survie.
+ar:droit:haqiba-naja | حَقِيبَةُ نَجَاةٍ | kit de survie | n | B1 | ḥaqībat najāh | حَقَائِبُ نَجَاةٍ | حَمَلَ الْمُسَافِرُ حَقِيبَةَ نَجَاةٍ. | Le voyageur portait un kit de survie.
 ar:droit:as-salama-min-al-haraiq | السَّلَامَةُ مِنَ الْحَرَائِقِ | sécurité incendie | n | B1 | as-salāma min al-ḥarāʾiq | - | تُعَلِّمُنَا الْمَدْرَسَةُ السَّلَامَةَ مِنَ الْحَرَائِقِ. | L'école nous enseigne la sécurité incendie.
 ar:droit:fi-maman-min | فِي مَأْمَنٍ مِنْ | à l'abri de | expr | B1 | fī maʾman min | - | الْأُسْرَةُ فِي مَأْمَنٍ مِنَ الْخَطَرِ. | La famille est à l'abri du danger.
 ar:droit:ashala-an-nar | أَشْعَلَ النَّارَ | mettre le feu, allumer un feu | expr | B1 | ashʿala an-nār | - | أَشْعَلَ الْوَلَدُ النَّارَ فِي الْحَطَبِ. | Le garçon a mis le feu au bois.
@@ -229,14 +229,14 @@ ar:droit:jarima-munazzama | جَرِيمَةٌ مُنَظَّمَةٌ | crime or
 ar:droit:hala-at-tawari | حَالَةُ الطَّوَارِئِ | état d'urgence | n | B2 | ḥāla aṭ-ṭawāriʾ | - | أَعْلَنَتِ الْحُكُومَةُ حَالَةَ الطَّوَارِئِ فِي الْمَدِينَةِ. | Le gouvernement a déclaré l'état d'urgence dans la ville.
 ar:droit:dakhil | دَخِيلٌ | intrus, étranger ; outsider | n | B2 | dakhīl | دُخَلَاءُ | رَأَى الْحَارِسُ دَخِيلًا فِي الْحَدِيقَةِ. | Le gardien a vu un intrus dans le jardin.
 ar:droit:ikhla | إِخْلَاءٌ | évacuation | n | B2 | ikhlāʾ | - | بَدَأَ إِخْلَاءُ الْمَبْنَى بَعْدَ سَمَاعِ الْإِنْذَارِ. | L'évacuation du bâtiment a commencé après l'alarme.
-ar:droit:zawraq-naja | زَوْرَقُ نَجَاةٍ | canot de sauvetage | n | B2 | zawraq najā | زَوَارِقُ نَجَاةٍ | نَزَلَ الرُّكَّابُ إِلَى زَوْرَقِ النَّجَاةِ. | Les passagers sont descendus dans le canot de sauvetage.
+ar:droit:zawraq-naja | زَوْرَقُ نَجَاةٍ | canot de sauvetage | n | B2 | zawraq najāh | زَوَارِقُ نَجَاةٍ | نَزَلَ الرُّكَّابُ إِلَى زَوْرَقِ النَّجَاةِ. | Les passagers sont descendus dans le canot de sauvetage.
 ar:droit:nashshal | نَشَّالٌ | pickpocket | n | B2 | nashshāl | نَشَّالُونَ | سَرَقَ نَشَّالٌ مَحْفَظَتِي فِي الزِّحَامِ. | Un pickpocket m'a volé mon portefeuille dans la foule.
 ar:droit:nassab | نَصَّابٌ | escroc, arnaqueur | n | B2 | naṣṣāb | نَصَّابُونَ | خَدَعَ النَّصَّابُ الْعَجُوزَ وَأَخَذَ مَالَهُ. | L'escroc a trompé le vieillard et pris son argent.
-ar:droit:tawq-naja | طَوْقُ نَجَاةٍ | bouée de sauvetage | n | B2 | ṭawq najā | أَطْوَاقُ نَجَاةٍ | رَمَى الْمُنْقِذُ طَوْقَ النَّجَاةِ إِلَى الْغَرِيقِ. | Le sauveteur a lancé la bouée de sauvetage au noyé.
+ar:droit:tawq-naja | طَوْقُ نَجَاةٍ | bouée de sauvetage | n | B2 | ṭawq najāh | أَطْوَاقُ نَجَاةٍ | رَمَى الْمُنْقِذُ طَوْقَ النَّجَاةِ إِلَى الْغَرِيقِ. | Le sauveteur a lancé la bouée de sauvetage au noyé.
 ar:droit:khafar-as-sawahil | خَفَرُ السَّوَاحِلِ | garde-côtes | n | B2 | khafar as-sawāḥil | - | أَنْقَذَ خَفَرُ السَّوَاحِلِ الصَّيَّادِينَ. | Les garde-côtes ont sauvé les pêcheurs.
 ar:droit:mutafajjirat | مُتَفَجِّرَاتٌ | explosifs | n | B2 | mutafajjirāt | - | ضَبَطَتِ الشُّرْطَةُ مُتَفَجِّرَاتٍ فِي مَخْزَنٍ. | La police a saisi des explosifs dans un entrepôt.
 ar:droit:irhabi | إِرْهَابِيٌّ | terroriste | n | B2 | irhābī | إِرْهَابِيُّونَ | قَبَضَتِ الشُّرْطَةُ عَلَى إِرْهَابِيٍّ خَطِيرٍ. | La police a arrêté un terroriste dangereux.
-ar:droit:naj | نَاجٍ | survivant, rescapé | n | B2 | nāj | نَاجُونَ | كَانَ الصَّيَّادُ النَّاجِيَ الْوَحِيدَ مِنَ الْحَادِثِ. | Le pêcheur était le seul survivant de l'accident.
+ar:droit:naj | نَاجٍ | survivant, rescapé | n | B2 | nājī | نَاجُونَ | كَانَ الصَّيَّادُ النَّاجِيَ الْوَحِيدَ مِنَ الْحَادِثِ. | Le pêcheur était le seul survivant de l'accident.
 ar:droit:difa-an-an-nafs | دِفَاعٌ عَنِ النَّفْسِ | légitime défense | n | B2 | difāʿ ʿan an-nafs | - | الدِّفَاعُ عَنِ النَّفْسِ حَقٌّ مَشْرُوعٌ. | Se défendre est un droit légitime.
 ar:droit:nuqta-tajammu | نُقْطَةُ تَجَمُّعٍ | point de rassemblement | n | B2 | nuqṭa tajammuʿ | نِقَاطُ تَجَمُّعٍ | اِجْتَمَعَ الْجَمِيعُ فِي نُقْطَةِ التَّجَمُّعِ. | Tout le monde s'est réuni au point de rassemblement.
 ar:droit:nazzara-waqiya | نَظَّارَةٌ وَاقِيَةٌ | lunettes de protection | n | B2 | naẓẓāra wāqiya | نَظَّارَاتٌ وَاقِيَةٌ | يَلْبَسُ الْعَامِلُ نَظَّارَةً وَاقِيَةً عِنْدَ اللِّحَامِ. | L'ouvrier met des lunettes de protection pour souder.
@@ -308,7 +308,7 @@ ar:droit:salama-mihniyya | سَلَامَةٌ مِهْنِيَّةٌ | santé et
 ar:droit:bi-az-ziyy-al-madani | بِالزِّيِّ الْمَدَنِيِّ | en civil | expr | B2 | bi-z-zī al-madanī | - | كَانَ الشُّرْطِيُّ بِالزِّيِّ الْمَدَنِيِّ. | Le policier était en civil.
 ar:droit:mamnu-ad-dukhul | مَمْنُوعُ الدُّخُولِ | accès interdit | expr | B2 | mamnūʿ ad-dukhūl | - | كُتِبَ عَلَى الْبَابِ: مَمْنُوعُ الدُّخُولِ. | Il était écrit sur la porte : accès interdit.
 ar:droit:madfaiyya | مَدْفَعِيَّةٌ | artillerie | n | B2 | madfaʿiyya | - | أَطْلَقَتِ الْمَدْفَعِيَّةُ نِيرَانَهَا عَلَى الْحُصُونِ. | L'artillerie a ouvert le feu sur les forts.
-ar:droit:waq | وَاقٍ | protecteur, de protection | adj | B2 | wāq | وَاقِيَةٌ · وَاقُونَ | اِرْتَدَى الْعَامِلُ قُفَّازَاتٍ وَاقِيَةً. | L'ouvrier a enfilé des gants de protection.
+ar:droit:waq | وَاقٍ | protecteur, de protection | adj | B2 | wāqī | وَاقِيَةٌ · وَاقُونَ | اِرْتَدَى الْعَامِلُ قُفَّازَاتٍ وَاقِيَةً. | L'ouvrier a enfilé des gants de protection.
 ar:droit:sirri-lil-ghaya | سِرِّيٌّ لِلْغَايَةِ | top secret, strictement confidentiel | expr | B2 | sirrī lil-ghāya | - | هٰذِهِ الْوَثِيقَةُ سِرِّيَّةٌ لِلْغَايَةِ. | Ce document est top secret.
 ar:droit:basma-al-isba | بَصْمَةُ الْإِصْبَعِ | empreinte digitale | n | B2 | baṣma al-iṣbaʿ | بَصَمَاتُ الْأَصَابِعِ | وَجَدَ الْمُحَقِّقُ بَصْمَةَ الْإِصْبَعِ عَلَى الْبَابِ. | L'enquêteur a trouvé l'empreinte digitale sur la porte.
 ar:droit:safad | صَفَدٌ | menottes, entrave | n | B2 | ṣafad | أَصْفَادٌ | وَضَعَ الشُّرْطِيُّ الْأَصْفَادَ فِي يَدَيِ اللِّصِّ. | Le policier a mis les menottes aux poignets du voleur.
@@ -358,7 +358,7 @@ ar:droit:thukna | ثُكْنَةٌ | caserne | n | C1 | thukna | ثُكُنَا�
 ar:droit:ahliyya | أَهْلِيَّةٌ | aptitude, éligibilité | n | C1 | ahliyya | - | يَشْتَرِطُ الْقَانُونُ الْأَهْلِيَّةَ لِلتَّرَشُّحِ. | La loi exige d'être éligible pour se porter candidat.
 ar:droit:haiz | حَائِزٌ | détenteur, titulaire | n | C1 | ḥāʾiz | حَائِزُونَ | الْحَائِزُ عَلَى الشَّهَادَةِ يَسْتَطِيعُ التَّقَدُّمَ لِلْوَظِيفَةِ. | Le titulaire du diplôme peut postuler à l'emploi.
 ar:droit:sanna | سَنَّ | promulguer, édicter (une loi) | v | C1 | sanna | يَسُنُّ · سَنٌّ | سَنَّ الْبَرْلَمَانُ قَانُونًا جَدِيدًا لِحِمَايَةِ الْبِيئَةِ. | Le parlement a promulgué une nouvelle loi pour protéger l'environnement.
-ar:droit:mudda | مُدَّعٍ | plaignant, demandeur | n | C1 | muddaʿ | مُدَّعُونَ | قَدَّمَ الْمُدَّعِي أَدِلَّتَهُ أَمَامَ الْقَاضِي. | Le plaignant a présenté ses preuves devant le juge.
+ar:droit:mudda | مُدَّعٍ | plaignant, demandeur | n | C1 | muddaʿī | مُدَّعُونَ | قَدَّمَ الْمُدَّعِي أَدِلَّتَهُ أَمَامَ الْقَاضِي. | Le plaignant a présenté ses preuves devant le juge.
 ar:droit:ibtizaz | اِبْتِزَازٌ | chantage | n | C1 | ibtizāz | - | اِعْتَقَلَتِ الشُّرْطَةُ رَجُلًا بِتُهْمَةِ الِابْتِزَازِ. | La police a arrêté un homme pour chantage.
 ar:droit:band | بَنْدٌ | clause, article | n | C1 | band | بُنُودٌ | يَنُصُّ الْبَنْدُ الْخَامِسُ عَلَى مُدَّةِ الْعَقْدِ. | La cinquième clause précise la durée du contrat.
 ar:droit:thaghra | ثَغْرَةٌ | brèche, faille | n | C1 | thaghra | ثَغَرَاتٌ | اِسْتَغَلَّ الْمُحَامِي ثَغْرَةً فِي الْقَانُونِ. | L'avocat a exploité une faille dans la loi.
@@ -409,7 +409,7 @@ ar:droit:itlaq-nar | إِطْلَاقُ نَارٍ | tirs, fusillade | n | C1 | 
 ar:droit:taaqqaba | تَعَقَّبَ | traquer, suivre à la trace | v | C1 | taʿaqqaba | يَتَعَقَّبُ · تَعَقُّبٌ | تَعَقَّبَتِ الشُّرْطَةُ اللِّصَّ حَتَّى أَمْسَكَتْ بِهِ. | La police a traqué le voleur jusqu'à l'attraper.
 ar:droit:satw-musallah | سَطْوٌ مُسَلَّحٌ | braquage, attaque à main armée | n | C1 | saṭw musallaḥ | - | وَقَعَ سَطْوٌ مُسَلَّحٌ عَلَى الْمَصْرِفِ. | Un braquage a eu lieu contre la banque.
 ar:droit:waqf-itlaq-an-nar | وَقْفُ إِطْلَاقِ النَّارِ | cessez-le-feu | n | C1 | waqf iṭlāq an-nār | - | اِتَّفَقَ الطَّرَفَانِ عَلَى وَقْفِ إِطْلَاقِ النَّارِ. | Les deux parties se sont accordées sur un cessez-le-feu.
-ar:droit:mutad | مُعْتَدٍ | agresseur, assaillant | n | C1 | muʿtad | مُعْتَدُونَ | قَبَضَتِ الشُّرْطَةُ عَلَى الْمُعْتَدِي. | La police a arrêté l'agresseur.
+ar:droit:mutad | مُعْتَدٍ | agresseur, assaillant | n | C1 | muʿtadī | مُعْتَدُونَ | قَبَضَتِ الشُّرْطَةُ عَلَى الْمُعْتَدِي. | La police a arrêté l'agresseur.
 ar:droit:mutarada | مُطَارَدَةٌ | poursuite, chasse à l'homme | n | C1 | muṭārada | مُطَارَدَاتٌ | بَدَأَتِ الشُّرْطَةُ مُطَارَدَةَ الْهَارِبِ. | La police a commencé la poursuite du fugitif.
 ar:droit:hujum-mudadd | هُجُومٌ مُضَادٌّ | contre-attaque | n | C1 | hujūm muḍādd | - | شَنَّ الْجَيْشُ هُجُومًا مُضَادًّا عَلَى الْعَدُوِّ. | L'armée a lancé une contre-attaque contre l'ennemi.
 ar:droit:hirawa | هِرَاوَةٌ | matraque, gourdin | n | C1 | hirāwa | هِرَاوَاتٌ · هَرَاوَى | رَفَعَ الشُّرْطِيُّ هِرَاوَتَهُ. | Le policier a levé sa matraque.
@@ -437,7 +437,7 @@ ar:droit:radd-ad-dawa | رَدَّ الدَّعْوَى | rejeter une affaire, p
 ar:droit:taswiya-wuddiyya | تَسْوِيَةٌ وُدِّيَّةٌ | règlement à l'amiable | n | C1 | taswiya wuddiyya | - | اِتَّفَقَ الطَّرَفَانِ عَلَى تَسْوِيَةٍ وُدِّيَّةٍ. | Les deux parties se sont mises d'accord sur un règlement à l'amiable.
 ar:droit:muhdir-qadai | مُحْضِرٌ قَضَائِيٌّ | huissier de justice | n | C1 | muḥḍir qaḍāʾī | مُحْضِرُونَ قَضَائِيُّونَ | سَلَّمَ الْمُحْضِرُ الْقَضَائِيُّ الْإِنْذَارَ. | L'huissier a remis la sommation.
 ar:droit:ifada | إِفَادَةٌ | déposition, déclaration (d'un témoin) | n | C1 | ifāda | إِفَادَاتٌ | سَجَّلَ الْمُحَقِّقُ إِفَادَةَ الشَّاهِدِ. | L'enquêteur a enregistré la déposition du témoin.
-ar:droit:jan | جَانٍ | délinquant, auteur d'un délit | n | C1 | jān | جُنَاةٌ | قَبَضَتِ الشُّرْطَةُ عَلَى الْجَانِي. | La police a arrêté le délinquant.
+ar:droit:jan | جَانٍ | délinquant, auteur d'un délit | n | C1 | jānī | جُنَاةٌ | قَبَضَتِ الشُّرْطَةُ عَلَى الْجَانِي. | La police a arrêté le délinquant.
 ar:droit:fatra-al-muraqaba | فَتْرَةُ الْمُرَاقَبَةِ | mise à l'épreuve (probation) | n | C1 | fatra al-murāqaba | - | قَضَى الشَّابُّ فَتْرَةَ الْمُرَاقَبَةِ دُونَ مُشْكِلَاتٍ. | Le jeune a purgé sa mise à l'épreuve sans problème.
 ar:droit:sajn-muabbad | سَجْنٌ مُؤَبَّدٌ | prison à perpétuité | n | C1 | sajn muʾabbad | - | حُكِمَ عَلَيْهِ بِالسَّجْنِ الْمُؤَبَّدِ. | Il a été condamné à la prison à perpétuité.
 ar:droit:jarima-saybaraniyya | جَرِيمَةٌ سَيْبَرَانِيَّةٌ | cybercriminalité | n | C1 | jarīma saybarāniyya | جَرَائِمُ سَيْبَرَانِيَّةٌ | تَزْدَادُ الْجَرَائِمُ السَّيْبَرَانِيَّةُ كُلَّ عَامٍ. | La cybercriminalité augmente chaque année.
@@ -541,7 +541,7 @@ ar:droit:khata-qadai | خَطَأٌ قَضَائِيٌّ | erreur judiciaire | n
 ar:droit:munaqasha-ash-shahid | مُنَاقَشَةُ الشَّاهِدِ | contre-interrogatoire | n | C2 | munāqasha ash-shāhid | - | بَدَأَ الْمُحَامِي مُنَاقَشَةَ الشَّاهِدِ. | L'avocat a commencé le contre-interrogatoire du témoin.
 ar:droit:naqash-ash-shahid | نَاقَشَ الشَّاهِدَ | contre-interroger le témoin | expr | C2 | nāqash ash-shāhid | - | نَاقَشَ الْمُحَامِي الشَّاهِدَ طَوِيلًا. | L'avocat a longuement contre-interrogé le témoin.
 ar:droit:iqrar-mashfu-bil-yamin | إِقْرَارٌ مَشْفُوعٌ بِالْيَمِينِ | déclaration sous serment | n | C2 | iqrār mashfūʿ bil-yamīn | - | وَقَّعَ الشَّاهِدُ إِقْرَارًا مَشْفُوعًا بِالْيَمِينِ. | Le témoin a signé une déclaration sous serment.
-ar:droit:tahqiq-fi-sabab-al-wafa | تَحْقِيقٌ فِي سَبَبِ الْوَفَاةِ | enquête judiciaire sur un décès | n | C2 | taḥqīq fī sabab al-wafā | - | فُتِحَ تَحْقِيقٌ فِي سَبَبِ الْوَفَاةِ. | Une enquête sur la cause du décès a été ouverte.
+ar:droit:tahqiq-fi-sabab-al-wafa | تَحْقِيقٌ فِي سَبَبِ الْوَفَاةِ | enquête judiciaire sur un décès | n | C2 | taḥqīq fī sabab al-wafāh | - | فُتِحَ تَحْقِيقٌ فِي سَبَبِ الْوَفَاةِ. | Une enquête sur la cause du décès a été ouverte.
 ar:droit:tabib-shari | طَبِيبٌ شَرْعِيٌّ | médecin légiste | n | C2 | ṭabīb sharʿī | أَطِبَّاءُ شَرْعِيُّونَ | فَحَصَ الطَّبِيبُ الشَّرْعِيُّ الْجُثَّةَ. | Le médecin légiste a examiné le corps.
 ar:droit:sulta-tashriiyya | سُلْطَةٌ تَشْرِيعِيَّةٌ | pouvoir législatif, corps législatif | n | C2 | sulṭa tashrīʿiyya | - | يَتَوَلَّى الْبَرْلَمَانُ السُّلْطَةَ التَّشْرِيعِيَّةَ. | Le parlement exerce le pouvoir législatif.
 ar:droit:batil-wa-lagh | بَاطِلٌ وَلَاغٍ | nul et non avenu | expr | C2 | bāṭil wa-lāgh | - | أَصْبَحَ الْعَقْدُ بَاطِلًا وَلَاغِيًا. | Le contrat est devenu nul et non avenu.
@@ -566,7 +566,7 @@ ar:droit:raji-al-athar | رَجْعِيُّ الْأَثَرِ | rétroactif | a
 ar:droit:muwaqqi | مُوَقِّعٌ | signataire | n | C2 | muwaqqiʿ | مُوَقِّعُونَ | الْمُوَقِّعُ عَلَى الْعَقْدِ هُوَ الْمُدِيرُ. | Le signataire du contrat est le directeur.
 ar:droit:tawidi | تَعْوِيضِيٌّ | compensatoire | adj | C2 | taʿwīḍī | تَعْوِيضِيَّةٌ | دَفَعَتِ الشَّرِكَةُ مَبْلَغًا تَعْوِيضِيًّا. | La société a versé une somme compensatoire.
 ar:droit:tashhiri | تَشْهِيرِيٌّ | diffamatoire | adj | C2 | tashhīrī | تَشْهِيرِيَّةٌ | نَشَرَ الصَّحَفِيُّ مَقَالًا تَشْهِيرِيًّا. | Le journaliste a publié un article diffamatoire.
-ar:droit:taadd | تَعَدٍّ | empiétement, atteinte (aux droits d'autrui) | n | C2 | taʿadd | - | شَكَا الْجَارُ مِنَ التَّعَدِّي عَلَى أَرْضِهِ. | Le voisin s'est plaint de l'empiétement sur son terrain.
+ar:droit:taadd | تَعَدٍّ | empiétement, atteinte (aux droits d'autrui) | n | C2 | taʿaddī | - | شَكَا الْجَارُ مِنَ التَّعَدِّي عَلَى أَرْضِهِ. | Le voisin s'est plaint de l'empiétement sur son terrain.
 ar:droit:multamis | مُلْتَمِسٌ | requérant, pétitionnaire | n | C2 | multamis | مُلْتَمِسُونَ | قَدَّمَ الْمُلْتَمِسُ طَلَبَهُ إِلَى الْمَحْكَمَةِ. | Le requérant a déposé sa demande au tribunal.
 ar:droit:ayb-shakli | عَيْبٌ شَكْلِيٌّ | vice de forme, détail technique | n | C2 | ʿayb shaklī | عُيُوبٌ شَكْلِيَّةٌ | أُلْغِيَ الْحُكْمُ بِسَبَبِ عَيْبٍ شَكْلِيٍّ. | Le jugement a été annulé pour vice de forme.
 ar:droit:mustanif | مُسْتَأْنِفٌ | appelant | n | C2 | mustaʾnif | مُسْتَأْنِفُونَ | قَدَّمَ الْمُسْتَأْنِفُ مُذَكِّرَةً جَدِيدَةً. | L'appelant a présenté un nouveau mémoire.

@@ -533,7 +533,7 @@ function DetailTheme({ theme, onRetour, lancer }: { theme: Theme; onRetour: () =
               </div>
               <span className="lg-niveau">{e.niveau}</span>
               {voixDisponible() && (
-                <button type="button" className="bouton-icone" aria-label={`Écouter « ${e.en} »`} onClick={() => void parler(e.en)}>
+                <button type="button" className="bouton-icone" aria-label={`Écouter « ${e.en} »`} onClick={() => void parler(e.en, undefined, undefined, { translit: e.api })}>
                   <Volume2 className="size-4" aria-hidden="true" />
                 </button>
               )}

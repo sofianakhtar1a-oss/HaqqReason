@@ -105,7 +105,7 @@ ar:ecole:dabbus-rasm | دَبُّوسُ رَسْمٍ | punaise | n | A2 | dabbū
 ar:ecole:bawwabat-al-madrasa | بَوَّابَةُ الْمَدْرَسَةِ | portail de l'école | n | A2 | bawwābat al-madrasa | - | وَقَفَ الْحَارِسُ عِنْدَ بَوَّابَةِ الْمَدْرَسَةِ. | Le gardien s'est tenu au portail de l'école.
 ar:ecole:sana-dirasiyya | سَنَةٌ دِرَاسِيَّةٌ | année scolaire | n | A2 | sana dirāsiyya | سَنَوَاتٌ دِرَاسِيَّةٌ | أَنْهَيْتُ السَّنَةَ الدِّرَاسِيَّةَ بِتَفَوُّقٍ. | J'ai terminé l'année scolaire avec brio.
 ar:ecole:mujallid | مُجَلِّدٌ | classeur, chemise | n | A2 | mujallid | مُجَلِّدَاتٌ | وَضَعْتُ الْأَوْرَاقَ فِي الْمُجَلِّدِ. | J'ai rangé les feuilles dans le classeur.
-ar:ecole:mibra | مِبْرَاةٌ | taille-crayon | n | A2 | mibrā | مَبَارٍ | أَبْرِي الْقَلَمَ بِالْمِبْرَاةِ. | Je taille le crayon avec le taille-crayon.
+ar:ecole:mibra | مِبْرَاةٌ | taille-crayon | n | A2 | mibrāh | مَبَارٍ | أَبْرِي الْقَلَمَ بِالْمِبْرَاةِ. | Je taille le crayon avec le taille-crayon.
 ar:ecole:hissa-ar-rasm | حِصَّةُ الرَّسْمِ | cours d'arts plastiques | n | A2 | ḥiṣṣa ar-rasm | - | أُحِبُّ حِصَّةَ الرَّسْمِ. | J'aime le cours d'arts plastiques.
 ar:ecole:qalam-samgh | قَلَمُ صَمْغٍ | bâton de colle | n | A2 | qalam ṣamgh | أَقْلَامُ صَمْغٍ | اِشْتَرَيْتُ قَلَمَ صَمْغٍ لِلْمَدْرَسَةِ. | J'ai acheté un bâton de colle pour l'école.
 ar:ecole:yawm-riyadi | يَوْمٌ رِيَاضِيٌّ | journée sportive | n | A2 | yawm riyāḍī | - | يُقَامُ الْيَوْمُ الرِّيَاضِيُّ فِي الرَّبِيعِ. | La journée sportive a lieu au printemps.
@@ -261,7 +261,7 @@ ar:ecole:mulzama | مُلْزَمَةٌ | polycopié, document distribué | n | 
 ar:ecole:lawh-qallab | لَوْحٌ قَلَّابٌ | tableau à feuilles | expr | B2 | lawḥ qallāb | - | كَتَبَ الْمُدَرِّبُ الْأَفْكَارَ عَلَى لَوْحٍ قَلَّابٍ. | Le formateur a écrit les idées sur un tableau à feuilles.
 ar:ecole:qaimat-al-maraji | قَائِمَةُ الْمَرَاجِعِ | bibliographie | n | C1 | qāʾimat al-marājiʿ | - | أَضَافَ الْبَاحِثُ قَائِمَةَ الْمَرَاجِعِ فِي آخِرِ الْكِتَابِ. | Le chercheur a ajouté la bibliographie à la fin du livre.
 ar:ecole:rais-al-jamia | رَئِيسُ الْجَامِعَةِ | président d'université | n | C1 | raʾīs al-jāmiʿa | - | أَلْقَى رَئِيسُ الْجَامِعَةِ كَلِمَةً فِي الْحَفْلِ. | Le président de l'université a prononcé un discours à la cérémonie.
-ar:ecole:at-taallum-mada-al-haya | التَّعَلُّمُ مَدَى الْحَيَاةِ | formation tout au long de la vie | n | C1 | at-taʿallum madā al-ḥayā | - | التَّعَلُّمُ مَدَى الْحَيَاةِ يُطَوِّرُ الْعَقْلَ. | Se former tout au long de la vie développe l'esprit.
+ar:ecole:at-taallum-mada-al-haya | التَّعَلُّمُ مَدَى الْحَيَاةِ | formation tout au long de la vie | n | C1 | at-taʿallum madā al-ḥayāh | - | التَّعَلُّمُ مَدَى الْحَيَاةِ يُطَوِّرُ الْعَقْلَ. | Se former tout au long de la vie développe l'esprit.
 ar:ecole:al-ulum-al-insaniyya | الْعُلُومُ الْإِنْسَانِيَّةُ | lettres et sciences humaines | n | C1 | al-ʿulūm al-insāniyya | - | يَدْرُسُ فِي كُلِّيَّةِ الْعُلُومِ الْإِنْسَانِيَّةِ. | Il étudie à la faculté des lettres et sciences humaines.
 ar:ecole:arif-as-saff | عَرِيفُ الصَّفِّ | chef de classe, élève responsable | n | C1 | ʿarīf aṣ-ṣaff | عُرَفَاءُ الصُّفُوفِ | اِخْتَارَ الْمُعَلِّمُ عَرِيفًا لِلصَّفِّ. | Le professeur a choisi un chef de classe.
 ar:ecole:utruha | أُطْرُوحَةٌ | thèse | n | C1 | uṭrūḥa | أَطَارِيحُ | نَاقَشَ الطَّالِبُ أُطْرُوحَتَهُ أَمَامَ اللَّجْنَةِ. | L'étudiant a soutenu sa thèse devant le jury.

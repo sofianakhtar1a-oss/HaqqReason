@@ -127,7 +127,7 @@ ar:sante:nawba-qalbiyya | نَوْبَةٌ قَلْبِيَّةٌ | crise cardia
 ar:sante:harq | حَرْقٌ | brûlure | n | B1 | ḥarq | حُرُوقٌ | أُصِيبَتْ يَدُهَا بِحَرْقٍ مِنَ الْمَاءِ السَّاخِنِ. | Sa main a été brûlée par l'eau chaude.
 ar:sante:sihha-nafsiyya | صِحَّةٌ نَفْسِيَّةٌ | santé mentale | n | B1 | ṣiḥḥa nafsiyya | - | الصِّحَّةُ النَّفْسِيَّةُ مُهِمَّةٌ كَالصِّحَّةِ الْجَسَدِيَّةِ. | La santé mentale est aussi importante que la santé physique.
 ar:sante:nizam-ghidhaiyy | نِظَامٌ غِذَائِيٌّ | régime alimentaire | n | B1 | niẓām ghidhāʾī | أَنْظِمَةٌ غِذَائِيَّةٌ | يَتَّبِعُ جَدِّي نِظَامًا غِذَائِيًّا مُتَوَازِنًا. | Mon grand-père suit un régime alimentaire équilibré.
-ar:sante:namat-haya | نَمَطُ حَيَاةٍ | mode de vie | n | B1 | namaṭ ḥayā | أَنْمَاطُ حَيَاةٍ | نَصَحَنِي الطَّبِيبُ بِتَغْيِيرِ نَمَطِ حَيَاتِي. | Le médecin m'a conseillé de changer de mode de vie.
+ar:sante:namat-haya | نَمَطُ حَيَاةٍ | mode de vie | n | B1 | namaṭ ḥayāh | أَنْمَاطُ حَيَاةٍ | نَصَحَنِي الطَّبِيبُ بِتَغْيِيرِ نَمَطِ حَيَاتِي. | Le médecin m'a conseillé de changer de mode de vie.
 ar:sante:adasat-lasiqa | عَدَسَاتٌ لَاصِقَةٌ | lentilles de contact | n | B1 | ʿadasāt lāṣiqa | - | تَضَعُ أُخْتِي عَدَسَاتٍ لَاصِقَةً بَدَلَ النَّظَّارَةِ. | Ma sœur met des lentilles de contact au lieu de lunettes.
 ar:sante:ukkaz | عُكَّازٌ | béquille, canne | n | B1 | ʿukkāz | عَكَاكِيزُ | يَمْشِي جَدِّي مُعْتَمِدًا عَلَى عُكَّازٍ. | Mon grand-père marche en s'appuyant sur une canne.
 ar:sante:muaq | مُعَاقٌ | handicapé | adj | B1 | muʿāq | مُعَاقَةٌ · مُعَاقُونَ | يَحْتَاجُ الْمُعَاقُ إِلَى مَمَرٍّ خَاصٍّ فِي الْمَبْنَى. | La personne handicapée a besoin d'un passage spécial dans le bâtiment.
@@ -327,7 +327,7 @@ ar:sante:duwar-al-murtafaat | دُوَارُ الْمُرْتَفَعَاتِ | 
 ar:sante:taskin-al-alam | تَسْكِينُ الْأَلَمِ | soulagement de la douleur | n | B2 | taskīn al-alam | - | يُسَاعِدُ هٰذَا الدَّوَاءُ عَلَى تَسْكِينِ الْأَلَمِ. | Ce médicament aide à soulager la douleur.
 ar:sante:habbat-harr | هَبَّةُ حَرٍّ | bouffée de chaleur | n | B2 | habbat ḥarr | هَبَّاتُ حَرٍّ | شَعَرَتِ الْمَرْأَةُ بِهَبَّةِ حَرٍّ فَجْأَةً. | La femme a ressenti soudain une bouffée de chaleur.
 ar:sante:araq-barid | عَرَقٌ بَارِدٌ | sueurs froides | n | B2 | ʿaraq bārid | - | سَالَ عَرَقٌ بَارِدٌ عَلَى جَبِينِهِ. | Des sueurs froides ont coulé sur son front.
-ar:sante:muhaddid-li-al-haya | مُهَدِّدٌ لِلْحَيَاةِ | qui met la vie en danger, potentiellement mortel | adj | B2 | muhaddid li al-ḥayā | - | إِصَابَتُهُ خَطِيرَةٌ وَمُهَدِّدَةٌ لِلْحَيَاةِ. | Sa blessure est grave et met sa vie en danger.
+ar:sante:muhaddid-li-al-haya | مُهَدِّدٌ لِلْحَيَاةِ | qui met la vie en danger, potentiellement mortel | adj | B2 | muhaddid lil-ḥayāh | - | إِصَابَتُهُ خَطِيرَةٌ وَمُهَدِّدَةٌ لِلْحَيَاةِ. | Sa blessure est grave et met sa vie en danger.
 ar:sante:ghayr-mulim | غَيْرُ مُؤْلِمٍ | indolore, sans douleur | adj | B2 | ghayr muʾlim | - | التَّطْعِيمُ غَيْرُ مُؤْلِمٍ لِلْأَطْفَالِ. | La vaccination est indolore pour les enfants.
 ar:sante:bi-la-mawid | بِلَا مَوْعِدٍ | sans rendez-vous | adv | B2 | bi lā mawʿid | - | يَسْتَقْبِلُ الطَّبِيبُ الْمَرْضَى بِلَا مَوْعِدٍ. | Le médecin reçoit les malades sans rendez-vous.
 ar:sante:irtafaat-hararatuh | اِرْتَفَعَتْ حَرَارَتُهُ | avoir de la fièvre, voir sa température monter | expr | B2 | irtafaʿat ḥarāratuh | - | اِرْتَفَعَتْ حَرَارَةُ الطِّفْلِ لَيْلًا. | L'enfant a eu de la fièvre dans la nuit.
@@ -460,7 +460,7 @@ ar:sante:talathama | تَلَعْثَمَ | bégayer, balbutier | v | C1 | tala�
 ar:sante:mudadd-al-iktiab | مُضَادُّ الِاكْتِئَابِ | antidépresseur | n | C1 | muḍādd al-iktiʾāb | مُضَادَّاتُ الِاكْتِئَابِ | يَأْخُذُ مُضَادَّ الِاكْتِئَابِ كُلَّ صَبَاحٍ. | Il prend un antidépresseur chaque matin.
 ar:sante:masru | مَصْرُوعٌ | épileptique | adj | C1 | maṣrūʿ | مَصْرُوعَةٌ · مَصْرُوعُونَ | عَالَجَ الطَّبِيبُ شَابًّا مَصْرُوعًا. | Le médecin a soigné un jeune homme épileptique.
 ar:sante:khalal | خَلَلٌ | anomalie, dysfonctionnement | n | C1 | khalal | اِخْتِلَالَاتٌ | أَظْهَرَ الْفَحْصُ خَلَلًا فِي وَظَائِفِ الْكُلْيَةِ. | L'examen a montré une anomalie du fonctionnement du rein.
-ar:sante:munqidh-li-al-haya | مُنْقِذٌ لِلْحَيَاةِ | qui sauve des vies | adj | C1 | munqidh li al-ḥayā | - | قَدَّمَ الْمُسْعِفُ إِسْعَافًا مُنْقِذًا لِلْحَيَاةِ. | Le secouriste a donné des soins qui sauvent la vie.
+ar:sante:munqidh-li-al-haya | مُنْقِذٌ لِلْحَيَاةِ | qui sauve des vies | adj | C1 | munqidh lil-ḥayāh | - | قَدَّمَ الْمُسْعِفُ إِسْعَافًا مُنْقِذًا لِلْحَيَاةِ. | Le secouriste a donné des soins qui sauvent la vie.
 ar:sante:khadar | خَدَرٌ | engourdissement | n | C1 | khadar | - | أَشْعُرُ بِخَدَرٍ فِي أَصَابِعِي. | Je ressens un engourdissement dans les doigts.
 ar:sante:jurh-ghair | جُرْحٌ غَائِرٌ | entaille profonde, plaie profonde | n | C1 | jurḥ ghāʾir | جُرُوحٌ غَائِرَةٌ | أُصِيبَ الرَّجُلُ بِجُرْحٍ غَائِرٍ فِي سَاقِهِ. | L'homme a eu une entaille profonde à la jambe.
 ar:sante:hurqat-al-maida | حُرْقَةُ الْمَعِدَةِ | brûlures d'estomac | n | C1 | ḥurqat al-maʿida | - | أُعَانِي مِنْ حُرْقَةِ الْمَعِدَةِ بَعْدَ الْأَكْلِ. | Je souffre de brûlures d'estomac après les repas.
