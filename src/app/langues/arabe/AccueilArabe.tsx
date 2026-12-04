@@ -64,7 +64,7 @@ export function AccueilArabe({ lancer, aller }: Props) {
           <p className="lg-mdj-api">
             <span>{mot.api}</span>
             <span>{mot.nature}</span>
-            <Ecouter texte={mot.en} libelle={mot.api} petit />
+            <Ecouter texte={mot.en} libelle={mot.api} translit={mot.api} petit />
           </p>
           <p className="lg-mdj-fr">{mot.fr}</p>
           {mot.formes && (

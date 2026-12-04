@@ -706,4 +706,134 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
   ok(`lecture : ${ETAPES_LECTURE.length} étapes, l'article après une particule, « Lis tout seul » de 2 à 5 lettres et plus`);
 }
 
+/* ---------- Tout ce que la voix reçoit est vocalisé en entier ---------- */
+{
+  // La voix du téléphone lit mal l'arabe sans voyelles : une consonne nue, elle la devine (souvent mal) ;
+  // une lettre seule, elle en dit le nom (« bāʾ » pour ب). Chaque texte que l'application peut lui envoyer,
+  // passé par le même chemin que parler(), doit lui arriver entièrement vocalisé, en écriture usuelle.
+  const { readdirSync } = await import("node:fs");
+  const { grille, SORTES_SYLLABES } = await import("../src/lib/langues/arabe/syllabes");
+  const { ETAPES_LECTURE } = await import("../src/lib/langues/arabe/lecture");
+  const { MOTS } = await import("../src/lib/langues/arabe/jeux-lettres");
+  const { personnesDe } = await import("../src/lib/langues/arabe/conjugaison");
+  type Options = Parameters<typeof texteArabeDit>[1];
+  const textes: { ou: string; t: string; o?: Options }[] = [];
+  const dire = (ou: string, t: string | undefined, o?: Options) => {
+    if (t && /[ء-ي]/.test(t)) textes.push({ ou, t, o });
+  };
+  const VOYELLES = ["َ", "ِ", "ُ"];
+  for (const e of TOUTES_LES_ENTREES_AR) {
+    dire("vocabulaire", e.en, { translit: e.api });
+    dire("Lis tout seul", e.en, { lecture: "complet" });
+    dire("exemple du vocabulaire", e.exEn);
+  }
+  for (const l of LETTRES) {
+    dire("nom de lettre", l.nom, { lecture: "pause" });
+    for (const x of l.exemples) dire("exemple de lettre", x.ar, { translit: x.translit });
+    // La lettre et sa voyelle (بَ بِ بُ), comme le disent la bouche, « Prononcer juste » et « Écrire ».
+    if (l.id !== "alif" && l.id !== "hamza") for (const v of VOYELLES) dire("lettre et voyelle", l.lettre + v, { lecture: "complet" });
+  }
+  for (const s of SIGNES) {
+    dire("signe", s.dit ?? s.montre, s.dit ? undefined : { lecture: "complet" });
+    for (const x of s.exemples) dire("exemple de signe", x.ar, { translit: x.translit });
+  }
+  for (const p of PAIRES) for (const m of p.mots) dire("paire", m.ar, { translit: m.translit });
+  for (const so of SORTES_SYLLABES)
+    for (const li of grille(so.id)) {
+      dire("ligne de syllabes", li.cellules.map((c) => c.ar).join(" "), { lecture: "complet" });
+      for (const c of li.cellules) dire("syllabe", c.ar, { lecture: "complet" });
+    }
+  for (const p of Object.values(BIEN_PRONONCER)) dire("son seul", p.sonSeul, { lecture: "complet" });
+  let graine = 11;
+  const h = () => ((graine = (graine * 48271) % 2147483647) / 2147483647);
+  for (const e of ETAPES_LECTURE) {
+    for (const b of e.blocs) for (const x of b.exemples ?? []) dire("exemple de lecture", x, { lecture: x.includes(" ") ? "phrase" : "complet" });
+    for (const x of e.items(TOUTES_LES_ENTREES_AR, h)) dire("à lire", x, { lecture: "complet" });
+  }
+  for (const m of MOTS) dire("jeu de lettres", m.ar, { lecture: "complet" });
+  for (const f of FAMILLES_SYMBOLES) for (const s of f.symboles) if (s.ex) dire("symbole", s.ex.ar, { translit: s.ex.tr });
+  for (const v of VERBES)
+    for (const t of tempsDe(v))
+      for (const p of personnesDe(t)) {
+        const f = conjuguer(v, t, p.id);
+        dire("conjugueur", `${f.particule ? `${f.particule} ` : ""}${ecrite(f)}`, { lecture: "complet" });
+      }
+  for (const s of SECTIONS_AR)
+    for (const l of s.lecons) {
+      // Comme l'écoute du cours : sans les codes de couleur ([r:كَتَبْ][t:تُ] → كَتَبْتُ).
+      const c = await chargerCours(s.id, l);
+      const sansCouleurs = (p: string) => p.replace(/\[[a-z]:([^\]]*)\]/g, "$1");
+      for (const f of c?.forme ?? []) dire("cours", sansCouleurs(f.exemple));
+      for (const u of c?.usages ?? []) dire("cours", sansCouleurs(u.en));
+      for (const p of c?.pieges ?? []) dire("cours", sansCouleurs(p.juste));
+    }
+  const dossier = "src/lib/langues/arabe/comprendre/";
+  for (const f of readdirSync(`${dossier}textes`).filter((x) => x.startsWith("tx-"))) {
+    const d = JSON.parse(readFileSync(`${dossier}textes/${f}`, "utf8")) as { phrases?: { ar: string }[] };
+    for (const p of d.phrases ?? []) dire("comprendre", p.ar);
+    dire("comprendre, tout le texte", (d.phrases ?? []).map((p) => p.ar).join(" "));
+  }
+  for (const r of JSON.parse(readFileSync(`${dossier}racines.json`, "utf8")) as { m: [string][] }[]) for (const [ar] of r.m) dire("famille de mots", ar, { lecture: "complet" });
+  for (const niveau of ["A1", "A2", "B1", "B2", "C1", "C2"])
+    for (const x of JSON.parse(readFileSync(`donnees/langues/arabe/dictees/${niveau}.json`, "utf8")) as { phrases: [string, string][] }[]) for (const [ar] of x.phrases) dire("dictée", ar);
+  for (const f of readdirSync("donnees/langues/arabe/histoires"))
+    JSON.parse(readFileSync(`donnees/langues/arabe/histoires/${f}`, "utf8"), (_, v) => {
+      // Les phrases, les mots touchés et leur forme de base ; pas les sens en français qui citent une lettre.
+      if (typeof v === "string" && /[ء-ي]/.test(v) && !/[A-Za-zÀ-ÿ]/.test(v)) dire("histoire", v);
+      return v;
+    });
+  const pont = JSON.parse(readFileSync("src/lib/langues/arabe/coran/pont.json", "utf8")) as { paliers: Record<string, { t: string; f?: string; p: string }[]> };
+  for (const id of ["mots", "eclairs", "trains"]) for (const e of pont.paliers[id]) dire("mot du Coran", e.t, { translit: e.f });
+  for (const id of ["liaisons", "formules"]) for (const e of pont.paliers[id]) dire("passage du Coran", e.t, { translit: e.p });
+
+  // Ce que la voix reçoit : des lettres de l'arabe usuel, et chacune avec son signe, sauf celles qui
+  // n'en prennent pas (l'alif, la ة et la ى finales, le و après ḍamma, le ي après kasra, le lām solaire).
+  const VOYELLE = /[ً-ِ]/;
+  const SIGNE = /[ً-ْ]/;
+  function malDit(dit: string): string[] {
+    const p: string[] = [];
+    if (/[ـٰٱۖ-ࣰۭ-ࣳ]/.test(dit)) p.push("écriture du muṣḥaf");
+    if (/[ٲ-ەۮ-ۿݐ-ݿﭐ-﷿ﹰ-﻿]/.test(dit)) p.push("lettre hors de l'arabe usuel");
+    if (/[A-Za-zÀ-ÿ]/.test(dit)) p.push("lettres latines lues par la voix arabe");
+    for (const brut of dit.split(/\s+/)) {
+      const mot = brut.replace(/[^ء-ْ]/g, "");
+      if (!mot) continue;
+      const g: { l: string; m: string }[] = [];
+      for (const c of mot) {
+        if (c <= "ي") g.push({ l: c, m: "" });
+        else if (g.length) g[g.length - 1].m += c;
+      }
+      if (g.length === 1 && !VOYELLE.test(g[0].m)) p.push(`lettre seule sans voyelle : ${mot}`);
+      g.forEach((x, i) => {
+        if (SIGNE.test(x.m)) return;
+        const avant = g[i - 1];
+        const apres = g[i + 1];
+        const fin = i === g.length - 1;
+        if ("اآ".includes(x.l)) return;
+        if (x.l === "ى") {
+          if (!fin || (avant && !/[ًَ]/.test(avant.m))) p.push(`ى pour un yāʾ : ${mot}`);
+          return;
+        }
+        if (x.l === "ة" && fin) return;
+        if (x.l === "و" && avant?.m.includes("ُ")) return;
+        if (x.l === "ي" && avant?.m.includes("ِ")) return;
+        if (x.l === "ل" && apres?.m.includes("ّ") && avant && "ال".includes(avant.l)) return;
+        p.push(`consonne sans signe : ${mot}`);
+      });
+    }
+    return p;
+  }
+  const fautes: string[] = [];
+  for (const x of textes) for (const f of malDit(texteArabeDit(x.t, x.o).normalize("NFC"))) fautes.push(`${x.ou} | ${x.t.slice(0, 50)} | ${f}`);
+  assert.equal(fautes.length, 0, `${fautes.length} texte(s) mal vocalisé(s) pour la voix :\n${fautes.slice(0, 15).join("\n")}`);
+  // Les signes qui ne se disent pas seuls passent par un mot ; une lettre seule garde sa voyelle.
+  for (const s of SIGNES) assert.equal(malDit(texteArabeDit(s.dit ?? s.montre, s.dit ? undefined : { lecture: "complet" })).length, 0, s.id);
+  assert.equal(versLaVoix("عِندَ", "complet"), "عِنْدَ");
+  assert.equal(versLaVoix("بْ", "complet"), "أَبْ");
+  assert.equal(texteArabeDit("الشَّمْسُ (ash-shams)"), texteArabeDit("الشَّمْسُ"));
+  assert.equal(texteArabeDit("قَالَ (الْوَلَدُ)", { lecture: "complet" }), "قَالَ (الْوَلَدُ)");
+  assert.equal(versLaVoix("فِى ٱلْأَرْضِ", "phrase"), "فِي الْأَرْضْ");
+  ok(`voix : ${textes.length} textes, tous entièrement vocalisés avant d'être lus (consonnes, lettres seules, ى et écriture du muṣḥaf)`);
+}
+
 console.log("\nTout est bon.");

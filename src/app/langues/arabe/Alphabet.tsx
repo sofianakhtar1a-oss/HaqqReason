@@ -467,7 +467,7 @@ function FicheSigne({ id, onOuvrir }: { id: string; onOuvrir: Ouvrir }) {
             Son : <strong>{s.son}</strong>
           </p>
           <div className="ar-ecoutes">
-            <Ecouter texte={s.montre} libelle="Écouter" lecture="complet" />
+            <Ecouter texte={s.dit ?? s.montre} libelle="Écouter" lecture={s.dit ? undefined : "complet"} />
           </div>
         </div>
       </header>

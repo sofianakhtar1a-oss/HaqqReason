@@ -348,7 +348,52 @@ const chaddaDabord = (s: string) => s.replace(/([\u064B-\u0650\u0652]+)\u0651/g,
 
 /** Le texte tel que la voix doit le lire, pour qu'elle dise l'arabe littéraire écrit, et rien d'autre. */
 export function versLaVoix(texte: string, facon: FaconDeLire): string {
-  return chaddaDabord(lireSelon(ecritureUsuelle(texte), facon));
+  return chaddaDabord(vocalisationComplete(lireSelon(ecritureUsuelle(texte), facon)));
+}
+
+/**
+ * La dernière main avant la voix : chaque lettre porte son signe, car une voix lit mal une consonne
+ * sans voyelle ni soukoun. Le muṣḥaf en laisse devant une lettre qui l'absorbe (أَنتَ, لَكُم) et
+ * les mots d'emprunt finissent souvent sans soukoun (بُولِينْغ) : la lettre reçoit un soukoun, ou une
+ * fatha devant l'alif qui l'allonge (لا). Le yāʾ écrit sans points (فِى, ٱلَّذِى, رَبِّىَ) redevient
+ * un yāʾ ; le ى qui porte un « ā » au milieu du mot (أَتَىٰكَ) redevient un alif. Restent sans signe,
+ * comme il se doit : l'alif, le wāw et le yāʾ qui allongent, la tāʾ marbūṭa de la pause, le lām de
+ * l'article devant une lettre solaire (الشَّمْسُ, لِلنَّاسِ).
+ */
+export function vocalisationComplete(texte: string): string {
+  return texte
+    .split(/(\s+)/)
+    .map((mot) => {
+      if (!/[\u0621-\u064A]/.test(mot)) return mot;
+      const tete = (mot.match(/^[^\u0621-\u064A]+/) ?? [""])[0];
+      const queue = (mot.slice(tete.length).match(/[^\u0621-\u0652\u0670]+$/) ?? [""])[0];
+      const g = enGrappes(mot.slice(tete.length, mot.length - queue.length));
+      const signe = (x: Grappe | undefined) => !!x && /[\u064B-\u0652]/.test(x.m);
+      for (let i = 0; i < g.length; i++) {
+        const x = g[i];
+        const avant = g[i - 1];
+        const apres = g[i + 1];
+        if (!estLettre(x.l)) continue;
+        if (x.l === "ى") {
+          if (signe(x)) x.l = "ي";
+          else if (avant?.m.includes("\u0650")) x.l = "ي";
+          else if (i < g.length - 1 && avant?.m.includes("\u064E")) x.l = "ا";
+          continue;
+        }
+        if (signe(x) || "اآٱ".includes(x.l)) continue;
+        if (x.l === "ة" && i === g.length - 1) continue;
+        if (x.l === "و" && avant?.m.includes("\u064F")) continue;
+        if (x.l === "ي" && avant?.m.includes("\u0650")) continue;
+        // Le lām de l'article devant une lettre solaire chaddée ne se dit pas.
+        if (x.l === "ل" && apres?.m.includes(CHADDA) && avant && "اٱل".includes(avant.l)) continue;
+        // Devant l'alif qui allonge, la lettre porte une fatha ; ailleurs, un soukoun.
+        x.m += apres?.l === "ا" && !signe(apres) ? "\u064E" : SOUKOUN;
+      }
+      // Une lettre seule ne doit jamais rester nue : la voix dirait son nom. آ seul se dit « ʾā ».
+      const corps = g.length === 1 && g[0].l === "آ" && !g[0].m ? "أَا" : texteDe(g);
+      return tete + corps + queue;
+    })
+    .join("");
 }
 
 function lireSelon(texte: string, facon: FaconDeLire): string {
@@ -437,6 +482,12 @@ export function voixPour(langue: string): boolean {
 const ARABE = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
 
 /**
+ * Une translitt\u00E9ration ou une note en lettres latines entre parenth\u00E8ses (\u0627\u0644\u0634\u064E\u0651\u0645\u0652\u0633\u064F (ash-shams)) ne se
+ * lit pas avec la voix arabe, qui l'\u00E9pellerait de travers : elle reste \u00E0 l'\u00E9cran, la voix dit l'arabe.
+ */
+export const sansLatin = (texte: string) => texte.replace(/\s*\((?=[^()]*[A-Za-z\u00C0-\u00FF])[^()\u0600-\u06FF]*\)/g, "");
+
+/**
  * Prononce un texte (anglais par défaut ; un texte écrit en lettres arabes se lit avec une voix arabe).
  * Renvoie une promesse résolue à la fin (ou tout de suite si impossible).
  */
@@ -445,7 +496,8 @@ const ARABE = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEF
  * on la montre (selonTranslit), sinon à la pause (الْآنَ « al-ān ») ; plusieurs mots, comme une phrase lue
  * d'un trait ; les syllabes et les exercices de lecture demandent « complet ».
  */
-export function texteArabeDit(texte: string, options?: { lecture?: FaconDeLire; translit?: string }): string {
+export function texteArabeDit(brut: string, options?: { lecture?: FaconDeLire; translit?: string }): string {
+  const texte = sansLatin(brut);
   const guide = !options?.lecture && options?.translit ? selonTranslit(texte, options.translit) : { texte, lecture: options?.lecture };
   const mots = texte.split(/\s+/).filter((m) => [...m].some(estLettre)).length;
   return versLaVoix(guide.texte, guide.lecture ?? (mots > 1 ? "phrase" : "pause"));
