@@ -3669,3 +3669,274 @@
     animation: ar-lec-non 0.35s ease;
   }
 }
+
+/* =====================================================================
+   Les symboles de la translittération (alphabet/symboles)
+   ===================================================================== */
+.ar-symboles {
+  display: grid;
+  gap: 1.25rem;
+}
+.ar-sy-cles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ar-sy-cles li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+.ar-sy-cle-signe {
+  flex-shrink: 0;
+  min-width: 2.6rem;
+  font-family: var(--lg-police);
+  font-size: 1.6rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--or);
+}
+.ar-sy-sommaire {
+  display: flex;
+  gap: 0.4rem;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+  scrollbar-width: thin;
+}
+.ar-sy-puce {
+  flex-shrink: 0;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  font-size: 0.85rem;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.ar-sy-puce:hover,
+.ar-sy-puce[aria-pressed="true"] {
+  border-color: var(--or);
+  background: color-mix(in srgb, var(--or) 12%, var(--surface));
+}
+.ar-sy-famille {
+  display: grid;
+  gap: 0.6rem;
+  scroll-margin-top: 5rem;
+}
+.ar-sy-idee {
+  margin: 0;
+  color: var(--encre-douce);
+}
+.ar-sy-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ar-sy-fiche {
+  display: grid;
+  align-content: start;
+  gap: 0.55rem;
+  padding: 0.95rem 1rem;
+  border-radius: 1.1rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+}
+.ar-sy-fiche-tete {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.75rem;
+}
+.ar-sy-symbole {
+  min-width: 2.8rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 0.8rem;
+  background: color-mix(in srgb, var(--or) 14%, transparent);
+  font-family: var(--lg-police);
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  color: var(--encre);
+}
+.ar-sy-arabe {
+  font-size: 2rem;
+  line-height: 1.4;
+}
+.ar-sy-nom {
+  font-size: 0.85rem;
+  color: var(--encre-douce);
+}
+.ar-sy-son {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+.ar-sy-exemple {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.6rem;
+  margin: 0;
+  font-size: 0.9rem;
+}
+.ar-sy-exemple-ar {
+  font-size: 1.4rem;
+}
+.ar-sy-piege {
+  display: flex;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0.5rem 0.65rem;
+  border-radius: 0.75rem;
+  background: color-mix(in srgb, var(--lec-a) 9%, transparent);
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+.ar-sy-piege svg {
+  margin-top: 0.1rem;
+  color: var(--lec-a);
+}
+.ar-sy-lettres {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(5.2rem, 1fr));
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ar-sy-lettres li {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 0.1rem;
+  padding: 0.5rem 0.35rem;
+  border-radius: 0.9rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  text-align: center;
+}
+.ar-sy-lettre-ar {
+  font-size: 1.9rem;
+  line-height: 1.45;
+}
+.ar-sy-lettre-s {
+  font-family: var(--lg-police);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--or);
+}
+.ar-sy-lettre-note {
+  font-size: 0.7rem;
+  line-height: 1.25;
+  color: var(--encre-douce);
+}
+.ar-sy-decodeur {
+  display: grid;
+  gap: 0.65rem;
+  padding: 1rem;
+  border-radius: 1.25rem;
+  border: 1px solid color-mix(in srgb, var(--or) 45%, var(--trait));
+  background:
+    radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--or) 12%, transparent), transparent 55%),
+    var(--surface);
+}
+.ar-sy-decodeur .lg-sous-titre {
+  margin: 0;
+}
+.ar-sy-decodeur > p {
+  margin: 0;
+}
+.ar-sy-champ input {
+  width: 100%;
+  padding: 0.7rem 0.9rem;
+  border-radius: 0.9rem;
+  border: 1px solid var(--trait);
+  background: var(--fond, transparent);
+  color: var(--encre);
+  font-family: var(--lg-police);
+  font-size: 1.15rem;
+}
+.ar-sy-champ input:focus-visible {
+  outline: 2px solid var(--or);
+  outline-offset: 2px;
+}
+.ar-sy-clavier,
+.ar-sy-exemples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.ar-sy-clavier button {
+  min-width: 2.4rem;
+  min-height: 2.4rem;
+  border-radius: 0.7rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  font-family: var(--lg-police);
+  font-size: 1.1rem;
+}
+.ar-sy-clavier button:hover {
+  border-color: var(--or);
+}
+.ar-sy-jetons {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ar-sy-jetons li {
+  display: grid;
+  grid-template-columns: 3.2rem 2.4rem 1fr;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.45rem 0.6rem;
+  border-radius: 0.8rem;
+  background: color-mix(in srgb, var(--encre) 4%, transparent);
+}
+.ar-sy-jetons li[data-sorte="inconnu"] {
+  background: color-mix(in srgb, var(--lec-a) 10%, transparent);
+}
+.ar-sy-jeton {
+  font-family: var(--lg-police);
+  font-size: 1.3rem;
+  font-weight: 600;
+  text-align: center;
+}
+.ar-sy-jeton-ar {
+  font-size: 1.5rem;
+  text-align: center;
+}
+.ar-sy-jeton-note {
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+.ar-sy-voir {
+  white-space: nowrap;
+  color: var(--or);
+}
+.ar-sy-montre {
+  margin: 0.5rem 0 1rem;
+  font-family: var(--lg-police);
+  font-size: 2.2rem;
+  font-weight: 600;
+  text-align: center;
+}
+.ar-sy-quiz .ar-lec-etoiles {
+  flex-shrink: 0;
+}

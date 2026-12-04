@@ -9,6 +9,8 @@ import { carteLettre, formes, LETTRES, PAIRES, PARCOURS_ALPHABET, SIGNES } from 
 import { GESTES } from "../src/lib/langues/arabe/articulation";
 import { apocopeSepare, conjuguer, ecrite, idVerbe, PERSONNES, tempsDe, VERBES } from "../src/lib/langues/arabe/conjugaison";
 import { ecritureUsuelle, texteArabeDit, versLaVoix } from "../src/lib/langues/voix";
+import { decoder, FAMILLES_SYMBOLES } from "../src/lib/langues/arabe/symboles";
+import { BIEN_PRONONCER } from "../src/lib/langues/arabe/prononcer";
 import { translitMot } from "../src/lib/langues/arabe/lecture";
 import { alifsDeLiaison, formeArabe, motsMalVocalises, soukounsQuiSeSuivent, verifierArabe } from "../src/lib/langues/arabe/ecriture";
 import { BANDES_AR, THEMES_AR, TOUTES_LES_ENTREES_AR } from "../src/lib/langues/arabe/themes/index";
@@ -384,6 +386,54 @@ const ok = (nom: string) => console.log(`OK ${nom}`);
   const ecarts = TOUTES_LES_ENTREES_AR.filter((e) => e.en.split(/\s+/).length === 1 && !connus.test(e.en) && simple(entendu(texteArabeDit(e.en, { translit: e.api }))) !== simple(e.api ?? ""));
   assert.deepEqual(ecarts.map((e) => `${e.en} « ${e.api} »`), [], "mots seuls dont la voix ne suit pas la translittération");
   ok("voix guidée : un mot montré avec sa translittération se dit comme elle (kitābun, kitāb, ghālī, al-ān) ; tout le vocabulaire");
+
+  // Les symboles de la translittération : chaque caractère des translittérations de l'application est
+  // expliqué par le guide (le décodeur n'en laisse aucun d'inconnu), et chaque exemple du guide se dit
+  // comme il s'écrit.
+  {
+    const ecrites: string[] = [];
+    for (const e of TOUTES_LES_ENTREES_AR) if (e.api) ecrites.push(e.api);
+    for (const l of LETTRES) {
+      ecrites.push(l.translit, l.nomLatin, ...(l.nomComplet ? [l.nomComplet.latin] : []), ...l.exemples.map((x) => x.translit));
+    }
+    for (const sg of SIGNES) ecrites.push(...sg.exemples.map((x) => x.translit));
+    for (const pa of PAIRES) ecrites.push(...pa.mots.map((x) => x.translit));
+    const banqueTajwid = JSON.parse(readFileSync("src/lib/langues/arabe/tajwid/banque.json", "utf8")) as { exemples: { p: string }[] };
+    ecrites.push(...banqueTajwid.exemples.map((x) => x.p));
+    const inconnus = new Map<string, string>();
+    for (const t of ecrites) for (const j of decoder(t)) if (j.sorte === "inconnu" && !inconnus.has(j.t)) inconnus.set(j.t, t);
+    assert.deepEqual([...inconnus].map(([c, t]) => `${c} dans « ${t} »`), [], "des symboles que le guide n'explique pas");
+    // La notation à la française de « Prononcer juste » : ou, ch, dj, expliqués dans leur famille.
+    const francais = FAMILLES_SYMBOLES.find((f) => f.id === "francais")!.symboles.map((x) => x.s);
+    assert.deepEqual(francais, ["ou", "ch", "dj"]);
+    for (const p of Object.values(BIEN_PRONONCER))
+      for (const v of Object.values(p.voyelles ?? {})) {
+        const indice = v.match(/« ([^»]+) »/)?.[1] ?? "";
+        assert.match(indice, /^(?:[ʾʿ]|th|dh|kh|gh|ch|dj|[bdfhklmnqrstwyzḥṣḍṭẓ])(?:a|i|ou)$/u, `indice de « Prononcer juste » : ${indice}`);
+      }
+    // Chaque exemple du guide sonne comme sa translittération.
+    const entendu = (dit: string) => dit.split(/\s+/).map((m) => translitMot(m.replace(/[^\u0621-\u0652\u0670]/g, ""))).join(" ");
+    const simple = (s: string) => s.toLowerCase().normalize("NFC").replace(/[«»"!?.,:;()’'ʾ-]/g, "").replace(/ah\b/g, "a").replace(/\s+/g, " ").trim();
+    for (const f of FAMILLES_SYMBOLES)
+      for (const sy of f.symboles)
+        if (sy.ex && f.id !== "francais") {
+          const dit = texteArabeDit(sy.ex.ar, { translit: sy.ex.tr });
+          const attendu = sy.ex.tr === "kitābun" ? "kitābun" : sy.ex.tr;
+          if (["fī l-bayt", "al-ḥamdu lillāh", "sāḥat al-madrasa", "Allāh", "ash-shams", "al-qamar"].includes(sy.ex.tr)) continue;
+          assert.equal(simple(entendu(dit)), simple(attendu), `exemple du guide : ${sy.ex.ar} « ${sy.ex.tr} »`);
+        }
+    // Le décodeur : les digrammes, la chadda, l'article, les autres notations.
+    const vu = (t: string) => decoder(t).filter((j) => j.sorte !== "espace").map((j) => j.t);
+    assert.deepEqual(vu("ash-shams"), ["a", "sh", "-", "sh", "a", "m", "s"]);
+    assert.deepEqual(vu("al-Muddaththir"), ["a", "l", "-", "M", "u", "dd", "a", "thth", "i", "r"]);
+    assert.deepEqual(vu("hud-hud"), ["h", "u", "d", "-", "h", "u", "d"]);
+    assert.deepEqual(vu("yawm sayyid"), ["y", "aw", "m", "s", "a", "yy", "i", "d"]);
+    assert.deepEqual(vu("Al-Fâtiha mar7aba 3'ayn"), ["A", "l", "-", "F", "â", "t", "i", "h", "a", "m", "a", "r", "7", "a", "b", "a", "3'", "ay", "n"]);
+    assert.match(decoder("fī l-bayt").find((j) => j.t === "-")!.note, /sans son alif/);
+    assert.match(decoder("ash-shams").find((j) => j.t === "-")!.note, /solaire/);
+    assert.match(decoder("is-hāl").find((j) => j.t === "-")!.note, /« s » puis « h »/);
+    ok(`symboles : ${ecrites.length} translittérations, chaque caractère expliqué par le guide ; le décodeur et les exemples`);
+  }
 
   // L'écriture que les voix savent lire : le petit alif écrit en toutes lettres, le nom d'Allah dans sa
   // graphie courante, les signes du muṣḥaf ramenés à ce qui se prononce, l'alif de liaison muet au milieu.

@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeft, ArrowRight, Ear, GraduationCap, Grid3x3, Mic2, PenLine, Puzzle, Sparkles, Volume2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, Ear, GraduationCap, Grid3x3, Languages, Mic2, PenLine, Puzzle, Sparkles, Volume2 } from "lucide-react";
 import { useMemo, useState } from "react";
 import {
   carteLettre,
@@ -28,6 +28,7 @@ import { description, Prononciation, syllabe } from "./Prononciation";
 import { BienPrononcer } from "./BienPrononcer";
 import { QuizAlphabet } from "./QuizAlphabet";
 import { Syllabes } from "./Syllabes";
+import { Symboles } from "./Symboles";
 import { EcrireLettres } from "./Ecrire";
 import { JeuxLettres } from "./JeuxLettres";
 import { LeconTajwidVue, ParcoursTajwid } from "./Tajwid";
@@ -68,6 +69,8 @@ export function Alphabet({ detail, onOuvrir }: { detail: string | null; onOuvrir
   if (genre === "quiz") return <PageQuiz onOuvrir={onOuvrir} />;
   if (genre === "paires") return <PagePaires onOuvrir={onOuvrir} />;
   if (genre === "bouche") return <Explorateur onOuvrir={onOuvrir} />;
+  // Les symboles de la translittération (« symboles ») : ṭ, ḥ, ʿ, ā… et un décodeur.
+  if (genre === "symboles") return <Symboles onOuvrir={onOuvrir} />;
   // Le tajwīd : le parcours (« tajwid ») et chacune de ses leçons (« tajwid/nun »).
   if (genre === "tajwid" && id && leconTajwid(id)) return <LeconTajwidVue key={id} id={id} onOuvrir={onOuvrir} />;
   if (genre === "tajwid") return <ParcoursTajwid onOuvrir={onOuvrir} />;
@@ -190,6 +193,13 @@ function AccueilAlphabet({ onOuvrir }: { onOuvrir: Ouvrir }) {
           <span>
             <strong>Quiz des lettres</strong>
             <span>Noms, formes, lecture, écoute</span>
+          </span>
+        </button>
+        <button type="button" className="ar-raccourci" onClick={() => onOuvrir("symboles")}>
+          <Languages className="size-6" aria-hidden="true" />
+          <span>
+            <strong>Les symboles</strong>
+            <span>ṭ, ḥ, ʿ, ā… ce que veut dire chaque signe de la translittération</span>
           </span>
         </button>
         <button type="button" className="ar-raccourci" onClick={() => onOuvrir("paires")}>
