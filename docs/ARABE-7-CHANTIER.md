@@ -33,8 +33,9 @@ façon exhaustive, tous les symboles de la translittération (le point sous le t
 - [x] Les sourates courtes entières et la page du muṣḥaf : lecteur (titre et basmala des sourates, ۞,
   ۩, signes d'arrêt, numéros), récitateur qui suit le texte, couleurs du tajwīd, verset par verset,
   lecture sous les mots, chronomètre, miroir, note ; carte des 604 pages — 20
-- [ ] Vérifications : tests, relecture du contenu religieux par un agent neuf (9 remarques, toutes
-  reprises), captures d'écran, construction, mise en ligne — 10
+- [x] Vérifications : tests (arabe, tajwīd, coran, règles, langues, histoires), typage, lint, relecture
+  du contenu religieux par un agent neuf (9 remarques, toutes reprises), captures d'écran sur téléphone
+  (thèmes sombre et clair), construction ; commit 0115372 en ligne — 10
 
 ## Corrections faites en chemin
 
@@ -48,3 +49,4 @@ façon exhaustive, tous les symboles de la translittération (le point sous le t
 - 4 déc. 10 h 54 — Le guide des symboles en ligne. 15 %.
 - 4 déc. 11 h 17 — Les treize paliers, le lecteur de pages, la carte. 70 %.
 - 4 déc. 11 h 31 — Relecture : 9 remarques reprises ; captures vérifiées. 90 %.
+- 4 déc. 11 h 36 — En ligne. 100 %.
