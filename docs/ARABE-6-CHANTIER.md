@@ -24,7 +24,8 @@ vérification exhaustive de l'alphabet : chaque lettre, toutes ses pages, et les
   translittéré ; restent 9 écarts de notation seulement (« dja », « cha », la liaison de « bismi llāh ») — 20
 - [x] Le contenu des 29 lettres relu à fond (makhraj, ṣifāt, gestes, conseils, mots, signes, paires) :
   5 corrections (كُرْسِيٌّ « kursī », نُورٌ et كَبِيرٌ dans les gestes, ذَلَّ « être humilié ») — 20
-- [ ] Vérifications et mise en ligne — 10
+- [x] Vérifications et mise en ligne : tests (arabe, tajwīd, règles, langues, histoires), typage, lint,
+  construction ; commit 164b656 en ligne — 10
 
 ## Ce qui ne dépend pas du texte
 
@@ -37,3 +38,4 @@ d'Android rend mieux ces sons. Des sons enregistrés pour l'alphabet resteraient
 
 - 4 déc. 08 h 05 — Les causes trouvées et corrigées ; 570 sons vérifiés. 70 %.
 - 4 déc. 08 h 21 — La voix guidée par la translittération, tout le vocabulaire vérifié, lot 56. 90 %.
+- 4 déc. 08 h 27 — Tout vérifié et en ligne. 100 %.
