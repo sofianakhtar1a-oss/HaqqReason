@@ -55,7 +55,7 @@ export function Symboles({ onOuvrir }: { onOuvrir: Ouvrir }) {
       <ol className="ar-sy-cles" aria-label="Les quatre clés">
         {CLES_SYMBOLES.map((c) => (
           <li key={c.titre}>
-            <span className="ar-sy-cle-signe" aria-hidden="true">
+            <span className="ar-sy-cle-signe" data-apos={/^[ʿʾ\s]+$/.test(c.signe) || undefined} aria-hidden="true">
               {c.signe}
             </span>
             <span>
@@ -131,7 +131,7 @@ function FicheSymbole({ s }: { s: Symbole }) {
   return (
     <li className="ar-sy-fiche">
       <div className="ar-sy-fiche-tete">
-        <span className="ar-sy-symbole" lang="ar-Latn">
+        <span className="ar-sy-symbole" lang="ar-Latn" data-apos={/^[ʿʾ]$/.test(s.s) || undefined}>
           {s.s}
         </span>
         {s.ar && (
@@ -171,6 +171,8 @@ function Decodeur() {
   const id = useId();
   const jetons = useMemo(() => decoder(texte.slice(0, 120)), [texte]);
   const visibles = jetons.filter((j) => j.sorte !== "espace");
+  // Chaque signe n'est expliqué qu'une fois (à sa première apparition), même s'il revient.
+  const uniques = visibles.filter((j, k) => visibles.findIndex((x) => x.t.toLowerCase() === j.t.toLowerCase() && x.note === j.note) === k);
 
   const inserer = (c: string) => {
     const el = champ.current;
@@ -195,7 +197,7 @@ function Decodeur() {
       </label>
       <div className="ar-sy-clavier" role="group" aria-label="Insérer un symbole">
         {CLAVIER.map((c) => (
-          <button key={c} type="button" onClick={() => inserer(c)} aria-label={`Insérer ${c}`}>
+          <button key={c} type="button" onClick={() => inserer(c)} aria-label={`Insérer ${c}`} data-apos={/^[ʿʾ]$/.test(c) || undefined}>
             {c}
           </button>
         ))}
@@ -208,33 +210,46 @@ function Decodeur() {
         ))}
       </div>
       {visibles.length > 0 ? (
-        <ol className="ar-sy-jetons" aria-live="polite">
-          {visibles.map((j, k) => (
-            <li key={k} data-sorte={j.sorte}>
-              <span className="ar-sy-jeton" lang="ar-Latn">
-                {j.t}
-              </span>
-              {j.ar ? (
-                <span className="ar-sy-jeton-ar" lang="ar" dir="rtl">
-                  {j.ar}
-                </span>
+        <>
+          <p className="ar-sy-suite" aria-label="La translittération, signe par signe">
+            {jetons.map((j, k) =>
+              j.sorte === "espace" ? (
+                <span key={k} className="ar-sy-blanc" aria-hidden="true" />
               ) : (
-                <span className="ar-sy-jeton-ar" aria-hidden="true" />
-              )}
-              <span className="ar-sy-jeton-note">
-                {j.note}
-                {j.famille && (
-                  <>
-                    {" "}
-                    <a href={`#sy-${j.famille}`} className="ar-sy-voir">
-                      Voir la fiche
-                    </a>
-                  </>
+                <span key={k} className="ar-sy-puce-signe" data-sorte={j.sorte} data-apos={/^[ʿʾ]$/.test(j.t) || undefined} lang="ar-Latn">
+                  {j.t}
+                </span>
+              ),
+            )}
+          </p>
+          <ol className="ar-sy-jetons" aria-live="polite">
+            {uniques.map((j, k) => (
+              <li key={k} data-sorte={j.sorte}>
+                <span className="ar-sy-jeton" lang="ar-Latn" data-apos={/^[ʿʾ]$/.test(j.t) || undefined}>
+                  {j.t}
+                </span>
+                {j.ar ? (
+                  <span className="ar-sy-jeton-ar" lang="ar" dir="rtl">
+                    {j.ar}
+                  </span>
+                ) : (
+                  <span className="ar-sy-jeton-ar" aria-hidden="true" />
                 )}
-              </span>
-            </li>
-          ))}
-        </ol>
+                <span className="ar-sy-jeton-note">
+                  {j.note}
+                  {j.famille && (
+                    <>
+                      {" "}
+                      <a href={`#sy-${j.famille}`} className="ar-sy-voir">
+                        Voir la fiche
+                      </a>
+                    </>
+                  )}
+                </span>
+              </li>
+            ))}
+          </ol>
+        </>
       ) : (
         <p className="ar-texte">Écris quelque chose à décoder.</p>
       )}

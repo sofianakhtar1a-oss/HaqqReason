@@ -7,13 +7,19 @@
  *   « ar:lecture:<étape>:<mot arabe> » : la lecture choisie (ou le mot entendu, ou le mot construit),
  *   ou, pour « lis à voix haute », le résultat noté par l'élève ;
  *   « ar:lecture:seul-<2…5>:<mot arabe> » : « Lis tout seul », le résultat noté par l'élève ;
- *   « ar:lecture:syllabes:<syllabe> » : « Toutes les syllabes », la syllabe entendue (ou sa lecture).
+ *   « ar:lecture:syllabes:<syllabe> » : « Toutes les syllabes », la syllabe entendue (ou sa lecture) ;
+ *   « ar:lecture:pont-<palier>:<n° de l'élément> » : « Du mot à la page », lu et noté par l'élève, ou
+ *   la réponse choisie (signes d'arrêt, pièges du muṣḥaf), comparée à la bonne ;
+ *   « ar:lecture:sourate:<n> », « ar:lecture:page:<n> » : une sourate, une page du muṣḥaf, lue et notée.
  * Ce que l'élève note lui-même rapporte peu (la base d'une carte mémoire).
  */
 import { BASES, type ReponseEnvoyee } from "../points";
 import type { Resultat } from "../verification";
 import { ETAPES_LECTURE, estEtapeSeul, translitterer } from "./lecture";
 import { TOUTES_LES_SYLLABES } from "./syllabes";
+import { NOMBRE_PAGES, VERSETS_SOURATE } from "./coran/mushaf";
+import { type BanquePont, estEtapePont } from "./coran/pont";
+import banquePont from "./coran/pont.json";
 import banque from "./tajwid/banque.json";
 import { bonneReponse, type BanqueTajwid } from "./tajwid/exercices";
 import { leconTajwid } from "./tajwid/lecons";
@@ -47,8 +53,23 @@ function tajwid(r: ReponseEnvoyee): Jugee | null {
 /** Un mot ou une courte phrase arabe vocalisée (les éléments à lire des étapes). */
 const LISIBLE = /^[ء-غف-ْٰٱ .،؟!]{1,120}$/;
 
+const PONT = banquePont as unknown as BanquePont;
+
+/** « Du mot à la page » : un élément de la banque, une sourate ou une page du muṣḥaf. */
+function pont(r: ReponseEnvoyee, etape: string, reste: string[]): Jugee | null {
+  const n = reste.length === 1 ? entier(reste[0]) : null;
+  if (n === null) return null;
+  if (etape === "page") return n >= 1 && n <= NOMBRE_PAGES ? auto(r) : null;
+  if (etape === "sourate") return n >= 1 && n <= VERSETS_SOURATE.length ? auto(r) : null;
+  const el = PONT.paliers[etape.slice("pont-".length) as keyof BanquePont["paliers"]]?.[n];
+  if (!el) return null;
+  if (el.q) return r.reponse === undefined ? null : { mot: r.mot, resultat: meme(r.reponse, el.q[0]) ? "juste" : "faux", base: BASES.lecture };
+  return auto(r);
+}
+
 function lecture(r: ReponseEnvoyee): Jugee | null {
   const [ar, quoi, etape, ...reste] = r.mot.split(":");
+  if (ar === "ar" && quoi === "lecture" && (estEtapePont(etape ?? "") || etape === "page" || etape === "sourate")) return pont(r, etape, reste);
   const texte = reste.join(":").normalize("NFC");
   if (ar !== "ar" || quoi !== "lecture" || !LISIBLE.test(texte)) return null;
   if (etape === "syllabes" && !TOUTES_LES_SYLLABES.has(texte)) return null;

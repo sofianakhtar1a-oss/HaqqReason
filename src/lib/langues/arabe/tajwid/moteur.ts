@@ -186,7 +186,10 @@ export function lireVerset(sourate: number, verset: number, texte: string): Vers
  */
 export function prolongation(mot: Grappe[], i: number): "a" | "u" | "i" | null {
   const g = mot[i];
-  const avant = mot[i - 1];
+  // Une lettre muette entre les deux ne compte pas : وَجِا۟ىٓءَ « wa-jīʾa » (al-Fajr 89:23).
+  let j = i - 1;
+  while (j > 0 && mot[j].m.includes(MUETTE)) j--;
+  const avant = mot[j];
   if (!g || !avant || g.m.includes(MUETTE) || !nue(g)) return null;
   const va = voyelle(avant);
   if (g.l === PETIT_WAW) return va === "u" ? "u" : null;
@@ -692,6 +695,8 @@ const LONGUE = { a: "ā", u: "ū", i: "ī" } as const;
 export function prononcer(v: Verset, de: number, a: number, fin: "arret" | "suite" | "coupe" = "arret"): string {
   // « coupe » : le passage s'arrête sans pause, comme si le verset finissait là (rien du mot suivant).
   if (fin === "coupe") return prononcer({ ...v, mots: v.mots.slice(0, a + 1), textes: v.textes.slice(0, a + 1) }, de, a, "suite");
+  // S'arrêter sur un mot : ce qui le suit ne compte plus (مِّن se dit « min », pas « mir » devant رَّبِّهِمْ).
+  if (fin === "arret" && a < v.mots.length - 1) return prononcer({ ...v, mots: v.mots.slice(0, a + 1), textes: v.textes.slice(0, a + 1) }, de, a, "arret");
   const arret = fin === "arret";
   const sortie: string[] = [];
   // La première consonne doublée du mot suivant est déjà écrite par l'assimilation : elle s'écrit une fois.

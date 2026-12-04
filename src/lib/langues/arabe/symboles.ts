@@ -154,7 +154,7 @@ export const FAMILLES_SYMBOLES: FamilleSymboles[] = [
       { s: "l-", nom: "l'article sans son « a »", ar: "ـ الْـ", son: "Au milieu d'une phrase, l'alif de l'article ne se dit pas : on enchaîne avec le mot d'avant (« fil-bayt »).", ex: { ar: "فِي الْبَيْتِ", tr: "fī l-bayt", fr: "à la maison" } },
       { s: "wa-", nom: "une particule collée", ar: "وَ", son: "Une particule d'une seule lettre, collée au mot : wa- (et), fa- (alors), bi- (avec, par), li- (pour), ka- (comme), la- (certes), sa- (bientôt).", ex: { ar: "وَأَنْتَ", tr: "wa-anta", fr: "et toi" } },
       { s: "d-h", nom: "deux lettres séparées", son: "Un « d » puis un « h », deux lettres qui se suivent : le trait d'union empêche de lire « dh ». De même « s-h », « t-h », « k-h ».", ex: { ar: "هُدْهُدٌ", tr: "hud-hud", fr: "la huppe" } },
-      { s: "–", nom: "le tiret long (la sakta)", son: "Dans le Coran, une très courte pause sans reprendre son souffle, à quatre endroits dans la lecture de Ḥafṣ : « bal – rāna » (al-Muṭaffifīn 83:14)." },
+      { s: "–", nom: "le tiret long (la sakta)", son: "Dans le Coran, une très courte pause sans reprendre son souffle, aux quatre endroits de la lecture de Ḥafṣ : « bal – rāna » (al-Muṭaffifīn 83:14), et en 18:1, 36:52, 75:27. Le muṣḥaf porte aussi ce signe en 69:28-29 (« māliyah – halaka »), où la sakta est préférée et la fusion des deux « h » permise." },
     ],
   },
   {
@@ -165,7 +165,7 @@ export const FAMILLES_SYMBOLES: FamilleSymboles[] = [
     symboles: [
       { s: "-un", nom: "le tanwīn", ar: "ٌ ٍ ً", son: "« -un », « -in », « -an » : un « n » ajouté à la voyelle finale (le signe doublé). Il s'entend au fil du texte ; un mot cité seul s'arrête avant.", ex: { ar: "كِتَابٌ", tr: "kitābun", fr: "un livre (cité seul : « kitāb »)" } },
       { s: "-u", nom: "la voyelle de cas", ar: "ُ ِ َ", son: "Une voyelle brève à la fin d'un nom, qui change avec sa fonction dans la phrase ; on la dit au fil du texte, on la tait à la pause.", ex: { ar: "الْحَمْدُ لِلّٰهِ", tr: "al-ḥamdu lillāh", fr: "la louange est à Dieu" } },
-      { s: "-a", nom: "la tāʾ marbūṭa à la pause", ar: "ة", son: "Le féminin ة se dit « a » quand on s'arrête dessus.", ex: { ar: "مَدْرَسَةٌ", tr: "madrasa", fr: "une école" } },
+      { s: "-a", nom: "la tāʾ marbūṭa à la pause", ar: "ة", son: "Le féminin ة se dit « a » quand on s'arrête dessus. Dans le Coran, à la pause, il devient un « h » léger : les lectures du tajwīd l'écrivent « -ah » (ٱلْقَارِعَةُ « al-qāriʿah »).", ex: { ar: "مَدْرَسَةٌ", tr: "madrasa", fr: "une école" } },
       { s: "-at", nom: "la tāʾ marbūṭa devant un mot", ar: "ة", son: "Quand un mot suit (ou au fil du texte), la tāʾ marbūṭa se dit « t ».", ex: { ar: "سَاحَةُ الْمَدْرَسَةِ", tr: "sāḥat al-madrasa", fr: "la cour de l'école" } },
       { s: "-āh", nom: "ـاة à la pause", ar: "ـاة", son: "Après un « ā », la tāʾ marbūṭa fait entendre un « h » léger quand on s'arrête.", ex: { ar: "صَلَاةٌ", tr: "ṣalāh", fr: "la prière" } },
       { s: "-ī", nom: "le yāʾ de la fin", ar: "ـِيّ ـٍ", son: "Le « -ī » des adjectifs de relation (ʿarabī, « arabe »), et celui des noms en ـٍ qui ont perdu leur yāʾ, qu'on cite avec lui (قَاضٍ « qāḍī », un juge).", ex: { ar: "عَرَبِيٌّ", tr: "ʿarabī", fr: "arabe" } },
@@ -202,7 +202,7 @@ export const FAMILLES_SYMBOLES: FamilleSymboles[] = [
       { s: "â î û", nom: "l'accent circonflexe", son: "La notation française des voyelles longues : â = ā, î = ī, û = ū. Elle oublie souvent les points : « Al-Fâtiha » = « al-Fātiḥa » (le « h » y cache un ḥ). Le Calame l'emploie pour les noms des sourates." },
       { s: "š ǧ ḫ", nom: "les lettres à crochet", son: "La notation allemande, savante : š = sh, ǧ = j, ḫ = kh, ṯ = th, ḏ = dh, ġ = gh." },
       { s: "' `", nom: "les apostrophes simples", son: "Sur un clavier ordinaire : ' pour la hamza (ʾ) et ` ou ‘ pour le ʿayn (ʿ)." },
-      { s: "3 7 2", nom: "les chiffres des messages (l'arabizi)", son: "Dans les messages, des chiffres qui ressemblent aux lettres : 2 = ʾ (ء), 3 = ʿ (ع), 5 = kh (خ), 6 = ṭ (ط), 7 = ḥ (ح), 9 = ṣ (ص), et avec une apostrophe : 3' = gh (غ), 7' = kh, 6' = ẓ, 9' = ḍ. Selon les pays, quelques chiffres changent." },
+      { s: "3 7 2", nom: "les chiffres des messages (l'arabizi)", son: "Dans les messages, des chiffres qui ressemblent aux lettres : 2 = ʾ (ء), 3 = ʿ (ع), 5 = kh (خ), 6 = ṭ (ط), 7 = ḥ (ح), 9 = ṣ (ص), et avec une apostrophe : 3' = gh (غ), 7' = kh, 6' = ẓ, 9' = ḍ. Attention : au Maghreb, 9 note plutôt le qāf (ق, q) : « 9albi » = qalbī ; ailleurs, 9 note ṣ (ص). Le 8 note gh ou q selon les pays." },
     ],
   },
 ];
@@ -346,7 +346,7 @@ export function decoder(texte: string): Jeton[] {
       const double = v(k + 1) === u.v;
       const t = double ? u.t + unites[k + 1].t : u.t;
       const f = fiche(u.v);
-      const base = f?.sy.son ?? "";
+      const base = (f?.sy.son ?? "") + (u.t === "9" ? " Au Maghreb, 9 note plutôt le qāf (ق, q) : « 9albi » = qalbī." : "");
       jetons.push({ t, ar: ARABE_DE.get(u.v), famille: f?.famille, sorte: "consonne", note: `${double ? `« ${u.v} » doublé (la chadda) : la lettre se tient deux temps. ` : ""}${base}${precis(u.v)}${maj}` });
       k += double ? 2 : 1;
       continue;
@@ -375,6 +375,7 @@ export function decoder(texte: string): Jeton[] {
       if (avant === "al" || /(?:^|-)al$/.test(avant)) note = "Le trait d'union de l'article al- (« le, la, les »).";
       else if (avant === "l" || /-l$/.test(avant)) note = "L'article sans son alif : au milieu d'une phrase, on dit seulement « l- », enchaîné avec le mot d'avant.";
       else if (/^a(?:th|dh|sh|[tdrzsṣḍṭẓln])$/.test(avant) && SOLAIRES.has(premiere) && avant.slice(1) === premiere) note = `L'article devant une lettre solaire : le « l » de al- devient « ${premiere} » (« ${avant}- »).`;
+      else if (SOLAIRES.has(avant.replace(/.*-/, "")) && premiere === avant.replace(/.*-/, "")) note = `L'article devant une lettre solaire, au milieu de la phrase : ni « a » ni « l », la lettre se double (« ${avant.replace(/.*-/, "")}-${premiere}… », comme « r-raḥmān »).`;
       else if (PARTICULES[avant.replace(/.*-/, "")]) note = `La particule « ${avant.replace(/.*-/, "")}- » ${PARTICULES[avant.replace(/.*-/, "")]}, collée au mot en arabe.`;
       else if (/[stdk]$/.test(avant) && apres.startsWith("h")) note = `Deux lettres qui se suivent, « ${avant.slice(-1)} » puis « h » : le trait d'union empêche de lire « ${avant.slice(-1)}h » comme un seul son.`;
       jetons.push({ t: u.t, famille: "traits", sorte: "signe", note });

@@ -42,6 +42,9 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },
+      // L'arabe seulement : le micro, pour le « miroir » (l'élève s'enregistre en lisant le Coran et se
+      // réécoute ; le son reste dans le navigateur). Le navigateur demande toujours la permission.
+      { source: "/langues/arabe", headers: [{ key: "Permissions-Policy", value: "camera=(), microphone=(self), geolocation=(), payment=(), usb=()" }] },
       // Les modèles de L'Écorché portent l'empreinte de leur contenu dans leur nom : le navigateur peut les garder pour toujours.
       { source: "/corps/:fichier*.bin", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
       // Le service hors-ligne doit toujours être relu, pour que les mises à jour arrivent vite.

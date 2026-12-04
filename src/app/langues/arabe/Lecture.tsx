@@ -11,6 +11,7 @@ import { enregistrerSerie, useSuivi } from "@/lib/regles/suivi";
 import { Classement } from "../Classement";
 import { useToutesLesEntrees } from "../Vocabulaire";
 import { SansVoixArabe, useVoixArabe } from "./outils";
+import { EchelleCoran } from "./Pont";
 import { TexteMixte } from "./Tajwid";
 
 /*
@@ -21,6 +22,7 @@ import { TexteMixte } from "./Tajwid";
  * par syllabe, lire à voix haute). Le meilleur score de chaque étape suit l'élève sur ses appareils.
  * « Lis tout seul » : de vrais mots de 2, 3, 4, 5 lettres et plus ; l'élève les lit seul, puis touche
  * un bouton pour entendre et voir comment ils se lisent. Chaque réponse rapporte des points (compte Google).
+ * Après eux, « Du mot à la page » (Pont.tsx) : treize paliers jusqu'à une page entière du muṣḥaf.
  */
 
 type Ouvrir = (id: string | null) => void;
@@ -171,6 +173,16 @@ export function ParcoursLecture({ onOuvrir }: { onOuvrir: Ouvrir }) {
         <span>
           <strong>Lis tout seul</strong>
           <span>De vrais mots de 2, 3, 4, 5 lettres et plus : lis-les seul, puis touche un bouton pour entendre comment ils se lisent.</span>
+        </span>
+        <ArrowRight className="size-5" aria-hidden="true" />
+      </button>
+      <button type="button" className="ar-lec-continuer ar-seul-entree" data-couleur="or" onClick={() => onOuvrir("lire/pont")}>
+        <span className="ar-lec-continuer-icone" aria-hidden="true">
+          📜
+        </span>
+        <span>
+          <strong>Du mot à la page du Coran</strong>
+          <span>Treize paliers après les mots de cinq lettres : les mots du muṣḥaf, les liaisons, les versets, les signes d&apos;arrêt, jusqu&apos;à une page entière.</span>
         </span>
         <ArrowRight className="size-5" aria-hidden="true" />
       </button>
@@ -640,7 +652,7 @@ export function LisToutSeul({ onOuvrir }: { onOuvrir: Ouvrir }) {
         graine={seance.graine}
         onFin={() => setSeance(null)}
         onRejouer={() => lancer(seance.n)}
-        onSuivant={seance.n < 5 ? () => lancer(seance.n + 1) : undefined}
+        onSuivant={seance.n < 5 ? () => lancer(seance.n + 1) : () => onOuvrir("lire/pont/mots")}
       />
     );
 
@@ -702,6 +714,7 @@ export function LisToutSeul({ onOuvrir }: { onOuvrir: Ouvrir }) {
           );
         })}
       </div>
+      <EchelleCoran onOuvrir={onOuvrir} />
       <p className="ar-texte ar-lec-points">Chaque mot bien lu rapporte des points au classement, si tu es connecté avec ton compte Google. Un même mot ne compte qu&apos;une fois par jour.</p>
     </section>
   );
@@ -793,7 +806,7 @@ function SeanceSeul({ n, graine, onFin, onRejouer, onSuivant }: { n: number; gra
         <div className="rg-actions">
           {onSuivant && e >= 2 && (
             <button type="button" className="bouton bouton-principal" onClick={onSuivant}>
-              Des mots plus longs
+              {n < 5 ? "Des mots plus longs" : "Vers les mots du Coran"}
               <ArrowRight className="size-4" aria-hidden="true" />
             </button>
           )}

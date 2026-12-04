@@ -3940,3 +3940,890 @@
 .ar-sy-quiz .ar-lec-etoiles {
   flex-shrink: 0;
 }
+
+/* =====================================================================
+   Du mot à la page : l'échelle des paliers, les séances, le lecteur du muṣḥaf
+   ===================================================================== */
+.ar-pont {
+  display: grid;
+  gap: 0.9rem;
+  margin: 1.8rem 0 1rem;
+}
+.ar-pont-tete {
+  display: grid;
+  gap: 0.35rem;
+}
+.ar-pont-tete .lg-sous-titre,
+.ar-pont-tete .ar-texte {
+  margin: 0;
+}
+.ar-pont-calligraphie {
+  margin: 0;
+  font-family: var(--ar-titre);
+  font-size: 1.6rem;
+  line-height: 1.6;
+  color: var(--or);
+}
+.ar-pont-echelle {
+  position: relative;
+  display: grid;
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/* Le fil qui relie les paliers. */
+.ar-pont-echelle::before {
+  content: "";
+  position: absolute;
+  inset: 1.4rem auto 1.4rem 1.55rem;
+  width: 2px;
+  background: linear-gradient(var(--lec-u), var(--or), var(--lec-rose));
+  opacity: 0.45;
+}
+.ar-pont-echelle li {
+  position: relative;
+  --c: var(--or);
+}
+.ar-pont-echelle li[data-couleur="corail"] { --c: var(--lec-corail); }
+.ar-pont-echelle li[data-couleur="azur"] { --c: var(--lec-i); }
+.ar-pont-echelle li[data-couleur="emeraude"] { --c: var(--lec-u); }
+.ar-pont-echelle li[data-couleur="amethyste"] { --c: var(--amethyste); }
+.ar-pont-echelle li[data-couleur="rose"] { --c: var(--lec-rose); }
+.ar-pont-palier {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.7rem 0.9rem 0.7rem 0.55rem;
+  border-radius: 1.1rem;
+  border: 1px solid color-mix(in srgb, var(--c) 40%, var(--trait));
+  background: color-mix(in srgb, var(--c) 7%, var(--surface));
+  color: var(--encre);
+  text-align: left;
+}
+.ar-pont-palier:hover {
+  border-color: var(--c);
+}
+.ar-pont-num {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  background: var(--c);
+  color: var(--sur-azur);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+.ar-pont-icone {
+  flex-shrink: 0;
+  font-size: 1.45rem;
+}
+.ar-pont-texte {
+  display: grid;
+  gap: 0.1rem;
+  flex: 1;
+  min-width: 0;
+}
+.ar-pont-texte strong {
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+}
+.ar-pont-texte > span {
+  font-size: 0.86rem;
+  color: var(--encre-douce);
+}
+.ar-pont-suivi {
+  flex-shrink: 0;
+  font-size: 0.78rem;
+  color: var(--c);
+  font-weight: 600;
+}
+.ar-pont-rang {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--encre-douce);
+}
+.ar-pont-savais {
+  margin: 0.8rem 0;
+  padding: 0.75rem 0.9rem;
+  border-radius: 1rem;
+  border: 1px dashed color-mix(in srgb, var(--or) 55%, var(--trait));
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+.ar-pont-depart {
+  display: grid;
+  justify-items: start;
+  gap: 0.6rem;
+  margin: 1rem 0 1.4rem;
+}
+.ar-pont-depart .ar-texte {
+  margin: 0;
+}
+
+/* Les signes d'arrêt, en légende. */
+.ar-arrets-legende {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 0.5rem;
+  margin: 0.8rem 0;
+  padding: 0;
+  list-style: none;
+}
+.ar-arrets-legende li {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.9rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+}
+.ar-arrets-legende li > span:last-child {
+  display: grid;
+  gap: 0.15rem;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+.ar-arret-signe {
+  flex-shrink: 0;
+  min-width: 2.2rem;
+  font-family: var(--ar-titre);
+  font-size: 1.9rem;
+  line-height: 1.2;
+  text-align: center;
+  color: var(--lec-rose);
+}
+
+/* Un passage du Coran, mot à mot. */
+.ar-coran-passage {
+  margin: 0.4rem 0;
+  font-family: var(--ar-titre);
+  font-size: 2.1rem;
+  line-height: 2.35;
+  text-align: center;
+  color: var(--encre);
+}
+.ar-coran-passage[data-taille="moyen"] {
+  font-size: 1.65rem;
+  line-height: 2.25;
+}
+.ar-coran-mot,
+.ar-mushaf-mot {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: top;
+  padding: 0 0.04em;
+  border: 0;
+  border-radius: 0.35em;
+  background: none;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  cursor: pointer;
+}
+span.ar-coran-mot {
+  cursor: default;
+}
+.ar-coran-mot:focus-visible,
+.ar-mushaf-mot:focus-visible {
+  outline: 2px solid var(--or);
+  outline-offset: 1px;
+}
+.ar-coran-mot[data-vise] {
+  background: color-mix(in srgb, var(--lec-rose) 16%, transparent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--lec-rose) 55%, transparent);
+  color: var(--lec-rose);
+}
+.ar-coran-lecture {
+  margin-top: -0.5em;
+  font-family: var(--lg-police);
+  font-size: 0.42em;
+  line-height: 1.3;
+  color: var(--or);
+  white-space: nowrap;
+}
+.ar-arret {
+  font-size: 1.2em;
+  line-height: 1;
+  color: var(--lec-rose);
+}
+.ar-arret[data-vise] {
+  padding: 0.1em 0.15em;
+  border-radius: 0.3em;
+  background: color-mix(in srgb, var(--lec-rose) 18%, transparent);
+  box-shadow: 0 0 0 2px var(--lec-rose);
+}
+.ar-fin-verset {
+  font-family: var(--ar-titre);
+  color: var(--or);
+  white-space: nowrap;
+}
+
+/* Une séance. */
+.ar-pont-carte {
+  display: grid;
+  justify-items: center;
+  gap: 0.4rem;
+  text-align: center;
+}
+.ar-pont-mot {
+  margin: 0.3rem 0;
+  font-family: var(--ar-titre);
+  font-size: 3.2rem;
+  line-height: 1.9;
+  color: var(--encre);
+  transition: filter 0.35s ease, opacity 0.35s ease;
+}
+.ar-pont-mot[data-cache] {
+  filter: blur(0.6rem);
+  opacity: 0.25;
+  user-select: none;
+}
+.ar-pont-lettres {
+  font-size: 3.6rem;
+  letter-spacing: 0;
+}
+.ar-pont-ref {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--encre-douce);
+}
+.ar-pont-astuce {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--encre-douce);
+}
+.ar-pont-syllabes {
+  margin: 0;
+  font-family: var(--lg-police);
+  font-size: 1.35rem;
+  letter-spacing: 0.02em;
+  color: var(--or);
+}
+.ar-pont-correction {
+  display: grid;
+  gap: 0.6rem;
+  width: 100%;
+  justify-items: center;
+}
+.ar-pont-lecture {
+  margin: 0;
+  font-family: var(--lg-police);
+  font-size: 1.3rem;
+  line-height: 1.5;
+  color: var(--encre);
+}
+.ar-pont-pause,
+.ar-pont-compte {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--encre-douce);
+}
+.ar-pont-explication {
+  margin: 0;
+  max-width: 36rem;
+  font-size: 0.93rem;
+  line-height: 1.55;
+}
+.ar-pont-souffle {
+  font-family: var(--font-body, inherit);
+  font-size: 0.85rem;
+  color: var(--encre-douce);
+}
+.ar-pont-outils {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+.ar-pont-erreur {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--lec-a);
+}
+.ar-pont-options .ar-lec-option {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.ar-pont-revoir {
+  margin: 0.2rem 0;
+}
+.ar-pont-revoir [lang="ar"] {
+  font-size: 1.3rem;
+}
+.ar-pont-revoir-latin {
+  font-size: 0.9rem;
+  color: var(--encre-douce);
+}
+
+/* Les outils : récitateur, chronomètre, miroir. */
+.ar-recitateur {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.6rem 0 0;
+  font-size: 0.86rem;
+  color: var(--encre-douce);
+}
+.ar-recitateur select {
+  max-width: 15rem;
+  padding: 0.35rem 0.5rem;
+  border-radius: 0.7rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  font-size: 0.88rem;
+}
+.ar-chrono,
+.ar-miroir {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.ar-chrono-temps {
+  min-width: 3.5rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--or);
+}
+.ar-chrono-resultat,
+.ar-miroir-rec,
+.ar-miroir-note {
+  font-size: 0.88rem;
+  color: var(--encre-douce);
+}
+.ar-miroir-rec {
+  color: var(--lec-a);
+}
+.ar-miroir-son {
+  height: 2.4rem;
+  max-width: 100%;
+}
+
+/* Les sourates courtes. */
+.ar-sourates {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr));
+  gap: 0.5rem;
+  margin: 1rem 0;
+  padding: 0;
+  list-style: none;
+}
+.ar-sourate {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  text-align: left;
+}
+.ar-sourate:hover {
+  border-color: var(--or);
+}
+.ar-sourate[data-lue] {
+  border-color: color-mix(in srgb, var(--lec-u) 55%, var(--trait));
+  background: color-mix(in srgb, var(--lec-u) 8%, var(--surface));
+}
+.ar-sourate-num {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 0.7rem;
+  border: 1px solid color-mix(in srgb, var(--or) 50%, var(--trait));
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--or);
+}
+.ar-sourate-noms {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+.ar-sourate-noms > span {
+  font-size: 0.8rem;
+  color: var(--encre-douce);
+}
+.ar-sourate-ar {
+  flex-shrink: 0;
+  font-family: var(--ar-titre);
+  font-size: 1.3rem;
+}
+
+/* L'accueil des pages et la carte du muṣḥaf. */
+.ar-pages {
+  display: grid;
+  gap: 1.2rem;
+  margin: 1rem 0;
+}
+.ar-pages-depart {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 0.5rem;
+}
+.ar-pages-choix {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.75rem 0.85rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  text-align: left;
+}
+.ar-pages-choix:hover {
+  border-color: var(--or);
+}
+.ar-pages-choix > span:last-child {
+  display: grid;
+  gap: 0.1rem;
+}
+.ar-pages-choix > span:last-child > span {
+  font-size: 0.83rem;
+  color: var(--encre-douce);
+}
+.ar-pages-choix-principal {
+  grid-column: 1 / -1;
+  border-color: color-mix(in srgb, var(--or) 60%, var(--trait));
+  background: color-mix(in srgb, var(--or) 12%, var(--surface));
+}
+.ar-pages-choix-ar {
+  flex-shrink: 0;
+  min-width: 2rem;
+  font-family: var(--ar-titre);
+  font-size: 1.5rem;
+  color: var(--or);
+  text-align: center;
+}
+.ar-pages-aller {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.6rem 0.8rem;
+}
+.ar-pages-aller label {
+  display: grid;
+  gap: 0.2rem;
+  font-size: 0.85rem;
+  color: var(--encre-douce);
+}
+.ar-pages-aller input,
+.ar-pages-aller select {
+  min-height: 2.5rem;
+  padding: 0.4rem 0.6rem;
+  border-radius: 0.8rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  font-size: 0.95rem;
+}
+.ar-pages-aller input {
+  width: 7rem;
+}
+.ar-carte-mushaf .ar-texte {
+  margin: 0.2rem 0 0.6rem;
+}
+.ar-carte-legende {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin: 0 0 0.7rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+  color: var(--encre-douce);
+}
+.ar-carte-legende i,
+.ar-carte-case {
+  display: inline-block;
+  width: 0.95rem;
+  height: 0.95rem;
+  border-radius: 0.22rem;
+  border: 1px solid color-mix(in srgb, var(--encre) 22%, transparent);
+  background: transparent;
+  vertical-align: -0.12rem;
+}
+[data-note="3"].ar-carte-case,
+.ar-carte-legende i[data-note="3"] {
+  border-color: transparent;
+  background: var(--lec-u);
+}
+[data-note="2"].ar-carte-case,
+.ar-carte-legende i[data-note="2"] {
+  border-color: transparent;
+  background: var(--or);
+}
+[data-note="1"].ar-carte-case,
+.ar-carte-legende i[data-note="1"] {
+  border-color: transparent;
+  background: var(--lec-a);
+}
+.ar-carte-juz {
+  display: grid;
+  gap: 0.3rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ar-carte-juz li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.ar-carte-juz-nom {
+  display: grid;
+  flex-shrink: 0;
+  width: 4.2rem;
+  font-size: 0.78rem;
+  line-height: 1.2;
+}
+.ar-carte-juz-nom span {
+  color: var(--encre-douce);
+}
+.ar-carte-cases {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.18rem;
+}
+.ar-carte-case {
+  padding: 0;
+  cursor: pointer;
+}
+.ar-carte-case:hover,
+.ar-carte-case:focus-visible {
+  outline: 2px solid var(--or);
+  outline-offset: 1px;
+}
+
+/* Le lecteur du muṣḥaf. */
+.ar-lecteur-tete {
+  margin: 0.4rem 0 0.8rem;
+}
+.ar-lecteur-tete .lg-titre {
+  margin: 0;
+}
+.ar-lecteur-sous,
+.ar-lecteur-deja {
+  margin: 0.15rem 0 0;
+  font-size: 0.88rem;
+  color: var(--encre-douce);
+}
+.ar-lecteur-deja {
+  color: var(--lec-u);
+}
+.ar-lecteur-outils {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.6rem;
+}
+.ar-lecteur-outils .ar-recitateur {
+  margin: 0;
+}
+.ar-lecteur-outils .bouton {
+  padding: 0.45rem 0.85rem;
+  font-size: 0.88rem;
+}
+/* Sur un téléphone, deux outils par ligne. */
+@media (max-width: 40rem) {
+  .ar-lecteur-outils {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .ar-lecteur-outils .bouton {
+    justify-content: center;
+    min-width: 0;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.25;
+  }
+  .ar-lecteur-outils .ar-recitateur {
+    grid-column: 1 / -1;
+  }
+}
+.ar-lecteur-outils .bouton[aria-pressed="true"],
+.ar-pont-outils .bouton[aria-pressed="true"] {
+  border-color: var(--or);
+  background: color-mix(in srgb, var(--or) 16%, var(--surface));
+}
+.ar-lecteur-aide {
+  margin: 0 0 0.6rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--encre-douce);
+}
+.ar-mushaf {
+  position: relative;
+  padding: 1.1rem 1rem 0.8rem;
+  border-radius: 1.2rem;
+  border: 3px double color-mix(in srgb, var(--or) 60%, var(--trait));
+  background:
+    radial-gradient(130% 90% at 50% 0%, color-mix(in srgb, var(--or) 7%, transparent), transparent 60%),
+    var(--surface);
+  box-shadow: inset 0 0 0 6px color-mix(in srgb, var(--or) 6%, transparent);
+}
+[data-theme="light"] .ar-mushaf {
+  background:
+    radial-gradient(130% 90% at 50% 0%, color-mix(in srgb, var(--or) 7%, transparent), transparent 60%),
+    var(--ar-papier);
+}
+.ar-mushaf-erreur {
+  display: grid;
+  justify-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+.ar-mushaf-sourate {
+  display: grid;
+  justify-items: center;
+  gap: 0.2rem;
+  margin: 0.4rem 0 0.6rem;
+}
+.ar-mushaf-titre {
+  width: 100%;
+  margin: 0;
+  padding: 0.25rem 0.8rem;
+  border-radius: 0.8rem;
+  border: 1px solid color-mix(in srgb, var(--or) 55%, var(--trait));
+  background: color-mix(in srgb, var(--or) 10%, transparent);
+  font-family: var(--ar-titre);
+  font-size: 1.6rem;
+  line-height: 1.8;
+  text-align: center;
+  color: var(--or);
+}
+.ar-mushaf-basmala {
+  margin: 0.2rem 0 0;
+  font-family: var(--ar-titre);
+  font-size: 1.9rem;
+  line-height: 2;
+  text-align: center;
+}
+.ar-mushaf-texte {
+  margin: 0;
+  font-family: var(--ar-titre);
+  font-size: 1.75rem;
+  line-height: 2.45;
+  /* Sur un téléphone, trois mots par ligne : justifier creuserait des trous ; le texte part de la droite. */
+  text-align: start;
+  color: var(--encre);
+}
+@media (min-width: 48rem) {
+  .ar-mushaf-texte {
+    font-size: 2.15rem;
+    text-align: justify;
+    text-align-last: center;
+  }
+}
+.ar-mushaf-texte[data-sous] {
+  line-height: 2.2;
+  text-align: center;
+}
+.ar-mushaf-texte[data-sous] .ar-coran-lecture {
+  margin-top: -0.45em;
+}
+.ar-mushaf-verset {
+  border-radius: 0.4em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  transition: background-color 0.3s ease, opacity 0.3s ease;
+}
+.ar-mushaf-verset[data-actif] {
+  background: color-mix(in srgb, var(--or) 20%, transparent);
+}
+.ar-mushaf[data-focus] .ar-mushaf-verset[data-terne] {
+  opacity: 0.25;
+}
+.ar-mushaf-verset [data-tj] {
+  color: var(--tj);
+}
+.ar-mushaf-verset [data-tj="muet"] {
+  opacity: 0.72;
+}
+.ar-mushaf-quart,
+.ar-mushaf-sajda {
+  color: var(--or);
+}
+.ar-mushaf-page {
+  margin: 0.4rem 0 0;
+  font-family: var(--ar-titre);
+  font-size: 1.15rem;
+  text-align: center;
+  color: var(--encre-douce);
+}
+.ar-lecteur-focus {
+  position: sticky;
+  bottom: 0.6rem;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-top: 0.7rem;
+  padding: 0.5rem;
+  border-radius: 1.1rem;
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--trait);
+}
+.ar-lecteur-focus > span {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.9rem;
+  color: var(--encre-douce);
+}
+.ar-lecteur-fin {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+.ar-lecteur-note .ar-texte {
+  margin: 0 0 0.4rem;
+}
+.ar-lecteur-notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0.5rem;
+}
+.ar-lecteur-noter {
+  display: grid;
+  gap: 0.15rem;
+  padding: 0.7rem 0.8rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  text-align: left;
+}
+.ar-lecteur-noter span {
+  font-size: 0.82rem;
+  color: var(--encre-douce);
+}
+.ar-lecteur-noter[data-note="3"] { --n: var(--lec-u); }
+.ar-lecteur-noter[data-note="2"] { --n: var(--or); }
+.ar-lecteur-noter[data-note="1"] { --n: var(--lec-a); }
+.ar-lecteur-noter:hover,
+.ar-lecteur-noter[aria-pressed="true"] {
+  border-color: var(--n);
+  background: color-mix(in srgb, var(--n) 14%, var(--surface));
+}
+.ar-lecteur-pages {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+.ar-lecteur-credits {
+  margin: 1.2rem 0 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--encre-douce);
+}
+.ar-lecteur-credits a {
+  color: inherit;
+  text-decoration: underline;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ar-mushaf-verset,
+  .ar-pont-mot {
+    transition: none;
+  }
+}
+/* Les deux apostrophes (ʿ ʾ) sont des signes minuscules : on les grossit pour qu'on les distingue. */
+.ar-sy-cle-signe[data-apos] {
+  font-size: 3rem;
+  line-height: 1;
+}
+.ar-sy-symbole[data-apos] {
+  font-size: 2.8rem;
+  line-height: 1;
+}
+.ar-sy-clavier button[data-apos] {
+  font-size: 2.3rem;
+  line-height: 1;
+}
+.ar-sy-jeton[data-apos] {
+  font-size: 2.1rem;
+  line-height: 1;
+}
+.ar-sy-suite {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0.2rem 0;
+}
+.ar-sy-blanc {
+  width: 0.6rem;
+}
+.ar-sy-puce-signe {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.9rem;
+  height: 2.1rem;
+  padding: 0 0.35rem;
+  border-radius: 0.55rem;
+  background: color-mix(in srgb, var(--encre) 6%, transparent);
+  font-family: var(--lg-police);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+.ar-sy-puce-signe[data-sorte="voyelle"] {
+  background: color-mix(in srgb, var(--lec-i) 16%, transparent);
+}
+.ar-sy-puce-signe[data-sorte="consonne"] {
+  background: color-mix(in srgb, var(--or) 16%, transparent);
+}
+.ar-sy-puce-signe[data-sorte="inconnu"] {
+  background: color-mix(in srgb, var(--lec-a) 22%, transparent);
+}
+.ar-sy-puce-signe[data-apos] {
+  font-size: 1.75rem;
+  line-height: 1;
+}
+.ar-pont-souffles {
+  width: 100%;
+  max-width: 36rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 0.9rem;
+  background: color-mix(in srgb, var(--lec-i) 8%, transparent);
+  text-align: left;
+}
+.ar-pont-souffles .ar-texte {
+  margin: 0 0 0.3rem;
+}
+.ar-pont-souffles ol {
+  display: grid;
+  gap: 0.2rem;
+  margin: 0;
+  padding-inline-start: 1.3rem;
+  font-family: var(--lg-police);
+  font-size: 0.98rem;
+}
+.ar-pont-symboles {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--encre-douce);
+}
+.ar-pont-page .ar-pont {
+  margin-top: 0.6rem;
+}
+.ar-pont-banniere-mot {
+  font-family: var(--ar-titre);
+  color: var(--or);
+}

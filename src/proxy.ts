@@ -44,7 +44,8 @@ export async function proxy(request: NextRequest) {
     "frame-src https://www.youtube-nocookie.com https://www.youtube.com",
     // L'Alambic : aperçu des sons et vidéos de l'appareil (adresses blob: locales, rien ne sort).
     // Espace de stockage : vidéos des articles (lien temporaire vers lequel /fichiers/… redirige).
-    `media-src 'self' blob:${stockage}`,
+    // everyayah.com : les récitations du Coran, verset par verset (l'arabe, « Du mot à la page »).
+    `media-src 'self' blob: https://everyayah.com${stockage}`,
     "font-src 'self' data:",
     // data: : les encodeurs MP3 et FLAC de L'Alambic lisent leur moteur WebAssembly, intégré au code
     // lui-même. Une adresse data: ne sort jamais de la page : elle n'ouvre aucune connexion.

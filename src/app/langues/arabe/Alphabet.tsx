@@ -24,6 +24,9 @@ import { Bouche, useSonEtGeste } from "./Bouche";
 import { Ecouter, MotColore, SansVoixArabe } from "./outils";
 import { ETAPES_LECTURE, etapeLecture } from "@/lib/langues/arabe/lecture";
 import { EtapeLectureVue, LisToutSeul, ParcoursLecture } from "./Lecture";
+import { LecteurPage, LecteurSourate } from "./LecteurCoran";
+import { PageEchelle, PalierVue } from "./Pont";
+import { palierDe } from "@/lib/langues/arabe/coran/pont";
 import { description, Prononciation, syllabe } from "./Prononciation";
 import { BienPrononcer } from "./BienPrononcer";
 import { QuizAlphabet } from "./QuizAlphabet";
@@ -62,7 +65,7 @@ function useEtatsLettres() {
 }
 
 export function Alphabet({ detail, onOuvrir }: { detail: string | null; onOuvrir: Ouvrir }) {
-  const [genre, id] = (detail ?? "").split("/");
+  const [genre, id, reste] = (detail ?? "").split("/");
   if (genre === "lettre" && lettreDe(id)) return <FicheLettre lettre={lettreDe(id)!} onOuvrir={onOuvrir} />;
   if (genre === "signe" && signeDe(id)) return <FicheSigne id={id} onOuvrir={onOuvrir} />;
   if (genre === "etape" && PARCOURS_ALPHABET.some((e) => e.id === id)) return <Etape n={id} onOuvrir={onOuvrir} />;
@@ -83,6 +86,11 @@ export function Alphabet({ detail, onOuvrir }: { detail: string | null; onOuvrir
   // Apprendre à lire : le parcours (« lire ») et chacune de ses étapes (« lire/fatha »).
   // « Lis tout seul » : de vrais mots de 2, 3, 4, 5 lettres et plus, lus sans aide (« lire/seul »).
   if (genre === "lire" && id === "seul") return <LisToutSeul onOuvrir={onOuvrir} />;
+  // « Du mot à la page » : un palier (« lire/pont/liaisons »), une sourate (« lire/sourate/108 »), une page (« lire/page/2 »).
+  if (genre === "lire" && id === "pont" && !reste) return <PageEchelle onOuvrir={onOuvrir} />;
+  if (genre === "lire" && id === "pont" && reste && palierDe(reste)) return <PalierVue key={reste} id={reste} onOuvrir={onOuvrir} />;
+  if (genre === "lire" && id === "sourate" && Number(reste) >= 1 && Number(reste) <= 114) return <LecteurSourate key={reste} s={Number(reste)} onOuvrir={onOuvrir} />;
+  if (genre === "lire" && id === "page" && Number(reste) >= 1 && Number(reste) <= 604) return <LecteurPage key={reste} page={Number(reste)} onOuvrir={onOuvrir} />;
   if (genre === "lire" && id && etapeLecture(id)) return <EtapeLectureVue key={id} id={id} onOuvrir={onOuvrir} />;
   if (genre === "lire") return <ParcoursLecture onOuvrir={onOuvrir} />;
   return <AccueilAlphabet onOuvrir={onOuvrir} />;
@@ -144,6 +152,17 @@ function AccueilAlphabet({ onOuvrir }: { onOuvrir: Ouvrir }) {
           <span>
             {LECONS_TAJWID.length} leçons pour réciter le Coran dans la lecture de Ḥafṣ : nūn et mīm sākin, ghunna, allongements en temps, qalqala, rāʾ, arrêt… sur des versets en couleur, avec des exercices corrigés.
           </span>
+        </span>
+        <ArrowRight className="size-5 shrink-0" aria-hidden="true" />
+      </button>
+
+      <button type="button" className="ar-lec-banniere ar-pont-banniere" onClick={() => onOuvrir("lire/pont")}>
+        <span className="ar-lec-banniere-mot ar-pont-banniere-mot" lang="ar" dir="rtl" aria-hidden="true">
+          ﴿١﴾
+        </span>
+        <span>
+          <strong>Du mot à la page du Coran</strong>
+          <span>Treize paliers : les mots du muṣḥaf, les liaisons, les versets, les signes d&apos;arrêt, les pièges, les sourates, jusqu&apos;aux 604 pages, avec un récitateur.</span>
         </span>
         <ArrowRight className="size-5 shrink-0" aria-hidden="true" />
       </button>
