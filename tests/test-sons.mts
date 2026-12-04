@@ -146,6 +146,28 @@ const ok = (m: string) => console.log(`OK ${m}`);
   ok(`Coran : ${entrees.length} mots et passages du pont sur ${total} dits par al-Ḥuṣarī (les autres n'ont pas de passage propre : voix de secours), ${pile} versets alignés sur 6 236`);
 }
 
+/* ---------- Ce qui reste pour une voix générée : jamais l'alphabet ni le Coran ---------- */
+{
+  const { aGenerer, inventaireVoix, PRIORITES } = await import("../scripts/langues/arabe/sons/inventaire.mts");
+  const appels = await inventaireVoix();
+  const liste = await aGenerer();
+  const studio = new Set(aEnregistrer().map((x) => x.cle));
+  assert.ok(liste.every(([cle]) => !studio.has(cle)), "l'alphabet reste au studio");
+  assert.equal(new Set(liste.map(([cle]) => cle)).size, liste.length, "chaque texte dit une seule fois");
+  for (const [cle, dit, p] of liste) {
+    assert.equal(cle, empreinteSon(dit));
+    assert.ok(p >= 1 && p <= 7, `priorité ${p}`);
+  }
+  // Les mots du Coran et l'alphabet sont marqués « jamais générés » (priorité 0).
+  const jamais = ["nom de lettre", "exemple de lettre", "lettre et voyelle", "signe", "exemple de signe", "paire", "ligne de syllabes", "syllabe", "son seul", "mot du Coran", "passage du Coran"];
+  for (const x of appels) if (jamais.includes(x.ou)) assert.equal(x.p, 0, x.ou);
+  assert.ok(appels.some((x) => x.ou === "mot du Coran") && appels.some((x) => x.ou === "syllabe"));
+  // Les rangs sont dans l'ordre de la validation : le parcours de lecture d'abord.
+  assert.equal(liste[0][2], 1);
+  for (const p of [1, 2, 3, 4, 5, 6, 7]) assert.ok(liste.some((x) => x[2] === p), PRIORITES[p]);
+  ok(`à générer : ${liste.length} textes dits (sans l'alphabet ni le Coran), rangés du parcours de lecture aux histoires`);
+}
+
 /* ---------- Les sources et leurs licences ---------- */
 {
   const ids = new Set<string>();
