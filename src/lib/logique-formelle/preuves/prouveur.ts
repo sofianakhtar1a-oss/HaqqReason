@@ -32,8 +32,10 @@ const NOMS = ["a", "b", "c", "d", "e", "k", "m", "n", "s", "t"];
 
 export type VerdictProuveur = "insatisfiable" | "satisfiable" | "inconnu";
 
-export function prouveur(depart: Formule[], budget = 20000): VerdictProuveur {
+export function prouveur(depart: Formule[], budget = 20000, delaiMs = 4000): VerdictProuveur {
   let pas = 0;
+  // Une limite de temps en plus du nombre de pas : avec l'identité et des fonctions, un pas peut coûter cher.
+  const echeance = Date.now() + delaiMs;
   const noms = new Set<string>();
   depart.forEach((f) => constantes(f).forEach((c) => noms.add(c)));
   const termes: Terme[] = [];
@@ -156,7 +158,7 @@ export function prouveur(depart: Formule[], budget = 20000): VerdictProuveur {
 
   function fermer(b: Branche): boolean {
     for (;;) {
-      if (++pas > budget) throw new BudgetEpuise();
+      if (++pas > budget || (pas % 16 === 0 && Date.now() > echeance)) throw new BudgetEpuise();
       // α, δ et littéraux d'abord.
       const k = b.file.findIndex((f) => {
         const d = decomposition(f);

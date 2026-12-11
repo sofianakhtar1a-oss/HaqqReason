@@ -203,11 +203,12 @@ class Ecrivain {
       return;
     }
     if ((t.nom === "+" || t.nom === "×") && t.args.length === 2) {
-      const entoure = parent === "×" && t.nom === "+";
+      // + et × s'associent à gauche, × lie plus fort que + : x + (y + z) et x × (y × z) gardent leurs parenthèses.
+      const entoure = (parent === "×" && t.nom === "+") || parent === "×d" || (parent === "+d" && t.nom === "+");
       if (entoure) this.pousser("(", "ponctuation", chemin, "paren");
       this.terme(t.args[0], chemin, t.nom);
       this.pousser(` ${t.nom} `, "fonction", chemin, "terme");
-      this.terme(t.args[1], chemin, t.nom === "+" ? "+d" : "×");
+      this.terme(t.args[1], chemin, t.nom === "+" ? "+d" : "×d");
       if (entoure) this.pousser(")", "ponctuation", chemin, "paren");
       return;
     }

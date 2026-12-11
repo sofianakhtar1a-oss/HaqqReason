@@ -9,8 +9,16 @@
 import type { RegleDN, Ref } from "../preuves/deduction-naturelle";
 import type { LangageId } from "../syntaxe/langages";
 import type { StructureSaisie } from "../exercices/premier-ordre";
+import type { ProprieteCadre, SystemeModal } from "../semantique/kripke";
+import type { BlocsArguments, ExercicesArguments } from "./types-arguments";
+import type { BlocsTemps, ExercicesTemps } from "./types-temps";
+import type { BlocsValeurs, ExercicesValeurs } from "./types-valeurs";
 
 export type { StructureSaisie };
+
+/** Un modèle de Kripke écrit dans un chapitre : mondes, flèches par relation (« » pour □, « K:a » pour le savoir de a,
+ * un nom de programme en logique dynamique), et les mondes où chaque variable est vraie. */
+export type ModeleSaisi = { mondes: string[]; relations: Record<string, [string, string][]>; valuation: Record<string, string[]>; spheres?: Record<string, string[][]> };
 
 /** Une ligne de preuve de Fitch : formule, profondeur, règle, références. */
 export type LignePreuve = [string, number, RegleDN, ...Ref[]];
@@ -22,8 +30,8 @@ export type Bloc =
   | { b: "ex"; titre?: string; t: string | string[] }
   | { b: "piege"; titre?: string; t: string | string[] }
   | { b: "retenir"; titre?: string; t: string | string[] }
-  | { b: "thm"; nom?: string; t: string; preuve?: string | string[] }
-  | { b: "rem"; t: string }
+  | { b: "thm"; nom?: string; t: string | string[]; preuve?: string | string[] }
+  | { b: "rem"; t: string | string[]; titre?: string }
   | { b: "histoire"; titre?: string; t: string | string[] }
   | { b: "liste"; items: string[]; num?: boolean }
   | { b: "formule"; f: string; l?: LangageId; legende?: string }
@@ -50,7 +58,13 @@ export type Bloc =
   /** Une structure et des formules : on en choisit une, on voit sa valeur et pourquoi. */
   | { b: "evaluateur-po"; structure: StructureSaisie; formules: string[]; l?: LangageId; legende?: string }
   /** Les liaisons d'une formule : on touche un quantificateur, les variables qu'il lie s'éclairent. */
-  | { b: "liaisons"; f: string; l?: LangageId; legende?: string };
+  | { b: "liaisons"; f: string; l?: LangageId; legende?: string }
+  /** Un modèle de Kripke dessiné ; avec des formules, on voit en quels mondes chacune est vraie, et pourquoi. */
+  | { b: "kripke"; modele: ModeleSaisi; formules?: string[]; l?: LangageId; titre?: string; legende?: string }
+  /** Logiques à plusieurs valeurs, floue, intuitionniste ; LTL et CTL ; argumentation et ALC (voir types-*.ts). */
+  | BlocsValeurs
+  | BlocsTemps
+  | BlocsArguments;
 
 export type Section = { id: string; titre: string; blocs: Bloc[] };
 
@@ -100,6 +114,19 @@ export type Exercice = Base &
     /** Mettre sous forme prénexe, ou sous forme de Skolem. */
     | { type: "prenexe"; formule: string }
     | { type: "skolem"; formule: string }
+    /** Mondes possibles : la formule est-elle vraie en ce monde ? */
+    | { type: "monde"; modele: ModeleSaisi; formule: string; monde: string }
+    /** En quels mondes la formule est-elle vraie ? */
+    | { type: "mondes"; modele: ModeleSaisi; formule: string }
+    /** Valide dans ce système ? Sinon, un contre-modèle à construire (avec `premisses` : conséquence locale). */
+    | { type: "valide-modal"; formule: string; systeme: SystemeModal; premisses?: string[] }
+    /** Construire un modèle (dans la classe du système, s'il est donné) et un monde où `vraies` sont vraies et `fausses` fausses. */
+    | { type: "construire-kripke"; vraies: string[]; fausses: string[]; systeme?: SystemeModal; tailleMax?: number }
+    /** Quelles propriétés a la relation de ce cadre ? */
+    | { type: "cadre"; modele: ModeleSaisi; cle?: string; proprietes?: ProprieteCadre[] }
+    | ExercicesValeurs
+    | ExercicesTemps
+    | ExercicesArguments
   );
 
 export type TypeExercice = Exercice["type"];

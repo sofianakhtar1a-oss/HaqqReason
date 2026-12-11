@@ -1,0 +1,141 @@
+/* Les styles des exercices « valeurs » (voir _ui/ExercicesValeurs.tsx). */
+
+/* Une valeur d'une matrice : désignée = cadre plein et fond teinté ; non désignée = cadre pointillé (la forme porte l'information, pas la seule couleur). */
+.lf-vn {
+  display: inline-block;
+  min-width: 1.9rem;
+  padding: 0.05rem 0.45rem;
+  border-radius: 0.5rem;
+  border: 1.5px dashed var(--trait);
+  font-family: "KaTeX_Main", Georgia, serif;
+  font-weight: 600;
+  text-align: center;
+  color: var(--encre);
+}
+.lf-vn[data-des="oui"] {
+  border-style: solid;
+  border-color: color-mix(in srgb, var(--lf-juste) 70%, var(--trait));
+  background: color-mix(in srgb, var(--lf-juste) 16%, transparent);
+}
+
+/* Les cases à toucher (tables à compléter, grille d'un connecteur). */
+.lf-case-n {
+  min-width: 2.75rem;
+  min-height: 2.5rem;
+  font-family: "KaTeX_Main", Georgia, serif;
+  border-style: dashed;
+}
+.lf-case-n[data-des="oui"] {
+  border-style: solid;
+  border-color: color-mix(in srgb, var(--lf-juste) 70%, var(--trait));
+  background: color-mix(in srgb, var(--lf-juste) 14%, var(--surface));
+  color: var(--encre);
+}
+.lf-case-n[data-des="non"] {
+  color: var(--encre);
+  border-color: var(--trait);
+}
+.lf-case-n.est-choisie {
+  outline: 2.5px solid var(--accent);
+  outline-offset: 1px;
+}
+.lf-case-n.est-fausse::after {
+  content: "\2717";
+  margin-left: 0.2rem;
+  color: var(--lf-faux);
+}
+.lf-grille-matrice th {
+  font-weight: 500;
+}
+.lf-interrupteur-n {
+  min-height: 2.5rem;
+}
+
+/* Les curseurs de la logique floue. */
+.lf-curseurs {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0.6rem 0 1rem;
+}
+.lf-curseur {
+  display: grid;
+  gap: 0.2rem;
+}
+.lf-curseur input[type="range"] {
+  width: 100%;
+  min-height: 2.5rem;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.lf-curseur input[type="range"]:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.lf-tnormes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.7rem;
+}
+.lf-segment-large {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+  padding: 0.4rem 0.9rem;
+  min-width: 6.5rem;
+}
+.lf-champ-degre {
+  max-width: 12rem;
+  margin-top: 0.4rem;
+}
+
+/* L'éditeur de contre-modèle intuitionniste. */
+.lf-grille-fixe {
+  display: inline-grid;
+  place-items: center;
+  border-style: dotted;
+  color: var(--encre-douce);
+  cursor: default;
+}
+.lf-grille-case.est-deduite {
+  border-style: dashed;
+  color: var(--encre-douce);
+}
+.lf-controle-mono {
+  margin: 0.3rem 0;
+  font-size: 0.92rem;
+}
+.lf-controle-mono.est-vraie {
+  color: var(--lf-juste);
+}
+.lf-controle-mono.est-fausse {
+  color: var(--lf-faux);
+}
+.lf-preuve-texte {
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 0.5rem 0 1rem;
+  padding: 0.8rem 1rem;
+  border-radius: 0.8rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+  color: var(--encre);
+  font-family: "KaTeX_Main", "Cambria Math", "Segoe UI Symbol", monospace;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  white-space: pre;
+}
+
+@media (max-width: 480px) {
+  .lf-segment-large {
+    min-width: 5.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lf-case-n,
+  .lf-vn {
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+  }
+}

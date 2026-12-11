@@ -164,6 +164,11 @@ verifier("prénexe : pas prénexe", corrigerPrenexe("∀x Fx → ∃y Gy", "po",
   verifier("Skolem : deux existentiels", corrigerSkolem("∀x∃y∀z∃w(Rxy ∧ Rzw)", "po", "∀x∀z(R(x, f(x)) ∧ R(z, g(x, z)))").juste);
   verifier("Skolem : mauvaise dépendance", !corrigerSkolem("∀x∃y∀z∃w(Rxy ∧ Rzw)", "po", "∀x∀z(R(x, f(x)) ∧ R(z, g(z)))").juste);
   verifier("Skolem : il reste un ∃", corrigerSkolem("∀x∃y Rxy", "po", "∀x∃y Rxy").message.includes("existentiel"));
+  // ∃x Fx ∧ ∀y Gy : prénexe ∃x∀y ou ∀y∃x, deux formes de Skolem légitimes.
+  verifier("Skolem : prénexe ∃∀ (constante)", corrigerSkolem("∃x Fx ∧ ∀y Gy", "po", "∀y(Fc ∧ Gy)").juste);
+  verifier("Skolem : prénexe ∀∃ (fonction)", corrigerSkolem("∃x Fx ∧ ∀y Gy", "po", "∀y(F(f(y)) ∧ Gy)").juste);
+  verifier("Skolem : ∀∀ dans l'autre ordre", corrigerSkolem("∀x∀y∃z Rxyz", "po", "∀y∀x R(x, y, f(y, x))").juste);
+  verifier("Skolem : dépendance inventée refusée", !corrigerSkolem("∀x∃y Rxy", "po", "∀x R(x, f(a))").juste);
 }
 
 /* ---------- Le métalangage dans les textes ---------- */
@@ -183,6 +188,9 @@ const metas: [string, boolean][] = [
   ["p₁, …, pₙ ⊨ q", true],
 ];
 for (const [s, ok] of metas) verifier(`métalangage : ${s}`, Boolean(analyserMeta(s, "prop")) === ok);
+for (const [s, ok] of [["∀x", true], ["∃!y", true], ["socrate", true], ["f(x)", true], ["x", true], ["{a, b}", true], ["∀x Fx ⊨ Fa", true], ["Fa ∧", false]] as [string, boolean][])
+  verifier(`métalangage (po) : ${s}`, Boolean(analyserMeta(s, "po")) === ok);
+verifier("terme seul en prop : refusé", !analyserMeta("socrate", "prop"));
 
 console.log(`${total - echecs} / ${total} tests réussis.`);
 if (echecs > 0) process.exit(1);

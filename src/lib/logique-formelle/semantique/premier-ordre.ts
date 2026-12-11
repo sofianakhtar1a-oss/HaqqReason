@@ -261,12 +261,14 @@ function* interpretations(sig: Signature, n: number, aleatoire: boolean, budget:
 }
 
 /** Un modèle fini de toutes ces formules closes (domaines de 1 à tailleMax), ou null s'il n'y en a pas dans ces limites. */
-export function chercherModele(fs: Formule[], tailleMax = 4, budget = 60000): Structure | null {
+export function chercherModele(fs: Formule[], tailleMax = 4, budget = 60000, delaiMs = 3000): Structure | null {
   const sig = signature(...fs);
+  const echeance = Date.now() + delaiMs;
   for (let n = 1; n <= tailleMax; n++) {
     let essais = 0;
     for (const M of interpretations(sig, n, false, budget)) {
       essais++;
+      if (essais % 256 === 0 && Date.now() > echeance) return null;
       try {
         if (fs.every((f) => satisfait(f, M))) return M;
       } catch {

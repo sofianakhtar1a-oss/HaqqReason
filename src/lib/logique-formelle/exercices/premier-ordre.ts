@@ -551,9 +551,53 @@ export function versPrenexe(f: Formule): Formule {
   return prefixe.reduceRight<Formule>((corps, x) => ({ t: "quant", q: x.q, v: x.v, f: corps }), matrice);
 }
 
+/**
+ * Toutes les formes prénexes qu'on obtient par les lois de passage (au plus `max`) : à chaque connecteur binaire,
+ * les quantificateurs des deux côtés peuvent sortir dans n'importe quel ordre entrelacé ; dans le préfixe, deux
+ * quantificateurs consécutifs de même sorte commutent. La première est celle de `versPrenexe`.
+ */
+export function prenexes(f: Formule, max = 240): Formule[] {
+  const premiere = versPrenexe(f);
+  let g = premiere;
+  const prefixe: { q: "tout" | "existe" | "unique"; v: string }[] = [];
+  while (g.t === "quant") {
+    prefixe.push({ q: g.q, v: g.v });
+    g = g.f;
+  }
+  const matrice = g;
+  // Les ordres admissibles : une variable ne peut sortir avant une autre que si l'ordre d'origine les sépare par
+  // des sortes différentes… on les engendre simplement : échanges de quantificateurs adjacents de même sorte, et
+  // entrelacements donnés par la structure (reconstruits en essayant les permutations qui restent équivalentes).
+  const vus = new Set<string>();
+  const sortie: Formule[] = [];
+  const construire = (pre: typeof prefixe): Formule => pre.reduceRight<Formule>((corps, x) => ({ t: "quant", q: x.q, v: x.v, f: corps }), matrice);
+  const file: (typeof prefixe)[] = [prefixe];
+  while (file.length && sortie.length < max) {
+    const pre = file.shift()!;
+    const cle = pre.map((x) => `${x.q}${x.v}`).join(" ");
+    if (vus.has(cle)) continue;
+    vus.add(cle);
+    sortie.push(construire(pre));
+    for (let i = 0; i + 1 < pre.length; i++) {
+      const suivant = [...pre];
+      [suivant[i], suivant[i + 1]] = [suivant[i + 1], suivant[i]];
+      const k = suivant.map((x) => `${x.q}${x.v}`).join(" ");
+      if (vus.has(k)) continue;
+      // Deux quantificateurs de même sorte commutent toujours ; de sortes différentes, seulement si la
+      // variable intérieure ne dépend pas de la place : on le vérifie par l'équivalence (petits cas seulement).
+      if (pre[i].q === pre[i + 1].q || equivalentesPO(construire(pre), construire(suivant)).verdict === "oui") file.push(suivant);
+    }
+  }
+  return sortie;
+}
+
 /** La forme de Skolem d'une formule close : prénexe, puis chaque ∃y remplacé par un symbole neuf des ∀ qui le précèdent. */
 export function skolemiser(f: Formule, noms: { constantes: string[]; fonctions: string[] } = { constantes: ["c", "d", "e", "c₁", "c₂", "c₃"], fonctions: ["f", "g", "h", "f₁", "f₂", "f₃"] }): Formule {
-  const p = versPrenexe(f);
+  return skolemiserPrenexe(versPrenexe(f), f, noms);
+}
+
+/** La skolémisation d'une forme prénexe p de f (les symboles neufs évitent ceux de f). */
+function skolemiserPrenexe(p: Formule, f: Formule, noms: { constantes: string[]; fonctions: string[] } = { constantes: ["c", "d", "e", "c₁", "c₂", "c₃"], fonctions: ["f", "g", "h", "f₁", "f₂", "f₃"] }): Formule {
   const sig = signature(f);
   const prisC = new Set(sig.constantes);
   const prisF = new Set(sig.fonctions.keys());
@@ -639,6 +683,8 @@ export function corrigerSkolem(formule: string, l: LangageId, reponse: string): 
   const phi = lire(formule, l);
   const reference = skolemiser(phi);
   const attendu = ecrire(reference);
+  // Toutes les formes de Skolem légitimes : une par forme prénexe possible.
+  const candidates = prenexes(phi).map((p) => skolemiserPrenexe(p, phi));
   const r = analyser(reponse, l);
   if (!r.ok) return { juste: false, message: "Ta réponse n'est pas une formule bien formée.", details: [r.erreur.message] };
   const rep = r.valeur;
@@ -656,11 +702,16 @@ export function corrigerSkolem(formule: string, l: LangageId, reponse: string): 
   if (ariteR.length !== ariteE.length)
     return { juste: false, message: `Il faut ${ariteE.length} symbole${ariteE.length > 1 ? "s" : ""} neuf${ariteE.length > 1 ? "s" : ""}, un par quantificateur existentiel ; tu en as ${ariteR.length}.`, details: [], attendu };
   if (ariteR.length <= 6) {
-    for (const perm of permutations(ariteE)) {
-      if (perm.some(([, n], i) => n !== ariteR[i][1])) continue;
-      const table: Record<string, string> = {};
-      perm.forEach(([nom], i) => (table[nom] = ariteR[i][0]));
-      if (alphaEquivalentes(renommerSymboles(reference, table), rep)) return { juste: true, message: "Juste : c'est une forme de Skolem de la formule.", details: [] };
+    for (const candidate of candidates) {
+      const nc = nouveauxSymboles(phi, candidate);
+      const ariteC = [...nc.constantes.map((c) => [c, 0] as [string, number]), ...nc.fonctions];
+      if (ariteC.length !== ariteR.length) continue;
+      for (const perm of permutations(ariteC)) {
+        if (perm.some(([, n], i) => n !== ariteR[i][1])) continue;
+        const table: Record<string, string> = {};
+        perm.forEach(([nom], i) => (table[nom] = ariteR[i][0]));
+        if (alphaEquivalentes(renommerSymboles(candidate, table), rep)) return { juste: true, message: "Juste : c'est une forme de Skolem de la formule.", details: [] };
+      }
     }
   }
   return {

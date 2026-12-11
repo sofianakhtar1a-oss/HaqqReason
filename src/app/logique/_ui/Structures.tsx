@@ -1,5 +1,6 @@
 "use client";
 
+import { TexteSur } from "./Texte";
 import { useMemo, useState } from "react";
 import { Minus, Plus } from "lucide-react";
 import { expliquerSatisfaction, signatureDe, type StructureSaisie, valeursDuCorps, versStructure } from "@/lib/logique-formelle/exercices/premier-ordre";
@@ -155,7 +156,7 @@ export function StructureVue({ structure, titre, legende }: { structure: Structu
           </span>
         </div>
       ))}
-      {legende && <p className="lf-legende">{legende}</p>}
+      {legende && <p className="lf-legende"><TexteSur t={legende} l="po" /></p>}
     </figure>
   );
 }
@@ -396,7 +397,7 @@ export function EvaluateurPO({ structure, formules, l = "po", legende }: { struc
           </ul>
         </div>
       )}
-      {legende && <p className="lf-legende">{legende}</p>}
+      {legende && <p className="lf-legende"><TexteSur t={legende} l={l} /></p>}
     </div>
   );
 }
@@ -451,7 +452,7 @@ export function LiaisonsVue({ f, l = "po", legende }: { f: string; l?: LangageId
       <p className="lf-legende" aria-live="polite">
         {message}
       </p>
-      {legende && <p className="lf-legende">{legende}</p>}
+      {legende && <p className="lf-legende"><TexteSur t={legende} l={l} /></p>}
     </figure>
   );
 }

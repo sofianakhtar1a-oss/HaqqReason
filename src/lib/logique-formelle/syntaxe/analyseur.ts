@@ -167,6 +167,13 @@ class Analyseur {
 
   /* ---------- Formules ---------- */
 
+  /** Un terme qui occupe toute la source (« x = f(y) » n'est pas un terme). */
+  termeComplet(): Terme {
+    const t = this.terme();
+    if (this.j.k !== "fin") this.erreur(`Ce n'est pas un terme seul : « ${this.j.v} » est en trop.`);
+    return t;
+  }
+
   formuleComplete(): Formule {
     const f = this.formule(0);
     if (this.j.k !== "fin") {
@@ -789,10 +796,7 @@ export function analyserSequent(source: string, langage: LangageId = "prop"): An
 
 /** Analyse un terme seul. */
 export function analyserTerme(source: string, langage: LangageId = "po"): Analyse<Terme> {
-  return enveloppe(source, langage, (a) => {
-    const t = a.terme();
-    return t;
-  });
+  return enveloppe(source, langage, (a) => a.termeComplet());
 }
 
 const CACHE = new Map<string, Formule>();

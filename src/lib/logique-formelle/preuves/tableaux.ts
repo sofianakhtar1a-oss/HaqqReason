@@ -323,13 +323,18 @@ export function contradictionIdentite(fs: Formule[]): [number, number] | null {
 export class Congruence {
   private parent = new Map<string, string>();
   private termes = new Map<string, Terme>();
+  /** Un terme neuf a été enregistré depuis la dernière propagation (f(a) vu pour la première fois après a = b). */
+  private neuf = false;
 
   private cle(t: Terme): string {
     const k = ecrireTerme(t);
     if (!this.termes.has(k)) {
       this.termes.set(k, t);
       this.parent.set(k, k);
-      if (t.t === "fn") t.args.forEach((a) => this.cle(a));
+      if (t.t === "fn") {
+        t.args.forEach((a) => this.cle(a));
+        this.neuf = true;
+      }
     }
     return k;
   }
@@ -350,6 +355,7 @@ export class Congruence {
 
   /** f(s…) ≈ f(t…) quand s ≈ t, jusqu'à stabilité. */
   private propager() {
+    this.neuf = false;
     let change = true;
     while (change) {
       change = false;
@@ -372,7 +378,11 @@ export class Congruence {
 
   meme(a: Terme, b: Terme): boolean {
     if (memeTerme(a, b)) return true;
-    return this.racine(this.cle(a)) === this.racine(this.cle(b));
+    const ka = this.cle(a);
+    const kb = this.cle(b);
+    // Des termes composés découverts maintenant doivent hériter des identités déjà connues.
+    if (this.neuf) this.propager();
+    return this.racine(ka) === this.racine(kb);
   }
 }
 

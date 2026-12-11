@@ -1,0 +1,176 @@
+/* Les styles des exercices « temps » (voir _ui/ExercicesTemps.tsx) : traces lasso, structures CTL, dépliage. */
+
+/* ---------- Une trace dessinée ---------- */
+
+.lf-trace {
+  margin: 1rem 0;
+  display: grid;
+  gap: 0.4rem;
+}
+.lf-trace-defil {
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+}
+.lf-trace svg {
+  display: block;
+  margin-inline: auto;
+}
+.lf-trace-case {
+  fill: var(--surface-forte);
+  stroke: var(--trait);
+  stroke-width: 1.5;
+}
+.lf-trace-case.est-vrai {
+  fill: color-mix(in srgb, var(--lf-juste) 24%, var(--surface-forte));
+  stroke: var(--lf-juste);
+}
+.lf-trace-case.est-faux {
+  fill: color-mix(in srgb, var(--lf-faux) 16%, var(--surface-forte));
+  stroke: color-mix(in srgb, var(--lf-faux) 70%, var(--trait));
+}
+.lf-trace-case.est-marque {
+  fill: color-mix(in srgb, var(--accent) 26%, var(--surface-forte));
+  stroke: var(--accent);
+}
+.lf-trace-case.est-choisi {
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+.lf-trace-boucle {
+  fill: none;
+  stroke: var(--trait);
+  stroke-width: 1.5;
+  stroke-dasharray: 5 4;
+}
+.lf-trace-lien,
+.lf-graphe-fleche {
+  stroke: var(--encre-douce);
+  stroke-width: 1.6;
+  fill: none;
+}
+.lf-graphe-fleche.est-initiale {
+  stroke-width: 2.2;
+}
+.lf-trace-pointe {
+  fill: var(--encre-douce);
+}
+.lf-trace-index,
+.lf-trace-etiquette {
+  fill: var(--encre-douce);
+  font-size: 12.5px;
+  font-family: var(--font-sans, system-ui, sans-serif);
+  pointer-events: none;
+}
+.lf-trace-atomes {
+  fill: var(--encre);
+  font-family: "KaTeX_Math", "KaTeX_Main", Georgia, serif;
+  font-style: italic;
+  font-size: 15px;
+  pointer-events: none;
+}
+.lf-trace-badge {
+  fill: var(--lf-juste);
+  stroke: var(--surface);
+  stroke-width: 1.5;
+}
+.lf-trace-badge.est-faux {
+  fill: var(--lf-faux);
+}
+.lf-trace-badge-texte {
+  fill: var(--surface);
+  font-size: 12px;
+  font-weight: 700;
+  pointer-events: none;
+}
+.lf-trace .lf-kripke-touche:focus-visible .lf-trace-case {
+  stroke: var(--accent);
+  stroke-width: 3;
+  stroke-dasharray: 4 2;
+}
+
+/* ---------- Une structure CTL ---------- */
+
+.lf-graphe .lf-kripke-monde.est-nouveau {
+  stroke: var(--accent);
+  stroke-width: 4;
+}
+.lf-temps-etape {
+  display: grid;
+  gap: 0.35rem;
+}
+.lf-temps-etape-titre {
+  margin: 0;
+  font-weight: 600;
+}
+.lf-temps-etape .lf-p {
+  margin: 0.15rem 0;
+}
+
+/* ---------- Une trace dépliée ---------- */
+
+.lf-depli {
+  margin: 1rem 0;
+  display: grid;
+  gap: 0.6rem;
+  padding: 0.9rem 1rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+}
+.lf-depli-liste {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.lf-depli-case,
+.lf-depli-suite {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 0.1rem;
+  min-width: 3.6rem;
+  min-height: 3.6rem;
+  padding: 0.25rem 0.4rem;
+  border-radius: 0.7rem;
+  border: 1.5px solid var(--trait);
+  background: var(--surface);
+  text-align: center;
+}
+.lf-depli-case.est-tour-impair {
+  border-color: color-mix(in srgb, var(--accent) 60%, var(--trait));
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+}
+.lf-depli-case.est-tour-pair {
+  border-style: dashed;
+  border-color: color-mix(in srgb, var(--accent) 60%, var(--trait));
+  background: color-mix(in srgb, var(--accent) 5%, var(--surface));
+}
+.lf-depli-suite {
+  border-style: dotted;
+  color: var(--encre-douce);
+  font-size: 1.3rem;
+}
+.lf-depli-index,
+.lf-depli-source {
+  font-size: 0.75rem;
+  color: var(--encre-douce);
+  white-space: nowrap;
+}
+.lf-depli-atomes {
+  font-family: "KaTeX_Math", "KaTeX_Main", Georgia, serif;
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--encre);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lf-trace-case,
+  .lf-graphe .lf-kripke-monde {
+    transition:
+      fill 0.15s ease,
+      stroke 0.15s ease;
+  }
+}

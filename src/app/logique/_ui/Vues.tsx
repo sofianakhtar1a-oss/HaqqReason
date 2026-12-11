@@ -1,5 +1,6 @@
 "use client";
 
+import { TexteSur } from "./Texte";
 import { useMemo, useState } from "react";
 import { f as lire } from "@/lib/logique-formelle/syntaxe/analyseur";
 import type { Formule as FormuleAST } from "@/lib/logique-formelle/syntaxe/ast";
@@ -57,7 +58,7 @@ export function TableVue({ f, l = "prop", colonnes = "toutes", legende }: { f: s
           </tbody>
         </table>
       </div>
-      {legende && <figcaption className="lf-legende">{legende}</figcaption>}
+      {legende && <figcaption className="lf-legende"><TexteSur t={legende} l={l} /></figcaption>}
     </figure>
   );
 }
@@ -198,7 +199,7 @@ export function PreuveVue({ lignes, premisses, conclusion, l = "prop", derivees,
   return (
     <figure className="lf-preuve-fitch">
       <LignesFitch lignes={lds} l={l} verdicts={verdict.lignes.map((v) => v.ok)} />
-      {legende && <figcaption className="lf-legende" style={{ paddingLeft: "0.5rem" }}>{legende}</figcaption>}
+      {legende && <figcaption className="lf-legende" style={{ paddingLeft: "0.5rem" }}><TexteSur t={legende} l={l} /></figcaption>}
     </figure>
   );
 }
@@ -239,7 +240,7 @@ export function TableauVue({ formules, l = "prop", legende }: { formules: string
   return (
     <figure className="lf-tableau">
       {racine && <NoeudVue n={racine} l={l} developpes={r.tableau.developpes} instances={r.tableau.instances} />}
-      {legende && <figcaption className="lf-legende">{legende}</figcaption>}
+      {legende && <figcaption className="lf-legende"><TexteSur t={legende} l={l} /></figcaption>}
     </figure>
   );
 }
@@ -286,7 +287,7 @@ export function SequentVue({ s, legende }: { s: string; legende?: string }) {
   return (
     <figure className="lf-tableau" style={{ textAlign: "left" }}>
       <SequentNoeud n={r.preuve} />
-      {legende && <figcaption className="lf-legende">{legende}</figcaption>}
+      {legende && <figcaption className="lf-legende"><TexteSur t={legende} l="prop" /></figcaption>}
     </figure>
   );
 }

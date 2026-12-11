@@ -18,7 +18,29 @@ import { occurrencesVariables } from "../src/lib/logique-formelle/syntaxe/liaiso
 import { analyserTerme } from "../src/lib/logique-formelle/syntaxe/analyseur";
 import { estClose } from "../src/lib/logique-formelle/syntaxe/outils";
 
+import { clesDe, validiteDans } from "../src/lib/logique-formelle/exercices/kripke";
+import { type ModeleKripke, problemesModele, rechercherContreModele, vraiEn } from "../src/lib/logique-formelle/semantique/kripke";
+import type { Formule } from "../src/lib/logique-formelle/syntaxe/ast";
+
+import { verifierBlocValeurs, verifierExerciceValeurs } from "./verifier-valeurs.mts";
+import { verifierBlocTemps, verifierExerciceTemps } from "./verifier-temps.mts";
+import { verifierBlocArguments, verifierExerciceArguments } from "./verifier-arguments.mts";
+
 const PREMIER_ORDRE = new Set(["po", "so", "libre"]);
+
+/** Un modèle de Kripke écrit à la main : bien formé, et chaque formule s'y évalue en chaque monde. */
+function modeleCorrect(ou: string, M: ModeleKripke, formules: string[], l: LangageId) {
+  for (const p of problemesModele(M)) erreur(ou, `modèle mal formé : ${p}`);
+  for (const f of formules) {
+    const phi = lit(ou, f, l);
+    if (!phi) continue;
+    try {
+      for (const w of M.mondes) vraiEn(M, w, phi);
+    } catch (x) {
+      erreur(ou, `« ${f} » ne s'évalue pas dans ce modèle : ${x instanceof Error ? x.message : String(x)}`);
+    }
+  }
+}
 
 /** Une structure écrite à la main : chaque constante, chaque n-uplet et chaque valeur de fonction est dans le domaine. */
 function structureCorrecte(ou: string, s: StructureSaisie) {
@@ -76,11 +98,16 @@ function texte(ou: string, t: string | string[] | undefined, l: LangageId) {
 
 function bloc(ou: string, b: Bloc, l: LangageId) {
   const lb = ("l" in b && b.l) || l;
+  if ("legende" in b && typeof b.legende === "string") texte(ou, b.legende, lb);
+  if (verifierBlocValeurs(ou, b, lb, erreur) || verifierBlocTemps(ou, b, lb, erreur) || verifierBlocArguments(ou, b as never, lb, erreur)) return;
   switch (b.b) {
     case "p":
     case "h":
+      texte(ou, b.t, lb);
+      break;
     case "rem":
       texte(ou, b.t, lb);
+      texte(ou, b.titre, lb);
       break;
     case "def":
     case "ex":
@@ -93,6 +120,7 @@ function bloc(ou: string, b: Bloc, l: LangageId) {
     case "thm":
       texte(ou, b.t, lb);
       texte(ou, b.preuve, lb);
+      texte(ou, b.nom, lb);
       break;
     case "liste":
       texte(ou, b.items, lb);
@@ -152,6 +180,10 @@ function bloc(ou: string, b: Bloc, l: LangageId) {
       lit(ou, b.f, lb);
       texte(ou, b.legende, lb);
       break;
+    case "kripke":
+      modeleCorrect(ou, b.modele, b.formules ?? [], lb);
+      texte(ou, b.legende, lb);
+      break;
     case "connecteur":
       if (!symboleSeul(b.op) && !analyser(b.op.trim(), lb).ok) erreur(ou, `glyphe de connecteur inconnu « ${b.op} »`);
       lit(ou, b.f, lb);
@@ -170,6 +202,7 @@ function exercice(ou: string, e: Exercice, l0: LangageId, notions: Set<string>) 
   texte(ou, e.indice, l);
   texte(ou, e.explication, l);
   if (["table", "evaluer", "statut", "reecrire", "complet", "polonaise", "resolution"].includes(e.type) && PREMIER_ORDRE.has(l)) erreur(ou, `le type ${e.type} n'existe qu'en logique propositionnelle`);
+  if (verifierExerciceValeurs(ou, e, l, erreur) || verifierExerciceTemps(ou, e, l, erreur) || verifierExerciceArguments(ou, e as never, l, erreur)) return;
   switch (e.type) {
     case "table":
       e.formules.forEach((f) => lit(ou, f, l));
@@ -227,6 +260,36 @@ function exercice(ou: string, e: Exercice, l0: LangageId, notions: Set<string>) 
       if (!estPrenexe(p) || equivalentesPO(phi, p).verdict !== "oui") erreur(ou, "le moteur ne confirme pas sa propre forme prénexe");
       break;
     }
+    case "monde":
+      modeleCorrect(ou, e.modele, [e.formule], l);
+      if (!e.modele.mondes.includes(e.monde)) erreur(ou, `le monde ${e.monde} n'est pas dans le modèle`);
+      break;
+    case "mondes":
+      modeleCorrect(ou, e.modele, [e.formule], l);
+      break;
+    case "valide-modal": {
+      const ps = (e.premisses ?? []).map((p) => lit(ou, p, l));
+      const c = lit(ou, e.formule, l);
+      if (!c || ps.some((x) => !x)) break;
+      const phi: Formule = ps.length ? { t: "bin", op: "imp", g: (ps as Formule[]).reduce((a, b) => ({ t: "bin", op: "et", g: a, d: b })), d: c } : c;
+      if (validiteDans(phi, e.systeme).verdict === "inconnu") erreur(ou, `le moteur ne tranche pas la validité dans ${e.systeme}`);
+      break;
+    }
+    case "construire-kripke": {
+      const fs = [...e.vraies.map((f) => lit(ou, f, l)), ...e.fausses.map((f) => lit(ou, f, l))];
+      if (fs.some((x) => !x)) break;
+      const vraies = fs.slice(0, e.vraies.length) as Formule[];
+      const fausses = fs.slice(e.vraies.length) as Formule[];
+      const tout = [...vraies, ...fausses.map((f): Formule => ({ t: "un", op: "non", f }))].reduce((a, b) => ({ t: "bin", op: "et", g: a, d: b }));
+      const { cles } = clesDe([tout]);
+      const systemes = e.systeme ? Object.fromEntries((cles.length ? cles : [""]).map((k) => [k, e.systeme!])) : undefined;
+      if (!rechercherContreModele({ t: "un", op: "non", f: tout }, { tailleMax: e.tailleMax ?? 4, systemes }).contreModele) erreur(ou, "aucun modèle de cette taille ne convient : l'exercice n'a pas de solution");
+      break;
+    }
+    case "cadre":
+      modeleCorrect(ou, e.modele, [], l);
+      if (!Object.hasOwn(e.modele.relations, e.cle ?? "")) erreur(ou, `pas de relation « ${e.cle ?? ""} » dans le modèle`);
+      break;
     case "skolem": {
       const phi = lit(ou, e.formule, l);
       if (!phi) break;
@@ -339,8 +402,11 @@ export function verifierChapitre(logique: string, l: LangageId, c: Chapitre, ids
   const ou = `${logique}/${c.id}`;
   bilan.chapitres++;
   if (!idsPrevus.has(c.id)) erreur(ou, "chapitre absent de la carte");
+  texte(ou, c.resume, l);
+  texte(ou, c.titre, l);
   const notions = new Set<string>();
   for (const n of c.notions) {
+    texte(ou, n.nom, l);
     if (notions.has(n.id)) erreur(ou, `notion en double ${n.id}`);
     notions.add(n.id);
   }

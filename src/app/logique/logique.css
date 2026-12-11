@@ -479,6 +479,15 @@
   border-left: 2px solid var(--trait);
   color: var(--encre-douce);
 }
+div.lf-rem > p {
+  margin: 0;
+}
+div.lf-rem > p + p {
+  margin-top: 0.55rem;
+}
+.lf-rem-titre {
+  color: var(--encre);
+}
 
 .lf-liste {
   max-width: var(--lf-mesure);
@@ -1299,6 +1308,7 @@ a.lf-tuile:focus-visible {
 }
 .lf-chapitre-resume {
   font-size: 0.92rem;
+  line-height: 1.5;
   color: var(--encre-douce);
 }
 .lf-chapitre-etat {
@@ -1941,4 +1951,168 @@ button.lf-element {
       background-color 0.15s ease,
       border-color 0.15s ease;
   }
+}
+
+/* ---------- Les mondes possibles ---------- */
+
+.lf-kripke {
+  margin: 1rem 0;
+  display: grid;
+  justify-items: center;
+  gap: 0.4rem;
+}
+.lf-kripke svg {
+  overflow: visible;
+}
+.lf-kripke-monde {
+  fill: var(--surface-forte);
+  stroke: var(--trait);
+  stroke-width: 1.5;
+}
+.lf-kripke-monde.est-vrai {
+  fill: color-mix(in srgb, var(--lf-juste) 24%, var(--surface-forte));
+  stroke: var(--lf-juste);
+}
+.lf-kripke-monde.est-faux {
+  fill: color-mix(in srgb, var(--lf-faux) 16%, var(--surface-forte));
+  stroke: color-mix(in srgb, var(--lf-faux) 70%, var(--trait));
+}
+.lf-kripke-monde.est-marque {
+  fill: color-mix(in srgb, var(--accent) 26%, var(--surface-forte));
+  stroke: var(--accent);
+}
+.lf-kripke-monde.est-choisi {
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+.lf-kripke-nom {
+  fill: var(--encre);
+  font-family: "KaTeX_Math", "KaTeX_Main", Georgia, serif;
+  font-style: italic;
+  font-size: 14px;
+  pointer-events: none;
+}
+.lf-kripke-atomes {
+  fill: var(--encre-douce);
+  font-family: "KaTeX_Math", Georgia, serif;
+  font-style: italic;
+  font-size: 12.5px;
+  pointer-events: none;
+}
+.lf-kripke-touche {
+  cursor: pointer;
+}
+.lf-kripke-touche:focus-visible {
+  outline: none;
+}
+.lf-kripke-touche:focus-visible .lf-kripke-monde {
+  stroke: var(--accent);
+  stroke-width: 3;
+  stroke-dasharray: 4 2;
+}
+.lf-kripke-legende {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3rem 1rem;
+  font-size: 0.85rem;
+  color: var(--encre-douce);
+}
+.lf-kripke-cle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.lf-kripke-trait {
+  display: inline-block;
+  width: 1.4rem;
+  border-top-width: 2px;
+}
+.lf-proprietes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.8rem;
+  font-size: 0.85rem;
+  color: var(--encre-douce);
+}
+.lf-propriete.est-vraie {
+  color: var(--lf-juste);
+}
+.lf-systeme {
+  display: inline-block;
+  padding: 0 0.4rem;
+  border-radius: 0.4rem;
+  border: 1px solid color-mix(in srgb, var(--lf-boite) 60%, var(--trait));
+  color: var(--lf-boite);
+  font-family: "KaTeX_Main", Georgia, serif;
+  font-weight: 700;
+}
+.lf-regle.est-fautive {
+  border-color: var(--lf-faux);
+  box-shadow: 0 0 0 1px var(--lf-faux);
+}
+
+/* Le clavier logique : chaque touche dans la couleur de son connecteur. */
+.lf-touche[data-f="non"] {
+  color: var(--lf-non);
+}
+.lf-touche[data-f="et"] {
+  color: var(--lf-et);
+}
+.lf-touche[data-f="ou"] {
+  color: var(--lf-ou);
+}
+.lf-touche[data-f="imp"] {
+  color: var(--lf-imp);
+}
+.lf-touche[data-f="eq"] {
+  color: var(--lf-eq);
+}
+.lf-touche[data-f="xor"] {
+  color: var(--lf-xor);
+}
+.lf-touche[data-f="nand"] {
+  color: var(--lf-nand);
+}
+.lf-touche[data-f="nor"] {
+  color: var(--lf-nor);
+}
+.lf-touche[data-f="const"] {
+  color: var(--lf-const);
+}
+.lf-touche[data-f="tout"] {
+  color: var(--lf-tout);
+}
+.lf-touche[data-f="existe"] {
+  color: var(--lf-existe);
+}
+.lf-touche[data-f="egal"] {
+  color: var(--lf-egal);
+}
+.lf-touche[data-f="boite"] {
+  color: var(--lf-boite);
+}
+.lf-touche[data-f="diamant"] {
+  color: var(--lf-diamant);
+}
+.lf-touche[data-f="suivant"] {
+  color: var(--lf-suivant);
+}
+.lf-touche[data-f="jusqua"] {
+  color: var(--lf-jusqua);
+}
+.lf-touche[data-f="contrefactuel"] {
+  color: var(--lf-contrefactuel);
+}
+.lf-touche[data-f="strict"] {
+  color: var(--lf-strict);
+}
+.lf-touche[data-f="fort"] {
+  color: var(--lf-fort);
+}
+.lf-touche[data-f="annonce"] {
+  color: var(--lf-annonce);
+}
+.lf-touche[data-f="programme"] {
+  color: var(--lf-programme);
 }

@@ -46,10 +46,14 @@ import {
   ReponseValiditePO,
   SolutionPO,
 } from "./ExercicesPO";
+import { ReponseCadre, ReponseConstruireKripke, ReponseMonde, ReponseMondes, ReponseValideModal, SolutionKripke } from "./ExercicesKripke";
+import { ReponseConsequenceN, ReponseFloue, ReponseForce, ReponseProuvableInt, ReponseTableN, ReponseTautologieN, ReponseValeurN, SolutionValeurs } from "./ExercicesValeurs";
+import { ReponseCtl, ReponseInstants, ReponseTrace, ReponseValideLtl, SolutionTemps } from "./ExercicesTemps";
+import { ReponseAcceptation, ReponseAlcExtension, ReponseAlcSat, ReponseAlcSubsomption, ReponseDung, ReponseEnsemble, ReponseEtiquetage, SolutionArguments } from "./ExercicesArguments";
 import { ArbreRefutationInteractif, EditeurHilbert, ResolutionInteractive, SequentInteractif } from "./Constructions";
 import { EditeurPreuve } from "./EditeurPreuve";
 import { Formule } from "./Formule";
-import { Texte } from "./Texte";
+import { Texte, TexteSur } from "./Texte";
 import { LignesFitch, PreuveVue, SequentVue, TableauVue, TableVue, Valeur } from "./Vues";
 
 /* Un exercice : sa consigne, de quoi répondre, la correction expliquée, les points. */
@@ -80,26 +84,53 @@ const INTITULES: Record<Exercice["type"], string> = {
   unifier: "Unifier",
   prenexe: "Forme prénexe",
   skolem: "Forme de Skolem",
+  monde: "Vraie ou fausse en ce monde ?",
+  mondes: "En quels mondes est-elle vraie ?",
+  "valide-modal": "Valide dans ce système ?",
+  "construire-kripke": "Construire un modèle",
+  cadre: "Les propriétés d'un cadre",
+  "table-n": "Compléter la table à plusieurs valeurs",
+  "valeur-n": "Quelle valeur prend la formule ?",
+  "tautologie-n": "Tautologie de la matrice ?",
+  "consequence-n": "La conséquence est-elle valide ?",
+  floue: "Calculer un degré de vérité",
+  force: "Forcée en ce monde ?",
+  "prouvable-int": "Prouvable en logique intuitionniste ?",
+  trace: "Vraie ou fausse à cet instant ?",
+  instants: "À quels instants est-elle vraie ?",
+  "valide-ltl": "Valide en LTL ?",
+  ctl: "En quels états est-elle vraie ?",
+  dung: "Trouver une extension",
+  ensemble: "Les propriétés d'un ensemble d'arguments",
+  etiquetage: "Étiqueter les arguments",
+  acceptation: "Accepté ou non ?",
+  "alc-sat": "Ce concept est-il satisfiable ?",
+  "alc-subsomption": "Subsomption",
+  "alc-extension": "L'extension d'un concept",
 };
 
-function Retour({ v, points }: { v: Verdict; points: number | null }) {
+function Retour({ v, points, l }: { v: Verdict; points: number | null; l: LangageId }) {
   return (
     <div className={`lf-retour ${v.juste ? "est-juste" : "est-faux"}`} role="status" aria-live="polite">
       <div className="lf-retour-titre">
         {v.juste ? <Check size={18} aria-hidden="true" /> : <X size={18} aria-hidden="true" />}
-        <span>{v.message}</span>
+        <span>
+          <TexteSur t={v.message} l={l} />
+        </span>
         {points !== null && points > 0 && <span className="lf-points">+{points} points</span>}
       </div>
       {v.details.length > 0 && (
         <ul>
           {v.details.map((d, i) => (
-            <li key={i}>{d}</li>
+            <li key={i}>
+              <TexteSur t={d} l={l} />
+            </li>
           ))}
         </ul>
       )}
       {v.attendu && !v.juste && (
         <p className="lf-retour-attendu">
-          Réponse attendue : <strong>{/[∧∨→↔¬∀∃□◇]/.test(v.attendu) ? <Formule f={v.attendu} /> : v.attendu}</strong>
+          Réponse attendue : <strong>{/\$/.test(v.attendu) ? <Texte t={v.attendu} l={l} /> : /[∧∨→↔¬∀∃□◇]/.test(v.attendu) ? <Formule f={v.attendu} l={l} /> : v.attendu}</strong>
         </p>
       )}
     </div>
@@ -149,7 +180,11 @@ export function CarteExercice({ e, cle, numero, l: lChapitre, ouvertAuDepart, no
         <span className="lf-exo-intitule" id={`exo-${e.id}`}>
           <span className="lf-visuellement-cache">Exercice {numero}{fait ? ", réussi" : ""} : </span>
           {INTITULES[e.type]}
-          {notions && <span className="lf-exo-notions">{notions}</span>}
+          {notions && (
+            <span className="lf-exo-notions">
+              <TexteSur t={notions} l={l} />
+            </span>
+          )}
         </span>
         <span className="lf-exo-niveau" aria-label={`Difficulté ${e.niveau} sur 5`}>
           {[1, 2, 3, 4, 5].map((n) => (
@@ -193,7 +228,7 @@ function CorpsExercice({ e, cle, l }: { e: Exercice; cle: string; l: LangageId }
         </p>
       )}
       <Reponse key={essai} e={e} l={l} onVerdict={repondre} verrouille={Boolean(verdict)} />
-      {verdict && <Retour v={verdict} points={points} />}
+      {verdict && <Retour v={verdict} points={points} l={l} />}
       {verdict && e.explication && (
         <p className="lf-rem" style={{ marginTop: "0.8rem" }}>
           <Texte t={e.explication} l={l} />
@@ -336,6 +371,52 @@ function Reponse({ e, l, onVerdict, verrouille }: { e: Exercice; l: LangageId; o
     case "prenexe":
     case "skolem":
       return <ReponseFormeNormalePO e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "monde":
+      return <ReponseMonde e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "mondes":
+      return <ReponseMondes e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "valide-modal":
+      return <ReponseValideModal e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "construire-kripke":
+      return <ReponseConstruireKripke e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "cadre":
+      return <ReponseCadre e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "table-n":
+      return <ReponseTableN e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "valeur-n":
+      return <ReponseValeurN e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "tautologie-n":
+      return <ReponseTautologieN e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "consequence-n":
+      return <ReponseConsequenceN e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "floue":
+      return <ReponseFloue e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "force":
+      return <ReponseForce e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "prouvable-int":
+      return <ReponseProuvableInt e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "trace":
+      return <ReponseTrace e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "instants":
+      return <ReponseInstants e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "valide-ltl":
+      return <ReponseValideLtl e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "ctl":
+      return <ReponseCtl e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "dung":
+      return <ReponseDung e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "ensemble":
+      return <ReponseEnsemble e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "etiquetage":
+      return <ReponseEtiquetage e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "acceptation":
+      return <ReponseAcceptation e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "alc-sat":
+      return <ReponseAlcSat e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "alc-subsomption":
+      return <ReponseAlcSubsomption e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "alc-extension":
+      return <ReponseAlcExtension e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
   }
 }
 
@@ -717,7 +798,7 @@ function ReponseNombre({ e, l, onVerdict, verrouille }: { e: Extract<Exercice, {
 
 function Solution({ e, l }: { e: Exercice; l: LangageId }) {
   const titre = <p className="lf-h3" style={{ marginTop: "1rem" }}>La solution</p>;
-  const po = SolutionPO({ e, l });
+  const po = SolutionPO({ e, l }) ?? SolutionKripke({ e, l }) ?? SolutionValeurs({ e, l }) ?? SolutionTemps({ e, l }) ?? SolutionArguments({ e, l });
   if (po)
     return (
       <>

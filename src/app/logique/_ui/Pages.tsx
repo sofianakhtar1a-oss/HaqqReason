@@ -12,6 +12,7 @@ import { useTextes } from "@/lib/modules/textes-client";
 import { Blocs } from "./Blocs";
 import { CarteExercice } from "./Exercice";
 import { Formule } from "./Formule";
+import { TexteSur } from "./Texte";
 
 /* ---------- L'accueil de l'espace ---------- */
 
@@ -178,7 +179,9 @@ function LienChapitre({ l, c, n, lu: estLu, reussis }: { l: ResumeLogique; c: Re
       <span>
         <span className="lf-chapitre-titre">{c.titre}</span>
         <br />
-        <span className="lf-chapitre-resume">{c.resume}</span>
+        <span className="lf-chapitre-resume">
+          <TexteSur t={c.resume} l={l.langage} />
+        </span>
       </span>
       <span className="lf-chapitre-etat">{c.redige ? `${reussis} / ${c.exercices.length} réussi${c.exercices.length > 1 ? "s" : ""}` : "En préparation"}</span>
     </>
@@ -234,7 +237,9 @@ export function PageChapitre({ l, c, precedent, suivant }: { l: ResumeLogique; c
         Chapitre {numero}
       </p>
       <h1 className="lf-titre">{c.titre}</h1>
-      <p className="lf-chapo">{c.resume}</p>
+      <p className="lf-chapo">
+        <TexteSur t={c.resume} l={l.langage} />
+      </p>
       <div className="lf-chapitre" style={{ marginTop: "1.5rem" }}>
         <nav className="lf-sommaire" aria-label="Sommaire du chapitre">
           <p className="lf-sommaire-titre">Dans ce chapitre</p>

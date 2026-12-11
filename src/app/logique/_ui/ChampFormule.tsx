@@ -1,5 +1,6 @@
 "use client";
 
+import { symboleSeul } from "@/lib/logique-formelle/syntaxe/meta";
 import { Delete, Keyboard, MoveLeft, MoveRight } from "lucide-react";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { analyser } from "@/lib/logique-formelle/syntaxe/analyseur";
@@ -287,6 +288,7 @@ export function ChampFormule({ valeur, onChange, l = "prop", lettres, etiquette,
                 key={t.t}
                 type="button"
                 className="lf-touche"
+                data-f={symboleSeul(t.t)?.famille}
                 aria-label={t.nom}
                 title={t.nom}
                 onPointerDown={(e) => e.preventDefault()}

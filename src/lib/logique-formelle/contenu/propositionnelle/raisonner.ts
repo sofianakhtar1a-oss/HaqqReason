@@ -28,7 +28,7 @@ export const raisonner: Chapitre = {
           titre: "argument",
           t: [
             "Un **argument** est une suite de propositions dont l'une, la **conclusion**, est présentée comme découlant des autres, les **prémisses**.",
-            "Dans un texte, la conclusion s'annonce souvent par « donc », « par conséquent », « c'est pourquoi », « il s'ensuit que » ; une prémisse par « car », « puisque », « en effet », « étant donné que ».",
+            "Dans un texte, la conclusion s'annonce souvent par « donc », « par conséquent », « c'est pourquoi », « il s'ensuit que » ; une prémisse par « car », « puisque », « en effet », « étant donné que », « or ». Ces mots sont des indices, pas des preuves : il faut lire le sens.",
           ],
         },
         {
@@ -49,6 +49,7 @@ export const raisonner: Chapitre = {
           t: [
             "Une **proposition** est un énoncé qui est vrai ou faux : « Il pleut à Laval », « 7 est pair ».",
             "Une question (« Pleut-il ? »), un ordre (« Ferme la porte ») ou une exclamation ne sont ni vrais ni faux : ce ne sont pas des propositions.",
+            "Une même phrase peut dépendre du contexte (« Il pleut » : où, et quand ?) : on suppose ici que ce contexte est fixé, de sorte que la phrase exprime une proposition déterminée.",
           ],
         },
         {
@@ -80,9 +81,13 @@ export const raisonner: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          t: "On dit d'une proposition qu'elle est vraie ou fausse, et d'un argument qu'il est valide ou non valide : ne confonds pas les deux vocabulaires. Deux cas limites, que le chapitre « Conséquence et équivalence » reprendra : un argument dont les prémisses ne peuvent pas être toutes vraies est valide (la condition « prémisses vraies et conclusion fausse » n'est jamais remplie), et un argument dont la conclusion ne peut pas être fausse l'est aussi.",
+        },
+        {
           b: "def",
           titre: "argument correct",
-          t: "Un argument est **correct** (en anglais *sound*) quand il est valide **et** que toutes ses prémisses sont vraies. Sa conclusion est alors forcément vraie.",
+          t: "Un argument est **correct** (on dit aussi **solide**, en anglais *sound*) quand il est valide **et** que toutes ses prémisses sont vraies. Sa conclusion est alors forcément vraie.",
         },
         {
           b: "piege",
@@ -163,7 +168,7 @@ export const raisonner: Chapitre = {
         },
         {
           b: "rem",
-          t: "L'induction et l'abduction ne sont pas des fautes : la science et l'enquête en vivent. Mais elles ne **garantissent** pas la conclusion. Seule la déduction valide transmet la vérité à coup sûr.",
+          t: "On attribue le nom d'abduction à Charles Sanders Peirce (fin du XIXᵉ siècle). L'induction et l'abduction ne sont pas des fautes : la science et l'enquête en vivent. Mais elles ne **garantissent** pas la conclusion. Seule la déduction valide transmet la vérité à coup sûr.",
         },
       ],
     },
@@ -188,7 +193,7 @@ export const raisonner: Chapitre = {
           titre: "langage et métalangage",
           t: [
             "Le **langage-objet** est celui qu'on étudie : ici, les formules logiques comme $p → q$.",
-            "Le **métalangage** est celui dans lequel on en parle : le français, enrichi de signes comme ⊨ (« a pour conséquence ») et de lettres grecques $φ$, $ψ$ qui désignent des formules quelconques.",
+            "Le **métalangage** est celui dans lequel on en parle : le français, enrichi de signes comme $⊨$ (« a pour conséquence ») et de lettres grecques $φ$, $ψ$ qui désignent des formules quelconques.",
           ],
         },
         {
@@ -200,7 +205,7 @@ export const raisonner: Chapitre = {
           titre: "d'Aristote à Frege",
           t: [
             "Aristote (IVᵉ siècle avant notre ère) est le premier à étudier la validité par la forme, avec ses syllogismes ; ses traités de logique forment l'*Organon*, « l'instrument ».",
-            "Les stoïciens, puis les savants de l'islam (al-Fārābī, Ibn Sīnā) et les scolastiques prolongent cette étude. Au XIXᵉ siècle, Boole fait de la logique un calcul, et Frege invente en 1879 le langage formel dont descend celui qu'on apprend ici.",
+            "Les stoïciens (Chrysippe, IIIᵉ siècle avant notre ère) élaborent une logique des propositions, ancêtre de celle de ce cours. Puis les savants de l'islam (al-Fārābī, Ibn Sīnā) et les scolastiques prolongent cette étude. Au XIXᵉ siècle, Boole fait de la logique un calcul, et Frege invente en 1879, dans son *Begriffsschrift*, le langage formel dont descend celui qu'on apprend ici.",
           ],
         },
       ],
@@ -217,19 +222,6 @@ export const raisonner: Chapitre = {
         { t: "Il faut emporter un parapluie.", juste: true, pourquoi: "C'est la thèse soutenue ; « car » introduit les raisons qui l'appuient." },
         { t: "Le ciel est couvert.", pourquoi: "C'est une prémisse : elle vient après « car »." },
         { t: "La météo annonce de la pluie.", pourquoi: "C'est la seconde prémisse." },
-      ],
-    },
-    {
-      id: "r17",
-      niveau: 2,
-      notions: ["argument"],
-      type: "qcm",
-      plusieurs: true,
-      question: "« Puisque tout nombre premier plus grand que 2 est impair, et que 13 est un nombre premier plus grand que 2, 13 est impair. » Quelles sont les prémisses ?",
-      options: [
-        { t: "Tout nombre premier plus grand que 2 est impair.", juste: true, pourquoi: "« Puisque » l'annonce : c'est une raison donnée." },
-        { t: "13 est un nombre premier plus grand que 2.", juste: true, pourquoi: "C'est la seconde raison, reliée à la première par « et que »." },
-        { t: "13 est impair.", pourquoi: "C'est la conclusion, ce que les deux raisons soutiennent, même si elle vient à la fin sans « donc »." },
       ],
     },
     {
@@ -272,6 +264,19 @@ export const raisonner: Chapitre = {
       affirmation: "Si les prémisses d'un argument sont vraies et sa conclusion aussi, l'argument est valide.",
       juste: false,
       pourquoi: "La validité porte sur le lien, pas sur les valeurs du moment. « Paris est en France, donc l'eau est liquide à 20 °C » a une prémisse et une conclusion vraies sans être valide.",
+    },
+    {
+      id: "r17",
+      niveau: 2,
+      notions: ["argument"],
+      type: "qcm",
+      plusieurs: true,
+      question: "« Puisque tout nombre premier plus grand que 2 est impair, et que 13 est un nombre premier plus grand que 2, 13 est impair. » Quelles sont les prémisses ?",
+      options: [
+        { t: "Tout nombre premier plus grand que 2 est impair.", juste: true, pourquoi: "« Puisque » l'annonce : c'est une raison donnée." },
+        { t: "13 est un nombre premier plus grand que 2.", juste: true, pourquoi: "C'est la seconde raison, reliée à la première par « et que »." },
+        { t: "13 est impair.", pourquoi: "C'est la conclusion, ce que les deux raisons soutiennent, même si elle vient à la fin sans « donc »." },
+      ],
     },
     {
       id: "r5",
@@ -318,18 +323,6 @@ export const raisonner: Chapitre = {
       ],
     },
     {
-      id: "r9",
-      niveau: 3,
-      notions: ["contre-exemple", "forme"],
-      type: "qcm",
-      question: "Lequel de ces arguments montre que la forme « Si A, alors B ; or non-A ; donc non-B » n'est pas valide ?",
-      options: [
-        { t: "Si Lyon est en Espagne, Lyon est en Europe. Lyon n'est pas en Espagne. Donc Lyon n'est pas en Europe.", juste: true, pourquoi: "Il a cette forme, ses prémisses sont vraies et sa conclusion est fausse : c'est un contre-exemple." },
-        { t: "S'il pleut, je prends un parapluie. Il ne pleut pas. Donc je ne prends pas de parapluie.", pourquoi: "Sa conclusion peut être vraie ou fausse selon les jours : il ne montre pas, à coup sûr, des prémisses vraies avec une conclusion fausse." },
-        { t: "Si 4 est pair, 4 est divisible par 2. 4 n'est pas impair. Donc 4 est pair.", pourquoi: "Il n'a pas la forme demandée." },
-      ],
-    },
-    {
       id: "r10",
       niveau: 2,
       notions: ["types-raisonnement"],
@@ -363,6 +356,18 @@ export const raisonner: Chapitre = {
         { t: "« Coran » vient d'un mot arabe qui signifie « récitation ».", juste: true, pourquoi: "On parle du mot lui-même, de son origine : il est mentionné." },
         { t: "Le Coran compte 114 sourates.", pourquoi: "Ici le mot désigne le livre : il est employé." },
         { t: "Il récite le Coran chaque matin.", pourquoi: "Le mot désigne le texte récité : il est employé." },
+      ],
+    },
+    {
+      id: "r9",
+      niveau: 3,
+      notions: ["contre-exemple", "forme"],
+      type: "qcm",
+      question: "Lequel de ces arguments montre que la forme « Si A, alors B ; or non-A ; donc non-B » n'est pas valide ?",
+      options: [
+        { t: "Si Lyon est en Espagne, Lyon est en Europe. Lyon n'est pas en Espagne. Donc Lyon n'est pas en Europe.", juste: true, pourquoi: "Il a cette forme, ses prémisses sont vraies et sa conclusion est fausse : c'est un contre-exemple." },
+        { t: "S'il pleut, je prends un parapluie. Il ne pleut pas. Donc je ne prends pas de parapluie.", pourquoi: "Il a bien la forme, mais rien n'assure que sa conclusion soit fausse : un jour sans pluie, je peux très bien ne pas prendre de parapluie, et alors prémisses et conclusion sont vraies. Un contre-exemple doit avoir des prémisses certainement vraies et une conclusion certainement fausse." },
+        { t: "Si 4 est pair, 4 est divisible par 2. 4 n'est pas impair. Donc 4 est pair.", pourquoi: "Il n'a pas la forme demandée." },
       ],
     },
     {
@@ -402,6 +407,18 @@ export const raisonner: Chapitre = {
         { t: "Au moins une prémisse est fausse.", juste: true, pourquoi: "Si toutes les prémisses étaient vraies, la conclusion le serait aussi (validité). Comme elle est fausse, une prémisse au moins est fausse." },
         { t: "Toutes les prémisses sont fausses.", pourquoi: "Une seule prémisse fausse suffit ; les autres peuvent être vraies." },
         { t: "L'argument n'est pas correct, mais on ne sait rien des prémisses.", pourquoi: "On en sait quelque chose : l'une d'elles au moins est fausse." },
+      ],
+    },
+    {
+      id: "r19",
+      niveau: 5,
+      notions: ["validite", "validite-verite"],
+      type: "qcm",
+      question: "Un argument a des prémisses qui ne peuvent pas être toutes vraies à la fois (« Il pleut. Il ne pleut pas. »). Quelle affirmation est juste ?",
+      options: [
+        { t: "Il est valide, quelle que soit la conclusion.", juste: true, pourquoi: "Pour qu'il soit non valide, il faudrait un cas où toutes les prémisses sont vraies et la conclusion fausse ; ce cas n'existe pas, puisque les prémisses ne sont jamais toutes vraies. Il n'est pourtant jamais correct." },
+        { t: "Il n'est pas valide, car ses prémisses sont incompatibles.", pourquoi: "L'incompatibilité des prémisses rend l'argument valide, et non invalide : rien ne peut le réfuter." },
+        { t: "Il est valide seulement si la conclusion est elle aussi contradictoire.", pourquoi: "La conclusion n'a aucune importance : le cas qui réfuterait l'argument suppose des prémisses toutes vraies, impossible ici." },
       ],
     },
   ],

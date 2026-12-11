@@ -128,6 +128,25 @@ Au premier ordre (`l: "po"` ou chapitre en `po`) :
 
 Les types `table`, `evaluer`, `statut`, `reecrire`, `complet`, `polonaise` et `resolution` sont propositionnels.
 
+Pour les logiques à mondes possibles (modale `modale`, temps de Prior `temporelle`, épistémique `epistemique`,
+déontique `deontique`, dynamique `dynamique`, conditionnelle `conditionnelle`), un modèle s'écrit
+`{ mondes: ["w1", "w2"], relations: { "": [["w1", "w2"]] }, valuation: { p: ["w2"] } }` — la relation `""` sert à □, ◇,
+⥽, O, P, F (déontiques), G, F, H, P (Prior : H et P lisent la relation à l'envers) ; `"K:a"` et `"B:a"` au savoir et à
+la croyance de l'agent a ; un nom de programme (`"a"`) à la logique dynamique. Nomme les mondes w1, w2… (ou t1, t2…).
+Le bloc `kripke` dessine le modèle ; avec `formules`, on voit en quels mondes chacune est vraie, et pourquoi.
+Exercices :
+
+- `monde` (`modele`, `formule`, `monde`) — vraie ou fausse en ce monde ? ;
+- `mondes` (`modele`, `formule`) — toucher les mondes où elle est vraie ;
+- `valide-modal` (`formule`, `systeme` parmi K, D, T, B, K4, K5, KD, KD45, S4, S5, `premisses` facultatives) —
+  valide dans le système ? sinon l'élève construit un contre-modèle (le cadre est contrôlé) ; pour l'épistémique, un
+  seul agent (K_a, B_a) se décide exactement ; plusieurs agents seulement par la recherche de contre-modèles (le test
+  refuse un exercice que le moteur ne tranche pas) ;
+- `construire-kripke` (`vraies`, `fausses`, `systeme` et `tailleMax` facultatifs) — construire un modèle et choisir
+  un monde où les formules ont ces valeurs ;
+- `cadre` (`modele`, `cle` facultative, `proprietes` facultatives parmi reflexif, symetrique, transitif, seriel,
+  euclidien, partiellement-fonctionnel, dense, convergent, equivalence) — quelles propriétés a la relation ?
+
 Pour `deduction`, `interdites` (liste de règles) interdit des règles précises dans un exercice : « démontre le
 tiers exclu sans TE » s'écrit avec `interdites: ["te"]`, et le moteur refuse alors la règle.
 

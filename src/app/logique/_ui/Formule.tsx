@@ -130,7 +130,7 @@ export const Formule = memo(function Formule({ f, l = "prop", className = "", on
 });
 
 /** Les symboles du métalangage qu'on entoure d'espaces. */
-const META_ESPACES = new Set([":=", "≝", "≡", "≢", "⊨", "⊭", "⊢", "⊬", "∴", "⊩", "∪", "∩"]);
+const META_ESPACES = new Set([":=", "≝", "≡", "≢", "⊨", "⊭", "⊢", "⊬", "∴", "⊩", "⊆", "⊂", "∈", "∉", "∪", "∩"]);
 
 /**
  * Une formule, ou un énoncé du métalangage (« Γ ⊨ φ », « φ ≡ ψ », « {p, q} ⊨ r ») : les formules en couleurs, les
@@ -141,6 +141,7 @@ export const FormuleOuEnonce = memo(function FormuleOuEnonce({ f, l = "prop" }: 
   if (!pieces) return <span className="lf-f">{f}</span>;
   if (pieces.length === 1 && pieces[0].t === "formule") return <Formule f={pieces[0].f} l={l} />;
   if (pieces.length === 1 && pieces[0].t === "symbole") return <Symbole texte={pieces[0].texte} />;
+  if (pieces.length === 1 && pieces[0].t === "terme") return <Terme texte={pieces[0].texte} />;
   return (
     <span className="lf-f lf-enonce">
       {pieces.map((m, i) =>
@@ -148,6 +149,8 @@ export const FormuleOuEnonce = memo(function FormuleOuEnonce({ f, l = "prop" }: 
           <Formule key={i} f={m.f} l={l} />
         ) : m.t === "symbole" ? (
           <Symbole key={i} texte={m.texte} nu />
+        ) : m.t === "terme" ? (
+          <Terme key={i} texte={m.texte} nu />
         ) : (
           <span key={i} className="lf-meta">
             {META_ESPACES.has(m.texte) ? `\u00a0${m.texte} ` : m.texte === "," || m.texte === ";" ? `${m.texte} ` : m.texte}
@@ -163,10 +166,27 @@ export function Symbole({ texte, nu }: { texte: string; nu?: boolean }) {
   const s = symboleSeul(texte);
   if (!s) return <span className="lf-f">{texte}</span>;
   const forme = FORMES.has(s.texte) ? " lf-forme" : "";
-  const glyphe = (
+  const q = /^(∀|∃!?)(.+)$/.exec(s.texte);
+  const glyphe = q ? (
+    <>
+      <span className="lf-op" data-f={s.famille}>
+        {q[1]}
+      </span>
+      <span className="lf-lettre">
+        <Nom texte={q[2]} />
+      </span>
+    </>
+  ) : (
     <span className={`lf-op${forme}`} data-f={s.famille}>
       {s.texte}
     </span>
   );
   return nu ? glyphe : <span className="lf-f">{glyphe}</span>;
+}
+
+/** Un terme seul du premier ordre : « la constante socrate », « le terme f(x) ». */
+export function Terme({ texte, nu }: { texte: string; nu?: boolean }) {
+  const long = /^[a-zà-ÿ]{2,}/.test(texte) && !texte.includes("(");
+  const corps = <span className={long ? "lf-mot" : "lf-lettre"}>{/^[a-z][0-9₀-₉']*$/.test(texte) ? <Nom texte={texte} /> : texte}</span>;
+  return nu ? corps : <span className="lf-f">{corps}</span>;
 }

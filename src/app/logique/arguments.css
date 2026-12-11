@@ -1,0 +1,97 @@
+/* Les styles des exercices « arguments » (voir _ui/Exercices*.tsx). */
+/*
+ * L'argumentation abstraite (Dung) et la logique de description ALC : le graphe orienté (arguments et attaques,
+ * individus et rôles), les états des nœuds (in, out, undec, dans l'extension, choisi, fautif), les concepts.
+ */
+
+.lf-arg-figure svg {
+  overflow: visible;
+}
+.lf-arg-noeud {
+  fill: var(--surface-forte);
+  stroke: var(--trait);
+  stroke-width: 1.5;
+}
+.lf-arg-noeud.est-in,
+.lf-arg-noeud.est-vrai {
+  fill: color-mix(in srgb, var(--lf-juste) 26%, var(--surface-forte));
+  stroke: var(--lf-juste);
+  stroke-width: 2.4;
+}
+.lf-arg-noeud.est-out,
+.lf-arg-noeud.est-faux {
+  fill: color-mix(in srgb, var(--lf-faux) 16%, var(--surface-forte));
+  stroke: color-mix(in srgb, var(--lf-faux) 70%, var(--trait));
+}
+.lf-arg-noeud.est-out {
+  stroke-width: 2;
+}
+.lf-arg-noeud.est-undec {
+  stroke: var(--encre-douce);
+  stroke-dasharray: 4 3;
+  stroke-width: 2;
+}
+.lf-arg-noeud.est-marque {
+  fill: color-mix(in srgb, var(--accent) 26%, var(--surface-forte));
+  stroke: var(--accent);
+  stroke-width: 2.4;
+}
+.lf-arg-noeud.est-choisi {
+  stroke: var(--accent);
+  stroke-width: 3.2;
+}
+.lf-arg-noeud.est-fautif {
+  stroke: var(--lf-faux);
+  stroke-width: 3.2;
+  stroke-dasharray: 3 2;
+}
+.lf-arg-nom {
+  fill: var(--encre);
+  font-family: "KaTeX_Math", "KaTeX_Main", Georgia, serif;
+  font-style: italic;
+  font-size: 14px;
+  pointer-events: none;
+}
+.lf-arg-sous {
+  fill: var(--encre-douce);
+  font-family: "KaTeX_Main", Georgia, serif;
+  font-size: 12.5px;
+  pointer-events: none;
+}
+.lf-arg-role {
+  fill: var(--encre-douce);
+  font-family: "KaTeX_Main", Georgia, serif;
+  font-style: italic;
+  font-size: 11.5px;
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 3px;
+  pointer-events: none;
+}
+.lf-arg-touche:focus-visible {
+  outline: none;
+}
+.lf-arg-touche:focus-visible .lf-arg-noeud {
+  stroke: var(--accent);
+  stroke-width: 3.2;
+  stroke-dasharray: 4 2;
+}
+.lf-arg-pastilles {
+  margin: 0.4rem 0;
+}
+.lf-element.est-fautif,
+.lf-segment.est-fautif {
+  border-color: var(--lf-faux);
+  box-shadow: 0 0 0 1px var(--lf-faux);
+}
+.lf-alc-concept {
+  font-family: "KaTeX_Main", "Cambria Math", Georgia, serif;
+  font-size: 1.02em;
+  overflow-wrap: anywhere;
+}
+.lf-arg-explorateur .lf-segments {
+  max-width: 100%;
+}
+.lf-arg-explorateur .lf-segment {
+  padding: 0 0.6rem;
+}

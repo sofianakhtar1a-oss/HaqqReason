@@ -3,12 +3,13 @@
  * Ce ne sont pas des formules (≡, ⊨, ⊢ et les ensembles de formules appartiennent au métalangage) : on les découpe
  * en symboles du métalangage et en formules, et chaque formule est analysée dans le langage du chapitre.
  */
-import { analyser } from "./analyseur";
+import { analyser, analyserTerme } from "./analyseur";
 import type { Formule } from "./ast";
-import type { LangageId } from "./langages";
+import { ecrireTerme } from "./ecrire";
+import { type LangageId, LANGAGES } from "./langages";
 import { AUTRES, BINAIRES, type Famille, QUANTIFICATEURS, UNAIRES } from "./symboles";
 
-export type MorceauMeta = { t: "formule"; f: Formule } | { t: "meta"; texte: string } | { t: "symbole"; texte: string; famille: Famille };
+export type MorceauMeta = { t: "formule"; f: Formule } | { t: "meta"; texte: string } | { t: "symbole"; texte: string; famille: Famille } | { t: "terme"; texte: string };
 
 /** Les glyphes des connecteurs et opérateurs, qu'on peut citer seuls : « le connecteur $∧$ », « {$¬$, $∧$} ». */
 const GLYPHES: Map<string, Famille> = new Map(
@@ -20,12 +21,15 @@ const GLYPHES: Map<string, Famille> = new Map(
 /** Le glyphe seul d'un connecteur ou d'un opérateur, avec sa famille de couleur (null sinon). */
 export function symboleSeul(source: string): { texte: string; famille: Famille } | null {
   const s = source.trim();
+  // Un quantificateur et sa variable : ∀x, ∃y, ∃!z (« le quantificateur $∀x$ »).
+  const q = /^(∀|∃!?)\s*([u-zA-Z][0-9₀-₉']*)$/.exec(s);
+  if (q) return { texte: `${q[1]}${q[2]}`, famille: q[1] === "∀" ? "tout" : "existe" };
   const famille = GLYPHES.get(s);
   return famille ? { texte: s, famille } : null;
 }
 
 /** Les symboles du métalangage, du plus long au plus court. */
-const SYMBOLES = [":=", "≝", "≡", "≢", "⊨", "⊭", "⊢", "⊬", "∴", "⊩", "∪", "∩", "∅", "…", ",", ";", "{", "}", "Γ", "Δ", "Σ", "Θ", "Λ"];
+const SYMBOLES = [":=", "≝", "≡", "≢", "⊨", "⊭", "⊢", "⊬", "∴", "⊩", "⊆", "⊂", "∈", "∉", "∪", "∩", "∅", "…", ",", ";", "{", "}", "Γ", "Δ", "Σ", "Θ", "Λ"];
 const OUVRANTES = new Set(["(", "[", "⟨", "<"]);
 const FERMANTES = new Set([")", "]", "⟩", ">"]);
 
@@ -74,6 +78,11 @@ export function analyserMeta(source: string, langage: LangageId): MorceauMeta[] 
   if (direct.ok) return [{ t: "formule", f: direct.valeur }];
   const seul = symboleSeul(source);
   if (seul) return [{ t: "symbole", ...seul }];
+  // Au premier ordre, un terme seul : « la constante $socrate$ », « le terme $f(x)$ ».
+  if (LANGAGES[langage].premierOrdre) {
+    const t = analyserTerme(source.trim(), langage);
+    if (t.ok) return [{ t: "terme", texte: ecrireTerme(t.valeur) }];
+  }
   const morceaux = decouper(source);
   if (!morceaux.some((m) => m.meta)) return null;
   const sortie: MorceauMeta[] = [];
@@ -88,8 +97,13 @@ export function analyserMeta(source: string, langage: LangageId): MorceauMeta[] 
       continue;
     }
     const s = symboleSeul(m.texte);
-    if (!s) return null;
-    sortie.push({ t: "symbole", ...s });
+    if (s) {
+      sortie.push({ t: "symbole", ...s });
+      continue;
+    }
+    const t = LANGAGES[langage].premierOrdre ? analyserTerme(m.texte, langage) : null;
+    if (!t?.ok) return null;
+    sortie.push({ t: "terme", texte: ecrireTerme(t.valeur) });
   }
   return sortie;
 }

@@ -27,6 +27,14 @@ export function Texte({ t, l = "prop" }: { t: string; l?: LangageId }) {
   );
 }
 
+/** Un texte qui peut venir du contenu (avec $…$ et **…**) ou du moteur (texte brut, où « a* » n'est pas de l'italique). */
+export function TexteSur({ t, l = "prop" }: { t: string; l?: LangageId }) {
+  return /\$|\*\*/.test(t) ? <Texte t={t} l={l} /> : <>{t}</>;
+}
+
+/** Le texte nu, pour un nom accessible : sans $ ni **. */
+export const texteNu = (t: string) => t.replace(/\\\$/g, "\u0000").replace(/\$/g, "").replace(/\u0000/g, "$").replace(/\*\*/g, "");
+
 /** Un ou plusieurs paragraphes. */
 export function Paragraphes({ t, l }: { t: string | string[]; l?: LangageId }) {
   const liste = Array.isArray(t) ? t : [t];

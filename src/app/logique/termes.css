@@ -1,0 +1,409 @@
+/* Les styles des exercices « termes » (voir _ui/Exercices*.tsx). */
+
+/* ---------- Les questions (choix exclusifs) ---------- */
+.lf-ter-question {
+  margin: 0.9rem 0;
+  padding: 0.7rem 0.85rem 0.35rem;
+  border-radius: 0.9rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+}
+.lf-ter-question[data-etat="juste"] {
+  border-color: color-mix(in srgb, var(--lf-juste) 60%, transparent);
+}
+.lf-ter-question[data-etat="faux"] {
+  border-color: color-mix(in srgb, var(--lf-faux) 65%, transparent);
+  border-style: dashed;
+}
+.lf-ter-titre {
+  margin: 0 0 0.2rem;
+  font-weight: 600;
+}
+.lf-ter-marque {
+  font-weight: 700;
+}
+.lf-ter-question[data-etat="juste"] .lf-ter-marque {
+  color: var(--lf-juste);
+}
+.lf-ter-question[data-etat="faux"] .lf-ter-marque {
+  color: var(--lf-faux);
+}
+.lf-ter-marque-bloc {
+  margin: 0.5rem 0;
+  color: var(--lf-faux);
+  font-weight: 600;
+}
+.lf-ter-options {
+  margin: 0.4rem 0 0.5rem;
+}
+.lf-ter-options.est-colonne {
+  flex-direction: column;
+  align-items: stretch;
+}
+.lf-ter-option {
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  font: inherit;
+  text-align: left;
+}
+.lf-ter-option:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.lf-ter-option:disabled {
+  cursor: default;
+  opacity: 0.85;
+}
+.lf-ter-option[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+.lf-ter-phrase {
+  margin: 0.6rem 0;
+  padding: 0.7rem 1rem;
+  border-radius: 0.9rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+  text-align: center;
+}
+.lf-ter-regle {
+  display: grid;
+  gap: 0.1rem;
+}
+.lf-ter-regle span {
+  font-size: 0.86rem;
+  color: var(--encre-douce);
+}
+.lf-ter-select {
+  width: 100%;
+  max-width: 22rem;
+  min-height: 2.6rem;
+  margin: 0.4rem 0 0.6rem;
+  padding: 0.4rem 0.7rem;
+  border-radius: 0.8rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  font: inherit;
+}
+.lf-ter-select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.lf-ter-mode {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.2rem;
+  margin: 0.4rem 0 0.6rem;
+}
+.lf-ter-mode-groupe {
+  display: grid;
+  gap: 0.25rem;
+}
+.lf-ter-mode-nom {
+  font-size: 0.82rem;
+  color: var(--encre-douce);
+}
+.lf-ter-segments {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.8rem;
+  margin: 0.6rem 0;
+}
+.lf-ter-segment-large {
+  padding: 0 0.9rem;
+  font-family: inherit;
+}
+
+/* ---------- Un syllogisme en colonne ---------- */
+.lf-ter-colonne {
+  display: grid;
+  gap: 0.15rem;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0.8rem auto;
+  padding: 0.8rem 1.1rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+}
+.lf-ter-ligne {
+  display: grid;
+  grid-template-columns: 5.6rem 1fr;
+  gap: 0.8rem;
+  align-items: baseline;
+  padding: 0.2rem 0;
+}
+.lf-ter-ligne.est-conclusion {
+  margin-top: 0.3rem;
+  padding-top: 0.45rem;
+  border-top: 1.5px solid var(--encre-douce);
+}
+.lf-ter-rang {
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--encre-douce);
+}
+.lf-ter-prop {
+  font-family: "Literata Variable", Georgia, serif;
+  font-size: 1.1rem;
+  overflow-wrap: anywhere;
+}
+.lf-ter-terme[data-role] {
+  padding: 0 0.15rem;
+  border-bottom: 2px solid var(--lf-const);
+}
+.lf-ter-terme[data-role="majeur"] {
+  border-bottom-style: solid;
+  border-bottom-color: var(--lf-et);
+}
+.lf-ter-terme[data-role="mineur"] {
+  border-bottom-style: dashed;
+  border-bottom-color: var(--lf-ou);
+}
+.lf-ter-terme[data-role="moyen"] {
+  border-bottom-style: dotted;
+  border-bottom-width: 3px;
+  border-bottom-color: var(--lf-imp);
+}
+.lf-ter-role {
+  margin-left: 0.15rem;
+  font-family: system-ui, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  vertical-align: sub;
+  color: var(--encre-douce);
+}
+.lf-ter-bloc {
+  margin: 1.1rem 0 1.4rem;
+}
+.lf-ter-cartes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: 0.6rem;
+  margin: 0.8rem 0;
+  padding: 0;
+  list-style: none;
+}
+.lf-ter-carte {
+  display: grid;
+  gap: 0.2rem;
+  align-content: start;
+  padding: 0.65rem 0.85rem;
+  border-radius: 0.9rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+  font-size: 0.95rem;
+}
+.lf-ter-carte span {
+  color: var(--encre-douce);
+}
+.lf-ter-carte[data-role="majeur"] {
+  border-left: 4px solid var(--lf-et);
+}
+.lf-ter-carte[data-role="mineur"] {
+  border-left: 4px dashed var(--lf-ou);
+}
+.lf-ter-carte[data-role="moyen"] {
+  border-left: 4px dotted var(--lf-imp);
+}
+.lf-ter-reponse {
+  min-height: 2.5rem;
+}
+
+/* ---------- Le diagramme de Venn ---------- */
+.lf-ter-venn {
+  margin: 0.8rem 0;
+  display: grid;
+  justify-items: center;
+}
+.lf-ter-zone {
+  fill: transparent;
+  stroke: none;
+}
+.lf-ter-zone[data-etat="habitee"] {
+  fill: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+.lf-ter-hachure {
+  stroke: var(--encre-douce);
+  stroke-width: 1.6;
+}
+.lf-ter-region[role="button"] {
+  cursor: pointer;
+  outline: none;
+}
+.lf-ter-region[role="button"]:hover .lf-ter-zone {
+  fill: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.lf-ter-region[role="button"]:focus-visible .lf-ter-zone {
+  stroke: var(--accent);
+  stroke-width: 5;
+}
+.lf-ter-region.est-choisie .lf-ter-zone {
+  stroke: var(--accent);
+  stroke-width: 4;
+  fill: color-mix(in srgb, var(--accent) 22%, transparent);
+}
+.lf-ter-region.est-cible .lf-ter-zone {
+  stroke: var(--accent);
+  stroke-width: 4;
+  stroke-dasharray: 5 4;
+}
+.lf-ter-region.est-fautive .lf-ter-zone {
+  stroke: var(--lf-faux);
+  stroke-width: 5;
+  stroke-dasharray: 3 3;
+}
+.lf-ter-cercle {
+  fill: none;
+  stroke-width: 2.2;
+}
+.lf-ter-cercle[data-terme="S"] {
+  stroke: var(--lf-et);
+}
+.lf-ter-cercle[data-terme="P"] {
+  stroke: var(--lf-ou);
+  stroke-dasharray: 8 4;
+}
+.lf-ter-cercle[data-terme="M"] {
+  stroke: var(--lf-imp);
+  stroke-dasharray: 2 4;
+  stroke-linecap: round;
+}
+.lf-ter-terme-nom {
+  font-size: 12px;
+  font-weight: 700;
+  fill: var(--encre);
+}
+.lf-ter-nom-region {
+  font-size: 8.5px;
+  fill: var(--encre-douce);
+}
+.lf-ter-croix {
+  fill: none;
+  stroke: var(--encre);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+.lf-ter-croix-ligne line {
+  stroke: var(--encre-douce);
+  stroke-width: 1.2;
+  stroke-dasharray: 3 3;
+}
+.lf-ter-croix-liste {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0.4rem 0 0.2rem;
+  padding: 0;
+  list-style: none;
+}
+.lf-ter-croix-liste li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.lf-ter-pas {
+  justify-content: center;
+  width: 100%;
+  margin: 0.4rem 0;
+}
+.lf-ter-compteur {
+  margin: 0;
+}
+.lf-ter-etape {
+  margin: 0.5rem 0;
+}
+
+/* ---------- Le carré des oppositions ---------- */
+.lf-ter-carre {
+  margin: 0.6rem 0;
+  display: grid;
+  justify-items: center;
+}
+.lf-ter-relation line {
+  stroke: var(--encre-douce);
+  stroke-width: 1.8;
+}
+.lf-ter-relation[data-relation="contradictoires"] line {
+  stroke: var(--encre);
+  stroke-width: 2.4;
+}
+.lf-ter-relation[data-relation="subcontraires"] line {
+  stroke-dasharray: 7 4;
+}
+.lf-ter-relation[data-relation="indépendantes"] line {
+  stroke-dasharray: 2 5;
+  stroke-linecap: round;
+  stroke-width: 1.4;
+  opacity: 0.8;
+}
+.lf-ter-fleche {
+  fill: var(--encre-douce);
+}
+.lf-ter-relation-nom {
+  font-size: 10.5px;
+  font-style: italic;
+  fill: var(--encre-douce);
+  paint-order: stroke;
+  stroke: var(--surface-forte);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+.lf-ter-noeud {
+  cursor: pointer;
+  outline: none;
+}
+.lf-ter-noeud-rond {
+  fill: var(--surface);
+  stroke: var(--encre-douce);
+  stroke-width: 2;
+}
+.lf-ter-noeud.est-choisi .lf-ter-noeud-rond {
+  fill: color-mix(in srgb, var(--accent) 22%, transparent);
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+.lf-ter-noeud:hover .lf-ter-noeud-rond {
+  stroke: var(--accent);
+}
+.lf-ter-noeud:focus-visible .lf-ter-noeud-rond {
+  stroke: var(--accent);
+  stroke-width: 4;
+  stroke-dasharray: 5 3;
+}
+.lf-ter-noeud-lettre {
+  font-size: 19px;
+  font-weight: 800;
+  fill: var(--encre);
+}
+.lf-ter-noeud-valeur {
+  font-size: 9px;
+  font-weight: 700;
+  fill: var(--encre);
+}
+.lf-ter-noeud-phrase {
+  font-size: 11.5px;
+  fill: var(--encre);
+}
+
+@media (max-width: 30rem) {
+  .lf-ter-ligne {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .lf-ter-colonne {
+    width: 100%;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lf-ter-zone,
+  .lf-ter-noeud-rond {
+    transition: fill 0.18s ease, stroke 0.18s ease;
+  }
+  .lf-ter-question {
+    transition: border-color 0.2s ease;
+  }
+}
