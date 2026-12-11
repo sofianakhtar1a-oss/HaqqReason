@@ -17,6 +17,11 @@ export const sequents: Chapitre = {
     { id: "sous-formule", nom: "Propriété de la sous-formule" },
     { id: "liens", nom: "Séquents, déduction naturelle et arbres" },
     { id: "fleches-sequent", nom: "La flèche du séquent (⊢, ⇒, →) et la dérivabilité" },
+    { id: "noms-regles", nom: "Les noms des règles (G/D, atténuation) selon les cours" },
+    { id: "justification-regles", nom: "Pourquoi chaque règle logique est correcte" },
+    { id: "coupure-versions", nom: "Coupure à contexte partagé et à contextes séparés ; pourquoi elle est juste" },
+    { id: "monolatere", nom: "Calcul monolatère (Schütte, Tait) : séquent à un côté, règles, multi-ensembles" },
+    { id: "monolatere-meta", nom: "Calcul monolatère : terminaison, inversibilité, correction, complexité coNP" },
   ],
   sections: [
     {
@@ -56,6 +61,11 @@ export const sequents: Chapitre = {
         },
         {
           b: "rem",
+          titre: "$Γ ⊨ Δ$ et $Γ ⊢ Δ$",
+          t: "Pour un succédent de longueur quelconque, on note $Γ ⊨ Δ$ l'énoncé **sémantique** : toute valuation qui rend vraies toutes les formules de $Γ$ en rend vraie au moins une de $Δ$ (c'est la validité du séquent). Le signe $Γ ⊢ Δ$ est l'énoncé **syntaxique** : il existe une preuve du séquent. Les théorèmes de correction ($⊢$ entraîne $⊨$) et de complétude ($⊨$ entraîne $⊢$) disent que les deux coïncident, comme pour les formules (voir le chapitre « Les systèmes axiomatiques »).",
+        },
+        {
+          b: "rem",
           t: "Quand $Γ$ et $Δ$ sont réduits à une formule chacune, $φ ⊢ ψ$ est valide exactement quand $ψ$ est conséquence de $φ$. Quand $Δ$ ne contient qu'une formule, on retrouve la conséquence logique $Γ ⊨ φ$. Dans ce chapitre, un séquent est d'abord lu comme une affirmation de validité ; le calcul, plus bas, **démontre** ceux qui le sont, et $⊢$ reprend alors le sens syntaxique vu aux chapitres précédents.",
         },
         {
@@ -65,6 +75,23 @@ export const sequents: Chapitre = {
             "Gentzen (1934) écrit ses séquents avec une simple flèche : A₁, …, Aₘ → B₁, …, Bₙ. Beaucoup de manuels modernes la notent ⇒ pour ne pas la confondre avec le connecteur de l'implication ; d'autres, comme ici, écrivent $⊢$. Dans tous les cas, le signe qui sépare les deux listes **n'est pas le connecteur** $→$ : $p ⊢ q$ n'est pas la formule $p → q$, mais un séquent qu'on peut déclarer valide ou non. Le lien est un théorème : le séquent $p ⊢ q$ est valide exactement quand $p → q$ est une tautologie.",
             "Il faut aussi distinguer le $⊢$ du séquent et le $⊢$ de la dérivabilité d'un système (« $Γ ⊢ φ$ : il existe une preuve »). Écrire un séquent n'affirme rien : on peut écrire $p ⊢ q$, qui n'est pas valide. Écrire « $Γ ⊢ φ$ » dans un cours de déduction naturelle, c'est au contraire affirmer qu'une preuve existe. Le contexte dit lequel des deux emplois est en jeu."
           ]
+        },
+        {
+          b: "p",
+          t: "Selon les ouvrages, un séquent s'écrit de quatre façons.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "$Γ ⊢ Δ$", t: "La notation de ce site, la plus courante dans les manuels d'aujourd'hui." },
+            { titre: "$Γ → Δ$", t: "Celle de Gentzen lui-même, que certains cours francophones gardent en réservant ⊃ au conditionnel. Dans ces cours, la flèche est donc le séquent, **pas** le conditionnel." },
+            { titre: "Γ ⇒ Δ", t: "La variante de Gochet et Gribomont. Piège : ⇒ désigne ailleurs le conditionnel ou la règle d'inférence." },
+            { titre: "Γ : Δ", t: "La variante de Lalement, qui sépare simplement les deux listes." },
+          ],
+        },
+        {
+          b: "rem",
+          t: "Devant un livre inconnu, repère d'abord quel symbole sert au conditionnel (→, ⊃, ⇒) et lequel au séquent : le contexte lève presque toujours l'ambiguïté. Retiens aussi que le séquent n'est pas une formule (il n'a pas de table de vérité), et que la **barre horizontale** d'une règle n'est pas un connecteur : elle sépare les prémisses de la conclusion.",
         },
         {
           b: "piege",
@@ -115,6 +142,36 @@ export const sequents: Chapitre = {
         {
           b: "p",
           t: "Regarde la symétrie. Les règles de la conjonction à droite et de la disjonction à gauche sont à **deux prémisses** (il faut deux preuves) ; celles de la conjonction à gauche et de la disjonction à droite sont à **une prémisse**. La négation fait passer une formule d'un côté à l'autre. Et l'implication est une disjonction déguisée : à gauche elle est « soit $φ$ est faux, soit $ψ$ est vrai ». Si tu sais lire la règle ∨G, tu sais lire →G.",
+        },
+        {
+          b: "h",
+          t: "Pourquoi ces règles sont justes",
+        },
+        {
+          b: "p",
+          t: "Chaque règle se justifie par un raisonnement sur les valuations, avec la lecture « si tout $Γ$ est vrai, un des $Δ$ l'est ». On vérifie que, si les prémisses sont valides, la conclusion l'est.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "¬G", t: "Supposons $Γ$ vrai et $¬φ$ vrai : $φ$ est faux. La prémisse $Γ ⊢ φ, Δ$ dit qu'alors $φ$ ou un $Δ$ est vrai ; $φ$ étant faux, c'est un $Δ$." },
+            { titre: "¬D", t: "Supposons $Γ$ vrai. Si $φ$ est faux, $¬φ$ est vrai et la conclusion est acquise. Si $φ$ est vrai, la prémisse $Γ, φ ⊢ Δ$ donne un $Δ$ vrai." },
+            { titre: "∧G", t: "Avoir $φ ∧ ψ$ pour hypothèse, c'est avoir $φ$ et avoir $ψ$ : la prémisse $Γ, φ, ψ ⊢ Δ$ s'applique." },
+            { titre: "∧D", t: "Supposons $Γ$ vrai et aucun $Δ$ vrai. La première prémisse donne $φ$, la seconde donne $ψ$ : donc $φ ∧ ψ$ est vrai." },
+            { titre: "∨G", t: "Si $φ ∨ ψ$ est vrai, c'est $φ$ (première prémisse) ou $ψ$ (seconde) ; dans les deux cas, un $Δ$ est vrai." },
+            { titre: "∨D", t: "« $φ$, ou $ψ$, ou un $Δ$ » se lit « $φ ∨ ψ$, ou un $Δ$ » : la virgule du succédent est déjà une disjonction." },
+            { titre: "→G", t: "Si $φ$ est vrai, $φ → ψ$ donne $ψ$, et la seconde prémisse donne un $Δ$. Si $φ$ est faux, la première prémisse donne un $Δ$." },
+            { titre: "→D", t: "Supposons $Γ$ vrai et aucun $Δ$ vrai. Si $φ$ est vrai, la prémisse donne $ψ$ : donc $φ → ψ$ est vrai. Si $φ$ est faux, $φ → ψ$ est vrai d'emblée." },
+          ],
+        },
+        {
+          b: "rem",
+          t: "Toutes ces règles sont des règles d'**introduction** : elles font apparaître un connecteur dans la conclusion et n'en font jamais disparaître (seule la coupure, plus bas, fait disparaître une formule). C'est ce qui rend la recherche de preuve de bas en haut possible.",
+        },
+        {
+          b: "rem",
+          titre: "le contexte découpé, et l'intuition de →D",
+          t: "Avec la règle de permutation, on peut toujours placer la formule principale à une extrémité du séquent ; sans elle, on la repère au milieu et on écrit le contexte de chaque côté : par exemple →G devient « de $Γ₁, Γ₂ ⊢ Δ₁, φ, Δ₂$ et de $Γ₁, ψ, Γ₂ ⊢ Δ₁, Δ₂$, tirer $Γ₁, φ → ψ, Γ₂ ⊢ Δ₁, Δ₂$ ». L'intuition de →D est la combinaison de ¬D (déplacer $φ$ à droite sous la forme $¬φ$) et de ∨D (ranger $¬φ$ et $ψ$ côte à côte), puisque $φ → ψ$ équivaut à $¬φ ∨ ψ$.",
         },
         {
           b: "rem",
@@ -184,6 +241,11 @@ export const sequents: Chapitre = {
           t: "Dans LK, $Γ$ et $Δ$ sont des **suites** de formules, et le calcul a des règles dédiées à leur manipulation, que Gentzen a nommées **structurelles** parce qu'elles ne touchent aucun connecteur.",
         },
         {
+          b: "rem",
+          titre: "LK, LJ : K et J",
+          t: "Gentzen note **LK** son calcul des séquents classique (K pour *klassisch*, « classique ») et **LJ** sa version intuitionniste (J pour *intuitionistisch*) ; ce sont les deux lettres de ses systèmes de déduction naturelle, NK et NJ.",
+        },
+        {
           b: "cartes",
           items: [
             { titre: "Affaiblissement", t: "À gauche : de $Γ ⊢ Δ$ tirer $Γ, φ ⊢ Δ$. À droite : de $Γ ⊢ Δ$ tirer $Γ ⊢ φ, Δ$. On peut ajouter une formule inutile, parce qu'ajouter une hypothèse ou une alternative ne rend pas un séquent invalide." },
@@ -191,6 +253,11 @@ export const sequents: Chapitre = {
             { titre: "Échange", t: "On peut permuter deux formules voisines d'un côté. C'est ce qui fait que l'ordre dans les suites ne compte pas ; avec des multi-ensembles on s'en passe." },
             { titre: "Coupure", t: "De $Γ ⊢ φ, Δ$ et $Γ', φ ⊢ Δ'$ tirer $Γ, Γ' ⊢ Δ, Δ'$. On démontre un lemme $φ$ puis on l'emploie : c'est le raisonnement par lemme, ou le modus ponens du calcul." },
           ],
+        },
+        {
+          b: "rem",
+          titre: "les noms des règles",
+          t: "Ce chapitre écrit le symbole d'abord : ∧G (conjonction à gauche), ∨D (disjonction à droite). D'autres cours, plus anciens, écrivent G∧, D∨, avec G pour *gauche* et D pour *droite*. Les règles structurelles s'y notent alors GP et DP (permutation ou échange), GC et DC (contraction), GA et DA (atténuation, qu'on appelle aussi affaiblissement). Même règle, deux noms.",
         },
         {
           b: "p",
@@ -286,6 +353,11 @@ export const sequents: Chapitre = {
           t: "Une **feuille ouverte** est un séquent sans connecteur (il ne contient que des variables) qui n'est pas un axiome : aucune variable n'est à la fois à gauche et à droite.",
         },
         {
+          b: "def",
+          titre: "branche de recherche, branche d'échec",
+          t: "Une **branche de recherche** est une suite de séquents, de la racine vers le haut, dont chacun est une prémisse d'une règle dont le précédent est la conclusion. Une **branche d'échec** est une branche finie dont le dernier séquent n'est ni un axiome ni décomposable : c'est une feuille ouverte. Chaque branche d'échec fournit un contre-exemple. Décider si un séquent est prouvable (le problème de la **prouvabilité**) revient à se demander si l'une des branches de recherche est une branche d'échec.",
+        },
+        {
           b: "thm",
           nom: "contre-exemple lu sur une feuille ouverte",
           t: "Si la recherche de preuve d'un séquent s'arrête sur une feuille ouverte, la valuation qui rend vraies les variables de son antécédent et fausses celles de son succédent est un contre-exemple du séquent de départ.",
@@ -324,6 +396,15 @@ export const sequents: Chapitre = {
         {
           b: "p",
           t: "La règle de coupure, de $Γ ⊢ φ, Δ$ et $Γ, φ ⊢ Δ$ tirer $Γ ⊢ Δ$ (version simplifiée), formalise le raisonnement par lemme : on démontre un énoncé intermédiaire $φ$, puis on s'en sert. Elle a une particularité qui n'a pas d'équivalent dans les autres règles : la formule $φ$ **disparaît** de la conclusion. En remontant, il faut donc **inventer** $φ$, un énoncé qui n'est pas dans le séquent.",
+        },
+        {
+          b: "rem",
+          titre: "deux versions de la coupure",
+          t: "La coupure existe en deux versions. À **contexte partagé** : de $Γ ⊢ φ, Δ$ et $Γ, φ ⊢ Δ$, tirer $Γ ⊢ Δ$. À **contextes séparés** : de $Γ₁ ⊢ φ, Δ₁$ et $Γ₂, φ ⊢ Δ₂$, tirer $Γ₁, Γ₂ ⊢ Δ₁, Δ₂$. Avec l'affaiblissement et la contraction, chacune s'obtient de l'autre ; sans elles (en logique linéaire), elles diffèrent : c'est le même phénomène que pour les règles additives et multiplicatives de la section précédente.",
+        },
+        {
+          b: "p",
+          t: "Pourquoi la coupure est juste ? Supposons $Γ₁$ et $Γ₂$ vrais et tous les $Δ₁$ faux. La première prémisse donne alors $φ$ vrai. La seconde, appliquée à $Γ₂$ et à $φ$, donne un $Δ₂$ vrai. Donc, si les hypothèses sont vraies, l'un des $Δ₁$ ou des $Δ₂$ l'est. La formule $φ$, qui disparaît de la conclusion, a servi de relais : c'est un lemme.",
         },
         {
           b: "thm",
@@ -368,6 +449,133 @@ export const sequents: Chapitre = {
       ],
     },
     {
+      id: "monolatere",
+      titre: "Le calcul monolatère (Schütte, Tait)",
+      blocs: [
+        {
+          b: "p",
+          t: "Quand les formules sont en forme normale négative (voir le chapitre « Formes normales »), le côté gauche du séquent devient inutile : une hypothèse se range à droite sous la forme de sa négation. On obtient un calcul à **un seul côté**, avec très peu de règles, bien adapté à la recherche de preuve : le calcul **monolatère** de Schütte et de Tait.",
+        },
+        {
+          b: "def",
+          titre: "séquent monolatère",
+          t: [
+            "Un **séquent monolatère** est une expression $⊢ Γ$, où $Γ$ est un **multi-ensemble** fini de formules en forme normale négative et sans constantes : une collection où l'on compte les exemplaires d'une formule mais où l'ordre ne compte pas (formellement, une fonction qui à chaque formule associe son nombre d'exemplaires, nul sauf pour un nombre fini d'entre elles). La virgule est la réunion de multi-ensembles.",
+            "**Lecture :** le séquent $⊢ Γ$ est **vrai** sous une valuation quand l'une au moins de ses formules, un **témoin**, est vraie ; il est **valide** quand il est vrai sous toute valuation. C'est donc la validité de la **disjonction** des formules de $Γ$. Le séquent vide est la disjonction vide : il est faux. Ne le confonds pas avec un séquent qui contient $⊤$, toujours vrai.",
+          ],
+        },
+        {
+          b: "def",
+          titre: "les règles du calcul monolatère",
+          t: [
+            "**(ax)** $⊢ Γ, p, ¬p$, pour toute variable $p$ : un littéral et son complémentaire côte à côte.",
+            "**(∧)** de $⊢ Γ, φ$ et de $⊢ Γ, ψ$, tirer $⊢ Γ, φ ∧ ψ$.",
+            "**(∨)** de $⊢ Γ, φ, ψ$, tirer $⊢ Γ, φ ∨ ψ$.",
+            "Dans chaque règle, la formule que la règle introduit ($φ ∧ ψ$ ou $φ ∨ ψ$) est la **formule principale**. On dit que $⊢ Γ$ est **prouvable** quand une dérivation existe ; si l'on compare plusieurs calculs, on précise le système, par exemple LK₀ pour celui-ci.",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Ce calcul n'a explicitement ni coupure, ni contraction, ni affaiblissement. Ces règles y sont pourtant **admissibles** : on peut les ajouter sans rien démontrer de nouveau. L'argument est rapide : on verra plus bas que le calcul prouve exactement les séquents valides ; or l'affaiblissement (de $⊢ Γ$ tirer $⊢ Γ, φ$), la contraction (de $⊢ Γ, φ, φ$ tirer $⊢ Γ, φ$) et la coupure conservent la validité. Toute règle qui conserve la validité est donc admissible. L'élimination des coupures de Gentzen en donne une preuve purement syntaxique, qui vaut aussi au premier ordre.",
+        },
+        {
+          b: "ex",
+          titre: "la loi de Peirce en forme normale négative",
+          t: [
+            "La loi de Peirce $((p → q) → p) → p$ s'écrit en forme normale négative $((¬p ∨ q) ∧ ¬p) ∨ p$. On remonte : (∨) donne $⊢ (¬p ∨ q) ∧ ¬p, p$ ; (∧) donne deux prémisses, $⊢ ¬p ∨ q, p$ et $⊢ ¬p, p$.",
+            "La seconde est un axiome. Pour la première, (∨) donne $⊢ ¬p, q, p$, qui est un axiome (par $¬p$ et $p$). Les trois feuilles sont des axiomes : le séquent est prouvable.",
+          ],
+        },
+        {
+          b: "sequent",
+          s: "⊢ ((¬p ∨ q) ∧ ¬p) ∨ p",
+          legende: "La même preuve, construite par le moteur dans le calcul à deux côtés : ici l'antécédent est vide, et les règles à droite sont exactement (∧) et (∨).",
+        },
+        {
+          b: "h",
+          t: "Pas de point de choix",
+        },
+        {
+          b: "p",
+          t: "On peut décomposer les formules dans n'importe quel ordre. Sur $⊢ ¬p ∨ q, r ∨ p$, décomposer d'abord $¬p ∨ q$ donne $⊢ ¬p, q, r ∨ p$ ; décomposer d'abord $r ∨ p$ donne $⊢ ¬p ∨ q, r, p$. Les deux chemins aboutissent, plus loin, au séquent $⊢ ¬p, q, r, p$, qui est un axiome. L'ordre n'a pas d'importance, et on n'a jamais besoin de revenir en arrière : c'est l'**inversibilité**, démontrée ci-dessous.",
+        },
+        {
+          b: "thm",
+          nom: "terminaison de la recherche monolatère",
+          t: "Soit *c* le nombre total d'occurrences de $∧$ et de $∨$ dans les formules d'un séquent $⊢ Γ$. Dans chaque règle, le nombre *c* de chaque prémisse est inférieur d'au moins une unité à celui de la conclusion. Toute branche de recherche de $⊢ Γ$ contient donc au plus *c* règles logiques, où *c* est calculé sur le séquent de départ.",
+          preuve: "Dans (∨), $φ ∨ ψ$ est remplacée par $φ$ et $ψ$ : on perd l'occurrence de $∨$ de la formule principale, les autres connecteurs sont conservés. Dans (∧), $φ ∧ ψ$ est remplacée par $φ$ (ou par $ψ$) : on perd l'occurrence de $∧$ et tous les connecteurs de l'autre membre. Dans chaque cas $c$ baisse d'**au moins** une unité (et d'exactement une pour (∨)). Une branche s'arrête sur un axiome ou sur un séquent de littéraux, où $c$ vaut zéro. ∎",
+        },
+        {
+          b: "piege",
+          titre: "la somme des profondeurs ne suffit pas",
+          t: "On définit parfois la **profondeur** d'une formule en forme normale négative : 0 pour un littéral, et, pour $φ ∨ ψ$ comme pour $φ ∧ ψ$, 1 de plus que la plus grande des profondeurs de $φ$ et de $ψ$. On pourrait croire que la somme des profondeurs des formules d'un séquent baisse à chaque règle : c'est **faux** pour (∨). Avec $(a ∧ b) ∨ (c ∧ d)$, de profondeur 2, la prémisse contient deux formules de profondeur 1 : la somme reste 2. C'est le nombre de connecteurs qui décroît, comme ci-dessus, non la somme des profondeurs.",
+        },
+        {
+          b: "thm",
+          nom: "inversibilité des règles monolatères",
+          t: "Si $⊢ Γ, φ ∨ ψ$ est prouvable, alors $⊢ Γ, φ, ψ$ l'est. Si $⊢ Γ, φ ∧ ψ$ est prouvable, alors $⊢ Γ, φ$ et $⊢ Γ, ψ$ le sont.",
+          preuve: [
+            "Par récurrence sur la hauteur de la dérivation $π$ de $⊢ Γ, φ ∨ ψ$.",
+            "*Cas 1 : la dernière règle de $π$ introduit justement $φ ∨ ψ$.* Sa prémisse est $⊢ Γ, φ, ψ$ : c'est ce qu'on veut.",
+            "*Cas 2 : la dernière règle est un axiome $⊢ Δ, p, ¬p$.* Comme $φ ∨ ψ$ n'est pas un littéral, elle est dans $Δ$ : en la remplaçant par $φ$ et $ψ$, on obtient encore un axiome.",
+            "*Cas 3 : la dernière règle introduit une autre formule principale, $φ ∨ ψ$ restant dans le contexte.* On applique l'hypothèse de récurrence aux prémisses (elles contiennent toutes $φ ∨ ψ$), ce qui remplace $φ ∨ ψ$ par $φ$ et $ψ$, puis on réapplique la même règle.",
+            "Le cas de $φ ∧ ψ$ est dual : le cas 1 donne les deux prémisses ; les cas 2 et 3 se traitent de même, une dérivation pour chaque composante. ∎",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Si l'on admet, comme certains exposés, l'axiome pour une formule quelconque $φ$ et son complémentaire (la forme normale négative de $¬φ$), le cas 2 demande un peu plus : l'axiome général est lui-même **dérivable** des axiomes sur variables, par récurrence sur $φ$. Par exemple, pour $φ ∨ ψ$ et son complémentaire $¬φ ∧ ¬ψ$ (en forme normale négative), $⊢ Γ, φ ∨ ψ, ¬φ ∧ ¬ψ$ se dérive par (∨) puis (∧) de deux séquents qui sont des axiomes généraux pour $φ$ et pour $ψ$. On a choisi ici l'axiome sur variables, plus économique.",
+        },
+        {
+          b: "thm",
+          nom: "correction du calcul monolatère",
+          t: "Si $⊢ Γ$ est prouvable, alors $⊢ Γ$ est valide.",
+          preuve: "Par récurrence sur la dérivation. *Axiome* : sous toute valuation, $p$ ou $¬p$ est vraie, le séquent est donc vrai. *(∨)* : si $⊢ Γ, φ, ψ$ est valide et si $v$ est une valuation, l'un des éléments de $Γ, φ, ψ$ est vrai sous $v$ ; si c'est $φ$ ou $ψ$, alors $φ ∨ ψ$ est vraie ; sinon c'est un élément de $Γ$. *(∧)* : si $⊢ Γ, φ$ et $⊢ Γ, ψ$ sont valides, sous $v$ ou bien un élément de $Γ$ est vrai, ou bien $φ$ et $ψ$ le sont, donc $φ ∧ ψ$ aussi. ∎",
+        },
+        {
+          b: "piege",
+          titre: "correction et inversibilité : deux énoncés différents",
+          t: "La **correction** dit : prouvable ⇒ valide (si les prémisses d'une règle sont valides, la conclusion l'est). L'**inversibilité** dit : si la conclusion est prouvable, les prémisses le sont, c'est-à-dire que les règles se lisent aussi de bas en haut. Le premier énoncé va dans le sens de la règle, le second dans le sens inverse.",
+        },
+        {
+          b: "thm",
+          nom: "complétude du calcul monolatère",
+          t: "Si $⊢ Γ$ est valide, alors $⊢ Γ$ est prouvable. Le calcul prouve donc exactement les séquents valides.",
+          preuve: "Contraposée. Développons $⊢ Γ$ de bas en haut, dans n'importe quel ordre : la recherche s'arrête (terminaison). Si toutes les feuilles étaient des axiomes, on aurait une preuve. Sinon, une feuille est un séquent de littéraux sans paire complémentaire : la valuation qui rend faux chacun de ces littéraux est possible, puisqu'aucune variable n'est à la fois affirmée et niée, et elle falsifie la feuille. Comme chaque règle, lue de haut en bas, transmet la falsification (si $v$ falsifie $⊢ Γ, φ, ψ$, elle falsifie $⊢ Γ, φ ∨ ψ$ ; si elle falsifie $⊢ Γ, φ$, elle falsifie $⊢ Γ, φ ∧ ψ$), elle falsifie le séquent de départ : il n'est pas valide. ∎",
+        },
+        {
+          b: "h",
+          t: "Complexité",
+        },
+        {
+          b: "p",
+          t: "Le problème de la **prouvabilité** d'un séquent monolatère est, par ce qui précède, le problème de la validité d'une disjonction. La recherche de preuve ne revient jamais en arrière sur le choix de la formule à décomposer (inversibilité) ; la seule vraie alternative est, pour une conjonction, de savoir **laquelle** des deux prémisses on explore, et il faut les explorer toutes : c'est un « et » (un choix universel). Pour *réfuter*, au contraire, il suffit d'en trouver une qui échoue.",
+        },
+        {
+          b: "thm",
+          nom: "la prouvabilité est dans coNP",
+          t: "Le problème « ce séquent est-il prouvable ? » est dans coNP ; il est même coNP-complet. Le problème de satisfiabilité (SAT) est donc dans NP.",
+          preuve: [
+            "*Non-prouvabilité dans NP.* On décompose toujours la première formule composée (le choix est sans importance par inversibilité), et pour une conjonction on **devine** la prémisse à suivre. Une branche a au plus *c* règles (avec *c* comme dans le théorème de terminaison), chacune demande un temps polynomial, et la taille du séquent ne croît pas. Si la branche devinée aboutit à une feuille ouverte, le séquent n'est pas prouvable (complétude) ; réciproquement, s'il n'est pas prouvable, une telle branche existe. Donc la non-prouvabilité est dans NP, et la prouvabilité dans coNP.",
+            "*Difficulté.* Une formule est valide si et seulement si le séquent $⊢ φ$ est prouvable, une fois $φ$ mise en forme normale négative (ce qui se fait en temps linéaire pour $¬$, $∧$, $∨$, $→$) : la validité est coNP-complète, donc la prouvabilité l'est aussi.",
+            "*SAT.* $φ$ est satisfiable si et seulement si $¬φ$ n'est pas valide, c'est-à-dire si et seulement si le séquent de la forme normale négative de $¬φ$ n'est pas prouvable : un test dans NP. ∎",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Ce n'est pas que SAT soit dans NP qui est remarquable (il y a bien plus simple : deviner une valuation). Le point est que la recherche de preuve en séquents a une complexité **optimale**, à la granularité de coNP près. Cela ne dit rien de la **taille** des preuves : le temps peut néanmoins être exponentiel, puisque l'arbre de preuve peut l'être.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Séquent monolatère $⊢ Γ$ : disjonction d'un multi-ensemble de formules en forme normale négative ; le séquent vide est faux.",
+            "Trois règles : (ax), (∧) à deux prémisses, (∨) à une prémisse ; coupure, contraction et affaiblissement sont admissibles.",
+            "Terminaison par le nombre de connecteurs ; inversibilité (aucun retour arrière) ; correction et complétude ; prouvabilité coNP-complète.",
+          ],
+        },
+      ],
+    },
+    {
       id: "liens",
       titre: "Les séquents face aux autres méthodes",
       blocs: [
@@ -376,7 +584,7 @@ export const sequents: Chapitre = {
           items: [
             { titre: "Arbres de réfutation", t: "Un arbre pour $Γ ∪ {¬φ}$ est un calcul des séquents pour $Γ ⊢ φ$, lu à l'envers et avec les formules de droite niées et passées à gauche. Une branche fermée correspond à un axiome ; une branche ouverte à une feuille ouverte. Les règles sont les mêmes : l'une est une écriture compacte de l'autre." },
             { titre: "Déduction naturelle", t: "Les règles d'introduction correspondent, à peu près, aux règles à droite (→D est →I) et les règles d'élimination aux règles à gauche. NK a un seul côté droit (une formule) et traite les hypothèses à part ; dans LK, tout est dans le séquent. Le calcul des séquents est plus commode pour les recherches automatiques, la déduction naturelle pour écrire des preuves lisibles." },
-            { titre: "Le calcul monolatère", t: "Si on met les formules sous forme normale négative, on peut tout passer à droite et on n'a plus qu'un côté : $⊢ Γ$. Les règles se réduisent à l'axiome $⊢ Γ, p, ¬p$, à ∧ (deux prémisses) et à ∨ (une prémisse). C'est la version de Schütte et de Tait, la plus économique." },
+            { titre: "Le calcul monolatère", t: "C'est la version de Schütte et de Tait, la plus économique : tout est à droite et trois règles suffisent (section « Le calcul monolatère »)." },
             { titre: "Résolution", t: "La résolution est un calcul des séquents où toutes les formules sont des clauses et où la seule règle est une coupure sur un littéral : elle recourt à la coupure, mais seulement sur des variables (voir le chapitre suivant)." },
           ],
         },
@@ -449,6 +657,30 @@ export const sequents: Chapitre = {
         { t: "Si $p$ et $q$ sont vraies, alors $r$ ou $s$ est vraie.", juste: true, pourquoi: "À gauche la virgule est un « et » ; à droite c'est un « ou »." },
         { t: "Si $p$ et $q$ sont vraies, alors $r$ et $s$ sont vraies.", pourquoi: "À droite, la virgule signifie « ou », pas « et »." },
         { t: "Si $p$ ou $q$ est vraie, alors $r$ ou $s$ est vraie.", pourquoi: "À gauche, la virgule signifie « et » : toutes les hypothèses doivent être vraies." },
+      ],
+    },
+    {
+      id: "s41",
+      niveau: 1,
+      notions: ["noms-regles"],
+      type: "qcm",
+      question: "Dans un cours qui écrit G∧, D∨, GC, DA, que signifie « D∨ » ?",
+      options: [
+        { t: "La règle de la disjonction à droite", juste: true, pourquoi: "D signifie *droite*, G signifie *gauche* ; D∨ est la règle de $∨$ dans le succédent, notée ∨D dans ce chapitre." },
+        { t: "La règle de la disjonction à gauche", pourquoi: "À gauche se note G (G∨), que ce chapitre écrit ∨G." },
+        { t: "La règle d'atténuation sur la disjonction", pourquoi: "L'atténuation se note GA ou DA ; D∨ est une règle logique, non structurelle." },
+      ],
+    },
+    {
+      id: "s54",
+      niveau: 1,
+      notions: ["fleches-sequent"],
+      type: "qcm",
+      question: "Dans un cours qui écrit les séquents $Γ → Δ$ (comme Gentzen) et le conditionnel ⊃, que représente la flèche $→$ ?",
+      options: [
+        { t: "Le séquent, qui sépare l'antécédent du succédent", juste: true, pourquoi: "Dans ces cours la flèche est le séquent ; le conditionnel est noté ⊃. Le contexte lève l'ambiguïté." },
+        { t: "Le conditionnel", pourquoi: "C'est le rôle du ⊃ dans ces cours, non de la flèche." },
+        { t: "La barre horizontale d'une règle", pourquoi: "La barre sépare prémisses et conclusion d'une règle ; ce n'est pas un connecteur, et elle ne s'écrit pas avec la flèche." },
       ],
     },
     {
@@ -565,6 +797,56 @@ export const sequents: Chapitre = {
       pourquoi: "Le signe du séquent sépare deux listes de formules : ce n'est pas un connecteur, et $p ⊢ q$ n'est pas une formule. Le lien avec l'implication est un théorème : le séquent $p ⊢ q$ est valide exactement quand $p → q$ est une tautologie."
     },
     {
+      id: "s38",
+      niveau: 2,
+      notions: ["regles", "recherche"],
+      type: "sequent",
+      s: "⊢ ¬¬p → p",
+      explication: "→D donne $¬¬p ⊢ p$ ; ¬G (formule principale $¬¬p$) donne $⊢ ¬p, p$ ; ¬D donne $p ⊢ p$, un axiome. Le séquent est prouvable parce que le succédent peut contenir deux formules ($¬p$, $p$) : le calcul à succédent unique LJ ne démontre pas l'élimination de la double négation, comme il ne démontre pas le tiers exclu.",
+    },
+    {
+      id: "s42",
+      niveau: 2,
+      notions: ["noms-regles"],
+      type: "vraifaux",
+      affirmation: "L'atténuation (GA, DA) est un autre nom de l'affaiblissement.",
+      juste: true,
+      pourquoi: "Ce sont deux noms de la règle qui permet d'ajouter une formule inutile à un côté du séquent. Les autres règles structurelles sont la permutation (GP, DP) et la contraction (GC, DC).",
+    },
+    {
+      id: "s43",
+      niveau: 2,
+      notions: ["justification-regles"],
+      type: "qcm",
+      question: "Pourquoi la règle ∨G est-elle correcte ?",
+      options: [
+        { t: "Si $φ ∨ ψ$ est vrai, c'est $φ$ ou $ψ$ qui l'est, et chaque prémisse donne alors un $Δ$ vrai", juste: true, pourquoi: "Raisonnement par cas : la première prémisse couvre le cas $φ$, la seconde le cas $ψ$." },
+        { t: "Parce que $φ ∨ ψ$ est vrai dès que $Γ$ l'est", pourquoi: "Rien de tel : $Γ$ ne dit rien sur $φ ∨ ψ$." },
+        { t: "Parce qu'une seule prémisse suffit à conclure", pourquoi: "Il faut les deux : chaque cas doit conduire à un $Δ$ vrai." },
+      ],
+    },
+    {
+      id: "s48",
+      niveau: 2,
+      notions: ["monolatere"],
+      type: "qcm",
+      question: "Dans le calcul monolatère, comment se lit le séquent $⊢ p, ¬q, r$ ?",
+      options: [
+        { t: "Comme la disjonction $p ∨ ¬q ∨ r$ : l'une au moins des formules est vraie", juste: true, pourquoi: "Un séquent monolatère $⊢ Γ$ est vrai quand une formule de $Γ$ l'est (un témoin) : c'est la disjonction de ses formules." },
+        { t: "Comme la conjonction $p ∧ ¬q ∧ r$", pourquoi: "Les virgules d'un séquent monolatère sont des « ou » : toutes les formules sont du côté du succédent." },
+        { t: "Comme l'implication $p → (¬q ∨ r)$", pourquoi: "Il n'y a aucun antécédent : tout est à droite, et lu comme une disjonction." },
+      ],
+    },
+    {
+      id: "s55",
+      niveau: 2,
+      notions: ["sequent", "fleches-sequent"],
+      type: "vraifaux",
+      affirmation: "L'énoncé $Γ ⊨ Δ$ affirme qu'il existe une preuve du séquent $Γ ⊢ Δ$.",
+      juste: false,
+      pourquoi: "$Γ ⊨ Δ$ est **sémantique** : toute valuation qui rend vraies les formules de $Γ$ en rend vraie une de $Δ$. L'existence d'une preuve est $Γ ⊢ Δ$ ; la correction et la complétude disent que les deux coïncident.",
+    },
+    {
       id: "s10",
       niveau: 3,
       notions: ["contre-exemple", "recherche"],
@@ -678,6 +960,74 @@ export const sequents: Chapitre = {
       ]
     },
     {
+      id: "s39",
+      niveau: 3,
+      notions: ["regles", "recherche"],
+      type: "sequent",
+      s: "p ∧ (q ∨ r) ⊢ (p ∧ q) ∨ (p ∧ r)",
+      indice: "∧G, puis ∨G est le seul branchement forcé ; ensuite ∨D et ∧D.",
+      explication: "La distributivité de $∧$ sur $∨$ : ∨G ouvre deux branches ($q$ puis $r$), et dans chacune ∨D puis ∧D conduisent à des axiomes (six feuilles en tout).",
+    },
+    {
+      id: "s40",
+      niveau: 3,
+      notions: ["regles", "recherche"],
+      type: "sequent",
+      s: "(p ∨ q) ∧ (p ∨ r) ⊢ p ∨ (q ∧ r)",
+      indice: "Décompose d'abord à gauche pour faire apparaître les axiomes tôt.",
+      explication: "La distributivité de $∨$ sur $∧$. Après ∧G et ∨D, la division de $p ∨ q$ donne un axiome tout de suite (branche $p$) ; celle de $p ∨ r$ donne ensuite un second axiome, et $q ∧ r$ se décompose avec $q$, $r$ à gauche.",
+    },
+    {
+      id: "s44",
+      niveau: 3,
+      notions: ["justification-regles"],
+      type: "vraifaux",
+      affirmation: "La règle →D se justifie par deux cas : si $φ$ est vrai, la prémisse donne $ψ$ ; si $φ$ est faux, $φ → ψ$ est vrai d'emblée.",
+      juste: true,
+      pourquoi: "C'est exactement le raisonnement sur la valeur de $φ$ : dans les deux cas, ou bien $φ → ψ$ est vrai, ou bien (premier cas) $ψ$ l'est et donc $φ → ψ$ aussi.",
+    },
+    {
+      id: "s45",
+      niveau: 3,
+      notions: ["coupure-versions"],
+      type: "qcm",
+      question: "Quelle est la différence entre la coupure à contexte partagé et la coupure à contextes séparés ?",
+      options: [
+        { t: "Dans la première, les deux prémisses ont les mêmes $Γ$ et $Δ$ ; dans la seconde, elles ont des contextes distincts qu'on réunit dans la conclusion", juste: true, pourquoi: "Partagé : $Γ ⊢ φ, Δ$ et $Γ, φ ⊢ Δ$ donnent $Γ ⊢ Δ$. Séparés : $Γ₁ ⊢ φ, Δ₁$ et $Γ₂, φ ⊢ Δ₂$ donnent $Γ₁, Γ₂ ⊢ Δ₁, Δ₂$." },
+        { t: "La seconde est correcte, la première ne l'est pas", pourquoi: "Les deux sont correctes ; avec affaiblissement et contraction, on passe de l'une à l'autre." },
+        { t: "La première élimine la formule $φ$, la seconde la garde", pourquoi: "Dans les deux, $φ$ disparaît de la conclusion." },
+      ],
+    },
+    {
+      id: "s47",
+      niveau: 3,
+      notions: ["monolatere"],
+      type: "sequent",
+      s: "⊢ ((¬p ∨ q) ∧ ¬p) ∨ p",
+      explication: "La loi de Peirce en forme normale négative : ∨D donne $⊢ (¬p ∨ q) ∧ ¬p, p$, puis ∧D deux prémisses ; $⊢ ¬p, p$ est un axiome, et $⊢ ¬p ∨ q, p$ donne $⊢ ¬p, q, p$ par ∨D, encore un axiome.",
+    },
+    {
+      id: "s49",
+      niveau: 3,
+      notions: ["monolatere-meta"],
+      type: "nombre",
+      question: "Combien d'occurrences de $∧$ et de $∨$ le séquent $⊢ ((¬p ∨ q) ∧ ¬p) ∨ p$ contient-il ? Ce nombre borne le nombre de règles logiques sur une branche de la recherche de preuve.",
+      reponse: 3,
+      pourquoi: "Un $∨$ intérieur ($¬p ∨ q$), un $∧$ et le $∨$ extérieur : trois occurrences. Les négations sont sur des variables : elles ne comptent pas, car elles ne donnent lieu à aucune règle.",
+    },
+    {
+      id: "s56",
+      niveau: 3,
+      notions: ["contre-exemple", "recherche"],
+      type: "qcm",
+      question: "Qu'est-ce qu'une **branche d'échec** de la recherche de preuve ?",
+      options: [
+        { t: "Une branche finie qui se termine sur une feuille ouverte, d'où l'on lit un contre-exemple", juste: true, pourquoi: "Ni axiome, ni séquent décomposable : les variables sans paire commune donnent la valuation qui falsifie le séquent." },
+        { t: "Une branche infinie, qui ne s'arrête jamais", pourquoi: "En propositionnel, la recherche s'arrête toujours : il n'y a pas de branche infinie." },
+        { t: "Une branche qui se termine sur un axiome", pourquoi: "Un axiome est une branche réussie, non un échec." },
+      ],
+    },
+    {
       id: "s16",
       niveau: 4,
       notions: ["regles", "recherche"],
@@ -733,6 +1083,36 @@ export const sequents: Chapitre = {
       pourquoi: "Avec au plus une formule à droite, on ne peut pas poser $p$ et $¬p$ côte à côte comme dans la preuve classique ; le calcul LJ ne démontre pas $p ∨ ¬p$.",
     },
     {
+      id: "s46",
+      niveau: 4,
+      notions: ["coupure-versions"],
+      type: "vraifaux",
+      affirmation: "Dans la justification de la coupure, la formule $φ$ est vraie parce que $Γ₁$ est vrai et que tous les $Δ₁$ sont faux.",
+      juste: true,
+      pourquoi: "La première prémisse $Γ₁ ⊢ φ, Δ₁$ dit que, si $Γ₁$ est vrai, $φ$ ou un $Δ₁$ l'est : les $Δ₁$ étant faux, c'est $φ$. La seconde prémisse donne alors un $Δ₂$ vrai.",
+    },
+    {
+      id: "s50",
+      niveau: 4,
+      notions: ["monolatere-meta"],
+      type: "qcm",
+      question: "Que dit l'**inversibilité** de (∨) dans le calcul monolatère ?",
+      options: [
+        { t: "Si $⊢ Γ, φ ∨ ψ$ est prouvable, alors $⊢ Γ, φ, ψ$ l'est", juste: true, pourquoi: "La règle se lit aussi de bas en haut : décomposer la disjonction ne fait perdre aucune preuve." },
+        { t: "Si $⊢ Γ, φ, ψ$ est prouvable, alors $⊢ Γ, φ ∨ ψ$ l'est", pourquoi: "C'est la règle elle-même, c'est-à-dire la correction de ce pas, non son inversibilité." },
+        { t: "Toute formule peut être mise à gauche ou à droite", pourquoi: "Il n'y a pas de gauche dans le calcul monolatère." },
+      ],
+    },
+    {
+      id: "s51",
+      niveau: 4,
+      notions: ["monolatere-meta"],
+      type: "vraifaux",
+      affirmation: "À chaque règle (∨) du calcul monolatère, la somme des profondeurs des formules du séquent baisse strictement.",
+      juste: false,
+      pourquoi: "Contre-exemple : $(a ∧ b) ∨ (c ∧ d)$ a pour profondeur 2 ; la prémisse a deux formules de profondeur 1, dont la somme reste 2. C'est le nombre d'occurrences de $∧$ et de $∨$ qui baisse strictement.",
+    },
+    {
       id: "s19",
       niveau: 5,
       notions: ["regles", "terminaison"],
@@ -746,6 +1126,27 @@ export const sequents: Chapitre = {
       type: "sequent",
       s: "(p → q) ∨ (q → r) ⊢ p ∧ r",
       consigne: "Le séquent est-il valide ? Donne un contre-exemple s'il ne l'est pas.",
+    },
+    {
+      id: "s52",
+      niveau: 5,
+      notions: ["monolatere-meta"],
+      type: "qcm",
+      question: "Pourquoi la **non**-prouvabilité d'un séquent monolatère est-elle dans NP ?",
+      options: [
+        { t: "On décompose sans retour arrière (inversibilité), on devine pour chaque conjonction la prémisse à suivre, et une branche qui finit sur une feuille ouverte, de longueur linéaire, certifie le contre-exemple", juste: true, pourquoi: "Un certificat polynomial : la branche devinée. Réciproquement, un séquent non prouvable a une telle branche (complétude)." },
+        { t: "Parce que le séquent a au plus 2ⁿ valuations, qu'on essaie toutes en temps polynomial", pourquoi: "Essayer toutes les valuations prend un temps exponentiel ; c'est précisément ce que le certificat évite." },
+        { t: "Parce que le calcul est incomplet", pourquoi: "Le calcul est complet : c'est ce qui assure qu'une non-prouvabilité se lit sur une feuille ouverte." },
+      ],
+    },
+    {
+      id: "s53",
+      niveau: 5,
+      notions: ["monolatere-meta", "terminaison"],
+      type: "vraifaux",
+      affirmation: "Une formule $φ$ est satisfiable si et seulement si le séquent monolatère de la forme normale négative de $¬φ$ n'est pas prouvable.",
+      juste: true,
+      pourquoi: "$φ$ est satisfiable exactement quand $¬φ$ n'est pas valide, et le calcul prouve exactement les séquents valides : le séquent de $¬φ$ n'est pas prouvable.",
     },
   ],
 };

@@ -29,6 +29,12 @@ export const systemeK: Chapitre = {
     { id: "regles-derivees", nom: "Règles dérivées (RM, RE, RK) et remplacement des équivalents" },
     { id: "normale", nom: "Logiques normales et hiérarchie des logiques modales minimales" },
     { id: "local-global", nom: "Conséquence locale, conséquence globale et déduction" },
+    { id: "logique-def", nom: "Logique modale, logique normale : définitions, normalité de Tarski et de Lemmon" },
+    { id: "derivable-admissible", nom: "Règle dérivable et règle admissible" },
+    { id: "axiome-regle", nom: "Axiome et règle d'inférence" },
+    { id: "non-normales", nom: "Les logiques non normales de Lewis et de Lemmon (S1, S2, S3, S0.5)" },
+    { id: "porte", nom: "Le système S_a de Porte, le renforcement ρ et la normalisation ν" },
+    { id: "tarski-lemmon", nom: "Normalité selon Tarski et selon Lemmon" },
   ],
   sections: [
     {
@@ -55,6 +61,11 @@ export const systemeK: Chapitre = {
         {
           b: "p",
           t: "On dit aussi que K est le système **normal minimal**. Retiens surtout que **l'axiome K est valide dans tous les modèles de Kripke, sans aucune condition sur l'accessibilité**.",
+        },
+        {
+          b: "histoire",
+          titre: "pourquoi la lettre K ?",
+          t: "Le K de l'axiome rend hommage à Saul Kripke, qui a donné la sémantique des mondes accessibles pour laquelle cet axiome est valide dans tous les cadres ; c'est Lemmon qui a donné son nom au système. On l'appelle aussi axiome de distribution, parce que $□$ distribue sur l'implication.",
         },
         {
           b: "thm",
@@ -127,6 +138,11 @@ export const systemeK: Chapitre = {
           b: "rem",
           t: "Cette règle explique que K soit un système **normal** (la définition précise est donnée plus bas). Des systèmes plus faibles, sans nécessitation ou avec une forme affaiblie (les systèmes S1 à S3 de C. I. Lewis notamment), existent : le chapitre historique en parle. Ici, « logique modale » désigne toujours une logique normale.",
         },
+        {
+          b: "rem",
+          titre: "axiome et règle d'inférence",
+          t: "Un **axiome** (ou un schéma d'axiome) est une formule posée comme thèse sans condition. Une **règle d'inférence** transforme des thèses déjà obtenues en une nouvelle thèse : prémisses au-dessus du trait, conclusion en dessous. Le modus ponens a deux prémisses ($φ$ et $φ → ψ$), la nécessitation une seule ($φ$) ; on peut voir un axiome comme une règle sans prémisse. La différence est cruciale : la nécessitation ne s'applique qu'à des thèses (dérivées sans hypothèse), alors que l'axiome K vaut pour toute instance.",
+        },
       ],
     },
     {
@@ -154,6 +170,11 @@ export const systemeK: Chapitre = {
             "Une **dérivation** de $φ$ dans K est une suite finie de formules dont la dernière est $φ$ et dont chaque ligne est ou bien un axiome (PL ou K), ou bien obtenue des lignes précédentes par modus ponens ou par nécessitation.",
             "On dit alors que $φ$ est une **thèse** de K (ou un **théorème**, ou qu'elle est **démontrable** dans K). On écrit « $⊢ φ$ » quand le système est clair par le contexte.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "thèse ou théorème ?",
+          t: "Certains auteurs, dont Jean Porte, réservent « thèse » aux formules démontrables dans un système formel, et « théorème » aux énoncés de la métathéorie (« K est correct »). Ce cours emploie les deux mots pour une formule démontrable, mais n'emploie « théorème » seul que pour un résultat sur les systèmes.",
         },
         {
           b: "h",
@@ -401,12 +422,38 @@ export const systemeK: Chapitre = {
           t: "De la tautologie $(p ∧ (p → q)) → q$ on tire par RK $(□p ∧ □(p → q)) → □q$ : c'est K sous une autre présentation. De $(p ∧ q) → (p ∨ r)$ on tire $(□p ∧ □q) → □(p ∨ r)$.",
         },
         {
+          b: "def",
+          titre: "règle dérivable, règle admissible",
+          t: [
+            "Une règle « de $φ$, tirer $χ$ » est **dérivable** dans un système quand $χ$ se déduit de $φ$ à l'aide des axiomes et des règles du système, y compris à partir d'une hypothèse $φ$ qui n'est pas une thèse.",
+            "Elle est **admissible** quand, chaque fois que $φ$ est une thèse, $χ$ en est une aussi, sans qu'on sache pour autant la dériver depuis une hypothèse arbitraire. Toute règle dérivable est admissible ; la réciproque est fausse.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "la nécessitation est admissible, non dérivable",
+          t: "Dans K, la nécessitation « de $φ$, tirer $□φ$ » est admissible : elle préserve les thèses, et dans toute logique normale. Elle n'est pas dérivable à partir d'hypothèses au sens de la dérivation locale : $p ⊬ □p$, car un modèle où $p$ est vraie en un monde sans que $□p$ le soit les sépare. C'est la distinction entre conséquence locale et conséquence globale (voir « Hypothèses : dérivation locale et globale »).",
+        },
+        {
           b: "h",
           t: "Logiques normales, régulières, monotones, classiques",
         },
         {
           b: "p",
           t: "La nécessitation n'est pas la seule façon d'avoir un opérateur modal. Chellas classe les logiques par la quantité de structure qu'elles imposent à $□$. Chacune contient les tautologies et est close sous modus ponens et substitution uniforme.",
+        },
+        {
+          b: "def",
+          titre: "logique modale, logique normale",
+          t: [
+            "Une **logique modale** est un ensemble de formules du langage modal qui contient toutes les tautologies et qui est clos par modus ponens et par substitution uniforme. Une **logique normale** contient en outre l'axiome K et est close par nécessitation. Les systèmes se fabriquent en ajoutant des schémas d'axiomes à K (on prend la plus petite logique normale qui les contient).",
+            "Certains cours disent seulement « un ensemble de formules contenant les tautologies et les théorèmes dérivables » : la définition exacte est celle de Chellas, ou de Blackburn, de Rijke et Venema, avec les deux clôtures.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "normalité selon Tarski et selon Lemmon",
+          t: "Selon Tarski, une logique modale est normale quand la règle de nécessitation y est admissible. Selon Lemmon, et dans la plupart des manuels, elle l'est quand elle contient en outre toutes les tautologies et le schéma K comme thèses. Il existe des logiques où la nécessitation est admissible sans que K soit une thèse : elles sont normales au sens de Tarski seulement. Ce cours suit Lemmon. Dans les deux sens, K, T, S4 et S5 sont normales.",
         },
         {
           b: "cartes",
@@ -462,6 +509,68 @@ export const systemeK: Chapitre = {
         {
           b: "rem",
           t: "On retrouve la même distinction dans la méthode des arbres et dans la déduction naturelle modale : cette dernière n'autorise d'introduire $□$ qu'au sortir d'une sous-preuve stricte, ce qui traduit exactement la nécessitation restreinte aux thèses. Les chapitres correspondants la développent.",
+        },
+      ],
+    },
+    {
+      id: "non-normales",
+      titre: "Plus bas que K : logiques non normales et système de Porte",
+      blocs: [
+        {
+          b: "p",
+          t: "K est la plus petite logique **normale**, mais on peut descendre plus bas en renonçant à la nécessitation ou à l'axiome K. Cette section est destinée au lecteur avancé : elle montre pourquoi la normalité est une vraie condition.",
+        },
+        {
+          b: "histoire",
+          titre: "S1, S2, S3 et S0.5",
+          t: "Les systèmes S1, S2 et S3 de C. I. Lewis n'admettent pas la règle de nécessitation : ils sont **non normaux**. Dans l'ordre de force, S1 est contenu dans S2, S2 dans S3, S3 dans S4 ; S1 et S2 sont plus faibles que T. En 1957, Lemmon propose S0.5, plus faible encore que S1. On se demande alors s'il existe des systèmes plus faibles encore qui méritent le nom de logique modale : c'est le point de départ des recherches de Jean Porte (1958, 1980).",
+        },
+        {
+          b: "rem",
+          titre: "une logique, ce sont des thèses et des règles",
+          t: "Dans cette approche, une logique est un système de thèses accompagné de ses règles de déduction. Si une règle cesse d'être dérivable, on a affaire à une autre logique. Deux logiques qui ont les mêmes thèses mais pas les mêmes règles dérivables (la même conséquence à partir d'hypothèses, par exemple) sont dites **équivalentes**, sans être identiques.",
+        },
+        {
+          b: "def",
+          titre: "le système S_a de Porte",
+          t: [
+            "Porte cherche la logique modale la plus faible possible, avec trois idées. (i) Les formules non modales obéissent aux lois du calcul propositionnel classique. (ii) Les formules nécessaires forment un ensemble parallèle à celui des thèses. (iii) Tout ce qui est nécessaire est **admis** (on dit « admis » plutôt que « vrai », mot réservé à la sémantique).",
+            "Postulats du système *S_a* : P (toute tautologie est une thèse) ; D, le **détachement**, c'est-à-dire le modus ponens ; νP ($□θ$ est une thèse pour toute tautologie $θ$) ; νD (de $□φ$ et de $□(φ → ψ)$, tirer $□ψ$) ; W, l'**affaiblissement** (de $□φ$, tirer $φ$). P se dérive de νP et de W (de $□θ$ on tire $θ$), donc on peut l'omettre. Le système privé de W se note *S_a°* (étudié par Kielkopf, 1982).",
+          ],
+        },
+        {
+          b: "def",
+          titre: "renforcement ρ et normalisation ν",
+          t: [
+            "Soit S un système. Son **renforcement** ρS remplace chaque règle (autre que le détachement D) par le schéma d'axiome correspondant, de sorte que le théorème de la déduction soit vrai : la règle W (de $□φ$, tirer $φ$) devient l'axiome ρW, $□φ → φ$, c'est-à-dire T.",
+            "Sa **normalisation** νS rend le système normal au sens de Tarski : la nécessitation y devient admissible, en plaçant $□$ devant chaque postulat.",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Quelques postulats", t: "ρνD est $□(φ → ψ) → (□φ → □ψ)$, c'est-à-dire K ; ρW est $□φ → φ$, c'est-à-dire T ; I est la règle d'itération (de $□φ$, tirer $□□φ$), et ρI est $□φ → □□φ$, c'est-à-dire 4." },
+            { titre: "Sept systèmes", t: "Appliquées à *S_a*, ces deux opérations donnent sept systèmes : *S_a*, ρ*S_a*, ν*S_a*, ρν*S_a*, νρ*S_a*, ρνρ*S_a* et νρν*S_a*. Leur force relative et la liste exacte de leurs postulats se trouvent chez Porte (1980)." },
+            { titre: "Correspondances remarquables", t: "ρ*S_a* est le système S0.5 de Lemmon ; νρ*S_a* est équivalent à T, et νρν*S_a* à S4. Équivalents, non identiques : dans ces versions, la nécessitation n'est qu'admissible." },
+          ],
+        },
+        {
+          b: "thm",
+          nom: "dans S0.5, le remplacement des équivalents échoue",
+          t: [
+            "Dans S0.5, la formule $□(□φ → □ψ)$ est une thèse exactement quand $φ$ et $ψ$ sont la même formule (identiques syntaxiquement).",
+            "Conséquence : $□(□p → □p)$ est une thèse, mais $□(□p → □¬¬p)$ n'en est pas une, bien que $p ↔ ¬¬p$ soit une tautologie. Dans S0.5, on ne peut donc pas remplacer une formule par une formule équivalente sous un $□$.",
+          ],
+          preuve: "Esquisse (Porte, 1980). Une thèse de la forme $□χ$ ne s'obtient dans S0.5 que par la nécessitation des tautologies. Or $□φ → □ψ$ n'est une tautologie que si $□φ$ et $□ψ$, vues comme des variables, sont la même : donc si $φ$ et $ψ$ sont identiques.",
+        },
+        {
+          b: "p",
+          t: "Ce défaut des systèmes très faibles motive la condition de normalité : elle garantit la règle de remplacement des équivalents vue plus haut, qui vaut dans tout système normal.",
+        },
+        {
+          b: "histoire",
+          titre: "pour aller plus loin",
+          t: "Jean Porte, *Recherches sur les logiques modales* (CNRS, 1958) ; « A research in modal logics » (*Logique et Analyse*, 1980) ; « Congruences in Lemmon's S0.5 » (*Notre Dame Journal of Formal Logic*, 1980) ; « The deducibilities of S5 » (*Journal of Philosophical Logic*, 1981) ; « The real world, completeness and incompleteness of a modal logic » (1987) ; C. F. Kielkopf, « A completeness proof for Porte's *S_a°* and *S_a* » (*Logique et Analyse*, 1982).",
         },
       ],
     },
@@ -585,6 +694,50 @@ export const systemeK: Chapitre = {
       attendue: "□(p → q) → (□p → □q)",
     },
     {
+      id: "k42",
+      niveau: 2,
+      notions: ["axiome-regle"],
+      type: "qcm",
+      question: "Quelle différence y a-t-il entre l'axiome K et la règle de nécessitation ?",
+      options: [
+        { t: "L'axiome vaut pour toute instance ; la règle ne s'applique qu'à des thèses.", juste: true, pourquoi: "K est une formule posée comme thèse, donc utilisable sans condition ; Nec transforme une thèse $φ$ en la thèse $□φ$ et ne s'applique ni à une hypothèse ni à une prémisse." },
+        { t: "La règle a deux prémisses, l'axiome une seule.", pourquoi: "C'est faux : la nécessitation a une seule prémisse, et un axiome n'en a aucune." },
+        { t: "L'axiome est valide, la règle ne l'est pas.", pourquoi: "Les deux préservent la validité : Nec fait passer d'une formule valide à une formule valide." },
+        { t: "Il n'y en a aucune : c'est la même chose écrite autrement.", pourquoi: "Faux : $p → □p$ n'est pas une thèse de K, bien que la règle donne $□p$ à partir d'une thèse $p$." },
+      ],
+    },
+    {
+      id: "k43",
+      niveau: 2,
+      notions: ["derivable-admissible"],
+      type: "vraifaux",
+      affirmation: "Toute règle admissible dans un système y est aussi dérivable.",
+      juste: false,
+      pourquoi: "Faux : c'est la réciproque qui manque. Toute règle dérivable est admissible, mais la nécessitation, admissible dans K, n'est pas dérivable à partir d'hypothèses au sens local ($p ⊬ □p$).",
+    },
+    {
+      id: "k44",
+      niveau: 2,
+      notions: ["tarski-lemmon", "logique-def"],
+      type: "qcm",
+      question: "Selon Lemmon, qu'exige-t-on de plus qu'au sens de Tarski pour qu'une logique soit normale ?",
+      options: [
+        { t: "Qu'elle contienne les tautologies et le schéma K.", juste: true, pourquoi: "Tarski se contente de l'admissibilité de la nécessitation ; Lemmon demande en outre les tautologies (A1) et K (A2) comme thèses." },
+        { t: "Qu'elle contienne l'axiome T.", pourquoi: "K, la plus petite logique normale, n'a pas T." },
+        { t: "Qu'elle soit complète pour une classe de cadres.", pourquoi: "La normalité est une propriété syntaxique, indépendante de la complétude." },
+        { t: "Qu'elle soit close par substitution seulement.", pourquoi: "Toute logique modale est déjà close par substitution uniforme." },
+      ],
+    },
+    {
+      id: "k50",
+      niveau: 2,
+      notions: ["logique-def", "axiome-regle"],
+      type: "vraifaux",
+      affirmation: "Une logique modale, au sens exact, est un ensemble de formules qui contient les tautologies et qui est clos par modus ponens et par substitution uniforme ; pour être normale, elle doit contenir en outre K et être close par nécessitation.",
+      juste: true,
+      pourquoi: "C'est la définition de Chellas, de Blackburn, de Rijke et Venema. Le modus ponens est une règle à deux prémisses, la nécessitation une règle à une prémisse qui ne s'applique qu'aux thèses.",
+    },
+    {
       id: "k13",
       niveau: 3,
       notions: ["monotonie", "distrib"],
@@ -651,6 +804,68 @@ export const systemeK: Chapitre = {
         { t: "De $⊢ p → q$, tirer $⊢ □p → ◇q$.", pourquoi: "Cela demande D : dans K, un monde sans successeur falsifie $□p → ◇q$." },
         { t: "De $⊢ □p$, tirer $⊢ p$.", pourquoi: "Ce serait le passage de la nécessité à la vérité, c'est-à-dire T, absent de K." },
       ],
+    },
+    {
+      id: "k45",
+      niveau: 3,
+      notions: ["derivable-admissible"],
+      type: "qcm",
+      question: "Dans K, $p ⊬ □p$ au sens de la dérivation locale, et pourtant la nécessitation est une règle de K. Pourquoi n'y a-t-il pas contradiction ?",
+      options: [
+        { t: "Parce que la nécessitation est admissible (elle préserve les thèses) sans être dérivable à partir d'hypothèses.", juste: true, pourquoi: "Elle ne s'applique qu'à ce qui est démontré sans hypothèse : $p$ n'est pas une thèse, donc $□p$ n'en découle pas." },
+        { t: "Parce que $p → □p$ est une thèse de K.", pourquoi: "Faux : elle ne l'est pas, un modèle avec $p$ vraie et $□p$ fausse la réfute." },
+        { t: "Parce que K n'est pas correct.", pourquoi: "K est correct pour la classe de tous les cadres." },
+        { t: "Parce que le modus ponens ne s'applique pas en K.", pourquoi: "Il s'y applique, comme dans tout système de ce cours." },
+      ],
+    },
+    {
+      id: "k46",
+      niveau: 3,
+      notions: ["non-normales"],
+      type: "vraifaux",
+      affirmation: "S1, S2 et S3 de Lewis sont des logiques non normales : la règle de nécessitation n'y est pas postulée.",
+      juste: true,
+      pourquoi: "C'est ce qui les distingue de T, S4 et S5. S1 est contenu dans S2, S2 dans S3, S3 dans S4 ; S1 et S2 sont plus faibles que T.",
+    },
+    {
+      id: "k47",
+      niveau: 3,
+      notions: ["porte"],
+      type: "vraifaux",
+      affirmation: "Dans S0.5, $□(□p → □¬¬p)$ est une thèse, parce que $p ↔ ¬¬p$ est une tautologie.",
+      juste: false,
+      pourquoi: "Faux : dans S0.5, $□(□φ → □ψ)$ n'est une thèse que si $φ$ et $ψ$ sont identiques ; $p$ et $¬¬p$ ne le sont pas. Le remplacement des équivalents sous $□$ y échoue, ce qui est l'une des raisons d'exiger la normalité.",
+    },
+    {
+      id: "k48",
+      niveau: 3,
+      notions: ["porte"],
+      type: "qcm",
+      question: "Dans la construction de Porte, quel axiome obtient-on en appliquant le renforcement ρ à la règle W (de $□φ$, tirer $φ$) ?",
+      options: [
+        { t: "$□φ → φ$, c'est-à-dire T.", juste: true, pourquoi: "ρ remplace la règle par l'axiome correspondant, de sorte que le théorème de la déduction soit vrai." },
+        { t: "$□φ → □□φ$, c'est-à-dire 4.", pourquoi: "C'est le renforcement de la règle d'itération I, non de W." },
+        { t: "$□(φ → ψ) → (□φ → □ψ)$, c'est-à-dire K.", pourquoi: "C'est le renforcement de νD." },
+        { t: "$φ → □◇φ$, c'est-à-dire B.", pourquoi: "B n'apparaît dans aucune de ces opérations." },
+      ],
+    },
+    {
+      id: "k49",
+      niveau: 3,
+      notions: ["porte", "non-normales"],
+      type: "vraifaux",
+      affirmation: "Selon Porte, deux logiques qui ont les mêmes thèses sont identiques.",
+      juste: false,
+      pourquoi: "Faux : il faut aussi les mêmes règles dérivables. Deux systèmes de mêmes thèses, comme T et νρ*S_a*, peuvent différer par leur conséquence à partir d'hypothèses ; ils sont alors seulement équivalents.",
+    },
+    {
+      id: "k51",
+      niveau: 3,
+      notions: ["tarski-lemmon", "axiome-regle"],
+      type: "vraifaux",
+      affirmation: "Une logique où la nécessitation est admissible mais où K n'est pas une thèse peut être normale au sens de Tarski sans l'être au sens de Lemmon.",
+      juste: true,
+      pourquoi: "Tarski n'exige que l'admissibilité de la nécessitation, Lemmon aussi les tautologies et K. Il existe donc des logiques normales au sens de Tarski seulement.",
     },
     {
       id: "k23",

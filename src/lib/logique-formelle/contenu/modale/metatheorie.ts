@@ -52,6 +52,9 @@ export const metatheorie: Chapitre = {
     { id: "traduction", nom: "La traduction standard vers le premier ordre" },
     { id: "bisimulation", nom: "Bisimulation et pouvoir d'expression" },
     { id: "incompletude", nom: "Systèmes non canoniques et systèmes incomplets" },
+    { id: "deux-caract", nom: "Les deux caractérisations d'une logique : sémantique (valide, satisfaisable) et axiomatique (théorème, consistante)" },
+    { id: "sat-s5", nom: "De S5 à SAT : la traduction en variables de mondes" },
+    { id: "mondes-non-normaux", nom: "Les mondes non normaux des logiques non normales" },
   ],
   sections: [
     {
@@ -95,6 +98,15 @@ export const metatheorie: Chapitre = {
             { titre: "D, T, B", t: "Pour les cadres sériels ; réflexifs ; réflexifs et symétriques." },
             { titre: "K4, K5, S4", t: "Pour les cadres transitifs ; euclidiens ; réflexifs et transitifs." },
             { titre: "S5, KD45", t: "Pour les relations d'équivalence ; pour les cadres sériels, transitifs et euclidiens." },
+          ],
+        },
+        {
+          b: "def",
+          titre: "les deux caractérisations d'une logique",
+          t: [
+            "Une **logique** est un langage accompagné d'un ensemble de formules distinguées (ses théorèmes, ou ses validités), ou, de façon équivalente, d'une relation de conséquence entre formules. On la caractérise de deux manières.",
+            "**Sémantiquement** : $φ$ est **valide** si elle est vraie dans tout modèle ; $φ$ est **satisfaisable** si elle est vraie dans au moins un modèle. **Axiomatiquement** : $φ$ est un **théorème** si on peut la démontrer à partir des axiomes avec les règles d'inférence ; $φ$ est **consistante** si l'on ne peut pas démontrer $¬φ$.",
+            "La correction et la complétude relient les deux : valide revient à théorème, satisfaisable à consistante. La communauté des logiques de description raisonne uniquement par la sémantique (modèles et tableaux) ; la communauté modale pratique les deux.",
           ],
         },
       ],
@@ -384,6 +396,11 @@ export const metatheorie: Chapitre = {
           b: "rem",
           t: "Aucun de ces résultats n'est vrai de toutes les logiques modales. Il existe des logiques normales, finiment axiomatisables, qui sont **indécidables** (Thomason, 1975), et la version du **premier ordre** de S5, même avec des prédicats monadiques, est indécidable (Kripke, 1962). Le chapitre « La logique modale du premier ordre » en donne le cadre.",
         },
+        {
+          b: "rem",
+          titre: "les systèmes décidables et les autres",
+          t: "La plupart des systèmes naturels sont décidables : K, T, B, S4 et S5, mais aussi des systèmes non normaux comme S2 et S0.5, soit par des méthodes syntaxiques (calculs, preuves normalisées), soit par des méthodes sémantiques (propriété du modèle fini). Pour quelques systèmes peu intéressants, la question est ouverte. Il est facile de fabriquer des systèmes modaux indécidables, mais ils paraissent toujours artificiels.",
+        },
       ],
     },
     {
@@ -465,6 +482,11 @@ export const metatheorie: Chapitre = {
           t: "Le remède est de changer de sémantique : les **cadres généraux** (un cadre muni d'un ensemble de parties « admissibles », dans lesquelles la valuation prend ses valeurs) ou les **algèbres modales** (Jónsson et Tarski, 1951). Toute logique normale est complète pour sa classe de cadres généraux. Le **théorème de Goldblatt et Thomason** (voir plus haut, section sur la bisimulation) dit quelles classes de cadres les formules modales peuvent définir. Le chapitre « La logique de la prouvabilité » de la logique « Métathéorie » revient sur GL.",
         },
         {
+          b: "rem",
+          titre: "les mondes non normaux",
+          t: "Pour des logiques non normales comme S2 ou S3, on ajoute aux mondes ordinaires des mondes « non normaux » (en anglais *queer worlds*), où toute formule de la forme $□φ$ est fausse et toute formule $◇φ$ vraie, même $□(p → p)$ ; une formule est alors valide quand elle est vraie dans tous les mondes **normaux** (Kripke, 1965 ; Hughes et Cresswell). On ne sait pas caractériser ainsi tous les systèmes. Pour certains, comme le système ρν*S_a* de Porte (voir « Le système K »), il faut rétablir le « monde réel » privilégié, inutile pour les systèmes normaux.",
+        },
+        {
           b: "retenir",
           titre: "à retenir",
           t: [
@@ -475,6 +497,93 @@ export const metatheorie: Chapitre = {
             "Bisimulation : les mondes bisimilaires satisfont les mêmes formules modales ; le langage modal est le fragment du premier ordre invariant par bisimulation.",
             "Il y a des logiques normales incomplètes pour les cadres de Kripke : la complétude est un résultat à démontrer, non à présumer.",
           ],
+        },
+      ],
+    },
+    {
+      id: "sat",
+      titre: "Du S5 à SAT : une traduction",
+      blocs: [
+        {
+          b: "p",
+          t: "La satisfiabilité de S5 est NP-complète : on doit donc pouvoir la ramener à SAT, le problème de satisfiabilité de la logique propositionnelle, que des solveurs modernes traitent très bien. Voici une traduction polynomiale. Elle transforme une formule de S5 en une formule propositionnelle **équisatisfiable** (l'une est satisfiable exactement quand l'autre l'est), qu'on donne ensuite à un solveur.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Mettre la formule sous forme d'arbre.",
+            "La réécrire avec les équivalences de S5 pour que tout $□$ ou $◇$ porte directement sur des littéraux, à un cas résiduel près.",
+            "Indexer les variables par un numéro de monde (le monde réel est le monde 1).",
+            "Nommer par une variable fraîche la disjonction qui reste sous un $□$.",
+            "Remplacer chaque $□$ ou $◇$ portant sur une variable par une conjonction ou une disjonction sur les copies de la variable dans les mondes.",
+            "Passer en forme normale conjonctive par la transformation de Tseitin.",
+            "Tester la formule obtenue avec un solveur SAT.",
+          ],
+        },
+        {
+          b: "h",
+          t: "Étape 1 : simplifier et distribuer",
+        },
+        {
+          b: "p",
+          t: "On parcourt l'arbre de haut en bas, nœud par nœud : on essaie chaque règle de la liste, on remplace le membre gauche trouvé par le membre droit, puis on remonte revoir les nœuds touchés, car une règle peut en déclencher une autre (c'est ce qui pousse les $□$ vers les variables « en cascade »). Les règles propres à S5 sont $◇◇A → ◇A$, $□□A → □A$, $◇□A → □A$ et $□◇A → ◇A$ ; s'y ajoutent $□(A ∧ B) → □A ∧ □B$, $◇(A ∨ B) → ◇A ∨ ◇B$, la définition $◇A → ¬□¬A$, la double négation $¬¬A → A$ et De Morgan $¬(A ∧ B) → ¬A ∨ ¬B$.",
+        },
+        {
+          b: "rem",
+          titre: "l'ordre compte, et le coût",
+          t: "Il faut distribuer $◇$ sur $∨$ **avant** de l'éliminer par *¬□¬*, sinon on perd la distribution. Comme on revisite des nœuds, l'étape coûte un temps au plus quadratique en la taille de la formule. Une précision que la liste ne dit pas : en S5, une sous-formule modale a la même valeur dans tous les mondes, on peut donc la sortir d'une disjonction, $□(A ∨ B) ↔ □A ∨ B$ quand $B$ commence par $□$ ou $◇$ ; c'est ainsi que les $□$ finissent sur des littéraux.",
+        },
+        {
+          b: "p",
+          t: "Le but est d'obtenir une formule où tout $□$ porte directement sur une variable (éventuellement niée). Il manque pour cela deux distributions, celle de $□$ sur $∨$ et celle de $◇$ sur $∧$, qui n'existent pas. La seconde se ramène à la première par dualité : *◇(P₁ ∧ P₂) ↔ ¬□¬(P₁ ∧ P₂) ↔ ¬□(¬P₁ ∨ ¬P₂)*. À la fin de l'étape, un seul motif résiste, un $□$ devant une disjonction, *□(P₁ ∨ P₂)* : c'est le « cas spécial » de l'étape 3.",
+        },
+        {
+          b: "h",
+          t: "Étape 2 : indexer les variables par les mondes",
+        },
+        {
+          b: "p",
+          t: "On fixe un nombre *N* de mondes. Une variable $p$ située hors de la portée d'un $□$ ou d'un $◇$ parle du monde réel : on la renomme *p_1*. Sans cela, une occurrence nue de $p$ et les copies *p_1, …, p_N* introduites pour éliminer les $□$ seraient prises pour des variables sans rapport. Par exemple, $□p ∧ q$ devient *(p_1 ∧ … ∧ p_N) ∧ q_1*.",
+        },
+        {
+          b: "rem",
+          titre: "combien de mondes ?",
+          t: "On prend *N* = (le nombre de $□$ après réécriture, les $◇$ comptés comme *¬□¬*) *+ 1*. C'est la borne de « Petits modèles et filtration » (Halpern et Moses, 1992) : un modèle universel à *N* mondes suffit, et le monde 1 joue le rôle du monde réel. Cette borne linéaire garde la traduction polynomiale : énumérer les *2^k* vecteurs de valeurs de $k$ variables comme autant de mondes donnerait une traduction exponentielle.",
+        },
+        {
+          b: "h",
+          t: "Étape 3 : la distribution spéciale",
+        },
+        {
+          b: "p",
+          t: "Pour $□(A ∨ B)$, où $A$ et $B$ sont des littéraux, on pose une variable fraîche *v*, destinée à valoir $A ∨ B$ : la formule devient $□v$. Mais la définition *v ↔ (A ∨ B)* doit être vraie **dans chaque monde**, et pas seulement dans le monde réel, puisque $□(A ∨ B)$ parle de tous les mondes. On décompose donc $□v$ en *v_1 ∧ … ∧ v_N*, et on ajoute, pour chaque $k$ de 1 à *N*, la clause d'équivalence *v_k ↔ (A_k ∨ B_k)*. Par exemple, $□(p ∨ q)$ avec trois mondes donne *(v_1 ∧ v_2 ∧ v_3) ∧ (v_1 ↔ p_1 ∨ q_1) ∧ (v_2 ↔ p_2 ∨ q_2) ∧ (v_3 ↔ p_3 ∨ q_3)*. Cette décomposition précoce est indispensable : elle ajoute une information par monde, ce que la règle générale appliquée plus tard ne ferait pas.",
+        },
+        {
+          b: "h",
+          t: "Étape 4 : éliminer les □ sur les variables",
+        },
+        {
+          b: "thm",
+          nom: "les quatre feuilles d'un □ sur une variable",
+          t: [
+            "Dans un modèle universel à *N* mondes, pour une variable $A$ : (R1) *□A ↔ A_1 ∧ … ∧ A_N* ; (R2) *□¬A ↔ ¬A_1 ∧ … ∧ ¬A_N* ; (R3) *¬□A ↔ ¬A_1 ∨ … ∨ ¬A_N* ; (R4) *¬□¬A ↔ A_1 ∨ … ∨ A_N*, c'est-à-dire $◇A$.",
+          ],
+          preuve: "Tous les mondes se voient, donc $□A$ est vraie exactement quand $A$ l'est dans les *N* mondes : c'est R1. R2 est R1 pour $¬A$. R3 est la négation de R1, par De Morgan. R4 est la négation de R2, par De Morgan et la double négation. En lecture : $□$ devient un « et » sur les mondes, $◇$ un « ou ».",
+        },
+        {
+          b: "ex",
+          titre: "un exemple de bout en bout",
+          t: [
+            "Formule de S5 : $◇¬p ∧ ◇¬q ∧ □(p ∨ q)$. Elle compte trois opérateurs modaux (les $◇$ comptés comme *¬□¬*), donc *N = 4* mondes.",
+            "Étape 3 : $□(p ∨ q)$ devient *v_1 ∧ v_2 ∧ v_3 ∧ v_4*, avec *v_k ↔ (p_k ∨ q_k)* pour *k = 1, …, 4*. Étape 4 : $◇¬p$ devient *¬p_1 ∨ ¬p_2 ∨ ¬p_3 ∨ ¬p_4*, et $◇¬q$ devient *¬q_1 ∨ … ∨ ¬q_4*.",
+            "La formule propositionnelle obtenue est satisfiable : monde 1 avec $p$ faux et $q$ vrai, monde 2 avec $p$ vrai et $q$ faux, les *v_k* vrais partout. On retrouve le modèle de S5 à deux mondes que l'on devine directement.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "taille de la traduction, et ce qu'elle ne permet pas",
+          t: "La traduction (réécriture, indexation, décomposition des $□$ en *N* copies, Tseitin) est de taille polynomiale. C'est ce qu'on attend, puisque la satisfiabilité de S5 est NP-complète : une réduction polynomiale vers SAT, que résout un solveur moderne. Pour K, T ou S4, qui sont PSPACE-complets, une telle traduction polynomiale vers SAT est impossible, sauf si PSPACE = NP ; d'où les travaux sur d'autres méthodes (arbres, QBF).",
         },
       ],
     },
@@ -609,6 +718,37 @@ export const metatheorie: Chapitre = {
       ],
     },
     {
+      id: "m70",
+      niveau: 2,
+      notions: ["deux-caract"],
+      type: "vraifaux",
+      affirmation: "Une formule est consistante dans un système quand on ne peut pas démontrer sa négation ; la complétude et la correction relient cette notion à la satisfiabilité.",
+      juste: true,
+      pourquoi: "Satisfaisable revient à consistante, comme valide revient à théorème : c'est ce que disent la correction et la complétude.",
+    },
+    {
+      id: "m71",
+      niveau: 2,
+      notions: ["deux-caract"],
+      type: "qcm",
+      question: "Dans la caractérisation sémantique d'une logique, qu'est-ce qu'une formule **satisfaisable** ?",
+      options: [
+        { t: "Une formule vraie dans au moins un modèle.", juste: true, pourquoi: "C'est la définition ; elle correspond, du côté axiomatique, à une formule consistante." },
+        { t: "Une formule vraie dans tous les modèles.", pourquoi: "C'est une formule valide." },
+        { t: "Une formule démontrable à partir des axiomes.", pourquoi: "C'est un théorème, notion axiomatique." },
+        { t: "Une formule dont la négation n'est pas valide.", pourquoi: "C'est équivalent à satisfaisable, mais ce n'est pas la définition ; et « négation non démontrable » parle de consistance, non de satisfiabilité directe." },
+      ],
+    },
+    {
+      id: "m72",
+      niveau: 2,
+      notions: ["sat-s5"],
+      type: "vraifaux",
+      affirmation: "Dans la traduction de S5 vers SAT, la formule $¬□A$ (où $A$ est une variable) devient *¬A_1 ∨ … ∨ ¬A_N* : il suffit qu'un monde au moins falsifie $A$.",
+      juste: true,
+      pourquoi: "C'est la négation de *□A ↔ A_1 ∧ … ∧ A_N* par De Morgan. Elle revient à $◇¬A$.",
+    },
+    {
       id: "m13",
       niveau: 3,
       notions: ["canonique"],
@@ -726,7 +866,60 @@ export const metatheorie: Chapitre = {
       fausses: [],
       systeme: "S5",
       tailleMax: 3,
-      explication: "Une formule de S5 avec deux sous-formules en $◇$ ($◇p$ et $◇¬p$) a un modèle universel d'au plus $2 + 1 = 3$ mondes ; en fait deux suffisent (un témoin de $p$, un de $¬p$), puisque tout monde se voit lui-même.",
+      explication: "Une formule de S5 avec deux sous-formules en $◇$ ($◇p$ et $◇¬p$) a un modèle universel d'au plus *2 + 1 = 3* mondes ; en fait deux suffisent (un témoin de $p$, un de $¬p$), puisque tout monde se voit lui-même.",
+    },
+    {
+      id: "m73",
+      niveau: 3,
+      notions: ["sat-s5"],
+      type: "qcm",
+      question: "Dans S5, on traduit $◇p ∧ □¬q$ avec trois mondes. Quelle formule propositionnelle obtient-on ?",
+      options: [
+        { t: "*(p_1 ∨ p_2 ∨ p_3) ∧ (¬q_1 ∧ ¬q_2 ∧ ¬q_3)*", juste: true, pourquoi: "$◇p$ devient une disjonction sur les trois mondes (R4) ; $□¬q$ une conjonction de $¬q$ sur les trois mondes (R2) ; le $∧$ entre les deux reste." },
+        { t: "*(p_1 ∧ p_2 ∧ p_3) ∧ (¬q_1 ∨ ¬q_2 ∨ ¬q_3)*", pourquoi: "Cette réponse échange $∧$ et $∨$ : $◇$ devient un « ou » sur les mondes, $□$ un « et »." },
+        { t: "*p_1 ∧ ¬q_1*", pourquoi: "Elle oublie les autres mondes : $◇$ et $□$ regardent tous les mondes, pas seulement le monde réel." },
+        { t: "*(p_1 ∨ p_2 ∨ p_3) ∨ (¬q_1 ∧ ¬q_2 ∧ ¬q_3)*", pourquoi: "Le connecteur entre les deux parties est $∧$, non $∨$." },
+      ],
+    },
+    {
+      id: "m74",
+      niveau: 3,
+      notions: ["sat-s5"],
+      type: "nombre",
+      question: "Pour traduire $◇¬p ∧ ◇¬q ∧ □(p ∨ q)$ de S5 vers SAT, combien de mondes prend-on (opérateurs $◇$ comptés comme *¬□¬*, plus un) ?",
+      reponse: 4,
+      pourquoi: "Trois opérateurs modaux : $◇¬p$, $◇¬q$ et $□(p ∨ q)$. Le monde réel s'y ajoute : *3 + 1 = 4*.",
+    },
+    {
+      id: "m75",
+      niveau: 3,
+      notions: ["sat-s5"],
+      type: "vraifaux",
+      affirmation: "Pour traduire $□(p ∨ q)$, il suffit d'ajouter *v_1 ↔ (p_1 ∨ q_1)* pour le monde réel.",
+      juste: false,
+      pourquoi: "Faux : $□(p ∨ q)$ parle de tous les mondes. Il faut une équivalence *v_k ↔ (p_k ∨ q_k)* pour chaque monde $k$, et *v_1 ∧ … ∧ v_N*.",
+    },
+    {
+      id: "m76",
+      niveau: 3,
+      notions: ["mondes-non-normaux"],
+      type: "vraifaux",
+      affirmation: "Dans un monde non normal, $□(p → p)$ est vraie, puisque $p → p$ est une tautologie.",
+      juste: false,
+      pourquoi: "Faux : dans un monde non normal, toute formule $□φ$ est fausse, y compris $□(p → p)$, et toute $◇φ$ vraie. C'est pourquoi la nécessitation y échoue.",
+    },
+    {
+      id: "m77",
+      niveau: 3,
+      notions: ["mondes-non-normaux", "deux-caract"],
+      type: "qcm",
+      question: "Dans la sémantique avec mondes non normaux (Kripke, 1965), quand une formule est-elle valide ?",
+      options: [
+        { t: "Quand elle est vraie dans tous les mondes normaux.", juste: true, pourquoi: "Les mondes non normaux ne comptent pas pour la validité : c'est ce qui permet de falsifier la nécessitation tout en gardant les axiomes." },
+        { t: "Quand elle est vraie dans tous les mondes, normaux ou non.", pourquoi: "Aucun $□φ$ ne serait alors valide dans un modèle qui contient un monde non normal : même $□(p → p)$ y est fausse." },
+        { t: "Quand elle est vraie dans le monde réel seulement.", pourquoi: "C'est la présentation de Kripke pour les logiques normales ; ici la validité est définie sur les mondes normaux." },
+        { t: "Quand elle est un théorème de K.", pourquoi: "Les logiques non normales ne contiennent pas toujours K." },
+      ],
     },
     {
       id: "m25",
@@ -828,6 +1021,19 @@ export const metatheorie: Chapitre = {
       modele: transitifTrois,
       proprietes: ["reflexif", "symetrique", "transitif", "seriel"],
       explication: "Le cadre est transitif (chaque arc se prolonge), mais ni réflexif, ni symétrique, ni sériel ($w3$ ne voit rien). La plus petite filtration d'un tel cadre peut cesser d'être transitive : c'est pourquoi on utilise la filtration de Lemmon pour K4 et S4.",
+    },
+    {
+      id: "m78",
+      niveau: 4,
+      notions: ["sat-s5", "complexite"],
+      type: "qcm",
+      question: "Pourquoi une traduction polynomiale de la satisfiabilité de K vers SAT est-elle improbable ?",
+      options: [
+        { t: "K est PSPACE-complet : une telle réduction donnerait PSPACE ⊆ NP.", juste: true, pourquoi: "SAT est dans NP ; une réduction polynomiale d'un problème PSPACE-complet vers SAT montrerait que PSPACE est contenu dans NP, ce qu'on ne croit pas." },
+        { t: "Parce que K n'a pas de variables propositionnelles.", pourquoi: "K a des variables comme S5." },
+        { t: "Parce que K est indécidable.", pourquoi: "K est décidable, et même PSPACE-complet." },
+        { t: "Parce que SAT ne traite que les formules sans négation.", pourquoi: "SAT traite toutes les formules propositionnelles, après mise en forme normale conjonctive." },
+      ],
     },
     {
       id: "m34",

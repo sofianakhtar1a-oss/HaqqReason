@@ -50,6 +50,13 @@ export const histoire: Chapitre = {
     { id: "precurseurs", nom: "Carnap, Kanger, Hintikka : avant Kripke" },
     { id: "kripke", nom: "Kripke (1959-1963) et la relation d'accessibilité" },
     { id: "renouveau", nom: "Le renouveau de la logique modale après 1960" },
+    { id: "puissance-acte", nom: "Aristote : l'être en puissance et le besoin du possible" },
+    { id: "contingens", nom: "Possible et contingent : les trois sens médiévaux" },
+    { id: "hors-occident", nom: "Au-delà de l'Occident : jaïnisme, bouddhisme, logique arabe" },
+    { id: "godel-1932", nom: "Gödel et l'axiomatisation de S4 avec □ primitif" },
+    { id: "peres-semantique", nom: "Les pères de la sémantique : Meredith, Prior, Hintikka, Kanger, Montague, Kripke" },
+    { id: "noms-relation", nom: "Les noms de la relation entre mondes" },
+    { id: "applications-hist", nom: "Où l'on utilise les logiques modales : applications et références" },
   ],
   sections: [
     {
@@ -92,6 +99,22 @@ export const histoire: Chapitre = {
           t: "**Aristote** (384-322 avant notre ère) fonde la théorie des modalités, et ce dans plusieurs ouvrages. Dans *De l'interprétation* (12-13), il pose les éléments du carré des modalités (voir « Nécessaire, possible, contingent »). Dans les *Premiers analytiques* (I, 3 et 8-22), il construit une **syllogistique modale**, c'est-à-dire une théorie des syllogismes dont les prémisses peuvent être nécessaires ou contingentes, et introduit à cette occasion le contingent bilatéral. Cette théorie est reprise dans le chapitre « La syllogistique modale » de la logique des termes. Dans la *Métaphysique* (livre Θ), il critique les mégariques : on peut avoir la capacité de construire sans être en train de construire, donc le possible n'est pas ce qui est ou sera réalisé.",
         },
         {
+          b: "h",
+          t: "Pourquoi Aristote a besoin du possible",
+        },
+        {
+          b: "p",
+          t: "Le point de départ est métaphysique. Il existe des choses qui peuvent être et ne pas être : un manteau peut être coupé ou s'user, un homme assis peut se lever. Deux idées fondent cette thèse. D'abord, l'**accident** est ce qui peut appartenir ou ne pas appartenir à un sujet, de sorte que tout ne se divise pas en nécessaire et impossible. Ensuite, il existe des êtres **en puissance** (la statue dans le bloc de marbre), qui ne sont pas encore en acte sans être pour autant rien.",
+        },
+        {
+          b: "p",
+          t: "Les mégariques répondent que n'est possible que ce qui est actuellement réalisé : le non-réalisé serait impossible. Aristote réplique (*Métaphysique*, Θ 3) que cette thèse supprimerait le mouvement et le devenir : un constructeur qui ne construit pas en ce moment n'aurait plus le pouvoir de construire. Il faut donc admettre un possible non actuel, à égale distance de l'être en acte et du non-être, et c'est ce possible que visent les propositions « problématiques » de sa syllogistique.",
+        },
+        {
+          b: "rem",
+          t: "Les deux mots grecs de la modalité, *dunaton* (« possible ») et *endechomenon* (« contingent »), ne répondent pas régulièrement aux deux sens du possible : le sens **unilatéral** (« non impossible ») et le sens **bilatéral** (« ni nécessaire ni impossible »). D'un contexte à l'autre, et parfois dans un même passage, chacun des deux mots peut porter l'un ou l'autre sens. Cette ambiguïté explique une partie des débats sur la lecture de la syllogistique modale d'Aristote.",
+        },
+        {
           b: "histoire",
           titre: "la bataille navale (De l'interprétation, 9)",
           t: [
@@ -108,7 +131,7 @@ export const histoire: Chapitre = {
         },
         {
           b: "rem",
-          t: "Le disciple d'Aristote, **Théophraste**, a développé une syllogistique modale en partie différente de celle de son maître : pour lui, la conclusion suit la plus faible des deux prémisses. Les **stoïciens** ont discuté la nature du possible : Chrysippe tient pour possible ce qui est susceptible d'être vrai si rien d'extérieur ne l'empêche. Rien de cela n'est repris tel quel dans la logique moderne, mais tout y a laissé des traces.",
+          t: "Le disciple d'Aristote, **Théophraste**, a développé une syllogistique modale en partie différente de celle de son maître : pour lui, la conclusion suit la plus faible des deux prémisses. Les **stoïciens** ont discuté la nature du possible : Chrysippe tient pour possible ce qui est susceptible d'être vrai si rien d'extérieur ne l'empêche. Surtout, Théophraste fait triompher le possible **unilatéral** : dans sa syllogistique, le terme premier est le possible (ou le contingent), entendu comme simple négation de l'impossible, si bien que le nécessaire implique le possible. Les médiévaux en héritent, et représentent les modalités par un **carré**, imité de celui qu'Apulée de Madaure (IIᵉ siècle) avait dessiné pour les propositions quantifiées A, E, I, O, plutôt que par un triangle. Rien de cela n'est repris tel quel dans la logique moderne, mais tout y a laissé des traces.",
         },
       ],
     },
@@ -137,6 +160,14 @@ export const histoire: Chapitre = {
           t: "Ibn Sīnā est aussi un logicien des modalités. Il distingue, pour lire une proposition modale, le sujet pris selon son essence (*dhātī*) ou selon sa description (*waṣfī*), distinction proche du de dicto et du de re. Il discute les modalités liées au temps, comme « toujours » ou « tant que l'essence du sujet dure ». Ses œuvres, traduites en latin au XIIᵉ siècle, ont marqué les scolastiques. Le détail de sa syllogistique modale relève de la logique arabe classique (chapitre « Les propositions modales »).",
         },
         {
+          b: "histoire",
+          titre: "au-delà de l'Occident",
+          t: [
+            "Les modalités ne sont pas une affaire occidentale. Dans l'Inde jaïne, la doctrine du **syādvāda** tient toute assertion pour relative à un point de vue et la complète par un « peut-être » (*syāt*) : on en tire sept formes (« peut-être est », « peut-être n'est pas », « peut-être est et n'est pas », « peut-être est indicible », etc.), parfois lues comme une logique modale ou plurivalente. Le bouddhisme discute le **tétralemme** (*catuṣkoṭi*) : est, n'est pas, est et n'est pas, ni est ni n'est pas.",
+            "Ces rapprochements avec la logique modale moderne restent **interprétatifs** : ces traditions ne forment pas des systèmes comparables aux nôtres, et il faut se garder d'y lire du Kripke. Du côté arabe, on a vu le rôle d'Ibn Sīnā et d'al-Fārābī, qui donnent aux modalités une grande place.",
+          ],
+        },
+        {
           b: "h",
           t: "Les médiévaux latins",
         },
@@ -151,6 +182,26 @@ export const histoire: Chapitre = {
             { titre: "Contingence synchronique", t: "Pour Duns Scot (vers 1266-1308), est contingent ce qui pourrait ne pas être *au même instant*. Le possible n'est plus seulement ce qui arrivera plus tard : c'est ce qui aurait pu être à ce moment-là, ce qui annonce les mondes possibles." },
             { titre: "Théorie des conséquences", t: "Ockham, Buridan et leurs successeurs étudient les règles qui relient les modalités (le principe *ab esse ad posse*, vu au chapitre « Nécessaire, possible, contingent », en est une). Ils énoncent aussi « de l'impossible suit tout », qu'on retrouve dans les paradoxes de l'implication stricte." },
           ],
+        },
+        {
+          b: "h",
+          t: "Les trois sens de « contingent »",
+        },
+        {
+          b: "p",
+          t: "Le vocabulaire latin se fixe lentement. Il évolue en trois temps, qui ont en partie coexisté.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Contingent = possible (XIIᵉ siècle)", t: "*Possibile* et *contingens* traduisent *dunaton* et *endechomenon* et sont synonymes : le possible **unilatéral**, « non impossible », dans la ligne de Théophraste." },
+            { titre: "Contingent bilatéral", t: "Certains auteurs opposent peu à peu *possibile* (unilatéral) à *contingens* (« peut être et peut ne pas être », bilatéral). La *Dialectica monacensis* (fin du XIIᵉ siècle) donne les deux acceptions du mot ; Occam (XIVᵉ siècle) emploie ainsi les deux termes." },
+            { titre: "Contingent = non nécessaire", t: "*Contingens* devient la simple négation du nécessaire : « il est contingent que $p$ » équivaut à « il est possible que non-$p$ » ($◇¬p$). Guillaume de Shyreswood et Pierre d'Espagne (XIIIᵉ siècle) en sont des témoins, et c'est le sens qui s'impose dans le carré médiéval (nécessaire et impossible en haut, possible et contingent en bas)." },
+          ],
+        },
+        {
+          b: "rem",
+          t: "Gardies retient le troisième usage pour son carré : possible vaut $◇p$, contingent vaut $◇¬p$. Ne conclus pas à une succession nette : Occam, au XIVᵉ siècle, emploie encore le sens bilatéral, et le chapitre « Nécessaire, possible, contingent » rappelle pourquoi il faut dire à chaque fois dans quel sens on prend « contingent ».",
         },
       ],
     },
@@ -203,6 +254,14 @@ export const histoire: Chapitre = {
             "Dans la foulée, McKinsey et Tarski (1944-1948) donnent à S4 une interprétation en topologie : $□$ y désigne l'intérieur d'un ensemble, et $◇$ son adhérence. Cette variété d'interprétations est un premier signe que le cadre est plus général que l'implication.",
           ],
         },
+        {
+          b: "histoire",
+          titre: "Gödel (1932) : prendre □ comme primitif",
+          t: [
+            "En 1932, dans un exposé au colloque de Karl Menger à Vienne (un résumé d'une page environ), Kurt Gödel axiomatise S4 en prenant $□$ (noté $L$) comme primitif : (A1) toute tautologie ; (A2) $□(φ → ψ) → (□φ → □ψ)$ ; (A3) $□φ → φ$ ; (A4) $□φ → □□φ$ ; (R1) le modus ponens ; (R2) la nécessitation, de $φ$ on tire $□φ$.",
+            "Cette axiomatisation est plus simple que celle de Lewis, et c'est celle qu'on utilise aujourd'hui. Elle met en évidence les **couches** : en retirant A4, on obtient T (le système de Feys) ; en retirant A4 et A3, on obtient K (la lettre est de Lemmon, en l'honneur de Kripke, qui l'avait étudié sans le nommer).",
+          ],
+        },
       ],
     },
     {
@@ -212,6 +271,10 @@ export const histoire: Chapitre = {
         {
           b: "p",
           t: "Les systèmes de Lewis étaient donnés par des axiomes : on savait ce qu'on pouvait démontrer, mais non ce que les formules *voulaient dire*. Un demi-siècle durant, on ne disposait d'aucune sémantique qui épouse leurs différences. Ce sont plusieurs logiciens, entre 1920 et 1960, qui la préparent.",
+        },
+        {
+          b: "rem",
+          t: "Jusqu'aux années 1960, la logique modale est **purement syntaxique** : on définit des systèmes par des axiomes et des règles (thèse, dérivation, système), sans savoir précisément ce que les formules signifient. Les notions **sémantiques** (modèle, vérité, validité, cadre) arrivent avec Kripke, et la complétude relie les deux. La sémantique des mondes possibles naît de la rencontre de deux traditions : la sémantique formelle de l'école polonaise (Tarski : la vérité dans un modèle) et l'axiomatique des systèmes de Lewis (ce que l'on peut démontrer), avec pour passerelle le lien algébrique de Jónsson et Tarski.",
         },
         {
           b: "cartes",
@@ -236,6 +299,34 @@ export const histoire: Chapitre = {
             "**Saul Kripke** (1940-2022), alors étudiant, publie en 1959 « A Completeness Theorem in Modal Logic » (*Journal of Symbolic Logic*) : il démontre la complétude de la logique modale quantifiée S5 par rapport à des modèles. En 1963, il généralise (« Semantical Analysis of Modal Logic I » et « Semantical Considerations on Modal Logic ») avec une idée simple qui lui est devenue propre : introduire une **relation d'accessibilité** $R$ entre les mondes.",
             "Cela change tout. Chez Carnap, tous les mondes se voyaient et le possible ne dépendait pas du point de départ ; avec $R$, ce qui est possible varie d'un monde à l'autre, et en jouant sur les propriétés de $R$ on obtient les systèmes T, S4, B, S5 et bien d'autres, chaque axiome étant la trace d'une propriété de la relation (voir « La sémantique de Kripke », puis « Axiomes et propriétés des cadres »). Le système minimal, qui ne suppose rien de $R$, porte la lettre K en son honneur. Deux ans plus tard (1965), Kripke traite aussi les systèmes non normaux comme S2 et S3, avec des mondes « non normaux » où toute formule $□φ$ est fausse.",
           ],
+        },
+        {
+          b: "histoire",
+          titre: "Kanger, Montague et l'algèbre",
+          t: [
+            "Le Suédois Stig Kanger donne en 1955 des séminaires à Stockholm sur l'interprétation modèle-théorique de la logique modale, publiés en 1957 (*Provability in Logic*). Richard Montague en propose, la même année, une interprétation complète de la logique modale propositionnelle dans un cours à l'université de Californie à Los Angeles (UCLA). Le lien entre l'algèbre de la logique et la sémantique remonte à Jónsson et Tarski (1951), que Kanger cite : leurs théorèmes de représentation des algèbres booléennes à opérateurs contiennent, vus rétrospectivement (Copeland, 2006), les correspondances de base entre axiomes modaux et propriétés de la relation.",
+            "Chez Kanger et Montague, la relation porte pourtant sur des **modèles** et non sur des mondes d'un même modèle, ce qui les distingue de Kripke.",
+          ],
+        },
+        {
+          b: "rem",
+          t: "La sémantique standard n'est pas l'œuvre d'un seul : elle est mise au point, indépendamment, entre 1955 et 1959, par Carew Meredith et Arthur Prior (travail commun de 1956, auquel Jack Copeland donne la priorité), par Jaakko Hintikka et par Saul Kripke. Les versions les mieux connues sont celles de Hintikka (1957, puis 1961) et de Kripke.",
+        },
+        {
+          b: "rem",
+          t: "Les motivations diffèrent. Hintikka cherche une sémantique pour le **savoir et la croyance** : la nécessité y est « vrai dans toutes les alternatives compatibles avec ce que l'agent sait ». Kripke vise la **nécessité métaphysique**, dans la ligne de Leibniz : « vrai dans tous les mondes possibles ». La technique est la même, et c'est le sens de la relation qui change.",
+        },
+        {
+          b: "rem",
+          t: "Le contraste avec Leibniz éclaire l'apport de Kripke. Chez Leibniz (et chez Carnap), tous les mondes possibles sont accessibles à tous, ce qui correspond à S5. Chez Kripke, la relation est **quelconque** : ce qui est possible varie d'un monde à l'autre, et l'on obtient des sémantiques pour K, T, S4, B, D et bien d'autres.",
+        },
+        {
+          b: "rem",
+          t: "La relation a changé de nom. Hintikka la nomme **relation d'alternativité** (entre états de choses possibles) ; en logique déontique, on parle de **copermissibilité** (deux mondes sont co-permis, 1957). Arthur Prior (1962), après une suggestion de Peter Geach (1960), la baptise **accessibilité** : c'est le nom resté.",
+        },
+        {
+          b: "rem",
+          t: "Le texte de 1959 est précédé d'un résumé de deux pages, « Semantical Analysis of Modal Logic » (*Journal of Symbolic Logic*, 24, p. 323-324), rédigé par Kripke, né en 1940, alors âgé d'environ dix-huit ou dix-neuf ans : la sémantique de mondes accessibles s'y annonce déjà. L'article complet de la même année démontre la complétude de S5 quantifié ; la généralisation à K, T, S4 et B date de 1963.",
         },
         {
           b: "rem",
@@ -263,6 +354,42 @@ export const histoire: Chapitre = {
         {
           b: "p",
           t: "Aujourd'hui, la logique modale est vue comme un langage pour **parler de structures relationnelles** (graphes, systèmes de transitions, arbres), plus que comme la seule théorie du nécessaire. Les manuels de Hughes et Cresswell (1968, 1996), Lemmon et Scott (1977), Chellas (1980), et Blackburn, de Rijke et Venema (2001) en donnent la synthèse. Les chapitres suivants du cours suivent cette perspective, en commençant par le langage formel.",
+        },
+        {
+          b: "p",
+          t: "Dans cette perspective, Johan van Benthem comprend la logique modale comme un langage pour décrire des structures relationnelles (graphes, systèmes de transitions) : c'est à l'origine de son théorème de caractérisation, selon lequel les formules modales sont exactement les formules du premier ordre invariantes par bisimulation. Ce point de vue a été combiné à la théorie de la représentation du discours d'un côté, à la sémantique de jeux de Hintikka (GTS) de l'autre.",
+        },
+        {
+          b: "histoire",
+          titre: "logique modale et langage naturel",
+          t: [
+            "Dans les années 1970, Richard Montague propose de traiter la langue naturelle comme un langage formel doté d'une sémantique en mondes possibles : chaque phrase reçoit une **intension**, une fonction des mondes vers les valeurs de vérité. Hans Kamp prolonge ce programme avec la **théorie de la représentation du discours** (DRT, 1981), qui rend compte de la référence aux antécédents d'un discours (les anaphores). Elle est employée en linguistique informatique, en intelligence artificielle et en philosophie.",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Nécessaire et possible (vers 1912)", t: "Les modalités aléthiques de Lewis. Domaine : philosophie, logique." },
+            { titre: "Toujours et parfois (vers 1960)", t: "Les modalités temporelles de Prior. Elles servent à la vérification de programmes." },
+            { titre: "Sait et croit (vers 1960)", t: "L'épistémique et le doxastique de Hintikka : systèmes distribués (que sait chaque processus ?), systèmes multi-agents." },
+            { titre: "Obligatoire et permis (vers 1950-1970)", t: "Le déontique de von Wright et d'Anderson : normes, droit, systèmes multi-agents." },
+            { titre: "Après toute exécution de l'action α (vers 1976-1980)", t: "La logique dynamique de Pratt : raisonnement sur les programmes. Une autre application est la sémantique du langage naturel (Montague, Kratzer)." },
+          ],
+        },
+        {
+          b: "rem",
+          t: "Une réserve : en logique au sens strict (les méthodes de raisonnement qui conduisent à la vérité), les modalités ont peu d'applications directes, car un scientifique se demande si une proposition est vraie, non si elle est nécessaire. Alberto Bressan (*A General Interpreted Modal Calculus*, 1972) défend le point de vue opposé et cherche à donner à la physique un langage modal.",
+        },
+        {
+          b: "histoire",
+          titre: "les modalités comme objet de rationalité : Gardies",
+          t: [
+            "Jean-Louis Gardies publie en 1979 un *Essai sur la logique des modalités* (PUF). Il y poursuit l'analyse de la rationalité modale, après celle des normes puis celle du temps : une première partie rapproche les grands ordres de modalités (ontique, temporel, déontique, épistémique), en soulignant leurs ressemblances et leurs différences cachées ; une seconde étudie leur jeu composé, c'est-à-dire leur fonctionnement simultané dans un même raisonnement (normes et temps, normes et savoir). Il s'appuie sur la sémantique de Hintikka et de Kripke, avec peu d'appareil technique, dans une tradition qui va de Leibniz et de Bolzano à Carnap et à Husserl. C'est un ouvrage de synthèse en français.",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Pour aller plus loin, parmi les ouvrages de référence : Robert Feys, *Modal Logics* (1965), première synthèse du domaine et qui fixe la notation $L$ et $M$ ; E. J. Lemmon, avec D. Scott et K. Segerberg, *An Introduction to Modal Logic* (« Lemmon notes », publiées en 1977), qui présente K, T, S4, S5, B et la complétude par modèles canoniques ; Brian Chellas, *Modal Logic: An Introduction* (1980) ; Richard McArthur, *Tense Logic* (1976), pour la logique temporelle ; Jules Vuillemin, *Nécessité ou contingence : l'aporie de Diodore et les systèmes philosophiques* (1984), qui reconstruit l'argument dominateur ; Alberto Bressan (1972). Avec Hughes et Cresswell, ce sont le socle des manuels.",
         },
         {
           b: "liste",
@@ -353,6 +480,28 @@ export const histoire: Chapitre = {
       pourquoi: "Cinq systèmes, de plus en plus forts : S1, S2, S3, S4, S5.",
     },
     {
+      id: "h41",
+      niveau: 1,
+      notions: ["puissance-acte"],
+      type: "vraifaux",
+      affirmation: "Pour répondre aux mégariques, Aristote admet qu'il existe des êtres en puissance, qui ne sont pas encore en acte sans être rien.",
+      juste: true,
+      pourquoi: "Si seul était possible ce qui est actuellement réalisé, le constructeur qui ne construit pas n'aurait plus le pouvoir de construire, et le devenir serait supprimé.",
+    },
+    {
+      id: "h42",
+      niveau: 1,
+      notions: ["godel-1932"],
+      type: "qcm",
+      question: "Dans l'axiomatisation de Gödel (1932) de S4 avec $□$ primitif, qu'obtient-on en retirant l'axiome $□φ → □□φ$ ?",
+      options: [
+        { t: "Le système T.", juste: true, pourquoi: "Il reste K (distribution), $□φ → φ$ et la nécessitation : c'est T." },
+        { t: "Le système K.", pourquoi: "K s'obtient en retirant aussi $□φ → φ$." },
+        { t: "Le système S5.", pourquoi: "S5 est plus fort que S4, on ne l'obtient pas en retirant un axiome." },
+        { t: "Un système sans règle de nécessitation.", pourquoi: "La règle R2 reste." },
+      ],
+    },
+    {
       id: "h08",
       niveau: 2,
       notions: ["precurseurs"],
@@ -425,6 +574,74 @@ export const histoire: Chapitre = {
       affirmation: "Dans la logique de la prouvabilité que Solovay étudie en 1976, $□φ$ se lit « $φ$ est démontrable en arithmétique ».",
       juste: true,
       pourquoi: "C'est la lecture de la logique de la prouvabilité GL : la modalité n'exprime plus la nécessité mais la démontrabilité. Solovay montre que GL est exactement la logique modale de la démonstrabilité en arithmétique.",
+    },
+    {
+      id: "h43",
+      niveau: 2,
+      notions: ["peres-semantique"],
+      type: "vraifaux",
+      affirmation: "La sémantique standard des mondes possibles est entièrement l'œuvre de Kripke.",
+      juste: false,
+      pourquoi: "Elle est mise au point entre 1955 et 1959 par Meredith et Prior, Hintikka et Kripke, de façon indépendante, avec les travaux de Kanger et de Montague.",
+    },
+    {
+      id: "h44",
+      niveau: 2,
+      notions: ["peres-semantique"],
+      type: "qcm",
+      question: "Qu'est-ce qui distingue la motivation de Hintikka de celle de Kripke ?",
+      options: [
+        { t: "Hintikka vise le savoir et la croyance ; Kripke, la nécessité métaphysique, à la manière de Leibniz.", juste: true, pourquoi: "La technique est la même ; ce qui change est le sens de la relation entre mondes." },
+        { t: "Hintikka n'utilise pas de relation entre mondes.", pourquoi: "Il parle d'alternativité : c'est précisément une relation." },
+        { t: "Kripke vise le temps, Hintikka l'espace.", pourquoi: "Ni l'un ni l'autre." },
+        { t: "Aucune différence.", pourquoi: "Les deux lectures de $□$ diffèrent : savoir contre métaphysique." },
+      ],
+    },
+    {
+      id: "h45",
+      niveau: 2,
+      notions: ["noms-relation"],
+      type: "qcm",
+      question: "Qui a donné à la relation entre mondes le nom d'« accessibilité » ?",
+      options: [
+        { t: "Arthur Prior (1962), après une suggestion de Peter Geach (1960).", juste: true, pourquoi: "C'est le nom resté." },
+        { t: "Hintikka, qui parlait de « relation d'alternativité ».", pourquoi: "Alternativité est son propre terme, différent." },
+        { t: "Leibniz, dans la *Théodicée*.", pourquoi: "Leibniz ne formalise aucune relation entre mondes." },
+        { t: "Gödel, en 1932.", pourquoi: "Gödel donne une axiomatique, sans mondes." },
+      ],
+    },
+    {
+      id: "h46",
+      niveau: 2,
+      notions: ["hors-occident"],
+      type: "vraifaux",
+      affirmation: "Le syādvāda jaïn et le tétralemme bouddhique sont exactement des logiques modales au sens de Kripke.",
+      juste: false,
+      pourquoi: "Ces rapprochements sont interprétatifs : on y lit parfois une logique modale ou plurivalente, mais ces traditions ne forment pas des systèmes comparables aux systèmes formels modernes.",
+    },
+    {
+      id: "h47",
+      niveau: 2,
+      notions: ["hors-occident", "medievaux"],
+      type: "qcm",
+      question: "Que désigne le tétralemme (*catuṣkoṭi*) de la tradition bouddhique ?",
+      options: [
+        { t: "Les quatre positions : est, n'est pas, est et n'est pas, ni est ni n'est pas.", juste: true, pourquoi: "C'est la liste des quatre options discutées." },
+        { t: "Les sept formes du « peut-être ».", pourquoi: "Ce sont celles du syādvāda jaïn." },
+        { t: "Un syllogisme à quatre termes.", pourquoi: "Rien à voir." },
+      ],
+    },
+    {
+      id: "h48",
+      niveau: 2,
+      notions: ["applications-hist"],
+      type: "qcm",
+      question: "Quelle modalité est liée à la vérification de programmes et aux systèmes distribués ?",
+      options: [
+        { t: "Les modalités temporelles (toujours, parfois) et épistémiques (que sait chaque processus ?).", juste: true, pourquoi: "Ce sont les deux familles les plus employées dans ces domaines." },
+        { t: "Les modalités déontiques seules.", pourquoi: "Elles servent surtout aux normes et au droit." },
+        { t: "La syllogistique modale d'Aristote.", pourquoi: "Elle est hors sujet ici." },
+      ],
     },
     {
       id: "h15",
@@ -514,6 +731,76 @@ export const histoire: Chapitre = {
         { t: "Une troisième valeur de vérité.", pourquoi: "La sémantique reste bivalente en chaque monde." },
         { t: "Un symbole nouveau pour l'implication.", pourquoi: "C'est Lewis qui a introduit $⥽$, bien avant." },
       ],
+    },
+    {
+      id: "h49",
+      niveau: 3,
+      notions: ["contingens"],
+      type: "qcm",
+      question: "Au XIIIᵉ siècle, dans l'usage qui s'impose pour le carré médiéval, que veut dire « il est contingent que $p$ » ?",
+      options: [
+        { t: "Il est possible que non-$p$ ($◇¬p$) : la simple négation du nécessaire.", juste: true, pourquoi: "C'est le troisième sens, que Gardies retient." },
+        { t: "Il est impossible que $p$.", pourquoi: "C'est le contraire." },
+        { t: "$p$ est nécessaire.", pourquoi: "Le contingent s'oppose au nécessaire." },
+        { t: "$p$ est vrai maintenant.", pourquoi: "Il s'agit d'un statut modal, non d'une vérité actuelle." },
+      ],
+    },
+    {
+      id: "h50",
+      niveau: 3,
+      notions: ["contingens", "aristote"],
+      type: "vraifaux",
+      affirmation: "Chez Aristote, *dunaton* désigne toujours le possible unilatéral et *endechomenon* toujours le bilatéral.",
+      juste: false,
+      pourquoi: "D'un contexte à l'autre, et parfois dans un même passage, chaque mot porte l'un ou l'autre sens ; cette ambiguïté explique des débats sur sa syllogistique modale.",
+    },
+    {
+      id: "h51",
+      niveau: 3,
+      notions: ["puissance-acte"],
+      type: "qcm",
+      question: "Que reprochent les mégariques à la notion de possible non actuel, et que répond Aristote (*Métaphysique*, Θ 3) ?",
+      options: [
+        { t: "Pour eux, le non-réalisé est impossible ; Aristote réplique que cela supprimerait le mouvement et le devenir.", juste: true, pourquoi: "Le constructeur au repos n'aurait plus le pouvoir de construire." },
+        { t: "Pour eux, tout est possible ; Aristote réplique que tout est nécessaire.", pourquoi: "Inversé : les mégariques restreignent le possible." },
+        { t: "Pour eux, le possible est ce qui est nécessaire ; Aristote l'accepte.", pourquoi: "Aristote la refuse." },
+      ],
+    },
+    {
+      id: "h52",
+      niveau: 3,
+      notions: ["godel-1932"],
+      type: "vraifaux",
+      affirmation: "Dans la présentation de Gödel (1932), en retirant les axiomes $□φ → □□φ$ et $□φ → φ$ mais en gardant la distribution et la nécessitation, on obtient le système K.",
+      juste: true,
+      pourquoi: "Distribution et nécessitation sur les tautologies définissent K ; T ajoute $□φ → φ$ et S4 ajoute encore $□φ → □□φ$.",
+    },
+    {
+      id: "h53",
+      niveau: 3,
+      notions: ["noms-relation"],
+      type: "vraifaux",
+      affirmation: "Hintikka et les logiciens déontiques appelaient la relation entre mondes « relation d'alternativité » ou de « copermissibilité », avant le nom d'accessibilité.",
+      juste: true,
+      pourquoi: "Alternativité chez Hintikka (états de choses possibles), copermissibilité en déontique (mondes co-permis), accessibilité chez Prior en 1962.",
+    },
+    {
+      id: "h54",
+      niveau: 3,
+      notions: ["applications-hist"],
+      type: "vraifaux",
+      affirmation: "Pour Bressan (1972), les modalités n'ont aucune place en physique.",
+      juste: false,
+      pourquoi: "Bressan défend le point de vue contraire : son calcul modal interprété cherche à donner à la physique un langage modal ; c'est la remarque de réserve sur l'usage scientifique qui lui est opposée.",
+    },
+    {
+      id: "h55",
+      niveau: 3,
+      notions: ["peres-semantique"],
+      type: "vraifaux",
+      affirmation: "Avant 1960, la logique modale est essentiellement syntaxique : on définit des systèmes par des axiomes sans modèles pour dire ce que les formules signifient.",
+      juste: true,
+      pourquoi: "Les notions sémantiques (modèle, validité, cadre) arrivent avec Kripke, la complétude reliant les deux approches.",
     },
     {
       id: "h29",

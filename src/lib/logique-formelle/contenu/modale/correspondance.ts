@@ -46,6 +46,9 @@ export const correspondance: Chapitre = {
     { id: "autres-corr", nom: "Autres correspondances (densité, fonctionnalité, confluence, linéarité)" },
     { id: "sahlqvist", nom: "Le théorème de Sahlqvist et les formules sans correspondant du premier ordre" },
     { id: "non-definissable", nom: "Propriétés que nulle formule ne définit (irréflexivité)" },
+    { id: "mckinsey", nom: "La formule de McKinsey : sans correspondant du premier ordre" },
+    { id: "fonctionnelle", nom: "◇p ↔ □p et les relations fonctionnelles" },
+    { id: "modele-cadre", nom: "Vraie dans un modèle, valide sur un cadre : le modèle à un monde non réflexif" },
   ],
   sections: [
     {
@@ -59,6 +62,14 @@ export const correspondance: Chapitre = {
         {
           b: "p",
           t: "La validité dont il est question ici est la validité **sur un cadre** (pour toute valuation), telle que « La sémantique de Kripke » l'a définie : un axiome parle du **cadre**, jamais d'un modèle isolé.",
+        },
+        {
+          b: "ex",
+          titre: "un modèle à un monde non réflexif où □p → p est vraie",
+          t: [
+            "Prends un cadre à un seul monde $w$, sans aucune flèche (il n'est donc pas réflexif), et un modèle où $p$ est vraie en $w$. Alors $□p$ est vraie en $w$ (par vacuité) et $□p → p$ l'est aussi : la formule T est vraie dans ce modèle, bien que le cadre ne soit pas réflexif.",
+            "Elle est pourtant fausse dans un autre modèle sur le même cadre, où $p$ est fausse en $w$ : $□p$ y est vraie par vacuité et $p$ fausse. C'est pourquoi T n'est pas valide sur ce cadre, et que la correspondance se lit « valide sur le cadre » et jamais « vraie dans un modèle ».",
+          ],
         },
         {
           b: "def",
@@ -243,6 +254,14 @@ export const correspondance: Chapitre = {
           t: "Preuve en miniature pour la fonctionnalité partielle. Si chaque monde voit au plus un monde, le successeur éventuel est le seul témoin de $◇p$ et le seul à devoir vérifier $□p$ : l'implication est valide. Si $w$ voit deux mondes distincts $v$ et $u$, on rend $p$ vraie en $v$ seul : $◇p$ est vraie en $w$, mais $□p$ est fausse à cause de $u$.",
         },
         {
+          b: "ex",
+          titre: "◇p ↔ □p : la fonctionnalité",
+          t: [
+            "La formule $◇p ↔ □p$ est valide sur un cadre si et seulement si chaque monde voit **exactement un** monde.",
+            "(⇐) Si $w$ voit un seul monde $v$, $◇p$ et $□p$ sont vraies en $w$ exactement quand $p$ est vraie en $v$. (⇒) Le sens $□p → ◇p$ est l'axiome D, qui donne la sérialité (au moins un successeur) ; le sens $◇p → □p$ donne, on l'a vu, au plus un successeur. Ensemble : exactement un. Une relation à la fois sérielle et partiellement fonctionnelle est une **fonction** (relation fonctionnelle).",
+          ],
+        },
+        {
           b: "h",
           t: "Sahlqvist et les limites du premier ordre",
         },
@@ -253,6 +272,11 @@ export const correspondance: Chapitre = {
         {
           b: "p",
           t: "Il existe des formules **sans correspondant du premier ordre** : aucune condition du premier ordre sur $R$ n'a pour classe de cadres celle où elles sont valides. L'**axiome de Löb** $□(□p → p) → □p$ est valide exactement sur les cadres transitifs sans chaîne ascendante infinie *w₀Rw₁Rw₂…*, ce qui n'est pas du premier ordre. La **formule de McKinsey** $□◇p → ◇□p$ n'a pas non plus de correspondant du premier ordre : van Benthem, qui a systématisé la théorie de la correspondance (sa thèse de 1976, puis son chapitre « Correspondence Theory », 1984), donne des exemples de telles formules. Ce n'est pas un défaut : cela montre que le langage modal, sur les cadres, voit des propriétés du **second ordre**.",
+        },
+        {
+          b: "rem",
+          titre: "McKinsey : une propriété qu'on peut décrire sans la formuler au premier ordre",
+          t: "La formule de McKinsey $□◇p → ◇□p$ échappe à l'algorithme de Sahlqvist, et aucune condition du premier ordre sur $R$ ne la définit (voir plus haut). On sait pourtant la décrire sur une famille de cadres : sur un cadre **fini, réflexif et transitif**, elle est valide exactement quand tout monde voit un **point final**, c'est-à-dire un monde qui ne voit que lui-même. La formule échoue dès qu'un monde n'atteint qu'un amas final de deux mondes ou plus, qui se voient mutuellement, avec $p$ vraie dans l'un et fausse dans l'autre.",
         },
       ],
     },
@@ -399,6 +423,35 @@ export const correspondance: Chapitre = {
       ],
     },
     {
+      id: "c60",
+      niveau: 2,
+      notions: ["modele-cadre"],
+      type: "monde",
+      modele: { mondes: ["w1"], relations: { "": [] }, valuation: { p: ["w1"] } },
+      formule: "□p → p",
+      monde: "w1",
+      consigne: "Un seul monde $w1$, sans aucune flèche (le cadre n'est pas réflexif), où $p$ est vraie. La formule $□p → p$ est-elle vraie en $w1$ ?",
+      explication: "Oui : $□p$ est vraie par vacuité, et $p$ aussi est vraie en $w1$. La formule est donc vraie dans ce modèle, bien que le cadre ne soit pas réflexif : elle n'est pas pour autant valide sur ce cadre (une autre valuation, où $p$ est fausse, la falsifie).",
+    },
+    {
+      id: "c61",
+      niveau: 2,
+      notions: ["modele-cadre"],
+      type: "vraifaux",
+      affirmation: "Si $□p → p$ est vraie dans un modèle, alors le cadre sous-jacent est réflexif.",
+      juste: false,
+      pourquoi: "Faux : la correspondance parle de la validité sur le cadre (pour toute valuation), non de la vérité dans un modèle. Un monde sans flèche, où $p$ est vraie, rend $□p → p$ vraie dans un modèle dont le cadre n'est pas réflexif.",
+    },
+    {
+      id: "c62",
+      niveau: 2,
+      notions: ["fonctionnelle"],
+      type: "vraifaux",
+      affirmation: "$◇p ↔ □p$ est valide sur un cadre si et seulement si chaque monde voit exactement un monde.",
+      juste: true,
+      pourquoi: "$□p → ◇p$ donne au moins un successeur (sérialité), $◇p → □p$ au plus un (fonctionnalité partielle). Ensemble : exactement un.",
+    },
+    {
       id: "c13",
       niveau: 3,
       notions: ["corr-5"],
@@ -542,6 +595,33 @@ export const correspondance: Chapitre = {
       explication: "Conséquence locale : dans un cadre transitif, si $□p$ est vraie en un monde, $□□p$ l'est aussi en ce monde.",
     },
     {
+      id: "c63",
+      niveau: 3,
+      notions: ["fonctionnelle"],
+      type: "valide-modal",
+      formule: "◇p ↔ □p",
+      systeme: "KD",
+      consigne: "Dans KD (cadres sériels), tout monde voit au moins un monde. Cette formule est-elle valide ? Sinon, construis le contre-modèle : un monde qui en voit deux.",
+    },
+    {
+      id: "c64",
+      niveau: 3,
+      notions: ["mckinsey"],
+      type: "vraifaux",
+      affirmation: "La formule de McKinsey $□◇p → ◇□p$ n'a pas de correspondant du premier ordre.",
+      juste: true,
+      pourquoi: "Aucune condition du premier ordre sur $R$ ne définit la classe des cadres où elle est valide. Elle échappe à l'algorithme de Sahlqvist, ce qui montre que le langage modal voit sur les cadres des propriétés du second ordre.",
+    },
+    {
+      id: "c65",
+      niveau: 3,
+      notions: ["mckinsey"],
+      type: "valide-modal",
+      formule: "□◇p → ◇□p",
+      systeme: "S4",
+      consigne: "McKinsey est-elle valide dans S4 ? Sinon, construis un contre-modèle : un monde dont tous les successeurs voient un monde où $p$ est vraie, sans qu'il voie de monde où $p$ reste vraie partout.",
+    },
+    {
       id: "c24",
       niveau: 4,
       notions: ["corr-b", "preuve-corr"],
@@ -650,6 +730,19 @@ export const correspondance: Chapitre = {
       affirmation: "Le théorème de Sahlqvist (1975) assure que toute formule modale a un correspondant du premier ordre.",
       juste: false,
       pourquoi: "Il ne vaut que pour les formules de Sahlqvist (antécédent construit à partir d'atomes boxés et de formules négatives, conséquent positif). Les formules de Löb et de McKinsey en sont exclues et n'ont aucun correspondant du premier ordre.",
+    },
+    {
+      id: "c66",
+      niveau: 4,
+      notions: ["mckinsey"],
+      type: "qcm",
+      question: "Sur un cadre fini, réflexif et transitif, quand la formule de McKinsey $□◇p → ◇□p$ est-elle valide ?",
+      options: [
+        { t: "Quand tout monde voit un point final, un monde qui ne voit que lui-même.", juste: true, pourquoi: "Si $□◇p$ est vraie, $◇p$ est vraie au point final, donc $p$ y est vraie ; $□p$ y est alors vraie aussi, et $◇□p$ est vraie au monde de départ." },
+        { t: "Quand la relation est symétrique.", pourquoi: "Un cadre symétrique et transitif réflexif est une équivalence : un amas d'au moins deux mondes n'a pas de point final, et la formule y échoue." },
+        { t: "Toujours : S4 la démontre.", pourquoi: "Faux : un amas de deux mondes, dont $p$ est vraie en l'un seulement, la falsifie." },
+        { t: "Jamais.", pourquoi: "Faux : sur un cadre où tout monde voit un point final, elle est valide." },
+      ],
     },
     {
       id: "c33",

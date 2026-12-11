@@ -64,6 +64,14 @@ export const lois: Chapitre = {
           formules: ["∀x(Fx ∨ Gx)", "∀x Fx ∨ ∀x Gx", "∃x(Fx ∧ Gx)", "∃x Fx ∧ ∃x Gx", "∃x(Fx → P)", "∃x Fx → P"],
           legende: "Une même structure à deux éléments sépare trois paires de formules que l'on pourrait croire équivalentes. Choisis-en une et regarde, élément par élément, pourquoi elle est vraie ou fausse.",
         },
+        {
+          b: "piege",
+          titre: "transformer la bonne sous-formule",
+          t: [
+            "Le théorème de remplacement autorise à transformer n'importe quelle sous-formule, y compris à l'intérieur d'un quantificateur. Encore faut-il repérer laquelle on transforme. Dans $∀x(Fx → Gx)$, c'est $Fx → Gx$, qui est sous $∀x$ : la loi « $A → B ≡ ¬A ∨ B$ » donne $∀x(¬Fx ∨ Gx)$, et la négation se trouve à l'intérieur du quantificateur. Dans $∀y(∃x Fx → Gy)$, le conditionnel contient un quantificateur comme **partie** : on obtient $∀y(¬∃x Fx ∨ Gy)$, sans avoir touché à $∃x$.",
+            "Même discipline pour De Morgan : $∃x(Fx ∨ ¬Gx) ≡ ∃x ¬(¬Fx ∧ Gx)$ (la négation passe à l'intérieur de $∃$), et $∀y ¬(∃x Rx ∨ Gy) ≡ ∀y(¬∃x Rx ∧ ¬Gy)$. Ce qu'on ne peut pas faire, c'est traiter $∀x(Fx → Gx)$ comme un conditionnel dont $∀x$ ferait partie : ce n'est pas $∀x Fx → ∀x Gx$.",
+          ],
+        },
       ],
     },
     {
@@ -73,6 +81,20 @@ export const lois: Chapitre = {
         {
           b: "p",
           t: "Les lois de dualité, $¬∀x φ ≡ ∃x ¬φ$ et $¬∃x φ ≡ ∀x ¬φ$, ont été démontrées au chapitre « Les quantificateurs », avec la négation des quantificateurs restreints et le carré des oppositions. Elles servent ici de moteur : pour pousser une négation vers l'intérieur d'une formule à plusieurs quantificateurs (on échange chaque $∀$ en $∃$ et inversement, puis on nie le noyau), pour définir un quantificateur par l'autre, et pour démontrer toutes les lois qui suivent.",
+        },
+        {
+          b: "ex",
+          titre: "deux traductions de « tout philosophe est sage »",
+          t: [
+            "$∀x(Px → Wx) ≡ ¬∃x ¬(Px → Wx)$ [dualité] $≡ ¬∃x ¬(¬Px ∨ Wx)$ [l'implication est une disjonction] $≡ ¬∃x(Px ∧ ¬Wx)$ [De Morgan et double négation]. La chaîne justifie que « tout philosophe est sage » et « aucun philosophe n'est non sage » se traduisent de façon équivalente.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "un quantificateur à la fois",
+          t: [
+            "Pour retourner une chaîne de quantificateurs, on transforme un quantificateur à la fois, de gauche à droite, en recopiant le reste : $∀x ∃y((Fx ∧ Gy) → Hxy) ≡ ¬∃x ¬∃y((Fx ∧ Gy) → Hxy) ≡ ¬∃x ∀y ¬((Fx ∧ Gy) → Hxy)$. L'ordre n'importe pas, et la dualité s'applique aussi à un quantificateur situé immédiatement à droite d'un autre. Au bout du compte, chaque $∀$ et chaque $∃$ visés ont été échangés, et la négation est arrivée devant la matrice.",
+          ],
         },
         {
           b: "retenir",
@@ -123,6 +145,10 @@ export const lois: Chapitre = {
         },
         {
           b: "p",
+          t: "Le même contre-modèle existe dans les entiers, avec $Px$ : « $x$ est pair » et $Qx$ : « $x$ est impair ». Côté $∃$ : $∃x Px ∧ ∃x Qx$ est vraie (0 est pair, 1 est impair), mais $∃x(Px ∧ Qx)$ est fausse, car aucun entier n'est à la fois pair et impair. La distinction touche aussi le langage : « tous les nombres sont $A$ ou $B$ » peut se comprendre $∀x(Ax ∨ Bx)$ (chacun est de l'un des deux types, éventuellement différents selon les nombres) ou $∀x Ax ∨ ∀x Bx$ (tous sont du même type). Les deux lectures ne sont pas équivalentes : la première est vraie de « pair ou impair », la seconde est fausse.",
+        },
+        {
+          b: "p",
           t: "Les sens directs, eux, se démontrent sans difficulté : si tous les éléments sont $F$, ou si tous sont $G$, alors chacun est $F$ ou $G$ ; et si un même élément est $F$ et $G$, il y a bien un $F$ et un $G$.",
         },
         {
@@ -140,7 +166,7 @@ export const lois: Chapitre = {
         },
         {
           b: "p",
-          t: "Le sens de ces conséquences se retient ainsi : une règle « tout $F$ est $G$ » transporte les propriétés d'un prédicat à l'autre, et ce transport préserve la vérité de « tous » et celle de « quelqu'un », mais il ne peut pas remonter.",
+          t: "À un seul élément $a$, $∀x Fx → ∀x Gx$ et $∀x(Fx → Gx)$ s'écrivent toutes deux $Fa → Ga$ : aucun domaine d'un élément ne les sépare, et il en faut deux, comme dans le contre-modèle ci-dessus. Le sens de ces conséquences se retient ainsi : une règle « tout $F$ est $G$ » transporte les propriétés d'un prédicat à l'autre, et ce transport préserve la vérité de « tous » et celle de « quelqu'un », mais il ne peut pas remonter.",
         },
         {
           b: "retenir",
@@ -281,6 +307,10 @@ export const lois: Chapitre = {
       titre: "La forme prénexe",
       blocs: [
         {
+          b: "p",
+          t: "En logique comme en mathématiques, on aime les formes simples : une écriture sans surplus, une dérivation en moins d'étapes. Quine disait avoir du goût pour les « paysages désertiques », c'est-à-dire pour une ontologie et une écriture sans luxe inutile (« De ce qui est », 1948). La forme prénexe rassemble les quantificateurs en tête, ce qui rend les formules plus faciles à classer, à comparer et à traiter par machine.",
+        },
+        {
           b: "def",
           titre: "forme prénexe",
           t: "Une formule est sous **forme prénexe** quand tous ses quantificateurs sont en tête : elle s'écrit *Q*₁*x*₁ … *Q*ₙ*x*ₙ $ψ$, où chaque *Q* est $∀$ ou $∃$ et où $ψ$, la **matrice**, ne contient aucun quantificateur. Le bloc *Q*₁*x*₁ … *Q*ₙ*x*ₙ s'appelle le **préfixe**.",
@@ -322,6 +352,22 @@ export const lois: Chapitre = {
           t: [
             "$¬∀x ∃y Rxy ∨ ∀z Fz$. La négation traverse : $∃x ∀y ¬Rxy ∨ ∀z Fz$. Les deux quantificateurs de droite sortent à leur tour : $∃x ∀y ∀z(¬Rxy ∨ Fz)$.",
             "$∀x Fx ↔ ∃y Gy$. On l'écrit $(∀x Fx → ∃y Gy) ∧ (∃y Gy → ∀x Fx)$ et l'on renomme la seconde moitié. La première donne $∃x ∃y(Fx → Gy)$ (voir plus haut). La seconde donne $∀z ∀u(Gz → Fu)$ : l'antécédent $∃y Gy$ se renverse en un quantificateur universel, et le conséquent $∀x Fx$ ne change pas. On réunit : $∃x ∃y ∀z ∀u((Fx → Gy) ∧ (Gz → Fu))$.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une autre recette : rentrer les négations d'abord",
+          t: [
+            "On peut aussi procéder en quatre temps : (1) remplacer $→$ et $↔$ par $¬$, $∧$, $∨$ ; (2) rentrer les négations jusqu'aux atomes (un ¬∀ devient ∃¬, un ¬∃ devient ∀¬, puis De Morgan) ; (3) renommer les variables liées pour qu'elles soient toutes différentes ; (4) sortir les quantificateurs en tête **sans changer leur ordre d'apparition**. L'étape 4 est sans danger, car aucun quantificateur n'est plus sous une négation et aucune variable n'est partagée : plus besoin de renverser.",
+            "Exemple : $¬(∀x Fx → ∃y Gy)$ devient $¬(¬∀x Fx ∨ ∃y Gy)$, puis $∀x Fx ∧ ∀y ¬Gy$ (De Morgan, double négation et dualité), puis $∀x ∀y(Fx ∧ ¬Gy)$. On retrouve le même résultat, à l'ordre près des quantificateurs, qu'avec la méthode précédente : le renversement des antécédents et la mise des négations à l'intérieur sont deux façons d'obtenir la même chose.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "« le détective n'est jamais heureux »",
+          t: [
+            "Soit $Dx$ : « $x$ est le détective », $Tz$ : « $z$ est un instant » et $Lxz$ : « $x$ est heureux à l'instant $z$ ». La phrase se formalise $∃x((Dx ∧ ∀y(Dy → x = y)) ∧ ¬∃z(Tz ∧ Lxz))$ : il y a un détective, il est le seul, et il n'y a aucun instant où il soit heureux. Quatre pas : $→$ remplacé par $∨$, ce qui donne $∀y(¬Dy ∨ x = y)$ ; la négation d'un existentiel, ¬∃z(Tz ∧ Lxz), devient $∀z ¬(Tz ∧ Lxz)$ ; De Morgan sur $¬(Tz ∧ Lxz)$ donne $¬Tz ∨ ¬Lxz$ ; enfin $∀y$ et $∀z$ sortent. Le résultat est $∃x ∀y ∀z((Dx ∧ (¬Dy ∨ x = y)) ∧ (¬Tz ∨ ¬Lxz))$.",
+            "Les deux $∀$ peuvent sortir parce que ni $y$ ni $z$ n'apparaît dans $Dx$, ni l'un dans la partie de l'autre. Aucune règle de la déduction naturelle ne déplace les quantificateurs ; le résultat est pourtant équivalent, et se démontre par réduction à l'absurde.",
           ],
         },
         {
@@ -576,6 +622,63 @@ export const lois: Chapitre = {
       indice: "Si un $y$ convient pour tous les $z$, il convient pour chaque $z$ pris à part.",
     },
     {
+      id: "lo41",
+      niveau: 2,
+      notions: ["dualite", "equivalence"],
+      type: "equivalence",
+      a: "¬∀x(Fx → Gx)",
+      b: "∃x(Fx ∧ ¬Gx)",
+    },
+    {
+      id: "lo42",
+      niveau: 2,
+      notions: ["dualite", "equivalence"],
+      type: "equivalence",
+      a: "∃x(Fx ∧ Gx)",
+      b: "¬∀x(Fx → ¬Gx)",
+    },
+    {
+      id: "lo43",
+      niveau: 2,
+      notions: ["dualite", "equivalence"],
+      type: "equivalence",
+      a: "∀x(Px → Wx)",
+      b: "¬∃x(Px ∧ ¬Wx)",
+    },
+    {
+      id: "lo44",
+      niveau: 2,
+      notions: ["equivalence"],
+      type: "qcm",
+      question: "Quelle est la transformation correcte de $∀y(∃x Fx → Gy)$ par la loi « $A → B ≡ ¬A ∨ B$ » ?",
+      options: [
+        { t: "$∀y(¬∃x Fx ∨ Gy)$", juste: true, pourquoi: "Le conditionnel transformé est $∃x Fx → Gy$, qui se trouve sous $∀y$ ; $∃x Fx$ en est une partie, et on n'y touche pas." },
+        { t: "$∀y ∃x(¬Fx ∨ Gy)$", pourquoi: "Le quantificateur $∃x$ ne sort pas par cette seule loi : il se trouve dans un antécédent, et le sortir le renverserait. Ce serait une autre étape, et elle est fausse ici." },
+        { t: "$¬∀y ∃x Fx ∨ Gy$", pourquoi: "La négation se place devant l'antécédent seul, et non devant tout le quantificateur $∀y$ : le résultat n'est pas équivalent." },
+      ],
+    },
+    {
+      id: "lo45",
+      niveau: 2,
+      notions: ["nondistrib", "distrib"],
+      type: "vraifaux",
+      affirmation: "Sur les entiers, avec $Px$ : « $x$ est pair » et $Qx$ : « $x$ est impair », $∃x Px ∧ ∃x Qx$ est vraie mais $∃x(Px ∧ Qx)$ est fausse.",
+      juste: true,
+      pourquoi: "0 est pair et 1 est impair, donc le premier énoncé est vrai ; aucun entier n'est à la fois pair et impair, donc le second est faux. Ce contre-modèle montre que la réciproque de $∃x(Fx ∧ Gx) ⊨ ∃x Fx ∧ ∃x Gx$ n'est pas une loi.",
+    },
+    {
+      id: "lo46",
+      niveau: 2,
+      notions: ["nondistrib"],
+      type: "qcm",
+      question: "« Tous les nombres sont pairs ou impairs » est vraie. Laquelle de ces formalisations en est une lecture **fausse** dans les entiers ?",
+      options: [
+        { t: "$∀x Px ∨ ∀x Qx$", juste: true, pourquoi: "Elle dit que tous les nombres sont pairs, ou que tous sont impairs : ni l'un ni l'autre n'est vrai." },
+        { t: "$∀x(Px ∨ Qx)$", pourquoi: "C'est la lecture vraie : chaque entier est pair ou impair." },
+        { t: "$¬∃x(¬Px ∧ ¬Qx)$", pourquoi: "C'est la lecture vraie : aucun entier n'est ni pair ni impair ; elle équivaut à $∀x(Px ∨ Qx)$." },
+      ],
+    },
+    {
       id: "lo15",
       niveau: 3,
       notions: ["dualite"],
@@ -677,6 +780,30 @@ export const lois: Chapitre = {
       pourquoi: "La skolémisation introduit des symboles neufs : l'ensemble de clauses est seulement équisatisfiable avec la formule. Il est insatisfiable exactement quand la formule l'est, ce qui suffit pour une réfutation, mais les deux n'ont pas les mêmes modèles.",
     },
     {
+      id: "lo47",
+      niveau: 3,
+      notions: ["implication", "nondistrib"],
+      type: "vraifaux",
+      affirmation: "Un domaine à un seul élément suffit pour réfuter $∀x Fx → ∀x Gx ⊨ ∀x(Fx → Gx)$.",
+      juste: false,
+      pourquoi: "À un élément $a$, les deux formules s'écrivent $Fa → Ga$ : elles ont la même valeur. Il faut deux éléments : avec $F$ = {1} et $G$ = {2}, $∀x Fx$ est fausse donc l'implication est vraie, mais $Fa → Ga$ est fausse en 1.",
+    },
+    {
+      id: "lo48",
+      niveau: 3,
+      notions: ["dualite", "equivalence"],
+      type: "equivalence",
+      a: "∀x ∃y((Fx ∧ Gy) → Hxy)",
+      b: "¬∃x ∀y ¬((Fx ∧ Gy) → Hxy)",
+    },
+    {
+      id: "lo49",
+      niveau: 3,
+      notions: ["prenexe", "dualite"],
+      type: "prenexe",
+      formule: "¬(∀x Fx → ∃y Gy)",
+    },
+    {
       id: "lo25",
       niveau: 4,
       notions: ["prenexe", "passage", "implication"],
@@ -735,6 +862,13 @@ export const lois: Chapitre = {
         { t: "${Fx}$ et ${¬Fx, Gx}$", pourquoi: "On ne peut pas simplement oublier le quantificateur existentiel : $Fx$ serait lue comme « tout $x$ est $F$ », beaucoup plus forte. Il faut une constante de Skolem." },
         { t: "${Fc, ¬Fc, Gc}$", pourquoi: "On ne regroupe pas les deux formules en une seule clause : leur conjonction donne deux clauses distinctes." },
       ],
+    },
+    {
+      id: "lo50",
+      niveau: 4,
+      notions: ["prenexe", "passage", "renommage"],
+      type: "prenexe",
+      formule: "∃x((Dx ∧ ∀y(Dy → x = y)) ∧ ¬∃z(Tz ∧ Lxz))",
     },
     {
       id: "lo32",

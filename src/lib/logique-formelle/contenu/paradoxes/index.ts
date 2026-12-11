@@ -1,4 +1,5 @@
 import type { Chapitre } from "../types";
+import { commentaires } from "./commentaires";
 import { connaissance } from "./connaissance";
 import { ensembles } from "./ensembles";
 import { kripke } from "./kripke";
@@ -10,6 +11,7 @@ import { tradition } from "./tradition";
 export const CHAPITRES: Chapitre[] = [
   menteur,
   tradition,
+  commentaires,
   tarski,
   kripke,
   ensembles,

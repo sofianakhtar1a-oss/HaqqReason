@@ -96,6 +96,8 @@ export const deduction: Chapitre = {
     { id: "correction-dn", nom: "Correction de la déduction naturelle modale" },
     { id: "completude-dn", nom: "Complétude et lien avec l'axiomatique" },
     { id: "histoire-dn", nom: "Origines : Fitch, Prawitz, Garson" },
+    { id: "noms-regles", nom: "Les noms des règles selon les cours : Def◇, MC, RT, R4, R5, boîte avec □" },
+    { id: "s5-r5", nom: "S5 = T + R5 : R4 devient superflue" },
   ],
   sections: [
     {
@@ -117,6 +119,11 @@ export const deduction: Chapitre = {
             "Une **sous-preuve stricte**, ou **boîte**, est une sous-preuve **sans hypothèse** : elle représente un monde accessible quelconque. Dans ce cours, elle s'ouvre par une ligne dont la formule est $⊤$ et dont la règle est « boîte » (le marqueur $⊤$ ne dit rien, sinon que la boîte commence).",
             "Une ligne extérieure à la boîte est **inaccessible** de l'intérieur : on ne peut ni la citer ni la réitérer. La seule porte d'entrée est la règle □E ci-dessous.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "variantes d'écriture de la sous-preuve stricte",
+          t: "Chez Fitch (1952) et dans plusieurs manuels, la sous-preuve stricte s'ouvre par une ligne qui ne contient que le symbole $□$ (on lit « □ AS », pour « □ supposé »). Ici, la ligne d'ouverture porte $⊤$ et la règle « boîte ». C'est la même chose : une sous-preuve sans hypothèse, qui représente un monde accessible quelconque. Ce qu'on y prouve vaut dans toute possibilité alternative, y compris celles où les hypothèses en vigueur sont fausses ; aucune ligne extérieure n'y est citable, sauf par les règles modales.",
         },
         {
           b: "cartes",
@@ -429,6 +436,43 @@ export const deduction: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "les noms des règles selon les cours",
+          t: [
+            "Les règles de dualité de ce chapitre s'appellent, dans d'autres cours (dont *forall x : Calgary*), **Def◇** (« $◇A ↔ ¬□¬A$ », dans les deux sens) et **MC** (« conversion modale » : $¬□A ↔ ◇¬A$ et $¬◇A ↔ □¬A$). Elles n'ajoutent rien à K : elles se dérivent de la définition de $◇$.",
+            "De même, □T du site s'appelle **RT** (règle de T) ; R□ pour $□φ$ s'appelle **R4** (recopier $□φ$ dans une sous-preuve stricte, système S4) et R□ pour $◇φ$ s'appelle **R5** (recopier $◇φ$ dans une sous-preuve stricte, système S5). Les noms diffèrent selon les cours, pas la règle. Précision : la règle R5 de ce cours-là recopie $¬□A$ (équivalent de $◇¬A$), alors que le site recopie $◇φ$, $¬□φ$ et $¬◇φ$ ; les deux sont équivalentes grâce à Def◇ et à MC.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "S5 = T + R5",
+          t: "Le système S5 s'obtient aussi en ajoutant R5 à T, sans R4 : tout ce que démontre R4 se démontre avec RT et R5. Par exemple $□p ⊢ □□p$ se prouve en n'important dans les boîtes que des formules de la forme $¬□φ$.",
+          preuve: "Idée. De $□p$ on obtient $¬□¬□p$ : si $□¬□p$ était vraie, $¬□p$ le serait par RT, ce qui contredit $□p$. Pour montrer $□□p$, on ouvre une boîte, où l'on veut $□p$. On suppose $¬□p$ pour une preuve par l'absurde ; R5 importe $¬□¬□p$ dans la boîte, et importe aussi $¬□p$ dans une boîte imbriquée, d'où $□¬□p$, qui contredit $¬□¬□p$. Donc $□p$ dans la boîte, et $□□p$ au dehors.",
+        },
+        {
+          b: "preuve",
+          premisses: ["□p"],
+          conclusion: "□□p",
+          modal: "S5",
+          lignes: [
+            ["□p", 0, "hyp"],
+            ["□¬□p", 1, "hyp"],
+            ["¬□p", 1, "necT", 2],
+            ["⊥", 1, "nonE", 1, 3],
+            ["¬□¬□p", 0, "nonI", { de: 2, a: 4 }],
+            ["⊤", 1, "strict"],
+            ["¬□¬□p", 1, "necR", 5],
+            ["¬□p", 2, "hyp"],
+            ["⊤", 3, "strict"],
+            ["¬□p", 3, "necR", 8],
+            ["□¬□p", 2, "necI", { de: 9, a: 10 }],
+            ["⊥", 2, "nonE", 11, 7],
+            ["□p", 1, "raa", { de: 8, a: 12 }],
+            ["□□p", 0, "necI", { de: 6, a: 13 }],
+          ],
+          legende: "$□p ⊢ □□p$ en S5. Les seules réitérations (lignes 7 et 10) portent sur des formules $¬□φ$ : la règle R4 n'est pas employée.",
+        },
+        {
           b: "p",
           t: "Un dernier exemple, plus fin, en S5 : $◇□p → p$. Il combine toutes les règles. On raisonne par l'absurde (RAA) en supposant $¬p$. On en tire $¬□p$ (par □T), que R□ porte dans une boîte (c'est permis en S5) ; la boîte donne $□¬□p$, qui contredit $¬□¬□p$ (tiré de $◇□p$).",
         },
@@ -662,5 +706,37 @@ export const deduction: Chapitre = {
       ["◇(p ∧ q)", 1, "hyp"], ["¬□¬(p ∧ q)", 1, "posE", 1], ["□¬p", 2, "hyp"], ["⊤", 3, "strict"], ["¬p", 3, "necE", 3], ["p ∧ q", 4, "hyp"], ["p", 4, "etE", 6], ["⊥", 4, "nonE", 7, 5], ["¬(p ∧ q)", 3, "nonI", { de: 6, a: 8 }], ["□¬(p ∧ q)", 2, "necI", { de: 4, a: 9 }], ["⊥", 2, "nonE", 10, 2], ["¬□¬p", 1, "nonI", { de: 3, a: 11 }], ["◇p", 1, "posI", 12], ["□¬q", 2, "hyp"], ["⊤", 3, "strict"], ["¬q", 3, "necE", 14], ["p ∧ q", 4, "hyp"], ["q", 4, "etE", 17], ["⊥", 4, "nonE", 18, 16], ["¬(p ∧ q)", 3, "nonI", { de: 17, a: 19 }], ["□¬(p ∧ q)", 2, "necI", { de: 15, a: 20 }], ["⊥", 2, "nonE", 21, 2], ["¬□¬q", 1, "nonI", { de: 14, a: 22 }], ["◇q", 1, "posI", 23], ["◇p ∧ ◇q", 1, "etI", 13, 24], ["◇(p ∧ q) → ◇p ∧ ◇q", 0, "impI", { de: 1, a: 25 }],
     ] },
     { id: "d35", niveau: 5, notions: ["completude-dn"], type: "vraifaux", affirmation: "La nécessitation, règle de l'axiomatique, se traduit en déduction naturelle par une boîte sans importation : on recopie la preuve du théorème à l'intérieur de la boîte.", juste: true, pourquoi: "Une preuve sans prémisse ne cite aucune ligne extérieure : elle reste correcte dans une boîte, et □I donne le □." },
+    { id: "d50", niveau: 2, notions: ["noms-regles"], type: "qcm", question: "Dans d'autres cours, la règle qui recopie $□φ$ dans une sous-preuve stricte (réitération du système S4) s'appelle…", options: [
+      { t: "R4", juste: true, pourquoi: "R4 correspond à l'axiome 4 (transitivité) : c'est le R□ du site pour $□φ$." },
+      { t: "RT", pourquoi: "RT est la règle de T (□T ici) : de $□φ$ tirer $φ$ au même niveau." },
+      { t: "R5", pourquoi: "R5 recopie $¬□φ$ (ou $◇φ$) : c'est la règle de S5." },
+      { t: "MC", pourquoi: "MC est la conversion modale ($¬□A$ et $◇¬A$) : une règle de dualité." },
+    ] },
+    { id: "d51", niveau: 2, notions: ["noms-regles"], type: "vraifaux", affirmation: "Les règles Def◇ et MC ajoutent quelque chose à K : sans elles, on ne peut pas démontrer $¬□A ↔ ◇¬A$.", juste: false, pourquoi: "Elles se dérivent de la définition de $◇$ (*◇A ≝ ¬□¬A*) : elles ne sont que des raccourcis, et rien de plus que K n'est nécessaire." },
+    { id: "d52", niveau: 3, notions: ["preuves-k", "nec-e"], type: "deduction", premisses: ["□p ∨ □q"], conclusion: "□(p ∨ q)", modal: "K", solution: [
+      ["□p ∨ □q", 0, "hyp"], ["□p", 1, "hyp"], ["⊤", 2, "strict"], ["p", 2, "necE", 2], ["p ∨ q", 2, "ouI", 4], ["□(p ∨ q)", 1, "necI", { de: 3, a: 5 }], ["□q", 1, "hyp"], ["⊤", 2, "strict"], ["q", 2, "necE", 7], ["p ∨ q", 2, "ouI", 9], ["□(p ∨ q)", 1, "necI", { de: 8, a: 10 }], ["□(p ∨ q)", 0, "ouE", 1, { de: 2, a: 6 }, { de: 7, a: 11 }],
+    ], explication: "Dans chaque cas, une boîte et un $□E$ importent $p$ (ou $q$), puis *∨I* donne $p ∨ q$. La réciproque $□(p ∨ q) ⊢ □p ∨ □q$ est invalide : un monde à deux successeurs, $p$ vraie dans l'un seulement, $q$ dans l'autre." },
+    { id: "d53", niveau: 3, notions: ["preuves-k", "nec-e"], type: "deduction", premisses: ["□(p ↔ q)"], conclusion: "□p ↔ □q", modal: "K", solution: [
+      ["□(p ↔ q)", 0, "hyp"], ["□p", 1, "hyp"], ["⊤", 2, "strict"], ["p ↔ q", 2, "necE", 1], ["p", 2, "necE", 2], ["q", 2, "eqE", 4, 5], ["□q", 1, "necI", { de: 3, a: 6 }], ["□q", 1, "hyp"], ["⊤", 2, "strict"], ["p ↔ q", 2, "necE", 1], ["q", 2, "necE", 8], ["p", 2, "eqE", 10, 11], ["□p", 1, "necI", { de: 9, a: 12 }], ["□p ↔ □q", 0, "eqI", { de: 2, a: 7 }, { de: 8, a: 13 }],
+    ] },
+    { id: "d54", niveau: 3, notions: ["regle-4", "regle-t"], type: "deduction", premisses: ["□p"], conclusion: "□(□p ∨ q)", modal: "S4", solution: [
+      ["□p", 0, "hyp"], ["⊤", 1, "strict"], ["□p", 1, "necR", 1], ["□p ∨ q", 1, "ouI", 3], ["□(□p ∨ q)", 0, "necI", { de: 2, a: 4 }],
+    ], explication: "En T seul, R□ n'est pas disponible : $□p ⊬ □(□p ∨ q)$. C'est la transitivité (axiome 4) qui fait passer la nécessité de $p$ dans le monde accessible." },
+    { id: "d55", niveau: 3, notions: ["regle-5"], type: "deduction", premisses: ["◇p", "◇q"], conclusion: "□(◇p ∧ ◇q)", modal: "S5", solution: [
+      ["◇p", 0, "hyp"], ["◇q", 0, "hyp"], ["⊤", 1, "strict"], ["◇p", 1, "necR", 1], ["◇q", 1, "necR", 2], ["◇p ∧ ◇q", 1, "etI", 4, 5], ["□(◇p ∧ ◇q)", 0, "necI", { de: 3, a: 6 }],
+    ], explication: "En S5, les possibilités s'importent dans les boîtes ; en S4, seules les nécessités le font." },
+    { id: "d56", niveau: 3, notions: ["s5-r5", "regle-5"], type: "vraifaux", affirmation: "Pour obtenir S5, on peut ajouter R5 à T sans ajouter R4 : la règle R4 se dérive alors de RT et de R5.", juste: true, pourquoi: "Par exemple $□p ⊢ □□p$ se démontre en ne réitérant que des formules $¬□φ$ : de $□p$ on tire $¬□¬□p$ (RT), qu'on importe par R5 dans une boîte, et l'on conclut par l'absurde." },
+    { id: "d57", niveau: 4, notions: ["regle-t"], type: "deduction", premisses: [], conclusion: "(p ∧ q) ∨ (¬□p ∨ ¬□q)", modal: "T", solution: [
+      ["¬((p ∧ q) ∨ (¬□p ∨ ¬□q))", 1, "hyp"], ["¬□p", 2, "hyp"], ["¬□p ∨ ¬□q", 2, "ouI", 2], ["(p ∧ q) ∨ (¬□p ∨ ¬□q)", 2, "ouI", 3], ["⊥", 2, "nonE", 4, 1], ["□p", 1, "raa", { de: 2, a: 5 }], ["p", 1, "necT", 6], ["¬□q", 2, "hyp"], ["¬□p ∨ ¬□q", 2, "ouI", 8], ["(p ∧ q) ∨ (¬□p ∨ ¬□q)", 2, "ouI", 9], ["⊥", 2, "nonE", 10, 1], ["□q", 1, "raa", { de: 8, a: 11 }], ["q", 1, "necT", 12], ["p ∧ q", 1, "etI", 7, 13], ["(p ∧ q) ∨ (¬□p ∨ ¬□q)", 1, "ouI", 14], ["⊥", 1, "nonE", 15, 1], ["(p ∧ q) ∨ (¬□p ∨ ¬□q)", 0, "raa", { de: 1, a: 16 }],
+    ], explication: "La formule dit : si $p$ et $q$ sont toutes deux nécessaires, alors toutes deux sont vraies. Elle exige T : en K, un monde sans accessibilité à lui-même la falsifie." },
+    { id: "d58", niveau: 4, notions: ["regle-4"], type: "deduction", premisses: ["□(□p → q)", "□(□q → r)", "□p"], conclusion: "□□r", modal: "S4", solution: [
+      ["□(□p → q)", 0, "hyp"], ["□(□q → r)", 0, "hyp"], ["□p", 0, "hyp"], ["⊤", 1, "strict"], ["□(□p → q)", 1, "necR", 1], ["□(□q → r)", 1, "necR", 2], ["□p", 1, "necR", 3], ["⊤", 2, "strict"], ["□p → q", 2, "necE", 5], ["□p", 2, "necR", 7], ["q", 2, "impE", 9, 10], ["□q", 1, "necI", { de: 8, a: 11 }], ["⊤", 2, "strict"], ["□q → r", 2, "necE", 6], ["□q", 2, "necR", 12], ["r", 2, "impE", 14, 15], ["□r", 1, "necI", { de: 13, a: 16 }], ["□□r", 0, "necI", { de: 4, a: 17 }],
+    ], explication: "R□ (axiome 4) est nécessaire pour importer $□p$ dans la boîte imbriquée, et $□q$, construit dans la première boîte, dans la seconde." },
+    { id: "d59", niveau: 3, notions: ["s5-r5", "regle-4"], type: "qcm", question: "Dans un système qui a RT et R5, quelle règle devient superflue ?", options: [
+      { t: "R4 : elle se dérive de RT et de R5.", juste: true, pourquoi: "Par exemple $□p ⊢ □□p$ se démontre en ne réitérant que des formules $¬□φ$." },
+      { t: "RT : elle se dérive de R4 et de R5.", pourquoi: "Faux : sans RT, on ne peut pas passer de $□φ$ à $φ$ au même niveau ; la réflexivité n'est pas dérivable." },
+      { t: "La règle □E.", pourquoi: "□E est la porte d'entrée des boîtes dans tous les systèmes, K compris." },
+      { t: "La règle □I.", pourquoi: "□I produit les nécessités : aucun système normal ne s'en passe." },
+    ] },
   ],
 };

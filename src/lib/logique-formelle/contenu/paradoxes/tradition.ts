@@ -17,6 +17,9 @@ export const tradition: Chapitre = {
     { id: "dawani", nom: "Al-Dawānī : le khabar comme rapport d'une relation réelle" },
     { id: "shiraz", nom: "La querelle de Shīrāz : Dawānī contre Dashtakī" },
     { id: "bilan", nom: "Comparer : trou de vérité, hiérarchie, schéma restreint" },
+    { id: "apte", nom: "Phrase apte à la vérité et bivalence restreinte" },
+    { id: "sept", nom: "La solution de Dawānī en sept points" },
+    { id: "trilemme", nom: "Le trilemme du Menteur et les trois familles de solutions" },
   ],
   sections: [
     {
@@ -40,6 +43,39 @@ export const tradition: Chapitre = {
           b: "rem",
           titre: "Aristote, Avicenne, Averroès",
           t: "Alwishah et Sanson écartent de leur enquête l'exemple du jureur qui jure de se parjurer, dans les *Réfutations sophistiques* (25) d'Aristote, et ses commentaires par Avicenne et Averroès : les commentateurs arabes l'y lisent d'une façon qui n'est pas celle d'un Menteur (il s'agit de distinguer ce qui est vrai « absolument » de ce qui l'est « sous un rapport »). D'après ces historiens, le Menteur arabe commence ailleurs, dans la théologie dialectique.",
+        },
+        {
+          b: "rem",
+          titre: "le passage d'Aristote : trois lectures",
+          t: "Paul Spade soutient que le Menteur latin ne vient d'aucune source grecque connue : les premiers auteurs latins l'attribuent aux *Réfutations sophistiques* (25), mais, selon lui, ce passage n'en traite pas ; l'origine serait dans des sources stoïciennes obscures ou dans un commentaire perdu. Paolo Crivelli défend au contraire que ce passage parle bien du Menteur. Alwishah et Sanson en doutent, tout en précisant que leur thèse n'en dépend pas. Côté arabe, l'exemple d'un homme qui « dit à la fois du faux et du vrai » a le plus souvent disparu des traductions (Yaḥyā ibn ʿAdī et Ibn Zurʿa l'omettent) ; Avicenne et Averroès, dans leurs commentaires, parlent de celui qui jure de rompre son serment, mais pour demander s'il est bon ou mauvais de le faire, non pour poser un Menteur.",
+        },
+        {
+          b: "rem",
+          titre: "et ailleurs ?",
+          t: "Les historiens ne connaissent aucun Menteur sûr dans une tradition orientale (indienne ou chinoise). Le cas le plus proche est celui du grammairien sanskrit Bhartṛhari (VIIᵉ siècle), qui examine la phrase « tout ce que je dis est faux » mais la juge auto-réfutante, sans en faire un Menteur contingent, en insistant sur la façon dont l'auto-référence sémantique crée le problème. On trouve des remarques voisines chez Sextus Empiricus (*Contre les logiciens*, II, 55) et chez al-Fārābī (*Kitāb al-taḥlīl*).",
+        },
+        {
+          b: "rem",
+          titre: "trois histoires indépendantes",
+          t: "Par « tradition arabe », on entend la tradition intellectuelle du monde islamique médiéval, écrite surtout, non exclusivement, en arabe (certains textes de Shīrāz sont en persan). Les historiens ne trouvent ni preuve solide ni indice circonstanciel d'une influence entre les trois traditions : chacune semble avoir réinventé le paradoxe. Ce qui peut décevoir qui cherche des chaînes d'influence est une aubaine pour qui cherche de nouvelles perspectives : le Menteur est un paradoxe qui a connu trois histoires indépendantes. Le premier grand théoricien latin des *insolubilia* est Bradwardine (Ralph Strode le dit le premier à avoir « trouvé quelque chose de valable sur les insolubles » ; pour Spade, la littérature entre avec lui dans sa phase la plus féconde). La solution d'Abharī lui est antérieure d'un demi-siècle environ, et le nom d'al-Ṭūsī, qui cite Abharī, était connu en Occident pour son astronomie : une voie indirecte est concevable, mais aucune traduction latine d'Abharī n'est connue avant l'édition bilingue de 1625, et aucune d'une œuvre logique d'al-Ṭūsī. Toute influence reste conjecturale.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "XIIIᵉ siècle : l'école de Marāgha", t: "Autour de l'observatoire de Marāgha (Iran occidental), plusieurs logiciens cherchent à résoudre le Menteur dans leurs traités de logique : Athīr al-Dīn al-Abharī (1200-1265), Naṣīr al-Dīn al-Ṭūsī (1201-1274), Najm al-Dīn al-Kātibī al-Qazwīnī (mort en 1276), Ibn Kammūna (mort en 1284), Shams al-Dīn al-Samarqandī (1240-1304)." },
+            { titre: "Entre les deux : al-Taftāzānī", t: "Il traite le Menteur à l'occasion d'une querelle de théologie (XIVᵉ siècle), non comme un problème de logique pour lui-même." },
+            { titre: "XVᵉ siècle : l'école de Shīrāz", t: "Les premiers traités entièrement consacrés au Menteur, par Ṣadr al-Dīn al-Dashtakī et Jalāl al-Dīn al-Dawānī (1426-1502) ; la discussion se poursuit en Iran et en Inde jusqu'au XIXᵉ siècle. Un recueil moderne réunit douze de ces traités (*Dawāzdah risāla dar pārādūks-e durūghgū*, édité par A. F. Qarāmalekī, Téhéran, 2007)." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "le « sophisme difficile »",
+          t: "Dans la logique arabe tardive, le Menteur est rangé parmi les sophismes (*mughālaṭāt*) ; les logiciens de Marāgha et de Shīrāz l'appellent le **sophisme difficile** (*mughālaṭa ṣaʿba*), parce qu'il oblige à dire ce qu'est la vérité, ce qu'est la fausseté, et comment une phrase se rapporte à son propre sujet. Il est aussi connu sous les noms de *shubhat jadhr al-aṣamm* (« le doute de la racine sourde ») et de *shubhat kull kalāmī kādhib* (« le doute : tout ce que je dis est faux »).",
+        },
+        {
+          b: "rem",
+          titre: "où trouver le détail",
+          t: "Ce chapitre donne la vue d'ensemble et la comparaison des solutions. Les textes, les arguments, les objections et les réponses de chaque auteur sont dans le chapitre « Le Menteur dans les commentaires arabes ». La définition de la vérité comme conformité (*muṭābaqa*), le réel (*wāqiʿ*) et la chose en soi (*nafs al-amr*) sont traités dans le chapitre « Le vrai et le réel dans la tradition islamique » de la logique « Vérifacteurs : ce qui rend vrai » : on n'y revient pas ici.",
         },
       ],
     },
@@ -67,6 +103,16 @@ export const tradition: Chapitre = {
         {
           b: "p",
           t: "Les trois solutions ont un point commun : le Menteur est **faux**, non pas ni vrai ni faux. Elles diffèrent par ce qu'elles sacrifient. Bradwardine garde le schéma de vérité mais fait du Menteur une phrase qui en dit trop ; Buridan ajoute une implication à toute phrase ; Swyneshed accepte qu'une phrase fausse puisse être « comme elle le dit ». Albert de Saxe (vers 1320-1390) reprendra l'idée de Buridan.",
+        },
+        {
+          b: "rem",
+          titre: "phrase ou proposition ?",
+          t: "On distingue (a) « toute **phrase** signifie sa propre vérité » et (b) « toute **proposition** signifie sa propre vérité ». Read les attribue toutes deux à Buridan et à Albert de Saxe ; Mills soutient que (a) ne découle pas de (b) et qu'elle est inacceptable. Chez Abharī, c'est (a) qui est le mieux attesté : ses textes parlent d'énoncés et de phrases, non de propositions.",
+        },
+        {
+          b: "histoire",
+          titre: "des insolubles aux autocontradictions",
+          t: "Les traités d'*insolubilia* (XIIIᵉ-XVᵉ siècle) recensent les propositions qui se réfutent elles-mêmes, mais sans les classer ; Pierre d'Ailly (*Concepts et insolubles*) en est un témoin tardif (voir Spade, *The Mediaeval Liar*, 1975). La distinction moderne entre autocontradictions sémantiques, pragmatiques et conceptuelles est un travail récent, issu des théorèmes de Gödel et du retour du scepticisme ; il est lié à des auteurs comme Hösle et Apel.",
         },
         {
           b: "retenir",
@@ -116,7 +162,7 @@ export const tradition: Chapitre = {
         {
           b: "histoire",
           titre: "Athīr al-Dīn al-Abharī",
-          t: "Athīr al-Dīn al-Abharī (mort en 663 de l'hégire, soit 1265) est le logicien du célèbre manuel *Īsāghūjī* (voir le chapitre « Le manṭiq : histoire et place »). Il fait du Menteur un **sophisme** (*mughāliṭa*) autonome, avec un argument et une solution. Ses trois exemples vont du plus contingent au plus pur : un homme dont tous les énoncés passés sont faux et qui dit « chaque phrase que je dis est fausse » ; un homme dans une maison qui dit d'abord une fausseté, puis « tout ce que je dis dans cette maison est faux » ; enfin « tout ce que je dis en ce moment est faux ».",
+          t: "Athīr al-Dīn al-Abharī (XIIIᵉ siècle) est le logicien du célèbre manuel *Īsāghūjī* (voir le chapitre « Le manṭiq : histoire et place »). Il fait du Menteur un **sophisme** (*mughāliṭa*) autonome, avec un argument et une solution. Ses trois exemples vont du plus contingent au plus pur : un homme dont tous les énoncés passés sont faux et qui dit « chaque phrase que je dis est fausse » ; un homme dans une maison qui dit d'abord une fausseté, puis « tout ce que je dis dans cette maison est faux » ; enfin « tout ce que je dis en ce moment est faux ».",
         },
         {
           b: "p",
@@ -168,7 +214,7 @@ export const tradition: Chapitre = {
         {
           b: "histoire",
           titre: "Naṣīr al-Dīn al-Ṭūsī (1201-1274)",
-          t: "Dans son *Taʿdīl al-miʿyār* (ou *Talkhīṣ*), une critique de l'ouvrage d'Abharī, al-Ṭūsī reprend le sophisme du Menteur et l'analyse autrement. Il est, selon Alwishah et Sanson, le premier auteur de la tradition à proposer le Menteur **singulier auto-référentiel** : « cette phrase est fausse » proprement dit.",
+          t: "Dans son *Taʿdīl al-miʿyār fī naqd Tanzīl al-afkār*, une critique de l'ouvrage d'Abharī, al-Ṭūsī reprend le sophisme du Menteur et l'analyse autrement. Il est, selon Alwishah et Sanson, le premier auteur de la tradition à proposer le Menteur **singulier auto-référentiel** : « cette phrase est fausse » proprement dit.",
         },
         {
           b: "p",
@@ -177,12 +223,12 @@ export const tradition: Chapitre = {
         {
           b: "thm",
           nom: "Le verdict d'al-Ṭūsī",
-          t: "Le Menteur n'est ni vrai ni faux, non pas parce qu'il est paradoxal, mais parce que le prédicat « vrai » ou « faux » ne s'applique pas à lui.",
+          t: "« Vrai » et « faux » ne s'appliquent pas à un *khabar* identique à ce dont il parle (le *mukhbar ʿanhu*, littéralement « ce dont on rapporte »). Comme Ṭūsī suppose que ce critère vise toute phrase auto-référentielle, il en conclut que toutes les phrases qui parlent d'elles-mêmes sont sans valeur : c'est cette généralisation que Dashtakī et Dawānī attaqueront. Le Menteur n'est donc pas paradoxal : le prédicat « vrai » ou « faux » ne s'applique pas à lui, ce qui n'est pas une troisième valeur.",
           preuve: "La vérité est un accord entre l'énoncé et ce dont il parle, la fausseté un désaccord. Un accord, un désaccord exigent **deux termes distincts**. Une chose n'est pas en accord, ni en désaccord, avec elle-même. Un énoncé qui ne parle que de lui-même n'a donc ni vérité ni fausseté. La faute de l'argument est d'appliquer « vrai » ou « faux » à ce à quoi ils ne s'appliquent pas.",
         },
         {
           b: "p",
-          t: "Pour que cette absence de valeur ne devienne pas un retour de la contradiction (« il n'est pas faux, donc ce qu'il dit n'est pas le cas… »), al-Ṭūsī distingue deux sortes de non-existence de la vérité : **ʿadam**, la privation, qui est la fausseté (l'absence de vérité là où elle serait attendue), et **nafī**, la négation simple, qui laisse le Menteur « ni vrai ni faux ». On peut rapprocher cette distinction de celle, moderne, entre une négation privative (qui présuppose que le sujet pouvait avoir la propriété) et une négation simple ; c'est un rapprochement d'interprète, non une thèse du texte.",
+          t: "Pour que cette absence de valeur ne soit pas un retour de la contradiction, al-Ṭūsī distingue la **négation** simple (**nafī**) de la **non-existence privative** (**ʿadam**) de la vérité et de la fausseté : la fausseté d'une phrase suppose seulement que sa vérité n'existe pas, et le déni de sa fausseté n'entraîne pas l'affirmation de sa vérité (le détail est dans le chapitre « Le Menteur dans les commentaires arabes »). Comment lire exactement cette distinction est débattu. On peut la rapprocher de celle, moderne, entre une négation privative (qui présuppose que le sujet pouvait avoir la propriété) et une négation simple ; c'est un rapprochement d'interprète, non une thèse du texte.",
         },
         {
           b: "piege",
@@ -238,7 +284,7 @@ export const tradition: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "À la fin du XVᵉ siècle, à Shīrāz, deux savants rivaux, **Jalāl al-Dīn al-Dawānī** (mort en 1502) et **Ṣadr al-Dīn al-Dashtakī** (mort en 1498), s'opposent violemment, entre autres, sur le Menteur. Les textes qui en rendent compte sont des gloses et des traités courts, que l'on trouve édités aujourd'hui dans un recueil de douze traités sur le Menteur.",
+          t: "À la fin du XVᵉ siècle, à Shīrāz, deux savants rivaux, **Jalāl al-Dīn al-Dawānī** (mort au début du XVIᵉ siècle) et **Ṣadr al-Dīn al-Dashtakī** (mort à la fin du XVᵉ siècle), s'opposent violemment, entre autres, sur le Menteur. Les textes qui en rendent compte sont des gloses et des traités courts, que l'on trouve édités aujourd'hui dans un recueil de douze traités sur le Menteur.",
         },
         {
           b: "h",
@@ -246,7 +292,17 @@ export const tradition: Chapitre = {
         },
         {
           b: "p",
-          t: "Dashtakī reproche à Dawānī de faire de l'auto-référence l'obstacle. (La thèse « l'auto-référence ôte la valeur de vérité » est celle d'al-Ṭūsī et d'al-Ḥillī, que Dawānī rejette lui-même ailleurs.) Il cite des phrases auto-référentielles inoffensives : « ce que je dis aujourd'hui est composé », « ce que je dis aujourd'hui est une chose », « chaque proposition est vraie ou fausse », ou le verset II, 2 (« ce Livre est sans doute »), où « ce » renvoie au Coran ou à la sourate qui contient la phrase. Certaines sont vraies, d'autres (« est un terme simple ») fausses : l'auto-référence seule ne rend donc pas une phrase dépourvue de valeur de vérité.",
+          t: "Dashtakī reproche à Dawānī de faire de l'auto-référence l'obstacle. (La thèse « l'auto-référence ôte la valeur de vérité » est celle d'al-Ṭūsī et d'al-Ḥillī, que Dawānī rejette lui-même ailleurs.) Il cite des phrases auto-référentielles inoffensives : « ce que je dis aujourd'hui est composé », « ce que je dis aujourd'hui est une chose », « chaque *khabar* est composé » (de sujet et de prédicat : la phrase est elle-même un *khabar*, donc elle est vraie). Dawānī y ajoute « chaque proposition est possiblement vraie ou fausse », qui exprime elle-même une proposition vraie ou fausse, et le verset 2 de la sourate al-Baqara, cité dans l'encadré qui suit. Certaines de ces phrases sont vraies, d'autres (« est un terme simple ») fausses : l'auto-référence seule ne rend donc pas une phrase dépourvue de valeur de vérité. Dans ces discussions, les porteurs de vérité sont tantôt des phrases, tantôt des propositions.",
+        },
+        {
+          b: "ex",
+          titre: "une auto-référence saine : Coran 2:2",
+          t: "« ذَٰلِكَ ٱلْكِتَٰبُ لَا رَيْبَ فِيهِ هُدًى لِّلْمُتَّقِينَ » (Coran 2:2). Traduction : « Voici le Livre au sujet duquel il n'y a aucun doute, un guide pour les pieux. » Selon certains commentateurs, « Voici » (*dhālika*) désigne le Coran entier ou la sourate al-Baqara ; or la phrase du verset fait partie de l'un comme de l'autre. Si le tout est exempt de doute, la phrase l'est aussi : elle affirme donc d'elle-même qu'elle est certaine, et elle dit vrai. C'est une auto-référence parfaitement saine, que Dawānī et Dashtakī retiennent contre la thèse d'al-Ṭūsī.",
+        },
+        {
+          b: "rem",
+          titre: "la solution attribuée à Jurjānī, de seconde main",
+          t: "Al-Sharīf al-Jurjānī (XVᵉ siècle) aurait refusé l'aptitude à la vérité pour la même raison que Ṭūsī, mais en s'appuyant sur la **référence** (*ishāra*) : dans le Menteur, ce qui désigne et ce qui est désigné sont identiques. Cette solution n'est connue que de seconde main : Dashtakī la rapporte d'après le fils de Jurjānī ; Dawānī, qui n'en trouve pas la source, doute de l'attribution, juge la thèse trop facile à réfuter par le verset ci-dessus, et dit avoir lu des citations différentes sans nommer ses ouvrages. On cite donc cette solution avec réserve.",
         },
         {
           b: "h",
@@ -287,12 +343,28 @@ export const tradition: Chapitre = {
           t: "« Ni vrai ni faux » comme troisième valeur (on nie l'exhaustivité de la bivalence) n'est **pas** la thèse de Dawānī. Il dit que le Menteur n'est **pas apte** à la vérité, comme le jeune garçon de l'exemple précédent n'est ni barbu ni rasé. Il compare souvent le Menteur aux performatifs (*inshāʾ*), sans pourtant l'affirmer : d'après l'article de référence, le Menteur n'est alors ni un énoncé ni un performatif. Et l'objection de réapplication (« cette phrase n'est pas apte à la vérité ») appelle, selon l'interprète, la défense que « apte à la vérité » n'est pas un prédicat de valeur de vérité.",
         },
         {
+          b: "def",
+          titre: "apte à la vérité",
+          t: "Une phrase est **apte à la vérité** quand elle est capable de porter une valeur de vérité ; cela n'exige pas qu'elle soit vraie. « 2 + 2 = 5 », nécessairement fausse, est apte à la vérité. On peut alors lire la bivalence ainsi : « toute phrase apte à la vérité est vraie ou fausse ». Dans cette lecture, dire du Menteur qu'il est bien formé mais non apte à la vérité ne viole pas la bivalence, alors que lui donner une troisième valeur la viole : c'est la différence que Dawānī a en tête quand il refuse la « troisième valeur ».",
+        },
+        {
+          b: "argument",
+          premisses: ["k ↔ r", "t → k", "¬r"],
+          conclusion: "¬t",
+          legende: "La solution de Dawānī en sept points, ramenée à sa charpente : $r$ = « la phrase rapporte, directement ou par ancrage, une relation réelle », $k$ = « la phrase est un *khabar* », $t$ = « la phrase a une valeur de vérité ». Points (1) et (2) : être un *khabar* revient à rapporter une relation réelle ($k ↔ r$) ; (3) seuls les *khabar* ont une valeur de vérité ($t → k$) ; (4) donc seules les phrases qui rapportent le réel en ont une (conséquence de (2) et (3)) ; (5) aucune forme du Menteur ne rapporte le réel, son seul facteur de valeur étant le produit de sa considération ($¬r$) ; (6) donc aucune forme du Menteur n'a de valeur de vérité ($¬t$, conséquence de (4) et (5)) ; (7) le Menteur renforcé ne s'applique pas : aucun Menteur n'est apte à la vérité, comme aucun performatif.",
+        },
+        {
+          b: "rem",
+          titre: "Ṭūsī garde la catégorie, Dawānī la retire",
+          t: "Al-Ṭūsī paraît tenir le Menteur pour un *khabar* auquel « vrai » et « faux » ne s'appliquent pas : le trou est dans les valeurs. Dawānī nie qu'il soit un *khabar* : le trou est dans la catégorie. La différence compte face au Menteur renforcé : l'objection (« s'il n'est pas faux, alors ce qu'il dit est le cas ») vise le premier schéma, non le second. Le détail des textes est dans le chapitre « Le Menteur dans les commentaires arabes ».",
+        },
+        {
           b: "h",
           t: "Dawānī chez les Moghols",
         },
         {
           b: "p",
-          t: "En Inde moghole, deux commentateurs du manuel de logique *Sullam al-ʿulūm* d'al-Bihārī, Qāḍī Mubārak (mort en 1748) et Mullā Mubīn (mort en 1810), préfèrent Dawānī à Mīr Dāmād et à al-Bihārī, mais lui attribuent un autre principe : **la non-identité** (*mughāyara dhātiyya*) du rapport et du rapporté. Tout *khabar* exigerait que ce qui le rend vrai ou faux (*miṣdāq*) soit antérieur au jugement ; le Menteur ne se constitue qu'après le jugement qu'il exprime. C'est donc une interdiction de l'auto-référence au sens strict, que Dawānī, dans ses autres œuvres, a justement refusée. Les Moghols lisent surtout son *Sharḥ al-Tahdhīb*, médiatisé par la glose de Mīr Zāhid al-Harawī (mort en 1689).",
+          t: "En Inde moghole, deux commentateurs du manuel de logique *Sullam al-ʿulūm* d'al-Bihārī, Qāḍī Mubārak (XVIIIᵉ siècle) et Mullā Mubīn (début du XIXᵉ siècle), préfèrent Dawānī à Mīr Dāmād et à al-Bihārī, mais lui attribuent un autre principe : **la non-identité** (*mughāyara dhātiyya*) du rapport et du rapporté. Tout *khabar* exigerait que ce qui le rend vrai ou faux (*miṣdāq*) soit antérieur au jugement ; le Menteur ne se constitue qu'après le jugement qu'il exprime. C'est donc une interdiction de l'auto-référence au sens strict, que Dawānī, dans ses autres œuvres, a justement refusée. Les Moghols lisent surtout son *Sharḥ al-Tahdhīb*, médiatisé par la glose de Mīr Zāhid al-Harawī (XVIIᵉ siècle).",
         },
         {
           b: "retenir",
@@ -322,11 +394,57 @@ export const tradition: Chapitre = {
           t: "La grille correspond à celle des solutions modernes (Tarski, Kripke, Priest) et au tableau du chapitre précédent. Elle n'établit aucune influence. Elle montre surtout que ces auteurs, du XIVᵉ au XVᵉ siècle, ont compris deux leçons durables : que le paradoxe survit à une interdiction grammaticale de l'auto-référence (cycles), et qu'une solution par trou de vérité doit affronter le Menteur renforcé.",
         },
         {
+          b: "def",
+          titre: "le trilemme du Menteur",
+          t: "Le Menteur résulte de la conjonction de trois thèses, anodines prises une à une. (CL) Les principes de la logique classique (bivalence, non-contradiction…) sont valides. (WF) La phrase du Menteur est bien formée et apte à la vérité. (T) Pour toute phrase bien formée et apte à la vérité, elle est vraie si et seulement si les choses sont comme elle le dit. Il faut en rejeter au moins une.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Famille 1 : rejeter (CL)", t: "Accepter que la phrase soit vraie et fausse (dialéthéisme, paraconsistance de Priest) ou lui donner une troisième valeur (Field, 2008). Dans la tradition islamique : al-Baghdādī et, dans la lecture de Zarepour, al-Taftāzānī." },
+            { titre: "Famille 2 : rejeter (WF)", t: "La phrase est bien formée mais sans valeur de vérité, ou mal formée : la hiérarchie de Tarski veut expliquer pourquoi elle est mal formée. Dans la tradition islamique : al-Ṭūsī, al-Ḥillī, al-Jurjānī, al-Dashtakī, al-Dawānī." },
+            { titre: "Famille 3 : rejeter (T)", t: "On remplace le schéma par un schéma dont une seule direction subsiste : la phrase est simplement fausse, sans contradiction. Tenants modernes : Mills (1998), Read (2008), qui s'inspire de la tradition médiévale. Dans la tradition islamique : Abharī et ceux qu'il a inspirés (al-Kātibī, Quṭb al-Dīn al-Shīrāzī)." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "une seule direction du schéma",
+          t: "La troisième famille ne garde, de l'équivalence entre la vérité du Menteur et sa fausseté, que la direction qui va de la vérité à la fausseté : s'il était vrai, il serait faux, donc il n'est pas vrai ; mais sa fausseté n'entraîne plus sa vérité, et il peut être simplement faux. Presque toutes les solutions « simplement fausses » de la tradition islamique s'inspirent d'Abharī, au moins par cette idée ; on peut montrer qu'elles ne marchent qu'en rejetant (T). La correspondance entre les trois familles est de structure, non une filiation.",
+        },
+        {
+          b: "def",
+          titre: "le schéma général (GT)",
+          t: "(GT) Une phrase est vraie si et seulement si tout ce qu'elle signifie est le cas. C'est la conception générale de la vérité dont le schéma de Tarski (T) est une expression ; pour « signifie », on peut aussi lire « exprime », « déclare », « dit ». Pour une phrase simple, ce qu'elle signifie est ce qu'elle dit et (GT) donne (T) ; pour une phrase qui signifie plusieurs choses, (GT) exige qu'elles soient toutes le cas.",
+        },
+        {
+          b: "rem",
+          titre: "une même prémisse, deux familles",
+          t: "Abharī et Dawānī admettent tous deux que toute phrase signifie sa propre vérité. Abharī en conclut que le Menteur, qui signifie aussi sa fausseté, signifie une contradiction et est simplement faux ; Dawānī en conclut que le Menteur, qui ne signifie que sa fausseté, n'est pas une phrase déclarative apte à la vérité. Ce n'est donc pas la prémisse qui sépare les solutions, mais ce qu'on en tire.",
+        },
+        {
+          b: "rem",
+          titre: "al-Taftāzānī : tolérer la contradiction ici, pas là",
+          t: "Al-Taftāzānī admet qu'une phrase (le Menteur) puisse avoir la propriété contradictoire d'être vraie et fausse, mais nie qu'un acte puisse être à la fois bon et mauvais, parce que la bonté et la méchanceté sont des contraires exclusifs qui ne se cumulent jamais dans un même acte. Pour lui la contradiction est tolérable dans le domaine des phrases, intolérable dans celui des valeurs morales. Son aveu d'impuissance et son argument éthique sont détaillés dans le chapitre « Le Menteur dans les commentaires arabes ».",
+        },
+        {
+          b: "liste",
+          items: [
+            "Alwishah et Sanson, « The Early Arabic Liar », *Vivarium* 47 (2009), p. 97-127.",
+            "Sanson et Alwishah, « Al-Taftāzānī on the Liar Paradox », *Oxford Studies in Medieval Philosophy* 4 (2016), p. 100-124.",
+            "El-Rouayheb, « The Liar Paradox in Fifteenth-Century Shiraz », *British Journal for the History of Philosophy* 28 (2020), p. 251-275 ; et *The Development of Arabic Logic (1200-1800)* (Schwabe, 2019).",
+            "Rezakhany, « Jalāl ad-Dīn ad-Dawānī's Solution to the Liar Paradox and Its Reception by Qāḍī Mubārak and Mullā Mubīn », *Journal of South Asian Intellectual History* (2018).",
+            "Zarepour, sur la solution d'Abharī (2020) ; Read, « The Liar Paradox from John Buridan back to Thomas Bradwardine », *Vivarium* 40 (2002), p. 189-218 ; Mills (1998) ; Priest (2006) ; Field (2008).",
+            "Qarāmalekī (éd.), *Dawāzdah risāla dar pārādūks-e durūghgū* (Téhéran, 2007) ; Pourjavady, *Philosophy in Early Safavid Iran* (Brill, 2008) ; Ahmed, article sur le *Sullam al-ʿulūm* dans l'*Oxford Handbook of Islamic Philosophy* (2017).",
+            "Hourani, *Reason and Tradition in Islamic Ethics* (Cambridge, 1985) ; Pourjavady et Schmidtke, *A Jewish Philosopher of Baghdad* (Brill, 2006) ; Street, « Arabic and Islamic Philosophy of Language and Logic », *Stanford Encyclopedia of Philosophy*.",
+          ],
+        },
+        {
           b: "retenir",
           t: [
             "Trois traditions indépendantes ; pas de filiation démontrée entre les latines et les arabes.",
             "Kalām : le Menteur teste la bivalence. Abharī : un sophisme dont la solution touche le schéma de vérité. Ṭūsī : l'auto-référence. Taftāzānī : les cycles. Dawānī : l'aptitude à la vérité.",
             "Toujours citer la source et signaler quand les interprètes divergent (Abharī).",
+            "Trois familles de solutions : rejeter la logique classique, rejeter l'aptitude à la vérité du Menteur, rejeter le schéma de vérité. Abharī et Dawānī partagent une prémisse (toute phrase signifie sa propre vérité) et en tirent des conclusions différentes.",
           ],
         },
       ],
@@ -424,6 +542,12 @@ export const tradition: Chapitre = {
       explication: "Non : $f$ vrai et $v$ faux satisfait les prémisses sans la conclusion. C'est pourquoi Abharī vise la troisième prémisse.",
     },
     {
+      id: "t32", niveau: 2, notions: ["apte", "bilan"], type: "vraifaux",
+      affirmation: "« 2 + 2 = 5 » n'est pas apte à la vérité, puisqu'elle est nécessairement fausse.",
+      juste: false,
+      pourquoi: "Faux. Être apte à la vérité, c'est pouvoir porter une valeur de vérité, non être vraie : une phrase nécessairement fausse est apte à la vérité, et elle est fausse.",
+    },
+    {
       id: "t31", niveau: 3, notions: ["bradwardine", "buridan"], type: "vraifaux",
       affirmation: "Bradwardine et Buridan s'accordent à tenir le Menteur pour faux, parce que, chez l'un comme chez l'autre, il signifie ou implique une contradiction.",
       juste: true,
@@ -461,7 +585,7 @@ export const tradition: Chapitre = {
       id: "t16", niveau: 3, notions: ["tusi"], type: "qcm",
       question: "Que distingue al-Ṭūsī entre ʿadam et nafī ?",
       options: [
-        { t: "La privation (ʿadam : la fausseté) et la négation simple (nafī : l'absence de vérité sans fausseté).", juste: true, pourquoi: "Cela lui permet de dire que le Menteur n'est pas faux sans qu'il soit vrai." },
+        { t: "La négation simple (nafī) et la non-existence privative (ʿadam) de la vérité : le déni de la fausseté n'entraîne pas l'affirmation de la vérité.", juste: true, pourquoi: "Cela lui permet de refuser le passage « faux donc vrai » : sa fausseté suppose seulement que sa vérité n'existe pas." },
         { t: "Le nom et le verbe.", pourquoi: "Distinction grammaticale sans rapport." },
         { t: "Le sujet et le prédicat.", pourquoi: "Ce n'est pas cette distinction." },
         { t: "La logique et la rhétorique.", pourquoi: "Sans rapport." },
@@ -527,6 +651,28 @@ export const tradition: Chapitre = {
       ],
     },
     {
+      id: "t33", niveau: 3, notions: ["apte", "dawani"], type: "qcm",
+      question: "Pourquoi dire du Menteur qu'il est bien formé mais non apte à la vérité ne viole-t-il pas la bivalence, alors qu'une troisième valeur la violerait ?",
+      options: [
+        { t: "Parce que la bivalence se lit « toute phrase apte à la vérité est vraie ou fausse » : le Menteur est hors de son champ.", juste: true, pourquoi: "C'est la lecture restreinte de la bivalence, qui s'accorde avec le refus de Dawānī de parler de troisième valeur." },
+        { t: "Parce que le Menteur est à la fois vrai et faux.", pourquoi: "C'est la solution d'al-Baghdādī, qui admet la contradiction." },
+        { t: "Parce que le Menteur n'est pas une phrase.", pourquoi: "Il est bien formé : c'est son aptitude à la vérité qui est refusée." },
+        { t: "Parce que la bivalence ne vaut que pour les phrases nécessaires.", pourquoi: "Aucun rapport avec la nécessité." },
+      ],
+    },
+    {
+      id: "t34", niveau: 3, notions: ["sept", "dawani"], type: "validite",
+      premisses: ["k ↔ r", "t → k", "¬r"], conclusion: "¬t",
+      consigne: "Avec $k$ = « la phrase est un khabar », $r$ = « elle rapporte une relation réelle », $t$ = « elle a une valeur de vérité » : la charpente de Dawānī est-elle valide ?",
+      explication: "Valide : de $k ↔ r$ et $t → k$ on tire $t → r$ ; avec $¬r$, on obtient $¬t$ (modus tollens).",
+    },
+    {
+      id: "t35", niveau: 3, notions: ["sept", "dawani"], type: "validite",
+      premisses: ["k ↔ r", "t → k"], conclusion: "¬t",
+      consigne: "On retire le point (5), la mineure : « le Menteur ne rapporte aucune relation réelle ». La conclusion « le Menteur n'a pas de valeur de vérité » suit-elle encore ?",
+      explication: "Non : sans la mineure $¬r$, rien n'empêche $r$ et $t$ d'être vrais (la phrase serait un khabar). C'est la mineure, et non la majeure, que Dashtakī attaque.",
+    },
+    {
       id: "t23", niveau: 4, notions: ["dawani"], type: "qcm",
       question: "Pourquoi, pour Dawānī, « ni vrai ni faux » n'entraîne-t-il pas que le Menteur renforcé soit vrai ?",
       options: [
@@ -573,6 +719,28 @@ export const tradition: Chapitre = {
       ],
     },
     {
+      id: "t36", niveau: 4, notions: ["trilemme", "bilan"], type: "qcm",
+      question: "Dans le trilemme (CL), (WF), (T), quelle thèse Abharī rejette-t-il, dans la lecture de Zarepour ?",
+      options: [
+        { t: "(T), le schéma de vérité, remplacé par un schéma qui ne garde que « vrai ⇒ ainsi ».", juste: true, pourquoi: "Le Menteur devient simplement faux, sans contradiction : troisième famille." },
+        { t: "(CL), la logique classique.", pourquoi: "Il ne veut pas de contradiction : c'est la famille 1, d'al-Baghdādī." },
+        { t: "(WF), l'aptitude à la vérité.", pourquoi: "C'est la famille 2 (al-Ṭūsī, Dawānī)." },
+        { t: "Aucune : il accepte les trois et conclut à la contradiction.", pourquoi: "Il refuse de tirer la contradiction." },
+      ],
+    },
+    {
+      id: "t37", niveau: 4, notions: ["trilemme", "abhari"], type: "statut",
+      formule: "(v ↔ x) ∧ (x ↔ ¬v)",
+      consigne: "Avec le schéma de vérité ordinaire ($v ↔ x$) et un Menteur ($x$ dit que la phrase n'est pas vraie : $x ↔ ¬v$), quel est le statut de la conjonction ?",
+      explication: "Contradiction : de $v ↔ x$ et $x ↔ ¬v$, on tire $v ↔ ¬v$.",
+    },
+    {
+      id: "t38", niveau: 4, notions: ["trilemme", "abhari"], type: "statut",
+      formule: "(v ↔ (v ∧ x)) ∧ (x ↔ ¬v)",
+      consigne: "On remplace le schéma par $v ↔ (v ∧ x)$ (le schéma d'Abharī dans la lecture de Zarepour). Quel est le statut de la conjonction avec $x ↔ ¬v$ ?",
+      explication: "Contingente : elle est vraie quand $v$ est faux et $x$ vrai (le Menteur est simplement faux, bien que les choses soient comme il le dit), et fausse quand $v$ est vrai. La contradiction a disparu : c'est le sens de la troisième famille.",
+    },
+    {
       id: "t28", niveau: 5, notions: ["trois", "bilan"], type: "vraifaux",
       affirmation: "On peut dire qu'al-Ṭūsī « anticipe la hiérarchie de Tarski ».",
       juste: false,
@@ -587,6 +755,12 @@ export const tradition: Chapitre = {
         { t: "Parce qu'ils sont de la même année.", pourquoi: "Faux : Abharī vit au XIIIᵉ siècle." },
         { t: "Parce que Buridan a écrit en arabe.", pourquoi: "Faux." },
       ],
+    },
+    {
+      id: "t39", niveau: 5, notions: ["trilemme", "bilan"], type: "vraifaux",
+      affirmation: "Abharī et Dawānī divergent parce que l'un admet que toute phrase signifie sa propre vérité et l'autre le refuse.",
+      juste: false,
+      pourquoi: "Faux. Tous deux l'admettent. Abharī en conclut que le Menteur, qui signifie aussi sa fausseté, signifie une contradiction et est simplement faux ; Dawānī, que le Menteur, qui ne signifie que sa fausseté, n'est pas apte à la vérité.",
     },
   ],
 };

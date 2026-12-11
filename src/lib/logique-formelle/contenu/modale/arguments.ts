@@ -579,7 +579,7 @@ export const arguments_: Chapitre = {
       ],
     },
     {
-      id: "a42",
+      id: "a43",
       niveau: 3,
       notions: ["fatalisme-reponses"],
       type: "vraifaux",
@@ -599,6 +599,15 @@ export const arguments_: Chapitre = {
         { t: "Qu'il est trop long.", pourquoi: "La longueur n'est pas un défaut logique." },
         { t: "Qu'il part de l'existence du monde.", pourquoi: "C'est l'argument cosmologique ; l'argument ontologique part du concept." },
       ],
+    },
+    {
+      id: "a42",
+      niveau: 3,
+      notions: ["fatalisme-forme"],
+      type: "vraifaux",
+      affirmation: "Si le motif de l'agent nécessite l'acte, l'agent n'a aucun choix.",
+      juste: false,
+      pourquoi: "La nécessité est conditionnelle (sachant le motif), non absolue : c'est la lecture d'al-Kirmānī, où le choix demeure. Formellement, $□(M → A)$ n'entraîne pas $M → □A$ : l'acte suit du motif dans chaque monde accessible, sans être nécessaire par lui-même.",
     },
     {
       id: "a27",

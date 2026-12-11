@@ -17,6 +17,13 @@ export const axiomatique: Chapitre = {
     { id: "autres", nom: "Autres axiomatiques : Frege, Mendelson, Russell et Whitehead" },
     { id: "comparaison", nom: "Comparaison avec la déduction naturelle" },
     { id: "corr-compl", nom: "Correction et complétude" },
+    { id: "theoreme-application", nom: "Théorème (dérivable des seuls axiomes) et application (avec des données de fait)" },
+    { id: "substitution", nom: "Règle de substitution : schémas contre variables, et les hypothèses" },
+    { id: "finitude", nom: "Finitude de la dérivation" },
+    { id: "arbre-preuve", nom: "Une preuve axiomatique lue comme un arbre" },
+    { id: "modus-tollens", nom: "Le modus tollens, règle dérivée" },
+    { id: "autres-systemes", nom: "Autres axiomatiques : Łukasiewicz (1929), Dehornoy, un axiome par règle" },
+    { id: "rw-preuves", nom: "Preuves chez Russell et Whitehead : syllogisme, tiers exclu, Clavius" },
   ],
   sections: [
     {
@@ -32,7 +39,7 @@ export const axiomatique: Chapitre = {
           titre: "d'Euclide à Hilbert",
           t: [
             "Euclide (vers 300 avant notre ère) organise la géométrie en postulats et en démonstrations. Frege reprend l'idée pour la logique elle-même dans sa *Begriffsschrift* (1879) : c'est le premier système formel de la logique, quantificateurs compris.",
-            "Russell et Whitehead (*Principia Mathematica*, 1910-1913) en font une base pour les mathématiques ; Hilbert et son école (Hilbert et Ackermann, 1928) en étudient les propriétés comme des objets mathématiques. C'est pourquoi on parle de systèmes « à la Hilbert » ou « de Frege-Hilbert ». Łukasiewicz (1929) en donne des présentations très économes.",
+            "Russell et Whitehead (*Principia Mathematica*, 1910-1913) en font une base pour les mathématiques ; Hilbert et son école (Hilbert et Ackermann, *Grundzüge der theoretischen Logik*, 1928) en étudient les propriétés comme des objets mathématiques. C'est pourquoi on parle de systèmes « à la Hilbert » ou « de Frege-Hilbert ». Łukasiewicz (1929) en donne des présentations très économes. Gentzen, enfin, renouvelle l'approche en 1934-1935 avec ses *Untersuchungen über das logische Schließen* (« Recherches sur la déduction logique »), où naissent la déduction naturelle et le calcul des séquents (voir les chapitres qui leur sont consacrés).",
           ],
         },
         {
@@ -50,6 +57,19 @@ export const axiomatique: Chapitre = {
         {
           b: "rem",
           t: "Comme on l'a vu au chapitre « La déduction naturelle », $⊢$ (démontrer) est syntaxique et $⊨$ (être conséquence) est sémantique ; ici, $⊢$ parle de démonstrations dans un système axiomatique. Le lien entre les deux fait l'objet de la dernière section.",
+        },
+        {
+          b: "histoire",
+          titre: "Leibniz : raisonner, c'est calculer",
+          t: "Définir « être démontrable » par des critères purement syntaxiques (une suite finie de formules, qu'on contrôle sur la seule forme des signes), c'est réaliser le rêve de Leibniz : ramener le raisonnement à un calcul sur des signes, où l'on tranche une dispute en disant « calculons ». On exige ensuite de ce calcul qu'il ne trahisse pas la vérité : c'est la propriété de **correction** (dernière section).",
+        },
+        {
+          b: "ex",
+          titre: "un théorème n'est pas une application",
+          t: [
+            "Le théorème de Pythagore se démontre à partir des seuls axiomes de la géométrie euclidienne : c'est un **théorème**. Calculer l'hypoténuse d'un triangle formé par trois routes dont on a mesuré les angles et les longueurs est autre chose : la conclusion découle des axiomes **et** de données de fait, qu'aucun axiome ne contient. Ce n'est pas un théorème de géométrie, mais un énoncé sur le monde, vrai si les mesures le sont. Les géomètres démontrent des théorèmes ; les arpenteurs appliquent la géométrie.",
+            "La distinction à retenir : « dérivable des seuls axiomes » (un théorème, $⊢ φ$) et « dérivable à partir de prémisses factuelles » (une application, $Γ ⊢ φ$, où $Γ$ rassemble les données).",
+          ],
         },
       ],
     },
@@ -101,9 +121,24 @@ export const axiomatique: Chapitre = {
           ],
         },
         {
+          b: "def",
+          titre: "prémisse majeure, prémisse mineure",
+          t: "Dans le modus ponens, la prémisse qui est une implication, $φ → ψ$, s'appelle la **prémisse majeure** ; celle qui en est l'antécédent, $φ$, la **prémisse mineure**. Le vocabulaire est emprunté, par analogie, au syllogisme (voir le chapitre « Le syllogisme catégorique » de la logique « Syllogistique »). Exemple : de « *x > y* » (mineure) et de « si *x > y*, alors *y < x* » (majeure), on tire « *y < x* ».",
+        },
+        {
+          b: "piege",
+          titre: "« coupure » : un mot, deux règles",
+          t: "Certains auteurs, comme Dehornoy dans son cours de logique, appellent **coupure** le modus ponens, parce que la prémisse mineure $φ$ « disparaît » de la conclusion $ψ$. Ne le confonds pas avec la **règle de coupure de Gentzen** du calcul des séquents (de $Γ ⊢ φ, Δ$ et $Γ, φ ⊢ Δ$, tirer $Γ ⊢ Δ$), dont l'élimination est un théorème central (voir le chapitre « Le calcul des séquents »). Les deux règles se ressemblent, puisqu'une formule disparaît de la conclusion, sans être identiques : l'une porte sur des formules, l'autre sur des séquents. Dans la liste des propriétés de $⊢$ ci-dessous, la « coupure » est une troisième chose : la transitivité de la dérivation.",
+        },
+        {
           b: "histoire",
           titre: "qui a inventé ces trois axiomes ?",
           t: "Frege avait besoin de six axiomes propositionnels. Łukasiewicz a montré qu'on peut réduire cette liste à trois schémas (vers 1929) ; les manuels présentent aujourd'hui l'ensemble A1, A2, A3 ci-dessus sous son nom, même si les formules qu'il a publiées lui-même sont écrites différemment. Tous ces choix sont équivalents : ils engendrent les mêmes théorèmes.",
+        },
+        {
+          b: "rem",
+          titre: "des noms pour s'en souvenir",
+          t: "On donne souvent aux trois schémas des noms mnémotechniques. A1 est la « conséquence de l'hypothèse » : une vérité reste vraie sous n'importe quelle hypothèse ajoutée. A2 est l'« auto-distributivité » de $→$ : une implication se distribue sur une autre. A3 est une forme de **contraposition** : elle permet de passer de $¬φ → ¬ψ$ à $ψ → φ$. Rappelle-toi enfin que chaque lettre grecque est une métavariable : toute instance d'un de ces schémas est un axiome, donc un théorème.",
         },
         {
           b: "p",
@@ -127,6 +162,15 @@ export const axiomatique: Chapitre = {
         {
           b: "rem",
           t: "Les axiomes sont des **tautologies** : A1, A2 et A3 sont vraies sous toute valuation, quelles que soient les formules mises à la place de $φ$, $ψ$, $χ$. C'est ce qu'on vérifie pour la correction. On aurait aussi pu poser un nombre fini d'axiomes (sur les lettres $p$, $q$, $r$) et une seconde règle, la **substitution**, qui remplace uniformément une variable par une formule. C'est la présentation de Łukasiewicz lui-même ; l'emploi de schémas évite cette règle.",
+        },
+        {
+          b: "piege",
+          titre: "la substitution, les hypothèses, et le signe $⊢$",
+          t: [
+            "Avec des axiomes écrits en lettres $p$, $q$, $r$ et une règle de substitution (Łukasiewicz, Hilbert et Ackermann), la substitution remplace uniformément une lettre par une formule dans une formule **déjà démontrée**. C'est sûr pour un théorème : substituer dans une tautologie redonne une tautologie. Mais ce n'est **pas** permis sur une hypothèse. De l'hypothèse $p$, substituer $q$ à $p$ donnerait $q$ ; on aurait « $p ⊢ q$ », ce qui est absurde et ruine la correction de $⊢$ par rapport à $⊨$. Dans une dérivation à partir d'hypothèses, on ne peut donc substituer qu'une lettre qui n'apparaît dans **aucune** hypothèse.",
+            "Avec des schémas d'axiomes, le problème disparaît : on ne substitue que dans les axiomes, jamais dans les hypothèses, et le modus ponens est la seule règle. C'est la présentation d'Enderton et de Mendelson, suivie ici. Retiens les deux façons de gérer la généralité des axiomes : des axiomes à variables propositionnelles plus la règle de substitution, ou des schémas où les lettres grecques désignent des formules quelconques. Certains exposés énoncent la substitution pour les déductions avec hypothèses sans cette restriction : c'est inexact.",
+            "Rappelle enfin que $⊢$ n'est pas un symbole du langage de la logique : il appartient au métalangage, comme $⊨$, et parle des formules sans en être une.",
+          ],
         },
         {
           b: "table",
@@ -195,6 +239,32 @@ export const axiomatique: Chapitre = {
           t: "Soit $Γ$ un ensemble de formules. Une **dérivation de $φ$ à partir de $Γ$** est une suite finie de formules dont chacune est un axiome, un élément de $Γ$ (une **hypothèse**), ou obtenue par modus ponens, et dont la dernière est $φ$. On écrit $Γ ⊢ φ$. Un théorème est donc une formule $φ$ telle que $∅ ⊢ φ$, c'est-à-dire $⊢ φ$.",
         },
         {
+          b: "rem",
+          titre: "les hypothèses ne se démontrent pas",
+          t: "Dans $Γ ⊢ φ$, les formules de $Γ$ sont des **données** : on ne les démontre pas, on s'en sert. Le résultat est un énoncé conditionnel : si les hypothèses sont vraies, $φ$ l'est aussi (c'est la correction). Ne confonds donc pas $Γ ⊢ φ$ avec $⊢ φ$, où $Γ$ est vide et où $φ$ est établie sans aucune condition.",
+        },
+        {
+          b: "p",
+          t: "Voici un exemple où l'on voit les axiomes à l'œuvre. On montre ${φ → ψ, ψ → χ} ⊢ φ → χ$ (le syllogisme hypothétique, avec hypothèses) : (1) $φ → ψ$, hypothèse ; (2) $ψ → χ$, hypothèse ; (3) $(ψ → χ) → (φ → (ψ → χ))$, A1 ; (4) $φ → (ψ → χ)$, MP 2, 3 ; (5) $(φ → (ψ → χ)) → ((φ → ψ) → (φ → χ))$, A2 ; (6) $(φ → ψ) → (φ → χ)$, MP 4, 5 ; (7) $φ → χ$, MP 1, 6.",
+        },
+        {
+          b: "h",
+          t: "La même preuve, en arbre",
+        },
+        {
+          b: "p",
+          t: "Une dérivation se présente aussi comme un **arbre** dont la racine est la formule à prouver et dont les feuilles sont des hypothèses ou des axiomes ; chaque nœud interne est un modus ponens sur ses deux fils. La liste en lignes est la lecture de cet arbre de gauche à droite et de bas en haut ; l'arbre montre mieux quelles formules servent de prémisses à laquelle.",
+        },
+        {
+          b: "liste",
+          items: [
+            "**Racine** : $φ → χ$, par un modus ponens sur deux fils : l'hypothèse $φ → ψ$ (feuille) et $(φ → ψ) → (φ → χ)$.",
+            "**Le second fils**, $(φ → ψ) → (φ → χ)$, est un modus ponens sur deux fils : $φ → (ψ → χ)$ et l'instance d'A2 $(φ → (ψ → χ)) → ((φ → ψ) → (φ → χ))$ (feuille).",
+            "**Le fils $φ → (ψ → χ)$** est un modus ponens sur l'hypothèse $ψ → χ$ (feuille) et l'instance d'A1 $(ψ → χ) → (φ → (ψ → χ))$ (feuille).",
+            "L'arbre compte donc quatre feuilles (deux hypothèses, deux instances d'axiomes) et trois modus ponens.",
+          ],
+        },
+        {
           b: "ex",
           titre: "un enchaînement de modus ponens",
           t: [
@@ -206,6 +276,12 @@ export const axiomatique: Chapitre = {
         {
           b: "p",
           t: "Quelques propriétés évidentes, mais utiles, de la relation $⊢$ : elle est **réflexive** (si $φ$ ∈ $Γ$ alors $Γ ⊢ φ$), **monotone** (si $Γ ⊢ φ$ et $Γ$ ⊆ $Δ$, alors $Δ ⊢ φ$ : on peut ajouter des hypothèses inutiles), **transitive** ou « coupure » (si $Γ ⊢ φ$ et $Γ, φ ⊢ ψ$, alors $Γ ⊢ ψ$ : on recopie la preuve de $φ$ avant celle de $ψ$) et **finie** (une dérivation n'utilise qu'un nombre fini d'hypothèses).",
+        },
+        {
+          b: "thm",
+          nom: "finitude de la dérivation",
+          t: "Si $Γ ⊢ φ$, il existe une partie **finie** $Γ₀$ de $Γ$ telle que $Γ₀ ⊢ φ$.",
+          preuve: "Une dérivation est une suite finie de lignes : elle ne cite qu'un nombre fini d'hypothèses de $Γ$. Ces hypothèses forment $Γ₀$, et la même suite est une dérivation de $φ$ à partir de $Γ₀$. ∎ Le contraste est instructif : des systèmes à règles infinitaires (comme la règle ω de l'arithmétique, qui a une infinité de prémisses) n'ont pas cette propriété. Ici, la finitude de $⊢$, jointe à la correction et à la complétude, redonne la compacité de $⊨$.",
         },
       ],
     },
@@ -249,6 +325,11 @@ export const axiomatique: Chapitre = {
           t: "Il faut que l'hypothèse $φ$ soit **déchargée** : après usage, la conclusion $φ → ψ$ ne dépend plus de $φ$. Et il dépend de la forme des règles : avec des règles supplémentaires (en logique du premier ordre, la généralisation) il faut des restrictions, sinon on « démontrerait » des absurdités comme la formule « p → ∀x p » (au premier ordre). Dans le propositionnel avec le seul modus ponens, il n'y a pas de restriction.",
         },
         {
+          b: "histoire",
+          titre: "Port-Royal : conclure sous condition",
+          t: "La *Logique ou l'Art de penser* (Arnauld et Nicole, 1662) remarque qu'un raisonnement à trois propositions peut se réduire à deux quand on accepte une conclusion **conditionnelle**. Au lieu de « tout corps qui réfléchit la lumière de toutes parts est raboteux ; or la lune réfléchit la lumière de toutes parts ; donc la lune est raboteuse », on peut dire « tout corps qui réfléchit la lumière de toutes parts est raboteux ; donc, si la lune réfléchit la lumière de toutes parts, elle est raboteuse » : la prémisse mineure est passée dans l'antécédent de la conclusion. C'est, plus de deux siècles avant sa formulation précise (Herbrand, 1930), l'idée du théorème de la déduction : $Γ, φ ⊢ ψ$ si et seulement si $Γ ⊢ φ → ψ$.",
+        },
+        {
           b: "h",
           t: "Théorèmes et règles dérivés",
         },
@@ -265,6 +346,11 @@ export const axiomatique: Chapitre = {
             "**Double négation** : $⊢ ¬¬φ → φ$ et $⊢ φ → ¬¬φ$ ; **contraposition** : $⊢ (φ → ψ) → (¬ψ → ¬φ)$.",
             "**Démonstration par cas** : $⊢ (φ → ψ) → ((¬φ → ψ) → ψ)$.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "le modus tollens n'est pas une règle du système",
+          t: "Le **modus tollens** (de $φ → ψ$ et de $¬ψ$, tirer $¬φ$) ne figure ni parmi les axiomes ni parmi les règles : il est **dérivable**. Ici, la contraposition $(φ → ψ) → (¬ψ → ¬φ)$ donne, par deux modus ponens, $¬φ$ à partir de $φ → ψ$ et de $¬ψ$. Un système formel ne retient que des règles indépendantes les unes des autres, pour que la métathéorie ait peu de cas à traiter ; en pratique mathématique, pourtant, le modus tollens est aussi courant que le modus ponens, et on le cite sans le redémontrer. La déduction naturelle fait de même : il y est dérivable de →E et ¬I.",
         },
         {
           b: "rem",
@@ -285,7 +371,7 @@ export const axiomatique: Chapitre = {
           items: [
             {
               titre: "Frege (1879)",
-              t: "Primitifs $¬$ et $→$. Six axiomes : $φ → (ψ → φ)$ ; $(χ → (ψ → φ)) → ((χ → ψ) → (χ → φ))$ ; $(χ → (ψ → φ)) → (ψ → (χ → φ))$ ; $(ψ → φ) → (¬φ → ¬ψ)$ ; $¬¬φ → φ$ ; $φ → ¬¬φ$. Règle : modus ponens (et substitution). Le premier calcul logique formalisé de l'histoire.",
+              t: "Primitifs $¬$ et $→$. Six axiomes : $φ → (ψ → φ)$ ; $(χ → (ψ → φ)) → ((χ → ψ) → (χ → φ))$ ; $(χ → (ψ → φ)) → (ψ → (χ → φ))$ ; $(ψ → φ) → (¬φ → ¬ψ)$ ; $¬¬φ → φ$ ; $φ → ¬¬φ$. Règle : modus ponens (et substitution). Le premier calcul logique formalisé de l'histoire. Avec deux primitifs seulement, Frege exprime les autres connecteurs : $φ ∧ ψ$ est « il est faux que $φ$ entraîne $¬ψ$ », soit $¬(φ → ¬ψ)$, et $φ ∨ ψ$ est $¬φ → ψ$. Son premier jugement, $φ → (ψ → φ)$, exclut le cas où $φ$ est nié, $ψ$ affirmé et $φ$ affirmé : ce qui est évident, puisque $φ$ ne peut être à la fois nié et affirmé. Dans l'*Idéographie*, il enchaîne ensuite 133 jugements, dont neuf servent de base (les nos 1, 2, 8, 28, 31, 41, 52, 54 et 58) : six pour le calcul propositionnel, ceux qu'on vient de lire, trois pour les quantificateurs et l'identité. Son but n'est pas de rendre ces lois plus certaines, mais de montrer comment elles se commandent : savoir qu'une loi est vraie, ce n'est pas savoir par quelles autres elle se démontre.",
             },
             {
               titre: "Mendelson",
@@ -293,7 +379,7 @@ export const axiomatique: Chapitre = {
             },
             {
               titre: "Russell et Whitehead",
-              t: "Primitifs $¬$ et $∨$ ; $φ → ψ$ abrège $¬φ ∨ ψ$. Cinq axiomes : $φ ∨ φ → φ$ (Taut) ; $ψ → φ ∨ ψ$ (Add) ; $φ ∨ ψ → ψ ∨ φ$ (Perm) ; $φ ∨ (ψ ∨ χ) → ψ ∨ (φ ∨ χ)$ (Assoc) ; $(ψ → χ) → (φ ∨ ψ → φ ∨ χ)$ (Sum). Bernays a montré en 1926 que l'axiome Assoc est superflu. Dans ces axiomes, la flèche $→$ n'est donc qu'une abréviation de $¬φ ∨ ψ$.",
+              t: "Primitifs $¬$ et $∨$ ; $φ → ψ$ abrège $¬φ ∨ ψ$. Cinq axiomes : $φ ∨ φ → φ$ (Taut) ; $ψ → φ ∨ ψ$ (Add) ; $φ ∨ ψ → ψ ∨ φ$ (Perm) ; $φ ∨ (ψ ∨ χ) → ψ ∨ (φ ∨ χ)$ (Assoc) ; $(ψ → χ) → (φ ∨ ψ → φ ∨ χ)$ (Sum). Bernays a montré en 1926 que l'axiome Assoc est superflu. Dans ces axiomes, la flèche $→$ n'est donc qu'une abréviation de $¬φ ∨ ψ$. Dans ce système, $φ ∧ ψ$ abrège aussi $¬(¬φ ∨ ¬ψ)$ (De Morgan), et le biconditionnel, que les *Principia* notent $≡$ (un signe qui y est un connecteur, non une relation), abrège $(φ → ψ) ∧ (ψ → φ)$. Les axiomes, écrits avec la flèche ⊃ des *Principia*, sont donc en réalité des formules en $¬$ et $∨$ : « $ψ ⊃ (φ ∨ ψ)$ » veut dire « $¬ψ ∨ (φ ∨ ψ)$ ».",
             },
             {
               titre: "Hilbert et Ackermann (1928)",
@@ -310,6 +396,27 @@ export const axiomatique: Chapitre = {
           ],
         },
         {
+          b: "p",
+          t: "Trois systèmes de plus, qu'on rencontre dans les cours et dans les livres de référence.",
+        },
+        {
+          b: "cartes",
+          items: [
+            {
+              titre: "Łukasiewicz (1929), forme originale",
+              t: "Primitifs $¬$ et $→$ ; règles : modus ponens et substitution. Trois axiomes : $(φ → ψ) → ((ψ → χ) → (φ → χ))$ (syllogisme hypothétique) ; $φ → (¬φ → ψ)$ (une contradiction entraîne tout) ; $(¬φ → φ) → φ$ (principe de Clavius : une formule que sa propre négation entraîne est vraie). En notation polonaise de Łukasiewicz, *CCpqCCqrCpr*, *CpCNpq* et *CCNppp* (*C* pour l'implication, *N* pour la négation). Ce sont ces trois formules que Łukasiewicz a publiées ; beaucoup de manuels appellent « axiomes de Łukasiewicz » ceux de Frege et de Mendelson (A1, A2, A3 de la section précédente), d'où l'avertissement de l'histoire plus haut.",
+            },
+            {
+              titre: "Onze schémas, avec $∧$ et $∨$ (Dehornoy)",
+              t: "Primitifs $¬$, $→$, $∧$, $∨$ ; seule règle, le modus ponens (que l'auteur nomme « coupure »). Implication : A1 $φ → (ψ → φ)$ et A2 $(φ → (ψ → χ)) → ((φ → ψ) → (φ → χ))$. Négation : A3 $φ → ¬¬φ$, A4 $¬¬φ → φ$ et A5 $(φ → ψ) → (¬ψ → ¬φ)$. Conjonction : A6 $φ → (ψ → (φ ∧ ψ))$, A7 $(φ ∧ ψ) → φ$ et A8 $(φ ∧ ψ) → ψ$. Disjonction : A9 $φ → (φ ∨ ψ)$, A10 $ψ → (φ ∨ ψ)$ et A11 $¬φ → ((φ ∨ ψ) → ψ)$ (le syllogisme disjonctif, devenu axiome). A6 à A8 sont l'introduction et l'élimination de $∧$, A9 et A10 l'introduction de $∨$, et A11 tient lieu d'élimination : le système ressemble à la déduction naturelle. Il est complet pour la logique classique, et le fragment de $¬$ et $→$ se contente de A1 à A5.",
+            },
+            {
+              titre: "Un axiome pour chaque règle",
+              t: "Des cours présentent une axiomatique où chaque connecteur reçoit ses axiomes d'introduction et d'élimination, avec le détachement pour seule règle. Pour $∧$ : $(φ ∧ ψ) → φ$, $(φ ∧ ψ) → ψ$ et $(φ → ψ) → ((φ → χ) → (φ → (ψ ∧ χ)))$. Pour $∨$ : $φ → (φ ∨ ψ)$, $ψ → (φ ∨ ψ)$ et $(φ → χ) → ((ψ → χ) → ((φ ∨ ψ) → χ))$. Pour $→$ : $φ → (ψ → φ)$, $(φ → (φ → ψ)) → (φ → ψ)$ et $(φ → ψ) → ((ψ → χ) → (φ → χ))$. Pour $↔$ : $(φ ↔ ψ) → (φ → ψ)$, $(φ ↔ ψ) → (ψ → φ)$ et $(φ → ψ) → ((ψ → φ) → (φ ↔ ψ))$. Pour $¬$ : $(φ → ψ) → (¬ψ → ¬φ)$, $φ → ¬¬φ$ et $¬¬φ → φ$. Chaque schéma est une tautologie : le système est **correct**. On a parfois attribué cette liste à Hilbert et Ackermann : à tort, car leur système de 1928 est celui de la carte précédente (deux primitifs, quatre axiomes). Cette liste est reconstituée à partir d'un cours ; on la donne pour son style, qui préfigure la déduction naturelle, et non comme un système dont on garantirait ici la complétude (elle ne contient pas explicitement la permutation des prémisses).",
+            },
+          ],
+        },
+        {
           b: "piege",
           titre: "$→$ n'est pas toujours primitif",
           t: "Chez Russell et Whitehead, ou chez Hilbert et Ackermann, la flèche est une abréviation de $¬φ ∨ ψ$ : le modus ponens s'y lit « de $φ$ et de $¬φ ∨ ψ$, on tire $ψ$ ». Dans un système où $→$ est primitif, au contraire, c'est $∨$ qu'on définit. Connaître le choix de départ est la première chose à faire avant de lire une preuve.",
@@ -318,6 +425,122 @@ export const axiomatique: Chapitre = {
           b: "ex",
           titre: "des axiomes de Russell et Whitehead",
           t: "Voici trois instances. $q ∨ r → r ∨ q$ est une instance de Perm ($φ$ est $q$, $ψ$ est $r$). $q → p ∨ q$ en est une d'Add. $(p → q) ∨ (p → q) → (p → q)$ en est une de Taut. Chaque schéma est une tautologie évidente prise séparément ; leur intérêt est de former, ensemble, un système suffisant.",
+        },
+      ],
+    },
+    {
+      id: "autres-preuves",
+      titre: "Des preuves dans les autres systèmes",
+      blocs: [
+        {
+          b: "p",
+          t: "Les cartes de la section précédente donnent les axiomes ; voici des preuves, pour sentir la différence de style. Elles se contrôlent ligne par ligne : chaque ligne est un axiome, ou le modus ponens appliqué à deux lignes précédentes.",
+        },
+        {
+          b: "h",
+          t: "$φ → φ$ chez Łukasiewicz (1929), en cinq lignes",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "$φ → (¬φ → φ)$ — axiome 2, avec $ψ$ remplacée par $φ$.",
+            "$(φ → (¬φ → φ)) → (((¬φ → φ) → φ) → (φ → φ))$ — axiome 1, avec $ψ$ remplacée par $¬φ → φ$ et $χ$ par $φ$.",
+            "$((¬φ → φ) → φ) → (φ → φ)$ — MP 1, 2.",
+            "$(¬φ → φ) → φ$ — axiome 3 (Clavius).",
+            "$φ → φ$ — MP 4, 3.",
+          ],
+        },
+        {
+          b: "p",
+          t: "La preuve est aussi courte que celle de la section « Écrire des démonstrations », mais elle emploie d'autres axiomes : ici ce sont l'*ex falso* et le principe de Clavius qui font le travail, et l'axiome de distribution n'existe pas.",
+        },
+        {
+          b: "h",
+          t: "Chez Russell et Whitehead",
+        },
+        {
+          b: "p",
+          t: "Rappelle-toi que $φ → ψ$ y abrège $¬φ ∨ ψ$. L'astuce de presque toutes les preuves est de remplacer, dans l'axiome Sum, la lettre de tête par une négation, pour que la formule obtenue se lise comme une implication. Les preuves ci-dessous sont écrites pour des lettres $p$, $q$, $r$ ; comme les axiomes sont des schémas, elles valent pour toutes formules.",
+        },
+        {
+          b: "thm",
+          nom: "le syllogisme hypothétique chez Russell et Whitehead",
+          t: "$⊢ (q → r) → ((p → q) → (p → r))$, puis $⊢ (p → q) → ((q → r) → (p → r))$.",
+          preuve: [
+            "(1) $(q → r) → ((¬p ∨ q) → (¬p ∨ r))$ est une instance de Sum (la lettre de tête est $¬p$). Or $¬p ∨ q$ est, par définition, $p → q$, et $¬p ∨ r$ est $p → r$ : la ligne (1) est exactement la première formule. Une seule ligne, sans modus ponens.",
+            "(2) Pour la seconde, Assoc, $φ ∨ (ψ ∨ χ) → ψ ∨ (φ ∨ χ)$, avec $¬(q → r)$, $¬(p → q)$ et $p → r$ à la place de $φ$, $ψ$ et $χ$, donne la **permutation des prémisses** : $((q → r) → ((p → q) → (p → r))) → ((p → q) → ((q → r) → (p → r)))$. (3) MP 1, 2 donne la seconde formule. ∎",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "loi d'identité et tiers exclu : une seule preuve",
+          t: "$⊢ p → p$, c'est-à-dire $⊢ ¬p ∨ p$.",
+          preuve: [
+            "(1) $((p ∨ p) → p) → ((¬p ∨ (p ∨ p)) → (¬p ∨ p))$ — Sum, avec $¬p$ en tête de disjonction.",
+            "(2) $(p ∨ p) → p$ — Taut. (3) $(¬p ∨ (p ∨ p)) → (¬p ∨ p)$ — MP 2, 1.",
+            "(4) $p → (p ∨ p)$, c'est-à-dire $¬p ∨ (p ∨ p)$ — Add. (5) $¬p ∨ p$ — MP 4, 3. ∎",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Dans ce système, démontrer la loi d'identité $p → p$ et démontrer le tiers exclu $¬p ∨ p$ (ou $p ∨ ¬p$, par Perm), c'est **la même chose écrite de deux façons**, puisque la flèche n'est qu'une abréviation. Reprendre toutes les sous-preuves au lieu de citer le syllogisme donne la version à dix lignes qu'on trouve dans certains manuels.",
+        },
+        {
+          b: "thm",
+          nom: "les trois axiomes de Łukasiewicz (1929) sont des théorèmes de Russell et Whitehead",
+          t: "Le syllogisme hypothétique $(p → q) → ((q → r) → (p → r))$, l'*ex falso* $p → (¬p → q)$ et le principe de Clavius $(¬p → p) → p$ sont démontrables chez Russell et Whitehead.",
+          preuve: [
+            "**Syllogisme** : c'est le résultat du premier théorème.",
+            "***Ex falso*** : (1) $¬p ∨ ¬¬p$, c'est-à-dire $p → ¬¬p$ : la loi d'identité pour la formule $¬p$ donne $¬¬p ∨ ¬p$, et Perm la retourne. (2) $¬¬p → (q ∨ ¬¬p)$ — Add ; (3) $(q ∨ ¬¬p) → (¬¬p ∨ q)$ — Perm ; (4) $¬¬p → (¬¬p ∨ q)$ — le syllogisme appliqué à (2) et à (3). (5) Sum, avec $¬p$ en tête : $(¬¬p → (¬¬p ∨ q)) → ((¬p ∨ ¬¬p) → (¬p ∨ (¬¬p ∨ q)))$. Deux modus ponens, avec (4) puis (1), donnent $¬p ∨ (¬¬p ∨ q)$, c'est-à-dire $p → (¬p → q)$.",
+            "**Clavius** : voir l'exemple suivant.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "le principe de Clavius chez Russell et Whitehead",
+          t: [
+            "But : $(¬p → p) → p$. Notons $H$ la formule $¬p → p$, $T$ la formule $p ∨ ¬p$ et $P$ la formule $(p ∨ ¬p) → (p ∨ p)$. On emploie, comme lemmes, le syllogisme (sous ses deux formes, notées Syl), le tiers exclu et Perm.",
+            "(1) $H → P$ — Sum, avec $p$ en tête de disjonction. (2) $(p ∨ p) → p$ — Taut. (3) $((p ∨ p) → p) → (P → ((p ∨ ¬p) → p))$ — Syl, forme $(q → r) → ((p → q) → (p → r))$. (4) $P → ((p ∨ ¬p) → p)$ — MP 2, 3. (5) $H → ((p ∨ ¬p) → p)$ — enchaînement de (1) et (4) par Syl (deux modus ponens).",
+            "(6) $¬p ∨ p$ — tiers exclu. (7) $(¬p ∨ p) → (p ∨ ¬p)$ — Perm. (8) $T$ — MP 6, 7.",
+            "(9) $(H → (T → p)) → (T → (H → p))$ — Assoc, qu'on lit avec $¬H$, $¬T$ et $p$. (10) $T → (H → p)$ — MP 5, 9. (11) $H → p$ — MP 8, 10, c'est-à-dire $(¬p → p) → p$.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Ainsi les trois axiomes de Łukasiewicz sont des théorèmes du système de Russell et Whitehead : celui-ci est **au moins aussi fort** que celui de Łukasiewicz (dans le langage de $¬$ et de $→$). Retiens la règle de comparaison : un système est au plus aussi fort qu'un autre quand ses axiomes sont des théorèmes de l'autre ; deux systèmes dont les axiomes sont théorèmes l'un de l'autre sont équivalents.",
+        },
+        {
+          b: "h",
+          t: "Un axiome par règle : la commutativité de $∧$",
+        },
+        {
+          b: "p",
+          t: "Dans un système où chaque connecteur a ses propres axiomes, comme celui de la carte « Un axiome pour chaque règle » ci-dessus, la commutativité de la conjonction se démontre en cinq lignes, par une instance du troisième axiome de $∧$ avec $φ$ remplacée par $p ∧ q$, $ψ$ par $q$ et $χ$ par $p$.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "$((p ∧ q) → q) → (((p ∧ q) → p) → ((p ∧ q) → (q ∧ p)))$ — axiome d'introduction de $∧$.",
+            "$(p ∧ q) → q$ — axiome d'élimination.",
+            "$((p ∧ q) → p) → ((p ∧ q) → (q ∧ p))$ — MP 2, 1.",
+            "$(p ∧ q) → p$ — axiome d'élimination.",
+            "$(p ∧ q) → (q ∧ p)$ — MP 4, 3.",
+          ],
+        },
+        {
+          b: "preuve",
+          premisses: [],
+          conclusion: "(p ∧ q) → (q ∧ p)",
+          lignes: [
+            ["p ∧ q", 1, "hyp"],
+            ["q", 1, "etE", 1],
+            ["p", 1, "etE", 1],
+            ["q ∧ p", 1, "etI", 2, 3],
+            ["(p ∧ q) → (q ∧ p)", 0, "impI", { de: 1, a: 4 }],
+          ],
+          legende: "La même loi en déduction naturelle : on suppose $p ∧ q$, on en tire $q$ puis $p$, on rassemble, et $→$I décharge l'hypothèse. Chaque ligne est un geste que ferait un mathématicien ; la version axiomatique demande de deviner l'instance du troisième axiome.",
         },
       ],
     },
@@ -459,6 +682,24 @@ export const axiomatique: Chapitre = {
       pourquoi: "Deux instances d'A1, une d'A2 et deux modus ponens : cinq lignes.",
     },
     {
+      id: "a34",
+      niveau: 1,
+      notions: ["mp"],
+      type: "vraifaux",
+      affirmation: "Dans le modus ponens, la prémisse majeure est l'antécédent $φ$ et la prémisse mineure est l'implication $φ → ψ$.",
+      juste: false,
+      pourquoi: "C'est l'inverse : la **majeure** est l'implication $φ → ψ$, la **mineure** est son antécédent $φ$.",
+    },
+    {
+      id: "a35",
+      niveau: 1,
+      notions: ["theoreme-application"],
+      type: "vraifaux",
+      affirmation: "Une conclusion tirée à la fois des axiomes de la géométrie et de longueurs mesurées sur le terrain est un théorème de géométrie.",
+      juste: false,
+      pourquoi: "Un théorème se dérive des seuls axiomes. Ici, la conclusion dépend aussi de données de fait : c'est une application, un énoncé sur le monde, vrai si les mesures le sont.",
+    },
+    {
       id: "a3",
       niveau: 2,
       notions: ["schemas", "lukasiewicz"],
@@ -595,6 +836,71 @@ export const axiomatique: Chapitre = {
       premisses: ["p → q", "p"],
       conclusion: "q",
       consigne: "La règle du modus ponens conserve-t-elle la vérité ? C'est ce que demande la correction.",
+    },
+    {
+      id: "a36",
+      niveau: 2,
+      notions: ["theoreme-application", "systeme-formel"],
+      type: "qcm",
+      question: "Quelle écriture affirme que $φ$ est un **théorème** du système, démontrable sans aucune hypothèse ?",
+      options: [
+        { t: "$⊢ φ$", juste: true, pourquoi: "L'ensemble d'hypothèses est vide : $φ$ se dérive des seuls axiomes." },
+        { t: "$Γ ⊢ φ$, avec $Γ$ non vide", pourquoi: "Ici $φ$ est dérivée à partir de données $Γ$ : c'est une application, qui ne dit rien de $φ$ seule." },
+        { t: "$Γ ⊨ φ$", pourquoi: "Le signe $⊨$ est sémantique : il parle de la vérité sous les valuations, non de démonstration." },
+      ],
+    },
+    {
+      id: "a37",
+      niveau: 2,
+      notions: ["substitution"],
+      type: "qcm",
+      question: "Dans un système à axiomes en lettres et à règle de substitution, pourquoi interdit-on de substituer dans une hypothèse ?",
+      options: [
+        { t: "De l'hypothèse $p$, substituer $q$ à $p$ donnerait $q$, et l'on « démontrerait » $p ⊢ q$, ce qui est faux", juste: true, pourquoi: "La substitution conserve la validité d'une tautologie, pas la vérité d'une hypothèse : la correction serait perdue." },
+        { t: "Parce que les hypothèses ne contiennent jamais de lettres", pourquoi: "Elles en contiennent : $p$ est une lettre, et c'est précisément le cas problématique." },
+        { t: "Parce que la substitution n'est pas uniforme", pourquoi: "La substitution est uniforme par définition ; le problème n'est pas l'uniformité mais l'application à une hypothèse." },
+      ],
+    },
+    {
+      id: "a41",
+      niveau: 2,
+      notions: ["autres-systemes", "rw-preuves"],
+      type: "hilbert",
+      systeme: "russell-whitehead",
+      but: "r ∨ q → r ∨ (p ∨ q)",
+      consigne: "Chez Russell et Whitehead : une instance d'Add, une instance de Sum, un modus ponens.",
+      indice: "Add donne $q → p ∨ q$ ; Sum, avec $r$ en tête de disjonction, transporte cette implication sous une disjonction avec $r$.",
+      solution: [
+        { formule: "q → p ∨ q", justif: "Add" },
+        { formule: "(q → p ∨ q) → (r ∨ q → r ∨ (p ∨ q))", justif: "Sum" },
+        { formule: "r ∨ q → r ∨ (p ∨ q)", justif: "MP 1, 2" },
+      ],
+    },
+    {
+      id: "a48",
+      niveau: 2,
+      notions: ["modus-tollens"],
+      type: "deduction",
+      premisses: ["p → q", "¬q"],
+      conclusion: "¬p",
+      consigne: "Le modus tollens n'est pas une règle primitive : établis-le par déduction naturelle.",
+      solution: [
+        ["p → q", 0, "hyp"],
+        ["¬q", 0, "hyp"],
+        ["p", 1, "hyp"],
+        ["q", 1, "impE", 1, 3],
+        ["⊥", 1, "nonE", 4, 2],
+        ["¬p", 0, "nonI", { de: 3, a: 5 }],
+      ],
+    },
+    {
+      id: "a52",
+      niveau: 2,
+      notions: ["corr-compl", "deduction"],
+      type: "validite",
+      premisses: ["¬p ∨ q", "¬p → r", "q → r"],
+      conclusion: "r",
+      consigne: "Sémantique : montre que $¬p ∨ q$, $¬p → r$, $q → r$ ont pour conséquence $r$ (écris « valide »).",
     },
     {
       id: "a6",
@@ -739,6 +1045,100 @@ export const axiomatique: Chapitre = {
       consigne: "Peut-on prendre cette règle (de $φ → ψ$ et $ψ$, tirer $φ$) en plus du modus ponens sans perdre la correction ?",
     },
     {
+      id: "a38",
+      niveau: 3,
+      notions: ["substitution"],
+      type: "vraifaux",
+      affirmation: "Avec des schémas d'axiomes et le modus ponens, une règle de substitution reste indispensable.",
+      juste: false,
+      pourquoi: "Les schémas contiennent déjà toutes les instances ; la substitution est redondante, et c'est ce qui évite le piège de la substitution dans les hypothèses.",
+    },
+    {
+      id: "a39",
+      niveau: 3,
+      notions: ["finitude"],
+      type: "vraifaux",
+      affirmation: "Si $Γ$ est un ensemble infini de formules et si $Γ ⊢ φ$, alors une partie finie de $Γ$ suffit déjà pour dériver $φ$.",
+      juste: true,
+      pourquoi: "Une dérivation est une suite finie de lignes : elle cite un nombre fini d'hypothèses, et ces hypothèses forment la partie finie cherchée.",
+    },
+    {
+      id: "a42",
+      niveau: 3,
+      notions: ["autres-systemes"],
+      type: "qcm",
+      question: "Quel est le troisième axiome de Łukasiewicz dans sa forme originale de 1929 ?",
+      options: [
+        { t: "$(¬φ → φ) → φ$ (principe de Clavius)", juste: true, pourquoi: "Avec $(φ → ψ) → ((ψ → χ) → (φ → χ))$ et $φ → (¬φ → ψ)$, ce sont les trois formules publiées par Łukasiewicz, en notation polonaise *CCNppp* pour la dernière." },
+        { t: "$(¬φ → ¬ψ) → (ψ → φ)$", pourquoi: "C'est l'A3 des manuels, celui du système de la section précédente ; Łukasiewicz ne l'a pas publié ainsi." },
+        { t: "$(φ → (ψ → χ)) → ((φ → ψ) → (φ → χ))$", pourquoi: "C'est la distribution A2 du système de Frege et de Mendelson : elle n'existe pas dans la forme originale de Łukasiewicz." },
+      ],
+    },
+    {
+      id: "a43",
+      niveau: 3,
+      notions: ["autres-systemes"],
+      type: "vraifaux",
+      affirmation: "L'axiome A11 du système à onze schémas, $¬φ → ((φ ∨ ψ) → ψ)$, est le syllogisme disjonctif sous forme d'axiome.",
+      juste: true,
+      pourquoi: "De $¬φ$ et de $φ ∨ ψ$, deux modus ponens donnent $ψ$ : c'est le syllogisme disjonctif, qui tient lieu d'élimination de $∨$.",
+    },
+    {
+      id: "a44",
+      niveau: 3,
+      notions: ["autres-systemes", "corr-compl"],
+      type: "statut",
+      formule: "(¬p → p) → p",
+      consigne: "Le principe de Clavius est-il une tautologie ? Il doit l'être, puisque c'est un axiome de Łukasiewicz (1929).",
+    },
+    {
+      id: "a45",
+      niveau: 3,
+      notions: ["autres-systemes", "corr-compl"],
+      type: "statut",
+      formule: "p → (¬p → q)",
+      consigne: "Le deuxième axiome de Łukasiewicz (1929), l'*ex falso*, est-il une tautologie ?",
+    },
+    {
+      id: "a46",
+      niveau: 3,
+      notions: ["rw-preuves", "connecteurs-definis"],
+      type: "qcm",
+      question: "Chez Russell et Whitehead, de quelle implication $¬p ∨ p$ est-elle l'abréviation ?",
+      options: [
+        { t: "$p → p$", juste: true, pourquoi: "$φ → ψ$ abrège $¬φ ∨ ψ$ ; avec $φ$ et $ψ$ égales à $p$, on obtient $¬p ∨ p$." },
+        { t: "$¬p → p$", pourquoi: "$¬p → p$ abrégerait $¬¬p ∨ p$, qui est une autre formule." },
+        { t: "$p → ¬p$", pourquoi: "$p → ¬p$ abrège $¬p ∨ ¬p$, qui n'est pas le tiers exclu." },
+      ],
+    },
+    {
+      id: "a49",
+      niveau: 3,
+      notions: ["modus-tollens"],
+      type: "vraifaux",
+      affirmation: "Un système formel qui veut démontrer toutes les lois logiques doit prendre le modus tollens comme règle primitive, à côté du modus ponens.",
+      juste: false,
+      pourquoi: "Le modus tollens est dérivable du modus ponens et des axiomes (par la contraposition). On ne retient dans un système que des règles indépendantes, pour limiter les cas de la métathéorie.",
+    },
+    {
+      id: "a50",
+      niveau: 3,
+      notions: ["arbre-preuve"],
+      type: "nombre",
+      question: "On dérive ${φ → ψ, ψ → χ} ⊢ φ → χ$ avec A1, A2 et le modus ponens. Combien de feuilles (hypothèses et instances d'axiomes) l'arbre de la preuve compte-t-il ?",
+      reponse: 4,
+      pourquoi: "Deux hypothèses ($φ → ψ$ et $ψ → χ$), une instance d'A1 et une instance d'A2 : quatre feuilles.",
+    },
+    {
+      id: "a51",
+      niveau: 3,
+      notions: ["arbre-preuve"],
+      type: "nombre",
+      question: "Dans l'arbre de cette même dérivation, combien de nœuds internes (modus ponens) y a-t-il ?",
+      reponse: 3,
+      pourquoi: "Chaque nœud interne est un modus ponens, qui réunit deux fils. Avec quatre feuilles, il en faut trois pour tout rassembler : 4 − 1 = 3, ce qui donne les sept lignes de la dérivation (quatre feuilles et trois modus ponens).",
+    },
+    {
       id: "a9",
       niveau: 4,
       notions: ["demonstration", "mp", "derives"],
@@ -786,6 +1186,46 @@ export const axiomatique: Chapitre = {
       affirmation: "Si on retire l'axiome A3 du système de Łukasiewicz, on obtient encore un système complet pour la logique classique.",
       juste: false,
       pourquoi: "Sans A3, les axiomes A1 et A2 avec le modus ponens ne démontrent que le fragment implicatif intuitionniste ; par exemple la loi de Peirce $((p → q) → p) → p$, tautologie classique, n'est plus démontrable.",
+    },
+    {
+      id: "a40",
+      niveau: 4,
+      notions: ["finitude", "corr-compl"],
+      type: "qcm",
+      question: "Que donnent ensemble la finitude de $⊢$, la correction et la complétude ?",
+      options: [
+        { t: "La compacité : si $Γ ⊨ φ$, une partie finie de $Γ$ suffit pour que $φ$ en soit conséquence", juste: true, pourquoi: "$Γ ⊨ φ$ donne $Γ ⊢ φ$ (complétude), puis $Γ₀ ⊢ φ$ pour une partie finie (finitude), puis $Γ₀ ⊨ φ$ (correction)." },
+        { t: "La décidabilité de $⊢$ par table de vérité", pourquoi: "La décidabilité vient de ce que $⊢$ et $⊨$ coïncident et que $⊨$ se teste par table ; elle ne passe pas par la finitude." },
+        { t: "L'indépendance des trois axiomes", pourquoi: "L'indépendance des axiomes est un résultat distinct, qui se prouve par des matrices à plusieurs valeurs." },
+      ],
+    },
+    {
+      id: "a47",
+      niveau: 4,
+      notions: ["rw-preuves"],
+      type: "vraifaux",
+      affirmation: "Chez Russell et Whitehead, démontrer la loi d'identité et démontrer le tiers exclu, c'est démontrer deux théorèmes différents, qui demandent deux preuves.",
+      juste: false,
+      pourquoi: "La flèche abrège $¬φ ∨ ψ$ : la loi d'identité $p → p$ **est** la formule $¬p ∨ p$, c'est-à-dire le tiers exclu. Une seule preuve, deux écritures.",
+    },
+    {
+      id: "a53",
+      niveau: 4,
+      notions: ["corr-compl", "deduction"],
+      type: "deduction",
+      premisses: ["¬p ∨ q", "¬p → r", "q → r"],
+      conclusion: "r",
+      consigne: "Syntaxe : le même énoncé que l'exercice précédent, mais démontré. Leur accord est exactement ce que garantissent la correction ($⊢$ entraîne $⊨$) et la complétude ($⊨$ entraîne $⊢$).",
+      solution: [
+        ["¬p ∨ q", 0, "hyp"],
+        ["¬p → r", 0, "hyp"],
+        ["q → r", 0, "hyp"],
+        ["¬p", 1, "hyp"],
+        ["r", 1, "impE", 2, 4],
+        ["q", 1, "hyp"],
+        ["r", 1, "impE", 3, 6],
+        ["r", 0, "ouE", 1, { de: 4, a: 5 }, { de: 6, a: 7 }],
+      ],
     },
     {
       id: "a10",

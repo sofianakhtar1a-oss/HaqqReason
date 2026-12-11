@@ -53,6 +53,9 @@ export const systemes: Chapitre = {
     { id: "b-brouwer", nom: "Le système B et l'axiome de Brouwer" },
     { id: "extensions", nom: "Au-delà : S4.2, S4.3, Grz, GL" },
     { id: "meme-boite", nom: "Un même □ dans K, T, S4, S5 : ce qui change est la relation et les axiomes" },
+    { id: "noms-systemes", nom: "D'où viennent les noms des systèmes, variantes de nom, système en indice (⊢_K, ⊢_T…)" },
+    { id: "s5-godel", nom: "Les axiomatisations de Gödel de S5" },
+    { id: "degre-un", nom: "Les thèses de profondeur modale 0 ou 1 sont les mêmes de S0.5 à S5" },
   ],
   sections: [
     {
@@ -61,7 +64,7 @@ export const systemes: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Le chapitre « Axiomes et propriétés des cadres » a isolé cinq axiomes : T, D, B, 4, 5. Ajoutés à K, ils engendrent des **systèmes**. Chacun est la plus petite logique normale qui contient K et les axiomes choisis. Le nom d'un système s'écrit en juxtaposant K et les lettres de ses axiomes : **KD45** est K plus D, 4, 5 ; **K4** est K plus 4. Pour les plus célèbres, on garde des noms historiques : S4 et S5 viennent de C. I. Lewis (voir le chapitre « Des mégariques à Kripke »), B de Brouwer, T de Feys (1937) et M de von Wright (1951), qui désignent le même système.",
+          t: "Le chapitre « Axiomes et propriétés des cadres » a isolé cinq axiomes : T, D, B, 4, 5. Ajoutés à K, ils engendrent des **systèmes**. Chacun est la plus petite logique normale qui contient K et les axiomes choisis. Le nom d'un système s'écrit en juxtaposant K et les lettres de ses axiomes : **KD45** est K plus D, 4, 5 ; **K4** est K plus 4. Pour les plus célèbres, on garde des noms historiques : S4 et S5 viennent de C. I. Lewis (voir le chapitre « Des mégariques à Kripke »), B de Brouwer, T de Feys (1937) et M de von Wright (1951), qui désignent le même système. D vient de « déontique », et K de Kripke (c'est Lemmon qui lui a donné ce nom). Gödel (1932) axiomatise S4 avec $□$ pour seul primitif : en retirant son axiome 4 on obtient T, en retirant T et 4 on obtient K (voir « Des mégariques à Kripke »).",
         },
         {
           b: "rem",
@@ -99,7 +102,12 @@ export const systemes: Chapitre = {
         },
         {
           b: "rem",
-          t: "Une remarque de prudence sur les noms. « B » désigne ici le système de Brouwer, qui contient T ; certains auteurs notent **KB** le système sans T, et gardent « B » pour l'axiome. De même, « D » est tantôt l'axiome, tantôt le système KD. Dans ce cours, quand on parle du système B, on sous-entend T.",
+          t: "Une remarque de prudence sur les noms. « B » désigne ici le système de Brouwer, qui contient T ; certains auteurs notent **KB** le système sans T, et gardent « B » pour l'axiome. De même, « D » est tantôt l'axiome, tantôt le système KD. Dans ce cours, quand on parle du système B, on sous-entend T. Les noms ne sont d'ailleurs fixés qu'à peu près : selon Jean Porte, des ouvrages des années 1960, dont celui de Hughes et Cresswell (1968), employaient la lettre K pour un système qui diffère du K actuel. Vérifie toujours, dans un texte, quel système il appelle K, T, B, D, S4.2.",
+        },
+        {
+          b: "rem",
+          titre: "écrire le système en indice",
+          t: "On indique le système en indice du symbole : *Γ ⊢_K φ*, *Γ ⊢_T φ*, *Γ ⊢_{S4} φ*, *Γ ⊢_{S5} φ*, et de même *⊨_K*, *⊨_T*, *⊨_{S4}*, *⊨_{S5}* pour la conséquence sémantique dans la classe de cadres du système (voir « La sémantique de Kripke »). Les indices évitent de confondre ce qui se prouve dans un système et dans un autre : *□p ⊢_T p*, mais *□p ⊬_K p*, et *Γ ⊢_K φ* entraîne toujours *Γ ⊢_T φ*, puisque K est contenu dans T.",
         },
       ],
     },
@@ -280,6 +288,14 @@ export const systemes: Chapitre = {
           t: "Pour 4, $□p → □□p$ : la forme duale de 5 est $◇□p → □p$ (on remplace $p$ par $¬p$ dans 5, on contrapose et l'on dualise). De B (déjà dérivé) appliqué à $□p$, $□p → □◇□p$. Par la forme duale de 5 et la monotonie de $□$, $□◇□p → □□p$. Donc $□p → □□p$.",
         },
         {
+          b: "rem",
+          titre: "les axiomatisations de Gödel",
+          t: [
+            "Gödel présente S5 comme S4 plus un seul axiome : $◇□φ → □φ$ (la forme duale de 5), ou, sous une forme qui rend les postulats indépendants, $□◇□φ → □φ$. L'équivalence de ces présentations (S4 plus B, T plus 5, S4 plus l'une de ces deux formules) est un résultat classique de dérivation. Sur un cadre réflexif et transitif, chacune de ces deux formules est valide exactement quand le cadre est symétrique, donc d'équivalence.",
+            "Un piège : $□◇φ → ◇φ$, que l'on prend parfois pour cet axiome, n'est que T appliqué à la formule $◇φ$. Ajoutée à S4, elle ne change rien.",
+          ],
+        },
+        {
           b: "h",
           t: "Les mondes tous accessibles",
         },
@@ -317,6 +333,20 @@ export const systemes: Chapitre = {
         {
           b: "rem",
           t: "Une conséquence : dans S5, toute formule est équivalente à une formule de **profondeur modale au plus 1**, où aucun opérateur modal n'est dans la portée d'un autre. Les modalités itérées s'éliminent de l'intérieur vers l'extérieur grâce aux réductions ci-dessus et aux règles de remplacement des équivalents. C'est l'une des raisons pour lesquelles S5 est le système le plus facile à décider (chapitre « Correction, complétude, décidabilité »).",
+        },
+        {
+          b: "thm",
+          nom: "les thèses de profondeur 0 ou 1 sont les mêmes, de S0.5 à S5 (Porte)",
+          t: [
+            "Dans tout système compris entre S0.5 et S5, en particulier T, B, S4 et S5, les thèses de profondeur modale au plus 1 sont les mêmes. Les différences entre ces systèmes ne se voient donc qu'à partir de l'itération des modalités : $□p → □□p$ est une thèse de S4 mais pas de T. Exemples de thèses de profondeur 1 communes : $□p → p$, $◇p ↔ ¬□¬p$, $□(p ∧ q) → □p$.",
+            "Le théorème ne vaut pas pour K, ni pour les systèmes les plus faibles de Porte : $□p → p$, de profondeur 1, n'est pas une thèse de K.",
+          ],
+          preuve: "Pour T, B, S4 et S5, voici pourquoi. Une formule de profondeur au plus 1 ne regarde, depuis un monde $w$, que les valeurs des variables en $w$ et l'ensemble des « types » (valeurs des variables) de ses successeurs. Si elle est fausse en $w$ dans un modèle réflexif, on construit un modèle universel avec un monde pour $w$ et un monde pour chaque type de successeur : elle y est encore fausse. Une thèse de profondeur au plus 1 de S5 est donc valide sur tous les cadres réflexifs, c'est-à-dire dans T. Comme T est contenu dans B, S4 et S5, les quatre systèmes ont les mêmes thèses de profondeur au plus 1. Que ces thèses soient déjà démontrables dans S0.5 est un résultat de Porte, dont la preuve n'est pas donnée ici.",
+        },
+        {
+          b: "rem",
+          titre: "à quoi sert-il de travailler dans S5 ?",
+          t: "Si l'on peine à donner un sens à des formules comme $□□p$ ou $□◇p$, on peut se placer dans S5 : elles s'y ramènent à $□p$ ou à $◇p$. On ne gagne pas pour autant de nouvelles thèses « faciles à interpréter » (de profondeur 0 ou 1), puisque ces thèses sont déjà les mêmes dans S0.5, T, S4 et S5.",
         },
         {
           b: "retenir",
@@ -371,6 +401,11 @@ export const systemes: Chapitre = {
             { titre: "Grz", t: "S4 plus l'axiome de Grzegorczyk $□(□(p → □p) → p) → p$. Cadres qui sont des ordres partiels (réflexifs, transitifs, antisymétriques) sans chaîne ascendante infinie stricte. Grz est liée à GL par la traduction qui remplace $□p$ par $p ∧ □p$ : elle exprime « vrai et démontrable »." },
             { titre: "GL", t: "K plus l'axiome de Löb $□(□p → p) → □p$ (on en tire 4). Cadres transitifs sans chaîne ascendante infinie, donc irréflexifs. C'est la logique de la prouvabilité dans l'arithmétique de Peano (Solovay, 1976)." },
           ],
+        },
+        {
+          b: "histoire",
+          titre: "avant Kripke : les matrices",
+          t: "Avant la sémantique de Kripke, on prouvait qu'une formule n'est pas démontrable dans un système modal en construisant une **matrice** finie (une algèbre de valeurs de vérité) qui valide les axiomes du système et falsifie la formule. C'est ainsi que Prior, puis Dummett et Lemmon (« Modal Logics between S4 and S5 », 1959), ont caractérisé le système de Diodore, S4.3 : plus fort que S4, plus faible que S5, complet pour les préordres totaux, c'est-à-dire pour le temps linéaire.",
         },
         {
           b: "p",
@@ -529,6 +564,33 @@ export const systemes: Chapitre = {
       affirmation: "Dans S5, le symbole $□$ a une autre clause de vérité que dans K : il signifie « vrai dans tous les mondes » et non « vrai dans tous les mondes accessibles ».",
       juste: false,
       pourquoi: "La clause est la même partout : tous les mondes **accessibles**. Dans S5 la relation est une équivalence ; sur chaque classe d'équivalence, « tous les accessibles » revient à « tous les mondes de la classe ». Le sens de $□$ ne change pas, la forme de $R$ si."
+    },
+    {
+      id: "s50",
+      niveau: 2,
+      notions: ["noms-systemes"],
+      type: "vraifaux",
+      affirmation: "Si *Γ ⊢_K φ*, alors *Γ ⊢_T φ*.",
+      juste: true,
+      pourquoi: "T est K plus l'axiome $□p → p$ : tout ce qui se démontre dans K se démontre dans T. La réciproque est fausse : *□p ⊢_T p* mais *□p ⊬_K p*.",
+    },
+    {
+      id: "s51",
+      niveau: 2,
+      notions: ["s5-godel"],
+      type: "valide-modal",
+      formule: "□◇p → ◇p",
+      systeme: "T",
+      consigne: "On croit parfois que $□◇φ → ◇φ$ est l'axiome qui transforme S4 en S5. Cette formule est-elle valide dans T ? Que faut-il en conclure ?",
+    },
+    {
+      id: "s52",
+      niveau: 2,
+      notions: ["degre-un"],
+      type: "vraifaux",
+      affirmation: "Toute thèse de S5 de profondeur modale au plus 1 est aussi une thèse de T.",
+      juste: true,
+      pourquoi: "C'est le théorème de Porte (de S0.5 à S5, mêmes thèses de profondeur 0 ou 1). Pour T et S5, l'argument est sémantique : une formule de profondeur 1 ne regarde que le type du monde et ceux de ses successeurs, ce qu'un cadre réflexif et un cadre universel décrivent de la même façon.",
     },
     {
       id: "s13",
@@ -719,6 +781,46 @@ export const systemes: Chapitre = {
           pourquoi: "K est la logique de tous les cadres de Kripke."
         }
       ]
+    },
+    {
+      id: "s53",
+      niveau: 3,
+      notions: ["s5-godel"],
+      type: "valide-modal",
+      formule: "□◇□p → □p",
+      systeme: "S4",
+      consigne: "Gödel donne une forme indépendante de l'axiome de S5 : $□◇□φ → □φ$. Cette formule est-elle une thèse de S4 ? Sinon, construis un contre-modèle.",
+    },
+    {
+      id: "s54",
+      niveau: 3,
+      notions: ["s5-godel", "degre-un"],
+      type: "valide-modal",
+      formule: "□◇□p → □p",
+      systeme: "S5",
+      consigne: "La même formule est-elle valide dans S5 ?",
+    },
+    {
+      id: "s55",
+      niveau: 3,
+      notions: ["degre-un"],
+      type: "valide-modal",
+      formule: "□p → p",
+      systeme: "K",
+      consigne: "Le théorème de Porte (mêmes thèses de profondeur 0 ou 1 entre S0.5 et S5) ne vaut pas pour K. Vérifie-le : cette formule de profondeur 1 est-elle valide dans K ?",
+    },
+    {
+      id: "s56",
+      niveau: 3,
+      notions: ["noms-systemes"],
+      type: "qcm",
+      question: "D'où vient la lettre D de l'axiome D et du système KD ?",
+      options: [
+        { t: "De « déontique » : c'est l'axiome qui rend la logique des normes cohérente (ce qui est obligatoire est permis).", juste: true, pourquoi: "En lecture déontique, $□p → ◇p$ dit que l'obligatoire est permis, donc qu'il n'y a pas de conflit de devoirs." },
+        { t: "De Diodore, qui l'aurait posé.", pourquoi: "Le système de Diodore est S4.3, non KD." },
+        { t: "De « distribution ».", pourquoi: "La distribution est l'axiome K." },
+        { t: "De Descartes.", pourquoi: "Aucun rapport." },
+      ],
     },
     {
       id: "s22",

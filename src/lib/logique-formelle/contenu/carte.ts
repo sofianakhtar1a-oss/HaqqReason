@@ -382,6 +382,7 @@ export const CARTE: LogiquePrevue[] = [
     chapitres: [
       c("menteur", "Le Menteur et ses variantes", "Le Menteur renforcé, les cycles, Curry, Yablo."),
       c("tradition", "Les solutions arabes et médiévales", "Al-Ṭūsī, al-Abharī, Dawānī, Buridan, Bradwardine."),
+      c("commentaires", "Le Menteur dans les commentaires arabes", "Les textes d'al-Baghdādī, al-Āmidī, Abharī, al-Ṭūsī, al-Taftāzānī, Dawānī, Dashtakī et des Moghols : arguments, objections et réponses."),
       c("tarski", "Tarski et la hiérarchie des langages", "La convention T et l'indéfinissabilité de la vérité."),
       c("kripke", "Kripke et la vérité partielle", "Points fixes et phrases fondées."),
       c("ensembles", "Les paradoxes des ensembles", "Russell, Cantor, Berry, Grelling, Richard."),

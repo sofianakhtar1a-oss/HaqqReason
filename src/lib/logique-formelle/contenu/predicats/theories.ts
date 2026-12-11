@@ -55,6 +55,8 @@ export const theories: Chapitre = {
     { id: "independance", nom: "Indépendance d'un axiome par un modèle" },
     { id: "definissabilite", nom: "Définissabilité dans une structure" },
     { id: "trois-equiv", nom: "Les trois ≡ : formules, α-équivalence, structures" },
+    { id: "ensembles", nom: "La théorie des ensembles : ∈, extensionnalité, Z, ZF, ZFC" },
+    { id: "arbre", nom: "Un exemple relationnel : l'arbre binaire" },
   ],
   sections: [
     {
@@ -103,6 +105,12 @@ export const theories: Chapitre = {
           ],
         },
         {
+          b: "thm",
+          nom: "incohérent si et seulement si T ⊢ ⊥",
+          t: "Une théorie $T$ est incohérente si et seulement si elle démontre l'absurde, $T ⊢ ⊥$.",
+          preuve: "Si $T ⊢ Q$ et $T ⊢ ¬Q$ pour un énoncé $Q$, la règle ¬E (une formule et sa négation) donne $⊥$. Réciproquement, si $T ⊢ ⊥$, la règle ⊥E (explosion) donne $T ⊢ Q$ pour tout énoncé $Q$, donc à la fois pour $Q$ et pour $¬Q$ : c'est la contradiction. Une théorie incohérente démontre tout ; cohérente, elle n'en démontre jamais aucune.",
+        },
+        {
           b: "ex",
           t: "L'ensemble {$∀x Fx$, $∃x ¬Fx$} est incohérent : il n'a pas de modèle, et il démontre n'importe quel énoncé, par exemple $∃x(Fx ∧ ¬Fx)$. À l'inverse, la théorie des groupes est cohérente, parce que (ℤ, +) en est un modèle.",
         },
@@ -143,6 +151,69 @@ export const theories: Chapitre = {
             "Par un isomorphisme h, la valeur d'un terme dans N est l'image de sa valeur dans M ; par récurrence sur la formule, M satisfait φ[a₁, …, aₖ] si et seulement si N satisfait φ[h(a₁), …, h(aₖ)]. Les quantificateurs passent parce que h est bijective. En particulier, M et N satisfont les mêmes énoncés.",
             "Contre-exemple pour la réciproque : (ℚ, <) et (ℝ, <) satisfont les mêmes énoncés (voir plus bas), mais ne sont pas isomorphes, puisque ℚ est dénombrable et ℝ non.",
           ],
+        },
+      ],
+    },
+    {
+      id: "ensembles",
+      titre: "Une théorie, la théorie des ensembles",
+      blocs: [
+        {
+          b: "p",
+          t: "Le langage de la théorie des ensembles est le plus pauvre qui soit : l'égalité et **un seul** symbole de prédicat binaire, $∈$ (« est élément de »). Le sens de $∈$ n'est fixé que par les axiomes qu'on lui impose. Le premier d'entre eux est l'**extensionnalité**, et nous donnons ici les trois premiers.",
+        },
+        {
+          b: "liste",
+          items: [
+            "**Extensionnalité** : $∀x∀y(∀z(z ∈ x ↔ z ∈ y) → x = y)$. Deux ensembles qui ont les mêmes éléments sont identiques ; l'implication inverse est une conséquence des lois de l'identité.",
+            "**Ensemble vide** : $∃x∀y ¬(y ∈ x)$. Il y a un ensemble sans élément ; avec l'extensionnalité, il est unique.",
+            "**Union** : $∀x∃u∀z(z ∈ u ↔ ∃y(y ∈ x ∧ z ∈ y))$. Si $x$ = {{1, 2}, {3}, {4, 5}}, l'ensemble $u$ est {1, 2, 3, 4, 5}.",
+          ],
+        },
+        {
+          b: "p",
+          t: "L'**inclusion** n'est pas un nouveau symbole : $x ⊆ y$ abrège $∀z(z ∈ x → z ∈ y)$ (certains auteurs notent ⊂). Définie ainsi, elle s'élimine toujours : chaque formule qui l'emploie se récrit avec $∈$ seul.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Z : Zermelo", t: "La liste de Zermelo (1908) comporte l'extensionnalité, les ensembles élémentaires (vide, singleton, paire), la séparation, les parties, la réunion, l'infini, et le **choix**. La convention moderne appelle Z cette liste **sans** le choix (le nom ZC désigne la liste de 1908)." },
+            { titre: "ZF : Zermelo-Fraenkel", t: "Fraenkel et Skolem (1922) y ajoutent le schéma de remplacement : l'image d'un ensemble par une fonction définissable est un ensemble. C'est un schéma d'axiomes, donc une infinité d'axiomes." },
+            { titre: "ZFC : avec le choix", t: "En ajoutant l'axiome du choix, on obtient ZFC, la théorie usuelle des mathématiciens. Le choix est indépendant de ZF, et l'hypothèse du continu est indépendante de ZFC : ce sont des énoncés qu'elles ne tranchent pas." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Il n'y a donc pas une axiomatique unique des ensembles : une même théorie peut avoir plusieurs axiomatisations, et deux axiomatisations ne démontrent pas les mêmes énoncés. Dans ZF, nombres, fonctions et couples sont tous codés par des ensembles : on gagne l'unité (une seule sorte de variable, une seule relation, $∈$) mais on perd l'intuition (on ne pense pas « l'entier 2 est l'ensemble {∅, {∅}} » en calculant).",
+        },
+      ],
+    },
+    {
+      id: "arbre",
+      titre: "Un exemple relationnel : l'arbre binaire",
+      blocs: [
+        {
+          b: "p",
+          t: "Voici une théorie en langage relationnel. La signature a une constante $r$ (la **racine**) et deux prédicats binaires $G$ et $D$ : $G(x, y)$ signifie « $y$ est le fils gauche de $x$ », $D(x, y)$ « $y$ est le fils droit de $x$ ». Une structure est la donnée d'un ensemble de sommets (fini ou infini), d'un sommet distingué $r$ et de deux relations $G$ et $D$ sur cet ensemble.",
+        },
+        {
+          b: "liste",
+          items: [
+            "**Au plus un fils de chaque côté** : $∀x∀y∀z(G(x, y) ∧ G(x, z) → y = z)$, et de même pour $D$.",
+            "**Deux fils différents** : $∀x∀y∀z(G(x, y) ∧ D(x, z) → y ≠ z)$.",
+            "**Un seul parent** : $∀x∀y∀z(G(x, z) ∧ G(y, z) → x = y)$, de même pour $D$, et $∀x∀y∀z(G(x, z) ∧ D(y, z) → x = y)$.",
+            "**La racine n'est le fils de personne** : $∀x ¬G(x, r)$ et $∀x ¬D(x, r)$.",
+            "**Zéro ou deux fils** : $∀x(∃y G(x, y) ↔ ∃z D(x, z))$.",
+            "**Axiome optionnel de connexité** : $∀y(y ≠ r → ∃x(G(x, y) ∨ D(x, y)))$, c'est-à-dire que tout sommet autre que la racine a un parent.",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Le dernier axiome permet de remonter de n'importe quel sommet jusqu'à la racine, donc que l'arbre soit d'un seul morceau, **à condition que l'arbre soit fini et sans cycle**. Dans un arbre infini, rien n'interdit de remonter indéfiniment sans jamais atteindre la racine : l'axiome ne suffit plus.",
+        },
+        {
+          b: "p",
+          t: "On ne peut pas exprimer « il n'y a pas de cycle » par un énoncé, ni par un nombre fini d'énoncés. Si un énoncé $φ$ le disait, on prendrait $¬φ$ (« il y a un cycle ») avec, pour chaque $n$, l'énoncé « il n'y a pas de cycle de longueur au plus $n$ » : toute partie finie a un modèle (un cycle de longueur N + 1, où N est la plus grande longueur interdite), donc, par la compacité (voir le chapitre « La compacité »), l'ensemble tout entier en a un. Mais un modèle où il y a un cycle, de longueur finie, ne peut avoir aucun cycle de longueur au plus $n$ pour tout $n$ : contradiction. On impose donc, pour chaque entier $n ≥ 1$ et chaque choix de $G$ ou $D$ à chaque pas, l'interdiction d'un cycle de cette longueur : pour $n = 1$, $∀x ¬G(x, x)$ ; pour $n = 2$, $∀x∀y ¬(G(x, y) ∧ D(y, x))$, etc. C'est un **schéma d'axiomes**, avec une phrase par longueur et par suite de choix.",
         },
       ],
     },
@@ -359,6 +430,11 @@ export const theories: Chapitre = {
           t: "Peano (1889), reprenant Dedekind (1888), a axiomatisé les entiers naturels ; leurs axiomes d'origine sont du **second ordre** (la récurrence y porte sur toutes les parties de ℕ). Sous sa forme du premier ordre, celle des logiciens du XXᵉ siècle, la signature compte la constante $0$, la fonction unaire $s$ (« successeur ») et les deux opérations binaires + et ×. L'idée est de ne retenir que des propriétés exprimées par des énoncés du premier ordre.",
         },
         {
+          b: "histoire",
+          titre: "l'arithmétique comme modèle de certitude",
+          t: "Dedekind (*Continuité et nombres irrationnels*, 1872 ; *Que sont et que doivent être les nombres ?*, 1888), Frege (*Les fondements de l'arithmétique*, 1884) et Peano (*Arithmetices principia*, 1889) font de l'arithmétique le nouveau paradigme de la rigueur, à la place de la géométrie d'Euclide. Contrairement à la géométrie, qui a éclaté en plusieurs théories également cohérentes, l'arithmétique n'a vu surgir aucune concurrente qui supplante l'arithmétique ordinaire : les modèles non standard de PA ci-dessous sont des modèles d'une même théorie, non des arithmétiques rivales.",
+        },
+        {
           b: "def",
           titre: "les axiomes de base",
           t: [
@@ -392,6 +468,10 @@ export const theories: Chapitre = {
         },
         {
           b: "rem",
+          t: "Certains auteurs écrivent (∀x, y) pour ∀x∀y : un seul quantificateur porte alors sur plusieurs variables. Ni cette écriture ni la lettre choisie ne changent les axiomes. Autre signature possible : au lieu de définir $x ≤ y$ par $∃z x + z = y$, on prend $<$ comme symbole de base et on lui donne deux axiomes, $∀x ¬(x < 0)$ (aucun entier n'est plus petit que 0) et $∀x∀y(x < s(y) ↔ (x < y ∨ x = y))$ (les entiers plus petits que le successeur de $y$ sont ceux plus petits que $y$, plus $y$ lui-même). Ces deux axiomes décrivent complètement $<$ sur les entiers standard.",
+        },
+        {
+          b: "rem",
           t: "L'arithmétique de **Robinson** (Q) garde les six axiomes de base et remplace le schéma par l'unique axiome $∀x(x ≠ 0 → ∃y x = s(y))$. Elle est finiment axiomatisable, assez forte pour que les théorèmes d'incomplétude s'y appliquent, mais trop faible pour démontrer, par exemple, que l'addition est commutative. L'**arithmétique de Presburger** (1929), qui ne garde que l'addition, est au contraire complète et décidable (la preuve passe par l'élimination des quantificateurs dans un langage enrichi de ≤ et des congruences).",
         },
         {
@@ -415,6 +495,10 @@ export const theories: Chapitre = {
         {
           b: "rem",
           t: "L'ensemble des énoncés vrais dans ℕ, Th(ℕ), est une théorie **complète** ; mais elle n'est pas axiomatisable de façon récursive, et PA, qui l'est, n'est pas complète (Gödel, 1931). Le second ordre, avec la récurrence pour **toute** partie, caractérise ℕ à isomorphisme près (Dedekind), au prix de la complétude et de la compacité (voir la logique du second ordre).",
+        },
+        {
+          b: "rem",
+          t: "Lecture épistémologique du premier théorème d'incomplétude : un système assez riche et cohérent ne démontre pas sa propre cohérence (second théorème), de sorte que l'arithmétique ne peut se garantir elle-même contre l'apparition future d'une contradiction. On invoque cet argument dans la crise des fondements pour souligner la faillibilité des mathématiques. Les énoncés sont précis : le premier théorème vaut pour toute théorie **cohérente, récursivement axiomatisable, qui contient un fragment d'arithmétique** (par exemple Q) ; « vrai » y veut dire « vrai dans le modèle standard » ; l'arithmétique de Presburger, sans multiplication, est complète. Ce qui échoue n'est donc pas la complétude seule, ni la cohérence seule, mais la conjonction complétude, cohérence, axiomatisation effective et arithmétique : on ne peut les avoir toutes à la fois.",
         },
       ],
     },
@@ -443,6 +527,10 @@ export const theories: Chapitre = {
             { titre: "Corps algébriquement clos de caractéristique fixée", t: "Complète (Tarski). Avec la caractéristique non fixée, elle ne l'est pas : « 1 + 1 = 0 » est indécidée." },
             { titre: "Peano, ZFC, groupes", t: "Incomplètes : Gödel pour les deux premières (si cohérentes), un contre-exemple direct pour les groupes." },
           ],
+        },
+        {
+          b: "p",
+          t: "Deux sortes d'incomplétude se mêlent souvent. Elle peut venir d'un **manque d'axiomes** : la théorie des groupes ne dit pas si le groupe est commutatif, celle des anneaux ou des corps ne fixe pas la caractéristique, celle des corps algébriquement clos, sans caractéristique fixée, laisse « 1 + 1 = 0 » indécidé ; en ajoutant des axiomes, on la complète. Ou bien elle est du type de **Gödel** : PA, ZF, ZFC et toute théorie cohérente, récursivement axiomatisable et assez riche restent incomplètes, quelque axiome qu'on y ajoute tant qu'elles demeurent effectives. Parmi les théories complètes : l'arithmétique de Presburger, les corps réels clos (Tarski), les corps algébriquement clos de caractéristique fixée (ACF₀, ACF_p) et les ordres denses sans extrémités.",
         },
         {
           b: "thm",
@@ -514,6 +602,18 @@ export const theories: Chapitre = {
           t: "Pendant plus de deux mille ans, on a cherché à démontrer le postulat des parallèles d'Euclide à partir des autres. Bolyai et Lobachevski (vers 1830) ont construit des géométries où il est faux ; Beltrami (1868), Klein et Poincaré en ont donné des **modèles** à l'intérieur de la géométrie euclidienne. Le postulat est donc **indépendant** des autres axiomes (Hilbert, 1899, en a donné un système d'axiomes complet, où cette indépendance se démontre précisément). Même méthode au XXᵉ siècle : l'axiome du choix est indépendant de ZF, et l'hypothèse du continu de ZFC. Gödel (1938) montre que l'un et l'autre sont cohérents avec la théorie des ensembles (par l'univers constructible) ; Cohen (1963) montre la cohérence de leur négation, par la méthode du « forcing ».",
         },
         {
+          b: "p",
+          t: "Le postulat dont il est question est la cinquième des **cinq demandes** d'Euclide : (1) mener une droite d'un point à un autre ; (2) prolonger continûment une droite finie ; (3) décrire un cercle de centre et de rayon quelconques ; (4) tous les angles droits sont égaux ; (5) si une droite qui en coupe deux autres fait des angles intérieurs du même côté dont la somme est inférieure à deux droits, ces deux droites, prolongées, se rencontrent de ce côté. Sous la forme que lui a donnée Playfair (1795), équivalente en présence des autres axiomes : par un point extérieur à une droite, il passe **une seule** parallèle à cette droite.",
+        },
+        {
+          b: "p",
+          t: "Renoncer à la cinquième demande sans toucher aux autres donne deux familles de géométries. En géométrie **hyperbolique**, il passe plusieurs parallèles par un point, et la somme des angles d'un triangle est inférieure à deux droits. En géométrie **elliptique**, il n'en passe aucune, et cette somme est supérieure à deux droits. Dans les deux cas l'espace est courbe, et la somme n'est plus égale à deux droits. Hobbes (*Léviathan*, 1651) tenait la géométrie pour la seule science que Dieu ait donnée aux hommes : la découverte des géométries non euclidiennes ruine l'idée d'une géométrie unique et nécessaire.",
+        },
+        {
+          b: "rem",
+          t: "Les attributions varient selon les historiens. Gauss, qui avait vu la possibilité d'une géométrie sans le cinquième postulat, n'a rien publié ; Bolyai a publié en 1832 et Lobatchevski en 1829-1830. Des exposés plus anciens citent d'autres dates (1816 pour Gauss, 1823 pour Bolyai, 1826 pour Lobatchevski), qui sont celles de leurs premières recherches ou communications, et non celles des publications.",
+        },
+        {
           b: "rem",
           t: "L'indépendance de l'**induction** par rapport aux six axiomes de base de PA se voit sur un modèle qui contient une copie de ℕ et un élément $a$ avec $s(a) = a$ : les axiomes de successeur, d'addition et de multiplication peuvent être complétés pour que ce soit un modèle ; $∀x s(x) ≠ x$ y est faux, alors qu'elle est démontrable dans PA (par une récurrence) : c'est une conséquence de l'induction, non des axiomes de base. Un tel exemple ne se construit pas dans les structures finies (un successeur injectif sur un ensemble fini est surjectif) : les modèles de l'arithmétique sont infinis.",
         },
@@ -566,6 +666,14 @@ export const theories: Chapitre = {
             { titre: "1 dans (ℤ, +, 0)", t: "Non définissable : l'application x ↦ −x est un automorphisme qui envoie 1 sur −1. Les entiers pairs, eux, le sont : $∃y x = y + y$." },
             { titre: "Les positifs dans (ℤ, +, 0)", t: "Non définissable pour la même raison (x ↦ −x échange positifs et négatifs). Dans (ℤ, +, ×) ou (ℤ, <), ils le sont." },
           ],
+        },
+        {
+          b: "rem",
+          t: "On dit aussi qu'une propriété **caractérise** un objet, ou une classe d'objets, quand elle appartient à lui seul, ou à elle seule. Être rouge ne caractérise pas les voitures. Dans le plan, être à distance $R$ d'un point fixe caractérise les cercles de rayon $R$ ; avoir un périmètre égal à 2πR ne les caractérise pas, puisqu'un carré de côté πR/2 a le même périmètre. Il faut donc préciser aussi le domaine d'objets dont on parle. Certains auteurs disent « propriété intrinsèque » ; mais ce mot a un autre sens en métaphysique contemporaine (propriété qu'un objet a indépendamment de ses relations aux autres) : on ne confondra pas les deux.",
+        },
+        {
+          b: "rem",
+          t: "Une formule $P(x)$ définit la collection de tous les objets qui la satisfont. Quand cette collection forme un ensemble (c'est ce que visent les axiomes de séparation ou de compréhension), on dit que $P$ est **collectivisante** (terme de Bourbaki). Cela n'est pas toujours possible : la formule $¬(x ∈ x)$ ne l'est pas (voir le chapitre « Les paradoxes des ensembles »). Certains manuels emploient le mot pour « collection non vide », usage plus étroit.",
         },
         {
           b: "p",
@@ -631,6 +739,18 @@ export const theories: Chapitre = {
       affirmation: "Une théorie qui a un modèle est cohérente.",
       juste: true,
       pourquoi: "Dans un modèle, tous les axiomes sont vrais, donc aucune contradiction n'en est démontrable (correction). La réciproque est la complétude de Gödel.",
+    },
+    {
+      id: "t52",
+      niveau: 1,
+      notions: ["ensembles"],
+      type: "qcm",
+      question: "Quel est le seul symbole de prédicat (hors égalité) du langage de la théorie des ensembles ?",
+      options: [
+        { t: "$∈$, « est élément de ».", juste: true, pourquoi: "Tout le reste (inclusion, couple, entier) s'en déduit par abréviation ou par codage." },
+        { t: "$⊆$, « est inclus dans ».", pourquoi: "L'inclusion n'est pas primitive : $x ⊆ y$ abrège $∀z(z ∈ x → z ∈ y)$." },
+        { t: "$∅$, « l'ensemble vide ».", pourquoi: "L'ensemble vide n'est pas un symbole du langage : son existence est affirmée par un axiome, $∃x∀y ¬(y ∈ x)$." },
+      ],
     },
     {
       id: "t6",
@@ -734,6 +854,81 @@ export const theories: Chapitre = {
       phrase: "Il y a au plus deux éléments.",
       dictionnaire: {},
       attendue: "∀x∀y∀z(x = y ∨ x = z ∨ y = z)",
+    },
+    {
+      id: "t53",
+      niveau: 2,
+      notions: ["ensembles"],
+      type: "qcm",
+      question: "Si $x$ = {{1, 2}, {3}, {4, 5}}, quel est l'ensemble $u$ que l'axiome d'union associe à $x$ ?",
+      options: [
+        { t: "{1, 2, 3, 4, 5}", juste: true, pourquoi: "$z ∈ u$ si et seulement s'il y a un élément $y$ de $x$ tel que $z ∈ y$ : on rassemble les éléments des éléments de $x$." },
+        { t: "{{1, 2}, {3}, {4, 5}}", pourquoi: "C'est $x$ lui-même, non son union : l'union descend d'un cran." },
+        { t: "{1, 2, 3}", pourquoi: "On ne garde pas seulement les premiers éléments : l'union rassemble tous les éléments de tous les éléments de $x$." },
+      ],
+    },
+    {
+      id: "t54",
+      niveau: 2,
+      notions: ["ensembles", "theorie"],
+      type: "vraifaux",
+      affirmation: "La liste d'axiomes de Zermelo de 1908 ne comprenait pas l'axiome du choix, ajouté plus tard pour obtenir ZFC.",
+      juste: false,
+      pourquoi: "La liste de 1908 comprenait le choix. C'est la convention moderne qui appelle Z cette liste sans le choix (ZC désigne la liste de 1908) ; le schéma de remplacement, lui, a été ajouté en 1922 par Fraenkel et Skolem pour obtenir ZF.",
+    },
+    {
+      id: "t56",
+      niveau: 2,
+      notions: ["arbre"],
+      type: "qcm",
+      question: "Dans le langage de l'arbre binaire, quel axiome dit que la racine n'est le fils de personne ?",
+      options: [
+        { t: "$∀x ¬G(x, r)$ et $∀x ¬D(x, r)$", juste: true, pourquoi: "Aucun sommet $x$ n'a $r$ pour fils gauche ni pour fils droit." },
+        { t: "$∀x∀y∀z(G(x, z) ∧ G(y, z) → x = y)$", pourquoi: "C'est l'axiome « un seul parent » : un sommet ne peut avoir deux pères distincts." },
+        { t: "$∀y(y ≠ r → ∃x(G(x, y) ∨ D(x, y)))$", pourquoi: "C'est l'axiome optionnel de connexité : tout sommet autre que la racine a un parent." },
+      ],
+    },
+    {
+      id: "t60",
+      niveau: 2,
+      notions: ["independance"],
+      type: "qcm",
+      question: "En géométrie hyperbolique, que peut-on dire d'un triangle ?",
+      options: [
+        { t: "La somme de ses angles est inférieure à deux droits, et il passe plusieurs parallèles par un point extérieur à une droite.", juste: true, pourquoi: "C'est le cas où l'on remplace le cinquième postulat par « plusieurs parallèles »." },
+        { t: "La somme de ses angles est supérieure à deux droits.", pourquoi: "C'est le cas elliptique, où il ne passe aucune parallèle." },
+        { t: "La somme de ses angles vaut deux droits, comme en géométrie euclidienne.", pourquoi: "Cette égalité est équivalente au cinquième postulat : on la perd quand on le remplace." },
+      ],
+    },
+    {
+      id: "t64",
+      niveau: 2,
+      notions: ["groupes", "modele-theorie"],
+      type: "qcm",
+      question: "Dans la structure ⟨ℤ, ×, 1⟩, laquelle des trois axiomes de groupe échoue ?",
+      options: [
+        { t: "L'existence de l'inverse : 2 n'a pas d'inverse dans ℤ.", juste: true, pourquoi: "Il faudrait $b$ avec $2 × b = 1$, soit b = 1/2, qui n'est pas entier. L'associativité et le neutre 1 sont vrais." },
+        { t: "L'associativité.", pourquoi: "La multiplication des entiers est associative." },
+        { t: "L'élément neutre.", pourquoi: "1 est neutre : $1 × x = x × 1 = x$ pour tout entier $x$." },
+      ],
+    },
+    {
+      id: "t65",
+      niveau: 2,
+      notions: ["groupes", "modele-theorie"],
+      type: "vraifaux",
+      affirmation: "⟨ℚ, ×, 1⟩ est un groupe.",
+      juste: false,
+      pourquoi: "L'inverse échoue pour 0 : aucun $b$ ne vérifie $0 × b = 1$. En revanche, ⟨ℚ∖{0}, ×, 1⟩ est un groupe.",
+    },
+    {
+      id: "t66",
+      niveau: 2,
+      notions: ["groupes", "modele-theorie"],
+      type: "vraifaux",
+      affirmation: "⟨ℕ, +, 0⟩ est un groupe.",
+      juste: false,
+      pourquoi: "L'associativité et le neutre 0 sont vrais, mais l'inverse échoue : 1 n'a pas d'opposé dans ℕ.",
     },
     {
       id: "t16",
@@ -924,6 +1119,72 @@ export const theories: Chapitre = {
       ]
     },
     {
+      id: "t55",
+      niveau: 3,
+      notions: ["ensembles", "definissabilite"],
+      type: "vraifaux",
+      affirmation: "La formule $¬(x ∈ x)$ est collectivisante : elle définit un ensemble, celui de tous les ensembles qui ne sont pas éléments d'eux-mêmes.",
+      juste: false,
+      pourquoi: "Si $y$ était cet ensemble, on aurait $y ∈ y$ si et seulement si $¬(y ∈ y)$ : c'est le paradoxe de Russell. Les axiomes de séparation n'autorisent que les sous-collections d'un ensemble déjà donné.",
+    },
+    {
+      id: "t57",
+      niveau: 3,
+      notions: ["arbre"],
+      type: "vraifaux",
+      affirmation: "Une structure où un sommet a un fils gauche mais pas de fils droit viole l'un des axiomes de l'arbre binaire.",
+      juste: true,
+      pourquoi: "L'axiome « zéro ou deux fils », $∀x(∃y G(x, y) ↔ ∃z D(x, z))$, est faux en ce sommet : l'un des deux membres du biconditionnel est vrai, l'autre faux.",
+    },
+    {
+      id: "t59",
+      niveau: 3,
+      notions: ["coherence"],
+      type: "vraifaux",
+      affirmation: "Une théorie est incohérente si et seulement si elle démontre $⊥$.",
+      juste: true,
+      pourquoi: "Si elle démontre $Q$ et $¬Q$, la règle ¬E donne $⊥$ ; si elle démontre $⊥$, l'explosion (⊥E) donne n'importe quel énoncé, donc $Q$ et $¬Q$.",
+    },
+    {
+      id: "t61",
+      niveau: 3,
+      notions: ["peano", "completude-th"],
+      type: "vraifaux",
+      affirmation: "Le premier théorème d'incomplétude de Gödel s'applique à l'arithmétique de Presburger, qui n'a que l'addition.",
+      juste: false,
+      pourquoi: "Il faut une théorie cohérente, récursivement axiomatisable et qui contient un fragment d'arithmétique (par exemple Q, avec la multiplication). L'arithmétique de Presburger est complète et décidable.",
+    },
+    {
+      id: "t62",
+      niveau: 3,
+      notions: ["completude-th"],
+      type: "qcm",
+      question: "Pourquoi la théorie des corps algébriquement clos, sans caractéristique fixée, est-elle incomplète ?",
+      options: [
+        { t: "Elle laisse indécidé « 1 + 1 = 0 » : il y a des modèles de caractéristique 2 et d'autres de caractéristique 0.", juste: true, pourquoi: "C'est un manque d'axiomes : en fixant la caractéristique, on obtient une théorie complète (Tarski)." },
+        { t: "Parce que le théorème d'incomplétude de Gödel s'y applique.", pourquoi: "Cette théorie n'exprime pas l'arithmétique des entiers : elle est complète une fois la caractéristique fixée." },
+        { t: "Parce qu'elle n'a pas de modèle fini.", pourquoi: "Les corps algébriquement clos sont infinis, mais cela ne gêne pas la complétude : les théories ℵ₀-catégoriques sans modèle fini sont complètes." },
+      ],
+    },
+    {
+      id: "t67",
+      niveau: 3,
+      notions: ["groupes", "modele-theorie"],
+      type: "vraifaux",
+      affirmation: "⟨ℤ, −, 0⟩ (la soustraction comme opération) vérifie l'associativité.",
+      juste: false,
+      pourquoi: "(3 − 2) − 1 = 0 mais 3 − (2 − 1) = 2. De plus 0 n'est neutre qu'à droite (x − 0 = x, mais 0 − x = −x). Une même formule close est vraie dans une structure, fausse dans une autre.",
+    },
+    {
+      id: "t68",
+      niveau: 3,
+      notions: ["definissabilite"],
+      type: "vraifaux",
+      affirmation: "Avoir un périmètre égal à 2πR caractérise les cercles de rayon R parmi les figures planes.",
+      juste: false,
+      pourquoi: "Un carré de côté πR/2 (ou une ellipse bien choisie) a le même périmètre. Ce qui caractérise le cercle, c'est d'être à distance R d'un point fixe.",
+    },
+    {
       id: "t30",
       niveau: 4,
       notions: ["groupes", "independance"],
@@ -1054,6 +1315,27 @@ export const theories: Chapitre = {
       affirmation: "Deux structures élémentairement équivalentes sont toujours isomorphes.",
       juste: false,
       pourquoi: "Les structures (ℚ, <) et (ℝ, <) satisfont les mêmes énoncés du premier ordre (théorie des ordres denses sans extrémités), mais l'une est dénombrable et l'autre non : il n'y a pas de bijection entre elles."
+    },
+    {
+      id: "t58",
+      niveau: 4,
+      notions: ["arbre", "coherence"],
+      type: "vraifaux",
+      affirmation: "En ajoutant à l'arbre binaire un nombre fini d'énoncés, on peut exprimer « il n'y a pas de cycle ».",
+      juste: false,
+      pourquoi: "Un cycle de longueur N + 1 satisfait toute interdiction de cycles de longueur au plus N : par compacité, aucun ensemble fini ne suffit. On impose une infinité d'axiomes, un par longueur et par suite de choix de $G$ ou $D$.",
+    },
+    {
+      id: "t63",
+      niveau: 4,
+      notions: ["peano"],
+      type: "qcm",
+      question: "Si l'on prend $<$ comme symbole de base de l'arithmétique, quels sont les deux axiomes qui lui sont donnés ?",
+      options: [
+        { t: "$∀x ¬(x < 0)$ et $∀x∀y(x < s(y) ↔ (x < y ∨ x = y))$", juste: true, pourquoi: "0 n'a aucun entier plus petit ; les entiers plus petits que $s(y)$ sont ceux plus petits que $y$, plus $y$ lui-même." },
+        { t: "$∀x(x < s(x))$ et $∀x∀y(x < y → y < x)$", pourquoi: "Le premier est vrai mais ne suffit pas à décrire $<$ ; le second dit le contraire d'un ordre, puisqu'il rend $<$ symétrique." },
+        { t: "$∀x(0 < x)$ et $∀x∀y(x < y ↔ y < x)$", pourquoi: "$0 < 0$ serait alors vrai, contre l'idée qu'un entier n'est pas plus petit que lui-même, et la symétrie interdit tout ordre." },
+      ],
     },
     {
       id: "t41",

@@ -56,6 +56,12 @@ export const modalites: Chapitre = {
     { id: "portee", nom: "Portée de l'opérateur : □(p → q) et p → □q" },
     { id: "notations", nom: "Noms (boîte, diamant) et autres écritures de □ et ◇ : L, M, N, P" },
     { id: "homonymes", nom: "Les mêmes lettres, d'autres sens, dans les logiques voisines" },
+    { id: "sens-large", nom: "Modalité au sens large (foncteur propositionnel), origine du mot, extensionnel et intensionnel" },
+    { id: "categories", nom: "Les catégories de modalités : ontique, historique, boulique, téléologique, habilitative, quantificationnelle…" },
+    { id: "modes-trad", nom: "Assertorique, apodictique, problématique" },
+    { id: "compossible", nom: "Compossibilité (Leibniz)" },
+    { id: "termes-premiers", nom: "Les termes premiers de l'hexagone et les relations qui tiennent sans D" },
+    { id: "ontique", nom: "Nécessité logique (aléthique) et nécessité ontique" },
   ],
   sections: [
     {
@@ -75,11 +81,49 @@ export const modalites: Chapitre = {
           ],
         },
         {
+          b: "def",
+          titre: "modalité au sens large : un foncteur propositionnel",
+          t: [
+            "Au sens **étroit**, la logique modale est la théorie des propositions *apodictiques* (qui disent le nécessaire ou l'impossible) et *problématiques* (qui disent le possible) : c'est celle de la tradition issue d'Aristote. Beaucoup d'auteurs contemporains élargissent la notion, à la suite de Jean-Louis Gardies (*Essai sur la logique des modalités*, 1979) : une **modalité** est un *foncteur propositionnel*, c'est-à-dire une expression qui fabrique une phrase à partir d'une ou de plusieurs phrases, pourvu qu'**au moins un** de ses arguments soit lui-même une proposition.",
+            "Cette définition couvre les deux formes que la modalité prend dans la langue : l'adverbe (« Pierre viendra *certainement* ») et la principale suivie d'une complétive (« *il est certain que* Pierre viendra »). Elle couvre aussi des foncteurs à plusieurs arguments : « il est obligatoire, selon l'autorité *x*, que $p$ » en a deux, dont un seul est propositionnel. Elle montre enfin que « nécessairement » ressemble à « non » : tous deux s'appliquent à une phrase pour en former une autre, mais « non » le fait par une table de vérité, « nécessairement » non.",
+          ],
+        },
+        {
+          b: "histoire",
+          titre: "d'où vient le mot « modalité »",
+          t: [
+            "Pour la logique traditionnelle, « *S* est *P* » affirme que le prédicat appartient au sujet : c'est l'*inhérence*. Un **mode** (*modus*) est un terme qui précise cette appartenance : « *S* est *nécessairement* *P* », « *S* est *possiblement* *P* ». Les médiévaux le disaient en une formule, que L. M. de Rijk cite dans sa *Logica modernorum* : *modi dicuntur quia modificant*, « les modes s'appellent ainsi parce qu'ils modifient » l'inhérence du prédicat. D'où « modalité ».",
+            "Boèce (VIᵉ siècle) allait plus loin : toute phrase affectée d'une détermination adverbiale, comme « Socrate marche rapidement », était pour lui modale, puisque l'adverbe détermine la manière dont le prédicat convient au sujet. La tradition postérieure a restreint la logique modale aux adverbes de nécessité, de possibilité, d'impossibilité et de contingence. L'opérateur $□$ de ce cours formalise surtout la seconde forme de la langue, la principale suivie d'une complétive.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "ce qu'on entend par « logique modale »",
+          t: [
+            "Au sens étroit, la logique modale systématise l'usage de « possible » et de « nécessaire ». L'obligatoire et l'interdit sont des modalités au sens large, que certains manuels laissent de côté et que ce cours traite dans la « Logique déontique ». Il existe un très grand nombre de systèmes modaux : tout manuel opère un choix, en partie justifié par les résultats, en partie arbitraire.",
+            "Les logiques modales ne cherchent pas à corriger la logique classique, comme le font les logiques paraconsistantes ou de la pertinence : elles l'étendent pour traiter des énoncés non factuels, ceux qui contiennent des verbes ou des adverbes de modalité (savoir, croire, vouloir, devoir, pouvoir ; nécessairement, possiblement ; toujours, parfois). Elles ne servent pas à raisonner sur des faits : le scientifique se demande si une proposition est vraie, non si elle est nécessaire.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "extensionnel, intensionnel",
+          t: [
+            "Une logique est **extensionnelle** quand, dans un modèle donné, la valeur d'une expression est entièrement fixée par ce modèle : le modèle décrit un seul état de choses, et la valeur d'une phrase composée se calcule à partir de celles de ses parties (c'est la logique propositionnelle classique). Elle est **intensionnelle** quand cela cesse d'être vrai : « il croit qu'il pleut » ne se calcule pas à partir de la valeur de « il pleut ».",
+            "Ce qui remplace alors la table de vérité, c'est une quantification sur plusieurs situations possibles : on traduit le calcul intensionnel dans un langage extensionnel qui parle de mondes (voir « La sémantique de Kripke »). Un modèle de Kripke est ainsi un assemblage de nombreux modèles extensionnels, un par monde.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "« il se peut que p » est-il une affirmation ?",
+          t: "Un énoncé de possibilité est compatible avec celui de la possibilité contraire : « il se peut qu'il pleuve » et « il se peut qu'il ne pleuve pas » vont ensemble. Ce fait a conduit Austin à refuser d'y voir une affirmation vraie ou fausse. La sémantique des mondes possibles en décide autrement : $◇p$ est vraie ou fausse en chaque monde, et $◇p ∧ ◇¬p$ n'a rien de contradictoire, c'est la contingence.",
+        },
+        {
           b: "rem",
           titre: "les noms et les autres écritures de □ et ◇",
           t: [
             "On appelle $□$ la **boîte** (*box*) et $◇$ le **diamant** (*diamond*) : ce sont leurs noms usuels dans la littérature. Chacun a plusieurs lectures : $□p$ se lit « nécessairement $p$ », « il faut que $p$ », « $p$ est vraie dans tous les mondes envisageables » ; $◇p$ se lit « possiblement $p$ », « il se peut que $p$ », « $p$ est vraie dans au moins un monde envisageable » (la clause de vérité exacte est au chapitre « La sémantique de Kripke »).",
-            "Selon les auteurs, les deux opérateurs s'écrivent autrement. Łukasiewicz, Feys et von Wright notent **L** la nécessité et **M** la possibilité (*L p*, *M p*) ; certains manuels écrivent **N** (« necessarily ») et **P** (« possibly »). Les signes ☐ et ◊ ne sont que des variantes typographiques. Ce sont les mêmes opérateurs sous d'autres noms, et ce cours garde $□$ et $◇$. Mais ces lettres servent aussi ailleurs : **M** est le nom du système KT (voir « T, B, S4, S5 et les autres »), et **P** celui de « il a été le cas que » en logique du temps et de « permis » en logique déontique (voir plus bas)."
+            "Selon les auteurs, les deux opérateurs s'écrivent autrement. Łukasiewicz, Feys et von Wright notent **L** la nécessité et **M** la possibilité (*L p*, *M p*) ; certains manuels écrivent **N** (« necessarily ») et **P** (« possibly »). Les signes ☐ et ◊ ne sont que des variantes typographiques. Ce sont les mêmes opérateurs sous d'autres noms, et ce cours garde $□$ et $◇$. Mais ces lettres servent aussi ailleurs : **M** est le nom du système KT (voir « T, B, S4, S5 et les autres »), et **P** celui de « il a été le cas que » en logique du temps et de « permis » en logique déontique (voir plus bas).",
+            "Autres écritures encore : les crochets *[ ]* et *⟨ ⟩* de la logique dynamique et des modèles à plusieurs modalités (voir « La sémantique de Kripke »), où l'on écrit *[i]* et *⟨i⟩* pour la nécessité et la possibilité relatives à un indice $i$ ; et, chez les anciens auteurs, ~ pour $¬$ et ⊃ pour $→$ (écriture de Peano et de Russell, voir le chapitre « Les connecteurs, un par un » de la logique propositionnelle). Dans la notation de Feys (*Modal Logics*, 1965), on écrit donc *M x ≡ ~L~x*, c'est-à-dire notre dualité $◇φ ↔ ¬□¬φ$."
           ]
         },
         {
@@ -131,6 +175,90 @@ export const modalites: Chapitre = {
             { titre: "Temporelle", t: "Toujours, un jour, jusqu'à ce que, désormais : « p sera toujours vrai », « p a été vrai ». Voir les « Logiques temporelles » (ce sont deux modalités, G pour le futur et H pour le passé, qui jouent le rôle de □)." },
             { titre: "Dynamique", t: "Ce qui est vrai après l'exécution d'un programme ou d'une action : « après toute exécution de a, p ». Voir la « Logique dynamique »." },
           ],
+        },
+        {
+          b: "h",
+          t: "D'autres catégories, avec leur source et leurs forces",
+        },
+        {
+          b: "p",
+          t: "La liste n'est pas close. On distingue les catégories par ce qui fixe l'ensemble des situations pertinentes (la *source* de la modalité) et par ce que valent, dans chacune, la nécessité et la possibilité.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Ontique", t: "Source : la nature des choses, l'essence, la définition. Nécessaire : ce qui tient à la nature de l'objet (« un triangle a trois côtés »). Voir « Nécessité logique, métaphysique, physique »." },
+            { titre: "Historique (ou métaphysique)", t: "Source : le cours des événements jusqu'à un instant. Le passé est fixé, l'avenir reste ouvert : à cinq kilomètres de l'arrivée, Jean peut encore gagner. Nécessaire : l'**inévitable**, ce qui ne peut plus ne pas arriver ; possible : l'**éventuel**, ce qui peut encore arriver. Gardies note *□'p* et *◇'p* ces deux modalités « relatives au cours des choses », par différence avec le nécessaire pur $□p$. C'est la logique du temps ramifié (Ockham, Peirce, Prior) : un énoncé est historiquement nécessaire à l'instant $t$ s'il est vrai dans toutes les prolongations possibles de l'histoire jusqu'à $t$. Certains futurs de la langue (« l'humanité finira par détruire la planète ») expriment une telle nécessité. Catégorie marginale et débattue." },
+            { titre: "Doxastique", t: "Source : les croyances de l'agent. Nécessaire : ce qu'il croit ; possible : ce qui est crédible, compatible avec ses croyances." },
+            { titre: "Éthique", t: "Source : la morale. Nécessaire : l'obligatoire, le bon ; possible : le permis. Voir la « Logique déontique »." },
+            { titre: "Boulique", t: "Source : les désirs et les volontés. Nécessaire : le voulu ; possible : l'envisagé, ou l'indifférent." },
+            { titre: "Téléologique", t: "Source : les buts. Nécessaire : ce que le but exige (« pour être à l'heure, il faut prendre le bus de 7 h 30 ») ; possible : ce que le but autorise ou suggère." },
+            { titre: "Habilitative", t: "Source : les capacités d'un individu. Possible : ce qu'il est capable de faire (« Alice peut soulever cette valise »). La langue l'exprime par *capable de*, par les adjectifs en *-able* et *-ible* (faisable, lisible) et, pour une compétence acquise, par *savoir* suivi d'un infinitif (« je sais nager »)." },
+            { titre: "Dispositionnelle", t: "Source : les circonstances, les occasions. Possible : ce que la configuration permet (« on peut voir la mer de ma fenêtre »). Ces deux dernières se réduisent le plus souvent à des possibilités ; le futur peut pourtant y exprimer une nécessité (« il va tomber de sa chaise s'il continue à se balancer »)." },
+            { titre: "Quantificationnelle", t: "Source : les généralités. Un énoncé générique emploie « pouvoir » ou « forcément » comme une quantification déguisée : « une araignée, ça peut être venimeux » veut dire qu'il y a des araignées venimeuses (le possible joue le rôle de $∃$) ; « une araignée, c'est forcément venimeux » veut dire que toutes le sont (le nécessaire joue le rôle de $∀$)." },
+          ],
+        },
+        {
+          b: "liste",
+          items: [
+            "**Modalités de phrase** : les épistémiques (et les doxastiques) portent sur toute la proposition.",
+            "**Modalités radicales** (ou de syntagme verbal) : elles portent sur la relation entre le sujet et l'action. On y range les *prioritaires* (déontique, éthique, boulique, téléologique) et les *dynamiques* (habilitative, dispositionnelle, volitionnelle).",
+            "La **quantificationnelle** est à part ; l'**aléthique** et l'**ontique** relèvent plutôt de la philosophie.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "trier les « parfums » d'un même mot",
+          t: [
+            "En logique, tous ces opérateurs portent sur des formules. La différence est que le sujet joue un rôle dans les modalités radicales (elles se lisent *de re*), et non dans les épistémiques. Deux indices pour trier : les modaux épistémiques acceptent des prédicats d'état (« Marie doit être fatiguée »), les autres normalement non (« Marie doit courir » se lit d'abord comme une obligation) ; et l'on peut compléter la phrase par « parce que… ».",
+            "En grammaire, *devoir* et *pouvoir* sont dits auxiliaires modaux sans en être de véritables : ils se conduisent comme des verbes ordinaires. L'unité du sens de l'opérateur (nécessité, possibilité) se combine avec une grande variété de parfums, que le contexte fixe, ce que les linguistes, à la suite d'Angelika Kratzer, appellent la base modale et la source d'ordre. Dans l'histoire des langues, les verbes modaux partent le plus souvent d'un sens concret (capacité, obligation) et en viennent à exprimer l'épistémique.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "« Marie peut jouer de la clarinette à l'heure qu'il est »",
+          t: "Quatre lectures. Une capacité (« parce qu'elle a appris »), une permission (« parce que le voisin ne s'en plaint pas »), une possibilité circonstancielle (« parce qu'elle a l'instrument et le temps »), une possibilité épistémique (« parce que l'orchestre répète à cette heure » : il se peut qu'elle joue en ce moment). De même « les domestiques doivent parler anglais à la maîtresse de maison » exprime une obligation imposée par la règle de la maison, ou la conclusion de qui sait que la maîtresse est anglaise.",
+        },
+        {
+          b: "def",
+          titre: "assertorique, apodictique, problématique",
+          t: [
+            "Aristote distingue trois manières d'appartenir : la simple appartenance, l'appartenance nécessaire et l'appartenance contingente (*Premiers analytiques*, I, 8). La tradition en tire trois sortes de propositions : les **assertoriques** (« tout homme est animal » : simple inhérence), les **apodictiques** (« tout homme est nécessairement animal » : l'assertion se renforce en nécessité, la négation en impossibilité) et les **problématiques** (« tout homme peut être musicien » : l'assertion s'affaiblit en simple possibilité). La syllogistique modale combine ces trois sortes (voir « La syllogistique modale » dans la logique syllogistique).",
+            "Kant reprend la triade pour la modalité des jugements : **problématique** (le possible), **assertorique** (le réel, vrai de fait), **apodictique** (le nécessaire). L'adjectif **apophantique** est plus large : il qualifie tout discours qui affirme ou nie, et qui est donc vrai ou faux (*logos apophantikos*, dans le *De l'interprétation* d'Aristote).",
+          ],
+        },
+        {
+          b: "p",
+          t: "Voici, pour finir, six lectures de $□φ$ et de $◇φ$ qu'on rencontre dans la littérature.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Savoir : « on sait que $φ$ » / « on ne sait pas que $¬φ$ » ($φ$ reste compatible avec le savoir).",
+            "Aléthique : « il est nécessaire que $φ$ » / « il est possible que $φ$ ».",
+            "Futur : « $φ$ sera toujours vrai » / « $φ$ sera vrai un jour ».",
+            "Passé : « $φ$ a toujours été vrai » / « $φ$ a été vrai à un moment ».",
+            "Déontique : « $φ$ est obligatoire » / « $φ$ est permis ».",
+            "Prouvabilité : « $φ$ est prouvable » / « $φ$ est consistante » (relativement à une théorie arithmétique donnée : c'est la logique GL, voir le chapitre « La logique de la prouvabilité » de la logique Métathéorie).",
+          ],
+        },
+        {
+          b: "p",
+          t: "Dans les quatre premières, $□$ et $◇$ se comportent comme $∀$ et $∃$ sur un domaine de contextes (états d'information, mondes, instants). La dualité en découle : $□φ ≡ ¬◇¬φ$ est l'analogue de « $∀x φ$ équivaut à $¬∃x ¬φ$ ».",
+        },
+        {
+          b: "h",
+          t: "Comparer, puis combiner",
+        },
+        {
+          b: "p",
+          t: "Gardies pratique une méthode que ce cours reprend en partie. D'abord, prendre la logique du nécessaire et du possible comme point de repère. Ensuite, construire sur ce modèle les logiques du temps (Prior), des normes (von Wright) et du savoir (Hintikka). Puis comparer leurs structures pour relever, sous les ressemblances apparentes, des différences cachées : $□p → p$ vaut pour le nécessaire et pour le savoir, non pour l'obligatoire. Enfin étudier la *combinaison* de ces modalités dans un même raisonnement : un droit d'être informé, par exemple, mêle le déontique et l'épistémique.",
+        },
+        {
+          b: "rem",
+          titre: "pourquoi ces quatre modalités-là ?",
+          t: "Le privilège du nécessaire, de l'impossible, du possible et du contingent parmi toutes les modalités concevables n'a pas de justification purement logique : il tient à ce qu'Aristote en avait besoin pour sa philosophie (l'accident, la puissance). Rien n'empêche de traiter sur le même pied l'obligatoire, le su ou le futur, ce que fait la logique contemporaine. Le premier problème de toute théorie modale est d'ailleurs le choix des **termes premiers**, ceux qu'on prend sans définition pour définir les autres ; Aristote hésitait lui-même entre le possible et le contingent (voir « Le carré, le triangle et l'hexagone »).",
         },
         {
           b: "p",
@@ -209,6 +337,19 @@ export const modalites: Chapitre = {
           t: "Certains logiciens (Montgomery et Routley, 1966) prennent le contingent $◇p ∧ ◇¬p$ comme opérateur primitif, qu'ils notent ∇p : c'est la *logique de la contingence*, plus pauvre que la logique modale usuelle, puisque $□$ n'y est pas définissable en général.",
         },
         {
+          b: "def",
+          titre: "compossible",
+          t: "Deux choses sont **compossibles** quand elles peuvent exister ensemble dans un même monde possible : $p$ et $q$ sont compossibles quand $◇(p ∧ q)$. Le mot vient de Leibniz (*Théodicée*, 1710), pour qui le meilleur des mondes est l'ensemble de compossibles le plus riche. Chacune peut être possible sans que les deux le soient : $◇p ∧ ◇q$ n'entraîne pas $◇(p ∧ q)$, et $p$ et $¬p$ sont tous deux possibles quand $p$ est contingente. Dans l'autre sens, $◇(p ∧ q)$ entraîne $◇p ∧ ◇q$ (voir « La sémantique de Kripke »).",
+        },
+        {
+          b: "rem",
+          titre: "nécessaire n'est pas tautologique",
+          t: [
+            "Les statuts modaux ressemblent à ceux qu'on a classés en logique propositionnelle. On y range les formules d'après leurs valuations : la **tautologie** est vraie sous toutes, la **contradiction** fausse sous toutes, la **contingente** vraie sous certaines et fausse sous d'autres, et la **satisfiabilité** (« vraie sous au moins une ») joue le rôle du possible. On est donc tenté de poser : nécessaire = tautologique, impossible = contradictoire, possible = satisfaisable.",
+            "L'analogie guide l'intuition, mais elle est trompeuse. Une formule est tautologique par sa seule forme, pour toutes les valuations d'un même modèle ; la nécessité modale se juge dans plusieurs mondes, et peut dépendre d'autre chose que de la logique (« un triangle a trois côtés » est nécessaire sans être tautologique). De même, « démontrable » (qui se prouve à l'intérieur d'un système de preuves) et « nécessaire » ($□$) sont deux notions : la correction et la complétude les relient sans les identifier.",
+          ],
+        },
+        {
           b: "h",
           t: "Deux sens du possible, deux sens du contingent",
         },
@@ -225,9 +366,23 @@ export const modalites: Chapitre = {
           ],
         },
         {
+          b: "histoire",
+          titre: "les deux puissances d'Aristote",
+          t: [
+            "Pourquoi deux sens du possible ? Aristote répond par la notion de puissance (*De l'interprétation*, 13). Chez les êtres éternels et nécessaires, aucune puissance n'est séparée de l'acte : ce qui est nécessairement est en acte, et possède par là même la puissance d'être. Leur possible n'est donc que celui qu'implique leur nécessaire : c'est le sens unilatéral.",
+            "Chez les êtres mobiles et périssables, la puissance peut être dissociée de l'acte. L'homme qui court a la puissance de courir (puissance jointe à l'acte) ; l'homme assis a, lui aussi, la puissance de courir tout en restant assis (puissance dissociée de l'acte). Cette double possibilité, pouvoir être et pouvoir ne pas être, exclut le nécessaire : c'est le sens bilatéral. La conséquence logique est que le nécessaire implique le possible unilatéral et exclut le possible bilatéral.",
+            "Cette symétrie du bilatéral est énoncée dans les *Premiers analytiques* (I, 13) : s'il est contingent que $A$ appartienne à $B$, il est contingent aussi qu'il ne lui appartienne pas. En formules, $◇p ∧ ◇¬p$ ne change pas quand on remplace $p$ par $¬p$. Elle est fausse pour le « contingent » médiéval $◇¬p$, qui ne dit pas que $p$ est possible.",
+          ],
+        },
+        {
           b: "piege",
           titre: "possible n'est pas contingent",
           t: "Un cours confond parfois les deux : « possible = contingent ». C'est faux. « Deux et deux font quatre » est possible (puisqu'elle est nécessaire) et n'est pas contingente. Pour dire qu'une chose est possible *sans être nécessaire*, on écrit $◇p ∧ ¬□p$.",
+        },
+        {
+          b: "ex",
+          titre: "seize propositions modales",
+          t: "Selon la tradition (que la thèse de Z. Mesnil rapporte), chaque mode (possible, contingent, impossible, nécessaire) peut être affirmé ou nié, et joint à une proposition affirmative ou négative : quatre propositions par mode, donc $4 × (2 × 2) = 16$. Pour le mode « impossible » et « la terre est ronde » : il est impossible que la terre soit ronde ; il n'est pas impossible qu'elle soit ronde ; il est impossible qu'elle ne soit pas ronde ; il n'est pas impossible qu'elle ne soit pas ronde. En notation moderne : $¬◇p$, $◇p$, $¬◇¬p$, $◇¬p$. La dualité réduit ces seize propositions à peu de formes : les modes nécessaire, possible et impossible redonnent les mêmes quatre propositions $□p$, $¬□p$, $□¬p$ et $¬□¬p$, et seul le contingent bilatéral $◇p ∧ ◇¬p$ ajoute ses propres variantes.",
         },
       ],
     },
@@ -259,6 +414,19 @@ export const modalites: Chapitre = {
           ],
         },
         {
+          b: "cartes",
+          items: [
+            { titre: "Subalternes = implication", t: "« Si A, alors I » : $□p$ entraîne $◇p$." },
+            { titre: "Contraires = incompatibilité", t: "« Pas les deux » : $□p$ et $□¬p$ ne sont pas vraies ensemble." },
+            { titre: "Subcontraires = disjonction", t: "« L'une au moins » : $◇p ∨ ◇¬p$." },
+            { titre: "Contradictoires = alternative", t: "« L'une et une seule », un « ou » exclusif : $□p$ et $◇¬p$." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Ces quatre cartes redonnent les mêmes relations dans le vocabulaire des logiciens contemporains (celui que Gardies emploie pour le carré d'Aristote). La tradition a vieilli ses mots, pas ses idées.",
+        },
+        {
           b: "piege",
           titre: "le carré suppose que quelque chose soit possible",
           t: "Seule la contradiction vient de la dualité, donc vaut toujours. Les trois autres relations reposent sur $□p → ◇p$ : sans lui, elles tombent (le modèle ci-dessous montre un monde où il échoue). En modalité aléthique, un tel monde n'existe pas, puisque tout monde se voit lui-même.",
@@ -268,7 +436,7 @@ export const modalites: Chapitre = {
           modele: isole,
           formules: ["□p", "□¬p", "◇p", "◇¬p", "□⊥"],
           titre: "Un monde sans issue",
-          legende: "Le monde w1 ne voit aucun monde : rien à vérifier pour $□$, rien à trouver pour $◇$. $□p$ et $□¬p$ sont vraies ensemble (les « contraires » ne le sont plus), $◇p$ et $◇¬p$ fausses ensemble (les « subcontraires » non plus), et $□p$ est vraie sans que $◇p$ le soit (la subalternation échoue). Seules restent les contradictions : $□p$ s'oppose à $◇¬p$ et $□¬p$ à $◇p$.",
+          legende: "Le monde w1 ne voit aucun monde : rien à vérifier pour $□$, rien à trouver pour $◇$. $□p$ et $□¬p$ sont vraies ensemble (les « contraires » ne le sont plus), $◇p$ et $◇¬p$ fausses ensemble (les « subcontraires » non plus), et $□p$ est vraie sans que $◇p$ le soit (la subalternation échoue). Seules restent les contradictions : $□p$ s'oppose à $◇¬p$ et $□¬p$ à $◇p$. La dernière formule, $□⊥$, utilise $⊥$, la constante du faux : elle est vraie en w1, faute de monde à examiner, et c'est le signe d'un monde sans issue.",
         },
         {
           b: "p",
@@ -306,6 +474,22 @@ export const modalites: Chapitre = {
           b: "rem",
           t: "Pour écrire tout l'hexagone, deux pôles suffisent, pourvu qu'ils ne soient pas contradictoires : par exemple, A et E donnent O comme non-A, I comme non-E, U comme « A ou E » et Y comme non-U. Comme pour le carré, l'hexagone suppose que $□p → ◇p$ soit admis.",
         },
+        {
+          b: "thm",
+          nom: "les termes premiers de l'hexagone",
+          t: [
+            "Dans D (où $□p → ◇p$ est valide), deux termes quelconques de l'hexagone qui ne sont pas contradictoires l'un de l'autre définissent les quatre autres, avec la négation, la conjonction et la disjonction. Dans K, quatre couples seulement y suffisent : A et E, I et O, A et I, E et O.",
+            "Exemple avec A et E : $◇p$ est $¬□¬p$, non-E ; $◇¬p$ est $¬□p$, non-A ; U est « A ou E » ; Y est « non-A et non-E ». Ces quatre définitions sont des équivalences de K.",
+          ],
+          preuve: "En D, tout monde est dans l'un des trois cas qui s'excluent et s'épuisent : $p$ est nécessaire (A seul est vrai parmi A, E, Y), impossible (E seul), contingente (Y). Chaque terme est la réunion d'un ou de deux de ces cas : A, E et Y sont chacun un cas, I est « nécessaire ou contingent », O « impossible ou contingent », U « nécessaire ou impossible ». Les six termes sont exactement les réunions non vides et propres de trois cas, et deux contradictoires sont complémentaires. Deux termes non contradictoires ne peuvent pas être complémentaires, donc ils séparent les trois cas : à eux deux, ils disent dans lequel on est, et tout le reste s'en déduit. En K, un quatrième cas s'ajoute, celui d'un monde sans successeur, où A, E et U sont vraies ensemble ; seuls les couples qui le séparent des trois autres définissent tout. Deux termes contradictoires (A et O, par exemple) n'en font qu'un : O est non-A, et ils ne séparent rien.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Onze relations sont des tautologies", t: "Parmi les quinze relations entre deux des six termes, onze sont valides dans K dès que les définitions sont posées : A et O, E et I, U et Y contradictoires ; A entraîne U ; E entraîne U ; A et Y contraires ; E et Y contraires ; Y entraîne I ; Y entraîne O ; I et U subcontraires ; O et U subcontraires." },
+            { titre: "Quatre exigent D", t: "A et E contraires ; A entraîne I ; E entraîne O ; I et O subcontraires. Elles tombent dans un monde sans successeur, et se rétablissent avec l'axiome $□p → ◇p$." },
+          ],
+        },
       ],
     },
     {
@@ -325,6 +509,15 @@ export const modalites: Chapitre = {
             { titre: "Nécessité métaphysique", t: "Vraie de toute façon, quelle que soit la manière dont le monde aurait pu être, mais pas par la forme ni le sens : « l'eau est H₂O » (Kripke), « cette personne est issue de ces parents-là » (selon l'essentialisme d'origine)." },
             { titre: "Nécessité physique (nomique)", t: "Vraie en vertu des lois de la nature : « rien ne dépasse la vitesse de la lumière dans le vide ». Une autre physique serait possible en un sens plus large." },
             { titre: "Nécessité relative (hypothétique)", t: "Nécessaire *étant donné* certaines hypothèses : « puisque la porte est fermée à clé, il est nécessaire que tu passes par la fenêtre ». On la traite en ne retenant que les situations où les hypothèses sont vraies : c'est une modalité relative à une base, au sens vu plus haut." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "aléthique ou ontique : deux raisons d'être nécessaire",
+          t: [
+            "Une proposition peut être nécessaire pour des raisons différentes. « Tout cheval est un cheval » est vraie par la seule forme (c'est la tautologie $∀x(Cx → Cx)$) : sa nécessité est **logique**, ou **aléthique** au sens strict. « Tout triangle a trois côtés » est vraie par la définition du triangle, non par la forme : sa nécessité tient à l'essence ou à la nature de l'objet, c'est la nécessité **ontique** (du grec *ôn*, « l'être »). Les philosophes disent plutôt nécessité logique et nécessité métaphysique.",
+            "« Si l'assassin est parmi les personnes présentes et s'il n'y a que quatre personnes, il est nécessairement l'une des quatre » : nécessité logique, qui porte sur la *conséquence* (voir « De dicto et de re »). « Un chameau a nécessairement deux bosses » : nécessité ontique, tirée de la nature de l'espèce, et d'ailleurs discutable (le dromadaire n'en a qu'une).",
+            "Une affaire de mot : « aléthique » (du grec *alêtheia*, « vérité ») est le terme courant pour le nécessaire et le possible. Gardies lui préfère « ontique », car « aléthique » laisse croire que seules ces modalités touchent à la vérité, alors que toute phrase déontique ou épistémique a aussi une valeur de vérité. Ce cours garde « aléthique » pour l'ensemble, et réserve « ontique » à la nécessité tirée de la nature des choses.",
           ],
         },
         {
@@ -513,6 +706,41 @@ export const modalites: Chapitre = {
       ]
     },
     {
+      id: "m41",
+      niveau: 1,
+      notions: ["categories"],
+      type: "qcm",
+      question: "« Pour arriver à la gare avant huit heures, il faut prendre le bus de sept heures trente. » Quelle modalité est en jeu ?",
+      options: [
+        { t: "Téléologique", juste: true, pourquoi: "La nécessité est relative à un but (arriver avant huit heures) : elle dit ce que ce but exige." },
+        { t: "Déontique", pourquoi: "Aucune règle, aucun devoir n'est invoqué : on ne dit pas que le bus est obligatoire, mais qu'il est requis pour atteindre le but." },
+        { t: "Habilitative", pourquoi: "Elle parlerait d'une capacité de la personne (savoir, pouvoir faire). Rien de tel ici." },
+        { t: "Épistémique", pourquoi: "La phrase ne parle ni de ce que quelqu'un sait, ni de ce qui est compatible avec son savoir." },
+      ],
+    },
+    {
+      id: "m42",
+      niveau: 1,
+      notions: ["modes-trad"],
+      type: "qcm",
+      question: "Dans la tradition d'Aristote, « tout homme est nécessairement animal » est une proposition…",
+      options: [
+        { t: "apodictique", juste: true, pourquoi: "L'assertion y est renforcée en nécessité : c'est le nom de la proposition qui dit le nécessaire." },
+        { t: "assertorique", pourquoi: "Une assertorique dit la simple inhérence (« tout homme est animal »), sans mode." },
+        { t: "problématique", pourquoi: "Une problématique affaiblit l'assertion en simple possibilité (« tout homme peut être musicien »)." },
+        { t: "hypothétique", pourquoi: "Ce mot qualifie une proposition qui dépend d'une condition (« si… alors… »), non une modalité de l'inhérence." },
+      ],
+    },
+    {
+      id: "m43",
+      niveau: 1,
+      notions: ["statuts", "sens-large"],
+      type: "nombre",
+      question: "Quatre modes (possible, contingent, impossible, nécessaire) ; chacun peut être affirmé ou nié, et joint à une proposition affirmative ou négative. Combien de propositions modales cela fait-il ?",
+      reponse: 16,
+      pourquoi: "Chaque mode donne $2 × 2 = 4$ propositions (affirmer ou nier le mode, affirmer ou nier la proposition) : $4 × 4 = 16$. La dualité en ramène beaucoup à des formules équivalentes, mais on les compte toutes.",
+    },
+    {
       id: "m08",
       niveau: 2,
       notions: ["modalite", "sortes"],
@@ -594,6 +822,99 @@ export const modalites: Chapitre = {
       affirmation: "Le $P$ de la logique déontique (« permis ») est le même opérateur que le $P$ de la logique du temps (« il a été le cas que »).",
       juste: false,
       pourquoi: "Même lettre, deux opérateurs : l'un parle de normes (« il est permis que »), l'autre du passé (« à un instant antérieur »). Leurs axiomes diffèrent : *O p → P p* (l'obligatoire est permis) n'a aucun équivalent pour le passé."
+    },
+    {
+      id: "m44",
+      niveau: 2,
+      notions: ["categories"],
+      type: "qcm",
+      plusieurs: true,
+      question: "« Marie peut jouer de la clarinette à l'heure qu'il est. » Quelles lectures sont possibles ?",
+      options: [
+        { t: "Elle en a la capacité (« parce qu'elle a appris »).", juste: true, pourquoi: "C'est une modalité habilitative." },
+        { t: "On le lui permet (« parce que le voisin ne s'en plaint pas »).", juste: true, pourquoi: "C'est une modalité déontique : une permission." },
+        { t: "Il se peut qu'elle en joue en ce moment (« parce que l'orchestre répète à cette heure »).", juste: true, pourquoi: "C'est une possibilité épistémique, qui porte sur toute la phrase." },
+        { t: "Il est logiquement nécessaire qu'elle en joue.", pourquoi: "« Peut » exprime la possibilité, jamais la nécessité logique ; et rien dans la phrase ne la rend nécessaire." },
+      ],
+    },
+    {
+      id: "m45",
+      niveau: 2,
+      notions: ["categories"],
+      type: "qcm",
+      question: "« Une araignée, ça peut être venimeux. » En lecture quantificationnelle, cette phrase dit que…",
+      options: [
+        { t: "il y a des araignées venimeuses.", juste: true, pourquoi: "Le possible générique joue le rôle de $∃$ : il suffit qu'une araignée le soit." },
+        { t: "toutes les araignées sont venimeuses.", pourquoi: "C'est le sens de « une araignée, c'est forcément venimeux » : le nécessaire joue le rôle de $∀$." },
+        { t: "aucune araignée n'est venimeuse.", pourquoi: "Ce serait nier l'existence de toute araignée venimeuse, le contraire de ce que dit « peut »." },
+        { t: "une araignée donnée est venimeuse dans tous les mondes possibles.", pourquoi: "Il ne s'agit pas de mondes ici, mais d'une quantification déguisée sur les araignées." },
+      ],
+    },
+    {
+      id: "m46",
+      niveau: 2,
+      notions: ["categories"],
+      type: "vraifaux",
+      affirmation: "En linguistique, les modalités épistémiques sont des modalités de phrase, alors que les modalités déontiques sont des modalités radicales.",
+      juste: true,
+      pourquoi: "Les épistémiques portent sur toute la proposition ; les radicales (déontiques, boulique, téléologique, habilitative…) portent sur la relation entre le sujet et l'action.",
+    },
+    {
+      id: "m47",
+      niveau: 2,
+      notions: ["modes-trad", "sens-large"],
+      type: "qcm",
+      question: "Dans la formule des médiévaux, « les modes s'appellent ainsi parce qu'ils modifient… », qu'est-ce qu'un mode modifie ?",
+      options: [
+        { t: "L'inhérence du prédicat dans le sujet.", juste: true, pourquoi: "« *S* est *P* » affirme que *P* appartient à *S* ; un mode précise cette appartenance (nécessairement, possiblement)." },
+        { t: "La valeur de vérité de la phrase.", pourquoi: "Un mode n'est pas un connecteur vériconditionnel : il ne change pas le vrai en faux." },
+        { t: "La quantité de la proposition.", pourquoi: "La quantité (universelle ou particulière) relève du sujet ; le mode agit sur la manière d'appartenir." },
+        { t: "Le temps du verbe.", pourquoi: "Le temps est une autre détermination de la phrase ; le mode porte sur la manière dont le prédicat convient au sujet." },
+      ],
+    },
+    {
+      id: "m48",
+      niveau: 2,
+      notions: ["compossible"],
+      type: "vraifaux",
+      affirmation: "Si $p$ est possible et si $q$ est possible, alors $p ∧ q$ est possible.",
+      juste: false,
+      pourquoi: "Faux : $p$ et $¬p$ sont tous deux possibles quand $p$ est contingente, mais $p ∧ ¬p$ ne l'est jamais. Deux possibles ne sont pas toujours compossibles.",
+    },
+    {
+      id: "m49",
+      niveau: 2,
+      notions: ["ontique"],
+      type: "qcm",
+      question: "« Un chameau a nécessairement deux bosses. » De quelle nécessité s'agit-il, si on la retient ?",
+      options: [
+        { t: "Ontique : elle tiendrait à la nature de l'espèce.", juste: true, pourquoi: "On ne la tire ni de la forme de la phrase ni d'un principe de logique, mais de ce qu'est un chameau (et la nature de l'espèce est ici discutable : le dromadaire a une bosse)." },
+        { t: "Logique : la phrase est une tautologie.", pourquoi: "Une tautologie est vraie par sa seule forme ; rien de tel ici, puisqu'on pourrait nommer d'autres animaux sans contradiction." },
+        { t: "Déontique : une règle impose deux bosses.", pourquoi: "Aucune norme n'est en jeu." },
+        { t: "Épistémique : on sait que le chameau a deux bosses.", pourquoi: "« Nécessairement » dit ici ce que sont les choses, pas ce que quelqu'un sait." },
+      ],
+    },
+    {
+      id: "m50",
+      niveau: 2,
+      notions: ["termes-premiers"],
+      type: "qcm",
+      question: "On prend pour termes premiers A ($□p$) et E ($□¬p$). Quelle formule définit Y, le contingent bilatéral $◇p ∧ ◇¬p$ ?",
+      options: [
+        { t: "$¬□p ∧ ¬□¬p$", juste: true, pourquoi: "C'est « non-A et non-E » : $◇p$ est $¬□¬p$ et $◇¬p$ est $¬□p$." },
+        { t: "$□p ∨ □¬p$", pourquoi: "C'est le sommet U (le déterminé), contradictoire de Y." },
+        { t: "$¬□p$", pourquoi: "C'est le sommet O, qui laisse de côté le cas impossible : il est aussi vrai quand $p$ est impossible." },
+        { t: "$¬□¬p$", pourquoi: "C'est le sommet I, qui est aussi vrai quand $p$ est nécessaire." },
+      ],
+    },
+    {
+      id: "m51",
+      niveau: 2,
+      notions: ["bilateral"],
+      type: "vraifaux",
+      affirmation: "Au sens d'Aristote (contingent bilatéral $◇p ∧ ◇¬p$), si $p$ est contingente, alors $¬p$ l'est aussi.",
+      juste: true,
+      pourquoi: "La formule $◇p ∧ ◇¬p$ est symétrique en $p$ et en $¬p$ : remplacer $p$ par $¬p$ donne $◇¬p ∧ ◇¬¬p$, équivalente à l'originale puisque $¬¬p$ équivaut à $p$. C'est ce qu'écrit Aristote (*Premiers analytiques*, I, 13).",
     },
     {
       id: "m19",
@@ -755,6 +1076,95 @@ export const modalites: Chapitre = {
       ]
     },
     {
+      id: "m52",
+      niveau: 3,
+      notions: ["bilateral", "statuts"],
+      type: "vraifaux",
+      affirmation: "Au sens médiéval (« contingent » veut dire $◇¬p$, le non-nécessaire), si $p$ est contingente, alors $¬p$ l'est aussi.",
+      juste: false,
+      pourquoi: "Faux : $⊥$ est contingente en ce sens (dans un système où un monde au moins est accessible, $◇¬⊥$ est vraie), mais $¬⊥$, c'est-à-dire $⊤$, ne l'est pas, puisque $◇¬⊤$ est fausse. La symétrie est propre au contingent bilatéral.",
+    },
+    {
+      id: "m53",
+      niveau: 3,
+      notions: ["compossible"],
+      type: "valide-modal",
+      formule: "◇p ∧ ◇q → ◇(p ∧ q)",
+      systeme: "S5",
+      consigne: "Deux possibles sont-ils toujours compossibles ? Cette formule est-elle valide dans S5 ? Sinon, construis le contre-modèle.",
+    },
+    {
+      id: "m54",
+      niveau: 3,
+      notions: ["categories"],
+      type: "qcm",
+      question: "« À cinq kilomètres de l'arrivée, Jean peut encore gagner. » De quelle catégorie relève ce « peut » ?",
+      options: [
+        { t: "Historique (ou métaphysique) : le cours des événements jusqu'à cet instant laisse l'avenir ouvert.", juste: true, pourquoi: "Le passé est fixé et l'avenir encore ouvert : Jean gagne dans certaines prolongations de la course, pas dans d'autres." },
+        { t: "Déontique : on lui permet de gagner.", pourquoi: "Aucune permission n'est invoquée." },
+        { t: "Quantificationnelle : certains coureurs gagnent.", pourquoi: "Il n'est pas question d'une généralité sur des coureurs, mais d'un seul coureur à un instant donné." },
+        { t: "Boulique : Jean désire gagner.", pourquoi: "Le désir de Jean n'est pas en cause ; la phrase dit ce que le cours des choses permet encore." },
+      ],
+    },
+    {
+      id: "m55",
+      niveau: 3,
+      notions: ["categories"],
+      type: "vraifaux",
+      affirmation: "Un événement futur peut être historiquement nécessaire (inévitable) à l'instant $t$ sans être déjà réalisé.",
+      juste: true,
+      pourquoi: "Est inévitable ce qui est vrai dans toutes les prolongations possibles de l'histoire jusqu'à $t$ : un événement à venir peut l'être (le soleil se lèvera demain), alors qu'il n'est pas encore arrivé.",
+    },
+    {
+      id: "m56",
+      niveau: 3,
+      notions: ["ontique"],
+      type: "qcm",
+      question: "« Si l'assassin est parmi les personnes présentes et s'il n'y a que quatre personnes, il est nécessairement l'une des quatre. » Cette nécessité est…",
+      options: [
+        { t: "logique : elle porte sur la conséquence, qui vaut par la seule forme du raisonnement.", juste: true, pourquoi: "Si les deux prémisses sont vraies, la conclusion l'est en vertu de la logique seule : c'est la nécessité de conséquence." },
+        { t: "ontique : elle tient à la nature de l'assassin.", pourquoi: "Rien dans la nature d'un assassin n'oblige à être l'une des quatre personnes ; c'est l'hypothèse qui le fait." },
+        { t: "déontique : il est obligatoire qu'il soit l'une des quatre.", pourquoi: "Aucune norme n'est en jeu." },
+        { t: "historique : le cours des événements l'a déjà fixé.", pourquoi: "On ne parle pas de passé ni d'avenir ouvert, mais d'une conséquence déductive." },
+      ],
+    },
+    {
+      id: "m57",
+      niveau: 3,
+      notions: ["ontique"],
+      type: "vraifaux",
+      affirmation: "Toute proposition nécessaire est une tautologie.",
+      juste: false,
+      pourquoi: "Faux : « un triangle a trois côtés » est nécessaire (par la définition du triangle) sans être tautologique, c'est-à-dire sans être vraie par sa seule forme. Les tautologies ne sont qu'un cas de nécessité, la nécessité logique.",
+    },
+    {
+      id: "m58",
+      niveau: 3,
+      notions: ["sens-large", "modes-trad"],
+      type: "vraifaux",
+      affirmation: "Selon Gardies, une modalité peut être un foncteur à plusieurs arguments, pourvu qu'un au moins soit propositionnel.",
+      juste: true,
+      pourquoi: "Un foncteur propositionnel forme une phrase à partir d'une ou de plusieurs phrases : « il est obligatoire, selon l'autorité *x*, que $p$ » a deux arguments, dont $p$ seul est propositionnel, et c'est une modalité au sens large.",
+    },
+    {
+      id: "m59",
+      niveau: 3,
+      notions: ["sens-large"],
+      type: "vraifaux",
+      affirmation: "Dans une logique intensionnelle, la valeur d'une phrase composée se calcule toujours à partir des valeurs de ses parties.",
+      juste: false,
+      pourquoi: "C'est la définition d'une logique extensionnelle. En logique intensionnelle, la valeur de « il croit qu'il pleut » ne se déduit pas de celle de « il pleut » : il faut regarder d'autres situations possibles.",
+    },
+    {
+      id: "m60",
+      niveau: 3,
+      notions: ["sens-large"],
+      type: "vraifaux",
+      affirmation: "Dans une logique extensionnelle, un modèle décrit un seul état du monde.",
+      juste: true,
+      pourquoi: "La valeur de chaque expression y est entièrement fixée par le modèle. Un modèle de Kripke, lui, assemble de nombreux états : un par monde.",
+    },
+    {
       id: "m27",
       niveau: 4,
       notions: ["dicto-re"],
@@ -821,6 +1231,33 @@ export const modalites: Chapitre = {
       dictionnaire: { p: "Paul est célibataire." },
       attendue: "p ∧ ◇¬p",
       l: "modale",
+    },
+    {
+      id: "m61",
+      niveau: 4,
+      notions: ["termes-premiers"],
+      type: "vraifaux",
+      affirmation: "Avec pour seuls termes premiers A ($□p$) et O ($◇¬p$), on définit les quatre autres termes de l'hexagone.",
+      juste: false,
+      pourquoi: "A et O sont contradictoires : O est $¬□p$, non-A. Ils n'apportent qu'une seule information et ne permettent pas de définir E, I, U ou Y, qui parlent de $□¬p$, un énoncé que A et O ne contiennent pas.",
+    },
+    {
+      id: "m62",
+      niveau: 4,
+      notions: ["termes-premiers"],
+      type: "nombre",
+      question: "Parmi les quinze relations entre deux des six termes de l'hexagone (A, E, I, O, U, Y), combien sont des tautologies, valides dans K sans l'axiome $□p → ◇p$ ?",
+      reponse: 11,
+      pourquoi: "Onze : A et O, E et I, U et Y contradictoires ; A→U ; E→U ; A et Y contraires ; E et Y contraires ; Y→I ; Y→O ; I et U subcontraires ; O et U subcontraires. Les quatre autres (A et E contraires, A→I, E→O, I et O subcontraires) exigent D.",
+    },
+    {
+      id: "m63",
+      niveau: 4,
+      notions: ["termes-premiers"],
+      type: "valide-modal",
+      formule: "¬(□p ∧ □¬p)",
+      systeme: "K",
+      consigne: "A et E sont contraires dans l'hexagone. Cette formule est-elle valide dans K ? Sinon, construis le contre-modèle : il montre pourquoi la relation exige $□p → ◇p$.",
     },
     {
       id: "m33",

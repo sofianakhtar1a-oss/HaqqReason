@@ -17,6 +17,11 @@ export const premierOrdre: Chapitre = {
     { id: "descriptions", nom: "Descriptions définies et portée modale" },
     { id: "essentialisme", nom: "Quantifier dans un contexte modal : l'objection de Quine et l'essentialisme" },
     { id: "contreparties", nom: "La théorie des contreparties de Lewis" },
+    { id: "syllogismes-modaux", nom: "Syllogismes modaux au premier ordre" },
+    { id: "indecidable-qs5", nom: "L'indécidabilité de S5 quantifié" },
+    { id: "nom-description", nom: "Nom propre et description : deux manières de désigner" },
+    { id: "nom-abrege", nom: "Le nom propre est-il une description abrégée ?" },
+    { id: "barcan-libre", nom: "Barcan, domaines variables et logique libre" },
   ],
   sections: [
     {
@@ -198,6 +203,10 @@ export const premierOrdre: Chapitre = {
           t: "Sur le plan syntaxique, la logique modale quantifiée la plus simple (K, les axiomes classiques des quantificateurs, la nécessitation) démontre déjà CBF, mais pas BF. On démontre BF dès que l'axiome de Brouwer est présent (en B et en S5), ou en l'ajoutant comme axiome. Ces démonstrations supposent l'**instanciation classique** : sans elle (logique libre), CBF tombe aussi. Le lien avec la sémantique est celui de la section précédente : CBF accompagne des domaines croissants, BF des domaines décroissants ; sur un cadre symétrique, croissant et décroissant coïncident, d'où des domaines constants sur chaque composante connexe.",
         },
         {
+          b: "rem",
+          t: "Quand les domaines varient vraiment, BF et CBF ne sont pas acceptables « modulo existence » : elles échangent $∀$ et $□$ en supposant implicitement que ce sont **les mêmes objets** qui sont considérés dans chaque monde. Kripke (1963) n'a pas changé la modalité mais l'axiomatique des quantificateurs : l'instanciation $∀xFx → Fa$ n'est plus admise pour un terme qui peut ne rien désigner dans le monde considéré (c'est une logique libre). Dans ce cadre, ni BF ni CBF ne sont des thèses, **même en S5**.",
+        },
+        {
           b: "retenir",
           titre: "à retenir sur Barcan",
           t: [
@@ -234,7 +243,7 @@ export const premierOrdre: Chapitre = {
         },
         {
           b: "p",
-          t: "Sémantiquement, c'est évident : si $x$ et $y$ désignent le même objet, ils le désignent partout, car on ne change pas l'objet quand on change de monde. On voit aussi que la **différence est nécessaire** : si $x ≠ y$, alors nécessairement $x ≠ y$. Attention : le résultat vaut pour les **variables**, et pour les constantes qui désignent le même objet dans tous les mondes. Il ne vaut pas pour n'importe quel terme.",
+          t: "Sémantiquement, c'est évident : si $x$ et $y$ désignent le même objet, ils le désignent partout, car on ne change pas l'objet quand on change de monde. On voit aussi que la **différence est nécessaire** : si $x ≠ y$ ($≠$ se lit « est différent de »), alors nécessairement $x ≠ y$. Attention : le résultat vaut pour les **variables**, et pour les constantes qui désignent le même objet dans tous les mondes. Il ne vaut pas pour n'importe quel terme.",
         },
         {
           b: "p",
@@ -256,6 +265,14 @@ export const premierOrdre: Chapitre = {
           t: [
             "Un terme est un **désignateur rigide** s'il désigne le même objet dans tous les mondes où cet objet existe (rigidité **faible**), ou, plus fort, dans tous les mondes (rigidité **forte**). Un terme qui change de dénotation d'un monde à l'autre est **non rigide**.",
             "Les noms propres (« Paris », « Socrate », « Hespérus »), les noms de nombres et les constantes du langage formel sont rigides. Les descriptions (« le président de la République », « l'inventeur de la dynamite ») ne le sont pas, en général.",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "« Le 43e président des États-Unis »", t: "Une description : elle désigne quiconque occupe la fonction. Dans un monde où Al Gore aurait été élu en 2000, elle désigne Gore. Elle est non rigide." },
+            { titre: "« George W. Bush »", t: "Un nom propre : il désigne le même homme dans tout monde où cet homme existe, qu'il soit ou non président. On peut donc dire sans contradiction que Bush aurait pu ne pas être le 43e président ; dire que le 43e président aurait pu ne pas être le 43e président serait absurde, au moins en lecture de dicto." },
+            { titre: "« Aristote » et « le précepteur d'Alexandre »", t: "Aristote aurait pu ne pas être précepteur d'Alexandre : la fonction est accidentelle. Si un autre philosophe avait pris cette charge, la description aurait désigné cet autre philosophe, tandis que le nom aurait continué de désigner Aristote." },
           ],
         },
         {
@@ -296,6 +313,18 @@ export const premierOrdre: Chapitre = {
         {
           b: "p",
           t: "Où est donc la faute ? L'argument paraît mener à une conclusion fausse (« nécessairement, le nombre des planètes est supérieur à 7 ») parce que l'on lit la conclusion en de dicto. Le raisonnement est valide si la description prend **portée large** (elle se comporte alors comme un terme rigide, et l'on peut substituer) ; il est invalide si elle prend portée étroite. La solution de Russell vaut pour toutes les descriptions : on les élimine, et l'on **marque la portée** par la place des quantificateurs. Les noms propres, eux, n'ont pas de portée à choisir : ils sont rigides.",
+        },
+        {
+          b: "h",
+          t: "Un nom est-il une description cachée ?",
+        },
+        {
+          b: "p",
+          t: "Considère l'énoncé : « Si Aristote n'avait pas écrit l'*Organon*, il n'aurait pas été Aristote. » Pour un partisan de la théorie descriptive (le nom abrège « l'auteur de l'*Organon* »), il est vrai : sans écrire l'*Organon*, personne ne satisfait la description, donc personne n'est Aristote. La description est alors interprétée dans le monde envisagé, c'est la lecture **de dicto**. Si le nom est rigide, l'énoncé est faux : en lecture **de re**, on prend l'homme qu'est Aristote dans le monde réel et l'on se demande ce qui lui serait arrivé ; il aurait pu ne pas écrire l'*Organon*, tout en restant lui-même. Kripke tire de cette épreuve (l'argument modal) l'une de ses raisons de refuser la théorie descriptive des noms.",
+        },
+        {
+          b: "p",
+          t: "La même opposition vaut pour une vraie description. « Le vainqueur de la course aurait pu ne pas être le vainqueur » est faux en de dicto, car aucun monde ne contient un vainqueur qui ne soit pas vainqueur : $◇∃x(Vx ∧ ∀y(Vy → y = x) ∧ ¬Vx)$ est contradictoire. La phrase est vraie en de re : $∃x(Vx ∧ ∀y(Vy → y = x) ∧ ◇¬Vx)$ dit que l'homme qui a gagné aurait pu perdre.",
         },
       ],
     },
@@ -365,6 +394,50 @@ export const premierOrdre: Chapitre = {
             "Une description qui prend portée large se comporte comme un terme rigide.",
             "Quantifier dans une modalité fait parler d'essences : c'est le point de l'objection de Quine. Kripke l'accepte ; Lewis la contourne par les contreparties.",
           ],
+        },
+      ],
+    },
+    {
+      id: "syllogismes",
+      titre: "Syllogismes modaux et indécidabilité",
+      blocs: [
+        {
+          b: "h",
+          t: "Un syllogisme qui déraille",
+        },
+        {
+          b: "p",
+          t: "Reprends le syllogisme : « Tous les chats sont des mammifères ; il est possible que Tom soit un chat ; donc il est possible que Tom soit un mammifère. » Il a l'air irréprochable, et il est **invalide** si la première prémisse est une simple vérité de fait, $∀x(Cx → Mx)$. Voici un modèle : en $w_1$ (le monde réel), Tom n'est pas un chat et tous les chats sont des mammifères ; $w_1$ voit $w_2$, où Tom est un chat qui n'est pas un mammifère. La première prémisse est vraie en $w_1$, la deuxième aussi, mais Tom n'est mammifère dans aucun monde accessible : la conclusion est fausse.",
+        },
+        {
+          b: "p",
+          t: "Il suffit de rendre la prémisse **nécessaire** : $□∀x(Cx → Mx)$, $◇Ct ⊨ ◇Mt$ est valide en K. Si $w_2$ est accessible et que $Ct$ y est vrai, la prémisse nécessaire donne $Ct → Mt$ en $w_2$, donc $Mt$ y est vrai.",
+        },
+        {
+          b: "p",
+          t: "Même diagnostic pour *Barbara* avec prémisses nécessaires : de $□∀x(Ax → Mx)$ et $□∀x(Hx → Ax)$, on conclut $□∀x(Hx → Mx)$ (valide en K : dans chaque monde accessible, les deux prémisses donnent $Hx → Mx$). Si la deuxième prémisse n'est qu'un fait, $∀x(Hx → Ax)$, la conclusion n'est plus nécessaire : un monde accessible peut contenir un $H$ qui n'est pas $A$. La nécessité de la conclusion exige celle des **deux** prémisses.",
+        },
+        {
+          b: "h",
+          t: "S5 quantifié est indécidable",
+        },
+        {
+          b: "p",
+          t: "Au niveau propositionnel, S5 est décidable (le chapitre « Correction, complétude, décidabilité » le montre). Avec des quantificateurs, tout change.",
+        },
+        {
+          b: "thm",
+          nom: "Indécidabilité de S5 quantifié (Kripke, 1962)",
+          t: "L'ensemble des formules valides de S5 du premier ordre n'est pas décidable, même quand les seuls prédicats sont monadiques (à un seul argument), à condition de garder $∀$, $∃$ et les deux modalités.",
+          preuve: [
+            "Idée. La logique classique du premier ordre avec un prédicat binaire est indécidable (Church, Turing). On traduit chaque formule classique en remplaçant chaque atome binaire $R(x,y)$ par $◇(Px ∧ Qy)$, où $P$ et $Q$ sont monadiques.",
+            "Cette traduction est fidèle, parce qu'en S5 à domaines constants la valeur de $◇(Px ∧ Qy)$ ne dépend pas du monde où on l'évalue. Tout modèle de la formule classique donne un modèle modal : on crée un monde par couple *(a, b)* de la relation, où $P$ vaut exactement $a$ et $Q$ exactement $b$. Réciproquement, tout modèle modal définit une relation binaire sur les individus par $◇(Px ∧ Qy)$.",
+            "Un algorithme décidant la validité en S5 quantifié déciderait donc la validité classique, ce qui est impossible. Il s'agit d'une esquisse : les détails, notamment le traitement des domaines, sont chez Kripke et chez Hughes et Cresswell.",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Ce résultat n'a rien d'étonnant : les mondes jouent le rôle d'un **second argument**. Un prédicat monadique modal est un prédicat à deux places (individu, monde) déguisé, et la logique du premier ordre avec un prédicat binaire est déjà indécidable.",
         },
       ],
     },
@@ -440,6 +513,16 @@ export const premierOrdre: Chapitre = {
       affirmation: "Selon Kripke, un nom propre comme « Socrate » est un désignateur rigide.",
       juste: true,
       pourquoi: "Un nom propre désigne le même objet dans tous les mondes où cet objet existe ; c'est ce qui le distingue d'une description, qui désigne selon les circonstances.",
+      l: "modale-po",
+    },
+    {
+      id: "o40",
+      niveau: 1,
+      notions: ["nom-description"],
+      type: "vraifaux",
+      affirmation: "« Le 43e président des États-Unis » est un désignateur rigide, comme « George W. Bush ».",
+      juste: false,
+      pourquoi: "Une description désigne celui qui satisfait la condition : dans un monde où un autre candidat aurait été élu, elle désigne cet autre candidat. Le nom, lui, désigne le même homme.",
       l: "modale-po",
     },
     {
@@ -530,6 +613,44 @@ export const premierOrdre: Chapitre = {
       affirmation: "Avec des domaines variables, la règle d'instanciation $∀xφ → φ(a)$ reste valable sans condition pour toute constante $a$.",
       juste: false,
       pourquoi: "La constante peut désigner un objet qui n'existe pas dans le monde où l'on évalue : le $∀$ ne parcourt que le domaine de ce monde. On remplace la règle par $(∀xφ ∧ ∃y(y = a)) → φ(a)$, comme en logique libre.",
+      l: "modale-po",
+    },
+    {
+      id: "o41",
+      niveau: 2,
+      notions: ["nom-description", "rigides"],
+      type: "qcm",
+      question: "Laquelle de ces phrases est vraie sans réserve ?",
+      options: [
+        { t: "Aristote aurait pu ne pas être le précepteur d'Alexandre.", juste: true, pourquoi: "Le nom désigne l'homme lui-même ; être précepteur d'Alexandre est pour lui une circonstance accidentelle." },
+        { t: "Le précepteur d'Alexandre aurait pu ne pas être le précepteur d'Alexandre.", pourquoi: "En lecture de dicto elle est contradictoire ; la lecture de re est vraie mais ce n'est pas ce que dit la phrase prise naturellement." },
+        { t: "Aristote aurait pu ne pas être Aristote.", pourquoi: "Un objet est nécessairement identique à lui-même." },
+        { t: "Aucune.", pourquoi: "La première est vraie." },
+      ],
+      l: "modale-po",
+    },
+    {
+      id: "o42",
+      niveau: 2,
+      notions: ["syllogismes-modaux"],
+      type: "vraifaux",
+      affirmation: "De « tous les chats sont des mammifères » (simple vérité de fait) et « il est possible que Tom soit un chat », on peut conclure « il est possible que Tom soit un mammifère ».",
+      juste: false,
+      pourquoi: "Un monde accessible peut contenir Tom comme chat non mammifère, la première prémisse n'étant vraie que dans le monde réel. Avec $□∀x(Cx → Mx)$, la conclusion suivrait.",
+      l: "modale-po",
+    },
+    {
+      id: "o49",
+      niveau: 2,
+      notions: ["barcan-libre", "barcan"],
+      type: "qcm",
+      question: "Que modifie Kripke (1963) pour que BF et CBF cessent d'être des thèses en S5 ?",
+      options: [
+        { t: "L'axiomatique des quantificateurs : l'instanciation n'est plus valable pour un terme qui peut ne rien désigner.", juste: true, pourquoi: "C'est le passage à une logique libre." },
+        { t: "La relation d'accessibilité, qui cesse d'être une équivalence.", pourquoi: "On reste en S5." },
+        { t: "Les règles propositionnelles de la logique classique.", pourquoi: "Seule la partie quantificationnelle change." },
+        { t: "La règle de nécessitation, supprimée.", pourquoi: "Elle est conservée." },
+      ],
       l: "modale-po",
     },
     {
@@ -651,6 +772,54 @@ export const premierOrdre: Chapitre = {
       l: "modale-po",
     },
     {
+      id: "o43",
+      niveau: 3,
+      notions: ["syllogismes-modaux"],
+      type: "qcm",
+      question: "Quelles prémisses garantissent $□∀x(Hx → Mx)$ ?",
+      options: [
+        { t: "$□∀x(Ax → Mx)$ et $□∀x(Hx → Ax)$.", juste: true, pourquoi: "Dans chaque monde accessible, on enchaîne les deux implications." },
+        { t: "$□∀x(Ax → Mx)$ et $∀x(Hx → Ax)$.", pourquoi: "La deuxième n'est vraie que dans le monde actuel : dans un monde accessible, un $H$ peut ne pas être $A$." },
+        { t: "$∀x(Ax → Mx)$ et $∀x(Hx → Ax)$.", pourquoi: "On obtient seulement $∀x(Hx → Mx)$, sans nécessité." },
+        { t: "$◇∀x(Ax → Mx)$ et $◇∀x(Hx → Ax)$.", pourquoi: "Deux possibilités peuvent porter sur des mondes différents." },
+      ],
+      l: "modale-po",
+    },
+    {
+      id: "o44",
+      niveau: 3,
+      notions: ["nom-abrege"],
+      type: "qcm",
+      question: "Selon la lecture de re, que dit « Si Aristote n'avait pas écrit l'*Organon*, il n'aurait pas été Aristote » ?",
+      options: [
+        { t: "Elle est fausse : l'homme qu'est Aristote aurait pu ne pas écrire l'*Organon* sans cesser d'être lui-même.", juste: true, pourquoi: "Avec un nom rigide, l'homme est fixé dans le monde réel avant d'examiner les mondes envisagés." },
+        { t: "Elle est vraie, car le nom abrège une description.", pourquoi: "C'est la thèse descriptive, que la lecture de re écarte." },
+        { t: "Elle est vraie par définition du mot « écrire ».", pourquoi: "Le mot « écrire » n'intervient pas dans la valeur de vérité." },
+        { t: "Elle n'a pas de valeur de vérité.", pourquoi: "Elle en a une dans chaque lecture." },
+      ],
+      l: "modale-po",
+    },
+    {
+      id: "o45",
+      niveau: 3,
+      notions: ["nom-abrege", "descriptions"],
+      type: "vraifaux",
+      affirmation: "La phrase « le vainqueur de la course aurait pu ne pas être le vainqueur » est vraie en lecture de re et fausse en lecture de dicto.",
+      juste: true,
+      pourquoi: "De re : l'homme qui a gagné aurait pu perdre. De dicto : on devrait trouver un monde où le vainqueur n'est pas vainqueur, ce qui est contradictoire.",
+      l: "modale-po",
+    },
+    {
+      id: "o46",
+      niveau: 3,
+      notions: ["barcan-libre"],
+      type: "vraifaux",
+      affirmation: "Dans la logique libre de Kripke (1963), BF et CBF restent valides en S5.",
+      juste: false,
+      pourquoi: "L'instanciation $∀xFx → Fa$ y est restreinte aux termes qui désignent quelque chose dans le monde considéré ; BF et CBF cessent d'être des thèses, même en S5.",
+      l: "modale-po",
+    },
+    {
       id: "o23",
       niveau: 4,
       notions: ["rigides"],
@@ -756,6 +925,30 @@ export const premierOrdre: Chapitre = {
         { t: "Que l'identité est toujours nécessaire.", pourquoi: "C'est la thèse de Barcan Marcus et de Kripke, que Gibbard met en cause." },
         { t: "Que la loi de Leibniz est fausse.", pourquoi: "La discussion porte sur la nécessité de l'identité, non sur le principe d'indiscernabilité en général." },
       ],
+      l: "modale-po",
+    },
+    {
+      id: "o47",
+      niveau: 4,
+      notions: ["indecidable-qs5"],
+      type: "qcm",
+      question: "Pourquoi S5 quantifié, même avec des prédicats monadiques, est-il indécidable ?",
+      options: [
+        { t: "On peut y simuler un prédicat binaire par $◇(Px ∧ Qy)$, ce qui ramène à l'indécidabilité du premier ordre classique.", juste: true, pourquoi: "C'est l'idée de Kripke (1962) : les mondes jouent le rôle d'un second argument." },
+        { t: "Parce que S5 propositionnel est déjà indécidable.", pourquoi: "S5 propositionnel est décidable." },
+        { t: "Parce que S5 n'a pas de modèle fini.", pourquoi: "S5 propositionnel a la propriété du modèle fini ; l'indécidabilité vient des quantificateurs." },
+        { t: "Parce que la relation d'accessibilité de S5 est symétrique.", pourquoi: "La symétrie n'a rien à voir avec ce résultat." },
+      ],
+      l: "modale-po",
+    },
+    {
+      id: "o48",
+      niveau: 4,
+      notions: ["indecidable-qs5"],
+      type: "vraifaux",
+      affirmation: "Le résultat de Kripke (1962) signifie qu'aucun système de preuve ne peut axiomatiser S5 quantifié.",
+      juste: false,
+      pourquoi: "L'indécidabilité n'interdit pas l'axiomatisation : l'ensemble des formules valides peut être énumérable (semi-décidable) sans être décidable. Il interdit seulement un algorithme qui réponde toujours.",
       l: "modale-po",
     },
     {

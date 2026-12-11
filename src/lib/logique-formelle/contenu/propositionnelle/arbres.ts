@@ -16,6 +16,8 @@ export const arbres: Chapitre = {
     { id: "terminaison", nom: "Terminaison et taille de l'arbre" },
     { id: "metatheoremes", nom: "Correction et complétude de la méthode" },
     { id: "comparaison", nom: "Comparaison avec les tables et les autres méthodes" },
+    { id: "arbre-valuations", nom: "Arbre des valuations (arbre sémantique) : nœuds-lettres, arêtes-valeurs" },
+    { id: "noeud-echec", nom: "Nœud d'échec, arbre fermé, témoin falsifié" },
   ],
   sections: [
     {
@@ -381,6 +383,78 @@ export const arbres: Chapitre = {
       ],
     },
     {
+      id: "valuations",
+      titre: "L'arbre des valuations",
+      blocs: [
+        {
+          b: "p",
+          t: "Il existe une autre sorte d'arbre, plus ancienne dans l'esprit, qui ne décompose aucune formule : il **énumère les valuations**. On l'appelle **arbre sémantique** (ou arbre de décision sur les lettres). Il sert de fil conducteur à plusieurs preuves de métathéorie (complétude de la résolution, compacité) et il prépare les diagrammes de décision binaires du chapitre « Formes normales ».",
+        },
+        {
+          b: "def",
+          titre: "arbre des valuations",
+          t: [
+            "On range les lettres d'un ensemble $S$ de formules en une liste $p₁$, $p₂$, … (finie, ou infinie si $S$ en utilise une infinité). L'**arbre des valuations** est l'arbre binaire dont les nœuds de profondeur n − 1 sont étiquetés par la lettre $pₙ$ : de chacun partent deux arêtes, l'une qui donne la valeur **faux** à $pₙ$ (à gauche), l'autre la valeur **vrai** (à droite).",
+            "Un nœud représente la **valuation partielle** lue sur le chemin qui le relie à la racine (celle de la racine est vide). Une branche complète représente une valuation sur toutes les lettres ; une branche infinie, une valuation totale d'un ensemble infini de lettres. Chaque lettre étiquette donc exactement un nœud de chaque branche.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "ne pas confondre avec l'arbre de réfutation",
+          t: "Dans l'arbre de réfutation des sections précédentes, les nœuds portent des **formules** et les arêtes ne portent rien ; ici les nœuds portent des **lettres** et les arêtes des **valeurs**. L'un décompose, l'autre énumère. Ils répondent à la même question, mais ne se lisent pas de la même manière.",
+        },
+        {
+          b: "ex",
+          titre: "un arbre à deux étages",
+          t: "Pour ${p ∨ q, ¬p}$, l'arbre à deux étages a quatre feuilles : ($p$, $q$) vaut (F, F), (F, V), (V, F) ou (V, V). Seule (F, V) satisfait l'ensemble : $¬p$ exige $p$ faux, puis $p ∨ q$ exige $q$ vrai.",
+        },
+        {
+          b: "def",
+          titre: "nœud d'échec, arbre fermé",
+          t: [
+            "Une valuation partielle **falsifie** une formule $φ$ quand toutes les valuations totales qui la prolongent rendent $φ$ fausse. Pour une clause, c'est le cas dès que tous ses littéraux ont reçu une valeur et sont faux.",
+            "Un **nœud d'échec** pour $φ ∈ S$ est un nœud dont la valuation partielle falsifie $φ$ et qui est le plus proche de la racine sur sa branche (aucun de ses ancêtres ne falsifie $φ$). On étiquette ce nœud par la formule $φ$ falsifiée, son **témoin**. L'**arbre fermé** est l'arbre qu'on coupe au premier nœud d'échec de chaque branche : ses feuilles sont des nœuds d'échec.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Cette définition demande une précaution de lecture : « $I$ falsifie $φ$ » ne veut pas dire « $I$ ne satisfait pas $φ$ » au sens large, mais « **aucune** extension de $I$ ne satisfait $φ$ ». Une valuation partielle qui n'a pas encore décidé de $φ$ ne la falsifie pas.",
+        },
+        {
+          b: "ex",
+          titre: "un arbre fermé, pas à pas",
+          t: [
+            "Ensemble $S$ : $p ∨ q ∨ ¬r$, $q ∨ r$, $¬p ∨ ¬q ∨ r$, $¬p ∨ ¬r$, $p ∨ ¬q$. Ordre des lettres : $p$, $q$, $r$.",
+            "Branche $p$ faux. Si $q$ est vrai, $p ∨ ¬q$ est falsifiée : échec dès le deuxième étage. Si $q$ est faux, on teste $r$ : $r$ vrai falsifie $p ∨ q ∨ ¬r$ ; $r$ faux falsifie $q ∨ r$.",
+            "Branche $p$ vrai. Si $q$ est vrai : $r$ vrai falsifie $¬p ∨ ¬r$ ; $r$ faux falsifie $¬p ∨ ¬q ∨ r$. Si $q$ est faux : $r$ vrai falsifie encore $¬p ∨ ¬r$ ; $r$ faux falsifie $q ∨ r$.",
+            "Sept feuilles, toutes des échecs : l'ensemble est insatisfiable. Si on change l'ordre des lettres, la forme de l'arbre change, pas le verdict.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "arbre fermé fini et compacité",
+          t: "Si $S$ est insatisfiable, toute branche de son arbre des valuations rencontre un nœud d'échec, et l'arbre fermé est **fini**. Les témoins de ses feuilles forment un sous-ensemble fini de $S$, lui-même insatisfiable.",
+          preuve: [
+            "Soit une branche, finie ou infinie, et la valuation $v$ qu'elle représente (totale sur les lettres de la branche). Comme $S$ est insatisfiable, une formule $φ ∈ S$ est fausse sous $v$. Or $φ$ ne mentionne qu'un nombre fini de lettres : dès que toutes ces lettres ont reçu leur valeur sur la branche, la valuation partielle falsifie $φ$. Un nœud d'échec existe donc à profondeur finie, ce qui borne la branche coupée.",
+            "L'arbre fermé n'a donc aucune branche infinie. Il est binaire, donc **finiment branchant** : le lemme de König (un arbre finiment branchant et infini a une branche infinie) montre qu'il est fini.",
+            "Chaque feuille est un échec avec un témoin ; les témoins sont en nombre fini. Un ensemble qui contient tous les témoins n'est satisfait par aucune valuation, puisque chacune suit une branche et tombe sur un témoin falsifié. C'est la **compacité** du calcul propositionnel : un ensemble insatisfiable a une partie finie insatisfiable.",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Cet arbre n'est pas seulement un outil de preuve : lu avec les clauses de l'ensemble, il est isomorphe à une réfutation par résolution et à l'exécution d'une version simplifiée de DPLL (voir le chapitre « Résolution et SAT »).",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Arbre des valuations : nœuds = lettres, arêtes = valeurs, branche = valuation (partielle si on s'arrête avant le bout).",
+            "Nœud d'échec : la valuation partielle falsifie déjà une formule de l'ensemble, quelle que soit la suite.",
+            "Ensemble insatisfiable : toute branche rencontre un échec ; l'arbre fermé est fini (König), d'où la compacité.",
+          ],
+        },
+      ],
+    },
+    {
       id: "comparaison",
       titre: "Arbres, tables et autres méthodes",
       blocs: [
@@ -615,6 +689,24 @@ export const arbres: Chapitre = {
       ],
     },
     {
+      id: "a38",
+      niveau: 2,
+      notions: ["arbre-valuations"],
+      type: "vraifaux",
+      affirmation: "Dans l'arbre des valuations, les nœuds portent des formules et les arêtes des lettres.",
+      juste: false,
+      pourquoi: "C'est l'inverse : les nœuds portent des **lettres** et les arêtes les **valeurs** (faux à gauche, vrai à droite). Ce sont les nœuds de l'arbre de réfutation qui portent des formules.",
+    },
+    {
+      id: "a39",
+      niveau: 2,
+      notions: ["arbre-valuations"],
+      type: "nombre",
+      question: "Combien de feuilles a l'arbre complet des valuations d'un ensemble qui utilise les lettres $p$, $q$ et $r$ (sans le couper) ?",
+      reponse: 8,
+      pourquoi: "Chaque lettre double le nombre de branches : 2 × 2 × 2 = 8 valuations, donc 8 feuilles.",
+    },
+    {
       id: "a13",
       niveau: 3,
       notions: ["derives", "alpha"],
@@ -732,6 +824,27 @@ export const arbres: Chapitre = {
       explication: "L'arbre de la formule garde une branche ouverte (avec $p$ faux, elle est vraie), et l'arbre de sa négation aussi (avec $p$ vrai, elle est fausse) : elle est contingente.",
     },
     {
+      id: "a40",
+      niveau: 3,
+      notions: ["arbre-valuations", "noeud-echec"],
+      type: "nombre",
+      question: "Pour ${p, ¬p ∨ q, ¬q}$, avec l'ordre $p$, $q$, combien de feuilles a l'arbre fermé (coupé au premier nœud d'échec de chaque branche) ?",
+      reponse: 3,
+      pourquoi: "Branche $p$ faux : la clause $p$ est falsifiée tout de suite (une feuille). Branche $p$ vrai : si $q$ est faux, $¬p ∨ q$ est falsifiée ; si $q$ est vrai, $¬q$ l'est. Au total 1 + 2 = 3 feuilles, toutes des échecs : l'ensemble est insatisfiable.",
+    },
+    {
+      id: "a41",
+      niveau: 3,
+      notions: ["noeud-echec"],
+      type: "qcm",
+      question: "Dans l'arbre des valuations de ${p ∨ q ∨ r}$, avec l'ordre $p$, $q$, $r$, à quel moment la clause est-elle falsifiée ?",
+      options: [
+        { t: "Seulement au troisième étage, pour $p$, $q$ et $r$ faux", juste: true, pourquoi: "Une clause n'est falsifiée que lorsque tous ses littéraux ont reçu une valeur et sont faux : il faut donc avoir décidé les trois lettres." },
+        { t: "Dès que $p$ est faux", pourquoi: "Tant que $q$ et $r$ ne sont pas décidés, une extension peut encore rendre la clause vraie : la valuation partielle ne la falsifie pas." },
+        { t: "Dès qu'une des trois lettres est fausse", pourquoi: "Une lettre fausse laisse les deux autres libres de rendre la clause vraie." },
+      ],
+    },
+    {
       id: "a22",
       niveau: 4,
       notions: ["contre-exemple", "metatheoremes"],
@@ -775,6 +888,27 @@ export const arbres: Chapitre = {
       premisses: ["p → (q ∨ r)", "q → s", "r → s"],
       conclusion: "p → s",
       explication: "Un dilemme constructif déguisé. À la racine, $¬(p → s)$ donne $p$ et $¬s$ ; ensuite $p → (q ∨ r)$ force $q ∨ r$, et chacune de ses branches ($q$, puis $r$) amène $s$ par $q → s$ ou $r → s$, qui contredit $¬s$. L'arbre se ferme.",
+    },
+    {
+      id: "a42",
+      niveau: 4,
+      notions: ["arbre-valuations", "noeud-echec"],
+      type: "nombre",
+      question: "Pour l'ensemble ${p ∨ q ∨ ¬r, q ∨ r, ¬p ∨ ¬q ∨ r, ¬p ∨ ¬r, p ∨ ¬q}$, avec l'ordre $r$, $q$, $p$, combien de feuilles a l'arbre fermé ?",
+      reponse: 7,
+      pourquoi: "Branche $r$ faux : $q$ faux falsifie $q ∨ r$ (une feuille au deuxième étage) ; $q$ vrai laisse $p$ décider, et $p$ faux falsifie $p ∨ ¬q$ tandis que $p$ vrai falsifie $¬p ∨ ¬q ∨ r$ (deux feuilles). Branche $r$ vrai : pour $q$ faux, $p$ faux falsifie $p ∨ q ∨ ¬r$ et $p$ vrai falsifie $¬p ∨ ¬r$ ; pour $q$ vrai, $p$ faux falsifie $p ∨ ¬q$ et $p$ vrai falsifie $¬p ∨ ¬r$ (quatre feuilles). Au total 1 + 2 + 4 = 7 feuilles.",
+    },
+    {
+      id: "a43",
+      niveau: 4,
+      notions: ["noeud-echec", "metatheoremes"],
+      type: "qcm",
+      question: "Pourquoi l'arbre fermé d'un ensemble **infini** insatisfiable de formules est-il fini ?",
+      options: [
+        { t: "Il n'a aucune branche infinie (chaque formule ne dépend que de lettres en nombre fini) et il est binaire : le lemme de König s'applique", juste: true, pourquoi: "Une branche infinie représenterait une valuation totale ; elle falsifierait une formule de l'ensemble, à profondeur finie, et serait coupée. Un arbre finiment branchant sans branche infinie est fini." },
+        { t: "Parce qu'un ensemble infini a toujours un nombre fini de lettres", pourquoi: "C'est faux : il peut y avoir une infinité de lettres. C'est la finitude de chaque formule, non celle de l'alphabet, qui compte." },
+        { t: "Parce qu'on coupe l'arbre après un nombre fixé d'étages", pourquoi: "On coupe au premier nœud d'échec de chaque branche, pas à une profondeur fixée ; l'argument de finitude est justement ce qu'il faut démontrer." },
+      ],
     },
     {
       id: "a35",

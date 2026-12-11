@@ -17,6 +17,17 @@ export const resolution: Chapitre = {
     { id: "sat", nom: "Le problème SAT, NP-complétude (Cook-Levin)" },
     { id: "2sat", nom: "2-SAT et le graphe d'implications" },
     { id: "applications", nom: "Applications : sudoku, planification, vérification" },
+    { id: "separation", nom: "Séparation par une lettre, notation K_{x←⊤}, version nue" },
+    { id: "res-te-aff", nom: "Les règles (res), (te), (aff) et les systèmes R₀, R′₀" },
+    { id: "noeud-inference", nom: "Nœud d'inférence, complétude par l'arbre des valuations" },
+    { id: "sature-complet", nom: "Ensemble complet (saturé au sens de Lindenbaum), preuve par un modèle" },
+    { id: "lemme-deduction-clauses", nom: "Lemme de déduction pour les clauses" },
+    { id: "dpll-regles", nom: "DPLL comme système de règles : Pure(F), inversibilité, mesure ‖F‖" },
+    { id: "reduction-cook-levin", nom: "Réduction polynomiale, Cook-Levin en détail" },
+    { id: "2sat-nl", nom: "2-SAT est NL-complet" },
+    { id: "max-sat", nom: "MAX-SAT et réduction de 3-SAT à Max-2-SAT" },
+    { id: "refutation-vide", nom: "Recherche d'une réfutation en partant de la clause vide" },
+    { id: "refutation-conp", nom: "RÉFUTATION, coNP-complétude, borne 3ⁿ" },
   ],
   sections: [
     {
@@ -198,7 +209,7 @@ export const resolution: Chapitre = {
         {
           b: "piege",
           titre: "complétude réfutationnelle, pas complétude tout court",
-          t: "La résolution ne **dérive** pas toutes les conséquences : de ${p}$ on ne peut pas tirer ${p, q}$, qui en est pourtant une conséquence (il manque une règle d'affaiblissement). Elle dérive en revanche, pour toute conséquence non tautologique, une clause qui la **subsume**. Et elle reconnaît tous les ensembles insatisfiables. C'est suffisant, par la méthode de la réfutation.",
+          t: "La résolution ne **dérive** pas toutes les conséquences : de ${p}$ on ne peut pas tirer ${p, q}$, qui en est pourtant une conséquence (il manque une règle d'affaiblissement). Elle dérive en revanche, pour toute conséquence non tautologique, une clause qui la **subsume**. Et elle reconnaît tous les ensembles insatisfiables. C'est suffisant, par la méthode de la réfutation. Pour dériver réellement toute conséquence, la section « Dériver toute conséquence » ajoute deux règles.",
         },
         {
           b: "histoire",
@@ -208,6 +219,123 @@ export const resolution: Chapitre = {
         {
           b: "rem",
           t: "La résolution n'est pas efficace dans le pire des cas. Haken (1985) a montré que les réfutations du **principe des tiroirs** (« on ne peut pas ranger n+1 pigeons dans n trous sans en mettre deux dans le même ») sont toutes de taille exponentielle. Il existe donc des ensembles de clauses dont l'insatisfiabilité est évidente et dont toute réfutation par résolution est gigantesque.",
+        },
+      ],
+    },
+    {
+      id: "completude",
+      titre: "Dériver toute conséquence : (te), (aff) et deux preuves de complétude",
+      blocs: [
+        {
+          b: "p",
+          t: "La résolution seule réfute tout ensemble insatisfiable, mais ne dérive pas toute conséquence. Ajoutons deux règles très simples pour combler ce manque, puis démontrons la complétude de deux façons : en suivant un arbre de valuations, puis en construisant un modèle.",
+        },
+        {
+          b: "def",
+          titre: "les trois règles",
+          t: [
+            "On manipule des clauses vues comme des ensembles de littéraux ; la virgule désigne la réunion, et la clause vide, notée □ ici et ⊥ dans « Formes normales », est la même clause.",
+            "**(res)** : de $C ∪ {p}$ et $D ∪ {¬p}$, tirer $C ∪ D$. **(te)** (tiers exclu) : tirer ${p, ¬p}$, sans aucune prémisse. **(aff)** (affaiblissement) : de $C$, tirer $C ∪ {l}$ pour n'importe quel littéral $l$. Le résultat de (res) est un ensemble : un littéral commun aux deux parents n'y figure qu'une fois (c'est la factorisation implicite).",
+          ],
+        },
+        {
+          b: "p",
+          t: "Pour distinguer les systèmes, on note R₀ le système qui n'a que (res), et R′₀ celui qui a les trois règles. Écrire « S dérive C dans R₀ » ou « dans R′₀ » évite toute ambiguïté ; sans précision, ce chapitre parle de R₀. De ${p}$, le système R′₀ dérive ${p, q}$ par (aff) ; R₀ ne le peut pas, comme l'indique le piège de la section précédente.",
+        },
+        {
+          b: "thm",
+          nom: "correction pour une clause quelconque",
+          t: "Si $C$ se dérive de $S$ dans R′₀, alors toute valuation qui satisfait $S$ satisfait $C$.",
+          preuve: "Par induction sur la dérivation. Une clause de $S$ est satisfaite par tout modèle de $S$. Pour (res) : soit $v$ un modèle de $S$ ; par hypothèse, $v$ satisfait $C ∪ {p}$ et $D ∪ {¬p}$, donc un littéral de chacune ; ces deux littéraux ne sont pas $p$ et $¬p$ à la fois (un seul des deux est vrai), donc l'un des deux au moins se trouve dans $C$ ou dans $D$, donc dans $C ∪ D$. Pour (te) : ${p, ¬p}$ est vraie sous toute valuation. Pour (aff) : si $C$ est vraie, $C$ plus un littéral l'est aussi. Le théorème de correction du début du chapitre, qui parle de □, en découle : □ est fausse, donc $S$ n'a pas de modèle.",
+        },
+        {
+          b: "rem",
+          t: "Une réfutation est une suite **finie** : elle n'emploie qu'un nombre fini de clauses de $S$. Même si $S$ est infini, la complétude ci-dessous dit donc qu'un sous-ensemble fini insatisfiable existe, ce qui est la compacité. La preuve par arbres l'établit sans détour.",
+        },
+        {
+          b: "h",
+          t: "Première preuve : par l'arbre des valuations",
+        },
+        {
+          b: "p",
+          t: "On reprend l'arbre fermé du chapitre « La méthode des arbres » (section « L'arbre des valuations »). Pour un ensemble $S$ insatisfiable, il est fini : ses feuilles sont des nœuds d'échec, étiquetés par une clause de $S$ que la branche falsifie.",
+        },
+        {
+          b: "def",
+          titre: "nœud d'inférence",
+          t: "Un **nœud d'inférence** est un nœud interne de l'arbre fermé dont les deux fils sont des nœuds d'échec. Il n'est pas lui-même un nœud d'échec : sinon on aurait coupé la branche plus haut.",
+        },
+        {
+          b: "thm",
+          nom: "existence d'un nœud d'inférence",
+          t: "Un arbre fermé qui n'est pas réduit à sa racine contient un nœud d'inférence.",
+          preuve: "Dans cet arbre, chaque nœud interne a exactement deux fils. Prenons un nœud interne de profondeur maximale (il en existe un, puisque la racine est interne). Ses fils sont plus profonds que lui : ce ne peuvent pas être des nœuds internes, ce sont des feuilles, donc des nœuds d'échec.",
+        },
+        {
+          b: "thm",
+          nom: "complétude réfutationnelle (par les arbres)",
+          t: "Si $S$ est insatisfiable, on dérive □ de $S$ avec la seule règle (res). De plus, la réfutation obtenue compte au plus 2ⁿ − 1 résolutions si $S$ n'utilise que $n$ lettres.",
+          preuve: [
+            "On montre, par récurrence forte sur le nombre de nœuds d'un arbre fermé de $S$, qu'on dérive □. Si l'arbre est réduit à sa racine, la racine est un échec : une clause de $S$ est falsifiée par la valuation vide, c'est □ elle-même.",
+            "Sinon, soit $N$ un nœud d'inférence, étiqueté par la lettre $p$, et $I$ la valuation partielle de $N$. Le fils « $p$ faux » est un échec : sa clause témoin $C₁ ∈ S$ est falsifiée par $I$ prolongée par « $p$ faux », mais pas par $I$ (sinon $N$ serait un échec). Elle contient donc $p$, et tous ses autres littéraux sont faux sous $I$. De même, le témoin $C₂$ du fils « $p$ vrai » contient $¬p$, et ses autres littéraux sont faux sous $I$.",
+            "La résolvante C = (C₁ ∖ {p}) ∪ (C₂ ∖ {¬p}) est donc falsifiée par $I$. Pour l'ensemble $S ∪ {C}$, qui reste insatisfiable, le nœud $N$ (ou l'un de ses ancêtres) est un échec : son arbre fermé est strictement plus petit. Par hypothèse de récurrence, on en dérive □ ; comme $C$ se dérive de $S$ en un pas, on dérive □ de $S$.",
+            "Chaque étape retire au moins un nœud interne de l'arbre, qui en compte au plus 2ⁿ − 1 : d'où la borne.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "lire la réfutation dans l'arbre",
+          t: [
+            "Reprenons l'ensemble ${p ∨ q ∨ ¬r, q ∨ r, ¬p ∨ ¬q ∨ r, ¬p ∨ ¬r, p ∨ ¬q}$ et son arbre fermé à sept feuilles (ordre $p$, $q$, $r$). Les deux feuilles sous « $p$ faux, $q$ faux » ont pour témoins $p ∨ q ∨ ¬r$ et $q ∨ r$ : leur résolvante sur $r$ est $p ∨ q$. Sous « $p$ faux, $q$ vrai », la feuille a pour témoin $p ∨ ¬q$. On résout $p ∨ q$ et $p ∨ ¬q$ : on obtient ${p}$.",
+            "Sous « $p$ vrai », on obtient de même ${¬p ∨ q}$ (témoins $¬p ∨ ¬r$ et $q ∨ r$) et ${¬p ∨ ¬q}$ (témoins $¬p ∨ ¬r$ et $¬p ∨ ¬q ∨ r$), d'où ${¬p}$. Enfin ${p}$ et ${¬p}$ donnent □. Les sept feuilles, avec leurs six nœuds internes, se retrouvent telles quelles dans la réfutation : sept clauses de départ, six résolutions.",
+          ],
+        },
+        {
+          b: "h",
+          t: "Seconde preuve : par un modèle (Lindenbaum)",
+        },
+        {
+          b: "piege",
+          titre: "deux sens du mot « saturé »",
+          t: "Dans la section « Prouver par réfutation », un ensemble est **saturé** quand il est clos par résolution (aucune résolvante nouvelle). Dans la preuve ci-dessous, on emploie le mot dans un autre sens, celui de **complet** : l'ensemble contient, pour chaque lettre $p$, la clause ${p}$ ou la clause ${¬p}$. Les deux notions sont indépendantes : ${{p, q}}$ est clos par résolution sans être complet, et ${{p}, {¬q}}$ est complet sur les lettres $p$ et $q$.",
+        },
+        {
+          b: "thm",
+          nom: "lemme de déduction pour les clauses",
+          t: "Si $C$ se dérive de $S$ augmenté de la clause unitaire ${l}$ dans R′₀, alors $C ∪ {¬l}$ se dérive de $S$ seul (¬l désigne le littéral opposé à $l$). C'est l'analogue du théorème de la déduction : de l'hypothèse $l$, on tire « $¬l$ ou $C$ », c'est-à-dire $l → C$.",
+          preuve: [
+            "Par induction sur la dérivation : on montre que pour chaque clause $D$ dérivée de $S ∪ {l}$, la clause $D ∪ {¬l}$ se dérive de $S$.",
+            "Si $D ∈ S$, on affaiblit $D$ en $D ∪ {¬l}$ par (aff). Si D = {l} (l'hypothèse), (te) fournit ${l, ¬l}$, c'est $D ∪ {¬l}$. Si $D$ vient de (te) ou de (aff), on affaiblit encore une fois. Si D = D₁ ∪ D₂ vient de (res) sur $D₁ ∪ {p}$ et $D₂ ∪ {¬p}$, l'hypothèse de récurrence donne $D₁ ∪ {p, ¬l}$ et $D₂ ∪ {¬p, ¬l}$ ; leur résolvante est $D₁ ∪ D₂ ∪ {¬l}$.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "complétude réfutationnelle (par un modèle)",
+          t: "Si $S$, fini ou infini, est insatisfiable, alors □ se dérive de $S$ dans R′₀.",
+          preuve: [
+            "Par contraposée : supposons que $S$ ne dérive pas □, et construisons un modèle. On énumère les lettres $p₁$, $p₂$, … et on pose S₀ = S, puis Sₙ₊₁ = Sₙ ∪ {{pₙ₊₁}} si cet ensemble ne dérive pas □, et Sₙ₊₁ = Sₙ ∪ {{¬pₙ₊₁}} sinon. Dans le second cas, Sₙ ∪ {{pₙ₊₁}} dérive □, donc $Sₙ$ dérive {¬pₙ₊₁} par le lemme de déduction. Si Sₙ ∪ {{¬pₙ₊₁}} dérivait □ lui aussi, $Sₙ$ dériverait {pₙ₊₁} de la même façon, puis □ par (res) : contre l'hypothèse sur $Sₙ$. Dans les deux cas, Sₙ₊₁ ne dérive pas □.",
+            "Soit $S′$ la réunion des $Sₙ$. Une dérivation est finie, donc n'emploie que des clauses d'un certain $Sₙ$ : $S′$ ne dérive pas □. Il est complet : pour chaque lettre, ${p}$ ou ${¬p}$ y figure. Posons v(p) = vrai si et seulement si ${p} ∈ S′$.",
+            "Montrons que $v$ satisfait $S′$, donc $S$. Supposons une clause $C ∈ S′$ fausse sous $v$. Chaque littéral $l$ de $C$ est faux, donc ${¬l}$ est dans $S′$ : si l = p est faux, ${p} ∉ S′$ donc ${¬p} ∈ S′$ par complétude ; si l = ¬p est faux, v(p) est vrai, donc ${p} ∈ S′$. En résolvant $C$ successivement avec ces clauses unitaires, on dérive □ de $S′$ : contradiction.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "complétude de la résolution complète",
+          t: "Si $S$ a pour conséquence la clause $C$, alors $C$ se dérive de $S$ dans R′₀.",
+          preuve: "Écrivons C = {l₁, …, lₖ}. Dire que $C$ est conséquence de $S$, c'est dire que $S ∪ {{¬l₁}, …, {¬lₖ}}$ est insatisfiable. Par ce qui précède, il dérive □. On applique k fois le lemme de déduction, en retirant les hypothèses une à une : on dérive successivement ${lₖ}$, puis {lₖ₋₁, lₖ}, et ainsi de suite jusqu'à ${l₁, …, lₖ}$, dérivée de $S$ seul.",
+        },
+        {
+          b: "ex",
+          titre: "une conséquence que (res) ne voit pas",
+          t: "Pour S = {{p}}, la clause ${p, q}$ est une conséquence ($p ∨ q$ découle de $p$). Dans R′₀, on la dérive en un pas par (aff). Selon la preuve du théorème, on retrouve ce résultat en réfutant $S ∪ {{¬p}, {¬q}}$ (□ en un pas, par ${p}$ et ${¬p}$), puis en retirant les hypothèses ${¬q}$ et ${¬p}$ par le lemme de déduction.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "R′₀ = (res) + (te) + (aff) : correct et complet pour la conséquence ; (res) seule suffit pour réfuter.",
+            "Preuve par l'arbre : un nœud d'inférence se remplace par la résolvante de ses deux témoins ; l'arbre rétrécit.",
+            "Preuve par un modèle : on complète l'ensemble sans dériver □, et le modèle se lit sur les clauses unitaires.",
+          ],
         },
       ],
     },
@@ -267,6 +395,47 @@ export const resolution: Chapitre = {
             "Toute variable marquée l'est parce qu'elle est un fait ou la conclusion d'une règle dont les prémisses sont marquées : par récurrence, elle est vraie dans **tout** modèle de S. Donc si un but a toutes ses variables marquées, aucun modèle ne le satisfait : S est insatisfiable.",
             "Sinon, la valuation $m$ des marques satisfait S : chaque fait est marqué ; chaque règle dont les prémisses sont vraies voit sa conclusion marquée (sinon l'algorithme n'aurait pas terminé) ; chaque but contient une variable non marquée, donc un littéral négatif vrai. C'est un modèle, minimal par la remarque précédente.",
           ],
+        },
+      ],
+    },
+    {
+      id: "separation",
+      titre: "Séparer pour décider : la version nue",
+      blocs: [
+        {
+          b: "p",
+          t: "Avant d'ajouter les raccourcis de DPLL, regardons la recherche de modèle dans sa version la plus simple : on **sépare** selon la valeur d'une lettre, sans rien d'autre. Elle prépare à la fois DPLL et l'arbre de valuations de la preuve précédente.",
+        },
+        {
+          b: "def",
+          titre: "séparation par une lettre",
+          t: [
+            "Pour un ensemble de clauses $K$ et une lettre $x$, on note $K_{x←⊤}$ l'ensemble obtenu en supposant $x$ vrai : on supprime les clauses qui contiennent $x$ et on retire $¬x$ des autres. De même, $K_{x←⊥}$ suppose $x$ faux. Ce sont exactement les ensembles que la section suivante note S|$x$ et S|$¬x$.",
+            "Dans les deux, la lettre $x$ a disparu. Et $K$ est satisfiable si et seulement si $K_{x←⊤}$ ou $K_{x←⊥}$ l'est : un modèle de $K$ donne $x$ vrai ou faux, et se restreint à l'un des deux.",
+          ],
+        },
+        {
+          b: "retenir",
+          titre: "l'algorithme de séparation",
+          t: [
+            "Si $K$ est vide, il est satisfiable. S'il contient la clause vide, il ne l'est pas.",
+            "Sinon, choisis une lettre $x$ de $K$ : $K$ est satisfiable si et seulement si $K_{x←⊤}$ ou $K_{x←⊥}$ l'est.",
+            "On parcourt un arbre binaire de profondeur au plus le nombre de lettres : le coût est exponentiel dans le pire cas.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "le cambriolage",
+          t: [
+            "Trois lettres : $a$, $b$, $c$. Soit $K$ l'ensemble des six clauses ${a ∨ b ∨ c, ¬a ∨ ¬b ∨ ¬c, ¬a ∨ b ∨ c, b ∨ ¬c, a ∨ ¬b ∨ ¬c, c ∨ ¬b}$. Séparons d'abord sur $b$.",
+            "$b$ vrai : on supprime les trois clauses qui contiennent $b$, et on retire $¬b$ des trois autres. Il reste ${¬a ∨ ¬c, a ∨ ¬c, c}$. $b$ faux : on supprime les trois clauses qui contiennent $¬b$ et on retire $b$ des autres : il reste ${a ∨ c, ¬a ∨ c, ¬c}$.",
+            "Séparons ensuite sur $c$. Dans la branche « $b$ vrai », $c$ vrai laisse ${¬a, a}$ et $c$ faux laisse la clause vide (celle de $c$). Dans la branche « $b$ faux », $c$ vrai laisse la clause vide (celle de ${¬c}$) et $c$ faux laisse ${a, ¬a}$. Il reste à séparer sur $a$ dans les deux branches où ${a, ¬a}$ apparaît : on obtient la clause vide dans chacune.",
+            "Les six feuilles contiennent toutes la clause vide : $K$ est insatisfiable. Avec l'ordre $a$, $b$, $c$, aucune branche ne s'arrêterait avant la profondeur 3 : huit feuilles, au lieu de six.",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Le choix de la lettre ne change jamais la réponse, qui est toujours correcte ; il change la taille de l'arbre exploré, comme le montre l'exemple. Quelques bonnes pratiques : traiter d'abord les clauses unitaires (leur valeur est forcée), rendre vrais les littéraux purs, séparer sur le littéral le plus fréquent (il simplifie le plus de clauses, ou en raccourcit beaucoup). Ce ne sont que des heuristiques : aucune ne garantit un arbre minimal, car trouver le meilleur ordre est aussi difficile que le problème lui-même.",
         },
       ],
     },
@@ -331,6 +500,110 @@ export const resolution: Chapitre = {
         {
           b: "rem",
           t: "Il y a un lien étroit avec la résolution : l'arbre d'une exécution de DPLL sur un ensemble insatisfiable est une réfutation par résolution (une réfutation « en arbre »), et les solveurs CDCL, avec redémarrages et sous certaines hypothèses sur leurs choix, peuvent simuler la résolution générale. Les bornes inférieures de la résolution (comme celle de Haken) valent donc pour ces solveurs.",
+        },
+      ],
+    },
+    {
+      id: "dpll-regles",
+      titre: "DPLL comme système de règles",
+      blocs: [
+        {
+          b: "p",
+          t: "On peut décrire DPLL comme un petit système de réécriture sur les ensembles de clauses. La séparation nue, vue plus haut, en est la règle de base ; les trois autres sont des raccourcis. Le non-déterminisme du système (le choix de la règle, de la lettre) correspond aux choix de l'algorithme.",
+        },
+        {
+          b: "def",
+          titre: "littéraux purs, Pure(F)",
+          t: "Un littéral $l$ est **pur** dans $F$ s'il apparaît dans une clause de $F$ et si son **opposé** n'apparaît dans aucune clause. On note Pure(F) l'ensemble des littéraux purs : on peut les rendre vrais sans rien perdre. Dans ${p ∨ q, ¬q ∨ r, p ∨ r}$, les littéraux $p$ et $r$ sont purs, pas $q$ (car $¬q$ apparaît aussi). Attention : la condition porte sur l'opposé, pas sur $l$ lui-même.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "(taut)", t: "Supprimer une clause tautologique, c'est-à-dire qui contient $p$ et $¬p$." },
+            { titre: "(unit)", t: "S'il y a une clause unitaire ${l}$, remplacer $F$ par $F$ simplifié par $l$." },
+            { titre: "(pure)", t: "Si $l$ est pur, remplacer $F$ par $F$ simplifié par $l$." },
+            { titre: "(scission)", t: "Choisir une lettre $p$ de $F$ et remplacer $F$ par $F$ simplifié par $p$, ou par $F$ simplifié par $¬p$ : un choix, deux possibilités." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Un ensemble est satisfiable si et seulement si on peut le réécrire en l'ensemble **vide** de clauses. Le seul véritable choix est la scission : les trois autres règles sont des raccourcis sûrs, comme le montre le théorème ci-dessous, qui repose sur une équivalence.",
+        },
+        {
+          b: "thm",
+          nom: "équivalence de simplification",
+          t: "Soit $F$ un ensemble de clauses, $l$ un littéral, $F′$ l'ensemble $F$ simplifié par $l$, et $v$ une valuation. Alors $v$ satisfait $F′$ si et seulement si la valuation $v′$ qui coïncide avec $v$, sauf qu'elle rend $l$ vrai, satisfait $F$.",
+          preuve: "Une clause de $F$ qui contient $l$ est supprimée dans $F′$ et vraie sous $v′$ : aucun effet. Une autre clause se retrouve dans $F′$ privée du littéral opposé à $l$ (s'il y figurait) ; ce littéral est faux sous $v′$, donc la clause d'origine est vraie sous $v′$ exactement quand la clause réduite l'est. Cette clause réduite ne mentionne plus la lettre de $l$, donc elle est vraie sous $v′$ exactement quand elle l'est sous $v$.",
+        },
+        {
+          b: "thm",
+          nom: "correction et complétude des règles",
+          t: "$F$ est satisfiable si et seulement si on peut le réécrire en l'ensemble vide avec les quatre règles.",
+          preuve: [
+            "*Correction.* Si $F′$ est satisfiable et $F$ se réécrit en $F′$ en un pas, $F$ est satisfiable. Pour (taut) : un modèle de $F′$ rend vraie la clause tautologique supprimée. Pour (unit), (pure) et (scission), l'équivalence ci-dessus donne un modèle de $F$. Par récurrence sur la longueur de la réécriture, un ensemble qui se réécrit en l'ensemble vide (satisfiable) est satisfiable.",
+            "*Complétude.* Si $v$ satisfait $F$, on applique la scission à chaque lettre restante, dans un ordre fixé, en choisissant le signe donné par $v$. Comme v′ = v à chaque étape, l'équivalence montre que $v$ satisfait l'ensemble obtenu. Une fois toutes les lettres traitées, il ne reste que des clauses sans littéraux, c'est-à-dire □ : il n'y en a aucune, puisque $v$ satisfait l'ensemble ; on est arrivé à l'ensemble vide.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "inversibilité des raccourcis",
+          t: "Si $F$ est satisfiable et que (taut), (unit) ou (pure) transforme $F$ en $F′$, alors $F′$ est satisfiable. On peut donc appliquer ces trois règles sans jamais revenir en arrière : seule la scission est un point de choix.",
+          preuve: "(taut) : $F′$ est une partie de $F$. (unit) : un modèle $v$ de $F$ rend $l$ vrai, puisque ${l} ∈ F$, donc v′ = v et l'équivalence donne que $v$ satisfait $F′$. (pure) : l'opposé de $l$ n'apparaît nulle part, donc simplifier par $l$ ne fait que supprimer des clauses : $F′$ est une partie de $F$.",
+        },
+        {
+          b: "piege",
+          titre: "le littéral pur doit l'être",
+          t: "Simplifier par un littéral qui n'est pas pur n'est pas sûr. L'ensemble ${¬p, p ∨ q}$ est satisfiable ($p$ faux, $q$ vrai), mais simplifié par $p$ il se réduit à la seule clause vide : la clause $¬p$ perd son unique littéral.  Seul l'**opposé absent** garantit qu'on ne casse aucune clause.",
+        },
+        {
+          b: "thm",
+          nom: "chaque règle fait baisser la taille",
+          t: "Notons ‖F‖ la somme des tailles des clauses de $F$ (le nombre total d'occurrences de littéraux). Chaque règle fait baisser ‖F‖ strictement. Une réécriture a donc au plus ‖F‖ pas, et SAT est dans NP : il suffit de deviner la suite des règles et des lettres.",
+          preuve: "(taut) supprime une clause de taille au moins deux. (unit) supprime la clause unitaire. (pure) supprime au moins une clause (le littéral pur y apparaît). (scission) supprime ou raccourcit toute clause qui mentionne la lettre choisie, et il y en a au moins une. Dans les quatre cas, aucune clause ne grandit. Le temps exponentiel n'apparaît que si l'on doit explorer les deux branches de chaque scission, comme le fait une recherche déterministe.",
+        },
+        {
+          b: "ex",
+          titre: "trois façons de voir la même chose",
+          t: [
+            "Sur l'ensemble de cinq clauses ${p ∨ q ∨ ¬r, q ∨ r, ¬p ∨ ¬q ∨ r, ¬p ∨ ¬r, p ∨ ¬q}$, l'arbre de valuations fermé (ordre $p$, $q$, $r$), la réfutation par résolution de la section « Dériver toute conséquence » et l'exécution de la séparation nue sont un seul et même arbre à sept feuilles. Seules les étiquettes changent : une clause falsifiée dans l'arbre, la clause de départ aux feuilles de la réfutation (et une résolvante à chaque nœud interne), un ensemble contenant □ dans l'exécution de la séparation.",
+            "En général, une exécution de la séparation qui échoue (toutes ses feuilles contiennent □) et une réfutation sans résolution inutile le long d'une branche se lisent comme un arbre de valuations fermé.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "depuis-vide",
+      titre: "Chercher une réfutation en partant de la clause vide",
+      blocs: [
+        {
+          b: "p",
+          t: "La résolution se pratique « de bas en haut » : on part des clauses et on cherche □. On peut renverser la perspective, et c'est elle qui explique le mieux le lien avec les arbres. Cette section est facultative.",
+        },
+        {
+          b: "def",
+          titre: "le calcul de justification",
+          t: [
+            "On justifie une clause $C$ à partir de $S$ de deux manières. **(sub)** : $C$ contient une clause de $S$ ; elle est justifiée d'emblée. **(res′)** : pour une lettre $p$ au choix, si $C ∪ {p}$ et $C ∪ {¬p}$ sont justifiées, alors $C$ l'est (c'est la résolution, mais en gardant le même contexte $C$ dans les deux prémisses).",
+            "On part de □ et on la justifie : la clause courante est l'ensemble des littéraux supposés **faux** sur la branche, exactement comme dans l'arbre de valuations, et (sub) dit « une clause de $S$ est falsifiée ».",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une recherche à deux niveaux",
+          t: "Pour ${p ∨ q, ¬p ∨ q, ¬q}$, on justifie □ en séparant sur $q$ : il faut justifier ${q}$ et ${¬q}$. La seconde contient la clause ${¬q}$ de $S$ : (sub). Pour la première, on sépare sur $p$ : ${q, p}$ contient $p ∨ q$ et ${q, ¬p}$ contient $¬p ∨ q$ : (sub) deux fois. □ est justifiée.",
+        },
+        {
+          b: "thm",
+          nom: "affaiblissement, inversibilité et équivalence des calculs",
+          t: "Si une clause $C$ est justifiée, toute clause $C ∪ {l}$ l'est aussi. Il s'ensuit que le choix de la lettre n'engage à rien : si $C$ est justifiée, elle l'est en séparant sur n'importe quelle lettre. Enfin, □ est justifiée à partir de $S$ si et seulement si $S$ est insatisfiable.",
+          preuve: [
+            "*Affaiblissement* : par induction. Si $C$ est justifiée par (sub), $C ∪ {l}$ contient aussi une clause de $S$. Si elle l'est par (res′) à partir de $C ∪ {p}$ et $C ∪ {¬p}$, l'hypothèse de récurrence justifie $C ∪ {p, l}$ et $C ∪ {¬p, l}$, d'où $C ∪ {l}$. *Inversibilité* : si $C$ est justifiée, $C ∪ {p}$ et $C ∪ {¬p}$ le sont par affaiblissement, donc (res′) sur $p$ s'applique, quelle que soit $p$.",
+            "*Équivalence.* Les deux règles sont correctes, donc □ justifiée entraîne $S$ insatisfiable. Réciproquement, si $S$ est insatisfiable, la réfutation de la section « Dériver toute conséquence » existe ; par récurrence sur elle, chaque clause $C$ qu'elle dérive est justifiée : une clause de départ l'est par (sub), et une résolvante $C₁ ∪ C₂$ de $C₁ ∪ {p}$ et $C₂ ∪ {¬p}$ s'obtient en affaiblissant les deux prémisses en $C₁ ∪ C₂ ∪ {p}$ et $C₁ ∪ C₂ ∪ {¬p}$, puis (res′).",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Cette recherche n'a donc jamais besoin de revenir en arrière sur le choix de la lettre : une branche accumule un littéral par étape et s'arrête au plus à la profondeur du nombre de lettres. Elle rend la réfutation facile à **vérifier** branche par branche, ce qui est cohérent avec le fait que décider si un ensemble de clauses est réfutable est un problème coNP-complet (voir la section « Complexité de SAT en détail »).",
         },
       ],
     },
@@ -404,6 +677,133 @@ export const resolution: Chapitre = {
       ],
     },
     {
+      id: "sat-details",
+      titre: "Complexité de SAT en détail",
+      blocs: [
+        {
+          b: "h",
+          t: "Ce que coûte SAT",
+        },
+        {
+          b: "p",
+          t: "Une formule écrite avec $n$ symboles a au plus $n$ lettres, et l'évaluer sous une valuation donnée coûte un temps polynomial en $n$ (de l'ordre de n² avec un codage naïf sur machine de Turing). Essayer toutes les valuations demande donc de l'ordre de 2ⁿ fois ce polynôme. À l'inverse, vérifier qu'une valuation **candidate** satisfait la formule est polynomial : c'est exactement ce que veut dire « SAT est dans NP ».",
+        },
+        {
+          b: "def",
+          titre: "réduction polynomiale",
+          t: "Une **réduction polynomiale** d'un langage $L$ à un langage $L′$ est une transformation $F$ des mots en mots, calculable en temps polynomial, telle que pour tout mot $w$ : $w ∈ L$ si et seulement si F(w) ∈ L′. Si l'on savait décider $L′$ en temps polynomial, on déciderait donc $L$ en temps polynomial : on transforme, puis on décide.",
+        },
+        {
+          b: "h",
+          t: "Le théorème de Cook-Levin, preuve détaillée",
+        },
+        {
+          b: "p",
+          t: "Soit $L$ un langage de NP, décidé par une machine de Turing non déterministe $M$ en temps p(n) ($p$ polynôme). Quitte à ajouter une transition qui laisse la machine dans son état acceptant une fois qu'il est atteint, un calcul acceptant dure exactement p(n) pas. En p(n) pas, la tête reste entre les cases 1 − p(n) et 1 + p(n) : le calcul tout entier est un tableau de taille polynomiale. Numérotons les symboles du ruban et les états de $M$.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "y(m, i, j)", t: "À l'étape $i$, la case $m$ contient le symbole $j$." },
+            { titre: "z(i, k)", t: "À l'étape $i$, la machine est dans l'état $k$." },
+            { titre: "t(m, i)", t: "À l'étape $i$, la tête est sur la case $m$." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Ces variables sont indexées par des triplets d'entiers, alors que les lettres d'une formule se numérotent par un seul entier : on convient d'une injection des triplets dans les entiers (un codage décimal convient), et on garde les notations $y$, $z$, $t$ pour la lisibilité. Le codage est injectif, mais pas surjectif : toute valuation de ces variables ne code pas un calcul. Les clauses de la formule F_w éliminent précisément les valuations absurdes.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "**« Une et une seule valeur ».** À chaque étape, une seule case sous la tête, un seul état, un seul symbole par case. Pour les états, la clause « au moins un » (z(i, 1) ∨ … ∨ z(i, e)) et, pour chaque paire, ¬z(i, k) ∨ ¬z(i, k′). Si z(3, 2) et z(3, 5) étaient vraies ensemble, la valuation dirait que la machine est dans deux états à l'étape 3 : la clause ¬z(3, 2) ∨ ¬z(3, 5) l'interdit.",
+            "**Configuration initiale.** Le mot $w$ est sur les cases 1 à $n$, les autres sont blanches, l'état est l'état initial, la tête est sur la case 1 : la case $m$ (pour m ≤ n) contient la $m$-ième lettre de $w$, les autres cases contiennent le blanc, z(0, 1) et t(1, 0) sont vraies.",
+            "**Transitions.** Pour chaque étape $i$, case $m$, symbole $j$ et état $k$ : si la tête est sur $m$, que $m$ contient $j$ et que l'état est $k$, alors à l'étape i + 1 l'une des transitions permises, notées (j′, k′, d), est appliquée : $m$ contient $j′$, l'état est $k′$, et la tête est sur m + d avec d égal à −1, 0 ou +1. S'il n'y a aucune transition, la disjonction est vide et la clause interdit ce cas. Les cases que la tête ne regarde pas ne changent pas : t(m, i) ∨ ¬y(m, i, j) ∨ y(m, i + 1, j).",
+            "**Acceptation.** À la dernière étape, l'état est acceptant : la clause unitaire z(p(n), k_acc).",
+          ],
+        },
+        {
+          b: "p",
+          t: "Chaque ligne est une conjonction de clauses de taille bornée (ou de taille polynomiale pour « au moins un »), dont on développe en clauses les disjonctions de conjonctions : leur nombre est borné par une constante, car la machine $M$ est fixée. La formule F_w a donc un nombre polynomial de variables et de clauses, et on l'écrit mécaniquement à partir de $M$ et de $w$ en temps polynomial.",
+        },
+        {
+          b: "thm",
+          nom: "Cook-Levin (conclusion)",
+          t: "$w ∈ L$ si et seulement si F_w est satisfiable : l'application $w ↦ F_w$ est une réduction polynomiale de $L$ à SAT.",
+          preuve: "Si $M$ accepte $w$, un calcul acceptant de durée p(n) fournit une valuation des variables $y$, $z$, $t$ qui satisfait chaque famille de clauses. Réciproquement, une valuation qui satisfait F_w décrit, par les clauses « une valeur », une suite de configurations bien formées, la première est la configuration initiale, chaque passage de l'une à la suivante est une transition permise, et la dernière est acceptante : c'est un calcul acceptant de $M$ sur $w$.",
+        },
+        {
+          b: "rem",
+          t: "Le résultat ne dépend pas de la représentation des formules : les **formules en arbre** sont déjà NP-difficiles, tandis que les circuits à portes partagées, plus compacts, restent dans NP (on devine la valeur de chaque porte, on vérifie porte par porte). La transformation de Tseitin fait le pont entre les deux. Et si l'on restreint les **connecteurs** autorisés à un ensemble $B$, Lewis (1979) montre que SAT devient NP-complet ou polynomial, sans cas intermédiaire : NP-complet dès que le connecteur « $x$ sans $y$ », $¬(x → y)$, s'écrit avec $B$, polynomial sinon. Ne confonds pas ce résultat, qui porte sur les connecteurs, avec la classification de Schaefer (1978), qui porte sur la forme des contraintes.",
+        },
+        {
+          b: "h",
+          t: "RÉFUTATION est coNP-complet",
+        },
+        {
+          b: "p",
+          t: "Le problème **RÉFUTATION** a pour instance un ensemble fini $F$ de clauses, et pour question : $F$ dérive-t-il □ par résolution ? Par la correction et la complétude de la résolution, c'est la même question que l'insatisfiabilité de $F$, donc RÉFUTATION est **coNP-complet** (le complémentaire de SAT).",
+        },
+        {
+          b: "p",
+          t: "La saturation donne un algorithme exponentiel : sur $n$ lettres, il y a au plus 3ⁿ clauses non tautologiques (chaque lettre est absente, positive ou négative ; on laisse de côté les tautologies, inutiles), donc au plus 3ⁿ résolvantes à ajouter. On peut même y voir un calcul de **clauses de Horn** : si l'on prend pour « lettres » les clauses elles-mêmes, la règle « de $C ∪ {p}$ et $D ∪ {¬p}$ dérivées, $C ∪ D$ est dérivée » est une clause de Horn, et l'ensemble des clauses dérivables est le plus petit modèle de ce programme de Horn (celui que calcule la propagation vue plus haut). Le programme est de taille exponentielle en $n$.",
+        },
+        {
+          b: "h",
+          t: "2-SAT est NL-complet",
+        },
+        {
+          b: "p",
+          t: "Dans le graphe d'implications, une clause binaire ${a, b}$ donne les deux arcs $¬a → b$ et $¬b → a$ ; une clause unitaire ${a}$ se lit ${a, a}$ et donne l'unique arc $¬a → a$. Deux preuves complètent le critère par composantes fortement connexes.",
+        },
+        {
+          b: "thm",
+          nom: "critère de 2-SAT par les chemins",
+          t: "Un ensemble $F$ de clauses à au plus deux littéraux est insatisfiable si et seulement s'il existe une lettre $p$ avec un chemin de $p$ à $¬p$ **et** un chemin de $¬p$ à $p$ dans son graphe d'implications. Il est donc dans NL : on devine les deux chemins en ne retenant que le sommet courant.",
+          preuve: [
+            "*Sens direct.* Les arcs sont des implications. Si $p$ mène à $¬p$, tout modèle qui rend $p$ vrai rend $¬p$ vrai, absurde : $p$ est faux. De même, $¬p$ mène à $p$ : $p$ est vrai. Aucune valeur n'est possible.",
+            "*Sens réciproque.* Supposons qu'aucune lettre n'ait les deux chemins ; on construit un modèle par récurrence sur le nombre de lettres. Pour chaque lettre $p$, au moins l'un des littéraux $p$ et $¬p$ ne mène pas à son opposé ; soit $l$ un tel littéral. Soit $R$ l'ensemble des littéraux accessibles depuis $l$. $R$ ne contient pas de paire $m$, $¬m$ : sinon, les arcs étant symétriques (un arc $a → b$ s'accompagne de $¬b → ¬a$), $l$ mènerait à $¬m$, puis de $¬m$ à $¬l$ (symétrique du chemin de $l$ à $m$), et donc de $l$ à $¬l$ contre le choix de $l$. On rend vrais tous les littéraux de $R$.",
+            "Toute clause qui contient un littéral de $R$ est satisfaite. Toute clause qui contient l'opposé $¬m$ d'un littéral $m ∈ R$ donne un arc de $m$ vers son autre littéral $b$, donc $b ∈ R$ : elle est satisfaite aussi. Il reste les clauses qui ne mentionnent aucune lettre de $R$ : un sous-ensemble de $F$, avec moins de lettres, dont le graphe est un sous-graphe du premier ; par hypothèse de récurrence il a un modèle, qu'on juxtapose au précédent.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "2-SAT est NL-difficile",
+          t: "Le problème d'**accessibilité** dans un graphe orienté (existe-t-il un chemin de $s$ à $t$ ?) se réduit, avec une mémoire logarithmique, au complémentaire de 2-SAT. Comme NL = coNL (Immerman, Szelepcsényi, 1987), 2-SAT est NL-difficile, donc NL-complet.",
+          preuve: [
+            "Associons au graphe G = (V, E) l'ensemble de clauses F_E = {¬v ∨ v′ : (v, v′) ∈ E}, plus les unitaires ${s}$ et ${¬t}$ (toutes de taille au plus deux). Le graphe d'implications de F_E redonne $G$ (et son miroir).",
+            "S'il y a un chemin de $s$ à $t$, la clause ${s}$ force $s$, puis chaque arc force son extrémité, jusqu'à $t$ : contradiction avec ${¬t}$. S'il n'y en a pas, la valuation qui rend vrais exactement les sommets accessibles depuis $s$ satisfait tout : $s$ est vrai, $t$ est faux, et si $v$ est accessible, $v′$ l'est aussi pour tout arc (v, v′). Donc : chemin de $s$ à $t$ si et seulement si l'ensemble est insatisfiable. La construction se fait en espace logarithmique.",
+            "L'accessibilité est NL-complète. Soit $B$ un langage de NL : son complémentaire est dans coNL = NL, il se réduit donc à l'accessibilité, puis, par la construction ci-dessus, au complémentaire de 2-SAT ; autrement dit $B$ lui-même se réduit à 2-SAT.",
+          ],
+        },
+        {
+          b: "h",
+          t: "MAX-SAT : quand on ne peut pas tout satisfaire",
+        },
+        {
+          b: "def",
+          titre: "Max-k-SAT",
+          t: "Un ensemble de clauses peut être insatisfiable ; on demande alors de satisfaire le plus grand nombre de clauses possible. Version décision **Max-k-SAT** : étant donnés un ensemble $F$ de clauses d'au plus $k$ littéraux et un entier $n$, existe-t-il une valuation qui satisfait au moins $n$ clauses de $F$ ? (C'est équivalent à demander un sous-ensemble satisfiable de $n$ clauses : toute partie d'un ensemble satisfiable l'est.)",
+        },
+        {
+          b: "thm",
+          nom: "MAX-SAT est NP-complet",
+          t: "Max-k-SAT est NP-complet pour tout k ≥ 2, alors que 2-SAT est dans P.",
+          preuve: [
+            "*Dans NP* : on devine la valuation et on compte les clauses satisfaites. *Difficile pour k ≥ 3* : avec n = |F|, on retrouve SAT sur les clauses à $k$ littéraux. Pour k = 2, il faut une réduction depuis 3-SAT.",
+            "Soit une clause C = l₁ ∨ l₂ ∨ l₃. Prenons une lettre fraîche $z$ et remplaçons $C$ par dix clauses d'au plus deux littéraux : $l₁$, $l₂$, $l₃$, $z$, $¬l₁ ∨ ¬l₂$, $¬l₁ ∨ ¬l₃$, $¬l₂ ∨ ¬l₃$, $l₁ ∨ ¬z$, $l₂ ∨ ¬z$, $l₃ ∨ ¬z$. Comptons les clauses satisfaites selon le nombre de littéraux vrais parmi $l₁$, $l₂$, $l₃$ (avec le meilleur choix de $z$) : trois vrais, **7** ($z$ vrai) ; deux vrais, **7** ($z$ au choix) ; un seul vrai, **7** ($z$ faux) ; aucun, au plus **6** ($z$ faux : trois clauses $¬l_i ∨ ¬l_j$ et trois $l_i ∨ ¬z$ ; $z$ vrai : seulement $z$ et les trois $¬l_i ∨ ¬l_j$, soit 4).",
+            "Ainsi, 7 clauses du gadget sont satisfiables si et seulement si $C$ est vraie, et jamais plus de 7. Pour un ensemble $F$ de $m$ clauses à trois littéraux, l'ensemble obtenu compte 10m clauses, et une valuation en satisfait 7m si et seulement si elle satisfait chaque $C$ de $F$ : $F$ est satisfiable si et seulement si on peut satisfaire 7m clauses du nouvel ensemble.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "les clauses négatives sont indispensables",
+          t: "Le gadget a besoin des clauses $¬lᵢ ∨ ¬lⱼ$. Sans elles, le nombre de clauses satisfaites ne distinguerait plus « un littéral vrai » de « trois littéraux vrais », et le comptage 7/6 s'effondre. Dans le cas « aucun littéral vrai », on obtient **au plus** 6 (atteint pour $z$ faux), et non 7 : c'est cette différence qui détecte une clause fausse.",
+        },
+      ],
+    },
+    {
       id: "applications",
       titre: "SAT en pratique",
       blocs: [
@@ -439,6 +839,28 @@ export const resolution: Chapitre = {
         {
           b: "p",
           t: "Le total, pour les quatre familles de contraintes, atteint environ douze mille clauses, ce qui est dérisoire pour un solveur : il résout un sudoku en quelques millisecondes, presque sans retour arrière, car la propagation unitaire (une case n'a plus qu'une valeur possible) fait l'essentiel du travail.",
+        },
+        {
+          b: "h",
+          t: "Un cryptarithme : le codage de l'arithmétique",
+        },
+        {
+          b: "p",
+          t: "Le sudoku n'a que des contraintes « exactement un » et « tout différent ». Un cryptarithme ajoute de l'**arithmétique** : une addition à vérifier colonne par colonne, avec des retenues. Prenons une énigme minuscule : AB + BA = CAC, où chaque lettre est un chiffre, des lettres différentes sont des chiffres différents, et A, B, C ne sont pas nuls (ce sont des débuts de nombres).",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "**Variables.** [L = i] pour chaque lettre L parmi A, B, C et chaque chiffre i de 0 à 9 (30 variables), plus deux variables de retenue, r1 et r2.",
+            "**Une valeur par lettre.** Une clause « au moins un » ([L = 0] ∨ … ∨ [L = 9]) et, pour chaque paire de chiffres i < j, une clause ¬[L = i] ∨ ¬[L = j]. Les lettres non nulles : ¬[A = 0], ¬[B = 0], ¬[C = 0].",
+            "**Lettres distinctes.** Pour chaque chiffre i et chaque paire de lettres L, L′ : ¬[L = i] ∨ ¬[L′ = i].",
+            "**L'addition.** Unités : B + A = C + 10·r1. Dizaines : A + B + r1 = A + 10·r2, c'est-à-dire B + r1 = 10·r2. Centaines : r2 = C. Chaque équation se traduit par des clauses du type « si A = 2 et B = 3, alors C = 5 et r1 est faux » : ¬[A = 2] ∨ ¬[B = 3] ∨ [C = 5], et ¬[A = 2] ∨ ¬[B = 3] ∨ ¬r1, une paire pour chaque combinaison de chiffres.",
+          ],
+        },
+        {
+          b: "p",
+          t: "La seule solution est A = 2, B = 9, C = 1 : 29 + 92 = 121. Les unités donnent 9 + 2 = 11 = 1 + 10, donc r1 vrai ; les dizaines 9 + 1 = 10, donc r2 vrai ; les centaines r2 = 1 = C. Un solveur retrouve cette valuation, et on la lit sur les variables vraies. Le principe est le même pour des énigmes plus grandes : seul le nombre de clauses augmente.",
         },
         {
           b: "cartes",
@@ -479,6 +901,15 @@ export const resolution: Chapitre = {
       affirmation: "La clause vide est satisfaite par toute valuation.",
       juste: false,
       pourquoi: "La clause vide est une disjonction sans disjoint : elle est fausse sous toute valuation. C'est l'ensemble **vide** de clauses qui est satisfait par toutes.",
+    },
+    {
+      id: "r46",
+      niveau: 1,
+      notions: ["separation"],
+      type: "vraifaux",
+      affirmation: "Dans la séparation par une lettre, le choix de la lettre peut changer la réponse (satisfiable ou non).",
+      juste: false,
+      pourquoi: "La réponse est la même quelle que soit la lettre : $K$ est satisfiable si et seulement si l'une des deux moitiés l'est. Seule la **taille** de l'arbre dépend du choix.",
     },
     {
       id: "r42",
@@ -620,6 +1051,48 @@ export const resolution: Chapitre = {
       question: "Dans l'encodage du sudoku, combien de variables x(l, c, v) faut-il ?",
       reponse: 729,
       pourquoi: "Une variable par ligne, colonne et valeur : 9 × 9 × 9 = 729.",
+    },
+    {
+      id: "r45",
+      niveau: 2,
+      notions: ["separation"],
+      type: "nombre",
+      question: "Pour $K$ = ${a ∨ b ∨ c, ¬a ∨ ¬b ∨ ¬c, ¬a ∨ b ∨ c, b ∨ ¬c, a ∨ ¬b ∨ ¬c, c ∨ ¬b}$, on sépare dans l'ordre $b$, $c$, $a$, en arrêtant une branche dès qu'elle contient la clause vide. Combien l'arbre a-t-il de feuilles ?",
+      reponse: 6,
+      pourquoi: "Sous « $b$ vrai », il reste ${¬a ∨ ¬c, a ∨ ¬c, c}$ ; sous « $b$ faux », ${a ∨ c, ¬a ∨ c, ¬c}$. Dans chaque branche, une valeur de $c$ donne tout de suite la clause vide (une feuille), l'autre laisse deux clauses unitaires opposées sur $a$ (deux feuilles). Au total 3 + 3 = 6 feuilles, toutes avec la clause vide.",
+    },
+    {
+      id: "r47",
+      niveau: 2,
+      notions: ["separation"],
+      type: "qcm",
+      question: "On suppose $p$ vrai dans ${p ∨ q, ¬p ∨ r, ¬q}$. Quel ensemble obtient-on ?",
+      options: [
+        { t: "${r, ¬q}$", juste: true, pourquoi: "On supprime la clause $p ∨ q$ (elle contient $p$, donc elle est satisfaite) et on retire $¬p$ de $¬p ∨ r$." },
+        { t: "${q, r, ¬q}$", pourquoi: "On a retiré $p$ de $p ∨ q$ au lieu de supprimer la clause : une clause qui contient un littéral vrai est satisfaite, on la jette entière." },
+        { t: "${p ∨ q, r, ¬q}$", pourquoi: "La clause $p ∨ q$ est satisfaite par $p$ vrai : elle disparaît." },
+      ],
+    },
+    {
+      id: "r48",
+      niveau: 2,
+      notions: ["res-te-aff"],
+      type: "qcm",
+      question: "Quelle règle permet de dériver ${p, q}$ à partir de ${p}$ ?",
+      options: [
+        { t: "L'affaiblissement (aff)", juste: true, pourquoi: "De $C$ on tire $C$ plus n'importe quel littéral : de ${p}$, on tire ${p, q}$." },
+        { t: "La résolution (res)", pourquoi: "Il faut deux clauses avec des littéraux opposés ; on n'en a qu'une." },
+        { t: "Le tiers exclu (te)", pourquoi: "(te) donne une clause ${x, ¬x}$ sans prémisse, ce n'est pas ${p, q}$." },
+      ],
+    },
+    {
+      id: "r49",
+      niveau: 2,
+      notions: ["res-te-aff"],
+      type: "vraifaux",
+      affirmation: "La règle (te) a besoin d'une prémisse.",
+      juste: false,
+      pourquoi: "(te) donne ${p, ¬p}$ **sans prémisse**, pour n'importe quelle lettre $p$ : c'est un axiome, toujours vrai.",
     },
     {
       id: "r43",
@@ -774,6 +1247,98 @@ export const resolution: Chapitre = {
       pourquoi: "Une clause par paire de variables : 5 × 4 / 2 = 10.",
     },
     {
+      id: "r50",
+      niveau: 3,
+      notions: ["res-te-aff", "noeud-inference"],
+      type: "resolution",
+      formules: ["p ∨ q ∨ ¬r", "q ∨ r", "¬p ∨ ¬q ∨ r", "¬p ∨ ¬r", "p ∨ ¬q"],
+      consigne: "Obtiens la clause vide. Il suffit de suivre l'arbre fermé : $p ∨ q$ et $p ∨ ¬q$ donnent $p$, puis $¬p$ de même.",
+    },
+    {
+      id: "r51",
+      niveau: 3,
+      notions: ["noeud-inference"],
+      type: "nombre",
+      question: "L'arbre fermé d'un ensemble insatisfiable a sept feuilles (donc six nœuds internes, tous résolus par la preuve par les arbres). Combien de résolutions compte la réfutation qui en découle ?",
+      reponse: 6,
+      pourquoi: "Chaque nœud interne devient une résolution, qui combine les clauses de ses deux fils. Un arbre binaire dont chaque nœud interne a deux fils a une feuille de plus que de nœuds internes : 7 feuilles, 6 nœuds internes, donc 6 résolutions.",
+    },
+    {
+      id: "r52",
+      niveau: 3,
+      notions: ["noeud-inference"],
+      type: "vraifaux",
+      affirmation: "Un nœud d'inférence d'un arbre fermé est lui-même un nœud d'échec.",
+      juste: false,
+      pourquoi: "Ses deux fils sont des échecs ; si lui-même en était un, la branche aurait été coupée plus tôt et il n'aurait pas de fils. C'est la résolvante de leurs deux témoins qui le falsifie.",
+    },
+    {
+      id: "r53",
+      niveau: 3,
+      notions: ["sature-complet"],
+      type: "vraifaux",
+      affirmation: "Un ensemble de clauses clos par résolution est « complet » au sens de la preuve de Lindenbaum.",
+      juste: false,
+      pourquoi: "${{p, q}}$ est clos par résolution (aucun littéral opposé), mais ne contient ni ${p}$ ni ${¬p}$ : il n'est pas complet. Les deux sens du mot « saturé » sont indépendants.",
+    },
+    {
+      id: "r57",
+      niveau: 3,
+      notions: ["dpll-regles"],
+      type: "qcm",
+      question: "Quels sont les littéraux purs de ${p ∨ q, ¬q ∨ r, p ∨ r}$ ?",
+      options: [
+        { t: "$p$ et $r$", juste: true, pourquoi: "$¬p$ et $¬r$ n'apparaissent nulle part." },
+        { t: "$q$ seulement", pourquoi: "$¬q$ apparaît dans la deuxième clause : $q$ n'est pas pur." },
+        { t: "$p$, $q$ et $r$", pourquoi: "$q$ est exclu, puisque $¬q$ apparaît." },
+      ],
+    },
+    {
+      id: "r59",
+      niveau: 3,
+      notions: ["dpll-regles"],
+      type: "nombre",
+      question: "Pour $F$ = ${p ∨ q, ¬q ∨ r, p ∨ r}$, on applique (pure) avec le littéral pur $p$. Quelle est la taille ‖F‖ (nombre total de littéraux) de l'ensemble obtenu ?",
+      reponse: 2,
+      pourquoi: "Les clauses $p ∨ q$ et $p ∨ r$ contiennent $p$ : elles disparaissent. Il reste $¬q ∨ r$, de taille 2 (la taille de départ était 6).",
+    },
+    {
+      id: "r60",
+      niveau: 3,
+      notions: ["reduction-cook-levin"],
+      type: "vraifaux",
+      affirmation: "Une réduction polynomiale de $L$ à $L′$ peut employer un temps exponentiel pour transformer le mot, pourvu que $w ∈ L$ équivaille à F(w) ∈ L′.",
+      juste: false,
+      pourquoi: "La transformation elle-même doit être calculable en temps polynomial. Sinon, résoudre $L′$ en temps polynomial ne donnerait pas $L$ en temps polynomial.",
+    },
+    {
+      id: "r70",
+      niveau: 3,
+      notions: ["applications"],
+      type: "nombre",
+      question: "Dans le codage de AB + BA = CAC, combien de variables comptes-tu au total (les variables [lettre = chiffre] pour A, B, C et les deux retenues) ?",
+      reponse: 32,
+      pourquoi: "3 lettres × 10 chiffres = 30 variables [lettre = chiffre], plus les retenues r1 et r2 : 32.",
+    },
+    {
+      id: "r71",
+      niveau: 3,
+      notions: ["applications"],
+      type: "nombre",
+      question: "Quelle valeur du chiffre A la solution de AB + BA = CAC donne-t-elle (lettres distinctes, A, B, C non nuls) ?",
+      reponse: 2,
+      pourquoi: "11(A + B) = 101C + 10A, donc A + 11B = 101C. Seul C = 1 convient, avec B = 9 et A = 2 : 29 + 92 = 121.",
+    },
+    {
+      id: "r73",
+      niveau: 3,
+      notions: ["refutation-conp"],
+      type: "vraifaux",
+      affirmation: "Décider si un ensemble fini de clauses dérive la clause vide par résolution est un problème coNP-complet.",
+      juste: true,
+      pourquoi: "Par correction et complétude de la résolution, dériver □ équivaut à être insatisfiable, et l'insatisfiabilité est le complémentaire de SAT.",
+    },
+    {
       id: "r10",
       niveau: 4,
       notions: ["2sat", "resolvante"],
@@ -859,6 +1424,114 @@ export const resolution: Chapitre = {
       ],
     },
     {
+      id: "r54",
+      niveau: 4,
+      notions: ["sature-complet"],
+      type: "qcm",
+      question: "Lequel de ces ensembles est complet sur les lettres $p$ et $q$ (il contient ${p}$ ou ${¬p}$, et ${q}$ ou ${¬q}$) ?",
+      options: [
+        { t: "${{p}, {¬q}, {p, q}}$", juste: true, pourquoi: "Il contient ${p}$ pour la lettre $p$ et ${¬q}$ pour la lettre $q$." },
+        { t: "${{p, q}, {¬p, q}}$", pourquoi: "Aucune clause unitaire : il n'est complet pour aucune des deux lettres." },
+        { t: "${{p}, {p, ¬q}}$", pourquoi: "Rien pour la lettre $q$ : ni ${q}$ ni ${¬q}$ n'y figure." },
+      ],
+    },
+    {
+      id: "r55",
+      niveau: 4,
+      notions: ["lemme-deduction-clauses"],
+      type: "qcm",
+      question: "De $S$ et de l'hypothèse ${p}$, on dérive ${q}$. Quelle clause peut-on dériver de $S$ seul, par le lemme de déduction ?",
+      options: [
+        { t: "${¬p, q}$", juste: true, pourquoi: "C'est « $p$ implique $q$ » : on ajoute à la conclusion l'opposé de l'hypothèse." },
+        { t: "${q}$", pourquoi: "L'hypothèse ${p}$ a été utilisée ; sans elle, on ne peut pas affirmer ${q}$." },
+        { t: "${p, q}$", pourquoi: "On a ajouté l'hypothèse elle-même au lieu de son opposé." },
+      ],
+    },
+    {
+      id: "r58",
+      niveau: 4,
+      notions: ["dpll-regles"],
+      type: "vraifaux",
+      affirmation: "Simplifier un ensemble de clauses satisfiable par un littéral quelconque donne toujours un ensemble satisfiable.",
+      juste: false,
+      pourquoi: "${¬p, p ∨ q}$ est satisfiable ($p$ faux, $q$ vrai), mais simplifié par $p$ il se réduit à la seule clause vide. Il faut que le littéral soit forcé (clause unitaire), pur, ou qu'on essaie aussi l'autre branche.",
+    },
+    {
+      id: "r61",
+      niveau: 4,
+      notions: ["reduction-cook-levin"],
+      type: "nombre",
+      question: "Dans la preuve de Cook-Levin, la machine a 5 états. Combien de clauses « au plus un état » écrit-on pour une étape donnée ?",
+      reponse: 10,
+      pourquoi: "Une clause ¬z(i, k) ∨ ¬z(i, k′) par paire d'états distincts : 5 × 4 / 2 = 10.",
+    },
+    {
+      id: "r63",
+      niveau: 4,
+      notions: ["2sat-nl"],
+      type: "vraifaux",
+      affirmation: "Pour le graphe d'un problème d'accessibilité, il y a un chemin de $s$ à $t$ si et seulement si l'ensemble des clauses ¬v ∨ v′ (pour chaque arc), de ${s}$ et de ${¬t}$ est insatisfiable.",
+      juste: true,
+      pourquoi: "Un chemin force $s$, puis chaque sommet suivant, jusqu'à $t$ : contradiction avec ${¬t}$. Sans chemin, on rend vrais les sommets accessibles depuis $s$ et faux les autres : tout est satisfait.",
+    },
+    {
+      id: "r64",
+      niveau: 4,
+      notions: ["2sat-nl"],
+      type: "qcm",
+      question: "Quels arcs du graphe d'implications la clause ${¬p, r}$ produit-elle ?",
+      options: [
+        { t: "$p → r$ et $¬r → ¬p$", juste: true, pourquoi: "La clause est $p → r$, et sa contraposée $¬r → ¬p$." },
+        { t: "$r → p$ et $¬p → ¬r$", pourquoi: "C'est la clause ${¬r, p}$, l'implication réciproque." },
+        { t: "$p → ¬r$ et $r → ¬p$", pourquoi: "Ce sont les arcs de la clause ${¬p, ¬r}$." },
+      ],
+    },
+    {
+      id: "r65",
+      niveau: 4,
+      notions: ["max-sat"],
+      type: "nombre",
+      question: "Dans la réduction de 3-SAT à Max-2-SAT, une clause $a ∨ b ∨ c$ où exactement un des trois littéraux est vrai donne un gadget de dix clauses. Combien en satisfait-on au mieux ?",
+      reponse: 7,
+      pourquoi: "Avec $z$ faux : $a$ (1), les trois clauses $¬l ∨ ¬l′$ (3), les trois clauses $l ∨ ¬z$ (3), soit 7 ; $z$ vrai ne ferait que 6.",
+    },
+    {
+      id: "r66",
+      niveau: 4,
+      notions: ["max-sat"],
+      type: "nombre",
+      question: "Même gadget, mais aucun des trois littéraux n'est vrai (la clause est fausse). Combien de clauses du gadget peut-on satisfaire au plus ?",
+      reponse: 6,
+      pourquoi: "Avec $z$ faux : les trois clauses $¬l ∨ ¬l′$ et les trois clauses $l ∨ ¬z$, soit 6 ; avec $z$ vrai, seulement $z$ et les trois $¬l ∨ ¬l′$, soit 4. D'où la différence 7 contre 6 qui détecte une clause fausse.",
+    },
+    {
+      id: "r67",
+      niveau: 4,
+      notions: ["max-sat"],
+      type: "nombre",
+      question: "On transforme un ensemble de 5 clauses à trois littéraux en un ensemble de Max-2-SAT. Combien de clauses faut-il pouvoir satisfaire pour que l'ensemble de départ soit satisfiable ?",
+      reponse: 35,
+      pourquoi: "Chaque clause devient un gadget de dix clauses, dont sept au plus sont satisfaites, et exactement sept si la clause d'origine est vraie : 5 × 7 = 35 sur 50.",
+    },
+    {
+      id: "r68",
+      niveau: 4,
+      notions: ["refutation-vide"],
+      type: "vraifaux",
+      affirmation: "Dans la recherche d'une réfutation en partant de la clause vide, une clause est justifiée dès qu'elle contient une clause de l'ensemble.",
+      juste: true,
+      pourquoi: "C'est la règle (sub) : si une clause $D$ de l'ensemble est incluse dans $C$, toute valuation qui falsifie $C$ falsifie $D$ ; il n'y a plus rien à chercher.",
+    },
+    {
+      id: "r72",
+      niveau: 4,
+      notions: ["refutation-conp"],
+      type: "nombre",
+      question: "Combien de clauses non tautologiques (la clause vide comprise) peut-on écrire sur trois lettres, une lettre pouvant être absente, positive ou négative ?",
+      reponse: 27,
+      pourquoi: "3 choix par lettre, 3 × 3 × 3 = 27. C'est la borne 3ⁿ qui majore la saturation.",
+    },
+    {
       id: "r41",
       niveau: 5,
       notions: ["corr-compl", "refutation"],
@@ -866,6 +1539,39 @@ export const resolution: Chapitre = {
       affirmation: "La résolution permet de dériver, à partir de ${p}$, toute clause qui est conséquence logique de ${p}$, par exemple ${p, q}$.",
       juste: false,
       pourquoi: "Elle ne dérive pas ${p, q}$ (aucune résolution n'y conduit). On passe par la réfutation : à partir de ${p}$ et de la négation de ${p, q}$, soit ${¬p}$ et ${¬q}$, on obtient □ dès le premier pas. C'est ce que garantit la complétude réfutationnelle : tout ensemble insatisfiable se réfute.",
+    },
+    {
+      id: "r56",
+      niveau: 5,
+      notions: ["lemme-deduction-clauses", "sature-complet"],
+      type: "qcm",
+      question: "Si $S$ augmenté de ${¬q}$ dérive la clause vide, que dérive $S$ seul ?",
+      options: [
+        { t: "${q}$", juste: true, pourquoi: "Le lemme donne, pour la conclusion □, la clause □ plus l'opposé de l'hypothèse, soit ${q}$. C'est ce qu'emploie la construction de Lindenbaum." },
+        { t: "□", pourquoi: "Ce serait vrai si $S$ était déjà insatisfiable ; ici, c'est seulement $S$ plus ${¬q}$ qui l'est." },
+        { t: "${¬q}$", pourquoi: "C'est l'hypothèse elle-même, qu'on vient justement de retirer." },
+      ],
+    },
+    {
+      id: "r62",
+      niveau: 5,
+      notions: ["reduction-cook-levin"],
+      type: "vraifaux",
+      affirmation: "Dans la preuve de Cook-Levin, toute valuation des variables y, z et t code un calcul de la machine.",
+      juste: false,
+      pourquoi: "Le codage n'est pas surjectif : une valuation peut mettre la machine dans deux états à la fois. Ce sont les clauses « une et une seule valeur », de transition et d'initialisation qui éliminent ces valuations absurdes.",
+    },
+    {
+      id: "r69",
+      niveau: 5,
+      notions: ["refutation-vide"],
+      type: "qcm",
+      question: "Dans ce calcul, si la clause $C$ est justifiée, que dire de $C$ plus un littéral quelconque ?",
+      options: [
+        { t: "Elle est justifiée aussi (affaiblissement).", juste: true, pourquoi: "C'est ce qui rend le choix de la lettre de séparation sans conséquence : on ne ferme jamais la porte à une réfutation en choisissant mal." },
+        { t: "Elle n'est justifiée que si le littéral est dans l'ensemble de départ.", pourquoi: "Aucune condition : par récurrence, (sub) et (res′) se conservent par ajout de littéraux." },
+        { t: "On ne sait rien.", pourquoi: "On sait précisément : elle est justifiée." },
+      ],
     },
   ],
 };

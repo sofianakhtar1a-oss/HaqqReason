@@ -36,6 +36,8 @@ export const langage: Chapitre = {
     { id: "paradoxes", nom: "Les paradoxes de l'implication stricte" },
     { id: "lecture", nom: "Lire et formaliser des phrases modales" },
     { id: "schemas", nom: "Schémas d'axiomes et instances" },
+    { id: "primitifs", nom: "Le jeu minimal de primitifs : ¬, →, □" },
+    { id: "fnd-modale", nom: "La forme normale disjonctive modale" },
   ],
   sections: [
     {
@@ -132,6 +134,14 @@ export const langage: Chapitre = {
           t: "On garde ici les deux opérateurs dans le langage parce qu'ils rendent la lecture plus claire. En revanche, quand on démontre une propriété du langage (par induction sur les formules), il suffit de traiter l'un des deux : l'autre en découle.",
         },
         {
+          b: "rem",
+          titre: "le jeu minimal : ¬, → et □",
+          t: [
+            "On peut ne garder comme primitifs que $¬$, $→$ et $□$ (ou bien $¬$, $∨$ et $□$). Les connecteurs $∧$, $∨$ et $↔$ se définissent comme en logique propositionnelle ordinaire, et $◇φ$ n'est plus que l'abréviation de $¬□¬φ$. Une preuve par induction sur les formules n'a alors que **quatre cas** à traiter : une variable, $¬$, $→$ et $□$ (on évite ainsi les cas de $∧$, $∨$, $↔$, $◇$ et $⥽$, ramenés à ces quatre).",
+            "Le choix des primitifs est un vrai choix de théorie, non une simple commodité : $□$ primitif et $◇$ défini, ou l'inverse, ou le contingent comme primitif (Montgomery et Routley), ou, dans l'hexagone de Blanché, deux termes quelconques sur six. Aristote lui-même hésitait entre deux termes premiers, le possible et le contingent (voir « Le carré, le triangle et l'hexagone » dans « Nécessaire, possible, contingent »).",
+          ],
+        },
+        {
           b: "h",
           t: "Pousser les négations vers l'intérieur",
         },
@@ -162,6 +172,33 @@ export const langage: Chapitre = {
             "Mettons $¬□(p → ◇q)$ en forme normale négative : $◇¬(p → ◇q)$, puis $◇(p ∧ ¬◇q)$, puis $◇(p ∧ □¬q)$.",
             "Le résultat dit : « il est possible que $p$ soit vraie et que $q$ soit impossible ». La négation a bien franchi chaque modalité en la dualisant.",
           ],
+        },
+        {
+          b: "h",
+          t: "La forme normale disjonctive modale",
+        },
+        {
+          b: "p",
+          t: "Comme en logique propositionnelle, on peut mettre toute formule sous forme normale disjonctive. La différence est que les disjonctions n'ont le droit d'apparaître qu'au sommet, ou sous un $□$ : une disjonction cachée dans un $◇$ se remonte par $◇(φ ∨ ψ) ↔ ◇φ ∨ ◇ψ$.",
+        },
+        {
+          b: "def",
+          titre: "forme normale disjonctive (FND) modale",
+          t: [
+            "Une formule est en **FND modale** (au sens de Bienvenu, inspiré des « atomes » de Giunchiglia et Sebastiani) quand c'est une disjonction de **termes** *T₁ ∨ … ∨ Tₙ*, la grammaire des termes étant la suivante :",
+            "un **terme** est un littéral, ou une conjonction de termes ; un **littéral** est une variable, une variable niée, $□C$ (un $□$ devant une clause) ou $◇T$ (un $◇$ devant un terme) ; une **clause** est un littéral, ou une disjonction de clauses.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "un terme, et ce qui n'en est pas un",
+          t: "$p ∧ ¬q ∧ ◇(a ∧ ¬r) ∧ □(s ∨ ◇p)$ est un terme : trois littéraux simples, un $◇$ devant un terme, un $□$ devant une clause. $◇(p ∨ q)$ n'en est pas un (une disjonction sous un $◇$ : on la remonte en $◇p ∨ ◇q$), ni $p ∨ q$ comme conjoint (une disjonction au niveau zéro : on distribue).",
+        },
+        {
+          b: "thm",
+          nom: "toute formule modale est équivalente à une FND modale",
+          t: "Toute formule de K est équivalente à une formule en FND modale. Plusieurs techniques de transformation existent (Enjalbert et del Cerro, 1989 ; D'Agostino et Lenzi, 2006 ; Bienvenu, 2007 et 2009) ; comme en propositionnelle, la forme obtenue peut être exponentiellement plus grande que la formule de départ.",
+          preuve: "On met d'abord la formule en forme normale négative, de sorte que $□$ et $◇$ portent sur des formules elles aussi normalisées. On traite les formules de bas en haut. À chaque niveau, on distribue $∧$ sur $∨$ au niveau zéro, ce qui donne une disjonction de conjonctions de littéraux. Un $◇$ devant une disjonction de termes se remplace par une disjonction de $◇$ devant chacun d'eux ; un $□$ porte sur une conjonction de clauses (la forme normale conjonctive de son contenu), ce qui se découpe en conjonction de $□C$, par la distribution de $□$ sur $∧$.",
         },
         {
           b: "h",
@@ -577,6 +614,32 @@ export const langage: Chapitre = {
       consigne: "La négation d'une implication stricte revient à dire qu'il est possible que $p$ soit vraie sans $q$. Cette équivalence est-elle valide dans K ?",
     },
     {
+      id: "l55",
+      niveau: 2,
+      notions: ["primitifs"],
+      type: "qcm",
+      question: "Quel jeu de primitifs suffit à définir tous les connecteurs et les deux opérateurs modaux de ce chapitre (en dehors de $⥽$) ?",
+      options: [
+        { t: "$¬$, $→$ et $□$", juste: true, pourquoi: "$¬$ et $→$ suffisent pour les connecteurs classiques, et $◇φ$ s'écrit $¬□¬φ$." },
+        { t: "$∧$, $∨$ et $□$", pourquoi: "Ces symboles n'expriment que des fonctions croissantes : on ne définit ni $¬$ ni $→$, donc pas non plus $◇$." },
+        { t: "$¬$ et $∧$ seulement", pourquoi: "On définit bien les connecteurs classiques, mais aucun opérateur modal : $□$ et $◇$ ne s'expriment pas avec des connecteurs vériconditionnels." },
+        { t: "$□$ et $◇$ seulement", pourquoi: "Sans connecteur propositionnel, on ne forme aucune formule composée : $¬$ et $→$ manquent." },
+      ],
+    },
+    {
+      id: "l56",
+      niveau: 2,
+      notions: ["fnd-modale"],
+      type: "qcm",
+      question: "Laquelle de ces formules est un terme de FND modale ?",
+      options: [
+        { t: "$p ∧ ◇(q ∧ ¬r) ∧ □(s ∨ t)$", juste: true, pourquoi: "Trois littéraux : une variable, un $◇$ devant un terme, un $□$ devant une clause. Aucune disjonction au niveau zéro." },
+        { t: "$p ∨ ◇q$", pourquoi: "C'est une disjonction au niveau zéro, donc une disjonction de deux termes (une FND), non un terme." },
+        { t: "$◇(p ∨ q)$", pourquoi: "Une disjonction sous un $◇$ n'est pas permise : $◇$ porte sur un terme. On la remonte en $◇p ∨ ◇q$." },
+        { t: "$¬□p$", pourquoi: "La négation ne porte que sur les variables, dans une forme normale : on écrirait $◇¬p$." },
+      ],
+    },
+    {
       id: "l20",
       niveau: 3,
       notions: ["distribution"],
@@ -703,6 +766,24 @@ export const langage: Chapitre = {
       formule: "(p ⥽ q) → (¬q ⥽ ¬p)",
       systeme: "K",
       consigne: "La contraposition passe-t-elle à l'implication stricte ? La formule est-elle valide dans K ?",
+    },
+    {
+      id: "l57",
+      niveau: 3,
+      notions: ["primitifs"],
+      type: "nombre",
+      question: "On démontre une propriété par induction sur les formules du langage dont les primitifs sont $¬$, $→$ et $□$ (les variables en plus). Combien de cas faut-il traiter ?",
+      reponse: 4,
+      pourquoi: "Quatre : une variable, $¬φ$, $φ → ψ$ et $□φ$. Les autres symboles ($∧$, $∨$, $↔$, $◇$) sont des abréviations et n'ont pas de cas propre.",
+    },
+    {
+      id: "l58",
+      niveau: 3,
+      notions: ["fnd-modale", "distribution"],
+      type: "valide-modal",
+      formule: "(◇(p ∨ q) ∧ r) ↔ ((◇p ∧ r) ∨ (◇q ∧ r))",
+      systeme: "K",
+      consigne: "Pour mettre $◇(p ∨ q) ∧ r$ en FND modale, on remonte la disjonction et on distribue $∧$. La formule obtenue est-elle équivalente à l'originale ? (Cette formule est-elle valide dans K ?)",
     },
     {
       id: "l32",

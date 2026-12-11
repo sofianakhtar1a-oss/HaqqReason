@@ -164,7 +164,7 @@ export const arbres: Chapitre = {
           items: [
             { titre: "Règles sans bifurcation", t: "$¬¬φ$ donne $φ$ · $φ ∧ ψ$ donne $φ$ et $ψ$ · $¬(φ ∨ ψ)$ donne $¬φ$ et $¬ψ$ · $¬(φ → ψ)$ donne $φ$ et $¬ψ$." },
             { titre: "Règles à bifurcation", t: "$φ ∨ ψ$ donne $φ$ | $ψ$ · $φ → ψ$ donne $¬φ$ | $ψ$ · $¬(φ ∧ ψ)$ donne $¬φ$ | $¬ψ$." },
-            { titre: "Équivalence", t: "$φ ↔ ψ$ donne ($φ$ et $ψ$) | ($¬φ$ et $¬ψ$) · $¬(φ ↔ ψ)$ donne ($φ$ et $¬ψ$) | ($¬φ$ et $ψ$). Le ou exclusif, $↑$ et $↓$ se traitent de la même manière, d'après leurs tables." },
+            { titre: "Équivalence", t: "$φ ↔ ψ$ donne ($φ$ et $ψ$) | ($¬φ$ et $¬ψ$) · $¬(φ ↔ ψ)$ donne ($φ$ et $¬ψ$) | ($¬φ$ et $ψ$). Le ou exclusif, la barre de Sheffer $↑$ (« non-et ») et la flèche de Peirce $↓$ (« non-ou ») se traitent de la même manière, d'après leurs tables." },
           ],
         },
         {
