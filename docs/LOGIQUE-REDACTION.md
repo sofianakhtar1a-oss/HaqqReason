@@ -172,6 +172,19 @@ n'enchaîne pas ↔. Premier ordre (`po`) : prédicats en majuscules (Fx, Rxy, o
 u–z, constantes a–e (ou des noms : socrate), fonctions f(x), identité =, ≠, quantificateurs ∀x ∃x ∃!x (portée
 minimale : ∀x Fx → Gx se lit (∀x Fx) → Gx ; écris ∀x(Fx → Gx)).
 
+Le texte d'un chapitre se lit dans le langage de sa logique (`carte.ts`). Un chapitre qui parle surtout d'un autre
+langage le déclare : `l: "ltl"` (ou `"ctl"`, `"modale-po"`…) dans l'objet `Chapitre` ; son texte et ses exercices se
+lisent alors dans ce langage, et un bloc ou un exercice peut encore porter le sien. Quelques replis sont automatiques :
+une formule modale quantifiée dans un chapitre `modale`, une formule de prouvabilité (□, ◇) dans un chapitre `po`, LTL
+et CTL l'une dans l'autre et dans la logique de Prior.
+
+Validité dans les logiques à mondes possibles (`valide-modal`) : le moteur tranche les formules mono-modales dans K, D,
+T, B, K4, K5, KD, KD45, S4, S5 ; les formules à **plusieurs agents** (K_a, B_a, E_G) et les **annonces publiques**
+(réduites par les axiomes de Plaza) ; la logique temporelle de Prior dans **Kt** et **Kt4**. Il ne tranche pas le savoir
+commun C_G ni le savoir distribué D_G (sauf pour trouver un contre-modèle), ni U et S, ni la linéarité ou la densité du
+temps : pose ces questions en QCM. Le bloc `tableau-modal` accepte `langage: "epistemique"` pour un arbre à plusieurs
+agents.
+
 ## Vérifier
 
 ```
@@ -191,7 +204,8 @@ logique avant d'écrire :
   oppositions), `syllogisme` (un syllogisme en colonne, termes signalés). Une proposition catégorique s'écrit
   `{ type: "A", sujet: "homme", predicat: "mortel" }` ; un syllogisme `{ majeure, mineure, conclusion }` ; le point de
   vue est `"booleen"` (moderne) ou `"traditionnel"` (avec portée existentielle).
-- `src/lib/logique-formelle/contenu/types-valeurs.ts` — logiques à plusieurs valeurs (`table-n`, `valeur-n`,
+- `src/lib/logique-formelle/contenu/types-valeurs.ts` — logiques à plusieurs valeurs (matrices `classique`, `L3`, `K3`,
+  `B3`, `LP`, `FDE`, `G3`, `RM3`, et `Ln`, `Gn`, `Pn` pour Łukasiewicz, Gödel, Post à n valeurs ; `table-n`, `valeur-n`,
   `tautologie-n`, `consequence-n` ; blocs `table-n`, `matrice`), floue (`floue` ; bloc `floue`), intuitionniste
   (`force`, `prouvable-int` ; bloc `kripke-int`).
 - `src/lib/logique-formelle/contenu/types-temps.ts` — LTL (`trace`, `instants`, `valide-ltl` ; blocs `trace`,

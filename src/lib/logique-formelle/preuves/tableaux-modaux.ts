@@ -46,6 +46,8 @@ export type NoeudModal = {
   /** type « acces » : la ligne « de R vers ». */
   de?: string;
   vers?: string;
+  /** type « acces », arbres multi-modaux : la relation de la ligne (« K:a », « B:a », « » pour □) ; absent : la relation sans nom. */
+  relation?: string;
   /** Le texte du nœud : « p, w0 » ou « w0 R w1 ». */
   texte: string;
   /** D'où il vient : « hypothèse », « ∧ (3) », « □ (2, 4) », « T : réflexivité »… */

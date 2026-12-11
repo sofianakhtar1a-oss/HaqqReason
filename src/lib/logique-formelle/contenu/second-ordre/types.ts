@@ -1,0 +1,498 @@
+import type { Chapitre } from "../types";
+
+export const types: Chapitre = {
+  id: "types",
+  titre: "Types et ordre supérieur",
+  resume: "Le paradoxe de Russell, la théorie des types ramifiée des Principia, les types simples de Church, un aperçu du λ-calcul simplement typé et la logique d'ordre supérieur.",
+  notions: [
+    { id: "russell", nom: "Le paradoxe de Russell et sa forme logique" },
+    { id: "ramifiee", nom: "La théorie des types ramifiée (Principia)" },
+    { id: "simple", nom: "Les types simples de Ramsey et Church" },
+    { id: "lambda", nom: "Le λ-calcul : termes et β-réduction" },
+    { id: "typage", nom: "Le typage simple et ce qu'il interdit" },
+    { id: "ordre-sup", nom: "La logique d'ordre supérieur" },
+    { id: "curry-howard", nom: "Types et preuves : un aperçu de Curry-Howard" },
+  ],
+  sections: [
+    {
+      id: "russell",
+      titre: "Le paradoxe de Russell",
+      blocs: [
+        {
+          b: "p",
+          t: "Dans le système de Frege, toute propriété a une **extension** (un ensemble d'objets) et toute extension est un objet. La **loi fondamentale V** de Frege dit que deux concepts ont la même extension si et seulement s'ils s'appliquent aux mêmes objets. Cela revient à autoriser la compréhension sans restriction : pour toute propriété $φ$, l'ensemble *{x : φ(x)}* existe, et c'est un objet qui peut lui-même tomber sous des propriétés.",
+        },
+        {
+          b: "histoire",
+          titre: "Russell, 1901-1902",
+          t: [
+            "Bertrand Russell découvre en 1901 le paradoxe qui porte son nom. Il l'écrit à Frege le 16 juin 1902, alors que le second tome des *Lois fondamentales de l'arithmétique* est sous presse. Frege ajoute un appendice où il reconnaît que le fondement de son édifice vacille.",
+            "Zermelo avait trouvé le même argument indépendamment, sans le publier. Il construit en 1908 la première axiomatique de la théorie des ensembles, qui évite le paradoxe en restreignant la compréhension.",
+          ],
+        },
+        {
+          b: "def",
+          titre: "le paradoxe",
+          t: [
+            "Soit $R$ la propriété « ne pas tomber sous soi-même » : un objet $x$ la possède quand $x$ ne s'applique pas à $x$. Demandons-nous : $R$ tombe-t-elle sous $R$ ?",
+            "Si oui, alors $R$ possède sa propre définition : elle ne tombe pas sous $R$. Si non, alors elle vérifie la définition : elle tombe sous $R$. Contradiction dans les deux cas.",
+          ],
+        },
+        {
+          b: "p",
+          t: "La forme **purement logique** du paradoxe se voit sur une relation binaire quelconque $R$ : la formule $∃x∀y(R(x, y) ↔ ¬R(y, y))$ est **contradictoire**, car en prenant $y = x$ on obtient $R(x, x) ↔ ¬R(x, x)$. Chacun connaît la version du barbier : un barbier qui rase exactement ceux qui ne se rasent pas eux-mêmes n'existe pas. Ce n'est donc pas un paradoxe, mais un théorème : il n'y a pas de tel barbier.",
+        },
+        {
+          b: "evaluateur-po",
+          structure: { domaine: ["1", "2", "3"], predicats: { R: [["1", "2"], ["2", "2"], ["3", "1"]] } },
+          formules: ["∃x∀y(R(x, y) ↔ ¬R(y, y))", "∃X∀x(X(x) ↔ ¬R(x, x))"],
+          legende: "La première (le barbier) est fausse dans toute structure ; la seconde (la partie des éléments qui ne se rasent pas eux-mêmes) est vraie : elle est une partie du domaine, pas un individu du domaine.",
+        },
+        {
+          b: "p",
+          t: "Le point important est la **seconde** formule. La propriété « ne pas être $R$-reliée à soi » **existe** comme valeur d'une variable de prédicat : c'est une partie du domaine. Le paradoxe n'apparaît que si cette partie était elle aussi un *individu* du domaine, sur lequel on peut dire « il tombe sous lui-même ». Le second ordre sépare les deux niveaux : les individus d'un côté, les propriétés de l'autre. C'est pourquoi on ne peut pas écrire *X(X)* : un argument de prédicat est un terme, jamais une propriété.",
+        },
+        {
+          b: "rem",
+          titre: "ce qui reste de Frege",
+          t: "Ce qui est contradictoire chez Frege, c'est la loi fondamentale V, non toute sa construction : le chapitre « Est-ce encore de la logique ? » montre ce qu'on en a sauvé (le principe de Hume et le théorème de Frege).",
+        },
+        {
+          b: "rem",
+          titre: "Grelling et Nelson (1908)",
+          t: "Une version « sémantique » du paradoxe : appelons « hétérologique » un adjectif qui ne se décrit pas lui-même (« long » n'est pas long ; « court » est court). « Hétérologique » est-il hétérologique ? Si oui, il se décrit lui-même, donc il ne l'est pas ; si non, il se décrit lui-même, donc il l'est. Ce paradoxe, distinct de ceux de la théorie des ensembles, a motivé Ramsey à séparer les deux familles (voir plus bas).",
+        },
+      ],
+    },
+    {
+      id: "ramifiee",
+      titre: "La théorie des types ramifiée",
+      blocs: [
+        {
+          b: "p",
+          t: "Russell cherche une solution *par la logique elle-même* : au lieu de restreindre la compréhension ensemble par ensemble, comme Zermelo, il hiérarchise les objets en **types**. Il l'expose dans son article de 1908 puis dans les *Principia Mathematica* de Whitehead et Russell (trois volumes, 1910, 1912 et 1913).",
+        },
+        {
+          b: "def",
+          titre: "la hiérarchie des types",
+          t: [
+            "Le **type 0** est celui des individus. Le **type 1** est celui des propriétés d'individus, le **type 2** celui des propriétés de propriétés d'individus, et ainsi de suite.",
+            "Une propriété ne peut s'appliquer qu'à des objets du type immédiatement inférieur. Les expressions comme « $X$ s'applique à $X$ » ne sont **ni vraies ni fausses, mais mal formées** : elles n'ont pas de sens. Le paradoxe disparaît parce que la définition de $R$ n'est plus une formule.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Dans le second ordre usuel de ce cours, on retrouve cette idée : les variables d'individus sont de type 0, les variables de prédicats unaires de type 1, binaires de type (0, 0) ; et un prédicat prend des *termes* en argument, jamais un prédicat.",
+        },
+        {
+          b: "h",
+          t: "La ramification",
+        },
+        {
+          b: "p",
+          t: "Les types ne suffisent pas à Russell. Il veut aussi éviter les paradoxes **sémantiques** (comme celui du menteur, ou de Berry : « le plus petit entier qu'on ne peut pas nommer en moins de dix-neuf syllabes »). Il énonce le **principe du cercle vicieux** : aucune totalité ne peut contenir des éléments définis au moyen de cette totalité. Il **ramifie** donc chaque type en **ordres** : une propriété d'ordre $n$ ne peut être définie qu'en quantifiant sur des propriétés d'ordre strictement inférieur à $n$.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Type", t: "Ce à quoi la propriété s'applique : des individus, des propriétés d'individus… Il bloque les paradoxes **logiques** (celui de Russell)." },
+            { titre: "Ordre", t: "Avec quelle totalité elle est définie. Il bloque les paradoxes **sémantiques** et les définitions **imprédicatives**." },
+          ],
+        },
+        {
+          b: "p",
+          t: "La conséquence est lourde : l'axiome de la borne supérieure pour les réels, par exemple, s'écrit en quantifiant sur toutes les parties de réels, y compris celle qu'on définit, donc il est imprédicatif et interdit. Pour sauver l'analyse, Russell ajoute un **axiome de réductibilité** : toute propriété d'un ordre quelconque est coextensive à une propriété d'ordre minimal. Cet axiome est très contesté. Ramsey le juge arbitraire ; Wittgenstein (*Tractatus*, 6.1232-6.1233) conteste qu'il soit une vérité logique ; Weyl et plus tard Feferman bâtissent une analyse **prédicative** sans cet axiome. Les *Principia* ajoutent aussi un axiome d'infini pour obtenir assez d'individus.",
+        },
+        {
+          b: "rem",
+          t: "La théorie ramifiée des types n'est plus utilisée en mathématiques courantes. Mais l'idée d'une hiérarchie de totalités survit : dans la hiérarchie de Gödel (les ensembles constructibles), dans la logique prédicative, dans les univers de la théorie des types de Martin-Löf.",
+        },
+      ],
+    },
+    {
+      id: "simple",
+      titre: "Les types simples",
+      blocs: [
+        {
+          b: "p",
+          t: "Dès 1926, Frank Ramsey (*The Foundations of Mathematics*) propose de séparer les deux familles de paradoxes et de **supprimer la ramification** : les paradoxes sémantiques relèvent de la théorie du langage, non des mathématiques. Il ne garde que les types. C'est la **théorie des types simples**.",
+        },
+        {
+          b: "histoire",
+          titre: "Church, 1940",
+          t: "Alonzo Church, dans *A formulation of the simple theory of types* (1940), donne la formulation moderne : une logique où chaque terme a un **type**, avec un type de base *ι* pour les individus, un type de base $o$ pour les valeurs de vérité (propositions), et un constructeur de type fonctionnel : si *α* et *β* sont des types, *α → β* est le type des fonctions de *α* dans *β*. Les termes sont ceux du λ-calcul (voir la section suivante).",
+        },
+        {
+          b: "def",
+          titre: "les types simples",
+          t: [
+            "Les types sont définis par : *ι* et $o$ sont des types ; si *α* et *β* sont des types, *(α → β)* en est un.",
+            "Une propriété d'individus a le type *ι → o* : on lui donne un individu, elle rend une valeur de vérité. Une relation binaire a le type *ι → ι → o* (la flèche s'associe à droite). Une propriété de propriétés d'individus a le type *(ι → o) → o*.",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "ι", t: "Individus. Variables : $x$, $y$, $z$." },
+            { titre: "ι → o", t: "Propriétés d'individus. Variables : $X$ (l'ordre 2 du cours)." },
+            { titre: "ι → ι → o", t: "Relations binaires. Variables : $R$." },
+            { titre: "(ι → o) → o", t: "Propriétés de propriétés : le troisième ordre. Exemple : « être une propriété non vide »." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Dans cette présentation, ce qu'on appelle l'**ordre** d'une logique est lié au type le plus haut sur lequel on quantifie : le premier ordre quantifie sur *ι* ; le second ordre sur *ι → o*, *ι → ι → o* ; le troisième sur *(ι → o) → o* ; et ainsi de suite.",
+        },
+      ],
+    },
+    {
+      id: "lambda",
+      titre: "Aperçu du λ-calcul simplement typé",
+      blocs: [
+        {
+          b: "p",
+          t: "Le λ-calcul de Church (1936) est une notation pour les fonctions. Plutôt que de nommer une fonction, on l'écrit sur place : *λx. M* est la fonction qui, à $x$, associe $M$ (qui peut contenir $x$).",
+        },
+        {
+          b: "def",
+          titre: "les termes du λ-calcul",
+          t: [
+            "Un **terme** est : une variable $x$ ; une **application** *M N* (la fonction $M$ appliquée à $N$) ; ou une **abstraction** *λx. M*.",
+            "La **β-réduction** est la règle de calcul : *(λx. M) N* se réduit en *M[N/x]*, le terme $M$ où chaque occurrence libre de $x$ est remplacée par $N$ (en renommant au besoin les variables liées pour éviter la capture : c'est l'**α-conversion**).",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "des calculs",
+          t: [
+            "*(λx. x) a* se réduit en *a* : la fonction identité rend son argument.",
+            "*(λx. λy. x) a b* se réduit en *(λy. a) b*, puis en *a* : la fonction qui garde son premier argument.",
+            "*(λx. x x)(λy. y)* se réduit en *(λy. y)(λy. y)*, puis en *λy. y* : deux étapes.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Dans le λ-calcul **non typé**, on peut écrire *Ω = (λx. x x)(λx. x x)*, qui se réduit en lui-même : le calcul ne termine pas. L'auto-application *x x* est la même idée que « $R$ tombe sous $R$ » : elle donne des termes qui bouclent, comme elle donnait un paradoxe dans la théorie naïve.",
+        },
+        {
+          b: "h",
+          t: "Le typage simple",
+        },
+        {
+          b: "def",
+          titre: "typage",
+          t: [
+            "On dit qu'un terme a un type par trois règles. Une **variable** a le type que le contexte lui donne. Si *M* a le type *α → β* et *N* le type *α*, alors l'application *M N* a le type *β*. Si, en supposant *x* de type *α*, le terme *M* a le type *β*, alors *λx. M* a le type *α → β*.",
+            "Un terme est **typable** s'il reçoit un type par ces règles.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "des types",
+          t: [
+            "*λx. x* a le type *α → α*, pour tout type *α*.",
+            "*λx. λy. x* a le type *α → β → α*.",
+            "*λx. x x* n'a **aucun** type : il faudrait que *x* ait à la fois un type *α* et un type *α → β*, ce qui est impossible. C'est la version « λ-calcul » de l'interdit de la théorie des types : on ne peut pas appliquer une fonction à elle-même.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "normalisation forte (Tait, 1967)",
+          t: "Dans le λ-calcul simplement typé, toute suite de β-réductions d'un terme typable est **finie** : il n'y a ni boucle ni calcul sans fin.",
+          preuve: "On ne la démontre pas ici : elle se fait par une récurrence sur les types, avec une notion de *calculabilité* (ou *réductibilité*) de Tait qu'il faut renforcer, parce que la récurrence directe sur les termes échoue. Le résultat explique pourquoi *Ω* n'est pas typable : sinon le calcul ne terminerait pas.",
+        },
+        {
+          b: "rem",
+          titre: "types et preuves",
+          t: "Il existe une correspondance remarquable (Curry 1934, Howard 1969, publiée en 1980) : les types sont des **propositions**, les termes sont des **preuves**. Le type *α → β* s'identifie à l'implication *α → β* ; un terme de ce type est une preuve de l'implication, c'est-à-dire une fonction qui transforme toute preuve de *α* en une preuve de *β* ; et la β-réduction est l'élimination des détours dans les preuves (normalisation de Prawitz). Cette correspondance fait des logiciens et des informaticiens des voisins de palier. Le **système F** de Girard (1972) et Reynolds (1974), qui ajoute au λ-calcul typé la quantification sur les types, correspond ainsi au second ordre propositionnel (c'est le calcul des définitions de Church et Prawitz, vu au chapitre « Ce qu'on peut exprimer ») ; la théorie des types de Martin-Löf et le calcul des constructions fondent des assistants de preuve comme Coq ou Lean.",
+        },
+      ],
+    },
+    {
+      id: "ordre-sup",
+      titre: "La logique d'ordre supérieur",
+      blocs: [
+        {
+          b: "def",
+          titre: "logique d'ordre supérieur",
+          t: "La **logique d'ordre supérieur** (en anglais *HOL*) est la logique des types simples : ses termes s'écrivent en λ-calcul, ses variables parcourent tous les types, et on y quantifie sur des variables de n'importe quel type. Le premier ordre quantifie sur *ι* ; le second sur les types « de propriétés d'individus » ; le troisième sur les propriétés de ceux-ci ; et ainsi de suite. Le second ordre en est un fragment.",
+        },
+        {
+          b: "p",
+          t: "La **compréhension** y devient un théorème : pour une formule $φ(x)$, le terme *λx. φ* est une propriété, et l'application d'une abstraction à un argument se réduit par β. Ainsi *(λx. φ(x)) a* se réduit en $φ(a)$, c'est-à-dire que l'instanciation *∀X ψ → ψ[φ/X]* du chapitre « Le langage du second ordre » est une simple β-réduction. Les identités de tous les types se définissent par la loi de Leibniz : $a = b$ pour des objets d'un type quelconque, par quantification sur les propriétés de ce type.",
+        },
+        {
+          b: "p",
+          t: "Deux sémantiques, comme pour le second ordre (chapitres « La sémantique pleine » et « Ni complétude, ni compacité »). La sémantique **pleine** donne à chaque type fonctionnel *tous* les ensembles, ce qui rend la logique incomplète et non compacte (HOL contient le second ordre). La sémantique de **Henkin**, conçue *précisément pour la théorie des types* de Church, donne à chaque type seulement les fonctions admissibles : complète et compacte, mais sans catégoricité de l'arithmétique.",
+        },
+        {
+          b: "rem",
+          titre: "à quoi sert-elle ?",
+          t: "La logique d'ordre supérieur est le langage de plusieurs assistants de preuve (Isabelle/HOL, HOL4, HOL Light), qui s'appuient sur la sémantique de Henkin et donc sur un système de preuve complet. On y formalise des mathématiques et des programmes. L'expressivité des types de haut niveau y permet d'énoncer des principes généraux (récurrence, induction structurelle, bonne fondation) comme des théorèmes à instancier.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Le paradoxe de Russell vient de l'auto-application de propriétés : *R(R)* n'a pas de sens dans une logique typée.",
+            "Russell répond par la théorie ramifiée des types (types + ordres) ; Ramsey et Church gardent les types simples.",
+            "Le λ-calcul simplement typé donne un langage de termes avec β-réduction ; le typage interdit l'auto-application et assure la normalisation.",
+            "La logique d'ordre supérieur généralise le second ordre à tous les types ; elle a une sémantique pleine (incomplète) et une sémantique de Henkin (complète).",
+          ],
+        },
+      ],
+    },
+  ],
+  exercices: [
+    {
+      id: "y1",
+      niveau: 1,
+      notions: ["russell"],
+      type: "qcm",
+      question: "De quoi parle le paradoxe de Russell ?",
+      options: [
+        { t: "De l'ensemble des ensembles qui ne se contiennent pas eux-mêmes.", juste: true, pourquoi: "S'il se contient, il ne se contient pas ; s'il ne se contient pas, il se contient. Sa forme prédicative : « la propriété de ne pas tomber sous soi-même »." },
+        { t: "De l'infini des nombres premiers.", pourquoi: "C'est un théorème d'Euclide, qui n'a aucun rapport." },
+        { t: "De l'impossibilité de la bivalence.", pourquoi: "Le paradoxe de Russell n'attaque pas la bivalence, mais la compréhension sans restriction." },
+      ],
+    },
+    {
+      id: "y2",
+      niveau: 1,
+      notions: ["russell"],
+      type: "vraifaux",
+      affirmation: "Russell a écrit à Frege en 1902 pour lui signaler une contradiction dans son système.",
+      juste: true,
+      pourquoi: "Russell a écrit à Frege le 16 juin 1902 : la loi fondamentale V, qui admet toute extension comme objet, est contradictoire.",
+    },
+    {
+      id: "y3",
+      niveau: 1,
+      notions: ["simple", "ramifiee"],
+      type: "qcm",
+      question: "Que dit principalement la théorie des types à propos de « $R$ tombe sous $R$ » ?",
+      options: [
+        { t: "Que c'est faux.", pourquoi: "Ni faux ni vrai : l'expression n'est pas du tout bien formée dans la théorie des types." },
+        { t: "Que ce n'est pas une expression bien formée : une propriété ne s'applique qu'à des objets d'un type inférieur.", juste: true, pourquoi: "C'est le cœur de la théorie : la définition de la propriété paradoxale n'est plus une formule, donc le paradoxe ne se pose pas." },
+        { t: "Que c'est vrai.", pourquoi: "Ce ne serait pas moins paradoxal." },
+      ],
+    },
+    {
+      id: "y4",
+      niveau: 2,
+      notions: ["russell", "simple"],
+      type: "vraifaux",
+      affirmation: "Dans le langage du second ordre de ce cours, *∀X X(X)* est une formule bien formée.",
+      juste: false,
+      pourquoi: "Les arguments d'une variable de prédicat sont des **termes** (des individus), jamais des prédicats. Cette restriction est précisément la théorie des types en miniature : une propriété d'individus ne s'applique pas à une propriété.",
+    },
+    {
+      id: "y5",
+      niveau: 2,
+      notions: ["ramifiee"],
+      type: "qcm",
+      question: "Quand paraissent les *Principia Mathematica* ?",
+      options: [
+        { t: "En 1879.", pourquoi: "C'est la date de la *Begriffsschrift* de Frege." },
+        { t: "De 1910 à 1913 (trois volumes).", juste: true, pourquoi: "Le premier volume paraît en 1910, le deuxième en 1912, le troisième en 1913." },
+        { t: "En 1940.", pourquoi: "C'est la date de la formulation de Church des types simples." },
+      ],
+    },
+    {
+      id: "y6",
+      niveau: 2,
+      notions: ["simple"],
+      type: "qcm",
+      question: "Dans les types simples de Church, quel est le type d'une propriété d'individus ?",
+      options: [
+        { t: "ι", pourquoi: "Le type ι est celui des individus eux-mêmes." },
+        { t: "ι → o", juste: true, pourquoi: "On lui donne un individu, elle rend une valeur de vérité." },
+        { t: "o → ι", pourquoi: "Ce serait une fonction qui prend une valeur de vérité et rend un individu." },
+      ],
+    },
+    {
+      id: "y7",
+      niveau: 2,
+      notions: ["russell"],
+      type: "modele",
+      structure: { domaine: ["1", "2", "3"], predicats: { R: [["1", "1"], ["2", "3"]] } },
+      formule: "∃x∀y(R(x, y) ↔ ¬R(y, y))",
+      consigne: "Existe-t-il un « barbier » : un individu qui rase exactement ceux qui ne se rasent pas eux-mêmes ?",
+      explication: "Jamais : en prenant $y = x$, on obtient $R(x, x) ↔ ¬R(x, x)$. La formule est fausse dans toute structure.",
+    },
+    {
+      id: "y8",
+      niveau: 3,
+      notions: ["russell", "ramifiee"],
+      type: "modele",
+      structure: { domaine: ["1", "2", "3"], predicats: { R: [["1", "1"], ["2", "3"]] } },
+      formule: "∃X∀x(X(x) ↔ ¬R(x, x))",
+      consigne: "Existe-t-il une **propriété** (une partie du domaine) qui s'applique exactement aux éléments qui ne sont pas reliés à eux-mêmes ?",
+      explication: "Oui : c'est la partie {2, 3}. Aucun paradoxe, puisque cette partie n'est pas un individu du domaine.",
+    },
+    {
+      id: "y9",
+      niveau: 3,
+      notions: ["russell"],
+      type: "formaliser",
+      phrase: "Il n'existe pas d'individu qui salue exactement ceux qui ne se saluent pas eux-mêmes.",
+      dictionnaire: { Salue: "x salue y" },
+      attendue: "¬∃x∀y(Salue(x, y) ↔ ¬Salue(y, y))",
+    },
+    {
+      id: "y10",
+      niveau: 3,
+      notions: ["ramifiee"],
+      type: "vraifaux",
+      affirmation: "La théorie ramifiée des types ajoute, aux types, une notion d'**ordre** qui interdit les définitions imprédicatives.",
+      juste: true,
+      pourquoi: "Une propriété d'ordre $n$ ne peut être définie qu'en quantifiant sur des propriétés d'ordre inférieur : c'est le principe du cercle vicieux. Les types seuls (simples) ne l'interdisent pas.",
+    },
+    {
+      id: "y11",
+      niveau: 3,
+      notions: ["ramifiee", "simple"],
+      type: "qcm",
+      question: "Pourquoi Russell a-t-il ajouté l'axiome de réductibilité ?",
+      options: [
+        { t: "Pour sauver l'analyse réelle, que la ramification rendait impossible (la borne supérieure est impredicative).", juste: true, pourquoi: "Sans lui, on ne peut pas énoncer la plupart des théorèmes sur les parties de réels. Mais l'axiome fut contesté, notamment par Ramsey." },
+        { t: "Pour démontrer le paradoxe du menteur.", pourquoi: "C'est le contraire : la ramification vise à bloquer les paradoxes sémantiques." },
+        { t: "Pour rendre la théorie complète.", pourquoi: "La complétude n'est pas l'enjeu : la théorie des types ne décide pas de tout." },
+      ],
+    },
+    {
+      id: "y12",
+      niveau: 3,
+      notions: ["simple"],
+      type: "nombre",
+      question: "Combien de flèches contient le type *((ι → o) → o) → o* ?",
+      reponse: 3,
+      pourquoi: "Il y a une flèche dans *ι → o*, une pour *(ι → o) → o*, et une pour le type complet : trois.",
+    },
+    {
+      id: "y13",
+      niveau: 3,
+      notions: ["lambda"],
+      type: "qcm",
+      question: "À quoi se réduit *(λx. λy. x) a b* par β-réduction ?",
+      options: [
+        { t: "*a*", juste: true, pourquoi: "*(λx. λy. x) a* donne *λy. a* ; appliquée à *b*, cette fonction constante rend *a*." },
+        { t: "*b*", pourquoi: "C'est le résultat de la fonction qui garde son *second* argument, *λx. λy. y*." },
+        { t: "*a b*", pourquoi: "On ne combine pas les deux arguments : la fonction ignore le second." },
+      ],
+    },
+    {
+      id: "y14",
+      niveau: 3,
+      notions: ["typage"],
+      type: "qcm",
+      question: "Quel type a la fonction *λx. λy. x* ?",
+      options: [
+        { t: "*α → α*", pourquoi: "C'est le type de l'identité *λx. x*." },
+        { t: "*α → β → α*", juste: true, pourquoi: "Elle prend un argument de type *α*, puis un argument de type *β* qu'elle ignore, et rend le premier : de type *α*." },
+        { t: "*α → β → β*", pourquoi: "Ce serait le type de *λx. λy. y*." },
+      ],
+    },
+    {
+      id: "y15",
+      niveau: 4,
+      notions: ["typage", "russell"],
+      type: "vraifaux",
+      affirmation: "Le terme *λx. x x* est typable dans le λ-calcul simplement typé.",
+      juste: false,
+      pourquoi: "Il faudrait que *x* ait à la fois un type *α* et un type *α → β*, ce qui est impossible. L'auto-application est interdite, comme dans la théorie des types de Russell.",
+    },
+    {
+      id: "y16",
+      niveau: 4,
+      notions: ["lambda"],
+      type: "nombre",
+      question: "Combien de β-réductions faut-il pour réduire *(λx. x x)(λy. y)* en une forme normale ?",
+      reponse: 2,
+      pourquoi: "*(λx. x x)(λy. y)* → *(λy. y)(λy. y)* → *λy. y*.",
+    },
+    {
+      id: "y17",
+      niveau: 4,
+      notions: ["typage"],
+      type: "qcm",
+      question: "Que dit le théorème de normalisation forte du λ-calcul simplement typé ?",
+      options: [
+        { t: "Toute suite de β-réductions d'un terme typable termine.", juste: true, pourquoi: "C'est le résultat de Tait (1967). Il explique que *Ω* n'est pas typable : sinon le calcul bouclerait." },
+        { t: "Tout terme est typable.", pourquoi: "Faux : *λx. x x* ne l'est pas." },
+        { t: "Deux termes qui ont le même type ont la même valeur.", pourquoi: "Le type dit à quelle classe de valeurs on appartient, pas laquelle." },
+      ],
+    },
+    {
+      id: "y18",
+      niveau: 4,
+      notions: ["ordre-sup", "simple"],
+      type: "qcm",
+      question: "Quel ordre de logique faut-il pour quantifier sur « les propriétés de propriétés d'individus », de type *(ι → o) → o* ?",
+      options: [
+        { t: "Le premier ordre.", pourquoi: "Le premier ordre ne quantifie que sur le type *ι*." },
+        { t: "Le second ordre.", pourquoi: "Le second ordre quantifie sur les types *ι → o* et *ι → ι → o* : propriétés et relations d'individus." },
+        { t: "Le troisième ordre.", juste: true, pourquoi: "On quantifie sur des objets dont les arguments sont eux-mêmes des propriétés d'individus : un cran de plus." },
+      ],
+    },
+    {
+      id: "y19",
+      niveau: 4,
+      notions: ["ordre-sup"],
+      type: "vraifaux",
+      affirmation: "En logique d'ordre supérieur, la compréhension est un théorème : toute formule $φ(x)$ définit une propriété par *λx. φ*.",
+      juste: true,
+      pourquoi: "L'abstraction fabrique la propriété, et la β-réduction montre que *(λx. φ) a* équivaut à $φ(a)$ : c'est exactement l'instance de compréhension. Aucun axiome supplémentaire n'est nécessaire.",
+    },
+    {
+      id: "y20",
+      niveau: 4,
+      notions: ["ordre-sup", "ramifiee"],
+      type: "vraifaux",
+      affirmation: "La logique d'ordre supérieur, avec sa sémantique pleine, a un système de preuve effectif complet.",
+      juste: false,
+      pourquoi: "Elle contient le second ordre plein, déjà incomplet. Seule la sémantique de Henkin, qui n'est pas la sémantique pleine, donne un système complet.",
+    },
+    {
+      id: "y21",
+      niveau: 5,
+      notions: ["ordre-sup", "curry-howard"],
+      type: "qcm",
+      question: "Que signifie la correspondance de Curry-Howard, en gros ?",
+      options: [
+        { t: "Les types sont des propositions et les termes des preuves ; la β-réduction est l'élimination des détours.", juste: true, pourquoi: "Le type *α → β* correspond à l'implication ; un terme de ce type est une preuve qui transforme toute preuve de *α* en preuve de *β*." },
+        { t: "Les types sont des ensembles et les termes des éléments, sans rapport avec la logique.", pourquoi: "C'est l'intuition de départ pour les ensembles, pas la correspondance de Curry-Howard." },
+        { t: "Le λ-calcul est une logique modale.", pourquoi: "Aucun rapport." },
+      ],
+    },
+    {
+      id: "y22",
+      niveau: 5,
+      notions: ["curry-howard", "typage"],
+      type: "vraifaux",
+      affirmation: "Le terme *λx. x* (de type *α → α*) correspond, par Curry-Howard, à une preuve de la tautologie *α → α*.",
+      juste: true,
+      pourquoi: "Il rend sa preuve de *α* telle quelle : c'est la preuve la plus simple de l'implication *α → α*. De même *λx. λy. x* est la preuve de *α → (β → α)*.",
+    },
+    {
+      id: "y23",
+      niveau: 5,
+      notions: ["ordre-sup", "simple"],
+      type: "vraifaux",
+      affirmation: "Henkin a introduit sa sémantique en 1950 pour la théorie des types de Church (et non pour le second ordre seul).",
+      juste: true,
+      pourquoi: "Son article de 1950, *Completeness in the theory of types*, traite la théorie des types simples, dont le second ordre est un cas particulier.",
+    },
+    {
+      id: "y24",
+      niveau: 5,
+      notions: ["ramifiee", "russell"],
+      type: "qcm",
+      question: "Quelle différence y a-t-il entre la solution de Russell (théorie des types) et celle de Zermelo (1908) au paradoxe ?",
+      options: [
+        { t: "Russell hiérarchise les objets en types ; Zermelo garde un univers unique d'ensembles mais restreint la compréhension (séparation).", juste: true, pourquoi: "Chez Zermelo, on ne peut former *{x ∈ a : φ(x)}* qu'à l'intérieur d'un ensemble $a$ déjà donné : la collection de tous les ensembles qui ne se contiennent pas n'est pas un ensemble." },
+        { t: "Russell supprime la logique ; Zermelo la garde.", pourquoi: "Aucun des deux ne supprime la logique." },
+        { t: "Il n'y en a aucune.", pourquoi: "Les deux approches ont donné deux traditions distinctes (théorie des types et théorie des ensembles)." },
+      ],
+    },
+  ],
+};

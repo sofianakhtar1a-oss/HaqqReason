@@ -212,6 +212,8 @@ function exercice(ou: string, e: Exercice, l0: LangageId, notions: Set<string>) 
   if ((e.type === "validite" || e.type === "equivalence") && !["prop", "po", "so", "libre"].includes(l))
     erreur(ou, `le type ${e.type} se juge en logique classique ou libre : en ${l}, emploie le type de la famille (valide-modal, etc.)`);
   if (e.type === "refutation" && !["prop", "po"].includes(l)) erreur(ou, `les arbres de réfutation de ce type sont classiques : en ${l}, emploie le type de la famille`);
+  // Les structures du premier ordre n'ont qu'un domaine : la sémantique de la logique libre en a deux.
+  if ((e.type === "modele" || e.type === "contremodele") && l === "libre") erreur(ou, `le type ${e.type} évalue dans une structure classique (un seul domaine) : en logique libre, emploie validite, equivalence ou un QCM`);
   if (l === "libre" && e.type === "validite") {
     try {
       if (jugementValiditeLibre(e.premisses, e.conclusion, e.variante).verdict === "inconnu") erreur(ou, "le moteur de la logique libre ne tranche pas cet argument");
@@ -428,6 +430,8 @@ function exercice(ou: string, e: Exercice, l0: LangageId, notions: Set<string>) 
 
 export function verifierChapitre(logique: string, l: LangageId, c: Chapitre, idsPrevus: Set<string>) {
   const ou = `${logique}/${c.id}`;
+  // Un chapitre peut avoir son propre langage (LTL, CTL dans la logique temporelle…).
+  if (c.l) l = c.l;
   bilan.chapitres++;
   if (!idsPrevus.has(c.id)) erreur(ou, "chapitre absent de la carte");
   texte(ou, c.resume, l);

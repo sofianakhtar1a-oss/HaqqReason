@@ -22,9 +22,11 @@ import {
 } from "../semantique/intuitionniste";
 import {
   consequenceMatrice,
+  godel,
   lukasiewicz,
   type Matrice,
   MATRICES,
+  post,
   tableMatrice,
   type TableMatrice,
   tautologieMatrice,
@@ -42,11 +44,11 @@ type E<T extends ExercicesValeurs["type"]> = Extract<ExercicesValeurs, { type: T
  * Outils communs
  * ==================================================================================================== */
 
-/** La matrice désignée par son identifiant : une de `MATRICES`, ou « L4 », « L5 »… (Łukasiewicz à n valeurs). */
+/** La matrice désignée par son identifiant : une de `MATRICES`, ou « Ln », « Gn », « Pn » (Łukasiewicz, Gödel, Post à n valeurs). */
 export function matriceDe(id: string): Matrice {
   if (Object.hasOwn(MATRICES, id)) return MATRICES[id];
-  const m = /^L(\d+)$/.exec(id);
-  if (m) return lukasiewicz(Number(m[1]));
+  const m = /^([LGP])(\d+)$/.exec(id);
+  if (m) return (m[1] === "L" ? lukasiewicz : m[1] === "G" ? godel : post)(Number(m[2]));
   throw new Error(`Matrice inconnue dans le contenu : « ${id} ».`);
 }
 

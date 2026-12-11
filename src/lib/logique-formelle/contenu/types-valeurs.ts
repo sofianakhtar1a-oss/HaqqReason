@@ -2,8 +2,8 @@
  * Les types des exercices et des blocs de cours des logiques à plusieurs valeurs, floue et intuitionniste (sans les
  * champs communs `id`, `niveau`, `notions`… : ils sont ajoutés à l'intégration).
  *
- * Une matrice se désigne par son identifiant dans `MATRICES` (« L3 », « K3 », « LP », « B3 », « FDE », « G3 »,
- * « classique ») ou par « L4 », « L5 »… pour Łukasiewicz à n valeurs (n de 2 à 12).
+ * Une matrice se désigne par son identifiant dans `MATRICES` (« classique », « L3 », « K3 », « B3 », « LP », « FDE »,
+ * « G3 », « RM3 ») ou par « Ln », « Gn », « Pn » pour Łukasiewicz, Gödel et Post à n valeurs (n de 2 à 12).
  */
 import type { TNorme } from "../semantique/floue";
 import type { LangageId } from "../syntaxe/langages";

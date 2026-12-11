@@ -24,6 +24,9 @@ export function symboleSeul(source: string): { texte: string; famille: Famille }
   // Un quantificateur et sa variable : ∀x, ∃y, ∃!z (« le quantificateur $∀x$ »).
   const q = /^(∀|∃!?)\s*([u-zA-Z][0-9₀-₉']*)$/.exec(s);
   if (q) return { texte: `${q[1]}${q[2]}`, famille: q[1] === "∀" ? "tout" : "existe" };
+  // Un opérateur épistémique et son agent ou son groupe : K_a, B_b, E_G, C_G, D_G (« l'opérateur $K_a$ »).
+  const agent = /^([KBECD])_([A-Za-z0-9]+)$/.exec(s);
+  if (agent && GLYPHES.has(agent[1])) return { texte: s, famille: GLYPHES.get(agent[1])! };
   const famille = GLYPHES.get(s);
   return famille ? { texte: s, famille } : null;
 }
@@ -51,6 +54,10 @@ function termeDecore(source: string, langage: LangageId): MorceauMeta | null {
 const REPLI: Partial<Record<LangageId, (source: string) => LangageId | null>> = {
   modale: () => "modale-po",
   po: (source) => (/[□◇]/.test(source) ? "modale" : null),
+  // LTL, CTL et Prior se citent l'un l'autre dans les chapitres de la logique temporelle.
+  ltl: () => "ctl",
+  ctl: () => "ltl",
+  temporelle: () => "ltl",
 };
 
 /** Une chaîne de termes reliés par des relations (que le langage n'écrit pas comme une seule formule) ; null sinon. */

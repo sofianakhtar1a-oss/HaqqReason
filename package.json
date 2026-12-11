@@ -40,6 +40,7 @@
     "test:logique-termes": "tsx tests/test-logique-termes.mts",
     "test:logique-tableaux-modaux": "tsx tests/test-logique-tableaux-modaux.mts",
     "test:logique-deduction-modale": "tsx tests/test-logique-deduction-modale.mts",
+    "test:logique-multi-agents": "tsx tests/test-logique-multi-agents.mts",
     "logique:couverture": "tsx tests/couverture-logique.mts"
   },
   "dependencies": {

@@ -7,4 +7,11 @@ import type { SystemeModal } from "../semantique/kripke";
  *    Pour prouver φ, on écrit ¬φ.
  * Composant : `TableauModalVue` (src/app/logique/_ui/TableauxModaux.tsx). Vérificateur : `verifierBlocModal`.
  */
-export type BlocsModal = { b: "tableau-modal"; formules: string[]; systeme: SystemeModal; legende?: string };
+export type BlocsModal = {
+  b: "tableau-modal";
+  formules: string[];
+  systeme: SystemeModal;
+  /** Le langage des formules : `modale` (par défaut, une seule relation), `epistemique` (une relation par agent, annonces) ou `temporelle` (G, F, H, P ; systèmes Kt, Kt4). */
+  langage?: "modale" | "epistemique" | "temporelle";
+  legende?: string;
+};

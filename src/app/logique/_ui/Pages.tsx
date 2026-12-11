@@ -180,7 +180,7 @@ function LienChapitre({ l, c, n, lu: estLu, reussis }: { l: ResumeLogique; c: Re
         <span className="lf-chapitre-titre">{c.titre}</span>
         <br />
         <span className="lf-chapitre-resume">
-          <TexteSur t={c.resume} l={l.langage} />
+          <TexteSur t={c.resume} l={c.l ?? l.langage} />
         </span>
       </span>
       <span className="lf-chapitre-etat">{c.redige ? `${reussis} / ${c.exercices.length} réussi${c.exercices.length > 1 ? "s" : ""}` : "En préparation"}</span>
@@ -238,7 +238,7 @@ export function PageChapitre({ l, c, precedent, suivant }: { l: ResumeLogique; c
       </p>
       <h1 className="lf-titre">{c.titre}</h1>
       <p className="lf-chapo">
-        <TexteSur t={c.resume} l={l.langage} />
+        <TexteSur t={c.resume} l={c.l ?? l.langage} />
       </p>
       <div className="lf-chapitre" style={{ marginTop: "1.5rem" }}>
         <nav className="lf-sommaire" aria-label="Sommaire du chapitre">
@@ -260,7 +260,7 @@ export function PageChapitre({ l, c, precedent, suivant }: { l: ResumeLogique; c
               <h2 className="lf-h2" id={s.id}>
                 {s.titre}
               </h2>
-              <Blocs blocs={s.blocs} l={l.langage} />
+              <Blocs blocs={s.blocs} l={c.l ?? l.langage} />
             </section>
           ))}
           <div ref={fin} aria-hidden="true" />
@@ -278,7 +278,7 @@ export function PageChapitre({ l, c, precedent, suivant }: { l: ResumeLogique; c
                 e={e}
                 cle={cleExercice(l.id, c.id, e.id)}
                 numero={i + 1}
-                l={e.l ?? l.langage}
+                l={e.l ?? c.l ?? l.langage}
                 ouvertAuDepart={i === premierNonFait}
                 notions={e.notions.map((n) => nomsNotions.get(n)).filter(Boolean).join(" ; ")}
               />

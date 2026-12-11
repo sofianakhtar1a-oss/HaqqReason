@@ -70,7 +70,7 @@ dans `src/lib/logique-formelle/contenu/carte.ts`. 22 logiques en cinq familles :
 | A1 | Sources : télécharger, extraire, lire en entier (fiches), signaler les fichiers illisibles ou incomplets | 5 | 5 |
 | A2 | Carte exhaustive des logiques et des chapitres (sources croisées avec les programmes universitaires) | 2 | 2 |
 | A3 | Moteur : symboles, lexeur (raccourcis ASCII), analyseur multi-logiques, écriture, outils syntaxiques | 3 | 3 |
-| A4 | Moteur : sémantiques (propositionnelle, premier ordre fini, Kripke, LTL/CTL, intuitionniste, multivaluées, floue, LP/FDE, libre, PDL, conditionnelle, second ordre fini) | 4 | 3,5 |
+| A4 | Moteur : sémantiques (propositionnelle, premier ordre fini, Kripke, LTL/CTL, intuitionniste, multivaluées, floue, LP/FDE, libre, PDL, conditionnelle, second ordre fini) | 4 | 4 |
 | A5 | Moteur : preuves (déduction naturelle, Hilbert, séquents, tableaux, résolution) et diagnostics d'erreurs | 4 | 4 |
 | A6 | Espace « Logique » branché partout (registre, accueil, accès, synchro, Premium, limites, créateur, plan du site) | 2 | 2 |
 | B1 | Clavier logique (doigt et clavier, raccourcis) | 2 | 2 |
@@ -79,15 +79,15 @@ dans `src/lib/logique-formelle/contenu/carte.ts`. 22 logiques en cinq familles :
 | B4 | Exercices : correction diagnostiquée, progression et points | 2 | 2 |
 | C1 | Logique propositionnelle classique | 9 | 9 |
 | C2 | Logique des prédicats (premier ordre, identité, fonctions) | 8 | 8 |
-| C3 | Métathéorie (systèmes de preuve, correction, complétude, compacité, décidabilité, Gödel, Löwenheim-Skolem) | 5 | 4 |
-| C4 | Syllogistique | 3 | 2 |
-| C5 | Logique arabe classique (manṭiq) | 2 | 1 |
-| C6 | Second ordre et ordre supérieur | 3 | 2,5 |
-| C7 | Logiques modales aléthiques (K, T, B, S4, S5…) | 5 | 3 |
-| C8 | Logiques temporelles (Prior, LTL, CTL) | 3 | |
-| C9 | Logiques épistémique et doxastique | 3 | |
-| C10 | Logique déontique | 2 | |
-| C11 | Logique intuitionniste | 3 | |
+| C3 | Métathéorie (systèmes de preuve, correction, complétude, compacité, décidabilité, Gödel, Löwenheim-Skolem) | 5 | 5 |
+| C4 | Syllogistique | 3 | 2,5 |
+| C5 | Logique arabe classique (manṭiq) | 2 | 1,5 |
+| C6 | Second ordre et ordre supérieur | 3 | 3 |
+| C7 | Logiques modales aléthiques (K, T, B, S4, S5…) | 5 | 4 |
+| C8 | Logiques temporelles (Prior, LTL, CTL) | 3 | 1,5 |
+| C9 | Logiques épistémique et doxastique | 3 | 1,5 |
+| C10 | Logique déontique | 2 | 1 |
+| C11 | Logique intuitionniste | 3 | 1,5 |
 | C12 | Logiques multivaluées (Łukasiewicz, Kleene, Bochvar, Gödel…) | 2 | |
 | C13 | Logique floue | 1,5 | |
 | C14 | Logiques paraconsistantes | 1,5 | |
@@ -100,8 +100,8 @@ dans `src/lib/logique-formelle/contenu/carte.ts`. 22 logiques en cinq familles :
 | C21 | Logiques de description | 1 | |
 | C22 | Argumentation formelle | 1 | |
 | D1 | Tests automatisés (moteur et toutes les clés) | 3 | 2 |
-| D2 | Revue indépendante (sous-agent) et corrections | 3 | 1,5 |
-| D3 | Liste de couverture notion → exercices, sans trou | 2 | 0,5 |
+| D2 | Revue indépendante (sous-agent) et corrections | 3 | 2 |
+| D3 | Liste de couverture notion → exercices, sans trou | 2 | 1 |
 | D4 | Captures de chaque page (téléphone, grand écran, clair, sombre) et mise en ligne | 2 | 0,5 |
 
 ## Journal
@@ -150,3 +150,10 @@ dans `src/lib/logique-formelle/contenu/carte.ts`. 22 logiques en cinq familles :
   manṭiq (11), modale (12) ; relus : métathéorie, second ordre, syllogistique 1 à 6, modale 1 à 4. En cours :
   dédoublonnage de la métathéorie et du second ordre, relectures (syllogistique 7 à 12, manṭiq, modale 5 à 12),
   rédaction des logiques temporelles, épistémique, déontique, intuitionniste.
+- **12:30** — Métathéorie (11 chapitres) et second ordre (7) relus puis dédoublonnés : publiés. En ligne : 4 logiques,
+  48 chapitres, 1860 exercices, aucun trou. Moteur : validité à plusieurs agents et annonces publiques (arbres
+  multi-modaux, axiomes de réduction de Plaza), logique temporelle de Prior (Kt, Kt4), matrices de Gödel, de Post,
+  Ł4, Ł5 et RM3, langage propre à un chapitre (LTL, CTL). Écrits : temporelle (7), épistémique (7), déontique (5),
+  intuitionniste (6) ; relus : syllogistique, manṭiq, modale. En cours : relectures (temporelle, déontique,
+  intuitionniste), rédaction de multivaluées, paraconsistantes, libre, argumentation, description, floue, pertinence,
+  dynamique, conditionnelle, paradoxes, méréologie.

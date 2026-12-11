@@ -27,6 +27,8 @@ import {
   vraiEn,
 } from "../semantique/kripke";
 import type { Verdict } from "./corriger";
+import { contientAnnonce } from "../preuves/annonces";
+import { cadresConviennent, systemeDeRelation, type SystemesAgents, validiteMultiModale } from "../preuves/tableaux-multi-modaux";
 
 export type { ModeleKripke, SystemeModal, ProprieteCadre };
 
@@ -226,23 +228,60 @@ export function jugerModele(modele: ModeleKripke, monde: string, vraies: Formule
   return { ok: true, details: [] };
 }
 
-/** La validité dans un système : la décision complète pour une seule modalité, une recherche bornée sinon. */
-export function validiteDans(phi: Formule, systeme: SystemeModal): { verdict: "valide" | "non-valide" | "inconnu"; contreModele?: { modele: ModeleKripke; monde: string } } {
+/**
+ * La validité dans un système : la décision complète pour une seule modalité ; pour plusieurs agents, des groupes E_G
+ * ou des annonces publiques, l'arbre multi-modal (une relation par agent, chacune du système demandé — ou de celui que
+ * donne la table `systemes`), avec les axiomes de réduction pour les annonces. « valide » seulement si l'arbre se ferme ;
+ * « non-valide » avec un contre-modèle vérifié (`vraiEn`, `cadreConvient` pour chaque relation) ; sinon une recherche
+ * bornée de contre-modèle, puis « inconnu » (savoir commun C_G, savoir distribué D_G, limites atteintes).
+ */
+export function validiteDans(phi: Formule, systeme: SystemeModal, systemes?: Record<string, SystemeModal>): { verdict: "valide" | "non-valide" | "inconnu"; contreModele?: { modele: ModeleKripke; monde: string }; raison?: string } {
   const { cles } = clesDe([phi]);
-  if (cles.length <= 1 && (cles[0] ?? "") === "") return valideModal(phi, systeme);
+  const table: SystemesAgents = systemes ? { "*": systeme, ...systemes } : systeme;
+  const monoRelation = cles.length <= 1;
+  const simple = !contientAnnonce(phi);
+  // Les temps de Prior (G F H P) : l'arbre multi-modal, H et P lisant la relation à rebours.
+  const temporel = contientTemps(phi);
+  if (simple && monoRelation && !temporel && (cles[0] ?? "") === "") return valideModal(phi, systeme);
   // Un seul agent (K_a ou B_a, sans opérateur de groupe ni annonce) : c'est la logique mono-modale, sur sa relation.
-  const seul = cles.length === 1 ? versMonoModal(phi) : null;
+  const seul = simple && cles.length === 1 ? versMonoModal(phi) : null;
   if (seul) {
-    const r = valideModal(seul, systeme);
+    const r = valideModal(seul, systemeDeRelation(table, cles[0]));
     if (r.verdict !== "non-valide" || !r.contreModele) return { verdict: r.verdict };
     const cm = r.contreModele;
     const modele: ModeleKripke = { ...cm.modele, relations: { [cles[0]]: cm.modele.relations[""] ?? [] } };
     return vraiEn(modele, cm.monde, phi) ? { verdict: "inconnu" } : { verdict: "non-valide", contreModele: { modele, monde: cm.monde } };
   }
-  const systemes: Record<string, SystemeModal> = {};
-  for (const c of cles) systemes[c] = systeme;
-  const r = rechercherContreModele(phi, { tailleMax: 3, systemes });
-  return r.contreModele ? { verdict: "non-valide", contreModele: r.contreModele } : { verdict: "inconnu" };
+  const v = validiteMultiModale(phi, table);
+  if (v.verdict === "valide") return { verdict: "valide" };
+  if (v.verdict === "non-valide" && v.contreModele) return { verdict: "non-valide", contreModele: v.contreModele };
+  // Hors de portée de l'arbre (C_G, D_G…) : une recherche bornée de contre-modèle, vérifiée.
+  const rels: Record<string, SystemeModal> = {};
+  for (const c of cles) rels[c] = systemeDeRelation(table, c);
+  const r = rechercherContreModele(phi, { tailleMax: 3, systemes: rels });
+  if (r.contreModele) {
+    try {
+      if (!vraiEn(r.contreModele.modele, r.contreModele.monde, phi) || !cadresConviennent(r.contreModele.modele, table)) return { verdict: "inconnu", raison: v.raison };
+    } catch {
+      return { verdict: "inconnu", raison: v.raison };
+    }
+    return { verdict: "non-valide", contreModele: r.contreModele };
+  }
+  return { verdict: "inconnu", raison: v.raison };
+}
+
+/** La formule emploie-t-elle G, F, H ou P ? */
+function contientTemps(phi: Formule): boolean {
+  switch (phi.t) {
+    case "un":
+      return ["G", "F", "H", "P"].includes(phi.op) || contientTemps(phi.f);
+    case "bin":
+      return contientTemps(phi.g) || contientTemps(phi.d);
+    case "annonce":
+      return contientTemps(phi.a) || contientTemps(phi.f);
+    default:
+      return false;
+  }
 }
 
 /** K_a φ et B_a φ (d'un seul agent) deviennent □φ ; null si la formule a autre chose (groupes, annonces…). */

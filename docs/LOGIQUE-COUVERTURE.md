@@ -3,9 +3,9 @@
 Engendré par `npx tsx tests/couverture-logique.mts` à partir du contenu publié : pour chaque notion, le nombre
 d'exercices qui la travaillent, et leurs niveaux (1 facile → 5 difficile). Une notion doit en avoir au moins deux.
 
-**Bilan** : 2 logiques publiées, 393 notions, 1301 exercices, 0 trou.
+**Bilan** : 4 logiques publiées, 588 notions, 1860 exercices, 0 trou.
 
-En préparation : , , , , , , , , , , , , , , , , , , , .
+En préparation : , , , , , , , , , , , , , , , , , .
 
 ## undefined
 
@@ -497,3 +497,260 @@ En préparation : , , , , , , , , , , , , , , , , , , , .
 - Isomorphisme et équivalence élémentaire : 3 exercices (niveaux 2, 4, 5)
 - Indépendance d'un axiome par un modèle : 8 exercices (niveaux 3, 4, 5)
 - Définissabilité dans une structure : 5 exercices (niveaux 3, 4, 5)
+
+## undefined
+
+11 chapitres sur 11, 392 exercices.
+
+### Langage et métalangage
+
+- Langage-objet et métalangage : 4 exercices (niveaux 1, 3)
+- Usage et mention, guillemets, convention T de Tarski : 3 exercices (niveaux 1, 3)
+- Système formel : alphabet, formules, axiomes, règles : 5 exercices (niveaux 1, 2, 4)
+- Dérivation, théorème, dérivation à partir d'hypothèses : 7 exercices (niveaux 1, 2, 3, 4, 5)
+- Décidabilité des formules, des axiomes et des preuves : 3 exercices (niveaux 2, 5)
+- L'ensemble des théorèmes : semi-décidabilité et décision : 3 exercices (niveaux 2, 4, 5)
+- Les deux conséquences : ⊢ et ⊨ : 11 exercices (niveaux 1, 2, 3, 4, 5)
+- Propriétés structurelles de la conséquence : 5 exercices (niveaux 3, 4)
+- Cohérence et satisfiabilité : 5 exercices (niveaux 2, 3, 4)
+- Syntaxe et sémantique : 6 exercices (niveaux 2, 3, 4)
+- Métathéorèmes ; règles dérivées et règles admissibles : 4 exercices (niveaux 3, 4, 5)
+- Récurrence sur les formules : 2 exercices (niveaux 2, 3)
+- Récurrence sur les démonstrations : 2 exercices (niveaux 3, 4)
+
+### Comparer les systèmes de preuve
+
+- Ce que chaque système prend pour primitif : 5 exercices (niveaux 1, 2, 3)
+- Le système de Hilbert : forces et faiblesses : 4 exercices (niveaux 1, 2, 4)
+- La déduction naturelle : forces et faiblesses : 4 exercices (niveaux 2, 4, 5)
+- Le calcul des séquents : forces et faiblesses : 3 exercices (niveaux 2, 3)
+- Les arbres de réfutation : forces et faiblesses : 3 exercices (niveaux 1, 2, 3)
+- La résolution : forces et faiblesses : 5 exercices (niveaux 1, 3, 4)
+- Lisibilité, recherche de preuve, automatisation : 6 exercices (niveaux 2, 3, 5)
+- Traductions d'un système à l'autre : 6 exercices (niveaux 1, 2, 3, 4, 5)
+- Le théorème de la déduction (Hilbert) : 4 exercices (niveaux 2, 3)
+- Équivalence de deux systèmes : même relation ⊢ : 6 exercices (niveaux 1, 2, 3, 4)
+- La propriété de la sous-formule : 4 exercices (niveaux 2, 3, 4, 5)
+- Coupure et élimination des coupures (Gentzen) : 5 exercices (niveaux 3, 4, 5)
+- Détours et normalisation (Prawitz) : 3 exercices (niveaux 3, 5)
+- Longueur des preuves, p-simulation : 7 exercices (niveaux 3, 4)
+- Le principe des tiroirs et la résolution : 4 exercices (niveaux 3, 4)
+
+### La correction
+
+- L'énoncé : correction faible et correction forte : 4 exercices (niveaux 1, 3)
+- Ce qu'est une règle incorrecte : 5 exercices (niveaux 1, 2, 3, 5)
+- L'invariant : hypothèses actives et conséquence : 6 exercices (niveaux 1, 2, 3)
+- Lemme de coïncidence (variables, symboles) : 2 exercices (niveaux 3)
+- Lemme de substitution : 3 exercices (niveaux 2, 5)
+- Les règles sans décharge : ∧, ∨I, →E, ¬E, ⊥E : 3 exercices (niveaux 2)
+- Les hypothèses déchargées : →I, ¬I, RAA, ∨E, ↔I : 2 exercices (niveaux 2, 5)
+- La condition de ∀I : 4 exercices (niveaux 3, 5)
+- La condition de ∃E : 6 exercices (niveaux 2, 3, 4, 5)
+- Les règles de l'identité : 2 exercices (niveaux 2, 5)
+- Hilbert : axiomes valides, règles qui préservent : 3 exercices (niveaux 3, 4)
+- Indépendance d'un axiome : 2 exercices (niveaux 4)
+- Les arbres : conservation de la satisfiabilité : 3 exercices (niveaux 3, 4)
+- Conséquence : la cohérence du système : 4 exercices (niveaux 2, 4)
+- Méthode du contre-modèle pour la non-démontrabilité : 4 exercices (niveaux 2, 3, 4)
+- Correction pour une théorie : les modèles de Γ : 3 exercices (niveaux 3, 4)
+
+### La complétude
+
+- Les énoncés : complétude faible, forte, existence d'un modèle : 5 exercices (niveaux 1, 2, 4)
+- Équivalence des formulations (cohérent ⇒ modèle) : 2 exercices (niveaux 4)
+- Complétude propositionnelle : la méthode de Kalmár : 6 exercices (niveaux 2, 3)
+- Le lemme de Lindenbaum : 3 exercices (niveaux 2, 3, 5)
+- Ensembles maximalement cohérents et leurs propriétés : 5 exercices (niveaux 2, 3)
+- Le lemme de vérité propositionnel : 2 exercices (niveaux 3)
+- Les témoins de Henkin : 4 exercices (niveaux 3, 5)
+- L'extension maximale au premier ordre : 3 exercices (niveaux 2, 3, 5)
+- Le modèle des termes : 5 exercices (niveaux 3, 4)
+- Le lemme de vérité au premier ordre : 4 exercices (niveaux 3, 4, 5)
+- Gödel (1929), Henkin (1949) : repères : 4 exercices (niveaux 1, 4)
+- Complétude des arbres : la branche ouverte achevée : 3 exercices (niveaux 3, 4)
+- La complétude ne donne pas d'algorithme de décision : 3 exercices (niveaux 2, 4, 5)
+- Complétude d'un système et complétude d'une théorie : 4 exercices (niveaux 1, 4, 5)
+
+### La compacité
+
+- L'énoncé du théorème de compacité et les parties finies : 3 exercices (niveaux 1)
+- La forme avec ⊨ : une conséquence l'est de finiment nombreuses prémisses : 2 exercices (niveaux 1, 5)
+- Preuve par la complétude : 2 exercices (niveaux 2, 5)
+- Idée de la preuve par les ultraproduits : 2 exercices (niveaux 2, 5)
+- Compacité propositionnelle : 3 exercices (niveaux 3, 5)
+- Application : le coloriage des graphes infinis : 3 exercices (niveaux 3, 5)
+- La finitude n'est pas exprimable : 9 exercices (niveaux 2, 3, 4, 5)
+- Modèles non standard de l'arithmétique : 7 exercices (niveaux 2, 4, 5)
+- La connexité d'un graphe n'est pas exprimable : 4 exercices (niveaux 3, 4, 5)
+- Modèles de toute taille infinie : 4 exercices (niveaux 3, 5)
+- Classes élémentaires et axiomatisation finie : 3 exercices (niveaux 3, 4, 5)
+- Les corps ordonnés archimédiens ne sont pas axiomatisables : 2 exercices (niveaux 3, 4)
+
+### Löwenheim-Skolem
+
+- Löwenheim-Skolem descendant : 5 exercices (niveaux 1, 2, 5)
+- Löwenheim-Skolem ascendant : 3 exercices (niveaux 1, 4)
+- Sous-structure élémentaire et critère de Tarski-Vaught : 4 exercices (niveaux 2, 3)
+- Fonctions de Skolem et idée de la preuve : 10 exercices (niveaux 2, 3, 4, 5)
+- Le paradoxe de Skolem : 3 exercices (niveaux 2, 4)
+- Non-catégoricité des théories à modèle infini : 4 exercices (niveaux 3, 4)
+- κ-catégoricité : 3 exercices (niveaux 4, 5)
+- Le théorème de Cantor sur les ordres denses : 3 exercices (niveaux 3, 4)
+- Le test de Łoś-Vaught : 3 exercices (niveaux 3, 4)
+- Le théorème de Lindström : 3 exercices (niveaux 5)
+- Équivalence élémentaire : 3 exercices (niveaux 1, 3)
+- Chaînes élémentaires et enveloppe de Skolem : 2 exercices (niveaux 3, 5)
+
+### Décidabilité et calculabilité
+
+- Problème et procédure de décision (Entscheidungsproblem) : 5 exercices (niveaux 1, 4, 5)
+- Ensembles décidables et semi-décidables : 7 exercices (niveaux 1, 2, 3, 5)
+- Machines de Turing : 2 exercices (niveaux 2)
+- La thèse de Church-Turing : 3 exercices (niveaux 2, 3, 5)
+- Le problème de l'arrêt : 6 exercices (niveaux 2, 3, 5)
+- La diagonalisation : 2 exercices (niveaux 2, 4)
+- Indécidabilité de la validité au premier ordre : 6 exercices (niveaux 4, 5)
+- Semi-décidabilité de la validité (par la complétude) : 3 exercices (niveaux 4, 5)
+- Le fragment monadique : 4 exercices (niveaux 3, 4)
+- Le fragment ∃*∀* : 6 exercices (niveaux 3, 4)
+- L'arithmétique de Presburger et les théories décidables : 3 exercices (niveaux 3, 5)
+- SAT et NP (rappel) : 3 exercices (niveaux 2, 3, 4)
+- Réductions et théorème de Rice : 3 exercices (niveaux 3, 4, 5)
+
+### L'arithmétique formelle
+
+- Le langage de l'arithmétique et les formules usuelles : 7 exercices (niveaux 1, 2, 3, 4)
+- Les chiffres (numéraux) et le calcul sur eux : 7 exercices (niveaux 1, 2, 3, 5)
+- L'arithmétique de Robinson Q : 11 exercices (niveaux 1, 2, 3, 4)
+- Ce que Q ne démontre pas : 6 exercices (niveaux 2, 3, 4, 5)
+- L'arithmétique de Peano PA : 5 exercices (niveaux 1, 3, 4, 5)
+- Le schéma de récurrence : 4 exercices (niveaux 1, 3, 5)
+- Le modèle standard et les modèles non standard : 6 exercices (niveaux 3, 4, 5)
+- Des démonstrations arithmétiques : 7 exercices (niveaux 2, 3, 4, 5)
+- L'arithmétique de Presburger : 2 exercices (niveaux 3, 4)
+- Fonctions récursives primitives : 5 exercices (niveaux 3, 4)
+- Fonctions récursives (minimisation) et fonction d'Ackermann : 5 exercices (niveaux 3, 4)
+- Représentabilité (aperçu) : 2 exercices (niveaux 4, 5)
+- Moindre élément et récurrence forte : 2 exercices (niveaux 4, 5)
+- Formules Δ₀ et Σ₁ : 2 exercices (niveaux 2, 4)
+
+### Codage de Gödel et diagonalisation
+
+- Numérotation de Gödel : symboles, chaînes, suites : 8 exercices (niveaux 1, 2, 3)
+- Chiffres (numéraux), substitution et auto-référence : 7 exercices (niveaux 1, 2, 3, 4, 5)
+- Fonctions et relations récursives, définissables en arithmétique : 5 exercices (niveaux 2, 3, 4)
+- Représentabilité des fonctions et relations récursives dans Q : 4 exercices (niveaux 2, 3)
+- Σ₁-complétude de Q : 8 exercices (niveaux 2, 3, 4)
+- Prédicat de preuve Prf(x, y) et de prouvabilité Prov(y) : 5 exercices (niveaux 2, 3, 4)
+- L'argument diagonal de Cantor : 3 exercices (niveaux 1, 3, 5)
+- Le lemme diagonal (point fixe) : 6 exercices (niveaux 4, 5)
+- Indéfinissabilité de la vérité (Tarski) : 4 exercices (niveaux 4, 5)
+- Le Menteur, formel et informel, et la phrase de Gödel : 3 exercices (niveaux 4, 5)
+
+### Les théorèmes d'incomplétude
+
+- Cohérence, complétude, axiomatisation récursive : le vocabulaire des théorèmes : 6 exercices (niveaux 1, 2, 5)
+- Premier théorème d'incomplétude (Gödel 1931) et sa preuve : 10 exercices (niveaux 1, 2, 3, 4, 5)
+- La phrase de Gödel est vraie dans ℕ (si T est cohérente) : 5 exercices (niveaux 2, 3, 4)
+- ω-cohérence : 4 exercices (niveaux 2, 4)
+- L'amélioration de Rosser (1936) : 2 exercices (niveaux 4)
+- Conditions de dérivabilité de Hilbert-Bernays-Löb : 4 exercices (niveaux 3, 4)
+- Second théorème d'incomplétude : T ne démontre pas Cons(T) : 7 exercices (niveaux 3, 4, 5)
+- Le théorème de Löb et la phrase de Henkin : 4 exercices (niveaux 3, 4, 5)
+- Programme de Hilbert, Gentzen et ε₀ : 4 exercices (niveaux 3, 4, 5)
+- Goodstein et Paris-Harrington : vrais mais non démontrables dans PA : 4 exercices (niveaux 1, 2, 5)
+- Contresens fréquents : ce que les théorèmes ne disent pas : 7 exercices (niveaux 1, 3, 5)
+
+### La logique de la prouvabilité
+
+- □ lu « démontrable dans PA » ; réalisations arithmétiques : 5 exercices (niveaux 1, 3, 4, 5)
+- Les conditions de dérivabilité comme principes modaux (K, nécessitation, 4) : 6 exercices (niveaux 2, 3, 5)
+- Le système GL : axiome de Löb, dérivation de 4, absence de T : 15 exercices (niveaux 2, 3, 4, 5)
+- Cadres de GL : transitifs et conversement bien fondés, donc irréflexifs : 10 exercices (niveaux 1, 2, 3, 4, 5)
+- Évaluer des formules dans des cadres finis transitifs et irréflexifs : 8 exercices (niveaux 1, 2, 3, 4, 5)
+- Ce que GL dit du second théorème et des cohérences itérées : 8 exercices (niveaux 1, 2, 3, 4, 5)
+- Le théorème de complétude arithmétique de Solovay (1976) : 3 exercices (niveaux 4, 5)
+- Points fixes de de Jongh et Sambin : 4 exercices (niveaux 4, 5)
+
+## undefined
+
+7 chapitres sur 7, 167 exercices.
+
+### Quantifier sur les propriétés
+
+- Individus, propriétés, propriétés de propriétés : les ordres : 5 exercices (niveaux 1, 2, 5)
+- Quantifier sur les propriétés : le geste du second ordre : 9 exercices (niveaux 1, 2, 3, 5)
+- Le second ordre dans la langue courante : 4 exercices (niveaux 2, 3)
+- L'identité de Leibniz (motivation) : 4 exercices (niveaux 2, 3)
+- La récurrence : un schéma ou un seul axiome : 4 exercices (niveaux 3, 5)
+- Fini et infini : ce que le premier ordre manque : 3 exercices (niveaux 3, 4, 5)
+- « Il y a autant de… » : l'équinumérosité : 5 exercices (niveaux 3, 4)
+- Frege : concepts de premier et de second niveau : 3 exercices (niveaux 1, 4)
+
+### Le langage du second ordre
+
+- L'alphabet : lettres fixes et variables de prédicats : 3 exercices (niveaux 1, 3)
+- Arité : propriétés et relations : 5 exercices (niveaux 1, 2, 3, 4)
+- Termes, atomes et formules bien formées : 3 exercices (niveaux 2, 3)
+- Quantifier sur une variable de prédicat (∀X, ∃X) : 5 exercices (niveaux 1, 2, 3, 4)
+- Variables libres et liées, individus et prédicats : 6 exercices (niveaux 2, 3, 4, 5)
+- Le second ordre monadique : 4 exercices (niveaux 2, 4)
+- Le schéma de compréhension : 8 exercices (niveaux 3, 4, 5)
+- Instancier une variable de prédicat par une formule : 3 exercices (niveaux 4, 5)
+
+### La sémantique pleine
+
+- Les variables de prédicats parcourent toutes les parties du domaine : 6 exercices (niveaux 1, 4)
+- Assignations à deux sortes de variables : 2 exercices (niveaux 3)
+- Satisfaction de ∀X et de ∃X : 10 exercices (niveaux 2, 3)
+- Calculer sur un petit domaine : 13 exercices (niveaux 1, 2, 3, 4, 5)
+- Validité au second ordre : 5 exercices (niveaux 2, 3, 4, 5)
+- Conséquence logique et modèles : 3 exercices (niveaux 3, 4)
+- Propriétés extensionnelles et parties non définissables : 5 exercices (niveaux 1, 3, 4)
+- La dépendance à la théorie des ensembles : 2 exercices (niveaux 5)
+
+### Ce qu'on peut exprimer
+
+- L'identité définie par Leibniz : 4 exercices (niveaux 1, 2)
+- Fini et infini selon Dedekind : 5 exercices (niveaux 3, 4)
+- Dénombrable et non dénombrable : 2 exercices (niveaux 3, 4)
+- Le bon ordre : 3 exercices (niveaux 4)
+- Connexité et bicoloration (second ordre monadique) : 7 exercices (niveaux 2, 3)
+- L'axiome de récurrence et l'arithmétique de Peano du second ordre : 3 exercices (niveaux 3, 4)
+- Catégoricité de Dedekind : 4 exercices (niveaux 4, 5)
+- Les connecteurs définis par Church et Prawitz : 3 exercices (niveaux 5)
+- L'accessibilité : l'ancêtre de Frege : 3 exercices (niveaux 3)
+- L'analyse réelle : la complétude : 2 exercices (niveaux 5)
+
+### Ni complétude, ni compacité
+
+- L'échec de la compacité : 5 exercices (niveaux 1, 3, 4)
+- L'absence de système de preuve complet : 3 exercices (niveaux 3, 4, 5)
+- L'échec de Löwenheim-Skolem : 3 exercices (niveaux 2, 3, 4)
+- La sémantique de Henkin : modèles généraux : 5 exercices (niveaux 1, 2, 4, 5)
+- La compréhension dans les modèles généraux : 6 exercices (niveaux 2, 4, 5)
+- Correction et complétude pour les modèles généraux : 3 exercices (niveaux 3, 4)
+- Ce que coûte la sémantique de Henkin : 6 exercices (niveaux 4, 5)
+- Le premier ordre, logique maximale (Lindström) : 2 exercices (niveaux 5)
+
+### Types et ordre supérieur
+
+- Le paradoxe de Russell et sa forme logique : 8 exercices (niveaux 1, 2, 3, 4, 5)
+- La théorie des types ramifiée (Principia) : 7 exercices (niveaux 1, 2, 3, 4, 5)
+- Les types simples de Ramsey et Church : 7 exercices (niveaux 1, 2, 3, 4, 5)
+- Le λ-calcul : termes et β-réduction : 2 exercices (niveaux 3, 4)
+- Le typage simple et ce qu'il interdit : 4 exercices (niveaux 3, 4, 5)
+- La logique d'ordre supérieur : 5 exercices (niveaux 4, 5)
+- Types et preuves : un aperçu de Curry-Howard : 2 exercices (niveaux 5)
+
+### Est-ce encore de la logique ?
+
+- Qu'est-ce qui fait qu'un système est « de la logique » ? : 7 exercices (niveaux 1, 2, 3, 4, 5)
+- Quine : le second ordre comme théorie des ensembles : 6 exercices (niveaux 1, 2, 4, 5)
+- L'engagement ontologique de la quantification : 3 exercices (niveaux 2, 3, 5)
+- Boolos et la quantification plurielle : 6 exercices (niveaux 1, 3, 5)
+- La phrase de Geach et Kaplan : 5 exercices (niveaux 2, 3, 5)
+- Shapiro : la défense du second ordre : 5 exercices (niveaux 3, 4, 5)
+- Skolem, le relativisme et l'indétermination de « toutes les parties » : 2 exercices (niveaux 4)
+- Logicisme et néologicisme : 2 exercices (niveaux 4, 5)

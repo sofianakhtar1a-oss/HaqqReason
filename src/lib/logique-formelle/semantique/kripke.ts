@@ -424,7 +424,7 @@ export function proprietesDuCadre(M: ModeleKripke, cle = ""): ResultatPropriete[
  * Systèmes
  * ============================================================ */
 
-export type SystemeModal = "K" | "D" | "T" | "B" | "K4" | "K5" | "KD" | "KD45" | "S4" | "S5";
+export type SystemeModal = "K" | "D" | "T" | "B" | "K4" | "K5" | "KD" | "KD45" | "S4" | "S5" | "Kt" | "Kt4";
 
 export const SYSTEMES_MODAUX: Record<SystemeModal, { nom: string; axiomes: string[]; proprietes: ProprieteCadre[]; description: string }> = {
   K: { nom: "K", axiomes: ["K"], proprietes: [], description: "Le système minimal : aucune condition sur la relation d'accessibilité." },
@@ -437,6 +437,8 @@ export const SYSTEMES_MODAUX: Record<SystemeModal, { nom: string; axiomes: strin
   KD45: { nom: "KD45", axiomes: ["K", "D", "4", "5"], proprietes: ["seriel", "transitif", "euclidien"], description: "Le système de la croyance : sérielle, transitive et euclidienne." },
   S4: { nom: "S4", axiomes: ["K", "T", "4"], proprietes: ["reflexif", "transitif"], description: "Relation réflexive et transitive (un préordre)." },
   S5: { nom: "S5", axiomes: ["K", "T", "5"], proprietes: ["equivalence"], description: "Relation d'équivalence : le système du savoir." },
+  Kt: { nom: "Kt", axiomes: ["K", "Kt"], proprietes: [], description: "Logique temporelle minimale de Prior (G F H P) : aucune condition sur la relation d'antériorité ; H et P lisent sa converse." },
+  Kt4: { nom: "Kt4", axiomes: ["K", "Kt", "4"], proprietes: ["transitif"], description: "Logique temporelle de Prior sur un temps transitif : la relation d'antériorité est transitive (G p → G G p, H p → H H p)." },
 };
 
 export const SYSTEMES_ORDONNES: SystemeModal[] = ["K", "D", "T", "B", "K4", "K5", "KD", "KD45", "S4", "S5"];

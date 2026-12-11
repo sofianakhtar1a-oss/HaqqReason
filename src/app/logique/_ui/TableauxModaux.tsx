@@ -3,6 +3,8 @@
 import { useMemo } from "react";
 import { f as lire } from "@/lib/logique-formelle/syntaxe/analyseur";
 import { arbreModal, type NoeudModal, type ResultatArbreModal } from "@/lib/logique-formelle/preuves/tableaux-modaux";
+import { arbreMultiModal, nomRelation } from "@/lib/logique-formelle/preuves/tableaux-multi-modaux";
+import type { LangageId } from "@/lib/logique-formelle/syntaxe/langages";
 import { decrireModele, SYSTEMES_MODAUX, type SystemeModal } from "@/lib/logique-formelle/semantique/kripke";
 import { Formule } from "./Formule";
 import { KripkeVue } from "./Kripke";
@@ -21,19 +23,19 @@ function monde(w: string): string {
   return w.replace(/([A-Za-z]+)([0-9]+)/g, (_, a: string, n: string) => a + [...n].map((c) => INDICES[Number(c)]).join(""));
 }
 
-function NoeudModalVue({ n }: { n: NoeudModal }) {
+function NoeudModalVue({ n, langage }: { n: NoeudModal; langage: LangageId }) {
   const feuille = n.enfants.length === 0;
   return (
     <div className="lf-tableau-noeud">
       <span className="lf-tableau-formule" style={{ display: "inline-flex", gap: "0.5rem", alignItems: "baseline" }}>
         {n.type === "formule" && n.formule ? (
           <span>
-            <Formule f={n.formule} l="modale" />
+            <Formule f={n.formule} l={langage} />
             <span className="lf-signe">, {monde(n.monde ?? "")}</span>
           </span>
         ) : (
           <span className="lf-signe">
-            {monde(n.de ?? "")} R {monde(n.vers ?? "")}
+            {monde(n.de ?? "")} {nomRelation(n.relation ?? "")} {monde(n.vers ?? "")}
           </span>
         )}
         <small className="lf-legende" style={{ margin: 0 }}>
@@ -44,13 +46,13 @@ function NoeudModalVue({ n }: { n: NoeudModal }) {
       {n.enfants.length === 1 && (
         <>
           <span className="lf-tableau-lien" aria-hidden="true" />
-          <NoeudModalVue n={n.enfants[0]} />
+          <NoeudModalVue n={n.enfants[0]} langage={langage} />
         </>
       )}
       {n.enfants.length > 1 && (
         <div className="lf-tableau-branches">
           {n.enfants.map((e) => (
-            <NoeudModalVue key={e.id} n={e} />
+            <NoeudModalVue key={e.id} n={e} langage={langage} />
           ))}
         </div>
       )}
@@ -84,14 +86,18 @@ function Verdict({ r }: { r: ResultatArbreModal }) {
   return <p className="lf-legende">L&apos;arbre n&apos;a pas pu être achevé{r.raison ? ` : ${r.raison}` : "."}</p>;
 }
 
-export function TableauModalVue({ formules, systeme, legende }: { formules: string[]; systeme: SystemeModal; legende?: string }) {
-  const r = useMemo(() => arbreModal(formules.map((x) => lire(x, "modale")), systeme), [formules, systeme]);
+/** `langage` « epistemique » : arbre multi-modal, une relation par agent (les arêtes se lisent w R_a v) ; annonces réduites. */
+export function TableauModalVue({ formules, systeme, legende, langage = "modale" }: { formules: string[]; systeme: SystemeModal; legende?: string; langage?: LangageId }) {
+  const r = useMemo(() => {
+    const fs = formules.map((x) => lire(x, langage));
+    return langage === "modale" ? arbreModal(fs, systeme) : arbreMultiModal(fs, systeme);
+  }, [formules, systeme, langage]);
   return (
     <figure className="lf-tableau" style={{ textAlign: "left" }}>
       <p className="lf-signe">Système {SYSTEMES_MODAUX[systeme].nom}</p>
       {r.racine && (
         <div role="group" aria-label="L'arbre modal">
-          <NoeudModalVue n={r.racine} />
+          <NoeudModalVue n={r.racine} langage={langage} />
         </div>
       )}
       <Verdict r={r} />
@@ -103,7 +109,7 @@ export function TableauModalVue({ formules, systeme, legende }: { formules: stri
       )}
       {legende && (
         <figcaption className="lf-legende">
-          <TexteSur t={legende} l="modale" />
+          <TexteSur t={legende} l={langage} />
         </figcaption>
       )}
     </figure>

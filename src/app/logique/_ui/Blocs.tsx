@@ -216,7 +216,7 @@ export function UnBloc({ bloc, l }: { bloc: Bloc; l: LangageId }) {
     case "alc":
       return <ExplorateurALC modele={bloc.modele} concepts={bloc.concepts} titre={bloc.titre} legende={bloc.legende} />;
     case "tableau-modal":
-      return <TableauModalVue formules={bloc.formules} systeme={bloc.systeme} legende={bloc.legende} />;
+      return <TableauModalVue formules={bloc.formules} systeme={bloc.systeme} legende={bloc.legende} langage={bloc.langage} />;
     case "kripke":
       return bloc.formules?.length ? <ExplorateurKripke modele={bloc.modele} formules={bloc.formules} l={bloc.l ?? l} legende={bloc.legende} /> : <KripkeVue modele={bloc.modele} titre={bloc.titre} />;
     case "connecteur":

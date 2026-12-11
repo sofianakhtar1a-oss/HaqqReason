@@ -140,6 +140,11 @@ export type TypeExercice = Exercice["type"];
 export type Chapitre = {
   id: string;
   titre: string;
+  /**
+   * Le langage des formules du texte et des exercices de ce chapitre, s'il diffère de celui de la logique (LTL ou CTL
+   * dans la logique temporelle, logique modale du premier ordre…). Un bloc ou un exercice peut encore porter le sien.
+   */
+  l?: LangageId;
   /** Une phrase : de quoi parle le chapitre. */
   resume: string;
   /** Les notions du chapitre (la liste de couverture : chacune a au moins un exercice). */

@@ -120,6 +120,42 @@ const G3 = numerique("G3", "Gödel G3", ["1", "½", "0"], 2, {
   imp: (a, b) => (a <= b ? 2 : b),
 });
 
+/** Gödel à n valeurs (n ≥ 2) : valeurs k/(n−1), seule 1 désignée ; ¬a = 1 si a = 0, sinon 0 ; a → b = 1 si a ≤ b, sinon b. */
+export function godel(n: number): Matrice {
+  if (!Number.isInteger(n) || n < 2 || n > 12) throw new Error("Gn : n doit être un entier entre 2 et 12.");
+  const N = n - 1;
+  const valeurs = Array.from({ length: n }, (_, i) => libelle(N - i, N));
+  return numerique(`G${n}`, `Gödel G${n}`, valeurs, N, {
+    non: (a) => (a === 0 ? N : 0),
+    et: Math.min,
+    ou: Math.max,
+    imp: (a, b) => (a <= b ? N : b),
+  });
+}
+
+/**
+ * Post à n valeurs (1921) : valeurs k/(n−1), seule 1 désignée ; la négation est **cyclique** (elle monte d'un cran, et
+ * la valeur la plus haute redescend à 0) ; ∧ et ∨ sont min et max ; a → b se définit par ¬a ∨ b, comme chez Post.
+ */
+export function post(n: number): Matrice {
+  if (!Number.isInteger(n) || n < 2 || n > 12) throw new Error("Pn : n doit être un entier entre 2 et 12.");
+  const N = n - 1;
+  const valeurs = Array.from({ length: n }, (_, i) => libelle(N - i, N));
+  const non = (a: number) => (a === N ? 0 : a + 1);
+  return numerique(`P${n}`, `Post P${n}`, valeurs, N, { non, et: Math.min, ou: Math.max, imp: (a, b) => Math.max(non(a), b) });
+}
+
+/**
+ * RM3 (Sobociński 1952 ; la logique « R-mingle » à trois valeurs) : 1, ½, 0 ; 1 et ½ désignées ; ¬ échange 1 et 0 ;
+ * a → b vaut ¬a ∨ b si a ≤ b, et ¬a ∧ b sinon. Elle invalide les paradoxes de l'implication matérielle (p → (q → p)).
+ */
+const RM3 = numerique("RM3", "RM3 (Sobociński)", ["1", "½", "0"], 1, {
+  non: (a) => 2 - a,
+  et: Math.min,
+  ou: Math.max,
+  imp: (a, b) => (a <= b ? Math.max(2 - a, b) : Math.min(2 - a, b)),
+});
+
 const CLASSIQUE = numerique("classique", "Logique classique", ["1", "0"], 1, {
   non: (a) => 1 - a,
   et: Math.min,
@@ -189,11 +225,17 @@ export function ordreFDE(a: string, b: string, ordre: "verite" | "information"):
 export const MATRICES: Record<string, Matrice> = {
   classique: CLASSIQUE,
   L3: lukasiewicz(3),
+  L4: lukasiewicz(4),
+  L5: lukasiewicz(5),
   K3,
   B3,
   LP,
   FDE,
   G3,
+  G4: godel(4),
+  P3: post(3),
+  P4: post(4),
+  RM3,
 };
 
 /* ---------- Évaluation ---------- */
