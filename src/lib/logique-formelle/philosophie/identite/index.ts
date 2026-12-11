@@ -10,6 +10,8 @@ import { personneCriteres } from "./personne-criteres";
 import { relativeFloueCriteres } from "./relative-floue-criteres";
 import { resurrection } from "./resurrection";
 import { soiRecitReconnaissance } from "./soi-recit-reconnaissance";
+import { theologieUnicite } from "./theologie-unicite";
+import { typesOeuvresTextes } from "./types-oeuvres-textes";
 
 /** Les chapitres rédigés du domaine « Philosophie de l'identité », dans l'ordre de la carte. */
-export const CHAPITRES: Chapitre[] = [notionsHistoire, logiqueIdentite, necessiteReference, relativeFloueCriteres, changementPersistance, kalamFalsafa, personneCriteres, parfitSurvie, soiRecitReconnaissance, resurrection, identitesCollectives];
+export const CHAPITRES: Chapitre[] = [notionsHistoire, logiqueIdentite, necessiteReference, relativeFloueCriteres, changementPersistance, kalamFalsafa, personneCriteres, parfitSurvie, soiRecitReconnaissance, resurrection, identitesCollectives, typesOeuvresTextes, theologieUnicite];
