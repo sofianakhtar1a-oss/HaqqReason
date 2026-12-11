@@ -38,26 +38,46 @@ Mendelson, Hughes & Cresswell, Blackburn–de Rijke–Venema, Priest, Sider, Smi
 - **Clés d'exercices** : quand une réponse se calcule (table de vérité, statut, équivalence, contre-modèle,
   évaluation dans un modèle), c'est le moteur qui la calcule ; l'auteur ne donne que l'énoncé. Quand elle se
   rédige (formalisation), l'auteur donne la formule attendue et le moteur accepte toute formule équivalente.
+- **Polices des formules** : celles de KaTeX (déjà dans le projet) — KaTeX_Main pour les opérateurs, KaTeX_Math
+  italique pour les lettres ; □ ◇ ≠ ∉ ⥽ viennent d'une pile de polices système. L'installation d'une police
+  mathématique supplémentaire a été refusée par le garde-fou : aucune dépendance nouvelle.
+- **Vérification du contenu** : `tests/test-logique-contenu.mts` relit tout le contenu publié (chaque formule, chaque
+  clé recalculée, chaque preuve modèle vérifiée par le moteur, chaque notion couverte par au moins deux exercices,
+  identifiants uniques, ordre de la carte) ; `tests/test-logique-chapitre.mts` vérifie un chapitre isolé avant son
+  inscription. Aucun chapitre n'est publié avec une erreur.
+- **Rédaction** : guide pour les rédacteurs dans `docs/LOGIQUE-REDACTION.md` ; guide pour étendre le moteur dans
+  `docs/LOGIQUE-MOTEUR.md`.
+- **Publication** : logique par logique ; un chapitre non rédigé apparaît « En préparation », sans lien.
 
 ## La carte des logiques
 
-(provisoire : elle sera arrêtée quand toutes les fiches de lecture seront écrites)
+Arrêtée le 11 décembre (sources croisées avec les programmes de licence et de master) ; le détail des chapitres est
+dans `src/lib/logique-formelle/contenu/carte.ts`. 22 logiques en cinq familles :
+
+- **Classiques** : logique propositionnelle (15 chapitres), logique des prédicats (15), métathéorie (11), second
+  ordre et ordre supérieur (7).
+- **Traditions** : syllogistique (12), logique arabe classique — manṭiq (11).
+- **Modales** : modale aléthique (12), temporelle (7), épistémique et doxastique (7), déontique (5), dynamique (4),
+  conditionnelle (4), logiques de description (5).
+- **Non classiques** : intuitionniste (6), multivaluées (5), floue (5), paraconsistantes (5), pertinence (5),
+  libre (5).
+- **Fondements** : paradoxes et théories de la vérité (6), méréologie formelle (5), argumentation (5).
 
 ## Les tâches (poids sur 100)
 
 | n° | Tâche | poids | fait |
 |----|-------|------:|-----:|
 | A1 | Sources : télécharger, extraire, lire en entier (fiches), signaler les fichiers illisibles ou incomplets | 5 | 5 |
-| A2 | Carte exhaustive des logiques et des chapitres (sources croisées avec les programmes universitaires) | 2 | |
+| A2 | Carte exhaustive des logiques et des chapitres (sources croisées avec les programmes universitaires) | 2 | 2 |
 | A3 | Moteur : symboles, lexeur (raccourcis ASCII), analyseur multi-logiques, écriture, outils syntaxiques | 3 | 3 |
-| A4 | Moteur : sémantiques (propositionnelle, premier ordre fini, Kripke, LTL/CTL, intuitionniste, multivaluées, floue, LP/FDE, libre, PDL, conditionnelle, second ordre fini) | 4 | 1 |
-| A5 | Moteur : preuves (déduction naturelle, Hilbert, séquents, tableaux, résolution) et diagnostics d'erreurs | 4 | 1,5 |
-| A6 | Espace « Logique » branché partout (registre, accueil, accès, synchro, Premium, limites, créateur, plan du site) | 2 | |
-| B1 | Clavier logique (doigt et clavier, raccourcis) | 2 | |
-| B2 | Rendu coloré des formules, encadrés, pages de cours | 2 | |
-| B3 | Composants interactifs (table de vérité, évaluateur, arbre, Kripke, preuve, arbre de réfutation, Venn, trace) | 4 | |
-| B4 | Exercices : correction diagnostiquée, progression et points | 2 | |
-| C1 | Logique propositionnelle classique | 9 | |
+| A4 | Moteur : sémantiques (propositionnelle, premier ordre fini, Kripke, LTL/CTL, intuitionniste, multivaluées, floue, LP/FDE, libre, PDL, conditionnelle, second ordre fini) | 4 | 1,5 |
+| A5 | Moteur : preuves (déduction naturelle, Hilbert, séquents, tableaux, résolution) et diagnostics d'erreurs | 4 | 2,5 |
+| A6 | Espace « Logique » branché partout (registre, accueil, accès, synchro, Premium, limites, créateur, plan du site) | 2 | 2 |
+| B1 | Clavier logique (doigt et clavier, raccourcis) | 2 | 1,5 |
+| B2 | Rendu coloré des formules, encadrés, pages de cours | 2 | 1,5 |
+| B3 | Composants interactifs (table de vérité, évaluateur, arbre, Kripke, preuve, arbre de réfutation, Venn, trace) | 4 | 2 |
+| B4 | Exercices : correction diagnostiquée, progression et points | 2 | 1,5 |
+| C1 | Logique propositionnelle classique | 9 | 0,6 |
 | C2 | Logique des prédicats (premier ordre, identité, fonctions) | 8 | |
 | C3 | Métathéorie (systèmes de preuve, correction, complétude, compacité, décidabilité, Gödel, Löwenheim-Skolem) | 5 | |
 | C4 | Syllogistique | 3 | |
@@ -77,7 +97,9 @@ Mendelson, Hughes & Cresswell, Blackburn–de Rijke–Venema, Priest, Sider, Smi
 | C18 | Logique conditionnelle | 1 | |
 | C19 | Méréologie formelle | 1 | |
 | C20 | Paradoxes et théories de la vérité | 1,5 | |
-| D1 | Tests automatisés (moteur et toutes les clés) | 3 | |
+| C21 | Logiques de description | 1 | |
+| C22 | Argumentation formelle | 1 | |
+| D1 | Tests automatisés (moteur et toutes les clés) | 3 | 1 |
 | D2 | Revue indépendante (sous-agent) et corrections | 3 | |
 | D3 | Liste de couverture notion → exercices, sans trou | 2 | |
 | D4 | Captures de chaque page (téléphone, grand écran, clair, sombre) et mise en ligne | 2 | |
@@ -96,3 +118,12 @@ Mendelson, Hughes & Cresswell, Blackburn–de Rijke–Venema, Priest, Sider, Smi
   substitution sans capture, α-équivalence, filtrage de schémas) ; sémantique classique (tables, statut, équivalence,
   conséquence, formes normales, critère de Post) ; vérificateur de déduction naturelle (propositionnel, premier ordre,
   identité, mode intuitionniste). 234 tests passent.
+- **10:19** — Moteur complet pour le propositionnel et le premier ordre (prouveur rapide avec clôture de congruence
+  pour l'identité, séquents G3, Hilbert, résolution, DPLL, unification, diagnostic des formalisations) : 279 tests,
+  publiés (commit cf3031e). Carte arrêtée : 22 logiques. Interface : formules colorées, clavier logique, encadrés,
+  table de vérité, évaluateur, arbre, éditeur de preuves de Fitch, arbres de réfutation, séquents, résolution,
+  preuves axiomatiques, exercices corrigés, progression et points.
+- **10:36** — Espace branché partout et premier chapitre (« Raisonner », 18 exercices) ; vérificateur de contenu ;
+  publié (commit fcc73a9). Cinq rédacteurs écrivent les quatorze autres chapitres du propositionnel ; quatre
+  sous-agents écrivent les moteurs des autres logiques (Kripke pour toute la famille modale ; LTL, CTL et Prior ;
+  intuitionniste ; matrices, floue, pertinence, libre ; syllogistique et Venn, Dung, ALC).

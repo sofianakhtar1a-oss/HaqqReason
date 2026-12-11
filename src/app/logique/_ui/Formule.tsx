@@ -5,6 +5,7 @@ import { analyser } from "@/lib/logique-formelle/syntaxe/analyseur";
 import type { Chemin, Formule as FormuleAST } from "@/lib/logique-formelle/syntaxe/ast";
 import { type Morceau, morceaux } from "@/lib/logique-formelle/syntaxe/ecrire";
 import type { LangageId } from "@/lib/logique-formelle/syntaxe/langages";
+import { analyserMeta, symboleSeul } from "@/lib/logique-formelle/syntaxe/meta";
 
 /*
  * Une formule à l'écran : chaque connecteur dans sa couleur, les variables en italique, les indices en indice.
@@ -83,18 +84,42 @@ export type ProprietesFormule = {
   /** La sous-formule mise en évidence. */
   choisi?: Chemin | null;
   parentheses?: "minimales" | "toutes";
+  /** Les occurrences de variables (de gauche à droite) se touchent : chacune renvoie son rang. */
+  onVariable?: (rang: number) => void;
+  /** La classe CSS d'une occurrence de variable (marquée, liée, fautive…). */
+  classeVariable?: (rang: number) => string;
+  /** Le nom accessible d'une occurrence de variable. */
+  nomVariable?: (rang: number) => string;
 };
 
-export const Formule = memo(function Formule({ f, l = "prop", className = "", onChoisir, choisi, parentheses }: ProprietesFormule) {
+export const Formule = memo(function Formule({ f, l = "prop", className = "", onChoisir, choisi, parentheses, onVariable, classeVariable, nomVariable }: ProprietesFormule) {
   const ast = useMemo(() => {
     if (typeof f !== "string") return { ok: true as const, valeur: f };
     return analyser(f, l);
   }, [f, l]);
   const liste = useMemo(() => (ast.ok ? morceaux(ast.valeur, { parentheses }) : null), [ast, parentheses]);
+  /** Le rang de chaque occurrence de variable dans un terme (-1 pour les autres morceaux). */
+  const rangs = useMemo(() => {
+    let k = 0;
+    return (liste ?? []).map((m) => (m.role === "terme" && m.famille === "variable" ? k++ : -1));
+  }, [liste]);
   if (!liste) return <span className={`lf-f ${className}`}>{typeof f === "string" ? f : ""}</span>;
   return (
-    <span className={`lf-f ${onChoisir ? "est-interactive" : ""} ${className}`}>
+    <span className={`lf-f ${onChoisir || onVariable ? "est-interactive" : ""} ${className}`}>
       {liste.map((m, i) => {
+        const rang = rangs[i];
+        if (rang >= 0 && (onVariable || classeVariable)) {
+          const classe = classeVariable?.(rang) ?? "";
+          return onVariable ? (
+            <button key={i} type="button" className={`lf-lettre lf-var-touche ${classe}`} aria-label={nomVariable?.(rang) ?? `variable ${m.texte}`} onClick={() => onVariable(rang)}>
+              <Nom texte={m.texte} />
+            </button>
+          ) : (
+            <span key={i} className={`lf-lettre ${classe}`}>
+              <Nom texte={m.texte} />
+            </span>
+          );
+        }
         const dans = choisi && commencePar(m.chemin, choisi);
         const estChoisi = choisi && m.role === "op" && m.chemin.length === choisi.length && commencePar(m.chemin, choisi);
         const classe = `${dans ? "est-dans-portee" : ""} ${estChoisi ? "est-choisi" : ""}`;
@@ -103,3 +128,45 @@ export const Formule = memo(function Formule({ f, l = "prop", className = "", on
     </span>
   );
 });
+
+/** Les symboles du métalangage qu'on entoure d'espaces. */
+const META_ESPACES = new Set([":=", "≝", "≡", "≢", "⊨", "⊭", "⊢", "⊬", "∴", "⊩", "∪", "∩"]);
+
+/**
+ * Une formule, ou un énoncé du métalangage (« Γ ⊨ φ », « φ ≡ ψ », « {p, q} ⊨ r ») : les formules en couleurs, les
+ * symboles du métalangage dans la police des formules, en encre neutre.
+ */
+export const FormuleOuEnonce = memo(function FormuleOuEnonce({ f, l = "prop" }: { f: string; l?: LangageId }) {
+  const pieces = useMemo(() => analyserMeta(f, l), [f, l]);
+  if (!pieces) return <span className="lf-f">{f}</span>;
+  if (pieces.length === 1 && pieces[0].t === "formule") return <Formule f={pieces[0].f} l={l} />;
+  if (pieces.length === 1 && pieces[0].t === "symbole") return <Symbole texte={pieces[0].texte} />;
+  return (
+    <span className="lf-f lf-enonce">
+      {pieces.map((m, i) =>
+        m.t === "formule" ? (
+          <Formule key={i} f={m.f} l={l} />
+        ) : m.t === "symbole" ? (
+          <Symbole key={i} texte={m.texte} nu />
+        ) : (
+          <span key={i} className="lf-meta">
+            {META_ESPACES.has(m.texte) ? `\u00a0${m.texte} ` : m.texte === "," || m.texte === ";" ? `${m.texte} ` : m.texte}
+          </span>
+        ),
+      )}
+    </span>
+  );
+});
+
+/** Le glyphe seul d'un connecteur ou d'un opérateur, dans sa couleur : « le connecteur ∧ ». */
+export function Symbole({ texte, nu }: { texte: string; nu?: boolean }) {
+  const s = symboleSeul(texte);
+  if (!s) return <span className="lf-f">{texte}</span>;
+  const forme = FORMES.has(s.texte) ? " lf-forme" : "";
+  const glyphe = (
+    <span className={`lf-op${forme}`} data-f={s.famille}>
+      {s.texte}
+    </span>
+  );
+  return nu ? glyphe : <span className="lf-f">{glyphe}</span>;
+}

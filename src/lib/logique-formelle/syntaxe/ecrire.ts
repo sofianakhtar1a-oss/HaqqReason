@@ -71,7 +71,8 @@ class Ecrivain {
         this.pousser(s.glyphe, s.famille, chemin, "quant");
         this.pousser(f.v, /^[A-Z]/.test(f.v) ? "predicat" : "variable", chemin, "quant");
         const corps = f.f;
-        if (corps.t === "bin") this.parenthese(corps, [...chemin, 0]);
+        // ∀x(x = x) et ∃y(x < y) plutôt que ∀x x = x.
+        if (corps.t === "bin" || atomeInfixe(corps)) this.parenthese(corps, [...chemin, 0]);
         else {
           if (commenceParLettre(corps)) this.pousser(" ", "ponctuation", chemin, "espace");
           this.formule(corps, [...chemin, 0]);
@@ -116,7 +117,8 @@ class Ecrivain {
   }
 
   private corpsUnaire(f: Formule, chemin: Chemin) {
-    if (f.t === "bin") this.parenthese(f, chemin);
+    // ¬(x < y) plutôt que ¬x < y, qu'on lirait mal.
+    if (f.t === "bin" || atomeInfixe(f)) this.parenthese(f, chemin);
     else this.formule(f, chemin);
   }
 
@@ -268,6 +270,13 @@ function commenceParLettre(f: Formule): boolean {
     default:
       return false;
   }
+}
+
+/** Une formule atomique écrite en infixe : t = u, x < y, x ∈ y. */
+function atomeInfixe(f: Formule): boolean {
+  // a ≠ b et x ∉ y s'écrivent aussi en infixe.
+  if (f.t === "un" && f.op === "non" && (f.f.t === "egal" || (f.f.t === "pred" && f.f.nom === "∈" && f.f.args.length === 2))) return true;
+  return f.t === "egal" || (f.t === "pred" && f.args.length === 2 && ["<", ">", "≤", "≥", "∈", "⊆"].includes(f.nom));
 }
 
 /** Les morceaux colorés d'une formule. */

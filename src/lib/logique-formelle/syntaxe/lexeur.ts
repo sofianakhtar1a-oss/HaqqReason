@@ -50,8 +50,8 @@ const SIMPLES = new Set([
   "≡", "∴", "⥽", "∘", "⊗", "^", "~", "-", "|", "&", "←",
 ]);
 
-const LETTRE = /[A-Za-zͰ-Ͽ]/;
-const SUITE_MOT = /[A-Za-z0-9Ͱ-Ͽ₀-₉ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓ']/;
+const LETTRE = /[A-Za-zÀ-ÖØ-öø-ÿŒœͰ-Ͽ]/;
+const SUITE_MOT = /[A-Za-z0-9À-ÖØ-öø-ÿŒœͰ-Ͽ₀-₉ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓ']/;
 
 export class ErreurSyntaxe extends Error {
   debut: number;

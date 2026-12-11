@@ -1016,6 +1016,25 @@ button.lf-tableau-formule:focus-visible {
   flex: 1;
   min-width: 0;
 }
+.lf-meta {
+  font-family: KaTeX_Main, "Times New Roman", serif;
+  color: var(--encre-douce);
+  white-space: pre;
+}
+.lf-enonce .lf-f {
+  display: inline;
+}
+.lf-exo-notions {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  margin-top: 0.1rem;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--encre-douce);
+}
 .lf-exo-niveau {
   display: inline-flex;
   gap: 2px;
@@ -1286,6 +1305,22 @@ a.lf-tuile:focus-visible {
   font-size: 0.85rem;
   color: var(--encre-douce);
   white-space: nowrap;
+}
+.lf-chapitre-lien.est-en-preparation {
+  opacity: 0.62;
+  border-style: dashed;
+}
+@media (max-width: 40rem) {
+  /* Sur un téléphone, l'état passe sous le texte : le résumé garde toute la largeur. */
+  .lf-chapitre-lien {
+    grid-template-columns: 2.4rem 1fr;
+    align-items: start;
+    gap: 0.35rem 0.85rem;
+  }
+  .lf-chapitre-etat {
+    grid-column: 2;
+    font-size: 0.8rem;
+  }
 }
 
 /* ---------- La page d'un chapitre ---------- */
@@ -1596,4 +1631,314 @@ a.lf-tuile:focus-visible {
 .lf-bilan-texte {
   font-size: 0.88rem;
   color: var(--encre-douce);
+}
+
+/* ---------- Le premier ordre : structures, éditeur, évaluateur, liaisons ---------- */
+
+.lf-structure,
+.lf-editeur-structure {
+  display: grid;
+  gap: 0.65rem;
+  margin: 1.1rem 0;
+  padding: 0.9rem 1rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+}
+.lf-structure-titre {
+  font-family: "Literata Variable", Georgia, serif;
+  font-weight: 600;
+}
+.lf-structure-ligne {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.9rem;
+}
+.lf-structure-nom {
+  min-width: 5.5rem;
+  font-size: 0.9rem;
+  color: var(--encre-douce);
+}
+.lf-elements {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.lf-element {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2.1rem;
+  height: 2.1rem;
+  padding: 0 0.45rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--trait);
+  background: transparent;
+  color: var(--encre-douce);
+  font: inherit;
+  font-family: "KaTeX_Main", Georgia, serif;
+  font-size: 0.98rem;
+}
+button.lf-element {
+  cursor: pointer;
+  min-width: 2.6rem;
+  height: 2.6rem;
+}
+.lf-element.est-plein {
+  border-color: color-mix(in srgb, var(--accent) 70%, var(--trait));
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  color: var(--encre);
+  font-weight: 600;
+}
+.lf-element.est-vide {
+  border-style: dashed;
+  opacity: 0.72;
+}
+.lf-element:focus-visible,
+.lf-segment:focus-visible,
+.lf-grille-case:focus-visible,
+.lf-bouton-rond:focus-visible,
+.lf-choix-formule:focus-visible,
+.lf-var-touche:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.lf-constantes {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+}
+.lf-fonction-ligne {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: "KaTeX_Main", Georgia, serif;
+}
+.lf-relation {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+}
+.lf-relation-liste {
+  font-family: "KaTeX_Main", Georgia, serif;
+  color: var(--encre-douce);
+}
+.lf-graphe {
+  color: color-mix(in srgb, var(--accent) 80%, var(--encre));
+  max-width: 100%;
+  height: auto;
+}
+.lf-graphe-noeud {
+  fill: var(--surface-forte);
+  stroke: color-mix(in srgb, var(--accent) 70%, var(--trait));
+  stroke-width: 1.5;
+}
+.lf-graphe-texte {
+  fill: var(--encre);
+  font-family: "KaTeX_Main", Georgia, serif;
+  font-size: 12px;
+}
+.lf-pas {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.lf-bouton-rond {
+  display: inline-grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  cursor: pointer;
+}
+.lf-bouton-rond:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.lf-segments {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+.lf-segment {
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  border-radius: 0.65rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  font: inherit;
+  font-family: "KaTeX_Main", Georgia, serif;
+  cursor: pointer;
+}
+.lf-segment[aria-checked="true"] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  font-weight: 700;
+}
+.lf-grille {
+  border-collapse: separate;
+  border-spacing: 0.25rem;
+  font-family: "KaTeX_Main", Georgia, serif;
+}
+.lf-grille th {
+  font-weight: 400;
+  color: var(--encre-douce);
+  font-size: 0.85rem;
+  padding: 0 0.15rem;
+}
+.lf-grille-case {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.55rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.lf-grille-case.est-plein {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+}
+.lf-valeurs-direct {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 1.25rem;
+  margin: 0.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.lf-valeurs-direct li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.lf-cibles .lf-p {
+  margin: 0.2rem 0;
+}
+.lf-evaluateur-po {
+  margin: 1.1rem 0;
+}
+.lf-choix-formules {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.75rem 0;
+}
+.lf-choix-formule {
+  padding: 0.45rem 0.8rem;
+  min-height: 2.6rem;
+  border-radius: 0.8rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  cursor: pointer;
+}
+.lf-choix-formule[aria-checked="true"] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+.lf-evaluation {
+  padding: 0.8rem 1rem;
+  border-radius: 0.9rem;
+  background: var(--lf-papier-fort);
+}
+.lf-evaluation-tete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.5rem;
+}
+.lf-corps-valeurs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+  margin: 0 0 0.5rem;
+  padding: 0;
+  list-style: none;
+  font-family: "KaTeX_Main", Georgia, serif;
+}
+.lf-corps-valeurs li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.lf-pourquoi {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.3rem;
+  color: var(--encre-douce);
+  font-size: 0.95rem;
+}
+.lf-liaisons {
+  margin: 1.1rem 0;
+}
+.lf-var-touche {
+  display: inline-block;
+  min-width: 1.6rem;
+  min-height: 2.2rem;
+  margin: 0 0.05rem;
+  padding: 0 0.2rem;
+  border: 0;
+  border-radius: 0.45rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-style: italic;
+  cursor: pointer;
+}
+.lf-f .est-liee {
+  background: color-mix(in srgb, var(--lf-tout) 22%, transparent);
+  border-radius: 0.35rem;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--lf-tout) 55%, transparent);
+}
+.lf-f .est-libre {
+  background: color-mix(in srgb, var(--lf-existe) 22%, transparent);
+  border-radius: 0.35rem;
+}
+.lf-f .est-touchee {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.lf-f .est-marquee {
+  background: color-mix(in srgb, var(--accent) 24%, transparent);
+  border-radius: 0.35rem;
+  box-shadow: inset 0 -2px 0 var(--accent);
+}
+.lf-f .est-fautive {
+  box-shadow: 0 0 0 2px var(--lf-faux);
+}
+.lf-champ-texte {
+  display: block;
+  width: 100%;
+  min-height: 2.9rem;
+  margin: 0.4rem 0 0.2rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: 0.85rem;
+  border: 1.5px solid var(--trait);
+  background: var(--surface-forte);
+  color: var(--encre);
+  font-family: "KaTeX_Main", "Cambria Math", serif;
+  font-size: 1.05rem;
+}
+.lf-champ-texte:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lf-element,
+  .lf-grille-case,
+  .lf-segment {
+    transition:
+      background-color 0.15s ease,
+      border-color 0.15s ease;
+  }
 }

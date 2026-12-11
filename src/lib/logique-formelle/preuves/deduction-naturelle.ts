@@ -119,6 +119,8 @@ export type Systeme = {
   derivees: boolean;
   /** Logique intuitionniste : pas de RAA, de ¬¬E, de tiers exclu, ni des dérivées classiques. */
   intuitionniste: boolean;
+  /** Des règles interdites dans un exercice précis (« démontre le tiers exclu sans TE »). */
+  interdites?: RegleDN[];
 };
 
 export const SYSTEME_PROP: Systeme = { langage: "prop", derivees: false, intuitionniste: false };
@@ -277,6 +279,7 @@ class Juge {
     if (!phi) return { ok: false, message: "Formule mal écrite." };
     const def = REGLES[l.regle];
     if (!def) return { ok: false, message: "Règle inconnue." };
+    if (this.sys.interdites?.includes(l.regle)) return { ok: false, message: `${def.nom} est interdite dans cet exercice : le but est justement de s'en passer.` };
     if (def.famille === "classique" && this.sys.intuitionniste)
       return { ok: false, message: `${def.nom} est une règle classique : en logique intuitionniste, on ne l'a pas. Cherche une preuve directe.` };
     if (def.famille === "derivee" && !this.sys.derivees) return { ok: false, message: `${def.nom} est une règle dérivée : dans cet exercice, n'utilise que les règles de base.` };

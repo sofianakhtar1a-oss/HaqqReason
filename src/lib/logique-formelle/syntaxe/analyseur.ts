@@ -56,7 +56,7 @@ export const priorite = (op: OpBinaire) => PRIORITES[op][0];
 export const associativite = (op: OpBinaire) => PRIORITES[op][1];
 
 /** Une « unité » d'un mot : une lettre, son indice éventuel, ses primes. */
-const UNITE = /^[A-Za-zͰ-Ͽ](?:_\{[^}]*\}|_[A-Za-z0-9][0-9]*|[0-9₀-₉]+|[ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓ])?'*/;
+const UNITE = /^[A-Za-zÀ-ÖØ-öø-ÿŒœͰ-Ͽ](?:_\{[^}]*\}|_[A-Za-z0-9][0-9]*|[0-9₀-₉]+|[ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓ])?'*/;
 
 /** « p1 », « p_1 », « p_{12} » → « p₁ », « p₁₂ » ; les primes restent. */
 export function normaliserNom(brut: string): string {
@@ -521,7 +521,7 @@ class Analyseur {
   private atomePremierOrdre(): Formule {
     const j = this.j;
     const w = j.v;
-    if (/^[A-Z]/.test(w)) {
+    if (/^[A-ZÀ-ÖØ-ÞŒ]/.test(w)) {
       // E! a : le prédicat d'existence de la logique libre.
       if (this.L.existence && w === "E" && this.estSym("!", this.suivant())) {
         this.avancer();
@@ -529,7 +529,7 @@ class Analyseur {
         return { t: "pred", nom: "E!", args: [this.termeSimple()] };
       }
       // Un nom de plusieurs lettres suivi d'une parenthèse : Homme(x), Aime(a, b).
-      const long = /^[A-Z][a-zà-ÿ]+[A-Za-zà-ÿ]*$/.exec(w);
+      const long = /^[A-ZÀ-ÖØ-ÞŒ][a-zß-öø-ÿœ]+[A-Za-zÀ-ÖØ-öø-ÿŒœ]*$/.exec(w);
       if (long && this.estSym("(", this.suivant()) && this.suivant().debut === j.fin) {
         this.avancer();
         return { t: "pred", nom: w, args: this.argumentsEntreParentheses() };
@@ -539,7 +539,7 @@ class Analyseur {
       // R(a, b) ou Rab.
       if (this.estSym("(") && this.j.debut === this.jetons[this.i - 1].fin) return { t: "pred", nom, args: this.argumentsEntreParentheses() };
       const args: Terme[] = [];
-      while (this.j.k === "mot" && /^[a-z]/.test(this.j.v) && this.j.debut === this.jetons[this.i - 1].fin && !(this.j.v.length > 1 && this.motReserve(this.j.v))) {
+      while (this.j.k === "mot" && /^[a-zß-öø-ÿœ]/.test(this.j.v) && this.j.debut === this.jetons[this.i - 1].fin && !(this.j.v.length > 1 && this.motReserve(this.j.v))) {
         const u = this.detacher();
         args.push(termeDeNom(normaliserNom(u)));
       }
@@ -626,24 +626,25 @@ class Analyseur {
       this.avancer();
       return { t: "cst", nom: j.v };
     }
-    if (j.k !== "mot" || !/^[a-z]/.test(j.v)) {
+    if (j.k !== "mot" || !/^[a-zß-öø-ÿœ]/.test(j.v)) {
       if (j.k === "fin") this.erreur("Il manque un terme ici.");
-      if (j.k === "mot" && /^[A-Z]/.test(j.v)) this.erreur(`« ${j.v} » commence par une majuscule : c'est un prédicat, pas un terme. Les termes s'écrivent en minuscules.`);
+      if (j.k === "mot" && /^[A-ZÀ-ÖØ-ÞŒ]/.test(j.v)) this.erreur(`« ${j.v} » commence par une majuscule : c'est un prédicat, pas un terme. Les termes s'écrivent en minuscules.`);
       this.erreur(`Il manque un terme ici (une variable x, y… ou une constante a, b…).`);
     }
     // f(x), g(a, b), pere(a) : un symbole de fonction suivi d'une parenthèse.
     const unite = UNITE.exec(j.v)?.[0] ?? j.v;
     const colle = (fin: number) => this.estSym("(", this.suivant()) && this.suivant().debut === fin;
-    if (unite === j.v && LETTRES_FONCTIONS.has(j.v[0]) && colle(j.fin)) {
+    // Toute lettre minuscule qui n'est pas une variable, collée à une parenthèse, est un symbole de fonction : s(0), k(x).
+    if (unite === j.v && (LETTRES_FONCTIONS.has(j.v[0]) || (/^[a-t]/.test(j.v) && !estVariableIndividu(j.v))) && colle(j.fin)) {
       this.avancer();
       return { t: "fn", nom: normaliserNom(j.v), args: this.argumentsEntreParentheses() };
     }
-    if (/^[a-z]{2,}$/.test(j.v) && colle(j.fin)) {
+    if (/^[a-zß-öø-ÿœ]{2,}$/.test(j.v) && colle(j.fin)) {
       this.avancer();
       return { t: "fn", nom: j.v, args: this.argumentsEntreParentheses() };
     }
     // Un nom de plusieurs lettres (socrate) est une constante.
-    if (/^[a-z]{2,}[a-z0-9]*$/.test(j.v) && !this.motReserve(j.v)) {
+    if (/^[a-zß-öø-ÿœ]{2,}[a-zß-öø-ÿœ0-9]*$/.test(j.v) && !this.motReserve(j.v)) {
       this.avancer();
       return { t: "cst", nom: j.v };
     }
@@ -653,7 +654,7 @@ class Analyseur {
 
   /** Un terme d'une seule unité (après E!). */
   private termeSimple(): Terme {
-    if (this.j.k === "mot" && /^[a-z]/.test(this.j.v)) return this.termePrimaire();
+    if (this.j.k === "mot" && /^[a-zß-öø-ÿœ]/.test(this.j.v)) return this.termePrimaire();
     return this.erreur("Il manque un terme après E!.");
   }
 

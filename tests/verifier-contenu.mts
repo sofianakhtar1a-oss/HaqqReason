@@ -5,12 +5,43 @@
  */
 import type { Bloc, Chapitre, Exercice } from "../src/lib/logique-formelle/contenu/types";
 import { analyser, analyserSequent } from "../src/lib/logique-formelle/syntaxe/analyseur";
+import { analyserMeta, symboleSeul } from "../src/lib/logique-formelle/syntaxe/meta";
 import type { LangageId } from "../src/lib/logique-formelle/syntaxe/langages";
 import { atomes, signature } from "../src/lib/logique-formelle/syntaxe/outils";
 import { enPolonaise } from "../src/lib/logique-formelle/syntaxe/ecrire";
 import { completFonctionnellement, FONCTIONS, variables } from "../src/lib/logique-formelle/semantique/classique";
 import { jugerPreuve, type LigneDN } from "../src/lib/logique-formelle/preuves/deduction-naturelle";
 import { jugerHilbert, SYSTEMES_HILBERT, type LigneHilbert } from "../src/lib/logique-formelle/preuves/hilbert";
+import { estPrenexe, pairesAUnifier, skolemiser, type StructureSaisie, versPrenexe, versStructure } from "../src/lib/logique-formelle/exercices/premier-ordre";
+import { chercherModele, consequencePO, equivalentesPO, HorsStructure, satisfait } from "../src/lib/logique-formelle/semantique/premier-ordre";
+import { occurrencesVariables } from "../src/lib/logique-formelle/syntaxe/liaisons";
+import { analyserTerme } from "../src/lib/logique-formelle/syntaxe/analyseur";
+import { estClose } from "../src/lib/logique-formelle/syntaxe/outils";
+
+const PREMIER_ORDRE = new Set(["po", "so", "libre"]);
+
+/** Une structure écrite à la main : chaque constante, chaque n-uplet et chaque valeur de fonction est dans le domaine. */
+function structureCorrecte(ou: string, s: StructureSaisie) {
+  const dom = new Set(s.domaine);
+  if (dom.size === 0) erreur(ou, "domaine vide");
+  if (dom.size !== s.domaine.length) erreur(ou, "élément du domaine en double");
+  for (const [c, d] of Object.entries(s.constantes ?? {})) if (!dom.has(d)) erreur(ou, `la constante ${c} désigne ${d}, hors du domaine`);
+  for (const [p, ext] of Object.entries(s.predicats ?? {}))
+    for (const u of ext) for (const x of Array.isArray(u) ? u : [u]) if (!dom.has(x)) erreur(ou, `l'extension de ${p} contient ${x}, hors du domaine`);
+  for (const [g, table] of Object.entries(s.fonctions ?? {}))
+    for (const [args, v] of Object.entries(table)) if (!dom.has(v) || args.split(",").some((x) => !dom.has(x))) erreur(ou, `la fonction ${g} sort du domaine (${args} ↦ ${v})`);
+}
+
+function evaluable(ou: string, f: string, s: StructureSaisie, l: LangageId, g: Record<string, string> = {}) {
+  const phi = lit(ou, f, l);
+  if (!phi) return;
+  try {
+    satisfait(phi, versStructure(s), g);
+  } catch (x) {
+    if (x instanceof HorsStructure) erreur(ou, `la structure n'interprète pas tout « ${f} » : ${x.message}`);
+    else throw x;
+  }
+}
 
 export const bilan = { erreurs: 0, avertissements: 0, exercices: 0, chapitres: 0 };
 const erreur = (ou: string, m: string) => {
@@ -37,7 +68,7 @@ function lit(ou: string, source: string, l: LangageId) {
 function texte(ou: string, t: string | string[] | undefined, l: LangageId) {
   if (t === undefined) return;
   for (const x of Array.isArray(t) ? t : [t]) {
-    for (const f of formulesDuTexte(x)) lit(ou, f, l);
+    for (const f of formulesDuTexte(x)) if (!analyserMeta(f, l)) lit(ou, f, l);
     if ((x.match(/\*\*/g) ?? []).length % 2 !== 0) erreur(ou, `gras mal fermé dans « ${x.slice(0, 60)}… »`);
     if (/ :[^ ]|[^ ]: /.test(x.replace(/https?:\/\/\S+/g, "").replace(/\$[^$]*\$/g, "")) && /[a-zé]:[a-zé]/.test(x)) avertir(ou, `deux-points sans espace : « ${x.slice(0, 60)}… »`);
   }
@@ -108,8 +139,21 @@ function bloc(ou: string, b: Bloc, l: LangageId) {
         texte(ou, c.t, lb);
       }
       break;
+    case "structure":
+      structureCorrecte(ou, b.structure);
+      texte(ou, b.legende, lb);
+      break;
+    case "evaluateur-po":
+      structureCorrecte(ou, b.structure);
+      b.formules.forEach((f) => evaluable(ou, f, b.structure, lb));
+      texte(ou, b.legende, lb);
+      break;
+    case "liaisons":
+      lit(ou, b.f, lb);
+      texte(ou, b.legende, lb);
+      break;
     case "connecteur":
-      lit(ou, b.op.length > 2 ? b.op : `p ${b.op} q`.replace("p ¬ q", "¬p"), lb);
+      if (!symboleSeul(b.op) && !analyser(b.op.trim(), lb).ok) erreur(ou, `glyphe de connecteur inconnu « ${b.op} »`);
       lit(ou, b.f, lb);
       texte(ou, b.expressions, lb);
       texte(ou, b.note, lb);
@@ -125,6 +169,7 @@ function exercice(ou: string, e: Exercice, l0: LangageId, notions: Set<string>) 
   texte(ou, e.consigne, l);
   texte(ou, e.indice, l);
   texte(ou, e.explication, l);
+  if (["table", "evaluer", "statut", "reecrire", "complet", "polonaise", "resolution"].includes(e.type) && PREMIER_ORDRE.has(l)) erreur(ou, `le type ${e.type} n'existe qu'en logique propositionnelle`);
   switch (e.type) {
     case "table":
       e.formules.forEach((f) => lit(ou, f, l));
@@ -137,14 +182,58 @@ function exercice(ou: string, e: Exercice, l0: LangageId, notions: Set<string>) 
     case "statut":
       lit(ou, e.formule, l);
       break;
-    case "validite":
-      e.premisses.forEach((p) => lit(ou, p, l));
-      lit(ou, e.conclusion, l);
+    case "validite": {
+      const ps = e.premisses.map((p) => lit(ou, p, l));
+      const c = lit(ou, e.conclusion, l);
+      if (PREMIER_ORDRE.has(l) && c && ps.every(Boolean) && consequencePO(ps as never, c).verdict === "inconnu") erreur(ou, "le moteur ne tranche pas cet argument");
       break;
-    case "equivalence":
-      lit(ou, e.a, l);
-      lit(ou, e.b, l);
+    }
+    case "equivalence": {
+      const a = lit(ou, e.a, l);
+      const b2 = lit(ou, e.b, l);
+      if (PREMIER_ORDRE.has(l) && a && b2 && equivalentesPO(a, b2).verdict === "inconnu") erreur(ou, "le moteur ne tranche pas cette équivalence");
       break;
+    }
+    case "modele":
+      structureCorrecte(ou, e.structure);
+      evaluable(ou, e.formule, e.structure, l, e.assignation);
+      break;
+    case "contremodele": {
+      const vraies = e.vraies.map((f) => lit(ou, f, l));
+      const fausses = e.fausses.map((f) => lit(ou, f, l));
+      if (vraies.some((x) => !x) || fausses.some((x) => !x)) break;
+      if (!chercherModele([...(vraies as never[]), ...fausses.map((f) => ({ t: "un", op: "non", f }) as never)], e.tailleMax ?? 4)) erreur(ou, "aucune structure de cette taille ne convient : l'exercice n'a pas de solution");
+      break;
+    }
+    case "libres": {
+      const phi = lit(ou, e.formule, l);
+      if (phi && occurrencesVariables(phi).length === 0) erreur(ou, "aucune occurrence de variable à classer");
+      break;
+    }
+    case "substitution":
+      lit(ou, e.formule, l);
+      if (!/^[u-z]/.test(e.variable)) erreur(ou, `« ${e.variable} » n'est pas une variable`);
+      if (!analyserTerme(e.terme, l).ok) erreur(ou, `terme illisible « ${e.terme} »`);
+      break;
+    case "unifier": {
+      const r = pairesAUnifier(e.a, e.b, l);
+      if (r === "Expressions illisibles.") erreur(ou, "expressions illisibles");
+      break;
+    }
+    case "prenexe": {
+      const phi = lit(ou, e.formule, l);
+      if (!phi) break;
+      const p = versPrenexe(phi);
+      if (!estPrenexe(p) || equivalentesPO(phi, p).verdict !== "oui") erreur(ou, "le moteur ne confirme pas sa propre forme prénexe");
+      break;
+    }
+    case "skolem": {
+      const phi = lit(ou, e.formule, l);
+      if (!phi) break;
+      if (!estClose(phi)) erreur(ou, "la skolémisation se fait sur une formule close");
+      else if (!estPrenexe(skolemiser(phi))) erreur(ou, "forme de Skolem non prénexe");
+      break;
+    }
     case "formaliser": {
       const a = lit(ou, e.attendue, l);
       if (!e.phrase.trim()) erreur(ou, "phrase vide");
@@ -176,7 +265,7 @@ function exercice(ou: string, e: Exercice, l0: LangageId, notions: Set<string>) 
       const conclusion = lit(ou, e.conclusion, l);
       if (premisses.some((p) => !p) || !conclusion) break;
       const lignes: LigneDN[] = e.solution.map(([formule, profondeur, regle, ...refs]) => ({ formule, profondeur, regle, refs }));
-      const v = jugerPreuve(lignes, premisses as never, conclusion, { langage: l, derivees: Boolean(e.derivees), intuitionniste: Boolean(e.intuitionniste) });
+      const v = jugerPreuve(lignes, premisses as never, conclusion, { langage: l, derivees: Boolean(e.derivees), intuitionniste: Boolean(e.intuitionniste), interdites: e.interdites });
       if (!v.complete) erreur(ou, `solution fausse : ${v.message ?? ""} ${v.lignes.map((x, i) => (x.ok ? "" : `[ligne ${i + 1} : ${x.message}]`)).join(" ")}`);
       break;
     }

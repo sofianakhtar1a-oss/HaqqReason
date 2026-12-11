@@ -180,7 +180,7 @@ function LienChapitre({ l, c, n, lu: estLu, reussis }: { l: ResumeLogique; c: Re
         <br />
         <span className="lf-chapitre-resume">{c.resume}</span>
       </span>
-      <span className="lf-chapitre-etat">{c.redige ? `${reussis}/${c.exercices.length}` : "En préparation"}</span>
+      <span className="lf-chapitre-etat">{c.redige ? `${reussis} / ${c.exercices.length} réussi${c.exercices.length > 1 ? "s" : ""}` : "En préparation"}</span>
     </>
   );
   return c.redige ? (
@@ -188,7 +188,7 @@ function LienChapitre({ l, c, n, lu: estLu, reussis }: { l: ResumeLogique; c: Re
       {contenu}
     </Link>
   ) : (
-    <div className="lf-chapitre-lien est-en-preparation" style={{ opacity: 0.6 }}>
+    <div className="lf-chapitre-lien est-en-preparation">
       {contenu}
     </div>
   );
@@ -219,6 +219,7 @@ export function PageChapitre({ l, c, precedent, suivant }: { l: ResumeLogique; c
     return () => o.disconnect();
   }, [cle]);
   const premierNonFait = useMemo(() => c.exercices.findIndex((e) => !reussi(etat, cleExercice(l.id, c.id, e.id))), [c, l.id, etat]);
+  const nomsNotions = useMemo(() => new Map(c.notions.map((n) => [n.id, n.nom])), [c]);
   const numero = l.chapitres.findIndex((x) => x.id === c.id) + 1;
   return (
     <>
@@ -267,7 +268,15 @@ export function PageChapitre({ l, c, precedent, suivant }: { l: ResumeLogique; c
               {c.exercices.length} exercices, du plus facile au plus difficile. Chacun est corrigé aussitôt, avec l&apos;explication de la bonne réponse et de ce qui cloche dans la tienne.
             </p>
             {c.exercices.map((e, i) => (
-              <CarteExercice key={e.id} e={e} cle={cleExercice(l.id, c.id, e.id)} numero={i + 1} l={e.l ?? l.langage} ouvertAuDepart={i === premierNonFait} />
+              <CarteExercice
+                key={e.id}
+                e={e}
+                cle={cleExercice(l.id, c.id, e.id)}
+                numero={i + 1}
+                l={e.l ?? l.langage}
+                ouvertAuDepart={i === premierNonFait}
+                notions={e.notions.map((n) => nomsNotions.get(n)).filter(Boolean).join(" ; ")}
+              />
             ))}
           </section>
           <nav className="lf-suite" aria-label="Chapitres voisins">

@@ -3,9 +3,11 @@
 import { BookMarked, Lightbulb, Scroll, Sigma, Sparkles, TriangleAlert } from "lucide-react";
 import type { Bloc } from "@/lib/logique-formelle/contenu/types";
 import type { LangageId } from "@/lib/logique-formelle/syntaxe/langages";
-import { Formule } from "./Formule";
+import { Formule, Symbole } from "./Formule";
+import { symboleSeul } from "@/lib/logique-formelle/syntaxe/meta";
 import { Paragraphes, Texte } from "./Texte";
 import { ArbreVue, Evaluateur, PreuveVue, SequentVue, TableauVue, TableVue } from "./Vues";
+import { EvaluateurPO, LiaisonsVue, StructureVue } from "./Structures";
 
 /* Les blocs d'un cours, chacun avec sa forme : définition, exemple, piège, à retenir, théorème, histoire… */
 
@@ -167,12 +169,16 @@ export function UnBloc({ bloc, l }: { bloc: Bloc; l: LangageId }) {
           ))}
         </div>
       );
+    case "structure":
+      return <StructureVue structure={bloc.structure} titre={bloc.titre} legende={bloc.legende} />;
+    case "evaluateur-po":
+      return <EvaluateurPO structure={bloc.structure} formules={bloc.formules} l={bloc.l ?? l} legende={bloc.legende} />;
+    case "liaisons":
+      return <LiaisonsVue f={bloc.f} l={bloc.l ?? l} legende={bloc.legende} />;
     case "connecteur":
       return (
         <section className="lf-connecteur" aria-label={bloc.nom}>
-          <span className="lf-connecteur-glyphe lf-f">
-            <Formule f={bloc.op} l={l} />
-          </span>
+          <span className="lf-connecteur-glyphe lf-f">{symboleSeul(bloc.op) ? <Symbole texte={bloc.op} nu /> : <Formule f={bloc.op.trim()} l={l} />}</span>
           <span className="lf-connecteur-nom">{bloc.nom}</span>
           <span className="lf-connecteur-lectures">{bloc.lectures.join(", ")}</span>
           <div className="lf-connecteur-corps">

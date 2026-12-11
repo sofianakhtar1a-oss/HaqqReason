@@ -8,7 +8,7 @@ import { ecrire, enPolonaise } from "@/lib/logique-formelle/syntaxe/ecrire";
 import { atomes, signature } from "@/lib/logique-formelle/syntaxe/outils";
 import type { LangageId } from "@/lib/logique-formelle/syntaxe/langages";
 import { consequence, dire, equivalentes, evaluer, type Valuation, variables } from "@/lib/logique-formelle/semantique/classique";
-import type { LigneDN } from "@/lib/logique-formelle/preuves/deduction-naturelle";
+import { type LigneDN, REGLES } from "@/lib/logique-formelle/preuves/deduction-naturelle";
 import { prouverSequent } from "@/lib/logique-formelle/preuves/sequents";
 import { clausesDeFormules, refuter } from "@/lib/logique-formelle/preuves/resolution";
 import { prouveur } from "@/lib/logique-formelle/preuves/prouveur";
@@ -33,6 +33,19 @@ import {
 import { enregistrerReponse, noterAide, reussi, useLogique } from "@/lib/logique-formelle/progression";
 import { utiliser } from "@/lib/client/premium";
 import { ChampFormule } from "./ChampFormule";
+import { BoutonVerifier, Boutons } from "./Commandes";
+import {
+  estPremierOrdre,
+  ReponseContremodele,
+  ReponseEquivalencePO,
+  ReponseFormeNormalePO,
+  ReponseLibres,
+  ReponseModele,
+  ReponseSubstitution,
+  ReponseUnifier,
+  ReponseValiditePO,
+  SolutionPO,
+} from "./ExercicesPO";
 import { ArbreRefutationInteractif, EditeurHilbert, ResolutionInteractive, SequentInteractif } from "./Constructions";
 import { EditeurPreuve } from "./EditeurPreuve";
 import { Formule } from "./Formule";
@@ -57,9 +70,16 @@ const INTITULES: Record<Exercice["type"], string> = {
   hilbert: "Preuve axiomatique",
   complet: "Système complet de connecteurs ?",
   polonaise: "Notation polonaise",
-  qcm: "Question",
+  qcm: "Question à choix",
   vraifaux: "Vrai ou faux ?",
   nombre: "Calculer",
+  modele: "Vraie ou fausse dans cette structure ?",
+  contremodele: "Construire une structure",
+  libres: "Occurrences libres et liées",
+  substitution: "Substituer un terme",
+  unifier: "Unifier",
+  prenexe: "Forme prénexe",
+  skolem: "Forme de Skolem",
 };
 
 function Retour({ v, points }: { v: Verdict; points: number | null }) {
@@ -102,7 +122,7 @@ function ChoixValuation({ vars, v, onChange, l }: { vars: string[]; v: Valuation
   );
 }
 
-export function CarteExercice({ e, cle, numero, l: lChapitre, ouvertAuDepart }: { e: Exercice; cle: string; numero: number; l: LangageId; ouvertAuDepart?: boolean }) {
+export function CarteExercice({ e, cle, numero, l: lChapitre, ouvertAuDepart, notions }: { e: Exercice; cle: string; numero: number; l: LangageId; ouvertAuDepart?: boolean; notions?: string }) {
   const etat = useLogique();
   const fait = reussi(etat, cle);
   const [ouvert, setOuvert] = useState(Boolean(ouvertAuDepart));
@@ -129,6 +149,7 @@ export function CarteExercice({ e, cle, numero, l: lChapitre, ouvertAuDepart }: 
         <span className="lf-exo-intitule" id={`exo-${e.id}`}>
           <span className="lf-visuellement-cache">Exercice {numero}{fait ? ", réussi" : ""} : </span>
           {INTITULES[e.type]}
+          {notions && <span className="lf-exo-notions">{notions}</span>}
         </span>
         <span className="lf-exo-niveau" aria-label={`Difficulté ${e.niveau} sur 5`}>
           {[1, 2, 3, 4, 5].map((n) => (
@@ -247,9 +268,9 @@ function Reponse({ e, l, onVerdict, verrouille }: { e: Exercice; l: LangageId; o
         </>
       );
     case "validite":
-      return <ReponseValidite e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+      return estPremierOrdre(l) ? <ReponseValiditePO e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} /> : <ReponseValidite e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
     case "equivalence":
-      return <ReponseEquivalence e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+      return estPremierOrdre(l) ? <ReponseEquivalencePO e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} /> : <ReponseEquivalence e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
     case "formaliser":
       return <ReponseFormaliser e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
     case "reecrire":
@@ -302,30 +323,20 @@ function Reponse({ e, l, onVerdict, verrouille }: { e: Exercice; l: LangageId; o
       );
     case "nombre":
       return <ReponseNombre e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "modele":
+      return <ReponseModele e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "contremodele":
+      return <ReponseContremodele e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "libres":
+      return <ReponseLibres e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "substitution":
+      return <ReponseSubstitution e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "unifier":
+      return <ReponseUnifier e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "prenexe":
+    case "skolem":
+      return <ReponseFormeNormalePO e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
   }
-}
-
-function Boutons({ choix, verrouille }: { choix: { t: string; f: () => void }[]; verrouille: boolean }) {
-  return (
-    <div className="lf-actions">
-      {choix.map((c) => (
-        <button key={c.t} type="button" className="lf-bouton" onClick={c.f} disabled={verrouille}>
-          {c.t}
-        </button>
-      ))}
-    </div>
-  );
-}
-
-function BoutonVerifier({ onClick, desactive }: { onClick: () => void; desactive?: boolean }) {
-  return (
-    <div className="lf-actions">
-      <button type="button" className="lf-bouton est-principal" onClick={onClick} disabled={desactive}>
-        <Check size={16} aria-hidden="true" />
-        Vérifier
-      </button>
-    </div>
-  );
 }
 
 function ReponseTable({ e, l, onVerdict, verrouille }: { e: Extract<Exercice, { type: "table" }>; l: LangageId; onVerdict: (v: Verdict) => void; verrouille: boolean }) {
@@ -539,11 +550,12 @@ function ReponseDeduction({ e, l, onVerdict, verrouille }: { e: Extract<Exercice
         </span>{" "}
         <Formule f={e.conclusion} l={l} />
         {e.intuitionniste ? " (sans règle classique)" : e.derivees ? " (règles dérivées permises)" : " (règles de base)"}
+        {e.interdites?.length ? `, sans ${e.interdites.map((r) => REGLES[r].nom).join(" ni ")}` : ""}
       </p>
       <EditeurPreuve
         premisses={e.premisses}
         conclusion={e.conclusion}
-        reglages={{ l, derivees: Boolean(e.derivees), intuitionniste: Boolean(e.intuitionniste) }}
+        reglages={{ l, derivees: Boolean(e.derivees), intuitionniste: Boolean(e.intuitionniste), interdites: e.interdites }}
         desactive={verrouille}
         onVerdict={(_v, ls) => setLignes(ls)}
       />
@@ -705,6 +717,14 @@ function ReponseNombre({ e, l, onVerdict, verrouille }: { e: Extract<Exercice, {
 
 function Solution({ e, l }: { e: Exercice; l: LangageId }) {
   const titre = <p className="lf-h3" style={{ marginTop: "1rem" }}>La solution</p>;
+  const po = SolutionPO({ e, l });
+  if (po)
+    return (
+      <>
+        {titre}
+        {po}
+      </>
+    );
   switch (e.type) {
     case "table":
       return (

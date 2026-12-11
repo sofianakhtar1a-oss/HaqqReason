@@ -8,6 +8,9 @@
  */
 import type { RegleDN, Ref } from "../preuves/deduction-naturelle";
 import type { LangageId } from "../syntaxe/langages";
+import type { StructureSaisie } from "../exercices/premier-ordre";
+
+export type { StructureSaisie };
 
 /** Une ligne de preuve de Fitch : formule, profondeur, règle, références. */
 export type LignePreuve = [string, number, RegleDN, ...Ref[]];
@@ -41,7 +44,13 @@ export type Bloc =
   /** Des cartes côte à côte (à la place d'un tableau). */
   | { b: "cartes"; items: { titre: string; t: string }[] }
   /** La fiche d'un connecteur : glyphe, noms, lectures, table, expressions françaises. */
-  | { b: "connecteur"; op: string; nom: string; lectures: string[]; f: string; expressions?: string[]; note?: string };
+  | { b: "connecteur"; op: string; nom: string; lectures: string[]; f: string; expressions?: string[]; note?: string }
+  /** Une structure du premier ordre dessinée : domaine, constantes, extensions des prédicats, fonctions. */
+  | { b: "structure"; structure: StructureSaisie; titre?: string; legende?: string }
+  /** Une structure et des formules : on en choisit une, on voit sa valeur et pourquoi. */
+  | { b: "evaluateur-po"; structure: StructureSaisie; formules: string[]; l?: LangageId; legende?: string }
+  /** Les liaisons d'une formule : on touche un quantificateur, les variables qu'il lie s'éclairent. */
+  | { b: "liaisons"; f: string; l?: LangageId; legende?: string };
 
 export type Section = { id: string; titre: string; blocs: Bloc[] };
 
@@ -68,7 +77,7 @@ export type Exercice = Base &
     | { type: "formaliser"; phrase: string; dictionnaire: Record<string, string>; attendue: string }
     | { type: "reecrire"; formule: string; connecteurs: string[]; forme?: "fnc" | "fnd" | "fnn" }
     | { type: "principal"; formule: string }
-    | { type: "deduction"; premisses: string[]; conclusion: string; derivees?: boolean; intuitionniste?: boolean; solution: LignePreuve[] }
+    | { type: "deduction"; premisses: string[]; conclusion: string; derivees?: boolean; intuitionniste?: boolean; interdites?: RegleDN[]; solution: LignePreuve[] }
     | { type: "refutation"; formules: string[] }
     | { type: "sequent"; s: string }
     | { type: "resolution"; formules: string[] }
@@ -78,6 +87,19 @@ export type Exercice = Base &
     | { type: "qcm"; question: string; options: { t: string; juste?: boolean; pourquoi: string }[]; plusieurs?: boolean }
     | { type: "vraifaux"; affirmation: string; juste: boolean; pourquoi: string }
     | { type: "nombre"; question: string; reponse: number; pourquoi: string }
+    /** Premier ordre : la formule est-elle vraie dans cette structure ? (clé calculée) */
+    | { type: "modele"; structure: StructureSaisie; formule: string; assignation?: Record<string, string> }
+    /** Construire une structure où les formules `vraies` sont vraies et les `fausses` fausses (un contre-modèle, un modèle). */
+    | { type: "contremodele"; vraies: string[]; fausses: string[]; tailleMax?: number }
+    /** Toucher les occurrences libres des variables. */
+    | { type: "libres"; formule: string }
+    /** Écrire φ[t/x], le résultat de la substitution de t à x. */
+    | { type: "substitution"; formule: string; variable: string; terme: string }
+    /** Unifier deux termes ou deux formules atomiques (ou dire qu'elles ne s'unifient pas). */
+    | { type: "unifier"; a: string; b: string }
+    /** Mettre sous forme prénexe, ou sous forme de Skolem. */
+    | { type: "prenexe"; formule: string }
+    | { type: "skolem"; formule: string }
   );
 
 export type TypeExercice = Exercice["type"];

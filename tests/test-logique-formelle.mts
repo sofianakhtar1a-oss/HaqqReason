@@ -125,7 +125,7 @@ refuse("∀a Fa", "po", "constante");
 refuse("∀X Xa", "po", "second ordre");
 refuse("a", "po", "terme");
 lit("∀X(Xa → Xb)", "∀X(Xa → Xb)", "so");
-lit("E!a → ∃x x = a", "E!a → ∃x x = a", "libre");
+lit("E!a → ∃x x = a", "E!a → ∃x(x = a)", "libre");
 
 // Modales et autres langages.
 lit("□p → p", "□p → p", "modale");

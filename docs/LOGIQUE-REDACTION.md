@@ -41,6 +41,10 @@ export const nomDuChapitre: Chapitre = { id, titre, resume, notions, sections, e
 
 - `$…$` est une formule, écrite dans le langage du chapitre (elle sera dessinée en couleurs). Elle doit se lire :
   une formule mal écrite fait échouer la vérification. Pour un schéma, emploie les lettres grecques $φ$, $ψ$, $χ$.
+- `$…$` accepte aussi un **énoncé du métalangage** fait de formules et des symboles := ≝ ≡ ≢ ⊨ ⊭ ⊢ ⊬ ∴ ∪ ∩ ∅ … , ; { }
+  Γ Δ Σ Θ Λ (avec indices et primes : Γ₀, Δ') : `$Γ ⊨ φ$`, `$φ ≡ ψ$`, `${p, q} ⊨ r$`, `$Γ ∪ {¬φ}$`. Et le **glyphe seul** d'un connecteur ou d'un
+  opérateur, dans sa couleur : « le connecteur `$∧$` », « l'ensemble `${¬, ∧}$` ». Préfère ces formes au texte
+  brut : la typographie et les couleurs restent les mêmes dans tout l'espace.
 - `**…**` pour le gras (le terme défini, l'idée clé), `*…*` pour l'italique.
 - Les guillemets français « … » avec espaces insécables implicites ; les deux-points précédés d'une espace.
 - Ne mets pas de `$` dans un texte sauf pour une formule.
@@ -56,13 +60,26 @@ chaque sous-formule), `evaluateur` (on change les valeurs et on voit le calcul),
 `tableau` (un arbre de réfutation construit par le moteur), `sequent` (une preuve en calcul des séquents construite
 par le moteur, écrite « p ∧ q ⊢ q ∧ p »), `cartes`, `connecteur` (la fiche d'un connecteur).
 
+Pour le premier ordre, trois blocs de plus : `structure` (une structure dessinée : `{ domaine: ["1", "2", "3"],
+constantes: { a: "1" }, predicats: { F: ["1", "2"], R: [["1", "2"], ["2", "3"]] }, fonctions: { f: { "1": "2", "2": "3",
+"3": "3" } } }` — un prédicat à une place se donne par la liste de ses éléments, à deux places par la liste de ses
+couples ; une fonction par sa table, arguments joints par « , »), `evaluateur-po` (une structure et plusieurs formules :
+on en choisit une, on voit sa valeur, élément par élément, et pourquoi) et `liaisons` (une formule : on touche un
+quantificateur, les occurrences qu'il lie s'éclairent ; on touche une variable, on voit qui la lie).
+
 Les règles de la déduction naturelle (pour `preuve` et les exercices `deduction`) : `hyp` (prémisse au niveau 0,
 hypothèse en retrait), `reit`, `etI`, `etE`, `ouI`, `ouE` (une ligne puis deux sous-preuves `{ de, a }`), `impI`
 (une sous-preuve), `impE`, `eqI` (deux sous-preuves), `eqE`, `nonI` (sous-preuve qui finit par ⊥), `nonE` (donne ⊥),
 `botE`, `raa` (sous-preuve qui suppose ¬φ et finit par ⊥, donne φ), `nonnonE`, `te` ; dérivées (si `derivees: true`) :
 `mt`, `sd`, `sh`, `nonnonI`, `dm`, `contrap`, `impdef`, `dilemme` ; premier ordre : `toutE`, `toutI`, `existeI`,
 `existeE` (une ligne puis une sous-preuve), `egalI`, `egalE`. Les références sont des numéros de ligne (à partir de 1)
-ou `{ de: 3, a: 5 }` pour une sous-preuve.
+ou `{ de: 3, a: 5 }` pour une sous-preuve. Au premier ordre (`l: "po"`) : `toutE` (cite la ligne ∀x φ ; donne φ(t)),
+`toutI` (cite la ligne φ(a) ; donne ∀x φ(x), à condition que a n'apparaisse ni dans la conclusion ∀x φ(x), ni dans une
+prémisse ou une hypothèse encore ouverte), `existeI` (cite φ(t) ; donne ∃x φ(x), x pouvant ne remplacer qu'une partie
+des occurrences de t), `existeE` (cite la ligne ∃x φ, puis la sous-preuve qui suppose φ(a) avec a nouveau et finit par
+ψ ; donne ψ, si a n'apparaît ni dans ∃x φ, ni dans ψ, ni dans une prémisse ou hypothèse ouverte), `egalI` (t = t, sans
+référence), `egalE` (cite s = t et φ(s), dans n'importe quel ordre ; donne φ(t), en remplaçant une partie ou toutes les
+occurrences). Les noms quelconques et les témoins sont des **constantes** (a, b, c…).
 
 ### Les exercices
 
@@ -88,6 +105,31 @@ Chaque exercice : `id` unique dans le chapitre, `niveau` (1 à 5), `notions` (id
 - `complet` (`connecteurs` parmi ¬ ∧ ∨ → ↔ ⊕ ↑ ↓ ⊤ ⊥) ; `polonaise` (`formule`, `sens` « vers » ou « depuis ») ;
 - `qcm` (`question`, `options` avec `juste` et une explication `pourquoi` pour **chaque** option, `plusieurs`) ;
 - `vraifaux` (`affirmation`, `juste`, `pourquoi`) ; `nombre` (`question`, `reponse`, `pourquoi`).
+
+Au premier ordre (`l: "po"` ou chapitre en `po`) :
+
+- `validite` et `equivalence` marchent aussi : si l'argument n'est pas valide (ou si les formules ne sont pas
+  équivalentes), l'élève construit un **contre-modèle** dans un éditeur de structures ; la clé est calculée par le
+  moteur (recherche de contre-modèles et méthode des arbres) ;
+- `modele` (`structure`, `formule`, `assignation` facultative pour les variables libres) — la formule est-elle vraie
+  dans la structure ? Clé calculée, explication pas à pas ;
+- `contremodele` (`vraies`, `fausses`, `tailleMax` facultatif, 4 par défaut) — construire une structure où les
+  formules de `vraies` sont vraies et celles de `fausses` fausses (un modèle, un contre-modèle, une structure qui
+  sépare) ; le test vérifie qu'une solution existe ;
+- `libres` (`formule`) — toucher les occurrences libres ;
+- `substitution` (`formule`, `variable`, `terme`) — écrire φ[t/x] ; la capture est diagnostiquée ;
+- `unifier` (`a`, `b` : deux termes ou deux formules atomiques) — donner un unificateur le plus général
+  (« x ↦ f(a), y ↦ b ») ou dire qu'il n'y en a pas ;
+- `prenexe` et `skolem` (`formule`) — toute forme prénexe équivalente est acceptée ; pour Skolem (formule close),
+  les noms des symboles neufs sont libres.
+- `formaliser` : le dictionnaire donne les prédicats (« F » : « x est un fou », « R » : « x aime y ») et les
+  constantes ; toute formule équivalente est acceptée et les erreurs typiques (∀ avec ∧, ∃ avec →, ordre des
+  quantificateurs, portée) sont diagnostiquées.
+
+Les types `table`, `evaluer`, `statut`, `reecrire`, `complet`, `polonaise` et `resolution` sont propositionnels.
+
+Pour `deduction`, `interdites` (liste de règles) interdit des règles précises dans un exercice : « démontre le
+tiers exclu sans TE » s'écrit avec `interdites: ["te"]`, et le moteur refuse alors la règle.
 
 Facultatifs : `consigne`, `indice`, `explication`, `l` (un autre langage que celui du chapitre).
 

@@ -20,7 +20,7 @@ const CLASSIQUES: RegleDN[] = ["raa", "nonnonE", "te"];
 const DERIVEES: RegleDN[] = ["mt", "sd", "sh", "nonnonI", "dm", "contrap", "impdef", "dilemme"];
 const QUANTIF: RegleDN[] = ["toutE", "toutI", "existeI", "existeE", "egalI", "egalE"];
 
-export type ReglagesPreuve = { l: LangageId; derivees: boolean; intuitionniste: boolean };
+export type ReglagesPreuve = { l: LangageId; derivees: boolean; intuitionniste: boolean; interdites?: RegleDN[] };
 
 export function EditeurPreuve({
   premisses,
@@ -49,8 +49,8 @@ export function EditeurPreuve({
   const [ouverte, setOuverte] = useState<number | null>(null);
 
   const verdict = useMemo(
-    () => jugerPreuve(lignes, premisses.map((p) => lire(p, l)), lire(conclusion, l), { langage: l, derivees: reglages.derivees, intuitionniste: reglages.intuitionniste }),
-    [lignes, premisses, conclusion, l, reglages.derivees, reglages.intuitionniste],
+    () => jugerPreuve(lignes, premisses.map((p) => lire(p, l)), lire(conclusion, l), { langage: l, derivees: reglages.derivees, intuitionniste: reglages.intuitionniste, interdites: reglages.interdites }),
+    [lignes, premisses, conclusion, l, reglages.derivees, reglages.intuitionniste, reglages.interdites],
   );
 
   const regles = useMemo(() => {
@@ -58,7 +58,7 @@ export function EditeurPreuve({
     if (!reglages.intuitionniste) r.push(...CLASSIQUES);
     if (reglages.derivees) r.push(...DERIVEES);
     if (["po", "so", "libre", "modale-po"].includes(l)) r.push(...QUANTIF);
-    return r;
+    return r.filter((x) => !reglages.interdites?.includes(x));
   }, [reglages, l]);
 
   // Les sous-preuves fermées (pour citer une sous-preuve en touchant son hypothèse).
@@ -108,7 +108,7 @@ export function EditeurPreuve({
     const suivantes = [...lignes, nouvelle];
     setLignes(suivantes);
     setBrouillon({ formule: "", regle: null, refs: [], profondeur: nouvelle.profondeur });
-    const v = jugerPreuve(suivantes, premisses.map((p) => lire(p, l)), lire(conclusion, l), { langage: l, derivees: reglages.derivees, intuitionniste: reglages.intuitionniste });
+    const v = jugerPreuve(suivantes, premisses.map((p) => lire(p, l)), lire(conclusion, l), { langage: l, derivees: reglages.derivees, intuitionniste: reglages.intuitionniste, interdites: reglages.interdites });
     onVerdict?.(v, suivantes);
   };
 
