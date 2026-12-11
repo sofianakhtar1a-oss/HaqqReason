@@ -1,0 +1,111 @@
+/*
+ * La forme du contenu de l'espace « Logique » : des logiques, des chapitres, des cours en blocs, des exercices.
+ * Le contenu est écrit en TypeScript (vérifié à la compilation) ; les tests vérifient en plus que chaque formule
+ * se lit, que chaque clé d'exercice est juste (le moteur la recalcule) et que chaque notion du cours a ses
+ * exercices.
+ *
+ * Dans les textes : $…$ est une formule (lue dans le langage du chapitre), **…** du gras, *…* de l'italique.
+ */
+import type { RegleDN, Ref } from "../preuves/deduction-naturelle";
+import type { LangageId } from "../syntaxe/langages";
+
+/** Une ligne de preuve de Fitch : formule, profondeur, règle, références. */
+export type LignePreuve = [string, number, RegleDN, ...Ref[]];
+
+export type Bloc =
+  | { b: "p"; t: string }
+  | { b: "h"; t: string }
+  | { b: "def"; titre?: string; t: string | string[] }
+  | { b: "ex"; titre?: string; t: string | string[] }
+  | { b: "piege"; titre?: string; t: string | string[] }
+  | { b: "retenir"; titre?: string; t: string | string[] }
+  | { b: "thm"; nom?: string; t: string; preuve?: string | string[] }
+  | { b: "rem"; t: string }
+  | { b: "histoire"; titre?: string; t: string | string[] }
+  | { b: "liste"; items: string[]; num?: boolean }
+  | { b: "formule"; f: string; l?: LangageId; legende?: string }
+  /** Un argument : les prémisses l'une sous l'autre, un trait, puis la conclusion (∴). */
+  | { b: "argument"; premisses: string[]; conclusion: string; l?: LangageId; legende?: string }
+  /** Une table de vérité qu'on explore (une ligne à la fois). */
+  | { b: "table"; f: string[]; l?: LangageId; colonnes?: "toutes" | "finales"; legende?: string }
+  /** On change la valeur des variables et on voit la formule se calculer. */
+  | { b: "evaluateur"; f: string; l?: LangageId }
+  /** L'arbre de la formule. */
+  | { b: "arbre"; f: string; l?: LangageId }
+  /** Une preuve de déduction naturelle montrée (vérifiée par le moteur). */
+  | { b: "preuve"; premisses: string[]; conclusion: string; lignes: LignePreuve[]; l?: LangageId; derivees?: boolean; legende?: string }
+  /** Un arbre de réfutation construit par le moteur. */
+  | { b: "tableau"; formules: string[]; l?: LangageId; legende?: string }
+  /** Une preuve en calcul des séquents construite par le moteur. */
+  | { b: "sequent"; s: string; legende?: string }
+  /** Des cartes côte à côte (à la place d'un tableau). */
+  | { b: "cartes"; items: { titre: string; t: string }[] }
+  /** La fiche d'un connecteur : glyphe, noms, lectures, table, expressions françaises. */
+  | { b: "connecteur"; op: string; nom: string; lectures: string[]; f: string; expressions?: string[]; note?: string };
+
+export type Section = { id: string; titre: string; blocs: Bloc[] };
+
+type Base = {
+  id: string;
+  /** 1 (très facile) à 5 (difficile). */
+  niveau: 1 | 2 | 3 | 4 | 5;
+  /** Les notions du chapitre que l'exercice fait travailler. */
+  notions: string[];
+  consigne?: string;
+  indice?: string;
+  /** Une explication montrée après la réponse (en plus de celle que le moteur produit). */
+  explication?: string;
+  l?: LangageId;
+};
+
+export type Exercice = Base &
+  (
+    | { type: "table"; formules: string[]; colonnes?: "toutes" | "finales" }
+    | { type: "evaluer"; formule: string; valuation: Record<string, boolean> }
+    | { type: "statut"; formule: string }
+    | { type: "validite"; premisses: string[]; conclusion: string }
+    | { type: "equivalence"; a: string; b: string }
+    | { type: "formaliser"; phrase: string; dictionnaire: Record<string, string>; attendue: string }
+    | { type: "reecrire"; formule: string; connecteurs: string[]; forme?: "fnc" | "fnd" | "fnn" }
+    | { type: "principal"; formule: string }
+    | { type: "deduction"; premisses: string[]; conclusion: string; derivees?: boolean; intuitionniste?: boolean; solution: LignePreuve[] }
+    | { type: "refutation"; formules: string[] }
+    | { type: "sequent"; s: string }
+    | { type: "resolution"; formules: string[] }
+    | { type: "hilbert"; systeme: string; but: string; solution: { formule: string; justif: string }[] }
+    | { type: "complet"; connecteurs: string[] }
+    | { type: "polonaise"; formule: string; sens: "vers" | "depuis" }
+    | { type: "qcm"; question: string; options: { t: string; juste?: boolean; pourquoi: string }[]; plusieurs?: boolean }
+    | { type: "vraifaux"; affirmation: string; juste: boolean; pourquoi: string }
+    | { type: "nombre"; question: string; reponse: number; pourquoi: string }
+  );
+
+export type TypeExercice = Exercice["type"];
+
+export type Chapitre = {
+  id: string;
+  titre: string;
+  /** Une phrase : de quoi parle le chapitre. */
+  resume: string;
+  /** Les notions du chapitre (la liste de couverture : chacune a au moins un exercice). */
+  notions: { id: string; nom: string }[];
+  sections: Section[];
+  exercices: Exercice[];
+};
+
+export type FamilleLogique = "classiques" | "tradition" | "modales" | "non-classiques" | "fondements";
+
+export type Logique = {
+  id: string;
+  titre: string;
+  /** Une phrase sous le titre. */
+  accroche: string;
+  /** Le symbole qui la représente sur sa carte. */
+  glyphe: string;
+  famille: FamilleLogique;
+  langage: LangageId;
+  /** Les chapitres (les entêtes ; le contenu se charge à part). */
+  chapitres: { id: string; titre: string; resume: string; exercices: number }[];
+  /** Publiée (visible) ou en préparation. */
+  publiee: boolean;
+};

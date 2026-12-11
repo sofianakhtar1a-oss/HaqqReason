@@ -1086,3 +1086,8 @@ main:has(.carte-choix[data-accent="safran"]:hover, .carte-choix[data-accent="saf
 main:has(.carte-choix[data-accent="carmin"]:hover, .carte-choix[data-accent="carmin"]:focus-visible) .halo[data-accent="carmin"] {
   opacity: 1;
 }
+
+/* La Logique : sa porte colore aussi la salle. */
+main:has(.carte-choix[data-accent="pourpre"]:hover, .carte-choix[data-accent="pourpre"]:focus-visible) .halo[data-accent="pourpre"] {
+  opacity: 1;
+}

@@ -9,7 +9,7 @@ export type Acces = "libre" | "premium" | "limite";
 export type Periode = "jour" | "semaine" | "mois" | "total";
 export type Regle = { acces: Acces; limite: number; periode: Periode };
 
-export type ModulePremium = "truchement" | "alambic" | "calame" | "portulan" | "ecorche" | "bibliotheque" | "islam";
+export type ModulePremium = "truchement" | "alambic" | "calame" | "portulan" | "ecorche" | "logique" | "bibliotheque" | "islam";
 /** Tout le module gratuit, tout le module réservé, ou réglé partie par partie. */
 export type ModeModule = "libre" | "premium" | "parties";
 
@@ -38,6 +38,7 @@ export const MODULES_PREMIUM: DefModulePremium[] = [
   { id: "calame", nom: "Le Calame", adresse: "/ecrire", resume: "Écrire, mettre en page et exporter ses documents." },
   { id: "portulan", nom: "Le Portulan", adresse: "/monde", resume: "La géographie du monde en jouant." },
   { id: "ecorche", nom: "L'Écorché", adresse: "/corps", resume: "L'anatomie du corps humain en trois dimensions." },
+  { id: "logique", nom: "Logique", adresse: "/logique", resume: "La logique formelle : cours et exercices corrigés." },
   { id: "bibliotheque", nom: "La bibliothèque", adresse: "/explorer", resume: "Les articles d'apologétique." },
   { id: "islam", nom: "Islam authentique", adresse: "/islam", resume: "Les vidéos et leurs fiches." },
 ];
@@ -100,6 +101,10 @@ export const FONCTIONS: DefFonction[] = [
   { id: "ecorche.explorer", module: "ecorche", nom: "Explorer le corps en trois dimensions", unite: u("visite", "visites"), defaut: LIBRE, verrou: "appareil" },
   { id: "ecorche.jeux", module: "ecorche", nom: "Les jeux pour apprendre", unite: u("partie", "parties"), defaut: L(3, "jour"), verrou: "appareil" },
   { id: "ecorche.fiches", module: "ecorche", nom: "Les fiches détaillées", unite: u("fiche", "fiches"), distinct: true, defaut: L(5, "jour"), verrou: "appareil" },
+
+  // La Logique
+  { id: "logique.cours", module: "logique", nom: "Lire les cours", unite: u("chapitre", "chapitres"), distinct: true, defaut: LIBRE, verrou: "appareil" },
+  { id: "logique.exercices", module: "logique", nom: "Les exercices corrigés", unite: u("exercice", "exercices"), distinct: true, defaut: LIBRE, verrou: "appareil" },
 
   // La bibliothèque et Islam authentique : ouvertes, comme avant, sauf si le créateur en décide autrement.
   { id: "bibliotheque.articles", module: "bibliotheque", nom: "Lire les articles", unite: u("article", "articles"), distinct: true, defaut: LIBRE, verrou: "serveur" },

@@ -22,7 +22,7 @@ import { useEffect, useSyncExternalStore } from "react";
 
 const CLE = "haqqreason-accueil";
 /** Les espaces qui ont leur propre porte (tout le reste appartient à la bibliothèque). */
-const ESPACES_FERMES = ["/ecrire", "/alambic", "/langues", "/monde", "/corps"];
+const ESPACES_FERMES = ["/ecrire", "/alambic", "/langues", "/monde", "/corps", "/logique"];
 const EVENEMENT = "haqqreason:acces";
 
 function lire(): boolean {

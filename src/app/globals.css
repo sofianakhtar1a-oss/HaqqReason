@@ -6466,3 +6466,20 @@ html[data-vue="utilisateur"] {
 [data-accent="carmin"] {
   --accent: var(--carmin);
 }
+
+/* =====================================================================
+   La Logique : la pourpre, huitième couleur du site — l'encre des
+   diplômes et des décrets.
+   ===================================================================== */
+:root,
+[data-theme="dark"] {
+  --pourpre: #f08bd2;
+  --sur-pourpre: #2b0721;
+}
+[data-theme="light"] {
+  --pourpre: #8e1f6d;
+  --sur-pourpre: #ffffff;
+}
+[data-accent="pourpre"] {
+  --accent: var(--pourpre);
+}

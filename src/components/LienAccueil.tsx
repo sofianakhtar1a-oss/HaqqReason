@@ -15,6 +15,7 @@ const PORTES: Record<string, { titre: string; sur: string; accent: string }> = {
   "/langues": { titre: "Le Polyglotte", sur: "Apprendre les langues", accent: "azur" },
   "/monde": { titre: "Le Portulan", sur: "Apprendre la géographie", accent: "safran" },
   "/corps": { titre: "L'Écorché", sur: "Apprendre l'anatomie", accent: "carmin" },
+  "/logique": { titre: "Logique", sur: "Apprendre à raisonner", accent: "pourpre" },
 };
 
 /** Lien « accueil » cloisonné : voir lib/client/acces.ts. */

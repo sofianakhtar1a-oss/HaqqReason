@@ -12,8 +12,8 @@
 import { THEMES } from "@/lib/langues/themes/index";
 import type { Entree, Niveau, Theme } from "@/lib/langues/types";
 
-export type ModuleId = "entree" | "accueil" | "calame" | "alambic" | "langues" | "monde" | "corps";
-export const IDS_MODULES: ModuleId[] = ["entree", "accueil", "calame", "alambic", "langues", "monde", "corps"];
+export type ModuleId = "entree" | "accueil" | "calame" | "alambic" | "langues" | "monde" | "corps" | "logique";
+export const IDS_MODULES: ModuleId[] = ["entree", "accueil", "calame", "alambic", "langues", "monde", "corps", "logique"];
 
 export type Champ = { cle: string; libelle: string; defaut: string; long?: boolean; aide?: string; nombre?: { min: number; max: number } };
 export type Section = { titre: string; champs: Champ[] };
@@ -33,7 +33,7 @@ export type DefModule = {
   nom: string;
   description: string;
   adresse: string;
-  accent: "or" | "emeraude" | "amethyste" | "azur" | "safran" | "carmin";
+  accent: "or" | "emeraude" | "amethyste" | "azur" | "safran" | "carmin" | "pourpre";
   sections: Section[];
   listes: DefListe[];
   vocabulaire?: boolean;
@@ -75,8 +75,8 @@ const ACCUEIL: DefModule = {
       titre: "En-tête de la page",
       champs: [
         { cle: "titre", libelle: "Titre", defaut: "Par où veux-tu commencer ?" },
-        { cle: "intro", libelle: "Introduction", defaut: "Sept espaces : écrire, transformer tes fichiers, apprendre une langue, parcourir le monde, découvrir le corps humain, lire, et comprendre l'islam en vidéo. Tu passes de l'un à l'autre quand tu veux.", long: true },
-        { cle: "meta.description", libelle: "Description pour Google", defaut: "Sept espaces : Le Calame pour écrire, L'Alambic pour convertir ses fichiers, Le Polyglotte pour apprendre les langues (l'anglais et l'arabe), Le Portulan pour apprendre la géographie, L'Écorché pour apprendre l'anatomie, la bibliothèque des preuves de la véracité de l'islam, et L'Islam authentique en vidéos.", long: true },
+        { cle: "intro", libelle: "Introduction", defaut: "Huit espaces : écrire, transformer tes fichiers, apprendre une langue, parcourir le monde, découvrir le corps humain, apprendre à raisonner, lire, et comprendre l'islam en vidéo. Tu passes de l'un à l'autre quand tu veux.", long: true },
+        { cle: "meta.description", libelle: "Description pour Google", defaut: "Huit espaces : Le Calame pour écrire, L'Alambic pour convertir ses fichiers, Le Polyglotte pour apprendre les langues (l'anglais et l'arabe), Le Portulan pour apprendre la géographie, L'Écorché pour apprendre l'anatomie, la Logique pour apprendre à raisonner, la bibliothèque des preuves de la véracité de l'islam, et L'Islam authentique en vidéos.", long: true },
       ],
     },
   ],
@@ -136,6 +136,15 @@ const ACCUEIL: DefModule = {
             soustitre: "Apprendre l'anatomie",
             marque: "Disséquer",
             texte: "Le corps humain en 3D, sans peau, à faire tourner à 360° : les os, les muscles, les tendons et les artères, couche par couche. Des planches de plus en plus fines, des questions variées, des fiches mémoire et des jeux.",
+          },
+        },
+        {
+          id: "logique",
+          valeurs: {
+            titre: "Logique",
+            soustitre: "Apprendre à raisonner",
+            marque: "Raisonner",
+            texte: "La logique formelle, une logique après l'autre : de la logique propositionnelle aux prédicats, aux syllogismes, aux logiques modales et non classiques. Des cours complets, des exercices corrigés pas à pas et un clavier fait pour écrire les formules.",
           },
         },
         {
@@ -513,6 +522,50 @@ const CORPS: DefModule = {
   listes: [],
 };
 
+const LOGIQUE: DefModule = {
+  id: "logique",
+  nom: "Logique",
+  description: "L'espace pour apprendre la logique formelle : ses textes de présentation.",
+  adresse: "/logique",
+  accent: "pourpre",
+  sections: [
+    {
+      titre: "Présentation",
+      champs: [
+        { cle: "meta.titre", libelle: "Titre de l'onglet du navigateur", defaut: "Logique, apprendre à raisonner" },
+        {
+          cle: "meta.description",
+          libelle: "Description pour Google",
+          defaut: "La logique formelle en cours complets et en exercices corrigés pas à pas : logique propositionnelle, prédicats, syllogistique, logiques modales, temporelles, épistémiques, intuitionniste, floue et bien d'autres.",
+          long: true,
+        },
+        { cle: "tete.titre", libelle: "Nom dans la barre du haut", defaut: "Logique" },
+        { cle: "tete.sous", libelle: "Pastille de la barre du haut", defaut: "Raisonner juste" },
+      ],
+    },
+    {
+      titre: "Accueil de l'espace",
+      champs: [
+        { cle: "accueil.titre", libelle: "Titre", defaut: "Apprendre à raisonner juste" },
+        {
+          cle: "accueil.chapo",
+          libelle: "Introduction",
+          defaut: "La logique étudie ce qui fait qu'un raisonnement est valide : quand la conclusion découle vraiment des prémisses, quelles qu'elles soient. On l'apprend ici comme une langue, avec ses symboles, sa grammaire et beaucoup d'exercices.",
+          long: true,
+        },
+        { cle: "formelle.titre", libelle: "Titre de la logique formelle", defaut: "Logique formelle" },
+        {
+          cle: "formelle.chapo",
+          libelle: "Introduction de la logique formelle",
+          defaut: "Chaque logique a son langage, ses règles et ses méthodes. Commence par la logique propositionnelle : toutes les autres s'appuient sur elle.",
+          long: true,
+        },
+      ],
+    },
+  ],
+  listes: [],
+};
+
 /** La toute première page du site (« / ») : la phrase sous « HaqqReason » et le texte sous le trait doré. */
 const ENTREE: DefModule = {
   id: "entree",
@@ -548,7 +601,7 @@ const ENTREE: DefModule = {
   ],
 };
 
-export const MODULES: Record<ModuleId, DefModule> = { entree: ENTREE, accueil: ACCUEIL, calame: CALAME, alambic: ALAMBIC, langues: LANGUES, monde: MONDE, corps: CORPS };
+export const MODULES: Record<ModuleId, DefModule> = { entree: ENTREE, accueil: ACCUEIL, calame: CALAME, alambic: ALAMBIC, langues: LANGUES, monde: MONDE, corps: CORPS, logique: LOGIQUE };
 export const estModule = (id: string): id is ModuleId => (IDS_MODULES as string[]).includes(id);
 
 export const ICONES_DISPONIBLES = ["Users", "Plane", "Briefcase", "Sun", "UtensilsCrossed", "HeartPulse", "House", "Smile", "CloudSun", "GraduationCap", "Building2", "Trees", "BookOpen", "Moon", "Star", "Globe", "Music", "Car", "ShoppingBag", "Dumbbell", "Landmark", "Laptop", "Leaf", "Heart", "Clapperboard", "Coffee", "Cpu", "Factory", "Hammer", "Lightbulb", "MapPin", "Newspaper", "Plug", "ShieldCheck", "Sparkles", "Sprout", "Tent", "Trophy", "UserRound", "Vote", "Wallet", "Zap", "PersonStanding", "Shirt", "PawPrint", "Scale", "TrendingUp", "Brain", "Clock", "Puzzle", "Quote", "Link2", "Activity", "Palette", "Feather", "Blocks", "Shapes", "Gauge", "Gem"];

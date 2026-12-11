@@ -25,6 +25,7 @@ import { leconsLocales, rangerLecon, type Resultat } from "@/lib/regles/progress
 import * as reglesSuivi from "@/lib/regles/suivi";
 import * as monde from "@/lib/monde/progression";
 import * as corps from "@/lib/corps/progression";
+import * as logique from "@/lib/logique-formelle/progression";
 
 export type Adaptateur = {
   /** Tout ce que l'appareil possède déjà (pour le premier envoi), avec sa date si on la connaît. */
@@ -142,6 +143,16 @@ const ecorche: Adaptateur = {
   // Le meilleur des deux appareils ; si celui-ci avait mieux, il repart vers le compte.
   ecrire: async (c, v) => (corps.rangerValeur(c, v) ? "a-renvoyer" : undefined),
   effacer: async (c) => corps.effacerValeur(c),
+};
+
+/* ---------- La Logique ---------- */
+
+const espaceLogique: Adaptateur = {
+  cles: async () => logique.clesLocales(),
+  lire: async (c) => logique.valeurLocale(c),
+  // Le meilleur des deux appareils ; si celui-ci avait mieux, il repart vers le compte.
+  ecrire: async (c, v) => (logique.rangerValeur(c, v) ? "a-renvoyer" : undefined),
+  effacer: async (c) => logique.effacerValeur(c),
 };
 
 /* ---------- Le Truchement ---------- */
@@ -358,4 +369,5 @@ export const ADAPTATEURS: Record<NomMagasin, Adaptateur> = {
   reglages,
   monde: portulan,
   corps: ecorche,
+  logique: espaceLogique,
 };

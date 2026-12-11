@@ -25,6 +25,7 @@ export const MAGASINS = [
   "reglages",
   "monde",
   "corps",
+  "logique",
 ] as const;
 export type NomMagasin = (typeof MAGASINS)[number];
 

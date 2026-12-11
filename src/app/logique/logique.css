@@ -1,0 +1,1599 @@
+/* =====================================================================
+   La Logique : chaque connecteur a sa couleur, partout dans l'espace.
+   (La pourpre, couleur de l'espace, est définie dans globals.css.)
+   ===================================================================== */
+
+:root,
+[data-theme="dark"] {
+  /* Les connecteurs et les opérateurs. */
+  --lf-non: #ff8f85;
+  --lf-et: #7fb2ff;
+  --lf-ou: #6fdc9b;
+  --lf-imp: #ffb35c;
+  --lf-eq: #bfa0ff;
+  --lf-xor: #4fd6d0;
+  --lf-nand: #e2c463;
+  --lf-nor: #e0a78a;
+  --lf-const: #aeb8cc;
+  --lf-tout: #9da8ff;
+  --lf-existe: #ff94b9;
+  --lf-egal: #c8e57e;
+  --lf-boite: #dc93ff;
+  --lf-diamant: #ff8bd8;
+  --lf-suivant: #b8e463;
+  --lf-jusqua: #ffc861;
+  --lf-contrefactuel: #e8c0ff;
+  --lf-strict: #ffd29a;
+  --lf-fort: #4fd6d0;
+  --lf-annonce: #f6e27a;
+  --lf-programme: #7fdcff;
+  --lf-meta: #e9be6a;
+  --lf-agent: #b9bbd3;
+
+  --lf-papier: rgba(255, 255, 255, 0.04);
+  --lf-papier-fort: rgba(255, 255, 255, 0.075);
+  --lf-juste: #7ce0b9;
+  --lf-faux: #ff9a9a;
+}
+
+[data-theme="light"] {
+  --lf-non: #c42b22;
+  --lf-et: #1d4fd6;
+  --lf-ou: #137a3a;
+  --lf-imp: #a85203;
+  --lf-eq: #6b2bd4;
+  --lf-xor: #0d7069;
+  --lf-nand: #7d6100;
+  --lf-nor: #8f4416;
+  --lf-const: #4a566b;
+  --lf-tout: #3f3dc4;
+  --lf-existe: #b5174f;
+  --lf-egal: #4b7310;
+  --lf-boite: #8a2bd8;
+  --lf-diamant: #a8178f;
+  --lf-suivant: #4b7310;
+  --lf-jusqua: #8f5a00;
+  --lf-contrefactuel: #7123c4;
+  --lf-strict: #b0420b;
+  --lf-fort: #0d7069;
+  --lf-annonce: #7d6100;
+  --lf-programme: #0a5f93;
+  --lf-meta: #8a5e06;
+  --lf-agent: #4a5380;
+
+  --lf-papier: rgba(255, 255, 255, 0.6);
+  --lf-papier-fort: rgba(255, 255, 255, 0.88);
+  --lf-juste: #0a7355;
+  --lf-faux: #b3261e;
+}
+
+/* ---------- La coque de l'espace ---------- */
+
+.lf {
+  --accent: var(--pourpre);
+  --lf-mesure: 70ch;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.lf-tete {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.6rem clamp(0.75rem, 3vw, 1.5rem);
+  background: color-mix(in srgb, var(--fond) 82%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--trait);
+}
+.lf-tete-logo {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+.lf-tete-titre {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  text-decoration: none;
+  color: inherit;
+  min-width: 0;
+}
+.lf-tete-nom {
+  font-family: "Literata Variable", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.15rem;
+}
+.lf-tete-sous {
+  font-size: 0.78rem;
+  color: var(--encre-douce);
+}
+.lf-tete-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.lf-icone {
+  display: inline-grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 999px;
+  color: var(--encre);
+  background: transparent;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+.lf-icone:hover {
+  background: var(--surface);
+  border-color: var(--trait);
+}
+.lf-icone:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+[data-theme="dark"] .lf-theme-soleil,
+[data-theme="light"] .lf-theme-lune {
+  display: none;
+}
+
+.lf-corps {
+  flex: 1;
+  width: 100%;
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: clamp(1rem, 3vw, 2.25rem) clamp(0.9rem, 3vw, 2rem) 6rem;
+}
+
+.lf-fil {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  align-items: center;
+  font-size: 0.86rem;
+  color: var(--encre-douce);
+  margin-bottom: 1.25rem;
+}
+.lf-fil a {
+  color: inherit;
+  text-decoration: none;
+}
+.lf-fil a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+/* ---------- Typographie ---------- */
+
+.lf-titre {
+  font-family: "Literata Variable", Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(2rem, 5.5vw, 3.4rem);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.lf-chapo {
+  margin-top: 0.75rem;
+  max-width: 62ch;
+  font-size: 1.12rem;
+  color: var(--encre-douce);
+  text-wrap: pretty;
+}
+.lf-h2 {
+  font-family: "Literata Variable", Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(1.45rem, 3.2vw, 1.9rem);
+  line-height: 1.2;
+  margin: 2.75rem 0 1rem;
+  scroll-margin-top: 5rem;
+  text-wrap: balance;
+}
+.lf-h3 {
+  font-family: "Literata Variable", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.18rem;
+  margin: 1.75rem 0 0.6rem;
+}
+.lf-texte {
+  max-width: var(--lf-mesure);
+  text-wrap: pretty;
+}
+.lf-texte p,
+.lf-p {
+  margin: 0 0 0.95rem;
+}
+.lf-texte strong {
+  font-weight: 650;
+}
+
+/* ---------- Les formules ---------- */
+
+.lf-f {
+  font-family: "KaTeX_Main", "Cambria Math", "STIX Two Math", "Noto Sans Math", "Segoe UI Symbol", "DejaVu Sans", serif;
+  font-size: 1.08em;
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+.lf-f .lf-op {
+  font-weight: 500;
+}
+.lf-f .lf-forme {
+  /* □, ◇, ≠, ∉ : absents des polices de KaTeX, pris dans une même police système pour rester assortis. */
+  font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", "Noto Sans Math", "DejaVu Sans", "Apple Symbols", sans-serif;
+  font-size: 0.92em;
+}
+.lf-f .lf-lettre {
+  font-family: "KaTeX_Math", "Cambria Math", "Times New Roman", serif;
+  font-style: italic;
+}
+.lf-f .lf-mot {
+  font-family: "KaTeX_Main", "Cambria Math", serif;
+  font-style: italic;
+}
+.lf-f sub {
+  font-family: "KaTeX_Main", serif;
+  font-style: normal;
+  font-size: 0.7em;
+  line-height: 0;
+}
+.lf-f .lf-paren {
+  color: var(--encre-douce);
+}
+.lf-f [data-f="non"] {
+  color: var(--lf-non);
+}
+.lf-f [data-f="et"] {
+  color: var(--lf-et);
+}
+.lf-f [data-f="ou"] {
+  color: var(--lf-ou);
+}
+.lf-f [data-f="imp"] {
+  color: var(--lf-imp);
+}
+.lf-f [data-f="eq"] {
+  color: var(--lf-eq);
+}
+.lf-f [data-f="xor"] {
+  color: var(--lf-xor);
+}
+.lf-f [data-f="nand"] {
+  color: var(--lf-nand);
+}
+.lf-f [data-f="nor"] {
+  color: var(--lf-nor);
+}
+.lf-f [data-f="const"] {
+  color: var(--lf-const);
+}
+.lf-f [data-f="tout"] {
+  color: var(--lf-tout);
+}
+.lf-f [data-f="existe"] {
+  color: var(--lf-existe);
+}
+.lf-f [data-f="egal"] {
+  color: var(--lf-egal);
+}
+.lf-f [data-f="boite"] {
+  color: var(--lf-boite);
+}
+.lf-f [data-f="diamant"] {
+  color: var(--lf-diamant);
+}
+.lf-f [data-f="suivant"] {
+  color: var(--lf-suivant);
+}
+.lf-f [data-f="jusqua"] {
+  color: var(--lf-jusqua);
+}
+.lf-f [data-f="contrefactuel"] {
+  color: var(--lf-contrefactuel);
+}
+.lf-f [data-f="strict"] {
+  color: var(--lf-strict);
+}
+.lf-f [data-f="fort"] {
+  color: var(--lf-fort);
+}
+.lf-f [data-f="annonce"] {
+  color: var(--lf-annonce);
+}
+.lf-f [data-f="programme"] {
+  color: var(--lf-programme);
+}
+.lf-f [data-f="meta"] {
+  color: var(--lf-meta);
+}
+.lf-f [data-f="agent"] {
+  color: var(--lf-agent);
+}
+
+/* Une formule qu'on peut toucher : chaque connecteur montre sa portée. */
+.lf-f.est-interactive .lf-op {
+  cursor: pointer;
+  border-radius: 0.3em;
+  padding: 0 0.08em;
+}
+.lf-f.est-interactive .lf-op:hover,
+.lf-f.est-interactive .lf-op:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+}
+.lf-f .est-dans-portee {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  border-radius: 0.2em;
+}
+.lf-f .est-choisi {
+  background: color-mix(in srgb, currentColor 22%, transparent);
+  border-radius: 0.3em;
+}
+
+.lf-formule-bloc {
+  margin: 1.1rem 0 1.3rem;
+  padding: 0.9rem 1rem;
+  text-align: center;
+  font-size: 1.22rem;
+  overflow-x: auto;
+  border-radius: 1rem;
+  background: var(--lf-papier);
+  border: 1px solid var(--trait);
+}
+.lf-legende {
+  display: block;
+  margin-top: 0.45rem;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  color: var(--encre-douce);
+  white-space: normal;
+}
+
+/* ---------- Les encadrés ---------- */
+
+.lf-encadre {
+  position: relative;
+  max-width: var(--lf-mesure);
+  margin: 1.25rem 0 1.5rem;
+  padding: 1rem 1.15rem 0.95rem 1.25rem;
+  border-radius: 0.9rem;
+  background: var(--lf-papier);
+  border: 1px solid var(--trait);
+}
+.lf-encadre-tete {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.45rem;
+  font-weight: 650;
+  font-size: 0.98rem;
+}
+.lf-encadre-tete svg {
+  flex-shrink: 0;
+}
+.lf-encadre > :last-child,
+.lf-encadre p:last-child {
+  margin-bottom: 0;
+}
+.lf-encadre ul {
+  margin: 0.2rem 0 0;
+  padding-left: 1.15rem;
+  list-style: disc;
+}
+.lf-encadre li {
+  margin: 0.25rem 0;
+}
+
+/* Définition : le trait de la pourpre, comme un sceau. */
+.lf-def {
+  border-left: 4px solid var(--pourpre);
+}
+.lf-def .lf-encadre-tete {
+  color: var(--pourpre);
+}
+/* Exemple : en pointillé, on regarde faire. */
+.lf-ex {
+  border-style: dashed;
+  background: transparent;
+}
+.lf-ex .lf-encadre-tete {
+  color: var(--lf-et);
+}
+/* Piège : l'alerte, en rouge orangé. */
+.lf-piege {
+  border-left: 4px solid var(--lf-non);
+  background: color-mix(in srgb, var(--lf-non) 7%, transparent);
+}
+.lf-piege .lf-encadre-tete {
+  color: var(--lf-non);
+}
+/* À retenir : la bande d'or. */
+.lf-retenir {
+  border: 1px solid color-mix(in srgb, var(--or) 55%, transparent);
+  background: color-mix(in srgb, var(--or) 8%, transparent);
+}
+.lf-retenir .lf-encadre-tete {
+  color: var(--or);
+}
+.lf-retenir ul {
+  list-style: none;
+  padding-left: 0;
+}
+.lf-retenir li {
+  position: relative;
+  padding-left: 1.35rem;
+}
+.lf-retenir li::before {
+  content: "";
+  position: absolute;
+  left: 0.2rem;
+  top: 0.62em;
+  width: 0.48rem;
+  height: 0.48rem;
+  border-radius: 2px;
+  transform: rotate(45deg);
+  background: var(--or);
+}
+/* Théorème : encadré net, à l'ancienne. */
+.lf-thm {
+  border: 1.5px solid var(--encre-douce);
+  background: transparent;
+}
+.lf-thm .lf-encadre-tete {
+  font-family: "Literata Variable", Georgia, serif;
+}
+.lf-preuve {
+  margin-top: 0.6rem;
+  padding-top: 0.6rem;
+  border-top: 1px dashed var(--trait);
+  font-size: 0.97rem;
+}
+.lf-preuve-titre {
+  font-style: italic;
+  margin-right: 0.35rem;
+}
+/* Repère historique : en italique, sur papier ancien. */
+.lf-histoire {
+  font-family: "Literata Variable", Georgia, serif;
+  background: color-mix(in srgb, var(--or) 5%, transparent);
+  border: none;
+  border-left: 1px solid color-mix(in srgb, var(--or) 50%, transparent);
+  border-radius: 0 0.9rem 0.9rem 0;
+}
+.lf-histoire .lf-encadre-tete {
+  font-family: var(--font-sans);
+  color: var(--encre-douce);
+  font-weight: 600;
+}
+.lf-histoire p {
+  font-style: italic;
+}
+.lf-rem {
+  max-width: var(--lf-mesure);
+  margin: 0.9rem 0 1.1rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--trait);
+  color: var(--encre-douce);
+}
+
+.lf-liste {
+  max-width: var(--lf-mesure);
+  margin: 0 0 1rem;
+  padding-left: 1.3rem;
+}
+.lf-liste li {
+  margin: 0.3rem 0;
+}
+ul.lf-liste {
+  list-style: disc;
+}
+ol.lf-liste {
+  list-style: decimal;
+}
+
+.lf-cartes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.8rem;
+  margin: 1.1rem 0 1.4rem;
+}
+.lf-carte {
+  padding: 0.9rem 1rem;
+  border-radius: 0.9rem;
+  background: var(--lf-papier);
+  border: 1px solid var(--trait);
+}
+.lf-carte-titre {
+  font-weight: 650;
+  margin-bottom: 0.3rem;
+}
+
+/* ---------- La fiche d'un connecteur ---------- */
+
+.lf-connecteur {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.4rem 1.25rem;
+  align-items: start;
+  max-width: 52rem;
+  margin: 1.3rem 0 1.6rem;
+  padding: 1.1rem 1.2rem;
+  border-radius: 1.1rem;
+  background: var(--lf-papier);
+  border: 1px solid var(--trait);
+}
+.lf-connecteur-glyphe {
+  grid-row: span 2;
+  display: grid;
+  place-items: center;
+  width: 4.2rem;
+  height: 4.2rem;
+  border-radius: 1rem;
+  font-size: 2.3rem;
+  background: color-mix(in srgb, currentColor 12%, transparent);
+}
+.lf-connecteur-nom {
+  font-family: "Literata Variable", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+.lf-connecteur-lectures {
+  color: var(--encre-douce);
+}
+.lf-connecteur-corps {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  align-items: flex-start;
+  margin-top: 0.5rem;
+}
+.lf-connecteur-expressions {
+  flex: 1 1 16rem;
+}
+.lf-connecteur-expressions ul {
+  margin: 0.3rem 0 0;
+  padding-left: 1.1rem;
+  list-style: disc;
+}
+@media (max-width: 30rem) {
+  .lf-connecteur {
+    grid-template-columns: 1fr;
+  }
+  .lf-connecteur-glyphe {
+    grid-row: auto;
+  }
+}
+
+/* ---------- Tables de vérité ---------- */
+
+.lf-table-cadre {
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 1rem 0 1.3rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+}
+.lf-table {
+  border-collapse: collapse;
+  min-width: 100%;
+  font-variant-numeric: tabular-nums;
+}
+.lf-table th,
+.lf-table td {
+  padding: 0.45rem 0.8rem;
+  text-align: center;
+  white-space: nowrap;
+}
+.lf-table thead th {
+  border-bottom: 1px solid var(--trait);
+  font-weight: 500;
+  position: sticky;
+  top: 0;
+  background: var(--lf-papier-fort);
+}
+.lf-table .lf-sep {
+  border-left: 2px solid var(--trait);
+}
+.lf-table tbody tr {
+  border-top: 1px solid color-mix(in srgb, var(--trait) 55%, transparent);
+}
+.lf-table tbody tr.est-active {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+.lf-table tbody tr {
+  cursor: pointer;
+}
+.lf-v,
+.lf-faux-val {
+  font-weight: 650;
+}
+.lf-v {
+  color: var(--lf-juste);
+}
+.lf-faux-val {
+  color: var(--lf-faux);
+}
+.lf-table .est-finale {
+  background: color-mix(in srgb, var(--accent) 7%, transparent);
+}
+.lf-case {
+  min-width: 2.6rem;
+  min-height: 2.4rem;
+  border-radius: 0.55rem;
+  border: 1.5px solid var(--trait);
+  background: var(--surface);
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  color: var(--encre);
+}
+.lf-case[data-val="V"] {
+  color: var(--lf-juste);
+  border-color: color-mix(in srgb, var(--lf-juste) 55%, transparent);
+}
+.lf-case[data-val="F"] {
+  color: var(--lf-faux);
+  border-color: color-mix(in srgb, var(--lf-faux) 55%, transparent);
+}
+.lf-case.est-fausse {
+  outline: 2.5px solid var(--lf-faux);
+  outline-offset: 1px;
+}
+.lf-case:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ---------- L'évaluateur ---------- */
+
+.lf-evaluateur {
+  margin: 1.1rem 0 1.4rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+}
+.lf-interrupteurs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+}
+.lf-interrupteur {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  cursor: pointer;
+  font: inherit;
+  color: var(--encre);
+}
+.lf-interrupteur[aria-pressed="true"] {
+  border-color: color-mix(in srgb, var(--lf-juste) 60%, transparent);
+}
+.lf-interrupteur[aria-pressed="false"] {
+  border-color: color-mix(in srgb, var(--lf-faux) 60%, transparent);
+}
+.lf-pastille {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+.lf-pastille[data-val="V"] {
+  background: color-mix(in srgb, var(--lf-juste) 20%, transparent);
+  color: var(--lf-juste);
+}
+.lf-pastille[data-val="F"] {
+  background: color-mix(in srgb, var(--lf-faux) 20%, transparent);
+  color: var(--lf-faux);
+}
+.lf-calcul {
+  display: grid;
+  gap: 0.35rem;
+}
+.lf-calcul-ligne {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.3rem 0.5rem;
+  border-radius: 0.6rem;
+}
+.lf-calcul-ligne.est-finale {
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  font-size: 1.08rem;
+}
+
+/* ---------- L'arbre de la formule ---------- */
+
+.lf-arbre {
+  margin: 1rem 0 1.3rem;
+  overflow-x: auto;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+  padding: 0.5rem;
+}
+.lf-arbre svg {
+  display: block;
+  margin: 0 auto;
+}
+.lf-arbre text {
+  font-family: "KaTeX_Main", "Cambria Math", serif;
+  fill: var(--encre);
+}
+.lf-arbre .lf-arbre-trait {
+  stroke: var(--trait);
+  stroke-width: 1.5;
+}
+.lf-arbre .lf-arbre-noeud {
+  fill: var(--fond-haut);
+  stroke: var(--trait);
+}
+
+/* ---------- Les preuves ---------- */
+
+.lf-preuve-fitch {
+  margin: 1rem 0 1.3rem;
+  padding: 0.75rem 0.5rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+  overflow-x: auto;
+}
+.lf-ligne {
+  display: grid;
+  grid-template-columns: 2.2rem 1fr auto;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.35rem;
+  padding: 0 0.5rem;
+}
+.lf-ligne-num {
+  text-align: right;
+  color: var(--encre-douce);
+  font-variant-numeric: tabular-nums;
+}
+.lf-ligne-corps {
+  display: flex;
+  align-items: stretch;
+  min-height: 2.35rem;
+}
+.lf-barre {
+  width: 1.1rem;
+  flex-shrink: 0;
+  border-left: 2px solid color-mix(in srgb, var(--encre-douce) 70%, transparent);
+}
+.lf-barre.est-hypothese {
+  position: relative;
+}
+.lf-ligne-formule {
+  display: flex;
+  align-items: center;
+  padding-left: 0.4rem;
+}
+.lf-ligne.est-hypothese .lf-ligne-formule {
+  border-bottom: 1.5px solid color-mix(in srgb, var(--encre-douce) 70%, transparent);
+}
+.lf-ligne-justif {
+  font-family: "KaTeX_Main", "Cambria Math", serif;
+  color: var(--encre-douce);
+  white-space: nowrap;
+  font-size: 0.95rem;
+}
+.lf-ligne.est-fausse .lf-ligne-num {
+  color: var(--lf-faux);
+  font-weight: 700;
+}
+.lf-ligne.est-juste .lf-ligne-num {
+  color: var(--lf-juste);
+}
+
+/* ---------- Arbre de réfutation ---------- */
+
+.lf-tableau {
+  margin: 1rem 0 1.3rem;
+  padding: 0.9rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+  overflow-x: auto;
+}
+.lf-tableau-noeud {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.lf-tableau-formule {
+  padding: 0.18rem 0.55rem;
+  border-radius: 0.5rem;
+  white-space: nowrap;
+}
+.lf-tableau-formule.est-developpee {
+  opacity: 0.62;
+}
+.lf-tableau-formule.est-developpee::after {
+  content: " ✓";
+  font-size: 0.8em;
+  color: var(--encre-douce);
+}
+button.lf-tableau-formule {
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  cursor: pointer;
+  color: var(--encre);
+  font: inherit;
+}
+button.lf-tableau-formule:hover,
+button.lf-tableau-formule:focus-visible {
+  border-color: var(--accent);
+  outline: none;
+}
+.lf-tableau-branches {
+  display: flex;
+  gap: 1.25rem;
+  justify-content: center;
+  margin-top: 0.4rem;
+  padding-top: 0.5rem;
+  border-top: 1.5px solid var(--trait);
+}
+.lf-tableau-fin {
+  margin-top: 0.25rem;
+  font-weight: 700;
+}
+.lf-tableau-fin.est-fermee {
+  color: var(--lf-faux);
+}
+.lf-tableau-fin.est-ouverte {
+  color: var(--lf-juste);
+}
+.lf-tableau-lien {
+  width: 1.5px;
+  height: 0.55rem;
+  background: var(--trait);
+}
+
+/* ---------- Le champ de formule et le clavier ---------- */
+
+.lf-champ {
+  position: relative;
+}
+.lf-champ-saisie {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: 0.85rem;
+  border: 1.5px solid var(--trait);
+  background: var(--surface-forte);
+  color: var(--encre);
+  font-family: "KaTeX_Main", "Cambria Math", "Segoe UI Symbol", serif;
+  font-size: 1.12rem;
+}
+.lf-champ-saisie:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+.lf-champ.est-fausse .lf-champ-saisie {
+  border-color: var(--lf-faux);
+}
+.lf-champ-apercu {
+  margin-top: 0.4rem;
+  min-height: 1.6rem;
+  font-size: 0.95rem;
+  color: var(--encre-douce);
+}
+.lf-champ-erreur {
+  color: var(--lf-faux);
+}
+.lf-clavier {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-top: 0.55rem;
+  padding: 0.55rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier-fort);
+}
+.lf-clavier-onglets {
+  display: flex;
+  gap: 0.3rem;
+  overflow-x: auto;
+}
+.lf-clavier-onglet {
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--encre-douce);
+  font: inherit;
+  font-size: 0.86rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.lf-clavier-onglet[aria-selected="true"] {
+  color: var(--encre);
+  border-color: var(--trait);
+  background: var(--surface);
+}
+.lf-touches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(2.75rem, 1fr));
+  gap: 0.35rem;
+}
+.lf-touche {
+  min-height: 2.75rem;
+  border-radius: 0.65rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  font-family: "KaTeX_Main", "Cambria Math", "Segoe UI Symbol", serif;
+  font-size: 1.15rem;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+}
+.lf-touche:active {
+  transform: translateY(1px);
+  background: var(--surface-forte);
+}
+.lf-touche:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.lf-touche.est-action {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--encre-douce);
+}
+@media (prefers-reduced-motion: reduce) {
+  .lf-touche:active {
+    transform: none;
+  }
+}
+
+/* ---------- Les exercices ---------- */
+
+.lf-exercices {
+  margin-top: 3rem;
+}
+.lf-exo {
+  margin: 1rem 0;
+  border-radius: 1.2rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+  overflow: hidden;
+}
+.lf-exo-tete {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.85rem 1rem;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.lf-exo-tete:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+.lf-exo-num {
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-weight: 650;
+  border: 1.5px solid var(--trait);
+  color: var(--encre-douce);
+}
+.lf-exo.est-reussi .lf-exo-num {
+  border-color: color-mix(in srgb, var(--lf-juste) 70%, transparent);
+  background: color-mix(in srgb, var(--lf-juste) 16%, transparent);
+  color: var(--lf-juste);
+}
+.lf-exo-intitule {
+  flex: 1;
+  min-width: 0;
+}
+.lf-exo-niveau {
+  display: inline-flex;
+  gap: 2px;
+  flex-shrink: 0;
+}
+.lf-exo-niveau span {
+  width: 0.42rem;
+  height: 0.9rem;
+  border-radius: 2px;
+  background: var(--trait);
+}
+.lf-exo-niveau span.est-plein {
+  background: var(--accent);
+}
+.lf-exo-corps {
+  padding: 0 1rem 1.1rem;
+}
+.lf-exo-consigne {
+  margin-bottom: 0.85rem;
+}
+.lf-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+}
+.lf-bouton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.6rem;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.lf-bouton:hover {
+  border-color: color-mix(in srgb, var(--accent) 60%, var(--trait));
+}
+.lf-bouton:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.lf-bouton.est-principal {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--sur-pourpre);
+}
+.lf-bouton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.lf-choix {
+  display: grid;
+  gap: 0.5rem;
+}
+.lf-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: 0.8rem;
+  border: 1.5px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.lf-option[aria-pressed="true"],
+.lf-option[aria-checked="true"] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.lf-option.est-juste {
+  border-color: var(--lf-juste);
+}
+.lf-option.est-faux {
+  border-color: var(--lf-faux);
+}
+
+.lf-retour {
+  margin-top: 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 0.9rem;
+  border: 1px solid var(--trait);
+}
+.lf-retour.est-juste {
+  border-color: color-mix(in srgb, var(--lf-juste) 55%, transparent);
+  background: color-mix(in srgb, var(--lf-juste) 9%, transparent);
+}
+.lf-retour.est-faux {
+  border-color: color-mix(in srgb, var(--lf-faux) 55%, transparent);
+  background: color-mix(in srgb, var(--lf-faux) 8%, transparent);
+}
+.lf-retour-titre {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+}
+.lf-retour.est-juste .lf-retour-titre {
+  color: var(--lf-juste);
+}
+.lf-retour.est-faux .lf-retour-titre {
+  color: var(--lf-faux);
+}
+.lf-retour ul {
+  margin: 0.45rem 0 0;
+  padding-left: 1.15rem;
+  list-style: disc;
+}
+.lf-retour li {
+  margin: 0.3rem 0;
+}
+.lf-retour-attendu {
+  margin-top: 0.55rem;
+}
+.lf-points {
+  margin-left: auto;
+  font-size: 0.86rem;
+  color: var(--pourpre);
+  font-weight: 700;
+}
+
+/* ---------- Cartes de la carte des logiques et des chapitres ---------- */
+
+.lf-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+}
+.lf-tuile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 1.1rem 1.15rem 1rem;
+  border-radius: 1.25rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+a.lf-tuile:hover {
+  border-color: color-mix(in srgb, var(--accent) 65%, var(--trait));
+  transform: translateY(-2px);
+}
+a.lf-tuile:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .lf-tuile,
+  a.lf-tuile:hover {
+    transition: none;
+    transform: none;
+  }
+}
+.lf-tuile.est-en-preparation {
+  opacity: 0.62;
+}
+.lf-tuile-glyphe {
+  font-family: "KaTeX_Main", "Cambria Math", "Segoe UI Symbol", serif;
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--accent);
+  min-height: 2.2rem;
+}
+.lf-tuile-titre {
+  font-family: "Literata Variable", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+  line-height: 1.25;
+}
+.lf-tuile-texte {
+  color: var(--encre-douce);
+  font-size: 0.95rem;
+}
+.lf-tuile-pied {
+  margin-top: auto;
+  padding-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.86rem;
+  color: var(--encre-douce);
+}
+.lf-jauge {
+  flex: 1;
+  height: 0.35rem;
+  border-radius: 999px;
+  background: var(--trait);
+  overflow: hidden;
+}
+.lf-jauge > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--accent);
+}
+
+.lf-famille {
+  margin: 2.5rem 0 1rem;
+}
+.lf-famille-titre {
+  font-family: "Literata Variable", Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+.lf-famille-texte {
+  color: var(--encre-douce);
+  max-width: 62ch;
+  margin-top: 0.2rem;
+}
+
+.lf-chapitres {
+  display: grid;
+  gap: 0.6rem;
+  counter-reset: chapitre;
+}
+.lf-chapitre-lien {
+  display: grid;
+  grid-template-columns: 2.4rem 1fr auto;
+  gap: 0.9rem;
+  align-items: center;
+  padding: 0.85rem 1rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+  text-decoration: none;
+  color: inherit;
+}
+.lf-chapitre-lien:hover {
+  border-color: color-mix(in srgb, var(--accent) 60%, var(--trait));
+}
+.lf-chapitre-lien:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.lf-chapitre-num {
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 999px;
+  font-family: "Literata Variable", Georgia, serif;
+  font-weight: 600;
+  border: 1.5px solid var(--trait);
+}
+.lf-chapitre-lien.est-fini .lf-chapitre-num {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.lf-chapitre-titre {
+  font-weight: 650;
+}
+.lf-chapitre-resume {
+  font-size: 0.92rem;
+  color: var(--encre-douce);
+}
+.lf-chapitre-etat {
+  font-size: 0.85rem;
+  color: var(--encre-douce);
+  white-space: nowrap;
+}
+
+/* ---------- La page d'un chapitre ---------- */
+
+.lf-chapitre {
+  display: grid;
+  gap: 2rem;
+}
+@media (min-width: 64rem) {
+  .lf-chapitre {
+    grid-template-columns: minmax(0, 1fr) 15rem;
+    align-items: start;
+  }
+  .lf-sommaire {
+    position: sticky;
+    top: 5rem;
+    order: 2;
+  }
+}
+.lf-sommaire {
+  font-size: 0.9rem;
+}
+.lf-sommaire-titre {
+  font-weight: 650;
+  margin-bottom: 0.4rem;
+}
+.lf-sommaire ol {
+  display: grid;
+  gap: 0.2rem;
+  list-style: decimal;
+  padding-left: 1.2rem;
+}
+.lf-sommaire a {
+  color: var(--encre-douce);
+  text-decoration: none;
+}
+.lf-sommaire a:hover,
+.lf-sommaire a[aria-current="true"] {
+  color: var(--accent);
+}
+.lf-suite {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 3rem;
+}
+
+/* ---------- Divers ---------- */
+
+.lf-signe {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  border: 1px solid var(--trait);
+  color: var(--encre-douce);
+}
+.lf-visuellement-cache {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- L'éditeur de preuve ---------- */
+
+.lf-bouton-num {
+  border: 0;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+  border-radius: 0.4rem;
+  padding: 0.15rem 0.2rem;
+}
+.lf-bouton-num:hover,
+.lf-bouton-num:focus-visible {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  outline: none;
+}
+.lf-ligne-message {
+  margin: 0.1rem 0.5rem 0.4rem 3.2rem;
+  padding: 0.4rem 0.65rem;
+  border-radius: 0.6rem;
+  font-size: 0.92rem;
+  background: color-mix(in srgb, var(--lf-faux) 9%, transparent);
+  border: 1px solid color-mix(in srgb, var(--lf-faux) 40%, transparent);
+}
+.lf-nouvelle-ligne {
+  margin-top: 0.8rem;
+  padding: 0.85rem;
+  border-radius: 1rem;
+  border: 1px dashed color-mix(in srgb, var(--accent) 45%, var(--trait));
+}
+.lf-nouvelle-tete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+}
+.lf-regles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.7rem;
+}
+.lf-regle {
+  min-width: 2.9rem;
+  min-height: 2.4rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 0.6rem;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  font-family: "KaTeX_Main", "Cambria Math", "Segoe UI Symbol", serif;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.lf-regle[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+.lf-regle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+.lf-refs {
+  margin-top: 0.7rem;
+  display: grid;
+  gap: 0.5rem;
+}
+.lf-refs-cases {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+.lf-ref {
+  min-height: 2.3rem;
+  padding: 0.2rem 0.75rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  color: var(--encre);
+  font: inherit;
+  cursor: pointer;
+}
+.lf-ref.est-vide {
+  border-style: dashed;
+  background: transparent;
+  color: var(--encre-douce);
+}
+
+/* ---------- Les autres constructions interactives ---------- */
+
+.lf-valuation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.6rem 0;
+}
+.lf-clauses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.6rem 0;
+}
+.lf-clause {
+  min-height: 2.4rem;
+  padding: 0.2rem 0.75rem;
+  border-radius: 0.7rem;
+  border: 1.5px solid var(--trait);
+  background: var(--surface);
+  color: var(--encre);
+  font-family: "KaTeX_Main", "Cambria Math", "Segoe UI Symbol", serif;
+  cursor: pointer;
+}
+.lf-clause[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+.lf-clause.est-vide {
+  border-color: var(--lf-faux);
+  color: var(--lf-faux);
+  font-weight: 700;
+}
+.lf-dictionnaire {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0.5rem 0 0.8rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 0.8rem;
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+  border: 1px solid var(--trait);
+  font-size: 0.97rem;
+}
+.lf-phrase {
+  font-family: "Literata Variable", Georgia, serif;
+  font-size: 1.15rem;
+  margin: 0.2rem 0 0.6rem;
+}
+
+.lf-argument-corps {
+  display: inline-grid;
+  gap: 0.25rem;
+  text-align: left;
+}
+.lf-argument-conclusion {
+  margin-top: 0.15rem;
+  padding-top: 0.35rem;
+  border-top: 1.5px solid var(--encre-douce);
+}
+
+.lf-tete-nav {
+  display: flex;
+  gap: 0.25rem;
+  margin-left: 0.5rem;
+}
+.lf-tete-nav a {
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  color: var(--encre-douce);
+  text-decoration: none;
+  font-size: 0.93rem;
+  white-space: nowrap;
+}
+.lf-tete-nav a:hover,
+.lf-tete-nav a[aria-current="page"] {
+  color: var(--encre);
+  background: var(--surface);
+}
+.lf-score {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--trait);
+  font-variant-numeric: tabular-nums;
+}
+.lf-score-points {
+  font-weight: 700;
+  color: var(--accent);
+}
+.lf-score-unite {
+  font-size: 0.78rem;
+  color: var(--encre-douce);
+}
+.lf-score-serie {
+  font-size: 0.82rem;
+  color: var(--or);
+  font-weight: 600;
+}
+@media (max-width: 40rem) {
+  .lf-tete .logo-nom,
+  .lf-tete-nav {
+    display: none;
+  }
+  .lf-score-unite {
+    display: none;
+  }
+}
+
+/* ---------- L'accueil de l'espace ---------- */
+
+.lf-entree {
+  margin-top: 2rem;
+  max-width: 44rem;
+}
+.lf-tuile-entree {
+  padding: 1.5rem 1.5rem 1.25rem;
+  gap: 0.6rem;
+}
+.lf-entree-formule {
+  font-size: 1.6rem;
+  margin-bottom: 0.25rem;
+}
+.lf-bilan {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: 0.75rem;
+  margin-top: 2rem;
+  max-width: 44rem;
+}
+.lf-bilan > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.85rem 1rem;
+  border-radius: 1rem;
+  border: 1px solid var(--trait);
+  background: var(--lf-papier);
+}
+.lf-bilan-nombre {
+  font-family: "Literata Variable", Georgia, serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+.lf-bilan-texte {
+  font-size: 0.88rem;
+  color: var(--encre-douce);
+}

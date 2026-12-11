@@ -12,6 +12,7 @@ import {
   PersonStanding,
 } from "lucide-react";
 import { aAccesModules } from "@/lib/acces-modules";
+import { IconeLogique } from "@/components/logique-formelle/IconeLogique";
 import { EnTete } from "@/components/EnTete";
 import { Astrolabe } from "@/components/scene/Astrolabe";
 import { Ciel } from "@/components/scene/Ciel";
@@ -28,6 +29,7 @@ const ICONES = {
   langues: Languages,
   monde: Compass,
   corps: PersonStanding,
+  logique: IconeLogique,
   bibliotheque: BookOpen,
   islam: BookOpenText,
 } as const;
@@ -37,6 +39,7 @@ const LIENS = {
   langues: "/langues",
   monde: "/monde",
   corps: "/corps",
+  logique: "/logique",
   bibliotheque: "/explorer",
   islam: "/islam",
 } as const;
@@ -46,6 +49,7 @@ const ACCENTS = {
   langues: "azur",
   monde: "safran",
   corps: "carmin",
+  logique: "pourpre",
   bibliotheque: "emeraude",
   islam: "or",
 } as const;
@@ -93,6 +97,7 @@ export default async function PageUtilisateur({ searchParams }: Props) {
           <span className="halo" data-accent="azur" />
           <span className="halo" data-accent="safran" />
           <span className="halo" data-accent="carmin" />
+          <span className="halo" data-accent="pourpre" />
         </div>
         <h1 className="apparait text-4xl font-extrabold md:text-5xl">
           {resolu.textes.titre}

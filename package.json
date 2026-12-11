@@ -31,7 +31,8 @@
     "test:tajwid": "tsx tests/test-tajwid.mts",
     "test:coran": "tsx tests/test-coran.mts",
     "test:sons": "tsx tests/test-sons.mts",
-    "test:logique-formelle": "tsx tests/test-logique-formelle.mts"
+    "test:logique-formelle": "tsx tests/test-logique-formelle.mts",
+    "test:logique-contenu": "tsx tests/test-logique-contenu.mts"
   },
   "dependencies": {
     "@cantoo/pdf-lib": "^2.11.1",
