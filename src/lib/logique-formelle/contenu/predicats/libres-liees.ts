@@ -16,6 +16,7 @@ export const libresLiees: Chapitre = {
     { id: "libre-pour", nom: "Terme libre pour une variable" },
     { id: "capture", nom: "Capture de variable" },
     { id: "pieges", nom: "Pièges : variable libre et liée à la fois, ombre, quantificateur vide" },
+    { id: "signes-definition", nom: "Les signes ↦, := et ≝, et ≡_α" },
   ],
   sections: [
     {
@@ -211,6 +212,19 @@ export const libresLiees: Chapitre = {
           b: "def",
           titre: "α-équivalence",
           t: "Deux formules sont **α-équivalentes** quand l'une s'obtient de l'autre par une suite de renommages de variables liées. Elles ont la même structure et les mêmes variables libres, aux noms des variables liées près. On note parfois φ ≡_α ψ.",
+        },
+        {
+          b: "rem",
+          t: "Le signe ≡_α n'est pas l'équivalence logique ≡ : c'est une relation **purement syntaxique** (deux formules identiques aux noms des variables liées près). Deux formules α-équivalentes sont logiquement équivalentes, mais la réciproque est fausse : $Fx ∧ Gx$ et $Gx ∧ Fx$ sont logiquement équivalentes sans être α-équivalentes."
+        },
+        {
+          b: "def",
+          titre: "trois signes du métalangage qui servent à décrire : ↦, := et ≝",
+          t: [
+            "**↦** (« est envoyé sur ») décrit une fonction ou une substitution point par point : $x ↦ d$ dit que $x$ reçoit la valeur $d$, comme dans la fonction carré, $n ↦ n²$. Ne le confonds pas avec la flèche simple → : celle de l'implication relie des formules ; celle des types de fonctions (*f : ℕ → ℕ*) relie des ensembles de départ et d'arrivée, alors que ↦ décrit ce que devient un élément.",
+            "**:=** se lit « est défini comme » ou « reçoit la valeur » : il introduit une notation ou une valeur (comme l'affectation en programmation). Ne le confonds pas avec **=** : « $x := 3$ » est une décision, ni vraie ni fausse, tandis que « $x = 3$ » est une affirmation, vraie ou fausse. Le signe **≝** (ou ≜, ou « =def ») a le même emploi chez certains auteurs ; d'autres écrivent = ou ≡ dans une définition, ce qui prête à confusion avec l'égalité et l'équivalence logique : lis le contexte.",
+            "Ces signes sont du métalangage : ils ne figurent jamais dans une formule."
+          ]
         },
         {
           b: "ex",
@@ -540,6 +554,34 @@ export const libresLiees: Chapitre = {
       ],
     },
     {
+      id: "sy29",
+      niveau: 2,
+      notions: [
+        "signes-definition"
+      ],
+      type: "qcm",
+      question: "Quelle différence y a-t-il entre « $x := 3$ » et « $x = 3$ » ?",
+      options: [
+        {
+          t: "« $x := 3$ » est une décision (on donne la valeur 3 à $x$) ; « $x = 3$ » est une affirmation, vraie ou fausse.",
+          juste: true,
+          pourquoi: "Le signe := définit ou affecte ; le signe = affirme une égalité qui peut être fausse."
+        },
+        {
+          t: "Aucune : ce sont deux écritures de l'égalité.",
+          pourquoi: "Le deux-points change tout : := n'affirme rien, il introduit une valeur ou une notation."
+        },
+        {
+          t: "« $x = 3$ » est une décision et « $x := 3$ » une affirmation.",
+          pourquoi: "C'est l'inverse."
+        },
+        {
+          t: "« $x := 3$ » est une formule du premier ordre, « $x = 3$ » n'en est pas une.",
+          pourquoi: "Le signe = est la seule des deux écritures à pouvoir figurer dans une formule du premier ordre ; := appartient au métalangage."
+        }
+      ]
+    },
+    {
       id: "v16",
       niveau: 3,
       notions: ["libre", "liee"],
@@ -653,6 +695,28 @@ export const libresLiees: Chapitre = {
       a: "∀x(Fx → ∃y Rxy)",
       b: "∀y(Fy → ∃x Ryx)",
       consigne: "Ces deux formules sont-elles équivalentes ?",
+    },
+    {
+      id: "sy30",
+      niveau: 3,
+      notions: [
+        "signes-definition"
+      ],
+      type: "vraifaux",
+      affirmation: "Dans « $n ↦ n²$ », la flèche ↦ est le connecteur de l'implication.",
+      juste: false,
+      pourquoi: "↦ se lit « est envoyé sur » : il décrit la valeur que prend la fonction en $n$. L'implication s'écrit →, et relie deux formules, non deux termes."
+    },
+    {
+      id: "sy31",
+      niveau: 3,
+      notions: [
+        "signes-definition"
+      ],
+      type: "vraifaux",
+      affirmation: "Si deux formules sont logiquement équivalentes, elles sont α-équivalentes.",
+      juste: false,
+      pourquoi: "L'α-équivalence est syntaxique : même formule aux noms des variables liées près. Les formules $Fx ∧ Gx$ et $Gx ∧ Fx$ sont logiquement équivalentes, mais ne sont pas α-équivalentes (ce sont deux formules différentes). La réciproque est vraie."
     },
     {
       id: "v28",

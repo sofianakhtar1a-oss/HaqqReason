@@ -52,6 +52,7 @@ export const systemes: Chapitre = {
     { id: "denombrer", nom: "Dénombrer les modalités (14 dans S4, 6 dans S5)" },
     { id: "b-brouwer", nom: "Le système B et l'axiome de Brouwer" },
     { id: "extensions", nom: "Au-delà : S4.2, S4.3, Grz, GL" },
+    { id: "meme-boite", nom: "Un même □ dans K, T, S4, S5 : ce qui change est la relation et les axiomes" },
   ],
   sections: [
     {
@@ -61,6 +62,11 @@ export const systemes: Chapitre = {
         {
           b: "p",
           t: "Le chapitre « Axiomes et propriétés des cadres » a isolé cinq axiomes : T, D, B, 4, 5. Ajoutés à K, ils engendrent des **systèmes**. Chacun est la plus petite logique normale qui contient K et les axiomes choisis. Le nom d'un système s'écrit en juxtaposant K et les lettres de ses axiomes : **KD45** est K plus D, 4, 5 ; **K4** est K plus 4. Pour les plus célèbres, on garde des noms historiques : S4 et S5 viennent de C. I. Lewis (voir le chapitre « Des mégariques à Kripke »), B de Brouwer, T de Feys (1937) et M de von Wright (1951), qui désignent le même système.",
+        },
+        {
+          b: "rem",
+          titre: "un seul □ pour tous les systèmes",
+          t: "Le $□$ de K, de T, de S4 et de S5 est **le même symbole**, avec la même clause de vérité : $□φ$ est vraie en $w$ quand $φ$ est vraie en tous les mondes vus depuis $w$. Un système ne change pas le sens de $□$ : il change **ce qu'on a le droit d'affirmer** (les axiomes) et, côté sémantique, **la forme de la relation** $R$ (réflexive pour T, réflexive et transitive pour S4, d'équivalence pour S5). Ainsi $□p → p$ n'est pas démontrable dans K mais l'est dans T, non parce que $□$ « veut dire autre chose » dans T, mais parce que T ne considère que des cadres où chaque monde se voit lui-même."
         },
         {
           b: "p",
@@ -514,6 +520,17 @@ export const systemes: Chapitre = {
       pourquoi: "On passe de l'une à l'autre en substituant $¬p$ à $p$, en contraposant et en dualisant ($¬□◇¬p$ vaut $◇□p$).",
     },
     {
+      id: "c2-s01",
+      niveau: 2,
+      notions: [
+        "meme-boite"
+      ],
+      type: "vraifaux",
+      affirmation: "Dans S5, le symbole $□$ a une autre clause de vérité que dans K : il signifie « vrai dans tous les mondes » et non « vrai dans tous les mondes accessibles ».",
+      juste: false,
+      pourquoi: "La clause est la même partout : tous les mondes **accessibles**. Dans S5 la relation est une équivalence ; sur chaque classe d'équivalence, « tous les accessibles » revient à « tous les mondes de la classe ». Le sens de $□$ ne change pas, la forme de $R$ si."
+    },
+    {
       id: "s13",
       niveau: 3,
       notions: ["s5", "modalites"],
@@ -674,6 +691,34 @@ export const systemes: Chapitre = {
       fausses: [],
       systeme: "S5",
       consigne: "Construis un modèle d'équivalence et un monde où $p$ est possible, où $p → q$ est nécessaire, et où $q$ n'est pourtant pas nécessaire.",
+    },
+    {
+      id: "c2-s02",
+      niveau: 3,
+      notions: [
+        "meme-boite"
+      ],
+      type: "qcm",
+      question: "Pourquoi $□p → p$ est-elle valide dans T mais pas dans K ?",
+      options: [
+        {
+          t: "Parce que T ne considère que des cadres réflexifs : un monde se voit lui-même, donc ce qui est vrai partout l'est ici.",
+          juste: true,
+          pourquoi: "C'est la correspondance de T et de la réflexivité ; le $□$ n'a pas changé de sens."
+        },
+        {
+          t: "Parce que $□$ signifie « vrai ici » dans T.",
+          pourquoi: "Non : $□$ garde sa clause (tous les mondes vus) ; sinon T n'aurait pas $□(p → q) → (□p → □q)$ non plus, ce qu'il a."
+        },
+        {
+          t: "Parce que T ajoute une règle de nécessitation que K n'a pas.",
+          pourquoi: "K a déjà la nécessitation ; T ajoute l'axiome $□p → p$."
+        },
+        {
+          t: "Parce que K n'a pas de sémantique de Kripke.",
+          pourquoi: "K est la logique de tous les cadres de Kripke."
+        }
+      ]
     },
     {
       id: "s22",

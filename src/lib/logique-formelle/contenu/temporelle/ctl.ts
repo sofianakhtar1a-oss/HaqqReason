@@ -54,6 +54,7 @@ const brut: Chapitre = {
     { id: "complexite", nom: "Complexité et expressivité : bisimulation, μ-calcul" },
     { id: "traduction", nom: "Traduire du français vers la CTL" },
     { id: "pieges", nom: "Erreurs fréquentes en CTL" },
+    { id: "ae-homonymes", nom: "A et E de la CTL : quantificateurs de chemins, non propositions A, E ni ∀, ∃" },
   ],
   sections: [
     {
@@ -117,6 +118,11 @@ const brut: Chapitre = {
             "Les **formules CTL** sont : les propositions atomiques, $⊤$, $⊥$ ; $¬φ$, $φ ∧ ψ$, $φ ∨ ψ$, $φ → ψ$, $φ ↔ ψ$ ; et, pour $φ$ et $ψ$ des formules CTL, les huit formules $AX φ$, $EX φ$, $AF φ$, $EF φ$, $AG φ$, $EG φ$, $A[φ U ψ]$, $E[φ U ψ]$.",
             "Toutes les formules CTL sont des **formules d'état** : elles sont vraies ou fausses en un état. Un opérateur comme $F$ ou $G$ seul, sans quantificateur, n'est pas permis : *E F G p* n'est pas une formule CTL (elle relève de CTL∗). Cette restriction est ce qui rend l'algorithme d'étiquetage linéaire.",
           ],
+        },
+        {
+          b: "piege",
+          titre: "A et E : des chemins, pas des propositions ni des individus",
+          t: "Dans $AF φ$ ou $E[φ U ψ]$, **A** veut dire « sur tous les chemins issus de l'état » et **E** « sur au moins un chemin ». Ce ne sont ni les propositions **A** et **E** de la syllogistique (« Tout $S$ est $P$ », « Aucun $S$ n'est $P$ », voir « Les propositions » du manṭiq et « La syllogistique »), ni les quantificateurs $∀$ et $∃$ sur des individus, ni l'opérateur $E_G$ (« tout le monde sait ») de la logique épistémique, ni le **E!** (« existe ») de la logique libre. Un quantificateur de chemin n'a de sens que collé à un opérateur temporel ($X$, $F$, $G$, $U$) : le *A* seul n'est pas une formule."
         },
         {
           b: "cartes",
@@ -463,6 +469,34 @@ const exercices: Exercice[] = [
     formule: "AX p",
   },
   {
+    id: "c2-c01",
+    niveau: 1,
+    notions: [
+      "ae-homonymes"
+    ],
+    type: "qcm",
+    question: "Que veut dire le « A » de $AG p$ ?",
+    options: [
+      {
+        t: "« Sur tous les chemins issus de l'état courant. »",
+        juste: true,
+        pourquoi: "A et E quantifient sur les chemins de la structure ; $AG p$ : sur tout chemin, $p$ est toujours vraie."
+      },
+      {
+        t: "« Tous les $S$ sont $P$ », la proposition universelle affirmative d'Aristote.",
+        pourquoi: "Même lettre, autre logique : A est ici un quantificateur de chemins, non une proposition catégorique."
+      },
+      {
+        t: "« Pour tout individu $x$ » ($∀x$).",
+        pourquoi: "La CTL parle de chemins, pas d'individus : elle n'a pas de variables."
+      },
+      {
+        t: "« Après l'annonce », comme dans $[!φ]$.",
+        pourquoi: "Rien à voir : A n'est pas un opérateur d'annonce."
+      }
+    ]
+  },
+  {
     id: "ctl06",
     niveau: 2,
     notions: ["global", "semantique"],
@@ -485,6 +519,17 @@ const exercices: Exercice[] = [
     type: "ctl",
     structure: structureX,
     formule: "EF ¬p",
+  },
+  {
+    id: "c2-c02",
+    niveau: 2,
+    notions: [
+      "ae-homonymes"
+    ],
+    type: "vraifaux",
+    affirmation: "Écrire « *A p* » tout seul, sans $X$, $F$, $G$ ni $U$ derrière, est une formule CTL correcte.",
+    juste: false,
+    pourquoi: "En CTL, chaque quantificateur de chemin est immédiatement suivi d'un opérateur temporel ($AX$, $AF$, $AG$, $A[φ U ψ]$…). Le A seul n'est pas dans le langage."
   },
   {
     id: "ctl09",

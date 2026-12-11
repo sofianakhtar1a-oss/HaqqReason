@@ -294,7 +294,7 @@ export const stoiciens: Chapitre = {
           premisses: ["p", "q"],
           conclusion: "r",
           l: "prop",
-          legende: "Vu par la logique des propositions, Barbara (« Tout homme est mortel ; Socrate est un homme ; donc Socrate est mortel ») a pour forme p, q ⊢ r : c'est invalide, alors que le syllogisme est valide. L'intérieur des propositions compte.",
+          legende: "Vu par la logique des propositions, Barbara (« Tout homme est mortel ; Socrate est un homme ; donc Socrate est mortel ») a pour forme p, q ⊨ r : c'est invalide, alors que le syllogisme est valide. L'intérieur des propositions compte.",
         },
         {
           b: "p",

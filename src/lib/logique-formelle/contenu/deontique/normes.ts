@@ -34,6 +34,7 @@ export const normes: Chapitre = {
     { id: "vonwright", nom: "Von Wright (1951) et la logique déontique moderne" },
     { id: "descriptif", nom: "Norme et proposition normative, usage prescriptif et usage descriptif" },
     { id: "jorgensen", nom: "Le dilemme de Jørgensen (1937)" },
+    { id: "homonymes-deo", nom: "O, P, F : leurs autres sens (temps, syllogistique) et leur ressemblance avec □, ◇" },
   ],
   sections: [
     {
@@ -78,6 +79,14 @@ export const normes: Chapitre = {
             { titre: "Permis : $P p$", t: "« Il est permis que $p$ » : $p$ n'est pas interdit. On peut faire $p$ sans faute. Exemples : se promener, répondre à un courriel." },
             { titre: "Facultatif : $P p ∧ P ¬p$", t: "Ni obligatoire ni interdit : on est libre de faire $p$ comme de ne pas le faire. Exemples : choisir sa route, mettre une cravate (quand aucun règlement ne l'impose)." },
           ],
+        },
+        {
+          b: "piege",
+          titre: "O, P, F : des lettres qui servent ailleurs",
+          t: [
+            "Ces trois lettres sont celles de l'anglais (*obligatory*, *permitted*, *forbidden*), et le site s'en sert dans d'autres logiques avec d'autres sens. $P$ et $F$ sont, en logique du temps, « il a été le cas que » et « il sera le cas que » (voir « La logique des temps de Prior ») : $F p$ « il est interdit que $p$ » ici, « un jour $p$ » là-bas. $O$ est aussi la lettre de la proposition particulière négative de la syllogistique (« Quelque $S$ n'est pas $P$ ») et celle d'un coin du carré modal (« possible que non-$p$ », voir « Nécessaire, possible, contingent »). Enfin le $P$ de la permission n'est pas le *P_a* que Hintikka employait pour « possible pour $a$ » (voir « Savoir et croire »).",
+            "Autre ressemblance, de sens cette fois : $O p$ ressemble à *□p* et $P p$ à *◇p* (ce sont leurs analogues déontiques), mais $O p → p$ n'est pas valide alors que *□p → p* l'est en logique modale T : ce qui est obligatoire peut ne pas être fait. Les deux familles se rejoignent par l'axiome D ($O p → P p$), pas par T."
+          ]
         },
         {
           b: "p",
@@ -425,6 +434,17 @@ export const normes: Chapitre = {
       attendue: "P p ∧ P ¬p",
     },
     {
+      id: "c2-d01",
+      niveau: 1,
+      notions: [
+        "homonymes-deo"
+      ],
+      type: "vraifaux",
+      affirmation: "En logique déontique comme en logique du temps, $F p$ se lit « il sera le cas que $p$ ».",
+      juste: false,
+      pourquoi: "En logique du temps, $F p$ se lit « il sera le cas que $p$ ». En logique déontique, $F p$ se lit « il est interdit que $p$ » (de *forbidden*). Même lettre, deux opérateurs."
+    },
+    {
       id: "n08",
       niveau: 2,
       notions: ["langue"],
@@ -530,6 +550,34 @@ export const normes: Chapitre = {
       affirmation: "Selon von Wright, une prescription complète comporte, entre autres éléments, une autorité, un sujet et une sanction.",
       juste: true,
       pourquoi: "Il distingue dans une prescription son caractère, son contenu, sa condition d'application, son autorité, son sujet, son occasion, sa promulgation et sa sanction. La logique déontique standard n'en garde que le caractère et le contenu.",
+    },
+    {
+      id: "c2-d02",
+      niveau: 2,
+      notions: [
+        "homonymes-deo"
+      ],
+      type: "qcm",
+      question: "Pourquoi $O p → p$ n'est-elle pas valide en logique déontique alors que *□p → p* l'est en logique modale T ?",
+      options: [
+        {
+          t: "Parce que ce qui est obligatoire peut ne pas être fait : les mondes idéaux ne contiennent pas forcément le monde réel.",
+          juste: true,
+          pourquoi: "En logique déontique la relation relie le monde réel aux mondes idéaux, et n'est pas réflexive ; $O p → p$ échoue dès qu'une obligation est violée."
+        },
+        {
+          t: "Parce que $O$ n'est pas un opérateur modal.",
+          pourquoi: "C'en est un : il a la sémantique de Kripke d'un $□$ (avec la sérialité)."
+        },
+        {
+          t: "Parce que $O p → p$ est valide en T mais seulement faux en S5.",
+          pourquoi: "Elle n'est valide dans aucun des deux systèmes déontiques ; la comparaison avec T n'est pas déontique."
+        },
+        {
+          t: "Parce que $O$ et $□$ sont le même opérateur et que T n'est pas déontique.",
+          pourquoi: "$O$ est l'analogue déontique de $□$, mais son axiome est D (sérialité), pas T (réflexivité)."
+        }
+      ]
     },
     {
       id: "n18",
@@ -639,6 +687,34 @@ export const normes: Chapitre = {
         { t: "Aléthiques, temporelles, relevantes, intuitionnistes.", pourquoi: "Ces familles ne sont pas celles qu'il distingue." },
         { t: "Catégoriques, hypothétiques, disjonctives, apodictiques.", pourquoi: "Ce sont des types de jugements de la logique de Kant, non les familles de modalités de von Wright." },
       ],
+    },
+    {
+      id: "c2-d03",
+      niveau: 3,
+      notions: [
+        "homonymes-deo"
+      ],
+      type: "qcm",
+      question: "Dans ce chapitre, la lettre $O$ désigne l'obligation. Où la lettre O désigne-t-elle autre chose sur ce site ?",
+      options: [
+        {
+          t: "Dans le carré des oppositions de la syllogistique, la particulière négative « Quelque $S$ n'est pas $P$ ».",
+          juste: true,
+          pourquoi: "Les voyelles A, E, I, O viennent de la syllogistique médiévale, reprises pour le carré modal."
+        },
+        {
+          t: "En CTL, le quantificateur « il existe un chemin ».",
+          pourquoi: "C'est E, non O."
+        },
+        {
+          t: "En logique dynamique, l'opérateur de test.",
+          pourquoi: "Le test est noté *φ?*."
+        },
+        {
+          t: "Nulle part : O est propre à la déontique.",
+          pourquoi: "Il y a au moins une autre occurrence : la proposition O de la syllogistique."
+        }
+      ]
     },
     {
       id: "n29",

@@ -15,6 +15,10 @@ export const tarski: Chapitre = {
     { id: "cloture", nom: "Clôture sémantique et langues naturelles" },
     { id: "menteur-niveaux", nom: "Le Menteur et le Menteur renforcé dans la hiérarchie" },
     { id: "critiques", nom: "Critiques et usages : Kripke, contexte, déflationnisme, Davidson" },
+    {
+      "id": "signes-verite",
+      "nom": "Les signes de la vérité : ⌜φ⌝, V, T, λ et le biconditionnel de la phrase-T"
+    },
   ],
   sections: [
     {
@@ -117,6 +121,15 @@ export const tarski: Chapitre = {
       id: "indefinissable",
       titre: "Le théorème d'indéfinissabilité",
       blocs: [
+        {
+          "b": "def",
+          "titre": "⌜φ⌝ : le nom d'une phrase, et le prédicat V",
+          "t": [
+            "Pour parler **d'une phrase** dans le langage formel, on lui donne un **nom**. En français, on met des guillemets (« la neige est blanche »). En arithmétique, on emploie le **code de Gödel** de la phrase, un nombre, et son numéral. Ce nom s'écrit **⌜φ⌝** (coins de Quine ; on trouve aussi ⌈φ⌉ ou #φ). Ainsi *V(⌜φ⌝)* se lit « la phrase φ est vraie » : $V$ s'applique au *nom*, pas à la phrase.",
+            "À ne pas confondre : $φ$ (la phrase **utilisée**, qu'on asserte) et ⌜φ⌝ (la phrase **mentionnée**, dont on parle). La phrase-T *V(⌜φ⌝) ↔ φ* relie les deux par le biconditionnel : c'est l'équivalence de la convention T, qui n'est ni une égalité entre un nom et une phrase, ni une tautologie.",
+            "Le prédicat de vérité se note V (Vrai) chez Tarski dans ce chapitre, T au chapitre « Kripke et la vérité partielle » (et Tr ou True dans beaucoup de textes) : c'est le même rôle, dans des théories différentes. Enfin $λ$ est ici le **nom de la phrase du Menteur** ; il n'a rien à voir avec le λ de l'abstraction du λ-calcul, au chapitre « Preuves et programmes » de la logique intuitionniste."
+          ]
+        },
         {
           b: "thm",
           nom: "Indéfinissabilité de la vérité (Tarski, 1933)",
@@ -334,6 +347,34 @@ export const tarski: Chapitre = {
       ],
     },
     {
+      "id": "sv1",
+      "niveau": 2,
+      "notions": [
+        "signes-verite"
+      ],
+      "type": "qcm",
+      "question": "Dans la phrase-T V(⌜φ⌝) ↔ φ, que désigne ⌜φ⌝ ?",
+      "options": [
+        {
+          "t": "Un nom de la phrase φ (par exemple son code de Gödel)",
+          "juste": true,
+          "pourquoi": "V s'applique à des noms de phrases ; ⌜φ⌝ est le nom, φ la phrase elle-même, utilisée à droite du biconditionnel."
+        },
+        {
+          "t": "La phrase φ elle-même, dont on affirme la vérité",
+          "pourquoi": "C'est φ à droite du ↔, utilisée."
+        },
+        {
+          "t": "La négation de φ",
+          "pourquoi": "Les coins ne sont pas une négation."
+        },
+        {
+          "t": "La valeur de vérité de φ",
+          "pourquoi": "V est un prédicat ; ⌜φ⌝ est un nom, pas une valeur."
+        }
+      ]
+    },
+    {
       id: "k14", niveau: 3, notions: ["menteur-niveaux"], type: "qcm",
       question: "Dans la hiérarchie, la phrase « cette phrase n'est pas vraie₀ » est...",
       options: [
@@ -390,6 +431,17 @@ export const tarski: Chapitre = {
         { t: "Elle ne s'applique qu'aux nombres.", pourquoi: "Elle s'applique à toute phrase du langage-objet." },
         { t: "Elle est trop longue.", pourquoi: "Elle est courte." },
       ],
+    },
+    {
+      "id": "sv2",
+      "niveau": 3,
+      "notions": [
+        "signes-verite"
+      ],
+      "type": "vraifaux",
+      "affirmation": "V(φ) et V(⌜φ⌝) sont deux écritures équivalentes de « φ est vraie » : on peut omettre les coins.",
+      "juste": false,
+      "pourquoi": "V est un prédicat qui s'applique à des objets (les noms de phrases). V(φ) appliquerait V à la phrase elle-même, comme si elle était un objet : c'est la confusion entre usage et mention. Les coins forment le nom."
     },
     {
       id: "k21", niveau: 4, notions: ["indefinissable", "hierarchie"], type: "qcm",

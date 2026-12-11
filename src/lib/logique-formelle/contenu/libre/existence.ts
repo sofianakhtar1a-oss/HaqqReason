@@ -16,6 +16,10 @@ export const existence: Chapitre = {
     { id: "dn-libre", nom: "Un système de déduction naturelle libre" },
     { id: "classique", nom: "Retrouver la logique classique" },
     { id: "formaliser", nom: "Formaliser les énoncés d'existence" },
+    {
+      "id": "signes-existence",
+      "nom": "E!, ∃ et ∃! : trois façons de dire « il y a »"
+    },
   ],
   sections: [
     {
@@ -66,6 +70,31 @@ export const existence: Chapitre = {
             { titre: "Individuelle", t: "« Dieu existe », « Vulcain n'existe pas » : $E!dieu$, $¬E!vulcain$. Porte sur un terme singulier." },
             { titre: "Générale", t: "« Il existe des nombres premiers jumeaux », « les licornes n'existent pas » : un quantificateur $∃x$, éventuellement nié, sur un prédicat. Porte sur un concept." },
           ],
+        },
+        {
+          "b": "h",
+          "t": "E!, ∃ et ∃! : trois façons de dire « il y a »"
+        },
+        {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "E!a : l'individu existe",
+              "t": "S'applique à un **terme** : « Pégase existe », *E!pégase*. Vrai ou faux, même si a ne désigne rien."
+            },
+            {
+              "titre": "∃x Fx : il y a des F",
+              "t": "S'applique à un **prédicat** : « il y a au moins un cheval ailé ». Les variables parcourent les existants, donc ∃x Fx n'est vraie que si un existant est F. Avec le prédicat « x = a », on retrouve *∃x x = a*, c'est-à-dire E!a."
+            },
+            {
+              "titre": "∃!x Fx : il y a exactement un F",
+              "t": "Abréviation de *∃x(Fx ∧ ∀y(Fy → y = x))* : existence **et unicité**. Le point d'exclamation n'est pas celui de E! : ∃!x Fx porte sur un prédicat et compte les F ; E!a porte sur un terme. Le lien est celui de Lambert : *E!(ιx Fx)* équivaut à ∃!x Fx."
+            },
+            {
+              "titre": "Pourquoi ne pas tout confondre",
+              "t": "Confondre E! et ∃ conduit à croire que « Pégase existe » est la même chose que « il y a des chevaux ailés ». Confondre ∃ et ∃! conduit à croire qu'« il y a un F » entraîne « il y a un seul F ». Dans les deux cas, le raisonnement fait disparaître une distinction que la logique libre a justement besoin de garder."
+            }
+          ]
         },
         {
           b: "h",
@@ -567,6 +596,34 @@ export const existence: Chapitre = {
       attendue: "E!vulcain → Planète(vulcain)",
     },
     {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "signes-existence"
+      ],
+      "type": "qcm",
+      "question": "Parmi ces formules, laquelle dit que le terme a désigne un existant ?",
+      "options": [
+        {
+          "t": "E!a, ou de façon équivalente ∃x x = a",
+          "juste": true,
+          "pourquoi": "E! porte sur le terme a ; ∃x x = a dit qu'il y a quelque chose d'identique à a."
+        },
+        {
+          "t": "∃x Fx",
+          "pourquoi": "Elle dit qu'il y a des F ; elle ne parle pas du terme a."
+        },
+        {
+          "t": "∃!x Fx",
+          "pourquoi": "Elle compte les F."
+        },
+        {
+          "t": "∀x E!x",
+          "pourquoi": "Elle est valide : toute valeur d'une variable existe ; elle ne dit rien de a."
+        }
+      ]
+    },
+    {
       id: "e17",
       niveau: 3,
       notions: ["perdues", "inclusive"],
@@ -648,6 +705,28 @@ export const existence: Chapitre = {
         { t: "L'hypothèse $∃x E!x$.", pourquoi: "Cela ne dit rien de $a$ lui-même." },
         { t: "La prémisse $¬E!a$.", pourquoi: "Ce serait supposer que $a$ n'existe pas, ce qui interdit la généralisation sur les existants." },
       ],
+    },
+    {
+      "id": "sg2",
+      "niveau": 3,
+      "notions": [
+        "signes-existence"
+      ],
+      "type": "vraifaux",
+      "affirmation": "∃x Fx entraîne ∃!x Fx : s'il y a un F, il n'y en a qu'un.",
+      "juste": false,
+      "pourquoi": "∃x Fx dit qu'il y a au moins un F ; ∃!x Fx ajoute qu'il y en a au plus un. Il suffit de deux F distincts pour que la première soit vraie et la seconde fausse."
+    },
+    {
+      "id": "sg3",
+      "niveau": 3,
+      "notions": [
+        "signes-existence"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Avec le principe de Lambert, E!(ιx φ) équivaut à ∃!x φ : la description existe quand un, et un seul, existant vérifie φ.",
+      "juste": true,
+      "pourquoi": "C'est l'énoncé du théorème du chapitre « Les descriptions définies » : la description désigne un existant exactement quand φ a une instance unique."
     },
     {
       id: "e25",

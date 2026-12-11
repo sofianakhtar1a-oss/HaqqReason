@@ -58,7 +58,7 @@ export const pourquoi: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Une existence déduite", t: "« Léa est violoniste, donc quelqu'un est violoniste. » Valide, mais $P ⊢ Q$ ne l'est pas : la logique propositionnelle a deux lettres sans lien." },
+            { titre: "Une existence déduite", t: "« Léa est violoniste, donc quelqu'un est violoniste. » Valide, mais $P ⊨ Q$ ne l'est pas : la logique propositionnelle a deux lettres sans lien." },
             { titre: "Un ordre de quantificateurs", t: "« Un élève a lu tous les livres du programme, donc chaque livre du programme a été lu par un élève. » Valide ; la réciproque ne l'est pas : chaque livre peut avoir son lecteur sans qu'un seul élève les ait tous lus. Seul l'ordre de « tout » et de « quelqu'un » change." },
             { titre: "Une relation et ses composés", t: "« Tous les chevaux sont des animaux, donc toute tête de cheval est une tête d'animal. » Valide (exemple d'Augustus De Morgan, 1847), et hors de portée de la syllogistique d'Aristote comme de la logique propositionnelle." },
           ],

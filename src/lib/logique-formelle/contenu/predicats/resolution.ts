@@ -286,7 +286,7 @@ export const resolution: Chapitre = {
         {
           b: "def",
           titre: "pas de résolution et réfutation",
-          t: "Un **pas de résolution** est la formation d'une résolvante binaire de deux clauses ou de facteurs de ces clauses. Une **réfutation** de S est une suite de clauses dont chacune est dans S ou résulte des précédentes par un pas de résolution, et dont la dernière est □. On note S ⊢ □ l'existence d'une réfutation.",
+          t: "Un **pas de résolution** est la formation d'une résolvante binaire de deux clauses ou de facteurs de ces clauses. Une **réfutation** de S est une suite de clauses dont chacune est dans S ou résulte des précédentes par un pas de résolution, et dont la dernière est □. On note S ⊢ □ l'existence d'une réfutation (ce ⊢ n'a pas son sens habituel « φ se démontre » : S ⊢ □ dit que l'ensemble de clauses S se réfute par résolution).",
         },
         {
           b: "p",

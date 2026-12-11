@@ -45,6 +45,7 @@ export const semantique: Chapitre = {
     { id: "deux-variables", nom: "Le fragment à deux variables et la décidabilité" },
     { id: "modale", nom: "ALC est une logique modale (K multimodale)" },
     { id: "monde-ouvert-concept", nom: "Pas de nom unique, pas de clôture : plusieurs modèles pour un concept" },
+    { id: "signes-sub", nom: "⊑ face à ⊆ et →, ≡ face à ↔ et à l'équivalence des formules" },
   ],
   sections: [
     /* ------------------------------------------------------------------ */
@@ -129,6 +130,27 @@ export const semantique: Chapitre = {
           b: "piege",
           titre: "le symbole ⊑ n'est pas ≤, et ≡ n'est pas =",
           t: "*C ⊑ D* est une propriété de deux concepts, pas un connecteur qui fabrique un concept ; on n'écrit pas *Médecin ⊓ (Femme ⊑ Personne)*. Le symbole ≡ (équivalence de concepts) n'est pas non plus le ↔ de la logique propositionnelle : il affirme une inclusion mutuelle des extensions, dans toutes les interprétations. Ces symboles servent aux **axiomes** du chapitre « TBox et ABox ».",
+        },
+        {
+          b: "cartes",
+          items: [
+            {
+              titre: "C ⊑ D : au niveau des concepts",
+              t: "Une **assertion de subsomption** entre deux concepts : tout *C* est un *D*. C'est un axiome (si on l'impose) ou une question (si on la vérifie)."
+            },
+            {
+              titre: "Cᴵ ⊆ Dᴵ : au niveau des ensembles",
+              t: "Une inclusion d'ensembles d'individus **dans une interprétation donnée** *I*. *C ⊑ D* veut dire que cette inclusion vaut dans **toutes** les interprétations (ou dans toutes celles d'une TBox)."
+            },
+            {
+              titre: "∀x(C(x) → D(x)) : au niveau du premier ordre",
+              t: "La traduction standard : le même énoncé comme formule. Le *→* est ici l'implication matérielle entre deux phrases, et il n'a pas de sens entre deux concepts : on n'écrit pas *C → D*."
+            },
+            {
+              titre: "≡ : l'équivalence de concepts",
+              t: "*C ≡ D* est *C ⊑ D* et *D ⊑ C* : mêmes extensions. Ce n'est ni le *≡* de l'équivalence logique des formules propositionnelles, ni le *↔* ; en TBox, *A ≡ C* sert aussi à **définir** un nom (voir « TBox et ABox »)."
+            }
+          ]
         },
         {
           b: "thm",
@@ -582,6 +604,45 @@ export const semantique: Chapitre = {
       pourquoi: "Un rôle est interprété par une relation binaire, une partie de *Δ × Δ* ; un concept atomique, lui, par une partie de *Δ*.",
     },
     /* ---- niveau 3 ---- */
+    {
+      id: "c2-dl4",
+      niveau: 2,
+      notions: [
+        "signes-sub"
+      ],
+      type: "qcm",
+      question: "Quelle différence y a-t-il entre *C ⊑ D* et *Cᴵ ⊆ Dᴵ* ?",
+      options: [
+        {
+          t: "*Cᴵ ⊆ Dᴵ* vaut dans **une** interprétation *I* ; *C ⊑ D* veut dire que l'inclusion vaut dans toutes les interprétations.",
+          juste: true,
+          pourquoi: "La subsomption quantifie sur toutes les interprétations (ou sur les modèles de la TBox) ; l'inclusion d'ensembles est un fait dans une interprétation."
+        },
+        {
+          t: "Aucune : ce sont deux écritures du même énoncé.",
+          pourquoi: "Un concept peut être inclus dans un autre dans une interprétation sans l'être dans les autres : ce serait alors *Cᴵ ⊆ Dᴵ* sans *C ⊑ D*."
+        },
+        {
+          t: "*C ⊑ D* est l'implication matérielle entre *C* et *D*.",
+          pourquoi: "*C* et *D* sont des concepts, non des phrases : l'implication matérielle ne s'applique pas."
+        },
+        {
+          t: "*C ⊑ D* n'est vraie que si *C* et *D* sont des concepts atomiques.",
+          pourquoi: "*C* et *D* peuvent être complexes : *Femme ⊓ Médecin ⊑ Médecin*."
+        }
+      ]
+    },
+    {
+      id: "c2-dl5",
+      niveau: 2,
+      notions: [
+        "signes-sub"
+      ],
+      type: "vraifaux",
+      affirmation: "On peut écrire *Médecin → Personne* pour dire que tout médecin est une personne.",
+      juste: false,
+      pourquoi: "Le connecteur *→* relie des phrases. Entre deux concepts, il faut *Médecin ⊑ Personne*, qui se traduit en logique du premier ordre par *∀x(Médecin(x) → Personne(x))*."
+    },
     {
       id: "s19",
       niveau: 3,

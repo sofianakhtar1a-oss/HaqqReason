@@ -46,6 +46,10 @@ export const fusion: Chapitre = {
     { id: "nihilisme", nom: "Le nihilisme" },
     { id: "scq", nom: "La question spéciale de la composition ; composition restreinte" },
     { id: "vague", nom: "L'argument du flou contre la composition restreinte (vagueness)" },
+    {
+      "id": "signes-somme",
+      "nom": "+, ×, −, U et les autres notations de la somme (⊕, ⊔, σ) ; ne pas les confondre avec ∪, ∩, ⊕"
+    },
   ],
   sections: [
     {
@@ -130,6 +134,35 @@ export const fusion: Chapitre = {
             { titre: "Univers", t: "La fusion de tout (la condition est « être quelque chose »). Tout est partie de l'univers." },
             { titre: "Complément de $x$", t: "La fusion de tout ce qui est disjoint de $x$. Il existe si et seulement si $x$ n'est pas l'univers : $U$ n'a pas de complément (rien n'est disjoint de lui)." },
           ],
+        },
+        {
+          "b": "h",
+          "t": "+, ×, −, U : des notations qui ressemblent à d'autres"
+        },
+        {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "x + y : la somme, notée aussi ⊕ ou ⊔",
+              "t": "La fusion de x et de y. Selon les auteurs, on écrit x ⊕ y ou x ⊔ y (la borne supérieure d'un treillis) ; pour la fusion de tout ce qui vérifie une condition φ, certains emploient un opérateur σ (« sigma ») : σx φ(x). Même objet, autre graphie."
+            },
+            {
+              "titre": "x × y et x − y",
+              "t": "Le produit (aussi noté ⊓ ou ·) est la fusion des parties communes ; la différence est la fusion des parties de x disjointes de y. Ce × n'est pas la multiplication des nombres."
+            },
+            {
+              "titre": "U : l'univers, non ∪",
+              "t": "U est **un objet** : la fusion de tout. L'union d'ensembles ∪ est une opération sur des ensembles qui en fabrique un autre. Dire que U = a ∪ b n'a donc pas de sens, alors que a + b peut valoir U."
+            },
+            {
+              "titre": "+ n'est pas l'addition",
+              "t": "En méréologie, a + a = a (la fusion est idempotente) et a + b = b quand a est une partie de b ; l'addition de nombres, elle, compte (a + a = 2a). Il n'y a pas de « deux fois a » : ce serait une chose avec plus de parties que a."
+            },
+            {
+              "titre": "⊕ ailleurs",
+              "t": "Le ⊕ de la méréologie (somme) n'est ni le ou exclusif de la logique propositionnelle (vrai seulement quand un seul membre l'est), ni la disjonction forte de Łukasiewicz ou la t-conorme de la logique floue (⊕ = min(1, a + b) ou la somme probabiliste), ni la disjonction « additive » de la logique linéaire. Le contexte, un objet ou une formule, dit lequel est en jeu."
+            }
+          ]
         },
         {
           b: "thm",
@@ -252,10 +285,77 @@ export const fusion: Chapitre = {
       { t: "La fusion est leur plus grande partie commune.", pourquoi: "Même confusion." },
     ] },
     { id: "f02", niveau: 2, notions: ["fusion-def"], type: "formaliser", phrase: "z est une fusion de a et de b : a et b sont parties de z, et toute partie de z chevauche a ou b.", dictionnaire: { P: "x est une partie de y", a: "la chose a", b: "la chose b", z: "la chose z" }, attendue: `P(a, z) ∧ P(b, z) ∧ ∀v(P(v, z) → (${O("v", "a")} ∨ ${O("v", "b")}))` },
+    {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "signes-somme"
+      ],
+      "type": "qcm",
+      "question": "Dans une méréologie extensionnelle, que vaut a + a ?",
+      "options": [
+        {
+          "t": "a : la fusion de a avec lui-même est a",
+          "juste": true,
+          "pourquoi": "La fusion est idempotente : un tout n'est pas « deux fois » ses parties."
+        },
+        {
+          "t": "2a, comme pour les nombres",
+          "pourquoi": "La méréologie ne compte pas : le + n'est pas l'addition."
+        },
+        {
+          "t": "L'ensemble {a}",
+          "pourquoi": "Une fusion est un objet, non un ensemble."
+        },
+        {
+          "t": "Elle n'existe pas",
+          "pourquoi": "La fusion de a et de a existe : c'est a."
+        }
+      ]
+    },
     { id: "f03", niveau: 3, notions: ["fusion-def"], type: "formaliser", phrase: "Tout ce qui chevauche z chevauche a ou b, et réciproquement (la définition de Goodman).", dictionnaire: { P: "x est une partie de y", a: "la chose a", b: "la chose b", z: "la chose z" }, attendue: `∀y(${O("y", "z")} ↔ (${O("y", "a")} ∨ ${O("y", "b")}))` },
     { id: "f04", niveau: 2, notions: ["fusion-def", "gem"], type: "modele", structure: sept, formule: `∃z(P(a, z) ∧ P(b, z) ∧ ∀v(P(v, z) → (${O("v", "a")} ∨ ${O("v", "b")})))`, consigne: "Dans les sept parties non vides de {a, b, c}, a et b ont-ils une fusion ?" },
     { id: "f05", niveau: 3, notions: ["borne", "fusion-def"], type: "modele", structure: quatre, formule: `∃z(P(a, z) ∧ P(b, z) ∧ ∀v(P(v, z) → (${O("v", "a")} ∨ ${O("v", "b")})))`, consigne: "Dans ce modèle à quatre éléments (trois atomes et leur réunion), a et b ont-ils une fusion ?" },
     { id: "f06", niveau: 3, notions: ["borne"], type: "modele", structure: quatre, formule: "∃z(P(a, z) ∧ P(b, z) ∧ ∀v(P(a, v) ∧ P(b, v) → P(z, v)))", consigne: "Dans le même modèle, a et b ont-ils une plus petite borne supérieure ?" },
+    {
+      "id": "sg2",
+      "niveau": 3,
+      "notions": [
+        "signes-somme"
+      ],
+      "type": "vraifaux",
+      "affirmation": "U, l'univers de la méréologie, est l'union ∪ de tous les ensembles.",
+      "juste": false,
+      "pourquoi": "U est un objet : la fusion de tout. ∪ est une opération entre ensembles, qui n'est pas l'objet-univers."
+    },
+    {
+      "id": "sg3",
+      "niveau": 3,
+      "notions": [
+        "signes-somme"
+      ],
+      "type": "qcm",
+      "question": "Le signe ⊕ désigne ici la somme de deux objets. Quel autre sens a ⊕ dans le site ?",
+      "options": [
+        {
+          "t": "Le ou exclusif en logique propositionnelle, ou la disjonction forte de Łukasiewicz",
+          "juste": true,
+          "pourquoi": "Le même signe désigne ailleurs une opération entre valeurs de vérité ou entre formules."
+        },
+        {
+          "t": "Une relation de partie",
+          "pourquoi": "La partie se note P (ou ≤) ; ⊕ est une opération."
+        },
+        {
+          "t": "La négation",
+          "pourquoi": "La négation est ¬."
+        },
+        {
+          "t": "Rien d'autre : ⊕ n'est utilisé que pour la somme",
+          "pourquoi": "Il a au moins deux autres emplois logiques."
+        }
+      ]
+    },
     { id: "f07", niveau: 4, notions: ["borne"], type: "vraifaux", affirmation: "Dans EM, toute plus petite borne supérieure d'une condition est une fusion de cette condition.", juste: false, pourquoi: "Dans le modèle à trois atomes $a, b, c$ et leur réunion $abc$, $abc$ est la plus petite borne supérieure de $a$ et $b$, mais $c$ est une partie de $abc$ qui ne chevauche ni $a$ ni $b$." },
     { id: "f08", niveau: 4, notions: ["borne"], type: "vraifaux", affirmation: "Dans EM, toute fusion d'une condition en est la plus petite borne supérieure.", juste: true, pourquoi: "Si $z$ est une fusion et $v$ une borne supérieure avec $¬P(z, v)$, SSP donne une partie de $z$ disjointe de $v$ ; elle chevauche un $φ$, qui est partie de $v$ : contradiction." },
     { id: "f09", niveau: 3, notions: ["unicite"], type: "vraifaux", affirmation: "Dans EM, si une condition a une fusion, cette fusion est unique.", juste: true, pourquoi: "Deux fusions $z, z'$ : si $¬P(z, z')$, SSP donne une partie de $z$ disjointe de $z'$, qui chevauche pourtant un $φ$ partie de $z'$. Donc $P(z, z')$, symétriquement $P(z', z)$, donc $z = z'$." },

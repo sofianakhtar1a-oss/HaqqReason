@@ -23,6 +23,10 @@ export const systemeR: Chapitre = {
     { id: "hierarchie", nom: "La hiérarchie *B*, *T*, *E*, $R$, *RM* et la logique classique" },
     { id: "rm", nom: "Le mélange et le système RM" },
     { id: "lambda", nom: "Le fragment implicatif de R et le λ-calcul sans effacement (λI)" },
+    {
+      "id": "signes-fusion",
+      "nom": "∘, +, ⊗ et les constantes t, f, T, F : fusion, fission, constantes"
+    },
   ],
   sections: [
     {
@@ -187,6 +191,31 @@ export const systemeR: Chapitre = {
             { titre: "$(φ ∘ φ) → φ$ n'est pas un théorème de R", t: "Par résiduation, elle équivaut à $φ → (φ → φ)$, le **mélange** : c'est précisément l'axiome qui sépare RM de R." },
             { titre: "*φ + ψ* entraîne $φ ∨ ψ$", t: "De $¬φ → ψ$ on tire $¬¬φ ∨ ψ$ puis $φ ∨ ψ$. La fission est donc plus forte que la disjonction extensionnelle ; la réciproque est le **syllogisme disjonctif** et échoue (voir « Le syllogisme disjonctif en question »)." },
           ],
+        },
+        {
+          "b": "h",
+          "t": "Les mêmes signes ailleurs, et les constantes"
+        },
+        {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "∘ n'est pas ∧ (même si elle y ressemble)",
+              "t": "φ ∧ ψ est vraie quand les deux le sont : on peut en tirer φ. La fusion φ ∘ ψ dit seulement que φ et ψ sont **compatibles** : on n'en tire pas φ. Chaque fois qu'on remplace une fusion par une conjonction, on gagne à tort le droit de « détacher »."
+            },
+            {
+              "titre": "+ n'est pas ∨",
+              "t": "La fission φ + ψ ≝ ¬φ → ψ entraîne φ ∨ ψ, pas l'inverse : c'est la différence entre « si ce n'est pas φ, alors ψ » (un lien) et « φ ou ψ » (un fait). Le signe + n'a ici aucun rapport avec l'addition de nombres ni avec la somme de la méréologie."
+            },
+            {
+              "titre": "∘ et ⊗ dans les autres logiques",
+              "t": "Le ∘ de la fusion est un connecteur binaire. Le ∘ de la consistance des LFI ne prend qu'un argument (chapitre « Da Costa, Jaśkowski et les autres » de la logique paraconsistante) ; la conjonction forte ⊗ de Łukasiewicz vaut max(0, a + b − 1) (chapitre « La logique de Łukasiewicz ») ; ⊗ est aussi la t-norme de la logique floue et la conjonction « multiplicative » de la logique linéaire, très proche de la fusion de R."
+            },
+            {
+              "titre": "t et ⊤ (et f, ⊥)",
+              "t": "Les versions de R avec constantes ajoutent t, « la conjonction de toutes les vérités logiques » (c'est l'élément neutre de la fusion : t ∘ φ équivaut à φ), et f ≝ ¬t. Elles ajoutent aussi T (« le vrai ») et F (« le faux »), qui sont le sommet et la base du treillis : φ → T et F → φ valent pour toute φ. Dans R, t n'est pas T : t est le neutre de ∘, T celui de ∧. En logique classique, où il n'y a qu'une conjonction, les deux se confondent avec ⊤."
+            }
+          ]
         },
         {
           b: "p",
@@ -624,6 +653,73 @@ export const systemeR: Chapitre = {
         { t: "Parce que la fusion est commutative et la conjonction non", pourquoi: "Les deux sont commutatives dans R." },
         { t: "Parce que la fusion se définit par la disjonction", pourquoi: "Elle se définit par $→$ et $¬$, non par $∨$." },
       ],
+    },
+    {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "signes-fusion"
+      ],
+      "type": "qcm",
+      "question": "Quelle est la différence entre φ ∘ ψ et φ ∧ ψ dans R ?",
+      "options": [
+        {
+          "t": "De φ ∧ ψ on tire φ ; de φ ∘ ψ on ne tire pas φ : la fusion dit seulement la compatibilité",
+          "juste": true,
+          "pourquoi": "(φ ∘ ψ) → φ n'est pas un théorème de R, alors que (φ ∧ ψ) → φ en est un."
+        },
+        {
+          "t": "Aucune : ce sont deux écritures de la même conjonction",
+          "pourquoi": "Ce sont deux connecteurs distincts."
+        },
+        {
+          "t": "φ ∘ ψ est une disjonction",
+          "pourquoi": "C'est la fission qui est la disjonction intensionnelle."
+        },
+        {
+          "t": "φ ∘ ψ est vraie quand l'une des deux seulement l'est",
+          "pourquoi": "C'est un ou exclusif, un tout autre connecteur."
+        }
+      ]
+    },
+    {
+      "id": "sg2",
+      "niveau": 3,
+      "notions": [
+        "signes-fusion"
+      ],
+      "type": "vraifaux",
+      "affirmation": "La fission φ + ψ de R est l'addition de deux nombres, ou la somme méréologique de deux objets.",
+      "juste": false,
+      "pourquoi": "Le signe + désigne ici ¬φ → ψ, une disjonction intensionnelle ; ni arithmétique ni méréologie."
+    },
+    {
+      "id": "sg3",
+      "niveau": 3,
+      "notions": [
+        "signes-fusion"
+      ],
+      "type": "qcm",
+      "question": "Quelle est la différence entre t et T dans les versions de R avec constantes ?",
+      "options": [
+        {
+          "t": "t est le neutre de la fusion ∘ ; T est le sommet du treillis, tel que φ → T pour toute φ",
+          "juste": true,
+          "pourquoi": "Deux « vrais » distincts, qui se confondent en logique classique."
+        },
+        {
+          "t": "t est vrai et T est faux",
+          "pourquoi": "T est le vrai additif, F le faux."
+        },
+        {
+          "t": "Aucune : t et T sont synonymes",
+          "pourquoi": "Ils ont des comportements différents dans R."
+        },
+        {
+          "t": "t désigne le temps et T la vérité",
+          "pourquoi": "Ce sont des constantes logiques, sans rapport avec le temps."
+        }
+      ]
     },
   ]),
 };

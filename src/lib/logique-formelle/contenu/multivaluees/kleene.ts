@@ -18,6 +18,10 @@ export const kleene: Chapitre = {
     { id: "externe", nom: "Connecteurs externes de Bochvar" },
     { id: "b-conseq", nom: "La conséquence dans B3 : inclusion des variables" },
     { id: "comparaison", nom: "Comparer K3, B3, Ł3 et le calcul séquentiel de McCarthy" },
+    {
+      "id": "troisieme-valeur",
+      "nom": "Une troisième valeur, trois sens : ½, u, A"
+    },
   ],
   sections: [
     {
@@ -156,6 +160,31 @@ export const kleene: Chapitre = {
           t: "**B3** a pour valeurs V (vrai), A (dépourvu de sens), F (faux) ; seule V est désignée. Chaque connecteur donne **A dès qu'un argument vaut A** ; sinon il suit sa table classique. La valeur A est dite **contaminante**.",
         },
         {
+          "b": "h",
+          "t": "La troisième valeur : ½, u ou A ?"
+        },
+        {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "½ dans Ł3",
+              "t": "Un état intermédiaire : « possible », « indéterminé », un demi-vrai. L'implication et les connecteurs forts en tiennent compte numériquement."
+            },
+            {
+              "titre": "½ (ou u) dans K3",
+              "t": "Kleene l'écrit u (« indéterminé ») : on **ne connaît pas** la valeur classique de la phrase, ou le calcul ne rend rien. C'est un manque d'information, qu'un raffinement peut combler."
+            },
+            {
+              "titre": "A dans B3",
+              "t": "« Dénué de sens » : la phrase n'a pas de valeur de vérité parce qu'elle est mal formée ou paradoxale. Cette valeur **contamine** : un A parmi les arguments donne A."
+            },
+            {
+              "titre": "Pourquoi trois noms",
+              "t": "Les tables de ∧, ∨, ¬ de K3 et de Ł3 coïncident, mais ce que ½ veut dire diffère ; B3 a des tables différentes. Dans les logiques paraconsistantes (LP, FDE), la troisième valeur est B (« les deux ») et, pour FDE, N (« aucune »), voir cette logique : mêmes tables que K3 pour ½, autre lecture, et autres valeurs désignées."
+            }
+          ]
+        },
+        {
           b: "matrice",
           matrice: "B3",
           operateurs: ["et", "ou", "imp"],
@@ -238,6 +267,36 @@ export const kleene: Chapitre = {
     { id: "k11", niveau: 2, notions: ["aucune"], type: "vraifaux", affirmation: "Dans le langage sans constante, K3 n'a aucune tautologie parce que la valuation qui donne ½ à toutes les variables donne ½ à toute formule.", juste: true, pourquoi: "½ est un point fixe de ¬, ∧, ∨, → et ↔ : ¬½ = ½, ½ ∧ ½ = ½, ½ ∨ ½ = ½, ½ → ½ = ½, ½ ↔ ½ = ½." },
     { id: "k12", niveau: 2, notions: ["preserve"], type: "consequence-n", matrice: "K3", premisses: ["p", "p → q"], conclusion: "q" },
     { id: "k13", niveau: 2, notions: ["preserve"], type: "consequence-n", matrice: "K3", premisses: ["p ∨ q", "¬p"], conclusion: "q" },
+    {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "troisieme-valeur"
+      ],
+      "type": "valeur-n",
+      "matrice": "K3",
+      "formule": "p ∧ q",
+      "valuation": {
+        "p": "0",
+        "q": "½"
+      },
+      "consigne": "Dans K3, que vaut p ∧ q pour p = 0 et q = ½ ?"
+    },
+    {
+      "id": "sg2",
+      "niveau": 2,
+      "notions": [
+        "troisieme-valeur"
+      ],
+      "type": "valeur-n",
+      "matrice": "B3",
+      "formule": "p ∧ q",
+      "valuation": {
+        "p": "F",
+        "q": "A"
+      },
+      "consigne": "Même formule, dans B3 : p = F (faux) et q = A (dénué de sens). Que vaut p ∧ q ?"
+    },
     { id: "k14", niveau: 3, notions: ["preserve"], type: "consequence-n", matrice: "K3", premisses: ["p ∧ ¬p"], conclusion: "q" },
     { id: "k15", niveau: 3, notions: ["preserve", "aucune"], type: "consequence-n", matrice: "K3", premisses: ["q"], conclusion: "p ∨ ¬p" },
     { id: "k16", niveau: 3, notions: ["k3-classique"], type: "qcm", question: "Quelle relation y a-t-il entre la conséquence de K3 et la conséquence classique ?", options: [
@@ -281,6 +340,34 @@ export const kleene: Chapitre = {
       { t: "À définir la disjonction", pourquoi: "Ce n'est pas son rôle." },
       { t: "À rendre toute phrase vraie", pourquoi: "Il rend F à une phrase fausse ou dépourvue de sens." },
     ] },
+    {
+      "id": "sg3",
+      "niveau": 3,
+      "notions": [
+        "troisieme-valeur"
+      ],
+      "type": "qcm",
+      "question": "Pourquoi F ∧ A vaut-il A dans B3 alors que 0 ∧ ½ vaut 0 dans K3 ?",
+      "options": [
+        {
+          "t": "Dans B3 la valeur A contamine tout composé ; dans K3 une composante fausse suffit à rendre la conjonction fausse",
+          "juste": true,
+          "pourquoi": "Ce sont deux lectures de la troisième valeur : un non-sens (qui se propage) contre une information manquante (que la composante fausse rend inutile)."
+        },
+        {
+          "t": "Parce que A est plus grande que ½",
+          "pourquoi": "Les deux ne se comparent pas ainsi ; c'est la règle de contamination qui décide."
+        },
+        {
+          "t": "Parce que B3 n'a pas de négation",
+          "pourquoi": "B3 a une négation ; elle laisse A en place."
+        },
+        {
+          "t": "C'est une erreur de table : ces deux calculs devraient donner le même résultat",
+          "pourquoi": "Les deux logiques n'ont pas les mêmes tables, et c'est voulu."
+        }
+      ]
+    },
     { id: "k27", niveau: 4, notions: ["b-conseq", "comparaison"], type: "consequence-n", matrice: "B3", premisses: ["p"], conclusion: "p ∨ q" },
     { id: "k28", niveau: 4, notions: ["b-conseq"], type: "consequence-n", matrice: "B3", premisses: ["p ∧ q"], conclusion: "p" },
     { id: "k29", niveau: 4, notions: ["b-conseq"], type: "consequence-n", matrice: "B3", premisses: ["p ∧ ¬p"], conclusion: "q" },

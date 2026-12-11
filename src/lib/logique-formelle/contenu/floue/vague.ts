@@ -13,6 +13,10 @@ export const vague: Chapitre = {
     { id: "degres", nom: "Les degrés de vérité (Zadeh, Goguen, Edgington)" },
     { id: "sorite-degres", nom: "Le sorite en degrés : prémisses presque vraies, conclusion fausse" },
     { id: "proba", nom: "Vague, ambigu, incertain : degré de vérité et probabilité" },
+    {
+      "id": "signes-forts",
+      "nom": "La conjonction forte ⊗ et la conjonction ∧ (min) : premiers pas"
+    },
   ],
   sections: [
     {
@@ -211,6 +215,11 @@ export const vague: Chapitre = {
           ],
         },
         {
+          "b": "rem",
+          "titre": "Deux « et » : ∧ et ⊗",
+          "t": "Pour parler des degrés, il faut deux façons de dire « et ». La **conjonction faible** $∧$ prend le plus petit des deux degrés : $p ∧ q$ vaut min(a, b). La **conjonction forte**, notée $⊗$, **cumule** les défauts : avec la t-norme de Łukasiewicz, $p ⊗ q$ vaut max(0, a + b − 1), si bien que deux phrases de degré 0,99 donnent 0,98 et que cinquante en donnent 0,5. C'est elle qui s'applique aux prémisses du sorite ci-dessous : une conjonction « forte » perd de la vérité à chaque terme. Dans les chapitres suivants, $⊗$ devient une t-norme quelconque (Łukasiewicz, Gödel, produit) ; $∧$ reste toujours le minimum."
+        },
+        {
           b: "floue",
           formule: "p → q",
           variables: { p: 0.9, q: 0.85 },
@@ -372,6 +381,36 @@ export const vague: Chapitre = {
       affirmation: "L'épistémicisme conserve le principe du tiers exclu.",
       juste: true,
       pourquoi: "Il conserve toute la logique classique et la bivalence.",
+    },
+    {
+      "id": "sf1",
+      "niveau": 2,
+      "notions": [
+        "signes-forts"
+      ],
+      "type": "floue",
+      "tnorme": "lukasiewicz",
+      "formule": "p ⊗ q",
+      "valuation": {
+        "p": 0.99,
+        "q": 0.99
+      },
+      "consigne": "Deux prémisses du sorite, chacune de degré 0,99. Quel est le degré de leur conjonction forte p ⊗ q (Łukasiewicz) ?"
+    },
+    {
+      "id": "sf2",
+      "niveau": 2,
+      "notions": [
+        "signes-forts"
+      ],
+      "type": "floue",
+      "tnorme": "lukasiewicz",
+      "formule": "p ∧ q",
+      "valuation": {
+        "p": 0.99,
+        "q": 0.99
+      },
+      "consigne": "Et celui de leur conjonction faible p ∧ q ?"
     },
     {
       id: "v13",

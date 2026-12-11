@@ -38,6 +38,7 @@ export const pdl: Chapitre = {
     { id: "consequence", nom: "Conséquence locale et globale" },
     { id: "determinisme", nom: "Déterminisme et exécutabilité en PDL" },
     { id: "expressivite", nom: "Ce que PDL exprime et n'exprime pas" },
+    { id: "boite-prog", nom: "[α] et ⟨α⟩ face à □ et ◇ : une relation par programme" },
   ],
   sections: [
     {
@@ -65,6 +66,14 @@ export const pdl: Chapitre = {
           b: "def",
           titre: "dualité",
           t: "Comme en logique modale (voir le chapitre « Le langage modal » de la logique modale), $⟨α⟩φ$ abrège $¬[α]¬φ$. On peut donc ne garder que la boîte. Le diamant est vrai quand il existe un déroulement de α qui mène à φ.",
+        },
+        {
+          b: "piege",
+          titre: "[α] et ⟨α⟩ ne sont pas □ et ◇ : le programme est un paramètre",
+          t: [
+            "Un modèle de Kripke ordinaire n'a qu'**une** relation, et $□$ la parcourt. Un modèle de PDL en a **une par programme** : *[α]* et *⟨α⟩* parcourent la relation *R(α)* du programme *α* (voir « Actions et programmes »). Les boîtes *[a]*, *[b]* et *[a ; b]* sont des opérateurs différents, qui peuvent prendre des valeurs différentes au même état : $[a]p$ vraie, $[b]p$ fausse. Quand il n'y a qu'un seul programme atomique, *[a]* et *⟨a⟩* se comportent comme $□$ et $◇$ ; la logique modale générale est un cas particulier de PDL.",
+            "Ne lis pas non plus $[α]φ$ comme « il est nécessaire que $φ$ » : c'est « **après toute exécution de α**, $φ$ ». Si *α* est bloqué, aucune exécution n'a lieu et $[α]φ$ est vraie à vide, comme un $□$ sans successeur (voir « Le langage modal »)."
+          ]
         },
         {
           b: "formule",
@@ -445,6 +454,45 @@ export const pdl: Chapitre = {
       affirmation: "Si $φ$ et $[α]φ$ et $[α][α]φ$ et ainsi de suite (une infinité de prémisses locales) sont vraies en un état, alors $[α*]φ$ y est vraie.",
       juste: true,
       pourquoi: "Toute issue de α* s'atteint par un nombre fini n de pas de α : elle vérifie φ puisque la formule à n boîtes *[α]…[α]φ* est vraie en l'état de départ.",
+    },
+    {
+      id: "c2-y01",
+      niveau: 1,
+      notions: [
+        "boite-prog"
+      ],
+      type: "vraifaux",
+      affirmation: "Au même état, $[a]p$ et $[b]p$ ont toujours la même valeur de vérité.",
+      juste: false,
+      pourquoi: "Chaque programme a sa propre relation : $[a]p$ parle des états atteints par $a$, $[b]p$ de ceux atteints par $b$. Ils peuvent différer, ce que *□p* ne permet pas faute d'indice."
+    },
+    {
+      id: "c2-y02",
+      niveau: 2,
+      notions: [
+        "boite-prog"
+      ],
+      type: "qcm",
+      question: "Que dit $[α]φ$ dans un état où le programme *α* est bloqué (aucune exécution possible) ?",
+      options: [
+        {
+          t: "Il est vrai, comme *□φ* dans un monde sans successeur : aucun état d'arrivée ne peut contredire $φ$.",
+          juste: true,
+          pourquoi: "La boîte parle de tous les états d'arrivée ; s'il n'y en a aucun, la condition est vide."
+        },
+        {
+          t: "Il est faux : le programme ne s'exécute pas, donc $φ$ n'est pas assurée.",
+          pourquoi: "C'est la lecture du diamant $⟨α⟩φ$, faux si *α* est bloqué."
+        },
+        {
+          t: "Il est indéfini : le programme ne termine pas.",
+          pourquoi: "Un programme bloqué n'est pas un programme qui boucle ; PDL n'a pas de valeur « indéfini »."
+        },
+        {
+          t: "Sa valeur dépend de $φ$ seulement dans l'état courant.",
+          pourquoi: "Elle ne dépend pas de $φ$ : aucun état d'arrivée n'existe."
+        }
+      ]
     },
   ],
 };

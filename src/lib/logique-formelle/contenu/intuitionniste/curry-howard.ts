@@ -15,6 +15,10 @@ export const curryHoward: Chapitre = {
     { id: "classique", nom: "Logique classique : call/cc et traduction CPS" },
     { id: "types-dependants", nom: "Types dépendants, ∀, ∃ et extraction de programmes" },
     { id: "assistants", nom: "Assistants de preuve : Coq, Agda, Lean" },
+    {
+      "id": "signes",
+      "nom": "Une autre écriture des types : ×, +, 0, 1, Π, Σ"
+    },
   ],
   sections: [
     {
@@ -67,6 +71,11 @@ export const curryHoward: Chapitre = {
             { titre: "Injections (∨I) et analyse par cas (∨E)", t: "Si M : φ, alors *inl M* : φ ∨ ψ ; si N : ψ, alors *inr N* : φ ∨ ψ. Si P : φ ∨ ψ, si M : χ en supposant x : φ, et si N : χ en supposant y : ψ, alors *(cas P de x ⇒ M | y ⇒ N)* : χ." },
             { titre: "Absurde (⊥E)", t: "Si M : ⊥, alors *abort M* : χ pour tout type χ : à partir d'un élément du type vide, on obtient un élément de n'importe quel type (il n'y en aura jamais en pratique)." },
           ],
+        },
+        {
+          "b": "rem",
+          "titre": "Les mêmes types, d'autres signes",
+          "t": "Les textes d'informatique n'écrivent pas $∧$ ni $∨$ : le type des couples s'écrit A × B (produit), celui des sommes A + B, le type vide 0 et le type unité 1, la flèche restant A → B. Ici $∧$ n'est donc **pas** la conjonction à table de vérité : c'est le type des couples. Pareil pour les deux « ⇒ » : le signe → est un type de fonctions, alors que le ⇒ de « x ⇒ M » dans l'analyse par cas est une syntaxe, et celui du métalangage une flèche d'énoncés (voir le chapitre « Prouver, c'est construire »)."
         },
         {
           b: "p",
@@ -295,6 +304,11 @@ export const curryHoward: Chapitre = {
           ],
         },
         {
+          "b": "rem",
+          "titre": "Σ et Π ailleurs",
+          "t": "Les lettres Σ et Π reviennent dans le site avec d'autres sens : Σ⁰₁ et Π⁰₂ classent les énoncés arithmétiques selon leurs quantificateurs (chapitre « Traductions et propriétés ») ; Σ est aussi l'opérateur d'assertion de Bochvar (logique des logiques multivaluées). Ici, ce sont des **types** : Π pour ∀, Σ pour ∃."
+        },
+        {
           b: "h",
           t: "Les assistants de preuve",
         },
@@ -518,6 +532,45 @@ export const curryHoward: Chapitre = {
       affirmation: "Si un terme M de type φ se réduit en M′, alors M′ a encore le type φ.",
       juste: true,
       pourquoi: "C'est la préservation du typage (*subject reduction*) : exécuter un programme ne change pas la formule que sa preuve établit.",
+    },
+    {
+      "id": "s1",
+      "niveau": 2,
+      "notions": [
+        "signes"
+      ],
+      "type": "qcm",
+      "question": "Dans la correspondance de Curry-Howard, la formule p ∧ q est…",
+      "options": [
+        {
+          "t": "Le type des couples formés d'un terme de type p et d'un terme de type q (A × B)",
+          "juste": true,
+          "pourquoi": "La conjonction est le type produit."
+        },
+        {
+          "t": "Une valeur de vérité calculée par une table",
+          "pourquoi": "Ici il n'y a pas de table : ∧ désigne un type."
+        },
+        {
+          "t": "Le type des sommes, A + B",
+          "pourquoi": "C'est la disjonction."
+        },
+        {
+          "t": "Le type vide",
+          "pourquoi": "C'est ⊥."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "niveau": 2,
+      "notions": [
+        "signes"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Dans « cas P de x ⇒ M | y ⇒ N », le signe ⇒ est l'implication des formules.",
+      "juste": false,
+      "pourquoi": "Ce ⇒ appartient à la syntaxe de l'analyse par cas : il sépare la variable de la branche. L'implication des formules est $→$, le type des fonctions."
     },
     {
       id: "h8",

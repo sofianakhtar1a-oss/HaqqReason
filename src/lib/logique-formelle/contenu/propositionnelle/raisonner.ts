@@ -13,6 +13,7 @@ export const raisonner: Chapitre = {
     { id: "contre-exemple", nom: "Réfuter une forme par un contre-exemple" },
     { id: "types-raisonnement", nom: "Déduction, induction, abduction" },
     { id: "metalangage", nom: "Usage et mention, langage et métalangage" },
+    { id: "premiers-signes", nom: "Lire les premiers signes : →, ¬, ∨, ∴, ⊨" },
   ],
   sections: [
     {
@@ -124,7 +125,7 @@ export const raisonner: Chapitre = {
           b: "argument",
           premisses: ["p → q", "p"],
           conclusion: "q",
-          legende: "La forme du modus ponens : si $p$ alors $q$ ; or $p$ ; donc $q$.",
+          legende: "La forme du modus ponens : si $p$ alors $q$ ; or $p$ ; donc $q$. Le signe $→$ est la flèche de l'implication, qui se lit « si… alors » (le chapitre « Les connecteurs, un par un » l'étudie) ; le signe $∴$ devant la conclusion se lit « donc ».",
         },
         {
           b: "p",
@@ -198,7 +199,7 @@ export const raisonner: Chapitre = {
         },
         {
           b: "ex",
-          t: "« $p ∨ ¬p$ est vraie quelle que soit la valeur de $p$ » est une phrase du métalangage qui parle d'une formule du langage-objet. Et « $φ → φ$ est toujours vraie » parle de toutes les formules de cette forme à la fois.",
+          t: "« $p ∨ ¬p$ est vraie quelle que soit la valeur de $p$ » est une phrase du métalangage qui parle d'une formule du langage-objet (le signe $∨$ se lit « ou » et le signe $¬$ « non » : le chapitre « Les connecteurs, un par un » les étudie). Et « $φ → φ$ est toujours vraie » parle de toutes les formules de cette forme à la fois.",
         },
         {
           b: "histoire",
@@ -264,6 +265,34 @@ export const raisonner: Chapitre = {
       affirmation: "Si les prémisses d'un argument sont vraies et sa conclusion aussi, l'argument est valide.",
       juste: false,
       pourquoi: "La validité porte sur le lien, pas sur les valeurs du moment. « Paris est en France, donc l'eau est liquide à 20 °C » a une prémisse et une conclusion vraies sans être valide.",
+    },
+    {
+      id: "sy1",
+      niveau: 1,
+      notions: [
+        "premiers-signes"
+      ],
+      type: "qcm",
+      question: "Dans la forme « $p → q$ ; $p$ ; $∴ q$ », comment se lit le signe $→$ ?",
+      options: [
+        {
+          t: "« si… alors »",
+          juste: true,
+          pourquoi: "La flèche note l'implication : $p → q$ se lit « si $p$, alors $q$ »."
+        },
+        {
+          t: "« donc »",
+          pourquoi: "« Donc » est le rôle du signe $∴$ devant la conclusion. La flèche est un connecteur qui vit à l'intérieur d'une prémisse, comme « si… alors » dans une phrase."
+        },
+        {
+          t: "« et »",
+          pourquoi: "« Et » se note $∧$ : $p ∧ q$."
+        },
+        {
+          t: "« ou »",
+          pourquoi: "« Ou » se note $∨$ : $p ∨ q$."
+        }
+      ]
     },
     {
       id: "r17",
@@ -357,6 +386,34 @@ export const raisonner: Chapitre = {
         { t: "Le Coran compte 114 sourates.", pourquoi: "Ici le mot désigne le livre : il est employé." },
         { t: "Il récite le Coran chaque matin.", pourquoi: "Le mot désigne le texte récité : il est employé." },
       ],
+    },
+    {
+      id: "sy2",
+      niveau: 2,
+      notions: [
+        "premiers-signes"
+      ],
+      type: "qcm",
+      question: "Que dit la phrase du métalangage « $p ∧ q ⊨ p$ » ?",
+      options: [
+        {
+          t: "Que $p$ est une conséquence de $p ∧ q$ : chaque fois que $p ∧ q$ est vraie, $p$ l'est aussi.",
+          juste: true,
+          pourquoi: "Le signe $⊨$ se lit « a pour conséquence » ; il parle des formules et n'en construit pas."
+        },
+        {
+          t: "Que $p ∧ q$ est vraie et que $p$ l'est aussi, dans la situation actuelle.",
+          pourquoi: "Ce serait une affirmation sur une valuation donnée. $⊨$ parle de **toutes** les valuations qui rendent vraie la prémisse."
+        },
+        {
+          t: "Que $p ∧ q$ et $p$ sont deux formules identiques.",
+          pourquoi: "Ce sont deux formules différentes ; l'une est seulement conséquence de l'autre. La réciproque ($p ⊨ p ∧ q$) est fausse."
+        },
+        {
+          t: "Que $p ∧ q$ se lit « $p$ ou $q$ ».",
+          pourquoi: "Le signe $∧$ se lit « et ». Le « ou » est $∨$."
+        }
+      ]
     },
     {
       id: "r9",

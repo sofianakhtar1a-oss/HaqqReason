@@ -15,6 +15,10 @@ export const constructivisme: Chapitre = {
     { id: "bishop", nom: "Bishop, l'école russe, Martin-Löf : les autres constructivismes" },
     { id: "omniscience", nom: "L'échelle LPO, WLPO, LLPO et la mathématique constructive à rebours" },
     { id: "philosophie", nom: "Anti-réalisme, sens et vérification (Dummett, Prawitz)" },
+    {
+      "id": "signes",
+      "nom": "Les signes ¬, ⊥, ⇒ et ≠ : mêmes formes, autres sens"
+    },
   ],
   sections: [
     {
@@ -180,6 +184,31 @@ export const constructivisme: Chapitre = {
           t: "Supposons qu'on sache seulement : « il est absurde qu'aucune solution n'existe pour cette équation ». L'intuitionniste en tire ¬¬∃x φ(x), pas ∃x φ(x) : on sait que chercher à prouver l'absence de solution est vain, mais on n'a pas la solution. Le classique conclurait à l'existence, ce qui est précisément ce que la preuve par l'absurde « positive » ne fournit pas ici.",
         },
         {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "¬ classique : on inverse la valeur",
+              "t": "Au chapitre « Les connecteurs, un par un » de la logique propositionnelle, $¬φ$ est une **fonction de vérité** : elle est vraie quand $φ$ est fausse, fausse quand $φ$ est vraie. Et $¬¬φ$ a toujours la valeur de $φ$."
+            },
+            {
+              "titre": "¬ intuitionniste : on réfute",
+              "t": "Ici $¬φ$ **abrège** $φ → ⊥$. Il n'y a plus de table : $¬φ$ est prouvée quand on possède une méthode qui transforme toute preuve de $φ$ en preuve de l'absurde. Le signe est le même, la notion est une *réfutation*."
+            },
+            {
+              "titre": "Ce que ce changement coûte",
+              "t": "$¬¬φ$ ne donne plus $φ$ (voir plus haut), $¬(φ ∧ ψ)$ ne donne plus $¬φ ∨ ¬ψ$, *¬∀x φ* ne donne plus *∃x ¬φ* : chaque fois, la version classique demanderait de **désigner** un côté ou un témoin que la simple absurdité ne livre pas. Les lois qui ne font que *réfuter* passent, comme $¬¬¬φ ↔ ¬φ$ ou $¬(φ ∨ ψ) ↔ ¬φ ∧ ¬ψ$."
+            },
+            {
+              "titre": "∼ : la négation forte de Nelson",
+              "t": "Nelson (1949) a ajouté à la logique intuitionniste une seconde négation, ∼, la **fausseté constructive** : ∼φ est établie quand on a une construction qui montre que φ est *fausse*, et non seulement réfutable. Elle diffère de ¬ (qui se contente de rendre φ absurde) : on la note ∼ pour ne pas la confondre. Ce cours écrit ¬ ; le ∼ revient en logique paraconsistante, pour une négation forte (« Da Costa, Jaśkowski et les autres »)."
+            },
+            {
+              "titre": "¬ et le signe ≠ des nombres",
+              "t": "Pour deux réels, « x ≠ y » se lit en général *¬(x = y)* : une négation, donc une réfutation de l'égalité. Les constructivistes distinguent de cette négation faible la relation **d'écart** (notée x # y), qui dit qu'on peut séparer x et y par une différence mesurable. Écart entraîne « différent » ; la réciproque n'est pas démontrable."
+            }
+          ]
+        },
+        {
           b: "retenir",
           t: [
             "BHK explique chaque connecteur par ce qu'est une **preuve** de la formule composée.",
@@ -291,6 +320,11 @@ export const constructivisme: Chapitre = {
         {
           b: "h",
           t: "Une échelle de principes : LPO, WLPO, LLPO",
+        },
+        {
+          "b": "rem",
+          "titre": "⇒ et ⇔ : des flèches pour parler des formules",
+          "t": "Le texte emploie ci-dessous « LPO ⇒ WLPO » : les flèches **⇒** (« entraîne ») et **⇔** (« équivaut à ») sont des signes du *métalangage* : elles servent à énoncer des résultats sur les formules et les principes. Elles ne font pas partie du langage formel, où l'implication s'écrit $→$ et l'équivalence $↔$. « LPO ⇒ WLPO » est donc un théorème (« en ajoutant LPO, on démontre WLPO »), alors que $φ → ψ$ est une formule qu'on peut démontrer ou non. Attention : le même signe ⇒ a deux autres emplois plus loin, sans rapport : dans l'algèbre de Heyting, a ⇒ b est un élément (le pseudo-complément relatif, chapitre « La déduction naturelle intuitionniste »), et dans la syntaxe des termes, « x ⇒ M » introduit la branche d'une analyse par cas (chapitre « Preuves et programmes »)."
         },
         {
           b: "p",
@@ -530,6 +564,45 @@ export const constructivisme: Chapitre = {
       ],
     },
     {
+      "id": "s1",
+      "niveau": 2,
+      "notions": [
+        "signes"
+      ],
+      "type": "qcm",
+      "question": "Un classique et un intuitionniste écrivent tous deux ¬p. Quelle est la différence essentielle ?",
+      "options": [
+        {
+          "t": "Pour l'intuitionniste, ¬p abrège p → ⊥ : c'est une réfutation de p, non l'inversion d'une valeur",
+          "juste": true,
+          "pourquoi": "C'est la définition constructive : une preuve de ¬p transforme toute preuve de p en preuve de l'absurde."
+        },
+        {
+          "t": "Le signe n'a pas la même forme dans les deux logiques",
+          "pourquoi": "La forme est la même : c'est précisément ce qui piège."
+        },
+        {
+          "t": "L'intuitionniste refuse que ¬p ait un sens",
+          "pourquoi": "Il l'accepte et la définit par p → ⊥."
+        },
+        {
+          "t": "Seul le classique peut démontrer ¬¬p à partir de p",
+          "pourquoi": "De p, on obtient ¬¬p dans les deux logiques ; la réciproque est ce qui sépare."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "niveau": 2,
+      "notions": [
+        "signes"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Dans « LPO ⇒ WLPO », le signe ⇒ est une implication $→$ du langage formel, qu'on pourrait démontrer ou non comme n'importe quelle formule.",
+      "juste": false,
+      "pourquoi": "⇒ est un signe du métalangage : il dit qu'on démontre WLPO en ajoutant LPO. L'implication $→$ appartient aux formules."
+    },
+    {
       id: "c16",
       niveau: 3,
       notions: ["decidable", "tiers-exclu"],
@@ -619,6 +692,56 @@ export const constructivisme: Chapitre = {
         { t: "Le LLPO : si au plus un terme vaut 1, tous les termes pairs ou tous les termes impairs sont nuls", pourquoi: "Le LLPO est plus faible que le WLPO ; il correspond à « x ≤ 0 ou x ≥ 0 »." },
         { t: "Le principe de Markov", pourquoi: "Markov passe de ¬¬∃n(a_n = 1) à ∃n(a_n = 1) : il ne fournit aucune alternative." },
       ],
+    },
+    {
+      "id": "s3",
+      "niveau": 3,
+      "notions": [
+        "signes"
+      ],
+      "type": "qcm",
+      "question": "En analyse constructive, quelle est la relation entre « x ≠ y » (au sens ¬(x = y)) et l'écart x # y ?",
+      "options": [
+        {
+          "t": "x # y entraîne x ≠ y, mais la réciproque n'est pas démontrable",
+          "juste": true,
+          "pourquoi": "Un écart mesurable réfute l'égalité ; savoir que l'égalité est absurde ne fournit pas la différence mesurable."
+        },
+        {
+          "t": "Elles sont équivalentes, comme en logique classique des nombres",
+          "pourquoi": "Passer de ¬(x = y) à x # y est un principe non constructif."
+        },
+        {
+          "t": "x ≠ y entraîne x # y, mais la réciproque est fausse",
+          "pourquoi": "C'est le sens inverse qui est démontrable."
+        },
+        {
+          "t": "Ce sont deux écritures de la négation classique",
+          "pourquoi": "La première est une négation, la seconde une relation positive."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "niveau": 3,
+      "notions": [
+        "signes"
+      ],
+      "type": "vraifaux",
+      "affirmation": "La négation forte ∼ de Nelson et la négation ¬ de Heyting sont deux écritures de la même négation constructive.",
+      "juste": false,
+      "pourquoi": "¬φ dit que φ conduit à l'absurde (une réfutation) ; ∼φ dit que φ est constructivement fausse, ce qui est plus fort. Deux connecteurs distincts, d'où deux signes."
+    },
+    {
+      "id": "s4",
+      "niveau": 3,
+      "notions": [
+        "signes"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Pour un intuitionniste, $¬(p ∧ q) → ¬p ∨ ¬q$ est démontrable parce que, comme en logique classique, la négation échange le vrai et le faux.",
+      "juste": false,
+      "pourquoi": "La négation n'échange rien : elle réfute. Savoir que la conjonction est absurde ne dit pas quel côté est réfuté, et la formule n'est pas démontrable (seul le sens inverse l'est)."
     },
     {
       id: "c23",

@@ -17,6 +17,10 @@ export const kripke: Chapitre = {
     { id: "variantes", nom: "Variantes : supervaluations, Kleene faible, points fixes intrinsèques" },
     { id: "revision", nom: "La théorie de la révision (Gupta et Belnap, 1993)" },
     { id: "lp", nom: "La version duale : LP et le dialethéisme" },
+    {
+      "id": "signes-kripke",
+      "nom": "T, ½ et les extensions : le prédicat de vérité de Kripke et les mêmes lettres ailleurs"
+    },
   ],
   sections: [
     {
@@ -31,6 +35,11 @@ export const kripke: Chapitre = {
         {
           b: "p",
           t: "Le chapitre précédent a montré les limites de la hiérarchie : le niveau d'une phrase ordinaire n'est pas connu d'avance, des phrases innocentes se voient interdites. Kripke garde l'idée qu'il existe un **noyau** de phrases dont la vérité s'établit « de proche en proche » à partir des faits, et il en tire la notion centrale de phrase **fondée** : la vérité d'une phrase sur la vérité est fondée sur celle de phrases qui ne parlent pas de vérité, ou dont la vérité elle-même est fondée.",
+        },
+        {
+          "b": "rem",
+          "titre": "T chez Kripke, V chez Tarski : même mot, deux théories",
+          "t": "Le prédicat $T$ de ce chapitre est le prédicat de vérité (le V du chapitre sur Tarski). La différence n'est pas dans la lettre mais dans la théorie : chez Tarski, il y a **une infinité** de prédicats V₀, V₁, … **bivalents**, chacun pour un niveau ; chez Kripke, il y a **un seul** T, **partiel** (trois valeurs : vrai, faux, indéterminé). Ce $T$ ne doit pas être confondu avec les constantes t et ⊤ (« le vrai ») ni avec T et t de la logique de la pertinence, dont c'est le rôle d'être des « vérités logiques »."
         },
         {
           b: "ex",
@@ -365,6 +374,45 @@ export const kripke: Chapitre = {
       affirmation: "Dans une interprétation partielle de $T$, une phrase qui n'est ni dans l'extension ni dans l'anti-extension est fausse.",
       juste: false,
       pourquoi: "Faux. Elle est **indéterminée** : c'est ce qui distingue l'interprétation partielle d'une interprétation classique, où l'anti-extension est le complément de l'extension.",
+    },
+    {
+      "id": "sk2",
+      "niveau": 2,
+      "notions": [
+        "signes-kripke"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Chez Kripke, le prédicat T est bivalent : toute phrase est vraie ou fausse, comme dans la hiérarchie de Tarski.",
+      "juste": false,
+      "pourquoi": "Le T de Kripke est partiel : certaines phrases (le Menteur, par exemple) restent indéterminées. C'est précisément ce qui évite le paradoxe sans hiérarchie."
+    },
+    {
+      "id": "sk1",
+      "niveau": 2,
+      "notions": [
+        "signes-kripke"
+      ],
+      "type": "qcm",
+      "question": "Quelle différence entre le V de Tarski et le T de Kripke ?",
+      "options": [
+        {
+          "t": "Une hiérarchie de prédicats bivalents contre un unique prédicat partiel, qui laisse certaines phrases indéterminées",
+          "juste": true,
+          "pourquoi": "Ce sont deux théories du même mot « vrai » : l'une stratifie, l'autre accepte des lacunes."
+        },
+        {
+          "t": "V est un prédicat, T un connecteur",
+          "pourquoi": "T est un prédicat, comme V."
+        },
+        {
+          "t": "V s'applique aux nombres et T aux phrases",
+          "pourquoi": "Les deux s'appliquent à des noms de phrases."
+        },
+        {
+          "t": "Aucune : ce sont deux noms d'une même théorie",
+          "pourquoi": "Les théories diffèrent (hiérarchie contre point fixe)."
+        }
+      ]
     },
     {
       id: "r13", niveau: 3, notions: ["fonde", "paradoxal"], type: "qcm",

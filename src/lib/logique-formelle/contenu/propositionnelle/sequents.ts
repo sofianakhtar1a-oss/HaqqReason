@@ -16,6 +16,7 @@ export const sequents: Chapitre = {
     { id: "coupure", nom: "Élimination des coupures (Hauptsatz)" },
     { id: "sous-formule", nom: "Propriété de la sous-formule" },
     { id: "liens", nom: "Séquents, déduction naturelle et arbres" },
+    { id: "fleches-sequent", nom: "La flèche du séquent (⊢, ⇒, →) et la dérivabilité" },
   ],
   sections: [
     {
@@ -56,6 +57,14 @@ export const sequents: Chapitre = {
         {
           b: "rem",
           t: "Quand $Γ$ et $Δ$ sont réduits à une formule chacune, $φ ⊢ ψ$ est valide exactement quand $ψ$ est conséquence de $φ$. Quand $Δ$ ne contient qu'une formule, on retrouve la conséquence logique $Γ ⊨ φ$. Dans ce chapitre, un séquent est d'abord lu comme une affirmation de validité ; le calcul, plus bas, **démontre** ceux qui le sont, et $⊢$ reprend alors le sens syntaxique vu aux chapitres précédents.",
+        },
+        {
+          b: "piege",
+          titre: "la flèche du séquent : $⊢$, ⇒ ou → selon les livres, et ce n'est pas l'implication",
+          t: [
+            "Gentzen (1934) écrit ses séquents avec une simple flèche : A₁, …, Aₘ → B₁, …, Bₙ. Beaucoup de manuels modernes la notent ⇒ pour ne pas la confondre avec le connecteur de l'implication ; d'autres, comme ici, écrivent $⊢$. Dans tous les cas, le signe qui sépare les deux listes **n'est pas le connecteur** $→$ : $p ⊢ q$ n'est pas la formule $p → q$, mais un séquent qu'on peut déclarer valide ou non. Le lien est un théorème : le séquent $p ⊢ q$ est valide exactement quand $p → q$ est une tautologie.",
+            "Il faut aussi distinguer le $⊢$ du séquent et le $⊢$ de la dérivabilité d'un système (« $Γ ⊢ φ$ : il existe une preuve »). Écrire un séquent n'affirme rien : on peut écrire $p ⊢ q$, qui n'est pas valide. Écrire « $Γ ⊢ φ$ » dans un cours de déduction naturelle, c'est au contraire affirmer qu'une preuve existe. Le contexte dit lequel des deux emplois est en jeu."
+          ]
         },
         {
           b: "piege",
@@ -545,6 +554,17 @@ export const sequents: Chapitre = {
       pourquoi: "C'est la propriété centrale de G3 : on peut décomposer les formules dans n'importe quel ordre sans jamais perdre la possibilité de prouver un séquent valide.",
     },
     {
+      id: "sy25",
+      niveau: 2,
+      notions: [
+        "fleches-sequent"
+      ],
+      type: "vraifaux",
+      affirmation: "Dans un séquent « $p ⊢ q$ », le signe $⊢$ est le connecteur de l'implication, et « $p ⊢ q$ » est la même formule que $p → q$.",
+      juste: false,
+      pourquoi: "Le signe du séquent sépare deux listes de formules : ce n'est pas un connecteur, et $p ⊢ q$ n'est pas une formule. Le lien avec l'implication est un théorème : le séquent $p ⊢ q$ est valide exactement quand $p → q$ est une tautologie."
+    },
+    {
       id: "s10",
       niveau: 3,
       notions: ["contre-exemple", "recherche"],
@@ -628,6 +648,34 @@ export const sequents: Chapitre = {
       affirmation: "Le théorème d'élimination des coupures dit que la coupure est inutile pour obtenir une preuve courte.",
       juste: false,
       pourquoi: "Il dit seulement que tout séquent démontrable avec coupure l'est aussi sans. Mais la preuve sans coupure peut être beaucoup plus longue : les lemmes sont des raccourcis efficaces.",
+    },
+    {
+      id: "sy26",
+      niveau: 3,
+      notions: [
+        "fleches-sequent"
+      ],
+      type: "qcm",
+      question: "Dans le texte de Gentzen (1934) comme dans beaucoup de manuels modernes, la flèche entre l'antécédent et le succédent d'un séquent est notée « → » ou « ⇒ ». Pourquoi beaucoup d'auteurs préfèrent-ils ⇒ ?",
+      options: [
+        {
+          t: "Pour ne pas la confondre avec le connecteur $→$ de l'implication, qui se place dans les formules.",
+          juste: true,
+          pourquoi: "La flèche du séquent est un signe du métalangage ; on la distingue du connecteur par une écriture différente."
+        },
+        {
+          t: "Parce que ⇒ est un connecteur plus fort que $→$.",
+          pourquoi: "Aucun connecteur ne s'appelle ainsi : ⇒ n'est pas dans le langage des formules."
+        },
+        {
+          t: "Parce que ⇒ exprime la dérivabilité dans un système donné, alors que → exprime la validité.",
+          pourquoi: "Ni l'un ni l'autre n'exprime la dérivabilité ; c'est le rôle de $⊢$ dans « $Γ ⊢ φ$ ». Le choix entre → et ⇒ est une affaire de typographie."
+        },
+        {
+          t: "Parce que la flèche du séquent doit toujours être dirigée vers la gauche.",
+          pourquoi: "Elle est toujours dirigée de l'antécédent vers le succédent, quelle que soit l'écriture."
+        }
+      ]
     },
     {
       id: "s16",

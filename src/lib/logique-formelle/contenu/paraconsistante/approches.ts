@@ -17,6 +17,10 @@ export const approches: Chapitre = {
     { id: "pertinence", nom: "La voie de la pertinence" },
     { id: "rescher", nom: "Préservation de la cohérence maximale (Rescher et Manor)" },
     { id: "schotch", nom: "Niveaux de cohérence et forçage (Schotch et Jennings)" },
+    {
+      "id": "signes",
+      "nom": "° et ∘, ¬ et ∼ : les signes de la consistance et de la négation"
+    },
   ],
   sections: [
     {
@@ -179,6 +183,39 @@ export const approches: Chapitre = {
         {
           b: "p",
           t: "La différence avec da Costa est de principe : chez lui, la consistance ° est une abréviation (¬(φ ∧ ¬φ)), alors que dans une LFI, ∘ est un **opérateur propre** qui n'est pas forcément défini par les autres. Cela permet d'étudier toute une famille de systèmes, dont la logique de base est **mbC** (Carnielli et Marcos) : la logique classique positive, le tiers exclu, et l'axiome d'explosion douce ∘φ → (φ → (¬φ → ψ)). En lui ajoutant d'autres axiomes, on obtient la logique Ci (avec ¬∘φ → (φ ∧ ¬φ) : si φ n'est pas consistante, c'est une vraie contradiction), puis des systèmes de plus en plus forts : Cil (où ∘φ est équivalente à ¬(φ ∧ ¬φ)) et, avec des axiomes de propagation de ∘ par ∧, ∨ et →, la logique Cila.",
+        },
+        {
+          "b": "h",
+          "t": "° et ∘ : deux petits ronds, deux statuts"
+        },
+        {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "φ° (rond haut, chez da Costa)",
+              "t": "Une **abréviation** de $¬(φ ∧ ¬φ)$ : « φ se comporte bien ». Elle n'ajoute rien au langage."
+            },
+            {
+              "titre": "∘φ (rond plein, dans les LFI)",
+              "t": "Un **opérateur propre** : « φ est consistante ». Ce n'est pas forcément une abréviation de $¬(φ ∧ ¬φ)$ : seules les logiques comme Cil l'imposent. C'est un connecteur d'un place, qui s'ajoute au langage."
+            },
+            {
+              "titre": "∘ ailleurs : la fusion et la composition",
+              "t": "En logique de la pertinence, ∘ (ou ⊗) désigne la **fusion** de deux formules, φ ∘ ψ := ¬(φ → ¬ψ) (voir le chapitre « Les systèmes R et E ») ; en mathématiques, ∘ compose deux fonctions. Ici ∘ n'a qu'un argument et se pose devant la formule : ∘p."
+            },
+            {
+              "titre": "Pour ne pas se tromper",
+              "t": "Si le signe est derrière la formule (φ°) ou si le texte parle de da Costa, c'est l'abréviation. S'il est devant (∘φ) et que le texte parle de LFI, c'est l'opérateur primitif."
+            }
+          ]
+        },
+        {
+          "b": "h",
+          "t": "¬ et ∼ : la négation paraconsistante et la négation « forte »"
+        },
+        {
+          "b": "p",
+          "t": "Dans une logique paraconsistante, ¬ n'**exclut** pas : $φ$ et $¬φ$ peuvent être vraies ensemble. Pour pouvoir dire « φ est vraie et seulement vraie » ou « φ n'est pas du tout vraie », beaucoup d'auteurs ajoutent une seconde négation, qu'on note souvent **∼** (ou ¬ avec un indice) : une négation **forte**, ou classique, vraie exactement quand $φ$ n'est pas vraie. Avec elle, $φ, ∼φ ⊢ ψ$ est valide : l'explosion revient, mais seulement pour cette négation-là. Les deux signes se distinguent à l'usage : ¬ est la négation d'« être dit faux », ∼ celle de « ne pas être vrai ». Ce cours écrit ¬ pour la négation faible ; ∼ n'est introduit que pour en parler (par exemple dans les débats sur la vengeance du Menteur, chapitre « Le dialethéisme »)."
         },
         {
           b: "rem",
@@ -368,6 +405,34 @@ export const approches: Chapitre = {
       consigne: "Dans cette discussion à trois voix (relation d'équivalence), en quels mondes ◇p ∧ ◇¬p est-elle vraie ?",
     },
     {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "signes"
+      ],
+      "type": "qcm",
+      "question": "Quelle est la différence entre φ° chez da Costa et ∘φ dans une LFI ?",
+      "options": [
+        {
+          "t": "φ° abrège ¬(φ ∧ ¬φ) ; ∘φ est un opérateur propre, qu'on ajoute au langage",
+          "juste": true,
+          "pourquoi": "Chez da Costa, la consistance se définit par ¬ et ∧ ; dans une LFI, ∘ est primitif, sauf dans certains systèmes (Cil)."
+        },
+        {
+          "t": "φ° est un opérateur propre ; ∘φ est une abréviation",
+          "pourquoi": "C'est l'inverse."
+        },
+        {
+          "t": "Ce sont deux écritures strictement identiques",
+          "pourquoi": "Elles coïncident dans Cil, pas en général : mbC, par exemple, n'identifie pas ∘φ à ¬(φ ∧ ¬φ)."
+        },
+        {
+          "t": "Ils désignent la fusion de la logique de la pertinence",
+          "pourquoi": "La fusion est un connecteur binaire ∘ de la pertinence, sans rapport avec la consistance."
+        }
+      ]
+    },
+    {
       id: "e05",
       niveau: 3,
       notions: ["discussive", "non-adjonctif"],
@@ -451,6 +516,45 @@ export const approches: Chapitre = {
         { t: "Ils sont tous équivalents.", pourquoi: "Ils sont tous distincts : la hiérarchie est strictement décroissante." },
         { t: "C1 est plus forte que la logique classique.", pourquoi: "La logique classique est la plus forte : C1 en est un affaiblissement." },
       ],
+    },
+    {
+      "id": "sg2",
+      "niveau": 3,
+      "notions": [
+        "signes"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Dans la logique de la pertinence, le signe ∘ (fusion) et dans les LFI le signe ∘ (consistance) sont le même connecteur.",
+      "juste": false,
+      "pourquoi": "La fusion est un connecteur binaire, ¬(φ → ¬ψ) ; la consistance est un opérateur d'un seul argument. Même forme, deux emplois."
+    },
+    {
+      "id": "sg3",
+      "niveau": 3,
+      "notions": [
+        "signes"
+      ],
+      "type": "qcm",
+      "question": "Dans une logique paraconsistante à deux négations, laquelle est explosive ?",
+      "options": [
+        {
+          "t": "La négation forte ∼ : de φ et de ∼φ, tout se déduit",
+          "juste": true,
+          "pourquoi": "∼ est classique : elle exclut. C'est la négation faible ¬ qui peut tolérer φ et ¬φ."
+        },
+        {
+          "t": "La négation faible ¬",
+          "pourquoi": "C'est elle qui est paraconsistante."
+        },
+        {
+          "t": "Les deux, comme en logique classique",
+          "pourquoi": "Si les deux explosaient, la logique ne serait plus paraconsistante."
+        },
+        {
+          "t": "Aucune des deux",
+          "pourquoi": "La négation forte rétablit une forme d'explosion."
+        }
+      ]
     },
     {
       id: "e12",
@@ -699,6 +803,17 @@ export const approches: Chapitre = {
         { t: "LP n'a pas de disjonction.", pourquoi: "LP a ¬, ∧, ∨ et →." },
         { t: "Les Cn sont explosifs.", pourquoi: "Ils sont paraconsistants." },
       ],
+    },
+    {
+      "id": "sg4",
+      "niveau": 4,
+      "notions": [
+        "signes"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Ajouter une négation forte ∼ à une logique paraconsistante la rend, par là, triviale dès qu'une contradiction pour ¬ est acceptée.",
+      "juste": false,
+      "pourquoi": "Seule l'explosion pour ∼ est restaurée (φ, ∼φ ⊢ ψ) ; une contradiction φ, ¬φ reste inoffensive. Une contradiction φ, ∼φ serait au contraire fatale."
     },
   ],
 };

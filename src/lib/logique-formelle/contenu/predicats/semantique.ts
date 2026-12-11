@@ -21,6 +21,7 @@ export const semantique: Chapitre = {
     { id: "interpretations", nom: "Interprétations objectuelle et substitutionnelle (aperçu)" },
     { id: "substitution", nom: "Lemme de substitution" },
     { id: "isomorphisme", nom: "Isomorphismes de structures" },
+    { id: "emplois-sat-po", nom: "M ⊨ φ, Γ ⊨ φ et ⊨ φ au premier ordre" },
   ],
   sections: [
     {
@@ -257,6 +258,11 @@ export const semantique: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "le même ⊨, avec une structure à sa gauche",
+          t: "Le signe $⊨$ est celui du chapitre « Conséquence et équivalence » de la logique propositionnelle : là, une valuation $v$ se plaçait à sa gauche ($v ⊨ φ$), ici c'est une structure. Il faut distinguer trois écritures : *M ⊨ φ* (**une** structure fixée rend l'énoncé $φ$ vrai : cela peut être vrai pour *M* et faux pour *N*), $Γ ⊨ φ$ (**toute** structure qui rend vrais les énoncés de $Γ$ rend $φ$ vrai) et $⊨ φ$ (l'énoncé est vrai dans **toutes** les structures : il est valide). Dans les trois cas, le signe dit « rend vrai » ; seul change ce qu'on met à gauche."
+        },
+        {
           b: "retenir",
           t: [
             "Une structure : un domaine non vide, des constantes, des prédicats (extensions), des fonctions totales.",
@@ -309,7 +315,7 @@ export const semantique: Chapitre = {
         {
           b: "thm",
           nom: "les isomorphes sont indiscernables",
-          t: "Si *h* est un isomorphisme de *M* sur *N*, alors pour toute formule $φ$ et toute assignation *g* dans *M*, *M ⊨ φ[g]* si et seulement si *N ⊨ φ[h∘g]*. En particulier, deux structures isomorphes rendent vrais les mêmes énoncés.",
+          t: "Si *h* est un isomorphisme de *M* sur *N*, alors pour toute formule $φ$ et toute assignation *g* dans *M*, *M ⊨ φ[g]* si et seulement si *N ⊨ φ[h∘g]* (la composée *h∘g* donne à chaque variable l'image par *h* de la valeur que lui donnait *g* ; le signe ∘ désigne ailleurs la fusion de la logique de la pertinence, chapitre « Les systèmes R et E », et la composition des relations en logique dynamique). En particulier, deux structures isomorphes rendent vrais les mêmes énoncés.",
           preuve: "Par induction sur $φ$. Pour les termes, *h* commute avec les interprétations, donc la valeur dans *N* d'un terme sous *h∘g* est l'image par *h* de sa valeur dans *M* sous *g*. L'identité est préservée parce que *h* est injective, les prédicats par définition. Pour $∀x ψ$, comme *h* est surjective, les variantes de *h∘g* en $x$ sont exactement les *h∘g[x↦d]*, quand *d* parcourt le domaine de *M*.",
         },
         {
@@ -873,6 +879,45 @@ export const semantique: Chapitre = {
       question: "Combien de structures **deux à deux non isomorphes** y a-t-il sur un domaine à deux éléments pour un seul prédicat à une place $F$ ?",
       reponse: 3,
       pourquoi: "Seule compte la taille de l'extension de $F$ : 0, 1 ou 2 éléments. Les deux structures où $F$ est vrai d'un seul élément sont isomorphes (on échange 1 et 2).",
+    },
+    {
+      id: "sy32",
+      niveau: 3,
+      notions: [
+        "emplois-sat-po"
+      ],
+      type: "qcm",
+      question: "Quelle est la différence entre « *M ⊨ φ* » et « $⊨ φ$ » (avec rien à gauche du signe) ?",
+      options: [
+        {
+          t: "« *M ⊨ φ* » parle d'une structure donnée ; « $⊨ φ$ » dit que $φ$ est vrai dans toutes les structures.",
+          juste: true,
+          pourquoi: "Le premier est un fait sur *M*, qui peut changer d'une structure à l'autre ; le second dit que l'énoncé est valide."
+        },
+        {
+          t: "Aucune : ce sont deux écritures de la validité.",
+          pourquoi: "Un énoncé peut être vrai dans *M* sans être valide : $∃x Fx$ est vrai dans une structure où $F$ a un élément, et faux dans une où $F$ est vide."
+        },
+        {
+          t: "« $⊨ φ$ » parle d'une seule structure, « *M ⊨ φ* » de toutes.",
+          pourquoi: "C'est l'inverse."
+        },
+        {
+          t: "« *M ⊨ φ* » dit que $φ$ est démontrable à partir de *M*.",
+          pourquoi: "La démontrabilité s'écrit $⊢$ ; $⊨$ parle de vérité dans une structure."
+        }
+      ]
+    },
+    {
+      id: "sy33",
+      niveau: 3,
+      notions: [
+        "emplois-sat-po"
+      ],
+      type: "vraifaux",
+      affirmation: "Si un énoncé $φ$ vérifie *M ⊨ φ* pour une structure *M*, alors $⊨ φ$.",
+      juste: false,
+      pourquoi: "*M ⊨ φ* dit seulement que $φ$ est vrai dans *M*. Il faut que $φ$ soit vrai dans **toutes** les structures pour que $⊨ φ$ : $∃x Fx$ est vrai dans une structure où $F$ a un élément, mais faux dans celle où $F$ est vide."
     },
     {
       id: "s34",

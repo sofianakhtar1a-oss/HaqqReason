@@ -16,6 +16,10 @@ export const deduction: Chapitre = {
     { id: "heyting-alg", nom: "L'algèbre de Heyting" },
     { id: "admissibles", nom: "Formules de Harrop, règles admissibles, indépendance des connecteurs" },
     { id: "strategies", nom: "Stratégies et erreurs de preuve intuitionnistes" },
+    {
+      "id": "signes",
+      "nom": "Les signes ⊢, ⇒, ≤ : dérivabilité et implication de l'algèbre"
+    },
   ],
   sections: [
     {
@@ -34,6 +38,14 @@ export const deduction: Chapitre = {
             "**Gentzen** (*Untersuchungen über das logische Schließen*, 1934-1935) introduit la déduction naturelle sous deux versions : **NJ** (intuitionniste, J pour *intuitionistisch*) et **NK** (classique, K pour *klassisch*), la seconde obtenue en ajoutant à la première le tiers exclu comme axiome. Il définit aussi les calculs de séquents **LJ** et **LK**, où le passage de l'un à l'autre est une restriction : au plus une formule à droite du séquent (voir le chapitre « Le calcul des séquents » de la logique propositionnelle).",
             "**Ingebrigt Johansson** (1937, *Der Minimalkalkül*) retire à IPC l'ex falso et étudie la **logique minimale** : on y garde $⊥$ comme une proposition ordinaire, sans lui donner de pouvoir explosif. Kolmogorov (1925) travaillait déjà dans ce cadre.",
           ],
+        },
+        {
+          "b": "def",
+          "titre": "⊢ : « démontrable à partir de »",
+          "t": [
+            "$Γ ⊢ φ$ se lit « de l'ensemble de prémisses $Γ$, on démontre $φ$ » : c'est une relation entre des formules, définie par un système de règles (voir le chapitre « Langage et métalangage » de la logique de la métathéorie). Sans prémisse, $⊢ φ$ dit que $φ$ est un théorème.",
+            "Le signe ne dit rien du système employé. Ici, $⊢$ désigne la dérivabilité **intuitionniste** ; on met parfois un c en indice (*Γ ⊢c φ*) pour la dérivabilité classique, quand on compare les deux : *Γ ⊢ φ* entraîne *Γ ⊢c φ*, jamais l'inverse en général. Le signe voisin $⊨$ parle de **modèles**, non de preuves ; et $⊩$, qui apparaît au chapitre « Les modèles de Kripke intuitionnistes », parle d'**un monde** d'un modèle (la comparaison des trois est faite là)."
+          ]
         },
         {
           b: "cartes",
@@ -538,6 +550,17 @@ export const deduction: Chapitre = {
       pourquoi: "C'est la propriété de la disjonction (Gödel 1932, Gentzen 1935). Elle échoue en logique classique, où $p ∨ ¬p$ est démontrable sans que $p$ ni $¬p$ le soit.",
     },
     {
+      "id": "s1",
+      "niveau": 2,
+      "notions": [
+        "signes"
+      ],
+      "type": "vraifaux",
+      "affirmation": "En logique intuitionniste, $⊢ p ∨ ¬p$ est faux : la formule n'est pas un théorème, bien qu'elle soit une tautologie classique.",
+      "juste": true,
+      "pourquoi": "$⊢$ parle de dérivabilité dans le système intuitionniste : le tiers exclu n'y est pas dérivable. On écrit *⊢c p ∨ ¬p* pour la dérivabilité classique."
+    },
+    {
       id: "d11",
       niveau: 3,
       notions: ["negation-lois"],
@@ -742,6 +765,34 @@ export const deduction: Chapitre = {
         { t: "L'ensemble vide", pourquoi: "L'ensemble vide est ¬U, pas U ∨ ¬U." },
         { t: "{0}", pourquoi: "{0} n'est pas un ouvert." },
       ],
+    },
+    {
+      "id": "s2",
+      "niveau": 3,
+      "notions": [
+        "signes"
+      ],
+      "type": "qcm",
+      "question": "Dans l'algèbre de Heyting, la notation a ⇒ b désigne…",
+      "options": [
+        {
+          "t": "Le plus grand c tel que c ∧ a ≤ b : un élément de l'algèbre, l'implication de l'algèbre",
+          "juste": true,
+          "pourquoi": "C'est le pseudo-complément relatif : la contrepartie algébrique de $→$."
+        },
+        {
+          "t": "Un théorème du métalangage disant que a entraîne b",
+          "pourquoi": "C'est l'emploi de ⇒ comme flèche du métalangage, autre sens du même signe."
+        },
+        {
+          "t": "La branche d'une analyse par cas dans un terme",
+          "pourquoi": "C'est encore un autre emploi, en λ-calcul."
+        },
+        {
+          "t": "La négation de a ∧ b",
+          "pourquoi": "La négation est a ⇒ 0."
+        }
+      ]
     },
     {
       id: "d18",

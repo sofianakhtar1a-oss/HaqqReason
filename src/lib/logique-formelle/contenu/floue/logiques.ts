@@ -18,6 +18,10 @@ export const logiques: Chapitre = {
     { id: "compacite", nom: "Complétude standard finie forte et limites de la complétude forte (non-compacité de Ł∞)" },
     { id: "decision", nom: "Décidabilité et complexité des tautologies" },
     { id: "classique", nom: "La logique classique comme cas limite" },
+    {
+      "id": "signes-consequence",
+      "nom": "⊢ contre ⊨ et l'exposant φⁿ dans la logique floue"
+    },
   ],
   sections: [
     {
@@ -207,6 +211,14 @@ export const logiques: Chapitre = {
           t: "On peut exiger davantage : que le degré de la conclusion ne soit **jamais inférieur** au plus petit des degrés des prémisses (la **conséquence préservant le degré**, étudiée pour les logiques résiduées par Bou, Esteva, Font, Gil, Godo, Torrens et Verdú, 2009 ; voir aussi le chapitre « Valeurs désignées et conséquence » de la logique « Logiques multivaluées »). Pour une théorie finie γ₁, …, γₙ, elle revient à la validité de γ₁ ∧ … ∧ γₙ → φ (avec la conjonction faible). La conséquence de ce chapitre, qui préserve seulement le degré 1, est la plus courante (Hájek, 1998).",
         },
         {
+          "b": "def",
+          "titre": "⊢ et φⁿ : deux signes à lire avec soin",
+          "t": [
+            "$Γ ⊢ φ$ se lit « φ se **dérive** de Γ » : on part des axiomes de la logique (BL, Ł, G, Π) et des formules de Γ pris comme hypothèses, et l'on applique le modus ponens. C'est une relation de **preuve**, qui se distingue de $Γ ⊨ φ$, relation de **degrés** (voir ci-dessus). Les théorèmes de complétude relient les deux ; voir le chapitre « Langage et métalangage » de la logique de la métathéorie.",
+            "L'exposant de φⁿ désigne ici la **puissance forte** φ ⊗ … ⊗ φ (n fois). Il n'a rien à voir avec la traduction négative φⁿ de Gödel-Gentzen (chapitre « Traductions et propriétés » de la logique intuitionniste) : même typographie, autre emploi."
+          ]
+        },
+        {
           b: "thm",
           nom: "Théorème de la déduction local (BL)",
           t: "Pour toute théorie Γ et formules φ, ψ : $Γ ∪ {φ} ⊢ ψ$ si et seulement s'il existe un entier n ≥ 1 tel que Γ ⊢ φⁿ → ψ, où φⁿ est la conjonction forte φ ⊗ … ⊗ φ (n fois). Il est **local** : l'entier n dépend de la démonstration. Pour Gödel, φⁿ équivaut à φ et on retrouve le théorème de la déduction ordinaire. (Pour les logiques finies Łn, l'entier n est connu d'avance et la preuve y est complète : voir le chapitre « Valeurs désignées et conséquence » de la logique « Logiques multivaluées ».)",
@@ -323,6 +335,34 @@ export const logiques: Chapitre = {
       consigne: "Calcule le « tiers exclu » pour p = 0,2 dans Łukasiewicz.",
     },
     {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "signes-consequence"
+      ],
+      "type": "qcm",
+      "question": "Quelle est la différence entre Γ ⊢ φ et Γ ⊨ φ dans une logique floue ?",
+      "options": [
+        {
+          "t": "⊢ : φ se dérive de Γ par un calcul ; ⊨ : toute valuation qui donne le degré 1 à Γ le donne à φ",
+          "juste": true,
+          "pourquoi": "L'un parle de preuves, l'autre de degrés. La complétude (pour les théories finies) les rapproche."
+        },
+        {
+          "t": "⊢ est la conséquence de degrés, ⊨ la dérivation",
+          "pourquoi": "C'est l'inverse."
+        },
+        {
+          "t": "Aucune : ce sont deux notations du même fait",
+          "pourquoi": "Ce sont deux notions distinctes, qui ne coïncident que par la complétude."
+        },
+        {
+          "t": "⊢ ne s'emploie jamais en logique floue",
+          "pourquoi": "On l'emploie, par exemple dans le théorème de la déduction local."
+        }
+      ]
+    },
+    {
       id: "l7", niveau: 3, notions: ["produit", "comparaison"], type: "floue",
       tnorme: "produit", formule: "¬(p ∧ ¬p)", valuation: { p: 0.5 },
       consigne: "Calcule la non-contradiction ∧ pour le produit, p = 0,5.",
@@ -366,6 +406,17 @@ export const logiques: Chapitre = {
         { t: "$p ⊕ ¬p$", pourquoi: "C'est Łukasiewicz." },
         { t: "$p → p$", pourquoi: "Valide partout." },
       ],
+    },
+    {
+      "id": "sg2",
+      "niveau": 3,
+      "notions": [
+        "signes-consequence"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Dans le théorème de la déduction local de BL, l'exposant de φⁿ est la traduction négative de Gödel-Gentzen de φ.",
+      "juste": false,
+      "pourquoi": "Ici φⁿ est la conjonction forte de n copies de φ ; la traduction négative est un autre emploi de la même typographie, en logique intuitionniste."
     },
     {
       id: "l14", niveau: 4, notions: ["comparaison"], type: "qcm",

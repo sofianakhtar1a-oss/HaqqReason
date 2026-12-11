@@ -122,7 +122,7 @@ export const temps: Chapitre = {
         },
         {
           b: "p",
-          t: "Les deux voies se rejoignent plus qu'elles ne s'opposent. On verra que toute formule à opérateurs de temps se traduit en formule du premier ordre avec des variables d'instants, et que les opérateurs de Kamp, $U$ et $S$, suffisent sur les entiers et sur les réels à dire tout ce que dit cette dernière (voir « La logique des temps de Prior »). Mais le choix a des conséquences philosophiques : si le langage de base est celui des opérateurs, le passé, le présent et le futur sont des notions premières ; si c'est celui des dates, il n'y a que des instants plus ou moins éloignés les uns des autres, et rien ne distingue « maintenant ». Cette différence est au cœur de l'argument de McTaggart, plus loin.",
+          t: "Les deux voies se rejoignent plus qu'elles ne s'opposent. On verra que toute formule à opérateurs de temps se traduit en formule du premier ordre avec des variables d'instants, et que les opérateurs de Kamp, $U$ (« until », « jusqu'à ce que ») et $S$ (« since », « depuis que »), suffisent sur les entiers et sur les réels à dire tout ce que dit cette dernière (voir « La logique des temps de Prior »). Mais le choix a des conséquences philosophiques : si le langage de base est celui des opérateurs, le passé, le présent et le futur sont des notions premières ; si c'est celui des dates, il n'y a que des instants plus ou moins éloignés les uns des autres, et rien ne distingue « maintenant ». Cette différence est au cœur de l'argument de McTaggart, plus loin.",
         },
         {
           b: "retenir",
@@ -148,6 +148,7 @@ export const temps: Chapitre = {
           t: [
             "Avec les opérateurs de Prior ($F$ : « il sera le cas que », $G$ : « il sera toujours le cas que »), le possible de Diodore (« $p$ est vraie maintenant ou le sera ») s'écrit $p ∨ F p$, son nécessaire (« vraie maintenant et jamais fausse ensuite ») s'écrit $p ∧ G p$ et son impossible (« ni vraie, ni jamais vraie ») s'écrit $¬p ∧ ¬F p$.",
             "Ici $F$ et $G$ portent sur l'avenir *strict*, d'où la disjonction et la conjonction avec $p$ : elles y incluent le présent. On note ◇p := p ∨ F p la première lecture et □p := p ∧ G p la seconde : ce sont le ◇ et le □ de la relation « antérieur ou égal ».",
+            "Leurs pendants tournés vers le passé sont $P$ (« il a été le cas que ») et $H$ (« il a toujours été le cas que ») : on les rencontre dès ce chapitre dans les arbres du temps, et le chapitre « La logique des temps de Prior » les définit avec leur dualité. $F$ et $P$ sont les « un jour », $G$ et $H$ les « toujours », comme $◇$ et $□$.",
           ],
         },
         {

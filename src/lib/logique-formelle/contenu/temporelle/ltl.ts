@@ -36,6 +36,7 @@ const brut: Chapitre = {
     { id: "expressivite", nom: "Expressivité : théorème de Kamp, limites, invariance par bégaiement" },
     { id: "traduction", nom: "Traduire du français vers la LTL, et lire une formule LTL" },
     { id: "pieges", nom: "Erreurs fréquentes : portée, vacuité, F contre X, U contre W" },
+    { id: "strict-large", nom: "Futur large (LTL) et futur strict (Prior) : F, G et X F" },
   ],
   sections: [
     {
@@ -250,6 +251,14 @@ const brut: Chapitre = {
           nom: "dualité de F et de G",
           t: `$G φ ≡ ¬F ¬φ$ et $F φ ≡ ¬G ¬φ$. De plus $F φ ≡ ⊤ U φ$.`,
           preuve: "Dire que φ est vraie à tout instant *k ≥ i*, c'est dire qu'il n'existe pas d'instant *k ≥ i* où φ est fausse. Pour la dernière équivalence : $⊤ U φ$ demande un *k ≥ i* où φ est vraie et où ⊤ est vraie avant, ce qui est automatique.",
+        },
+        {
+          b: "piege",
+          titre: "le F et le G de la LTL ne sont pas ceux de Prior",
+          t: [
+            "Chez Prior, $F$ et $G$ portent sur l'avenir **strict** : $G p → p$ n'est pas valide. En LTL, $F$ et $G$ **comptent le présent** (*k ≥ i*) : $G p → p$ y est valide, et $p → F p$ aussi. Les deux familles se rejoignent : le $F φ$ de la LTL équivaut à « $φ$, ou le $F φ$ de Prior », et son $G φ$ à « $φ$, et le $G φ$ de Prior » (ce sont les modalités de Diodore du chapitre « Le temps en logique »). Pour dire en LTL le futur strict de Prior, on écrit $X F φ$ (« à partir du prochain instant, un jour φ ») et $X G φ$.",
+            "Sur les traces infinies, le suivant existe toujours : c'est pourquoi $X F φ$ est bien le $F$ strict, et non un opérateur qui peut manquer d'objet."
+          ]
         },
         {
           b: "h",
@@ -823,6 +832,49 @@ const exercices: Exercice[] = [
     ],
   },
   {
+    id: "c2-l01",
+    niveau: 2,
+    notions: [
+      "strict-large",
+      "futur"
+    ],
+    type: "trace",
+    trace: {
+      prefixe: [
+        [
+          "p"
+        ]
+      ],
+      boucle: [
+        []
+      ]
+    },
+    formule: "F p",
+    instant: 0
+  },
+  {
+    id: "c2-l02",
+    niveau: 2,
+    notions: [
+      "strict-large",
+      "next"
+    ],
+    type: "trace",
+    trace: {
+      prefixe: [
+        [
+          "p"
+        ]
+      ],
+      boucle: [
+        []
+      ]
+    },
+    formule: "X F p",
+    instant: 0,
+    consigne: "Même trace que l'exercice précédent : $p$ n'est vraie qu'à l'instant 0. Le futur **strict** de Prior est ici $X F p$ : est-il vrai à l'instant 0 ?"
+  },
+  {
     id: "ltl14",
     niveau: 3,
     notions: ["dualite", "release"],
@@ -925,6 +977,17 @@ const exercices: Exercice[] = [
     notions: ["satisfiabilite", "recurrence"],
     type: "valide-ltl",
     formule: "¬(G F p ∧ G F ¬p)",
+  },
+  {
+    id: "c2-l03",
+    niveau: 3,
+    notions: [
+      "strict-large"
+    ],
+    type: "vraifaux",
+    affirmation: "En LTL, $G p → p$ est valide ; chez Prior (logique minimale Kt), $G p → p$ ne l'est pas.",
+    juste: true,
+    pourquoi: "En LTL, $G$ compte le présent. Chez Prior, $G$ parle de l'avenir strict : un instant peut être sans futur, ou $p$ y être fausse alors qu'elle est vraie après."
   },
   {
     id: "ltl26",

@@ -54,6 +54,8 @@ export const modalites: Chapitre = {
     { id: "niveaux", nom: "Nécessité logique, métaphysique, physique" },
     { id: "dicto-re", nom: "Modalités de dicto et de re" },
     { id: "portee", nom: "Portée de l'opérateur : □(p → q) et p → □q" },
+    { id: "notations", nom: "Noms (boîte, diamant) et autres écritures de □ et ◇ : L, M, N, P" },
+    { id: "homonymes", nom: "Les mêmes lettres, d'autres sens, dans les logiques voisines" },
   ],
   sections: [
     {
@@ -71,6 +73,14 @@ export const modalites: Chapitre = {
             "Une **modalité** est une manière dont une proposition est vraie ou fausse : nécessairement, possiblement, contingemment, sûrement, de façon obligatoire, depuis toujours…",
             "En logique, on les traite par des **opérateurs modaux**, qui s'appliquent à une phrase entière pour en former une autre. Les deux opérateurs de base sont $□$ (« il est nécessaire que ») et $◇$ (« il est possible que »). Ainsi, $□p$ se lit « il est nécessaire que $p$ » et $◇p$ « il est possible que $p$ ».",
           ],
+        },
+        {
+          b: "rem",
+          titre: "les noms et les autres écritures de □ et ◇",
+          t: [
+            "On appelle $□$ la **boîte** (*box*) et $◇$ le **diamant** (*diamond*) : ce sont leurs noms usuels dans la littérature. Chacun a plusieurs lectures : $□p$ se lit « nécessairement $p$ », « il faut que $p$ », « $p$ est vraie dans tous les mondes envisageables » ; $◇p$ se lit « possiblement $p$ », « il se peut que $p$ », « $p$ est vraie dans au moins un monde envisageable » (la clause de vérité exacte est au chapitre « La sémantique de Kripke »).",
+            "Selon les auteurs, les deux opérateurs s'écrivent autrement. Łukasiewicz, Feys et von Wright notent **L** la nécessité et **M** la possibilité (*L p*, *M p*) ; certains manuels écrivent **N** (« necessarily ») et **P** (« possibly »). Les signes ☐ et ◊ ne sont que des variantes typographiques. Ce sont les mêmes opérateurs sous d'autres noms, et ce cours garde $□$ et $◇$. Mais ces lettres servent aussi ailleurs : **M** est le nom du système KT (voir « T, B, S4, S5 et les autres »), et **P** celui de « il a été le cas que » en logique du temps et de « permis » en logique déontique (voir plus bas)."
+          ]
         },
         {
           b: "cartes",
@@ -129,6 +139,15 @@ export const modalites: Chapitre = {
         {
           b: "p",
           t: "Pourquoi une seule logique pour tant de sens ? Parce que, dans chaque cas, « nécessaire » veut dire « vrai dans toutes les situations d'un certain ensemble » et « possible » « vrai dans au moins une ». Seul change l'ensemble de situations considéré : les situations compatibles avec ce que je sais (épistémique), celles où les règles sont respectées (déontique), les instants à venir (temporelle). Les linguistes disent que la modalité est toujours *relative* à une base de conversation (ce qu'on sait, ce que la loi impose, ce que les lois de la nature permettent) : le même mot « devoir » change de sens quand la base change. On étudie donc d'abord le cas aléthique, puis on adapte.",
+        },
+        {
+          b: "piege",
+          titre: "mêmes lettres, autres sens",
+          t: [
+            "Les logiques voisines emploient des lettres qui existent déjà ici, avec un autre sens. Retiens les collisions, elles sont la source d'erreurs de lecture les plus fréquentes :",
+            "**P** : « il a été le cas que » en logique du temps (« La logique des temps de Prior »), « permis » en logique déontique (« Obligation, permission, interdiction »). **F** : « il sera le cas que » en logique du temps, « interdit » en logique déontique. **K** : le savoir de l'agent a ($K_a$, « Savoir et croire »), mais aussi l'axiome de distribution et le système minimal K de ce cours. **B** : la croyance ($B_a$), l'axiome de Brouwer et le système B. **D** : l'axiome de sérialité, et le savoir distribué $D_G$ (« Connaissance commune et distribuée »). **R** : la relation d'accessibilité, mais aussi l'opérateur de libération de la LTL (« LTL : le temps linéaire »). **W** : l'ensemble des mondes, mais aussi « jusqu'à faible » en LTL. **O** : l'obligation déontique, mais aussi le coin O du carré ci-dessous. **A**, **E**, **I**, **O** : les lettres des coins du carré viennent de la syllogistique d'Aristote, et ne sont ni les quantificateurs de chemins de la CTL (A, E), ni l'obligation.",
+            "Devant une lettre, demande-toi toujours dans quelle logique tu es et si elle est opérateur, axiome, système ou ensemble."
+          ]
         },
         {
           b: "kripke",
@@ -466,6 +485,34 @@ export const modalites: Chapitre = {
       consigne: "La nécessité de $p$ revient-elle à l'impossibilité de la négation de $p$ ? La formule $□p ↔ ¬◇¬p$ est-elle valide dans le système K ?",
     },
     {
+      id: "c2-m01",
+      niveau: 1,
+      notions: [
+        "notations"
+      ],
+      type: "qcm",
+      question: "Un vieux manuel écrit « $Mp$ » pour « il est possible que $p$ ». Quel opérateur de ce cours est le même ?",
+      options: [
+        {
+          t: "$◇$ (le diamant).",
+          juste: true,
+          pourquoi: "Łukasiewicz, Feys et von Wright notent M la possibilité : $Mp$ est notre $◇p$."
+        },
+        {
+          t: "$□$ (la boîte).",
+          pourquoi: "$□$ est la nécessité ; la lettre L joue son rôle chez ces auteurs, pas M."
+        },
+        {
+          t: "Aucun : M est un système de logique et non un opérateur.",
+          pourquoi: "M est bien aussi le nom du système KT, mais ici la lettre est suivie d'une formule : c'est l'opérateur de possibilité."
+        },
+        {
+          t: "$¬□p$.",
+          pourquoi: "$¬□p$ dit seulement que $p$ n'est pas nécessaire, ce qui est un autre énoncé."
+        }
+      ]
+    },
+    {
       id: "m08",
       niveau: 2,
       notions: ["modalite", "sortes"],
@@ -525,6 +572,28 @@ export const modalites: Chapitre = {
       dictionnaire: { p: "Il pleut." },
       attendue: "◇p ∧ ◇¬p",
       l: "modale",
+    },
+    {
+      id: "c2-m02",
+      niveau: 2,
+      notions: [
+        "notations"
+      ],
+      type: "vraifaux",
+      affirmation: "Dans la notation L, M, la formule *L p ↔ ¬M¬p* exprime la même dualité que $□p ↔ ¬◇¬p$.",
+      juste: true,
+      pourquoi: "L et M sont $□$ et $◇$ sous d'autres noms : la dualité (nécessaire = non possible que non) ne dépend pas de la lettre choisie."
+    },
+    {
+      id: "c2-m03",
+      niveau: 2,
+      notions: [
+        "homonymes"
+      ],
+      type: "vraifaux",
+      affirmation: "Le $P$ de la logique déontique (« permis ») est le même opérateur que le $P$ de la logique du temps (« il a été le cas que »).",
+      juste: false,
+      pourquoi: "Même lettre, deux opérateurs : l'un parle de normes (« il est permis que »), l'autre du passé (« à un instant antérieur »). Leurs axiomes diffèrent : *O p → P p* (l'obligatoire est permis) n'a aucun équivalent pour le passé."
     },
     {
       id: "m19",
@@ -627,6 +696,63 @@ export const modalites: Chapitre = {
       dictionnaire: { p: "Il pleut." },
       attendue: "□p ∨ □¬p",
       l: "modale",
+    },
+    {
+      id: "c2-m04",
+      niveau: 3,
+      notions: [
+        "homonymes"
+      ],
+      type: "qcm",
+      question: "Dans le carré modal, que désigne le coin « E » ?",
+      options: [
+        {
+          t: "$□¬p$ : il est impossible que $p$ (la proposition universelle négative d'Aristote).",
+          juste: true,
+          pourquoi: "Les lettres A, E, I, O viennent de la syllogistique : A universelle affirmative ($□p$), E universelle négative ($□¬p$), I particulière affirmative ($◇p$), O particulière négative ($◇¬p$)."
+        },
+        {
+          t: "Le quantificateur de chemin « il existe un chemin » de la CTL.",
+          pourquoi: "C'est une autre logique, qui a seulement la même lettre."
+        },
+        {
+          t: "« Tout le monde sait que », l'opérateur $E_G$.",
+          pourquoi: "$E_G$ est épistémique, avec un indice de groupe ; rien à voir avec le coin du carré."
+        },
+        {
+          t: "L'existence d'un individu, notée *E!* en logique libre.",
+          pourquoi: "Encore un autre sens de la lettre E."
+        }
+      ]
+    },
+    {
+      id: "c2-m05",
+      niveau: 3,
+      notions: [
+        "homonymes",
+        "notations"
+      ],
+      type: "qcm",
+      question: "Le nom « M » apparaît dans « le système M » et dans « $Mp$ ». Que peut-on dire ?",
+      options: [
+        {
+          t: "Le système M est un autre nom de KT ; dans $Mp$, M est l'opérateur de possibilité. Seul le contexte les distingue.",
+          juste: true,
+          pourquoi: "Un système (ensemble de formules démontrables) et un opérateur (qui forme une formule) n'ont rien de commun que la lettre."
+        },
+        {
+          t: "M est partout l'opérateur de possibilité, car le système M est le système de la possibilité.",
+          pourquoi: "Faux : le système M est KT, le système de la réflexivité ; la possibilité n'y est pas plus à l'honneur que dans K."
+        },
+        {
+          t: "M est partout un système, jamais un opérateur.",
+          pourquoi: "Faux : chez Łukasiewicz, Feys et von Wright, M est bien l'opérateur de possibilité."
+        },
+        {
+          t: "M désigne un monde de Kripke.",
+          pourquoi: "Les mondes se notent w, v, u ; M s'écrit parfois pour un modèle, jamais pour un monde."
+        }
+      ]
     },
     {
       id: "m27",

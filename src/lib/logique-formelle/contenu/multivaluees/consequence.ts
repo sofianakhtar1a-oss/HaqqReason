@@ -19,6 +19,10 @@ export const consequence: Chapitre = {
     { id: "ts", nom: "Tolérant-strict : l'inférence qui échoue toujours" },
     { id: "suszko", nom: "La réduction de Suszko : bivaluations" },
     { id: "suszko-limites", nom: "La thèse de Suszko : portée et critiques" },
+    {
+      "id": "signes-consequence",
+      "nom": "⊨ et ⊢ dans une matrice ; noms des valeurs (V, F, A, B, N)"
+    },
   ],
   sections: [
     {
@@ -39,6 +43,23 @@ export const consequence: Chapitre = {
           matrice: "LP",
           f: ["p", "¬p ∨ q", "q"],
           legende: "Dans LP (B : à la fois vrai et faux ; V et B désignées), la ligne p = B, q = F désigne les deux prémisses sans désigner la conclusion : le syllogisme disjonctif est invalidé.",
+        },
+        {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "⊨ n'a pas partout la même force",
+              "t": "Dans toute matrice, $Γ ⊨ φ$ se lit « toute valuation qui désigne $Γ$ désigne $φ$ ». Mais *désigner* ne veut pas dire la même chose dans K3 (1 seule), dans LP (1 et ½) ou en logique classique : le même signe donne donc des conséquences différentes. Exemple : $p, ¬p ∨ q ⊨ q$ vaut dans K3 et dans la classique, pas dans LP."
+            },
+            {
+              "titre": "Les noms des valeurs",
+              "t": "Vrai se note 1 ou V ; faux 0 ou F ; la valeur intermédiaire ½ (K3, Ł3), A (B3, dénué de sens), B (LP, FDE : « les deux ») et, pour FDE, N (« aucune »). Dans les matrices du moteur, un nom suit la matrice : K3 et Ł3 emploient 1, ½, 0 ; B3 emploie V, A, F ; LP emploie V, B, F."
+            },
+            {
+              "titre": "⊨ n'est pas ⊢",
+              "t": "⊨ passe par des valuations ; ⊢ (dérivable) passe par un calcul de règles. Une matrice peut avoir un calcul correct et complet, ou n'en avoir aucun qui soit fini (voir la section sur la compacité)."
+            }
+          ]
         },
         {
           b: "thm",
@@ -99,6 +120,11 @@ export const consequence: Chapitre = {
       id: "finitude",
       titre: "Compacité, matrices finies, matrices infinies",
       blocs: [
+        {
+          "b": "def",
+          "titre": "⊢ : dérivable dans un calcul",
+          "t": "$Γ ⊢ φ$ se lit « de $Γ$ on dérive $φ$ » dans un système de règles (chapitre « Langage et métalangage » de la logique de la métathéorie). Un calcul est **correct** quand $Γ ⊢ φ$ entraîne $Γ ⊨ φ$ et **fortement complet** quand $Γ ⊨ φ$ entraîne $Γ ⊢ φ$. C'est ce qui sert dans l'argument ci-dessous."
+        },
         {
           b: "thm",
           nom: "Compacité des matrices finies",
@@ -241,6 +267,48 @@ export const consequence: Chapitre = {
       { t: "La structuralité", pourquoi: "Elle dit que la conséquence est stable par substitution." },
     ] },
     { id: "c07", niveau: 2, notions: ["tarski"], type: "vraifaux", affirmation: "La conséquence de toute matrice est réflexive : si φ appartient à Γ, alors Γ ⊨ φ.", juste: true, pourquoi: "Une valuation qui désigne toutes les formules de Γ désigne en particulier φ." },
+    {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "signes-consequence"
+      ],
+      "type": "consequence-n",
+      "matrice": "K3",
+      "premisses": [
+        "p",
+        "¬p ∨ q"
+      ],
+      "conclusion": "q"
+    },
+    {
+      "id": "sg3",
+      "niveau": 2,
+      "notions": [
+        "signes-consequence"
+      ],
+      "type": "qcm",
+      "question": "Le syllogisme disjonctif (p, ¬p ∨ q ⊨ q) est invalide dans LP et valide dans K3. Quelle est la raison ?",
+      "options": [
+        {
+          "t": "Les tables sont les mêmes, mais LP désigne aussi ½ : une valuation peut désigner les prémisses sans désigner q",
+          "juste": true,
+          "pourquoi": "Avec p = ½ et q = 0, p vaut ½ (désignée), ¬p ∨ q vaut ½ (désignée), et q vaut 0."
+        },
+        {
+          "t": "LP n'a pas de négation",
+          "pourquoi": "Elle existe et laisse ½ en place."
+        },
+        {
+          "t": "K3 désigne plus de valeurs que LP",
+          "pourquoi": "C'est l'inverse : K3 ne désigne que 1."
+        },
+        {
+          "t": "Le signe ⊨ change de table de vérité entre les deux logiques",
+          "pourquoi": "Ce sont les valeurs désignées qui changent, pas les tables."
+        }
+      ]
+    },
     { id: "c08", niveau: 3, notions: ["tarski", "conseq"], type: "consequence-n", matrice: "K3", premisses: ["p ∨ q", "¬p ∨ r"], conclusion: "q ∨ r" },
     { id: "c09", niveau: 3, notions: ["dt-local"], type: "consequence-n", matrice: "L3", premisses: ["p ∧ ¬p"], conclusion: "q" },
     { id: "c10", niveau: 3, notions: ["dt-local"], type: "tautologie-n", matrice: "L3", formule: "(p ∧ ¬p) → q" },
@@ -275,6 +343,20 @@ export const consequence: Chapitre = {
       { t: "elle est une tautologie", pourquoi: "La bivaluation est définie pour toute formule, tautologique ou non." },
       { t: "sa valeur est ½", pourquoi: "½ n'est pas désignée dans la plupart des logiques du cours." },
     ] },
+    {
+      "id": "sg2",
+      "niveau": 3,
+      "notions": [
+        "signes-consequence"
+      ],
+      "type": "consequence-n",
+      "matrice": "LP",
+      "premisses": [
+        "p",
+        "¬p ∨ q"
+      ],
+      "conclusion": "q"
+    },
     { id: "c17", niveau: 4, notions: ["non-compact", "finitaire"], type: "vraifaux", affirmation: "Une logique dont la conséquence n'est pas compacte peut avoir un système de preuve fini (preuves à prémisses en nombre fini) fortement complet.", juste: false, pourquoi: "Si le système était correct et fortement complet, $Γ ⊨ φ$ donnerait $Γ ⊢ φ$, donc $Γ₀ ⊢ φ$ pour une partie finie $Γ₀$ de $Γ$ (une preuve est finie), donc $Γ₀ ⊨ φ$ : la conséquence serait compacte." },
     { id: "c18", niveau: 4, notions: ["non-compact", "finitaire"], type: "qcm", question: "Pour quelles matrices le cours garantit-il une conséquence compacte ?", options: [
       { t: "Toutes les matrices finies, par exemple Ł7", juste: true, pourquoi: "L'espace des valuations est un produit de copies d'un ensemble fini, donc compact." },

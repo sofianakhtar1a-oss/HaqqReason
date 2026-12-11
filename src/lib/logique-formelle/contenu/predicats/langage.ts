@@ -19,6 +19,7 @@ export const langage: Chapitre = {
     { id: "signature", nom: "Signature et langage d'une théorie" },
     { id: "malformees", nom: "Formules bien formées et mal formées" },
     { id: "induction", nom: "Induction sur les formules, lecture unique" },
+    { id: "exists-unique", nom: "Au moins un (∃) et exactement un (∃!)" },
   ],
   sections: [
     {
@@ -202,6 +203,11 @@ export const langage: Chapitre = {
           ],
         },
         {
+          b: "piege",
+          titre: "$∃$ ou $∃!$ ? « Au moins un » ou « exactement un »",
+          t: "$∃x Fx$ dit qu'il y a **au moins un** élément qui est $F$ ; $∃!x Fx$ dit qu'il y en a **exactement un**. Dans un domaine de trois éléments, 1, 2 et 3, où $F$ est vrai de 1 et de 2 seulement, $∃x Fx$ est vraie, $∃!x Fx$ est fausse et $∀x Fx$ est fausse. Traduire « il y a un voleur » par $∃!$, ou « il y a un seul voleur » par $∃$, est une erreur de formalisation : le « un » du français est ambigu entre les deux. Le quantificateur $∃!$ s'exprime avec $∃$, $∀$ et $=$ (c'est son abréviation), et il est étudié en détail au chapitre « L'identité et le dénombrement »."
+        },
+        {
           b: "p",
           t: "Vérifions sur un exemple : $∃!x Fx$ et $∃x(Fx ∧ ∀y(Fy → y = x))$ sont logiquement équivalentes ; c'est exactement l'idée de « un et un seul ».",
         },
@@ -312,7 +318,7 @@ export const langage: Chapitre = {
         {
           b: "rem",
           titre: "d'autres écritures dans les manuels",
-          t: "Tu rencontreras aussi (x) Fx ou (∀x) Fx pour $∀x Fx$, ∼ pour $¬$, ⊃ pour $→$, & pour $∧$, $Fxy$ pour $F(x, y)$, et parfois un point ou un deux-points après le quantificateur (∀x : Fx). Ce sont les mêmes formules sous un autre habit ; cet espace accepte les plus courantes.",
+          t: "Tu rencontreras aussi (x) Fx ou (∀x) Fx pour $∀x Fx$, ∼ pour $¬$, ⊃ pour $→$, & pour $∧$, $Fxy$ pour $F(x, y)$, et parfois un point ou un deux-points après le quantificateur (∀x : Fx). Ce sont les mêmes formules sous un autre habit ; cet espace accepte les plus courantes. Les écritures concurrentes des connecteurs (∼, ⊃, &, le point) sont détaillées au chapitre « Les connecteurs, un par un » de la logique propositionnelle. Retiens surtout que (x) y est le quantificateur universel de Russell : ne le prends pas pour une variable entre parenthèses.",
         },
       ],
     },
@@ -653,6 +659,34 @@ export const langage: Chapitre = {
       pourquoi: "L'écriture infixe est une simple commodité : $x < y$ est la forme usuelle de la formule atomique construite avec le prédicat binaire *<*. Il en va de même de $x ≤ y$, $x ∈ y$ et $x = y$.",
     },
     {
+      id: "sy27",
+      niveau: 2,
+      notions: [
+        "exists-unique"
+      ],
+      type: "qcm",
+      question: "Dans un domaine de trois éléments où $F$ est vrai de deux éléments exactement, que valent $∃x Fx$ et $∃!x Fx$ ?",
+      options: [
+        {
+          t: "$∃x Fx$ est vraie, $∃!x Fx$ est fausse.",
+          juste: true,
+          pourquoi: "Il y a au moins un élément $F$ (il y en a deux) ; il n'y en a pas exactement un."
+        },
+        {
+          t: "Les deux sont vraies.",
+          pourquoi: "$∃!x Fx$ exige qu'il y ait un seul élément $F$, or il y en a deux."
+        },
+        {
+          t: "Les deux sont fausses.",
+          pourquoi: "$∃x Fx$ est vraie dès qu'un élément au moins est $F$."
+        },
+        {
+          t: "$∃x Fx$ est fausse, $∃!x Fx$ est vraie.",
+          pourquoi: "C'est impossible : $∃!x Fx$ entraîne $∃x Fx$."
+        }
+      ]
+    },
+    {
       id: "l17",
       niveau: 3,
       notions: ["portee", "conventions"],
@@ -747,6 +781,17 @@ export const langage: Chapitre = {
         ["F(père(a))", 0, "toutE", 1],
       ],
       consigne: "Instancie la prémisse par un terme composé, non par une simple constante : un terme quelconque peut remplacer $x$.",
+    },
+    {
+      id: "sy28",
+      niveau: 3,
+      notions: [
+        "exists-unique"
+      ],
+      type: "vraifaux",
+      affirmation: "Les formules $∃x Fx$ et $∃!x Fx$ sont équivalentes.",
+      juste: false,
+      pourquoi: "$∃!x Fx$ entraîne $∃x Fx$, mais pas l'inverse : dans une structure où deux éléments sont $F$, $∃x Fx$ est vraie et $∃!x Fx$ fausse."
     },
     {
       id: "l27",

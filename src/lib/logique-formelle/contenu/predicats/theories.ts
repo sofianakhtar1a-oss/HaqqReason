@@ -54,6 +54,7 @@ export const theories: Chapitre = {
     { id: "isomorphisme", nom: "Isomorphisme et équivalence élémentaire" },
     { id: "independance", nom: "Indépendance d'un axiome par un modèle" },
     { id: "definissabilite", nom: "Définissabilité dans une structure" },
+    { id: "trois-equiv", nom: "Les trois ≡ : formules, α-équivalence, structures" },
   ],
   sections: [
     {
@@ -116,6 +117,23 @@ export const theories: Chapitre = {
             "Un **isomorphisme** entre deux structures M et N de même signature est une bijection h du domaine de M sur celui de N qui respecte les symboles : h(c) est la constante c de N, h(f(a₁, …, aₖ)) = f(h(a₁), …, h(aₖ)), et R(a₁, …, aₖ) est vrai dans M si et seulement si R(h(a₁), …, h(aₖ)) est vrai dans N. Deux structures isomorphes sont des copies l'une de l'autre.",
             "Deux structures sont **élémentairement équivalentes**, M ≡ N, quand elles satisfont les **mêmes énoncés** : Th(M) = Th(N).",
           ],
+        },
+        {
+          b: "cartes",
+          items: [
+            {
+              titre: "$φ ≡ ψ$ : deux formules",
+              t: "Équivalence logique : $φ$ et $ψ$ ont la même valeur dans toute structure et sous toute assignation (chapitre « Structures et vérité »)."
+            },
+            {
+              titre: "*φ ≡_α ψ* : deux formules",
+              t: "α-équivalence : même formule aux noms des variables liées près. Relation syntaxique, plus étroite (chapitre « Variables libres et liées, substitution »)."
+            },
+            {
+              titre: "M ≡ N : deux structures",
+              t: "Équivalence élémentaire : *M* et *N* rendent vrais **les mêmes énoncés**. Ce n'est pas l'isomorphisme : les structures (ℚ, <) et (ℝ, <) sont élémentairement équivalentes sans être isomorphes, l'une étant dénombrable et l'autre non."
+            }
+          ]
         },
         {
           b: "thm",
@@ -518,7 +536,7 @@ export const theories: Chapitre = {
         {
           b: "ex",
           titre: "dans (ℕ, +)",
-          t: "L'ordre est défini par $x ≤ y$ ⟺ $∃z x + z = y$. L'élément 0 par $∀y x + y = y$. L'élément 1 par $x ≠ 0 ∧ ∀y(y ≠ 0 → ∃z y = x + z)$ : c'est le plus petit élément non nul. La multiplication, elle, n'est **pas** définissable dans (ℕ, +) (l'arithmétique de Presburger, complète et décidable, n'a pas la force de PA).",
+          t: "L'ordre est défini par $x ≤ y$ ⟺ $∃z x + z = y$ (le signe ⟺ est le « si et seulement si » du métalangage). L'élément 0 par $∀y x + y = y$. L'élément 1 par $x ≠ 0 ∧ ∀y(y ≠ 0 → ∃z y = x + z)$ : c'est le plus petit élément non nul. La multiplication, elle, n'est **pas** définissable dans (ℕ, +) (l'arithmétique de Presburger, complète et décidable, n'a pas la force de PA).",
         },
         {
           b: "ex",
@@ -878,6 +896,34 @@ export const theories: Chapitre = {
       ],
     },
     {
+      id: "sy34",
+      niveau: 3,
+      notions: [
+        "trois-equiv"
+      ],
+      type: "qcm",
+      question: "Que relie le signe ≡ dans « M ≡ N » (équivalence élémentaire) ?",
+      options: [
+        {
+          t: "Deux structures qui rendent vrais les mêmes énoncés.",
+          juste: true,
+          pourquoi: "Th(M) = Th(N) : ce n'est pas l'isomorphisme, qui exige une bijection respectant les symboles."
+        },
+        {
+          t: "Deux formules qui ont la même valeur dans toute structure.",
+          pourquoi: "C'est l'équivalence logique $φ ≡ ψ$, entre formules et non entre structures."
+        },
+        {
+          t: "Deux formules identiques aux noms des variables liées près.",
+          pourquoi: "C'est l'α-équivalence, notée ≡_α."
+        },
+        {
+          t: "Deux structures isomorphes, et seulement elles.",
+          pourquoi: "Des structures isomorphes sont élémentairement équivalentes, mais l'inverse est faux : (ℚ, <) et (ℝ, <) ne sont pas isomorphes."
+        }
+      ]
+    },
+    {
       id: "t30",
       niveau: 4,
       notions: ["groupes", "independance"],
@@ -997,6 +1043,17 @@ export const theories: Chapitre = {
       affirmation: "L'arithmétique de Peano du premier ordre est finiment axiomatisable : il suffit de l'écrire avec un nombre fini d'énoncés.",
       juste: false,
       pourquoi: "Le schéma de récurrence contient un axiome par formule, et l'on ne peut pas le remplacer par un nombre fini d'énoncés (Ryll-Nardzewski, 1952). L'arithmétique de Robinson, sans schéma, est finiment axiomatisable, mais bien plus faible.",
+    },
+    {
+      id: "sy35",
+      niveau: 4,
+      notions: [
+        "trois-equiv"
+      ],
+      type: "vraifaux",
+      affirmation: "Deux structures élémentairement équivalentes sont toujours isomorphes.",
+      juste: false,
+      pourquoi: "Les structures (ℚ, <) et (ℝ, <) satisfont les mêmes énoncés du premier ordre (théorie des ordres denses sans extrémités), mais l'une est dénombrable et l'autre non : il n'y a pas de bijection entre elles."
     },
     {
       id: "t41",

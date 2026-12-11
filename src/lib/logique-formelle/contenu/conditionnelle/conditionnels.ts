@@ -43,6 +43,7 @@ export const conditionnels: Chapitre = {
     { id: "ramsey", nom: "Le test de Ramsey" },
     { id: "typologie", nom: "Autres « si » : concessifs, « biscuits », antécédents impossibles" },
     { id: "indicatif-debat", nom: "Que faire des indicatifs ? Matériel, Stalnaker, Adams" },
+    { id: "trois-si", nom: "→, ⥽, □→, ◇→ : trois portées pour « si… alors »" },
   ],
   sections: [
     {
@@ -94,7 +95,7 @@ export const conditionnels: Chapitre = {
         {
           b: "rem",
           titre: "Des mots et des signes",
-          t: "Le signe $□→$ est celui de **David Lewis** (*Counterfactuals*, 1973) ; **Robert Stalnaker** (1968) écrit *A > B*. Le français dit « contrefactuel » (calque de l'anglais *counterfactual*), ou « conditionnel irréel » en grammaire. Le terme est un peu trompeur : un « contrefactuel » dont l'antécédent se révèle vrai n'est pas pour autant mal formé. On verra que, dans ce cas, il se ramène au conséquent.",
+          t: "Le signe $□→$ est celui de **David Lewis** (*Counterfactuals*, 1973) ; **Robert Stalnaker** (1968) écrit *A > B* (ce *>* n'est pas « plus grand que » : c'est le même connecteur binaire que $□→$). Le français dit « contrefactuel » (calque de l'anglais *counterfactual*), ou « conditionnel irréel » en grammaire. Le terme est un peu trompeur : un « contrefactuel » dont l'antécédent se révèle vrai n'est pas pour autant mal formé. On verra que, dans ce cas, il se ramène au conséquent.",
         },
       ],
     },
@@ -214,6 +215,31 @@ export const conditionnels: Chapitre = {
         {
           b: "rem",
           t: "L'idée de variabilité remonte à **Stalnaker** (1968) et à **Lewis** (1973). Des auteurs récents défendent même un conditionnel strict dont le domaine se déplace avec le contexte (voir, à propos des séquences de Sobel, le chapitre « Ce qui ne vaut plus »). Le chapitre suivant formalise la version à mondes les plus proches.",
+        },
+        {
+          b: "cartes",
+          items: [
+            {
+              titre: "$p → q$ : l'implication matérielle",
+              t: "Vraie en un monde quand $p$ y est fausse ou $q$ y est vraie. Elle ne regarde que **ce monde-ci** : si je ne lâche pas le verre, « si je le lâche, il ne tombe pas » est vraie."
+            },
+            {
+              titre: "$p ⥽ q$ : l'implication stricte",
+              t: "Vraie en un monde quand $p → q$ est vraie en **tous** les mondes accessibles. Elle regarde tous les mondes possibles, sans les classer : un seul contre-exemple, même lointain, la rend fausse. Elle est monotone."
+            },
+            {
+              titre: "$p □→ q$ : le contrefactuel « serait »",
+              t: "Vraie en un monde quand $q$ est vraie dans les mondes **les plus proches** où $p$ est vraie. Elle regarde un morceau des mondes possibles, choisi par la ressemblance avec le monde actuel : « si je lâchais le verre, il tomberait »."
+            },
+            {
+              titre: "$p ◇→ q$ : le contrefactuel « pourrait »",
+              t: "Vraie quand $q$ est vraie dans au moins un des mondes les plus proches où $p$ est vraie : c'est $¬(p □→ ¬q)$. À ne pas confondre avec $p □→ q$ (« serait »), plus fort, ni avec $◇$ (possibilité simple)."
+            }
+          ]
+        },
+        {
+          b: "p",
+          t: "Retiens les trois portées : $→$ regarde un monde, $⥽$ les regarde **tous** sans ordre, $□→$ regarde les **plus proches**. C'est pourquoi les contrefactuels se distinguent des deux autres par leur comportement : ils ne se renforcent pas, ne se transitent pas, ne se contraposent pas (voir « Ce qui ne vaut plus »). Pour la mise en garde sur le signe, ne lis jamais $□→$ comme « $□$ suivi de $→$ » : c'est un seul connecteur binaire."
         },
       ],
     },
@@ -418,6 +444,49 @@ export const conditionnels: Chapitre = {
       consigne: "Au même monde, le contrefactuel « si je lâchais le verre, il ne tomberait pas » est-il vrai ?",
     },
     {
+      id: "c2-n01",
+      niveau: 1,
+      notions: [
+        "trois-si"
+      ],
+      type: "monde",
+      modele: {
+        mondes: [
+          "w1",
+          "w2"
+        ],
+        relations: {
+          "": []
+        },
+        valuation: {
+          l: [
+            "w2"
+          ],
+          t: [
+            "w2"
+          ]
+        },
+        spheres: {
+          w1: [
+            [
+              "w1"
+            ],
+            [
+              "w2"
+            ]
+          ],
+          w2: [
+            [
+              "w2"
+            ]
+          ]
+        }
+      },
+      formule: "l ◇→ ¬t",
+      monde: "w1",
+      consigne: "Le verre : $l$ « je lâche le verre », $t$ « il tombe ». Au monde actuel w1 je ne le lâche pas ; le monde le plus proche où je le lâche est w2, où il tombe. « Si je lâchais le verre, il pourrait ne pas tomber » est-il vrai en w1 ?"
+    },
+    {
       id: "c8",
       niveau: 2,
       notions: ["verifonct"],
@@ -504,6 +573,17 @@ export const conditionnels: Chapitre = {
         { t: "« $p$ est possible et $q$ aussi. »", pourquoi: "Faux : $◇→$ est un connecteur binaire, non une conjonction de possibilités." },
         { t: "« $p$ implique strictement $q$. »", pourquoi: "Faux : l'implication stricte se note $⥽$." },
       ],
+    },
+    {
+      id: "c2-n02",
+      niveau: 2,
+      notions: [
+        "trois-si"
+      ],
+      type: "vraifaux",
+      affirmation: "Au monde actuel du verre (je ne le lâche pas, et si je le lâchais il tomberait), $l → ¬t$ et $l □→ ¬t$ ont la même valeur de vérité.",
+      juste: false,
+      pourquoi: "$l → ¬t$ est vraie : son antécédent est faux en ce monde. $l □→ ¬t$ est fausse : dans le monde le plus proche où je lâche le verre, il tombe. L'implication matérielle ne regarde que le monde actuel ; le contrefactuel regarde le monde le plus proche."
     },
     {
       id: "c16",
@@ -601,6 +681,34 @@ export const conditionnels: Chapitre = {
         { t: "Un indicatif dont la vérité dépend de la faim.", pourquoi: "Faux : la présence des biscuits ne dépend pas de la faim." },
         { t: "Un contrapossible.", pourquoi: "Faux : l'antécédent n'est pas impossible." },
       ],
+    },
+    {
+      id: "c2-n03",
+      niveau: 3,
+      notions: [
+        "trois-si"
+      ],
+      type: "qcm",
+      question: "Parmi $p → q$, $p ⥽ q$ et $p □→ q$, laquelle regarde les mondes les plus proches où $p$ est vraie ?",
+      options: [
+        {
+          t: "$p □→ q$ seule.",
+          juste: true,
+          pourquoi: "Le contrefactuel sélectionne les mondes les plus proches où $p$ est vraie ; $→$ ne regarde que le monde courant, $⥽$ tous les mondes accessibles sans les classer."
+        },
+        {
+          t: "$p ⥽ q$ seule.",
+          pourquoi: "L'implication stricte regarde tous les mondes accessibles, quel que soit leur éloignement."
+        },
+        {
+          t: "$p → q$ seule.",
+          pourquoi: "L'implication matérielle ne regarde que le monde courant."
+        },
+        {
+          t: "Les trois, car ce sont trois lectures du même « si… alors ».",
+          pourquoi: "Ce sont trois connecteurs de portées différentes, qui n'ont pas les mêmes lois (renforcement, transitivité, contraposition)."
+        }
+      ]
     },
     {
       id: "c25",

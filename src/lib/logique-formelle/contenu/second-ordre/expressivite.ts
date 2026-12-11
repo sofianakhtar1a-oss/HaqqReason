@@ -271,8 +271,8 @@ export const expressivite: Chapitre = {
           nom: "la définition de la conjonction",
           t: "*φ ∧ ψ ↔ ∀X((φ → (ψ → X)) → X)* est valide.",
           preuve: [
-            "(→) Supposons $φ$ et $ψ$, et que $φ → (ψ → X)$. Alors $ψ → X$ par $φ$, puis $X$ par $ψ$. Donc $(φ → (ψ → X)) → X$, pour tout $X$ (qui n'apparaît dans aucune hypothèse).",
-            "(←) Supposons la formule universelle. On l'**instancie** par $X := φ ∧ ψ$ : $(φ → (ψ → φ ∧ ψ)) → φ ∧ ψ$. Or la prémisse de cette implication est vraie (introduction de la conjonction). Donc $φ ∧ ψ$. (Ici, $∧$ est le connecteur usuel : on montre l'équivalence avec la définition.)",
+            "(→) (sens de gauche à droite du biconditionnel) Supposons $φ$ et $ψ$, et que $φ → (ψ → X)$. Alors $ψ → X$ par $φ$, puis $X$ par $ψ$. Donc $(φ → (ψ → X)) → X$, pour tout $X$ (qui n'apparaît dans aucune hypothèse).",
+            "(←) (sens de droite à gauche) Supposons la formule universelle. On l'**instancie** par $X := φ ∧ ψ$ : $(φ → (ψ → φ ∧ ψ)) → φ ∧ ψ$. Or la prémisse de cette implication est vraie (introduction de la conjonction). Donc $φ ∧ ψ$. (Ici, $∧$ est le connecteur usuel : on montre l'équivalence avec la définition.)",
           ],
         },
         {

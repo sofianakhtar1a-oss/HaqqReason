@@ -23,6 +23,10 @@ export const godelPost: Chapitre = {
     { id: "godel-taut", nom: "Les tautologies de Gn : une chaîne strictement décroissante" },
     { id: "pigeons", nom: "Le principe des tiroirs et l'impossibilité d'une matrice finie" },
     { id: "jaskowski", nom: "Jaśkowski (1936) et la logique de Gödel-Dummett LC" },
+    {
+      "id": "trois-fleches",
+      "nom": "Trois implications (Kleene, Łukasiewicz, Gödel) et leurs négations"
+    },
   ],
   sections: [
     {
@@ -153,6 +157,39 @@ export const godelPost: Chapitre = {
           legende: "Dans G3, ¬½ = 0, donc ¬¬½ = 1 : le tiers exclu et l'élimination de la double négation tombent.",
         },
         {
+          "b": "h",
+          "t": "Trois implications, trois négations : même signe, trois tables"
+        },
+        {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "→ de Kleene : ¬p ∨ q",
+              "t": "Elle se définit avec ¬ et ∨ : ½ → ½ = ½ et ½ → 0 = ½. Aucune tautologie."
+            },
+            {
+              "titre": "→ de Łukasiewicz : min(1, 1 − a + b)",
+              "t": "Elle mesure la perte de vérité : ½ → ½ = 1, ½ → 0 = ½. Elle a des tautologies, dont p → p."
+            },
+            {
+              "titre": "→ de Gödel : 1 si a ≤ b, sinon b",
+              "t": "Elle est le **résidu** du minimum : ½ → ½ = 1, mais ½ → 0 = 0. Elle ne mesure aucune perte : dès que la vérité baisse, elle prend la valeur du conséquent."
+            },
+            {
+              "titre": "Leurs négations",
+              "t": "Kleene et Łukasiewicz : ¬a = 1 − a, donc ¬½ = ½. Gödel : ¬p abrège p → ⊥, donc ¬½ = 0 et ¬¬½ = 1 (« tout ou rien »). Post : négation cyclique, qui fait monter d'un cran."
+            },
+            {
+              "titre": "Une formule pour les séparer",
+              "t": "Prends p = ½ et la formule $p → ¬p$ : K3 rend ½, Ł3 rend 1, G3 rend 0. Trois logiques, un même signe →, trois valeurs."
+            },
+            {
+              "titre": "Et l'implication classique ?",
+              "t": "Sur {0, 1}, les trois tables coïncident avec l'implication classique ($¬p ∨ q$) : elles ne se séparent qu'avec des valeurs intermédiaires."
+            }
+          ]
+        },
+        {
           b: "p",
           t: "Chaque Gn est une chaîne finie qui forme une algèbre de Heyting : tout théorème intuitionniste y est une tautologie. Mais Gn en valide davantage, et les logiques Gn forment une chaîne **strictement décroissante** : les tautologies de G3 contiennent celles de G4, qui contiennent celles de G5… Leur intersection est la logique de Gödel-Dummett.",
         },
@@ -217,6 +254,34 @@ export const godelPost: Chapitre = {
     { id: "g11", niveau: 2, notions: ["godel-taut"], type: "tautologie-n", matrice: "G3", formule: "¬¬p → p" },
     { id: "g12", niveau: 2, notions: ["godel-taut"], type: "tautologie-n", matrice: "G3", formule: "(p → q) ∨ (q → p)" },
     { id: "g22", niveau: 2, notions: ["sheffer", "completude"], type: "nombre", question: "Combien de fonctions de Sheffer y a-t-il en logique classique à deux valeurs ?", reponse: 2, pourquoi: "Seules la barre de Sheffer ↑ et la flèche de Peirce ↓ engendrent tous les connecteurs." },
+    {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "trois-fleches"
+      ],
+      "type": "valeur-n",
+      "matrice": "K3",
+      "formule": "p → ¬p",
+      "valuation": {
+        "p": "½"
+      },
+      "consigne": "Dans K3, p → ¬p pour p = ½."
+    },
+    {
+      "id": "sg2",
+      "niveau": 2,
+      "notions": [
+        "trois-fleches"
+      ],
+      "type": "valeur-n",
+      "matrice": "L3",
+      "formule": "p → ¬p",
+      "valuation": {
+        "p": "½"
+      },
+      "consigne": "Même formule, dans Ł3 : valeur pour p = ½."
+    },
     { id: "g13", niveau: 3, notions: ["godel-n", "godel-taut"], type: "tautologie-n", matrice: "G3", formule: "p ∨ ¬p" },
     { id: "g14", niveau: 3, notions: ["pigeons"], type: "tautologie-n", matrice: "classique", formule: "(p ↔ q) ∨ (p ↔ r) ∨ (q ↔ r)" },
     { id: "g15", niveau: 3, notions: ["pigeons"], type: "tautologie-n", matrice: "G3", formule: "(p ↔ q) ∨ (p ↔ r) ∨ (q ↔ r)" },
@@ -238,6 +303,48 @@ export const godelPost: Chapitre = {
       { t: "Elle laisse tout inchangé", pourquoi: "Ce serait l'identité." },
     ] },
     { id: "g29", niveau: 3, notions: ["godel-n", "godel-taut"], type: "vraifaux", affirmation: "Toute formule démontrable en logique intuitionniste est une tautologie de G3.", juste: true, pourquoi: "G3 est une chaîne, donc une algèbre de Heyting : elle valide les théorèmes intuitionnistes. Elle en valide davantage, comme $(p → q) ∨ (q → p)$." },
+    {
+      "id": "sg3",
+      "niveau": 3,
+      "notions": [
+        "trois-fleches"
+      ],
+      "type": "valeur-n",
+      "matrice": "G3",
+      "formule": "p → ¬p",
+      "valuation": {
+        "p": "½"
+      },
+      "consigne": "Même formule, dans G3 : valeur pour p = ½."
+    },
+    {
+      "id": "sg4",
+      "niveau": 3,
+      "notions": [
+        "trois-fleches"
+      ],
+      "type": "qcm",
+      "question": "Quelle négation donne ¬½ = 0 ?",
+      "options": [
+        {
+          "t": "Celle de Gödel, qui abrège p → ⊥",
+          "juste": true,
+          "pourquoi": "Dans Gn, ¬a vaut 1 si a = 0 et 0 sinon : ¬½ = 0."
+        },
+        {
+          "t": "Celle de Łukasiewicz",
+          "pourquoi": "Elle vaut 1 − a : ¬½ = ½."
+        },
+        {
+          "t": "Celle de Kleene",
+          "pourquoi": "Elle vaut aussi 1 − a : ¬½ = ½."
+        },
+        {
+          "t": "Celle de Post à trois valeurs",
+          "pourquoi": "La négation cyclique de Post envoie ½ sur 1."
+        }
+      ]
+    },
     { id: "g16", niveau: 4, notions: ["pigeons", "godel-taut"], type: "tautologie-n", matrice: "G3", formule: "(p ↔ q) ∨ (p ↔ r) ∨ (p ↔ s) ∨ (q ↔ r) ∨ (q ↔ s) ∨ (r ↔ s)" },
     { id: "g17", niveau: 4, notions: ["pigeons", "godel-taut"], type: "tautologie-n", matrice: "G4", formule: "(p ↔ q) ∨ (p ↔ r) ∨ (p ↔ s) ∨ (q ↔ r) ∨ (q ↔ s) ∨ (r ↔ s)" },
     { id: "g18", niveau: 4, notions: ["pigeons"], type: "force", modele: troisFeuilles, formule: "(p ↔ q) ∨ (p ↔ r) ∨ (q ↔ r)", monde: "w0", consigne: "La disjonction est-elle forcée à la racine de cet arbre ?" },

@@ -17,6 +17,10 @@ export const motivations: Chapitre = {
     { id: "normalite", nom: "Accord avec la logique classique sur 1 et 0" },
     { id: "comptage", nom: "Combien de connecteurs possibles ?" },
     { id: "lectures", nom: "Lire la troisième valeur : ni probabilité, ni degré imposé" },
+    {
+      "id": "signes-noyau",
+      "nom": "Les signes du noyau : ∧ et ∨ comme min et max, ¬ comme 1 − a, et l'implication à venir"
+    },
   ],
   sections: [
     {
@@ -190,6 +194,14 @@ export const motivations: Chapitre = {
           t: "Voici un premier exemple, qui servira de noyau aux chapitres suivants. Sur les valeurs 1, ½, 0, les connecteurs $¬$, $∧$ et $∨$ se calculent ainsi : la négation envoie a sur 1 − a, la conjonction prend le plus petit, la disjonction le plus grand. On appelle ce noyau les *tables de départ* : Łukasiewicz et Kleene s'accordent sur ces trois connecteurs et diffèrent par l'implication.",
         },
         {
+          "b": "rem",
+          "titre": "Lire ∧, ∨, ¬ — et attendre pour →",
+          "t": [
+            "Sur l'échelle 0 < ½ < 1, $∧$ prend la **plus petite** valeur (le minimum, ou « min »), $∨$ la **plus grande** (le maximum, « max ») et $¬$ envoie a sur 1 − a. Sur 0 et 1, on retrouve les tables classiques : ces trois connecteurs sont donc des **prolongements** des connecteurs classiques, comme le veut la propriété de normalité vue ci-dessous.",
+            "Le noyau ne dit rien de l'implication $→$, parce que c'est elle qui sépare les logiques : il y a plusieurs façons de la prolonger. Les chapitres suivants en donnent trois (celle de Kleene, $¬p ∨ q$ ; celle de Łukasiewicz, min(1, 1 − a + b) ; celle de Gödel, qui vaut 1 si a ≤ b et b sinon). Avant d'avoir lu leurs chapitres, quand un exercice emploie $→$ dans K3, c'est la première : $p → q$ vaut $¬p ∨ q$, et $p ↔ q$ la conjonction de $p → q$ et de $q → p$. Le signe ≝ se lit « est défini comme » : on écrit ces définitions $p → q ≝ ¬p ∨ q$."
+          ]
+        },
+        {
           b: "matrice",
           matrice: "K3",
           operateurs: ["et", "ou"],
@@ -302,6 +314,49 @@ export const motivations: Chapitre = {
     ] },
     { id: "m18", niveau: 2, notions: ["valuation"], type: "tautologie-n", matrice: "K3", formule: "p ∨ ¬p" },
     { id: "m24", niveau: 2, notions: ["comptage"], type: "nombre", question: "Combien de connecteurs unaires distincts y a-t-il avec trois valeurs ?", reponse: 27, pourquoi: "Une fonction unaire à trois valeurs choisit une image parmi 3 pour chacun des 3 arguments : 3³ = 27." },
+    {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "signes-noyau"
+      ],
+      "type": "valeur-n",
+      "matrice": "K3",
+      "formule": "p → q",
+      "valuation": {
+        "p": "½",
+        "q": "0"
+      },
+      "consigne": "Dans K3, p → q vaut ¬p ∨ q. Complète la valeur pour p = ½ et q = 0."
+    },
+    {
+      "id": "sg2",
+      "niveau": 2,
+      "notions": [
+        "signes-noyau"
+      ],
+      "type": "qcm",
+      "question": "Avec les tables de départ, que valent ½ ∧ ½ et ½ ∨ ½ ?",
+      "options": [
+        {
+          "t": "½ et ½ : le minimum et le maximum de deux valeurs égales",
+          "juste": true,
+          "pourquoi": "∧ prend le plus petit, ∨ le plus grand ; deux valeurs égales rendent cette valeur."
+        },
+        {
+          "t": "0 et 1",
+          "pourquoi": "Ce serait un comportement « fort » (les conjonction et disjonction fortes de Łukasiewicz, vues au chapitre suivant), qui n'est pas celui de ∧ et ∨."
+        },
+        {
+          "t": "1 et 1",
+          "pourquoi": "Rien ne les porte à 1 : le maximum de ½ et ½ est ½."
+        },
+        {
+          "t": "0 et 0",
+          "pourquoi": "Le minimum de ½ et ½ est ½, pas 0."
+        }
+      ]
+    },
     { id: "m19", niveau: 3, notions: ["valuation"], type: "tautologie-n", matrice: "classique", formule: "p ∨ ¬p" },
     { id: "m20", niveau: 3, notions: ["valuation"], type: "consequence-n", matrice: "K3", premisses: ["p ∧ q"], conclusion: "p" },
     { id: "m21", niveau: 3, notions: ["valuation", "matrice"], type: "table-n", matrice: "K3", formules: ["p ∨ q", "p ∧ q"], consigne: "Complète ces deux colonnes, pour les neuf valuations." },

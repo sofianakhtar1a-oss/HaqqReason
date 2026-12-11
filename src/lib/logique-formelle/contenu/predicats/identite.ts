@@ -59,6 +59,7 @@ export const identite: Chapitre = {
     { id: "portee-russell", nom: "Portée d'une description et négation" },
     { id: "deduction-egal", nom: "L'identité dans la déduction : =I et =E" },
     { id: "modeles-egal", nom: "Structures où = est l'identité : taille du domaine" },
+    { id: "egal-contre-equiv", nom: "= contre ↔ contre ≡" },
   ],
   sections: [
     {
@@ -76,6 +77,14 @@ export const identite: Chapitre = {
             "$s = t$ est vraie dans une structure quand les termes $s$ et $t$ **désignent le même élément** du domaine. Ce n'est pas un prédicat comme les autres : on ne le choisit pas en construisant la structure, il est **fixé** une fois pour toutes. Dans toute structure, $x = y$ est vraie exactement pour les couples ($d$, $d$).",
             "On dit qu'on travaille avec **identité** (ou « avec égalité »). Le chapitre « Structures et vérité » parle de structures *normales* pour désigner celles où $=$ est interprété ainsi.",
           ],
+        },
+        {
+          b: "piege",
+          titre: "$=$, $↔$ et $≡$ : trois signes qui se ressemblent",
+          t: [
+            "Le signe $=$ relie deux **termes** (deux noms d'individus) et forme une formule atomique : $a = b$. Le biconditionnel $↔$ relie deux **formules** : $Fx ↔ Gx$. Le signe $≡$ appartient au métalangage et relie deux formules pour dire qu'elles ont toujours la même valeur. Mettre l'un à la place de l'autre produit des écritures sans sens : *F = G* n'est pas une formule du premier ordre, car *F* et *G* ne sont pas des termes.",
+            "Dire que deux prédicats ont les mêmes éléments s'écrit $∀x(Fx ↔ Gx)$ ; dire qu'ils sont identiques demande de quantifier sur les prédicats eux-mêmes, ce que fait le second ordre (voir le chapitre « Quantifier sur les propriétés »). Pour les deux emplois du signe $=$ comme égalité entre valeurs, ou comme égalité entre formules, voir l'encadré « ↔, ⇔, ≡ et = » du chapitre « Les connecteurs, un par un »."
+          ]
         },
         {
           b: "h",
@@ -849,6 +858,45 @@ export const identite: Chapitre = {
       affirmation: "La relation $≠$ est transitive : si $a ≠ b$ et $b ≠ c$, alors $a ≠ c$.",
       juste: false,
       pourquoi: "Contre-exemple : $a = c$. Prends un domaine à deux éléments, 1 et 2, $a$ et $c$ désignant 1, et $b$ désignant 2 : $a ≠ b$ et $b ≠ c$, mais $a = c$.",
+    },
+    {
+      id: "sy36",
+      niveau: 3,
+      notions: [
+        "egal-contre-equiv"
+      ],
+      type: "qcm",
+      question: "Quelle écriture exprime que $F$ et $G$ sont vrais exactement des mêmes éléments, au premier ordre ?",
+      options: [
+        {
+          t: "$∀x(Fx ↔ Gx)$",
+          juste: true,
+          pourquoi: "Pour chaque élément, $Fx$ et $Gx$ ont la même valeur : les deux prédicats ont la même extension."
+        },
+        {
+          t: "*F = G*",
+          pourquoi: "Le signe $=$ relie des termes ; $F$ et $G$ sont des prédicats, et cette écriture n'est pas une formule du premier ordre."
+        },
+        {
+          t: "$F ≡ G$",
+          pourquoi: "Le signe $≡$ relie deux formules dans le métalangage, et ni $F$ ni $G$ n'est une formule à elle seule."
+        },
+        {
+          t: "$∃x(Fx ↔ Gx)$",
+          pourquoi: "Cela dit seulement qu'il existe un élément où les deux ont la même valeur, ce qui est beaucoup plus faible."
+        }
+      ]
+    },
+    {
+      id: "sy37",
+      niveau: 3,
+      notions: [
+        "egal-contre-equiv"
+      ],
+      type: "vraifaux",
+      affirmation: "Si $a$ et $b$ sont deux constantes, *a ↔ b* est une formule du premier ordre.",
+      juste: false,
+      pourquoi: "Le biconditionnel relie des formules, et une constante est un terme. On écrit $a = b$ pour dire que les deux noms désignent le même individu."
     },
     {
       id: "i24",

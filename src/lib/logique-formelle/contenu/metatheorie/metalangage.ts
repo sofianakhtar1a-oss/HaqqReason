@@ -18,6 +18,7 @@ export const metalangage: Chapitre = {
     { id: "metatheoremes", nom: "Métathéorèmes ; règles dérivées et règles admissibles" },
     { id: "recurrence-formules", nom: "Récurrence sur les formules" },
     { id: "recurrence-demos", nom: "Récurrence sur les démonstrations" },
+    { id: "lexique-meta", nom: "Lexique des signes du métalangage (⊢, ⊨, ⇒, ≡, :=, □)" },
   ],
   sections: [
     {
@@ -47,6 +48,39 @@ export const metalangage: Chapitre = {
         {
           b: "p",
           t: "Le métalangage a ses propres symboles. Les lettres grecques $φ$, $ψ$, $χ$ désignent des formules quelconques (on les appelle des **métavariables** ou des lettres schématiques) ; $Γ$, $Δ$, $Σ$ désignent des ensembles de formules. Les signes $⊢$ et $⊨$ expriment des relations entre un ensemble de formules et une formule. Aucun de ces signes n'est un connecteur du langage-objet : on ne peut pas les enchâsser dans une formule, et « $Γ ⊢ φ$ » n'est ni vrai ni faux *dans* une structure, mais vrai ou faux tout court, comme une phrase d'arithmétique.",
+        },
+        {
+          b: "cartes",
+          items: [
+            {
+              titre: "$⊢$ et $⊬$",
+              t: "$Γ ⊢ φ$ : dérivabilité dans un système (ce chapitre). Le même signe sépare aussi deux listes dans un séquent $Γ ⊢ Δ$, objet qu'on peut écrire sans le démontrer (chapitre « Le calcul des séquents » de la logique propositionnelle), et note, dans $S ⊢ □$, la réfutation d'un ensemble de clauses par résolution. $⊬$ nie l'existence de la preuve."
+            },
+            {
+              titre: "$⊨$ et $⊭$",
+              t: "La vérité à la place de la preuve : $v ⊨ φ$, $Γ ⊨ φ$ et $⊨ φ$ en logique propositionnelle (chapitre « Conséquence et équivalence »), *M ⊨ φ[g]*, *M ⊨ φ* et $Γ ⊨ φ$ au premier ordre (chapitre « Structures et vérité »)."
+            },
+            {
+              titre: "⇒ et ⇔ (aussi ⟹ et ⟺)",
+              t: "Le « implique » et le « si et seulement si » du métalangage, entre deux énoncés *sur* les formules. Dans une preuve d'équivalence, (⇒) et (⇐) désignent les deux sens à démontrer. Voir le chapitre « Conséquence et équivalence » ; à ne pas confondre avec les connecteurs $→$ et $↔$."
+            },
+            {
+              titre: "≡ : trois emplois",
+              t: "Équivalence logique de deux formules ; α-équivalence (≡_α, relation syntaxique) ; équivalence élémentaire de deux structures. Voir le chapitre « Structures et vérité » et le chapitre « Théories et modèles » de la logique des prédicats. Chez Russell et Whitehead, ≡ est même le connecteur du biconditionnel."
+            },
+            {
+              titre: "=, :=, ≝ et ↦",
+              t: "= est l'égalité entre objets ; := et ≝ introduisent une définition ou une valeur ; ↦ décrit ce que devient un élément (« est envoyé sur »). Voir le chapitre « Variables libres et liées, substitution »."
+            },
+            {
+              titre: "∈, ∉, ⊆, ⊇, ∪, ∅ et les accolades",
+              t: "Les signes d'ensembles du métalangage, définis dans le chapitre « Le langage des propositions » (induction structurelle). Dans ce cours, ⊆ admet l'égalité et ⊂ note l'inclusion stricte."
+            },
+            {
+              titre: "□ : trois sens à ne pas mélanger",
+              t: "Clause vide en résolution ; opérateur de nécessité en logique modale ; prouvabilité dans « La logique de la prouvabilité » (□A : A est démontrable dans PA)."
+            }
+          ]
         },
         {
           b: "piege",
@@ -629,6 +663,34 @@ export const metalangage: Chapitre = {
       consigne: "Cette structure est un modèle de la formule, ou non ? Un ensemble qui a un modèle est satisfiable.",
     },
     {
+      id: "sy38",
+      niveau: 2,
+      notions: [
+        "lexique-meta"
+      ],
+      type: "qcm",
+      question: "Dans l'énoncé « $Γ ⊢ φ$ ⇒ $Γ ⊨ φ$ » (la correction), que représente le signe ⇒ ?",
+      options: [
+        {
+          t: "Le « si… alors » du métalangage, entre deux énoncés sur les formules.",
+          juste: true,
+          pourquoi: "On énonce un métathéorème : s'il existe une preuve de $φ$ à partir de $Γ$, alors $φ$ est conséquence sémantique de $Γ$."
+        },
+        {
+          t: "Le connecteur $→$ du langage-objet.",
+          pourquoi: "Les deux côtés sont des énoncés sur les formules, pas des formules : le connecteur n'a pas sa place ici."
+        },
+        {
+          t: "La dérivabilité.",
+          pourquoi: "La dérivabilité s'écrit $⊢$ ; ⇒ unit deux énoncés, dont le premier est précisément une dérivabilité."
+        },
+        {
+          t: "La conséquence sémantique.",
+          pourquoi: "C'est le rôle de $⊨$, qui figure dans le second énoncé."
+        }
+      ]
+    },
+    {
       id: "mt13",
       niveau: 3,
       notions: ["usage-mention", "langage-objet"],
@@ -811,6 +873,17 @@ export const metalangage: Chapitre = {
         { formule: "p → (p → p)", justif: "A1" },
         { formule: "p → p", justif: "MP 4, 3" },
       ],
+    },
+    {
+      id: "sy39",
+      niveau: 4,
+      notions: [
+        "lexique-meta"
+      ],
+      type: "vraifaux",
+      affirmation: "Le signe $⊢$ a exactement le même sens dans « $Γ ⊢ φ$ » (dérivabilité), dans un séquent « $Γ ⊢ Δ$ » et dans « $S ⊢ □$ » (résolution).",
+      juste: false,
+      pourquoi: "Dans « $Γ ⊢ φ$ », on affirme qu'une dérivation existe dans un système. Un séquent est un objet qu'on écrit sans l'affirmer : on peut écrire un séquent non valide. Dans « $S ⊢ □$ », on affirme que l'ensemble de clauses S se réfute par résolution. Les trois emplois sont voisins, mais pas identiques."
     },
     {
       id: "mt28",

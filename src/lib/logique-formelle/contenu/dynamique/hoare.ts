@@ -32,6 +32,7 @@ export const hoare: Chapitre = {
     { id: "wp", nom: "Plus faible précondition (Dijkstra)" },
     { id: "exemple", nom: "Un exemple complet" },
     { id: "completude-cook", nom: "Complétude relative (Cook) et limites" },
+    { id: "accolades", nom: "Les accolades d'un triplet de Hoare : ni ensemble, ni formule, mais P → [C]Q" },
   ],
   sections: [
     {
@@ -46,6 +47,11 @@ export const hoare: Chapitre = {
           b: "def",
           titre: "triplet de Hoare",
           t: "Un **triplet** *{P} C {Q}* se compose d'une **précondition** P, d'un programme C et d'une **postcondition** Q. P et Q sont des formules sur l'état (valeurs des variables). Dans ce chapitre les assertions arithmétiques s'écrivent en italique, par exemple *x ≥ 0*.",
+        },
+        {
+          b: "rem",
+          titre: "accolades, triplets et boîtes",
+          t: "Les accolades de *\\{P\\}* ne forment pas un ensemble : ce sont de simples délimiteurs d'assertions (le même signe sert à écrire l'ensemble des prémisses *\\{p, q\\}* dans d'autres chapitres). Un triplet *\\{P\\} C \\{Q\\}* est un **énoncé** sur le programme $C$, vrai ou faux ; il se traduit en PDL par la formule *P → [C]Q* (correction partielle, voir plus bas) : la boîte *[C]* de la logique dynamique est ce que Hoare écrit avec ses accolades."
         },
         {
           b: "cartes",
@@ -538,6 +544,28 @@ export const hoare: Chapitre = {
       affirmation: "Si wp(C, Q) est vraie en un état s, alors wlp(C, Q) y est vraie aussi.",
       juste: true,
       pourquoi: "wp demande la terminaison et la postcondition ; wlp demande seulement la postcondition quand il y a terminaison : wp implique wlp.",
+    },
+    {
+      id: "c2-h01",
+      niveau: 2,
+      notions: [
+        "accolades"
+      ],
+      type: "vraifaux",
+      affirmation: "Le triplet *\\{P\\} C \\{Q\\}* de Hoare, en correction partielle, est équivalent à la formule PDL *P → [C]Q*.",
+      juste: true,
+      pourquoi: "Si l'on part d'un état vérifiant $P$, tout état atteint par $C$ vérifie *Q* : c'est *P → [C]Q*. La boîte se charge de « si $C$ termine »."
+    },
+    {
+      id: "c2-h02",
+      niveau: 2,
+      notions: [
+        "accolades"
+      ],
+      type: "vraifaux",
+      affirmation: "Dans *\\{P\\} C \\{Q\\}*, les accolades notent l'ensemble des états où $P$ est vraie.",
+      juste: false,
+      pourquoi: "Ce sont des délimiteurs : *\\{P\\}* ne désigne pas un ensemble d'états mais une assertion. Le même signe sert à noter des ensembles ailleurs, d'où le risque de confusion."
     },
   ],
 };

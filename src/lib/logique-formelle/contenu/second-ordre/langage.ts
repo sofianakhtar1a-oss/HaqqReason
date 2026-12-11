@@ -13,6 +13,7 @@ export const langage: Chapitre = {
     { id: "monadique", nom: "Le second ordre monadique" },
     { id: "comprehension", nom: "Le schéma de compréhension" },
     { id: "instanciation", nom: "Instancier une variable de prédicat par une formule" },
+    { id: "variables-so", nom: "∀x contre ∀X : quantifier sur les individus ou sur les propriétés" },
   ],
   sections: [
     {
@@ -33,6 +34,14 @@ export const langage: Chapitre = {
         {
           b: "rem",
           t: "La seule différence entre une lettre fixe comme $F$ et une variable comme $X$ est qu'on peut écrire $∀X$ ou $∃X$ devant la seconde. Dans une structure, $F$ reçoit *une* extension, fixée une fois pour toutes par la structure ; $X$ recevra, au fil de l'évaluation, *chacune* des extensions possibles. Dans ce cours, on garde les majuscules pour les deux ; c'est le quantificateur qui dit si une lettre est liée (variable) ou non (fixe).",
+        },
+        {
+          b: "piege",
+          titre: "$∀x$ et $∀X$ : une lettre qui change tout",
+          t: [
+            "Les deux quantificateurs ne diffèrent que par la casse de la lettre, mais ils ne parcourent pas les mêmes choses. $∀x$ parcourt les **individus** du domaine ; $∀X$ parcourt ses **parties** (ses propriétés). Dans un domaine de trois éléments, $∀x$ prend donc trois valeurs, tandis que $∀X$ en prend huit. Confondre les deux fait changer le sens d'une phrase. Au premier ordre, $∃x(F(x) ∧ ¬G(x))$ dit qu'il y a un **individu** qui est $F$ sans être $G$. Au second ordre, $∃X(X(a) ∧ ¬X(b))$ dit qu'il y a une **propriété** que $a$ possède et que $b$ n'a pas : elle est vraie exactement quand $a$ et $b$ sont deux éléments différents (prendre pour $X$ la partie qui ne contient que $a$), et fausse quand ils coïncident.",
+            "Les conventions varient : certains manuels notent l'arité en exposant (X² pour une variable de relation binaire), d'autres emploient P, Q, R pour les variables de prédicats. Dans ce cours, les minuscules x, y, z sont des variables d'individus et les majuscules X, Y, R des variables de prédicats, et le quantificateur suit la casse de sa variable."
+          ]
         },
         {
           b: "rem",
@@ -327,6 +336,34 @@ export const langage: Chapitre = {
       attendue: "∃R(R(a, b) ∧ ∀x∀y(R(x, y) → R(y, x)))",
     },
     {
+      id: "sy40",
+      niveau: 2,
+      notions: [
+        "variables-so"
+      ],
+      type: "qcm",
+      question: "Dans un domaine de trois éléments, sur combien de valeurs possibles parcourent respectivement $∀x$ et $∀X$ (avec $X$ une variable de propriété) ?",
+      options: [
+        {
+          t: "$∀x$ sur 3 individus ; $∀X$ sur 8 parties.",
+          juste: true,
+          pourquoi: "Un domaine de trois éléments a trois individus et $2³ = 8$ parties, la partie vide et le domaine entier compris."
+        },
+        {
+          t: "$∀x$ sur 3 individus ; $∀X$ sur 3 propriétés aussi.",
+          pourquoi: "Une variable de propriété parcourt toutes les parties du domaine, pas autant que d'individus."
+        },
+        {
+          t: "$∀x$ sur 8 ; $∀X$ sur 3.",
+          pourquoi: "C'est l'inverse."
+        },
+        {
+          t: "Les deux sur 8 valeurs.",
+          pourquoi: "Une variable d'individu parcourt les éléments du domaine, au nombre de trois."
+        }
+      ]
+    },
+    {
       id: "l9",
       niveau: 3,
       notions: ["comprehension"],
@@ -393,6 +430,17 @@ export const langage: Chapitre = {
         { t: "$∀X(X(a, b) ∧ X(c))$", juste: true, pourquoi: "La même variable $X$ est employée avec deux arités (deux places puis une) : ce n'est pas une formule du second ordre usuel." },
         { t: "$∃R R(a, b)$", pourquoi: "Bien formée : une variable binaire appliquée à deux termes." },
       ],
+    },
+    {
+      id: "sy41",
+      niveau: 3,
+      notions: [
+        "variables-so"
+      ],
+      type: "vraifaux",
+      affirmation: "La phrase $∃X(X(a) ∧ ¬X(b))$ est vraie dans une structure exactement quand $a$ et $b$ y désignent deux éléments différents.",
+      juste: true,
+      pourquoi: "Si $a$ et $b$ désignent des éléments différents, la partie qui ne contient que $a$ est une propriété que $a$ possède et que $b$ n'a pas. S'ils désignent le même élément, toute propriété de $a$ est aussi une propriété de $b$ : la phrase est fausse. C'est la définition de Leibniz de l'identité, niée."
     },
     {
       id: "l16",

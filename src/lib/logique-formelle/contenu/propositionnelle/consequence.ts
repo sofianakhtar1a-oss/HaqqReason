@@ -19,6 +19,8 @@ export const consequence: Chapitre = {
     { id: "preuve-semantique", nom: "Contraposition et preuve par cas pour ⊨" },
     { id: "substitution-conseq", nom: "Stabilité de ⊨ par substitution" },
     { id: "decision", nom: "Décider Γ ⊨ φ : finitude et coût" },
+    { id: "cinq-signes", nom: "Cinq signes proches : →, ⊃, ⇒, ⊨, ⊢ (et ⇔)" },
+    { id: "emplois-sat", nom: "Les emplois de ⊨ : v ⊨ φ, Γ ⊨ φ, ⊨ φ" },
   ],
   sections: [
     {
@@ -105,6 +107,39 @@ export const consequence: Chapitre = {
           ],
         },
         {
+          b: "def",
+          titre: "⇒ et ⇔ : le « implique » et le « si et seulement si » du métalangage",
+          t: [
+            "Dans ce chapitre, on écrit ⇒ et ⇔ entre deux énoncés **du métalangage**, c'est-à-dire entre deux phrases que *nous* disons à propos des formules. « A ⇒ B » se lit « si A, alors B » ou « A entraîne B » ; « A ⇔ B » se lit « A si et seulement si B », en abrégé « A ssi B ». Ce sont des abréviations de la langue, comme dans un cours de mathématiques : « n est pair ⇒ n² est pair ».",
+            "Ils ne se placent jamais **dans** une formule : « p ⇒ q » n'est pas une formule du langage, elle n'a pas de table de vérité. À l'intérieur d'une formule, les deux connecteurs correspondants sont $→$ et $↔$. Certains auteurs emploient ⇒ et ⇔ pour ces connecteurs, ou ⟹ et ⟺ (flèches longues) pour le métalangage : le contexte tranche."
+          ]
+        },
+        {
+          b: "cartes",
+          items: [
+            {
+              titre: "$v ⊨ φ$ : une valuation",
+              t: "La valuation $v$ rend $φ$ vraie : $v$ est un modèle de $φ$ (chapitre « Tables de vérité et valuations »). À gauche du signe, **une seule** valuation ; le fait peut être vrai pour $v$ et faux pour une autre."
+            },
+            {
+              titre: "$Γ ⊨ φ$ : des prémisses",
+              t: "Toute valuation qui rend vraies toutes les formules de $Γ$ rend $φ$ vraie : c'est la conséquence, objet de ce chapitre. À gauche du signe, un **ensemble de formules** ; la condition porte sur toutes les valuations."
+            },
+            {
+              titre: "$⊨ φ$ : rien à gauche",
+              t: "Le cas où $Γ$ est vide : $φ$ est vraie sous toute valuation, c'est une tautologie."
+            },
+            {
+              titre: "M ⊨ φ : une structure (premier ordre)",
+              t: "En logique des prédicats, la même écriture se lit « la structure M rend φ vraie » : une structure joue le rôle de la valuation. Voir le chapitre « Structures et vérité » de la logique des prédicats."
+            }
+          ]
+        },
+        {
+          b: "p",
+          t: "C'est donc le même signe à chaque fois, avec le même sens (« rend vraie », « entraîne la vérité de ») ; seul change ce qu'on met à sa gauche : une valuation, un ensemble de formules, rien, une structure."
+        },
+        {
           b: "retenir",
           t: [
             "$Γ ⊨ φ$ : toute valuation qui satisfait $Γ$ satisfait $φ$.",
@@ -155,6 +190,48 @@ export const consequence: Chapitre = {
             "Une valuation peut rendre $p → q$ vraie sans que $p ⊨ q$ : il suffit que $p$ soit faux. La conséquence demande que $p → q$ soit vraie sous **toutes** les valuations, ou, ce qui revient au même, qu'aucune valuation ne rende $p$ vrai et $q$ faux.",
             "Si $p → q$ est seulement contingente (vraie sous certaines valuations, fausse sous d'autres), alors $p ⊭ q$ : une valuation qui la falsifie est un contre-exemple. Pour avoir une conséquence, il faut une **tautologie**, pas une vérité du moment.",
           ],
+        },
+        {
+          b: "h",
+          t: "Cinq signes qu'on prend pour « implique »"
+        },
+        {
+          b: "p",
+          t: "Cinq signes ressemblent à une implication. Un seul est un connecteur du langage ; deux sont des écritures du métalangage qui parlent de vérité ou de démonstration ; un est un vieux nom du connecteur ; un dernier relie deux énoncés quelconques."
+        },
+        {
+          b: "cartes",
+          items: [
+            {
+              titre: "$→$ : le connecteur",
+              t: "Un signe du **langage-objet**. $p → q$ est une formule, vraie ou fausse selon la valuation ; elle peut être niée ou mise dans une autre formule : $¬(p → q)$."
+            },
+            {
+              titre: "⊃ : l'ancienne écriture de $→$",
+              t: "Chez Peano, Russell, Whitehead, Quine, ⊃ note **le même connecteur**. En théorie des ensembles, c'est au contraire l'inclusion renversée (voir le chapitre « Les connecteurs, un par un »)."
+            },
+            {
+              titre: "⇒ : le « implique » du métalangage",
+              t: "Relie deux énoncés sur les formules : « si $φ$ est une tautologie, alors $φ ∨ ψ$ en est une » s'écrit avec ⇒. Ce n'est pas une formule, elle n'a pas de table. On l'emploie aussi en mathématiques pour tout « si… alors » de la langue."
+            },
+            {
+              titre: "$⊨$ : la conséquence sémantique",
+              t: "$Γ ⊨ φ$ : sous **toute** valuation qui satisfait $Γ$, $φ$ est vraie. Parle de **vérité**, indépendamment de tout système de preuve."
+            },
+            {
+              titre: "⊢ : la dérivabilité",
+              t: "$Γ ⊢ φ$ : il existe une **démonstration** de $φ$ à partir de $Γ$ dans un système de règles donné. Parle de **preuves**, pas de valuations. Dans la logique propositionnelle classique, la correction et la complétude font coïncider ⊨ et ⊢ (chapitre « La correction » de la métathéorie), mais ce sont deux définitions."
+            }
+          ]
+        },
+        {
+          b: "ex",
+          titre: "pourquoi ⊨ et ⊢ ne sont pas synonymes",
+          t: "Prends un système de preuve dont la seule règle est le modus ponens et qui n'a **aucun axiome**. Alors $⊨ p → p$ est vrai (c'est une tautologie), mais $⊢ p → p$ est faux : on ne peut rien démontrer sans prémisse ni axiome. Le même énoncé est donc vrai pour ⊨ et faux pour ⊢ : la dérivabilité dépend du système choisi, la conséquence sémantique non."
+        },
+        {
+          b: "rem",
+          t: "L'erreur de lecture la plus fréquente consiste à traiter « → » comme un « donc » ou comme un ⊨ : l'encadré précédent montre pourquoi $p → q$ peut être vraie sans que $p ⊨ q$. Les chapitres sur les systèmes de preuve et la métathéorie reprennent la comparaison entre ⊢ et ⊨, y compris le sens de ⊢ pour un séquent."
         },
         {
           b: "retenir",
@@ -644,6 +721,45 @@ export const consequence: Chapitre = {
       pourquoi: "Quatre lettres figurent dans l'argument ($p$, $q$, $r$, $s$) : 2⁴ = 16 valuations.",
     },
     {
+      id: "sy20",
+      niveau: 2,
+      notions: [
+        "cinq-signes"
+      ],
+      type: "qcm",
+      question: "Lequel de ces signes est un connecteur du langage-objet, qu'on peut écrire à l'intérieur d'une formule ?",
+      options: [
+        {
+          t: "$→$",
+          juste: true,
+          pourquoi: "La flèche est un connecteur : $¬(p → q)$ est une formule."
+        },
+        {
+          t: "⇒",
+          pourquoi: "C'est le « implique » du métalangage : il relie deux énoncés sur les formules, et ne se met pas dans une formule."
+        },
+        {
+          t: "$⊨$",
+          pourquoi: "C'est la conséquence sémantique, relation du métalangage ; « $p ⊨ q$ » n'est pas une formule."
+        },
+        {
+          t: "$⊢$",
+          pourquoi: "C'est la dérivabilité, relation du métalangage aussi."
+        }
+      ]
+    },
+    {
+      id: "sy23",
+      niveau: 2,
+      notions: [
+        "emplois-sat"
+      ],
+      type: "vraifaux",
+      affirmation: "Dans l'écriture $v ⊨ φ$, la lettre $v$ désigne un ensemble de formules.",
+      juste: false,
+      pourquoi: "Ici $v$ est une valuation, c'est-à-dire un choix de V ou F pour chaque lettre. C'est $Γ$ qui désigne un ensemble de formules dans $Γ ⊨ φ$ : le même signe $⊨$ est alors une conséquence, et la condition porte sur toutes les valuations."
+    },
+    {
       id: "c9",
       niveau: 3,
       notions: ["validite-table", "consequence-def"],
@@ -865,6 +981,45 @@ export const consequence: Chapitre = {
       conclusion: "r",
     },
     {
+      id: "sy21",
+      niveau: 3,
+      notions: [
+        "cinq-signes"
+      ],
+      type: "vraifaux",
+      affirmation: "Le signe ⇔ peut figurer à l'intérieur d'une formule du langage propositionnel, au même titre que $↔$.",
+      juste: false,
+      pourquoi: "⇔ est le « si et seulement si » du métalangage ; il relie des énoncés sur les formules. Dans une formule, le connecteur est $↔$. Certains auteurs emploient ⇔ pour le connecteur : c'est une convention de leur livre, qui n'est pas celle de ce cours."
+    },
+    {
+      id: "sy24",
+      niveau: 3,
+      notions: [
+        "emplois-sat"
+      ],
+      type: "qcm",
+      question: "Que signifie l'écriture $⊨ φ$, avec rien à gauche du signe ?",
+      options: [
+        {
+          t: "$φ$ est une tautologie : elle est vraie sous toute valuation.",
+          juste: true,
+          pourquoi: "C'est le cas $Γ$ vide de $Γ ⊨ φ$ : il n'y a aucune condition sur les valuations, donc $φ$ doit être vraie sous toutes."
+        },
+        {
+          t: "$φ$ est vraie sous la valuation courante.",
+          pourquoi: "Ce serait $v ⊨ φ$ ; il y manque la valuation."
+        },
+        {
+          t: "$φ$ est démontrable.",
+          pourquoi: "La démontrabilité s'écrit $⊢ φ$ et dépend d'un système de preuve."
+        },
+        {
+          t: "$φ$ est une contradiction.",
+          pourquoi: "Une contradiction n'est vraie sous aucune valuation, ce qui s'écrirait $¬φ$ valide, soit $⊨ ¬φ$."
+        }
+      ]
+    },
+    {
       id: "c36",
       niveau: 4,
       notions: ["coherence", "consequence-def"],
@@ -899,6 +1054,34 @@ export const consequence: Chapitre = {
       a: "(p → q) → r",
       b: "(¬p → r) ∧ (q → r)",
       explication: "Chaîne : $(p → q) → r ≡ ¬(¬p ∨ q) ∨ r ≡ (p ∧ ¬q) ∨ r ≡ (p ∨ r) ∧ (¬q ∨ r)$, et $p ∨ r ≡ ¬p → r$, $¬q ∨ r ≡ q → r$.",
+    },
+    {
+      id: "sy22",
+      niveau: 4,
+      notions: [
+        "cinq-signes"
+      ],
+      type: "qcm",
+      question: "Un système de preuve n'a que le modus ponens comme règle et aucun axiome. Laquelle de ces affirmations est vraie ?",
+      options: [
+        {
+          t: "$⊨ p → p$ est vrai, mais $⊢ p → p$ est faux.",
+          juste: true,
+          pourquoi: "$p → p$ est une tautologie, donc la conséquence sémantique tient. Mais sans axiome ni prémisse, le système ne démontre rien : la dérivabilité échoue."
+        },
+        {
+          t: "$⊢ p → p$ est vrai, mais $⊨ p → p$ est faux.",
+          pourquoi: "$p → p$ est vraie sous toute valuation, donc $⊨ p → p$ est vrai ; et ce système ne démontre rien."
+        },
+        {
+          t: "Les deux sont vrais, puisque ⊨ et ⊢ signifient la même chose.",
+          pourquoi: "Ils coïncident pour un système correct et complet, pas pour n'importe quel système."
+        },
+        {
+          t: "Les deux sont faux, car $p → p$ ne dit rien.",
+          pourquoi: "C'est une tautologie : elle est vraie sous toute valuation."
+        }
+      ]
     },
     {
       id: "c40",

@@ -253,7 +253,7 @@ export const carre: Chapitre = {
             { titre: "Contradictoires (les trois diagonales)", t: "**A–O**, **E–I** (comme dans le carré) et **U–Y** : U est la négation de Y, car nier « tous du même côté » revient à dire « il y en a des deux côtés »." },
             { titre: "Contraires (le triangle haut)", t: "**A, Y, E** sont contraires deux à deux : au plus une d'elles est vraie. Au point de vue traditionnel (S non vide), exactement une est vraie : tous sont P, aucun n'est P, ou les S se partagent." },
             { titre: "Subcontraires (le triangle bas)", t: "**I, U, O** sont subcontraires deux à deux : l'une au moins est vraie, toujours." },
-            { titre: "Implications", t: "**A ⇒ U**, **E ⇒ U**, **Y ⇒ I**, **Y ⇒ O**, et (comme dans le carré) **A ⇒ I**, **E ⇒ O**. Les sommets forts impliquent leurs voisins faibles." },
+            { titre: "Implications", t: "**A ⇒ U**, **E ⇒ U**, **Y ⇒ I**, **Y ⇒ O**, et (comme dans le carré) **A ⇒ I**, **E ⇒ O**. Le signe ⇒ se lit « implique » : c'est l'implication entre propositions du métalangage, non le connecteur →. Les sommets forts impliquent leurs voisins faibles." },
           ],
         },
         {

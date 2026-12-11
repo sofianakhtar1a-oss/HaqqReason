@@ -15,6 +15,10 @@ export const presupposes: Chapitre = {
     { id: "histoire", nom: "Histoire : Mostowski, Hailperin, Quine, Leonard, Hintikka, Lambert" },
     { id: "libertes", nom: "Logique libre, logique inclusive, logique universellement libre" },
     { id: "motivations", nom: "Les motivations de la logique libre" },
+    {
+      "id": "signes",
+      "nom": "Les signes =, ≡, ≝ et ⊢ : égalité, équivalence, définition, dérivation"
+    },
   ],
   sections: [
     {
@@ -49,6 +53,14 @@ export const presupposes: Chapitre = {
           b: "formule",
           f: "∀x Fx → ∃x Fx",
           legende: "Valide en logique classique. Dans un domaine vide, la prémisse serait vraie « à vide » et la conclusion fausse : seul le présupposé du domaine interdit ce contre-modèle.",
+        },
+        {
+          "b": "rem",
+          "titre": "=, ≡ et ≝ : trois signes qui se ressemblent",
+          "t": [
+            "Le signe **=** appartient au langage du premier ordre : $a = b$ est une **formule**, qui dit que les termes $a$ et $b$ désignent le même objet (voir le chapitre « L'identité et le dénombrement » de la logique des prédicats). Le signe **≡** est du **métalangage** : $φ ≡ ψ$ se lit « $φ$ et $ψ$ sont logiquement équivalentes » (elles ont la même valeur dans toute structure) ; ce n'est pas une formule, c'est une phrase *sur* des formules (voir le chapitre « Conséquence et équivalence » de la logique propositionnelle). Le signe **≝** se lit « est défini comme » : $E!a ≝ ∃x x = a$ introduit une abréviation.",
+            "Un exemple où les confondre trompe : $∀x P ≡ P$ (quand x n'est pas libre dans $P$) est un énoncé *sur* deux formules, qui vaut en logique classique et cesse de valoir quand le domaine peut être vide ; $a = a$, lui, est une formule qu'on peut vérifier dans une structure donnée."
+          ]
         },
         {
           b: "p",
@@ -89,6 +101,11 @@ export const presupposes: Chapitre = {
         {
           b: "p",
           t: "Quand on fait la liste des schémas d'inférence de la logique des prédicats et qu'on demande, pour chacun, s'il survit sans l'un des deux présupposés, on trouve trois familles de principes qui s'effondrent. Ce sont elles que la logique libre va réviser.",
+        },
+        {
+          "b": "rem",
+          "titre": "⊢ et ⊨ dans ce chapitre",
+          "t": "Dans les cartes ci-dessous, $⊢$ marque une inférence **de la logique classique** : « de ceci on tire cela dans le système de preuve classique ». C'est dans cette logique que ces principes sont démontrables ; la logique libre dira dans quelle mesure ils le restent. Les inférences libres se jugent avec **⊨** (au chapitre « Sémantiques négative, positive, neutre ») : $Γ ⊨ φ$ quand $φ$ est vraie dans toute structure à double domaine où $Γ$ l'est. Dérivable ($⊢$) et valide ($⊨$) sont deux notions distinctes (voir le chapitre « Langage et métalangage » de la logique de la métathéorie), qu'on rapproche par la correction et la complétude."
         },
         {
           b: "cartes",
@@ -556,6 +573,45 @@ export const presupposes: Chapitre = {
         { t: "Lambert, en modifiant les règles de la logique.", pourquoi: "C'est la logique libre : on ne donne aucun objet particulier aux termes vides." },
         { t: "Kant, en niant que l'existence soit un prédicat.", pourquoi: "C'est la position de Kant sur l'existence, qui ne concerne pas directement la dénotation des termes." },
       ],
+    },
+    {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "signes"
+      ],
+      "type": "qcm",
+      "question": "Quelle est la nature du signe ≡ dans « ∀x P ≡ P » ?",
+      "options": [
+        {
+          "t": "Un signe du métalangage : « ces deux formules sont logiquement équivalentes »",
+          "juste": true,
+          "pourquoi": "≡ est une relation entre formules, énoncée dans le cours ; ce n'est pas un connecteur du langage formel."
+        },
+        {
+          "t": "Un connecteur du langage, comme ↔",
+          "pourquoi": "↔ est un connecteur ; ≡ parle de ces formules."
+        },
+        {
+          "t": "Le symbole d'identité entre termes",
+          "pourquoi": "L'identité est =, formule du langage."
+        },
+        {
+          "t": "Une définition : « ∀x P est défini comme P »",
+          "pourquoi": "Une définition s'écrit ≝."
+        }
+      ]
+    },
+    {
+      "id": "sg2",
+      "niveau": 2,
+      "notions": [
+        "signes"
+      ],
+      "type": "vraifaux",
+      "affirmation": "E!a ≝ ∃x x = a est une formule du langage de la logique libre, qu'on peut évaluer dans une structure.",
+      "juste": false,
+      "pourquoi": "≝ n'est pas un connecteur : il introduit une abréviation. La formule évaluée est E!a, ou ∃x x = a, séparément."
     },
     {
       id: "p16",

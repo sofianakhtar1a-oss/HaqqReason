@@ -112,6 +112,9 @@ function texte(ou: string, t: string | string[] | undefined, l: LangageId) {
   }
 }
 
+/** Le contrôle d'un texte affiché (formules entre `$…$`, gras, italique), pour les données hors chapitres (page des symboles…). */
+export const verifierTexte = texte;
+
 function bloc(ou: string, b: Bloc, l: LangageId) {
   const lb = ("l" in b && b.l) || l;
   if ("legende" in b && typeof b.legende === "string") texte(ou, b.legende, lb);

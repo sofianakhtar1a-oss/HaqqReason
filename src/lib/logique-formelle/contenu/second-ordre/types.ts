@@ -12,6 +12,7 @@ export const types: Chapitre = {
     { id: "typage", nom: "Le typage simple et ce qu'il interdit" },
     { id: "ordre-sup", nom: "La logique d'ordre supérieur" },
     { id: "curry-howard", nom: "Types et preuves : un aperçu de Curry-Howard" },
+    { id: "fleche-types", nom: "La flèche des types contre la flèche de l'implication" },
   ],
   sections: [
     {
@@ -128,6 +129,14 @@ export const types: Chapitre = {
             "Les types sont définis par : *ι* et $o$ sont des types ; si *α* et *β* sont des types, *(α → β)* en est un.",
             "Une propriété d'individus a le type *ι → o* : on lui donne un individu, elle rend une valeur de vérité. Une relation binaire a le type *ι → ι → o* (la flèche s'associe à droite). Une propriété de propriétés d'individus a le type *(ι → o) → o*.",
           ],
+        },
+        {
+          b: "piege",
+          titre: "la flèche des types n'est pas la flèche de l'implication",
+          t: [
+            "Dans *(α → β)*, la flèche relie deux **types** : c'est le type des fonctions qui, à un objet de type *α*, associent un objet de type *β*. Dans $φ → ψ$, la flèche est le connecteur de l'implication et relie deux **formules**. *ι → o* ne dit donc rien comme formule : c'est la description d'un genre d'objets (les propriétés d'individus), ni vraie ni fausse. Une troisième flèche, ↦, décrit ce que devient un élément : la fonction carré a le type *ι → ι* et s'écrit *n ↦ n²*.",
+            "La correspondance de Curry et Howard, présentée plus bas, identifie pourtant la flèche des types et la flèche de l'implication : c'est un résultat à démontrer, non une confusion d'écriture. Remarque enfin que les deux flèches s'associent à droite, ce qui est cohérent : *ι → ι → o* se lit *ι → (ι → o)*, comme *p → q → r* se lit *p → (q → r)*."
+          ]
         },
         {
           b: "cartes",
@@ -319,6 +328,34 @@ export const types: Chapitre = {
       explication: "Non : ici chaque élément est relié à lui-même, donc la seule partie qui convient est la partie vide, qui n'est pas non vide. La partie « des éléments non réflexifs » existe toujours, mais elle peut être vide.",
     },
     {
+      id: "sy42",
+      niveau: 2,
+      notions: [
+        "fleche-types"
+      ],
+      type: "qcm",
+      question: "Que désigne l'écriture *ι → o* dans la théorie des types simples ?",
+      options: [
+        {
+          t: "Le type des propriétés d'individus : on leur donne un individu, elles rendent une valeur de vérité.",
+          juste: true,
+          pourquoi: "*ι* est le type des individus, *o* celui des valeurs de vérité ; la flèche forme le type des fonctions de l'un dans l'autre."
+        },
+        {
+          t: "Une implication entre la formule *ι* et la formule *o*.",
+          pourquoi: "*ι* et *o* sont des types, non des formules : la flèche n'est pas ici le connecteur."
+        },
+        {
+          t: "La fonction qui à l'individu *ι* associe l'individu *o*.",
+          pourquoi: "*ι* et *o* ne sont pas des individus ; ce sont des types. Une fonction particulière se décrirait avec ↦."
+        },
+        {
+          t: "Une formule vraie dans toute structure.",
+          pourquoi: "Ce n'est pas une formule : elle n'est ni vraie ni fausse."
+        }
+      ]
+    },
+    {
       id: "y8",
       niveau: 3,
       notions: ["russell", "ramifiee"],
@@ -390,6 +427,17 @@ export const types: Chapitre = {
         { t: "*α → β → α*", juste: true, pourquoi: "Elle prend un argument de type *α*, puis un argument de type *β* qu'elle ignore, et rend le premier : de type *α*." },
         { t: "*α → β → β*", pourquoi: "Ce serait le type de *λx. λy. y*." },
       ],
+    },
+    {
+      id: "sy43",
+      niveau: 3,
+      notions: [
+        "fleche-types"
+      ],
+      type: "vraifaux",
+      affirmation: "Dans *ι → ι → o*, la flèche s'associe à droite : c'est le type *ι → (ι → o)* d'une relation binaire.",
+      juste: true,
+      pourquoi: "Comme pour l'implication (*p → q → r* se lit *p → (q → r)*), on groupe à droite. Une relation binaire prend un premier individu, puis un second, et rend une valeur de vérité."
     },
     {
       id: "y15",

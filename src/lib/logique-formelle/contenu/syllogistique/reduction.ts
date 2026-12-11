@@ -26,6 +26,7 @@ export const reduction: Chapitre = {
     { id: "lettres", nom: "Les lettres s, p, m, c et les voyelles du nom" },
     { id: "quatrieme", nom: "La quatrième figure et les modes indirects" },
     { id: "portee", nom: "Portée de la réduction ; la conversion par accident et l'existence" },
+    { id: "fleche-reduction", nom: "La flèche « → » des réductions (se réduit à)" },
   ],
   sections: [
     {
@@ -277,7 +278,7 @@ export const reduction: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Voici, mode par mode, ce que commande chaque nom (le moteur du site a vérifié que chacune de ces réductions aboutit bien au mode visé). « Conclusion » désigne la conclusion du syllogisme réduit, qu'on reconvertit.",
+          t: "Voici, mode par mode, ce que commande chaque nom (le moteur du site a vérifié que chacune de ces réductions aboutit bien au mode visé). « Conclusion » désigne la conclusion du syllogisme réduit, qu'on reconvertit. Dans cette liste, la flèche « → » se lit « se réduit à » : ce n'est ni le connecteur de l'implication, ni la conséquence ⊨, mais le passage d'un mode imparfait au mode parfait de la première figure qui le remplace.",
         },
         {
           b: "cartes",
@@ -439,6 +440,34 @@ export const reduction: Chapitre = {
       consigne: "Convertis par accident « Tout carré est rectangle » : c'est l'opération que commande la lettre p.",
     },
     {
+      id: "sy44",
+      niveau: 2,
+      notions: [
+        "fleche-reduction"
+      ],
+      type: "qcm",
+      question: "Dans le catalogue, « Cesare → Celarent » signifie :",
+      options: [
+        {
+          t: "Cesare se réduit à Celarent : on ramène ce mode de la deuxième figure au mode parfait de la première.",
+          juste: true,
+          pourquoi: "La flèche indique le sens de la réduction, de l'imparfait vers le parfait."
+        },
+        {
+          t: "Si Cesare est valide, alors Celarent est valide : la flèche est le connecteur de l'implication.",
+          pourquoi: "Les deux modes sont valides ; la flèche ne relie pas deux formules, elle décrit une opération sur les modes."
+        },
+        {
+          t: "Celarent a pour conséquence Cesare.",
+          pourquoi: "Ce serait la conséquence ⊨, et dans le sens inverse ; ce n'est pas ce que dit la flèche."
+        },
+        {
+          t: "Cesare et Celarent sont le même syllogisme.",
+          pourquoi: "Ce sont deux modes différents, dans deux figures différentes ; la réduction les relie sans les identifier."
+        }
+      ]
+    },
+    {
       id: "r12",
       niveau: 3,
       notions: ["directe", "lettres"],
@@ -513,6 +542,17 @@ export const reduction: Chapitre = {
       syllogisme: syl("AOO", 2, "animal", "chat", "mammifère"),
       pointDeVue: "booleen",
       demande: ["figure", "mode", "validite", "nom"],
+    },
+    {
+      id: "sy45",
+      niveau: 3,
+      notions: [
+        "fleche-reduction"
+      ],
+      type: "vraifaux",
+      affirmation: "Dans le catalogue des réductions, la flèche « → » est le connecteur de l'implication de la logique propositionnelle.",
+      juste: false,
+      pourquoi: "Le connecteur → relie deux formules et se calcule par une table de vérité. La flèche du catalogue note l'opération « se réduit à » entre deux noms de modes : ce n'est pas une formule."
     },
     {
       id: "r19",

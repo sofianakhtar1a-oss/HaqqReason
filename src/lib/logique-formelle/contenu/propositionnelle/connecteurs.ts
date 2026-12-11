@@ -25,6 +25,12 @@ export const connecteurs: Chapitre = {
     { id: "ni-ni", nom: "« Ni… ni… » et « pas les deux »" },
     { id: "constantes", nom: "Constantes ⊤ et ⊥" },
     { id: "non-vf", nom: "Expressions non vérifonctionnelles" },
+    { id: "signes-imp", nom: "Les signes →, ⊃ : une même implication, deux écritures" },
+    { id: "signes-eq", nom: "Les signes ↔, ⇔, ≡, = qui se ressemblent" },
+    { id: "signes-ou", nom: "Les signes ⊕, ⊻ et le « ou bien » du français" },
+    { id: "ecritures", nom: "Autres écritures de ¬, ∧, ∨ (~, &, ·, +)" },
+    { id: "sheffer-barre", nom: "La barre « | » : Sheffer, programmation, arithmétique" },
+    { id: "constantes-notations", nom: "⊤ ⊥ contre 1 0 et V F" },
   ],
   sections: [
     {
@@ -126,7 +132,7 @@ export const connecteurs: Chapitre = {
             "« Les étudiants ou les enseignants peuvent entrer. »",
             "« Le candidat a une licence ou trois ans d'expérience. »",
             "« Il pleut ou il neige » (peut-être les deux).",
-            "« Soit $p$, soit $q$ » et « ou bien $p$, ou bien $q$ » : souvent exclusifs, voir $⊕$.",
+            "« Soit $p$, soit $q$ » et « ou bien $p$, ou bien $q$ » : souvent exclusifs, voir $⊕$ (le ou exclusif, présenté plus bas dans ce chapitre).",
           ],
           note: "Fausse seulement quand les deux composantes sont fausses. Le symbole vient du latin *vel*, le « ou » inclusif, par opposition à *aut*, plus souvent exclusif.",
         },
@@ -233,6 +239,15 @@ export const connecteurs: Chapitre = {
         },
         {
           b: "piege",
+          titre: "$→$ et ⊃ : une même flèche, deux écritures",
+          t: [
+            "Dans les *Principia Mathematica* de Whitehead et Russell, chez Peano, chez Hilbert et Ackermann et dans bien des manuels de langue anglaise (Quine, Copi…), l'implication matérielle s'écrit avec un « fer à cheval » : *p ⊃ q* se lit comme $p → q$. C'est le même connecteur, avec la même table.",
+            "Le piège vient de la théorie des ensembles, où ⊃ est l'inclusion renversée : « A ⊃ B » veut dire que B est une partie de A, c'est-à-dire « si x est dans B, alors x est dans A ». Lire cette inclusion comme « si A, alors B » inverse le sens de la flèche. Dans un livre de logique le signe sépare des formules ; dans un livre d'ensembles, des ensembles : regarde ce qui l'entoure.",
+            "Les signes ⇒, ⊨ et ⊢, qui ressemblent aussi à une implication sans en être le connecteur, sont comparés au chapitre « Conséquence et équivalence »."
+          ]
+        },
+        {
+          b: "piege",
           titre: "les conditionnels contrefactuels",
           t: "« Si César avait eu une mitrailleuse, il aurait conquis la Gaule plus vite » a un antécédent faux, donc serait vrai au sens matériel — mais « Si César avait eu une mitrailleuse, il aurait perdu la guerre » le serait tout autant. Le français distingue ces deux phrases : l'implication matérielle ne le peut pas. Les logiques conditionnelles étudient ce « si » contrefactuel.",
         },
@@ -267,6 +282,14 @@ export const connecteurs: Chapitre = {
           legende: "Une implication, sa réciproque, sa contraposée et son inverse. Les colonnes 1 et 3 sont identiques ; les colonnes 2 et 4 aussi ; les deux couples diffèrent aux lignes 2 et 3.",
         },
         {
+          b: "def",
+          titre: "le signe $≡$ (équivalence logique)",
+          t: [
+            "Dans l'encadré qui suit, on écrit $≡$. Ce signe se lit « est logiquement équivalent à » : $φ ≡ ψ$ dit que les formules $φ$ et $ψ$ ont **la même table de vérité**, c'est-à-dire la même valeur sous toute valuation. Ainsi $p → q ≡ ¬q → ¬p$ est vrai, et $p → q ≡ q → p$ est faux. Son contraire s'écrit $≢$.",
+            "Ce n'est pas un connecteur : il ne figure jamais à l'intérieur d'une formule, il parle de deux formules depuis le métalangage. La différence avec le biconditionnel $↔$ est expliquée dans la section « Biconditionnel et ou exclusif », et la définition précise au chapitre « Conséquence et équivalence »."
+          ]
+        },
+        {
           b: "thm",
           nom: "Contraposée et réciproque",
           t: "Une implication est équivalente à sa contraposée. Elle n'est pas équivalente à sa réciproque, ni à son inverse ; la réciproque et l'inverse sont équivalentes entre elles.",
@@ -293,7 +316,7 @@ export const connecteurs: Chapitre = {
         },
         {
           b: "p",
-          t: "Dans $p → q$, $p$ est une condition **suffisante** pour $q$ et $q$ une condition **nécessaire** pour $p$ ; dans $p ↔ q$, chacune est nécessaire et suffisante pour l'autre. Le chapitre « Traduire le français en formules » développe ce vocabulaire.",
+          t: "Dans $p → q$, $p$ est une condition **suffisante** pour $q$ et $q$ une condition **nécessaire** pour $p$ ; dans $p ↔ q$ (le biconditionnel, présenté plus bas), chacune est nécessaire et suffisante pour l'autre. Le chapitre « Traduire le français en formules » développe ce vocabulaire.",
         },
         {
           b: "ex",
@@ -336,6 +359,15 @@ export const connecteurs: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "↔, ⇔, ≡ et = : quatre signes qui se ressemblent",
+          t: [
+            "**$↔$** est le connecteur du biconditionnel, dans le langage-objet. **⇔** est le « si et seulement si » du métalangage : il relie deux énoncés *sur* les formules (« $φ ≡ ψ$ ⇔ $φ ↔ ψ$ est une tautologie »), jamais deux formules à l'intérieur d'une formule ; le chapitre « Conséquence et équivalence » en parle. **≡** est ici la relation d'équivalence logique. Mais chez Whitehead et Russell, et chez beaucoup d'auteurs après eux, ≡ note le **connecteur** du biconditionnel (leur *p ≡ q* est notre $p ↔ q$), de même que leur ⊃ est notre $→$. **=** enfin est l'égalité entre **objets** : des nombres, des termes, des valeurs de vérité (v($p$) = v($q$)).",
+            "Pour trancher dans un livre qu'on ne connaît pas : si le signe peut se trouver à l'intérieur d'une formule plus grande (sous une négation, entre parenthèses, dans une conjonction), c'est un connecteur ; s'il relie deux formules dans une phrase qui parle d'elles, c'est une relation.",
+            "L'erreur typique est d'écrire « p ∧ q = q ∧ p » pour dire que les deux formules sont équivalentes. Entre deux formules, le signe = dirait que ce sont les mêmes mots, ce qui est faux : ce sont deux écritures différentes. Il faut écrire $p ∧ q ≡ q ∧ p$. En revanche v($p ∧ q$) = v($q ∧ p$) est correct, car l'égalité porte alors sur deux *valeurs* de vérité."
+          ]
+        },
+        {
           b: "piege",
           titre: "« p ↔ q ↔ r » ne dit pas que les trois sont équivalentes",
           t: "Comme on l'a vu au chapitre « Le langage des propositions », la chaîne $↔$ est refusée sans parenthèses. Pour dire que $p$, $q$ et $r$ ont la même valeur, on écrit $(p ↔ q) ∧ (q ↔ r)$.",
@@ -363,6 +395,15 @@ export const connecteurs: Chapitre = {
           f: ["p ∨ q", "p ⊕ q"],
           colonnes: "finales",
           legende: "Les deux « ou » : seule la première ligne les distingue.",
+        },
+        {
+          b: "rem",
+          titre: "⊕, ⊻ et « ou bien » : un connecteur, plusieurs écritures",
+          t: [
+            "Le ou exclusif s'écrit $⊕$ dans ce cours. On le trouve aussi ⊻ (un ∨ barré), XOR, « ^ » dans les langages C, Java et Python (bit à bit), ou encore « + » dans l'algèbre de Boole modulo 2, où 1 + 1 = 0 ; attention, en électronique « + » note au contraire le $∨$ ordinaire, où 1 + 1 = 1. Toutes ces écritures donnent la même table.",
+            "Le piège de la langue est plus sérieux que celui de l'écriture. « Ou bien… ou bien » et « soit… soit » ne sont pas toujours exclusifs : « Ou bien tu viens, ou bien tu m'appelles » n'interdit pas de faire les deux. Inversement, un simple « ou » est exclusif dans « fromage ou dessert ». Ce n'est pas le mot qui décide, mais le test de la ligne où les deux composantes sont vraies.",
+            "Le signe ⊕ ne désigne pas la même chose dans toutes les logiques. Ici, c'est le ou exclusif. En logique multivaluée de Łukasiewicz et en logique floue, il note la disjonction « forte » (la somme bornée, min(1, a + b)) ; en méréologie, on le rencontre parfois pour la somme de deux choses. Voir le chapitre « La logique de Łukasiewicz » (logique multivaluées) et le chapitre « Normes triangulaires et implications » (logique floue)."
+          ]
         },
         {
           b: "rem",
@@ -409,6 +450,14 @@ export const connecteurs: Chapitre = {
           note: "Vrai seulement quand les deux sont faux. $p ↓ q ≡ ¬(p ∨ q) ≡ ¬p ∧ ¬q$. Non associatif lui aussi.",
         },
         {
+          b: "piege",
+          titre: "$↑$ ou $↓$ ? Deux fois « pas… » mais deux sens",
+          t: [
+            "« Ali et Sara ne viendront pas **tous les deux** » est $p ↑ q$ : l'un des deux peut venir. « **Ni** Ali **ni** Sara ne viendront » est $p ↓ q$ : aucun ne vient. Les deux phrases nient quelque chose, mais $↑$ est vraie sur trois lignes de sa table et $↓$ sur une seule ; les confondre revient à confondre « pas les deux » avec « aucun des deux ».",
+            "Un moyen mnémotechnique : la flèche $↑$, pointe en haut comme $∧$, est le **non-et** ; la flèche $↓$, pointe en bas comme $∨$, est le **non-ou**."
+          ]
+        },
+        {
           b: "p",
           t: "Ces deux connecteurs ont une propriété remarquable : **chacun suffit à exprimer tous les autres**. Avec la seule barre de Sheffer, $¬p ≡ p ↑ p$ ; $p ∧ q ≡ (p ↑ q) ↑ (p ↑ q)$ ; $p ∨ q ≡ (p ↑ p) ↑ (q ↑ q)$. Avec la seule flèche de Peirce, $¬p ≡ p ↓ p$ ; $p ∨ q ≡ (p ↓ q) ↓ (p ↓ q)$ ; $p ∧ q ≡ (p ↓ p) ↓ (q ↓ q)$. C'est pourquoi on peut construire tout circuit numérique avec des portes NAND seules, ou NOR seules. On étudiera ce phénomène, la complétude fonctionnelle, dans un chapitre à part.",
         },
@@ -419,6 +468,11 @@ export const connecteurs: Chapitre = {
             "Charles S. Peirce remarque dès 1880 qu'un seul connecteur suffit, mais son texte reste inédit jusqu'en 1933. Henry Sheffer le redécouvre et le publie en 1913 ; dans sa version d'origine, c'est plutôt le « ni… ni » qu'il note par la barre. L'usage moderne réserve la barre « | » ou « $↑$ » au non-et, et la flèche « $↓$ » au non-ou, qu'on dit parfois « dague de Quine ».",
             "Jean Nicod montre en 1917 qu'on peut bâtir toute la logique propositionnelle avec cette barre, un seul axiome et une seule règle d'inférence.",
           ],
+        },
+        {
+          b: "piege",
+          titre: "la barre « | » n'a pas un seul sens",
+          t: "Hors de la logique, le trait vertical note bien d'autres choses : « a | b » signifie « a divise b » en arithmétique, « {x | P(x)} » se lit « l'ensemble des x tels que P(x) », |x| est la valeur absolue, P(A | B) une probabilité conditionnelle. En programmation (C, Java, JavaScript), « | » est un **ou** bit à bit et « || » un ou logique : c'est donc le contraire du non-et de Sheffer. De même la flèche ↑ désigne chez Knuth l'exponentiation (a ↑ b = a puissance b). Quand tu rencontres l'un de ces signes dans un livre, regarde ce qu'il relie."
         },
         {
           b: "connecteur",
@@ -482,6 +536,68 @@ export const connecteurs: Chapitre = {
         {
           b: "p",
           t: "Le détail de la traduction (« si » contre « seulement si », « sauf si » et « sinon », « ni… ni… » contre « pas les deux », « au moins », « au plus », « exactement », et les ambiguïtés de structure) est l'objet du chapitre « Traduire le français en formules » : on ne le répète pas ici. Retiens pour l'instant que le français renverse parfois le sens de la flèche.",
+        },
+        {
+          b: "h",
+          t: "Les mêmes connecteurs dans d'autres livres"
+        },
+        {
+          b: "p",
+          t: "Un même connecteur s'écrit de plusieurs façons selon les livres, les époques et les disciplines. Voici, connecteur par connecteur, les écritures que tu rencontreras ; toutes désignent la même table de vérité. Les signes qui changent de sens d'un domaine à l'autre viennent ensuite."
+        },
+        {
+          b: "cartes",
+          items: [
+            {
+              titre: "Négation $¬p$",
+              t: "~p (Peano, Russell), p̄ (barre au-dessus, algèbre de Boole), !p (programmation), Np (notation polonaise)."
+            },
+            {
+              titre: "Conjonction $p ∧ q$",
+              t: "p & q, p . q ou pq (juxtaposition), p · q, p && q (programmation), Kpq (polonaise)."
+            },
+            {
+              titre: "Disjonction $p ∨ q$",
+              t: "p v q (la lettre v, du latin vel), p + q (électronique), p || q (programmation), Apq (polonaise). Attention : « + » vaut parfois ou exclusif, voir plus bas."
+            },
+            {
+              titre: "Implication $p → q$",
+              t: "p ⊃ q (Peano, Russell, Whitehead), p ⇒ q (certains manuels, à réserver au métalangage ici), Cpq (polonaise)."
+            },
+            {
+              titre: "Biconditionnel $p ↔ q$",
+              t: "p ≡ q (Russell), p ⇔ q (certains manuels), Epq (polonaise)."
+            },
+            {
+              titre: "Ou exclusif $p ⊕ q$",
+              t: "p ⊻ q, p ≠ q, p ^ q (programmation : ou exclusif bit à bit), p + q modulo 2."
+            },
+            {
+              titre: "Non-et et non-ou",
+              t: "$p ↑ q$ : p | q (Sheffer, NAND). $p ↓ q$ : NOR, et le signe de Peirce. Chez Sheffer, la barre signifiait d'abord « ni… ni », c'est-à-dire notre $↓$."
+            },
+          ]
+        },
+        {
+          b: "cartes",
+          items: [
+            {
+              titre: "Les barres",
+              t: "Une **barre au-dessus** d'une lettre (p̄) est une négation. La **barre verticale** « | » est le non-et de Sheffer (voir l'encadré sur la barre) ; elle veut dire « divise » en arithmétique et « ou bit à bit » en programmation."
+            },
+            {
+              titre: "« + » et le point",
+              t: "En électronique, « + » est le ou ($∨$) et le point ou la juxtaposition le et ($∧$) : 1 + 1 = 1. En algèbre de Boole modulo 2, « + » est au contraire le ou exclusif ($⊕$) : 1 + 1 = 0. La ligne « 1 + 1 » dit de quelle convention il s'agit."
+            },
+            {
+              titre: "Les constantes",
+              t: "$⊤$ et $⊥$ s'écrivent 1 et 0 dans les circuits et en algèbre de Boole, T et F ou true et false en programmation. Dans nos tables, V et F sont des **valeurs**, non des formules : ne les prends pas pour $⊤$ et $⊥$."
+            },
+            {
+              titre: "Devant un signe inconnu",
+              t: "Regarde ce qu'il relie. Entre deux **formules**, à l'intérieur d'une formule plus grande : un connecteur. Entre deux formules dans une phrase qui parle d'elles : une relation du métalangage (≡, ⊨, ⊢, ⇒). Entre des **ensembles** ou des nombres : ce n'est plus de la logique propositionnelle (⊃ et ⊂, + et ·)."
+            }
+          ]
         },
       ],
     },
@@ -758,6 +874,157 @@ export const connecteurs: Chapitre = {
       ],
     },
     {
+      id: "sy7",
+      niveau: 2,
+      notions: [
+        "signes-imp"
+      ],
+      type: "qcm",
+      question: "Dans les *Principia Mathematica* de Russell et Whitehead, que signifie « p ⊃ q » ?",
+      options: [
+        {
+          t: "« si p, alors q » : c'est notre $p → q$.",
+          juste: true,
+          pourquoi: "Le fer à cheval ⊃ est l'ancienne écriture de l'implication matérielle, avec la même table."
+        },
+        {
+          t: "« q est incluse dans p », comme en théorie des ensembles.",
+          pourquoi: "C'est le sens de ⊃ dans un livre d'ensembles ; ici p et q sont des propositions, pas des ensembles."
+        },
+        {
+          t: "« p ou q ».",
+          pourquoi: "La disjonction s'écrit $∨$ (ou « v » chez Russell)."
+        },
+        {
+          t: "« q est démontrable à partir de p ».",
+          pourquoi: "C'est le rôle de ⊢, qui parle de démonstration ; ⊃ est un connecteur."
+        }
+      ]
+    },
+    {
+      id: "sy9",
+      niveau: 2,
+      notions: [
+        "signes-eq"
+      ],
+      type: "qcm",
+      question: "Dans l'énoncé « $φ ≡ ψ$ ⇔ $φ ↔ ψ$ est une tautologie », que fait le signe ⇔ ?",
+      options: [
+        {
+          t: "Il relie deux énoncés du métalangage et se lit « si et seulement si ».",
+          juste: true,
+          pourquoi: "⇔ est le « ssi » de la langue mathématique : il unit deux affirmations *sur* les formules."
+        },
+        {
+          t: "Il est le connecteur du langage-objet, comme $↔$, et peut figurer dans une formule.",
+          pourquoi: "Le connecteur du langage-objet est $↔$. Écrire ⇔ à l'intérieur d'une formule est une faute de langage."
+        },
+        {
+          t: "Il note l'égalité de deux formules.",
+          pourquoi: "L'égalité entre objets s'écrit =. Ici, aucune égalité n'est affirmée."
+        },
+        {
+          t: "Il note la conséquence sémantique.",
+          pourquoi: "La conséquence s'écrit ⊨ ; ⇔ unit deux énoncés, sans parler de valuations."
+        }
+      ]
+    },
+    {
+      id: "sy12",
+      niveau: 2,
+      notions: [
+        "signes-ou"
+      ],
+      type: "vraifaux",
+      affirmation: "Les signes ⊕ et ⊻ désignent la même table de vérité, celle du ou exclusif.",
+      juste: true,
+      pourquoi: "⊻, XOR, « ^ » des langages de programmation, parfois ≢ entre deux formules : ce sont des écritures concurrentes du même connecteur, vrai quand les deux valeurs sont différentes."
+    },
+    {
+      id: "sy14",
+      niveau: 2,
+      notions: [
+        "ecritures"
+      ],
+      type: "qcm",
+      question: "Dans un manuel d'électronique, une porte calcule « a + b » pour deux entrées valant 0 ou 1. Que vaut 1 + 1 ?",
+      options: [
+        {
+          t: "1 : le « + » y note le ou ($a ∨ b$).",
+          juste: true,
+          pourquoi: "En algèbre de Boole des circuits, « + » est la somme logique, c'est-à-dire la disjonction : 1 ∨ 1 = 1."
+        },
+        {
+          t: "2 : c'est l'addition ordinaire.",
+          pourquoi: "Les valeurs n'ont que 0 et 1 ; 2 n'en fait pas partie."
+        },
+        {
+          t: "0 : le « + » y note le ou exclusif.",
+          pourquoi: "C'est le cas de l'addition modulo 2 (⊕), mais pas de la convention des circuits, où « + » est le ou inclusif."
+        },
+        {
+          t: "0 : le « + » y note la conjonction.",
+          pourquoi: "La conjonction est le produit, noté par un point ou une simple juxtaposition."
+        }
+      ]
+    },
+    {
+      id: "sy15",
+      niveau: 2,
+      notions: [
+        "ecritures"
+      ],
+      type: "qcm",
+      question: "Lequel de ces signes est une écriture concurrente de la conjonction $∧$ ?",
+      options: [
+        {
+          t: "&",
+          juste: true,
+          pourquoi: "Très répandu ; le point · de Russell et Whitehead et le produit de l'algèbre de Boole sont d'autres écritures."
+        },
+        {
+          t: "∪",
+          pourquoi: "C'est la réunion d'ensembles, qui correspond plutôt à la disjonction."
+        },
+        {
+          t: "⊃",
+          pourquoi: "C'est l'ancienne écriture de l'implication."
+        },
+        {
+          t: "~",
+          pourquoi: "Le tilde note la négation."
+        }
+      ]
+    },
+    {
+      id: "sy18",
+      niveau: 2,
+      notions: [
+        "constantes-notations"
+      ],
+      type: "qcm",
+      question: "Quelle correspondance est la convention usuelle de l'algèbre de Boole et des circuits ?",
+      options: [
+        {
+          t: "$⊤$ se note 1 et $⊥$ se note 0.",
+          juste: true,
+          pourquoi: "On note 1 le vrai, 0 le faux. Les lettres V et F, elles, sont les valeurs dans nos tables."
+        },
+        {
+          t: "$⊤$ se note 0 et $⊥$ se note 1.",
+          pourquoi: "C'est l'inverse de la convention usuelle."
+        },
+        {
+          t: "$⊤$ et $⊥$ se notent V et F : ce sont les mêmes objets.",
+          pourquoi: "V et F sont des valeurs de vérité ; $⊤$ et $⊥$ sont des formules, qui prennent respectivement la valeur V et la valeur F."
+        },
+        {
+          t: "$⊥$ désigne toujours un connecteur à deux arguments.",
+          pourquoi: "Les deux constantes n'ont aucun argument."
+        }
+      ]
+    },
+    {
       id: "c12",
       niveau: 3,
       notions: ["sauf-si"],
@@ -952,6 +1219,134 @@ export const connecteurs: Chapitre = {
         { t: "Fausse, car la pluie ne cause pas l'arithmétique.", pourquoi: "C'est confondre l'implication avec la causalité, que la table ignore." },
         { t: "Vraie seulement s'il pleut.", pourquoi: "Le conséquent étant vrai, la phrase est vraie qu'il pleuve ou non." },
       ],
+    },
+    {
+      id: "sy8",
+      niveau: 3,
+      notions: [
+        "signes-imp"
+      ],
+      type: "vraifaux",
+      affirmation: "Le signe ⊃ a le même sens dans un cours de logique de style Russell et dans un cours de théorie des ensembles.",
+      juste: false,
+      pourquoi: "En logique, p ⊃ q est une implication, avec les mêmes valeurs que $p → q$. En théorie des ensembles, A ⊃ B est l'inclusion renversée : B est une partie de A, soit « si x est dans B, alors x est dans A ». La flèche de l'implication va de A vers B dans le premier cas et de B vers A dans le second."
+    },
+    {
+      id: "sy10",
+      niveau: 3,
+      notions: [
+        "signes-eq"
+      ],
+      type: "vraifaux",
+      affirmation: "Pour dire que $p ∧ q$ et $q ∧ p$ sont équivalentes, on peut écrire « p ∧ q = q ∧ p », puisque = est le signe de l'égalité.",
+      juste: false,
+      pourquoi: "Le signe = affirme l'identité de deux objets, et les deux formules sont deux écritures différentes. L'équivalence logique s'écrit $p ∧ q ≡ q ∧ p$. L'égalité n'est correcte qu'entre des valeurs : v($p ∧ q$) = v($q ∧ p$)."
+    },
+    {
+      id: "sy11",
+      niveau: 3,
+      notions: [
+        "signes-eq"
+      ],
+      type: "qcm",
+      question: "Dans un livre ancien, tu lis « ¬(p ≡ q) ∨ r ». Comment le lire ?",
+      options: [
+        {
+          t: "Comme $¬(p ↔ q) ∨ r$ : ici ≡ est le connecteur du biconditionnel, puisqu'il est à l'intérieur d'une formule.",
+          juste: true,
+          pourquoi: "Un signe qui s'écrit sous une négation et avant un ∨ est un connecteur. Chez Russell et Whitehead, ≡ est le biconditionnel."
+        },
+        {
+          t: "Comme une affirmation sur $p$ et $q$ : « $p$ est logiquement équivalente à $q$ ».",
+          pourquoi: "Une relation du métalangage ne se trouve jamais à l'intérieur d'une formule ni sous un connecteur."
+        },
+        {
+          t: "Comme une faute d'écriture : ≡ ne peut jamais servir de connecteur.",
+          pourquoi: "Chez Russell, Whitehead et d'autres, il le fait. Le lecteur doit s'adapter aux conventions du livre."
+        },
+        {
+          t: "Comme l'égalité de $p$ et de $q$.",
+          pourquoi: "L'égalité s'écrit =, et ne note pas un biconditionnel."
+        }
+      ]
+    },
+    {
+      id: "sy13",
+      niveau: 3,
+      notions: [
+        "signes-ou"
+      ],
+      type: "qcm",
+      question: "« Ou bien tu viens, ou bien tu m'appelles. » Si rien n'interdit de faire les deux, quelle formalisation est la plus fidèle ?",
+      options: [
+        {
+          t: "$p ∨ q$",
+          juste: true,
+          pourquoi: "Le « ou bien » du français n'est pas toujours exclusif : ici, venir et appeler restent compatibles, donc le ou inclusif convient."
+        },
+        {
+          t: "$p ⊕ q$",
+          pourquoi: "Ce serait imposer que tu fasses exactement l'un des deux. Le « ou bien » invite à cette lecture, mais le contexte ne l'impose pas."
+        },
+        {
+          t: "$p ↔ q$",
+          pourquoi: "Ce serait dire que tu viens exactement quand tu appelles : ce n'est pas le sens."
+        },
+        {
+          t: "$p ↑ q$",
+          pourquoi: "Ce serait dire « pas les deux », ce qui revient à exclure d'avoir fait les deux, sans exiger de faire l'un d'eux."
+        }
+      ]
+    },
+    {
+      id: "sy16",
+      niveau: 3,
+      notions: [
+        "sheffer-barre"
+      ],
+      type: "qcm",
+      question: "En langage C, que calcule l'opérateur « a | b » sur des bits ?",
+      options: [
+        {
+          t: "Un ou (a ∨ b).",
+          juste: true,
+          pourquoi: "En C, | est le ou bit à bit. Le non-et de Sheffer se programme avec un ET suivi d'un NON."
+        },
+        {
+          t: "Un non-et, comme la barre de Sheffer.",
+          pourquoi: "Le même trait vertical n'y a pas ce sens : le C ne parle pas de Sheffer."
+        },
+        {
+          t: "Un ou exclusif.",
+          pourquoi: "Le ou exclusif bit à bit est « ^ »."
+        },
+        {
+          t: "Un et.",
+          pourquoi: "Le et bit à bit est « & »."
+        }
+      ]
+    },
+    {
+      id: "sy17",
+      niveau: 3,
+      notions: [
+        "sheffer-barre"
+      ],
+      type: "vraifaux",
+      affirmation: "Dans l'article de Sheffer (1913), la barre « | » note le non-et, comme dans l'usage moderne.",
+      juste: false,
+      pourquoi: "Dans sa version d'origine, Sheffer note plutôt par la barre le « ni… ni » (le non-ou). L'usage moderne a réservé « | » ou $↑$ au non-et et la flèche $↓$ au non-ou ; d'où l'importance de vérifier la table dans un livre ancien."
+    },
+    {
+      id: "sy19",
+      niveau: 3,
+      notions: [
+        "constantes-notations"
+      ],
+      type: "vraifaux",
+      affirmation: "La ligne « 0 0 » d'une table de vérité de manuel d'informatique correspond à la ligne « F F » de nos tables.",
+      juste: true,
+      pourquoi: "0 y note le faux et 1 le vrai : c'est la même valuation. Seul l'ordre des lignes change souvent d'un livre à l'autre, car les manuels d'informatique commencent par la ligne tout à 0."
     },
     {
       id: "c23",

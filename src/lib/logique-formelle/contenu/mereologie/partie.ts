@@ -43,6 +43,10 @@ export const partie: Chapitre = {
     { id: "proprietes", nom: "Propriétés formelles de Pp, O et D" },
     { id: "primitive", nom: "Le choix de la relation primitive" },
     { id: "razi", nom: "La relation partie-tout chez al-Rāzī" },
+    {
+      "id": "signes-partie",
+      "nom": "P, Pp, ⊆, ⊂, ∈, ≤ : la partie et ses cousins graphiques"
+    },
   ],
   sections: [
     {
@@ -140,6 +144,39 @@ export const partie: Chapitre = {
             "**Chevauchement** : $O(x, y)$ abrège $∃z(P(z, x) ∧ P(z, y))$. « Il y a quelque chose qui est à la fois partie de $x$ et de $y$ ».",
             "**Disjonction** : $D(x, y)$ abrège $¬O(x, y)$. « $x$ et $y$ n'ont aucune partie commune » (la lettre $D$ vient de l'anglais *disjoint*, la lecture est celle de « discret » chez Leonard et Goodman).",
           ],
+        },
+        {
+          "b": "h",
+          "t": "P, Pp, ≤, <, ⊆, ⊂, ∈ : des signes voisins, des relations différentes"
+        },
+        {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "P : la partie (large), notée aussi ≤ ou ⊑",
+              "t": "« x est une partie de y », avec x = y permis. On l'écrit parfois x ≤ y, comme l'ordre d'une algèbre de Boole, ou avec un signe d'ordre arrondi comme ⊏ ou ⊑ (le signe ⊏ de la carte de la logique) : même relation, autre graphie."
+            },
+            {
+              "titre": "Pp : la partie propre, notée aussi PP ou <",
+              "t": "« x est une partie de y, mais y n'est pas une partie de x ». C'est le **PP** de la littérature, le < de l'ordre strict. À ne pas confondre avec P : une chose est partie d'elle-même, jamais partie propre d'elle-même."
+            },
+            {
+              "titre": "⊆ et ⊂ : l'inclusion d'ensembles",
+              "t": "A ⊆ B : tout élément de A est dans B ; A ⊂ B (selon les auteurs : inclusion stricte, ou simple synonyme de ⊆) : A ⊆ B et A ≠ B. Elles ressemblent à P et à Pp : même réflexivité (⊆), même transitivité, même antisymétrie. Mais elles relient des **ensembles**, qui sont des objets d'un autre genre que leurs éléments : {a} ⊆ {a, b}, a ∈ {a, b}, et a ≠ {a}."
+            },
+            {
+              "titre": "O : le chevauchement, que certains textes dessinent ∘",
+              "t": "O(x, y) : x et y ont une partie commune ; D(x, y), la disjonction, en est la négation. Dans certains textes, un petit rond (∘ ou ○) tient la place de la lettre O. Ce rond n'a rien à voir avec le ∘ de la fusion en logique de la pertinence (un connecteur entre formules) ni avec le ∘ de la consistance en logique paraconsistante (un opérateur d'une formule) : ici, c'est une relation entre objets."
+            },
+            {
+              "titre": "∈ : l'appartenance",
+              "t": "a ∈ A : a est un élément de A. Elle n'est pas transitive : Platon ∈ {disciples de Socrate} ∈ {écoles de pensée}, sans que Platon appartienne aux écoles. La partie, elle, est transitive."
+            },
+            {
+              "titre": "Où l'erreur se cache",
+              "t": "Si l'on lit la partie comme l'appartenance, le singleton de a devient distinct de a (en théorie des ensembles, {a} ≠ a) et la transitivité s'effondre. C'est précisément cette confusion que Leśniewski dénonce en séparant la classe distributive (l'ensemble) de la classe collective (le tout) pour traiter le paradoxe de Russell."
+            }
+          ]
         },
         {
           b: "structure",
@@ -335,6 +372,45 @@ export const partie: Chapitre = {
     { id: "p16", niveau: 2, notions: ["chevauche"], type: "formaliser", phrase: "a et b ont une partie commune.", dictionnaire: { P: "x est une partie de y", a: "la chose a", b: "la chose b" }, attendue: O("a", "b") },
     { id: "p17", niveau: 1, notions: ["disjoint"], type: "modele", structure: bras, formule: `¬${O("main", "coude")}`, consigne: "La main et le coude sont-ils disjoints ?" },
     { id: "p18", niveau: 2, notions: ["disjoint"], type: "formaliser", phrase: "Aucune partie de a n'est une partie de b.", dictionnaire: { P: "x est une partie de y", a: "la chose a", b: "la chose b" }, attendue: "∀z(P(z, a) → ¬P(z, b))" },
+    {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "signes-partie"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Comme l'inclusion d'ensembles A ⊆ B, la partie P(x, y) est réflexive : toute chose est une partie d'elle-même.",
+      "juste": true,
+      "pourquoi": "P est réflexive, comme ⊆. La partie propre Pp, comme ⊂ (stricte), ne l'est pas."
+    },
+    {
+      "id": "sg2",
+      "niveau": 2,
+      "notions": [
+        "signes-partie"
+      ],
+      "type": "qcm",
+      "question": "Quel signe correspond à « x est une partie de y, mais y n'est pas une partie de x » ?",
+      "options": [
+        {
+          "t": "Pp(x, y), notée aussi PP ou x < y",
+          "juste": true,
+          "pourquoi": "C'est la partie propre, relation irréflexive et transitive."
+        },
+        {
+          "t": "P(x, y), notée aussi x ≤ y",
+          "pourquoi": "P est la partie large : elle vaut aussi pour x = y."
+        },
+        {
+          "t": "x ∈ y",
+          "pourquoi": "C'est l'appartenance, qui n'est pas la partie."
+        },
+        {
+          "t": "x ⊆ y",
+          "pourquoi": "C'est l'inclusion d'ensembles, relation entre des ensembles."
+        }
+      ]
+    },
     { id: "p19", niveau: 3, notions: ["disjoint", "chevauche", "proprietes"], type: "contremodele", vraies: ["∀x P(x, x)", "∀x∀y(P(x, y) ∧ P(y, x) → x = y)", "∀x∀y∀z(P(x, y) ∧ P(y, z) → P(x, z))"], fausses: [`∀x∀y∀z(${O("x", "y")} ∧ ${O("y", "z")} → ${O("x", "z")})`], consigne: "Construis un ordre partiel où le chevauchement n'est pas transitif (trois éléments suffisent)." },
     { id: "p20", niveau: 3, notions: ["proprietes", "primitive"], type: "contremodele", vraies: ["∀x P(x, x)", "∀x∀y∀z(P(x, y) ∧ P(y, z) → P(x, z))"], fausses: ["∀x∀y(P(x, y) ∧ P(y, x) → x = y)"], consigne: "Construis une structure où P est réflexive et transitive, mais deux éléments distincts sont parties l'un de l'autre." },
     { id: "p21", niveau: 2, notions: ["proprietes"], type: "qcm", question: "Dans un ordre partiel, laquelle de ces propriétés **n'est pas** vraie en général ?", options: [
@@ -348,6 +424,34 @@ export const partie: Chapitre = {
     { id: "p24", niveau: 3, notions: ["proprietes", "chevauche"], type: "validite", premisses: ["∀x P(x, x)", "∀x∀y(P(x, y) ∧ P(y, x) → x = y)", "∀x∀y∀z(P(x, y) ∧ P(y, z) → P(x, z))"], conclusion: `∀x∀y∀z(${O("x", "y")} ∧ ${O("y", "z")} → ${O("x", "z")})`, consigne: "Le chevauchement est-il transitif dans tout ordre partiel ? Sinon, construis un contre-modèle." },
     { id: "p25", niveau: 2, notions: ["relation-p", "propre"], type: "nombre", question: "Dans la structure du bras (six éléments), combien de couples d'éléments vérifient $P(x, y)$ ? (Les six boucles comptent.)", reponse: 14, pourquoi: "Six couples réflexifs, plus huit couples de parties propres : pouce, index, paume dans la main et dans le bras (6), main dans le bras et coude dans le bras (2)." },
     { id: "p26", niveau: 3, notions: ["propre"], type: "nombre", question: "Dans la même structure, combien de couples vérifient $Pp(x, y)$ ?", reponse: 8, pourquoi: "On retire les six boucles des quatorze couples de $P$ : il reste 8." },
+    {
+      "id": "sg3",
+      "niveau": 3,
+      "notions": [
+        "signes-partie"
+      ],
+      "type": "qcm",
+      "question": "Pour a et son singleton {a}, qu'est-ce qui sépare la théorie des ensembles de la méréologie ?",
+      "options": [
+        {
+          "t": "En théorie des ensembles a ≠ {a} et a ∈ {a} ; en méréologie, la seule chose faite d'un seul élément est cet élément",
+          "juste": true,
+          "pourquoi": "La méréologie ne distingue pas un objet de son « singleton » ; la différence est celle de ∈ et de P."
+        },
+        {
+          "t": "En théorie des ensembles, {a} est une partie propre de a",
+          "pourquoi": "Elle n'est même pas partie : {a} et a sont d'autres genres d'objets."
+        },
+        {
+          "t": "En méréologie, a ∈ {a} est une conséquence de P(a, a)",
+          "pourquoi": "Rien ne relie P à ∈."
+        },
+        {
+          "t": "Il n'y a aucune différence",
+          "pourquoi": "Les différences sont fondamentales (transitivité, singletons)."
+        }
+      ]
+    },
     { id: "p27", niveau: 4, notions: ["chevauche"], type: "nombre", question: "Dans la même structure, combien de couples ordonnés d'éléments vérifient $O(x, y)$ ?", reponse: 22, pourquoi: "Six couples réflexifs. Ensuite, huit couples non ordonnés de choses distinctes se chevauchent : pouce, index et paume avec la main (3) et avec le bras (3), la main avec le bras, le coude avec le bras ; chacun compte deux fois, soit 16. Total : 22." },
     { id: "p28", niveau: 2, notions: ["primitive"], type: "qcm", question: "Quelle relation est la primitive de Goodman dans *The Structure of Appearance* (1951) ?", options: [
       { t: "Le chevauchement", juste: true, pourquoi: "La partie s'en définit : $x$ est partie de $y$ quand tout ce qui chevauche $x$ chevauche $y$." },

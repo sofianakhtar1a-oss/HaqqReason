@@ -17,6 +17,10 @@ export const explosion: Chapitre = {
     { id: "couts", nom: "Quelle étape de la preuve sacrifier ?" },
     { id: "reductio", nom: "Réduction à l'absurde et paraconsistance" },
     { id: "dual", nom: "Paracomplétude : le dual de la paraconsistance" },
+    {
+      "id": "signes",
+      "nom": "⊢ contre ⊨, les valeurs V, F, B, N et le signe ¬ : lire les symboles du chapitre"
+    },
   ],
   sections: [
     {
@@ -34,6 +38,11 @@ export const explosion: Chapitre = {
             "Une relation de conséquence $⊢$ vérifie le **principe d'explosion** quand, pour toutes formules $φ$ et $ψ$ : $φ, ¬φ ⊢ ψ$. On dit aussi que la logique est **explosive**.",
             "Le nom latin complet est *ex contradictione quodlibet* (« d'une contradiction, n'importe quoi »), souvent abrégé en **ECQ**. On rencontre aussi *ex falso quodlibet* (« du faux, n'importe quoi »), mais ce dernier nom sert plutôt à désigner la règle $⊥ ⊢ ψ$ : de la constante absurde $⊥$, on tire n'importe quelle formule. La tradition passe de l'un à l'autre sans les distinguer ; les logiciens paraconsistants, eux, les distinguent avec soin (voir plus bas).",
           ],
+        },
+        {
+          "b": "rem",
+          "titre": "⊢ et ⊨ : deux signes pour deux façons de conclure",
+          "t": "$Γ ⊢ φ$ se lit « de $Γ$ on **démontre** $φ$ » : c'est la conséquence par un calcul, par des règles. $Γ ⊨ φ$ se lit « toute valuation qui rend vraies les formules de $Γ$ rend $φ$ vraie » : c'est la conséquence par des **modèles**. Leur différence est celle du chapitre « Langage et métalangage » de la logique de la métathéorie. Dans une logique bien faite, les deux coïncident (correction et complétude) ; dans ce chapitre, on emploie l'un ou l'autre selon qu'on parle de preuves ou de valuations, et on dit explicitement quand on passe de l'un à l'autre. Les contraires sont $⊬$ et $⊭$ : « on ne démontre pas », « il existe une valuation qui sépare ». Enfin, les flèches doubles ⇒ et ⇔ qu'on rencontre dans le cours sont celles du métalangage (« entraîne », « équivaut à ») ; dans les formules, l'implication et l'équivalence s'écrivent $→$ et $↔$."
         },
         {
           b: "p",
@@ -219,6 +228,16 @@ export const explosion: Chapitre = {
           t: "Si la preuve de Lewis est valide en logique classique, refuser sa conclusion oblige à refuser une de ses étapes. Quatre choix sont possibles, et chacun a ses défenseurs ; les chapitres suivants en détaillent plusieurs.",
         },
         {
+          "b": "rem",
+          "titre": "Les valeurs V, F, B, N, en avant-première",
+          "t": "Les exercices de ce chapitre emploient les valeurs des logiques paraconsistantes, qu'on étudie en détail aux deux chapitres suivants. **V** : vrai seulement ; **F** : faux seulement ; **B** (de *both*) : vrai **et** faux ; **N** (de *neither*) : ni vrai ni faux, valeur de FDE. Dans LP, V et B sont désignées. La négation y échange V et F, et laisse B (et N) en place : $¬B$ est encore B. C'est ce qui permet à $p ∧ ¬p$ d'être désignée sans faire de $q$ une conséquence."
+        },
+        {
+          "b": "rem",
+          "titre": "◇ et □ en avant-première",
+          "t": "Les exercices de la fin évoquent la traduction de Jaśkowski, qui emploie des opérateurs de la logique modale : **◇A** se lit « il est possible que A » et **□A** « il est nécessaire que A » (voir le chapitre « Le langage modal » de la logique modale). Jaśkowski y traduit « un participant avance A » par ◇A : la discussion devient un ensemble de points de vue possibles."
+        },
+        {
           b: "cartes",
           items: [
             { titre: "Rejeter le syllogisme disjonctif", t: "Le choix de loin le plus répandu. Dans LP, FDE, les calculs de da Costa et la logique discussive de Jaśkowski, le syllogisme disjonctif n'est plus valide en général : de $p ∨ q$ et $¬p$, on ne tire pas $q$. Dans LP, c'est que $p$ peut être à la fois vraie et fausse ; chez Jaśkowski, que $p ∨ q$ et $¬p$ peuvent être soutenues par deux participants différents." },
@@ -350,6 +369,45 @@ export const explosion: Chapitre = {
         ["q ∨ r", 0, "sd", 4, 3],
       ],
       consigne: "À partir de $p ∧ ¬p$, démontre $q ∨ r$ (l'explosion pour une conclusion qui est elle-même une disjonction).",
+    },
+    {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "signes"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Écrire $Γ ⊢ φ$ et écrire $Γ ⊨ φ$ revient à dire la même chose : dans les deux cas, c'est la preuve qui est en cause.",
+      "juste": false,
+      "pourquoi": "$⊢$ parle de dérivabilité (des règles) ; $⊨$ parle de valuations. Dans une logique correcte et complète elles coïncident, mais ce sont deux notions."
+    },
+    {
+      "id": "sg2",
+      "niveau": 2,
+      "notions": [
+        "signes"
+      ],
+      "type": "qcm",
+      "question": "Dans LP, la valeur B désigne…",
+      "options": [
+        {
+          "t": "Une phrase vraie et fausse à la fois (désignée, comme V)",
+          "juste": true,
+          "pourquoi": "B est la valeur « les deux » (*both*) ; elle est désignée, ce qui permet d'accepter une contradiction sans tout accepter."
+        },
+        {
+          "t": "Une phrase ni vraie ni fausse",
+          "pourquoi": "C'est N, valeur de FDE."
+        },
+        {
+          "t": "Une phrase fausse seulement",
+          "pourquoi": "C'est F."
+        },
+        {
+          "t": "Une phrase à moitié vraie",
+          "pourquoi": "B n'est pas un degré intermédiaire : c'est une valeur de couple (vrai, faux) qui sont tous deux oui."
+        }
+      ]
     },
     {
       id: "e07",
@@ -605,6 +663,34 @@ export const explosion: Chapitre = {
       affirmation: "Le calcul infinitésimal des premiers temps est cité comme exemple de théorie scientifique féconde mais incohérente.",
       juste: true,
       pourquoi: "Les infiniment petits y étaient traités tantôt comme nuls, tantôt comme non nuls (Brown et Priest, 2004). Une logique explosive ne permettrait pas de raisonner utilement dans une telle théorie.",
+    },
+    {
+      "id": "sg3",
+      "niveau": 3,
+      "notions": [
+        "signes"
+      ],
+      "type": "qcm",
+      "question": "La négation de LP, comparée à celle de la logique classique, en diffère par…",
+      "options": [
+        {
+          "t": "Sa table : ¬B = B, alors qu'il n'y a pas de B en logique classique",
+          "juste": true,
+          "pourquoi": "Sur V et F elle est classique ; la seule nouveauté est que B reste B."
+        },
+        {
+          "t": "Le sens de ¬V, qui n'est plus F",
+          "pourquoi": "¬V = F, comme en classique."
+        },
+        {
+          "t": "Le fait qu'elle soit définie par p → ⊥",
+          "pourquoi": "C'est la négation intuitionniste."
+        },
+        {
+          "t": "Le fait qu'elle ne s'applique qu'à des phrases vraies",
+          "pourquoi": "Elle s'applique à toute formule."
+        }
+      ]
     },
     {
       id: "e30",

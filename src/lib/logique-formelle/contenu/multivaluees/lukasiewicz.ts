@@ -20,6 +20,10 @@ export const lukasiewicz: Chapitre = {
     { id: "mcnaughton", nom: "Les fonctions définissables : McNaughton" },
     { id: "wajsberg", nom: "Axiomatisation : Wajsberg, Łukasiewicz, Rose-Rosser, Chang" },
     { id: "limites", nom: "Limites philosophiques : vérifonctionnalité et vengeance du menteur" },
+    {
+      "id": "fortes",
+      "nom": "Conjonction et disjonction fortes (⊗, ⊕) contre ∧ et ∨ (min, max)"
+    },
   ],
   sections: [
     {
@@ -107,6 +111,39 @@ export const lukasiewicz: Chapitre = {
           matrice: "L3",
           f: ["¬(p → ¬q)", "¬p → q"],
           legende: "La conjonction forte (avec p = q = ½ : 0) et la disjonction forte (avec p = q = ½ : 1).",
+        },
+        {
+          "b": "h",
+          "t": "∧ et ⊗, ∨ et ⊕ : ne pas confondre le faible et le fort"
+        },
+        {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "∧ : la conjonction « faible »",
+              "t": "$p ∧ q$ vaut min(a, b). Elle est **idempotente** : $p ∧ p$ a la valeur de $p$, et ½ ∧ ½ = ½."
+            },
+            {
+              "titre": "⊗ : la conjonction « forte »",
+              "t": "$¬(p → ¬q)$ vaut max(0, a + b − 1). Elle n'est **pas** idempotente : ½ ⊗ ½ = 0. Les deux copies de ½ se cumulent et ne font plus rien."
+            },
+            {
+              "titre": "∨ : la disjonction « faible »",
+              "t": "$p ∨ q$ vaut max(a, b) : ½ ∨ ½ = ½."
+            },
+            {
+              "titre": "⊕ : la disjonction « forte »",
+              "t": "$¬p → q$ vaut min(1, a + b) : ½ ⊕ ½ = 1. Avec q = p, on obtient $¬p → p$ : c'est le « possible » de Tarski, qui est vrai dès que $p$ l'est un peu."
+            },
+            {
+              "titre": "Où ça se joue",
+              "t": "Sur 0 et 1, le faible et le fort coïncident, et la logique classique n'a qu'une conjonction. Il faut ½ pour les séparer : c'est pourquoi on écrit « et » en deux façons seulement dans les logiques à plus de deux valeurs."
+            },
+            {
+              "titre": "Même signe, autre contexte",
+              "t": "En logique linéaire, ⊗ est aussi une conjonction forte (multiplicative), distincte de & (additive) ; en logique de la pertinence, la fusion se note ∘ ou ⊗ (voir la logique de la pertinence) ; en logique floue, ⊗ désigne une t-norme quelconque, et ⊕ une t-conorme (chapitre « Normes triangulaires et implications » de la logique floue). Et le ⊕ de la logique propositionnelle est le ou exclusif."
+            }
+          ]
         },
         {
           b: "h",
@@ -202,6 +239,11 @@ export const lukasiewicz: Chapitre = {
           b: "p",
           t: "La logique de Łukasiewicz à une infinité de valeurs est le cadre de la logique floue (voir la logique « Logique floue », chapitres sur les normes triangulaires et les logiques floues), où les valeurs sont lues comme des degrés de vérité.",
         },
+        {
+          "b": "rem",
+          "titre": "Lire ↦",
+          "t": "La flèche ↦ se lit « est envoyé sur » : *a ↦ min(1, 2a)* est la fonction qui, à chaque valeur a, associe min(1, 2a). Elle sert à décrire une fonction de [0, 1] dans [0, 1] sans lui donner de nom ; elle n'a rien d'une implication."
+        },
       ],
     },
     {
@@ -286,6 +328,36 @@ export const lukasiewicz: Chapitre = {
       { t: "La déduction naturelle", pourquoi: "Elle date de Gentzen et Jaśkowski, 1934." },
       { t: "Le tableau sémantique", pourquoi: "Il est dû à Beth et Hintikka dans les années 1950." },
     ] },
+    {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "fortes"
+      ],
+      "type": "valeur-n",
+      "matrice": "L3",
+      "formule": "¬(p → ¬q)",
+      "valuation": {
+        "p": "½",
+        "q": "½"
+      },
+      "consigne": "Cette formule est la conjonction forte de p et de q. Quelle valeur prend-elle pour p = q = ½ ?"
+    },
+    {
+      "id": "sg2",
+      "niveau": 2,
+      "notions": [
+        "fortes"
+      ],
+      "type": "valeur-n",
+      "matrice": "L3",
+      "formule": "¬p → q",
+      "valuation": {
+        "p": "½",
+        "q": "½"
+      },
+      "consigne": "Cette formule est la disjonction forte. Que vaut-elle pour p = q = ½ ?"
+    },
     { id: "l18", niveau: 3, notions: ["modal"], type: "table-n", matrice: "L3", formules: ["¬p → p", "¬(p → ¬p)"], consigne: "Ces deux colonnes sont le possible Mp et le nécessaire Lp." },
     { id: "l19", niveau: 3, notions: ["modal"], type: "valeur-n", matrice: "L3", formule: "¬p → p", valuation: { p: "½" } },
     { id: "l20", niveau: 3, notions: ["contraction"], type: "tautologie-n", matrice: "L3", formule: "(p → (p → q)) → (p → q)" },
@@ -303,6 +375,45 @@ export const lukasiewicz: Chapitre = {
       { t: "Elles sont incomparables", pourquoi: "L'inclusion de Ł5 dans Ł3 vaut parce que 2 divise 4." },
     ] },
     { id: "l37", niveau: 3, notions: ["linfini"], type: "vraifaux", affirmation: "Une formule peut être valide dans Ł3, dans Ł4 et dans Ł5 sans être valide dans Ł∞.", juste: true, pourquoi: "Ł∞ a pour tautologies celles qui sont communes à tous les Łn : une formule peut échouer en un Łm plus grand, par exemple Ł7." },
+    {
+      "id": "sg3",
+      "niveau": 3,
+      "notions": [
+        "fortes"
+      ],
+      "type": "qcm",
+      "question": "Dans Ł3, que valent ½ ∧ ½ (faible) et ½ ⊗ ½ (forte) ?",
+      "options": [
+        {
+          "t": "½ pour la première, 0 pour la seconde",
+          "juste": true,
+          "pourquoi": "Le minimum de ½ et ½ est ½ ; la conjonction forte vaut max(0, ½ + ½ − 1) = 0."
+        },
+        {
+          "t": "0 pour la première, ½ pour la seconde",
+          "pourquoi": "C'est l'inverse."
+        },
+        {
+          "t": "Les deux valent ½",
+          "pourquoi": "Alors le fort et le faible ne se distingueraient pas ; ils se séparent justement sur ½."
+        },
+        {
+          "t": "Les deux valent 0",
+          "pourquoi": "La conjonction faible est le minimum : ½."
+        }
+      ]
+    },
+    {
+      "id": "sg4",
+      "niveau": 3,
+      "notions": [
+        "fortes"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Le symbole ⊕ de la disjonction forte de Łukasiewicz est le « ou exclusif » de la logique propositionnelle.",
+      "juste": false,
+      "pourquoi": "Le ou exclusif ⊕ vaut 0 quand ses deux arguments sont vrais ; la disjonction forte de Łukasiewicz vaut min(1, a + b), donc 1 pour 1 et 1. Même signe, sens opposé sur cette ligne."
+    },
     { id: "l29", niveau: 4, notions: ["inclusion"], type: "vraifaux", affirmation: "Toute tautologie de Ł4 est une tautologie de Ł3.", juste: false, pourquoi: "L'inclusion exigerait que 2 divise 3, ce qui est faux : Ł3 n'est pas une sous-matrice de Ł4 (les valeurs 0, ½, 1 n'y sont pas toutes)." },
     { id: "l30", niveau: 4, notions: ["linfini"], type: "qcm", question: "Quel est le lien entre Ł∞ et les Łn ?", options: [
       { t: "Ses tautologies sont celles qui sont communes à tous les Łn", juste: true, pourquoi: "C'est le théorème de Łukasiewicz et Tarski." },
@@ -325,6 +436,17 @@ export const lukasiewicz: Chapitre = {
       { t: "Ł3 est incohérente", pourquoi: "Elle ne démontre pas de contradiction." },
     ] },
     { id: "l38", niveau: 4, notions: ["mcnaughton"], type: "vraifaux", affirmation: "Toute fonction continue de [0, 1] dans [0, 1] est définissable dans Ł∞.", juste: false, pourquoi: "Les fonctions définissables sont celles qui sont continues et affines par morceaux à coefficients entiers : a ↦ a² est continue mais ne l'est pas." },
+    {
+      "id": "sg5",
+      "niveau": 4,
+      "notions": [
+        "fortes"
+      ],
+      "type": "tautologie-n",
+      "matrice": "L3",
+      "formule": "p → ¬(p → ¬p)",
+      "consigne": "La formule dit « p implique p ⊗ p ». Est-ce une tautologie de Ł3 ? (Avec ∧ à la place de ⊗, ce serait une tautologie.)"
+    },
     { id: "l35", niveau: 5, notions: ["restes", "defin"], type: "tautologie-n", matrice: "L3", formule: "¬p → (p → q)", consigne: "Une loi de type « ex falso » sous forme de formule : est-elle valide dans Ł3 ?" },
   ],
 };

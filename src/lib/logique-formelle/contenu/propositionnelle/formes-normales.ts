@@ -200,6 +200,10 @@ export const formesNormales: Chapitre = {
           t: "Plutôt que de dresser la table (exponentielle en le nombre de variables), on transforme la formule par réécriture. L'algorithme comporte trois étapes.",
         },
         {
+          b: "rem",
+          t: "Dans les règles ci-dessous, la flèche longue ⟶ se lit « se réécrit en » : elle donne le **sens** dans lequel on applique une règle, de gauche à droite. Ce n'est ni le connecteur $→$, qui se place à l'intérieur des formules, ni le signe $≡$, qui est symétrique. Chaque règle est bien une équivalence, mais on ne s'en sert que dans un sens."
+        },
+        {
           b: "liste",
           num: true,
           items: [

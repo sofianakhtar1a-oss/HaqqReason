@@ -71,7 +71,7 @@ export const axiomes: Chapitre = {
           nom: "Quelques dérivations",
           t: [
             "$[α*]φ → φ$ et $[α*]φ → [α]φ$ sont des théorèmes.",
-            "**Règle d'invariant** : si $⊢ φ → [α]φ$, alors $⊢ φ → [α*]φ$.",
+            "**Règle d'invariant** : si $⊢ φ → [α]φ$ (le signe $⊢$ se lit « est démontrable » dans PDL), alors $⊢ φ → [α*]φ$.",
             "$[α*]φ → [α*][α*]φ$ est un théorème (l'itération est transitive).",
           ],
           preuve: [

@@ -3,10 +3,11 @@
  *   npx tsx tests/test-logique-contenu.mts [logique]
  */
 import { toutLeContenu } from "../src/lib/logique-formelle/contenu";
+import { toutLaPhilosophie } from "../src/lib/logique-formelle/philosophie";
 import { bilan, verifierChapitre } from "./verifier-contenu.mts";
 
 const filtre = process.argv[2];
-for (const { logique, chapitres } of toutLeContenu()) {
+for (const { logique, chapitres } of [...toutLeContenu(), ...toutLaPhilosophie()]) {
   if (filtre && logique.id !== filtre) continue;
   const prevus = new Set(logique.chapitres.map((c) => c.id));
   const vus = new Set<string>();

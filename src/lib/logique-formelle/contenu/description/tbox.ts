@@ -35,6 +35,7 @@ export const tbox: Chapitre = {
     { id: "coherence", nom: "Cohérence d'une base et satisfiabilité par rapport à une TBox" },
     { id: "instance", nom: "Vérification d'instance et recherche d'instances" },
     { id: "classification", nom: "Classification, taxonomie, réalisation" },
+    { id: "signes-tbox", nom: "≡ de TBox, ≡ de concepts, ≡ des formules ; ⊨ des bases" },
   ],
   sections: [
     /* ------------------------------------------------------------------ */
@@ -87,6 +88,11 @@ export const tbox: Chapitre = {
           b: "piege",
           titre: "nécessaire ou suffisant ?",
           t: "Avec *Mère ≡ Femme ⊓ ∃aEnfant.Personne*, une femme qui a un enfant **est** une mère : on peut le conclure. Avec la seule inclusion *Mère ⊑ Femme ⊓ ∃aEnfant.Personne*, on conclut seulement que toute mère est une femme avec enfant ; une femme qui a un enfant n'est pas forcément « mère » dans le modèle. Confondre les deux revient à confondre une condition nécessaire et une condition suffisante, et c'est la faute de modélisation la plus répandue.",
+        },
+        {
+          b: "rem",
+          titre: "le signe ≡ et le signe ⊨ dans ce chapitre",
+          t: "Le signe *≡* est l'**équivalence logique** de deux formules dans les chapitres sur la logique propositionnelle, l'équivalence de deux **concepts** dans la sémantique de la logique de description, et ici un **axiome de définition** *A ≡ C* d'une TBox ; dans ces trois cas, il dit « mêmes valeurs », mais il porte sur des objets différents (formules, concepts, noms). Le signe *⊨* se lit « a pour conséquence » : *K ⊨ C(a)* signifie que *C(a)* est vraie dans **tout** modèle de la base *K*, comme *Γ ⊨ φ* en logique propositionnelle."
         },
         {
           b: "def",
@@ -554,6 +560,17 @@ export const tbox: Chapitre = {
     },
     /* ---- niveau 3 ---- */
     {
+      id: "c2-dl6",
+      niveau: 2,
+      notions: [
+        "signes-tbox"
+      ],
+      type: "vraifaux",
+      affirmation: "Dans une TBox, l'axiome *Mère ≡ Femme ⊓ ∃aEnfant.Personne* est une définition qu'on impose aux interprétations ; ce n'est pas une question à vérifier.",
+      juste: true,
+      pourquoi: "Comme axiome, *≡* est une hypothèse sur les modèles : on ne retient que les interprétations qui la satisfont. Comme question, *C ≡ D ?* demande si l'équivalence est une conséquence de la TBox."
+    },
+    {
       id: "t17",
       niveau: 3,
       notions: ["monde-ouvert", "instance"],
@@ -646,6 +663,34 @@ export const tbox: Chapitre = {
       ],
     },
     /* ---- niveau 4 ---- */
+    {
+      id: "c2-dl7",
+      niveau: 3,
+      notions: [
+        "signes-tbox"
+      ],
+      type: "qcm",
+      question: "Que signifie *K ⊨ C(a)* ?",
+      options: [
+        {
+          t: "Dans tous les modèles de la base *K*, l'individu *a* appartient à *C*.",
+          juste: true,
+          pourquoi: "*⊨* est la conséquence logique : vraie dans tous les modèles de *K*."
+        },
+        {
+          t: "L'assertion *C(a)* est écrite dans la ABox de *K*.",
+          pourquoi: "Elle peut être conséquence sans y être écrite (par la TBox)."
+        },
+        {
+          t: "*C(a)* est vraie dans au moins un modèle de *K*.",
+          pourquoi: "C'est la satisfiabilité de *K* plus *C(a)*, non la conséquence."
+        },
+        {
+          t: "*a* n'est pas prouvé hors de *C*.",
+          pourquoi: "En monde ouvert, ne pas pouvoir prouver *¬C(a)* n'est pas avoir *C(a)*."
+        }
+      ]
+    },
     {
       id: "t25",
       niveau: 4,

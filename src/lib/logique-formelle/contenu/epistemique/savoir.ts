@@ -112,7 +112,7 @@ export const savoir: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Savoir-que", t: "« Aïcha sait que Laval est en Mayenne. » Le complément est une proposition, vraie ou fausse. C'est le savoir **propositionnel**, celui de $K_a φ$." },
+            { titre: "Savoir-que", t: "« Aïcha sait que Laval est en Mayenne. » Le complément est une proposition, vraie ou fausse. C'est le savoir **propositionnel**, celui de $K_a φ$ (« $a$ sait que $φ$ ») : l'opérateur $K_a$ est défini plus bas, dans « Le langage »." },
             { titre: "Savoir-faire", t: "« Aïcha sait nager. » Une compétence (Ryle, 1949 : *knowing how* contre *knowing that*). Elle ne se réduit pas simplement à un savoir-que, et n'a pas de valeur de vérité." },
             { titre: "Connaissance par accointance", t: "« Aïcha connaît Karim », « connaît Rome ». Un rapport direct à un objet (Russell : *knowledge by acquaintance*), opposé à la connaissance par description." },
             { titre: "Savoir-si, savoir-quel", t: "« Aïcha sait *s'il* pleut », « sait *qui* a gagné ». Ces constructions se ramènent au savoir-que, avec des nuances que le chapitre « Plusieurs agents » détaille." },
@@ -165,7 +165,7 @@ export const savoir: Chapitre = {
         },
         {
           b: "p",
-          t: "Le dual est au savoir ce que ◇ est à □ dans la logique modale. Comme ◇φ ≡ ¬□¬φ, on a $¬K_a ¬φ$ vraie exactement quand $φ$ est vraie dans au moins un monde que $a$ ne peut pas exclure. Retiens la forme utile : $¬K_a ¬φ$ dit que $φ$ reste une possibilité ouverte.",
+          t: "Le dual est au savoir ce que ◇ est à □ dans la logique modale. Comme ◇φ ≡ ¬□¬φ, on a $¬K_a ¬φ$ vraie exactement quand $φ$ est vraie dans au moins un monde que $a$ ne peut pas exclure. Retiens la forme utile : $¬K_a ¬φ$ dit que $φ$ reste une possibilité ouverte. La lettre *P* de *P_a* (« possible pour $a$ ») n'est ni le $P$ du passé en logique du temps, ni le $P$ de « permis » en logique déontique : ce cours n'emploie pas *P_a* et écrit toujours $¬K_a ¬φ$.",
         },
         {
           b: "piege",

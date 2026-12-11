@@ -60,6 +60,7 @@ export const principes: Chapitre = {
     { id: "systemes", nom: "S4, S4.2, S4.3, S5 : quelle logique pour le savoir ?" },
     { id: "omniscience", nom: "L'omniscience logique" },
     { id: "remedes", nom: "Les remèdes : mondes impossibles, conscience, justification" },
+    { id: "trois-k", nom: "K opérateur, K axiome, K système ; B croyance, B axiome" },
   ],
   sections: [
     {
@@ -74,6 +75,14 @@ export const principes: Chapitre = {
           b: "def",
           titre: "l'axiome K (distribution)",
           t: "Pour toutes formules $φ$ et $ψ$ : $K_a(φ → ψ) → (K_a φ → K_a ψ)$. Lecture : si $a$ sait que $φ$ entraîne $ψ$, et s'il sait que $φ$, alors il sait que $ψ$. L'axiome est valide dans tous les modèles, quelle que soit la relation de $a$.",
+        },
+        {
+          b: "piege",
+          titre: "trois K à ne pas confondre : l'opérateur, l'axiome, le système",
+          t: [
+            "La lettre K désigne ici trois choses. L'**opérateur** $K_a$ est le savoir de l'agent $a$ (il s'applique à une formule). L'**axiome K** est la formule de distribution $K_a(φ → ψ) → (K_a φ → K_a ψ)$ ; il tire son nom de Kripke, non du mot « knowledge ». Le **système K** (ou K₁ à un agent) est la logique minimale qui a cet axiome et la nécessitation, celle de « Le système K » de la logique modale. Quand on dit « le savoir obéit à K », on parle de l'axiome : $K_a$ distribue sur les implications. Quand on dit « le savoir est de type S5 », on parle du système. Même lettre, trois rôles.",
+            "La même mise en garde vaut pour **B** : la croyance $B_a$, l'axiome de Brouwer *φ → □◇φ* et le système B sont trois objets distincts (voir « La croyance »)."
+          ]
         },
         {
           b: "thm",
@@ -355,6 +364,17 @@ export const principes: Chapitre = {
       pourquoi: "La nécessitation porte sur les thèses (formules valides), non sur les vérités quelconques : si $φ$ est valide, alors $K_a φ$ l'est. Elle ne fait pas de $a$ un omniscient des faits.",
     },
     {
+      id: "c2-k01",
+      niveau: 1,
+      notions: [
+        "trois-k"
+      ],
+      type: "vraifaux",
+      affirmation: "Le K de « l'axiome K » est l'initiale de « knowledge » : l'axiome dit que le savoir se distribue.",
+      juste: false,
+      pourquoi: "Le K de l'axiome K rend hommage à Kripke ; la formule *□(φ → ψ) → (□φ → □ψ)* vaut pour toute modalité, pas seulement pour le savoir. Le K de $K_a$ est, lui, l'initiale de « knowledge ». Même lettre, deux origines."
+    },
+    {
       id: "v-k-dist",
       niveau: 2,
       notions: ["axiome-k"],
@@ -432,6 +452,34 @@ export const principes: Chapitre = {
       question: "Dans le modèle à quatre états en ligne, en combien de mondes $K_a p$ est-elle vraie ?",
       reponse: 1,
       pourquoi: "$p$ est vraie en $w1$ et $w2$. En $w1$, $a$ voit $w1$ et $w2$ : $K_a p$ est vraie. En $w2$, $a$ voit aussi $w3$ où $p$ est fausse : $K_a p$ est fausse. En $w3$, $a$ voit $w2$, $w3$, $w4$ : $p$ est fausse dans $w3$. En $w4$, $a$ voit $w3$ et $w4$ : $p$ y est fausse. Il n'y a donc qu'un monde, $w1$.",
+    },
+    {
+      id: "c2-k02",
+      niveau: 2,
+      notions: [
+        "trois-k"
+      ],
+      type: "qcm",
+      question: "Dans « le savoir d'un agent obéit à l'axiome K », que signifie la lettre K ?",
+      options: [
+        {
+          t: "La distribution : $K_a(φ → ψ) → (K_a φ → K_a ψ)$.",
+          juste: true,
+          pourquoi: "C'est l'axiome de distribution, commun à toutes les logiques modales normales."
+        },
+        {
+          t: "Le savoir lui-même : l'axiome dit que tout ce qui est vrai est su.",
+          pourquoi: "C'est faux, et ce n'est pas ce que dit K ; ce serait l'omniscience."
+        },
+        {
+          t: "La véridicité $K_a φ → φ$.",
+          pourquoi: "Cela s'appelle l'axiome T, qui n'a rien à voir avec l'axiome K."
+        },
+        {
+          t: "Le système minimal des logiques épistémiques, sans axiome supplémentaire.",
+          pourquoi: "Le système K existe, mais « l'axiome K » désigne la formule de distribution et non le système."
+        }
+      ]
     },
     {
       id: "cad-marge",
@@ -550,6 +598,34 @@ export const principes: Chapitre = {
       phrase: "Aïcha sait qu'il pleut, mais elle ne sait pas qu'elle le sait.",
       dictionnaire: { a: "Aïcha", p: "il pleut" },
       attendue: "K_a p ∧ ¬K_a K_a p",
+    },
+    {
+      id: "c2-k03",
+      niveau: 3,
+      notions: [
+        "trois-k"
+      ],
+      type: "qcm",
+      question: "Quelle phrase mélange l'opérateur K et l'axiome K ?",
+      options: [
+        {
+          t: "« Par K, $K_a K_a p$ est un axiome du système K. »",
+          juste: true,
+          pourquoi: "$K_a K_a p$ est l'introspection positive (axiome 4), qui n'est pas dans K ; la phrase confond le K opérateur, l'axiome K et le système K."
+        },
+        {
+          t: "« L'axiome K permet de passer de $K_a(p → q)$ et $K_a p$ à $K_a q$. »",
+          pourquoi: "Correct : c'est le modus ponens sous $K_a$."
+        },
+        {
+          t: "« Le système K n'a ni T, ni 4, ni 5. »",
+          pourquoi: "Correct : il n'a que la distribution et la nécessitation."
+        },
+        {
+          t: "« $K_a p$ se lit : $a$ sait que $p$. »",
+          pourquoi: "Correct, c'est l'opérateur."
+        }
+      ]
     },
     {
       id: "m-fourche",

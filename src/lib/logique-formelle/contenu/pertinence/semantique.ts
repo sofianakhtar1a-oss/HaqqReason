@@ -22,6 +22,10 @@ export const semantique: Chapitre = {
     { id: "completude", nom: "Complétude et décidabilité : le modèle canonique, Urquhart" },
     { id: "rm3", nom: "La matrice RM3 de Sobociński et sa place parmi les modèles de R" },
     { id: "lp-rm3", nom: "RM3 et LP : mêmes $∧$, $∨$, $¬$, autre implication" },
+    {
+      "id": "signes-negation",
+      "nom": "Quatre négations ¬ : classique, intuitionniste, de Routley, de LP"
+    },
   ],
   sections: [
     {
@@ -135,6 +139,35 @@ export const semantique: Chapitre = {
             { titre: "$φ$ vraie en $a$ et fausse en *a∗*", t: "$φ$ et $¬φ$ sont vraies en $a$ : le monde est **incohérent** (inconsistant). C'est lui qui permet de contester l'explosion." },
             { titre: "$φ$ fausse en $a$ et vraie en *a∗*", t: "Ni $φ$ ni $¬φ$ ne sont vraies en $a$ : le monde est **lacunaire** (incomplet). Pour que les mondes *normaux* n'en aient pas, on impose *n∗ ≤ n* : le tiers exclu y est valide." },
           ],
+        },
+        {
+          "b": "h",
+          "t": "¬ : quatre négations, un seul signe"
+        },
+        {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "Classique",
+              "t": "¬φ est vraie en a quand φ n'est **pas** vraie en a. Une valuation à deux valeurs suffit."
+            },
+            {
+              "titre": "Intuitionniste",
+              "t": "¬φ est vraie en a quand φ n'est vraie en **aucun monde plus avancé** que a (clause de Kripke). On regarde l'avenir de a."
+            },
+            {
+              "titre": "Pertinente (Routley)",
+              "t": "¬φ est vraie en a quand φ n'est **pas** vraie en a∗. On regarde un monde compagnon, a∗, non l'avenir. Elle accepte des mondes incohérents ou incomplets."
+            },
+            {
+              "titre": "LP et FDE",
+              "t": "On évalue vrai et faux **séparément** (V, F, B, N) : ¬φ est vraie quand φ est fausse. Pour les formules sans →, la sémantique de Routley sur des mondes à étoile redonne FDE."
+            },
+            {
+              "titre": "Que retenir",
+              "t": "Même signe, quatre procédés : regarder le monde lui-même (classique), son futur (intuitionniste), son étoile (Routley), la fausseté (LP, FDE). Les trois derniers laissent échouer le tiers exclu ou la non-contradiction selon le cas."
+            }
+          ]
         },
         {
           b: "p",
@@ -649,6 +682,45 @@ export const semantique: Chapitre = {
         { t: "Parce que $p → (q → p)$ est contradictoire", pourquoi: "Elle est classiquement valide, non contradictoire." },
         { t: "Parce que la sémantique est vérifonctionnelle", pourquoi: "Elle ne l'est pas : c'est tout son intérêt." },
       ],
+    },
+    {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "signes-negation"
+      ],
+      "type": "qcm",
+      "question": "Dans la sémantique de Routley et Meyer, ¬φ est vraie en a quand…",
+      "options": [
+        {
+          "t": "φ n'est pas vraie en a∗",
+          "juste": true,
+          "pourquoi": "La négation regarde l'étoile du monde, non le monde lui-même."
+        },
+        {
+          "t": "φ n'est pas vraie en a",
+          "pourquoi": "C'est la négation classique (cas a∗ = a)."
+        },
+        {
+          "t": "φ n'est vraie dans aucun monde plus avancé",
+          "pourquoi": "C'est la clause intuitionniste de Kripke."
+        },
+        {
+          "t": "φ est fausse en tout monde",
+          "pourquoi": "Cela dépend de a seulement, par l'étoile."
+        }
+      ]
+    },
+    {
+      "id": "sg2",
+      "niveau": 3,
+      "notions": [
+        "signes-negation"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Quand a∗ = a, la négation de Routley redonne exactement la négation classique.",
+      "juste": true,
+      "pourquoi": "Si a∗ = a, ¬φ est vraie en a exactement quand φ ne l'est pas : c'est la clause classique."
     },
   ]),
 };

@@ -16,6 +16,10 @@ export const normes: Chapitre = {
     { id: "negations", nom: "Négations : résiduelle, standard, involutive" },
     { id: "equivalence", nom: "Biconditionnel (birésidu)" },
     { id: "autres", nom: "Autres implications : Kleene-Dienes, Reichenbach, Mamdani" },
+    {
+      "id": "signes-normes",
+      "nom": "⊗, ⊕ et × : t-norme générique, somme probabiliste, ailleurs"
+    },
   ],
   sections: [
     {
@@ -93,6 +97,11 @@ export const normes: Chapitre = {
           b: "piege",
           titre: "Ne pas confondre ∧ et ⊗",
           t: "Dans la logique de Gödel, $p ∧ q$ et $p ⊗ q$ coïncident ; dans celle de Łukasiewicz, $p ⊗ q$ est en général **strictement plus petit** que $p ∧ q$ (0,1 contre 0,4 pour 0,7 et 0,4). Les deux connecteurs expriment deux manières de dire « et », l'une sans coût (la conjonction ne dépasse pas la plus faible des composantes), l'autre où les défauts s'accumulent.",
+        },
+        {
+          "b": "rem",
+          "titre": "⊗ et ⊕ : trois fois le même signe ailleurs dans le site",
+          "t": "Le **⊗** d'une t-norme est un symbole générique : « une » fonction de deux degrés, dont le produit a × b et le minimum sont deux exemples ; ce n'est pas le signe de multiplication ×. Le même ⊗ désigne, en logique linéaire, la conjonction multiplicative (qui consomme ses deux arguments) et, parfois, la fusion en logique de la pertinence (notée aussi ∘). Quant à ⊕, il désigne ici la t-conorme (la disjonction forte) ; c'est aussi le ou exclusif de la logique propositionnelle (vrai quand un seul des deux est vrai : 1 ⊕ 1 = 0, alors qu'une t-conorme rend 1) et la somme méréologique de certains auteurs. Aucune confusion de calcul n'est possible si l'on se rappelle le contexte : ici, ⊗ et ⊕ sont les opérations de [0, 1] qui prolongent « et » et « ou »."
         },
       ],
     },
@@ -314,6 +323,17 @@ export const normes: Chapitre = {
       pourquoi: "max(0, 0,6 + 0,7 − 1) = 0,3.",
     },
     {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "signes-normes"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Dans le chapitre, le ⊗ d'une t-norme désigne toujours la multiplication ordinaire de deux nombres.",
+      "juste": false,
+      "pourquoi": "⊗ est générique : c'est une t-norme quelconque (minimum, Łukasiewicz, produit…). Seule la t-norme produit vaut a × b."
+    },
+    {
       id: "n8", niveau: 3, notions: ["tnorme", "trois"], type: "qcm",
       question: "Pour a = 0,7 et b = 0,4, quel est l'ordre correct des trois t-normes ?",
       options: [
@@ -364,6 +384,49 @@ export const normes: Chapitre = {
         { t: "Toute t-norme est égale au minimum", pourquoi: "Faux : le produit, par exemple." },
         { t: "Les t-normes forment un groupe", pourquoi: "Ce sont des semi-groupes ordonnés, sans inverses." },
       ],
+    },
+    {
+      "id": "sg2",
+      "niveau": 3,
+      "notions": [
+        "signes-normes"
+      ],
+      "type": "qcm",
+      "question": "Que vaut 1 ⊕ 1 pour la t-conorme de Łukasiewicz, et pour le ou exclusif de la logique propositionnelle ?",
+      "options": [
+        {
+          "t": "1 pour la t-conorme (min(1, 1 + 1)), 0 pour le ou exclusif",
+          "juste": true,
+          "pourquoi": "Une t-conorme prolonge « ou » inclusif : deux vrais donnent vrai. Le ou exclusif est faux quand les deux sont vrais."
+        },
+        {
+          "t": "0 dans les deux cas",
+          "pourquoi": "La t-conorme vaut min(1, 2) = 1."
+        },
+        {
+          "t": "1 dans les deux cas",
+          "pourquoi": "Le ou exclusif de 1 et de 1 est faux."
+        },
+        {
+          "t": "2 pour la t-conorme",
+          "pourquoi": "Une t-conorme rend un degré de [0, 1] ; la somme est plafonnée à 1."
+        }
+      ]
+    },
+    {
+      "id": "sg3",
+      "niveau": 3,
+      "notions": [
+        "signes-normes"
+      ],
+      "type": "floue",
+      "tnorme": "produit",
+      "formule": "p ⊕ q",
+      "valuation": {
+        "p": 0.5,
+        "q": 0.5
+      },
+      "consigne": "Pour la t-norme produit, la t-conorme duale est a + b − a × b. Que vaut p ⊕ q pour p = q = 0,5 ?"
     },
     {
       id: "n15", niveau: 4, notions: ["mostert", "classes"], type: "vraifaux",

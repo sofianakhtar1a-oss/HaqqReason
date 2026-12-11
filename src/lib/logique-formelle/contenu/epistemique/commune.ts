@@ -76,6 +76,7 @@ export const commune: Chapitre = {
     { id: "attaque", nom: "Les attaquants coordonnés" },
     { id: "lewis", nom: "Lewis : conventions et savoir commun" },
     { id: "aumann", nom: "Aumann : on ne peut pas être d'accord pour ne pas l'être" },
+    { id: "homonymes-ep", nom: "E_G, C_G, D_G : ne pas les confondre avec E!, E de CTL, axiome D" },
   ],
   sections: [
     {
@@ -98,6 +99,11 @@ export const commune: Chapitre = {
             "$E_G φ$ se lit « tout le monde dans $G$ sait que $φ$ » (en anglais *everybody knows*). Sa clause de vérité, dans un modèle dont la relation de l'agent $a$ est notée *R_a* :",
             "$w ⊨ E_G φ$ quand $w ⊨ K_a φ$ pour **chaque** agent $a$ de $G$ ; autrement dit, quand $φ$ est vraie en tout monde $v$ tel que *w R_a v* pour **au moins un** agent $a$ de $G$.",
           ],
+        },
+        {
+          b: "piege",
+          titre: "E_G n'est ni E!, ni le E de la CTL, ni la proposition E",
+          t: "Dans $E_G φ$, la lettre E vient de *everybody* (« tout le monde ») et l'indice $G$ est un **groupe d'agents** ; $E_G$ est un opérateur de savoir. Il n'a rien de commun avec **E!** (« existe », logique libre), ni avec le **E** de la CTL (« il existe un chemin »), ni avec la proposition **E** d'Aristote (« aucun $S$ n'est $P$ »). Retiens aussi que $E_G φ$ est le **premier niveau** seulement du savoir de groupe : tout le monde sait $φ$, sans que chacun sache que les autres le savent."
         },
         {
           b: "p",
@@ -318,7 +324,7 @@ export const commune: Chapitre = {
         {
           b: "thm",
           nom: "monotonie du savoir commun",
-          t: "Si $⊢ φ → ψ$, alors $⊢ C_G φ → C_G ψ$. En particulier, $C_G(p ∧ q) → C_G p$ est prouvable.",
+          t: "Si $⊢ φ → ψ$ (le signe $⊢$ se lit « est démontrable » ; voir « Le système K » de la logique modale), alors $⊢ C_G φ → C_G ψ$. En particulier, $C_G(p ∧ q) → C_G p$ est prouvable.",
           preuve: [
             "Posons $χ ≝ C_G φ$. Par le point fixe, $⊢ χ → E_G(φ ∧ χ)$. Puisque $⊢ φ → ψ$, on a $⊢ (φ ∧ χ) → (ψ ∧ χ)$, d'où $⊢ E_G(φ ∧ χ) → E_G(ψ ∧ χ)$ (monotonie de $E_G$, opérateur normal). Donc $⊢ χ → E_G(ψ ∧ χ)$.",
             "C'est la prémisse de la règle d'induction, avec $φ$ prise égale à $χ$ : on obtient $⊢ χ → C_G ψ$, c'est-à-dire $⊢ C_G φ → C_G ψ$.",
@@ -387,6 +393,10 @@ export const commune: Chapitre = {
             "$D_G φ$ se lit « $φ$ est un savoir **distribué** dans $G$ ». Sa clause de vérité utilise l'**intersection** des relations :",
             "$w ⊨ D_G φ$ quand $φ$ est vraie en tout monde $v$ tel que *w R_a v* pour **tous** les agents $a$ de $G$ à la fois.",
           ],
+        },
+        {
+          b: "rem",
+          t: "La lettre $D$ de $D_G$ (*distributed*) n'est pas celle de l'axiome $D$ ($K_a φ → ¬K_a ¬φ$, « le savoir est cohérent ») : $D_G φ$ est une **formule** (ce que le groupe saurait en mettant ses savoirs en commun), $D$ l'axiome qu'on ajoute à K pour obtenir KD."
         },
         {
           b: "p",
@@ -609,6 +619,34 @@ export const commune: Chapitre = {
       ],
     },
     {
+      id: "c2-e01",
+      niveau: 1,
+      notions: [
+        "homonymes-ep"
+      ],
+      type: "qcm",
+      question: "Que se lit $E_G φ$ ?",
+      options: [
+        {
+          t: "« Tout le monde dans le groupe $G$ sait que $φ$. »",
+          juste: true,
+          pourquoi: "$E_G φ$ est la conjonction des $K_a φ$ pour $a$ dans $G$."
+        },
+        {
+          t: "« Il existe un agent de $G$ qui sait que $φ$. »",
+          pourquoi: "C'est l'opérateur « quelqu'un sait », plus faible ; $E_G$ demande que **chacun** sache."
+        },
+        {
+          t: "« $φ$ existe » (le *E!* de la logique libre).",
+          pourquoi: "Même lettre, autre logique : $E_G$ porte sur une formule, *E!* sur un terme."
+        },
+        {
+          t: "« Sur au moins un chemin, $φ$ » (le $E$ de la CTL).",
+          pourquoi: "Autre logique encore ; ici E n'est pas un quantificateur de chemins."
+        }
+      ]
+    },
+    {
       id: "c07",
       niveau: 2,
       notions: ["chemins"],
@@ -688,6 +726,17 @@ export const commune: Chapitre = {
       phrase: "Aïcha et Karim savent tous les deux qu'il pleut, mais Aïcha ne sait pas que Karim le sait.",
       dictionnaire: { a: "Aïcha", b: "Karim", p: "il pleut" },
       attendue: "E_{a,b} p ∧ ¬K_a K_b p",
+    },
+    {
+      id: "c2-e02",
+      niveau: 2,
+      notions: [
+        "homonymes-ep"
+      ],
+      type: "vraifaux",
+      affirmation: "Le $D$ de $D_G$ et le $D$ de l'axiome $D$ désignent la même chose : le savoir distribué.",
+      juste: false,
+      pourquoi: "$D_G$ est le savoir distribué du groupe ; l'axiome $D$ ($K_a φ → ¬K_a ¬φ$) dit que le savoir est cohérent. Même lettre, deux objets."
     },
     {
       id: "c15",
@@ -815,6 +864,34 @@ export const commune: Chapitre = {
       affirmation: "La formule $(K_a p ∧ K_b (p → q)) → D_{a,b} q$ est valide : si $a$ sait $p$ et $b$ sait $p → q$, alors $q$ est un savoir distribué de $a$ et $b$.",
       juste: true,
       pourquoi: "Un monde que ni $a$ ni $b$ ne peut écarter est accessible par les deux relations : $p$ y est vraie (par $a$) et $p → q$ aussi (par $b$), donc $q$. La réciproque est fausse : $q$ peut être un savoir distribué sans que $a$ sache $p$ ni $b$ sache $p → q$.",
+    },
+    {
+      id: "c2-e03",
+      niveau: 3,
+      notions: [
+        "homonymes-ep"
+      ],
+      type: "qcm",
+      question: "Dans quel ordre vont, du plus faible au plus fort, $K_a φ$ pour un $a$ de $G$, $E_G φ$ et $C_G φ$ ?",
+      options: [
+        {
+          t: "$K_a φ$, puis $E_G φ$, puis $C_G φ$.",
+          juste: true,
+          pourquoi: "Un seul agent sait, puis tous savent, puis tous savent que tous savent, à l'infini : $C_G φ$ implique $E_G φ$, qui implique $K_a φ$ pour chaque $a$ de $G$."
+        },
+        {
+          t: "$C_G φ$, puis $E_G φ$, puis $K_a φ$.",
+          pourquoi: "À l'envers : le savoir commun est le plus fort."
+        },
+        {
+          t: "$E_G φ$, puis $K_a φ$, puis $C_G φ$.",
+          pourquoi: "$E_G φ$ entraîne $K_a φ$, pas l'inverse."
+        },
+        {
+          t: "Aucun ordre : les trois sont indépendants.",
+          pourquoi: "Ils sont liés par implication : $C_G φ → E_G φ → K_a φ$."
+        }
+      ]
     },
     {
       id: "c26",

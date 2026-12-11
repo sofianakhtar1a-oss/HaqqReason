@@ -16,6 +16,10 @@ export const ensembles: Chapitre = {
     { id: "inclusion", nom: "Inclusion, égalité et degré d'inclusion" },
     { id: "cardinal", nom: "Cardinal scalaire" },
     { id: "linguistique", nom: "Variables linguistiques et modificateurs (très, plutôt)" },
+    {
+      "id": "signes-ensembles",
+      "nom": "∪, ∩, ⊆, ∈ contre ∨, ∧, →, μ : opérations sur les ensembles et connecteurs"
+    },
   ],
   sections: [
     {
@@ -147,6 +151,27 @@ export const ensembles: Chapitre = {
           ],
         },
         {
+          "b": "h",
+          "t": "∪, ∩, non et ⊆ ne sont pas ∨, ∧, ¬ et →"
+        },
+        {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "Sur quoi ça porte",
+              "t": "$∪$, $∩$ et le complément **fabriquent un ensemble flou** à partir de deux autres : le résultat est une fonction d'appartenance. $∨$, $∧$ et $¬$ **combinent des degrés de vérité** et rendent un nombre. Le lien : μ_(A ∪ B)(x) est le degré de « x ∈ A ∨ x ∈ B »."
+            },
+            {
+              "titre": "∪ n'est pas toujours ∨",
+              "t": "Avec les opérations de Zadeh, ∪ et ∨ rendent le même nombre (le maximum). Mais l'union peut être définie par n'importe quelle t-conorme : alors l'union floue est un ⊕, non un ∨. Même chose pour ∩ et ∧ (ou ⊗)."
+            },
+            {
+              "titre": "x ∈ A est graduel",
+              "t": "En théorie classique, « x ∈ A » est vrai ou faux. En flou, c'est un **degré** μ_A(x), qui peut valoir 0,7 : le signe ∈ ne rend plus un oui ou un non (et c'est pour cela qu'on écrit μ_A(x), et non plus 1_A(x))."
+            }
+          ]
+        },
+        {
           b: "ex",
           titre: "Les opérations sur un exemple",
           t: "Avec A = {a : 1, b : 0,8, c : 0,5, d : 0,2} et B = {b : 0,6, c : 0,9, d : 0,2, e : 1} sur {a, b, c, d, e} : le complément de A est {b : 0,2, c : 0,5, d : 0,8, e : 1} ; A ∩ B = {b : 0,6, c : 0,5, d : 0,2} ; A ∪ B = {a : 1, b : 0,8, c : 0,9, d : 0,2, e : 1}.",
@@ -220,6 +245,27 @@ export const ensembles: Chapitre = {
           b: "piege",
           titre: "Une inclusion qui échoue pour un seul élément",
           t: "Avec la définition de Zadeh, il suffit d'un seul élément x tel que μ_A(x) > μ_B(x), même de très peu, pour que A ⊄ B. Le verdict est tout ou rien, alors que l'on voudrait dire « presque inclus ».",
+        },
+        {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "A ⊆ B (Zadeh) : tout ou rien",
+              "t": "Relation entre deux ensembles flous : μ_A(x) ≤ μ_B(x) pour **tout** x. Réponse : oui ou non, comme en théorie classique."
+            },
+            {
+              "titre": "≤ : sur les nombres",
+              "t": "C'est la comparaison de deux degrés pour un x donné. A ⊆ B dit « ≤ pour tous les x »."
+            },
+            {
+              "titre": "→ : un degré",
+              "t": "*μ_A(x) → μ_B(x)* (le résidu d'une t-norme) rend un **degré** de vérité entre 0 et 1 : « si x est dans A, alors x est dans B ». Le **degré d'inclusion** est l'infimum de ces degrés sur tous les x ; il vaut 1 exactement quand A ⊆ B."
+            },
+            {
+              "titre": "Un exemple où ils se séparent",
+              "t": "Avec μ_A(x) = 0,5 en un seul point x₀ et μ_B(x₀) = 0,4 (et A = B partout ailleurs), A n'est pas inclus dans B (réponse « non »), mais le degré d'inclusion de A dans B est élevé (0,9 en Łukasiewicz). Le premier jugement est tranché, le second est nuancé."
+            }
+          ]
         },
         {
           b: "def",
@@ -352,6 +398,34 @@ export const ensembles: Chapitre = {
       pourquoi: "A_0,5 = {x | μ ≥ 0,5} = {a, b, c} : l'élément c, de degré exactement 0,5, y est inclus (la coupe est large).",
     },
     {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "signes-ensembles"
+      ],
+      "type": "qcm",
+      "question": "Que fait A ∪ B, en théorie des ensembles flous ?",
+      "options": [
+        {
+          "t": "Elle construit un ensemble flou, de fonction d'appartenance max(μ_A, μ_B) avec les opérations de Zadeh",
+          "juste": true,
+          "pourquoi": "C'est une opération sur des ensembles ; le maximum est le degré de la disjonction de « x ∈ A » et de « x ∈ B »."
+        },
+        {
+          "t": "Elle rend un degré de vérité, comme ∨",
+          "pourquoi": "Ce serait ∨ : l'union rend un ensemble (une fonction), pas un nombre."
+        },
+        {
+          "t": "Elle rend « oui » ou « non »",
+          "pourquoi": "C'est la nature de A ⊆ B, pas celle de A ∪ B."
+        },
+        {
+          "t": "Elle ne dépend jamais des degrés",
+          "pourquoi": "Elle les utilise point par point."
+        }
+      ]
+    },
+    {
       id: "e11", niveau: 3, notions: ["coupes"], type: "nombre",
       question: "Pour A = {a : 1, b : 0,8, c : 0,5, d : 0,2}, combien d'éléments la 0,5-coupe forte (degré > 0,5) contient-elle ?",
       reponse: 2,
@@ -372,6 +446,45 @@ export const ensembles: Chapitre = {
       affirmation: "Le noyau d'un ensemble flou est sa 1-coupe, et son support est sa 0-coupe forte.",
       juste: true,
       pourquoi: "Noyau = degré ≥ 1, c'est-à-dire = 1 ; support = degré > 0.",
+    },
+    {
+      "id": "sg2",
+      "niveau": 3,
+      "notions": [
+        "signes-ensembles"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Si μ_A(x) ≤ μ_B(x) sauf pour un seul point x₀ où μ_A(x₀) = 0,5 > 0,4 = μ_B(x₀), on a quand même A ⊆ B au sens de Zadeh.",
+      "juste": false,
+      "pourquoi": "Au sens de Zadeh, l'inclusion est tout ou rien : un seul point en défaut suffit pour A ⊄ B. Le degré d'inclusion (par le résidu →), lui, reste proche de 1."
+    },
+    {
+      "id": "sg3",
+      "niveau": 3,
+      "notions": [
+        "signes-ensembles"
+      ],
+      "type": "qcm",
+      "question": "Parmi ces écritures, laquelle rend un degré de vérité, et non un oui/non ?",
+      "options": [
+        {
+          "t": "μ_A(x) → μ_B(x), le degré de « si x est dans A alors x est dans B »",
+          "juste": true,
+          "pourquoi": "→ combine deux degrés en un degré, tandis que ⊆ est une relation tranchée entre ensembles."
+        },
+        {
+          "t": "A ⊆ B",
+          "pourquoi": "C'est une relation ; elle est vraie ou fausse."
+        },
+        {
+          "t": "A ∪ B",
+          "pourquoi": "C'est un ensemble flou, une fonction."
+        },
+        {
+          "t": "x ∈ A pour A non flou",
+          "pourquoi": "Pour un ensemble classique, l'appartenance est oui/non."
+        }
+      ]
     },
     {
       id: "e14", niveau: 4, notions: ["coupes"], type: "qcm",

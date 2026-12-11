@@ -171,7 +171,7 @@ export const completude: Chapitre = {
         {
           b: "def",
           titre: "ensemble maximalement cohérent",
-          t: "Un ensemble $Δ$ de formules est **maximalement cohérent** s'il est cohérent et si, pour toute formule $φ$, ou bien $φ ∈ Δ$ ou bien $¬φ ∈ Δ$. (Il n'a alors aucune extension cohérente stricte : y ajouter une formule $φ ∉ Δ$ y mettrait $¬φ$ avec $φ$.)",
+          t: "Un ensemble $Δ$ de formules est **maximalement cohérent** s'il est cohérent et si, pour toute formule $φ$, ou bien $φ ∈ Δ$ ou bien $¬φ ∈ Δ$. (Il n'a alors aucune extension cohérente stricte : y ajouter une formule $φ ∉ Δ$ (« $φ$ n'appartient pas à $Δ$ ») y mettrait $¬φ$ avec $φ$.)",
         },
         {
           b: "p",
@@ -180,9 +180,9 @@ export const completude: Chapitre = {
         {
           b: "thm",
           nom: "Lemme de Lindenbaum",
-          t: "Tout ensemble cohérent $Γ$ de formules d'un langage dénombrable se prolonge en un ensemble maximalement cohérent Δ ⊇ Γ.",
+          t: "Tout ensemble cohérent $Γ$ de formules d'un langage dénombrable se prolonge en un ensemble maximalement cohérent Δ ⊇ Γ (Δ contient Γ : c'est ⊆ lu à l'envers).",
           preuve: [
-            "Énumérons toutes les formules : $φ₀, φ₁, φ₂, …$ (le langage étant dénombrable, il y en a une infinité dénombrable). On pose $Γ₀ = Γ$ et, pour chaque $n$, Γₙ₊₁ = Γₙ ∪ {φₙ} si cet ensemble est cohérent, et Γₙ₊₁ = Γₙ ∪ {¬φₙ} sinon. On pose Δ = ⋃ Γₙ.",
+            "Énumérons toutes les formules : $φ₀, φ₁, φ₂, …$ (le langage étant dénombrable, il y en a une infinité dénombrable). On pose $Γ₀ = Γ$ et, pour chaque $n$, Γₙ₊₁ = Γₙ ∪ {φₙ} si cet ensemble est cohérent, et Γₙ₊₁ = Γₙ ∪ {¬φₙ} sinon. On pose Δ = ⋃ Γₙ (la réunion de tous les Γₙ : une formule est dans Δ quand elle est dans l'un d'eux).",
             "*Chaque Γₙ est cohérent.* Par récurrence : $Γ₀ = Γ$ l'est. Supposons Γₙ cohérent. Si Γₙ ∪ {φₙ} l'est, c'est Γₙ₊₁. Sinon, Γₙ ∪ {φₙ} est incohérent, donc Γₙ ⊢ ¬φₙ (F2) ; si en plus Γₙ ∪ {¬φₙ} était incohérent, on aurait aussi Γₙ ⊢ φₙ (F1), donc Γₙ incohérent (F3), contradiction. Donc Γₙ ∪ {¬φₙ} est cohérent, et c'est Γₙ₊₁.",
             "*$Δ$ est cohérent.* Une dérivation de $⊥$ à partir de $Δ$ n'utilise qu'un nombre fini de ses formules ; elles sont toutes dans un même Γₙ (la suite est croissante) ; Γₙ serait incohérent, contradiction.",
             "*$Δ$ est complet.* Pour toute formule $φ$, c'est un certain $φₙ$ ; ou bien φₙ ∈ Γₙ₊₁ ⊆ Δ, ou bien ¬φₙ ∈ Γₙ₊₁ ⊆ Δ. ∎",
@@ -303,7 +303,7 @@ export const completude: Chapitre = {
             "Par récurrence sur le **nombre de symboles logiques** (connecteurs et quantificateurs) de $ψ$. On ne peut pas procéder par récurrence sur les sous-formules, parce que, pour $∀x φ$, il faut passer à $φ(t)$, qui n'en est pas une sous-formule (mais en a autant de symboles logiques que $φ$, donc moins que $∀x φ$).",
             "*Phrase atomique* R(t₁, …, tₙ) : *M* la satisfait si et seulement si (t₁, …, tₙ) est dans l'extension de $R$, c'est-à-dire si et seulement si R(t₁, …, tₙ) ∈ Δ (par définition). Pour $⊥$ : elle n'est pas dans $Δ$ (cohérence) et n'est vraie dans aucune structure.",
             "*Connecteurs* : exactement comme dans le lemme de vérité propositionnel, avec les propriétés (b) à (e) et l'hypothèse de récurrence.",
-            "*Phrase $∃x φ$.* (⇐) Si $∃x φ ∈ Δ$, la propriété des témoins donne $φ(c) ∈ Δ$ pour un $c$ ; par hypothèse de récurrence *M* $⊨ φ(c)$ ; comme $c$ désigne $c$, le lemme de substitution (chapitre « La correction ») donne *M* $⊨ ∃x φ$. (⇒) Si *M* $⊨ ∃x φ$, il y a un élément du domaine, c'est-à-dire un terme clos $t$, avec *M* $⊨ φ(t)$ ; par hypothèse de récurrence $φ(t) ∈ Δ$ ; par ∃I et (a), $∃x φ ∈ Δ$.",
+            "*Phrase $∃x φ$.* (Dans la preuve d'un « si et seulement si », (⇒) désigne le sens « de gauche à droite » et (⇐) le sens « de droite à gauche » ; ici (⇐) va de « $ψ ∈ Δ$ » à « *M* $⊨ ψ$ ».) (⇐) Si $∃x φ ∈ Δ$, la propriété des témoins donne $φ(c) ∈ Δ$ pour un $c$ ; par hypothèse de récurrence *M* $⊨ φ(c)$ ; comme $c$ désigne $c$, le lemme de substitution (chapitre « La correction ») donne *M* $⊨ ∃x φ$. (⇒) Si *M* $⊨ ∃x φ$, il y a un élément du domaine, c'est-à-dire un terme clos $t$, avec *M* $⊨ φ(t)$ ; par hypothèse de récurrence $φ(t) ∈ Δ$ ; par ∃I et (a), $∃x φ ∈ Δ$.",
             "*Phrase $∀x φ$.* (⇐) Si $∀x φ ∈ Δ$, alors, par ∀E et (a), $φ(t) ∈ Δ$ pour tout terme clos $t$ ; par hypothèse de récurrence, *M* $⊨ φ(t)$ pour tout $t$ ; comme tout élément est un terme clos, *M* $⊨ ∀x φ$. (⇒) Supposons *M* $⊨ ∀x φ$ mais $∀x φ ∉ Δ$. Alors $¬∀x φ ∈ Δ$, donc $∃x ¬φ ∈ Δ$ (équivalence classique, et (a)). La propriété des témoins donne $¬φ(c) ∈ Δ$. Or *M* $⊨ φ(c)$ (puisque *M* $⊨ ∀x φ$), donc par hypothèse de récurrence $φ(c) ∈ Δ$ : $Δ$ contient $φ(c)$ et $¬φ(c)$, contradiction. ∎",
           ],
         },

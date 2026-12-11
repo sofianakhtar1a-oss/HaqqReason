@@ -18,6 +18,7 @@ export const propositions: Chapitre = {
     { id: "disjonctive", nom: "La conditionnelle disjonctive (munfaṣila)" },
     { id: "trois-disjonctions", nom: "Les trois disjonctions : vraie, exclusion de la réunion, exclusion du manque" },
     { id: "lecture-moderne", nom: "Lire les propositions en logique moderne" },
+    { id: "sur-arabes", nom: "Les mots arabes des quantificateurs : kull, baʿḍ, lā shayʾ, laysa baʿḍ" },
   ],
   sections: [
     {
@@ -134,7 +135,16 @@ export const propositions: Chapitre = {
         },
         {
           b: "p",
-          t: "Les quatre propositions **quantifiées** (maḥṣūra) sont les quatre formes classiques de la syllogistique d'Aristote, dont les lettres viennent des mots latins *affirmo* (A, I) et *nego* (E, O). Voici leur correspondance, avec la lecture en logique des prédicats : $S$ est le sujet, $P$ le prédicat.",
+          t: "Les manuels arabes classiques donnent aussi ces quantificateurs (sūr) par des mots précis, qu'on retrouve dans les exemples : pour l'universelle affirmative, **kull** (« tout ») ou **jamīʿ** (« l'ensemble de ») ; pour l'universelle négative, **lā shayʾ** (« rien ») ou **lā aḥad** (« personne ») ; pour la particulière affirmative, **baʿḍ** (« une partie de », « quelque ») ; pour la particulière négative, **laysa baʿḍ** (« quelque… n'est pas ») ou **laysa kull** (« pas tout »)."
+        },
+        {
+          b: "piege",
+          titre: "« laysa kull » n'est pas un universel négatif",
+          t: "Placer la négation devant « tout » (laysa kull, « pas tout ») ne donne pas « aucun » : « Pas tout homme est écrivain » est la particulière négative O, la contradictoire de « Tout homme est écrivain ». L'universelle négative E se dit avec lā shayʾ : « Aucun homme n'est pierre »."
+        },
+        {
+          b: "p",
+          t: "Les quatre propositions **quantifiées** (maḥṣūra) sont les quatre formes classiques de la syllogistique d'Aristote, dont les lettres viennent des mots latins *affirmo* (A, I) et *nego* (E, O). Ces lettres sont une convention latine, que les manuels arabes classiques n'emploient pas pour nommer les formes : ils parlent de mūjiba kulliyya, sāliba kulliyya, mūjiba juzʾiyya et sāliba juzʾiyya, et notent volontiers les termes par des lettres de l'alphabet (alif, bāʾ, jīm). Voici leur correspondance, avec la lecture en logique des prédicats : $S$ est le sujet, $P$ le prédicat.",
         },
         {
           b: "cartes",
@@ -153,7 +163,7 @@ export const propositions: Chapitre = {
         {
           b: "rem",
           titre: "la modalité",
-          t: "Une proposition complète a un quatrième élément à côté du sujet, du prédicat et du rapport : la **modalité** (jiha), qui dit si le rapport tient nécessairement, toujours, de fait ou possiblement. Quand elle n'est pas dite, on traite la proposition comme **absolue** ; les propositions modales (muwajjahāt) font l'objet du chapitre « Les propositions modales ».",
+          t: "Une proposition complète a un quatrième élément à côté du sujet, du prédicat et du rapport : la **modalité** (jiha), qui dit si le rapport tient nécessairement, toujours, de fait ou possiblement. Quand elle n'est pas dite, on traite la proposition comme **absolue** ; les propositions modales (muwajjahāt) font l'objet du chapitre « Les propositions modales ». Les trois mots de base de ces modalités sont ḍarūra (« nécessité »), dawām (« permanence », « toujours ») et imkān (« possibilité »).",
         },
         {
           b: "h",
@@ -567,6 +577,34 @@ export const propositions: Chapitre = {
       ],
     },
     {
+      id: "sy46",
+      niveau: 2,
+      notions: [
+        "sur-arabes"
+      ],
+      type: "qcm",
+      question: "Quel mot arabe sert de quantificateur (sūr) à la particulière affirmative (I) ?",
+      options: [
+        {
+          t: "baʿḍ (« quelque », « une partie de »)",
+          juste: true,
+          pourquoi: "« Baʿḍ al-nās kātib » : quelque homme est écrivain. C'est le quantificateur de la forme I."
+        },
+        {
+          t: "kull (« tout »)",
+          pourquoi: "C'est le quantificateur de l'universelle affirmative A."
+        },
+        {
+          t: "lā shayʾ (« rien »)",
+          pourquoi: "C'est celui de l'universelle négative E."
+        },
+        {
+          t: "laysa kull (« pas tout »)",
+          pourquoi: "C'est un quantificateur de la particulière négative O."
+        }
+      ]
+    },
+    {
       id: "p18",
       niveau: 3,
       notions: ["formes", "lecture-moderne"],
@@ -673,6 +711,17 @@ export const propositions: Chapitre = {
         { t: "Coïncidente (ittifāqiyya), parce que les deux sont simplement vrais ensemble", pourquoi: "La coïncidente n'a aucun lien ; ici, être père de ʿAmr suffit à faire de ʿAmr un fils." },
         { t: "Disjonctive, parce qu'elle oppose le père au fils", pourquoi: "Il y a un « si… alors », non une incompatibilité." },
       ],
+    },
+    {
+      id: "sy47",
+      niveau: 3,
+      notions: [
+        "sur-arabes"
+      ],
+      type: "vraifaux",
+      affirmation: "« Laysa kull » (« pas tout ») est un quantificateur de l'universelle négative (E).",
+      juste: false,
+      pourquoi: "La négation placée devant « tout » donne la particulière négative O (« pas tout homme est écrivain »), contradictoire de A. L'universelle négative E se dit avec lā shayʾ (« rien », « aucun »)."
     },
     {
       id: "p27",

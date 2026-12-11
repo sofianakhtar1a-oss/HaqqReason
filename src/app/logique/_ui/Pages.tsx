@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef } from "react";
 import type { ResumeChapitre, ResumeLogique } from "@/lib/logique-formelle/contenu";
 import { FAMILLES } from "@/lib/logique-formelle/contenu/carte";
+import { FAMILLES_PHILO } from "@/lib/logique-formelle/philosophie/carte";
 import type { Chapitre } from "@/lib/logique-formelle/contenu/types";
 import { cleChapitre, cleExercice, lu, marquerLu, reussi, reussisLogique, useLogique } from "@/lib/logique-formelle/progression";
 import { utiliser } from "@/lib/client/premium";
@@ -14,14 +15,20 @@ import { CarteExercice } from "./Exercice";
 import { Formule } from "./Formule";
 import { TexteSur } from "./Texte";
 
+/** Les deux espaces du module : la logique formelle et la philosophie (même forme : carte, domaines, chapitres). */
+export type EspaceId = "formelle" | "philosophie";
+
 /* ---------- L'accueil de l'espace ---------- */
 
-export function AccueilLogique({ logiques }: { logiques: ResumeLogique[] }) {
+export function AccueilLogique({ logiques, philosophie = [] }: { logiques: ResumeLogique[]; philosophie?: ResumeLogique[] }) {
   const t = useTextes("logique");
   const etat = useLogique();
   const total = logiques.reduce((s, l) => s + l.chapitres.reduce((k, c) => k + c.exercices.length, 0), 0);
   const faits = logiques.reduce((s, l) => s + reussisLogique(etat, l.id), 0);
   const ouvertes = logiques.filter((l) => l.ouverte).length;
+  const domainesOuverts = philosophie.filter((d) => d.ouverte).length;
+  const totalPhilo = philosophie.reduce((s, d) => s + d.chapitres.reduce((k, c) => k + c.exercices.length, 0), 0);
+  const faitsPhilo = philosophie.reduce((s, d) => s + reussisLogique(etat, d.id), 0);
   return (
     <>
       <h1 className="lf-titre">{t("accueil.titre")}</h1>
@@ -43,7 +50,28 @@ export function AccueilLogique({ logiques }: { logiques: ResumeLogique[] }) {
             <ArrowRight size={18} aria-hidden="true" style={{ marginLeft: "auto" }} />
           </span>
         </Link>
+        {domainesOuverts > 0 && (
+          <Link href="/logique/philosophie" className="lf-tuile lf-tuile-entree">
+            <span className="lf-entree-formule" aria-hidden="true" lang="grc">
+              φιλοσοφία
+            </span>
+            <span className="lf-tuile-titre" style={{ fontSize: "1.6rem" }}>
+              {t("philosophie.titre")}
+            </span>
+            <span className="lf-tuile-texte">{t("philosophie.chapo")}</span>
+            <span className="lf-tuile-pied">
+              <span>
+                {domainesOuverts} domaine{domainesOuverts > 1 ? "s" : ""} ouvert{domainesOuverts > 1 ? "s" : ""} sur {philosophie.length}
+                {totalPhilo > 0 && <>, {faitsPhilo} exercice{faitsPhilo > 1 ? "s" : ""} réussi{faitsPhilo > 1 ? "s" : ""} sur {totalPhilo}</>}
+              </span>
+              <ArrowRight size={18} aria-hidden="true" style={{ marginLeft: "auto" }} />
+            </span>
+          </Link>
+        )}
       </div>
+      <p className="lf-texte lf-p" style={{ marginTop: "1.2rem" }}>
+        Un symbole t&apos;échappe ? La page <Link href="/logique/symboles">« {t("symboles.titre")} »</Link> les réunit tous, chacun avec sa lecture, son sens, ses autres écritures et ce qui le distingue des symboles qui lui ressemblent.
+      </p>
       <section className="lf-bilan" aria-label="Ta progression">
         <div>
           <span className="lf-bilan-nombre">{etat.profil.points}</span>
@@ -78,19 +106,25 @@ function jourActuel() {
 
 /* ---------- La carte des logiques ---------- */
 
-export function CarteLogiques({ logiques }: { logiques: ResumeLogique[] }) {
+export function CarteLogiques({ logiques, espace = "formelle" }: { logiques: ResumeLogique[]; espace?: EspaceId }) {
   const t = useTextes("logique");
   const etat = useLogique();
+  const familles: { id: string; titre: string; texte: string }[] = espace === "philosophie" ? FAMILLES_PHILO : FAMILLES;
   return (
     <>
       <nav className="lf-fil" aria-label="Fil d'Ariane">
         <Link href="/logique">Logique</Link>
         <span aria-hidden="true">/</span>
-        <span>{t("formelle.titre")}</span>
+        <span>{t(`${espace}.titre`)}</span>
       </nav>
-      <h1 className="lf-titre">{t("formelle.titre")}</h1>
-      <p className="lf-chapo">{t("formelle.chapo")}</p>
-      {FAMILLES.map((fam) => {
+      <h1 className="lf-titre">{t(`${espace}.titre`)}</h1>
+      <p className="lf-chapo">{t(`${espace}.chapo`)}</p>
+      {espace === "formelle" && (
+        <p className="lf-texte lf-p">
+          Un symbole t&apos;échappe ? Ils sont tous réunis sur la page <Link href="/logique/symboles">« {t("symboles.titre")} »</Link>, avec leur lecture, leur sens et ce qui les distingue de leurs voisins.
+        </p>
+      )}
+      {familles.map((fam) => {
         const liste = logiques.filter((l) => l.famille === fam.id);
         if (liste.length === 0) return null;
         return (
@@ -127,7 +161,7 @@ export function CarteLogiques({ logiques }: { logiques: ResumeLogique[] }) {
                   </>
                 );
                 return l.ouverte ? (
-                  <Link key={l.id} href={`/logique/formelle/${l.id}`} className="lf-tuile">
+                  <Link key={l.id} href={`/logique/${espace}/${l.id}`} className="lf-tuile">
                     {corps}
                   </Link>
                 ) : (
@@ -146,7 +180,7 @@ export function CarteLogiques({ logiques }: { logiques: ResumeLogique[] }) {
 
 /* ---------- Une logique : ses chapitres ---------- */
 
-export function PageLogique({ l }: { l: ResumeLogique }) {
+export function PageLogique({ l, espace = "formelle" }: { l: ResumeLogique; espace?: EspaceId }) {
   const t = useTextes("logique");
   const etat = useLogique();
   return (
@@ -154,7 +188,7 @@ export function PageLogique({ l }: { l: ResumeLogique }) {
       <nav className="lf-fil" aria-label="Fil d'Ariane">
         <Link href="/logique">Logique</Link>
         <span aria-hidden="true">/</span>
-        <Link href="/logique/formelle">{t("formelle.titre")}</Link>
+        <Link href={`/logique/${espace}`}>{t(`${espace}.titre`)}</Link>
         <span aria-hidden="true">/</span>
         <span>{l.titre}</span>
       </nav>
@@ -163,7 +197,7 @@ export function PageLogique({ l }: { l: ResumeLogique }) {
       <ol className="lf-chapitres" style={{ marginTop: "2rem" }}>
         {l.chapitres.map((c, i) => (
           <li key={c.id}>
-            <LienChapitre l={l} c={c} n={i + 1} lu={lu(etat, cleChapitre(l.id, c.id))} reussis={c.exercices.filter((e) => reussi(etat, cleExercice(l.id, c.id, e))).length} />
+            <LienChapitre l={l} c={c} n={i + 1} base={`/logique/${espace}`} lu={lu(etat, cleChapitre(l.id, c.id))} reussis={c.exercices.filter((e) => reussi(etat, cleExercice(l.id, c.id, e))).length} />
           </li>
         ))}
       </ol>
@@ -171,7 +205,7 @@ export function PageLogique({ l }: { l: ResumeLogique }) {
   );
 }
 
-function LienChapitre({ l, c, n, lu: estLu, reussis }: { l: ResumeLogique; c: ResumeChapitre; n: number; lu: boolean; reussis: number }) {
+function LienChapitre({ l, c, n, base, lu: estLu, reussis }: { l: ResumeLogique; c: ResumeChapitre; n: number; base: string; lu: boolean; reussis: number }) {
   const fini = estLu && c.exercices.length > 0 && reussis === c.exercices.length;
   const contenu = (
     <>
@@ -187,7 +221,7 @@ function LienChapitre({ l, c, n, lu: estLu, reussis }: { l: ResumeLogique; c: Re
     </>
   );
   return c.redige ? (
-    <Link href={`/logique/formelle/${l.id}/${c.id}`} className={`lf-chapitre-lien ${fini ? "est-fini" : ""}`}>
+    <Link href={`${base}/${l.id}/${c.id}`} className={`lf-chapitre-lien ${fini ? "est-fini" : ""}`}>
       {contenu}
     </Link>
   ) : (
@@ -199,7 +233,7 @@ function LienChapitre({ l, c, n, lu: estLu, reussis }: { l: ResumeLogique; c: Re
 
 /* ---------- Un chapitre : le cours, puis les exercices ---------- */
 
-export function PageChapitre({ l, c, precedent, suivant }: { l: ResumeLogique; c: Chapitre; precedent: ResumeChapitre | null; suivant: ResumeChapitre | null }) {
+export function PageChapitre({ l, c, precedent, suivant, espace = "formelle" }: { l: ResumeLogique; c: Chapitre; precedent: ResumeChapitre | null; suivant: ResumeChapitre | null; espace?: EspaceId }) {
   const t = useTextes("logique");
   const etat = useLogique();
   const fin = useRef<HTMLDivElement>(null);
@@ -229,9 +263,9 @@ export function PageChapitre({ l, c, precedent, suivant }: { l: ResumeLogique; c
       <nav className="lf-fil" aria-label="Fil d'Ariane">
         <Link href="/logique">Logique</Link>
         <span aria-hidden="true">/</span>
-        <Link href="/logique/formelle">{t("formelle.titre")}</Link>
+        <Link href={`/logique/${espace}`}>{t(`${espace}.titre`)}</Link>
         <span aria-hidden="true">/</span>
-        <Link href={`/logique/formelle/${l.id}`}>{l.titre}</Link>
+        <Link href={`/logique/${espace}/${l.id}`}>{l.titre}</Link>
       </nav>
       <p className="lf-legende" style={{ margin: 0 }}>
         Chapitre {numero}
@@ -286,7 +320,7 @@ export function PageChapitre({ l, c, precedent, suivant }: { l: ResumeLogique; c
           </section>
           <nav className="lf-suite" aria-label="Chapitres voisins">
             {precedent ? (
-              <Link className="lf-bouton" href={`/logique/formelle/${l.id}/${precedent.id}`}>
+              <Link className="lf-bouton" href={`/logique/${espace}/${l.id}/${precedent.id}`}>
                 <ArrowLeft size={16} aria-hidden="true" />
                 {precedent.titre}
               </Link>
@@ -295,7 +329,7 @@ export function PageChapitre({ l, c, precedent, suivant }: { l: ResumeLogique; c
             )}
             {suivant &&
               (suivant.redige ? (
-                <Link className="lf-bouton est-principal" href={`/logique/formelle/${l.id}/${suivant.id}`}>
+                <Link className="lf-bouton est-principal" href={`/logique/${espace}/${l.id}/${suivant.id}`}>
                   {suivant.titre}
                   <ArrowRight size={16} aria-hidden="true" />
                 </Link>

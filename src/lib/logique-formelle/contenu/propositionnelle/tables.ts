@@ -96,7 +96,7 @@ export const tables: Chapitre = {
           b: "def",
           titre: "satisfaction, modèle, contre-modèle",
           t: [
-            "On dit que la valuation $v$ **satisfait** la formule $φ$, ou que $v$ est un **modèle** de $φ$, quand v($φ$) = V. On écrit $v ⊨ φ$ (la lettre $v$ avant le signe).",
+            "On dit que la valuation $v$ **satisfait** la formule $φ$, ou que $v$ est un **modèle** de $φ$, quand v($φ$) = V. On écrit $v ⊨ φ$ (la lettre $v$ avant le signe ; le chapitre « Conséquence et équivalence » compare cet emploi de $⊨$ avec les autres).",
             "Quand v($φ$) = F, on dit que $v$ est un **contre-modèle** de $φ$ (elle la *falsifie*). Un modèle d'un ensemble de formules est une valuation qui les rend toutes vraies.",
           ],
         },

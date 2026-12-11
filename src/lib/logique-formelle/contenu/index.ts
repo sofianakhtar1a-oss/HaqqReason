@@ -4,8 +4,8 @@
  * Ce module sert au serveur : une page n'envoie au navigateur que le chapitre affiché.
  */
 import { CARTE, type LogiquePrevue, PAR_ID } from "./carte";
+import { resumeAvec, type ResumeChapitre, type ResumeLogique } from "./resume";
 import type { Chapitre } from "./types";
-import type { LangageId } from "../syntaxe/langages";
 import { CHAPITRES as PROPOSITIONNELLE } from "./propositionnelle";
 import { CHAPITRES as PREDICATS } from "./predicats";
 import { CHAPITRES as METATHEORIE } from "./metatheorie";
@@ -27,6 +27,7 @@ import { CHAPITRES as PERTINENCE } from "./pertinence";
 import { CHAPITRES as LIBRE } from "./libre";
 import { CHAPITRES as PARADOXES } from "./paradoxes";
 import { CHAPITRES as MEREOLOGIE } from "./mereologie";
+import { CHAPITRES as VERIFACTEURS } from "./verifacteurs";
 import { CHAPITRES as ARGUMENTATION } from "./argumentation";
 
 const CONTENUS: Record<string, Chapitre[]> = {
@@ -51,21 +52,14 @@ const CONTENUS: Record<string, Chapitre[]> = {
   libre: LIBRE,
   paradoxes: PARADOXES,
   mereologie: MEREOLOGIE,
+  verifacteurs: VERIFACTEURS,
   argumentation: ARGUMENTATION,
 };
 
-export type ResumeChapitre = { id: string; titre: string; resume: string; redige: boolean; exercices: string[]; l?: LangageId };
-export type ResumeLogique = Omit<LogiquePrevue, "chapitres"> & { ouverte: boolean; chapitres: ResumeChapitre[] };
+export type { ResumeChapitre, ResumeLogique };
 
 export function resumeLogique(l: LogiquePrevue): ResumeLogique {
-  const redige = new Map((CONTENUS[l.id] ?? []).map((c) => [c.id, c]));
-  const chapitres = l.chapitres.map((c) => {
-    const r = redige.get(c.id);
-    return { id: c.id, titre: r?.titre ?? c.titre, resume: r?.resume ?? c.resume, redige: Boolean(r), exercices: r ? r.exercices.map((e) => e.id) : [], ...(r?.l ? { l: r.l } : {}) };
-  });
-  const { chapitres: _plan, ...reste } = l;
-  void _plan;
-  return { ...reste, ouverte: chapitres.some((c) => c.redige), chapitres };
+  return resumeAvec(l, CONTENUS);
 }
 
 export const resumes = (): ResumeLogique[] => CARTE.map(resumeLogique);

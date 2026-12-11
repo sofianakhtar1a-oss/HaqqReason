@@ -58,6 +58,10 @@ export const axiomes: Chapitre = {
     { id: "independance", nom: "Preuves d'indépendance par des modèles finis" },
     { id: "hierarchie", nom: "La hiérarchie M, MM, EM, CEM, GEM" },
     { id: "contre", nom: "Contre-exemples et remises en cause des axiomes" },
+    {
+      "id": "signes-theorie",
+      "nom": "⊢ et ⊬ : théorème d'un système, et ce qu'il ne démontre pas"
+    },
   ],
   sections: [
     {
@@ -235,6 +239,11 @@ export const axiomes: Chapitre = {
           ],
         },
         {
+          "b": "rem",
+          "titre": "⊢ et ⊬ : « se démontre » et « ne se démontre pas »",
+          "t": "*M ⊢ φ* se lit « φ est un théorème de M » : on la démontre à partir des axiomes de M par les règles de la logique du premier ordre. *M ⊬ φ* est sa négation : φ n'est pas un théorème de M. Pour l'établir, on exhibe un **modèle** de M où φ est fausse (voir les modèles à deux et quatre éléments ci-dessous). Ce ⊢ relie une théorie à une formule ; il ne faut pas le confondre avec le connecteur → ni avec le ⊆ des ensembles."
+        },
+        {
           b: "p",
           t: "Chaque système est **strictement** plus fort que le précédent : les modèles à deux et à quatre éléments montrent que M ⊬ WSP et MM ⊬ SSP. Ils aident à voir ce que chaque axiome dit, et à vérifier qu'aucun n'est inutile : c'est une **preuve d'indépendance par un modèle**.",
         },
@@ -319,6 +328,45 @@ export const axiomes: Chapitre = {
     ] },
     { id: "a14", niveau: 3, notions: ["ssp"], type: "modele", structure: sept, formule: SSP, consigne: "Dans le modèle des sept parties non vides de {a, b, c}, la supplémentation forte est-elle vraie ?" },
     { id: "a15", niveau: 2, notions: ["ssp", "wsp"], type: "vraifaux", affirmation: "Dans M, la supplémentation forte entraîne la supplémentation faible.", juste: true, pourquoi: "Si $x$ est une partie propre de $y$, alors $y$ n'est pas une partie de $x$ ; SSP appliquée à $y$ et $x$ donne une partie de $y$ disjointe de $x$." },
+    {
+      "id": "sg1",
+      "niveau": 3,
+      "notions": [
+        "signes-theorie"
+      ],
+      "type": "vraifaux",
+      "affirmation": "M ⊬ WSP signifie que WSP est faux dans tous les modèles de M.",
+      "juste": false,
+      "pourquoi": "M ⊬ WSP signifie seulement qu'on ne démontre pas WSP à partir de M, c'est-à-dire qu'il y a au moins un modèle de M où WSP est faux. WSP peut très bien être vrai dans d'autres modèles de M."
+    },
+    {
+      "id": "sg2",
+      "niveau": 3,
+      "notions": [
+        "signes-theorie"
+      ],
+      "type": "qcm",
+      "question": "Comment établit-on qu'un axiome n'est pas un théorème d'une théorie (T ⊬ φ) ?",
+      "options": [
+        {
+          "t": "En exhibant un modèle de T où φ est fausse",
+          "juste": true,
+          "pourquoi": "Un tel modèle montre que φ ne suit pas de T : la correction du calcul interdit de la démontrer."
+        },
+        {
+          "t": "En ne trouvant aucune preuve de φ pendant une heure",
+          "pourquoi": "L'absence de preuve trouvée n'est pas une preuve d'absence."
+        },
+        {
+          "t": "En démontrant φ → ⊥ à partir de T",
+          "pourquoi": "Ce serait démontrer ¬φ, ce qui est plus fort ; ¬φ peut aussi être non démontrable."
+        },
+        {
+          "t": "En montrant que φ est vraie dans tous les modèles de T",
+          "pourquoi": "Alors φ serait un théorème (par complétude)."
+        }
+      ]
+    },
     { id: "a16", niveau: 4, notions: ["ssp", "wsp", "independance"], type: "vraifaux", affirmation: "Si une structure vérifie M et WSP, alors elle vérifie SSP.", juste: false, pourquoi: "Le modèle à quatre éléments ($a$, $b$ atomes ; $c$ et $d$ qui ont tous deux pour parties propres $a$ et $b$) vérifie M et WSP, mais pas SSP." },
     { id: "a17", niveau: 3, notions: ["ppp"], type: "modele", structure: chaine, formule: PPP, consigne: "Le principe des parties propres est-il vrai dans la chaîne à deux éléments ?" },
     { id: "a18", niveau: 4, notions: ["ppp", "wsp", "independance"], type: "contremodele", vraies: [R, A, T, PPP], fausses: [WSP], consigne: "Construis un modèle de M où PPP est vrai mais WSP est faux : tu montres que PPP n'entraîne pas WSP." },

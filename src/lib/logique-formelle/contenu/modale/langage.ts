@@ -307,7 +307,7 @@ export const langage: Chapitre = {
             "**Une impossibilité implique strictement tout** : $¬◇p ⥽ (p ⥽ q)$, et en particulier $(p ∧ ¬p) ⥽ q$.",
             "**Une nécessité est impliquée strictement par tout** : $□p ⥽ (q ⥽ p)$, et en particulier $q ⥽ (p ∨ ¬p)$.",
           ],
-          preuve: "Soit v un monde vu depuis w où $¬◇p$ est vraie : aucun successeur de v ne vérifie $p$, donc $p → q$ est vraie en chacun, et $v ⊨ p ⥽ q$ ; ainsi $w ⊨ ¬◇p ⥽ (p ⥽ q)$. Le cas particulier est plus direct : $p ∧ ¬p$ est fausse en tout monde, donc $(p ∧ ¬p) → q$ aussi est vraie en tout monde. Pour le second paradoxe : si $□p$ est vraie en v, $p$ l'est en tous ses successeurs, donc $q → p$ y est vraie, et $v ⊨ q ⥽ p$ ; le cas particulier $q ⥽ (p ∨ ¬p)$ vient de ce que $p ∨ ¬p$ est vraie partout.",
+          preuve: "(On écrit $w ⊨ φ$ pour « $φ$ est vraie au monde $w$ » ; la définition est au chapitre « La sémantique de Kripke ».) Soit v un monde vu depuis w où $¬◇p$ est vraie : aucun successeur de v ne vérifie $p$, donc $p → q$ est vraie en chacun, et $v ⊨ p ⥽ q$ ; ainsi $w ⊨ ¬◇p ⥽ (p ⥽ q)$. Le cas particulier est plus direct : $p ∧ ¬p$ est fausse en tout monde, donc $(p ∧ ¬p) → q$ aussi est vraie en tout monde. Pour le second paradoxe : si $□p$ est vraie en v, $p$ l'est en tous ses successeurs, donc $q → p$ y est vraie, et $v ⊨ q ⥽ p$ ; le cas particulier $q ⥽ (p ∨ ¬p)$ vient de ce que $p ∨ ¬p$ est vraie partout.",
         },
         {
           b: "argument",

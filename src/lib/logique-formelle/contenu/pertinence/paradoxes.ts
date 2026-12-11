@@ -21,6 +21,10 @@ export const paradoxes: Chapitre = {
     { id: "rm3", nom: "Réfuter un paradoxe par une matrice : RM3" },
     { id: "explosion", nom: "Explosion, tiers exclu et pertinence" },
     { id: "para", nom: "Pertinence et paraconsistance : deux projets distincts" },
+    {
+      "id": "signes-implication",
+      "nom": "→, ⊃, ⥽, ⊢ et ½ : cinq façons de dire « si… alors » et une valeur ambiguë"
+    },
   ],
   sections: [
     {
@@ -180,6 +184,39 @@ export const paradoxes: Chapitre = {
         {
           b: "p",
           t: "Le débat reste ouvert, mais il faut bien noter ce que les logiques de la pertinence ne prétendent pas. Elles ne disent pas que la logique classique soit incohérente : tout théorème de R est un théorème classique, et les logiciens de la pertinence reconnaissent la validité *classique* de $p → (q → p)$. Elles disent que le symbole $→$ qui y figure n'est pas la bonne explication de « implique ». Elles introduisent d'ailleurs, à côté de leur implication, une opération matérielle ($¬φ ∨ ψ$) où ces thèses sont conservées (voir le chapitre « Les systèmes R et E »).",
+        },
+        {
+          "b": "h",
+          "t": "Quel « si… alors » ? →, ⊃, ⥽, ⊢"
+        },
+        {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "→ en logique classique",
+              "t": "C'est $¬p ∨ q$ : une table de vérité, fausse seulement si $p$ est vrai et $q$ faux. Dans la première partie de ce chapitre, c'est ce → que l'on critique."
+            },
+            {
+              "titre": "→ en logique de la pertinence",
+              "t": "Le même signe, dans R et E, désigne une implication **à lien** : elle n'a pas de table, elle se juge par un système de règles ou par la sémantique de Routley et Meyer. À partir du chapitre « Les systèmes R et E », c'est ce sens qu'il faut lire."
+            },
+            {
+              "titre": "⊃ : la matérielle, dans les textes de pertinence",
+              "t": "Pour garder le signe → à l'implication pertinente, ces textes écrivent $φ ⊃ ψ$ pour la matérielle, définie par $¬φ ∨ ψ$ : c'est le → classique de la carte précédente. Les paradoxes, écrits avec ⊃, sont des théorèmes de R ; écrits avec →, non."
+            },
+            {
+              "titre": "⥽ : l'implication stricte de Lewis",
+              "t": "*φ ⥽ ψ* est la nécessité de la matérielle, *□(φ ⊃ ψ)* (□ se lit « il est nécessaire que » et ◇ « il est possible que » : voir la logique modale) : « il est impossible que φ soit vraie et ψ fausse ». Elle évite les deux premiers paradoxes (ceux de la matérielle) mais garde « l'impossible implique tout » et « le nécessaire est impliqué par tout »."
+            },
+            {
+              "titre": "⊢ et ⊨ : la conséquence, pas un connecteur",
+              "t": "$p ⊢ q$ dit que $q$ se **démontre** à partir de $p$ ; $p → q$ est une **formule**. En logique classique les deux se répondent par le théorème de la déduction. En logique de la pertinence, la déduction est plus fine (hypothèses utilisées), et on distingue les deux avec soin."
+            },
+            {
+              "titre": "½ de RM3, ½ de K3",
+              "t": "Dans RM3 (ci-dessous), la valeur ½ veut dire « vrai **et** faux » et elle est désignée ; dans K3 elle veut dire « ni vrai ni faux » et n'est pas désignée. Les tables de ¬, ∧, ∨ sont les mêmes, la lecture et la désignation changent : c'est la même opposition que celle de LP et de K3 (voir la logique des logiques paraconsistantes)."
+            }
+          ]
         },
         {
           b: "retenir",
@@ -511,6 +548,95 @@ export const paradoxes: Chapitre = {
         { t: "$(p → q) ∨ (q → p)$, dont la version stricte est valide dans S4", pourquoi: "*(p ⥽ q) ∨ (q ⥽ p)* échoue dès que $p$ et $q$ sont logiquement indépendantes." },
         { t: "$¬(p → q) → p$, dont la version stricte est valide dans S4", pourquoi: "L'analogue strict échoue de même pour des phrases contingentes." },
       ],
+    },
+    {
+      "id": "sg1",
+      "niveau": 2,
+      "notions": [
+        "signes-implication"
+      ],
+      "type": "tautologie-n",
+      "matrice": "RM3",
+      "formule": "(p ∧ ¬p) → q",
+      "consigne": "Cette formule est « l'explosion écrite avec l'implication pertinente ». Est-ce une tautologie de RM3 ?"
+    },
+    {
+      "id": "sg2",
+      "niveau": 2,
+      "notions": [
+        "signes-implication"
+      ],
+      "type": "tautologie-n",
+      "matrice": "RM3",
+      "formule": "¬(p ∧ ¬p) ∨ q",
+      "consigne": "Même idée avec la matérielle (¬φ ∨ ψ, notée φ ⊃ ψ) : (p ∧ ¬p) ⊃ q. Est-ce une tautologie de RM3 ?"
+    },
+    {
+      "id": "sg3",
+      "niveau": 2,
+      "notions": [
+        "signes-implication"
+      ],
+      "type": "qcm",
+      "question": "Dans les textes de la logique de la pertinence, comment note-t-on l'implication matérielle ?",
+      "options": [
+        {
+          "t": "φ ⊃ ψ, définie par ¬φ ∨ ψ, pour réserver → à l'implication pertinente",
+          "juste": true,
+          "pourquoi": "Le signe → change de rôle : la matérielle prend une autre flèche."
+        },
+        {
+          "t": "φ → ψ, comme en logique classique",
+          "pourquoi": "Ce signe désigne l'implication pertinente."
+        },
+        {
+          "t": "φ ⥽ ψ",
+          "pourquoi": "C'est l'implication stricte de Lewis, une autre notion."
+        },
+        {
+          "t": "φ ⊢ ψ",
+          "pourquoi": "C'est la conséquence, un énoncé sur la démontrabilité, non un connecteur."
+        }
+      ]
+    },
+    {
+      "id": "sg4",
+      "niveau": 3,
+      "notions": [
+        "signes-implication"
+      ],
+      "type": "qcm",
+      "question": "Que veut dire la valeur ½ dans la matrice RM3 ?",
+      "options": [
+        {
+          "t": "Vrai et faux à la fois, valeur désignée",
+          "juste": true,
+          "pourquoi": "RM3 est une logique à excès (comme LP) : ½ est la valeur d'une phrase vraie et fausse."
+        },
+        {
+          "t": "Ni vrai ni faux, valeur non désignée",
+          "pourquoi": "C'est la lecture de ½ dans K3."
+        },
+        {
+          "t": "Indéterminé, à moitié vrai",
+          "pourquoi": "Ce serait Ł3 ; ici ½ n'est pas un degré."
+        },
+        {
+          "t": "Vrai seulement",
+          "pourquoi": "Vrai seulement se note 1."
+        }
+      ]
+    },
+    {
+      "id": "sg5",
+      "niveau": 3,
+      "notions": [
+        "signes-implication"
+      ],
+      "type": "vraifaux",
+      "affirmation": "« p ⊢ q » et « p → q » disent la même chose : si p est vraie, q l'est aussi.",
+      "juste": false,
+      "pourquoi": "« p ⊢ q » est un énoncé sur la démontrabilité (hors du langage) ; « p → q » est une formule qu'on peut démontrer ou non. Dans les logiques de la pertinence, le théorème de la déduction ne les identifie plus sans conditions."
     },
   ]),
 };

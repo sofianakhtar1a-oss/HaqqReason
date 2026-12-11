@@ -76,6 +76,7 @@ export const annonces: Chapitre = {
     { id: "cheryl", nom: "L'anniversaire de Cheryl" },
     { id: "commun-annonce", nom: "Annonce et savoir commun" },
     { id: "del", nom: "Au-delà : la logique épistémique dynamique" },
+    { id: "crochets-annonce", nom: "[!φ] et ⟨!φ⟩ : boîte et diamant d'annonce, à distinguer de □ et ◇" },
   ],
   sections: [
     {
@@ -102,6 +103,10 @@ export const annonces: Chapitre = {
         {
           b: "p",
           t: "On n'inscrit rien de nouveau dans le modèle, on le raccourcit. Les faits ne changent pas : si $p$ était vraie en $w$, elle l'est encore. Seul change ce que les agents peuvent encore envisager.",
+        },
+        {
+          b: "p",
+          t: "Pour parler de ce qui est vrai **après** une annonce, on écrit $[!φ]ψ$ (« après l'annonce de $φ$, $ψ$ est vraie ») et $⟨!φ⟩ψ$ (« $φ$ peut être annoncée, et après, $ψ$ »). Le point d'exclamation signale l'annonce. Ces crochets sont la boîte et le diamant de la logique dynamique (chapitre « La logique dynamique propositionnelle »), où le programme est ici l'annonce ; on ne les lit pas comme $□$ et $◇$, qui parlent d'accessibilité. La définition précise suit le modèle."
         },
         {
           b: "kripke",
@@ -490,6 +495,34 @@ export const annonces: Chapitre = {
       explication: "Le diamant exige que l'annonce soit possible : $p$ est fausse en w2, donc la formule est fausse.",
     },
     {
+      id: "c2-a01",
+      niveau: 1,
+      notions: [
+        "crochets-annonce"
+      ],
+      type: "qcm",
+      question: "Que se lit $[!p]K_a p$ ?",
+      options: [
+        {
+          t: "« Après l'annonce (véridique) de $p$, $a$ sait que $p$. »",
+          juste: true,
+          pourquoi: "*[!p]* est la boîte d'annonce : $K_a p$ doit être vraie dans le modèle réduit aux mondes où $p$ est vraie."
+        },
+        {
+          t: "« Il est nécessaire que $a$ sache que $p$. »",
+          pourquoi: "Ce serait *□K_a p* ; la boîte d'annonce ne parle pas de nécessité mais d'un changement de modèle."
+        },
+        {
+          t: "« $a$ sait que $p$ a été annoncée. »",
+          pourquoi: "Ce serait $K_a$ suivi d'un énoncé sur l'annonce, non une formule d'annonce."
+        },
+        {
+          t: "« $p$ est vraie dans tous les mondes que $a$ peut atteindre depuis le monde courant. »",
+          pourquoi: "C'est la clause de $K_a p$ sans annonce."
+        }
+      ]
+    },
+    {
       id: "a06",
       niveau: 2,
       notions: ["moore", "succes"],
@@ -574,6 +607,17 @@ export const annonces: Chapitre = {
       formule: "[!(p ∧ q)]K_b q",
       monde: "w1",
       consigne: "Après l'annonce de $p ∧ q$, $b$ sait-il $q$ en w1 ?",
+    },
+    {
+      id: "c2-a02",
+      niveau: 2,
+      notions: [
+        "crochets-annonce"
+      ],
+      type: "vraifaux",
+      affirmation: "Les crochets *[!φ]* de l'annonce se lisent comme la boîte $□$ de la logique modale : « dans tous les mondes accessibles ».",
+      juste: false,
+      pourquoi: "*[!φ]ψ* ne parcourt aucune accessibilité : il évalue $ψ$ dans un **nouveau modèle**, celui où l'on a gardé seulement les mondes où $φ$ est vraie. C'est la boîte de la logique dynamique, pas celle de Kripke."
     },
     {
       id: "a14",

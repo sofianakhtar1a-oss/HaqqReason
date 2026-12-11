@@ -31,7 +31,7 @@ export const tautologies: Chapitre = {
           b: "def",
           titre: "tautologie, contradiction, contingence",
           t: [
-            "Une formule est une **tautologie** (ou formule **valide**) quand elle est vraie pour **toutes** les valuations. On écrit $⊨ φ$.",
+            "Une formule est une **tautologie** (ou formule **valide**) quand elle est vraie pour **toutes** les valuations. On écrit $⊨ φ$ : le signe $⊨$, « a pour conséquence », sans aucune prémisse à sa gauche (le chapitre « Conséquence et équivalence » l'explique).",
             "Elle est une **contradiction** (ou formule **antilogique**, **insatisfiable**) quand elle est fausse pour **toutes** les valuations.",
             "Elle est **contingente** quand elle est vraie pour certaines valuations et fausse pour d'autres.",
           ],

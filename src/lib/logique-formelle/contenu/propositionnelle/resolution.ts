@@ -32,7 +32,7 @@ export const resolution: Chapitre = {
           titre: "littéral et clause",
           t: [
             "Littéraux et clauses ont été définis au chapitre « Formes normales » ; la nouveauté ici est qu'une clause est vue comme un **ensemble** de littéraux : on l'écrit ${p, ¬q, r}$, pour $p ∨ ¬q ∨ r$. L'ordre et les répétitions ne comptent pas : ${p, q, p}$ est la même clause que ${p, q}$.",
-            "La **clause vide**, notée □ (le $⊥$ de ce chapitre-là), ne contient aucun littéral : □ n'est satisfaite par aucune valuation.",
+            "La **clause vide**, notée □ (le $⊥$ de ce chapitre-là), ne contient aucun littéral : □ n'est satisfaite par aucune valuation. Ce carré ne se confond pas avec le □ de la logique modale (la nécessité), qui est un opérateur placé devant une formule.",
           ],
         },
         {
@@ -124,7 +124,7 @@ export const resolution: Chapitre = {
         {
           b: "def",
           titre: "réfutation par résolution",
-          t: "Une **dérivation** par résolution à partir d'un ensemble de clauses S est une suite de clauses dont chacune est dans S ou est la résolvante de deux clauses précédentes. Une **réfutation** de S est une dérivation qui se termine par la clause vide □. On écrit S $⊢$ □.",
+          t: "Une **dérivation** par résolution à partir d'un ensemble de clauses S est une suite de clauses dont chacune est dans S ou est la résolvante de deux clauses précédentes. Une **réfutation** de S est une dérivation qui se termine par la clause vide □. On écrit S $⊢$ □ (ce $⊢$ dit que l'ensemble de clauses S se réfute par résolution, et non qu'une formule se démontre).",
         },
         {
           b: "ex",

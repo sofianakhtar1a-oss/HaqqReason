@@ -86,6 +86,11 @@ export const menteur: Chapitre = {
           ],
         },
         {
+          "b": "rem",
+          "titre": "Lire ↔, ⇒ et ⇔",
+          "t": "Dans les formules, $↔$ est le biconditionnel : « p si et seulement si q ». Dans les justifications du chapitre, les flèches doubles ⇒ et ⇔ sont celles du métalangage : ⇒ se lit « donc », « entraîne » et ⇔ « équivaut à ». Elles ne font pas partie du langage des formules."
+        },
+        {
           b: "formule",
           f: "p ↔ ¬p",
           legende: "Le cœur propositionnel du Menteur : $p$ est « $λ$ est vraie ». Cette formule est insatisfiable en logique classique : la table donne F sur chaque ligne.",

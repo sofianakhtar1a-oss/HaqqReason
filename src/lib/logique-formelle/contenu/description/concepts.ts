@@ -46,6 +46,7 @@ export const concepts: Chapitre = {
     { id: "trad", nom: "Traduire une phrase française en concept" },
     { id: "limites", nom: "Ce qu'ALC ne dit pas : nombre, converse, composition" },
     { id: "alc-nom", nom: "AL, ALC et la nomenclature des lettres" },
+    { id: "signes-dl", nom: "∃R.C face à ∃x ; ¬, ⊤, ⊥ de concepts face à ceux des phrases" },
   ],
   sections: [
     /* ------------------------------------------------------------------ */
@@ -185,6 +186,23 @@ export const concepts: Chapitre = {
         {
           b: "p",
           t: "Les symboles ⊓ et ⊔ (et non ∧ et ∨) rappellent que la conjonction et la disjonction portent ici sur des **concepts** (des ensembles) et non sur des phrases : ce sont des intersections et des réunions. Ils viennent de la théorie des treillis.",
+        },
+        {
+          b: "cartes",
+          items: [
+            {
+              titre: "∃R.C n'est pas ∃x",
+              t: "Le quantificateur de *∃R.C* ne lie **aucune variable** : *∃aEnfant.Médecin* est un **concept** (un ensemble d'individus), alors que *∃x(…)* est une phrase, vraie ou fausse. Le premier se traduit par la formule *∃y(aEnfant(x, y) ∧ Médecin(y))*, à une variable libre *x* : « x a un enfant médecin ». *∀R.C* se traduit par *∀y(aEnfant(x, y) → …)* : le « tous » est limité aux successeurs."
+            },
+            {
+              titre: "¬C n'est pas la négation d'une phrase",
+              t: "*¬Médecin* est le **complément** : l'ensemble des individus qui ne sont pas médecins. Il n'est ni vrai ni faux : il désigne des individus. Même remarque pour *C ⊓ D* et *C ⊔ D*, qui ne sont pas des phrases mais des concepts."
+            },
+            {
+              titre: "⊤ et ⊥ ne sont pas « vrai » et « faux »",
+              t: "Ici *⊤* est le concept **universel** (tous les individus) et *⊥* le concept **vide** (aucun). Ils jouent le rôle de *Δ* et de *∅*, non celui des constantes propositionnelles ; mais ils partagent avec elles les lois *C ⊓ ⊤ ≡ C* et *C ⊔ ⊥ ≡ C*."
+            }
+          ]
         },
         {
           b: "p",
@@ -484,6 +502,17 @@ export const concepts: Chapitre = {
     },
     /* ---- niveau 2 ---- */
     {
+      id: "c2-dl1",
+      niveau: 1,
+      notions: [
+        "signes-dl"
+      ],
+      type: "vraifaux",
+      affirmation: "*∃aEnfant.Médecin* est une phrase qui peut être vraie ou fausse, comme *∃x Médecin(x)*.",
+      juste: false,
+      pourquoi: "*∃aEnfant.Médecin* est un **concept** : il désigne l'ensemble des individus qui ont un enfant médecin. *∃x Médecin(x)* est une phrase, vraie ou fausse. Le concept devient une phrase quand on dit qu'un individu l'a : *(∃aEnfant.Médecin)(alice)*."
+    },
+    {
       id: "c10b",
       niveau: 2,
       notions: ["reseaux"],
@@ -621,6 +650,45 @@ export const concepts: Chapitre = {
       pourquoi: "Dans KL-ONE (Brachman, 1977-1985), un concept en subsume un autre quand il est plus général, et le classifieur (Schmolze et Lipkis, 1983) place automatiquement un concept nouveau.",
     },
     /* ---- niveau 3 ---- */
+    {
+      id: "c2-dl2",
+      niveau: 2,
+      notions: [
+        "signes-dl"
+      ],
+      type: "qcm",
+      question: "Quelle formule du premier ordre, à une variable libre *x*, traduit le concept *∃aEnfant.Médecin* ?",
+      options: [
+        {
+          t: "*∃y(aEnfant(x, y) ∧ Médecin(y))*",
+          juste: true,
+          pourquoi: "On cherche un successeur *y* de *x* par aEnfant qui soit médecin : ∃ avec ∧, et *x* reste libre."
+        },
+        {
+          t: "*∃y(aEnfant(x, y) → Médecin(y))*",
+          pourquoi: "Avec → la formule est vraie dès qu'un *y* n'est pas enfant de *x* : elle ne dit pas que x a un enfant médecin."
+        },
+        {
+          t: "*∃x Médecin(x)*",
+          pourquoi: "Cette phrase n'a aucune variable libre et ne parle pas d'enfants."
+        },
+        {
+          t: "*∀y(aEnfant(x, y) → Médecin(y))*",
+          pourquoi: "C'est la traduction de *∀aEnfant.Médecin* : tous les enfants sont médecins."
+        }
+      ]
+    },
+    {
+      id: "c2-dl3",
+      niveau: 2,
+      notions: [
+        "signes-dl"
+      ],
+      type: "vraifaux",
+      affirmation: "Le concept *⊤* de la logique de description joue le rôle de la constante « vrai » de la logique propositionnelle.",
+      juste: false,
+      pourquoi: "*⊤* est le concept qui contient **tous** les individus (son extension est le domaine), alors que « vrai » est une valeur de vérité. Il y a une analogie (*C ⊓ ⊤ ≡ C*), pas une identité."
+    },
     {
       id: "c22",
       niveau: 3,

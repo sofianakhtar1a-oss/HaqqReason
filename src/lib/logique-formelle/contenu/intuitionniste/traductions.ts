@@ -14,6 +14,10 @@ export const traductions: Chapitre = {
     { id: "s4-theoreme", nom: "Gödel, McKinsey et Tarski : le plongement de IPC dans S4" },
     { id: "arithmetique", nom: "Conséquences : cohérence relative de PA et HA" },
     { id: "portee", nom: "Portée et limites des traductions" },
+    {
+      "id": "signes",
+      "nom": "Les signes □, ◇, ⊸ et φⁿ : ce qu'ils veulent dire ici"
+    },
   ],
   sections: [
     {
@@ -211,6 +215,11 @@ export const traductions: Chapitre = {
       id: "portee",
       titre: "Portée et limites",
       blocs: [
+        {
+          "b": "rem",
+          "titre": "⊸ : l'implication linéaire",
+          "t": "Le signe ⊸ (qu'on lit « implique linéairement » ou « lollipop ») est l'implication de la logique linéaire de Girard : *A ⊸ B* dit qu'on obtient $B$ **en consommant exactement une fois** l'hypothèse $A$. Elle se distingue de l'implication $→$ intuitionniste, où l'on peut réutiliser $A$ autant de fois qu'on veut. La traduction écrit $φ → ψ$ comme !φ ⊸ ψ, où le signe « ! » (exponentielle) rend à $φ$ le droit d'être réutilisée. À ne pas confondre non plus avec $→$ de la logique de la pertinence, qui impose un lien entre antécédent et conséquent mais autorise la répétition."
+        },
         {
           b: "cartes",
           items: [
@@ -493,6 +502,45 @@ export const traductions: Chapitre = {
         { t: "Pour aucune formule", pourquoi: "Faux : ¬p ↔ ¬¬¬p, par exemple." },
         { t: "Pour les seules disjonctions", pourquoi: "C'est justement là que la traduction change le sens." },
       ],
+    },
+    {
+      "id": "s1",
+      "niveau": 3,
+      "notions": [
+        "signes"
+      ],
+      "type": "qcm",
+      "question": "Que dit *A ⊸ B*, par rapport à *A → B* ?",
+      "options": [
+        {
+          "t": "On obtient B en utilisant A une fois exactement ; avec → on peut réutiliser A",
+          "juste": true,
+          "pourquoi": "C'est la différence de la logique linéaire : les hypothèses sont des ressources."
+        },
+        {
+          "t": "Rien : c'est une autre écriture de →",
+          "pourquoi": "Les deux ne coïncident pas : la contraction (réutiliser) est autorisée par → et pas par ⊸."
+        },
+        {
+          "t": "A ⊸ B est la négation de A → B",
+          "pourquoi": "Ce n'est pas une négation."
+        },
+        {
+          "t": "A ⊸ B dit que A est possible et B nécessaire",
+          "pourquoi": "Ce sont des modalités, sans rapport."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "niveau": 3,
+      "notions": [
+        "signes"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Dans la traduction de Gödel vers S4, □p se lit « il est nécessaire que p » au sens de la logique modale du monde réel, et non « p est démontrable ».",
+      "juste": false,
+      "pourquoi": "Dans cette traduction, □φ se lit « φ est démontrable » : ce n'est pas la nécessité métaphysique. Le même signe a plusieurs lectures dans les logiques du site (voir la logique modale et la logique de la prouvabilité)."
     },
     {
       id: "t14",

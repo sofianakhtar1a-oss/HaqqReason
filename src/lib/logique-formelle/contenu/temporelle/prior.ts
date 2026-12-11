@@ -56,6 +56,8 @@ export const prior: Chapitre = {
     { id: "until-since", nom: "Until et Since de Kamp" },
     { id: "kamp", nom: "Le théorème d'expressivité de Kamp" },
     { id: "extensions", nom: "Extensions : temps métrique, maintenant, instants nommés" },
+    { id: "direction", nom: "G contre H, F contre P : la direction du temps" },
+    { id: "homonymes-temps", nom: "P et F du temps, P et F du déontique" },
   ],
   sections: [
     {
@@ -142,6 +144,14 @@ export const prior: Chapitre = {
           t: "« Paris sera toujours la capitale » se dit $G p$ ou $p ∧ G p$ selon qu'on entend « dès demain » ou « aujourd'hui aussi ». Et dans un temps *ramifié* (voir « Le temps en logique »), $G p$ se lit « dans tous les avenirs possibles ». La première chose à faire quand on formalise est de décider si le présent est inclus.",
         },
         {
+          b: "piege",
+          titre: "G ou H, F ou P : la direction du temps",
+          t: [
+            "$G$ et $F$ regardent l'**avenir**, $H$ et $P$ le **passé** ; la lettre ne suffit pas à fixer le sens, la direction compte. « Il pleuvra toujours » est $G p$ ; « il a toujours plu » est $H p$ ; ces deux phrases n'ont aucun rapport logique. Sur un temps qui a un début (comme ℕ), $H p$ est vraie à l'origine, faute de passé, alors que $G p$ y dit quelque chose de substantiel.",
+            "Les lettres $P$ et $F$ ne sont pas à lire « possible » et « faux » : $P$ vient de *past* et $F$ de *future*. Elles ont d'autres sens dans d'autres logiques du site : en logique déontique, $P$ est « permis » et $F$ « interdit » (voir « Obligation, permission, interdiction »). Les deux familles ne se mélangent pas : *O p → P p* (l'obligatoire est permis) n'a pas d'équivalent pour le temps, où $G p → F p$ n'est valide que si le temps a un avenir."
+          ]
+        },
+        {
           b: "retenir",
           t: [
             "$F$ et $P$ sont primitifs ; G ≝ ¬F¬ et H ≝ ¬P¬.",
@@ -191,7 +201,7 @@ export const prior: Chapitre = {
           titre: "le système Kt",
           t: [
             "Le système **Kt** (« K temporel ») a pour axiomes : (PC) toutes les tautologies de la logique propositionnelle (en substituant n'importe quelle formule temporelle à leurs variables) ; (K_G) $G(p → q) → (G p → G q)$ ; (K_H) $H(p → q) → (H p → H q)$ ; (GP) $p → G P p$ ; (HF) $p → H F p$.",
-            "Ses règles sont : le modus ponens ; la **nécessitation** pour $G$ (de $⊢ φ$ on tire $⊢ G φ$) et pour $H$ (de $⊢ φ$ on tire $⊢ H φ$) ; la substitution uniforme (ou des axiomes pris sous forme de schémas).",
+            "Ses règles sont : le modus ponens ; la **nécessitation** pour $G$ (de $⊢ φ$ on tire $⊢ G φ$, où $⊢ φ$ se lit « $φ$ est un théorème » ; voir « Le système K » de la logique modale) et pour $H$ (de $⊢ φ$ on tire $⊢ H φ$) ; la substitution uniforme (ou des axiomes pris sous forme de schémas).",
           ],
         },
         {
@@ -503,6 +513,34 @@ export const prior: Chapitre = {
       ],
     },
     {
+      id: "c2-p01",
+      niveau: 1,
+      notions: [
+        "direction"
+      ],
+      type: "qcm",
+      question: "Laquelle de ces phrases se formalise par $H p$ ?",
+      options: [
+        {
+          t: "« Léa a toujours chanté. »",
+          juste: true,
+          pourquoi: "$H p$ : à tout instant passé, $p$."
+        },
+        {
+          t: "« Léa chantera toujours. »",
+          pourquoi: "C'est $G p$ : l'avenir, non le passé."
+        },
+        {
+          t: "« Léa a chanté un jour. »",
+          pourquoi: "C'est $P p$ : il suffit d'un instant passé."
+        },
+        {
+          t: "« Léa chantera un jour. »",
+          pourquoi: "C'est $F p$."
+        }
+      ]
+    },
+    {
       id: "p8",
       niveau: 2,
       notions: ["semantique", "strict-reflexif"],
@@ -599,6 +637,28 @@ export const prior: Chapitre = {
       formule: "G p ∧ ¬F p",
       monde: "t2",
       consigne: "Dans le temps à deux instants t1 < t2 avec $p$ vraie en t2, la formule $G p ∧ ¬F p$ est-elle vraie en t2 ?",
+    },
+    {
+      id: "c2-p02",
+      niveau: 2,
+      notions: [
+        "direction"
+      ],
+      type: "vraifaux",
+      affirmation: "Sur le temps ℕ (0, 1, 2, …) avec $p$ fausse partout, $H p$ est vraie à l'instant 0 et $G p$ y est fausse.",
+      juste: true,
+      pourquoi: "À l'instant 0 il n'y a pas de passé : $H p$ est vraie à vide. L'avenir existe et $p$ y est fausse : $G p$ est fausse."
+    },
+    {
+      id: "c2-p03",
+      niveau: 2,
+      notions: [
+        "homonymes-temps"
+      ],
+      type: "vraifaux",
+      affirmation: "En logique du temps, $F p$ se lit « il est interdit que $p$ ».",
+      juste: false,
+      pourquoi: "Dans la logique du temps, $F p$ se lit « il sera le cas que $p$ ». « Interdit » est la lecture de $F$ en logique déontique : même lettre, autre logique."
     },
     {
       id: "p16",
@@ -745,6 +805,35 @@ export const prior: Chapitre = {
       modele: reflexif2,
       formule: "p → G P p",
       consigne: "Dans ce temps réflexif (t1 se voit lui-même, voit t2, et t2 se voit lui-même), $p$ est vraie en t2. En quels instants la formule $p → G P p$ est-elle vraie ? Comme elle est valide sur tous les cadres, elle l'est partout.",
+    },
+    {
+      id: "c2-p04",
+      niveau: 3,
+      notions: [
+        "homonymes-temps",
+        "direction"
+      ],
+      type: "qcm",
+      question: "Quelle formule est une loi de la logique déontique standard et n'a pas d'équivalent en logique temporelle de Prior (où le temps peut ne pas avoir d'avenir) ?",
+      options: [
+        {
+          t: "*O p → P p* : ce qui est obligatoire est permis.",
+          juste: true,
+          pourquoi: "C'est l'axiome D, valide parce que l'accessibilité déontique est sérielle ; en temps, $G p → F p$ exige un futur, et Kt n'impose pas que tout instant en ait un."
+        },
+        {
+          t: "$G p → H p$.",
+          pourquoi: "Aucune loi de ce genre : le futur et le passé sont indépendants."
+        },
+        {
+          t: "$H p → P p$ dans tout temps.",
+          pourquoi: "Il faut un passé ; au début du temps $H p$ est vraie et $P p$ fausse."
+        },
+        {
+          t: "$P p → G P p$.",
+          pourquoi: "C'est un axiome d'interaction de Kt, il existe donc bien en temporelle : ce n'est pas la bonne réponse."
+        }
+      ]
     },
     {
       id: "p25",

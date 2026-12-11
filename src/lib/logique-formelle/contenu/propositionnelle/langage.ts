@@ -19,6 +19,8 @@ export const langage: Chapitre = {
     { id: "mesures", nom: "Degré, hauteur, nombre d'occurrences, nombre de parenthèses" },
     { id: "polonaise", nom: "Notation polonaise de Łukasiewicz" },
     { id: "polonaise-inverse", nom: "Notation polonaise inverse" },
+    { id: "lire-connecteurs", nom: "Lire les huit connecteurs en français" },
+    { id: "signes-ensembles", nom: "Signes d'ensembles : { }, ∅, ∈, ⊆, ∪" },
   ],
   sections: [
     {
@@ -60,7 +62,7 @@ export const langage: Chapitre = {
         {
           b: "ex",
           t: [
-            "Avec le dictionnaire ci-dessus, « Il pleut et je prends mon parapluie » s'écrit $p ∧ q$, et « Il ne pleut pas » s'écrit $¬p$ : la même lettre $p$ sert aux deux phrases, la seconde étant la négation de la première.",
+            "Avec le dictionnaire ci-dessus, « Il pleut et je prends mon parapluie » s'écrit $p ∧ q$, et « Il ne pleut pas » s'écrit $¬p$ : la même lettre $p$ sert aux deux phrases, la seconde étant la négation de la première. Le signe $∧$ se lit « et » et le signe $¬$ « non » ; la section suivante donne la liste de tous les signes, et le chapitre « Les connecteurs, un par un » les étudie un par un.",
           ],
         },
         {
@@ -114,6 +116,47 @@ export const langage: Chapitre = {
             { titre: "Connecteurs", t: "Un connecteur à un argument (unaire) : $¬$. Sept connecteurs à deux arguments (binaires) : $∧$, $∨$, $→$, $↔$, $⊕$, $↑$, $↓$." },
             { titre: "Parenthèses", t: "( et ). Elles ne disent rien par elles-mêmes : elles servent à regrouper." },
           ],
+        },
+        {
+          b: "p",
+          t: "Chaque connecteur se lit en français ainsi (le sens exact, par table de vérité, est l'objet du chapitre suivant ; les signes qu'on risque de confondre avec eux y sont distingués) :"
+        },
+        {
+          b: "cartes",
+          items: [
+            {
+              titre: "$¬$ : « non »",
+              t: "La **négation**. Le seul connecteur à un argument : $¬p$ se lit « non $p$ », « il est faux que $p$ »."
+            },
+            {
+              titre: "$∧$ : « et »",
+              t: "La **conjonction** : $p ∧ q$ se lit « $p$ et $q$ »."
+            },
+            {
+              titre: "$∨$ : « ou »",
+              t: "La **disjonction** (inclusive) : $p ∨ q$ se lit « $p$ ou $q$, ou les deux »."
+            },
+            {
+              titre: "$→$ : « si… alors »",
+              t: "L'**implication** : $p → q$ se lit « si $p$, alors $q$ »."
+            },
+            {
+              titre: "$↔$ : « si et seulement si »",
+              t: "Le **biconditionnel** : $p ↔ q$ se lit « $p$ si et seulement si $q$ » (en abrégé « $p$ ssi $q$ »)."
+            },
+            {
+              titre: "$⊕$ : « ou bien… ou bien »",
+              t: "Le **ou exclusif** : $p ⊕ q$ se lit « l'un ou l'autre, mais pas les deux »."
+            },
+            {
+              titre: "$↑$ : « pas les deux »",
+              t: "La **barre de Sheffer** (non-et) : $p ↑ q$ se lit « $p$ et $q$ ne sont pas vraies toutes deux »."
+            },
+            {
+              titre: "$↓$ : « ni… ni »",
+              t: "La **flèche de Peirce** (non-ou) : $p ↓ q$ se lit « ni $p$ ni $q$ »."
+            }
+          ]
         },
         {
           b: "def",
@@ -383,6 +426,27 @@ export const langage: Chapitre = {
           t: "Pour **définir** une fonction f sur les formules, il suffit de dire sa valeur sur les atomes, puis, pour chaque connecteur, comment obtenir f($¬φ$) à partir de f($φ$) et f((φ ∗ ψ)) à partir de f($φ$) et f($ψ$). La lecture unique garantit qu'il y a exactement une telle fonction.",
         },
         {
+          b: "cartes",
+          items: [
+            {
+              titre: "{a, b} et ∅",
+              t: "Les accolades enferment les éléments d'un **ensemble** : {$p$, $q$} est l'ensemble qui contient $p$ et $q$. Le signe ∅ note l'ensemble vide, sans aucun élément."
+            },
+            {
+              titre: "x ∈ A",
+              t: "« $x$ appartient à $A$ » : $x$ est un élément de $A$. Sa négation s'écrit ∉. Ne le confonds pas avec l'inclusion : p ∈ {p, q} est vrai, mais {p} ∈ {p, q} est faux."
+            },
+            {
+              titre: "A ⊆ B",
+              t: "« $A$ est incluse dans $B$ » : tout élément de $A$ est dans $B$. Le signe ⊂ s'emploie chez certains auteurs dans le même sens, chez d'autres pour l'inclusion stricte (alors ⊆ admet l'égalité, ⊊ ou ⊂ non) : lis la préface du livre. Dans ce cours, ⊆ admet l'égalité."
+            },
+            {
+              titre: "A ∪ B",
+              t: "La **réunion** de $A$ et de $B$ : les éléments qui sont dans l'un, dans l'autre, ou dans les deux. Le signe ∪ ressemble à $∨$ comme ∩ (l'intersection, vue au chapitre « Fonctions de vérité ») ressemble à $∧$, et ce n'est pas un hasard ; mais ∪ s'écrit entre des ensembles, $∨$ entre des formules."
+            }
+          ]
+        },
+        {
           b: "p",
           t: "Voici les mesures de base, définies par récursion.",
         },
@@ -485,7 +549,7 @@ export const langage: Chapitre = {
           b: "def",
           titre: "notation polonaise (préfixe)",
           t: [
-            "Chaque connecteur s'écrit par une **majuscule** placée avant ses arguments, les variables restant en **minuscules** pour qu'on ne les confonde pas : N pour $¬$, K pour $∧$, A pour $∨$, C pour $→$, E pour $↔$. Dans l'espace, on emploie aussi D pour $↑$, X pour $↓$ et J pour $⊕$ (conventions de la maison, qui ne sont pas universelles). Pour les retenir : N comme négation, K comme conjonction, A comme alternative, C comme conditionnel, E comme équivalence.",
+            "Chaque connecteur s'écrit par une **majuscule** placée avant ses arguments, les variables restant en **minuscules** pour qu'on ne les confonde pas : N pour $¬$, K pour $∧$, A pour $∨$, C pour $→$, E pour $↔$. Dans l'espace, on emploie aussi D pour $↑$, X pour $↓$ et J pour $⊕$ (conventions de la maison, qui ne sont pas universelles). Pour les retenir : N comme négation, K comme conjonction, A comme alternative, C comme conditionnel, E comme équivalence. Ces majuscules n'ont pas le même sens dans les autres logiques du site : K_a y est l'opérateur « l'agent a sait » (logique épistémique), P et F y sont « il a été » et « il sera » (logique temporelle), ou « permis » et « interdit » (logique déontique).",
             "La traduction est récursive : pol(variable) = la variable ; pol($¬φ$) = N pol($φ$) ; pol((φ ∗ ψ)) = la lettre de ∗, puis pol($φ$), puis pol($ψ$).",
           ],
         },
@@ -627,6 +691,34 @@ export const langage: Chapitre = {
       formule: "⊤ ∧ ¬⊥",
       valuation: {},
       explication: "$⊤$ est toujours vraie et $⊥$ toujours fausse : aucune valuation ne change leur valeur. La formule est donc vraie.",
+    },
+    {
+      id: "sy3",
+      niveau: 1,
+      notions: [
+        "lire-connecteurs"
+      ],
+      type: "qcm",
+      question: "Lequel de ces connecteurs se lit « si et seulement si » ?",
+      options: [
+        {
+          t: "$↔$",
+          juste: true,
+          pourquoi: "Le biconditionnel : $p ↔ q$ est vrai quand $p$ et $q$ ont la même valeur."
+        },
+        {
+          t: "$→$",
+          pourquoi: "La flèche se lit « si… alors » : elle ne va que dans un sens."
+        },
+        {
+          t: "$⊕$",
+          pourquoi: "Le ou exclusif est vrai quand les valeurs sont **différentes** : c'est le contraire du biconditionnel."
+        },
+        {
+          t: "$∨$",
+          pourquoi: "Le « ou » : vrai dès que l'un au moins est vrai."
+        }
+      ]
     },
     {
       id: "a3",
@@ -775,6 +867,62 @@ export const langage: Chapitre = {
       phrase: "Si le ciel est dégagé ou si le vent tombe, la randonnée aura lieu.",
       dictionnaire: { p: "le ciel est dégagé", q: "le vent tombe", r: "la randonnée aura lieu" },
       attendue: "p ∨ q → r",
+    },
+    {
+      id: "sy4",
+      niveau: 2,
+      notions: [
+        "lire-connecteurs"
+      ],
+      type: "qcm",
+      question: "Quel connecteur se lit « ni… ni… » ?",
+      options: [
+        {
+          t: "$↓$",
+          juste: true,
+          pourquoi: "La flèche de Peirce : $p ↓ q$ est vraie seulement quand $p$ et $q$ sont toutes deux fausses."
+        },
+        {
+          t: "$↑$",
+          pourquoi: "La barre de Sheffer se lit « pas les deux » : elle est vraie dès que l'une des deux est fausse, ce qui est bien plus souvent."
+        },
+        {
+          t: "$⊕$",
+          pourquoi: "Le ou exclusif se lit « l'un ou l'autre, pas les deux »."
+        },
+        {
+          t: "$∨$",
+          pourquoi: "La disjonction est exactement la **négation** de « ni… ni »."
+        }
+      ]
+    },
+    {
+      id: "sy5",
+      niveau: 2,
+      notions: [
+        "signes-ensembles"
+      ],
+      type: "qcm",
+      question: "Lequel de ces énoncés sur les ensembles est faux ?",
+      options: [
+        {
+          t: "{p} ∈ {p, q}",
+          juste: true,
+          pourquoi: "L'ensemble {p} est une partie de {p, q}, pas l'un de ses éléments : les éléments de {p, q} sont p et q. On écrit {p} ⊆ {p, q}."
+        },
+        {
+          t: "p ∈ {p, q}",
+          pourquoi: "Vrai : $p$ est l'un des éléments."
+        },
+        {
+          t: "{p} ⊆ {p, q}",
+          pourquoi: "Vrai : tout élément de {p} est dans {p, q}."
+        },
+        {
+          t: "∅ ⊆ {p, q}",
+          pourquoi: "Vrai : l'ensemble vide est inclus dans tout ensemble, faute d'élément qui y échappe."
+        }
+      ]
     },
     {
       id: "a9",
@@ -945,6 +1093,17 @@ export const langage: Chapitre = {
         { t: "$(p ∧ q) → r$", pourquoi: "Ce serait « p q ∧ r → »." },
         { t: "$p → (q ∧ r)$", pourquoi: "Ce serait « p q r ∧ → »." },
       ],
+    },
+    {
+      id: "sy6",
+      niveau: 3,
+      notions: [
+        "signes-ensembles"
+      ],
+      type: "vraifaux",
+      affirmation: "Le signe ⊂ désigne dans tous les livres l'inclusion stricte (A est incluse dans B et A est différente de B).",
+      juste: false,
+      pourquoi: "L'usage varie : beaucoup d'auteurs écrivent A ⊂ B pour « A est incluse dans B » (l'égalité est permise), d'autres réservent ⊂ à l'inclusion stricte et écrivent ⊆ pour la large. Pour éviter l'ambiguïté, ce cours écrit ⊆ pour l'inclusion qui admet l'égalité, et dit « strictement » quand il l'exclut."
     },
     {
       id: "a18",

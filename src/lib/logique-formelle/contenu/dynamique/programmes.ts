@@ -32,6 +32,7 @@ export const programmes: Chapitre = {
     { id: "tant-que", nom: "L'instruction tant que" },
     { id: "gardees", nom: "Répéter… jusqu'à et commandes gardées" },
     { id: "algebre", nom: "Algèbre des programmes" },
+    { id: "signes-programmes", nom: "∪, * et ? : ne pas les confondre avec ∨, les ensembles, les questions" },
   ],
   sections: [
     {
@@ -117,6 +118,14 @@ export const programmes: Chapitre = {
           b: "def",
           titre: "choix non déterministe",
           t: "Le **choix** *α ∪ β* exécute α ou β, sans qu'on dise lequel : *R(α ∪ β) = R(α) ∪ R(β)*. Ce n'est pas un choix « selon une condition » (voir plus bas l'instruction si… alors… sinon) ; on écrit parfois *α + β*, et l'analyseur accepte aussi ce signe.",
+        },
+        {
+          b: "piege",
+          titre: "∪, * et ? : des signes qui ressemblent à ceux des ensembles et des questions",
+          t: [
+            "**∪** : entre deux programmes, *α ∪ β* est un **programme** (« α ou β », au choix du hasard) ; ce n'est pas la disjonction $∨$ de deux formules, ni la réunion de deux ensembles d'états. Il y a pourtant un lien : la relation du programme *α ∪ β* est la réunion des relations, *R(α ∪ β) = R(α) ∪ R(β)*. Le signe de gauche relie des programmes (syntaxe), celui de droite des ensembles de couples (sémantique). Piège de lecture : $[α ∪ β]φ$ se comporte comme une **conjonction**, $[α]φ ∧ [β]φ$ (il faut que les deux issues réussissent), et $⟨α ∪ β⟩φ$ comme une disjonction.",
+            "**Étoile** : l'itération de α, écrite α suivi de l'astérisque, est l'étoile de Kleene : on exécute *α* « zéro fois, une fois, deux fois… », le nombre de fois n'étant pas fixé ; ce n'est pas « $n$ fois » pour un $n$ donné. **?** : *φ?* n'est pas une question, c'est un **test** : un programme qui ne change pas l'état et ne réussit que si $φ$ y est vraie."
+          ]
         },
         {
           b: "def",
@@ -518,6 +527,45 @@ export const programmes: Chapitre = {
       affirmation: "L'article de Fischer et Ladner (1979, *Propositional dynamic logic of regular programs*) étudie le fragment propositionnel de la logique dynamique, qu'on appelle PDL.",
       juste: true,
       pourquoi: "C'est là que PDL est étudiée : modèle fini et borne de complexité (voir le chapitre « Axiomes et propriétés »).",
+    },
+    {
+      id: "c2-r01",
+      niveau: 2,
+      notions: [
+        "signes-programmes"
+      ],
+      type: "qcm",
+      question: "Que vaut $[a ∪ b]p$ en termes de $[a]p$ et $[b]p$ ?",
+      options: [
+        {
+          t: "$[a]p ∧ [b]p$ : toutes les issues de a et de b doivent vérifier $p$.",
+          juste: true,
+          pourquoi: "Le choix est non déterministe : on doit se prémunir contre les deux issues possibles, d'où la conjonction."
+        },
+        {
+          t: "$[a]p ∨ [b]p$.",
+          pourquoi: "La disjonction demanderait qu'un seul des deux programmes soit sûr ; mais le choix peut aller sur l'autre."
+        },
+        {
+          t: "$[a]p → [b]p$.",
+          pourquoi: "Aucun lien d'implication : la boîte d'un choix est la conjonction des deux boîtes."
+        },
+        {
+          t: "$[a ; b]p$.",
+          pourquoi: "La séquence $a ; b$ n'est pas le choix : on y exécute les deux l'un après l'autre."
+        }
+      ]
+    },
+    {
+      id: "c2-r02",
+      niveau: 1,
+      notions: [
+        "signes-programmes"
+      ],
+      type: "vraifaux",
+      affirmation: "Dans *φ?*, le signe « ? » indique qu'on pose la question de la vérité de $φ$ sans rien affirmer, et l'état n'est jamais bloqué.",
+      juste: false,
+      pourquoi: "*φ?* est un test : il laisse l'état inchangé si $φ$ y est vraie, et **bloque** (aucun état d'arrivée) si $φ$ y est fausse. Il filtre les états, il ne pose pas de question."
     },
   ],
 };

@@ -34,6 +34,10 @@ export const questions: Chapitre = {
     { id: "razi-inherence", nom: "Rāzī : l'inhérentisme (composition restreinte)" },
     { id: "razi-reduction", nom: "Rāzī : le tout est la somme de ses parties" },
     { id: "razi-antinomie", nom: "Rāzī : l'antinomie des accidents multi-localisés" },
+    {
+      "id": "signes-identite",
+      "nom": "= (identité ordinaire), identité plurielle, coïncidence : trois notions, un seul signe ="
+    },
   ],
   sections: [
     {
@@ -143,6 +147,27 @@ export const questions: Chapitre = {
         {
           b: "rem",
           t: "Le débat est surtout une question de logique des **pluriels** : « être identique à plusieurs choses » n'a de sens que dans une logique qui parle de pluralités (section suivante). Sider (2007) et Cotnoir (2013) y montrent des tensions : si une pluralité est identique à l'objet qu'elle compose, la loi de Leibniz force à attribuer à l'une les propriétés de l'autre, ce qui trouble la distinction entre singulier et pluriel.",
+        },
+        {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "x = y : l'identité ordinaire",
+              "t": "Deux noms pour un seul objet. C'est la relation du premier ordre, qu'on lit avec la loi de Leibniz (indiscernabilité des identiques)."
+            },
+            {
+              "titre": "Les xx = y : l'identité plurielle",
+              "t": "Chez Baxter ou Cotnoir, une pluralité est identique à un objet quand ils composent ce dernier. La relation n'est plus entre un objet et un objet : le même signe = relie plusieurs choses et une chose. Elle est censée garder les lois de l'identité, ce qui est discuté."
+            },
+            {
+              "titre": "Coïncidence : pas =",
+              "t": "Goliath et Lumpl coïncident : mêmes parties propres, mais ils ne sont pas identiques (Goliath ne survit pas à l'aplatissement). La coïncidence n'est donc pas =, et c'est justement ce qu'elle a de problématique."
+            },
+            {
+              "titre": "Où l'erreur se cache",
+              "t": "Confondre la coïncidence avec l'identité revient à adopter le monisme ; confondre l'identité plurielle avec l'identité ordinaire fait croire que la composition « est » une identité au sens strict, et rend l'innocence ontologique évidente : la discussion est précisément dans ce glissement."
+            }
+          ]
         },
       ],
     },
@@ -347,6 +372,45 @@ export const questions: Chapitre = {
       { t: "Parce qu'elle remplace $P$ par $∈$.", pourquoi: "La partie n'est pas l'appartenance." },
       { t: "Parce qu'elle est plus faible que le premier ordre.", pourquoi: "Elle est plus forte, donc caractérise les modèles." },
     ] },
+    {
+      "id": "sg1",
+      "niveau": 3,
+      "notions": [
+        "signes-identite"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Si Goliath (la statue) et Lumpl (l'argile) coïncident, alors Goliath = Lumpl au sens de l'identité ordinaire.",
+      "juste": false,
+      "pourquoi": "La coïncidence (mêmes parties propres, mêmes lieux) n'implique pas l'identité : Goliath et Lumpl ont des propriétés différentes (survivre à l'aplatissement), donc, par la loi de Leibniz, ils ne sont pas identiques."
+    },
+    {
+      "id": "sg2",
+      "niveau": 3,
+      "notions": [
+        "signes-identite"
+      ],
+      "type": "qcm",
+      "question": "Dans la thèse « la composition est identité », que relie le signe = ?",
+      "options": [
+        {
+          "t": "Plusieurs choses (les xx) et un objet (leur fusion)",
+          "juste": true,
+          "pourquoi": "C'est l'identité plurielle : elle ne relie plus un objet à un objet."
+        },
+        {
+          "t": "Seulement deux noms d'un même objet",
+          "pourquoi": "C'est l'identité ordinaire."
+        },
+        {
+          "t": "Un objet et son singleton",
+          "pourquoi": "La méréologie ne distingue pas un objet de son singleton."
+        },
+        {
+          "t": "Deux ensembles de même cardinal",
+          "pourquoi": "Cela ne parle pas de composition."
+        }
+      ]
+    },
     { id: "q18", niveau: 4, notions: ["plurielle"], type: "vraifaux", affirmation: "En sémantique pleine, EM avec l'axiome de fusion plurielle a des modèles infinis dénombrables.", juste: false, pourquoi: "Ses modèles sont, d'après Tarski, les algèbres de Boole complètes sans zéro ; une algèbre complète infinie a au moins autant d'éléments que de réels. Le schéma du premier ordre, lui, a un modèle dénombrable (Löwenheim-Skolem)." },
     { id: "q19", niveau: 3, notions: ["plurielle"], type: "qcm", question: "Dans l'axiome pluriel de somme générale, pourquoi la condition « $∃x X(x)$ » figure-t-elle en prémisse ?", options: [
       { t: "Pour exclure la pluralité vide : il n'y a pas de fusion de zéro chose, car la méréologie n'a pas de zéro.", juste: true, pourquoi: "Une fusion de rien serait une chose partie de toute chose, ce que la méréologie classique ne contient pas (algèbre de Boole sans zéro)." },

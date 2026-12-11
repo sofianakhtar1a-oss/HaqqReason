@@ -33,6 +33,7 @@
     "test:sons": "tsx tests/test-sons.mts",
     "test:logique-formelle": "tsx tests/test-logique-formelle.mts",
     "test:logique-contenu": "tsx tests/test-logique-contenu.mts",
+    "test:logique-symboles": "tsx tests/test-logique-symboles.mts",
     "test:logique-po": "tsx tests/test-logique-po.mts",
     "test:logique-modale": "tsx tests/test-logique-modale.mts",
     "test:logique-temporelle": "tsx tests/test-logique-temporelle.mts",

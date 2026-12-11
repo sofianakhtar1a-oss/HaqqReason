@@ -135,7 +135,7 @@ export const paradoxes: Chapitre = {
         },
         {
           b: "p",
-          t: "Voyons la formalisation. Écrire $O(r ∧ h)$ est une erreur de traduction : l'obligation porte seulement sur $h$, **sachant** que $r$. On est tenté de prendre $r → O h$ (« si Jones est volé, il faut l'aider ») ; cette formule évite la conclusion absurde, mais elle a ses propres défauts : elle est vraie dès que $r$ est faux ($¬r ⊢ r → O h$), si bien que « si Jones n'est pas volé, il faut l'aider » est vraie aussi. Et si Jones est volé, on obtient $O h$ par détachement, qui est correct. Une lecture avec $O(r → h)$ échoue pour une autre raison : $O¬r → O(r → h)$ (voir le chapitre suivant).",
+          t: "Voyons la formalisation. Écrire $O(r ∧ h)$ est une erreur de traduction : l'obligation porte seulement sur $h$, **sachant** que $r$. On est tenté de prendre $r → O h$ (« si Jones est volé, il faut l'aider ») ; cette formule évite la conclusion absurde, mais elle a ses propres défauts : elle est vraie dès que $r$ est faux ($¬r ⊢ r → O h$ : le signe $⊢$ se lit « permet de démontrer »), si bien que « si Jones n'est pas volé, il faut l'aider » est vraie aussi. Et si Jones est volé, on obtient $O h$ par détachement, qui est correct. Une lecture avec $O(r → h)$ échoue pour une autre raison : $O¬r → O(r → h)$ (voir le chapitre suivant).",
         },
         {
           b: "piege",

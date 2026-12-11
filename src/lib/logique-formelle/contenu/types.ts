@@ -153,7 +153,10 @@ export type Chapitre = {
   exercices: Exercice[];
 };
 
-export type FamilleLogique = "classiques" | "tradition" | "modales" | "non-classiques" | "fondements";
+export type FamilleLogique = "classiques" | "tradition" | "modales" | "non-classiques" | "fondements" | FamillePhilosophie;
+
+/** Les familles de l'espace « Philosophie » (voir philosophie/carte.ts) : ses domaines se rangent comme des logiques. */
+export type FamillePhilosophie = "langage-esprit" | "connaissance" | "morale" | "etre";
 
 export type Logique = {
   id: string;

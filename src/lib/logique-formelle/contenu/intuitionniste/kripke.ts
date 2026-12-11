@@ -35,6 +35,10 @@ export const kripke: Chapitre = {
     { id: "fmp", nom: "Propriété du modèle fini et décidabilité" },
     { id: "disjonction", nom: "La propriété de la disjonction par les modèles" },
     { id: "cadres", nom: "Cadres : classique, KC, LC" },
+    {
+      "id": "signes",
+      "nom": "Les signes ⊩, ⊮, ⊨, ⊢ et ≤ : trois relations, un ordre"
+    },
   ],
   sections: [
     {
@@ -76,6 +80,11 @@ export const kripke: Chapitre = {
           t: "On lit « w ≤ v » comme « v prolonge w » ou « v est un état de connaissance futur de w ». Un monde sans extension propre est dit **maximal**. L'ordre est le seul ingrédient qui distingue ces modèles des modèles de Kripke modaux de S4 ; la monotonie est la seule contrainte supplémentaire.",
         },
         {
+          "b": "piege",
+          "titre": "≤ ne s'oriente pas comme dans l'algèbre de Heyting",
+          "t": "Ici w ≤ v veut dire que **v est plus avancé** que w : plus on monte, plus on sait, et l'ensemble des formules forcées **grandit**. Dans l'algèbre de Heyting (chapitre « La déduction naturelle intuitionniste »), a ≤ b veut dire que **a entraîne b** : plus on monte, plus on est faible. Quant au ≤ des réels (chapitre « Prouver, c'est construire »), il compare des nombres et n'a rien à voir avec une information. Même signe, trois sens : c'est le contexte qui dit lequel."
+        },
+        {
           b: "def",
           titre: "forcement",
           t: [
@@ -92,6 +101,31 @@ export const kripke: Chapitre = {
             { titre: "Implication", t: "w ⊩ φ → ψ si et seulement si, pour **tout** v ≥ w, si v ⊩ φ alors v ⊩ ψ." },
             { titre: "Négation", t: "w ⊩ ¬φ si et seulement si **aucun** v ≥ w ne force $φ$ (c'est le cas de $φ → ⊥$)." },
           ],
+        },
+        {
+          "b": "h",
+          "t": "⊩, ⊨, ⊢ : trois signes, trois questions"
+        },
+        {
+          "b": "cartes",
+          "items": [
+            {
+              "titre": "w ⊩ φ : en un monde",
+              "t": "Relation entre **un monde** w d'un modèle donné et une formule : « w force φ ». Elle se calcule par les clauses ci-dessus. Son contraire se note w ⊮ φ : « w ne force pas φ »."
+            },
+            {
+              "titre": "Γ ⊨ φ : dans tous les modèles",
+              "t": "Conséquence **sémantique** : dans tout modèle de Kripke, tout monde qui force toutes les formules de $Γ$ force $φ$. Ce n'est plus un monde, mais tous les mondes de tous les modèles."
+            },
+            {
+              "titre": "Γ ⊢ φ : par une dérivation",
+              "t": "Conséquence **syntaxique** : il existe une dérivation de $φ$ à partir de $Γ$ dans le système intuitionniste. Correction et complétude (plus loin dans ce chapitre) disent que $⊢$ et $⊨$ coïncident."
+            },
+            {
+              "titre": "Le piège : w ⊮ φ n'est pas w ⊩ ¬φ",
+              "t": "Dans le modèle à deux mondes où $p$ n'est forcée qu'en w1, le monde w0 ne force pas $p$ (w0 ⊮ p), mais il ne force pas non plus $¬p$ : w1 prolonge w0 et force $p$. « Ne pas forcer » est un fait local ; forcer $¬φ$ est une promesse sur tout l'avenir. C'est la forme sémantique de la différence entre « $φ$ n'est pas encore prouvée » et « $φ$ est réfutée »."
+            }
+          ]
         },
         {
           b: "p",
@@ -474,6 +508,45 @@ export const kripke: Chapitre = {
       pourquoi: "Tarski (1938) puis McKinsey et Tarski (1944-1946) interprètent les formules dans les ouverts d'un espace topologique, ou dans une algèbre de Heyting. Beth (1956) avait aussi proposé une sémantique d'arbres.",
     },
     {
+      "id": "s1",
+      "niveau": 2,
+      "notions": [
+        "signes"
+      ],
+      "type": "qcm",
+      "question": "Dans le modèle à deux mondes w0 ≤ w1 où $p$ n'est forcée qu'en w1, que peut-on dire de w0 ?",
+      "options": [
+        {
+          "t": "w0 ⊮ p et w0 ⊮ ¬p",
+          "juste": true,
+          "pourquoi": "w0 ne force pas p (elle n'y est pas vraie), et il ne force pas ¬p, puisque son prolongement w1 force p."
+        },
+        {
+          "t": "w0 ⊩ ¬p, puisque p n'y est pas forcée",
+          "pourquoi": "Forcer ¬p demande qu'aucun monde plus avancé ne force p : w1 la force."
+        },
+        {
+          "t": "w0 ⊮ p mais w0 ⊩ ¬p ∨ p",
+          "pourquoi": "La disjonction demande de forcer l'un des deux côtés en w0 : aucun ne l'est."
+        },
+        {
+          "t": "w0 ⊩ p, car p sera vraie plus tard",
+          "pourquoi": "Forcer parle du monde lui-même ; la valuation n'y met pas p."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "niveau": 2,
+      "notions": [
+        "signes"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Les signes ⊩ et ⊢ disent la même chose : le premier est la version en mathématiques du second.",
+      "juste": false,
+      "pourquoi": "w ⊩ φ relie un monde d'un modèle à une formule (sémantique, local) ; Γ ⊢ φ relie des formules par une dérivation (syntaxe). Correction et complétude les rapprochent, au niveau de la conséquence ⊨, mais elles sont de nature différente."
+    },
+    {
       id: "k13",
       niveau: 3,
       notions: ["implication", "contre-modeles"],
@@ -590,6 +663,34 @@ export const kripke: Chapitre = {
       affirmation: "Aucun monde d'un modèle de Kripke ne peut forcer à la fois $φ$ et $¬φ$.",
       juste: true,
       pourquoi: "$¬φ$ est forcée en w si aucune extension de w (w comprise) ne force $φ$. Si w forçait $φ$ et $¬φ$, w serait elle-même une extension de w qui force $φ$ : contradiction. Il n'y a donc jamais de monde « contradictoire », et c'est ce qui rend ⊥ jamais forcé.",
+    },
+    {
+      "id": "s3",
+      "niveau": 3,
+      "notions": [
+        "signes"
+      ],
+      "type": "qcm",
+      "question": "Dans un modèle de Kripke, w ≤ v signifie…",
+      "options": [
+        {
+          "t": "v est un état de connaissance qui prolonge w : tout ce qui est forcé en w l'est en v",
+          "juste": true,
+          "pourquoi": "C'est la persistance : on monte en gagnant de l'information."
+        },
+        {
+          "t": "w entraîne v, comme a ≤ b dans une algèbre de Heyting",
+          "pourquoi": "Dans l'algèbre, plus haut veut dire plus faible ; l'orientation est opposée."
+        },
+        {
+          "t": "w est un nombre plus petit que v",
+          "pourquoi": "Ce serait le ≤ des réels."
+        },
+        {
+          "t": "v est le passé de w",
+          "pourquoi": "L'ordre pointe vers l'avenir de la connaissance."
+        }
+      ]
     },
     {
       id: "k18",

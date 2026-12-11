@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { exigerCompte } from "@/lib/compte/session";
 import { resumes } from "@/lib/logique-formelle/contenu";
+import { resumesPhilo } from "@/lib/logique-formelle/philosophie";
 import { chargerModule } from "@/lib/modules/page";
 import { BandeauApercu, TextesModule } from "@/lib/modules/textes-client";
 import { Coque } from "./_ui/Coque";
@@ -20,7 +21,7 @@ export default async function PageAccueilLogique({ searchParams }: Props) {
     <TextesModule id="logique" resolu={resolu}>
       {apercu && <BandeauApercu id="logique" />}
       <Coque>
-        <AccueilLogique logiques={resumes()} />
+        <AccueilLogique logiques={resumes()} philosophie={resumesPhilo()} />
       </Coque>
     </TextesModule>
   );

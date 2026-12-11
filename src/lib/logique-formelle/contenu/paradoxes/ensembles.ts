@@ -18,12 +18,24 @@ export const ensembles: Chapitre = {
     { id: "richard", nom: "Le paradoxe de Richard (1905)" },
     { id: "grelling", nom: "Le paradoxe de Grelling et Nelson (1908)" },
     { id: "ramsey", nom: "Paradoxes logiques et sémantiques : la division de Ramsey (1925)" },
+    {
+      "id": "signes-ensembles",
+      "nom": "Les signes ∈, ∉, ⊆ et {x : φ(x)} : appartenance, inclusion, compréhension"
+    },
   ],
   sections: [
     {
       id: "naive",
       titre: "La compréhension naïve",
       blocs: [
+        {
+          "b": "def",
+          "titre": "∈, ⊆ et {x : φ(x)}",
+          "t": [
+            "**a ∈ A** se lit « a appartient à A » (a est un **élément** de A) ; **a ∉ A** est sa négation. **A ⊆ B** se lit « A est inclus dans B » : tout élément de A est élément de B (A est un **sous-ensemble** de B). L'inclusion est transitive ; l'appartenance ne l'est pas. Les quantificateurs ∀x (« pour tout x ») et ∃y (« il existe y »), qu'on rencontre dans les justifications, viennent de la logique des prédicats. L'écriture **{x : φ(x)}** désigne l'ensemble des x qui vérifient φ (la compréhension) : c'est le principe naïf que les paradoxes mettent en cause.",
+            "Exemple : a ∈ {a, b} est vrai ; {a} ⊆ {a, b} est vrai ; {a} ∈ {a, b} est faux (l'ensemble {a} n'est pas un élément de {a, b}) et a ⊆ {a, b} n'a pas de sens si a n'est pas un ensemble. Ne confonds pas avec la relation de partie de la méréologie, qui est transitive et ne distingue pas un objet de son singleton (voir le chapitre « La relation de partie » de la logique « Méréologie »)."
+          ]
+        },
         {
           b: "p",
           t: "À la fin du XIXᵉ siècle, Cantor, Dedekind et Frege font de la **théorie des ensembles** le fondement des mathématiques. Elle repose sur une idée d'apparence innocente : à toute propriété correspond l'ensemble des objets qui la possèdent.",
@@ -353,6 +365,34 @@ export const ensembles: Chapitre = {
       ],
     },
     {
+      "id": "se1",
+      "niveau": 1,
+      "notions": [
+        "signes-ensembles"
+      ],
+      "type": "qcm",
+      "question": "Laquelle de ces affirmations est vraie pour A = {1, 2} et B = {1, 2, 3} ?",
+      "options": [
+        {
+          "t": "A ⊆ B, et 1 ∈ A",
+          "juste": true,
+          "pourquoi": "Tout élément de A est dans B, donc A ⊆ B ; et 1 est élément de A."
+        },
+        {
+          "t": "A ∈ B",
+          "pourquoi": "A est un ensemble, pas un des éléments 1, 2, 3 de B."
+        },
+        {
+          "t": "1 ⊆ A",
+          "pourquoi": "⊆ relie deux ensembles ; ici on voulait 1 ∈ A."
+        },
+        {
+          "t": "B ⊆ A",
+          "pourquoi": "3 est dans B, pas dans A."
+        }
+      ]
+    },
+    {
       id: "e03", niveau: 2, notions: ["russell"], type: "vraifaux",
       affirmation: "La contradiction de Russell s'écrit dans la logique du premier ordre avec le seul symbole $∈$, sans aucune notion de vérité ni de sens.",
       juste: true,
@@ -416,6 +456,17 @@ export const ensembles: Chapitre = {
       affirmation: "Dans la division de Ramsey, le paradoxe de Grelling-Nelson est un paradoxe logique.",
       juste: false,
       pourquoi: "Faux. Il fait intervenir le sens des mots (« s'appliquer à ») : Ramsey le range parmi les paradoxes sémantiques, avec le Menteur, Berry et Richard.",
+    },
+    {
+      "id": "se2",
+      "niveau": 2,
+      "notions": [
+        "signes-ensembles"
+      ],
+      "type": "vraifaux",
+      "affirmation": "Le paradoxe de Russell naît d'une confusion entre ∈ et ⊆ : R ∈ R signifie que R est inclus dans R.",
+      "juste": false,
+      "pourquoi": "R ∈ R dit que R est un élément de lui-même, c'est l'appartenance. Que R soit inclus dans R (R ⊆ R) est vrai de tout ensemble et inoffensif ; le paradoxe vient de R ∈ R."
     },
     {
       id: "e09", niveau: 3, notions: ["zf", "russell"], type: "validite",
