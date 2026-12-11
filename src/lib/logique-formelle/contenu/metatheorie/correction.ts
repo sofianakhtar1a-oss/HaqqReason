@@ -21,6 +21,8 @@ export const correction: Chapitre = {
     { id: "coherence", nom: "Conséquence : la cohérence du système" },
     { id: "contre-modele", nom: "Méthode du contre-modèle pour la non-démontrabilité" },
     { id: "theories", nom: "Correction pour une théorie : les modèles de $Γ$" },
+    { id: "vocabulaire", nom: "Correction, solidité ; système correct et argument correct" },
+    { id: "dissymetrie", nom: "Prouver et réfuter : quatre démarches, deux raccourcis" },
   ],
   sections: [
     {
@@ -38,6 +40,16 @@ export const correction: Chapitre = {
             "Un système de preuve est **correct** (pour la sémantique de Tarski) si $Γ ⊢ φ$ entraîne $Γ ⊨ φ$, pour tout ensemble $Γ$ et toute formule $φ$. C'est la **correction forte**.",
             "Le cas $Γ = ∅$ donne la **correction faible** : si $⊢ φ$ alors $⊨ φ$ — tout théorème est une formule valide.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "vocabulaire : correction ou solidité",
+          t: "Le mot anglais *soundness* se traduit par « correction » ou par « solidité » ; on ne le traduit pas par « validité », qui qualifie une formule ou un argument, non un système de preuve. Une traduction automatique qui parle de « validité » d'un système en écrit parfois ce qu'on devrait lire « solidité ».",
+        },
+        {
+          b: "piege",
+          titre: "système correct, argument correct",
+          t: "Deux notions voisines portent le même nom anglais, *sound*. Un **système de preuve** est correct quand tout ce qu'il démontre est conséquence sémantique : c'est un théorème de métalogique, qui ne dépend d'aucune prémisse particulière. Un **argument** est correct quand il est valide *et* que ses prémisses sont vraies (voir le chapitre « Raisonner, argumenter, valider » de la logique propositionnelle) : cela dépend du monde. Un argument peut être valide sans être correct ; un système correct garantit seulement que les arguments qu'il démontre sont valides, jamais que leurs prémisses sont vraies.",
         },
         {
           b: "p",
@@ -143,6 +155,16 @@ export const correction: Chapitre = {
         {
           b: "rem",
           t: "Dans la preuve, la décharge d'une hypothèse n'est pas un artifice : c'est elle qui est justifiée par le théorème de la déduction sémantique, énoncé au chapitre « Langage et métalangage » (et démontré au chapitre « Conséquence et équivalence » de la logique propositionnelle). Quant à la correction des règles *intuitionnistes* (le même système sans RAA ni $¬¬E$), elle vaut a fortiori : un sous-système d'un système correct est correct.",
+        },
+        {
+          b: "rem",
+          titre: "vérifier une règle propositionnelle au premier ordre",
+          t: "Fixons une structure *M* et une assignation *s*. Chaque sous-formule atomique, ou commençant par un quantificateur, prend alors la valeur V ou F, et les connecteurs se calculent par leurs tables. La table de vérité propositionnelle d'une règle suffit donc : pour →E, la seule ligne où $φ$ et $φ → ψ$ sont toutes deux vraies est celle où $ψ$ l'est aussi.",
+        },
+        {
+          b: "rem",
+          titre: "les règles dérivées",
+          t: "Une règle dérivée (modus tollens, syllogisme disjonctif, lois de De Morgan, tiers exclu…) est un raccourci : sa justification est une dérivation complète qui n'emploie que les règles de base. Il suffit donc d'établir la correction des règles de base ; toute preuve qui utilise des règles dérivées se transforme en preuve de base, et reste correcte.",
         },
         {
           b: "p",
@@ -270,6 +292,11 @@ export const correction: Chapitre = {
         },
         {
           b: "rem",
+          titre: "insatisfiable et contradictoire",
+          t: "Une formule qui n'a aucun modèle est dite **insatisfiable**, ou contradictoire au sens sémantique. La correction donne donc : si $φ ⊢ ⊥$, alors $φ$ est insatisfiable. En effet, une structure *M* et une assignation *s* qui rendraient $φ$ vraie rendraient aussi $⊥$ vraie, puisque $φ ⊨ ⊥$ ; or $⊥$ est fausse partout.",
+        },
+        {
+          b: "rem",
           t: "Cette preuve de cohérence est élémentaire parce qu'elle emploie une structure *finie* à un élément : aucune « théorie des ensembles » n'est nécessaire. Pour une théorie riche, comme l'arithmétique de Peano, on peut aussi dire : ℕ est un modèle de PA, donc PA est cohérente ; mais cette preuve emploie la théorie des ensembles, plus forte que PA. C'est un exemple de ce que le deuxième théorème d'incomplétude interdit à PA de faire par elle-même.",
         },
         {
@@ -311,6 +338,15 @@ export const correction: Chapitre = {
           structure: { domaine: ["1", "2"], predicats: { F: ["1"], G: ["1", "2"] } },
           formules: ["∀x(Fx → Gx)", "∀x(Gx → Fx)"],
           legende: "Choisis chaque formule pour voir pourquoi elle est vraie ou fausse : on obtient $∀x(Fx → Gx) ⊬ ∀x(Gx → Fx)$ sans écrire une seule dérivation.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Établir $Γ ⊢ φ$", t: "Facile : une dérivation est finie, chaque règle se vérifie. On la trouve en cherchant ; si la recherche échoue, on n'a rien prouvé." },
+            { titre: "Établir $Γ ⊬ φ$", t: "Difficile directement : aucune tentative qui échoue ne montre qu'il n'y a pas de dérivation. La correction donne un raccourci : un contre-modèle suffit." },
+            { titre: "Établir $Γ ⊨ φ$", t: "Difficile directement : il faudrait examiner toutes les structures, en nombre infini. La complétude donne un raccourci : une dérivation suffit." },
+            { titre: "Établir $Γ ⊭ φ$", t: "Facile : une structure et une assignation qui satisfont $Γ$ sans satisfaire $φ$ suffisent. C'est la méthode du contre-modèle." },
+          ],
         },
         {
           b: "p",
@@ -378,6 +414,15 @@ export const correction: Chapitre = {
         { t: "Que la formule de la ligne est valide.", pourquoi: "Faux en général : à l'intérieur d'une sous-preuve, la ligne n'est vraie que sous l'hypothèse de cette sous-preuve." },
         { t: "Que la formule de la ligne est un axiome.", pourquoi: "La déduction naturelle n'a pas d'axiome ; et l'invariant porte sur la conséquence, non sur la forme." },
       ],
+    },
+    {
+      id: "co33",
+      niveau: 1,
+      notions: ["vocabulaire"],
+      type: "vraifaux",
+      affirmation: "Un argument valide dont une prémisse est fausse est un argument correct (au sens de l'anglais *sound*).",
+      juste: false,
+      pourquoi: "Un argument correct est valide **et** à prémisses toutes vraies ; une prémisse fausse suffit à le rendre incorrect, même si la forme est valide. Rien de tel pour un système de preuve : sa correction ne dépend d'aucune prémisse.",
     },
     {
       id: "co5",
@@ -453,6 +498,27 @@ export const correction: Chapitre = {
       premisses: ["a = b", "R(a, a)"],
       conclusion: "R(b, b)",
       explication: "C'est la règle =E : si $a$ et $b$ désignent le même élément et que cet élément est en relation avec lui-même, alors $R(b, b)$ est vraie. Sa correction est la loi de Leibniz, traduite dans la définition de la vérité.",
+    },
+    {
+      id: "co34",
+      niveau: 2,
+      notions: ["vocabulaire", "enonce"],
+      type: "qcm",
+      question: "Dans un manuel traduit de l'anglais, on lit « la validité du système de déduction naturelle ». Quel théorème est visé ?",
+      options: [
+        { t: "La correction (ou solidité) : tout ce qui est démontrable est conséquence sémantique.", juste: true, pourquoi: "*Soundness* se traduit par « correction » ou « solidité » ; « validité » est une traduction fautive, la validité qualifiant les formules et les arguments." },
+        { t: "La complétude : tout ce qui est valide est démontrable.", pourquoi: "C'est la réciproque, qui s'énonce autrement et se démontre bien plus difficilement." },
+        { t: "La cohérence : on ne démontre pas à la fois $φ$ et $¬φ$.", pourquoi: "La cohérence est une conséquence de la correction, pas son énoncé." },
+      ],
+    },
+    {
+      id: "co35",
+      niveau: 2,
+      notions: ["dissymetrie"],
+      type: "vraifaux",
+      affirmation: "Pour établir qu'une formule n'est pas démontrable, il suffit de constater qu'on a essayé longtemps de la dériver sans y parvenir.",
+      juste: false,
+      pourquoi: "Un échec de recherche ne prouve rien : une dérivation plus longue existe peut-être. Ce qui le prouve, c'est un contre-modèle, grâce à la correction.",
     },
     {
       id: "co32",
@@ -571,6 +637,40 @@ export const correction: Chapitre = {
       explication: "Chaque règle conserve la satisfiabilité ; une branche fermée est donc insatisfiable ; un arbre fermé réfute l'ensemble de départ. Ici, la règle δ introduit un nom neuf $a$ avec $Fa ∧ ¬Ga$, puis $∀x(Fx → Gx)$ est instanciée en $a$.",
     },
     {
+      id: "co36",
+      niveau: 3,
+      notions: ["contre-modele", "dissymetrie"],
+      type: "contremodele",
+      vraies: ["∃x(Fx → Gx)"],
+      fausses: ["∃x(Gx → Fx)"],
+      consigne: "Montre que $∃x(Fx → Gx) ⊬ ∃x(Gx → Fx)$ : construis une structure qui rend la première vraie et la seconde fausse.",
+      explication: "Un domaine à un élément où $F$ est faux et $G$ vrai convient : $Fx → Gx$ y est vraie (antécédent faux), donc $∃x(Fx → Gx)$ aussi ; mais $Gx → Fx$ y est fausse, et l'unique élément la falsifie. Par la correction, la première formule ne démontre pas la seconde.",
+    },
+    {
+      id: "co37",
+      niveau: 3,
+      notions: ["dissymetrie", "enonce"],
+      type: "qcm",
+      question: "Que permet la correction (et non la complétude) dans la pratique ?",
+      options: [
+        { t: "Conclure que $Γ ⊬ φ$ dès qu'on exhibe une structure satisfaisant $Γ$ et pas $φ$.", juste: true, pourquoi: "C'est la contraposée de « $Γ ⊢ φ$ entraîne $Γ ⊨ φ$ »." },
+        { t: "Conclure que $Γ ⊢ φ$ dès qu'on a vérifié $Γ ⊨ φ$ sur quelques structures.", pourquoi: "Quelques structures ne font pas toutes les structures ; et passer de $⊨$ à $⊢$ est le sens de la complétude." },
+        { t: "Conclure que $Γ ⊨ φ$ dès qu'une recherche de dérivation échoue.", pourquoi: "Un échec de recherche ne prouve rien, ni dans un sens ni dans l'autre." },
+      ],
+    },
+    {
+      id: "co38",
+      niveau: 3,
+      notions: ["decharge", "regles-prop"],
+      type: "qcm",
+      question: "Pourquoi la règle de l'explosion (de $⊥$, tirer n'importe quelle formule $φ$) est-elle correcte ?",
+      options: [
+        { t: "Parce que $Δ ⊨ ⊥$ signifie qu'aucune structure ne satisfait $Δ$ : la conclusion $Δ ⊨ φ$ est alors vraie à vide.", juste: true, pourquoi: "Il n'y a aucun modèle de $Δ$ à examiner, donc aucun qui ferait échouer $φ$." },
+        { t: "Parce que $⊥$ est une conséquence de toute formule.", pourquoi: "Faux : $φ ⊨ ⊥$ n'a lieu que si $φ$ est insatisfiable." },
+        { t: "Parce que toute formule $φ$ est vraie dans toutes les structures.", pourquoi: "Faux : une formule contingente est fausse dans certaines structures. Ce qui rend la règle correcte, c'est l'absence de modèle de $Δ$." },
+      ],
+    },
+    {
       id: "co20",
       niveau: 4,
       notions: ["arbres-correction", "existeE"],
@@ -638,6 +738,18 @@ export const correction: Chapitre = {
       affirmation: "Si *M* est un modèle de $Γ$ et si $Γ ⊢ φ$ (avec $φ$ close), alors *M* $⊨ φ$.",
       juste: true,
       pourquoi: "Par correction $Γ ⊨ φ$ : toute structure qui satisfait $Γ$, dont *M*, satisfait $φ$. C'est ce qui permet d'appliquer un théorème de théorie des groupes à n'importe quel groupe.",
+    },
+    {
+      id: "co39",
+      niveau: 4,
+      notions: ["regles-prop", "decharge"],
+      type: "qcm",
+      question: "Quelle vérification établit la correction de ∨E (de $χ ∨ θ$, d'une sous-preuve $χ … ψ$ et d'une sous-preuve $θ … ψ$, tirer $ψ$) ?",
+      options: [
+        { t: "Un modèle de $Δ$ satisfait $χ ∨ θ$, donc $χ$ ou $θ$ ; il satisfait alors $Δ ∪ {χ}$ ou $Δ ∪ {θ}$, donc $ψ$ dans les deux cas.", juste: true, pourquoi: "C'est le raisonnement par cas, justifié par les deux invariants $Δ ∪ {χ} ⊨ ψ$ et $Δ ∪ {θ} ⊨ ψ$." },
+        { t: "Un modèle de $Δ$ satisfait à la fois $χ$ et $θ$, donc $ψ$.", pourquoi: "Faux : une disjonction n'oblige pas à satisfaire les deux membres." },
+        { t: "On remarque que $ψ$ figure déjà dans $Δ$.", pourquoi: "Rien ne le garantit : $ψ$ est la conclusion des sous-preuves, non une hypothèse." },
+      ],
     },
     {
       id: "co26",

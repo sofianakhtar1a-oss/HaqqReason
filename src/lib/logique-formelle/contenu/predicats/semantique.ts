@@ -1,4 +1,43 @@
-import type { Chapitre } from "../types";
+import type { Chapitre, StructureSaisie } from "../types";
+
+/** Les entiers de 1 à 5, avec a = 2, b = 5, P « pair » et R « plus petit que ». */
+const cinq: StructureSaisie = {
+  domaine: ["1", "2", "3", "4", "5"],
+  constantes: { a: "2", b: "5" },
+  predicats: {
+    P: ["2", "4"],
+    R: [
+      ["1", "2"], ["1", "3"], ["1", "4"], ["1", "5"],
+      ["2", "3"], ["2", "4"], ["2", "5"],
+      ["3", "4"], ["3", "5"],
+      ["4", "5"],
+    ],
+  },
+};
+
+/** Trois planètes : R « annelée », A « a une atmosphère », G « plus massive que » ; a Mars, b la Terre, c Uranus. */
+const planetes: StructureSaisie = {
+  domaine: ["Mars", "Terre", "Uranus"],
+  constantes: { a: "Mars", b: "Terre", c: "Uranus" },
+  predicats: {
+    R: ["Uranus"],
+    A: ["Mars", "Terre", "Uranus"],
+    G: [
+      ["Terre", "Mars"],
+      ["Uranus", "Mars"],
+      ["Uranus", "Terre"],
+    ],
+  },
+};
+
+/** Un graphe pointé : quatre sommets, quatre arêtes, origine 1. */
+const grapheE: [string, string][] = [
+  ["1", "2"],
+  ["1", "3"],
+  ["1", "4"],
+  ["2", "3"],
+];
+
 
 export const semantique: Chapitre = {
   id: "semantique",
@@ -22,6 +61,12 @@ export const semantique: Chapitre = {
     { id: "substitution", nom: "Lemme de substitution" },
     { id: "isomorphisme", nom: "Isomorphismes de structures" },
     { id: "emplois-sat-po", nom: "M ⊨ φ, Γ ⊨ φ et ⊨ φ au premier ordre" },
+    { id: "extension", nom: "Extension d'un prédicat, extensionnalité, présentation d'une structure" },
+    { id: "ensembles", nom: "Prédicats et ensembles : le dictionnaire (intersection, réunion, complémentaire, inclusion)" },
+    { id: "nom-nouveau", nom: "Variante sans assignation : nom nouveau, instance de substitution, β-variantes" },
+    { id: "memes-formules", nom: "Une même formule dans plusieurs structures" },
+    { id: "preuve-semantique", nom: "Preuves sémantiques : raisonner sur toutes les structures" },
+    { id: "petits-domaines", nom: "Contre-modèles : développement sur de petits domaines" },
   ],
   sections: [
     {
@@ -112,6 +157,93 @@ export const semantique: Chapitre = {
           legende: "Le domaine est {Anne, Luc, Marc} ; $a$ désigne Anne ; $Femme$ est vrai d'Anne seule ; $Aime(x, y)$ est vrai des couples (Anne, Luc), (Luc, Marc) et (Marc, Marc). Les flèches du graphe sont les couples de la relation.",
         },
         {
+          b: "def",
+          titre: "extension d'un prédicat",
+          t: [
+            "L'**extension** d'un prédicat dans une structure est l'ensemble des objets dont il est vrai : une partie du domaine pour un prédicat à une place (on parle aussi de son *ensemble de vérité*, noté parfois *V_P*), un ensemble de couples pour un prédicat à deux places, de triplets pour trois places. Dans la structure ci-dessus, l'extension de $Femme$ est {Anne}.",
+            "La correspondance vaut dans les deux sens : toute partie *B* du domaine est l'extension d'un prédicat (celui qu'on lirait « x est dans *B* »). C'est pourquoi, dans une structure, un prédicat **est** un sous-ensemble du domaine. Les expressions de la langue sont, elles, mal délimitées ; deux expressions de sens différents (« animal à cœur » et « animal à reins », qu'on croit vraies des mêmes bêtes) peuvent avoir la même extension.",
+          ],
+        },
+        {
+          b: "structure",
+          titre: "Une extension hétéroclite",
+          structure: { domaine: ["Aristote", "3", "Lyon"], predicats: { H: ["Aristote", "Lyon"] } },
+          legende: "L'extension de $H$ est {Aristote, Lyon} : un philosophe et une ville, qui n'ont rien en commun. Pour la logique, tous les objets sont sur le même pied ; elle ne se soucie pas de ce qui « va naturellement ensemble ».",
+        },
+        {
+          b: "ex",
+          titre: "d'autres façons de fixer une extension",
+          t: "On peut énumérer les éléments (ci-dessus), ou les définir par une propriété : l'extension de « x est un entier pair entre 3 et 9 » est {4, 6, 8}. Elle peut aussi être **vide** : « x est un carré rond » n'est vrai de rien, et l'on note $H$ = ∅. Un prédicat vide est admis ; il rend vraie toute formule de la forme $∀x(H(x) → G(x))$ et fausse toute formule de la forme $∃x(H(x) ∧ G(x))$ (chapitre « Les quantificateurs »). « Est une sirène » et « est un cercle carré » ont ainsi la même extension, la partie vide, malgré des sens bien différents.",
+        },
+        {
+          b: "rem",
+          titre: "symboliser n'est pas traduire",
+          t: "Quand on écrit un dictionnaire comme « $P(x)$ : x enseigne la logique dans cette école », on ne transporte pas le sens du prédicat français : on décide seulement **de quelles choses** $P$ est vrai. Si Mme Dubois est la seule à enseigner la logique dans cette école, le prédicat « x est Mme Dubois » a, dans cette situation, la même extension, et le premier ordre ne peut pas les distinguer, bien que leurs sens diffèrent. On dit que le premier ordre est **extensionnel** : seules comptent les extensions. D'où le verbe *symboliser* plutôt que *traduire* : si traduire doit conserver le sens, le premier ordre ne traduit pas.",
+        },
+        {
+          b: "ex",
+          titre: "les prédicats à deux places : des couples ordonnés",
+          t: [
+            "L'extension d'un prédicat à deux places est un ensemble de **couples ordonnés**. Soit $B(x, y)$ vrai exactement des couples ⟨Marie, Pierre⟩, ⟨Camille, Sam⟩ et ⟨Sam, Camille⟩, avec $a$ pour Marie, $b$ pour Pierre, $c$ pour Camille et $d$ pour Sam. $B(a, b)$ est vraie (le couple est dans la liste) ; $B(b, a)$ est fausse (le couple inverse n'y est pas) ; $B(c, d)$ et $B(d, c)$ sont vraies, puisque les deux couples y figurent. Les chevrons gardent l'ordre : ⟨*a*, *b*⟩ et ⟨*b*, *a*⟩ sont deux couples différents.",
+            "Dans une clé comme « $L(x, y)$ : x aime y », les $x$ et $y$ de gauche sont des symboles du langage formel (on les **mentionne**), ceux de droite sont des mots du français augmenté de variables (on les **emploie**). La clé dit : $L(x, y)$ est vraie du couple (*x*, *y*), dans cet ordre, si et seulement si *x* aime *y*.",
+          ],
+        },
+        {
+          b: "evaluateur-po",
+          structure: {
+            domaine: ["Marie", "Pierre", "Camille", "Sam"],
+            constantes: { a: "Marie", b: "Pierre", c: "Camille", d: "Sam" },
+            predicats: {
+              B: [
+                ["Marie", "Pierre"],
+                ["Camille", "Sam"],
+                ["Sam", "Camille"],
+              ],
+            },
+          },
+          formules: ["B(a, b)", "B(b, a)", "B(c, d)", "B(d, c)", "∃x B(x, a)", "∀x∀y(B(x, y) → B(y, x))"],
+          legende: "Trois couples ordonnés. La relation n'est pas symétrique : seul le couple Camille-Sam l'est (les deux sens y sont), Marie-Pierre ne l'est pas.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "1. Une liste", t: "On écrit le domaine, puis l'extension de chaque symbole : domaine : 1, 2, 3 ; $R$ : ⟨1, 2⟩, ⟨2, 3⟩, ⟨3, 1⟩. Pour un prédicat à une place, on énumère les éléments : domaine : philosophes et nombres ; $H$ : Aristote, Hypatie, π." },
+            { titre: "2. Une clé en français", t: "On donne le domaine et le sens français de chaque prédicat : « domaine : 0, 1, 2 ; $L(x, y)$ : x est inférieur à y » fixe la même extension que la liste ⟨0, 1⟩, ⟨0, 2⟩, ⟨1, 2⟩. La clé ne vaut que par l'extension qu'elle détermine (voir « symboliser n'est pas traduire »)." },
+            { titre: "3. Un diagramme", t: "Un point par élément, une flèche de x vers y quand $R(x, y)$ est vraie, une boucle quand $R(x, x)$ l'est. On entoure d'un cercle les éléments qui satisfont un prédicat à une place ; on prend des flèches de styles ou de couleurs différents pour plusieurs prédicats ; on étiquette les points par les noms. C'est ce que dessinent les blocs « structure » de ce cours." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "un nom, un seul objet ; un objet, plusieurs noms",
+          t: "Une constante reçoit **exactement un** élément du domaine : jamais zéro, jamais deux. Deux constantes distinctes peuvent en revanche recevoir le **même** élément : « Hespérus » et « Phosphorus » ont le même référent (voir le chapitre « L'identité et le dénombrement »), et le langage n'impose pas que des noms différents désignent des objets différents. De même, un prédicat reçoit exactement une extension, et une fonction exactement une valeur pour chaque *n*-uplet d'arguments.",
+        },
+        {
+          b: "ex",
+          titre: "un graphe pointé",
+          t: "Le langage {$R$, $c$} a un symbole de relation binaire $R$ et une constante $c$. Un **graphe pointé** *G = (D, E, s)* en est une structure : un ensemble de sommets *D*, un ensemble d'arêtes *E* qui interprète $R$, et un sommet distingué *s*, l'origine, qui interprète $c$. Ci-dessous, *D* = {1, 2, 3, 4}, *E* = {(1, 2), (1, 3), (1, 4), (2, 3)} et *s* = 1 : $R(c, x)$ est vraie pour *x* = 2, 3 et 4, c'est-à-dire pour les sommets reliés à l'origine dans le sens c → x.",
+        },
+        {
+          b: "structure",
+          titre: "Un graphe d'origine 1",
+          structure: { domaine: ["1", "2", "3", "4"], constantes: { c: "1" }, predicats: { R: grapheE } },
+          legende: "Le sommet 1 est l'origine ($c$). Quatre flèches : de 1 vers 2, 3 et 4, et de 2 vers 3.",
+        },
+        {
+          b: "ex",
+          titre: "un exemple complet : les planètes",
+          t: [
+            "Domaine : {Mars, Terre, Uranus}. $R(x)$ : « x est annelée » ; $A(x)$ : « x a une atmosphère » ; $G(x, y)$ : « x est plus massive que y » ; $a$ désigne Mars, $b$ la Terre, $c$ Uranus. Les extensions sont $R$ = {Uranus}, $A$ = {Mars, Terre, Uranus} (on compte l'atmosphère ténue de Mars) et $G$ = {(Terre, Mars), (Uranus, Mars), (Uranus, Terre)}.",
+            "$G(b, c)$ : le couple (Terre, Uranus) n'est pas dans $G$, puisque Uranus est plus massive que la Terre. $G(b, c)$ est **fausse**.",
+            "$(A(a) ∧ R(c)) → ¬G(a, c)$ : $A(a)$ est vraie et $R(c)$ est vraie, donc la conjonction est vraie ; $G(a, c)$ est fausse (Mars est moins massive qu'Uranus), donc $¬G(a, c)$ est vraie, et l'implication est vraie parce que son conséquent l'est. On rappelle qu'une implication n'est fausse que si l'antécédent est vrai et le conséquent faux.",
+          ],
+        },
+        {
+          b: "evaluateur-po",
+          structure: planetes,
+          formules: ["G(b, c)", "(A(a) ∧ R(c)) → ¬G(a, c)"],
+          legende: "Les deux phrases du calcul ci-dessus, sans quantificateur : on les calcule de l'intérieur vers l'extérieur.",
+        },
+        {
           b: "piege",
           titre: "le domaine est non vide",
           t: "C'est la convention de la logique classique déjà rencontrée au chapitre « Les quantificateurs », où l'on en a vu la raison : sans elle, « tout, donc quelque » ne serait plus valide. Les logiques à domaines éventuellement vides, ou à termes qui ne désignent rien, sont les **logiques libres**.",
@@ -186,6 +318,20 @@ export const semantique: Chapitre = {
         },
         {
           b: "ex",
+          titre: "d'abord sans quantificateur",
+          t: [
+            "Domaine : {1, 2, 3, 4, 5} ; $a$ désigne 2 et $b$ désigne 5 ; $P(x)$ est « x est pair » (extension {2, 4}) ; $R(x, y)$ est « x est plus petit que y ». On calcule de l'intérieur vers l'extérieur, par la clause de chaque connecteur.",
+            "$a = a ∧ P(a)$ est vraie. $R(a, b) ∧ P(b)$ est fausse : $R(2, 5)$ est vraie, mais 5 n'est pas pair. $a = b ∨ P(a)$ est vraie par $P(a)$. $¬(a = b)$ est vraie. $P(a) ∧ ¬(a = b ∧ R(a, b))$ est vraie : $P(a)$ est vraie, et $a = b$ est fausse, ce qui rend fausse la conjonction entre parenthèses, donc vraie sa négation.",
+          ],
+        },
+        {
+          b: "evaluateur-po",
+          structure: cinq,
+          formules: ["a = a ∧ P(a)", "R(a, b) ∧ P(b)", "a = b ∨ P(a)", "¬(a = b)", "P(a) ∧ ¬(a = b ∧ R(a, b))"],
+          legende: "Les cinq phrases, dans le même ordre. Aucun quantificateur : le calcul se fait par les seules clauses des connecteurs.",
+        },
+        {
+          b: "ex",
           titre: "un calcul pas à pas",
           t: [
             "Prenons le domaine {1, 2, 3}, avec $F$ = {1, 2} et $R$ = {(1, 3), (2, 3)}, et calculons $∀x(F(x) → ∃y R(x, y))$ sous l'assignation vide (la formule est close).",
@@ -220,6 +366,26 @@ export const semantique: Chapitre = {
           legende: "Clique sur une formule : l'évaluateur déroule la définition de Tarski, élément par élément. Remarque la différence entre « tout élément F est G » (fausse) et « il y a un élément F et G » (vraie).",
         },
         {
+          b: "ex",
+          titre: "une propriété de graphe dite deux fois",
+          t: [
+            "Dans le graphe pointé de la section « Les structures » (*D* = {1, 2, 3, 4}, *E* = {(1, 2), (1, 3), (1, 4), (2, 3)}), deux énoncés disent presque la même chose : $∀x(x ≠ c → R(c, x))$ (« l'origine est reliée à tous les autres sommets ») et $∃y ∀x(x ≠ y → R(y, x))$ (« il existe un sommet relié à tous les autres »).",
+            "Avec l'origine 1, les deux sont **vraies** (1 est relié à 2, 3 et 4 ; le témoin de la seconde est *y* = 1). Si l'on prend l'origine 2 sans toucher aux arêtes, la première devient **fausse** (2 n'est pas relié à 1) mais la seconde reste vraie (le témoin est toujours 1). Donc $∀x(x ≠ c → R(c, x)) ⊨ ∃y ∀x(x ≠ y → R(y, x))$ (le témoin est $c$ lui-même), mais non l'inverse.",
+          ],
+        },
+        {
+          b: "evaluateur-po",
+          structure: { domaine: ["1", "2", "3", "4"], constantes: { c: "1" }, predicats: { R: grapheE } },
+          formules: ["∀x(x ≠ c → R(c, x))", "∃y ∀x(x ≠ y → R(y, x))"],
+          legende: "Origine 1 : les deux énoncés sont vrais.",
+        },
+        {
+          b: "evaluateur-po",
+          structure: { domaine: ["1", "2", "3", "4"], constantes: { c: "2" }, predicats: { R: grapheE } },
+          formules: ["∀x(x ≠ c → R(c, x))", "∃y ∀x(x ≠ y → R(y, x))"],
+          legende: "Mêmes arêtes, origine 2 : la première devient fausse, la seconde reste vraie.",
+        },
+        {
           b: "p",
           t: "Dans un domaine **fini** dont tous les éléments portent un nom, $∀x φ(x)$ revient à la **conjonction** de tous les $φ(d)$, et $∃x φ(x)$ à leur **disjonction**. C'est un bon moyen de calculer à la main. Il ne marche pas pour un domaine infini, où l'on n'écrit pas de conjonction infinie : c'est pourquoi la définition parle de *tout* élément et non d'une liste.",
         },
@@ -237,6 +403,11 @@ export const semantique: Chapitre = {
           nom: "lemme de coïncidence",
           t: "Si deux assignations *g* et *h* ont la même valeur sur toutes les variables libres de $φ$, alors *M ⊨ φ[g]* si et seulement si *M ⊨ φ[h]*. En particulier, pour un **énoncé** (une formule close), la satisfaction ne dépend d'aucune assignation.",
           preuve: "Par induction sur $φ$. Pour une formule atomique, seules comptent les valeurs des termes, donc des variables qui y figurent ; pour les connecteurs, c'est immédiat. Pour $∀x ψ$, les variables libres de $ψ$ sont celles de $∀x ψ$, plus peut-être $x$ ; les variantes *g[x↦d]* et *h[x↦d]* coïncident donc aussi sur les variables libres de $ψ$, pour chaque *d*, et l'hypothèse d'induction conclut. Le cas $∃x ψ$ est identique.",
+        },
+        {
+          b: "rem",
+          titre: "le quantificateur vide",
+          t: "Si $x$ n'a aucune occurrence libre dans $G$, alors *M ⊨ ∀x G[g]* et *M ⊨ ∃x G[g]* ont lieu exactement quand *M ⊨ G[g]* a lieu : par le lemme de coïncidence, $G$ prend la même valeur sous toutes les variantes *g[x↦d]*, et il y a au moins un *d* à essayer. C'est ici que sert l'hypothèse « domaine non vide » : dans un domaine vide, $∀x G$ serait vraie et $∃x G$ fausse quel que soit $G$. On retrouve l'équivalence $∀x G ≡ G$ du chapitre « Lois et équivalences du premier ordre ».",
         },
         {
           b: "thm",
@@ -268,6 +439,169 @@ export const semantique: Chapitre = {
             "Une structure : un domaine non vide, des constantes, des prédicats (extensions), des fonctions totales.",
             "La satisfaction est définie par induction ; seuls ∀ et ∃ demandent de parcourir le domaine, avec des variantes d'assignation.",
             "Un énoncé est vrai ou faux dans chaque structure ; la vérité d'une formule ouverte dépend de l'assignation.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "noms-nouveaux",
+      titre: "Variante sans assignation : un nom nouveau",
+      blocs: [
+        {
+          b: "p",
+          t: "La définition de Tarski donne des valeurs aux variables par des assignations. Plusieurs manuels évitent cet outil : pour évaluer $∀x φ$, ils ajoutent **temporairement** au langage un nom nouveau qui désigne tour à tour chaque élément du domaine. Les deux présentations donnent les mêmes résultats ; la seconde évite d'introduire des variables libres dans un premier cours, la première sert aussi quand certains éléments n'ont pas de nom.",
+        },
+        {
+          b: "def",
+          titre: "structure étendue et satisfaction par un objet",
+          t: [
+            "Soit *M* une structure, *d* un élément de son domaine et *c* un nom qui n'est ni dans le langage de *M* ni dans la formule $φ(x)$. On note *M[d/c]* la structure identique à *M*, sauf qu'elle interprète $c$ par *d*.",
+            "On dit que *d* **satisfait** $φ(x)$ dans *M* (ou que $φ$ est **vraie de** *d*) quand $φ(c)$ est vraie dans *M[d/c]*. C'est exactement dire que *M ⊨ φ[g[x↦d]]* : dans l'un on change la valeur d'une variable, dans l'autre la référence d'un nom, sans toucher au reste.",
+          ],
+        },
+        {
+          b: "def",
+          titre: "instance de substitution et nom instanciant",
+          t: [
+            "Soit $A$ une formule où $x$ a des occurrences libres ; on la note $A(x)$, et $A(c)$ désigne la formule obtenue en remplaçant **chaque** occurrence libre de $x$ par le nom $c$. $A(c)$ est une **instance de substitution** de $∀x A(x)$ et de $∃x A(x)$, et $c$ est le **nom instanciant**.",
+            "Exemple : $∃x(R(e, x) ↔ F(x))$ est l'instance de substitution de $∀y ∃x(R(y, x) ↔ F(x))$ par le nom $e$. Si $x$ n'a aucune occurrence libre dans $A$ (par exemple $∀y F(a)$), l'instance est $A$ elle-même.",
+            "La clause de vérité devient alors : $∀x A(x)$ est vraie quand $A(c)$ est vraie dans *M[d/c]* pour **chaque** élément *d* (le nom $c$ étant nouveau) ; $∃x A(x)$ quand c'est le cas pour **au moins un**.",
+          ],
+        },
+        {
+          b: "def",
+          titre: "β-variantes (Mates)",
+          t: [
+            "Une troisième présentation, due à Benson Mates, fixe d'avance une constante *β* qui ne figure pas dans $φ$ (la première de la liste *a, b, c…* qui n'y figure pas). Une interprétation *I′* est une **β-variante** de *I* quand elles ne diffèrent, au plus, que par l'objet qu'elles attribuent à *β* ; elles ont donc le même domaine, et toute interprétation est sa propre β-variante.",
+            "Alors $∀x φ(x)$ est vraie sous *I* quand *φ(β)* est vraie sous **toutes** les β-variantes de *I*, et $∃x φ(x)$ quand elle l'est sous **au moins une** ; une phrase est fausse quand elle n'est pas vraie (bivalence). C'est la définition par nom nouveau, avec la constante choisie à l'avance : elle évite les variables libres, mais exige une réserve illimitée de constantes.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "trois exemples avec un nom nouveau",
+          t: [
+            "Domaine : {1, 2, 3, 4, 5} ; $a$ désigne 2 ; $R(x, y)$ est « x est plus petit que y » ; $P(x)$ est « x est pair ».",
+            "1. $∃x R(a, x)$ est **vraie** : avec un nom nouveau $c$ pour 4, $R(a, c)$ est vraie dans l'interprétation étendue.",
+            "2. $∃x(P(x) ∧ R(x, a))$ est **fausse** : aucun nombre pair n'est plus petit que 2, donc, quel que soit l'élément que désigne le nom nouveau $c$, $P(c) ∧ R(c, a)$ est fausse.",
+            "3. $∀x ∃y R(x, y)$ est **fausse** : avec un nom nouveau $d$ pour 5, aucun nom nouveau $e$ ne rend $R(d, e)$ vraie, donc $∃y R(d, y)$ est fausse dans l'interprétation étendue.",
+          ],
+        },
+        {
+          b: "evaluateur-po",
+          structure: cinq,
+          formules: ["∃x R(a, x)", "∃x(P(x) ∧ R(x, a))", "∀x∃y R(x, y)"],
+          legende: "Les trois énoncés ci-dessus : l'évaluateur essaie chaque élément à la place d'un nom nouveau (ou d'une variable : c'est le même geste).",
+        },
+        {
+          b: "ex",
+          titre: "les β-variantes sur les planètes",
+          t: "Dans la structure des planètes (section « Les structures »), $∀x R(x)$ est **fausse** : dans la $a$-variante où $a$ désigne Mars (ou la Terre), $R(a)$ est fausse. $∃y R(y)$ est **vraie** : dans la $b$-variante où $b$ désigne Uranus, $R(b)$ est vraie. $∀x(A(x) → ∃y R(y))$ est **vraie** : le conséquent ne dépend pas de $x$ et il est vrai, donc l'implication est vraie dans chaque $a$-variante. On voit que $∃y R(y)$ garde sa valeur dans toutes les $a$-variantes, puisque $x$ n'y figure pas.",
+        },
+        {
+          b: "evaluateur-po",
+          structure: planetes,
+          formules: ["∀x R(x)", "∃y R(y)", "∀x(A(x) → ∃y R(y))"],
+          legende: "Mêmes planètes que plus haut : trois énoncés quantifiés.",
+        },
+        {
+          b: "rem",
+          t: "Pour un langage qui a un nom pour chaque élément du domaine, toutes ces présentations coïncident avec celle de Tarski : c'est le cas des domaines finis dont chaque élément est nommé. Sinon, il suffit d'**enrichir** le langage d'un nom pour chaque élément, ce que fait aussi la preuve de complétude de Henkin.",
+        },
+      ],
+    },
+    {
+      id: "ensembles",
+      titre: "Prédicats et ensembles : le dictionnaire",
+      blocs: [
+        {
+          b: "p",
+          t: "Dans une structure de domaine *D*, un prédicat à une place est une partie de *D*. Plus généralement, une formule $φ(x)$ à une variable libre **sélectionne** la partie ⟦$φ(x)$⟧ de *D* formée des éléments qui la satisfont. Cette correspondance est le pont avec le langage des mathématiciens (« *x* ∈ *A* ∩ *B* ») ; elle reprend, pour les formules ouvertes, le dictionnaire du chapitre « Fonctions de vérité, connecteurs et circuits » de la logique propositionnelle (section « Algèbre de Boole et ensembles »).",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "$∧$ : l'intersection", t: "⟦$F(x) ∧ G(x)$⟧ = ⟦$F(x)$⟧ ∩ ⟦$G(x)$⟧. « Vert et rond » : les éléments qui sont verts et ronds." },
+            { titre: "$∨$ : la réunion", t: "⟦$F(x) ∨ G(x)$⟧ = ⟦$F(x)$⟧ ∪ ⟦$G(x)$⟧." },
+            { titre: "$¬$ : le complémentaire dans le domaine", t: "⟦$¬F(x)$⟧ = *D* ∖ ⟦$F(x)$⟧. Le complémentaire dépend du domaine : « non vert » n'a pas les mêmes éléments dans deux domaines différents." },
+            { titre: "$→$", t: "⟦$F(x) → G(x)$⟧ = (*D* ∖ ⟦$F(x)$⟧) ∪ ⟦$G(x)$⟧." },
+            { titre: "$∀$ : l'ensemble est tout le domaine", t: "$∀x F(x)$ est vraie si et seulement si ⟦$F(x)$⟧ = *D*." },
+            { titre: "$∃$ : l'ensemble n'est pas vide", t: "$∃x F(x)$ est vraie si et seulement si ⟦$F(x)$⟧ ≠ ∅." },
+            { titre: "« Tous les F sont G » : l'inclusion", t: "$∀x(F(x) → G(x))$ est vraie si et seulement si ⟦$F(x)$⟧ ⊆ ⟦$G(x)$⟧." },
+            { titre: "L'équivalence : l'égalité", t: "$∀x(F(x) ↔ G(x))$ est vraie si et seulement si ⟦$F(x)$⟧ = ⟦$G(x)$⟧." },
+            { titre: "Disjoints, ou qui se rencontrent", t: "⟦$F(x)$⟧ ∩ ⟦$G(x)$⟧ = ∅ si et seulement si $∀x ¬(F(x) ∧ G(x))$ ; ⟦$F(x)$⟧ ∩ ⟦$G(x)$⟧ ≠ ∅ si et seulement si $∃x(F(x) ∧ G(x))$." },
+          ],
+        },
+        {
+          b: "thm",
+          nom: "l'inclusion des ensembles et le conditionnel universel",
+          t: "Dans toute structure, $∀x(F(x) → G(x))$ est vraie si et seulement si ⟦$F(x)$⟧ ⊆ ⟦$G(x)$⟧.",
+          preuve: "$∀x(F(x) → G(x))$ est vraie quand, pour chaque élément *d*, *d* ne satisfait pas $F(x)$ ou satisfait $G(x)$ (clause de l'implication). C'est dire que tout élément de ⟦$F(x)$⟧ est dans ⟦$G(x)$⟧, c'est-à-dire que ⟦$F(x)$⟧ ⊆ ⟦$G(x)$⟧. Les autres lignes se démontrent de même, par les clauses des connecteurs et des quantificateurs.",
+        },
+        {
+          b: "ex",
+          titre: "le dictionnaire en pratique",
+          t: [
+            "Dans le domaine {1, 2, 3, 4, 5}, soit $V$ = « vert » = {1, 2, 3} et $R$ = « rond » = {2, 3, 4}. Alors ⟦$V(x) ∧ R(x)$⟧ = {2, 3}, ⟦$V(x) ∨ R(x)$⟧ = {1, 2, 3, 4} et ⟦$¬V(x)$⟧ = {4, 5}.",
+            "Dans les entiers, soit $F(x)$ = « x est pair » et $G(x)$ = « x est multiple de 4 » : ⟦$G(x)$⟧ ⊆ ⟦$F(x)$⟧, donc $∀x(G(x) → F(x))$ est vraie ; mais ⟦$F(x)$⟧ n'est pas inclus dans ⟦$G(x)$⟧ (2 est pair sans être multiple de 4), donc $∀x(F(x) → G(x))$ est fausse. Avec $H(x)$ = « x > 10 », ⟦$F(x) ∧ H(x)$⟧ = {12, 14, 16, …}.",
+            "Avec des intervalles de réels, *I* = [0 ; 3] et *J* = [2 ; 5] : « *x* ∈ *I* **et** *x* ∈ *J* » signifie *x* ∈ *I* ∩ *J* = [2 ; 3] ; « *x* ∈ *I* **ou** *x* ∈ *J* » signifie *x* ∈ *I* ∪ *J* = [0 ; 5].",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une formule ouverte sélectionne des objets",
+          t: [
+            "Domaine : Platon, Aristote, Kant et Marie Curie ; $P(x)$ : « x est philosophe » ; $R(x, y)$ : « x est né avant y » ; $b$ désigne Kant. La formule $P(x) ∧ R(x, b)$ est satisfaite exactement par les philosophes nés avant Kant : Platon et Aristote. La formule $P(x) ∧ ¬∃y(P(y) ∧ R(y, x))$ est satisfaite par les philosophes tels qu'aucun philosophe ne soit né avant eux : Platon, le premier d'entre eux.",
+            "Une formule à une variable libre se comporte donc comme un prédicat, et le calcul des ensembles s'applique à elle comme à n'importe quel prédicat.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une formule ouverte définit un ensemble de valeurs",
+          t: [
+            "Dans (ℝ ; 0, 1, <, +, ×), les variables libres d'une formule prennent leurs valeurs dans ℝ, et la formule définit l'ensemble des valeurs qui la rendent vraie. $∀x(x ≠ 0 → x × y ≠ 0)$ est fausse pour *y* = 0 (prendre *x* = 1 : 1 × 0 = 0) et vraie pour *y* ≠ 0 : l'ensemble est ℝ ∖ {0}. $∃x(x × x = y)$ est vraie exactement pour *y* ≥ 0.",
+            "Avec deux variables libres, l'ensemble est une partie du plan : $x × x < y$ décrit la région strictement au-dessus de la parabole d'équation *y* = *x*² ; $(x × x = y × y) → x ≠ y$ est fausse exactement quand *x*² = *y*² et *x* = *y*, c'est-à-dire sur la droite *y* = *x* : elle est vraie sur tout le plan privé de cette droite. C'est le passage de la logique à la géométrie des ensembles définissables.",
+          ],
+        },
+        {
+          b: "retenir",
+          t: [
+            "Une extension se note par un ensemble ; $∧$, $∨$, $¬$ deviennent ∩, ∪ et le complémentaire dans le domaine.",
+            "$∀x F(x)$ : ⟦$F$⟧ = *D* ; $∃x F(x)$ : ⟦$F$⟧ ≠ ∅ ; $∀x(F(x) → G(x))$ : ⟦$F$⟧ ⊆ ⟦$G$⟧.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "memes-formules",
+      titre: "Une même formule, plusieurs structures",
+      blocs: [
+        {
+          b: "p",
+          t: "Un langage abstrait ne dit rien de précis : le sens vient de la structure. Trois familles d'exemples le montrent, avec des formules qui s'interprètent dans des structures mathématiques bien différentes.",
+        },
+        {
+          b: "ex",
+          titre: "une constante et une fonction binaire",
+          t: [
+            "Le langage a une constante $e$ et un symbole de fonction binaire $f$ (que l'on lira comme le signe « ∘ » d'une opération). Prenons la formule $∀x ∃y f(x, y) = e$.",
+            "Dans (ℤ ; *e* = 0 ; *f* = +), elle dit que tout entier a un opposé (*y* = −*x*). Dans (ℝ\* ; *e* = 1 ; *f* = ×), tout réel non nul a un inverse (*y* = 1/*x*). Dans les matrices inversibles *n* × *n*, avec *e* = *I* et le produit, toute matrice *A* a une matrice *B* telle que *AB* = *I* (*B* = *A*⁻¹). Dans (ℕ ; *e* = 0 ; *f* = +), elle est **fausse** : 1 n'a pas d'inverse additif dans ℕ.",
+            "Le même langage exprime l'associativité, $∀x ∀y ∀z f(x, f(y, z)) = f(f(x, y), z)$, et le neutre, $∀x(f(e, x) = x ∧ f(x, e) = x)$ : dans chaque structure, ces énoncés disent ce que l'opération y a de particulier (ils sont les axiomes d'un groupe, chapitre « Théories et modèles »).",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "le langage des anneaux",
+          t: [
+            "Le langage a deux constantes 0 et 1 et trois fonctions binaires +, − et ×. Ses structures sont variées : ℤ avec les opérations usuelles ; ℝ[*X*], où 0 est le polynôme nul et 1 le polynôme constant 1 ; M*ₙ*(ℝ), où 0 est la matrice nulle et 1 la matrice identité.",
+            "Les mêmes formules s'interprètent dans chacune : *∀x (x − x = 0)*, $∀x(1 × x = x)$ et la distributivité $∀x ∀y ∀z(x × (y + z) = x × y + x × z)$ sont vraies dans les trois. En revanche $∀x ∀y(x × y = y × x)$ est vraie dans ℤ et dans ℝ[*X*], mais **fausse** dans M*ₙ*(ℝ) dès que *n* ≥ 2 : les matrices ne commutent pas en général. Le langage est le même, la vérité dépend de la structure.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "des symboles abstraits qui reçoivent un sens arithmétique",
+          t: [
+            "Prenons la formule $∃y ∀x((P(x, y) → (Q(x, a) ∨ Q(x, y))) ∧ R(y, s(a)))$ et interprétons-la dans ℕ : $a$ désigne 1 ; $s$ est le successeur ; $P(x, y)$ : « x divise y » ; $Q(x, y)$ : « x = y » ; $R(y, z)$ : « y > z ».",
+            "Elle se lit : il existe *y* tel que tout diviseur *x* de *y* est 1 ou *y* lui-même (*y* est premier, ou vaut 1) et *y* > 2 (puisque *s(a)* = 2). Comme *y* > 2, *y* n'est pas 1 : c'est un nombre premier supérieur à 2, par exemple 3. La formule est donc **vraie** dans cette interprétation.",
           ],
         },
       ],
@@ -351,6 +685,11 @@ export const semantique: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "validité et tautologie",
+          t: "Ne confonds pas les deux mots. Une **tautologie** est vraie sur toutes les lignes d'une table de vérité : c'est un test fini, propre au calcul propositionnel. Une **validité** du premier ordre est vraie dans toutes les structures, il y en a une infinité : c'est la notion qui joue, pour les quantificateurs, le rôle des tautologies. Toute instance d'une tautologie propositionnelle (on remplace les lettres par des formules du premier ordre) est valide, mais $∀x F(x) → F(a)$ est valide sans être une tautologie : vue comme un conditionnel entre deux phrases sans lien apparent, elle serait fausse sur la ligne (V, F) d'une table.",
+        },
+        {
           b: "def",
           titre: "conséquence logique",
           t: [
@@ -414,6 +753,174 @@ export const semantique: Chapitre = {
       ],
     },
     {
+      id: "preuves-semantiques",
+      titre: "Raisonner sur toutes les structures",
+      blocs: [
+        {
+          b: "p",
+          t: "Établir une validité, c'est raisonner sur **toutes** les structures à la fois ; la réfuter, c'est en exhiber une. Le tableau suivant range les cinq questions, avec ce qu'il faut pour répondre « oui » et pour répondre « non ».",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Valide ?", t: "Oui : vraie dans **toutes** les structures. Non : **un** contre-modèle, une structure où elle est fausse." },
+            { titre: "Contradictoire ?", t: "Oui : fausse dans **toutes** les structures. Non : **un** modèle." },
+            { titre: "Équivalentes ?", t: "Oui : mêmes valeurs dans **toutes** les structures. Non : **une** structure qui les sépare." },
+            { titre: "Conséquence, argument valide ?", t: "Oui : toute structure qui rend vraies les prémisses rend vraie la conclusion. Non : **un** contre-modèle (prémisses vraies, conclusion fausse)." },
+            { titre: "Satisfiable ?", t: "Oui : **un** modèle suffit. Non : il faut examiner **toutes** les structures et voir qu'aucune ne convient." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "une différence de nature avec les tables de vérité",
+          t: "Une table de vérité complète est un objet fini : 2ⁿ lignes pour *n* lettres, qu'on parcourt. Pour des phrases du premier ordre, il y a une infinité de structures : on ne peut pas les parcourir, il faut raisonner sur elles toutes à la fois. Ce n'est pas un défaut de méthode, c'est une propriété du premier ordre : voir le chapitre « Décidabilité et calculabilité » de la métathéorie (Church et Turing).",
+        },
+        {
+          b: "h",
+          t: "Trois preuves sémantiques",
+        },
+        {
+          b: "ex",
+          titre: "une validité sans quantificateur",
+          t: "Pourquoi $R(a, a) ∨ ¬R(a, a)$ est-elle valide ? Soit une structure quelconque. $R(a, a)$ y est vraie ou fausse. Si elle est vraie, la disjonction l'est. Si elle est fausse, $¬R(a, a)$ est vraie, donc la disjonction l'est. Dans les deux cas elle est vraie ; la structure était quelconque : la phrase est valide. Ce raisonnement n'est pas une formule du premier ordre : c'est une démonstration en français **sur** le langage, dans le métalangage. Comme il n'y a aucun quantificateur, il vaut aussi pour une tautologie propositionnelle.",
+        },
+        {
+          b: "ex",
+          titre: "une validité avec un quantificateur",
+          t: [
+            "Montrons que $∀x(R(x, x) ∨ ¬R(x, x))$ est valide. On ne peut pas dire que $R(x, x) ∨ ¬R(x, x)$ est « vraie » : ce n'est pas une phrase, $x$ y est libre. On dit qu'elle est **satisfaite** par un objet.",
+            "Soit *M* une structure quelconque et *d* un élément quelconque de son domaine. Ou bien *d* satisfait $R(x, x)$, ou bien non. Dans le premier cas, *d* satisfait la disjonction ; dans le second, *d* satisfait $¬R(x, x)$, donc la disjonction. On a employé la clause du connecteur pour la satisfaction : *d* satisfait $A ∨ B$ si et seulement si *d* satisfait $A$ ou *d* satisfait $B$. Comme *d* est quelconque, tout élément satisfait la disjonction, donc *M ⊨ ∀x(R(x, x) ∨ ¬R(x, x))* ; comme *M* est quelconque, c'est une validité.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une conséquence",
+          t: "Montrons $∀x(H(x) ∧ J(x)) ⊨ ∀x H(x)$. Soit *M* un modèle de la prémisse. Chaque élément du domaine satisfait $H(x) ∧ J(x)$, donc chacun satisfait $H(x)$ (clause de la conjonction : un objet qui satisfait $A ∧ B$ satisfait chacun des deux). Donc *M ⊨ ∀x H(x)*. Comme *M* était un modèle quelconque de la prémisse, la conséquence tient. Pour une conséquence aussi évidente, ce raisonnement est déjà lourd ; il devient vite pénible pour des conséquences moins directes, et c'est une des raisons d'être des systèmes de déduction (chapitre « La déduction naturelle du premier ordre »).",
+        },
+      ],
+    },
+    {
+      id: "petits-domaines",
+      titre: "Contre-modèles : les petits domaines",
+      blocs: [
+        {
+          b: "p",
+          t: "La méthode esquissée plus haut (« Réfuter par un contre-modèle ») se précise pour de petits domaines : un élément, puis deux, puis trois. Elle ne démontre jamais une validité, mais elle livre vite un contre-modèle quand il y en a un petit.",
+        },
+        {
+          b: "def",
+          titre: "développer sur un domaine fini",
+          t: [
+            "On se sert du développement vu plus haut (section « La satisfaction de Tarski ») : sur un domaine de *n* éléments nommés *d₁, …, dₙ*, $∀x φ(x)$ devient la conjonction *φ(d₁) ∧ … ∧ φ(dₙ)* et $∃x φ(x)$ la disjonction *φ(d₁) ∨ … ∨ φ(dₙ)*. On obtient ainsi des formules sans quantificateur, qui se testent comme en logique propositionnelle : on cherche une ligne de table de vérité qui rende les prémisses vraies et la conclusion fausse.",
+            "Si on en trouve une, le séquent est **invalide** et la ligne donne la structure. Si on n'en trouve aucune dans les petits domaines, on **ne peut rien conclure** : un contre-modèle plus grand peut exister.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "avec un seul élément, ∀ et ∃ se confondent",
+          t: "Dans une structure à un élément *a*, $∀x φ(x)$ et $∃x φ(x)$ ont la même valeur, celle de $φ(a)$. Il faut donc au moins **deux** éléments pour distinguer $∀$ de $∃$. Pour réfuter $∃x F(x) ⊨ ∀x F(x)$, on cherche donc un contre-modèle à au moins deux éléments : le domaine {*a*, *b*} avec $F$ = {*a*}.",
+        },
+        {
+          b: "ex",
+          titre: "un contre-modèle à un élément",
+          t: [
+            "Le séquent $∀x(F(x) → G(x)), ¬∃x F(x) ⊨ ¬∃x G(x)$ est invalide. Domaine {*a*} : les prémisses deviennent $F(a) → G(a)$ et $¬F(a)$, la conclusion $¬G(a)$. La table des couples (*F(a)*, *G(a)*) a quatre lignes :",
+          ],
+        },
+        {
+          b: "liste",
+          items: [
+            "(V, V) : $¬F(a)$ est fausse, la deuxième prémisse échoue ;",
+            "(V, F) : $F(a) → G(a)$ est fausse, la première prémisse échoue ;",
+            "(F, V) : les deux prémisses sont vraies et $¬G(a)$ est fausse : **contre-modèle** ;",
+            "(F, F) : les deux prémisses sont vraies, mais $¬G(a)$ est vraie : la conclusion tient.",
+          ],
+        },
+        {
+          b: "evaluateur-po",
+          structure: { domaine: ["a"], predicats: { F: [], G: ["a"] } },
+          formules: ["∀x(F(x) → G(x))", "¬∃x F(x)", "¬∃x G(x)"],
+          legende: "La ligne (F, V) : $F$ = ∅ et $G$ = {a}. Les deux prémisses sont vraies, la conclusion est fausse : le séquent est invalide.",
+        },
+        {
+          b: "ex",
+          titre: "un contre-modèle à deux éléments",
+          t: [
+            "Le séquent $∀x(F(x) → G(x)), ∃x F(x) ⊨ ∀x G(x)$ n'a aucun contre-modèle à un élément : $F(a)$ est vraie, donc $G(a)$ aussi, donc la conclusion est vraie. À deux éléments {*a*, *b*}, le séquent se réduit à $(F(a) → G(a)) ∧ (F(b) → G(b))$, $F(a) ∨ F(b) ⊨ G(a) ∧ G(b)$ : parmi les seize lignes de la table, certaines rendent les prémisses vraies et la conclusion fausse, par exemple $F(a)$ = V, $F(b)$ = F, $G(a)$ = V, $G(b)$ = F, c'est-à-dire $F$ = {*a*} et $G$ = {*a*}.",
+            "Vérification : $(V → V) ∧ (F → F)$ est vraie, $V ∨ F$ est vraie, et la conclusion $V ∧ F$ est fausse.",
+          ],
+        },
+        {
+          b: "evaluateur-po",
+          structure: { domaine: ["a", "b"], predicats: { F: ["a"], G: ["a"] } },
+          formules: ["∀x(F(x) → G(x))", "∃x F(x)", "∀x G(x)"],
+          legende: "Deux éléments : $F$ = {a}, $G$ = {a}. Prémisses vraies, conclusion fausse.",
+        },
+        {
+          b: "h",
+          t: "La méthode, et ses limites",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Partir de la **conclusion** : rends-la fausse. Si elle a plusieurs façons de l'être (par exemple $G(a) ∧ G(b)$ est fausse quand $G(a)$ l'est, quand $G(b)$ l'est, ou les deux), note-les toutes.",
+            "Propage aux **prémisses** : impose-leur d'être vraies, et vois quelles valeurs des autres atomes y conduisent.",
+            "Si une branche échoue, **teste toutes les autres** avant d'abandonner la taille du domaine.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Une seule ligne réussie suffit à prouver l'invalidité ; l'échec de toutes les lignes d'une taille donnée ne prouve rien. Certains séquents n'ont de contre-modèles que dans des domaines **infinis** : l'ensemble $∀x ∃y R(x, y)$, $∀x ¬R(x, x)$, $∀x ∀y ∀z((R(x, y) ∧ R(y, z)) → R(x, z))$ est satisfiable, donc il n'implique pas $⊥$, mais aucun de ses modèles n'est fini (voir la section « Structures infinies »). La recherche de contre-modèles finis est donc une **heuristique**, jamais une décision : c'est une conséquence de l'indécidabilité du premier ordre. En pratique, si deux éléments ne suffisent pas, cherche plutôt une preuve.",
+        },
+        {
+          b: "rem",
+          titre: "les constantes",
+          t: "Si le séquent contient des constantes $c$ et $d$, le domaine contient les individus qu'elles désignent ; ils peuvent coïncider, car rien n'impose que deux noms désignent deux objets. Pour réfuter $∀x(x = c → F(x)), ∀x(F(x) → F(d)) ⊨ ¬F(d)$, il suffit du domaine {*c*} avec $d$ = $c$ et $F$ = {*c*} : les deux prémisses sont vraies et $¬F(d)$ est fausse. On ne suppose pas des individus distincts pour des constantes distinctes (pas d'hypothèse du nom unique).",
+        },
+        {
+          b: "h",
+          t: "Quelques non-validités, et leur contre-modèle",
+        },
+        {
+          b: "ex",
+          titre: "une formule ni valide ni contradictoire",
+          t: "Montrons que $∃x A(x, x) → B(d)$ est contingente. Pour rendre vrai l'antécédent sans effort, on prend pour $A$ l'identité. **Falsifier** : domaine {1}, $d$ désigne 1, $A$ = {(1, 1)} et $B$ = ∅ : l'antécédent est vrai, le conséquent faux. **Vérifier** : même domaine et même $A$, mais $B$ = {1}. Un seul modèle qui falsifie suffit pour la non-validité, un seul qui vérifie pour la non-contradiction.",
+        },
+        {
+          b: "evaluateur-po",
+          structure: { domaine: ["1"], constantes: { d: "1" }, predicats: { A: [["1", "1"]], B: [] } },
+          formules: ["∃x A(x, x) → B(d)"],
+          legende: "Avec $B$ = ∅ : fausse. Remplace $B$ par {1} dans l'exercice correspondant pour la rendre vraie.",
+        },
+        {
+          b: "ex",
+          titre: "un conditionnel sous un ∃, avec un témoin trivial",
+          t: "Montrons que $∃x(G(x) → G(a)) ⊭ ∃x G(x) → G(a)$. Domaine {1, 2}, $a$ désigne 1, $G$ = {2}. La conclusion est fausse : $∃x G(x)$ est vraie (par 2) et $G(a)$ fausse. La prémisse est vraie : l'élément 1 satisfait $G(x) → G(a)$, puisque $G(a) → G(a)$ est vraie. L'argument est invalide, et l'ensemble {$∃x(G(x) → G(a))$, $¬(∃x G(x) → G(a))$} est satisfiable. Leçon : sous un $∃$, un conditionnel est rendu vrai par n'importe quel témoin dont l'antécédent est faux ou le conséquent vrai ; ici le témoin est $a$ lui-même.",
+        },
+        {
+          b: "evaluateur-po",
+          structure: { domaine: ["1", "2"], constantes: { a: "1" }, predicats: { G: ["2"] } },
+          formules: ["∃x(G(x) → G(a))", "∃x G(x) → G(a)"],
+          legende: "La première est vraie, la seconde fausse : le contre-modèle sépare la prémisse de la conclusion.",
+        },
+        {
+          b: "ex",
+          titre: "une structure, beaucoup d'arguments invalides",
+          t: [
+            "Une structure bien choisie fournit d'un coup beaucoup d'arguments invalides. Prenons le domaine {1, 2, 3} et $R$ = {(1, 2), (1, 3), (2, 3)} (flèches 1 → 2, 1 → 3, 2 → 3). Sont vraies : $∃x ∀y ¬R(x, y)$ (témoin 3) et $∃x(∃y R(y, x) ∧ ¬∃y R(x, y))$ (témoin 3). Est fausse : $∀x ∃y R(x, y)$ (rien ne sort de 3). L'argument $∃x ∀y ¬R(x, y)$, $∃x(∃y R(y, x) ∧ ¬∃y R(x, y))$ ∴ $∀x ∃y R(x, y)$ est donc invalide.",
+            "En général, si une structure rend vraies $A_1, …, A_n$ et fausse $C$, tout argument qui a des phrases vraies pour prémisses et $C$ pour conclusion est invalide, avec cette structure pour **contre-modèle** (on dit aussi contre-interprétation). Alors $A_1, …, A_n ⊭ C$, et $A_1, …, A_n, ¬C$ sont conjointement satisfiables : par cette même structure.",
+          ],
+        },
+        {
+          b: "evaluateur-po",
+          structure: { domaine: ["1", "2", "3"], predicats: { R: [["1", "2"], ["1", "3"], ["2", "3"]] } },
+          formules: ["∃x∀y ¬R(x, y)", "∃x(∃y R(y, x) ∧ ¬∃y R(x, y))", "∀x∃y R(x, y)", "∀x∃y R(y, x)"],
+          legende: "Les trois phrases de l'argument, et une quatrième, $∀x ∃y R(y, x)$, fausse elle aussi (rien n'arrive en 1) : la même structure réfute d'autres arguments.",
+        },
+      ],
+    },
+    {
       id: "infini",
       titre: "Structures infinies",
       blocs: [
@@ -446,6 +953,25 @@ export const semantique: Chapitre = {
           preuve: "Il est vrai dans ℕ quand $f$ envoie *n* sur *n* + 1 (injective, et 0 n'est une image de personne). Dans un domaine fini à *n* éléments, une fonction injective de *D* dans *D* est surjective (principe des tiroirs : *n* éléments distincts ont *n* images distinctes, qui sont donc tous les éléments), ce qui contredit le second conjoint.",
         },
         {
+          b: "h",
+          t: "Structures pour le langage des ensembles",
+        },
+        {
+          b: "piege",
+          titre: "∈ relie deux éléments du domaine",
+          t: "Quand le langage de $∈$ est interprété, les éléments du domaine sont eux-mêmes des **ensembles**, et le symbole $∈$ relie deux éléments du domaine : « {1} ∈ {∅, {1}, {2}, {1, 2}} » est vrai parce que l'ensemble {1} est élément de cet ensemble-ci. On ne le confond ni avec « 1 ∈ {1, 2, 3} » (un entier et un ensemble d'entiers ne vivent pas dans le même domaine), ni avec l'inclusion {1, 2} ⊂ {1, 2, 3}, qui s'exprime avec $∈$ par la formule $∀z(z ∈ x → z ∈ y)$.",
+        },
+        {
+          b: "ex",
+          titre: "première structure : des singletons emboîtés",
+          t: "On pose *E₀* = {∅}, puis *Eₙ₊₁* = *Eₙ* ∪ {{*x*} : *x* ∈ *Eₙ*}. Le domaine *E*, réunion des *Eₙ*, contient ∅, {∅}, {{∅}}, {{{∅}}}, … On décide que « *x* ∈ *y* » est vrai seulement quand *y* = {*x*}. En posant 0 = ∅, 1 = {∅}, 2 = {{∅}}, …, le symbole $∈$ se lit « est le prédécesseur de » : la structure reproduit ℕ muni du successeur. Elle satisfait « tout élément a un successeur », $∀x ∃y ∀z(z ∈ y ↔ z = x)$ : pour *y* on prend le singleton {*x*}.",
+        },
+        {
+          b: "ex",
+          titre: "seconde structure : la hiérarchie des parties",
+          t: "On pose *V₀* = ∅, puis *Vₙ₊₁* = 𝒫(*Vₙ*) (l'ensemble des parties), et le domaine est la réunion des *Vₙ*, avec la **vraie** appartenance. *V₁* = {∅}, *V₂* = {∅, {∅}}, *V₃* = {∅, {∅}, {{∅}}, {∅, {∅}}} : quatre éléments. Les cardinaux sont 0, 1, 2, 4, 16, 65 536, … puisque |*Vₙ₊₁*| = 2^|*Vₙ*|. Ici $∈$ est vraiment l'appartenance entre ensembles : {∅} ∈ {∅, {∅}} est vrai, ∅ ∈ {{∅}} est faux (le seul élément de {{∅}} est {∅}). Cette structure satisfait l'extensionnalité, l'ensemble vide, la réunion, l'ensemble des parties : c'est le modèle des ensembles **héréditairement finis**, qui vérifie tous les axiomes de ZF sauf celui de l'infini (chapitre « Rappels de théorie des ensembles »).",
+        },
+        {
           b: "rem",
           t: "Dès qu'un énoncé a des modèles finis arbitrairement grands, il en a un infini (théorème de compacité) ; et dès qu'il a un modèle infini, il en a un dénombrable (Löwenheim-Skolem). Aucun énoncé du premier ordre ne dit « le domaine est fini », ni « le domaine est dénombrable » : ce sont des limites d'expressivité du langage, étudiées dans la métathéorie.",
         },
@@ -472,7 +998,7 @@ export const semantique: Chapitre = {
         },
         {
           b: "p",
-          t: "Une réponse classique consiste à **enrichir le langage** d'un nom nouveau pour chaque objet, ou à passer par les assignations de variables (la définition adoptée ici) : $∀x φ(x)$ est vraie quand $φ(c)$ l'est pour tout nom nouveau *c* que l'on convient de faire désigner un élément arbitraire du domaine. Cette approche, présentée dans certains manuels, est équivalente à celle de Tarski ; elle sert aussi de moteur à la preuve de complétude de Henkin.",
+          t: "Une réponse classique consiste à **enrichir le langage** d'un nom nouveau pour chaque objet, ou à passer par les assignations de variables (la définition adoptée ici) : $∀x φ(x)$ est vraie quand $φ(c)$ l'est pour tout nom nouveau *c* que l'on convient de faire désigner un élément arbitraire du domaine. Cette approche, présentée dans certains manuels (voir la section « Variante sans assignation : un nom nouveau »), est équivalente à celle de Tarski ; elle sert aussi de moteur à la preuve de complétude de Henkin.",
         },
         {
           b: "rem",
@@ -559,6 +1085,33 @@ export const semantique: Chapitre = {
       question: "Combien de structures distinctes y a-t-il sur le domaine {1, 2} pour un seul prédicat à une place $F$ (sans constante ni fonction) ? On ne regroupe pas les structures isomorphes.",
       reponse: 4,
       pourquoi: "L'extension de $F$ est une partie de {1, 2} : ∅, {1}, {2} ou {1, 2}. Soit 2² = 4 possibilités.",
+    },
+    {
+      id: "s51",
+      niveau: 1,
+      notions: ["extension"],
+      type: "nombre",
+      question: "Dans les entiers de 0 à 10, combien d'éléments a l'extension du prédicat « x est un entier pair strictement compris entre 3 et 9 » ?",
+      reponse: 3,
+      pourquoi: "Les entiers pairs strictement entre 3 et 9 sont 4, 6 et 8 : l'extension est {4, 6, 8}, de trois éléments.",
+    },
+    {
+      id: "s52",
+      niveau: 1,
+      notions: ["extension"],
+      type: "vraifaux",
+      affirmation: "Deux prédicats de sens différents ne peuvent pas avoir la même extension dans une structure.",
+      juste: false,
+      pourquoi: "Une structure ne retient que les extensions. « Est une sirène » et « est un cercle carré » ont tous deux l'extension vide, et dans une situation où Mme Dubois est la seule à enseigner la logique, « enseigne la logique ici » et « est Mme Dubois » ont la même extension : le premier ordre est extensionnel.",
+    },
+    {
+      id: "s53",
+      niveau: 1,
+      notions: ["structure", "extension"],
+      type: "vraifaux",
+      affirmation: "Deux constantes distinctes du langage doivent désigner deux éléments distincts du domaine.",
+      juste: false,
+      pourquoi: "Une structure associe à chaque constante exactement un élément, mais rien n'interdit que deux constantes reçoivent le même : « Hespérus » et « Phosphorus » désignent la même planète. Pour imposer la distinction, il faudrait un énoncé comme $a ≠ b$.",
     },
     {
       id: "s09",
@@ -709,6 +1262,116 @@ export const semantique: Chapitre = {
       vraies: ["∃x∃y(x ≠ y ∧ R(x, y))", "∀x R(x, x)"],
       fausses: ["∀x∀y(R(x, y) → R(y, x))"],
       consigne: "Construis un modèle des deux premiers énoncés où le troisième est faux.",
+    },
+    {
+      id: "s54",
+      niveau: 2,
+      notions: ["extension", "satisfaction"],
+      type: "modele",
+      structure: {
+        domaine: ["Marie", "Pierre", "Camille", "Sam"],
+        constantes: { a: "Marie", b: "Pierre", c: "Camille", d: "Sam" },
+        predicats: {
+          B: [
+            ["Marie", "Pierre"],
+            ["Camille", "Sam"],
+            ["Sam", "Camille"],
+          ],
+        },
+      },
+      formule: "B(b, a)",
+      consigne: "L'extension de $B$ est un ensemble de couples ordonnés : le couple (Pierre, Marie) est-il dans la liste ?",
+    },
+    {
+      id: "s55",
+      niveau: 2,
+      notions: ["ensembles"],
+      type: "nombre",
+      question: "Dans le domaine {1, 2, 3, 4, 5}, $V$ est vrai de 1, 2, 3 et $R$ de 2, 3, 4. Combien d'éléments satisfont $¬V(x) ∨ R(x)$ ?",
+      reponse: 4,
+      pourquoi: "⟦$¬V(x)$⟧ = {4, 5} et ⟦$R(x)$⟧ = {2, 3, 4} ; la réunion est {2, 3, 4, 5}, de quatre éléments (1 n'est ni hors de $V$, ni dans $R$).",
+    },
+    {
+      id: "s56",
+      niveau: 2,
+      notions: ["ensembles"],
+      type: "nombre",
+      question: "Dans l'ensemble {0, 1, …, 30}, combien d'entiers sont à la fois pairs et multiples de 3 ?",
+      reponse: 6,
+      pourquoi: "Être pair et multiple de 3, c'est être multiple de 6 : 0, 6, 12, 18, 24, 30, soit six éléments (l'intersection des deux ensembles). Pour la réunion : 16 pairs + 11 multiples de 3 − 6 communs = 21.",
+    },
+    {
+      id: "s57",
+      niveau: 2,
+      notions: ["ensembles"],
+      type: "qcm",
+      question: "Pour $a = 5$ et $b = 2$, quel est l'ensemble des réels $x$ qui vérifient « $x < a$ ou $x > b$ » ?",
+      options: [
+        { t: "ℝ tout entier.", juste: true, pourquoi: "Si $x ≥ 5$, alors $x > 2$ ; si $x < 5$, la première condition suffit : tout réel vérifie l'une ou l'autre. La réunion ]−∞ ; 5[ ∪ ]2 ; +∞[ est ℝ." },
+        { t: "L'intervalle ]2 ; 5[.", pourquoi: "C'est l'intersection (« $x < 5$ et $x > 2$ »), non la réunion." },
+        { t: "L'ensemble vide.", pourquoi: "L'ensemble vide serait celui de « $x > 5$ et $x < 2$ » : aucune valeur n'est à la fois plus grande que 5 et plus petite que 2." },
+        { t: "]−∞ ; 2[ ∪ ]5 ; +∞[.", pourquoi: "C'est la réunion pour $a = 2$ et $b = 5$ de « $x < a$ ou $x > b$ » : l'ordre de $a$ et $b$ change la nature de l'énoncé." },
+      ],
+    },
+    {
+      id: "s58",
+      niveau: 2,
+      notions: ["nom-nouveau"],
+      type: "vraifaux",
+      affirmation: "Si $x$ n'a aucune occurrence libre dans $A$, l'instance de substitution de $∀x A$ par un nom $c$ est $A$ elle-même.",
+      juste: true,
+      pourquoi: "Remplacer chaque occurrence libre de $x$ par $c$ ne change rien quand il n'y en a pas : par exemple, l'instance de $∀y F(a)$ est $F(a)$.",
+    },
+    {
+      id: "s59",
+      niveau: 2,
+      notions: ["nom-nouveau", "satisfaction"],
+      type: "modele",
+      structure: {
+        domaine: ["Mars", "Terre", "Uranus"],
+        constantes: { a: "Mars", b: "Terre", c: "Uranus" },
+        predicats: {
+          R: ["Uranus"],
+          A: ["Mars", "Terre", "Uranus"],
+          G: [
+            ["Terre", "Mars"],
+            ["Uranus", "Mars"],
+            ["Uranus", "Terre"],
+          ],
+        },
+      },
+      formule: "∀x(A(x) → R(x))",
+      consigne: "Avec un nom nouveau pour chaque planète, y en a-t-il une qui a une atmosphère sans être annelée ?",
+    },
+    {
+      id: "s60",
+      niveau: 2,
+      notions: ["satisfaction", "extension"],
+      type: "modele",
+      structure: {
+        domaine: ["1", "2", "3", "4", "5"],
+        constantes: { a: "2", b: "5" },
+        predicats: {
+          P: ["2", "4"],
+          R: [
+            ["1", "2"], ["1", "3"], ["1", "4"], ["1", "5"],
+            ["2", "3"], ["2", "4"], ["2", "5"],
+            ["3", "4"], ["3", "5"],
+            ["4", "5"],
+          ],
+        },
+      },
+      formule: "R(a, b) ∧ P(b)",
+      consigne: "Calcule d'abord chaque conjoint : $R(a, b)$, puis $P(b)$.",
+    },
+    {
+      id: "s92",
+      niveau: 2,
+      notions: ["consequence", "preuve-semantique"],
+      type: "validite",
+      premisses: ["∀x(P(x) → Q(x))", "P(c)"],
+      conclusion: "Q(c)",
+      consigne: "Dans une structure qui rend vraies les deux prémisses, que dit la première de l'élément que désigne $c$ ?",
     },
     {
       id: "s19",
@@ -920,6 +1583,223 @@ export const semantique: Chapitre = {
       pourquoi: "*M ⊨ φ* dit seulement que $φ$ est vrai dans *M*. Il faut que $φ$ soit vrai dans **toutes** les structures pour que $⊨ φ$ : $∃x Fx$ est vrai dans une structure où $F$ a un élément, mais faux dans celle où $F$ est vide."
     },
     {
+      id: "s61",
+      niveau: 3,
+      notions: ["ensembles"],
+      type: "qcm",
+      question: "Quel énoncé quantifié dit que les ensembles ⟦$F(x)$⟧ et ⟦$G(x)$⟧ sont disjoints (⟦$F(x)$⟧ ∩ ⟦$G(x)$⟧ = ∅) ?",
+      options: [
+        { t: "$∀x ¬(F(x) ∧ G(x))$.", juste: true, pourquoi: "Aucun élément n'est à la fois dans les deux ensembles : c'est $¬∃x(F(x) ∧ G(x))$, équivalente par dualité." },
+        { t: "$∃x ¬(F(x) ∧ G(x))$.", pourquoi: "Elle dit seulement qu'au moins un élément n'est pas dans les deux : presque toujours vrai." },
+        { t: "$∀x(F(x) ∧ G(x))$.", pourquoi: "Elle dit que chaque élément est dans les deux ensembles : leur intersection est le domaine entier, bien loin du vide." },
+        { t: "$∃x(F(x) ∧ G(x))$.", pourquoi: "C'est le contraire : l'intersection n'est pas vide." },
+      ],
+    },
+    {
+      id: "s62",
+      niveau: 3,
+      notions: ["ensembles"],
+      type: "formaliser",
+      phrase: "Tous les multiples de 6 sont pairs.",
+      dictionnaire: { M: "x est un multiple de 6", P: "x est pair" },
+      attendue: "∀x(M(x) → P(x))",
+    },
+    {
+      id: "s63",
+      niveau: 3,
+      notions: ["ensembles"],
+      type: "formaliser",
+      phrase: "Aucun nombre premier supérieur à 2 n'est pair.",
+      dictionnaire: { Q: "x est un nombre premier supérieur à 2", P: "x est pair" },
+      attendue: "¬∃x(Q(x) ∧ P(x))",
+    },
+    {
+      id: "s64",
+      niveau: 3,
+      notions: ["ensembles"],
+      type: "vraifaux",
+      affirmation: "Pour deux entiers $x$ et $y$, la proposition « $x + y$ et $x − y$ sont tous deux pairs » est vraie pour tous les couples.",
+      juste: false,
+      pourquoi: "$x + y$ et $x − y$ diffèrent de 2*y*, donc ont la même parité : ils sont pairs tous les deux exactement quand $x$ et $y$ ont la même parité. Avec $x = 3$ et $y = 5$ : 8 et −2, la proposition est vraie ; avec $x = 3$ et $y = 4$ : 7 et −1, elle est fausse. Il faut décrire l'ensemble des couples qui conviennent.",
+    },
+    {
+      id: "s65",
+      niveau: 3,
+      notions: ["ensembles"],
+      type: "qcm",
+      question: "Dans (ℝ ; 0, 1, <, +, ×), pour quelles valeurs de $y$ la formule $∃x(x × x = y)$ est-elle vraie ?",
+      options: [
+        { t: "Pour $y ≥ 0$.", juste: true, pourquoi: "Tout réel positif ou nul est un carré (celui de sa racine carrée), et un carré réel n'est jamais négatif." },
+        { t: "Pour tout réel $y$.", pourquoi: "−1, par exemple, n'est le carré d'aucun réel." },
+        { t: "Pour $y > 0$ seulement.", pourquoi: "$y = 0$ convient aussi : $0 × 0 = 0$." },
+        { t: "Pour $y ≠ 0$.", pourquoi: "Ce serait l'ensemble de $∀x(x ≠ 0 → x × y ≠ 0)$ ; ici les valeurs négatives sont exclues." },
+      ],
+    },
+    {
+      id: "s66",
+      niveau: 3,
+      notions: ["ensembles"],
+      type: "qcm",
+      question: "Dans (ℝ ; 0, 1, <, +, ×), quel est l'ensemble des couples (*x*, *y*) qui rendent vraie la formule $(x × x = y × y) → x ≠ y$ ?",
+      options: [
+        { t: "Tout le plan, privé de la droite d'équation *y* = *x*.", juste: true, pourquoi: "L'implication n'est fausse que si l'antécédent est vrai (*x*² = *y*²) et le conséquent faux (*x* = *y*) : c'est-à-dire sur la droite *y* = *x*. Partout ailleurs elle est vraie." },
+        { t: "La droite d'équation *y* = *x*.", pourquoi: "C'est précisément l'ensemble où l'implication est fausse." },
+        { t: "Les deux droites *y* = *x* et *y* = −*x*.", pourquoi: "Sur *y* = −*x* (hors de l'origine), *x*² = *y*² et *x* ≠ *y* : l'antécédent et le conséquent sont vrais, l'implication est vraie." },
+        { t: "Le plan tout entier.", pourquoi: "Sur la droite *y* = *x*, l'antécédent est vrai et le conséquent faux : l'implication y est fausse." },
+      ],
+    },
+    {
+      id: "s67",
+      niveau: 3,
+      notions: ["preuve-semantique"],
+      type: "vraifaux",
+      affirmation: "On peut dire que la formule $R(x, x) ∨ ¬R(x, x)$ est vraie dans une structure *M*, au même titre qu'un énoncé.",
+      juste: false,
+      pourquoi: "Ce n'est pas une phrase : $x$ y est libre. On dit qu'elle est satisfaite par un objet (ici, par tout objet de toute structure), ce qui permet de démontrer que $∀x(R(x, x) ∨ ¬R(x, x))$ est valide.",
+    },
+    {
+      id: "s68",
+      niveau: 3,
+      notions: ["preuve-semantique", "consequence"],
+      type: "validite",
+      premisses: ["∀x(H(x) ∧ J(x))"],
+      conclusion: "∀x H(x)",
+      consigne: "Raisonne comme dans la section « Raisonner sur toutes les structures » : un objet qui satisfait une conjonction satisfait chacun des deux termes.",
+    },
+    {
+      id: "s69",
+      niveau: 3,
+      notions: ["consequence", "preuve-semantique"],
+      type: "validite",
+      premisses: ["∀x(P(x) ↔ Q(x))", "∀x(Q(x) ↔ R(x))"],
+      conclusion: "∀x(P(x) ↔ R(x))",
+      consigne: "Dans une structure qui rend vraies les deux prémisses, que dire de $P(d)$, $Q(d)$ et $R(d)$ pour un élément $d$ ?",
+    },
+    {
+      id: "s70",
+      niveau: 3,
+      notions: ["consequence", "preuve-semantique"],
+      type: "validite",
+      premisses: ["∀x(P(x) → (Q(x) ∧ ¬Q(x)))"],
+      conclusion: "¬∃x P(x)",
+      consigne: "Une implication dont le conséquent est contradictoire ne peut être vraie que si son antécédent est faux.",
+    },
+    {
+      id: "s71",
+      niveau: 3,
+      notions: ["petits-domaines"],
+      type: "nombre",
+      question: "Quel est le plus petit nombre d'éléments d'un domaine qui peut servir de contre-modèle à $∃x F(x) ⊨ ∀x F(x)$ ?",
+      reponse: 2,
+      pourquoi: "Avec un seul élément, $∃x F(x)$ et $∀x F(x)$ ont la même valeur (celle de $F(a)$) : aucun contre-modèle. Avec deux éléments, $F$ = {a} sur {a, b} rend la prémisse vraie et la conclusion fausse.",
+    },
+    {
+      id: "s72",
+      niveau: 3,
+      notions: ["petits-domaines", "contre-modele"],
+      type: "contremodele",
+      vraies: ["∀x∃y F(x, y)"],
+      fausses: ["∃x F(x, x)"],
+      tailleMax: 3,
+      consigne: "Chacun est en relation avec un autre, mais personne ne l'est avec lui-même.",
+    },
+    {
+      id: "s73",
+      niveau: 3,
+      notions: ["petits-domaines", "contre-modele"],
+      type: "contremodele",
+      vraies: ["∃x∃y F(x, y)"],
+      fausses: ["∃y∀x F(x, y)"],
+      tailleMax: 3,
+      consigne: "Il existe un couple en relation, mais personne n'est en relation avec tout le monde, lui-même compris.",
+    },
+    {
+      id: "s74",
+      niveau: 3,
+      notions: ["petits-domaines"],
+      type: "vraifaux",
+      affirmation: "Si un séquent contient deux constantes distinctes $c$ et $d$, tout contre-modèle de ce séquent a au moins deux éléments.",
+      juste: false,
+      pourquoi: "Deux constantes peuvent désigner le même élément : le contre-modèle de $∀x(x = c → F(x)), ∀x(F(x) → F(d)) ⊨ ¬F(d)$ a un seul élément, que $c$ et $d$ désignent tous deux.",
+    },
+    {
+      id: "s75",
+      niveau: 3,
+      notions: ["petits-domaines", "contre-modele"],
+      type: "validite",
+      premisses: ["∃x(G(x) → G(a))"],
+      conclusion: "∃x G(x) → G(a)",
+      consigne: "Cherche une structure à deux éléments où $G(a)$ est faux et où $G$ est vrai de l'autre.",
+    },
+    {
+      id: "s76",
+      niveau: 3,
+      notions: ["petits-domaines", "satisfaction"],
+      type: "contremodele",
+      vraies: ["∃y∀x(x ≠ y → R(y, x))"],
+      fausses: ["∀x(x ≠ c → R(c, x))"],
+      tailleMax: 3,
+      consigne: "Dans le langage {R, c} : il existe un sommet relié à tous les autres, mais l'origine $c$ ne l'est pas.",
+    },
+    {
+      id: "s77",
+      niveau: 3,
+      notions: ["petits-domaines"],
+      type: "qcm",
+      question: "On a cherché sans succès un contre-modèle à un séquent sur des domaines de un et de deux éléments. Que peut-on en conclure ?",
+      options: [
+        { t: "Rien de définitif : le séquent peut être valide, ou n'avoir que des contre-modèles plus grands, voire infinis.", juste: true, pourquoi: "Une seule structure réfute ; l'échec des petites tailles ne prouve rien. La validité du premier ordre n'est pas décidable, et certains ensembles n'ont que des modèles infinis." },
+        { t: "Que le séquent est valide.", pourquoi: "Ce serait confondre une heuristique avec une preuve : un contre-modèle à trois éléments peut exister." },
+        { t: "Que le séquent est invalide.", pourquoi: "L'invalidité exige qu'on exhibe un contre-modèle ; l'avoir cherché ne le fournit pas." },
+        { t: "Qu'il n'a pas de contre-modèle fini.", pourquoi: "On n'a examiné que les tailles un et deux." },
+      ],
+    },
+    {
+      id: "s78",
+      niveau: 3,
+      notions: ["memes-formules", "structure"],
+      type: "vraifaux",
+      affirmation: "La formule $∀x ∃y f(x, y) = e$ est vraie dans (ℕ ; $e$ = 0 ; $f$ = +) comme dans (ℤ ; $e$ = 0 ; $f$ = +).",
+      juste: false,
+      pourquoi: "Dans ℤ, tout entier a un opposé. Dans ℕ, 1 n'a pas d'inverse additif : aucun entier naturel $y$ ne vérifie 1 + *y* = 0. Le même langage dit des choses différentes, et vraies ou fausses, selon la structure.",
+    },
+    {
+      id: "s79",
+      niveau: 3,
+      notions: ["memes-formules"],
+      type: "vraifaux",
+      affirmation: "L'énoncé $∀x ∀y x × y = y × x$ est vrai dans l'anneau M₂(ℝ) des matrices carrées 2 × 2, comme dans ℤ.",
+      juste: false,
+      pourquoi: "Dans ℤ, la multiplication est commutative. Dans M₂(ℝ), non : pour *A* = ((0, 1), (0, 0)) et *B* = ((0, 0), (1, 0)), *AB* ≠ *BA*. Le langage est le même, la vérité dépend de la structure.",
+    },
+    {
+      id: "s80",
+      niveau: 3,
+      notions: ["nom-nouveau"],
+      type: "vraifaux",
+      affirmation: "Dans la définition de Mates, toute interprétation est une β-variante d'elle-même.",
+      juste: true,
+      pourquoi: "Deux interprétations sont des β-variantes quand elles ne diffèrent, au plus, que par l'objet attribué à *β* : « au plus » inclut le cas où elles ne diffèrent pas du tout.",
+    },
+    {
+      id: "s81",
+      niveau: 3,
+      notions: ["satisfaction", "verite"],
+      type: "vraifaux",
+      affirmation: "Si $x$ n'a aucune occurrence libre dans $G$, alors *M ⊨ ∀x G* si et seulement si *M ⊨ G*.",
+      juste: true,
+      pourquoi: "$G$ prend la même valeur pour tous les éléments (lemme de coïncidence), et le domaine n'est pas vide : s'il y avait un domaine vide, $∀x G$ serait vraie et $∃x G$ fausse quel que soit $G$.",
+    },
+    {
+      id: "s82",
+      niveau: 3,
+      notions: ["satisfaction", "extension"],
+      type: "modele",
+      structure: { domaine: ["1", "2", "3", "4"], constantes: { c: "2" }, predicats: { R: [["1", "2"], ["1", "3"], ["1", "4"], ["2", "3"]] } },
+      formule: "∀x(x ≠ c → R(c, x))",
+      consigne: "Même graphe que dans le cours, mais l'origine est maintenant le sommet 2 : le sommet 1 est-il relié à 2 dans le sens c → x ?",
+    },
+    {
       id: "s34",
       niveau: 4,
       notions: ["infini", "satisfaction"],
@@ -1017,6 +1897,101 @@ export const semantique: Chapitre = {
         { t: "Exhiber un énoncé du premier ordre vrai dans l'une et faux dans l'autre.", juste: true, pourquoi: "Des structures isomorphes satisfont les mêmes énoncés : une différence les sépare." },
         { t: "Constater qu'elles ont le même nombre d'éléments.", pourquoi: "Même taille ne suffit pas : sur deux éléments, une structure où $F$ est faux de tout élément et une où il est vrai de tout élément ne sont pas isomorphes." },
         { t: "Constater qu'elles satisfont les mêmes énoncés.", pourquoi: "C'est l'équivalence élémentaire, qui n'entraîne pas l'isomorphisme pour des structures infinies (ℚ et ℝ)." },
+      ],
+    },
+    {
+      id: "s83",
+      niveau: 4,
+      notions: ["memes-formules", "structure"],
+      type: "qcm",
+      question: "On interprète $∃y ∀x((P(x, y) → (Q(x, a) ∨ Q(x, y))) ∧ R(y, s(a)))$ dans ℕ avec $a$ = 1, $s$ le successeur, $P$ « divise », $Q$ « égal à », mais cette fois $R(y, z)$ signifie « y < z ». Cette formule est-elle vraie ?",
+      options: [
+        { t: "Vraie : $y$ = 1 convient.", juste: true, pourquoi: "Le seul diviseur de 1 est 1, qui est égal à $a$ ; et $R(1, s(a))$ dit 1 < 2. Les deux conjoints sont vrais pour $y$ = 1." },
+        { t: "Vraie : $y$ = 3 convient.", pourquoi: "Avec $R$ lu « < », il faudrait 3 < 2. 3 convenait pour « > »." },
+        { t: "Fausse : aucun nombre n'est inférieur à 2.", pourquoi: "0 et 1 sont inférieurs à 2 ; avec les diviseurs, 1 convient." },
+        { t: "Fausse : il n'y a pas de nombre premier inférieur à 2.", pourquoi: "La formule ne dit pas que $y$ est premier mais que ses seuls diviseurs sont 1 et lui-même, ce que vérifie aussi $y$ = 1." },
+      ],
+    },
+    {
+      id: "s84",
+      niveau: 4,
+      notions: ["infini"],
+      type: "nombre",
+      question: "On pose *V₀* = ∅ et *Vₙ₊₁* = 𝒫(*Vₙ*) (l'ensemble des parties). Combien d'éléments a *V₅* ?",
+      reponse: 65536,
+      pourquoi: "|*V₁*| = 1, |*V₂*| = 2, |*V₃*| = 4, |*V₄*| = 2⁴ = 16 et |*V₅*| = 2¹⁶ = 65 536.",
+    },
+    {
+      id: "s85",
+      niveau: 4,
+      notions: ["infini", "structure"],
+      type: "vraifaux",
+      affirmation: "Dans la hiérarchie *V₀* = ∅, *Vₙ₊₁* = 𝒫(*Vₙ*) avec l'appartenance usuelle, ∅ ∈ {{∅}} est vrai.",
+      juste: false,
+      pourquoi: "Le seul élément de {{∅}} est {∅}, et ∅ n'est pas égal à {∅} : l'appartenance n'est pas transitive (∅ est élément de {∅}, qui est lui-même élément de {{∅}}). ∅ ∈ {∅, {∅}} est vrai, ∅ ∈ {{∅}} est faux.",
+    },
+    {
+      id: "s86",
+      niveau: 4,
+      notions: ["consequence", "contre-modele"],
+      type: "validite",
+      premisses: ["∃x∀y ¬R(x, y)", "∃x(∃y R(y, x) ∧ ¬∃y R(x, y))"],
+      conclusion: "∀x∃y R(x, y)",
+      consigne: "Le cours fabrique ce contre-modèle à partir d'un petit graphe : cherche-le avec trois éléments.",
+    },
+    {
+      id: "s87",
+      niveau: 4,
+      notions: ["petits-domaines", "contre-modele"],
+      type: "contremodele",
+      vraies: ["∀x(x = c → F(x))", "∀x(F(x) → F(d))", "F(d)"],
+      fausses: ["¬F(d)"],
+      tailleMax: 3,
+      consigne: "Un contre-modèle de $∀x(x = c → F(x)), ∀x(F(x) → F(d)) ⊨ ¬F(d)$ : les prémisses vraies, et $F(d)$ vraie.",
+    },
+    {
+      id: "s88",
+      niveau: 4,
+      notions: ["petits-domaines", "contre-modele"],
+      type: "contremodele",
+      vraies: ["∀x(F(x) → G(x))", "∃x F(x)"],
+      fausses: ["∀x G(x)"],
+      tailleMax: 2,
+      consigne: "Le séquent de la section sur les petits domaines : un élément ne suffit pas.",
+    },
+    {
+      id: "s89",
+      niveau: 4,
+      notions: ["validite"],
+      type: "vraifaux",
+      affirmation: "La formule $∀x F(x) → F(a)$ est une tautologie.",
+      juste: false,
+      pourquoi: "Elle est **valide** (vraie dans toute structure) mais n'est pas une tautologie : « tautologie » désigne les formules vraies sur toutes les lignes d'une table de vérité, et la table ne voit que le conditionnel entre deux phrases sans lien, fausse sur la ligne (V, F).",
+    },
+    {
+      id: "s90",
+      niveau: 4,
+      notions: ["preuve-semantique", "validite"],
+      type: "qcm",
+      question: "Pour établir qu'un énoncé n'est pas satisfiable, que faut-il montrer ?",
+      options: [
+        { t: "Qu'aucune structure ne le rend vrai : il faut raisonner sur toutes les structures.", juste: true, pourquoi: "Un seul modèle suffit à prouver la satisfiabilité ; pour la prouver impossible, il faut les examiner toutes (ou raisonner sur une structure quelconque)." },
+        { t: "Qu'il est faux dans une structure.", pourquoi: "Cela montre qu'il n'est pas valide, non qu'il est insatisfiable." },
+        { t: "Qu'il est faux dans quelques petites structures.", pourquoi: "Aucun nombre fini de structures ne suffit : il peut avoir un modèle plus grand." },
+        { t: "Qu'il est contingent.", pourquoi: "Contingent veut dire satisfiable mais non valide : le contraire de ce qu'on veut établir." },
+      ],
+    },
+    {
+      id: "s91",
+      niveau: 4,
+      notions: ["nom-nouveau", "satisfaction"],
+      type: "qcm",
+      question: "Dans le domaine {1, 2, 3, 4, 5} avec $R(x, y)$ pour « x < y », pourquoi $∀x ∃y R(x, y)$ est-elle fausse selon la méthode du nom nouveau ?",
+      options: [
+        { t: "Parce que pour un nom nouveau $d$ désignant 5, aucun nom nouveau $e$ ne rend $R(d, e)$ vraie : $∃y R(d, y)$ est fausse dans l'interprétation étendue.", juste: true, pourquoi: "Un seul choix de $d$ qui échoue suffit pour rendre fausse la quantification universelle." },
+        { t: "Parce que pour un nom nouveau $c$ désignant 1, $∃y R(c, y)$ est fausse.", pourquoi: "Pour 1, tout 2, 3, 4 ou 5 convient : $∃y R(c, y)$ y est vraie." },
+        { t: "Parce que le domaine est fini.", pourquoi: "Le caractère fini n'est pas la raison : sur les entiers naturels, la même formule est vraie." },
+        { t: "Parce qu'il faudrait un nom nouveau pour chaque élément à la fois.", pourquoi: "Le nom nouveau est introduit un élément à la fois, tour à tour, comme on essaie une valeur de variable après l'autre." },
       ],
     },
     {

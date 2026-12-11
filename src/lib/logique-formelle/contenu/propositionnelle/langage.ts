@@ -21,6 +21,16 @@ export const langage: Chapitre = {
     { id: "polonaise-inverse", nom: "Notation polonaise inverse" },
     { id: "lire-connecteurs", nom: "Lire les huit connecteurs en français" },
     { id: "signes-ensembles", nom: "Signes d'ensembles : { }, ∅, ∈, ⊆, ∪" },
+    { id: "assertion", nom: "Bien formée, vraie, fausse ; proposition et assertion ; « p » contre « p est vraie »" },
+    { id: "noms-propositions", nom: "Noms et propositions ; langage et discours mathématique" },
+    { id: "decoupage", nom: "Finesse du découpage, atomes entre guillemets, substrat" },
+    { id: "lettres", nom: "Lettres grecques et conventions de lettres" },
+    { id: "portee", nom: "Portée d'un connecteur" },
+    { id: "conventions", nom: "Conventions de parenthésage d'un manuel à l'autre ; syntaxe abstraite et concrète" },
+    { id: "substitution", nom: "Substitution propositionnelle" },
+    { id: "grammaire", nom: "Grammaire des formules, mots, alphabet fini" },
+    { id: "niveaux", nom: "Niveaux de formules, hauteur, dénombrabilité" },
+    { id: "arbre-graphe", nom: "Arbre ou graphe : le partage des sous-formules" },
   ],
   sections: [
     {
@@ -32,11 +42,59 @@ export const langage: Chapitre = {
           t: "La logique propositionnelle se donne un petit langage artificiel, sans ambiguïté, dans lequel on écrit des **formules**. Une formule se construit comme un jeu de briques : des briques de base, les propositions atomiques, et de la colle, les connecteurs (non, et, ou, si… alors…). Avant de coller quoi que ce soit, il faut savoir ce qu'est une brique.",
         },
         {
+          b: "rem",
+          t: "Selon les manuels, cette logique porte plusieurs noms : logique **propositionnelle**, logique des **énoncés** ou **sentencielle** (de l'anglais *sentential*, « des phrases »), calcul des propositions, ou encore logique **vérifonctionnelle**, parce que la valeur d'une phrase composée n'y dépend que des valeurs de ses parties (le chapitre « Les connecteurs, un par un » précise ce mot). Elle s'oppose à la logique des prédicats, qu'on appelle aussi logique quantifiée ou logique du premier ordre.",
+        },
+        {
+          b: "h",
+          t: "Qu'est-ce qui peut être une brique ?",
+        },
+        {
+          b: "def",
+          titre: "bien formée, vraie, fausse",
+          t: [
+            "Pour qu'une expression soit vraie ou fausse, il faut deux choses : qu'elle soit **bien construite** (sa syntaxe respecte les règles de la langue) et qu'elle ait un **sens** qui décide de sa vérité. « Le Soleil est carré » est bien construite et fausse ; « la Terre est ronde » est bien construite et (à peu près) vraie ; « 1 = 2 + » est mal construite : elle n'est ni vraie ni fausse, elle ne dit rien.",
+            "Certains auteurs appellent **assertion** une telle phrase bien construite à laquelle on peut attribuer une valeur de vérité ; d'autres réservent le mot au couple formé d'une proposition et de sa valeur : « 3 > 5 » est une proposition, « 3 > 5, et c'est faux » une assertion. Le mot n'a pas partout le même sens et on peut s'en passer : ici, on dit **proposition**, et l'on suppose, comme la logique classique, que chacune est vraie ou fausse (voir le chapitre « Raisonner, argumenter, valider »). Un énoncé qui contient une variable non fixée (« n est pair ») n'est ni vrai ni faux tant qu'on n'a pas choisi la valeur de n : on l'appelle parfois **fonction propositionnelle**, et c'est la logique des prédicats qui le traite.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "« $p$ » n'est pas « $p$ est vraie »",
+          t: [
+            "Écrire $p ∧ q$, ce n'est pas affirmer que $p$ et $q$ sont vraies : c'est écrire une proposition, qui peut être fausse. On ne dit pas que $p$ et $q$ « doivent » être vraies ; on dit que $p ∧ q$ est vraie dans les seuls cas où $p$ et $q$ le sont toutes les deux. La condition porte sur la valeur de la proposition composée, jamais sur celle de ses constituants.",
+            "De même, $¬p$ n'est pas l'expression « $p$ est fausse » : c'est une proposition, vraie quand $p$ est fausse et fausse quand $p$ est vraie, que l'on peut donc nier à son tour. Enfin, en probabilités, on parle d'**événements**, qui sont des parties d'un univers : « A et B » est l'événement A ∩ B, « A ou B » l'événement A ∪ B ; un événement se réalise ou non, alors qu'une proposition est vraie ou fausse. Les deux langages se ressemblent, mais ils ne parlent pas des mêmes objets.",
+          ],
+        },
+        {
+          b: "def",
+          titre: "noms et propositions",
+          t: [
+            "Dans le langage des mathématiques, et déjà dans la langue de tous les jours, les expressions sont de deux espèces. Les **noms** (on dit aussi *termes*) désignent des objets : « 3 », « n + 1 », « la somme des entiers de 1 à 10 », « l'ensemble des entiers pairs ». Les **propositions** affirment quelque chose à propos d'objets : « n est pair », « 3 < 5 », « x est un réel ».",
+            "On peut se demander si une proposition est vraie, et elle a une négation ; un nom n'est ni vrai ni faux, il désigne. Une proposition qui contient une variable non fixée (« n est pair ») est dite **ouverte**. Chaque signe ne s'emploie qu'avec la bonne catégorie : « ⇒ » relie deux propositions, jamais un nombre et une proposition, si bien que « 3 + × 5 » et « x ⇒ 2 » ne sont ni un nom ni une proposition : elles sont mal formées.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "ne cherche pas un verbe",
+          t: "Le verbe n'est pas un critère fiable. « n est premier » s'abrège en « n premier », qui est une proposition sans verbe écrit ; et l'ensemble des x tels que x² = 1 contient un « égale » alors que c'est un nom (il désigne l'ensemble {−1, 1}). Le bon critère est la **fonction** de l'expression : si elle affirme quelque chose d'un objet, de sorte qu'on peut demander si c'est vrai, c'est une proposition ; si elle désigne un objet, c'est un nom.",
+        },
+        {
+          b: "rem",
+          t: [
+            "Une proposition parle des objets, jamais de celui qui parle ni du texte. « Soit x un réel positif » (je prends un réel positif et je l'appelle x), « on suppose que n est pair », « je pense que n est pair », « il suffit de montrer que… », « le théorème 3.5.2 est évident » appartiennent au **discours** qui accompagne le langage mathématique, non au langage lui-même : on ne peut ni les déclarer vraies ou fausses ni former leur négation.",
+            "La langue naturelle a, elle aussi, ses règles de syntaxe ; les mathématiciens ne les respectent pas toujours, ni celles de leur propre langage, par des abus de notation : écrire « x ∈ ℝ, x² ⩾ 0 » sans connecteur, ou « f(x) = x² est une fonction » alors que f(x) est une valeur, non une fonction. Entre gens qui savent ce qu'ils veulent dire, ces écarts passent ; un langage formel, lui, ne les tolère pas, et c'est tout son intérêt.",
+          ],
+        },
+        {
+          b: "h",
+          t: "Les briques de base",
+        },
+        {
           b: "def",
           titre: "proposition atomique",
           t: [
             "Une **proposition atomique** est un énoncé que la logique propositionnelle ne décompose pas : on ne le découpe pas en énoncés plus petits reliés par un mot logique.",
-            "« Il pleut », « Zayd est médecin », « 7 est un nombre premier » sont atomiques. « Il pleut et il fait froid » est **composée** : elle relie deux atomiques par « et ».",
+            "« Il pleut », « Zayd est médecin », « 7 est un nombre premier » sont atomiques. « Il pleut et il fait froid » est **composée** : elle relie deux atomiques par « et ». Certains manuels disent **phrase moléculaire** pour une phrase composée : comme les atomes dans une molécule, les phrases atomiques y gardent leur identité, ce qui rend visible la structure logique. Ici, on dit formule atomique et formule composée.",
           ],
         },
         {
@@ -50,6 +108,27 @@ export const langage: Chapitre = {
         {
           b: "p",
           t: "Le découpage dépend de ce qu'on veut voir. Pour la logique propositionnelle, « Tous les hommes sont mortels » est un bloc : on ne regarde pas à l'intérieur. C'est une limite assumée, que la logique des prédicats lèvera plus tard ; ici, on s'intéresse seulement aux liens entre phrases entières.",
+        },
+        {
+          b: "ex",
+          titre: "le découpage décide de ce qu'on peut déduire",
+          t: [
+            "Premier choix : on pose $r$ = « la climatisation est branchée et il fait frais », une seule lettre. De $r$ seul, rien ne se déduit sur « la climatisation est branchée » : c'est une autre phrase, donc une autre lettre, indépendante de $r$. Second choix : $p$ = « la climatisation est branchée » et $q$ = « il fait frais » ; la phrase s'écrit $p ∧ q$, et l'on en déduit $p$ aussi bien que $q$ (c'est l'élimination de la conjonction, vue à la déduction naturelle).",
+            "Moralité : la finesse du découpage décide de ce qui est déductible. C'est à celui qui formalise de choisir le découpage qui rend le raisonnement visible.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "mettre les atomes entre guillemets",
+          t: [
+            "Pour ne pas se tromper de frontière entre l'atome et le connecteur, écris la phrase en mettant les atomes entre guillemets et les mots logiques dehors. « Le tableau n'est pas propre » devient non(« le tableau est propre »), et non un atome « le tableau n'est pas propre » qui aurait avalé sa négation ; « si le tableau est propre, alors je n'ai pas écrit dessus » devient si « le tableau est propre » alors non(« j'ai écrit sur le tableau »).",
+            "Tout ce qui est entre guillemets est opaque pour le calcul, tout ce qui est dehors est connecteur. Il ne reste qu'à remplacer chaque phrase guillemetée par sa lettre : $¬p$, puis $p → ¬q$.",
+          ],
+        },
+        {
+          b: "def",
+          titre: "substrat",
+          t: "Le **substrat** d'un langage propositionnel est le langage dans lequel s'expriment ses propositions atomiques : le français, ou un langage plus codifié, comme des formules d'arithmétique (« 7 est premier »). Le calcul propositionnel ne regarde jamais à l'intérieur du substrat : il ne connaît que les briques et les règles qui les assemblent. Remplacer le substrat n'altère donc pas le calcul.",
         },
         {
           b: "def",
@@ -72,7 +151,7 @@ export const langage: Chapitre = {
         {
           b: "def",
           titre: "constantes $⊤$ et $⊥$",
-          t: "Le langage comporte deux formules atomiques particulières : $⊤$ (« le vrai »), toujours vraie, et $⊥$ (« le faux » ou « l'absurde »), toujours fausse. Ce ne sont pas des variables : aucune valuation ne peut changer leur valeur. Elles sont des formules ; V et F, eux, sont des valeurs de vérité.",
+          t: "Le langage comporte deux formules atomiques particulières : $⊤$ (« le vrai »), toujours vraie, et $⊥$ (« le faux » ou « l'absurde »), toujours fausse. Ce ne sont pas des variables : aucune valuation ne peut changer leur valeur. Elles sont des formules ; V et F, eux, sont des valeurs de vérité. On lit $⊤$ « top » (ou « vrai », « la tautologie »), la lettre rappelant le T de l'anglais *True*, et $⊥$, son symbole renversé, « bottom » (ou « faux », « absurde »). On en tire les écritures $p ∨ ¬p ≡ ⊤$ et $p ∧ ¬p ≡ ⊥$.",
         },
         {
           b: "def",
@@ -90,11 +169,38 @@ export const langage: Chapitre = {
           ],
         },
         {
+          b: "p",
+          t: "Les lettres grecques reviennent partout en logique. Voici les usages les plus courants ; ils varient un peu d'un auteur à l'autre, mais une lettre grecque désigne presque toujours un objet du métalangage, non un symbole du langage.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "$φ$, $ψ$, $χ$ (phi, psi, khi)", t: "Des formules quelconques (métavariables). Certains auteurs écrivent ϕ au lieu de φ : c'est la même lettre." },
+            { titre: "$Γ$, $Δ$, $Σ$ (gamma, delta, sigma majuscules)", t: "Des **ensembles** de formules : prémisses, théories, bases de connaissances. Convention fréquente : minuscules (φ, ψ, α, β, γ) pour les formules, majuscules (Γ, Δ, Φ, Ψ) pour les ensembles. Ne traite donc pas Δ comme une formule : « Δ ∧ p » ne veut rien dire." },
+            { titre: "α, β (alpha, bêta)", t: "Selon les auteurs, des formules quelconques ou des atomes : regarde la préface du livre." },
+            { titre: "σ, θ, τ (sigma, thêta, tau)", t: "Une substitution (σ, θ) ; au premier ordre, un terme ou une signature (τ, σ)." },
+            { titre: "ν, μ (nu, mu)", t: "Une valuation, parfois une mesure ou un point fixe, selon le contexte. Ne confonds pas ν avec la lettre v." },
+            { titre: "ε, δ (epsilon, delta)", t: "Des quantités positives arbitrairement petites, en analyse (énoncés de limites). Dans « pour tout ε > 0 », ε n'est pas une formule." },
+            { titre: "λ, ω (lambda, oméga)", t: "λ : l'abstraction du lambda-calcul ; ω : le premier ordinal infini (l'ensemble des entiers vu comme ordinal). Ne confonds pas ω avec la lettre w." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "lire les lettres",
+          t: "Deux signes qui se ressemblent peuvent être des objets différents : a (latin) et α (grec) ; a et A (la majuscule désigne souvent un ensemble ou un prédicat quand la minuscule désigne un élément) ; A, 𝔸 (gras ajouré) et 𝒜 (cursive) ; xₙ (indice) et xⁿ (exposant). Les confusions les plus fréquentes : v et ν, w et ω, ε et ∈, mais aussi ∨ (le connecteur « ou ») et la lettre v, ∧ (« et ») et la majuscule Λ. Apprends le nom de chaque signe, y compris ceux des symboles spécifiques (<, +, Σ, ⇒, cos), pour savoir les lire et pour ne pas dire « delta » en voyant λ. Au tableau, trace ces lettres avec soin et ne change pas de police en cours de preuve.",
+        },
+        {
+          b: "piege",
+          titre: "quelles lettres pour les phrases ?",
+          t: "Chez certains auteurs, les capitales A, B, C sont les phrases du langage, et les minuscules p, q, r des variables du métalangage, qui représentent une phrase quelconque (comme x et y représentent des nombres quelconques en arithmétique) : « p ∧ q » y est un schéma, non une phrase. D'autres nomment les propositions par des majuscules (A, B, P, Q) et réservent les minuscules aux variables d'objets (n, x, y) ; P(n) note alors une proposition qui parle de n, sans la détailler. Ici, $p$, $q$, $r$ (et $P$, $Q$, $R$) sont des lettres du langage et $φ$, $ψ$, $χ$ des lettres du métalangage. Dans tous les cas, ne confonds pas la lettre-phrase, qui a une valeur de vérité, avec la variable de schéma, qui représente une phrase.",
+        },
+        {
           b: "retenir",
           t: [
             "Une proposition atomique est un énoncé qu'on ne découpe pas ; une variable en tient la place ; un dictionnaire dit laquelle.",
             "Même phrase, même lettre ; phrases différentes, lettres différentes.",
             "$⊤$ et $⊥$ sont des formules constantes ; $φ$, $ψ$, $χ$ sont des lettres du métalangage, pas du langage.",
+            "Une proposition parle des objets, jamais de celui qui parle ; une expression mal formée n'est ni vraie ni fausse ; $p ∧ q$ peut être fausse.",
           ],
         },
       ],
@@ -106,7 +212,7 @@ export const langage: Chapitre = {
         {
           b: "def",
           titre: "alphabet",
-          t: "L'**alphabet** du langage est l'ensemble des symboles qu'on a le droit d'écrire. Une suite finie de symboles de l'alphabet s'appelle un **mot** ; toute formule est un mot, mais presque aucun mot n'est une formule.",
+          t: "L'**alphabet** du langage est l'ensemble des symboles qu'on a le droit d'écrire. Une suite finie de symboles de l'alphabet s'appelle un **mot** (répétitions permises, y compris les suites absurdes comme « )(p ¬ ↔ »). L'ensemble de tous les mots sur un alphabet V se note V⋆ (« V étoile », l'étoile de Kleene). Toute formule est un mot, mais presque aucun mot n'est une formule : l'ensemble des formules est une partie propre de V⋆, et décrire la syntaxe, c'est donner un critère fini qui sépare les formules du reste de V⋆.",
         },
         {
           b: "cartes",
@@ -175,6 +281,16 @@ export const langage: Chapitre = {
         },
         {
           b: "ex",
+          titre: "la même idée avec les ancêtres",
+          t: "Pour définir « ancêtre de moi » : (base) mes parents sont mes ancêtres ; (récurrence) les parents d'un de mes ancêtres sont des ancêtres ; (clôture) rien d'autre. Pour tester si quelqu'un est mon ancêtre, on remonte de parent en parent jusqu'à mes parents. De même, pour tester si une suite de signes est une formule, on la décompose jusqu'aux lettres.",
+        },
+        {
+          b: "rem",
+          titre: "décrire une langue infinie",
+          t: "Une langue infinie ne se décrit pas par une liste de ses phrases. Décrire une langue, c'est donner une procédure qui trie les phrases des non-phrases, comme décrire Paris, c'est donner de quoi la distinguer de toute autre ville. Ici, on le fait par une définition inductive : quelques formules de base, quelques règles de construction et la clause de clôture engendrent, avec des moyens finis, une infinité de formules. Le langage propositionnel est ainsi cartographié entièrement ; le français ne l'est que par morceaux, ce qui fait du propositionnel un modèle réduit de ce que serait la description d'une langue naturelle.",
+        },
+        {
+          b: "ex",
           titre: "une suite de formation",
           t: [
             "Pour montrer que $(p ∧ q) → ¬r$ est une formule, on la construit pas à pas : $p$, $q$, $r$ (clause 1) ; $p ∧ q$ (clause 3) ; $¬r$ (clause 2) ; enfin $(p ∧ q) → ¬r$ (clause 3). Chaque étape utilise seulement ce qui précède.",
@@ -189,12 +305,25 @@ export const langage: Chapitre = {
           ],
         },
         {
+          b: "def",
+          titre: "mot entouré",
+          t: "Un mot est **entouré** (ou *borné*) quand il commence par une parenthèse ouvrante et finit par la parenthèse fermante qui lui correspond. C'est une condition nécessaire pour qu'un mot soit une formule de la forme (φ ∗ ψ), mais elle n'est pas suffisante : « (p ∧ q) » est entouré et c'est une formule ; « (∧ ¬) » et « (¬(→)) » sont entourés sans en être, puisque l'intérieur est mal construit.",
+        },
+        {
           b: "rem",
           t: "À la rigueur de la définition, chaque connecteur binaire s'accompagne de parenthèses : on écrit $(p ∧ q) ∨ r$ et non $p ∧ q ∨ r$, et même $((p ∧ q) ∨ r)$ avec la parenthèse extérieure. C'est l'**écriture stricte**. Pour la lisibilité, on l'abrège par des conventions de priorité (section suivante) ; l'espace accepte l'écriture abrégée, et elle représente toujours une et une seule formule stricte.",
         },
         {
           b: "rem",
-          t: "Il y a une infinité de formules, même avec une seule variable : $p$, $¬p$, $¬¬p$, $p ∧ p$, $p ∧ ¬p$… Chacune est finie. L'ensemble des formules est infini, mais dénombrable. Le langage étudié ici garde tous les connecteurs comme primitifs ; d'autres manuels n'en gardent que deux ($¬$ et $→$, par exemple) et définissent les autres comme abréviations. On y reviendra à propos des systèmes complets de connecteurs.",
+          t: "Il y a une infinité de formules, même avec une seule variable : $p$, $¬p$, $¬¬p$, $p ∧ p$, $p ∧ ¬p$… Chacune est finie : il n'y a pas de « plus longue formule », puisqu'on peut toujours en allonger une, mais aucune n'est infiniment longue. Qu'un lecteur se perde dans une phrase de plusieurs pages relève de la psychologie, non de la définition : décrire un langage comme objet abstrait et étudier son usage mental sont deux tâches distinctes, et le logicien fait la première. L'ensemble des formules est infini, mais dénombrable (on le démontre dans la section « Grammaire, niveaux et dénombrabilité »). Le langage étudié ici garde tous les connecteurs comme primitifs ; d'autres manuels n'en gardent que deux ($¬$ et $→$, par exemple) et définissent les autres comme abréviations. On y reviendra à propos des systèmes complets de connecteurs.",
+        },
+        {
+          b: "histoire",
+          titre: "des phrases aux symboles",
+          t: [
+            "Pendant des siècles, les mathématiques se sont écrites sans symboles. Chez al-Khwārizmī (IXᵉ siècle), une équation s'énonce en phrases : « un carré et dix racines égalent trente-neuf dirhams », ce que nous écrivons x² + 10x = 39. Les textes sont longs, et rien n'y doit être sous-entendu.",
+            "Le symbolisme algébrique naît avec François Viète (XVIᵉ siècle), qui note par des lettres les inconnues et les données, et se généralise avec Descartes (XVIIᵉ siècle) ; quelques algébristes avaient déjà employé des abréviations symboliques, comme al-Qalaṣādī (XVᵉ siècle). Les symboles font gagner de la place, du temps et de la puissance de calcul, mais ne changent pas le contenu : on pourrait, en théorie, s'en passer. Ils condensent la langue.",
+          ],
         },
         {
           b: "retenir",
@@ -259,6 +388,18 @@ export const langage: Chapitre = {
         },
         {
           b: "def",
+          titre: "portée d'un connecteur",
+          t: [
+            "La **portée** d'un connecteur dans une formule est la sous-formule dont il est le connecteur principal. Dans $p ∧ (¬(q ∧ r) ↔ s)$, la portée du premier $∧$ est la formule entière ; celle de $↔$ est $¬(q ∧ r) ↔ s$ ; celle de $¬$ est $¬(q ∧ r)$ ; celle du second $∧$ est $q ∧ r$. Un connecteur est **dans la portée** d'un autre quand il figure dans sa sous-formule.",
+            "Pour lire la portée d'un $¬$, regarde ce qui le suit immédiatement. Si c'est une lettre ou une autre négation, le $¬$ ne porte que sur elle ; si c'est une parenthèse ouvrante, il porte sur tout le contenu de la parenthèse, jusqu'à la parenthèse fermante qui lui correspond.",
+          ],
+        },
+        {
+          b: "ex",
+          t: "Dans $¬(p ∧ q) ∧ r$, le $¬$ porte sur $p ∧ q$ seulement : $r$ reste hors de sa portée et la formule est une conjonction. Dans $¬((p ∧ q) ∧ r)$, il porte sur toute la conjonction, et la formule est une négation. Dans $p ∧ (q ∧ ¬r)$, il ne porte que sur $r$.",
+        },
+        {
+          b: "def",
           titre: "arbre d'une formule",
           t: "L'**arbre** d'une formule la dessine comme elle est construite : sa **racine** est le connecteur principal ; chaque connecteur est un nœud qui a un fils (pour $¬$) ou deux fils (pour un connecteur binaire), qui sont ses sous-formules immédiates ; les **feuilles** sont les atomes. Chaque nœud est l'occurrence d'une sous-formule, avec tout ce qui pend en dessous.",
         },
@@ -277,6 +418,23 @@ export const langage: Chapitre = {
           t: "Et celui de $¬(p ∧ q) ↔ (¬p ∨ ¬q)$, où la racine est un biconditionnel entre deux sous-arbres de formes différentes :",
         },
         { b: "arbre", f: "¬(p ∧ q) ↔ (¬p ∨ ¬q)" },
+        {
+          b: "h",
+          t: "Arbre ou graphe ?",
+        },
+        {
+          b: "p",
+          t: "L'arbre répète une sous-formule chaque fois qu'elle apparaît. Voici celui de la loi de Peirce, $((p → q) → p) → p$ : $p$ s'y trouve trois fois et $q$ une fois, soit quatre feuilles.",
+        },
+        { b: "arbre", f: "((p → q) → p) → p" },
+        {
+          b: "p",
+          t: "En informatique, on ne stocke pas toujours une formule sous forme d'arbre, mais sous forme de **graphe orienté sans cycle** où deux occurrences d'une même sous-formule ne sont qu'un seul sommet ; les sommets s'appellent alors des portes, comme dans les circuits du chapitre « Fonctions de vérité, connecteurs et circuits ». Le graphe de la loi de Peirce n'a que deux feuilles, $p$ et $q$ ; l'induction structurelle y marche comme sur un arbre, un sommet dépendant de ses fils. C'est la même formule dans deux mémoires différentes.",
+        },
+        {
+          b: "p",
+          t: "Le gain peut être énorme. Pose φ₀ = $p$ et φₙ₊₁ = $(φₙ ↔ q) ∨ (φₙ ∧ r)$ : φₙ figure deux fois dans φₙ₊₁, si bien que l'arbre de φₙ a 3 × 2ⁿ − 2 feuilles, alors que le graphe n'ajoute que trois portes par étape ($↔$, $∧$, $∨$). On ne perd rien pour autant côté satisfiabilité : en nommant chaque porte par une lettre nouvelle, on obtient une formule de taille linéaire, *équisatisfiable* à la première (non équivalente : elle a d'autres lettres). C'est la transformation de Tseitin du chapitre « Formes normales ».",
+        },
         {
           b: "retenir",
           t: [
@@ -352,6 +510,24 @@ export const langage: Chapitre = {
           b: "piege",
           titre: "d'un manuel à l'autre",
           t: "Ces conventions sont les plus répandues, mais pas universelles : certains manuels mettent $∧$ et $∨$ au même niveau et exigent des parenthèses, d'autres lisent $→$ de gauche à droite, et les *Principia Mathematica* de Whitehead et Russell remplaçaient les parenthèses par des points. Un exercice venu d'ailleurs peut donc se lire autrement. Dans tout cet espace, ce sont les règles de cette section qui valent ; en cas de doute, ajoute des parenthèses : elles sont toujours permises.",
+        },
+        {
+          b: "rem",
+          titre: "la convention stricte et la convention à priorités",
+          t: [
+            "Dans la convention **stricte** (celle de certains manuels, comme *forall x*), aucun connecteur binaire n'a priorité sur un autre : tout se parenthèse, et seul $¬$ lie sans parenthèses, sur ce qui le suit immédiatement. « p ∨ q ∧ r » n'y est pas une formule ; il faut écrire $(p ∨ q) ∧ r$ ou $p ∨ (q ∧ r)$, qui n'ont pas le même sens : avec $p$ vrai, $q$ et $r$ faux, la première est fausse et la seconde vraie. Dans la convention de cet espace, $∧$ lie plus fort que $∨$ et $p ∨ q ∧ r$ se lit $p ∨ (q ∧ r)$. Les deux conventions décrivent les mêmes formules : elles ne diffèrent que par l'économie de parenthèses. Quand tu lis un manuel, repère la convention de l'auteur (à l'examen, suis celle du cours) ; quand tu écris, parenthèse.",
+            "Une autre convention, fréquente en informatique, lit ¬ avant ∧, ∧ avant ∨, ∨ avant { ⇒, ⇔ }, avec ⇒ et ⇔ au même niveau ; ∧, ∨ et ⇔ s'y associent à gauche et ⇒ à droite, si bien que « a ⇔ b ⇔ c » s'y lit « (a ⇔ b) ⇔ c ». Cet espace refuse d'enchaîner deux $↔$, pour ne pas laisser croire que « p ↔ q ↔ r » dit que les trois lettres ont la même valeur : $(p ↔ q) ↔ r$ est vraie pour $p$, $q$, $r$ tous vrais, mais aussi pour $p$ vrai et $q$, $r$ faux, et fausse pour $p$, $q$, $r$ tous faux.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "un test pour repérer une écriture ambiguë",
+          t: "Sans convention de priorité, une écriture est ambiguë quand une même sous-formule est prise entre deux connecteurs qui se la disputent. Dans « p → q ∧ r », la lettre $q$ est reliée à $p$ par $→$ et à $r$ par $∧$ : deux lectures sont possibles. On tranche par des parenthèses : $(p → q) ∧ r$ (une conjonction dont le premier membre est une implication) ou $p → (q ∧ r)$ (une implication dont le conséquent est une conjonction). Elles diffèrent : avec $p$, $q$, $r$ tous faux, la première est fausse (car $r$ l'est) et la seconde vraie. Avec les priorités de cet espace, « p → q ∧ r » se lit sans ambiguïté $p → (q ∧ r)$ ; le test sert à comprendre pourquoi les parenthèses sont nécessaires quand aucune convention ne tranche.",
+        },
+        {
+          b: "rem",
+          titre: "syntaxe abstraite et syntaxe concrète",
+          t: "Les informaticiens distinguent deux niveaux. La **syntaxe abstraite** est la formule comme arbre, sans parenthèses : chaque nœud est un connecteur, chaque feuille une variable ou une constante. La **syntaxe concrète** est la suite de symboles écrite sur une ligne, avec parenthèses et règles de priorité, qu'on lit pour retrouver l'arbre. Deux écritures concrètes différentes, avec ou sans parenthèses superflues (comme $(p ∧ q) ∨ r$ et $p ∧ q ∨ r$), peuvent désigner le même arbre ; la lecture unique garantit qu'un texte bien formé donne un seul arbre. L'écriture stricte et l'écriture abrégée de cet espace sont deux syntaxes concrètes d'une même syntaxe abstraite.",
         },
         {
           b: "retenir",
@@ -466,6 +642,29 @@ export const langage: Chapitre = {
           ],
         },
         {
+          b: "def",
+          titre: "formules sur un ensemble de variables",
+          t: "Si X est un ensemble de variables, on note Prop(X) l'ensemble des formules dont toutes les variables sont dans X. Prop({p, q}) contient $p ∧ q$, $¬p → q$ et $p ∨ ¬p$, mais pas $p ∧ r$. Cet ensemble est infini dès que X n'est pas vide (et même vide, avec $⊤$ et $⊥$), alors qu'il n'y a que 2^(2ⁿ) fonctions de vérité à n variables (voir le chapitre « Tables de vérité et valuations ») : une infinité de formules pour chaque fonction.",
+        },
+        {
+          b: "def",
+          titre: "substitution",
+          t: [
+            "Une **substitution** associe une formule à chacune d'un nombre fini de lettres et laisse les autres inchangées ; on la note [ψ₁/p₁, …, ψₙ/pₙ] (ψᵢ à la place de pᵢ). L'appliquer à une formule φ, c'est remplacer partout et **en même temps** chaque pᵢ par ψᵢ ; on écrit le résultat φ[ψ₁/p₁, …, ψₙ/pₙ], ou φσ. Formellement, par récursion : pσ = σ(p) pour une lettre p, ⊤σ = ⊤, ⊥σ = ⊥, (¬φ)σ = ¬(φσ), (φ ∗ ψ)σ = (φσ) ∗ (ψσ).",
+            "« En même temps » veut dire qu'on ne substitue pas de nouveau dans le résultat : [q/p, p/q] échange $p$ et $q$ dans $p → q$ pour donner $q → p$, et non $q → q$. De même, [¬q/p] appliquée à $p ∨ (p → r)$ donne $¬q ∨ (¬q → r)$.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "substituer une lettre n'est pas remplacer une sous-formule",
+          t: "La substitution remplace **toutes** les occurrences d'une **lettre** par une formule ; elle transforme une formule en un cas particulier d'elle-même (une instance). Remplacer une sous-formule quelconque par une formule équivalente est une autre opération, avec d'autres garanties : voir, au chapitre « Conséquence et équivalence », la section « Remplacer, enchaîner, démontrer sans table ». Le chapitre « Les systèmes axiomatiques » insiste sur le caractère uniforme de la substitution.",
+        },
+        {
+          b: "rem",
+          titre: "récursion structurelle et homomorphisme",
+          t: "Toutes ces définitions (degré, hauteur, variables, sous-formules, substitution, et bientôt la valeur sous une valuation ou la traduction en notation polonaise) ont la même forme : une clause par type de formule (atome, négation, connecteur binaire), qui calcule le résultat pour une formule à partir des résultats pour ses sous-formules immédiates. On parle de définition par **récursion structurelle**, ou d'**homomorphisme** : la fonction respecte la structure. En programmation, c'est le patron *visiteur* des langages à objets, ou la fonction *fold* (« réduire ») des langages fonctionnels. Le théorème de lecture unique garantit qu'une telle définition est sans ambiguïté.",
+        },
+        {
           b: "thm",
           nom: "Compter les parenthèses",
           t: "Dans l'écriture stricte, une formule qui contient b occurrences de connecteurs binaires a exactement b parenthèses ouvrantes et b fermantes, soit 2b parenthèses en tout.",
@@ -534,6 +733,80 @@ export const langage: Chapitre = {
       ],
     },
     {
+      id: "niveaux",
+      titre: "Grammaire, niveaux et dénombrabilité",
+      blocs: [
+        {
+          b: "p",
+          t: "Cette section regarde la définition des formules sous trois autres éclairages : la grammaire, les niveaux, le dénombrement. La suite du cours n'en dépend presque pas ; tu peux la sauter à la première lecture et y revenir.",
+        },
+        {
+          b: "h",
+          t: "La définition en grammaire",
+        },
+        {
+          b: "def",
+          titre: "grammaire des formules",
+          t: [
+            "On écrit souvent la définition des formules sous la forme d'une **grammaire** (forme de Backus-Naur) : *F* ::= *p* | ⊤ | ⊥ | ¬*F* | (*F* ∧ *F*) | (*F* ∨ *F*) | …, où *p* parcourt les variables et où le trait vertical se lit « ou ». Cela se lit : une formule est une variable, ou une constante, ou la négation d'une formule, ou deux formules reliées par un connecteur binaire, entre parenthèses. C'est la définition inductive, en abrégé.",
+            "Une syntaxe minimale suffit : si l'on se donne un ensemble infini dénombrable P₀ de lettres, la grammaire *F* ::= *P* | ¬*F* | (*F* ∨ *F*), où *P* parcourt P₀, engendre le langage de $¬$ et $∨$ ; les autres connecteurs s'en déduisent (voir, au chapitre « Fonctions de vérité, connecteurs et circuits », les systèmes complets). Cette grammaire décrit des arbres plus que des mots, et l'infinité de P₀ garantit qu'on dispose toujours d'une lettre nouvelle.",
+          ],
+        },
+        {
+          b: "h",
+          t: "Un alphabet fini suffit",
+        },
+        {
+          b: "p",
+          t: "Les variables $p₁$, $p₂$… sont infiniment nombreuses : l'alphabet semble donc infini. On peut pourtant le garder fini. On ne retient qu'une lettre $p$ et un signe prime ′ ; la variable de rang n s'écrit $p$ suivie de n primes : p, p′, p″, p‴… Avec les connecteurs ¬, ∧, ∨, →, ↔ et les parenthèses, toute formule est alors un mot fini sur un alphabet de neuf signes : {p, ′, (, ), ¬, ∧, ∨, →, ↔}. On peut aussi écrire la lettre X suivie de l'indice en chiffres, X13 étant un mot de trois signes. En logique pure, ce choix est sans effet ; il devient nécessaire quand on mesure la longueur d'une formule (complexité du problème SAT, chapitre « Résolution et SAT »), car la variable de rang 1 000 s'écrit alors en mille primes, ou en quatre chiffres. Dans la pratique, on garde les notations lisibles $p₁$, $p₂$…",
+        },
+        {
+          b: "h",
+          t: "La définition par le bas : les niveaux",
+        },
+        {
+          b: "def",
+          titre: "niveaux de formules",
+          t: [
+            "Deux définitions équivalentes décrivent l'ensemble Form des formules. **Par le haut** : c'est le plus petit ensemble qui contient les atomes et qui est clos par $¬$ et par les connecteurs binaires. Elle caractérise l'ensemble par une propriété de clôture, mais ne dit pas ce qu'il contient.",
+            "**Par le bas** : on bâtit des niveaux. Form₀ est l'ensemble des atomes ; Formₙ₊₁ est Formₙ augmenté des négations ¬φ et des formules (φ ∗ ψ), pour tous φ, ψ de Formₙ et tout connecteur binaire ∗ ; Form est la réunion de tous les niveaux. La **hauteur** d'une formule est le plus petit n tel qu'elle appartienne à Formₙ : elle coïncide avec la hauteur définie plus haut (h(atome) = 0 ; h(¬φ) = 1 + h(φ) ; h((φ ∗ ψ)) = 1 + le plus grand de h(φ) et h(ψ)). Les deux définitions donnent le même ensemble ; la seconde sert aussi à raisonner par récurrence sur la hauteur.",
+          ],
+        },
+        {
+          b: "h",
+          t: "Combien de formules ?",
+        },
+        {
+          b: "def",
+          titre: "infini, dénombrable",
+          t: "Un ensemble est **infini** quand on peut mettre ses éléments en correspondance un à un avec une de ses parties strictes (c'est la définition de Dedekind). L'ensemble ℕ des entiers en est un : n ↦ 2n + 1 le met en correspondance avec les entiers impairs, qui en sont une partie stricte, et tout impair est atteint ; cela est impossible pour un ensemble fini. Un ensemble est **dénombrablement infini** (on dit souvent *dénombrable*) quand il est en bijection avec ℕ, c'est-à-dire quand on peut numéroter ses éléments 0, 1, 2… sans en oublier : ℕ, ℤ et ℚ le sont. Les réels forment au contraire un infini non dénombrable (argument diagonal de Cantor). L'infini n'est donc pas un « très grand nombre » : c'est un autre genre de taille.",
+        },
+        {
+          b: "thm",
+          nom: "Dénombrabilité des formules",
+          t: "Si l'ensemble des variables est fini ou dénombrable, l'ensemble Form des formules est dénombrable.",
+          preuve: [
+            "Chaque niveau Formₙ est fini ou dénombrable, par récurrence sur n. Form₀ l'est par hypothèse. Formₙ₊₁ est la réunion de Formₙ, de l'image de Formₙ par $¬$ et des images de Formₙ × Formₙ par chacun des connecteurs binaires : un nombre fini d'ensembles au plus dénombrables (un produit de deux ensembles dénombrables l'est).",
+            "Une réunion dénombrable d'ensembles au plus dénombrables est au plus dénombrable : Form l'est. Comme il contient $⊤$, $¬⊤$, $¬¬⊤$… il est infini, donc dénombrable.",
+            "Autre preuve : avec le codage par primes, une formule est un mot fini sur un alphabet fini, et l'ensemble des mots finis sur un alphabet fini se numérote (par longueur, puis dans l'ordre alphabétique).",
+          ],
+        },
+        {
+          b: "p",
+          t: "Toute la logique propositionnelle de ce cours a donc un langage dénombrable, hypothèse qui servira dans la démonstration de la compacité (voir le chapitre « La compacité » de la métathéorie). Remarque : avec un nombre fini de variables et de connecteurs, il y a seulement un nombre **fini** de formules à chaque niveau, donc de hauteur donnée ; c'est leur réunion qui est infinie.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Une grammaire (Backus-Naur) dit en une ligne ce que dit la définition inductive.",
+            "Un alphabet fini suffit : la variable de rang n s'écrit avec n primes.",
+            "Par le bas : Form₀ = les atomes, puis des niveaux successifs ; la hauteur est le niveau d'apparition.",
+            "L'ensemble des formules est dénombrable ; il y a un nombre fini de formules de chaque hauteur sur un nombre fini de variables.",
+          ],
+        },
+      ],
+    },
+    {
       id: "polonaise",
       titre: "Sans parenthèses : les notations polonaises",
       blocs: [
@@ -572,6 +845,14 @@ export const langage: Chapitre = {
         {
           b: "p",
           t: "Le même raisonnement que pour le lemme de l'équilibre montre que cette notation a aussi la **lecture unique**, sans aucune parenthèse : le premier symbole indique combien d'arguments suivent, et chaque argument s'arrête là où le décompte se ferme.",
+        },
+        {
+          b: "ex",
+          titre: "lire de gauche à droite, calculer de droite à gauche",
+          t: [
+            "Le premier symbole d'une formule polonaise est son connecteur principal. C'est ce qui distingue CNpq, qui est $¬p → q$ (le C vient avant), de NCpq, qui est $¬(p → q)$ (le N vient avant) : les deux mots n'ont pas la même table.",
+            "Pour **calculer** une valeur, on procède à l'inverse, de droite à gauche, avec une pile : on traite d'abord les lettres tout à droite, puis chaque connecteur combine les résultats de ses arguments, déjà obtenus. Pour NKpq avec $p$ = V et $q$ = F : on lit $q$ (F) puis $p$ (V), K donne V ∧ F = F, puis N donne V. Cet ordre d'évaluation est mécanique, et c'est pourquoi des variantes de la notation polonaise servent de structure interne à de nombreux langages de programmation.",
+          ],
         },
         {
           b: "def",
@@ -719,6 +1000,45 @@ export const langage: Chapitre = {
           pourquoi: "Le « ou » : vrai dès que l'un au moins est vrai."
         }
       ]
+    },
+    {
+      id: "n1",
+      niveau: 1,
+      notions: ["noms-propositions"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Lesquelles de ces expressions sont des propositions (et non des noms) ?",
+      options: [
+        { t: "« n est un multiple de 3 »", juste: true, pourquoi: "Elle affirme quelque chose d'un objet : on peut demander si c'est vrai (c'est une proposition ouverte, vraie ou fausse selon n)." },
+        { t: "« la somme des entiers de 1 à 10 »", pourquoi: "Elle ne dit rien : elle désigne un nombre, 55. C'est un nom." },
+        { t: "« 7 < 4 »", juste: true, pourquoi: "Elle est fausse, mais c'est bien une proposition : elle affirme quelque chose et a une valeur de vérité." },
+        { t: "« n premier »", juste: true, pourquoi: "Aucun verbe n'est écrit, mais elle affirme que n est premier : c'est une proposition. Le verbe n'est pas un critère." },
+      ],
+    },
+    {
+      id: "n2",
+      niveau: 1,
+      notions: ["assertion"],
+      type: "qcm",
+      question: "Laquelle de ces expressions n'est ni vraie ni fausse, parce qu'elle est mal construite ?",
+      options: [
+        { t: "« 1 = 2 + »", juste: true, pourquoi: "Il manque un second terme après le signe +, et l'égalité ne relie pas deux noms : l'expression est mal formée, donc sans valeur de vérité." },
+        { t: "« Le Soleil est carré. »", pourquoi: "Elle est bien construite et fausse : elle a une valeur de vérité." },
+        { t: "« 2 + 2 = 5 »", pourquoi: "Elle est bien construite et fausse." },
+        { t: "« La Terre est ronde. »", pourquoi: "Elle est bien construite et (à peu près) vraie." },
+      ],
+    },
+    {
+      id: "n3",
+      niveau: 1,
+      notions: ["lettres"],
+      type: "qcm",
+      question: "Dans l'énoncé du métalangage « Γ ⊨ φ », que désignent Γ et φ ?",
+      options: [
+        { t: "Γ est un ensemble de formules (les prémisses), φ une formule (la conclusion).", juste: true, pourquoi: "Convention usuelle : majuscule grecque pour un ensemble de formules, minuscule pour une formule." },
+        { t: "Γ et φ sont deux variables propositionnelles du langage.", pourquoi: "Les variables du langage sont $p$, $q$, $r$… ; les lettres grecques sont du métalangage." },
+        { t: "Γ est une formule et φ un ensemble de formules.", pourquoi: "C'est l'inverse de la convention : on réserve les majuscules aux ensembles." },
+      ],
     },
     {
       id: "a3",
@@ -925,6 +1245,155 @@ export const langage: Chapitre = {
       ]
     },
     {
+      id: "n4",
+      niveau: 2,
+      notions: ["noms-propositions"],
+      type: "qcm",
+      question: "Que dire de la phrase « Soit n un entier pair » ?",
+      options: [
+        { t: "Ce n'est ni vrai ni faux : c'est une phrase du discours, qui introduit n.", juste: true, pourquoi: "Elle équivaut à « je prends un entier pair et je l'appelle n » : un acte de communication, sans valeur de vérité et sans négation." },
+        { t: "C'est une proposition vraie.", pourquoi: "Elle n'affirme rien d'un objet déjà donné : elle introduit un objet." },
+        { t: "C'est une proposition fausse.", pourquoi: "Elle n'a pas de valeur de vérité, donc elle n'est pas fausse non plus." },
+      ],
+    },
+    {
+      id: "n5",
+      niveau: 2,
+      notions: ["noms-propositions"],
+      type: "vraifaux",
+      affirmation: "Pour savoir si une expression est une proposition, il suffit de chercher un verbe.",
+      juste: false,
+      pourquoi: "« n premier » est une proposition sans verbe écrit, et l'ensemble des x tels que x² = 1, qui contient un « égale », est un nom. Le critère est la fonction de l'expression : affirmer quelque chose d'un objet, ou le désigner.",
+    },
+    {
+      id: "n6",
+      niveau: 2,
+      notions: ["assertion"],
+      type: "vraifaux",
+      affirmation: "Écrire $p ∧ q$ revient à affirmer que $p$ et $q$ sont vraies.",
+      juste: false,
+      pourquoi: "$p ∧ q$ est une proposition : elle peut être fausse. On dit seulement qu'elle est vraie dans les cas où $p$ et $q$ le sont toutes deux.",
+    },
+    {
+      id: "n7",
+      niveau: 2,
+      notions: ["portee"],
+      type: "principal",
+      formule: "¬(p ∧ q) ∧ r",
+      explication: "Le $¬$ porte seulement sur $p ∧ q$ : $r$ reste hors de sa portée. La formule est une conjonction, dont le premier membre est $¬(p ∧ q)$.",
+    },
+    {
+      id: "n8",
+      niveau: 2,
+      notions: ["portee"],
+      type: "principal",
+      formule: "¬((p ∧ q) ∧ r)",
+      explication: "Le $¬$ est suivi d'une parenthèse : il porte sur toute la conjonction. La formule est une négation.",
+    },
+    {
+      id: "n9",
+      niveau: 2,
+      notions: ["lettres"],
+      type: "vraifaux",
+      affirmation: "Si Γ est un ensemble de formules, « Γ ∧ p » est une formule du langage.",
+      juste: false,
+      pourquoi: "Le connecteur $∧$ relie deux formules, non un ensemble de formules et une formule. De plus, Γ est une lettre du métalangage, pas un symbole du langage.",
+    },
+    {
+      id: "n10",
+      niveau: 2,
+      notions: ["decoupage"],
+      type: "qcm",
+      question: "On pose $r$ = « la climatisation est branchée et il fait frais », une seule lettre. Que peut-on déduire de $r$ sur « la climatisation est branchée » ?",
+      options: [
+        { t: "Rien : c'est une autre phrase, donc une autre lettre, indépendante de $r$.", juste: true, pourquoi: "Avec ce découpage, la logique propositionnelle ne voit pas le lien entre les deux phrases. Il faut découper en deux lettres $p$ et $q$ pour écrire $p ∧ q$ et en déduire $p$." },
+        { t: "Que « la climatisation est branchée » est vraie, puisque $r$ la contient.", pourquoi: "La lettre $r$ est un bloc : la logique propositionnelle ne regarde pas à l'intérieur." },
+        { t: "Que « la climatisation est branchée » est fausse.", pourquoi: "Rien ne permet de dire cela." },
+      ],
+    },
+    {
+      id: "n11",
+      niveau: 2,
+      notions: ["portee"],
+      type: "qcm",
+      question: "Quelle est la portée du connecteur $↔$ dans $p ∧ (¬(q ∧ r) ↔ s)$ ?",
+      options: [
+        { t: "$¬(q ∧ r) ↔ s$", juste: true, pourquoi: "La portée d'un connecteur est la sous-formule dont il est le connecteur principal : ici, ce qui est entre parenthèses." },
+        { t: "La formule entière.", pourquoi: "Le connecteur principal de la formule entière est le premier $∧$ ; sa portée est tout le mot." },
+        { t: "$q ∧ r$", pourquoi: "C'est la portée du second $∧$, qui est à l'intérieur de la négation." },
+      ],
+    },
+    {
+      id: "n12",
+      niveau: 2,
+      notions: ["conventions"],
+      type: "evaluer",
+      formule: "(p ↔ q) ↔ r",
+      valuation: { p: false, q: false, r: false },
+      explication: "$p ↔ q$ vaut V (même valeur), puis V $↔$ F vaut F. La chaîne est donc fausse alors que les trois lettres ont la même valeur : c'est pourquoi on ne lit pas « p ↔ q ↔ r » comme « les trois sont équivalentes ».",
+    },
+    {
+      id: "n13",
+      niveau: 2,
+      notions: ["conventions"],
+      type: "vraifaux",
+      affirmation: "Dans une convention où aucun connecteur binaire n'a priorité sur un autre, « p ∨ q ∧ r » n'est pas une formule.",
+      juste: true,
+      pourquoi: "Sans priorité, deux lectures sont possibles, $(p ∨ q) ∧ r$ et $p ∨ (q ∧ r)$ : l'écriture est refusée, et il faut parenthéser. Dans la convention de cet espace, au contraire, $∧$ lie plus fort que $∨$.",
+    },
+    {
+      id: "n14",
+      niveau: 2,
+      notions: ["fbf", "chaines"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Lesquelles de ces expressions sont des formules en écriture stricte (parenthèses de la définition, et seulement elles) ?",
+      options: [
+        { t: "¬¬¬q", juste: true, pourquoi: "Trois négations successives : chaque $¬$ porte sur une formule." },
+        { t: "(p ∧ ¬p)", juste: true, pourquoi: "C'est (φ ∗ ψ) avec φ = $p$ et ψ = $¬p$." },
+        { t: "(p)", pourquoi: "En écriture stricte, il n'y a pas de parenthèses autour d'une lettre : elles n'entourent que (φ ∗ ψ)." },
+        { t: "p ∧ ¬", pourquoi: "Le $¬$ final n'a pas d'argument." },
+        { t: "(p ↔ ¬q → r)", pourquoi: "Deux connecteurs binaires sans parenthèses entre eux : il faudrait écrire (p ↔ (¬q → r)). L'écriture abrégée de cet espace l'accepterait, mais ce n'est pas l'écriture stricte." },
+        { t: "[(p → q) → r] ∧ [s ∨ t]", pourquoi: "Les crochets ne sont pas dans l'alphabet. On les tolère parfois pour la lisibilité, mais ce n'est pas une formule au sens strict." },
+      ],
+    },
+    {
+      id: "n15",
+      niveau: 2,
+      notions: ["fbf", "atomes"],
+      type: "vraifaux",
+      affirmation: "Toute formule contient au moins une variable propositionnelle.",
+      juste: false,
+      pourquoi: "Les constantes sont des formules atomiques : $⊤$, $⊥$, $¬⊥$ ou $⊤ ∧ ⊥$ ne contiennent aucune variable.",
+    },
+    {
+      id: "n16",
+      niveau: 2,
+      notions: ["grammaire"],
+      type: "nombre",
+      question: "Avec le codage par primes (p, p′, p″, p‴…), combien de signes compte l'écriture de la variable de rang 4 ?",
+      reponse: 5,
+      pourquoi: "La variable de rang n s'écrit p suivie de n primes : p et 4 primes, soit 5 signes.",
+    },
+    {
+      id: "n17",
+      niveau: 2,
+      notions: ["arbre-graphe", "arbre"],
+      type: "nombre",
+      question: "Combien de feuilles (occurrences de lettres) compte l'arbre de $((p → q) → p) → p$ ?",
+      reponse: 4,
+      pourquoi: "La lettre $p$ y figure trois fois et $q$ une fois : quatre feuilles dans l'arbre. Dans le graphe à sommets partagés, il n'y en aurait que deux.",
+    },
+    {
+      id: "n18",
+      niveau: 2,
+      notions: ["polonaise", "principal"],
+      type: "vraifaux",
+      affirmation: "CNpq et NCpq sont deux écritures polonaises de la même formule.",
+      juste: false,
+      pourquoi: "Le premier symbole est le connecteur principal : CNpq est $¬p → q$ (une implication), NCpq est $¬(p → q)$ (une négation). Leurs tables sont différentes.",
+    },
+    {
       id: "a9",
       niveau: 3,
       notions: ["fbf", "sous-formules"],
@@ -1106,6 +1575,95 @@ export const langage: Chapitre = {
       pourquoi: "L'usage varie : beaucoup d'auteurs écrivent A ⊂ B pour « A est incluse dans B » (l'égalité est permise), d'autres réservent ⊂ à l'inclusion stricte et écrivent ⊆ pour la large. Pour éviter l'ambiguïté, ce cours écrit ⊆ pour l'inclusion qui admet l'égalité, et dit « strictement » quand il l'exclut."
     },
     {
+      id: "n19",
+      niveau: 3,
+      notions: ["polonaise"],
+      type: "polonaise",
+      formule: "¬(p → q)",
+      sens: "vers",
+    },
+    {
+      id: "n20",
+      niveau: 3,
+      notions: ["conventions", "priorites"],
+      type: "equivalence",
+      a: "(p → q) ∧ r",
+      b: "p → (q ∧ r)",
+      explication: "Ces deux lectures de « p → q ∧ r » ne sont pas équivalentes : avec $p$, $q$ et $r$ tous faux, la première est fausse (car $r$ l'est) et la seconde vraie.",
+    },
+    {
+      id: "n21",
+      niveau: 3,
+      notions: ["conventions"],
+      type: "qcm",
+      question: "Que peut-on dire des écritures « p ∧ q ∨ r » et « (p ∧ q) ∨ r » ?",
+      options: [
+        { t: "Ce sont deux écritures concrètes de la même syntaxe abstraite : elles donnent le même arbre.", juste: true, pourquoi: "Avec la priorité de $∧$ sur $∨$, les parenthèses de la seconde sont superflues : l'arbre a $∨$ à la racine, avec $p ∧ q$ à gauche et $r$ à droite." },
+        { t: "Ce sont deux formules différentes, de sens différents.", pourquoi: "La priorité de $∧$ sur $∨$ fait que la première se lit exactement comme la seconde." },
+        { t: "La première n'est pas une formule.", pourquoi: "Dans la convention de cet espace, elle est acceptée. Elle serait refusée dans une convention sans priorités." },
+      ],
+    },
+    {
+      id: "n22",
+      niveau: 3,
+      notions: ["substitution"],
+      type: "qcm",
+      question: "On applique à $p → q$ la substitution [q/p, p/q], qui remplace en même temps $p$ par $q$ et $q$ par $p$. Quel est le résultat ?",
+      options: [
+        { t: "$q → p$", juste: true, pourquoi: "La substitution est simultanée : chaque lettre est remplacée une fois, sans que le résultat soit réexaminé." },
+        { t: "$q → q$", pourquoi: "On aurait d'abord remplacé $p$ par $q$, puis $q$ par $p$ seulement dans la partie d'origine : ce n'est pas une substitution simultanée." },
+        { t: "$p → q$", pourquoi: "Rien n'est inchangé : les deux lettres figurent dans la substitution." },
+      ],
+    },
+    {
+      id: "n23",
+      niveau: 3,
+      notions: ["substitution"],
+      type: "qcm",
+      question: "Quel est le résultat de la substitution [¬q/p] appliquée à $p ∨ (p → r)$ ?",
+      options: [
+        { t: "$¬q ∨ (¬q → r)$", juste: true, pourquoi: "On remplace toutes les occurrences de $p$ par la même formule $¬q$." },
+        { t: "$¬q ∨ (p → r)$", pourquoi: "Une occurrence de $p$ a été oubliée : la substitution remplace partout." },
+        { t: "$¬(q ∨ (q → r))$", pourquoi: "On a nié toute la formule, au lieu de remplacer la lettre $p$ par $¬q$." },
+      ],
+    },
+    {
+      id: "n24",
+      niveau: 3,
+      notions: ["grammaire"],
+      type: "vraifaux",
+      affirmation: "Tout mot qui commence par une parenthèse ouvrante et finit par la parenthèse fermante correspondante est une formule.",
+      juste: false,
+      pourquoi: "C'est une condition nécessaire pour une formule de la forme (φ ∗ ψ), mais non suffisante : « (∧ ¬) » est entouré sans être une formule, puisque l'intérieur est mal construit.",
+    },
+    {
+      id: "n25",
+      niveau: 3,
+      notions: ["niveaux"],
+      type: "nombre",
+      question: "Avec les trois variables $p$, $q$, $r$ et les seuls connecteurs $¬$ et $∧$, combien de formules ont exactement la hauteur 1 ?",
+      reponse: 12,
+      pourquoi: "Hauteur 1 : une négation ou une conjonction d'atomes. Il y a 3 négations ($¬p$, $¬q$, $¬r$) et 3 × 3 = 9 conjonctions (chaque membre est l'une des trois lettres, même répétée) : 12 formules.",
+    },
+    {
+      id: "n26",
+      niveau: 3,
+      notions: ["noms-propositions", "assertion"],
+      type: "vraifaux",
+      affirmation: "« sin²x + cos²x = 2 » est une proposition, même si elle est fausse pour toute valeur de x.",
+      juste: true,
+      pourquoi: "Une proposition affirme quelque chose d'objets et peut être fausse. Celle-ci est ouverte (elle contient x) et fausse pour tout x ; elle n'en reste pas moins une proposition, avec une négation.",
+    },
+    {
+      id: "n27",
+      niveau: 3,
+      notions: ["decoupage"],
+      type: "vraifaux",
+      affirmation: "Si l'on remplace le français par un langage plus codifié (des formules d'arithmétique) pour exprimer les propositions atomiques, le calcul propositionnel change.",
+      juste: false,
+      pourquoi: "Le calcul ne regarde jamais à l'intérieur du substrat : il ne connaît que les atomes et les règles qui les assemblent. Changer de substrat n'altère pas le calcul.",
+    },
+    {
       id: "a18",
       niveau: 4,
       notions: ["principal", "priorites"],
@@ -1182,6 +1740,69 @@ export const langage: Chapitre = {
       ],
     },
     {
+      id: "n28",
+      niveau: 4,
+      notions: ["niveaux"],
+      type: "nombre",
+      question: "Avec les deux variables $p$ et $q$ et les cinq connecteurs $¬$, $∧$, $∨$, $→$, $↔$, combien de formules ont exactement la hauteur 1 ?",
+      reponse: 18,
+      pourquoi: "Hauteur 1 : 2 négations ($¬p$, $¬q$) et, pour chacun des 4 connecteurs binaires, 2 × 2 = 4 formules d'atomes : 2 + 16 = 18.",
+    },
+    {
+      id: "n29",
+      niveau: 4,
+      notions: ["niveaux"],
+      type: "vraifaux",
+      affirmation: "Avec la seule variable $p$ et les connecteurs usuels, il n'y a qu'un nombre fini de formules de hauteur au plus 3.",
+      juste: true,
+      pourquoi: "Chaque niveau Formₙ est fini quand les variables et les connecteurs sont en nombre fini. C'est la réunion de tous les niveaux qui est infinie.",
+    },
+    {
+      id: "n30",
+      niveau: 4,
+      notions: ["niveaux"],
+      type: "qcm",
+      question: "Pourquoi l'ensemble des formules d'un langage à variables dénombrables est-il dénombrable ?",
+      options: [
+        { t: "Chaque niveau Formₙ est au plus dénombrable, et une réunion dénombrable d'ensembles au plus dénombrables l'est aussi.", juste: true, pourquoi: "C'est la preuve : on passe de Formₙ à Formₙ₊₁ par un nombre fini d'opérations (¬ et les connecteurs binaires), qui préservent la dénombrabilité." },
+        { t: "Parce que l'ensemble des formules est fini.", pourquoi: "Il est infini : $¬p$, $¬¬p$, $¬¬¬p$… sont toutes des formules." },
+        { t: "Parce que chaque formule est finie, ce qui suffit à numéroter toutes les formules.", pourquoi: "Cela ne suffit pas : il faut aussi que l'alphabet (ou l'ensemble des variables) soit au plus dénombrable." },
+      ],
+    },
+    {
+      id: "n31",
+      niveau: 4,
+      notions: ["arbre-graphe", "niveaux"],
+      type: "nombre",
+      question: "On pose φ₀ = $p$ et φₙ₊₁ = $(φₙ ↔ q) ∨ (φₙ ∧ r)$. Combien de feuilles (occurrences de lettres) l'arbre de φ₃ a-t-il ?",
+      reponse: 22,
+      pourquoi: "Chaque étape double les feuilles de φₙ (il figure deux fois) et en ajoute deux ($q$ et $r$) : 1, puis 2 × 1 + 2 = 4, puis 2 × 4 + 2 = 10, puis 2 × 10 + 2 = 22. C'est 3 × 2ⁿ − 2 pour n = 3. Le graphe à sommets partagés n'ajoute, lui, que trois portes par étape.",
+    },
+    {
+      id: "n32",
+      niveau: 4,
+      notions: ["substitution", "induction"],
+      type: "qcm",
+      question: "La définition (¬φ)σ = ¬(φσ) et (φ ∗ ψ)σ = (φσ) ∗ (ψσ) de la substitution est un exemple de :",
+      options: [
+        { t: "Définition par récursion structurelle (un homomorphisme).", juste: true, pourquoi: "Le résultat pour une formule se calcule à partir des résultats pour ses sous-formules immédiates, avec une clause par type de formule. La lecture unique la rend sans ambiguïté." },
+        { t: "Preuve par l'absurde.", pourquoi: "Il s'agit d'une définition, non d'une preuve." },
+        { t: "Définition par une table de vérité.", pourquoi: "Aucune valeur de vérité n'est calculée : on construit une autre formule." },
+      ],
+    },
+    {
+      id: "n33",
+      niveau: 4,
+      notions: ["lettres", "metavariables"],
+      type: "qcm",
+      question: "Chez certains auteurs, les capitales A, B, C sont les phrases du langage et les minuscules p, q, r des variables du métalangage. Que devient alors « p ∧ q » ?",
+      options: [
+        { t: "Un schéma, qui représente une conjonction quelconque, et non une phrase du langage.", juste: true, pourquoi: "Dans cette convention, p et q représentent des phrases quelconques, comme φ et ψ dans cet espace." },
+        { t: "Une phrase du langage, vraie si p et q le sont.", pourquoi: "p et q n'appartiennent pas au langage dans cette convention ; ils n'ont pas de valeur de vérité propre." },
+        { t: "Une formule mal formée.", pourquoi: "Ce n'est pas mal formé : c'est un schéma, écrit dans le métalangage." },
+      ],
+    },
+    {
       id: "a49",
       niveau: 5,
       notions: ["mesures", "induction"],
@@ -1198,6 +1819,15 @@ export const langage: Chapitre = {
       question: "Une formule contient 5 occurrences de lettres et 3 négations (aucune constante). Combien de nœuds compte son arbre ?",
       reponse: 12,
       pourquoi: "Avec a = 5 feuilles, on a b = a − 1 = 4 connecteurs binaires. Les nœuds sont les feuilles, les connecteurs binaires et les négations : 5 + 4 + 3 = 12.",
+    },
+    {
+      id: "n34",
+      niveau: 5,
+      notions: ["niveaux"],
+      type: "nombre",
+      question: "Avec les trois variables $p$, $q$, $r$ et les seuls connecteurs $¬$ et $∧$, combien de formules ont exactement la hauteur 2 ?",
+      reponse: 228,
+      pourquoi: "Il y a 3 formules de hauteur 0 et 12 de hauteur 1, soit 15 de hauteur au plus 1. Hauteur exactement 2 : les négations de formules de hauteur exactement 1 (12), et les conjonctions de deux formules de hauteur au plus 1 dont l'une au moins est de hauteur 1 : 15² − 3² = 216. Total : 12 + 216 = 228.",
     },
   ],
 };

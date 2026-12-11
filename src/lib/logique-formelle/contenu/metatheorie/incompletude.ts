@@ -1,4 +1,7 @@
-import type { Chapitre } from "../types";
+import type { Chapitre, Exercice } from "../types";
+
+/** Les exercices du plus facile au plus difficile (tri stable : l'ordre d'écriture est gardé à niveau égal). */
+const parNiveau = (l: Exercice[]): Exercice[] => [...l].sort((a, b) => a.niveau - b.niveau);
 
 export const incompletude: Chapitre = {
   id: "incompletude",
@@ -17,6 +20,12 @@ export const incompletude: Chapitre = {
     { id: "hilbert-gentzen", nom: "Programme de Hilbert, Gentzen et ε₀" },
     { id: "goodstein-ph", nom: "Goodstein et Paris-Harrington : vrais mais non démontrables dans PA" },
     { id: "contresens", nom: "Contresens fréquents : ce que les théorèmes ne disent pas" },
+    { id: "axiomatisation", nom: "Axiomatisation récursive et arithmétique d'une théorie" },
+    { id: "continu", nom: "L'hypothèse du continu : un énoncé concret indépendant de ZFC" },
+    { id: "cadre-coherence", nom: "Dans quel cadre démontre-t-on la cohérence ? Régression et consensus" },
+    { id: "vrai-demontrable", nom: "Vrai et démontrable : indépendance, platonisme, formalisme" },
+    { id: "second-ordre", nom: "ω-modèles et version sémantique du second théorème (second ordre)" },
+    { id: "vie-godel", nom: "Gödel : vie et réception des théorèmes" },
   ],
   sections: [
     {
@@ -33,6 +42,14 @@ export const incompletude: Chapitre = {
           t: [
             "Une phrase φ avec $T ⊬ φ$ et $T ⊬ ¬φ$ est dite **indépendante** de T (ou **indécidable** dans T). L'hypothèse du continu est ainsi indépendante de ZFC.",
             "Une théorie T est **récursivement axiomatisable** si l'ensemble de ses axiomes est décidable : un algorithme reconnaît si une formule est un axiome (de manière équivalente, l'ensemble de ses théorèmes est récursivement énumérable).",
+          ],
+        },
+        {
+          b: "def",
+          titre: "axiomatisation récursive et axiomatisation arithmétique",
+          t: [
+            "Les formules, même celles du second ordre, se codent par des entiers (chapitre « Codage de Gödel et diagonalisation ») : un ensemble d'axiomes est donc un ensemble d'entiers, et « être un axiome de T » un prédicat sur les entiers. La théorie est **récursivement axiomatisable** quand ce prédicat est Σ₁, c'est-à-dire quand un algorithme énumère ses axiomes (l'astuce de Craig permet alors de le remplacer par un prédicat décidable) ; elle est **arithmétiquement axiomatisable** quand ce prédicat est seulement définissable par une formule arithmétique du premier ordre. La seconde condition est strictement plus large.",
+            "Chaque condition portant sur l'ensemble des axiomes équivaut à la même condition portant sur l'ensemble des théorèmes : T est récursivement axiomatisable si et seulement si l'ensemble de ses théorèmes est énumérable, et arithmétiquement axiomatisable si et seulement si cet ensemble est définissable arithmétiquement (il suffit de prendre les théorèmes pour axiomes). Exemple de théorie arithmétiquement mais non récursivement axiomatisable : Q augmentée de toutes les phrases Π₁ vraies dans ℕ (l'ensemble de ces phrases n'est pas énumérable : il le serait que le problème de l'arrêt serait décidable).",
           ],
         },
         {
@@ -59,6 +76,15 @@ export const incompletude: Chapitre = {
           t: [
             "Le 7 septembre 1930, lors d'un colloque d'épistémologie à Königsberg, Kurt Gödel, 24 ans, annonce en quelques phrases qu'il existe des phrases arithmétiques vraies et non démontrables dans les systèmes usuels. Le lendemain, David Hilbert prononce, dans la même ville, son discours de départ à la retraite, qui se termine par « Wir müssen wissen, wir werden wissen » (« nous devons savoir, nous saurons »). John von Neumann est l'un des rares à saisir sur-le-champ la portée de l'annonce.",
             "L'article de Gödel paraît en 1931. Il présente deux théorèmes ; on parle du premier et du second. La version moderne, due à Rosser (1936) pour l'hypothèse de cohérence et à Robinson, Mostowski, Tarski (1953) pour la faiblesse de l'arithmétique requise, est celle qu'on donne ici.",
+          ],
+        },
+        {
+          b: "histoire",
+          titre: "Kurt Gödel (1906-1978)",
+          t: [
+            "Kurt Gödel naît en 1906 à Brno, alors en Autriche-Hongrie (aujourd'hui en Tchéquie). Il entre à l'université de Vienne en 1923, attiré à la fois par la physique, les mathématiques et la philosophie. Sa thèse, soutenue en 1929 sous la direction de Hans Hahn, répond à une question posée par Hilbert et Ackermann : c'est le théorème de complétude du calcul des prédicats. L'année suivante, il obtient les théorèmes d'incomplétude, publiés en 1931 dans « Sur les propositions formellement indécidables des *Principia Mathematica* et des systèmes apparentés ».",
+            "Après l'Anschluss de mars 1938, Gödel, qui n'est pas juif mais a fréquenté de nombreux collègues juifs et ne dissimule pas son indépendance d'esprit, est écarté de l'université de Vienne. Il quitte l'Autriche avec sa femme Adèle au début de 1940 et gagne les États-Unis par l'est : le Transsibérien, le Japon, puis le Pacifique jusqu'à San Francisco. Il arrive à Princeton, à l'Institute for Advanced Study, en mars 1940. Lors de son examen de naturalisation américaine, en 1948, Einstein est l'un de ses témoins : Gödel avait cru trouver dans la Constitution des États-Unis une faille logique qui permettrait de glisser vers la dictature, et voulut la signaler au juge ; ses témoins l'en dissuadèrent.",
+            "À Princeton, Gödel devient l'ami d'Einstein : les deux hommes font ensemble, presque chaque jour, le trajet vers l'Institut, jusqu'à la mort d'Einstein en 1955. Gödel se tourne alors davantage vers la philosophie et vers la relativité générale. Hypocondriaque, persuadé qu'on cherchait à l'empoisonner, il ne mangeait que ce que préparait son épouse. Quand Adèle fut hospitalisée, il cessa de s'alimenter et mourut en 1978, à 71 ans.",
           ],
         },
         {
@@ -113,6 +139,11 @@ export const incompletude: Chapitre = {
             "La vérité de G se déduit de l'hypothèse **métathéorique** que T est cohérente. Elle n'est pas démontrée *dans* T : le second théorème montre que, précisément, T ne démontre pas sa propre cohérence. Dire « G est vraie » revient à dire « si T est cohérente, G est vraie » ; et la cohérence de T, on la croit ou on la démontre dans un système plus fort.",
             "De plus, G n'est pas une phrase arbitraire : elle est de forme Π₁ (∀x ¬Prf(x, g)). Une phrase Π₁ fausse a un contre-exemple numérique, ce qui serait ici le numéro d'une démonstration réelle de G : la phrase est donc vraie dès qu'elle est indémontrable.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "pourquoi Gödel n'énonce pas le théorème avec la vérité",
+          t: "Dans son article, Gödel évite de parler de vérité : une phrase qui dirait « je suis fausse » mène au paradoxe du menteur (chapitre « Codage de Gödel et diagonalisation »), alors que « je ne suis pas démontrable dans T » est une phrase ordinaire de l'arithmétique, dont l'indémontrabilité se *démontre*. Il formule donc le théorème sous forme **syntaxique** (ni G ni ¬G n'est démontrable). La vérité de G dans ℕ n'est qu'une conséquence, obtenue ensuite, dans un cadre plus large que T, sous l'hypothèse que T est cohérente.",
         },
         {
           b: "ex",
@@ -218,6 +249,14 @@ export const incompletude: Chapitre = {
           t: "Si T est cohérente, alors T + ¬Cons(T) est cohérente aussi. Sinon T + ¬Cons(T) démontrerait une contradiction, donc T ⊢ Cons(T) par réduction à l'absurde, ce qui contredit le second théorème. Cette théorie est donc cohérente tout en affirmant sa propre incohérence : elle est ω-incohérente (exemple de la section 1) et fausse dans ℕ. Elle illustre qu'une théorie cohérente peut démontrer des énoncés Σ₁ faux : la cohérence ne suffit pas à rendre Prov fidèle.",
         },
         {
+          b: "rem",
+          titre: "dans quel cadre démontre-t-on que PA est cohérente ?",
+          t: [
+            "Dire que PA est cohérente parce que ℕ en est un modèle, c'est supposer que ℕ existe. Cette existence se construit dans une théorie plus riche, par exemple ZFC, où ℕ est le plus petit ensemble contenant ∅ et clos par x ↦ x ∪ {x}, et où l'on vérifie que ℕ satisfait les axiomes de Peano. Rien de circulaire là-dedans : la justification ne se fait pas *dans* PA, et c'est exactement ce que le second théorème interdit à PA.",
+            "Mais la même question se pose pour ZFC : sa cohérence ne se démontre que dans une théorie encore plus forte, et ainsi de suite. Il y a une **régression** sans fin, et donc aucun cadre logique unique et définitif sur lequel tout reposerait. En pratique, on travaille dans ZFC non parce que sa cohérence est démontrée, mais parce que des décennies d'usage n'y ont révélé aucune contradiction : c'est un consensus empirique, et non une preuve.",
+          ],
+        },
+        {
           b: "h",
           t: "Le théorème de Löb",
         },
@@ -260,6 +299,123 @@ export const incompletude: Chapitre = {
       ],
     },
     {
+      id: "second-ordre",
+      titre: "Aller plus loin : l'incomplétude au second ordre",
+      blocs: [
+        {
+          b: "p",
+          t: "Les deux théorèmes ont une version **sémantique**, qui parle de modèles plutôt que de démonstrations, et qui vaut pour des théories écrites au second ordre dans le langage de l'arithmétique. Cette section est une lecture avancée : elle suit la démonstration de J.-L. Krivine, et elle suppose le codage et le lemme diagonal du chapitre « Codage de Gödel et diagonalisation ». « Modèle du second ordre » s'entend ici au sens de Henkin : les variables d'ensembles parcourent une famille d'ensembles d'entiers qui vérifie le schéma de compréhension (c'est ce qu'imposent les règles de la logique du second ordre).",
+        },
+        {
+          b: "rem",
+          titre: "tout se ramène à des ensembles d'entiers",
+          t: "Une variable de relation n-aire se remplace par une variable d'ensemble d'entiers, grâce au codage des n-uplets (chapitre « L'arithmétique formelle »). Une famille dénombrable d'ensembles d'entiers (M_k) se donne par un seul prédicat binaire M(n, k), c'est-à-dire, par codage des couples, par un seul ensemble d'entiers : l'arithmétique du second ordre peut donc parler, à l'intérieur d'elle-même, d'un modèle dénombrable d'une théorie, et énoncer qu'une théorie a un modèle. Se limiter aux modèles dénombrables ne coûte rien pour une théorie dénombrable : le théorème de Löwenheim-Skolem (chapitre « Löwenheim-Skolem ») garantit que, si elle a un modèle, elle en a un dénombrable.",
+        },
+        {
+          b: "def",
+          titre: "ω-modèle formel et satisfaction formalisée",
+          t: [
+            "Un **ω-modèle** est un modèle dont les entiers sont les entiers standard (chapitre « L'arithmétique formelle »). Pour parler d'un ω-modèle *à l'intérieur* d'un modèle U de l'arithmétique du second ordre, on se donne un prédicat binaire M(n, k) de U : l'ensemble M_k = {n : M(n, k)} est le k-ième ensemble « disponible ». Les variables d'individu parcourent les entiers de U et les variables d'ensemble parcourent les M_k : c'est un **ω-modèle formel**.",
+            "La **satisfaction formalisée** *Val_M(f, n, m)* dit : « la formule de code f est vraie quand ses variables libres d'individu et d'ensemble reçoivent les valeurs codées par les listes n et m ». On la définit par récurrence sur f : une égalité de termes est vraie quand les deux termes ont la même valeur ; X t est vraie quand M(valeur de t, valeur de X) ; une implication se traduit par une implication ; ∀x F est vraie quand F est vraie pour toute valeur k insérée à la place de x dans la liste n (une fonction d'insertion le fait proprement), et de même pour ∀X. Aucune clause ne quantifie sur des ensembles : *Val_M* est définissable au premier ordre, avec M pour paramètre, et elle est fausse pour tout entier qui ne code pas une formule.",
+          ],
+        },
+        {
+          b: "def",
+          titre: "ω-modèle de T et énoncé « T a un ω-modèle »",
+          t: [
+            "L'énoncé *Mod_ω(M)* (« M est un ω-modèle du second ordre ») affirme que, pour tout code f de formule, *Val_M* est vraie sur l'instance ∃X∀x(Xx ↔ F) du schéma de compréhension (la variable X n'étant pas libre dans F). M est un **ω-modèle de T** quand, de plus, tous les axiomes de T (les codes f qui vérifient le prédicat arithmétique A_T) sont vrais dans M : *Mod_ω(M) ∧ ∀f(A_T f → Val_M(f, 0, 0))*.",
+            "L'énoncé « T a un ω-modèle » s'écrit ∃M(…) : un seul quantificateur existentiel du second ordre devant une formule sans quantificateur du second ordre. Il est de classe **Σ¹₁**, le premier niveau de la hiérarchie analytique. Vu de U, la famille (M_k) est dénombrable ; elle ne contient pourtant pas tous les ensembles d'entiers de U, puisque la diagonale {n : ¬M(n, n)} n'est aucun des M_k (argument de Cantor).",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "Lemmes de transport entre un modèle et ses modèles formels",
+          t: [
+            "Soit U un modèle du second ordre et M un ω-modèle formel défini dans U. Il lui correspond un ω-modèle ordinaire M̂ : mêmes entiers que U, et variables d'ensemble parcourant les M′_k = {n : U ⊨ M(n, k)}.",
+            "(a) **Correspondance** : pour toute formule F et toutes valeurs n, m, M̂ ⊨ F[n, m] si et seulement si U ⊨ Val_M(⌜F⌝, n, m). C'est un schéma : un énoncé par formule F.",
+            "(b) **Modèles dans des modèles** : si N est un ω-modèle formel défini *dans M*, alors N′(n, k) := Val_M(⌜N(x₁, x₂)⌝, [n, k], 0) définit dans U un ω-modèle formel, et, pour tout f, Val_{N′}(f, n, m) équivaut à Val_M(⌜Val_N(f, n, m)⌝, 0, 0). Contrairement à (a), c'est **un seul énoncé** du second ordre, démontrable dans l'arithmétique du second ordre.",
+            "(c) **Conservation** : U et M ont les mêmes entiers ; donc, pour toute formule arithmétique F du premier ordre, F est vraie dans U si et seulement si Val_M(⌜F⌝, 0, 0). En particulier, pour une théorie arithmétiquement axiomatisable, les axiomes de T vus de M sont exactement ceux vus de U.",
+          ],
+          preuve: "(a) Par induction sur F : chaque clause de la satisfaction ordinaire correspond terme à terme à une clause de *Val_M*. (b) On démontre (a) pour N dans M, puis on la compose avec (a) pour M dans U, par induction sur f, à l'intérieur de l'arithmétique du second ordre. (c) Par induction sur F : les quantificateurs du premier ordre parcourent, dans U comme dans M, les mêmes entiers, et les symboles 0, s, +, × sont interprétés de la même façon.",
+        },
+        {
+          b: "thm",
+          nom: "Les ω-modèles pleins",
+          t: "Soit T une théorie du second ordre arithmétiquement axiomatisable et M un ω-modèle **plein** de T (ses variables d'ensemble parcourent tous les ensembles d'entiers). Alors M est modèle de T + « T a un ω-modèle ».",
+          preuve: "Par Löwenheim-Skolem descendant, M a une sous-structure élémentaire dénombrable N. Elle contient les entiers standard (ils sont les valeurs des chiffres) : c'est un ω-modèle de T, et elle satisfait la compréhension puisque M la satisfait. Sa famille d'ensembles étant dénombrable, N se code par un ensemble d'entiers. Comme M est plein, cet ensemble existe dans M, et M voit, grâce à (a), qu'il définit un ω-modèle de T.",
+        },
+        {
+          b: "p",
+          t: "On applique alors le lemme diagonal à la propriété Ψ(x) : « il n'existe pas d'ω-modèle de T qui satisfasse en outre la formule codée par x », c'est-à-dire ¬∃M(Mod_ω(M) ∧ ∀f(A_T f → Val_M(f, 0, 0)) ∧ Val_M(x, 0, 0)). On obtient un énoncé G tel que, dans tout ω-modèle, G équivaut à : **« il n'existe pas d'ω-modèle de T + G »**. G se dit son propre « non-modèle », comme la phrase de Gödel se dit non démontrable. (L'équivalence ne vaut que dans les ω-modèles : le calcul de G repose sur des faits arithmétiques qui, vrais dans ℕ, le sont dans tout modèle qui a les mêmes entiers.)",
+        },
+        {
+          b: "thm",
+          nom: "Théorème de Rosser, version pour les ω-modèles",
+          t: "Soit T une théorie du second ordre, dans le langage de l'arithmétique, arithmétiquement axiomatisable. Si T a un ω-modèle, alors T + « T n'a pas d'ω-modèle » a aussi un ω-modèle.",
+          preuve: [
+            "*Lemme.* Si U est un ω-modèle de T + G, alors U satisfait « T n'a pas d'ω-modèle ». Supposons au contraire que U contienne un ω-modèle formel M de T. Deux cas. Si M satisfait G, alors, par (a) et (c), M est un ω-modèle formel de T + G dans U, ce que G interdit dans U. Si M satisfait ¬G, alors M contient, par définition de G, un ω-modèle formel N de T + G ; par (b), N′ est un ω-modèle formel dans U, et par (c) il satisfait les axiomes de T (ils sont arithmétiques) ainsi que G : U contiendrait un ω-modèle de T + G, ce que G interdit. Dans les deux cas, contradiction.",
+            "*Théorème.* Soit U un ω-modèle de T. Si U satisfait G, c'est un ω-modèle de T + G et le lemme donne que U satisfait T + « T n'a pas d'ω-modèle ». Sinon, U satisfait ¬G : il contient un ω-modèle formel M de T + G, dont l'ω-modèle ordinaire M̂ satisfait T + G (par (a) et (c)). On est ramené au premier cas avec M̂ à la place de U. Dans les deux cas, T + « T n'a pas d'ω-modèle » a un ω-modèle.",
+          ],
+        },
+        {
+          b: "histoire",
+          titre: "Rosser (1937), Krivine, et la ω-règle",
+          t: "Ce résultat est attribué à Rosser, qui le formule en 1937 avec la **ω-règle**, une règle de preuve infinitaire (de φ(0̄), φ(1̄), φ(2̄)… on tire ∀x φ(x)) qui rend le calcul complet pour les ω-modèles. La démonstration moderne donnée ci-dessus est celle de Krivine (*Théorie des ensembles*, chapitre 9). Attention : il ne s'agit pas du théorème de Rosser de 1936, vu plus haut, qui améliore le premier théorème en ne demandant que la cohérence.",
+        },
+        {
+          b: "rem",
+          titre: "ce qui compte vraiment",
+          t: "Dans le lemme, que le modèle de départ soit un ω-modèle importe peu : ce qui compte, c'est que tous les modèles en jeu aient les mêmes entiers, ce que garantit la définition d'un ω-modèle formel. On peut donc prendre n'importe quel modèle du second ordre comme monde de départ, et le lemme (donc le théorème) devient un théorème de l'arithmétique du second ordre elle-même.",
+        },
+        {
+          b: "thm",
+          nom: "Deux ω-modèles inéquivalents de l'arithmétique du second ordre",
+          t: "L'arithmétique du second ordre (axiomes de Peano et compréhension) a deux ω-modèles qui ne satisfont pas les mêmes énoncés.",
+          preuve: "Le modèle plein (ℕ, tous les ensembles d'entiers) est un ω-modèle de cette théorie, qui est récursivement axiomatisable. Par le théorème sur les ω-modèles pleins, il satisfait « elle a un ω-modèle ». Par le théorème de Rosser, il existe un autre ω-modèle de la théorie qui satisfait « elle n'a pas d'ω-modèle ». Les deux modèles se distinguent par un énoncé Σ¹₁, qui ne peut pas être arithmétique, puisque leurs entiers sont les mêmes.",
+        },
+        {
+          b: "piege",
+          titre: "pas de théorème de complétude pour les ω-modèles",
+          t: "On ne peut pas démontrer un théorème de complétude pour les théories arithmétiques en n'interprétant les formules que dans les ω-modèles. Dans un ω-modèle, les entiers sont les entiers standard : les phrases arithmétiques du premier ordre y ont donc toutes la même valeur de vérité que dans ℕ. Si un calcul démontrait toutes les phrases vraies dans tous les ω-modèles de PA, il démontrerait toutes les phrases arithmétiques vraies dans ℕ, ce qui contredit le premier théorème d'incomplétude (la phrase de Gödel est vraie dans ℕ et indémontrable).",
+        },
+        {
+          b: "h",
+          t: "Quand les entiers peuvent changer : le second théorème au second ordre",
+        },
+        {
+          b: "p",
+          t: "Pour traiter *tous* les modèles de l'arithmétique du second ordre, et non les seuls ω-modèles, un modèle formel est décrit par quatre ensembles d'entiers du monde de départ : le graphe du successeur, celui de l'addition, celui de la multiplication, et la famille des ensembles disponibles. Les éléments du modèle formel sont encore des entiers de U, mais ils ne sont plus que des noms pour les éléments du nouveau modèle. On lui associe un modèle ordinaire : même ensemble de base que U, même zéro, successeur n ↦ n′ quand le graphe contient (n, n′) (de même pour + et ×). La satisfaction se définit comme avant, avec une clause de plus : l'interprétation des termes, nécessaire pour l'égalité. Les lemmes (a) et (b) restent vrais ; seul (c) change.",
+        },
+        {
+          b: "thm",
+          nom: "Conservation des formules Σ₁",
+          t: "Soit M un modèle formel défini dans U, qui satisfait les axiomes de l'arithmétique. Si F est un énoncé Σ₁ vrai dans U, alors Val_M(⌜F⌝, 0, 0) est vrai. Les entiers de M prolongent donc ceux de U en une **extension finale**.",
+          preuve: "L'application n ↦ s_n^M(0), qui envoie chaque entier de U sur la valeur de son chiffre dans M, est une injection dont l'image est un segment initial de M, et qui respecte l'addition et la multiplication. Si F est ∃x θ(x) avec θ à quantificateurs bornés, un témoin n de U donne un témoin de M, et θ se vérifie de la même façon dans M, puisque ses quantificateurs bornés ne sortent pas du segment initial.",
+        },
+        {
+          b: "p",
+          t: "Pour les théories récursivement axiomatisables, dont l'ensemble d'axiomes est Σ₁, il en résulte que tout axiome (et tout théorème) vu de U reste un axiome (un théorème) vu d'un modèle de T. En revanche, le modèle peut avoir de nouveaux théorèmes, dont les démonstrations sont codées par des entiers non standard, qui n'existent pas dans U.",
+        },
+        {
+          b: "thm",
+          nom: "Version sémantique du second théorème (Gödel, second ordre)",
+          t: "Soit T une théorie du second ordre dans le langage de l'arithmétique, récursivement axiomatisable, qui démontre les axiomes de PA du premier ordre. Si T a un modèle, alors T + « T n'a pas de modèle » a un modèle.",
+          preuve: "On reprend la preuve précédente. Le lemme diagonal appliqué à « il n'existe pas de modèle de T qui satisfasse la formule codée par x » donne un énoncé G′ qui dit : « il n'existe pas de modèle de T + G′ ». Lemme : tout modèle U de T + G′ satisfait « T n'a pas de modèle » ; même raisonnement par cas, avec (b) pour les modèles dans les modèles et la conservation Σ₁ pour que les axiomes de T vus de U restent des axiomes vus de M. Théorème : si U est un modèle de T qui satisfait G′, le lemme conclut. Sinon, U contient un modèle formel M de T + G′, dont le modèle ordinaire associé est un modèle de T + G′ (les axiomes étant Σ₁) ; on est ramené au premier cas.",
+        },
+        {
+          b: "thm",
+          nom: "Second théorème d'incomplétude pour les théories du second ordre",
+          t: "Soit T une théorie du second ordre dans le langage de l'arithmétique, récursivement axiomatisable, qui démontre les axiomes de PA du premier ordre. Si T est cohérente, alors T ne démontre pas l'énoncé qui exprime sa propre cohérence : T + ¬Cons(T) est cohérente.",
+          preuve: "Par le théorème de complétude, que l'on admet ici formalisable en arithmétique du second ordre pour les théories dénombrables, « T a un modèle » équivaut à « on ne démontre pas de contradiction dans T », énoncé Π₁ quand T est récursivement axiomatisable : c'est Cons(T). Si T est cohérente, elle a un modèle ; le théorème précédent donne un modèle de T + « T n'a pas de modèle », c'est-à-dire de T + ¬Cons(T), qui est donc cohérente.",
+        },
+        {
+          b: "rem",
+          titre: "deux théorèmes qu'on ne peut pas déduire l'un de l'autre",
+          t: "Le théorème de Rosser pour les ω-modèles et la version sémantique pour les modèles quelconques ont la même forme. Le premier suppose seulement T arithmétiquement axiomatisable (hypothèse plus faible), mais ne parle que de modèles qui ont les mêmes entiers ; le second suppose T récursivement axiomatisable (hypothèse plus forte), mais parle de modèles quelconques. Hypothèse et conclusion étant modifiées toutes deux, aucun ne se déduit de l'autre.",
+        },
+      ],
+    },
+    {
       id: "consequences",
       titre: "Conséquences : Hilbert, Gentzen, Goodstein, Paris-Harrington",
       blocs: [
@@ -270,6 +426,14 @@ export const incompletude: Chapitre = {
         {
           b: "p",
           t: "Dans les années 1920, Hilbert propose de fonder les mathématiques « infinitaires » (analyse, théorie des ensembles) sur des preuves **finitaires** de leur cohérence. On formalise une théorie T qui contient les mathématiques classiques, puis on démontre, par des moyens finitaires, que T est cohérente. Si les moyens finitaires sont eux-mêmes formalisables dans T, le second théorème dit que **c'est impossible** : T ne démontre pas Cons(T), donc aucune preuve finitaire (donc formalisable dans T) de Cons(T) n'existe.",
+        },
+        {
+          b: "rem",
+          titre: "le rêve de Hilbert en deux parties, et la réponse de Gödel",
+          t: [
+            "Le programme demandait deux choses d'un système formel T pour les mathématiques : (a) la **cohérence** (T ne démontre pas de contradiction), établie par des moyens finitaires ; (b) la **complétude** (pour tout énoncé φ, T démontre φ ou ¬φ). Gödel répond en deux temps. En 1929, le théorème de complétude : est démontrable ce qui est vrai dans tous les modèles. En 1930-1931, les théorèmes d'incomplétude : pour toute théorie cohérente, effective et assez riche pour l'arithmétique, il existe un énoncé vrai de ℕ qui n'est pas démontrable (c'est la partie (b) qui tombe), et la cohérence de T ne se démontre pas dans T (c'est la partie (a), pour la forme finitaire initiale).",
+            "Le paradoxe n'est qu'apparent : la complétude de 1929 parle de la vérité dans *toutes* les structures, l'incomplétude de 1931 d'une structure précise, ℕ, et d'une théorie particulière. Selon Bernays, Hilbert, dont la devise était « Wir müssen wissen, wir werden wissen », fut d'abord irrité par ce résultat ; il en reconnut ensuite la validité, et ses élèves en diffusèrent les conséquences.",
+          ],
         },
         {
           b: "rem",
@@ -354,6 +518,28 @@ export const incompletude: Chapitre = {
           t: "Le théorème de **Paris-Harrington** (1977) est du même genre. C'est un renforcement du théorème de Ramsey fini : pour tous n, k, m, il existe N tel que toute coloration des parties à n éléments de {0, …, N − 1} en m couleurs admet une partie homogène H de cardinal ≥ max(k, min H). Cet énoncé est vrai (il se déduit du théorème de Ramsey infini par compacité), et n'est pas démontrable dans PA. Il fut le premier exemple d'énoncé de combinatoire finie, sans référence à la logique, dont on ait établi qu'il est vrai mais indémontrable dans PA. D'autres suivront : le théorème de Kruskal fini (Friedman), ou le jeu de l'hydre de Kirby et Paris, équivalent au théorème de Goodstein. Ces énoncés sont de forme Π₂.",
         },
         {
+          b: "h",
+          t: "L'hypothèse du continu : un énoncé concret indépendant de ZFC",
+        },
+        {
+          b: "p",
+          t: "Les énoncés de Goodstein et de Paris-Harrington sont indépendants de PA. Il en existe aussi d'indépendants de ZFC, qui portent sur la taille des infinis. Un ensemble infini est **dénombrable** s'il a autant d'éléments que ℕ ; ℕ, ℤ et ℚ ont le même cardinal, noté ℵ₀ (aleph zéro, d'après la première lettre de l'alphabet hébreu). Pour deux ensembles E et F, on note F^E l'ensemble des fonctions de E dans F : s'ils sont finis, il y en a Card(F)^Card(E). Avec F = {0, 1}, il y a 2^n fonctions de E dans F quand E a n éléments, d'où la notation **2^ℵ₀** pour le nombre de suites de 0 et de 1 indexées par ℕ, c'est-à-dire de parties de ℕ (voir le chapitre « Codage de Gödel et diagonalisation »). Ce cardinal est celui de ℝ, de [0, 1], de ℝ² et de ℂ, et il dépasse ℵ₀ (Cantor).",
+        },
+        {
+          b: "def",
+          titre: "l'hypothèse du continu",
+          t: "L'**hypothèse du continu** (HC) affirme qu'aucun cardinal infini ne s'intercale entre ℵ₀ et 2^ℵ₀. En notant ℵ₁ le plus petit cardinal strictement supérieur à ℵ₀, elle s'écrit ℵ₁ = 2^ℵ₀. Cantor la formule en 1878 ; Hilbert en fait, en 1900, le premier de ses vingt-trois problèmes.",
+        },
+        {
+          b: "thm",
+          nom: "Indépendance de l'hypothèse du continu (Gödel, 1938 ; Cohen, 1963)",
+          t: "Si ZF est cohérente, ZF ne démontre pas ¬HC (Gödel, 1938), et ne démontre pas HC (Cohen, 1963). Il en va de même pour ZFC. HC est donc indépendante de ZFC : on peut l'accepter ou la refuser sans contradiction.",
+        },
+        {
+          b: "rem",
+          t: "C'est un énoncé indécidable *concret*, qui ne dit rien de la démontrabilité : contrairement à la phrase de Gödel, il n'a pas été fabriqué pour l'être. Il illustre aussi la leçon des théorèmes d'incomplétude : on ne peut pas décider de HC sans choisir de nouveaux axiomes. Notons que la source de l'indépendance n'est pas ici l'arithmétique, mais la théorie des ensembles tout entière.",
+        },
+        {
           b: "retenir",
           t: [
             "Gödel II : une théorie cohérente assez forte ne démontre pas sa propre cohérence ; le programme de Hilbert dans sa forme initiale est donc condamné.",
@@ -387,7 +573,7 @@ export const incompletude: Chapitre = {
         {
           b: "piege",
           titre: "« Toute théorie est incomplète »",
-          t: "Faux : le théorème exige trois hypothèses, la **cohérence**, l'**axiomatisation récursive** et un **minimum d'arithmétique** (Q). Sans l'une d'elles, il tombe. Une théorie incohérente démontre tout (donc elle est « complète » : trivialement). Th(ℕ) est complète, mais pas récursivement axiomatisable ; Presburger (sans ×) est complète et décidable, parce qu'elle n'a pas la multiplication.",
+          t: "Faux : le théorème exige trois hypothèses, la **cohérence**, l'**axiomatisation récursive** et un **minimum d'arithmétique** (Q). Sans l'une d'elles, il tombe. Une théorie incohérente démontre tout (donc elle est « complète » : trivialement). Th(ℕ) est complète, mais pas récursivement axiomatisable ; Presburger (sans ×) est complète et décidable, parce qu'elle n'a pas la multiplication. L'énoncé « un système formel ne peut être à la fois cohérent et complet » est donc inexact, et il est faux de dire que les systèmes formels « contiennent leur propre incohérence » : une théorie incomplète est le plus souvent cohérente (la cohérence est même l'hypothèse du théorème). Le bon énoncé est : toute théorie cohérente, récursivement axiomatisable et contenant assez d'arithmétique est incomplète.",
         },
         {
           b: "piege",
@@ -410,12 +596,30 @@ export const incompletude: Chapitre = {
           t: "Non : le théorème s'applique aux **systèmes formels** qui contiennent l'arithmétique, et à eux seuls. Un texte juridique, un corpus religieux, une théorie physique ne sont pas des théories axiomatiques récursives contenant Q. On ne peut en tirer ni relativisme, ni preuve de l'existence d'un absolu, ni critique de la raison. Les raisonnements par analogie utilisant le mot « Gödel » sont presque toujours des métaphores.",
         },
         {
+          b: "piege",
+          titre: "« Il existe des propositions vraies mais non démontrables »",
+          t: "La formule vulgarisée est imprécise, et ne s'applique qu'à une structure et à une théorie données. Une phrase indécidable dans T n'est pas « vraie » tout court : si $T ⊬ φ$, alors, par le théorème de complétude, il existe un modèle de T où φ est fausse ; si $T ⊬ ¬φ$, il en existe un où φ est vraie. La phrase de Gödel est vraie dans ℕ (si T est correcte) et fausse dans certains modèles non standard. Les théorèmes de complétude et d'incomplétude parlent de deux propriétés différentes : démontrer ce qui est vrai dans *tous* les modèles ; décider *chaque* phrase.",
+        },
+        {
+          b: "rem",
+          titre: "vrai et démontrable : deux lectures philosophiques",
+          t: [
+            "Les théorèmes eux-mêmes ne tranchent pas les philosophies des mathématiques ; ils les départagent seulement sur un point. On peut raisonner ainsi : (1) pour toute théorie T cohérente, effective et riche, G_T n'est pas démontrable dans T ; (2) G_T est pourtant vraie dans ℕ dès que T est cohérente ; donc (3) « vrai » dépasse « démontrable dans T », quelle que soit T. Les mathématiques ne sont pas un simple jeu d'écriture : la sémantique ne se réduit pas à la syntaxe, comme l'écrit Yourgrau.",
+            "Lecture **platonicienne** : la vérité arithmétique existe indépendamment des systèmes qui tentent de la capturer. Objection **formaliste** : on peut refuser de parler de vérité dans ℕ et ne garder que la dérivabilité ; mais on ne peut plus alors dire pourquoi G_T paraît vraie, ni se limiter à un système T, puisque T + G_T en est un autre. Le théorème n'oblige pas à choisir.",
+          ],
+        },
+        {
           b: "cartes",
           items: [
             { titre: "Ce que les théorèmes disent", t: "Une théorie cohérente, récursivement axiomatisable et contenant Q ne décide pas toutes ses phrases ; si elle est assez forte, elle ne démontre pas sa propre cohérence." },
             { titre: "Ce qu'ils ne disent pas", t: "Que certaines vérités sont inconnaissables, que l'esprit surpasse la machine, que les mathématiques sont incohérentes, que la logique est incomplète, que toute théorie est incomplète." },
             { titre: "Ce qu'ils permettent", t: "De classer les théories par force (ordinaux de Gentzen), de trouver des énoncés indépendants, de cartographier les limites des méthodes finitaires." },
           ],
+        },
+        {
+          b: "rem",
+          titre: "pour aller plus loin",
+          t: "En anglais : *forall x* (Magnus, Button, Trueman, Zach, dans l'Open Logic Project), introduction accessible ; Enderton, *A Mathematical Introduction to Logic* ; Peter Smith, *Gödel Without (Too Many) Tears* (version courte, sans preuves) et *An Introduction to Gödel's Theorems* (avec preuves). En français : David, Nour et Raffalli, *Introduction à la logique* ; Cori et Lascar, *Logique mathématique* (le tome 2 traite l'incomplétude, niveau master) ; Delahaye, *Aux frontières des mathématiques*, sur la vie et les découvertes de Gödel ; Cassou-Noguès, *Les démons de Gödel*, sur la logique et la folie.",
         },
         {
           b: "retenir",
@@ -429,7 +633,7 @@ export const incompletude: Chapitre = {
       ],
     },
   ],
-  exercices: [
+  exercices: parNiveau([
     {
       id: "i01",
       niveau: 1,
@@ -794,5 +998,164 @@ export const incompletude: Chapitre = {
         { t: "H est fausse dans ℕ.", pourquoi: "H est démontrable dans T (Löb) : si T est correcte, elle est donc vraie dans ℕ." },
       ],
     },
-  ],
+    {
+      id: "i35",
+      niveau: 2,
+      notions: ["continu"],
+      type: "nombre",
+      question: "Combien y a-t-il de fonctions d'un ensemble à 5 éléments dans {0, 1} ?",
+      reponse: 32,
+      pourquoi: "Chacun des 5 éléments reçoit indépendamment l'une des 2 valeurs : 2⁵ = 32. C'est le comptage qui justifie la notation 2^ℵ₀ pour les suites de 0 et de 1 indexées par ℕ.",
+    },
+    {
+      id: "i36",
+      niveau: 2,
+      notions: ["continu"],
+      type: "vraifaux",
+      affirmation: "Cohen a démontré en 1963 que l'hypothèse du continu est démontrable dans ZFC.",
+      juste: false,
+      pourquoi: "Faux, c'est l'inverse : Cohen a montré, en 1963, que ZFC (si elle est cohérente) ne démontre pas l'hypothèse du continu. Gödel avait montré en 1938 qu'elle ne démontre pas non plus sa négation : l'hypothèse est indépendante.",
+    },
+    {
+      id: "i37",
+      niveau: 3,
+      notions: ["continu", "completude-coherence"],
+      type: "qcm",
+      question: "Si ZFC est cohérente, que signifie « l'hypothèse du continu est indépendante de ZFC » ?",
+      options: [
+        { t: "ZFC ne démontre ni l'hypothèse du continu ni sa négation.", juste: true, pourquoi: "C'est la définition de l'indépendance, établie par Gödel (1938) pour la négation et Cohen (1963) pour l'hypothèse." },
+        { t: "ZFC démontre que l'hypothèse du continu est fausse.", pourquoi: "Non : ZFC ne démontre pas non plus la négation de l'hypothèse (Gödel, 1938)." },
+        { t: "L'hypothèse du continu est ni vraie ni fausse, et aucun mathématicien ne pourra jamais en parler.", pourquoi: "L'indépendance est relative à ZFC : on peut ajouter l'hypothèse ou sa négation comme axiome, et la question reste discutée en théorie des ensembles." },
+        { t: "ZFC est incohérente.", pourquoi: "Au contraire : l'indépendance est un résultat sous l'hypothèse que ZFC est cohérente ; si elle ne l'était pas, elle démontrerait tout." },
+      ],
+    },
+    {
+      id: "i38",
+      niveau: 1,
+      notions: ["vie-godel"],
+      type: "vraifaux",
+      affirmation: "Gödel a démontré le théorème de complétude dans sa thèse (1929), avant ses théorèmes d'incomplétude (1930-1931).",
+      juste: true,
+      pourquoi: "Vrai : la thèse de 1929, soutenue à Vienne sous la direction de Hans Hahn, contient le théorème de complétude du calcul des prédicats ; les théorèmes d'incomplétude sont annoncés en 1930 et publiés en 1931.",
+    },
+    {
+      id: "i39",
+      niveau: 2,
+      notions: ["vie-godel"],
+      type: "qcm",
+      question: "Avec quel savant Gödel se promenait-il presque chaque jour à Princeton, jusqu'en 1955 ?",
+      options: [
+        { t: "Albert Einstein.", juste: true, pourquoi: "Les deux hommes, devenus amis, faisaient ensemble le trajet vers l'Institute for Advanced Study ; Einstein est mort en 1955." },
+        { t: "David Hilbert.", pourquoi: "Hilbert n'a jamais enseigné à Princeton ; il est resté à Göttingen et il est mort en 1943." },
+        { t: "Gerhard Gentzen.", pourquoi: "Gentzen est mort en 1945 à Prague, avant que Gödel n'ait pris l'habitude de ces promenades." },
+        { t: "Alfred Tarski.", pourquoi: "Tarski a fait carrière à Berkeley, pas à Princeton." },
+      ],
+    },
+    {
+      id: "i40",
+      niveau: 3,
+      notions: ["axiomatisation"],
+      type: "vraifaux",
+      affirmation: "Une théorie est récursivement axiomatisable si et seulement si l'ensemble de ses théorèmes est énumérable par un algorithme.",
+      juste: true,
+      pourquoi: "Vrai. Si les axiomes sont énumérables, on énumère les démonstrations, donc les théorèmes. Réciproquement, si les théorèmes sont énumérables, on les prend pour axiomes, et l'astuce de Craig donne une axiomatisation décidable de la même théorie.",
+    },
+    {
+      id: "i41",
+      niveau: 4,
+      notions: ["axiomatisation"],
+      type: "vraifaux",
+      affirmation: "Tout ensemble d'axiomes définissable par une formule arithmétique du premier ordre est énumérable par un algorithme.",
+      juste: false,
+      pourquoi: "Faux. L'ensemble des phrases Π₁ vraies dans ℕ est définissable arithmétiquement, mais il n'est pas énumérable : s'il l'était, on déciderait l'arrêt (une phrase Σ₁ est vraie ou sa négation Π₁ l'est). L'axiomatisation arithmétique est strictement plus large que l'axiomatisation récursive.",
+    },
+    {
+      id: "i42",
+      niveau: 2,
+      notions: ["cadre-coherence"],
+      type: "vraifaux",
+      affirmation: "Démontrer la cohérence de PA dans ZFC est circulaire, puisque ZFC contient PA.",
+      juste: false,
+      pourquoi: "Faux. La circularité serait que PA démontre sa propre cohérence, ce que le second théorème interdit. Dans ZFC, une théorie strictement plus forte, on construit ℕ et on vérifie que c'est un modèle de PA : la preuve n'a rien de circulaire, mais sa fiabilité repose sur celle de ZFC.",
+    },
+    {
+      id: "i43",
+      niveau: 3,
+      notions: ["cadre-coherence", "second-theoreme"],
+      type: "qcm",
+      question: "Pourquoi n'existe-t-il pas de cadre logique unique et définitif qui fonde toutes les mathématiques ?",
+      options: [
+        { t: "La cohérence de toute théorie forte ne se démontre que dans une théorie encore plus forte, et ainsi de suite.", juste: true, pourquoi: "C'est la régression : le second théorème interdit à T de démontrer Cons(T), donc il faut sortir de T, sans point d'arrêt." },
+        { t: "Parce que ZFC a été démontrée incohérente.", pourquoi: "Aucune contradiction n'a jamais été trouvée dans ZFC." },
+        { t: "Parce que les théorèmes de Gödel prouvent que les mathématiques sont incohérentes.", pourquoi: "Ils disent seulement qu'une théorie ne démontre pas sa propre cohérence, pas qu'elle est incohérente." },
+        { t: "Parce que la logique du premier ordre n'est pas complète.", pourquoi: "Elle l'est (Gödel, 1929) ; ce n'est pas la question." },
+      ],
+    },
+    {
+      id: "i44",
+      niveau: 3,
+      notions: ["vrai-demontrable", "completude-coherence"],
+      type: "qcm",
+      question: "Soit φ une phrase indépendante d'une théorie cohérente T. Que permet de conclure le théorème de complétude à propos de φ ?",
+      options: [
+        { t: "T a un modèle où φ est vraie et un modèle où φ est fausse.", juste: true, pourquoi: "Comme $T ⊬ φ$, T + ¬φ est cohérente, donc a un modèle ; comme $T ⊬ ¬φ$, T + φ en a un aussi." },
+        { t: "φ est vraie dans tous les modèles de T.", pourquoi: "Alors T démontrerait φ (complétude), contre l'hypothèse." },
+        { t: "φ est fausse dans tous les modèles de T.", pourquoi: "Alors T démontrerait ¬φ, contre l'hypothèse." },
+        { t: "φ n'est vraie ni fausse dans aucun modèle de T.", pourquoi: "Dans un modèle, toute phrase est vraie ou fausse : l'indépendance est relative à T, pas à un modèle." },
+      ],
+    },
+    {
+      id: "i45",
+      niveau: 4,
+      notions: ["vrai-demontrable"],
+      type: "vraifaux",
+      affirmation: "Si φ est une phrase arithmétique indépendante de PA, alors φ est vraie dans ℕ.",
+      juste: false,
+      pourquoi: "Faux. ¬φ est alors indépendante elle aussi, et l'une des deux est vraie dans ℕ : mais ce peut être ¬φ. Pour la phrase de Gödel, c'est G qui est vraie ; pour sa négation, indépendante aussi, c'est ¬G qui est fausse dans ℕ.",
+    },
+    {
+      id: "i46",
+      niveau: 5,
+      notions: ["second-ordre", "omega"],
+      type: "vraifaux",
+      affirmation: "Dans un ω-modèle, toute phrase arithmétique du premier ordre a la même valeur de vérité que dans ℕ.",
+      juste: true,
+      pourquoi: "Vrai : un ω-modèle a pour entiers les entiers standard, avec la même addition et la même multiplication ; les quantificateurs du premier ordre parcourent donc les mêmes éléments que dans ℕ, et on montre l'égalité des valeurs par induction sur la phrase. Seul le second ordre peut distinguer deux ω-modèles.",
+    },
+    {
+      id: "i47",
+      niveau: 5,
+      notions: ["second-ordre", "premier-theoreme"],
+      type: "qcm",
+      question: "Pourquoi un calcul ne peut-il pas être complet pour les ω-modèles de PA (démontrer tout ce qui est vrai dans tous les ω-modèles de PA) ?",
+      options: [
+        { t: "Il démontrerait toute phrase arithmétique vraie dans ℕ, ce que le premier théorème d'incomplétude interdit.", juste: true, pourquoi: "Les phrases du premier ordre ont la même valeur dans tous les ω-modèles et dans ℕ ; la phrase de Gödel, vraie dans ℕ et indémontrable, contredirait la complétude." },
+        { t: "Parce qu'un ω-modèle n'existe pas.", pourquoi: "ℕ est un ω-modèle de PA." },
+        { t: "Parce que le théorème de compacité est faux au second ordre.", pourquoi: "La non-compacité du second ordre n'est pas la raison invoquée ici ; l'argument utilise seulement le premier théorème." },
+        { t: "Parce que les ω-modèles sont toujours finis.", pourquoi: "Un ω-modèle a pour entiers tous les entiers standard : il est infini." },
+      ],
+    },
+    {
+      id: "i48",
+      niveau: 5,
+      notions: ["second-ordre"],
+      type: "qcm",
+      question: "Quelle est la complexité de l'énoncé « T a un ω-modèle » écrit en arithmétique du second ordre ?",
+      options: [
+        { t: "Σ¹₁ : un quantificateur existentiel du second ordre devant une formule du premier ordre.", juste: true, pourquoi: "On écrit ∃M(Mod_ω(M) ∧ ∀f(A_T f → Val_M(f, 0, 0))), où la satisfaction formalisée est définie au premier ordre avec M pour paramètre." },
+        { t: "Π₁ arithmétique : un quantificateur universel sur les entiers.", pourquoi: "Un quantificateur sur M porte sur un ensemble d'entiers, donc c'est du second ordre." },
+        { t: "Δ₀ : à quantificateurs bornés.", pourquoi: "Ni les quantificateurs du premier ordre ni celui sur M ne sont bornés." },
+        { t: "Π¹₁ : un quantificateur universel du second ordre.", pourquoi: "Le quantificateur du second ordre est existentiel (« il existe un modèle »)." },
+      ],
+    },
+    {
+      id: "i49",
+      niveau: 5,
+      notions: ["second-ordre", "rosser"],
+      type: "vraifaux",
+      affirmation: "Le théorème de Rosser pour les ω-modèles (« si T a un ω-modèle, T + « T n'a pas d'ω-modèle » en a un ») est le théorème de Rosser de 1936 qui remplace l'ω-cohérence par la cohérence.",
+      juste: false,
+      pourquoi: "Faux. Le théorème de 1936 améliore le premier théorème de Gödel (la phrase R n'exige que la cohérence). Le résultat sur les ω-modèles, attribué à Rosser (1937, avec la ω-règle), est une variante sémantique du second théorème : l'énoncé est différent, et il est démontré ici à la manière de Krivine.",
+    },
+  ]),
 };

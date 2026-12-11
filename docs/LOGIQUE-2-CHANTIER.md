@@ -66,3 +66,8 @@ Philosophie** (`/logique/philosophie`, sept domaines, même forme que les logiqu
   ressources), argumentation (justifier, calculer, conflits).
 - **16 h 15** — Les huit chapitres neufs d'argumentation audités (faits adoucis ou corrigés, versets contrôlés
   caractère par caractère, toutes les clés refaites, répétitions supprimées, renvois croisés) et publiés.
+- **16 h 45** — Vérifacteurs : huit chapitres (277 exercices), deux audits (faits adoucis ou corrigés, versets
+  contrôlés, nombres recalculés par script), publiés. Intégrations finies et publiées : propositionnelle (dix
+  chapitres sur quinze), prédicats (dix sur quinze), métathéorie (toute, avec le nouveau chapitre « Rappels de théorie
+  des ensembles »), méréologie (toute), manṭiq (six chapitres sur onze). Erreur du site corrigée : mawṣūl et mafṣūl
+  al-natāʾij étaient inversés.

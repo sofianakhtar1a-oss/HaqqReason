@@ -1,4 +1,7 @@
-import type { Chapitre } from "../types";
+import type { Chapitre, Exercice } from "../types";
+
+/** Les exercices du plus facile au plus difficile (tri stable : l'ordre d'écriture est gardé à niveau égal). */
+const parNiveau = (l: Exercice[]): Exercice[] => [...l].sort((a, b) => a.niveau - b.niveau);
 
 export const codage: Chapitre = {
   id: "codage",
@@ -16,6 +19,10 @@ export const codage: Chapitre = {
     { id: "lemme-diagonal", nom: "Le lemme diagonal (point fixe)" },
     { id: "tarski", nom: "Indéfinissabilité de la vérité (Tarski)" },
     { id: "menteur", nom: "Le Menteur, formel et informel, et la phrase de Gödel" },
+    { id: "boucles-bornees", nom: "Calculer sur les codes avec des boucles bornées (décodage, concaténation, axiomes)" },
+    { id: "restes-chinois", nom: "Le théorème des restes chinois" },
+    { id: "beta", nom: "La fonction β de Gödel et la représentation de la récursion" },
+    { id: "reels", nom: "Les réels et la diagonale de Cantor : ℝ n'est pas dénombrable" },
   ],
   sections: [
     {
@@ -32,6 +39,7 @@ export const codage: Chapitre = {
           t: [
             "En 1931, Kurt Gödel publie « Sur les propositions formellement indécidables des *Principia Mathematica* et des systèmes apparentés ». L'article inaugure une technique, l'**arithmétisation de la syntaxe**, qui sert encore partout : en théorie de la calculabilité, en théorie de la démonstration, en informatique théorique.",
             "Gödel travaille dans un système de type théorie des types. Aujourd'hui, on isole ce dont la preuve a vraiment besoin : une théorie arithmétique très faible, la théorie de Robinson **Q**, et des fonctions récursives. C'est ce cadre que suit le chapitre.",
+            "Coder les formules, les démonstrations et les programmes par des nombres, c'est ce que fait aujourd'hui tout ordinateur ; en 1931, l'idée est neuve. Gödel manie déjà des fonctions calculables (les fonctions récursives primitives) cinq ans avant la machine de Turing et le théorème d'indécidabilité de la logique du premier ordre (1936) : l'arithmétisation de la syntaxe est un précurseur de l'informatique.",
           ],
         },
         {
@@ -64,6 +72,11 @@ export const codage: Chapitre = {
             { titre: "Variables", t: "Les variables $x₀$, $x₁$, $x₂$… reçoivent les nombres 11, 12, 13… : la variable $x_i$ ↦ 11 + i." },
             { titre: "Connecteurs abrégés", t: "Les autres connecteurs et ∃ sont des abréviations : $φ ∧ ψ$ est ¬(φ → ¬ψ), ∃ est ¬∀¬, etc. Le langage codé est donc minimal." },
           ],
+        },
+        {
+          b: "ex",
+          titre: "l'idée du codage : l'ASCII",
+          t: "Un ordinateur code déjà les textes par des nombres. En ASCII, la lettre A vaut 65 et B vaut 66, soit 01000001 et 01000010 sur 8 bits ; la chaîne BAC se code en juxtaposant les trois octets, 010000100100000101000011, et on la décode en découpant en paquets de 8 bits. Le codage de Gödel suit la même idée ; mais, comme on veut un **seul** entier par formule et un décodage purement arithmétique, on remplace la juxtaposition par un produit de puissances de nombres premiers.",
         },
         {
           b: "h",
@@ -120,6 +133,11 @@ export const codage: Chapitre = {
           t: "Le chiffre n̄ de l'entier $n$ (le terme obtenu en écrivant $n$ fois $s$ devant $0$, défini avec son piège au chapitre « L'arithmétique formelle ») est la façon qu'a la théorie de désigner un nombre particulier ; ici, on l'écrit en préfixe : 3̄ est sss0. Quand on dit que la formule A **parle** du nombre ⌜φ⌝, on veut dire que A contient le chiffre ⌜φ⌝̄, c'est-à-dire le terme clos formé de ⌜φ⌝ fois le symbole s suivi de 0 : un terme énorme, qu'on n'écrit jamais, qu'on désigne. Le numéro d'un chiffre est donc facile à calculer : le chiffre 3̄ est la chaîne s, s, s, 0 de codes 2, 2, 2, 1, et son numéro est 2² × 3² × 5² × 7¹ = 4 × 9 × 25 × 7 = **6 300**.",
         },
         {
+          b: "rem",
+          titre: "un nombre n'est pas son écriture",
+          t: "L'entier sept s'écrit 7, VII, « sept », 111 en base 2 ou, dans le langage de l'arithmétique, s(s(s(s(s(s(s(0))))))) (voir le piège « ne confonds pas l'entier et son chiffre » du chapitre « L'arithmétique formelle »). Le nom d'une chose n'est pas la chose : le mot « table » n'a pas quatre pieds. Pour la suite, seule compte l'**existence** d'un codage et d'un décodage calculables ; les rouages varient d'un manuel à l'autre, et le codage est inutilisable en pratique (les numéros de Gödel sont gigantesques).",
+        },
+        {
           b: "h",
           t: "Substituer un chiffre : la fonction clé",
         },
@@ -130,6 +148,56 @@ export const codage: Chapitre = {
         {
           b: "p",
           t: "C'est la fonction de substitution $sub(m, n)$, qui, au numéro m d'une formule à variable libre x₀ et à n, associe le numéro de la phrase obtenue. Il suffit d'un calcul fini sur les exposants (parcourir les facteurs de m, remplacer chaque exposant 11 par la suite des exposants de n̄, recalculer le produit). Sa **diagonale** $d(m) = sub(m, m)$ sera le cœur du lemme diagonal.",
+        },
+      ],
+    },
+    {
+      id: "boucles",
+      titre: "Calculer sur les codes avec des boucles bornées",
+      blocs: [
+        {
+          b: "p",
+          t: "Qu'est-ce que calculer « facilement » sur les codes ? On s'interdit les boucles « tant que » dont on ignore si elles s'arrêtent, et on ne programme qu'avec des boucles « pour » dont le nombre d'itérations est **borné d'avance** en fonction de l'entrée : ce sont exactement les fonctions récursives primitives (chapitre « L'arithmétique formelle »). Voici comment on programme le décodage, la concaténation, la substitution et la reconnaissance des axiomes.",
+        },
+        {
+          b: "thm",
+          nom: "Lemme de majoration",
+          t: "Si n = π₁^α₁ × … × π_l^α_l, où π₁ < π₂ < … sont les nombres premiers consécutifs 2, 3, 5… et tous les α_i sont au moins 1, alors l ≤ log₂ n et chaque α_i ≤ log₂ n.",
+          preuve: "Chaque premier vaut au moins 2, donc n ≥ π₁ × … × π_l ≥ 2^l, d'où l ≤ log₂ n. De même n ≥ π_i^α_i ≥ 2^α_i, d'où α_i ≤ log₂ n.",
+        },
+        {
+          b: "p",
+          t: "Le lemme borne le nombre d'itérations. Pour décoder n, on fait varier k de 1 à ⌊log₂ n⌋ : on calcule l'exposant c_k du k-ième premier dans n, et on s'arrête au premier exposant nul. Il reste à vérifier que, une fois divisé par tous les π_k^c_k trouvés, n donne 1 : sinon, un facteur premier a été oublié, et n n'est pas un numéro de Gödel (le numéro 3 = π₂ n'est divisible par aucune puissance de 2, mais il l'est par 3 : l'exposant de 2 est nul, le reste vaut 3, et on rejette). Enfin, on transforme chaque c_k en symbole par la table des codes.",
+        },
+        {
+          b: "liste",
+          items: [
+            "**Divisibilité** sans boucle « tant que » : pour i de 1 à n, remplacer n par n − d ; si le résultat atteint 0, répondre « oui » ; s'il devient négatif, « non ». Le cas d = 0 se traite à part (seul 0 est divisible par 0 ; sinon n ne diminue pas).",
+            "**Primalité, quotient, exposant** : définis par minimum borné et quantifications bornées dans la boîte à outils du chapitre « L'arithmétique formelle » ; pour l'exposant de p dans n, l'itération est bornée par le lemme ci-dessus.",
+            "**Premier suivant** : le postulat de Bertrand (démontré par Tchebychev) assure un nombre premier entre m + 1 et 2m ; il suffit de tester m + 1, …, 2m. On en déduit la liste des premiers jusqu'à un rang K.",
+          ],
+        },
+        {
+          b: "p",
+          t: "On reconnaît ensuite les termes par un algorithme récursif : *est_terme(n)* décode n en un mot P et répond « oui » si P est 0 ou une variable ; si P s'écrit s Q, il répond est_terme(Q) ; si P s'écrit (Q + R) ou (Q × R), il cherche, parmi les positions de P (en nombre borné), celle où couper en deux termes, et répond est_terme(Q) et est_terme(R) ; sinon « non ». La profondeur des appels est inférieure à la longueur du mot, donc à log₂ n, donc bornée : la récursion se simule par des boucles bornées et une pile. Les parenthèses sont indispensables : sans elles, t₁ + t₂ × t₃ serait ambigu. De la même façon, on reconnaît les formules (x = ∀ n'en est pas une) et les phrases.",
+        },
+        {
+          b: "def",
+          titre: "concaténation de deux mots sur leurs numéros",
+          t: "Soit n = π₁^α₁ … π_l^α_l le numéro d'un mot de longueur l, et m = π₁^β₁ … π_{l'}^β_{l'} celui d'un mot de longueur l'. Le mot obtenu en les mettant bout à bout a pour numéro n ∗ m = n × π_{l+1}^β₁ × … × π_{l+l'}^β_{l'} : on garde n et on décale de l crans les exposants de m. C'est un produit fini, donc calculable par des boucles bornées.",
+        },
+        {
+          b: "ex",
+          titre: "concaténer 0 = et 0",
+          t: "Le mot 0 = a pour numéro 2¹ × 3⁵ = 486 (longueur 2) ; le mot 0 a pour numéro 2. La concaténation est 486 × 5¹ = 2 430 : le numéro de la formule $0 = 0$, calculé plus haut.",
+        },
+        {
+          b: "p",
+          t: "Reste la **longueur** d'un mot : c'est le plus petit i ≤ n tel que π_{i+1} ne divise pas n. Et la **substitution** sub(p, v, n) se décompose en fonctions primitives récursives : on lit chaque exposant c_i de p ; s'il vaut v (le code de la variable), on le remplace, par concaténation, par le chiffre de n ; sinon on le recopie. De même, « être une variable », « un terme », « une formule » sont des prédicats primitifs récursifs.",
+        },
+        {
+          b: "p",
+          t: "Pour une théorie T comme PA, décider si n est le numéro d'un axiome se fait ainsi. On compare n aux numéros des axiomes finis (les sept de Q, par exemple). Pour le schéma de récurrence, il y a une infinité d'axiomes ; mais, dans un axiome donné, la formule φ et les variables x, y sont des morceaux du mot de numéro n, donc leurs numéros sont inférieurs ou égaux à n. On cherche φ, x, y avec des numéros ≤ n tels que φ soit une formule, x et y des variables, et que n soit le numéro de l'axiome de récurrence de φ : ce sont des quantificateurs **bornés**, et le prédicat « n est un axiome de PA » est donc récursif primitif.",
         },
       ],
     },
@@ -196,7 +264,7 @@ export const codage: Chapitre = {
           preuve: [
             "La preuve est longue ; voici ses étapes (le détail est dans Boolos-Burgess-Jeffrey, Smith, Mendelson, ou Enderton).",
             "Étape 1. Les fonctions de base (zéro, successeur, projections) sont représentées par des formules évidentes ; la composition se traduit par une quantification existentielle : Φ_h(x⃗, y) := ∃z⃗ (Φ_g₁(x⃗, z₁) ∧ … ∧ Φ_f(z⃗, y)).",
-            "Étape 2. La récursion primitive se code par la **fonction β de Gödel** : on exprime « il existe une suite finie (a₀, …, a_n) qui calcule les valeurs successives » en codant la suite par deux nombres c et d, de sorte que β(c, d, i) = a_i, avec β définie à partir du reste de la division par 1 + (i+1)d. Le lemme chinois des restes assure qu'on code toute suite finie ainsi, et la formule de β est construite avec + et × seulement.",
+            "Étape 2. La récursion primitive se code par la **fonction β de Gödel** : on exprime « il existe une suite finie (a₀, …, a_n) qui calcule les valeurs successives » en codant la suite par deux nombres c et d, de sorte que β(c, d, i) = a_i, avec β définie à partir du reste de la division par 1 + (i+1)d. Le lemme chinois des restes assure qu'on code toute suite finie ainsi, et la formule de β est construite avec + et × seulement. La preuve est détaillée, pour PA, dans la section suivante, qui dit aussi ce qui change pour Q.",
             "Étape 3. La minimisation (μ) se traite en exprimant « y est le plus petit entier tel que… ». Dans tous les cas, il faut que Q démontre ce qu'il faut : pour chaque cas numérique, que la formule est vraie ; et, pour l'unicité de la valeur, que Q démontre « y ≤ m pour tout y qui satisfait la formule » (c'est le lemme d'ordre dans Q, voir ci-dessous).",
           ],
         },
@@ -223,6 +291,123 @@ export const codage: Chapitre = {
           b: "rem",
           titre: "Pourquoi Q suffit",
           t: "Q n'a pas d'induction et ne démontre aucune loi générale (voir le piège « Q est très faible » du chapitre « L'arithmétique formelle »). Mais elle démontre tous les cas **numériques**, et c'est tout ce qu'exige la représentabilité : il lui suffit de savoir calculer.",
+        },
+      ],
+    },
+    {
+      id: "beta",
+      titre: "La fonction β de Gödel et la représentation en détail",
+      blocs: [
+        {
+          b: "p",
+          t: "Voici, en détail, comment on démontre que toute fonction récursive est représentable. On commence par les bases de la représentabilité, puis on construit la fonction β, qui joue le rôle d'une mémoire, et enfin on représente la récurrence. Les démonstrations de cette section sont faites dans PA ; la fin de la section dit ce qui change pour Q.",
+        },
+        {
+          b: "thm",
+          nom: "Exactitude et unicité",
+          t: "Une fonction f est représentable dans T par Φ(x, y) si et seulement si, pour tout entier n, en posant m = f(n) : (exactitude) T ⊢ Φ(n̄, m̄) ; (unicité) T ⊢ ∀y (Φ(n̄, y) → y = m̄).",
+          preuve: "Si T ⊢ ∀y (Φ(n̄, y) ↔ y = m̄), l'instance y = m̄ donne T ⊢ Φ(n̄, m̄) (exactitude) et le sens de gauche à droite est l'unicité. Réciproquement, supposons les deux conditions. Le sens de gauche à droite de l'équivalence est l'unicité. Pour l'autre sens, de y = m̄ et de Φ(n̄, m̄) on tire Φ(n̄, y) (remplacement d'égaux) ; on généralise sur y.",
+        },
+        {
+          b: "ex",
+          titre: "représenter f(x) = 2x + 1",
+          t: "On ne peut pas écrire y = 2x + 1 : 2 et 1 ne sont pas des symboles du langage. La bonne formule est Φ(x, y) : y = s(s(0) × x), « y est le successeur de deux fois x ». Pour chaque n, Q calcule sur les chiffres : s(s(0) × n̄) est le chiffre de 2n + 1, ce qui donne l'exactitude, et l'unicité vient de ce que y = t, où t est un terme clos, a pour seule valeur celle de t. Deux ratés typiques : Φ(x, y) : y = y est exacte mais pas unique (elle accepte toute valeur) ; pour f(x) = x, Φ(x, y) : y = s(x) est unique mais pas exacte (elle ne démontre jamais Φ(n̄, n̄), puisque n̄ = s(n̄) est réfutable).",
+        },
+        {
+          b: "thm",
+          nom: "Fonction caractéristique et relation",
+          t: "Une relation R est représentable dans T si et seulement si sa fonction caractéristique χ_R l'est (on suppose que T démontre ¬(1̄ = 0̄), ce que fait Q).",
+          preuve: [
+            "(⇒) Soit ρ(x) qui représente R. La formule Φ(x, y) : (ρ(x) ∧ y = 1̄) ∨ (¬ρ(x) ∧ y = 0̄) représente χ_R. Si R(n), T ⊢ ρ(n̄), donc T ⊢ Φ(n̄, 1̄) (exactitude) ; pour l'unicité, de Φ(n̄, y) on tire y = 1̄, car la seconde branche contredit ρ(n̄). Si R(n) est fausse, T ⊢ ¬ρ(n̄), et le raisonnement est symétrique avec 0̄.",
+            "(⇐) Soit Φ(x, y) qui représente χ_R ; on pose ρ(x) := Φ(x, 1̄). Si R(n), χ_R(n) = 1 et l'exactitude donne T ⊢ Φ(n̄, 1̄). Sinon χ_R(n) = 0, donc T ⊢ Φ(n̄, 0̄) et, par l'unicité, T ⊢ Φ(n̄, 1̄) → 1̄ = 0̄ ; comme T ⊢ ¬(1̄ = 0̄), on obtient T ⊢ ¬Φ(n̄, 1̄).",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "Fonctions de base et composition",
+          t: "Les fonctions de base sont représentables, par y = 0 (zéro), y = s(x) (successeur) et y = x_i (projection P_i^p). Si g est représentée par P₀(w₁, …, w_q, y) et si f₁, …, f_q sont représentées par P₁(x, w₁), …, P_q(x, w_q), alors la composée h(x) = g(f₁(x), …, f_q(x)) est représentée par P_h(x, y) : ∃w₁ … ∃w_q (P₀(w₁, …, w_q, y) ∧ P₁(x, w₁) ∧ … ∧ P_q(x, w_q)). Les w_i mémorisent les résultats intermédiaires.",
+          preuve: [
+            "Fonctions de base : pour le successeur et un entier n, Φ(n̄, y) est y = s(n̄), qui est, au mot près, y = (n + 1)‾ : l'équivalence ∀y (Φ(n̄, y) ↔ y = (n + 1)‾) est un théorème de la logique pure, sans aucun axiome de Peano. Même chose pour y = 0 et pour y = x_i.",
+            "Composition (cas q = 1, p = 1 ; le cas général est identique). Soit n un entier, k = f(n), m = g(k) = h(n). *Exactitude* : T ⊢ P₁(n̄, k̄) et T ⊢ P₀(k̄, m̄), donc, par introduction de ∃ avec le témoin w = k̄, T ⊢ P_h(n̄, m̄). *Unicité* : supposons P₁(n̄, w) ∧ P₀(w, y). L'unicité de P₁ donne w = k̄, donc P₀(k̄, y), et l'unicité de P₀ donne y = m̄.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "Le reste de la division euclidienne",
+          t: "La fonction reste(b, a) est représentable par R(a, b, r) : (a = 0 ∧ r = b) ∨ ∃q ≤ b (b = q × a + r ∧ r < a), où ∃q ≤ b abrège ∃q (q ≤ b ∧ …) et où le premier cas traite la convention reste(b, 0) = b.",
+          preuve: "Pour des chiffres ā et b̄, les quantificateurs sont bornés : q ≤ b̄ et r < ā n'ont qu'un nombre fini de valeurs, chacune un chiffre (Q démontre y ≤ n̄ → y = 0̄ ∨ … ∨ y = n̄). L'existence et l'unicité du reste se ramènent alors à un nombre fini de calculs sur des chiffres, que Q fait déjà.",
+        },
+        {
+          b: "h",
+          t: "Le théorème des restes chinois",
+        },
+        {
+          b: "thm",
+          nom: "Restes chinois",
+          t: "Si a et b sont premiers entre eux, pour tous α et β il existe x tel que x ≡ α (mod a) et x ≡ β (mod b). Plus généralement, si a₁, …, a_l sont deux à deux premiers entre eux et n₁, …, n_l quelconques, il existe x avec x ≡ n_i (mod a_i) pour tout i.",
+          preuve: [
+            "Deux modules. L'application φ qui, à la classe de x modulo ab, associe le couple (classe modulo a, classe modulo b) est bien définie (si x = y + kab, alors x ≡ y modulo a et modulo b) et additive. Elle est injective : si x ≡ 0 modulo a et modulo b, alors x = k₁a = k₂b, donc b divise k₁a ; comme a et b sont premiers entre eux, le lemme de Gauss donne b | k₁, donc ab | x. Les ensembles de départ et d'arrivée ayant le même nombre d'éléments (ab), φ est bijective : tout couple (α, β) a un antécédent.",
+            "Plusieurs modules : récurrence sur l, en regroupant les deux premiers modules, dont le produit reste premier avec les suivants.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "trois signes qui se ressemblent",
+          t: "Le signe ≡ a ici un sens de **congruence** : x ≡ y (mod n) signifie que n divise x − y. Il ne faut le confondre ni avec l'équivalence logique φ ≡ ψ du métalangage entre deux formules, ni avec le connecteur ↔ du langage-objet (ni avec ⇔ ou « si et seulement si » du métalangage). De même, p | a se lit « p divise a » et n'est pas le trait de Sheffer.",
+        },
+        {
+          b: "thm",
+          nom: "La fonction β de Gödel",
+          t: "Posons β(a, b, i) := le reste de la division euclidienne de b par a × (i + 1) + 1. Pour tout entier l et toute suite (n₀, …, n_{l−1}) d'entiers, il existe deux entiers a et b tels que β(a, b, i) = n_i pour i = 0, …, l − 1. Deux nombres suffisent donc à stocker une liste de longueur quelconque : c'est la mémoire dont a besoin une récurrence.",
+          preuve: [
+            "Choisissons m ≥ max(l, n₀, …, n_{l−1}), m ≥ 1, et posons a = m!. Les modules M_j = a × j + 1, pour j = 1, …, l (soit i + 1 = j), conviennent.",
+            "(1) *Ils sont deux à deux premiers entre eux.* Si un nombre premier p divisait M_i et M_j avec i < j, il diviserait leur différence a × (j − i), donc a ou j − i. Comme 0 < j − i < l ≤ m, tout diviseur premier de j − i est inférieur ou égal à m, donc divise m! = a. Dans les deux cas, p divise a ; comme p divise aussi a × i + 1, p divise 1 : absurde.",
+            "(2) *Ils dépassent les n_i.* M_j > a = m! ≥ m ≥ n_i.",
+            "(3) Les restes chinois fournissent b avec b ≡ n_{j−1} (mod M_j) pour tout j. Comme n_{j−1} < M_j, c'est le reste de la division de b par M_j : β(a, b, j − 1) = n_{j−1}.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "pourquoi β, et non 2^n₁ × 3^n₂ × 5^n₃ … ?",
+          t: "On aurait pu coder une suite par des puissances de nombres premiers, comme pour les numéros de Gödel. Mais le langage de l'arithmétique n'a ni exponentielle ni puissance : pour calculer x^n, il faut calculer x, x², x³… par récurrence, c'est-à-dire justement ce qu'on cherche à représenter (cercle vicieux). La fonction β, elle, n'emploie que l'addition et la multiplication. Une fois la récurrence représentée, on pourra utiliser des listes finies dans le langage.",
+        },
+        {
+          b: "thm",
+          nom: "β est récursive primitive et représentable",
+          t: "β est récursive primitive : β(a, b, i) = reste(b, a × (i + 1) + 1), avec reste(b, c) = min{r ≤ b | ∃q ≤ b, b = q × c + r}, un minimum borné d'un prédicat à quantification bornée (la borne b, un peu large, englobe le cas c = 0). Elle est représentable par B(a, b, i, r) : ∃q ≤ b (b = q × (a × s(i) + 1) + r ∧ r < a × s(i) + 1), où 1 abrège s(0).",
+        },
+        {
+          b: "h",
+          t: "Représenter la récurrence",
+        },
+        {
+          b: "p",
+          t: "Soit f définie par f(x, 0) = g(x) et f(x, y + 1) = h(x, y, f(x, y)), où g et h sont représentées par P_g(x, u) et P_h(x, i, u, v). Pour représenter f, on dit : « il existe une suite z₀, …, z_y, stockée dans deux entiers a et b au moyen de β, dont le premier terme est g(x), dont chaque terme se déduit du précédent par h, et dont le dernier est z. »",
+        },
+        {
+          b: "liste",
+          items: [
+            "*Init(a, b, x)* : ∃u (B(a, b, 0, u) ∧ P_g(x, u)) — le terme d'indice 0 est g(x).",
+            "*Trans(a, b, x, y)* : ∀i < y ∃u ∃v (B(a, b, i, u) ∧ B(a, b, s(i), v) ∧ P_h(x, i, u, v)) — pour chaque indice i < y, u est le terme d'indice i, v celui d'indice i + 1, et v = h(x, i, u).",
+            "*P_f(x, y, z)* : ∃a ∃b (Init(a, b, x) ∧ Trans(a, b, x, y) ∧ B(a, b, y, z)) — le terme d'indice y est z.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "P_f représente f",
+          t: "Si g et h sont représentables dans PA, la fonction f définie par récurrence est représentée par P_f dans PA.",
+          preuve: [
+            "*Exactitude.* Fixons n et l, posons z₀ = g(n), z_{i+1} = h(n, i, z_i), donc m = f(n, l) = z_l. On choisit a et b (existence par β) tels que β(a, b, i) = z_i pour 0 ≤ i ≤ l. (1) B(ā, b̄, 0̄, z̄₀) et P_g(n̄, z̄₀) sont démontrables : PA ⊢ Init(ā, b̄, n̄), avec le témoin u = z̄₀. (2) Pour chaque i < l, PA ⊢ B(ā, b̄, ī, z̄_i) ∧ B(ā, b̄, (i + 1)‾, z̄_{i+1}) ∧ P_h(n̄, ī, z̄_i, z̄_{i+1}) ; comme PA démontre ∀i (i < l̄ → i = 0̄ ∨ … ∨ i = (l − 1)‾) (déjà dans Q), PA ⊢ Trans(ā, b̄, n̄, l̄). (3) PA ⊢ B(ā, b̄, l̄, m̄). Donc PA ⊢ P_f(n̄, l̄, m̄).",
+            "*Unicité.* On montre, pour chaque k ≤ l, par une récurrence **de la métathéorie** sur l'entier explicite k (et non par le schéma de récurrence de PA), que PA ⊢ ∀a ∀b (Init(a, b, n̄) ∧ Trans(a, b, n̄, k̄) → ∀u (B(a, b, k̄, u) → u = z̄_k)). Pour k = 0 : Init fournit u′ avec B(a, b, 0, u′) ∧ P_g(n̄, u′) ; l'unicité de P_g donne u′ = z̄₀, et l'unicité de B (le reste est unique) donne u = u′. Hérédité : Trans(a, b, n̄, (k + 1)‾) entraîne Trans(a, b, n̄, k̄) et l'instance i = k̄, qui fournit u′ et v′ avec B(a, b, k̄, u′), B(a, b, (k + 1)‾, v′) et P_h(n̄, k̄, u′, v′) ; l'hypothèse donne u′ = z̄_k, l'unicité de P_h donne v′ = z̄_{k+1}, et celle de B donne u = v′. Pour k = l, on obtient PA ⊢ ∀z (P_f(n̄, l̄, z) → z = m̄).",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "PA ou Q ?",
+          t: [
+            "La preuve ci-dessus utilise l'induction, et c'est important. L'unicité de B (« le reste est unique » pour des a, b, i variables) est l'unicité de la division euclidienne, que PA démontre par récurrence et que Q ne démontre pas : Q n'a pas de schéma de récurrence. La récurrence de la métathéorie, sur l'entier k, ne coûte rien : elle ne porte que sur un nombre fini d'étapes explicites. Mais l'unicité de la division, elle, demande l'induction *dans la théorie*.",
+            "Le théorème de représentabilité reste pourtant vrai dans Q, au prix d'un artifice : on part d'une définition Σ₁ du graphe de f, ∃w δ(x, y, w) avec δ à quantificateurs bornés (et y ≤ w), et on remplace la formule par la version « plus petit témoin » : ∃w (δ(x, y, w) ∧ ∀v < w ∀z ≤ v ¬δ(x, z, v)). Q démontre que tout w est comparable à un chiffre (∀w (w ≤ n̄ ∨ n̄ ≤ w)), ce qui suffit à l'unicité. La preuve se trouve dans les traités de Boolos, Burgess et Jeffrey, et de Smith.",
+          ],
         },
       ],
     },
@@ -299,6 +484,22 @@ export const codage: Chapitre = {
         {
           b: "p",
           t: "Dans chaque cas, on dresse un tableau (qui aime qui, qui appartient à qui, qui s'arrête sur quoi, qui prouve quoi), on lit la diagonale, on la renverse, et on obtient un objet qui ne figure nulle part dans le tableau. La nouveauté de Gödel, c'est d'avoir pu **fabriquer le tableau et la diagonale à l'intérieur de l'arithmétique**, avec un énoncé qui est lui-même la ligne manquante.",
+        },
+        {
+          b: "thm",
+          nom: "ℝ n'est pas dénombrable (Cantor, 1874 puis 1891)",
+          t: "L'intervalle [0, 1[ n'est pas dénombrable ; donc ℝ non plus.",
+          preuve: "Supposons [0, 1[ dénombrable : on numérote ses éléments x₁, x₂, x₃, … Écrivons chacun en décimales (0,189335…, 0,772004…), en prenant l'écriture **sans queue de 9** (0,123999… se note 0,124000…), de sorte que l'écriture de chaque réel soit unique. On définit x′ par ses décimales : la k-ième décimale de x′ vaut 2 si celle de x_k vaut 1, et 1 sinon. Le réel x′ appartient à [0, 1[ (ses décimales sont 1 ou 2 : pas de queue de 9) ; mais il diffère de chaque x_k par sa k-ième décimale, et les écritures étant uniques, il est différent de chaque x_k. Contradiction.",
+        },
+        {
+          b: "rem",
+          titre: "pourquoi 1 et 2 plutôt que « chiffre + 1 » ?",
+          t: "L'unicité de l'écriture décimale est le point délicat : 0,4999… et 0,5 sont le même réel, et deux listes de décimales différentes pourraient désigner le même nombre. En ne choisissant que des décimales 1 ou 2 pour x′, on évite à la fois les queues de 9 et ce piège. Le procédé « lire la diagonale et la changer » est celui qui donne leur nom à la diagonalisation de Gödel.",
+        },
+        {
+          b: "rem",
+          titre: "les réels et les parties de ℕ",
+          t: "Un réel de [0, 1[ s'écrit en binaire x = 0,a₁a₂a₃… = Σ a_n 2^(−n), avec des chiffres 0 ou 1 : c'est une suite de {0, 1}^ℕ. Une partie A de ℕ correspond de même à sa suite indicatrice (1 en position n si n ∈ A). La correspondance est presque bijective : seuls les nombres de la forme k/2^j ont deux écritures (0,0111… = 0,1000…). Avec le théorème de Cantor-Bernstein (chapitre « Rappels de théorie des ensembles »), [0, 1[, {0, 1}^ℕ et 𝒫(ℕ) ont donc le même cardinal, noté 2^ℵ₀, strictement plus grand que celui de ℕ.",
         },
       ],
     },
@@ -436,7 +637,7 @@ export const codage: Chapitre = {
       ],
     },
   ],
-  exercices: [
+  exercices: parNiveau([
     {
       id: "c01",
       niveau: 1,
@@ -800,5 +1001,183 @@ export const codage: Chapitre = {
       juste: false,
       pourquoi: "Faux. φ est θ(m̄) où m est le numéro de la formule θ, plus courte que φ : φ contient le chiffre de m, non celui de ⌜φ⌝ (qui serait plus long qu'elle). L'auto-référence est indirecte : $d(m)$ = ⌜φ⌝, et la théorie le sait grâce à Diag.",
     },
-  ],
+    {
+      id: "c35",
+      niveau: 1,
+      notions: ["numerotation"],
+      type: "nombre",
+      question: "En ASCII, chaque lettre se code sur 8 bits. Combien de bits faut-il pour la chaîne BAC, par juxtaposition des codes des trois lettres ?",
+      reponse: 24,
+      pourquoi: "Trois lettres de 8 bits chacune : 3 × 8 = 24 bits. C'est le codage par juxtaposition, que le codage de Gödel remplace par un produit de puissances de nombres premiers pour obtenir un seul entier.",
+    },
+    {
+      id: "c36",
+      niveau: 2,
+      notions: ["boucles-bornees"],
+      type: "nombre",
+      question: "Pour décoder n = 85 050 par des boucles bornées, combien d'itérations au plus (⌊log₂ n⌋) le lemme de majoration autorise-t-il ?",
+      reponse: 16,
+      pourquoi: "Comme 2¹⁶ = 65 536 ≤ 85 050 < 131 072 = 2¹⁷, ⌊log₂ 85 050⌋ = 16 : le numéro a au plus 16 facteurs premiers distincts et chaque exposant est au plus 16.",
+    },
+    {
+      id: "c37",
+      niveau: 3,
+      notions: ["boucles-bornees","numerotation"],
+      type: "vraifaux",
+      affirmation: "L'entier 3 est le numéro de Gödel d'une chaîne de symboles.",
+      juste: false,
+      pourquoi: "Faux. 3 est le deuxième nombre premier, mais 2 ne le divise pas : l'exposant du premier nombre premier est nul, et les nombres premiers qui divisent 3 ne sont pas consécutifs depuis 2. Le décodage rejette 3 en constatant que, après division par les puissances trouvées, il reste 3 et non 1.",
+    },
+    {
+      id: "c38",
+      niveau: 3,
+      notions: ["boucles-bornees"],
+      type: "nombre",
+      question: "Avec la convention du chapitre, le mot « 0 = » a pour numéro 2 × 3⁵ = 486 et le mot « 0 » a pour numéro 2. Quel est le numéro de leur concaténation ?",
+      reponse: 2430,
+      pourquoi: "On garde 486 et on décale d'un cran l'exposant de 2 (longueur du premier mot : 2) : 486 × 5¹ = 2 430, le numéro de la formule 0 = 0.",
+    },
+    {
+      id: "c39",
+      niveau: 4,
+      notions: ["boucles-bornees"],
+      type: "vraifaux",
+      affirmation: "Pour trouver le nombre premier qui suit m, il suffit de tester les entiers m + 1, …, 2m, ce qui est une boucle bornée.",
+      juste: true,
+      pourquoi: "Vrai. Le postulat de Bertrand, démontré par Tchebychev, assure qu'il existe un nombre premier entre m + 1 et 2m (pour m ≥ 1). La recherche est donc bornée par m, sans boucle « tant que ».",
+    },
+    {
+      id: "c40",
+      niveau: 3,
+      notions: ["restes-chinois"],
+      type: "nombre",
+      question: "Quel est le plus petit entier naturel x tel que x ≡ 2 (mod 3) et x ≡ 3 (mod 5) ?",
+      reponse: 8,
+      pourquoi: "Les entiers congrus à 3 modulo 5 sont 3, 8, 13… ; 3 est divisible par 3, tandis que 8 = 2 × 3 + 2. Les modules 3 et 5 étant premiers entre eux, la solution est unique modulo 15 : 8, 23, 38…",
+    },
+    {
+      id: "c41",
+      niveau: 4,
+      notions: ["restes-chinois"],
+      type: "vraifaux",
+      affirmation: "Le système x ≡ 1 (mod 4), x ≡ 2 (mod 6) a une solution entière.",
+      juste: false,
+      pourquoi: "Faux. Les modules 4 et 6 ne sont pas premiers entre eux (leur plus grand diviseur commun est 2) et le théorème ne s'applique pas ; ici il n'y a pas de solution, car x ≡ 1 modulo 4 force x impair, alors que x ≡ 2 modulo 6 force x pair.",
+    },
+    {
+      id: "c42",
+      niveau: 3,
+      notions: ["beta"],
+      type: "nombre",
+      question: "Avec β(a, b, i) = reste de la division de b par a × (i + 1) + 1, que vaut β(2, 17, 2) ?",
+      reponse: 3,
+      pourquoi: "Le module est 2 × 3 + 1 = 7 ; 17 = 2 × 7 + 3, donc le reste est 3.",
+    },
+    {
+      id: "c43",
+      niveau: 4,
+      notions: ["beta"],
+      type: "nombre",
+      question: "Avec la même fonction β, que vaut β(5, 100, 0) ?",
+      reponse: 4,
+      pourquoi: "Le module est 5 × 1 + 1 = 6 ; 100 = 16 × 6 + 4, donc le reste est 4.",
+    },
+    {
+      id: "c44",
+      niveau: 5,
+      notions: ["beta","restes-chinois"],
+      type: "qcm",
+      question: "Dans la preuve d'existence de β, pourquoi choisit-on a = m! avec m ≥ l ?",
+      options: [
+        { t: "Pour que les modules a × j + 1 (j = 1, …, l) soient deux à deux premiers entre eux, ce que le théorème des restes chinois exige.", juste: true, pourquoi: "Un premier qui diviserait a × i + 1 et a × j + 1 diviserait a × (j − i), donc a ou j − i ; or tout diviseur premier de j − i est au plus m, donc divise m! = a ; il diviserait alors 1." },
+        { t: "Pour que tous les modules soient des nombres premiers.", pourquoi: "Les modules a × j + 1 ne sont pas premiers en général ; on a seulement besoin qu'ils soient premiers entre eux deux à deux." },
+        { t: "Pour que β soit une fonction à valeurs dans {0, 1}.", pourquoi: "β prend n'importe quelle valeur entière : elle doit retrouver tous les n_i." },
+        { t: "Pour éviter d'utiliser l'addition.", pourquoi: "Au contraire : β n'emploie que l'addition et la multiplication, seules opérations du langage." },
+      ],
+    },
+    {
+      id: "c45",
+      niveau: 4,
+      notions: ["beta"],
+      type: "vraifaux",
+      affirmation: "On aurait pu stocker une suite d'entiers dans le langage de l'arithmétique par 2^n₁ × 3^n₂ × 5^n₃ × … sans aucune difficulté, ce qui aurait rendu la fonction β inutile.",
+      juste: false,
+      pourquoi: "Faux. Le langage de l'arithmétique n'a ni puissance ni exponentielle ; pour les définir, il faut déjà représenter une récurrence, ce qui est exactement ce que β permet. L'usage de puissances serait donc un cercle vicieux à ce stade.",
+    },
+    {
+      id: "c46",
+      niveau: 5,
+      notions: ["beta","representabilite"],
+      type: "vraifaux",
+      affirmation: "Dans la preuve que la formule P_f représente f, l'unicité se démontre par récurrence sur l à l'intérieur de PA, c'est-à-dire grâce au schéma de récurrence de PA.",
+      juste: false,
+      pourquoi: "Faux. C'est une récurrence de la métathéorie, sur l'entier explicite l (on produit une démonstration pour chaque k ≤ l). Le schéma de récurrence de PA sert ailleurs : à démontrer l'unicité de la division euclidienne, donc l'unicité de β.",
+    },
+    {
+      id: "c47",
+      niveau: 5,
+      notions: ["beta","representabilite"],
+      type: "qcm",
+      question: "Pourquoi la représentation de la récurrence par β est-elle faite dans PA, et non directement dans Q ?",
+      options: [
+        { t: "Parce que l'unicité de β (celle de la division euclidienne avec diviseur variable) demande l'induction, que Q n'a pas.", juste: true, pourquoi: "Q ne démontre pas l'unicité du reste pour des variables ; elle ne calcule que sur des chiffres. Pour Q, on utilise un autre artifice (le plus petit témoin)." },
+        { t: "Parce que Q ne représente aucune fonction récursive.", pourquoi: "Faux : toute fonction récursive est représentable dans Q (par une autre construction)." },
+        { t: "Parce que β n'est pas une fonction récursive primitive.", pourquoi: "β est récursive primitive." },
+        { t: "Parce que PA ne contient pas l'addition.", pourquoi: "PA contient l'addition et la multiplication." },
+      ],
+    },
+    {
+      id: "c48",
+      niveau: 3,
+      notions: ["reels"],
+      type: "vraifaux",
+      affirmation: "En écriture décimale, 0,4999… et 0,5 désignent le même réel ; c'est pourquoi la diagonale de Cantor sur les réels exige d'écarter les écritures à queue de 9.",
+      juste: true,
+      pourquoi: "Vrai. Sans cette précaution, la suite diagonale pourrait désigner un réel déjà présent dans la liste sous une autre écriture, et l'argument ne montrerait plus que ce réel est nouveau.",
+    },
+    {
+      id: "c49",
+      niveau: 4,
+      notions: ["reels","cantor"],
+      type: "qcm",
+      question: "Dans la diagonale de Cantor sur les décimales, pourquoi remplacer chaque décimale diagonale par 1 ou 2 ?",
+      options: [
+        { t: "Pour que le réel obtenu n'ait pas de queue de 9 et diffère de chaque x_k par une décimale, avec des écritures uniques.", juste: true, pourquoi: "Les décimales 1 et 2 écartent à la fois les queues de 9 et les queues de 0 problématiques ; l'écriture étant unique, une décimale différente suffit à distinguer deux réels." },
+        { t: "Parce qu'un réel ne peut avoir que des décimales 1 ou 2.", pourquoi: "Un réel a toutes sortes de décimales ; c'est un choix pour x′." },
+        { t: "Parce que la diagonale de Cantor ne fonctionne qu'en base 3.", pourquoi: "Elle fonctionne en toute base ; on peut aussi la faire sur des suites de 0 et de 1." },
+        { t: "Pour que x′ soit entier.", pourquoi: "x′ est dans [0, 1[." },
+      ],
+    },
+    {
+      id: "c50",
+      niveau: 3,
+      notions: ["representabilite"],
+      type: "vraifaux",
+      affirmation: "La formule Φ(x, y) : y = y représente la fonction successeur dans Q.",
+      juste: false,
+      pourquoi: "Faux. Elle est exacte (Q ⊢ (n + 1)‾ = (n + 1)‾, pure logique) mais n'a pas la condition d'unicité : elle est vraie de n'importe quel y, et Q ne démontre pas ∀y (y = y → y = (n + 1)‾).",
+    },
+    {
+      id: "c51",
+      niveau: 3,
+      notions: ["representabilite"],
+      type: "qcm",
+      question: "Laquelle de ces formules représente f(x) = 2x + 1 dans le langage de l'arithmétique ?",
+      options: [
+        { t: "y = s(s(0) × x)", juste: true, pourquoi: "Elle dit : y est le successeur de deux fois x. Pour chaque chiffre n̄, s(s(0) × n̄) est le chiffre de 2n + 1." },
+        { t: "y = 2x + 1", pourquoi: "2 et 1 ne sont pas des symboles du langage : ce n'est pas une formule." },
+        { t: "y = s(0) × x + s(0)", pourquoi: "Elle représente x + 1, pas 2x + 1." },
+        { t: "y = s(s(0)) × s(x)", pourquoi: "Elle représente 2(x + 1) = 2x + 2." },
+      ],
+    },
+    {
+      id: "c52",
+      niveau: 4,
+      notions: ["representabilite"],
+      type: "vraifaux",
+      affirmation: "Une relation R sur les entiers est représentable dans Q si et seulement si sa fonction caractéristique est représentable dans Q.",
+      juste: true,
+      pourquoi: "Vrai. De ρ qui représente R, on obtient (ρ(x) ∧ y = 1̄) ∨ (¬ρ(x) ∧ y = 0̄) qui représente χ_R ; de Φ qui représente χ_R, on obtient Φ(x, 1̄), qui représente R, en utilisant que Q démontre ¬(1̄ = 0̄).",
+    },
+  ]),
 };

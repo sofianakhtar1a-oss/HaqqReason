@@ -16,6 +16,12 @@ export const tasawwur: Chapitre = {
     { id: "kulli-juzi", nom: "Universel (kullī) et particulier (juzʾī)" },
     { id: "rapports-mots", nom: "Les rapports du mot au sens : univoque, analogique, homonyme, synonyme…" },
     { id: "inconnu", nom: "Le sujet jugé doit être connu : la règle d'al-Rāzī et l'inconnu absolu" },
+    { id: "operations", nom: "Concevoir, juger, raisonner : les trois opérations de l'esprit" },
+    { id: "rabita", nom: "Le concept relationnel (rābiṭa) ; juger, c'est poser ou retirer la relation" },
+    { id: "lazim-malzum", nom: "Lāzim, malzūm et le passage de l'esprit (intiqāl)" },
+    { id: "alam", nom: "Le nom propre (ʿalam) et la division du mot simple" },
+    { id: "fikr", nom: "Les deux mouvements de la pensée (fikr) et l'ordre d'exposition de la logique" },
+    { id: "inshaa-rang", nom: "Ordre, prière, requête : le rang de celui qui parle" },
   ],
   sections: [
     {
@@ -29,7 +35,22 @@ export const tasawwur: Chapitre = {
         {
           b: "def",
           titre: "connaissance (ʿilm)",
-          t: "La **connaissance** (ʿilm) est ici prise au sens le plus large : toute saisie qu'a l'esprit, qu'elle soit simple ou accompagnée d'un jugement, sans qu'on s'interroge encore sur son degré de certitude. Les manuels recensent plusieurs sens du mot (image de la chose dans l'intellect, présence chez le sujet, relation entre le connaissant et le connu) ; le logicien retient celui qu'on vient de dire.",
+          t: "La **connaissance** (ʿilm) est ici prise au sens le plus large : toute saisie qu'a l'esprit, qu'elle soit simple ou accompagnée d'un jugement, sans qu'on s'interroge encore sur son degré de certitude. Le mot se dit en plusieurs sens, que les manuels énumèrent ; la division en concept et jugement porte sur la saisie en général, quel qu'en soit le degré de certitude.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "**L'image** d'une chose, formée dans l'intellect.",
+            "**L'obtention** de cette image dans l'intellect.",
+            "**Ce qui est présent** auprès de celui qui perçoit.",
+            "**L'acceptation** de cette perception par l'âme.",
+            "**La relation** (iḍāfa) qui naît entre le connaissant et le connu.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Les quatre premiers sens sont ceux des philosophes ; le cinquième est celui des théologiens (mutakallimūn).",
         },
         {
           b: "def",
@@ -37,6 +58,7 @@ export const tasawwur: Chapitre = {
           t: [
             "Le **concept** (taṣawwur) est la saisie d'une chose sans aucun jugement. On se représente « Zayd », « debout », « triangle », « la liberté » : on les a à l'esprit, sans rien affirmer ni nier.",
             "Même une phrase entière peut n'être qu'un concept, si on la comprend sans la tenir pour vraie ou fausse : quelqu'un entend « Zayd est debout » sans savoir s'il faut le croire.",
+            "Le cas le plus pur : se représenter « Zayd » tout seul, ou « la station debout » toute seule, sans attribuer l'une à l'autre ni la lui refuser. Ce sont deux concepts purs ; le jugement n'apparaît que lorsqu'on relie l'un à l'autre en affirmant ou en niant.",
           ],
         },
         {
@@ -72,12 +94,34 @@ export const tasawwur: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "une troisième formulation, plus ramassée",
+          t: "Al-Mirqāt rapporte aussi la position de celui qu'il nomme « le Philosophe » (al-ḥakīm ; le traducteur y voit Aristote, identification qui n'est pas assurée) : le taṣdīq ne serait rien d'autre que la saisie du concept relationnel, sans qu'on y compte le sujet et le prédicat. Face à elle, al-Rāzī fait du taṣdīq le tout formé du sujet, du prédicat et de la relation jugée. Les trois positions s'accordent sur l'essentiel : on ne juge pas sans concevoir.",
+        },
+        {
+          b: "rem",
+          titre: "concevoir, juger, raisonner",
+          t: [
+            "Le manṭiq reconnaît trois opérations de l'esprit, qui s'appuient l'une sur l'autre. **Concevoir** : de Zayd, de ʿAmr et de Bakr, l'esprit dégage par abstraction l'universel « homme » ; c'est ce travail qui rend la définition possible. **Juger** : l'esprit compose deux concepts (« l'homme est écrivain ») ou les sépare (« l'homme n'est pas une pierre ») ; Aristote voyait déjà dans cette composition et cette division le lieu du vrai et du faux (*De l'interprétation*, 1). **Raisonner** : l'esprit enchaîne des jugements pour en obtenir un nouveau, par déduction ou par induction.",
+            "Les chapitres du cours suivent cet ordre : les universaux et la définition pour le concept, les propositions pour le jugement, le qiyās et les autres preuves pour le raisonnement.",
+          ],
+        },
+        {
           b: "h",
           t: "Sur quoi porte le jugement ?",
         },
         {
           b: "p",
           t: "Dans « Zayd est debout », on appelle **sujet jugé** (maḥkūm ʿalayhi, ce dont on juge) « Zayd » et **prédicat jugé** (maḥkūm bihi, ce qu'on en juge) « debout ». Mais le verdict ne tombe sur aucun des deux pris à part : il tombe sur leur **rapport**, la nisba ḥukmiyya (le rapport jugé). Juger, c'est tenir ce rapport pour réel, s'il est affirmé (« la station debout appartient à Zayd »), ou pour non réel, s'il est nié. Il faut donc distinguer trois choses : l'**acte** de juger (le taṣdīq, un état de l'esprit), son **contenu**, la proposition (qaḍiyya), et l'**état de choses** auquel elle se rapporte, ce que les logiciens appellent *nafs al-amr*, « la chose même ». Un jugement est vrai quand il **est conforme** (muṭābaqa) à cet état de choses, faux quand il ne l'est pas.",
+        },
+        {
+          b: "p",
+          t: "Les manuels disent aussi que juger, c'est **poser** (īqāʿ) la relation entre les deux termes ou la **retirer** (intizāʿ) ; ou encore, tenir qu'elle a lieu (wuqūʿ) ou qu'elle n'a pas lieu. Ce sont des façons différentes de dire la même chose : affirmer ou nier.",
+        },
+        {
+          b: "def",
+          titre: "concept relationnel (maʿnā rābiṭī)",
+          t: "Dans « Zayd est debout », le petit mot « est » exprime le lien entre les deux termes : c'est le **concept relationnel** (maʿnā rābiṭī), que l'on appelle aussi la copule (rābiṭa). L'arabe le laisse souvent implicite ; le persan le dit par *hast* (affirmatif) et *nīst* (négatif), l'hindi-ourdou par *hai* et *nahīn*, le français par « est » et « n'est pas ». Les auteurs ne l'emploient pas tous de la même façon : tantôt ils appellent « jugement » (ḥukm) ce lien, tantôt « relation jugée » (nisba ḥukmiyya) ; il faut lire le contexte.",
         },
         {
           b: "piege",
@@ -110,10 +154,20 @@ export const tasawwur: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Concept nécessaire", t: "La douleur, le rouge, l'existence : on les saisit sans qu'on nous les définisse." },
-            { titre: "Concept acquis", t: "Le nombre premier, le triangle isocèle, la gravité : on ne les possède qu'après avoir été instruit ou après avoir réfléchi." },
+            { titre: "Concept acquis", t: "Le nombre premier, le triangle isocèle, la gravité : on ne les possède qu'après avoir été instruit ou après avoir réfléchi. Les manuels ajoutent les djinns et les anges : on n'en a aucune image immédiate, il faut du raisonnement et des descriptions pour s'en former une idée." },
             { titre: "Jugement nécessaire", t: "« Le tout est plus grand que sa partie », « deux est la moitié de quatre », « une chose ne peut être et ne pas être sous le même rapport » : évidents dès qu'on les comprend." },
-            { titre: "Jugement acquis", t: "« La somme des angles d'un triangle plan vaut deux droits » : il faut une démonstration. Les manuels donnent aussi « le monde est changeant, donc il est produit dans le temps »." },
+            { titre: "Jugement acquis", t: "« La somme des angles d'un triangle plan vaut deux droits » : il faut une démonstration. Les manuels donnent aussi « le monde est changeant, donc il est produit dans le temps », et « le Créateur existe » : ce dernier ne s'impose pas, on le démontre en remontant des êtres changeants à leur cause." },
           ],
+        },
+        {
+          b: "rem",
+          titre: "ḥādith n'est pas « contingent »",
+          t: "Est **ḥādith** (originé, apparu) ce dont l'existence a été précédée du non-être ; il s'oppose à **qadīm**, l'éternel. On le traduit parfois par « contingent », mais ce mot désigne en philosophie un autre rapport, la possibilité d'être ou de ne pas être : mieux vaut garder « originé ».",
+        },
+        {
+          b: "rem",
+          titre: "la frontière varie selon les esprits",
+          t: "Ce qui est nécessaire pour l'un peut être acquis pour l'autre : une évidence qui frappe celui qui a l'intuition vive demande une démonstration à celui qui ne l'a pas, et la frontière change aussi d'une époque à l'autre. Les mots « nécessaire » et « acquis » décrivent donc le rapport d'un esprit à une connaissance, plus que la connaissance en elle-même.",
         },
         {
           b: "def",
@@ -122,7 +176,7 @@ export const tasawwur: Chapitre = {
         },
         {
           b: "p",
-          t: "La réflexion peut se tromper. Deux élèves, devant le même problème de géométrie, aboutissent à des résultats opposés : l'un des deux s'est trompé, et rien ne dit lequel tant qu'on ne dispose pas d'une règle commune. D'où l'idée d'une **loi** (qānūn) qui protège l'esprit de l'erreur : c'est le manṭiq. Il ne rend pas intelligent ; il fournit à l'esprit des règles pour vérifier ce qu'il a fait.",
+          t: "La réflexion peut se tromper. Deux élèves, devant le même problème de géométrie, aboutissent à des résultats opposés : l'un des deux s'est trompé, et rien ne dit lequel tant qu'on ne dispose pas d'une règle commune. Les théologiens en donnent un cas : l'un conclut que le monde est apparu dans le temps (« il change, et tout ce qui change est originé »), l'autre qu'il est éternel (« il ne dépend d'aucune cause, et ce qui ne dépend d'aucune cause est éternel »). Les deux conclusions ne peuvent être vraies ensemble. D'où l'idée d'une **loi** (qānūn) qui protège l'esprit de l'erreur : c'est le manṭiq. Il ne rend pas intelligent ; il fournit à l'esprit des règles pour vérifier ce qu'il a fait.",
         },
         {
           b: "p",
@@ -152,6 +206,18 @@ export const tasawwur: Chapitre = {
             "**Soupçon** (wahm) : l'esprit voit une possibilité, mais moins probable que l'autre.",
           ],
         },
+        {
+          b: "p",
+          t: "Les commentaires du *Sullam* rangent ces degrés en arbre. Le premier partage oppose l'adhésion **ferme** (jāzim) à l'adhésion qui ne l'est pas (ghayr jāzim).",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Ferme et immuable : le savoir (ʿilm)", t: "Adhésion ferme, conforme, que rien ne peut ébranler : « cette montagne est de roche », « l'homme se meut par volonté »." },
+            { titre: "Ferme mais modifiable : la croyance (iʿtiqād)", t: "Adhésion ferme que le changement peut atteindre. Elle est **saine** (ṣaḥīḥ) quand elle est conforme au réel (croire à l'unicité divine) et **corrompue** (fāsid) quand elle ne l'est pas, ce qui est l'ignorance composée (le manuel cite la croyance à l'éternité du monde)." },
+            { titre: "Non ferme : opinion, soupçon, doute", t: "L'**opinion** (ẓann) retient le côté le plus probable, le **soupçon** (wahm) le côté le moins probable, le **doute** (shakk) laisse les deux à égalité." },
+          ],
+        },
       ],
     },
     {
@@ -177,6 +243,11 @@ export const tasawwur: Chapitre = {
           t: "La suite du cours reprend exactement ce partage : les principes et les buts de chaque chemin.",
         },
         {
+          b: "rem",
+          titre: "pourquoi la définition passe avant la preuve",
+          t: "Le plan des traités (d'abord les termes et la définition, ensuite les propositions et la preuve) n'est pas une simple habitude. Puisqu'on ne juge qu'à partir de termes déjà conçus, la conception passe naturellement avant l'assentiment, et les règles qui fournissent des concepts sont exposées avant celles qui fournissent des jugements. Cette règle de composition, appliquée à elle-même, produira le paradoxe de l'inconnu absolu, étudié à la fin du chapitre.",
+        },
+        {
           b: "cartes",
           items: [
             { titre: "Principes du concept", t: "Les termes, leurs sens et leurs rapports : les **cinq universaux** (chapitre suivant)." },
@@ -190,6 +261,14 @@ export const tasawwur: Chapitre = {
           titre: "ne mélange pas les deux chemins",
           t: "Une définition ne démontre rien : « l'homme est un animal raisonnant » ne dit pas si l'homme existe, ni s'il est mortel. Un argument ne définit rien non plus : il te fait passer d'un jugement à un autre. Pour savoir ce qu'est une chose, on définit ; pour savoir si une chose est ainsi, on prouve.",
         },
+        {
+          b: "h",
+          t: "Les deux mouvements de la pensée (fikr)",
+        },
+        {
+          b: "p",
+          t: "Le *Mirqāt* décompose la réflexion en deux mouvements, que l'on nomme ensemble **fikr**. Dans le **premier**, l'esprit part de l'inconnu qu'il cherche et qu'il ne connaît que sous un aspect (on sait que l'homme écrit ou qu'il rit, on cherche ce qu'il est), puis il parcourt les connaissances qu'il a en réserve pour trouver celles qui conviennent : ici « animal » et « raisonnant ». Dans le **second**, il les ordonne (le genre avant la différence) jusqu'à obtenir « animal raisonnant », la définition cherchée. Une erreur peut se glisser dans l'un ou l'autre de ces deux mouvements : c'est ce que la logique doit surveiller.",
+        },
       ],
     },
     {
@@ -201,9 +280,13 @@ export const tasawwur: Chapitre = {
           t: "Concepts et jugements passent par le langage : on les exprime avec des mots, et c'est par les mots qu'on les transmet. Il faut donc comprendre comment un mot fait penser à autre chose.",
         },
         {
+          b: "p",
+          t: "Le logicien, en tant que tel, n'étudie pas les mots : la grammaire en fait son objet. Il les examine parce que la pensée se communique et s'exerce par eux, et qu'on ne peut guère enseigner, discuter ni démontrer sans rien énoncer. C'est pourquoi les traités de logique traitent de la signification et des énoncés avant de passer aux concepts.",
+        },
+        {
           b: "def",
           titre: "signification (dalāla)",
-          t: "La **signification** (dalāla) est la propriété d'une chose telle que, quand on la connaît, on connaît une autre chose. La première est le **signifiant** (dāll), la seconde le **signifié** (madlūl).",
+          t: "La **signification** (dalāla) est la propriété d'une chose telle que, quand on la connaît, on connaît une autre chose. La première est le **signifiant** (dāll), la seconde le **signifié** (madlūl). Au sens ordinaire, *dalāla* veut dire « guider », « montrer le chemin » ; la technique des logiciens en a retenu l'idée : ce qui est connu conduit l'esprit vers autre chose.",
         },
         {
           b: "p",
@@ -213,10 +296,10 @@ export const tasawwur: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Verbale conventionnelle", t: "Le mot « Zayd » désigne une personne parce qu'on est convenu de l'appeler ainsi." },
-            { titre: "Verbale naturelle", t: "Le cri « aïe » signifie la douleur : tout être humain le pousse sans l'avoir appris." },
+            { titre: "Verbale naturelle", t: "Le cri « aïe » signifie la douleur : tout être humain le pousse sans l'avoir appris. Les manuels citent le « uḥ uḥ » de la toux, signe d'un mal à la poitrine." },
             { titre: "Verbale rationnelle", t: "On entend une voix derrière un mur : la raison conclut qu'il y a quelqu'un de vivant qui parle." },
-            { titre: "Non verbale conventionnelle", t: "Le feu rouge, un geste de la main, les pièces d'un jeu : le sens vient d'un accord." },
-            { titre: "Non verbale naturelle", t: "La pâleur du visage signifie la peur ; la rougeur, la gêne. Le lien tient à la nature du corps." },
+            { titre: "Non verbale conventionnelle", t: "Le feu rouge, un geste de la main, les pièces d'un jeu : le sens vient d'un accord. Les manuels y rangent l'écriture, les doigts qu'on plie pour compter (ʿaqd), les bornes et les panneaux." },
+            { titre: "Non verbale naturelle", t: "La pâleur du visage signifie la peur ; la rougeur, la gêne ; le hennissement du cheval, qu'il réclame de l'eau ou du fourrage. Le lien tient à la nature du corps." },
             { titre: "Non verbale rationnelle", t: "La fumée signifie le feu : la raison remonte de l'effet à la cause." },
           ],
         },
@@ -247,16 +330,57 @@ export const tasawwur: Chapitre = {
         },
         {
           b: "ex",
+          titre: "taḍammun dans la vie courante",
+          t: [
+            "De loin, on aperçoit une silhouette et l'on demande : « est-ce un être vivant ou une chose ? ». On répond : « c'est un homme ». Ici le mot « homme » n'est employé que pour sa partie « animal » : il signifie par inclusion.",
+            "Un médecin dit à son patient : « tu manques de vitamines, mange plus de fruits et de crudités ». Sans le dire, il lui apprend que ces aliments en contiennent : c'est encore une signification par inclusion.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "muṭābaqa dans le Coran : la vache",
+          t: [
+            "وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِۦٓ إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا۟ بَقَرَةً",
+            "« Et quand Moïse dit à son peuple : Allah vous ordonne d'immoler une vache. » (Coran, 2:67)",
+            "Le nom d'espèce « vache » signifie par correspondance l'animal connu de tous, sans autre précision : selon la tradition exégétique, n'importe quelle vache suffisait à exécuter l'ordre. Les Fils d'Israël ont multiplié les questions, et l'ordre en est devenu plus difficile : on se complique la tâche en précisant un terme qui suffisait.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "iltizām dans le Coran : l'attribut qui fait penser à plus",
+          t: [
+            "وَإِن تَعْفُوا۟ وَتَصْفَحُوا۟ وَتَغْفِرُوا۟ فَإِنَّ ٱللَّهَ غَفُورٌ رَّحِيمٌ",
+            "« Mais si vous pardonnez, passez sur les fautes et absolvez, Allah est Absolvant, Miséricordieux. » (Coran, 64:14)",
+            "La conséquence « Il vous pardonnera et vous fera miséricorde » n'est pas énoncée : elle découle de l'attribut. Les deux noms divins ne la disent pas par correspondance, ni par inclusion ; elle est un inséparable de leur sens, auquel l'esprit passe de lui-même. Les orateurs apprécient ce procédé, très présent dans le Coran, parce qu'il fait penser à plus que ce qu'il dit.",
+          ],
+        },
+        {
+          b: "ex",
           titre: "avec un nombre",
           t: "« Quatre » signifie le nombre 4 par correspondance ; il signifie « deux » (qu'il contient) par inclusion ; il signifie « pair » par implication, car la parité est inséparable de quatre.",
         },
         {
           b: "liste",
           items: [
-            "**L'inclusion exige un sens composé.** Un sens sans partie, comme celui du mot « point », n'a pas d'inclusion : il n'a que la correspondance et l'implication.",
-            "**L'inclusion et l'implication supposent la correspondance, non l'inverse.** Pour faire penser à une partie ou à une suite, le mot doit d'abord signifier le tout. Un mot peut avoir la correspondance sans les deux autres.",
+            "**L'inclusion exige un sens composé.** Un sens sans partie, comme celui du mot « point » ou « unité », n'a pas d'inclusion : il n'a que la correspondance, et l'implication seulement si un inséparable s'impose à l'esprit. La correspondance peut donc exister seule.",
+            "**L'inclusion et l'implication supposent la correspondance, non l'inverse.** Pour faire penser à une partie ou à une suite, le mot doit d'abord signifier le tout. Un mot peut avoir la correspondance sans les deux autres. Cela n'exige pas que le tout ait été effectivement visé dans chaque emploi : il suffit que le mot soit posé pour lui, ne serait-ce que par supposition (prudence : la nuance est tirée d'une traduction approximative du *Tahdhīb*).",
             "**L'implication exige un lien évident (bayyin).** Il faut que la pensée du sens fasse penser aussitôt à l'inséparable, par la raison ou par l'usage. Sans cette évidence, on pourrait faire dire à un mot n'importe quoi : « triangle » ne signifie pas, par implication, que la somme de ses angles vaut deux droits, car cela ne s'aperçoit qu'à la démonstration.",
           ],
+        },
+        {
+          b: "def",
+          titre: "inséparable (lāzim) et signifié par correspondance (malzūm)",
+          t: "Le **lāzim** (l'inséparable) est ce vers quoi l'esprit passe de lui-même, par un transfert (**intiqāl**), quand il pense le sens pour lequel le mot a été posé. Ce sens premier s'appelle le **malzūm** : « homme » est malzūm, « apte au savoir » est son lāzim. Le malzūm ne va pas sans le lāzim, alors que le lāzim peut exister ailleurs (le savoir se rencontre ailleurs que chez l'homme).",
+        },
+        {
+          b: "rem",
+          titre: "deux sources de l'inséparable",
+          t: "Le lien peut être rationnel (« nombre pair » entraîne « divisible par deux sans reste ») ou coutumier, par l'usage (l'homme est apte au savoir et à l'écriture, pourvu que ses sens et ses facultés soient sains). Dans les deux cas, l'inséparable reste extérieur au sens signifié, ce qui explique que les définitions l'évitent.",
+        },
+        {
+          b: "rem",
+          titre: "objection : toute signification n'implique-t-elle pas « n'être pas autre chose » ?",
+          t: "On pourrait dire qu'un sens a toujours au moins un inséparable : le fait de n'être pas autre chose. Réponse : le logicien ne compte que l'inséparable **évident** (bayyin), celui auquel l'esprit passe aussitôt. Or penser « homme » ne fait pas penser aussitôt « n'est pas une pierre ». Sinon, tout mot signifierait par implication n'importe quoi, et l'on ne distinguerait plus ce qu'il signifie vraiment.",
         },
         {
           b: "rem",
@@ -277,7 +401,7 @@ export const tasawwur: Chapitre = {
           titre: "mot simple et mot composé",
           t: [
             "Un mot est **simple** (mufrad) quand aucune de ses parties ne signifie une partie de son sens : « homme », « Zayd », « écrire ».",
-            "Il est **composé** (murakkab) quand l'une de ses parties signifie une partie de son sens : « tailleur de pierre », où « tailleur » dit le métier et « pierre » la matière.",
+            "Il est **composé** (murakkab) quand l'une de ses parties signifie une partie de son sens : « tailleur de pierre », où « tailleur » dit le métier et « pierre » la matière ; ou « celui qui tire la flèche », où « celui qui tire » dit l'action et son auteur, et « flèche » l'objet.",
           ],
         },
         {
@@ -286,11 +410,11 @@ export const tasawwur: Chapitre = {
         },
         {
           b: "p",
-          t: "Parmi les mots simples, on distingue le **nom** (ism : sens autonome, sans idée de temps), le **verbe** (kalima : sens autonome et temps) et la **particule** (adāt, que les grammairiens nomment ḥarf : sens non autonome, qui ne se comprend qu'avec d'autres mots, comme « de » ou « dans »). La *kalima* du logicien n'est pas le *fiʿl* du grammairien : ainsi, « aḍribu » (« je frappe ») est composé, parce que la lettre initiale signifie à elle seule le locuteur.",
+          t: "Parmi les mots simples, on distingue le **nom** (ism : sens autonome, qui ne se rattache à aucun des trois temps, passé, présent ou futur), le **verbe** (kalima : sens autonome et temps) et la **particule** (adāt, que les grammairiens nomment ḥarf : sens non autonome, qui ne se comprend qu'accolée à d'autres mots, comme « de » ou « dans »). « Autonome » veut dire : compréhensible sans rien ajouter. La *kalima* du logicien n'est pas le *fiʿl* du grammairien : ainsi, « aḍribu » (« je frappe ») est composé, parce que la lettre initiale signifie à elle seule le locuteur. De même « naḍribu » (« nous frappons ») : le préfixe nūn dit le groupe des locuteurs, la racine ḍ-r-b l'action.",
         },
         {
           b: "p",
-          t: "Parmi les composés, on distingue ceux qui sont **complets** (tāmm), après lesquels on peut s'arrêter, de ceux qui sont **incomplets** (nāqiṣ), qui laissent attendre une suite.",
+          t: "Parmi les composés, on distingue ceux qui sont **complets** (tāmm), après lesquels on peut s'arrêter, de ceux qui sont **incomplets** (nāqiṣ), qui laissent attendre une suite. Le composé complet (murakkab tāmm, ou kalām tāmm) est formé d'au moins deux mots simples, chacun doté d'un sens par lui-même, qui expriment ensemble un rapport.",
         },
         {
           b: "cartes",
@@ -303,6 +427,11 @@ export const tasawwur: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "ordre, prière, requête",
+          t: "Le *Sullam* range sous le non déclaratif trois énoncés de même forme : l'**ordre** (amr), la **prière** (duʿāʾ) et la **requête** (iltimās). Ils ne se distinguent que par le rang relatif de celui qui parle : il s'adresse à un inférieur (ordre), à un supérieur (prière) ou à un égal (requête). La différence est donc pragmatique, non logique : aucune de ces formes n'est vraie ni fausse.",
+        },
+        {
           b: "h",
           t: "Universel ou particulier",
         },
@@ -312,7 +441,18 @@ export const tasawwur: Chapitre = {
           t: [
             "Un concept est **universel** (kullī) quand le seul fait de le concevoir n'empêche pas qu'il soit dit de plusieurs : « homme », « triangle », « soleil ».",
             "Il est **particulier** (juzʾī) quand le fait de le concevoir l'empêche : « Zayd », « cette table-ci ». Il ne peut se dire que d'un seul.",
+            "On le dit aussi : est universel le concept que l'intellect juge pouvoir se dire de plusieurs, même s'il n'y en a qu'un seul dans le monde ; est particulier le concept dont la nature exclut la pluralité.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "deux Khālid ne font pas un universel",
+          t: "Si deux personnes portent le même nom, on a deux noms propres de même forme, chacun imposé à un seul individu. Le mot n'est pas universel : chaque imposition vise un individu et non une classe. Le rôle du nom propre est de distinguer un individu des autres, et la coïncidence de deux noms n'a pas de conséquence logique.",
+        },
+        {
+          b: "rem",
+          titre: "objection : l'image d'un œuf précis, un mirage, la sensation d'un nouveau-né",
+          t: "Ces représentations sont particulières ; or rien n'empêche, semble-t-il, de les concevoir comme des images de plusieurs choses : elles devraient donc être universelles. Réponse : pour être universel, le concept doit pouvoir se dire de plusieurs individus, chacun pris pour lui-même. Une image singulière ne le peut pas : son unité tient à sa matière particulière, et elle n'est vraie que de cet œuf ou de ce mirage-là. (La réponse est très compressée dans le *Mirqāt* ; ce développement la restitue en gros.)",
         },
         {
           b: "p",
@@ -337,6 +477,7 @@ export const tasawwur: Chapitre = {
             "**Kullī** est l'universel par rapport à ses cas (juzʾī) : « homme » par rapport à Zayd. Il s'agit d'un rapport de généralité.",
             "**Kulliyya** est la proposition universelle (« tout homme est mortel ») ; **juzʾiyya** est la proposition particulière (« quelque homme est savant »). Il s'agit de la quantité d'une proposition.",
             "Les confondre produit des sophismes : de « tous les hommes de cette ville forment une foule » (kull, collectif) on ne peut pas tirer « chaque homme de cette ville est une foule » (kulliyya, distributif).",
+            "Le kull parle de l'ensemble comme tel et admet donc des exceptions individuelles : « les gens de cette université sont des savants » peut être vrai de l'ensemble bien que certains ne le soient pas. La kulliyya (« tout homme est capable de comprendre ») porte sur chaque individu et s'effondre au premier contre-exemple. Un fil du tapis est un juzʾ (une partie) ; « certains gens de l'université sont savants » est une juzʾiyya.",
           ],
         },
       ],
@@ -350,15 +491,31 @@ export const tasawwur: Chapitre = {
           t: "Un même mot peut avoir un sens ou plusieurs ; un même sens peut s'exprimer par plusieurs mots. Les manuels classent ces cas, car ils sont une source ordinaire d'erreurs de raisonnement.",
         },
         {
+          b: "def",
+          titre: "nom propre (ʿalam)",
+          t: [
+            "Un mot simple à sens unique est un **nom propre** (ʿalam) quand son sens est un individu précis, fixé par désignation : « Zayd », « ʿAmr », ou encore « celui-ci », « il ». On préfère parfois dire que son sens est un **particulier réel** (juzʾī ḥaqīqī), qu'aucune pluralité ne peut atteindre. Les pronoms et les démonstratifs ne sont des particuliers réels que par la référence : ce qu'ils signifient change avec la situation.",
+            "La division se lit comme un arbre. Le mot simple a un **sens unique**, individualisé (ʿalam) ou commun (univoque ou analogique), ou **plusieurs sens** : posé d'origine pour chacun (homonyme), délaissé au profit d'un second (transféré), ou premier plus figuré (propre et figuré).",
+          ],
+        },
+        {
           b: "cartes",
           items: [
-            { titre: "Univoque (mutawāṭiʾ)", t: "Un mot, un sens, appliqué **également** à tous ses individus : « homme » dit de Zayd, de ʿAmr et de Bakr au même titre." },
-            { titre: "Analogique ou à gradation (mushakkik)", t: "Un mot, un sens, appliqué **inégalement** : par antériorité ou par intensité. « Blancheur » se dit de la neige et de l'ivoire, mais plus fortement de la neige ; « existence » se dit de l'Être nécessaire et des êtres contingents, mais d'abord du premier." },
-            { titre: "Homonyme (mushtarak)", t: "Un mot, **plusieurs** sens sans lien : *ʿayn* dit l'œil, la source, l'or ; en français, « banc » (siège, ou groupe de poissons)." },
-            { titre: "Transféré (manqūl)", t: "Un mot dont un premier sens a été délaissé pour un second, par la loi religieuse (*ṣalāt*, de « invocation » à la prière rituelle), par l'usage commun (*dābba*, de « ce qui marche » à « bête de somme ») ou par une discipline technique." },
+            { titre: "Univoque (mutawāṭiʾ)", t: "Un mot, un sens, appliqué **également** à tous ses individus : « homme » dit de Zayd, de ʿAmr et de Bakr au même titre. Le nom vient de l'accord (tawāṭuʾ) : tous les individus se rencontrent au même niveau dans le sens du mot." },
+            { titre: "Analogique ou à gradation (mushakkik)", t: "Un mot, un sens, appliqué **inégalement** : par antériorité, par titre plus fort ou par intensité (voir la remarque ci-dessous). « Blancheur » se dit de la neige et de l'ivoire, mais plus fortement de la neige ; « existence » se dit de l'Être nécessaire et des êtres contingents, mais d'abord du premier." },
+            { titre: "Homonyme (mushtarak)", t: "Un mot, **plusieurs** sens sans lien, le mot ayant été posé dès l'origine pour **chacun** d'eux : *ʿayn* dit l'œil, la source (ou le creux), l'or, sans que l'un dérive de l'autre ; en français, « banc » (siège, ou groupe de poissons)." },
+            { titre: "Transféré (manqūl)", t: "Un mot dont un premier sens a été délaissé pour un second. Selon l'auteur du transfert, il est **sharʿī** (par la loi religieuse : *ṣalāt*, de « invocation » à la prière rituelle), **ʿurfī** (par l'usage général : *dābba*, de « ce qui marche » à « bête de somme ») ou **iṣṭilāḥī** (par la convention restreinte d'un groupe de spécialistes). Exemple de ce dernier : *ism* signifie à l'origine « élévation » (selon l'étymologie des grammairiens de Baṣra) ; les grammairiens et les logiciens l'ont transféré au « nom », mot de sens autonome qui ne dit pas le temps." },
             { titre: "Propre et figuré (ḥaqīqa ; majāz)", t: "On emploie le mot dans son sens premier, ou dans un sens figuré lié au premier. « Lion » : le fauve, ou un homme courageux. Le figuré demande un lien et un indice (qarīna) qui l'annonce." },
             { titre: "Synonymes (murādif)", t: "Plusieurs mots, **un** sens : *asad* et *layth* (le lion), *burr* et *qamḥ* (le blé)." },
             { titre: "Divergents (mutabāyin)", t: "Plusieurs mots, plusieurs sens distincts : « homme » et « pierre »." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "d'où vient l'inégalité du mushakkik ?",
+          t: [
+            "Les manuels distinguent trois sources. L'**antériorité** (awwaliyya) : le sens revient d'abord à l'un, puis aux autres (l'existence se dit d'abord de l'Être nécessaire, ensuite des êtres possibles). La **plus grande convenance** (awlawiyya) : le sens convient à l'un à plus juste titre qu'aux autres. L'**intensité** (shidda) : le sens est présent plus fortement chez l'un (la blancheur de la neige, plus intense que celle de l'ivoire). Al-Taftāzānī ne retient que les deux premières ; al-Mirqāt compte les trois, et les exemples ne sont pas toujours distribués de la même façon d'un auteur à l'autre.",
+            "Le nom *mushakkik* vient de *shakk*, « doute » : le mot qui s'applique avec des degrés fait hésiter l'observateur entre l'univoque (même sens pour tous) et l'homonyme (sens différents). D'où l'erreur de ceux qui y voient un mot équivoque.",
           ],
         },
         {
@@ -380,6 +537,11 @@ export const tasawwur: Chapitre = {
         {
           b: "p",
           t: "Si l'on ne peut penser que sur la base de ce qu'on connaît déjà, que dire d'une chose dont on ne saurait rien ? Fakhr al-Dīn al-Rāzī, dans le *Mulakhkhaṣ*, en tire une règle sur le jugement : puisque juger suppose de concevoir le sujet, **tout sujet d'un jugement doit être connu sous quelque aspect**. Notons $J$ pour « est jugé » et $C$ pour « est connu sous quelque aspect » : la règle s'écrit $∀x(Jx → Cx)$.",
+        },
+        {
+          b: "histoire",
+          titre: "Khūnajī et la règle du plan de la logique",
+          t: "Dans l'introduction de son *Kashf al-asrār* (« dévoilement des secrets »), Afḍal al-Dīn al-Khūnajī donne à la règle sa formulation de manuel : on ne peut rapporter deux choses l'une à l'autre sans connaître l'une et l'autre, ainsi que le lien qui les unit ; **trois conceptions** précèdent donc tout assentiment, et la définition (qawl shāriḥ) passe avant la preuve (ḥujja). C'est sur cette justification du plan de la logique que se greffe le paradoxe de l'inconnu absolu.",
         },
         {
           b: "def",
@@ -578,6 +740,138 @@ export const tasawwur: Chapitre = {
       pourquoi: "Nécessaire signifie : qui s'impose sans réflexion. Acquis signifie : qu'on obtient par réflexion. Cela n'a pas de lien avec le devoir, et un jugement acquis par démonstration peut être aussi certain qu'un jugement immédiat.",
     },
     {
+      id: "t33",
+      niveau: 2,
+      notions: ["ilm"],
+      type: "qcm",
+      question: "À qui les manuels attribuent-ils le cinquième sens de ʿilm, la relation qui naît entre le connaissant et le connu ?",
+      options: [
+        { t: "Aux théologiens (mutakallimūn)", juste: true, pourquoi: "Les quatre premiers sens sont ceux des philosophes ; le cinquième est celui des théologiens." },
+        { t: "Aux philosophes (ḥukamāʾ)", pourquoi: "Les philosophes tiennent les quatre premiers sens (image, obtention de l'image, présence chez le percevant, acceptation par l'âme)." },
+        { t: "Aux grammairiens", pourquoi: "Le recensement des sens de ʿilm ne vient pas des grammairiens." },
+      ],
+    },
+    {
+      id: "t35",
+      niveau: 2,
+      notions: ["operations"],
+      type: "qcm",
+      question: "Dégager le concept « homme » à partir de Zayd, de ʿAmr et de Bakr relève de :",
+      options: [
+        { t: "L'abstraction de l'universel, première opération de l'esprit", juste: true, pourquoi: "On tire l'universel des particuliers : c'est ce qui rend la définition possible." },
+        { t: "Un jugement, qui compose deux concepts", pourquoi: "Le jugement vient ensuite : il unit ou sépare des concepts déjà dégagés." },
+        { t: "Un raisonnement déductif", pourquoi: "Le raisonnement enchaîne des jugements ; il n'y en a encore aucun ici." },
+      ],
+    },
+    {
+      id: "t37",
+      niveau: 2,
+      notions: ["rabita"],
+      type: "qcm",
+      question: "Dans « Zayd est debout », que dit le petit mot « est » ?",
+      options: [
+        { t: "Le concept relationnel (rābiṭa), le lien entre les deux termes", juste: true, pourquoi: "L'arabe le laisse souvent implicite ; le persan dit hast ou nīst, le français « est » ou « n'est pas »." },
+        { t: "Le sujet jugé", pourquoi: "Le sujet est « Zayd »." },
+        { t: "Le prédicat jugé", pourquoi: "Le prédicat est « debout »." },
+      ],
+    },
+    {
+      id: "t39",
+      niveau: 2,
+      notions: ["degres"],
+      type: "qcm",
+      question: "Dans l'arbre des assentiments des commentaires du Sullam, quel est le premier partage ?",
+      options: [
+        { t: "L'adhésion ferme (jāzim) ou non ferme (ghayr jāzim)", juste: true, pourquoi: "Le ferme se divise en savoir et croyance ; le non ferme en opinion, soupçon et doute." },
+        { t: "L'adhésion vraie ou fausse", pourquoi: "La conformité au réel intervient à l'intérieur de l'adhésion ferme (croyance saine ou corrompue)." },
+        { t: "L'adhésion nécessaire ou acquise", pourquoi: "Ce partage porte sur la manière d'accéder à une connaissance, non sur la fermeté de l'adhésion." },
+      ],
+    },
+    {
+      id: "t41",
+      niveau: 2,
+      notions: ["trois-significations"],
+      type: "qcm",
+      question: "On voit une silhouette de loin : « est-ce un être vivant ou une chose ? » — « c'est un homme ». Comment « homme » signifie-t-il ici ?",
+      options: [
+        { t: "Par inclusion (taḍammun), pour sa partie « animal »", juste: true, pourquoi: "Le mot n'est employé que pour une partie de son sens." },
+        { t: "Par correspondance (muṭābaqa), pour « animal raisonnant »", pourquoi: "La réponse n'emploie le mot que pour son versant « être vivant »." },
+        { t: "Par implication (iltizām), pour un inséparable extérieur", pourquoi: "« Animal » n'est pas extérieur au sens d'« homme » : il en est une partie." },
+      ],
+    },
+    {
+      id: "t46",
+      niveau: 2,
+      notions: ["dalala"],
+      type: "qcm",
+      question: "Le hennissement du cheval qui réclame de l'eau ou du fourrage est une signification :",
+      options: [
+        { t: "Non verbale naturelle", juste: true, pourquoi: "Aucun mot n'intervient, et le lien tient à la nature de l'animal." },
+        { t: "Verbale conventionnelle", pourquoi: "Il n'y a ni mot ni convention." },
+        { t: "Non verbale conventionnelle", pourquoi: "Le cheval n'a conclu aucun accord avec personne." },
+      ],
+    },
+    {
+      id: "t47",
+      niveau: 2,
+      notions: ["dalala"],
+      type: "qcm",
+      question: "L'écriture, les doigts qu'on plie pour compter et les panneaux de signalisation signifient par :",
+      options: [
+        { t: "Une convention, sans être des mots prononcés", juste: true, pourquoi: "Ce sont des significations non verbales conventionnelles." },
+        { t: "La nature seule", pourquoi: "Aucun lien naturel ne rattache un signe tracé à un mot." },
+        { t: "La raison seule, de l'effet à la cause", pourquoi: "Le lien est fixé par un accord, non déduit." },
+      ],
+    },
+    {
+      id: "t48",
+      niveau: 2,
+      notions: ["alam"],
+      type: "qcm",
+      question: "Un mot simple dont le sens est un individu précis, fixé par désignation (« Zayd »), s'appelle :",
+      options: [
+        { t: "Un nom propre (ʿalam)", juste: true, pourquoi: "Son sens est un particulier réel." },
+        { t: "Un univoque (mutawāṭiʾ)", pourquoi: "L'univoque a un sens commun à plusieurs individus." },
+        { t: "Un homonyme (mushtarak)", pourquoi: "L'homonyme a plusieurs sens." },
+      ],
+    },
+    {
+      id: "t56",
+      niveau: 2,
+      notions: ["kulli-juzi"],
+      type: "qcm",
+      question: "« Tout homme est capable de comprendre » est :",
+      options: [
+        { t: "Une kulliyya, qui porte sur chaque individu", juste: true, pourquoi: "Elle s'effondre au premier contre-exemple." },
+        { t: "Un kull, qui parle de l'ensemble comme tel", pourquoi: "Le kull est le tout par rapport à ses parties et admet des exceptions individuelles." },
+        { t: "Un kullī, un concept universel", pourquoi: "Le kullī est un concept ; ici, c'est une proposition." },
+      ],
+    },
+    {
+      id: "t58",
+      niveau: 2,
+      notions: ["simple-compose", "inshaa-rang"],
+      type: "qcm",
+      question: "Qu'est-ce qui distingue l'ordre, la prière et la requête ?",
+      options: [
+        { t: "Le rang relatif de celui qui parle (supérieur, inférieur, égal)", juste: true, pourquoi: "Les trois énoncés ont la même forme." },
+        { t: "Leur vérité ou leur fausseté", pourquoi: "Aucun des trois n'est vrai ou faux." },
+        { t: "Leur longueur", pourquoi: "La différence n'a rien à voir avec la forme." },
+      ],
+    },
+    {
+      id: "t60",
+      niveau: 2,
+      notions: ["simple-compose"],
+      type: "qcm",
+      question: "Pourquoi « celui qui tire la flèche » est-il un mot composé ?",
+      options: [
+        { t: "Chaque partie signifie une partie du sens : l'action et son auteur, puis l'objet", juste: true, pourquoi: "C'est le critère du composé." },
+        { t: "Parce qu'il compte plus de trois mots", pourquoi: "Le nombre de mots ne décide rien." },
+        { t: "Parce qu'il est faux", pourquoi: "La vérité ne concerne pas les mots pris à part." },
+      ],
+    },
+    {
       id: "t17",
       niveau: 3,
       notions: ["degres"],
@@ -665,6 +959,180 @@ export const tasawwur: Chapitre = {
       pourquoi: "Le taṣdīq est le verdict de l'esprit, qu'il soit conforme ou non à la réalité. Celui qui tient fermement pour vrai un rapport qui n'est pas réel juge, et il se trompe : c'est l'ignorance composée. Un taṣawwur, lui, n'affirme et ne nie rien.",
     },
     {
+      id: "t34",
+      niveau: 3,
+      notions: ["ilm"],
+      type: "qcm",
+      question: "Lequel de ces énoncés correspond à l'un des cinq sens du mot ʿilm énumérés par les manuels ?",
+      options: [
+        { t: "L'image d'une chose, formée dans l'intellect", juste: true, pourquoi: "C'est le premier sens de la liste." },
+        { t: "La capacité de prononcer des mots", pourquoi: "Elle ne figure pas parmi les cinq sens ; les mots relèvent de la signification, non de la connaissance elle-même." },
+        { t: "Le signe qui renvoie à une autre chose", pourquoi: "C'est la définition de la signification (dalāla), non de la connaissance." },
+      ],
+    },
+    {
+      id: "t36",
+      niveau: 3,
+      notions: ["operations", "tasawwur-tasdiq"],
+      type: "vraifaux",
+      affirmation: "Selon le manṭiq, juger consiste à composer deux concepts ou à les séparer, et raisonner consiste à enchaîner des jugements.",
+      juste: true,
+      pourquoi: "Concevoir dégage l'universel, juger affirme ou nie un rapport entre deux concepts, raisonner enchaîne des jugements par déduction ou par induction.",
+    },
+    {
+      id: "t38",
+      niveau: 3,
+      notions: ["rabita", "tasawwur-tasdiq"],
+      type: "qcm",
+      question: "Quand les manuels disent que juger, c'est poser (īqāʿ) la relation ou la retirer (intizāʿ), cela revient à :",
+      options: [
+        { t: "Affirmer ou nier le rapport entre les deux termes", juste: true, pourquoi: "Poser ou retirer, c'est une autre manière de dire affirmer ou nier." },
+        { t: "Définir le sujet par son genre et sa différence", pourquoi: "Cela relève de la définition, chemin vers le concept." },
+        { t: "Percevoir le rapport sans y adhérer", pourquoi: "Cela reste un taṣawwur : le jugement est l'adhésion." },
+      ],
+    },
+    {
+      id: "t40",
+      niveau: 3,
+      notions: ["degres"],
+      type: "qcm",
+      question: "La croyance corrompue (iʿtiqād fāsid) est :",
+      options: [
+        { t: "Une adhésion ferme mais non conforme à la réalité", juste: true, pourquoi: "Elle recoupe l'ignorance composée." },
+        { t: "Une adhésion non ferme, qui penche d'un côté", pourquoi: "C'est l'opinion (ẓann)." },
+        { t: "Une adhésion ferme, conforme, que rien n'ébranle", pourquoi: "C'est le savoir (ʿilm)." },
+      ],
+    },
+    {
+      id: "t42",
+      niveau: 3,
+      notions: ["trois-significations"],
+      type: "vraifaux",
+      affirmation: "Un mot au sens simple, sans parties ni inséparable évident, ne signifie que par correspondance.",
+      juste: true,
+      pourquoi: "La correspondance peut exister seule : l'inclusion suppose un sens composé, et l'implication un inséparable évident.",
+    },
+    {
+      id: "t43",
+      niveau: 3,
+      notions: ["lazim-malzum"],
+      type: "qcm",
+      question: "Dans l'implication, que désigne le malzūm ?",
+      options: [
+        { t: "Le sens premier du mot (par exemple « homme »), qui ne va pas sans l'inséparable", juste: true, pourquoi: "Le lāzim, lui, est l'inséparable (« apte au savoir ») vers lequel l'esprit passe." },
+        { t: "L'inséparable lui-même", pourquoi: "L'inséparable s'appelle lāzim." },
+        { t: "Le mot qui exprime le sens", pourquoi: "Le mot est le signifiant ; le malzūm est un sens." },
+      ],
+    },
+    {
+      id: "t45",
+      niveau: 3,
+      notions: ["lazim-malzum"],
+      type: "vraifaux",
+      affirmation: "L'inséparable d'implication est toujours fondé sur la raison, jamais sur l'usage.",
+      juste: false,
+      pourquoi: "Il peut être rationnel (« pair » pour « quatre ») ou coutumier : l'homme est apte au savoir et à l'écriture par l'usage, si ses sens et ses facultés sont sains.",
+    },
+    {
+      id: "t49",
+      niveau: 3,
+      notions: ["alam", "kulli-juzi"],
+      type: "vraifaux",
+      affirmation: "Si deux personnes s'appellent Khālid, le mot « Khālid » devient un terme universel.",
+      juste: false,
+      pourquoi: "On a deux noms propres de même forme, chacun imposé à un seul individu : aucune imposition ne vise une classe.",
+    },
+    {
+      id: "t50",
+      niveau: 3,
+      notions: ["alam"],
+      type: "vraifaux",
+      affirmation: "Les pronoms et les démonstratifs (« il », « celui-ci ») signifient un particulier réel, indépendamment de la situation.",
+      juste: false,
+      pourquoi: "Ils ne désignent un individu que par la référence : leur signification change avec la situation.",
+    },
+    {
+      id: "t51",
+      niveau: 3,
+      notions: ["rapports-mots"],
+      type: "qcm",
+      question: "Un mot posé dès l'origine pour chacun de ses sens, sans que l'un dérive de l'autre, est :",
+      options: [
+        { t: "Un homonyme (mushtarak)", juste: true, pourquoi: "Le mot ʿayn en est l'exemple." },
+        { t: "Un transféré (manqūl)", pourquoi: "Dans le transféré, un premier sens est délaissé au profit d'un second." },
+        { t: "Un figuré (majāz)", pourquoi: "Le figuré dérive du sens premier et demande un indice." },
+      ],
+    },
+    {
+      id: "t52",
+      niveau: 3,
+      notions: ["rapports-mots"],
+      type: "qcm",
+      question: "Ism, d'abord « élévation », puis « nom » chez les grammairiens et les logiciens, est un transfert :",
+      options: [
+        { t: "Iṣṭilāḥī, par la convention d'un groupe de spécialistes", juste: true, pourquoi: "Ce sont les spécialistes qui ont fixé ce sens technique." },
+        { t: "Sharʿī, par la loi religieuse", pourquoi: "Aucun législateur religieux n'intervient." },
+        { t: "ʿUrfī, par l'usage général", pourquoi: "Le sens de « nom » ne s'est pas répandu par l'usage commun, mais par l'usage technique." },
+      ],
+    },
+    {
+      id: "t55",
+      niveau: 3,
+      notions: ["rapports-mots"],
+      type: "vraifaux",
+      affirmation: "Le mot mushakkik vient de shakk, « doute » : le terme à gradation fait hésiter l'observateur entre l'univoque et l'homonyme.",
+      juste: true,
+      pourquoi: "Il applique un sens unique avec des degrés, ce qui ressemble tantôt à l'un, tantôt à l'autre.",
+    },
+    {
+      id: "t59",
+      niveau: 3,
+      notions: ["inshaa-rang"],
+      type: "vraifaux",
+      affirmation: "Une prière (duʿāʾ) est vraie quand elle est exaucée et fausse sinon.",
+      juste: false,
+      pourquoi: "Un énoncé non déclaratif n'est ni vrai ni faux : son exaucement dépend d'autre chose que de sa vérité.",
+    },
+    {
+      id: "t61",
+      niveau: 3,
+      notions: ["fikr"],
+      type: "qcm",
+      question: "Quel est le premier mouvement de la pensée (fikr) d'après le Mirqāt ?",
+      options: [
+        { t: "Partir de l'inconnu cherché et parcourir les connaissances en réserve pour trouver celles qui conviennent", juste: true, pourquoi: "Pour « homme », on trouve « animal » et « raisonnant »." },
+        { t: "Ordonner le genre avant la différence", pourquoi: "C'est le second mouvement." },
+        { t: "Tenir la conclusion pour vraie", pourquoi: "Cela relèverait d'un jugement, non du mouvement de la recherche." },
+      ],
+    },
+    {
+      id: "t62",
+      niveau: 3,
+      notions: ["fikr", "qawl-hujja"],
+      type: "vraifaux",
+      affirmation: "Un manuel de manṭiq place la définition avant la preuve par simple tradition.",
+      juste: false,
+      pourquoi: "Ce plan suit l'ordre de la connaissance : la conception précède l'assentiment, car on ne juge qu'à partir de termes déjà conçus.",
+    },
+    {
+      id: "t63",
+      niveau: 3,
+      notions: ["darouri-nazari"],
+      type: "vraifaux",
+      affirmation: "On peut traduire sans réserve ḥādith par « contingent ».",
+      juste: false,
+      pourquoi: "Ḥādith désigne ce qui a été précédé du non-être (opposé à qadīm, éternel) ; la contingence est la possibilité d'être ou de ne pas être, un autre rapport.",
+    },
+    {
+      id: "t64",
+      niveau: 3,
+      notions: ["darouri-nazari"],
+      type: "vraifaux",
+      affirmation: "Deux penseurs peuvent conclure l'un que le monde est originé, l'autre qu'il est éternel, et avoir raison tous les deux.",
+      juste: false,
+      pourquoi: "Les deux conclusions sont contraires : l'une des réflexions s'est trompée, et il faut un critère commun pour trancher. C'est le rôle du manṭiq.",
+    },
+    {
       id: "t24",
       niveau: 4,
       notions: ["qawl-hujja"],
@@ -731,6 +1199,69 @@ export const tasawwur: Chapitre = {
         { t: "Sur le seul mot « Zayd »", pourquoi: "Un terme isolé se conçoit ; il n'est ni vrai ni faux, donc il n'est pas l'objet d'un verdict." },
         { t: "Sur la phrase en tant que suite de sons", pourquoi: "La suite de sons est le signifiant ; le jugement porte sur ce qu'elle signifie." },
       ],
+    },
+    {
+      id: "t44",
+      niveau: 4,
+      notions: ["lazim-malzum", "trois-significations"],
+      type: "qcm",
+      question: "Pourquoi « n'être pas autre chose » n'est-il pas compté comme inséparable d'implication de tout sens ?",
+      options: [
+        { t: "Parce que le logicien ne compte que l'inséparable évident, auquel l'esprit passe aussitôt", juste: true, pourquoi: "Penser « homme » ne fait pas penser aussitôt « n'est pas une pierre » ; sinon, tout mot signifierait n'importe quoi." },
+        { t: "Parce que ce n'est pas vrai", pourquoi: "C'est vrai, mais ce n'est pas évident au sens requis." },
+        { t: "Parce que l'implication est réservée aux nombres", pourquoi: "Elle peut s'appliquer à n'importe quel mot, pourvu que le lien soit évident." },
+      ],
+    },
+    {
+      id: "t53",
+      niveau: 4,
+      notions: ["rapports-mots"],
+      type: "qcm",
+      question: "Le mot dābba, passé de « ce qui marche » à « bête de somme » par l'usage général, est un manqūl :",
+      options: [
+        { t: "ʿUrfī", juste: true, pourquoi: "Le transfert résulte de l'usage commun." },
+        { t: "Sharʿī", pourquoi: "La loi religieuse n'y est pour rien." },
+        { t: "Iṣṭilāḥī", pourquoi: "Il ne s'agit pas d'une convention propre à un groupe de spécialistes." },
+      ],
+    },
+    {
+      id: "t54",
+      niveau: 4,
+      notions: ["rapports-mots"],
+      type: "qcm",
+      question: "Laquelle de ces situations illustre l'inégalité par intensité (shidda) du mushakkik ?",
+      options: [
+        { t: "La blancheur de la neige, plus intense que celle de l'ivoire", juste: true, pourquoi: "Le sens est le même, la blancheur est présente à un degré plus fort." },
+        { t: "L'existence, dite d'abord de l'Être nécessaire", pourquoi: "C'est l'exemple de l'antériorité." },
+        { t: "ʿAyn, l'œil et la source", pourquoi: "C'est un cas d'homonymie, non d'inégalité dans un sens unique." },
+      ],
+    },
+    {
+      id: "t57",
+      niveau: 4,
+      notions: ["kulli-juzi"],
+      type: "vraifaux",
+      affirmation: "L'image mentale d'un œuf précis est un concept universel, car on peut l'imaginer servir pour plusieurs œufs.",
+      juste: false,
+      pourquoi: "Une image singulière ne se dit pas de plusieurs individus, chacun pris pour lui-même : son unité tient à sa matière particulière.",
+    },
+    {
+      id: "t65",
+      niveau: 4,
+      notions: ["darouri-nazari"],
+      type: "vraifaux",
+      affirmation: "La frontière entre le nécessaire et l'acquis est la même pour tous les esprits et à toutes les époques.",
+      juste: false,
+      pourquoi: "Ce qui est évident pour un esprit peut demander une démonstration à un autre.",
+    },
+    {
+      id: "t66",
+      niveau: 4,
+      notions: ["inconnu", "qawl-hujja"],
+      type: "nombre",
+      question: "Selon la formulation de Khūnajī, combien de conceptions précèdent tout assentiment ?",
+      reponse: 3,
+      pourquoi: "Le sujet, le prédicat et le lien qui les unit : trois conceptions.",
     },
     {
       id: "t30",

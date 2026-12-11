@@ -5,6 +5,7 @@ import { compacite } from "./compacite";
 import { completude } from "./completude";
 import { correction } from "./correction";
 import { decidabilite } from "./decidabilite";
+import { ensembles } from "./ensembles";
 import { incompletude } from "./incompletude";
 import { lowenheimSkolem } from "./lowenheim-skolem";
 import { metalangage } from "./metalangage";
@@ -14,6 +15,7 @@ import { systemes } from "./systemes";
 /** Les chapitres rédigés de la métathéorie, dans l'ordre de la carte. */
 export const CHAPITRES: Chapitre[] = [
   metalangage,
+  ensembles,
   systemes,
   correction,
   completude,

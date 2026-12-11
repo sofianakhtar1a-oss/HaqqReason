@@ -20,6 +20,15 @@ export const langage: Chapitre = {
     { id: "malformees", nom: "Formules bien formées et mal formées" },
     { id: "induction", nom: "Induction sur les formules, lecture unique" },
     { id: "exists-unique", nom: "Au moins un (∃) et exactement un (∃!)" },
+    { id: "places", nom: "Places d'argument, paires ordonnées, noms de l'arité" },
+    { id: "termes-singuliers", nom: "Termes singuliers et généraux, noms propres, noms vides" },
+    { id: "noms-propositions", nom: "Noms et propositions du langage mathématique" },
+    { id: "fonction-prop", nom: "Prédicat comme fonction propositionnelle" },
+    { id: "metavariable", nom: "Lettres du métalangage et schémas" },
+    { id: "alphabet", nom: "Alphabet : symboles communs, symboles propres, infinité de variables" },
+    { id: "notations", nom: "Notations des quantificateurs : (x), Π, Σ, ⋀, ⋁, ponctuation" },
+    { id: "stratifie", nom: "Définition des formules par niveaux" },
+    { id: "syntaxe-stricte", nom: "Syntaxes plus strictes (Heil)" },
   ],
   sections: [
     {
@@ -55,8 +64,43 @@ export const langage: Chapitre = {
           t: "Chaque symbole a **une** arité, fixée une fois pour toutes. On ne peut pas employer $R$ avec un argument dans une formule et avec deux dans une autre : si l'on a besoin des deux, on prend deux symboles. (« Marie aime » et « Marie aime Paul » demandent deux prédicats distincts, par exemple $Aime₁$ et $Aime₂$.)",
         },
         {
+          b: "def",
+          titre: "place d'argument, paire ordonnée",
+          t: [
+            "Un prédicat est un symbole **incomplet**, avec des trous : chaque trou est une **place d'argument**, et ce qui la remplit est un **argument**. L'arité est le nombre de places.",
+            "Un prédicat à deux places est vrai (ou non) d'une **paire ordonnée** *(a, b)*, c'est-à-dire de deux objets pris dans un certain ordre : « est plus grand que » est vrai de (Everest, Mont Blanc) mais pas de (Mont Blanc, Everest). De même un prédicat à trois places est vrai de **triplets ordonnés** : $Entre(a, b, c)$ dit que $a$ est entre $b$ et $c$. Un même individu peut occuper deux places : « Max se respecte lui-même » est une prédication à deux places, $R(max, max)$.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "d'autres noms et d'autres écritures de l'arité",
+          t: [
+            "Un prédicat à une place est dit **monadique** ou unaire, à deux places **dyadique** ou binaire, à trois places **triadique** ou ternaire ; plus généralement **n-aire**. Les deux séries de mots, grecque et latine, sont équivalentes.",
+            "Beaucoup de manuels notent l'arité en exposant : *Gⁿ* est un prédicat à $n$ places, et *G¹*, *G³* sont deux symboles différents, chacun avec son entrée dans le dictionnaire. *G¹(a)* est alors atomique, *G³(a)* ne l'est pas ; *G³(a, b, c)* l'est, *G¹(a, b, c)* ne l'est pas. L'exposant lève toute ambiguïté mais alourdit l'écriture : on l'omet en pratique, en précisant l'arité quand un doute est possible (le site le fait par les indices $Aime₁$, $Aime₂$).",
+            "D'autres auteurs (Heil) indiquent le sens d'un prédicat par des places **numérotées** : « $C₁₂$ : 1 grimpe 2 », « $B₁₂₃$ : 1 est entre 2 et 3 ». L'ordre des symboles qui suivent la lettre prédicative suit alors l'ordre des places.",
+          ],
+        },
+        {
           b: "rem",
           t: "Les lettres sont des conventions. Dans ce cours, les variables sont $u$ à $z$ ; les autres minuscules et les mots en minuscules ($a$, $b$, $socrate$…) sont des constantes, sauf quand une parenthèse ouvrante les suit : $f(x)$, $père(a)$ sont alors des symboles de fonction ; une majuscule initiale (avec accents permis) est un prédicat. Le sens de chaque symbole ne vient pas du langage mais de ce qu'on décide : c'est le rôle du **dictionnaire** (ci-dessous) puis des structures (chapitre « Structures et vérité »).",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Ce qui est commun à tous les langages", t: "Les connecteurs $¬$, $∧$, $∨$, $→$, $↔$, les quantificateurs $∀$ et $∃$, les parenthèses (et la virgule), et une **infinité** de variables $x$, $y$, $z$, $u$, $v$, … (avec indices si besoin : $x₁$, $x₂$, …). Il faut une infinité de variables parce qu'une formule peut en contenir autant qu'on veut : on ne doit jamais en manquer." },
+            { titre: "Ce qui change d'un langage à l'autre", t: "Les symboles non logiques : symboles de relation (avec leur arité), de constante, de fonction. Ils décident de ce qu'on peut dire : une relation binaire suffit pour parler de graphes ; l'arithmétique demande $0$, $s$, $+$, $×$." },
+            { titre: "Un alphabet fini ou infini", t: "Certains manuels (celui de J. Heil, par exemple) fixent un alphabet fini : six variables $u$ à $z$, vingt constantes $a$ à $t$, vingt-six lettres de prédicat $A$ à $Z$. Ils l'étendent ensuite par des **indices** ($a₀$, $a₁$, …, $aₙ$), pour avoir une infinité de noms, et de même pour les variables et les prédicats : les preuves et la sémantique par constantes ont besoin de ne jamais manquer de nom neuf, et la langue naturelle elle-même crée sans fin des mots nouveaux." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "symboles abstraits, lettres commodes",
+          t: "Officiellement, les variables sont $x₁$, $x₂$, …, $xₙ$, les constantes $a₁$, $a₂$, …, les symboles de fonction et de relation $fₙ$, $Rₙ$ : des symboles abstraits, en infinité dénombrable. Pour la lisibilité, on les abrège en $x$, $y$, $z$, $a$, $b$, $c$, $f$, $g$, $h$, $R$, $S$, $T$. Aucune formule ne change de sens à cause de ces abréviations ; l'arité peut même être rappelée dans l'écriture ($R(x, y)$ plutôt que $R$).",
+        },
+        {
+          b: "rem",
+          titre: "« langage » chez le linguiste et chez le logicien",
+          t: "Pour un linguiste, la **langue** est le système de signes (le français) et le **langage** son emploi par un locuteur. Pour un logicien, un langage est un ensemble de signes (variables, symboles de prédicats, connecteurs, quantificateurs) avec lesquels on construit des formules. Les deux emplois du mot ne se recouvrent pas. Et écrire « pour tout $x$ » au lieu de « $x$ quelconque » est déjà formaliser : le passage aux symboles $∀$ et $∃$ n'est qu'un changement d'écriture, qui supprime les ambiguïtés de la langue (tout, chaque, un, des) sans changer le sens.",
         },
         {
           b: "ex",
@@ -83,6 +127,14 @@ export const langage: Chapitre = {
         },
         {
           b: "def",
+          titre: "terme singulier, terme général",
+          t: [
+            "Un **terme singulier** est une expression censée désigner **un** individu précis. Le nom propre ($socrate$) et la description définie (« le père de Marie », « la plus haute montagne ») en sont. Un **terme général** (« philosophe », « chien », « est une montagne ») est vrai de zéro, un ou plusieurs individus : il ne désigne personne en particulier.",
+            "La prédication la plus simple associe un terme général à un ou plusieurs termes singuliers : « Socrate est un philosophe », « Socrate grimpe l'Everest ». En logique du premier ordre, les **constantes** jouent le rôle des noms propres (on dit aussi **noms**, ou constantes individuelles : mêmes objets, deux étiquettes) et les prédicats celui des termes généraux. Un nom propre désigne sans décrire : le prénom « Camille » ne dit même pas si le porteur est un homme, une femme ou un chien. Noms propres et descriptions se comportent pourtant différemment (voir la théorie de Russell, chapitre « L'identité et le dénombrement »).",
+          ],
+        },
+        {
+          b: "def",
           titre: "terme",
           t: [
             "Les **termes** forment le plus petit ensemble d'expressions tel que :",
@@ -106,12 +158,32 @@ export const langage: Chapitre = {
           t: "Un terme est **clos** quand il ne contient aucune variable : $père(marie)$ est clos, $père(x)$ ne l'est pas. Un terme clos désigne, une fois le langage interprété, un individu bien déterminé ; un terme avec variable désigne un individu qui dépend de la valeur de la variable.",
         },
         {
+          b: "rem",
+          titre: "noms et propositions dans le langage mathématique",
+          t: [
+            "Les mathématiciens répartissent leurs expressions en deux catégories : les **noms**, qui désignent des objets (ce sont les termes), et les **propositions**, qui affirment quelque chose (ce sont les formules). *2x + y*, « l'ensemble des multiples de 7 », *{x | f(x) = a}*, *x ↦ ∫₁ˣ t dt* sont des noms ; *2x + y = −3*, « *a* est solution de *x² − xy = 0* » sont des propositions. Les connecteurs et les quantificateurs fabriquent des propositions à partir de propositions ; les fonctions, les opérations et des signes comme *∫*, *Σ* ou *lim* fabriquent des noms à partir de noms (un opérateur de ce genre prend une expression et une variable liée : voir les mutificateurs, chapitre « Variables libres et liées, substitution »).",
+            "*∫₀¹ x dx* est un nom (celui du nombre 1/2), non une proposition ; *∫₀¹ x dx = 1/2* est une proposition vraie. « On ne peut pas dire si c'est vrai ou faux » est une mauvaise raison de lui refuser le statut de proposition : la bonne raison est qu'il désigne un objet. De même *{x ∈ ℝ | x² = 4}* est le nom de l'ensemble *{−2, 2}*, bien qu'il contienne, dans sa définition, une proposition avec un verbe : la variable *x* y est muette.",
+            "Deux noms sont **synonymes** quand ils désignent le même objet (*1 + 1*, *2*, *√4*), deux propositions quand elles disent la même chose : la logique formalise cela comme l'équivalence (définition au chapitre « Variables libres et liées, substitution »).",
+            "Certains manuels sans symbole de fonction définissent le **terme** comme « un nom ou une variable » seulement, et appellent **instance de substitution** le résultat du remplacement de toutes les occurrences libres d'une variable par un nom : l'instance de $∀x A(x)$ par le nom $c$ est $A(c)$. Ce site admet les termes composés ; la substitution est étudiée au chapitre « Variables libres et liées, substitution ».",
+          ],
+        },
+        {
           b: "piege",
           titre: "un terme n'est pas une formule",
           t: [
             "$père(marie)$ ne dit rien de vrai ni de faux : il **nomme** quelqu'un. Seule une formule peut être vraie ou fausse. Pour en faire une phrase, il faut un prédicat ou l'identité : $Homme(père(marie))$ (le père de Marie est un homme), ou $père(marie) = paul$ (Paul est le père de Marie).",
             "Un prédicat construit des **formules** à partir de termes ; une fonction construit des **termes** à partir de termes. Les deux se notent avec des parenthèses, mais le résultat n'a pas le même type : $Père(a, b)$ est une phrase, $père(a)$ est un nom.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "un nom, un individu ; un individu, zéro, un ou plusieurs noms",
+          t: "Dans le langage formel, une constante désigne **exactement un** individu du domaine : si deux personnes s'appellent « Tim », on utilise deux constantes ($t₁$ et $t₂$). En revanche, deux constantes différentes peuvent désigner le même individu (c'est l'objet de l'identité), et certains individus n'ont **aucune** constante : on ne peut pas toujours les nommer. C'est pourquoi $∀$ dit plus que la conjonction de ses instances sur les noms existants. Certains manuels réservent les lettres $a$ à $r$ aux constantes (avec indices) et $s$ à $z$ aux variables.",
+        },
+        {
+          b: "rem",
+          titre: "un nom doit nommer quelque chose",
+          t: "Soit $c$ pour « la chimère » et $A(x)$ pour « $x$ est en colère ». Si l'on déclare $A(c)$ fausse faute de chimère, $¬A(c)$ est fausse pour la même raison, et ni $A(c)$ ni $¬A(c)$ ne serait vraie : c'est incompatible avec la table de la négation. Si l'on déclare $A(c)$ dépourvue de sens, la formule ne serait signifiante que pour certaines interprétations, et l'on ne pourrait plus juger sa forme logique indépendamment d'une interprétation. Le premier ordre classique tranche : toute constante désigne un élément du domaine, qui peut être aussi fictif qu'on le veut (chimère, Sherlock Holmes). Pour parler de personnages, on les met dans le domaine. La logique libre (voir la logique « Logique libre ») lève cette exigence.",
         },
         {
           b: "rem",
@@ -151,6 +223,11 @@ export const langage: Chapitre = {
             "En revanche, $¬Homme(socrate)$ (il y a un connecteur) et $∀x Homme(x)$ (il y a un quantificateur) ne le sont pas.",
           ],
         },
+        {
+          b: "rem",
+          titre: "un prédicat est une fonction propositionnelle",
+          t: "Un prédicat à une place est une expression $p(x)$ qui devient une **proposition**, donc vraie ou fausse, quand on remplace $x$ par un élément précis de l'ensemble de référence $E$ ; à deux places, $p(x, y)$. Les logiciens (Russell) l'appellent aussi **fonction propositionnelle** : c'est bien une fonction, des éléments de $E$ vers les propositions (ou vers V et F). Exemple : $p(x)$ = « *x* < 5 » sur $ℕ$ ; $p(3)$ est vraie, $p(7)$ est fausse. Certains logiciens (Lacombe, Cori) notent *A[x]*, avec des crochets, une proposition qui parle de $x$ (par exemple *A[n]* : « *n* est un carré parfait »), et assemblent *A[n] ∧ B[n]*, *B[n] → C[n]* : l'écriture équivaut à $An$.",
+        },
         { b: "h", t: "Formules" },
         {
           b: "def",
@@ -183,12 +260,27 @@ export const langage: Chapitre = {
         },
         {
           b: "rem",
-          t: "La clause (F4) n'exige pas que la variable $x$ apparaisse dans $φ$. $∀x Homme(socrate)$ est une formule bien formée (elle est équivalente à $Homme(socrate)$, puisqu'un domaine n'est jamais vide) ; on parle de **quantificateur vide**. Et $x$ peut déjà être quantifiée dans $φ$ : $∀x(Fx → ∃x Gx)$ est bien formée aussi, mais peu recommandable (chapitre « Variables libres et liées, substitution »).",
+          t: "La clause (F4) n'exige pas que la variable $x$ apparaisse dans $φ$. $∀x Homme(socrate)$ est une formule bien formée (elle est équivalente à $Homme(socrate)$, puisqu'un domaine n'est jamais vide) ; on parle de **quantificateur vide**. Et $x$ peut déjà être quantifiée dans $φ$ : $∀x(Fx → ∃x Gx)$ est bien formée aussi, mais peu recommandable (chapitre « Variables libres et liées, substitution »). La quantification vide est le choix standard des textes avancés : elle simplifie la définition de la syntaxe, sans rien changer à ce qui est valide ; $∀x y = 4$ est aussi bien formée, et équivalente à $y = 4$.",
+        },
+        {
+          b: "rem",
+          titre: "des lettres du métalangage",
+          t: "Dans les définitions, les lettres $φ$, $ψ$, ainsi que $P$, $t₁$, …, $tₙ$, ne sont pas des symboles du premier ordre : ce sont des lettres du **métalangage**, des noms qu'on se donne pour parler de n'importe quelle formule, prédicat ou terme. « *P(t₁, …, tₙ)* » n'est donc pas une formule, mais un **schéma** dont les formules atomiques sont les instances (par exemple $F(a)$, $G(x, a, y)$ ou $S(x₁, x₂, a, b, y, x₁)$). Et dans une écriture comme *∀α*, la lettre grecque *α* désigne n'importe quelle variable du langage.",
+        },
+        {
+          b: "rem",
+          titre: "phrase ou formule ?",
+          t: "En logique propositionnelle, toute formule bien formée est déjà une phrase, aucune variable n'y étant libre : on ne distingue pas les deux mots. Avec les variables, on réserve « **phrase** » (ou énoncé) aux formules sans variable libre : $Fx$ est une formule, $∀x Fx$ une phrase (chapitre « Variables libres et liées, substitution »). Certains manuels (fbf, wff en anglais) appellent « formule » toute chaîne bien formée.",
         },
         { b: "h", t: "L'identité" },
         {
           b: "p",
           t: "Le symbole $=$ relie deux **termes**, jamais deux formules. $père(a) = b$ dit que l'individu désigné par $père(a)$ est le même que celui que désigne $b$ ; « Fa = Gb » n'a aucun sens (pour dire que deux formules ont la même valeur de vérité, on emploie $↔$). Le premier ordre « avec identité » en fait un symbole logique : il a le même sens dans toute structure (deux termes sont identiques quand ils désignent le même élément). Le chapitre « L'identité et le dénombrement » en tire dénombrement et unicité.",
+        },
+        {
+          b: "rem",
+          titre: "l'identité, syntaxiquement un prédicat binaire",
+          t: "La grammaire peut traiter $s = t$ comme une formule atomique ordinaire, $I(s, t)$, ce qui évite une clause spéciale ; $s ≠ t$ est alors $¬I(s, t)$, et certains manuels écrivent $Iab$ pour $a = b$. Ce qui sépare $=$ d'un prédicat binaire quelconque n'est pas la syntaxe, c'est la **sémantique** : $=$ est interprété une fois pour toutes comme l'identité des éléments du domaine.",
         },
         { b: "h", t: "Symboles primitifs et abréviations" },
         {
@@ -272,6 +364,11 @@ export const langage: Chapitre = {
         },
         {
           b: "rem",
+          titre: "la portée d'un quantificateur se lit comme celle d'une négation",
+          t: "Sa portée est le plus petit morceau complet à sa droite. $¬Fa → Ga$ ne nie que $Fa$, alors que $¬(Fa → Ga)$ nie tout le conditionnel ; de même $∀x Fx → Gx$ ne quantifie que $Fx$ (le $x$ de $Gx$ est libre), alors que $∀x(Fx → Gx)$ quantifie tout.",
+        },
+        {
+          b: "rem",
           titre: "deux quantificateurs, une variable",
           t: "On peut quantifier deux fois la même variable : dans $∀x(Fx → ∃x Gx)$, le second $x$ appartient au quantificateur intérieur. Ce n'est pas une erreur de syntaxe, mais c'est une source de confusions ; on renomme alors une des variables (renommage de variable liée, chapitre « Variables libres et liées, substitution »).",
         },
@@ -319,6 +416,24 @@ export const langage: Chapitre = {
           b: "rem",
           titre: "d'autres écritures dans les manuels",
           t: "Tu rencontreras aussi (x) Fx ou (∀x) Fx pour $∀x Fx$, ∼ pour $¬$, ⊃ pour $→$, & pour $∧$, $Fxy$ pour $F(x, y)$, et parfois un point ou un deux-points après le quantificateur (∀x : Fx). Ce sont les mêmes formules sous un autre habit ; cet espace accepte les plus courantes. Les écritures concurrentes des connecteurs (∼, ⊃, &, le point) sont détaillées au chapitre « Les connecteurs, un par un » de la logique propositionnelle. Retiens surtout que (x) y est le quantificateur universel de Russell : ne le prends pas pour une variable entre parenthèses.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Autre convention : sans priorité", t: "Certains manuels n'admettent aucune hiérarchie entre connecteurs. On omet seulement les parenthèses extérieures, on peut employer des crochets *[* *]* pour la lisibilité, et on autorise de longues conjonctions *A₁ ∧ A₂ ∧ … ∧ Aₙ* (ou disjonctions), lues comme *(…(A₁ ∧ A₂) ∧ …) ∧ Aₙ*. En revanche, on ne mélange pas $∧$ et $∨$, ni d'autres connecteurs, sans parenthèses : « A ∨ B ∧ C ∧ D » et « B ∨ C → D » sont refusées. Cette convention est plus stricte que la priorité ($¬$, $∧$, $∨$, $→$, $↔$) adoptée ici." },
+            { titre: "Écriture préfixe", t: "Certains manuels notent *f t₁ … tₙ* et *R t₁ … tₙ*, sans parenthèses ni virgules (comme la notation polonaise de Łukasiewicz étendue aux relations) : *R t₁ t₂ … tₙ* et *R(t₁, …, tₙ)* sont deux écritures du même atome. L'écriture se lit de façon unique si l'on connaît l'arité de chaque symbole : *f f a b c* (avec $f$ binaire) se lit $f(f(a, b), c)$. On ne mêle pas les deux écritures dans une même formule." },
+            { titre: "Un alphabet fixe, des atomes sans parenthèses", t: "Heil écrit les atomes sans parenthèses ni virgules ($Aab$ pour $A(a, b)$, $Faa$) : une phrase atomique est une lettre suivie de constantes, jamais d'une variable ($Fx$ n'est pas une phrase). L'ordre des termes est celui de l'écriture." },
+          ],
+        },
+        { b: "h", t: "Les quantificateurs sous d'autres habits" },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Comment les lire", t: "$∀x$ se lit « pour tout $x$ », « chaque $x$ », « n'importe quel $x$ » ; $∃x$ « il existe au moins un $x$ », « pour un certain $x$ ». Le symbole $∀$ rappelle un A renversé (*All*, « tout »), $∃$ un E renversé (*Exists*). Certains manuels écrivent *∀α* et *∃α* avec une lettre grecque : c'est une variable du métalangage, qui parcourt les variables du langage ($∀x$, $∀y$, $∃x$, …)." },
+            { titre: "Somme et produit", t: "Peirce et Mitchell notent $Σ$ le quantificateur existentiel et *Π* le quantificateur universel : l'un est une « somme logique » (un cas au moins), l'autre un « produit logique » (tous les cas). L'idée est que $∃$ généralise $∨$ et $∀$ généralise $∧$ (l'histoire de ces notations est au chapitre « Au-delà des propositions »)." },
+            { titre: "Grands opérateurs", t: "Dans quelques manuels, $∀x Fx$ s'écrit comme une conjonction infinie, *⋀ₓ Fx* (la conjonction de tous les $Fa$, pour $a$ dans le domaine), et $∃x Fx$ comme une disjonction infinie, *⋁ₓ Fx*. Quand le domaine est fini et que chaque élément porte un nom, $∀x Fx$ équivaut vraiment à *Fa₁ ∧ … ∧ Faₙ* ; dans le cas général, elle dit plus (certains éléments n'ont pas de nom)." },
+            { titre: "La ponctuation des mathématiciens", t: "On écrit « *∀x ∈ E, P(x)* » (avec une virgule : « pour tout *x* de *E*, *P(x)* ») et « *∃x ∈ E : P(x)* » (avec deux-points : « il existe *x* de *E* tel que *P(x)* »). La virgule et le deux-points ne sont pas des symboles logiques, seulement une ponctuation de lecture ; les formules correspondantes sont $∀x(E(x) → P(x))$ et $∃x(E(x) ∧ P(x))$." },
+          ],
         },
       ],
     },
@@ -372,6 +487,14 @@ export const langage: Chapitre = {
           nom: "principe d'induction sur les formules",
           t: "Soit *Φ* une propriété. Si (1) toute formule atomique a *Φ*, (2) quand $φ$ a *Φ*, $¬φ$ a *Φ*, (3) quand $φ$ et $ψ$ ont *Φ*, $(φ ∧ ψ)$, $(φ ∨ ψ)$, $(φ → ψ)$ et $(φ ↔ ψ)$ ont *Φ*, (4) quand $φ$ a *Φ*, $∀x φ$ et $∃x φ$ ont *Φ*, alors **toute** formule a *Φ*.",
           preuve: "Les formules qui ont *Φ* forment un ensemble qui contient les atomiques et qui est clos par les constructions (2), (3), (4). Or l'ensemble des formules est le plus petit ensemble qui contient les atomiques et est clos par ces constructions : il est donc contenu dans celui des formules qui ont *Φ*.",
+        },
+        {
+          b: "def",
+          titre: "construction par niveaux (« par le bas »)",
+          t: [
+            "Une seconde définition des formules, équivalente à la première, les bâtit par niveaux : *Form₀* est l'ensemble des formules atomiques ; *Form_{n+1}* contient *Formₙ*, les $¬φ$, les *(φ ∗ ψ)* pour *∗ ∈ {∧, ∨, →, ↔}* et les $∀x φ$, $∃x φ$ ($x$ variable du langage, $φ$ et $ψ$ dans *Formₙ*) ; enfin *Form* est la réunion de tous les niveaux.",
+            "Les deux définitions engendrent le même ensemble. La seconde fournit une **récurrence sur la hauteur** (le niveau où une formule apparaît pour la première fois), l'outil habituel des preuves d'induction sur les formules (voir le chapitre « Le langage des propositions » de la logique propositionnelle pour le cas sans quantificateurs).",
+          ],
         },
         {
           b: "ex",
@@ -444,6 +567,16 @@ export const langage: Chapitre = {
           t: "Quand on parle de plusieurs sortes d'objets (des points et des droites, des vecteurs et des scalaires), on peut fournir au langage plusieurs sortes de variables : c'est la **logique multisorte**. Elle se ramène au premier ordre ordinaire en ajoutant un prédicat unaire par sorte ($Point(x)$, $Droite(x)$). Ce cours se limite à une seule sorte d'individus.",
         },
         {
+          b: "rem",
+          titre: "variantes de la définition d'un langage",
+          t: "Certains cours définissent un langage seulement par des relations et des constantes (théorie des graphes, des ordres) ; d'autres ajoutent des symboles de fonction (arithmétique) ; certains autorisent les relations d'arité 0, qui jouent le rôle de lettres propositionnelles, d'autres exigent une arité ≥ 1. Les résultats (complétude, compacité) ne changent pas ; seul le confort d'écriture change. Une fonction peut toujours être remplacée par sa relation graphe plus un axiome d'existence et d'unicité (chapitre « Fonctions et termes »).",
+        },
+        {
+          b: "rem",
+          titre: "ce qu'on écrit, ce que cela désigne",
+          t: "En pratique, on n'écrit jamais $f$ pour la loi d'un groupe, mais $×$, $+$ ou $∘$ : un symbole déjà interprété. Le logicien sépare ce qu'on écrit (le symbole de fonction binaire, dans le langage) de ce qu'il désigne (l'addition de $ℤ$, la composition de permutations, dans la structure). C'est cette séparation qui permet de dire qu'un même énoncé est vrai dans une structure et faux dans une autre.",
+        },
+        {
           b: "piege",
           titre: "le langage n'est pas la logique",
           t: "Changer de signature ne change pas de logique : les connecteurs, les quantificateurs et les règles de raisonnement restent les mêmes. Ce qui change, c'est ce dont on peut parler. Et inversement, restreindre le langage (par exemple en renonçant aux fonctions, ou à l'identité) revient à étudier des fragments de la même logique.",
@@ -461,6 +594,19 @@ export const langage: Chapitre = {
         {
           b: "p",
           t: "Voici les erreurs les plus fréquentes. Les expressions fautives sont écrites en texte ordinaire (elles ne sont pas des formules, donc elles ne peuvent pas s'afficher comme telles).",
+        },
+        { b: "h", t: "La syntaxe d'abord, le sens ensuite" },
+        {
+          b: "p",
+          t: "Avant de se demander si une phrase est vraie, on vérifie qu'elle est bien formée : une phrase mal formée n'est ni vraie ni fausse, elle n'a pas de sens. *3 + (2 = 3) − 1* est mal formée (on n'additionne pas une égalité et un nombre) ; *∃y, x = y², ∀x* l'est aussi (le dernier quantificateur ne porte sur rien) ; *3 + (2 − 1) = 5* est bien formée (et fausse) ; *∀x ∃y x = y²* est bien formée (vraie dans ℂ, fausse dans ℝ : un réel négatif n'a pas de racine). L'usage tolère pourtant des raccourcis : « *∀x ∃y > x* » n'est pas une formule bien formée (après $∃y$, il manque la proposition dont $y$ est le sujet), mais on la lit couramment comme $∀x ∃y y > x$ sur $ℝ$. Le formalisme exige l'écriture complète.",
+        },
+        {
+          b: "ex",
+          titre: "des assemblages qui ne sont pas des expressions",
+          t: [
+            "Mal formés : « *cos = x²* » (*cos* est une fonction, non un nombre : l'expression est mal typée), « *{x ∈ ℝ* » (accolade non fermée). Bien formée mais non mathématique : « nous avons donc montré que… » est correcte en français, mais n'est pas une proposition mathématique : elle parle de ce que nous avons fait.",
+            "On analyse une phrase mathématique en la **construisant** à partir de briques, comme on fait l'analyse grammaticale : les noms *x* et *1* ; le nom *x + 1* ; la proposition *x + 1 = 0* ; le nom « l'équation *x + 1 = 0* » ; la proposition « l'équation *x + 1 = 0* n'a pas de solution positive ».",
+          ],
         },
         {
           b: "cartes",
@@ -480,6 +626,20 @@ export const langage: Chapitre = {
         {
           b: "p",
           t: "À l'inverse, certaines expressions sont **bien formées** bien qu'elles aient l'air étranges. Un quantificateur vide ($∀x Fa$), une variable libre isolée ($Fx$), ou une même variable quantifiée deux fois ($∃x(Fx ∧ ∃x Gx)$) sont des formules ; elles ne sont fautives que si l'on croit qu'elles disent une chose qu'elles ne disent pas.",
+        },
+        { b: "h", t: "Des syntaxes plus strictes" },
+        {
+          b: "rem",
+          titre: "interdire les quantificateurs vacueux et les réemplois (Heil)",
+          t: [
+            "Certaines présentations restreignent la syntaxe pour qu'aucune formule bizarre ne soit permise : (a) pas de quantificateur vacueux, donc $∀x(Fa → Ga)$ est refusée ; (b) deux quantificateurs sur la même variable ne peuvent pas se recouvrir : $∀x(Fx → ∀x Gx)$ est refusée, tandis que $∀x Fx → ∀x Gx$ est admise (les deux portées sont séparées).",
+            "La convention de ce cours (et des textes avancés) est plus large : ces formules sont bien formées, et c'est la notion de variable libre ou liée qui dit ce qu'elles signifient. Les deux choix ne changent pas ce qui est valide.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "construire les phrases par abstraction d'une constante (Heil)",
+          t: "On peut ne définir que les phrases closes. Pour fabriquer $∀x(Fx → Gx)$, on part de la phrase close $Fa → Ga$, on choisit une ou plusieurs occurrences de la constante $a$, on les remplace par une variable $x$ absente de la phrase, puis on préfixe $∀x$. Rien n'oblige à les remplacer toutes : de $Fa → Ga$ on tire $∀x(Fx → Gx)$, $∀x(Fx → Ga)$ et $∀x(Fa → Gx)$. Avantage : jamais de variable libre, jamais de quantificateur vacueux. Inconvénient : on ne peut pas parler d'une sous-formule ouverte comme $Fx → Gx$.",
         },
         {
           b: "retenir",
@@ -570,6 +730,38 @@ export const langage: Chapitre = {
       affirmation: "Dans $∀x Fx ∧ Gx$, le quantificateur $∀x$ porte sur toute la conjonction.",
       juste: false,
       pourquoi: "Par la convention de portée minimale, $∀x$ ne porte que sur $Fx$ : la formule se lit $(∀x Fx) ∧ Gx$, et le $x$ de $Gx$ est libre. Pour porter sur toute la conjonction, il faut écrire $∀x(Fx ∧ Gx)$.",
+    },
+    {
+      id: "pd1",
+      niveau: 1,
+      notions: ["places"],
+      type: "nombre",
+      question: "Combien de places a le prédicat de « Léa est assise entre Max et Noa » ?",
+      reponse: 3,
+      pourquoi: "Le prédicat « _ est assis entre _ et _ » a trois trous : Léa, Max et Noa en occupent un chacun. C'est un prédicat ternaire (triadique).",
+    },
+    {
+      id: "pd2",
+      niveau: 1,
+      notions: ["places"],
+      type: "nombre",
+      question: "Combien de places a le prédicat de « Max se respecte lui-même » ?",
+      reponse: 2,
+      pourquoi: "« _ respecte _ » est un prédicat à deux places ; ici, le même individu occupe les deux : $R(max, max)$. L'arité d'un prédicat ne dépend pas du nombre d'individus distincts qu'on met dedans.",
+    },
+    {
+      id: "pd3",
+      niveau: 1,
+      notions: ["termes-singuliers"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Lesquelles de ces expressions sont des **termes singuliers** ?",
+      options: [
+        { t: "« Socrate »", juste: true, pourquoi: "Un nom propre désigne un individu précis." },
+        { t: "« le père de Marie »", juste: true, pourquoi: "Une description définie : elle prétend désigner un seul individu." },
+        { t: "« chien »", pourquoi: "Un nom commun convient à beaucoup d'individus : c'est un terme général." },
+        { t: "« est un philosophe »", pourquoi: "C'est un terme général (un prédicat) : il peut être vrai de zéro, un ou plusieurs individus." },
+      ],
     },
     {
       id: "l8",
@@ -687,6 +879,96 @@ export const langage: Chapitre = {
       ]
     },
     {
+      id: "pd4",
+      niveau: 2,
+      notions: ["places"],
+      type: "vraifaux",
+      affirmation: "« Est plus grand que » est vrai de la paire (Everest, Mont Blanc) et, par conséquent, de la paire (Mont Blanc, Everest).",
+      juste: false,
+      pourquoi: "Une paire est **ordonnée** : l'ordre compte. L'Everest est plus grand que le Mont Blanc, mais pas l'inverse ; la relation n'est pas symétrique.",
+    },
+    {
+      id: "pd5",
+      niveau: 2,
+      notions: ["termes-singuliers"],
+      type: "vraifaux",
+      affirmation: "Un nom propre décrit son porteur : le prénom « Camille » dit que la personne est une femme.",
+      juste: false,
+      pourquoi: "Un nom propre désigne sans décrire : « Camille » peut être le nom d'un homme, d'une femme ou d'un chien. En logique, une constante n'a pas d'autre contenu que son référent.",
+    },
+    {
+      id: "pd6",
+      niveau: 2,
+      notions: ["noms-propositions"],
+      type: "qcm",
+      question: "L'expression *∫₀¹ x dx* est :",
+      options: [
+        { t: "un nom (un terme) : celui du nombre 1/2.", juste: true, pourquoi: "Elle désigne un objet. C'est *∫₀¹ x dx = 1/2* qui est une proposition (vraie)." },
+        { t: "une proposition, vraie.", pourquoi: "Seule l'égalité *∫₀¹ x dx = 1/2* est une proposition ; l'intégrale seule désigne un nombre." },
+        { t: "une proposition, ni vraie ni fausse.", pourquoi: "Ce n'est pas une proposition du tout : une proposition affirme, un nom désigne. Ne pas pouvoir dire « vrai » ou « faux » est la mauvaise raison ; la bonne est qu'elle désigne un objet." },
+      ],
+    },
+    {
+      id: "pd7",
+      niveau: 2,
+      notions: ["notations"],
+      type: "qcm",
+      question: "Dans la notation de Russell, que note « (x) Fx » ?",
+      options: [
+        { t: "$∀x Fx$ : le quantificateur universel, sans symbole propre.", juste: true, pourquoi: "La variable entre parenthèses joue le rôle du quantificateur universel. Ne la confonds pas avec un argument ni avec une parenthèse de regroupement." },
+        { t: "$∃x Fx$.", pourquoi: "Le quantificateur existentiel s'écrit *(∃x)* ou $∃x$ chez ces auteurs." },
+        { t: "Le prédicat $F$ appliqué à la variable $x$, comme dans $F(x)$.", pourquoi: "C'est l'écriture des arguments qui porte ces parenthèses ; ici, la parenthèse est devant la formule et précède $Fx$." },
+      ],
+    },
+    {
+      id: "pd8",
+      niveau: 2,
+      notions: ["notations"],
+      type: "vraifaux",
+      affirmation: "Chez Peirce et Mitchell, *Π* note le quantificateur universel et $Σ$ le quantificateur existentiel.",
+      juste: true,
+      pourquoi: "Produit logique (tous les cas) pour $∀$, somme logique (un cas au moins) pour $∃$ : ces symboles rappellent que $∀$ généralise $∧$ et $∃$ généralise $∨$.",
+    },
+    {
+      id: "pd9",
+      niveau: 2,
+      notions: ["metavariable"],
+      type: "vraifaux",
+      affirmation: "L'écriture « P(t₁, …, tₙ) » est une formule atomique du premier ordre.",
+      juste: false,
+      pourquoi: "$P$ et $t₁$, …, $tₙ$ sont des lettres du métalangage : « P(t₁, …, tₙ) » est un schéma, dont les formules atomiques ($F(a)$, $G(x, a, y)$…) sont les instances.",
+    },
+    {
+      id: "pd10",
+      niveau: 2,
+      notions: ["alphabet"],
+      type: "qcm",
+      question: "Pourquoi exige-t-on, dans la définition d'un langage du premier ordre, une **infinité** de variables ?",
+      options: [
+        { t: "Parce qu'une formule peut contenir autant de variables qu'on veut : on ne doit jamais en manquer.", juste: true, pourquoi: "Des quantificateurs emboîtés, ou des termes à nombreuses variables, demandent autant de variables distinctes qu'on veut ; une infinité de variables garantit qu'il y en a toujours une neuve." },
+        { t: "Parce que chaque individu du domaine doit avoir sa variable.", pourquoi: "Les variables ne sont pas des noms : elles tiennent lieu d'individus quelconques, le domaine peut être fini." },
+        { t: "Parce que les symboles logiques sont en nombre infini.", pourquoi: "Il n'y a que quelques symboles logiques (connecteurs, quantificateurs, identité, parenthèses)." },
+      ],
+    },
+    {
+      id: "pd11",
+      niveau: 2,
+      notions: ["fonction-prop"],
+      type: "vraifaux",
+      affirmation: "Sur $ℕ$, avec $p(x)$ : « *x* < 5 », on a $p(3)$ vraie et $p(7)$ fausse.",
+      juste: true,
+      pourquoi: "Un prédicat devient une proposition quand on remplace sa variable par un élément précis : 3 < 5 est vrai, 7 < 5 est faux. C'est ce qu'on appelle une fonction propositionnelle.",
+    },
+    {
+      id: "pd12",
+      niveau: 2,
+      notions: ["conventions", "arite"],
+      type: "vraifaux",
+      affirmation: "Avec la notation à exposants d'arité, *G¹(a)* est une formule atomique mais *G³(a)* n'en est pas une.",
+      juste: true,
+      pourquoi: "*G¹* est un prédicat à une place, donc *G¹(a)* est atomique ; *G³* en demande trois, donc *G³(a)* n'est pas une formule. *G¹* et *G³* sont deux symboles différents.",
+    },
+    {
       id: "l17",
       niveau: 3,
       notions: ["portee", "conventions"],
@@ -794,6 +1076,104 @@ export const langage: Chapitre = {
       pourquoi: "$∃!x Fx$ entraîne $∃x Fx$, mais pas l'inverse : dans une structure où deux éléments sont $F$, $∃x Fx$ est vraie et $∃!x Fx$ fausse."
     },
     {
+      id: "pd13",
+      niveau: 3,
+      notions: ["termes-singuliers"],
+      type: "qcm",
+      question: "Pourquoi le premier ordre classique exige-t-il que la constante $c$ de « la chimère » désigne un élément du domaine ?",
+      options: [
+        { t: "Si $A(c)$ était fausse faute de chimère, $¬A(c)$ le serait aussi, ce que la table de la négation interdit ; et la juger sans sens rendrait la forme logique dépendante de l'interprétation.", juste: true, pourquoi: "Le premier ordre classique tranche : toute constante désigne un élément du domaine, aussi fictif qu'on veut. La logique libre lève cette exigence." },
+        { t: "Parce que les chimères existent.", pourquoi: "Le domaine est ce qu'on décide : il peut contenir des êtres fictifs, sans que cela dise rien de leur existence réelle." },
+        { t: "Parce qu'une constante n'est pas un terme.", pourquoi: "Toute constante est un terme (clause T1)." },
+      ],
+    },
+    {
+      id: "pd14",
+      niveau: 3,
+      notions: ["termes-singuliers", "vocabulaire"],
+      type: "vraifaux",
+      affirmation: "Si deux constantes $a$ et $b$ sont distinctes, elles désignent nécessairement deux individus différents.",
+      juste: false,
+      pourquoi: "Deux noms différents peuvent désigner le même individu : c'est l'objet de l'identité, $a = b$. À l'inverse, une constante désigne exactement un individu, et certains individus n'ont aucun nom.",
+    },
+    {
+      id: "pd15",
+      niveau: 3,
+      notions: ["noms-propositions"],
+      type: "vraifaux",
+      affirmation: "*{x ∈ ℝ | x² = 4}* est une proposition, puisque sa définition contient le verbe « est égal ».",
+      juste: false,
+      pourquoi: "C'est le nom de l'ensemble *{−2, 2}* : il désigne un objet. La variable *x* y est muette ; la proposition *x² = 4* intervient seulement dans sa définition.",
+    },
+    {
+      id: "pd16",
+      niveau: 3,
+      notions: ["notations"],
+      type: "vraifaux",
+      affirmation: "Dans un domaine fini dont chaque élément porte un nom $a₁$, …, $aₙ$, la formule $∀x Fx$ équivaut à *Fa₁ ∧ … ∧ Faₙ*.",
+      juste: true,
+      pourquoi: "Le quantificateur universel généralise la conjonction : dire que tous les éléments sont $F$, c'est dire que chacun l'est. Dans un domaine où certains éléments n'ont pas de nom, $∀x Fx$ dit plus que la conjonction sur les noms existants.",
+    },
+    {
+      id: "pd17",
+      niveau: 3,
+      notions: ["notations"],
+      type: "qcm",
+      question: "Quelle formule traduit « *∃x ∈ E : P(x)* » (il existe *x* de *E* tel que *P(x)*) ?",
+      options: [
+        { t: "$∃x(E(x) ∧ P(x))$", juste: true, pourquoi: "Il existe un individu qui est dans $E$ et qui vérifie $P$ : une conjonction sous un $∃$." },
+        { t: "$∃x(E(x) → P(x))$", pourquoi: "Cette formule est vraie dès qu'un individu n'est pas dans $E$ (l'antécédent est alors faux) : elle ne dit pas qu'un élément de $E$ vérifie $P$." },
+        { t: "$∀x(E(x) → P(x))$", pourquoi: "C'est la traduction de « *∀x ∈ E, P(x)* », avec une virgule : tous les éléments de $E$, non l'un d'eux." },
+      ],
+    },
+    {
+      id: "pd18",
+      niveau: 3,
+      notions: ["conventions"],
+      type: "qcm",
+      question: "Avec l'écriture préfixe (sans parenthèses), et $f$ binaire, comment se lit *f f a b c* ?",
+      options: [
+        { t: "$f(f(a, b), c)$", juste: true, pourquoi: "Le premier $f$ prend deux arguments : le terme *f a b* (donc $f(a, b)$) et $c$. L'arité de chaque symbole rend la lecture unique." },
+        { t: "$f(a, f(b, c))$", pourquoi: "Cela s'écrirait en préfixe *f a f b c*." },
+        { t: "$f(f(a), f(b, c))$", pourquoi: "$f$ est binaire : $f(a)$ n'est pas un terme." },
+      ],
+    },
+    {
+      id: "pd19",
+      niveau: 3,
+      notions: ["stratifie"],
+      type: "nombre",
+      question: "À quel niveau *Formₙ* de la construction par le bas la formule $∀x(Fx → Gx)$ apparaît-elle pour la première fois (les formules atomiques étant au niveau 0) ?",
+      reponse: 2,
+      pourquoi: "$Fx$ et $Gx$ sont au niveau 0 ; $Fx → Gx$ est au niveau 1 ; $∀x(Fx → Gx)$ au niveau 2.",
+    },
+    {
+      id: "pd20",
+      niveau: 3,
+      notions: ["fonction-prop", "noms-propositions"],
+      type: "qcm",
+      question: "Que devient l'expression $Homme(x) ∧ Mortel(x)$ quand on remplace $x$ par la constante $socrate$ ?",
+      options: [
+        { t: "Une proposition, $Homme(socrate) ∧ Mortel(socrate)$, qui a une valeur de vérité.", juste: true, pourquoi: "Une formule ouverte (fonction propositionnelle) devient une proposition quand on remplace sa variable libre par un nom." },
+        { t: "Un terme, qui désigne Socrate.", pourquoi: "Un terme nomme un individu ; une formule affirme quelque chose. Remplacer une variable par une constante ne change pas la nature de l'expression." },
+        { t: "Une formule ouverte, comme avant.", pourquoi: "Plus aucune variable n'est libre : la formule est close." },
+      ],
+    },
+    {
+      id: "pd26",
+      niveau: 3,
+      notions: ["metavariable"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Lesquelles de ces lettres sont des symboles **du langage** du premier ordre, et non du métalangage ?",
+      options: [
+        { t: "$F$ dans $F(a)$", juste: true, pourquoi: "Un prédicat de la signature : un symbole du langage." },
+        { t: "$a$ dans $F(a)$", juste: true, pourquoi: "Une constante : un symbole du langage." },
+        { t: "$φ$ dans « si $φ$ est une formule, $¬φ$ en est une »", pourquoi: "$φ$ est une lettre du métalangage : elle parle de n'importe quelle formule." },
+        { t: "$t₁$ dans « *P(t₁, …, tₙ)* »", pourquoi: "$t₁$ désigne un terme quelconque : lettre du métalangage, comme $P$ ici." },
+      ],
+    },
+    {
       id: "l27",
       niveau: 4,
       notions: ["portee", "formules"],
@@ -846,6 +1226,56 @@ export const langage: Chapitre = {
         { t: "À interdire qu'une même formule contienne deux fois le même symbole.", pourquoi: "Rien de tel : une formule peut contenir autant d'occurrences d'un symbole qu'on veut." },
         { t: "À rendre toutes les formules vraies.", pourquoi: "La lecture unique concerne la syntaxe, pas la vérité." },
       ],
+    },
+    {
+      id: "pd21",
+      niveau: 4,
+      notions: ["syntaxe-stricte", "malformees"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Dans la syntaxe stricte de Heil (ni quantificateur vacueux, ni quantificateurs emboîtés sur la même variable), lesquelles de ces formules sont **refusées** ?",
+      options: [
+        { t: "$∀x(Fx → ∀x Gx)$", juste: true, pourquoi: "Deux quantificateurs sur $x$ se recouvrent : le second est dans la portée du premier." },
+        { t: "$∀x(Fa → Ga)$", juste: true, pourquoi: "Le quantificateur est vacueux : $x$ n'apparaît pas dans sa portée." },
+        { t: "$∀x Fx → ∀x Gx$", pourquoi: "Les deux portées sont séparées : la formule est admise." },
+        { t: "$∀x(Fx → ∃y Rxy)$", pourquoi: "Chaque quantificateur a sa variable, et chacune est utilisée : la formule est admise." },
+      ],
+    },
+    {
+      id: "pd22",
+      niveau: 4,
+      notions: ["syntaxe-stricte"],
+      type: "vraifaux",
+      affirmation: "Autoriser les quantificateurs vacueux et le réemploi d'une variable dans la portée d'un quantificateur sur la même variable change l'ensemble des formules valides.",
+      juste: false,
+      pourquoi: "Ces formules sont bien formées dans la convention large, mais ce que l'on peut démontrer ne change pas : c'est la notion de variable libre ou liée qui dit ce qu'elles signifient. Les deux choix ne changent pas la validité.",
+    },
+    {
+      id: "pd23",
+      niveau: 4,
+      notions: ["stratifie", "induction"],
+      type: "nombre",
+      question: "À quel niveau *Formₙ* la formule $∃x ¬Fx ∧ Gb$ (lue $(∃x ¬Fx) ∧ Gb$) apparaît-elle pour la première fois ?",
+      reponse: 3,
+      pourquoi: "$Fx$ et $Gb$ sont au niveau 0 ; $¬Fx$ au niveau 1 ; $∃x ¬Fx$ au niveau 2 ; la conjonction avec $Gb$ au niveau 3.",
+    },
+    {
+      id: "pd24",
+      niveau: 4,
+      notions: ["malformees"],
+      type: "vraifaux",
+      affirmation: "L'expression « ∀x ∃y x = y² » est bien formée et a la même valeur de vérité dans $ℝ$ et dans *ℂ*.",
+      juste: false,
+      pourquoi: "Elle est bien formée, mais fausse dans $ℝ$ (un réel négatif n'a pas de racine carrée réelle) et vraie dans *ℂ*. Il faut vérifier la forme avant de parler de vérité, et la vérité dépend de la structure.",
+    },
+    {
+      id: "pd25",
+      niveau: 4,
+      notions: ["alphabet", "signature"],
+      type: "vraifaux",
+      affirmation: "Selon que le langage admet ou non des relations d'arité 0, les résultats de complétude et de compacité du premier ordre changent.",
+      juste: false,
+      pourquoi: "Seul le confort d'écriture change : une relation d'arité 0 joue le rôle d'une lettre propositionnelle, et on peut l'éliminer ou la conserver sans toucher aux théorèmes.",
     },
     {
       id: "l32",

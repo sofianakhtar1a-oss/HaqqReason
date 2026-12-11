@@ -19,6 +19,12 @@ export const completude: Chapitre = {
     { id: "arbres-completude", nom: "Complétude des arbres : la branche ouverte achevée" },
     { id: "pas-algorithme", nom: "La complétude ne donne pas d'algorithme de décision" },
     { id: "theorie-complete", nom: "Complétude d'un système et complétude d'une théorie" },
+    { id: "vocabulaire-completude", nom: "Vocabulaire : cohérent, satisfiable, adéquat ; deux sens du théorème" },
+    { id: "prouvabilite-connecteurs", nom: "Prouvabilité des connecteurs à partir des littéraux" },
+    { id: "variante-variables", nom: "Lindenbaum en énumérant les variables" },
+    { id: "choix-propositionnel", nom: "Réunions filtrantes, axiome du choix et complétude propositionnelle" },
+    { id: "coherence-finie", nom: "Cohérence et finitude des preuves" },
+    { id: "formules-ouvertes", nom: "Des phrases aux formules quelconques (clôture)" },
   ],
   sections: [
     {
@@ -47,6 +53,19 @@ export const completude: Chapitre = {
           t: "Pour la logique du premier ordre : $Γ ⊢ φ$ si et seulement si $Γ ⊨ φ$. La déduction naturelle, le système de Hilbert, le calcul des séquents, les arbres et la résolution (par réfutation) sont tous complets.",
         },
         {
+          b: "rem",
+          titre: "deux sens, deux difficultés",
+          t: "L'équivalence $Γ ⊢ φ$ si et seulement si $Γ ⊨ φ$ a un sens attendu et un sens profond. Le premier, « si on démontre $φ$, alors $φ$ est vraie », est la correction : on l'exige de tout système de preuve. Le second, « si $φ$ est vraie dans tous les modèles, une démonstration existe », est la complétude : c'est lui que Gödel établit en 1929-1930. Les deux preuves ne vérifient pas la même chose. La correction contrôle que chaque règle fait ce qu'on attend d'elle ; la complétude contrôle qu'il ne manque aucune règle. Une règle de trop rend le système incorrect (il démontre du faux) ; une règle de moins le rend incomplet (il ne démontre pas du vrai). Sans le théorème, l'échec d'une recherche de dérivation pour une conséquence valide laisserait deux hypothèses ouvertes : le système manque d'une règle, ou on a mal cherché. La complétude écarte la première.",
+        },
+        {
+          b: "def",
+          titre: "cohérent, satisfiable, adéquat",
+          t: [
+            "Un ensemble de phrases est **cohérent** (certains manuels disent *d-cohérent*, cohérent par la dérivabilité) quand on n'en dérive pas $⊥$ ; il est **satisfiable** quand il a un modèle. La correction donne : satisfiable ⇒ cohérent ; la complétude donne : cohérent ⇒ satisfiable. Elle s'énonce aussi : $Γ ⊢ φ$ si et seulement si $Γ ∪ {¬φ}$ est incohérent.",
+            "Un système de preuve est **adéquat** pour une sémantique quand il est à la fois correct et complet, c'est-à-dire quand $Γ ⊢ φ$ si et seulement si $Γ ⊨ φ$. Le mot « complétude » désigne, selon les auteurs, le seul sens « $Γ ⊨ φ$ entraîne $Γ ⊢ φ$ » (c'est l'usage adopté ici, le sens inverse s'appelant correction) ou l'équivalence entière. Il ne faut pas le confondre avec la complétude d'une *théorie* (voir la dernière section).",
+          ],
+        },
+        {
           b: "h",
           t: "La formulation par les modèles",
         },
@@ -66,6 +85,11 @@ export const completude: Chapitre = {
         {
           b: "rem",
           t: "La correction fournit l'autre sens du même énoncé : tout ensemble qui a un modèle est cohérent. Le résultat complet est donc **cohérent ⇔ satisfiable** : la notion syntaxique et la notion sémantique coïncident (chapitre « Langage et métalangage », section sur la cohérence). C'est la forme qu'on utilise pour les applications : compacité, Löwenheim-Skolem, existence de modèles non standard.",
+        },
+        {
+          b: "rem",
+          titre: "forme locale et forme globale",
+          t: "On distingue la forme **locale** (si $⊨ φ$ alors $⊢ φ$) de la forme **globale** (tout ensemble cohérent est satisfiable). Du global au local : si $φ$ est valide, $¬φ$ est insatisfiable, donc incohérent (sinon la forme globale lui donnerait un modèle), donc $¬φ ⊢ φ$ ; comme $φ ⊢ φ$, le raisonnement par cas donne $⊢ φ$. Du local au global pour un ensemble fini *T* = {φ₁, …, φₙ} : si $T$ est insatisfiable, ¬(φ₁ ∧ … ∧ φₙ) est valide, donc démontrable ; la contraposée donne alors $T ⊢ ψ$ pour toute $ψ$, donc $T$ est incohérent. Pour un $T$ infini, il faut un argument de plus : la compacité, ou la construction de Lindenbaum ci-dessous.",
         },
         {
           b: "histoire",
@@ -146,6 +170,24 @@ export const completude: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "les littéraux vrais sous $v$",
+          t: "Notons *T*ᵥ l'ensemble des littéraux vrais sous $v$ : p si *v*(p) = 1, ¬p si *v*(p) = 0. La valuation $v$ satisfait trivialement *T*ᵥ ; par la correction, *T*ᵥ ⊢ $φ$ entraîne donc $v ⊨ φ$. Le lemme de Kalmár dit la réciproque : sur les variables de $φ$, *T*ᵥ décide $φ$, en démontrant celle de $φ$ ou $¬φ$ qui est vraie sous $v$.",
+        },
+        {
+          b: "thm",
+          nom: "Prouvabilité des connecteurs ∧ et ∨",
+          t: [
+            "Si l'on prend aussi $∧$ et $∨$ pour primitifs, le lemme de Kalmár se prouve avec la liste suivante, dont chaque ligne répond à une ligne de la table de vérité du connecteur : un littéral vrai donne la formule composée vraie, un littéral faux donne sa négation. Pour toutes formules $φ$ et $ψ$ :",
+            "$φ ⊢ ¬¬φ$ ; $φ, ψ ⊢ φ ∧ ψ$ ; $¬φ ⊢ ¬(φ ∧ ψ)$ et $¬ψ ⊢ ¬(φ ∧ ψ)$ ; $φ ⊢ φ ∨ ψ$ et $ψ ⊢ φ ∨ ψ$ ; $¬φ, ¬ψ ⊢ ¬(φ ∨ ψ)$ ; $¬φ ⊢ φ → ψ$ et $ψ ⊢ φ → ψ$ ; $φ, ¬ψ ⊢ ¬(φ → ψ)$.",
+          ],
+          preuve: [
+            "$φ, ψ ⊢ φ ∧ ψ$ et $φ ⊢ φ ∨ ψ$ sont les règles d'introduction. Pour $¬φ ⊢ ¬(φ ∧ ψ)$ : de $φ ∧ ψ$ on tire $φ$, d'où $⊥$ avec $¬φ$ ; l'hypothèse $φ ∧ ψ$ est déchargée par ¬I ; de même pour $¬ψ$.",
+            "Pour $¬φ, ¬ψ ⊢ ¬(φ ∨ ψ)$ : sous l'hypothèse $φ ∨ ψ$, le raisonnement par cas donne $⊥$ dans chaque branche (avec $¬φ$, puis avec $¬ψ$), donc $⊥$ ; on décharge par ¬I.",
+            "Pour $¬φ ⊢ φ → ψ$ : sous l'hypothèse $φ$, on a $⊥$ avec $¬φ$, donc $ψ$ (explosion), et →I conclut. Pour $ψ ⊢ φ → ψ$ : c'est l'axiome A1. Pour $φ, ¬ψ ⊢ ¬(φ → ψ)$ : sous l'hypothèse $φ → ψ$, le modus ponens donne $ψ$, d'où $⊥$ avec $¬ψ$ ; on décharge par ¬I. Enfin $φ ⊢ ¬¬φ$ est (L2).",
+          ],
+        },
+        {
           b: "thm",
           nom: "Complétude faible du calcul propositionnel (Kalmár, 1935)",
           t: "Toute tautologie est un théorème du système de Hilbert : si $⊨ φ$ alors $⊢ φ$.",
@@ -153,6 +195,11 @@ export const completude: Chapitre = {
             "Soit $φ$ une tautologie de variables $p₁, …, pₙ$. Pour toute valuation $v$, $φ$ est vraie, donc φ^v = φ ; le lemme de Kalmár donne p₁^v, …, pₙ^v ⊢ φ. On a donc 2ⁿ dérivations, une par ligne de la table de vérité.",
             "On élimine les hypothèses une à une, en partant de la dernière. Si $Γ, pₙ ⊢ φ$ et Γ, ¬pₙ ⊢ φ, le théorème de la déduction donne Γ ⊢ pₙ → φ et Γ ⊢ ¬pₙ → φ ; l'instance de (L5) (pₙ → φ) → ((¬pₙ → φ) → φ) et deux modus ponens donnent $Γ ⊢ φ$. On passe ainsi de 2ⁿ dérivations à 2ⁿ⁻¹ dérivations avec n - 1 hypothèses, et ainsi de suite jusqu'à $⊢ φ$. ∎",
           ],
+        },
+        {
+          b: "rem",
+          titre: "ce que la preuve emploie",
+          t: "Trois ingrédients portent la preuve. Le **raisonnement par cas** (la dernière étape, par (L5)), qui présuppose le tiers exclu : une logique intuitionniste ne peut pas le faire. L'**usage illimité des hypothèses** : on les réutilise autant de fois qu'il faut. Le lemme de Kalmár, enfin, qui relie la valeur sémantique à la prouvabilité. Le choix précis des axiomes est secondaire : tout système qui démontre les cinq théorèmes de départ convient. Pour le fragment $¬, →$, les axiomes A1, A2 et A3 suffisent.",
         },
         {
           b: "rem",
@@ -179,11 +226,19 @@ export const completude: Chapitre = {
         },
         {
           b: "thm",
+          nom: "Lemme de dichotomie",
+          t: "Si $Γ$ est cohérent, alors, pour toute formule $φ$, l'un au moins des ensembles $Γ ∪ {φ}$ et $Γ ∪ {¬φ}$ est cohérent.",
+          preuve: [
+            "Si les deux étaient incohérents, on aurait $Γ ⊢ ¬φ$ (F2) et $Γ ⊢ φ$ (F1), donc $Γ$ incohérent (F3), contradiction.",
+          ],
+        },
+        {
+          b: "thm",
           nom: "Lemme de Lindenbaum",
           t: "Tout ensemble cohérent $Γ$ de formules d'un langage dénombrable se prolonge en un ensemble maximalement cohérent Δ ⊇ Γ (Δ contient Γ : c'est ⊆ lu à l'envers).",
           preuve: [
             "Énumérons toutes les formules : $φ₀, φ₁, φ₂, …$ (le langage étant dénombrable, il y en a une infinité dénombrable). On pose $Γ₀ = Γ$ et, pour chaque $n$, Γₙ₊₁ = Γₙ ∪ {φₙ} si cet ensemble est cohérent, et Γₙ₊₁ = Γₙ ∪ {¬φₙ} sinon. On pose Δ = ⋃ Γₙ (la réunion de tous les Γₙ : une formule est dans Δ quand elle est dans l'un d'eux).",
-            "*Chaque Γₙ est cohérent.* Par récurrence : $Γ₀ = Γ$ l'est. Supposons Γₙ cohérent. Si Γₙ ∪ {φₙ} l'est, c'est Γₙ₊₁. Sinon, Γₙ ∪ {φₙ} est incohérent, donc Γₙ ⊢ ¬φₙ (F2) ; si en plus Γₙ ∪ {¬φₙ} était incohérent, on aurait aussi Γₙ ⊢ φₙ (F1), donc Γₙ incohérent (F3), contradiction. Donc Γₙ ∪ {¬φₙ} est cohérent, et c'est Γₙ₊₁.",
+            "*Chaque Γₙ est cohérent.* Par récurrence : $Γ₀ = Γ$ l'est. Si Γₙ est cohérent, le lemme de dichotomie dit que Γₙ ∪ {φₙ} ou Γₙ ∪ {¬φₙ} l'est ; le premier est choisi quand il est cohérent, donc Γₙ₊₁ est cohérent.",
             "*$Δ$ est cohérent.* Une dérivation de $⊥$ à partir de $Δ$ n'utilise qu'un nombre fini de ses formules ; elles sont toutes dans un même Γₙ (la suite est croissante) ; Γₙ serait incohérent, contradiction.",
             "*$Δ$ est complet.* Pour toute formule $φ$, c'est un certain $φₙ$ ; ou bien φₙ ∈ Γₙ₊₁ ⊆ Δ, ou bien ¬φₙ ∈ Γₙ₊₁ ⊆ Δ. ∎",
           ],
@@ -191,6 +246,14 @@ export const completude: Chapitre = {
         {
           b: "rem",
           t: "Pour un langage non dénombrable, on remplace l'énumération par le **lemme de Zorn** : les ensembles cohérents contenant $Γ$, ordonnés par inclusion, forment une famille dont toute chaîne a une borne supérieure (la réunion, cohérente par la finitude des preuves) ; un élément maximal existe, et c'est un ensemble maximalement cohérent. La construction n'est pas effective : même quand $Γ$ est décidable, $Δ$ ne l'est en général pas.",
+        },
+        {
+          b: "rem",
+          titre: "réunion filtrante et choix",
+          t: [
+            "Le raisonnement de Zorn repose sur un fait plus général : si une famille d'ensembles cohérents est **filtrante** (deux membres quelconques sont contenus dans un troisième), sa réunion est cohérente. Une preuve de $⊥$ n'emploie qu'un nombre fini de formules, chacune dans un des ensembles ; par filtrance, elles sont toutes dans un même ensemble, qui serait incohérent.",
+            "Quand les variables propositionnelles sont indexées par un ensemble quelconque, et non plus par ℕ, l'énumération n'est plus possible : si l'ensemble d'indices est bien ordonné, la construction par étapes (transfinie) suffit ; sinon il faut une forme de l'axiome du choix. Pour la logique propositionnelle, la complétude forte, comme la compacité, est même équivalente au théorème de l'idéal premier booléen, énoncé strictement plus faible que l'axiome du choix (voir le chapitre « Rappels de théorie des ensembles »).",
+          ],
         },
         {
           b: "thm",
@@ -229,6 +292,11 @@ export const completude: Chapitre = {
         },
         {
           b: "rem",
+          titre: "une variante qui énumère les variables",
+          t: "On peut ne décider que les variables $p₀, p₁, …$ : à l'étape $n$, on ajoute $pₙ$ si l'ensemble reste cohérent, sinon ¬pₙ (le lemme de dichotomie garantit la cohérence). La réunion $Δ$ est cohérente et contient, pour chaque variable, $pₙ$ ou ¬pₙ. Soit $v$ la valuation qui rend vraies exactement les variables de $Δ$ : on a *T*ᵥ ⊆ $Δ$. Si une formule $φ$ de $Γ$ n'était pas satisfaite par $v$, le lemme de Kalmár donnerait *T*ᵥ ⊢ $¬φ$, donc $Δ ⊢ ¬φ$ ; mais $Γ ⊆ Δ$ donne $Δ ⊢ φ$, et $Δ$ serait incohérent. L'avantage : on n'a plus besoin des propriétés (c) à (f) des ensembles maximalement cohérents, le lemme de Kalmár les remplace.",
+        },
+        {
+          b: "rem",
           t: "Voilà un résultat plus fort que celui de Kalmár : il traite des ensembles infinis de prémisses. En le combinant avec la finitude de $⊢$ (une dérivation n'emploie qu'un nombre fini de prémisses), on en déduit la **compacité propositionnelle** : si toute partie finie de $Γ$ est satisfiable, $Γ$ l'est (chapitre « La compacité »).",
         },
       ],
@@ -240,6 +308,11 @@ export const completude: Chapitre = {
         {
           b: "p",
           t: "Le premier ordre pose un obstacle que le propositionnel ignore : une formule existentielle $∃x φ$ affirme qu'il existe *quelque chose*, mais l'ensemble maximalement cohérent ne nomme pas ce quelque chose. Il faudrait le trouver pour faire de la structure un modèle. La preuve de Henkin le fait en **ajoutant des noms** : pour chaque affirmation d'existence, une constante neuve qui joue le rôle de témoin. On prouve ensuite que les termes eux-mêmes forment un modèle.",
+        },
+        {
+          b: "rem",
+          titre: "même méthode que la compacité propositionnelle",
+          t: "Cette preuve prolonge celle de Lindenbaum : on y construit, comme pour la compacité propositionnelle, un ensemble maximal de formules en les ajoutant une à une tant que la propriété visée (ici la cohérence) est préservée. La difficulté supplémentaire du premier ordre est d'y fabriquer des **témoins** pour les phrases existentielles (les constantes de Henkin) et un domaine fait de termes.",
         },
         {
           b: "p",
@@ -331,6 +404,19 @@ export const completude: Chapitre = {
           legende: "Pour $Γ = {Fa, ∃x ¬Fx}$ : le témoin de $∃x ¬Fx$ est une constante neuve $c$, avec $¬Fc$ dans $Δ$. Le modèle des termes contient $a$ et $c$ : $F$ est vrai de $a$ et non de $c$. La construction complète compte aussi tous les autres termes clos (une constante par phrase existentielle) ; on ne dessine ici que la partie utile.",
         },
         {
+          b: "thm",
+          nom: "Des phrases aux formules quelconques",
+          t: [
+            "La preuve de Henkin ne traite que des phrases. Soit $Γ ∪ {φ}$ un ensemble de formules dont les variables libres sont parmi $x₁, …, xₙ$. On forme le langage *Lᶜ* en ajoutant à $L$ des constantes $c₁, …, cₙ$ absentes de $L$, **une par variable** ; pour une formule $ψ$, on note *ψᶜ* la formule obtenue en remplaçant chaque occurrence libre de $xᵢ$ par $cᵢ$, qui est une phrase de *Lᶜ*.",
+            "Alors $Γ ⊨ φ$ entraîne $Γ ⊢ φ$, pour des formules quelconques (c'est le *théorème de clôture* : la complétude pour les phrases entraîne la complétude générale). La chaîne complète est donc : existence d'un modèle pour tout ensemble cohérent de phrases ⇒ complétude pour les phrases ⇒ complétude pour les formules quelconques.",
+          ],
+          preuve: [
+            "*Les conséquences se transportent.* Supposons $Γ ⊨ φ$ et soit *Sᶜ* une structure de *Lᶜ* qui satisfait *Γᶜ*. Notons $dᵢ$ la valeur de $cᵢ$. En oubliant les constantes neuves, on obtient une structure $S$ de $L$, et on pose $s(xᵢ) = dᵢ$. Par le lemme de substitution, pour toute $ψ$ de $Γ ∪ {φ}$, *Sᶜ* satisfait *ψᶜ* si et seulement si $S$ satisfait $ψ$ sous $s$. Donc $S, s$ satisfait $Γ$, donc $φ$ (hypothèse), donc *Sᶜ* satisfait *φᶜ* : on a *Γᶜ ⊨ φᶜ*.",
+            "*La complétude pour les phrases* donne *Γᶜ ⊢ φᶜ*.",
+            "*Les constantes neuves redeviennent des variables.* Dans une dérivation de *φᶜ* à partir de *Γᶜ*, remplaçons partout $cᵢ$ par $xᵢ$, après avoir renommé les variables liées pour éviter toute capture. Les formules de départ redeviennent celles de $Γ$ et $φ$ ; chaque règle reste une application de la même règle, car les constantes $cᵢ$, absentes de $L$, ne figuraient que là où les $xᵢ$ figuraient. On obtient $Γ ⊢ φ$. ∎",
+          ],
+        },
+        {
           b: "rem",
           t: [
             "**Taille du modèle.** Les éléments du modèle sont des termes clos d'un langage dénombrable : le modèle est dénombrable (fini ou infini). On a démontré au passage que tout ensemble cohérent de phrases d'un langage dénombrable a un modèle dénombrable : c'est la forme descendante du théorème de Löwenheim-Skolem (chapitre « Löwenheim-Skolem »).",
@@ -408,6 +494,10 @@ export const completude: Chapitre = {
         {
           b: "p",
           t: "La complétude dit que *si* $Γ ⊨ φ$, une preuve existe, qu'on trouve en énumérant les suites finies de formules : elle donne la **semi-décidabilité** de la validité (chapitre « Langage et métalangage »), jamais sa décidabilité. Aucun algorithme ne décide d'ailleurs la validité au premier ordre (Church et Turing, chapitre « Décidabilité et calculabilité »).",
+        },
+        {
+          b: "p",
+          t: "Elle ne dit pas non plus qu'on trouve facilement la dérivation. Si le système est complet et que tu n'en trouves pas pour un séquent valide, le défaut est du côté de la recherche, non du système. Au niveau propositionnel, une procédure mécanique (table, arbres) tranche ; au premier ordre, l'ingéniosité reste nécessaire.",
         },
         {
           b: "h",
@@ -508,6 +598,15 @@ export const completude: Chapitre = {
       ],
     },
     {
+      id: "cp35",
+      niveau: 1,
+      notions: ["vocabulaire-completude"],
+      type: "vraifaux",
+      affirmation: "Un système de preuve est dit adéquat pour une sémantique quand il est à la fois correct et complet.",
+      juste: true,
+      pourquoi: "L'adéquation est la conjonction de la correction ($Γ ⊢ φ$ entraîne $Γ ⊨ φ$) et de la complétude ($Γ ⊨ φ$ entraîne $Γ ⊢ φ$) : $Γ ⊢ φ$ si et seulement si $Γ ⊨ φ$.",
+    },
+    {
       id: "cp5",
       niveau: 2,
       notions: ["kalmar"],
@@ -599,6 +698,36 @@ export const completude: Chapitre = {
       affirmation: "Si $Δ$ est maximalement cohérent et que $Δ ⊢ φ$, alors $φ ∈ Δ$.",
       juste: true,
       pourquoi: "Sinon $¬φ ∈ Δ$ par maximalité, et $Δ$ démontrerait à la fois $φ$ et $¬φ$ : il serait incohérent. Un ensemble maximalement cohérent est donc clos par conséquence, ce qui sert dans tout le lemme de vérité.",
+    },
+    {
+      id: "cp36",
+      niveau: 2,
+      notions: ["vocabulaire-completude", "equivalence-formes"],
+      type: "qcm",
+      question: "Selon la complétude, $Γ ⊢ φ$ équivaut à quelle propriété de $Γ ∪ {¬φ}$ ?",
+      options: [
+        { t: "Il est incohérent.", juste: true, pourquoi: "Si $Γ ∪ {¬φ}$ est incohérent, la réduction à l'absurde donne $Γ ⊢ φ$ ; réciproquement, avec $Γ ⊢ φ$, l'ensemble démontre $φ$ et $¬φ$." },
+        { t: "Il est cohérent.", pourquoi: "Ce serait le contraire : s'il est cohérent, il a un modèle (complétude), qui satisfait $Γ$ sans satisfaire $φ$, donc $Γ ⊬ φ$." },
+        { t: "Il est complet au sens des théories.", pourquoi: "La complétude d'une théorie (décider toute phrase) n'a rien à voir avec la démontrabilité de $φ$." },
+      ],
+    },
+    {
+      id: "cp37",
+      niveau: 2,
+      notions: ["coherence-finie"],
+      type: "vraifaux",
+      affirmation: "Une théorie infinie dont chaque partie finie est cohérente est elle-même cohérente.",
+      juste: true,
+      pourquoi: "Si $T ⊢ ⊥$, la dérivation est finie et n'emploie qu'un nombre fini d'axiomes de $T$ ; cet ensemble fini $T₀$ vérifie $T₀ ⊢ ⊥$ et est donc incohérent, contrairement à l'hypothèse. La réciproque est la monotonie. C'est la contrepartie syntaxique de la compacité.",
+    },
+    {
+      id: "cp46",
+      niveau: 2,
+      notions: ["formules-ouvertes"],
+      type: "vraifaux",
+      affirmation: "Pour passer des phrases aux formules à variables libres, on peut remplacer toutes les variables libres par une seule constante neuve.",
+      juste: false,
+      pourquoi: "Il faut une constante distincte par variable. Avec une seule constante $c$, la formule $x = y$, qui n'est pas valide, deviendrait $c = c$, qui l'est : on perdrait la possibilité que $x$ et $y$ désignent deux éléments différents.",
     },
     {
       id: "cp12",
@@ -748,6 +877,129 @@ export const completude: Chapitre = {
       explication: "L'ensemble est insatisfiable : un élément en relation avec tous l'est avec lui-même. La complétude des arbres affirme qu'un arbre systématique le montre toujours en se fermant.",
     },
     {
+      id: "cp38",
+      niveau: 3,
+      notions: ["theorie-complete"],
+      type: "vraifaux",
+      affirmation: "Pour une structure *S* fixée, l'ensemble des phrases vraies dans *S* est une théorie complète.",
+      juste: true,
+      pourquoi: "Cet ensemble est cohérent, puisque *S* en est un modèle (par correction, un modèle interdit toute dérivation de $⊥$). Pour une phrase $φ$, ou bien *S* $⊨ φ$ et $φ$ y figure, ou bien *S* $⊨ ¬φ$ et $¬φ$ y figure : la théorie décide $φ$.",
+    },
+    {
+      id: "cp39",
+      niveau: 3,
+      notions: ["theorie-complete"],
+      type: "vraifaux",
+      affirmation: "Une théorie cohérente $T$ est complète si et seulement si toute phrase $φ$ telle que $T ∪ {φ}$ est cohérente est démontrée par $T$.",
+      juste: true,
+      pourquoi: "(⇒) Si $T ∪ {φ}$ est cohérent, $T ⊬ ¬φ$ ; la théorie étant complète, $T ⊢ φ$. (⇐) Soit $φ$ une phrase : si $T ∪ {φ}$ est cohérent, $T ⊢ φ$ ; sinon $T ∪ {φ} ⊢ ⊥$, donc $T ⊢ ¬φ$. Dans les deux cas $T$ décide $φ$.",
+    },
+    {
+      id: "cp40",
+      niveau: 3,
+      notions: ["modele-termes"],
+      type: "qcm",
+      question: "Une théorie complète $T$ (sans identité) contient $Q(a)$ et $∀x(Q(x) ↔ ¬Q(f(x)))$. Dans son modèle des termes, de quels termes $Q$ est-il vrai ?",
+      options: [
+        { t: "De $a$, $f(f(a))$, $f(f(f(f(a))))$, … : les termes qui comptent un nombre pair de $f$.", juste: true, pourquoi: "$T$ démontre $Q(a)$, puis $¬Q(f(a))$, puis $Q(f(f(a)))$, et ainsi de suite ; $Q$ est vrai d'un terme exactement quand $T$ démontre $Q$ de ce terme." },
+        { t: "De tous les termes.", pourquoi: "L'axiome donne $¬Q(f(a))$ à partir de $Q(a)$ : $Q$ est faux de $f(a)$." },
+        { t: "Seulement de $a$.", pourquoi: "L'axiome appliqué à $f(a)$ donne $Q(f(f(a)))$ : $Q$ est vrai d'autres termes que $a$." },
+      ],
+    },
+    {
+      id: "cp42",
+      niveau: 3,
+      notions: ["variante-variables", "lindenbaum"],
+      type: "qcm",
+      l: "prop",
+      question: "On pose *T*₀ = {p} et on énumère $q → p$, $¬q$, $p ∧ q$, $¬p$. Dans la construction de Lindenbaum (on ajoute la formule si l'ensemble reste cohérent, sinon sa négation), quel ensemble obtient-on après ces quatre étapes ?",
+      options: [
+        { t: "$p$, $q → p$, $¬q$, $¬(p ∧ q)$, $¬¬p$", juste: true, pourquoi: "$q → p$ et $¬q$ sont compatibles avec $p$ ; $p ∧ q$ contredit $¬q$, on ajoute $¬(p ∧ q)$ ; $¬p$ contredit $p$, on ajoute $¬¬p$. Son seul modèle est p = V, q = F." },
+        { t: "$p$, $q → p$, $¬q$, $p ∧ q$, $¬p$", pourquoi: "Cet ensemble est incohérent : $p ∧ q$ donne $q$, qui contredit $¬q$, et $¬p$ contredit $p$." },
+        { t: "$p$, $q → p$, $¬q$, $¬(p ∧ q)$, $¬p$", pourquoi: "$¬p$ contredit $p$ : à la dernière étape, c'est $¬¬p$ qu'il faut ajouter." },
+      ],
+    },
+    {
+      id: "cp44",
+      niveau: 3,
+      notions: ["temoins", "extension-maximale"],
+      type: "qcm",
+      question: "Le langage n'a qu'un prédicat unaire $F$ et aucune constante ; *T*₀ = {∃x Fx, ∃x ¬Fx}. On ajoute les constantes de Henkin $d$ pour $∃x Fx$ et $e$ pour $∃x ¬Fx$. Que peut-on dire de $d$ et $e$ dans tout modèle de l'extension ?",
+      options: [
+        { t: "Ils désignent deux éléments distincts.", juste: true, pourquoi: "Avec les axiomes de Henkin, on obtient $Fd$ et $¬Fe$ ; si $d$ et $e$ désignaient le même élément, $F$ serait vrai et faux de lui. Sans les constantes de Henkin, le langage n'a aucun terme clos, et le modèle des termes aurait un domaine vide." },
+        { t: "Ils désignent le même élément.", pourquoi: "Cela contredirait $Fd$ et $¬Fe$." },
+        { t: "On ne peut rien dire.", pourquoi: "Les axiomes de Henkin imposent $Fd$ et $¬Fe$, donc $d ≠ e$." },
+      ],
+    },
+    {
+      id: "cp47",
+      niveau: 3,
+      notions: ["formules-ouvertes"],
+      type: "qcm",
+      question: "Dans la preuve de clôture, on a une dérivation de *φᶜ* à partir de *Γᶜ* avec des constantes neuves $cᵢ$. Pourquoi peut-on en déduire $Γ ⊢ φ$ ?",
+      options: [
+        { t: "On remplace partout $cᵢ$ par $xᵢ$ (après avoir renommé les variables liées) : chaque règle reste une application de la même règle.", juste: true, pourquoi: "Les constantes $cᵢ$ ne figuraient que là où les $xᵢ$ figuraient dans $Γ$ et $φ$ ; le remplacement inverse conserve les conditions de noms neufs." },
+        { t: "Parce que *Γᶜ* et $Γ$ sont logiquement équivalents.", pourquoi: "Ce n'est pas une équivalence de formules : les langages diffèrent. C'est le remplacement des constantes dans la dérivation qui sert." },
+        { t: "Parce que *φᶜ* est valide.", pourquoi: "*φᶜ* n'est en général pas valide : elle est seulement conséquence de *Γᶜ*." },
+      ],
+    },
+    {
+      id: "cp48",
+      niveau: 3,
+      notions: ["prouvabilite-connecteurs"],
+      type: "deduction",
+      l: "prop",
+      premisses: ["¬p"],
+      conclusion: "¬(p ∧ q)",
+      consigne: "Démontre $¬φ ⊢ ¬(φ ∧ ψ)$ pour φ = p et ψ = q : c'est le cas « conjonction fausse » du lemme de Kalmár.",
+      solution: [
+        ["¬p", 0, "hyp"],
+        ["p ∧ q", 1, "hyp"],
+        ["p", 1, "etE", 2],
+        ["⊥", 1, "nonE", 3, 1],
+        ["¬(p ∧ q)", 0, "nonI", { de: 2, a: 4 }],
+      ],
+    },
+    {
+      id: "cp49",
+      niveau: 3,
+      notions: ["prouvabilite-connecteurs"],
+      type: "deduction",
+      l: "prop",
+      premisses: ["p", "¬q"],
+      conclusion: "¬(p → q)",
+      consigne: "Démontre $φ, ¬ψ ⊢ ¬(φ → ψ)$ pour φ = p et ψ = q.",
+      solution: [
+        ["p", 0, "hyp"],
+        ["¬q", 0, "hyp"],
+        ["p → q", 1, "hyp"],
+        ["q", 1, "impE", 3, 1],
+        ["⊥", 1, "nonE", 4, 2],
+        ["¬(p → q)", 0, "nonI", { de: 3, a: 5 }],
+      ],
+    },
+    {
+      id: "cp53",
+      niveau: 3,
+      notions: ["equivalence-formes", "choix-propositionnel"],
+      type: "vraifaux",
+      affirmation: "La réunion d'une famille filtrante d'ensembles cohérents est cohérente.",
+      juste: true,
+      pourquoi: "Une dérivation de $⊥$ n'utilise qu'un nombre fini de formules, chacune dans un membre de la famille ; la filtrance les range toutes dans un même membre, qui serait alors incohérent.",
+    },
+    {
+      id: "cp54",
+      niveau: 3,
+      notions: ["coherence-finie"],
+      type: "qcm",
+      question: "Pourquoi la cohérence d'un ensemble infini $Γ$ se ramène-t-elle à celle de ses parties finies ?",
+      options: [
+        { t: "Parce qu'une dérivation est une suite finie de lignes : une dérivation de $⊥$ à partir de $Γ$ n'emploie qu'un nombre fini de prémisses.", juste: true, pourquoi: "Ces prémisses forment une partie finie de $Γ$ qui dérive déjà $⊥$ ; si toutes les parties finies sont cohérentes, aucune dérivation de $⊥$ n'existe." },
+        { t: "Parce que tout ensemble infini est équivalent à l'un de ses sous-ensembles finis.", pourquoi: "Faux : un ensemble infini de formules n'est pas, en général, équivalent à une partie finie." },
+        { t: "Parce que la complétude interdit les ensembles infinis.", pourquoi: "La complétude traite précisément les ensembles quelconques de prémisses. L'argument ici est purement syntaxique." },
+      ],
+    },
+    {
       id: "cp23",
       niveau: 4,
       notions: ["lemme-verite", "modele-termes"],
@@ -831,6 +1083,70 @@ export const completude: Chapitre = {
       affirmation: "La preuve de Henkin montre que tout ensemble cohérent de phrases d'un langage dénombrable a un modèle dénombrable.",
       juste: true,
       pourquoi: "Le domaine du modèle des termes est formé de termes clos d'un langage dénombrable : il est dénombrable. C'est un premier visage du théorème de Löwenheim-Skolem descendant.",
+    },
+    {
+      id: "cp41",
+      niveau: 4,
+      notions: ["lemme-verite"],
+      type: "qcm",
+      question: "Dans le lemme de vérité, pour $φ → ψ$ avec $Δ$ maximalement cohérent, quel fait de $Δ$ utilise-t-on ?",
+      options: [
+        { t: "$φ → ψ ∈ Δ$ si et seulement si $φ ∉ Δ$ ou $ψ ∈ Δ$.", juste: true, pourquoi: "Si $φ → ψ ∈ Δ$ et $φ ∈ Δ$, le modus ponens donne $ψ ∈ Δ$ ; si $φ ∉ Δ$, alors $¬φ ∈ Δ$ et $¬φ ⊢ φ → ψ$ ; si $ψ ∈ Δ$, $Δ ⊢ φ → ψ$. L'appartenance obéit à la table de $→$." },
+        { t: "$φ → ψ ∈ Δ$ si et seulement si $φ ∈ Δ$ et $ψ ∈ Δ$.", pourquoi: "C'est la clause de la conjonction : avec $φ ∉ Δ$, l'implication est dans $Δ$." },
+        { t: "$Δ$ contient toutes les phrases du langage.", pourquoi: "Un ensemble cohérent ne contient jamais à la fois $φ$ et $¬φ$." },
+      ],
+    },
+    {
+      id: "cp43",
+      niveau: 4,
+      notions: ["variante-variables"],
+      type: "vraifaux",
+      l: "prop",
+      affirmation: "L'ensemble maximalement cohérent construit à partir de *T*₀ = {p} par la méthode de Lindenbaum ne dépend pas de l'énumération des formules.",
+      juste: false,
+      pourquoi: "$T₀$ ne décide pas $q$. Avec l'énumération $q → p$, $¬q$, … on obtient $q$ faux ; avec l'énumération $q$, … on obtient $q$ vrai. Les deux ensembles maximaux sont différents : la construction n'est pas canonique.",
+    },
+    {
+      id: "cp45",
+      niveau: 4,
+      notions: ["temoins", "lemme-verite"],
+      type: "vraifaux",
+      affirmation: "Soit $T$ complète, avec témoins de Henkin. Si $T ⊬ ∀x Fx$, il existe une constante $c$ avec $T ⊢ ¬Fc$.",
+      juste: true,
+      pourquoi: "$T$ étant complète, $T ⊢ ¬∀x Fx$, donc $T ⊢ ∃x ¬Fx$. L'axiome de Henkin $∃x ¬Fx → ¬Fc$ donne alors $T ⊢ ¬Fc$ : $c$ est un contre-exemple. C'est la clef du cas $∀$ dans le lemme de vérité.",
+    },
+    {
+      id: "cp50",
+      niveau: 4,
+      notions: ["prouvabilite-connecteurs"],
+      type: "deduction",
+      l: "prop",
+      premisses: ["¬p", "¬q"],
+      conclusion: "¬(p ∨ q)",
+      consigne: "Démontre $¬φ, ¬ψ ⊢ ¬(φ ∨ ψ)$ pour φ = p et ψ = q : le cas « disjonction fausse » du lemme de Kalmár.",
+      solution: [
+        ["¬p", 0, "hyp"],
+        ["¬q", 0, "hyp"],
+        ["p ∨ q", 1, "hyp"],
+        ["p", 2, "hyp"],
+        ["⊥", 2, "nonE", 4, 1],
+        ["q", 2, "hyp"],
+        ["⊥", 2, "nonE", 6, 2],
+        ["⊥", 1, "ouE", 3, { de: 4, a: 5 }, { de: 6, a: 7 }],
+        ["¬(p ∨ q)", 0, "nonI", { de: 3, a: 8 }],
+      ],
+    },
+    {
+      id: "cp51",
+      niveau: 4,
+      notions: ["choix-propositionnel"],
+      type: "qcm",
+      question: "Que faut-il pour prouver la complétude forte de la logique propositionnelle avec une infinité non dénombrable de variables ?",
+      options: [
+        { t: "Une forme de l'axiome du choix (lemme de Zorn, ou théorème de l'idéal premier booléen) pour obtenir un ensemble maximalement cohérent.", juste: true, pourquoi: "L'énumération par ℕ n'est plus possible ; si les variables ne sont pas bien ordonnées, il faut un principe de choix." },
+        { t: "Rien de plus : l'énumération des formules reste possible.", pourquoi: "Une infinité non dénombrable de formules ne s'énumère pas par ℕ." },
+        { t: "La complétude devient fausse.", pourquoi: "Elle reste vraie ; seule la méthode de preuve change." },
+      ],
     },
     {
       id: "cp30",

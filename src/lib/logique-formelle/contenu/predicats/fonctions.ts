@@ -15,6 +15,7 @@ export const fonctions: Chapitre = {
     { id: "arithmetique", nom: "Le langage de l'arithmétique : 0, s, +, ×" },
     { id: "substitution", nom: "Substituer un terme composé (capture)" },
     { id: "raisonnement", nom: "Raisonner avec des termes : ∀E, ∃I, =E" },
+    { id: "bijection", nom: "Bijection, injective, surjective, biunivoque" },
   ],
   sections: [
     {
@@ -156,6 +157,14 @@ export const fonctions: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "une fonction admissible dépend du domaine",
+          t: [
+            "Puisque la fonction doit recevoir, pour chaque $n$-uplet du domaine, une valeur **dans le domaine**, toutes les opérations usuelles ne conviennent pas à tous les domaines. Sur $ℕ$, $f(x) = x + 1$ et $g(x, y) = x + y$ sont admissibles ; $f(x) = x − 1$ ne l'est pas (la valeur en 0 est −1, qui n'est pas un entier naturel), ni *g*(*x*, *y*) = *x* / *y* (1/2 n'est pas entier, et *x* / 0 n'existe pas).",
+            "Sur le domaine des réels strictement négatifs, au contraire, $f(x) = x − 1$ et *g*(*x*, *y*) = −*x* / *y* sont admissibles : $x − 1$ reste strictement négatif, et −*x* / *y* est négatif quand $x$ et $y$ le sont. Un même symbole de fonction peut donc n'avoir **aucune** interprétation sur un domaine mal choisi.",
+          ],
+        },
+        {
           b: "structure",
           titre: "Une petite structure",
           structure: {
@@ -281,6 +290,14 @@ export const fonctions: Chapitre = {
           nom: "éliminer un terme fonctionnel",
           t: "Supposons que $R$ soit le graphe d'une fonction $f$ : $∀x∃!y R(x, y)$. Alors, pour toute formule $φ(y)$, les trois énoncés $φ(f(t))$, $∃y(R(t, y) ∧ φ(y))$ et $∀y(R(t, y) → φ(y))$ sont équivalents.",
           preuve: "Sous l'hypothèse, il y a **exactement** un $y$ tel que $R(t, y)$ : c'est $f(t)$. Dire que $φ$ est vraie de ce $y$-là, c'est dire que $φ$ est vraie de quelque $y$ en relation avec $t$ ($∃$ avec ∧), ou de tous les $y$ en relation avec $t$ ($∀$ avec →) : il n'y en a qu'un. Sans l'hypothèse, les deux dernières formules diffèrent : si $t$ n'a aucune image, la première est fausse et la seconde vraie.",
+        },
+        {
+          b: "def",
+          titre: "bijection, relation biunivoque",
+          t: [
+            "Une fonction (ou une relation) entre deux ensembles est une **bijection** quand elle associe à chaque élément de départ **exactement un** élément d'arrivée, et à chaque élément d'arrivée **exactement un** élément de départ : elle est à la fois **injective** (deux éléments distincts n'ont jamais la même image) et **surjective** (tout élément d'arrivée est atteint). Pour une relation $R$ sur un seul domaine : $∀x∃!y R(x, y) ∧ ∀y∃!x R(x, y)$.",
+            "On dit aussi **biunivoque** (« correspondance biunivoque », un-à-un) ; certains auteurs réservent toutefois ce mot à l'injectivité : on précise le sens employé. Attention à ne pas dire qu'une bijection associe chaque élément de départ à **chaque** élément d'arrivée : c'est un seul élément pour chacun. Entre deux ensembles de *n* éléments, il y a *n*! bijections (24 pour *n* = 4).",
+          ],
         },
         {
           b: "ex",
@@ -672,6 +689,28 @@ export const fonctions: Chapitre = {
       explication: "Marc est son propre père par convention : « Marc est plus âgé que Marc » est faux, et la formule tombe. L'énoncé, vrai dans la réalité modélisée, devient faux à cause de la valeur forcée.",
     },
     {
+      id: "f43",
+      niveau: 2,
+      notions: ["totalite", "evaluation"],
+      type: "qcm",
+      question: "On prend pour domaine l'ensemble ℕ des entiers naturels. Laquelle de ces opérations peut interpréter un symbole de fonction binaire $g$ ?",
+      options: [
+        { t: "$g(x, y) = x + y$.", juste: true, pourquoi: "La somme de deux entiers naturels est un entier naturel, pour **tous** les couples : la fonction est totale sur ℕ." },
+        { t: "$g(x, y) = x − y$.", pourquoi: "Pour $x = 1$ et $y = 2$, la valeur serait −1, qui n'est pas dans ℕ : la fonction n'est pas définie sur tous les couples." },
+        { t: "*g*(*x*, *y*) = *x* / *y*.", pourquoi: "Le quotient 1/2 n'est pas entier, et *x* / 0 n'existe pas : ni totale, ni à valeurs dans ℕ." },
+        { t: "Aucune : une fonction binaire n'a pas de sens dans une structure.", pourquoi: "Une structure peut interpréter des symboles de fonction d'arité quelconque ; c'est seulement la totalité sur le domaine qu'il faut respecter." },
+      ],
+    },
+    {
+      id: "f44",
+      niveau: 2,
+      notions: ["totalite"],
+      type: "vraifaux",
+      affirmation: "Le symbole $f$ peut être interprété par $f(x) = x − 1$ sur le domaine des entiers naturels.",
+      juste: false,
+      pourquoi: "En 0, la valeur serait −1, qui n'appartient pas au domaine : une fonction du langage doit donner, pour chaque élément du domaine, une valeur **dans** le domaine. Sur les réels strictement négatifs, au contraire, $x − 1$ reste strictement négatif et convient.",
+    },
+    {
       id: "f20",
       niveau: 3,
       notions: ["arithmetique", "evaluation"],
@@ -805,6 +844,37 @@ export const fonctions: Chapitre = {
         { t: "« un frère de $x$ »", pourquoi: "Un individu peut avoir zéro, un ou plusieurs frères : c'est une relation $Frère(y, x)$, pas une fonction." },
         { t: "« une racine carrée de $x$ »", pourquoi: "Un nombre réel positif en a deux, un négatif aucune : ce n'est pas une fonction totale à une seule valeur." },
         { t: "« un ami de $x$ »", pourquoi: "On peut avoir plusieurs amis, ou aucun : c'est une relation." },
+      ],
+    },
+    {
+      id: "f45",
+      niveau: 3,
+      notions: ["bijection"],
+      type: "nombre",
+      question: "Combien y a-t-il de bijections entre deux ensembles de 4 éléments ?",
+      reponse: 24,
+      pourquoi: "Le premier élément a 4 images possibles, le deuxième 3 (une image déjà prise ne peut plus servir), le troisième 2, le dernier 1 : $4 × 3 × 2 × 1 = 24$.",
+    },
+    {
+      id: "f46",
+      niveau: 3,
+      notions: ["bijection"],
+      type: "vraifaux",
+      affirmation: "Une bijection associe chaque élément de départ à chaque élément d'arrivée.",
+      juste: false,
+      pourquoi: "Elle associe à chaque élément de départ **exactement un** élément d'arrivée, et à chaque élément d'arrivée **exactement un** élément de départ : elle est injective et surjective.",
+    },
+    {
+      id: "f47",
+      niveau: 3,
+      notions: ["bijection", "fonction-relation"],
+      type: "qcm",
+      question: "Laquelle de ces formules dit qu'une relation $R$ sur un domaine est une bijection (le graphe d'une bijection du domaine sur lui-même) ?",
+      options: [
+        { t: "$∀x∃!y R(x, y) ∧ ∀y∃!x R(x, y)$", juste: true, pourquoi: "Chaque élément a exactement une image, et chaque élément est l'image d'exactement un élément." },
+        { t: "$∀x∃!y R(x, y)$", pourquoi: "Cette formule dit seulement que $R$ est le graphe d'une fonction totale : deux éléments peuvent avoir la même image, et certains éléments n'en être l'image d'aucun." },
+        { t: "$∀x∀y R(x, y)$", pourquoi: "Chaque élément serait en relation avec chaque élément : c'est tout le contraire d'une bijection." },
+        { t: "$∃x∀y R(x, y)$", pourquoi: "Un élément est en relation avec tous : rien à voir avec une correspondance un-à-un." },
       ],
     },
     {

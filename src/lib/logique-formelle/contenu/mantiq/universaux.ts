@@ -17,6 +17,8 @@ export const universaux: Chapitre = {
     { id: "trois-sens", nom: "Universel logique, naturel et rationnel" },
     { id: "nisab", nom: "Les quatre relations entre deux universaux (nisab arbaʿ)" },
     { id: "categories", nom: "Les dix catégories (maqūlāt)" },
+    { id: "part-relatif", nom: "Particulier réel et particulier relatif" },
+    { id: "relativite", nom: "Différence ou propre : un rôle relatif au tout considéré" },
   ],
   sections: [
     {
@@ -89,7 +91,7 @@ export const universaux: Chapitre = {
           b: "def",
           titre: "différence (faṣl)",
           t: [
-            "La **différence** (faṣl) est l'universel qui se dit d'une chose, **dans son essence**, et qui la distingue de ce qui partage son genre : « raisonnant » (nāṭiq) distingue l'homme des autres animaux.",
+            "La **différence** (faṣl) est l'universel qui se dit d'une chose, **dans son essence**, et qui la distingue de ce qui partage son genre : « raisonnant » (nāṭiq) distingue l'homme des autres animaux. On ne la cherche donc pas dans l'espèce seule, mais dans ce qui la sépare des espèces voisines du genre : parmi l'homme, le cheval et la gazelle, « raisonnant » est ce qui isole l'homme.",
             "Elle répond à « quelle chose est-ce dans son essence ? », et non à « qu'est-ce que c'est ? ». Elle ne dit pas ce qu'est la chose, mais ce qui la distingue au sein de son genre.",
           ],
         },
@@ -140,6 +142,14 @@ export const universaux: Chapitre = {
           t: "La **différence proche** est celle qui distingue l'espèce de ce qui partage son genre proche (« raisonnant » pour l'homme dans l'animal). Une **différence lointaine** distingue l'espèce de ce qui ne partage qu'un genre éloigné (« sensible », qui sépare l'animal de la plante, ne sépare pas l'homme des autres animaux). Beaucoup d'auteurs, comme al-Taftāzānī, ne comptent que deux degrés : proche, ou lointain pour tout autre genre. Peu importe la division : ce qui compte, c'est de savoir si le genre et la différence d'une définition sont proches, car le chapitre « La définition » en tire les quatre définitions réelles.",
         },
         {
+          b: "rem",
+          titre: "un autre vocabulaire, celui du Mirqāt",
+          t: [
+            "Al-Mirqāt nomme les genres d'après leur place dans l'échelle. Le genre **inférieur** (sāfil) a un genre au-dessus de lui et, en dessous, seulement des espèces : « animal », avec « homme » dessous. L'**intermédiaire** (mutawassiṭ) a des genres des deux côtés : « corps animé ». Le **supérieur** (ʿālī), ou « genre des genres » (jins al-ajnās), n'a aucun genre au-dessus : la substance.",
+            "Les espèces s'ordonnent de même : l'espèce **la plus élevée** (nawʿ ʿālī) a des espèces en dessous et aucune au-dessus ; l'**intermédiaire** (nawʿ mutawassiṭ) en a des deux côtés ; l'espèce **dernière** (nawʿ sāfil, ou « espèce des espèces », nawʿ al-anwāʿ) n'en a plus en dessous : « homme ». Le manuel ne donne pas partout d'exemple pour les deux premières.",
+          ],
+        },
+        {
           b: "h",
           t: "Différence constitutive et différence divisante",
         },
@@ -179,6 +189,11 @@ export const universaux: Chapitre = {
           t: "Dire que l'homme est celui qui **rit** n'est pas un propre : rire en acte est occasionnel, car celui qui dort ne rit pas, ni celui qui pleure. On a donc recours à l'**aptitude** (bi-l-quwwa) : tout homme est apte à rire, même quand il ne rit pas, et nul autre animal ne l'est. Un propre doit s'attacher à tous les individus de l'espèce et à elle seule.",
         },
         {
+          b: "rem",
+          titre: "de quel rire parle-t-on ?",
+          t: "Le rire du propre n'est ni la grimace ni le bruit : c'est la réaction de l'âme à l'étonnement ou au plaisir. C'est pourquoi le singe, qui fait des grimaces, ne l'a pas : aucune autre espèce du genre « animal » ne possède cette aptitude. On le range pourtant parmi les accidents, car on conçoit un homme qui ne rit pas sans cesser de concevoir un homme. Même statut pour « apte au savoir et à l'écriture ».",
+        },
+        {
           b: "def",
           titre: "accident général (ʿaraḍ ʿāmm)",
           t: "L'**accident général** (ʿaraḍ ʿāmm) est un universel **extérieur à la quiddité**, qui se dit de l'espèce et d'autres choses : « marcher » se dit de l'homme et du cheval ; « blanc » se dit de la neige, de l'ivoire, d'un homme au teint clair. Il ne distingue l'espèce d'aucune autre.",
@@ -189,12 +204,12 @@ export const universaux: Chapitre = {
           t: [
             "Un accident est **inséparable** (lāzim) quand il ne quitte jamais la chose ; **séparable** (mufāriq) quand il peut la quitter.",
             "Un inséparable peut tenir à la **quiddité** (la parité du nombre quatre, l'imparité du trois) ou seulement à l'**existence** (la noirceur de l'Éthiopien, que sa nature n'exige pas, mais que son existence en tant que tel comporte).",
-            "Un séparable peut être **rapide** à disparaître (la rougeur de la honte, la pâleur de la peur) ou **lent** (la jeunesse, qui passe avec l'âge ; la chevelure qui blanchit).",
+            "Un séparable peut être **rapide** à disparaître (la rougeur de la honte, la pâleur de la peur) ou **lent** (la jeunesse, qui passe avec l'âge ; la chevelure qui blanchit). Il peut aussi **durer** : le mouvement des astres, que rien n'interrompt, n'est pas de leur essence ; la pauvreté d'un homme qui n'en sort jamais reste séparable en droit, même si elle est durable en fait.",
           ],
         },
         {
           b: "p",
-          t: "Un inséparable est **évident** (bayyin) en un sens étroit quand la pensée du porteur suffit à faire penser à l'inséparable : la cécité fait penser à la vue, dont elle est la privation. Il l'est en un sens plus large quand il suffit de penser les deux termes pour juger de leur lien : on voit tout de suite que quatre est pair.",
+          t: "Un inséparable est **évident** (bayyin) en un sens étroit quand la pensée du porteur suffit à faire penser à l'inséparable : la cécité fait penser à la vue, dont elle est la privation. Il l'est en un sens plus large quand il suffit de penser les deux termes pour juger de leur lien : on voit tout de suite que quatre est pair. À l'opposé, un inséparable **non évident** (ghayr bayyin) est celui dont le lien exige une preuve : la somme des angles du triangle.",
         },
         {
           b: "rem",
@@ -210,7 +225,7 @@ export const universaux: Chapitre = {
           b: "def",
           titre: "essentiel et accidentel",
           t: [
-            "Un universel est **essentiel** (dhātī) quand il fait partie de la quiddité de ce dont on le dit : le genre et la différence font partie de ce qu'est l'homme. L'espèce, qui est la quiddité entière, est dite essentielle en un sens large.",
+            "Un universel est **essentiel** (dhātī) quand il fait partie de la quiddité de ce dont on le dit : le genre et la différence font partie de ce qu'est l'homme. L'espèce, qui est la quiddité entière, est dite essentielle en un sens large : en toute rigueur, « essentiel » ne se dit que des parties de l'essence, genre et différence ; on y range l'espèce parce qu'elle n'est pas extérieure à la chose.",
             "Il est **accidentel** (ʿaraḍī) quand il est extérieur à elle : le propre et l'accident général.",
           ],
         },
@@ -227,6 +242,19 @@ export const universaux: Chapitre = {
           b: "rem",
           titre: "deux sens de « essentiel »",
           t: "Les logiciens distinguent l'« essentiel du chapitre de l'Isagoge » (ce qui entre dans la quiddité) de l'« essentiel du chapitre de la démonstration » (ce qui revient à un sujet en vertu de lui-même, comme la parité au nombre quatre, que la démonstration emploie). Le second sens est plus large et inclut des propres. Quand on dit « essentiel » dans ce chapitre, c'est au premier sens.",
+        },
+        {
+          b: "h",
+          t: "Différence ou propre : une question de point de vue",
+        },
+        {
+          b: "p",
+          t: "Fakhr al-Dīn al-Rāzī (*Mulakhkhaṣ*) fait remarquer que le rôle d'un élément dépend du tout que l'on considère. Soit la quiddité composée « animal blanc ». Pour la distinguer d'un animal non blanc, le blanc est la différence et l'animal le genre ; pour la distinguer d'une chose blanche non animale, l'animal devient la différence et le blanc le genre. Le genre répond à « qu'est-ce que c'est ? », la différence à « lequel est-ce ? », et un même élément répond à l'une ou à l'autre selon ce qu'on veut distinguer.",
+        },
+        {
+          b: "ex",
+          titre: "chaleur et légèreté",
+          t: "Dans « corps chaud », la chaleur est la différence (une partie du tout) et la légèreté un propre, conséquence de la chaleur. Dans « corps léger », c'est l'inverse : la légèreté est la différence, la chaleur le propre. Être différence ou propre n'est donc pas intrinsèque à une notion : c'est un rôle relatif à un tout donné. Cette lecture, propre à al-Rāzī, nuance la présentation scolaire, où la différence est toujours une partie de l'essence.",
         },
         {
           b: "h",
@@ -263,7 +291,7 @@ export const universaux: Chapitre = {
           items: [
             { titre: "Égalité (tasāwī)", t: "Les deux s'appliquent aux mêmes individus. « Homme » et « apte à rire » : tout homme est apte à rire et tout être apte à rire est un homme. Les deux concepts diffèrent par le sens mais coïncident par l'extension." },
             { titre: "Généralité et particularité absolues (ʿumūm wa-khuṣūṣ muṭlaq)", t: "L'un s'applique à tous les individus de l'autre et à d'autres encore : « animal » est le plus **général** (aʿamm), « homme » le plus **particulier** (akhaṣṣ)." },
-            { titre: "Généralité et particularité partielles (ʿumūm wa-khuṣūṣ min wajh)", t: "Ils ont des individus communs, et chacun en a que l'autre n'a pas : « animal » et « blanc » (le lait n'est pas un animal, le corbeau n'est pas blanc)." },
+            { titre: "Généralité et particularité partielles (ʿumūm wa-khuṣūṣ min wajh)", t: "Ils ont des individus communs, et chacun en a que l'autre n'a pas : « animal » et « blanc » (le canard est les deux ; l'éléphant est animal sans être blanc ; la neige est blanche sans être animal : les trois régions existent)." },
             { titre: "Disjonction (tabāyun)", t: "Aucun individu n'est commun : « homme » et « pierre »." },
           ],
         },
@@ -313,6 +341,16 @@ export const universaux: Chapitre = {
           t: "Le mot « particulier » se prend en deux sens. Le **particulier réel** (juzʾī ḥaqīqī) est l'individu, Zayd. Le **particulier relatif** (juzʾī iḍāfī) est tout concept plus particulier qu'un autre : « homme » est un particulier relatif par rapport à « animal », bien qu'il soit universel en lui-même. Il faut donc toujours se demander : plus particulier **que quoi** ?",
         },
         {
+          b: "p",
+          t: "Au sens relatif, tout concept qui est sous un plus général est particulier : homme sous animal, animal sous corps animé, corps animé sous corps absolu, corps absolu sous substance. La substance, genre suprême, n'est sous aucun concept plus général dans la série des essences.",
+        },
+        {
+          b: "thm",
+          nom: "particulier réel et particulier relatif",
+          t: "Tout particulier réel est un particulier relatif, mais la réciproque est fausse : le particulier relatif est plus général que le particulier réel (généralité absolue).",
+          preuve: "Zayd est sous « homme » : il est donc un particulier relatif. Mais « homme » est un particulier relatif (il est sous « animal ») sans être un particulier réel, puisque plusieurs individus s'y rangent.",
+        },
+        {
           b: "retenir",
           t: [
             "Deux concepts sont liés par exactement l'une de quatre relations : égalité, généralité absolue, généralité partielle, disjonction.",
@@ -359,7 +397,7 @@ export const universaux: Chapitre = {
         },
         {
           b: "rem",
-          t: "Les petits manuels n'exposent pas les catégories : l'*Īsāghūjī* n'en parle pas, et le *Sullam* ne nomme que la substance, genre suprême. Les dix genres sont dénombrés dans des manuels plus avancés, comme *al-Mirqāt*. Le nombre dix n'est pas un dogme de la logique : c'est le résultat du recensement d'Aristote, que d'autres ont discuté, réduit ou allongé.",
+          t: "Les petits manuels n'exposent pas les catégories : l'*Īsāghūjī* n'en parle pas, et le *Sullam* ne nomme que la substance, genre suprême. Les dix genres sont dénombrés dans des manuels plus avancés, comme *al-Mirqāt*. Le manuel affirme que rien de ce qui existe parmi les êtres créés n'est hors de ces dix genres. Le nombre dix n'est pas un dogme de la logique : c'est le résultat du recensement d'Aristote, que d'autres ont discuté, réduit ou allongé.",
         },
       ],
     },
@@ -576,6 +614,30 @@ export const universaux: Chapitre = {
       pourquoi: "Rire en acte est occasionnel : celui qui dort ne rit pas. C'est l'aptitude à rire (bi-l-quwwa) qui est le propre, car tout homme l'a, même quand il ne rit pas.",
     },
     {
+      id: "u36",
+      niveau: 2,
+      notions: ["nisab"],
+      type: "qcm",
+      question: "Le canard est blanc et animal, l'éléphant est animal sans être blanc, la neige est blanche sans être animal. Quel rapport entre « blanc » et « animal » ?",
+      options: [
+        { t: "Généralité et particularité partielles", juste: true, pourquoi: "Il y a des individus communs et, de chaque côté, des individus que l'autre concept n'atteint pas." },
+        { t: "Égalité", pourquoi: "L'éléphant est animal sans être blanc." },
+        { t: "Disjonction", pourquoi: "Le canard est à la fois blanc et animal." },
+      ],
+    },
+    {
+      id: "u44",
+      niveau: 2,
+      notions: ["fasl"],
+      type: "qcm",
+      question: "Parmi l'homme, le cheval et la gazelle, quel élément est la différence qui isole l'homme ?",
+      options: [
+        { t: "Raisonnant", juste: true, pourquoi: "Elle sépare l'homme des autres espèces du genre animal." },
+        { t: "Animal", pourquoi: "C'est le genre, que les trois partagent." },
+        { t: "Blanc", pourquoi: "C'est un accident qui n'isole aucune espèce." },
+      ],
+    },
+    {
       id: "u17",
       niveau: 3,
       notions: ["fasl"],
@@ -669,6 +731,69 @@ export const universaux: Chapitre = {
       ],
     },
     {
+      id: "u37",
+      niveau: 3,
+      notions: ["part-relatif"],
+      type: "qcm",
+      question: "Quel est le rapport entre particulier réel et particulier relatif ?",
+      options: [
+        { t: "Tout particulier réel est relatif, mais pas l'inverse", juste: true, pourquoi: "Zayd est sous « homme » ; « homme » est sous « animal » sans être un individu." },
+        { t: "Tout particulier relatif est réel", pourquoi: "« Homme » est relatif (sous animal) et se dit de plusieurs : il n'est pas un individu." },
+        { t: "Aucun rapport", pourquoi: "Le relatif contient le réel : généralité absolue." },
+      ],
+    },
+    {
+      id: "u39",
+      niveau: 3,
+      notions: ["hierarchie"],
+      type: "qcm",
+      question: "Selon la terminologie du Mirqāt, « animal » (au-dessus : corps animé ; en dessous : seulement l'espèce homme) est un genre :",
+      options: [
+        { t: "Inférieur (sāfil)", juste: true, pourquoi: "Il a un genre au-dessus et, en dessous, seulement des espèces." },
+        { t: "Intermédiaire (mutawassiṭ)", pourquoi: "L'intermédiaire a des genres des deux côtés." },
+        { t: "Supérieur (ʿālī)", pourquoi: "Le supérieur n'a aucun genre au-dessus : c'est la substance." },
+      ],
+    },
+    {
+      id: "u40",
+      niveau: 3,
+      notions: ["hierarchie", "categories"],
+      type: "qcm",
+      question: "Quel est le « genre des genres » (jins al-ajnās) dans l'échelle de l'homme ?",
+      options: [
+        { t: "La substance", juste: true, pourquoi: "Aucun genre n'est au-dessus d'elle dans la série des essences." },
+        { t: "L'animal", pourquoi: "C'est le genre proche de l'homme." },
+        { t: "Le corps animé", pourquoi: "C'est un genre intermédiaire." },
+      ],
+    },
+    {
+      id: "u42",
+      niveau: 3,
+      notions: ["lazim-mufariq"],
+      type: "vraifaux",
+      affirmation: "La somme des angles d'un triangle est un inséparable non évident (ghayr bayyin).",
+      juste: true,
+      pourquoi: "Elle accompagne le triangle, mais le lien exige une démonstration.",
+    },
+    {
+      id: "u43",
+      niveau: 3,
+      notions: ["khassa"],
+      type: "vraifaux",
+      affirmation: "Le singe qui fait des grimaces possède le propre « apte à rire ».",
+      juste: false,
+      pourquoi: "Le rire du propre est la réaction de l'âme à l'étonnement ou au plaisir, non la grimace : aucun autre animal ne l'a.",
+    },
+    {
+      id: "u47",
+      niveau: 3,
+      notions: ["relativite"],
+      type: "vraifaux",
+      affirmation: "Chez al-Rāzī, qu'une notion soit différence ou propre est une propriété intrinsèque, indépendante du tout considéré.",
+      juste: false,
+      pourquoi: "C'est relatif à un tout donné : la chaleur est différence de « corps chaud » et propre de « corps léger ».",
+    },
+    {
       id: "u25",
       niveau: 4,
       notions: ["fasl"],
@@ -742,6 +867,48 @@ export const universaux: Chapitre = {
         { t: "Un accident au sens des catégories (la qualité), qui existe dans un substrat", juste: true, pourquoi: "La blancheur est l'accident abstrait ; « blanc », qui se dit du mur, est l'accident général (le prédicable). On ne dit pas « le mur est blancheur »." },
         { t: "Un genre du mur", pourquoi: "Un genre fait partie de la quiddité ; la blancheur lui est extérieure." },
         { t: "La différence du mur", pourquoi: "La différence est essentielle ; la couleur du mur ne l'est pas." },
+      ],
+    },
+    {
+      id: "u38",
+      niveau: 4,
+      notions: ["part-relatif"],
+      type: "vraifaux",
+      affirmation: "« Homme » est un particulier relatif par rapport à « animal », bien qu'il soit universel en lui-même.",
+      juste: true,
+      pourquoi: "Le relatif se dit d'un concept sous un plus général ; il ne dit pas que le concept se dise d'un seul individu.",
+    },
+    {
+      id: "u41",
+      niveau: 4,
+      notions: ["lazim-mufariq"],
+      type: "vraifaux",
+      affirmation: "Un accident séparable peut durer toute la vie d'un individu sans devenir inséparable.",
+      juste: true,
+      pourquoi: "La pauvreté d'un homme qui n'en sort jamais reste séparable en droit : rien dans sa quiddité ne l'exige.",
+    },
+    {
+      id: "u45",
+      niveau: 4,
+      notions: ["relativite", "fasl"],
+      type: "qcm",
+      question: "Dans « corps chaud », la chaleur est la différence et la légèreté un propre. Dans « corps léger », la chaleur est :",
+      options: [
+        { t: "Un propre, conséquence de la légèreté qui y est différence", juste: true, pourquoi: "Les rôles s'échangent : être différence ou propre dépend du tout considéré." },
+        { t: "Toujours une différence", pourquoi: "Ce n'est pas intrinsèque à la notion." },
+        { t: "Un genre", pourquoi: "Le genre répond à « qu'est-ce que c'est ? » : ici, c'est « corps »." },
+      ],
+    },
+    {
+      id: "u46",
+      niveau: 4,
+      notions: ["relativite", "jins"],
+      type: "qcm",
+      question: "Pour distinguer « animal blanc » d'une chose blanche non animale, quel élément joue le rôle de différence ?",
+      options: [
+        { t: "Animal", juste: true, pourquoi: "Le blanc est alors le genre commun ; l'animal est ce qui sépare." },
+        { t: "Blanc", pourquoi: "Le blanc est la différence face à un animal non blanc, non face à une chose blanche non animale." },
+        { t: "Aucun", pourquoi: "Chacun joue l'un des deux rôles selon ce qu'on veut distinguer." },
       ],
     },
     {

@@ -1,4 +1,7 @@
-import type { Chapitre } from "../types";
+import type { Chapitre, Exercice } from "../types";
+
+/** Les exercices du plus facile au plus difficile (tri stable : l'ordre d'écriture est gardé à niveau égal). */
+const parNiveau = (l: Exercice[]): Exercice[] => [...l].sort((a, b) => a.niveau - b.niveau);
 
 export const systemes: Chapitre = {
   id: "systemes",
@@ -20,6 +23,8 @@ export const systemes: Chapitre = {
     { id: "normalisation", nom: "Détours et normalisation (Prawitz)" },
     { id: "longueur", nom: "Longueur des preuves, p-simulation" },
     { id: "tiroirs", nom: "Le principe des tiroirs et la résolution" },
+    { id: "lemme-dn", nom: "Le lemme de la déduction en déduction naturelle : Γ, P ⊢ Q si et seulement si Γ ⊢ P → Q" },
+    { id: "justification", nom: "Comment justifier les principes de la déduction ?" },
   ],
   sections: [
     {
@@ -150,6 +155,19 @@ export const systemes: Chapitre = {
         },
         {
           b: "thm",
+          nom: "Lemme de la déduction, version déduction naturelle",
+          t: "Pour tout ensemble Γ et toutes formules P et Q : Γ ∪ {P} ⊢ Q si et seulement si Γ ⊢ P → Q.",
+          preuve: [
+            "(⇐) À partir d'une preuve de Γ ⊢ P → Q, on ajoute P comme prémisse et on applique le modus ponens (→E) : on obtient Q. Si la preuve généralise sur une variable libre de P, on renomme d'abord cette variable de généralisation en une variable neuve, de sorte que les conditions de ∀I portant sur les prémisses restent respectées.",
+            "(⇒) On prend une preuve de Q à partir de Γ et de P, et on la recopie telle quelle à l'intérieur d'une sous-preuve dont l'hypothèse est P ; sa dernière ligne Q est la conclusion de la sous-preuve, et la règle d'introduction de → donne P → Q hors de la sous-preuve.",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Le lemme dit seulement que la règle d'introduction de → est **réversible** : décharger une hypothèse ou la garder revient au même. Aucune condition sur P n'est nécessaire en déduction naturelle, parce que les conditions de ∀I portent déjà sur les prémisses et les hypothèses ouvertes. C'est dans le système de Hilbert, où la règle de généralisation peut s'appliquer à une ligne qui dépend de l'hypothèse, qu'il faut ajouter la restriction vue ci-dessus (par exemple, une hypothèse close).",
+        },
+        {
+          b: "thm",
           nom: "Hilbert et déduction naturelle prouvent la même chose",
           t: "Pour la logique classique (propositionnelle, puis du premier ordre), la déduction naturelle et le système de Hilbert sont équivalents : $Γ ⊢ φ$ en déduction naturelle si et seulement si $Γ ⊢ φ$ dans le système de Hilbert.",
           preuve: [
@@ -181,6 +199,33 @@ export const systemes: Chapitre = {
             "Théorème de la déduction : relie l'hypothèse déchargée de la déduction naturelle aux axiomes de Hilbert ; au premier ordre, il faut contrôler la généralisation.",
             "Équivalence de deux systèmes ne dit rien de la taille des preuves.",
           ],
+        },
+      ],
+    },
+    {
+      id: "justification",
+      titre: "Comment justifier les principes de la déduction ?",
+      blocs: [
+        {
+          b: "p",
+          t: "Tous les systèmes de ce chapitre reposent sur des principes : le modus ponens, le tiers exclu, la non-contradiction. Sur quoi s'appuient-ils eux-mêmes ? On ne peut pas les démontrer, puisque toute démonstration en userait déjà : Lewis Carroll l'a mis en scène dans « Ce que la Tortue dit à Achille » (1895), où l'on n'en finit pas d'ajouter des prémisses pour justifier le modus ponens. Trois réponses classiques s'affrontent.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Des postulats", t: "Les principes de la déduction sont indémontrables : on les pose, parce que toute démonstration serait circulaire." },
+            { titre: "L'équilibre mutuel (Goodman)", t: "Dans *Faits, fictions et prédictions* (1954), Goodman soutient qu'une règle se justifie par son accord avec la pratique déductive courante : on modifie une règle si elle engendre une inférence inacceptable, et on rejette une inférence si elle viole une règle qu'on ne veut pas modifier. Les règles et les inférences s'ajustent les unes aux autres : le cercle n'est pas vicieux. (Rawls en tirera, en philosophie morale, l'idée d'« équilibre réfléchi ».)" },
+            { titre: "La justification inductive (Russell et Whitehead)", t: "Dans les *Principia Mathematica* (1910-1913), un axiome s'accepte surtout de façon inductive : par les propositions presque indubitables qu'on en déduit, plus que par une évidence qui lui serait propre." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Une quatrième réponse est dialectique. Dans la tradition qui remonte à l'antiquité, une thèse est « démontrée » dialectiquement quand on ne peut lui opposer aucune meilleure solution ni aucune objection pertinente. Ainsi le principe de non-contradiction est établi parce que toutes les positions qui le rejettent s'invalident elles-mêmes (celui qui l'affirme faux doit supposer que sa thèse exclut son contraire) ; de même, on défend le tiers exclu en comparant la logique classique aux logiques rivales (trivalente, quadrivalente…) et en montrant qu'aucune ne résout un problème que la logique classique ne résoudrait pas sans en créer d'autres.",
+        },
+        {
+          b: "rem",
+          titre: "les limites de la justification dialectique",
+          t: "Cette thèse est celle d'un interprète (Panis), non un résultat. Le tiers exclu est rejeté par les intuitionnistes et par les logiques multivaluées, qui répondent à d'autres problèmes que la logique classique (la constructivité, le vague) ; et la non-contradiction a ses adversaires, les dialéthéistes de la logique paraconsistante. Les logiques non classiques de cet espace sont donc moins des « erreurs à réfuter » que des réponses rivales, qu'il faut peser.",
         },
       ],
     },
@@ -395,7 +440,7 @@ export const systemes: Chapitre = {
       ],
     },
   ],
-  exercices: [
+  exercices: parNiveau([
     {
       id: "sy1",
       niveau: 1,
@@ -755,5 +800,67 @@ export const systemes: Chapitre = {
         { t: "La propriété de la sous-formule vaut pour toutes les preuves de Hilbert.", pourquoi: "Faux : le modus ponens y fait apparaître des formules étrangères à la conclusion ; c'est une coupure déguisée." },
       ],
     },
-  ],
+    {
+      id: "s60",
+      niveau: 3,
+      notions: ["lemme-dn"],
+      type: "vraifaux",
+      affirmation: "En déduction naturelle, Γ ∪ {P} ⊢ Q si et seulement si Γ ⊢ P → Q, pour toute formule P.",
+      juste: true,
+      pourquoi: "Vrai. Dans le sens direct, on recopie la preuve sous l'hypothèse P et on conclut par l'introduction de → ; dans le sens inverse, on ajoute P comme prémisse et on applique le modus ponens. La règle →I est réversible.",
+    },
+    {
+      id: "s61",
+      niveau: 4,
+      notions: ["lemme-dn"],
+      type: "qcm",
+      question: "Dans la preuve du sens « Γ ∪ {P} ⊢ Q entraîne Γ ⊢ P → Q » en déduction naturelle, que fait-on ?",
+      options: [
+        { t: "On recopie la preuve de Q dans une sous-preuve dont l'hypothèse est P, puis on applique l'introduction de →.", juste: true, pourquoi: "La dernière ligne Q devient la conclusion de la sous-preuve, et →I donne P → Q hors de la sous-preuve." },
+        { t: "On applique le modus ponens à P et à Q.", pourquoi: "Le modus ponens est utilisé dans le sens inverse : de P → Q et de P, on tire Q." },
+        { t: "On utilise l'axiome A3 de Łukasiewicz.", pourquoi: "Le lemme n'a pas besoin d'axiome de la négation ; c'est une propriété de la règle →I." },
+        { t: "On démontre P par récurrence.", pourquoi: "Il n'est pas question de démontrer P : elle sert d'hypothèse." },
+      ],
+    },
+    {
+      id: "s62",
+      niveau: 4,
+      notions: ["lemme-dn","theoreme-deduction"],
+      type: "vraifaux",
+      affirmation: "En déduction naturelle, le lemme « Γ ∪ {P} ⊢ Q si et seulement si Γ ⊢ P → Q » exige que P soit close, comme le théorème de la déduction de Hilbert au premier ordre.",
+      juste: false,
+      pourquoi: "Faux. En déduction naturelle, les conditions de ∀I portent déjà sur les prémisses et les hypothèses ouvertes, donc aucune restriction sur P n'est nécessaire (on renomme au besoin la variable de généralisation). La restriction est propre à Hilbert, où la généralisation peut s'appliquer à une ligne qui dépend de l'hypothèse.",
+    },
+    {
+      id: "s63",
+      niveau: 3,
+      notions: ["justification"],
+      type: "qcm",
+      question: "Selon Goodman, comment se justifie une règle de déduction ?",
+      options: [
+        { t: "Par son accord avec la pratique déductive courante : on ajuste mutuellement règles et inférences.", juste: true, pourquoi: "On modifie une règle qui engendre une inférence inacceptable, et on rejette une inférence qui viole une règle qu'on ne veut pas modifier : c'est un cercle non vicieux." },
+        { t: "Par une démonstration à partir d'axiomes plus sûrs.", pourquoi: "Toute démonstration userait déjà de règles de déduction : on ne peut pas justifier les règles ainsi." },
+        { t: "Par l'évidence intuitive, sans aucune révision possible.", pourquoi: "Goodman admet au contraire la révision réciproque des règles et des inférences." },
+        { t: "Par le seul consentement des logiciens.", pourquoi: "Ce n'est pas la thèse : la pratique déductive en général sert de référence." },
+      ],
+    },
+    {
+      id: "s64",
+      niveau: 2,
+      notions: ["justification"],
+      type: "vraifaux",
+      affirmation: "Les principes de la déduction ne peuvent pas être démontrés, parce que toute démonstration les utiliserait déjà.",
+      juste: true,
+      pourquoi: "Vrai : c'est le point de départ de la question de la justification (voir « Ce que la Tortue dit à Achille »). On en vient à des justifications d'un autre type : postulat, équilibre mutuel, justification inductive ou dialectique.",
+    },
+    {
+      id: "s65",
+      niveau: 4,
+      notions: ["justification"],
+      type: "vraifaux",
+      affirmation: "La justification dialectique du tiers exclu est acceptée par tous les logiciens, puisque les logiques rivales ne résolvent aucun problème.",
+      juste: false,
+      pourquoi: "Faux. Les intuitionnistes et les logiques multivaluées rejettent le tiers exclu pour répondre à d'autres problèmes (la constructivité, le vague) ; et la thèse de la justification dialectique reste celle d'un interprète, non un résultat établi.",
+    },
+  ]),
 };

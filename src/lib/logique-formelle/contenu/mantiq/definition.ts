@@ -17,6 +17,8 @@ export const definition: Chapitre = {
     { id: "cercle", nom: "L'absence de cercle (dawr)" },
     { id: "fautes", nom: "Les autres fautes : figuré, homonyme, jugement, « ou », accident séparable" },
     { id: "limites", nom: "Les limites de la définition et les critiques" },
+    { id: "stipulative", nom: "Définition de nom et de chose ; la définition par convention (stipulative)" },
+    { id: "division", nom: "La division logique et ses règles" },
   ],
   sections: [
     {
@@ -38,6 +40,10 @@ export const definition: Chapitre = {
         {
           b: "ex",
           t: "Quelqu'un ignore ce qu'est un homme. On lui dit : « l'homme est un animal raisonnant ». Il connaît déjà « animal » et « raisonnant » ; la définition rassemble ces deux connus pour lui faire concevoir un inconnu. C'est le sens même de « conduire du connu à l'inconnu ».",
+        },
+        {
+          b: "p",
+          t: "Cette section pèse lourd : une grande part des erreurs de raisonnement et des disputes ne vient pas des prémisses, mais de mots que les deux parties prennent en des sens différents. Fixer d'abord le définissant évite de discuter de choses différentes sous un même nom. Et comme même en pensant seul on pense avec les mots du langage, on ne peut examiner les pensées sans leurs signes : les mots étant équivoques, on définit les termes avant de raisonner (voir la signification, chapitre « Concept et jugement »).",
         },
         {
           b: "p",
@@ -127,7 +133,7 @@ export const definition: Chapitre = {
         },
         {
           b: "p",
-          t: "Comme elle explique un mot, on tolère qu'elle soit **plus générale** que lui. Dire à quelqu'un qui entend *ghaḍanfar* sans le connaître que c'est « un fauve » lui apprend déjà quelque chose ; ce ne serait pas une bonne définition réelle, mais c'est une explication verbale acceptable. Le but n'est pas de saisir l'essence, mais de dissiper une ignorance du mot.",
+          t: "Comme elle explique un mot, on tolère qu'elle soit **plus générale** que lui. Dire à quelqu'un qui entend *ghaḍanfar* sans le connaître que c'est « un fauve » lui apprend déjà quelque chose ; ce ne serait pas une bonne définition réelle, mais c'est une explication verbale acceptable. Le but n'est pas de saisir l'essence, mais de dissiper une ignorance du mot. Le manuel d'al-Mirqāt en donne un autre exemple : « *saʿdāna* est une plante » apprend à celui qui ignore le mot qu'il désigne une plante, non ce qu'est cette plante.",
         },
         {
           b: "p",
@@ -136,9 +142,37 @@ export const definition: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Par l'exemple (taʿrīf bi-l-mithāl)", t: "On donne un échantillon : « le nom est comme *Zayd*, *homme*, *pierre* ». C'est utile, mais ça ne dit pas où s'arrête le défini." },
+            { titre: "Par l'exemple (taʿrīf bi-l-mithāl)", t: "On donne un échantillon : « le nom est comme *Zayd*, *homme*, *pierre* » ; de même, « le verbe est ce qui ressemble à *entendre*, *dire*, *prendre* ». C'est utile, mais cela ne dit pas où s'arrête le défini : d'où son rang de description et non de définition." },
             { titre: "Par la division (taʿrīf bi-l-taqsīm)", t: "On énumère les espèces : « le mot est un nom, un verbe ou une particule » ; « un entier est pair ou impair ». Le défini est cerné par ses parties." },
           ],
+        },
+        {
+          b: "rem",
+          titre: "les règles d'une bonne division",
+          t: "Une division logique est correcte quand elle obéit à trois règles : elle suit un **seul principe** (on ne mélange pas des critères) ; ses membres s'**excluent** mutuellement ; ses membres épuisent le tout (**exhaustivité**). « Les entiers sont pairs, impairs ou premiers » les viole : 2 est à la fois pair et premier. Un individu peut appartenir à plusieurs classes quand elles sont emboîtées (le cheval est animal et mammifère), mais non à deux classes disjointes d'un même niveau. En mathématiques, une telle division est une partition.",
+        },
+        {
+          b: "h",
+          t: "Définition de nom et définition de chose ; la convention",
+        },
+        {
+          b: "p",
+          t: "La logique de Port-Royal (1662) distingue la **définition de nom** (*definitio nominis* : on ne regarde que le son, que l'on rend signe d'une idée désignée par d'autres mots) de la **définition de chose** (*definitio rei* : on garde l'idée ordinaire du terme et l'on prétend y découvrir d'autres idées). La seconde est vraie ou fausse ; la première est arbitraire.",
+        },
+        {
+          b: "def",
+          titre: "définition par convention (stipulative)",
+          t: "La **définition par convention**, ou **stipulative**, décide qu'un mot désignera tel concept dans un travail donné : « on appelle nombre premier un entier supérieur à 1 qui n'a que 1 et lui-même pour diviseurs ». Elle ne crée pas un sens existant, et n'est ni vraie ni fausse ; elle doit seulement être utile, c'est-à-dire avoir un domaine d'application. Elle diffère de la définition verbale arabe (taʿrīf lafẓī), qui remplace un mot ignoré par un mot connu de même sens.",
+        },
+        {
+          b: "ex",
+          titre: "le remède à l'équivoque",
+          t: "Pour établir l'immortalité de l'âme, on remarque que le mot « âme » est équivoque. On le définit donc d'abord : « j'appelle âme ce qui est en nous le principe de la pensée ». Cette définition de nom ne se conteste pas. Au contraire, « l'homme est un animal raisonnant » est une définition de chose : elle prétend dire ce qu'est l'homme, et peut être fausse. On peut ainsi, selon un conseil de la logique classique, se faire une langue neuve en gardant les sons usuels comme s'ils n'avaient pas de sens et en leur attribuant le sens voulu ; les géomètres usent beaucoup de cette liberté.",
+        },
+        {
+          b: "rem",
+          titre: "la règle de Pascal",
+          t: "Pascal (*De l'esprit géométrique*, 1658) souligne que les définitions de noms sont très libres : rien n'interdit de nommer comme on veut une chose clairement désignée. La seule faute est d'abuser de cette liberté en donnant le même nom à deux choses différentes, ce qui est l'équivoque. La notion d'énoncé analytique, que Quine soumet à la critique dans « Deux dogmes de l'empirisme » (1951), s'y rattache : une partie de ce qu'on dit analytique ne vient que de définitions de ce genre.",
         },
         {
           b: "h",
@@ -193,13 +227,18 @@ export const definition: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Plus claire que le défini", t: "Le définissant doit être **plus évident** (ajlā) que ce qu'il définit. Définir par ce qui est aussi obscur, ou plus obscur, ne fait rien connaître : on ne connaît pas le « sorgho » en apprenant que c'est le « *Sorghum bicolor* »." },
-            { titre: "Sans cercle (dawr)", t: "Le définissant ne doit pas supposer le défini. Dire que « le soleil est l'astre du jour » est fautif si l'on définit le jour par le soleil : pour connaître l'un, il faut connaître l'autre." },
-            { titre: "Sans figuré sans indice", t: "Une métaphore (majāz) n'est admise que si un indice (qarīna) la signale ; sinon, on ne sait plus de quoi l'on parle. « L'homme est un roseau pensant » est une belle formule, non une définition." },
+            { titre: "Sans cercle (dawr)", t: "Le définissant ne doit pas supposer le défini. Dire que « le soleil est l'astre du jour » est fautif si l'on définit le jour par le soleil : pour connaître l'un, il faut connaître l'autre. L'exemple classique est « la connaissance est la perception du connu » : pour comprendre « connu », il faut déjà savoir ce qu'est la connaissance." },
+            { titre: "Sans figuré sans indice", t: "Une métaphore (majāz) n'est admise que si un indice (qarīna) la signale ; sinon, on ne sait plus de quoi l'on parle. « L'homme est un roseau pensant » est une belle formule, non une définition. Définir un niais comme « un âne », ou le *ṭawāf* comme « une prière sans génuflexion », sans indice apparent, fait de la définition une image. Quand l'indice est apparent, la métaphore peut passer ; mais il doit se voir : « le lion est le brave » suppose qu'on sache qu'il s'agit d'un homme." },
             { titre: "Sans homonyme non précisé", t: "Un mot à plusieurs sens, comme « banc » ou *ʿayn*, ne s'emploie dans un définissant que si l'on dit lequel." },
             { titre: "Sans jugement", t: "Le définissant est un terme, même composé, non une proposition qui affirme ou nie. « La logique est une science qui est utile » est un jugement, non une définition." },
             { titre: "Sans « ou »", t: "Le « ou » (aw) introduit une alternative, donc une indétermination : « l'homme est un animal raisonnant ou rieur » ne dit pas lequel. Le *Sullam* le tolère toutefois dans la description." },
             { titre: "Sans accident général isolé ni accident séparable en acte", t: "Un accident général pris seul ne distingue rien : « qui marche » convient au cheval. Seule une **réunion** d'accidents, qui ne convient ensemble qu'à une espèce, peut décrire (rasm nāqiṣ). L'accident séparable en acte peut manquer : « qui rit » exclurait l'homme qui pleure. On emploie l'aptitude, qui est inséparable." },
           ],
+        },
+        {
+          b: "rem",
+          titre: "une origine aristotélicienne",
+          t: "Les règles de clarté remontent aux *Topiques* (VI, 2), où elles servent de lieux pour attaquer une définition. Le premier vice grave est l'obscurité, que l'on décèle de deux façons : le défini ou le définissant est un homonyme (on ne voit pas lequel des sens est visé : « ce qui se dit de plusieurs façons n'est pas clair »), ou il est métaphorique (« tout ce qui est dit par métaphore est obscur »).",
         },
         {
           b: "p",
@@ -283,6 +322,19 @@ export const definition: Chapitre = {
           b: "rem",
           titre: "informer sans rien ajouter ?",
           t: "Une objection touche aux fondements. Si une définition n'énumère que des éléments déjà connus (« animal » et « raisonnant »), que fait-elle apprendre ? Fakhr al-Dīn al-Rāzī compte parmi ceux qui ont discuté cette difficulté et douté qu'on atteigne aisément des définitions réelles. La réponse usuelle des manuels est que la définition éclaire un concept confus : on possédait l'homme en bloc, la définition en dégage les composantes et leur lien.",
+        },
+        {
+          b: "rem",
+          titre: "Rāzī : pourquoi certaines formules ne sont que nominales",
+          t: [
+            "Une définition réelle exige que le définissant soit connu **avant** le défini. Or deux corrélatifs (partie et tout, parent et enfant) se connaissent ensemble : on ne peut définir l'un par l'autre sans cercle. D'où le verdict de Rāzī sur « la partie est ce qui compose un tout » : simple définition nominale, qui explicite la partité par elle-même.",
+            "Il ajoute un argument contre la définition par énumération complète : (1) le définissant est la somme des parties de la chose, ou seulement certaines d'entre elles ; (2) la somme des parties d'une chose est cette chose même ; (3) un définissant est antérieur au défini ; donc (4) une définition par énumération complète ferait de la chose son propre définissant et la rendrait antérieure à elle-même, ce qui est absurde. Reste la définition par certaines parties seulement.",
+          ],
+        },
+        {
+          b: "histoire",
+          titre: "la réponse de Naṣīr al-Dīn al-Ṭūsī",
+          t: "Naṣīr al-Dīn al-Ṭūsī (1201-1274) défend la théorie de la définition des philosophes contre Rāzī : le tout excède la somme de ses parties, donc la définition complète informe. La plupart des auteurs postérieurs (al-Khūnajī, al-Abharī, al-Kātibī, al-Ījī, al-Jurjānī, Quṭb al-Dīn al-Taḥtānī) restent plus proches du réductionnisme de Rāzī et cherchent une autre voie : l'information vient de ce que la définition rend explicite et détaillé ce que le concept contenait confusément.",
         },
         {
           b: "rem",
@@ -480,6 +532,54 @@ export const definition: Chapitre = {
       ],
     },
     {
+      id: "d35",
+      niveau: 2,
+      notions: ["stipulative"],
+      type: "qcm",
+      question: "« On appelle nombre premier un entier supérieur à 1 dont les seuls diviseurs sont 1 et lui-même. » Cette phrase est :",
+      options: [
+        { t: "Une définition par convention (stipulative)", juste: true, pourquoi: "Elle décide de l'emploi d'un mot dans un travail donné ; elle n'est ni vraie ni fausse." },
+        { t: "Une définition verbale arabe (taʿrīf lafẓī)", pourquoi: "La verbale remplace un mot ignoré par un mot connu de même sens." },
+        { t: "Un ḥadd tāmm", pourquoi: "Elle ne prétend pas dire l'essence d'une chose déjà donnée." },
+      ],
+    },
+    {
+      id: "d38",
+      niveau: 2,
+      notions: ["division"],
+      type: "qcm",
+      question: "La division « les entiers sont pairs, impairs ou premiers » viole :",
+      options: [
+        { t: "L'exclusion mutuelle des membres", juste: true, pourquoi: "2 est à la fois pair et premier ; le critère n'est d'ailleurs pas unique." },
+        { t: "L'exhaustivité", pourquoi: "Tout entier est pair ou impair : rien n'échappe." },
+        { t: "Aucune règle", pourquoi: "Les membres se recoupent." },
+      ],
+    },
+    {
+      id: "d40",
+      niveau: 2,
+      notions: ["cercle"],
+      type: "qcm",
+      question: "« La connaissance est la perception du connu » est une définition :",
+      options: [
+        { t: "Circulaire", juste: true, pourquoi: "Pour comprendre « connu », il faut déjà savoir ce qu'est la connaissance." },
+        { t: "Trop étroite", pourquoi: "Elle ne laisse pas de cas de côté ; elle est inutilisable parce qu'elle tourne en rond." },
+        { t: "Figurée sans indice", pourquoi: "Aucune image n'y figure." },
+      ],
+    },
+    {
+      id: "d46",
+      niveau: 2,
+      notions: ["role"],
+      type: "qcm",
+      question: "Pourquoi convient-il de fixer d'abord le définissant dans une controverse ?",
+      options: [
+        { t: "Pour éviter que les deux parties parlent de choses différentes sous un même nom", juste: true, pourquoi: "Beaucoup de disputes viennent de définitions implicitement différentes." },
+        { t: "Pour gagner la dispute", pourquoi: "Définir n'a pas pour but de vaincre." },
+        { t: "Pour prouver que la chose existe", pourquoi: "Définir ne prouve pas l'existence." },
+      ],
+    },
+    {
       id: "d17",
       niveau: 3,
       notions: ["classement"],
@@ -546,6 +646,102 @@ export const definition: Chapitre = {
         { t: "« L'orge est une céréale cultivée, à épi barbu, dont le grain sert à nourrir les animaux et à fabriquer la bière. »", juste: true, pourquoi: "Elle emploie des notions plus connues que l'orge : céréale, épi, grain, bière. Elle reste une description, et non un ḥadd tāmm, mais elle fait connaître." },
         { t: "« L'orge est la *Hordeum vulgare*. »", pourquoi: "Le nom savant est plus obscur que le mot « orge » pour un non-spécialiste." },
         { t: "« L'orge est l'orge. »", pourquoi: "Tautologie : elle n'apprend rien." },
+      ],
+    },
+    {
+      id: "d36",
+      niveau: 3,
+      notions: ["stipulative"],
+      type: "vraifaux",
+      affirmation: "Une définition de nom (stipulative) peut être réfutée comme fausse.",
+      juste: false,
+      pourquoi: "Elle est libre : on peut la juger inutile ou équivoque, non fausse. Seule la définition de chose, qui prétend dire ce qu'est la chose, peut être fausse.",
+    },
+    {
+      id: "d37",
+      niveau: 3,
+      notions: ["stipulative"],
+      type: "qcm",
+      question: "Selon Pascal, quelle faute guette la liberté de nommer ?",
+      options: [
+        { t: "Donner le même nom à deux choses différentes", juste: true, pourquoi: "C'est l'équivoque : la liberté de nommer ne souffre que cette limite." },
+        { t: "Donner un nom neuf", pourquoi: "Cela est permis, pourvu que la chose soit clairement désignée." },
+        { t: "Définir une chose par un seul mot", pourquoi: "Rien ne l'interdit." },
+      ],
+    },
+    {
+      id: "d39",
+      niveau: 3,
+      notions: ["division"],
+      type: "vraifaux",
+      affirmation: "Puisqu'un cheval est à la fois animal et mammifère, il appartient à deux classes disjointes d'un même niveau.",
+      juste: false,
+      pourquoi: "« Animal » et « mammifère » sont emboîtées, non disjointes. La règle interdit l'appartenance à deux classes disjointes d'un même niveau.",
+    },
+    {
+      id: "d41",
+      niveau: 3,
+      notions: ["limites", "cercle"],
+      type: "vraifaux",
+      affirmation: "On définit sans cercle le parent comme « celui qui a un enfant » et l'enfant comme « celui qui a un parent ».",
+      juste: false,
+      pourquoi: "Deux corrélatifs se connaissent ensemble : aucun n'est antérieur à l'autre, donc aucun ne peut servir à définir l'autre.",
+    },
+    {
+      id: "d42",
+      niveau: 3,
+      notions: ["lafzi"],
+      type: "qcm",
+      question: "Définir le verbe par « ce qui ressemble à entendre, dire, prendre » est :",
+      options: [
+        { t: "Une explication par l'exemple, plus proche d'une description que d'une définition stricte", juste: true, pourquoi: "L'exemple délimite mal le défini." },
+        { t: "Un ḥadd tāmm", pourquoi: "Il n'y a ni genre ni différence." },
+        { t: "Une division", pourquoi: "Aucune énumération des espèces n'est faite." },
+      ],
+    },
+    {
+      id: "d43",
+      niveau: 3,
+      notions: ["fautes", "plus-clair"],
+      type: "qcm",
+      question: "Selon les Topiques (VI, 2), pourquoi un mot homonyme rend-il une définition obscure ?",
+      options: [
+        { t: "On ne voit pas lequel de ses sens est visé", juste: true, pourquoi: "Ce qui se dit de plusieurs façons n'est pas clair." },
+        { t: "Parce qu'il est trop court", pourquoi: "La longueur n'y est pour rien." },
+        { t: "Parce qu'il est inventé", pourquoi: "L'homonyme existe déjà ; son défaut est la pluralité des sens." },
+      ],
+    },
+    {
+      id: "d47",
+      niveau: 3,
+      notions: ["role"],
+      type: "vraifaux",
+      affirmation: "Une dispute peut venir uniquement de ce que les deux parties donnent des définitions implicitement différentes au même mot.",
+      juste: true,
+      pourquoi: "Les prémisses peuvent être admises par les deux : c'est le mot qui change de sens.",
+    },
+    {
+      id: "d48",
+      niveau: 3,
+      notions: ["lafzi"],
+      type: "qcm",
+      question: "Dire que « saʿdāna est une plante » à quelqu'un qui ignore le mot est :",
+      options: [
+        { t: "Une explication verbale : elle apprend le sens du mot, non l'essence de la plante", juste: true, pourquoi: "On ne dit ni genre proche ni différence." },
+        { t: "Un ḥadd tāmm", pourquoi: "Il faudrait genre proche et différence proche." },
+        { t: "Un rasm tāmm", pourquoi: "Il faudrait un genre proche et un propre." },
+      ],
+    },
+    {
+      id: "d50",
+      niveau: 3,
+      notions: ["fautes"],
+      type: "qcm",
+      question: "Définir un niais comme « un âne », sans indice apparent, est :",
+      options: [
+        { t: "Un figuré sans indice", juste: true, pourquoi: "La métaphore sans indice fait de la définition une image." },
+        { t: "Un cercle", pourquoi: "Le définissant ne suppose pas le défini." },
+        { t: "Un « ou » indéterminé", pourquoi: "Aucune alternative n'est introduite." },
       ],
     },
     {
@@ -627,6 +823,39 @@ export const definition: Chapitre = {
         { t: "Faute de genre au-dessus d'eux", juste: true, pourquoi: "Le ḥadd tāmm suppose un genre proche ; on ne peut en donner qu'un rasm." },
         { t: "Parce qu'ils n'existent pas", pourquoi: "Ils existent : ce sont les catégories." },
         { t: "Parce qu'ils n'ont pas de propre", pourquoi: "Ils en ont : c'est justement ce qui permet de les décrire." },
+      ],
+    },
+    {
+      id: "d44",
+      niveau: 4,
+      notions: ["limites"],
+      type: "vraifaux",
+      affirmation: "Naṣīr al-Dīn al-Ṭūsī répond à Rāzī que le tout excède la somme de ses parties, de sorte que la définition complète informe.",
+      juste: true,
+      pourquoi: "Les auteurs postérieurs, eux, gardent le plus souvent un réductionnisme proche de celui de Rāzī et cherchent ailleurs l'information de la définition.",
+    },
+    {
+      id: "d45",
+      niveau: 4,
+      notions: ["limites", "cercle"],
+      type: "qcm",
+      question: "Pourquoi Rāzī juge-t-il que « la partie est ce qui compose un tout » n'est qu'une définition nominale ?",
+      options: [
+        { t: "Parce que partie et tout sont corrélatifs : le définissant n'est pas connu avant le défini", juste: true, pourquoi: "Une définition réelle exige un définissant antérieur." },
+        { t: "Parce que la formule est fausse", pourquoi: "Il ne la dit pas fausse, seulement non informative." },
+        { t: "Parce qu'elle emploie un mot arabe", pourquoi: "La langue n'est pas en cause." },
+      ],
+    },
+    {
+      id: "d49",
+      niveau: 4,
+      notions: ["limites", "hadd-tamm"],
+      type: "qcm",
+      question: "Dans l'argument de Rāzī contre la définition par énumération complète, que devient la chose si elle est son propre définissant ?",
+      options: [
+        { t: "Antérieure à elle-même", juste: true, pourquoi: "Le définissant est antérieur au défini : c'est absurde." },
+        { t: "Plus claire que le défini", pourquoi: "La question est celle de l'antériorité, non de la clarté." },
+        { t: "Un individu", pourquoi: "Rien ne l'indique." },
       ],
     },
     {

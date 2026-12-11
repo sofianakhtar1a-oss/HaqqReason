@@ -17,6 +17,18 @@ export const tables: Chapitre = {
     { id: "abregee", nom: "Méthode abrégée (raisonnement par l'absurde)" },
     { id: "fonction-verite", nom: "Colonne finale et fonction de vérité" },
     { id: "explosion", nom: "Explosion combinatoire et limites des tables" },
+    { id: "noms-valuation", nom: "Valuation, interprétation, affectation, environnement ; valeurs booléennes ; V/F, T/F, 0/1" },
+    { id: "conditions", nom: "Conditions de vérité et valeur de vérité" },
+    { id: "algebre", nom: "Les valeurs de vérité comme algèbre ; homomorphisme ; un même symbole, deux choses" },
+    { id: "compositionnalite", nom: "Principe de compositionnalité" },
+    { id: "ensembliste", nom: "Valuation comme ensemble ; modifier une valuation ; Mod(φ)" },
+    { id: "partielle", nom: "Valuations partielles : formule possible ou forcée" },
+    { id: "satisfaction", nom: "Satisfaction clause par clause (⊨ entre valuation et formule)" },
+    { id: "une-ligne", nom: "Une ligne ou toutes les lignes ; lignes mauvaises" },
+    { id: "reduction", nom: "Réduction aux constantes et analyse par cas" },
+    { id: "classement", nom: "Classer des cas n'est pas dresser une table de vérité" },
+    { id: "necessaire", nom: "Vérité nécessaire, fausseté nécessaire, équivalence nécessaire" },
+    { id: "evaluation", nom: "Évaluer sur l'arbre, comme un programme" },
   ],
   sections: [
     {
@@ -38,6 +50,27 @@ export const tables: Chapitre = {
         {
           b: "ex",
           t: "Avec les lettres $p$ = « il pleut » et $q$ = « il fait froid », la valuation $p$ = V, $q$ = F décrit un monde où il pleut sans qu'il fasse froid. Il y a quatre mondes possibles pour deux lettres : VV, VF, FV, FF.",
+        },
+        {
+          b: "rem",
+          titre: "plusieurs noms pour la même chose",
+          t: "Valuation, **interprétation**, **affectation**, **environnement** et, chez certains auteurs, **réalisation** désignent le même objet : une fonction qui donne une valeur à chaque variable. Le mot *environnement* vient de l'informatique : c'est la table des variables définies au moment d'évaluer une expression. On dit aussi « distribution de valeurs de vérité » : une application de l'ensemble des variables dans {V, F}, qu'on prolonge de façon unique à toutes les formules (section suivante). Une formule à variables est comme un calcul paramétré : tant qu'on n'a pas donné d'environnement, elle n'a pas de valeur ; une fois l'environnement donné, elle en a une et une seule. La valeur d'une formule n'est donc jamais absolue : seule la valuation fait passer des signes au vrai-faux.",
+        },
+        {
+          b: "def",
+          titre: "les deux valeurs de vérité et leurs noms",
+          t: [
+            "Les deux valeurs de vérité, le Vrai et le Faux, s'appellent aussi **valeurs booléennes**, d'après George Boole. Selon les pays et les domaines, on les note V et F (français), T et F (anglais : *true*, *false*), ou 1 et 0 (informatique, électronique, algèbre de Boole, avec 1 pour le vrai). Ce sont les mêmes deux valeurs. Cet espace écrit V et F dans les tables des chapitres de logique, et 0 et 1 dans ceux des circuits et des formes normales.",
+            "V et F ne sont que des étiquettes qu'on place dans une table. Ne confonds pas la lettre F avec une lettre de phrase F d'un dictionnaire, ni le T anglais avec $⊤$ : T est une valeur, tandis que $⊤$ (qu'on lit « top », le T rappelant *True*) est une formule.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "conditions de vérité et valeur de vérité",
+          t: [
+            "Les **conditions de vérité** d'une phrase sont les circonstances dans lesquelles elle est vraie ou fausse ; sa **valeur de vérité** est le fait qu'elle soit effectivement vraie ou fausse, ce qui dépend aussi de l'état du monde. On peut connaître les conditions sans connaître la valeur : « il y a un kilo d'or à moins d'un kilomètre du pôle nord de Vénus » est une phrase dont chacun comprend ce qui la rendrait vraie, mais dont personne ne connaît la valeur. Une table de vérité donne les conditions de vérité d'une formule ; une valuation fixe sa valeur.",
+            "On peut fixer la valeur d'une lettre de deux façons : indirectement, par la clé du dictionnaire (la lettre est vraie si « la tour Eiffel est à Paris » l'est), ou directement, en décrétant « $p$ est vraie ». Une valuation est une attribution directe, sans référence à un sens.",
+          ],
         },
         {
           b: "p",
@@ -93,6 +126,26 @@ export const tables: Chapitre = {
           preuve: "C'est un cas de définition par récursion structurelle : l'existence vient de la définition inductive des formules, l'unicité de la lecture unique. Sans elle, une formule pourrait recevoir deux valeurs selon la façon de la découper ; c'est précisément ce que les parenthèses et les priorités empêchent.",
         },
         {
+          b: "rem",
+          titre: "le principe de compositionnalité",
+          t: "Cette définition réalise le **principe de compositionnalité** : la valeur de vérité de (φ ∘ ψ) ne dépend que des valeurs de φ et de ψ et du connecteur ∘, jamais de leur contenu ni de leur rapport de sens. C'est ce qui fait de chaque connecteur une fonction de vérité, et ce qui permet de calculer par récursion sur l'arbre de la formule. Contre-exemple : « parce que » n'est pas compositionnel en ce sens (voir la section « Quand ce n'est pas un connecteur » du chapitre « Les connecteurs, un par un »).",
+        },
+        {
+          b: "def",
+          titre: "l'algèbre des valeurs",
+          t: "L'ensemble des deux valeurs se note B = {F, V} (certains auteurs écrivent {0, 1}, ou {⊥, ⊤}) ; on l'appelle l'**algèbre de Boole à deux éléments**. Les connecteurs y agissent comme des opérations : ¬ est une opération à un argument, ∧ et ∨ des opérations à deux arguments, qui se lisent *minimum* et *maximum* quand F = 0 et V = 1. En 0/1, ¬ est x ↦ 1 − x.",
+        },
+        {
+          b: "rem",
+          titre: "un homomorphisme",
+          t: "Le prolongement d'une valuation est un **homomorphisme** : il transforme chaque connecteur du langage en l'opération correspondante de l'algèbre à deux éléments (¬ en complément, ∧ en minimum, ∨ en maximum). Remplacer cette algèbre par une autre algèbre de Boole, par exemple l'ensemble des parties d'un ensemble (∧ devient l'intersection, ∨ la réunion, ¬ le complémentaire), donne une sémantique plus riche : les formules qui valent toujours le plus grand élément restent les mêmes.",
+        },
+        {
+          b: "piege",
+          titre: "le même symbole, deux choses",
+          t: "Dans v(φ ∧ ψ) = min(v(φ), v(ψ)), le ∧ de gauche est un symbole du langage (un morceau de formule) ; le min de droite est une opération sur les valeurs. On les note souvent de la même façon, par commodité (∧ des deux côtés), mais ils n'appartiennent pas au même monde : l'un est un mot du langage-objet, l'autre une opération du métalangage.",
+        },
+        {
           b: "def",
           titre: "satisfaction, modèle, contre-modèle",
           t: [
@@ -120,6 +173,84 @@ export const tables: Chapitre = {
       ],
     },
     {
+      id: "ensembles",
+      titre: "Valuations en ensembles, valuations partielles, satisfaction",
+      blocs: [
+        {
+          b: "p",
+          t: "Cette section donne trois autres façons de parler des valuations, que tu rencontreras dans les livres de logique et d'informatique : comme des ensembles, comme des fonctions seulement partielles, et par la relation de satisfaction.",
+        },
+        {
+          b: "h",
+          t: "Une valuation comme ensemble",
+        },
+        {
+          b: "def",
+          titre: "valuation et ensemble des lettres vraies",
+          t: "Une valuation est entièrement connue dès qu'on connaît la liste de ses lettres vraies : on la note alors par l'ensemble des atomes qu'elle rend vrais. Si $p$ et $q$ sont vrais et $r$, $s$ faux, on écrit I = {p, q}. Les deux écritures sont équivalentes ; la seconde permet de parler de réunion, d'inclusion, de plus petit modèle (clauses de Horn). C'est la notation usuelle des modèles en logique des bases de connaissances et en satisfaisabilité.",
+        },
+        {
+          b: "ex",
+          t: "Pour les trois lettres $p$, $q$, $r$, les 8 valuations sont les 8 parties de {p, q, r} : la ligne (V, F, V) est {p, r}, la ligne (F, F, F) est l'ensemble vide, la ligne (V, V, V) est {p, q, r}.",
+        },
+        {
+          b: "def",
+          titre: "modifier une valuation en un point",
+          t: "Pour changer la valeur d'une seule lettre, on note *v*[*p* ↦ V] la valuation égale à *v* partout, sauf que *p* devient vraie ; *v*[*p* ↦ F] est définie de même. On note φ[⊤/p] la formule obtenue en remplaçant partout *p* par ⊤ dans φ (voir la substitution, au chapitre « Le langage des propositions », section « Induction structurelle : définir et prouver »).",
+        },
+        {
+          b: "thm",
+          nom: "Substitution d'une constante",
+          t: "Pour toute formule φ, toute lettre *p* et toute valuation *v* : *v* ⊨ φ[⊤/p] si et seulement si *v*[*p* ↦ V] ⊨ φ ; et *v* ⊨ φ[⊥/p] si et seulement si *v*[*p* ↦ F] ⊨ φ. En particulier, φ est équivalente à (*p* ∧ φ[⊤/p]) ∨ (¬*p* ∧ φ[⊥/p]).",
+          preuve: [
+            "Par induction sur φ. Pour la lettre *p* elle-même : *p*[⊤/*p*] est ⊤, vraie sous toute valuation, et *v*[*p* ↦ V](*p*) = V. Pour une autre lettre *q*, *q*[⊤/*p*] est *q* et *v*[*p* ↦ V](*q*) = *v*(*q*). Les constantes ne changent pas. Pour ¬ et pour les connecteurs binaires, les clauses de la définition de la valeur sont les mêmes des deux côtés : l'hypothèse d'induction conclut. Le cas de ⊥ est symétrique.",
+            "Pour l'équivalence : sous une valuation *v* avec *v*(*p*) = V, la formule de droite vaut φ[⊤/*p*], c'est-à-dire φ sous *v*[*p* ↦ V] = *v* ; avec *v*(*p*) = F, elle vaut φ[⊥/*p*], c'est-à-dire φ sous *v*[*p* ↦ F] = *v*. Dans les deux cas, elle a la valeur de φ.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Ce théorème fonde l'analyse par cas : pour étudier une formule, on traite à part le cas où une lettre est vraie et le cas où elle est fausse (voir plus bas la réduction aux constantes). C'est aussi le principe des arbres sémantiques et de la recherche de modèles (DPLL).",
+        },
+        {
+          b: "def",
+          titre: "l'ensemble des modèles",
+          t: "On note Mod(φ) (ou Sat(φ)) l'ensemble des valuations qui rendent φ vraie : ce sont les lignes à V de la table. Alors Mod(φ ∧ ψ) = Mod(φ) ∩ Mod(ψ) ; Mod(φ ∨ ψ) = Mod(φ) ∪ Mod(ψ) ; Mod(¬φ) est le complémentaire de Mod(φ) (les valuations qui n'y sont pas) ; et φ ≡ ψ si et seulement si Mod(φ) = Mod(ψ).",
+        },
+        {
+          b: "h",
+          t: "Valuations partielles",
+        },
+        {
+          b: "def",
+          titre: "valuation partielle",
+          t: [
+            "Une valuation **partielle** ne donne de valeur qu'à certaines lettres (son *domaine*). Elle en **prolonge** une autre si elle garde ses valeurs et en ajoute ; toute valuation totale qui prolonge une valuation partielle *v* en est une *extension*. On rencontre les valuations partielles dans les branches d'un arbre, dans la méthode abrégée et dans la recherche de modèles (DPLL).",
+            "Une valuation partielle ne suffit pas toujours à évaluer une formule. Sous {p ↦ V}, $p ∨ q$ est vraie quel que soit $q$ (on dit qu'elle est **forcée vraie**), $¬p ∧ q$ est **forcée fausse**, mais $p ∧ q$ reste indécidée : vraie ou fausse selon $q$.",
+            "Pour une valuation partielle *v*, « *v* satisfait φ » a donc deux lectures. φ **reste possible** sous *v* quand au moins une extension de *v* la satisfait ; φ est **forcée vraie** (resp. **forcée fausse**) quand toutes les extensions de *v* la satisfont (resp. la falsifient). Ne les confonds pas : « possible » est bien plus faible que « forcée » ; $p ∧ q$ reste possible sous {p ↦ V} sans être forcée vraie.",
+          ],
+        },
+        {
+          b: "h",
+          t: "La satisfaction, clause par clause",
+        },
+        {
+          b: "rem",
+          t: [
+            "On écrit $v ⊨ φ$ quand φ est vraie sous $v$, et les clauses de la définition de la valeur se disent alors par cas, dans le style de Tarski : $v ⊨ p$ si et seulement si v($p$) = V ; $v ⊨ ¬φ$ si et seulement si $v ⊭ φ$ ; $v ⊨ φ ∧ ψ$ si et seulement si $v ⊨ φ$ et $v ⊨ ψ$ ; $v ⊨ φ ∨ ψ$ si et seulement si $v ⊨ φ$ ou $v ⊨ ψ$ ; $v ⊨ φ → ψ$ si et seulement si $v ⊭ φ$ ou $v ⊨ ψ$ ; les autres connecteurs se traitent de même.",
+            "Ici $⊨$ est une relation entre une valuation et une formule. Ce n'est ni le séquent $⊢$ (démontrable) ni la conséquence $Γ ⊨ φ$ entre un ensemble de formules et une formule (voir le chapitre « Conséquence et équivalence »), et jamais un connecteur : « $v ⊨ φ$ » est une phrase du métalangage, vraie ou fausse.",
+          ],
+        },
+        {
+          b: "retenir",
+          t: [
+            "Une valuation s'écrit aussi comme l'ensemble de ses lettres vraies ; Mod(φ) est l'ensemble des valuations qui rendent φ vraie.",
+            "Sur une valuation partielle, une formule est possible (une extension la satisfait) ou forcée (toutes les extensions le font).",
+            "$v ⊨ φ$ est une relation du métalangage, définie par cas sur la formule.",
+          ],
+        },
+      ],
+    },
+    {
       id: "calcul",
       titre: "Calculer pas à pas",
       blocs: [
@@ -127,6 +258,16 @@ export const tables: Chapitre = {
           b: "p",
           t: "Calculer la valeur d'une formule pour une valuation donnée, c'est remonter son arbre **des feuilles vers la racine** : on remplace les lettres par leurs valeurs, puis on calcule chaque connecteur dont les arguments sont connus, en commençant par les plus profonds. La dernière valeur calculée est celle du connecteur principal.",
         },
+        {
+          b: "rem",
+          titre: "calculer comme un interpréteur",
+          t: "C'est ce que fait un interpréteur de programmation pour 3 × 4 × log(3 + 5) : on construit l'arbre de l'expression, on évalue d'abord les feuilles, puis on remonte, chaque nœud appliquant son opérateur aux valeurs de ses fils. Pour une formule, les feuilles sont des lettres (leur valeur vient de la valuation) ou des constantes $⊤$ et $⊥$ ; les nœuds sont des connecteurs. Évaluer $¬(p ∧ q) ∨ r$, c'est évaluer $p$, $q$, $r$, puis $p ∧ q$, puis $¬(p ∧ q)$, puis la disjonction. L'ordre dans lequel on traite deux sous-arbres indépendants n'a aucune importance, mais un nœud ne se calcule jamais avant ses fils. Comme tous les nœuds d'un même niveau peuvent se traiter ensemble, une formule de hauteur h se calcule en au plus h étapes.",
+        },
+        {
+          b: "p",
+          t: "Voici l'arbre de $(p ∨ r) → q$, de hauteur 2. Avec $p$ = $r$ = V et $q$ = F, la première étape donne V pour $p ∨ r$, la seconde F pour la racine.",
+        },
+        { b: "arbre", f: "(p ∨ r) → q" },
         {
           b: "ex",
           titre: "un calcul détaillé",
@@ -152,6 +293,11 @@ export const tables: Chapitre = {
           b: "piege",
           titre: "attention aux raccourcis mal retenus",
           t: "Un raccourci ne marche que dans le bon sens : $p → q$ est vrai si $p$ est **faux**, pas si $p$ est vrai ; $p ∨ q$ est vrai si l'un des deux est **vrai**, pas si l'un est faux. Et un raccourci ne dispense pas d'écrire une table complète quand on la demande : dans une table, toutes les colonnes se remplissent.",
+        },
+        {
+          b: "ex",
+          titre: "la loi de Peirce en quelques lignes",
+          t: "Pour $((p → q) → p) → p$, séparons deux cas sur $p$. Si $p$ est V, le conséquent de l'implication principale est V, donc toute la formule est V. Si $p$ est F, $p → q$ est V (antécédent faux), donc $(p → q) → p$ est F (V → F), donc la formule, dont l'antécédent est faux, est V. Dans les deux cas elle est vraie, sans avoir touché à $q$.",
         },
         {
           b: "retenir",
@@ -201,6 +347,11 @@ export const tables: Chapitre = {
           b: "piege",
           titre: "d'autres manuels, d'autres ordres",
           t: "Beaucoup d'ouvrages d'informatique écrivent la table avec 0 et 1 et commencent par la ligne tout à 0 (tout à faux), en comptant en binaire vers le haut. Les deux tables sont les mêmes à l'ordre des lignes près. Pour comparer deux tables, vérifie toujours l'ordre.",
+        },
+        {
+          b: "piege",
+          titre: "le bon nombre de lignes ne suffit pas",
+          t: "Il faut aussi qu'aucune combinaison de valeurs ne soit répétée ni omise. Une table de $p → q$ dont les quatre lignes sont (V, V), (F, F), (V, V), (F, F) a bien 2² lignes, mais elle oublie (V, F) et (F, V) : or la ligne (V, F) est justement celle qui rend le conditionnel faux. Une table mal construite peut ainsi faire passer pour tautologie une formule qui n'en est pas une. La convention d'écriture ci-dessus garantit que les 2ⁿ lignes sont toutes différentes.",
         },
         {
           b: "h",
@@ -288,6 +439,19 @@ export const tables: Chapitre = {
           legende: "Les lignes 1, 5, 7 et 8 sont les seules où les deux prémisses sont vraies ; sur chacune, la conclusion $p → r$ est vraie. L'argument est valide. Les autres lignes ne comptent pas, même quand la conclusion y est fausse (ligne 2 : ce sont des mondes où une prémisse est fausse).",
         },
         {
+          b: "def",
+          titre: "ligne mauvaise",
+          t: "Pour tester un argument avec une table, on cherche les **lignes mauvaises** : celles où toutes les prémisses sont vraies et la conclusion fausse, c'est-à-dire les contre-exemples. L'argument est valide quand il n'y en a aucune. Pour les trouver vite, évalue d'abord la conclusion : toute ligne où elle est vraie est hors-jeu. Sur les lignes restantes, évalue la prémisse la plus simple : toute ligne où elle est fausse est hors-jeu aussi. Il ne reste, éventuellement, que des lignes où tout est à vérifier.",
+        },
+        {
+          b: "ex",
+          titre: "deux arguments sans ligne mauvaise",
+          t: [
+            "$¬p → (q ∨ p)$, $¬p$, donc $q$. La conclusion $q$ est vraie sur deux lignes ; sur les deux autres ($q$ faux), la prémisse $¬p$ est fausse quand $p$ est vrai, et quand $p$ est faux, la première prémisse est $V → (F ∨ F)$, donc fausse. Aucune ligne mauvaise : l'argument est valide.",
+            "$p ∨ q$, $¬(q ∧ r)$, donc $p ∨ ¬r$. La conclusion est fausse seulement si $p$ est faux et $r$ vrai (deux lignes, $q$ libre). Or $p ∨ q$ demande alors $q$ vrai, et $q ∧ r$ est alors vraie, donc $¬(q ∧ r)$ fausse. Aucune ligne mauvaise : l'argument est valide.",
+          ],
+        },
+        {
           b: "p",
           t: "Chaque colonne finale est une **fonction de vérité** : elle associe à chacune des 2ⁿ valuations une valeur, V ou F. Il y a donc 2^(2ⁿ) colonnes finales possibles pour n variables : 4 pour une variable, 16 pour deux, 256 pour trois, 65 536 pour quatre. Plusieurs formules différentes peuvent avoir la même colonne : ce sont les formules équivalentes. Et tout ce qu'on peut écrire dans le langage a l'une de ces colonnes ; on verra plus tard que **toute** colonne s'écrit avec les connecteurs du langage.",
         },
@@ -295,6 +459,21 @@ export const tables: Chapitre = {
           b: "piege",
           titre: "lire la mauvaise colonne",
           t: "Dans une table à colonnes intermédiaires, ne confonds pas la colonne d'une sous-formule avec la colonne finale. Et dans une table à plusieurs formules, vérifie à quelle colonne se rapporte chaque V. Une moitié des erreurs de lecture vient d'un simple décalage de colonne.",
+        },
+        {
+          b: "rem",
+          titre: "vérité nécessaire",
+          t: "On dit aussi **vérité nécessaire** pour une formule vraie dans tous les cas (une tautologie), **fausseté nécessaire** pour une formule fausse dans tous les cas (une contradiction), et deux formules sont **nécessairement équivalentes** quand, dans chaque cas, elles sont toutes deux vraies ou toutes deux fausses. Les formules **contingentes** sont celles qui ne sont ni l'une ni l'autre. En logique des prédicats, on dit plutôt formule valide que tautologie.",
+        },
+        {
+          b: "ex",
+          titre: "le « et » et le « ou » construits avec des nombres",
+          t: "Un entier est divisible par 6 si et seulement s'il est divisible par 2 **et** par 3. Classons quelques entiers : 4 (divisible par 2, pas par 3, pas par 6), 9 (par 3 seulement), 7 (par aucun des deux), 12, 18 et 30 (par 2, par 3 et par 6). Les quatre cas de (divisible par 2, divisible par 3) donnent : (oui, oui) : 12, 18, 30, divisibles par 6 ; (oui, non) : 4, non ; (non, oui) : 9, non ; (non, non) : 7, non. La seule ligne qui donne « divisible par 6 » est (oui, oui) : c'est la table du $∧$. Pour la négation : un entier n'est pas divisible par 6 si et seulement s'il n'est pas divisible par 2 **ou** pas divisible par 3, ce qui est la loi de De Morgan $¬(p ∧ q) ≡ ¬p ∨ ¬q$ (chapitre « Tautologies, contradictions, contingences »).",
+        },
+        {
+          b: "piege",
+          titre: "classer des cas n'est pas dresser une table de vérité",
+          t: "Pour tester une conjecture comme « si n est divisible par 4, alors n est pair », on classe parfois les entiers essayés en trois statuts : *exemple* (la condition et la conclusion sont vraies), *contre-exemple* (la condition est vraie, la conclusion fausse), *hors-sujet* (la condition est fausse). Ce tableau ressemble à une table de vérité sans en être une : sa dernière colonne n'est pas la valeur de vérité d'une proposition, mais le rôle du cas par rapport à l'implication ; il sert à vérifier qu'il n'y a pas de contre-exemple. Pour en faire la table de vérité de l'implication $p → q$, on remplace la dernière colonne par la valeur de l'implication : V pour un exemple et pour un hors-sujet, F pour un contre-exemple.",
         },
         {
           b: "histoire",
@@ -318,6 +497,24 @@ export const tables: Chapitre = {
         {
           b: "p",
           t: "Écrire 1 024 lignes pour dix variables est absurde quand on cherche une seule réponse. Si l'on veut savoir si une formule est **toujours vraie**, il suffit de chercher **une** ligne où elle est fausse. Si l'on y réussit, la formule n'est pas toujours vraie, et la ligne trouvée le prouve. Si l'on prouve qu'une telle ligne ne peut pas exister, la formule est toujours vraie. C'est un raisonnement par l'absurde sur la table.",
+        },
+        {
+          b: "h",
+          t: "Une ligne suffit, ou il faut toutes les lignes",
+        },
+        {
+          b: "p",
+          t: "Ce qui s'affirme sur **toutes** les valuations demande tout le tableau ; ce qui s'affirme par l'**existence** d'une valuation n'en demande qu'une. Réfuter une tautologie est donc facile : une seule ligne où la formule est fausse. Pour $(p ∧ q) → (r ∧ s)$, il faut l'antécédent vrai ($p$ et $q$ vrais) et le conséquent faux ; or $r ∧ s$ est faux dès que $r$ ou $s$ l'est (choix libre). La valuation $p$ = V, $q$ = V, $r$ = F, $s$ = F suffit : on n'a dressé qu'une ligne, en remontant du connecteur principal. Pour établir une tautologie, au contraire, aucune ligne seule ne suffit : il faut toutes les lignes, ou une preuve qu'aucune ligne ne falsifie la formule.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Tautologie ?", t: "Oui : toute la table (ou l'absurde). Non : une ligne où la formule est fausse." },
+            { titre: "Contradiction ?", t: "Oui : toute la table. Non : une ligne où la formule est vraie." },
+            { titre: "Équivalentes ?", t: "Oui : toute la table. Non : une ligne où leurs valeurs diffèrent." },
+            { titre: "Satisfiable ?", t: "Oui : une ligne où la formule (ou tout l'ensemble) est vraie. Non : toute la table." },
+            { titre: "Valide, conséquence ?", t: "Oui : toute la table. Non : une ligne où les prémisses sont vraies et la conclusion fausse." },
+          ],
         },
         {
           b: "def",
@@ -383,6 +580,22 @@ export const tables: Chapitre = {
           t: "Cherchons $p$ = F (conclusion fausse), $p → q$ vrai (automatique, l'antécédent étant faux), $q$ = V. Aucune contradiction : la valuation $p$ = F, $q$ = V rend les prémisses vraies et la conclusion fausse. L'argument n'est pas valide, et le contre-exemple se lit directement.",
         },
         {
+          b: "h",
+          t: "Écrire l'argument sur une ligne",
+        },
+        {
+          b: "p",
+          t: "On présente souvent l'argument sur une seule ligne : les prémisses à gauche, une barre verticale, la conclusion à droite, et l'on note sous chaque occurrence la valeur qu'on lui donne. L'**interprétation** cherchée n'est qu'une ligne de la table, qu'on construit directement au lieu de dresser les 2ⁿ lignes.",
+        },
+        {
+          b: "ex",
+          titre: "un essai manqué, puis réussi",
+          t: [
+            "Argument : $p ∧ (q → r)$, $(r → q) → p$ | $p ∧ (q ↔ r)$. La conclusion est fausse si $p$ est faux, ou si $q$ et $r$ diffèrent.",
+            "Essai 1 : $p$ = F et $q$ = $r$ = V. La première prémisse est fausse (un de ses conjoints l'est) : échec, cette ligne n'est pas un contre-exemple. Essai 2 : $p$ = V, $q$ = F, $r$ = V. Première prémisse : V ∧ (F → V) = V. Deuxième : (V → F) → V = F → V = V. Conclusion : V ∧ (F ↔ V) = F. Les prémisses sont vraies et la conclusion fausse : c'est un contre-modèle, l'argument est invalide.",
+          ],
+        },
+        {
           b: "piege",
           titre: "chercher une fois et s'arrêter",
           t: [
@@ -393,6 +606,36 @@ export const tables: Chapitre = {
         {
           b: "rem",
           t: "Les lettres que la propagation n'a pas fixées sont **libres** : on les affecte comme on veut, et chaque choix donne un autre contre-modèle. Pour accélérer, traite d'abord les connecteurs qui n'imposent qu'une seule valeur, et ne branche qu'ensuite. Dans le pire des cas, la méthode explore encore un nombre exponentiel de branches : elle est une méthode d'expert, non un miracle.",
+        },
+        {
+          b: "h",
+          t: "Une autre méthode : réduire aux constantes",
+        },
+        {
+          b: "p",
+          t: "Au lieu de supposer la formule fausse, on peut remplacer une variable par $⊤$, puis par $⊥$, et simplifier : on explore un arbre de cas, comme avec la méthode abrégée, mais en écrivant des formules de plus en plus courtes. Les simplifications reposent sur des équivalences avec les constantes.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Avec $⊤$", t: "$¬⊤ ≡ ⊥$ ; $φ ∧ ⊤ ≡ φ$ ; $φ ∨ ⊤ ≡ ⊤$ ; $φ → ⊤ ≡ ⊤$ ; $⊤ → φ ≡ φ$ ; $φ ↔ ⊤ ≡ φ$ ; $φ ⊕ ⊤ ≡ ¬φ$." },
+            { titre: "Avec $⊥$", t: "$¬⊥ ≡ ⊤$ ; $φ ∧ ⊥ ≡ ⊥$ ; $φ ∨ ⊥ ≡ φ$ ; $⊥ → φ ≡ ⊤$ ; $φ → ⊥ ≡ ¬φ$ ; $φ ↔ ⊥ ≡ ¬φ$ ; $φ ⊕ ⊥ ≡ φ$." },
+            { titre: "Constante à gauche", t: "Pour les connecteurs symétriques ($∧$, $∨$, $↔$, $⊕$), mêmes identités : $⊤ ∧ φ ≡ φ$, $⊥ ∨ φ ≡ φ$, $⊥ ⊕ φ ≡ φ$…" },
+          ],
+        },
+        {
+          b: "thm",
+          nom: "Simplification par les constantes",
+          t: "Si l'on remplace, dans une formule, une sous-formule par la formule que donne l'une de ces identités, on obtient une formule équivalente. Une suite de simplifications redonne donc une formule équivalente à celle de départ.",
+          preuve: "Chaque identité est une équivalence valide, qu'on vérifie par une table à une ou deux lignes. Et remplacer une sous-formule par une formule équivalente donne une formule équivalente (théorème de remplacement, chapitre « Conséquence et équivalence »). On conclut par récurrence sur le nombre de simplifications.",
+        },
+        {
+          b: "ex",
+          titre: "décider une validité sans table",
+          t: [
+            "La formule $(p → (q ∨ r)) → ((p → q) ∨ (p → r))$ est-elle valide ? Pour $p$ = ⊥ : la partie gauche $⊥ → (q ∨ r)$ vaut ⊤, la partie droite $(⊥ → q) ∨ (⊥ → r)$ vaut ⊤ ∨ ⊤ = ⊤, d'où ⊤ → ⊤ = ⊤. Pour $p$ = ⊤ : la formule devient $(q ∨ r) → (q ∨ r)$, puisque ⊤ → φ ≡ φ. Pour $q$ = ⊤, c'est ⊤ → ⊤ = ⊤ ; pour $q$ = ⊥, c'est $r → r$, qui vaut ⊤ aussi bien pour $r$ = ⊤ que pour $r$ = ⊥. Toutes les feuilles de l'arbre de cas valent ⊤ : la formule est valide.",
+            "On n'a pas dressé la table : on a conduit une exploration en arbre, dont les branches s'arrêtent dès qu'une simplification donne une constante. C'est le principe de l'analyse par cas de Quine, qu'on retrouve au cœur de l'algorithme DPLL (chapitre « Résolution et SAT »), et la mémoire utilisée reste petite.",
+          ],
         },
         {
           b: "retenir",
@@ -428,6 +671,11 @@ export const tables: Chapitre = {
         {
           b: "rem",
           t: "Les tables de vérité sont propres à la logique propositionnelle. En logique des prédicats, une formule peut parler d'une infinité d'objets : il n'y a plus de table finie, et il n'y a d'ailleurs aucun algorithme qui décide toujours si une formule est valide. Les méthodes de preuve (arbres, déduction naturelle, résolution) y remplacent la table.",
+        },
+        {
+          b: "ex",
+          titre: "une table à une infinité de lignes",
+          t: "On voudrait justifier que, de « n > 0 » et « n est pair », on déduit « n² − 1 est impair ». Avec $p$ = « n > 0 », $q$ = « n est pair » et $r$ = « n² − 1 est impair », la logique propositionnelle ne voit que trois lettres indépendantes et dit $p, q ⊭ r$ : elle ne connaît pas l'arithmétique. Pour en tenir compte, il faudrait une ligne par entier n (0, 1, 2, 3, 4…), donc une table infinie : on peut en vérifier autant de lignes qu'on veut, jamais toutes. Seule une démonstration (n = 2k, donc n² − 1 = 4k² − 1 = 2(2k² − 1) + 1) ou des règles formelles établissent l'énoncé pour tout n.",
         },
         {
           b: "retenir",
@@ -475,6 +723,39 @@ export const tables: Chapitre = {
       affirmation: "Une valuation attribue à chaque variable propositionnelle exactement une valeur : V ou F.",
       juste: true,
       pourquoi: "C'est la définition : une valuation est une fonction des variables vers {V, F}. Chaque ligne d'une table de vérité en est une.",
+    },
+    {
+      id: "u1",
+      niveau: 1,
+      notions: ["noms-valuation"],
+      type: "qcm",
+      question: "En informatique et en électronique, que note le 1 dans une table de vérité ?",
+      options: [
+        { t: "La valeur vrai.", juste: true, pourquoi: "On code V par 1 et F par 0 : ce sont les mêmes deux valeurs, avec une autre écriture." },
+        { t: "La valeur faux.", pourquoi: "Le faux s'écrit 0 dans cette convention." },
+        { t: "Le nombre de lettres de la formule.", pourquoi: "1 et 0 sont des étiquettes de valeurs, pas des nombres de lettres." },
+      ],
+    },
+    {
+      id: "u2",
+      niveau: 1,
+      notions: ["noms-valuation"],
+      type: "vraifaux",
+      affirmation: "Valuation, interprétation, affectation et environnement désignent la même chose : une fonction qui donne une valeur de vérité à chaque variable.",
+      juste: true,
+      pourquoi: "Ce sont des noms différents, selon les auteurs et les disciplines, pour un même objet. Le mot environnement vient de l'informatique.",
+    },
+    {
+      id: "u3",
+      niveau: 1,
+      notions: ["noms-valuation"],
+      type: "qcm",
+      question: "Dans une table de vérité d'un texte anglophone, que note la lettre T ?",
+      options: [
+        { t: "True, c'est-à-dire la valeur que le français note V.", juste: true, pourquoi: "T et F sont les initiales de *true* et *false* ; c'est une étiquette de valeur." },
+        { t: "La formule toujours vraie, un mot du langage.", pourquoi: "T est une valeur dans une table ; la formule toujours vraie est $⊤$, qu'on lit « top »." },
+        { t: "Le mot « table ».", pourquoi: "Ce n'est pas une abréviation de « table »." },
+      ],
     },
     {
       id: "t2",
@@ -578,6 +859,148 @@ export const tables: Chapitre = {
         { t: "v rend $φ$ fausse.", juste: true, pourquoi: "Un contre-modèle est une valuation qui falsifie la formule." },
         { t: "v rend $φ$ vraie.", pourquoi: "C'est la définition d'un modèle." },
         { t: "v ne donne de valeur à aucune des variables de $φ$.", pourquoi: "Une valuation donne une valeur à chaque variable ; ce n'est pas la question." },
+      ],
+    },
+    {
+      id: "u4",
+      niveau: 2,
+      notions: ["conditions"],
+      type: "vraifaux",
+      affirmation: "Connaître les conditions de vérité d'une phrase suffit pour connaître sa valeur de vérité.",
+      juste: false,
+      pourquoi: "On peut comprendre ce qui rendrait la phrase vraie sans savoir si c'est le cas : « il y a un kilo d'or à moins d'un kilomètre du pôle nord de Vénus » en est un exemple. La valeur dépend aussi de l'état du monde.",
+    },
+    {
+      id: "u5",
+      niveau: 2,
+      notions: ["conditions", "table-complete"],
+      type: "qcm",
+      question: "Que donne la table de vérité d'une formule ?",
+      options: [
+        { t: "Ses conditions de vérité : sa valeur sous chaque valuation possible.", juste: true, pourquoi: "La table passe en revue tous les mondes possibles ; la valeur effective dépend, elle, de la valuation qui décrit le monde réel." },
+        { t: "Sa valeur de vérité dans le monde réel.", pourquoi: "Seule une valuation précise fixe une valeur ; la table les liste toutes." },
+        { t: "Le nombre de ses sous-formules.", pourquoi: "Le nombre de colonnes dépend des sous-formules, mais ce n'est pas ce qu'une table donne." },
+      ],
+    },
+    {
+      id: "u6",
+      niveau: 2,
+      notions: ["algebre"],
+      type: "qcm",
+      question: "Si l'on note F = 0 et V = 1, à quelle opération sur les nombres correspond le connecteur $∧$ ?",
+      options: [
+        { t: "Le minimum.", juste: true, pourquoi: "$p ∧ q$ vaut 1 seulement si les deux valent 1 : c'est le minimum (ou le produit)." },
+        { t: "Le maximum.", pourquoi: "Le maximum correspond à $∨$ : il vaut 1 dès qu'une des valeurs vaut 1." },
+        { t: "x ↦ 1 − x.", pourquoi: "C'est la négation, une opération à un seul argument." },
+      ],
+    },
+    {
+      id: "u7",
+      niveau: 2,
+      notions: ["compositionnalite"],
+      type: "vraifaux",
+      affirmation: "Pour une conjonction $φ ∧ ψ$, la valeur de vérité ne dépend que des valeurs de $φ$ et de $ψ$, jamais de leur contenu.",
+      juste: true,
+      pourquoi: "C'est le principe de compositionnalité : chaque connecteur est une fonction de vérité. Les propositions peuvent parler de n'importe quoi, seul compte leur vrai ou faux.",
+    },
+    {
+      id: "u8",
+      niveau: 2,
+      notions: ["ensembliste"],
+      type: "qcm",
+      question: "Pour les lettres $p$, $q$, $r$, quelle valuation s'écrit comme l'ensemble {p, r} (celui des lettres vraies) ?",
+      options: [
+        { t: "$p$ = V, $q$ = F, $r$ = V", juste: true, pourquoi: "Les lettres vraies sont $p$ et $r$ ; $q$ est fausse." },
+        { t: "$p$ = F, $q$ = V, $r$ = F", pourquoi: "Ici la seule lettre vraie est $q$ : c'est {q}." },
+        { t: "$p$ = V, $q$ = V, $r$ = V", pourquoi: "Les trois lettres sont vraies : c'est {p, q, r}." },
+      ],
+    },
+    {
+      id: "u9",
+      niveau: 2,
+      notions: ["necessaire"],
+      type: "vraifaux",
+      affirmation: "Une vérité nécessaire est une formule vraie dans tous les cas, c'est-à-dire une tautologie.",
+      juste: true,
+      pourquoi: "« Nécessaire » signifie « dans tous les cas » : vérité nécessaire pour une tautologie, fausseté nécessaire pour une contradiction.",
+    },
+    {
+      id: "u10",
+      niveau: 2,
+      notions: ["necessaire"],
+      type: "qcm",
+      question: "Quand dit-on que deux formules sont nécessairement équivalentes ?",
+      options: [
+        { t: "Quand, dans chaque cas, elles sont toutes deux vraies ou toutes deux fausses.", juste: true, pourquoi: "C'est l'équivalence : même valeur sous toutes les valuations." },
+        { t: "Quand elles sont toutes deux vraies dans au moins un cas.", pourquoi: "Ce serait seulement une satisfiabilité commune, bien plus faible." },
+        { t: "Quand l'une est une tautologie.", pourquoi: "Deux formules équivalentes peuvent être contingentes (par exemple $p → q$ et $¬p ∨ q$)." },
+      ],
+    },
+    {
+      id: "u11",
+      niveau: 2,
+      notions: ["une-ligne"],
+      type: "qcm",
+      question: "Pour un argument, quelle ligne de la table est « mauvaise » ?",
+      options: [
+        { t: "Une ligne où toutes les prémisses sont vraies et la conclusion fausse.", juste: true, pourquoi: "C'est un contre-exemple. Un argument est valide quand il n'a aucune ligne mauvaise." },
+        { t: "Une ligne où la conclusion est vraie.", pourquoi: "Si la conclusion est vraie, la ligne n'est pas un contre-exemple : elle est hors-jeu." },
+        { t: "Une ligne où une prémisse est fausse.", pourquoi: "Alors la ligne ne falsifie pas l'argument : elle est hors-jeu aussi." },
+      ],
+    },
+    {
+      id: "u12",
+      niveau: 2,
+      notions: ["ordre", "nb-lignes"],
+      type: "qcm",
+      question: "Laquelle de ces listes de lignes est une table complète, sans oubli ni répétition, pour deux variables $p$ et $q$ ?",
+      options: [
+        { t: "VV, VF, FV, FF", juste: true, pourquoi: "Les quatre combinaisons y figurent chacune une fois, dans l'ordre de l'espace." },
+        { t: "VV, FF, VV, FF", pourquoi: "Il y a bien quatre lignes, mais VV et FF sont répétées, VF et FV oubliées : une table pareille peut faire passer une formule contingente pour une tautologie." },
+        { t: "VV, VF, FV", pourquoi: "Il manque la ligne FF." },
+        { t: "VV, VF, VF, FF", pourquoi: "VF est répétée et FV oubliée." },
+      ],
+    },
+    {
+      id: "u13",
+      niveau: 2,
+      notions: ["table-complete", "lecture"],
+      type: "table",
+      formules: ["p ∧ q"],
+      colonnes: "toutes",
+      consigne: "Soit $p$ = « n est divisible par 2 » et $q$ = « n est divisible par 3 ». Dresse la table de « n est divisible par 6 », c'est-à-dire de $p ∧ q$.",
+    },
+    {
+      id: "u14",
+      niveau: 2,
+      notions: ["lecture", "extension"],
+      type: "qcm",
+      question: "Un entier n'est pas divisible par 6 si et seulement s'il n'est pas divisible par 2 … il n'est pas divisible par 3. Quel mot manque ?",
+      options: [
+        { t: "« ou » (inclusif).", juste: true, pourquoi: "Un entier est divisible par 6 quand il l'est par 2 et par 3 ; sa négation est « non divisible par 2 ou non divisible par 3 » : c'est la loi de De Morgan." },
+        { t: "« et ».", pourquoi: "Le nombre 4, qui n'est pas divisible par 6, est divisible par 2 : il ne vérifie pas « non divisible par 2 et non divisible par 3 »." },
+        { t: "« ou bien » (exclusif).", pourquoi: "Le nombre 7 n'est divisible ni par 2 ni par 3, et n'est pas divisible par 6 : l'exclusif le rejetterait à tort." },
+      ],
+    },
+    {
+      id: "u15",
+      niveau: 2,
+      notions: ["classement"],
+      type: "vraifaux",
+      affirmation: "Pour la conjecture « si n est divisible par 4, alors n est pair », le nombre 6 est un hors-sujet.",
+      juste: true,
+      pourquoi: "6 n'est pas divisible par 4 : la condition est fausse, le cas ne dit rien contre la conjecture. Ce n'est ni un exemple ni un contre-exemple.",
+    },
+    {
+      id: "u16",
+      niveau: 2,
+      notions: ["reduction"],
+      type: "qcm",
+      question: "Que vaut $φ ∧ ⊤$, pour une formule $φ$ quelconque ?",
+      options: [
+        { t: "$φ$", juste: true, pourquoi: "Un « et » avec le toujours-vrai ne change rien : $φ ∧ ⊤ ≡ φ$." },
+        { t: "$⊤$", pourquoi: "Ce serait $φ ∨ ⊤$." },
+        { t: "$⊥$", pourquoi: "Ce serait $φ ∧ ⊥$." },
       ],
     },
     {
@@ -749,6 +1172,109 @@ export const tables: Chapitre = {
       pourquoi: "2¹⁰ = 1 024.",
     },
     {
+      id: "u17",
+      niveau: 3,
+      notions: ["algebre"],
+      type: "vraifaux",
+      affirmation: "Dans v(φ ∧ ψ) = min(v(φ), v(ψ)), le ∧ de gauche et le min de droite sont deux symboles du même langage-objet.",
+      juste: false,
+      pourquoi: "Le ∧ de gauche est un morceau de formule, un symbole du langage-objet ; le min de droite est une opération sur les valeurs, dans le métalangage. On les note parfois pareil, par commodité, mais ils ne sont pas du même monde.",
+    },
+    {
+      id: "u18",
+      niveau: 3,
+      notions: ["compositionnalite"],
+      type: "qcm",
+      question: "Lequel de ces mots relie deux phrases sans que la valeur de la phrase composée se calcule à partir des seules valeurs des deux phrases ?",
+      options: [
+        { t: "« parce que »", juste: true, pourquoi: "« La route est mouillée parce qu'il a plu » n'est pas déterminée par la vérité des deux phrases : il faut un lien de cause. Ce n'est pas un connecteur vérifonctionnel." },
+        { t: "« et »", pourquoi: "$∧$ est vérifonctionnel : vrai exactement quand les deux phrases le sont." },
+        { t: "« ou »", pourquoi: "$∨$ est vérifonctionnel : sa table ne dépend que des deux valeurs." },
+        { t: "« si… alors » (au sens de $→$)", pourquoi: "L'implication matérielle est vérifonctionnelle : fausse seulement quand l'antécédent est vrai et le conséquent faux." },
+      ],
+    },
+    {
+      id: "u19",
+      niveau: 3,
+      notions: ["ensembliste"],
+      type: "nombre",
+      question: "Combien de valuations de $p$, $q$, $r$, $s$, $t$ ont exactement deux lettres vraies (c'est-à-dire s'écrivent comme un ensemble à deux éléments) ?",
+      reponse: 10,
+      pourquoi: "Choisir les deux lettres vraies parmi cinq : 5 × 4 / 2 = 10 façons.",
+    },
+    {
+      id: "u20",
+      niveau: 3,
+      notions: ["partielle"],
+      type: "qcm",
+      question: "Sous la valuation partielle qui donne seulement $p$ = V, que peut-on dire de $¬p ∧ q$ ?",
+      options: [
+        { t: "Elle est forcée fausse.", juste: true, pourquoi: "Avec $p$ vrai, $¬p$ est faux, donc la conjonction est fausse quelle que soit la valeur de $q$." },
+        { t: "Elle est forcée vraie.", pourquoi: "Ce serait le cas si $¬p$ et $q$ étaient tous deux vrais, ce qui est exclu." },
+        { t: "Elle reste indécidée.", pourquoi: "Un seul conjoint faux suffit à fausser la conjonction : la valeur de $q$ n'a aucune importance." },
+      ],
+    },
+    {
+      id: "u21",
+      niveau: 3,
+      notions: ["partielle"],
+      type: "vraifaux",
+      affirmation: "Sous la valuation partielle qui donne seulement $p$ = V, la formule $p ∧ q$ est forcée vraie.",
+      juste: false,
+      pourquoi: "Elle est vraie si $q$ est vrai, fausse si $q$ est faux : elle reste possible, mais n'est ni forcée vraie ni forcée fausse.",
+    },
+    {
+      id: "u22",
+      niveau: 3,
+      notions: ["satisfaction"],
+      type: "vraifaux",
+      affirmation: "$v ⊨ ¬φ$ si et seulement si $v ⊭ φ$.",
+      juste: true,
+      pourquoi: "C'est la clause de la négation : la valuation satisfait $¬φ$ exactement quand elle ne satisfait pas $φ$.",
+    },
+    {
+      id: "u23",
+      niveau: 3,
+      notions: ["une-ligne"],
+      type: "qcm",
+      question: "Pour montrer qu'une formule n'est pas une contradiction, que suffit-il de trouver ?",
+      options: [
+        { t: "Une valuation qui la rend vraie.", juste: true, pourquoi: "Une contradiction est fausse partout : une seule ligne vraie suffit à la réfuter." },
+        { t: "Une valuation qui la rend fausse.", pourquoi: "Cela montre qu'elle n'est pas une tautologie, pas qu'elle n'est pas une contradiction." },
+        { t: "Toutes les lignes de la table.", pourquoi: "Il faut toute la table pour établir une contradiction, non pour la réfuter." },
+      ],
+    },
+    {
+      id: "u24",
+      niveau: 3,
+      notions: ["une-ligne", "modele"],
+      type: "vraifaux",
+      affirmation: "Pour établir qu'un ensemble de formules est satisfiable, une seule ligne de la table suffit.",
+      juste: true,
+      pourquoi: "Satisfiable veut dire qu'il existe une valuation qui rend toutes les formules vraies : il suffit d'en exhiber une.",
+    },
+    {
+      id: "u25",
+      niveau: 3,
+      notions: ["classement"],
+      type: "qcm",
+      question: "Dans le classement des cas en exemple, contre-exemple et hors-sujet pour « si n est divisible par 4, alors n est pair », que devient la dernière colonne dans la vraie table de vérité de l'implication ?",
+      options: [
+        { t: "V pour un exemple et pour un hors-sujet, F pour un contre-exemple.", juste: true, pourquoi: "L'implication n'est fausse que quand la condition est vraie et la conclusion fausse, c'est-à-dire pour un contre-exemple." },
+        { t: "V pour un exemple seulement, F pour les deux autres.", pourquoi: "Un hors-sujet (condition fausse) rend l'implication vraie." },
+        { t: "V pour un contre-exemple, F pour un exemple.", pourquoi: "C'est l'inverse : un contre-exemple rend l'implication fausse." },
+      ],
+    },
+    {
+      id: "u26",
+      niveau: 3,
+      notions: ["evaluation", "calcul"],
+      type: "nombre",
+      question: "En traitant ensemble tous les nœuds d'un même niveau de l'arbre, en combien d'étapes au plus calcule-t-on $((p ∧ q) ∨ ¬r) → s$ ?",
+      reponse: 3,
+      pourquoi: "La formule a pour hauteur 3 ($→$ au-dessus de $∨$, au-dessus de $p ∧ q$) : p ∧ q et ¬r à l'étape 1, la disjonction à l'étape 2, l'implication à l'étape 3.",
+    },
+    {
       id: "t14",
       niveau: 4,
       notions: ["table-complete", "lecture", "fonction-verite"],
@@ -848,6 +1374,90 @@ export const tables: Chapitre = {
       pourquoi: "$p ∨ q$ (fausse seulement en F, F), $p → q$ (fausse seulement en V, F) et $p ↑ q$ (fausse seulement en V, V). $p ∧ q$ et $p ↓ q$ n'ont qu'un V ; $p ↔ q$ et $p ⊕ q$ ont deux V et deux F.",
     },
     {
+      id: "u27",
+      niveau: 4,
+      notions: ["extension", "evaluation"],
+      type: "qcm",
+      plusieurs: true,
+      question: "On calcule récursivement la valeur de F pour une valuation v, en 0/1. Lesquelles de ces définitions de la valeur d'une implication G → H sont correctes ?",
+      options: [
+        { t: "max(1 − valeur(G), valeur(H))", juste: true, pourquoi: "L'implication vaut 1 quand l'antécédent vaut 0 ou que le conséquent vaut 1 : c'est le maximum de ¬G et de H." },
+        { t: "Si valeur(G) = 0, retourner 1 sans regarder H ; sinon, retourner valeur(H).", juste: true, pourquoi: "C'est la même fonction, calculée paresseusement : si l'antécédent est faux, l'implication est vraie, et H n'a pas besoin d'être évaluée." },
+        { t: "min(1 − valeur(G), valeur(H))", pourquoi: "Ce serait la valeur de $¬G ∧ H$, non de $G → H$." },
+        { t: "(valeur(G) + valeur(H)) modulo 2", pourquoi: "C'est la valeur de $G ⊕ H$, le ou exclusif." },
+      ],
+    },
+    {
+      id: "u28",
+      niveau: 4,
+      notions: ["partielle"],
+      type: "vraifaux",
+      affirmation: "Si une formule est forcée vraie sous une valuation partielle, alors elle reste possible sous cette valuation.",
+      juste: true,
+      pourquoi: "Forcée vraie veut dire vraie dans toutes les extensions ; or il existe au moins une extension, qui la satisfait donc. Il y a toujours au moins une extension d'une valuation partielle.",
+    },
+    {
+      id: "u29",
+      niveau: 4,
+      notions: ["partielle"],
+      type: "vraifaux",
+      affirmation: "Si une formule reste possible sous une valuation partielle, alors elle y est forcée vraie.",
+      juste: false,
+      pourquoi: "Possible signifie vraie dans au moins une extension, forcée vraie dans toutes. Sous {p ↦ V}, $p ∧ q$ est possible (prendre $q$ vrai) sans être forcée.",
+    },
+    {
+      id: "u30",
+      niveau: 4,
+      notions: ["ensembliste"],
+      type: "nombre",
+      question: "Sur les trois variables $p$, $q$, $r$, Mod(φ) a 5 éléments et Mod(ψ) en a 6. Quel est le nombre minimal d'éléments de Mod(φ ∧ ψ) ?",
+      reponse: 3,
+      pourquoi: "Mod(φ ∧ ψ) est l'intersection de Mod(φ) et de Mod(ψ), deux parties d'un ensemble à 8 valuations : elles ont au moins 5 + 6 − 8 = 3 éléments communs (et 3 est atteint).",
+    },
+    {
+      id: "u31",
+      niveau: 4,
+      notions: ["satisfaction"],
+      type: "vraifaux",
+      affirmation: "Le signe $⊨$ de « $v ⊨ φ$ » est un connecteur du langage, qu'on peut insérer dans une formule.",
+      juste: false,
+      pourquoi: "C'est une relation entre une valuation et une formule, écrite dans le métalangage : « $v ⊨ φ$ » est une phrase, vraie ou fausse, non une formule du langage.",
+    },
+    {
+      id: "u32",
+      niveau: 4,
+      notions: ["une-ligne", "abregee"],
+      type: "validite",
+      premisses: ["p ∨ q", "¬(q ∧ r)"],
+      conclusion: "p ∨ ¬r",
+      indice: "Cherche une ligne où la conclusion est fausse : que deviennent alors les prémisses ?",
+    },
+    {
+      id: "u33",
+      niveau: 4,
+      notions: ["reduction"],
+      type: "statut",
+      formule: "(p → (q ∨ r)) → ((p → q) ∨ (p → r))",
+    },
+    {
+      id: "u34",
+      niveau: 4,
+      notions: ["reduction", "ensembliste"],
+      type: "equivalence",
+      a: "p → q",
+      b: "(p ∧ (⊤ → q)) ∨ (¬p ∧ (⊥ → q))",
+      explication: "C'est l'analyse par cas sur $p$ : $(⊤ → q)$ est $q$ et $(⊥ → q)$ est $⊤$, la formule de droite se réduit à $(p ∧ q) ∨ ¬p$, équivalente à $p → q$.",
+    },
+    {
+      id: "u35",
+      niveau: 4,
+      notions: ["explosion"],
+      type: "vraifaux",
+      affirmation: "Une table de vérité finie permet de justifier que, pour tout entier n, « n pair » entraîne « n² − 1 impair ».",
+      juste: false,
+      pourquoi: "Propositionnellement, ce sont trois lettres indépendantes et la table ne voit pas l'arithmétique ; pour tenir compte de n, il faudrait une ligne par entier, donc une table infinie. Seule une démonstration établit l'énoncé pour tout n.",
+    },
+    {
       id: "t33",
       niveau: 5,
       notions: ["abregee", "modele"],
@@ -873,6 +1483,27 @@ export const tables: Chapitre = {
       question: "Combien de valuations de $p$, $q$, $r$ rendent fausse la formule $(p → q) ∨ (q → r) → (p ∧ r)$ ?",
       reponse: 6,
       pourquoi: "La formule se lit $((p → q) ∨ (q → r)) → (p ∧ r)$. Or $(p → q) ∨ (q → r)$ est toujours vraie : si $q$ est V, $p → q$ l'est ; si $q$ est F, $q → r$ l'est. La formule équivaut donc à $p ∧ r$, vraie pour $p$ = V et $r$ = V (2 valuations, $q$ étant libre) et fausse sur les 8 − 2 = 6 autres.",
+    },
+    {
+      id: "u36",
+      niveau: 5,
+      notions: ["une-ligne", "abregee", "modele"],
+      type: "validite",
+      premisses: ["p ∧ (q → r)", "(r → q) → p"],
+      conclusion: "p ∧ (q ↔ r)",
+      indice: "La conclusion est fausse si $p$ est faux ou si $q$ et $r$ diffèrent : essaie les deux cas.",
+    },
+    {
+      id: "u37",
+      niveau: 5,
+      notions: ["reduction", "ensembliste"],
+      type: "qcm",
+      question: "Pour φ = $p → q$, on forme (*p* ∧ φ[⊤/p]) ∨ (¬*p* ∧ φ[⊥/p]), où φ[⊤/p] remplace *p* par ⊤. À quelle formule simple cette expression est-elle équivalente ?",
+      options: [
+        { t: "$p → q$", juste: true, pourquoi: "φ[⊤/p] est ⊤ → q, équivalente à q ; φ[⊥/p] est ⊥ → q, équivalente à ⊤. On obtient (p ∧ q) ∨ ¬p, c'est-à-dire φ elle-même : l'analyse par cas redonne la formule de départ." },
+        { t: "$q$", pourquoi: "On n'obtiendrait que la première branche : il manque le cas où $p$ est faux, qui rend la formule vraie." },
+        { t: "$p ∧ q$", pourquoi: "On oublierait le cas $¬p ∧ ⊤$, c'est-à-dire $¬p$." },
+      ],
     },
   ],
 };

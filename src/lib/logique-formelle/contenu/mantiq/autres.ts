@@ -16,6 +16,7 @@ export const autres: Chapitre = {
     { id: "murakkab", nom: "Le syllogisme composé (murakkab)" },
     { id: "mawsul-mafsul", nom: "Conclusions enchaînées (mawṣūl) et séparées (mafṣūl)" },
     { id: "hadhf", nom: "L'ellipse (ḥadhf) et l'enthymème" },
+    { id: "faux-khalf", nom: "Les faux khalf : conditionnelles à antécédent impossible, négation de l'antécédent" },
   ],
   sections: [
     {
@@ -56,6 +57,11 @@ export const autres: Chapitre = {
           b: "piege",
           titre: "la complétude est rarement atteinte",
           t: "Dans les sciences naturelles, on n'a presque jamais **tous** les cas. Un exemple classique : « tous les cygnes que j'ai vus sont blancs ; donc tout cygne est blanc » a longtemps paru solide, jusqu'à la découverte des cygnes noirs d'Australie. Quand tu lis qu'une induction est complète, vérifie que la liste est fermée.",
+        },
+        {
+          b: "ex",
+          titre: "l'exemple des manuels : la mastication",
+          t: "On observe que l'homme, le cheval, le chameau, l'âne, l'oiseau et le fauve remuent la mâchoire inférieure en mâchant, et l'on pose que tout animal le fait. L'induction est incomplète : un animal non examiné peut démentir la règle, et la tradition cite le crocodile, qui remuerait la mâchoire supérieure. Un seul cas contraire ruine la généralisation, qui n'est que probable (ẓann ghālib), non certaine. (Le fait zoologique est rapporté par la tradition ; il n'est pas à tenir pour acquis.)",
         },
         {
           b: "p",
@@ -106,6 +112,16 @@ export const autres: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "variante : le nabīdh",
+          t: "Le vin (khamr) est interdit parce qu'il enivre ; le nabīdh (boisson fermentée de dattes ou de raisins) enivre aussi ; il est donc interdit comme le vin. L'aṣl est le vin, le farʿ le nabīdh, la ʿilla l'ivresse, le ḥukm l'interdiction.",
+        },
+        {
+          b: "ex",
+          titre: "un exemple de kalām : le monde et la maison",
+          t: "« Le monde est composé ; donc il est originé (ḥādith, précédé du non-être), comme une maison est composée et originée. » L'aṣl est la maison, déjà jugée originée ; le farʿ est le monde ; la ʿilla est la composition (tarkīb) ; le ḥukm est l'être originé. Tout dépend de la preuve que c'est bien la composition, et non une autre qualité commune, qui est la cause : voir le sabr wa taqsīm ci-dessous.",
+        },
+        {
           b: "p",
           t: "Si l'on **explicite** le raisonnement, on voit apparaître un syllogisme. La règle « tout ce qui a la ʿilla a le ḥukm » est posée ; le farʿ est montré comme ayant la ʿilla ; la conclusion suit. La difficulté du tamthīl est justement dans la majeure, qui demande la preuve que **cette** qualité commune est bien la cause.",
         },
@@ -133,6 +149,25 @@ export const autres: Chapitre = {
             { titre: "Dawarān (دوران), « tourner avec »", t: "Appelé aussi ṭard wa ʿaks. On constate que le ḥukm est **présent** quand la qualité est présente (ṭard), et **absent** quand elle est absente (ʿaks). Exemple : le jus de raisin devient interdit quand il fermente et enivre ; il redevient licite quand il tourne en vinaigre et n'enivre plus." },
             { titre: "Sabr wa taqsīm (سبر وتقسيم), « sondage et division »", t: "On **énumère** toutes les qualités possibles de l'aṣl, puis on **écarte** une à une celles qui ne peuvent pas être la cause. Celle qui reste est la ʿilla. L'argument vaut ce que vaut la liste : si on en oublie une, la conclusion s'écroule." },
           ],
+        },
+        {
+          b: "ex",
+          titre: "sabr wa taqsīm : pourquoi le vin est-il interdit ?",
+          t: "Deux causes sont possibles : il enivre, ou il est liquide. On écarte « liquide » : l'eau est liquide et pourtant licite. Reste « enivre », qui est donc la cause. Le raisonnement n'est sûr que si la liste initiale est complète. Les manuels du *Tahdhīb* nomment aussi tardīd cette énumération suivie d'élimination.",
+        },
+        {
+          b: "ex",
+          titre: "sabr wa taqsīm : la composition de la maison",
+          t: [
+            "Pour établir que la composition est la cause pour laquelle la maison est originée, on dresse la liste de ses qualités qui pourraient la causer : être possible, exister, être substance, être corps, être composée.",
+            "Puis on élimine, du point de vue des philosophes. Si « être possible » suffisait, tout possible serait originé, or certains possibles (les êtres abstraits, les corps célestes) sont tenus pour éternels. Si « exister » suffisait, tout ce qui existe serait originé, y compris l'Être nécessaire. De même pour « substance » et « corps ». Il reste la composition : le monde est composé, donc il est originé.",
+            "Le raisonnement vaut ce que vaut l'énumération, ce que rappelle la remarque précédente sur la liste complète.",
+          ],
+        },
+        {
+          b: "histoire",
+          titre: "un désaccord d'école sur les exceptions",
+          t: "Ce qui échappe à l'être-originé fait l'objet d'un désaccord. Les philosophes (falāsifa) reconnaissent trois exceptions : l'Être nécessaire, les réalités abstraites (les intellects séparés) et les corps célestes. Les théologiens (mutakallimūn) n'en admettent qu'une : Dieu seul est éternel. Ce désaccord pèse sur la valeur de l'argument, puisque la liste des exceptions fixe la liste des causes qu'on peut écarter. (Les intitulés exacts des trois exceptions sont à contrôler sur le texte arabe.)",
         },
         {
           b: "p",
@@ -180,7 +215,7 @@ export const autres: Chapitre = {
         },
         {
           b: "p",
-          t: "Il se compose de **deux syllogismes**. Le premier est iqtirānī : on joint à la contradictoire une prémisse reconnue, et l'on en tire une conséquence absurde. Le second est un istithnāʾī : on pose que cette conséquence est fausse (« mais elle est fausse »), et l'on nie donc ce qui l'a produite, c'est-à-dire la contradictoire.",
+          t: "Il se compose de **deux syllogismes**. Le premier est iqtirānī (conditionnel) et réunit deux conditionnelles : « si le cas n'était pas affirmé, sa contradictoire le serait ; chaque fois que sa contradictoire est affirmée, l'impossible est affirmé » ; il conclut : « si le cas n'est pas affirmé, l'impossible est affirmé ». Le second est un istithnāʾī : sa majeure est cette conclusion ; on pose que l'impossible n'est pas affirmé (« mais il est faux »), et l'on nie donc ce qui l'a produit : il est faux que le cas ne soit pas affirmé, donc le cas est affirmé.",
         },
         {
           b: "ex",
@@ -189,6 +224,14 @@ export const autres: Chapitre = {
             "On veut prouver « Aucun oiseau n'est quadrupède ». Supposons le contraire : « Quelque oiseau est quadrupède ».",
             "Premier temps (iqtirānī). Avec la prémisse reconnue « Aucun quadrupède n'a de plumes », on obtient « Quelque oiseau n'a pas de plumes ». Or on sait que « Tout oiseau a des plumes » : c'est absurde.",
             "Second temps (istithnāʾī). Si l'hypothèse était vraie, une chose absurde serait vraie ; mais elle est fausse ; donc l'hypothèse est fausse, et « Aucun oiseau n'est quadrupède » est vrai.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "le khalf sur une catégorique : « tout homme est animal »",
+          t: [
+            "On suppose vraie la contradictoire : « quelque homme n'est pas animal ». On y joint une proposition tenue pour acquise : « tout homme est sensible ». La troisième figure (mode Bocardo) donne : « quelque sensible n'est pas animal ».",
+            "Or on tient pour acquis que tout sensible est animal : contradiction. L'hypothèse est donc impossible, et « tout homme est animal » est vrai. (Le passage du *Mirqāt* est mutilé ; l'exemple a été reconstitué avec un mode valide.)",
           ],
         },
         {
@@ -210,6 +253,37 @@ export const autres: Chapitre = {
           t: "La seconde forme appelle une remarque. Elle suppose que l'on peut passer de « la négation de p est contradictoire » à « p ». Toute la logique classique l'accepte. Les logiques dites intuitionnistes n'acceptent que la première forme, qui nie p. Les manuels arabes ne posent pas cette distinction : ils raisonnent dans le cadre classique, où les deux se valent.",
         },
         {
+          b: "rem",
+          titre: "d'où vient la dernière étape ?",
+          t: "Le *Mirqāt* la justifie ainsi. Si l'impossible n'est pas affirmé, l'antécédent de la conditionnelle « si le cas n'est pas affirmé, l'impossible est affirmé » ne l'est pas non plus : le cas n'est donc pas « non affirmé ». Refuser en outre d'affirmer le cas, ce serait écarter à la fois le cas et sa contradictoire. On y voit le recours à deux lois : la non-contradiction (les deux ne sont pas vrais ensemble) et le tiers exclu (l'un des deux l'est).",
+        },
+        {
+          b: "h",
+          t: "Deux faux khalf discutés par le Mirqāt",
+        },
+        {
+          b: "p",
+          t: "Le *Mirqāt* examine deux arguments qui ressemblent à un khalf et qu'il faut apprendre à juger. Le texte nous est parvenu dans une traduction dégradée : on n'en suit ici que le fil.",
+        },
+        {
+          b: "ex",
+          titre: "« Zayd est debout »",
+          t: [
+            "Supposons qu'aucune proposition ne soit vraie. Alors « Zayd est debout » n'est pas vraie. Or chaque fois que « Zayd est debout » n'est pas vraie, « Zayd n'est pas debout » l'est. Donc, si aucune proposition n'est vraie, « Zayd n'est pas debout » est vraie : une proposition vraie, contre l'hypothèse.",
+            "Réponse rapportée : on ne peut accepter la mineure telle quelle. Ses conditionnelles reposent sur une supposition impossible, que rien ne soit vrai alors que « l'Être nécessaire existe » est nécessairement vrai, tandis que la majeure porte sur des suppositions réelles ; le terme mineur n'entre donc pas sous le majeur (échec de la subsomption). Si l'on étendait les suppositions de la majeure aux impossibles, on refuserait l'universelle : d'une absurdité peut suivre une autre absurdité.",
+            "En logique classique, la dérivation est valide, comme toute dérivation faite à partir d'une hypothèse contradictoire : la réserve du *Mirqāt* porte sur la valeur des conditionnelles dont l'antécédent est impossible.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "le procédé qui prouverait n'importe quoi",
+          t: [
+            "Pour une thèse $p$ quelconque : (1) si $p$ n'était pas établi, sa contradictoire le serait ; (2) chaque fois que sa contradictoire est établie, quelque chose est établi ; (3) donc, si $p$ n'est pas établi, quelque chose est établi ; (4) par contraposition, si rien n'est établi, $p$ est établi ; (5) or « rien n'est établi » est impossible ; donc $p$ est établi.",
+            "Le procédé prouverait aussi bien la thèse contraire : c'est un sophisme. Le dernier pas est une négation de l'antécédent : de « si $A$ alors $p$ » et de « non $A$ », on ne tire pas $p$. Et la conditionnelle (3) est vraie de toute thèse, puisque son conséquent est vrai de toute façon.",
+            "Le *Mirqāt* répond autrement : la contraposée est mal formée, car le conséquent de (3) est plus général que son antécédent ; la bonne contraposée garde les quantificateurs (« chaque fois que telle chose précise n'est pas établie, $p$ est établi »), et le répondant observe que, lue ainsi, la majeure est absurde : or d'une absurdité on peut tirer le contraire d'une absurdité, donc il n'y a pas de vrai khalf. Pour les règles de la contraposition d'une conditionnelle quantifiée, voir le chapitre « Les conversions ».",
+          ],
+        },
+        {
           b: "retenir",
           t: [
             "Qiyās al-khalf : on réfute la contradictoire pour établir la proposition.",
@@ -229,13 +303,13 @@ export const autres: Chapitre = {
         },
         {
           b: "p",
-          t: "Les manuels distinguent deux manières de l'écrire, selon que l'on **énonce** ou non les conclusions intermédiaires. Le Sullam dit seulement que le syllogisme composé se présente à conclusions « reliées » ou « séparées », avec le même résultat. L'équivalence entre le premier nom et le sorite est la lecture courante, mais l'attribution des deux noms n'est pas uniforme d'un manuel à l'autre : vérifie-la dans le texte que tu lis.",
+          t: "Les manuels distinguent deux manières de l'écrire, selon que l'on **énonce** ou non les conclusions intermédiaires. Le Sullam (vers 110) dit que le syllogisme composé se présente à conclusions « reliées » ou « séparées », avec le même résultat. Les commentaires qu'a suivis la traduction de Luciani (d'après al-Bannānī) donnent les noms ainsi : **reliées** quand la conclusion de chaque syllogisme est énoncée puis reprise comme prémisse du suivant ; **séparées** quand on enchaîne les prémisses sans énoncer les conclusions intermédiaires. Une variante, attribuée à Ibn Yaʿqūb, ne mentionne la conclusion qu'une fois, juste avant de s'en servir.",
         },
         {
           b: "cartes",
           items: [
-            { titre: "Mawṣūl al-natāʾij (موصول النتائج), « aux conclusions reliées »", t: "Les prémisses s'enchaînent **sans que les conclusions intermédiaires soient énoncées** : « Le dauphin est un mammifère ; le mammifère est un vertébré ; le vertébré est un animal ; donc le dauphin est un animal ». Selon la lecture courante, cela correspond au **sorite** de la logique d'Aristote." },
-            { titre: "Mafṣūl al-natāʾij (مفصول النتائج), « aux conclusions séparées »", t: "On énonce **chaque conclusion** avant de s'en servir. Première étape : « Le dauphin est un mammifère ; le mammifère est un vertébré ; donc le dauphin est un vertébré. » Deuxième étape, qui reprend cette conclusion : « Le dauphin est un vertébré ; le vertébré est un animal ; donc le dauphin est un animal »." },
+            { titre: "Mawṣūl al-natāʾij (موصول النتائج), « aux conclusions reliées »", t: "On énonce **chaque conclusion** avant de s'en servir. Première étape : « Le dauphin est un mammifère ; le mammifère est un vertébré ; donc le dauphin est un vertébré. » Deuxième étape, qui reprend cette conclusion : « Le dauphin est un vertébré ; le vertébré est un animal ; donc le dauphin est un animal »." },
+            { titre: "Mafṣūl al-natāʾij (مفصول النتائج), « aux conclusions séparées »", t: "Les prémisses s'enchaînent **sans que les conclusions intermédiaires soient énoncées** : « Le dauphin est un mammifère ; le mammifère est un vertébré ; le vertébré est un animal ; donc le dauphin est un animal ». Cela correspond au **sorite** de la logique d'Aristote." },
           ],
         },
         {
@@ -292,7 +366,7 @@ export const autres: Chapitre = {
         {
           b: "retenir",
           t: [
-            "Murakkab : plusieurs syllogismes enchaînés ; mawṣūl (conclusions tues, comme dans le sorite) ou mafṣūl (conclusions dites).",
+            "Murakkab : plusieurs syllogismes enchaînés ; mawṣūl (conclusions dites, puis reprises) ou mafṣūl (conclusions tues, comme dans le sorite).",
             "Chaque maillon doit être valide.",
             "Ḥadhf : on rétablit la prémisse manquante avant de juger.",
           ],
@@ -435,13 +509,37 @@ export const autres: Chapitre = {
       consigne: "Deuxième étape d'un syllogisme composé : la mineure est la conclusion de l'étape précédente.",
     },
     {
+      id: "a28",
+      niveau: 2,
+      notions: ["istiqra", "tamm-naqis"],
+      type: "qcm",
+      question: "On observe que l'homme, le cheval, le chameau et le fauve remuent la mâchoire inférieure en mâchant, et l'on conclut que tout animal le fait. Cette induction est :",
+      options: [
+        { t: "Incomplète : un animal non examiné peut la démentir", juste: true, pourquoi: "La tradition cite le crocodile ; la règle n'est que probable (ẓann ghālib)." },
+        { t: "Complète, car elle cite plusieurs espèces", pourquoi: "Une induction n'est complète que si toutes les parties sont passées en revue." },
+        { t: "Un tamthīl", pourquoi: "On ne transfère pas un jugement d'un cas à un autre : on généralise à partir de plusieurs." },
+      ],
+    },
+    {
+      id: "a30",
+      niveau: 2,
+      notions: ["tamthil", "arkan"],
+      type: "qcm",
+      question: "« Le monde est composé, donc originé, comme une maison est composée et originée. » Quelle est la ʿilla ?",
+      options: [
+        { t: "La composition (tarkīb)", juste: true, pourquoi: "C'est la qualité commune qui justifie le jugement." },
+        { t: "La maison", pourquoi: "C'est l'aṣl, le cas déjà jugé." },
+        { t: "L'être originé", pourquoi: "C'est le ḥukm, transféré de l'aṣl au farʿ." },
+      ],
+    },
+    {
       id: "a11",
       niveau: 3,
       notions: ["mawsul-mafsul", "murakkab"],
       type: "qcm",
-      question: "Selon la lecture courante des manuels, quelle différence entre mawṣūl al-natāʾij et mafṣūl al-natāʾij ?",
+      question: "Selon les commentaires du Sullam suivis par Luciani, quelle différence entre mawṣūl al-natāʾij et mafṣūl al-natāʾij ?",
       options: [
-        { t: "Dans le premier on omet les conclusions intermédiaires (les prémisses s'enchaînent), dans le second on les énonce une à une.", juste: true, pourquoi: "Dans le mawṣūl, les prémisses sont reliées sans interruption, comme dans le sorite ; dans le mafṣūl, chaque conclusion est séparée et énoncée avant de servir de prémisse." },
+        { t: "Dans le premier on énonce chaque conclusion intermédiaire avant de la reprendre, dans le second on enchaîne les prémisses sans les énoncer.", juste: true, pourquoi: "Dans le mawṣūl, la conclusion de chaque étape est dite et sert de prémisse à la suivante ; dans le mafṣūl, les prémisses s'enchaînent sans que les conclusions soient énoncées, comme dans le sorite (Sullam, vers 110, d'après la traduction de Luciani et al-Bannānī)." },
         { t: "Le premier est valide, le second ne l'est pas.", pourquoi: "Les deux sont valides si chaque maillon l'est." },
         { t: "Le premier ne contient que des conditionnelles.", pourquoi: "Les deux types peuvent contenir des catégoriques." },
         { t: "Le second est une induction.", pourquoi: "Il reste un syllogisme composé." },
@@ -525,6 +623,72 @@ export const autres: Chapitre = {
       ],
     },
     {
+      id: "a29",
+      niveau: 3,
+      notions: ["istiqra"],
+      type: "vraifaux",
+      affirmation: "Un seul cas contraire suffit à ruiner une induction incomplète qui concluait à une règle universelle.",
+      juste: true,
+      pourquoi: "L'universelle est démentie par un contre-exemple, d'où le caractère seulement probable de ces inductions.",
+    },
+    {
+      id: "a31",
+      niveau: 3,
+      notions: ["tamthil", "arkan"],
+      type: "qcm",
+      question: "« Le vin est interdit parce qu'il enivre ; le nabīdh enivre aussi ; il est donc interdit. » Le nabīdh est :",
+      options: [
+        { t: "Le farʿ", juste: true, pourquoi: "C'est le cas nouveau auquel on transfère le jugement." },
+        { t: "L'aṣl", pourquoi: "L'aṣl est le vin, déjà jugé." },
+        { t: "La ʿilla", pourquoi: "La ʿilla est l'ivresse." },
+      ],
+    },
+    {
+      id: "a32",
+      niveau: 3,
+      notions: ["illa"],
+      type: "qcm",
+      question: "Pour établir la cause de l'interdiction du vin, on écarte « il est liquide ». Pourquoi ?",
+      options: [
+        { t: "Parce que l'eau est liquide et pourtant licite", juste: true, pourquoi: "Une qualité qu'on trouve sans le jugement ne peut être la cause." },
+        { t: "Parce que le vin n'est pas liquide", pourquoi: "Le vin est liquide ; mais cela ne suffit pas." },
+        { t: "Parce que toute boisson enivre", pourquoi: "Ce serait faux de l'eau." },
+      ],
+    },
+    {
+      id: "a36",
+      niveau: 3,
+      notions: ["khalf"],
+      type: "qcm",
+      question: "Selon le Mirqāt, comment s'écrit le premier syllogisme du khalf ?",
+      options: [
+        { t: "Un iqtirānī de deux conditionnelles : si le cas n'est pas affirmé, sa contradictoire l'est ; si elle l'est, l'impossible l'est", juste: true, pourquoi: "Il conclut : si le cas n'est pas affirmé, l'impossible est affirmé." },
+        { t: "Un istithnāʾī qui nie le conséquent", pourquoi: "C'est le second syllogisme." },
+        { t: "Une induction complète", pourquoi: "Il n'y a pas de dénombrement." },
+      ],
+    },
+    {
+      id: "a37",
+      niveau: 3,
+      notions: ["khalf"],
+      type: "vraifaux",
+      affirmation: "La dernière étape du khalf se justifie par le fait qu'on ne peut écarter à la fois le cas et sa contradictoire.",
+      juste: true,
+      pourquoi: "Au moins l'un des deux est vrai (tiers exclu), et ils ne sont pas vrais ensemble (non-contradiction).",
+    },
+    {
+      id: "a42",
+      niveau: 3,
+      notions: ["mawsul-mafsul"],
+      type: "qcm",
+      question: "« Tout homme est animal ; tout animal est sensible ; donc tout homme est sensible ; or tout sensible croît ; donc tout homme croît. » Selon le Sullam (Luciani), c'est un syllogisme composé :",
+      options: [
+        { t: "À conclusions liées (mawṣūl)", juste: true, pourquoi: "La conclusion de chaque étape est énoncée puis reprise comme prémisse." },
+        { t: "À conclusions séparées (mafṣūl)", pourquoi: "Dans le mafṣūl, on enchaîne les prémisses sans énoncer les conclusions." },
+        { t: "Un sorite hypothétique", pourquoi: "Les prémisses sont catégoriques." },
+      ],
+    },
+    {
       id: "a18",
       niveau: 4,
       notions: ["tamthil", "arkan"],
@@ -592,6 +756,69 @@ export const autres: Chapitre = {
       pourquoi: "Il devient valide si l'on rétablit la prémisse omise. Ce qu'il faut examiner, c'est si cette prémisse cachée est vraie.",
     },
     {
+      id: "a33",
+      niveau: 4,
+      notions: ["illa"],
+      type: "vraifaux",
+      affirmation: "Dans le sabr wa taqsīm, la conclusion reste sûre même si la liste initiale des causes possibles est incomplète.",
+      juste: false,
+      pourquoi: "L'argument vaut ce que vaut la liste : une cause oubliée peut être la vraie.",
+    },
+    {
+      id: "a34",
+      niveau: 4,
+      notions: ["illa"],
+      type: "qcm",
+      question: "Pourquoi écarte-t-on « exister » comme cause de l'être-originé de la maison ?",
+      options: [
+        { t: "Si exister suffisait, tout ce qui existe serait originé, y compris l'Être nécessaire", juste: true, pourquoi: "Or l'Être nécessaire n'est pas précédé du non-être." },
+        { t: "Parce que la maison n'existe pas", pourquoi: "Elle existe : on cherche pourquoi elle est originée." },
+        { t: "Parce que l'existence n'est pas une qualité", pourquoi: "La question est celle de l'extension, non du statut de l'existence." },
+      ],
+    },
+    {
+      id: "a35",
+      niveau: 4,
+      notions: ["illa"],
+      type: "vraifaux",
+      affirmation: "Philosophes et théologiens s'accordent sur ce qui échappe à l'être-originé.",
+      juste: false,
+      pourquoi: "Les philosophes reconnaissent trois exceptions (l'Être nécessaire, les êtres abstraits, les corps célestes), les théologiens une seule : Dieu.",
+    },
+    {
+      id: "a38",
+      niveau: 4,
+      notions: ["khalf"],
+      type: "qcm",
+      question: "Pour prouver « tout homme est animal », on suppose « quelque homme n'est pas animal » et l'on admet « tout homme est sensible ». Quelle conclusion donne le mode Bocardo ?",
+      options: [
+        { t: "Quelque sensible n'est pas animal", juste: true, pourquoi: "Quelque M n'est pas P, tout M est S : quelque S n'est pas P. Elle contredit « tout sensible est animal »." },
+        { t: "Aucun sensible n'est animal", pourquoi: "Une universelle négative ne suit pas d'une prémisse particulière." },
+        { t: "Quelque animal n'est pas sensible", pourquoi: "Une particulière négative ne se convertit pas." },
+      ],
+    },
+    {
+      id: "a39",
+      niveau: 4,
+      notions: ["faux-khalf"],
+      type: "vraifaux",
+      affirmation: "De « si rien n'est établi, p est établi » et de « il est impossible que rien ne soit établi », on peut conclure que p est établi.",
+      juste: false,
+      pourquoi: "C'est une négation de l'antécédent : de « si A alors p » et « non A », on ne tire pas p.",
+    },
+    {
+      id: "a41",
+      niveau: 4,
+      notions: ["faux-khalf"],
+      type: "qcm",
+      question: "Dans l'argument du « Zayd est debout », sur quoi porte la réserve du Mirqāt ?",
+      options: [
+        { t: "Sur des conditionnelles qui reposent sur une supposition impossible (que rien ne soit vrai)", juste: true, pourquoi: "La majeure porte sur des suppositions réelles : la subsomption échoue." },
+        { t: "Sur la forme grammaticale de « Zayd est debout »", pourquoi: "La grammaire n'est pas en cause." },
+        { t: "Sur le fait que Zayd n'existe pas", pourquoi: "L'existence de Zayd n'est pas en jeu." },
+      ],
+    },
+    {
       id: "a23b",
       niveau: 5,
       notions: ["istiqra", "tamm-naqis"],
@@ -637,6 +864,18 @@ export const autres: Chapitre = {
       phrase: "S'il a plu, le sol est mouillé ; s'il est mouillé, le jardin est glissant ; donc s'il a plu, le jardin est glissant.",
       dictionnaire: { p: "il a plu", q: "le sol est mouillé", r: "le jardin est glissant" },
       attendue: "((p → q) ∧ (q → r)) → (p → r)",
+    },
+    {
+      id: "a40",
+      niveau: 5,
+      notions: ["faux-khalf"],
+      type: "qcm",
+      question: "Pourquoi « si p n'est pas établi, quelque chose est établi » ne prouve-t-il rien pour p ?",
+      options: [
+        { t: "Son conséquent est vrai quelle que soit la thèse p", juste: true, pourquoi: "La conditionnelle est vraie de toute thèse, y compris de la contraire." },
+        { t: "Parce qu'elle est fausse", pourquoi: "Elle est vraie, mais de façon triviale." },
+        { t: "Parce qu'elle n'est pas contraposable", pourquoi: "La contraposée existe ; le défaut est le dernier pas." },
+      ],
     },
   ],
 };

@@ -17,6 +17,13 @@ export const libresLiees: Chapitre = {
     { id: "capture", nom: "Capture de variable" },
     { id: "pieges", nom: "Pièges : variable libre et liée à la fois, ombre, quantificateur vide" },
     { id: "signes-definition", nom: "Les signes ↦, := et ≝, et ≡_α" },
+    { id: "nature", nom: "Qu'est-ce qu'une variable (lettre, valeurs, métalangage)" },
+    { id: "parlante", nom: "Variable parlante, variable muette : de qui parle l'énoncé" },
+    { id: "mutificateur", nom: "Signes mutificateurs (∀, ∃, Σ, ∫, {x | …}, ↦)" },
+    { id: "synonymes", nom: "Expressions synonymes, ensembles en extension et en compréhension" },
+    { id: "ouverte", nom: "Propositions ouvertes : fonction propositionnelle, domaine de validité" },
+    { id: "implicite", nom: "Quantifications implicites, variable astreinte, trois sens de « implique »" },
+    { id: "cloture-exist", nom: "Clôture existentielle et satisfaisabilité" },
   ],
   sections: [
     {
@@ -46,6 +53,115 @@ export const libresLiees: Chapitre = {
             "Une **occurrence** d'une variable dans une formule est une des places où elle est écrite. Dans $Rxy ∧ ∀x Fx$, la variable $x$ a trois occurrences : celle de $Rxy$, celle qui suit le quantificateur ($∀x$), et celle de $Fx$. $y$ en a une.",
             "L'occurrence qui suit un quantificateur ($∀x$, $∃y$) est l'occurrence **liante** : elle annonce la variable que le quantificateur lie. Elle est toujours liée, par ce quantificateur lui-même. Dans les exercices de ce chapitre, on classe les occurrences qui apparaissent comme **arguments** des prédicats, c'est-à-dire dans les formules atomiques.",
           ],
+        },
+        { b: "h", t: "Qu'est-ce qu'une variable ?" },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Une variable ne « varie » pas", t: "La lettre $x$ n'est pas une quantité qui changerait au cours du temps : cette image, héritée de l'analyse, a longtemps obscurci la notion. Une variable tient la place d'un objet non précisé, que le contexte, une assignation ou un quantificateur fixera." },
+            { titre: "En syntaxe : une lettre", t: "Du point de vue de la syntaxe, une variable est une **lettre** soumise à des règles d'emploi : on peut la quantifier, la substituer, la renommer. On dit donc « la lettre $x$ **est** une variable », non « $x$ désigne une variable » : quand on transforme une formule, on manipule les lettres elles-mêmes." },
+            { titre: "En sémantique : des valeurs", t: "Du point de vue de la sémantique, la variable **prend ses valeurs** dans le domaine de la structure : libre, elle tient lieu d'un élément donné (celui que lui attribue l'assignation) ; liée, elle parcourt tous les éléments du domaine. C'est la lecture de la logique actuelle." },
+            { titre: "Pas seulement des nombres", t: "En mathématiques, on n'appelle souvent « variable » qu'une lettre qui représente un nombre. Mais dans un énoncé de géométrie, $A$ est un point quelconque ; dans « soit $f$ une fonction », $f$ est aussi une variable. Il faut distinguer le **nom** (la lettre) de l'**objet** qu'il désigne : « soient $a$ et $b$ deux réels » fait deux choses à la fois, choisir deux réels et leur donner les noms $a$ et $b$." },
+            { titre: "Pas une variable informatique", t: "En programmation, « n ← n + 1 » est une **affectation** : la case $n$ reçoit une nouvelle valeur. En mathématiques, « $n = n + 1$ » est une égalité fausse. Et une variable aléatoire est une fonction définie sur l'univers des issues, non une lettre dont la valeur changerait." },
+          ],
+        },
+        {
+          b: "histoire",
+          titre: "le mot « variable »",
+          t: "Aristote écrivait déjà des lettres dans ses syllogismes pour montrer qu'un raisonnement vaut quel que soit l'objet mis à leur place. Frege se méfie du mot « variable », à cause de l'idée de variation : il emploie des lettres dans le même but, et se refuse à définir ce qu'est une variable. Russell tente de le faire dans les *Principles of Mathematics* (1903). La logique moderne contourne la difficulté : une variable est une lettre du langage, et son rôle sémantique est fixé par l'assignation, une fonction des variables vers le domaine (chapitre « Structures et vérité »).",
+        },
+        {
+          b: "rem",
+          titre: "variables du langage objet, variables du métalangage",
+          t: [
+            "En logique propositionnelle, les lettres *p* et *q* d'une règle comme « de *p → q* et de *p*, on tire *q* » sont des variables du **métalangage** : elles parlent des phrases. Ici, $x$, $y$, $z$ sont des variables du **langage objet** : elles figurent dans les formules et parlent d'individus.",
+            "Elles n'y figurent jamais seules : « $Sx$ » (« _ est sphérique ») n'est pas une phrase, pas plus que le trou d'une phrase à compléter. On en fait une phrase de trois façons : mettre un nom à la place de la variable ($Sa$, avec $a$ pour la lune), mettre à sa place une description, ou la quantifier ($∀x Sx$, $∃x Sx$).",
+            "Dans un dictionnaire (« $S$ : $x$ est un marin »), la lettre $x$ n'est elle-même qu'un **trou nommé** : elle ne désigne aucun individu, et n'a pas à coïncider avec les variables des formules. $Sy$ se lit « $y$ est un marin », $Sa$ « $a$ est un marin ».",
+            "Retiens enfin la différence avec les constantes : un nom renvoie toujours au même individu, où qu'il soit ; une variable ne dénote rien toute seule, elle tient lieu d'un individu que l'assignation fixe ou que le quantificateur parcourt. Les constantes sont autonomes, les variables dépendantes.",
+          ],
+        },
+        { b: "h", t: "De qui parle l'énoncé ?" },
+        {
+          b: "def",
+          titre: "variable parlante, variable muette",
+          t: [
+            "Les mathématiciens disent **parlante** pour libre et **muette** pour liée. Une phrase **parle de** ses variables libres : « $x + 3 = 0$ » parle de $x$ ; « il existe $x$ tel que $x + 3 = 0$ » ne parle plus d'aucun $x$, mais des nombres et de l'existence d'une solution. Savoir si une variable est libre ou liée, c'est donc savoir de quoi l'énoncé parle.",
+            "Le langage qu'on emploie en mathématiques, avec ses lettres, son « pour tout » et son « il existe » écrits ou sous-entendus, est un langage **naïf** : il sert d'intermédiaire avant la logique formelle, qui en fixe les règles. Ce que la langue de tous les jours n'offre pas, ce sont justement les règles d'emploi des variables (portée, renommage, ouverture).",
+          ],
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "**Test du renommage.** Imagine qu'on change la lettre, ou sa valeur. Si le sens de la phrase dépend de la valeur choisie, la variable est libre (parlante) ; si tu peux la renommer sans rien changer et que la phrase a une valeur de vérité unique, elle est liée (muette).",
+            "**Test de l'élimination.** Une variable muette peut disparaître : *∫₀¹ x dx* = 1/2 se dit sans aucun $x$. Une variable parlante apporte une information sur un objet précis : « cos *x* = 1/2 » ne se redit pas sans mentionner *x*.",
+            "**Test de la dépendance.** Dans « $x + 1 = 3$ », changer $x$ change la valeur de vérité ; dans « $∃x(x + 1 = 3)$ », non. Attention, ce test n'est qu'une aide : la définition reste syntaxique (voir « Formules closes et formules ouvertes » pour « $x² + 3 ≥ 0$ », libre mais toujours vraie).",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "même lettre, deux statuts",
+          t: "Dans « $x > 0 ∧ ∃x x < 0$ », la lettre $x$ est libre dans le premier membre (la phrase parle d'un $x$ que l'on ne connaît pas), et liée dans le second (« il existe un nombre négatif », sans rien dire d'un $x$ précis).",
+        },
+        { b: "h", t: "Les signes qui rendent muet : les mutificateurs" },
+        {
+          b: "def",
+          titre: "signe mutificateur",
+          t: [
+            "Un **signe mutificateur** est un symbole qui lie une variable et la rend muette, c'est-à-dire sans importance par son nom. Les quantificateurs $∀x$ et $∃x$ en sont, mais pas les seuls.",
+            "Repérer le mutificateur est le moyen le plus sûr de savoir si une variable est liée : si aucun mutificateur ne la gouverne, elle est libre et l'énoncé parle d'un objet précis, mais non désigné. Ce statut se lit sur la **syntaxe**, sans qu'on ait besoin de connaître le sens.",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Quantificateurs", t: "$∀x$, $∃x$, et leurs versions en mots : « pour tout $x$ », « il existe $x$ », « quel que soit $x$ »." },
+            { titre: "Somme et produit", t: "Dans *Σₖ₌₁ⁿ k*, la lettre *k* est muette, *n* est parlante : on a *Σₖ k = Σⱼ j*, mais on ne peut pas renommer *n*." },
+            { titre: "Intégrale", t: "Dans *∫₀¹ t² dt*, *t* est muette : *∫₀¹ t² dt = ∫₀¹ u² du = 1/3*. La limite, *lim*, lie de même sa variable." },
+            { titre: "Ensemble en compréhension", t: "Dans *{x | x² = 4}*, *x* est muette : c'est le nom de l'ensemble des solutions, qui ne dépend pas de la lettre choisie." },
+            { titre: "Flèche d'application", t: "Dans *x ↦ f(x)* (ou *n ↦ n²*), la variable de départ est muette : *x ↦ x²* et *t ↦ t²* sont la même fonction." },
+            { titre: "Inconnue d'une équation", t: "« Pour l'équation *x² = 4*, *x* est l'inconnue » : l'inconnue est muette ; seuls les paramètres sont parlants. Il en va de même de l'indice d'une suite *(uₙ)ₙ∈ℕ*." },
+          ],
+        },
+        {
+          b: "ex",
+          titre: "des mutificateurs en action",
+          t: [
+            "Dans la définition de la limite, *∀ε>0 ∃N ∀n (n ≥ N ⇒ |uₙ − ℓ| < ε)*, les variables *ε*, *N* et *n* sont liées par les quantificateurs ; *ℓ* et la suite *(uₙ)* restent libres : la proposition parle de la suite et de *ℓ*. On peut changer le nom des variables liées ; on ne peut pas changer *ℓ* sans changer le sens.",
+            "Soit la formule *∀e (e > 0 → x² < e)* où *x* est un réel fixé. La variable *e* est muette, *x* est parlante : la formule exprime une propriété de *x*. Laquelle ? Que *x²* est plus petit que tout réel strictement positif, donc que *x² ≤ 0*, c'est-à-dire *x = 0*. Preuve par l'absurde : si *x ≠ 0*, on prend *e = x²/2 > 0*, et *x² < x²/2* est faux.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "pour un programmeur",
+          t: "Dans une fonction, l'indice d'une boucle (*for k in range…*) est une variable locale : on peut la renommer sans changer ce que la fonction calcule, et elle n'existe plus après la boucle. C'est exactement une variable liée. Les paramètres d'entrée de la fonction jouent le rôle de variables libres : leur valeur vient du contexte.",
+        },
+        {
+          b: "piege",
+          titre: "on ne substitue qu'à une variable libre",
+          t: "Dans *∫₀¹ t² dt*, remplacer *t* par 3 donne *∫₀¹ 3² d3*, qui n'a aucun sens : *t* était muette. De même, « pour tout réel *x*, *x*² est positif » devient, quand on remplace *x* par 2, « pour tout réel 2, 2² est positif », qui n'est pas une phrase. Une variable libre est une **marque-place** : on peut y mettre une valeur ; une variable muette n'est pas une place à remplir.",
+        },
+        { b: "h", t: "Une lettre qui joue le rôle d'un nom" },
+        {
+          b: "p",
+          t: "En mathématiques, on traite une lettre comme on traite le nom d'une personne : « $n$ est pair » se lit comme « Pierre est grand ». Mais cette lettre ne désigne personne en particulier : on sait seulement qu'elle est un élément de $ℕ$. Dans « quel que soit *n* ∈ ℕ, si *n* est divisible par 4 alors *n* est pair », l'écriture « *n* ∈ ℕ » ne se lit pas « *n* appartient à ℕ » mais « *n* appartenant à ℕ » : l'écriture symbolique est déformée par son insertion dans la phrase. Enfin, on reprend l'objet en **répétant la lettre**, là où le français courant emploierait un pronom (« quel que soit ton choix, je le respecterai »). Ces usages, familiers au mathématicien, sont invisibles et déroutent l'élève.",
+        },
+        {
+          b: "p",
+          t: "Une thèse de R. Cori : la variable est ce qui distingue le plus nettement le langage mathématique de la langue naturelle. Voici ses raisons.",
+        },
+        {
+          b: "liste",
+          items: [
+            "Dans la langue courante, « Monsieur X » remplace un nom propre précis, connu seulement de celui qui parle : c'est un pseudonyme.",
+            "En mathématiques, *x*, *n* ou *ε* tiennent la place d'objets quelconques, pour énoncer des propriétés générales et exprimer la quantification.",
+            "On peut quantifier, lier et renommer une variable ; on ne le peut pas avec le « X » de « hier j'ai rencontré Monsieur X », nom propre déguisé. L'objection « la langue courante a aussi des lettres » tombe donc.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "l'anaphore ne marche pas avec les variables",
+          t: "En français, « un entier est pair ; il est divisible par 2 » : « il » reprend l'entier évoqué (c'est une **anaphore**). Avec des variables, rien de tel : dans « $∃x Px ∧ Qx$ », le $x$ de $Qx$ n'est **pas** repris du $∃x$ (il est libre) ; il en va de même dans « si $∃x Px$ alors $Qx$ ». Pour qu'une lettre soit reprise, il faut qu'elle soit dans la portée du quantificateur, ou qu'elle ait été introduite par « soit $x$ ».",
         },
       ],
     },
@@ -102,6 +218,14 @@ export const libresLiees: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "une variable à la fois libre et liée",
+          t: [
+            "Soit $F$ = $(Rxz → ∀z(Ryz ∨ y = z))$. La variable $x$ a une occurrence (libre) ; $y$ en a deux (libres) ; $z$ en a trois en comptant celles qui sont écrites dans des formules atomiques : la première, dans $Rxz$, est libre ; les deux autres, dans $Ryz$ et $y = z$, sont liées par $∀z$. La lettre $z$ qui suit $∀$ est le **lieur**, non une occurrence.",
+            "Donc *FV(F)* = ${x, y, z}$ : $z$ est libre **et** liée dans la même formule.",
+          ],
+        },
+        {
           b: "thm",
           nom: "un quantificateur lie sa variable",
           t: "Pour toute formule $φ$ et toute variable $x$, la variable $x$ n'est pas libre dans $∀x φ$ ni dans $∃x φ$. En revanche, d'autres variables de $φ$ peuvent y rester libres.",
@@ -110,7 +234,7 @@ export const libresLiees: Chapitre = {
         {
           b: "piege",
           titre: "libre dans un morceau, liée dans le tout",
-          t: "Le statut d'une occurrence dépend de **toute la formule qui l'entoure**. Dans $Fx$, l'occurrence de $x$ est libre ; dans $∀x Fx$, la même occurrence est liée. De même, les sous-formules d'une formule close peuvent avoir des variables libres : $∀x(Fx → Gx)$ est close, bien que $Fx → Gx$ ne le soit pas.",
+          t: "Le statut d'une occurrence dépend de **toute la formule qui l'entoure**. Attention à la formule « une variable est liée quand elle n'est pas libre », parfois lue dans les cours : elle rendrait « liée » toute variable qui n'apparaît pas du tout, et masquerait qu'une variable peut être libre et liée à la fois. La bonne définition est celle des occurrences : une occurrence est liée si un quantificateur la lie ; dans $Fx ∧ ∃x Gx$, la variable $x$ est libre (première occurrence) et liée (seconde). Dans $Fx$, l'occurrence de $x$ est libre ; dans $∀x Fx$, la même occurrence est liée. De même, les sous-formules d'une formule close peuvent avoir des variables libres : $∀x(Fx → Gx)$ est close, bien que $Fx → Gx$ ne le soit pas.",
         },
         {
           b: "retenir",
@@ -148,6 +272,91 @@ export const libresLiees: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "une même phrase, plusieurs statuts",
+          t: "Prenons la phrase *n² − 3n + 2 = 0*. Elle ne dit rien tant qu'on ne sait pas ce qu'est *n*. Si *n* désigne un triangle, elle n'a pas de sens (on n'élève pas un triangle au carré). Si *n* est un réel négatif, elle est fausse (*n² − 3n + 2* est alors strictement positif). Si *n* vaut 1, elle est vraie. Si *n* est un réel quelconque, elle équivaut à « *n* = 1 ou *n* = 2 », car *n² − 3n + 2 = (n − 1)(n − 2)*. Une formule ouverte n'a donc pas de valeur de vérité en soi : elle en a une pour chaque assignation, dans un domaine.",
+        },
+        {
+          b: "ex",
+          titre: "de la formule ouverte à l'énoncé",
+          t: [
+            "$x ≤ y$ a deux variables libres : ni vraie ni fausse tant qu'on ne dit pas qui sont $x$ et $y$.",
+            "$∀y x ≤ y$ : la variable $y$ est liée, $x$ reste libre. La formule exprime une propriété de $x$ : « $x$ est plus petit que tout élément » (un minimum).",
+            "$∃x∀y x ≤ y$ : toutes les variables sont liées. La formule est close et a une valeur de vérité : vraie dans $ℕ$ (le minimum est 0), fausse dans $ℤ$.",
+          ],
+        },
+        {
+          b: "def",
+          titre: "fonction propositionnelle",
+          t: "Une formule ouverte est parfois appelée **fonction propositionnelle** (le terme est de Russell). $Px → Gx$ n'est ni vraie ni fausse, mais devient une proposition dès qu'on remplace $x$ par une constante : avec $j$ pour Jean, on obtient $Pj → Gj$, qui a une valeur de vérité. C'est la lecture de la sémantique formelle : le sens d'une formule ouverte est une fonction qui, à chaque individu (ou chaque assignation), associe une valeur de vérité.",
+        },
+        {
+          b: "piege",
+          titre: "une formule ouverte est-elle une proposition ?",
+          t: [
+            "On croit parfois que « $x > 2$ » n'est pas une proposition parce qu'on ne peut pas dire si elle est vraie. Mais elle est susceptible d'être vraie ou fausse selon la valeur de $x$ : c'est une proposition **ouverte**, qui parle d'un objet non précisé. À l'inverse, « soit $x$ un réel positif » n'est ni ouverte ni close : c'est une phrase de discours, qui introduit $x$ et ne s'évalue pas.",
+            "Une formule à variables libres est donc de l'un de trois types : **parfois vraie** (*x² = 4* sur ℝ : satisfaisable sans être valide), **toujours vraie** (*cos²x + sin²x = 1*), **toujours fausse** (*cos²x + sin²x = 3*). Dans les deux derniers cas, elle se comporte comme une loi ou comme une contradiction, mais elle reste ouverte tant qu'aucun quantificateur ne la clôt. Une proposition close, elle, est vraie ou fausse sans condition.",
+            "**Ouverte** n'est pas **contingente**. « $x + 3 = 0$ » est ouverte et contingente : sa vérité dépend de $x$. « *x² + 3 ≥ 0* » est ouverte, mais vraie pour toute valeur de $x$ : en la lisant, on sait qu'elle est vraie sans connaître $x$, et elle est équivalente à sa clôture universelle (c'est ce qu'on appelle parfois, après V. Durand-Guerrier, un énoncé non contingent).",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "des mots qui flottent",
+          t: "Selon les livres, une expression sans variable libre (« 2 + 2 = 4 ») s'appelle proposition, assertion, énoncé ou énoncé clos ; une expression à variable libre (« x < 2 »), énoncé ouvert, prédicat, fonction propositionnelle, ou parfois proposition (d'où des confusions). Certains manuels d'autrefois appellent assertion ce que d'autres appellent proposition close, et proposition une expression ouverte, à l'inverse de l'usage courant. Ce site réserve **proposition** et **énoncé** aux phrases vraies ou fausses (sans variable libre) et **prédicat** aux expressions à variable libre : lis d'abord les définitions de l'auteur. Attention aussi à un second emploi : certains cours disent « ouverte » pour « **sans quantificateur** » (*R(x, y) ∧ S(x)* est alors ouverte, *∀x R(x, y)* ne l'est pas, bien qu'elle ait une variable libre). Ici, une formule est ouverte quand elle a une variable libre ; pour le second sens, on dit « sans quantificateur » (ou « de base »).",
+        },
+        {
+          b: "p",
+          t: "Face à un énoncé ouvert comme « *n* est un carré parfait et *n* est impair », il y a plusieurs façons légitimes de répondre : c'est vrai pour *n* = 9, faux pour *n* = 4 (la vérité dépend de *n*) ; il est satisfaisable (vrai pour au moins une valeur) ; il équivaut à « *n* est le carré d'un entier impair ». Ce qui est incorrect, c'est de le déclarer simplement vrai ou faux sans dire de quel *n* l'on parle ; ou de se taire.",
+        },
+        {
+          b: "def",
+          titre: "domaine de validité",
+          t: [
+            "Chercher le **domaine de validité** d'une formule ouverte, c'est chercher l'ensemble des valeurs de ses variables libres qui la rendent vraie. Pour « *x² > 4* » : dans $ℝ$, c'est *]−∞ ; −2[ ∪ ]2 ; +∞[* ; dans $ℕ$, c'est *{3, 4, 5, …}*. On la quantifie ensuite selon la question posée : « pour tout *x* » est faux, « il existe *x* » est vrai.",
+            "Changer l'ensemble de référence change donc la valeur de l'énoncé quantifié, et même celle du domaine de validité : il faut toujours dire dans quel ensemble on travaille.",
+          ],
+        },
+        {
+          b: "def",
+          titre: "variable astreinte à un ensemble",
+          t: [
+            "On dit qu'une variable est **astreinte** à un ensemble $E$ quand on convient que, dans le discours qui suit, elle ne désignera que des éléments de $E$ (l'ensemble de référence, ou domaine). C'est une convention de lecture, non une affirmation : elle fixe de quoi la variable peut parler, comme le choix de la structure en logique du premier ordre.",
+            "La convention porte sur la lettre *n* (le symbole, ou signifiant) ; une proposition comme « *n* appartient à ℕ » porte sur l'objet que la lettre désigne (le signifié). C'est la même distinction qu'entre l'usage et la mention d'un mot.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "« n est un entier » n'est pas « pour tout n »",
+          t: [
+            "Dire « *n* désigne un entier naturel » au début d'un problème n'équivaut **pas** à écrire *∀n ∈ ℕ* devant chaque énoncé : cela ne fait que fixer de quoi *n* peut parler, sans rien affirmer sur tous les entiers. Si « pour tous les *n* » était sous-entendu, l'énoncé « *n* est un carré et *n* est impair » serait lui aussi lu comme universel, ce que personne ne fait. « *n* est astreinte à ℕ, *n* est impair ⇒ *n* est premier » n'est pas une proposition ; « ∀*n* ∈ ℕ (*n* impair ⇒ *n* premier) » en est une (fausse : 9).",
+            "La même suite de signes peut jouer deux rôles. Dans « pour tout *x*, *x* ∈ ℝ ⇒ *x²* ≥ 0 », « *x* ∈ ℝ » est une proposition, qu'on peut nier. Dans « soit *x* ∈ ℝ », c'est une déclaration du type de *x*, qui ne s'évalue pas et n'a pas de négation. Seul le contexte les distingue.",
+          ],
+        },
+        { b: "h", t: "Les quantifications qu'on ne voit pas" },
+        {
+          b: "piege",
+          titre: "trois sens de « implique »",
+          t: [
+            "(1) *p → q* entre deux propositions closes : le connecteur, vrai ou faux selon les valeurs de $p$ et de $q$. (2) $Px → Qx$ avec $x$ libre : un énoncé ouvert, ni vrai ni faux avant le choix de $x$ (« *x > 2 → x² > 4* » devient vraie pour chaque $x$ précis). (3) $∀x(Px → Qx)$ : une proposition close, vraie ou fausse une fois pour toutes. Les phrases de cours « si *x* > 2 alors *x² > 4* » sont du troisième type, avec « pour tout *x* » sous-entendu : l'implication des mathématiciens porte sur une variété de cas (une loi), non sur un seul couple de valeurs de vérité.",
+            "Il faut donc écrire le quantificateur et préciser l'ensemble de référence avant lui. Exemple : « *x* = 1 ⇒ *x² − 3x + 2 = 0* » signifie que, pour tout *x*, si *x* = 1 alors *x² − 3x + 2 = 0* : vraie. Elle n'affirme pas que *x* = 1, et l'implication inverse est fausse (2 est aussi solution).",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "« si x² > 1 alors x > 1 » : tout dépend de l'ensemble",
+          t: "Dans $ℝ$, l'énoncé est faux : *x* = −2 donne (−2)² = 4 > 1 et −2 < 1. Dans l'ensemble des réels strictement positifs, il est vrai (*x* > 0 et *x²* > 1 entraînent *x* > 1). Dans $ℕ$, il est vrai aussi : 0 et 1 ne vérifient pas *x²* > 1 (la prémisse est fausse), et pour *x* ≥ 2, *x* est bien > 1. Sans l'ensemble de référence, l'énoncé n'a pas de valeur de vérité ; on dira « pour tout *x* de *E*, si *x²* > 1 alors *x* > 1 », en précisant *E*. Distingue aussi « vraie pour tel *x* » (la formule ouverte, à une assignation) de « vraie pour tout *x* de *E* » (la formule close).",
+        },
+        {
+          b: "piege",
+          titre: "le même motif, trois quantifications",
+          t: "Le texte « $x + 1 = 3$ » peut apparaître dans « pour tout $x$, $x + 1 = 3$ » (faux), dans « il existe $x$ tel que $x + 1 = 3$ » (vrai : $x = 2$), ou dans « résoudre $x + 1 = 3$ », où l'on cherche l'ensemble *{x | x + 1 = 3} = {2}*, sans quantificateur. Les prédicats du langage mathématique cachent eux aussi des quantificateurs : « *f* est croissante » cache $∀x∀y(x < y → f(x) ≤ f(y))$ ; « l'équation a une solution » cache un $∃x$ ; « *f* est définie par *f(x) = 2x + 5* » cache un $∀x$. Avant de formaliser, demande-toi : parle-t-on de tous les $x$, d'au moins un, ou cherche-t-on l'ensemble ? Le chapitre « Raisonnements mathématiques » traite de ces quantificateurs implicites et de leur ordre.",
+        },
+        {
+          b: "piege",
+          titre: "pourquoi l'implication est lue comme un « pour tout »",
+          t: "Face à « *n* est impair ⇒ *n* est premier », presque tout le monde répond « faux » (contre-exemple 9). Face à « *n* est impair ∧ *n* est premier », on répond « ça dépend de *n* ». L'implication est lue comme précédée d'un « pour tout *n* », contrairement aux autres connecteurs : c'est une **convention d'écriture mathématique**, non une propriété du symbole →. À la lettre, une implication à variable libre est une formule ouverte comme les autres. Compare : « *n* est impair et *n* est premier » (*n* parlante : on se prononce selon *n*) ; « *n* est impair ⇒ *n* est premier » (on lit « pour tout *n* » : *n* est muette, sans que rien l'indique) ; « *n* est impair donc *n* est premier » (*n* parlante, déjà introduit par un « soit *n* » : c'est un raisonnement, faux d'ailleurs, et non une proposition). De même, « déterminer le signe de *(x − 3)(3x + 2)* » est une consigne, non une proposition : *x* y est muette en intention, sans qu'aucun signe le dise.",
+        },
+        {
           b: "p",
           t: "Quand on veut mettre en évidence les variables libres, on les nomme entre parenthèses : $φ(x)$ ou $φ(x, y)$. Cela signifie que les variables libres de la formule sont parmi celles qui sont nommées ; $φ(x, y)$ est une propriété de deux variables, une relation binaire.",
         },
@@ -173,6 +382,21 @@ export const libresLiees: Chapitre = {
           ],
         },
         {
+          b: "thm",
+          nom: "clôture existentielle et satisfaisabilité",
+          t: [
+            "Soit $φ$ une formule de variables libres $x₁$, …, $xₙ$ et *φ*∃ sa clôture existentielle $∃x₁ … ∃xₙ φ$. Alors :",
+            "(1) $φ$ est **satisfaisable** (vraie dans une structure, sous une assignation) si et seulement si *φ*∃ a un modèle (*φ*∃ est vraie dans une structure) ;",
+            "(2) la négation de la clôture universelle de $φ$ équivaut à la clôture existentielle de $¬φ$ ;",
+            "(3) si $Γ ⊢ φ$, alors $Γ ⊢ ∃x₁ … ∃xₙ φ$ ; mais la réciproque est fausse.",
+          ],
+          preuve: [
+            "(1) Si *M*, *g* ⊨ $φ$, les valeurs $g(x₁)$, …, $g(xₙ)$ servent de témoins : *M* ⊨ *φ*∃. Inversement, des témoins donnent une assignation qui rend $φ$ vraie.",
+            "(2) C'est la dualité des quantificateurs (*¬∀x ≡ ∃x¬*) appliquée $n$ fois : $¬∀x∀y(Rxy → Ryx)$ équivaut à $∃x∃y¬(Rxy → Ryx)$.",
+            "(3) De $φ$ on tire $∃x₁ … ∃xₙ φ$ par $n$ introductions de $∃$. Pour la réciproque, prends pour $Γ$ l'ensemble ${∃x Fx}$ et pour $φ$ la formule $Fx$ : on a $Γ ⊢ ∃x Fx$ (la clôture existentielle de $Fx$ est une hypothèse). Mais dans la structure de domaine {*a*, *b*} où $F$ est vraie de *a* seulement, avec $x$ interprétée par *b*, $Γ$ est vraie et $Fx$ est fausse : $Γ ⊭ Fx$, donc, par la correction, $Γ ⊬ Fx$.",
+          ],
+        },
+        {
           b: "rem",
           t: "En mathématiques, on écrit souvent une formule ouverte pour affirmer sa clôture universelle : « $x + y = y + x$ » asserte que cela vaut pour tous $x$ et $y$. De même, on dit qu'une formule ouverte est **valide** quand sa clôture universelle l'est. Cette convention est commode, mais elle n'est pas innocente : « $Fx$ ⊨ $∀x Fx$ » est juste ou non selon qu'on lit les formules ouvertes avec la convention globale ou locale. Le chapitre « Structures et vérité » fixe les définitions ; ici, on n'écrit que des énoncés quand on parle de conséquence.",
         },
@@ -193,6 +417,35 @@ export const libresLiees: Chapitre = {
         {
           b: "p",
           t: "Une variable liée est **muette** : son nom n'a aucune importance, seul compte le fait qu'elle est liée au même quantificateur partout. $∀x Fx$ et $∀y Fy$ disent la même chose, comme ∫₀¹ t² dt et ∫₀¹ u² du désignent le même nombre. Une variable libre, au contraire, n'est pas renommable : $Fx$ et $Fy$ ne parlent pas du même individu.",
+        },
+        {
+          b: "piege",
+          titre: "renommer une variable libre change le sens",
+          t: "« Peu importe la lettre choisie » est vrai pour une variable muette, faux pour une variable libre. Les propositions « 2*x* + 6 = 0 » et « 2*y* + 6 = 0 » ne sont pas équivalentes : *x* et *y* n'ont aucune raison de désigner le même objet. Pour *x* = −3 et *y* = 0, la première est vraie et la seconde fausse. De même, « si 2*x* + 6 = 0 alors *x* = −3 » est vraie pour toute valeur de *x*, alors que « si 2*x* + 6 = 0 alors *y* = −3 » est fausse pour *x* = −3 et *y* = 0.",
+        },
+        {
+          b: "def",
+          titre: "expressions synonymes",
+          t: [
+            "Deux **noms** (termes) sont **synonymes** quand ils désignent toujours le même objet, quelles que soient les valeurs de leurs variables libres : *x + 1* et *1 + x*, ou *1 + 1*, *2* et *√4*. Deux **propositions** sont synonymes (on dit aussi équivalentes) quand, quelle que soit la situation, elles sont vraies ensemble ou fausses ensemble : « *n* est pair » et « *n* est un multiple de 2 ». Les synonymes se remplacent l'un par l'autre sans changer la valeur de vérité.",
+            "Renommer une variable muette donne un synonyme ; plus généralement, résoudre une équation ou calculer une intégrale, c'est trouver une expression synonyme dans laquelle la variable muette a disparu. Un ensemble est défini **en extension** quand on liste ses éléments (*{−3}*), **en compréhension** quand on donne une propriété caractéristique (*{x ∈ ℝ | x + 3 = 0}*) : passer de la seconde écriture à la première, c'est résoudre l'équation.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "un paramètre est libre, une inconnue est muette",
+          t: [
+            "« La suite est majorée par *M* » est une formule ouverte : *M* est libre, la phrase parle de *M*. « La suite est majorée » signifie *∃M ∀n uₙ ≤ M* : *M* est mutifiée par $∃$, et la proposition ne parle plus de *M*.",
+            "Équation *mx² + 4x + 2(m − 1) = 0*. Pour *m* ≠ 0 : le discriminant vaut *16 − 8m(m − 1) = 8(2 − m)(1 + m)*, nul pour *m* = 2 ou *m* = −1 : une seule solution. Pour *m* = 0, l'équation devient *4x − 2 = 0* : encore une seule solution. La proposition « l'équation a une seule solution » est donc équivalente à « *m* = −1 ou *m* = 2 » si l'on exige un vrai trinôme, et à « *m* = −1 ou *m* = 2 ou *m* = 0 » sinon. Le paramètre *m* est libre : la proposition parle de *m* ; l'inconnue *x* est muette.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "quantifier, c'est rendre muet ; les mutifications cachées",
+          t: [
+            "Quantifier une variable, c'est la rendre muette : dans « *x² ≥ 0* » *x* est libre ; dans « *∀x x² ≥ 0* » elle est liée, et la phrase est close. Écrire le quantificateur rend visible ce qu'on devait deviner : que la phrase parle de tous les $x$ et non d'un $x$ particulier.",
+            "Un signe mutificateur n'est pas toujours écrit. Dans « si *x* > 0 alors *f(x)* > 0 », le $∀$ est implicite ; dans « *f* est dérivable en *a* », un $∃$ est caché (la limite du taux d'accroissement existe) ; « la suite *(uₙ)* est croissante » cache *∀n uₙ₊₁ ≥ uₙ*, « *f* est bornée » cache *∃M ∀x |f(x)| ≤ M*. Les expressions « pour tout », « chaque », « quel que soit », « toujours » traduisent le même signe. Toute définition mathématique a ainsi des quantificateurs cachés : la tâche est de les écrire avant de nier ou de démontrer.",
+          ],
         },
         {
           b: "def",
@@ -376,6 +629,11 @@ export const libresLiees: Chapitre = {
           t: "Deux erreurs symétriques. Substituer sans renommer quand il y a capture change le sens (exemple ci-dessus). Et renommer, ou substituer, aussi les occurrences **liées** de $x$ est une faute : $∀x Fx → Gx$ avec $b$ à la place de $x$ donne $∀x Fx → Gb$, et non « ∀b Fb → Gb » (ce qui n'a même pas de sens : on ne quantifie pas une constante).",
         },
         {
+          b: "rem",
+          titre: "une variable distincte par quantificateur emboîté",
+          t: "Quand un quantificateur tombe dans la portée d'un autre, on lui donne une variable distincte : dans $∀x(Cx → ∀y(Fy → Lxy))$ (« tout chat aime chaque poisson »), le second quantificateur est dans la portée du premier, et c'est son $y$ qui parcourt les poissons. Si l'on réutilisait $x$, $∀x(Cx → ∀x(Fx → Lxx))$, le $x$ intérieur capturerait celui de $Lxx$ : la phrase dirait seulement que, s'il existe un chat, tout poisson s'aime lui-même. Le sens est détruit, sans qu'aucune règle de syntaxe ne l'ait interdit.",
+        },
+        {
           b: "retenir",
           t: [
             "$t$ est libre pour $x$ dans $φ$ quand aucune variable de $t$ n'est capturée par un quantificateur de $φ$ au-dessus d'une occurrence libre de $x$.",
@@ -397,6 +655,21 @@ export const libresLiees: Chapitre = {
             { titre: "Le quantificateur vide", t: "Dans $∀x Fa$, la variable $x$ n'apparaît pas dans la portée : le quantificateur ne lie rien. La formule est bien formée (son équivalence avec $Fa$ est expliquée au chapitre « Lois et équivalences du premier ordre »). On le signale parfois comme une faute de style." },
             { titre: "Deux ∃x ne sont pas un ∃x", t: "$∃x Fx ∧ ∃x Gx$ (« il y a un $F$ et il y a un $G$ ») ne dit pas $∃x(Fx ∧ Gx)$ (« il y a un individu à la fois $F$ et $G$ »). Les deux $x$ sont des variables muettes indépendantes : les deux témoins peuvent être différents." },
             { titre: "Variable libre et constante", t: "Une constante désigne un individu fixe. Une variable libre est un trou à remplir par une assignation, qui peut changer. Dans une preuve, on emploie des **noms** (des constantes) pour parler d'un individu quelconque : $Fa$, et non $Fx$ ; le chapitre « La déduction naturelle du premier ordre » le précise." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Pour lire une phrase mathématique, pose-toi cinq questions, dans cet ordre. Les trois du milieu suffisent devant une simple variable : son statut, le signe qui la lie, une expression synonyme.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "**Proposition ou nom ?** L'expression ne parle-t-elle que d'objets mathématiques, et peut-on se demander si elle est vraie (proposition), ou bien désigne-t-elle un objet (nom) ?",
+            "**Structure.** Quel connecteur, appliqué à quelles propositions plus petites ?",
+            "**Statut.** Quelles sont ses variables, libres ou liées ?",
+            "**Mutificateur.** Quel signe lie chaque variable liée, et quelles quantifications sont sous-entendues (le mot « un », « avec », ou un « si… alors » sans rien) ?",
+            "**Synonymie.** Peut-on donner une expression synonyme (équivalente) qui montre la structure, ou qui se passe de la variable (ou de son nom) ? Exemple : *∫₀¹ x² dx* : *x* est liée par *∫…dx*, un synonyme est *∫₀¹ t² dt*, ou 1/3 ; aucune dépendance de *x*.",
           ],
         },
         {
@@ -456,6 +729,42 @@ export const libresLiees: Chapitre = {
       question: "Combien d'occurrences de $x$ contiennent les **formules atomiques** de $Rxx ∧ ∀x Fx$ ?",
       reponse: 3,
       pourquoi: "$Rxx$ en contient deux et $Fx$ une : trois occurrences de $x$ dans des formules atomiques. (On ne compte pas l'occurrence liante, qui suit le quantificateur.)",
+    },
+    {
+      id: "pd1",
+      niveau: 1,
+      notions: ["nature"],
+      type: "vraifaux",
+      affirmation: "En logique des prédicats, « $Sx$ » (lu « _ est sphérique ») est une phrase, vraie ou fausse.",
+      juste: false,
+      pourquoi: "$Sx$ est une formule ouverte : elle ne dit rien tant qu'on n'a pas dit qui est $x$. On en fait une phrase en remplaçant $x$ par un nom ($Sa$) ou en la quantifiant ($∀x Sx$, $∃x Sx$).",
+    },
+    {
+      id: "pd2",
+      niveau: 1,
+      notions: ["parlante", "libre"],
+      type: "qcm",
+      question: "Laquelle de ces phrases ne parle d'aucun nombre en particulier ?",
+      options: [
+        { t: "« il existe un réel $x$ tel que $x + 3 = 0$ »", juste: true, pourquoi: "La variable $x$ est liée (muette) : la phrase parle de l'existence d'une solution, non d'un $x$ précis." },
+        { t: "« $x + 3 = 0$ »", pourquoi: "La variable $x$ est libre (parlante) : la phrase parle de $x$, et sa vérité dépend de $x$." },
+        { t: "« $x² = 4$ »", pourquoi: "Ici encore $x$ est libre : la phrase parle de $x$, vraie pour *2* et pour *−2*, fausse pour les autres." },
+      ],
+    },
+    {
+      id: "pd3",
+      niveau: 1,
+      notions: ["mutificateur"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Lesquels de ces signes sont des **mutificateurs** (ils rendent muette une variable) ?",
+      options: [
+        { t: "le quantificateur $∀x$", juste: true, pourquoi: "Un quantificateur lie sa variable : c'est le mutificateur le plus simple." },
+        { t: "le signe somme, dans *Σₖ₌₁ⁿ k*", juste: true, pourquoi: "L'indice *k* est muet : on peut le renommer sans changer la somme." },
+        { t: "l'intégrale, dans *∫₀¹ t² dt*", juste: true, pourquoi: "La variable d'intégration *t* est muette." },
+        { t: "la conjonction $∧$", pourquoi: "Un connecteur relie des formules, il ne lie aucune variable." },
+        { t: "le signe $=$", pourquoi: "Il relie deux termes, sans rendre muette aucune variable." },
+      ],
     },
     {
       id: "v6",
@@ -580,6 +889,97 @@ export const libresLiees: Chapitre = {
           pourquoi: "Le signe = est la seule des deux écritures à pouvoir figurer dans une formule du premier ordre ; := appartient au métalangage."
         }
       ]
+    },
+    {
+      id: "pd4",
+      niveau: 2,
+      notions: ["nature"],
+      type: "qcm",
+      question: "Que désigne la lettre $x$ dans le dictionnaire « $S$ : $x$ est un marin » ?",
+      options: [
+        { t: "Rien : c'est un trou nommé, que remplit un terme ou que lie un quantificateur.", juste: true, pourquoi: "Le dictionnaire donne le sens de $S$ ; la lettre $x$ n'y sert qu'à marquer la place de l'argument. $Sy$ se lit « $y$ est un marin »." },
+        { t: "Un marin précis, mais inconnu.", pourquoi: "Un individu précis serait nommé par une constante ; la lettre du dictionnaire ne désigne personne." },
+        { t: "Obligatoirement la même variable $x$ que dans les formules où figure $S$.", pourquoi: "Les variables du dictionnaire n'ont pas à coïncider avec celles des formules : $Sy$ et $Sa$ se lisent en remplaçant le trou." },
+      ],
+    },
+    {
+      id: "pd5",
+      niveau: 2,
+      notions: ["parlante", "libre", "pieges"],
+      type: "vraifaux",
+      affirmation: "Dans « $x > 0 ∧ ∃x x < 0$ », la lettre $x$ a le même statut à ses deux endroits.",
+      juste: false,
+      pourquoi: "Le $x$ du premier membre est libre (la phrase parle de lui) ; celui du second est lié par $∃x$ (« il existe un nombre négatif »). Même lettre, deux statuts.",
+    },
+    {
+      id: "pd6",
+      niveau: 2,
+      notions: ["mutificateur"],
+      type: "qcm",
+      question: "Dans *Σₖ₌₁ⁿ k*, quelle variable est muette ?",
+      options: [
+        { t: "*k* seulement", juste: true, pourquoi: "*k* est l'indice de sommation, que le signe Σ rend muet : *Σₖ k = Σⱼ j*. *n* est la borne : la somme dépend de *n*, qui reste parlante." },
+        { t: "*n* seulement", pourquoi: "*n* donne la borne de la somme : changer *n* change la valeur ; *n* est libre." },
+        { t: "*k* et *n*", pourquoi: "Seul l'indice de sommation est lié ; la borne *n* est libre." },
+      ],
+    },
+    {
+      id: "pd7",
+      niveau: 2,
+      notions: ["synonymes"],
+      type: "vraifaux",
+      affirmation: "Deux propositions sont synonymes quand, quelles que soient les valeurs de leurs variables libres, elles sont vraies ensemble ou fausses ensemble.",
+      juste: true,
+      pourquoi: "C'est la définition de l'équivalence de deux propositions ouvertes : « *n* est pair » et « *n* est un multiple de 2 » sont synonymes. Pour deux noms, on demande qu'ils désignent le même objet pour toutes les valeurs.",
+    },
+    {
+      id: "pd8",
+      niveau: 2,
+      notions: ["ouverte"],
+      type: "qcm",
+      question: "Dans $ℝ$, pour quelles valeurs de $y$ la formule *∀x (x² ≥ y)* est-elle vraie ?",
+      options: [
+        { t: "Exactement pour $y ≤ 0$.", juste: true, pourquoi: "Le plus petit des carrés est 0 : tous les carrés sont ≥ *y* si et seulement si 0 ≥ *y*." },
+        { t: "Exactement pour $y ≥ 0$.", pourquoi: "Pour *y* = 1, *x* = 0 donne *x²* = 0 < 1 : la formule est fausse." },
+        { t: "Pour toutes les valeurs de $y$.", pourquoi: "Pour *y* = 1, elle est fausse (*x* = 0)." },
+        { t: "Pour aucune valeur de $y$.", pourquoi: "Pour *y* = 0 ou *y* = −1, tous les carrés sont ≥ *y* : elle est vraie." },
+      ],
+    },
+    {
+      id: "pd9",
+      niveau: 2,
+      notions: ["ouverte"],
+      type: "qcm",
+      question: "Dans $ℝ$, pour quelles valeurs de $y$ la formule *∃x (x² = y)* est-elle vraie ?",
+      options: [
+        { t: "Exactement pour $y ≥ 0$.", juste: true, pourquoi: "Un réel positif ou nul a une racine carrée réelle ; un réel négatif n'est le carré d'aucun réel." },
+        { t: "Exactement pour $y > 0$.", pourquoi: "Pour *y* = 0, *x* = 0 convient : *0² = 0*." },
+        { t: "Pour toutes les valeurs de $y$.", pourquoi: "Pour *y* = −1, aucun réel n'a ce carré." },
+      ],
+    },
+    {
+      id: "pd10",
+      niveau: 2,
+      notions: ["ouverte", "close"],
+      type: "qcm",
+      question: "Parmi ces énoncés sur $ℝ$, lequel est vrai pour **toute** valeur de $x$ ?",
+      options: [
+        { t: "*x² + 3 ≥ 0*", juste: true, pourquoi: "Un carré est positif ou nul, donc *x² + 3 ≥ 3*. L'énoncé reste ouvert (*x* est libre), mais il est équivalent à sa clôture universelle." },
+        { t: "*x² = 4*", pourquoi: "Vrai pour 2 et −2 seulement." },
+        { t: "*x + 3 = 0*", pourquoi: "Vrai pour *x* = −3 seulement." },
+      ],
+    },
+    {
+      id: "pd11",
+      niveau: 2,
+      notions: ["cloture-exist"],
+      type: "qcm",
+      question: "La formule $x < y$ est satisfaisable dans *(ℕ, <)* (avec *x* = 0 et *y* = 1). Sa clôture existentielle $∃x∃y x < y$ a-t-elle un modèle ?",
+      options: [
+        { t: "Oui : les valeurs de $x$ et $y$ qui satisfont la formule servent de témoins.", juste: true, pourquoi: "Une formule est satisfaisable si et seulement si sa clôture existentielle a un modèle : l'assignation fournit les témoins, et réciproquement." },
+        { t: "Non : une formule ouverte n'a pas de clôture.", pourquoi: "Toute formule a une clôture existentielle : on quantifie ses variables libres par $∃$." },
+        { t: "Oui, mais seulement parce que $x < y$ est valide.", pourquoi: "$x < y$ n'est pas valide (elle est fausse pour $x$ = 1, $y$ = 0). La satisfaisabilité suffit." },
+      ],
     },
     {
       id: "v16",
@@ -719,6 +1119,117 @@ export const libresLiees: Chapitre = {
       pourquoi: "L'α-équivalence est syntaxique : même formule aux noms des variables liées près. Les formules $Fx ∧ Gx$ et $Gx ∧ Fx$ sont logiquement équivalentes, mais ne sont pas α-équivalentes (ce sont deux formules différentes). La réciproque est vraie."
     },
     {
+      id: "pd12",
+      niveau: 3,
+      notions: ["nature", "parlante"],
+      type: "qcm",
+      question: "Laquelle de ces affirmations sur les variables est correcte ?",
+      options: [
+        { t: "Du point de vue de la syntaxe, une variable est une lettre soumise à des règles d'emploi (on la quantifie, la substitue, la renomme).", juste: true, pourquoi: "C'est la lecture syntaxique : on manipule les lettres. La sémantique ajoute que la variable prend ses valeurs dans le domaine." },
+        { t: "Une variable est une quantité qui varie au cours du temps.", pourquoi: "L'idée de variation est trompeuse : $x$ ne change pas, elle tient la place d'un objet non précisé." },
+        { t: "Une variable est toujours un nombre.", pourquoi: "Un point, une fonction, un ensemble peuvent aussi être désignés par une variable." },
+      ],
+    },
+    {
+      id: "pd13",
+      niveau: 3,
+      notions: ["parlante", "muette"],
+      type: "vraifaux",
+      affirmation: "Les propositions « 2*x* + 6 = 0 » et « 2*y* + 6 = 0 » sont équivalentes, puisqu'on a seulement renommé la variable.",
+      juste: false,
+      pourquoi: "Renommer une variable **libre** change le sens : *x* et *y* peuvent désigner des objets différents. Pour *x* = −3 et *y* = 0, la première est vraie et la seconde fausse. Seules les variables muettes se renomment librement.",
+    },
+    {
+      id: "pd14",
+      niveau: 3,
+      notions: ["mutificateur", "muette"],
+      type: "vraifaux",
+      affirmation: "En remplaçant *t* par 3 dans *∫₀¹ t² dt*, on obtient une expression de même nature, *∫₀¹ 3² d3*.",
+      juste: false,
+      pourquoi: "*t* est muette : on ne substitue une valeur qu'à une variable libre. L'expression obtenue n'a aucun sens.",
+    },
+    {
+      id: "pd15",
+      niveau: 3,
+      notions: ["synonymes"],
+      type: "qcm",
+      question: "Quel est l'ensemble *{x ∈ ℝ | x² = 4}*, écrit en extension ?",
+      options: [
+        { t: "*{−2, 2}*", juste: true, pourquoi: "Les solutions réelles de *x² = 4* sont *2* et *−2*. La variable *x* est muette : c'est le nom de cet ensemble." },
+        { t: "*{2}*", pourquoi: "−2 est aussi solution." },
+        { t: "L'ensemble vide.", pourquoi: "Il y a deux solutions réelles." },
+      ],
+    },
+    {
+      id: "pd16",
+      niveau: 3,
+      notions: ["ouverte", "close"],
+      type: "vraifaux",
+      affirmation: "Dans $ℝ$, la formule *∀y (x ≠ y)* (où *x* est libre) est vraie pour tout réel *x*.",
+      juste: false,
+      pourquoi: "Elle est fausse pour tout *x* : il suffit de prendre *y* = *x*. À l'inverse, *∃y (x ≠ y)* est vraie pour tout *x* (prendre *y* = *x* + 1).",
+    },
+    {
+      id: "pd17",
+      niveau: 3,
+      notions: ["ouverte", "close"],
+      type: "vraifaux",
+      affirmation: "La formule *∀x ∃y (x ≥ y + 1)*, dans $ℕ$, est fausse.",
+      juste: true,
+      pourquoi: "Elle est close (*x* et *y* sont liées). Pour *x* = 0, il faudrait un *y* de $ℕ$ avec 0 ≥ *y* + 1 : aucun, car *y* + 1 ≥ 1.",
+    },
+    {
+      id: "pd18",
+      niveau: 3,
+      notions: ["ouverte"],
+      type: "qcm",
+      question: "Soit *n* un entier naturel. Lequel de ces trois énoncés est vrai pour **tout** *n* ?",
+      options: [
+        { t: "« *n* est pair ou *n* n'est pas multiple de 4 »", juste: true, pourquoi: "Si *n* est multiple de 4, il est pair, donc la première branche est vraie ; sinon la seconde l'est. L'énoncé est vrai pour tout *n*." },
+        { t: "« *n* est un carré et *n* est multiple de 3 »", pourquoi: "Vrai pour *n* = 9, faux pour *n* = 4 : la vérité dépend de *n*." },
+        { t: "« *n* est multiple de 6 ⇒ *n* est multiple de 4 »", pourquoi: "Vrai pour *n* = 12, faux pour *n* = 6 : elle est vraie pour certains *n* et fausse pour d'autres. Lue avec un « pour tout » sous-entendu, elle serait fausse." },
+      ],
+    },
+    {
+      id: "pd19",
+      niveau: 3,
+      notions: ["implicite"],
+      type: "qcm",
+      question: "Laquelle de ces écritures est une proposition **close** ?",
+      options: [
+        { t: "$∀x(Impair(x) → Premier(x))$", juste: true, pourquoi: "Le quantificateur lie $x$ : la proposition est close, vraie ou fausse une fois pour toutes (ici fausse sur les entiers : 9 est impair, non premier)." },
+        { t: "$Impair(x) → Premier(x)$", pourquoi: "$x$ y est libre : c'est une formule ouverte, même si l'usage mathématique la lit souvent avec un « pour tout » sous-entendu." },
+        { t: "$Impair(x) ∧ Premier(x)$", pourquoi: "Ici aussi $x$ est libre : la proposition parle d'un $x$ précis." },
+      ],
+    },
+    {
+      id: "pd20",
+      niveau: 3,
+      notions: ["implicite"],
+      type: "vraifaux",
+      affirmation: "Dans $ℝ$, l'énoncé « pour tout *x*, si *x² > 1* alors *x > 1* » est faux.",
+      juste: true,
+      pourquoi: "Contre-exemple : *x* = −2, car *(−2)² = 4 > 1* et pourtant −2 < 1. La même phrase est vraie dans $ℕ$ ou dans l'ensemble des réels strictement positifs : sans ensemble de référence, elle n'a pas de valeur de vérité.",
+    },
+    {
+      id: "pd21",
+      niveau: 3,
+      notions: ["implicite"],
+      type: "vraifaux",
+      affirmation: "Dire « *n* désigne un entier naturel » en début de problème équivaut à écrire *∀n ∈ ℕ* devant chaque énoncé.",
+      juste: false,
+      pourquoi: "C'est une convention sur la lettre *n* (elle fixe de quoi *n* peut parler), non une affirmation sur tous les entiers. Sinon, « *n* est un carré et *n* est impair » serait lu comme universel, ce que personne ne fait.",
+    },
+    {
+      id: "pd22",
+      niveau: 3,
+      notions: ["cloture-exist"],
+      type: "equivalence",
+      a: "¬∀x∀y(Rxy → Ryx)",
+      b: "∃x∃y¬(Rxy → Ryx)",
+      consigne: "La négation de la clôture universelle est-elle équivalente à la clôture existentielle de la négation ?",
+    },
+    {
       id: "v28",
       niveau: 4,
       notions: ["alpha", "muette", "pieges"],
@@ -793,6 +1304,69 @@ export const libresLiees: Chapitre = {
       consigne: "Ces deux formules sont-elles équivalentes ? Sinon, sépare-les par une structure.",
     },
     {
+      id: "pd23",
+      niveau: 4,
+      notions: ["mutificateur", "libre"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Dans la définition de la limite, *∀ε>0 ∃N ∀n (n ≥ N ⇒ |uₙ − ℓ| < ε)*, lesquels de ces éléments sont **libres** ?",
+      options: [
+        { t: "*ℓ*", juste: true, pourquoi: "Rien ne le lie : la proposition parle de *ℓ* (« la suite tend vers *ℓ* »)." },
+        { t: "la suite *(uₙ)*", juste: true, pourquoi: "La suite est donnée, elle aussi : la proposition parle d'elle." },
+        { t: "*ε*", pourquoi: "*ε* est liée par *∀ε*." },
+        { t: "*N*", pourquoi: "*N* est liée par *∃N*." },
+        { t: "*n*", pourquoi: "*n* est liée par *∀n*." },
+      ],
+    },
+    {
+      id: "pd24",
+      niveau: 4,
+      notions: ["implicite", "parlante"],
+      type: "vraifaux",
+      affirmation: "Dans « soit *x* ∈ ℝ », l'écriture « *x* ∈ ℝ » est une proposition qu'on peut nier.",
+      juste: false,
+      pourquoi: "Ici elle déclare le type de *x* : elle ne s'évalue pas et n'a pas de négation. Dans « pour tout *x*, *x* ∈ ℝ ⇒ *x²* ≥ 0 », au contraire, c'est une proposition. Seul le contexte distingue les deux rôles.",
+    },
+    {
+      id: "pd25",
+      niveau: 4,
+      notions: ["implicite", "mutificateur"],
+      type: "qcm",
+      question: "Quelle formule exprime « la fonction *f* est bornée » ?",
+      options: [
+        { t: "*∃M ∀x |f(x)| ≤ M*", juste: true, pourquoi: "Un seul majorant *M* convient pour tous les *x* : le *∃M* précède le *∀x*." },
+        { t: "*∀x ∃M |f(x)| ≤ M*", pourquoi: "Ici *M* peut dépendre de *x* : il suffit de prendre *M* = *|f(x)|*, la condition est toujours vraie et n'exprime aucune bornitude." },
+        { t: "*∀M ∃x |f(x)| ≤ M*", pourquoi: "Elle est fausse dès que *M* est négatif, quelle que soit *f* : elle n'exprime pas que *f* soit bornée." },
+      ],
+    },
+    {
+      id: "pd26",
+      niveau: 4,
+      notions: ["ouverte", "parlante"],
+      type: "nombre",
+      question: "Pour combien de valeurs du paramètre *m* l'équation *mx² + 4x + 2(m − 1) = 0* a-t-elle **exactement une** solution réelle ?",
+      reponse: 3,
+      pourquoi: "Pour *m* ≠ 0, le discriminant vaut *8(2 − m)(1 + m)* : nul pour *m* = 2 et *m* = −1 (une solution double). Pour *m* = 0, l'équation devient *4x − 2 = 0* : une solution. Les autres valeurs donnent 0 ou 2 solutions. Trois valeurs : −1, 0 et 2.",
+    },
+    {
+      id: "pd27",
+      niveau: 4,
+      notions: ["cloture-exist"],
+      type: "vraifaux",
+      affirmation: "$Fx$ a pour conséquence sa clôture existentielle $∃x Fx$, mais $∃x Fx$ n'a pas $Fx$ pour conséquence.",
+      juste: true,
+      pourquoi: "De $Fx$ on tire $∃x Fx$ par introduction de $∃$. Dans la structure de domaine {*a*, *b*} où $F$ est vraie de *a* seulement, avec $x$ interprétée par *b*, $∃x Fx$ est vraie et $Fx$ fausse.",
+    },
+    {
+      id: "pd28",
+      niveau: 4,
+      notions: ["capture", "pieges"],
+      type: "equivalence",
+      a: "∀x(Cx → ∀x(Fx → Rxx))",
+      b: "∃x Cx → ∀y(Fy → Ryy)",
+      consigne: "Le $x$ intérieur capture celui de $Rxx$. Que dit vraiment la première formule ? Est-elle équivalente à la seconde ?",
+    },
+    {
       id: "v36",
       niveau: 5,
       notions: ["substitution", "libre-pour", "capture"],
@@ -818,6 +1392,18 @@ export const libresLiees: Chapitre = {
         ["∀x Rxx", 0, "toutI", 3],
       ],
       consigne: "Démontre que $∀x∀y Rxy$ entraîne $∀x Rxx$. Après ∀E, la variable $y$ est remplacée par le nom $a$, le même que celui de $x$ : c'est une substitution sans capture.",
+    },
+    {
+      id: "pd29",
+      niveau: 5,
+      notions: ["capture", "pieges"],
+      type: "qcm",
+      question: "On lit $∀x(Cx → ∀x(Fx → Rxx))$ comme « chaque chat aime chaque poisson » (avec $Rxy$ : « $x$ aime $y$ »). Quelle formule dit vraiment cela ?",
+      options: [
+        { t: "$∀x(Cx → ∀y(Fy → Rxy))$", juste: true, pourquoi: "Chaque quantificateur emboîté a sa propre variable : le $y$ parcourt les poissons, le $x$ les chats, et $Rxy$ relie les deux." },
+        { t: "$∀x(Cx → ∀x(Fx → Rxx))$", pourquoi: "Le $x$ intérieur capture les deux $x$ de $Rxx$ : la phrase dit que, s'il existe un chat, tout poisson s'aime lui-même." },
+        { t: "$∀x∀y(Cx ∧ Fy → Ryx)$", pourquoi: "La relation y est lue à l'envers : chaque poisson aimerait chaque chat." },
+      ],
     },
   ],
 };

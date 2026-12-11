@@ -19,6 +19,12 @@ export const metalangage: Chapitre = {
     { id: "recurrence-formules", nom: "Récurrence sur les formules" },
     { id: "recurrence-demos", nom: "Récurrence sur les démonstrations" },
     { id: "lexique-meta", nom: "Lexique des signes du métalangage (⊢, ⊨, ⇒, ≡, :=, □)" },
+    { id: "roles-metalangage", nom: "Langage-objet et métalangage : des rôles ; la logique pour étudier la logique ; le modèle réduit" },
+    { id: "regles-notation", nom: "Axiomes comme règles sans prémisse, notation à barre, règle dérivée" },
+    { id: "codage-formules", nom: "Les formules comme objets codés" },
+    { id: "systemes-exemples", nom: "Des systèmes formels non logiques : Quine, l'intégrale ; substitution simultanée" },
+    { id: "inconsistance", nom: "Contradiction et inconsistance : les notions définies deux fois" },
+    { id: "choix-methode", nom: "Choisir sa méthode : preuve ou contre-modèle" },
   ],
   sections: [
     {
@@ -46,6 +52,19 @@ export const metalangage: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "des rôles, non des sortes de langues",
+          t: "« Langage-objet » et « métalangage » désignent deux **rôles**. Quand on étudie le langage du premier ordre avec des phrases françaises, le premier ordre est langage-objet et le français métalangage ; si l'on décrivait le français avec des formules, les rôles s'échangeraient. Le danger apparaît quand une même langue joue les deux rôles à la fois (le français parlant du français) : sans guillemets ni mise en retrait, on ne sait plus si l'on emploie ou si l'on mentionne, et l'on tombe dans des paradoxes comme celui du menteur.",
+        },
+        {
+          b: "rem",
+          titre: "la logique qu'on emploie pour étudier la logique",
+          t: [
+            "Quand on démontre un théorème sur un système formel, la complétude par exemple, on raisonne en français mathématique, avec des « donc », des « pour tout » et des récurrences : c'est une logique d'usage, informelle, qui précède la théorie qu'on construit. Il n'y a pas de cercle vicieux, parce qu'on distingue le niveau où l'on démontre (le métalangage, le raisonnement ordinaire) du niveau dont on parle (le système formel, objet d'étude). On peut à son tour étudier ce raisonnement d'usage avec les outils de la logique mathématique : c'est la **métamathématique**.",
+            "Une théorie logique est un modèle mathématique, au même titre qu'une équation modélise le mouvement d'une bille. Ce qu'elle modélise n'est pas un objet (un nombre, un ensemble) mais l'activité du mathématicien : énoncer, déduire, démontrer. Les formules, les preuves formelles et les structures sont des objets mathématiques qui représentent des énoncés, des raisonnements et des interprétations. D'où l'aspect circulaire, signalé par D. Lacombe : les mathématiques servent à étudier la façon dont on fait des mathématiques, et il faut déjà un métalangage « naïf » pour le faire. On comprend d'ailleurs mieux la logique à mesure qu'on a pratiqué davantage de mathématiques ; en retour, elle éclaire des gestes que le mathématicien fait sans les nommer.",
+          ],
+        },
+        {
           b: "p",
           t: "Le métalangage a ses propres symboles. Les lettres grecques $φ$, $ψ$, $χ$ désignent des formules quelconques (on les appelle des **métavariables** ou des lettres schématiques) ; $Γ$, $Δ$, $Σ$ désignent des ensembles de formules. Les signes $⊢$ et $⊨$ expriment des relations entre un ensemble de formules et une formule. Aucun de ces signes n'est un connecteur du langage-objet : on ne peut pas les enchâsser dans une formule, et « $Γ ⊢ φ$ » n'est ni vrai ni faux *dans* une structure, mais vrai ou faux tout court, comme une phrase d'arithmétique.",
         },
@@ -54,7 +73,7 @@ export const metalangage: Chapitre = {
           items: [
             {
               titre: "$⊢$ et $⊬$",
-              t: "$Γ ⊢ φ$ : dérivabilité dans un système (ce chapitre). Le même signe sépare aussi deux listes dans un séquent $Γ ⊢ Δ$, objet qu'on peut écrire sans le démontrer (chapitre « Le calcul des séquents » de la logique propositionnelle), et note, dans $S ⊢ □$, la réfutation d'un ensemble de clauses par résolution. $⊬$ nie l'existence de la preuve."
+              t: "$Γ ⊢ φ$ : dérivabilité dans un système (ce chapitre). Le même signe sépare aussi deux listes dans un séquent $Γ ⊢ Δ$, objet qu'on peut écrire sans le démontrer (chapitre « Le calcul des séquents » de la logique propositionnelle), et note, dans $S ⊢ □$, la réfutation d'un ensemble de clauses par résolution. $⊬$ nie l'existence de la preuve. Dans d'anciens cours, $⊢$ note parfois la validité intuitive, puis sémantique, d'un raisonnement, avant toute définition de système de preuve : devant un $⊢$, il faut savoir lequel des deux sens est visé (voir plus bas)."
             },
             {
               titre: "$⊨$ et $⊭$",
@@ -74,7 +93,7 @@ export const metalangage: Chapitre = {
             },
             {
               titre: "∈, ∉, ⊆, ⊇, ∪, ∅ et les accolades",
-              t: "Les signes d'ensembles du métalangage, définis dans le chapitre « Le langage des propositions » (induction structurelle). Dans ce cours, ⊆ admet l'égalité et ⊂ note l'inclusion stricte."
+              t: "Les signes d'ensembles du métalangage, définis dans le chapitre « Le langage des propositions » (induction structurelle). Dans ce cours, ⊆ admet l'égalité et ⊂ note l'inclusion stricte (⊊ la souligne). Beaucoup de manuels écrivent pourtant ⊂ pour l'inclusion large : « une partie finie Γ₀ ⊂ Γ » peut être Γ lui-même, et « PA ⊂ T » veut dire que tous les axiomes de PA sont des axiomes de T. Ne pas confondre l'inclusion (A ⊆ B) avec l'appartenance (a ∈ A), ni avec l'implication (→) ou la conséquence (⊨)."
             },
             {
               titre: "□ : trois sens à ne pas mélanger",
@@ -83,12 +102,35 @@ export const metalangage: Chapitre = {
           ]
         },
         {
+          b: "h",
+          t: "Lire les manuels anglophones",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Les formules", t: "affectation de variables = *assignment* ; formule bien formée = *well-formed formula* (wff) ; formule atomique = *atomic formula* ; formule close = *sentence* ; terme clos = *closed term* ; variable libre ou liée = *free* ou *bound variable* ; portée d'un quantificateur = *scope* ; domaine = *domain* ou *universe*." },
+            { titre: "La sémantique", t: "modèle = *model* ; conséquence logique = *logical* ou *semantic consequence* ; équivalence logique = *logical equivalence* ; table de vérité = *truth table* ; tautologie = *tautology* ; ensemble définissable = *definable set* ; tiers exclu = *law of excluded middle*." },
+            { titre: "La preuve", t: "déduction naturelle = *natural deduction* ; règle d'inférence = *rule of inference* ; hypothèse = *assumption* ; explosion = *ex falso quodlibet* ; constante fraîche = *fresh* ou *new constant* ; témoin de Henkin = *Henkin witness*." },
+            { titre: "Les théories et les théorèmes", t: "théorie cohérente = *consistent theory* ; théorie complète = *complete theory* ; théorème de correction (ou de validité) = *Soundness Theorem* ; théorème de complétude = *Completeness Theorem* ; théorème de compacité = *Compactness Theorem* ; théorème d'incomplétude = *Incompleteness Theorem* ; codage de Gödel = *Gödel numbering* ; fonction récursive primitive = *primitive recursive function*." },
+          ],
+        },
+        {
+          b: "histoire",
+          titre: "d'où vient le signe ⊢",
+          t: "Le signe vient de l'*Idéographie* de Frege (1879) : un petit trait vertical, le « trait de jugement », placé devant le trait horizontal du contenu, affirme que ce contenu est vrai. Russell et Whitehead le gardent dans les *Principia Mathematica* pour dire « est affirmé » ; les manuels modernes en ont fait le signe de la dérivabilité, $Γ ⊢ φ$.",
+        },
+        {
           b: "piege",
           titre: "→ n'est pas ⊢, ni ⊨",
           t: [
             "Le connecteur $→$ est un symbole du langage-objet : $φ → ψ$ est une formule, qui peut être vraie ou fausse selon la structure. Le signe $⊨$ appartient au métalangage : « $φ ⊨ ψ$ » est un énoncé *sur* $φ$ et $ψ$, qui dit que $ψ$ est vraie dans toute structure où $φ$ est vraie.",
             "Les deux sont liés (on le démontrera plus bas : $φ ⊨ ψ$ si et seulement si la formule $φ → ψ$ est valide), mais ils ne se confondent pas. Écrire « $P → Q ⊨ ¬Q → ¬P$ » est correct ; mettre un énoncé en $⊨$ dans l'antécédent d'une implication, comme « si ($p$ a pour conséquence $q$) alors $r$ » écrit avec des symboles, n'a aucun sens dans le langage-objet.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "implication et conséquence chez Quine",
+          t: "Quine insiste sur une différence de niveau : « $P → Q$ » est une proposition, tandis que « P implique Q » est une assertion *sur* des propositions. Dire que « P et Q implique P », c'est affirmer que la forme $(P ∧ Q) → P$ est vraie quelles que soient les valeurs de $P$ et $Q$. C'est la différence entre le connecteur $→$ du langage-objet et la relation de conséquence $⊨$ du métalangage.",
         },
         {
           b: "h",
@@ -107,9 +149,24 @@ export const metalangage: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "le fumier de saint Augustin",
+          t: "Une vieille histoire, attribuée à saint Augustin, illustre la confusion. « Cet homme était terrible : du fumier sortait de sa bouche. » — « Comment cela ? » — « Il a dit : “le fumier sent mauvais”, et tout ce qu'il dit sort de sa bouche. » Ce qui sort de la bouche, ce sont des **mots** (le mot « fumier », mentionné), non la chose qu'il désigne : le raisonnement passe de la mention à l'usage. Version moderne : « “Paris” a cinq lettres ; Paris est la capitale de la France ; donc une capitale a cinq lettres. »",
+        },
+        {
+          b: "ex",
+          titre: "le nom d'un nom",
+          t: "« Paris » est un nom de ville. « “Paris” » est le nom de ce nom, et « “ “Paris” ” » un nom de ce deuxième nom : on peut monter indéfiniment de niveau. Les guillemets de mention ne servent donc pas à rapporter des paroles, mais à parler du mot, chaque niveau exigeant ses propres guillemets.",
+        },
+        {
+          b: "histoire",
+          titre: "le Chevalier blanc de Lewis Carroll",
+          t: "Dans *De l'autre côté du miroir*, le Chevalier blanc annonce une chanson et distingue quatre choses : la chanson elle-même (*A-sitting on a Gate*), son nom (*The Aged Aged Man*), la façon dont on l'appelle (*Ways and Means*) et la façon dont on appelle ce nom (*Haddocks' Eyes*). C'est une application récursive de la distinction entre usage et mention : chaque niveau est le nom du précédent. Il a raison sur le principe, un nom de nom est un autre objet linguistique, qui exige d'autres guillemets, et l'on peut itérer à l'infini.",
+        },
+        {
           b: "rem",
           titre: "les guillemets, en pratique",
-          t: "Dans ce cours, par commodité, on n'écrit pas toujours les guillemets : une formule composée avec $Γ ⊢ φ$ ou « la formule $φ → ψ$ » est lisible comme une mention. Le principe, lui, reste strict : *toute formule qui apparaît dans une phrase du métalangage y est mentionnée*. Quand on veut être précis, on utilise la **quasi-citation** de Quine (1940) : « la formule $φ → ψ$ » désigne la formule obtenue en écrivant ce qui est désigné par $φ$, puis la flèche, puis ce qui est désigné par $ψ$ ; les guillemets ordinaires ne le diraient pas, car ils citeraient les lettres grecques elles-mêmes.",
+          t: "Dans ce cours, par commodité, on n'écrit pas toujours les guillemets : une formule composée avec $Γ ⊢ φ$ ou « la formule $φ → ψ$ » est lisible comme une mention. Le principe, lui, reste strict : *toute formule qui apparaît dans une phrase du métalangage y est mentionnée*. Quand on veut être précis, on utilise la **quasi-citation** de Quine (1940) : « la formule $φ → ψ$ » désigne la formule obtenue en écrivant ce qui est désigné par $φ$, puis la flèche, puis ce qui est désigné par $ψ$ ; les guillemets ordinaires ne le diraient pas, car ils citeraient les lettres grecques elles-mêmes. Ainsi, dans « si $φ$ est une formule, alors $¬φ$ en est une », $¬φ$ n'est ni du français ni du langage-objet : c'est une abréviation du métalangage pour « la suite obtenue en écrivant $¬$ devant la formule $φ$ ». On n'y met pas de guillemets, car « ¬φ » entre guillemets nommerait une suite de deux signes dont une lettre grecque, qui n'est pas une formule.",
         },
         {
           b: "histoire",
@@ -163,6 +220,16 @@ export const metalangage: Chapitre = {
           t: "Selon les systèmes, la « suite » n'est pas une suite de formules : c'est un arbre (déduction naturelle sous forme d'arbres, séquents), une suite de séquents ou une liste de clauses (résolution). Le chapitre « Comparer les systèmes de preuve » détaille ces variantes. Ce qui compte pour la métathéorie est commun à tous : une preuve est un objet *fini*, construit par un nombre fini d'applications de règles, et on peut vérifier mécaniquement qu'une figure donnée en est une.",
         },
         {
+          b: "rem",
+          titre: "d'autres notions de preuve",
+          t: "La définition précédente vise les systèmes usuels ; ce n'est pas la seule notion de preuve. Dans l'Ω-logique introduite par Woodin en théorie des ensembles, une preuve est un objet infini (un ensemble de réels de forme particulière) ; dans les réseaux de preuve de Girard, c'est un graphe. Ce que ces notions partagent : elles obéissent à des règles syntaxiques, alors que la validité renvoie à une interprétation.",
+        },
+        {
+          b: "rem",
+          titre: "un modèle réduit des mathématiques",
+          t: "Un système formel ne prétend pas être la pensée mathématique elle-même, mais en construire une maquette précise (un « modèle réduit », disent Cori et Lascar), comme un espace vectoriel de dimension 3 modélise l'espace où nous vivons : personne ne confond les deux, mais l'un éclaire l'autre. La particularité de la logique est que la réalité modélisée est ici l'activité mathématique elle-même, ses définitions et ses démonstrations. On peut démontrer des théorèmes sur la maquette (correction, complétude, incomplétude) et en tirer des enseignements sur les mathématiques réelles, à condition de ne pas confondre la maquette et l'original : le mathématicien ne rédige pas ses preuves en formules, et le logicien lui-même ne confond pas sa manière de raisonner (en mots, au niveau du métalangage) avec le système qu'il étudie. Ce qui est formalisé, c'est un modèle de la preuve, non la preuve rédigée.",
+        },
+        {
           b: "ex",
           titre: "un système en miniature : MIU",
           t: [
@@ -193,6 +260,81 @@ export const metalangage: Chapitre = {
             { titre: "Hilbert", t: "Beaucoup d'axiomes (des schémas), très peu de règles : le modus ponens, parfois la généralisation. Les preuves sont de longues suites." },
             { titre: "Séquents", t: "On dérive des séquents $Γ ⊢ Δ$ plutôt que des formules : un petit nombre d'axiomes, des règles par connecteur et par côté du séquent." },
             { titre: "Arbres, résolution", t: "Des méthodes de réfutation : on montre que $Γ ∪ {¬φ}$ est contradictoire en cherchant à le fermer (arbres) ou à produire la clause vide (résolution)." },
+          ],
+        },
+        {
+          b: "h",
+          t: "Axiomes, règles et notation",
+        },
+        {
+          b: "p",
+          t: "On peut ranger les axiomes parmi les règles, comme des règles **sans prémisse** (« on peut toujours écrire cette formule ») : une règle à une ou plusieurs prémisses transforme des formules déjà écrites, une règle sans prémisse en pose une de plus. Avec cette convention, une démonstration est une suite où chaque ligne est une hypothèse ou le résultat d'une règle appliquée à des lignes antérieures. On note une règle par une **barre horizontale** : les prémisses au-dessus, la conclusion au-dessous, le nom de la règle à côté ; pour un axiome, il n'y a rien au-dessus de la barre. Une preuve s'assemble alors en arbre, dont la racine est la formule prouvée et dont les feuilles sont les axiomes et les hypothèses.",
+        },
+        {
+          b: "argument",
+          premisses: ["φ", "φ → ψ"],
+          conclusion: "ψ",
+          legende: "Le modus ponens écrit comme une règle : les prémisses au-dessus de la barre, la conclusion au-dessous.",
+        },
+        {
+          b: "ex",
+          titre: "une règle dérivée",
+          t: "Sur les égalités entre entiers, prenons pour règle primitive « de a = b, tirer a + 1 = b + 1 ». En l'appliquant deux fois, on obtient a + 1 + 1 = b + 1 + 1, que l'on lit a + 2 = b + 2 : la règle « de a = b, tirer a + 2 = b + 2 » est **dérivée**. Elle n'ajoute rien à ce qu'on peut démontrer ; on l'emploie comme raccourci.",
+        },
+        {
+          b: "rem",
+          titre: "les axiomes sont dans le langage, les règles hors du langage",
+          t: "Les axiomes sont des formules du langage ; les règles appartiennent au métalangage. On ne peut pas les faire entrer dans le langage sans régression : si l'on ajoutait le modus ponens comme un axiome (« si $φ$ et si $φ → ψ$, alors $ψ$ »), il faudrait encore une règle pour l'appliquer. C'est la régression de « Ce que la tortue dit à Achille » (Lewis Carroll, 1895).",
+        },
+        {
+          b: "h",
+          t: "De quoi sont faites les formules ?",
+        },
+        {
+          b: "p",
+          t: "Une formule est d'abord une suite de signes. Mais, pour que les théorèmes sur les formules soient des théorèmes de mathématiques ordinaires, on peut décider qu'une formule est un objet de la théorie des ensembles : on associe à chaque symbole un entier, et à chaque formule composée une suite finie d'objets déjà codés. Le choix du codage est arbitraire ; seul compte qu'il soit sans ambiguïté et que la formation des formules soit calculable. Le chapitre « Codage de Gödel et diagonalisation » en donne un autre, par des entiers.",
+        },
+        {
+          b: "ex",
+          titre: "un codage du calcul propositionnel",
+          t: "La lettre pᵢ est le couple (0, i). La négation a le numéro 1, l'implication 2, la disjonction 3, la conjonction 4 ; une formule composée est la suite formée du numéro de son connecteur et des codes de ses composantes. Ainsi ¬φ se code (1, φ) et φ → ψ se code (2, φ, ψ). La formule p₃ ∨ ¬p₁ devient (3, (0, 3), (1, (0, 1))), et la suite (2, (0, 1), (1, (0, 2))) code p₁ → ¬p₂. Ce codage fait apparaître l'arbre de la formule et se passe de parenthèses.",
+        },
+        {
+          b: "h",
+          t: "Deux systèmes qui ne sont pas des logiques",
+        },
+        {
+          b: "p",
+          t: "Un système formel n'a pas besoin de parler de logique. Voici deux exemples, où tout se fait par manipulation de symboles.",
+        },
+        {
+          b: "ex",
+          titre: "un système équationnel de Quine",
+          t: [
+            "Quine a proposé, dans les années 1930, un système où tout est équation entre expressions construites avec la seule soustraction. Deux axiomes : (A) x = x − (y − y) ; (B) x − (y − z) = z − (y − x). Deux règles : (S) substituer une même expression à toutes les occurrences d'une variable ; (R) si α = β est déjà dérivée, remplacer, où l'on veut, une occurrence de l'un des deux membres par l'autre (l'égalité étant symétrique, dans les deux sens).",
+            "On lit une dérivation ligne à ligne : chaque ligne porte un numéro, une équation, et une justification qui cite un axiome, un théorème précédent avec la substitution employée, ou deux équations dont l'une sert à remplacer un membre dans l'autre. En voici une, qui établit x = y − (y − x) :",
+          ],
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "x = x − (y − y) (axiome A).",
+            "x − (y − z) = z − (y − x) (axiome B).",
+            "x − (y − y) = y − (y − x) (ligne 2, en substituant y à z).",
+            "x = y − (y − x) (lignes 1 et 3 : dans la ligne 1, on remplace le membre x − (y − y) par y − (y − x)).",
+          ],
+        },
+        {
+          b: "rem",
+          t: "À aucun moment on n'a eu besoin de comprendre ce que veut dire la soustraction : c'est le trait d'un système formel. On attribue à Quine le résultat que ces deux axiomes engendrent toutes les équations vraies de ce fragment, ce qui ferait de lui un petit exemple de ce qu'on demande à un système : engendrer exactement les énoncés vrais (correction) et tous les énoncés vrais (complétude). Quand on remplace plusieurs variables d'un coup, la substitution est **simultanée** : on lit l'expression de départ une seule fois et on remplace chaque variable par son image, sans réexaminer ce qu'on vient d'écrire. Avec x remplacée par y et y par x, on échange les deux variables, ce qu'une suite de substitutions successives ne ferait pas.",
+        },
+        {
+          b: "ex",
+          titre: "un système de calcul : l'intégrale des polynômes",
+          t: [
+            "Pour des fonctions polynomiales, notons I(f, a, b) l'intégrale de f entre a et b. Axiomes : (A1) si f = f₁ + f₂, alors I(f, a, b) = I(f₁, a, b) + I(f₂, a, b) ; (A2) si f = −f₁, alors I(f, a, b) = −I(f₁, a, b) ; (A3) si f = c·f₁ (c constante), alors I(f, a, b) = c·I(f₁, a, b) ; (A4) si f = xⁿ, alors I(f, a, b) = (bⁿ⁺¹ − aⁿ⁺¹)/(n + 1) ; (A5) si a < b < c, alors I(f, a, c) = I(f, a, b) + I(f, b, c) ; (A6) I(f, a, b) = −I(f, b, a). Règles : modus ponens, remplacement des égaux par des égaux, substitution.",
+            "Pour f(x) = x³ − 7x² : I(f, 0, 1) = I(x³, 0, 1) + I(−7x², 0, 1) (A1) ; = 1/4 + I(−7x², 0, 1) (A4, n = 3) ; = 1/4 − 7·I(x², 0, 1) (A3, c = −7) ; = 1/4 − 7/3 (A4, n = 2) ; soit −25/12. À chaque ligne, on n'emploie qu'un axiome et un remplacement d'égaux.",
           ],
         },
         {
@@ -335,6 +477,33 @@ export const metalangage: Chapitre = {
           t: "Certains textes emploient « cohérence » pour la **correction** (si $Γ ⊢ φ$ alors $Γ ⊨ φ$), ou pour la satisfiabilité. Dans ce cours, *cohérent* ne veut dire qu'une chose : non contradictoire (sur le plan syntaxique). La propriété « tout ce qu'on démontre est valide » s'appelle la **correction** (en anglais *soundness*).",
         },
         {
+          b: "p",
+          t: "Chaque notion sémantique de la logique a un double syntaxique. Avant d'aller plus loin, voici la liste des couples, car on les rencontrera sans cesse.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Tautologie et théorème", t: "$⊨ φ$ (vraie partout) d'un côté, $⊢ φ$ (démontrable sans hypothèse) de l'autre." },
+            { titre: "Contradiction et formule inconsistante", t: "$φ$ n'a aucun modèle ; ou bien, côté preuve, on dérive $⊥$ de $φ$, ce qui revient à $⊢ ¬φ$." },
+            { titre: "Formule contingente", t: "Ni tautologie, ni contradiction. Côté preuve, on ne peut la définir que négativement (ni théorème, ni inconsistante), faute de procédure finie qui la certifie ; par table, une ligne vraie et une ligne fausse suffisent." },
+            { titre: "Équivalence et interdérivabilité", t: "$φ ≡ ψ$ d'un côté ; de l'autre, $φ ⊢ ψ$ et $ψ ⊢ φ$." },
+            { titre: "Insatisfiable et inconsistant (pour un ensemble)", t: "Aucun modèle ; ou bien $⊥$ dérivable. Un ensemble est **consistant** s'il n'est pas inconsistant, définition négative aussi." },
+            { titre: "Argument valide et argument prouvablement valide", t: "$Γ ⊨ φ$ d'un côté, $Γ ⊢ φ$ de l'autre." },
+          ],
+        },
+        {
+          b: "thm",
+          nom: "Contradiction et inconsistance",
+          t: [
+            "Pour toute formule $φ$ : $φ ⊢ ⊥$ si et seulement si $⊢ ¬φ$.",
+            "Un ensemble $Γ$ dérive $⊥$ si et seulement s'il dérive à la fois une formule $ψ$ et sa négation $¬ψ$ : les deux définitions de l'incohérence coïncident.",
+          ],
+          preuve: [
+            "(⇒) D'une dérivation de $⊥$ à partir de $φ$, on fait une sous-preuve d'hypothèse $φ$ qui atteint $⊥$ ; l'introduction de $¬$ donne $¬φ$ sans hypothèse. (⇐) De $⊢ ¬φ$ et de l'hypothèse $φ$, l'élimination de $¬$ donne $⊥$.",
+            "Si $Γ ⊢ ψ$ et $Γ ⊢ ¬ψ$, l'élimination de $¬$ donne $Γ ⊢ ⊥$. Réciproquement, si $Γ ⊢ ⊥$, l'explosion ($⊥$ d'où l'on tire n'importe quoi) donne $Γ ⊢ ψ$ et $Γ ⊢ ¬ψ$, pour toute formule $ψ$. ∎",
+          ],
+        },
+        {
           b: "thm",
           nom: "Réduction de la conséquence à l'insatisfiabilité",
           t: [
@@ -352,7 +521,21 @@ export const metalangage: Chapitre = {
         },
         {
           b: "p",
-          t: "Le **théorème de la déduction sémantique** du chapitre « Conséquence et équivalence » vaut au premier ordre : $Γ ∪ {φ} ⊨ ψ$ si et seulement si $Γ ⊨ φ → ψ$ (même preuve, avec des couples structure-assignation à la place des valuations). Sa version syntaxique, $Γ ∪ {φ} ⊢ ψ$ si et seulement si $Γ ⊢ φ → ψ$, est étudiée au chapitre « Comparer les systèmes de preuve ».",
+          t: "Prouver est facile à contrôler : une preuve est un objet fini, qu'on vérifie ligne à ligne. Réfuter est facile par un modèle : une structure suffit, alors que montrer qu'*aucune* preuve n'existe demande de raisonner sur toutes les preuves possibles. Le théorème de complétude ($⊢ φ$ si et seulement si $⊨ φ$) autorise donc à choisir la voie la plus commode (l'asymétrie est détaillée au chapitre « La correction »). Voici le bon choix pour chaque question.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "$φ$ est-elle valide ?", t: "Oui : une preuve sans hypothèse. Non : une structure qui la rend fausse." },
+            { titre: "$φ$ est-elle une contradiction ?", t: "Oui : une preuve de $¬φ$ (ou de $φ ⊢ ⊥$). Non : une structure qui la rend vraie." },
+            { titre: "$φ$ et $ψ$ sont-elles équivalentes ?", t: "Oui : deux preuves, de $φ ⊢ ψ$ et de $ψ ⊢ φ$. Non : une structure où l'une est vraie et l'autre fausse." },
+            { titre: "Un ensemble est-il satisfiable ?", t: "Oui : une structure qui rend toutes ses formules vraies. Non : une preuve de $⊥$ à partir de lui." },
+            { titre: "Un argument est-il valide ?", t: "Oui : une preuve de la conclusion à partir des prémisses. Non : un contre-modèle, qui rend les prémisses vraies et la conclusion fausse." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Le **théorème de la déduction sémantique** du chapitre « Conséquence et équivalence » vaut au premier ordre : $Γ ∪ {φ} ⊨ ψ$ si et seulement si $Γ ⊨ φ → ψ$ (même preuve, avec des couples structure-assignation à la place des valuations). Sa version syntaxique, $Γ ∪ {φ} ⊢ ψ$ si et seulement si $Γ ⊢ φ → ψ$, est étudiée au chapitre « Comparer les systèmes de preuve » (au premier ordre, elle exige que la dérivation ne généralise sur aucune variable libre de $φ$).",
         },
         {
           b: "retenir",
@@ -389,8 +572,31 @@ export const metalangage: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "une règle justifiée par le sens, employée sans le sens",
+          t: [
+            "On démontre une fois pour toutes, sur les entiers, que k × (a + b) = k × a + k × b. Ensuite, on développe (x + 2)(x + 3) avec des lettres, sans plus penser à des quantités : c'est un emploi purement syntaxique de la règle, qui remplace un motif d'écriture par un autre. Elle reste valable parce qu'on l'a justifiée au départ par le sens.",
+            "Il en va de même en logique : on établit l'équivalence $¬∀x Fx ≡ ∃x ¬Fx$ en regardant le sens (une notion sémantique) ; ensuite, on l'applique comme une règle d'écriture. Les règles de déduction sont de même justifiées par le sens (elles préservent la vérité), puis appliquées mécaniquement : c'est ce que garantit la correction du système. Les mathématiciens passent sans cesse de l'un à l'autre : repérer la structure logique de « si un nombre premier p divise ab, alors p divise a ou p divise b » aide à la comprendre, et la comprendre aide à repérer cette structure.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "même construction, sens différents",
+          t: "Les deux énoncés « n est premier et n est impair » et « si n est premier alors n est impair » ont la même construction syntaxique : deux propositions reliées par un connecteur. L'usage mathématique leur donne pourtant des interprétations différentes : le second est souvent lu comme universel (« pour tout n »), et il est alors faux, par n = 2. L'étude de la syntaxe, de la sémantique et de leur relation est précisément l'objet de la logique ; les mathématiciens, eux, ne surveillent la syntaxe qu'en cas d'ambiguïté.",
+        },
+        {
           b: "p",
           t: "Chaque notion syntaxique a un jumeau sémantique : *théorème* et *formule valide*, *conséquence prouvable* et *conséquence logique*, *cohérent* et *satisfiable*. La question centrale de la métathéorie est de savoir si ces jumeaux coïncident. Ils ne coïncident pas toujours, et c'est ce qui fait l'intérêt du sujet : pour le premier ordre, oui (correction et complétude) ; pour le second ordre avec sémantique pleine, non (aucun système effectif ne capture $⊨$) ; pour l'arithmétique, les théorèmes d'incomplétude montrent un écart entre « vrai dans ℕ » et « démontrable dans une théorie donnée ».",
+        },
+        {
+          b: "histoire",
+          titre: "Boole : un formalisme né de l'intuition",
+          t: "George Boole (*Les lois de la pensée*, 1854) pose deux conditions à l'usage des signes : leur interprétation est conventionnelle, mais, dans un même raisonnement, on ne change jamais le sens fixé ; et les lois du calcul ne reposent que sur le sens préalablement fixé des symboles. Un signe est ainsi une marque arbitraire, d'interprétation fixée, combinable à d'autres selon des lois qui dépendent de leurs interprétations. On retrouve les deux contraintes dans la logique moderne : une interprétation fixée une fois pour toutes dans un contexte (pas d'équivoque), et des règles justifiées par l'interprétation (la correction). Le va-et-vient est celui des deux niveaux : on interprète (sémantique), on calcule sans interpréter (syntaxe), puis on réinterprète le résultat. Les règles du calcul n'ont pas été choisies au hasard : elles ont été trouvées en observant ce que l'esprit fait quand il raisonne. Le formalisme garantit la validité et allège le raisonnement ; il ne remplace pas l'intuition, et n'est pas non plus inférieur à elle : un formalisme fécond s'élabore à partir de l'intuition.",
+        },
+        {
+          b: "rem",
+          titre: "des logiques déséquilibrées",
+          t: "Pour une logique donnée, la syntaxe et la sémantique ne s'accordent pas toujours. Dans un cas, on a des règles de preuve mais aucune sémantique à la fois correcte, complète et simple : c'est l'impression que donnait la logique intuitionniste avant les modèles de Kripke. Dans l'autre, la sémantique est naturelle mais aucun système de preuve fini ne lui correspond : c'est le second ordre à sémantique pleine (chapitre « Ni complétude, ni compacité » de la logique du second ordre). La logique classique du premier ordre a les deux, et ils coïncident.",
         },
         {
           b: "histoire",
@@ -454,6 +660,11 @@ export const metalangage: Chapitre = {
         {
           b: "p",
           t: "Dans quel langage démontre-t-on les métathéorèmes ? Dans le **métalangage** : mathématiques ordinaires, avec la théorie des ensembles, les entiers, les suites finies et la récurrence. Les ressources exigées varient : la correction n'emploie que des raisonnements élémentaires ; la preuve de Henkin de la complétude emploie le lemme de Zorn ou l'axiome du choix pour un langage non dénombrable. Hilbert voulait que la métamathématique n'emploie que des moyens *finitaires*, plus sûrs que les mathématiques qu'elle étudie ; les théorèmes d'incomplétude ont limité cette ambition.",
+        },
+        {
+          b: "rem",
+          titre: "pour aller plus loin",
+          t: "Trois lectures, en anglais : G. Hunter, *Metalogic: An Introduction to the Metatheory of Standard First-Order Logic* (1971), une introduction progressive ; S. C. Kleene, *Mathematical Logic* (1967), un traité classique ; P. Teller, *A Modern Formal Logic Primer* (1989), un cours élémentaire.",
         },
       ],
     },
@@ -580,6 +791,27 @@ export const metalangage: Chapitre = {
       pourquoi: "À partir de MI : (R1) donne MIU (le mot finit par I) ; (R2) donne MII ; (R3) ne s'applique pas (il n'y a pas trois I) ; (R4) non plus (pas de UU). Deux mots : MIU et MII.",
     },
     {
+      id: "mt40",
+      niveau: 1,
+      notions: ["usage-mention"],
+      type: "qcm",
+      question: "Quelle phrase est correcte ?",
+      options: [
+        { t: "« Paris » a cinq lettres.", juste: true, pourquoi: "On parle du mot : il est mentionné, donc entre guillemets. La ville, elle, n'a pas de lettres." },
+        { t: "Paris a cinq lettres.", pourquoi: "Sans guillemets, le mot est employé et désigne la ville, qui n'a pas de lettres : la phrase est fausse ou absurde." },
+        { t: "Paris est « la capitale de la France ».", pourquoi: "Ici, on parle bien de la ville, non du mot : les guillemets seraient trompeurs." },
+      ],
+    },
+    {
+      id: "mt41",
+      niveau: 1,
+      notions: ["regles-notation"],
+      type: "vraifaux",
+      affirmation: "On peut voir un axiome comme une règle sans prémisse.",
+      juste: true,
+      pourquoi: "Une règle à prémisses transforme des formules déjà écrites ; une règle sans prémisse en pose une de plus : « on peut toujours écrire cette formule ». C'est ce qu'est un axiome, qui, dans la notation à barre, n'a rien au-dessus de la barre.",
+    },
+    {
       id: "mt6",
       niveau: 2,
       notions: ["systeme-formel", "derivation"],
@@ -691,6 +923,69 @@ export const metalangage: Chapitre = {
       ]
     },
     {
+      id: "mt42",
+      niveau: 2,
+      notions: ["usage-mention"],
+      type: "vraifaux",
+      affirmation: "Les guillemets de mention servent à rapporter les paroles de quelqu'un : « “Paris” » est le nom du mot « Paris », un nom d'un nom.",
+      juste: false,
+      pourquoi: "La première partie est fausse : les guillemets de mention ne rapportent pas des paroles, ils servent à parler du mot. La seconde est exacte (« “Paris” » est un nom du mot « Paris »), et on peut itérer : chaque niveau exige ses guillemets.",
+    },
+    {
+      id: "mt43",
+      niveau: 2,
+      notions: ["usage-mention"],
+      type: "qcm",
+      question: "« Il a dit : “le fumier sent mauvais”, et tout ce qu'il dit sort de sa bouche, donc du fumier sortait de sa bouche. » Quelle est l'erreur ?",
+      options: [
+        { t: "On passe de la mention du mot « fumier » à l'usage du mot, c'est-à-dire de la chose désignée.", juste: true, pourquoi: "Ce qui sort de la bouche, c'est le mot, non la chose qu'il désigne." },
+        { t: "Le fumier ne sent pas mauvais.", pourquoi: "L'odeur du fumier n'est pas en cause : l'erreur est de logique, non de fait." },
+        { t: "La conclusion est une tautologie.", pourquoi: "Ce n'est pas une tautologie : c'est un raisonnement qui joue sur deux emplois du même mot." },
+      ],
+    },
+    {
+      id: "mt44",
+      niveau: 2,
+      notions: ["codage-formules"],
+      type: "qcm",
+      question: "Avec le codage (négation = 1, implication = 2, disjonction = 3, conjonction = 4, lettre pᵢ = (0, i)), quelle formule code (2, (0, 1), (1, (0, 2))) ?",
+      options: [
+        { t: "p₁ → ¬p₂", juste: true, pourquoi: "Le numéro 2 est celui de l'implication ; son premier terme (0, 1) est p₁ ; son second terme (1, (0, 2)) est la négation (numéro 1) de p₂." },
+        { t: "¬p₁ → p₂", pourquoi: "La négation porte sur (0, 2), donc sur p₂, et non sur p₁." },
+        { t: "p₁ ∨ ¬p₂", pourquoi: "Le numéro de la disjonction est 3 ; ici, le premier numéro est 2." },
+      ],
+    },
+    {
+      id: "mt45",
+      niveau: 2,
+      notions: ["inconsistance", "coherence"],
+      type: "vraifaux",
+      affirmation: "Un ensemble $Γ$ qui dérive à la fois une formule $ψ$ et sa négation $¬ψ$ dérive $⊥$ ; réciproquement, un ensemble qui dérive $⊥$ dérive toute formule.",
+      juste: true,
+      pourquoi: "Si $Γ ⊢ ψ$ et $Γ ⊢ ¬ψ$, l'élimination de la négation donne $⊥$. Réciproquement, de $⊥$ on tire n'importe quelle formule (explosion), donc $ψ$ et $¬ψ$. Les deux définitions de l'incohérence coïncident.",
+    },
+    {
+      id: "mt46",
+      niveau: 2,
+      notions: ["lexique-meta"],
+      type: "qcm",
+      question: "Que désigne le *Soundness Theorem* d'un manuel anglophone ?",
+      options: [
+        { t: "Le théorème de correction (ou de validité) : si $Γ ⊢ φ$, alors $Γ ⊨ φ$.", juste: true, pourquoi: "*Sound* se traduit par « correct » (ou « solide »)." },
+        { t: "Le théorème de complétude.", pourquoi: "Il s'appelle *Completeness Theorem* : c'est la réciproque." },
+        { t: "Le théorème de compacité.", pourquoi: "Il s'appelle *Compactness Theorem*." },
+      ],
+    },
+    {
+      id: "mt47",
+      niveau: 2,
+      notions: ["lexique-meta"],
+      type: "vraifaux",
+      affirmation: "Dans un manuel qui emploie ⊂ pour l'inclusion large, la phrase « une partie finie Γ₀ ⊂ Γ » autorise Γ₀ = Γ.",
+      juste: true,
+      pourquoi: "Avec ⊂ au sens large, Γ₀ ⊂ Γ veut seulement dire que tout élément de Γ₀ est dans Γ. Pour exclure l'égalité, on écrit ⊊ (inclusion stricte). Dans ce cours, c'est ⊆ qui note l'inclusion large.",
+    },
+    {
       id: "mt13",
       niveau: 3,
       notions: ["usage-mention", "langage-objet"],
@@ -789,6 +1084,102 @@ export const metalangage: Chapitre = {
       ],
     },
     {
+      id: "mt48",
+      niveau: 3,
+      notions: ["roles-metalangage", "langage-objet"],
+      type: "vraifaux",
+      affirmation: "« Langage-objet » et « métalangage » désignent deux sortes de langues : le français est toujours un métalangage et les formules sont toujours un langage-objet.",
+      juste: false,
+      pourquoi: "Ce sont deux rôles : le français peut être langage-objet (quand on étudie sa grammaire avec des formules) et un langage formel peut servir de métalangage. Le danger apparaît quand une même langue joue les deux rôles à la fois, sans guillemets : on peut alors tomber dans le paradoxe du menteur.",
+    },
+    {
+      id: "mt49",
+      niveau: 3,
+      notions: ["roles-metalangage"],
+      type: "qcm",
+      question: "Pourquoi n'y a-t-il pas de cercle vicieux à démontrer le théorème de complétude en français mathématique ?",
+      options: [
+        { t: "Parce qu'on distingue le niveau où l'on démontre (le raisonnement ordinaire, le métalangage) du niveau dont on parle (le système formel).", juste: true, pourquoi: "On emploie une logique d'usage, informelle, qui précède la théorie construite ; on peut ensuite l'étudier à son tour (métamathématique)." },
+        { t: "Parce que la complétude est évidente.", pourquoi: "Elle ne l'est pas : c'est un grand théorème, dont la preuve demande une construction." },
+        { t: "Parce que le français est lui-même un système formel.", pourquoi: "Faux : le raisonnement d'usage n'est pas formalisé ; ce qu'on formalise est un modèle de la preuve, non la preuve rédigée." },
+      ],
+    },
+    {
+      id: "mt50",
+      niveau: 3,
+      notions: ["regles-notation"],
+      type: "qcm",
+      question: "À partir de la règle primitive « de a = b, tirer a + 1 = b + 1 », la règle « de a = b, tirer a + 2 = b + 2 » est :",
+      options: [
+        { t: "dérivée : on applique deux fois la règle primitive.", juste: true, pourquoi: "On obtient a + 1 + 1 = b + 1 + 1, que l'on lit a + 2 = b + 2 ; la nouvelle règle est un raccourci qui n'ajoute rien aux théorèmes." },
+        { t: "un axiome.", pourquoi: "Un axiome n'a pas de prémisse ; ici, la prémisse est a = b." },
+        { t: "incorrecte.", pourquoi: "Elle est correcte : elle préserve l'égalité." },
+      ],
+    },
+    {
+      id: "mt51",
+      niveau: 3,
+      notions: ["codage-formules"],
+      type: "qcm",
+      question: "Avec le même codage, quel est le code de p₃ ∨ ¬p₁ ?",
+      options: [
+        { t: "(3, (0, 3), (1, (0, 1)))", juste: true, pourquoi: "Le numéro de la disjonction est 3, suivi du code de p₃, (0, 3), et du code de ¬p₁, (1, (0, 1))." },
+        { t: "(3, (0, 1), (1, (0, 3)))", pourquoi: "Les indices sont échangés : p₃ doit venir avant ¬p₁." },
+        { t: "(1, (3, (0, 3), (0, 1)))", pourquoi: "La négation ne porte que sur p₁, non sur toute la disjonction." },
+      ],
+    },
+    {
+      id: "mt52",
+      niveau: 3,
+      notions: ["systemes-exemples"],
+      type: "qcm",
+      question: "Dans le système de Quine, on substitue y à z dans l'axiome (B) : x − (y − z) = z − (y − x). Quelle équation obtient-on ?",
+      options: [
+        { t: "x − (y − y) = y − (y − x)", juste: true, pourquoi: "On remplace toutes les occurrences de z par y : le membre de gauche devient x − (y − y), celui de droite y − (y − x)." },
+        { t: "x − (y − y) = x − (y − x)", pourquoi: "Dans le membre de droite, z est remplacé par y au début : on obtient y − (y − x), non x − (y − x)." },
+        { t: "x − (z − z) = z − (z − x)", pourquoi: "C'est la substitution de z à y, non de y à z." },
+      ],
+    },
+    {
+      id: "mt53",
+      niveau: 3,
+      notions: ["systemes-exemples"],
+      type: "vraifaux",
+      affirmation: "Substituer simultanément x par y et y par x dans l'expression x − y donne y − x, alors que deux substitutions successives (d'abord x par y, puis y par x) donnent x − x.",
+      juste: true,
+      pourquoi: "En simultané, on lit l'expression une fois et on remplace chaque variable par son image : x − y devient y − x. En deux temps, x − y devient y − y, puis x − x.",
+    },
+    {
+      id: "mt54",
+      niveau: 3,
+      notions: ["inconsistance"],
+      type: "vraifaux",
+      affirmation: "Pour toute formule $φ$ : $φ ⊢ ⊥$ si et seulement si $⊢ ¬φ$.",
+      juste: true,
+      pourquoi: "(⇒) Une dérivation de $⊥$ à partir de l'hypothèse $φ$ devient, par l'introduction de $¬$, une dérivation de $¬φ$ sans hypothèse. (⇐) De $⊢ ¬φ$ et de l'hypothèse $φ$, l'élimination de $¬$ donne $⊥$.",
+    },
+    {
+      id: "mt55",
+      niveau: 3,
+      notions: ["choix-methode"],
+      type: "qcm",
+      question: "Pour montrer que deux formules ne sont pas équivalentes, le plus commode est de :",
+      options: [
+        { t: "trouver une structure où l'une est vraie et l'autre fausse.", juste: true, pourquoi: "Un contre-modèle suffit ; chercher à prouver qu'aucune preuve n'existe serait bien plus difficile." },
+        { t: "essayer longtemps de dériver l'une de l'autre sans y parvenir.", pourquoi: "Un échec ne prouve rien : la preuve qu'on n'a pas trouvée existe peut-être." },
+        { t: "vérifier qu'elles ont le même nombre de symboles.", pourquoi: "Rien à voir avec l'équivalence." },
+      ],
+    },
+    {
+      id: "mt56",
+      niveau: 3,
+      notions: ["syntaxe-semantique", "lexique-meta"],
+      type: "vraifaux",
+      affirmation: "Le signe ⊢ vient du « trait de jugement » de l'*Idéographie* de Frege (1879), où il affirme qu'un contenu est vrai.",
+      juste: true,
+      pourquoi: "Frege fait précéder le trait de contenu d'un trait vertical qui signifie « ce contenu est affirmé ». Russell et Whitehead gardent ⊢ dans les *Principia* ; les manuels modernes en ont fait le signe de la dérivabilité.",
+    },
+    {
       id: "mt21",
       niveau: 4,
       notions: ["fleches", "proprietes-conseq"],
@@ -884,6 +1275,51 @@ export const metalangage: Chapitre = {
       affirmation: "Le signe $⊢$ a exactement le même sens dans « $Γ ⊢ φ$ » (dérivabilité), dans un séquent « $Γ ⊢ Δ$ » et dans « $S ⊢ □$ » (résolution).",
       juste: false,
       pourquoi: "Dans « $Γ ⊢ φ$ », on affirme qu'une dérivation existe dans un système. Un séquent est un objet qu'on écrit sans l'affirmer : on peut écrire un séquent non valide. Dans « $S ⊢ □$ », on affirme que l'ensemble de clauses S se réfute par résolution. Les trois emplois sont voisins, mais pas identiques."
+    },
+    {
+      id: "mt57",
+      niveau: 4,
+      notions: ["syntaxe-semantique"],
+      type: "qcm",
+      question: "Quelle est la place de l'équivalence $¬∀x Fx ≡ ∃x ¬Fx$ dans l'articulation de la syntaxe et de la sémantique ?",
+      options: [
+        { t: "On l'établit par le sens (c'est une notion sémantique), puis on l'applique comme une règle d'écriture, sans plus penser au sens.", juste: true, pourquoi: "C'est l'articulation générale : les règles sont justifiées par le sens, puis employées mécaniquement ; la correction du système garantit que cet emploi ne trompe pas." },
+        { t: "Elle est purement syntaxique : on la démontre sans jamais regarder la vérité.", pourquoi: "Elle est justifiée par la vérité (elle exprime que « pas tous » équivaut à « au moins un qui non »)." },
+        { t: "Elle est purement sémantique : on ne peut jamais l'employer comme règle d'écriture.", pourquoi: "On l'emploie constamment ainsi, par exemple en forme prénexe." },
+      ],
+    },
+    {
+      id: "mt58",
+      niveau: 4,
+      notions: ["choix-methode", "fleches"],
+      type: "qcm",
+      question: "Pour montrer qu'un ensemble de formules n'est pas satisfiable, on peut :",
+      options: [
+        { t: "dériver $⊥$ à partir de lui (cela marche par la correction).", juste: true, pourquoi: "Si $Γ ⊢ ⊥$, alors $Γ ⊨ ⊥$ : aucune structure ne satisfait $Γ$. Réciproquement, par la complétude, un ensemble insatisfiable dérive $⊥$." },
+        { t: "exhiber une structure qui le rend vrai.", pourquoi: "Ce serait au contraire montrer qu'il est satisfiable." },
+        { t: "tester quelques structures et constater qu'aucune ne convient.", pourquoi: "Quelques échecs ne prouvent rien : il y a une infinité de structures." },
+      ],
+    },
+    {
+      id: "mt59",
+      niveau: 4,
+      notions: ["systemes-exemples"],
+      type: "nombre",
+      question: "Avec les axiomes de l'intégrale polynomiale, I(f, 0, 1) = 1/4 − 7/3 pour f(x) = x³ − 7x². Quelle est la valeur de 12 × I(f, 0, 1) ?",
+      reponse: -25,
+      pourquoi: "I(x³, 0, 1) = 1/4 (axiome A4, n = 3) et I(x², 0, 1) = 1/3 (n = 2), d'où I(f, 0, 1) = 1/4 − 7/3 = 3/12 − 28/12 = −25/12 ; multiplié par 12, on obtient −25.",
+    },
+    {
+      id: "mt60",
+      niveau: 4,
+      notions: ["roles-metalangage", "systeme-formel"],
+      type: "qcm",
+      question: "Quelle idée résume la « maquette » ?",
+      options: [
+        { t: "Un système formel est un modèle de l'activité mathématique, qu'on étudie avec rigueur sans le confondre avec elle.", juste: true, pourquoi: "Comme un espace vectoriel de dimension 3 modélise l'espace physique : on démontre des théorèmes sur la maquette, et l'on en tire des enseignements sur l'original." },
+        { t: "Les mathématiciens écrivent leurs preuves en formules.", pourquoi: "Ils ne le font pas : ce qui est formalisé est un modèle de la preuve, non la preuve rédigée." },
+        { t: "La logique est un jeu de symboles sans rapport avec les mathématiques.", pourquoi: "Elle en est au contraire un modèle mathématique." },
+      ],
     },
     {
       id: "mt28",

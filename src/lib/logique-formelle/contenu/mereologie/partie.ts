@@ -47,6 +47,11 @@ export const partie: Chapitre = {
       "id": "signes-partie",
       "nom": "P, Pp, ⊆, ⊂, ∈, ≤ : la partie et ses cousins graphiques"
     },
+    { id: "aliquote", nom: "Élément et partie aliquote : deux autres sens du mot « partie »" },
+    { id: "notations-simons", nom: "Les notations de Simons (<<, <, o, Ɩ, ι, σ, τ, π)" },
+    { id: "razi-attribut", nom: "Rāzī : attributs et entités méréologiques, corrélatifs et opposés, les quatre cas, le vocabulaire arabe" },
+    { id: "razi-immediat", nom: "Rāzī : partité et totalité sont des concepts immédiats (badīhī)" },
+    { id: "razi-coextension", nom: "Rāzī : [1.1], [2.1], la coextension et l'objection du feu" },
   ],
   sections: [
     {
@@ -76,7 +81,14 @@ export const partie: Chapitre = {
             { titre: "Portion", t: "Un morceau du gâteau, une région du pays : la partie n'est délimitée que par la coupe qu'on fait." },
             { titre: "Dimension ou moment", t: "La couleur ou la forme d'une chose, la phase d'un processus : on parle ici de « partie » faute de mieux ; Husserl les appelle des *moments*, et la plupart des méréologues ne les comptent pas." },
             { titre: "Membre d'un ensemble", t: "Aristote est « membre » de l'Académie, mais l'appartenance n'est pas la partie : voir l'encadré suivant." },
+            { titre: "Élément (constituant)", t: "Ce qui, combiné à d'autres, forme un nouvel assemblage : l'atome d'hydrogène dans la molécule d'eau, la brique dans le mur. Ce sens-là est bien celui d'une partie. Il ne faut pas le confondre avec l'« élément d'un ensemble », qui est l'appartenance : la brique est une partie du mur, alors que Platon n'est qu'un élément de l'ensemble de ses disciples." },
+            { titre: "Partie aliquote", t: "Un sens arithmétique, très ancien : une partie qui **mesure** le tout, c'est-à-dire qui y est contenue un nombre entier de fois. Pour un entier $n$, les parties aliquotes sont ses diviseurs strictement plus petits que $n$ : 1, 2 et 3 sont les parties aliquotes de 6, et leur somme est 6 (un nombre dit **parfait**). Le tiers d'un gâteau est aliquote de ce gâteau ; une part quelconque, coupée au hasard, ne l'est pas." },
           ],
+        },
+        {
+          b: "ex",
+          titre: "la goutte et l'océan",
+          t: "Verse une goutte d'eau dans l'océan. Une thèse soutenue en métaphysique de la matière dit que l'eau de la goutte ne cesse pas d'exister : elle cesse seulement d'être *une goutte*, un individu délimité. Ce qui fait d'une portion d'eau tantôt une goutte, tantôt une partie de l'océan relève alors d'une individuation **circonstancielle** : les limites de la portion tiennent à la coupe qu'on fait, non à la matière elle-même. C'est exactement le cas de la « Portion » ci-dessus. La question de savoir si une partie persiste une fois détachée ou fondue reparaît avec l'essentialisme méréologique (voir le chapitre « Composition, coïncidence, et Rāzī »).",
         },
         {
           b: "piege",
@@ -94,16 +106,17 @@ export const partie: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Le thème est ancien : Platon se demande dans le *Théétète* si un tout est identique à la totalité de ses parties, Aristote distingue dans la *Métaphysique* (livre Δ) plusieurs sens de « partie » et de « tout ». La scolastique et la tradition du kalām y reviennent sans cesse (voir plus bas). Mais la théorie formelle date de la fin du XIXᵉ et du XXᵉ siècle.",
+          t: "Le thème est aussi ancien que la philosophie. Platon traite des touts et des parties dans le *Parménide* (l'un et ses parties) et se demande dans le *Théétète* si un tout est identique à la totalité de ses parties ; Aristote distingue dans la *Métaphysique* (livre Δ) plusieurs sens de « partie » et de « tout ». Le Moyen Âge prolonge cette réflexion : le *De divisione* de Boèce, puis Abélard, Thomas d'Aquin, Duns Scot et Guillaume d'Ockham (voir l'étude de D. P. Henry, *Medieval Mereology*, 1991), et la tradition du kalām y revient sans cesse (voir plus bas). Chez les modernes, Leibniz et Kant s'y intéressent aussi, sans en tirer de théorie d'ensemble. La théorie formelle, elle, date de la fin du XIXᵉ et du XXᵉ siècle.",
         },
         {
           b: "histoire",
           titre: "Les étapes de la théorie",
           t: [
-            "**Brentano et Husserl.** Dans la troisième des *Recherches logiques* (1901), « Sur la doctrine des touts et des parties », Husserl distingue les **morceaux** (*Stücke*), parties qui peuvent exister indépendamment du tout, et les **moments**, parties dépendantes (la couleur d'une surface ne se détache pas d'elle). Il énonce des lois sur la dépendance et la fondation : c'est une méréologie *a priori*, sans formalisme.",
+            "**Brentano et Husserl.** Franz Brentano est le premier à proposer une analyse systématique des touts et des parties, dans sa *Kategorienlehre* (publiée après sa mort, en 1933 ; traduction anglaise *The Theory of Categories*, 1981), mais sans la formaliser ni l'axiomatiser. Son élève Husserl en donne une théorie pure, systématique et semi-formalisée, mais ni symbolisée ni axiomatisée. Dans la troisième des *Recherches logiques* (1901 ; seconde édition en 1913), « Sur la doctrine des touts et des parties », il distingue les **morceaux** (*Stücke*), parties qui peuvent exister indépendamment du tout, et les **moments**, parties dépendantes (la couleur d'une surface ne se détache pas d'elle). Il énonce des lois sur la dépendance et la fondation : c'est une méréologie *a priori*, sans formalisme.",
             "**Stanisław Leśniewski** (1886-1939) publie en 1916 les *Fondements de la théorie générale des ensembles* (*Podstawy ogólnej teorii mnogości*), première théorie formelle de la partie. Il invente le nom *mereologia* en 1927 et l'enchâsse, avec la « Protothétique » et l'« Ontologie », dans un système de logique fondé sur ses propres règles. La primitive y a varié : la partie propre en 1916, puis l'« ingrédient » (la partie au sens large).",
             "**Alfred Tarski** (élève de Leśniewski) donne en 1929 une version géométrique (« Les fondements de la géométrie des solides ») et montre ensuite (1935, puis dans un appendice de 1937 au livre de J. H. Woodger) comment la méréologie extensionnelle correspond à une algèbre de Boole privée de son zéro : voir le chapitre « Sommes et fusions ».",
-            "**Henry S. Leonard et Nelson Goodman** publient en 1940 « The Calculus of Individuals and Its Uses ». C'est la même théorie, mais écrite dans la logique ordinaire du premier ordre, sans l'appareil de Leśniewski, avec un but philosophique précis, le nominalisme : parler de touts sans parler de classes. Goodman la reprend en 1951 dans *The Structure of Appearance*, avec le chevauchement comme primitive.",
+            "**Henry S. Leonard et Nelson Goodman** publient en 1940 « The Calculus of Individuals and Its Uses ». C'est la même théorie, mais écrite dans la logique ordinaire du premier ordre, sans l'appareil de Leśniewski, avec un but philosophique précis, le nominalisme : parler de touts sans parler de classes. Leur but n'est pas, comme celui de Leśniewski, d'éviter le paradoxe de Russell, mais de formaliser les rapports de la partie au tout dans un langage clair, pour éclairer des problèmes philosophiques. La théorie est comparable à l'algèbre de Boole des classes, mais refuse de poser une classe nulle : elle garde les opérations booléennes sans élément « zéro » dont le produit avec $x$ serait nul. Goodman la reprend en 1951 dans *The Structure of Appearance*, sans aucune classe, ce qui répond pleinement à l'exigence nominaliste, avec le chevauchement comme primitive.",
+            "**Trois formulations d'une même théorie.** La méréologie de Leśniewski ne s'appuie pas sur la logique usuelle du premier ordre. Sa **Protothétique** est un calcul des propositions étendu (on y quantifie sur les propositions et sur les fonctions propositionnelles) ; son **Ontologie** est un calcul des noms, qui tient la place du calcul des prédicats ; la méréologie est bâtie au-dessus des deux. Leonard et Goodman, puis Simons, reprennent la théorie dans la logique standard des prédicats du premier ordre. On dit les trois systèmes équivalents au sens où l'on peut traduire les théorèmes de l'un en théorèmes des autres ; ils ne sont pas rigoureusement identiques, car leurs primitives et leurs logiques diffèrent.",
             "**Peter Simons**, *Parts : A Study in Ontology* (1987), en donne l'exposé de référence, avec la hiérarchie des systèmes (M, MM, EM, GEM) étudiée au chapitre suivant. **Casati et Varzi**, *Parts and Places* (1999), relient la partie à l'espace ; **Varzi** a écrit l'article « Mereology » de la *Stanford Encyclopedia of Philosophy*, et **Cotnoir et Varzi** un manuel (*Mereology*, 2021).",
           ],
         },
@@ -123,6 +136,15 @@ export const partie: Chapitre = {
           ],
         },
         {
+          b: "p",
+          t: "Voici pourquoi le paradoxe disparaît pour les classes collectives. Il reposait sur une classe qui ne s'appartient pas à elle-même (« la classe de toutes les classes qui ne s'appartiennent pas »). Chez Leśniewski, la relation de partie tient la place de l'appartenance, et elle est **réflexive** : un tout est toujours partie de lui-même. Le tout qu'on voudrait appeler « la classe collective des objets qui ne sont pas parties d'eux-mêmes » n'aurait donc aucun objet à rassembler, puisqu'il n'y a aucun objet de cette sorte ; or il n'y a pas de tout sans parties. Cet objet n'existe pas, et aucune contradiction ne s'ensuit.",
+        },
+        {
+          b: "rem",
+          titre: "les « monstres ontologiques »",
+          t: "Du même coup, Leśniewski écarte deux « monstres » de la théorie des classes : la **classe vide** (un tout sans partie n'existe pas) et la **classe unitaire distincte de son élément** (un tout qui n'a qu'une seule partie est cette partie). L'innocence de la somme, dont on reparle plus loin (voir le chapitre « Sommes et fusions »), repose sur le même refus : rassembler des parties ne crée pas un objet d'un autre genre qu'elles.",
+        },
+        {
           b: "rem",
           t: "L'ensemble est donc, pour Leśniewski, l'objet obtenu en rassemblant des parties, non un objet d'un autre genre qu'elles. La méréologie n'est pas pour autant une théorie des ensembles au rabais : elle ne distingue pas un objet de son singleton, ni un ensemble de ses éléments, et ne connaît pas d'ensemble vide. Elle est plus faible sur certains points (on ne construit pas les nombres avec elle) et exprime d'autres choses (la composition des objets concrets).",
         },
@@ -135,6 +157,10 @@ export const partie: Chapitre = {
         {
           b: "p",
           t: "On adopte comme prédicat primitif $P(x, y)$, lu « $x$ est une partie de $y$ » (« $x$ est un ingrédient de $y$ » chez Leśniewski). Le sens est **large** : toute chose est une partie d'elle-même. Les autres notions s'en définissent, sans symbole nouveau : ce sont des abréviations de formules du premier ordre.",
+        },
+        {
+          b: "p",
+          t: "**De quoi parle-t-on ?** Dans le système S de Simons, on exclut les ensembles : les variables $x$, $y$, $z$ parcourent des **objets**, des particuliers concrets (ni des classes, ni des fonctions, ni des attributs). Les auteurs ne les nomment pas de la même façon : Leśniewski dit « ingrédients » ou « objets », Leonard et Goodman « individus » ; on dira ici « objets ». L'identité est un symbole logique, présupposé par la théorie, et non défini à partir de la relation de partie.",
         },
         {
           b: "def",
@@ -207,12 +233,25 @@ export const partie: Chapitre = {
         {
           b: "ex",
           titre: "des exemples vivants",
-          t: "La France et l'Europe chevauchent la Normandie (qui est une partie des deux) ; la Normandie est une partie propre de la France. La France et le Brésil sont disjoints. Un chat et le tapis où il dort sont disjoints (le chat est *sur* le tapis, non *dans* lui). Mais la page 12 et le chapitre 2 du livre chevauchent si le chapitre commence à la page 12.",
+          t: "La France et l'Europe chevauchent la Normandie (qui est une partie des deux) ; la Normandie est une partie propre de la France. La France et le Brésil sont disjoints. Un chat et le tapis où il dort sont disjoints (le chat est *sur* le tapis, non *dans* lui). Mais la page 12 et le chapitre 2 du livre chevauchent si le chapitre commence à la page 12. Une région et un pays se chevauchent et la région peut être en plus une partie propre du pays : la région Provence-Alpes-Côte d'Azur et la France partagent le département du Var (la région chevauche la France et en est une partie propre ; comme toute chose, elle est aussi partie d'elle-même). Autre exemple, qui suppose qu'on compte la frontière comme une partie (choix contesté, voir l'encadré suivant) : lorsqu'une cellule-œuf se divise en deux cellules, on peut dire qu'elles se chevauchent par la membrane qu'elles partagent.",
         },
         {
           b: "piege",
           titre: "chevaucher n'est pas toucher",
           t: "La méréologie pure ne connaît pas le contact. Deux pays qui ont une frontière commune ne chevauchent que si l'on compte la frontière comme une partie des deux, ce qui est un choix contesté (Brentano, Casati et Varzi : voir « Atomes et divisibilité sans fin », la méréotopologie). Dans le dessin ci-dessus, $O$ se lit seulement dans $P$.",
+        },
+        {
+          b: "h",
+          t: "Autres notations, celles de Simons",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Les relations", t: "Dans *Parts* (1987), la partie propre s'écrit *x << y*, la partie *x < y*, le chevauchement *x o y* (un petit o) et la disjonction *x Ɩ y* (aujourd'hui plutôt *x ⊥ y*). Elles valent respectivement $Pp(x, y)$, $P(x, y)$, $O(x, y)$ et $D(x, y)$." },
+            { titre: "Les opérations", t: "Produit *x·y*, somme *x + y*, différence *x – y*, univers *U*, complément *x̄* (égal à *U – x*), atome *At x*. Le sens de ces opérations est donné au chapitre « Sommes et fusions »." },
+            { titre: "Les opérateurs sur une condition F", t: "*z τx[Fx]* : « $z$ est une limite supérieure des $F$ » ; *σ'x[Fx]* : la limite supérieure moindre des $F$ ; *σx[Fx]* : la somme des $F$ ; *πx[Fx]* : leur produit. Enfin la relation « $x$ et $y$ sont reliés par une chaîne de chevauchements » se note avec un petit o suivi d'une étoile (voir « Les systèmes méréologiques »)." },
+            { titre: "La logique employée", t: "Simons écrit ⊃, ≡ et ~ là où le site écrit $→$, $↔$ et $¬$. *E!t* se lit « $t$ existe et est unique » et équivaut à *∃!z(z = t)*. Le descripteur défini *(ιz)φ* se lit « l'unique $z$ tel que $φ$ » (voir le chapitre « L'identité et le dénombrement » de la logique des prédicats). *(∀xy)* abrège *∀x ∀y*. Ses axiomes sont numérotés SA1 à SA24, ses définitions SD1 à SD14." },
+          ],
         },
       ],
     },
@@ -305,18 +344,108 @@ export const partie: Chapitre = {
           t: "Le théologien et philosophe Fakhr al-Dīn al-Rāzī (vers 1149-1210), dans le *Mulakhkhaṣ* et les *Maṭālib al-ʿāliya*, traite longuement des parties et des touts. Francesco Omar Zamboni (« Falling to Pieces », *Nazariyat* 11/2, 2025) en a reconstruit la méréologie. Elle n'est **pas** axiomatisée : elle ne contient ni formules, ni réflexivité, ni supplémentation, ni extensionnalité. On ne lui attribue ici que ce que l'étude établit, en la comparant avec le vocabulaire moderne.",
         },
         {
+          b: "h",
+          t: "Deux niveaux : les attributs et les entités",
+        },
+        {
+          b: "def",
+          titre: "attributs et entités méréologiques",
+          t: [
+            "La méréologie étudie les concepts de totalité et de partité, les entités qui les portent (touts, parties) et leurs propriétés. Il faut donc distinguer deux niveaux. Les **attributs méréologiques** sont la partité (être une partie) et la totalité (être un tout) : ce sont des attributs *relationnels*, car on est partie de quelque chose et tout de quelque chose, comme on est parent de quelqu'un. Les **entités méréologiques** sont les choses qui portent ces attributs : telle planche, telle chaise. La planche n'est pas la partité ; la chaise n'est pas la totalité.",
+            "Cette distinction, qui reste implicite chez Rāzī, évite plus bas une fausse contradiction.",
+          ],
+        },
+        {
           b: "p",
-          t: "Pour Rāzī, la **partité** (*juzʾiyya*) et la **totalité** (*kulliyya*) sont deux attributs relationnels corrélatifs, comme parent et enfant : l'un ne se conçoit pas sans l'autre, et ils ne peuvent pas être pris ensemble selon le même rapport (un même objet peut être le tout d'une chose et la partie d'une autre). Le concept est immédiat : il ne le définit jamais, il n'en donne que des équivalents verbaux (une partie est « ce qui entre dans la composition d'une chose »).",
+          t: "Pour Rāzī, la **partité** (*juzʾiyya*) et la **totalité** (*kulliyya*) sont des attributs **corrélatifs** (*muḍāfān*), comme parent et enfant : l'un ne se conçoit pas sans l'autre. Ils sont aussi rangés parmi les **opposés** (*muqābilān*) : sous un même rapport, une chose ne peut pas être à la fois tout et partie du même terme. Mais un même objet peut être le tout d'une chose et la partie d'une autre, puisque le terme mis en relation change.",
         },
         {
           b: "cartes",
           items: [
-            { titre: "[1] Antériorité conceptuelle", t: "On ne connaît le tout que si l'on connaît chacune de ses parties : condition nécessaire, jamais suffisante." },
-            { titre: "[2] Antériorité existentielle", t: "L'existence de la partie est nécessaire à celle du tout, non l'inverse. Le composé disparaît dès qu'une de ses parties disparaît." },
+            { titre: "(i) Tout, sans être partie", t: "Une chaise entière, qui n'entre dans la composition de rien : elle a des parties, mais n'est partie de rien." },
+            { titre: "(ii) Partie, sans être tout", t: "Un atome méréologique : il est partie de quelque chose, mais n'a pas de parties." },
+            { titre: "(iii) Ni l'un ni l'autre", t: "Une chose simple et isolée : sans parties, et ne faisant partie d'aucun tout." },
+            { titre: "(iv) Tout d'un côté, partie de l'autre", t: "Le mur : tout par rapport à ses briques, partie par rapport à la maison. Aucune contradiction, car le terme mis en relation n'est pas le même." },
+          ],
+        },
+        {
+          b: "def",
+          titre: "concept immédiat, concept médiat",
+          t: [
+            "Un concept est **immédiat** (*badīhī*, *ḍarūrī*, *awwalī*) quand il n'existe aucun ensemble d'autres concepts, mieux connus, dont la combinaison permette de le former ; il est **médiat** (*iktisābī*, *naẓarī*) quand une définition ou une description le construit à partir d'autres concepts (voir les chapitres « Concept et jugement » et « La définition » de la logique arabe classique (manṭiq)).",
+            "Dire que la partité et la totalité sont immédiates, c'est dire qu'on ne peut pas les définir réellement : tout ce qu'on en propose n'est qu'un équivalent verbal, une définition nominale. Et, comme elles sont corrélatives, elles ont forcément le même statut : si l'une est immédiate, l'autre l'est aussi. Qui sait ce qu'est un parent sait ce qu'est un enfant, et réciproquement.",
+          ],
+        },
+        {
+          b: "p",
+          t: "**Pourquoi la partité et la totalité sont immédiates.** Rāzī a trois raisons :",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "D'après l'étude de Zamboni, il soutient que **tous** les concepts sont immédiats : sa position est ici radicale, et la partité et la totalité n'en sont qu'un cas.",
+            "Il a un argument propre. Prémisse 1 : des propositions comme « le tout est distinct de la partie » ou « le tout est plus grand que la partie » sont connues immédiatement. Prémisse 2 : un concept qui figure dans une proposition immédiate est immédiat (un principe que Rāzī emploie souvent). Conclusion : la totalité et la partité sont des concepts immédiats.",
+            "Il ne donne jamais de définition ni de description réelle de ces notions, contrairement à un prédécesseur, Yaḥyā ibn ʿAdī (voir le dernier chapitre), qui en propose : il n'en offre que des variantes lexicales (voir l'encadré de vocabulaire ci-dessous).",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "deux propositions connues sans preuve",
+          t: "Rāzī tient pour immédiates : « le tout est distinct de la partie » et « le tout est plus grand que la partie ». La seconde est l'axiome d'Euclide. Remarque : elle devient fausse, au sens de la taille, pour les ensembles infinis (Dedekind : l'ensemble des nombres pairs est une partie propre de l'ensemble des entiers, et pourtant il y en a « autant ») ; elle ne vaut pas non plus pour une partie impropre, puisque le tout n'est pas plus grand que lui-même. Elle suppose donc une partie propre et des grandeurs finies, ce qui rejoint l'exclusion rāzienne de l'infini numérique (voir « Atomes et divisibilité sans fin »).",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "juzʾ (partie)", t: "On le glose par « ce dont une autre chose est composée » (*mā yatarakkab ʿanhu ghayruh*) ou par *muqawwim*, « constituant »." },
+            { titre: "kull (tout)", t: "On le glose par *murakkab* ou *mutarakkib* (« composé »), *mutaqawwim* (« constitué ») et *majmūʿ* (« somme »)." },
+            { titre: "Des définitions nominales", t: "Ces formules ne font qu'expliciter un corrélat par l'autre (une partie est ce qui compose un tout) : elles n'apprennent rien. Mais l'identification du tout à la somme (*majmūʿ*), dès le vocabulaire, annonce le réductionnisme étudié au dernier chapitre." },
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "[1] Antériorité conceptuelle", t: "On ne connaît le tout que si l'on connaît chacune de ses parties : condition nécessaire, jamais suffisante. Cette priorité est **distributive** (chaque partie est antérieure au tout), non collective (voir « Composition, coïncidence, et Rāzī »)." },
+            { titre: "[1.1] Auto-évidence attributive (*bayān al-thubūt*)", t: "Il suffit de concevoir la partie et le tout pour savoir aussitôt, sans moyen terme, que la première appartient au second. C'est la contrepartie, du côté de la connaissance, de la priorité conceptuelle [1]." },
+            { titre: "[2] Antériorité existentielle", t: "L'existence de la partie est nécessaire à celle du tout, non l'inverse. Le composé disparaît dès qu'une de ses parties disparaît. Là aussi, la priorité est distributive." },
+            { titre: "[2.1] Suffisance causale (*istighnāʾ ʿani l-sabab al-jadīd*)", t: "Ce qui produit le tout produit aussi sa partie : il n'est besoin d'aucune cause nouvelle. Les causes du tout comprennent celles de la partie ; l'inverse est faux (la partie peut avoir des causes qui ne produisent pas le tout). Celui qui fabrique la chaise fabrique ses pieds du même coup, mais le menuisier qui ne fait qu'un pied ne fait pas la chaise. [1.1] est à [1] ce que [2.1] est à [2] : le versant causal du versant de connaissance." },
             { titre: "[3] Une partie n'est pas un attribut", t: "Un attribut inhère dans un sujet, donc lui est postérieur ; une partie lui est antérieure." },
             { titre: "[4] Pas de partie négative", t: "Aucune « partie » comme « aveugle » ou « non-cheval » dans un tout réellement existant (permis dans un tout fabriqué par l'esprit)." },
             { titre: "[5] Transfert contingent des prédicats", t: "Ce qui est vrai de chaque partie peut ou non l'être du tout : un corps dont toutes les parties sont noires est noir ; mais chaque instant a commencé, et le temps entier n'a pas pour autant commencé." },
           ],
+        },
+        {
+          b: "def",
+          titre: "attribut, au sens de Rāzī",
+          t: "Un **attribut**, au sens de Rāzī, est tout ce qui est en relation d'**inhérence** (*ḥulūl*) avec une chose : un accident, mais aussi une partie formelle, la forme. La propriété [3] devient alors frappante : une forme est une partie, donc antérieure au tout, mais, si elle inhère dans la matière, elle est postérieure à celle-ci. Il n'y a pas de contradiction (lecture de l'interprète) : la forme suit la matière où elle inhère et précède le tout qu'elle contribue à former ; [3] interdit seulement de prendre une partie pour un attribut du **tout**.",
+        },
+        {
+          b: "thm",
+          nom: "Les deux priorités sont coextensives à la partité",
+          t: [
+            "Pour Rāzī, être antérieur à quelque chose à la fois en connaissance [1] et en existence [2], c'est exactement être une partie de cette chose. Avec $C(x, y)$ pour « $x$ est antérieur à $y$ en connaissance » et $E(x, y)$ pour « $x$ est antérieur à $y$ en existence » : $Pp(x, y)$ si et seulement si $C(x, y) ∧ E(x, y)$. On dit que [1] et [2], pris ensemble, sont **coextensives** à la partité : c'est un *propre* de la partie (au sens du manṭiq : voir le chapitre « Les cinq universaux » de la logique arabe classique).",
+            "Il n'en va pas de même de [1.1] et de [2.1] : un implicat nécessaire d'une quiddité (la risibilité de l'homme) les possède aussi, sans être une partie. Attention : la coextension est une équivalence, non une définition ; la partie reste immédiate et indéfinissable.",
+          ],
+        },
+        {
+          b: "p",
+          t: "**L'objection du feu et de la chaleur.** Le feu semble antérieur à la chaleur en connaissance (qui connaît le feu sait qu'il chauffe) et en existence (si le feu existe, il chauffe) : la double antériorité s'appliquerait donc à autre chose que des parties, et la coextension tomberait. Rāzī répond de deux manières.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "La priorité d'une cause efficiente est celle d'une condition **suffisante** : si la cause est là, l'effet est là, mais l'effet peut exister sans cette cause (une même chaleur peut venir du feu ou d'un frottement). La priorité de la partie est celle d'une condition **nécessaire** : sans la partie, pas de tout. Ce sont deux sens différents d'« antérieur » (voir « nécessaire et suffisant » dans le chapitre « Traduire le français en formules » de la logique propositionnelle).",
+            "Même si l'on confondait les deux, la double antériorité resterait propre aux parties : Rāzī rejette le principe de la falsafa selon lequel connaître une cause fait connaître son effet, donc le feu n'est pas antérieur à la chaleur *en connaissance*.",
+          ],
+        },
+        {
+          b: "p",
+          t: "**Deux difficultés apparentes.** *Première difficulté.* Partité et totalité sont épistémiquement équivalentes (on ne conçoit pas l'une sans l'autre), alors que la partie est antérieure au tout en connaissance : contradiction ? Non. Les *attributs* sont corrélatifs, donc équivalents. Les *entités* (le morceau de bois, la chaise) ne le sont pas : on connaît le morceau sans connaître la chaise. La priorité [1] porte sur les entités, l'équivalence sur les attributs. Je connais ce morceau de bois sans savoir qu'il est une partie de chaise, donc sans concevoir son attribut de partité.",
+        },
+        {
+          b: "p",
+          t: "*Seconde difficulté.* Si le concept du tout dépend de celui de ses parties, comment serait-il immédiat ? Parce que « immédiat » signifie qu'aucune combinaison de concepts ne **suffit** à produire la connaissance du concept (pas de définition réelle), alors que connaître la partie n'est qu'une condition **nécessaire** de la connaissance du tout. Les deux thèses sont compatibles ; Rāzī admet d'ailleurs que le concept d'une relation dépend de celui de ses termes.",
         },
         {
           b: "p",
@@ -328,6 +457,20 @@ export const partie: Chapitre = {
           t: [
             "Les « parties » de Rāzī sont des parties **propres** : la priorité stricte ne peut pas être réflexive (une chose ne serait pas antérieure à elle-même). On rapproche donc sa relation de $Pp$, non de $P$. Le principe selon lequel rien n'est antérieur à soi correspond à l'**irréflexivité** de $Pp$, et la monodirectionnalité de la dépendance à son **asymétrie** : c'est une comparaison de l'interprète, non une thèse de Rāzī.",
             "La propriété [5] fait penser aux sophismes de composition et de division (rapprochement de l'interprète) : elle dit que le passage d'un prédicat des parties au tout est tantôt valide, tantôt non, selon le prédicat. Elle ne concerne pas la transitivité de $P$, qui porte sur la relation de partie elle-même et non sur les prédicats.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "lectures",
+      titre: "Pour aller plus loin",
+      blocs: [
+        {
+          b: "cartes",
+          items: [
+            { titre: "Textes fondateurs", t: "S. Leśniewski, *Sur les fondements de la mathématique* (traduction de G. Kalinowski, 1989 ; sa théorie générale des ensembles de 1916 est le premier exposé formel). H. S. Leonard et N. Goodman, « The Calculus of Individuals and Its Uses » (1940). N. Goodman, *The Structure of Appearance* (1951). B. Sobociński, « Atomistic Mereology » (1971). P. Simons, *Parts : A Study in Ontology* (1987)." },
+            { titre: "Introductions à Leśniewski", t: "D. Miéville, *Introduction à l'œuvre de S. Leśniewski* (2001, 2004) ; N. Gessler, *Introduction à l'ontologie de Leśniewski* (2005)." },
+            { titre: "Autour du tout et des parties", t: "B. Smith (dir.), *Parts and Moments* (1982) ; K. Fine, « Compounds and Aggregates » (1994) ; D. Lewis, *Parts of Classes* (1991) ; P. van Inwagen, *Material Beings* (1990) ; R. Casati et A. Varzi, *Parts and Places* (1999)." },
           ],
         },
       ],
@@ -347,6 +490,29 @@ export const partie: Chapitre = {
       { t: "Nelson Goodman", pourquoi: "Il publie avec Leonard en 1940." },
       { t: "Peter Simons", pourquoi: "Son ouvrage *Parts* date de 1987." },
     ] },
+    { id: "p06", niveau: 1, notions: ["ensembles"], type: "qcm", question: "Quelle est, pour Leśniewski, la différence entre classe distributive et classe collective ?", options: [
+      { t: "La classe collective est un objet concret fait de ses éléments, dont ceux-ci sont des parties ; la distributive est la propriété qui les rassemble.", juste: true, pourquoi: "Le troupeau (collectif) contient ses vaches ; la classe des vaches (distributive) n'est pas une vache." },
+      { t: "La distributive est finie, la collective infinie.", pourquoi: "Cela n'a rien à voir avec la taille." },
+      { t: "La collective est vide quand il n'y a rien dedans.", pourquoi: "C'est l'inverse : il n'y a pas de classe collective vide." },
+      { t: "Il n'y a pas de différence, Leśniewski les identifie.", pourquoi: "Il les distingue précisément pour échapper au paradoxe de Russell." },
+    ] },
+    { id: "p08", niveau: 1, notions: ["relation-p"], type: "modele", structure: bras, formule: "P(pouce, bras)" },
+    { id: "p09", niveau: 1, notions: ["relation-p"], type: "modele", structure: bras, formule: "∀x P(x, x)", consigne: "Chaque chose est-elle une partie d'elle-même ?" },
+    { id: "p11", niveau: 1, notions: ["propre"], type: "modele", structure: bras, formule: Pp("pouce", "main") },
+    { id: "p14", niveau: 1, notions: ["chevauche"], type: "modele", structure: bras, formule: O("main", "bras") },
+    { id: "p17", niveau: 1, notions: ["disjoint"], type: "modele", structure: bras, formule: `¬${O("main", "coude")}`, consigne: "La main et le coude sont-ils disjoints ?" },
+    { id: "pa03", niveau: 1, notions: ["aliquote", "ambigu"], type: "qcm", question: "Dans « la brique est un élément du mur », quel sens du mot « élément » est en jeu ?", options: [
+      { t: "Le constituant : la brique est une partie du mur.", juste: true, pourquoi: "C'est l'élément qui, combiné à d'autres, forme un assemblage : une partie au sens de la méréologie." },
+      { t: "L'appartenance : la brique est un membre d'un ensemble.", pourquoi: "Un mur n'est pas un ensemble de briques ; et l'appartenance n'est pas transitive, alors que la partie l'est." },
+      { t: "La partie aliquote : la brique mesure le mur.", pourquoi: "L'aliquote est un sens arithmétique : un diviseur d'un nombre." },
+      { t: "Un moment dépendant du mur.", pourquoi: "Une brique est un objet à part entière, non un moment au sens de Husserl." },
+    ] },
+    { id: "pr04", niveau: 1, notions: ["razi-attribut"], type: "qcm", question: "Que signifie *majmūʿ*, mot par lequel Rāzī glose le « tout » ?", options: [
+      { t: "La somme.", juste: true, pourquoi: "Le vocabulaire identifie déjà le tout à la somme, ce qui annonce le réductionnisme." },
+      { t: "La partie.", pourquoi: "La partie se dit *juzʾ*." },
+      { t: "Le constituant.", pourquoi: "C'est *muqawwim*, un des mots pour la partie." },
+      { t: "L'attribut.", pourquoi: "Ce n'est pas un terme d'attribut." },
+    ] },
     { id: "p04", niveau: 2, notions: ["histoire"], type: "qcm", question: "Qu'apporte surtout l'article de Leonard et Goodman (1940) ?", options: [
       { t: "Une théorie de la partie écrite dans la logique ordinaire du premier ordre, au service du nominalisme.", juste: true, pourquoi: "C'est le « calcul des individus »." },
       { t: "La preuve que la méréologie équivaut aux algèbres de Boole complètes.", pourquoi: "Ce résultat est de Tarski." },
@@ -354,23 +520,12 @@ export const partie: Chapitre = {
       { t: "Le mot « méréologie ».", pourquoi: "Il est de Leśniewski (1927)." },
     ] },
     { id: "p05", niveau: 2, notions: ["histoire"], type: "vraifaux", affirmation: "Pour Husserl (troisième *Recherche logique*), les « moments » sont les parties qui peuvent exister indépendamment du tout.", juste: false, pourquoi: "C'est la définition des **morceaux**. Les moments sont des parties dépendantes : la couleur d'une surface ne se détache pas d'elle." },
-    { id: "p06", niveau: 1, notions: ["ensembles"], type: "qcm", question: "Quelle est, pour Leśniewski, la différence entre classe distributive et classe collective ?", options: [
-      { t: "La classe collective est un objet concret fait de ses éléments, dont ceux-ci sont des parties ; la distributive est la propriété qui les rassemble.", juste: true, pourquoi: "Le troupeau (collectif) contient ses vaches ; la classe des vaches (distributive) n'est pas une vache." },
-      { t: "La distributive est finie, la collective infinie.", pourquoi: "Cela n'a rien à voir avec la taille." },
-      { t: "La collective est vide quand il n'y a rien dedans.", pourquoi: "C'est l'inverse : il n'y a pas de classe collective vide." },
-      { t: "Il n'y a pas de différence, Leśniewski les identifie.", pourquoi: "Il les distingue précisément pour échapper au paradoxe de Russell." },
-    ] },
     { id: "p07", niveau: 2, notions: ["ensembles"], type: "vraifaux", affirmation: "Pour Leśniewski, il existe une classe collective vide, comme l'ensemble vide des mathématiciens.", juste: false, pourquoi: "Un tout n'existe que s'il a des parties : il n'y a pas de troupeau sans vaches. Pas de classe nulle, et le tout fait d'un seul élément est cet élément." },
-    { id: "p08", niveau: 1, notions: ["relation-p"], type: "modele", structure: bras, formule: "P(pouce, bras)" },
-    { id: "p09", niveau: 1, notions: ["relation-p"], type: "modele", structure: bras, formule: "∀x P(x, x)", consigne: "Chaque chose est-elle une partie d'elle-même ?" },
     { id: "p10", niveau: 2, notions: ["relation-p"], type: "formaliser", phrase: "Tout ce qui est partie de a est aussi partie de b.", dictionnaire: { P: "x est une partie de y", a: "la chose a", b: "la chose b" }, attendue: "∀x(P(x, a) → P(x, b))" },
-    { id: "p11", niveau: 1, notions: ["propre"], type: "modele", structure: bras, formule: Pp("pouce", "main") },
     { id: "p12", niveau: 2, notions: ["propre"], type: "modele", structure: bras, formule: `∃x ${Pp("x", "x")}`, consigne: "Quelque chose est-il partie propre de soi-même ?" },
     { id: "p13", niveau: 2, notions: ["propre", "relation-p"], type: "formaliser", phrase: "a est une partie propre de b.", dictionnaire: { P: "x est une partie de y", a: "la chose a", b: "la chose b" }, attendue: Pp("a", "b") },
-    { id: "p14", niveau: 1, notions: ["chevauche"], type: "modele", structure: bras, formule: O("main", "bras") },
     { id: "p15", niveau: 2, notions: ["chevauche"], type: "modele", structure: bras, formule: O("pouce", "index"), consigne: "Le pouce et l'index se chevauchent-ils ?" },
     { id: "p16", niveau: 2, notions: ["chevauche"], type: "formaliser", phrase: "a et b ont une partie commune.", dictionnaire: { P: "x est une partie de y", a: "la chose a", b: "la chose b" }, attendue: O("a", "b") },
-    { id: "p17", niveau: 1, notions: ["disjoint"], type: "modele", structure: bras, formule: `¬${O("main", "coude")}`, consigne: "La main et le coude sont-ils disjoints ?" },
     { id: "p18", niveau: 2, notions: ["disjoint"], type: "formaliser", phrase: "Aucune partie de a n'est une partie de b.", dictionnaire: { P: "x est une partie de y", a: "la chose a", b: "la chose b" }, attendue: "∀z(P(z, a) → ¬P(z, b))" },
     {
       "id": "sg1",
@@ -411,18 +566,68 @@ export const partie: Chapitre = {
         }
       ]
     },
-    { id: "p19", niveau: 3, notions: ["disjoint", "chevauche", "proprietes"], type: "contremodele", vraies: ["∀x P(x, x)", "∀x∀y(P(x, y) ∧ P(y, x) → x = y)", "∀x∀y∀z(P(x, y) ∧ P(y, z) → P(x, z))"], fausses: [`∀x∀y∀z(${O("x", "y")} ∧ ${O("y", "z")} → ${O("x", "z")})`], consigne: "Construis un ordre partiel où le chevauchement n'est pas transitif (trois éléments suffisent)." },
-    { id: "p20", niveau: 3, notions: ["proprietes", "primitive"], type: "contremodele", vraies: ["∀x P(x, x)", "∀x∀y∀z(P(x, y) ∧ P(y, z) → P(x, z))"], fausses: ["∀x∀y(P(x, y) ∧ P(y, x) → x = y)"], consigne: "Construis une structure où P est réflexive et transitive, mais deux éléments distincts sont parties l'un de l'autre." },
     { id: "p21", niveau: 2, notions: ["proprietes"], type: "qcm", question: "Dans un ordre partiel, laquelle de ces propriétés **n'est pas** vraie en général ?", options: [
       { t: "Le chevauchement est transitif.", juste: true, pourquoi: "Faux : $a$ et $c$ disjoints, tous deux parties de $d$, donnent $O(a, d)$ et $O(d, c)$ sans $O(a, c)$." },
       { t: "Le chevauchement est symétrique.", pourquoi: "Vrai : la formule définissante est symétrique en $x$ et $y$." },
       { t: "La partie propre est asymétrique.", pourquoi: "Vrai : $P(x, y) ∧ ¬P(y, x)$ interdit $Pp(y, x)$." },
       { t: "Une chose chevauche toujours elle-même.", pourquoi: "Vrai : elle est sa propre partie commune." },
     ] },
+    { id: "p25", niveau: 2, notions: ["relation-p", "propre"], type: "nombre", question: "Dans la structure du bras (six éléments), combien de couples d'éléments vérifient $P(x, y)$ ? (Les six boucles comptent.)", reponse: 14, pourquoi: "Six couples réflexifs, plus huit couples de parties propres : pouce, index, paume dans la main et dans le bras (6), main dans le bras et coude dans le bras (2)." },
+    { id: "p28", niveau: 2, notions: ["primitive"], type: "qcm", question: "Quelle relation est la primitive de Goodman dans *The Structure of Appearance* (1951) ?", options: [
+      { t: "Le chevauchement", juste: true, pourquoi: "La partie s'en définit : $x$ est partie de $y$ quand tout ce qui chevauche $x$ chevauche $y$." },
+      { t: "La disjonction", pourquoi: "C'était la primitive de Leonard et Goodman en 1940." },
+      { t: "La partie propre", pourquoi: "C'est celle de Simons et de la version de 1916 de Leśniewski." },
+      { t: "L'appartenance", pourquoi: "La méréologie ne l'emploie pas." },
+    ] },
+    { id: "p30", niveau: 2, notions: ["razi"], type: "qcm", question: "Pour Rāzī, l'antériorité conceptuelle de la partie sur le tout est…", options: [
+      { t: "une condition nécessaire, jamais suffisante, pour être une partie", juste: true, pourquoi: "Si la partie est inconnue, le tout l'est ; la réciproque est fausse." },
+      { t: "une condition nécessaire et suffisante", pourquoi: "Ce serait confondre la priorité conceptuelle avec la partité elle-même." },
+      { t: "inexistante : le tout est connu avant ses parties", pourquoi: "C'est la thèse inverse." },
+      { t: "réservée aux touts mentaux", pourquoi: "Elle vaut pour tout tout." },
+    ] },
+    { id: "p31", niveau: 2, notions: ["razi"], type: "vraifaux", affirmation: "Rāzī axiomatise la relation de partie et énonce sa transitivité comme un axiome.", juste: false, pourquoi: "Sa méréologie est entièrement discursive : on ne lui attribue ni axiomatique, ni transitivité, ni supplémentation." },
+    { id: "pa01", niveau: 2, notions: ["aliquote"], type: "nombre", question: "Quelle est la somme des parties aliquotes de 28 (ses diviseurs strictement plus petits que 28) ?", reponse: 28, pourquoi: "Les diviseurs de 28 sont 1, 2, 4, 7, 14 et 28 ; sans 28 lui-même, 1 + 2 + 4 + 7 + 14 = 28. C'est un nombre parfait, comme 6." },
+    { id: "pa02", niveau: 2, notions: ["aliquote"], type: "nombre", question: "Combien de parties aliquotes le nombre 12 a-t-il ?", reponse: 5, pourquoi: "Ses diviseurs stricts sont 1, 2, 3, 4 et 6 (12 lui-même est exclu) : cinq. Leur somme, 16, dépasse 12." },
+    { id: "pa04", niveau: 2, notions: ["relation-p"], type: "vraifaux", affirmation: "Dans le système S de Simons, les variables $x$, $y$, $z$ peuvent désigner des classes.", juste: false, pourquoi: "Elles parcourent des objets, des particuliers concrets : on exclut les ensembles, les fonctions et les attributs." },
+    { id: "pa05", niveau: 2, notions: ["histoire"], type: "qcm", question: "Qui est présenté comme le premier à proposer une analyse systématique, non formalisée, des touts et des parties ?", options: [
+      { t: "Franz Brentano (*Kategorienlehre*, publiée en 1933).", juste: true, pourquoi: "Il ne la formalise ni ne l'axiomatise ; Husserl, son élève, la prolonge." },
+      { t: "Stanisław Leśniewski.", pourquoi: "Il apporte la première formalisation, en 1916." },
+      { t: "Nelson Goodman.", pourquoi: "Il écrit en 1940 et 1951, bien après." },
+      { t: "Aristote.", pourquoi: "Il distingue des sens de « partie » et de « tout », mais sans analyse systématique." },
+    ] },
+    { id: "pa09", niveau: 2, notions: ["ensembles"], type: "vraifaux", affirmation: "Pour Leśniewski, un tout qui n'a qu'une seule partie est distinct de cette partie.", juste: false, pourquoi: "Un tout à une seule partie est cette partie : il n'y a pas de classe unitaire distincte de son élément (l'un des deux « monstres ontologiques »)." },
+    { id: "pa10", niveau: 2, notions: ["notations-simons"], type: "qcm", question: "Dans les notations de Simons, que note *x << y* ?", options: [
+      { t: "$x$ est une partie propre de $y$.", juste: true, pourquoi: "C'est $Pp(x, y)$." },
+      { t: "$x$ est une partie de $y$.", pourquoi: "La partie au sens large s'écrit *x < y*." },
+      { t: "$x$ chevauche $y$.", pourquoi: "Le chevauchement s'écrit *x o y*." },
+      { t: "$x$ et $y$ sont disjoints.", pourquoi: "La disjonction s'écrit *x Ɩ y*, aujourd'hui plutôt *x ⊥ y*." },
+    ] },
+    { id: "pa11", niveau: 2, notions: ["notations-simons"], type: "vraifaux", affirmation: "Chez Simons, le chevauchement s'écrit *x Ɩ y* et la disjonction *x o y*.", juste: false, pourquoi: "C'est l'inverse : *x o y* est le chevauchement, *x Ɩ y* (aujourd'hui *x ⊥ y*) la disjonction." },
+    { id: "pr01", niveau: 2, notions: ["razi-attribut"], type: "qcm", question: "Dans « cette planche est une partie de cette chaise », que sont les entités méréologiques et que sont les attributs ?", options: [
+      { t: "Les entités sont la planche et la chaise ; les attributs sont la partité et la totalité.", juste: true, pourquoi: "Les entités portent les attributs ; les attributs sont relationnels (partie *de* quelque chose, tout *de* quelque chose)." },
+      { t: "La planche est la partité et la chaise est la totalité.", pourquoi: "C'est la confusion que la distinction écarte : la planche n'est pas la partité." },
+      { t: "La planche et la chaise sont des attributs ; la partité est l'entité.", pourquoi: "C'est l'inverse." },
+      { t: "Il n'y a que des entités : la partité n'est rien.", pourquoi: "Rāzī en fait des attributs relationnels corrélatifs." },
+    ] },
+    { id: "pr02", niveau: 2, notions: ["razi-attribut"], type: "qcm", question: "Un mur est composé de briques et entre dans la construction d'une maison. Parmi les quatre cas de Rāzī, lequel est le sien ?", options: [
+      { t: "(iv) tout par rapport à ses briques et partie par rapport à la maison.", juste: true, pourquoi: "Le terme mis en relation change : pas de contradiction." },
+      { t: "(i) tout, sans être partie.", pourquoi: "Il entre dans la maison." },
+      { t: "(ii) partie, sans être tout.", pourquoi: "Il est composé de briques." },
+      { t: "(iii) ni tout ni partie.", pourquoi: "Il est l'un et l'autre." },
+    ] },
+    { id: "pr05", niveau: 2, notions: ["razi-immediat"], type: "qcm", question: "Qu'est-ce qu'un concept immédiat (*badīhī*) ?", options: [
+      { t: "Un concept qu'aucun ensemble d'autres concepts, mieux connus, ne permet de former.", juste: true, pourquoi: "Il n'a donc pas de définition réelle ; ses équivalents ne sont que verbaux." },
+      { t: "Un concept dont la définition est très brève.", pourquoi: "La brièveté n'a rien à voir : un concept immédiat n'a pas de définition réelle." },
+      { t: "Un concept acquis par la réflexion (*naẓar*).", pourquoi: "C'est le concept médiat (*naẓarī*)." },
+      { t: "Un concept que tout le monde apprend dans l'enfance.", pourquoi: "Le critère est épistémique, non psychologique." },
+    ] },
+    { id: "pr09", niveau: 2, notions: ["razi-immediat"], type: "vraifaux", affirmation: "Si la partité est un concept immédiat, la totalité l'est aussi.", juste: true, pourquoi: "Corrélatives, elles ont forcément le même statut épistémique : qui sait ce qu'est un parent sait ce qu'est un enfant." },
+    { id: "pr14", niveau: 2, notions: ["razi"], type: "vraifaux", affirmation: "Pour Rāzī, une « partie » comme « non-cheval » peut figurer dans un tout réellement existant.", juste: false, pourquoi: "[4] : pas de partie négative dans un tout réel ; c'est permis seulement dans un tout fabriqué par l'esprit." },
+    { id: "p19", niveau: 3, notions: ["disjoint", "chevauche", "proprietes"], type: "contremodele", vraies: ["∀x P(x, x)", "∀x∀y(P(x, y) ∧ P(y, x) → x = y)", "∀x∀y∀z(P(x, y) ∧ P(y, z) → P(x, z))"], fausses: [`∀x∀y∀z(${O("x", "y")} ∧ ${O("y", "z")} → ${O("x", "z")})`], consigne: "Construis un ordre partiel où le chevauchement n'est pas transitif (trois éléments suffisent)." },
+    { id: "p20", niveau: 3, notions: ["proprietes", "primitive"], type: "contremodele", vraies: ["∀x P(x, x)", "∀x∀y∀z(P(x, y) ∧ P(y, z) → P(x, z))"], fausses: ["∀x∀y(P(x, y) ∧ P(y, x) → x = y)"], consigne: "Construis une structure où P est réflexive et transitive, mais deux éléments distincts sont parties l'un de l'autre." },
     { id: "p22", niveau: 3, notions: ["proprietes", "disjoint"], type: "vraifaux", affirmation: "Dans un ordre partiel, si $D(x, y)$ et $P(z, x)$, alors $D(z, y)$.", juste: true, pourquoi: "Une partie commune à $z$ et $y$ serait, par transitivité, une partie commune à $x$ et $y$, ce qui contredit $D(x, y)$." },
     { id: "p23", niveau: 3, notions: ["proprietes", "propre"], type: "validite", premisses: ["∀x P(x, x)", "∀x∀y(P(x, y) ∧ P(y, x) → x = y)", "∀x∀y∀z(P(x, y) ∧ P(y, z) → P(x, z))"], conclusion: `∀x∀y∀z(${Pp("x", "y")} ∧ ${Pp("y", "z")} → ${Pp("x", "z")})`, consigne: "La partie propre est-elle transitive dans tout ordre partiel ?" },
     { id: "p24", niveau: 3, notions: ["proprietes", "chevauche"], type: "validite", premisses: ["∀x P(x, x)", "∀x∀y(P(x, y) ∧ P(y, x) → x = y)", "∀x∀y∀z(P(x, y) ∧ P(y, z) → P(x, z))"], conclusion: `∀x∀y∀z(${O("x", "y")} ∧ ${O("y", "z")} → ${O("x", "z")})`, consigne: "Le chevauchement est-il transitif dans tout ordre partiel ? Sinon, construis un contre-modèle." },
-    { id: "p25", niveau: 2, notions: ["relation-p", "propre"], type: "nombre", question: "Dans la structure du bras (six éléments), combien de couples d'éléments vérifient $P(x, y)$ ? (Les six boucles comptent.)", reponse: 14, pourquoi: "Six couples réflexifs, plus huit couples de parties propres : pouce, index, paume dans la main et dans le bras (6), main dans le bras et coude dans le bras (2)." },
     { id: "p26", niveau: 3, notions: ["propre"], type: "nombre", question: "Dans la même structure, combien de couples vérifient $Pp(x, y)$ ?", reponse: 8, pourquoi: "On retire les six boucles des quatorze couples de $P$ : il reste 8." },
     {
       "id": "sg3",
@@ -452,27 +657,62 @@ export const partie: Chapitre = {
         }
       ]
     },
-    { id: "p27", niveau: 4, notions: ["chevauche"], type: "nombre", question: "Dans la même structure, combien de couples ordonnés d'éléments vérifient $O(x, y)$ ?", reponse: 22, pourquoi: "Six couples réflexifs. Ensuite, huit couples non ordonnés de choses distinctes se chevauchent : pouce, index et paume avec la main (3) et avec le bras (3), la main avec le bras, le coude avec le bras ; chacun compte deux fois, soit 16. Total : 22." },
-    { id: "p28", niveau: 2, notions: ["primitive"], type: "qcm", question: "Quelle relation est la primitive de Goodman dans *The Structure of Appearance* (1951) ?", options: [
-      { t: "Le chevauchement", juste: true, pourquoi: "La partie s'en définit : $x$ est partie de $y$ quand tout ce qui chevauche $x$ chevauche $y$." },
-      { t: "La disjonction", pourquoi: "C'était la primitive de Leonard et Goodman en 1940." },
-      { t: "La partie propre", pourquoi: "C'est celle de Simons et de la version de 1916 de Leśniewski." },
-      { t: "L'appartenance", pourquoi: "La méréologie ne l'emploie pas." },
-    ] },
     { id: "p29", niveau: 3, notions: ["primitive", "chevauche"], type: "modele", structure: { domaine: ["1", "2"], constantes: { a: "1", b: "2" }, predicats: { P: [["1", "1"], ["2", "2"], ["1", "2"]] } }, formule: `∀z(${O("z", "b")} → ${O("z", "a")})`, consigne: "Dans cette structure où $a$ est la seule partie propre de $b$, tout ce qui chevauche $b$ chevauche-t-il $a$ ?" , explication: "Oui, alors que $b$ n'est pas une partie de $a$ : sans supplémentation forte, « tout ce qui chevauche $x$ chevauche $y$ » ne définit pas la partie." },
-    { id: "p30", niveau: 2, notions: ["razi"], type: "qcm", question: "Pour Rāzī, l'antériorité conceptuelle de la partie sur le tout est…", options: [
-      { t: "une condition nécessaire, jamais suffisante, pour être une partie", juste: true, pourquoi: "Si la partie est inconnue, le tout l'est ; la réciproque est fausse." },
-      { t: "une condition nécessaire et suffisante", pourquoi: "Ce serait confondre la priorité conceptuelle avec la partité elle-même." },
-      { t: "inexistante : le tout est connu avant ses parties", pourquoi: "C'est la thèse inverse." },
-      { t: "réservée aux touts mentaux", pourquoi: "Elle vaut pour tout tout." },
-    ] },
-    { id: "p31", niveau: 2, notions: ["razi"], type: "vraifaux", affirmation: "Rāzī axiomatise la relation de partie et énonce sa transitivité comme un axiome.", juste: false, pourquoi: "Sa méréologie est entièrement discursive : on ne lui attribue ni axiomatique, ni transitivité, ni supplémentation." },
     { id: "p32", niveau: 3, notions: ["razi", "propre"], type: "qcm", question: "De quelle relation moderne la « partie » de Rāzī est-elle la plus proche, et pourquoi ?", options: [
       { t: "La partie propre $Pp$ : la priorité stricte ne peut pas être réflexive.", juste: true, pourquoi: "Rien n'est antérieur à soi : irréflexivité, et dépendance monodirectionnelle : asymétrie." },
       { t: "La partie large $P$, car tout est partie de soi.", pourquoi: "La réflexivité contredirait l'exigence de priorité." },
       { t: "Le chevauchement $O$.", pourquoi: "Rāzī parle d'antériorité, non de partage." },
       { t: "La disjonction $D$.", pourquoi: "Elle est symétrique, la priorité ne l'est pas." },
     ] },
+    { id: "pa06", niveau: 3, notions: ["histoire"], type: "qcm", question: "Qu'est-ce que la Protothétique de Leśniewski ?", options: [
+      { t: "Un calcul des propositions étendu, où l'on quantifie sur les propositions et les fonctions propositionnelles.", juste: true, pourquoi: "La méréologie est bâtie au-dessus d'elle et de l'Ontologie." },
+      { t: "Un calcul des noms qui remplace le calcul des prédicats.", pourquoi: "C'est l'Ontologie." },
+      { t: "La version de la méréologie écrite dans la logique ordinaire du premier ordre.", pourquoi: "C'est le calcul des individus de Leonard et Goodman." },
+      { t: "La théorie de la dépendance entre touts et parties de Husserl.", pourquoi: "Husserl n'a pas de calcul formel." },
+    ] },
+    { id: "pa07", niveau: 3, notions: ["histoire"], type: "vraifaux", affirmation: "La méréologie de Leśniewski, le calcul des individus et le système de Simons sont rigoureusement identiques.", juste: false, pourquoi: "On peut traduire les théorèmes de l'un en théorèmes des autres, mais leurs primitives et leurs logiques diffèrent." },
+    { id: "pa08", niveau: 3, notions: ["ensembles"], type: "qcm", question: "Pourquoi le paradoxe de Russell ne se reproduit-il pas avec les classes collectives de Leśniewski ?", options: [
+      { t: "La partie est réflexive : tout objet est partie de lui-même, donc la classe collective « des objets qui ne sont pas parties d'eux-mêmes » n'aurait rien à rassembler, et il n'y a pas de tout sans parties.", juste: true, pourquoi: "L'objet qui produisait la contradiction n'existe pas." },
+      { t: "Parce que les classes collectives sont toujours finies.", pourquoi: "La finitude n'intervient pas." },
+      { t: "Parce que la classe vide existe en méréologie et absorbe la contradiction.", pourquoi: "C'est le contraire : il n'y a pas de classe vide." },
+      { t: "Parce que le tout est toujours distinct de chacune de ses parties.", pourquoi: "Le tout est partie de lui-même, et un tout à une seule partie est cette partie." },
+    ] },
+    { id: "pa12", niveau: 3, notions: ["notations-simons"], type: "qcm", question: "Comment se lit *(ιz)φ* chez Simons ?", options: [
+      { t: "« L'unique $z$ tel que $φ$ ».", juste: true, pourquoi: "C'est le descripteur défini de Russell." },
+      { t: "« Il existe un $z$ tel que $φ$ ».", pourquoi: "Ce serait un quantificateur existentiel, sans unicité." },
+      { t: "« Tout $z$ vérifie $φ$ ».", pourquoi: "Ce serait ∀z." },
+      { t: "« $z$ est une limite supérieure des $φ$ ».", pourquoi: "Cela s'écrit avec τ." },
+    ] },
+    { id: "pr03", niveau: 3, notions: ["razi-attribut"], type: "vraifaux", affirmation: "Pour Rāzī, une même chose peut être à la fois tout et partie du même terme, sous le même rapport.", juste: false, pourquoi: "Partité et totalité sont des corrélatifs rangés parmi les opposés (*muqābilān*) : par rapport au même terme et sous le même rapport, on ne peut pas être les deux." },
+    { id: "pr06", niveau: 3, notions: ["razi-immediat"], type: "qcm", question: "Dans l'argument de Rāzī pour l'immédiateté de la totalité, quelle est la prémisse qui permet de passer de la proposition au concept ?", options: [
+      { t: "Un concept qui figure dans une proposition immédiate est immédiat.", juste: true, pourquoi: "Avec « le tout est distinct de la partie » (immédiate), on conclut que le tout et la partie sont des concepts immédiats." },
+      { t: "Tout tout est la somme de ses parties.", pourquoi: "C'est le réductionnisme, qui n'intervient pas ici." },
+      { t: "La partie est antérieure au tout en existence.", pourquoi: "C'est [2], sans lien direct avec l'argument." },
+      { t: "Les concepts relationnels sont toujours médiats.", pourquoi: "Ce serait le contraire de la thèse." },
+    ] },
+    { id: "pr07", niveau: 3, notions: ["razi-immediat"], type: "vraifaux", affirmation: "L'axiome « le tout est plus grand que la partie » reste vrai tel quel, au sens de la taille, pour les ensembles infinis.", juste: false, pourquoi: "Chez Dedekind, un ensemble infini est en bijection avec une de ses parties propres : l'ensemble des nombres pairs a autant d'éléments que celui des entiers." },
+    { id: "pr10", niveau: 3, notions: ["razi-coextension"], type: "qcm", question: "Pour Rāzī, laquelle de ces relations est une priorité de condition strictement nécessaire ?", options: [
+      { t: "L'antériorité de la partie sur le tout.", juste: true, pourquoi: "Sans la partie, le tout ne peut ni exister ni être connu." },
+      { t: "L'antériorité du feu sur la chaleur.", pourquoi: "C'est une cause efficiente : condition suffisante. La chaleur peut venir d'un frottement." },
+      { t: "L'antériorité de la cause sur l'effet.", pourquoi: "Même raison : avec la cause l'effet existe, mais l'effet peut exister sans elle." },
+      { t: "Aucune.", pourquoi: "La première en est une." },
+    ] },
+    { id: "pr11", niveau: 3, notions: ["razi-coextension"], type: "vraifaux", affirmation: "Selon Rāzī, [1.1] et [2.1] sont, comme [1] et [2], coextensives à la partité.", juste: false, pourquoi: "Un implicat nécessaire d'une quiddité (la risibilité de l'homme) les possède aussi sans être une partie." },
+    { id: "pr13", niveau: 3, notions: ["razi"], type: "qcm", question: "Un mur fait uniquement de briques : chaque brique est en terre cuite, donc le mur est en terre cuite ; chaque brique pèse moins d'un kilo, donc le mur pèse moins d'un kilo. Lequel de ces deux transferts est correct ?", options: [
+      { t: "Le premier seulement : « être en terre cuite » passe des parties au tout.", juste: true, pourquoi: "Selon [5], le transfert dépend de l'attribut." },
+      { t: "Le second seulement.", pourquoi: "Le poids s'additionne : mille briques pèsent plus d'un kilo." },
+      { t: "Les deux : ce qui est vrai de chaque partie est vrai du tout.", pourquoi: "C'est justement ce que [5] refuse comme règle générale." },
+      { t: "Aucun : on ne transfère jamais d'attribut des parties au tout.", pourquoi: "Certains attributs, comme la matière, se transmettent." },
+    ] },
     { id: "p33", niveau: 3, notions: ["razi"], type: "vraifaux", affirmation: "Selon la propriété [5] de Rāzī, ce qui est vrai de chaque partie est vrai du tout.", juste: false, pourquoi: "Le transfert est contingent : chaque partie noire donne un tout noir, mais chaque instant a commencé sans que le temps entier ait commencé." },
+
+    { id: "p27", niveau: 4, notions: ["chevauche"], type: "nombre", question: "Dans la même structure, combien de couples ordonnés d'éléments vérifient $O(x, y)$ ?", reponse: 22, pourquoi: "Six couples réflexifs. Ensuite, huit couples non ordonnés de choses distinctes se chevauchent : pouce, index et paume avec la main (3) et avec le bras (3), la main avec le bras, le coude avec le bras ; chacun compte deux fois, soit 16. Total : 22." },
+    { id: "pr08", niveau: 4, notions: ["razi-immediat"], type: "qcm", question: "Si le concept du tout dépend de celui de ses parties, comment peut-il être immédiat ?", options: [
+      { t: "Connaître les parties n'est qu'une condition nécessaire de la connaissance du tout, jamais suffisante : aucune combinaison de concepts ne suffit à former le concept.", juste: true, pourquoi: "« Immédiat » veut dire qu'aucune combinaison de concepts n'en est une condition suffisante." },
+      { t: "Parce que le concept du tout ne dépend en fait de rien.", pourquoi: "Il en dépend, comme tout concept de relation de ses termes." },
+      { t: "Parce que le tout est antérieur aux parties.", pourquoi: "C'est la thèse inverse de [1]." },
+      { t: "Parce que « immédiat » veut dire « connu sans aucun autre concept ».", pourquoi: "Rāzī admet que le concept d'une relation dépend de celui de ses termes." },
+    ] },
+    { id: "pr12", niveau: 4, notions: ["razi-coextension"], type: "vraifaux", affirmation: "Dans sa réponse à l'objection du feu, Rāzī note que la chaleur peut exister sans le feu : la priorité du feu est celle d'une condition suffisante, non nécessaire.", juste: true, pourquoi: "La chaleur peut venir du frottement. La priorité de la partie, elle, est nécessaire : sans partie, pas de tout." },
   ],
 };

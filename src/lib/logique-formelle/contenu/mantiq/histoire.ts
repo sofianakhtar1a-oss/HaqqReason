@@ -15,6 +15,19 @@ export const histoire: Chapitre = {
     { id: "madrasa", nom: "Manuels, commentaires et enseignement dans les madrasas" },
     { id: "legitimite", nom: "Le débat sur la légitimité du manṭiq" },
     { id: "moderne", nom: "Le manṭiq et la logique moderne" },
+    { id: "definitions-trois", nom: "Trois définitions classiques ; les trois sens de nuṭq" },
+    { id: "trois-actes", nom: "Les trois actes de l'intelligence ; logique mineure et majeure" },
+    { id: "rapport", nom: "Le rapport de la logique aux autres sciences : arts libéraux et ʿulūm al-āla" },
+    { id: "ghazali-cinq", nom: "Al-Ghazālī et ses ouvrages gradués de logique" },
+    { id: "aristote-fondateur", nom: "Aristote, Alexandre et la tradition du premier et du second maître" },
+    { id: "iji-jurjani", nom: "Al-Ījī, al-Jurjānī, le taḥqīq et le muḥaqqiq" },
+    { id: "critique-interne", nom: "La critique tardive des formes aux dépens de la matière" },
+    { id: "mirqat", nom: "Le Mirqāt : auteur, plan et dessein" },
+    { id: "tahdhib", nom: "Le Tahdhīb : titre, couplage avec le kalām, taille, commentaire" },
+    { id: "sullam-vers", nom: "Le Sullam : réception et authenticité des vers 99¹ à 99⁴" },
+    { id: "qiyas-sens", nom: "Les trois sens du mot qiyās" },
+    { id: "quatre-avis", nom: "Le classement en quatre avis des commentateurs de l'Īsāghūjī" },
+    { id: "conciliation", nom: "La thèse de conciliation : la cause de l'interdit a disparu" },
   ],
   sections: [
     {
@@ -34,8 +47,33 @@ export const histoire: Chapitre = {
           ],
         },
         {
+          b: "cartes",
+          items: [
+            {
+              titre: "Un art",
+              t: "La logique est l'art qui dirige l'acte même de la raison, de sorte qu'on progresse avec ordre, facilité et exactitude (formule du néothomiste Jacques Maritain, reprise dans les cours scolaires).",
+            },
+            {
+              titre: "Le passage du connu à l'inconnu",
+              t: "Elle est la science qui règle la recherche des concepts et des propositions de manière à atteindre une proposition jusque-là inconnue : la science qui permet de conclure de ce qu'on sait à ce qu'on ignorait (formule d'un savant maghrébin, al-Ṭālib b. al-Ḥājj al-Fāsī, XIXᵉ siècle).",
+            },
+            {
+              titre: "Les opérations de l'esprit",
+              t: "Elle est la science qui dirige les opérations de l'esprit vers la vérité, avec ordre, aisance et cohérence ; ces opérations sont la conception (simple appréhension), le jugement et le raisonnement (formule de R. J. Kreyche).",
+            },
+          ],
+        },
+        {
           b: "p",
-          t: "La tradition lui donne plusieurs surnoms, qui disent chacun une fonction : le **mīzān**, la balance ; le **miʿyār al-ʿulūm**, l'étalon des sciences ; le **miḥakk al-naẓar**, la pierre de touche de la réflexion ; le **qisṭās**, la balance exacte. Ce dernier mot vient du Coran, dans un verset sur la juste mesure : وَزِنُوا بِالْقِسْطَاسِ الْمُسْتَقِيمِ (26:182), « Et pesez avec la balance exacte. » Al-Ghazālī en a tiré le titre d'un de ses livres, *al-Qisṭās al-mustaqīm*, où il présente les « balances » de la connaissance.",
+          t: "Les trois formules disent la même chose sous trois angles : un art, un passage du connu à l'inconnu, une direction des opérations mentales. La définition par les lois générales (qawānīn) les recouvre toutes.",
+        },
+        {
+          b: "p",
+          t: "Pourquoi le nom **manṭiq** ? Les manuels font valoir trois sens de *nuṭq* : la parole extérieure, qu'on articule ; la saisie intérieure des universaux, c'est-à-dire la pensée qui conçoit le général ; la faculté de comprendre. La logique discipline les trois. Elle règle le discours : celui qui la possède sait exprimer sa pensée comme ne le peut pas l'ignorant. Elle rend la saisie des universaux plus exacte, ce qui est le rôle de la définition : le logicien connaît les quiddités des choses, leurs genres, leurs différences, leurs espèces, leurs propres et leurs inséparables. Elle affine enfin l'intelligence.",
+        },
+        {
+          b: "p",
+          t: "La tradition lui donne plusieurs surnoms, qui disent chacun une fonction : le **mīzān**, la balance, car la justesse d'un discours se pèse à son aune ; le **miʿyār al-ʿulūm**, l'étalon des sciences ; le **miḥakk al-naẓar**, la pierre de touche de la réflexion ; le **miftāḥ al-ʿulūm**, la clef des sciences, car elle ouvre l'accès aux autres disciplines ; le **qisṭās**, la balance exacte. Ce dernier mot vient du Coran, dans un verset sur la juste mesure : وَزِنُوا بِالْقِسْطَاسِ الْمُسْتَقِيمِ (26:182), « Et pesez avec la balance exacte. » Al-Ghazālī en a tiré le titre d'un de ses livres, *al-Qisṭās al-mustaqīm*, où il présente les « balances » de la connaissance.",
         },
         {
           b: "rem",
@@ -50,14 +88,14 @@ export const histoire: Chapitre = {
           b: "cartes",
           items: [
             { titre: "1. La définition (ḥadd)", t: "Un ensemble de lois générales qui gardent l'esprit de l'erreur dans la pensée ; plus précisément, l'art de passer du connu à l'inconnu par la définition et par la preuve." },
-            { titre: "2. L'objet (mawḍūʿ)", t: "Les connaissances, qu'elles soient des concepts ou des jugements, **en tant qu'elles conduisent à une connaissance nouvelle**. Ibn Sīnā dit : les « intelligibles seconds », c'est-à-dire les idées qu'on forme en réfléchissant sur d'autres idées (« universel », « genre », « prémisse »…)." },
-            { titre: "3. Le fruit (thamara)", t: "La justesse de la pensée : définir sans cercle, prouver sans faute, reconnaître l'argument vicié chez les autres comme chez soi." },
-            { titre: "4. Le rapport (nisba)", t: "Un rapport d'instrument à ouvrage : le manṭiq sert les autres sciences, qui lui empruntent leurs façons de définir et de démontrer. D'où son nom de science instrumentale (ʿilm ālī)." },
+            { titre: "2. L'objet (mawḍūʿ)", t: "Les connaissances, qu'elles soient des concepts ou des jugements, **en tant qu'elles conduisent à une connaissance nouvelle**. Ibn Sīnā dit : les « intelligibles seconds », c'est-à-dire les idées qu'on forme en réfléchissant sur d'autres idées (« universel », « genre », « prémisse »…). Les manuels occidentaux de logique classique énoncent le même objet comme les **trois actes de l'intelligence** : concevoir (taṣawwur), juger (taṣdīq) et raisonner (qiyās, ḥujja) ; le manṭiq les retrouve sous ses deux voies du connu à l'inconnu : le discours explicatif (qawl shāriḥ) pour le concept, la preuve (ḥujja) pour le jugement." },
+            { titre: "3. Le fruit (thamara)", t: "La justesse de la pensée (ṣiḥḥa) : définir sans cercle, prouver sans faute, reconnaître l'argument vicié chez les autres comme chez soi. Toute science a une finalité (ghāya) : sans elle, la poursuivre serait un jeu et la prendre au sérieux une folie ; celle du manṭiq est de protéger l'esprit de l'erreur dans la réflexion. S'y ajoute la clarté de l'expression, à l'oral comme à l'écrit, parce qu'on y apprend à définir ses termes et à ordonner ses preuves." },
+            { titre: "4. Le rapport (nisba)", t: "Un rapport d'instrument à ouvrage : le manṭiq sert les autres sciences, qui lui empruntent leurs façons de définir et de démontrer. D'où son nom de science instrumentale (ʿilm ālī). On peut le dire aussi comme un rapport d'universel à particuliers : chaque science est faite de concepts, de jugements et de preuves, qui sont l'objet de la logique. Elle est donc une science à part (sui generis) : l'Occident la range parmi les arts libéraux (le trivium), la terre d'islam parmi les sciences-outils (ʿulūm al-āla)." },
             { titre: "5. Le fondateur (wāḍiʿ)", t: "Aristote, le « premier maître » (al-muʿallim al-awwal), qui en a posé les règles ; al-Fārābī, le « second maître », puis Ibn Sīnā, qui l'ont arabisé et refondu." },
             { titre: "6. Le nom (ism)", t: "Manṭiq, avec ses surnoms : balance, étalon, pierre de touche. Voir plus haut." },
             { titre: "7. La source (istimdād)", t: "L'intellect sain et les évidences premières, qu'Aristote a mises en ordre dans les écrits de l'*Organon* ; elle ne se tire pas du texte révélé." },
             { titre: "8. Le statut (ḥukm al-shāriʿ)", t: "Interdit, permis, recommandé ou obligatoire selon les savants : tout un débat, présenté plus bas." },
-            { titre: "9. Les questions (masāʾil)", t: "Les problèmes qu'elle traite : la signification et les termes, les cinq universaux, la définition, les propositions, la contradiction et la conversion, le syllogisme, les cinq arts et les sophismes." },
+            { titre: "9. Les questions (masāʾil)", t: "Les problèmes qu'elle traite. La **logique mineure** (la forme) : l'appréhension simple et les termes, la définition et la division (taqsīm), le jugement et les propositions (simples et composées, affirmatives et négatives, catégoriques, hypothétiques, modales), l'opposition et la conversion, le raisonnement (le syllogisme et ses espèces, l'induction). La **logique majeure** (la matière) : les catégories, les prédicables, les cinq arts, les sophismes, les topiques. Les manuels occidentaux y joignent des sciences voisines : dialectique, rhétorique, psychologie, cosmologie, critique. Les chapitres de ce cours suivent cet ordre ; pour la répartition forme et matière, voir le chapitre « Les cinq arts »." },
             { titre: "10. Le mérite (faḍl)", t: "Sa place : elle précède les sciences rationnelles et sert de propédeutique aux sciences religieuses qui s'appuient sur des preuves. Al-Ghazālī la place à l'entrée de toute science rigoureuse." },
           ],
         },
@@ -67,7 +105,7 @@ export const histoire: Chapitre = {
         },
         {
           b: "rem",
-          t: "D'autres traditions comptent huit « têtes » d'une science (ruʾūs thamāniya) au lieu de dix principes : les listes varient, car les auteurs regroupent ou découpent autrement. Retiens le réflexe plutôt que le nombre : avant de maîtriser une science, on sait ce qu'elle est, de quoi elle parle, à quoi elle sert, où elle puise et quel est son rang.",
+          t: "D'autres traditions comptent huit « têtes » d'une science (ruʾūs thamāniya) au lieu de dix principes : les listes varient, car les auteurs regroupent ou découpent autrement. Retiens le réflexe plutôt que le nombre : avant de maîtriser une science, on sait ce qu'elle est, de quoi elle parle, à quoi elle sert, où elle puise et quel est son rang. Les huit têtes, avec leurs raisons d'être, sont détaillées dans le chapitre « Les cinq arts ».",
         },
       ],
     },
@@ -126,6 +164,10 @@ export const histoire: Chapitre = {
           b: "p",
           t: "**Al-Fārābī** (m. 339/950) est le grand logicien de l'école de Bagdad. Il commente et résume toutes les parties de l'*Organon*, en fait une discipline autonome et la classe dans son *Dénombrement des sciences* comme l'instrument de l'intelligence. On l'appelle le **second maître** (al-muʿallim al-thānī), le premier étant Aristote. Il fixe aussi un vocabulaire arabe de la logique que ses successeurs reprennent. Son élève Yaḥyā ibn ʿAdī (m. 363/974), logicien chrétien, traducteur et commentateur, prolonge l'école de Bagdad dans la seconde moitié du Xᵉ siècle.",
         },
+        {
+          b: "p",
+          t: "La tradition des manuels raconte qu'Aristote (384-322 avant J.-C.) a mis la logique par écrit à la demande de son élève Alexandre, le roi de Macédoine, dont il fut le précepteur (le manuel du *Mirqāt* écrit « Alexandre le Romain », par confusion : il s'agit bien d'Alexandre le Grand). Les manuels ajoutent qu'après la disparition des livres d'al-Fārābī, c'est Ibn Sīnā qui reprit et développa la matière. C'est un récit d'école, non un fait historiquement assuré. Pour les neuf livres de l'Organon arabe, voir plus haut ; la logique « Syllogistique » étudie l'Organon d'Aristote lui-même.",
+        },
       ],
     },
     {
@@ -167,18 +209,29 @@ export const histoire: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Al-Ghazālī (m. 505/1111)", t: "Introduit le manṭiq dans le droit et la théologie : *Miʿyār al-ʿilm*, *Miḥakk al-naẓar*, *al-Qisṭās al-mustaqīm*, et une introduction logique à son livre de théorie du droit. Il soutient que la logique est un instrument neutre, qui n'engage à aucune thèse philosophique." },
+            { titre: "Al-Ghazālī (m. 505/1111)", t: "Introduit le manṭiq dans le droit et la théologie : *Miʿyār al-ʿilm*, *Miḥakk al-naẓar*, *al-Qisṭās al-mustaqīm*, et une introduction logique à son livre de théorie du droit. Il soutient que la logique est un instrument neutre, qui n'engage à aucune thèse philosophique. Après avoir maîtrisé la logique d'Ibn Sīnā, il en écarte ce qu'il juge répréhensible et la redonne en plusieurs ouvrages de difficulté croissante (cinq selon la tradition), que les écoles étudient encore." },
             { titre: "Fakhr al-Dīn al-Rāzī (m. 606/1210)", t: "Auteur d'un abrégé de logique et de philosophie, *al-Mulakhkhaṣ*, et d'un grand commentaire des *Ishārāt*. Il défend une thèse célèbre sur la nature de l'assentiment (voir le chapitre « Concept et jugement ») et discute le paradoxe de l'inconnu absolu." },
             { titre: "Naṣīr al-Dīn al-Ṭūsī (m. 672/1274) et Athīr al-Dīn al-Urmawī (m. 682/1283)", t: "Al-Ṭūsī, savant polygraphe de l'Iran, écrit en persan une logique, *Asās al-iqtibās*, et défend dans son commentaire des *Ishārāt* la lecture avicennienne contre les critiques de Rāzī. Al-Urmawī laisse les *Maṭāliʿ al-anwār*, un grand traité de logique et de philosophie qu'on commente jusqu'à Quṭb al-Dīn al-Rāzī. Leurs noms reviennent dans les débats du chapitre « Concept et jugement »." },
             { titre: "Afḍal al-Dīn al-Khūnajī (m. 646/1249)", t: "Logicien d'origine persane qui vécut surtout en Égypte ; son *Kashf al-asrār* (« Dévoilement des secrets »), concis et rigoureux, fixe le plan de la logique tardive et sert de modèle aux manuels qui suivent." },
             { titre: "Athīr al-Dīn al-Abharī (m. 663/1265)", t: "Auteur de l'*Īsāghūjī*, court manuel en prose qui emprunte son titre à l'*Isagoge* de Porphyre mais couvre toute la logique ; c'est, pour des générations, le premier texte qu'on apprend. Il a aussi réfléchi au paradoxe du menteur." },
             { titre: "Najm al-Dīn al-Kātibī (m. 675/1277)", t: "Auteur d'*al-Risāla al-Shamsiyya*, du nom de Shams al-Dīn al-Juwaynī, haut dignitaire à qui il la dédie. Manuel plus complet que l'*Īsāghūjī*, abondamment commenté, notamment par Quṭb al-Dīn al-Rāzī (m. 766/1365) et par al-Taftāzānī." },
-            { titre: "Saʿd al-Dīn al-Taftāzānī (m. vers 792/1390)", t: "Auteur du *Tahdhīb al-manṭiq* (« L'Épuration de la logique »), bref et dense, ainsi que d'un commentaire de la *Shamsiyya*. Le *Tahdhīb* est suivi dans le monde persan et indien de gloses fameuses." },
+            { titre: "Saʿd al-Dīn al-Taftāzānī (m. entre 791 et 793/1389-1390 selon les notices)", t: "Auteur du *Tahdhīb al-manṭiq* (« L'Épuration de la logique »), bref et dense, ainsi que d'un commentaire de la *Shamsiyya*. Le *Tahdhīb* est suivi dans le monde persan et indien de gloses fameuses." },
+            { titre: "Al-Ījī (m. 756/1355) et al-Jurjānī (m. 816/1413)", t: "ʿAḍud al-Dīn al-Ījī, théologien et juriste de Perse, est surtout connu pour ses *Mawāqif* de théologie ; sa manière de discuter, qui commence par délimiter le champ de la dispute (voir le chapitre « Débattre : l'art de la controverse » de la logique « Argumentation formelle »), est un modèle de jadal. Al-Sayyid al-Sharīf al-Jurjānī a commenté les *Mawāqif* et laissé un recueil de définitions, les *Taʿrīfāt*, ainsi que des gloses sur le commentaire de la *Shamsiyya* par Quṭb al-Dīn al-Rāzī, qu'on étudie avec ces manuels." },
           ],
         },
         {
           b: "p",
           t: "Ce qui caractérise cette école : la logique devient une discipline **indépendante**, détachée de la physique et de la métaphysique avec lesquelles elle voyageait chez Ibn Sīnā ; on l'ouvre par la division de la connaissance en concept et jugement ; on y affine l'analyse des termes, des propositions et de leurs modalités. On y trouve aussi des études sur les raisonnements à relations, que la syllogistique d'Aristote traite mal, et une riche discussion de paradoxes.",
+        },
+        {
+          b: "rem",
+          titre: "taḥqīq et muḥaqqiq",
+          t: "**Taḥqīq** désigne, dans l'usage des savants, l'établissement d'une thèse (masʾala) par une preuve (dalīl). Le **muḥaqqiq**, le « vérificateur », est celui qui ne se contente pas de répéter mais prouve : le titre est donné à des auteurs tardifs comme al-Dawānī. L'idéal de cette école est là.",
+        },
+        {
+          b: "histoire",
+          titre: "une critique de l'intérieur",
+          t: "Le *Mirqāt* rappelle que les anciens, Ibn Sīnā en tête, s'attachaient à décrire la **matière** des syllogismes avant d'en raffiner les formes : savoir de quoi sont faites les prémisses est ce qui profite le plus à celui qui cherche la science. Les savants tardifs, lui semble-t-il, ont poussé à l'extrême l'étude des formes, surtout pour les conditionnelles conjonctives et disjonctives, malgré leur faible valeur pratique ; ils ont délaissé la matière, dont ils se bornent à fixer les limites par la théorie des cinq arts (ṣināʿāt). L'auteur invite l'étudiant à lire les anciens pour la matière. C'est une critique de l'enseignement des madrasas par un auteur de madrasa (voir le chapitre « Les cinq arts »).",
         },
       ],
     },
@@ -194,10 +247,10 @@ export const histoire: Chapitre = {
           b: "cartes",
           items: [
             { titre: "L'Īsāghūjī d'al-Abharī", t: "La première porte : quelques pages en prose, qu'on comprend avant d'en apprendre le détail. Il a donné lieu à de nombreux commentaires." },
-            { titre: "Le Sullam d'al-Akhḍarī", t: "Poème de 143 vers de mètre rajaz, composé à vingt et un ans et achevé en 941/1534 ; très étudié au Maghreb, en Égypte et en Afrique de l'Ouest. Il a été traduit en français par J.-D. Luciani (Alger, 1921). Commenté par l'auteur lui-même, puis par al-Malawī, al-Damanhūrī (*Īḍāḥ al-mubham*), al-Bannānī et al-Bājūrī." },
+            { titre: "Le Sullam d'al-Akhḍarī", t: "Poème de 143 vers de mètre rajaz, composé à vingt et un ans et achevé en 941/1534 ; très étudié au Maghreb, en Égypte et en Afrique de l'Ouest. Il a été traduit en français par J.-D. Luciani (Alger, 1921). Luciani le présente comme une logique scolaire encore vivante dans les écoles musulmanes, alors que les orientalistes du XIXᵉ siècle jugeaient volontiers la logique arabe stérile et purement imitée d'Aristote ; ce jugement n'est pas à reprendre tel quel : le *Sullam* est un abrégé didactique, non une œuvre de recherche, et ce statut explique sa sécheresse. Dans certaines éditions, quatre vers sur la réduction des figures suivent le vers 99 ; ils manquent dans des manuscrits d'Alger et chez al-Bannānī, al-Bājūrī les met en doute, et leurs règles (convertir la majeure pour la deuxième figure, etc.) ne valent pas pour tous les modes. Leur authenticité touche la lettre du poème, non la logique. Commenté par l'auteur lui-même, puis par al-Malawī, al-Damanhūrī (*Īḍāḥ al-mubham*), al-Bannānī et al-Bājūrī." },
             { titre: "La Shamsiyya d'al-Kātibī", t: "Manuel intermédiaire, étudié surtout en Perse, dans l'Empire ottoman et en Inde, avec les commentaires de Quṭb al-Dīn al-Rāzī et d'al-Taftāzānī." },
-            { titre: "Le Tahdhīb d'al-Taftāzānī", t: "Bref et exigeant ; on l'étudie avec la glose de Mullā ʿAbd Allāh al-Yazdī (m. 981/1573), surtout dans le monde indo-persan." },
-            { titre: "Al-Mirqāt de Faḍl Imām al-Khayrābādī", t: "Manuel d'Inde du Nord (m. vers 1244/1829), proche du *Tahdhīb* et de la *Shamsiyya* ; Musa Furber en a donné une traduction anglaise." },
+            { titre: "Le Tahdhīb d'al-Taftāzānī", t: "Bref et exigeant ; on l'étudie avec la glose de Mullā ʿAbd Allāh al-Yazdī (m. 981/1573), surtout dans le monde indo-persan. Son titre complet, *Tahdhīb al-manṭiq wa-l-kalām*, couple la logique et la théologie dialectique ; seule la première partie relève de ce cours. *Tahdhīb* veut dire « épuration, mise en ordre » : le projet est de débarrasser les deux disciplines de leurs longueurs pour n'en garder que le noyau utile. La logique n'est pas un but en soi : elle prépare la partie théologique, où les preuves s'établissent selon les règles qu'elle vient de poser. Selon la traduction française de sa partie logique, il est environ six fois plus court que le *Mirqāt*, dont il reprend l'essentiel à l'exception du traitement des sophismes (mughālaṭāt) ; les deux textes s'éclairent l'un l'autre. Le commentaire le plus utilisé pour les exemples est *al-Tadhhīb fī sharḥ al-Tahdhīb* d'al-Khubayṣī (XVᵉ siècle), source de la plupart des gloses entre crochets des éditions modernes." },
+            { titre: "Al-Mirqāt de Faḍl Imām al-Khayrābādī", t: "L'« Échelle » (*mirqāt*, le degré pour monter), manuel d'Inde du Nord de Faḍl Imām al-Khayrābādī, juriste ḥanafite de la famille ʿUmarī (m. entre 1240 et 1244/1824-1829 selon les sources ; ʿAbd al-Ḥaqq al-Khayrābādī, de la même famille, l'a commenté). Il se présente comme quelques chapitres « dans la science de la balance » (mīzān), à mémoriser, pour ceux qui veulent compter parmi les grands esprits : d'où ses définitions brèves et ses divisions numérotées, car le manuel scolaire est d'abord un outil de mémoire. Il s'ouvre sur la connaissance, traite la signification, puis les propositions, puis les arguments et les syllogismes, et se clôt par un matériel supplémentaire (les trois parties et les huit têtes d'une science) et des remarques finales. Il condense ce que les manuels antérieurs (*Īsāghūjī*, *Shamsiyya*, *Tahdhīb*) répartissent. L'auteur dit n'avoir voulu que rassembler, à partir des livres des anciens et des paroles des savants tardifs, de quoi instruire les débutants et faciliter les études ; il parle de ce « travail hâtif » et demande qu'on prie pour lui. Musa Furber en a donné une traduction anglaise." },
           ],
         },
         {
@@ -207,6 +260,27 @@ export const histoire: Chapitre = {
         {
           b: "rem",
           t: "Plusieurs de ces manuels, surtout les plus anciens, ont été traduits ou résumés dans des éditions récentes (anglais, français), dont la qualité varie. Quand tu lis une traduction, méfie-toi des calques : en français, « équivoque » désigne l'homonymie alors que *mushakkik* veut dire « analogique », et « optatif » ne rend pas *inshāʾ* (énoncé qui n'affirme rien : ordre, prière, question). Nous donnerons les termes arabes pour lever ces ambiguïtés.",
+        },
+        {
+          b: "rem",
+          titre: "un mot à trois sens : qiyās",
+          t: "En arabe, **qiyās** veut d'abord dire « mesurer » (mesurer un tissu à la coudée). Chez les juristes, il désigne l'extension d'une règle d'un cas à un autre : le vin de palmier est interdit comme le vin de raisin. Chez les logiciens, c'est le raisonnement composé de prémisses. Trois sens : la mesure, l'analogie juridique, le syllogisme. Garde-les distincts quand tu lis un texte de fiqh.",
+        },
+        {
+          b: "p",
+          t: "Pour aller plus loin, voici les ouvrages que retiennent le *Mirqāt* et son traducteur anglais.",
+        },
+        {
+          b: "liste",
+          items: [
+            "al-Abharī, l'*Īsāghūjī*, en traduction anglaise de Feryal Salem, avec le commentaire d'al-Anṣārī (*al-Maṭlaʿ*) ;",
+            "Ibn Sīnā, *al-Najāt* (partie logique), traduit par Asad Q. Ahmed sous le titre *Avicenna's Deliverance: Logic* (Oxford University Press, 2011) ;",
+            "al-Taftāzānī, *Tahdhīb al-manṭiq wa-l-kalām*, avec le commentaire d'al-Khubayṣī ;",
+            "Quṭb al-Dīn al-Rāzī, *Taḥrīr al-qawāʿid al-manṭiqiyya*, commentaire de la *Shamsiyya* ;",
+            "al-Maydānī, *Ḍawābiṭ al-maʿrifa wa uṣūl al-istidlāl wa-l-munāẓara*, traité moderne sur les règles de la connaissance et de la discussion ;",
+            "J. Maritain, *Formal Logic* ; P. Kreeft, *Socratic Logic* ; J. Sullivan, *An Introduction to Traditional Logic* ;",
+            "H. Lagerlund, « Medieval Theories of the Syllogism », dans la *Stanford Encyclopedia of Philosophy*.",
+          ],
         },
       ],
     },
@@ -233,6 +307,70 @@ export const histoire: Chapitre = {
         {
           b: "p",
           t: "Certains auteurs précisent, au sein du deuxième ou du troisième avis, que l'étude est un devoir collectif (farḍ kifāya) pour la part de la communauté chargée de défendre la foi par la preuve : il suffit qu'une partie des savants s'en acquitte. Ce n'est pas une quatrième thèse indépendante, mais une manière de dire à qui l'étude s'adresse. Tous s'accordent sur l'utilité d'une réflexion rigoureuse ; ils diffèrent sur le moyen et sur le public.",
+        },
+        {
+          b: "h",
+          t: "Le classement des commentateurs de l'Īsāghūjī",
+        },
+        {
+          b: "p",
+          t: "Les commentateurs de l'*Īsāghūjī* classent les avis autrement que le *Sullam*, en **quatre** : recommandé, permis, obligatoire, interdit. Ce n'est pas le classement du poème, qui n'en compte que trois.",
+        },
+        {
+          b: "cartes",
+          items: [
+            {
+              titre: "Recommandé (mandūb)",
+              t: "L'avis de la plupart des théologiens, des théoriciens du droit et de nombreux juristes, dont al-Ghazālī selon l'une de ses transmissions, et des juristes et théologiens malikites du Maghreb (Ibn ʿArafa, al-Ubbī, al-Sanūsī, XIVᵉ-XVᵉ siècles). C'est l'avis tenu pour le plus solide.",
+            },
+            {
+              titre: "Permis (mubāḥ)",
+              t: "Permis à celui dont l'intelligence est saine et qui connaît le Coran et la Sunna : l'avis de Taqī al-Dīn al-Subkī (m. 756/1355).",
+            },
+            {
+              titre: "Obligatoire",
+              t: "L'avis de Quṭb al-Dīn al-Taḥtānī (m. 766/1365), rapporté par al-Ajhūrī et al-Zarqānī au chapitre du jihād de leurs commentaires du *Mukhtaṣar* de Khalīl. Individuel (farḍ ʿayn) ou collectif (farḍ kifāya), selon l'argument ci-dessous.",
+            },
+            {
+              titre: "Interdit",
+              t: "Ibn al-Ṣalāḥ, al-Nawawī, al-Suyūṭī ; les commentateurs citent aussi Ibn Taymiyya, dont la position, plus fine, vise surtout les prétentions de la logique (voir « Les arguments de fond » plus bas).",
+            },
+          ],
+        },
+        {
+          b: "p",
+          t: "L'argument de l'obligation s'énonce ainsi, attribué par les commentateurs à al-Yūsī et à al-Ghazālī dans l'*Iḥyāʾ*.",
+        },
+        {
+          b: "liste",
+          items: [
+            "La connaissance saine de Dieu dépend d'un raisonnement sain.",
+            "Ce qui sert de condition à un devoir est obligatoire dans la mesure du devoir.",
+            "Donc le logicien est tenu de veiller à ce que le raisonnement soit sain : individuellement pour ceux qui doivent établir leurs croyances par la preuve (farḍ ʿayn), collectivement pour la communauté qui protège la foi par l'argument (farḍ kifāya).",
+          ],
+          num: true,
+        },
+        {
+          b: "h",
+          t: "La conciliation",
+        },
+        {
+          b: "p",
+          t: "Une thèse de conciliation circule dans ces commentaires : ce que les savants interdisaient, ce n'était pas la logique elle-même, mais la **logique philosophique**, c'est-à-dire ses fondements métaphysiques et les conclusions fausses qu'on en tirait. La logique tardive est une **grammaire de la pensée**, codifiée et purifiée de toute spéculation sans fondement. L'argument se met en forme avec une règle d'uṣūl al-fiqh : le jugement légal (ḥukm) tourne avec sa cause (ʿilla), il existe quand elle existe et disparaît quand elle disparaît (al-ḥukm yadūru maʿa l-ʿilla wujūdan wa-ʿadaman).",
+        },
+        {
+          b: "liste",
+          items: [
+            "Le jugement suit sa cause : il disparaît avec elle.",
+            "La cause de l'interdit était le mélange de la logique avec la métaphysique philosophique.",
+            "Cette cause a disparu de la logique tardive.",
+            "Donc l'interdit ne la vise plus.",
+          ],
+          num: true,
+        },
+        {
+          b: "p",
+          t: "Objection : la logique garde des prétentions épistémologiques discutables, en particulier sur la définition (voir Ibn Taymiyya, plus bas).",
         },
         {
           b: "h",
@@ -362,6 +500,45 @@ export const histoire: Chapitre = {
       ],
     },
     {
+      id: "n1",
+      niveau: 1,
+      notions: [
+        "definitions-trois",
+      ],
+      type: "qcm",
+      question: "Laquelle de ces formules définit la logique comme la science qui permet de conclure de ce qu'on sait à ce qu'on ignorait ?",
+      options: [
+        {
+          t: "La définition par le passage du connu à l'inconnu.",
+          juste: true,
+          pourquoi: "Elle décrit la logique comme la science qui règle la recherche des concepts et propositions pour atteindre une proposition inconnue.",
+        },
+        {
+          t: "La définition par l'art qui dirige l'acte de la raison.",
+          pourquoi: "Elle insiste sur l'ordre, l'aisance et l'exactitude de la marche de la raison.",
+        },
+        {
+          t: "La définition par les trois opérations de l'esprit.",
+          pourquoi: "Elle énumère conception, jugement et raisonnement.",
+        },
+        {
+          t: "La définition par le débat.",
+          pourquoi: "Aucune des trois ne la définit par le débat.",
+        },
+      ],
+    },
+    {
+      id: "n27",
+      niveau: 1,
+      notions: [
+        "qiyas-sens",
+      ],
+      type: "nombre",
+      question: "Combien de sens du mot qiyās distinguent les manuels (mesure, analogie juridique, syllogisme) ?",
+      reponse: 3,
+      pourquoi: "Le sens premier « mesurer », le sens juridique d'extension d'une règle, le sens logique de raisonnement composé de prémisses.",
+    },
+    {
       id: "h7",
       niveau: 2,
       notions: ["instrument"],
@@ -452,6 +629,169 @@ export const histoire: Chapitre = {
       ],
     },
     {
+      id: "n2",
+      niveau: 2,
+      notions: [
+        "definitions-trois",
+        "nom",
+      ],
+      type: "qcm",
+      question: "Parmi ces trois sens de nuṭq que discipline la logique, lequel est cité par les manuels ?",
+      options: [
+        {
+          t: "La saisie intérieure des universaux.",
+          juste: true,
+          pourquoi: "La logique rend cette saisie plus exacte, ce qui est le rôle de la définition.",
+        },
+        {
+          t: "La mémoire des poèmes.",
+          pourquoi: "Aucun manuel n'en fait un sens de nuṭq.",
+        },
+        {
+          t: "L'écriture du texte sacré.",
+          pourquoi: "Elle n'entre pas dans les trois sens.",
+        },
+        {
+          t: "La vitesse de la lecture.",
+          pourquoi: "Aucun rapport.",
+        },
+      ],
+    },
+    {
+      id: "n3",
+      niveau: 2,
+      notions: [
+        "nom",
+      ],
+      type: "vraifaux",
+      affirmation: "Le surnom miftāḥ al-ʿulūm (« clef des sciences ») dit que la logique ouvre l'accès aux autres disciplines.",
+      juste: true,
+      pourquoi: "C'est la raison donnée à ce surnom, à côté de mīzān (la justesse d'un discours se pèse à son aune), miʿyār et miḥakk.",
+    },
+    {
+      id: "n4",
+      niveau: 2,
+      notions: [
+        "trois-actes",
+      ],
+      type: "qcm",
+      question: "Quels sont les trois actes de l'intelligence qui forment, dans les manuels de logique classique, l'objet de la logique ?",
+      options: [
+        {
+          t: "Concevoir, juger, raisonner.",
+          juste: true,
+          pourquoi: "Ils correspondent à taṣawwur, taṣdīq et qiyās (ḥujja) dans le manṭiq.",
+        },
+        {
+          t: "Définir, diviser, classer.",
+          pourquoi: "Ce sont des procédés d'exposition, non les trois actes.",
+        },
+        {
+          t: "Percevoir, imaginer, se souvenir.",
+          pourquoi: "Ce sont des facultés de la psychologie, non des opérations logiques.",
+        },
+        {
+          t: "Prier, jeûner, étudier.",
+          pourquoi: "Aucun rapport.",
+        },
+      ],
+    },
+    {
+      id: "n7",
+      niveau: 2,
+      notions: [
+        "ghazali-cinq",
+      ],
+      type: "vraifaux",
+      affirmation: "Al-Ghazālī reprend la logique d'Ibn Sīnā, en écarte ce qu'il juge répréhensible et la redonne en plusieurs ouvrages de difficulté croissante.",
+      juste: true,
+      pourquoi: "La tradition parle de cinq ouvrages, parmi lesquels le Miʿyār al-ʿilm, le Miḥakk al-naẓar et le Qisṭās al-mustaqīm, que les écoles étudient encore.",
+    },
+    {
+      id: "n8",
+      niveau: 2,
+      notions: [
+        "quatre-avis",
+      ],
+      type: "qcm",
+      question: "Selon les commentateurs de l'Īsāghūjī, combien d'avis distingue-t-on sur le statut légal de l'étude du manṭiq ?",
+      options: [
+        {
+          t: "Quatre : recommandé, permis, obligatoire, interdit.",
+          juste: true,
+          pourquoi: "C'est leur classement, qui diffère de celui du Sullam.",
+        },
+        {
+          t: "Deux : permis et interdit.",
+          pourquoi: "Ils en distinguent quatre.",
+        },
+        {
+          t: "Trois : interdit, recommandé, permis.",
+          pourquoi: "C'est le classement du Sullam, non celui des commentateurs de l'Īsāghūjī.",
+        },
+        {
+          t: "Un seul : obligatoire.",
+          pourquoi: "L'obligation n'est qu'un des quatre avis.",
+        },
+      ],
+    },
+    {
+      id: "n22",
+      niveau: 2,
+      notions: [
+        "qiyas-sens",
+      ],
+      type: "qcm",
+      question: "Parmi ces trois sens du mot qiyās, lequel est celui des juristes ?",
+      options: [
+        {
+          t: "L'extension d'une règle d'un cas à un autre (le vin de palmier interdit comme le vin de raisin).",
+          juste: true,
+          pourquoi: "C'est l'analogie juridique.",
+        },
+        {
+          t: "Mesurer un tissu à la coudée.",
+          pourquoi: "C'est le sens premier du mot, non celui des juristes.",
+        },
+        {
+          t: "Le raisonnement composé de prémisses.",
+          pourquoi: "C'est le sens des logiciens.",
+        },
+        {
+          t: "Réciter un poème.",
+          pourquoi: "Aucun rapport.",
+        },
+      ],
+    },
+    {
+      id: "n26",
+      niveau: 2,
+      notions: [
+        "ghazali-cinq",
+      ],
+      type: "qcm",
+      question: "Lequel de ces titres n'est pas un ouvrage de logique d'al-Ghazālī ?",
+      options: [
+        {
+          t: "Al-Najāt.",
+          juste: true,
+          pourquoi: "C'est une somme d'Ibn Sīnā, non d'al-Ghazālī.",
+        },
+        {
+          t: "Miʿyār al-ʿilm.",
+          pourquoi: "C'est un ouvrage de logique d'al-Ghazālī.",
+        },
+        {
+          t: "Miḥakk al-naẓar.",
+          pourquoi: "C'est un ouvrage de logique d'al-Ghazālī.",
+        },
+        {
+          t: "Al-Qisṭās al-mustaqīm.",
+          pourquoi: "C'est un ouvrage d'al-Ghazālī sur les balances de la connaissance.",
+        },
+      ],
+    },
+    {
       id: "h15",
       niveau: 3,
       notions: ["principes"],
@@ -524,6 +864,236 @@ export const histoire: Chapitre = {
       ],
     },
     {
+      id: "n5",
+      niveau: 3,
+      notions: [
+        "trois-actes",
+      ],
+      type: "vraifaux",
+      affirmation: "Dans le partage scolaire, la logique mineure étudie la forme (termes, propositions, syllogisme) et la logique majeure la matière (catégories, prédicables, cinq arts, sophismes, topiques).",
+      juste: true,
+      pourquoi: "Le partage repose sur la différence entre la bonne forme du raisonnement et la valeur de ses prémisses.",
+    },
+    {
+      id: "n6",
+      niveau: 3,
+      notions: [
+        "rapport",
+        "instrument",
+      ],
+      type: "qcm",
+      question: "Comment la tradition classe-t-elle la logique parmi les sciences ?",
+      options: [
+        {
+          t: "Comme une science à part : parmi les arts libéraux en Occident, parmi les sciences-outils (ʿulūm al-āla) en terre d'islam.",
+          juste: true,
+          pourquoi: "Son rapport aux autres sciences est celui d'un universel à des particuliers : chacune est faite de concepts, de jugements et de preuves.",
+        },
+        {
+          t: "Comme une branche de la physique.",
+          pourquoi: "Elle est détachée de la physique et de la métaphysique.",
+        },
+        {
+          t: "Comme une partie de la grammaire.",
+          pourquoi: "Le débat de Bagdad montre qu'on les distingue.",
+        },
+        {
+          t: "Comme une discipline sans objet.",
+          pourquoi: "Son objet est la connaissance qui conduit à une connaissance nouvelle.",
+        },
+      ],
+    },
+    {
+      id: "n9",
+      niveau: 3,
+      notions: [
+        "quatre-avis",
+      ],
+      type: "qcm",
+      question: "À qui rattache-t-on l'avis que l'étude est permise à celui dont l'intelligence est saine et qui connaît le Coran et la Sunna, dans le classement des commentateurs de l'Īsāghūjī ?",
+      options: [
+        {
+          t: "À Taqī al-Dīn al-Subkī.",
+          juste: true,
+          pourquoi: "C'est l'avis du permis, selon ce classement.",
+        },
+        {
+          t: "À Ibn al-Ṣalāḥ.",
+          pourquoi: "Il est cité parmi les tenants de l'interdit.",
+        },
+        {
+          t: "À Quṭb al-Dīn al-Taḥtānī.",
+          pourquoi: "Il est cité pour l'avis de l'obligation.",
+        },
+        {
+          t: "À Ibn Ḥazm.",
+          pourquoi: "Il écrivit son Taqrīb plus tôt, pour montrer que la logique sert le juriste.",
+        },
+      ],
+    },
+    {
+      id: "n11",
+      niveau: 3,
+      notions: [
+        "quatre-avis",
+      ],
+      type: "vraifaux",
+      affirmation: "Ibn Taymiyya est cité par les commentateurs de l'Īsāghūjī parmi les tenants de l'interdit, bien que sa position soit plus fine.",
+      juste: true,
+      pourquoi: "Sa critique vise surtout les prétentions de la logique (que la définition par genre et différence donne accès à l'essence, que le syllogisme soit indispensable).",
+    },
+    {
+      id: "n12",
+      niveau: 3,
+      notions: [
+        "conciliation",
+      ],
+      type: "qcm",
+      question: "Dans la thèse de conciliation, que visait l'interdit ?",
+      options: [
+        {
+          t: "La logique philosophique, mêlée aux thèses métaphysiques des philosophes, non la logique tardive purifiée.",
+          juste: true,
+          pourquoi: "La cause de l'interdit étant le mélange, elle disparaît avec lui.",
+        },
+        {
+          t: "Tout raisonnement correct.",
+          pourquoi: "Personne ne conteste qu'on doive bien raisonner.",
+        },
+        {
+          t: "Le débat en général.",
+          pourquoi: "Le débat n'est pas l'objet de cet interdit.",
+        },
+        {
+          t: "Seulement l'usage du vers.",
+          pourquoi: "Aucun rapport.",
+        },
+      ],
+    },
+    {
+      id: "n14",
+      niveau: 3,
+      notions: [
+        "mirqat",
+      ],
+      type: "qcm",
+      question: "Comment le Mirqāt se présente-t-il lui-même ?",
+      options: [
+        {
+          t: "Comme quelques chapitres « dans la science de la balance », à mémoriser, pour ceux qui veulent compter parmi les grands esprits.",
+          juste: true,
+          pourquoi: "C'est pourquoi le manuel procède par définitions brèves et divisions numérotées.",
+        },
+        {
+          t: "Comme un poème de logique en rajaz.",
+          pourquoi: "C'est le Sullam d'al-Akhḍarī.",
+        },
+        {
+          t: "Comme un commentaire de l'Isagoge de Porphyre.",
+          pourquoi: "L'Īsāghūjī d'al-Abharī reprend ce titre, non le Mirqāt.",
+        },
+        {
+          t: "Comme un traité de théologie.",
+          pourquoi: "C'est un manuel de logique.",
+        },
+      ],
+    },
+    {
+      id: "n16",
+      niveau: 3,
+      notions: [
+        "tahdhib",
+      ],
+      type: "qcm",
+      question: "Que veut dire Tahdhīb dans le titre de l'ouvrage d'al-Taftāzānī, et qu'ajoute « wa-l-kalām » ?",
+      options: [
+        {
+          t: "« Épuration, mise en ordre » ; la logique est couplée à la théologie dialectique.",
+          juste: true,
+          pourquoi: "Le projet est de garder le noyau utile des deux disciplines ; la logique prépare la partie théologique.",
+        },
+        {
+          t: "« Commentaire » ; la logique est couplée à la grammaire.",
+          pourquoi: "Tahdhīb ne veut pas dire commentaire, et le couplage est avec le kalām.",
+        },
+        {
+          t: "« Poème » ; la logique est couplée à la poésie.",
+          pourquoi: "Le Tahdhīb est en prose.",
+        },
+        {
+          t: "« Balance » ; la logique est couplée à la métaphysique.",
+          pourquoi: "La balance se dit mīzān.",
+        },
+      ],
+    },
+    {
+      id: "n18",
+      niveau: 3,
+      notions: [
+        "aristote-fondateur",
+      ],
+      type: "qcm",
+      question: "Dans le récit des manuels, pour qui Aristote aurait-il mis la logique par écrit ?",
+      options: [
+        {
+          t: "Pour son élève Alexandre, roi de Macédoine, dont il fut le précepteur.",
+          juste: true,
+          pourquoi: "C'est Alexandre le Grand ; le Mirqāt dit « le Romain » par confusion.",
+        },
+        {
+          t: "Pour les califes abbassides.",
+          pourquoi: "Les califes viennent plus de mille ans après Aristote.",
+        },
+        {
+          t: "Pour Platon, son maître.",
+          pourquoi: "Platon est mort avant les écrits logiques.",
+        },
+        {
+          t: "Pour al-Fārābī.",
+          pourquoi: "Al-Fārābī est un lecteur et un commentateur d'Aristote, non son commanditaire.",
+        },
+      ],
+    },
+    {
+      id: "n20",
+      niveau: 3,
+      notions: [
+        "iji-jurjani",
+      ],
+      type: "qcm",
+      question: "Quel est le sens de taḥqīq dans l'usage des savants ?",
+      options: [
+        {
+          t: "Établir une thèse (masʾala) par une preuve (dalīl) ; le muḥaqqiq est celui qui prouve au lieu de répéter.",
+          juste: true,
+          pourquoi: "C'est l'idéal de la logique tardive : le titre est donné à des auteurs comme al-Dawānī.",
+        },
+        {
+          t: "Recopier un manuscrit sans y changer un mot.",
+          pourquoi: "C'est le contraire de l'esprit du taḥqīq.",
+        },
+        {
+          t: "Commenter un poème.",
+          pourquoi: "Ce n'est pas le sens du mot.",
+        },
+        {
+          t: "Fonder une école de droit.",
+          pourquoi: "Ce n'est pas le sens du mot.",
+        },
+      ],
+    },
+    {
+      id: "n25",
+      niveau: 3,
+      notions: [
+        "rapport",
+      ],
+      type: "vraifaux",
+      affirmation: "Chaque science étant faite de concepts, de jugements et de preuves, la logique se rapporte aux autres sciences comme un universel à des particuliers.",
+      juste: true,
+      pourquoi: "C'est le sens du rapport (nisba) ainsi compris : la logique étudie ce que toutes les sciences emploient.",
+    },
+    {
       id: "h21",
       niveau: 4,
       notions: ["legitimite"],
@@ -584,6 +1154,174 @@ export const histoire: Chapitre = {
         { t: "Ibn Ḥazm de Cordoue (m. 456/1064)", juste: true, pourquoi: "Il y défend l'usage des formes logiques pour le raisonnement juridique et théologique." },
         { t: "Ibn Taymiyya (m. 728/1328)", pourquoi: "Il vit plus tard et critique les prétentions des logiciens dans son *Radd*." },
         { t: "Al-Abharī (m. 663/1265)", pourquoi: "Il est l'auteur de l'*Īsāghūjī*, un manuel, non d'un plaidoyer pour la logique." },
+      ],
+    },
+    {
+      id: "n10",
+      niveau: 4,
+      notions: [
+        "quatre-avis",
+      ],
+      type: "vraifaux",
+      affirmation: "L'argument de l'obligation de l'étude suppose que ce qui sert de condition à un devoir est obligatoire dans la mesure du devoir.",
+      juste: true,
+      pourquoi: "La connaissance saine de Dieu dépend d'un raisonnement sain ; la condition d'un devoir est obligatoire à proportion du devoir : le logicien est tenu de veiller à la justesse du raisonnement.",
+    },
+    {
+      id: "n13",
+      niveau: 4,
+      notions: [
+        "conciliation",
+      ],
+      type: "qcm",
+      question: "Quelle règle d'uṣūl al-fiqh soutient l'argument de la conciliation ?",
+      options: [
+        {
+          t: "Le jugement légal tourne avec sa cause : il existe quand elle existe et disparaît quand elle disparaît.",
+          juste: true,
+          pourquoi: "Si la cause de l'interdit a disparu, l'interdit ne vise plus la logique tardive.",
+        },
+        {
+          t: "La cause tourne avec le jugement, quel qu'il soit.",
+          pourquoi: "C'est l'inverse : c'est le jugement qui suit sa cause.",
+        },
+        {
+          t: "Un jugement ne disparaît jamais.",
+          pourquoi: "La règle dit qu'il disparaît avec sa cause.",
+        },
+        {
+          t: "Un interdit se renforce avec le temps.",
+          pourquoi: "Aucune règle ne le dit.",
+        },
+      ],
+    },
+    {
+      id: "n15",
+      niveau: 4,
+      notions: [
+        "mirqat",
+        "critique-interne",
+      ],
+      type: "vraifaux",
+      affirmation: "Dans le Mirqāt, l'auteur reproche aux logiciens tardifs d'avoir étendu l'étude des formes, surtout des conditionnelles, et d'avoir délaissé la matière des syllogismes.",
+      juste: true,
+      pourquoi: "Il rappelle que les anciens, Ibn Sīnā en tête, décrivaient la matière des prémisses, ce qui profite le plus à celui qui cherche la science.",
+    },
+    {
+      id: "n17",
+      niveau: 4,
+      notions: [
+        "tahdhib",
+      ],
+      type: "vraifaux",
+      affirmation: "Le Tahdhīb reprend l'essentiel du Mirqāt, y compris son long traitement des sophismes.",
+      juste: false,
+      pourquoi: "C'est l'inverse : il est environ six fois plus court que le Mirqāt, dont il reprend l'essentiel à l'exception du traitement des sophismes.",
+    },
+    {
+      id: "n19",
+      niveau: 4,
+      notions: [
+        "aristote-fondateur",
+      ],
+      type: "vraifaux",
+      affirmation: "Le récit selon lequel Ibn Sīnā aurait repris la logique après la perte des livres d'al-Fārābī est un fait historiquement assuré.",
+      juste: false,
+      pourquoi: "Les manuels le rapportent comme un récit d'école ; sa valeur historique n'est pas assurée.",
+    },
+    {
+      id: "n21",
+      niveau: 4,
+      notions: [
+        "iji-jurjani",
+      ],
+      type: "qcm",
+      question: "Quel auteur tardif est surtout connu pour ses Mawāqif de théologie et pour une méthode de discussion qui commence par délimiter le champ de la dispute ?",
+      options: [
+        {
+          t: "ʿAḍud al-Dīn al-Ījī.",
+          juste: true,
+          pourquoi: "Sa méthode est un modèle de jadal.",
+        },
+        {
+          t: "Al-Kindī.",
+          pourquoi: "Il vit au IXᵉ siècle, bien avant.",
+        },
+        {
+          t: "Ibn Rushd.",
+          pourquoi: "Il commente Aristote en Andalousie.",
+        },
+        {
+          t: "Al-Suyūṭī.",
+          pourquoi: "Il est cité pour sa défense de l'interdit.",
+        },
+      ],
+    },
+    {
+      id: "n23",
+      niveau: 4,
+      notions: [
+        "sullam-vers",
+      ],
+      type: "vraifaux",
+      affirmation: "L'incertitude sur l'authenticité des vers 99¹ à 99⁴ du Sullam change la logique de la réduction des figures.",
+      juste: false,
+      pourquoi: "Elle touche la lettre du poème, non la logique : les règles de ces vers ne valent d'ailleurs pas pour tous les modes.",
+    },
+    {
+      id: "n24",
+      niveau: 4,
+      notions: [
+        "critique-interne",
+      ],
+      type: "qcm",
+      question: "Que reproche le Mirqāt aux logiciens postérieurs ?",
+      options: [
+        {
+          t: "D'avoir poussé l'étude des formes à l'extrême et délaissé la matière des syllogismes.",
+          juste: true,
+          pourquoi: "Il invite l'étudiant à lire les anciens pour la matière.",
+        },
+        {
+          t: "D'avoir abandonné toute étude des conditionnelles.",
+          pourquoi: "Il leur reproche au contraire de les avoir trop développées.",
+        },
+        {
+          t: "D'avoir interdit la logique.",
+          pourquoi: "Il ne s'agit pas du débat de légitimité.",
+        },
+        {
+          t: "D'avoir écrit en vers.",
+          pourquoi: "Il ne le leur reproche pas.",
+        },
+      ],
+    },
+    {
+      id: "n28",
+      niveau: 4,
+      notions: [
+        "sullam-vers",
+      ],
+      type: "qcm",
+      question: "Qui met en doute les quatre vers (99¹ à 99⁴) sur la réduction des figures que certaines éditions du Sullam ajoutent ?",
+      options: [
+        {
+          t: "Al-Bājūrī, d'après l'absence de ces vers dans des manuscrits d'Alger et chez al-Bannānī.",
+          juste: true,
+          pourquoi: "Leur authenticité est douteuse, et leurs règles ne valent pas pour tous les modes.",
+        },
+        {
+          t: "Al-Ghazālī.",
+          pourquoi: "Il vit bien avant le Sullam, composé au XVIᵉ siècle.",
+        },
+        {
+          t: "Ibn Sīnā.",
+          pourquoi: "Il vit bien avant le Sullam.",
+        },
+        {
+          t: "Personne : l'authenticité est établie.",
+          pourquoi: "Elle est discutée.",
+        },
       ],
     },
     {
