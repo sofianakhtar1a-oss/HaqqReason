@@ -664,139 +664,15 @@ export const inconscientSoiPersonne: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Tu n'es plus l'enfant que tu as été : ton corps, tes goûts, tes croyances, presque tous tes souvenirs ont changé. Pourtant on dit de la même personne qu'elle a grandi, vieilli, mérité une récompense ou une peine. Qu'est-ce qui fait qu'une personne à un moment est la même qu'une personne à un autre ? C'est le problème de l'**identité personnelle**. Il est voisin de l'identité d'un objet à travers le temps (le navire de Thésée, les parties qui changent), traitée au chapitre « Identité, individuation, universaux, parties et touts » du domaine « Métaphysique » ; on s'y reporte pour les notions générales d'identité numérique, de persistance et de changement. Ici, on ne s'occupe que de ce qui est propre aux **personnes** : la conscience de soi, la mémoire, la responsabilité, et le fait que mon propre avenir m'importe d'une façon particulière.",
+          t: "Tu n'es plus l'enfant que tu as été ; pourtant on dit de la même personne qu'elle a grandi, vieilli, mérité une récompense ou une peine. Qu'est-ce qui fait qu'une personne à un moment est la même qu'une personne à un autre ? C'est le problème de l'**identité personnelle**. Il est désormais traité en détail dans le domaine « Philosophie de l'identité » : les critères (mémoire, corps, cerveau, animal) dans « L'identité personnelle : mémoire, corps, cerveau, animal », la position de Parfit et ses objections dans « Parfit : fission, téléportation et ce qui compte ». On en rappelle ici l'essentiel, pour ce qui touche la philosophie de l'esprit.",
         },
-        {
-          b: "def",
-          titre: "critère d'identité personnelle",
-          t: "Un **critère d'identité personnelle** est une condition nécessaire et suffisante pour qu'une personne P1 au temps t1 soit identique à une personne P2 au temps t2. Les grandes familles : le critère **psychologique** (mémoire, continuité des croyances, des intentions, du caractère), le critère **corporel** (le même corps ou le même cerveau), le critère **animal** (le même organisme vivant), et la thèse selon laquelle l'identité est un **fait ultime** (une âme, un ego), que ces critères ne font que révéler.",
-        },
-        { b: "h", t: "Locke : la personne et la conscience" },
-        {
-          b: "histoire",
-          titre: "Un chapitre ajouté en 1694",
-          t: "John Locke (1632-1704) publie l'*Essai sur l'entendement humain* en 1689. Le chapitre « De l'identité et de la diversité » (livre II, chapitre 27) n'est ajouté qu'à la deuxième édition (1694), à la demande de son ami Molyneux. Il y fonde la discussion moderne : on y trouve la plus ancienne définition de la **personne** par la conscience de soi, et l'idée que l'identité d'une substance (âme, corps) et celle d'une personne sont deux questions différentes.",
-        },
-        {
-          b: "def",
-          titre: "personne (Locke)",
-          t: "La **personne** est, selon Locke (*Essai*, II, 27, § 9), « un être pensant et intelligent, doué de raison et de réflexion, qui peut se considérer soi-même comme le même, en différents temps et lieux ». C'est la **conscience** (*consciousness*) qui rend la personne une et la même : ce par quoi je me tiens pour le même que celui qui a agi, senti, pensé autrefois. La conscience s'étend aussi loin dans le passé que le souvenir ; on interprète donc ce critère comme **mémoire**.",
-        },
-        {
-          b: "liste",
-          num: true,
-          items: [
-            "La personne est un être qui se saisit comme le même en différents temps. (prémisse 1)",
-            "Cette identité tient à la conscience (au souvenir), non à la substance qui la porte (corps ou âme). (prémisse 2)",
-            "Donc la même substance pensante pourrait porter deux personnes (si deux consciences ne communiquent pas), et une même personne pourrait passer d'une substance à une autre. (conclusion)",
-          ],
-        },
-        {
-          b: "ex",
-          titre: "Le prince et le savetier",
-          t: "Locke (§ 15) imagine l'âme d'un prince, avec ses souvenirs, qui entre dans le corps d'un savetier dont l'âme a quitté le corps. Le savetier-prince se souvient de la vie du prince et se tient pour lui, quoique le corps soit celui du savetier : chacun jugerait, dit Locke, que c'est le même prince, la même *personne*, alors que l'*homme* (l'animal d'une certaine espèce) est celui du savetier. Il distingue ainsi l'**homme**, la **substance** et la **personne** : l'un peut rester identique pendant que l'autre change, et inversement.",
-        },
-        {
-          b: "rem",
-          titre: "La personne est un « terme de tribunal »",
-          t: [
-            "Locke ajoute que « personne » est un **terme judiciaire** (*forensic*, § 26) : il désigne ce à quoi s'attachent la responsabilité, le mérite et le blâme. Je ne suis responsable que de ce que je me reconnais avoir fait ; au jugement dernier, personne n'aura à répondre de ce dont il n'a pas conscience (§ 22).",
-            "Ce lien entre identité personnelle et responsabilité est capital pour la théologie. La tradition islamique affirme que chacun répondra de ses actes : « فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُۥ » (Coran 99:7-8). Traduction : « Celui qui aura fait le poids d'un atome de bien le verra, et celui qui aura fait le poids d'un atome de mal le verra. » La responsabilité suppose que la personne jugée soit la même que celle qui a agi ; on y revient plus bas. Le chapitre « Obligation et pouvoir ; rétribution » (domaine « Morale et métaéthique ») traite la rétribution : on n'y revient pas ici.",
-          ],
-        },
-        { b: "h", t: "Butler et Reid : deux objections" },
         {
           b: "cartes",
           items: [
-            { titre: "Butler : la circularité (1736)", t: "Joseph Butler (*Dissertation sur l'identité personnelle*, en appendice de *L'Analogie de la religion*, 1736) objecte que la conscience de mon identité **présuppose** mon identité et ne peut donc pas la constituer : je ne me souviens que de ce que *j'ai* vécu. Définir l'identité par la mémoire est donc circulaire." },
-            { titre: "Reid : le paradoxe de l'officier (1785)", t: "Thomas Reid (*Essais sur les facultés intellectuelles de l'homme*, 1785) imagine un garçon fouetté pour avoir volé des fruits, devenu officier courageux, puis général. L'officier se souvient du fouet ; le général se souvient de la prise du drapeau, mais plus du fouet. Selon Locke, l'officier est le garçon, le général est l'officier, mais le général n'est pas le garçon : l'identité n'est plus transitive." },
-          ],
-        },
-        {
-          b: "argument",
-          premisses: ["p", "q", "(p ∧ q) → r"],
-          conclusion: "r",
-          legende: "Le paradoxe de Reid, avec p : « l'officier est le garçon », q : « le général est l'officier », r : « le général est le garçon ». Locke accepte p et q ; la transitivité de l'identité (troisième prémisse) donne r ; or d'après le critère de la mémoire, r est faux. Le critère mnésique est donc incompatible avec la transitivité de l'identité.",
-        },
-        {
-          b: "p",
-          t: "Il n'y a que trois issues : abandonner la transitivité (impossible : c'est une propriété de l'**identité** au sens strict), abandonner le critère de la mémoire (on retombe sur le corps ou l'âme), ou **réformer** le critère. C'est ce qu'on fait ensuite : Grice (1941) propose de remplacer le souvenir direct par une **chaîne** de souvenirs qui se chevauchent : le général se souvient de l'officier, qui se souvient du garçon, donc le général appartient à la même chaîne, même s'il ne se souvient plus du fouet. Shoemaker (1970) répond à Butler avec le **quasi-souvenir** : un état qui ressemble à un souvenir et qui est causé de la bonne manière par une expérience passée, sans présupposer que ce soit *mon* expérience ; la mémoire ordinaire est le cas où l'expérience quasi-remémorée est la mienne. La circularité disparaît.",
-        },
-        {
-          b: "rem",
-          titre: "Pourquoi la mémoire n'est pas nécessaire à l'identité",
-          t: "Le raisonnement de Reid donne un résultat utile. Si A se souvient d'être B, si B est C (ou se souvient d'être C), et si A ne se souvient pas d'être C, peut-on conclure que A est C ? **Oui**, si l'identité est transitive : A = B et B = C donnent A = C. Donc l'absence de souvenir ne suffit pas à empêcher l'identité : la mémoire n'est pas **nécessaire** à l'identité personnelle (même si elle en est un signe).",
-        },
-        { b: "h", t: "Les autres critères" },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Le corps (Williams)", t: "Bernard Williams (« Le moi et l'avenir », 1970) imagine qu'on t'annonce que tu seras torturé demain, après qu'on aura effacé ta mémoire : tu auras peur quand même. Cela suggère que l'identité corporelle compte pour nos attentes, indépendamment de la mémoire." },
-            { titre: "L'animal (animalisme)", t: "Eric Olson (*The Human Animal*, 1997) : nous sommes des organismes humains ; notre persistance est celle de l'organisme. Objection : un cerveau transplanté emporterait avec lui, semble-t-il, notre personne, non notre organisme." },
-            { titre: "Le plus proche continuateur (Nozick)", t: "Dans *Philosophical Explanations* (1981), Robert Nozick fait de l'identité une relation au plus proche continuateur : x à t₁ est y à t₂ si y est le meilleur continuateur de x. Dans le cas de la fission, aucun des deux continuateurs n'est le plus proche si les deux sont égaux, donc il n'y a identité avec aucun." },
-            { titre: "L'âme comme fait ultime (Swinburne)", t: "Richard Swinburne (dans *Personal Identity*, avec Shoemaker, 1984) soutient que l'identité personnelle est un fait ultime, qu'il faut rapporter à une âme immatérielle ; les critères psychologiques ou corporels sont des signes, non la chose même. C'est la thèse que Parfit attaque." },
-            { titre: "Le quatridimensionnalisme (Lewis)", t: "David Lewis (« Survival and Identity », 1976) lit une personne comme une succession de **stades** reliés par des relations psychologiques ; une personne qui se divise partagerait ses stades avant la division avec deux personnes, qui seraient toutes les deux elle." },
-          ],
-        },
-        { b: "h", t: "Parfit : ce qui importe n'est pas l'identité" },
-        {
-          b: "p",
-          t: "Derek Parfit (1942-2017) a donné, dans *Reasons and Persons* (1984, troisième partie), la position la plus influente depuis Locke. Pascal Engel lui consacre un chapitre de son *Introduction à la philosophie de l'esprit* : il y présente la conception **réductionniste** selon laquelle les personnes ne sont que l'ensemble des continuités psychologiques qui les constituent, sans qu'il faille postuler, au-delà de ces faits, un sujet personnel.",
-        },
-        {
-          b: "def",
-          titre: "réductionnisme et fait supplémentaire",
-          t: [
-            "Pour le **réductionnisme**, l'existence d'une personne consiste simplement dans l'existence d'un cerveau et d'un corps, et dans la suite d'événements physiques et mentaux reliés entre eux. Pour le **non-réductionnisme**, elle exige un **fait supplémentaire** (*further fact*) : une âme, un ego cartésien, un sujet qui n'est pas réductible à ces événements.",
-            "Parfit appelle **relation R** la relation de **connexion** psychologique (liens directs : un souvenir, une intention réalisée, un trait de caractère maintenu) et de **continuité** (chaînes de connexions qui se chevauchent), avec la bonne sorte de cause. Les connexions admettent des **degrés** : fortes d'un jour à l'autre, faibles à trente ans de distance.",
-          ],
-        },
-        {
-          b: "liste",
-          num: true,
-          items: [
-            "Ce qui constitue l'identité personnelle, ce sont les relations de connexion et de continuité psychologiques (sans fait supplémentaire). (réductionnisme)",
-            "Ces relations admettent des degrés : elles sont plus ou moins fortes. (prémisse)",
-            "Or l'identité (au sens strict) est une relation du tout ou rien : on est ou on n'est pas la même personne. (prémisse)",
-            "Donc dans les cas où la relation R est partielle ou se divise, la question « est-ce la même personne ? » n'a pas de réponse déterminée : c'est une question **vide**. (de 1 à 3)",
-            "Ce qui importe dans la survie (ce dont nous nous soucions quand nous pensons à notre futur) n'est pas l'identité mais la relation R. (conclusion)",
-          ],
-        },
-        {
-          b: "rem",
-          titre: "Une reconstruction fautive, à corriger",
-          t: "On rencontre parfois ce raisonnement avec une conclusion intermédiaire : « donc il n'y a pas de fait supplémentaire ». Cette étape n'est pas déduite des degrés : c'est le **résultat** de l'argument de Parfit à partir des cas de fission, qu'on voit dans la suite. Les degrés montrent seulement que, si l'identité *consistait* en R, elle serait elle aussi une question de degrés ; l'argument décisif est la fission.",
-        },
-        {
-          b: "ex",
-          titre: "La téléportation, la branche et la fission",
-          t: [
-            "**Téléporteur.** On te scanne puis on détruit ton corps sur Terre ; sur Mars, un corps identique à tous égards est fabriqué à partir de l'information. Survis-tu ? Parfit répond que la relation R est préservée : c'est à peu près aussi bon que l'ordinaire.",
-            "**Cas de la branche.** Le scanner ne détruit pas aussitôt ton corps sur Terre, qui vit encore quelques jours (le cœur a été abîmé par le scan) et qui peut parler à ta réplique sur Mars. Dès lors, on ne dit plus que « cela revient au même » : on pense qu'on va mourir alors que l'autre continuera. Parfit remarque que les deux cas ne diffèrent que par la durée de survie du corps d'origine, et il en conclut que la différence ressentie vient de la croyance que l'identité est ce qui importe.",
-            "**Fission.** Les deux hémisphères de ton cerveau sont transplantés dans deux corps ; chacun donne une personne qui se souvient de ta vie. Trois réponses sont possibles : tu survis en l'un des deux (mais lequel, alors que tout est symétrique ?) ; tu survis en les deux (alors une seule personne en deux lieux, ou deux personnes qui sont toi ?) ; tu ne survis dans aucun des deux. Parfit retient la troisième comme la moins arbitraire : l'identité est une relation un-un, et tu ne peux pas être identique aux deux sans qu'ils le soient entre eux. Pourtant, la relation R tient pleinement avec chacun, et la situation est presque aussi bonne que la survie ordinaire. Donc ce qui importe n'est pas l'identité.",
-          ],
-        },
-        {
-          b: "rem",
-          titre: "La bonne sorte de cause",
-          t: "Parfit exige que la relation R soit produite par la « bonne sorte de cause », sans que cette cause soit nécessairement le cerveau d'origine : toute cause **fiable** suffit (la « conception large »). L'idée est voisine de celle qu'on rencontre en théorie de la connaissance : une croyance vraie n'est une connaissance que si elle est produite par un processus fiable (théories **fiabilistes**, par exemple chez Dretske et Goldman, dont on retrouve le principe au chapitre « Savoir, croyance, vérité : définir la connaissance »). La note qui y renvoie, chez Engel, signale que le concept de fiabilité traverse ainsi des domaines distincts : ici, c'est la **fiabilité du lien causal** entre les états de la personne passée et ceux de la personne présente qui compte, non l'identité d'une substance.",
-        },
-        { b: "h", t: "Objections à Parfit" },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Le vague et le sorite", t: "Supposons qu'on remplace par des cellules identiques 1 %, puis 10 %, puis 50 %, puis 100 % de ton cerveau. Entre « je survis entièrement » et « je ne survis pas », il n'y a pas de frontière nette : c'est un **sorite** (ou argument du tas). Peter Unger (« Why There Are No People », 1979) en tire qu'il n'y a pas de personnes au sens ordinaire. Gareth Evans (1978) fait valoir qu'**il ne peut y avoir d'identité vague** : si a est indéterminément identique à b, a a une propriété (être indéterminément identique à b) que b n'a pas, donc a et b diffèrent. Voir le chapitre « Le vague et les degrés » de la logique « Logique floue » pour les traitements du sorite." },
-            { titre: "L'externalisme (McGinn, White)", t: "Colin McGinn (*Mental Content*, 1989) remarque qu'on ne peut pas construire de **Terre jumelle** pour l'identité d'une personne : une personne transportée dans un environnement très différent aurait un esprit très différent, mais serait la même personne. L'identité d'une personne ne dépend donc pas de ses contenus mentaux comme le contenu de ses pensées dépend de son milieu. White (1989) soutient pourtant que des déterminants externes pèsent sur les propriétés de la personne. Engel juge que McGinn s'appuie trop sur une conception substantialiste de la personne." },
-            { titre: "Le souci de soi (Williams)", t: "Même si la relation R est ce qui importe, mon avenir m'inquiète d'une manière que celui d'autrui ne provoque pas. Parfit répond que cette asymétrie est une illusion que sa thèse atténue : se sentir moins séparé des autres est un gain." },
-            { titre: "Le subjectivisme (Nagel)", t: "Thomas Nagel (*Le point de vue de nulle part*, 1986) suspecte que la description objective de la personne laisse échapper le fait d'être *quelqu'un*. Voir la section « Expériences de pensée et cas réels »." },
-          ],
-        },
-        {
-          b: "rem",
-          titre: "Ce que le débat apporte à la théologie islamique",
-          t: [
-            "Pour une tradition qui affirme une âme (*nafs*, *rūḥ*) réelle et une résurrection, la thèse de Parfit est une objection directe : si l'identité se réduit à des relations psychologiques, l'âme est un fait supplémentaire dont rien ne témoigne dans nos critères. Les ressources d'une réponse existent. Les dualistes (Swinburne) soutiennent que nos critères sont des **signes** de l'identité, non sa nature ; les cas de fission sont des cas imaginaires, qui ne montrent pas que l'âme est une fiction. Il reste que la discussion oblige à préciser ce que l'on affirme : est-ce que l'âme est un *critère* de l'identité ou un *fondement* ?",
-            "Pour la résurrection, le Coran répond à celui qui doute de la reconstitution : « Il Nous propose une comparaison et oublie sa propre création : “Qui fera revivre les os alors qu'ils sont pourris ?” » (Coran 36:78) ; « Dis : Celui qui les a produits la première fois les fera revivre, et Il connaît parfaitement toute création. » (Coran 36:79). Le texte arabe de ces deux versets est donné au chapitre « Les cinq arts » de la logique « La logique arabe classique (manṭiq) » ; on n'y revient pas ici. Les théologiens ont discuté si la résurrection est un rassemblement des parties dispersées ou une nouvelle création, et ce qui garantit que c'est bien *le même* qui revient (voir le chapitre « Âme, corps et dualisme », section « Survie, mort et âme »). Al-Ghazālī, dans l'*Incohérence des philosophes*, défend la résurrection des corps contre ceux qui la nient. Le cas du téléporteur de Parfit donne à ce débat un énoncé moderne : une réplique est-elle le même ? Pour le croyant, la réponse ne vient pas de l'analyse du concept d'identité mais de la révélation et de la puissance divine (le verset renvoie à la première création) ; la philosophie aide à préciser ce que la question demande, sans la trancher à la place de la foi.",
+            { titre: "Locke (*Essai*, II, 27, 1694)", t: "La **personne** est un être pensant qui peut se considérer comme le même en différents temps et lieux (§ 9) ; c'est la **conscience**, qui s'étend au passé par le souvenir, qui fait son identité, non la substance (corps ou âme). Le prince et le savetier (§ 15) distinguent l'homme, la substance et la personne. « Personne » est un terme de tribunal (*forensic*, § 26) : il porte la responsabilité. La rétribution suppose que la personne jugée soit la même que celle qui a agi (Coran 99:7-8 : « Celui qui aura fait le poids d'un atome de bien le verra, et celui qui aura fait le poids d'un atome de mal le verra » ; texte arabe dans « L'identité personnelle : mémoire, corps, cerveau, animal »)." },
+            { titre: "Butler (1736) et Reid (1785)", t: "Butler : la conscience de mon identité présuppose mon identité et ne peut donc pas la constituer (circularité). Reid : le garçon fouetté devient officier, puis général ; l'officier se souvient du garçon, le général de l'officier, mais pas du garçon ; le critère de la mémoire contredit la transitivité de l'identité. Réponses : les chaînes de souvenirs qui se chevauchent (Grice, 1941) et le quasi-souvenir (Shoemaker, 1970)." },
+            { titre: "Parfit (*Reasons and Persons*, 1984)", t: "Réductionnisme : l'identité consiste en continuités, sans **fait supplémentaire** (âme, ego). La **relation R** est la connexion (liens directs, en degrés) et la continuité (chaînes) psychologiques, avec la bonne sorte de cause. Le téléporteur et la **fission** (deux hémisphères, deux corps, deux personnes) montrent que la relation R peut tenir sans l'identité ; Parfit en conclut que l'identité n'est pas ce qui importe." },
+            { titre: "Les objections", t: "Le sorite et le vague (Unger 1979, Evans 1978) ; l'externalisme (McGinn, *Mental Content*, 1989 : on ne peut pas construire de Terre jumelle pour l'identité d'une personne, qui resterait la même dans un autre milieu ; White 1989 en sens contraire) ; le souci de soi (Williams) ; la subjectivité (Nagel 1986) ; le non-réductionnisme (Swinburne)." },
           ],
         },
         {
@@ -818,69 +694,15 @@ export const inconscientSoiPersonne: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Pour trouver ce qui fait l'identité d'une personne, on ne peut pas faire varier à volonté son corps ou sa mémoire. Les philosophes recourent donc à des **expériences de pensée** : des scénarios imaginaires, où l'on sépare ce qui va d'ordinaire ensemble (le cerveau et le corps, le souvenir et l'organisme), pour demander ce que nous dirions. Cette méthode est la marque de la discussion sur l'identité personnelle : Locke (le prince et le savetier), Williams, Parfit (téléporteur, fission) l'emploient. Elle pose un problème de méthode, qu'on examine ici.",
-        },
-        {
-          b: "def",
-          titre: "expérience de pensée",
-          t: "Une **expérience de pensée** est un scénario imaginé, construit pour isoler une variable et soumettre à nos intuitions une question que l'expérience ordinaire ne permet pas de trancher. Elle ne prouve rien par elle-même : elle fournit une **donnée** (ce qu'on est enclin à dire) qu'il faut ensuite interpréter.",
-        },
-        { b: "h", t: "Dennett : « Où suis-je ? »" },
-        {
-          b: "ex",
-          titre: "Un cerveau dans une cuve, relié à un corps par radio",
-          t: [
-            "Dans « Where Am I? » (*Brainstorms*, 1978), Daniel Dennett se raconte : on lui propose de se prêter à une mission dangereuse ; son cerveau est retiré et conservé vivant dans une cuve à Houston, tandis que son corps, relié par radio à ce cerveau (chaque nerf a un émetteur), part travailler à Tulsa. Où est-il ? Il a l'impression de voir le monde depuis le corps, donc de se trouver là où se trouvent ses yeux ; mais c'est dans la cuve qu'est son cerveau.",
-            "L'histoire se complique (on construit un second support électronique pour le cerveau, on bascule de l'un à l'autre) et finit par faire douter qu'il y ait une réponse unique. Dennett en tire qu'on aurait tort de faire du soi une chose localisée ; il développera plus tard l'idée d'un soi comme « centre de gravité narratif » (*Consciousness Explained*, 1991). Le récit illustre que **le point de vue** (d'où je perçois) et **le support** (ce qui me réalise) peuvent se séparer. Engel y voit la palme de la virtuosité en matière d'expériences de pensée."
-          ],
-        },
-        { b: "h", t: "Nagel : les cerveaux divisés et l'unité de la conscience" },
-        {
-          b: "def",
-          titre: "commissurotomie",
-          t: "La **commissurotomie** (ou section du corps calleux) est une opération qui sépare les deux hémisphères cérébraux, pratiquée dans les années 1960 pour traiter des épilepsies sévères (travaux de Roger Sperry, prix Nobel 1981, et de Michael Gazzaniga, *The Bisected Brain*, 1970). Dans la vie ordinaire, les patients semblent normaux. Dans des tests où l'on présente une information à un seul hémisphère, ils montrent des comportements en apparence indépendants : la main gauche dessine ce que la bouche ne sait pas nommer.",
-        },
-        {
-          b: "p",
-          t: "Thomas Nagel (« La bissection du cerveau et l'unité de la conscience », 1971, repris dans *Questions mortelles*, 1979 ; trad. fr. 1983) en tire un argument sur l'unité de l'esprit :",
-        },
-        {
-          b: "liste",
-          num: true,
-          items: [
-            "Après la section, le patient semble avoir **deux flux de conscience** (deux séries d'expériences indépendantes). (prémisse 1)",
-            "Mais la vie ordinaire du patient (son comportement intégré, son récit) paraît n'avoir qu'**un** flux. (prémisse 2)",
-            "Aucune des deux descriptions (« un esprit », « deux esprits ») ne convient sans réserve. (de 1 et 2)",
-            "Donc notre concept d'**unité de la conscience** ne s'applique pas de façon claire à ce cas : il n'y a pas de bonne réponse à la question « combien d'esprits ? ». (conclusion)",
-          ],
-        },
-        {
-          b: "rem",
-          titre: "Ce que l'argument apporte à la question de l'âme",
-          t: "Pour une anthropologie qui affirme l'**unité de l'âme** (voir le chapitre « Âme, corps et dualisme », et le chapitre « Âme et volonté dans la tradition islamique » où Rāzī et Avicenne font de l'unité de la conscience de soi un argument en faveur d'une réalité distincte du corps, notamment par l'homme volant), les cerveaux divisés sont un défi : si l'âme est une et simple, comment un cerveau coupé semble-t-il en produire deux ? Les réponses possibles : (1) le patient reste un sujet, et ce qui est divisé est l'accès à certaines informations (les deux hémisphères ne communiquent plus) ; (2) l'unité est un fait de degrés (Parfit) ; (3) l'unité de l'âme est une thèse sur ce qui fonde l'expérience, non sur la manière dont elle se manifeste dans un cerveau lésé. Nagel lui-même n'en conclut pas qu'il y a deux âmes, mais que notre concept d'unité est inadapté.",
-        },
-        { b: "h", t: "Wilkes : partir de cas réels" },
-        {
-          b: "p",
-          t: "Kathleen Wilkes (*Real People: Personal Identity without Thought Experiments*, 1988) fait une objection de méthode : les expériences de pensée supposent des conditions (une réplique parfaite, une psychologie identique sans cerveau) qui nous éloignent de ce que nos concepts sont faits pour traiter ; nos intuitions y sont peu fiables. Elle propose de partir de **cas réels** : la commissurotomie, le dédoublement de personnalité, les amnésies, les lésions du lobe frontal.",
+          t: "Pour trouver ce qui fait l'identité d'une personne, les philosophes recourent à des **expériences de pensée** : des scénarios imaginés qui séparent ce qui va d'ordinaire ensemble (le cerveau et le corps, le souvenir et l'organisme), pour soumettre une question à nos intuitions. Une expérience de pensée ne prouve rien par elle-même : elle fournit une donnée qu'il faut interpréter. La méthode, ses exemples et ses limites sont exposés dans « L'identité personnelle : mémoire, corps, cerveau, animal » (section « Expériences de pensée et cas réels ») ; les cerveaux divisés dans « Parfit : fission, téléportation et ce qui compte » (section « Les cerveaux divisés »). On en rappelle l'essentiel.",
         },
         {
           b: "cartes",
           items: [
-            { titre: "Phineas Gage (1848)", t: "Une barre de fer lui traverse le cerveau (lobes frontaux). Il survit, mais, selon ses proches, son caractère change. Cas classique pour dire que le caractère dépend du cerveau ; les détails de sa vie ultérieure sont plus incertains qu'on ne le dit." },
-            { titre: "Henry Molaison (H. M.)", t: "Opéré en 1953 (ablation des régions temporales médianes), il perd la capacité de former de nouveaux souvenirs à long terme, tout en gardant une personnalité reconnaissable. Il montre que la mémoire explicite n'est pas ce qui fait toute la personnalité." },
-            { titre: "Clive Wearing", t: "Après une encéphalite en 1985, il ne retient presque rien de quelques secondes et a perdu une grande part de son passé, mais il reste musicien et reconnaît sa femme. Cas évoqué contre le critère mnésique de Locke." },
-            { titre: "Trouble dissociatif de l'identité", t: "Aussi appelé « personnalités multiples » ; plusieurs états de personnalité avec des mémoires séparées. La réalité et la fréquence du diagnostic sont discutées par les cliniciens ; pour la philosophie, c'est un cas où la question « une personne ou plusieurs ? » se pose pour de vrai." },
+            { titre: "Dennett, « Where Am I? » (1978)", t: "Son cerveau reste dans une cuve à Houston, relié par radio à son corps, qui travaille à Tulsa : où est-il ? Le **point de vue** (d'où je perçois) et le **support** (ce qui me réalise) peuvent se séparer." },
+            { titre: "Nagel et les cerveaux divisés (1971)", t: "Après la section du corps calleux (Sperry, Gazzaniga), les patients montrent, dans certains tests, deux flux de conscience en apparence indépendants, et un seul dans la vie ordinaire. Ni « un esprit » ni « deux esprits » ne convient sans réserve : notre concept d'unité de la conscience ne s'applique pas clairement. Pour l'unité de l'âme (voir « Âme, corps et dualisme » et « Âme et volonté dans la tradition islamique »), c'est un défi auquel on peut répondre que ce qui est divisé est l'accès à l'information, non le sujet." },
+            { titre: "Wilkes, *Real People* (1988)", t: "Nos intuitions sont peu fiables dans des scénarios trop éloignés du réel : mieux vaut partir de **cas réels** (Phineas Gage, Henry Molaison, Clive Wearing, le trouble dissociatif de l'identité). On lui répond que cas réels et imaginaires mettent tous deux nos intuitions à l'épreuve, et que la meilleure méthode emploie les deux." },
           ],
-        },
-        {
-          b: "p",
-          t: "Engel répond que les deux sortes de cas **éprouvent ou mettent à mal nos intuitions** : il n'y a pas plus à tirer d'un cas réel que d'un cas imaginaire quand il s'agit d'analyser notre *concept* d'identité personnelle. Les cas réels ont néanmoins deux avantages : ils sont contrôlables par l'enquête, et ils rappellent que nos concepts doivent s'accorder avec les faits de la psychologie. Les cas imaginaires ont l'avantage de la netteté : ils permettent d'isoler une variable. La meilleure méthode utilise les deux.",
-        },
-        {
-          b: "piege",
-          titre: "Une intuition n'est pas une preuve",
-          t: "Dire « on dirait que la réplique n'est pas moi » rapporte une réaction. Cette réaction peut s'expliquer par notre éducation, par l'évolution (la peur de la mort), ou par les mots que nous avons : ce que *nous* dirions ne décide pas de ce qui *est*. Les expériences de pensée sont des données à examiner, comme les observations d'un physicien : elles peuvent être discutées et révisées.",
         },
         {
           b: "retenir",
