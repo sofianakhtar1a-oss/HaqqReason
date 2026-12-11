@@ -328,7 +328,7 @@ export const structure: Chapitre = {
         {
           b: "def",
           titre: "schéma d'argument",
-          t: "Un **schéma d'argument** (*argumentation scheme*) est une forme stéréotypée d'inférence **présomptive**, composée de **prémisses**, d'une **conclusion** et d'une liste de **questions critiques**. Douglas Walton en a fait la théorie (*Argumentation Schemes for Presumptive Reasoning*, 1996 ; avec Chris Reed et Fabrizio Macagno, *Argumentation Schemes*, 2008, qui recense une soixantaine de schémas).",
+          t: "Un **schéma d'argument** (*argumentation scheme*) est une forme stéréotypée d'inférence **présomptive**, composée de **prémisses**, d'une **conclusion** et d'une liste de **questions critiques**. Douglas Walton en a fait la théorie (*Argumentation Schemes for Presumptive Reasoning*, 1996 ; avec Chris Reed et Fabrizio Macagno, *Argumentation Schemes*, 2008, qui recense une soixantaine de schémas). Le chapitre « Les schémas d'argumentation, un par un » les passe en revue un à un, avec leurs questions critiques.",
         },
         {
           b: "def",
@@ -412,6 +412,7 @@ export const structure: Chapitre = {
             { titre: "Chapitre « Les extensions »", t: "Plusieurs façons de dire quels arguments l'emportent : complète, fondée, préférée, stable, semi-stable ; accepter par crédulité ou par scepticisme." },
             { titre: "Chapitre « L'argumentation déductive »", t: "On rouvre la boîte : les arguments sont des supports minimaux et cohérents tirés d'une base de connaissances incohérente (Besnard et Hunter), puis des arguments structurés avec règles défaisables (ASPIC+)." },
             { titre: "Chapitre « Dialogue et dialectique »", t: "Argumenter comme jeu réglé : types de dialogues, dialectique aristotélicienne, logique dialogique de Lorenzen, sophismes comme violation des règles." },
+            { titre: "Chapitres pratiques", t: "« Construire un argument » (plan, thèse, enthymème), « Évaluer un argument » (acceptabilité, pertinence, suffisance), « Réfuter et répondre aux objections » et « Les sophismes : les reconnaître, y répondre » appliquent ces notions à l'art d'argumenter." },
           ],
         },
       ],

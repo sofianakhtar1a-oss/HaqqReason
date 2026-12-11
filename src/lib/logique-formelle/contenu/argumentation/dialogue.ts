@@ -133,7 +133,7 @@ export const dialogue: Chapitre = {
         {
           b: "def",
           titre: "sophisme (conception pragmatique)",
-          t: "Dans cette perspective, un **sophisme** est un coup qui **viole** l'une des règles du dialogue tout en **paraissant** correct. Ce n'est donc pas seulement une forme invalide : l'appel à l'autorité, la pente glissante ou la question à présupposé ne sont pas invalides par forme ; ils sont fautifs par leur **usage** dans un dialogue. Walton parle de l'argument qui **a l'apparence** de la correction et gêne le but du dialogue.",
+          t: "Dans cette perspective, un **sophisme** est un coup qui **viole** l'une des règles du dialogue tout en **paraissant** correct. Ce n'est donc pas seulement une forme invalide : l'appel à l'autorité, la pente glissante ou la question à présupposé ne sont pas invalides par forme ; ils sont fautifs par leur **usage** dans un dialogue. Walton parle de l'argument qui **a l'apparence** de la correction et gêne le but du dialogue. Le chapitre « Les sophismes : les reconnaître, y répondre » en dresse le catalogue et dit comment répondre à chacun.",
         },
         {
           b: "cartes",
@@ -309,6 +309,7 @@ export const dialogue: Chapitre = {
             "Dialectique aristotélicienne : répondeur et demandeur ; obligationes : concedo, nego, dubito.",
             "Logique dialogique : P a une stratégie gagnante ssi la formule est valide ; règle formelle ; règle intuitionniste contre règle classique.",
             "Jeux de preuve : accepter un argument, c'est gagner un jeu d'attaques et de défenses.",
+            "Pour la pratique du débat (règles de la controverse, parades, stratagèmes), voir le chapitre « Débattre : l'art de la controverse ».",
           ],
         },
       ],

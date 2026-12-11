@@ -176,6 +176,10 @@ export const cinqArts: Chapitre = {
         },
         {
           b: "p",
+          t: "On rencontre aussi la graphie khiṭāba pour le même mot. Pour l'art de persuader en général (enthymème, ēthos, pathos, logos, nouvelle rhétorique), voir le chapitre « Persuader : rhétorique et nouvelle rhétorique » de la logique « Argumentation formelle » ; pour la pratique de la controverse (jadal, ādāb al-baḥth), voir « Débattre : l'art de la controverse ».",
+        },
+        {
+          b: "p",
           t: "Le discours (khuṭba) ne s'adresse pas à des logiciens, mais à un public : le but est de **convaincre** (iqnāʿ) et de pousser à l'action. Il se contente de la probabilité.",
         },
         {

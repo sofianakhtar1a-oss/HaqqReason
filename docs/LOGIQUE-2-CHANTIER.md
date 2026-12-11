@@ -60,3 +60,9 @@ Philosophie** (`/logique/philosophie`, sept domaines, même forme que les logiqu
   expliquées, notations concurrentes, ressemblances (→ ⇒ ⊃ ⊨ ⊢ ; ↔ ⇔ ≡ = ; ∨ ⊕ ⊻ ; P et F du temps et du devoir ;
   K, B, ⊕, ∘ selon les logiques…), environ 190 exercices nouveaux ; page « Les symboles » (186 entrées, recherche)
   et son test. Deux chapitres d'argumentation finis (débattre, rhétorique). 22 lots de lecture finis.
+- **16 h 10** — Les 43 lots de logique sont lus. Intégrateurs lancés, un par groupe de chapitres (registre de chaque
+  élément dans `~/logique-sources/integration/`). Nouveaux chapitres décidés : syllogistique (dialectique d'Aristote,
+  lieux, jeu dialectique ; Port-Royal, Leibniz, Boole), métathéorie (rappels d'ensembles), pertinence (logiques de
+  ressources), argumentation (justifier, calculer, conflits).
+- **16 h 15** — Les huit chapitres neufs d'argumentation audités (faits adoucis ou corrigés, versets contrôlés
+  caractère par caractère, toutes les clés refaites, répétitions supprimées, renvois croisés) et publiés.

@@ -203,7 +203,7 @@ export const dung: Chapitre = {
             { titre: "Préférences", t: "Amgoud et Cayrol (2002) : on munit les arguments d'un ordre de préférence, qui trie les attaques réussies de celles qui échouent (définition au chapitre « L'argumentation déductive »)." },
             { titre: "Valeurs", t: "Bench-Capon (2003) : chaque argument promeut une valeur (la santé, l'économie) ; l'acceptabilité dépend de l'ordre des valeurs de chaque auditoire." },
             { titre: "Soutien", t: "Cayrol et Lagasquie-Schiex (2005) : cadres bipolaires, où un argument peut aussi en soutenir un autre." },
-            { titre: "Poids, probabilités", t: "Des cadres pondérés et probabilistes attribuent à chaque attaque ou argument un degré." },
+            { titre: "Poids, probabilités", t: "Des cadres pondérés et probabilistes attribuent à chaque attaque ou argument un degré. Tous ces cadres sont développés au chapitre « Au-delà de Dung : soutien, valeurs, poids »." },
           ],
         },
         {

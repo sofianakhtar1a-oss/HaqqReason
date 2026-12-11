@@ -175,7 +175,7 @@ export const deductive: Chapitre = {
         {
           b: "rem",
           titre: "catégoriseurs et accumulateurs",
-          t: "Pour mesurer plutôt que juger, Besnard et Hunter associent à un arbre un nombre : un **catégoriseur** (par exemple h(N) = 1 / (1 + Σ h(fils de N)), qui diminue la force d'un nœud selon la force de ses attaquants) ; et un **accumulateur** compare l'ensemble des arbres pour $φ$ à ceux pour $¬φ$. On obtient un classement des arguments au lieu d'un verdict binaire.",
+          t: "Pour mesurer plutôt que juger, Besnard et Hunter associent à un arbre un nombre : un **catégoriseur** (par exemple h(N) = 1 / (1 + Σ h(fils de N)), qui diminue la force d'un nœud selon la force de ses attaquants) ; et un **accumulateur** compare l'ensemble des arbres pour $φ$ à ceux pour $¬φ$. On obtient un classement des arguments au lieu d'un verdict binaire (voir le chapitre « Au-delà de Dung : soutien, valeurs, poids » pour les sémantiques graduelles).",
         },
         {
           b: "p",

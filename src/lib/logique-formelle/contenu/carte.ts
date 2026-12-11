@@ -24,7 +24,7 @@ export const FAMILLES: { id: FamilleLogique; titre: string; texte: string }[] = 
   { id: "tradition", titre: "La tradition", texte: "La syllogistique d'Aristote et la logique des savants de l'islam, le manṭiq, qu'on étudie encore dans les madrasas." },
   { id: "modales", titre: "Nécessité, temps, savoir et devoir", texte: "Des logiques qui parlent du possible et du nécessaire, du temps qui passe, de ce qu'on sait, de ce qu'on doit faire." },
   { id: "non-classiques", titre: "Au-delà du vrai et du faux", texte: "Des logiques qui changent une règle du jeu : pas de tiers exclu, plus de deux valeurs, des contradictions qui ne font pas tout exploser." },
-  { id: "fondements", titre: "Questions de fond", texte: "Les paradoxes, la relation de la partie au tout, et la logique du débat." },
+  { id: "fondements", titre: "Questions de fond", texte: "Les paradoxes, la relation de la partie au tout, ce qui rend une phrase vraie, et la logique du débat." },
 ];
 
 const c = (id: string, titre: string, resume: string): ChapitrePrevu => ({ id, titre, resume });
@@ -89,6 +89,7 @@ export const CARTE: LogiquePrevue[] = [
     langage: "po",
     chapitres: [
       c("metalangage", "Langage et métalangage", "⊢ et ⊨, l'usage et la mention, ce qu'est un système formel."),
+      c("ensembles", "Rappels de théorie des ensembles", "Équipotence et cardinal, ensembles dénombrables, théorème de Cantor, théorème de Cantor-Bernstein, axiomes de ZF et axiome du choix."),
       c("systemes", "Comparer les systèmes de preuve", "Hilbert, déduction naturelle, séquents, arbres, résolution : forces et équivalence."),
       c("correction", "La correction", "Tout ce qui se démontre est valide : la preuve par induction sur les démonstrations."),
       c("completude", "La complétude", "Tout ce qui est valide se démontre : Kalmár, Henkin, Gödel (1929)."),
@@ -138,6 +139,10 @@ export const CARTE: LogiquePrevue[] = [
       c("stoiciens", "La logique des stoïciens", "Les cinq indémontrables de Chrysippe."),
       c("modale", "La syllogistique modale", "Nécessaire et possible dans les syllogismes d'Aristote."),
       c("organon", "L'Organon, la dialectique et les sophismes", "Les Topiques, les prédicables, les Réfutations sophistiques."),
+      c("dialectique", "La dialectique d'Aristote : endoxe, problème, instruments", "Ce qu'est la dialectique pour Aristote : l'endoxe, la proposition et le problème dialectiques, les quatre instruments, ses usages ; dialectique, science et sophistique."),
+      c("lieux", "Les lieux des Topiques", "Ce qu'est un lieu, lieux communs et lieux propres, les grands lieux des livres II à VII et la façon de s'en servir pour attaquer ou défendre une thèse."),
+      c("jeu-dialectique", "Le jeu dialectique : questionneur et répondant", "Le livre VIII des Topiques : les règles du questionneur et du répondant, l'objection, l'examen (peirastique), les fautes d'un argument."),
+      c("modernes", "Port-Royal, Leibniz et Boole", "La logique de Port-Royal (1662), la caractéristique universelle et le calcul de Leibniz, l'algèbre de la logique de Boole."),
     ],
   },
   {
@@ -349,6 +354,7 @@ export const CARTE: LogiquePrevue[] = [
       c("systeme-r", "Les systèmes R et E", "Axiomes et déduction naturelle à indices."),
       c("semantique", "La sémantique de Routley et Meyer", "Une relation à trois places et l'étoile de Routley."),
       c("syllogisme-disjonctif", "Le syllogisme disjonctif en question", "L'argument de Lewis pour l'explosion, et sa critique."),
+      c("ressources", "Logiques de ressources", "La logique linéaire, la logique des implications regroupées (BI) et la logique consommatrice : quand une prémisse ne sert qu'une fois."),
     ],
   },
   {
@@ -398,6 +404,24 @@ export const CARTE: LogiquePrevue[] = [
     ],
   },
   {
+    id: "verifacteurs",
+    titre: "Vérifacteurs : ce qui rend vrai",
+    accroche: "Qu'est-ce qui, dans le monde, rend une phrase vraie ? Les garants de vérité, de l'intuition à la sémantique exacte.",
+    glyphe: "⊩",
+    famille: "fondements",
+    langage: "prop",
+    chapitres: [
+      c("rendre-vrai", "Ce qui rend vrai", "L'idée de vérifacteur : la vérité dépend de ce qui existe ; la relation de rendre vrai, son asymétrie, son histoire."),
+      c("principes", "Les principes des vérifacteurs", "Maximalisme, nécessitation, implication, conjonction, disjonction, survenance de la vérité sur l'être, vérifacteurs minimaux."),
+      c("candidats", "Qui sont les vérifacteurs ?", "Objets, moments et tropes, états de choses et faits, événements ; l'unité des faits."),
+      c("verites-difficiles", "Les vérités difficiles", "Vérités négatives, générales, modales, passées et futures, mathématiques, contrefactuelles et morales : qu'est-ce qui les rend vraies ?"),
+      c("semantique-exacte", "La sémantique exacte des vérifacteurs", "Espaces d'états, fusion, vérification et falsification exactes, inexactes et lâches ; la disjonction inclusive ; la conséquence exacte."),
+      c("logique", "Vérifacteurs et logique", "Van Fraassen et l'implication tautologique, la logique FDE, le contenu analytique d'Angell, la conséquence pertinente, l'argument de la fronde, le sujet d'une phrase."),
+      c("debats", "Débats et critiques", "Contre le maximalisme, la lecture déflationniste, vérifacteurs et fondement, engagement ontologique, l'objection au présentisme, les « tricheurs »."),
+      c("tradition", "Le vrai et le réel dans la tradition islamique", "La vérité comme correspondance (muṭābaqa), le réel (wāqiʿ) et la chose en soi (nafs al-amr), les propositions réelles, externes et mentales, le débat sur le vrai et le faux."),
+    ],
+  },
+  {
     id: "argumentation",
     titre: "Argumentation formelle",
     accroche: "Des arguments qui s'attaquent : qui l'emporte dans un débat ?",
@@ -406,9 +430,20 @@ export const CARTE: LogiquePrevue[] = [
     langage: "prop",
     chapitres: [
       c("structure", "La structure d'un argument", "Le modèle de Toulmin : données, conclusion, garantie, réfutation."),
+      c("construire", "Construire un argument", "De la thèse aux raisons : prémisses explicites et implicites, choisir ses appuis, organiser un raisonnement et un texte argumentatif."),
+      c("schemas", "Les schémas d'argumentation, un par un", "Autorité, témoignage, analogie, exemple, signe, cause, conséquences, raisonnement pratique, pente glissante… et leurs questions critiques."),
+      c("evaluer", "Évaluer un argument", "Validité, solidité et force ; acceptabilité, pertinence, suffisance ; induction, analogie, meilleure explication, probabilités."),
+      c("sophismes", "Les sophismes : les reconnaître, y répondre", "Les sophismes d'Aristote et les sophismes modernes, leur forme légitime, et la réponse à chacun."),
+      c("refuter", "Réfuter et répondre aux objections", "Contre-exemple, réduction à l'absurde, réfutation par analogie, distinguer, retourner l'argument, charge de la preuve, principe de charité."),
+      c("justifier", "Justifier une thèse : de la preuve à la démonstration dialectique", "Le trilemme de Münchhausen, preuve directe, indirecte et réflexive, la démonstration dialectique et le critère de préférence (S. Panis), objection, réplique et problème."),
+      c("debattre", "Débattre : l'art de la controverse", "Le point de désaccord, les rôles et les coups permis, l'ādāb al-baḥth wa-l-munāẓara, la disputatio, l'éthique du débat."),
+      c("rhetorique", "Persuader : rhétorique et nouvelle rhétorique", "Ethos, pathos, logos ; les parties du discours ; l'auditoire de Perelman ; les connecteurs argumentatifs."),
       c("dung", "Les cadres abstraits de Dung", "Arguments, attaques, ensembles sans conflit, défense."),
       c("extensions", "Les extensions", "Complète, fondée, préférée, stable."),
+      c("au-dela-de-dung", "Au-delà de Dung : soutien, valeurs, poids", "Cadres bipolaires, arguments à valeurs, sémantiques graduelles, cadres dialectiques abstraits, Carneades."),
       c("deductive", "L'argumentation déductive", "Arguments de Besnard et Hunter, réfutations et sapements."),
+      c("calculer", "Calculer les arguments", "Le processus argumentatif, les quatre familles de systèmes, les graphes de connexion et le calcul des arguments par les sous-ensembles minimaux incohérents."),
+      c("conflits", "Conflits sans contradiction", "La contrariété conditionnelle et modale, ses attaques, et l'argumentation dans une logique consommatrice."),
       c("dialogue", "Dialogue et dialectique", "Les règles du questionneur et du répondant, la logique dialogique."),
     ],
   },
