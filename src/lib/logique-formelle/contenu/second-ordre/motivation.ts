@@ -50,6 +50,11 @@ export const motivation: Chapitre = {
           b: "rem",
           t: "Le geste est simple : une lettre de prédicat qui était *fixe* devient une *variable*, et l'on peut mettre un quantificateur devant. Tout le reste de la logique du premier ordre (connecteurs, $∀x$, $∃x$, $=$) demeure. Le premier ordre est donc contenu dans le second ; ce qu'on y gagne, c'est de l'expressivité, et ce qu'on y perd, c'est de bonnes propriétés métathéoriques (chapitre « Ni complétude, ni compacité »).",
         },
+        {
+          b: "rem",
+          titre: "les mathématiques sont implicitement du second ordre",
+          t: "Beaucoup de théories mathématiques usuelles se disent au premier ordre : l'ordre total, les groupes, les anneaux. D'autres propriétés centrales ne s'y disent pas : le bon ordre, la simplicité d'un groupe, la borne supérieure des réels, la récurrence complète. Chaque fois, elles parlent de **toutes les parties** du domaine. Le mathématicien qui dit « tout sous-ensemble non vide a un plus petit élément » quantifie donc, sans le dire, sur des propriétés : en pratique, les théories mathématiques sont souvent lues au second ordre (voir le chapitre « Ce qu'on peut exprimer »).",
+        },
       ],
     },
     {

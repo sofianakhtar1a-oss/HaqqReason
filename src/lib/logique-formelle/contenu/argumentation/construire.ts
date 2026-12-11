@@ -24,6 +24,10 @@ export const construire: Chapitre = {
     { id: "plan", nom: "Le plan d'un texte argumentatif" },
     { id: "methode", nom: "Une méthode de construction en étapes" },
     { id: "erreurs", nom: "Les erreurs fréquentes de construction" },
+    { id: "pretentions", nom: "À quoi la thèse prétend-elle ? Types de prétention et erreur de catégorie" },
+    { id: "enquete", nom: "Enquêter d'abord : double sélection, classement, fiche d'enquête" },
+    { id: "expose", nom: "Exposer par comparaison : quatre étapes et ordre d'apprentissage" },
+    { id: "rivales", nom: "Recenser et choisir les positions rivales" },
   ],
   sections: [
     {
@@ -95,11 +99,66 @@ export const construire: Chapitre = {
           ],
         },
         {
+          b: "h",
+          t: "Avant de choisir des raisons : à quoi la thèse prétend-elle ?",
+        },
+        {
+          b: "p",
+          t: "Une thèse ne se juge pas avec n'importe quels critères. Pour S. Panis (*La démonstration dialectique*), la première question n'est ni « qu'est-ce qu'un énoncé vrai ? » ni « comment justifier un énoncé ? », mais « **à quoi prétend-il ?** ». « Il pleuvra demain », « sept fois huit font cinquante-six », « mentir est mal » et « ce gâteau est délicieux » émettent quatre **prétentions à la validité** différentes : il serait absurde de les contrôler de la même manière. Identifier la prétention est donc un préalable à toute argumentation.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Un fait", t: "La thèse prétend à l'**adéquation aux faits**. Critères : observations, mesures, témoignages recoupés, traces." },
+            { titre: "Un calcul, une déduction", t: "La thèse prétend à la **correction d'un raisonnement** à l'intérieur d'un système. Critères : les règles du système, la cohérence, la preuve." },
+            { titre: "Une valeur, une norme", t: "La thèse prétend à la **justesse** : ce qui est bien, dû, permis. Critères : principes, cohérence entre cas semblables, cas-tests, conséquences pesées." },
+            { titre: "Un goût", t: "La thèse exprime une **expérience subjective** et ne prétend qu'à la sincérité de qui parle. On peut en rendre compte, rarement la contredire." },
+          ],
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "**À quoi la thèse prétend-elle ?** Quel type de validité (fait, correction, justesse, goût) ?",
+            "**Quels critères en découlent ?** Ce qui compterait comme une bonne raison, et ce qui n'en serait pas une.",
+            "**Quelle justification, quelle critique convient ?** On choisit les appuis (section « Les types d'appui ») et l'on sait quelles objections sont pertinentes.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "l'erreur de catégorie argumentative",
+          t: "On ne juge pas une prétention d'un type avec les critères d'un autre. Un sondage qui montre que huit personnes sur dix jugent un mensonge excusable renseigne sur ce que les gens pensent, non sur ce qui est juste : il ne prouve pas une obligation morale. Inversement, un principe moral ne dit pas si une rivière a monté. Une norme ne se critique pas par des arguments uniquement empiriques, ni un fait par des arguments uniquement moraux. Sans cette précaution, on ne sait pas quels « problèmes » compter contre une thèse.",
+        },
+        {
+          b: "rem",
+          titre: "prétentions propres et prétentions fondamentales",
+          t: "Outre ces prétentions propres à chaque type, Panis dégage des prétentions **fondamentales** (ou universelles), déduites du concept général de validité : la **non-contradiction** (ce qu'on avance ne se contredit pas), la **justification** (on a des raisons à faire valoir) et la **reconnaissance rationnelle** (on prétend mériter l'assentiment de qui raisonne correctement). Elles sont irréfutables en un sens précis : qui les rejette se contredit, car son acte de rejeter les suppose. Il ne faut pas les confondre avec la « prétention à l'universalité » (la thèse vaut pour tous), que Panis traite à part parce qu'elle est controversée.",
+        },
+        {
+          b: "h",
+          t: "Fiche pratique : analyser les prétentions d'un texte",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "**Prétentions sémantiques.** Prends chaque affirmation : de quels objets parle-t-elle (son domaine) et quel lien établit-elle entre le sujet et ce qu'elle en dit (la copule : « est », « doit être », « paraît ») ?",
+            "**Prétentions fondamentales.** Ajoute les trois précédentes : non-contradiction, justification, reconnaissance rationnelle.",
+            "**Contrôle.** Vérifie que ces prétentions conditionnent bien la relation entre le sujet et le prédicat de l'énoncé.",
+            "**Théorie ou texte entier.** Fais ce travail pour chaque proposition : leur ensemble donne les prétentions du texte ou de la théorie.",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Deux précisions. Les prétentions sémantiques et les prétentions fondamentales coïncident parfois : pour les axiomes de la logique formelle (non-contradiction, tiers exclu), le contenu même dit ce que l'on présuppose en les affirmant. Ensuite, cette méthode dit **à quoi** l'on prétend, pas si la prétention est **légitime** : pour cela, il faut voir si les moyens de la satisfaire sont accessibles (une thèse sur l'avenir lointain prétend à des faits que personne ne peut observer).",
+        },
+        {
           b: "retenir",
           t: [
             "Une question en débat est **ouverte** : plusieurs réponses raisonnables s'opposent.",
             "Quatre espèces de questions (fait, définition, valeur, action) ; on ne les mélange pas, et on les traite dans l'ordre.",
             "Une bonne thèse est **claire, précise, discutable** ; on doit pouvoir écrire sa négation et trouver quelqu'un qui la soutienne.",
+            "Avant de choisir des raisons, on demande **à quoi la thèse prétend** (fait, correction, justesse, goût) : on ne juge pas une prétention avec les critères d'une autre.",
           ],
         },
       ],
@@ -136,7 +195,7 @@ export const construire: Chapitre = {
         {
           b: "piege",
           titre: "chercher des raisons pour la conclusion qu'on a déjà",
-          t: "Hugo Mercier et Dan Sperber (2011) soutiennent que le raisonnement humain sert d'abord à **argumenter** : nous cherchons spontanément des raisons pour nos conclusions plutôt que des raisons de les mettre en doute (biais de confirmation). Le remède est un geste volontaire : chercher aussi, et sérieusement, les raisons contraires. Un texte qui n'a jamais été confronté à ses meilleures objections est un texte qui n'a pas été testé.",
+          t: "Hugo Mercier et Dan Sperber (2011) soutiennent que le raisonnement humain sert d'abord à **argumenter** : nous cherchons spontanément des raisons pour nos conclusions plutôt que des raisons de les mettre en doute (biais de confirmation). Ils en tirent que nous avons été sélectionnés pour deux tâches **opposées** : produire nos propres justifications, quelle qu'en soit la qualité, et détecter les mauvaises justifications d'autrui. Un aîné qui dit « je suis l'aîné, donc j'ai droit à tous les bonbons » convainc d'autant mieux qu'il en est lui-même persuadé, tant qu'aucun bon contre-argument n'est avancé ; la cadette, elle, a intérêt à questionner chaque argument aussitôt. Nous sommes ainsi avocats indulgents de nos raisons et juges sévères de celles des autres, et c'est dans le dialogue que cette asymétrie se corrige. Le remède personnel est un geste volontaire : chercher aussi, et sérieusement, les raisons contraires. Un texte qui n'a jamais été confronté à ses meilleures objections est un texte qui n'a pas été testé.",
         },
         {
           b: "h",
@@ -163,6 +222,130 @@ export const construire: Chapitre = {
             "Chercher des raisons se fait avec des questions (définition, cause, conséquence, comparaison, circonstances), en faisant parler les deux camps, en partant des points d'accord et en testant sur les cas limites.",
             "On cherche **aussi contre sa thèse** : c'est le seul antidote au biais de confirmation.",
             "Trois bonnes raisons valent mieux que dix moyennes ; on trie avec les trois tests (acceptable ? pertinente ? suffisantes ensemble ?).",
+          ],
+        },
+      ],
+    },
+    {
+      id: "enquete",
+      titre: "Enquêter d'abord : recueillir et classer ce qu'on sait du sujet",
+      blocs: [
+        {
+          b: "p",
+          t: "Les questions de la section précédente demandent des réponses, et l'on ne répond pas sur un sujet qu'on ignore. Aristote traite la collecte des données comme un temps **à part**, que la tradition des lieux a trop souvent oublié : Cicéron, Boèce et les scolastiques ont retenu les lieux et laissé de côté ce qu'Aristote nomme les *instruments*. Cette section en tire l'usage pratique ; la théorie se trouve aux chapitres « La dialectique d'Aristote : endoxe, problème, instruments » et « Les lieux des Topiques » de la logique « Syllogistique ».",
+        },
+        {
+          b: "def",
+          titre: "double sélection",
+          t: [
+            "Trouver des arguments est une opération **en deux temps**. D'abord **recueillir** : réunir les propositions admises sur le sujet (ce que disent les gens, les spécialistes, les textes). Ensuite **choisir** : parmi elles, retenir celles qui, vues sous l'angle d'un lieu (la définition, le genre, le contraire, la cause…), mènent à la contradictoire de la thèse qu'on attaque, ou à celle qu'on défend. Les instruments et les lieux ne sont donc pas deux voies rivales, mais deux étapes.",
+            "Aristote sépare expressément les deux gestes (*Rhétorique*, II, 22) : il annonce qu'il dira d'abord comment mener l'enquête, puis quels sont les lieux, car ce sont deux choses d'espèce différente. Deux commentateurs en font le cœur de la méthode : De Pater y voit une étape de recherche, antérieure à la preuve ; Brunschwig décrit un répertoire de lieux et un répertoire de prémisses, que le dialecticien applique l'un sur l'autre (mais, selon lui, on peut être bref sur la constitution du second).",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Le lieu est un moule", t: "Il dit sous quel **angle** examiner une question : par le contraire, par la cause, par le plus et le moins. Sans contenu, il ne prouve rien, observe De Pater." },
+            { titre: "La collecte fournit la matière", t: "Ce sont les propositions recueillies sur le sujet qu'on coule dans le moule. Sans elles, le lieu n'a rien à faire jouer." },
+          ],
+        },
+        {
+          b: "ex",
+          titre: "louer ou blâmer Socrate",
+          t: "Pour louer ou blâmer Socrate (*Rhétorique*, II, 22), l'orateur doit d'abord posséder les données qui le concernent : ses actes, ses paroles, sa réputation, ce que les gens en disent. Ce n'est qu'avec ce stock en main qu'il appliquera les lieux (le contraire de ce qu'on lui reproche, le plus et le moins, la comparaison avec d'autres hommes). Il en va de même de tout terme d'un problème : avant de savoir si « l'école devrait être gratuite jusqu'à l'université », on rassemble ce qui est admis sur l'école, sur la gratuité, sur l'université.",
+        },
+        {
+          b: "piege",
+          titre: "l'illusion de la méthode universelle",
+          t: "Une méthode des lieux fait rêver : discuter de tout sans rien connaître de la matière. Cette « magie formelle » a, selon Pelletier, attiré l'attention sur les seuls lieux. C'est une illusion : sans données sur le sujet, le lieu n'a rien à saisir. Le recueil des données est le présupposé absolu de l'acte dialectique, et un bon argumenteur passe plus de temps à s'informer de ce qu'on pense d'un sujet qu'à construire l'argument lui-même. Sa raison individuelle y dépend d'autrui : on n'enquête pas seul.",
+        },
+        {
+          b: "def",
+          titre: "instrument : une opération avant d'être un objet",
+          t: [
+            "Aristote parle des instruments par des **verbes** : *obtenir*, *choisir* des propositions (*Topiques*, I, 13-14). L'instrument est d'abord une action de choisir, qui demande du discernement : reconnaître, parmi les énoncés qui circulent, lesquels sont **endoxaux** (admis par tous, par la plupart, ou par les sages, tous ou les plus notables, ainsi que ce qui leur ressemble) et **à quel degré**. Un critère pratique : l'énoncé est présent de façon constante dans l'opinion, on l'admet sans éprouver le besoin de le discuter. La capacité à repérer l'endoxe est une sorte de *tact* : sans elle, on ne peut ni attaquer ni défendre aucune position.",
+            "Le mot s'étend, par glissements, à quatre choses : l'**opération** de reconnaître l'endoxe (le sens premier), la **faculté** de le faire, l'**art** et ses conseils (ce que Gardeil appelle des règles de découverte), enfin le **répertoire** écrit. On l'emploie ici au premier sens. En tout cas, « instrument » ne désigne pas ici ce que la philosophie scolastique appelle ainsi (la définition, le syllogisme, l'induction, c'est-à-dire des œuvres de la raison) : c'est l'acquisition des matériaux, comme on dit des matériaux d'un constructeur qu'ils sont instrumentaux à la construction. Le grec *organon* peut d'ailleurs nommer un instrument de chasse (Platon, *Sophiste*, 235b ; Aristote, *Histoire des animaux*), et les deux auteurs parlent de la recherche comme d'une chasse.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "chasser, puis apprêter",
+          t: "Dans l'*Euthydème* (290b-c), Platon montre géomètres et astronomes en **chasseurs** qui remettent leur prise au dialecticien, seul à savoir s'en servir. On peut prolonger l'image : l'instrument, c'est la chasse à l'endoxe, avant de l'apprêter en argument. Prudence : l'image n'identifie pas pour autant la dialectique à la philosophie première. Chez Aristote, c'est le sage qui recueille et juge les données des sciences ; le dialecticien imite sa chasse aux principes.",
+        },
+        {
+          b: "h",
+          t: "Recueillir, puis classer",
+        },
+        {
+          b: "p",
+          t: "Aristote conseille de **choisir les propositions en autant de manières qu'on a distingué de sortes de propositions** (*Topiques*, I, 14). Le chapitre I, 10 définit la matière endoxale ; le chapitre I, 14 dit comment la recueillir. Mais un stock sans étiquettes est un garde-manger où l'on ne trouve rien : il faut **classer**. Le classement n'est pas alphabétique, ni dicté par le hasard des lectures : il suit la **fin** poursuivie, c'est-à-dire l'usage qu'on fera des données, par problème et par genre de problème. Aristote ajoute (*De la mémoire*, 2, 452a) qu'on se rappelle mieux ce qui suit un ordre.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Par autorité", t: "Choisis selon la hiérarchie endoxale (tous, la plupart, les sages) et **note pour chaque proposition qui l'admet** : tous, la plupart, tel sage. S'il y a plusieurs définitions ou plusieurs causes possibles, garde-les dans l'ordre de leur valeur, en marquant si la proposition est la plus admise absolument ou seulement pour **tel interlocuteur**." },
+            { titre: "Par genre", t: "Range chaque proposition sous le genre dont relève son sujet, lui-même sous son genre suprême, en ordre d'universalité décroissante." },
+            { titre: "Par modalité", t: "Marque la manière dont l'attribut convient au sujet (définition, propre, genre, accident) et retiens d'abord les propositions les plus proches de l'essence." },
+            { titre: "Par genre de matière", t: "Groupe enfin selon les trois genres de la matière rationnelle : propositions éthiques, physiques, logiques (*Topiques*, I, 14), ou, chez Pelletier, naturelles, morales, rationnelles." },
+          ],
+        },
+        {
+          b: "h",
+          t: "La fiche d'enquête",
+        },
+        {
+          b: "p",
+          t: "Pour constituer le stock sur un sujet donné, les *Premiers Analytiques* (I, 27) et la *Rhétorique* (II, 22) donnent un conseil de collecte, qu'on peut mettre en fiche. Prends de préférence les données les plus **proches** de la chose elle-même.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "**La chose** : pose-la d'abord, avec ses définitions et ses propres.",
+            "**Ses conséquents** : ce qui la suit.",
+            "**Ses antécédents** : ce dont elle suit.",
+            "**Ce qui ne peut pas lui appartenir** : ce qui lui est incompatible (c'est de là qu'on tire les raisons de nier).",
+            "**La modalité** : pour chaque conséquent, dis s'il la suit comme essence (inséparable de la définition), comme propre (toujours, mais hors définition) ou comme accident (parfois).",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une taxe sur les boissons sucrées",
+          t: "**La chose** : un impôt sur les boissons sucrées ; elle renchérit leur prix (conséquence inséparable de ce qu'elle est : une suite par essence). **Conséquents** : une baisse de la consommation (accident : elle dépend de l'élasticité de la demande), des recettes fiscales, un possible report vers d'autres produits. **Antécédents** : un choix de santé publique, un déficit à combler. **Ce qui ne peut pas lui appartenir** : d'être une interdiction (elle laisse acheter). On recueille ensuite, sous chaque rubrique, ce qui est admis (études, positions des médecins, des économistes, des industriels) en notant qui l'admet.",
+        },
+        {
+          b: "p",
+          t: "Les modalités d'attribution servent aussi de questionnaire d'enquête sur n'importe quel sujet : quel est son genre ? sa définition ? ses propres ? son contraire ? ses semblables ? ses causes ?",
+        },
+        {
+          b: "h",
+          t: "Les quatre instruments au service de celui qui construit",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "1. Obtenir des propositions", t: "C'est ce qui précède. Tous les autres instruments y reviennent : ils servent à produire des propositions de plus." },
+            { titre: "2. Distinguer les sens", t: "Règle : relève tout ce qui se dit de manière différente et tente d'en donner les raisons. On repère l'homonymie en comparant les définitions que les usagers donnent du même mot, ce qui suppose déjà l'enquête. Question d'Aristote : « est-ce dit de plusieurs façons ou d'une seule, quant à l'espèce ? » (*Topiques*, I, 15). Exemples : « intelligent » se dit de l'homme et du singe ; « bon », de l'honnête, de l'utile et de l'agréable." },
+            { titre: "3. Trouver les différences", t: "Elles empêchent de confondre le sujet avec des natures voisines. Exercice conseillé (*Topiques*, I, 16) : cherche-les d'abord entre natures du même genre (la justice et le courage), puis entre genres proches (sensation et science) ; entre genres éloignés, elles sautent aux yeux. Exemples que rapporte Pelletier : la vue et la science sont deux connaissances, mais seule la science perdue est recouvrable ; le courage fortifie, la tempérance retient." },
+            { titre: "4. Examiner le semblable", t: "Deux choses sont semblables en ce que **le même attribut** leur appartient : l'homme, le cheval et le chien sont semblables en tant qu'animaux. Les ressemblances situent le genre du sujet et permettent de former des propositions composées (« le courage et la justice sont des vertus »). Entre genres différents, on les dit par **proportion** (*Topiques*, I, 17)." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Aristote range ces instruments dans l'ordre de leur **utilité** : d'abord les propositions, puis la distinction des sens, puis les différences et les ressemblances, la discussion tendant à la définition, dont la différence dernière est le point le plus difficile. L'ordre naturel de formation, selon Pelletier, serait autre : propositions simples (sujet-attribut), perception des ressemblances, puis des différences, enfin distinction des sens. Tous aident à **abonder** en raisonnements, ce que dit le grec *euporia* (par opposition à l'*aporia*, l'impasse, et à l'*aporos*, qui ne sait que dire) : la dialectique est la puissance de n'être jamais dans l'impasse.",
+        },
+        {
+          b: "histoire",
+          titre: "Quintilien : on ne parcourt pas les lieux de porte en porte",
+          t: "Quintilien (*Institution oratoire*, V, 10) admet l'utilité des lieux, mais note qu'on ne peut pas les parcourir un à un, comme on irait de porte en porte : le musicien n'essaie pas chaque corde, il a du talent et de l'exercice. Les lieux lui sont un fardeau plus qu'un secours. Aristote ajoute à l'exercice des **cadres** (les genres de problèmes) qui rendent le champ parcourable : c'est le rôle du classement ci-dessus.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Trouver des arguments est une opération **en deux temps** : recueillir ce qui est admis sur le sujet, puis choisir, avec un lieu, ce qui mène à la conclusion visée.",
+            "Aucune méthode des lieux ne dispense de connaître le sujet : le lieu est le moule, l'enquête fournit la matière.",
+            "On classe ce qu'on recueille d'après l'usage qu'on en fera (autorité, genre, modalité, genre de matière), non par ordre alphabétique ; on note **qui** admet **quoi**.",
+            "La fiche d'enquête : la chose, ses conséquents, ses antécédents, ce qui ne peut lui appartenir, et la modalité de chaque conséquent.",
           ],
         },
       ],
@@ -259,6 +442,11 @@ export const construire: Chapitre = {
           b: "piege",
           titre: "rétablir selon son intérêt",
           t: "Quand on **attaque** un argument, on est tenté de lui prêter la prémisse la plus facile à abattre : c'est l'homme de paille (voir le chapitre « Réfuter et répondre aux objections »). Quand on **défend** le sien, on est tenté de laisser dans l'ombre ce qui fait difficulté : c'est la dissimulation. La règle vaut dans les deux sens : on explicite **d'abord ce qui est contestable**, on laisse dans l'ombre ce qui va de soi.",
+        },
+        {
+          b: "rem",
+          titre: "le modèle de Simmel",
+          t: "Le sociologue Raymond Boudon, d'après Georg Simmel, a décrit une argumentation que des propositions **implicites** renforcent sans qu'on les énonce (le « modèle de Simmel »). Panis note, en érudit, que ce modèle s'applique à l'argumentation de Boudon elle-même : personne n'y échappe, et c'est une raison de plus de chercher ce qui travaille en silence dans un texte, le sien compris.",
         },
         {
           b: "retenir",
@@ -464,6 +652,114 @@ export const construire: Chapitre = {
         {
           b: "p",
           t: "Les parties classiques du discours (exorde, narration, division, confirmation, réfutation, péroraison) et leurs usages sont étudiés dans le chapitre « Persuader : rhétorique et nouvelle rhétorique ». La mise en forme de l'échange oral, avec ses rôles et ses coups permis, relève de « Débattre : l'art de la controverse ».",
+        },
+      ],
+    },
+    {
+      id: "expose",
+      titre: "Exposer par comparaison : positions rivales et ordre d'exposition",
+      blocs: [
+        {
+          b: "p",
+          t: "Quand une question admet plusieurs thèses sérieuses (une question de valeur, une interprétation, une théorie scientifique ou philosophique), un texte qui n'expose que la sienne n'est pas seulement incomplet : selon S. Panis, il est **inconsistant**. Cette section donne sa méthode d'exposé. Le critère de préférence qu'elle suppose (une position l'emporte quand elle résout au moins une partie des problèmes de ses rivales, sans qu'aucune ne résolve les siens) est étudié dans le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique ». Convention de Panis pour l'exposition : on n'expose dans le corps du texte que des **arguments** (y compris ceux des concurrents) et l'on renvoie l'histoire des idées aux notes ; la forme la plus adéquate est syllogistique, avec ses « si », ses « or » et ses « donc » apparents, pour refuser l'illusion de profondeur.",
+        },
+        {
+          b: "h",
+          t: "Quatre étapes",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "**Expliciter les prétentions émises** : dire ce qu'on prétend (un fait, une norme, un goût…), car on n'évalue pas une norme comme un fait (voir « À quoi la thèse prétend-elle ? »).",
+            "**Présenter les positions concurrentes** et leurs problèmes, de préférence dans l'ordre d'un apprentissage (voir plus bas).",
+            "**Montrer que la position défendue résout au moins une partie** de ces problèmes, et exposer ses arguments ostensifs.",
+            "**Indiquer ses propres problèmes** et montrer qu'aucune rivale ne les résout : cela écarte le cas de deux positions équivalentes, que rien ne permettrait de départager.",
+          ],
+        },
+        {
+          b: "argument",
+          premisses: ["p ∨ q", "p → r", "q → r"],
+          conclusion: "r",
+          legende: "Pourquoi l'étape 2 ? Un exposé qui ignore les rivales prétend soit ($p$) que sa thèse est la meilleure ou la vraie, soit ($q$) à rien, c'est-à-dire qu'il renonce à toute validité. Le premier cas contredit la finitude de nos connaissances (on ne connaît pas toutes les positions possibles) ; le second est un refus de défendre rationnellement ce qu'on avance, donc une contradiction entre ce qu'on fait et ce qu'on dit (contradiction performative). Dans les deux cas l'exposé est inconsistant ($r$). La forme est un dilemme valide ; la comparaison montre que la position n'est acceptable que parmi les positions connues, et non équivalente aux autres.",
+        },
+        {
+          b: "ex",
+          titre: "exposés défectueux, exposés consistants",
+          t: [
+            "Selon Panis, les *Éléments* d'Euclide, l'*Éthique* de Spinoza et le *Tractatus* de Wittgenstein exposent leurs axiomes sans examiner les rivales : leur manière est défectueuse. Les dialogues de Platon, les traités d'Aristote, les œuvres de Hegel ou d'Einstein examinent les concurrentes : leur manière est consistante.",
+            "Précision capitale : cela ne préjuge pas du **contenu**. Une conclusion peut être juste et mal démontrée ; une autre, bien démontrée, peut être invalidée plus tard par des données nouvelles.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "la comparaison fait partie de la preuve",
+          t: "On objecte (Sfez, *Critique de la communication*) que décrire des théories ne prouve rien et n'est pas créer des concepts. Panis répond que, dans un contexte de finitude, justifier exige cette comparaison : elle est un élément indissociable de la preuve, non un travail d'historien ou de pédagogue (c'était déjà le rôle de la controverse et de la disputation scolastique). Habermas range d'ailleurs ses concurrents selon l'ordre d'un apprentissage plutôt que selon la chronologie : dans *L'intégration républicaine*, il examine Gibbard et Tugendhat (XXᵉ siècle) avant Kant.",
+        },
+        {
+          b: "h",
+          t: "Ordonner les positions",
+        },
+        {
+          b: "p",
+          t: "Exposer n'est pas juxtaposer. Le critère de préférence induit un **processus d'apprentissage** : on va de la position la plus naïve (dont les problèmes sont résolus par les autres, sans qu'elle résolve les leurs) à la plus élaborée. À chaque passage, on indique ce que la position suivante **conserve**, quels problèmes elle **résout**, quelles **insuffisances** lui restent. Le critère joue le rôle d'un lien entre positions, comme une règle de déduction : la déduction organise les propositions **à l'intérieur** d'une position ; la démonstration dialectique organise les positions **entre elles**.",
+        },
+        {
+          b: "rem",
+          titre: "présenter sa thèse d'abord",
+          t: "On peut ouvrir par sa propre thèse et critiquer ensuite, pour la clarté ou l'effet rhétorique. Mais l'ordre **logique** reste le parcours d'apprentissage : chaque étape présuppose la précédente. Dire lequel on suit évite de faire passer un effet de style pour une preuve.",
+        },
+        {
+          b: "def",
+          titre: "trois niveaux de reconstruction",
+          t: "Après l'exposé objectif des positions (ce que Granger appelle la *doxographie*), la dernière étape est de les agencer selon le critère de préférence : c'est la constitution de la preuve. Décrire un processus d'apprentissage exige une **reconstruction rationnelle diachronique** (réorganiser la succession réelle des positions en une succession idéale où chacune est un progrès). Elle s'appuie sur une **reconstruction factuelle synchronique** (comprendre justement chaque position) qui s'appuie elle-même sur une **reconstruction rationnelle synchronique** (reformuler idéalement chaque position). Au final, l'exposé est une suite de reconstructions rationnelles synchroniques rangées dans l'ordre d'un processus d'apprentissage.",
+        },
+        {
+          b: "h",
+          t: "Recenser les rivales, et choisir",
+        },
+        {
+          b: "p",
+          t: "Plus on confronte de positions, plus l'acceptation rationnelle est assurée et plus l'exposé est « scientifique », au sens de sérieux (par opposition à l'opinion). La première tâche est de **collecter** les concurrentes connues. Mais la recension est aussi **active** : on construit ou reconstruit des positions.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "La position officieuse", t: "La pratique d'un auteur suggère parfois une position différente de celle qu'il affiche. D'après Habermas, Weber affirme une raison de type moyens-fins tout en employant des concepts qui supposent aussi des valeurs et de la communication ; on en dit autant de Parsons (action et systèmes), de Marx, de Freud. Une discussion qui restitue seulement la pensée explicite ne suffit donc pas." },
+            { titre: "Une théorie passée adaptée", t: "Une théorie qui traite d'autres problèmes devient, avec peu d'aménagements, une rivale pertinente : le *De anima* d'Aristote, lu comme théorie de l'action individuelle (c'est la lecture de Monique Canto-Sperber)." },
+            { titre: "Un sujet inédit", t: "Si aucune rivale n'existe, produis-les toi-même. Même devant de nombreuses théories (les allergies), imaginer des rivales renforce la preuve : l'imagination intervient dans le contexte de **démonstration**, pas seulement de découverte (Popper parle d'invention, Feyerabend aussi)." },
+          ],
+        },
+        {
+          b: "piege",
+          titre: "l'impasse du nombre infini de rivales",
+          t: "Si la validité d'une thèse est d'être meilleure que toutes ses rivales, elle semble aussi inaccessible que la vérité universelle, puisque les rivales possibles sont infinies. Dewey (*Comment nous pensons*) en donne la version psychologique : trop peu d'alternatives donnent une conclusion pauvre, trop d'alternatives rendent le choix impossible. Réponse de Panis : le critère porte sur les positions **connues**, donc en nombre limité, et le texte doit l'annoncer. En pratique, on ne peut pourtant pas toutes les traiter (nul n'ajoute les présocratiques à un exposé de Feynman sur la lumière) : il faut **choisir**.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Les plus connues : insuffisant", t: "Avantage : le public peut juger les critiques. Mais la notoriété n'est pas la pertinence (la lobotomie préfrontale était très connue, et rejetée). Et être meilleur que les pires n'est pas être meilleur que toutes les autres : le « meilleur joueur d'échecs » qui bat l'idiot du village ne prouve rien." },
+            { titre: "Les moins absurdes parmi les plus connues : insuffisant", t: "Même défaut (un échantillon de positions faibles), avec un soupçon de visée rhétorique : se ranger auprès de positions illustres, c'est parfois emprunter leur autorité." },
+            { titre: "Les plus paradigmatiques : insuffisant", t: "On choisit la version la plus conséquente d'une famille de théories (Habermas prend le droit chez Luhmann comme version la plus conséquente d'une théorie qui marginalise le droit). Mais les positions extrêmes sont souvent caricaturales, donc faciles à réfuter." },
+            { titre: "Le critère retenu par Panis", t: "Privilégier (a) les positions les **plus solides**, celles qui se rapprochent le plus du critère de préférence, et (b) celles qui peuvent le plus **remettre en cause** la supériorité de la position défendue, c'est-à-dire résoudre une partie de ses problèmes. Un adversaire qui pourrait combler un de tes défauts compte plus que dix adversaires que tu bats sans effort. Voir aussi « Débattre : l'art de la controverse » (écrire le meilleur plaidoyer de l'adversaire) et « Réfuter et répondre aux objections » (l'homme d'acier)." },
+          ],
+        },
+        {
+          b: "h",
+          t: "Dire de qui l'on parle",
+        },
+        {
+          b: "p",
+          t: "Les interprétations divergentes (le *Théétète* de Platon, *Le Capital* de Marx) montrent qu'un texte se comprend difficilement. Deux conseils en découlent. D'abord, **définir ses termes par convention explicite** : on épargne ainsi au lecteur l'incertitude de l'interprétation. Ensuite, quand on compare des positions connues, se référer aux **interprétations existantes** (« Aristote interprété par X », « Aristote tel que je le comprends ») sans prétendre rendre compte de la position originale ou de l'intention de l'auteur. La rivale est alors une interprétation identifiée et assumée, non « ce que l'auteur a vraiment dit » : par exemple, plusieurs lectures (X, Y, la sienne) de la physique d'Aristote pour définir le mouvement. C'est une attitude « opportuniste » (se contenter des positions qu'on a sous la main), non de soumission aux textes ; la philologie reste utile pour dégager des positions nouvelles.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Un exposé qui ne traite que sa propre thèse est inconsistant : il prétend à la vérité absolue ou à rien.",
+            "Quatre étapes : prétentions, rivales et leurs problèmes, ce que la thèse résout, ses propres problèmes.",
+            "On ordonne les positions du plus naïf au plus élaboré (processus d'apprentissage), non au hasard ni par simple chronologie.",
+            "On choisit les rivales les plus solides et les plus menaçantes, non les plus célèbres ni les plus faibles ; on annonce qu'on ne traite que les positions connues.",
+          ],
         },
       ],
     },
@@ -708,6 +1004,81 @@ export const construire: Chapitre = {
       o("D'abord les faits (ce qu'est cette pratique, ses effets), puis la valeur (ce qui est moralement en jeu), puis l'action (interdire ou non, et comment).", "Les faits précèdent les valeurs, qui précèdent l'action : on ne peut juger de ce qu'il faut faire sans savoir ce qui se passe ni ce qui importe.", true),
       o("D'abord l'action, les faits ensuite.", "Conclure d'abord sur l'action et chercher les raisons ensuite est précisément le piège de la rationalisation."),
       o("Seulement la valeur : les faits ne comptent pas.", "Une question d'action exige les faits ; sans eux, on argumente dans le vide."),
+    ]),
+    vf("c35", 2, ["raisons"], "Selon Mercier et Sperber, nous jugeons avec la même sévérité nos propres justifications et celles des autres.", false, "Ils décrivent deux tâches opposées : produire nos justifications sans trop d'exigence sur leur qualité, et détecter les mauvaises justifications d'autrui. Nous sommes avocats indulgents de nos raisons et juges sévères de celles des autres."),
+    qcm("c36", 1, ["pretentions"], "On veut établir qu'une loi est **juste**. Quel type de raison convient à cette prétention ?", [
+      o("Des principes, des cas-tests et la cohérence avec d'autres cas semblables.", "Une thèse sur la justesse est une prétention normative : on la juge à des principes et à des cas, non à des mesures.", true),
+      o("Un sondage montrant que la plupart des gens l'appliquent.", "Un sondage renseigne sur ce que les gens font ou pensent ; il ne dit pas ce qui est juste. C'est une erreur de catégorie."),
+      o("Un relevé d'observations du nombre d'infractions commises.", "Les infractions sont des faits : utiles pour juger des effets de la loi, mais ils ne tranchent pas à eux seuls la question de sa justesse."),
+    ]),
+    vf("c37", 2, ["pretentions"], "Un principe moral suffit à établir qu'un fait a eu lieu.", false, "Un fait se prouve par des observations, des témoignages, des traces ; un principe moral dit ce qui est dû, non ce qui s'est passé. Les juger l'un par l'autre est une erreur de catégorie argumentative."),
+    qcm("c38", 3, ["pretentions"], "Dans la méthode de Panis en trois temps, quelle est la **première** question ?", [
+      o("À quoi la thèse prétend-elle (quel type de validité) ?", "C'est le préalable : sans lui, on ne sait pas quels critères et quelle justification conviennent.", true),
+      o("Quelle justification ou quelle critique convient ?", "C'est la troisième question : elle suppose qu'on ait déterminé la prétention puis les critères."),
+      o("Combien de rivales faut-il exposer ?", "La question du nombre de rivales relève de la méthode d'exposé, pas de l'identification de la prétention."),
+    ]),
+    qcm("c39", 4, ["pretentions"], "« Mentir est toujours mal, car 90 % des gens le pensent. » Quel défaut de construction apparaît d'abord ?", [
+      o("Une erreur de catégorie : on étaye une prétention normative par un fait d'opinion.", "Que beaucoup de gens pensent ainsi est un fait sur les opinions ; il ne montre pas que la thèse est juste. Il faudrait des principes, des cas-tests, des conséquences.", true),
+      o("La thèse n'est pas discutable.", "Elle l'est : certains défendent qu'il est parfois permis de mentir."),
+      o("La thèse est trop précise.", "Au contraire, « toujours » la rend très large ; mais le défaut décisif porte sur la raison avancée."),
+    ]),
+    qcm("c40", 2, ["enquete"], "Selon la double sélection, que fait-on en **premier** pour trouver des arguments ?", [
+      o("On réunit les propositions admises sur le sujet.", "L'enquête fournit la matière ; ensuite, on choisit, avec un lieu, celles qui portent contre la thèse visée.", true),
+      o("On choisit le lieu à appliquer.", "Le lieu est un moule : sans matière recueillie, il n'a rien à saisir."),
+      o("On rédige le plan du texte.", "La rédaction vient bien après la recherche et le tri."),
+    ]),
+    vf("c41", 3, ["enquete"], "Une bonne méthode des lieux permet de discuter de n'importe quel sujet sans le connaître.", false, "C'est l'illusion de la méthode universelle : sans données sur le sujet, le lieu ne prouve rien, car il n'a pas de contenu. Le recueil des données est le présupposé de l'argumentation."),
+    qcm("c42", 3, ["enquete"], "Comment classer les propositions recueillies sur un sujet ?", [
+      o("D'après l'usage qu'on en fera : par problème et genre de problème, en notant qui admet quoi.", "Le classement est régi par la fin poursuivie, et chaque proposition doit porter la mention de son autorité (tous, la plupart, tel sage).", true),
+      o("Par ordre alphabétique, pour les retrouver aisément.", "L'ordre alphabétique ne dit rien de l'usage ; il ne sert pas l'argumentation."),
+      o("Dans l'ordre où on les a lues.", "C'est un ordre accidentel : on retrouve mal ce qui suit un ordre sans rapport avec l'usage."),
+    ]),
+    qcm("c43", 4, ["enquete"], "Dans la fiche d'enquête, à quoi sert la rubrique « ce qui ne peut pas appartenir à la chose » ?", [
+      o("À trouver les raisons de nier : ce qui lui est incompatible permet des conclusions négatives.", "C'est l'intérêt de cette rubrique : sans elle, on n'aurait que des raisons d'affirmer.", true),
+      o("À lister ses conséquents.", "Les conséquents forment la deuxième rubrique, non la quatrième."),
+      o("À remplacer la définition.", "Elle complète la définition, ne la remplace pas."),
+    ]),
+    qcm("c44", 4, ["enquete"], "Dans « Aristote parle des instruments par des verbes (obtenir, choisir) », que faut-il en retenir ?", [
+      o("L'instrument est d'abord une opération de choix, qui exige de discerner les endoxes et leur degré.", "On choisit des propositions admises et l'on juge à quel degré elles le sont : un acte avant d'être un objet.", true),
+      o("L'instrument est le syllogisme lui-même.", "Dans le langage scolastique, oui ; mais le premier instrument dialectique d'Aristote est autre chose : la sélection de la matière."),
+      o("L'instrument est la liste alphabétique des lieux.", "Le répertoire écrit n'est que le quatrième sens, le plus dérivé."),
+    ]),
+    qcm("c45", 2, ["expose"], "Dans la méthode en quatre étapes, la **dernière** étape consiste à :", [
+      o("indiquer ses propres problèmes et montrer qu'aucune rivale ne les résout.", "Cela écarte le cas de deux positions équivalentes, indécidables.", true),
+      o("réfuter toutes les rivales sans exception.", "On ne vise pas à réfuter toutes les rivales ; on montre que la position défendue résout une partie de leurs problèmes sans être elle-même résolue par elles."),
+      o("résumer la thèse sans la comparer.", "Un exposé sans comparaison est justement celui que la méthode corrige."),
+    ]),
+    {
+      id: "c46",
+      niveau: 3,
+      notions: ["expose"],
+      type: "validite",
+      consigne: "Un exposé qui ignore les rivales prétend soit à la vérité absolue de sa thèse ($p$), soit à rien ($q$) ; le premier cas rend l'exposé inconsistant ($r$) ; le second aussi. En déduit-on que l'exposé est inconsistant ($r$) ?",
+      premisses: ["p ∨ q", "p → r", "q → r"],
+      conclusion: "r",
+      explication: "C'est un dilemme constructif, valide : la disjonction est exhaustive et chaque branche mène à $r$. Reste à juger la vérité des prémisses (la finitude des connaissances, la contradiction performative du refus de défendre).",
+    },
+    vf("c47", 4, ["expose"], "Un exposé qui ne présente que sa propre position évite l'inconsistance, car il n'affirme pas qu'elle est la meilleure.", false, "Selon Panis, ne traiter que sa position revient à prétendre qu'elle est la meilleure ou la vraie (contraire à la finitude), ou à renoncer à toute validité (contradiction performative). Dans les deux cas l'exposé est inconsistant."),
+    qcm("c48", 3, ["expose"], "Selon l'ordre d'apprentissage, par quelle position commence-t-on ?", [
+      o("La plus naïve : ses problèmes sont résolus par les autres sans qu'elle résolve les leurs.", "L'exposé va du plus naïf au plus élaboré ; à chaque passage on dit ce qui est conservé, résolu, resté insuffisant.", true),
+      o("La plus célèbre, quelle que soit sa solidité.", "La notoriété n'est pas un critère d'ordre ni de pertinence."),
+      o("La plus ancienne : l'ordre est toujours chronologique.", "Habermas lui-même examine Gibbard et Tugendhat avant Kant : l'ordre est celui d'un apprentissage, non du calendrier."),
+    ]),
+    qcm("c49", 3, ["rivales"], "Quel critère de choix des rivales préconise Panis ?", [
+      o("Les plus solides et celles qui menacent le plus la thèse défendue.", "Elles sont les seules à pouvoir remettre en cause la supériorité de la position : un adversaire qui comblerait un de tes défauts compte plus que dix adversaires faibles.", true),
+      o("Les plus célèbres, pour que le public juge.", "La notoriété n'est pas la pertinence : la lobotomie préfrontale était connue et rejetée."),
+      o("Les plus faibles, pour gagner sûrement.", "Vaincre les pires ne prouve pas qu'on est meilleur que toutes les autres."),
+    ]),
+    vf("c50", 4, ["rivales"], "Battre les rivales les plus faibles démontre la supériorité de sa thèse.", false, "Être meilleur que les pires n'est pas être meilleur que toutes les autres : le « meilleur joueur d'échecs » qui bat l'idiot du village ne prouve rien. On doit mesurer sa thèse aux rivales solides."),
+    qcm("c51", 5, ["rivales", "expose"], "Tu défends une thèse. Deux rivales : A, très célèbre mais caricaturale ; B, peu connue, mais elle résout un de tes problèmes sans en avoir les siens. Laquelle faut-il traiter en priorité, et pourquoi ?", [
+      o("B : elle menace la supériorité de ta thèse, et l'écarter est indispensable à la comparaison.", "Le critère de sélection est la solidité et le pouvoir de remettre en cause ta position, pas la notoriété. A reste à mentionner brièvement si le public l'attend.", true),
+      o("A : sa célébrité garantit que le lecteur la connaît.", "La célébrité n'est pas pertinence ; une rivale caricaturale se réfute vite sans rien montrer."),
+      o("Aucune des deux : il suffit d'exposer sa thèse.", "Cela rend l'exposé inconsistant, selon la méthode de comparaison."),
+    ]),
+    qcm("c52", 5, ["rivales"], "Un auteur affirme défendre une raison purement « moyens-fins », mais ses concepts supposent aussi des valeurs et de la communication. Que doit faire celui qui recense les rivales ?", [
+      o("Repérer cette position sous-jacente et la compter comme rivale possible, en la signalant comme telle.", "La recension est active : la pratique d'un auteur peut suggérer une position officieuse que sa position officielle masque.", true),
+      o("S'en tenir à la position affichée, qui est la seule officielle.", "Une discussion qui restitue seulement la pensée explicite ne suffit pas."),
+      o("Écarter l'auteur, qui se contredit.", "Une tension n'est pas une raison d'écarter : elle révèle une position à examiner."),
     ]),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

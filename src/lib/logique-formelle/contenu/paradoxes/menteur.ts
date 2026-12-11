@@ -16,6 +16,13 @@ export const menteur: Chapitre = {
     { id: "yablo", nom: "Le paradoxe de Yablo (1993)" },
     { id: "curry", nom: "Le paradoxe de Curry (1942)" },
     { id: "solutions", nom: "Panorama des issues : quel principe sacrifier ?" },
+    { id: "definition-paradoxe", nom: "Ce qu'est un paradoxe : la définition de Pleitz" },
+    { id: "famille", nom: "Une famille de formulations, et deux conclusions possibles (vrai et faux, ni vrai ni faux)" },
+    { id: "coins", nom: "Les guillemets de coin ⌜x⌝ : le nom d'une phrase, et la définition générale d'un Menteur" },
+    { id: "autosuppression", nom: "L'autosuppression : un contenu qui se détruit en se désignant" },
+    { id: "reflexif", nom: "Autoréférence n'est pas autocontradiction : les phrases réflexives consistantes" },
+    { id: "bivalence-forme", nom: "La forme de la preuve chez les auteurs arabes : bivalence, bonne formation, schéma de vérité" },
+    { id: "definition-menteur", nom: "Discuter la définition du Menteur : l'implication de Jacquette" },
   ],
   sections: [
     {
@@ -40,7 +47,13 @@ export const menteur: Chapitre = {
           t: [
             "Le **Menteur simple** est une phrase $λ$ qui dit d'elle-même qu'elle est fausse. Sous la forme d'une équivalence que l'on notera avec la lettre $p$ pour « λ est vraie », elle exprime : $λ$ est vraie si et seulement si $λ$ est fausse.",
             "Il y a deux manières d'obtenir une telle phrase : par **auto-désignation directe** (« Cette phrase est fausse »), ou par **description** : la phrase du tableau numéro 3 de cette salle dit « la phrase écrite au tableau numéro 3 est fausse ». Dans le second cas, c'est un fait empirique, non la grammaire, qui fait que la phrase parle d'elle-même.",
+            "Pour ne pas confondre une phrase (qu'on emploie) avec son nom (dont on parle), on écrit *⌜x⌝* le nom de la phrase *x* (les guillemets de coin de Quine : voir le chapitre « Tarski et la hiérarchie des langages »). La définition générale s'écrit alors : *x* est un Menteur si et seulement si *x ↔ FAUX(⌜x⌝)*. Dans cette écriture, *x* se remplace par une phrase et *⌜x⌝* par l'un de ses noms.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "une famille de paradoxes",
+          t: "Le Menteur se dit de plusieurs façons : « je mens », « cette phrase est fausse », « ce que je dis est faux », « tout ce que je dis est faux ». Selon la forme, on ajoute au besoin des hypothèses de fait (par exemple « c'est tout ce que je dis »). La conclusion de l'argument n'est pas non plus la même selon la manière de le conduire : tantôt la phrase est **vraie et fausse** (une conjonction), tantôt elle n'est **ni vraie ni fausse**. La tradition arabe et la tradition latine sont partagées de la même façon.",
         },
         {
           b: "piege",
@@ -58,7 +71,7 @@ export const menteur: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Un **paradoxe**, au sens logique, est un raisonnement qui part de principes apparemment acceptables, avance par des pas apparemment valides, et conclut à une contradiction. Il faut donc, devant lui, rejeter une prémisse ou un pas ; et le choix n'est jamais gratuit. Voyons la preuve.",
+          t: "Un **paradoxe** est, selon la définition de Martin Pleitz (*Logic, Language, and the Liar Paradox*, 2018), un argument **apparemment valide**, à prémisses **apparemment vraies**, qui mène à une conclusion **apparemment inacceptable** ; pour le Menteur, c'est une contradiction. Les trois « apparemment » ouvrent trois sorties : refuser une prémisse, contester un pas, ou accepter la conclusion. Le choix n'est jamais gratuit. Voyons la preuve.",
         },
         {
           b: "thm",
@@ -124,6 +137,30 @@ export const menteur: Chapitre = {
           b: "rem",
           t: "Que « fausse » signifie « non vraie » est lui-même une hypothèse. Dans la tradition, « fausse » veut dire « dont la négation est vraie ». Quand on les distingue, le Menteur *simple* (qui dit « je suis fausse ») et le Menteur *renforcé* (qui dit « je ne suis pas vraie ») cessent d'être équivalents. C'est le sujet de la section suivante.",
         },
+        {
+          b: "h",
+          t: "Variante : la preuve par la bivalence",
+        },
+        {
+          b: "p",
+          t: "Les auteurs arabes disséquent une autre forme du même argument, qui conclut « vraie **et** fausse » (et non « ni vraie ni fausse »). Elle s'appuie explicitement sur trois hypothèses : **(CL)** la logique classique et sa bivalence, **(WF)** la bonne formation de la phrase (elle est apte à la vérité), **(T)** le schéma de vérité. Soit $l$ un Menteur.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "(A1) La phrase $l$ est vraie ou fausse : bivalence.",
+            "(A2) *VRAI(⌜l⌝) ↔ l* : schéma de vérité, car $l$ est bien formée et apte à la vérité.",
+            "(A3) *l ↔ FAUX(⌜l⌝)* : définition du Menteur ; avec (A2), *VRAI(⌜l⌝) ↔ FAUX(⌜l⌝)*. La vérité de $l$ équivaut à $l$ par (T), et $l$ équivaut à sa fausseté par la bonne formation et la définition.",
+            "(A4) Par cas : si $l$ est vraie, elle est fausse par (A3) ; si elle est fausse, elle est vraie par (A3). Dans les deux cas, elle est vraie et fausse.",
+          ],
+        },
+        {
+          b: "argument",
+          premisses: ["p ∨ q", "p ↔ r", "r ↔ q"],
+          conclusion: "p ∧ q",
+          legende: "La forme propositionnelle : $p$ = « $l$ est vraie », $q$ = « $l$ est fausse », $r$ = « $l$ », c'est-à-dire ce que dit $l$. Les prémisses sont (A1), (A2) et (A3) ; la conclusion est (A4). L'argument est valide : chaque solution choisit donc celle des trois hypothèses qu'elle refuse.",
+        },
       ],
     },
     {
@@ -169,6 +206,28 @@ export const menteur: Chapitre = {
         },
         {
           b: "h",
+          t: "Autosuppression et autoréférence",
+        },
+        {
+          b: "def",
+          titre: "l'autosuppression",
+          t: [
+            "Certaines phrases se détruisent elles-mêmes en se désignant : leur contenu se supprime (*Selbstaufhebung*, chez Hösle, d'après l'analyse que Panis en reprend). Le Menteur en est le cas type. On en trouve d'autres : le couple « la phrase suivante est vraie » et « la précédente est fausse » (la variante de Jourdain vue plus bas) ; « Ignore ce signe », un ordre qui ne peut être suivi qu'en le lisant ; « Ceci est dénué de sens », qui, si elle dit vrai, a un sens.",
+            "Ce qui la caractérise est la **destruction du contenu**, plus que l'opposition de deux termes. « Cet énoncé est faux » ne contient d'ailleurs pas deux termes contradictoires : sa contradiction résulte de la clôture de la vérité, c'est-à-dire du schéma de vérité appliqué à une phrase qui parle de sa propre vérité.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "autoréférence n'est pas autocontradiction",
+          t: "Toutes les phrases réflexives ne s'autosupprimant pas. « Je parle français » et « Certaines propositions sont valides » parlent d'elles-mêmes sans la moindre contradiction ; « Cette proposition est vraie » est autoréférente et consistante, mais n'a pas de valeur déterminée : c'est le Véridique, qu'on peut poser vrai ou faux de façon cohérente (voir plus haut et le chapitre « Kripke et la vérité partielle »). L'autoréférence est une condition nécessaire de ces paradoxes, non une condition suffisante.",
+        },
+        {
+          b: "rem",
+          titre: "l'objection de la déduction",
+          t: "On peut objecter que l'exposé de la contradiction emploie lui-même les règles de la déduction. Panis répond, en substance, que les autocontradictions non sémantiques existent avant toute exposition logique, qui ne fait que les clarifier ; et que la déduction ne peut même pas évaluer l'énoncé « Cette proposition est fausse » (vraie, elle est fausse ; fausse, elle est vraie), de sorte que la preuve réflexive emprunte quelques règles à la déduction sans s'y réduire. Nuance : en logique classique avec bivalence, la déduction n'attribue pas à la phrase une valeur, elle en tire une contradiction (voir la preuve plus haut) ; l'idée que cette impuissance à évaluer sort du cadre déductif est la thèse propre de Panis, non un fait de logique.",
+        },
+        {
+          b: "h",
           t: "Le Menteur renforcé",
         },
         {
@@ -182,6 +241,11 @@ export const menteur: Chapitre = {
         {
           b: "p",
           t: "La leçon est générale : on obtient un Menteur dès qu'on peut formuler, **dans le langage même**, la négation de la vérité. Toute solution qui introduit un nouveau statut (« ni vrai ni faux », « non fondé », « non apte à la vérité ») se voit demander si la phrase « cette phrase n'a pas le statut vrai » est vraie. On appelle cela le **problème de la vengeance** (*revenge*) : le paradoxe renaît dans le vocabulaire même de sa solution. Elle est au cœur de la discussion de la théorie de Kripke et de celle de Dawānī (voir les chapitres qui leur sont consacrés) ; elle menace aussi le dialethéisme (voir le chapitre « Le dialethéisme » de la logique « Logiques paraconsistantes »).",
+        },
+        {
+          b: "rem",
+          titre: "on peut aussi discuter la définition",
+          t: "Les auteurs de la tradition arabe acceptent qu'un Menteur est une phrase équivalente à l'énoncé de sa propre fausseté. Le logicien Dale Jacquette (2007) propose de l'affaiblir : un Menteur serait seulement une phrase qui **implique** sa propre fausseté, *x → FAUX(⌜x⌝)*. Avec cette définition, le Menteur est simplement faux, et sa fausseté n'entraîne pas sa vérité (une implication n'a qu'un sens). Barker (2008, 2009) conteste cette manœuvre : elle change le problème plutôt qu'elle ne le résout, puisque le Menteur usuel reste équivalent à sa fausseté. À retenir : le paradoxe est un trilemme sur (CL), (WF) et (T), la définition restant fixée.",
         },
         {
           b: "retenir",
@@ -388,6 +452,26 @@ export const menteur: Chapitre = {
       ],
     },
     {
+      id: "m34", niveau: 1, notions: ["definition-paradoxe"], type: "qcm",
+      question: "Selon la définition de Martin Pleitz, qu'est-ce qu'un paradoxe ?",
+      options: [
+        { t: "Un argument apparemment valide, à prémisses apparemment vraies, qui mène à une conclusion apparemment inacceptable.", juste: true, pourquoi: "Les trois « apparemment » ouvrent les trois sorties : refuser une prémisse, contester un pas, accepter la conclusion." },
+        { t: "Un argument invalide.", pourquoi: "Un paradoxe n'est pas invalide par définition : il paraît valide, et l'est souvent." },
+        { t: "Toute phrase qui parle d'elle-même.", pourquoi: "L'autoréférence n'est pas toujours paradoxale : « Je parle français » ne l'est pas." },
+        { t: "Une contradiction vraie.", pourquoi: "C'est la thèse du dialethéisme, non la définition du paradoxe." },
+      ],
+    },
+    {
+      id: "m35", niveau: 1, notions: ["famille"], type: "qcm",
+      question: "Selon la manière de conduire l'argument du Menteur, quelles conclusions obtient-on ?",
+      options: [
+        { t: "Tantôt la phrase est vraie et fausse, tantôt elle n'est ni vraie ni fausse.", juste: true, pourquoi: "Les traditions arabe et latine sont partagées de la même façon." },
+        { t: "Toujours qu'elle est vraie.", pourquoi: "Aucun des deux raisonnements n'aboutit à cela." },
+        { t: "Toujours qu'elle est simplement fausse.", pourquoi: "Ce n'est la conclusion que d'une définition affaiblie (Jacquette)." },
+        { t: "Qu'elle est indéterminée comme le Véridique.", pourquoi: "Le Véridique n'est pas paradoxal ; le Menteur l'est." },
+      ],
+    },
+    {
       id: "m07", niveau: 2, notions: ["preuve", "principes"], type: "deduction",
       premisses: ["p ↔ ¬p"], conclusion: "⊥",
       solution: [
@@ -464,6 +548,54 @@ export const menteur: Chapitre = {
         { t: "Parce qu'Épiménide n'a jamais existé.", pourquoi: "Sans rapport avec la logique de la phrase." },
         { t: "Parce qu'elle ne parle pas de vérité.", pourquoi: "Elle parle bien de menterie, donc de fausseté, mais pas d'elle-même seule." },
         { t: "Parce qu'elle est équivalente au Véridique.", pourquoi: "Ce n'est pas le cas." },
+      ],
+    },
+    {
+      id: "m36", niveau: 2, notions: ["definition-paradoxe"], type: "vraifaux",
+      affirmation: "Un paradoxe, au sens de Pleitz, est nécessairement un argument invalide.",
+      juste: false,
+      pourquoi: "Faux : il est seulement apparemment valide. La preuve du Menteur est valide en logique classique avec le schéma de vérité ; c'est donc souvent une prémisse qu'on refuse.",
+    },
+    {
+      id: "m37", niveau: 2, notions: ["famille"], type: "vraifaux",
+      affirmation: "« Tout ce que je dis est faux » est une forme du Menteur qui peut exiger une hypothèse de fait, par exemple « c'est tout ce que je dis ».",
+      juste: true,
+      pourquoi: "Vrai : cette forme n'est paradoxale que si le locuteur ne dit rien d'autre de vrai (c'est le Menteur contingent).",
+    },
+    {
+      id: "m38", niveau: 2, notions: ["coins"], type: "qcm",
+      question: "Dans la définition « *x* est un Menteur si et seulement si *x ↔ FAUX(⌜x⌝)* », que représente *⌜x⌝* ?",
+      options: [
+        { t: "Un nom de la phrase *x* : la phrase dont on parle, non celle qu'on emploie.", juste: true, pourquoi: "Les guillemets de coin de Quine séparent la phrase employée de son nom mentionné." },
+        { t: "La phrase *x* elle-même, employée.", pourquoi: "C'est *x*, à gauche de l'équivalence." },
+        { t: "La valeur de vérité de *x*.", pourquoi: "C'est FAUX(⌜x⌝) qui parle de la valeur ; ⌜x⌝ n'est qu'un nom." },
+        { t: "La négation de *x*.", pourquoi: "Elle s'écrirait ¬x." },
+      ],
+    },
+    {
+      id: "m39", niveau: 2, notions: ["autosuppression"], type: "qcm",
+      question: "Laquelle de ces phrases se détruit elle-même en se désignant ?",
+      options: [
+        { t: "« Cet énoncé est faux. »", juste: true, pourquoi: "Vraie, elle est fausse ; fausse, elle est vraie : son contenu se supprime." },
+        { t: "« Je parle français. »", pourquoi: "Elle parle d'elle-même sans contradiction." },
+        { t: "« Certaines propositions sont valides. »", pourquoi: "Phrase consistante et vraie." },
+        { t: "« Cette phrase est vraie. »", pourquoi: "C'est le Véridique : consistant, mais sans valeur déterminée." },
+      ],
+    },
+    {
+      id: "m40", niveau: 2, notions: ["reflexif"], type: "vraifaux",
+      affirmation: "Toute phrase qui parle d'elle-même est contradictoire.",
+      juste: false,
+      pourquoi: "Faux : « Je parle français », « Certaines propositions sont valides » et « Cette phrase est vraie » sont réflexives et consistantes.",
+    },
+    {
+      id: "m41", niveau: 2, notions: ["reflexif"], type: "qcm",
+      question: "Laquelle de ces phrases réflexives est consistante ?",
+      options: [
+        { t: "« Certaines propositions sont valides. »", juste: true, pourquoi: "Elle parle d'elle-même, entre autres, sans se nier." },
+        { t: "« Cette phrase est fausse. »", pourquoi: "C'est le Menteur simple." },
+        { t: "« Cette phrase n'est pas vraie. »", pourquoi: "C'est le Menteur renforcé." },
+        { t: "« Tout ce que je dis maintenant est faux », si c'est tout ce que je dis.", pourquoi: "C'est un Menteur contingent." },
       ],
     },
     {
@@ -563,6 +695,34 @@ export const menteur: Chapitre = {
       pourquoi: "Faux. La phrase est simplement fausse, car « il fait beau » est un contre-exemple vrai. Le paradoxe n'apparaît que si la phrase est le seul énoncé du jour (ou si tout le reste est faux).",
     },
     {
+      id: "m42", niveau: 3, notions: ["autosuppression"], type: "vraifaux",
+      affirmation: "« Cet énoncé est faux » contient deux termes contradictoires, et c'est ce qui la rend paradoxale.",
+      juste: false,
+      pourquoi: "Faux : elle ne contient pas deux termes contradictoires. Sa contradiction résulte de la clôture de la vérité : le schéma de vérité appliqué à une phrase qui parle de sa propre vérité.",
+    },
+    {
+      id: "m43", niveau: 3, notions: ["coins"], type: "vraifaux",
+      affirmation: "On peut remplacer *⌜x⌝* par *x* dans la définition d'un Menteur sans rien changer à ce qu'elle dit.",
+      juste: false,
+      pourquoi: "Faux : on écrirait *x ↔ FAUX(x)*, qui mêle l'emploi et la mention : FAUX s'applique à un nom de phrase, pas à une phrase employée.",
+    },
+    {
+      id: "m44", niveau: 3, notions: ["bivalence-forme"], type: "validite",
+      premisses: ["p ∨ q", "p ↔ r", "r ↔ q"], conclusion: "p ∧ q",
+      consigne: "$p$ = « $l$ est vraie », $q$ = « $l$ est fausse », $r$ = « $l$ ». De la bivalence, du schéma de vérité et de la définition du Menteur, peut-on conclure que $l$ est vraie et fausse ?",
+      explication: "Valide : si $p$ est fausse, $q$ l'est par (A1) ; mais $r ↔ q$ donne $r$, puis $p ↔ r$ donne $p$ : absurde. Donc $p$, puis $r$, puis $q$.",
+    },
+    {
+      id: "m45", niveau: 3, notions: ["bivalence-forme"], type: "qcm",
+      question: "Un auteur soutient que le Menteur n'est ni vrai ni faux. Laquelle des trois hypothèses de l'argument (CL), (WF) et (T) refuse-t-il ?",
+      options: [
+        { t: "(CL), la bivalence : la phrase n'est ni vraie ni fausse.", juste: true, pourquoi: "Sans bivalence, la prémisse (A1) tombe et la conclusion « vraie et fausse » n'est plus atteinte." },
+        { t: "(WF), la bonne formation : la phrase n'est pas apte à la vérité.", pourquoi: "Ce serait la position de celui qui dit que la phrase est mal formée, comme dans la hiérarchie de Tarski." },
+        { t: "(T), le schéma de vérité.", pourquoi: "Ce serait un schéma de vérité restreint." },
+        { t: "Aucune des trois.", pourquoi: "L'argument est valide : il faut en refuser au moins une." },
+      ],
+    },
+    {
       id: "m28", niveau: 4, notions: ["eubulide", "principes"], type: "qcm",
       question: "Quel rôle joue la bivalence dans la preuve du Menteur ?",
       options: [
@@ -581,6 +741,22 @@ export const menteur: Chapitre = {
         { t: "Celle de Tarski.", pourquoi: "Tarski hiérarchise les langages." },
         { t: "Celle de Yablo.", pourquoi: "Yablo n'a pas proposé de solution mais un paradoxe." },
       ],
+    },
+    {
+      id: "m46", niveau: 4, notions: ["definition-menteur"], type: "qcm",
+      question: "Selon Jacquette (2007), qu'est-ce qu'un Menteur ?",
+      options: [
+        { t: "Une phrase qui implique sa propre fausseté : *x → FAUX(⌜x⌝)*.", juste: true, pourquoi: "C'est une définition affaiblie : le Menteur est alors simplement faux." },
+        { t: "Une phrase équivalente à sa propre fausseté : *x ↔ FAUX(⌜x⌝)*.", pourquoi: "C'est la définition qu'acceptent les auteurs de la tradition arabe, que Jacquette propose d'affaiblir." },
+        { t: "Une phrase qui nie sa propre vérité et sa propre fausseté.", pourquoi: "Ce serait un autre type de phrase." },
+        { t: "Une phrase qui parle de la phrase suivante.", pourquoi: "C'est un cycle." },
+      ],
+    },
+    {
+      id: "m47", niveau: 4, notions: ["definition-menteur"], type: "vraifaux",
+      affirmation: "Avec la définition de Jacquette, la fausseté du Menteur entraîne sa vérité.",
+      juste: false,
+      pourquoi: "Faux : s'il était vrai, il impliquerait sa fausseté, donc serait faux ; il est donc faux. Mais l'implication *x → FAUX(⌜x⌝)* est alors vraie par la fausseté de son antécédent, et rien n'en tire la vérité de *x*. Barker conteste cette manœuvre, qui change le problème.",
     },
     {
       id: "m30", niveau: 5, notions: ["yablo", "principes"], type: "qcm",

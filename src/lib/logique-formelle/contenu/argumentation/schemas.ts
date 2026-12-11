@@ -36,6 +36,7 @@ export const schemas: Chapitre = {
     { id: "quasi", nom: "Les arguments quasi logiques de Perelman" },
     { id: "methode", nom: "Analyser et construire avec les schémas : méthode, chaînes, combinaisons" },
     { id: "echec", nom: "Quand un schéma échoue : le lien avec les sophismes" },
+    { id: "afortiori", nom: "L'argument a fortiori" },
   ],
   sections: [
     {
@@ -99,6 +100,18 @@ export const schemas: Chapitre = {
           titre: "le même argument, plusieurs classements",
           t: "Les classements se recoupent sans se superposer. « Le médecin le dit » est un argument fondé sur la source chez Walton, une argumentation symptomatique chez van Eemeren, un argument de coexistence (la personne et ses actes) chez Perelman. Aucun classement n'est le bon : on choisit celui qui aide à trouver les questions utiles.",
         },
+        {
+          b: "p",
+          t: "Le catalogue de Walton, Reed et Macagno (2008) range les schémas en **trois groupes**, qui font treize catégories au total. Ce chapitre suit un ordre voisin sans le nommer ; la classification d'origine reste utile pour retrouver un schéma.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Le raisonnement (5)", t: "Déductif, inductif, pratique, abductif, causal." },
+            { titre: "Les sources (4)", t: "Position de savoir, engagement, crédibilité personnelle (l'attaque de la personne), popularité." },
+            { titre: "Les règles appliquées aux cas (4)", t: "Arguments par cas particuliers, par règle faillible, par classification verbale, et chaînes qui relient des règles à des cas." },
+          ],
+        },
       ],
     },
     {
@@ -153,6 +166,20 @@ export const schemas: Chapitre = {
         {
           b: "p",
           t: "Ces schémas transportent une propriété d'un cas à un autre, d'un cas à une règle, ou d'une règle à un cas. Ils sont au cœur du droit, de la médecine, de l'éthique, et de toute discussion où l'on dit « c'est comme ».",
+        },
+        {
+          b: "rem",
+          titre: "le fondement dialectique de la ressemblance",
+          t: "Aristote en donne la raison (*Topiques*, I, 18) : les ressemblances servent aux inductions et au raisonnement « sur supposition », parce qu'il est admis que ce qui vaut d'un cas vaut d'un cas semblable. On compare des cas particuliers pour accéder à l'universel, et l'on argue sur celui des deux cas pour lequel on est le mieux armé. L'analogie, l'exemple et le précédent reposent ainsi sur un même endoxe : traiter de la même façon les cas semblables.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "paradeigma", t: "L'**exemple** : une induction rhétorique, où l'on va d'un cas à un cas semblable ou à une règle (*Topiques*, VIII)." },
+            { titre: "epagôgè", t: "L'**induction** : le passage de plusieurs cas à l'universel (*Topiques*, I, 12). Le verbe est *epagein*." },
+            { titre: "apodeixis", t: "La **démonstration** : un raisonnement dont les prémisses sont vraies et premières (*Topiques*, I, 1) ; le verbe *deiknunai* signifie « montrer ». Elle s'oppose à l'argument dialectique, qui part d'opinions admises." },
+            { titre: "hupographè, kath' hekaston", t: "*Hupographè* : l'**esquisse**, un tracé à grands traits qu'on précise ensuite. *Kath' hekaston* : « chacun à son tour », la manière de procéder cas par cas." },
+          ],
         },
         schema(
           "L'analogie",
@@ -220,6 +247,14 @@ export const schemas: Chapitre = {
           "Le médecin et statisticien Austin Bradford Hill (1965) a proposé neuf points de repère pour passer de l'association à la causalité (force, constance, spécificité, temporalité, gradient, plausibilité, cohérence, expérimentation, analogie) ; leur usage est détaillé dans le chapitre « Évaluer un argument ». Aucun critère ne suffit à lui seul ; ensemble, ils pèsent.",
           "Pour t'en servir : pars de la corrélation, puis ajoute le mécanisme, la chronologie, la comparaison avec un groupe témoin et l'exclusion des causes communes. L'expérience contrôlée est la meilleure façon de répondre à la QC « cause commune ». Il échoue par le *cum hoc ergo propter hoc* (la corrélation prise pour cause) et par le *post hoc* (voir le " + SOPH + ").",
         ),
+        {
+          b: "ex",
+          titre: "le diagnostic médical : raisonner de l'effet à la cause",
+          t: [
+            "Poser un diagnostic à partir de symptômes, c'est raisonner de l'**effet à la cause** : « si la maladie M, alors le symptôme S ; or S ; donc M ». Pris tel quel, c'est une affirmation du conséquent, qui n'est pas valide : S peut avoir d'autres causes. Une irruption cutanée peut être une allergie, le contrecoup d'un traumatisme nerveux, ou une cause inconnue.",
+            "Le raisonnement se corrige en **comparant les diagnostics concurrents** (c'est le diagnostic différentiel) : on cherche ce qui départage les causes possibles. La question critique est : y a-t-il une autre cause qui explique aussi le symptôme ? (Voir « Évaluer un argument », la meilleure explication.)",
+          ],
+        },
       ],
     },
     {
@@ -321,6 +356,11 @@ export const schemas: Chapitre = {
             { titre: "Comparaison", t: "On compare deux quantités ou deux qualités pour établir un ordre : « plus… que », « mieux que », et l'argument *a fortiori* (« si même X, alors a fortiori Y »). Il demande que la mesure employée soit acceptée et qu'elle soit la même pour les deux termes." },
             { titre: "Probabilités", t: "On invoque une fréquence, une probabilité, une espérance de gain. L'argument emprunte au calcul sa précision apparente. Il suppose qu'on s'accorde sur la classe de référence et sur la façon de compter (voir « taux de base négligé » dans le " + SOPH + ")." },
           ],
+        },
+        {
+          b: "rem",
+          titre: "l'argument a fortiori",
+          t: "L'argument *a fortiori* (« à plus forte raison ») étend une conclusion à un cas où la raison est plus forte. Deux sens : *a minori ad maius* (du moins au plus : si même le cas léger est interdit, le cas grave l'est à plus forte raison) et *a maiore ad minus* (du plus au moins : qui peut le plus peut le moins). Forme : si la condition C suffit pour le cas faible, elle suffit à plus forte raison pour le cas fort. La question critique : l'échelle invoquée est-elle bien celle qui compte pour le statut en cause ? (L'interdiction de fumer dans un hôpital ne s'étend aux cigares que si la raison de l'interdiction, la santé des patients, y est au moins aussi forte.) En manṭiq, c'est le *qiyās al-awlā* : voir le chapitre « Induction, analogie, absurde » de la logique « La logique arabe classique (manṭiq) ».",
         },
         {
           b: "h",
@@ -449,7 +489,7 @@ export const schemas: Chapitre = {
       ],
     },
   ],
-  exercices: [
+  exercices: ([
     qcm("e1", 1, ["cadre-schema"], "Qu'est-ce qui distingue un schéma d'argument d'une forme déductivement valide ?", [
       o("Sa conclusion est présomptive : elle tient tant qu'aucune question critique n'a de réponse défavorable.", "C'est la définition : le schéma est défaisable, sa conclusion est révisable.", true),
       o("Sa conclusion est toujours fausse.", "Rien n'autorise à dire cela : un schéma bien appliqué donne souvent des conclusions vraies."),
@@ -658,5 +698,46 @@ export const schemas: Chapitre = {
       o("Les satellites ne sont pas des experts.", "La question n'est pas l'expertise de la source mais la sensibilité de la recherche."),
       o("Il s'agit d'un argument de gaspillage.", "Aucun effort engagé n'est invoqué."),
     ]),
-  ],
+    qcm("g1", 2, ["classer"], "Dans le catalogue de Walton, Reed et Macagno (2008), dans quel groupe range-t-on la position de savoir ?", [
+      o("Les arguments fondés sur les sources.", "La position de savoir, l'engagement, la crédibilité personnelle et la popularité sont les quatre catégories des sources.", true),
+      o("Le raisonnement.", "Ce groupe comprend le déductif, l'inductif, le pratique, l'abductif et le causal."),
+      o("Les règles appliquées aux cas.", "Il regroupe les cas particuliers, la règle faillible, la classification verbale et les chaînes de règles et de cas."),
+    ]),
+    qcm("g2", 3, ["classer", "classification"], "La classification verbale appartient, dans le catalogue de Walton, Reed et Macagno, au groupe :", [
+      o("des règles appliquées aux cas.", "Elle range un cas sous une étiquette au moyen d'une règle de classement.", true),
+      o("du raisonnement.", "Le groupe du raisonnement comprend cinq catégories (déductif, inductif, pratique, abductif, causal), dont aucune n'est la classification."),
+      o("des sources.", "Les sources sont la position de savoir, l'engagement, la crédibilité personnelle et la popularité."),
+    ]),
+    {
+      id: "g3",
+      niveau: 3,
+      notions: ["signe-cause"],
+      type: "validite",
+      consigne: "Diagnostic : « si la maladie M ($p$), alors le symptôme S ($q$) ; or S ; donc M. » L'argument est-il valide ?",
+      premisses: ["p → q", "q"],
+      conclusion: "p",
+      explication: "C'est l'affirmation du conséquent : le symptôme peut avoir d'autres causes. Le raisonnement de l'effet à la cause se corrige en comparant les diagnostics concurrents.",
+    },
+    qcm("g4", 4, ["signe-cause"], "Un médecin conclut à une allergie d'après une seule irruption cutanée. Quelle question critique est la plus utile ?", [
+      o("Une autre cause (traumatisme nerveux, cause inconnue) explique-t-elle aussi cette irruption ?", "On raisonne de l'effet à la cause : la force du diagnostic dépend de l'élimination des causes concurrentes.", true),
+      o("Le médecin est-il célèbre ?", "La notoriété n'est pas une raison de croire ce diagnostic."),
+      o("L'irruption est-elle visible ?", "Qu'elle soit visible n'établit rien sur sa cause."),
+    ]),
+    qcm("g5", 2, ["ressemblance"], "Qu'est-ce que le *paradeigma* chez Aristote ?", [
+      o("L'exemple, une induction rhétorique d'un cas à un cas semblable.", "On argue d'un cas particulier à un autre, sans passer par une règle universelle posée d'abord.", true),
+      o("La démonstration à prémisses vraies et premières.", "C'est l'*apodeixis*."),
+      o("L'esquisse qu'on précise ensuite.", "C'est la *hupographè*."),
+    ]),
+    qcm("g6", 3, ["ressemblance"], "Selon Aristote, qu'est-ce qui fonde les inductions et le raisonnement « sur supposition » (*Topiques*, I, 18) ?", [
+      o("Il est admis que ce qui vaut d'un cas vaut d'un cas semblable.", "On compare des cas particuliers pour accéder à l'universel, et l'on argue sur le cas pour lequel on est le mieux armé.", true),
+      o("La validité formelle de tout syllogisme.", "Il s'agit d'un endoxe sur les cas semblables, non d'une validité formelle."),
+      o("L'autorité du plus grand nombre.", "L'opinion commune est un autre schéma ; ici le fondement est la ressemblance des cas."),
+    ]),
+    qcm("g7", 3, ["afortiori"], "Il est interdit de dépasser 50 km/h devant une école, pour protéger les enfants. Que conclut un raisonnement a fortiori ?", [
+      o("Qu'il est interdit de rouler à 90 km/h au même endroit : le danger est plus grand.", "Si la condition (le danger pour les enfants) suffit pour le cas faible, elle suffit à plus forte raison pour le cas fort.", true),
+      o("Qu'il est interdit de rouler à 20 km/h.", "C'est le sens inverse : le danger y est moindre, l'interdiction ne s'étend pas à ce cas."),
+      o("Qu'on ne peut rien conclure sur les autres vitesses.", "Au contraire : l'argument a fortiori permet précisément d'étendre l'interdiction aux vitesses supérieures."),
+    ]),
+    vf("g8", 4, ["afortiori"], "« Qui peut le plus peut le moins » est un argument *a maiore ad minus*.", true, "On va du plus au moins : si l'on est autorisé à faire le plus, on l'est à plus forte raison pour le moins (attention : pas toujours, car le « moins » peut relever d'une autre règle)."),
+  ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

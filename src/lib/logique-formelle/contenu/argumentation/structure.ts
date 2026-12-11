@@ -24,6 +24,14 @@ export const structure: Chapitre = {
     { id: "walton", nom: "Les schémas d'arguments de Walton" },
     { id: "qc", nom: "Les questions critiques" },
     { id: "presomptif", nom: "Raisonnement présomptif et charge de la preuve" },
+    { id: "trois-poles", nom: "Orateur, argument, auditoire" },
+    { id: "preuve-argument", nom: "Preuve et argument ; interaction et question argumentative" },
+    { id: "contre-discours", nom: "Contre-discours : registres dialogal (polygéré) et dialogique (monogéré)" },
+    { id: "cellule", nom: "La cellule argumentative et les limites du schéma de Toulmin" },
+    { id: "conceptions", nom: "Conceptions larges et restreintes, téléologiques, normatives et descriptives" },
+    { id: "qualificateur", nom: "Que fait « probablement » ? Le qualificateur chez Toulmin et Panis" },
+    { id: "critique-deduction", nom: "Toulmin et Panis face à l'idéal déductif ; histoire de la déduction comme modèle" },
+    { id: "pollock", nom: "Raisons concluantes et prima facie (Pollock) ; vocabulaire des attaques" },
   ],
   sections: [
     {
@@ -89,6 +97,45 @@ export const structure: Chapitre = {
           titre: "valide, vrai, acceptable : trois choses distinctes",
           t: "Un argument valide transmet la vérité (si les prémisses sont vraies, la conclusion l'est). Un argument bon, au sens de l'argumentation, transmet de l'**acceptabilité** : il rend la conclusion plus recevable qu'elle ne l'était, pour qui accepte les prémisses. C'est une notion plus faible, relative à un auditoire et à un moment, et plus riche : elle tient compte de la pertinence et de la suffisance.",
         },
+        {
+          b: "rem",
+          titre: "d'où vient « argument »",
+          t: "Le mot vient du latin *argumentum*, du verbe *arguo*, « faire briller, éclairer ». Dans ce vocabulaire, Pelletier emploie « raisonnement », « syllogisme » et « argument » comme des synonymes, chacun mettant l'accent sur un aspect : procéder de la raison, arranger des connaissances, éclairer.",
+        },
+        {
+          b: "h",
+          t: "Un orateur, un argument, un auditoire",
+        },
+        {
+          b: "def",
+          titre: "les trois pôles",
+          t: [
+            "Toute argumentation met en scène trois pôles. L'**orateur** est la personne qui argumente ; l'**argument** est l'opinion qu'il défend, mise en forme pour convaincre, persuader ou délibérer ; l'**auditoire** est l'ensemble de ceux qu'il veut gagner à cette opinion. Cette triade rappelle celle de la rhétorique d'Aristote (voir « Persuader : rhétorique et nouvelle rhétorique »).",
+            "Le but d'un argument est de faire changer l'opinion ou le jugement d'un adversaire, ou de l'amener à agir. Il peut prendre la forme d'un morceau de discours en langue naturelle (dialogue, texte) ou d'une preuve dans un langage formel. Un argument se juge toujours **en fonction d'un auditoire** : le même argument peut convaincre l'un et laisser l'autre froid.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une candidature : deux manières de répondre",
+          t: [
+            "Une candidate défend sa candidature : « Engagez-moi : j'ai dirigé deux projets semblables. » Ce qui compte n'est pas tant la vérité de ses motifs que le fait de les justifier pour donner du poids à son opinion.",
+            "Le recruteur répond de deux façons. « D'autres candidats ont autant d'expérience » : il conteste la **thèse**, en avançant une conclusion rivale. « Ces deux projets étaient bien plus petits » : il conteste **une des raisons**, en la privant de sa force. La candidate peut alors réviser son jugement ou défendre sa thèse par de nouveaux arguments (références, résultats). Remarque : le recruteur n'a pas besoin de montrer qu'elle a menti ; il lui suffit de la priver de ses raisons.",
+          ],
+        },
+        {
+          b: "h",
+          t: "Preuve, argument, interaction",
+        },
+        {
+          b: "rem",
+          titre: "une preuve établit, un argument soutient",
+          t: "La différence majeure : une **preuve** justifie sa conclusion ; un **argument** la soutient seulement, et peut être attaqué par d'autres. Les raisons d'un argument peuvent constituer une preuve de nature variée : **déductive** (la conclusion découle nécessairement), **inductive** (généralisation à partir de cas), **analogique** (transfert d'un cas semblable), **abductive** (meilleure explication d'un fait). Seule la première garantit la vérité de la conclusion ; les trois autres sont présomptives et se mettent à l'épreuve par des questions critiques (voir plus bas, et « Évaluer un argument »).",
+        },
+        {
+          b: "def",
+          titre: "interaction argumentative et question argumentative",
+          t: "L'**interaction** est un affrontement de discours qui répondent de façon antagoniste à une même question : c'est la mise en contradiction des discours qui fait naître la **question argumentative**, autour de laquelle s'organisent arguments et contre-arguments. Une argumentation sans question commune n'est qu'une juxtaposition de discours.",
+        },
       ],
     },
     {
@@ -104,9 +151,10 @@ export const structure: Chapitre = {
           b: "def",
           titre: "critère structural et critère pragmatique",
           t: [
-            "Selon le **critère structural**, l'argumentation est un agencement d'énoncés : des raisons (données, prémisses) censées rendre acceptable une conclusion (thèse) grâce à un principe de passage (garant, loi de passage, topos). C'est un **produit textuel**.",
-            "Selon le **critère pragmatique**, c'est une **activité de communication** : des personnes poursuivent un but (persuader, convaincre, se justifier, résoudre une divergence) et leur échange obéit à des normes.",
+            "Selon le **critère structural**, l'argumentation est un agencement d'énoncés : des raisons (données, prémisses) censées rendre acceptable une conclusion (thèse) grâce à un principe de passage (garant, loi de passage, topos). C'est un **produit textuel**. Ralph Johnson (2000) appelle cette conception la *structural view* : l'argument y est un texte ou un discours ayant une structure déterminée, une thèse soutenue par une ou plusieurs raisons ; l'activité qui le produit existe, mais elle n'entre pas dans la définition.",
+            "Selon le **critère pragmatique**, c'est une **activité de communication** : des personnes poursuivent un but (persuader, convaincre, se justifier, résoudre une divergence) et leur échange obéit à des normes. On lui pose quatre questions : qui sont les participants (les **agents**) ? quels **buts** poursuivent-ils ? quels **effets** cherchent-ils à produire les uns sur les autres ? quelles **normes** règlent le déroulement ? Pour Johnson, une approche pragmatique commence par la question « à quoi sert l'argument ? ».",
             "Les deux critères sont les pôles d'un continuum, non deux camps étanches. Deux questions permettent de situer une définition : suppose-t-elle une forme textuelle particulière ? lui associe-t-elle un but unificateur ?",
+            "Christian Plantin dit la même chose avec d'autres mots : il appelle définitions **intra-discursives** celles qui portent sur les formes structurelles du discours, **extra-discursives** celles qui portent sur l'effet perlocutoire attendu. Le partage est le même que structural / pragmatique ; il est utile de le savoir pour lire Plantin.",
           ],
         },
         {
@@ -119,14 +167,78 @@ export const structure: Chapitre = {
           ],
         },
         {
+          b: "def",
+          titre: "la définition de van Eemeren, en entier",
+          t: [
+            "Argumenter est une activité **verbale, sociale et rationnelle** qui vise à augmenter (ou à diminuer) l'acceptabilité d'un point de vue controversé aux yeux d'un auditeur ou d'un lecteur, en avançant un ensemble structuré de propositions censées le justifier (ou le réfuter) devant un **juge rationnel**.",
+            "Quatre traits à retenir : **verbale** (on argumente avec des énoncés), **sociale** (on s'adresse à quelqu'un), **rationnelle** (on donne des raisons) et orientée vers un **point de vue controversé** (sans controverse, pas d'argumentation). Le « juge rationnel » est l'idéal de la discussion critique : celui qui n'est sensible qu'à la qualité des raisons.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "dire de quelle argumentation on parle",
+          t: "Le mot désigne des choses différentes selon les écoles : un texte structuré, une activité de persuasion, un échange réglé, un trait du sens des énoncés. Marianne Doury (2003) en tire une règle de méthode : avant d'analyser un discours, annoncer la conception retenue, sinon on compare des objets qui n'ont de commun que le nom. Quand tu lis « l'argumentation est… », demande-toi d'abord si l'auteur définit par la forme (structural), par le but (pragmatique) ou par les deux.",
+        },
+        {
+          b: "piege",
+          titre: "deux manières de se tromper devant la pluralité des définitions",
+          t: "(1) **Naturaliser** : adopter une définition comme si elle allait de soi, c'est oublier le débat dont elle est issue et mal la comprendre. (2) **Se perdre dans le relativisme** : énumérer les définitions sans fil conducteur, et conclure que chaque théorie stipule son sens sans qu'aucune se justifie mieux. Le remède tient en un petit nombre de critères (structural, pragmatique) pour situer chaque définition et choisir en connaissance de cause selon ses objectifs et ses données.",
+        },
+        {
+          b: "rem",
+          titre: "qui l'emporte, le but ou la forme ?",
+          t: "Chez Adam, Toulmin, Dufour, le but existe mais reste **subordonné à la forme** (Adam : viser à intervenir sur les opinions, attitudes, comportements d'un interlocuteur). Chez Perelman et Amossy, c'est l'inverse : le but définit, les moyens restent libres. Les approches « équilibrées » exigent les deux à la fois.",
+        },
+        {
+          b: "rem",
+          titre: "une définition par le but : « téléologique »",
+          t: "Selon Marc Angenot (2008), les théories rhétoriques définissent la pratique oratoire par une efficacité, c'est-à-dire un résultat recherché : elles sont **téléologiques** (définies par une visée, produire un effet sur autrui). Elles sont très peu restrictives sur les moyens : aucune contrainte de mise en texte (pas besoin du triplet donnée-garant-conclusion), seulement une restriction de système sémiotique (moyens verbaux, ce qui semble exclure l'image). « Minorer » le critère structural ne veut pas dire ignorer les techniques : Perelman dresse un immense inventaire raisonné des types d'arguments, Amossy étudie les schèmes argumentatifs, l'ethos et le pathos ; ces moyens n'entrent simplement pas dans la définition.",
+        },
+        {
+          b: "rem",
+          titre: "l'argumentativisme généralisé",
+          t: "Définir l'argumentation par un éventail de buts l'étend à tout le discours : pour Amossy, elle est inscrite dans le discours même et le déborde de toutes parts, bien au-delà de la parole dont la visée affichée est de persuader. Cette tendance, où l'argumentation est consubstantielle au discours, est l'**argumentativisme généralisé** ; elle rejoint Ducrot par un autre chemin (le sens des énoncés, voir « Persuader : rhétorique et nouvelle rhétorique »). Plantin la combat en proposant de réduire méthodologiquement le champ.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Conceptions larges", t: "Ducrot : tout énoncé est orienté vers une conclusion. Amossy et Grize : toute parole vise un effet." },
+            { titre: "Conceptions restreintes", t: "Plantin : il faut une situation de confrontation à trois rôles (Proposant, Opposant, Tiers). Toulmin et Adam : il faut un agencement donnée-garant-conclusion." },
+            { titre: "L'enjeu", t: "Une définition trop large rend le concept inutilisable (rien ne s'oppose à l'argumentation) ; une définition trop étroite exclut des pratiques argumentatives réelles." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "normatif ou descriptif",
+          t: "La pragma-dialectique et la logique informelle sont **normatives** : elles fournissent des critères pour juger si une argumentation est plus ou moins « raisonnable ». Une approche **descriptive** se borne à décrire comment les locuteurs gèrent leur désaccord, sans règle pour décider s'il est bien conduit (c'est la posture de Plantin). Le niveau dialectique de Johnson contient les **obligations** de l'arguant : anticiper et traiter les objections et les positions rivales. L'opposition normatif / descriptif est un autre axe que structural / pragmatique : on peut être normatif dans l'un ou l'autre.",
+        },
+        {
+          b: "rem",
+          titre: "argumenter sans vouloir persuader",
+          t: "Chez Plantin, ce qui fait l'argumentation n'est pas un résultat à obtenir (persuader, faire adhérer) mais la **confrontation réglée** de deux discours, chacun répondant à l'autre : l'activité n'a pas de finalité externe. Deux avocats, ou deux chercheurs, peuvent argumenter à fond en sachant qu'aucun ne cédera, et en s'adressant en réalité à un tiers. C'est l'écart principal avec les définitions rhétoriques.",
+        },
+        {
+          b: "rem",
+          titre: "décrire ou juger ?",
+          t: "Question laissée ouverte : l'analyste doit-il évaluer le caractère raisonnable des argumentations qu'il étudie, et selon quelles normes ? Une analyse descriptive (Plantin, Angenot, Doury) rend compte de ce que font les locuteurs ; une analyse normative (van Eemeren et Grootendorst, Johnson et Blair) juge selon des critères (acceptabilité, pertinence, suffisance ; règles de la discussion critique). Le chapitre « Évaluer un argument » prend le parti normatif, avec la conscience que les normes elles-mêmes se discutent.",
+        },
+        {
           b: "rem",
           titre: "le tournant dialectique",
-          t: "Dans toutes les approches équilibrées, argumenter, c'est gérer un **contre-discours**, réel (échange à plusieurs voix) ou imaginé (un orateur seul qui anticipe les objections). Deux conséquences vont structurer la suite du module : on décrit les types d'arguments par les **questions critiques** qu'on peut leur poser (voir plus bas), et l'on conçoit les sophismes comme des arguments mal employés dans un dialogue, plus que comme de simples formes invalides (voir le chapitre « Dialogue et dialectique »).",
+          t: "Dans toutes les approches équilibrées, argumenter, c'est gérer un **contre-discours** : un discours qui défend un autre point de vue sur la même question, ou le même point de vue à l'aide d'autres raisons. Il peut être réellement tenu par quelqu'un d'autre : c'est le registre **dialogal** (plusieurs voix, on dit aussi **polygéré**). Il peut aussi être imaginé et mis en scène par un orateur seul : c'est le registre **dialogique** (une seule voix gère les deux, on dit **monogéré**), comme dans « On me dira que c'est trop cher. Je réponds que… ». Dans les deux cas, l'articulation discours / contre-discours est définitoire. Deux conséquences vont structurer la suite du module : on décrit les types d'arguments par les **questions critiques** qu'on peut leur poser (voir plus bas), et l'on conçoit les sophismes comme des arguments mal employés dans un dialogue, plus que comme de simples formes invalides (voir le chapitre « Dialogue et dialectique »).",
         },
         {
           b: "piege",
           titre: "persuader, convaincre, démontrer",
           t: "Pour Perelman, on **persuade** un auditoire particulier (on agit sur lui) et l'on **convainc** un auditoire universel (on s'adresse à tout être de raison). L'objection de la **rémanence** montre qu'une définition par la persuasion est trop étroite : on continue d'argumenter alors que toute persuasion est improbable, ne serait-ce que pour se justifier ou prendre position. Enfin, une preuve formelle n'est pas une argumentation au sens de cette section : elle n'a ni auditoire ni contre-discours.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Angenot : se justifier, se situer", t: "Marc Angenot (*Dialogue de sourds. Traité de rhétorique antilogique*, 2008) soutient que l'argumentation poursuit deux buts **logiquement antérieurs** à tout espoir de persuader : se justifier et se situer par rapport au point de vue d'autrui. Preuve par la rémanence : deux camps irréconciliables continuent de plaider." },
+            { titre: "Wolff : un autre partage", t: "Dans sa lecture d'Aristote, **convaincre** désigne l'effet de la dialectique (obtenir l'assentiment d'un partenaire par ses propres concessions), **persuader** celui de la rhétorique (agir sur un auditoire qui décide), **démontrer** celui de la science. Ce n'est pas le partage de Perelman (persuader un auditoire particulier, convaincre un auditoire universel)." },
+            { titre: "Panis : pourquoi « démonstration »", t: "Le mot « argumentation » couvre à la fois les discours qui convainquent par des raisons (ce que les savants appellent démonstration) et ceux qui persuadent par l'affectif (distinction de Grize). Il laisserait croire à un défaut, puisque, pour le mathématicien, une argumentation est une démonstration qui a mal tourné. Inversement, la démonstration n'est pas seulement la chaîne de conséquences d'axiomes : elle peut prendre la forme d'un dialogue. D'où le choix de « démonstration dialectique »." },
+          ],
         },
         {
           b: "rem",
@@ -160,6 +272,11 @@ export const structure: Chapitre = {
           b: "rem",
           titre: "le garant est-il une prémisse comme les autres ?",
           t: "Un courant, le **déductivisme**, veut que tout argument se reconstruise en argument déductif valide, en ajoutant les prémisses manquantes. Toulmin répond que le garant n'est pas une prémisse de même rang que les données : c'est une **licence d'inférer** (*inference-licence*), non un fait de plus. Les données sont des faits particuliers, avancés explicitement ; le garant est un principe général, utilisé implicitement, qui rend le passage légitime. Traiter les garants comme des prémisses est commode pour le calcul, mais efface cette différence de statut. En outre, reconstruire à tout prix un argument déductif peut le transformer en un argument plus faible ou en caricature (on retrouve le principe de charité : reconstruire le meilleur argument plausible, non le plus facile à abattre).",
+        },
+        {
+          b: "rem",
+          titre: "le garant comme majeure modérée (lecture de Panis)",
+          t: "Panis lit la garantie de Toulmin comme une **majeure affaiblie** : non plus « tout A est B », mais « en général, A est B » (une garantie quasi certaine). Le schéma intègre ainsi déductions et raisonnements risqués, et le qualificateur hérite la force des prémisses (« presque sûrement »). Précision à garder : Toulmin lui-même refuse de traiter le garant comme une prémisse de même rang (voir la remarque précédente).",
         },
         {
           b: "histoire",
@@ -206,6 +323,25 @@ export const structure: Chapitre = {
           ],
         },
         {
+          b: "def",
+          titre: "la cellule argumentative",
+          t: "Trois auteurs ont retenu de Toulmin le même noyau à trois termes. Plantin le nomme **cellule argumentative** (1990) ; Michel Dufour y voit ce qui distingue le registre argumentatif d'un texte qui ne l'est pas (prémisse, inférence, conclusion) ; Jean-Michel Adam en fait le noyau de la séquence argumentative (donnée, loi de passage, assertion conclusive). Les trois autres composantes (fondement, qualificateur, réfutation) sont des enrichissements facultatifs. Exemple : « Il pleut (donnée) ; quand il pleut, on prend un parapluie (loi de passage) ; prends ton parapluie (conclusion). » Adam a exploité ce schéma dans une linguistique du texte : la séquence argumentative peut se déployer dans l'ordre **progressif** (raisons puis conclusion) ou **régressif** (conclusion puis raisons ; voir « Construire un argument », l'ordre des raisons).",
+        },
+        {
+          b: "rem",
+          titre: "layout : un agencement, pas une marche à suivre",
+          t: "Toulmin parle du *layout* d'un argument (en français agencement, disposition, présentation), d'où l'expression « schéma de Toulmin ». Le mot rappelle qu'il décrit comment les énoncés s'ordonnent plus que comment on doit les enchaîner.",
+        },
+        {
+          b: "rem",
+          titre: "trois questions que le schéma laisse ouvertes",
+          t: [
+            "**Les unités.** Une donnée peut être un mot, une phrase, un paragraphe ; le schéma ne dit pas comment repérer chaque composante dans la matière langagière (propositions, phrases simples ou complexes, phrases périodiques).",
+            "**La linéarité.** Un texte réel ne suit pas l'ordre donnée-garant-conclusion : on peut conclure d'abord (ordre régressif), ou en dernier (ordre progressif).",
+            "**La complexité.** Plusieurs prémisses peuvent soutenir une conclusion, ou une prémisse être elle-même appuyée par un autre argument : voir la section suivante. Toulmin ne se plaçait pas sur ce terrain ; il dialoguait avec les logiciens de son temps, qu'il jugeait trop formels.",
+          ],
+        },
+        {
           b: "piege",
           titre: "quatre confusions fréquentes",
           t: [
@@ -216,6 +352,14 @@ export const structure: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "que fait « probablement » ?",
+          t: [
+            "Chez Toulmin, dire « S est probablement p » ou « je ferai probablement A », c'est **affirmer en s'entourant de précautions**, non annoncer qu'on est provisoirement disposé à affirmer que p. Le qualificateur est une valeur intermédiaire de langage : il couvre le locuteur contre les abus et les malentendus, et contre certaines conséquences de l'échec. Un énoncé de probabilité est une assertion nuancée, non un simple calcul ; et « il est probable que P », en usage courant, prend déjà parti pour P tout en tempérant l'engagement. Le « probable » du langage courant n'est pas celui des mathématiques : Panis rapproche le premier de la plus grande vérisimilitude, le second de la vérisimilitude (l'absence de réfutation) ou de la simple possibilité.",
+            "Une objection de Toulmin : « je ferai x » ou « je promets de faire x » nous engage sans réserve ; il faut dire « probablement » pour tenir compte des obstacles. Réponse de Panis : on n'emploie « probablement » que lorsqu'on a conscience d'obstacles précis, ou qu'on discerne mal ses intentions futures ; la locution ne renvoie pas à **tous** les obstacles possibles. D'ailleurs, quand on échoue à tenir la promesse la plus ferme pour des raisons extérieures, on est généralement excusé, comme si l'éventualité de circonstances malheureuses était implicitement admise.",
+          ],
+        },
+        {
           b: "def",
           titre: "arguments analytiques et substantiels",
           t: "Toulmin appelle **analytique** un argument dont le fondement du garant contient déjà l'information de la conclusion (le cas des syllogismes ou des calculs : la conclusion ne fait qu'expliciter ce que les données et le garant contiennent), et **substantiel** tout autre argument (on franchit un pas que les données ne contenaient pas : prévision, qualification juridique). Presque tous les arguments pratiques sont substantiels.",
@@ -223,7 +367,12 @@ export const structure: Chapitre = {
         {
           b: "def",
           titre: "champs d'argumentation",
-          t: "Toulmin soutient que la **forme** des arguments (donnée, garant, conclusion) est la même partout, mais que les **critères de qualité** dépendent du **champ** : on ne juge pas un argument de médecin, de juriste, de mathématicien ou de critique d'art avec la même règle. Il refuse donc l'idée d'un étalon unique de validité.",
+          t: "Toulmin soutient que la **forme** des arguments (donnée, garant, conclusion) est la même partout, mais que les **critères de qualité** dépendent du **champ** : on ne juge pas un argument de médecin, de juriste, de mathématicien ou de critique d'art avec la même règle. Il refuse donc l'idée d'un étalon unique de validité. Le vocabulaire : ce qui ne varie pas avec le champ est *field-invariant* (la forme de l'agencement), ce qui en dépend est *field-dependent* (les critères d'évaluation).",
+        },
+        {
+          b: "rem",
+          titre: "qu'est-ce qui fait un champ ?",
+          t: "Habermas objecte à Toulmin que les critères qui distinguent un champ d'un autre ne sont pas explicités : sont-ils sociologiques ou logiques ? Une division sociale (droit, médecine, politique) ne convient pas, car une même sphère mêle des énoncés descriptifs et des énoncés normatifs. Si les critères sont logiques, les champs se différencient par les **prétentions à la validité** (fait, norme, goût : voir « Construire un argument »). Panis en conclut que la prétention à la validité approfondit le champ d'argumentation, tout en laissant à Toulmin sa terminologie.",
         },
         {
           b: "rem",
@@ -233,12 +382,83 @@ export const structure: Chapitre = {
       ],
     },
     {
+      id: "deduction",
+      titre: "La déduction est-elle toute la logique ? Toulmin, Blanché, Panis",
+      blocs: [
+        {
+          b: "p",
+          t: "Le modèle de Toulmin est né d'une querelle : celle d'un philosophe qui trouve la logique formelle trop étroite pour dire comment on raisonne en droit, en science ou en médecine. Cette section rassemble les reproches de Toulmin, la réponse nuancée de S. Panis, et le contexte historique qui a fait de la déduction le modèle de tout raisonnement.",
+        },
+        {
+          b: "h",
+          t: "Ce que Toulmin reproche aux logiciens",
+        },
+        {
+          b: "liste",
+          items: [
+            "**Un titre refusé.** Les logiciens refusent le titre de conclusion « nécessaire » ou d'argument « valide » à des arguments que les praticiens des sciences acceptent. Ils ont élevé en normes universelles les critères **analytiques**, les plus rigoureux, au détriment de normes plus accessibles et mieux adaptées à chaque domaine (historiographie, biologie).",
+            "**Une superstition.** Croire que la vérité ou la validité d'un énoncé sont indépendantes des circonstances de son énonciation n'est vrai qu'en mathématiques pures. Le concept de connaissance n'est pas de cette nature.",
+            "**Deux questions confondues.** Quelles normes sont les plus strictes ? Lesquelles sont pertinentes pour tel champ ? Les logiciens ont privilégié la première : des discours non analytiques (histoire, biologie) paraissent alors défaillants à tort.",
+            "**Le cas des prédictions.** Un argument prédictif ne peut répondre aux critères analytiques sans cesser d'être prédictif : une prédiction n'est pas contenue dans ses données. Ce n'est pas un défaut, c'est sa fonction.",
+            "**Un idéal irréalisable.** On ne voit de défauts qu'en comparant à un idéal philosophique inatteignable. Il faut chercher à quelle valeur les arguments des scientifiques, des moralistes, des critiques d'art et des théologiens peuvent raisonnablement prétendre.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "une logique générale est-elle possible ?",
+          t: "Toulmin se demande si l'on peut exposer et critiquer les arguments de façon indépendante du champ, avec des catégories logiques aussi indépendantes du champ que leur **force**. Il distingue la force des arguments (indépendante du champ) et les critères d'évaluation (dépendants du champ). Panis soutient qu'un critère formel général, la préférence entre positions (voir « Justifier une thèse : de la preuve à la démonstration dialectique »), peut valoir dans tous les champs, tout en se déclinant selon la nature des problèmes.",
+        },
+        {
+          b: "h",
+          t: "Ce que répond Panis",
+        },
+        {
+          b: "rem",
+          titre: "une critique reconnue mais secondaire",
+          t: "Panis reconnaît la critique de Toulmin (seuls les syllogismes analytiques ont une validité assimilable à la validité formelle, donc la validité reste hors d'atteinte pour les arguments substantiels), mais la tient pour **secondaire** : sa propre question est de savoir si la déduction, **même dans son champ propre**, fonde de façon absolue. Son **argument d'inclusion** : respecter les principes de non-contradiction, d'identité et du tiers exclu n'oblige pas à tout déduire (les axiomes d'un système les respectent, mais ne se déduisent pas les uns des autres). La déduction suppose donc davantage que ces trois principes : critiquer la déduction ne remet pas ces principes en cause.",
+        },
+        {
+          b: "def",
+          titre: "logique au sens large (Blanché)",
+          t: "Pour Robert Blanché (*Raison et discours*, 1967), la vocation traditionnelle de la logique est de déterminer les **opérations légitimes de la pensée** : science du raisonnement au sens large (inférences, combinaisons d'inférences, tout raisonnement valide), et non de la seule déduction. C'est ce sens large que la section suivante appelle à rouvrir.",
+        },
+        {
+          b: "histoire",
+          titre: "comment la déduction est devenue le modèle de la démonstration",
+          t: [
+            "Depuis Aristote, la logique, comme théorie de la démonstration, s'est concentrée sur la déduction. Elle a imposé qu'une justification acceptable soit une chaîne de propositions reliées par des règles nécessaires, à partir de prémisses admises ; les *Éléments* d'Euclide en sont le modèle. Le poids de ce modèle est tel que « déduction » tend à se confondre avec « démonstration », puis avec « logique » et « raisonnement » tout court.",
+            "Blanché note que *more geometrico* (à la manière des géomètres) est devenu *more logico*. Descartes (l'ordre des raisons, du simple au composé, dans le *Discours de la méthode*), Arnauld et Nicole (*La Logique ou l'Art de penser*, 1662), Pascal (*De l'esprit géométrique*) puis, au XXᵉ siècle, Hilbert (1922) ont tenté d'étendre à toute la pensée le modèle déductif de la géométrie. Hobbes fait exception : sa raison est un calcul (additionner, soustraire), plus proche de l'arithmétique que de la géométrie. Pour Panis, cette extension est non seulement abusive, mais elle **surestime** la déduction : on a cru qu'elle pouvait départager des thèses, alors qu'elle organise et vérifie la cohérence.",
+            "La *Logique* de Port-Royal (quatre parties : concevoir, juger, raisonner, ordonner ou méthode, 1662, édition augmentée de 1664) est l'ouvrage classique qui présente la logique comme un **art de penser** ; Panis la prend pour modèle, sans prétendre la remplacer : la déduction reste indispensable. Voir « Port-Royal, Leibniz et Boole » (logique « Syllogistique ») et, pour la méthode des géomètres, « Raisonnements mathématiques » (logique des prédicats).",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "un code à deux valeurs suffit",
+          t: "La déduction n'exige qu'un **code à deux valeurs** exclusives et exhaustives (« soit l'une, soit l'autre ; si l'une, alors pas l'autre »). Vrai / faux n'en est qu'un usage paradigmatique, remplaçable par oui / non, 0 / 1 ou « meilleur que / non meilleur que » ; les règles restent les mêmes. Panis en conclut que déduction et démonstration dialectique n'ont pas forcément des codes différents. Précision : cela vaut pour la logique classique bivalente, pas pour les logiques multivaluées ni intuitionnistes (voir les logiques « Logiques multivaluées » et « Logique intuitionniste »).",
+        },
+        {
+          b: "rem",
+          titre: "le statut des règles qui s'ajoutent à la déduction",
+          t: "Les règles qu'on ajoute à la déduction sont-elles de vraies règles de démonstration, ou n'ont-elles qu'un rôle didactique et rhétorique ? Dérivent-elles de la déduction, ou reposent-elles sur d'autres prémisses, d'où le choix entre une pluralité de logiques indépendantes et une rationalité unique encore à découvrir ? Blanché distingue les nouvelles logiques « alternatives » (qui remplacent l'ancienne pour certains usages) et « englobantes » (dont l'ancienne n'est qu'un cas, comme la géométrie euclidienne par rapport à une géométrie générale). Toulmin oppose deux modèles de la forme logique : le modèle mathématique (une figure, comme un triangle) et le modèle juridique (un argument « en bonne et due forme », au sens d'une procédure).",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Toulmin reproche aux logiciens d'avoir fait des critères analytiques la norme universelle : les arguments prédictifs, par exemple, ne peuvent pas y répondre sans cesser d'être prédictifs.",
+            "Panis tient cette critique pour secondaire et demande si la déduction fonde de façon absolue, même dans son champ ; respecter la non-contradiction n'oblige pas à tout déduire.",
+            "Historiquement, la déduction est devenue le modèle de toute démonstration (more geometrico, puis more logico) ; Hobbes fait exception.",
+            "La déduction n'exige qu'un code à deux valeurs exclusives, pas forcément « vrai / faux ».",
+          ],
+        },
+      ],
+    },
+    {
       id: "complexes",
       titre: "Plusieurs raisons : les structures complexes",
       blocs: [
         {
           b: "p",
-          t: "Un argument réel est rarement un pas unique. Une donnée peut elle-même être la conclusion d'un autre argument (on applique alors le schéma de Toulmin récursivement), et plusieurs raisons peuvent se combiner. Les manuels (Beardsley 1950, Thomas 1973, puis Freeman) distinguent quatre structures de base.",
+          t: "Un argument réel est rarement un pas unique. Une donnée peut elle-même être la conclusion d'un autre argument (on applique alors le schéma de Toulmin récursivement), et plusieurs raisons peuvent se combiner. Les manuels (Beardsley 1950, Thomas 1973, puis Freeman) distinguent quatre structures de base. L'analyse des structures complexes (multiples, coordonnées, subordonnées) a été développée par Francisca Snoeck Henkemans (1997), pour reconstruire l'argumentation d'un locuteur dans la discussion critique de la pragma-dialectique.",
         },
         {
           b: "cartes",
@@ -287,6 +507,19 @@ export const structure: Chapitre = {
           t: "« Cet objet **paraît** rouge ; donc il est rouge. » Si j'apprends que l'objet est éclairé par une lumière rouge, je ne conclus pas qu'il n'est pas rouge : je perds seulement la raison de le croire, parce que son apparence ne prouve plus rien. C'est une **coupure** : elle n'établit pas la conclusion contraire. Une **réfutation** serait : « un témoin fiable m'assure qu'il est bleu ». Une **sape** : « je ne suis pas sûr qu'il paraisse rouge ; je l'ai mal vu ».",
         },
         {
+          b: "rem",
+          titre: "chez Pollock, seules les raisons prima facie s'attaquent",
+          t: "John Pollock distingue les raisons **concluantes** (un schéma d'inférence valide, qu'on ne conteste jamais) des raisons **prima facie** (qui valent tant qu'aucune raison contraire n'apparaît). Seules les secondes sont attaquables, de deux manières : on leur oppose une raison contraire (**réfutation** : conclusions contradictoires) ou l'on avance une raison qui supprime le lien entre elles et leur conclusion (**coupure**, *undercut*).",
+        },
+        {
+          b: "ex",
+          titre: "Titi : une attaque à sens unique",
+          t: [
+            "Argument B : « Titi est un oiseau et Titi n'est pas un pingouin ; donc Titi vole. » Argument A : « Titi porte un smoking et nage sous la glace ; donc Titi est un pingouin. »",
+            "La conclusion de A contredit la prémisse « Titi n'est pas un pingouin » de B : A attaque B (c'est une sape). Mais B n'attaque pas A : la conclusion « Titi vole » ne contredit rien dans A. L'attaque est **asymétrique**, à la différence d'une réfutation entre conclusions contradictoires.",
+          ],
+        },
+        {
           b: "thm",
           nom: "la symétrie des attaques",
           t: "Deux arguments dont les conclusions sont contradictoires se **réfutent mutuellement** : la réfutation est typiquement symétrique. La sape et la coupure sont, elles, asymétriques : celui qui attaque une prémisse ou un garant ne se trouve pas, de ce fait, attaqué par l'argument qu'il vise.",
@@ -313,7 +546,7 @@ export const structure: Chapitre = {
         {
           b: "rem",
           titre: "attention aux mots",
-          t: "Les termes varient d'un auteur à l'autre : l'*undercut* de Besnard et Hunter est ce qu'on nomme ici une **sape** (voir « L'argumentation déductive »), et certains opposent « réfutation » (conclusions contradictoires, symétrique) à « opposition » (la conclusion contredit une prémisse, asymétrique). Quand tu lis un auteur, vérifie toujours quel mot il met sur quelle attaque.",
+          t: "Les termes varient d'un auteur à l'autre : l'*undercut* de Besnard et Hunter est ce qu'on nomme ici une **sape** (voir « L'argumentation déductive »), et certains opposent « réfutation » (conclusions contradictoires, symétrique) à « opposition » (la conclusion contredit une prémisse, asymétrique). Quand tu lis un auteur, vérifie toujours quel mot il met sur quelle attaque. D'après la synthèse de Raddaoui, une même attaque porte plusieurs noms. Conclusions contradictoires (relation symétrique) : « désaccord » (Simari et Loui), *reductio ad absurdum attack* (Dung), « réfutation » (Amgoud et Cayrol), *rebuttal* (Pollock, Besnard et Hunter, ASPIC+). Attaque d'une prémisse ou d'un élément du support (relation asymétrique) : « contradiction » (Simari et Loui), *ground attack* (Dung), « attaque » (Amgoud et Cayrol), *undercut* (Besnard et Hunter), « sape » (ici). Lis toujours la définition formelle avant de te fier au mot.",
         },
       ],
     },
@@ -365,6 +598,11 @@ export const structure: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "les répertoires plus larges de la logique informelle",
+          t: "Certains manuels dressent une typologie plus large : autorité, analogie, sens commun, exemple, valeurs, argument historique, argument économique, argument scientifique. Elle se retrouve ainsi : autorité, analogie, exemple, précédent (l'argument historique), valeurs et coût-bénéfice (l'argument économique, voir les conséquences et le gaspillage) ont leur fiche, avec leurs questions critiques, dans « Les schémas d'argumentation, un par un » ; l'argument scientifique relève de l'opinion d'experts et de l'induction ; le « bon sens » est l'opinion commune, point de départ de la dialectique d'Aristote (les *endoxa*, voir « La dialectique d'Aristote : endoxe, problème, instruments »).",
+        },
+        {
           b: "ex",
           titre: "poser les questions critiques",
           t: [
@@ -413,6 +651,13 @@ export const structure: Chapitre = {
             { titre: "Chapitre « L'argumentation déductive »", t: "On rouvre la boîte : les arguments sont des supports minimaux et cohérents tirés d'une base de connaissances incohérente (Besnard et Hunter), puis des arguments structurés avec règles défaisables (ASPIC+)." },
             { titre: "Chapitre « Dialogue et dialectique »", t: "Argumenter comme jeu réglé : types de dialogues, dialectique aristotélicienne, logique dialogique de Lorenzen, sophismes comme violation des règles." },
             { titre: "Chapitres pratiques", t: "« Construire un argument » (plan, thèse, enthymème), « Évaluer un argument » (acceptabilité, pertinence, suffisance), « Réfuter et répondre aux objections » et « Les sophismes : les reconnaître, y répondre » appliquent ces notions à l'art d'argumenter." },
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "En français", t: "Breton et Gauthier, *Histoire des théories de l'argumentation* (2000) ; Plantin, *L'argumentation* (Seuil, puis PUF, une introduction) et *Essais sur l'argumentation* (1990) ; Amossy, *L'argumentation dans le discours* (2010), pour l'approche discursive ; Dufour, *Argumenter. Cours de logique informelle* (2008) ; Perelman et Olbrechts-Tyteca, *Traité de l'argumentation* (1958) ; Ducrot et Anscombre, *L'argumentation dans la langue* (1983). Normand Baillargeon, *Petit cours d'autodéfense intellectuelle* (2005), prolonge la tradition des *Réfutations sophistiques* en apprenant à repérer les sophismes et les manipulations du discours public." },
+            { titre: "En anglais", t: "Johnson, *Manifest Rationality* (2000) ; Govier, *A Practical Study of Argument* ; van Eemeren et Grootendorst (pragma-dialectique) ; Walton (schémas d'arguments)." },
           ],
         },
       ],
@@ -617,6 +862,112 @@ export const structure: Chapitre = {
       o("Du côté de la primauté du structural : il décrit un agencement d'énoncés.", "Donnée, garant, conclusion : c'est un produit textuel, même si Toulmin l'inspire du modèle juridique.", true),
       o("Du côté de la primauté du pragmatique : il définit l'argumentation par son but.", "Le modèle de Toulmin ne définit pas l'argumentation par un but de persuasion."),
       o("Du côté du modèle dialogal : il articule trois rôles.", "Les trois rôles (Proposant, Opposant, Tiers) sont dans le modèle de Plantin."),
+    ]),
+    qcm("s44", 1, ["trois-poles"], "Dans la triade orateur, argument, auditoire, qu'est-ce que l'**argument** ?", [
+      o("L'opinion que l'orateur défend, mise en forme pour convaincre, persuader ou délibérer.", "C'est le pôle central : ce qu'on soutient et la forme qu'on lui donne.", true),
+      o("L'ensemble des personnes qu'on veut gagner à l'opinion.", "C'est l'auditoire."),
+      o("La personne qui prend la parole pour défendre l'opinion.", "C'est l'orateur."),
+    ]),
+    vf("s45", 2, ["trois-poles"], "Un argument se juge indépendamment de tout auditoire : s'il est bon, il convainc tout le monde.", false, "Un argument se juge en fonction d'un auditoire : le même argument peut convaincre l'un et laisser l'autre froid, car ce qu'on accepte déjà diffère."),
+    qcm("s46", 2, ["trois-poles", "preuve-argument"], "Une candidate dit : « Engagez-moi : j'ai dirigé deux projets semblables. » Le recruteur répond : « Ces deux projets étaient bien plus petits. » Que fait-il ?", [
+      o("Il conteste une des raisons en la privant de sa force, sans nier la thèse en tant que telle.", "Il ne propose pas de conclusion rivale (« ne l'engagez pas ») : il ôte à l'expérience invoquée son poids.", true),
+      o("Il conteste la thèse en avançant une conclusion rivale.", "C'est ce que ferait « d'autres candidats ont autant d'expérience » : une autre conclusion s'oppose à la sienne."),
+      o("Il montre que la candidate a menti.", "Il n'en a pas besoin : priver les raisons de leur force suffit."),
+    ]),
+    qcm("s47", 2, ["preuve-argument"], "Quelle différence majeure sépare une preuve d'un argument ?", [
+      o("La preuve justifie sa conclusion ; l'argument la soutient seulement et peut être attaqué par d'autres.", "C'est la différence qui fait de l'argument un objet de discussion.", true),
+      o("La preuve est toujours orale, l'argument toujours écrit.", "Le support n'a rien à voir : les deux peuvent être oraux ou écrits."),
+      o("La preuve n'a pas de conclusion, l'argument si.", "Toute preuve a une conclusion : c'est ce qu'elle établit."),
+    ]),
+    qcm("s48", 3, ["preuve-argument"], "Parmi les sortes de preuve qui peuvent fonder un argument (déductive, inductive, analogique, abductive), laquelle garantit la vérité de la conclusion quand les prémisses sont vraies ?", [
+      o("La preuve déductive.", "Dans une déduction valide, la conclusion découle nécessairement des prémisses ; les trois autres sont présomptives.", true),
+      o("La preuve inductive.", "Elle généralise à partir de cas : elle rend la conclusion probable, sans la garantir."),
+      o("La preuve abductive.", "Elle choisit la meilleure explication d'un fait, ce qui reste présomptif."),
+    ]),
+    vf("s49", 3, ["preuve-argument"], "Une suite de discours qui ne répondent pas à une même question est déjà une argumentation, même sans contradiction entre eux.", false, "Sans question commune, il n'y a qu'une juxtaposition de discours. C'est la mise en contradiction des discours sur une même question qui fait naître la question argumentative."),
+    qcm("s50", 2, ["contre-discours"], "« On me dira que c'est trop cher. Je réponds que… » relève du registre :", [
+      o("dialogique : un orateur seul met en scène le contre-discours (discours monogéré).", "Une seule voix gère à la fois le discours et son contre-discours imaginé.", true),
+      o("dialogal : plusieurs locuteurs réels s'opposent (discours polygéré).", "Ici, personne d'autre n'a parlé : l'objection est imaginée par l'orateur."),
+      o("aucun des deux : il n'y a pas de contre-discours.", "L'objection anticipée est précisément un contre-discours."),
+    ]),
+    vf("s51", 3, ["contre-discours"], "Le registre dialogal est dit « polygéré » parce que le discours et le contre-discours sont tenus par des locuteurs différents.", true, "Le contre-discours est réellement tenu par quelqu'un d'autre : plusieurs voix gèrent la confrontation. Quand une seule voix gère les deux, le registre est dit dialogique, ou monogéré."),
+    qcm("s52", 2, ["cellule"], "Quels sont les trois termes de la cellule argumentative ?", [
+      o("Une donnée, une loi de passage (garant) et une conclusion.", "C'est le noyau que Plantin, Dufour et Adam retiennent de Toulmin.", true),
+      o("Une donnée, un fondement et une réfutation.", "Fondement et réfutation sont des enrichissements facultatifs, non le noyau."),
+      o("Une thèse, une antithèse et une synthèse.", "C'est le plan de la dissertation, non la cellule argumentative."),
+    ]),
+    qcm("s53", 3, ["cellule"], "Un texte énonce d'abord sa conclusion, puis ses raisons. Quel ordre suit-il, selon la séquence argumentative d'Adam ?", [
+      o("L'ordre régressif.", "Le régressif commence par la conclusion et remonte aux raisons ; le progressif va des raisons à la conclusion.", true),
+      o("L'ordre progressif.", "Progressif : raisons d'abord, conclusion à la fin."),
+      o("L'ordre nestorien.", "Le nestorien classe les raisons selon leur force (fort, faible, fort), il ne dit rien de la place de la conclusion."),
+    ]),
+    qcm("s54", 3, ["conceptions"], "Quelles conceptions de l'argumentation sont dites « larges » ?", [
+      o("Celles de Ducrot (tout énoncé est orienté), d'Amossy et de Grize (toute parole vise un effet).", "Elles étendent l'argumentation à l'ensemble du discours.", true),
+      o("Celles de Plantin (trois rôles : Proposant, Opposant, Tiers).", "Plantin défend une conception restreinte : il faut une situation de confrontation."),
+      o("Celle de Toulmin (donnée, garant, conclusion).", "Toulmin et Adam sont restreints : il faut un agencement précis."),
+    ]),
+    vf("s55", 3, ["conceptions"], "Une définition très large de l'argumentation est sans risque : plus elle couvre de discours, mieux elle sert l'analyse.", false, "Une définition trop large rend le concept inutilisable, puisque plus rien ne s'oppose à l'argumentation ; une définition trop étroite exclut au contraire des pratiques argumentatives réelles."),
+    qcm("s56", 4, ["conceptions"], "Qu'est-ce qu'une définition « téléologique » de l'argumentation ?", [
+      o("Une définition par une visée (produire un effet sur autrui), qui laisse libres les moyens.", "C'est le cas des définitions rhétoriques : le but définit, l'agencement n'est pas imposé.", true),
+      o("Une définition par une structure textuelle fixe, comme donnée-garant-conclusion.", "C'est le critère structural."),
+      o("Une définition par les règles de la discussion critique.", "C'est l'approche normative de la pragma-dialectique, non la définition téléologique."),
+    ]),
+    qcm("s57", 4, ["conceptions"], "En quoi la position de Plantin diffère-t-elle de celle de la pragma-dialectique ?", [
+      o("Elle est descriptive : elle décrit comment les locuteurs gèrent la confrontation, sans règles pour juger si le désaccord est bien conduit.", "La pragma-dialectique, elle, formule des règles pour décider si un désaccord est conduit de façon raisonnable : elle est normative.", true),
+      o("Elle est normative : elle donne des règles de raisonnabilité.", "C'est la position de la pragma-dialectique."),
+      o("Elle définit l'argumentation par la seule persuasion.", "Chez Plantin, l'argumentation n'a pas de finalité externe : elle est la confrontation réglée de deux discours."),
+    ]),
+    qcm("s58", 3, ["definitions"], "D'après la règle de méthode de Doury, que faut-il faire avant d'analyser un discours argumentatif ?", [
+      o("Annoncer la conception de l'argumentation retenue.", "Sinon on compare des objets qui n'ont de commun que le nom.", true),
+      o("Choisir la définition la plus large.", "Aucune règle n'impose la plus large, et une définition trop large est inutilisable."),
+      o("Éviter toute définition, pour rester neutre.", "Ne pas définir laisse l'analyse sans objet précis."),
+    ]),
+    qcm("s59", 4, ["definitions"], "Pour Marc Angenot, quels buts de l'argumentation sont logiquement antérieurs à l'espoir de persuader ?", [
+      o("Se justifier et se situer par rapport au point de vue d'autrui.", "Même quand deux camps irréconciliables savent ne pouvoir se persuader, ils continuent de plaider : la persuasion ne définit donc pas l'argumentation.", true),
+      o("Gagner un procès et obtenir un vote.", "Ce sont des effets recherchés après l'espoir de persuader, non antérieurs."),
+      o("Démontrer un théorème et prouver une identité.", "La démonstration relève d'un autre registre (sans auditoire ni contre-discours)."),
+    ]),
+    qcm("s60", 4, ["definitions"], "Dans la lecture d'Aristote par Wolff, quel effet est propre à la dialectique ?", [
+      o("Convaincre : obtenir l'assentiment d'un partenaire par ses propres concessions.", "La conviction est affaire de dialectique ; persuader relève de la rhétorique, démontrer de la science.", true),
+      o("Persuader : agir sur un auditoire qui décide.", "Dans ce partage, c'est l'effet de la rhétorique."),
+      o("Démontrer : établir par axiomes et règles.", "C'est l'effet de la science."),
+    ]),
+    qcm("s61", 2, ["qualificateur"], "Chez Toulmin, dire « il est probable que P » revient à :", [
+      o("affirmer P en tempérant l'engagement, par précaution de langage.", "Le qualificateur couvre le locuteur contre les abus, les malentendus et les conséquences d'un échec ; c'est une assertion nuancée.", true),
+      o("annoncer qu'on est seulement provisoirement disposé à affirmer P, sans prendre parti.", "Dire « probablement » prend déjà parti pour P ; ce n'est pas la même chose que suspendre son jugement."),
+      o("calculer une fréquence statistique de P.", "Un énoncé de probabilité du langage courant n'est pas un simple calcul."),
+    ]),
+    vf("s62", 4, ["qualificateur"], "Selon Panis, le « probablement » d'une promesse renvoie à tous les obstacles possibles.", false, "On n'emploie « probablement » que lorsqu'on a conscience d'obstacles précis ou qu'on discerne mal ses intentions futures ; la locution ne vise pas tous les obstacles imaginables. D'ailleurs, on excuse généralement qui échoue à tenir sa promesse pour des raisons extérieures."),
+    qcm("s63", 3, ["critique-deduction"], "Pourquoi un argument prédictif ne peut-il pas, selon Toulmin, être analytique ?", [
+      o("Parce que sa conclusion n'est pas contenue dans ses données : c'est justement sa fonction d'étendre le savoir.", "Un argument analytique ne fait qu'expliciter ce que les données contiennent ; une prédiction va au-delà.", true),
+      o("Parce qu'il est toujours faux.", "Un argument prédictif peut être excellent."),
+      o("Parce qu'il n'a pas de conclusion.", "Il en a une : ce qui est prédit."),
+    ]),
+    qcm("s64", 4, ["critique-deduction"], "Que montre l'argument d'inclusion de Panis ?", [
+      o("Respecter la non-contradiction, l'identité et le tiers exclu n'oblige pas à tout déduire : les axiomes les respectent sans se déduire les uns des autres.", "La déduction suppose donc davantage que ces trois principes ; la critiquer ne les remet pas en cause.", true),
+      o("Les principes logiques sont faux.", "L'argument ne remet pas ces principes en cause."),
+      o("Tout énoncé vrai se déduit des axiomes.", "C'est l'inverse de ce que montre l'argument : les axiomes sont indéductibles entre eux."),
+    ]),
+    vf("s65", 4, ["critique-deduction"], "Comme Descartes et Pascal, Hobbes prend la géométrie d'Euclide pour modèle de la raison.", false, "Hobbes fait exception : sa raison est un calcul (addition, soustraction), sur le modèle de l'arithmétique plutôt que de la géométrie."),
+    qcm("s66", 5, ["critique-deduction"], "Panis note qu'on peut lire les règles de déduction avec « meilleur / non meilleur » à la place de « vrai / faux ». À quelles logiques cette remarque s'applique-t-elle ?", [
+      o("À la logique classique bivalente : deux valeurs exclusives et exhaustives suffisent.", "Les règles restent les mêmes dès que le code est à deux valeurs mutuellement exclusives et exhaustives.", true),
+      o("À toutes les logiques, y compris multivaluées.", "Avec plus de deux valeurs, le code n'est plus un couple exclusif et exhaustif."),
+      o("À la seule logique intuitionniste.", "La logique intuitionniste ne retient pas toutes les règles classiques (tiers exclu) ; elle n'est pas le cadre de la remarque."),
+    ]),
+    qcm("s67", 3, ["pollock"], "Chez Pollock, quelles raisons peut-on attaquer ?", [
+      o("Les raisons prima facie.", "Elles valent tant qu'aucune raison contraire n'apparaît : on peut leur opposer une raison contraire (réfutation) ou couper leur lien à la conclusion (undercut).", true),
+      o("Les raisons concluantes.", "Un schéma d'inférence valide n'est jamais contesté."),
+      o("Toutes, sans distinction.", "Seules les raisons prima facie sont attaquables."),
+    ]),
+    qcm("s68", 4, ["pollock", "undermine"], "B : « Titi est un oiseau et n'est pas un pingouin ; donc Titi vole. » A : « Titi porte un smoking et nage sous la glace ; donc Titi est un pingouin. » Quelle relation entre A et B ?", [
+      o("A attaque B (sape), mais B n'attaque pas A : l'attaque est asymétrique.", "La conclusion de A contredit une prémisse de B ; la conclusion de B (« Titi vole ») ne contredit rien dans A.", true),
+      o("A et B se réfutent mutuellement.", "Les conclusions (« pingouin », « vole ») ne sont pas contradictoires entre elles : ce n'est pas une réfutation symétrique."),
+      o("B attaque A, mais A n'attaque pas B.", "C'est l'inverse : c'est A qui s'en prend à une prémisse de B."),
+    ]),
+    qcm("s69", 4, ["pollock", "undermine"], "Dans la synthèse de Raddaoui, que désigne *undercut* chez Besnard et Hunter ?", [
+      o("L'attaque d'une prémisse ou d'un élément du support : ce que ce chapitre appelle une sape.", "Les auteurs ne s'accordent pas sur les mots : il faut lire la définition formelle avant de se fier au terme.", true),
+      o("L'attaque entre conclusions contradictoires : une réfutation.", "Cette attaque symétrique est nommée *rebuttal*."),
+      o("L'attaque du garant seul.", "Chez Besnard et Hunter, *undercut* vise un élément du support, ce qui diffère de la coupure de ce chapitre."),
     ]),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

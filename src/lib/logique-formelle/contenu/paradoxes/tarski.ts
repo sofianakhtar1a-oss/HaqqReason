@@ -15,6 +15,7 @@ export const tarski: Chapitre = {
     { id: "cloture", nom: "Clôture sémantique et langues naturelles" },
     { id: "menteur-niveaux", nom: "Le Menteur et le Menteur renforcé dans la hiérarchie" },
     { id: "critiques", nom: "Critiques et usages : Kripke, contexte, déflationnisme, Davidson" },
+    { id: "troisieme-valeur", nom: "La hiérarchie n'introduit pas de troisième valeur" },
     {
       "id": "signes-verite",
       "nom": "Les signes de la vérité : ⌜φ⌝, V, T, λ et le biconditionnel de la phrase-T"
@@ -187,6 +188,11 @@ export const tarski: Chapitre = {
         {
           b: "p",
           t: "Même traitement pour le Menteur renforcé et le cycle de Jourdain : toute phrase du cycle devrait porter sur la vérité de l'autre, donc être d'un niveau strictement supérieur ; deux phrases ne peuvent pas être chacune d'un niveau supérieur à l'autre. Le cycle n'est pas une paire de phrases bien formées.",
+        },
+        {
+          b: "rem",
+          titre: "pas de troisième valeur",
+          t: "La hiérarchie évite le Menteur en interdisant à un langage de contenir son propre prédicat de vérité : un métalangage prend un langage-objet pour objet, et une proposition qui mêle les niveaux est dite « incorrecte » ou « paradoxale ». Une lecture critique (celle de Panis, d'après Engel, *La norme du vrai*) lui reproche d'introduire ainsi une troisième valeur, « incorrect », incompatible avec la bivalence de la déduction. C'est inexact chez Tarski : la phrase qui mêle les niveaux n'est pas une phrase du langage-objet ; elle n'y existe pas, elle n'a donc ni la valeur vrai, ni la valeur faux, ni une troisième. Les logiques à trois valeurs (Kleene), à lacunes (Kripke) ou paraconsistantes (Priest) sont d'autres traitements, qui gardent la phrase dans le langage : voir le chapitre « Kripke et la vérité partielle » et les logiques « Logiques à plusieurs valeurs » et « Logiques paraconsistantes ».",
         },
         {
           b: "piege",
@@ -442,6 +448,22 @@ export const tarski: Chapitre = {
       "affirmation": "V(φ) et V(⌜φ⌝) sont deux écritures équivalentes de « φ est vraie » : on peut omettre les coins.",
       "juste": false,
       "pourquoi": "V est un prédicat qui s'applique à des objets (les noms de phrases). V(φ) appliquerait V à la phrase elle-même, comme si elle était un objet : c'est la confusion entre usage et mention. Les coins forment le nom."
+    },
+    {
+      id: "k29", niveau: 3, notions: ["troisieme-valeur"], type: "vraifaux",
+      affirmation: "Dans la hiérarchie de Tarski, une phrase qui mêle les niveaux reçoit une troisième valeur de vérité, « incorrecte ».",
+      juste: false,
+      pourquoi: "Faux : elle n'est pas une phrase du langage-objet, donc elle n'y a aucune valeur, même une troisième. La hiérarchie reste bivalente à chaque niveau ; ce sont d'autres théories (Kleene, Kripke, Priest) qui gardent la phrase et changent les valeurs.",
+    },
+    {
+      id: "k30", niveau: 3, notions: ["troisieme-valeur"], type: "qcm",
+      question: "Laquelle de ces approches garde le Menteur dans le langage en lui donnant un statut particulier, au lieu de l'exclure comme phrase mal formée ?",
+      options: [
+        { t: "Les trous de vérité de Kripke : le Menteur n'est ni vrai ni faux.", juste: true, pourquoi: "La phrase appartient au langage ; c'est la sémantique qui est partielle." },
+        { t: "La hiérarchie de Tarski.", pourquoi: "Elle exclut la phrase du langage-objet : elle n'y existe pas." },
+        { t: "Aucune : toutes excluent le Menteur.", pourquoi: "Kripke, Priest et d'autres le gardent." },
+        { t: "La convention T prise seule.", pourquoi: "Elle fixe un critère d'adéquation, non un traitement du Menteur." },
+      ],
     },
     {
       id: "k21", niveau: 4, notions: ["indefinissable", "hierarchie"], type: "qcm",

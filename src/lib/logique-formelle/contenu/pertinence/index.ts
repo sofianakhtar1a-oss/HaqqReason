@@ -1,6 +1,7 @@
 import type { Chapitre } from "../types";
 import { paradoxes } from "./paradoxes";
 import { partage } from "./partage";
+import { ressources } from "./ressources";
 import { semantique } from "./semantique";
 import { syllogismeDisjonctif } from "./syllogisme-disjonctif";
 import { systemeR } from "./systeme-r";
@@ -12,4 +13,5 @@ export const CHAPITRES: Chapitre[] = [
   systemeR,
   semantique,
   syllogismeDisjonctif,
+  ressources,
 ];

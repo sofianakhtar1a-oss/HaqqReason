@@ -92,7 +92,7 @@ export const tradition: Chapitre = {
           titre: "nafs al-amr",
           t: [
             "Le **nafs al-amr** est la chose telle qu'elle est **en elle-même**, indépendamment de ce que quelqu'un considère, suppose ou pense à son sujet. Exister en nafs al-amr, c'est exister en soi, sans dépendre de la considération ou de l'hypothèse (farḍ) de qui que ce soit.",
-            "Il est **plus large** que l'existence extérieure (khārij) et que l'existence mentale (dhihn) : il les comprend toutes deux, et plus encore (les impossibilités, les vérités mathématiques) ; n'y entre pas, en revanche, ce qui n'est que supposé. Une relation « réelle » (nisba wāqiʿiyya) est donc une relation qu'on peut dire vraie ou fausse sans dépendre de la pensée de quiconque, autrement dit une relation que la tentative de la décrire ne produit pas. Pour le *nafs al-amr* chez Jurjānī, voir le chapitre « Paradoxes de la connaissance » de la logique « Paradoxes et vérité ».",
+            "Il est **plus large** que l'existence extérieure (khārij) : tout ce qui est au-dehors y est, et plus encore (les vérités mathématiques, les vérités sur l'impossible). Avec l'existence mentale (dhihn), il n'a qu'une partie en commun (ʿumūm wa-khuṣūṣ min wajh) : une pensée vraie lui correspond, mais une pensée fausse ou une simple supposition, qui existent bien dans l'esprit, n'y entrent pas ; et il contient des vérités que nul esprit ne pense. Une relation « réelle » (nisba wāqiʿiyya) est donc une relation qu'on peut dire vraie ou fausse sans dépendre de la pensée de quiconque, autrement dit une relation que la tentative de la décrire ne produit pas. Pour le *nafs al-amr* chez Jurjānī, voir le chapitre « Paradoxes de la connaissance » de la logique « Paradoxes et vérité ».",
           ],
         },
         {
@@ -100,7 +100,7 @@ export const tradition: Chapitre = {
           items: [
             { titre: "L'existence extérieure (khārij)", t: "Ce qui existe dans le monde, hors de l'esprit : cette table, ce cheval. C'est le cas le plus simple de réel." },
             { titre: "L'existence mentale (dhihn)", t: "Ce qui existe comme concept dans l'esprit : le concept de « nombre pair »." },
-            { titre: "Le nafs al-amr", t: "Ce qui est ainsi en soi. Il contient l'extérieur, le mental, et ce que l'esprit ne produit pas : les vérités mathématiques et les impossibilités ; il exclut ce qui n'est que supposé." },
+            { titre: "Le nafs al-amr", t: "Ce qui est ainsi en soi. Il contient tout l'extérieur et ce que l'esprit ne produit pas (les vérités mathématiques, les vérités sur l'impossible) ; du mental, il ne contient que ce qui est vrai : il exclut le faux et ce qui n'est que supposé." },
           ],
         },
         {
@@ -144,7 +144,7 @@ export const tradition: Chapitre = {
         {
           b: "retenir",
           t: [
-            "Nafs al-amr : la chose telle qu'elle est en soi, indépendante de la considération ; plus large que l'extérieur et que le mental.",
+            "Nafs al-amr : la chose telle qu'elle est en soi, indépendante de la considération ; plus large que l'extérieur ; avec le mental, il n'a qu'une partie en commun.",
             "Wāqiʿ et nafs al-amr : deux noms du même réel pour les logiciens ; ne pas traduire par « actuel ».",
             "Les propositions sur l'impossible et sur les mathématiques sont vraies en nafs al-amr sans sujet extérieur existant.",
             "Une relation réelle est une relation que la description ne produit pas ; « Untel pense » est réelle en ce sens.",
@@ -697,7 +697,7 @@ export const tradition: Chapitre = {
       type: "qcm",
       question: "Pourquoi le nafs al-amr n'est-il pas la somme de ce qui existe ?",
       options: [
-        { t: "Parce qu'il comprend aussi les impossibilités et les mathématiques, qu'aucune chose existante ne constitue.", juste: true, pourquoi: "Il contient l'extérieur, le mental et ce que l'esprit ne produit pas." },
+        { t: "Parce qu'il comprend aussi des vérités sur l'impossible et des vérités mathématiques, qu'aucune chose existante ne constitue.", juste: true, pourquoi: "Il contient tout l'extérieur, le vrai du mental, et des vérités que l'esprit ne produit pas." },
         { t: "Parce qu'il est plus petit que l'existant.", pourquoi: "Il est plus large que l'existence extérieure." },
         { t: "Parce qu'il est une opinion.", pourquoi: "Il est indépendant de la considération." },
         { t: "Parce qu'il n'existe pas.", pourquoi: "Il est ce qui est ainsi en soi." },

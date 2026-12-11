@@ -13,6 +13,8 @@ export const debat: Chapitre = {
     { id: "shapiro", nom: "Shapiro : la défense du second ordre" },
     { id: "skolem", nom: "Skolem, le relativisme et l'indétermination de « toutes les parties »" },
     { id: "logicisme", nom: "Logicisme et néologicisme" },
+    { id: "frege-programme", nom: "Frege : le programme logiciste et son exigence d'absence de lacunes" },
+    { id: "sortes", nom: "Le second ordre, petite théorie des ensembles à deux niveaux" },
   ],
   sections: [
     {
@@ -67,6 +69,14 @@ export const debat: Chapitre = {
           b: "rem",
           titre: "le point faible apparent de cette argumentation",
           t: "Les critères de Quine sont des **propriétés métathéoriques**. On peut demander pourquoi la complétude serait une condition *nécessaire* pour être logique : c'est un choix, qui revient à définir la logique par ce que les théorèmes de Gödel et Lindström permettent. Les défenseurs du second ordre répondent que ces critères tournent en rond.",
+        },
+        {
+          b: "rem",
+          titre: "une petite théorie des ensembles, à deux niveaux seulement",
+          t: [
+            "La comparaison de Quine se précise ainsi. Une théorie du second ordre ressemble à une petite théorie des ensembles : on y a des objets de base (les individus), des ensembles d'objets, des ensembles de couples d'objets, etc. Elle diffère pourtant de Zermelo-Fraenkel sur deux points. D'abord, les objets n'y sont pas tous de même nature : on distingue des **sortes** (individus, ensembles d'individus, relations binaires…), comme dans la logique à plusieurs sortes du chapitre « Ni complétude, ni compacité ». Ensuite, ces ensembles ne peuvent pas être éléments d'ensembles de même niveau : on n'écrit pas *X(Y)* avec deux variables de prédicats.",
+            "Il n'y a donc pas d'« ensemble des ensembles qui ne s'appartiennent pas à eux-mêmes », et le paradoxe de Russell ne se formule pas (chapitre « Types et ordre supérieur »). Le schéma de compréhension y est d'une forme très simple (chapitre « Le langage du second ordre ») : toute propriété des objets, exprimable dans le langage, définit un ensemble. C'est une théorie des ensembles *faible*, ce qui nuance l'argument de pureté sans le réfuter : l'emprunt à la théorie des ensembles porte surtout sur la sémantique pleine (« toutes les parties »).",
+          ],
         },
       ],
     },
@@ -181,6 +191,24 @@ export const debat: Chapitre = {
       titre: "Un enjeu historique : le logicisme",
       blocs: [
         {
+          b: "histoire",
+          titre: "Frege : de l'*Idéographie* aux *Lois fondamentales* (1879-1903)",
+          t: "Gottlob Frege (1848-1925) veut voir jusqu'où l'arithmétique va par la seule déduction. Il publie l'*Idéographie* (*Begriffsschrift*, 1879), qui invente un langage formel et la quantification, puis les *Fondements de l'arithmétique* (*Grundlagen*, 1884) et les *Lois fondamentales de l'arithmétique* (*Grundgesetze*, 1893 et 1903). Il réduit d'abord le concept de succession dans une suite à la conséquence logique (voir « l'ancêtre de Frege » au chapitre « Ce qu'on peut exprimer »), pour progresser ensuite vers le nombre. Il exige que la chaîne des déductions n'ait aucune lacune, afin que rien d'intuitif ne s'introduise inaperçu : c'est cette exigence qui explique l'invention d'un langage formel. Le programme échoue en partie quand Russell lui écrit, en 1902, que la loi fondamentale V est contradictoire.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "On peut classer les vérités selon la preuve la plus parfaite qu'on peut en donner : elle se tire de la seule logique pure, ou elle fait appel à des faits d'expérience.",
+            "Ce classement ne dépend pas de la manière dont chacun a découvert la vérité (une vérité de la première sorte peut n'être atteinte par l'esprit humain qu'avec une activité sensorielle).",
+            "Donc la question « les jugements arithmétiques relèvent-ils de la logique pure ? » a un sens précis : c'est le programme logiciste.",
+          ],
+        },
+        {
+          b: "p",
+          t: "C'est l'argument de la préface de l'*Idéographie* (1879) : la distinction porte sur la méthode de démonstration, non sur la genèse psychologique.",
+        },
+        {
           b: "p",
           t: "Si l'arithmétique se déduit de la logique, alors elle *est* de la logique : c'est la thèse **logiciste** de Frege, puis de Russell. Que le second ordre soit logique ou non conditionne donc ce qu'on pense de cette thèse : avec le premier ordre seul, les entiers ne sont pas caractérisés ; avec le second ordre, ils le sont.",
         },
@@ -275,6 +303,27 @@ export const debat: Chapitre = {
       explication: "Oui : la partie {1, 2} convient, car 1 n'admire que 2 et 2 n'admire que 1.",
     },
     {
+      id: "d5a",
+      niveau: 2,
+      notions: ["frege-programme"],
+      type: "vraifaux",
+      affirmation: "Pour Frege (préface de l'*Idéographie*), une vérité relève de la logique pure si l'esprit humain y accède sans aucune activité sensorielle.",
+      juste: false,
+      pourquoi: "Frege classe les vérités d'après la preuve la plus parfaite qu'on peut en donner (logique pure ou appel à l'expérience), non d'après la genèse psychologique de leur découverte : une vérité peut relever de la logique pure sans que l'esprit y accède sans activité sensorielle.",
+    },
+    {
+      id: "d5b",
+      niveau: 2,
+      notions: ["frege-programme"],
+      type: "qcm",
+      question: "Pourquoi Frege invente-t-il un langage formel ?",
+      options: [
+        { t: "Pour exiger qu'aucune lacune ne subsiste dans la chaîne des déductions, afin que rien d'intuitif ne s'introduise inaperçu.", juste: true, pourquoi: "C'est l'exigence d'absence de lacunes qui motive l'*Idéographie*." },
+        { t: "Pour abréger les démonstrations en les rendant plus courtes.", pourquoi: "Le langage formel rend les preuves explicites, non plus brèves." },
+        { t: "Pour échapper au paradoxe de Russell, découvert en 1879.", pourquoi: "Le paradoxe date de 1902 : il vise la loi V des *Lois fondamentales*, non l'*Idéographie*." },
+      ],
+    },
+    {
       id: "d7",
       niveau: 3,
       notions: ["geach-kaplan"],
@@ -332,6 +381,27 @@ export const debat: Chapitre = {
       affirmation: "Shapiro soutient que l'absence de système de preuve complet est un défaut qui doit faire rejeter le second ordre plein.",
       juste: false,
       pourquoi: "Il soutient le contraire : la conséquence logique est une notion sémantique, et les systèmes de preuve n'en sont que des approximations. L'incomplétude n'est pas, pour lui, une raison de rejeter la sémantique pleine.",
+    },
+    {
+      id: "d9a",
+      niveau: 3,
+      notions: ["sortes", "quine"],
+      type: "vraifaux",
+      affirmation: "Dans le second ordre usuel, on peut écrire *X(Y)* pour dire qu'un ensemble $Y$ appartient à un ensemble $X$ de même niveau, et reformuler ainsi le paradoxe de Russell.",
+      juste: false,
+      pourquoi: "Les arguments d'une variable de prédicat sont des termes, jamais d'autres variables de prédicats : les ensembles ne sont pas éléments d'ensembles de même niveau. Le paradoxe de Russell ne se formule donc pas.",
+    },
+    {
+      id: "d9b",
+      niveau: 3,
+      notions: ["sortes"],
+      type: "qcm",
+      question: "En quoi une théorie du second ordre diffère-t-elle de Zermelo-Fraenkel ?",
+      options: [
+        { t: "Elle distingue des sortes d'objets (individus, ensembles d'individus, relations) et n'admet pas d'ensembles éléments d'ensembles de même niveau.", juste: true, pourquoi: "Ce sont les deux différences : plusieurs sortes, et deux niveaux seulement." },
+        { t: "Elle n'a aucun axiome d'existence d'ensembles.", pourquoi: "Elle a le schéma de compréhension, qui affirme l'existence d'un ensemble pour chaque propriété exprimable." },
+        { t: "Tous ses objets sont des ensembles, comme dans Zermelo-Fraenkel.", pourquoi: "C'est faux : les individus n'y sont pas des ensembles." },
+      ],
     },
     {
       id: "d13",

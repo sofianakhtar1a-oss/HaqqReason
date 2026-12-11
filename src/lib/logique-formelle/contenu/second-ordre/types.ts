@@ -13,6 +13,8 @@ export const types: Chapitre = {
     { id: "ordre-sup", nom: "La logique d'ordre supérieur" },
     { id: "curry-howard", nom: "Types et preuves : un aperçu de Curry-Howard" },
     { id: "fleche-types", nom: "La flèche des types contre la flèche de l'implication" },
+    { id: "principia", nom: "Les Principia Mathematica : une œuvre et ses axiomes" },
+    { id: "axiome-infini", nom: "L'axiome de l'infini et son statut" },
   ],
   sections: [
     {
@@ -69,6 +71,14 @@ export const types: Chapitre = {
       titre: "La théorie des types ramifiée",
       blocs: [
         {
+          b: "histoire",
+          titre: "Russell et Whitehead : les *Principles* (1903), les *Principia* (1910-1913)",
+          t: [
+            "Dans *The Principles of Mathematics* (1903), Russell expose le logicisme : les mathématiques pures se ramènent à la logique. Il y découvre aussi la contradiction qui porte son nom. Pour la surmonter, il écrit avec Alfred North Whitehead les *Principia Mathematica* (trois volumes, 1910, 1912 et 1913), un **système formel** muni d'une théorie des types.",
+            "L'œuvre est plusieurs choses à la fois : (i) un symbolisme, dont viennent les signes *⊃* et *≡* pour le conditionnel et le biconditionnel (voir le chapitre « Les connecteurs, un par un » de la logique propositionnelle) ; (ii) une théorie des types ramifiée ; (iii) des axiomes d'infini, de réductibilité et de choix (l'axiome « multiplicatif ») ; (iv) la dérivation de l'arithmétique des nombres cardinaux, dont la preuve de $1 + 1 = 2$ n'arrive que très tard (volume I, proposition *54.43) ; (v) un modèle de rigueur. C'est aussi un état des connaissances mathématiques de l'époque, une ontologie et une philosophie des mathématiques : la théorie des descriptions et la solution à la contradiction n'ont jamais été tout à fait le même geste.",
+          ],
+        },
+        {
           b: "p",
           t: "Russell cherche une solution *par la logique elle-même* : au lieu de restreindre la compréhension ensemble par ensemble, comme Zermelo, il hiérarchise les objets en **types**. Il l'expose dans son article de 1908 puis dans les *Principia Mathematica* de Whitehead et Russell (trois volumes, 1910, 1912 et 1913).",
         },
@@ -102,6 +112,21 @@ export const types: Chapitre = {
         {
           b: "p",
           t: "La conséquence est lourde : l'axiome de la borne supérieure pour les réels, par exemple, s'écrit en quantifiant sur toutes les parties de réels, y compris celle qu'on définit, donc il est imprédicatif et interdit. Pour sauver l'analyse, Russell ajoute un **axiome de réductibilité** : toute propriété d'un ordre quelconque est coextensive à une propriété d'ordre minimal. Cet axiome est très contesté. Ramsey le juge arbitraire ; Wittgenstein (*Tractatus*, 6.1232-6.1233) conteste qu'il soit une vérité logique ; Weyl et plus tard Feferman bâtissent une analyse **prédicative** sans cet axiome. Les *Principia* ajoutent aussi un axiome d'infini pour obtenir assez d'individus.",
+        },
+        {
+          b: "def",
+          titre: "axiome de l'infini (Principia)",
+          t: "Pour tout entier naturel $n$, il existe au moins une classe de $n$ individus : le domaine des individus est infini. Sans cet axiome, rien n'assure qu'il y ait plus d'un nombre fini d'objets, donc que les entiers soient deux à deux distincts et que tout nombre ait un successeur.",
+        },
+        {
+          b: "piege",
+          titre: "ne pas confondre avec l'axiome de l'infini de Zermelo-Fraenkel",
+          t: "L'axiome de Russell porte sur les **individus** : il en existe une infinité. L'axiome de l'infini de ZF affirme l'existence d'un ensemble inductif (chapitre « Rappels de théorie des ensembles »). Ce sont deux énoncés différents, dans deux cadres différents.",
+        },
+        {
+          b: "rem",
+          titre: "logique ou non ? le statut des axiomes d'infini et de réductibilité",
+          t: "Ce n'est pas une vérité de logique : c'est une **hypothèse d'existence** (Russell la jugeait « empirique »). Les *Principia* la posent comme hypothèse des théorèmes qui en ont besoin. La question « logique ou philosophique ? » reste ouverte pour les deux axiomes. Si l'on appelle logique ce qui est vrai en vertu de la seule forme, l'axiome de l'infini, qui affirme l'existence de beaucoup d'objets, ne l'est pas ; la réductibilité est un postulat ad hoc (Wittgenstein, *Tractatus*, 6.1232-6.1233 ; Ramsey). Ces axiomes expriment aussi des décisions sur ce qu'on tient pour réel : les moyens apparemment techniques mis au service de la suppression de la contradiction mêlent la logique et la philosophie.",
         },
         {
           b: "rem",
@@ -354,6 +379,39 @@ export const types: Chapitre = {
           pourquoi: "Ce n'est pas une formule : elle n'est ni vraie ni fausse."
         }
       ]
+    },
+    {
+      id: "y6a",
+      niveau: 2,
+      notions: ["axiome-infini"],
+      type: "vraifaux",
+      affirmation: "L'axiome de l'infini des *Principia* est une tautologie.",
+      juste: false,
+      pourquoi: "Il affirme l'existence d'une infinité d'individus : c'est une hypothèse d'existence, non une vérité de pure forme logique. Les *Principia* le posent comme hypothèse des théorèmes qui en ont besoin.",
+    },
+    {
+      id: "y6b",
+      niveau: 2,
+      notions: ["axiome-infini", "principia"],
+      type: "qcm",
+      question: "Pourquoi Russell ajoute-t-il un axiome de l'infini ?",
+      options: [
+        { t: "Pour garantir assez d'individus : sans lui, rien n'assure que les entiers soient distincts ni que tout nombre ait un successeur.", juste: true, pourquoi: "L'arithmétique des *Principia* a besoin d'une infinité d'objets." },
+        { t: "Pour affirmer qu'un ensemble inductif existe, comme dans Zermelo-Fraenkel.", pourquoi: "C'est l'axiome de ZF, qui est différent : celui de Russell porte sur les individus." },
+        { t: "Pour supprimer la contradiction de Russell.", pourquoi: "Ce rôle revient à la hiérarchie des types, non à l'axiome de l'infini." },
+      ],
+    },
+    {
+      id: "y6c",
+      niveau: 2,
+      notions: ["principia"],
+      type: "qcm",
+      question: "Laquelle de ces affirmations sur les *Principia Mathematica* est exacte ?",
+      options: [
+        { t: "Trois volumes (1910-1913), une théorie des types ramifiée, des axiomes d'infini, de réductibilité et de choix.", juste: true, pourquoi: "C'est le contenu de l'œuvre." },
+        { t: "Un seul volume de 1903, qui contient la preuve de $1 + 1 = 2$ dès la première page.", pourquoi: "1903 est la date des *Principles*, et la preuve de $1 + 1 = 2$ n'arrive que très tard (volume I, *54.43)." },
+        { t: "Un traité de syllogistique, sans symbolisme.", pourquoi: "L'œuvre est au contraire un système symbolique." },
+      ],
     },
     {
       id: "y8",

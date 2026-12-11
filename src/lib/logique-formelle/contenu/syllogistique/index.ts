@@ -4,6 +4,7 @@ import { composes } from "./composes";
 import { inferences } from "./inferences";
 import { modale } from "./modale";
 import { moderne } from "./moderne";
+import { modernes } from "./modernes";
 import { organon } from "./organon";
 import { propositions } from "./propositions";
 import { reduction } from "./reduction";
@@ -26,4 +27,5 @@ export const CHAPITRES: Chapitre[] = [
   stoiciens,
   modale,
   organon,
+  modernes,
 ];

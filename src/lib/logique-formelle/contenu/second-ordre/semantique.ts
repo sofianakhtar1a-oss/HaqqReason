@@ -48,6 +48,11 @@ export const semantique: Chapitre = {
         },
         {
           b: "rem",
+          titre: "le cas de l'arité 0",
+          t: "Une variable d'arité 0 est une variable propositionnelle. L'ensemble *M⁰* des 0-uplets d'éléments de $M$ n'a qu'un seul élément, le 0-uplet vide ∅ ; ses parties sont donc au nombre de deux : ∅ (qu'on lit « faux ») et {∅} (« vrai »). On retrouve exactement les deux valeurs de vérité, et $∀P φ$ pour une variable propositionnelle $P$ veut dire « pour les deux valeurs de vérité » : $∀P φ$ équivaut à la conjonction de *φ[⊤/P]* et de *φ[⊥/P]*.",
+        },
+        {
+          b: "rem",
           titre: "une propriété, c'est un ensemble",
           t: "On identifie une propriété à son **extension** : l'ensemble de ceux qui l'ont. Deux propriétés qui ont les mêmes éléments sont donc *la même* valeur de $X$. C'est la thèse d'**extensionnalité**. Elle écarte les propriétés « intensionnelles » (le sens, la manière de définir) : « avoir un cœur » et « avoir des reins » ne se distinguent pas si tous les animaux qui ont l'un ont l'autre.",
         },
@@ -280,6 +285,25 @@ export const semantique: Chapitre = {
       question: "Pour quelle taille de domaine la phrase $∀X(∃x X(x) → ∀x X(x))$ est-elle vraie ?",
       reponse: 1,
       pourquoi: "Si le domaine a au moins deux éléments, la partie formée d'un seul élément réfute la phrase. Avec un seul élément, les seules parties non vides sont le domaine entier : la phrase est vraie.",
+    },
+    {
+      id: "s8a",
+      niveau: 2,
+      notions: ["satisfaction"],
+      type: "nombre",
+      question: "Dans un domaine $M$ quelconque (non vide), combien de parties a l'ensemble *M⁰* des 0-uplets, c'est-à-dire combien de valeurs parcourt une variable d'arité 0 ?",
+      reponse: 2,
+      pourquoi: "*M⁰* n'a qu'un élément, le 0-uplet vide ; il a donc deux parties, ∅ et {∅}, qui jouent le rôle du faux et du vrai.",
+    },
+    {
+      id: "s8b",
+      niveau: 2,
+      notions: ["satisfaction"],
+      type: "modele",
+      structure: { domaine: ["1", "2"], predicats: {} },
+      formule: "∀P∃Q(P ↔ ¬Q)",
+      consigne: "Les variables $P$ et $Q$ sont propositionnelles (arité 0). La phrase est-elle vraie ?",
+      explication: "$P$ prend les deux valeurs de vérité ; pour chacune, $Q$ peut prendre la valeur opposée, donc $P ↔ ¬Q$ est vraie.",
     },
     {
       id: "s9",

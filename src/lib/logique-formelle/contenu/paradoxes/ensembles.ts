@@ -18,6 +18,7 @@ export const ensembles: Chapitre = {
     { id: "richard", nom: "Le paradoxe de Richard (1905)" },
     { id: "grelling", nom: "Le paradoxe de Grelling et Nelson (1908)" },
     { id: "ramsey", nom: "Paradoxes logiques et sémantiques : la division de Ramsey (1925)" },
+    { id: "relation-classe", nom: "Une relation sur tous les ensembles est une relation sur une classe propre" },
     {
       "id": "signes-ensembles",
       "nom": "Les signes ∈, ∉, ⊆ et {x : φ(x)} : appartenance, inclusion, compréhension"
@@ -33,7 +34,8 @@ export const ensembles: Chapitre = {
           "titre": "∈, ⊆ et {x : φ(x)}",
           "t": [
             "**a ∈ A** se lit « a appartient à A » (a est un **élément** de A) ; **a ∉ A** est sa négation. **A ⊆ B** se lit « A est inclus dans B » : tout élément de A est élément de B (A est un **sous-ensemble** de B). L'inclusion est transitive ; l'appartenance ne l'est pas. Les quantificateurs ∀x (« pour tout x ») et ∃y (« il existe y »), qu'on rencontre dans les justifications, viennent de la logique des prédicats. L'écriture **{x : φ(x)}** désigne l'ensemble des x qui vérifient φ (la compréhension) : c'est le principe naïf que les paradoxes mettent en cause.",
-            "Exemple : a ∈ {a, b} est vrai ; {a} ⊆ {a, b} est vrai ; {a} ∈ {a, b} est faux (l'ensemble {a} n'est pas un élément de {a, b}) et a ⊆ {a, b} n'a pas de sens si a n'est pas un ensemble. Ne confonds pas avec la relation de partie de la méréologie, qui est transitive et ne distingue pas un objet de son singleton (voir le chapitre « La relation de partie » de la logique « Méréologie »)."
+            "Exemple : a ∈ {a, b} est vrai ; {a} ⊆ {a, b} est vrai ; {a} ∈ {a, b} est faux (l'ensemble {a} n'est pas un élément de {a, b}) et a ⊆ {a, b} n'a pas de sens si a n'est pas un ensemble. Ne confonds pas avec la relation de partie de la méréologie, qui est transitive et ne distingue pas un objet de son singleton (voir le chapitre « La relation de partie » de la logique « Méréologie »).",
+            "On note encore **x ∪ y** la réunion de deux ensembles, **x ∩ y** leur intersection, **⋃x** la réunion de tous les éléments de x, et **𝒫(x)** l'ensemble des parties de x (à distinguer de P(x), une formule ou un prédicat). Pour x = {0, 1} : 𝒫(x) = {∅, {0}, {1}, {0, 1}}. On a {0} ⊆ {0, 1} et {0} ∈ 𝒫({0, 1}) ; et {0, 1} ∈ 𝒫({0, 1}) : tout ensemble est élément de l'ensemble de ses parties. Dans la construction de von Neumann (0 = ∅, 1 = {0}, 2 = {0, 1}, successeur n ∪ {n}), chaque entier est à la fois élément et partie de ses successeurs : 1 ∈ 2 et 1 ⊆ 2, 0 ∈ 2 et 0 ⊆ 2."
           ]
         },
         {
@@ -95,6 +97,11 @@ export const ensembles: Chapitre = {
           t: "Pour $A$ à trois éléments, il y a *2³ = 8* parties, et aucune application de $A$ dans ses parties n'est surjective : 3 éléments ne peuvent pas recouvrir 8 parties. Cantor montre que cela vaut aussi pour les ensembles infinis, ce qui produit une infinité de tailles d'infini : les ensembles de parties successifs.",
         },
         {
+          b: "rem",
+          titre: "« strictement plus » : l'inégalité large et la stricte",
+          t: "On a bien « au moins autant » : l'application *x ↦ {x}*, qui à un élément associe le singleton qu'il forme, est une injection de $A$ dans l'ensemble des parties de $A$. Avec le théorème (pas de surjection, donc pas de bijection), l'ensemble $A$ a strictement moins d'éléments que l'ensemble de ses parties : il s'y injecte, mais ne s'envoie pas sur lui. Le même argument diagonal, appliqué aux développements décimaux, montre que l'intervalle [0, 1] n'est pas dénombrable ; le choix des chiffres (qui écarte 0 et 9) y évite les écritures doubles : voir le chapitre « Codage de Gödel et diagonalisation » de la logique « Métathéorie ».",
+        },
+        {
           b: "h",
           t: "Cantor (1899)",
         },
@@ -105,6 +112,11 @@ export const ensembles: Chapitre = {
         {
           b: "rem",
           t: "Le paradoxe de Russell est le théorème de Cantor appliqué à l'identité de $V$ : la diagonale de l'application qui à $x$ associe $x$ lui-même est exactement $R$. Russell le cherchait en réexaminant l'argument de Cantor.",
+        },
+        {
+          b: "rem",
+          titre: "une subtilité de langage",
+          t: "Quand on dit que l'équipotence est une « relation d'équivalence entre ensembles », on parle d'une relation sur **tous** les ensembles à la fois, alors qu'il n'y a pas d'ensemble de tous les ensembles : si un ensemble $U$ les contenait tous, l'argument de Russell s'appliquerait à sa partie *{x ∈ U : x ∉ x}* (voir le théorème de ZF plus bas). Les mathématiciens parlent alors d'une relation sur une **classe propre**. Le même raisonnement est donc de la famille de celui de Cantor : il interdit l'ensemble universel.",
         },
         {
           b: "h",
@@ -176,6 +188,10 @@ export const ensembles: Chapitre = {
           b: "histoire",
           titre: "Zermelo, 1908 ; Fraenkel et Skolem, 1922",
           t: "Ernst Zermelo donne en 1908 une axiomatisation de la théorie des ensembles. Son idée : on n'a plus le droit de former l'ensemble de **tous** les objets qui ont une propriété ; on peut seulement **séparer**, à l'intérieur d'un ensemble déjà donné, ceux qui la possèdent. Fraenkel et Skolem précisent en 1922 que les propriétés sont celles du langage du premier ordre et ajoutent le schéma de **remplacement**. Avec la fondation (von Neumann, 1925 ; Zermelo, 1930) on obtient la théorie ZF, et ZFC avec l'axiome du choix.",
+        },
+        {
+          b: "p",
+          t: "La liste complète des axiomes de ZF, avec leurs énoncés formels, et l'axiome du choix (indépendant de ZF : Gödel, 1938 ; Cohen, 1963) sont étudiés au chapitre « Rappels de théorie des ensembles » de la logique « Métathéorie » ; on ne les refait pas ici.",
         },
         {
           b: "def",
@@ -274,7 +290,7 @@ export const ensembles: Chapitre = {
           titre: "le paradoxe de Richard",
           t: [
             "Considère tous les nombres réels que l'on peut définir avec une phrase française finie. Les phrases finies sont dénombrables : on peut les ranger en liste (par longueur, puis par ordre alphabétique), donc ranger les réels définissables en une liste $r₁, r₂, r₃, …$",
-            "Construis un réel $d$ dont la $n$-ième décimale est différente de celle de $r_n$ (par exemple 5 si celle de $r_n$ n'est pas 5, et 4 sinon, ce qui évite les écritures décimales doubles). Alors $d$ diffère de chaque $r_n$. Pourtant $d$ vient d'être défini en une phrase française finie : il devrait donc figurer dans la liste.",
+            "Construis un réel $d$ dont la $n$-ième décimale est différente de celle de $r_n$ (par exemple 5 si celle de $r_n$ n'est pas 5, et 4 sinon, ce qui évite les écritures décimales doubles ; le détail de ce choix est au chapitre « Codage de Gödel et diagonalisation » de la logique « Métathéorie »). Alors $d$ diffère de chaque $r_n$. Pourtant $d$ vient d'être défini en une phrase française finie : il devrait donc figurer dans la liste.",
           ],
         },
         {
@@ -469,6 +485,38 @@ export const ensembles: Chapitre = {
       "pourquoi": "R ∈ R dit que R est un élément de lui-même, c'est l'appartenance. Que R soit inclus dans R (R ⊆ R) est vrai de tout ensemble et inoffensif ; le paradoxe vient de R ∈ R."
     },
     {
+      id: "e32", niveau: 2, notions: ["signes-ensembles"], type: "qcm",
+      question: "Quel est l'ensemble des parties de {0, 1} ?",
+      options: [
+        { t: "{∅, {0}, {1}, {0, 1}}.", juste: true, pourquoi: "Il y a 2² = 4 parties : la vide, les deux singletons et l'ensemble entier." },
+        { t: "{0, 1}.", pourquoi: "C'est l'ensemble de départ, non l'ensemble de ses parties." },
+        { t: "{∅, 0, 1}.", pourquoi: "Les parties sont des ensembles : on a {0} et {1}, non 0 et 1." },
+        { t: "{{0}, {1}}.", pourquoi: "Il manque la partie vide et l'ensemble entier, qui sont aussi des parties." },
+      ],
+    },
+    {
+      id: "e33", niveau: 2, notions: ["signes-ensembles"], type: "vraifaux",
+      affirmation: "Dans la construction de von Neumann des entiers, 1 est à la fois élément et partie de 2.",
+      juste: true,
+      pourquoi: "Vrai : 2 = {0, 1}, donc 1 ∈ 2 ; et 1 = {0} ⊆ {0, 1}, donc 1 ⊆ 2. Chaque entier est à la fois élément et partie de ses successeurs.",
+    },
+    {
+      id: "e34", niveau: 2, notions: ["relation-classe"], type: "vraifaux",
+      affirmation: "On peut former l'ensemble de tous les ensembles pour y définir l'équipotence comme relation d'équivalence.",
+      juste: false,
+      pourquoi: "Faux : un tel ensemble U permettrait de séparer {x ∈ U : x ∉ x}, ce qui redonne le paradoxe de Russell. L'équipotence est une relation sur une classe propre.",
+    },
+    {
+      id: "e36", niveau: 2, notions: ["cantor-thm"], type: "qcm",
+      question: "Quelle application montre que l'ensemble des parties de A a au moins autant d'éléments que A ?",
+      options: [
+        { t: "*x ↦ {x}* : à chaque élément, le singleton qu'il forme.", juste: true, pourquoi: "Deux éléments distincts donnent deux singletons distincts : c'est une injection de A dans 𝒫(A)." },
+        { t: "L'application constante qui envoie tout élément sur ∅.", pourquoi: "Elle n'est pas injective dès que A a deux éléments." },
+        { t: "Une surjection de A sur 𝒫(A).", pourquoi: "Il n'en existe aucune (théorème de Cantor)." },
+        { t: "La partie diagonale *D = {x ∈ A : x ∉ f(x)}*.", pourquoi: "Elle sert à montrer que f n'est pas surjective, c'est-à-dire l'inégalité stricte, non l'inégalité large." },
+      ],
+    },
+    {
       id: "e09", niveau: 3, notions: ["zf", "russell"], type: "validite",
       l: "po",
       premisses: ["∀x(E(x, a) ↔ (E(x, b) ∧ ¬E(x, x)))"], conclusion: "∃y ¬E(y, b)",
@@ -547,6 +595,16 @@ export const ensembles: Chapitre = {
         { t: "« Polysyllabique ».", pourquoi: "Il compte cinq syllabes : il s'applique à lui-même, il est autologique." },
         { t: "« Pentasyllabique ».", pourquoi: "Il compte cinq syllabes : il s'applique à lui-même, il est autologique." },
         { t: "« Français ».", pourquoi: "C'est un mot français : il s'applique à lui-même, il est autologique." },
+      ],
+    },
+    {
+      id: "e35", niveau: 3, notions: ["relation-classe"], type: "qcm",
+      question: "Pourquoi ne peut-on pas définir l'équipotence comme une relation sur un ensemble de tous les ensembles ?",
+      options: [
+        { t: "Si un ensemble U contenait tous les ensembles, on pourrait en séparer {x ∈ U : x ∉ x}, ce qui est contradictoire : c'est l'argument de Russell.", juste: true, pourquoi: "Il n'y a donc pas d'ensemble universel : la relation porte sur une classe propre." },
+        { t: "Parce que l'équipotence n'est pas réflexive.", pourquoi: "Elle l'est : l'identité est une bijection." },
+        { t: "Parce qu'il y a trop peu d'ensembles.", pourquoi: "C'est l'inverse : il y en a trop pour former un ensemble." },
+        { t: "Parce que ZF interdit toute relation.", pourquoi: "ZF permet les relations entre éléments d'un ensemble donné." },
       ],
     },
     {

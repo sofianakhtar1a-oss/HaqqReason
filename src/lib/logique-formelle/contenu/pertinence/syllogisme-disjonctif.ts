@@ -44,6 +44,11 @@ export const syllogismeDisjonctif: Chapitre = {
           b: "p",
           t: "Pour la logique de la pertinence, c'est lui, et non l'addition ni l'élimination de la conjonction, le coupable dans la preuve de l'explosion. Ce chapitre examine pourquoi, ce qu'on peut sauver, et ce que les adversaires répondent.",
         },
+        {
+          b: "ex",
+          titre: "deux exclusions successives : la preuve de Rāzī",
+          t: "Fakhr al-Dīn al-Rāzī (m. 606/1210) prouve que les corps ne sont pas éternels par l'argument du mouvement et du repos (dalīl al-ḥaraka wa-l-sukūn). Soit $p$ : « les corps sont éternels », $q$ : « un corps éternel serait en mouvement » et $r$ : « un corps éternel serait en repos ». Si les corps étaient éternels, ils seraient en mouvement ou en repos ($p → (q ∨ r)$) ; or le mouvement éternel est impossible ($¬q$) et le repos éternel aussi ($¬r$) ; donc les corps ne sont pas éternels ($¬p$). Sous l'hypothèse $p$, on tire $q ∨ r$, puis le syllogisme disjonctif écarte $q$ (il reste $r$) et on contredit $r$ : deux exclusions successives, puis la négation de $p$. Les prémisses sont compatibles entre elles : la contradiction n'est que locale, sous l'hypothèse $p$.",
+        },
       ],
     },
     {
@@ -254,6 +259,7 @@ export const syllogismeDisjonctif: Chapitre = {
       pourquoi: "Si $p ∨ q$ est vraie et $¬p$ vraie, $p$ est fausse, donc $q$ est vraie : aucune valuation ne fournit de contre-exemple.",
     },
     csq("e03", 1, ["sd"], "classique", ["p ∨ q", "¬p"], "q", "Valide en logique classique : si $p$ est fausse et $p ∨ q$ vraie, $q$ est vraie."),
+    csq("e03b", 2, ["sd"], "classique", ["p → (q ∨ r)", "¬q", "¬r"], "¬p", "Valide : si $p$ était vraie, $q ∨ r$ le serait ; $q$ étant fausse, $r$ serait vraie (syllogisme disjonctif), contre $¬r$. C'est la forme de la preuve de Rāzī."),
     csq("e04", 2, ["sd", "coherent"], "RM3", ["p ∨ q", "¬p"], "q", "Non valide : avec *p = ½* (« les deux ») et *q = 0*, $p ∨ q$ vaut ½ et $¬p$ vaut ½ (désignées) mais $q$ vaut 0. Le syllogisme disjonctif échoue dès que $p$ est à la fois vraie et fausse."),
     csq("e05", 2, ["sd", "quasi"], "K3", ["p ∨ q", "¬p"], "q", "Valide dans K3, où seule la valeur 1 est désignée : $¬p$ désignée force $p$ à 0, donc $q$ à 1. K3 refuse le tiers exclu, non le syllogisme."),
     csq("e06", 2, ["sd", "quasi"], "LP", ["p ∨ q", "¬p"], "q", "Non valide dans LP : avec $p$ valant B et $q$ valant F, les deux prémisses sont désignées (B) et la conclusion non. LP refuse le syllogisme disjonctif."),
