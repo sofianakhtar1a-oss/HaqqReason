@@ -20,6 +20,7 @@ import {
   versSaisie,
 } from "@/lib/logique-formelle/exercices/premier-ordre";
 import { corrigerValiditePO } from "@/lib/logique-formelle/exercices/premier-ordre";
+import { corrigerEquivalenceLibre, corrigerValiditeLibre } from "@/lib/logique-formelle/exercices/libre";
 import { f as lire } from "@/lib/logique-formelle/syntaxe/analyseur";
 import { ecrire } from "@/lib/logique-formelle/syntaxe/ecrire";
 import type { LangageId } from "@/lib/logique-formelle/syntaxe/langages";
@@ -28,6 +29,7 @@ import { chercherModele, consequencePO, equivalentesPO, satisfait, type Structur
 import { ChampFormule } from "./ChampFormule";
 import { BoutonVerifier, Boutons } from "./Commandes";
 import { Formule } from "./Formule";
+import { TexteSur } from "./Texte";
 import { EditeurStructure, StructureVue, structureVide } from "./Structures";
 import { Valeur } from "./Vues";
 
@@ -313,11 +315,32 @@ export function ReponseUnifier({ e, l, onVerdict, verrouille }: Props<"unifier">
   );
 }
 
+/** En logique libre : le verdict et sa raison, tirés du correcteur (la réponse « non » sert de sonde). */
+function SolutionLibre({ v }: { v: { juste: boolean; message: string; details: string[] } }) {
+  // Le correcteur a jugé la réponse « non valide » (ou « pas équivalentes ») : on en tire le vrai verdict.
+  const verdict = v.message.replace(/^(Juste|Non) : /, "");
+  return (
+    <>
+      <p className="lf-p">{verdict.charAt(0).toUpperCase() + verdict.slice(1)}</p>
+      {v.details.length > 0 && (
+        <ul className="lf-pourquoi">
+          {v.details.map((x, i) => (
+            <li key={i}>
+              <TexteSur t={x} l="libre" />
+            </li>
+          ))}
+        </ul>
+      )}
+    </>
+  );
+}
+
 /** La solution des exercices du premier ordre (null si l'exercice n'en est pas un). */
 export function SolutionPO({ e, l }: { e: Exercice; l: LangageId }) {
   switch (e.type) {
     case "validite": {
       if (!estPremierOrdre(l)) return null;
+      if (l === "libre") return <SolutionLibre v={corrigerValiditeLibre(e.premisses, e.conclusion, false, e.variante)} />;
       const j = consequencePO(
         e.premisses.map((p) => lire(p, l)),
         lire(e.conclusion, l),
@@ -333,6 +356,7 @@ export function SolutionPO({ e, l }: { e: Exercice; l: LangageId }) {
     }
     case "equivalence": {
       if (!estPremierOrdre(l)) return null;
+      if (l === "libre") return <SolutionLibre v={corrigerEquivalenceLibre(e.a, e.b, false, e.variante)} />;
       const j = equivalentesPO(lire(e.a, l), lire(e.b, l));
       return j.verdict === "oui" ? (
         <p className="lf-p">Elles sont équivalentes : elles ont la même valeur dans toute structure.</p>

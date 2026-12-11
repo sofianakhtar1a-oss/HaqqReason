@@ -25,6 +25,12 @@ import type { Formule } from "../src/lib/logique-formelle/syntaxe/ast";
 import { verifierBlocValeurs, verifierExerciceValeurs } from "./verifier-valeurs.mts";
 import { verifierBlocTemps, verifierExerciceTemps } from "./verifier-temps.mts";
 import { verifierBlocArguments, verifierExerciceArguments } from "./verifier-arguments.mts";
+import { verifierBlocTermes, verifierExerciceTermes } from "./verifier-termes.mts";
+import { verifierBlocModal } from "./verifier-modal.mts";
+
+import { jugementValiditeLibre } from "../src/lib/logique-formelle/exercices/libre";
+import { equivalentesLibre } from "../src/lib/logique-formelle/semantique/libre";
+import { equivalenceNonClassique } from "../src/lib/logique-formelle/diagnostic/formalisation";
 
 const PREMIER_ORDRE = new Set(["po", "so", "libre"]);
 
@@ -99,7 +105,7 @@ function texte(ou: string, t: string | string[] | undefined, l: LangageId) {
 function bloc(ou: string, b: Bloc, l: LangageId) {
   const lb = ("l" in b && b.l) || l;
   if ("legende" in b && typeof b.legende === "string") texte(ou, b.legende, lb);
-  if (verifierBlocValeurs(ou, b, lb, erreur) || verifierBlocTemps(ou, b, lb, erreur) || verifierBlocArguments(ou, b as never, lb, erreur)) return;
+  if (verifierBlocValeurs(ou, b, lb, erreur) || verifierBlocTemps(ou, b, lb, erreur) || verifierBlocArguments(ou, b as never, lb, erreur) || verifierBlocTermes(ou, b, lb, erreur) || verifierBlocModal(ou, b, lb, erreur)) return;
   switch (b.b) {
     case "p":
     case "h":
@@ -149,7 +155,7 @@ function bloc(ou: string, b: Bloc, l: LangageId) {
       const conclusion = lit(ou, b.conclusion, lb);
       if (premisses.some((p) => !p) || !conclusion) break;
       const lignes: LigneDN[] = b.lignes.map(([formule, profondeur, regle, ...refs]) => ({ formule, profondeur, regle, refs }));
-      const v = jugerPreuve(lignes, premisses as never, conclusion, { langage: lb, derivees: Boolean(b.derivees), intuitionniste: false });
+      const v = jugerPreuve(lignes, premisses as never, conclusion, { langage: lb, derivees: Boolean(b.derivees), intuitionniste: false, modal: b.modal });
       if (!v.complete) erreur(ou, `preuve montrée fausse : ${v.message ?? ""} ${v.lignes.map((x, i) => (x.ok ? "" : `[ligne ${i + 1} : ${x.message}]`)).join(" ")}`);
       break;
     }
@@ -201,8 +207,24 @@ function exercice(ou: string, e: Exercice, l0: LangageId, notions: Set<string>) 
   texte(ou, e.consigne, l);
   texte(ou, e.indice, l);
   texte(ou, e.explication, l);
-  if (["table", "evaluer", "statut", "reecrire", "complet", "polonaise", "resolution"].includes(e.type) && PREMIER_ORDRE.has(l)) erreur(ou, `le type ${e.type} n'existe qu'en logique propositionnelle`);
-  if (verifierExerciceValeurs(ou, e, l, erreur) || verifierExerciceTemps(ou, e, l, erreur) || verifierExerciceArguments(ou, e as never, l, erreur)) return;
+  if (["table", "evaluer", "statut", "reecrire", "complet", "polonaise", "resolution", "sequent", "hilbert"].includes(e.type) && l !== "prop") erreur(ou, `le type ${e.type} n'existe qu'en logique propositionnelle (ajoute l: "prop")`);
+  // Ces types se jugent en logique classique (ou libre) : hors de ces langages, le jugement serait faux.
+  if ((e.type === "validite" || e.type === "equivalence") && !["prop", "po", "so", "libre"].includes(l))
+    erreur(ou, `le type ${e.type} se juge en logique classique ou libre : en ${l}, emploie le type de la famille (valide-modal, etc.)`);
+  if (e.type === "refutation" && !["prop", "po"].includes(l)) erreur(ou, `les arbres de réfutation de ce type sont classiques : en ${l}, emploie le type de la famille`);
+  if (l === "libre" && e.type === "validite") {
+    try {
+      if (jugementValiditeLibre(e.premisses, e.conclusion, e.variante).verdict === "inconnu") erreur(ou, "le moteur de la logique libre ne tranche pas cet argument");
+    } catch (x) {
+      erreur(ou, String(x));
+    }
+  }
+  if (l === "libre" && e.type === "equivalence") {
+    const a = lit(ou, e.a, l);
+    const b = lit(ou, e.b, l);
+    if (a && b && equivalentesLibre(a, b, e.variante ?? "positive").verdict === "inconnu") erreur(ou, "le moteur de la logique libre ne tranche pas cette équivalence");
+  }
+  if (verifierExerciceValeurs(ou, e, l, erreur) || verifierExerciceTemps(ou, e, l, erreur) || verifierExerciceArguments(ou, e as never, l, erreur) || verifierExerciceTermes(ou, e, l, erreur)) return;
   switch (e.type) {
     case "table":
       e.formules.forEach((f) => lit(ou, f, l));
@@ -218,13 +240,13 @@ function exercice(ou: string, e: Exercice, l0: LangageId, notions: Set<string>) 
     case "validite": {
       const ps = e.premisses.map((p) => lit(ou, p, l));
       const c = lit(ou, e.conclusion, l);
-      if (PREMIER_ORDRE.has(l) && c && ps.every(Boolean) && consequencePO(ps as never, c).verdict === "inconnu") erreur(ou, "le moteur ne tranche pas cet argument");
+      if (PREMIER_ORDRE.has(l) && l !== "libre" && c && ps.every(Boolean) && consequencePO(ps as never, c).verdict === "inconnu") erreur(ou, "le moteur ne tranche pas cet argument");
       break;
     }
     case "equivalence": {
       const a = lit(ou, e.a, l);
       const b2 = lit(ou, e.b, l);
-      if (PREMIER_ORDRE.has(l) && a && b2 && equivalentesPO(a, b2).verdict === "inconnu") erreur(ou, "le moteur ne tranche pas cette équivalence");
+      if (PREMIER_ORDRE.has(l) && l !== "libre" && a && b2 && equivalentesPO(a, b2).verdict === "inconnu") erreur(ou, "le moteur ne tranche pas cette équivalence");
       break;
     }
     case "modele":
@@ -309,6 +331,12 @@ function exercice(ou: string, e: Exercice, l0: LangageId, notions: Set<string>) 
           for (const p of s.predicats.keys()) if (!dico.has(p) && !["<", ">", "≤", "≥", "∈", "⊆"].includes(p)) erreur(ou, `le prédicat ${p} n'est pas dans le dictionnaire`);
           for (const c of s.constantes) if (!dico.has(c) && !/^[0-9]+$/.test(c)) erreur(ou, `la constante ${c} n'est pas dans le dictionnaire`);
         }
+        // Hors de la logique classique, une traduction juste écrite autrement doit être reconnue : le moteur doit savoir comparer.
+        if (!["prop", "po", "so"].includes(l)) {
+          const variante: Formule = { t: "un", op: "non", f: { t: "un", op: "non", f: a } };
+          if (equivalenceNonClassique(variante, a, l as LangageId).verdict !== "oui")
+            erreur(ou, `le moteur ne sait pas comparer deux traductions en ${l} : une réponse juste écrite autrement serait refusée (pose plutôt un QCM)`);
+        }
       }
       break;
     }
@@ -328,7 +356,7 @@ function exercice(ou: string, e: Exercice, l0: LangageId, notions: Set<string>) 
       const conclusion = lit(ou, e.conclusion, l);
       if (premisses.some((p) => !p) || !conclusion) break;
       const lignes: LigneDN[] = e.solution.map(([formule, profondeur, regle, ...refs]) => ({ formule, profondeur, regle, refs }));
-      const v = jugerPreuve(lignes, premisses as never, conclusion, { langage: l, derivees: Boolean(e.derivees), intuitionniste: Boolean(e.intuitionniste), interdites: e.interdites });
+      const v = jugerPreuve(lignes, premisses as never, conclusion, { langage: l, derivees: Boolean(e.derivees), intuitionniste: Boolean(e.intuitionniste), interdites: e.interdites, modal: e.modal });
       if (!v.complete) erreur(ou, `solution fausse : ${v.message ?? ""} ${v.lignes.map((x, i) => (x.ok ? "" : `[ligne ${i + 1} : ${x.message}]`)).join(" ")}`);
       break;
     }

@@ -70,19 +70,19 @@ dans `src/lib/logique-formelle/contenu/carte.ts`. 22 logiques en cinq familles :
 | A1 | Sources : télécharger, extraire, lire en entier (fiches), signaler les fichiers illisibles ou incomplets | 5 | 5 |
 | A2 | Carte exhaustive des logiques et des chapitres (sources croisées avec les programmes universitaires) | 2 | 2 |
 | A3 | Moteur : symboles, lexeur (raccourcis ASCII), analyseur multi-logiques, écriture, outils syntaxiques | 3 | 3 |
-| A4 | Moteur : sémantiques (propositionnelle, premier ordre fini, Kripke, LTL/CTL, intuitionniste, multivaluées, floue, LP/FDE, libre, PDL, conditionnelle, second ordre fini) | 4 | 1,5 |
-| A5 | Moteur : preuves (déduction naturelle, Hilbert, séquents, tableaux, résolution) et diagnostics d'erreurs | 4 | 2,5 |
+| A4 | Moteur : sémantiques (propositionnelle, premier ordre fini, Kripke, LTL/CTL, intuitionniste, multivaluées, floue, LP/FDE, libre, PDL, conditionnelle, second ordre fini) | 4 | 3,5 |
+| A5 | Moteur : preuves (déduction naturelle, Hilbert, séquents, tableaux, résolution) et diagnostics d'erreurs | 4 | 3,5 |
 | A6 | Espace « Logique » branché partout (registre, accueil, accès, synchro, Premium, limites, créateur, plan du site) | 2 | 2 |
-| B1 | Clavier logique (doigt et clavier, raccourcis) | 2 | 1,5 |
-| B2 | Rendu coloré des formules, encadrés, pages de cours | 2 | 1,5 |
-| B3 | Composants interactifs (table de vérité, évaluateur, arbre, Kripke, preuve, arbre de réfutation, Venn, trace) | 4 | 2 |
-| B4 | Exercices : correction diagnostiquée, progression et points | 2 | 1,5 |
-| C1 | Logique propositionnelle classique | 9 | 0,6 |
-| C2 | Logique des prédicats (premier ordre, identité, fonctions) | 8 | |
-| C3 | Métathéorie (systèmes de preuve, correction, complétude, compacité, décidabilité, Gödel, Löwenheim-Skolem) | 5 | |
+| B1 | Clavier logique (doigt et clavier, raccourcis) | 2 | 2 |
+| B2 | Rendu coloré des formules, encadrés, pages de cours | 2 | 2 |
+| B3 | Composants interactifs (table de vérité, évaluateur, arbre, Kripke, preuve, arbre de réfutation, Venn, trace) | 4 | 3,5 |
+| B4 | Exercices : correction diagnostiquée, progression et points | 2 | 2 |
+| C1 | Logique propositionnelle classique | 9 | 9 |
+| C2 | Logique des prédicats (premier ordre, identité, fonctions) | 8 | 7 |
+| C3 | Métathéorie (systèmes de preuve, correction, complétude, compacité, décidabilité, Gödel, Löwenheim-Skolem) | 5 | 3,5 |
 | C4 | Syllogistique | 3 | |
 | C5 | Logique arabe classique (manṭiq) | 2 | |
-| C6 | Second ordre et ordre supérieur | 3 | |
+| C6 | Second ordre et ordre supérieur | 3 | 2 |
 | C7 | Logiques modales aléthiques (K, T, B, S4, S5…) | 5 | |
 | C8 | Logiques temporelles (Prior, LTL, CTL) | 3 | |
 | C9 | Logiques épistémique et doxastique | 3 | |
@@ -99,10 +99,10 @@ dans `src/lib/logique-formelle/contenu/carte.ts`. 22 logiques en cinq familles :
 | C20 | Paradoxes et théories de la vérité | 1,5 | |
 | C21 | Logiques de description | 1 | |
 | C22 | Argumentation formelle | 1 | |
-| D1 | Tests automatisés (moteur et toutes les clés) | 3 | 1 |
-| D2 | Revue indépendante (sous-agent) et corrections | 3 | |
+| D1 | Tests automatisés (moteur et toutes les clés) | 3 | 2 |
+| D2 | Revue indépendante (sous-agent) et corrections | 3 | 1 |
 | D3 | Liste de couverture notion → exercices, sans trou | 2 | |
-| D4 | Captures de chaque page (téléphone, grand écran, clair, sombre) et mise en ligne | 2 | |
+| D4 | Captures de chaque page (téléphone, grand écran, clair, sombre) et mise en ligne | 2 | 0,5 |
 
 ## Journal
 
@@ -127,3 +127,20 @@ dans `src/lib/logique-formelle/contenu/carte.ts`. 22 logiques en cinq familles :
   publié (commit fcc73a9). Cinq rédacteurs écrivent les quatorze autres chapitres du propositionnel ; quatre
   sous-agents écrivent les moteurs des autres logiques (Kripke pour toute la famille modale ; LTL, CTL et Prior ;
   intuitionniste ; matrices, floue, pertinence, libre ; syllogistique et Venn, Dung, ALC).
+- **10:55** — Moteurs écrits pour toutes les familles : Kripke (K à S5, multi-agents, annonces), LTL, CTL et Prior,
+  intuitionniste, matrices (Łukasiewicz, Kleene, Bochvar, LP, FDE), floue, pertinence, libre, syllogistique et Venn,
+  argumentation de Dung, ALC. Exercices du premier ordre (structures, évaluation, portées, substitution,
+  unification, forme prénexe, skolémisation) ; écriture du métalangage dans le texte (Γ ⊨ φ, {p, q}) ; règles
+  interdites en déduction naturelle. Publié (commit a16551c).
+- **11:15** — Les quatorze chapitres du propositionnel écrits ; trois relectures indépendantes et un dédoublonnage.
+  Interfaces de toutes les familles d'exercices (valeurs, temps, arguments, termes). Corrections du moteur :
+  congruence de l'identité, délais du prouveur, unification, parenthèses de + et ×.
+- **11:36** — La logique propositionnelle est en ligne en entier : 15 chapitres, 674 exercices, 0 erreur au
+  vérificateur (commit 6faff42). Les quinze chapitres des prédicats sont écrits et relus ; le second ordre (7) et la
+  métathéorie (7 sur 11) sont écrits. Rédacteurs lancés : syllogistique, manṭiq, modale ; moteur des arbres et de la
+  déduction naturelle modaux.
+- **11:47** — La métathéorie est écrite (11 chapitres, 0 erreur) ; quatre relectures indépendantes (métathéorie et
+  second ordre) et le dédoublonnage des prédicats en cours. Moteur : la logique libre est jugée dans sa propre
+  sémantique (validité, équivalence, formalisation) ; les formalisations en logique modale, déontique, épistémique,
+  LTL sont comparées par équivalence dans leur logique (sinon le vérificateur refuse l'exercice) ; le texte du cours
+  accepte les substitutions {x ↦ a}, ℕ, les chaînes a < b < c et les symboles + et × seuls.

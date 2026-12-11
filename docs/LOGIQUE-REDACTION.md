@@ -45,6 +45,10 @@ export const nomDuChapitre: Chapitre = { id, titre, resume, notions, sections, e
   Γ Δ Σ Θ Λ (avec indices et primes : Γ₀, Δ') : `$Γ ⊨ φ$`, `$φ ≡ ψ$`, `${p, q} ⊨ r$`, `$Γ ∪ {¬φ}$`. Et le **glyphe seul** d'un connecteur ou d'un
   opérateur, dans sa couleur : « le connecteur `$∧$` », « l'ensemble `${¬, ∧}$` ». Préfère ces formes au texte
   brut : la typographie et les couleurs restent les mêmes dans tout l'espace.
+- Au premier ordre, `$…$` accepte encore : un **terme** seul (`$socrate$`, `$s(0)$`), un **quantificateur** et sa
+  variable (`$∀x$`, `$∃!y$`), une **substitution** (`$σ = {x ↦ f(a), y ↦ b}$`), les ensembles de nombres
+  (`$ℕ ⊨ ∀x(x + 0 = x)$`), une **chaîne** de termes (`$a < b < c$`, `$e = m(e, e') = e'$`) et les symboles de
+  fonction ou de relation seuls (`${+, ×}$`, « le symbole `$<$` »).
 - `**…**` pour le gras (le terme défini, l'idée clé), `*…*` pour l'italique.
 - Les guillemets français « … » avec espaces insécables implicites ; les deux-points précédés d'une espace.
 - Ne mets pas de `$` dans un texte sauf pour une formule.
@@ -91,10 +95,14 @@ Chaque exercice : `id` unique dans le chapitre, `niveau` (1 à 5), `notions` (id
 - `statut` (`formule`) — tautologie, contradiction ou contingente : calculé ;
 - `validite` (`premisses`, `conclusion`) — valide ou non, avec un contre-exemple à donner : calculé ;
 - `equivalence` (`a`, `b`) — calculé ;
+- en logique libre (`l: "libre"`), `validite` et `equivalence` se jugent dans la sémantique à double domaine
+  (intérieur et extérieur) ; `variante` choisit « positive » (par défaut), « negative » ou « neutre » ;
 - `formaliser` (`phrase`, `dictionnaire`, `attendue`) — la phrase française, le sens de chaque symbole, la formule
   attendue ; **toute formule équivalente est acceptée** et les erreurs typiques sont diagnostiquées. Le dictionnaire
   doit contenir tous les symboles de la réponse. Vérifie soigneusement ta formule attendue : c'est la seule clé
-  écrite à la main ;
+  écrite à la main. Hors de la logique classique, l'équivalence se juge dans la logique du chapitre (K pour
+  `modale`, KD pour `deontique`, S5 pour `epistemique`, LTL, logique libre positive) ; le vérificateur refuse une
+  formalisation dans un langage dont le moteur ne sait pas comparer deux traductions (pose alors un QCM) ;
 - `reecrire` (`formule`, `connecteurs` permis, `forme` facultative « fnc », « fnd », « fnn ») ;
 - `principal` (`formule`) — toucher le connecteur principal ;
 - `deduction` (`premisses`, `conclusion`, `derivees`, `intuitionniste`, `solution`) — la solution est une preuve
@@ -172,3 +180,24 @@ npx tsx tests/test-logique-chapitre.mts <logique> src/lib/logique-formelle/conte
 
 Zéro erreur exigée ; traite aussi les avertissements. Pour calculer une table, une équivalence ou tester une
 formalisation, tu peux écrire un petit script `npx tsx` qui importe le moteur (`src/lib/logique-formelle/...`).
+
+### Les autres familles
+
+Les exercices et blocs propres à chaque famille sont décrits (avec leurs champs) dans ces fichiers ; lis celui de ta
+logique avant d'écrire :
+
+- `src/lib/logique-formelle/contenu/types-termes.ts` — syllogistique : exercices `categorique`, `opposition`,
+  `carre`, `inference`, `syllogisme`, `venn` ; blocs `venn` (diagramme tracé pas à pas), `carre` (le carré des
+  oppositions), `syllogisme` (un syllogisme en colonne, termes signalés). Une proposition catégorique s'écrit
+  `{ type: "A", sujet: "homme", predicat: "mortel" }` ; un syllogisme `{ majeure, mineure, conclusion }` ; le point de
+  vue est `"booleen"` (moderne) ou `"traditionnel"` (avec portée existentielle).
+- `src/lib/logique-formelle/contenu/types-valeurs.ts` — logiques à plusieurs valeurs (`table-n`, `valeur-n`,
+  `tautologie-n`, `consequence-n` ; blocs `table-n`, `matrice`), floue (`floue` ; bloc `floue`), intuitionniste
+  (`force`, `prouvable-int` ; bloc `kripke-int`).
+- `src/lib/logique-formelle/contenu/types-temps.ts` — LTL (`trace`, `instants`, `valide-ltl` ; blocs `trace`,
+  `deplier`) et CTL (`ctl` ; bloc `ctl`).
+- `src/lib/logique-formelle/contenu/types-arguments.ts` — argumentation de Dung (`dung`, `ensemble`, `etiquetage`,
+  `acceptation` ; bloc `dung`) et logique de description ALC (`alc-sat`, `alc-subsomption`, `alc-extension` ; bloc
+  `alc`).
+
+Ces exercices ont aussi leur vérificateur : le test du chapitre contrôle leurs données et recalcule leurs clés.

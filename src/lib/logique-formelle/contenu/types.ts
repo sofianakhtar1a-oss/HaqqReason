@@ -11,6 +11,8 @@ import type { LangageId } from "../syntaxe/langages";
 import type { StructureSaisie } from "../exercices/premier-ordre";
 import type { ProprieteCadre, SystemeModal } from "../semantique/kripke";
 import type { BlocsArguments, ExercicesArguments } from "./types-arguments";
+import type { BlocsTermes, ExercicesTermes } from "./types-termes";
+import type { BlocsModal } from "./types-modal";
 import type { BlocsTemps, ExercicesTemps } from "./types-temps";
 import type { BlocsValeurs, ExercicesValeurs } from "./types-valeurs";
 
@@ -42,9 +44,9 @@ export type Bloc =
   /** On change la valeur des variables et on voit la formule se calculer. */
   | { b: "evaluateur"; f: string; l?: LangageId }
   /** L'arbre de la formule. */
-  | { b: "arbre"; f: string; l?: LangageId }
+  | { b: "arbre"; f: string; l?: LangageId; legende?: string }
   /** Une preuve de déduction naturelle montrée (vérifiée par le moteur). */
-  | { b: "preuve"; premisses: string[]; conclusion: string; lignes: LignePreuve[]; l?: LangageId; derivees?: boolean; legende?: string }
+  | { b: "preuve"; premisses: string[]; conclusion: string; lignes: LignePreuve[]; l?: LangageId; derivees?: boolean; modal?: "K" | "T" | "S4" | "S5"; legende?: string }
   /** Un arbre de réfutation construit par le moteur. */
   | { b: "tableau"; formules: string[]; l?: LangageId; legende?: string }
   /** Une preuve en calcul des séquents construite par le moteur. */
@@ -64,7 +66,9 @@ export type Bloc =
   /** Logiques à plusieurs valeurs, floue, intuitionniste ; LTL et CTL ; argumentation et ALC (voir types-*.ts). */
   | BlocsValeurs
   | BlocsTemps
-  | BlocsArguments;
+  | BlocsArguments
+  | BlocsTermes
+  | BlocsModal;
 
 export type Section = { id: string; titre: string; blocs: Bloc[] };
 
@@ -86,12 +90,13 @@ export type Exercice = Base &
     | { type: "table"; formules: string[]; colonnes?: "toutes" | "finales" }
     | { type: "evaluer"; formule: string; valuation: Record<string, boolean> }
     | { type: "statut"; formule: string }
-    | { type: "validite"; premisses: string[]; conclusion: string }
-    | { type: "equivalence"; a: string; b: string }
+    /** `variante` : seulement en logique libre (positive par défaut). */
+    | { type: "validite"; premisses: string[]; conclusion: string; variante?: "positive" | "negative" | "neutre" }
+    | { type: "equivalence"; a: string; b: string; variante?: "positive" | "negative" | "neutre" }
     | { type: "formaliser"; phrase: string; dictionnaire: Record<string, string>; attendue: string }
     | { type: "reecrire"; formule: string; connecteurs: string[]; forme?: "fnc" | "fnd" | "fnn" }
     | { type: "principal"; formule: string }
-    | { type: "deduction"; premisses: string[]; conclusion: string; derivees?: boolean; intuitionniste?: boolean; interdites?: RegleDN[]; solution: LignePreuve[] }
+    | { type: "deduction"; premisses: string[]; conclusion: string; derivees?: boolean; intuitionniste?: boolean; interdites?: RegleDN[]; modal?: "K" | "T" | "S4" | "S5"; solution: LignePreuve[] }
     | { type: "refutation"; formules: string[] }
     | { type: "sequent"; s: string }
     | { type: "resolution"; formules: string[] }
@@ -127,6 +132,7 @@ export type Exercice = Base &
     | ExercicesValeurs
     | ExercicesTemps
     | ExercicesArguments
+    | ExercicesTermes
   );
 
 export type TypeExercice = Exercice["type"];

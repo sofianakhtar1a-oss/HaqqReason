@@ -12,6 +12,8 @@ import { ExplorateurKripke, KripkeVue } from "./Kripke";
 import { FloueVue, KripkeIntVue, MatriceVue, TableNVue } from "./ExercicesValeurs";
 import { DeplierVue, ExplorateurCTL, ExplorateurTrace } from "./ExercicesTemps";
 import { ExplorateurALC, ExplorateurDung } from "./ExercicesArguments";
+import { ExplorateurCarre, SyllogismeVue, VennVue } from "./ExercicesTermes";
+import { TableauModalVue } from "./TableauxModaux";
 
 /* Les blocs d'un cours, chacun avec sa forme : définition, exemple, piège, à retenir, théorème, histoire… */
 
@@ -161,9 +163,9 @@ export function UnBloc({ bloc, l }: { bloc: Bloc; l: LangageId }) {
     case "evaluateur":
       return <Evaluateur f={bloc.f} l={bloc.l ?? l} />;
     case "arbre":
-      return <ArbreVue f={bloc.f} l={bloc.l ?? l} />;
+      return <ArbreVue f={bloc.f} l={bloc.l ?? l} legende={bloc.legende} />;
     case "preuve":
-      return <PreuveVue lignes={bloc.lignes} premisses={bloc.premisses} conclusion={bloc.conclusion} l={bloc.l ?? l} derivees={bloc.derivees} legende={bloc.legende} />;
+      return <PreuveVue lignes={bloc.lignes} premisses={bloc.premisses} conclusion={bloc.conclusion} l={bloc.l ?? l} derivees={bloc.derivees} modal={bloc.modal} legende={bloc.legende} />;
     case "tableau":
       return <TableauVue formules={bloc.formules} l={bloc.l ?? l} legende={bloc.legende} />;
     case "sequent":
@@ -203,10 +205,18 @@ export function UnBloc({ bloc, l }: { bloc: Bloc; l: LangageId }) {
       return <ExplorateurCTL structure={bloc.structure} formules={bloc.formules} titre={bloc.titre} legende={bloc.legende} l={l} />;
     case "deplier":
       return <DeplierVue trace={bloc.trace} n={bloc.n} titre={bloc.titre} legende={bloc.legende} l={l} />;
+    case "venn":
+      return <VennVue syllogisme={bloc.syllogisme} pointDeVue={bloc.pointDeVue} titre={bloc.titre} legende={bloc.legende} />;
+    case "carre":
+      return <ExplorateurCarre sujet={bloc.sujet} predicat={bloc.predicat} pointDeVue={bloc.pointDeVue} titre={bloc.titre} legende={bloc.legende} />;
+    case "syllogisme":
+      return <SyllogismeVue syllogisme={bloc.syllogisme} pointDeVue={bloc.pointDeVue} titre={bloc.titre} legende={bloc.legende} />;
     case "dung":
       return <ExplorateurDung cadre={bloc.cadre} semantiques={bloc.semantiques} titre={bloc.titre} legende={bloc.legende} />;
     case "alc":
       return <ExplorateurALC modele={bloc.modele} concepts={bloc.concepts} titre={bloc.titre} legende={bloc.legende} />;
+    case "tableau-modal":
+      return <TableauModalVue formules={bloc.formules} systeme={bloc.systeme} legende={bloc.legende} />;
     case "kripke":
       return bloc.formules?.length ? <ExplorateurKripke modele={bloc.modele} formules={bloc.formules} l={bloc.l ?? l} legende={bloc.legende} /> : <KripkeVue modele={bloc.modele} titre={bloc.titre} />;
     case "connecteur":

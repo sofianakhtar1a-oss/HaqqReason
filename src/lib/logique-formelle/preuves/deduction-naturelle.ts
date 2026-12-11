@@ -7,6 +7,8 @@
  * dilemme, tiers exclu.
  * Premier ordre : ∀E ∀I ∃I ∃E =I =E.
  * Logique intuitionniste : les mêmes règles sans RAA, ¬¬E, tiers exclu ni les dérivées qui en dépendent.
+ * Logique modale (langage `modale`) : les sous-preuves STRICTES (des « boîtes » sans hypothèse, ouvertes par une ligne
+ * de règle `strict` dont la formule est ⊤) où l'on n'importe que par □E ; □I ; T, R□ (S4, S5) ; ◇I, ◇E (dualité).
  */
 import { type Formule, memeFormule, memeTerme, type Terme } from "../syntaxe/ast";
 import { analyser } from "../syntaxe/analyseur";
@@ -44,7 +46,14 @@ export type RegleDN =
   | "existeI"
   | "existeE"
   | "egalI"
-  | "egalE";
+  | "egalE"
+  | "strict"
+  | "necI"
+  | "necE"
+  | "necT"
+  | "necR"
+  | "posI"
+  | "posE";
 
 export type DefRegle = {
   nom: string;
@@ -52,7 +61,7 @@ export type DefRegle = {
   titre: string;
   /** Ce qu'il faut citer : « l » une ligne, « s » une sous-preuve. */
   refs: ("l" | "s")[];
-  famille: "base" | "classique" | "derivee" | "quantif" | "identite";
+  famille: "base" | "classique" | "derivee" | "quantif" | "identite" | "modale";
   aide: string;
 };
 
@@ -98,6 +107,55 @@ export const REGLES: Record<RegleDN, DefRegle> = {
     aide: "De ∃x φ(x) et d'une sous-preuve qui suppose φ(a), avec a nouveau, et arrive à ψ, on tire ψ — si a n'apparaît ni dans ∃x φ(x), ni dans ψ, ni dans une prémisse ou une hypothèse ouverte.",
   },
   egalI: { nom: "=I", titre: "Introduction de =", refs: [], famille: "identite", aide: "On peut écrire t = t à toute ligne." },
+  strict: {
+    nom: "Boîte",
+    titre: "Ouverture d'une sous-preuve stricte",
+    refs: [],
+    famille: "modale",
+    aide: "Ouvre une boîte sans hypothèse (en retrait), pour prouver quelque chose de nécessaire. Sa première ligne est ⊤ ; on n'y importe ensuite une formule de l'extérieur que par □E. À fermer, puis à citer avec □I.",
+  },
+  necI: {
+    nom: "□I",
+    titre: "Introduction de □ (nécessitation)",
+    refs: ["s"],
+    famille: "modale",
+    aide: "D'une boîte stricte qui finit par φ, on tire □φ. La boîte n'a aucune hypothèse propre : φ vaut donc en tout monde accessible.",
+  },
+  necE: {
+    nom: "□E",
+    titre: "Élimination de □ (réitération stricte)",
+    refs: ["l"],
+    famille: "modale",
+    aide: "Dans une boîte stricte, de □φ citée d'une ligne située à l'extérieur de la boîte, on tire φ. C'est la seule façon d'importer dans une boîte.",
+  },
+  necT: {
+    nom: "□T",
+    titre: "Axiome T : □φ donne φ",
+    refs: ["l"],
+    famille: "modale",
+    aide: "De □φ, on tire φ, au même niveau (le monde actuel est accessible). Règle des systèmes T, S4 et S5 (relation réflexive) ; refusée en K.",
+  },
+  necR: {
+    nom: "R□",
+    titre: "Réitération stricte à l'identique (axiomes 4 et 5)",
+    refs: ["l"],
+    famille: "modale",
+    aide: "Dans une boîte stricte, recopie telle quelle une ligne extérieure : □φ en S4 et S5 (axiome 4), et aussi ◇φ, ¬□φ, ¬◇φ en S5 (axiome 5).",
+  },
+  posI: {
+    nom: "◇I",
+    titre: "Introduction de ◇ (dualité)",
+    refs: ["l"],
+    famille: "modale",
+    aide: "De ¬□¬φ, on tire ◇φ ; de □¬φ, on tire ¬◇φ ; de ¬□φ, on tire ◇¬φ.",
+  },
+  posE: {
+    nom: "◇E",
+    titre: "Élimination de ◇ (dualité)",
+    refs: ["l"],
+    famille: "modale",
+    aide: "De ◇φ, on tire ¬□¬φ ; de ¬◇φ, on tire □¬φ ; de ◇¬φ, on tire ¬□φ.",
+  },
   egalE: { nom: "=E", titre: "Élimination de = (substitution des identiques)", refs: ["l", "l"], famille: "identite", aide: "De s = t et de φ(s), on tire φ(t) (en remplaçant une partie ou la totalité des occurrences)." },
 };
 
@@ -121,6 +179,8 @@ export type Systeme = {
   intuitionniste: boolean;
   /** Des règles interdites dans un exercice précis (« démontre le tiers exclu sans TE »). */
   interdites?: RegleDN[];
+  /** Logique modale : le système dont on dispose (K par défaut) ; T ajoute □T, S4 ajoute R□ (□φ), S5 ajoute R□ pour ◇φ, ¬□φ, ¬◇φ. */
+  modal?: "K" | "T" | "S4" | "S5";
 };
 
 export const SYSTEME_PROP: Systeme = { langage: "prop", derivees: false, intuitionniste: false };
@@ -134,7 +194,7 @@ export type VerdictPreuve = {
   message?: string;
 };
 
-type SousPreuve = { debut: number; fin: number; profondeur: number };
+type SousPreuve = { debut: number; fin: number; profondeur: number; stricte: boolean };
 
 const nonDe = (f: Formule): Formule => ({ t: "un", op: "non", f });
 const est = (f: Formule | undefined, g: Formule | undefined) => Boolean(f && g && memeFormule(f, g));
@@ -183,7 +243,7 @@ class Juge {
     const pile: number[] = [];
     const fermer = (fin: number) => {
       const debut = pile.pop()!;
-      this.sousPreuves.push({ debut, fin, profondeur: pile.length + 1 });
+      this.sousPreuves.push({ debut, fin, profondeur: pile.length + 1, stricte: this.estStricte(debut) });
     };
     let premissesFinies = false;
     this.lignes.forEach((l, i) => {
@@ -197,10 +257,14 @@ class Juge {
         }
       } else this.formules.push(l.formule);
       // La structure.
-      if (l.regle === "hyp" && l.profondeur > 0) {
+      if ((l.regle === "hyp" || l.regle === "strict") && l.profondeur > 0) {
         premissesFinies = true;
         while (pile.length >= l.profondeur) fermer(i - 1);
-        if (pile.length !== l.profondeur - 1) this.verdicts[i] ??= { ok: false, message: "Une hypothèse ouvre une seule sous-preuve à la fois : elle doit être un cran plus à droite que la ligne d'où elle part." };
+        if (pile.length !== l.profondeur - 1)
+          this.verdicts[i] ??= {
+            ok: false,
+            message: l.regle === "hyp" ? "Une hypothèse ouvre une seule sous-preuve à la fois : elle doit être un cran plus à droite que la ligne d'où elle part." : "Une boîte stricte s'ouvre un seul cran plus à droite que la ligne d'où elle part.",
+          };
         while (pile.length < l.profondeur - 1) pile.push(i);
         pile.push(i);
       } else {
@@ -209,7 +273,7 @@ class Juge {
         } else premissesFinies = true;
         while (pile.length > l.profondeur) fermer(i - 1);
         if (pile.length < l.profondeur) {
-          this.verdicts[i] ??= { ok: false, message: "Une ligne ne passe en retrait que si elle ouvre une hypothèse." };
+          this.verdicts[i] ??= { ok: false, message: "Une ligne ne passe en retrait que si elle ouvre une hypothèse (ou une boîte stricte, en logique modale)." };
           while (pile.length < l.profondeur) pile.push(i);
         }
       }
@@ -220,6 +284,17 @@ class Juge {
   }
 
   /* ---------- Accès aux lignes citées ---------- */
+
+  /** La sous-preuve ouverte à la ligne d est-elle une boîte stricte ? */
+  private estStricte(d: number): boolean {
+    const l = this.lignes[d];
+    return Boolean(l) && l.regle === "strict" && l.profondeur > 0;
+  }
+
+  /** La première boîte stricte parmi les sous-preuves données (leurs débuts), s'il y en a une. */
+  private barriere(debuts: number[]): number | undefined {
+    return debuts.find((d) => this.estStricte(d));
+  }
 
   private formuleDe(i: number, j: number): Formule {
     const n = j - 1;
@@ -236,12 +311,48 @@ class Juge {
           : `La ligne ${j} n'est pas accessible d'ici.`,
       );
     }
+    const b = this.barriere(ctxI.slice(ctxJ.length));
+    if (b !== undefined)
+      throw new Error(
+        `La ligne ${j} est à l'extérieur de la boîte stricte qui commence à la ligne ${b + 1} : on ne peut pas la citer d'ici (ni la réitérer). Dans une boîte stricte, on importe une formule □φ de l'extérieur par □E (on obtient φ).`,
+      );
     const f = this.formules[n];
     if (!f) throw new Error(`La ligne ${j} est mal écrite : corrige-la d'abord.`);
     return f;
   }
 
-  private sousPreuve(i: number, r: Ref): { hyp: Formule; fin: Formule; sp: SousPreuve } {
+  /**
+   * Une ligne extérieure à la boîte stricte la plus profonde qui contient la ligne i : pour □E et R□ (on franchit une
+   * seule boîte, et aucune autre barrière entre les deux). Renvoie la formule de la ligne j.
+   */
+  private formuleImportee(i: number, j: number, regle: string): Formule {
+    const n = j - 1;
+    if (!Number.isInteger(j) || n < 0 || n >= this.lignes.length) throw new Error(`La ligne ${j} n'existe pas.`);
+    if (n >= i) throw new Error(`On ne peut citer qu'une ligne qui précède : la ligne ${j} vient après.`);
+    const ctxI = this.contextes[i];
+    const ctxJ = this.contextes[n];
+    let k = ctxI.length - 1;
+    while (k >= 0 && !this.estStricte(ctxI[k])) k--;
+    if (k < 0) throw new Error(`${regle} s'emploie à l'intérieur d'une boîte stricte, pour importer une ligne de l'extérieur. Ouvre d'abord une boîte avec « Ouvrir une sous-preuve stricte ».`);
+    const dehors = ctxJ.length <= k && ctxJ.every((d, m) => ctxI[m] === d);
+    if (!dehors) {
+      if (ctxJ.length > k && ctxJ.slice(0, k + 1).every((d, m) => ctxI[m] === d))
+        throw new Error(`La ligne ${j} est déjà dans la boîte stricte (qui commence à la ligne ${ctxI[k] + 1}) : ${regle} importe une ligne de l'extérieur de la boîte. Pour une ligne de la boîte, utilise une règle ordinaire.`);
+      const sp = this.sousPreuves.find((s) => s.debut <= n && n <= s.fin && !(s.debut <= i && i <= s.fin));
+      throw new Error(
+        sp
+          ? `La ligne ${j} n'est plus accessible : elle est dans la sous-preuve des lignes ${sp.debut + 1} à ${sp.fin + 1}, déjà fermée.`
+          : `La ligne ${j} n'est pas accessible d'ici.`,
+      );
+    }
+    const b = this.barriere(ctxI.slice(ctxJ.length, k));
+    if (b !== undefined) throw new Error(`La ligne ${j} est séparée de cette ligne par deux boîtes strictes : ${regle} ne franchit qu'une boîte à la fois. Réimporte d'abord la formule dans la boîte intermédiaire.`);
+    const f = this.formules[n];
+    if (!f) throw new Error(`La ligne ${j} est mal écrite : corrige-la d'abord.`);
+    return f;
+  }
+
+  private sousPreuve(i: number, r: Ref, genre: "hyp" | "stricte" = "hyp"): { hyp: Formule; fin: Formule; sp: SousPreuve } {
     if (typeof r === "number") throw new Error(`Cette règle cite une sous-preuve entière (par exemple ${r}–${r + 2}), pas une seule ligne.`);
     const debut = r.de - 1;
     const fin = r.a - 1;
@@ -257,6 +368,10 @@ class Juge {
     const ctxI = this.contextes[i];
     if (!(parent.length <= ctxI.length && parent.every((d, k) => ctxI[k] === d)))
       throw new Error(`La sous-preuve ${r.de}–${r.a} est enfermée dans une autre sous-preuve déjà fermée : elle n'est plus accessible.`);
+    const b = this.barriere(ctxI.slice(parent.length));
+    if (b !== undefined) throw new Error(`La sous-preuve ${r.de}–${r.a} est à l'extérieur de la boîte stricte qui commence à la ligne ${b + 1} : elle n'est pas citable d'ici.`);
+    if (genre === "hyp" && sp.stricte) throw new Error(`Les lignes ${r.de}–${r.a} forment une boîte stricte, sans hypothèse : elle se cite avec □I, pas avec cette règle.`);
+    if (genre === "stricte" && !sp.stricte) throw new Error(`□I demande une boîte stricte (sans hypothèse), ouverte par « Ouvrir une sous-preuve stricte » ; les lignes ${r.de}–${r.a} forment une sous-preuve ordinaire, ouverte par une hypothèse.`);
     const hyp = this.formules[debut];
     const f = this.formules[fin];
     if (!hyp || !f) throw new Error(`La sous-preuve ${r.de}–${r.a} contient une ligne mal écrite.`);
@@ -287,6 +402,7 @@ class Juge {
       return { ok: false, message: `Cette forme de ${def.nom} n'est valable qu'en logique classique.` };
     if ((def.famille === "quantif" || def.famille === "identite") && !["po", "so", "libre", "modale-po"].includes(this.sys.langage))
       return { ok: false, message: `${def.nom} est une règle du premier ordre.` };
+    if (def.famille === "modale" && !["modale", "modale-po"].includes(this.sys.langage)) return { ok: false, message: `${def.nom} est une règle de la logique modale (□ ◇).` };
     if (l.refs.length !== def.refs.length) {
       const attendu = def.refs.map((r) => (r === "l" ? "une ligne" : "une sous-preuve")).join(", ");
       return { ok: false, message: def.refs.length === 0 ? `${def.nom} ne cite aucune ligne.` : `${def.nom} cite ${attendu}.` };
@@ -486,7 +602,96 @@ class Juge {
         return phi.t === "egal" && memeTerme(phi.g, phi.d) ? { ok: true } : { ok: false, message: "=I donne seulement t = t (le même terme des deux côtés)." };
       case "egalE":
         return this.egalE(i, l, phi);
+      case "strict":
+        return this.strict(i, l, phi);
+      case "necI":
+        return this.necI(i, l, phi);
+      case "necE":
+        return this.necE(i, l, phi);
+      case "necT":
+        return this.necT(i, l, phi);
+      case "necR":
+        return this.necR(i, l, phi);
+      case "posI":
+      case "posE":
+        return this.dualite(i, l, phi);
     }
+  }
+
+  /* ---------- Logique modale ---------- */
+
+  private niveauModal(): number {
+    return { K: 0, T: 1, S4: 2, S5: 3 }[this.sys.modal ?? "K"];
+  }
+
+  private strict(i: number, l: LigneDN, phi: Formule): VerdictLigne {
+    if (l.profondeur === 0) return { ok: false, message: "Une boîte stricte s'ouvre en retrait : elle doit être un cran plus à droite que la ligne d'où elle part." };
+    if (phi.t !== "vrai") return { ok: false, message: "La première ligne d'une boîte stricte est le marqueur ⊤ : une boîte stricte n'a pas d'hypothèse. Écris ⊤, puis importe ce qu'il te faut par □E." };
+    return { ok: true };
+  }
+
+  private necI(i: number, l: LigneDN, phi: Formule): VerdictLigne {
+    const s = this.sousPreuve(i, l.refs[0], "stricte");
+    const attendu: Formule = { t: "un", op: "nec", f: s.fin };
+    if (est(phi, attendu)) return { ok: true };
+    if (est(phi, s.fin)) return { ok: false, message: `La boîte stricte finit par ${txt(s.fin)} : □I donne ${txt(attendu)} (avec le □), pas ${txt(s.fin)} tout court.` };
+    if (phi.t !== "un" || phi.op !== "nec") return { ok: false, message: `□I produit une formule □φ ; ${txt(phi)} n'en est pas une.` };
+    return { ok: false, message: `La boîte stricte finit par ${txt(s.fin)} : □I donne ${txt(attendu)}.` };
+  }
+
+  private necE(i: number, l: LigneDN, phi: Formule): VerdictLigne {
+    const a = this.formuleImportee(i, l.refs[0] as number, "□E");
+    if (a.t !== "un" || a.op !== "nec") {
+      if (est(a, phi)) return { ok: false, message: `□E part d'une formule □φ ; la ligne ${l.refs[0]} (${txt(a)}) n'est pas une nécessité. Importer ${txt(a)} telle quelle demande R□ (système S4 ou S5, et pour □φ seulement).` };
+      return { ok: false, message: `□E part d'une formule □φ ; la ligne ${l.refs[0]} (${txt(a)}) n'en est pas une.` };
+    }
+    if (est(a.f, phi)) return { ok: true };
+    if (est(a, phi)) return { ok: false, message: `□E retire le □ : de ${txt(a)}, on tire ${txt(a.f)}. Garder ${txt(a)} dans la boîte demande R□ (système S4 ou S5).` };
+    return { ok: false, message: `De ${txt(a)}, □E donne ${txt(a.f)}.` };
+  }
+
+  private necT(i: number, l: LigneDN, phi: Formule): VerdictLigne {
+    if (this.niveauModal() < 1) return { ok: false, message: "□T (de □φ, tirer φ) n'est pas valide en K : elle suppose une relation réflexive. Elle est permise dans les systèmes T, S4 et S5 ; ici, ouvre une boîte et utilise □E." };
+    const a = this.formuleDe(i, l.refs[0] as number);
+    if (a.t !== "un" || a.op !== "nec") return { ok: false, message: `□T part d'une formule □φ ; la ligne ${l.refs[0]} (${txt(a)}) n'en est pas une.` };
+    return est(a.f, phi) ? { ok: true } : { ok: false, message: `De ${txt(a)}, □T donne ${txt(a.f)}.` };
+  }
+
+  private necR(i: number, l: LigneDN, phi: Formule): VerdictLigne {
+    if (this.niveauModal() < 2) return { ok: false, message: "R□ (réitérer □φ tel quel dans une boîte stricte) est l'axiome 4 : elle suppose une relation transitive. Elle est permise en S4 et en S5, pas dans ce système." };
+    const a = this.formuleImportee(i, l.refs[0] as number, "R□");
+    const boite = a.t === "un" && a.op === "nec";
+    const s5 = (a.t === "un" && a.op === "pos") || (a.t === "un" && a.op === "non" && a.f.t === "un" && (a.f.op === "nec" || a.f.op === "pos"));
+    if (!boite && !s5) return { ok: false, message: `R□ réitère une formule □φ (et, en S5, ◇φ, ¬□φ ou ¬◇φ) ; la ligne ${l.refs[0]} est ${txt(a)}.` };
+    if (!boite && this.niveauModal() < 3) return { ok: false, message: `Réitérer ${txt(a)} dans une boîte stricte suppose l'axiome 5 (relation euclidienne) : c'est permis en S5 seulement. En S4, on ne réitère que □φ.` };
+    return est(a, phi) ? { ok: true } : { ok: false, message: `R□ recopie la ligne ${l.refs[0]} telle quelle : ${txt(a)}.` };
+  }
+
+  private dualite(i: number, l: LigneDN, phi: Formule): VerdictLigne {
+    const a = this.formuleDe(i, l.refs[0] as number);
+    const nec = (f: Formule): Formule => ({ t: "un", op: "nec", f });
+    const pos = (f: Formule): Formule => ({ t: "un", op: "pos", f });
+    // Les couples (de, vers) de la dualité, dans le sens de chaque règle.
+    const couples: [Formule, Formule][] = [];
+    if (l.regle === "posE") {
+      if (a.t === "un" && a.op === "pos") couples.push([a, nonDe(nec(nonDe(a.f)))]);
+      if (a.t === "un" && a.op === "pos" && a.f.t === "un" && a.f.op === "non") couples.push([a, nonDe(nec(a.f.f))]);
+      if (a.t === "un" && a.op === "non" && a.f.t === "un" && a.f.op === "pos") couples.push([a, nec(nonDe(a.f.f))]);
+    } else {
+      if (a.t === "un" && a.op === "non" && a.f.t === "un" && a.f.op === "nec" && a.f.f.t === "un" && a.f.f.op === "non") couples.push([a, pos(a.f.f.f)]);
+      if (a.t === "un" && a.op === "nec" && a.f.t === "un" && a.f.op === "non") couples.push([a, nonDe(pos(a.f.f))]);
+      if (a.t === "un" && a.op === "non" && a.f.t === "un" && a.f.op === "nec") couples.push([a, pos(nonDe(a.f.f))]);
+    }
+    if (couples.length === 0)
+      return {
+        ok: false,
+        message:
+          l.regle === "posE"
+            ? `◇E part de ◇φ, de ¬◇φ ou de ◇¬φ ; la ligne ${l.refs[0]} est ${txt(a)}.`
+            : `◇I part de ¬□¬φ, de □¬φ ou de ¬□φ ; la ligne ${l.refs[0]} est ${txt(a)}.`,
+      };
+    if (couples.some(([, v]) => est(v, phi))) return { ok: true };
+    return { ok: false, message: `De ${txt(a)}, ${REGLES[l.regle].nom} donne ${couples.map(([, v]) => txt(v)).join(" ou ")}.` };
   }
 
   private hypothese(i: number, l: LigneDN, phi: Formule): VerdictLigne {

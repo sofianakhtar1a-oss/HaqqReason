@@ -789,6 +789,10 @@ ol.lf-liste {
 .lf-barre.est-hypothese {
   position: relative;
 }
+/* Une boîte stricte (logique modale) : barre doublée ; on n'y entre que par □E. */
+.lf-barre.est-stricte {
+  border-left: 4px double color-mix(in srgb, var(--lf-boite) 75%, transparent);
+}
 .lf-ligne-formule {
   display: flex;
   align-items: center;

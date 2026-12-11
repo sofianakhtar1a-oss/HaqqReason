@@ -11,6 +11,35 @@ import type { LangageId } from "../syntaxe/langages";
 import { atomes, signature, variablesLibres } from "../syntaxe/outils";
 import { equivalentes, evaluer, type Valuation } from "../semantique/classique";
 import { equivalentesPO, satisfait, type Structure } from "../semantique/premier-ordre";
+import { equivalentesLibre } from "../semantique/libre";
+import { equivalentesLTL } from "../semantique/temporelle";
+import { resumerModele, validiteDans } from "../exercices/kripke";
+import { alphaEquivalentes } from "../syntaxe/outils";
+
+/** Les langages non classiques et le système dans lequel on compare deux traductions (le plus faible qui convienne). */
+const SYSTEME_DE: Partial<Record<LangageId, "K" | "KD" | "S5" | "S4">> = { modale: "K", deontique: "KD", epistemique: "S5" };
+
+/** L'équivalence de deux formules hors de la logique classique : oui, non (avec une situation qui les sépare), ou inconnu. */
+export function equivalenceNonClassique(R: Formule, A: Formule, langage: LangageId): { verdict: "oui" | "non" | "inconnu"; situation?: string } {
+  if (memeFormule(R, A) || alphaEquivalentes(R, A)) return { verdict: "oui" };
+  const bi: Formule = { t: "bin", op: "eq", g: R, d: A };
+  const systeme = SYSTEME_DE[langage];
+  if (systeme) {
+    const j = validiteDans(bi, systeme);
+    if (j.verdict === "valide") return { verdict: "oui" };
+    if (j.verdict === "non-valide" && j.contreModele) return { verdict: "non", situation: `dans le modèle ${resumerModele(j.contreModele.modele)}, au monde ${j.contreModele.monde}` };
+    return { verdict: "inconnu" };
+  }
+  if (langage === "ltl") {
+    const j = equivalentesLTL(R, A);
+    return j.equivalentes === true ? { verdict: "oui" } : j.equivalentes === false ? { verdict: "non" } : { verdict: "inconnu" };
+  }
+  if (langage === "libre") {
+    const j = equivalentesLibre(R, A, "positive");
+    return j.verdict === "oui" ? { verdict: "oui" } : j.verdict === "non" ? { verdict: "non" } : { verdict: "inconnu" };
+  }
+  return { verdict: "inconnu" };
+}
 
 export type Correction = {
   juste: boolean;
@@ -223,9 +252,21 @@ export function corrigerFormalisation(d: DemandeFormalisation): Correction {
   const R = r.valeur;
   const vocab = verifierVocabulaire(R, A, d.langage, d.dictionnaire);
   if (vocab) return { juste: false, message: "Un symbole ne vient pas du dictionnaire.", details: [vocab], attendue: texteAttendu };
-  const premierOrdre = d.langage === "po" || d.langage === "so" || d.langage === "libre";
+  const premierOrdre = d.langage === "po" || d.langage === "so" || d.langage === "libre" || d.langage === "modale-po";
   if (premierOrdre && variablesLibres(R).size > 0 && variablesLibres(A).size === 0) {
     return { juste: false, message: "Ta formule n'est pas une phrase complète.", details: [diagnosticPortee(R)!], attendue: texteAttendu };
+  }
+  // Équivalence hors de la logique classique (modale, déontique, épistémique, LTL, libre…).
+  const nonClassique = !["prop", "po", "so"].includes(d.langage);
+  if (nonClassique) {
+    const j = equivalenceNonClassique(R, A, d.langage);
+    if (j.verdict === "oui") return reussite(R, A, texteAttendu);
+    return {
+      juste: false,
+      message: "Ta formule ne dit pas la même chose que la phrase.",
+      details: j.situation ? [`Elles diffèrent ${j.situation}.`] : ["Compare-la, morceau par morceau, à la réponse attendue."],
+      attendue: texteAttendu,
+    };
   }
   // Équivalence.
   if (!premierOrdre) {

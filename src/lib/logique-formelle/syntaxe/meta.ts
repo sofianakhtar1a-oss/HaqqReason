@@ -29,7 +29,59 @@ export function symboleSeul(source: string): { texte: string; famille: Famille }
 }
 
 /** Les symboles du métalangage, du plus long au plus court. */
-const SYMBOLES = [":=", "≝", "≡", "≢", "⊨", "⊭", "⊢", "⊬", "∴", "⊩", "⊆", "⊂", "∈", "∉", "∪", "∩", "∅", "…", ",", ";", "{", "}", "Γ", "Δ", "Σ", "Θ", "Λ"];
+const SYMBOLES = [":=", "≝", "≡", "≢", "⊨", "⊭", "⊢", "⊬", "∴", "⊩", "⊆", "⊂", "∈", "∉", "∪", "∩", "∖", "∅", "…", ",", ";", "{", "}", "↦", "⌜", "⌝", "ℕ", "ℤ", "ℚ", "ℝ", "σ", "τ", "Γ", "Δ", "Σ", "Θ", "Λ"];
+/** Les symboles de fonction et de relation des théories (arithmétique, ordres), qu'on peut citer seuls : « {$+$, $×$} ». */
+const GLYPHES_TERMES = new Set(["+", "×", "·", "−", "<", "≤", ">", "≥", "=", "≠", "∼"]);
+/** Les relations (et la soustraction) d'une chaîne de termes : « a < b < c », « e = m(e, e') = e' », « t ∼ s », « k − 1 ». */
+const RELATIONS = ["≤", "≥", "≠", "=", "<", ">", "∼", "≺", "≼", "≻", "−"];
+/** Les indices et exposants littéraux (xₙ, cⁿ, aᵢ) et la barre des numéraux (n̄) : on les ôte pour lire le terme. */
+const DECORATIONS = /[ₙₘᵢⱼₖₚ⁰¹²³⁴⁵⁶⁷⁸⁹ⁿⁱᵏ⁺⁻\u0304\u0305]/g;
+
+/** Un terme décoré d'indices littéraux, d'exposants ou d'une barre (« $aₙ$ », « $cⁿ$ », « $n̄$ ») ; null sinon. */
+function termeDecore(source: string, langage: LangageId): MorceauMeta | null {
+  const s = source.trim();
+  if (!LANGAGES[langage].premierOrdre || !DECORATIONS.test(s)) return null;
+  DECORATIONS.lastIndex = 0;
+  const nu = s.replace(DECORATIONS, "");
+  if (!nu || !/^[a-z0-9]/.test(nu)) return null;
+  const t = analyserTerme(nu, langage);
+  return t.ok ? { t: "terme", texte: s } : null;
+}
+
+/** Une chaîne de termes reliés par des relations (que le langage n'écrit pas comme une seule formule) ; null sinon. */
+function chaineDeTermes(source: string, langage: LangageId): MorceauMeta[] | null {
+  if (!LANGAGES[langage].premierOrdre) return null;
+  const morceaux: MorceauMeta[] = [];
+  let courant = "";
+  let profondeur = 0;
+  const terme = () => {
+    const t = analyserTerme(courant.trim(), langage);
+    if (!t.ok) {
+      const d = termeDecore(courant, langage);
+      if (!d) return false;
+      morceaux.push(d);
+      courant = "";
+      return true;
+    }
+    morceaux.push({ t: "terme", texte: ecrireTerme(t.valeur) });
+    courant = "";
+    return true;
+  };
+  for (let i = 0; i < source.length; i++) {
+    const c = source[i];
+    if (c === "(") profondeur++;
+    else if (c === ")") profondeur--;
+    const r = profondeur === 0 ? RELATIONS.find((x) => source.startsWith(x, i)) : undefined;
+    if (r && !(r === "<" && /[-=>]/.test(source[i + 1] ?? "")) && !(r === ">" && /[-=<]/.test(source[i - 1] ?? ""))) {
+      if (!terme()) return null;
+      morceaux.push({ t: "meta", texte: r });
+      continue;
+    }
+    courant += c;
+  }
+  if (!terme()) return null;
+  return morceaux.length >= 3 ? morceaux : null;
+}
 const OUVRANTES = new Set(["(", "[", "⟨", "<"]);
 const FERMANTES = new Set([")", "]", "⟩", ">"]);
 
@@ -48,7 +100,7 @@ function decouper(source: string): { texte: string; meta: boolean }[] {
     else if (FERMANTES.has(c) && !(c === ">" && /[-=<]/.test(source[i - 1] ?? "")) && profondeur > 0) profondeur--;
     if (profondeur === 0) {
       // Γ, Γ', Γ₀, Δ₁' : les ensembles de formules, avec indices et primes.
-      const ensemble = /^[ΓΔΣΘΛ](?:_?[0-9₀-₉]+)?'*/.exec(source.slice(i));
+      const ensemble = /^[ΓΔΣΘΛ](?:_?[0-9₀-₉ₙₘᵢⱼₖ]+)?'*/.exec(source.slice(i));
       if (ensemble) {
         pousser();
         sortie.push({ texte: ensemble[0], meta: true });
@@ -78,13 +130,16 @@ export function analyserMeta(source: string, langage: LangageId): MorceauMeta[] 
   if (direct.ok) return [{ t: "formule", f: direct.valeur }];
   const seul = symboleSeul(source);
   if (seul) return [{ t: "symbole", ...seul }];
+  if (GLYPHES_TERMES.has(source.trim())) return [{ t: "meta", texte: source.trim() }];
+  const decore = termeDecore(source, langage);
+  if (decore) return [decore];
   // Au premier ordre, un terme seul : « la constante $socrate$ », « le terme $f(x)$ ».
   if (LANGAGES[langage].premierOrdre) {
     const t = analyserTerme(source.trim(), langage);
     if (t.ok) return [{ t: "terme", texte: ecrireTerme(t.valeur) }];
   }
   const morceaux = decouper(source);
-  if (!morceaux.some((m) => m.meta)) return null;
+  if (!morceaux.some((m) => m.meta)) return chaineDeTermes(source, langage);
   const sortie: MorceauMeta[] = [];
   for (const m of morceaux) {
     if (m.meta) {
@@ -101,8 +156,22 @@ export function analyserMeta(source: string, langage: LangageId): MorceauMeta[] 
       sortie.push({ t: "symbole", ...s });
       continue;
     }
+    if (GLYPHES_TERMES.has(m.texte)) {
+      sortie.push({ t: "meta", texte: m.texte });
+      continue;
+    }
+    const decoreM = termeDecore(m.texte, langage);
+    if (decoreM) {
+      sortie.push(decoreM);
+      continue;
+    }
     const t = LANGAGES[langage].premierOrdre ? analyserTerme(m.texte, langage) : null;
-    if (!t?.ok) return null;
+    if (!t?.ok) {
+      const chaine = chaineDeTermes(m.texte, langage);
+      if (!chaine) return null;
+      sortie.push(...chaine);
+      continue;
+    }
     sortie.push({ t: "terme", texte: ecrireTerme(t.valeur) });
   }
   return sortie;

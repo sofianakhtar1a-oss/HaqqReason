@@ -207,7 +207,7 @@ export function corrigerDeduction(e: Extract<Exercice, { type: "deduction" }>, l
     lignes,
     e.premisses.map((p) => lire(p, l)),
     lire(e.conclusion, l),
-    { langage: l, derivees: Boolean(e.derivees), intuitionniste: Boolean(e.intuitionniste), interdites: e.interdites },
+    { langage: l, derivees: Boolean(e.derivees), intuitionniste: Boolean(e.intuitionniste), interdites: e.interdites, modal: e.modal },
   );
 }
 

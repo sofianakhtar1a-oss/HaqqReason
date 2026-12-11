@@ -88,7 +88,8 @@ function ariteDe(f: Formule, X: string): number {
     } else if (g.t === "quant" && g.v !== X) parcourir(g.f);
   };
   parcourir(f);
-  return Math.max(n, 1);
+  // Une variable propositionnelle quantifiée (∀X X) est d'arité 0 : elle vaut le vrai ou le faux.
+  return n >= 0 ? n : 1;
 }
 
 /** M, g ⊨ φ : la satisfaction de Tarski (premier ordre ; second ordre plein sur un domaine fini). */
@@ -291,6 +292,11 @@ export type JugementPO = { verdict: "oui" | "non" | "inconnu"; contreModele?: St
 export function consequencePO(premisses: Formule[], conclusion: Formule): JugementPO {
   const M = contreModele(premisses, conclusion, 3);
   if (M) return { verdict: "non", contreModele: M };
+  // Le prouveur ne connaît pas le second ordre : sans contre-modèle fini, on ne tranche pas.
+  if ([...premisses, conclusion].some(secondOrdre)) {
+    const M4 = contreModele(premisses, conclusion, 4);
+    return M4 ? { verdict: "non", contreModele: M4 } : { verdict: "inconnu" };
+  }
   const v = prouveur([...premisses, { t: "un", op: "non", f: conclusion }]);
   if (v === "insatisfiable") return { verdict: "oui" };
   const M4 = contreModele(premisses, conclusion, 4);
@@ -300,9 +306,36 @@ export function consequencePO(premisses: Formule[], conclusion: Formule): Jugeme
   return { verdict: "inconnu" };
 }
 
+/** La formule quantifie-t-elle sur des propriétés (variable en majuscule) ? */
+function secondOrdre(f: Formule): boolean {
+  switch (f.t) {
+    case "quant":
+      return /^[A-Z]/.test(f.v) || secondOrdre(f.f);
+    case "un":
+      return secondOrdre(f.f);
+    case "bin":
+      return secondOrdre(f.g) || secondOrdre(f.d);
+    default:
+      return false;
+  }
+}
+
+/**
+ * L'équivalence au second ordre (plein) : un contre-modèle fini la réfute ; sinon, si aucune structure de 1 à 4
+ * éléments ne les sépare, on les tient pour équivalentes (`fini` le signale). Le second ordre plein n'a pas de
+ * procédure complète : c'est la meilleure garantie possible, et elle suffit aux formules d'exercices.
+ */
+export function equivalentesSO(a: Formule, b: Formule): JugementPO & { fini?: boolean } {
+  if (memeFormule(a, b) || alphaEquivalentes(a, b)) return { verdict: "oui" };
+  const [ca, cb] = clore(a, b);
+  const M = chercherModele([{ t: "un", op: "non", f: { t: "bin", op: "eq", g: ca, d: cb } }], 4, 60000, 6000);
+  return M ? { verdict: "non", contreModele: M } : { verdict: "oui", fini: true };
+}
+
 /** Deux formules sont-elles logiquement équivalentes ? (Les variables libres sont traitées comme des constantes.) */
 export function equivalentesPO(a: Formule, b: Formule): JugementPO {
   if (memeFormule(a, b) || alphaEquivalentes(a, b)) return { verdict: "oui" };
+  if (secondOrdre(a) || secondOrdre(b)) return equivalentesSO(a, b);
   const [ca, cb] = clore(a, b);
   const bi: Formule = { t: "bin", op: "eq", g: ca, d: cb };
   return consequencePO([], bi);

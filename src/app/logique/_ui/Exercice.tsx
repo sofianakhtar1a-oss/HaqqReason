@@ -34,6 +34,7 @@ import { enregistrerReponse, noterAide, reussi, useLogique } from "@/lib/logique
 import { utiliser } from "@/lib/client/premium";
 import { ChampFormule } from "./ChampFormule";
 import { BoutonVerifier, Boutons } from "./Commandes";
+import { corrigerEquivalenceLibre, corrigerValiditeLibre } from "@/lib/logique-formelle/exercices/libre";
 import {
   estPremierOrdre,
   ReponseContremodele,
@@ -50,6 +51,7 @@ import { ReponseCadre, ReponseConstruireKripke, ReponseMonde, ReponseMondes, Rep
 import { ReponseConsequenceN, ReponseFloue, ReponseForce, ReponseProuvableInt, ReponseTableN, ReponseTautologieN, ReponseValeurN, SolutionValeurs } from "./ExercicesValeurs";
 import { ReponseCtl, ReponseInstants, ReponseTrace, ReponseValideLtl, SolutionTemps } from "./ExercicesTemps";
 import { ReponseAcceptation, ReponseAlcExtension, ReponseAlcSat, ReponseAlcSubsomption, ReponseDung, ReponseEnsemble, ReponseEtiquetage, SolutionArguments } from "./ExercicesArguments";
+import { ReponseCarre, ReponseCategorique, ReponseInference, ReponseOpposition, ReponseSyllogisme, ReponseVenn, SolutionTermes } from "./ExercicesTermes";
 import { ArbreRefutationInteractif, EditeurHilbert, ResolutionInteractive, SequentInteractif } from "./Constructions";
 import { EditeurPreuve } from "./EditeurPreuve";
 import { Formule } from "./Formule";
@@ -107,6 +109,12 @@ const INTITULES: Record<Exercice["type"], string> = {
   "alc-sat": "Ce concept est-il satisfiable ?",
   "alc-subsomption": "Subsomption",
   "alc-extension": "L'extension d'un concept",
+  categorique: "Reconnaître la forme d'une proposition",
+  opposition: "La relation sur le carré",
+  carre: "Vraie, fausse ou indéterminée ?",
+  inference: "Une inférence immédiate",
+  syllogisme: "Analyser un syllogisme",
+  venn: "Dessiner un diagramme de Venn",
 };
 
 function Retour({ v, points, l }: { v: Verdict; points: number | null; l: LangageId }) {
@@ -303,8 +311,30 @@ function Reponse({ e, l, onVerdict, verrouille }: { e: Exercice; l: LangageId; o
         </>
       );
     case "validite":
+      if (l === "libre")
+        return (
+          <>
+            <Boutons
+              verrouille={verrouille}
+              choix={[
+                { t: "Valide", f: () => onVerdict(corrigerValiditeLibre(e.premisses, e.conclusion, true, e.variante)) },
+                { t: "Non valide", f: () => onVerdict(corrigerValiditeLibre(e.premisses, e.conclusion, false, e.variante)) },
+              ]}
+            />
+          </>
+        );
       return estPremierOrdre(l) ? <ReponseValiditePO e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} /> : <ReponseValidite e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
     case "equivalence":
+      if (l === "libre")
+        return (
+          <Boutons
+            verrouille={verrouille}
+            choix={[
+              { t: "Équivalentes", f: () => onVerdict(corrigerEquivalenceLibre(e.a, e.b, true, e.variante)) },
+              { t: "Pas équivalentes", f: () => onVerdict(corrigerEquivalenceLibre(e.a, e.b, false, e.variante)) },
+            ]}
+          />
+        );
       return estPremierOrdre(l) ? <ReponseEquivalencePO e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} /> : <ReponseEquivalence e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
     case "formaliser":
       return <ReponseFormaliser e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
@@ -417,6 +447,18 @@ function Reponse({ e, l, onVerdict, verrouille }: { e: Exercice; l: LangageId; o
       return <ReponseAlcSubsomption e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
     case "alc-extension":
       return <ReponseAlcExtension e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "categorique":
+      return <ReponseCategorique e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "opposition":
+      return <ReponseOpposition e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "carre":
+      return <ReponseCarre e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "inference":
+      return <ReponseInference e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "syllogisme":
+      return <ReponseSyllogisme e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
+    case "venn":
+      return <ReponseVenn e={e} l={l} onVerdict={onVerdict} verrouille={verrouille} />;
   }
 }
 
@@ -636,7 +678,7 @@ function ReponseDeduction({ e, l, onVerdict, verrouille }: { e: Extract<Exercice
       <EditeurPreuve
         premisses={e.premisses}
         conclusion={e.conclusion}
-        reglages={{ l, derivees: Boolean(e.derivees), intuitionniste: Boolean(e.intuitionniste), interdites: e.interdites }}
+        reglages={{ l, derivees: Boolean(e.derivees), intuitionniste: Boolean(e.intuitionniste), interdites: e.interdites, modal: e.modal }}
         desactive={verrouille}
         onVerdict={(_v, ls) => setLignes(ls)}
       />
@@ -798,7 +840,7 @@ function ReponseNombre({ e, l, onVerdict, verrouille }: { e: Extract<Exercice, {
 
 function Solution({ e, l }: { e: Exercice; l: LangageId }) {
   const titre = <p className="lf-h3" style={{ marginTop: "1rem" }}>La solution</p>;
-  const po = SolutionPO({ e, l }) ?? SolutionKripke({ e, l }) ?? SolutionValeurs({ e, l }) ?? SolutionTemps({ e, l }) ?? SolutionArguments({ e, l });
+  const po = SolutionPO({ e, l }) ?? SolutionKripke({ e, l }) ?? SolutionValeurs({ e, l }) ?? SolutionTemps({ e, l }) ?? SolutionArguments({ e, l }) ?? SolutionTermes({ e, l });
   if (po)
     return (
       <>

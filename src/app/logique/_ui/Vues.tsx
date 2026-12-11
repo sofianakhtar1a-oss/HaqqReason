@@ -132,7 +132,7 @@ function etiquette(f: FormuleAST): string {
   }
 }
 
-export function ArbreVue({ f, l = "prop" }: { f: string; l?: LangageId }) {
+export function ArbreVue({ f, l = "prop", legende }: { f: string; l?: LangageId; legende?: string }) {
   const phi = useMemo(() => lire(f, l), [f, l]);
   const { racine, largeur, hauteur } = useMemo(() => {
     let feuille = 0;
@@ -176,6 +176,11 @@ export function ArbreVue({ f, l = "prop" }: { f: string; l?: LangageId }) {
         {traits}
         {noeuds}
       </svg>
+      {legende && (
+        <figcaption className="lf-legende">
+          <TexteSur t={legende} l={l} />
+        </figcaption>
+      )}
     </figure>
   );
 }
@@ -193,9 +198,28 @@ export function texteRefs(refs: Ref[]): string {
   return refs.map((r) => (typeof r === "number" ? String(r) : `${r.de}–${r.a}`)).join(", ");
 }
 
-export function PreuveVue({ lignes, premisses, conclusion, l = "prop", derivees, legende }: { lignes: LignePreuve[]; premisses: string[]; conclusion: string; l?: LangageId; derivees?: boolean; legende?: string }) {
+export function PreuveVue({
+  lignes,
+  premisses,
+  conclusion,
+  l = "prop",
+  derivees,
+  modal,
+  legende,
+}: {
+  lignes: LignePreuve[];
+  premisses: string[];
+  conclusion: string;
+  l?: LangageId;
+  derivees?: boolean;
+  modal?: "K" | "T" | "S4" | "S5";
+  legende?: string;
+}) {
   const lds: LigneDN[] = lignes.map(([formule, profondeur, regle, ...refs]) => ({ formule, profondeur, regle, refs }));
-  const verdict = useMemo(() => jugerPreuve(lds, premisses.map((p) => lire(p, l)), lire(conclusion, l), { langage: l, derivees: Boolean(derivees), intuitionniste: false }), [lds, premisses, conclusion, l, derivees]);
+  const verdict = useMemo(
+    () => jugerPreuve(lds, premisses.map((p) => lire(p, l)), lire(conclusion, l), { langage: l, derivees: Boolean(derivees), intuitionniste: false, modal }),
+    [lds, premisses, conclusion, l, derivees, modal],
+  );
   return (
     <figure className="lf-preuve-fitch">
       <LignesFitch lignes={lds} l={l} verdicts={verdict.lignes.map((v) => v.ok)} />
@@ -204,21 +228,35 @@ export function PreuveVue({ lignes, premisses, conclusion, l = "prop", derivees,
   );
 }
 
+/**
+ * Pour chaque ligne, les sous-preuves ouvertes (profondeurs 1 à n) qui sont des boîtes strictes de la logique modale :
+ * leur barre est doublée, pour qu'on voie d'un coup d'œil où l'on ne peut importer que par □E.
+ */
+export function barresStrictes(lignes: LigneDN[]): boolean[][] {
+  const pile: boolean[] = [];
+  return lignes.map((ligne) => {
+    pile.length = ligne.profondeur;
+    if (ligne.profondeur > 0 && (ligne.regle === "hyp" || ligne.regle === "strict")) pile[ligne.profondeur - 1] = ligne.regle === "strict";
+    return Array.from({ length: ligne.profondeur }, (_, k) => Boolean(pile[k]));
+  });
+}
+
 export function LignesFitch({ lignes, l, verdicts }: { lignes: LigneDN[]; l: LangageId; verdicts?: boolean[] }) {
   const derniereProfondeur = (i: number) => lignes[i].profondeur;
+  const strictes = barresStrictes(lignes);
   return (
     <div role="list">
       {lignes.map((ligne, i) => {
         const hyp = ligne.regle === "hyp";
         const finPremisses = hyp && ligne.profondeur === 0 && (i === lignes.length - 1 || lignes[i + 1].regle !== "hyp" || lignes[i + 1].profondeur > 0);
-        const estHypOuverture = hyp && ligne.profondeur > 0;
+        const estHypOuverture = (hyp || ligne.regle === "strict") && ligne.profondeur > 0;
         return (
           <div key={i} role="listitem" className={`lf-ligne ${estHypOuverture || finPremisses ? "est-hypothese" : ""} ${verdicts ? (verdicts[i] ? "est-juste" : "est-fausse") : ""}`}>
             <span className="lf-ligne-num">{i + 1}</span>
             <span className="lf-ligne-corps">
               <span className="lf-barre" />
               {Array.from({ length: derniereProfondeur(i) }, (_, k) => (
-                <span key={k} className="lf-barre" />
+                <span key={k} className={`lf-barre${strictes[i][k] ? " est-stricte" : ""}`} />
               ))}
               <span className="lf-ligne-formule">{typeof ligne.formule === "string" ? <Formule f={ligne.formule} l={l} /> : <Formule f={ligne.formule} l={l} />}</span>
             </span>
