@@ -28,10 +28,8 @@ export const refuter: Chapitre = {
     { id: "repondre", nom: "Répondre à une objection : reformuler, situer, répondre, conclure" },
     { id: "objection", nom: "L'objection, genre dont la réfutation est une espèce ; la critique interne" },
     { id: "replique", nom: "Répliquer sans céder : les trois types de réplique" },
-    { id: "autocontradiction", nom: "Les espèces d'autocontradiction : sémantique, pragmatique, conceptuelle" },
     { id: "comprendre", nom: "Comprendre avant de critiquer : vocabulaire, reconstruction, charité élargie" },
     { id: "differences", nom: "Réfuter une analogie ou une induction par les différences" },
-    { id: "exclusion", nom: "Réfuter les rivales : la justification par exclusion" },
     { id: "holisme", nom: "Duhem et Quine : réfuter un ensemble, hypothèses auxiliaires" },
   ],
   sections: [
@@ -164,7 +162,7 @@ export const refuter: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Écarter le monstre", t: "« Ce n'est pas un vrai *A*. » Parade **dangereuse** : si l'on exclut tout cas défavorable par définition, la thèse devient infalsifiable (le « vrai Écossais », voir « Les sophismes »). Légitime seulement si l'on **justifie indépendamment** l'exclusion." },
+            { titre: "Écarter le monstre", t: "« Ce n'est pas un vrai *A*. » Parade **dangereuse** : si l'on exclut tout cas défavorable par définition, la thèse devient infalsifiable (le « vrai Écossais », voir le chapitre « Les sophismes : les reconnaître, y répondre »). Légitime seulement si l'on **justifie indépendamment** l'exclusion." },
             { titre: "Restreindre la thèse", t: "« Tous les *A* **qui sont de telle sorte** sont *B*. » Honnête, si la condition est dite et motivée ; la thèse y perd en généralité, elle y gagne en vérité." },
             { titre: "Réviser le concept", t: "On change la définition d'un terme pour que le cas tombe dehors ou dedans. Légitime quand la définition était défectueuse ; abusif quand elle n'est changée que pour sauver la thèse." },
             { titre: "Contester le cas", t: "« Votre cas n'est pas tel que vous le décrivez. » On vérifie ses faits : c'est la première chose à examiner." },
@@ -260,7 +258,7 @@ export const refuter: Chapitre = {
         {
           b: "piege",
           titre: "les faux absurdes",
-          t: "Deux fautes menacent la méthode. **La conséquence n'est pas vraiment entraînée** : « si on autorise cela, on finira par tout autoriser » est une pente glissante, non une réduction (voir « Les sophismes »). **L'absurde est de goût** : une conséquence qui ne plaît pas n'est pas pour autant contradictoire ni inacceptable pour l'adversaire. Pour que la réduction pèse, l'inacceptabilité doit être **reconnue par lui**, non seulement par toi.",
+          t: "Deux fautes menacent la méthode. **La conséquence n'est pas vraiment entraînée** : « si on autorise cela, on finira par tout autoriser » est une pente glissante, non une réduction (voir le chapitre « Les sophismes : les reconnaître, y répondre »). **L'absurde est de goût** : une conséquence qui ne plaît pas n'est pas pour autant contradictoire ni inacceptable pour l'adversaire. Pour que la réduction pèse, l'inacceptabilité doit être **reconnue par lui**, non seulement par toi.",
         },
       ],
     },
@@ -402,7 +400,7 @@ export const refuter: Chapitre = {
         {
           b: "piege",
           titre: "le distinguo de fuite",
-          t: "Distinguer est légitime quand l'ambiguïté est **réelle** et quand on dit **ce qui change**. Distinguer à tout bout de champ, sans jamais choisir de sens, est une dérobade (voir l'équivoque, dans « Les sophismes »). Si l'adversaire te met au défi de choisir, choisis.",
+          t: "Distinguer est légitime quand l'ambiguïté est **réelle** et quand on dit **ce qui change**. Distinguer à tout bout de champ, sans jamais choisir de sens, est une dérobade (voir l'équivoque, dans le chapitre « Les sophismes : les reconnaître, y répondre »). Si l'adversaire te met au défi de choisir, choisis.",
         },
         {
           b: "h",
@@ -427,43 +425,11 @@ export const refuter: Chapitre = {
         {
           b: "piege",
           titre: "rétorsion et « toi aussi »",
-          t: "La rétorsion vise le **contenu** ou l'**acte d'asserter**. « Tu ne fais pas toi-même ce que tu dis » vise la **personne** : c'est le *tu quoque*, qui ne dit rien de la vérité de la thèse (voir « Les sophismes »). De plus, la rétorsion montre qu'une thèse **ne peut être soutenue telle quelle**, non que son contraire est vrai ; et l'adversaire peut la reformuler en l'excluant de sa propre portée.",
-        },
-        {
-          b: "h",
-          t: "Les espèces d'autocontradiction",
+          t: "La rétorsion vise le **contenu** ou l'**acte d'asserter**. « Tu ne fais pas toi-même ce que tu dis » vise la **personne** : c'est le *tu quoque*, qui ne dit rien de la vérité de la thèse (voir le chapitre « Les sophismes : les reconnaître, y répondre »). De plus, la rétorsion montre qu'une thèse **ne peut être soutenue telle quelle**, non que son contraire est vrai ; et l'adversaire peut la reformuler en l'excluant de sa propre portée.",
         },
         {
           b: "p",
-          t: "La rétorsion exploite une autocontradiction ; Panis en dresse une classification, qui dit sur **quoi** la thèse se heurte.",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Sémantique", t: "L'énoncé se contredit **explicitement** : il oppose le sujet et le prédicat (« certains cygnes noirs ne sont pas des cygnes ») ou plusieurs prédicats (« les cygnes sont blancs et non blancs »). Elle seule repose sur le contenu explicite ; c'est pourquoi la logique déductive peut la traiter seule, et que la preuve par l'absurde des mathématiques l'emploie." },
-            { titre: "Pragmatique (performative)", t: "Le contenu de l'énoncé est en conflit avec l'**acte** ou l'intention d'énonciation : « je ne parle aucun mot de français » (dit en français), « je ne prétends pas à la validité » (dit pour être cru). Apel et Hintikka en ont fait un outil ; le *cogito* se lit comme une impossibilité performative (douter qu'on pense, c'est penser). Certaines contradictions performatives sont purement **subjectives** : pour qui juge « je suis un poète » prétentieux, l'énonciation contredit une modestie, ce qui n'a de force que relativement à la norme du locuteur." },
-            { titre: "Conceptuelle", t: "Le contenu de l'énoncé s'oppose à **lui-même**, sans qu'on ait besoin d'un locuteur, mais ses termes ne sont pas explicitement contradictoires. Deux espèces : **autoréférentielle** (« cette proposition ne prétend pas à la validité ») et **dialectique** (voir ci-dessous)." },
-            { titre: "Dialectique", t: "Une thèse est dialectiquement autocontradictoire si, appliquée à elle-même, elle nie un présupposé de toute proposition : la prétention à la validité, la non-contradiction. Exemples : « le principe de non-contradiction est faux », « tout énoncé est faux », « tout est hypothétique » (appliqué à lui-même : « cette proposition est hypothétique »). Le scepticisme global et le relativisme absolu en sont des cas : l'auto-application les détruit. Le terme est celui de Panis, qui s'inspire de Hösle." },
-          ],
-        },
-        {
-          b: "h",
-          t: "Deux sortes de contradiction performative",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Contingente", t: "L'énoncé contredit une propriété **accidentelle** du locuteur : « je ne parle aucun mot de français » n'est pas contradictoire en soi, car on peut énoncer sans parler français. Le défaut se répare en changeant d'énoncé ou de langue." },
-            { titre: "Transcendantale", t: "L'énoncé contredit une condition **nécessaire** de toute énonciation : « je suis incapable de m'exprimer » nie ce qu'il faut pour le dire. Le défaut est irrémédiable, d'où la force de ce type d'argument dans les preuves réflexives (Apel, fondation ultime ou *Letztbegründung*)." },
-          ],
-        },
-        {
-          b: "liste",
-          items: [
-            "**Autoréférentielle et dialectique** se traduisent parfois l'une dans l'autre (« cette proposition ne prétend pas à la validité » et « aucune proposition ne prétend à la validité »), mais toute autoréférentielle n'est pas dialectique : « cette proposition n'est pas écrite en français », écrite en français, est fausse par le seul fait de son écriture, sans contredire aucun présupposé général des propositions.",
-            "**Conceptuelle ⇒ performative**, dès qu'un locuteur réel assume l'énoncé (« toute affirmation est incompréhensible » : en l'affirmant, on se contredit). La réciproque est fausse : « je suis muet », dit à voix haute, contredit l'acte de parole sans être conceptuellement contradictoire, car la parole n'est pas une condition de l'énoncé (on pourrait l'écrire).",
-            "**Seule la sémantique repose sur du contenu explicite.** Les autres exigent d'expliciter ce qu'on a laissé sous-entendu : l'acte d'énonciation (« je ne parle pas français »), ou un présupposé général (« aucune proposition ne prétend à la validité » suppose que toute proposition y prétend). Pour « cette proposition est fausse », il faut expliciter « toute proposition prétend à la validité » ; on retrouve alors l'oscillation du Menteur (voir « Le Menteur et ses variantes » dans la logique des paradoxes).",
-          ],
+          t: "La rétorsion exploite une autocontradiction. Panis en dresse une classification (sémantique, pragmatique, autoréférentielle, dialectique), qui dit sur **quoi** la thèse se heurte : voir « La preuve réflexive et le critère de présupposition » dans « Justifier une thèse : de la preuve à la démonstration dialectique ».",
         },
         {
           b: "h",
@@ -487,7 +453,7 @@ export const refuter: Chapitre = {
         },
         {
           b: "p",
-          t: "On peut tout **concéder** à l'adversaire, y compris sa prémisse, et dire : « même si c'est vrai, cela ne soutient pas ta conclusion. » C'est la réponse à l'*ignoratio elenchi* (voir « Les sophismes ») ; c'est aussi une attaque **de coupure**. Elle est d'autant plus forte qu'on **explique** ce qui manque.",
+          t: "On peut tout **concéder** à l'adversaire, y compris sa prémisse, et dire : « même si c'est vrai, cela ne soutient pas ta conclusion. » C'est la réponse à l'*ignoratio elenchi* (voir le chapitre « Les sophismes : les reconnaître, y répondre ») ; c'est aussi une attaque **de coupure**. Elle est d'autant plus forte qu'on **explique** ce qui manque.",
         },
         {
           b: "cartes",
@@ -719,7 +685,7 @@ export const refuter: Chapitre = {
         },
         {
           b: "p",
-          t: "L'**homme de paille** consiste à réfuter une version **déformée** de la position de l'autre, plus facile à abattre. Il n'est pas toujours malhonnête : on le commet par précipitation ou par partialité. Les déformations courantes :",
+          t: "L'**homme de paille** (voir sa fiche dans le chapitre « Les sophismes : les reconnaître, y répondre ») réfute une version **déformée** de la position de l'autre. Il n'est pas toujours malhonnête : on le commet par précipitation ou par partialité. Les déformations courantes :",
         },
         {
           b: "cartes",
@@ -844,20 +810,11 @@ export const refuter: Chapitre = {
         },
         {
           b: "h",
-          t: "Répliquer sans céder : trois types de réplique",
+          t: "Répliquer sans céder",
         },
         {
-          b: "def",
-          titre: "réplique",
-          t: "Au sens strict que Panis donne au mot, une **réplique** est un argument qui établit qu'une objection **n'est pas fondée**, sans changer la position défendue. Modifier sa position (la restreindre, y ajouter une hypothèse) n'est pas répliquer : toute modification, même infime, admet que l'objection était en partie pertinente, et la position modifiée est une **autre** position (le critère de préférence de la démonstration dialectique peut d'ailleurs comparer des variantes d'une même théorie). Ce n'est pas un défaut, on gagne souvent à réviser, mais il faut le dire. Dans les manières de répondre à un contre-exemple (voir plus haut), contester le cas ou assumer la conséquence sont des répliques ; restreindre la thèse ou réviser le concept sont des révisions.",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Type 1 : l'objection n'est pas applicable", t: "Elle ne touche aucune prétention de la position : c'est un hors-sujet au sens de la pertinence. On ne reproche pas à la relativité générale de ne pas prédire le développement des bactéries, ni à la physique newtonienne de ne pas unifier mécanique quantique et relativité générale (elle ignore les quanta), ni à l'état de nature de ne pas résoudre la guerre entre nations (les nations n'y existent pas)." },
-            { titre: "Type 2 : l'objection est applicable, mais la position y répond déjà", t: "Ou bien l'objection ne contredit pas réellement ses énoncés. Exemple : vers 1747, le mouvement de l'apside lunaire semblait contredire la loi de la gravitation (le calcul donnait la moitié de la valeur observée) ; Clairaut montra en 1749 que le désaccord venait d'une approximation trop grossière du calcul : la loi de Newton rendait bien compte du mouvement." },
-            { titre: "Type 3 : l'objection est applicable, la position n'y répond pas, mais ses fondements sont erronés ou insuffisants", t: "Exemple : en 2011, l'expérience OPERA mesurait des neutrinos plus rapides que la lumière, ce qui contredisait la relativité restreinte ; l'écart venait d'un défaut de connexion d'une fibre optique, c'est-à-dire d'une observation erronée. Autre cas : l'hypothèse du Malin Génie de Descartes s'applique à toute prédication assertive et n'est peut-être pas réfutable, mais elle n'est qu'une hypothèse sans appui propre : elle montre une possibilité logique, non une raison de douter." },
-          ],
+          b: "p",
+          t: "Au sens strict que Panis donne au mot, une **réplique** établit qu'une objection **n'est pas fondée**, sans changer la position défendue ; ses trois types (objection non applicable, déjà traitée, mal fondée) sont décrits dans « Justifier une thèse : de la preuve à la démonstration dialectique », section « Comparer les positions : objection, réplique, problème, critère de préférence ». Modifier sa position (la restreindre, y ajouter une hypothèse) n'est donc pas répliquer : c'est une révision, qui admet que l'objection était en partie pertinente. Ce n'est pas un défaut, on gagne souvent à réviser, mais il faut le dire. Dans les manières de répondre à un contre-exemple (voir plus haut), contester le cas ou assumer la conséquence sont des répliques ; restreindre la thèse ou réviser le concept sont des révisions.",
         },
         {
           b: "rem",
@@ -903,7 +860,7 @@ export const refuter: Chapitre = {
             "Les **armes** : contre-exemple (et ses parades), réduction à l'absurde (qui montre une incohérence, non son origine), parallèle et « prouve trop », distinction, rétorsion, mise au jour d'une prémisse cachée, contestation de la pertinence, dilemme (et ses trois parades).",
             "La **charge de la preuve** pèse sur qui avance ou s'écarte du présumé ; douter n'est pas nier ; le renversement et l'exigence de preuve infinie sont deux abus symétriques.",
             "La **charité** (homme d'acier) précède la réfutation ; l'homme de paille la vide de sens ; la **concession** précise ce qu'on accorde et ce qu'on refuse.",
-            "**Répondre** à une objection : reformuler, situer, répondre, conclure.",
+            "**Répondre** à une objection : reformuler, situer, répondre, conclure ; **répliquer** sans changer de position n'est pas **réviser** (les trois types de réplique sont dans « Justifier une thèse : de la preuve à la démonstration dialectique »).",
           ],
         },
         {
@@ -1100,32 +1057,11 @@ export const refuter: Chapitre = {
       o("Elle oppose simplement à la thèse la thèse contraire.", "Ce n'est pas une objection au sens strict : une divergence ne montre pas que la position échoue à ses propres exigences."),
       o("Elle consiste à réfuter une à une toutes les théories rivales.", "C'est la justification par exclusion, qui est une autre démarche."),
     ]),
-    qcm("r42", 3, ["replique"], "On reproche à la relativité générale de ne pas prédire le développement des bactéries. Quelle est la réplique qui convient ?", [
-      o("L'objection n'est pas applicable : ce domaine ne fait pas partie des prétentions de la théorie (réplique de type 1).", "On ne peut reprocher à une position un problème qui n'entre pas dans ses prétentions.", true),
-      o("Modifier la théorie pour qu'elle traite les bactéries.", "Ce serait céder à une objection qui ne porte pas, et changer de position."),
-      o("Répondre que l'objecteur ne comprend rien à la physique.", "C'est une attaque contre la personne, qui n'examine pas l'objection."),
-    ]),
     vf("r43", 3, ["replique"], "Restreindre sa thèse devant une objection est une réplique au sens strict : la position reste la même.", false, "Restreindre admet que l'objection était en partie pertinente et donne une autre position. Une réplique au sens strict établit que l'objection n'est pas fondée sans rien changer à la position."),
     qcm("r44", 4, ["replique"], "En 2011, une expérience mesure des neutrinos plus rapides que la lumière, ce qui contredit la relativité restreinte ; l'écart venait d'un défaut de connexion d'une fibre optique. De quel type est la réplique ?", [
       o("Type 3 : l'objection est applicable et la théorie n'y répond pas, mais l'objection repose sur une observation erronée.", "Le désaccord disparaît parce que la mesure était fautive, non parce que la théorie y répondait.", true),
       o("Type 1 : l'objection n'est pas applicable.", "Elle l'est : la vitesse de la lumière est bien l'une des prétentions de la théorie."),
       o("Type 2 : la théorie répond déjà.", "La théorie n'a rien à répondre : c'est la mesure qui était erronée."),
-    ]),
-    qcm("r45", 3, ["autocontradiction"], "Quelqu'un dit en français : « Je ne parle aucun mot de français. » Quel est le type de l'autocontradiction ?", [
-      o("Pragmatique contingente : l'énoncé contredit une propriété accidentelle du locuteur (parler français).", "Parler français n'est pas nécessaire pour énoncer quelque chose : le défaut se répare en changeant de langue.", true),
-      o("Pragmatique transcendantale.", "Elle contredirait une condition nécessaire de toute énonciation ; parler français n'en est pas une."),
-      o("Sémantique.", "Les termes de l'énoncé ne se contredisent pas explicitement : la contradiction vient de l'acte de l'énoncer."),
-    ]),
-    qcm("r46", 4, ["autocontradiction"], "« Je suis incapable de m'exprimer. » Quelle espèce d'autocontradiction ?", [
-      o("Pragmatique transcendantale : elle nie une condition nécessaire de toute énonciation, et le défaut est irrémédiable.", "On ne peut ni la réparer en changeant de langue ni l'énoncer sans se contredire.", true),
-      o("Pragmatique contingente.", "Elle contredirait une propriété accidentelle du locuteur, ce qui n'est pas le cas ici."),
-      o("Sémantique.", "Aucune contradiction explicite n'apparaît dans les termes."),
-    ]),
-    vf("r47", 4, ["autocontradiction"], "Toute contradiction performative est une autocontradiction conceptuelle.", false, "L'implication va de la conceptuelle à la performative, non l'inverse : « je suis muet », dit à voix haute, contredit l'acte de parole sans être conceptuellement contradictoire (on pourrait l'écrire)."),
-    qcm("r48", 4, ["autocontradiction"], "Laquelle de ces thèses est dialectiquement autocontradictoire ?", [
-      o("« Tout est hypothétique » : appliquée à elle-même, elle est hypothétique, donc ne prétend pas à la validité qu'elle suppose.", "Elle nie, par son auto-application, un présupposé de toute proposition (la prétention à la validité).", true),
-      o("« Certains cygnes noirs ne sont pas des cygnes. »", "Elle se contredit explicitement : c'est une autocontradiction sémantique."),
-      o("« Je ne parle aucun mot de français », dit en français.", "Elle contredit l'acte d'énonciation : c'est une autocontradiction pragmatique."),
     ]),
     qcm("r49", 3, ["comprendre"], "En grec ancien, *hylè* désigne d'abord le bois de construction, avant de devenir chez Aristote un principe ontologique, la matière. Que montre cet exemple ?", [
       o("Que le sens d'un mot peut être lié à des expériences perdues : qui ignore cette histoire manque une part de ce que le concept dit.", "C'est l'un des obstacles du vocabulaire pour comprendre une position étrangère.", true),
@@ -1139,7 +1075,7 @@ export const refuter: Chapitre = {
       o("nier toute analogie par principe.", "C'est une dénégation sans examen, qui n'atteint pas le garant."),
     ]),
     vf("r52", 3, ["differences"], "N'importe quelle différence entre deux cas suffit à ruiner une analogie.", false, "La différence doit porter sur ce qui fonde le garant : une différence de couleur ne ruine pas une analogie juridique. Quand l'analogie ne prétend qu'à une ressemblance partielle, il faut peser ressemblances et différences."),
-    qcm("r53", 3, ["exclusion"], "Réfuter les rivales d'une thèse la soutient, à condition que :", [
+    qcm("r53", 3, ["dilemme"], "Réfuter les rivales d'une thèse la soutient, à condition que :", [
       o("les rivales épuisent les possibilités.", "Sinon la thèse peut rester fausse alors que toutes les rivales connues sont écartées : c'est un faux dilemme.", true),
       o("la thèse soit populaire.", "La popularité n'a aucun rapport avec l'exhaustivité."),
       o("il y ait au moins trois rivales.", "Leur nombre est sans importance : il faut qu'elles couvrent toutes les possibilités."),
@@ -1174,17 +1110,11 @@ export const refuter: Chapitre = {
       o("seulement la non-contradiction.", "Elle suffit pour conclure à $¬p$ quand $p$ mène à l'absurde, mais non pour passer de $¬¬p$ à $p$."),
       o("seulement le modus ponens.", "Le modus ponens n'élimine pas la double négation."),
     ]),
-    qcm("r58", 3, ["renversement", "charge"], "Quelles sont les trois branches du trilemme d'Agrippa, que Hans Albert a nommé trilemme de Münchhausen ?", [
-      o("La régression à l'infini, le cercle et l'arrêt dogmatique.", "Une justification en appelle une autre sans fin, ou tourne en cercle, ou s'arrête sur un point qu'on ne justifie pas.", true),
-      o("L'induction, la déduction et l'abduction.", "Ce sont trois modes d'inférence, non les branches du trilemme."),
-      o("Le vrai, le faux et l'indéterminé.", "Ce sont trois valeurs de vérité, qui n'ont rien à voir avec le trilemme."),
-    ]),
     qcm("r59", 4, ["charite", "comprendre"], "Au sens large (Davidson, Hollis), que demande le principe de charité pour les pratiques et croyances étrangères ?", [
       o("Supposer d'abord qu'autrui est rationnel, et n'admettre l'irrationalité qu'après avoir écarté l'hypothèse qu'il agit sur ses meilleures raisons.", "L'étrangeté apparente d'un propos n'est pas une preuve d'irrationalité.", true),
       o("Approuver toutes les croyances d'autrui.", "Comprendre n'est pas approuver : la charité n'est pas l'indulgence."),
       o("Réécrire ses croyances dans les siennes en supprimant ce qui ne s'y plie pas.", "Ce serait mettre des mots dans sa bouche, l'inverse de la charité."),
     ]),
     vf("r60", 3, ["charge"], "Celui qui prétend qu'une justification ultime et définitive est possible n'a rien à prouver : c'est à ses critiques de montrer que toute fondation reste provisoire.", false, "Il avance une thèse très forte, qui s'écarte de la position présumée de nos connaissances finies : la charge de la preuve pèse sur celui qui prétend à l'absolu."),
-    vf("r61", 4, ["exclusion"], "Quand toutes les rivales connues d'une thèse ont été réfutées, la thèse est établie.", false, "On ne connaît pas toutes les rivales possibles, et il y en a des inconnues ; réfuter les rivales ne soutient une thèse que si elles épuisent les possibilités (c'est ce qu'on perd de vue dans l'« effet schizo »)."),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

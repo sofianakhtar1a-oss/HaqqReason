@@ -242,7 +242,7 @@ export const ameDualisme: Chapitre = {
         {
           b: "rem",
           titre: "Où se rencontrent-ils ? Sloterdijk",
-          t: "Peter Sloterdijk (*Sphères I. Bulles*) reprend, à sa manière, la question d'Élisabeth : si la pensée n'est pas étendue et le corps l'est, où la rencontre a-t-elle lieu ? Pour lui, le dualisme cartésien évite de penser le lieu de la rencontre, et il en tire l'image d'une chose pensante qui se retire dans une forteresse sans monde. L'objection de lieu est ancienne ; la réponse cartésienne est que l'âme n'est pas *dans* un lieu à la façon d'un corps, mais qu'elle agit là où elle est unie. On voit que le débat porte moins sur un point de l'espace que sur la possibilité d'une action sans contact : voir la section 3.",
+          t: "Peter Sloterdijk (*Sphères I. Bulles*) reprend, à sa manière, la question d'Élisabeth : si la pensée n'est pas étendue et le corps l'est, où la rencontre a-t-elle lieu ? Pour lui, le dualisme cartésien est l'exemple le plus massif d'un refus de tenir pour problématique le lieu de la rencontre. L'objection de lieu est ancienne ; la réponse cartésienne est que l'âme n'est pas *dans* un lieu à la façon d'un corps, mais qu'elle agit là où elle est unie. On voit que le débat porte moins sur un point de l'espace que sur la possibilité d'une action sans contact : voir la section 3.",
         },
         {
           b: "rem",
@@ -417,7 +417,7 @@ export const ameDualisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Wittgenstein ne nie pas la sensation. Il écrit (§ 304) que la sensation n'est pas « un quelque chose », mais pas non plus « un rien » : c'est le modèle de l'objet intérieur qu'il récuse. Et il écrit (*Recherches*, seconde partie) que le corps humain est la meilleure image de l'âme humaine : l'âme se montre dans le comportement, sans être cachée derrière.",
+          t: "Jacques Bouveresse (*Le mythe de l'intériorité*, 1976) a donné la lecture française classique de cette critique de l'intériorité. Wittgenstein ne nie pas la sensation. Il écrit (§ 304) que la sensation n'est pas « un quelque chose », mais pas non plus « un rien » : c'est le modèle de l'objet intérieur qu'il récuse. Et il écrit (*Recherches*, seconde partie) que le corps humain est la meilleure image de l'âme humaine : l'âme se montre dans le comportement, sans être cachée derrière.",
         },
         { b: "h", t: "Ce que ces critiques atteignent, et ce qu'elles laissent" },
         {
@@ -435,16 +435,12 @@ export const ameDualisme: Chapitre = {
         },
         { b: "h", t: "Le théâtre cartésien (Dennett)" },
         {
-          b: "def",
-          titre: "théâtre cartésien",
-          t: [
-            "Le **théâtre cartésien** est l'expression que Daniel Dennett (1942-2024) forge dans *Consciousness Explained* (1991 ; *La conscience expliquée*, 1993) pour désigner l'image, souvent tacite, d'un lieu du cerveau où « tout se rassemble » et où un spectateur intérieur assisterait au spectacle des apparences. Avoir une pensée serait alors avoir un objet devant les yeux de l'esprit.",
-            "Le **matérialisme cartésien** est la version matérialiste de la même image : on rejette l'âme, mais on garde le lieu où l'expérience se passe.",
-          ],
+          b: "p",
+          t: "Dennett nomme **théâtre cartésien** l'image, souvent tacite, d'un lieu du cerveau où « tout se rassemble » devant un spectateur intérieur ; il l'expose, avec sa solution des « brouillons multiples », dans « Conscience, qualia et phénoménologie », section « Dennett et le dépassement des qualia ». Le **matérialisme cartésien** est la version matérialiste de la même image : on rejette l'âme, mais on garde le lieu où l'expérience se passe.",
         },
         {
           b: "p",
-          t: "L'objection est la **régression à l'infini** : qui regarde le spectateur ? S'il a besoin d'un spectateur intérieur pour comprendre, l'explication est repoussée d'un cran, sans fin. Dennett lui oppose des « brouillons multiples » (voir « Conscience, qualia et phénoménologie »). Attention : l'expression est de Dennett, non de Descartes, et la source qui l'attribue à Descartes force le trait. Chez Descartes, les idées sont des modes de la pensée, non des objets que l'âme contemplerait comme un spectateur ; l'image du spectacle se fixe plutôt chez les empiristes (pour Locke, l'esprit n'a pas d'autre objet immédiat que ses idées) et dans l'imagerie populaire. Ce qui reste cartésien dans les sciences cognitives, c'est le **postulat représentationnel** : l'esprit est un domaine interne de représentations et de processus, situé dans le crâne, et un symbole tient lieu d'une partie du monde.",
+          t: "L'objection de Dennett est la **régression à l'infini** : qui regarde le spectateur ? S'il a besoin d'un spectateur intérieur pour comprendre, l'explication est repoussée d'un cran, sans fin. Attention : l'expression est de Dennett, non de Descartes, et la source qui l'attribue à Descartes force le trait. Chez Descartes, les idées sont des modes de la pensée, non des objets que l'âme contemplerait comme un spectateur ; l'image du spectacle se fixe plutôt chez les empiristes (pour Locke, l'esprit n'a pas d'autre objet immédiat que ses idées) et dans l'imagerie populaire. Ce qui reste cartésien dans les sciences cognitives, c'est le **postulat représentationnel** : l'esprit est un domaine interne de représentations et de processus, situé dans le crâne, et un symbole tient lieu d'une partie du monde.",
         },
         { b: "h", t: "L'esprit en situation : Heidegger, Gibson, Clark" },
         {
@@ -552,12 +548,12 @@ export const ameDualisme: Chapitre = {
         },
         {
           b: "p",
-          t: "L'argument touche le matérialisme classique, non le physicalisme au sens où l'entendent les philosophes de l'esprit. Un physicaliste répond qu'il ne vise pas une matière-bille : il dit seulement que le fondamental ne contient rien de mental. La physique nouvelle n'a pas rendu le mental fondamental. L'argument pose en revanche le problème du sens du mot « physique » : si « physique » désigne la physique actuelle, la thèse est probablement fausse ; si c'est la physique future, elle est vague. C'est le dilemme de Hempel du chapitre voisin. Ajoutons que le recours à la mécanique quantique pour expliquer la conscience (Penrose et Hameroff) est controversé : Max Tegmark (2000) a calculé que la cohérence quantique ne survivrait pas dans un cerveau chaud et humide au-delà de durées très inférieures à celles des processus neuronaux ; le débat n'est pas clos. Le physicien François Lurçat met en garde contre les transpositions brutales du quantique à l'esprit, ce que l'on appelle parfois le **mysticisme quantique**.",
+          t: "L'argument touche le matérialisme classique, non le physicalisme au sens où l'entendent les philosophes de l'esprit. Un physicaliste répond qu'il ne vise pas une matière-bille : il dit seulement que le fondamental ne contient rien de mental. La physique nouvelle n'a pas rendu le mental fondamental. L'argument pose en revanche le problème du sens du mot « physique » : si « physique » désigne la physique actuelle, la thèse est probablement fausse ; si c'est la physique future, elle est vague. C'est le dilemme de Hempel du chapitre voisin. Le recours à la mécanique quantique pour expliquer la conscience (Penrose et Hameroff) est controversé : voir « Neurosciences cognitives et alternatives au cognitivisme », section « Physique quantique et conscience ».",
         },
         { b: "h", t: "Les raisons du dualisme et ses reproches" },
         {
           b: "p",
-          t: "Une source reproche au courant dominant de marginaliser les philosophies de la conscience (phénoménologie, existentialisme), d'autres psychologies (béhaviorisme, psychanalyse) et les sciences de l'homme : c'est le reproche de **pluralisme** (Jean-Pierre Dupuy, *Aux origines des sciences cognitives*, 1994 ; traduction anglaise 2000). Le béhaviorisme (Watson, Skinner : n'étudier que le comportement observable) est exposé au chapitre « Identité, fonctionnalisme et causalité mentale ». Il s'agit d'un reproche sur l'état d'un champ de recherche, qui ne dit rien sur la vérité du physicalisme : il demande qu'on ne l'érige pas en dogme.",
+          t: "Une source reproche au courant dominant de marginaliser les philosophies de la conscience (phénoménologie, existentialisme), d'autres psychologies (béhaviorisme, psychanalyse) et les sciences de l'homme : c'est le reproche de **pluralisme** (Jean-Pierre Dupuy, *Aux origines des sciences cognitives*, 1994). Le béhaviorisme (Watson, Skinner : n'étudier que le comportement observable) est exposé au chapitre « Identité, fonctionnalisme et causalité mentale ». Il s'agit d'un reproche sur l'état d'un champ de recherche, qui ne dit rien sur la vérité du physicalisme : il demande qu'on ne l'érige pas en dogme.",
         },
         {
           b: "p",

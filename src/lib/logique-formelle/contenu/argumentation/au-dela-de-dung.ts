@@ -566,7 +566,7 @@ export const auDelaDeDung: Chapitre = {
         {
           b: "def",
           titre: "les standards de preuve (Gordon et Walton, 2006 et 2009)",
-          t: "Soit P l'ensemble des arguments applicables pour la thèse, et C celui des arguments applicables contre, avec trois seuils α, β et γ (fixés par le contexte). Du plus souple au plus exigeant : **Scintilla of evidence** (SE) : il y a au moins un argument pour applicable. **Preuve concluante** (*Dialectical validity*, DV) : au moins un pour applicable, et **aucun** contre applicable. **Prépondérance de la preuve** (PE) : le poids maximal des arguments pour dépasse le poids maximal des arguments contre. **Preuve claire et convaincante** (CCE) : PE, et de plus le poids maximal pour dépasse α, et l'écart avec le meilleur contre dépasse β. **Au-delà du doute raisonnable** (BRD) : CCE, et de plus le poids maximal des arguments contre reste inférieur à γ. On convient que le maximum d'un ensemble vide vaut 0. Ces standards sont emboîtés : DV entraîne PE, qui entraîne SE.",
+          t: "Soit P l'ensemble des arguments applicables pour la thèse, et C celui des arguments applicables contre, avec trois seuils α, β et γ (fixés par le contexte). Quatre standards forment une suite emboîtée, du plus souple au plus exigeant. **Scintilla of evidence** (SE) : il y a au moins un argument pour applicable. **Prépondérance de la preuve** (PE) : le poids maximal des arguments pour dépasse le poids maximal des arguments contre. **Preuve claire et convaincante** (CCE) : PE, et de plus le poids maximal pour dépasse α, et l'écart avec le meilleur contre dépasse β. **Au-delà du doute raisonnable** (BRD) : CCE, et de plus le poids maximal des arguments contre reste inférieur à γ. On convient que le maximum d'un ensemble vide vaut 0 ; BRD entraîne CCE, qui entraîne PE, qui entraîne SE. La **preuve concluante** (*Dialectical validity*, DV) est à part : au moins un argument pour applicable, et **aucun** contre applicable. Elle entraîne PE (donc SE), mais ne se compare pas à CCE ni à BRD, qui exigent des seuils de poids.",
         },
         {
           b: "ex",
@@ -616,7 +616,7 @@ export const auDelaDeDung: Chapitre = {
             "Poids et probabilités : budget d'incohérence ; constellations et épistémique.",
             "Graduelles : le h-catégoriseur 1 / (1 + somme des attaquants) ; rangs et principes ; cardinalité et qualité incompatibles.",
             "ADF : une condition d'acceptation par nœud, l'opérateur Γ, fondée, préférée, modèles.",
-            "Carneades : SE, DV, PE, CCE, BRD, du plus souple au plus exigeant.",
+            "Carneades : SE, PE, CCE, BRD, du plus souple au plus exigeant ; DV (aucun contre) à part.",
           ],
         },
       ],
@@ -636,11 +636,11 @@ export const auDelaDeDung: Chapitre = {
       o("Une extension préférée.", "Les extensions sont calculées après le choix de l'audience."),
     ]),
     vf("h3", 1, ["graduelles", "limites"], "Une sémantique d'extensions de Dung attribue à chaque argument un degré de force entre 0 et 1.", false, "Elle rend un verdict tout ou rien (dans l'extension ou non). Ce sont les sémantiques graduelles qui calculent des degrés."),
-    qcm("h4", 1, ["carneades", "standards"], "Parmi ces standards de preuve de Carneades, lequel est le plus exigeant ?", [
+    qcm("h4", 1, ["carneades", "standards"], "Dans la suite emboîtée des standards de preuve de Carneades (SE, PE, CCE, BRD), lequel est le plus exigeant ?", [
       o("Au-delà du doute raisonnable.", "Il suppose les standards précédents, plus un seuil sur le meilleur argument contre.", true),
       o("Scintilla of evidence.", "C'est le plus souple : un seul argument pour applicable suffit."),
       o("Prépondérance de la preuve.", "Il suffit que le meilleur argument pour dépasse le meilleur contre."),
-      o("Preuve concluante.", "Il exige seulement un argument pour et aucun contre, sans seuil de poids."),
+      o("Preuve claire et convaincante.", "Elle exige PE et deux seuils (α sur le meilleur argument pour, β sur l'écart), mais BRD ajoute encore un seuil sur le meilleur argument contre."),
     ]),
     vf("h5", 1, ["adf", "choix"], "Un cadre de Dung peut se traduire en cadre dialectique abstrait.", true, "Il suffit de donner à chaque argument la condition « aucun de ses attaquants n'est accepté »."),
     qcm("h6", 1, ["choix", "preferences"], "Les arguments du débat viennent de sources de fiabilité inégale. Quel cadre convient d'abord ?", [
@@ -715,7 +715,7 @@ export const auDelaDeDung: Chapitre = {
       semantique: "preferee",
       consigne: "Graphe des défaites du pont pour l'audience E > P > S (b défait a, c défait a, d défait e). Touche une extension préférée.",
     },
-    qcm("h19", 3, ["acceptation-valeurs"], "Dans le débat du pont, d est dans une extension préférée pour chacune des six audiences. Que peut-on dire de d ?", [
+    qcm("h19", 3, ["acceptation-valeurs"], "Dans le débat du pont, d appartient à l'extension préférée (unique) de chacune des six audiences. Que peut-on dire de d ?", [
       o("d est objectivement acceptable.", "Un argument accepté dans les extensions préférées de toutes les audiences est objectivement acceptable.", true),
       o("d est seulement subjectivement acceptable.", "Il l'est pour toutes les audiences, ce qui est plus fort."),
       o("d est indéfendable.", "Il est accepté partout, donc défendable."),

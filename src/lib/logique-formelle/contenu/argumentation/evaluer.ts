@@ -293,7 +293,7 @@ export const evaluer: Chapitre = {
         {
           b: "def",
           titre: "raisonnement risqué",
-          t: "Un raisonnement est **risqué** quand sa conclusion n'est qu'en partie contenue dans ses prémisses, sans les contredire. Il n'est donc pas valide en déduction, mais il n'est **ni fallacieux ni un paralogisme** : l'induction, la projection faible et l'abduction ne sont pas des fautes de forme, ce sont d'autres sortes de raisonnements. (Le chapitre « Raisonner, argumenter, valider » de la logique propositionnelle range la prédiction avec l'induction, au sens large ; on les distingue ici, parce que la distinction éclaire le problème de l'induction.)",
+          t: "Un raisonnement est **risqué** quand sa conclusion n'est qu'en partie contenue dans ses prémisses, sans les contredire. Il n'est donc pas valide en déduction, mais il n'est **ni fallacieux ni un paralogisme** : l'induction, la projection faible et l'abduction ne sont pas des fautes de forme, ce sont d'autres sortes de raisonnements. Le chapitre « Raisonner, argumenter, valider » de la logique propositionnelle en donne une première vue ; on précise ici ce qu'il laisse de côté.",
         },
         {
           b: "cartes",
@@ -347,7 +347,7 @@ export const evaluer: Chapitre = {
         {
           b: "histoire",
           titre: "trois définitions chez Aristote",
-          t: "Aristote parle d'induction (*epagôgè*) en trois sens. Dans les *Premiers Analytiques* (II, 23), c'est un syllogisme par **énumération** des cas. Dans les *Seconds Analytiques* (II, 19), c'est la **perception** de ressemblances, qui mène à une intuition des principes. Dans les *Topiques* (I, 12 ; VIII, 1), c'est le **passage du particulier à l'universel**. C'est ce dernier sens, le plus proche de l'usage moderne, qu'on retient ici.",
+          t: "Aristote parle d'induction (*epagôgè*) en trois sens. Dans les *Premiers Analytiques* (II, 23), c'est un syllogisme par **énumération** des cas. Dans les *Seconds Analytiques* (II, 19), c'est la **perception** de ressemblances, qui mène à une intuition des principes. Dans les *Topiques* (I, 12 ; VIII, 1), c'est le **passage du particulier à l'universel**. C'est ce dernier sens, le plus proche de l'usage moderne, qu'on retient ici. L'induction comme coup du jeu dialectique est traitée dans « La dialectique d'Aristote : endoxe, problème, instruments ».",
         },
         {
           b: "h",
@@ -380,9 +380,9 @@ export const evaluer: Chapitre = {
           nom: "induction et prédiction",
           t: [
             "Toute induction implique plusieurs prédictions, mais une prédiction n'implique aucune induction.",
-            "« Tous les corbeaux sont noirs » implique « ces corbeaux-ci seront noirs demain » ; mais « ces cygnes-ci seront blancs demain » peut être vrai alors que « tous les cygnes sont blancs » est faux.",
+            "« Tous les corbeaux sont noirs » implique « ces corbeaux-ci seront noirs demain » ; la réciproque échoue, comme le montre la preuve.",
           ],
-          preuve: "Le premier sens est une déduction : d'une universelle on tire ses instances, y compris celles qui portent sur l'avenir. Le second est un contre-exemple : les cygnes d'ici peuvent rester blancs tandis qu'il existe, ailleurs, des cygnes noirs. Les deux raisonnements sont donc distincts. La prédiction n'a pas besoin de présupposer une loi universelle (« le soleil brillera éternellement ») pour être raisonnable.",
+          preuve: "Le premier sens est une déduction : d'une universelle on tire ses instances, y compris celles qui portent sur l'avenir. Le second est un contre-exemple : les corbeaux d'ici peuvent rester noirs tandis qu'il existe, ailleurs, un corbeau d'une autre couleur (la carte « Prédiction » du chapitre « Raisonner, argumenter, valider » donne l'exemple des cygnes). Les deux raisonnements sont donc distincts. La prédiction n'a pas besoin de présupposer une loi universelle (« le soleil brillera éternellement ») pour être raisonnable.",
         },
         {
           b: "piege",
@@ -893,7 +893,6 @@ export const evaluer: Chapitre = {
     },
   ],
   exercices: ([
-    vf("e1", 1, ["mesures"], "Un argument valide a forcément une conclusion vraie.", false, "La validité garantit seulement que **si** les prémisses sont vraies, la conclusion l'est. Avec une prémisse fausse, la conclusion peut être fausse : l'argument est valide mais non solide."),
     qcm("e2", 1, ["mesures"], "Laquelle de ces mesures admet des degrés ?", [
       o("La force.", "Un argument non déductif peut être plus ou moins fort : très faible, modéré, très fort.", true),
       o("La validité.", "Un argument est valide ou ne l'est pas : il n'y a pas de demi-validité."),
@@ -970,11 +969,6 @@ export const evaluer: Chapitre = {
       o("La différence : on compare un cas avec phénomène et un cas semblable sans phénomène.", "Il faudrait des convives semblables qui n'ont pas mangé de mayonnaise et qui ne sont pas malades."),
       o("Les variations concomitantes : on regarde si le mal croît avec la quantité.", "Cela exigerait des informations sur la quantité mangée par chacun : c'est un autre procédé."),
     ]),
-    qcm("e19", 3, ["causal"], "Les ventes de glaces et le nombre de noyades augmentent ensemble en été. Quelle est l'explication la plus plausible ?", [
-      o("Une cause commune : la chaleur incite à manger des glaces et à se baigner.", "C'est le cas typique de la cause commune : aucun des deux phénomènes ne cause l'autre.", true),
-      o("Les glaces causent des noyades.", "Aucun mécanisme plausible, et la cause commune l'explique mieux."),
-      o("Les noyades font vendre des glaces.", "Causalité inverse sans le moindre appui."),
-    ]),
     nb("e20", 3, ["bayes"], "Une maladie touche 20 % d'une population. Un test est positif chez 60 % des malades et chez 5 % des personnes saines. Quelqu'un est positif : quelle est la probabilité (en pourcentage) qu'il soit malade ?", 75, "Sur 100 personnes : 20 malades dont 12 positifs ; 80 sains dont 4 positifs. 12 positifs sur 16 sont malades : 12 / 16 = 0,75, soit 75 %."),
     qcm("e21", 3, ["suffisance"], "« Elle a dix ans d'expérience ; embauchons-la. » Quel critère est le plus en défaut ?", [
       o("La suffisance : la raison est bonne mais seule, on ne sait rien des résultats, des références, des autres candidats.", "L'expérience est acceptable et pertinente ; l'argument est trop mince pour la décision.", true),
@@ -1047,7 +1041,6 @@ export const evaluer: Chapitre = {
       o("Compter les raisons : le côté le plus fourni l'emporte.", "Une raison peut peser plus que quatre : compter n'est pas peser."),
       o("Chercher une déduction valide de la conclusion.", "Le raisonnement conductif n'est pas déductif : on lui reproche à tort de ne pas l'être."),
     ]),
-    vf("e40", 1, ["induction-prediction"], "« Ces cygnes-ci seront blancs demain » implique que tous les cygnes sont blancs.", false, "Une prédiction n'implique aucune induction : les cygnes d'ici peuvent rester blancs tandis qu'il existe ailleurs des cygnes noirs. C'est l'inverse qui vaut : toute induction implique plusieurs prédictions."),
     vf("e41", 1, ["risque"], "Un raisonnement risqué (induction, projection faible, abduction) est un raisonnement fallacieux, un paralogisme.", false, "Sa conclusion n'est qu'en partie contenue dans les prémisses, sans les contredire. Il n'est pas valide en déduction, mais ce n'est pas une faute de forme : il relève d'une autre sorte de raisonnement, qu'on évalue par sa force."),
     qcm("e42", 2, ["valide-position", "mesures"], "En philosophie de la connaissance, que veut dire « valide » quand on parle d'une théorie ou de l'avis d'un expert ?", [
       o("Légitime : un troisième sens, qui ne se réduit ni à la validité de forme ni à la vérité.", "C'est l'emploi de Panis : on juge la légitimité de ce qui est avancé.", true),
@@ -1153,8 +1146,8 @@ export const evaluer: Chapitre = {
       o("Elle suppose que toute explication est vraie.", "Elle suppose seulement qu'une explication est la meilleure du lot."),
     ]),
     vf("e63", 3, ["grille"], "Une règle d'évaluation valide, mal appliquée par quelqu'un, cesse d'être valide.", false, "La validité des règles ne dépend ni de la difficulté de les appliquer ni du contenu : comme pour la déduction, mal appliquée ou partie de prémisses fausses, les règles restent valides. Plusieurs évaluateurs peuvent diverger, ce qui n'invalide pas la grille."),
-    vf("e64", 2, ["kuhn", "explication"], "Pour Kuhn, il existe une règle neutre qui pondère précisément la précision, la cohérence, la portée, la simplicité et la fécondité d'une théorie.", false, "Les critères sont ambigus à appliquer et peuvent entrer en conflit : il n'existe pas de règle neutre de pondération, et deux savants rationnels peuvent choisir différemment."),
     vf("e65", 3, ["miseajour", "bayes"], "Une information du même type (« pile ») peut déplacer très peu ou beaucoup la probabilité d'une hypothèse selon le taux de base et la quantité d'information accumulée.", true, "Avec un taux de base de un sur mille, deux piles font passer la probabilité d'une pièce truquée à 0,4 % ; dix piles la portent autour de 51 %."),
     vf("e66", 2, ["induction-forme", "risque"], "On écarte de l'induction au sens strict l'énumération complète des cas et l'induction mathématique (la récurrence).", true, "Examiner tous les cas rend la conclusion déductive ; la récurrence est elle-même une déduction. Ni l'une ni l'autre n'est un raisonnement risqué."),
+    nb("e64", 2, ["kuhn"], "Combien de critères de choix d'une théorie Kuhn retient-il (précision, cohérence, portée, simplicité, fécondité) ?", 5, "Cinq : précision, cohérence, portée, simplicité, fécondité. Chacun est ambigu à appliquer, et ils peuvent entrer en conflit."),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

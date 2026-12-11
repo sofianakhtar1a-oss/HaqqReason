@@ -573,6 +573,21 @@ export const debattre: Chapitre = {
           titre: "ce que la discussion ne garantit pas",
           t: "Bilan : la discussion **se fonde elle-même** (elle échappe donc au trilemme) et elle libère des préjugés. Mais elle ne garantit ni un point de vue impartial ni un consensus rationnel : elle n'assure donc ni la reconnaissance rationnelle pleine ni l'universalité. D'où sa place dans la preuve : un complément nécessaire de la démonstration dialectique, jamais sa remplaçante (voir « Dialogue et dialectique »).",
         },
+        {
+          b: "rem",
+          titre: "de « bonnes raisons »",
+          t: "Une position prétend à l'acceptabilité par tout être rationnel connu. Elle y satisfait pleinement si (a) elle remplit le critère de préférence, et (b) tout être rationnel actuellement connu l'admet. La procédure dialogique est la plus adaptée pour (b) : le but du dialogue, en situation de finitude, est de déterminer quelle position satisfait le critère. Un exposé qui prétend à la validité doit donc montrer que sa position satisfait le critère **et** se soumettre à la discussion avec les êtres rationnels connus. La démonstration dialectique précise ainsi ce que sont de « bonnes raisons » dans une discussion rationnelle : sous finitude, valide veut dire acceptable aujourd'hui, et validité et accord rationnel s'impliquent l'un l'autre, ce que cherchait la pragmatique formelle.",
+        },
+        {
+          b: "rem",
+          titre: "discuter pour éprouver la rationalité",
+          t: "Objection : des êtres rationnels sont un idéal, car les préjugés et les intérêts pèsent (un milieu industriel sourd aux arguments écologiques, des écologistes sourds à d'autres). Réponse : la **procédure dialogique** permet d'apprécier la rationalité, car un individu qui avance des thèses sans justification, ou qui rejette sans justification les principes logiques élémentaires et les observations, est non rationnel (déficient, de mauvaise foi ou sous pression). Deux ressources aident la discussion à se prendre elle-même pour objet : la capacité du langage ordinaire à parler de lui-même (que les langues artificielles n'ont pas dans l'état actuel), et la réflexion des participants, stimulée par le dialogue et appuyée sur les règles logiques qui définissent la rationalité des arguments. Le critère : la rigueur logique des arguments distingue la discussion rationnelle de la discussion déviante ou idéologique.",
+        },
+        {
+          b: "rem",
+          titre: "l'organon de la discussion rationnelle",
+          t: "Pour Karl-Otto Apel (1975), la déduction logique n'est qu'un moment de médiation à l'intérieur de la fondation argumentative : en faire l'unique fondation reconduit au trilemme de Münchhausen (Hans Albert, 1968 : toute justification en appelle une autre, et l'on régresse sans fin, ou l'on tourne en cercle, ou l'on s'arrête dogmatiquement). Panis en tire que la déduction et la démarche dialectique forment ensemble l'**organon** de la discussion rationnelle, comme la logique d'Aristote était l'organon du discours argumentatif. Paul Feyerabend objecte (*Adieu la raison*) qu'un échange ouvert n'a pas d'organon, même s'il peut en inventer un, et que de nouvelles logiques peuvent y naître.",
+        },
       ],
     },
     {

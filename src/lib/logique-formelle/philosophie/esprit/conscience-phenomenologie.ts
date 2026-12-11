@@ -238,11 +238,7 @@ export const consciencePhenomenologie: Chapitre = {
         {
           b: "rem",
           titre: "Ce que le débat apporte à la théologie islamique",
-          t: "Le problème difficile ne démontre pas l'existence d'une âme immatérielle : il montre l'insuffisance des explications physiques actuelles, ce qui est moins. Appuyer une thèse sur ce que la science n'explique pas expose à reculer à chaque progrès (le risque noté à l'introduction, avec l'argument du « Dieu des lacunes »). La tradition islamique n'argumente pas ainsi : Avicenne et Rāzī défendent la réalité de l'âme par des arguments d'analyse (l'homme volant, la réalité désignée par « moi ») et non par une lacune de la science. Le Coran lui-même laisse une part au mystère :",
-        },
-        {
-          b: "p",
-          t: "وَيَسْـَٔلُونَكَ عَنِ ٱلرُّوحِ قُلِ ٱلرُّوحُ مِنْ أَمْرِ رَبِّى وَمَآ أُوتِيتُم مِّنَ ٱلْعِلْمِ إِلَّا قَلِيلًا (17:85) : « Ils t'interrogent sur l'Esprit. Dis : l'Esprit relève de l'ordre de mon Seigneur ; et il ne vous a été donné de la science que peu. » Les exégètes discutent de ce que désigne ici l'Esprit (*rūḥ*) ; ne tire pas du verset une thèse sur la conscience.",
+          t: "Le problème difficile ne démontre pas l'existence d'une âme immatérielle : il montre l'insuffisance des explications physiques actuelles, ce qui est moins. Appuyer une thèse sur ce que la science n'explique pas expose à reculer à chaque progrès (le risque noté à l'introduction, avec l'argument du « Dieu des lacunes »). La tradition islamique n'argumente pas ainsi : Avicenne et Rāzī défendent la réalité de l'âme par des arguments d'analyse (l'homme volant, la réalité désignée par « moi ») et non par une lacune de la science. Le Coran lui-même laisse une part au mystère sur la nature de l'Esprit (*rūḥ*) : le verset qui le dit, et les discussions des exégètes sur ce que ce mot désigne, sont dans « Âme, corps et dualisme » ; ne tire de ce verset aucune thèse sur la conscience.",
         },
         {
           b: "retenir",
@@ -354,7 +350,7 @@ export const consciencePhenomenologie: Chapitre = {
         {
           b: "ex",
           titre: "Orwellien ou stalinien ?",
-          t: "Dennett et Marcel Kinsbourne (« Time and the Observer », *Behavioral and Brain Sciences*, 1992) examinent un phénomène : si l'on voit deux points lumineux s'allumer successivement, on voit un point se déplacer (le mouvement apparent *phi*). Deux explications : le cerveau *invente* le trajet après coup, puis l'efface (révision « stalinienne », comme dans un procès truqué où l'on fabrique les souvenirs avant le tribunal) ; ou bien on a bien eu l'expérience de deux points, mais on la corrige dans le souvenir (révision « orwellienne », comme dans *1984* où l'on réécrit le passé). Si le théâtre cartésien existait, il y aurait une réponse ; or, disent-ils, aucune expérience ne peut départager, et la différence n'existe pas : tel est le modèle des brouillons multiples.",
+          t: "Dennett et Marcel Kinsbourne (« Time and the Observer », *Behavioral and Brain Sciences*, 1992) examinent un phénomène : si l'on voit deux points lumineux s'allumer successivement, on voit un point se déplacer (le mouvement apparent *phi*). Dans la variante de la *couleur phi*, les deux points sont de couleurs différentes et l'on voit le point changer de couleur à mi-chemin, avant que le second ne s'allume : question posée par Nelson Goodman (*Langages de l'art*, 1968), étudiée expérimentalement par Paul Kolers (1972). Deux explications : le cerveau *invente* le trajet après coup, puis l'efface (révision « stalinienne », comme dans un procès truqué où l'on fabrique les souvenirs avant le tribunal) ; ou bien on a bien eu l'expérience de deux points, mais on la corrige dans le souvenir (révision « orwellienne », comme dans *1984* où l'on réécrit le passé). Si le théâtre cartésien existait, il y aurait une réponse ; or, disent-ils, aucune expérience ne peut départager, et la différence n'existe pas : tel est le modèle des brouillons multiples.",
         },
         {
           b: "cartes",
@@ -431,7 +427,7 @@ export const consciencePhenomenologie: Chapitre = {
         {
           b: "def",
           titre: "Gestalt",
-          t: "La **psychologie de la forme** (*Gestalt*, Wertheimer, Köhler, Koffka, à partir de 1912) soutient que le tout perçu précède les parties et ne s'y réduit pas. Quand tu entends une mélodie, tu n'entends pas une somme de notes. Lois de la perception : proximité (on groupe ce qui est proche), ressemblance, bonne continuité, fermeture. Merleau-Ponty en fait une pièce maîtresse contre l'empirisme associationniste de la sensation. Voir le chapitre « Grands courants » pour la phénoménologie comme courant de la connaissance.",
+          t: "La **psychologie de la forme** (*Gestalt*, Wertheimer, Köhler, Koffka, à partir de 1912) soutient que le tout perçu précède les parties et ne s'y réduit pas. Quand tu entends une mélodie, tu n'entends pas une somme de notes. Lois de la perception : proximité (on groupe ce qui est proche), ressemblance, bonne continuité, fermeture. Merleau-Ponty en fait une pièce maîtresse contre l'empirisme associationniste de la sensation. Voir le chapitre « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie » pour la phénoménologie comme courant de la connaissance.",
         },
         { b: "h", t: "Michel Henry : la chair et la vie" },
         {

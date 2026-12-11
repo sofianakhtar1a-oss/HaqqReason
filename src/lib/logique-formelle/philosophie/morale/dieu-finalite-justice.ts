@@ -1,0 +1,1252 @@
+import type { Chapitre } from "../../contenu/types";
+
+/** Une option de QCM : texte, explication, et si elle est la bonne. */
+const o = (t: string, pourquoi: string, juste?: boolean) => ({ t, pourquoi, ...(juste ? { juste: true } : {}) });
+
+export const dieuFinaliteJustice: Chapitre = {
+  id: "dieu-finalite-justice",
+  titre: "Finalité, sagesse et justice divines ; le meilleur (aṣlaḥ)",
+  resume:
+    "Dieu agit-Il en vue d'une fin ? Le débat des ashʿarites, des muʿtazilites et des māturīdites sur le but (gharaḍ) et la sagesse (ḥikma), le facteur préférentiel d'Abū l-Ḥusayn al-Baṣrī, la justice (ʿadl) comme principe ou comme droit du Roi, la frivolité (ʿabath), le but de la création et du taklīf (bénéfice, récompense méritée ou faveur), la doctrine muʿtazilite du bon (ṣalāḥ) et du meilleur (aṣlaḥ) avec ses deux écoles, les objections d'al-Ījī (le pauvre infidèle, les trois frères) et les réponses d'Abū l-Ḥusayn, la nécessité de la prophétie et de l'imamat, enfin la responsabilité humaine entre création et acquisition (kasb).",
+  notions: [
+    { id: "finalite", nom: "Finalité des actes divins : but (gharaḍ), cause (ʿilla), trois écoles (ashʿarites, muʿtazilites, māturīdites)" },
+    { id: "murajjih", nom: "Le facteur préférentiel (murajjiḥ) : l'argument d'Abū l-Ḥusayn et sa version par le savoir chez le Qāḍī" },
+    { id: "sagesse", nom: "Deux conceptions de la sagesse (ḥikma) : agir selon les aspects éthiques ou agir avec science et pouvoir" },
+    { id: "justice", nom: "La justice divine (ʿadl) : rendre son dû ou faire ce qu'on a le droit de faire" },
+    { id: "abath", nom: "La frivolité (ʿabath) : l'argument muʿtazilite, la réponse d'al-Ījī, bénéfice et but" },
+    { id: "creation", nom: "But de la création : bénéfice (manfaʿa) des créatures et chaîne des bénéfices" },
+    { id: "douleur", nom: "L'objection de la douleur et la réponse muʿtazilite par le taklīf" },
+    { id: "taklif", nom: "But du taklīf : récompense méritée ou faveur (faḍl), disproportion, verset 21:23" },
+    { id: "aslah", nom: "Ṣalāḥ et aṣlaḥ : définitions, al-Naẓẓām, origine supposée, diversité de l'école" },
+    { id: "ecoles-aslah", nom: "Bagdad et Bassora : étendue du devoir, deux espèces de wujūb sur Dieu" },
+    { id: "infidele", nom: "La première objection d'al-Ījī : le pauvre infidèle, et le choix de la version de la thèse" },
+    { id: "freres", nom: "La seconde objection : les trois frères d'al-Ashʿarī et les réponses muʿtazilites" },
+    { id: "prophetie", nom: "Nécessité de la prophétie selon les muʿtazilites : arguments par l'aṣlaḥ et par la justice" },
+    { id: "prophetie-iji", nom: "La réponse volontariste d'al-Ījī, contingence générale et particulière, imamat" },
+    { id: "kasb", nom: "Kasb et responsabilité : le dilemme du Qāḍī contre l'acquisition" },
+  ],
+  sections: [
+    {
+      id: "finalite",
+      titre: "La finalité des actes divins",
+      blocs: [
+        {
+          b: "p",
+          t: "Tu fais un geste pour une raison : tu ouvres la fenêtre *pour* aérer la pièce. Cette raison est ce que les philosophes appellent une **fin** : ce en vue de quoi l'on agit. Peut-on parler ainsi de Dieu ? S'Il crée, ordonne, récompense, c'est *pour* quelque chose. Mais ce « pour » semble Lui supposer un manque que l'acte comblerait, ou une règle qui Le dirigerait. Les théologiens de l'islam ont examiné cette difficulté avec précision. Ce chapitre suit leur débat sur le plan **moral et théologique** : l'action divine est-elle finalisée, et par quoi est-elle jugée ? La finalité dans la nature (causes finales, ordre du monde, théodicée générale) est étudiée dans « Finalité, ordre du monde et théodicée » (domaine « Philosophie de la nature »).",
+        },
+        {
+          b: "p",
+          t: "Le chapitre prolonge « Dieu, obligation et mensonge divin », qui a posé le cadre : Dieu ne fait pas le qabīḥ, et la question de savoir s'Il est tenu d'accomplir certains actes y reçoit sa réponse de principe. Ici, on examine les questions (c), (d) et (e) de ce cadre (la finalité, la justice et la sagesse) et l'une des plus célèbres doctrines de l'école de Bassora et de Bagdad : l'obligation, pour Dieu, de faire le meilleur pour ses serviteurs.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "But (*gharaḍ*)", t: "Ce que l'agent vise en agissant : l'état de choses dont l'obtention explique l'acte. Pour un humain, c'est un avantage cherché pour soi ou pour autrui." },
+            { titre: "Raison, cause (*ʿilla*)", t: "Ce qui rend compte d'un acte ou d'un jugement. Le mot est très général ; en droit, il désigne le motif d'une règle (voir « Rāzī contre le réalisme muʿtazilite et éthique divine »)." },
+            { titre: "Motif (*dāʿī*)", t: "Ce qui incite l'agent à agir : chez les muʿtazilites, le savoir ou la croyance que l'acte a une propriété qui l'appelle ; chez Rāzī, la connaissance d'un bénéfice prépondérant (voir « Fakhr al-Dīn al-Rāzī : l'homme, l'œuvre, la théorie de l'action »)." },
+            { titre: "Bénéfice, avantage (*manfaʿa*, *maṣlaḥa*)", t: "Ce qui profite à quelqu'un. Il faut toujours demander : à qui ? Au sujet agissant ou à un autre ?" },
+            { titre: "Sagesse (*ḥikma*)", t: "La qualité de l'agent qui agit comme il convient. Son sens précis est l'un des points de désaccord (section suivante)." },
+            { titre: "Facteur préférentiel (*murajjiḥ*)", t: "Ce qui fait pencher l'agent vers l'une de deux possibilités : le choix n'est pas fortuit." },
+          ],
+        },
+        { b: "h", t: "Trois écoles, trois réponses" },
+        {
+          b: "p",
+          t: "Le commentateur al-Jurjānī (m. 816/1413), dans son commentaire des *Mawāqif* d'al-Ījī (*Sharḥ al-Mawāqif*, t. 8, p. 224), distingue trois positions sur la question « les actes de Dieu ont-ils un but ? ».",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Ashʿarites : aucun but", t: "Les actes de Dieu ne sont pas accomplis en vue d'un but (*gharaḍ*). C'est la position d'al-Ījī lui-même. Les ashʿarites affirment pourtant que Dieu est sage et que ses actes ont des conséquences bienfaisantes : ce qu'ils refusent, c'est que ces conséquences soient *la fin pour laquelle* Il agit." },
+            { titre: "Muʿtazilites : un but, et il est nécessaire", t: "Dieu agit nécessairement en vue d'un but *ḥasan*. Sans but, l'acte serait frivole, donc qabīḥ, et Dieu ne fait pas le qabīḥ. Le but n'est pas pour Dieu, qui n'a besoin de rien : il est pour les créatures." },
+            { titre: "Māturīdites : un but, mais par faveur", t: "Les actes de Dieu ont une sagesse et des fins, mais Dieu n'y est pas tenu : Il agit ainsi par pure faveur (*faḍl*), non par obligation. Cette position intermédiaire est celle de l'école d'al-Māturīdī (m. 333/944) telle que la rapporte al-Jurjānī ; la nuance exacte varie selon les auteurs de l'école." },
+          ],
+        },
+        {
+          b: "piege",
+          titre: "Trois questions à ne pas confondre",
+          t: "On mélange souvent (1) *Dieu est-Il sage ?* (oui, pour tous), (2) *agit-Il en vue d'un but ?* (point disputé) et (3) *est-Il tenu d'agir ainsi ?* (point disputé aussi). Les ashʿarites répondent oui, non, non. Les muʿtazilites : oui, oui, oui. Les māturīdites : oui, oui, non. Accuser les ashʿarites de « nier la sagesse de Dieu » est donc une erreur : leur thèse porte sur la nature de cette sagesse, non sur son existence (voir al-Āmidī, section suivante).",
+        },
+        {
+          b: "p",
+          t: "Les deux camps invoquent le texte révélé. Ils s'accordent sur ce que le Coran nie : que Dieu agisse par jeu. Ils divergent sur ce que le Coran affirme quand il emploie la particule *li-* (« pour que ») à propos des actes divins : exprime-t-elle un but ou une simple conséquence ? Les grammairiens distinguent le *lām* de finalité du *lām* de conséquence (*lām al-ʿāqiba*, comme dans le récit de Moïse recueilli par les gens de Pharaon « pour qu'il devienne leur ennemi », sourate al-Qaṣaṣ, 28:8, où le « pour » dit ce qui est advenu et non ce qu'ils voulaient). Choisir l'une ou l'autre lecture est déjà prendre parti.",
+        },
+        {
+          b: "ex",
+          titre: "Des versets où le « pour » est en jeu",
+          t: [
+            "وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ (sourate al-Dhāriyāt, 51:56)",
+            "Traduction : « Je n'ai créé les djinns et les hommes que pour qu'ils M'adorent. »",
+            "ٱلَّذِى خَلَقَ ٱلْمَوْتَ وَٱلْحَيَوٰةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا وَهُوَ ٱلْعَزِيزُ ٱلْغَفُورُ (sourate al-Mulk, 67:2)",
+            "Traduction : « Celui qui a créé la mort et la vie pour vous éprouver, [afin de voir] qui de vous est le meilleur en œuvre ; Il est le Puissant, le Pardonneur. »",
+          ],
+        },
+        {
+          b: "p",
+          t: "Les muʿtazilites y lisent des buts : la création a pour fin l'adoration ou l'épreuve, c'est-à-dire le taklīf et ce qui s'y attache. Les ashʿarites répondent que le texte dit ce qui *résulte* de la création, ou ce que Dieu *commande* aux hommes en les créant, sans en faire une cause qui déterminerait Dieu. La grammaire seule ne tranche pas : c'est la théologie d'ensemble qui oriente la lecture, comme pour les versets sur le devoir divin (voir « Dieu, obligation et mensonge divin »).",
+        },
+        { b: "h", t: "L'argument du facteur préférentiel (Abū l-Ḥusayn al-Baṣrī)" },
+        {
+          b: "p",
+          t: "Le meilleur argument muʿtazilite en faveur de la finalité n'est pas le plus connu. Il vient d'Abū l-Ḥusayn al-Baṣrī (m. 436/1044), qui rompt sur plusieurs points avec l'école du Qāḍī ʿAbd al-Jabbār (voir « Al-Ījī : la raison ne fonde pas la valeur » pour sa théorie du qubḥ). Il part d'une question de métaphysique de l'action. Un agent libre a un **pouvoir** (il peut faire ou ne pas faire), un **savoir** (il sait ce qu'il fait) et une **volonté** (il choisit). Cela suffit-il pour qu'il préfère l'existence de l'acte à son inexistence ?",
+        },
+        {
+          b: "p",
+          t: "Non, dit Abū l-Ḥusayn : ces trois attributs sont compatibles avec la préférence pour l'un comme pour l'autre. Il faut encore un **facteur préférentiel** (*murajjiḥ*), qui fait pencher l'agent. Ce facteur ne peut pas être extérieur à l'acte, sans quoi il serait lui-même un facteur à expliquer. Il est donc une **caractéristique de l'acte** : sa valeur éthique, qui « appelle » l'agent sage. La sagesse, dans cette perspective, consiste à agir selon la caractéristique préférentielle telle qu'elle est dans la réalité même (*nafs al-amr*).",
+        },
+        {
+          b: "argument",
+          premisses: ["p → (q ∨ r)", "p", "¬q"],
+          conclusion: "r",
+          legende: "$p$ : Dieu choisit de faire l'acte plutôt que de ne pas le faire ; $q$ : son pouvoir, son savoir et sa volonté suffisent à expliquer ce choix ; $r$ : il y a un facteur préférentiel dans l'acte (sa valeur). La première prémisse dit que tout choix s'explique ou bien par ces trois attributs seuls, ou bien par un facteur de plus ; la troisième nie la première branche. L'argument est valide : sa force dépend de $¬q$, que les ashʿarites contestent.",
+        },
+        {
+          b: "p",
+          t: "La conclusion s'applique à Dieu, agent sage : ses actes ont des **buts éthiques**, puisque le facteur qui Le fait choisir est la valeur de l'acte. La sagesse des muʿtazilites devient ainsi l'accord avec le facteur prépondérant objectif. Le Qāḍī ʿAbd al-Jabbār présente la même idée sous une autre forme (*Sharḥ al-uṣūl al-khamsa*, transmis sous son nom, p. 302). Pour lui, ce n'est pas la propriété de l'acte qui joue le rôle de facteur, mais la **connaissance** que Dieu a du statut éthique de l'acte : c'est elle qui L'incite à accomplir le nécessaire et à éviter le qabīḥ. La différence est de présentation, non de conclusion.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Abū l-Ḥusayn : la propriété qui appelle", t: "Le facteur préférentiel est dans l'acte : une caractéristique (sa valeur) qui fait pencher l'agent sage. Ce qui explique le choix est une chose du monde, indépendante de Dieu." },
+            { titre: "Le Qāḍī : le savoir qui incite", t: "Le facteur est le savoir que Dieu a du statut de l'acte. Version « cognitive » : c'est la science, attribut de Dieu, qui oriente, et la valeur est ce qu'elle connaît." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "La réplique ashʿarite : la volonté qui spécifie",
+          t: "Les ashʿarites refusent la troisième prémisse. Pour eux, la **volonté** divine a précisément pour rôle de *spécifier* (*takhṣīṣ*) : elle distingue, entre deux possibilités semblables, celle qui sera. Demander ce qui, *en plus*, fait pencher Dieu, c'est présupposer qu'une volonté nue ne choisit pas, thèse qu'ils tiennent pour fausse même chez l'homme, dont l'exemple classique est l'assoiffé qui prend l'une de deux coupes identiques (examiné dans « Al-Ījī : la raison ne fonde pas la valeur »). Le débat rejoint celui du principe de raison suffisante et du « prépondérant » étudié dans « Nécessaire, possible, cause et Dieu comme Être nécessaire » (domaine « Métaphysique »), et celui de la volonté divine chez al-Ījī dans « Dieu, pouvoir et volonté chez al-Ījī » (domaine « Philosophie de la nature »).",
+        },
+        {
+          b: "rem",
+          titre: "Ce que le débat apporte à la théologie islamique",
+          t: "La finalité n'est pas un luxe de la raison : elle est le moyen de dire que la création et la charge ne sont pas arbitraires, ce que le Coran affirme en niant le jeu et la vanité. Les muʿtazilites assurent ce point par un but intelligible pour les créatures ; les ashʿarites l'assurent par la sagesse inhérente à l'acte, sans soumettre Dieu à un but extérieur. Dans les deux cas, ce qui est exclu est l'arbitraire pur ; ce qui est discuté est le *rapport* de Dieu à la raison de ses actes.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Trois écoles sur le but (*gharaḍ*) : ashʿarites (aucun but), muʿtazilites (un but nécessaire), māturīdites (un but par faveur).",
+            "Il ne faut pas confondre : Dieu est sage (tous), agit pour un but (disputé), y est tenu (disputé).",
+            "Abū l-Ḥusayn : pouvoir, savoir et volonté ne suffisent pas ; il faut un facteur préférentiel, la valeur de l'acte ; le Qāḍī le place dans le savoir que Dieu a de cette valeur.",
+            "Les ashʿarites répondent que la volonté spécifie par elle-même (*takhṣīṣ*).",
+            "La particule coranique *li-* peut s'entendre comme but ou comme conséquence : la grammaire n'arbitre pas le débat.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "sagesse-justice",
+      titre: "Sagesse et justice chez muʿtazilites et ashʿarites",
+      blocs: [
+        {
+          b: "p",
+          t: "Tous les théologiens louent la sagesse et la justice de Dieu. Mais ils désignent par ces mots des choses différentes, et les différences se lisent dans l'*ordre de dépendance* entre l'acte et sa qualité : est-ce l'acte qui est sage parce qu'il suit une règle, ou la règle qui se confond avec ce que Dieu fait ? On retrouve la structure du dilemme d'Euthyphron (voir « Métaéthique, valeurs et faits »), appliquée aux qualités de Dieu.",
+        },
+        { b: "h", t: "Deux conceptions de la sagesse" },
+        {
+          b: "def",
+          titre: "ḥikma (sagesse)",
+          t: [
+            "Chez les **muʿtazilites**, la ḥikma est le fait d'agir selon les aspects éthiques des actes : accomplir le *ḥasan* et le nécessaire, éviter le *qabīḥ*. Pour le Qāḍī ʿAbd al-Jabbār, un Dieu juste et sage ne fait ni ne choisit le qabīḥ, ne néglige pas ce qui Lui incombe, et tous ses actes sont ḥasan (voir « Dieu, obligation et mensonge divin » pour la formule). La sagesse est donc à la fois la **condition** que l'acte doit remplir et le **but** qu'il doit atteindre.",
+            "Chez les **ashʿarites**, la ḥikma est une qualité qui *accompagne* l'acte divin parce qu'il vient de Dieu, savant et puissant. Elle suit l'acte, non l'inverse : Dieu n'agit pas en poursuivant une sagesse extérieure (al-Jurjānī, *Sharḥ al-Mawāqif*, t. 8, p. 238).",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Ordre muʿtazilite", t: "L'acte est accompli *parce qu'il* est bon et sage : la valeur précède et dirige l'acte." },
+            { titre: "Ordre ashʿarite", t: "L'acte est bon et sage *parce qu'il* est de Dieu : la sagesse est conçue dans l'acte à cause de qui l'accomplit." },
+            { titre: "Un contrefactuel qui départage", t: "« Si Dieu avait agi autrement, cela aurait été aussi sage. » Les ashʿarites l'admettent (leur Dieu agit par faveur et selon les caractéristiques des choses, sans y être obligé, et tout ce qu'Il ferait contiendrait une sagesse). Les muʿtazilites le refusent." },
+          ],
+        },
+        {
+          b: "p",
+          t: "L'ashʿarite n'est pas pour autant sans critères. Dans un exemple qu'il cite (*Mawāqif*, p. 367), al-Ījī écrit qu'il serait contraire à la sagesse d'ordonner à celui qui est meilleur de se prosterner devant celui qui l'est moins. Le contexte du texte est la préférence entre êtres créés (le débat sur la supériorité des anges ou des prophètes, à ne pas développer ici). L'exemple montre que le langage de la sagesse et d'un ordre de préférence (*afḍal*, *adnā*) est utilisé par les ashʿarites sans faire dépendre l'acte d'un but extérieur. On peut cependant y voir une tension : un ordre de valeur dont on se sert pour dire ce qui convient ressemble à ce que les muʿtazilites appellent un aspect objectif. La lecture que la source propose est que, pour les ashʿarites, cet ordre est lui-même ce que Dieu a posé.",
+        },
+        { b: "h", t: "La sagesse en deux sens : al-Ghazālī et ses critiques" },
+        {
+          b: "p",
+          t: "Pour défendre la sagesse divine contre l'accusation de la réduire à la puissance, al-Ghazālī (m. 505/1111, *al-Iqtiṣād fī l-iʿtiqād*, p. 225) distingue deux sens du mot. (1) La **science** théorique parfaite et exhaustive de l'ordre des choses : savoir ce que chaque chose doit être pour remplir sa fonction. (2) L'**exactitude et l'excellence de l'exécution** (*iḥkām*) : faire exister chaque chose avec la précision qui lui convient. Dieu est *ḥakīm* dans les deux sens.",
+        },
+        {
+          b: "p",
+          t: "Les muʿtazilites objectent, et Ibn Taymiyya (m. 728/1328, *Majmūʿ al-fatāwā*, t. 8, p. 37) avec eux sur ce point précis, que cette sagesse se réduit à science et pouvoir : elle ne dit rien du *pourquoi* de l'acte. Les ashʿarites répondent que la sagesse est réelle dans l'œuvre elle-même. Al-Āmidī (m. 631/1233, *Abkār al-afkār*, t. 2, p. 157) écrit que les ashʿarites ne nient nullement que Dieu soit sage : la sagesse paraît dans son œuvre (*ṣanʿa*), selon sa science et sa volonté, sans dépendre d'un but. On retrouve le point sur la ʿabath : ce qui est rejeté, c'est la finalité comme *cause* de l'acte, non l'ordre et la perfection de l'acte.",
+        },
+        {
+          b: "rem",
+          titre: "Les deux écoles louent la sagesse sous deux angles",
+          t: "On résume souvent le désaccord ainsi : les muʿtazilites regardent l'acte *du côté de sa valeur*, les ashʿarites *du côté de l'agent*. Le résumé a une vertu : il montre que le désaccord n'est pas entre un Dieu sage et un Dieu qui ne le serait pas, mais entre deux analyses de ce qui fait la sagesse d'un acte.",
+        },
+        { b: "h", t: "La justice divine : deux sens muʿtazilites" },
+        {
+          b: "p",
+          t: "La **justice** (*ʿadl*) est le deuxième des cinq principes des muʿtazilites (voir « Dieu, obligation et mensonge divin » pour la liste). Ibn al-Malāḥimī (m. 536/1141, théologien muʿtazilite tardif de la lignée basrienne), dans *al-Fāʾiq*, p. 166, lui donne deux sens.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Justice rétributive : donner à chacun son droit", t: "Rendre à autrui son droit (*ḥaqq*) et prendre ce qui lui est dû : c'est le sens ordinaire, qui vaut entre hommes et que l'on transporte à Dieu : chacun reçoit selon ce qu'il mérite." },
+            { titre: "Justice-principe : Dieu n'agit que selon le bien objectif", t: "La justice est le principe sous lequel on discute les actes divins. Avec la sagesse, elle prouve que Dieu ne fait pas le qabīḥ et n'omet pas ce qui Lui est nécessaire." },
+          ],
+        },
+        { b: "h", t: "La justice selon les ashʿarites : l'absence de qabīḥ" },
+        {
+          b: "p",
+          t: "Pour al-Ījī, la justice divine est un **attribut négatif** : « Dieu est juste » veut dire que rien de ce qu'Il fait n'est qabīḥ (*Mawāqif*, p. 335). Avant lui, al-Bāqillānī (m. 403/1013, *al-Inṣāf*, p. 185) et al-Juwaynī (*al-Irshād*, p. 170) disaient que la justice est tout ce que Dieu fait, et que le « juste » est celui qui fait ce qu'il a le droit de faire.",
+        },
+        {
+          b: "p",
+          t: "Cette dernière formule ne signifie pas qu'il y aurait des choses que Dieu n'aurait pas le droit de faire, et qu'Il s'en abstiendrait. Elle signifie que *tout ce qu'Il veut est son droit*. Al-Ashʿarī le dit à sa manière (*al-Lumaʿ*, p. 117) : Dieu est un roi tout-puissant, qui n'est possédé par personne, et qui n'a au-dessus de Lui ni permissif, ni commandant, ni interdicteur. Le qabīḥ étant le fait de contrevenir à une norme posée par une autorité, et aucune autorité n'existant au-dessus de Lui, Dieu ne peut pas faire le qabīḥ. La forme de l'argument est celle d'al-Abharī dans « Dieu, obligation et mensonge divin » ; le point nouveau est la notion de **droit** : Dieu est le *Malik*, le Roi, qui possède tout (*mulk*) et fixe la règle.",
+        },
+        {
+          b: "ex",
+          titre: "Un verset que les deux écoles invoquent",
+          t: [
+            "مَّنْ عَمِلَ صَٰلِحًا فَلِنَفْسِهِۦ وَمَنْ أَسَآءَ فَعَلَيْهَا وَمَا رَبُّكَ بِظَلَّٰمٍ لِّلْعَبِيدِ (sourate Fuṣṣilat, 41:46)",
+            "Traduction : « Quiconque fait une œuvre bonne, c'est pour lui-même ; quiconque fait le mal, c'est à son détriment ; ton Seigneur n'est jamais injuste envers les serviteurs. »",
+          ],
+        },
+        {
+          b: "p",
+          t: "Les muʿtazilites y lisent la négation d'une injustice que Dieu *pourrait* commettre (« Il n'est pas injuste » suppose que l'injustice Lui serait possible) et le principe de la responsabilité : chacun répond de ce qu'il fait. Les ashʿarites y lisent la négation que l'injustice puisse atteindre Dieu : il n'est pas de dommage fait à autrui qu'Il puisse commettre, puisque tout est à Lui. La tradition ashʿarite définit volontiers l'injustice (*ẓulm*) comme le fait de disposer de ce qui appartient à autrui sans son accord ; Dieu ne dispose jamais du bien d'autrui.",
+        },
+        {
+          b: "piege",
+          titre: "« Dieu est juste » n'est pas vide pour les ashʿarites",
+          t: "On objecte que si « juste » veut dire « fait ce qu'il a le droit de faire », et que Dieu a le droit de tout, alors « Dieu est juste » est vrai par définition et ne dit plus rien. La réponse ashʿarite est que l'énoncé a un contenu *négatif* : il exclut l'existence d'un tiers qui pourrait être lésé ou d'une autorité qui pourrait être transgressée. L'objection garde pourtant sa force contre qui voudrait y lire une louange morale : c'est l'écart avec les muʿtazilites, pour qui la justice de Dieu est une qualité dont le contenu est connu d'avance. Voir « Al-Ījī : la raison ne fonde pas la valeur ».",
+        },
+        {
+          b: "def",
+          titre: "ʿadl (justice) selon al-Ījī",
+          t: "Pour al-Ījī, la justice est **conformité au droit de celui qui agit sur son bien** : Dieu a le droit de tout, sa sagesse est liée à son omniscience et à son omnipotence, et la thèse rejette la **téléologie** (agir pour un but) sans rejeter ni la sagesse ni les bénéfices que ses actes produisent. L'absolutisme divin interdit d'attribuer le qubḥ à Dieu. La définition muʿtazilite est autre : donner à chacun son dû, ce qui est conforme à ses mérites. La première se mesure à l'agent, la seconde à celui qui reçoit.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Sagesse muʿtazilite : agir selon les aspects éthiques (condition et but de l'acte). Sagesse ashʿarite : qualité qui accompagne l'acte divin ; elle suit l'acte, non l'inverse.",
+            "Al-Ghazālī distingue la sagesse-science et la sagesse-*iḥkām* (exécution parfaite) ; al-Āmidī : la sagesse paraît dans l'œuvre, sans but.",
+            "Justice muʿtazilite : rendre son dû, et principe selon lequel Dieu n'agit que selon le bien. Justice ashʿarite : ne rien faire de qabīḥ ; faire ce qu'on a le droit de faire sur son bien.",
+            "Le fond du désaccord est l'ordre de dépendance : la valeur dirige l'acte, ou l'acte de Dieu définit ce qui convient.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "abath",
+      titre: "ʿAbath : l'acte frivole",
+      blocs: [
+        {
+          b: "p",
+          t: "La **ʿabath** (frivolité, vanité) est l'acte qui n'a pas de raison d'être : on remue un tas de sable d'un côté, puis de l'autre, sans rien viser. Le Coran nie à plusieurs reprises que Dieu agisse ainsi. Les deux écoles reçoivent cette négation ; elles ne s'accordent pas sur ce qu'elle exclut.",
+        },
+        {
+          b: "ex",
+          titre: "Dieu n'a pas créé en vain",
+          t: [
+            "أَفَحَسِبْتُمْ أَنَّمَا خَلَقْنَٰكُمْ عَبَثًا وَأَنَّكُمْ إِلَيْنَا لَا تُرْجَعُونَ (sourate al-Muʾminūn, 23:115)",
+            "Traduction : « Pensiez-vous que Nous vous avions créés en vain et que vous ne seriez pas ramenés vers Nous ? »",
+            "وَمَا خَلَقْنَا ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ وَمَا بَيْنَهُمَا لَٰعِبِينَ (sourate al-Dukhān, 44:38)",
+            "Traduction : « Nous n'avons pas créé les cieux, la terre et ce qui est entre eux par jeu. »",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Définition muʿtazilite", t: "La ʿabath est un acte **sans but** (*gharaḍ*). Elle est rationnellement *qabīḥ* : la raison juge mauvais d'agir sans rien viser." },
+            { titre: "Définition ashʿarite", t: "La ʿabath est un acte **dépourvu de bénéfice et d'avantage** (al-Jurjānī, *Sharḥ al-Mawāqif*, t. 8, p. 227). Les actes de Dieu en sont l'opposé : parfaits et pleins de sagesses et d'intérêts innombrables pour les créatures." },
+          ],
+        },
+        { b: "h", t: "L'argument de la frivolité" },
+        {
+          b: "p",
+          t: "Le Qāḍī ʿAbd al-Jabbār en tire une preuve que les actes de Dieu ont un but (*al-Mughnī*, t. 11, p. 93). Elle est simple et se reconstruit en trois prémisses.",
+        },
+        {
+          b: "argument",
+          premisses: ["p → q", "q → r", "¬r"],
+          conclusion: "¬p",
+          legende: "$p$ : Dieu agit sans but ; $q$ : son acte est une ʿabath ; $r$ : son acte est qabīḥ. Première prémisse : agir sans but est une ʿabath (c'est la définition muʿtazilite). Deuxième : la ʿabath est qabīḥ, ce que la raison juge. Troisième : Dieu ne fait aucun qabīḥ, sur quoi les deux écoles s'accordent. L'argument est valide (chaîne d'implications puis *modus tollens*). Les discussions portent sur la première et la deuxième prémisses.",
+        },
+        {
+          b: "p",
+          t: "Le même argument s'applique à la création, avec la même forme : créer sans but serait ʿabath, la ʿabath est qabīḥ, Dieu ne fait pas le qabīḥ ; donc Dieu a créé en poursuivant une fin *ḥasan* (*al-Mughnī*, t. 11, p. 92). La section suivante en examine les suites : de quelle fin s'agit-il ?",
+        },
+        { b: "h", t: "La réponse d'al-Ījī : un dilemme sur la définition" },
+        {
+          b: "p",
+          t: "Al-Ījī (d'après la thèse de référence, p. 122) ne conteste pas le *modus tollens* ; il demande ce que signifie « ʿabath » dans l'argument. Sa réponse est un dilemme, dont la forme est bien connue en argumentation : on force l'adversaire à choisir une définition, puis on montre que chaque choix lui coûte.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Si la ʿabath est *par définition* l'acte qui n'a pas de but, alors la première prémisse est vraie, mais la deuxième (« l'acte sans but est qabīḥ ») revient à affirmer ce qui est en débat, à savoir qu'un acte sans but ne peut être celui de Dieu. L'argument tourne en rond : c'est une **pétition de principe**.",
+            "Si la ʿabath est autre chose, alors il faut *définir* cette chose, *prouver* qu'elle est qabīḥ, puis *prouver* qu'elle est impossible pour Dieu : trois tâches que l'argument n'accomplit pas.",
+            "Dans les deux cas, la preuve échoue : l'adversaire n'a pas établi que Dieu ne peut agir sans but.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Pour la pétition de principe et les autres sophismes de ce type, voir le chapitre « Les sophismes : les reconnaître, y répondre » (logique « Argumentation formelle ») ; pour la forme *modus tollens*, « Arguments valides et sophismes formels » (logique « Logique propositionnelle »).",
+        },
+        {
+          b: "rem",
+          titre: "Ce que le muʿtazilite peut répondre",
+          t: "Les muʿtazilites ne présentent pas le qubḥ de la ʿabath comme une conclusion : c'est pour eux une connaissance première, que la raison saisit sans preuve (voir « Les muʿtazilites : aspects et valeur objective »). Et ils feraient remarquer que les ashʿarites admettent eux-mêmes le blâme de celui qui agit sans but. Les ashʿarites répondent que ce blâme s'explique par la perte d'un bénéfice de l'agent, qui n'existe pas pour Dieu. La discussion se déplace alors vers l'analogie du visible à l'invisible, étudiée dans « Dieu, obligation et mensonge divin ».",
+        },
+        { b: "h", t: "Un bénéfice n'est pas un but" },
+        {
+          b: "p",
+          t: "Pour comprendre la position ashʿarite, il faut séparer trois choses que la langue courante confond : (a) un acte *a un bénéfice* (il profite à quelqu'un) ; (b) un acte *a un but* (ce bénéfice est la raison pour laquelle l'agent l'accomplit) ; (c) l'agent *est tenu* d'accomplir l'acte pour ce bénéfice.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Ashʿarites", t: "Acceptent (a) : les actes de Dieu sont pleins d'avantages pour les créatures. Refusent (b) : ces avantages ne sont pas la fin pour laquelle Dieu agit. Refusent (c) : ils sont donnés par faveur, non par devoir." },
+            { titre: "Muʿtazilites", t: "Acceptent (a) et (b) : Dieu n'a aucun besoin, donc le but de ses actes est le bénéfice des créatures. Acceptent (c) : agir sans y viser serait qabīḥ, donc Dieu y est tenu." },
+            { titre: "Māturīdites", t: "Acceptent (a) et (b), refusent (c) : le but existe, par faveur." },
+          ],
+        },
+        {
+          b: "p",
+          t: "La distinction répond à l'accusation de ʿabath : ce que les ashʿarites refusent à Dieu, ce n'est pas de produire des bénéfices, c'est de les viser par une fin qui Le déterminerait. Leur définition de la ʿabath (le défaut de bénéfice) n'est donc jamais satisfaite par un acte divin, alors que l'absence de *but* l'est.",
+        },
+        { b: "h", t: "Une troisième lecture, chez Rāzī" },
+        {
+          b: "p",
+          t: "Fakhr al-Dīn al-Rāzī défend, pour sa part, que la liberté de Dieu est absolue, que son choix n'est ni orienté vers des fins ni soumis à des lignes morales, et que ses actes et ses commandements ne sont pas téléologiques, sans être pour autant vains (*Muḥaṣṣal*, p. 483). La thèse suppose donc que la vanité ne se confond pas avec l'absence de fin. Ayman Shihadeh y voit un point où l'action divine devient, chez Rāzī, un mystère : on ne sait ni pourquoi ni comment Dieu choisit, d'autant que Rāzī refuse l'attribut de volonté au sens ordinaire. Le détail de ses arguments (la perfection divine, l'intermédiaire superflu) est dans « Rāzī contre le réalisme muʿtazilite et éthique divine » ; la notion de ʿabath dans sa théorie de l'action, dans « Fakhr al-Dīn al-Rāzī : l'homme, l'œuvre, la théorie de l'action ».",
+        },
+        {
+          b: "retenir",
+          t: [
+            "ʿAbath muʿtazilite : acte sans but, rationnellement qabīḥ. Ashʿarite : acte sans bénéfice ni avantage.",
+            "Argument du Qāḍī : agir sans but est ʿabath, la ʿabath est qabīḥ, Dieu ne fait pas le qabīḥ ; donc Dieu agit pour un but (valide, *modus tollens*).",
+            "Réponse d'al-Ījī : si ʿabath = acte sans but, pétition de principe ; sinon, il faut définir, prouver le qubḥ, prouver l'impossibilité.",
+            "Avoir un bénéfice, avoir un but, être tenu d'agir pour ce bénéfice : les ashʿarites ne gardent que le premier.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "creation-taklif",
+      titre: "But de la création et du taklīf",
+      blocs: [
+        {
+          b: "p",
+          t: "Si Dieu agit pour un but, quel est le but de la création, et quel est celui du **taklīf**, l'imposition d'obligations pénibles à des êtres qui auraient pu ne pas les avoir ? La question est ancienne et centrale : pourquoi un Dieu qui n'a besoin de rien crée-t-Il, puis exige-t-Il ? Les muʿtazilites ont pris les devants en y répondant par une doctrine élaborée ; la réponse d'al-Ījī vient ensuite. Ce plan est celui de cette section.",
+        },
+        { b: "h", t: "La création pour le bénéfice des créatures" },
+        {
+          b: "p",
+          t: "Les muʿtazilites de Bassora raisonnent ainsi (Qāḍī ʿAbd al-Jabbār ; Ibn al-Malāḥimī, *al-Fāʾiq*, p. 251). Dieu est sage, donc Il agit pour un bénéfice. Mais Il n'a besoin d'aucun bénéfice, étant parfait et autosuffisant. Le bénéfice de la création revient donc aux créatures. La formule attribuée au Qāḍī le dit à la première personne : Dieu m'a créé vivant *pour me faire bénéficier*.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Tout agent sage agit en vue d'un bénéfice.",
+            "Ce bénéfice est pour l'agent ou pour autrui.",
+            "Dieu n'a besoin d'aucun bénéfice : il n'est pas pour Lui.",
+            "Donc le bénéfice de la création revient aux créatures.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Ibn al-Malāḥimī en tire une **chaîne de bénéfices** : l'inanimé est créé pour l'animal, l'irrationnel pour le rationnel, et le rationnel pour son propre bénéfice, de vie ou de religion. Chaque maillon sert le suivant ; le dernier est sa propre fin. Les muʿtazilites de Bagdad soutiennent des idées proches, et ajoutent que la création est même **nécessaire** : Dieu devait créer. Les Basriens, eux, refusent cette obligation (voir la section suivante, et « Création du monde : ḥudūth et qidam », domaine « Philosophie de la nature », pour la question de la création dans le temps).",
+        },
+        {
+          b: "def",
+          titre: "manfaʿa (bénéfice)",
+          t: "Pour Ibn al-Malāḥimī, le **bénéfice** est le plaisir (*ladhdha*), la joie (*surūr*), ce qui y conduit et ce qui les rend valides. L'idée évoque une conception hédoniste et utilitariste du bien (voir « Déontologie et conséquentialisme »), mais la comparaison est limitée : chez les muʿtazilites, le bénéfice n'est pas ce que « bon » signifie ; il est ce qui, en général, *rend* un acte bon (voir « Les muʿtazilites : aspects et valeur objective »). Rāzī, lui, en fera le sens même du mot (voir « Rāzī conséquentialiste : valeur subjective, obligation et maṣlaḥa »).",
+        },
+        { b: "h", t: "L'objection de la douleur" },
+        {
+          b: "p",
+          t: "L'objection est immédiate : la vie est faite de douleur et d'angoisse, parfois en plus grande quantité que de plaisir. Si la création est pour le bénéfice, le but n'est pas atteint, et la création serait donc une ʿabath. C'est la première forme du problème du mal dans ce contexte précis (la théodicée générale est étudiée dans « Finalité, ordre du monde et théodicée »).",
+        },
+        {
+          b: "argument",
+          premisses: ["(p ∧ q) → ¬r", "p", "q"],
+          conclusion: "¬r",
+          legende: "$p$ : Dieu crée pour le bénéfice des créatures ; $q$ : la vie contient plus de douleur que de plaisir ; $r$ : la création atteint son but. L'argument est valide. La réponse muʿtazilite ne le conteste pas : elle nie que la deuxième prémisse décide du bilan, car la douleur n'est pas un dommage net.",
+        },
+        {
+          b: "p",
+          t: "La réponse (Ibn al-Malāḥimī, *al-Fāʾiq*, p. 253) est que la douleur et l'angoisse **ne sont pas mauvaises en elles-mêmes** : elles portent de grands bénéfices liés au taklīf, comme le rappel de l'au-delà et l'accroissement de la récompense. La souffrance est **instrumentale** : elle prépare un bien plus grand. Les muʿtazilites ajoutent la notion de **compensation** (*ʿiwaḍ*) : une douleur infligée à une créature doit lui être compensée, de sorte qu'au terme le bilan est positif. La question ne se joue donc pas sur la quantité de douleur ici-bas, mais sur ce que Dieu a prévu au-delà. Pour la critique de ce bilan, voir « Rāzī : plaisir, douleur et pessimisme ».",
+        },
+        { b: "h", t: "Le but du taklīf : mériter la récompense" },
+        {
+          b: "p",
+          t: "Si créer a pour but le bénéfice des créatures, pourquoi les charger d'obligations pénibles ? Dieu pourrait les bénéficier sans rien exiger. La théorie muʿtazilite du taklīf (voir ʿUthmān, *Naẓariyyat al-taklīf*, p. 453, et Ibn al-Malāḥimī, *al-Fāʾiq*, p. 254) répond que ce qu'on veut donner est plus qu'un bénéfice : c'est une **récompense** (*thawāb*).",
+        },
+        {
+          b: "def",
+          titre: "thawāb (récompense)",
+          t: "Le **thawāb** est un bénéfice accompagné de glorification (*taʿẓīm*) et d'honneur, accordé à celui qui l'a mérité. Il se distingue du simple bienfait gratuit (*tafaḍḍul*) : on peut donner un bienfait sans que le bénéficiaire ait rien fait, mais on ne glorifie justement que celui qui l'a mérité.",
+        },
+        {
+          b: "argument",
+          premisses: ["p → q", "q → r", "p"],
+          conclusion: "r",
+          legende: "$p$ : Dieu veut accorder la récompense (bénéfice glorifié) ; $q$ : cette récompense est méritée ; $r$ : Dieu impose le taklīf. La première prémisse dit que donner une glorification sans mérite n'est pas ḥasan ; la deuxième, que le mérite s'acquiert par l'accomplissement de devoirs pénibles. L'argument est valide : Dieu impose le taklīf *afin de pouvoir récompenser*.",
+        },
+        {
+          b: "p",
+          t: "On peut demander pourquoi Dieu veut une récompense glorifiée plutôt qu'un simple bienfait. La réponse tient à ce que la première est un bénéfice plus grand : le but du taklīf se rattache donc à la doctrine du meilleur, étudiée plus bas. Pour la théorie de la récompense et de la peine, voir « Obligation et pouvoir ; rétribution ». Rāzī attaque ce schéma, notamment par l'argument de la vanité du taklīf et par la parabole de l'homme qui oblige autrui à des actes qui ne profitent à personne : voir « Rāzī contre le réalisme muʿtazilite et éthique divine ».",
+        },
+        { b: "h", t: "La réponse d'al-Ījī : faveur, non mérite" },
+        {
+          b: "p",
+          t: "Al-Ījī répond de trois façons à la théorie du mérite (d'après la thèse de référence, p. 125-126).",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Le qubḥ de récompenser sans taklīf n'est pas concevable pour Dieu. Il est le roi propriétaire absolu, qu'on n'interroge pas sur ses biens : récompenser sans taklīf est son droit.",
+            "La peine du taklīf n'est pas proportionnelle à la récompense : il y a donc *faveur* (*faḍl*), non mérite.",
+            "La récompense n'est pas un retour (*ʿiwaḍ*) ni une rétribution proportionnée aux difficultés endurées.",
+          ],
+        },
+        {
+          b: "argument",
+          premisses: ["p → q", "¬q"],
+          conclusion: "¬p",
+          legende: "$p$ : la récompense est méritée par l'effort ; $q$ : elle est proportionnelle à l'effort (elle égale la peine). La première prémisse dit que ce qui est mérité est mesuré par ce qui le mérite ; la deuxième, que la récompense promise est sans commune mesure avec les actes accomplis (une récompense éternelle pour des efforts finis). L'argument est valide ; la discussion porte sur la première prémisse.",
+        },
+        {
+          b: "p",
+          t: "Un exemple appuie l'argument : la récompense attachée à la *shahāda*, le témoignage de foi, dépasse celle de nombreux actes pénibles. Un simple mot vaudrait plus que des efforts : preuve que la récompense n'est pas proportionnée. Al-Kirmānī objecte que l'exemple est mal choisi. Le jihād ou le jeûne accomplis sans le témoignage ne méritent rien : la shahāda est la **condition** qui rend ces actes valables, et c'est le tout (shahāda et actes) qui vaut plus que la partie. Ce n'est donc pas un contre-exemple à la proportionnalité. On retiendra que l'exemple est discuté, non l'argument de la disproportion lui-même.",
+        },
+        {
+          b: "piege",
+          titre: "Une objection qui n'atteint que la version forte",
+          t: "L'argument d'al-Ījī est fort contre la thèse que *tout* ce que Dieu donne est dû. Mais la tradition muʿtazilite distingue le *thawāb*, mérité, et le *tafaḍḍul*, bienfait gratuit qui peut s'y ajouter. Un muʿtazilite peut donc accorder que la récompense excède l'effort : le surplus est faveur, le principe du mérite demeure. L'objection retire alors à la thèse son universalité, sans en détruire le noyau.",
+        },
+        { b: "h", t: "« Il n'est pas interrogé sur ce qu'Il fait »" },
+        {
+          b: "p",
+          t: "Les ashʿarites ne répondent pas toujours au « pourquoi » : ils renvoient au verset 21:23, « Il n'est pas interrogé sur ce qu'Il fait, alors qu'eux seront interrogés » (le texte arabe est donné dans « Dieu, obligation et mensonge divin »). Al-Bāqillānī (*al-Inṣāf*, p. 47) ajoute que Dieu est le vrai propriétaire et qu'Il fait ce qu'Il veut de ce qu'Il possède. La position d'al-Ījī sur le but de la création est en résumé la suivante : Dieu n'a pas besoin d'un but ; Il est sage, la sagesse étant inhérente à ses actes par sa science et son pouvoir.",
+        },
+        {
+          b: "p",
+          t: "Al-Rāzī (*al-Maṭālib al-ʿāliya*, t. 9, p. 310) précise le sens de la non-interrogation, en distinguant deux lectures possibles.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "(a) Par crainte", t: "On n'interroge pas le tyran parce qu'on redoute sa colère : le silence est celui de la peur. Rāzī écarte cette lecture : Dieu n'est pas un despote dont l'arbitraire fait peur." },
+            { titre: "(b) Par suffisance", t: "On sait, par la preuve générale, que Dieu ne manque ni de droit ni de sagesse ; les questions sur chaque cas deviennent donc superflues. Rāzī retient cette lecture." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "Du général au particulier : un schéma commun",
+          t: "La lecture (b) a la même forme que l'argument général que la tradition muʿtazilite oppose à l'objection des cas particuliers (voir plus bas, le pauvre infidèle) : une fois la justice et la sagesse établies en général, on n'attend pas de justification détaillée. Ce qui sépare les écoles, c'est ce qui garantit le général : pour les muʿtazilites, la raison qui connaît le bien objectif ; pour Rāzī, la science et le pouvoir de Dieu. Le rapprochement est le nôtre : les sources n'établissent pas de lien direct entre les deux textes.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Basra : Dieu n'a pas besoin de bénéfice ; la création est donc pour les créatures. Chaîne des bénéfices : inanimé, animal, rationnel. Bagdad ajoute que la création est même obligatoire.",
+            "Bénéfice = plaisir, joie, ce qui y conduit et ce qui les rend valides ; il rend l'acte bon sans être le sens de « bon ».",
+            "Objection de la douleur : réponse par la souffrance instrumentale et la compensation (*ʿiwaḍ*).",
+            "Taklīf : Dieu veut récompenser (glorification méritée) ; le mérite s'acquiert par l'effort ; donc il impose le taklīf.",
+            "Al-Ījī : la récompense n'est pas proportionnelle à l'effort, donc faveur ; l'exemple de la shahāda est discuté (al-Kirmānī) ; 21:23 : lecture par suffisance chez Rāzī.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "salah-aslah",
+      titre: "Ṣalāḥ et aṣlaḥ : le bon et le meilleur",
+      blocs: [
+        {
+          b: "p",
+          t: "Reste la doctrine la plus célèbre de ce débat : Dieu *doit-Il* faire pour ses créatures le meilleur ? Les théologiens l'appellent *al-ṣalāḥ wa-l-aṣlaḥ*, « le bon et le meilleur ». Elle est l'un des trois grands problèmes de la section sur la justice divine (voir « L'éthique du kalām : cadre, sources et auteurs »), avec l'obligation pour Dieu d'accomplir certains actes (voir « Dieu, obligation et mensonge divin ») et la souffrance des innocents.",
+        },
+        {
+          b: "def",
+          titre: "ṣalāḥ et aṣlaḥ",
+          t: [
+            "Le **ṣalāḥ** (le bon, ce qui convient) est ce qui est sans aspect de qubḥ, qui soutient les hommes en ce monde et les conduit à la félicité éternelle. L'**aṣlaḥ** (le meilleur) est le plus proche du bien général des *mukallafūn*, les responsables chargés d'obligations (ʿUthmān, *Naẓariyyat al-taklīf* ; al-Shahrastānī, *Nihāyat al-iqdām*, p. 399). La doctrine muʿtazilite pose que Dieu a l'obligation éthique de faire pour les hommes le ṣalāḥ et l'aṣlaḥ.",
+            "Tous les muʿtazilites n'acceptent pas les deux niveaux. Certains n'exigent que le ṣalāḥ : l'aṣlaḥ, disent-ils, n'aurait pas de fin, puisqu'on peut toujours imaginer mieux (al-Shahrastānī, *Nihāya*, p. 390). Et pour ʿAbd al-Jabbār (*al-Mughnī*, t. 14, p. 37), aṣlaḥ n'est pas un superlatif absolu : c'est le « plus convenable », ce que Dieu doit créer pour aider le *mukallaf* à obéir, c'est-à-dire un *luṭf* (sur le luṭf, voir « Dieu, obligation et mensonge divin »).",
+          ],
+        },
+        {
+          b: "p",
+          t: "Le désaccord sur le superlatif est un point de logique : « faire le meilleur » n'a de sens que s'il existe un meilleur. Si, pour tout monde, on peut en concevoir un plus avantageux, aucun n'est *le* meilleur, et l'obligation de le produire est impossible à remplir. On retrouve ici la difficulté que Leibniz affrontera avec son « meilleur des mondes possibles » (*Essais de théodicée*, 1710 ; voir « Finalité, ordre du monde et théodicée »). Le ṣalāḥ, lui, fixe un seuil, non un sommet : il suffit de ne pas priver l'homme de ce qui lui convient.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Ṣalāḥ", t: "Le bon : un seuil. Ce que Dieu doit à ses serviteurs pour ne pas leur nuire ni les priver de ce qui les soutient." },
+            { titre: "Aṣlaḥ, au sens fort", t: "Le meilleur, comparatif poussé jusqu'au superlatif : obligation de faire pour chacun le plus avantageux. Exposée à l'objection de l'absence de maximum." },
+            { titre: "Aṣlaḥ, au sens de ʿAbd al-Jabbār", t: "Le plus convenable pour aider à obéir : un *luṭf*. La doctrine ne parle plus du bien-être en général, mais des moyens de l'obéissance." },
+          ],
+        },
+        { b: "h", t: "L'origine de la doctrine : al-Naẓẓām" },
+        {
+          b: "p",
+          t: "La doctrine est attribuée à al-Naẓẓām (Ibrāhīm b. Sayyār, mort entre 835 et 845 environ). Selon al-Baghdādī (m. 429/1037, *al-Farq bayna l-firaq*, p. 121), Dieu ne peut agir que pour le bien de ses serviteurs, et manquer d'augmenter ou de diminuer la félicité des élus serait une injustice. Selon les hérésiographes, al-Naẓẓām allait plus loin que ses successeurs : il parlait d'une *impuissance* de Dieu à faire ce qui est moins bon (voir « Dieu, obligation et mensonge divin » pour cette position).",
+        },
+        {
+          b: "argument",
+          premisses: ["p → q", "¬q"],
+          conclusion: "¬p",
+          legende: "$p$ : Dieu prive ses serviteurs d'un bien qu'Il peut leur donner ; $q$ : Dieu fait un qabīḥ. La première prémisse est l'idée qu'une telle privation est une injustice ; la deuxième est que Dieu ne peut ni vouloir ni faire le qabīḥ. Conclusion : Dieu ne prive pas ses serviteurs ; Il fait nécessairement ce qui est bon pour eux. L'argument est valide ; sa première prémisse est le point le plus contestable, car elle suppose que ne pas donner un bien qu'on pourrait donner est une injustice et non une simple absence de bienfait.",
+        },
+        { b: "h", t: "Une origine étrangère ? Le sophisme génétique" },
+        {
+          b: "p",
+          t: "On a cherché des sources non islamiques à la doctrine : le néoplatonisme, le manichéisme, le christianisme. Al-Shahrastānī la rapproche de la thèse des philosophes pour qui la générosité (*jūd*) est l'attribut propre de Dieu, et A. C. Lloyd (*The Anatomy of Neoplatonism*, Oxford, 1990) rappelle le schéma de l'émanation. Mais la doctrine muʿtazilite repose, dans ses propres justifications, sur les principes de l'école : l'obligation, la justice, la sagesse.",
+        },
+        {
+          b: "piege",
+          titre: "L'origine d'une idée ne dit pas sa valeur",
+          t: "Conclure qu'une thèse est fausse *parce qu'*elle vient d'ailleurs est un **sophisme génétique** (voir « Les sophismes : les reconnaître, y répondre », logique « Argumentation formelle », et « Métaéthique, valeurs et faits » pour son usage en morale). On peut tenir l'hypothèse pour intéressante historiquement et juger l'argument sur ses prémisses. Une différence de fond demeure d'ailleurs : chez les philosophes, le bien découle de l'essence divine par nécessité ; chez les muʿtazilites, un Dieu libre *choisit* le meilleur parce que la justice l'y oblige.",
+        },
+        { b: "h", t: "Une école divisée" },
+        {
+          b: "p",
+          t: "La doctrine n'est pas celle de tous. Selon la note de la thèse de référence, plusieurs muʿtazilites n'acceptent ni le ṣalāḥ et l'aṣlaḥ ni la nécessité de la prophétie : Ḍirār b. ʿAmr, Ḥafṣ al-Fard, Bishr b. al-Muʿtamir (m. 210/825 environ) et Jaʿfar b. Ḥarb (m. 236/850 environ). L'école muʿtazilite n'était pas homogène : ne parle pas des « muʿtazilites » comme d'un bloc. Les dates sont celles que donnent les notices ; elles sont approximatives.",
+        },
+        { b: "h", t: "Bagdad et Bassora : jusqu'où va le devoir ?" },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Bagdad : le meilleur en religion et en ce monde", t: "Dieu doit le meilleur dans les affaires religieuses *et* mondaines, par sa sagesse (*ḥikma*) et sa gestion (*tadbīr*). Il n'est pas permis au Sage de laisser un aspect possible du bon, ici-bas ou dans l'au-delà, sans le faire (formule rapportée par ʿUthmān, p. 403). Conséquence : Dieu devait même créer le monde (al-Juwaynī, *al-Irshād*, p. 287)." },
+            { titre: "Bassora : le meilleur en religion seulement", t: "Le ṣalāḥ est ce qui est un bénéfice (ʿAbd al-Jabbār, *al-Mughnī*, t. 14, p. 35). Le devoir se limite à la religion, et aux êtres vivants : les morts et les inanimés ne reçoivent pas de bénéfice. Les hommes sont créés vivants pour être bénéficiés (*Sharḥ al-uṣūl al-khamsa*, p. 77). Dieu n'est pas tenu de créer le monde." },
+          ],
+        },
+        { b: "h", t: "Ce qui rend bon n'est pas ce qui oblige" },
+        {
+          b: "p",
+          t: "Chez les Basriens, le bénéfice est la **raison de la qualité de ṣalāḥ** d'un acte, non la raison pour laquelle Dieu est tenu de l'accomplir. L'obligation vient d'un principe éthique, la justice : ʿAbd al-Jabbār dit que ces actes sont nécessaires parce que les aspects (*wujūh*) qui les rendent nécessaires sont conçus. Il faut donc, entre « c'est un bénéfice » et « Dieu doit le faire », une prémisse supplémentaire, que la tradition basrienne énonce ainsi : priver quelqu'un de ce qu'on lui a fait espérer, en l'engageant dans une charge, est une injustice (*al-Mughnī*, t. 14, p. 54).",
+        },
+        {
+          b: "argument",
+          premisses: ["(p ∧ q) → r", "r → t", "p", "q"],
+          conclusion: "t",
+          legende: "$p$ : l'acte est un bénéfice pour le *mukallaf* ; $q$ : Dieu l'a engagé dans le taklīf et lui a fait espérer ce bénéfice ; $r$ : ne pas le lui donner serait l'injustice de le priver de ce qu'on lui a fait espérer ; $t$ : Dieu doit le lui donner. La première prémisse est la prémisse manquante, le principe éthique ; sans elle, de « c'est un bénéfice » on ne tire pas « Dieu doit ». L'argument est valide.",
+        },
+        { b: "h", t: "Deux espèces de wujūb sur Dieu" },
+        {
+          b: "p",
+          t: "ʿAbd al-Jabbār distingue deux espèces d'obligations (*wujūb*) que l'on peut attribuer à Dieu (*al-Mughnī*, t. 14, p. 24). La première est une **obligation initiale** (*ibtidāʾ*) : Dieu devrait faire quelque chose avant tout engagement de sa part. Il la rejette. La seconde est une **obligation consécutive** à un acte déjà accompli : à partir du moment où Dieu a créé l'homme et l'a obligé, Il doit compléter sa raison, lui donner la grâce (*luṭf*), et faire l'aṣlaḥ religieux.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Créer", t: "N'engage à rien. Dieu n'est pas tenu de créer (position basrienne)." },
+            { titre: "Obliger (*taklīf*)", t: "Engage Dieu à donner les moyens d'obéir : un intellect complet, le luṭf, l'aṣlaḥ en matière de religion." },
+            { titre: "L'analogie de la promesse", t: "Celui qui promet n'était pas obligé de promettre ; une fois la promesse faite, il est tenu. Dieu s'oblige par le taklīf comme le promettant par sa parole." },
+          ],
+        },
+        { b: "h", t: "Lire un texte polémique : quelle version de la thèse est visée ?" },
+        {
+          b: "p",
+          t: "Al-Ījī ne traite pas ṣalāḥ et aṣlaḥ séparément : il y répond dans son argument principal contre les muʿtazilites, et il formule la thèse de manière partielle, comme l'obligation de faire le meilleur *en ce monde*. Son commentateur al-Kirmānī précise : la majorité des muʿtazilites exige l'aṣlaḥ *en religion* ; seul Bagdad l'étend aux affaires mondaines ; la seconde objection d'al-Ījī vise l'au-delà. Il importe donc, devant un texte polémique, de se demander quelle variante de la thèse adverse est réfutée : la forte ou la faible, car une réfutation de la première n'atteint pas la seconde.",
+        },
+        { b: "h", t: "Première objection : le pauvre infidèle" },
+        {
+          b: "p",
+          t: "La première objection d'al-Ījī (*Mawāqif*, p. 329) est un modus tollens. Soit un homme pauvre, qui souffre ici-bas et qui, étant infidèle, souffrira à jamais dans l'au-delà. Pour lui, le meilleur aurait été de ne pas exister. Or Dieu l'a créé, en connaissant son sort.",
+        },
+        {
+          b: "argument",
+          premisses: ["p → q", "¬q"],
+          conclusion: "¬p",
+          legende: "$p$ : Dieu est obligé de faire l'aṣlaḥ pour chacun ; $q$ : Dieu n'a pas créé le pauvre infidèle (qui aurait mieux fait de ne pas exister). La première prémisse applique l'obligation à chacun, sans exception ; la deuxième constate que Dieu l'a pourtant créé. Conclusion : l'obligation de faire l'aṣlaḥ n'existe pas. L'argument est valide.",
+        },
+        {
+          b: "p",
+          t: "ʿAbd al-Jabbār répond à deux niveaux (*Sharḥ al-uṣūl al-khamsa*, p. 511-514). Un argument *a priori* : la justice et la sagesse de Dieu sont démontrées ; donc créer et obliger l'infidèle ne peut pas être qabīḥ. Un argument de la responsabilité : Dieu a donné à l'infidèle le pouvoir et le choix, a levé les obstacles et l'a exposé, comme le croyant, à la récompense ; la différence vient de son choix, et c'est lui-même qu'il a lésé.",
+        },
+        {
+          b: "p",
+          t: "La réponse laisse intacte la question « fallait-il le créer ? » : elle justifie le taklīf de l'infidèle, non sa création. Mais l'analyse permet d'aller plus loin. L'aṣlaḥ dont parle le Basrien est religieux : ce que Dieu doit à chacun, c'est les *moyens de l'obéissance*, non son bien-être total. Dieu les a donnés à l'infidèle. La thèse qu'al-Ījī réfute est donc la variante forte (le meilleur en général), que les Basriens ne soutiennent pas. C'est la leçon de la section précédente : l'équivoque porte sur « meilleur ». Ce diagnostic est le nôtre ; il s'appuie sur les définitions de ʿAbd al-Jabbār et sur la remarque d'al-Kirmānī.",
+        },
+        {
+          b: "rem",
+          titre: "Peut-il être meilleur de ne pas exister ?",
+          t: "La deuxième prémisse présuppose qu'on puisse comparer, *pour quelqu'un*, l'existence et la non-existence. C'est un problème philosophique réel : celui qui n'existe pas n'a aucun bien-être à comparer. Derek Parfit (*Reasons and Persons*, Oxford, 1984) a étudié les difficultés de ces comparaisons, et David Benatar (*Better Never to Have Been*, Oxford, 2006) a soutenu que l'existence est toujours un tort. Un muʿtazilite pourrait contester la comparaison ; al-Ījī lui oppose, pour sa part, que l'objection part de ses propres principes (le meilleur *pour lui*).",
+        },
+        { b: "h", t: "Seconde objection : les trois frères" },
+        {
+          b: "histoire",
+          titre: "Al-Ashʿarī et al-Jubbāʾī",
+          t: [
+            "Al-Ījī rapporte un dialogue (*Mawāqif*, p. 329-330) que reprend al-Rāzī (*al-Maṭālib al-ʿāliya*, t. 3, p. 326) sans nommer l'interlocuteur. Al-Ashʿarī (m. vers 324/935) interroge son maître Abū ʿAlī al-Jubbāʾī (m. 303/915) sur trois frères : l'un meurt croyant et obéissant, l'autre pécheur, le troisième enfant, avant l'âge de la responsabilité.",
+            "Al-Jubbāʾī répond que le premier ira au paradis, le deuxième en enfer, le troisième ni à l'un ni à l'autre. Al-Ashʿarī : « Si l'enfant dit : *Si tu m'avais laissé vivre, j'aurais été vertueux comme mon frère* ? » Al-Jubbāʾī : « Dieu répondra : *Je savais que tu aurais péché*. » Al-Ashʿarī : « Alors le pécheur dira : *Tu savais cela aussi de moi, pourquoi ne m'as-Tu pas fait mourir enfant ?* » Al-Jubbāʾī demeure sans réplique.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Selon al-Ījī, ce dialogue est la raison principale du retrait d'al-Ashʿarī de l'école muʿtazilite, avec un retour aux « gens de la vérité » (*ahl al-ḥaqq*). La tradition place ce retrait vers 300/912 ; la date est approximative, et les rapporteurs varient sur les détails de l'histoire. On retient l'argument, qui est de forme claire.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Si Dieu doit à chacun l'aṣlaḥ, Il l'a dû à l'enfant (vivre pour obéir) *ou* au pécheur (mourir enfant, avant de pécher).",
+            "Pour l'enfant, al-Jubbāʾī invoque lui-même l'aṣlaḥ : mourir jeune était meilleur pour lui, car Dieu savait qu'il aurait péché.",
+            "Mais le même raisonnement vaut pour le pécheur : mourir enfant aurait été meilleur pour lui aussi.",
+            "Or Dieu n'a pas fait mourir le pécheur enfant.",
+            "Donc Dieu n'est pas tenu à l'aṣlaḥ pour chacun.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Le contre-exemple suffit : pour réfuter une obligation universelle (*pour tout x, Dieu doit l'aṣlaḥ à x*), un seul cas où elle n'est pas remplie suffit. La force du dialogue tient à ce que la réponse d'al-Jubbāʾī à l'enfant *utilise* le principe de l'aṣlaḥ ; il ne peut donc pas l'écarter pour le pécheur sans le trahir. Selon al-Ījī, un seul cas ruine toute la doctrine, car il ferait attribuer le qubḥ à Dieu.",
+        },
+        { b: "h", t: "Les réponses d'Abū l-Ḥusayn al-Baṣrī" },
+        {
+          b: "p",
+          t: "Al-Rāzī (*al-Maṭālib al-ʿāliya*, t. 3, p. 326-327) rapporte deux réponses d'Abū l-Ḥusayn al-Baṣrī (m. 436/1044), le muʿtazilite que nous avons déjà rencontré.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "R1 : le taklīf est une faveur", t: "L'obligation faite aux hommes est une faveur (*faḍl*), non un dû. Dieu n'est pas obligé de favoriser tout le monde, et le pécheur ne peut pas exiger de mourir enfant." },
+            { titre: "R2 : l'ordre d'ensemble", t: "Dieu a laissé vivre le premier car sa vie était sans corruption pour les autres responsables, et a fait mourir le troisième parce que sa vie aurait causé de la corruption (*fasād*) aux autres. L'aṣlaḥ s'apprécie pour l'ensemble des *mukallafūn*." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Les deux réponses sont de nature différente. R1 **déplace la thèse** : si le taklīf est faveur, Dieu n'est plus tenu à l'aṣlaḥ pour tous, ce que l'objection voulait démontrer. R2 **sauve la thèse** par un calcul global, mais ce calcul est invérifiable : on ne peut ni le confirmer ni le contredire, et il ne répond plus à la question du pécheur *pris individuellement*. Une réponse supplémentaire, que suggère la définition basrienne de l'aṣlaḥ, serait de dire que le pécheur a reçu tous les moyens de l'obéissance, et que le meilleur « en religion » ne comprend pas la mort prématurée ; elle ne figure pas dans les passages rapportés.",
+        },
+        {
+          b: "piege",
+          titre: "Sur l'élève d'ʿAbd al-Jabbār",
+          t: "On présente parfois Abū l-Ḥusayn comme un « élève » du Qāḍī ʿAbd al-Jabbār. Le point est contesté : il s'est écarté de lui sur plusieurs thèses (voir « Al-Ījī : la raison ne fonde pas la valeur »). On le comptera plutôt comme un muʿtazilite de la même époque, critique de l'école basrienne.",
+        },
+        {
+          b: "rem",
+          titre: "Ce que le débat apporte à la théologie islamique",
+          t: "La querelle de l'aṣlaḥ n'est pas une subtilité d'école. Pour les ashʿarites, l'enjeu est que le bienfait de Dieu demeure un don et que sa liberté ne soit liée par rien. Pour les muʿtazilites, l'enjeu est que Dieu soit digne de confiance parce que sa justice est intelligible : un Dieu qui ferait le contraire du bien serait injustifiable. Les deux soucis sont légitimes ; les objections d'al-Ījī montrent seulement que la forme universelle de la doctrine est difficile à tenir.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Ṣalāḥ : le bon (seuil). Aṣlaḥ : le meilleur ; pour ʿAbd al-Jabbār, le plus convenable pour aider à obéir (un luṭf). Certains muʿtazilites n'exigent que le ṣalāḥ.",
+            "Origine : al-Naẓẓām ; hypothèses étrangères (néoplatonisme) à discuter sans sophisme génétique ; l'école n'est pas un bloc.",
+            "Bagdad : le meilleur en religion et en ce monde, création obligatoire. Bassora : en religion, entre vivants, pas de devoir de créer ; le bénéfice rend ṣalāḥ, la justice oblige.",
+            "Pauvre infidèle : modus tollens contre l'aṣlaḥ pour chacun. Trois frères : le contre-exemple (un cas suffit contre une universelle).",
+            "Réponses d'Abū l-Ḥusayn : faveur (déplace la thèse) ou ordre d'ensemble (calcul invérifiable).",
+          ],
+        },
+      ],
+    },
+    {
+      id: "prophetie",
+      titre: "Nécessité de la prophétie",
+      blocs: [
+        {
+          b: "p",
+          t: "L'aṣlaḥ ne concerne pas que les bienfaits ordinaires : les muʿtazilites en font le fondement d'une thèse sur la prophétie. Si Dieu doit faire ce qui est le meilleur pour les responsables en religion, Il doit leur envoyer des prophètes. Ce chapitre ne traite que d'un aspect de la prophétie, sa **nécessité**.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Existence", t: "Y a-t-il eu des prophètes ? Question de fait, établie par le témoignage (voir « Témoignage, miracle et preuves de la prophétie en islam », domaine « Théorie de la connaissance »)." },
+            { titre: "Nécessité", t: "Dieu *doit*-Il en envoyer ? C'est la question de ce chapitre, qui relève de l'aṣlaḥ." },
+            { titre: "Véracité", t: "Tel prophète dit-il vrai ? Question que traitent le miracle et les preuves ; elle reste posée même si la nécessité est admise." },
+          ],
+        },
+        { b: "h", t: "Ce que soutiennent les muʿtazilites" },
+        {
+          b: "p",
+          t: "Les muʿtazilites de Bagdad et de Bassora sont unanimes sur la nécessité d'envoyer des prophètes dans les affaires **religieuses** (l'aṣlaḥ religieux). Seuls ceux de Bagdad l'étendent aux affaires mondaines. Ibn al-Malāḥimī (*al-Fāʾiq*, p. 353) soutient que les prophètes ne sont pas nécessaires pour ce qui touche à ce monde, la raison y suffisant (l'agriculture, par exemple). On distingue donc un **savoir pratique**, que la raison atteint, et un **savoir cultuel**, qui lui échappe en détail.",
+        },
+        {
+          b: "p",
+          t: "Cette doctrine a un fondement épistémologique. La raison connaît les règles générales (il faut remercier le bienfaiteur, ne pas être injuste), mais non l'acte particulier *en soi*, car un acte unique peut avoir des aspects (*wujūh*) qui changent sa valeur. La prophétie fournit donc les jugements éthiques détaillés. ʿAbd al-Jabbār (*Sharḥ al-uṣūl al-khamsa*, p. 565) compare les prophètes à des médecins.",
+        },
+        {
+          b: "ex",
+          titre: "Le prophète et le médecin",
+          t: "On sait déjà que la santé est un bien : le médecin n'a pas à nous l'apprendre. Ce qu'on ignore, c'est quel aliment nuit et lequel profite. Le médecin le dit. De même, la raison connaît la valeur du bénéfice et du dommage ; le prophète indique *lesquels* de nos actes sont profitables ou nuisibles dans le culte. C'est la voie moyenne des muʿtazilites : plus qu'un rationalisme pur, qui se passerait de la révélation ; moins qu'un volontarisme, qui ferait de la révélation la source de la valeur.",
+        },
+        {
+          b: "p",
+          t: "Les muʿtazilites ajoutent que les obligations légales sont des grâces (*alṭāf*, pluriel de *luṭf*) pour les obligations rationnelles : les actes de culte rapprochent de l'obéissance à ce que la raison commande déjà. Ils rattachent ainsi la prophétie au luṭf, que Dieu doit après avoir imposé le taklīf.",
+        },
+        { b: "h", t: "Deux arguments muʿtazilites" },
+        {
+          b: "p",
+          t: "Le premier argument est d'Ibn al-Malāḥimī (*al-Fāʾiq*, p. 349 et 352). Les intérêts religieux (*maṣāliḥ*) se divisent en actes divins et en actes humains, les actes de culte prescrits par la Loi (*ʿibādāt sharʿiyya*), qu'il faut faire connaître.",
+        },
+        {
+          b: "argument",
+          premisses: ["p", "p → q", "(q ∧ r) → s", "r"],
+          conclusion: "s",
+          legende: "$p$ : Dieu doit faire ce qui est le meilleur pour les *mukallafūn* en religion ; $q$ : ce meilleur inclut qu'ils connaissent les actes de culte qui leur sont profitables ; $r$ : seul un prophète peut les faire connaître, la raison n'y suffisant pas en détail ; $s$ : Dieu doit envoyer des prophètes. L'argument est valide. Sa fragilité n'est pas logique : elle tient à $r$ et surtout à $p$, qu'al-Ījī refuse.",
+        },
+        {
+          b: "p",
+          t: "Le second argument passe par la **justice**. Il est attribué à ʿAbd al-Jabbār (cité d'après *al-Fāʾiq*, p. 563) : Dieu sait que notre ṣalāḥ dépend des affaires religieuses, donc Il doit nous en informer ; sinon, Il manquerait à ce qui est nécessaire pour Lui ; or la justice est de ne pas manquer à ce qui est nécessaire.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Dieu est juste : il ne manque jamais à ce qui est dû.",
+            "Dieu sait que le ṣalāḥ des hommes dépend de la connaissance des actes de culte.",
+            "Leur faire connaître ces actes est dû.",
+            "Seul un prophète peut les faire connaître.",
+            "Donc Dieu doit envoyer des prophètes.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Les deux arguments diffèrent par leur premier pas : l'un part du *meilleur* (aṣlaḥ), l'autre du *dû* (justice). Ils se rejoignent dans la prémisse sur la limite de la raison. Ils prouvent que la prophétie est nécessaire en général, non que *tel* prophète dit vrai : cette question reste entière et appelle l'étude du miracle.",
+        },
+        {
+          b: "ex",
+          titre: "Des versets que les deux camps lisent à leur manière",
+          t: [
+            "رُّسُلًا مُّبَشِّرِينَ وَمُنذِرِينَ لِئَلَّا يَكُونَ لِلنَّاسِ عَلَى ٱللَّهِ حُجَّةٌۢ بَعْدَ ٱلرُّسُلِ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًا (sourate al-Nisāʾ, 4:165)",
+            "Traduction : « [Il a envoyé] des messagers, annonciateurs et avertisseurs, afin que les gens n'aient aucun argument contre Dieu après les messagers. Dieu est Puissant et Sage. »",
+            "مَّنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا (sourate al-Isrāʾ, 17:15)",
+            "Traduction : « Quiconque suit la bonne voie ne la suit que pour lui-même ; quiconque s'égare ne s'égare qu'à son détriment. Nulle âme ne portera le fardeau d'une autre. Et Nous ne châtions pas tant que Nous n'avons pas envoyé de messager. »",
+          ],
+        },
+        {
+          b: "p",
+          t: "Le premier verset donne une *finalité* à l'envoi des messagers (retirer aux hommes leur excuse) : les muʿtazilites y voient la preuve d'un but éthique, et l'idée d'une grâce qui complète la raison. Le second lie le châtiment à l'envoi d'un messager : les ashʿarites y lisent que les obligations viennent de la Loi, les muʿtazilites que le texte concerne le détail légal, la raison fondant déjà les devoirs de base. Aucun des deux textes ne tranche à lui seul.",
+        },
+        { b: "h", t: "Variantes et nuances" },
+        {
+          b: "p",
+          t: "Certains muʿtazilites ne rendent la prophétie nécessaire que sous condition. Selon les Basriens (Ibn al-Malāḥimī, *al-Fāʾiq*, p. 382), elle est nécessaire lorsque les *mukallafūn* y ont un intérêt, c'est-à-dire quand Dieu sait que l'envoi profitera, par exemple parce que des gens croiront. Sinon, elle reste *ḥasan*, bonne, mais non nécessaire. La thèse prend ainsi une forme conditionnelle : *si* Dieu sait que l'envoi profite, *alors* Il doit l'envoyer. Ce qui est nécessaire, c'est la conséquence conditionnelle, non l'envoi lui-même ; la logique modale distingue cela (voir « Nécessaire, possible, contingent », logique « Logique modale »).",
+        },
+        {
+          b: "p",
+          t: "Il y a encore des muʿtazilites qui rejettent la doctrine : voir plus haut la liste de ceux qui n'acceptent ni le ṣalāḥ et l'aṣlaḥ ni la nécessité de la prophétie.",
+        },
+        { b: "h", t: "La réponse volontariste d'al-Ījī" },
+        {
+          b: "p",
+          t: "Al-Ījī (*Mawāqif*, p. 342 ; al-Jurjānī, *Sharḥ*, t. 8, p. 215-216) répond que la raison seule ne juge ni de la nécessité d'envoyer des prophètes ni d'aucune nécessité sur Dieu. Il n'y a aucun *wujūb* sur Dieu, ni avant ni après le taklīf. Dieu tient parfois compte de l'intérêt humain, mais par faveur (*faḍl*) ; l'envoi des prophètes est une action **contingente**, fondée sur la seule volonté divine.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Muʿtazilites : la prophétie est due", t: "Elle découle de l'aṣlaḥ ou de la justice. Dieu doit l'envoi, comme un devoir que la raison reconnaît." },
+            { titre: "Ashʿarites : la prophétie est un don", t: "Elle est un acte libre de Dieu, accompli par faveur. Aucun devoir ne lie Dieu ; ses bienfaits sont des grâces." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Rāzī suit sa propre voie : il rejette la nécessité divine, mais cherche des raisons, par l'induction et la perfection. Voir « Rāzī perfectionniste : vertu, perfection et prophétie ». Pour les ashʿarites, la voie royale est celle du miracle, qui ne suppose aucun devoir de Dieu : voir « Témoignage, miracle et preuves de la prophétie en islam ».",
+        },
+        { b: "h", t: "Contingence générale et contingence particulière" },
+        {
+          b: "p",
+          t: "Al-Ījī avance un argument secondaire : même si l'on concède l'éthique muʿtazilite, il n'y a pas de conflit. Il parle en effet de contingence au **sens général** (*imkān ʿāmm*), qui exclut seulement l'impossible, et non au **sens particulier** (*imkān khāṣṣ*), qui exclut aussi le nécessaire (ni nécessaire ni impossible) (*Mawāqif*, p. 342 ; al-Jurjānī, t. 8, p. 254-255). Voir « Les propositions modales » (logique « La logique arabe classique (manṭiq) ») pour ces deux sens.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Sens général (*imkān ʿāmm*)", t: "« Possible » veut dire « pas impossible » : ce qui est nécessaire est, en ce sens, possible aussi." },
+            { titre: "Sens particulier (*imkān khāṣṣ*)", t: "« Possible » veut dire « ni nécessaire ni impossible » : le contingent au sens strict." },
+          ],
+        },
+        {
+          b: "p",
+          t: "La réconciliation est la suivante : « la prophétie est possible » est vrai au sens général même si elle est nécessaire par ailleurs, comme le soutiennent les muʿtazilites. L'ashʿarite n'a besoin que de cela pour son projet, qui est d'établir que la prophétie n'est pas impossible, avant d'en prouver l'effectivité. La conciliation reste toutefois verbale : si l'ashʿarite entend aussi, comme dans sa réponse directe, que la prophétie est contingente *au sens strict*, il ne peut plus la concilier avec la nécessité ; le désaccord de fond demeure.",
+        },
+        { b: "h", t: "L'imamat : même schéma" },
+        {
+          b: "p",
+          t: "Le ṣalāḥ et l'aṣlaḥ s'étendent à l'imamat, la direction de la communauté, objet d'un débat entre sunnites et chiites (*Mawāqif*, p. 395-399 ; Ibn al-Malāḥimī, p. 635-638). Al-Ījī et les muʿtazilites le jugent nécessaire, mais pas de la même façon : pour al-Ījī, c'est une obligation des **hommes**, qui doivent nommer un imam ; pour les muʿtazilites, une nécessité **divine**, par grâce et par aṣlaḥ. La fiche est simple : devoir de la communauté (ashʿarites), devoir de Dieu (muʿtazilites). Pour la théorie rāzienne de l'imamat comme contrat, voir « Rāzī conventionnaliste : convention, ordre et pouvoir ».",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Muʿtazilites : unanimité sur la nécessité de prophètes en religion ; Bagdad l'étend au mondain. La raison suffit pour le pratique, non pour le cultuel en détail.",
+            "Deux arguments : par l'aṣlaḥ (Ibn al-Malāḥimī) et par la justice (ʿAbd al-Jabbār) ; tous deux supposent que la raison ne connaît pas les actes de culte en détail.",
+            "Al-Ījī : aucun wujūb sur Dieu ; l'envoi est contingent et par faveur. Contingence générale (pas impossible) contre particulière (ni nécessaire ni impossible).",
+            "Imamat : devoir des hommes (ashʿarites) ou de Dieu (muʿtazilites).",
+          ],
+        },
+      ],
+    },
+    {
+      id: "kasb",
+      titre: "Kasb et responsabilité",
+      blocs: [
+        {
+          b: "p",
+          t: "Dernière question : la justice de Dieu et la responsabilité de l'homme exigent-elles que l'homme *crée* ses actes ? Si Dieu récompense et punit, c'est que l'homme a fait quelque chose. Mais faire quoi ? Les muʿtazilites disent : produire l'acte. Les ashʿarites disent : l'acquérir (*kasb*). L'étude du pouvoir humain, de ses variantes et de la science divine est dans « Al-Ījī : kasb, motif et responsabilité » (domaine « Philosophie de la nature »), « La théorie de l'action humaine de Rāzī » et « Contrainte et choix : positions et débats ottomans ». On n'en retient ici que l'aspect moral.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Muʿtazilites : créer son acte", t: "Pour être responsable, l'homme doit produire lui-même son acte. S'il ne le produit pas, il n'en répond pas." },
+            { titre: "Ashʿarites : acquérir son acte", t: "Il suffit que l'homme *acquière* (*kasb*) un acte que Dieu crée : l'acte lui est attribué, et il en répond." },
+          ],
+        },
+        { b: "h", t: "Le dilemme du Qāḍī contre le kasb" },
+        {
+          b: "p",
+          t: "Le Qāḍī ʿAbd al-Jabbār objecte au kasb (*Sharḥ al-uṣūl al-khamsa*, p. 332-333) que les humains produisent leurs propres actes : le kasb ne peut même pas être conçu. Et s'il l'était, il serait lié à Dieu, de sorte que les actes humains seraient privés d'aspects éthiques (*wujūh*) : le dilemme est le suivant.",
+        },
+        {
+          b: "argument",
+          premisses: ["¬p → r", "p → r"],
+          conclusion: "r",
+          legende: "$p$ : le kasb est concevable ; $r$ : l'homme n'est pas responsable moralement de ses actes. Premier cas : si le kasb est inconcevable, il n'y a pas d'acte humain du tout, donc pas de responsabilité. Second cas : s'il est concevable, l'acte appartient à Dieu qui le crée ; sa valeur (ḥusn, qubḥ) ne revient donc pas à l'homme. Dans les deux cas $r$. L'argument est valide (raisonnement par cas).",
+        },
+        {
+          b: "p",
+          t: "La conclusion, pour le Qāḍī, est que la responsabilité morale exige la **création de l'acte par l'agent**. Ce qui est en jeu est le lien entre l'auteur de l'acte et sa valeur : les aspects éthiques d'un acte sont attribués à celui qui le produit.",
+        },
+        { b: "h", t: "La réplique ashʿarite" },
+        {
+          b: "p",
+          t: "Les ashʿarites refusent le second cas. Pour eux, la valeur d'un acte ne suit pas son auteur, mais le jugement de la Loi : l'acte est bon ou mauvais parce que Dieu l'a commandé ou interdit, quel qu'en soit le créateur. Le dilemme suppose donc la théorie des aspects (la valeur appartient à l'acte selon son auteur), qui est précisément ce qu'ils nient (voir « Al-Ījī : la raison ne fonde pas la valeur »). Quant au premier cas, ils définissent le kasb de manières précises (voir « Al-Ījī : kasb, motif et responsabilité ») pour montrer qu'il est concevable.",
+        },
+        {
+          b: "rem",
+          titre: "Ce que le débat apporte à la théologie islamique",
+          t: "Les deux camps cherchent à tenir ensemble trois vérités : Dieu est le créateur de tout, Il est juste, l'homme répond de ses actes. Le Qāḍī réinterprète la première (Dieu crée l'homme et son pouvoir, non chacun de ses actes) pour sauver la deuxième et la troisième ; les ashʿarites acceptent de rendre la responsabilité moins intelligible (l'acquisition) pour garder la première intacte. Cela rejoint le verset 41:46 cité plus haut : « chacun est responsable de ce qu'il fait ».",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Muʿtazilites : l'homme doit créer son acte pour en répondre. Ashʿarites : il suffit qu'il l'acquière (*kasb*).",
+            "Dilemme du Qāḍī : kasb inconcevable, ou concevable mais alors l'acte est à Dieu et ses valeurs ne reviennent pas à l'homme ; dans les deux cas, pas de responsabilité.",
+            "Les ashʿarites refusent la deuxième branche : la valeur vient de la Loi, non de l'auteur de l'acte.",
+          ],
+        },
+      ],
+    },
+  ],
+  exercices: [
+    {
+      id: "e01",
+      niveau: 1,
+      notions: ["finalite"],
+      type: "qcm",
+      question: "Selon la classification d'al-Jurjānī, quelle école refuse que les actes de Dieu soient accomplis en vue d'un but (*gharaḍ*) ?",
+      options: [
+        o("Les ashʿarites.", "C'est la position d'al-Ījī : aucun but, mais une sagesse inhérente à l'acte par la science et le pouvoir de Dieu.", true),
+        o("Les muʿtazilites.", "Ils soutiennent au contraire que Dieu agit nécessairement pour un but ḥasan, sans quoi l'acte serait frivole."),
+        o("Les māturīdites.", "Ils admettent un but, mais par faveur, sans que Dieu y soit tenu."),
+        o("Aucune des trois écoles.", "Les trois se distinguent justement sur ce point."),
+      ],
+    },
+    {
+      id: "e02",
+      niveau: 1,
+      notions: ["finalite"],
+      type: "vraifaux",
+      affirmation: "Les ashʿarites nient que Dieu soit sage dans ses actes.",
+      juste: false,
+      pourquoi: "Ils affirment la sagesse divine, qu'ils situent dans l'œuvre, la science et la volonté de Dieu (al-Āmidī). Ils refusent seulement que cette sagesse soit un but extérieur qui déterminerait Dieu.",
+    },
+    {
+      id: "e03",
+      niveau: 1,
+      notions: ["abath"],
+      type: "qcm",
+      question: "Que désigne la *ʿabath* dans l'argument muʿtazilite ?",
+      options: [
+        o("Un acte accompli sans but.", "C'est la définition muʿtazilite : la frivolité est l'acte sans fin visée, jugé qabīḥ par la raison.", true),
+        o("Un acte injuste envers autrui.", "L'injustice (*ẓulm*) est un autre vice ; elle suppose un tort fait à quelqu'un."),
+        o("Un acte obligatoire pour Dieu.", "L'obligation (*wujūb*) est une qualification différente, qui n'a rien à voir avec l'absence de but."),
+        o("Un acte accompli par faveur.", "La faveur (*faḍl*) est un don non dû ; elle n'est pas une frivolité."),
+      ],
+    },
+    {
+      id: "e04",
+      niveau: 1,
+      notions: ["aslah"],
+      type: "vraifaux",
+      affirmation: "Tous les muʿtazilites exigent que Dieu fasse l'aṣlaḥ (le meilleur) pour ses serviteurs.",
+      juste: false,
+      pourquoi: "Certains n'exigent que le ṣalāḥ (le bon), car l'aṣlaḥ n'aurait pas de limite ; d'autres, comme Ḍirār b. ʿAmr ou Jaʿfar b. Ḥarb, n'acceptent pas la doctrine. L'école n'est pas un bloc.",
+    },
+    {
+      id: "e05",
+      niveau: 1,
+      notions: ["justice"],
+      type: "qcm",
+      question: "Pour al-Ījī, que signifie « Dieu est juste » ?",
+      options: [
+        o("Dieu suit une norme objective qui s'impose à Lui.", "C'est la thèse muʿtazilite ; al-Ījī nie toute norme au-dessus de Dieu."),
+        o("Rien de ce que Dieu fait n'est qabīḥ.", "C'est le sens négatif qu'il donne à la justice (*Mawāqif*, p. 335) : Dieu fait ce qu'il a le droit de faire, et le qubḥ ne peut Lui être attribué.", true),
+        o("Dieu rend à chacun son dû par nécessité.", "C'est le sens rétributif muʿtazilite : donner à chacun ce qui lui revient comme un devoir."),
+        o("Dieu agit toujours pour le bien des créatures.", "C'est une thèse de finalité que les ashʿarites refusent."),
+      ],
+    },
+    {
+      id: "e06",
+      niveau: 1,
+      notions: ["kasb"],
+      type: "vraifaux",
+      affirmation: "Pour les muʿtazilites, l'homme doit créer son acte pour en être responsable ; pour les ashʿarites, il suffit qu'il l'acquière (*kasb*).",
+      juste: true,
+      pourquoi: "C'est la distinction centrale de la section : création de l'acte par l'agent d'un côté, acquisition d'un acte que Dieu crée de l'autre.",
+    },
+    {
+      id: "e07",
+      niveau: 2,
+      notions: ["murajjih"],
+      type: "qcm",
+      question: "Selon Abū l-Ḥusayn al-Baṣrī, que faut-il en plus du pouvoir, du savoir et de la volonté pour qu'un agent préfère l'existence d'un acte à son inexistence ?",
+      options: [
+        o("Un facteur préférentiel (*murajjiḥ*) lié à une caractéristique de l'acte.", "C'est sa thèse : la valeur éthique de l'acte appelle l'agent sage et fait pencher son choix.", true),
+        o("Un ordre venu d'un supérieur.", "Cela supposerait un commandement extérieur, que l'argument ne mobilise pas."),
+        o("Un besoin de l'agent.", "Dieu n'a besoin de rien ; l'argument vise précisément un agent sans besoin."),
+        o("Rien : ces trois attributs suffisent.", "C'est la réplique ashʿarite, non la thèse d'Abū l-Ḥusayn."),
+      ],
+    },
+    {
+      id: "e08",
+      niveau: 2,
+      notions: ["abath"],
+      type: "validite",
+      premisses: ["p → q", "q → r", "¬r"],
+      conclusion: "¬p",
+      consigne: "p : Dieu agit sans but ; q : son acte est une ʿabath ; r : son acte est qabīḥ. L'argument du Qāḍī est-il valide ?",
+    },
+    {
+      id: "e09",
+      niveau: 2,
+      notions: ["sagesse"],
+      type: "qcm",
+      question: "Que veut dire la thèse ashʿarite selon laquelle la sagesse « suit l'acte » ?",
+      options: [
+        o("L'acte divin est sage parce qu'il est celui de Dieu, savant et puissant.", "La sagesse est conçue dans l'acte à cause de son auteur ; elle n'est pas un critère extérieur qu'il devrait remplir.", true),
+        o("Dieu poursuit une sagesse qui existe avant ses actes.", "C'est l'ordre muʿtazilite : l'acte est accompli parce qu'il est bon et sage."),
+        o("Dieu agit sans aucune sagesse.", "Les ashʿarites affirment que toute action divine contient une sagesse, connue ou non."),
+        o("La sagesse ne dépend pas de Dieu.", "Elle dépend au contraire de l'agent divin dans cette thèse."),
+      ],
+    },
+    {
+      id: "e10",
+      niveau: 2,
+      notions: ["creation"],
+      type: "qcm",
+      question: "Pourquoi les muʿtazilites de Bassora disent-ils que le bénéfice de la création revient aux créatures ?",
+      options: [
+        o("Parce que Dieu n'a besoin d'aucun bénéfice.", "Un agent sage agit pour un bénéfice ; Dieu n'en ayant pas besoin, le bénéfice est pour autrui.", true),
+        o("Parce que Dieu a reçu un ordre de créer.", "Aucune autorité n'est au-dessus de Dieu ; ce n'est pas leur argument."),
+        o("Parce que les créatures l'ont mérité d'avance.", "Elles n'existaient pas ; le mérite vient après l'existence et l'effort."),
+        o("Parce que la création est un acte frivole.", "Au contraire : la frivolité est ce que l'argument cherche à écarter."),
+      ],
+    },
+    {
+      id: "e11",
+      niveau: 2,
+      notions: ["prophetie"],
+      type: "qcm",
+      question: "Sur quel point les muʿtazilites de Bagdad et de Bassora sont-ils unanimes ?",
+      options: [
+        o("Il est nécessaire que Dieu envoie des prophètes dans les affaires religieuses.", "C'est l'aṣlaḥ religieux ; seuls ceux de Bagdad étendent la nécessité aux affaires mondaines.", true),
+        o("Il est nécessaire que Dieu envoie des prophètes pour l'agriculture.", "La raison suffit pour le mondain ; seuls les Bagdadiens l'incluent dans l'aṣlaḥ."),
+        o("Dieu est obligé de créer le monde.", "Les Basriens refusent cette obligation."),
+        o("La prophétie est une faveur non due.", "C'est la thèse ashʿarite."),
+      ],
+    },
+    {
+      id: "e12",
+      niveau: 2,
+      notions: ["ecoles-aslah"],
+      type: "nombre",
+      question: "Combien d'espèces de wujūb sur Dieu ʿAbd al-Jabbār distingue-t-il ?",
+      reponse: 2,
+      pourquoi: "L'obligation initiale (*ibtidāʾ*), qu'il rejette, et l'obligation consécutive à un acte déjà accompli (créer et obliger l'homme).",
+    },
+    {
+      id: "e13",
+      niveau: 2,
+      notions: ["douleur"],
+      type: "qcm",
+      question: "Que répondent les muʿtazilites à l'objection que la vie contient plus de douleur que de plaisir ?",
+      options: [
+        o("La douleur n'est pas mauvaise en elle-même : elle porte des bénéfices liés au taklīf.", "Elle rappelle l'au-delà et accroît la récompense : elle est instrumentale.", true),
+        o("La vie ne contient en réalité aucune douleur.", "Ils ne nient pas la douleur."),
+        o("Dieu n'est pas responsable de la douleur.", "Ils ne rejettent pas la responsabilité divine ; ils la justifient."),
+        o("La création est une frivolité, mais Dieu le permet.", "Ils nient justement qu'elle le soit."),
+      ],
+    },
+    {
+      id: "e14",
+      niveau: 2,
+      notions: ["sagesse"],
+      type: "vraifaux",
+      affirmation: "Les ashʿarites admettent que, si Dieu avait agi autrement, son acte aurait été aussi sage ; les muʿtazilites le refusent.",
+      juste: true,
+      pourquoi: "Pour les ashʿarites, toute action divine contient une sagesse et Dieu n'est tenu à aucun acte précis ; pour les muʿtazilites, la sagesse est condition et but de l'acte, qui ne peut donc être n'importe lequel.",
+    },
+    {
+      id: "e15",
+      niveau: 3,
+      notions: ["infidele"],
+      type: "validite",
+      premisses: ["p → q", "¬q"],
+      conclusion: "¬p",
+      consigne: "p : Dieu est obligé de faire l'aṣlaḥ pour chacun ; q : Dieu n'a pas créé le pauvre infidèle (pour qui ne pas exister aurait été meilleur). L'argument d'al-Ījī est-il valide ?",
+    },
+    {
+      id: "e16",
+      niveau: 3,
+      notions: ["aslah"],
+      type: "validite",
+      premisses: ["p → q", "q"],
+      conclusion: "p",
+      consigne: "p : Dieu est tenu de faire l'aṣlaḥ ; q : Dieu fait l'aṣlaḥ. Un muʿtazilite raisonne : « Si Dieu est tenu à l'aṣlaḥ, Il le fait ; or Il le fait ; donc Il y est tenu. » Ce raisonnement est-il valide ?",
+      explication: "C'est l'affirmation du conséquent : que Dieu fasse l'aṣlaḥ n'établit pas qu'Il y soit tenu. Les māturīdites et les ashʿarites admettent volontiers que Dieu fait du bien, par faveur, sans obligation.",
+    },
+    {
+      id: "e17",
+      niveau: 3,
+      notions: ["freres"],
+      type: "qcm",
+      question: "Quelle est la conclusion de l'argument d'al-Ashʿarī dans l'histoire des trois frères ?",
+      options: [
+        o("Dieu n'est pas tenu de faire l'aṣlaḥ pour chacun.", "Un seul cas où Dieu ne l'a pas fait (le pécheur n'est pas mort enfant) réfute l'obligation universelle.", true),
+        o("Dieu est tenu de faire l'aṣlaḥ pour chacun.", "C'est la thèse que l'argument réfute."),
+        o("L'enfant mort avant l'âge de raison est puni.", "Al-Jubbāʾī soutient qu'il n'est ni récompensé ni puni ; ce n'est pas la conclusion d'al-Ashʿarī."),
+        o("Le pécheur n'est pas responsable de son péché.", "L'argument ne porte pas sur la responsabilité mais sur l'obligation de faire le meilleur."),
+      ],
+    },
+    {
+      id: "e18",
+      niveau: 3,
+      notions: ["ecoles-aslah"],
+      type: "qcm",
+      question: "Quelle école limite le devoir de Dieu de faire le meilleur aux affaires religieuses ?",
+      options: [
+        o("Les muʿtazilites de Bassora.", "Le ṣalāḥ y est ce qui est un bénéfice, et le devoir se limite à la religion et aux êtres vivants.", true),
+        o("Les muʿtazilites de Bagdad.", "Ils l'étendent aux affaires religieuses et mondaines."),
+        o("Les ashʿarites.", "Ils nient tout devoir de Dieu."),
+        o("Aucune : toutes l'étendent au monde.", "Cela ne correspond ni à Bassora ni aux ashʿarites."),
+      ],
+    },
+    {
+      id: "e19",
+      niveau: 3,
+      notions: ["ecoles-aslah"],
+      type: "vraifaux",
+      affirmation: "Chez les Basriens, le bénéfice est la raison pour laquelle Dieu est tenu d'accomplir un acte.",
+      juste: false,
+      pourquoi: "Le bénéfice est la raison de la qualité de ṣalāḥ ; l'obligation découle d'un principe éthique, la justice (par exemple, ne pas priver quelqu'un de ce qu'on lui a fait espérer).",
+    },
+    {
+      id: "e20",
+      niveau: 3,
+      notions: ["abath"],
+      type: "formaliser",
+      phrase: "Si Dieu agit sans but, alors son acte est une ʿabath.",
+      dictionnaire: { p: "Dieu agit sans but", q: "son acte est une ʿabath" },
+      attendue: "p → q",
+    },
+    {
+      id: "e21",
+      niveau: 3,
+      notions: ["taklif"],
+      type: "qcm",
+      question: "Pourquoi, selon les muʿtazilites, Dieu impose-t-Il le taklīf ?",
+      options: [
+        o("Pour que la récompense, qui est une glorification, soit méritée.", "Donner sans mérite préalable n'est pas ḥasan ; le mérite s'acquiert par des devoirs pénibles.", true),
+        o("Pour satisfaire un besoin de Dieu.", "Dieu n'a besoin de rien ; ce serait contraire à son autosuffisance."),
+        o("Parce que la raison est incapable de connaître le bien.", "Ce serait un argument sur la prophétie, non sur le but du taklīf."),
+        o("Pour punir les hommes de leur nature.", "Ce n'est pas un but ḥasan ; ce serait attribuer le qabīḥ à Dieu."),
+      ],
+    },
+    {
+      id: "e22",
+      niveau: 3,
+      notions: ["prophetie-iji"],
+      type: "qcm",
+      question: "Pour al-Ījī, l'envoi des prophètes est…",
+      options: [
+        o("Une action contingente, fondée sur la volonté de Dieu, accomplie par faveur.", "Aucun devoir ne lie Dieu : le wujūb n'existe pas, ni avant ni après le taklīf.", true),
+        o("Un devoir que la raison reconnaît.", "C'est la thèse muʿtazilite que la réponse vise."),
+        o("Une obligation de Dieu née du taklīf.", "C'est la seconde espèce de wujūb de ʿAbd al-Jabbār, qu'al-Ījī rejette."),
+        o("Une nécessité ontologique de l'émanation.", "C'est la position des philosophes, non celle d'al-Ījī."),
+      ],
+    },
+    {
+      id: "e23",
+      niveau: 3,
+      notions: ["justice"],
+      type: "vraifaux",
+      affirmation: "Pour al-Ījī, Dieu est juste parce qu'Il se conforme à une norme objective qui Lui est extérieure.",
+      juste: false,
+      pourquoi: "Aucune norme ni autorité n'existe au-dessus de Dieu : la justice est faire ce qu'on a le droit de faire sur son bien, et rien de qabīḥ ne peut Lui être attribué.",
+    },
+    {
+      id: "e24",
+      niveau: 3,
+      notions: ["douleur"],
+      type: "vraifaux",
+      affirmation: "Les muʿtazilites tiennent la douleur pour un dommage net, qui ne peut jamais être compensé.",
+      juste: false,
+      pourquoi: "Ils la tiennent pour instrumentale : liée au taklīf, elle prépare des bénéfices plus grands (la récompense accrue) et, selon leur doctrine, donne lieu à une compensation (*ʿiwaḍ*).",
+    },
+    {
+      id: "e25",
+      niveau: 4,
+      notions: ["taklif"],
+      type: "validite",
+      premisses: ["p → q", "¬q"],
+      conclusion: "¬p",
+      consigne: "p : la récompense est méritée par l'effort ; q : elle est proportionnelle à l'effort. Al-Ījī soutient que la récompense n'est pas proportionnelle. Son argument est-il valide ?",
+      explication: "La forme est valide (modus tollens). La discussion porte sur la vérité de la première prémisse : un muʿtazilite peut admettre un surplus de faveur au-dessus du mérite.",
+    },
+    {
+      id: "e26",
+      niveau: 4,
+      notions: ["taklif"],
+      type: "qcm",
+      question: "Quelle objection al-Kirmānī fait-il à l'exemple de la *shahāda* chez al-Ījī ?",
+      options: [
+        o("La shahāda est la condition qui rend valables les actes pénibles ; c'est le tout qui vaut plus que la partie.", "L'exemple n'est donc pas un contre-exemple à la proportionnalité : sans témoignage, le jihād ou le jeûne ne méritent rien.", true),
+        o("La shahāda ne mérite aucune récompense.", "Ce n'est pas son objection : il discute la comparaison, non l'existence d'un mérite."),
+        o("La shahāda est plus difficile que le jihād.", "Il ne compare pas les difficultés de cette façon."),
+        o("La récompense n'existe pas.", "Il ne nie nullement la récompense."),
+      ],
+    },
+    {
+      id: "e27",
+      niveau: 4,
+      notions: ["prophetie"],
+      type: "formaliser",
+      phrase: "Si Dieu doit faire le meilleur en religion et si seul un prophète peut faire connaître les actes de culte, alors Dieu doit envoyer des prophètes.",
+      dictionnaire: { p: "Dieu doit faire le meilleur en religion", q: "seul un prophète peut faire connaître les actes de culte", r: "Dieu doit envoyer des prophètes" },
+      attendue: "(p ∧ q) → r",
+    },
+    {
+      id: "e28",
+      niveau: 4,
+      notions: ["prophetie"],
+      type: "validite",
+      premisses: ["p", "p → q", "(q ∧ r) → s", "r"],
+      conclusion: "s",
+      consigne: "p : Dieu doit faire le meilleur pour les responsables en religion ; q : ce meilleur inclut qu'ils connaissent les actes de culte ; r : seul un prophète peut les faire connaître ; s : Dieu doit envoyer des prophètes. L'argument d'Ibn al-Malāḥimī est-il valide ?",
+    },
+    {
+      id: "e29",
+      niveau: 4,
+      notions: ["infidele"],
+      type: "qcm",
+      question: "Pourquoi un muʿtazilite basrien peut-il juger que l'objection du pauvre infidèle vise une version de la thèse qu'il ne soutient pas ?",
+      options: [
+        o("Parce que son aṣlaḥ est le meilleur en religion, c'est-à-dire les moyens de l'obéissance, non le meilleur bien-être total.", "Dieu a donné à l'infidèle le pouvoir, le choix et les moyens, ce qui est ce que cet aṣlaḥ exige ; l'équivoque porte sur le mot « meilleur ».", true),
+        o("Parce qu'il nie que Dieu sache le sort de l'infidèle.", "Ce n'est pas la réponse rapportée : l'objection suppose précisément que Dieu le sait."),
+        o("Parce qu'il admet que Dieu n'est tenu à rien.", "Ce serait passer à la thèse ashʿarite."),
+        o("Parce qu'il juge l'infidèle responsable de sa naissance.", "L'infidèle n'a pas choisi d'être créé ; la réponse rapportée porte sur son choix après la création."),
+      ],
+    },
+    {
+      id: "e30",
+      niveau: 4,
+      notions: ["kasb"],
+      type: "validite",
+      premisses: ["¬p → r", "p → r"],
+      conclusion: "r",
+      consigne: "p : le kasb est concevable ; r : l'homme n'est pas responsable moralement de ses actes. Le dilemme du Qāḍī est-il valide ?",
+    },
+    {
+      id: "e31",
+      niveau: 4,
+      notions: ["aslah"],
+      type: "qcm",
+      question: "Un lecteur dit : « La doctrine de l'aṣlaḥ vient du néoplatonisme, donc elle est fausse. » Quelle est l'erreur ?",
+      options: [
+        o("Un sophisme génétique : l'origine d'une thèse ne dit rien de sa vérité.", "Il faut évaluer les prémisses et la cohérence de l'argument ; l'hypothèse historique reste distincte de l'évaluation.", true),
+        o("Une pétition de principe.", "Il n'y a pas de cercle dans ce raisonnement, mais un jugement sur l'origine."),
+        o("Une affirmation du conséquent.", "La forme conditionnelle n'est pas en cause ici."),
+        o("Aucune : les origines étrangères réfutent une doctrine.", "Ce serait justement le sophisme."),
+      ],
+    },
+    {
+      id: "e32",
+      niveau: 4,
+      notions: ["creation"],
+      type: "qcm",
+      question: "Quelle distinction permet aux ashʿarites de refuser le but de Dieu sans accepter l'accusation de ʿabath ?",
+      options: [
+        o("Avoir un bénéfice pour les créatures n'est pas avoir un but pour Dieu.", "Ils admettent que les actes divins sont pleins d'avantages, et refusent que ces avantages soient la fin qui détermine Dieu.", true),
+        o("Un acte sans bénéfice n'est pas frivole.", "Leur définition de la ʿabath est justement l'absence de bénéfice."),
+        o("La ʿabath n'est jamais un défaut.", "Ils admettent que Dieu n'agit pas en vain."),
+        o("Dieu agit pour son propre bénéfice.", "Ce serait lui supposer un besoin, ce qu'ils refusent."),
+      ],
+    },
+    {
+      id: "e33",
+      niveau: 5,
+      notions: ["abath"],
+      type: "qcm",
+      question: "Dans le dilemme d'al-Ījī sur la ʿabath, que reproche-t-il à la première branche (ʿabath = acte sans but) ?",
+      options: [
+        o("De supposer ce qui est en débat : que l'acte sans but ne peut être celui de Dieu.", "La deuxième prémisse (« l'acte sans but est qabīḥ ») revient à la conclusion cherchée : c'est une pétition de principe.", true),
+        o("D'être invalide.", "La forme (chaîne d'implications puis modus tollens) est valide ; la critique porte sur les prémisses."),
+        o("De contredire le Coran.", "Les deux écoles reçoivent la négation coranique de la frivolité."),
+        o("De confondre ʿabath et injustice.", "Ce n'est pas l'objection d'al-Ījī."),
+      ],
+    },
+    {
+      id: "e34",
+      niveau: 5,
+      notions: ["abath"],
+      type: "validite",
+      premisses: ["p → q", "q → r", "¬p"],
+      conclusion: "¬r",
+      consigne: "p : Dieu agit sans but ; q : son acte est une ʿabath ; r : son acte est qabīḥ. Un lecteur raisonne : « Dieu n'agit pas sans but ; donc son acte n'est pas qabīḥ. » Est-ce valide ?",
+      explication: "Non : c'est la négation de l'antécédent. Dieu pourrait n'agir ni sans but ni sans qabīḥ pour d'autres raisons (par exemple une injustice). L'argument du Qāḍī va du qabīḥ divin exclu à l'absence de but exclue, pas l'inverse.",
+    },
+    {
+      id: "e35",
+      niveau: 5,
+      notions: ["freres"],
+      type: "qcm",
+      question: "Quelle prémisse implicite la réponse d'al-Jubbāʾī à l'enfant (« Je savais que tu aurais péché ») partage-t-elle avec al-Ashʿarī ?",
+      options: [
+        o("Que Dieu doit faire pour chacun ce qui est le meilleur pour lui (l'aṣlaḥ).", "La réponse justifie la mort de l'enfant comme meilleure pour lui ; elle mobilise donc le principe que la suite retourne : le pécheur aurait aussi été mieux mort enfant.", true),
+        o("Que l'enfant est puni dans l'au-delà.", "Al-Jubbāʾī soutient qu'il n'est ni récompensé ni puni."),
+        o("Que Dieu ignore ce qui arrivera.", "L'argument suppose au contraire que Dieu sait ce que chacun ferait."),
+        o("Que le taklīf est inutile.", "Ce n'est pas la prémisse en jeu."),
+      ],
+    },
+    {
+      id: "e36",
+      niveau: 5,
+      notions: ["prophetie-iji"],
+      type: "qcm",
+      question: "Que gagne al-Ījī à distinguer la contingence au sens général (*imkān ʿāmm*) du sens particulier (*imkān khāṣṣ*) ?",
+      options: [
+        o("Il peut dire que la prophétie est « possible » (pas impossible) même si on la tient pour nécessaire par ailleurs.", "Au sens général, le nécessaire est aussi possible ; sa thèse est donc compatible avec l'éthique muʿtazilite. La conciliation reste verbale si l'on veut la contingence au sens strict.", true),
+        o("Il prouve que la prophétie est contingente au sens strict.", "Le sens général exclut seulement l'impossible ; il ne prouve rien de plus."),
+        o("Il démontre que Dieu n'est tenu à aucun acte.", "L'argument est secondaire et s'appuie sur une concession à l'adversaire."),
+        o("Il montre que la prophétie est impossible.", "Au contraire, il établit qu'elle n'est pas impossible."),
+      ],
+    },
+    {
+      id: "e37",
+      niveau: 5,
+      notions: ["murajjih"],
+      type: "vraifaux",
+      affirmation: "Les ashʿarites répondent à l'argument du facteur préférentiel que la volonté divine spécifie (*takhṣīṣ*) d'elle-même entre deux possibilités semblables, sans autre facteur.",
+      juste: true,
+      pourquoi: "Ils nient la prémisse selon laquelle pouvoir, savoir et volonté ne suffisent pas ; l'exemple classique est l'assoiffé qui prend l'une de deux coupes identiques.",
+    },
+    {
+      id: "e38",
+      niveau: 5,
+      notions: ["taklif"],
+      type: "qcm",
+      question: "Pour al-Rāzī, que veut dire « Il n'est pas interrogé sur ce qu'Il fait » (21:23) ?",
+      options: [
+        o("Les questions de détail sont superflues, puisque l'on sait en général que Dieu ne manque ni de droit ni de sagesse.", "C'est la lecture par suffisance qu'il retient.", true),
+        o("On ne l'interroge pas parce qu'on redoute sa colère de tyran.", "Rāzī écarte cette lecture par la crainte."),
+        o("Dieu est dispensé de toute justification en toute circonstance.", "Rāzī ne dit pas cela : il fonde le silence sur une preuve générale de sa sagesse."),
+        o("Les créatures ne seront pas interrogées sur leurs actes.", "Le verset dit le contraire : « alors qu'eux seront interrogés »."),
+      ],
+    },
+  ],
+};

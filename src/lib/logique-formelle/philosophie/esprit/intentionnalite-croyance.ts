@@ -204,7 +204,7 @@ export const intentionnaliteCroyance: Chapitre = {
           titre: "Le test de la fausse croyance",
           t: [
             "Maxi range son chocolat dans un placard bleu et sort. Pendant son absence, sa mère le déplace dans un placard vert. Maxi revient : où va-t-il chercher ? Un adulte répond : *dans le bleu*, parce que Maxi **croit** que le chocolat y est, même si c'est faux. Les enfants d'environ quatre ans réussissent ; les plus jeunes répondent *dans le vert*, comme s'ils ne distinguaient pas ce que Maxi croit de ce qui est.",
-            "Le test a été conçu par Wimmer et Perner (1983) sur une suggestion venue de la discussion de l'article de Premack et Woodruff, notamment de Dennett. Baron-Cohen, Leslie et Frith (1985) l'ont appliqué à des enfants autistes (test dit de Sally et Anne), dont beaucoup échouent à un âge où les autres réussissent.",
+            "Le test a été conçu par Wimmer et Perner (1983) sur une suggestion venue de la discussion de l'article de Premack et Woodruff, notamment de Dennett (« Beliefs about Beliefs », *Behavioral and Brain Sciences*, 1978), qui y proposa de faire prédire à l'enfant la conduite d'un personnage dont la croyance est fausse. Baron-Cohen, Leslie et Frith (1985) l'ont appliqué à des enfants autistes (test dit de Sally et Anne), dont beaucoup échouent à un âge où les autres réussissent.",
           ],
         },
         {
@@ -471,7 +471,7 @@ export const intentionnaliteCroyance: Chapitre = {
         {
           b: "piege",
           titre: "Deux sens d'« analogique »",
-          t: "Chez Dretske, l'information analogique est une propriété de la **quantité d'information**. En psychologie des images (section 7), « analogique » désigne un **format** de représentation (spatial, continu). Ne confonds pas les deux : une image peut porter de l'information digitale, et un énoncé de l'information analogique.",
+          t: "Chez Dretske, l'information analogique est une propriété de la **quantité d'information**. En psychologie des images (section 7), « analogique » désigne un **format** de représentation (spatial, continu). Ne confonds pas les deux : une image peut porter de l'information digitale, et un énoncé de l'information analogique. David Lewis (« Analog and Digital », *Noûs*, 1971) avait déjà distingué la représentation d'une grandeur par une grandeur physique (analogique) de sa représentation par des chiffres (digitale) ; Nelson Goodman (*Langages de l'art*, 1968) caractérise de son côté l'analogique par la densité du système de symboles.",
         },
         { b: "h", t: "Contenu étroit, contenu large" },
         {
@@ -768,7 +768,7 @@ export const intentionnaliteCroyance: Chapitre = {
         {
           b: "histoire",
           titre: "L'intention en islam : la niyya",
-          t: "La tradition islamique donne à l'intention (*niyya*) une place centrale en droit et en spiritualité, avec le hadith rapporté par al-Bukhārī (n° 1) et Muslim (n° 1907) : « إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى ». Traduction : « Les actes ne valent que par les intentions, et chacun n'a que ce qu'il a eu l'intention de faire. » La *niyya* est donc l'intention d'agir, non l'intentionnalité de Brentano ; elle rejoint néanmoins l'analyse d'Anscombe : une même action vaut différemment selon la description sous laquelle on l'a voulue. Pour la théorie du pouvoir (*qudra*) et de l'acquisition (*kasb*), voir « Âme et volonté dans la tradition islamique ».",
+          t: "La tradition islamique donne à l'intention (*niyya*) une place centrale en droit et en spiritualité, avec le hadith de l'intention (al-Bukhārī, n° 1 ; Muslim, n° 1907), cité en arabe et commenté au chapitre « Actes de langage, implicature et communication ». La *niyya* est donc l'intention d'agir, non l'intentionnalité de Brentano ; elle rejoint néanmoins l'analyse d'Anscombe : une même action vaut différemment selon la description sous laquelle on l'a voulue. Pour la théorie du pouvoir (*qudra*) et de l'acquisition (*kasb*), voir « Âme et volonté dans la tradition islamique ».",
         },
         {
           b: "h",
@@ -784,7 +784,7 @@ export const intentionnaliteCroyance: Chapitre = {
             { titre: "Trois domaines, trois agents", t: "Agent **physique** (réactif : il subit, c'est la propriété dans l'acte), agent **psychique** (actif : la qualification dans l'acte), agent **spirituel** (proactif : la vertu dans l'acte). L'ensemble est dit **actantiel**." },
             { titre: "Réaction, action, proaction", t: "Trois principes de la détermination de l'acte dans le temps : la **réaction** (domaine physique), l'**action** (psychique), la **proaction** (spirituel) : viser une perfection future à travers l'imperfection présente. La *proaction* est propre à l'esprit, au sens spirituel." },
             { titre: "Compétences modales", t: "Vouloir-faire, savoir-faire, pouvoir-faire : termes de la sémiotique narrative de Greimas (qui y ajoute le devoir-faire), non les modalités aléthiques de la logique modale (nécessaire/possible). À chaque agent son rôle contractuel." },
-            { titre: "Pathos et ethos", t: "Le *pathos* est ce qu'on endure sans le vouloir ; l'*ithos* (graphie de l'auteur ; on écrit d'ordinaire *ethos*, le caractère habituel) en est présenté comme le contraire. L'*activation* est un terme que l'auteur rapproche de Teilhard de Chardin (*Le Phénomène humain*, écrit en 1938-1940, publié en 1955), à vérifier." },
+            { titre: "Pathos et ethos", t: "Le *pathos* est ce qu'on endure sans le vouloir ; l'*ithos* (graphie de l'auteur ; on écrit d'ordinaire *ethos*, le caractère habituel) en est présenté comme le contraire. L'*activation* est un terme que l'auteur rapproche de Teilhard de Chardin (*Le Phénomène humain*, écrit en 1938-1940, publié en 1955) ; ce rapprochement est celui de l'auteur, que le cours ne reprend pas à son compte." },
           ],
         },
         {

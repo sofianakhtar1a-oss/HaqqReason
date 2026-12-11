@@ -228,8 +228,8 @@ export const rhetorique: Chapitre = {
         },
         {
           b: "rem",
-          titre: "les trois moments d'Aristote",
-          t: "Aristote n'en compte que **trois** dans la *Rhétorique* (III, 1) : d'abord ce qui vient en premier par nature, c'est-à-dire d'où les choses tirent leur crédibilité (les preuves) ; ensuite leur disposition dans l'expression ; enfin l'**action** (la voix, le jeu), qui a beaucoup de force. La tradition latine intercale le style et la mémoire avant l'action. Remarque : Aristote range la disposition parmi les nécessités du dialecticien lui-même (voir « Le jeu dialectique : questionneur et répondant »).",
+          titre: "ce qu'Aristote traite, et ce qu'il laisse",
+          t: "Aristote traite l'invention (les preuves et les lieux, aux livres I et II), puis, au livre III, le style et l'ordre des parties du discours ; il note que l'**action** (la voix, le jeu) a beaucoup de force, mais n'en fait guère la théorie. La **mémoire** est un apport latin. Remarque : Aristote range la disposition parmi les nécessités du dialecticien lui-même (voir « Le jeu dialectique : questionneur et répondant »).",
         },
         {
           b: "cartes",
@@ -680,11 +680,6 @@ export const rhetorique: Chapitre = {
       o("Un syllogisme démonstratif.", "Il n'y a pas de prémisses certaines."),
       o("Un enthymème par signe nécessaire.", "Ce n'est pas un signe."),
     ]),
-    qcm("r17", 3, ["lieux"], "« Si même les experts se trompent, le public se trompera à plus forte raison. » Quel lieu est utilisé ?", [
-      o("Le plus et le moins (a fortiori).", "On passe du cas le moins probable au plus probable.", true),
-      o("Les contraires.", "Aucun contraire n'est invoqué."),
-      o("Le jugement antérieur.", "Aucune décision passée n'est citée."),
-    ]),
     qcm("r18", 3, ["accord"], "Dans les accords préalables de Perelman, où range-t-on les valeurs ?", [
       o("Parmi les objets d'accord concernant le réel, avec les faits.", "Les faits, vérités et présomptions touchent le réel."),
       o("Parmi les objets d'accord concernant le préférable, avec les hiérarchies et les lieux.", "Valeurs, hiérarchies de valeurs et lieux forment l'accord sur le préférable.", true),
@@ -727,7 +722,6 @@ export const rhetorique: Chapitre = {
     ]),
     vf("r26", 3, ["manipulation"], "Selon Aristote, il est légitime de pousser le juge à la colère ou à la pitié pour fausser son jugement.", false, "Au début de la Rhétorique, il critique les manuels qui ne traitent que des passions : il juge mauvais de fausser le juge."),
     vf("r47", 3, ["cadre", "genres"], "Dans les trois genres, l'auditoire n'est qu'un spectateur : seul le tribunal comprend un juge.", false, "L'auditoire juge dans les trois genres : le juge au tribunal, l'assemblée qui vote dans le délibératif, le spectateur qui apprécie l'éloge dans l'épidictique."),
-    vf("r48", 3, ["cadre"], "Selon George Kennedy, la classification en trois genres de discours est vraisemblablement due à Aristote lui-même.", true, "Avant lui on distinguait des espèces de discours (accusations, défenses, oraisons funèbres) ; la répartition en trois genres (Rhétorique I, 3) organise le plan du traité."),
     qcm("r49", 3, ["atechnoi"], "Pourquoi ne faut-il pas assimiler un témoin de la rhétorique grecque à un témoin d'enquête moderne ?", [
       o("Parce que son témoignage est un élément de discours, qui pèse par le nombre et le statut social des témoins et n'a de force que s'il est intégré au plaidoyer.", "Tout est dans le logos : le témoin répète souvent que ce que dit un plaideur est vrai, face à un discours adverse aux droits égaux.", true),
       o("Parce que les témoins grecs étaient toujours des esclaves.", "Ce sont les esclaves dont on tirait l'aveu par la torture ; les témoins étaient en général des citoyens."),
@@ -745,7 +739,11 @@ export const rhetorique: Chapitre = {
       o("Le premier est un lieu propre du genre judiciaire seulement.", "C'est une espèce commune aux trois genres."),
     ]),
     vf("r53", 3, ["pithanon"], "Pour l'orateur, le critère est le pithanon, le croyable, plus éloigné de l'exigence rationnelle que l'endoxon de la dialectique.", true, "La rhétorique est la puissance de discerner, pour chaque cause, le croyable disponible ; la dialectique, celle de discerner l'endoxe où un problème peut se résoudre."),
-    nb("r54", 3, ["cinqparties"], "Combien de moments Aristote distingue-t-il dans la Rhétorique (III, 1) avant que la tradition latine n'en compte cinq ?", 3, "Trois : les preuves (ce qui rend croyable), leur disposition dans l'expression, l'action. La tradition latine intercale le style et la mémoire avant l'action."),
+    qcm("r54", 3, ["cinqparties"], "Laquelle des cinq tâches de l'orateur est un apport latin, qu'Aristote ne traite pas dans la Rhétorique ?", [
+      o("La mémoire.", "Les Latins l'ajoutent, avec un art de la mémoire fondé sur des lieux et des images.", true),
+      o("L'invention.", "Aristote la traite longuement : les preuves et les lieux occupent les livres I et II."),
+      o("L'élocution (le style).", "Aristote la traite au livre III."),
+    ]),
     // Niveau 4
     qcm("r27", 4, ["auditoire", "accord"], "Selon Perelman, quelle est la différence entre convaincre et persuader ?", [
       o("Convaincre vise l'auditoire universel, persuader un auditoire particulier.", "L'argumentation qui prétend valoir pour tout être de raison convainc ; celle qui ne vaut que pour un public précis persuade.", true),

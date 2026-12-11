@@ -27,6 +27,7 @@ export const justifier: Chapitre = {
     { id: "risques", nom: "Les raisonnements risqués justifiés par comparaison" },
     { id: "vrai-valide", nom: "Vrai, valide, vraisemblable" },
     { id: "aristote", nom: "Démonstration dialectique et dialectique d'Aristote" },
+    { id: "face-deduction", nom: "La démonstration dialectique face à la déduction : apagogie, complémentarité, hiérarchie d'Aristote" },
     { id: "limites", nom: "Limites du critère et de la procédure ; justifier n'est pas choisir" },
     { id: "ecueils", nom: "Entre absolutisme et relativisme : renonciation, auto-validation, fondement ultime" },
   ],
@@ -43,7 +44,7 @@ export const justifier: Chapitre = {
           b: "def",
           titre: "justifier, fonder, fonder de façon absolue",
           t: [
-            "**Justifier** une thèse, c'est montrer qu'elle satisfait ce à quoi elle prétend (voir « À quoi la thèse prétend-elle ? » dans « Construire un argument »). On dit aussi prouver, démontrer, établir.",
+            "**Justifier** une thèse, c'est montrer qu'elle satisfait ce à quoi elle prétend (voir « De la question à la thèse » dans « Construire un argument »). On dit aussi prouver, démontrer, établir.",
             "**Fonder de façon absolue** une thèse, c'est la justifier de telle sorte qu'aucune révision future ne soit concevable : la justification serait elle-même hors de toute remise en cause. C'est l'ambition d'une **fondation** ou d'une preuve ultime. Elle est plus forte que la simple justification, qui peut rester révisable.",
           ],
         },
@@ -232,7 +233,7 @@ export const justifier: Chapitre = {
         },
         {
           b: "p",
-          t: "Reste donc l'arrêt dogmatique, tempéré : en déduction, les points de départ sont posés comme des **hypothèses**, d'où l'adjectif hypothético-déductif. Conséquence : une déduction ne produit que des propositions du type « si les axiomes sont acceptés, alors telle conclusion ». Elle ne dit pas si l'on doit accepter les axiomes, ni même, d'après Panis, si l'on doit préférer cette position à ses rivales. Quant aux principes de la déduction eux-mêmes, elle ne peut les démontrer sans cercle : du point de vue de la déduction seule, ils demeurent des hypothèses, même si l'on voit mal comment les contester sans se contredire (voir « La preuve réflexive », plus bas).",
+          t: "Reste donc l'arrêt dogmatique, tempéré : en déduction, les points de départ sont posés comme des **hypothèses**, d'où l'adjectif hypothético-déductif. Conséquence : une déduction ne produit que des propositions du type « si les axiomes sont acceptés, alors telle conclusion ». Elle ne dit pas si l'on doit accepter les axiomes, ni même, d'après Panis, si l'on doit préférer cette position à ses rivales. Quant aux principes de la déduction eux-mêmes, elle ne peut les démontrer sans cercle : du point de vue de la déduction seule, ils demeurent des hypothèses, même si l'on voit mal comment les contester sans se contredire (voir « La preuve réflexive et le critère de présupposition », plus bas).",
         },
         {
           b: "rem",
@@ -378,7 +379,7 @@ export const justifier: Chapitre = {
             },
             {
               titre: "Pragmatique (ou performative)",
-              t: "Le contenu s'oppose à l'acte d'énonciation ou à l'intention de qui parle : « je ne parle aucun mot de français » (dit en français), « je ne prétends à aucune validité ». Elle est **contingente** quand elle tient aux traits du locuteur concret (on peut parler une autre langue), **transcendantale** quand elle invoque une condition nécessaire de toute énonciation (« je suis incapable de m'exprimer »).",
+              t: "Le contenu s'oppose à l'acte d'énonciation ou à l'intention de qui parle : « je ne parle aucun mot de français » (dit en français), « je ne prétends à aucune validité ». Apel et Hintikka en ont fait un outil, et le *cogito* se lit comme une impossibilité performative (douter qu'on pense, c'est penser). Elle est **contingente** quand elle tient aux traits du locuteur concret (on peut parler une autre langue), **transcendantale** quand elle invoque une condition nécessaire de toute énonciation (« je suis incapable de m'exprimer ») : le défaut est alors irrémédiable, d'où la force de ce type d'argument dans les preuves réflexives (Apel, fondation ultime ou *Letztbegründung*). Certaines contradictions performatives sont purement **subjectives** : pour qui juge « je suis un poète » prétentieux, l'énonciation contredit une modestie, ce qui n'a de force que relativement à la norme du locuteur.",
             },
             {
               titre: "Autoréférentielle",
@@ -396,6 +397,7 @@ export const justifier: Chapitre = {
           t: [
             "Une autocontradiction autoréférentielle peut se traduire en autocontradiction dialectique (« cette proposition ne prétend pas à la validité » ↔ « aucune proposition ne prétend à la validité »), mais pas toujours : « cette proposition n'est pas écrite en français » se réfute elle-même sans contredire un présupposé de toute proposition.",
             "Une autocontradiction conceptuelle (autoréférentielle ou dialectique), assumée par un locuteur, entraîne une contradiction performative. L'inverse est faux : celui qui dit à voix haute « je suis muet » contredit ce qu'il fait, mais son énoncé n'est pas en soi contradictoire ni opposé aux présupposés de toute proposition (parler n'est pas la condition de tout énoncé).",
+            "**Seule la sémantique repose sur du contenu explicite.** Les autres exigent d'expliciter ce qu'on a laissé sous-entendu : l'acte d'énonciation (« je ne parle pas français »), ou un présupposé général (« aucune proposition ne prétend à la validité » suppose que toute proposition y prétend). Pour « cette proposition est fausse », il faut expliciter « toute proposition prétend à la validité » ; on retrouve alors l'oscillation du Menteur (voir « Le Menteur et ses variantes » dans la logique « Paradoxes et vérité »).",
             "**Se référer à soi n'est pas se contredire** : « cette proposition est vraie », « je parle français », « certaines propositions sont valides » sont réflexives et parfaitement consistantes.",
           ],
         },
@@ -424,7 +426,7 @@ export const justifier: Chapitre = {
             "**Dresse la liste de ce que l'acte de l'affirmer exige** : un locuteur, une langue, l'intelligibilité, la prétention à ce que ce soit juste, la non-contradiction, la possibilité de raisons.",
             "**Compare** : la thèse nie-t-elle l'une de ces exigences ? Si oui, laquelle ?",
             "**Contrôle la nécessité** : l'exigence niée est-elle indispensable à *toute* énonciation (alors l'autocontradiction est transcendantale ou dialectique : décisive), ou ne tient-elle qu'à ce locuteur (pragmatique contingente : la thèse peut se redire sans contradiction autrement) ?",
-            "**Conclus avec mesure** : la thèse ne peut pas être soutenue sans se contredire. Cela ne prouve la vérité de la thèse contradictoire que si celle-ci est elle-même une présupposition nécessaire, et que l'alternative était stricte (voir « Contraires, contradictoires », plus haut).",
+            "**Conclus avec mesure** : la thèse ne peut pas être soutenue sans se contredire. Cela ne prouve la vérité de la thèse contradictoire que si celle-ci est elle-même une présupposition nécessaire, et que l'alternative était stricte (voir « Contraires, contradictoires : ne conclure que d'une vraie alternative », plus haut).",
           ],
         },
         {
@@ -584,7 +586,7 @@ export const justifier: Chapitre = {
         {
           b: "def",
           titre: "objection",
-          t: "Une **objection** à une position est un argument qui peut montrer qu'elle ne satisfait pas ses propres **prétentions à la validité** (voir « Avant de choisir des raisons : à quoi la thèse prétend-elle ? »). Cela inclut les falsifications, les contradictions internes, les incohérences avec d'autres positions, les insuffisances, les incomplétudes et les imprécisions. Une objection est toujours une **critique interne** au sens large : opposer à une position une proposition contraire n'est pas une objection ; montrer qu'elle ne tient pas ses propres promesses en est une.",
+          t: "Une **objection** à une position est un argument qui peut montrer qu'elle ne satisfait pas ses propres **prétentions à la validité** (voir « De la question à la thèse » dans « Construire un argument »). Cela inclut les falsifications, les contradictions internes, les incohérences avec d'autres positions, les insuffisances, les incomplétudes et les imprécisions. Une objection est toujours une **critique interne** au sens large : opposer à une position une proposition contraire n'est pas une objection ; montrer qu'elle ne tient pas ses propres promesses en est une.",
         },
         {
           b: "cartes",
@@ -604,9 +606,9 @@ export const justifier: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "L'objection est non applicable", t: "Elle ne touche aucune prétention de la position. « La relativité générale ne prédit pas le développement des bactéries » : cela ne fait pas partie de ses prétentions." },
-            { titre: "L'objection est applicable mais déjà traitée", t: "La position y répond déjà. Newton ne rend pas exactement compte du mouvement de la Lune ? Une partie de cet écart est due aux marées, que Newton n'avait pas à compter comme une erreur de sa théorie." },
-            { titre: "L'objection est applicable, non traitée, mais mal fondée", t: "C'est elle qui repose sur des arguments erronés ou insuffisants (une mesure mal faite), ou sur une simple hypothèse. L'hypothèse du Malin Génie trompant tout sujet est applicable à toute assertion, mais n'étant elle-même qu'une hypothèse, on peut tout aussi bien l'ignorer." },
+            { titre: "Type 1 : l'objection est non applicable", t: "Elle ne touche aucune prétention de la position. « La relativité générale ne prédit pas le développement des bactéries » : cela ne fait pas partie de ses prétentions." },
+            { titre: "Type 2 : l'objection est applicable mais déjà traitée", t: "La position y répond déjà. Vers 1747, le mouvement de l'apside lunaire semblait contredire la loi de la gravitation (le calcul donnait la moitié de la valeur observée) ; Clairaut montra en 1749 que le désaccord venait d'une approximation trop grossière du calcul, et que la loi de Newton rendait bien compte du mouvement." },
+            { titre: "Type 3 : l'objection est applicable, non traitée, mais mal fondée", t: "C'est elle qui repose sur des arguments erronés ou insuffisants (une mesure mal faite : en 2011, l'expérience OPERA mesurait des neutrinos plus rapides que la lumière, ce qui contredisait la relativité restreinte ; l'écart venait d'un défaut de connexion d'une fibre optique), ou sur une simple hypothèse. L'hypothèse du Malin Génie trompant tout sujet est applicable à toute assertion, mais n'étant elle-même qu'une hypothèse, on peut tout aussi bien l'ignorer." },
           ],
         },
         {
@@ -617,7 +619,7 @@ export const justifier: Chapitre = {
         {
           b: "def",
           titre: "problème",
-          t: "Une position **rencontre un problème** (on dit aussi qu'elle est **problématique**) quand elle **ne peut répliquer** à une objection : une prétention à la validité n'est pas satisfaite. Un problème n'existe donc que **du point de vue de la position visée** : une objection que la position réfute n'est pas un problème. Un problème peut paraître crucial d'un point de vue et anecdotique d'un autre : les théories nouvelles abandonnent souvent d'anciennes questions (quel est le poids du phlogistique ?), ce qui n'empêche pas de les comparer.",
+          t: "Une position **rencontre un problème** (on dit aussi qu'elle est **problématique**) quand elle **ne peut répliquer** à une objection : une prétention à la validité n'est pas satisfaite. Un problème n'existe donc que **du point de vue de la position visée** : une objection que la position réfute n'est pas un problème. C'est la position qui le reconnaît ou non (une objection de *B* contre *A* n'est pas un problème pour *A* « du point de vue de *B* »), et il suffit qu'elle reconnaisse un critère qu'elle ne satisfait pas : aucune pondération n'est requise. Au **sens large**, un problème est la non-satisfaction d'une prétention quelconque : cohérence interne, adéquation aux faits, justification, reconnaissance par autrui. Un problème peut paraître crucial d'un point de vue et anecdotique d'un autre : les théories nouvelles abandonnent souvent d'anciennes questions (quel est le poids du phlogistique ?), ce qui n'empêche pas de les comparer.",
         },
         {
           b: "def",
@@ -632,6 +634,42 @@ export const justifier: Chapitre = {
           b: "rem",
           titre: "un problème résolu sur des prémisses non justifiées n'est pas résolu",
           t: "La physique de Démocrite, qui fait place à la gravité, ne résout pas pour autant le problème de la physique quantique face à la gravité : elle en rend compte à partir de prémisses fausses. Une résolution compte seulement si elle est elle-même justifiée. Cette clause empêche d'inventer, à bon compte, des théories rivales qui ne résoudraient qu'un problème et feraient ainsi équivalence avec toutes les théories existantes.",
+        },
+        {
+          b: "ex",
+          titre: "Einstein, Miller et la relativité générale",
+          t: "Dans les années 1920, Dayton Miller croit déceler, par une expérience de type Michelson-Morley refaite au mont Wilson, un « vent d'éther » qui contredirait la relativité. Einstein répond en contestant les conditions de mesure (des variations de température) : c'est une **réplique**, sa théorie reste la même. À l'objection que la relativité restreinte ne vaut que pour des mouvements uniformes, il oppose en revanche la relativité générale : il a **résolu** un problème de la relativité restreinte, en changeant de théorie.",
+        },
+        {
+          b: "def",
+          titre: "rencontrer, ignorer, résoudre",
+          t: [
+            "Pour une position X et un problème p : X **ne rencontre pas** p si et seulement si X **ignore** p ou X **résout** p. Donc X **rencontre** p si et seulement si X ne l'ignore pas et ne le résout pas.",
+            "Point de vigilance : ne pas avoir les moyens de résoudre le problème d'une **autre** position, c'est seulement l'ignorer (ce n'est pas un problème pour soi) ; ne pas résoudre **son propre** problème, c'est le rencontrer. Sans cette distinction, une position meilleure ne pourrait pas rencontrer plus de problèmes qu'une rivale qui en ignore beaucoup. Panis envisage deux remèdes (distinguer les problèmes rencontrés directement de ceux que crée la confrontation ; distinguer ignorer et résoudre) et retient le second.",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Les deux répliquent", t: "Chacune répond aux objections de l'autre : les deux positions sont identiques, donc non concurrentes." },
+            { titre: "Seule B réplique", t: "B pose un problème à A (A n'a pas de réplique à ce que B lui oppose, sans que l'inverse soit vrai)." },
+            { titre: "Seule A réplique", t: "A pose un problème à B." },
+            { titre: "Aucune ne réplique", t: "Chacune pose un problème à l'autre." },
+          ],
+        },
+        {
+          b: "p",
+          t: "**Argument** (pourquoi deux positions concurrentes ne sont jamais toutes deux irréprochables) :",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Si B est concurrente de A, B affirme ou nie des propositions que A nie ou n'évoque pas.",
+            "Ces affirmations et négations sont autant d'objections contre A ; et réciproquement.",
+            "Une objection sans réplique est un problème.",
+            "**Donc** : Deux positions concurrentes qui se distinguent ne peuvent pas être toutes deux sans problème : au moins l'une en rencontre un.",
+          ],
         },
         {
           b: "h",
@@ -717,6 +755,10 @@ export const justifier: Chapitre = {
           t: "Panis note aussi que des positions équivalentes sont forcément des positions **insuffisantes** (chacune comble une partie des problèmes de l'autre sans les combler tous) ; elles ne sont donc pas « indécidables » au sens de « on ne sait pas laquelle est vraie ». Et le critère ne **produit** pas de théorie meilleure : il hiérarchise des positions déjà là.",
         },
         {
+          b: "p",
+          t: "Quand deux positions se valent, l'argument rationnel s'arrête : on ne choisit plus que par des critères subjectifs (intuition, promesses de solutions futures, facilité d'emploi). Quine (*La poursuite de la vérité*, 1990) oppose l'attitude **sectaire**, qui retient une seule des positions équivalentes, à l'attitude **œcuménique**, qui les garde ensemble sous diverses formes. Panis juge que le cas reste exceptionnel : on pourrait craindre que les équivalences soient fréquentes, mais une objection n'est un problème que si elle est justifiée et une résolution ne compte que si elle repose sur des prémisses justifiées (voir plus haut). Popper emploie lui aussi « décidable » à peu près au sens pyrrhonien : un énoncé empirique est décidable quand on peut lui attribuer, avec une certaine assurance, une valeur de vérité.",
+        },
+        {
           b: "h",
           t: "Le statut de la position meilleure : un terme provisoire",
         },
@@ -729,7 +771,7 @@ export const justifier: Chapitre = {
           items: [
             "**Précaire.** Une position meilleure ne l'est que par rapport aux positions **connues** ; une nouvelle position ou de nouvelles données peuvent renverser la hiérarchie.",
             "**Imparfaite.** Elle peut avoir des problèmes, voire être réfutée sur un point : la physique quantique, qui n'intègre pas la gravité, est meilleure aujourd'hui.",
-            "**Exigeante.** Le critère n'assouplit pas les normes : il oblige la position suivante à reprendre tout ce que la précédente expliquait et que rien n'a contesté (la relativité restreinte devait retrouver ce que la cinématique de Galilée expliquait, et s'accorder avec Maxwell et les expériences sur la lumière).",
+            "**Exigeante.** Le critère n'assouplit pas les normes : il oblige la position suivante à reprendre tout ce que la précédente expliquait et que rien n'a contesté (la relativité restreinte devait retrouver ce que la cinématique de Galilée expliquait, et s'accorder avec Maxwell et les expériences sur la lumière ; Eisenstaedt le montre pour l'histoire de la physique).",
             "**Sans rejet définitif des autres.** Un perdant d'aujourd'hui peut revenir si de nouvelles données le favorisent. La théorie de l'inconscient de Freud peut être moins efficace que la neurologie pour la dépression et plus satisfaisante pour certaines névroses familiales : une même théorie peut avoir plusieurs positions de valeur inégale.",
           ],
         },
@@ -755,12 +797,13 @@ export const justifier: Chapitre = {
           t: [
             "La **démonstration dialectique**, ou **démonstration comparative**, est la procédure de preuve qui consiste à exposer des positions concurrentes **dans l'ordre du critère de préférence**, de la moins bonne à la meilleure : la position défendue est justifiée à partir des autres. C'est un **processus d'apprentissage** dont le terme, toujours provisoire, est la position défendue.",
             "Le mot « démonstration » est pris ici au sens large de **montrer pourquoi une position satisfait à ses prétentions à la validité**. Dans un contexte de finitude, parmi ces prétentions figure celle d'être meilleure que les rivales connues ; la démonstration dialectique consiste à le montrer.",
+            "Le **discours dialectique** (comparer des positions dans l'ordre d'un apprentissage) est un genre plus large que la démonstration : il peut naître d'autres contextes (le *Gorgias* est didactique), mais il remplit toujours, au moins en puissance, la fonction probatoire.",
           ],
         },
         {
           b: "rem",
           titre: "pourquoi « démonstration » plutôt qu'« argumentation »",
-          t: "Panis rappelle (voir « Le tournant dialectique » dans « La structure d'un argument ») que « argumentation » couvre aussi les discours qui persuadent par l'affectif, et laisse entendre une démonstration manquée. Inversement, une démonstration n'est pas forcément une chaîne de conséquences d'axiomes : elle peut prendre la forme d'un dialogue (voir « Dialogue et dialectique »). D'où l'expression « démonstration dialectique ».",
+          t: "Panis rappelle (voir « Une notion, plusieurs définitions » dans « La structure d'un argument ») que « argumentation » couvre aussi les discours qui persuadent par l'affectif, et laisse entendre une démonstration manquée. Inversement, une démonstration n'est pas forcément une chaîne de conséquences d'axiomes : elle peut prendre la forme d'un dialogue (voir « Dialogue et dialectique »). D'où l'expression « démonstration dialectique ».",
         },
         {
           b: "p",
@@ -772,7 +815,7 @@ export const justifier: Chapitre = {
         },
         {
           b: "p",
-          t: "Les **raisonnements risqués** sont ceux dont la conclusion n'est contenue qu'en partie dans les prémisses, sans les contredire : induction (« quelques corbeaux sont noirs, donc tous »), prédiction (« le soleil s'est toujours levé, donc il se lèvera demain »), abduction (« ces symptômes, donc cette maladie »). La déduction les rejette comme invalides ; la pratique les emploie sans cesse. Comment les justifier ? Voir « Évaluer un argument » pour leur évaluation pratique ; on cherche ici ce que la démonstration dialectique peut en faire.",
+          t: "Les **raisonnements risqués** (induction, prédiction, abduction : voir « Les raisonnements risqués : induction, projection, abduction » dans « Évaluer un argument ») sont rejetés comme invalides par la déduction, et la pratique les emploie sans cesse. Comment les justifier ? « Évaluer un argument » traite de leur évaluation pratique ; on cherche ici ce que la démonstration dialectique peut en faire.",
         },
         {
           b: "thm",
@@ -848,7 +891,7 @@ export const justifier: Chapitre = {
         {
           b: "rem",
           titre: "la déduction avec « meilleur que » à la place de « vrai »",
-          t: "Voir « un code à deux valeurs suffit » dans « La structure d'un argument » : les règles de la déduction restent les mêmes si l'on lit « meilleur que / non meilleur que » à la place de « vrai / faux ». Ce que le critère de préférence ajoute à la déduction, c'est un **ordre nécessaire des positions**, comme les règles d'inférence imposent un ordre nécessaire aux propositions.",
+          t: "Les règles de la déduction restent les mêmes si l'on lit « meilleur que / non meilleur que » à la place de « vrai / faux » (voir « La déduction est-elle toute la logique ? Toulmin, Blanché, Panis » dans « La structure d'un argument »). Ce que le critère de préférence ajoute à la déduction, c'est un **ordre nécessaire des positions**, comme les règles d'inférence imposent un ordre nécessaire aux propositions.",
         },
       ],
     },
@@ -866,7 +909,7 @@ export const justifier: Chapitre = {
         },
         {
           b: "p",
-          t: "Dans les *Topiques* (I, 1), Aristote oppose deux types de discours. La **démonstration** (*apodeixis*) raisonne à partir de prémisses **vraies et premières**. La **dialectique** raisonne à partir d'opinions admises (*endoxa*), simplement probables. Pour qui lit Aristote, l'expression « démonstration dialectique » est donc contradictoire (voir « La dialectique d'Aristote : endoxe, problème, instruments » pour l'*endoxon*). Panis l'assume et propose de l'expliquer.",
+          t: "Dans les *Topiques* (I, 1), Aristote oppose deux types de discours. La **démonstration** (*apodeixis*) raisonne à partir de prémisses **vraies et premières**. La **dialectique** raisonne à partir d'opinions admises (*endoxa*), simplement probables. Le raisonnement **éristique**, lui, ne part que de prémisses qui n'ont de l'admis que l'apparence. Pour qui lit Aristote, l'expression « démonstration dialectique » est donc contradictoire (voir « La dialectique d'Aristote : endoxe, problème, instruments » pour l'*endoxon*). Panis l'assume et propose de l'expliquer.",
         },
         {
           b: "p",
@@ -936,6 +979,75 @@ export const justifier: Chapitre = {
           b: "rem",
           titre: "ce que la thèse annonce d'autre",
           t: "Après avoir traité du vocabulaire épistémologique de base (vrai, connaître), Panis annonce trois conséquences de sa procédure : une autre **logique** (qui n'est plus seulement déductive), d'autres critères de **rationalité**, une autre idée du **progrès** (la « raison dans l'histoire » comme succession de positions meilleures). Il les compare à la méthode des conjectures et réfutations de Popper, qui avait redéfini rationalité, progrès et science. Ce chapitre ne les développe pas.",
+        },
+        {
+          b: "h",
+          t: "La démonstration dialectique face à la déduction",
+        },
+        {
+          b: "p",
+          t: "La preuve **apagogique** (Lalande) prouve une thèse en excluant toutes les autres thèses alternatives ; c'est une preuve par élimination, plus large que la preuve indirecte qui n'écarte que la proposition contraire (voir « Preuve directe, preuve indirecte »). Panis se demande si la démonstration dialectique n'en est pas un simple cas, puisque, elle aussi, elle justifie une position par les insuffisances des positions concurrentes. Quatre différences.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Quelles rivales ?", t: "La preuve indirecte n'élimine que la proposition contraire. La démonstration dialectique parcourt **toutes les rivales connues**, même celles qui ne contredisent pas la position défendue. Panis ne justifie pas sa thèse (la démonstration dialectique est une procédure de preuve légitime) en réfutant seulement « elle ne justifie rien » : il passe en revue les autres procédures (déduction, preuve réflexive, dialogue…)." },
+            { titre: "Toutes ou seulement les connues ?", t: "L'apagogie exclut **toutes** les thèses possibles ; la démonstration dialectique, en situation de finitude, n'exclut que les thèses **actuellement connues**. Elle est plus modeste." },
+            { titre: "Faut-il exposer sa thèse ?", t: "Dans l'apagogie, l'alternative « ou bien A ou bien B » dispense d'exposer la position défendue : si l'une est fausse, l'autre est vraie. En finitude, la position défendue peut elle aussi être fausse ou insuffisante (elle peut même rencontrer plus de problèmes que ses rivales). Il ne suffit donc pas que les autres échouent : il faut montrer qu'elle satisfait le critère, donc exposer des arguments **ostensifs** (directs), ses apports et ses insuffisances." },
+            { titre: "Comment élimine-t-on ?", t: "Dans la preuve indirecte, une rivale tombe par **déduction** (elle engendre une contradiction). Dans la preuve dialectique, elle tombe par **comparaison défavorable** (elle n'est pas meilleure que la position défendue, qui peut elle-même rencontrer des absurdités). Primat : la comparaison est première en dialectique, la déduction en logique déductive (où l'on justifie alors les comparaisons par des déductions)." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "une espèce particulière de preuve par élimination",
+          t: "La conclusion provisoire de Panis : par sa structure, la démonstration dialectique appartient à la famille des preuves par élimination des rivales, mais elle n'est **pas une preuve déductive**. La déduction opère par inclusion et exclusion de prédicats ou de propositions ; la démonstration dialectique opère par comparaison.",
+        },
+        {
+          b: "p",
+          t: "**Argument** (la dialectique n'est pas une déduction cachée) :",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "L'application de la dialectique semble reposer sur un syllogisme : le critère de préférence ; A', B', C' rencontrent tels problèmes ; or C' satisfait le critère ; donc C' est meilleure.",
+            "Mais ces deux prémisses ne sont pas des postulats : le critère a été justifié dialectiquement, dans la thèse même ; les problèmes des rivales sont établis par d'autres démonstrations dialectiques.",
+            "**Donc** : La déduction qui conclut est subordonnée à une série de démonstrations dialectiques, non l'inverse : le *modus ponens* n'est qu'une présentation.",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "La dialectique subordonnée à la déduction", t: "Écartée, par l'argument précédent." },
+            { titre: "La déduction subordonnée à la dialectique", t: "Retenue en partie : la dialectique a la dernière instance." },
+            { titre: "Complémentarité", t: "Retenue : la déduction organise l'exposé de chaque position ; la dialectique hiérarchise les positions." },
+            { titre: "Substitution ou rivalité", t: "Écartée : la dialectique ne propose pas d'abandonner la déduction ; elle y ajoute des règles, sans en enfreindre aucune." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "ce que chacune apporte à l'autre",
+          t: "La position meilleure doit inclure les apports de ses rivales. Appliqué à la déduction, rivale de la dialectique, le critère oblige donc la dialectique à reprendre l'**exposition déductive** (une organisation systématique et transparente des propositions d'une position) pour présenter avec rigueur la position défendue et ses concurrentes. La relation est une **complémentarité subordonnée** : la logique déductive complète la dialectique (règles d'exposition, cohérence interne) ; son rôle probatoire y est nécessaire mais non décisif, car elle ne détermine pas seule l'acceptabilité d'une position. Elle renforce chaque position (rigueur, cohérence) plutôt qu'elle ne départage les positions.",
+        },
+        {
+          b: "rem",
+          titre: "inverser la hiérarchie d'Aristote",
+          t: "Depuis Aristote, la déduction passe pour l'outil de preuve par excellence ; il réserve la démonstration (*apodeixis*) à la science, par syllogisme à prémisses vraies et premières, et relègue la dialectique, qui part de prémisses probables, au rang de procédé extra-scientifique (*Premiers Analytiques* II, 16 ; *Seconds Analytiques* I, 2 et 33 ; *Réfutations sophistiques* 11). Panis renverse l'ordre : seule la dialectique détermine l'acceptabilité rationnelle ; la déduction n'en garantit qu'un aspect, la non-contradiction interne. L'assimilation de la démonstration à la déduction devient caduque, comme la séparation entre preuve et dialectique.",
+        },
+        {
+          b: "rem",
+          titre: "bilan, limites, programme",
+          t: [
+            "**Bilan.** Sur l'organisation formelle, les deux démarches se complètent : la déduction organise les propositions, la dialectique hiérarchise les positions. Sur la justification, elles se complètent aussi : la déduction établit la cohérence interne, la dialectique décide, avec d'autres éléments, quelle position est acceptable.",
+            "**Insuffisances de la déduction.** Sous finitude, elle ne distingue pas entre des positions également cohérentes (plusieurs positions contradictoires peuvent l'être), et elle ne justifie pas ses propres principes, simples hypothèses de son point de vue. Elle est nécessaire, mais insuffisante.",
+            "**Limite de la démonstration dialectique.** Elle établit qu'une position est meilleure, mais ne garantit pas que ce résultat soit acceptable par tout être rationnel connu (règles mal appliquées, position pertinente ignorée ou mal comprise). D'où deux conditions de validité : la justification dialectique, et la réussite au test d'une discussion rationnelle entre le plus grand nombre de points de vue. Les niveaux s'**emboîtent** : la discussion juge les démonstrations dialectiques, qui jugent les exposés logico-déductifs.",
+            "**Programme.** Le paradigme déductif devrait laisser place à un paradigme pluraliste incluant la pensée comparative : étendre la logique, au-delà de la logique déductive, à une **logique comparative** (un ordre partiel sur les positions).",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "portée et usages",
+          t: "Comme la notion de problème est prise au sens le plus large (falsifications, inconsistances, contradictions externes, lacunes, imprécisions), la démonstration dialectique s'applique à tout énoncé qui prétend à la validité : son champ est illimité, dans l'état actuel des connaissances. En termes kantiens, elle relève de la logique générale (celle de l'usage de l'entendement) plutôt que d'un organon propre à une science. Elle a aussi un usage **didactique** : un cours qui suit le plan dialectique (comme le dialogue du *Ménon*, ou la classe de *Preuves et réfutations* de Lakatos) rend la thèse accessible à un public profane ou hostile.",
         },
       ],
     },
@@ -1139,7 +1251,7 @@ export const justifier: Chapitre = {
       ],
     },
   ],
-  exercices: [
+  exercices: ([
     qcm("j1", 1, ["trilemme"], "Quelles sont les trois issues du trilemme de Münchhausen, quand on cherche à justifier une thèse ?", [
       o("La régression à l'infini, le cercle et l'arrêt dogmatique.", "C'est le trilemme de Hans Albert : chaque justification demande à son tour une justification ; on ne peut que continuer sans fin, tourner en rond, ou s'arrêter sur une proposition admise sans preuve.", true),
       o("L'induction, la déduction et l'abduction.", "Ce sont trois types d'inférence, non trois issues d'une chaîne de justification."),
@@ -1326,5 +1438,49 @@ export const justifier: Chapitre = {
       o("La preuve est invalide car elle est circulaire.", "Un cercle n'est pas invalide logiquement ; la question est de savoir si c'est une autofondation ou une pétition."),
       o("La preuve établit que tout est contradictoire.", "Elle ne l'établit pas : au plus que la négation de la non-contradiction est insoutenable pour qui énonce quelque chose."),
     ]),
-  ],
+    qcm("j43", 2, ["objection"], "Chez Panis, qu'est-ce qu'un problème pour une position ?", [
+      o("Une objection à laquelle elle n'a pas de réplique.", "Les objections qu'elle écarte ne sont pas des problèmes ; celui-ci est toujours reconnu par la position qui le rencontre.", true),
+      o("Toute objection qu'on lui oppose.", "Si elle sait y répondre, ce n'est pas un problème."),
+      o("Toute prétention qu'elle affiche.", "Une prétention satisfaite n'est pas un problème."),
+      o("Seulement une contradiction interne.", "Le problème au sens large est la non-satisfaction d'une prétention quelconque (cohérence externe, justification, etc.)."),
+    ]),
+    qcm("j44", 3, ["objection"], "Einstein conteste les conditions des mesures de Miller (variations de température) : au sens de Panis, de quoi s'agit-il ?", [
+      o("D'une réplique : la position reste inchangée.", "Répliquer laisse la position telle quelle ; résoudre suppose de changer de position (comme avec la relativité générale).", true),
+      o("D'une résolution d'un problème de la relativité restreinte.", "Une résolution passe par une autre position ; ici la théorie ne change pas."),
+      o("D'un problème pour la relativité.", "Une objection qui reçoit une réplique n'est pas un problème."),
+    ]),
+    vf("j45", 4, ["objection"], "Pour Panis, une position qui ignore un problème de sa rivale le résout.", false, "Ignorer n'est pas résoudre : sinon la position qui traiterait le moins de sujets serait la meilleure (Newton résoudrait les problèmes quantiques). Un problème peut être ignoré et non résolu, jamais ignoré et résolu."),
+    qcm("j46", 4, ["objection"], "Deux positions concurrentes ne répliquent chacune à aucune objection de l'autre. Que peut-on en dire ?", [
+      o("Chacune pose un problème à l'autre.", "C'est le quatrième cas ; si les deux répliquaient, elles seraient identiques, donc non concurrentes.", true),
+      o("Elles sont identiques.", "Ce serait le cas où les deux répliquent."),
+      o("Seule l'une des deux rencontre un problème.", "Cela correspond aux cas où une seule réplique."),
+    ]),
+    vf("j47", 3, ["demonstration"], "Pour Panis, la démonstration dialectique établit que la position défendue est vraie.", false, "Elle n'établit que « X est meilleure que les rivales connues », et provisoirement : un nouveau fait ou une nouvelle position peut inverser l'ordre. Elle évite ainsi l'absolutisme comme le relativisme."),
+    qcm("j48", 4, ["demonstration"], "Quelle relation Panis retient-il entre la déduction et la démonstration dialectique ?", [
+      o("Une complémentarité subordonnée : la déduction organise et assure la cohérence interne de chaque position, mais la dialectique décide de l'acceptabilité.", "La déduction est nécessaire mais non décisive ; elle ne peut ni remplacer la dialectique ni lui être préférée.", true),
+      o("La dialectique est une déduction cachée, dont le critère serait la prémisse.", "Panis l'écarte : le critère et les problèmes sont eux-mêmes établis par des démonstrations dialectiques."),
+      o("La dialectique remplace entièrement la déduction.", "Elle l'intègre au contraire, puisque la meilleure position reprend les apports des rivales."),
+    ]),
+    vf("j49", 3, ["face-deduction"], "Une preuve apagogique prouve une thèse en excluant toutes les autres thèses alternatives.", true, "C'est la définition rapportée de Lalande ; la démonstration dialectique, plus modeste, n'exclut que les thèses actuellement connues."),
+    qcm("j50", 4, ["face-deduction"], "Pourquoi la démonstration dialectique doit-elle exposer des arguments directs (ostensifs), alors que l'apagogie en dispense ?", [
+      o("En finitude, la position défendue peut elle aussi être fausse ou insuffisante : il ne suffit pas que les autres échouent, il faut montrer qu'elle satisfait le critère de préférence.", "L'apagogie suppose que les rivales épuisent tous les possibles ; la démonstration dialectique ne le suppose pas.", true),
+      o("Parce que la démonstration dialectique ne s'intéresse qu'à la proposition contraire.", "C'est la preuve indirecte qui n'élimine que la contraire ; la dialectique parcourt toutes les rivales connues."),
+      o("Parce qu'une preuve indirecte est toujours invalide.", "La preuve indirecte est valide en logique déductive."),
+    ]),
+    qcm("j51", 4, ["apprentissage"], "Au sens de Panis, que sont deux positions « indécidables » ?", [
+      o("Deux positions équivalentes pour le critère (chacune résout une partie des problèmes de l'autre) : aucun critère ne les départage.", "C'est l'indécidable des pyrrhoniens (*anepikritos*), sans conséquence si une troisième position les dépasse.", true),
+      o("Deux positions dont aucune ne se démontre dans un système formel.", "C'est l'indécidabilité ou l'indépendance du logicien, qui n'est pas celle de Panis."),
+      o("Deux positions qu'aucun procédé effectif ne permet de décider.", "C'est la décidabilité d'un système, au sens de Church et Turing."),
+    ]),
+    qcm("j52", 5, ["apprentissage"], "Quand deux positions sont équivalentes, comment Quine nomme-t-il l'attitude qui les garde ensemble sous diverses formes ?", [
+      o("L'attitude œcuménique.", "Elle tolère plusieurs positions équivalentes, par opposition à l'attitude sectaire qui n'en retient qu'une.", true),
+      o("L'attitude sectaire.", "Elle ne retient qu'une des positions équivalentes."),
+      o("L'attitude pyrrhonienne.", "Le pyrrhonisme suspend le jugement ; ce n'est pas la distinction de Quine."),
+    ]),
+    qcm("j53", 4, ["autocontradiction"], "Laquelle de ces thèses est dialectiquement autocontradictoire ?", [
+      o("« Tout est hypothétique » : appliquée à elle-même, elle est hypothétique, donc ne prétend pas à la validité qu'elle suppose.", "Elle nie, par son auto-application, un présupposé de toute proposition (la prétention à la validité).", true),
+      o("« Certains cygnes noirs ne sont pas des cygnes. »", "Elle se contredit explicitement : c'est une autocontradiction sémantique."),
+      o("« Je ne parle aucun mot de français », dit en français.", "Elle contredit l'acte d'énonciation : c'est une autocontradiction pragmatique."),
+    ]),
+  ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

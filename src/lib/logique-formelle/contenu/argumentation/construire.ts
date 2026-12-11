@@ -671,7 +671,7 @@ export const construire: Chapitre = {
           b: "liste",
           num: true,
           items: [
-            "**Expliciter les prétentions émises** : dire ce qu'on prétend (un fait, une norme, un goût…), car on n'évalue pas une norme comme un fait (voir « À quoi la thèse prétend-elle ? »).",
+            "**Expliciter les prétentions émises** : dire ce qu'on prétend (un fait, une norme, un goût…), car on n'évalue pas une norme comme un fait (voir « De la question à la thèse »).",
             "**Présenter les positions concurrentes** et leurs problèmes, de préférence dans l'ordre d'un apprentissage (voir plus bas).",
             "**Montrer que la position défendue résout au moins une partie** de ces problèmes, et exposer ses arguments ostensifs.",
             "**Indiquer ses propres problèmes** et montrer qu'aucune rivale ne les résout : cela écarte le cas de deux positions équivalentes, que rien ne permettrait de départager.",
@@ -826,7 +826,7 @@ export const construire: Chapitre = {
             { titre: "Saut de la raison à la conclusion", t: "Il manque un pont. Remède : rétablir la prémisse implicite et l'examiner." },
             { titre: "Prémisse tue jamais examinée", t: "Elle est fausse, ou seulement discutable, et c'est là que l'argument s'effondrerait. Remède : la dire, l'étayer." },
             { titre: "Empilement de raisons faibles", t: "On compte les raisons au lieu de les peser. Remède : n'en garder que d'indépendantes et de solides." },
-            { titre: "Raisons qui répètent la thèse", t: "« Cet ouvrage est bon parce qu'il est excellent. » (voir « Les sophismes ») Remède : chercher une raison qui ne soit pas la thèse reformulée." },
+            { titre: "Raisons qui répètent la thèse", t: "« Cet ouvrage est bon parce qu'il est excellent. » (voir le chapitre « Les sophismes : les reconnaître, y répondre ») Remède : chercher une raison qui ne soit pas la thèse reformulée." },
             { titre: "Équivoque", t: "Un mot change de sens en cours de route (« liberté », « nature »). Remède : le définir et s'y tenir." },
             { titre: "Objection fatale ignorée", t: "On ne mentionne que les objections faibles. Remède : écrire, puis traiter, la meilleure objection." },
             { titre: "Dissertation sans position", t: "On présente deux côtés sans dire lequel on tient. Remède : dire la thèse dès l'introduction et la tenir." },
@@ -1062,7 +1062,7 @@ export const construire: Chapitre = {
     qcm("c48", 3, ["expose"], "Selon l'ordre d'apprentissage, par quelle position commence-t-on ?", [
       o("La plus naïve : ses problèmes sont résolus par les autres sans qu'elle résolve les leurs.", "L'exposé va du plus naïf au plus élaboré ; à chaque passage on dit ce qui est conservé, résolu, resté insuffisant.", true),
       o("La plus célèbre, quelle que soit sa solidité.", "La notoriété n'est pas un critère d'ordre ni de pertinence."),
-      o("La plus ancienne : l'ordre est toujours chronologique.", "Habermas lui-même examine Gibbard et Tugendhat avant Kant : l'ordre est celui d'un apprentissage, non du calendrier."),
+      o("La plus ancienne : l'ordre est toujours chronologique.", "Une position récente peut être la plus naïve et une position ancienne la plus élaborée : l'ordre est celui d'un apprentissage, non du calendrier."),
     ]),
     qcm("c49", 3, ["rivales"], "Quel critère de choix des rivales préconise Panis ?", [
       o("Les plus solides et celles qui menacent le plus la thèse défendue.", "Elles sont les seules à pouvoir remettre en cause la supériorité de la position : un adversaire qui comblerait un de tes défauts compte plus que dix adversaires faibles.", true),

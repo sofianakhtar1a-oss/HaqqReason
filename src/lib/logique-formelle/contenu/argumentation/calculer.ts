@@ -310,7 +310,7 @@ export const calculer: Chapitre = {
         {
           b: "rem",
           titre: "les niveaux de Pollock",
-          t: "Pour juger une thèse, Pollock classe les arguments par niveaux. Au niveau 0, aucun n'est considéré attaqué. Au niveau 1, ceux qui sont attaqués par d'autres de l'ensemble sont battus à titre provisoire. Au niveau 2, ceux qu'attaquent des arguments de niveau 1 sont rétablis, et ainsi de suite. Une thèse est justifiée quand un argument en sa faveur n'est pas attaqué au terme de ce classement : c'est l'idée récursive que reprendra l'extension fondée de Dung.",
+          t: "Pour juger une thèse, Pollock classe les arguments par niveaux, et une thèse est justifiée quand un argument en sa faveur survit à ce classement : c'est l'idée récursive que reprendra l'extension fondée de Dung (le calcul des niveaux est dans « Les extensions de Dung », section « Accepter un argument »).",
         },
         {
           b: "histoire",
@@ -329,8 +329,7 @@ export const calculer: Chapitre = {
           b: "ex",
           titre: "quand les undercuts manquent des attaques",
           t: [
-            "Soient A₁ = ⟨${r, r → s}$, $r ∧ s$⟩, A₂ = ⟨${¬r}$, $¬r ∨ ¬s$⟩ et A₃ = ⟨${¬r}$, $¬r$⟩. Dans la version de Pollock que présente Raddaoui, (H₁, h₁) coupe (H₂, h₂) quand h₁ nie la **conjonction du support entier** de H₂ : $¬(r ∧ (r → s))$, c'est-à-dire $¬r ∨ ¬s$. A₂ coupe donc A₁, mais pas A₃, dont la conclusion $¬r$ n'est pas équivalente à $¬r ∨ ¬s$.",
-            "Chez Amgoud et Cayrol, c'est l'inverse : A₃ coupe A₁ (sa conclusion nie la prémisse $r$), pas A₂ (la négation de sa conclusion est $r ∧ s$, qui n'est aucune des deux prémisses). Chaque définition rate donc une attaque que l'autre prend ; A₂ reste malgré tout une réfutation de A₁ chez Amgoud et Cayrol, puisque sa conclusion est équivalente à $¬(r ∧ s)$.",
+            "Les deux définitions de l'undercut (Pollock, Amgoud et Cayrol) ne coïncident pas : l'exemple de A₁, A₂ et A₃ est traité dans « L'argumentation déductive », section « l'undercut chez Pollock et chez Amgoud et Cayrol ».",
             "Voici une attaque qu'**aucune** des deux ne compte. Soit A = ⟨${p, q, r}$, $p ∧ q ∧ r$⟩ et B = ⟨${¬p ∨ ¬q}$, $¬p ∨ ¬q$⟩. B ruine la conjonction de deux prémisses, $p$ et $q$ : ce n'est pas la négation d'une seule prémisse (Amgoud et Cayrol), ni celle du support entier (Pollock). Besnard et Hunter la comptent, par un undercut portant sur une partie du support.",
           ],
         },
@@ -616,7 +615,7 @@ export const calculer: Chapitre = {
         {
           b: "histoire",
           titre: "les méthodes complètes de calcul des MUS",
-          t: "Énumérer tous les MUS d'une base est difficile : leur nombre peut être exponentiel, et tester qu'une formule appartient à l'un d'eux est Σ₂ᴾ-difficile (Eiter et Gottlob, 2002). Deux familles de méthodes **complètes** ont pourtant été mises au point. Une approche **exhaustive** (Liffiton et Sakallah, 2008) part des ensembles de clauses à retirer pour rétablir la cohérence, les CoMSS. Une approche **hybride** (Grégoire, Mazure et Piette, 2009) parcourt l'espace de recherche de façon stochastique pour estimer, heuristiquement, quelles clauses peuvent appartenir à un MUS, avant de le confirmer. Cédric Piette en a donné un état de l'art (2007).",
+          t: "Énumérer tous les MUS d'une base est difficile (la complexité est donnée dans « L'argumentation déductive », section sur les travaux de Raddaoui). Deux familles de méthodes **complètes** ont pourtant été mises au point. Une approche **exhaustive** (Liffiton et Sakallah, 2008) part des ensembles de clauses à retirer pour rétablir la cohérence, les CoMSS. Une approche **hybride** (Grégoire, Mazure et Piette, 2009) parcourt l'espace de recherche de façon stochastique pour estimer, heuristiquement, quelles clauses peuvent appartenir à un MUS, avant de le confirmer. Cédric Piette en a donné un état de l'art (2007).",
         },
         {
           b: "def",
@@ -801,16 +800,7 @@ export const calculer: Chapitre = {
       o("Elle ajoute à chaque ligne un degré de justification.", "Les degrés caractérisent déjà les arguments linéaires."),
       o("Elle choisit entre deux arguments contradictoires.", "Ce n'est pas son rôle : elle sert à décharger une hypothèse."),
     ]),
-    vf("k21", 3, ["pollock", "statut"], "Dans le classement par niveaux de Pollock, un argument attaqué seulement par un argument de niveau 1 est rétabli au niveau 2.", true, "Les arguments de niveau 1 sont battus à titre provisoire ; ceux qu'ils sont seuls à attaquer redeviennent non attaqués au niveau 2."),
-    {
-      id: "k22",
-      niveau: 3,
-      notions: ["amgoud-cayrol"],
-      type: "equivalence",
-      a: "¬(r ∧ (r → s))",
-      b: "¬r ∨ ¬s",
-      explication: "Les deux formules sont équivalentes : la conclusion de ⟨${¬r}$, $¬r ∨ ¬s$⟩ est donc la négation de la conjonction du support de ⟨${r, r → s}$, $r ∧ s$⟩, ce qui fait de lui un undercut au sens que Raddaoui prête à Pollock, mais pas au sens d'Amgoud et Cayrol.",
-    },
+    vf("k22", 3, ["amgoud-cayrol"], "Chez Amgoud et Cayrol, B = ⟨{¬p ∨ ¬q}, ¬p ∨ ¬q⟩ coupe A = ⟨{p, q, r}, p ∧ q ∧ r⟩.", false, "L'undercut d'Amgoud et Cayrol exige que la conclusion de l'attaquant nie **une** prémisse isolée ; $¬p ∨ ¬q$ nie la conjonction de deux prémisses."),
     qcm("k23", 4, ["amgoud-cayrol"], "Soit A = ⟨{p, q, r}, p ∧ q ∧ r⟩ et B = ⟨{¬p ∨ ¬q}, ¬p ∨ ¬q⟩. Quelle affirmation est vraie ?", [
       o("B attaque A sans être un undercut ni chez Pollock (support entier), ni chez Amgoud et Cayrol (une seule prémisse).", "B nie la conjonction de deux prémisses, ni d'une seule, ni de toutes : seul un undercut portant sur une partie du support (Besnard et Hunter) la compte.", true),
       o("B est un undercut chez Amgoud et Cayrol.", "Il faudrait que la négation de sa conclusion, $p ∧ q$, soit équivalente à une prémisse isolée."),
@@ -874,10 +864,10 @@ export const calculer: Chapitre = {
     qcm("k47", 4, ["limites-mus"], "Sur l'instance ezfact32-1, l'algorithme BA retourne 0 argument. Que cela signifie-t-il ?", [
       o("Aucun MUS de la base ne contient une clause de la négation de la conclusion choisie.", "Le nombre d'arguments est le nombre de MUS non dominés qui rencontrent cette négation : zéro MUS, zéro argument.", true),
       o("La base est cohérente.", "On ne peut rien en conclure : elle peut avoir des MUS qui ne touchent pas la négation."),
-      o("L'algorithme a échoué faute de temps.", "Il a terminé en moins d'une seconde."),
+      o("L'algorithme a échoué faute de temps.", "Un calcul sans argument peut très bien se terminer dans les temps."),
     ]),
     qcm("k48", 5, ["limites-mus"], "Qu'enseignent les expériences de Raddaoui sur le temps de calcul des arguments ?", [
-      o("Il dépend du nombre de MUS qui rencontrent la négation de la conclusion, non de la taille brute de la base.", "Huit mille clauses se traitent en quelques secondes quand peu de MUS sont concernés ; 267 arguments sur une instance de 5 083 clauses coûtent 70,5 s.", true),
+      o("Il dépend du nombre de MUS qui rencontrent la négation de la conclusion, non de la taille brute de la base.", "Une très grande base peut se traiter plus vite qu'une petite quand peu de MUS sont concernés ; 267 arguments sur une instance de 5 083 clauses coûtent 70,5 s.", true),
       o("Il croît toujours avec le nombre de clauses.", "Les résultats montrent le contraire : une grande base peut être traitée vite."),
       o("Il ne dépend pas de la conclusion choisie.", "Deux conclusions sur la même base donnent des nombres d'arguments différents (18 et 27 pour barrel2)."),
     ]),

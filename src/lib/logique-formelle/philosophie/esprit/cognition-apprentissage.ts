@@ -221,7 +221,7 @@ export const cognitionApprentissage: Chapitre = {
           b: "liste",
           items: [
             "**Les distorsions.** Frederic Bartlett (*Remembering*, 1932) fait raconter à plusieurs reprises une légende amérindienne (*La Guerre des fantômes*) : au fil des rappels, le récit se raccourcit, se rationalise et se conforme aux attentes culturelles du narrateur. Elizabeth Loftus et John Palmer (1974) montrent que le verbe choisi par l'interrogateur (« se sont heurtées » ou « fracassées ») modifie la vitesse estimée et le souvenir de verre brisé.",
-            "**La mémoire des experts.** Ce qui est rappelé n'est pas une donnée indexée mais une **configuration réactivée** par un indice (travaux de Didierjean, 2004). Le connexionnisme en donne un modèle : une mémoire adressable par le contenu, où un fragment ramène l'ensemble (voir « Cognitivisme, calcul et langage de la pensée »).",
+            "**La mémoire des experts.** Ce qui est rappelé n'est pas une donnée indexée mais une **configuration réactivée** par un indice (Didierjean, Ferrari et Marmèche, 2004, sur l'expertise aux échecs). Le connexionnisme en donne un modèle : une mémoire adressable par le contenu, où un fragment ramène l'ensemble (voir « Cognitivisme, calcul et langage de la pensée »).",
           ],
         },
         {
@@ -241,7 +241,7 @@ export const cognitionApprentissage: Chapitre = {
         {
           b: "liste",
           items: [
-            "« سَنُقْرِئُكَ فَلَا تَنسَىٰٓ إِلَّا مَا شَآءَ ٱللَّهُ » (Coran 87:6-7). Traduction : « Nous te ferons réciter, et tu n'oublieras pas, sauf ce que Dieu voudra. »",
+            "« سَنُقْرِئُكَ فَلَا تَنسَىٰٓ إِلَّا مَا شَآءَ ٱللَّهُ إِنَّهُۥ يَعْلَمُ ٱلْجَهْرَ وَمَا يَخْفَىٰ » (Coran 87:6-7). Traduction : « Nous te ferons réciter, et tu n'oublieras pas, sauf ce que Dieu voudra. Il connaît ce qui est dit à voix haute et ce qui reste caché. »",
           ],
         },
         {
@@ -710,8 +710,8 @@ export const cognitionApprentissage: Chapitre = {
         {
           b: "liste",
           items: [
-            "« ٱلَّذِينَ يَذْكُرُونَ ٱللَّهَ قِيَٰمًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِى خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ » (Coran 3:191). Traduction : « Ceux qui évoquent Dieu debout, assis et couchés sur leurs côtés, et qui méditent sur la création des cieux et de la terre. »",
-            "« أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ » (Coran 13:28). Traduction : « N'est-ce pas par l'évocation de Dieu que les cœurs s'apaisent ? »",
+            "« ٱلَّذِينَ يَذْكُرُونَ ٱللَّهَ قِيَٰمًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِى خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ رَبَّنَا مَا خَلَقْتَ هَٰذَا بَٰطِلًا سُبْحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ » (Coran 3:191). Traduction : « Ceux qui évoquent Dieu debout, assis et couchés sur leurs côtés, et qui méditent sur la création des cieux et de la terre : Notre Seigneur, Tu n'as pas créé cela en vain ; gloire à Toi ! Préserve-nous du châtiment du Feu. »",
+            "Pour le verset 13:28 sur l'apaisement des cœurs par l'évocation de Dieu, voir « Inconscient, soi, affects et identité personnelle », section « Affects, thymos et émotions ».",
           ],
         },
         { b: "h", t: "L'hypnose" },

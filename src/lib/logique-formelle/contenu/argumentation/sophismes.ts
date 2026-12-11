@@ -182,7 +182,7 @@ export const sophismes: Chapitre = {
         arist(
           "Division",
           "L'inverse : on sépare ce qui doit rester ensemble.",
-          "« Cinq, c'est deux et trois ; deux est pair, trois est impair ; donc cinq est pair et impair. »",
+          "« Ce cordonnier est un bon cordonnier ; donc il est bon, et il est cordonnier ; donc c'est un homme bon. » (Exemple moderne ; celui d'Aristote, cinq pair et impair, est dans le chapitre « L'Organon, la dialectique et les sophismes ».)",
           "Distinguer le sens collectif (le tout, ensemble) du sens distributif (chacun). Là aussi, rapprocher le sens moderne de division (du tout aux parties), qui est voisin sans être identique.",
         ),
         arist(
@@ -259,10 +259,10 @@ export const sophismes: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "L'accident d'Aristote (*para to sumbebèkos*)", t: "On transporte un prédicat d'une chose à une autre parce qu'elles sont **identiques par accident** : Coriscus est l'homme masqué qui s'approche ; tu connais Coriscus, tu ne connais pas l'homme masqué ; donc tu connais et ne connais pas la même personne. La faute porte sur l'**identité** et la substitution. Réponse : montrer que le prédicat n'appartient pas à la chose en tant que telle, donc refuser la substitution (voir « L'homme masqué » plus bas)." },
+            { titre: "L'accident d'Aristote (*para to sumbebèkos*)", t: "On transporte un prédicat d'une chose à une autre parce qu'elles sont **identiques par accident** (l'exemple de Coriscus et de l'homme masqué, voir la fiche « Accident » plus haut). La faute porte sur l'**identité** et la substitution. Réponse : montrer que le prédicat n'appartient pas à la chose en tant que telle, donc refuser la substitution (voir « L'homme masqué » plus bas)." },
             { titre: "Le *secundum quid* d'Aristote", t: "On passe de ce qui est vrai **à un égard** à ce qui est vrai **absolument**, ou l'inverse : « blanc par les dents, donc blanc ». La faute porte sur la **restriction** perdue (sous quel rapport, en quel temps, dans quel but). Réponse : rétablir la restriction." },
             { titre: "L'« accident » des manuels (*a dicto simpliciter ad dictum secundum quid*)", t: "On applique une règle générale à un cas particulier où des circonstances la rendent inapplicable : « on doit rendre ce qu'on a emprunté ; rends donc son arme à ton ami devenu furieux » (Platon, *République* I, 331c, en donne l'idée). C'est ce que Copi et bien d'autres nomment « accident ». Historiquement, il s'agit d'une moitié du *secundum quid*, non de l'accident d'Aristote." },
-            { titre: "L'« accident converse » (*a dicto secundum quid ad dictum simpliciter*)", t: "On généralise à partir d'un cas qui n'est vrai que sous conditions : « cette morphine a soulagé ce patient en phase terminale ; elle est donc bonne pour tout le monde ». C'est l'autre moitié du *secundum quid*, proche de la **généralisation hâtive** (voir cette fiche dans « Données, chiffres et causes »)." },
+            { titre: "L'« accident converse » (*a dicto secundum quid ad dictum simpliciter*)", t: "On généralise à partir d'un cas qui n'est vrai que sous conditions : « cette morphine a soulagé ce patient en phase terminale ; elle est donc bonne pour tout le monde ». C'est l'autre moitié du *secundum quid*, proche de la **généralisation hâtive** (voir cette fiche dans « Données, chiffres et causes : échantillons, probabilités, causalité », plus bas)." },
           ],
         },
         {
@@ -553,7 +553,7 @@ export const sophismes: Chapitre = {
           b: "piege",
           titre: "ignorer n'est pas résoudre, éliminer n'est pas établir",
           t: [
-            "Ignorer les problèmes d'une position concurrente n'est jamais un argument en faveur de la sienne : sinon l'état de nature (qui ne connaît pas la guerre entre nations, faute de nations) vaudrait mieux que l'état civil, et la physique newtonienne (qui ne rencontre pas la question de l'expansion de l'univers) mieux que la physique actuelle. Un silence sur un problème n'est pas une réponse.",
+            "Ignorer les problèmes d'une position concurrente n'est jamais un argument en faveur de la sienne : un silence sur un problème n'est pas une réponse (voir « Comparer les positions : objection, réplique, problème, critère de préférence » dans « Justifier une thèse : de la preuve à la démonstration dialectique »).",
             "Le symétrique est ce que Henri Broch (*Le paranormal*, 1985) appelle l'« effet schizo » : conclure à l'existence des fantômes, d'un Malin Génie ou du Yéti parce qu'on ne peut pas aujourd'hui prouver le contraire. On ne justifie pas une position par la seule invalidation de ses concurrentes : on ne connaît pas toutes les rivales, et la plupart des positions connues ont des objections. L'élimination n'établit la thèse que si les rivales épuisent les possibilités (voir « Faux dilemme » plus haut).",
           ],
         },
@@ -1152,11 +1152,6 @@ export const sophismes: Chapitre = {
     },
   ],
   exercices: ([
-    qcm("g1", 1, ["aristote-langue"], "« Tout ce qui est rare est cher ; un cheval bon marché est rare ; donc un cheval bon marché est cher. » Quel sophisme d'Aristote ?", [
-      o("L'homonymie : « rare » a deux sens.", "« Rare » signifie d'abord « peu abondant par rapport à la demande », ensuite « peu fréquent » : le moyen terme change de sens.", true),
-      o("L'accident.", "Aucune propriété n'est transférée d'une chose à une autre qui lui est liée par accident."),
-      o("La pétition de principe.", "La conclusion n'est pas supposée dans une prémisse."),
-    ]),
     qcm("g2", 1, ["pertinence"], "« Si vous refusez ce plan, votre contrat ne sera pas renouvelé. » Quel sophisme ?", [
       o("L'appel à la force (*ad baculum*).", "On fait accepter une thèse en menaçant, au lieu de donner des raisons.", true),
       o("L'appel à la pitié.", "On ne cherche pas à susciter la compassion."),
@@ -1259,7 +1254,6 @@ export const sophismes: Chapitre = {
       o("Ignorer tout ce qui est dit.", "On laisse sans réponse des points qui peuvent être décisifs."),
     ]),
     vf("g23", 3, ["repondre"], "Si un argument est fallacieux, on peut en conclure que sa conclusion est fausse.", false, "C'est l'appel au sophisme : la conclusion peut être soutenue par d'autres raisons. On peut dire que l'argument est mauvais et que la charge de la preuve reste à celui qui défend la thèse."),
-    nb("g24", 3, ["probabilites"], "Une maladie touche une personne sur mille. Le test la détecte dans 99 % des cas et donne un faux positif dans 1 % des cas. Quel pourcentage des personnes positives sont réellement malades (arrondi à l'unité) ?", 9, "Sur 100 000 personnes : 100 malades (99 positives) et 99 900 saines (999 positives). Parmi les 1 098 positives, 99 sont malades : 99/1098 ≈ 9 %. Le taux de base est si bas que la plupart des positifs sont des faux positifs."),
     qcm("g25", 3, ["langage"], "« Chaque joueur de cette équipe est un excellent joueur ; donc c'est une excellente équipe. » Quel est le défaut ?", [
       o("La composition : une propriété des parties est attribuée au tout, alors qu'une bonne équipe dépend aussi de la coordination.", "La propriété « excellent » n'est pas additive.", true),
       o("La division : le tout est jugé d'après une partie.", "Ici on va des parties au tout, non l'inverse."),
@@ -1344,7 +1338,6 @@ export const sophismes: Chapitre = {
       o("Ignorer l'avis par prudence.", "On perd une information précieuse."),
     ]),
 
-    vf("g41", 1, ["etalon"], "Pour dire qu'un argument est fallacieux, il faut le comparer à un étalon du bon raisonnement (forme valide, schéma et questions critiques, règle d'un dialogue), et il faut dire lequel.", true, "Aristote mesure au syllogisme, Mill à l'induction bien conduite, Walton aux règles du dialogue. Comme les étalons divergent, il n'existe pas de théorie unifiée : on précise toujours celui qu'on invoque."),
     qcm("g42", 1, ["accident-sq"], "« Cette ville est calme la nuit ; donc elle est calme. » Quel sophisme d'Aristote est le plus proche ?", [
       o("Le *secundum quid* : on passe d'une vérité à un égard (la nuit) à une vérité absolue.", "La restriction (« la nuit ») disparaît dans la conclusion, qui est énoncée sans réserve.", true),
       o("L'accident, au sens d'Aristote.", "Il n'y a aucun transfert de prédicat entre deux choses liées par accident (comme Coriscus et l'homme masqué)."),
@@ -1386,7 +1379,6 @@ export const sophismes: Chapitre = {
       o("L'appel à la pitié.", "Aucune compassion n'est sollicitée."),
       o("La pétition de principe.", "La conclusion n'est pas supposée par la prémisse ; on infère d'un indice faible."),
     ]),
-    nb("g51", 2, ["cascade"], "On enchaîne quatre inférences, chacune probable à 90 %, supposées indépendantes. Quelle est la probabilité de l'ensemble, en pourcentage arrondi à l'unité ?", 66, "0,9 × 0,9 × 0,9 × 0,9 = 0,6561, soit environ 66 %. Chaque pas « presque sûr » fait perdre un peu : une chaîne n'est pas aussi sûre que ses maillons."),
     qcm("g52", 2, ["decision"], "« À quoi bon améliorer le tri des déchets ? Cela ne supprimera pas la pollution. » Quelle fiche s'applique ?", [
       o("La solution parfaite (nirvana) : on refuse une mesure parce qu'elle ne résout pas tout, alors que la comparaison pertinente porte sur l'état actuel.", "Réduire la pollution de dix pour cent est un gain, même sans solution totale.", true),
       o("L'utopisme.", "L'utopisme justifie d'énormes changements par des gains douteux ; ici, on refuse un gain réel mais partiel."),
@@ -1490,7 +1482,6 @@ export const sophismes: Chapitre = {
       o("Répondre « sophisme ! » sans plus.", "Une étiquette ne montre pas où la chaîne casse."),
     ]),
     vf("g74", 4, ["prophetie"], "Une prophétie autoréalisatrice est une prédiction fausse.", false, "Elle se réalise précisément parce qu'on y croit et qu'on agit en conséquence ; la faute est de présenter l'événement comme une confirmation de l'annonce alors que c'est l'annonce qui l'a causé."),
-    vf("g75", 4, ["obscur"], "Une étymologie établit la nature de la chose que le mot désigne.", false, "Une étymologie renseigne sur l'histoire du mot, non sur la nature de la chose (« muscle » vient de « petite souris »). La déduire de l'étymologie est le sophisme étymologique."),
     qcm("g76", 4, ["obscur"], "Devant une fourmilière qui s'organise, quelqu'un demande « quelle fourmi donne les instructions ? ». Que dire ?", [
       o("On cherche dans une partie la propriété qui n'appartient qu'à l'ensemble : l'organisation est une propriété émergente du tout.", "C'est l'erreur de catégorie au sens large de la fiche « Parties et tout ».", true),
       o("La question est juste : toute organisation vient d'un chef.", "Les fourmilières s'organisent sans chef par interactions locales."),
@@ -1500,12 +1491,6 @@ export const sophismes: Chapitre = {
       o("Que laisse de côté cet indicateur ? On ne doit pas confondre la carte (l'indicateur) et le territoire (la prospérité).", "C'est la question face à la réification : un modèle résume ce qu'on a choisi de mesurer.", true),
       o("Qui a calculé le PIB ?", "La personne qui calcule n'est pas le point : c'est la distance entre l'indicateur et la chose."),
       o("Combien de pays ont augmenté leur PIB ?", "Ce comptage n'interroge pas le lien entre PIB et prospérité."),
-    ]),
-    vf("g78", 4, ["elimination"], "Ignorer les problèmes de la position concurrente est un argument en faveur de la sienne.", false, "Un silence sur un problème n'est pas une réponse : sinon l'état de nature, qui ne connaît pas la guerre entre nations, vaudrait mieux que l'état civil, et la physique newtonienne mieux que la physique actuelle."),
-    qcm("g79", 2, ["homonymie"], "« Hôte » désigne celui qui reçoit et celui qui est reçu. Quelle précaution prendre dans une discussion où le mot est central ?", [
-      o("Fixer d'abord le sens : deux interlocuteurs qui ne donnent pas le même sens au mot ne discutent pas utilement.", "C'est le second emploi de la distinction des homonymes : mêmes sens pour les deux interlocuteurs.", true),
-      o("Interdire ce mot.", "Le mot n'est pas fautif ; c'est son sens qu'il faut fixer."),
-      o("Tenir toute phrase contenant ce mot pour fausse.", "Une phrase ambiguë n'est pas fausse pour autant."),
     ]),
     qcm("g80", 5, ["accident-sq", "aristote-hors"], "Quelle association est correcte pour : (1) Coriscus et l'homme masqué ; (2) « blanc par les dents, donc blanc » ; (3) « rends l'arme à ton ami devenu furieux » ; (4) « cette morphine a aidé ce patient, donc elle aide tout le monde » ?", [
       o("(1) accident d'Aristote ; (2) *secundum quid* d'Aristote ; (3) « accident » des manuels (*a dicto simpliciter*) ; (4) accident converse (*a dicto secundum quid*).", "Chaque cas correspond à l'un des quatre noms distingués dans le cours.", true),
@@ -1517,5 +1502,13 @@ export const sophismes: Chapitre = {
       o("Oui : toute circularité est fautive, sans exception.", "Un cercle de justification fondationnelle n'a pas la même nature qu'une prémisse qui répète la conclusion."),
       o("Non : un cercle est toujours valide, donc toujours bon.", "La validité n'exclut pas la faute de dialogue : il faut distinguer cas par cas."),
     ]),
+    vf("g41", 1, ["etalon"], "Walton remplace l'étalon de la validité par celui du dialogue bien mené.", true, "Là où Aristote mesurait au syllogisme et Mill à l'induction bien conduite, Walton tient pour fallacieux un coup qui viole une règle d'un dialogue ; Hamblin (1970) avait jugé la conception standard insuffisante."),
+    qcm("g78", 4, ["elimination"], "On connaît trois explications A, B et C d'un phénomène. Un orateur réfute A, puis B, et conclut que C est établie. Que lui manque-t-il ?", [
+      o("Que A, B et C épuisent les possibilités, et que C soit en outre justifiée pour elle-même.", "Réfuter deux rivales ne prouve la troisième que si la liste est complète ; en situation de finitude, une quatrième explication reste possible, et C peut être pire que ce qu'on a écarté.", true),
+      o("Rien : réfuter deux rivales sur trois suffit.", "L'élimination n'établit pas : elle laisse C non examinée."),
+      o("Il faut aussi réfuter C.", "Si C était réfutée, on n'aurait plus aucune explication ; il s'agit d'établir C, non de la réfuter."),
+    ]),
+    vf("g79", 2, ["homonymie"], "Le mot « aucun » a toujours eu en français un sens négatif.", false, "En ancien français, et dans « d'aucuns », il garde le sens de « quelqu'un, quelques-uns ». Deux interlocuteurs peuvent croire s'accorder sur un mot qu'ils n'entendent pas de la même façon : d'où l'intérêt de fixer le sens avant de discuter."),
+    vf("g51", 2, ["cascade"], "L'effet « peau de chagrin » consiste à n'énoncer que le bout d'une chaîne d'appartenances (« M est raciste »), en laissant le public reconstituer à rebours le chemin qui y mène.", true, "C'est la manœuvre : la conclusion finale seule est entendue, et les maillons (propos, amitié, appartenance) ne sont ni exhibés ni justifiés. On y répond en redescendant la chaîne pas à pas."),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

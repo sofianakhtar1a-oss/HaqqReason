@@ -203,9 +203,9 @@ export const deductive: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Rebuttal", t: "⟨Ψ, $ψ$⟩ est un rebuttal de ⟨$Γ$, $φ$⟩ quand $ψ$ et $¬φ$ sont équivalentes : les conclusions se contredisent. La relation est symétrique." },
-            { titre: "Defeater", t: "⟨Ψ, $ψ$⟩ est un defeater quand $ψ$ entraîne la négation de la conjonction de certaines formules du support $Γ$ : ψ ⊢ ¬(γ₁ ∧ … ∧ γₙ) pour γ₁, …, γₙ ∈ Γ. Tout rebuttal est un defeater." },
-            { titre: "Undercut", t: "⟨Ψ, $ψ$⟩ est un undercut quand $ψ$ **est** la négation d'une conjonction de formules du support : $ψ$ = ¬(γ₁ ∧ … ∧ γₙ) pour certaines γ de $Γ$." },
+            { titre: "Rebuttal", t: "⟨Σ, $ψ$⟩ est un rebuttal de ⟨$Γ$, $φ$⟩ quand $ψ$ et $¬φ$ sont équivalentes : les conclusions se contredisent. La relation est symétrique." },
+            { titre: "Defeater", t: "⟨Σ, $ψ$⟩ est un defeater quand $ψ$ entraîne la négation de la conjonction de certaines formules du support $Γ$ : ψ ⊢ ¬(γ₁ ∧ … ∧ γₙ) pour γ₁, …, γₙ ∈ Γ. Tout rebuttal est un defeater." },
+            { titre: "Undercut", t: "⟨Σ, $ψ$⟩ est un undercut quand $ψ$ **est** la négation d'une conjonction de formules du support : $ψ$ = ¬(γ₁ ∧ … ∧ γₙ) pour certaines γ de $Γ$." },
             { titre: "Undercut canonique", t: "L'undercut dont la conjonction porte sur **tout** le support, dans un ordre fixé (énumération canonique de $Δ$) : ¬(γ₁ ∧ … ∧ γₙ) où $Γ$ = {γ₁, …, γₙ}. Il y en a un seul, à équivalence près, par support attaquant." },
           ],
         },
@@ -277,7 +277,7 @@ export const deductive: Chapitre = {
           b: "thm",
           nom: "base cohérente, aucune attaque",
           t: "Si $Δ$ est cohérente, aucun argument de $Δ$ n'a d'undercut : tous les arbres argumentatifs (voir plus bas) se réduisent à leur racine.",
-          preuve: "Supposons ⟨Ψ, ¬(γ₁ ∧ … ∧ γₙ)⟩ un undercut d'un argument de support $Γ$. Alors Ψ ∪ {γ₁, …, γₙ} ⊆ $Δ$ et Ψ ⊢ ¬(γ₁ ∧ … ∧ γₙ), donc Ψ ∪ {γ₁, …, γₙ} est incohérent, ce qui contredit la cohérence de $Δ$.",
+          preuve: "Supposons ⟨Σ, ¬(γ₁ ∧ … ∧ γₙ)⟩ un undercut d'un argument de support $Γ$. Alors Σ ∪ {γ₁, …, γₙ} ⊆ $Δ$ et Σ ⊢ ¬(γ₁ ∧ … ∧ γₙ), donc Σ ∪ {γ₁, …, γₙ} est incohérent, ce qui contredit la cohérence de $Δ$.",
         },
         {
           b: "rem",
@@ -664,7 +664,7 @@ export const deductive: Chapitre = {
         {
           b: "piege",
           titre: "les préférences ont leurs défauts",
-          t: "Ajouter des préférences à Dung peut produire des extensions qui ne sont plus sans conflit (Amgoud et Vesic, 2014) : si a attaque b et que b est préféré à a, l'attaque n'est pas une défaite, et l'ensemble {a, b} apparaît sans conflit alors que a attaque b. Modgil (2009) propose plutôt de raisonner **sur** les préférences, en les attaquant aussi.",
+          t: "Le défaut d'une défaite qui efface une attaque (l'ensemble {a, b} apparaît sans conflit alors que a attaque b) est traité dans « Au-delà de Dung : soutien, valeurs, poids ».",
         },
       ],
     },
@@ -812,7 +812,7 @@ export const deductive: Chapitre = {
       o("La racine est U : la base contient $p$ et $p → q$.", "L'existence d'attaquants compte même si la base est cohérente en partie."),
       o("L'arbre est infini.", "La condition anti-boucle le rend fini."),
     ]),
-    vf("v30", 4, ["undercut-bh"], "Si $Δ$ est cohérente, aucun argument de $Δ$ n'a d'undercut.", true, "Un undercut ⟨Ψ, ¬∧$Γ'$⟩ donnerait un ensemble Ψ ∪ $Γ' ⊆ Δ$ incohérent."),
+    vf("v30", 4, ["undercut-bh"], "Si $Δ$ est cohérente, aucun argument de $Δ$ n'a d'undercut.", true, "Un undercut ⟨Σ, ¬∧$Γ'$⟩ donnerait un ensemble Σ ∪ $Γ' ⊆ Δ$ incohérent."),
     qcm("v31", 4, ["aspic"], "Dans ASPIC+, qu'attaque une coupure (undercutting) ?", [
       o("L'application d'une règle défaisable, désignée par son nom.", "Sa conclusion est contraire à n(r) : on dit que la règle ne vaut pas ici.", true),
       o("La conclusion d'un sous-argument.", "C'est la réfutation."),

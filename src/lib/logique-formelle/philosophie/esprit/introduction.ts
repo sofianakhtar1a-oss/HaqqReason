@@ -421,6 +421,11 @@ export const introduction: Chapitre = {
           t: "Statut empirique inégal des théories : celles des images mentales comme représentations analogiques (Kosslyn) sont bien confirmées ; le « langage de la pensée » de Fodor (1975) reste, selon Engel, de la spéculation. La **modularité** et la spécificité des domaines de la cognition (Fodor, *La modularité de l'esprit*, 1983) ramènent même par l'empirique à la vieille psychologie des facultés (Aristote, Descartes, Reid, Gall). Voir « Cognitivisme, calcul et langage de la pensée ».",
         },
         {
+          b: "rem",
+          titre: "Le tournant mentaliste est-il aussi général qu'on le dit ?",
+          t: "On dit parfois que les concepts mentalistes ont remplacé ceux de la philosophie du langage, de l'éthique et de la théorie de la connaissance. Ce n'est pas sûr, et trois domaines résistent. En **sémantique cognitive**, on retrouve les problèmes du sens et de la référence. En **éthique**, l'expressivisme (les valeurs expriment nos sentiments : Gibbard, 1990) n'implique pas le rejet d'un réalisme des valeurs. En **épistémologie**, l'idée d'une épistémologie naturalisée, qui ferait de la connaissance un chapitre de la psychologie, est peut-être inviable (Goldman, 1986, en discute les ressources). La psychologisation de ces domaines est donc contestée ; voir les domaines « Théorie de la connaissance » et « Morale et métaéthique ».",
+        },
+        {
           b: "retenir",
           t: [
             "L'aprioriste fixe le sens des mots mentaux par des critères et refuse que les neurosciences le changent (Malcolm) ; Putnam répond que les critères évoluent.",

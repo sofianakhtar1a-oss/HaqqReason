@@ -252,7 +252,7 @@ export const extensions: Chapitre = {
         {
           b: "thm",
           nom: "les niveaux de Pollock calculent l'extension fondée",
-          t: "Dans un cadre fini, les arguments justifiés par la procédure par niveaux sont exactement ceux de l'extension fondée *G* ; les arguments battus sont ceux que $G$ attaque ; les arguments indécis sont les undec de l'étiquetage de base.",
+          t: "Dans un cadre fini, les arguments justifiés par la procédure par niveaux sont exactement ceux de l'extension fondée $G$ ; les arguments battus sont ceux que $G$ attaque ; les arguments indécis sont les undec de l'étiquetage de base.",
           preuve: "Pour un ensemble S, soit N(S) l'ensemble des arguments qu'aucun membre de S n'attaque. Le niveau n + 1 est N(niveau n), et un argument est défendu par S exactement quand aucun de ses attaquants n'est dans N(S) : la fonction caractéristique est F = N ∘ N. Le niveau 0 est l'ensemble de tous les arguments, qui vaut N(∅), donc le niveau 2k + 1 vaut F^(k+1)(∅) : ces niveaux croissent jusqu'à l'extension fondée G (plus petit point fixe, en un nombre fini d'étapes). Le niveau 2k vaut N(F^k(∅)) : il décroît jusqu'à N(G), l'ensemble des arguments que G n'attaque pas, qui contient G. Un argument est tenu à tous les niveaux à partir d'un certain rang s'il est dans G ; il n'est plus jamais tenu s'il est hors de G et hors de N(G), c'est-à-dire attaqué par G ; les autres alternent.",
         },
       ],
@@ -365,7 +365,6 @@ export const extensions: Chapitre = {
       o("Toute extension préférée est stable.", "Faux : l'extension préférée {c, d} du cadre a → b, a → c, b → b, c → a n'est pas stable."),
       o("Toute extension complète est préférée.", "Faux : ∅ est complète dans a ↔ b mais pas préférée."),
     ]),
-    nb("e22", 2, ["fondee"], "Combien d'arguments compte l'extension fondée de la chaîne a → b → c → d → e ?", 3, "F(∅) = {a}, puis {a, c}, puis {a, c, e} : point fixe de trois arguments."),
     qcm("e50", 2, ["justifie"], "Qu'est-ce qu'un argument justifié (avalisé, acceptable) ?", [
       o("Un argument sans défaiseur, ou dont chaque défaiseur est lui-même défait.", "La définition est récursive : on regarde le statut des attaquants, puis celui de leurs propres attaquants.", true),
       o("Un argument pour lequel on a trouvé au moins une raison.", "Avoir un argument ne suffit pas : encore faut-il qu'aucun contre-argument ne subsiste."),
@@ -377,7 +376,7 @@ export const extensions: Chapitre = {
       o("{a, c} : a est accepté et c est rétabli.", "Le rétablissement de c n'a lieu qu'au niveau 2, quand b n'est plus tenu."),
       o("{b} : c'est l'argument du milieu.", "b est attaqué par a, tenu au niveau 0."),
     ]),
-    nb("e53", 3, ["niveaux"], "Dans la chaîne a → b → c → d → e, combien d'arguments sont justifiés par la procédure de Pollock ?", 3, "Le niveau 1 garde {a}, le niveau 2 {a, c, e}… et la suite se stabilise : a, c, e sont justifiés, b et d sont battus."),
+    nb("e53", 3, ["niveaux"], "Dans la chaîne a → b → c → d → e, combien d'arguments sont justifiés par la procédure de Pollock ?", 3, "Le niveau 1 garde {a} ; le niveau 2 {a, c, d, e} (b est battu par a, mais c, d et e n'ont plus d'attaquant tenu au niveau 1) ; le niveau 3 {a, c} ; le niveau 4 {a, c, e}, qui ne bouge plus : a, c, e sont justifiés, b et d sont battus."),
     vf("e54", 3, ["niveaux"], "Dans le cadre a ↔ b, la procédure de Pollock alterne entre {a, b} et l'ensemble vide : ni a ni b n'est justifié.", true, "Chacun est attaqué par un argument tenu au niveau précédent : les niveaux alternent {a, b}, ∅, {a, b}… Les deux sont indécis."),
     qcm("e55", 4, ["niveaux", "fondee"], "Quel lien y a-t-il entre la procédure de Pollock et l'extension fondée, dans un cadre fini ?", [
       o("Les arguments justifiés par la procédure sont exactement ceux de l'extension fondée.", "Les niveaux impairs croissent vers l'extension fondée et les niveaux pairs décroissent vers ce que la fondée n'attaque pas.", true),

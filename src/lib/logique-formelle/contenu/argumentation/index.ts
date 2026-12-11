@@ -1,6 +1,7 @@
 import type { Chapitre } from "../types";
 import { auDelaDeDung } from "./au-dela-de-dung";
 import { calculer } from "./calculer";
+import { conflits } from "./conflits";
 import { construire } from "./construire";
 import { debattre } from "./debattre";
 import { deductive } from "./deductive";
@@ -31,5 +32,6 @@ export const CHAPITRES: Chapitre[] = [
   auDelaDeDung,
   deductive,
   calculer,
+  conflits,
   dialogue,
 ];

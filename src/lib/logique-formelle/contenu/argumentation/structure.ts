@@ -650,7 +650,7 @@ export const structure: Chapitre = {
             { titre: "Chapitre « Les extensions »", t: "Plusieurs façons de dire quels arguments l'emportent : complète, fondée, préférée, stable, semi-stable ; accepter par crédulité ou par scepticisme." },
             { titre: "Chapitre « L'argumentation déductive »", t: "On rouvre la boîte : les arguments sont des supports minimaux et cohérents tirés d'une base de connaissances incohérente (Besnard et Hunter), puis des arguments structurés avec règles défaisables (ASPIC+)." },
             { titre: "Chapitre « Dialogue et dialectique »", t: "Argumenter comme jeu réglé : types de dialogues, dialectique aristotélicienne, logique dialogique de Lorenzen, sophismes comme violation des règles." },
-            { titre: "Chapitres pratiques", t: "« Construire un argument » (plan, thèse, enthymème), « Évaluer un argument » (acceptabilité, pertinence, suffisance), « Réfuter et répondre aux objections » et « Les sophismes : les reconnaître, y répondre » appliquent ces notions à l'art d'argumenter." },
+            { titre: "Chapitres pratiques", t: "« Construire un argument » (plan, thèse, enthymème), « Les schémas d'argumentation, un par un », « Évaluer un argument » (acceptabilité, pertinence, suffisance), « Les sophismes : les reconnaître, y répondre », « Réfuter et répondre aux objections », « Justifier une thèse : de la preuve à la démonstration dialectique », « Débattre : l'art de la controverse » et « Persuader : rhétorique et nouvelle rhétorique » appliquent ces notions à l'art d'argumenter." },
           ],
         },
         {
@@ -714,7 +714,6 @@ export const structure: Chapitre = {
       conclusion: "p",
       explication: "« $p$, donc $p$ » est valide (un argument circulaire l'est) ; ce qui lui manque, c'est l'acceptabilité des prémisses indépendamment de la conclusion.",
     },
-    vf("s11", 2, ["qualite"], "Un argument inductif peut être un bon argument bien qu'il ne soit pas déductivement valide.", true, "La qualité d'un argument se mesure à l'acceptabilité, à la pertinence et à la suffisance, pas seulement à la validité. Une induction bien fondée soutient sa conclusion sans la garantir."),
     qcm("s12", 2, ["definitions"], "Qu'est-ce qui distingue une définition « structurale » d'une définition « pragmatique » de l'argumentation ?", [
       o("La première la voit comme un agencement d'énoncés (un produit), la seconde comme une activité de communication ayant un but.", "C'est le critère de Micheli : forme textuelle d'un côté, activité et but de l'autre.", true),
       o("La première concerne la logique formelle, la seconde les mathématiques.", "Les deux critères portent sur la notion d'argumentation, pas sur des disciplines scolaires."),

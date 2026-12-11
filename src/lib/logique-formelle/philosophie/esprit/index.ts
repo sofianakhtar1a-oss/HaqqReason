@@ -9,7 +9,8 @@ import { inconscientSoiPersonne } from "./inconscient-soi-personne";
 import { intentionnaliteCroyance } from "./intentionnalite-croyance";
 import { introduction } from "./introduction";
 import { leibniz } from "./leibniz";
+import { neurosciencesCognitives } from "./neurosciences-cognitives";
 import { theoriesEsprit } from "./theories-esprit";
 
 /** Les chapitres rédigés du domaine « Philosophie de l'esprit », dans l'ordre de la carte. */
-export const CHAPITRES: Chapitre[] = [introduction, ameDualisme, theoriesEsprit, intentionnaliteCroyance, consciencePhenomenologie, inconscientSoiPersonne, leibniz, cognitivismeCalcul, histoireSciencesCognitives, cognitionApprentissage, ameVolonteIslam];
+export const CHAPITRES: Chapitre[] = [introduction, ameDualisme, theoriesEsprit, intentionnaliteCroyance, consciencePhenomenologie, inconscientSoiPersonne, leibniz, cognitivismeCalcul, neurosciencesCognitives, histoireSciencesCognitives, cognitionApprentissage, ameVolonteIslam];

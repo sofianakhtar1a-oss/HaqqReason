@@ -37,10 +37,6 @@ export const dialogue: Chapitre = {
     { id: "trois-procedures", nom: "Science, dialectique, rhétorique : cadre, contradiction, personnes et fonctions (Wolff)" },
     { id: "democratique", nom: "Régime démocratique de vérité : qui parle n'est pas qui juge" },
     { id: "arbre-dialogue", nom: "Arbre de dialogue et marquage U/D (Amgoud et Cayrol)" },
-    { id: "panis-probleme", nom: "Position, concurrence, objection, problème, réplique, résolution (Panis)" },
-    { id: "panis-demonstration", nom: "La démonstration dialectique : statut, rapport à la déduction" },
-    { id: "apagogique", nom: "Preuve indirecte, preuve apagogique et démonstration dialectique" },
-    { id: "indecidable", nom: "Équivalence et indécidabilité de deux positions (Panis, Quine)" },
   ],
   sections: [
     {
@@ -193,7 +189,7 @@ export const dialogue: Chapitre = {
         {
           b: "piege",
           titre: "traquer un « sophisme » n'est pas gagner",
-          t: "Accuser trop vite l'adversaire de sophisme est lui-même un mauvais coup : on le nomme l'*appel au sophisme*. Un argument d'autorité ou une pente glissante peuvent être légitimes, si les questions critiques ont des réponses. Un argument n'est un sophisme que si l'on peut dire quelle règle il viole, dans quel dialogue.",
+          t: "Accuser trop vite l'adversaire de sophisme est lui-même un mauvais coup (l'*appel au sophisme*, voir « Les sophismes : les reconnaître, y répondre »). Un argument n'est un sophisme que si l'on peut dire quelle règle il viole, dans quel dialogue.",
         },
       ],
     },
@@ -720,230 +716,7 @@ export const dialogue: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Sylvain Panis (*La démonstration dialectique*, thèse de 2007) part d'un constat : en situation de **finitude cognitive**, aucune justification absolue n'est disponible (le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique » en expose les raisons et les preuves directe, indirecte et réflexive). Il en tire une procédure de justification qui **compare** des positions rivales au lieu de déduire une position de principes. Sa méthode : chercher d'abord un critère qui tienne compte de toutes les prétentions et s'applique à tous les domaines ; ce point de vue abstrait aide ensuite aux cas particuliers, comme la physique.",
-        },
-        {
-          b: "rem",
-          titre: "une autre dialectique : Panis",
-          t: "Sylvain Panis (thèse, 2007) propose une « démonstration dialectique » qui compare des **positions** rivales plutôt qu'elle ne déduit : B est préférable à A selon un critère de préférence (voir « Justifier une thèse : de la preuve à la démonstration dialectique » pour son énoncé et ses propriétés), qui laisse aussi des positions incomparables ou « indécidables ». On peut y voir un cousin de la défense de Dung : une position doit répondre aux problèmes que ses rivales soulèvent.",
-        },
-        {
-          b: "h",
-          t: "Les mots : position, concurrence, objection, problème",
-        },
-        {
-          b: "def",
-          titre: "position",
-          t: "Une **position** est définie par un **sujet** (de quoi elle parle) et un **point de vue** déterminés. Ce n'est ni un auteur, ni une œuvre, ni un courant : un même auteur peut tenir plusieurs positions, et un courant en rassemble. Le critère de préférence qui s'applique aux positions n'est pas un algorithme neutre : il est **normatif**, il dit ce qu'on doit tenir pour meilleur.",
-        },
-        {
-          b: "def",
-          titre: "positions concurrentes",
-          t: "Deux positions peuvent rencontrer des problèmes en partie incommensurables (leurs sujets ou leurs points de vue diffèrent en partie) et rester **concurrentes** : il suffit qu'elles aient au moins un problème en commun, ou que l'une résolve un problème que rencontre l'autre. Cette définition emploie la terminologie de Popper.",
-        },
-        {
-          b: "def",
-          titre: "problème, objection, réplique",
-          t: [
-            "Une **objection** est un énoncé qu'une position se voit opposer. Une **réplique** est ce par quoi la position y répond sans changer. Un **problème** surgit quand une position **n'a pas de réplique** à une objection : une de ses prétentions n'est pas satisfaite. Les objections qu'elle écarte ne sont pas des problèmes.",
-            "Un problème est toujours reconnu **par la position qui le rencontre** : dire qu'une objection de B contre A est un problème pour A seulement du point de vue de B n'a pas de sens, car c'est A qui reconnaît ou non qu'elle est sans réplique. À l'inverse, il suffit qu'une position reconnaisse un critère et qu'elle ne le satisfasse pas pour que ce soit un problème : aucune pondération n'est requise, quelle que soit l'importance relative du critère. Le **problème au sens large** est la non-satisfaction d'une prétention quelconque : cohérence interne, adéquation aux faits, justification, reconnaissance par autrui.",
-          ],
-        },
-        {
-          b: "def",
-          titre: "répliquer et résoudre",
-          t: "**Répliquer** laisse la position inchangée ; **résoudre** suppose qu'une position B réplique à une objection à laquelle une autre position A ne sait pas répondre. Le problème résolu est donc toujours celui d'**une autre position**, et la résolution passe par un changement de position.",
-        },
-        {
-          b: "ex",
-          titre: "Einstein, Miller et la relativité générale",
-          t: "Dans les années 1920, Dayton Miller croit déceler, par une expérience de type Michelson-Morley refaite au mont Wilson, un « vent d'éther » qui contredirait la relativité. Einstein répond en contestant les conditions de mesure (des variations de température) : c'est une **réplique**, sa théorie reste la même. À l'objection que la relativité restreinte ne vaut que pour des mouvements uniformes, il oppose en revanche la relativité générale : il a **résolu** un problème de la relativité restreinte, en changeant de théorie.",
-        },
-        {
-          b: "piege",
-          titre: "ignorer un problème n'est pas le résoudre",
-          t: [
-            "Panis distingue trois sortes de répliques à une objection : elle ne s'applique pas à la position (réplique hors sujet) ; elle a déjà été traitée ; elle est mal fondée. Seule la première laisse le problème **ignoré** ; les deux autres répondent vraiment à l'objection, donc **résolvent** le problème qu'elle posait à une position qui n'avait pas cette réponse. Un problème peut donc être « ignoré et non résolu », mais jamais « ignoré et résolu ».",
-            "Raison : sinon la position qui traite le moins de sujets serait la meilleure, puisqu'elle ne rencontrerait presque aucun problème ; la physique de Newton résoudrait les problèmes quantiques, l'état de nature le problème de la guerre entre nations, positions qui les ignorent, ce qui est absurde.",
-          ],
-        },
-        {
-          b: "def",
-          titre: "rencontrer, ignorer, résoudre",
-          t: [
-            "Pour une position X et un problème p : X **ne rencontre pas** p si et seulement si X **ignore** p ou X **résout** p. Donc X **rencontre** p si et seulement si X ne l'ignore pas et ne le résout pas.",
-            "Point de vigilance : ne pas avoir les moyens de résoudre le problème d'une **autre** position, c'est seulement l'ignorer (ce n'est pas un problème pour soi) ; ne pas résoudre **son propre** problème, c'est le rencontrer. Sans cette distinction, une position meilleure ne pourrait pas rencontrer plus de problèmes qu'une rivale qui en ignore beaucoup. Panis envisage deux remèdes (distinguer les problèmes rencontrés directement de ceux que crée la confrontation ; distinguer ignorer et résoudre) et retient le second.",
-          ],
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Les deux répliquent", t: "Chacune répond aux objections de l'autre : les deux positions sont identiques, donc non concurrentes." },
-            { titre: "Seule B réplique", t: "B pose un problème à A (A n'a pas de réplique à ce que B lui oppose, sans que l'inverse soit vrai)." },
-            { titre: "Seule A réplique", t: "A pose un problème à B." },
-            { titre: "Aucune ne réplique", t: "Chacune pose un problème à l'autre." },
-          ],
-        },
-        {
-          b: "p",
-          t: "**Argument** (pourquoi deux positions concurrentes ne sont jamais toutes deux irréprochables) :",
-        },
-        {
-          b: "liste",
-          num: true,
-          items: [
-            "Si B est concurrente de A, B affirme ou nie des propositions que A nie ou n'évoque pas.",
-            "Ces affirmations et négations sont autant d'objections contre A ; et réciproquement.",
-            "Une objection sans réplique est un problème.",
-            "**Donc** : Deux positions concurrentes qui se distinguent ne peuvent pas être toutes deux sans problème : au moins l'une en rencontre un.",
-          ],
-        },
-        {
-          b: "p",
-          t: "Le **critère de préférence** de Panis (B est meilleure que A quand B résout au moins un problème de A et que A n'en résout aucun de B), la généalogie de ses quatre formules, ses propriétés (asymétrie, absence de transitivité, cycles) et son autoapplication sont exposés dans le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique », section « Comparer les positions : objection, réplique, problème, critère de préférence ».",
-        },
-        {
-          b: "h",
-          t: "Le statut de la position meilleure",
-        },
-        {
-          b: "def",
-          titre: "la position meilleure, terme d'un apprentissage",
-          t: [
-            "Si A ne résout aucun problème de B, B contient tous les apports de A : A est en quelque sorte contenue dans B. Une position meilleure a donc intégré et appris des autres ; elle est le **terme, toujours provisoire, d'un processus d'apprentissage**. Les sujets qui apprennent sont le « sujet idéal » qui affirme la position et son auditoire rationnel.",
-            "« Meilleure » a trois propriétés : elle est **relative** aux positions concurrentes connues, donc **provisoire** ; elle est **compatible avec des problèmes restants**, et même avec une réfutation ultérieure (la physique quantique reste en difficulté avec la gravité) ; elle est le terme d'un apprentissage qui inclut toutes les concurrentes.",
-          ],
-        },
-        {
-          b: "rem",
-          titre: "le critère n'est pas laxiste",
-          t: "On pourrait croire qu'un critère comparatif assouplit les normes de rationalité. C'est l'inverse : B doit résoudre un problème de A sans qu'aucun des siens soit résolu par A ; elle reprend donc tout ce que A expliquait (Eisenstaedt le montre pour la physique). Remplacer une position est exigeant : le critère explique pourquoi il est si difficile de produire de meilleures positions. Il reste **évaluatif et non génératif** : il hiérarchise des positions déjà existantes (contexte de justification), il n'en produit pas (contexte de découverte).",
-        },
-        {
-          b: "def",
-          titre: "équivalence et indécidabilité de deux positions",
-          t: [
-            "Si A et B se résolvent mutuellement une partie des problèmes de l'autre, elles sont **équivalentes** pour le critère. Les deux sont alors **indécidables** : aucun critère ne les départage, au sens de l'*anepikritos* des sceptiques pyrrhoniens. C'est sans conséquence si une troisième position C les dépasse toutes deux ; c'est une difficulté réelle si l'apprentissage s'achève sur des positions équivalentes. Exemple de Panis : les antinomies de la métaphysique dogmatique, chez Kant (*Critique de la raison pure*, dialectique transcendantale).",
-            "Un objecteur dira que les équivalences seraient fréquentes (on pourrait inventer des théories qui ne satisfont à rien d'autre que rendre compte de la gravité, comme la physique de Démocrite). Panis répond qu'une objection n'est un problème que si elle est **justifiée**, et qu'un problème n'est résolu que si la résolution repose sur des **prémisses justifiées** : Démocrite explique la gravité par des prémisses erronées, il ne résout rien. Si une théorie ne satisfaisait à aucune de ses prétentions et résolvait pourtant le problème de la gravité à partir de prémisses justifiées, l'équivalence ne serait pas abusive, et elle mériterait examen.",
-            "Quand deux positions se valent, l'argument rationnel s'arrête : on ne choisit plus que par des critères subjectifs (intuition, promesses de solutions futures, facilité d'emploi). Quine (*La poursuite de la vérité*, 1990) oppose l'attitude **sectaire**, qui retient une seule des positions équivalentes, à l'attitude **œcuménique**, qui les garde ensemble sous diverses formes. Panis juge que le cas reste exceptionnel.",
-          ],
-        },
-        {
-          b: "piege",
-          titre: "deux « indécidables »",
-          t: "L'« indécidable » de Panis est celui des pyrrhoniens (*anepikritos*) : deux positions qu'aucun critère ne permet de départager. Ne le confonds pas avec l'indécidable du logicien : un système est **décidable** quand un procédé effectif détermine si une formule en est un théorème, et un énoncé est indépendant d'une théorie quand elle ne le prouve ni ne le réfute (voir « Décidabilité et calculabilité » et « Les théorèmes d'incomplétude » de la métathéorie). Popper emploie « décidable » à peu près au sens pyrrhonien : un énoncé empirique est décidable quand on peut lui attribuer, avec une certaine assurance, une valeur de vérité ; des lois non vérifiables peuvent être réfutables.",
-        },
-        {
-          b: "h",
-          t: "La démonstration dialectique",
-        },
-        {
-          b: "def",
-          titre: "démonstration dialectique, démonstration comparative",
-          t: [
-            "Justifier une proposition, c'est montrer qu'elle satisfait ses prétentions à la validité, dont l'une est d'être **rationnellement acceptable**, c'est-à-dire meilleure que ses concurrentes ; le critère de préférence décide précisément de cela. Donc comparer les positions rivales, dans l'ordre d'un processus d'apprentissage, est une **procédure de preuve**, de même rang que la déduction ou la preuve réflexive.",
-            "Panis lui donne deux noms : **démonstration comparative**, parce qu'on justifie la position à partir de ses concurrentes ; **démonstration dialectique**, par parenté avec Platon, Aristote et Hegel. Le **discours dialectique** (comparer des positions dans l'ordre d'un apprentissage) est un genre plus large que la démonstration : il peut naître d'autres contextes, mais il remplit toujours, au moins en puissance, la fonction probatoire (le *Gorgias* est didactique, mais aussi probatoire).",
-          ],
-        },
-        {
-          b: "rem",
-          titre: "un statut précaire, sans absolutisme ni relativisme",
-          t: "La démonstration dialectique n'établit que des positions **meilleures**, et provisoirement : une meilleure position comble des insuffisances de ses rivales mais peut en garder ; une position nouvelle ou une information nouvelle peut renverser l'ordre. Elle ne conclut pas « X est vrai » ou « X est nécessaire », mais « X est meilleure que les rivales connues ». Elle respecte ainsi la finitude de nos connaissances, sans absolutisme (des vérités éternelles) ni relativisme.",
-        },
-        {
-          b: "rem",
-          titre: "elle intègre les autres procédures",
-          t: "Son propre critère (la meilleure position intègre l'apport des autres) l'oblige à employer les autres procédures : la forme hypothético-déductive sert à présenter chaque position concurrente ; la preuve réflexive, sans rien fonder absolument, établit des points aujourd'hui incontestables (le contenu d'une position, une objection, une réplique) et donc les problèmes que le critère compare.",
-        },
-        {
-          b: "rem",
-          titre: "de « bonnes raisons »",
-          t: "Une position prétend à l'acceptabilité par tout être rationnel connu. Elle y satisfait pleinement si (a) elle remplit le critère de préférence, et (b) tout être rationnel actuellement connu l'admet. La procédure dialogique est la plus adaptée pour (b) : le but du dialogue, en situation de finitude, est de déterminer quelle position satisfait le critère. Un exposé qui prétend à la validité doit donc montrer que sa position satisfait le critère **et** se soumettre à la discussion avec les êtres rationnels connus. La démonstration dialectique précise ainsi ce que sont de « bonnes raisons » dans une discussion rationnelle : sous finitude, valide veut dire acceptable aujourd'hui, et validité et accord rationnel s'impliquent l'un l'autre, ce que cherchait la pragmatique formelle.",
-        },
-        {
-          b: "rem",
-          titre: "discuter pour éprouver la rationalité",
-          t: "Objection : des êtres rationnels sont un idéal, car les préjugés et les intérêts pèsent (un milieu industriel sourd aux arguments écologiques, des écologistes sourds à d'autres). Réponse : la **procédure dialogique** permet d'apprécier la rationalité, car un individu qui avance des thèses sans justification, ou qui rejette sans justification les principes logiques élémentaires et les observations, est non rationnel (déficient, de mauvaise foi ou sous pression). Deux ressources aident la discussion à se prendre elle-même pour objet : la capacité du langage ordinaire à parler de lui-même (que les langues artificielles n'ont pas dans l'état actuel), et la réflexion des participants, stimulée par le dialogue et appuyée sur les règles logiques qui définissent la rationalité des arguments. Le critère : la rigueur logique des arguments distingue la discussion rationnelle de la discussion déviante ou idéologique.",
-        },
-        {
-          b: "rem",
-          titre: "portée et usages",
-          t: "Comme la notion de problème est prise au sens le plus large (falsifications, inconsistances, contradictions externes, lacunes, imprécisions), la démonstration dialectique s'applique à tout énoncé qui prétend à la validité : son champ est illimité, dans l'état actuel des connaissances. En termes kantiens, elle relève de la logique générale (celle de l'usage de l'entendement) plutôt que d'un organon propre à une science. Elle a aussi un usage **didactique** : un cours qui suit le plan dialectique (comme le dialogue du *Ménon*, ou la classe de *Preuves et réfutations* de Lakatos) rend la thèse accessible à un public profane ou hostile.",
-        },
-        {
-          b: "h",
-          t: "La démonstration dialectique face à la déduction",
-        },
-        {
-          b: "def",
-          titre: "démonstration n'est pas déduction",
-          t: "Chez Aristote (*Topiques* I, 1), le raisonnement est **démonstratif** si ses prémisses sont vraies et premières (ou dérivées de telles prémisses), **dialectique** si elles sont des opinions admises, **éristique** si elles ne le sont qu'en apparence. Le raisonnement déductif est donc par lui-même indifférent à la valeur des prémisses (axiomes, hypothèses, prémisses probables) : **démonstration ≠ déduction**. Le manṭiq arabe a des noms voisins : burhān (démonstratif), jadal (dialectique), khaṭāba (rhétorique), safsaṭa (sophistique) ; voir « Les cinq arts ».",
-        },
-        {
-          b: "def",
-          titre: "preuve indirecte, preuve apagogique",
-          t: "Une **preuve indirecte** établit une proposition en réfutant la proposition contraire : on suppose le contraire et l'on en tire une contradiction (voir « Réfuter et répondre aux objections », et la réduction à l'absurde en syllogistique), par opposition à la preuve **directe** ou **ostensive**. La preuve **apagogique** (Lalande) prouve une thèse en excluant toutes les autres thèses alternatives. Panis se demande si la démonstration dialectique n'en est pas un simple cas, puisque, elle aussi, elle justifie une position par les insuffisances des positions concurrentes.",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Quelles rivales ?", t: "La preuve indirecte n'élimine que la proposition contraire. La démonstration dialectique parcourt **toutes les rivales connues**, même celles qui ne contredisent pas la position défendue. Panis ne justifie pas sa thèse (la démonstration dialectique est une procédure de preuve légitime) en réfutant seulement « elle ne justifie rien » : il passe en revue les autres procédures (déduction, preuve réflexive, dialogue…)." },
-            { titre: "Toutes ou seulement les connues ?", t: "L'apagogie exclut **toutes** les thèses possibles ; la démonstration dialectique, en situation de finitude, n'exclut que les thèses **actuellement connues**. Elle est plus modeste." },
-            { titre: "Faut-il exposer sa thèse ?", t: "Dans l'apagogie, l'alternative « ou bien A ou bien B » dispense d'exposer la position défendue : si l'une est fausse, l'autre est vraie. En finitude, la position défendue peut elle aussi être fausse ou insuffisante (elle peut même rencontrer plus de problèmes que ses rivales). Il ne suffit donc pas que les autres échouent : il faut montrer qu'elle satisfait le critère, donc exposer des arguments **ostensifs** (directs), ses apports et ses insuffisances." },
-            { titre: "Comment élimine-t-on ?", t: "Dans la preuve indirecte, une rivale tombe par **déduction** (elle engendre une contradiction). Dans la preuve dialectique, elle tombe par **comparaison défavorable** (elle n'est pas meilleure que la position défendue, qui peut elle-même rencontrer des absurdités). Primat : la comparaison est première en dialectique, la déduction en logique déductive (où l'on justifie alors les comparaisons par des déductions)." },
-          ],
-        },
-        {
-          b: "rem",
-          titre: "une espèce particulière de preuve par élimination",
-          t: "La conclusion provisoire de Panis : par sa structure, la démonstration dialectique appartient à la famille des preuves par élimination des rivales, mais elle n'est **pas une preuve déductive**. La déduction opère par inclusion et exclusion de prédicats ou de propositions ; la démonstration dialectique opère par comparaison.",
-        },
-        {
-          b: "p",
-          t: "**Argument** (la dialectique n'est pas une déduction cachée) :",
-        },
-        {
-          b: "liste",
-          num: true,
-          items: [
-            "L'application de la dialectique semble reposer sur un syllogisme : le critère de préférence ; A', B', C' rencontrent tels problèmes ; or C' satisfait le critère ; donc C' est meilleure.",
-            "Mais ces deux prémisses ne sont pas des postulats : le critère a été justifié dialectiquement, dans la thèse même ; les problèmes des rivales sont établis par d'autres démonstrations dialectiques.",
-            "**Donc** : La déduction qui conclut est subordonnée à une série de démonstrations dialectiques, non l'inverse : le *modus ponens* n'est qu'une présentation.",
-          ],
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "La dialectique subordonnée à la déduction", t: "Écartée, par l'argument précédent." },
-            { titre: "La déduction subordonnée à la dialectique", t: "Retenue en partie : la dialectique a la dernière instance." },
-            { titre: "Complémentarité", t: "Retenue : la déduction organise l'exposé de chaque position ; la dialectique hiérarchise les positions." },
-            { titre: "Substitution ou rivalité", t: "Écartée : la dialectique ne propose pas d'abandonner la déduction ; elle y ajoute des règles, sans en enfreindre aucune." },
-          ],
-        },
-        {
-          b: "rem",
-          titre: "ce que chacune apporte à l'autre",
-          t: "La position meilleure doit inclure les apports de ses rivales. Appliqué à la déduction, rivale de la dialectique, le critère oblige donc la dialectique à reprendre l'**exposition déductive** (une organisation systématique et transparente des propositions d'une position) pour présenter avec rigueur la position défendue et ses concurrentes. La relation est une **complémentarité subordonnée** : la logique déductive complète la dialectique (règles d'exposition, cohérence interne) ; son rôle probatoire y est nécessaire mais non décisif, car elle ne détermine pas seule l'acceptabilité d'une position. Elle renforce chaque position (rigueur, cohérence) plutôt qu'elle ne départage les positions.",
-        },
-        {
-          b: "rem",
-          titre: "inverser la hiérarchie d'Aristote",
-          t: "Depuis Aristote, la déduction passe pour l'outil de preuve par excellence ; il réserve la démonstration (*apodeixis*) à la science, par syllogisme à prémisses vraies et premières, et relègue la dialectique, qui part de prémisses probables, au rang de procédé extra-scientifique (*Premiers Analytiques* II, 16 ; *Seconds Analytiques* I, 2 et 33 ; *Réfutations sophistiques* 11). Panis renverse l'ordre : seule la dialectique détermine l'acceptabilité rationnelle ; la déduction n'en garantit qu'un aspect, la non-contradiction interne. L'assimilation de la démonstration à la déduction devient caduque, comme la séparation entre preuve et dialectique.",
-        },
-        {
-          b: "rem",
-          titre: "bilan, limites, programme",
-          t: [
-            "**Bilan.** Sur l'organisation formelle, les deux démarches se complètent : la déduction organise les propositions, la dialectique hiérarchise les positions. Sur la justification, elles se complètent aussi : la déduction établit la cohérence interne, la dialectique décide, avec d'autres éléments, quelle position est acceptable.",
-            "**Insuffisances de la déduction.** Sous finitude, elle ne distingue pas entre des positions également cohérentes (plusieurs positions contradictoires peuvent l'être), et elle ne justifie pas ses propres principes, simples hypothèses de son point de vue. Elle est nécessaire, mais insuffisante.",
-            "**Limite de la démonstration dialectique.** Elle établit qu'une position est meilleure, mais ne garantit pas que ce résultat soit acceptable par tout être rationnel connu (règles mal appliquées, position pertinente ignorée ou mal comprise). D'où deux conditions de validité : la justification dialectique, et la réussite au test d'une discussion rationnelle entre le plus grand nombre de points de vue. Les niveaux s'**emboîtent** : la discussion juge les démonstrations dialectiques, qui jugent les exposés logico-déductifs.",
-            "**Programme.** Le paradigme déductif devrait laisser place à un paradigme pluraliste incluant la pensée comparative : étendre la logique, au-delà de la logique déductive, à une **logique comparative** (un ordre partiel sur les positions).",
-          ],
-        },
-        {
-          b: "rem",
-          titre: "l'organon de la discussion rationnelle",
-          t: "Pour Karl-Otto Apel (1975), la déduction logique n'est qu'un moment de médiation à l'intérieur de la fondation argumentative : en faire l'unique fondation reconduit au trilemme de Münchhausen (Hans Albert, 1968 : toute justification en appelle une autre, et l'on régresse sans fin, ou l'on tourne en cercle, ou l'on s'arrête dogmatiquement). Panis en tire que la déduction et la démarche dialectique forment ensemble l'**organon** de la discussion rationnelle, comme la logique d'Aristote était l'organon du discours argumentatif. Paul Feyerabend objecte (*Adieu la raison*) qu'un échange ouvert n'a pas d'organon, même s'il peut en inventer un, et que de nouvelles logiques peuvent y naître.",
+          t: "Sylvain Panis (*La démonstration dialectique*, thèse de 2007) propose de justifier une thèse en **comparant** des positions rivales plutôt qu'en la déduisant de principes : en situation de finitude cognitive, aucune justification absolue n'est disponible. Le **critère de préférence** (B est préférable à A quand B résout un problème de A sans que A en résolve un de B), la démonstration dialectique, son rapport à la déduction et l'indécidabilité de deux positions équivalentes sont exposés dans le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique ». On peut y voir un cousin de la défense de Dung : une position doit répondre aux problèmes que ses rivales soulèvent. Ce que la discussion rationnelle ajoute à la démonstration dialectique (« bonnes raisons », épreuve de la rationalité, organon) est traité dans « Débattre : l'art de la controverse », section « La discussion rationnelle : conditions, bénéfices, limites ».",
         },
         {
           b: "retenir",
@@ -954,7 +727,7 @@ export const dialogue: Chapitre = {
             "Pourquoi la dialectique ? Pratique sociale née avec la rhétorique et la science (Wolff) ; deux rôles séparés, accord de l'autre comme seul garant du vrai.",
             "Logique dialogique : P a une stratégie gagnante ssi la formule est valide ; règle formelle ; règle intuitionniste contre règle classique.",
             "Jeux de preuve : accepter un argument, c'est gagner un jeu d'attaques et de défenses ; l'arbre de dialogue marque U et D.",
-            "Dialectique comparative (Panis) : un problème est une objection sans réplique ; B est meilleure que A si B résout un problème de A sans que A en résolve un de B ; la déduction complète la dialectique.",
+            "Dialectique comparative (Panis) : exposée dans le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique » ; la discussion rationnelle qui éprouve ses résultats, dans « Débattre : l'art de la controverse ».",
             "Pour la pratique du débat (règles de la controverse, parades, stratagèmes), voir le chapitre « Débattre : l'art de la controverse ».",
           ],
         },
@@ -1125,44 +898,5 @@ export const dialogue: Chapitre = {
     acc("w14", 3, ["arbre-dialogue"], cad("abcdef", "ba ca db ec fd"), "a", "base", "sceptique"),
     acc("w15", 3, ["arbre-dialogue"], cad("abcde", "ba ca db ec"), "a", "base", "sceptique"),
     nb("w16", 4, ["arbre-dialogue"], "Dans l'arbre de dialogue de a pour le cadre « b et c attaquent a ; d attaque b ; e attaque c ; f attaque d », combien de nœuds sont marqués U ?", 3, "Les feuilles e et f sont U ; d (fils U : f) est D ; c (fils U : e) est D ; b, dont le seul fils d est D, est U ; a, qui a un fils U (b), est D. Les nœuds U sont e, f et b : trois."),
-    qcm("w17", 2, ["panis-probleme"], "Chez Panis, qu'est-ce qu'un problème pour une position ?", [
-      o("Une objection à laquelle elle n'a pas de réplique.", "Les objections qu'elle écarte ne sont pas des problèmes ; celui-ci est toujours reconnu par la position qui le rencontre.", true),
-      o("Toute objection qu'on lui oppose.", "Si elle sait y répondre, ce n'est pas un problème."),
-      o("Toute prétention qu'elle affiche.", "Une prétention satisfaite n'est pas un problème."),
-      o("Seulement une contradiction interne.", "Le problème au sens large est la non-satisfaction d'une prétention quelconque (cohérence externe, justification, etc.)."),
-    ]),
-    qcm("w18", 3, ["panis-probleme"], "Einstein conteste les conditions des mesures de Miller (variations de température) : au sens de Panis, de quoi s'agit-il ?", [
-      o("D'une réplique : la position reste inchangée.", "Répliquer laisse la position telle quelle ; résoudre suppose de changer de position (comme avec la relativité générale).", true),
-      o("D'une résolution d'un problème de la relativité restreinte.", "Une résolution passe par une autre position ; ici la théorie ne change pas."),
-      o("D'un problème pour la relativité.", "Une objection qui reçoit une réplique n'est pas un problème."),
-    ]),
-    vf("w19", 4, ["panis-probleme"], "Pour Panis, une position qui ignore un problème de sa rivale le résout.", false, "Ignorer n'est pas résoudre : sinon la position qui traiterait le moins de sujets serait la meilleure (Newton résoudrait les problèmes quantiques). Un problème peut être ignoré et non résolu, jamais ignoré et résolu."),
-    qcm("w20", 4, ["panis-probleme"], "Deux positions concurrentes ne répliquent chacune à aucune objection de l'autre. Que peut-on en dire ?", [
-      o("Chacune pose un problème à l'autre.", "C'est le quatrième cas ; si les deux répliquaient, elles seraient identiques, donc non concurrentes.", true),
-      o("Elles sont identiques.", "Ce serait le cas où les deux répliquent."),
-      o("Seule l'une des deux rencontre un problème.", "Cela correspond aux cas où une seule réplique."),
-    ]),
-    vf("w25", 3, ["panis-demonstration"], "Pour Panis, la démonstration dialectique établit que la position défendue est vraie.", false, "Elle n'établit que « X est meilleure que les rivales connues », et provisoirement : un nouveau fait ou une nouvelle position peut inverser l'ordre. Elle évite ainsi l'absolutisme comme le relativisme."),
-    qcm("w26", 4, ["panis-demonstration"], "Quelle relation Panis retient-il entre la déduction et la démonstration dialectique ?", [
-      o("Une complémentarité subordonnée : la déduction organise et assure la cohérence interne de chaque position, mais la dialectique décide de l'acceptabilité.", "La déduction est nécessaire mais non décisive ; elle ne peut ni remplacer la dialectique ni lui être préférée.", true),
-      o("La dialectique est une déduction cachée, dont le critère serait la prémisse.", "Panis l'écarte : le critère et les problèmes sont eux-mêmes établis par des démonstrations dialectiques."),
-      o("La dialectique remplace entièrement la déduction.", "Elle l'intègre au contraire, puisque la meilleure position reprend les apports des rivales."),
-    ]),
-    vf("w27", 3, ["apagogique"], "Une preuve apagogique prouve une thèse en excluant toutes les autres thèses alternatives.", true, "C'est la définition rapportée de Lalande ; la démonstration dialectique, plus modeste, n'exclut que les thèses actuellement connues."),
-    qcm("w28", 4, ["apagogique"], "Pourquoi la démonstration dialectique doit-elle exposer des arguments directs (ostensifs), alors que l'apagogie en dispense ?", [
-      o("En finitude, la position défendue peut elle aussi être fausse ou insuffisante : il ne suffit pas que les autres échouent, il faut montrer qu'elle satisfait le critère de préférence.", "L'apagogie suppose que les rivales épuisent tous les possibles ; la démonstration dialectique ne le suppose pas.", true),
-      o("Parce que la démonstration dialectique ne s'intéresse qu'à la proposition contraire.", "C'est la preuve indirecte qui n'élimine que la contraire ; la dialectique parcourt toutes les rivales connues."),
-      o("Parce qu'une preuve indirecte est toujours invalide.", "La preuve indirecte est valide en logique déductive."),
-    ]),
-    qcm("w29", 4, ["indecidable"], "Au sens de Panis, que sont deux positions « indécidables » ?", [
-      o("Deux positions équivalentes pour le critère (chacune résout une partie des problèmes de l'autre) : aucun critère ne les départage.", "C'est l'indécidable des pyrrhoniens (*anepikritos*), sans conséquence si une troisième position les dépasse.", true),
-      o("Deux positions dont aucune ne se démontre dans un système formel.", "C'est l'indécidabilité ou l'indépendance du logicien, qui n'est pas celle de Panis."),
-      o("Deux positions qu'aucun procédé effectif ne permet de décider.", "C'est la décidabilité d'un système, au sens de Church et Turing."),
-    ]),
-    qcm("w30", 5, ["indecidable"], "Quand deux positions sont équivalentes, comment Quine nomme-t-il l'attitude qui les garde ensemble sous diverses formes ?", [
-      o("L'attitude œcuménique.", "Elle tolère plusieurs positions équivalentes, par opposition à l'attitude sectaire qui n'en retient qu'une.", true),
-      o("L'attitude sectaire.", "Elle ne retient qu'une des positions équivalentes."),
-      o("L'attitude pyrrhonienne.", "Le pyrrhonisme suspend le jugement ; ce n'est pas la distinction de Quine."),
-    ]),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

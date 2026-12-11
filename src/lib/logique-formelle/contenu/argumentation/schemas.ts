@@ -664,15 +664,6 @@ export const schemas: Chapitre = {
       o("La pente causale : chaque retard cause le suivant.", "Aucun lien de cause entre un retard et le suivant n'est invoqué."),
       o("La pente par précédent : tolérer un retard oblige, par cohérence, à en tolérer un autre.", "L'argument ne repose pas sur la cohérence de décisions successives, mais sur l'absence de seuil."),
     ]),
-    {
-      id: "e35",
-      niveau: 4,
-      notions: ["pente"],
-      type: "nombre",
-      question: "Une pente glissante compte cinq pas indépendants, chacun avec une probabilité de 0,9. Quelle est, en pourcentage arrondi, la probabilité que les cinq se produisent ?",
-      reponse: 59,
-      pourquoi: "0,9⁵ = 0,59049, soit environ 59 %. Même avec des maillons très probables, la conclusion de la chaîne l'est nettement moins.",
-    },
     qcm("e36", 5, ["methode"], "Un orateur défend une mesure en citant (1) un expert, (2) deux villes où elle a réussi, (3) une valeur partagée. Un contradicteur ruine la deuxième raison par une cause commune. Que reste-t-il ?", [
       o("Les deux autres raisons, car les raisons sont convergentes : chacune soutient la conclusion sans les autres.", "Dans une structure convergente, la ruine d'une branche n'abat pas les autres : l'argument est affaibli, non détruit.", true),
       o("Rien : toute l'argumentation tombe.", "Ce serait vrai de raisons liées, où elles ne soutiennent la conclusion qu'ensemble."),
@@ -733,10 +724,10 @@ export const schemas: Chapitre = {
       o("La validité formelle de tout syllogisme.", "Il s'agit d'un endoxe sur les cas semblables, non d'une validité formelle."),
       o("L'autorité du plus grand nombre.", "L'opinion commune est un autre schéma ; ici le fondement est la ressemblance des cas."),
     ]),
-    qcm("g7", 3, ["afortiori"], "Il est interdit de dépasser 50 km/h devant une école, pour protéger les enfants. Que conclut un raisonnement a fortiori ?", [
-      o("Qu'il est interdit de rouler à 90 km/h au même endroit : le danger est plus grand.", "Si la condition (le danger pour les enfants) suffit pour le cas faible, elle suffit à plus forte raison pour le cas fort.", true),
-      o("Qu'il est interdit de rouler à 20 km/h.", "C'est le sens inverse : le danger y est moindre, l'interdiction ne s'étend pas à ce cas."),
-      o("Qu'on ne peut rien conclure sur les autres vitesses.", "Au contraire : l'argument a fortiori permet précisément d'étendre l'interdiction aux vitesses supérieures."),
+    qcm("g7", 3, ["afortiori"], "Il est interdit de fumer dans la salle d'attente d'une gare, pour protéger la santé des voyageurs. Que conclut un raisonnement a fortiori ?", [
+      o("Qu'il est interdit de fumer dans un service de pédiatrie : la santé à protéger y est plus fragile, la raison d'interdire y est plus forte.", "Si la raison suffit pour le cas où elle est faible, elle suffit à plus forte raison pour le cas où elle est forte.", true),
+      o("Qu'il est permis de fumer en plein air : la raison d'interdire y est plus faible.", "C'est le sens inverse : de la raison plus faible, l'argument a fortiori ne tire aucune conclusion (ni permission, ni interdiction)."),
+      o("Qu'on ne peut rien conclure sur les autres lieux.", "Au contraire : l'argument a fortiori étend précisément l'interdiction aux lieux où la raison d'interdire est plus forte."),
     ]),
     vf("g8", 4, ["afortiori"], "« Qui peut le plus peut le moins » est un argument *a maiore ad minus*.", true, "On va du plus au moins : si l'on est autorisé à faire le plus, on l'est à plus forte raison pour le moins (attention : pas toujours, car le « moins » peut relever d'une autre règle)."),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
